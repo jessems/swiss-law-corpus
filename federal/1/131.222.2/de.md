@@ -4,8 +4,8 @@ sr: "131.222.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/2_1157_1173_1041_fga"
 title: "Verfassung des Kantons Basel-Landschaft, vom 17. Mai 1984"
 lang: "de"
-version: "2019-09-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/2_1157_1173_1041_fga/20190916/de/xml/fedlex-data-admin-ch-eli-cc-1985-2_1157_1173_1041_fga-20190916-de-xml-2.xml"
+version: "2023-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/2_1157_1173_1041_fga/20230306/de/xml/fedlex-data-admin-ch-eli-cc-1985-2_1157_1173_1041_fga-20230306-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verfassung <br>des Kantons Basel-Landschaft
 
-vom 17. Mai 1984 (Stand am 16. September 2019)[^1]
+vom 17. Mai 1984 (Stand am 6. März 2023)[^1]
 
 Das Baselbieter Volk,
 
@@ -120,7 +120,7 @@ Jeder, dem die Bewegungsfreiheit entzogen wird, hat Anspruch:
 
 ###### § 10 Eingaben an Behörden
 
-<sup>1</sup> Jeder kann ohne Nachteil Petitionen und andere Eingaben an die Behörden richten. Diese antworten innert angemessener Frist.
+<sup>1</sup> Jede Person kann ohne Nachteil Petitionen und andere Eingaben an die Behörden richten.[^5] Diese antworten innert angemessener Frist.
 
 <sup>2</sup> Jeder kann an den Ombudsman gelangen.
 
@@ -247,8 +247,8 @@ Das Volk wählt an der Urne:
 
 - a. den Landrat;
 - b. den Regierungsrat;
-- c.[^5] …
-- d.[^6] die Friedensrichterinnen und Friedensrichter.
+- c.[^6] …
+- d.[^7] die Friedensrichterinnen und Friedensrichter.
 
 <sup>2</sup> Das Gesetz kann weitere Volkswahlen vorsehen.
 
@@ -264,7 +264,7 @@ Das Volk wählt an der Urne:
 
 <sup>2</sup> Gesetz und Gemeindeordnung können weitere Wahlen an der Urne oder durch die Gemeindeversammlung vorsehen.
 
-<sup>3</sup> Die Gemeinden können in der Gemeindeordnung vorsehen, dass Mitglieder ihrer Behörden nach Ablauf einer bestimmten Amtszeit für die nächstfolgende Amtszeit nicht wieder wählbar sind.[^7]
+<sup>3</sup> Die Gemeinden können in der Gemeindeordnung vorsehen, dass Mitglieder ihrer Behörden nach Ablauf einer bestimmten Amtszeit für die nächstfolgende Amtszeit nicht wieder wählbar sind.[^8]
 
 ###### § 27 Wahlverfahren
 
@@ -278,6 +278,8 @@ Das Volk wählt an der Urne:
 
 <sup>1</sup> 1500 Stimmberechtigte können das formulierte oder nichtformulierte Begehren auf Erlass, Änderung oder Aufhebung von Verfassungs- und Gesetzesbestimmungen stellen.
 
+<sup>1bis</sup> Die Frist zur Einreichung der Unterschriften beträgt zwei Jahre.[^9]
+
 <sup>2</sup> Das formulierte Begehren enthält einen ausgearbeiteten Vorschlag. Es wird ausdrücklich als Verfassungs- oder Gesetzesinitiative eingereicht.
 
 <sup>3</sup> Mit dem nichtformulierten Begehren wird dem Landrat beantragt, eine Vorlage im Sinne des Begehrens auszuarbeiten.
@@ -290,22 +292,24 @@ Das Volk wählt an der Urne:
 
 <sup>1</sup> Der Landrat erklärt unmögliche oder offensichtlich rechtswidrige Volksbegehren für ungültig.
 
-<sup>2</sup> Formulierte Begehren werden in Form und Inhalt unverändert innert 18 Monaten dem Volk zur Abstimmung vorgelegt. Das Gesetz regelt die Ausnahmen und die Säumnisfolgen.[^8]
+<sup>2</sup> Formulierte Begehren werden in Form und Inhalt unverändert innert 18 Monaten dem Volk zur Abstimmung vorgelegt.[^10] …[^11].
 
-<sup>3</sup> Nichtformulierte Begehren werden innert zweier Jahre dem Volk zur Abstimmung vorgelegt, wenn der Landrat sie in der Sache ablehnt. Hat das Volk oder der Landrat beschlossen, dem Begehren Folge zu geben, so arbeitet der Landrat innert zweier Jahre eine entsprechende Vorlage zuhanden des Volkes aus. Er bestimmt die Stufe der Verfassung oder des Gesetzes.
+<sup>3</sup> Nichtformulierte Begehren werden innert zweier Jahre dem Volk zur Abstimmung vorgelegt, wenn der Landrat sie in der Sache ablehnt. Hat das Volk oder der Landrat beschlossen, dem Begehren Folge zu geben, so arbeitet der Landrat innert zweier Jahren eine entsprechende Vorlage aus.[^12] Er bestimmt die Stufe der Verfassung oder des Gesetzes.
+
+<sup>3bis</sup> Das Gesetz regelt die Ausnahmen und Säumnisfolgen der Behandlungsfristen von Volksbegehren.[^13]
 
 <sup>4</sup> Der Landrat kann jedem Begehren einen Gegenvorschlag gegenüberstellen.
 
 ## 4. Volksabstimmungen
 
-###### § 30[^9] Obligatorische Abstimmungen
+###### § 30[^14] Obligatorische Abstimmungen
 
 Der obligatorischen Volksabstimmung unterliegen:
 
 - a. Verfassungsänderungen und Staatsverträge mit verfassungsänderndem Inhalt;
-- b. Gesetze und Staatsverträge mit gesetzeswesentlichem Inhalt, die der Landrat mit weniger als vier Fünfteln der anwesenden Mitglieder beschliesst oder die er durch separaten Beschluss dem obligatorischen Referendum unterstellt;
-- c. formulierte Initiativbegehren und gegenübergestellte Gegenvorschläge;
-- d. nichtformulierte Initiativbegehren, die der Landrat ablehnt, gegenübergestellte Gegenvorschläge sowie Vorlagen, die der Landrat auf Grund nichtformulierter Initiativbegehren ausarbeitet;
+- b.[^15] Gesetze und Staatsverträge mit gesetzeswesentlichem Inhalt sowie Vorlagen aufgrund von zurückgezogenen nichtformulierten Initiativbegehren, die der Landrat mit weniger als Vierfünftel der anwesenden Mitglieder beschliesst oder die er durch separaten Beschluss der obligatorischen Volksabstimmung unterstellt;
+- c.[^16] formulierte Initiativbegehren und gleichzeitig gegenübergestellte Gegenvorschläge;
+- d.[^17] nichtformulierte Initiativbegehren, die der Landrat ablehnt, und gleichzeitig gegenübergestellte Gegenvorschläge sowie Vorlagen aufgrund von nichtformulierten Initiativbegehren;
 - e. Beschlüsse der Gemeindeversammlung und des Einwohnerrates nach den Bestimmungen des Gesetzes und der Gemeindeordnung.
 
 ###### § 31 Fakultative Abstimmungen
@@ -315,9 +319,9 @@ Der obligatorischen Volksabstimmung unterliegen:
 Auf Begehren von 1500 Stimmberechtigten werden der Volksabstimmung unterbreitet:
 
 - a. durch Verfassung oder Gesetz der fakultativen Volksabstimmung unterstellte verbindliche Planungsbeschlüsse des Landrates von grundsätzlicher Bedeutung;
-- b.[^10] Beschlüsse des Landrates über neue einmalige Ausgaben von mehr als einer Million Franken oder über neue jährlich wiederkehrende Ausgaben von mehr als 200 000 Franken;
-- c.[^11] Gesetze sowie Staatsverträge mit gesetzeswesentlichem Inhalt, die nicht der obligatorischen Volksabstimmung unterliegen;
-- d.[^12] als Ausnahme zu § 63 Absatz 3 die mittels Dekret beschlossene Festlegung des kantonalen Einkommenssteuerfusses für das folgende Steuerjahr bei einem anderen Wert als 100 Prozent der normalen Staatssteuer vom Einkommen der natürlichen Personen.
+- b.[^18] Beschlüsse des Landrates über neue einmalige Ausgaben von mehr als einer Million Franken oder über neue jährlich wiederkehrende Ausgaben von mehr als 200 000 Franken;
+- c.[^19] Gesetze und Staatsverträge mit gesetzeswesentlichem Inhalt sowie Vorlagen aufgrund von zurückgezogenen nichtformulierten Initiativbegehren, die nicht der obligatorischen Volksabstimmung unterliegen;
+- d.[^20] als Ausnahme zu § 63 Absatz 3 die mittels Dekret beschlossene Festlegung des kantonalen Einkommenssteuerfusses für das folgende Steuerjahr bei einem anderen Wert als 100 Prozent der normalen Staatssteuer vom Einkommen der natürlichen Personen.
 
 <sup>2</sup> Das Begehren ist innert acht Wochen nach der Veröffentlichung zu stellen.
 
@@ -366,7 +370,7 @@ Es sind folgende Richtlinien zu beachten:
 
 <sup>1</sup> Die Befugnis zum Erlass grundlegender und wichtiger Bestimmungen darf vom Gesetzgeber nicht auf andere Organe übertragen werden.
 
-<sup>2</sup> Durch Gesetz kann der Landrat oder in Ausnahmefällen der Regierungsrat ermächtigt werden, neue Ausgaben endgültig zu beschliessen.[^13]
+<sup>2</sup> Durch Gesetz kann der Landrat oder in Ausnahmefällen der Regierungsrat ermächtigt werden, neue Ausgaben endgültig zu beschliessen.[^21]
 
 ###### § 37 Gerichtliche Kontrolle
 
@@ -403,11 +407,11 @@ Das Gesetz enthält die näheren Bestimmungen über Inhalt und Ausübung der Vol
 
 <sup>1</sup> Hauptort des Kantons Basel-Landschaft ist Liestal.
 
-<sup>2</sup> Landrat, Regierungsrat und Kantonsgericht haben ihren Sitz in Liestal.[^14]
+<sup>2</sup> Landrat, Regierungsrat und Kantonsgericht haben ihren Sitz in Liestal.[^22]
 
 ## 2. Bezirke und Kreise
 
-###### § 41[^15] Verwaltungsbezirke
+###### § 41[^23] Verwaltungsbezirke
 
 <sup>1</sup> Die Bezirke sind Gebietsorganisationen für die regionalisierte Erfüllung von öffentlichen Aufgaben.
 
@@ -415,19 +419,19 @@ Das Gesetz enthält die näheren Bestimmungen über Inhalt und Ausübung der Vol
 
 <sup>3</sup> Das Gesetz regelt die Zugehörigkeit der Gemeinden zu den Bezirken. Gemeinden dürfen nur mit ihrer Zustimmung einem anderen Bezirk zugeteilt werden.
 
-###### § 42[^16] Zivilgerichtskreise
+###### § 42[^24] Zivilgerichtskreise
 
 <sup>1</sup> Der Kanton ist in zwei Zivilgerichtskreise eingeteilt.
 
 <sup>2</sup> Das Gesetz regelt die Zugehörigkeit des Kantonsgebiets zu den beiden Zivilgerichtskreisen.
 
-###### § 43[^17] Wahlkreise
+###### § 43[^25] Wahlkreise
 
 <sup>1</sup> Kantonale Wahlen und Abstimmungen werden in Wahlkreisen innerhalb der Bezirksgrenzen durchgeführt.
 
-<sup>2</sup> …[^18]
+<sup>2</sup> …[^26]
 
-<sup>3</sup> Das Gesetz regelt Aufgaben, Bestand und Organisation der Wahlkreise.[^19]
+<sup>3</sup> Das Gesetz regelt Aufgaben, Bestand und Organisation der Wahlkreise.[^27]
 
 ## 3. Gemeinden
 
@@ -443,17 +447,17 @@ Das Gesetz enthält die näheren Bestimmungen über Inhalt und Ausübung der Vol
 
 ###### § 45 Selbständigkeit
 
-<sup>1</sup> Die Gemeinden sind im Rahmen von Verfassung und Gesetz befugt, sich selbst zu organisieren, ihre Behördenmitglieder sowie Mitarbeiterinnen und Mitarbeiter zu wählen oder anzustellen, ihre eigenen Aufgaben nach freiem Ermessen zu erfüllen und ihre öffentlichen Sachen selbstständig zu verwalten.[^20]
+<sup>1</sup> Die Gemeinden sind im Rahmen von Verfassung und Gesetz befugt, sich selbst zu organisieren, ihre Behördenmitglieder sowie Mitarbeiterinnen und Mitarbeiter zu wählen oder anzustellen, ihre eigenen Aufgaben nach freiem Ermessen zu erfüllen und ihre öffentlichen Sachen selbstständig zu verwalten.[^28]
 
-<sup>2</sup> Alle kantonalen Organe achten und schützen die Selbständigkeit der Gemeinden. …[^21]
+<sup>2</sup> Alle kantonalen Organe achten und schützen die Selbständigkeit der Gemeinden. …[^29]
 
 <sup>3</sup> Der Regierungsrat übt die Aufsicht über die Gemeinden aus.
 
 ###### § 46 Bestand
 
-<sup>1</sup> Für den Zusammenschluss oder die Aufteilung von Einwohnergemeinden sind die an der Urne ermittelte Zustimmung der betroffenen Gemeinden beziehungsweise der betroffenen Gemeindeteile sowie die Regelung durch das Gesetz erforderlich.[^22]
+<sup>1</sup> Für den Zusammenschluss oder die Aufteilung von Einwohnergemeinden sind die an der Urne ermittelte Zustimmung der betroffenen Gemeinden beziehungsweise der betroffenen Gemeindeteile sowie die Regelung durch das Gesetz erforderlich.[^30]
 
-<sup>1bis</sup> Für Grenzänderungen sind die an der Urne ermittelte Zustimmung der betroffenen Gemeinden sowie die Genehmigung des Landrates erforderlich.[^23]
+<sup>1bis</sup> Für Grenzänderungen sind die an der Urne ermittelte Zustimmung der betroffenen Gemeinden sowie die Genehmigung des Landrates erforderlich.[^31]
 
 <sup>2</sup> Für Grenzbereinigungen zwischen Einwohnergemeinden ist die Genehmigung des Regierungsrates erforderlich.
 
@@ -469,7 +473,7 @@ Das Gesetz enthält die näheren Bestimmungen über Inhalt und Ausübung der Vol
 
 <sup>3</sup> Der Gemeinderat ist die oberste vollziehende Behörde. Er leitet die Verwaltung.
 
-###### § 47a[^24] Aufgabenzuordnung
+###### § 47a[^32] Aufgabenzuordnung
 
 <sup>1</sup> Die Erlassgeber ordnen den Gemeinden die Aufgaben nach dem Grundsatz der Vorrangigkeit der Gemeinde zu (Subsidiarität). Sie tragen nach Möglichkeit dem Grundsatz Rechnung, dass die Zuständigkeit für eine Aufgabe und die dafür notwendigen finanziellen Ressourcen beim gleichen Gemeinwesen liegen (fiskalische Äquivalenz).
 
@@ -479,18 +483,18 @@ Das Gesetz enthält die näheren Bestimmungen über Inhalt und Ausübung der Vol
 
 ###### § 48 Zusammenarbeit
 
-<sup>1</sup> Die Gemeinden streben die Zusammenarbeit an. Der Kanton unterstützt sie dabei.[^25]
+<sup>1</sup> Die Gemeinden streben die Zusammenarbeit an. Der Kanton unterstützt sie dabei.[^33]
 
-<sup>2</sup> Die Zusammenarbeit hat zum Ziel, die Aufgaben wirksamer zu erfüllen.[^26]
+<sup>2</sup> Die Zusammenarbeit hat zum Ziel, die Aufgaben wirksamer zu erfüllen.[^34]
 
 <sup>3</sup>
 
 Das Gesetz:
 
 - a. kann den Gemeinden auftragen, bestimmte Aufgaben gemeinsam zu erfüllen;
-- b. regelt die Formen der Zusammenarbeit sowie die Mitwirkungsrechte der Stimmberechtigten.[^27]
+- b. regelt die Formen der Zusammenarbeit sowie die Mitwirkungsrechte der Stimmberechtigten.[^35]
 
-<sup>4</sup> …[^28]
+<sup>4</sup> …[^36]
 
 ###### § 49 Mitwirkung im Kanton
 
@@ -509,13 +513,13 @@ Fünf Einwohnergemeinden können das Begehren stellen:
 
 ## 1. Allgemeine Bestimmungen
 
-###### § 49a[^29] Grundsatz
+###### § 49a[^37] Grundsatz
 
 <sup>1</sup> Mitglieder der kantonalen Behörden werden durch Wahl auf Amtsperiode bestimmt.
 
 <sup>2</sup> Mitarbeiterinnen und Mitarbeiter des Kantons werden in der Regel durch öffentlich-rechtlichen Vertrag angestellt, soweit nicht Verfassung oder Gesetz die Wahl auf Amtsperiode vorsehen.
 
-###### § 50[^30] Voraussetzungen der Wahl oder Anstellung
+###### § 50[^38] Voraussetzungen der Wahl oder Anstellung
 
 <sup>1</sup> Für die Wahl in den Landrat, in den Regierungsrat und in die Gerichte ist die Stimmberechtigung erforderlich.
 
@@ -525,13 +529,13 @@ Fünf Einwohnergemeinden können das Begehren stellen:
 
 ###### § 51 Unvereinbarkeit
 
-<sup>1</sup> Die Mitglieder des Landrates und des Regierungsrates, der Ombudsman, die Richterinnen und Richter sowie Gerichtsschreiberinnen und Gerichtsschreiber des Kantonsgerichts können nur einer dieser Behörden angehören.[^31]
+<sup>1</sup> Die Mitglieder des Landrats und des Regierungsrats, die Ombudsperson, die Richterinnen und Richter sowie Gerichtsschreiberinnen und Gerichtsschreiber des Kantonsgerichts können nur einer dieser Behörden angehören.[^39]
 
-<sup>2</sup> Richterinnen und Richter sowie Gerichtsschreiberinnen und Gerichtsschreiber der erstinstanzlichen Gerichte, Mitglieder von Behörden selbstständiger kantonaler Betriebe sowie höhere Mitarbeiterinnen und Mitarbeiter der Staatsverwaltung können dem Landrat nicht angehören.[^32]
+<sup>2</sup> Richterinnen und Richter sowie Gerichtsschreiberinnen und Gerichtsschreiber der erstinstanzlichen Gerichte, Mitglieder von Behörden selbstständiger kantonaler Betriebe sowie höhere Mitarbeiterinnen und Mitarbeiter der Staatsverwaltung können dem Landrat nicht angehören.[^40]
 
 <sup>3</sup> Das Nähere bestimmt das Gesetz. Es kam weitere Unvereinbarkeiten für andere Behörden festlegen.
 
-###### § 52[^33] Verwandtenausschluss
+###### § 52[^41] Verwandtenausschluss
 
 Allen Behörden, ausser dem Landrat, dürfen nicht gleichzeitig angehören:
 
@@ -546,21 +550,21 @@ Allen Behörden, ausser dem Landrat, dürfen nicht gleichzeitig angehören:
 - i. Eltern von Personen in eingetragener Partnerschaft und die Partnerin oder der Partner dieser Personen;
 - k. Personen in eingetragener Partnerschaft und Kinder der Partnerin oder des Partners dieser Personen;
 
-###### § 53[^34] Amtsperiode
+###### § 53[^42] Amtsperiode
 
 Die Amtsperiode der Behördenmitglieder sowie der gewählten Mitarbeiterinnen und Mitarbeiter beträgt vier Jahre.
 
 ###### § 54 Amtszeitbeschränkung
 
-<sup>1</sup> Wer dem Landrat ununterbrochen während vier Amtsperioden angehört hat, ist für die nächstfolgende Amtsperiode nicht wählbar.[^35]
+<sup>1</sup> Wer dem Landrat ununterbrochen während vier Amtsperioden angehört hat, ist für die nächstfolgende Amtsperiode nicht wählbar.[^43]
 
 <sup>2</sup> Angebrochene Amtsperioden sind ganzen gleichgestellt.
 
-###### § 55[^36] Öffentlichkeit von Verhandlungen
+###### § 55[^44] Öffentlichkeit von Verhandlungen
 
 Die Verhandlungen des Landrates und der Gerichte sind öffentlich. Ausnahmen bestimmt das Gesetz.
 
-###### § 56[^37] Information
+###### § 56[^45] Information
 
 <sup>1</sup> Die Behörden informieren die Öffentlichkeit über ihre Tätigkeit.
 
@@ -576,7 +580,7 @@ Die Verhandlungen des Landrates und der Gerichte sind öffentlich. Ausnahmen bes
 
 ###### § 58 Ausstand
 
-<sup>1</sup> Behördenmitglieder sowie Mitarbeiterinnen und Mitarbeiter treten bei Geschäften, die sie unmittelbar betreffen, in den Ausstand.[^38]
+<sup>1</sup> Behördenmitglieder sowie Mitarbeiterinnen und Mitarbeiter treten bei Geschäften, die sie unmittelbar betreffen, in den Ausstand.[^46]
 
 <sup>2</sup> Die Ausstandspflicht gilt für Vorbereitung, Beratung und Beschlussfassung.
 
@@ -586,7 +590,7 @@ Behördemitglieder geloben bei Amtsantritt die Beachtung von Verfassung und Gese
 
 ###### § 60 Verantwortlichkeiten
 
-<sup>1</sup> Das Gesetz regelt die Verantwortlichkeit der Behördenmitglieder sowie der Mitarbeiterinnen und Mitarbeiter gegenüber dem Kanton und den Gemeinden.[^39]
+<sup>1</sup> Das Gesetz regelt die Verantwortlichkeit der Behördenmitglieder sowie der Mitarbeiterinnen und Mitarbeiter gegenüber dem Kanton und den Gemeinden.[^47]
 
 <sup>2</sup> Für Äusserungen im Landrat und in seinen Kommissionen können die Mitglieder des Landrates rechtlich nicht belangt werden. Der Landrat ist jedoch befugt, mit der Mehrheit von zwei Dritteln der anwesenden Mitglieder die Straffreiheit aufzuheben, wenn diese offensichtlich missbraucht wird.
 
@@ -596,7 +600,7 @@ Behördemitglieder geloben bei Amtsantritt die Beachtung von Verfassung und Gese
 
 <sup>1</sup> Der Landrat ist die gesetzgebende Behörde des Kantons. Er übt die Oberaufsicht über alle Behörden und Organe aus, die kantonale Aufgaben wahrnehmen.
 
-<sup>2</sup> Er besteht aus 90 Mitgliedern.[^40]
+<sup>2</sup> Er besteht aus 90 Mitgliedern.[^48]
 
 ###### § 62 Unabhängigkeit
 
@@ -629,13 +633,13 @@ Der Landrat genehmigt:
 
 ###### § 65 Planung
 
-<sup>1</sup> Der Landrat genehmigt die grundlegenden Pläne der staatlichen Tätigkeiten, insbesondere den mehrjährigen Aufgaben- und Finanzplan.[^41] Er erlässt die kantonalen Richtpläne.
+<sup>1</sup> Der Landrat genehmigt die grundlegenden Pläne der staatlichen Tätigkeiten, insbesondere den mehrjährigen Aufgaben- und Finanzplan.[^49] Er erlässt die kantonalen Richtpläne.
 
 <sup>2</sup> Die erteilte Genehmigung bindet den Landrat und alle angesprochenen Behörden. Abweichungen vom Plan bedürfen einer Planänderung.
 
-<sup>3</sup> Der Landrat nimmt Kenntnis vom Regierungsprogramm.[^42]
+<sup>3</sup> Der Landrat nimmt Kenntnis vom Regierungsprogramm.[^50]
 
-###### § 66[^43] Finanzbeschlüsse
+###### § 66[^51] Finanzbeschlüsse
 
 Der Landrat:
 
@@ -649,17 +653,17 @@ Der Landrat:
 
 Der Landrat:
 
-- a.[^44] genehmigt den Jahresbericht des Regierungsrates über seine Geschäftstätigkeit sowie die Jahresberichte der kantonalen Gerichte;
+- a.[^52] genehmigt den Jahresbericht des Regierungsrates über seine Geschäftstätigkeit sowie die Jahresberichte der kantonalen Gerichte;
 - b. übt die Mitwirkungsrechte aus, die den Kantonen in der Bundesverfassung eingeräumt werden;
 - c. entscheidet Kompetenzkonflikte, soweit nicht ein Gericht dafür zuständig ist;
 - d. regelt die vom Kanton ausgerichteten Besoldungen, Pensionen und Ruhegehälter;
-- e. wählt den Regierungspräsidenten und den Vizepräsidenten für ein Jahr sowie die Präsidenten, Vizepräsidenten und die übrigen Mitglieder der kantonalen Gerichte, den Landschreiber, den Ombudsman und die eidgenössischen Geschworenen für eine Amtsperiode;
+- e.[^53] wählt das Regierungspräsidium und das Vizepräsidium für ein Jahr sowie die Präsidien, Vizepräsidien und übrigen Mitglieder der kantonalen Gerichte, die Landschreiberin oder den Landschreiber sowie die Ombudsperson für eine Amtsperiode;
 - f. verleiht das Kantonsbürgerrecht an Ausländer;
 - g. übt das Recht der Begnadigung und der Amnestieerteilung aus.
 
 <sup>2</sup> Weitere Zuständigkeiten können dem Landrat durch Gesetz eingeräumt werden.
 
-###### § 68[^45] Konstituierung
+###### § 68[^54] Konstituierung
 
 Der Landrat wählt aus seiner Mitte das Präsidium und 2 Vizepräsidien für ein Jahr.
 
@@ -689,15 +693,15 @@ Der Landrat wählt aus seiner Mitte das Präsidium und 2 Vizepräsidien für ein
 
 <sup>1</sup> Die Mitglieder des Regierungsrates dürfen keine bezahlte private Tätigkeit ausüben. In Erwerbsunternehmungen können sie nur als Vertreter des Kantons tätig sein.
 
-<sup>2</sup> Die Mitglieder des Regierungsrates können nicht gleichzeitig der Bundesversammlung angehören.[^46]
+<sup>2</sup> Die Mitglieder des Regierungsrates können nicht gleichzeitig der Bundesversammlung angehören.[^55]
 
 ###### § 73 Planung
 
 <sup>1</sup> Der Regierungsrat bestimmt die wichtigen Ziele und Mittel des staatlichen Handelns. Er plant und koordiniert die staatlichen Tätigkeiten.
 
-<sup>2</sup> Er erstellt zu Beginn jeder Amtsperiode ein Regierungsprogramm und berichtet am Ende der Amtsperiode über dessen Umsetzung.[^47]
+<sup>2</sup> Er erstellt zu Beginn jeder Amtsperiode ein Regierungsprogramm und berichtet am Ende der Amtsperiode über dessen Umsetzung.[^56]
 
-<sup>3</sup> Er erstellt jährlich den Entwurf des Aufgaben- und Finanzplans.[^48]
+<sup>3</sup> Er erstellt jährlich den Entwurf des Aufgaben- und Finanzplans.[^57]
 
 <sup>4</sup> Vorbehalten bleiben die Befugnisse der Stimmberechtigten und des Landrates.
 
@@ -709,7 +713,7 @@ Der Landrat wählt aus seiner Mitte das Präsidium und 2 Vizepräsidien für ein
 
 <sup>3</sup> Er kann überdies Verordnungen erlassen, um eingetretenen oder unmittelbar drohenden Störungen der öffentlichen Ordnung und Sicherheit sowie sozialen Notständen zu begegnen. Solche Verordnungen sind sofort durch den Landrat genehmigen zu lassen. Sie fallen spätestens ein Jahr nach Inkrafttreten dahin.
 
-###### § 75[^49] Finanzbeschlüsse
+###### § 75[^58] Finanzbeschlüsse
 
 Der Regierungsrat:
 
@@ -752,7 +756,7 @@ Der Regierungsrat:
 
 ###### § 79 Kantonale Verwaltung
 
-<sup>1</sup> Die kantonale Verwaltung besteht aus fünf Direktionen und der Landeskanzlei.[^50]
+<sup>1</sup> Die kantonale Verwaltung besteht aus fünf Direktionen und der Landeskanzlei.[^59]
 
 <sup>2</sup> Jedes Mitglied des Regierungsrates steht einer Direktion vor.
 
@@ -777,7 +781,7 @@ Der Regierungsrat:
 Das Gesetz regelt:
 
 - a. die Grundzüge der Organisation des Regierungsrates und der kantonalen Verwaltung;
-- b.[^51] die Grundzüge des Personalrechts;
+- b.[^60] die Grundzüge des Personalrechts;
 - c. das Verwaltungsverfahren und die Verwaltungsrechtspflege.
 
 <sup>2</sup> Weitere Organisations- und Verfahrensbestimmungen sind in der Geschäftsordnung des Regierungsrates und in Verordnungen enthalten.
@@ -788,9 +792,9 @@ Das Gesetz regelt:
 
 <sup>1</sup> Alle Gerichte sind nur an das Recht gebunden und in ihren Entscheidungen unabhängig.
 
-<sup>2</sup> Sie leiten die Justizverwaltung. Durch Gesetz können sie zum Erlass von Ausführungsbestimmungen ermächtigt werden.[^52]
+<sup>2</sup> Sie leiten die Justizverwaltung. Durch Gesetz können sie zum Erlass von Ausführungsbestimmungen ermächtigt werden.[^61]
 
-<sup>3</sup> Das Kantonsgericht vertritt die Gerichte im Verkehr mit anderen Behörden.[^53]
+<sup>3</sup> Das Kantonsgericht vertritt die Gerichte im Verkehr mit anderen Behörden.[^62]
 
 ###### § 83 Zivilgerichtsbarkeit
 
@@ -799,14 +803,14 @@ Das Gesetz regelt:
 Die Zivilgerichtsbarkeit wird ausgeübt durch:
 
 - a. die Friedensrichter;
-- b.[^54] die Zivilkreisgerichte;
-- c.[^55] das Kantonsgericht.
+- b.[^63] die Zivilkreisgerichte;
+- c.[^64] das Kantonsgericht.
 
 <sup>2</sup> Das Gesetz kann bestimmte Streitigkeiten besonderen Gerichten zuweisen.
 
 <sup>3</sup> Die Schiedsgerichtsbarkeit in vermögensrechtlichen Streitigkeiten wird anerkannt. Schiedsgerichtsurteile können nach Massgabe des Gesetzes an kantonale Gerichte weitergezogen werden.
 
-###### § 84[^56] Strafrechtspflege
+###### § 84[^65] Strafrechtspflege
 
 <sup>1</sup>
 
@@ -821,7 +825,7 @@ Die Strafgerichtsbarkeit wird ausgeübt durch:
 
 <sup>3</sup> Das Gesetz regelt die Befugnis von Verwaltungsstellen und Gemeindebehörden, Bussen auszusprechen.
 
-###### § 85[^57] Verwaltungsgerichtsbarkeit
+###### § 85[^66] Verwaltungsgerichtsbarkeit
 
 <sup>1</sup>
 
@@ -831,17 +835,17 @@ Die Verwaltungsgerichtsbarkeit wird ausgeübt durch:
 - b. *Aufgehoben*
 - c. *Aufgehoben*
 - d. das Kantonsgericht;
-- e.[^58] das Zwangsmassnahmengericht
+- e.[^67] das Zwangsmassnahmengericht
 
 <sup>2</sup> Über Zuständigkeitskonflikte zwischen Verwaltungsbehörden und Kantonsgericht entscheidet das Kantonsgericht.
 
 ###### § 86 Verfassungsgerichtsbarkeit
 
-<sup>1</sup> Die Verfassungsgerichtsbarkeit wird durch das Kantonsgericht ausgeübt.[^59]
+<sup>1</sup> Die Verfassungsgerichtsbarkeit wird durch das Kantonsgericht ausgeübt.[^68]
 
 <sup>2</sup>
 
-Das Kantonsgericht beurteilt als Verfassungsgericht:[^60]
+Das Kantonsgericht beurteilt als Verfassungsgericht:[^69]
 
 - a. Beschwerden wegen Verletzung von verfassungsmässigen Rechten, namentlich von Grundrechten und Volksrechten;
 - b. Kompetenzstreitigkeiten zwischen Kanton und Gemeinden oder zwischen Gemeinden;
@@ -857,33 +861,33 @@ Beim Verfassungsgericht können nicht angefochten werden:
 
 ###### § 87 Organisation und Verfahren
 
-<sup>1</sup> Das Gesetz regelt die Grundzüge der Organisation sowie Zuständigkeit und Verfahren der Gerichte. Die zuverlässige und rasche Abwicklung der Verfahren muss gewährleistet sein.[^61]
+<sup>1</sup> Das Gesetz regelt die Grundzüge der Organisation sowie Zuständigkeit und Verfahren der Gerichte. Die zuverlässige und rasche Abwicklung der Verfahren muss gewährleistet sein.[^70]
 
 <sup>2</sup> Ein Gericht kann in mehrere Kammern gegliedert und für mehrere Gerichtsbarkeiten eingesetzt werden.
 
-<sup>3</sup> Das Kantonsgericht übt die Aufsicht über die Gerichte im Kanton aus und erstattet dem Landrat jährlich Bericht.[^62]
+<sup>3</sup> Das Kantonsgericht übt die Aufsicht über die Gerichte im Kanton aus und erstattet dem Landrat jährlich Bericht.[^71]
 
-<sup>4</sup> Das Gesetz regelt Voraussetzungen und Zuständigkeit für die Wahl von ausserordentlichen Mitgliedern der Gerichte.[^63]
+<sup>4</sup> Das Gesetz regelt Voraussetzungen und Zuständigkeit für die Wahl von ausserordentlichen Mitgliedern der Gerichte.[^72]
 
-## 5. Ombudsman
+## 5. Ombudsperson[^73]
 
-###### § 88 Stellung und Unabhängigkeit
+###### § 88[^74] Stellung, Unabhängigkeit und Unvereinbarkeit
 
-<sup>1</sup> Der Ombudsman wacht über die Rechtmässigkeit, Korrektheit und Zweckmässigkeit der Verwaltung in Kanton und Gemeinden sowie der Justizverfahren.
+<sup>1</sup> Die Ombudsperson wacht über die Rechtmässigkeit und Zweckmässigkeit der Verwaltungshandlungen in Kanton und Gemeinden sowie der Justizverfahren.
 
-<sup>2</sup> Er ist nicht an Weisungen anderer Behörden gebunden.
+<sup>2</sup> Die Ombudsperson nimmt ihre Aufgaben unabhängig wahr. Sie ist nicht an Weisungen anderer Behörden gebunden.
 
-<sup>3</sup> Sein Amt ist nicht vereinbar mit der Ausübung eines anderen Berufes oder Gewerbes oder einer leitenden Stellung in einer politischen Partei.
+<sup>3</sup> Unvereinbarkeiten regelt das Gesetz.
 
 ###### § 89 Aufgaben
 
-<sup>1</sup> Der Ombudsman gibt seine Ansicht über die von ihm untersuchten Angelegenheiten in geeigneter Weise bekannt und wirkt in erster Linie auf ein gütliches Einvernehmen hin.
+<sup>1</sup> Die Ombudsperson gibt ihre Ansicht über die untersuchten Angelegenheiten in geeigneter Weise bekannt und wirkt in erster Linie auf ein gütliches Einvernehmen hin.[^75]
 
-<sup>2</sup> Er kann Beanstandungen anbringen, auf Mängel des geltenden Rechts hinweisen und Empfehlungen abgeben. Rechtsakte kann er weder ändern noch aufheben.
+<sup>2</sup> Die Ombudsperson kann Beanstandungen anbringen, auf Mängel des geltenden Rechts hinweisen und Empfehlungen abgeben. Rechtsakte kann sie weder ändern noch aufheben.[^76]
 
-<sup>3</sup> Er ist befugt, Akten einzusehen und alle erforderlichen Auskünfte zu verlangen. Er unterliegt der gleichen Geheimhaltungspflicht wie die entsprechenden Behörden oder Mitarbeiterinnen und Mitarbeiter.[^64]
+<sup>3</sup> Die Ombudsperson ist befugt, Akten einzusehen und alle erforderlichen Auskünfte zu verlangen. Sie unterliegt der gleichen Geheimhaltungspflicht wie die entsprechenden Behörden oder Mitarbeiterinnen und Mitarbeiter.[^77]
 
-<sup>4</sup> Er erstattet dem Landrat mindestens jährlich Bericht.
+<sup>4</sup> Die Ombudsperson erstattet dem Landrat mindestens jährlich Bericht.[^78]
 
 # Sechster Abschnitt: Öffentliche Aufgaben
 
@@ -1005,23 +1009,23 @@ Kanton und Gemeinden fördern in Zusammenarbeit mit den Organisationen der Inval
 
 ###### § 106 Wohnung
 
-<sup>1</sup> Kanton und Gemeinden können Mietzinserleichterungen gewähren.[^65]
+<sup>1</sup> Kanton und Gemeinden können Mietzinserleichterungen gewähren.[^79]
 
 <sup>2</sup> Die Gemeinden sind Wohnungsuchenden behilflich und betreuen die Obdachlosen.
 
 <sup>3</sup> Der Kanton unterhält eine Schlichtungsstelle für Mietstreitigkeiten.
 
-###### § 106a[^66] Förderung des selbst genutzten Wohneigentums und des gemeinnützigen Wohnungsbaus[^67]
+###### § 106a[^80] Förderung des selbst genutzten Wohneigentums und des gemeinnützigen Wohnungsbaus[^81]
 
-<sup>1</sup> Der Kanton fördert den Wohnungsbau, den Erwerb von Wohneigentum, das von natürlichen Personen selbst genutzt wird, sowie die Bereitstellung von Wohnraum durch gemeinnützige Wohnbauträger. Dabei richtet er sich nach dem Grundsatz der haushälterischen Nutzung des Bodens durch verdichtetes Bauen und fördert das altersgerechte Wohnen.[^68]
+<sup>1</sup> Der Kanton fördert den Wohnungsbau, den Erwerb von Wohneigentum, das von natürlichen Personen selbst genutzt wird, sowie die Bereitstellung von Wohnraum durch gemeinnützige Wohnbauträger. Dabei richtet er sich nach dem Grundsatz der haushälterischen Nutzung des Bodens durch verdichtetes Bauen und fördert das altersgerechte Wohnen.[^82]
 
-<sup>2</sup> Für gemeinnützige Wohnbauträger erlässt er insbesondere Vorschriften für Anreize zum Bau oder Erwerb von preisgünstigem Wohnraum im Kanton sowie zur Finanzierung von Wohnraumerneuerung im Kanton, namentlich im Energiespar- und Umweltschutzbereich.[^69]
+<sup>2</sup> Für gemeinnützige Wohnbauträger erlässt er insbesondere Vorschriften für Anreize zum Bau oder Erwerb von preisgünstigem Wohnraum im Kanton sowie zur Finanzierung von Wohnraumerneuerung im Kanton, namentlich im Energiespar- und Umweltschutzbereich.[^83]
 
 <sup>3</sup> Er erlässt insbesondere Vorschriften über Erleichterungen bei erstmaligem Erwerb von selbst genutztem Wohneigentum im Kanton sowie Erleichterungen für selbst nutzende Wohneigentümer, deren übrige Einkünfte und das nicht in die Liegenschaft investierte Vermögen in einem dauerhaften Missverhältnis zu den Liegenschafts-Unterhaltskosten und den Schuldzinsen stehen.
 
-<sup>4</sup> Für das selbst genutzte Wohneigentum erlässt er insbesondere Vorschriften für Anreize zur Bildung von gebundenen Sparrücklagen, die dem erstmaligen entgeltlichen Erwerb von Wohneigentum im Kanton sowie der Finanzierung von Energiespar- und Umweltschutzmassnahmen an bestehendem Wohneigentum im Kanton dienen.[^70]
+<sup>4</sup> Für das selbst genutzte Wohneigentum erlässt er insbesondere Vorschriften für Anreize zur Bildung von gebundenen Sparrücklagen, die dem erstmaligen entgeltlichen Erwerb von Wohneigentum im Kanton sowie der Finanzierung von Energiespar- und Umweltschutzmassnahmen an bestehendem Wohneigentum im Kanton dienen.[^84]
 
-<sup>5</sup> Er erlässt insbesondere Vorschriften über die massvolle Festsetzung der Eigenmietwerte.[^71]
+<sup>5</sup> Er erlässt insbesondere Vorschriften über die massvolle Festsetzung der Eigenmietwerte.[^85]
 
 ###### § 107 Familie, Jugend, Alter
 
@@ -1089,7 +1093,7 @@ Kanton und Gemeinden helfen Fahrenden bei der Suche nach Standplätzen.
 
 <sup>1</sup> Kanton und Gemeinden fördern eine sichere, volkswirtschaftlich optimale und umweltgerechte Versorgung mit Energie sowie deren sparsame und wirtschaftliche Verwendung.
 
-<sup>2</sup> Der Kanton erlässt ein Konzept, das die Grundsätze der kantonalen Energiepolitik enthält. Er wirkt darauf hin, dass auf dem Kantonsgebiet oder in dessen Nachbarschaft keine Atomkraftwerke nach dem Prinzip der Kernspaltung, Aufbereitungsanlagen für Kernbrennstoffe und Lagerstätten für mittel- und hochradioaktive Rückstände errichtet werden.[^72]
+<sup>2</sup> Der Kanton erlässt ein Konzept, das die Grundsätze der kantonalen Energiepolitik enthält. Er wirkt darauf hin, dass auf dem Kantonsgebiet oder in dessen Nachbarschaft keine Atomkraftwerke nach dem Prinzip der Kernspaltung, Aufbereitungsanlagen für Kernbrennstoffe und Lagerstätten für mittel- und hochradioaktive Rückstände errichtet werden.[^86]
 
 <sup>3</sup> Kanton und Gemeinden können sich an Anlagen der Energieversorgung beteiligen und nötigenfalls solche Anlagen selbst erstellen und betreiben.
 
@@ -1119,7 +1123,7 @@ Kanton und Gemeinden helfen Fahrenden bei der Suche nach Standplätzen.
 
 <sup>2</sup> Er übt die Hoheit über Gewässer und Kantonsstrassen aus.
 
-<sup>3</sup> Der Kanton kann im Gesetz Parkierungserleichterungen für gewerblich genutzte Fahrzeuge vorsehen, die für alle Gemeinde- und Kantonsstrassen gelten; er regelt die Gebührenerhebung.[^73]
+<sup>3</sup> Der Kanton kann im Gesetz Parkierungserleichterungen für gewerblich genutzte Fahrzeuge vorsehen, die für alle Gemeinde- und Kantonsstrassen gelten; er regelt die Gebührenerhebung.[^87]
 
 ###### § 119 Bau- und Vermessungswesen
 
@@ -1164,7 +1168,7 @@ Er fördert und unterstützt insbesondere:
 - e. die Zusammenarbeit auf der Basis genossenschaftlicher Selbsthilfe;
 - f. die Kreditbeschaffung und das Versicherungswesen.
 
-###### § 124[^74] Wald
+###### § 124[^88] Wald
 
 <sup>1</sup> Der Kanton sorgt für die Erhaltung des Waldes in seiner Fläche und in seiner räumlichen Verteilung. Er stellt sicher, dass der Wald seine Funktionen dauerhaft erfüllen kann.
 
@@ -1188,7 +1192,7 @@ Kanton und Gemeinden erlassen Vorschriften für eine geordnete Ausübung der wir
 
 Der Kanton unterhält eine Kantonalbank, die namentlich der Mittelbeschaffung und der Förderung der wirtschaftlichen und sozialen Entwicklung dient.
 
-###### § 127a[^75] Rheinhäfen
+###### § 127a[^89] Rheinhäfen
 
 Der Kanton unterhält Rheinhäfen. Das Gesetz bestimmt das Hafengebiet und dessen Nutzung.
 
@@ -1202,11 +1206,11 @@ Der Kanton unterhält Rheinhäfen. Das Gesetz bestimmt das Hafengebiet und desse
 
 ###### § 129 Finanzhaushalt und Finanzplanung
 
-<sup>1</sup> Der Finanzhaushalt ist sparsam, wirtschaftlich und konjunkturgerecht zu führen. ...[^76]
+<sup>1</sup> Der Finanzhaushalt ist sparsam, wirtschaftlich und konjunkturgerecht zu führen. ...[^90]
 
-<sup>1bis</sup> Die Erfolgsrechnung ist mittelfristig auszugleichen.[^77]
+<sup>1bis</sup> Die Erfolgsrechnung ist mittelfristig auszugleichen.[^91]
 
-<sup>1ter</sup> Unterschreitet das Eigenkapital den im Gesetz genannten Betrag, ist der Fehlbetrag mittelfristig zu beseitigen.[^78]
+<sup>1ter</sup> Unterschreitet das Eigenkapital den im Gesetz genannten Betrag, ist der Fehlbetrag mittelfristig zu beseitigen.[^92]
 
 <sup>2</sup> Kanton und Gemeinden sorgen für eine auf die öffentlichen Aufgaben abgestimmte Finanzplanung.
 
@@ -1240,8 +1244,8 @@ Der Kanton erhebt:
 - e. Erbschafts- und Schenkungssteuern;
 - f. Kirchensteuern von den juristischen Personen;
 - g. Motorfahrzeugsteuern;
-- h.[^79] Abgaben auf Spielautomaten, Spiellokale und Spielbanken;
-- i.[^80] Gasttaxen.
+- h.[^93] Abgaben auf Spielautomaten, Spiellokale und Spielbanken;
+- i.[^94] Gasttaxen.
 
 <sup>2</sup> Die Einführung neuer kantonaler Steuern bedarf einer Verfassungsänderung. Diese ist gleichzeitig mit den gesetzlichen Ausführungsbestimmungen dem Volk vorzulegen.
 
@@ -1281,7 +1285,7 @@ Steuerlich zu begünstigen sind insbesondere:
 
 <sup>3</sup> Steuerhinterziehung und Steuerbetrug sind mit wirksamen Sanktionen zu bekämpfen.
 
-###### § 133a[^81] Einfaches, leicht verständliches und nachvollziehbares Steuergesetz
+###### § 133a[^95] Einfaches, leicht verständliches und nachvollziehbares Steuergesetz
 
 <sup>1</sup> Das Steuergesetz ist einfach, leicht verständlich und nachvollziehbar auszugestalten. Das Ausfüllen der Steuererklärung soll wenig Zeit und ihre Überprüfung wenig Kontrollaufwand erfordern.
 
@@ -1383,7 +1387,7 @@ Diese Verfassung tritt nach der Annahme durch das Volk und der Gewährleistung d
 
 ###### § 147 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Staatsverfassung des Kantons Basel-Landschaft vom 4. April 1892[^82] ist aufgehoben.
+<sup>1</sup> Die Staatsverfassung des Kantons Basel-Landschaft vom 4. April 1892[^96] ist aufgehoben.
 
 <sup>2</sup> Bestimmungen, welche der vorliegenden Verfassung inhaltlich widersprechen, treten ausser Kraft.
 
@@ -1424,20 +1428,20 @@ Bis zum Inkrafttreten gesetzlicher Bestimmungen über die Verfassungsgerichtsbar
 
 Bestimmungen über die Erfüllung öffentlicher Aufgaben, die einer verfassungsmässigen Grundlage gemäss § 90 entbehren, bleiben bis zu ihrer Änderung in Kraft.
 
-###### § 155[^83] Vermögensausscheidung betreffend das Laufental
+###### § 155[^97] Vermögensausscheidung betreffend das Laufental
 
 Entstehen dem Kanton Basel-Landschaft aus der Vermögensausscheidung mit dem Kanton Bern betreffend das Laufental Ausgaben, so gelten diese als endgültig bewilligt.
 
-###### § 156[^84] Verkürzung der Amtsperiode infolge Umstellung auf das <br>Staatsanwaltschaftsmodell
+###### § 156[^98] Verkürzung der Amtsperiode infolge Umstellung auf das <br>Staatsanwaltschaftsmodell
 
 Die Amtsperiode 2010–2014 folgender Behördenmitglieder endet am 31. Dezember 2010:
 
 - a. Leiterinnen und Leiter der Statthalterämter;
 - b. Leiterin oder Leiter des besonderes Untersuchungsrichteramtes.
 
-###### § 157[^85] Amtsperiode des Verfahrensgerichts in Strafsachen
+###### § 157[^99] Amtsperiode des Verfahrensgerichts in Strafsachen
 
-Die Amtsperiode 2010–2014 des Präsidiums und der übrigen Mitglieder des Verfahrensgerichts in Strafsachen endet, sobald sämtliche Rechtsmittelverfahren im Sinne von Artikel 453 Absatz 1 der Schweizerischen Strafprozessordnung[^86] abgeschlossen sind. Danach ist das Kantonsgericht, Abteilung Strafrecht, die Nachfolgebehörde des Verfahrensgerichts in Strafsachen, sofern das Bundesrecht nicht eine andere Zuständigkeit vorsieht.
+Die Amtsperiode 2010–2014 des Präsidiums und der übrigen Mitglieder des Verfahrensgerichts in Strafsachen endet, sobald sämtliche Rechtsmittelverfahren im Sinne von Artikel 453 Absatz 1 der Schweizerischen Strafprozessordnung[^100] abgeschlossen sind. Danach ist das Kantonsgericht, Abteilung Strafrecht, die Nachfolgebehörde des Verfahrensgerichts in Strafsachen, sofern das Bundesrecht nicht eine andere Zuständigkeit vorsieht.
 
 # Sachregister
 
@@ -1743,11 +1747,11 @@ Laufental
 
 **Öffentlichkeit**, Information 34<sup>1</sup>, 55, 56
 
-Ombudsman
+Ombudsperson
 
 - – Aufgaben 89
-- – freier Zutritt 10<sup>2</sup>
-- – Stellung und Unabhängigkeit 88
+- – freier Zugang 10<sup>2</sup>
+- – Stellung, Unabhängigkeit und Unvereinbarkeit 88
 
 **Parkierungserleichterungen** 118<sup>3</sup>
 
@@ -2002,89 +2006,103 @@ Wirtschaft
 
 **Zwangsmassnahmengericht** 84<sup>1c</sup>, 85<sup>1e</sup>
 
-[^1]: Angenommen in der Volksabstimmung vom 4. Nov. 1984, in Kraft seit 1. Jan. 1987. Gewährleistungsbeschluss vom 11. Juni 1986 (BBl 1986 II 681 Art. 1, 1985 II 1157). Diese Veröffentlichung basiert auf jenen der Änderungen im Rahmen der Gewährleistungsbotschaften im BBl. Sie kann vorübergehend von der Veröffentlichung in der kantonalen Gesetzessammlung abweichen. Der Stand bezeichnet daher das Datum des letzten im BBl veröffentlichten Gewährleistungsbeschlusses der Bundesversammlung.
-[^2]: Angenommen in der Volksabstimmung vom 12. Juni 1988, in Kraft seit 1. Nov. 1989. Gewährleistungsbeschluss vom 21. Juni 1989 (BBl 1989 II 954 Art. 1 Ziff. 6 I 565).
-[^3]: Angenommen in der Volksabstimmung vom 14. Juni 2015, in Kraft seit 1. Okt. 2016. Gewährleistungsbeschluss vom 27. Sept. 2016 (BBl 2016 7899 Art. 2 3705).
-[^4]: Angenommen in der Volksabstimmung vom 17. Mai 2009, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 2, 2010 7945).
-[^5]: Aufgehoben in der Volksabstimmung vom 25. Nov. 2018, mit Wirkung seit 1. April 2019. Gewährleistungsbeschluss vom 16. Sept. 2019 (BBl 2019 6865 Art. 2 3929).
-[^6]: Angenommen in der Volksabstimmung vom 25. Nov. 2018, in Kraft seit 1. April 2019. Gewährleistungsbeschluss vom 16. Sept. 2019 (BBl 2019 6865 Art. 2 3929).
-[^7]: Angenommen in der Volksabstimmung vom 7. Febr. 1999, in Kraft seit 1. Sept. 2000. Gewährleistungsbeschluss vom 14. Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 3 1107).
-[^8]: Angenommen in der Volksabstimmung vom 2. Dez. 2001, in Kraft seit 1. Jan. 2002. Gewährleistungsbeschluss vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5 3519).
-[^9]: Angenommen in der Volksabstimmung vom 7. Juni 1998, in Kraft seit 1. Jan. 2000. Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
-[^10]: Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 3 3725).
-[^11]: Angenommen in der Volksabstimmung vom 7. Juni 1998, in Kraft seit 1. Jan. 2000. Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
-[^12]: Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 3 3725).
-[^13]: Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 3 3725).
-[^14]: Angenommen in der Volksabstimmung vom 10. Juni 2001, in Kraft seit 1. April 2002. Gewährleistungsbeschluss vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5 3519).
-[^15]: Angenommen in der Volksabstimmung vom 17. Juni. 2012, in Kraft seit 1. April 2014 Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 3 3931).
-[^16]: Angenommen in der Volksabstimmung vom 17. Juni. 2012, in Kraft seit 1. April 2014 Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 3 3931).
-[^17]: Angenommen in der Volksabstimmung vom 17. Juni. 2012, in Kraft seit 1. April 2014 Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 3 3931).
-[^18]: Aufgehoben in der Volksabstimmung vom 25. Nov. 2018, mit Wirkung seit 1. April 2019. Gewährleistungsbeschluss vom 16. Sept. 2019 (BBl 2019 6865 Art. 2 3929).
-[^19]: Angenommen in der Volksabstimmung vom 25. Nov. 2018, in Kraft seit 1. April 2019. Gewährleistungsbeschluss vom 16. Sept. 2019 (BBl 2019 6865 Art. 2 3929).
-[^20]: Angenommen in der Volksabstimmung vom 23. Nov. 1997, in Kraft seit 1. April 1998. Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
-[^21]: Zweiter Satz aufgehoben in der Volksabstimmung vom 21. Mai 2017, mit Wirkung seit 1. Jan. 2018. Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 2 1207).
-[^22]: Angenommen in der Volksabstimmung vom 27. Nov. 2011, in Kraft seit 1. Jan. 2012. Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 2, 2013 195).
-[^23]: Angenommen in der Volksabstimmung vom 27. Nov. 2011, in Kraft seit 1. Jan. 2012. Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 2, 2013 195).
-[^24]: Angenommen in der Volksabstimmung vom 21. Mai 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 2 1207).
-[^25]: Angenommen in der Volksabstimmung vom 21. Mai 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 2 1207).
-[^26]: Angenommen in der Volksabstimmung vom 21. Mai 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 2 1207).
-[^27]: Angenommen in der Volksabstimmung vom 21. Mai 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 2 1207).
-[^28]: Aufgehoben in der Volksabstimmung vom 21. Mai 2017, mit Wirkung seit 1. Jan. 2018. Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 2 1207).
-[^29]: Angenommen in der Volksabstimmung vom 23. Nov. 1997, in Kraft seit 1. April 1998. Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
-[^30]: Angenommen in der Volksabstimmung vom 23. Nov. 1997, in Kraft seit 1. April 1998. Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
-[^31]: Angenommen in der Volksabstimmung vom 10. Juni 2001, in Kraft seit 1. April 2002. Gewährleistungsbeschluss vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5 3519).
-[^32]: Angenommen in der Volksabstimmung vom 23. Nov. 1997, in Kraft seit 1. April 1998. Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
-[^33]: Angenommen in der Volksabstimmung vom 11. März 2007, in Kraft seit 1. Juni 2007. Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 4, 2007 7663).
-[^34]: Angenommen in der Volksabstimmung vom 23. Nov. 1997, in Kraft seit 1. April 1998. Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
-[^35]: Angenommen in der Volksabstimmung vom 5. März 1989, in Kraft seit 1. Juli 1989. Gewährleistungsbeschluss vom 4. Dez. 1989 (BBl 1989 III 1720 Art. 1 Ziff. 2 719).
-[^36]: Angenommen in der Volksabstimmung vom 27. Nov. 2011, in Kraft seit 1. Jan. 2013. Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 2, 2013 195).
-[^37]: Angenommen in der Volksabstimmung vom 27. Nov. 2011, in Kraft seit 1. Jan. 2013. Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 2, 2013 195).
-[^38]: Angenommen in der Volksabstimmung vom 23. Nov. 1997, in Kraft seit 1. April 1998. Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
-[^39]: Angenommen in der Volksabstimmung vom 23. Nov. 1997, in Kraft seit 1. April 1998. Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
-[^40]: Angenommen in der Volksabstimmung vom 22. Sept. 1991, in Kraft seit 1. Jan. 1994. Gewährleistungsbeschluss vom 9. Juni 1993 (BBl 1993 II 1129 I 1029).
-[^41]: Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 3 3725).
-[^42]: Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 3 3725).
-[^43]: Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 3 3725).
-[^44]: Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 3 3725).
-[^45]: Angenommen in der Volksabstimmung vom 28. Sept. 2014, in Kraft seit 1. Juli 2015. Gewährleistungsbeschluss vom 12. Juni 2017 (BBl 2017 4419 Art. 2 Bst. b 1499).
-[^46]: Angenommen in der Volksabstimmung vom 4. März 2018, in Kraft seit 1. Nov. 2018. Gewährleistungsbeschluss vom 22. März 2019 (BBl 2019 2861 Art. 5, 2018 7741).
-[^47]: Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 3 3725).
-[^48]: Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 3 3725).
-[^49]: Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 3 3725).
-[^50]: Angenommen in der Volksabstimmung vom 17. Juni. 2012, in Kraft seit 1. April 2014 Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 3 3931).
-[^51]: Angenommen in der Volksabstimmung vom 23. Nov. 1997, in Kraft seit 1. April 1998. Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
-[^52]: Angenommen in der Volksabstimmung vom 10. Juni 2001, in Kraft seit 1. April 2002. Gewährleistungsbeschluss vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5 3519).
-[^53]: Angenommen in der Volksabstimmung vom 10. Juni 2001, in Kraft seit 1. April 2002. Gewährleistungsbeschluss vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5 3519).
-[^54]: Angenommen in der Volksabstimmung vom 17. Juni. 2012, in Kraft seit 1. April 2014 Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 3 3931).
-[^55]: Angenommen in der Volksabstimmung vom 10. Juni 2001, in Kraft seit 1. April 2002. Gewährleistungsbeschluss vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5 3519).
-[^56]: Angenommen in der Volksabstimmung vom 17. Mai 2009, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 2, 2010 7945).
-[^57]: Angenommen in der Volksabstimmung vom 10. Juni 2001, in Kraft seit 1. April 2002. Gewährleistungsbeschluss vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5 3519).
-[^58]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 3, 2011 8041).
-[^59]: Angenommen in der Volksabstimmung vom 10. Juni 2001, in Kraft seit 1. April 2002. Gewährleistungsbeschluss vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5 3519).
-[^60]: Angenommen in der Volksabstimmung vom 10. Juni 2001, in Kraft seit 1. April 2002. Gewährleistungsbeschluss vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5 3519).
-[^61]: Angenommen in der Volksabstimmung vom 10. Juni 2001, in Kraft seit 1. April 2002. Gewährleistungsbeschluss vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5 3519).
-[^62]: Angenommen in der Volksabstimmung vom 10. Juni 2001, in Kraft seit 1. April 2002. Gewährleistungsbeschluss vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5 3519).
-[^63]: Angenommen in der Volksabstimmung vom 10. Juni 2001, in Kraft seit 1. April 2002. Gewährleistungsbeschluss vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5 3519).
-[^64]: Angenommen in der Volksabstimmung vom 23. Nov. 1997, in Kraft seit 1. April 1998. Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
-[^65]: Angenommen in der Volksabstimmung vom 19. Okt. 2003, in Kraft seit 1. Nov. 2003. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 3 2891).
-[^66]: Angenommen in der Volksabstimmung vom 19. Okt. 2003, in Kraft seit 1. Nov. 2003. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 3 2891).
-[^67]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. März 2014. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 5, 2014 9091).
-[^68]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. März 2014. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 5, 2014 9091).
-[^69]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. März 2014. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 5, 2014 9091).
-[^70]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. März 2014. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 5, 2014 9091).
-[^71]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. März 2014. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 5, 2014 9091).
-[^72]: Satz 2 Abs. 2 wurde nur unter Vorbehalt von Art. 24quinquies der alten BV (AS 1957 1027) und der darauf beruhenden Bundesgesetzgebung gewährleistet (Art. 1 des BB vom 11. Juni 1986 – BBl 1986 II 681). Dieser Bestimmung entspricht heute Art. 90 der BV vom 18. April 1999 (SR 101).
-[^73]: Angenommen in der Volksabstimmung vom 18. Mai 2014, in Kraft seit 1. Juli 2015. Gewährleistungsbeschluss vom 12. Juni 2017 (BBl 2017 4419 Art. 2 Bst. a 1499).
-[^74]: Angenommen in der Volksabstimmung vom 27. Sept. 1998, in Kraft seit 1. Jan. 1999. Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4 2514).
-[^75]: Angenommen in der Volksabstimmung vom 6. Dez. 1992, in Kraft seit 1. Aug. 1993. Gewährleistungsbeschluss vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 6 II 180).
-[^76]: Zweiter Satz aufgehoben in der Volksabstimmung vom 24. Sept. 2017, mit Wirkung seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 3 3725).
-[^77]: Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 3 3725).
-[^78]: Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 3 3725).
-[^79]: Angenommen in der Volksabstimmung vom 24. Sept. 2000, in Kraft seit 1. Jan. 2001. Gewährleistungsbeschluss vom 11. Dez. 2001 (BBl 2001 6542 Art. 1 Ziff. 5 4879).
-[^80]: Angenommen in der Volksabstimmung vom 3. März 2013, in Kraft seit 1. Jan. 2014. Gewährleistungsbeschluss vom 24. Sept. 2014 (BBl 2014 7859 Art. 1 Ziff. 5 3723).
-[^81]: Angenommen in der Volksabstimmung vom 27. Nov. 2011, in Kraft seit 28. Nov. 2011. Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 2, 2013 195).
-[^82]: [GS 14 177]
-[^83]: Angenommen in der Volksabstimmung vom 22. Sept. 1991, in Kraft seit 1. Jan. 1994. Gewährleistungsbeschluss vom 9. Juni 1993 (BBl 1993 II 1129 I 1029).
-[^84]: Angenommen in der Volksabstimmung vom 17. Mai 2009, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 2, 2010 7945).
-[^85]: Angenommen in der Volksabstimmung vom 17. Mai 2009, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 2, 2010 7945).
-[^86]: SR 312.0
+[^1]: Angenommen in der Volksabstimmung vom 4. Nov. 1984, in Kraft seit 1. Jan. 1987. Gewährleistungsbeschluss vom 11. Juni 1986 (BBl 1986 II 681 Art. 1; 1985 II 1157). Diese Veröffentlichung basiert auf jenen der Änderungen im Rahmen der Gewährleistungsbotschaften im BBl. Sie kann vorübergehend von der Veröffentlichung in der kantonalen Gesetzessammlung abweichen. Der Stand bezeichnet daher das Datum des letzten im BBl veröffentlichten Gewährleistungsbeschlusses der Bundesversammlung.
+[^2]: Angenommen in der Volksabstimmung vom 12. Juni 1988, in Kraft seit 1. Nov. 1989. Gewährleistungsbeschluss vom 21. Juni 1989 (BBl 1989 II 954 Art. 1 Ziff. 6, I 565).
+[^3]: Angenommen in der Volksabstimmung vom 14. Juni 2015, in Kraft seit 1. Okt. 2016. Gewährleistungsbeschluss vom 27. Sept. 2016 (BBl 2016 7899 Art. 2, 3705).
+[^4]: Angenommen in der Volksabstimmung vom 17. Mai 2009, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 2; 2010 7945).
+[^5]: Angenommen in der Volksabstimmung vom 15. Mai 2022, in Kraft seit 1. Aug. 2022. Gewährleistungsbeschluss vom 1. Aug. 2023 (BBl 2023 724 Art. 4 Abs. 2; 2022 2963).
+[^6]: Aufgehoben in der Volksabstimmung vom 25. Nov. 2018, mit Wirkung seit 1. April 2019. Gewährleistungsbeschluss vom 16. Sept. 2019 (BBl 2019 6865 Art. 2, 3929).
+[^7]: Angenommen in der Volksabstimmung vom 25. Nov. 2018, in Kraft seit 1. April 2019. Gewährleistungsbeschluss vom 16. Sept. 2019 (BBl 2019 6865 Art. 2, 3929).
+[^8]: Angenommen in der Volksabstimmung vom 7. Febr. 1999, in Kraft seit 1. Sept. 2000. Gewährleistungsbeschluss vom 14. Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 3, 1107).
+[^9]: Angenommen in der Volksabstimmung vom 13. Febr. 2022, in Kraft seit 14. Febr. 2022. Gewährleistungsbeschluss vom 6. März 2023 (BBl 2023 724 Art. 4 Abs. 1; 2022 2963).
+[^10]: Angenommen in der Volksabstimmung vom 2. Dez. 2001, in Kraft seit 1. Jan. 2002. Gewährleistungsbeschluss vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5, 3519).
+[^11]: Zweiter Satz aufgehoben in der Volksabstimmung vom 13. Febr. 2022, mit Wirkung seit 14. Febr. 2022. Gewährleistungsbeschluss vom 6. März 2023 (BBl 2023 724 Art. 4 Abs. 1; 2022 2963).
+[^12]: Zweiter Satz angenommen in der Volksabstimmung vom 13. Febr. 2022, in Kraft seit 14. Febr. 2022. Gewährleistungsbeschluss vom 6. März 2023 (BBl 2023 724 Art. 4 Abs. 1; 2022 2963).
+[^13]: Angenommen in der Volksabstimmung vom 13. Febr. 2022, in Kraft seit 14. Febr. 2022. Gewährleistungsbeschluss vom 6. März 2023 (BBl 2023 724 Art. 4 Abs. 1; 2022 2963).
+[^14]: Angenommen in der Volksabstimmung vom 7. Juni 1998, in Kraft seit 1. Jan. 2000. Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4, 2514).
+[^15]: Angenommen in der Volksabstimmung vom 13. Febr. 2022, in Kraft seit 14. Febr. 2022. Gewährleistungsbeschluss vom 6. März 2023 (BBl 2023 724 Art. 4 Abs. 1; 2022 2963).
+[^16]: Angenommen in der Volksabstimmung vom 13. Febr. 2022, in Kraft seit 14. Febr. 2022. Gewährleistungsbeschluss vom 6. März 2023 (BBl 2023 724 Art. 4 Abs. 1; 2022 2963).
+[^17]: Angenommen in der Volksabstimmung vom 13. Febr. 2022, in Kraft seit 14. Febr. 2022. Gewährleistungsbeschluss vom 6. März 2023 (BBl 2023 724 Art. 4 Abs. 1; 2022 2963).
+[^18]: Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 3, 3725).
+[^19]: Angenommen in der Volksabstimmung vom 13. Febr. 2022, in Kraft seit 14. Febr. 2022. Gewährleistungsbeschluss vom 6. März 2023 (BBl 2023 724 Art. 4 Abs. 1; 2022 2963).
+[^20]: Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 3, 3725).
+[^21]: Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 3, 3725).
+[^22]: Angenommen in der Volksabstimmung vom 10. Juni 2001, in Kraft seit 1. April 2002. Gewährleistungsbeschluss vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5, 3519).
+[^23]: Angenommen in der Volksabstimmung vom 17. Juni. 2012, in Kraft seit 1. April 2014 Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 3, 3931).
+[^24]: Angenommen in der Volksabstimmung vom 17. Juni. 2012, in Kraft seit 1. April 2014 Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 3, 3931).
+[^25]: Angenommen in der Volksabstimmung vom 17. Juni. 2012, in Kraft seit 1. April 2014 Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 3, 3931).
+[^26]: Aufgehoben in der Volksabstimmung vom 25. Nov. 2018, mit Wirkung seit 1. April 2019. Gewährleistungsbeschluss vom 16. Sept. 2019 (BBl 2019 6865 Art. 2, 3929).
+[^27]: Angenommen in der Volksabstimmung vom 25. Nov. 2018, in Kraft seit 1. April 2019. Gewährleistungsbeschluss vom 16. Sept. 2019 (BBl 2019 6865 Art. 2, 3929).
+[^28]: Angenommen in der Volksabstimmung vom 23. Nov. 1997, in Kraft seit 1. April 1998. Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4, 2514).
+[^29]: Zweiter Satz aufgehoben in der Volksabstimmung vom 21. Mai 2017, mit Wirkung seit 1. Jan. 2018. Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 2, 1207).
+[^30]: Angenommen in der Volksabstimmung vom 27. Nov. 2011, in Kraft seit 1. Jan. 2012. Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 2; 2013 195).
+[^31]: Angenommen in der Volksabstimmung vom 27. Nov. 2011, in Kraft seit 1. Jan. 2012. Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 2; 2013 195).
+[^32]: Angenommen in der Volksabstimmung vom 21. Mai 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 2, 1207).
+[^33]: Angenommen in der Volksabstimmung vom 21. Mai 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 2, 1207).
+[^34]: Angenommen in der Volksabstimmung vom 21. Mai 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 2, 1207).
+[^35]: Angenommen in der Volksabstimmung vom 21. Mai 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 2, 1207).
+[^36]: Aufgehoben in der Volksabstimmung vom 21. Mai 2017, mit Wirkung seit 1. Jan. 2018. Gewährleistungsbeschluss vom 6. Juni 2018 (BBl 2018 3795 Art. 2, 1207).
+[^37]: Angenommen in der Volksabstimmung vom 23. Nov. 1997, in Kraft seit 1. April 1998. Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4, 2514).
+[^38]: Angenommen in der Volksabstimmung vom 23. Nov. 1997, in Kraft seit 1. April 1998. Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4, 2514).
+[^39]: Angenommen in der Volksabstimmung vom 15. Mai 2022, in Kraft seit 1. Aug. 2022. Gewährleistungsbeschluss vom 1. Aug. 2023 (BBl 2023 724 Art. 4 Abs. 2; 2022 2963).
+[^40]: Angenommen in der Volksabstimmung vom 23. Nov. 1997, in Kraft seit 1. April 1998. Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4, 2514).
+[^41]: Angenommen in der Volksabstimmung vom 11. März 2007, in Kraft seit 1. Juni 2007. Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 4; 2007 7663).
+[^42]: Angenommen in der Volksabstimmung vom 23. Nov. 1997, in Kraft seit 1. April 1998. Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4, 2514).
+[^43]: Angenommen in der Volksabstimmung vom 5. März 1989, in Kraft seit 1. Juli 1989. Gewährleistungsbeschluss vom 4. Dez. 1989 (BBl 1989 III 1720 Art. 1 Ziff. 2, 719).
+[^44]: Angenommen in der Volksabstimmung vom 27. Nov. 2011, in Kraft seit 1. Jan. 2013. Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 2; 2013 195).
+[^45]: Angenommen in der Volksabstimmung vom 27. Nov. 2011, in Kraft seit 1. Jan. 2013. Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 2; 2013 195).
+[^46]: Angenommen in der Volksabstimmung vom 23. Nov. 1997, in Kraft seit 1. April 1998. Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4, 2514).
+[^47]: Angenommen in der Volksabstimmung vom 23. Nov. 1997, in Kraft seit 1. April 1998. Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4, 2514).
+[^48]: Angenommen in der Volksabstimmung vom 22. Sept. 1991, in Kraft seit 1. Jan. 1994. Gewährleistungsbeschluss vom 9. Juni 1993 (BBl 1993 II 1129, I 1029).
+[^49]: Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 3, 3725).
+[^50]: Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 3, 3725).
+[^51]: Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 3, 3725).
+[^52]: Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 3, 3725).
+[^53]: Angenommen in der Volksabstimmung vom 15. Mai 2022, in Kraft seit 1. Aug. 2022. Gewährleistungsbeschluss vom 1. Aug. 2023 (BBl 2023 724 Art. 4 Abs. 2; 2022 2963).
+[^54]: Angenommen in der Volksabstimmung vom 28. Sept. 2014, in Kraft seit 1. Juli 2015. Gewährleistungsbeschluss vom 12. Juni 2017 (BBl 2017 4419 Art. 2 Bst. b, 1499).
+[^55]: Angenommen in der Volksabstimmung vom 4. März 2018, in Kraft seit 1. Nov. 2018. Gewährleistungsbeschluss vom 22. März 2019 (BBl 2019 2861 Art. 5; 2018 7741).
+[^56]: Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 3, 3725).
+[^57]: Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 3, 3725).
+[^58]: Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 3, 3725).
+[^59]: Angenommen in der Volksabstimmung vom 17. Juni. 2012, in Kraft seit 1. April 2014 Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 3, 3931).
+[^60]: Angenommen in der Volksabstimmung vom 23. Nov. 1997, in Kraft seit 1. April 1998. Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4, 2514).
+[^61]: Angenommen in der Volksabstimmung vom 10. Juni 2001, in Kraft seit 1. April 2002. Gewährleistungsbeschluss vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5, 3519).
+[^62]: Angenommen in der Volksabstimmung vom 10. Juni 2001, in Kraft seit 1. April 2002. Gewährleistungsbeschluss vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5, 3519).
+[^63]: Angenommen in der Volksabstimmung vom 17. Juni. 2012, in Kraft seit 1. April 2014 Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 3, 3931).
+[^64]: Angenommen in der Volksabstimmung vom 10. Juni 2001, in Kraft seit 1. April 2002. Gewährleistungsbeschluss vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5, 3519).
+[^65]: Angenommen in der Volksabstimmung vom 17. Mai 2009, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 2; 2010 7945).
+[^66]: Angenommen in der Volksabstimmung vom 10. Juni 2001, in Kraft seit 1. April 2002. Gewährleistungsbeschluss vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5, 3519).
+[^67]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 3; 2011 8041).
+[^68]: Angenommen in der Volksabstimmung vom 10. Juni 2001, in Kraft seit 1. April 2002. Gewährleistungsbeschluss vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5, 3519).
+[^69]: Angenommen in der Volksabstimmung vom 10. Juni 2001, in Kraft seit 1. April 2002. Gewährleistungsbeschluss vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5, 3519).
+[^70]: Angenommen in der Volksabstimmung vom 10. Juni 2001, in Kraft seit 1. April 2002. Gewährleistungsbeschluss vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5, 3519).
+[^71]: Angenommen in der Volksabstimmung vom 10. Juni 2001, in Kraft seit 1. April 2002. Gewährleistungsbeschluss vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5, 3519).
+[^72]: Angenommen in der Volksabstimmung vom 10. Juni 2001, in Kraft seit 1. April 2002. Gewährleistungsbeschluss vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 5, 3519).
+[^73]: Angenommen in der Volksabstimmung vom 15. Mai 2022, in Kraft seit 1. Aug. 2022. Gewährleistungsbeschluss vom 1. Aug. 2023 (BBl 2023 724 Art. 4 Abs. 2; 2022 2963).
+[^74]: Angenommen in der Volksabstimmung vom 15. Mai 2022, in Kraft seit 1. Aug. 2022. Gewährleistungsbeschluss vom 1. Aug. 2023 (BBl 2023 724 Art. 4 Abs. 2; 2022 2963).
+[^75]: Angenommen in der Volksabstimmung vom 15. Mai 2022, in Kraft seit 1. Aug. 2022. Gewährleistungsbeschluss vom 1. Aug. 2023 (BBl 2023 724 Art. 4 Abs. 2; 2022 2963).
+[^76]: Angenommen in der Volksabstimmung vom 15. Mai 2022, in Kraft seit 1. Aug. 2022. Gewährleistungsbeschluss vom 1. Aug. 2023 (BBl 2023 724 Art. 4 Abs. 2; 2022 2963).
+[^77]: Angenommen in der Volksabstimmung vom 15. Mai 2022, in Kraft seit 1. Aug. 2022. Gewährleistungsbeschluss vom 1. Aug. 2023 (BBl 2023 724 Art. 4 Abs. 2; 2022 2963).
+[^78]: Angenommen in der Volksabstimmung vom 15. Mai 2022, in Kraft seit 1. Aug. 2022. Gewährleistungsbeschluss vom 1. Aug. 2023 (BBl 2023 724 Art. 4 Abs. 2; 2022 2963).
+[^79]: Angenommen in der Volksabstimmung vom 19. Okt. 2003, in Kraft seit 1. Nov. 2003. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 3, 2891).
+[^80]: Angenommen in der Volksabstimmung vom 19. Okt. 2003, in Kraft seit 1. Nov. 2003. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 3, 2891).
+[^81]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. März 2014. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 5; 2014 9091).
+[^82]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. März 2014. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 5; 2014 9091).
+[^83]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. März 2014. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 5; 2014 9091).
+[^84]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. März 2014. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 5; 2014 9091).
+[^85]: Angenommen in der Volksabstimmung vom 9. Febr. 2014, in Kraft seit 1. März 2014. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 5; 2014 9091).
+[^86]: Satz 2 Abs. 2 wurde nur unter Vorbehalt von Art. 24quinquies der alten BV (AS 1957 1027) und der darauf beruhenden Bundesgesetzgebung gewährleistet (Art. 1 des BB vom 11. Juni 1986 – BBl 1986 II 681). Dieser Bestimmung entspricht heute Art. 90 der BV vom 18. April 1999 (SR 101).
+[^87]: Angenommen in der Volksabstimmung vom 18. Mai 2014, in Kraft seit 1. Juli 2015. Gewährleistungsbeschluss vom 12. Juni 2017 (BBl 2017 4419 Art. 2 Bst. a, 1499).
+[^88]: Angenommen in der Volksabstimmung vom 27. Sept. 1998, in Kraft seit 1. Jan. 1999. Gewährleistungsbeschluss vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 4, 2514).
+[^89]: Angenommen in der Volksabstimmung vom 6. Dez. 1992, in Kraft seit 1. Aug. 1993. Gewährleistungsbeschluss vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 6 II, 180).
+[^90]: Zweiter Satz aufgehoben in der Volksabstimmung vom 24. Sept. 2017, mit Wirkung seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 3, 3725).
+[^91]: Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 3, 3725).
+[^92]: Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 1. Jan. 2018. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 3, 3725).
+[^93]: Angenommen in der Volksabstimmung vom 24. Sept. 2000, in Kraft seit 1. Jan. 2001. Gewährleistungsbeschluss vom 11. Dez. 2001 (BBl 2001 6542 Art. 1 Ziff. 5, 4879).
+[^94]: Angenommen in der Volksabstimmung vom 3. März 2013, in Kraft seit 1. Jan. 2014. Gewährleistungsbeschluss vom 24. Sept. 2014 (BBl 2014 7859 Art. 1 Ziff. 5, 3723).
+[^95]: Angenommen in der Volksabstimmung vom 27. Nov. 2011, in Kraft seit 28. Nov. 2011. Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619 Art. 1 Ziff. 2; 2013 195).
+[^96]: [GS 14 177]
+[^97]: Angenommen in der Volksabstimmung vom 22. Sept. 1991, in Kraft seit 1. Jan. 1994. Gewährleistungsbeschluss vom 9. Juni 1993 (BBl 1993 II 1129, I 1029).
+[^98]: Angenommen in der Volksabstimmung vom 17. Mai 2009, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 2; 2010 7945).
+[^99]: Angenommen in der Volksabstimmung vom 17. Mai 2009, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 2; 2010 7945).
+[^100]: SR 312.0
