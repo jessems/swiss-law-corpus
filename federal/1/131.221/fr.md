@@ -4,8 +4,8 @@ sr: "131.221"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2_642_626_526_fga"
 title: "Constitution du canton de Soleure, du 8 juin 1986"
 lang: "fr"
-version: "2016-03-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2_642_626_526_fga/20160303/fr/xml/fedlex-data-admin-ch-eli-cc-1987-2_642_626_526_fga-20160303-fr-xml-2.xml"
+version: "2023-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2_642_626_526_fga/20230306/fr/xml/fedlex-data-admin-ch-eli-cc-1987-2_642_626_526_fga-20230306-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ Traduction[^1]
 
 Constitution <br>du canton de Soleure
 
-du 8 juin 1986 (Etat le 3 mars 2016)[^2]
+du 8 juin 1986 (État le 6 mars 2023)[^2]
 
 Le peuple du canton de Soleure,
 
-conscient d’être responsable devant Dieu, de l’être humain, de la communauté et du milieu naturel, <br>dans le dessein de préserver la diversité culturelle et régionale du canton et de le renforcer comme Etat souverain dans la Confédération, <br>de protéger la liberté et le droit dans le cadre d’un ordre démocratique, <br>de sauvegarder la paix à l’intérieur et l’unité du peuple, <br>d’encourager le bien-être de tous, <br>de développer un ordre social qui favorise l’épanouissement et la sécurité sociale de l’être humain,
+conscient d’être responsable devant Dieu, de l’être humain, de la communauté et du milieu naturel, <br>dans le dessein de préserver la diversité culturelle et régionale du canton et de le renforcer comme État souverain dans la Confédération, <br>de protéger la liberté et le droit dans le cadre d’un ordre démocratique, <br>de sauvegarder la paix à l’intérieur et l’unité du peuple, <br>d’encourager le bien-être de tous, <br>de développer un ordre social qui favorise l’épanouissement et la sécurité sociale de l’être humain,
 
 se donne la Constitution suivante:
 
@@ -27,9 +27,9 @@ se donne la Constitution suivante:
 
 ## I. Généralités
 
-###### Art. 1 Le canton en tant qu’Etat membre de la Confédération
+###### Art. 1 Le canton en tant qu’État membre de la Confédération
 
-<sup>1</sup> Le canton de Soleure est un Etat souverain, membre de la Confédération suisse.
+<sup>1</sup> Le canton de Soleure est un État souverain, membre de la Confédération suisse.
 
 <sup>2</sup> Il participe activement à l’organisation de la Confédération et accomplit les tâches que lui attribuent la Constitution et la loi.
 
@@ -53,7 +53,7 @@ Le pouvoir réside dans l’ensemble du peuple. Il est exercé par les citoyens 
 
 <sup>1</sup> Celui qui assume des tâches publiques est lié par la Constitution et par la loi. Il agit exclusivement dans l’intérêt public et respecte, dans tous les domaines, les principes de l’égalité de traitement et de la proportionnalité.
 
-<sup>2</sup> Les organes de l’Etat et les particuliers se comportent les uns envers les autres selon les règles de la bonne foi.
+<sup>2</sup> Les organes de l’État et les particuliers se comportent les uns envers les autres selon les règles de la bonne foi.
 
 ## II. Droits fondamentaux
 
@@ -61,7 +61,7 @@ Le pouvoir réside dans l’ensemble du peuple. Il est exercé par les citoyens 
 
 La dignité humaine est inviolable.
 
-###### Art. 7 Egalité
+###### Art. 7 Égalité
 
 Les hommes et les femmes sont tous égaux devant la loi.
 
@@ -199,7 +199,7 @@ Chacun doit remplir les devoirs que lui impose l’ordre juridique.
 
 Chacun a le droit d’adresser des pétitions et des requêtes aux autorités. L’autorité compétente est tenue de donner une réponse motivée dans un délai raisonnable, mais au plus tard dans le délai d’une année.
 
-## IV. Elections populaires et révocation
+## IV. Élections populaires et révocation
 
 ###### Art. 27 Compétence
 
@@ -208,11 +208,11 @@ Le peuple élit:
 - a.
   dans les organes de la Confédération:
   - 1. les membres du Conseil national,
-  - 2. les membres du Conseil des Etats;
+  - 2. les membres du Conseil des États;
 - b.
   dans des organes du canton:
   - 1. les membres du Grand Conseil,
-  - 2. les membres du Conseil d’Etat;
+  - 2. les membres du Conseil d’État;
 - c.
   dans des organes de district ou d’arrondissement:
   - 1.[^6] les présidents des tribunaux de district,
@@ -227,9 +227,9 @@ Le peuple élit:
 
 ###### Art. 28 Droit de révocation
 
-<sup>1</sup> Le peuple peut en tout temps révoquer le Grand Conseil ou le Conseil d’Etat.
+<sup>1</sup> Le peuple peut en tout temps révoquer le Grand Conseil ou le Conseil d’État.
 
-<sup>2</sup> La votation populaire sur la révocation du Grand Conseil ou du Conseil d’Etat a lieu lorsque, dans un délai de six mois, une telle proposition a recueilli 6000 signatures. La votation populaire doit être organisée au plus tard dans les deux mois qui suivent le dépôt des signatures.
+<sup>2</sup> La votation populaire sur la révocation du Grand Conseil ou du Conseil d’État a lieu lorsque, dans un délai de six mois, une telle proposition a recueilli 6000 signatures. La votation populaire doit être organisée au plus tard dans les deux mois qui suivent le dépôt des signatures.
 
 <sup>3</sup> Lorsque la proposition de révocation est acceptée par le peuple, de nouvelles élections ont lieu dans un délai de quatre mois.
 
@@ -254,7 +254,7 @@ Le peuple a le droit de demander, au moyen d’une initiative:
 
 <sup>1</sup> Un projet rédigé doit expressément être désigné comme initiative constitutionnelle ou comme initiative législative.
 
-<sup>2</sup> Avant le début de la récolte des signatures, toute initiative doit être soumise à l’examen de la Chancellerie d’Etat; son avis ne lie pas les auteurs de l’initiative.
+<sup>2</sup> Avant le début de la récolte des signatures, toute initiative doit être soumise à l’examen de la Chancellerie d’État; son avis ne lie pas les auteurs de l’initiative.
 
 <sup>3</sup> Une initiative aboutit lorsqu’elle est soutenue dans les 18 mois qui suivent la publication officielle de son texte, par 3000 citoyens actifs ou par dix communes politiques. L’initiative en matière d’enveloppe budgétaire est régie par l’art. 33*a.*[^14]
 
@@ -282,7 +282,7 @@ Le Grand Conseil déclare nulle l’initiative populaire qui ne satisfait pas au
 
 ###### Art. 34[^17] Mandat populaire
 
-<sup>1</sup> 100 citoyens actifs ont le droit de soumettre par écrit une proposition au Grand Conseil portant sur des questions de planification politique, de législation ou sur d’autres thèmes qui peuvent faire l’objet d’un mandat du Grand Conseil au Conseil d’Etat.
+<sup>1</sup> 100 citoyens actifs ont le droit de soumettre par écrit une proposition au Grand Conseil portant sur des questions de planification politique, de législation ou sur d’autres thèmes qui peuvent faire l’objet d’un mandat du Grand Conseil au Conseil d’État.
 
 <sup>2</sup> La loi règle les détails.
 
@@ -302,7 +302,7 @@ Sont obligatoirement soumis au vote du peuple:
 - f. les initiatives constitutionnelles et législatives présentées sous forme de projet rédigé et les contreprojets qui leur sont opposés;
 - g. les initiatives conçues en termes généraux auxquelles le Grand Conseil n’entend pas donner suite;
 - h. les initiatives cantonales prévues à l’art. 29, al. 1, let. d, et les initiatives demandant qu’un arrêté soit pris par le Grand Conseil, lorsque ce dernier ne les approuve pas;
-- i. les initiatives demandant la révocation du Grand Conseil ou du Conseil d’Etat;
+- i. les initiatives demandant la révocation du Grand Conseil ou du Conseil d’État;
 - k. les décisions que le Grand Conseil souhaite lui-même soumettre au vote du peuple;
 - l. les autres décisions que la loi prescrit de soumettre au vote du peuple.
 
@@ -356,7 +356,7 @@ Sont exclus de la votation populaire facultative les arrêtés du Grand Conseil 
 
 <sup>1</sup> Le législateur ne peut pas déléguer à d’autres organes la compétence d’édicter des dispositions fondamentales ou importantes.
 
-<sup>2</sup> Le Grand Conseil ou, exceptionnellement, le Conseil d’Etat peut être habilité par la loi à statuer définitivement sur des dépenses. La loi doit fixer le montant maximum des dépenses nouvelles et uniques sur lesquelles porte la délégation financière.
+<sup>2</sup> Le Grand Conseil ou, exceptionnellement, le Conseil d’État peut être habilité par la loi à statuer définitivement sur des dépenses. La loi doit fixer le montant maximum des dépenses nouvelles et uniques sur lesquelles porte la délégation financière.
 
 # Section 3 Structure du canton
 
@@ -368,13 +368,13 @@ Sont exclus de la votation populaire facultative les arrêtés du Grand Conseil 
 
 <sup>2</sup> Les modifications du territoire cantonal doivent faire l’objet d’une votation populaire.
 
-<sup>3</sup> Les rectifications de frontière doivent être approuvées par le Conseil d’Etat.
+<sup>3</sup> Les rectifications de frontière doivent être approuvées par le Conseil d’État.
 
 ###### Art. 42 Chef-lieu
 
 <sup>1</sup> Le chef-lieu du canton est Soleure.
 
-<sup>2</sup> Le Grand Conseil, le Conseil d’Etat et les tribunaux supérieurs du canton ont leur siège à Soleure.
+<sup>2</sup> Le Grand Conseil, le Conseil d’État et les tribunaux supérieurs du canton ont leur siège à Soleure.
 
 ## II. Districts, arrondissements, cercles électoraux
 
@@ -412,7 +412,7 @@ Le territoire du canton se compose des cinq districts suivants, chaque district 
 
 ###### Art. 46 Impôts communaux
 
-<sup>1</sup> Sur la base de la taxation concernant l’impôt d’Etat, les communes politiques perçoivent des impôts sur le revenu et la fortune des personnes physiques, ainsi que sur le bénéfice et le capital des personnes morales.
+<sup>1</sup> Sur la base de la taxation concernant l’impôt d’État, les communes politiques perçoivent des impôts sur le revenu et la fortune des personnes physiques, ainsi que sur le bénéfice et le capital des personnes morales.
 
 <sup>2</sup> Dans la mesure où la loi le permet, les communes politiques peuvent percevoir d’autres contributions.
 
@@ -422,7 +422,7 @@ Le territoire du canton se compose des cinq districts suivants, chaque district 
 
 <sup>1</sup> La constitution, la fusion ou la dissolution de communes politiques, de communes bourgeoises et de paroisses ainsi que la modification de leur effectif ou de leur territoire doivent être approuvées par les communes ou paroisses concernées et par le Grand Conseil.
 
-<sup>2</sup> Les communes ou paroisses concernées peuvent décider des rectifications de limites qui n’entraînent aucune modification importante de leur territoire; de telles rectifications peuvent être entreprises par le Conseil d’Etat lorsqu’il existe des motifs impérieux et qu’une de ces communes ou paroisses lui en fait la demande. Un recours contre la décision du Conseil d’Etat peut être formé devant le Grand Conseil par les communes ou paroisses concernées.
+<sup>2</sup> Les communes ou paroisses concernées peuvent décider des rectifications de limites qui n’entraînent aucune modification importante de leur territoire; de telles rectifications peuvent être entreprises par le Conseil d’État lorsqu’il existe des motifs impérieux et qu’une de ces communes ou paroisses lui en fait la demande. Un recours contre la décision du Conseil d’État peut être formé devant le Grand Conseil par les communes ou paroisses concernées.
 
 ###### Art. 48 Collaboration, syndicats de communes
 
@@ -455,16 +455,16 @@ La commune bourgeoise se compose de toutes les personnes qui possèdent le droit
 La commune bourgeoise a en particulier les tâches suivantes:
 
 - a. l’octroi du droit de cité communal;
-- b.[^28] ...
+- b.[^28] …
 - c. l’administration de son patrimoine;
 - d. l’exploitation respectueuse de la nature de ses forêts et de ses «Allmenden», de même que leur entretien à des fins de délassement;
 - e. le développement du bien-être socio-culturel dans la mesure de ses moyens.
 
-# Section 4 Etat et Eglise
+# Section 4 État et Église
 
 ###### Art. 53 Principe
 
-<sup>1</sup> L’Eglise catholique romaine, l’Eglise réformée évangélique et l’Eglise catholique chrétienne sont reconnues en tant que corporations de droit public.
+<sup>1</sup> L’Église catholique romaine, l’Église réformée évangélique et l’Église catholique chrétienne sont reconnues en tant que corporations de droit public.
 
 <sup>2</sup> Le Grand Conseil peut reconnaître d’autres communautés religieuses durables comme étant de droit public.
 
@@ -486,11 +486,11 @@ La commune bourgeoise a en particulier les tâches suivantes:
 
 <sup>1</sup> Les synodes veillent aux intérêts généraux de leur communauté religieuse et règlent les affaires communes des paroisses.
 
-<sup>2</sup> Leurs statuts doivent être approuvés par le Conseil d’Etat.
+<sup>2</sup> Leurs statuts doivent être approuvés par le Conseil d’État.
 
 ###### Art. 57 Rapports avec le canton
 
-<sup>1</sup> Le canton exerce la surveillance sur les paroisses et la haute surveillance sur les synodes. L’autonomie interne des Eglises est garantie.
+<sup>1</sup> Le canton exerce la surveillance sur les paroisses et la haute surveillance sur les synodes. L’autonomie interne des Églises est garantie.
 
 <sup>2</sup> La législation de même que les traités internationaux et les concordats sont réservés.
 
@@ -500,17 +500,17 @@ La commune bourgeoise a en particulier les tâches suivantes:
 
 ###### Art. 58 Séparation des pouvoirs
 
-<sup>1</sup> Le Grand Conseil, le Conseil d’Etat et les tribunaux accomplissent leurs tâches selon le principe de la séparation des pouvoirs. Aucune de ces autorités ne peut empiéter sur le domaine de compétences que la Constitution ou la loi réservent aux autres.
+<sup>1</sup> Le Grand Conseil, le Conseil d’État et les tribunaux accomplissent leurs tâches selon le principe de la séparation des pouvoirs. Aucune de ces autorités ne peut empiéter sur le domaine de compétences que la Constitution ou la loi réservent aux autres.
 
-<sup>2</sup> Nul ne peut être en même temps membre du Grand Conseil et du Conseil d’Etat ou membre de l’une de ces autorités et du Tribunal cantonal.
+<sup>2</sup> Nul ne peut être en même temps membre du Grand Conseil et du Conseil d’État ou membre de l’une de ces autorités et du Tribunal cantonal.
 
 <sup>3</sup> Les fonctionnaires et employés de l’administration cantonale, des tribunaux et des établissements cantonaux chargés de tâches administratives, ainsi que les fonctionnaires exerçant des fonctions dirigeantes dans d’autres établissements cantonaux ne peuvent être membres du Grand Conseil.
 
 <sup>4</sup> Ne peuvent pas non plus être membres du Grand Conseil les membres à titre accessoire et les membres suppléants des tribunaux cantonaux qui sont soumis à la surveillance directe du Grand Conseil.[^29]
 
-###### Art. 59 Eligibilité
+###### Art. 59 Éligibilité
 
-<sup>1</sup> Toutes les personnes ayant le droit de vote dans le canton sont éligibles au Grand Conseil, au Conseil d’Etat et dans les tribunaux, dans la mesure où la loi n’impose pas de conditions supplémentaires.
+<sup>1</sup> Toutes les personnes ayant le droit de vote dans le canton sont éligibles au Grand Conseil, au Conseil d’État et dans les tribunaux, dans la mesure où la loi n’impose pas de conditions supplémentaires.
 
 <sup>2</sup> La loi règle les conditions d’éligibilité des autres membres des autorités et des fonctionnaires.
 
@@ -530,7 +530,7 @@ Lors de leur entrée en fonction, les membres des autorités et les fonctionnair
 
 ###### Art. 63 Publicité
 
-<sup>1</sup> Les délibérations du Grand Conseil et du Conseil d’Etat sont publiques pour autant que des intérêts privés ou publics légitimes ne s’y opposent pas.
+<sup>1</sup> Les délibérations du Grand Conseil et du Conseil d’État sont publiques pour autant que des intérêts privés ou publics légitimes ne s’y opposent pas.
 
 <sup>2</sup> La loi règle le droit de consulter les dossiers officiels.
 
@@ -542,7 +542,7 @@ Lors de leur entrée en fonction, les membres des autorités et les fonctionnair
 
 ###### Art. 65 Immunité
 
-Les membres du Grand Conseil et du Conseil d’Etat n’encourent juridiquement aucune responsabilité du fait de leurs déclarations devant le Grand Conseil ou dans ses commissions. Le Grand Conseil peut cependant avec l’agrément de deux tiers des membres présents, lever cette immunité lorsqu’il en est fait un usage manifestement abusif.
+Les membres du Grand Conseil et du Conseil d’État n’encourent juridiquement aucune responsabilité du fait de leurs déclarations devant le Grand Conseil ou dans ses commissions. Le Grand Conseil peut cependant avec l’agrément de deux tiers des membres présents, lever cette immunité lorsqu’il en est fait un usage manifestement abusif.
 
 ## II. Le Grand Conseil
 
@@ -550,7 +550,7 @@ Les membres du Grand Conseil et du Conseil d’Etat n’encourent juridiquement 
 
 Le Grand Conseil est l’autorité législative et la plus haute autorité de surveillance du canton. Il se compose de 100 membres.[^31]
 
-###### Art. 67 Election et répartition des sièges
+###### Art. 67 Élection et répartition des sièges
 
 <sup>1</sup> Le Grand Conseil est élu selon le système proportionnel.
 
@@ -564,29 +564,29 @@ Le Grand Conseil est l’autorité législative et la plus haute autorité de su
 
 ###### Art. 69 Organisation et procédure
 
-La loi règle les grandes lignes de l’organisation du Grand Conseil ainsi que de ses rapports avec le Conseil d’Etat et les tribunaux supérieurs du canton.
+La loi règle les grandes lignes de l’organisation du Grand Conseil ainsi que de ses rapports avec le Conseil d’État et les tribunaux supérieurs du canton.
 
-###### Art. 70 Rapports avec le Conseil d’Etat[^33]
+###### Art. 70 Rapports avec le Conseil d’État[^33]
 
-<sup>1</sup> Le Grand Conseil peut donner des mandats au Conseil d’Etat. Dans son propre domaine de compétences, le Conseil d’Etat peut s’écarter du mandat dans des cas justifiés.[^34]
+<sup>1</sup> Le Grand Conseil peut donner des mandats au Conseil d’État. Dans son propre domaine de compétences, le Conseil d’État peut s’écarter du mandat dans des cas justifiés.[^34]
 
-<sup>2</sup> Les membres du Conseil d’Etat participent aux séances du Grand Conseil; ils ont voix consultative et peuvent présenter des propositions concernant les affaires en délibération.
+<sup>2</sup> Les membres du Conseil d’État participent aux séances du Grand Conseil; ils ont voix consultative et peuvent présenter des propositions concernant les affaires en délibération.
 
 ###### Art. 70<sup>bis</sup>[^35] Participation du président de la Cour suprême
 
-Le président de la Cour suprême participe aux séances du Conseil d’Etat consacrées au budget, aux comptes et au rapport d’activité des tribunaux; il dispose d’une voix consultative et peut faire des propositions.
+Le président de la Cour suprême participe aux séances du Conseil d’État consacrées au budget, aux comptes et au rapport d’activité des tribunaux; il dispose d’une voix consultative et peut faire des propositions.
 
 ###### Art. 71 Législation
 
 <sup>1</sup> Le Grand Conseil édicte toutes les dispositions fondamentales et importantes sous forme de loi. Il peut participer à la préparation des lois.
 
-<sup>2</sup> Sous réserve de l’al. 1, il édicte sous forme d’ordonnance les dispositions d’exécution relatives aux lois fédérales et aux arrêtés fédéraux. Dans des cas déterminés, il peut déléguer cette compétence au Conseil d’Etat.
+<sup>2</sup> Sous réserve de l’al. 1, il édicte sous forme d’ordonnance les dispositions d’exécution relatives aux lois fédérales et aux arrêtés fédéraux. Dans des cas déterminés, il peut déléguer cette compétence au Conseil d’État.
 
 <sup>3</sup> Le Grand Conseil peut déposer une initiative parlementaire portant sur l’objet d’un mandat ou d’un arrêté de planification qui n’ont pas été exécutés. La loi règle les détails.[^36]
 
 ###### Art. 72 Traités internationaux et concordats
 
-<sup>1</sup> Sous réserve des droits populaires, le Grand Conseil approuve les traités internationaux et les concordats, à moins que le Conseil d’Etat ne soit autorisé par la loi à les conclure définitivement.
+<sup>1</sup> Sous réserve des droits populaires, le Grand Conseil approuve les traités internationaux et les concordats, à moins que le Conseil d’État ne soit autorisé par la loi à les conclure définitivement.
 
 <sup>2</sup> Le Grand Conseil peut participer à la préparation de traités et de concordats importants qui doivent être soumis à son approbation.
 
@@ -594,7 +594,7 @@ Le président de la Cour suprême participe aux séances du Conseil d’Etat con
 
 <sup>1</sup> Le Grand Conseil traite le programme de la législature, le plan intégré des tâches et des finances ainsi que d’autres plans fondamentaux dans des domaines de tâches spécifiques et il en prend connaissance.
 
-<sup>2</sup> En adoptant l’arrêté de planification, le Grand Conseil charge le Conseil d’Etat d’accomplir une tâche étatique dans une direction déterminée.
+<sup>2</sup> En adoptant l’arrêté de planification, le Grand Conseil charge le Conseil d’État d’accomplir une tâche étatique dans une direction déterminée.
 
 ###### Art. 74 Gestion des prestations et des finances[^38]
 
@@ -610,13 +610,13 @@ Le Grand Conseil:
 
 <sup>3</sup> La loi peut déléguer l’autorisation provisoire d’engager une dépense qui ne souffre aucun retard à la commission des finances. L’autorisation est soumise à l’approbation du Grand Conseil.[^42]
 
-###### Art. 75 Elections
+###### Art. 75 Élections
 
 <sup>1</sup>
 
 Le Grand Conseil désigne:
 
-- a. le chancelier d’Etat ou son suppléant;
+- a. le chancelier d’État ou son suppléant;
 - b. les juges et les suppléants des tribunaux, dans la mesure où la constitution ou la loi ne confie pas leur élection au peuple;
 - c.[^43] le procureur principal et son suppléant;
 - d.[^44] les procureurs;
@@ -634,45 +634,45 @@ Le Grand Conseil:
 - a. exerce la haute surveillance sur toutes les autorités et tous les organes assumant des tâches cantonales;
 - b. peut adjoindre de façon permanente aux départements des commissions d’experts consultatives;
 - c.[^46] …
-- d. exerce le droit d’amnistie et, dans la mesure ou la loi ne l’attribue pas au Conseil d’Etat, le droit de grâce;
+- d. exerce le droit d’amnistie et, dans la mesure ou la loi ne l’attribue pas au Conseil d’État, le droit de grâce;
 - e. statue sur les recours et les pétitions dans les limites de ses attributions;
 - f. tranche les conflits de compétences, dans la mesure où cette tâche ne relève pas d’un tribunal;
 - g. exerce les droits de participation que la Constitution fédérale accorde aux cantons (art. 86, 89, 89<sup>bis</sup> et 93 cst.[^47]);
-- h. peut se prononcer sur les avis que le Conseil d’Etat dresse aux autorités fédérales.
+- h. peut se prononcer sur les avis que le Conseil d’État dresse aux autorités fédérales.
 
 <sup>2</sup> La loi peut conférer d’autres attributions au Grand Conseil.
 
 <sup>3</sup> La législation attribue au Grand Conseil la compétence d’octroyer les concessions importantes.
 
-## III. Conseil d’Etat et administration
+## III. Conseil d’État et administration
 
 ###### Art. 77 Rôle
 
-<sup>1</sup> Le Conseil d’Etat est l’autorité directoriale et la plus haute autorité exécutive du canton.
+<sup>1</sup> Le Conseil d’État est l’autorité directoriale et la plus haute autorité exécutive du canton.
 
-<sup>2</sup> Le Conseil d’Etat se compose de cinq membres et remplit ses tâches collégialement
+<sup>2</sup> Le Conseil d’État se compose de cinq membres et remplit ses tâches collégialement
 
 <sup>3</sup> Il choisit en son sein le «Landammann» et son suppléant pour la durée d’une année.
 
 ###### Art. 78 Tâches gouvernementales
 
-<sup>1</sup> Le Conseil d’Etat détermine, sous réserve des droits populaires et des compétences du Grand Conseil, les buts et les moyens principaux de l’action de l’Etat. Il planifie et coordonne les activités de l’Etat.
+<sup>1</sup> Le Conseil d’État détermine, sous réserve des droits populaires et des compétences du Grand Conseil, les buts et les moyens principaux de l’action de l’État. Il planifie et coordonne les activités de l’État.
 
-<sup>2</sup> Il élabore au début de chaque période législative un programme de la législature et un plan intégré des tâches et des finances.[^48] A la fin de la législature, il fait rapport au Grand Conseil sur leur réalisation.
+<sup>2</sup> Il élabore au début de chaque période législative un programme de la législature et un plan intégré des tâches et des finances.[^48] À la fin de la législature, il fait rapport au Grand Conseil sur leur réalisation.
 
 ###### Art. 79 Législation
 
-<sup>1</sup> Le Conseil d’Etat dirige la procédure préparatoire d’élaboration des textes constitutionnels et législatifs. Le Grand Conseil peut prévoir des exceptions dans certains cas.
+<sup>1</sup> Le Conseil d’État dirige la procédure préparatoire d’élaboration des textes constitutionnels et législatifs. Le Grand Conseil peut prévoir des exceptions dans certains cas.
 
-<sup>2</sup> Le Conseil d’Etat édicte des ordonnances sur la base et dans les limites des lois, des traités internationaux et des concordats.
+<sup>2</sup> Le Conseil d’État édicte des ordonnances sur la base et dans les limites des lois, des traités internationaux et des concordats.
 
-<sup>3</sup> 17 députés au Grand Conseil peuvent, dans un délai de 60 jours, faire opposition à une ordonnance ou à une modification d’ordonnance décidées par le Conseil d’Etat. Lorsqu’une telle opposition est confirmée par la majorité des députés présents au Grand Conseil, le projet est renvoyé au Conseil d’Etat. Le règlement du Grand Conseil fixe les détails de la procédure.[^49]
+<sup>3</sup> 17 députés au Grand Conseil peuvent, dans un délai de 60 jours, faire opposition à une ordonnance ou à une modification d’ordonnance décidées par le Conseil d’État. Lorsqu’une telle opposition est confirmée par la majorité des députés présents au Grand Conseil, le projet est renvoyé au Conseil d’État. Le règlement du Grand Conseil fixe les détails de la procédure.[^49]
 
-<sup>4</sup> Le Conseil d’Etat peut en outre édicter des ordonnances pour prévenir ou faire cesser des troubles actuels ou imminents de l’ordre ou de la sécurité publics ou pour faire face à des situations de nécessité. De telles ordonnances doivent être soumises immédiatement à l’approbation du Grand Conseil. Elles cessent d’avoir effet au plus tard une année après être entrées en vigueur.
+<sup>4</sup> Le Conseil d’État peut en outre édicter des ordonnances pour prévenir ou faire cesser des troubles actuels ou imminents de l’ordre ou de la sécurité publics ou pour faire face à des situations de nécessité. De telles ordonnances doivent être soumises immédiatement à l’approbation du Grand Conseil. Elles cessent d’avoir effet au plus tard une année après être entrées en vigueur.
 
 ###### Art. 80 Compétences financières
 
-<sup>1</sup> Le Conseil d’Etat est autorisé à décider des dépenses nouvelles et uniques jusqu’à un montant de 250 000 francs et des dépenses se répétant annuellement jusqu’à un montant de 50 000 francs.[^50]
+<sup>1</sup> Le Conseil d’État est autorisé à décider des dépenses nouvelles et uniques jusqu’à un montant de 250 000 francs et des dépenses se répétant annuellement jusqu’à un montant de 50 000 francs.[^50]
 
 <sup>2</sup> Il peut contracter et renouveler des emprunts.
 
@@ -680,7 +680,7 @@ Le Grand Conseil:
 
 ###### Art. 81 Direction de l’administration
 
-<sup>1</sup> Le Conseil d’Etat détermine, conformément à la Constitution et à la loi, l’organisation judicieuse de l’administration. Il veille à assurer un service public conforme au droit et axé sur l’efficacité.[^51]
+<sup>1</sup> Le Conseil d’État détermine, conformément à la Constitution et à la loi, l’organisation judicieuse de l’administration. Il veille à assurer un service public conforme au droit et axé sur l’efficacité.[^51]
 
 <sup>2</sup> Il statue dans la mesure prévue par la loi sur les recours administratifs. L’art. 88, al. 3, est applicable par analogie.
 
@@ -688,7 +688,7 @@ Le Grand Conseil:
 
 <sup>1</sup>
 
-Le Conseil d’Etat:
+Le Conseil d’État:
 
 - a. maintient l’ordre et la sécurité publics;
 - b. représente le canton à l’intérieur et à l’extérieur;
@@ -697,17 +697,17 @@ Le Conseil d’Etat:
 - e. procède aux élections ou nominations, dans la mesure où celles-ci ne sont pas de la compétence d’autres organes;
 - f.[^52] accorde le droit de cité cantonal.
 
-<sup>2</sup> La loi peut conférer d’autres attributions au Conseil d’Etat.
+<sup>2</sup> La loi peut conférer d’autres attributions au Conseil d’État.
 
-###### Art. 83 Chancellerie d’Etat
+###### Art. 83 Chancellerie d’État
 
-La Chancellerie d’Etat est le service général de coordination du Conseil d’Etat et du Grand Conseil.
+La Chancellerie d’État est le service général de coordination du Conseil d’État et du Grand Conseil.
 
 ###### Art. 84 Administration cantonale
 
 <sup>1</sup> L’administration cantonale est subdivisée en départements qui, dans les limites de leurs compétences, règlent les questions administratives de manière indépendante.
 
-<sup>2</sup> Chacun des membres du Conseil d’Etat est à la tête d’un ou de plusieurs départements.
+<sup>2</sup> Chacun des membres du Conseil d’État est à la tête d’un ou de plusieurs départements.
 
 <sup>3</sup> Toute décision d’un département peut faire l’objet d’un recours devant le Tribunal administratif, pour autant que la loi ne reconnaisse pas la compétence d’une autre autorité ou qu’elle n’habilite pas le département à statuer définitivement sur le recours.
 
@@ -721,14 +721,14 @@ Dans la mesure fixée par la loi, le canton peut:
 - b. participer, pour remplir ses tâches, à des entreprises d’économie mixte;
 - c. déléguer des tâches administratives à des unités administratives autonomes, à des organisations intercantonales ou intercommunales, à des entreprises d’économie mixte ou, exceptionnellement, à des privés ou à des organisations de droit privé.
 
-<sup>2</sup> La protection juridique des citoyens et la surveillance par le Conseil d’Etat doivent être garanties. La loi prévoit une participation appropriée du Grand Conseil.
+<sup>2</sup> La protection juridique des citoyens et la surveillance par le Conseil d’État doivent être garanties. La loi prévoit une participation appropriée du Grand Conseil.
 
 ###### Art. 86 Organisation et procédure
 
 La loi règle:
 
-- a. les fondements de l’organisation du Conseil d’Etat et des départements;
-- b.[^53] les grandes lignes du droit régissant les rapports de service du personnel de l’Etat;
+- a. les fondements de l’organisation du Conseil d’État et des départements;
+- b.[^53] les grandes lignes du droit régissant les rapports de service du personnel de l’État;
 - c. la procédure et la justice administratives.
 
 ## IV. Les tribunaux
@@ -798,7 +798,7 @@ La juridiction administrative est exercée par:
 
 <sup>3</sup> La loi règle les principes de l’organisation et de la procédure de l’administration judiciaire.
 
-# Section 6 Tâches de l’Etat
+# Section 6 Tâches de l’État
 
 ## I. Sécurité publique
 
@@ -810,7 +810,7 @@ Le canton et les communes politiques garantissent l’ordre et la sécurité pub
 
 <sup>1</sup> Le canton et les communes politiques prennent des mesures en vue de protéger la population en cas de catastrophes ou d’événements liés à la guerre.
 
-<sup>2</sup> A cet effet, la loi peut accorder au Grand Conseil et au Conseil d’Etat des pouvoirs dérogeant, pour une période limitée, aux prescriptions constitutionnelles relatives à la répartition des compétences.
+<sup>2</sup> À cet effet, la loi peut accorder au Grand Conseil et au Conseil d’État des pouvoirs dérogeant, pour une période limitée, aux prescriptions constitutionnelles relatives à la répartition des compétences.
 
 ## II. Sécurité sociale
 
@@ -824,7 +824,7 @@ Pour compléter l’initiative et la responsabilité privées, le canton réalis
 
 <sup>2</sup> Ils peuvent créer ou soutenir des institutions de prévoyance et d’assistance. Ils encouragent les mesures que prennent les intéressés eux-mêmes pour se sortir d’affaire.
 
-###### Art. 96 Etrangers
+###### Art. 96 Étrangers
 
 Le canton et les communes favorisent, en collaboration avec les organisations privées, le bien-être et l’intégration des étrangers.
 
@@ -892,11 +892,13 @@ Le canton peut édicter une loi sur les médias qui doit promouvoir les particul
 
 <sup>3</sup> La fréquentation de l’école est obligatoire durant la période fixée par la loi.
 
-###### Art. 105 Ecoles publiques
+###### Art. 105 Écoles publiques
 
-<sup>1</sup> Les communes politiques créent et gèrent les écoles primaires, à l’exception des écoles de pédagogie curative; les écoles enfantines font partie des écoles primaires. Le canton participe aux coûts.[^64]
+<sup>1</sup> Les communes politiques créent et gèrent les écoles primaires; les écoles enfantines font partie des écoles primaires.[^64] Le canton participe aux coûts.[^65]
 
-<sup>2</sup> Le canton crée et gère les écoles de pédagogie curative et les autres écoles publiques.[^65]
+<sup>2</sup> Le canton crée et gère les écoles de pédagogie curative. Il peut gérer d’autre offres au niveau des écoles primaires. La loi règle les détails.[^66]
+
+<sup>2bis</sup> Le canton crée et gère les autres écoles publiques. La loi règle leurs tâches et leur organisation.[^67]
 
 <sup>3</sup> Le canton exerce la surveillance sur toutes les écoles publiques.
 
@@ -904,7 +906,7 @@ Le canton peut édicter une loi sur les médias qui doit promouvoir les particul
 
 <sup>1</sup> Le canton soutient la formation et le perfectionnement professionnels, de même que le recyclage.
 
-<sup>2</sup> A cet effet, il peut créer et gérer les centres de formation nécessaires ou participer à de tels centres.
+<sup>2</sup> À cet effet, il peut créer et gérer les centres de formation nécessaires ou participer à de tels centres.
 
 <sup>3</sup> Le canton et les communes encouragent l’acquisition d’une culture générale par les adolescents, ainsi que la formation des adultes.
 
@@ -914,7 +916,7 @@ Le canton peut édicter une loi sur les médias qui doit promouvoir les particul
 
 <sup>2</sup> Il peut, avec d’autres cantons ou corporations, créer et gérer des établissements de formation.
 
-###### Art. 108 Ecoles privées
+###### Art. 108 Écoles privées
 
 <sup>1</sup> Les écoles privées des degrés primaire et secondaire, les écoles professionnelles privées et les institutions privées du degré universitaire sont sujettes à autorisation et soumises à la surveillance du canton.
 
@@ -930,7 +932,7 @@ Le canton supprime ou réduit les barrières d’ordre économique, géographiqu
 
 Le canton accorde des subsides de formation.
 
-###### Art. 111[^66]
+###### Art. 111[^68]
 
 ###### Art. 112 Instruction civique
 
@@ -960,7 +962,7 @@ Le canton et les communes protègent et conservent l’espace vital de la faune 
 
 Le canton et les communes assurent un approvisionnement en eau qui satisfasse les besoins régionaux.
 
-###### Art. 117[^67] Approvisionnement en énergie
+###### Art. 117[^69] Approvisionnement en énergie
 
 <sup>1</sup> Le canton et les communes peuvent prendre des mesures pour assurer un approvisionnement énergétique propre à promouvoir l’économie, respectueux de l’environnement, sûr et géré selon des principes économiques.
 
@@ -984,7 +986,7 @@ Le canton réglemente les constructions en vue de protéger l’homme et l’env
 
 <sup>3</sup> Ils veillent à ce que le système des transports ménage l’environnement et soit économiquement le plus favorable possible.
 
-## VII. Economie
+## VII. Économie
 
 ###### Art. 121 Buts de la politique économique cantonale
 
@@ -996,7 +998,7 @@ Le canton réglemente les constructions en vue de protéger l’homme et l’env
 
 <sup>4</sup> Le canton aligne celles de ses activités qui ont une importance économique sur les buts de la politique économique et sociale cantonale.
 
-<sup>5</sup> Le canton prend des mesures pour limiter autant que possible la densité de la réglementation et la charge administrative auxquelles sont soumises les entreprises, en particulier les petites et moyennes entreprises (PME).[^68]
+<sup>5</sup> Le canton prend des mesures pour limiter autant que possible la densité de la réglementation et la charge administrative auxquelles sont soumises les entreprises, en particulier les petites et moyennes entreprises (PME).[^70]
 
 ###### Art. 122 Agriculture
 
@@ -1004,7 +1006,7 @@ Le canton réglemente les constructions en vue de protéger l’homme et l’env
 
 <sup>2</sup> Il encourage le maintien et le développement des exploitations familiales indépendantes.
 
-###### Art. 123 Economie forestière
+###### Art. 123 Économie forestière
 
 <sup>1</sup> Le canton exerce la surveillance sur toutes les forêts.
 
@@ -1026,7 +1028,7 @@ Le canton exerce la souveraineté sur les choses publiques. Il établit en parti
 
 <sup>2</sup> Les régales assurent au canton le droit exclusif à l’activité et à l’exploitation économiques. Il peut exercer lui-même ces droits ou les transférer à des tiers.
 
-###### Art. 127[^69]
+###### Art. 127[^71]
 
 ###### Art. 128 Prescriptions de police économique
 
@@ -1034,7 +1036,7 @@ Le canton et les communes politiques peuvent édicter des prescriptions afin d�
 
 # Section 7 Régime financier
 
-###### Art. 129 Utilisation du patrimoine de l’Etat
+###### Art. 129 Utilisation du patrimoine de l’État
 
 <sup>1</sup> Le canton utilise et gère le patrimoine administratif de façon économique et conforme à sa destination.
 
@@ -1079,7 +1081,7 @@ Le canton peut percevoir les impôts suivants:
 - i. la taxe sur les bateaux;
 - k. l’impôt sur les donations;
 - l. la taxe sur les chiens;
-- m.[^70] l’impôt sur la restauration classique, rapide et à emporter, sur l’hôtellerie, sur la vente d’alcool et sur le commerce du sexe.
+- m.[^72] l’impôt sur la restauration classique, rapide et à emporter, sur l’hôtellerie, sur la vente d’alcool et sur le commerce du sexe.
 
 <sup>2</sup> Les impôts affectés à des dépenses déterminées ne peuvent être prélevés qu’aussi longtemps qu’ils sont nécessaires.
 
@@ -1087,9 +1089,9 @@ Le canton peut percevoir les impôts suivants:
 
 ###### Art. 133 Principes régissant la perception des impôts
 
-<sup>1</sup> Tous les contribuables sont tenus de participer aux dépenses du canton en proportion de leurs moyens. Les revenus extraordinaires et non périodiques peuvent être imposés séparément.[^71] Il convient de préserver la volonté d’entreprendre chez l’individu et le dynamisme de l’économie.
+<sup>1</sup> Tous les contribuables sont tenus de participer aux dépenses du canton en proportion de leurs moyens. Les revenus extraordinaires et non périodiques peuvent être imposés séparément.[^73] Il convient de préserver la volonté d’entreprendre chez l’individu et le dynamisme de l’économie.
 
-<sup>2</sup> Les impôts des personnes physiques doivent être calculés de façon à qu’aucune charge supplémentaire importante ne soit entraînée par le mariage; les allégements fiscaux selon l’art. 134 sont réservés.[^72]
+<sup>2</sup> Les impôts des personnes physiques doivent être calculés de façon à qu’aucune charge supplémentaire importante ne soit entraînée par le mariage; les allégements fiscaux selon l’art. 134 sont réservés.[^74]
 
 <sup>3</sup> Le principe de la progressivité doit être équitablement appliqué lors de l’imposition du revenu et de la fortune. Ce principe peut aussi être appliqué à d’autres formes d’impôt. La progression à froid doit être périodiquement compensée.
 
@@ -1156,7 +1158,7 @@ La présente Constitution entre en vigueur le 1<sup>er</sup> janvier 1988.
 
 ###### Art. 141 Abrogation de dispositions en vigueur
 
-<sup>1</sup> La Constitution du canton de Soleure, du 23 octobre 1887[^73], est abrogée. Ses art. 24, 26, 27 et 28 demeurent toutefois en vigueur jusqu’au renouvellement complet du Grand Conseil, soit au plus tard jusqu’en 1993.
+<sup>1</sup> La Constitution du canton de Soleure, du 23 octobre 1887[^75], est abrogée. Ses art. 24, 26, 27 et 28 demeurent toutefois en vigueur jusqu’au renouvellement complet du Grand Conseil, soit au plus tard jusqu’en 1993.
 
 <sup>2</sup> Les dispositions du droit en vigueur dont le contenu est contraire à la présente Constitution sont abrogées.
 
@@ -1164,9 +1166,9 @@ La présente Constitution entre en vigueur le 1<sup>er</sup> janvier 1988.
 
 <sup>1</sup> Les dispositions qui ont été édictées par une autorité qui n’est plus compétente ou selon une procédure qui n’est plus admise par la présente Constitution restent en vigueur; la modification de telles dispositions s’effectue selon la procédure prévue par la présente Constitution.
 
-<sup>2</sup> Les habilitations qui ont été accordées au Grand Conseil et au Conseil d’Etat en matière de dépenses et qui sont contraires à la présente Constitution, perdent leur validité après cinq ans au plus.
+<sup>2</sup> Les habilitations qui ont été accordées au Grand Conseil et au Conseil d’État en matière de dépenses et qui sont contraires à la présente Constitution, perdent leur validité après cinq ans au plus.
 
-###### Art. 143 Elaboration de nouvelles dispositions
+###### Art. 143 Élaboration de nouvelles dispositions
 
 Si, en vertu de la présente Constitution, de nouvelles dispositions légales doivent être édictées ou si des dispositions actuelles doivent être modifiées, cette tâche doit être exécutée sans retard. Il faut examiner si les dispositions légales actuelles sont conformes aux droits fondamentaux, en particulier au principe de l’égalité de traitement.
 
@@ -1182,7 +1184,7 @@ Les périodes administratives concernant les autorités et les fonctionnaires du
 
 ###### Art. 146 Demandes d’octroi du droit de cité
 
-Les demandes d’octroi du droit de cité présentées par des citoyens suisses et qui sont en suspens lors de l’entrée en vigueur de la présente Constitution sont traitées par le Conseil d’Etat.
+Les demandes d’octroi du droit de cité présentées par des citoyens suisses et qui sont en suspens lors de l’entrée en vigueur de la présente Constitution sont traitées par le Conseil d’État.
 
 ###### Art. 147 Cour criminelle
 
@@ -1199,17 +1201,17 @@ Jusqu’à l’adaptation de la loi sur l’organisation judiciaire, ne peuvent 
 - a. les personnes parentes par le sang ou alliées, en ligne directe ou collatérale, jusqu’au troisième degré y compris;
 - b. les époux, ainsi que les conjoints des frères et sœurs.
 
-###### Art. 149[^74] Privatisation de la Banque cantonale
+###### Art. 149[^76] Privatisation de la Banque cantonale
 
-<sup>1</sup> La Banque cantonale soleuroise est transformée en une société anonyme de droit privé, dont le canton ne peut être qu’un actionnaire minoritaire. Le Conseil d’Etat prend toutes les décisions nécessaires; celles-ci sont définitives.
+<sup>1</sup> La Banque cantonale soleuroise est transformée en une société anonyme de droit privé, dont le canton ne peut être qu’un actionnaire minoritaire. Le Conseil d’État prend toutes les décisions nécessaires; celles-ci sont définitives.
 
-<sup>2</sup> Le Conseil d’Etat peut déléguer certaines décisions au Conseil de banque extraordinaire de la Banque cantonale soleuroise sous réserve de son droit d’approbation.
+<sup>2</sup> Le Conseil d’État peut déléguer certaines décisions au Conseil de banque extraordinaire de la Banque cantonale soleuroise sous réserve de son droit d’approbation.
 
 # Index des matières
 
 Les chiffres renvoient aux articles et divisions d’articles de la constitution
 
-**Action** de l’Etat 5, 18<sup>2</sup>
+**Action** de l’État 5, 18<sup>2</sup>
 
 **Administration**, cantonale 84
 
@@ -1248,7 +1250,7 @@ Les chiffres renvoient aux articles et divisions d’articles de la constitution
 
 **Autonomie des communes** 3, 45<sup>2</sup>
 
-**Autonomie des Eglises** 57<sup>1</sup>
+**Autonomie des Églises** 57<sup>1</sup>
 
 **Autorités cantonales** 58 ss.
 
@@ -1270,7 +1272,7 @@ Canton
 
 - – autorités 58 ss.
 - – collaboration avec d’autres 2<sup>1</sup>, 107
-- – en tant qu’Etat membre de la Confédération 1
+- – en tant qu’État membre de la Confédération 1
 - – territoire du canton 41
 
 **Catastrophes** 93
@@ -1279,7 +1281,7 @@ Canton
 
 **Cercles électoraux** 43
 
-**Chancellerie d’Etat**83
+**Chancellerie d’État**83
 
 **Charge**administrative, limiter la densité 121<sup>5</sup>
 
@@ -1333,7 +1335,7 @@ Communes politiques
 
 **Conciliation** 89
 
-**Conseil d’Etat**
+**Conseil d’État**
 
 - – rôle 77
 - – tâches 78
@@ -1376,7 +1378,7 @@ Constitution
 
 **Cour suprême** 89<sup>1e</sup>, 90<sup>1g</sup>
 
-- – Participation du président aux séances du Conseil d’Etat70<sup>bis</sup>
+- – Participation du président aux séances du Conseil d’État70<sup>bis</sup>
 
 Crise, temps de
 
@@ -1432,7 +1434,7 @@ Dépenses
 
 - – aux étrangers établis aux paroisses 55<sup>3</sup>
 
-**Droit régissant les rapports de service du personnel de l’Etat**86<sup>b</sup>
+**Droit régissant les rapports de service du personnel de l’État**86<sup>b</sup>
 
 Droits fondamentaux
 
@@ -1473,49 +1475,49 @@ Droits fondamentaux
 
 **Eau**, approvisionnement 116
 
-Ecoles
+Écoles
 
 - – facilitation de la fréquentation de l’école 109
 - – privées 108
 - – publiques 105
 - – système scolaire 104
 
-**Ecoles enfantines** 105<sup>1</sup>
+**Écoles enfantines** 105<sup>1</sup>
 
-**Ecoles de péda****gogie curative**105<sup>1 2</sup>
+**Écoles de péda****gogie curative**105<sup>2</sup>
 
-**Economie**
+**Économie**
 
 - – forestière 123
 - – politique 121
 - – police économique 128
 
-**Egalité**5, 7
+**Égalité**5, 7
 
-**Eglise et Etat**53 ss.
+**Église et État**53 ss.
 
-Eglises
+Églises
 
 - – autonomie interne 57<sup>1</sup>
 - – comme corporations de droit public 53
 - – reconnaissance 53<sup>2</sup>
 - – sortie d’une communauté 55<sup>2</sup>
 
-Elections
+Élections
 
 - – populaires 27
 - – par le Grand Conseil 75
 - – droit des étrangers aux paroisses 55<sup>3</sup>
 
-**Eligibilité** 59
+**Éligibilité** 59
 
 **Emploi**, liberté de choisir librement sa profession et son emploi 17<sup>2</sup>
 
 **Emprunts** 131<sup>1d</sup>, 80<sup>2</sup>
 
-**Energie**, approvisionnement 117
+**Énergie**, approvisionnement 117
 
-**Enseignement** v. Formation, Ecoles
+**Enseignement** v. Formation, Écoles
 
 **Entreprises**
 
@@ -1528,16 +1530,16 @@ Elections
 - – principe pollueur-payeur 114<sup>2</sup>
 - – recyclage des déchets 114<sup>4</sup>
 
-**Etablissements** 85<sup>1a</sup>
+**Établissements** 85<sup>1a</sup>
 
-**Etat et Eglise**53 ss.
+**État et Église**53 ss.
 
-- – autonomie interne des Eglises 57<sup>1</sup>
+- – autonomie interne des Églises 57<sup>1</sup>
 - – haute surveillance sur les synodes 57<sup>1</sup>
 - – surveillance sur les paroisses 57<sup>1</sup>
 - – traités internationaux et concordats réservés 57<sup>2</sup>
 
-**Etrangers** 96
+**Étrangers** 96
 
 **Exécution**
 
@@ -1551,9 +1553,9 @@ Elections
 
 Finances
 
-- – bien / patrimoine de l’Etat 129<sup>2</sup>, 80<sup>3</sup>
+- – bien / patrimoine de l’État 129<sup>2</sup>, 80<sup>3</sup>
 - – compétences financières
-  - – du Conseil d’Etat 80
+  - – du Conseil d’État 80
   - – du Grand Conseil 74
 - – initiative en matière d’enveloppe budgétaire 29<sup>1c, 3</sup>, 30<sup>3</sup>, 32<sup>2</sup>, 33a
 - – plan des finances 78<sup>2</sup>, 130<sup>2</sup>
@@ -1576,7 +1578,7 @@ Finances
 Formation
 
 - – droit à une formation 104<sup>2</sup>
-- – écoles v. Ecoles
+- – écoles v. Écoles
 - – formation professionnelle et perfectionnement 106
 - – instruction civique 112
 - – subsides 110
@@ -1599,7 +1601,7 @@ Grand Conseil
 - – indépendance 68<sup>1</sup>
 - – relations d’intérêts 68<sup>2</sup>
 - – organisation et procédure 69
-- – rapports avec le Conseil d’Etat 70
+- – rapports avec le Conseil d’État 70
 - – compétences
   - – législation 71
   - – traités internationaux et concordats 72
@@ -1735,7 +1737,7 @@ Liberté
 
 Ordonnances
 
-- – compétence du Conseil d’Etat 79<sup>2</sup>
+- – compétence du Conseil d’État 79<sup>2</sup>
 - – droit d’ opposition du Grand Conseil 79<sup>3</sup>
 - – loi d’urgence 79<sup>4</sup>
 
@@ -1769,7 +1771,7 @@ Partis, politiques
 - – reconnaissance du rôle 38<sup>1</sup>
 - – soutiens 38<sup>2</sup>
 
-**Patrimoine de l’Etat**, utilisation 129
+**Patrimoine de l’État**, utilisation 129
 
 **Paysage**, protection 115
 
@@ -1800,7 +1802,7 @@ Partis, politiques
 
 **Politique financière,** principes 130
 
-**Pouvoir de l’Etat** 4
+**Pouvoir de l’État** 4
 
 **Présidents des tribunaux de****<br>district** 27 ch. 3, 89<sup>1b</sup>, 90<sup>1e</sup>
 
@@ -1967,7 +1969,7 @@ Tribunaux
 
 **Vote**, droit de 25
 
-[^1]: Texte original allemand.
+[^1]: Le texte original est publié, sous le même chiffre, dans l’édition allemande du présent recueil.
 [^2]: Cette publication se base sur les garanties fédérales publiées dans la FF. Elle peut de ce fait différer temporairement de la publication cantonale. La date de l’état est celle du dernier AF publié dans la FF.
 [^3]: Accepté en votation populaire du 2 déc. 2001, en vigueur depuis le 24 oct. 2002. Garantie de l’Ass. féd. du 23 sept. 2002 (FF 2002 6133 art. 1 ch. 4, 3304).
 [^4]: Accepté en votation populaire du 16 mai 2004, en vigueur depuis le 8 mars 2005. Garantie de l’Ass. féd. du 14 mars 2005 (FF 2005 2209 art. 1 ch. 2, 2004 5287).
@@ -2030,14 +2032,16 @@ Tribunaux
 [^61]: Accepté en votation populaire du 26 sept. 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 5 4149).
 [^62]: Abrogée en votation populaire du 28 nov. 2004, avec effet au 1er août 2005. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 2 2715).
 [^63]: Accepté en votation populaire du 28 nov. 2004, en vigueur depuis le 1er août 2005. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 2 2715).
-[^64]: Accepté en votation populaire du 14 avr. 2013, en vigueur depuis le 1er janv. 2014. Garantie de l’Ass. féd. du 24 sept. 2014 (FF 2014 7615 art. 1 ch. 4 3573).
+[^64]: Acceptée en votation populaire du 15 mai 2022, en vigueur depuis le 1er août 2022. Garantie de l’Ass. féd. du 6 mars 2023 (FF 2023 724 art. 3; 2022 2963).
 [^65]: Accepté en votation populaire du 14 avr. 2013, en vigueur depuis le 1er janv. 2014. Garantie de l’Ass. féd. du 24 sept. 2014 (FF 2014 7615 art. 1 ch. 4 3573).
-[^66]: Abrogé en votation populaire du 26 sept. 2010, avec effet au 1er août 2012. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 5 4149).
-[^67]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juil. 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 3, 2014 8899).
-[^68]: Accepté en votation populaire du 11 mars 2012, en vigueur depuis le 11 mars 2012. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 1 193).
-[^69]: Abrogé en votation populaire du 4 déc. 1994, avec effet au 16 déc. 1994. Garantie de l’Ass. féd. du 14 mars 1996 (FF 1996 I 1307 art. 1 ch. 5, 1995 III 1349).
-[^70]: Cette lettre n’est pas encore en vigueur. Acceptée en votation populaire du 8 mars 2015. Garantie de l’Ass. féd. du 3 mars 2016 (FF 2016 2137 art. 4, 2015 6959).
-[^71]: Nouvelle teneur de la phrase acceptée en votation populaire du 12 juin 1994, en vigueur depuis le 12 mai 1995. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 2 I 957).
-[^72]: Accepté en votation populaire du 25 sept. 1988, en vigueur depuis le 21 juin 1989. Garantie de l’Ass. féd. du 21 juin 1989 (FF 1989 II 882 art. 1 ch. 4 I 545).
-[^73]: Recueil officiel des lois et ordonnances du canton de Soleure [GS 60 47]
-[^74]: Accepté en votation populaire du 4 déc. 1994, en vigueur depuis le 14 mars 1996. Garantie de l’Ass. féd. du 14 mars 1996 (FF 1996 I 1307 art. 1 ch. 5, 1995 III 1349).
+[^66]: Accepté en votation populaire du 15 mai 2022, en vigueur depuis le 1er août 2022. Garantie de l’Ass. féd. du 6 mars 2023 (FF 2023 724 art. 3; 2022 2963).
+[^67]: Accepté en votation populaire du 15 mai 2022, en vigueur depuis le 1er août 2022. Garantie de l’Ass. féd. du 6 mars 2023 (FF 2023 724 art. 3; 2022 2963).
+[^68]: Abrogé en votation populaire du 26 sept. 2010, avec effet au 1er août 2012. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 5 4149).
+[^69]: Accepté en votation populaire du 18 mai 2014, en vigueur depuis le 1er juil. 2015. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 3, 2014 8899).
+[^70]: Accepté en votation populaire du 11 mars 2012, en vigueur depuis le 11 mars 2012. Garantie de l’Ass. féd. du 11 mars 2013 (FF 2013 2337 art. 1 ch. 1 193).
+[^71]: Abrogé en votation populaire du 4 déc. 1994, avec effet au 16 déc. 1994. Garantie de l’Ass. féd. du 14 mars 1996 (FF 1996 I 1307 art. 1 ch. 5, 1995 III 1349).
+[^72]: Cette lettre n’est pas encore en vigueur. Acceptée en votation populaire du 8 mars 2015. Garantie de l’Ass. féd. du 3 mars 2016 (FF 2016 2137 art. 4, 2015 6959).
+[^73]: Nouvelle teneur de la phrase acceptée en votation populaire du 12 juin 1994, en vigueur depuis le 12 mai 1995. Garantie de l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 2 I 957).
+[^74]: Accepté en votation populaire du 25 sept. 1988, en vigueur depuis le 21 juin 1989. Garantie de l’Ass. féd. du 21 juin 1989 (FF 1989 II 882 art. 1 ch. 4 I 545).
+[^75]: Recueil officiel des lois et ordonnances du canton de Soleure [GS 60 47]
+[^76]: Accepté en votation populaire du 4 déc. 1994, en vigueur depuis le 14 mars 1996. Garantie de l’Ass. féd. du 14 mars 1996 (FF 1996 I 1307 art. 1 ch. 5, 1995 III 1349).
