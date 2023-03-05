@@ -4,8 +4,8 @@ sr: "131.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/14_fga"
 title: "Verfassung des Kantons Zürich, vom 27. Februar 2005"
 lang: "de"
-version: "2022-03-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/14_fga/20220316/de/xml/fedlex-data-admin-ch-eli-cc-2006-14_fga-20220316-de-xml-2.xml"
+version: "2023-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/14_fga/20230306/de/xml/fedlex-data-admin-ch-eli-cc-2006-14_fga-20230306-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verfassung <br>des Kantons Zürich
 
-vom 27. Februar 2005 (Stand am 16. März 2022)[^1]
+vom 27. Februar 2005 (Stand am 6. März 2023)[^1]
 
 **Präambel**
 
@@ -1080,6 +1080,16 @@ Kanton und Gemeinden sorgen für eine geordnete Besiedlung, die zweckmässige un
 
 <sup>3</sup> Kanton und Gemeinden können die Anwendung nachhaltiger Technologien fördern.
 
+### Klima
+
+###### Art. 102a[^15]
+
+<sup>1</sup> Kanton und Gemeinden setzen sich für die Begrenzung des Klimawandels und dessen Auswirkungen ein. Sie berücksichtigen dabei die Ziele des Bundes und der für die Schweiz verbindlichen internationalen Abkommen. Insbesondere richten sie ihre Massnahmen darauf aus, die Treibhausgasemissionen bis zur Treibhausgasneutralität zu vermindern.
+
+<sup>2</sup> Sie sorgen dafür, dass dazu geeignete Massnahmen, namentlich in den Bereichen Siedlungsentwicklung, Gebäude, Verkehr, Land- und Forstwirtschaft sowie Industrie und Gewerbe, umgesetzt werden.
+
+<sup>3</sup> Sie können die Entwicklung und Anwendung von Technologien, Materialien und Prozessen fördern, die zum Klimaschutz und zur Anpassung an den Klimawandel beitragen.
+
 ### Natur- und Heimatschutz
 
 ###### Art. 103
@@ -1096,7 +1106,7 @@ Kanton und Gemeinden sorgen für eine geordnete Besiedlung, die zweckmässige un
 
 <sup>2</sup> Der Kanton übt die Hoheit über die Staatsstrassen aus.
 
-<sup>2bis</sup> Der Kanton sorgt für ein leistungsfähiges Staatsstrassennetz für den motorisierten Privatverkehr. Eine Verminderung der Leistungsfähigkeit einzelner Abschnitte ist im umliegenden Strassennetz mindestens auszugleichen.[^15]
+<sup>2bis</sup> Der Kanton sorgt für ein leistungsfähiges Staatsstrassennetz für den motorisierten Privatverkehr. Eine Verminderung der Leistungsfähigkeit einzelner Abschnitte ist im umliegenden Strassennetz mindestens auszugleichen.[^16]
 
 <sup>3</sup> Kanton und Gemeinden fördern den öffentlichen Personenverkehr im ganzen Kantonsgebiet.
 
@@ -1843,6 +1853,8 @@ Kirchen
 - – Wahl der Pfarrer 130 <sup>3d</sup>
 - – weitere Religionsgemeinschaften 131
 
+**K****lima** 102*a*
+
 **Kommissionen**
 
 - – Vertretung beider Geschlechter 40 <sup>2</sup>
@@ -2148,4 +2160,5 @@ Wasser 105
 [^12]: Angenommen in der Volksabstimmung vom 26. Sept. 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 1, 4467).
 [^13]: Angenommen in der Volksabstimmung vom 26. Sept. 2010, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 1, 4467).
 [^14]: Aufgehoben in der Volksabstimmung vom 26. Sept. 2010, mit Wirkung seit 1. Jan. 2011. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 1, 4467).
-[^15]: Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 1. Febr. 2018. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 1, 3725).
+[^15]: Angenommen in der Volksabstimmung vom 15. Mai 2022, in Kraft seit 1. Nov. 2022. Gewährleistungsbeschluss vom 6. März 2023 (BBl 2023 724 Art. 1; 2022 2963).
+[^16]: Angenommen in der Volksabstimmung vom 24. Sept. 2017, in Kraft seit 1. Febr. 2018. Gewährleistungsbeschluss vom 17. Sept. 2018 (BBl 2018 6287 Art. 1, 3725).

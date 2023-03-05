@@ -4,18 +4,18 @@ sr: "131.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/14_fga"
 title: "Constitution du canton de Zurich, du 27 février 2005"
 lang: "fr"
-version: "2022-03-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/14_fga/20220316/fr/xml/fedlex-data-admin-ch-eli-cc-2006-14_fga-20220316-fr-xml-2.xml"
+version: "2023-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/14_fga/20230306/fr/xml/fedlex-data-admin-ch-eli-cc-2006-14_fga-20230306-fr-xml-5.xml"
 format: "akn"
 ---
 
 131.211
 
-Traduction
+Traduction[^1]
 
 Constitution <br>du Canton de Zurich
 
-du 27 février 2005 (Etat le 16 mars 2022)[^1]
+du 27 février 2005 (État le 6 mars 2023)[^2]
 
 **Préambule**
 
@@ -105,7 +105,7 @@ La dignité humaine est intangible.
 
 ###### Art. 10
 
-<sup>1</sup> Les droits humains et les droits fondamentaux sont garantis par la Constitution fédérale[^2], par les instruments internationaux auxquels la Suisse est tenue ainsi que par la Constitution cantonale.
+<sup>1</sup> Les droits humains et les droits fondamentaux sont garantis par la Constitution fédérale[^3], par les instruments internationaux auxquels la Suisse est tenue ainsi que par la Constitution cantonale.
 
 <sup>2</sup> Les dispositions de la Constitution fédérale relatives à la réalisation et à la restriction des droits fondamentaux s’appliquent également aux droits fondamentaux garantis par le droit cantonal.
 
@@ -175,7 +175,7 @@ Toute personne a le droit de consulter des documents officiels, à moins qu’un
 
 ###### Art. 19
 
-<sup>1</sup> Les buts sociaux de l’État et des communes sont ceux définis dans la Constitution fédérale[^3].
+<sup>1</sup> Les buts sociaux de l’État et des communes sont ceux définis dans la Constitution fédérale[^4].
 
 <sup>2</sup>
 
@@ -340,7 +340,7 @@ Sur demande, sont soumis au vote du peuple:
 - a. les lois, leur modification ou leur abrogation;
 - b. les conventions intercantonales et les traités internationaux qui, par leur contenu, ont le rang de lois;
 - c. les arrêtés du Grand Conseil sujets au référendum en vertu de la loi;
-- d.[^4]
+- d.[^5]
   les arrêtés du Grand Conseil ayant pour objet:
   - 1. de nouvelles dépenses uniques de plus de 4 millions de francs,
   - 2. de nouvelles dépenses périodiques de plus de 400 000 francs par année;
@@ -372,7 +372,7 @@ En vue d’une votation populaire, le Grand Conseil peut, exceptionnellement, d�
 
 <sup>2</sup> Si la votation populaire n’a pas lieu, on en revient au projet principal adopté par le Grand Conseil.
 
-###### Art. 35[^5]
+###### Art. 35[^6]
 
 ### Objets concurrents
 
@@ -580,14 +580,14 @@ Le Grand Conseil décide à la majorité simple des votants:
 - a. du budget;
 - b. de la quotité de l’impôt cantonal;
 - c. de l’approbation du compte d’État;
-- d.[^6] de l’aliénation de valeurs patrimoniales de plus de 4 millions de francs servant à des fins publiques.
+- d.[^7] de l’aliénation de valeurs patrimoniales de plus de 4 millions de francs servant à des fins publiques.
 
 <sup>2</sup>
 
 Doivent être approuvées à la majorité de tous les membres du Conseil:
 
-- a.[^7] les nouvelles dépenses uniques excédant 4 millions de francs;
-- b.[^8] les nouvelles dépenses périodiques excédant 400 000 francs par année;
+- a.[^8] les nouvelles dépenses uniques excédant 4 millions de francs;
+- b.[^9] les nouvelles dépenses périodiques excédant 400 000 francs par année;
 - c. les décisions prises dans le cadre de la discussion du budget qui entraînent pour l’État une charge financière plus lourde que ce qui était prévu dans le projet du Conseil d’État;
 - d. les dispositions concernant des subventions cantonales ou des contributions de l’État à la péréquation financière pouvant entraîner des dépenses supplémentaires.
 
@@ -711,11 +711,11 @@ Les membres du Conseil d’État prennent part aux délibérations du Grand Cons
 
 Dans les limites du budget, il décide:
 
-- a.[^9] des nouvelles dépenses uniques n’excédant pas 4 millions de francs;
-- b.[^10] des nouvelles dépenses périodiques n’excédant pas 400 000 francs par année;
+- a.[^10] des nouvelles dépenses uniques n’excédant pas 4 millions de francs;
+- b.[^11] des nouvelles dépenses périodiques n’excédant pas 400 000 francs par année;
 - c. des dépenses liées.
 
-<sup>3</sup> Il décide de l’aliénation de valeurs patrimoniales servant à des fins publiques qui n’excèdent pas 4 millions de francs.[^11]
+<sup>3</sup> Il décide de l’aliénation de valeurs patrimoniales servant à des fins publiques qui n’excèdent pas 4 millions de francs.[^12]
 
 ### Collaboration avec d’autres cantons et avec l’étranger
 
@@ -779,7 +779,7 @@ Le Conseil d’État:
 
 <sup>1</sup> L’organisation judiciaire et la procédure garantissent la fiabilité et la célérité de la justice.
 
-<sup>2</sup> La Cour suprême, le Tribunal administratif et le Tribunal des assurances sociales sont les tribunaux suprêmes du canton.[^12]
+<sup>2</sup> La Cour suprême, le Tribunal administratif et le Tribunal des assurances sociales sont les tribunaux suprêmes du canton.[^13]
 
 ### Élection
 
@@ -793,11 +793,11 @@ Le Conseil d’État:
 
 ###### Art. 76
 
-<sup>1</sup> La loi prévoit que toute décision en matière civile ou pénale peut être portée devant une deuxième instance judiciaire. Elle peut prévoir des dérogations dans des cas dûment motivés, lorsque la législation fédérale autorise qu’un jugement soit rendu par une seule instance cantonale.[^13]
+<sup>1</sup> La loi prévoit que toute décision en matière civile ou pénale peut être portée devant une deuxième instance judiciaire. Elle peut prévoir des dérogations dans des cas dûment motivés, lorsque la législation fédérale autorise qu’un jugement soit rendu par une seule instance cantonale.[^14]
 
 <sup>2</sup> La deuxième instance examine pleinement si le droit a bien été appliqué correctement par la première instance. En ce qui concerne la constatation des faits, elle doit au moins pouvoir corriger les erreurs manifestes.
 
-<sup>3</sup> …[^14]
+<sup>3</sup> …[^15]
 
 ### Justice administrative
 
@@ -1082,6 +1082,16 @@ L’État et les communes veillent à une occupation rationnelle du territoire, 
 
 <sup>3</sup> L’État et les communes peuvent encourager l’utilisation de techniques permettant un développement durable.
 
+### Climat
+
+###### Art. 102a[^16]
+
+<sup>1</sup> Le canton et les communes s’engagent à atténuer le changement climatique et ses effets. Ils prennent en compte les objectifs de la Confédération et des traités internationaux auxquels la Suisse est tenue. Leurs mesures visent notamment à réduire les émissions de gaz à effet de serre pour atteindre la neutralité climatique.
+
+<sup>2</sup> Ils veillent à ce que des mesures appropriées soient mises en œuvre notamment dans les domaines du développement de l’urbanisation, des bâtiments, des transports, de l’agriculture et de la sylviculture ainsi que dans l’industrie et l’artisanat.
+
+<sup>3</sup> Ils peuvent encourager le développement et l’utilisation de technologies, matériaux et processus qui contribuent à la protection du climat et à l’adaptation au changement climatique.
+
 ### Protection de la nature et du patrimoine
 
 ###### Art. 103
@@ -1098,7 +1108,7 @@ L’État et les communes veillent à une occupation rationnelle du territoire, 
 
 <sup>2</sup> Les routes cantonales relèvent de la souveraineté de l’État.
 
-<sup>2bis</sup> Le canton veille à garantir l’existence d’un réseau routier cantonal performant pour le trafic routier privé. Une réduction de la performance sur certains tronçons doit au minimum être compensée dans le réseau routier environnant.[^15]
+<sup>2bis</sup> Le canton veille à garantir l’existence d’un réseau routier cantonal performant pour le trafic routier privé. Une réduction de la performance sur certains tronçons doit au minimum être compensée dans le réseau routier environnant.[^17]
 
 <sup>3</sup> L’État et les communes promeuvent les transports publics sur l’ensemble du territoire cantonal.
 
@@ -1575,6 +1585,8 @@ Canton
   - – compétence pour l’autorisation 21
   - – droit de cité cantonal 20
   - – droit de cité communal 20, 21
+
+**Climat**102*a*
 
 **Commissions**
 
@@ -2137,18 +2149,20 @@ Urgence, législation d’urgence 37
 - – votation populaire 29, 30, 33, 34, 36, 37, 132 <sup>3</sup>, 139 <sup>1</sup>, 140
 - – votations partielles et votations sur des variantes 34
 
-[^1]: Cette publication se base sur les garanties fédérales publiées dans la FF. Elle peut de ce fait différer temporairement de la publication cantonale. La date de l’état est celle du dernier AF publié dans la FF.
-[^2]: RS 101
+[^1]: Le texte original est publié, sous le même chiffre, dans l’édition allemande du présent recueil.
+[^2]: Cette publication se base sur les garanties fédérales publiées dans la FF. Elle peut de ce fait différer temporairement de la publication cantonale. La date de l’état est celle du dernier AF publié dans la FF.
 [^3]: RS 101
-[^4]: Acceptée en votation populaire du 7 mars 2021, en vigueur depuis le 1er janv. 2022. Garantie de l’Ass. féd. du 16 mars 2022 (FF 2022 780 art. 1; 2021 2904).
-[^5]: Abrogé en votation populaire du 23 sept. 2012, avec effet au 1er mai 2013. Garantie de l’Ass. féd. du 24 sept. 2014 (FF 2014 7615 art. 1 ch. 1 3573).
-[^6]: Acceptée en votation populaire du 7 mars 2021, en vigueur depuis le 1er janv. 2022. Garantie de l’Ass. féd. du 16 mars 2022 (FF 2022 780 art. 1; 2021 2904).
+[^4]: RS 101
+[^5]: Acceptée en votation populaire du 7 mars 2021, en vigueur depuis le 1er janv. 2022. Garantie de l’Ass. féd. du 16 mars 2022 (FF 2022 780 art. 1; 2021 2904).
+[^6]: Abrogé en votation populaire du 23 sept. 2012, avec effet au 1er mai 2013. Garantie de l’Ass. féd. du 24 sept. 2014 (FF 2014 7615 art. 1 ch. 1 3573).
 [^7]: Acceptée en votation populaire du 7 mars 2021, en vigueur depuis le 1er janv. 2022. Garantie de l’Ass. féd. du 16 mars 2022 (FF 2022 780 art. 1; 2021 2904).
 [^8]: Acceptée en votation populaire du 7 mars 2021, en vigueur depuis le 1er janv. 2022. Garantie de l’Ass. féd. du 16 mars 2022 (FF 2022 780 art. 1; 2021 2904).
 [^9]: Acceptée en votation populaire du 7 mars 2021, en vigueur depuis le 1er janv. 2022. Garantie de l’Ass. féd. du 16 mars 2022 (FF 2022 780 art. 1; 2021 2904).
 [^10]: Acceptée en votation populaire du 7 mars 2021, en vigueur depuis le 1er janv. 2022. Garantie de l’Ass. féd. du 16 mars 2022 (FF 2022 780 art. 1; 2021 2904).
-[^11]: Accepté en votation populaire du 7 mars 2021, en vigueur depuis le 1er janv. 2022. Garantie de l’Ass. féd. du 16 mars 2022 (FF 2022 780 art. 1; 2021 2904).
-[^12]: Accepté en votation populaire du 26 sept. 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 1, 4152).
+[^11]: Acceptée en votation populaire du 7 mars 2021, en vigueur depuis le 1er janv. 2022. Garantie de l’Ass. féd. du 16 mars 2022 (FF 2022 780 art. 1; 2021 2904).
+[^12]: Accepté en votation populaire du 7 mars 2021, en vigueur depuis le 1er janv. 2022. Garantie de l’Ass. féd. du 16 mars 2022 (FF 2022 780 art. 1; 2021 2904).
 [^13]: Accepté en votation populaire du 26 sept. 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 1, 4152).
-[^14]: Abrogé en votation populaire du 26 sept. 2010, avec effet au 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 1, 4152).
-[^15]: Accepté en votation populaire du 24 sept. 2017, en vigueur depuis le 1er fév. 2018. Garantie de l’Ass. féd. du 17 sept. 2018 (FF 2018 6319 art. 1 3849).
+[^14]: Accepté en votation populaire du 26 sept. 2010, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 1, 4152).
+[^15]: Abrogé en votation populaire du 26 sept. 2010, avec effet au 1er janv. 2011. Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 1, 4152).
+[^16]: Accepté en votation populaire du 15 mai 2022, en vigueur depuis le 1er nov. 2022. Garantie de l’Ass. féd. du 6 mars 2023 (FF 2023 724 art. 1; 2022 2963).
+[^17]: Accepté en votation populaire du 24 sept. 2017, en vigueur depuis le 1er fév. 2018. Garantie de l’Ass. féd. du 17 sept. 2018 (FF 2018 6319 art. 1 3849).
