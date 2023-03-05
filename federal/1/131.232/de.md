@@ -4,8 +4,8 @@ sr: "131.232"
 eli: "https://fedlex.data.admin.ch/eli/cc/1907/5_611_1_1_fga"
 title: "Verfassung des Kantons Wallis, vom 8. März 1907"
 lang: "de"
-version: "2020-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1907/5_611_1_1_fga/20200311/de/xml/fedlex-data-admin-ch-eli-cc-1907-5_611_1_1_fga-20200311-de-xml-3.xml"
+version: "2023-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1907/5_611_1_1_fga/20230306/de/xml/fedlex-data-admin-ch-eli-cc-1907-5_611_1_1_fga-20230306-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verfassung <br>des Kantons Wallis
 
-vom 8. März 1907 (Stand am 11. März 2020)[^1]
+vom 8. März 1907 (Stand am 6. März 2023)[^1]
 
 Im Namen Gottes des Allmächtigen!
 
@@ -113,6 +113,10 @@ Das Petitionsrecht ist gewährleistet. Die Ausübung desselben wird vom Gesetze 
 
 Der Staat erlässt Vorschriften betreffend Arbeiterschutz und Sicherung der Arbeiterfreiheit.
 
+###### Art. 14a<sup>[^7]</sup>
+
+Der Staat erlässt Vorschriften zum Schutz vor Grossraubtieren und zur Beschränkung und Regulierung des Bestands. Die Förderung des Grossraubtierbestandes ist verboten.
+
 ###### Art. 15
 
 Der Staat fördert und unterstützt nach Massgabe der ihm zu Gebote stehenden finanziellen Mittel:
@@ -147,7 +151,7 @@ Der Staat gründet oder unterstützt durch Beiträge Erziehungsanstalten für ve
 
 Die finanzielle Beteiligung des Staates in den von den Artikeln 15, 16, 17, 18 und 19 vorgesehenen Fällen wird durch Spezialgesetze bestimmt werden.
 
-###### Art. 21[^7]
+###### Art. 21[^8]
 
 <sup>1</sup> Der Staat, die Gemeinden und die mit Rechtspersönlichkeit ausgestatteten Gemeindeverbände des öffentlichen Rechts haften gegenüber Dritten für die Handlungen ihrer Agenten.
 
@@ -169,11 +173,11 @@ Die Staatsausgaben werden bestritten:
 - d. aus den Bundes-Entschädigungen, Beiträgen und Verteilungen;
 - e. aus den Steuern.
 
-###### Art. 24[^8]
+###### Art. 24[^9]
 
 Die Staats- und Gemeindesteuern werden durch die Gesetzgebung festgesetzt unter Wahrung der Grundsätze der Progression und eines gewissen Existenzminimums.
 
-###### Art. 25[^9]
+###### Art. 25[^10]
 
 <sup>1</sup> Der Voranschlag des Staates muss einen Ertragsüberschuss und einen Finanzierungsüberschuss ausweisen, die für eine harmonische Entwicklung des Kantons notwendigen Investitionen und Investitionsbeteiligungen Dritter sicherstellen sowie die Tilgung eines allfälligen Bilanzfehlbetrages und der Schuld gewährleisten.
 
@@ -218,23 +222,23 @@ Die Staats- und Gemeindesteuern werden durch die Gesetzgebung festgesetzt unter 
 Walliser sind:
 
 - a. die einer Gemeinde des Kantons auf Grund der Geburt angehörenden Bürger;
-- b. diejenigen, welchen die Einbürgerung gemäss der kantonalen Gesetzgebung gewährt worden ist.[^10]
+- b. diejenigen, welchen die Einbürgerung gemäss der kantonalen Gesetzgebung gewährt worden ist.[^11]
 
-<sup>2–4</sup> …[^11]
+<sup>2–4</sup> …[^12]
 
-###### Art. 29[^12]
+###### Art. 29[^13]
 
 Jeder Kantonsbürger kann unter den vom Gesetze bestimmten Bedingungen in anderen Gemeinden das Bürgerrecht erwerben.
 
 # IV. Titel: Ausübung der Volksrechte
 
-###### Art. 30[^13]
+###### Art. 30[^14]
 
 <sup>1</sup> Nebst ihren Befugnissen bei Wahlen und Abstimmungen sowie beim obligatorischen Verfassungsreferendum besitzen die Bürger das Initiativ- und das fakultative Referendumsrecht.
 
 <sup>2</sup> Das Gesetz regelt die Ausübung dieser Rechte sowie das Verfahren der Vernehmlassung und der Information der Bürger.
 
-## Kapitel I:[^14] Referendumsrecht
+## Kapitel I:[^15] Referendumsrecht
 
 ###### Art. 31
 
@@ -263,7 +267,7 @@ Nicht der Volksabstimmung unterliegen:
 
 <sup>2</sup> Die Dekrete werden sofort in Kraft gesetzt. Falls 3000 Stimmberechtigte oder die Mehrheit des Grossen Rates es verlangen, sind sie im folgenden Jahr dem Volk zur Abstimmung zu unterbreiten. Werden sie nicht genehmigt, verlieren sie ihre Gültigkeit und können nicht mehr erneuert werden.
 
-## Kapitel II:[^15] Initiativrecht
+## Kapitel II:[^16] Initiativrecht
 
 ###### Art. 33
 
@@ -321,7 +325,7 @@ Die öffentlichen Gewalten sind:
 - b. Die vollziehende und verwaltende Gewalt.
 - c. Die richterliche Gewalt.
 
-## I. Kapitel:[^16] Gesetzgebende Gewalt
+## I. Kapitel:[^17] Gesetzgebende Gewalt
 
 ### A. Befugnisse
 
@@ -337,13 +341,13 @@ Die öffentlichen Gewalten sind:
 
 <sup>2</sup> Unter Vorbehalt der Befugnisse des Volkes und Staatsrates, genehmigt er die Verträge und Konkordate und Konventionen.
 
-<sup>3</sup> Er übt die Rechte aus, die den Kantonen in den Artikeln 86, 89, 89<sup>bis</sup> und 93 der Bundesverfassung[^17] vorbehalten sind und beantwortet die Vernehmlassungen des Bundes über atomare Einrichtungen.
+<sup>3</sup> Er übt die Rechte aus, die den Kantonen in den Artikeln 86, 89, 89<sup>bis</sup> und 93 der Bundesverfassung[^18] vorbehalten sind und beantwortet die Vernehmlassungen des Bundes über atomare Einrichtungen.
 
 ###### Art. 39
 
 <sup>1</sup> Der Grosse Rat entscheidet über die Gültigkeit der Wahl seiner Mitglieder.
 
-<sup>2</sup> Er wählt das Kantonsgericht, dessen Präsidenten und Vizepräsidenten sowie die Mitglieder des Büros der Staatsanwaltschaft.[^18]
+<sup>2</sup> Er wählt das Kantonsgericht, dessen Präsidenten und Vizepräsidenten sowie die Mitglieder des Büros der Staatsanwaltschaft.[^19]
 
 ###### Art. 40
 
@@ -387,8 +391,8 @@ Der Grosse Rat hat namentlich folgende Befugnisse:
 
 Der Grosse Rat versammelt sich von Rechts wegen:
 
-- a.[^19] zur konstituierenden Session am siebten Montag nach seiner Gesamterneuerung;
-- b.[^20] zu den ordentlichen Sessionen gemäss den im Gesetz festgelegten Terminen.
+- a.[^20] zur konstituierenden Session am siebten Montag nach seiner Gesamterneuerung;
+- b.[^21] zu den ordentlichen Sessionen gemäss den im Gesetz festgelegten Terminen.
 
 <sup>2</sup>
 
@@ -398,7 +402,7 @@ Der Grosse Rat versammelt sich zu ausserordentlichen Sessionen:
 - b. auf Einladung des Staatsrates;
 - c. auf Begehren von 20 Abgeordneten unter Angabe der zu behandelnden Gegenstände.
 
-###### Art. 45[^21]
+###### Art. 45[^22]
 
 <sup>1</sup> Der Grosse Rat wählt für die Dauer eines Jahres einen Präsidenten und zwei Vizepräsidenten.
 
@@ -424,7 +428,7 @@ Der Grosse Rat versammelt sich zu ausserordentlichen Sessionen:
 
 <sup>2</sup> Sofern es die Umstände erfordern, kann er jedoch geheime Verhandlungen beschliessen.
 
-###### Art. 49[^22]
+###### Art. 49[^23]
 
 <sup>1</sup> Gesetzes- und Dekretsentwürfe werden in zwei Lesungen durchberaten.
 
@@ -448,11 +452,11 @@ Der Grosse Rat versammelt sich zu ausserordentlichen Sessionen:
 
 <sup>2</sup> Das Gesetz umschreibt inhaltlich diese Rechte und regelt ihre Ausübung.
 
-## II. Kapitel: Vollziehende Gewalt[^23]
+## II. Kapitel: Vollziehende Gewalt[^24]
 
-### A. Wahl[^24]
+### A. Wahl[^25]
 
-###### Art. 52[^25]
+###### Art. 52[^26]
 
 <sup>1</sup> Die Vollziehungs- und Verwaltungsgewalt ist einem aus fünf Mitgliedern gebildeten Staatsrate anvertraut.
 
@@ -464,9 +468,9 @@ Der Grosse Rat versammelt sich zu ausserordentlichen Sessionen:
 
 <sup>5</sup> Die frei gewordene Stelle eines Staatsrates ist nach 60 Tagen wieder zu besetzen, insofern die Gesamterneuerung nicht innert vier Monaten erfolgt.
 
-<sup>6</sup> Die Wahl der Mitglieder des Staatsrates findet mittelst des gleichen Listenskrutiniums statt. Werden die Wahlverhandlungen am bestimmten Tage nicht vollendet, so sind dieselben am darauffolgenden dritten Sonntag wieder aufzunehmen.[^26] In diesem Falle wird das Ergebnis des ersten Wahlganges und die Wiederaufnahme der Wahlverhandlungen unverzüglich bekanntgegeben. [^27]
+<sup>6</sup> Die Wahl der Mitglieder des Staatsrates findet mittelst des gleichen Listenskrutiniums statt. Werden die Wahlverhandlungen am bestimmten Tage nicht vollendet, so sind dieselben am darauffolgenden dritten Sonntag wieder aufzunehmen.[^27] In diesem Falle wird das Ergebnis des ersten Wahlganges und die Wiederaufnahme der Wahlverhandlungen unverzüglich bekanntgegeben. [^28]
 
-<sup>7</sup> Hat sich im ersten Wahlgange die absolute Mehrheit nicht auf so viele Personen vereinigt, als zu wählen sind, so findet ein zweiter Wahlgang statt. In diesem zweiten Wahlgang gelten diejenigen als gewählt, welche die meisten Stimmen, und wäre es auch nicht die absolute Mehrheit derselben, erhalten haben. Wenn jedoch im zweiten Wahlgang die Zahl der zu besetzenden Sitze jener der vorgeschlagenen Kandidaten entspricht, werden diese ohne Urnengang als gewählt erklärt. Die stille Wahl findet ebenfalls auf den ersten Wahlgang bei Ersatzwahlen Anwendung, sofern nur ein einziger Kandidat auftritt und nur ein Sitz wieder zu besetzen ist.[^28]
+<sup>7</sup> Hat sich im ersten Wahlgange die absolute Mehrheit nicht auf so viele Personen vereinigt, als zu wählen sind, so findet ein zweiter Wahlgang statt. In diesem zweiten Wahlgang gelten diejenigen als gewählt, welche die meisten Stimmen, und wäre es auch nicht die absolute Mehrheit derselben, erhalten haben. Wenn jedoch im zweiten Wahlgang die Zahl der zu besetzenden Sitze jener der vorgeschlagenen Kandidaten entspricht, werden diese ohne Urnengang als gewählt erklärt. Die stille Wahl findet ebenfalls auf den ersten Wahlgang bei Ersatzwahlen Anwendung, sofern nur ein einziger Kandidat auftritt und nur ein Sitz wieder zu besetzen ist.[^29]
 
 <sup>8</sup> Ist die Zahl derjenigen, welche die absolute Mehrheit auf sich vereinigt haben, grösser als die Zahl der zu Wählenden, so gelten diejenigen, die die meisten Stimmen auf sich vereinigt haben, als gewählt.
 
@@ -474,7 +478,7 @@ Der Grosse Rat versammelt sich zu ausserordentlichen Sessionen:
 
 <sup>10</sup> Bei Stimmengleichheit entscheidet das Los.
 
-### B.[^29] Organisation und Befugnisse
+### B.[^30] Organisation und Befugnisse
 
 ###### Art. 53
 
@@ -539,7 +543,7 @@ Der Staatsrat übt namentlich folgende Verwaltungsbefugnisse aus:
 
 <sup>1</sup> Die richterliche Gewalt ist unabhängig.
 
-<sup>2 und 3</sup> …[^30]
+<sup>2 und 3</sup> …[^31]
 
 ###### Art. 61
 
@@ -577,7 +581,7 @@ Der Gesetzgebung bleibt es vorbehalten, ein Handelsgericht und ein oder mehrere 
 
 <sup>2</sup> Diese Gerichte werden durch eigene Gesetze organisiert.
 
-###### Art. 65a [^31]
+###### Art. 65a [^32]
 
 <sup>1</sup> Der Justizrat ist eine unabhängige Justizaufsichtsbehörde.
 
@@ -624,7 +628,7 @@ Ausserdem legt das Gesetz Folgendes fest:
 
 Das Gesetz bestimmt die Organisation und die weitern Amtsbefugnisse dieses Rates.
 
-## II. Kapitel:[^32] Gemeindeordnung
+## II. Kapitel:[^33] Gemeindeordnung
 
 ### A. Allgemeine Bestimmungen
 
@@ -679,7 +683,7 @@ In jeder Gemeinde bestehen folgende Organe:
 
 <sup>2</sup> Die von den Gemeinden ausgearbeiteten Reglemente müssen vom Staatsrat genehmigt werden.
 
-<sup>3</sup> Das Gesetz kann vorsehen, dass wichtige Vorhaben der Gemeinden der Homologation oder der Genehmigung des Staatsrates unterliegen.[^33]
+<sup>3</sup> Das Gesetz kann vorsehen, dass wichtige Vorhaben der Gemeinden der Homologation oder der Genehmigung des Staatsrates unterliegen.[^34]
 
 <sup>4</sup> Das Genehmigungsverfahren wird durch das Gesetz geregelt.
 
@@ -689,7 +693,7 @@ Als Gemeinden gelten:
 
 - a. die Einwohnergemeinden,
 - b. die Burgergemeinden,
-- c. [^34] …
+- c. [^35] …
 
 ### B. Einwohnergemeinden
 
@@ -712,7 +716,7 @@ In den Gemeinden ohne Generalrat entscheidet die Urversammlung insbesondere übe
 - a. die Gemeindereglemente, ausser in den durch das Gesetz bestimmten Ausnahmen;
 - b. die wichtigen Vorhaben betreffend Verkauf, Gewährung von beschränkten dinglichen Rechten, Tausch, Verpachtung, Veräusserung von Vermögenswerten, Gewährung von Darlehen, Kreditaufnahmen, Leistung von Bürgschaften, Erteilung und Übertragung von Wasserkraftkonzessionen;
 - c. die neuen nicht gebundenen Ausgaben, deren Höhe durch das Gesetz festzulegen ist;
-- d. den Voranschlag und die Rechnung.[^35]
+- d. den Voranschlag und die Rechnung.[^36]
 
 <sup>4</sup> In den Gemeinden mit Generalrat tritt dieser an die Stelle der Urversammlung und übt mindestens deren Rechte aus, ausgenommen in Wahlangelegenheiten.
 
@@ -728,7 +732,7 @@ Dem Gemeinderat obliegen folgende Aufgaben:
 - b. Er entwirft die Gemeindereglemente und sorgt für deren Anwendung;
 - c. Er sorgt für die Vollziehung der kantonalen Gesetzgebung;
 - d. Er ernennt die Angestellten;
-- e. [^36] er erstellt den Entwurf des Voranschlages;
+- e. [^37] er erstellt den Entwurf des Voranschlages;
 - f. Er erstellt die Rechnung.
 
 <sup>2</sup> In den Gemeinden ohne Burgerrat übt der Gemeinderat dessen Funktion aus.
@@ -753,11 +757,11 @@ Die Burgergemeinde ist eine Körperschaft des öffentlichen Rechtes und hat als 
 
 ### D. …
 
-###### Art. 83[^37]
+###### Art. 83[^38]
 
 # VII. Titel: Wahlmodus, Bedingungen der Wahlfähigkeit, Dauer <br>der öffentlichen Ämter
 
-###### Art. 84[^38]
+###### Art. 84[^39]
 
 <sup>1</sup> Der Grosse Rat setzt sich aus 130, unter die Bezirke zu verteilenden Abgeordneten und ebensovielen Ersatzmännern zusammen, die direkt vom Volk gewählt werden.
 
@@ -777,13 +781,13 @@ Die Burgergemeinde ist eine Körperschaft des öffentlichen Rechtes und hat als 
 
 <sup>2</sup> Der Präsident und der Vizepräsident des Staatsrates sind alljährlich einer Neuwahl unterworfen. Der Präsident kann nicht unmittelbar wieder gewählt werden.
 
-###### Art. 85a [^39]
+###### Art. 85a [^40]
 
-<sup>1</sup> Die Abgeordneten auf den Ständerat werden bei der ordentlichen Gesamterneuerung des Nationalrates direkt vom Volke gewählt. Diese Wahlen erfolgen im ganzen Kanton als einziger Wahlkreis nach dem Mehrheitssystem.[^40]
+<sup>1</sup> Die Abgeordneten auf den Ständerat werden bei der ordentlichen Gesamterneuerung des Nationalrates direkt vom Volke gewählt. Diese Wahlen erfolgen im ganzen Kanton als einziger Wahlkreis nach dem Mehrheitssystem.[^41]
 
-<sup>2</sup> Die Wahl des Ständerates findet mittelst des gleichen Listenskrutiniums statt. Werden die Wahlen am bestimmten Tag nicht vollendet, so sind dieselben am darauffolgenden dritten Sonntag wieder aufzunehm.[^41] In diesem Falle wird das Ergebnis des ersten Wahlganges und die Wiederaufnahme der Wahlverhandlungen unverzüglich bekanntgegeben.[^42]
+<sup>2</sup> Die Wahl des Ständerates findet mittelst des gleichen Listenskrutiniums statt. Werden die Wahlen am bestimmten Tag nicht vollendet, so sind dieselben am darauffolgenden dritten Sonntag wieder aufzunehm.[^42] In diesem Falle wird das Ergebnis des ersten Wahlganges und die Wiederaufnahme der Wahlverhandlungen unverzüglich bekanntgegeben.[^43]
 
-<sup>3</sup> Hat sich im ersten Wahlgang die absolute Mehrheit nicht auf so viele Abgeordnete vereinigt, als zu wählen sind, so findet ein zweiter Wahlgang statt. In diesem zweiten Wahlgang gelten diejenigen als gewählt, welche die meisten Stimmen, und wäre es auch nicht die absolute Mehrheit derselben, erhalten haben. Wenn jedoch im zweiten Wahlgang die Zahl der zu wählenden Abgeordneten jener der vorgeschlagenen Kandidaten entspricht, werden diese ohne Urnengang als gewählt erklärt. Die stille Wahl findet ebenfalls auf den ersten Wahlgang bei Ersatzwahlen Anwendung, sofern nur ein einziger Kandidat auftritt und nur ein Sitz wieder zu besetzen ist.[^43]
+<sup>3</sup> Hat sich im ersten Wahlgang die absolute Mehrheit nicht auf so viele Abgeordnete vereinigt, als zu wählen sind, so findet ein zweiter Wahlgang statt. In diesem zweiten Wahlgang gelten diejenigen als gewählt, welche die meisten Stimmen, und wäre es auch nicht die absolute Mehrheit derselben, erhalten haben. Wenn jedoch im zweiten Wahlgang die Zahl der zu wählenden Abgeordneten jener der vorgeschlagenen Kandidaten entspricht, werden diese ohne Urnengang als gewählt erklärt. Die stille Wahl findet ebenfalls auf den ersten Wahlgang bei Ersatzwahlen Anwendung, sofern nur ein einziger Kandidat auftritt und nur ein Sitz wieder zu besetzen ist.[^44]
 
 <sup>4</sup> Ist die Zahl derjenigen, welche die absolute Mehrheit erhalten haben, grösser als die Zahl der zu Wählenden, so gelten diejenigen, die die meisten Stimmen auf sich Vereinigt haben, als gewählt.
 
@@ -795,7 +799,7 @@ Die Burgergemeinde ist eine Körperschaft des öffentlichen Rechtes und hat als 
 
 <sup>2</sup> Der neugewählte Grosse Rat tritt mit der Eröffnung der konstituierenden Session in Amtstätigkeit.
 
-###### Art. 87[^44]
+###### Art. 87[^45]
 
 <sup>1</sup> Die Mitglieder des Generalrates werden vom Wahlvolk nach dem Proporzsystem gewählt.
 
@@ -805,19 +809,19 @@ Die Burgergemeinde ist eine Körperschaft des öffentlichen Rechtes und hat als 
 
 <sup>4</sup> Das Gesetz bestimmt die Modalitäten der Wahl und das Datum des Urnengangs.
 
-###### Art. 88[^45]
+###### Art. 88[^46]
 
 <sup>1</sup> Die Bürger und Bürgerinnen üben ihre politischen Rechte mit der Erfüllung des 18. Altersjahres aus.
 
 <sup>2</sup> Alle Stimmfähigen sind in die öffentlichen Ämter wählbar.
 
-###### Art. 89[^46]
+###### Art. 89[^47]
 
-<sup>1</sup> …[^47]
+<sup>1</sup> …[^48]
 
 <sup>2</sup> Jeder Bürger kann nur in einer Einwohner- und Burgergemeinde das Stimmrecht ausüben.
 
-###### Art. 90[^48]
+###### Art. 90[^49]
 
 <sup>1</sup> Das Gesetz regelt die Unvereinbarkeiten.
 
@@ -836,17 +840,17 @@ Es sucht namentlich zu verhindern, dass:
 
 <sup>5</sup> Nur ein einziges Mitglied des Staatsrates darf in den eidgenössischen Räten sitzen.
 
-###### Art. 91[^49]
+###### Art. 91[^50]
 
 ###### Art. 92
 
 Die Fälle des Ausschlusses vom Stimm- und Wahlrecht sind durch die Kantons- und Bundesgesetzgebung bestimmt.
 
-###### Art. 93–99[^50]
+###### Art. 93–99[^51]
 
-# VIII. Titel: Revision der Verfassung[^51]
+# VIII. Titel: Revision der Verfassung[^52]
 
-###### Art. 100[^52]
+###### Art. 100[^53]
 
 <sup>1</sup> 6000 Stimmberechtigte können die Total- oder Teilrevision der Verfassung verlangen.
 
@@ -862,7 +866,7 @@ Der Grosse Rat stellt die Ungültigkeit einer Initiative fest, die:
 - d. nicht in den Bereich der Verfassung fällt;
 - e. nicht ausführbar ist.
 
-###### Art. 101[^53]
+###### Art. 101[^54]
 
 <sup>1</sup> Die Initiative in Form der allgemeinen Anregung wird mit einer Stellungnahme des Grossen Rates dem Volk zur Abstimmung unterbreitet.
 
@@ -874,7 +878,7 @@ Der Grosse Rat stellt die Ungültigkeit einer Initiative fest, die:
 
 <sup>5</sup> Das Volk entscheidet gleichzeitig, ob im Falle der Annahme der Initiative die Totalrevision durch den Grossen Rat oder durch einen Verfassungsrat durchzuführen ist.
 
-###### Art. 102[^54]
+###### Art. 102[^55]
 
 <sup>1</sup> Die Teilrevision der Verfassung kann in Form eines ausgearbeiteten Entwurfes verlangt werden.
 
@@ -898,7 +902,7 @@ Nimmt der Grosse Rat einen Gegenentwurf an, werden die Stimmberechtigten eingela
 
 <sup>3</sup> Die Verfassungsratswahlen erfolgen auf der gleichen Grundlage wie die Wahl der Abgeordneten auf den Grossen Rat. Auf dieselben ist keiner der für die letztere vorgesehenen Unverträglichkeitsfälle anwendbar.
 
-###### Art. 104[^55]
+###### Art. 104[^56]
 
 <sup>1</sup> Der Grosse Rat kann auch von sich aus eine Verfassungsrevision durchführen.
 
@@ -920,7 +924,7 @@ Bei den in Vollziehung der Artikel 102 und 105 angeordneten Abstimmungen entsche
 
 <sup>2</sup> Die das Begehren unterstützenden Unterschriften werden gemeindeweise abgegeben und die Stimmberechtigung der Unterzeichner muss durch den Gemeindepräsidenten bescheinigt werden. Dieser hat sich auch von der Echtheit der ihm verdächtig scheinenden Unterschriften zu versichern.
 
-# IX. Titel:[^56] Übergangsbestimmungen (Volksrechte und öffentliche Gewalt, <br>Unvereinbarkeiten)
+# IX. Titel:[^57] Übergangsbestimmungen (Volksrechte und öffentliche Gewalt, <br>Unvereinbarkeiten)
 
 ###### Art. 108
 
@@ -1140,6 +1144,8 @@ Grosser Rat
 - – Amtsdauer 85
 - – Amtsantritt 86
 - – Kompetenz bei Verfassungsrevision <br> 100–105, 107
+
+**Grossraubtiere** 14*a*
 
 Grundstück
 
@@ -1445,7 +1451,9 @@ Wahlen
 - – durch das Volk 30, 39<sup>1</sup>, 52, 84–87, 103
 - – durch den Grossen Rat 39<sup>2</sup>,
 - – Wahlrecht 88, 89, 92
-  - [tab]
+
+- [tab]
+- [tab]
 
 [^1]: Diese Veröffentlichung basiert auf jenen der Änderungen im Rahmen der Gewährleistungsbotschaften im BBl. Sie kann vorübergehend von der Veröffentlichung in der kantonalen Gesetzessammlung abweichen. Der Stand bezeichnet daher das Datum des letzten im BBl veröffentlichten Gewährleistungsbeschlusses der Bundesversammlung.
 [^2]: SR 101
@@ -1453,53 +1461,54 @@ Wahlen
 [^4]: Angenommen in der Volksabstimmung vom 10. Juni 1990, in Kraft seit 1. Aug. 1993. Gewährleistungsbeschluss vom 3. Okt. 1991 (BBl 1991 IV 198 Art. 1 Ziff. 7 II 1593).
 [^5]: Angenommen in der Volksabstimmung vom 24. Okt. 1993, in Kraft seit 1. Juni 1994. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).
 [^6]: Angenommen in der Volksabstimmung vom 13. Juni 1999, in Kraft seit 1. Jan. 2001. Gewährleistungsbeschluss vom 14. Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 7 1107).
-[^7]: Angenommen in der Volksabstimmung vom 26. Sept. 1976, in Kraft seit 1. Jan. 1977. Gewährleistungsbeschluss vom 23. Juni 1977 (BBl 1977 II 1037 Art. 1 Ziff. 5 224).
-[^8]: Angenommen in der Volksabstimmung vom 26. Dez. 1920, in Kraft seit 7. Jan. 1921 (Bd. XXVII 110; Amtsblatt des Kantons Wallis, ABl, 1921 10). Gewährleistungsbeschluss vom 17. Febr. 1921 (AS 37 142; BBl 1921 I 141).
-[^9]: Angenommen in der Volksabstimmung vom 22. Sept. 2002, in Kraft seit 1. Jan. 2005. Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 4 3388).
-[^10]: Angenommen in der Volksabstimmung vom 11. März 2007, in Kraft seit 1. Jan. 2008. Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 10, 2007 7663).
-[^11]: Aufgehoben in der Volksabstimmung vom 11. März 2007, mit Wirkung seit 1. Jan. 2008. Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 10, 2007 7663).
-[^12]: Angenommen in der Volksabstimmung vom 11. März 2007, in Kraft seit 1. Jan. 2008. Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 10, 2007 7663).
-[^13]: Angenommen in der Volksabstimmung vom 24. Okt. 1993, in Kraft seit 1. Juni 1994. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).
+[^7]: Angenommen in der Volksabstimmung vom 28. Nov. 2021, in Kraft seit 1. Mai 2023. Gewährleistungsbeschluss vom 6. März 2023 (BBl 2023 724 Art. 5; 2022 2963).
+[^8]: Angenommen in der Volksabstimmung vom 26. Sept. 1976, in Kraft seit 1. Jan. 1977. Gewährleistungsbeschluss vom 23. Juni 1977 (BBl 1977 II 1037 Art. 1 Ziff. 5 224).
+[^9]: Angenommen in der Volksabstimmung vom 26. Dez. 1920, in Kraft seit 7. Jan. 1921 (Bd. XXVII 110; Amtsblatt des Kantons Wallis, ABl, 1921 10). Gewährleistungsbeschluss vom 17. Febr. 1921 (AS 37 142; BBl 1921 I 141).
+[^10]: Angenommen in der Volksabstimmung vom 22. Sept. 2002, in Kraft seit 1. Jan. 2005. Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 4 3388).
+[^11]: Angenommen in der Volksabstimmung vom 11. März 2007, in Kraft seit 1. Jan. 2008. Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 10, 2007 7663).
+[^12]: Aufgehoben in der Volksabstimmung vom 11. März 2007, mit Wirkung seit 1. Jan. 2008. Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 10, 2007 7663).
+[^13]: Angenommen in der Volksabstimmung vom 11. März 2007, in Kraft seit 1. Jan. 2008. Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 10, 2007 7663).
 [^14]: Angenommen in der Volksabstimmung vom 24. Okt. 1993, in Kraft seit 1. Juni 1994. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).
 [^15]: Angenommen in der Volksabstimmung vom 24. Okt. 1993, in Kraft seit 1. Juni 1994. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).
 [^16]: Angenommen in der Volksabstimmung vom 24. Okt. 1993, in Kraft seit 1. Juni 1994. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).
-[^17]: [BS 1 3; AS 1949 1511, 1977 8072228]. Den genannten Bestimmungen entsprechen heute die Art. 45, 136, 140, 141, 151, 159, 160 und 165 der BV vom 18. April 1999 (SR 101).
-[^18]: Angenommen in der Volksabstimmung vom 25. Sept. 2017, in Kraft seit 1. Febr. 2018. Gewährleistungsbeschluss vom 5. Dez. 2017 (BBl 2018 33 Art. 3, 2017 5849).
-[^19]: Angenommen in der Volksabstimmung vom 19. Mai 2019, in Kraft seit 1. Nov. 2020. Gewährleistungsbeschluss vom 11. März 2020 (BBl 2020 4671 Art. 4 147).
-[^20]: Angenommen in der Volksabstimmung vom 24. Sept. 2000, in Kraft seit 1. Mai 2002. Gewährleistungsbeschluss vom 11. Dez. 2001 (BBl 2001 6542 Art. 1 Ziff. 7 4879).
+[^17]: Angenommen in der Volksabstimmung vom 24. Okt. 1993, in Kraft seit 1. Juni 1994. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).
+[^18]: [BS 1 3; AS 1949 1511, 1977 8072228]. Den genannten Bestimmungen entsprechen heute die Art. 45, 136, 140, 141, 151, 159, 160 und 165 der BV vom 18. April 1999 (SR 101).
+[^19]: Angenommen in der Volksabstimmung vom 25. Sept. 2017, in Kraft seit 1. Febr. 2018. Gewährleistungsbeschluss vom 5. Dez. 2017 (BBl 2018 33 Art. 3, 2017 5849).
+[^20]: Angenommen in der Volksabstimmung vom 19. Mai 2019, in Kraft seit 1. Nov. 2020. Gewährleistungsbeschluss vom 11. März 2020 (BBl 2020 4671 Art. 4 147).
 [^21]: Angenommen in der Volksabstimmung vom 24. Sept. 2000, in Kraft seit 1. Mai 2002. Gewährleistungsbeschluss vom 11. Dez. 2001 (BBl 2001 6542 Art. 1 Ziff. 7 4879).
 [^22]: Angenommen in der Volksabstimmung vom 24. Sept. 2000, in Kraft seit 1. Mai 2002. Gewährleistungsbeschluss vom 11. Dez. 2001 (BBl 2001 6542 Art. 1 Ziff. 7 4879).
-[^23]: Angenommen in der Volksabstimmung vom 24. Okt. 1993, in Kraft seit 1. Juni 1994. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).
+[^23]: Angenommen in der Volksabstimmung vom 24. Sept. 2000, in Kraft seit 1. Mai 2002. Gewährleistungsbeschluss vom 11. Dez. 2001 (BBl 2001 6542 Art. 1 Ziff. 7 4879).
 [^24]: Angenommen in der Volksabstimmung vom 24. Okt. 1993, in Kraft seit 1. Juni 1994. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).
-[^25]: Angenommen in der Volksabstimmung vom 26. Dez. 1920, in Kraft seit 7. Jan. 1921 (Bd. XXVII 110; ABL 1921 10). Gewährleistungsbeschluss vom 17. Febr. 1921 (AS 37 142; BBl 1921 I 141).
-[^26]: Zweiter Satz anngenommen in der Volksabstimmung vom 19. Mai 2019, in Kraft seit 1. Nov. 2020. Gewährleistungsbeschluss vom 11. März 2020 (BBl 2020 4671 Art. 4 147).
-[^27]: Angenommen in der Volksabstimmung vom 21. Jan. 1996, in Kraft seit 1. Febr. 1997. Gewährleistungsbeschluss vom 5. Juni 1997 (BBl 1997 III 955 Art. 1 Ziff. 5, I 1393).
+[^25]: Angenommen in der Volksabstimmung vom 24. Okt. 1993, in Kraft seit 1. Juni 1994. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).
+[^26]: Angenommen in der Volksabstimmung vom 26. Dez. 1920, in Kraft seit 7. Jan. 1921 (Bd. XXVII 110; ABL 1921 10). Gewährleistungsbeschluss vom 17. Febr. 1921 (AS 37 142; BBl 1921 I 141).
+[^27]: Zweiter Satz anngenommen in der Volksabstimmung vom 19. Mai 2019, in Kraft seit 1. Nov. 2020. Gewährleistungsbeschluss vom 11. März 2020 (BBl 2020 4671 Art. 4 147).
 [^28]: Angenommen in der Volksabstimmung vom 21. Jan. 1996, in Kraft seit 1. Febr. 1997. Gewährleistungsbeschluss vom 5. Juni 1997 (BBl 1997 III 955 Art. 1 Ziff. 5, I 1393).
-[^29]: Angenommen in der Volksabstimmung vom 24. Okt. 1993, in Kraft seit 1. Juni 1994. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).
-[^30]: Aufgehoben in der Volksabstimmung vom 24. Okt. 1993, mit Wirkung seit 1. Juni 1994. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).
-[^31]: Angenommen in der Volksabstimmung vom 25. Sept. 2017, in Kraft seit 1. Febr. 2018. Gewährleistungsbeschluss vom 5. Dez. 2017 (BBl 2018 33 Art. 3, 2017 5849).
-[^32]: Angenommen in der Volksabstimmung vom 28. Sept. 1975, in Kraft seit 1. Febr. 1981. Gewährleistungsbeschluss vom 24. Juni 1976 (BBl 1976 II 1054 Art. 1 Ziff. 2 585).
-[^33]: Angenommen in der Volksabstimmung vom 26. Sept. 2004, in Kraft seit 1. Febr. 2006. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 6 2891).
-[^34]: Aufgehoben in der Volksabstimmung vom 10. Juni 1990, mit Wirkung seit 1. Aug. 1993. Gewährleistungsbeschluss vom 3. Okt. 1991 (BBl 1991 IV 198 Art. 1 Ziff. 7 II 1593).
-[^35]: Angenommen in der Volksabstimmung vom 26. Sept. 2004, in Kraft seit 1. Febr. 2006. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 6 2891).
+[^29]: Angenommen in der Volksabstimmung vom 21. Jan. 1996, in Kraft seit 1. Febr. 1997. Gewährleistungsbeschluss vom 5. Juni 1997 (BBl 1997 III 955 Art. 1 Ziff. 5, I 1393).
+[^30]: Angenommen in der Volksabstimmung vom 24. Okt. 1993, in Kraft seit 1. Juni 1994. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).
+[^31]: Aufgehoben in der Volksabstimmung vom 24. Okt. 1993, mit Wirkung seit 1. Juni 1994. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).
+[^32]: Angenommen in der Volksabstimmung vom 25. Sept. 2017, in Kraft seit 1. Febr. 2018. Gewährleistungsbeschluss vom 5. Dez. 2017 (BBl 2018 33 Art. 3, 2017 5849).
+[^33]: Angenommen in der Volksabstimmung vom 28. Sept. 1975, in Kraft seit 1. Febr. 1981. Gewährleistungsbeschluss vom 24. Juni 1976 (BBl 1976 II 1054 Art. 1 Ziff. 2 585).
+[^34]: Angenommen in der Volksabstimmung vom 26. Sept. 2004, in Kraft seit 1. Febr. 2006. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 6 2891).
+[^35]: Aufgehoben in der Volksabstimmung vom 10. Juni 1990, mit Wirkung seit 1. Aug. 1993. Gewährleistungsbeschluss vom 3. Okt. 1991 (BBl 1991 IV 198 Art. 1 Ziff. 7 II 1593).
 [^36]: Angenommen in der Volksabstimmung vom 26. Sept. 2004, in Kraft seit 1. Febr. 2006. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 6 2891).
-[^37]: Aufgehoben in der Volksabstimmung vom 10. Juni 1990, mit Wirkung seit 1. Aug. 1993. Gewährleistungsbeschluss vom 3. Okt. 1991 (BBl 1991 IV 198 Art. 1 Ziff. 7 II 1593).
-[^38]: Angenommen in der Volksabstimmung vom 9. Juni 1985, in Kraft seit 1. Jan. 1987. Gewährleistungsbeschluss vom 21. März 1986 (BBl 1986 I 893 Art. 1 Ziff. 5 113).
-[^39]: Angenommen in der Volksabstimmung vom 26. Dez. 1920, in Kraft seit 7. Jan. 1921 (Bd. XXVII 110; ABL 1921 10). Gewährleistungsbeschluss vom 17. Febr. 1921 (AS 37 142; BBl 1921 I 141).
-[^40]: Angenommen in der Volksabstimmung vom 11. März 1934, in Kraft seit 6. Juli 1934 (Bd. XXXXIV 55 56). Gewährleistungsbeschluss vom 22. Juni 1934 (AS 50 493; BBl 1934 I 969).
-[^41]: Zweiter Satz anngenommen in der Volksabstimmung vom 19. Mai 2019, in Kraft seit 1. Nov. 2020. Gewährleistungsbeschluss vom 11. März 2020 (BBl 2020 4671 Art. 4 147).
-[^42]: Angenommen in der Volksabstimmung vom 21. Jan. 1996, in Kraft seit 1. Febr. 1997. Gewährleistungsbeschluss vom 5. Juni 1997 (BBl 1997 III 955 Art. 1 Ziff. 5, I 1393).
+[^37]: Angenommen in der Volksabstimmung vom 26. Sept. 2004, in Kraft seit 1. Febr. 2006. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 6 2891).
+[^38]: Aufgehoben in der Volksabstimmung vom 10. Juni 1990, mit Wirkung seit 1. Aug. 1993. Gewährleistungsbeschluss vom 3. Okt. 1991 (BBl 1991 IV 198 Art. 1 Ziff. 7 II 1593).
+[^39]: Angenommen in der Volksabstimmung vom 9. Juni 1985, in Kraft seit 1. Jan. 1987. Gewährleistungsbeschluss vom 21. März 1986 (BBl 1986 I 893 Art. 1 Ziff. 5 113).
+[^40]: Angenommen in der Volksabstimmung vom 26. Dez. 1920, in Kraft seit 7. Jan. 1921 (Bd. XXVII 110; ABL 1921 10). Gewährleistungsbeschluss vom 17. Febr. 1921 (AS 37 142; BBl 1921 I 141).
+[^41]: Angenommen in der Volksabstimmung vom 11. März 1934, in Kraft seit 6. Juli 1934 (Bd. XXXXIV 55 56). Gewährleistungsbeschluss vom 22. Juni 1934 (AS 50 493; BBl 1934 I 969).
+[^42]: Zweiter Satz anngenommen in der Volksabstimmung vom 19. Mai 2019, in Kraft seit 1. Nov. 2020. Gewährleistungsbeschluss vom 11. März 2020 (BBl 2020 4671 Art. 4 147).
 [^43]: Angenommen in der Volksabstimmung vom 21. Jan. 1996, in Kraft seit 1. Febr. 1997. Gewährleistungsbeschluss vom 5. Juni 1997 (BBl 1997 III 955 Art. 1 Ziff. 5, I 1393).
-[^44]: Angenommen in der Volksabstimmung vom 21. Okt. 2007, in Kraft seit 1. April 2008. Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 3 1417).
-[^45]: Angenommen in der Volksabstimmung vom 2. Juni 1991, in Kraft seit 16. Aug. 1991. Gewährleistungsbeschluss vom 3. Okt. 1991 (BBl 1991 IV 200 Art. 1 Ziff. 5 III 1057).
-[^46]: Angenommen in der Volksabstimmung vom 10. Juni 1990, in Kraft seit 1. Aug. 1993. Gewährleistungsbeschluss vom 3. Okt. 1991 (BBl 1991 IV 198 Art. 1 Ziff. 7 II 1593).
-[^47]: Aufgehoben in der Volksabstimmung vom 24. Okt. 1993, mit Wirkung seit 1. Juni 1994. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).
-[^48]: Angenommen in der Volksabstimmung vom 24. Okt. 1993, in Kraft seit 1. Juni 1994. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).
-[^49]: Aufgehoben in der Volksabstimmung vom 24. Okt. 1993, mit Wirkung seit 1. Juni 1994. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).
+[^44]: Angenommen in der Volksabstimmung vom 21. Jan. 1996, in Kraft seit 1. Febr. 1997. Gewährleistungsbeschluss vom 5. Juni 1997 (BBl 1997 III 955 Art. 1 Ziff. 5, I 1393).
+[^45]: Angenommen in der Volksabstimmung vom 21. Okt. 2007, in Kraft seit 1. April 2008. Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 3 1417).
+[^46]: Angenommen in der Volksabstimmung vom 2. Juni 1991, in Kraft seit 16. Aug. 1991. Gewährleistungsbeschluss vom 3. Okt. 1991 (BBl 1991 IV 200 Art. 1 Ziff. 5 III 1057).
+[^47]: Angenommen in der Volksabstimmung vom 10. Juni 1990, in Kraft seit 1. Aug. 1993. Gewährleistungsbeschluss vom 3. Okt. 1991 (BBl 1991 IV 198 Art. 1 Ziff. 7 II 1593).
+[^48]: Aufgehoben in der Volksabstimmung vom 24. Okt. 1993, mit Wirkung seit 1. Juni 1994. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).
+[^49]: Angenommen in der Volksabstimmung vom 24. Okt. 1993, in Kraft seit 1. Juni 1994. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).
 [^50]: Aufgehoben in der Volksabstimmung vom 24. Okt. 1993, mit Wirkung seit 1. Juni 1994. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).
-[^51]: Angenommen in der Volksabstimmung vom 24. Okt. 1993, in Kraft seit 1. Juni 1994. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).
+[^51]: Aufgehoben in der Volksabstimmung vom 24. Okt. 1993, mit Wirkung seit 1. Juni 1994. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).
 [^52]: Angenommen in der Volksabstimmung vom 24. Okt. 1993, in Kraft seit 1. Juni 1994. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).
 [^53]: Angenommen in der Volksabstimmung vom 24. Okt. 1993, in Kraft seit 1. Juni 1994. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).
 [^54]: Angenommen in der Volksabstimmung vom 24. Okt. 1993, in Kraft seit 1. Juni 1994. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).
 [^55]: Angenommen in der Volksabstimmung vom 24. Okt. 1993, in Kraft seit 1. Juni 1994. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).
 [^56]: Angenommen in der Volksabstimmung vom 24. Okt. 1993, in Kraft seit 1. Juni 1994. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).
+[^57]: Angenommen in der Volksabstimmung vom 24. Okt. 1993, in Kraft seit 1. Juni 1994. Gewährleistungsbeschluss vom 12. Juni 1995 (BBl 1995 III 567 Art. 1 Ziff. 5 I 969).

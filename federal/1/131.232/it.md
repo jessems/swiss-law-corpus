@@ -4,8 +4,8 @@ sr: "131.232"
 eli: "https://fedlex.data.admin.ch/eli/cc/1907/5_611_1_1_fga"
 title: "Costituzione del Cantone del Vallese, dell'8 marzo 1907"
 lang: "it"
-version: "2020-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1907/5_611_1_1_fga/20200311/it/xml/fedlex-data-admin-ch-eli-cc-1907-5_611_1_1_fga-20200311-it-xml-3.xml"
+version: "2023-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1907/5_611_1_1_fga/20230306/it/xml/fedlex-data-admin-ch-eli-cc-1907-5_611_1_1_fga-20230306-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Traduzione[^1]
 
 Costituzione<br>del Cantone del Vallese
 
-dell’8 marzo 1907 (Stato 11 marzo 2020)[^2]
+dell’8 marzo 1907 (Stato 6 marzo 2023)[^2]
 
 In nome di Dio onnipotente!
 
@@ -115,6 +115,10 @@ Il diritto di petizione è garantito. La legge ne disciplina l’esercizio.
 
 Lo Stato emana prescrizioni concernenti la protezione dei lavoratori e prescrizioni volte ad assicurare la libertà del lavoro.
 
+###### Art. 14a[^8]
+
+Lo Stato emana prescrizioni concernenti la protezione contro i grandi predatori, nonché la limitazione e la regolazione del loro numero. È vietato promuovere l’aumento del numero di grandi predatori.
+
 ###### Art. 15
 
 Lo Stato promuove e sovvenziona, nei limiti delle sue risorse finanziarie:
@@ -149,7 +153,7 @@ Lo Stato fonda o sostiene mediante sussidi istituti di educazione per l’infanz
 
 La partecipazione finanziaria dello Stato nei casi previsti negli articoli 15, 16, 17, 18 e 19 è disciplinata da leggi speciali.
 
-###### Art. 21[^8]
+###### Art. 21[^9]
 
 <sup>1</sup> Lo Stato, i Comuni e le associazioni intercomunali di diritto pubblico provviste di personalità giuridica rispondono verso i terzi degli atti dei loro agenti.
 
@@ -171,11 +175,11 @@ Lo Stato sopperisce alle proprie spese con:
 - d. le indennità, i sussidi e le quote federali;
 - e. le imposte.
 
-###### Art. 24[^9]
+###### Art. 24[^10]
 
 Le imposte dello Stato e dei Comuni sono stabilite dalla legge. Essa sancisce il principio della progressione e l’esenzione al di sotto di un dato minimo vitale.
 
-###### Art. 25[^10]
+###### Art. 25[^11]
 
 <sup>1</sup> Il bilancio di previsione dello Stato deve presentare un’eccedenza di proventi e un’eccedenza di finanziamento che assicurino investimenti e partecipazioni agli investimenti di terzi necessari allo sviluppo armonioso del Cantone e permettano di garantire l’ammortamento di un eventuale disavanzo di bilancio, nonché un ammortamento del debito.
 
@@ -220,23 +224,23 @@ Le imposte dello Stato e dei Comuni sono stabilite dalla legge. Essa sancisce il
 Sono Vallesani:
 
 - a. coloro che, per diritto di nascita, sono cittadini di un Comune del Cantone;
-- b. i naturalizzati conformemente alla legislazione cantonale.[^11]
+- b. i naturalizzati conformemente alla legislazione cantonale.[^12]
 
-<sup>2</sup> a<sup>4</sup> …[^12]
+<sup>2</sup> a<sup>4</sup> …[^13]
 
-###### Art. 29[^13]
+###### Art. 29[^14]
 
 Qualsiasi cittadino del Cantone può acquistare la cittadinanza in altri Comuni politici, alle condizioni stabilite dalla legge.
 
 # Titolo quarto: Esercizio dei diritti popolari
 
-###### Art. 30[^14]
+###### Art. 30[^15]
 
 <sup>1</sup> Oltre alle competenze in materia di elezioni, votazioni e referendum obbligatorio in materia costituzionale, i cittadini dispongono dei diritti d’iniziativa e di referendum facoltativo.
 
 <sup>2</sup> La legge disciplina l’esercizio di tali diritti, nonché le procedure di consultazione e d’informazione dei cittadini.
 
-## Capitolo I:[^15] Diritto di referendum
+## Capitolo I:[^16] Diritto di referendum
 
 ###### Art. 31
 
@@ -265,7 +269,7 @@ Non sottostanno al voto del Popolo:
 
 <sup>2</sup> I decreti sono messi immediatamente in vigore. Sono sottoposti al voto del Popolo nell’anno successivo a richiesta di 3000 cittadini attivi o della maggioranza del Gran Consiglio. Se non vengono ratificati, decadono e non possono essere rinnovati.
 
-## Capitolo II:[^16] Diritto d’iniziativa
+## Capitolo II:[^17] Diritto d’iniziativa
 
 ###### Art. 33
 
@@ -323,7 +327,7 @@ I poteri pubblici sono:
 - b. il potere esecutivo e amministrativo;
 - c. il potere giudiziario.
 
-## Capitolo I:[^17] Potere legislativo
+## Capitolo I:[^18] Potere legislativo
 
 ### A. Attribuzioni
 
@@ -339,13 +343,13 @@ I poteri pubblici sono:
 
 <sup>2</sup> Esso approva i trattati internazionali e intercantonali e le convenzioni, fatte salve le competenze del Popolo e del Consiglio di Stato.
 
-<sup>3</sup> Esercita i diritti riservati ai Cantoni dagli articoli 86, 89, 89<sup>bis</sup> e 93 della Costituzione federale[^18] e risponde alle procedure di consultazione della Confederazione in materia d’impianti nucleari.
+<sup>3</sup> Esercita i diritti riservati ai Cantoni dagli articoli 86, 89, 89<sup>bis</sup> e 93 della Costituzione federale[^19] e risponde alle procedure di consultazione della Confederazione in materia d’impianti nucleari.
 
 ###### Art. 39
 
 <sup>1</sup> Il Gran Consiglio pronuncia sulla validità delle elezioni dei suoi membri.
 
-<sup>2</sup> Esso elegge il Tribunale cantonale, il presidente e il vicepresidente del medesimo, nonché i membri dell’ufficio del Ministero pubblico.[^19]
+<sup>2</sup> Esso elegge il Tribunale cantonale, il presidente e il vicepresidente del medesimo, nonché i membri dell’ufficio del Ministero pubblico.[^20]
 
 ###### Art. 40
 
@@ -389,8 +393,8 @@ Il Gran Consiglio ha segnatamente le seguenti attribuzioni:
 
 Il Gran Consiglio si riunisce di diritto:
 
-- a.[^20] in sessione costitutiva, il settimo lunedì dopo il suo rinnovo integrale;
-- b.[^21] in sessioni ordinarie, alle scadenze fissate dalla legge.
+- a.[^21] in sessione costitutiva, il settimo lunedì dopo il suo rinnovo integrale;
+- b.[^22] in sessioni ordinarie, alle scadenze fissate dalla legge.
 
 <sup>2</sup>
 
@@ -400,7 +404,7 @@ Il Gran Consiglio si riunisce in sessioni straordinarie:
 - b. su invito del Consiglio di Stato;
 - c. quando 20 deputati lo chiedano indicando gli oggetti da trattare.
 
-###### Art. 45[^22]
+###### Art. 45[^23]
 
 <sup>1</sup> Il Gran Consiglio elegge per un anno il proprio presidente e due vicepresidenti.
 
@@ -426,7 +430,7 @@ Il Gran Consiglio si riunisce in sessioni straordinarie:
 
 <sup>2</sup> Il Gran Consiglio può tuttavia decidere le porte chiuse se le circostanze lo esigano.
 
-###### Art. 49[^23]
+###### Art. 49[^24]
 
 <sup>1</sup> I disegni di legge e di decreto sono oggetto di duplice lettura.
 
@@ -450,11 +454,11 @@ Il Gran Consiglio si riunisce in sessioni straordinarie:
 
 <sup>2</sup> La legge definisce tali diritti e ne disciplina l’esercizio.
 
-## Capitolo II: Potere esecutivo[^24]
+## Capitolo II: Potere esecutivo[^25]
 
-### A. Elezione[^25]
+### A. Elezione[^26]
 
-###### Art. 52[^26]
+###### Art. 52[^27]
 
 <sup>1</sup> Il potere esecutivo e amministrativo è affidato al Consiglio di Stato, composto di cinque membri.
 
@@ -466,9 +470,9 @@ Il Gran Consiglio si riunisce in sessioni straordinarie:
 
 <sup>5</sup> I seggi divenuti vacanti in Consiglio di Stato sono riassegnati entro 60 giorni, eccetto che il rinnovo integrale si svolga nei quattro mesi successivi.
 
-<sup>6</sup> L’elezione dei membri del Consiglio di Stato si svolge a scrutinio di lista. Se non danno un esito definitivo il giorno fissato per le elezioni, le operazioni di voto sono riprese la terza domenica successiva.[^27]In tal caso, il risultato del primo turno e l’avviso del secondo sono pubblicati immediatamente.[^28]
+<sup>6</sup> L’elezione dei membri del Consiglio di Stato si svolge a scrutinio di lista. Se non danno un esito definitivo il giorno fissato per le elezioni, le operazioni di voto sono riprese la terza domenica successiva.[^28]In tal caso, il risultato del primo turno e l’avviso del secondo sono pubblicati immediatamente.[^29]
 
-<sup>7</sup> Si procede al secondo turno se al primo turno non è stata conseguita la maggioranza assoluta dei suffragi per tutti i seggi da assegnare. Al secondo turno risultano eletti i candidati che raccolgono il maggior numero di suffragi, anche se non ottengono la maggioranza assoluta. Tuttavia, se, al secondo turno, il numero di seggi da assegnare corrisponde a quello dei candidati proposti, questi sono proclamati eletti senza scrutinio. L’elezione tacita si applica anche al primo turno delle elezioni suppletive qualora vi sia un solo candidato e un solo seggio da assegnare.[^29]
+<sup>7</sup> Si procede al secondo turno se al primo turno non è stata conseguita la maggioranza assoluta dei suffragi per tutti i seggi da assegnare. Al secondo turno risultano eletti i candidati che raccolgono il maggior numero di suffragi, anche se non ottengono la maggioranza assoluta. Tuttavia, se, al secondo turno, il numero di seggi da assegnare corrisponde a quello dei candidati proposti, questi sono proclamati eletti senza scrutinio. L’elezione tacita si applica anche al primo turno delle elezioni suppletive qualora vi sia un solo candidato e un solo seggio da assegnare.[^30]
 
 <sup>8</sup> Se il numero dei candidati che hanno ottenuto la maggioranza assoluta supera quello dei seggi da assegnare, risultano eletti i candidati che hanno ottenuto il maggior numero di suffragi.
 
@@ -476,7 +480,7 @@ Il Gran Consiglio si riunisce in sessioni straordinarie:
 
 <sup>10</sup> In caso di parità di suffragi, decide la sorte.
 
-### B.[^30] Organizzazione e attribuzioni
+### B.[^31] Organizzazione e attribuzioni
 
 ###### Art. 53
 
@@ -541,7 +545,7 @@ Il Consiglio di Stato esercita segnatamente le seguenti competenze amministrativ
 
 <sup>1</sup> Il potere giudiziario è indipendente.
 
-<sup>2</sup> e <sup>3</sup> …[^31]
+<sup>2</sup> e <sup>3</sup> …[^32]
 
 ###### Art. 61
 
@@ -579,7 +583,7 @@ In via legislativa possono essere istituiti un tribunale di commercio e uno o pi
 
 <sup>2</sup> Questa Corte e questo Tribunale sono organizzati da leggi speciali.
 
-###### Art. 65a[^32]
+###### Art. 65a[^33]
 
 <sup>1</sup> Il Consiglio della magistratura è un’autorità indipendente di vigilanza sul potere giudiziario.
 
@@ -626,7 +630,7 @@ La legge determina inoltre:
 
 La legge determina l’organizzazione e le altre attribuzioni del Consiglio distrettuale.
 
-## Capitolo II:[^33] Ordinamento comunale
+## Capitolo II:[^34] Ordinamento comunale
 
 ### A. Disposizioni generali
 
@@ -681,7 +685,7 @@ In ogni Comune vi sono:
 
 <sup>2</sup> I regolamenti elaborati dai Comuni devono essere omologati dal Consiglio di Stato.
 
-<sup>3</sup> La legge può prevedere che importanti progetti dei Comuni siano sottoposti per omologazione o approvazione al Consiglio di Stato.[^34]
+<sup>3</sup> La legge può prevedere che importanti progetti dei Comuni siano sottoposti per omologazione o approvazione al Consiglio di Stato.[^35]
 
 <sup>4</sup> La legge determina le modalità dell’omologazione.
 
@@ -691,7 +695,7 @@ Sono considerati Comuni:
 
 - a. i Comuni politici;
 - b. i Comuni patriziali;
-- c.[^35] …
+- c.[^36] …
 
 ### B. Comuni politici
 
@@ -714,7 +718,7 @@ Nei Comuni in cui non vi è un Consiglio comunale, l’Assemblea comunale delibe
 - a. regolamenti comunali, salve le eccezioni previste dalla legge;
 - b. progetti importanti di vendita, concessione di diritti reali limitati, permuta, locazione, alienazione di capitali, concessione e emissione di prestiti, fideiussioni, rilascio e trasferimento di concessioni idriche;
 - c. nuove spese non vincolate il cui importo sia stabilito dalla legge;
-- d. bilancio di previsione e conti.[^36]
+- d. bilancio di previsione e conti.[^37]
 
 <sup>4</sup> Negli altri Comuni, il Consiglio comunale sostituisce l’Assemblea comunale, di cui ha almeno le stesse competenze, salvo in materia elettorale.
 
@@ -730,7 +734,7 @@ Il Municipio ha le seguenti attribuzioni:
 - b. elabora e applica i regolamenti comunali;
 - c. fa eseguire la legislazione cantonale;
 - d. nomina i dipendenti comunali;
-- e.[^37] elabora il progetto di bilancio di previsione.
+- e.[^38] elabora il progetto di bilancio di previsione.
 - f. allestisce i conti.
 
 <sup>2</sup> Nei Comuni in cui non vi è un Consiglio patriziale, il Municipio ne adempie le funzioni.
@@ -755,11 +759,11 @@ Il Comune patriziale è un ente di diritto pubblico incaricato di svolgere i com
 
 ### D. …
 
-###### Art. 83[^38]
+###### Art. 83[^39]
 
 # Titolo settimo: Modo di elezione, condizioni di eleggibilità, durata delle funzioni pubbliche
 
-###### Art. 84[^39]
+###### Art. 84[^40]
 
 <sup>1</sup> Il Gran Consiglio si compone di 130 deputati e di altrettanti supplenti ripartiti fra i Distretti ed eletti direttamente dal Popolo.
 
@@ -781,13 +785,13 @@ Il numero totale dei residenti svizzeri è diviso per 130. Il quoziente così ot
 
 <sup>2</sup> Il presidente e il vicepresidente del Consiglio di Stato sono eletti d’anno in anno. Il presidente uscente non è immediatamente rieleggibile.
 
-###### Art. 85a [^40]
+###### Art. 85a [^41]
 
-<sup>1</sup> I deputati al Consiglio degli Stati sono eletti direttamente dal Popolo in occasione delle elezioni per il rinnovo ordinario del Consiglio nazionale. L’elezione si svolge secondo il sistema maggioritario nell’intero Cantone, unico circondario elettorale.[^41]
+<sup>1</sup> I deputati al Consiglio degli Stati sono eletti direttamente dal Popolo in occasione delle elezioni per il rinnovo ordinario del Consiglio nazionale. L’elezione si svolge secondo il sistema maggioritario nell’intero Cantone, unico circondario elettorale.[^42]
 
-<sup>2</sup> L’elezione dei deputati al Consiglio degli Stati si svolge a scrutinio di lista. Se non danno un esito definitivo il giorno fissato per le elezioni, le operazioni di voto sono riprese la terza domenica successiva.[^42]In tal caso, il risultato del primo turno e l’avviso del secondo sono pubblicati immediatamente.[^43]
+<sup>2</sup> L’elezione dei deputati al Consiglio degli Stati si svolge a scrutinio di lista. Se non danno un esito definitivo il giorno fissato per le elezioni, le operazioni di voto sono riprese la terza domenica successiva.[^43]In tal caso, il risultato del primo turno e l’avviso del secondo sono pubblicati immediatamente.[^44]
 
-<sup>3</sup> Si procede al secondo turno se al primo turno non è stata conseguita la maggioranza assoluta dei suffragi per tutti i seggi da assegnare. Al secondo turno risultano eletti i candidati che raccolgono il maggior numero di suffragi, anche se non ottengono la maggioranza assoluta. Tuttavia, se, al secondo turno, il numero di seggi da assegnare corrisponde a quello dei candidati proposti, questi sono proclamati eletti senza scrutinio. L’elezione tacita si applica anche al primo turno delle elezioni suppletive qualora vi sia un solo candidato e un solo seggio da assegnare.[^44]
+<sup>3</sup> Si procede al secondo turno se al primo turno non è stata conseguita la maggioranza assoluta dei suffragi per tutti i seggi da assegnare. Al secondo turno risultano eletti i candidati che raccolgono il maggior numero di suffragi, anche se non ottengono la maggioranza assoluta. Tuttavia, se, al secondo turno, il numero di seggi da assegnare corrisponde a quello dei candidati proposti, questi sono proclamati eletti senza scrutinio. L’elezione tacita si applica anche al primo turno delle elezioni suppletive qualora vi sia un solo candidato e un solo seggio da assegnare.[^45]
 
 <sup>4</sup> Se il numero dei candidati che hanno ottenuto la maggioranza assoluta supera quello dei seggi da assegnare, risultano eletti i candidati che hanno ottenuto il maggior numero di suffragi.
 
@@ -799,7 +803,7 @@ Il numero totale dei residenti svizzeri è diviso per 130. Il quoziente così ot
 
 <sup>2</sup> Il neoeletto Gran Consiglio entra in funzione all’apertura della sessione costitutiva.
 
-###### Art. 87[^45]
+###### Art. 87[^46]
 
 <sup>1</sup> I membri del Consiglio comunale sono eletti dal corpo elettorale secondo il sistema proporzionale.
 
@@ -809,19 +813,19 @@ Il numero totale dei residenti svizzeri è diviso per 130. Il quoziente così ot
 
 <sup>4</sup> La legge stabilisce le modalità di elezione e la data della votazione.
 
-###### Art. 88[^46]
+###### Art. 88[^47]
 
 <sup>1</sup> I cittadini esercitano i diritti politici dall’età di 18 anni compiuti.
 
 <sup>2</sup> Qualsiasi avente diritto di voto è eleggibile alle funzioni pubbliche.
 
-###### Art. 89[^47]
+###### Art. 89[^48]
 
-<sup>1</sup> …[^48]
+<sup>1</sup> …[^49]
 
 <sup>2</sup> Il cittadino può votare in un solo Comune politico e patriziale.
 
-###### Art. 90[^49]
+###### Art. 90[^50]
 
 <sup>1</sup> La legge disciplina le incompatibilità.
 
@@ -840,17 +844,17 @@ Essa provvede segnatamente ad evitare che:
 
 <sup>5</sup> Non più di un membro del Consiglio di Stato può essere deputato alle Camere federali.
 
-###### Art. 91[^50]
+###### Art. 91[^51]
 
 ###### Art. 92
 
 I casi di esclusione dal diritto di voto e dal diritto di eleggibilità sono determinati dalla legislazione federale e cantonale.
 
-###### Art. 93 a 99[^51]
+###### Art. 93 a 99[^52]
 
-# Titolo ottavo: Revisione della Costituzione[^52]
+# Titolo ottavo: Revisione della Costituzione[^53]
 
-###### Art. 100[^53]
+###### Art. 100[^54]
 
 <sup>1</sup> 6000 cittadini attivi possono chiedere la revisione totale della Costituzione.
 
@@ -866,7 +870,7 @@ Il Gran Consiglio costata la nullità dell’iniziativa che:
 - d. nono rientri nell’ambito della Costituzione;
 - e. sia inattuabile.
 
-###### Art. 101[^54]
+###### Art. 101[^55]
 
 <sup>1</sup> L’iniziativa generica è sottoposta al voto del Popolo, con il preavviso del Gran Consiglio.
 
@@ -878,7 +882,7 @@ Il Gran Consiglio costata la nullità dell’iniziativa che:
 
 <sup>5</sup> Il Popolo decide simultaneamente se, in caso di voto affermativo, la revisione totale debba essere elaborata dal Gran Consiglio o da una Costituente.
 
-###### Art. 102[^55]
+###### Art. 102[^56]
 
 <sup>1</sup> La revisione parziale della Costituzione può essere chiesta mediante un’iniziativa popolare presentata sotto forma di progetto elaborato.
 
@@ -902,7 +906,7 @@ Se il Gran Consiglio adotta un controprogetto, i cittadini sono invitati a rispo
 
 <sup>3</sup> Le elezioni alla Costituente avvengono sulla stessa base di quelle al Gran Consiglio. Nessuna delle incompatibilità previste per quest’ultime è però loro applicabile.
 
-###### Art. 104[^56]
+###### Art. 104[^57]
 
 <sup>1</sup> Il Gran Consiglio può procedere anche di moto proprio a una revisione della Costituzione.
 
@@ -924,7 +928,7 @@ Nelle votazioni indette in esecuzione degli articoli 102 e 105 decide la maggior
 
 <sup>2</sup> Le firme a sostegno della domanda sono raccolte per Comune e il diritto di voto dei firmatari dev’essere attestato dal sindaco. Questi deve anche sincerarsi dell’autenticità delle firme che gli sembrano sospette.
 
-# Titolo nono:[^57] Disposizioni transitorie (diritti popolari e poteri pubblici, incompatibilità)
+# Titolo nono:[^58] Disposizioni transitorie (diritti popolari e poteri pubblici, incompatibilità)
 
 ###### Art. 108
 
@@ -1381,7 +1385,8 @@ Garanzie
 - – revisione della Costituzione 100ss
 - – sede del 27
 - – sessione costitutiva del 86
-- [tab]
+
+**Grandi****predatori** 14*a*
 
 **Imposta(e)**
 
@@ -1724,8 +1729,6 @@ Referendum
 
 Revisione della Costituzione 100ss
 
-- [tab]
-
 Scuola(e)
 
 - – gratuità delle scuole pubbliche 13
@@ -1916,53 +1919,54 @@ Votazioni
 [^5]: Accettato nella votazione popolare del 10 giu. 1990, in vigore il 1° ago. 1993. Garanzia dell’AF del 3 ott. 1991 (FF 1991 IV 186 art. 1 n. 7 II 1333).
 [^6]: Accettato nella votazione popolare del 24 ott. 1993, in vigore dal 1° giu. 1994. Garanzia dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 5 I 804).
 [^7]: Accettato nella votazione popolare del 13 giu. 1999, in vigore dal 1° gen. 2001. Garanzia dell’AF del 14 giu. 2000 (FF 2000 3232 art. 1 n. 7 990).
-[^8]: Accettato nella votazione popolare del 26 set. 1976, in vigore il 1° gen. 1977. Garanzia dell’AF del 23 giu. 1977 (FF 1977 II 915 art. 1 n. 5 224).
-[^9]: Accettato nella votazione popolare del 26 dic. 1920, in vigore il 7 gen. 1921 (T. XXVII 119; Bulletin Officiel du Canton du Valais, BO, 1921 10). Garanzia dell’AF del 17 feb. 1921 (RO 37 142; FF 1921 I 143 ediz. franc.).
-[^10]: Accettato nella votazione popolare del 22 set. 2002, in vigore dal 1° gen. 2005. Garanzia dell’AF del 24 set. 2003 (FF 2003 5989 art. 1 n. 4 2908).
-[^11]: Accettato nella votazione popolare dell’11 mar. 2007, in vigore dal 1° gen. 2008. Garanzia dell’AF del 6 mar. 2008 (FF 2008 2171 art. 1 n. 10, 2007 6913).
-[^12]: Abrogati nella votazione popolare dell’11 mar. 2007, con effetto dal 1° gen. 2008. Garanzia dell’AF del 6 mar. 2008 (FF 2008 2171 art. 1 n. 10, 2007 6913).
-[^13]: Accettato nella votazione popolare dell’11 mar. 2007, in vigore dal 1° gen. 2008. Garanzia dell’AF del 6 mar. 2008 (FF 2008 2171 art. 1 n. 10, 2007 6913).
-[^14]: Accettato nella votazione popolare del 24 ott. 1993, in vigore dal 1° giu. 1994. Garanzia dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 5 I 804).
+[^8]: Accettato nella votazione popolare del 28 nov. 2021, in vigore dal 1° mag. 2023. Garanzia dell’AF del 6 mar. 2023 (FF 2023 724 art. 5; 2022 2963).
+[^9]: Accettato nella votazione popolare del 26 set. 1976, in vigore il 1° gen. 1977. Garanzia dell’AF del 23 giu. 1977 (FF 1977 II 915 art. 1 n. 5 224).
+[^10]: Accettato nella votazione popolare del 26 dic. 1920, in vigore il 7 gen. 1921 (T. XXVII 119; Bulletin Officiel du Canton du Valais, BO, 1921 10). Garanzia dell’AF del 17 feb. 1921 (RO 37 142; FF 1921 I 143 ediz. franc.).
+[^11]: Accettato nella votazione popolare del 22 set. 2002, in vigore dal 1° gen. 2005. Garanzia dell’AF del 24 set. 2003 (FF 2003 5989 art. 1 n. 4 2908).
+[^12]: Accettato nella votazione popolare dell’11 mar. 2007, in vigore dal 1° gen. 2008. Garanzia dell’AF del 6 mar. 2008 (FF 2008 2171 art. 1 n. 10, 2007 6913).
+[^13]: Abrogati nella votazione popolare dell’11 mar. 2007, con effetto dal 1° gen. 2008. Garanzia dell’AF del 6 mar. 2008 (FF 2008 2171 art. 1 n. 10, 2007 6913).
+[^14]: Accettato nella votazione popolare dell’11 mar. 2007, in vigore dal 1° gen. 2008. Garanzia dell’AF del 6 mar. 2008 (FF 2008 2171 art. 1 n. 10, 2007 6913).
 [^15]: Accettato nella votazione popolare del 24 ott. 1993, in vigore dal 1° giu. 1994. Garanzia dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 5 I 804).
 [^16]: Accettato nella votazione popolare del 24 ott. 1993, in vigore dal 1° giu. 1994. Garanzia dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 5 I 804).
 [^17]: Accettato nella votazione popolare del 24 ott. 1993, in vigore dal 1° giu. 1994. Garanzia dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 5 I 804).
-[^18]: [CS 1 3; RO 1949 II 1614, 1977 807 2228 ediz. franc.]. Alle disp. menzionate corrispondono attualmente gli art. 45, 136, 140, 141, 151, 159, 160 e 165 della Cost. federale del 18 apr. 1999 (RS 101).
-[^19]: Accettato nella votazione popolare del 25 set. 2017, in vigore dal 1° feb. 2018. Garanzia dell’AF del 5 dic. 2017 (FF 2018 35 art. 3, 2017 4997).
-[^20]: Accettato nella votazione popolare del 19 mag. 2019, in vigore dal 1° nov. 2020. Garanzia dell’AF dell’11 mar. 2020 (FF 2020 4199 art. 4 137).
-[^21]: Accettato nella votazione popolare del 24 set. 2000, in vigore dal 1° mag. 2002. Garanzia dell’AF dell’11 dic. 2001 (FF 2001 5802 art. 1 n. 7 4365).
+[^18]: Accettato nella votazione popolare del 24 ott. 1993, in vigore dal 1° giu. 1994. Garanzia dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 5 I 804).
+[^19]: [CS 1 3; RO 1949 II 1614, 1977 807 2228 ediz. franc.]. Alle disp. menzionate corrispondono attualmente gli art. 45, 136, 140, 141, 151, 159, 160 e 165 della Cost. federale del 18 apr. 1999 (RS 101).
+[^20]: Accettato nella votazione popolare del 25 set. 2017, in vigore dal 1° feb. 2018. Garanzia dell’AF del 5 dic. 2017 (FF 2018 35 art. 3, 2017 4997).
+[^21]: Accettato nella votazione popolare del 19 mag. 2019, in vigore dal 1° nov. 2020. Garanzia dell’AF dell’11 mar. 2020 (FF 2020 4199 art. 4 137).
 [^22]: Accettato nella votazione popolare del 24 set. 2000, in vigore dal 1° mag. 2002. Garanzia dell’AF dell’11 dic. 2001 (FF 2001 5802 art. 1 n. 7 4365).
 [^23]: Accettato nella votazione popolare del 24 set. 2000, in vigore dal 1° mag. 2002. Garanzia dell’AF dell’11 dic. 2001 (FF 2001 5802 art. 1 n. 7 4365).
-[^24]: Accettato nella votazione popolare del 24 ott. 1993, in vigore dal 1° giu. 1994. Garanzia dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 5 I 804).
+[^24]: Accettato nella votazione popolare del 24 set. 2000, in vigore dal 1° mag. 2002. Garanzia dell’AF dell’11 dic. 2001 (FF 2001 5802 art. 1 n. 7 4365).
 [^25]: Accettato nella votazione popolare del 24 ott. 1993, in vigore dal 1° giu. 1994. Garanzia dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 5 I 804).
-[^26]: Accettato nella votazione popolare del 26 dic. 1920, in vigore il 7 gen. 1921 (T. XXVII 119; BO 1921 10). Garanzia dell’AF del 17 feb. 1921 (RO 37 142; FF 1921 I 143 ediz. franc.).
-[^27]: Secondo periodo accettato nella votazione popolare del 19 mag. 2019, in vigore dal 1° nov. 2020. Garanzia dell’AF dell’11 mar. 2020 (FF 2020 4199 art. 4 137).
-[^28]: Accettato nella votazione popolare del 21 gen. 1996, in vigore dal 1° feb. 1997. Garanzia dell’AF del 5 giu. 1997 (FF 1997 III 811 art. 1 n. 5 I 1268).
+[^26]: Accettato nella votazione popolare del 24 ott. 1993, in vigore dal 1° giu. 1994. Garanzia dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 5 I 804).
+[^27]: Accettato nella votazione popolare del 26 dic. 1920, in vigore il 7 gen. 1921 (T. XXVII 119; BO 1921 10). Garanzia dell’AF del 17 feb. 1921 (RO 37 142; FF 1921 I 143 ediz. franc.).
+[^28]: Secondo periodo accettato nella votazione popolare del 19 mag. 2019, in vigore dal 1° nov. 2020. Garanzia dell’AF dell’11 mar. 2020 (FF 2020 4199 art. 4 137).
 [^29]: Accettato nella votazione popolare del 21 gen. 1996, in vigore dal 1° feb. 1997. Garanzia dell’AF del 5 giu. 1997 (FF 1997 III 811 art. 1 n. 5 I 1268).
-[^30]: Accettato nella votazione popolare del 24 ott. 1993, in vigore dal 1° giu. 1994. Garanzia dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 5 I 804).
-[^31]: Abrogati nella votazione popolare del 24 ott. 1993, con effetto dal 1° giu. 1994. Garanzia dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 5 I 804).
-[^32]: Accettato nella votazione popolare del 25 set. 2017, in vigore dal 1° feb. 2018. Garanzia dell’AF del 5 dic. 2017 (FF 2018 35 art. 3, 2017 4997).
-[^33]: Accettato nella votazione popolare del 28 set. 1975, in vigore il 1° feb. 1981. Garanzia dell’AF del 24 giu. 1976 (FF 1976 II 1037 art. 1 n. 2 577).
-[^34]: Accettato nella votazione popolare del 26 set. 2004, in vigore dal 1° feb. 2006. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 6 2579).
-[^35]: Abrogato nella votazione popolare del 10 giu. 1990, con effetto dal 1° ago. 1993. Garanzia dell’AF del 3 ott. 1991 (FF 1991 IV 186 art. 1 n. 7 II 1333).
-[^36]: Accettato nella votazione popolare del 26 set. 2004, in vigore dal 1° feb. 2006. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 6 2579).
+[^30]: Accettato nella votazione popolare del 21 gen. 1996, in vigore dal 1° feb. 1997. Garanzia dell’AF del 5 giu. 1997 (FF 1997 III 811 art. 1 n. 5 I 1268).
+[^31]: Accettato nella votazione popolare del 24 ott. 1993, in vigore dal 1° giu. 1994. Garanzia dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 5 I 804).
+[^32]: Abrogati nella votazione popolare del 24 ott. 1993, con effetto dal 1° giu. 1994. Garanzia dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 5 I 804).
+[^33]: Accettato nella votazione popolare del 25 set. 2017, in vigore dal 1° feb. 2018. Garanzia dell’AF del 5 dic. 2017 (FF 2018 35 art. 3, 2017 4997).
+[^34]: Accettato nella votazione popolare del 28 set. 1975, in vigore il 1° feb. 1981. Garanzia dell’AF del 24 giu. 1976 (FF 1976 II 1037 art. 1 n. 2 577).
+[^35]: Accettato nella votazione popolare del 26 set. 2004, in vigore dal 1° feb. 2006. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 6 2579).
+[^36]: Abrogato nella votazione popolare del 10 giu. 1990, con effetto dal 1° ago. 1993. Garanzia dell’AF del 3 ott. 1991 (FF 1991 IV 186 art. 1 n. 7 II 1333).
 [^37]: Accettato nella votazione popolare del 26 set. 2004, in vigore dal 1° feb. 2006. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 6 2579).
-[^38]: Abrogato nella votazione popolare del 10 giu. 1990, con effetto dal 1° ago. 1993. Garanzia dell’AF del 3 ott. 1991 (FF 1991 IV 186 art. 1 n. 7 II 1333).
-[^39]: Accettato nella votazione popolare del 9 giu. 1985, in vigore dal 1° gen. 1987. Garanzia dell’AF del 21 mar. 1986 (FF 1986 I 747 art. 1 n. 5 109).
-[^40]: Accettato nella votazione popolare del 26 dic. 1920, in vigore il 7 gen. 1921 (T. XXVII 119; BO 1921 10). Garanzia dell’AF del 17 feb. 1921 (RO 37 142; FF 1921 I 143 ediz. franc.).
-[^41]: Accettato nella votazione popolare dell’11 mar. 1934, in vigore il 6 lug. 1934 (T. XXXIV 76). Garanzia dell’AF del 22 giu. 1934 (RO 50 508; FF 1934 I 977 ediz. franc.).
-[^42]: Secondo periodo accettato nella votazione popolare del 19 mag. 2019, in vigore dal 1° nov. 2020. Garanzia dell’AF dell’11 mar. 2020 (FF 2020 4199 art. 4 137).
-[^43]: Accettato nella votazione popolare del 21 gen. 1996, in vigore dal 1° feb. 1997. Garanzia dell’AF del 5 giu. 1997 (FF 1997 III 811 art. 1 n. 5 I 1268).
+[^38]: Accettato nella votazione popolare del 26 set. 2004, in vigore dal 1° feb. 2006. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 6 2579).
+[^39]: Abrogato nella votazione popolare del 10 giu. 1990, con effetto dal 1° ago. 1993. Garanzia dell’AF del 3 ott. 1991 (FF 1991 IV 186 art. 1 n. 7 II 1333).
+[^40]: Accettato nella votazione popolare del 9 giu. 1985, in vigore dal 1° gen. 1987. Garanzia dell’AF del 21 mar. 1986 (FF 1986 I 747 art. 1 n. 5 109).
+[^41]: Accettato nella votazione popolare del 26 dic. 1920, in vigore il 7 gen. 1921 (T. XXVII 119; BO 1921 10). Garanzia dell’AF del 17 feb. 1921 (RO 37 142; FF 1921 I 143 ediz. franc.).
+[^42]: Accettato nella votazione popolare dell’11 mar. 1934, in vigore il 6 lug. 1934 (T. XXXIV 76). Garanzia dell’AF del 22 giu. 1934 (RO 50 508; FF 1934 I 977 ediz. franc.).
+[^43]: Secondo periodo accettato nella votazione popolare del 19 mag. 2019, in vigore dal 1° nov. 2020. Garanzia dell’AF dell’11 mar. 2020 (FF 2020 4199 art. 4 137).
 [^44]: Accettato nella votazione popolare del 21 gen. 1996, in vigore dal 1° feb. 1997. Garanzia dell’AF del 5 giu. 1997 (FF 1997 III 811 art. 1 n. 5 I 1268).
-[^45]: Accettato nella votazione popolare del 21 ott. 2007, in vigore dal 1° apr. 2008. Garanzia dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 3 1187).
-[^46]: Accettato nella votazione popolare del 2 giu. 1991, in vigore il 16 ago. 1991. Garanzia dell’AF del 3 ott. 1991 (FF 1991 IV 187 art. 1 n. 5, III 878).
-[^47]: Accettato nella votazione popolare del 10 giu. 1990, in vigore il 1° ago. 1993. Garanzia dell’AF del 3 ott. 1991 (FF 1991 IV 186 art. 1 n. 7 II 1333).
-[^48]: Abrogato nella votazione popolare del 24 ott. 1993, con effetto dal 1° giu. 1994. Garanzia dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 5 I 804).
-[^49]: Accettato nella votazione popolare del 24 ott. 1993, in vigore dal 1° giu. 1994. Garanzia dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 5 I 804).
-[^50]: Abrogato nella votazione popolare del 24 ott. 1993, con effetto dal 1° giu. 1994. Garanzia dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 5 I 804).
-[^51]: Abrogati nella votazione popolare del 24 ott. 1993, con effetto dal 1° giu. 1994. Garanzia dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 5 I 804).
-[^52]: Accettato nella votazione popolare del 24 ott. 1993, in vigore dal 1° giu. 1994. Garanzia dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 5 I 804).
+[^45]: Accettato nella votazione popolare del 21 gen. 1996, in vigore dal 1° feb. 1997. Garanzia dell’AF del 5 giu. 1997 (FF 1997 III 811 art. 1 n. 5 I 1268).
+[^46]: Accettato nella votazione popolare del 21 ott. 2007, in vigore dal 1° apr. 2008. Garanzia dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 3 1187).
+[^47]: Accettato nella votazione popolare del 2 giu. 1991, in vigore il 16 ago. 1991. Garanzia dell’AF del 3 ott. 1991 (FF 1991 IV 187 art. 1 n. 5, III 878).
+[^48]: Accettato nella votazione popolare del 10 giu. 1990, in vigore il 1° ago. 1993. Garanzia dell’AF del 3 ott. 1991 (FF 1991 IV 186 art. 1 n. 7 II 1333).
+[^49]: Abrogato nella votazione popolare del 24 ott. 1993, con effetto dal 1° giu. 1994. Garanzia dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 5 I 804).
+[^50]: Accettato nella votazione popolare del 24 ott. 1993, in vigore dal 1° giu. 1994. Garanzia dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 5 I 804).
+[^51]: Abrogato nella votazione popolare del 24 ott. 1993, con effetto dal 1° giu. 1994. Garanzia dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 5 I 804).
+[^52]: Abrogati nella votazione popolare del 24 ott. 1993, con effetto dal 1° giu. 1994. Garanzia dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 5 I 804).
 [^53]: Accettato nella votazione popolare del 24 ott. 1993, in vigore dal 1° giu. 1994. Garanzia dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 5 I 804).
 [^54]: Accettato nella votazione popolare del 24 ott. 1993, in vigore dal 1° giu. 1994. Garanzia dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 5 I 804).
 [^55]: Accettato nella votazione popolare del 24 ott. 1993, in vigore dal 1° giu. 1994. Garanzia dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 5 I 804).
 [^56]: Accettato nella votazione popolare del 24 ott. 1993, in vigore dal 1° giu. 1994. Garanzia dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 5 I 804).
 [^57]: Accettato nella votazione popolare del 24 ott. 1993, in vigore dal 1° giu. 1994. Garanzia dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 5 I 804).
+[^58]: Accettato nella votazione popolare del 24 ott. 1993, in vigore dal 1° giu. 1994. Garanzia dell’AF del 12 giu. 1995 (FF 1995 III 537 art. 1 n. 5 I 804).
