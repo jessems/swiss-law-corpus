@@ -1,10 +1,10 @@
 ---
 jurisdiction: "FR"
 number: "431.1.13"
-title: "Verordnung über die Aufnahmekapazität und den Eignungstest für den Bachelor of Medicine (BMed) an der Universität Freiburg im akademischen Jahr 2022/23"
+title: "Verordnung über die Aufnahmekapazität und den Eignungstest für den Bachelor of Medicine (BMed) an der Universität Freiburg im akademischen Jahr 2023/24"
 lang: "de"
-version: "2022-03-08"
-source: "https://www.lexfind.ch/tolv/220522/de"
+version: "2023-03-07"
+source: "https://www.lexfind.ch/tolv/227199/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6628"
 format: "pdf"
 ---
@@ -12,22 +12,25 @@ format: "pdf"
 431.1.13
 Verordnung über die Aufnahmekapazität
 und den Eignungstest für den Bachelor of Medicine (BMed)
-an der Universität Freiburg im akademischen Jahr 2022/23
-vom 08.03.2022 (Fassung in Kraft getreten am 08.03.2022)
+an der Universität Freiburg im akademischen Jahr 2023/24
+vom 07.03.2023 (Fassung in Kraft getreten am 07.03.2023)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 19. November 1997 über die Universität (UniG);
 in Erwägung:
-Am 24. Februar 2022 hat die Schweizerische Hochschulkonferenz aufgrund
+Am 23. Februar 2023 hat die Schweizerische Hochschulkonferenz aufgrund
 der Feststellung, dass die Aufnahmekapazitäten erneut bei Weitem überschritten wurden und Umteilungen an andere Universitäten nicht ausreichten,
 ihre Empfehlung an die Universitätskantone Basel-Stadt, Basel-Land, Bern,
 Freiburg, Tessin und Zürich und an den ETH-Rat erneuert, einen Eignungstest für das Studium der Human- und Zahnmedizin durchzuführen.
-Die Durchführung des Eignungstests in Freiburg gewährleistet den Studierenden, dass sie ihr Studium an einer anderen Universität fortsetzen können,
-weil bekannterweise ein Grossteil der Studierenden das Studium an einer der
-deutschsprachigen Universitäten fortsetzt, die den Eignungstest eingeführt
-haben.
-Das Rektorat der Universität Freiburg hat in seiner Sitzung vom 31. Januar
-2022 zur Durchführung eines Eignungstests unter diesen Umständen positiv
+Die Ablegung des Eignungstests in Freiburg erlaubt den Freiburger Studienanwärterinnen und -anwärtern, ihr Studium gegebenenfalls an der Universität
+eines anderen Kantons aufnehmen zu können. Tatsächlich absolviert ein
+Grossteil der Freiburger Medizinstudierenden das Studium an einer Deutschschweizer Universität, die den Eignungstest ebenfalls durchführt.
+Aufgrund des Entscheids vom 25. November 2021 des Hochschulrats, ab
+2023 die Kostenbeteiligung der Studienanwärterinnen und -anwärter für den
+Eignungstest von 200 auf 300 Franken zu erhöhen, wurde Artikel 6 Abs. 1
+dieser Verordnung für das akademische Jahr 2023/24 entsprechend angepasst.
+Das Rektorat der Universität Freiburg hat in seiner Sitzung vom 30. Januar
+2023 zur Durchführung eines Eignungstests unter diesen Umständen positiv
 Stellung genommen.
 Auf Antrag der Direktion für Bildung und kulturelle Angelegenheiten,
 
@@ -37,11 +40,6 @@ Geltungsbereich
 1
 In dieser Verordnung werden die Zulassungsbeschränkungen zum Bachelor
 of Medicine (BMed) mit dem Verfahren eines Eignungstests geregelt.
-Art. 2
-Aufnahmekapazität
-1
-Für das akademische Jahr 2022/23 wurde die Aufnahmekapazität für das
-erste Studienjahr der Humanmedizin auf 125 Plätze festgesetzt.
 
 1
 
@@ -49,6 +47,11 @@ erste Studienjahr der Humanmedizin auf 125 Plätze festgesetzt.
 
 Universität, Bachelor of Medicine (BMed) – V
 
+Art. 2
+Aufnahmekapazität
+1
+Für das akademische Jahr 2023/24 wurde die Aufnahmekapazität für das
+erste Studienjahr der Humanmedizin auf 125 Plätze festgesetzt.
 Art. 3
 Anmeldung zum Humanmedizinstudium
 1
@@ -65,16 +68,16 @@ swissuniversities wird mit der Organisation und Durchführung des Eignungstests 
 Art. 6
 Kostenbeteiligung
 1
-Studienanwärterinnen und -anwärter müssen sich mit 200 Franken an den
+Studienanwärterinnen und -anwärter müssen sich mit 300 Franken an den
 Kosten der Durchführung des Eignungstests beteiligen.
 2
-Wer diesen Betrag nicht bis spätestens 24. Mai 2022 bei swissuniversities
-einbezahlt, wird nicht zum Eignungstest zugelassen. Die Anmeldung gilt als
-zurückgezogen.
+Wer diesen Betrag nicht bis spätestens 23. Mai 2023 bei swissuniversities
+einbezahlt, wird nicht zum Eignungstest zugelassen. Die Anmeldung gilt
+dann als zurückgezogen.
 Art. 7
 Datum des Eignungstests
 1
-Gemäss Entscheid der Schweizerischen Hochschulkonferenz wird der Eignungstest für das akademische Jahr 2022/23 am 8. Juli 2022 durchgeführt.
+Gemäss Entscheid der Schweizerischen Hochschulkonferenz wird der Eignungstest für das akademische Jahr 2023/24 am 7. Juli 2023 durchgeführt.
 Art. 8
 Unregelmässigkeiten während des Eignungstests
 1
@@ -83,11 +86,7 @@ von der weiteren Teilnahme am Test ausgeschlossen werden. Als Testergebnis zähl
 2
 Wer das Testergebnis durch Unredlichkeit zu beeinflussen versucht, kann
 von der Aufsichtsperson von der weiteren Teilnahme am Test ausgeschlossen
-werden. Unredlichkeiten sind insbesondere das Verwenden unerlaubter Hilfsmittel sowie das Bearbeiten eines Testabschnittes ausserhalb der dafür zugestandenen Zeit.
-3
-Wird eine Studienanwärterin oder ein Studienanwärter wegen Unredlichkeit
-von der weiteren Teilnahme am Test ausgeschlossen oder werden Unredlichkeiten nach Abschluss des Tests festgestellt, so gilt ein Testergebnis von null
-Punkten.
+werden. Unredlichkeiten sind insbesondere das Verwenden unerlaubter Hilfsmittel und das Bearbeiten eines Testabschnittes ausserhalb der dafür zugestandenen Zeit.
 
 2
 
@@ -95,12 +94,16 @@ Punkten.
 
 Universität, Bachelor of Medicine (BMed) – V
 
+Wird eine Studienanwärterin oder ein Studienanwärter wegen Unredlichkeit
+von der weiteren Teilnahme am Test ausgeschlossen oder werden Unredlichkeiten nach Abschluss des Tests festgestellt, so gilt ein Testergebnis von null
+Punkten.
+4
 Diese Regelung gilt unabhängig vom jeweiligen Testort für alle Studienanwärterinnen und -anwärter, die als Studienort erster Wahl die Universität
 Freiburg angegeben haben. Studienanwärterinnen und -anwärter, die mit der
 getroffenen Massnahme nicht einverstanden sind, können vom Rektorat der
 Universität einen Entscheid verlangen, gegen den Beschwerde eingereicht
 werden kann.
-4
+3
 
 Art. 9
 Zuteilung der Studienplätze und -orte
@@ -110,7 +113,7 @@ swissuniversities teilt die Studienplätze gestützt auf die Testergebnisse zu.
 swissuniversities verteilt die Studienanwärterinnen und -anwärter mit einem
 ausreichenden Testergebnis auf die Universitäten, die am Verfahren des Eignungstests beteiligt sind. Die Aufnahmekapazitäten werden bei der Verteilung berücksichtigt.
 3
-Bei der Zuteilung der Studienorte entspricht swissuniversities nach Möglichkeit den Wünschen der Studienanwärterinnen und -anwärter. swissuniversities berücksichtigt dabei den Wohnsitz, das Testergebnis sowie in Ausnahmefällen die persönlichen Verhältnisse der Studienanwärterinnen und -anwärter.
+Bei der Zuteilung der Studienorte entspricht swissuniversities nach Möglichkeit den Wünschen der Studienanwärterinnen und -anwärter. swissuniversities berücksichtigt dabei den Wohnsitz, das Testergebnis und in Ausnahmefällen die persönlichen Verhältnisse der Studienanwärterinnen und -anwärter.
 4
 Die Zulassungsbedingungen der Universität Freiburg bleiben vorbehalten.
 Art. 10
@@ -127,16 +130,17 @@ Zulassungsentscheid
 1
 Die Dienststelle für Zulassung und Einschreibung eröffnet den Studienanwärterinnen und -anwärtern, die als Studienort erster Wahl die Universität
 Freiburg angegeben haben, den Entscheid über die Zulassung.
-2
-Zudem eröffnet sie den Entscheid über die Zulassung den Studienanwärterinnen und -anwärtern, die als Studienort erster Wahl eine andere Universität
-angegeben haben und durch Umteilung einen Studienplatz an der Universität
-Freiburg zugeteilt erhalten.
 
 3
 
 431.1.13
 
 Universität, Bachelor of Medicine (BMed) – V
+
+Zudem eröffnet sie den Entscheid über die Zulassung den Studienanwärterinnen und -anwärtern, die als Studienort erster Wahl eine andere Universität
+angegeben haben und durch Umteilung einen Studienplatz an der Universität
+Freiburg zugeteilt erhalten.
+2
 
 Art. 12
 Bestätigung des Studienplatzes
@@ -166,14 +170,10 @@ Human-, Zahn-, Veterinärmedizin oder Chiropraktik (MMed) ein Studium in
 Humanmedizin absolvieren möchten, können zugelassen werden, sofern sie
 die übrigen Zulassungsbedingungen erfüllen und freie Studienplätze vorhanden sind.
 4
-Studierende der Humanmedizin von anderen Universitäten, die ohne Absolvierung des Eignungstests zum Studium zugelassen wurden, sowie Studierende anderer Studienrichtungen können zum Studium der Humanmedizin zugelassen werden, sofern sie das Verfahren gemäss den Artikeln 4 und 5 dieser
+Studierende der Humanmedizin von anderen Universitäten, die ohne Absolvierung des Eignungstests zum Studium zugelassen wurden, und Studierende
+anderer Studienrichtungen können zum Studium der Humanmedizin zugelassen werden, sofern sie das Verfahren gemäss den Artikeln 4 und 5 dieser
 Verordnung durchlaufen haben, die übrigen Zulassungsbedingungen erfüllen
 und freie Studienplätze vorhanden sind.
-Art. 14
-Vorbehaltene Bestimmungen
-1
-Die allgemeinen Zulassungsbedingungen der Universität Freiburg und die
-Bestimmungen über die Zulassung ausländischer Kandidatinnen und Kandidaten zum Medizinstudium an der Universität Freiburg bleiben vorbehalten.
 
 4
 
@@ -181,6 +181,11 @@ Bestimmungen über die Zulassung ausländischer Kandidatinnen und Kandidaten zum
 
 Universität, Bachelor of Medicine (BMed) – V
 
+Art. 14
+Vorbehaltene Bestimmungen
+1
+Die allgemeinen Zulassungsbedingungen der Universität Freiburg und die
+Bestimmungen über die Zulassung ausländischer Kandidatinnen und Kandidaten zum Medizinstudium an der Universität Freiburg bleiben vorbehalten.
 Art. 15
 Rechtsmittel
 1
@@ -196,7 +201,7 @@ Gegen Entscheide des Rektorats kann bei der Rekurskommission der Universität Fr
 Universität, Bachelor of Medicine (BMed) – V
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
-08.03.2022
+07.03.2023
 
 Berührtes Element
 Erlass
@@ -205,8 +210,8 @@ Erlass
 Grunderlass
 
 Inkrafttreten Quelle (ASF seit 2002)
-08.03.2022
-2022_028
+07.03.2023
+2023_031
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -216,10 +221,10 @@ Erlass
 Grunderlass
 
 Beschluss
-08.03.2022
+07.03.2023
 
 6
 
 Inkrafttreten Quelle (ASF seit 2002)
-08.03.2022
-2022_028
+07.03.2023
+2023_031

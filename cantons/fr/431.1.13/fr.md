@@ -1,10 +1,10 @@
 ---
 jurisdiction: "FR"
 number: "431.1.13"
-title: "Verordnung über die Aufnahmekapazität und den Eignungstest für den Bachelor of Medicine (BMed) an der Universität Freiburg im akademischen Jahr 2022/23"
+title: "Verordnung über die Aufnahmekapazität und den Eignungstest für den Bachelor of Medicine (BMed) an der Universität Freiburg im akademischen Jahr 2023/24"
 lang: "fr"
-version: "2022-03-08"
-source: "https://www.lexfind.ch/tolv/220522/fr"
+version: "2023-03-07"
+source: "https://www.lexfind.ch/tolv/227199/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6628"
 format: "pdf"
 ---
@@ -12,20 +12,23 @@ format: "pdf"
 431.1.13
 Ordonnance concernant la capacité d'accueil et le test
 d'aptitudes pour le Bachelor of Medicine (BMed)
-à l'Université de Fribourg pour l'année académique 2022/23
-du 08.03.2022 (version entrée en vigueur le 08.03.2022)
+à l'Université de Fribourg pour l'année académique 2023/24
+du 07.03.2023 (version entrée en vigueur le 07.03.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 19 novembre 1997 sur l'Université (LUni);
 Considérant:
-Le 24 février 2022, la Conférence suisse des hautes écoles, après avoir
-constaté que les capacités d'accueil étaient une nouvelle fois largement dépassées et que des transferts d'une université à l'autre ne parvenaient pas à résoudre les problèmes posés, a renouvelé sa recommandation aux cantons universitaires de Bâle-Ville, Bâle-Campagne, Berne, Fribourg, Tessin et Zurich
-ainsi qu'au Conseil des EPF de procéder au test d'aptitudes pour les études de
-médecine humaine et dentaire.
-Procéder au test d'aptitudes à Fribourg assure aux étudiants et étudiantes la
-possibilité de poursuivre leurs études dans une autre université, étant donné
-qu'une grande partie d'entre eux continuent leurs études dans l'une des universités alémaniques qui ont introduit le test d'aptitudes.
-Le Rectorat de l'Université de Fribourg, en sa séance du 31 janvier 2022, a
+Le 23 février 2023, la Conférence suisse des hautes écoles, après avoir
+constaté que les capacités d'accueil étaient une nouvelle fois largement dépassées et que des transferts d'une université à l'autre ne parvenaient pas à résoudre les problèmes posés, a renouvelé sa recommandation aux cantons universitaires de Bâle-Ville, Bâle-Campagne, Berne, Fribourg, du Tessin et de
+Zurich ainsi qu'au Conseil des EPF de procéder au test d'aptitudes pour les
+études de médecine humaine et dentaire.
+Procéder au test d'aptitudes à Fribourg assure aux candidats et candidates fribourgeois la possibilité, le cas échéant, d'entreprendre leurs études dans une
+université d'un autre canton. En effet, une grande partie des étudiants et étudiantes fribourgeois en médecine se forment dans l'une des universités alémaniques qui procèdent également au test d'aptitudes.
+En raison de la décision du 25 novembre 2021 de la Conférence suisse des
+hautes écoles d'augmenter la taxe de participation des candidats et candidates
+au test d'aptitudes de 200 à 300 francs dès 2023, l'article 6 al. 1 de la présente
+ordonnance pour l'année académique 2023/24 a été modifiée en conséquence.
+Le Rectorat de l'Université de Fribourg, en sa séance du 30 janvier 2023, a
 préavisé favorablement le recours au test d'aptitudes dans ces conditions.
 Sur la proposition de la Direction de la formation et des affaires culturelles,
 
@@ -34,10 +37,6 @@ Art. 1
 Champ d'application
 1
 La présente ordonnance règle la limitation de l'accès au Bachelor of Medicine (BMed) par le biais d'un test d'aptitudes.
-Art. 2
-Capacité d'accueil
-1
-Pour l'année académique 2022/23, la capacité d'accueil pour la première année d'études de médecine humaine a été fixée à 125 places.
 
 1
 
@@ -45,6 +44,10 @@ Pour l'année académique 2022/23, la capacité d'accueil pour la première ann�
 
 Université, Bachelor of Medicine (BMed) – O
 
+Art. 2
+Capacité d'accueil
+1
+Pour l'année académique 2023/24, la capacité d'accueil pour la première année d'études de médecine humaine a été fixée à 125 places.
 Art. 3
 Inscription aux études de médecine humaine
 1
@@ -64,16 +67,16 @@ d'aptitudes ainsi que de la procédure d'attribution des places d'études.
 Art. 6
 Participation aux frais
 1
-Les candidats et candidates doivent s'acquitter d'une participation de
-200 francs aux frais liés au déroulement du test d'aptitudes.
+Les candidats et candidates doivent s'acquitter d'une participation de 300
+francs aux frais liés au déroulement du test d'aptitudes.
 2
-Toute personne n'ayant pas versé ce montant jusqu'au 24 mai 2022 au plus
+Toute personne n'ayant pas versé ce montant jusqu'au 23 mai 2023 au plus
 tard à swissuniversities n'est pas admise à passer le test d'aptitudes. Son inscription est considérée comme retirée.
 Art. 7
 Date du test d'aptitudes
 1
 Conformément à la décision de la Conférence suisse des hautes écoles, le
-test d'aptitudes pour l'année académique 2022/23 est fixé au 8 juillet 2022.
+test d'aptitudes pour l'année académique 2023/24 est fixé au 7 juillet 2023.
 Art. 8
 Irrégularités pendant le test d'aptitudes
 1
@@ -87,7 +90,6 @@ imparti.
 3
 Lorsque le renvoi d'un candidat ou d'une candidate est prononcé en cours de
 test pour cause de fraude ou que la fraude est constatée à l'issue du test d'aptitudes, le résultat de celui-ci est de zéro point.
-
 2
 
 431.1.13
@@ -214,7 +216,7 @@ Adoption
 
 Elément touché
 
-08.03.2022
+07.03.2023
 
 Acte
 
@@ -224,17 +226,17 @@ acte de base
 
 Entrée en
 vigueur
-08.03.2022
+07.03.2023
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
-08.03.2022
+07.03.2023
 
 Source (ROF depuis 2002)
 
-2022_028
+2023_031
 
 Tableau des modifications – Par article
 Elément touché
@@ -245,8 +247,8 @@ modification
 acte de base
 
 Adoption
-08.03.2022
+07.03.2023
 
 6
 
-2022_028
+2023_031
