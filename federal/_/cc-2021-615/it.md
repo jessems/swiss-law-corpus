@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/615"
 title: "Ordinanza dell’USAV del 15 ottobre 2021 che istituisce provvedimenti per evitare l’introduzione dell’influenza aviaria da taluni Stati membri dell’Unione europea e dall'Irlanda nel Nord"
 lang: "it"
-version: "2023-01-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/615/20230125/it/xml/fedlex-data-admin-ch-eli-cc-2021-615-20230125-it-xml-2.xml"
+version: "2023-03-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/615/20230308/it/xml/fedlex-data-admin-ch-eli-cc-2021-615-20230308-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza dell’USAV <br>che istituisce provvedimenti per evitare l’introduzione <br>dell’influenza aviaria da taluni Stati membri dell’Unione europea [^1]
 
-del 15 ottobre 2021 (Stato 25 gennaio 2023)
+del 15 ottobre 2021 (Stato 8 marzo 2023)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 
@@ -56,7 +56,7 @@ La presente ordinanza entra in vigore il 19 ottobre 2021.
 
 Allegato
 
-art. 1, 2 cpv. 1 e art. 3–5)
+(art. 1, 2 cpv. 1 e art. 3–5)
 
 # Territori interessati e zone soggette a restrizioni
 
@@ -66,13 +66,17 @@ Gli Stati membri dell’UE interessati nonché le relative zone soggette a restr
 
 | Atto normativo di base UE | Titolo e data di pubblicazione dell’atto normativo di base nonché atti modificatori con date di pubblicazione |
 |---|---|
-| Decisione di esecuzione (UE) 2021/641 | Decisione di esecuzione (UE) 2021/641 della Commissione, del 16 aprile 2021, relativa a misure di emergenza in relazione a focolai di influenza aviaria ad alta patogenicità in alcuni Stati membri, GU L 134 del 20.4.2021, pag. 166; modificata da ultimo dalla decisione di esecuzione (UE) 2023/125, GU L 16 del 18.1.2023, pag. 42 |
+| Decisione di esecuzione (UE) 2021/641 | Decisione di esecuzione (UE) 2021/641 della Commissione, del 16 aprile 2021, relativa a misure di emergenza in relazione a focolai di influenza aviaria ad alta patogenicità in alcuni Stati membri, GU L 134 del 20.4.2021, pag. 166; modificata da ultimo dalla decisione di esecuzione (UE) 2023/343, GU L 48 del 16.2.2023, pag. 26 |
 
 ## 2 Stati membri dell’UE interessati
 
 Nei seguenti Stati membri dell’UE vi sono zone soggette a restrizioni:
 
+Austria
+
 Belgio
+
+Bulgaria
 
 Cechia
 
@@ -82,13 +86,13 @@ Francia
 
 Germania
 
-Italia
-
 Paesi Bassi
 
 Polonia
 
-Spagna
+Romania
+
+Slovacchia
 
 Ungheria
 
