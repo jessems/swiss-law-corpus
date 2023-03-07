@@ -4,28 +4,28 @@ sr: "0.421.091"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/1332_1332_1332"
 title: "Übereinkommen vom 10. Mai 1973 zur Errichtung eines Europäischen Laboratoriums für Molekularbiologie (mit Anlage)"
 lang: "de"
-version: "2020-06-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1332_1332_1332/20200630/de/xml/fedlex-data-admin-ch-eli-cc-1974-1332_1332_1332-20200630-de-xml-2.xml"
+version: "2023-03-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1332_1332_1332/20230308/de/xml/fedlex-data-admin-ch-eli-cc-1974-1332_1332_1332-20230308-de-xml-6.xml"
 format: "akn"
 ---
 
 0.421.091
 
-AS **1974** 1332; BBl **1973** II 37
+<sup></sup>AS **1974** 1332; BBl **1973** II 37
 
 Originaltext
 
 Übereinkommen <br>zur Errichtung eines Europäischen Laboratoriums <br>für Molekularbiologie
 
-Abgeschlossen in Genf am 10. Mai 1973 <br>Von der Bundesversammlung genehmigt am 12. Dezember 1973[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 14. Dezember 1973 <br>In Kraft getreten für die Schweiz am 4. Juli 1974
+Abgeschlossen in Genf am 10. Mai 1973<br>Von der Bundesversammlung genehmigt am 12. Dezember 1973[^1]<br>Schweizerische Ratifikationsurkunde hinterlegt am 14. Dezember 1973<br>In Kraft getreten für die Schweiz am 4. Juli 1974
 
-(Stand am 30. Juni 2020)
+(Stand am 8. März 2023)
 
 Das Königreich Dänemark, die Bundesrepublik Deutschland, die Französische Republik, der Staat Israel, die Italienische Republik, das Königreich der Niederlande, die Republik Österreich, das Königreich Schweden, die Schweizerische Eidgenossenschaft, das Vereinigte Königreich von Grossbritannien und Nordirland,
 
 die Vertragsparteien des am 13. Februar 1969[^2] in Genf unterzeichneten Übereinkommens zur Gründung einer Europäischen Konferenz für Molekularbiologie (im folgenden als «EKMB» bezeichnet) sind;
 
-in der Erwägung, dass die bestehende internationale Zusammenarbeit auf dem Gebiete der Molekularbiologie durch die Errichtung eines Europäischen Laboratoriums für Molekularbiologie weiter ausgebaut werden sollte, und in Kenntnis der Vorschläge, die von der Europäischen Molekularbiologie‑Organisation (im folgenden als « EMBO» bezeichnet) zu diesem Zweck unterbreitet wurden;
+in der Erwägung, dass die bestehende internationale Zusammenarbeit auf dem Gebiete der Molekularbiologie durch die Errichtung eines Europäischen Laboratoriums für Molekularbiologie weiter ausgebaut werden sollte, und in Kenntnis der Vorschläge, die von der Europäischen Molekularbiologie‑Organisation (im folgenden als «EMBO» bezeichnet) zu diesem Zweck unterbreitet wurden;
 
 im Hinblick auf den Beschluss vom 28. Juni 1972, mit dem die EKMB das Vorhaben für ein solches Laboratorium nach Artikel II Absatz 3 des erwähnten Übereinkommens, wonach Sondervorhaben durchgeführt werden können, genehmigt hat;
 
@@ -153,11 +153,11 @@ Der Rat:
 
 <sup>(6)</sup> Jeder Mitgliedstaat hat den ausschliesslich internationalen Charakter der Verantwortlichkeiten des Generaldirektors und des Personals in bezug auf das Laboratorium zu beachten. Bei der Wahrnehmung ihrer Dienstobliegenheiten dürfen sie von einem Mitgliedstaat, einer Regierung oder einer anderen Stelle ausserhalb des Laboratoriums Weisungen weder anfordern noch entgegennehmen.
 
-# Artikel VIIIBeratender Wissenschaftsausschuss
+###### Art. VIII Beratender Wissenschaftsausschuss
 
-(1) Der Beratende Wissenschaftsausschuss, der nach Artikel VI Absatz (7) dieses Übereinkommens eingesetzt wird, berät den Rat, insbesondere hinsichtlich von Vorschlägen des Generaldirektors zur Durchführung des Programms des Laboratoriums.
+<sup>(1)</sup> Der Beratende Wissenschaftsausschuss, der nach Artikel VI Absatz (7) dieses Übereinkommens eingesetzt wird, berät den Rat, insbesondere hinsichtlich von Vorschlägen des Generaldirektors zur Durchführung des Programms des Laboratoriums.
 
-(2) Dem Ausschuss gehören hervorragende Wissenschaftler an, die in persönlicher Eigenschaft und nicht als Vertreter von Mitgliedstaaten ernannt werden. Die Mitglieder des Ausschusses sollen Wissenschaftler aus einem weiten Bereich einschlägiger Wissenschaftsgebiete sein, um soweit wie möglich sowohl das Gebiet der Molekularbiologie als auch andere geeignete wissenschaftliche Disziplinen zu erfassen. Der Generaldirektor schlägt nach angemessenen Beratungen insbesondere mit dem Rat der EMBO und einschlägigen nationalen Einrichtungen dem Rat eine Liste von Bewerbern vor, die der Rat bei der Ernennung der Mitglieder des Ausschusses berücksichtigt.
+<sup>(2)</sup> Dem Ausschuss gehören hervorragende Wissenschaftler an, die in persönlicher Eigenschaft und nicht als Vertreter von Mitgliedstaaten ernannt werden. Die Mitglieder des Ausschusses sollen Wissenschaftler aus einem weiten Bereich einschlägiger Wissenschaftsgebiete sein, um soweit wie möglich sowohl das Gebiet der Molekularbiologie als auch andere geeignete wissenschaftliche Disziplinen zu erfassen. Der Generaldirektor schlägt nach angemessenen Beratungen insbesondere mit dem Rat der EMBO und einschlägigen nationalen Einrichtungen dem Rat eine Liste von Bewerbern vor, die der Rat bei der Ernennung der Mitglieder des Ausschusses berücksichtigt.
 
 ###### Art. IX Haushaltsplan
 
@@ -286,13 +286,14 @@ Dieser Schlüssel dient lediglich der Anwendung des Artikels XV Absatz (4) a) di
 | Vereinigtes Königreich von Grossbritannien und Nordirland |  | 18.508 |
 |  |  | 100.000 |
 
-Geltungsbereich am 30. Juni 2020
+Geltungsbereich am 8. März 2023
 
-| Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation<br>Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Belgien | 12. Oktober | 2010 B | 12. Oktober | 2010 |
 | Dänemark | 12. November | 1973 | 4. Juli | 1974 |
 | Deutschland | 10. Oktober | 1973 | 4. Juli | 1974 |
+| Estland | 7. Februar | 2023 B | 7. Februar | 2023 |
 | Finnland | 19. Juni | 1985 B | 19. Juni | 1985 |
 | Frankreich | 4. Juli | 1974 | 4. Juli | 1974 |
 | Griechenland | 13. Mai | 1985 B | 13. Mai | 1985 |

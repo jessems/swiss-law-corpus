@@ -4,32 +4,26 @@ sr: "0.421.091"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/1332_1332_1332"
 title: "Accordo del 10 maggio 1973 istitutivo del Laboratorio europeo di biologia molecolare (con All.)"
 lang: "it"
-version: "2020-06-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1332_1332_1332/20200630/it/xml/fedlex-data-admin-ch-eli-cc-1974-1332_1332_1332-20200630-it-xml-2.xml"
+version: "2023-03-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1332_1332_1332/20230308/it/xml/fedlex-data-admin-ch-eli-cc-1974-1332_1332_1332-20230308-it-xml-6.xml"
 format: "akn"
 ---
 
-0.421.091 (Stato 30 giugno 2020)Nicht löschen bitte "[^1] " !!
-
 0.421.091
+
+<sup></sup>RU **1974** 1332; FF **1973** II 29
 
 Traduzione
 
 Accordo<br>istitutivo del Laboratorio europeo<br>di biologia molecolare
 
-Conchiuso a Ginevra il 10 maggio 1973
+Conchiuso a Ginevra il 10 maggio 1973<br>Approvato dall’Assemblea federale il 12 dicembre 1973[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il 14 dicembre 1973<br>Entrato in vigore per la Svizzera il 4 luglio 1974
 
-Approvato dall’Assemblea federale il 12 dicembre 1973[^2]
-
-Istrumento di ratificazione depositato dalla Svizzera il 14 dicembre 1973
-
-Entrato in vigore per la Svizzera il 4 luglio 1974
-
-(Stato 30 giugno 2020)
+(Stato 8 marzo 2023)
 
 La Repubblica d’Austria, il Regno di Danimarca, la Repubblica francese,<br>la Repubblica federale di Germania, lo Stato d’Israele, la Repubblica italiana,<br>il Regno dei Paesi Bassi, il Regno di Svezia, la Confederazione svizzera, il Regno Unito di Gran Bretagna e d’Irlanda del Nord,
 
-partecipi dell’Accordo istitutivo della Conferenza europea di biologia molecolare (dappresso «la CEBM»), firmato a Ginevra il 13 febbraio 1969[^3];
+partecipi dell’Accordo istitutivo della Conferenza europea di biologia molecolare (dappresso «la CEBM»), firmato a Ginevra il 13 febbraio 1969[^2];
 
 considerando che la cooperazione internazionale in biologia molecolare dovrebbe essere potenziata mediante l’istituzione di un Laboratorio europeo di biologia molecolare, e prendendo atto delle proposte all’uopo sottoposte dall’Organizzazione europea di biologia molecolare (dappresso l’«OEBM»);
 
@@ -85,13 +79,13 @@ Sono organi del Laboratorio il Consiglio e il Direttore generale.
 
 ###### Art. VI Consiglio
 
-Composizione
+## Composizione
 
 <sup>(1)</sup> Il Consiglio si compone di tutti gli Stati membri del Laboratorio, ogni Membro essendo rappresentato da due delegati al massimo che possono essere coadiuvati da consiglieri.
 
 Il Consiglio elegge un presidente e due vicepresidenti i quali restano in funzione durante un anno e non possono venir rieletti più di due volte consecutive.
 
-Osservatori
+## Osservatori
 
 - (2) a)
   Gli Stati impartecipi del presente Accordo possono assistere alle riunioni del Consiglio in qualità di osservatori alle seguenti condizioni:
@@ -99,7 +93,7 @@ Osservatori
   - ii) Stati non membri della CEBM: per decisione del Consiglio presa all’unanimità dei Membri presenti e votanti.
 - b) L’OEBM e altri osservatori possono assistere alle riunioni del Consiglio giusta il regolamento interno da questo adottato secondo il paragrafo (3) k).
 
-Poteri
+## Poteri
 
 <sup>(3)</sup>
 
@@ -120,11 +114,11 @@ Il Consiglio:
 
 <sup>(4)</sup> Il Consiglio può modificare il programma di cui nel paragrafo (2) dell’Articolo II mediante decisione presa all’unanimità dei Membri presenti e votanti.
 
-Sessioni
+## Sessioni
 
 <sup>(5)</sup> Il Consiglio si raduna almeno una volta all’anno in sessione ordinaria. Può parimente riunirsi in sessione straordinaria. Le sessioni hanno luogo alla sede del Laboratorio, tranne decisione contraria del Consiglio.
 
-Voti
+## Voti
 
 - (6) a) i) Ciascun Stato membro dispone di una voce in Consiglio.
   - ii) Gli Stati che hanno firmato il presente Accordo, ma ancora non l’hanno ratificato, accettato o approvato, possono farsi rappresentare alle sessioni del Consiglio e partecipare ai suoi lavori, senza diritto di voto, durante il biennio decorrente dall’entrata in vigore del presente Accordo giusta il paragrafo (4) a) dell’Articolo XV.
@@ -132,7 +126,7 @@ Voti
 - b) Tranne disposto contrario del presente Accordo, le decisioni del Consiglio vanno prese alla maggioranza dei membri presenti e votanti;
 - c) la presenza di delegati della maggioranza di tutti i membri è richiesta, per costituire il quorum, in tutte le sessioni del Consiglio.
 
-Organi sussidiari
+## Organi sussidiari
 
 - (7) a) II Consiglio istituisce, con decisione presa a maggioranza dei due terzi di tutti i membri, un Comitato consultivo e scientifico, un Comitato finanziario e qualunque altro organo sussidiario necessario.
 - b) La decisione istitutiva del Comitato consultivo scientifico deve contenere delle norme concernenti la sua composizione ed il suo mandato nonché la rotazione dei membri, giusta l’Articolo VIII; essa deve anche definire le condizioni di servizio dei membri.
@@ -254,7 +248,7 @@ Il Governo svizzero notifica agli Stati firmatari ed aderenti:
 - e) l’entrata in vigore di qualunque emendamento;
 - f) ogni recesso dal presente Accordo.
 
-<sup>(2)</sup> All’entrata in vigore del presente Accordo, il Governo svizzero lo fa registrare presso la Segreteria delle Nazioni Unite, conformemente all’articolo 102 della Carta[^4].
+<sup>(2)</sup> All’entrata in vigore del presente Accordo, il Governo svizzero lo fa registrare presso la Segreteria delle Nazioni Unite, conformemente all’articolo 102 della Carta[^3].
 
 ###### Art. XVIII Disposizioni transitorie
 
@@ -288,17 +282,18 @@ La scala qui sotto riprodotta vale esclusivamente ai fini del paragrafo (4) a) d
 | Repubblica federale di Germania | 25,926 |
 | Svezia | 5,039 |
 | Svizzera | 3,305 |
-|  | 100,00 |
+|  | 100,000 |
 
-Campo d’applicazione il 30 giugno 2020
+# Campo d’applicazione l’8 marzo 2023[^4]
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Austria | 26 settembre | 1975 | 26 settembre | 1975 |
 | Belgio | 12 ottobre | 2010 A | 12 ottobre | 2010 |
 | Ceca, Repubblica | 26 maggio | 2014 A | 26 maggio | 2014 |
 | Croazia | 29 agosto | 2006 A | 29 agosto | 2006 |
 | Danimarca | 12 novembre | 1973 | 4 luglio | 1974 |
+| Estonia | 7 febbraio | 2023 A | 7 febbraio | 2023 |
 | Finlandia | 19 giugno | 1985 A | 19 giugno | 1985 |
 | Francia | 4 luglio | 1974 | 4 luglio | 1974 |
 | Germania | 10 ottobre | 1973 | 4 luglio | 1974 |
@@ -321,9 +316,9 @@ Campo d’applicazione il 30 giugno 2020
 | Svezia | 15 febbraio | 1974 | 4 luglio | 1974 |
 | Svizzera | 14 dicembre | 1973 | 4 luglio | 1974 |
 | Ungheria | 13 aprile | 2017 A | 13 aprile | 2017 |
-| * Riserve e dichiarazioni. [tab] Le riserve e dichiarazioni non sono pubblicate nella RU. Queste possono essere consultate sul sito www.dfae.admin.ch > Politica estera > Diritto internazionale pubblico > Trattati internazionali > Depositario > Altre convenzioni, oppure ottenute presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. Queste possono essere consultate sul sito www.dfae.admin.ch > Politica estera > Diritto internazionale pubblico > Trattati internazionali > Depositario > Altre convenzioni, oppure ottenute presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
-[^1]: RU 1974 1332; FF 1973 II 29
-[^2]: RU 1974 1331
-[^3]: RS 0.421.09
-[^4]: RS 0.120
+[^1]: RU 1974 1331
+[^2]: RS 0.421.09
+[^3]: RS 0.120
+[^4]: RU 1974 1332; 1978 1490; 1985 1339; 1987 801; 1989 131; 2004 4139; 2009 3873; 2014 3203; 2019 1037; 2020 3333; 2023 119. Una versione aggiornata del campo di applicazione è pubblicata sulla piattaforma di pubblicazione del diritto federale «Fedlex» all’indirizzo seguente: https://www.fedlex.admin.ch/it/treaty
