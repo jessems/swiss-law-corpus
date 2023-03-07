@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "K 3 05.02"
 title: "Règlement d'application de la loi fédérale sur la procréation médicalement assistée"
 lang: "fr"
-version: "2021-08-31"
-source: "https://www.lexfind.ch/tolv/218811/fr"
+version: "2023-03-08"
+source: "https://www.lexfind.ch/tolv/226946/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31563"
 format: "pdf"
 ---
 
-rsGE K 3 05.02: Règlement d'application de la loi fédérale sur la procréation médicalement ...
+rsGE K 3 05.02: Règlement d'application de la loi fédérale sur la procréation médicalement assistée ...
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 31 août 2021
+Dernières modifications au 8 mars 2023
 
 Règlement d'application de la loi
 fédérale sur la procréation
@@ -37,7 +37,7 @@ Le présent règlement a pour objet de mettre en œuvre les dispositions de la l
 Art. 2
 Autorités compétentes
 1 L’octroi des autorisations prévues par les articles 8 et suivants de la loi fédérale est de la compétence du
-département de la sécurité, de la population et de la santé(8) (ci-après : département).
+département chargé de la santé (ci-après : département).(9)
 2 Le département, soit pour lui la direction générale de la santé, est chargé de la surveillance telle que prévue
 par l’article 12 de la loi fédérale.
 Art. 3
@@ -51,7 +51,7 @@ de l’article 8 de la loi fédérale, et pour autant qu’il exerce à titre in
 ordonnance.
 3 Le médecin concerné soumet une requête en vue de l’obtention de l’autorisation concernée auprès de la
 direction générale de la santé.
-4 Le département statue sur la base du préavis du médecin cantonal délégué.
+4 Le département statue sur la base du préavis de la ou du médecin cantonal. (9)
 5 La délivrance d’une autorisation a lieu contre émolument.
 Art. 4
 Laboratoire
@@ -65,32 +65,33 @@ présent règlement.(2)
 Art. 5
 Autorisation d’exploiter un laboratoire
 1 Toute création de laboratoire développant les activités nécessaires à la procréation médicalement assistée
-doit être autorisée par le département, sur préavis du médecin cantonal délégué.
+doit être autorisée par le département, sur préavis de la ou du médecin cantonal. (9)
 Source SILGENEVE PUBLIC, 1
 
-rsGE K 3 05.02: Règlement d'application de la loi fédérale sur la procréation médicalement ...
+rsGE K 3 05.02: Règlement d'application de la loi fédérale sur la procréation médicalement assistée ...
 2 Le laboratoire doit être dirigé par un médecin ou une personne ayant une formation universitaire adéquate en
 
 médecine vétérinaire, médecine dentaire, pharmacie, chimie, physique, biochimie, biologie ou microbiologie,
 conformément à l’article 4 de l’ordonnance.
 3 Tout changement de responsable ou changement notable dans l’organisation du laboratoire, survenant au
-cours de son exploitation, doit être annoncé au médecin cantonal délégué.
-Art. 6
+cours de son exploitation, doit être annoncé à la ou au médecin cantonal.(9)
+Art. 6(9)
 Surveillance
-1 Le médecin cantonal délégué veille à ce que tout titulaire d’autorisation au sens du présent règlement respecte
-les conditions d’octroi de cette dernière.
-2 Dans cette perspective, les intéressés, qui procèdent à des contrôles de qualité, adressent chaque année au
-médecin cantonal délégué copie du rapport de la société mandatée par leurs soins.
-3 Le médecin cantonal délégué charge un expert neutre et indépendant d’effectuer un contrôle à l’improviste
-dans l’année qui suit l’octroi de l’autorisation. Par la suite, un contrôle non annoncé est effectué tous les 2 ans.
+1 La ou le médecin cantonal veille à ce que toute ou tout titulaire d’autorisation au sens du présent règlement
+respecte les conditions d’octroi de cette dernière.
+2 Dans cette perspective, les intéressées ou intéressés, qui procèdent à des contrôles de qualité, adressent
+chaque année à la ou au médecin cantonal copie du rapport de la société mandatée par leurs soins.
+3 La ou le médecin cantonal charge une experte ou un expert neutre et indépendant d’effectuer un contrôle à
+l’improviste dans l’année qui suit l’octroi de l’autorisation. Par la suite, un contrôle non annoncé est effectué
+tous les 2 ans.
 Art. 7
 Information des patients
 Il appartient au médecin d’informer ses patients sur la consultation possible des dossiers médicaux par des
 experts externes, lesquels ont pour mission d’assurer un contrôle de qualité.
-Art. 8
+Art. 8(9)
 Rapport d’activité
 Toute personne au bénéfice d’une autorisation au sens de la loi fédérale doit présenter un rapport annuel
-d’activités au médecin cantonal délégué, lequel transmet ces données à l’Office fédéral de la statistique,
+d’activités à la ou au médecin cantonal, qui transmet ces données à l’Office fédéral de la statistique,
 conformément à l’article 11, alinéa 4, de la loi fédérale.
 Art. 9
 Sanctions
@@ -128,6 +129,7 @@ Modifications :
 6. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 7. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 8. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+9. n.t. : 2/1, 3/4, 5/1, 5/3, 6, 8
 
 Date
 d'adoption
@@ -153,10 +155,15 @@ vigueur
 04.09.2018
 14.05.2019
 31.08.2021
+01.03.2023
 
 15.05.2014
 04.09.2018
 14.05.2019
 31.08.2021
-
+08.03.2023
 Source SILGENEVE PUBLIC, 2
+
+rsGE K 3 05.02: Règlement d'application de la loi fédérale sur la procréation médicalement assistée ...
+
+Source SILGENEVE PUBLIC, 3
