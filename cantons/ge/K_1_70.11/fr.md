@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.11"
 title: "Règlement instituant une commission de protection contre les pollutions atmosphériques, sonores et l'électrosmog"
 lang: "fr"
-version: "2022-11-09"
-source: "https://www.lexfind.ch/tolv/222706/fr"
+version: "2023-03-08"
+source: "https://www.lexfind.ch/tolv/226944/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31314"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE K 1 70.11: Règlement instituant une commission de protection contre les po
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 9 novembre 2022
+Dernières modifications au 8 mars 2023
 
 Règlement instituant une
 commission de protection contre
@@ -33,8 +33,8 @@ vu le règlement sur les commissions officielles, du 10 mars 2010;
 vu le règlement sur la protection de l'air, du 22 février 2012;
 vu le règlement sur les substances dangereuses dans l'environnement bâti, du 10 septembre 2008;
 vu le règlement sur la protection contre le bruit et les vibrations, du 12 février 2003;
-vu le règlement sur la protection contre le rayonnement non ionisant des installations stationnaires, du 29
-septembre 1999,
+vu le règlement sur la protection contre le rayonnement non ionisant des installations stationnaires, du 1 er mars
+2023,(2)
 arrête :
 Art. 1
 Institution et champ d'application
@@ -118,8 +118,9 @@ K 1 70.11 R instituant une commission de
 protection contre les pollutions
 atmosphériques, sonores et
 l'électrosmog
-Modification :
+Modifications :
 1. n.t. : 2/2
+2. n.t. : 7°cons.
 
 Date
 d'adoption
@@ -132,7 +133,9 @@ vigueur
 22.12.2021
 
 02.11.2022
+01.03.2023
 
 09.11.2022
+08.03.2023
 
 Source SILGENEVE PUBLIC, 2
