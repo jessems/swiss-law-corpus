@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "832.300"
 title: "Règlement sur le financement des établissements spécialisés"
 lang: "fr"
-version: "2022-07-04"
-source: "https://www.lexfind.ch/tolv/219706/fr"
+version: "2023-03-08"
+source: "https://www.lexfind.ch/tolv/227015/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12348"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur le financement des établissements spécialisés
 (RFinES)
 
 État au
-4 juillet 2022
+8 mars 2023
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi sur le financement des établissements médico-sociaux (LFinEMS), du
@@ -1199,6 +1199,13 @@ En cas de baisse de la prestation journalière loyer dès le 1er janvier 2023 pa
 rapport à celle appliquée en 2022 et pour autant que cette baisse provienne des
 plafonnements prévus aux articles 49 à 52, le département peut l’échelonner sur
 deux à cinq ans en fonction du montant concerné.
+Taux hypothécaire
+
+Art. 67a14) Le taux d’intérêt moyen des créances hypothécaires selon article
+24, alinéa 1, lettre a, premier tiret, pris en compte pour calculer la valeur de la
+prestation journalière loyer au sens de l’article 67, alinéa 2, est celui en vigueur
+au 1er janvier 2023.
+
 Prestations sociohôtelière de base
 
 Art. 68 La connexion internet (art. 20, al. 1, let. c) est comprise dans la
@@ -1233,6 +1240,16 @@ l'application du présent règlement selon les tableaux et formulaires établis
 par le service cantonal de la santé publique (SCSP) et en fonction des
 missions accordées dans le cadre de l’autorisation d’exploiter au sens du
 RASI.
+
+13)
+14)
+
+Teneur selon A du 4 juillet 2022 (FO 2022 No 27) avec effet immédiat
+Introduit par A du 8 mars 2023 (FO 2023 No 10) avec effet immédiat
+
+17
+
+832.300
 2
 
 Le règlement sur la reconnaissance des conditions générales de travail des
@@ -1241,14 +1258,6 @@ juillet 2018.
 b) l’arrêté fixant la liste et les tarifs des prestations pour les établissements
 médico-sociaux EMS et pensions au bénéfice d'un contrat de prestations au
 sens de la LFinEMS, du 19 juin 2019 :
-
-13)
-
-Teneur selon A du 4 juillet 2022 (FO 2022 No 27) avec effet immédiat
-
-17
-
-832.300
 Préambule
 (À adapter formellement selon les directives légistiques du SJEN qui sont en
 cours de modification)
@@ -1259,7 +1268,7 @@ EMS, du 19 décembre 2012 » devient :
 Abrogation
 
 Art. 71 1Le règlement provisoire d'exécution de la loi sur le financement des
-établissements médico-sociaux (RELFinEMS) du 19 décembre 201214), est
+établissements médico-sociaux (RELFinEMS) du 19 décembre 201215), est
 abrogé.
 
 Entrée en vigueur
@@ -1275,7 +1284,7 @@ Le présent règlement entre en vigueur le 1er janvier 2022.
 Il sera publié dans la Feuille officielle et inséré au Recueil systématique de la
 législation neuchâteloise.
 
-14)
+15)
 
 18
 
@@ -1472,11 +1481,12 @@ CHAPITRE 7......................................................................
 Dispositions transitoires et finales ................................................... 17
 Valeur des infrastructures immobilières .................................................... 17
 Valeur de la prestation journalière loyer .................................................... 17
+Taux hypothécaire .................................................................................... 17
 Prestations socio-hôtelière de base .......................................................... 17
-Modification du droit en vigueur ................................................................ 17
 21
 
 832.300
+Modification du droit en vigueur ................................................................ 17
 Abrogation ................................................................................................ 18
 Entrée en vigueur...................................................................................... 18
 ANNEXE 1, (art. 45, al. 3) ........................................................................ 19
