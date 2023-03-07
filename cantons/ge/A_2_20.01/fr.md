@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2023-01-25"
-source: "https://www.lexfind.ch/tolv/225347/fr"
+version: "2023-03-08"
+source: "https://www.lexfind.ch/tolv/230019/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 25 janvier 2023
+Dernières modifications au 8 mars 2023
 
 Règlement sur les commissions
 officielles
@@ -171,7 +171,8 @@ boissons, l’hébergement et le divertissement;(58)
 k) la commission d’examens instituée par le règlement d'exécution de la loi sur les taxis et les voitures de
 transport avec chauffeur;(58)
 l) la commission consultative instituée par le règlement d'exécution de la loi sur les taxis et les voitures de
-transport avec chauffeur.(66)
+transport avec chauffeur;(66)
+m) le conseil pour le développement de l’employabilité.(68)
 Art. 8(44) Département de la cohésion sociale
 Dépendent du département de la cohésion sociale :
 a) la commission cantonale de la famille;
@@ -197,13 +198,13 @@ Procédure en général
 2 Afin qu’une candidature puisse être prise en considération, la personne candidate transmet toutes les
 informations requises par la loi. Un curriculum vitae doit permettre à l’autorité d’apprécier les compétences du
 candidat. Un extrait de casier judiciaire est adressé directement par le candidat à l’autorité compétente.
-3 Lorsque des informations manquent, l’autorité compétente impartit un délai de 10 jours pour les remettre. A
-défaut, la candidature est radiée.
 Source SILGENEVE PUBLIC, 3
 
 rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
-4 Lorsque les dispositions légales ou réglementaires prévoient que la commission est composée de personnes
+3 Lorsque des informations manquent, l’autorité compétente impartit un délai de 10 jours pour les remettre. A
 
+défaut, la candidature est radiée.
+4 Lorsque les dispositions légales ou réglementaires prévoient que la commission est composée de personnes
 issues des milieux professionnels ou associatifs, l’entité concernée propose son ou ses représentants au sein
 de la commission.
 5 Lorsque le poste de membre de la commission à pourvoir peut être assuré par plusieurs personnes,
@@ -262,12 +263,11 @@ suivante.
 fixée.
 3 La convocation indique la date, l’heure, le lieu et la durée de la séance et l’ordre du jour accompagné des
 pièces nécessaires.
-Art. 18A(52) Recours à la vidéoconférence
 Source SILGENEVE PUBLIC, 4
 
 rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
+Art. 18A(52) Recours à la vidéoconférence
 1 Les séances peuvent être tenues par vidéoconférence, lorsque deux tiers des membres de la commission y
-
 consentent ou que de justes motifs le commandent, notamment en cas d’urgence ou d’épidémie.
 2 Le président apprécie l’existence de justes motifs.
 Art. 19
@@ -325,7 +325,7 @@ b) pour les membres, à raison de 65 francs par heure.
 par heure :
 a) instance d'indemnisation prévue par la loi fédérale sur l'aide aux victimes d'infractions; (36)
 b) chambre des architectes et des ingénieurs;(36)
-c) commission de surveillance des professions de la santé et des droits des patients. (36)
+c) commission de surveillance des professions de la santé et des droits des patients.(36)
 4 En dérogation à l’alinéa 2, les membres de l’instance d’indemnisation prévue par la loi fédérale sur l’aide aux
 victimes d’infractions sont rémunérés à raison de 125 francs par heure.(36)
 Source SILGENEVE PUBLIC, 5
@@ -680,6 +680,7 @@ a. : 4/u, 4/v, 4/w, 4/x, 4/y, 4/z, 4/aa, 4/bb,
 66. n. : 7/l
 67. n. : (d. : 24/12 >> 24/13) 24/12;
 n.t. : 25/4, 28/3
+68. n. : 7/m
 
 09.06.2021
 23.06.2021
@@ -700,5 +701,9 @@ n.t. : 25/4, 28/3
 01.11.2022
 01.11.2022
 25.01.2023
+
+01.03.2023
+
+08.03.2023
 
 Source SILGENEVE PUBLIC, 9
