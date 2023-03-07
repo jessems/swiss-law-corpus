@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 05.15"
 title: "Règlement sur l'établissement des états financiers"
 lang: "fr"
-version: "2023-02-15"
-source: "https://www.lexfind.ch/tolv/225763/fr"
+version: "2023-03-08"
+source: "https://www.lexfind.ch/tolv/226947/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31874"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE D 1 05.15: Règlement sur l'établissement des états financiers (REEF)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 15 février 2023
+Dernières modifications au 8 mars 2023
 
 Règlement sur l'établissement
 des états financiers
@@ -222,7 +222,7 @@ plus exécuter la charge.
 4 Les libéralités dont seuls les produits font l'objet d'une affectation peuvent voir leur capital entamé lorsque les
 dépenses engendrées ne sont plus couvertes.
 5 Les libéralités effectuées sous la forme d'un bien mobilier ou immobilier peuvent être évaluées à la juste valeur
-directement par les fonds propres. Les réévaluations peuvent être effectuées au plus une fois tous les 5 ans.(6)
+directement par les fonds propres. Les réévaluations peuvent être effectuées au plus une fois tous les 5 ans. (6)
 6 Les libéralités de tiers affectées dont le bénéficiaire est l'Etat sont gérées au bilan sans passage par les
 comptes de résultat ou d'investissement, à concurrence de la part qui ne concerne pas le financement d’une
 prestation faisant partie de l’arborescence des prestations de l'Etat.(6)
@@ -300,7 +300,7 @@ le 31 mars. Les états financiers et le rapport de l’organe de révision sont 
 les états financiers.
 2 Les départements chargés de la surveillance des entités visées par l'article 58, lettre h, de la loi sur la gestion
 administrative et financière de l'Etat, du 4 octobre 2013, préparent les projets de loi approuvant les états
-financiers de l'entité de manière à ce qu'ils soient approuvés par le Conseil d'Etat avant le 30 avril.(3) Les états
+financiers de l'entité de manière à ce qu'ils soient approuvés par le Conseil d'Etat avant le 30 avril. (3) Les états
 financiers dûment approuvés par l’organe d'administration et le rapport de l'organe de révision sont annexés au
 projet de loi approuvant les états financiers.
 3 La publication des états financiers individuels et consolidés de l’Etat intervient le jour de leur présentation par
@@ -752,9 +752,9 @@ Fonds forestier cantonal
 Fonds de compensation pour les
 arbres
 
-RSG
+12
 
-Intitulé
+Fonds scolaire
 
 Référence légale
 (LFPCFP), du
@@ -795,6 +795,10 @@ M 5 15
 Loi sur la biodiversité
 (LBio), du 14 septembre
 2012(15)
+C 1 10
+Loi sur l’instruction
+publique (LIP), du
+17 septembre 2015(18)
 
 Date
 d'adoption
@@ -814,19 +818,22 @@ de titre)
 2. n. : 7/1e, 7/1f, 7A, 13B, annexe III
 24.02.2016
 (ch. 18);
-n.t. : 1/a, 2/1a, 2/2, 6/1, 7/1a, 8, annexe
-III (5e sous-titre);
-a. : 2/1b (d. : 2/1c-d >> 2/1b-c), 7/3
 
 17.12.2014
+
+RSG
+
+Intitulé
 
 01.04.2015
 
 02.03.2016
-
 Source SILGENEVE PUBLIC, 9
 
 rsGE D 1 05.15: Règlement sur l'établissement des états financiers (REEF)
+n.t. : 1/a, 2/1a, 2/2, 6/1, 7/1a, 8, annexe
+III (5e sous-titre);
+a. : 2/1b (d. : 2/1c-d >> 2/1b-c), 7/3
 3. n. : section 3 du chap. III, 13C, 13D,
 annexe I (tableau A, ch. 18), annexe II
 (ch. 39), annexe IV;
@@ -881,6 +888,7 @@ a. : 6/2 (d. : 6/3 >> 6/2), annexe II
 annexe II (ch. 41);
 n.t. : 4/6, 6, 7/c, 14/2 phr. 1, 14/4, 15/1;
 a. : annexe II (ch. 29, 3e colonne)
+18. n. : annexe IV (ch. 12)
 
 11.01.2017
 
@@ -930,4 +938,7 @@ a. : annexe II (ch. 29, 3e colonne)
 01.11 2022
 15.02.2023
 
+01.03.2023
+
+08.03.2023
 Source SILGENEVE PUBLIC, 10
