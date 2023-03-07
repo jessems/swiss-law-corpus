@@ -4,14 +4,14 @@ sr: "0.421.091"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/1332_1332_1332"
 title: "Accord du 10 mai 1973 instituant le Laboratoire européen de biologie moléculaire (avec annexe)"
 lang: "fr"
-version: "2020-06-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1332_1332_1332/20200630/fr/xml/fedlex-data-admin-ch-eli-cc-1974-1332_1332_1332-20200630-fr-xml-2.xml"
+version: "2023-03-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1332_1332_1332/20230308/fr/xml/fedlex-data-admin-ch-eli-cc-1974-1332_1332_1332-20230308-fr-xml-6.xml"
 format: "akn"
 ---
 
 0.421.091
 
-RO **1974** 1332; FF **1973** II 29
+<sup></sup>RO **1974** 1332; FF **1973** II 29
 
 Texte original
 
@@ -25,19 +25,19 @@ Instrument de ratification déposé par la Suisse le 14 décembre 1973
 
 Entré en vigueur pour la Suisse le 4 juillet 1974
 
-(Etat le 30 juin 2020)
+(État le 8 mars 2023)
 
 La République fédérale d’Allemagne, la République d’Autriche, le Royaume de Danemark, la République française, l’État d’Israël, la République italienne,<br>le Royaume des Pays‑Bas, le Royaume‑Uni de Grande‑Bretagne et d’Irlande<br>du Nord, le Royaume de Suède, la Confédération suisse,
 
-parties à l’Accord instituant la Conférence européenne de biologie moléculaire (ci‑ après dénommée «la CEBM») signé à Genève le 13 février 1969[^2];
+parties à l’Accord instituant la Conférence européenne de biologie moléculaire (ci‑ après dénommée «la CEBM») signé à Genève le 13 février 1969[^2],
 
-considérant que la coopération internationale existant dans le domaine de la biologie moléculaire devrait être étendue par l’institution d’un Laboratoire européen de biologie moléculaire, et prenant acte des propositions soumises à cette fin par l’Organisation européenne de biologie moléculaire (ci‑après dénommée «l’OEBM»);
+considérant que la coopération internationale existant dans le domaine de la biologie moléculaire devrait être étendue par l’institution d’un Laboratoire européen de biologie moléculaire, et prenant acte des propositions soumises à cette fin par l’Organisation européenne de biologie moléculaire (ci‑après dénommée «l’OEBM»),
 
-vu la décision en date du 28 juin 1972 par laquelle la CEBM a approuvé le projet d’un tel Laboratoire conformément au paragraphe 3 de l’Article Il dudit Accord, en vertu duquel des Projets Spéciaux peuvent être établis;
+vu la décision en date du 28 juin 1972 par laquelle la CEBM a approuvé le projet d’un tel Laboratoire conformément au paragraphe 3 de l’Article Il dudit Accord, en vertu duquel des Projets Spéciaux peuvent être établis,
 
-désireux de préciser les clauses et conditions selon lesquelles le Laboratoire est institué et exploité, de telle sorte que lesdites clauses et conditions ne soient pas affectées par une modification quelconque à l’Accord instituant la CEBM;
+désireux de préciser les clauses et conditions selon lesquelles le Laboratoire est institué et exploité, de telle sorte que lesdites clauses et conditions ne soient pas affectées par une modification quelconque à l’Accord instituant la CEBM,
 
-prenant *acte* de l’acceptation par la CEBM des dispositions du présent Accord qui la concernent;
+prenant *acte* de l’acceptation par la CEBM des dispositions du présent Accord qui la concernent,
 
 sont convenus de ce qui suit:
 
@@ -185,7 +185,7 @@ Le Laboratoire est financé par:
 
 <sup>(1)</sup> Chaque État membre contribue annuellement aux dépenses en capital et aux dépenses courantes de fonctionnement du Laboratoire par le versement d’une somme globale en devises convertibles, selon un barème fixé tous les trois ans par le Conseil à la majorité des deux tiers de tous les États membres, et fondé sur la moyenne du revenu national net au coût des facteurs de chaque État membre pendant les trois dernières années civiles pour lesquelles on dispose de statistiques.
 
-<sup>(2)</sup> Le Conseil peut décider à la majorité des deux tiers de tous les États membres de tenir compte de toutes circonstances spéciales à un État membre et de modifier sa contribution en conséquence. Pour l’application de la présente disposition, on considère notamment qu’il y a «circonstances spéciales » lorsque le revenu national par habitant d’un État membre est inférieur à un montant qui sera déterminé par le Conseil à la majorité des deux tiers, ou est tel qu’un État membre est tenu de contribuer pour plus de trente pour cent du montant total des contributions établies par le Conseil conformément au barème mentionné au par. (1) du présent Article.
+<sup>(2)</sup> Le Conseil peut décider à la majorité des deux tiers de tous les États membres de tenir compte de toutes circonstances spéciales à un État membre et de modifier sa contribution en conséquence. Pour l’application de la présente disposition, on considère notamment qu’il y a «circonstances spéciales» lorsque le revenu national par habitant d’un État membre est inférieur à un montant qui sera déterminé par le Conseil à la majorité des deux tiers, ou est tel qu’un État membre est tenu de contribuer pour plus de trente pour cent du montant total des contributions établies par le Conseil conformément au barème mentionné au par. (1) du présent Article.
 
 - (3) a) Les États, qui deviennent parties au présent Accord postérieurement au 31 décembre de l’année de son entrée en vigueur, acquittent outre leur contribution aux dépenses futures en capital et aux dépenses courantes de fonctionnement, une contribution spéciale aux dépenses en capital précédemment encourues par le Laboratoire. Le montant de cette contribution spéciale est fixé par le Conseil à la majorité des deux tiers de tous les États membres.
 - b) Toute contribution versée conformément aux dispositions de l’al. a) du présent paragraphe vient en déduction des contributions des autres États membres, sauf décision contraire du Conseil à la majorité des deux tiers de tous les États membres.
@@ -227,7 +227,7 @@ Le Laboratoire est dissous si à une époque quelconque il y a moins de trois É
 <sup>(2)</sup> Le présent Accord est soumis à ratification, acceptation ou approbation. Les instruments appropriés sont déposés auprès du Gouvernement suisse.
 
 - (3) a) Tout État membre de la CEBM non signataire du présent Accord peut y adhérer à tout moment ultérieur.
-- b) La cessation de l’Accord instituant la CEBM n’empêche pas d’adhérer au présent Accord un État, autrefois partie à l'Accord instituant la CEBM ou à l’égard duquel a été prise, selon le par. (2) de l’Art. III de celui‑ci, une décision lui permettant d’y adhérer.
+- b) La cessation de l’Accord instituant la CEBM n’empêche pas d’adhérer au présent Accord un État, autrefois partie à l’Accord instituant la CEBM ou à l’égard duquel a été prise, selon le par. (2) de l’Art. III de celui‑ci, une décision lui permettant d’y adhérer.
 - c) Les instruments d’adhésion sont déposés auprès du Gouvernement suisse.
 - (4) a) Le présent Accord entrera en vigueur lorsqu’il aura été ratifié, accepté ou approuvé par la majorité des États énumérés au Préambule du présent Accord, y compris l’État sur le territoire duquel est situé le siège du Laboratoire, et sous réserve que l’ensemble des contributions desdits États représente au moins soixante‑dix pour cent du total des contributions figurant au barème annexé au présent Accord.
 - b) Après son entrée en vigueur selon le par. (4) a) du présent Article, le présent Accord entrera en vigueur, pour tout État signataire qui le ratifie, l’accepte ou l’approuve subséquemment, à la date du dépôt de son instrument de ratification, d’acceptation ou d’approbation.
@@ -290,7 +290,7 @@ Le barème mentionné ici l’est exclusivement aux fins du par. (4) a) de l’A
 | Suisse |  | 3,305 |
 |  |  | 100,000 |
 
-Champ d’application le 30 juin 2020
+Champ d’application le 8 mars 2023
 
 | États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -300,6 +300,7 @@ Champ d’application le 30 juin 2020
 | Croatie | 29 août | 2006 A | 29 août | 2006 |
 | Danemark | 12 novembre | 1973 | 4 juillet | 1974 |
 | Espagne | 24 novembre | 1987 A | 24 novembre | 1987 |
+| Estonie | 7 février | 2023 A | 7 février | 2023 |
 | Finlande | 19 juin | 1985 A | 19 juin | 1985 |
 | France | 4 juillet | 1974 | 4 juillet | 1974 |
 | Grèce | 13 mai | 1985 A | 13 mai | 1985 |
@@ -321,7 +322,7 @@ Champ d’application le 30 juin 2020
 | Slovaquie | 9 janvier | 2018 A | 9 janvier | 2018 |
 | Suède | 15 février | 1974 | 4 juillet | 1974 |
 | Suisse | 14 décembre | 1973 | 4 juillet | 1974 |
-| * | Réserves et déclarations.<br>Les réserves et déclarations ne sont pas publiées au RO. Celles-ci peuvent être consultées à l’adresse www.dfae.admin.ch > Politique extérieure > Droit international public > Traités internationaux > Dépositaire > Autres conventions, ou obtenues auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |
+| * Réserves et déclarations.<br>Les réserves et déclarations ne sont pas publiées au RO. Celles-ci peuvent être consultées à l’adresse: www.dfae.admin.ch > Politique extérieure > Droit international public > Traités internationaux > Dépositaire > Autres conventions, ou obtenues auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 [^1]: RO 1974 1331
 [^2]: RS 0.421.09
