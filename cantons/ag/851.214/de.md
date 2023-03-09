@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "851.214"
 title: "Verordnung betreffend schutzbedürftige Personen aus der Ukraine"
 lang: "de"
-version: "2022-10-07"
-source: "https://www.lexfind.ch/tolv/221616/de"
+version: "2023-03-10"
+source: "https://www.lexfind.ch/tolv/227086/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33896"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 betreffend schutzbedürftige Personen aus der Ukraine
 (Schutzbedürftigen-Verordnung, SbV)
-Vom 6. April 2022 (Stand 7. Oktober 2022)
+Vom 6. April 2022 (Stand 10. März 2023)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die Art. 80a, 81, 82 Abs. 1, 3 und 3 bis, 82a sowie 85 Abs. 4 des Asylgesetzes (AsylG) vom 26. Juni 1998 1), Art. 30 Abs. 1 lit. l des Bundesgesetzes über
@@ -117,7 +117,8 @@ b)
 die Rückkehr sowie die Reintegration in die Ukraine würde dadurch
 erschwert.
 4
-Bei Fahrzeugen wird auf die Anrechnung verzichtet. *
+Autos werden 12 Monate nach Einreise unter Berücksichtigung der geltenden Einfuhr- und Zollbestimmungen bei der Bedarfsprüfung angerechnet, wenn der Erlös
+die Kosten der Einfuhr- und Zollkosten übersteigt. *
 § 7
 Einkommensfreibetrag, Integrationszulage
 1
@@ -141,7 +142,6 @@ Gebühren für die Zulassung zur Erwerbstätigkeit
 Für die Bewilligung des Stellenantritts, des Stellen- oder Berufswechsels und für
 die arbeitsmarktliche Begutachtung von Gesuchen von schutzbedürftigen Personen
 werden keine Gebühren und Auslagen erhoben.
-
 3
 
 851.214
@@ -150,16 +150,18 @@ werden keine Gebühren und Auslagen erhoben.
 Schulmaterial
 1
 Der Kanton kann den Schulträgern zur Erteilung des Volksschulunterrichts an
-schutzbedürftige Schülerinnen und Schüler aus der Ukraine bis Ende Schuljahr
-2022/23 einen Pauschalbeitrag an die zusätzlich erforderliche Infrastruktur, die zusätzlich erforderlichen Lehrmittel und das zusätzlich erforderliche Schulmaterial bezahlen, sofern ein oder mehrere separative Lernangebote an der jeweiligen Volksschule geführt werden und die kommunalen Verhältnisse eine Beschulung in separaten Räumlichkeiten ausserhalb der schulischen Strukturen vor Ort bedingen.
+schutzbedürftige Schülerinnen und Schüler aus der Ukraine bis Ende 2023 einen
+Pauschalbeitrag an die zusätzlich erforderliche Infrastruktur, die zusätzlich erforderlichen Lehrmittel und das zusätzlich erforderliche Schulmaterial bezahlen, sofern ein
+oder mehrere separative Lernangebote an der jeweiligen Volksschule geführt werden
+und die kommunalen Verhältnisse eine Beschulung in separaten Räumlichkeiten
+ausserhalb der schulischen Strukturen vor Ort bedingen. *
 2
 Der Pauschalbeitrag beträgt pro schutzbedürftige Schülerin beziehungsweise
 schutzbedürftigen Schüler aus der Ukraine Fr. 500.– pro Monat.
 3
-Die Pauschalbeiträge durch den Kanton werden nur für schutzbedürftige Schülerinnen und Schülern aus der Ukraine gesprochen, die den Anteil von 5 Prozent an der
-Gesamtschülerzahl des jeweiligen Schulträgers übersteigen, wobei in der Regel eine
-Mindestgrenze von 14 schutzbedürftigen Schülerinnen und Schülern aus der Ukraine
-erreicht sein muss.
+Die Pauschalbeiträge durch den Kanton werden nur für schutzbedürftige Schülerinnen und Schüler aus der Ukraine gesprochen, die den Anteil von 5 Prozent an der
+Gesamtschülerzahl des jeweiligen Schulstandorts oder der jeweiligen Schulstufe
+(Primarstufe inklusive Kindergarten oder Oberstufe) eines Schulträgers übersteigen. *
 
 4. Schlussbestimmung
 § 11
@@ -182,13 +184,16 @@ FILIPPI
 
 851.214
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
+Änderungstabelle - Nach Beschluss
+Beschluss
 18.05.2022
 18.05.2022
 28.09.2022
 28.09.2022
 28.09.2022
+15.02.2023
+15.02.2023
+15.02.2023
 
 Inkrafttreten
 01.06.2022
@@ -196,6 +201,9 @@ Inkrafttreten
 07.10.2022
 07.10.2022
 07.10.2022
+10.03.2023
+10.03.2023
+10.03.2023
 
 Element
 Titel 3bis.
@@ -203,6 +211,9 @@ Titel 3bis.
 § 6 Abs. 2
 § 6 Abs. 3
 § 6 Abs. 4
+§ 6 Abs. 4
+§ 10a Abs. 1
+§ 10a Abs. 3
 
 Änderung
 eingefügt
@@ -210,6 +221,9 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
 
 AGS Fundstelle
 2022/11-02
@@ -217,6 +231,9 @@ AGS Fundstelle
 2022/15-11
 2022/15-11
 2022/15-11
+2023/03-05
+2023/03-05
+2023/03-05
 
 5
 
@@ -227,35 +244,50 @@ Element
 § 6 Abs. 2
 § 6 Abs. 3
 § 6 Abs. 4
+§ 6 Abs. 4
 Titel 3bis.
 § 10a
+§ 10a Abs. 1
+§ 10a Abs. 3
 
 6
 
-Beschlussdatum
+Beschluss
 28.09.2022
 28.09.2022
 28.09.2022
+15.02.2023
 18.05.2022
 18.05.2022
+15.02.2023
+15.02.2023
 
 Inkrafttreten
 07.10.2022
 07.10.2022
 07.10.2022
+10.03.2023
 01.06.2022
 01.06.2022
+10.03.2023
+10.03.2023
 
 Änderung
 geändert
 eingefügt
 eingefügt
+geändert
 eingefügt
 eingefügt
+geändert
+geändert
 
 AGS Fundstelle
 2022/15-11
 2022/15-11
 2022/15-11
+2023/03-05
 2022/11-02
 2022/11-02
+2023/03-05
+2023/03-05
