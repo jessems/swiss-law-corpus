@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "412.110"
 title: "Regolamento della scuola media"
 lang: "it"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/223606/it"
+version: "2023-03-10"
+source: "https://www.lexfind.ch/tolv/226983/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20253"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 412.110
 Regolamento
 della scuola media
-(del 30 maggio 2018)
+del 30 maggio 2018 (stato 10 marzo 2023)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 visti:
@@ -828,7 +828,7 @@ d) con un alto potenziale cognitivo.
 dell’applicazione dell’art. 31 cpv. 3, sono definiti in progetti individuali ratificati dalla Sezione e
 possono comprendere l’esonero da una o più discipline.26
 2Le modalità organizzative dei corsi di lingua e delle attività d’integrazione sono disciplinate dal
-regolamento sui corsi di lingua italiana e le attività d’integrazione del 31 maggio 1994.
+regolamento dei corsi di lingua italiana e delle attività d’integrazione del 2 dicembre 2020.27
 Capitolo secondo
 Materiale e attrezzature
 Materiale individuale e libri di testo
@@ -877,8 +877,10 @@ sezioni;
 f) 3,5 unità a tempo pieno, di cui almeno 2,5 per il sostegno pedagogico, negli istituti oltre 26
 sezioni.
 26
+27
 
 Cpv. introdotto dal R 26.5.2021; in vigore dal 1.8.2021 - BU 2021, 169.
+Cpv. modificato dal R 8.3.2023; in vigore dal 10.3.2023 - BU 2023, 67.
 13
 
 412.110
@@ -926,12 +928,12 @@ Il docente e l’operatore della differenziazione curricolare
 1Il docente o l’operatore della differenziazione curricolare:
 Art. 61
 a) in collaborazione con il consiglio di classe, assicura le misure formative per gli allievi che
-beneficiano di una differenziazione curricolare;27
+beneficiano di una differenziazione curricolare;28
 b) elabora un progetto d’intervento individualizzato in collaborazione con il Consiglio di classe e il
 docente di sostegno pedagogico;
 c) propone agli allievi attività tecnico-pratiche, creative o manuali, finalizzate al rafforzamento
 delle loro competenze scolastiche fondamentali e allo sviluppo delle competenze trasversali e
-delle loro potenzialità;28
+delle loro potenzialità;29
 d) promuove la conoscenza del mondo del lavoro e della realtà esterna alla scuola tramite visite
 aziendali, informazioni sulle professioni, stages pre-professionali in collaborazione con
 l’orientatore scolastico e professionale;
@@ -941,8 +943,8 @@ sostegno pedagogico; l’onere di lavoro dell’operatore della differenziazione
 previsto dall’art. 79b della legge sull’ordinamento degli impiegati dello Stato e dei docenti del 15
 marzo 1995 e comprende tutte le attività dirette e indirette a favore degli allievi seguiti, nonché la
 partecipazione ai lavori del gruppo regionale a tutti i livelli.
-27
 28
+29
 
 14
 
@@ -986,10 +988,10 @@ l’attribuzione di risorse supplementari.
 dal direttore, dal capogruppo e, se del caso, da altre figure professionali; al suo interno viene
 designato un capoprogetto.
 3Per i docenti che si occupano della gestione dei casi difficili l’attività rientra nel loro onere di lavoro;
-per il personale appositamente assunto il rapporto d’impiego è quello definito dal regolamento sui
-corsi di lingua italiana e le attività d’integrazione del 31 maggio 1994.
+per il personale appositamente assunto il rapporto d’impiego è quello definito dal regolamento dei
+corsi di lingua italiana e delle attività d’integrazione del 2 dicembre 2020.30
 Organizzazione della differenziazione curricolare
-Art. 6529 1Nei casi di adattamento del curricolo scolastico di cui all’art. 53 cpv. 1 lett. b) e c), è
+Art. 6531 1Nei casi di adattamento del curricolo scolastico di cui all’art. 53 cpv. 1 lett. b) e c), è
 possibile far capo alla differenziazione curricolare organizzata da docenti o operatori della
 differenziazione curricolare.
 2La differenziazione curricolare può sostituire interamente o parzialmente una o più discipline
@@ -1004,21 +1006,23 @@ Art. 66
 che al termine di una classe intermedia presenta non più di due insufficienze, di cui al massimo una
 nota 2; le discipline oggetto di esonero giusta l’art. 53 cpv. 1 lett. a) non sono considerate. Il consiglio
 di classe, sentiti l’allievo e la famiglia, può decidere la ripetizione di una classe solo quando
-cumulativamente:30
-a) le insufficienze siano ritenute superabili attraverso la ripetizione, sulla base di un esame delle
-cause delle difficoltà e delle possibilità di sviluppo delle attitudini e del comportamento
-dell’allievo;
-29
-30
+cumulativamente:32
 
+Cpv. modificato dal R 8.3.2023; in vigore dal 10.3.2023 - BU 2023, 67.
 Art. modificato dal R 26.5.2021; in vigore dal 1.8.2021 - BU 2021, 169.
-Cpv. modificato dal R 26.5.2021; in vigore dal 1.8.2021 - BU 2021, 169.
+32 Cpv. modificato dal R 26.5.2021; in vigore dal 1.8.2021 - BU 2021, 169.
+30
+31
+
 15
 
 412.110
-b)
+a)
 
-la ripetizione risulti la soluzione più appropriata per permettere all’allievo di riprendere un corso
+le insufficienze siano ritenute superabili attraverso la ripetizione, sulla base di un esame delle
+cause delle difficoltà e delle possibilità di sviluppo delle attitudini e del comportamento
+dell’allievo;
+b) la ripetizione risulti la soluzione più appropriata per permettere all’allievo di riprendere un corso
 di studi regolare.
 2La decisione di cui al cpv. 1 può essere presa dal consiglio di classe una sola volta nel corso della
 scuola media, salvo il caso di assenze giustificate prolungate. Votano solo i docenti effettivi
@@ -1030,8 +1034,8 @@ richiesta scritta e motivata di ripetizione della classe alla direzione di istit
 4L’allievo ammesso in III classe con entrambi i corsi base senza la possibilità d’iscrizione ad almeno
 un corso attitudinale può ripetere la II classe per decisione dei genitori.
 5L’allievo promosso alla IV classe senza insufficienze e con corsi base può ripetere la stessa classe
-frequentando i due corsi attitudinali per decisione dei genitori.31
-6…32
+frequentando i due corsi attitudinali per decisione dei genitori.33
+6…34
 Licenza di scuola media
 1La licenza di scuola media è concessa agli allievi che al termine della quarta classe
 Art. 67
@@ -1057,35 +1061,38 @@ medesima sostituzione si considera la nota 3;
 c) sulla licenza le note delle discipline oggetto di esonero o sostituzione non figureranno; in luogo
 della nota di disciplina oggetto di esonero figurerà l’indicazione «NA» (non assegnata), mentre
 in luogo della nota di disciplina sostituita con la differenziazione curricolare figurerà l’indicazione
-«DC» (sostituita con la differenziazione curricolare).33
+«DC» (sostituita con la differenziazione curricolare).35
 5L’allievo che ottiene la licenza di principio non ripete la IV classe, salvo se, per decisione dei
 genitori, intende frequentare i due corsi attitudinali dopo aver terminato l’anno scolastico senza
 insufficienze, con corsi base e senza aver mai ripetuto una classe; in questo caso egli può essere
-tenuto, per evitare la formazione di nuove sezioni, a iscriversi in un altro istituto.34
+tenuto, per evitare la formazione di nuove sezioni, a iscriversi in un altro istituto.36
 Proscioglimento dall’obbligo scolastico
-Art. 67a35 1L’allievo che ha ottenuto la licenza è prosciolto dall’obbligo scolastico; il certificato di
+Art. 67a37 1L’allievo che ha ottenuto la licenza è prosciolto dall’obbligo scolastico; il certificato di
 proscioglimento è iscritto nella licenza.
 2Se entro la fine dell’anno scolastico (comprese le vacanze estive che lo seguono) in cui l’allievo
 compie i quindici anni egli non ottiene la licenza, il certificato di proscioglimento viene rilasciato al
 termine dell’anno scolastico.
-3In presenza di seri motivi, segnatamente in caso di impegno incostante, comportamento
-problematico e risultati scolastici non soddisfacenti, al compimento dei 15 anni la prosecuzione della
-frequenza scolastica dell’allievo può essere sospesa a favore di un progetto personalizzato; in questi
 Cpv. modificato dal R 26.5.2021; in vigore dal 1.8.2021 - BU 2021, 169; precedente modifica: BU 2018,
 265.
-32 Cpv. abrogato dal R 26.5.2021; in vigore dal 1.8.2021 - BU 2021, 169.
-33 Cpv. modificato dal R 26.5.2021; in vigore dal 28.5.2021 - BU 2021, 169.
-34 Cpv. introdotto dal R 26.5.2021; in vigore dal 1.8.2021 - BU 2021, 169.
-35 Art. introdotto dal R 26.5.2021; in vigore dal 1.8.2021 - BU 2021, 169.
-31
+34 Cpv. abrogato dal R 26.5.2021; in vigore dal 1.8.2021 - BU 2021, 169.
+35 Cpv. modificato dal R 26.5.2021; in vigore dal 28.5.2021 - BU 2021, 169.
+36 Cpv. introdotto dal R 26.5.2021; in vigore dal 1.8.2021 - BU 2021, 169.
+37 Art. introdotto dal R 26.5.2021; in vigore dal 1.8.2021 - BU 2021, 169.
+33
 
 16
 
 412.110
+3In
+
+presenza di seri motivi, segnatamente in caso di impegno incostante, comportamento
+problematico e risultati scolastici non soddisfacenti, al compimento dei 15 anni la prosecuzione della
+frequenza scolastica dell’allievo può essere sospesa a favore di un progetto personalizzato; in questi
 casi il certificato di proscioglimento viene rilasciato contestualmente alla sospensione della
 frequenza.
 Capitolo quinto
 Licenza di scuola media per privatisti
+
 Condizioni di ammissione
 1Agli esami di licenza per privatisti sono ammessi i candidati che non sono in possesso
 Art. 68
@@ -1095,7 +1102,7 @@ almeno 15 anni.
 Ticino nel corso dello stesso anno scolastico e di quello precedente.
 3Le modalità di iscrizione sono pubblicate nel Foglio ufficiale almeno 6 mesi prima dell’esame; gli
 iscritti ricevono i programmi specifici e la documentazione orientativa necessaria.
-4È richiesta una tassa d’esame di 50 franchi.36
+4È richiesta una tassa d’esame di 50 franchi.38
 Discipline d’esame
 Art. 69
 L’esame comporta prove in italiano (scritto e orale), matematica (scritto e orale), inglese
@@ -1127,7 +1134,7 @@ Attestati ordinari
 Art. 72
 curricolo seguito, riporta le note inerenti alle discipline e al comportamento di cui all’art. 44 cpv. 3,
 contiene eventuali osservazioni complementari sul curricolo seguito e le decisioni relative alla
-promozione; esso va controfirmato dal detentore dell’autorità parentale.37
+promozione; esso va controfirmato dal detentore dell’autorità parentale.39
 2Alla fine della IV classe l’allievo che soddisfa i requisiti di cui all’art. 67 riceve l’attestato di licenza
 di scuola media firmato dal direttore d’istituto e autenticato dal Dipartimento.
 3Duplicati degli attestati cartacei perduti sono rilasciati dalle rispettive sedi o, previa istanza scritta,
@@ -1136,16 +1143,17 @@ Attestato di licenza da privatista
 1I candidati che soddisfano le condizioni di cui all’art. 71 ricevono dal Dipartimento un
 Art. 73
 attestato di licenza di scuola media per privatisti.
-2Duplicati degli attestati cartacei perduti sono rilasciati previa istanza scritta al Dipartimento e dietro
-pagamento di una tassa di 50 franchi.
-36
-37
+38
+39
 
 Cpv. modificato dal R 26.5.2021; in vigore dal 1.8.2021 - BU 2021, 169.
 Cpv. modificato dal R 4.7.2018; in vigore dal 2.8.2018 - BU 2018, 265.
 17
 
 412.110
+2Duplicati degli attestati cartacei perduti sono rilasciati previa istanza scritta al Dipartimento e dietro
+pagamento di una tassa di 50 franchi.
+
 TITOLO VI
 Passaggio alle scuole postobbligatorie
 Principio
@@ -1154,7 +1162,7 @@ Le condizioni per l’ammissione alle scuole postobbligatorie sono stabilite dal
 rispettivi regolamenti.
 Art. 75
 
-…38
+…40
 TITOLO VII
 Disposizioni finali
 
@@ -1179,67 +1187,56 @@ cui al piano settimanale allegato entra in vigore nell’anno scolastico 2018/20
 per le rimanenti classi nell’anno scolastico successivo.
 3I laboratori di italiano e matematica in I classe di cui al piano settimanale allegato entrano in vigore
 nell’anno scolastico 2020/2021; i laboratori di matematica e tedesco in II classe entrano in vigore
-nell’anno scolastico successivo.39
+nell’anno scolastico successivo.41
 Pubblicato nel BU 2018, 222.
-Disposizioni transitorie della modifica del 26 maggio 202140
+Disposizioni transitorie della modifica del 26 maggio 202142
 1I limiti numerici dell’art. 36 cpv. 1 entrano in vigore per le classi I nell’anno scolastico 2021/2022 e
 per le classi II nell’anno scolastico 2022/2023.
 2Il limite di 22 allievi di cui all’art. 37 cpv. 4 lett. a), b) e d) entra in vigore per le classi III nell’anno
 scolastico 2021/2022 e per le classi IV nell’anno scolastico 2022/2023, a dipendenza della
 disponibilità di docenti e di situazioni logistiche particolari.
-Allegato41
+Allegato43
 Scuola media - Piano settimanale
 Discipline
 Italiano
 Matematica
 Francese
-Tedesco
-Inglese
-StoriaB
 
 Classi
 I
 II
-6F
+F
+6
 5
 5F
 5F
 4
 3
-–
-3F
-–
-–
-2
-2
 
 III
 6
 5
 –
-3
-2,5
-2
 
 IV
 6F
 5
 –
-3
-3
-1,5
 
 Art. abrogato dal R 6.7.2022; in vigore dal 1.1.2023 - BU 2022, 188.
 Cpv. introdotto dal R 1.4.2020; in vigore dal 1.8.2020 - BU 2020, 117.
-40 Disposizione transitoria introdotta dal R 26.5.2021; in vigore dal 1.8.2021 - BU 2021, 169.
-41 Allegato modificato dal R 1.4.2020; in vigore dal 1.8.2020 - BU 2020, 117; precedente modifica: BU
+42 Disposizione transitoria introdotta dal R 26.5.2021; in vigore dal 1.8.2021 - BU 2021, 169.
+43 Allegato modificato dal R 1.4.2020; in vigore dal 1.8.2020 - BU 2020, 117; precedente modifica: BU
 2019, 249.
-38
-39
+40
+41
 
 18
 
 412.110
+Tedesco
+Inglese
+StoriaB
 Ed. civica, alla cittadinanza e alla democraziaB
 Geografia
 Scienze naturali
@@ -1264,32 +1261,31 @@ E.
 
 F.
 
-C
-
-C
-
-2
-3
-2
-2
-2
-3
-1
-
-2
-2
-2
-2
-2
-3
-1
-
-0,5D
-2
-4E
-2
-1
 –
+–
+2
+
+3F
+–
+2
+
+C
+
+C
+
+2
+3
+2
+2
+2
+3
+1
+
+2
+2
+2
+2
+2
 3
 1
 
@@ -1307,6 +1303,17 @@ C
 –
 33
 
+3
+2,5
+2
+0,5D
+2
+4E
+2
+1
+–
+3
+1
 1
 –
 –
@@ -1314,6 +1321,9 @@ C
 2
 33
 
+3
+3
+1,5
 0,5D
 2
 3F
