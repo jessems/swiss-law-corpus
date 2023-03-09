@@ -1,20 +1,19 @@
 ---
 jurisdiction: "TI"
 number: "833.150"
-title: "Regolamento sull’organizzazione dei preparativi, dell’allarme e dell’intervento in caso di incidente chimico e per il conteggio delle spese degli interventi dello Stato"
+title: "Regolamento sull’organizzazione dei preparativi, dell’allarme e dell’intervento in caso di incidente chimico e per il conteggio delle spese degli interventi dello Stato --> 831.450"
 lang: "it"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/115497/it"
+version: "2023-03-10"
+source: "https://www.lexfind.ch/tolv/226980/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21153"
 format: "pdf"
 ---
 
 833.150
 Regolamento
-sull’organizzazione dei preparativi, dell’allarme
-e dell’intervento in caso di incidente chimico
-e per il conteggio delle spese degli interventi dello Stato
-(del 14 marzo 1995)
+sull’organizzazione dei preparativi, dell’allarme e dell’intervento in caso di
+incidente chimico e per il conteggio delle spese degli interventi dello Stato
+del 14 marzo 1995 (stato 10 marzo 2023)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE DEL TICINO
 visti:
@@ -33,14 +32,15 @@ la legge cantonale sull'organizzazione della lotta contro gli incendi, gli inqui
 natura del 5 febbraio 1996 (LLI),1
 decreta:
 Scopo e definizione
-1Il presente Regolamento disciplina sia i preparativi e l’organizzazione dell’allarme sia
+1Il presente regolamento disciplina sia i preparativi e l’organizzazione dell’allarme sia
 Art. 1
 l’intervento in caso di incidente chimico.
 2Per incidenti chimici si intendono eventi che coinvolgono sostanze che possono mettere in pericolo
 la salute o l’incolumità della popolazione o minacciare l’ambiente.
-3Quando l’evento assume dimensioni di catastrofe è applicabile la legge sullo stato straordinario di
-necessità e d’urgenza. Il presente Regolamento è applicabile sussidiariamente.
-4Valgono, per il resto, le disposizioni contenute nella legge sulla polizia del fuoco.
+3Quando l’evento assume dimensioni di catastrofe è applicabile la legge sulla protezione della
+popolazione del 26 febbraio 2007. Il presente regolamento è applicabile sussidiariamente.2
+4Valgono, per il resto, le disposizioni contenute nella legge sull'organizzazione della lotta contro gli
+incendi, gli inquinamenti e i danni della natura del 5 febbraio 1996.3
 Competenze
 Art. 2
 Il Dipartimento del Territorio (in seguito Dipartimento), in collaborazione con i Dipartimenti
@@ -68,23 +68,26 @@ a) Allarme
 Art. 5
 In caso di incidente o presunto incidente chimico, deve essere avvisata immediatamente
 la Polizia cantonale, che prende le necessarie misure d’urgenza.
-b) Comando durante l’intervento
-1
 
 Ingresso modificato dal R 2.10.2019; in vigore dal 4.10.2019 - BU 2019, 341.
+Cpv. modificato dal R 8.3.2023; in vigore dal 10.3.2023 - BU 2023, 73.
+3 Cpv. modificato dal R 8.3.2023; in vigore dal 10.3.2023 - BU 2023, 73.
+1
+2
+
 1
 
 833.150
+b) Comando durante l’intervento
 1In caso di incidente chimico la direzione dell’intervento è assunta dal responsabile del
 Art. 6
 Centro di soccorso chimico o, fino al suo arrivo, dal responsabile del Centro di soccorso del settore.
 2Il capo intervento può avvalersi della collaborazione di esperti dell’amministrazione e di specialisti
 esterni.
-
 c) Informazione
 1Durante l’incidente, il capo intervento è responsabile dell’informazione della popolazione,
 Art. 7
-che avviene tramite la polizia cantonale.
+che avviene tramite la Polizia cantonale.
 2Le informazioni tecniche circa le cause, lo svolgimento e le conseguenze dell’incidente sono rilasciate
 dal Dipartimento.
 d) Risanamento
@@ -110,40 +113,41 @@ presumibili spese di intervento e di risanamento.
 b) Procedura d’incasso
 1I costi dell’intervento sono addebitati con decisione della Sezione della protezione
 Art. 11
-dell’aria, dell’acqua e del suolo per importi fino a 50'000 franchi; per importi superiori la competenza
-è del Consiglio di Stato.2
+dell’aria, dell’acqua e del suolo.4
 2Scaduto il termine di pagamento può essere prelevato un interesse di mora annuo del 5%.
 Indennità
 a) Personale
-1Le prestazioni dei Corpi pompieri sono indennizzate conformemente al Decreto esecutivo
+1Le prestazioni dei Corpi pompieri sono indennizzate conformemente al decreto esecutivo
 Art. 12
 che stabilisce le indennità per gli interventi dei Corpi pompieri.
 2Le tasse e le spese computabili sono fissate nel tariffario per le prestazioni in materia ambientale
-emanato dalla Divisione ambiente del Dipartimento del territorio.3
+emanato dalla Divisione ambiente del Dipartimento del territorio.5
 3Le prestazioni di consulenti esterni e di altri enti o ditte chiamati ad intervenire sono indennizzate
 secondo le tariffe a regia di categoria.
-4Le prestazioni della polizia sono fatturate in base al tariffario del Decreto esecutivo concernente le
-tasse per prestazioni della polizia cantonale.
+4Le prestazioni della polizia sono fatturate in base al tariffario del regolamento concernente le tasse
+per prestazioni della polizia cantonale del 29 settembre 2016.6
 b) Mezzi e materiale
 1L’impiego di veicoli e/o natanti è fatturato come segue:
 Art. 13
 a. veicolo leggero o natante pesante, fr. 200.- per un intervento fino a 1 ora e mezza. In seguito per
-ogni ulteriore ora d’impiego o frazione fr. 130.- ;
+ogni ulteriore ora d’impiego o frazione fr. 130.-;
 b. natante veloce fr. 130.- per un intervento della durata fino a 1 ora e mezza. In seguito per ogni
 ulteriore ora d’impiego o frazione fr. 80.-;
-c. veicolo di soccorso chimico, da fr. 500.- a fr. 1’000.- per un intervento della durata fino a 1 ora e
+
+4 Cpv. modificato dal R 8.3.2023; in vigore dal 10.3.2023 - BU 2023, 73; precedente modifica: BU 2019,
+341.
+5 Cpv. modificato dal R 18.12.2019; in vigore dal 1.1.2020 - BU 2019, 451.
+6 Cpv. modificato dal R 8.3.2023; in vigore dal 10.3.2023 - BU 2023, 73.
+
+2
+
+833.150
+c.
+
+veicolo di soccorso chimico, da fr. 500.- a fr. 1’000.- per un intervento della durata fino a 1 ora e
 mezza a dipendenza del materiale impiegato. In seguito per ogni ulteriore ora d’impiego o
 frazione da fr. 300.- a fr. 600.- a dipendenza del materiale impiegato.
 2Per la posa di barriere galleggianti è dovuta la seguente tariffa:
-2
-3
-
-2
-
-Cpv. modificato dal R 2.10.2019; in vigore dal 4.10.2019 - BU 2019, 341.
-Cpv. modificato dal R 18.12.2019; in vigore dal 1.1.2020 - BU 2019, 451.
-
-833.150
 a. fino a ml 50, fr. 390.-;
 b. per ogni ulteriore 50 ml o frazione, fr. 130.-.
 3Per l’impiego del materiale assorbente è dovuto un importo da fr. 35.- a fr. 100.- il sacco, a
@@ -153,21 +157,20 @@ al prezzo d’acquisto.
 5Le spese di eliminazione del materiale asportato quale misura di risanamento sono conteggiate in
 base alle tariffe vigenti.
 c) Tassa di cancelleria
-Art. 144 Per ogni intervento è prelevata una tassa da franchi 100.-- a franchi 500.--.
+Art. 147 Per ogni intervento è prelevata una tassa da franchi 100.-- a franchi 500.--.
 Disposizione finale
-1È abrogato il Decreto esecutivo per l’organizzazione dell’allarme e dell’intervento in caso
+1È abrogato il decreto esecutivo per l’organizzazione dell’allarme e dell’intervento in caso
 Art. 15
 di inquinamento con idrocarburi e altri materiali nocivi per le acque e per il conteggio delle spese degli
 interventi dello Stato del 20 marzo 1984.
-2Il presente Regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi del
-Cantone Ticino dopo l’approvazione federale5, ed entra immediatamente in vigore.6
-
+2Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi del
+Cantone Ticino dopo l’approvazione federale8, ed entra immediatamente in vigore.9
 Pubblicato nel BU 1995, 299.
 
 Art. modificato dal R 2.10.2013; in vigore dal 1.1.2014 - BU 2013, 407.
 Approvazione federale: 26 maggio 1995.
-6 Entrata in vigore: 9 giugno 1995 - BU 1995, 299.
-4
-5
+9 Entrata in vigore: 9 giugno 1995 - BU 1995, 299.
+7
+8
 
 3
