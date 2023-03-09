@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Ordonnance du 8 juin 2012 instituant des mesures à l'encontre de la Syrie"
 lang: "fr"
-version: "2023-03-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20230303/fr/xml/fedlex-data-admin-ch-eli-cc-2012-394-20230303-fr-xml-2.xml"
+version: "2023-03-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20230310/fr/xml/fedlex-data-admin-ch-eli-cc-2012-394-20230310-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>instituant des mesures à l’encontre de la Syrie
 
-du 8 juin 2012 (État le 3 mars 2023)
+du 8 juin 2012 (État le 10 mars 2023)
 
 Le Conseil fédéral suisse,
 
@@ -210,6 +210,16 @@ L’interdiction prévue à l’al. 2 ne s’applique pas lorsque la fourniture 
 
 <sup>2ter</sup> Le SECO peut, exceptionnellement, autoriser des dérogations aux interdictions prévues à l’al. 2 pour permettre la réalisation d’activités humanitaires ou la fourniture d’une aide à la population civile en Syrie.[^19]
 
+<sup>2quater</sup>
+
+L’interdiction prévue à l’al. 2 ne s’applique pas lorsque la fourniture des avoirs ou la mise à disposition des avoirs ou des ressources économiques est nécessaire à la réalisation d’activités humanitaires ou à la fourniture d’une aide à la population civile en Syrie ou à la réalisation d’autres activités qui visent à répondre aux besoins essentiels des personnes, par:
+
+- a. l’Organisation des Nations Unies, y compris ses programmes, fonds et autres entités et organes, ainsi que ses institutions spécialisées et organisations apparentées;
+- b. des organisations internationales;
+- c. les organisations humanitaires dotées du statut d’observateur auprès de l’Assemblée générale des Nations Unies et les membres de celles-ci;
+- d. les organisations non gouvernementales bénéficiant d’un financement bilatéral ou multilatéral qui participent aux plans d’aide humanitaire des Nations Unies, aux plans d’aide aux réfugiés, à d’autres appels à contributions des Nations Unies ou aux structures humanitaires coordonnées par le Bureau de la coordination des affaires humanitaires des Nations Unies (OCHA);
+- e. les employés, bénéficiaires, organes subsidiaires ou partenaires de réalisation des entités mentionnées aux let. a à d et à l’al. 2<sup>bis</sup> agissant en cette qualité.[^20]
+
 <sup>3</sup>
 
 Le SECO peut, exceptionnellement, autoriser des versements prélevés sur des comptes bloqués, des transferts de biens en capital gelés et le déblocage de ressources économiques gelées afin:
@@ -218,13 +228,13 @@ Le SECO peut, exceptionnellement, autoriser des versements prélevés sur des co
 - b. d’honorer des contrats existants;
 - c. d’honorer des créances en application d’une décision judiciaire, administrative ou arbitrale;
 - d. de sauvegarder des intérêts suisses, ou
-- e.[^20]
+- e.[^21]
   de fournir un appui financier à des ressortissants syriens non inscrits sur la liste figurant à l’annexe 7 qui:
   - 1. suivent un enseignement ou une formation professionnelle en Suisse, ou
   - 2. y sont engagés dans la recherche universitaire;
-- f.[^21] de les utiliser à des fins humanitaires;
-- g.[^22] de détruire des armes chimiques ou des installations destinées à la fabrication d’armes chimiques;
-- h.[^23] de permettre l’exercice des activités officielles de représentations diplomatiques ou consulaires syriennes.
+- f.[^22] de les utiliser à des fins humanitaires;
+- g.[^23] de détruire des armes chimiques ou des installations destinées à la fabrication d’armes chimiques;
+- h.[^24] de permettre l’exercice des activités officielles de représentations diplomatiques ou consulaires syriennes.
 
 <sup>4</sup>
 
@@ -234,7 +244,7 @@ Le SECO peut, exceptionnellement, autoriser la libération d’avoirs et de ress
 - b. d’honorer les crédits commerciaux;
 - c. d’honorer les contrats commerciaux, dans la mesure où le paiement ne favorise pas une activité interdite au sens de la présente ordonnance.
 
-<sup>5</sup> Il autorise les dérogations prévues aux al. 2<sup>ter</sup>, 3 et 4 après avoir consulté les services compétents du DFAE et du Département fédéral des finances (DFF).[^24]
+<sup>5</sup> Il autorise les dérogations prévues aux al. 2<sup>ter</sup>, 3 et 4 après avoir consulté les services compétents du DFAE et du Département fédéral des finances (DFF).[^25]
 
 ###### Art. 11 Interdictions concernant la Banque européenne d’investissement
 
@@ -255,7 +265,7 @@ Il est interdit de vendre ou d’acheter des obligations de l’État syrien ou 
 
 <sup>3</sup> Il est interdit d’assister une personne ou une entité visée à l’al. 1 lors de l’émission d’obligations de l’État ou garanties par l’État, en fournissant des services de courtage, en faisant de la publicité pour ces obligations ou en fournissant tout autre service relatif à celles-ci.
 
-###### Art. 12a[^25] Restrictions au soutien financier des échanges commerciaux
+###### Art. 12a[^26] Restrictions au soutien financier des échanges commerciaux
 
 <sup>1</sup> L’Assurance suisse contre les risques à l’exportation ne prend pas de nouveaux engagements à moyen ou long terme pour couvrir des opérations avec la Syrie.
 
@@ -279,7 +289,7 @@ Les banques syriennes ont l’interdiction:
 - a. d’ouvrir une représentation, une succursale ou une filiale;
 - b. d’acquérir une participation ou toute autre part de capital dans une banque.
 
-###### Art. 13a[^26] Dérogations à des fins humanitaires
+###### Art. 13a[^27] Dérogations à des fins humanitaires
 
 Le SECO peut, après avoir consulté les services compétents du DFAE, accorder des dérogations aux interdictions prévues aux art. 12 et 13 pour permettre de servir des buts humanitaires.
 
@@ -302,7 +312,7 @@ Il est interdit de conclure, de prolonger ou de reconduire des conventions d’a
 
 # Section 4 Autres restrictions
 
-###### Art. 15[^27] Interdictions concernant le trafic aérien
+###### Art. 15[^28] Interdictions concernant le trafic aérien
 
 <sup>1</sup> L’accès aux aéroports suisses est interdit à tous les vols effectués par la Syrian Arab Airlines.
 
@@ -310,7 +320,7 @@ Il est interdit de conclure, de prolonger ou de reconduire des conventions d’a
 
 <sup>3</sup> Les vols à but humanitaire sont autorisés.
 
-###### Art. 16[^28] Interdiction d’honorer certaines créances
+###### Art. 16[^29] Interdiction d’honorer certaines créances
 
 Il est interdit d’honorer les créances de personnes ou entités syriennes lorsque ces créances se fondent sur un contrat ou une affaire dont l’exécution a été empêchée ou affectée, directement ou indirectement, par des mesures imposées par la présente ordonnance; cette interdiction s’applique aux créances:
 
@@ -325,7 +335,7 @@ Il est interdit d’honorer les créances de personnes ou entités syriennes lor
 
 <sup>2</sup>
 
-Le Secrétariat d’État aux migrations (SEM)[^29] peut accorder des dérogations:
+Le Secrétariat d’État aux migrations (SEM)[^30] peut accorder des dérogations:
 
 - a. s’il existe des motifs humanitaires avérés;
 - b. si la personne se déplace pour assister à des réunions d’organismes internationaux ou pour mener un dialogue politique concernant la Syrie, ou
@@ -333,7 +343,7 @@ Le Secrétariat d’État aux migrations (SEM)[^29] peut accorder des dérogatio
 
 # Section 5 Exécution et dispositions pénales
 
-###### Art. 18[^30] Contrôle et exécution
+###### Art. 18[^31] Contrôle et exécution
 
 <sup>1</sup> Le SECO surveille l’exécution des mesures de coercition prévues aux art. 2 à 9, 10 à 14 et 16.
 
@@ -343,7 +353,7 @@ Le Secrétariat d’État aux migrations (SEM)[^29] peut accorder des dérogatio
 
 <sup>4</sup> L’Office fédéral de la culture surveille l’exécution des mesures de coercition prévues à l’art. 9*a*.
 
-<sup>5</sup> Le contrôle à la frontière incombe à l’Office fédéral de la douane et de la sécurité des frontières[^31].
+<sup>5</sup> Le contrôle à la frontière incombe à l’Office fédéral de la douane et de la sécurité des frontières[^32].
 
 <sup>6</sup> Sur instruction du SECO, les autorités compétentes prennent les mesures nécessaires pour le gel des ressources économiques, par exemple la mention d’un blocage au registre foncier, ou la saisie ou la mise sous scellé d’articles de luxe.
 
@@ -361,15 +371,15 @@ Le Secrétariat d’État aux migrations (SEM)[^29] peut accorder des dérogatio
 
 <sup>3</sup> Le SECO poursuit et juge les infractions au sens des al. 1 et 2; il peut ordonner des saisies ou des confiscations.
 
-# Section 6 Publication et dispositions finales[^32]
+# Section 6 Publication et dispositions finales[^33]
 
-###### Art. 20a[^33] Publication
+###### Art. 20a[^34] Publication
 
 Le texte de l’annexe 7 n’est publié ni au Recueil officiel du droit fédéral (RO) ni au Recueil systématique du droit fédéral (RS).
 
 ###### Art. 21 Abrogation du droit en vigueur
 
-L’ordonnance du 18 mai 2011 instituant des mesures à l’encontre de la Syrie[^34] est abrogée.
+L’ordonnance du 18 mai 2011 instituant des mesures à l’encontre de la Syrie[^35] est abrogée.
 
 ###### Art. 22 Entrée en vigueur
 
@@ -381,7 +391,7 @@ Annexe 1
 
 # Biens susceptibles d’être utilisés à des fins de répression interne
 
-- 1 Bombes et grenades autres que celles citées dans l’annexe 1 de l’ordonnance du 25 février 1998 sur le matériel de guerre (OMG)[^35] et dans l’annexe 3 de l’ordonnance du 3 juin 2016[^36] sur le contrôle des biens (OCB)[^37].
+- 1 Bombes et grenades autres que celles citées dans l’annexe 1 de l’ordonnance du 25 février 1998 sur le matériel de guerre (OMG)[^36] et dans l’annexe 3 de l’ordonnance du 3 juin 2016[^37] sur le contrôle des biens (OCB)[^38].
 - 2
   Véhicules autres que ceux spécialement conçus pour la lutte contre l’incendie, comme suit:
   - 2.1 véhicules équipés d’un canon à eau, spécialement conçus ou modifiés à des fins anti-émeutes;
@@ -772,7 +782,7 @@ Annexe 7
 
 (art. 10, al. 1 et 17, al. 1)
 
-# Personnes physiques visées par les sanctions financières et par l’interdiction d’entrée et de transit, et entreprises et entités visées par les sanctions financières[^38]
+# Personnes physiques visées par les sanctions financières et par l’interdiction d’entrée et de transit, et entreprises et entités visées par les sanctions financières[^39]
 
 Annexe 8
 
@@ -908,22 +918,23 @@ Annexe 10
 [^17]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 3 mars 2023 à 18 heures (RO 2023 109).
 [^18]: Introduit par le ch. I de l’O du 16 oct. 2019 (RO 2019 3429). Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 3 mars 2023 à 18 heures (RO 2023 109).
 [^19]: Introduit par le ch. I de l’O du 3 mars 2023, en vigueur depuis le 3 mars 2023 à 18 heures (RO 2023 109).
-[^20]: Introduite par le ch. I de l’O du 19 déc. 2012, en vigueur depuis le 21 déc. 2012 (RO 2013 55).
-[^21]: Introduite par le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 17 déc. 2014 (RO 2015 45).
+[^20]: Introduit par le ch. I de l’O du 10 mars 2023, en vigueur du 10 mars 2023 à 18 heures au 11 sept. 2023 (RO 2023 118).
+[^21]: Introduite par le ch. I de l’O du 19 déc. 2012, en vigueur depuis le 21 déc. 2012 (RO 2013 55).
 [^22]: Introduite par le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 17 déc. 2014 (RO 2015 45).
 [^23]: Introduite par le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 17 déc. 2014 (RO 2015 45).
-[^24]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 3 mars 2023 à 18 heures (RO 2023 109).
-[^25]: Introduit par le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 17 déc. 2014 (RO 2015 45).
+[^24]: Introduite par le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 17 déc. 2014 (RO 2015 45).
+[^25]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 3 mars 2023 à 18 heures (RO 2023 109).
 [^26]: Introduit par le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 17 déc. 2014 (RO 2015 45).
-[^27]: Nouvelle teneur selon le ch. I de l’O du 19 déc. 2012, en vigueur depuis le 21 déc. 2012 (RO 2013 55).
-[^28]: Nouvelle teneur selon le ch. I de l’O du 11 fév. 2015, en vigueur depuis le 11 fév. 2015 (RO 2015 639).
-[^29]: La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
-[^30]: Nouvelle teneur selon le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 17 déc. 2014 (RO 2015 45).
-[^31]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
-[^32]: Nouvelle teneur selon le ch. I 18 de l’O du 19 déc. 2012 modifiant la publication des annexes aux O relatives aux embargos, en vigueur depuis le 1er fév. 2013(RO 2013 255).
-[^33]: Introduit par le ch. I 18 de l’O du 19 déc. 2012 modifiant la publication des annexes aux O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
-[^34]: [RO 2011 2193 4483 4515 6269, 2012 1209 2339 3257]
-[^35]: RS 514.511
-[^36]: Le renvoi a été adapté au 1er juil. 2016 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
-[^37]: RS 946.202.1. L’annexe 3 peut être consultée sur le site Internet suivant: www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Produits industriels et biens militaires spécifiques > Bases légales et listes des biens.
-[^38]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement par renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/536 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^27]: Introduit par le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 17 déc. 2014 (RO 2015 45).
+[^28]: Nouvelle teneur selon le ch. I de l’O du 19 déc. 2012, en vigueur depuis le 21 déc. 2012 (RO 2013 55).
+[^29]: Nouvelle teneur selon le ch. I de l’O du 11 fév. 2015, en vigueur depuis le 11 fév. 2015 (RO 2015 639).
+[^30]: La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^31]: Nouvelle teneur selon le ch. I de l’O du 17 déc. 2014, en vigueur depuis le 17 déc. 2014 (RO 2015 45).
+[^32]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
+[^33]: Nouvelle teneur selon le ch. I 18 de l’O du 19 déc. 2012 modifiant la publication des annexes aux O relatives aux embargos, en vigueur depuis le 1er fév. 2013(RO 2013 255).
+[^34]: Introduit par le ch. I 18 de l’O du 19 déc. 2012 modifiant la publication des annexes aux O relatives aux embargos, en vigueur depuis le 1er fév. 2013 (RO 2013 255).
+[^35]: [RO 2011 2193 4483 4515 6269, 2012 1209 2339 3257]
+[^36]: RS 514.511
+[^37]: Le renvoi a été adapté au 1er juil. 2016 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^38]: RS 946.202.1. L’annexe 3 peut être consultée sur le site Internet suivant: www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Produits industriels et biens militaires spécifiques > Bases légales et listes des biens.
+[^39]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement par renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/536 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
