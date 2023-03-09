@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "172.220"
 title: "Regolamento sulle deleghe di competenze decisionali"
 lang: "it"
-version: "2022-05-06"
-source: "https://www.lexfind.ch/tolv/215559/it"
+version: "2023-03-10"
+source: "https://www.lexfind.ch/tolv/226979/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22192"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 172.220
 Regolamento
 sulle deleghe di competenze decisionali
-(del 24 agosto 1994)
+del 24 agosto 1994 (stato 10 marzo 2023)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 visto l'art. 4 della legge concernente le competenze organizzative del Consiglio di Stato e dei suoi Dipartimenti del 25 giugno 1928, giusta la modifica
@@ -38,7 +38,8 @@ a) con firma collettiva a due del funzionario che ha istruito la pratica o del s
 la competenza di decisione o del suo sostituto;
 b) con firma individuale del funzionario dirigente responsabile dell'unità cui è attribuita la competenza di decisione, o del suo sostituto se lo stesso
 funzionario ha istruito la pratica o in altri casi stabiliti dal Dipartimento per giustificati motivi;
-
+c) senza firma per le decisioni individuali emanate in grande numero tramite procedure automatizzate (notifica di tassazione, imposta di circolazione,
+ecc.).
 1
 
 Adesso regolamento sulla gestione finanziaria dello Stato del 21 dicembre 2004 - BU 2005, 1.
@@ -53,11 +54,6 @@ consulenze - BU 2019, 394; precedenti modifiche: BU 2004, 218; BU 2016, 510.
 1
 
 172.220
-c)
-
-senza firma per le decisioni individuali emanate in grande numero tramite procedure automatizzate (notifica di tassazione, imposta di circolazione,
-ecc.).
-
 Rimedi:
 Diritto di reclamo
 1Le decisioni dei Dipartimenti, della Cancelleria e delle istanze subordinate sono suscettibili di reclamo nei casi stabiliti dal Consiglio di Stato
@@ -91,6 +87,8 @@ Art. 9
 subordinate dell'8 maggio 1979.
 2Esso è pubblicato con il relativo allegato nel Bollettino ufficiale delle leggi e degli atti esecutivi ed entra in vigore il 1° gennaio 1995.
 Pubblicato nel BU 1994, 481 e BU 1995, 1.
+Revoca delega
+
 Cpv. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 115.
 Cpv. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 115.
 7 Art. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 115.
@@ -100,7 +98,6 @@ Cpv. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 115.
 2
 
 172.220
-Revoca delega
 Per il periodo 2020-2023 è sospesa ogni delega relativa all’attribuzione di mandati esterni di gestione corrente superiori a 5000 franchi contenuta nel
 regolamento delle deleghe di competenze decisionali del 24 agosto 1994 e nel relativo allegato, così come nelle specifiche leggi settoriali. Sono
 considerati mandati esterni di gestione corrente gli incarichi attribuiti per prestazioni di lavoro e professionali riferiti a studi, ricerche, calcoli, perizie,
@@ -460,29 +457,16 @@ no
 
 L
 
-171.100
+165.100
 
-82
+9
 
-ordine di pubblicazione sul Bollettino ufficiale di leggi e
-DL scaduto infruttuoso il termine di referendum, con
-data di entrata in vigore già stabilita dalla L o dal DL
-
-CdS
-
-Segreteria GC
-
-no
-
-L
-
-171.100
-
-82
+sospensione della procedura e fissazione del termine
+per promuovere l’azione
 
 CdS
 
-Segreteria GC
+Servizio dei ricorsi del CdS
 
 no
 
@@ -492,10 +476,59 @@ L
 
 12
 
-ordine di pubblicazione sul Foglio ufficiale di leggi e
-decreti legislativi
 invito a rifare istanze o ricorsi che non adempiono i
 requisiti di legge
+
+CdS
+
+Servizio dei ricorsi del CdS
+
+no
+
+L
+
+165.100
+
+24
+
+sospensione della procedura, compresa la sua
+riattivazione
+
+CdS
+
+Servizio dei ricorsi del CdS
+
+No
+
+L
+L
+
+165.100
+165.100
+
+45
+47 cpv. 3
+
+chiamata in causa di terzi, d'ufficio o su istanza di parte CdS
+richiesta del versamento dell’anticipo a titolo di garanzia CdS
+per le spese processuali e fissazione del termine per il
+pagamento
+
+Servizio dei ricorsi del CdS
+Servizio dei ricorsi del CdS
+
+No
+no
+
+L
+
+165.100
+
+47 e 49
+
+stralcio dai ruoli di ricorsi su istanza del ricorrente o
+perché divenuti privi di oggetto, compresa la decisione
+su tassa di giustizia e spese ripetibili
 
 CdS
 
@@ -520,44 +553,32 @@ no
 
 L
 
-165.100
+171.100
 
-9
+82
 
-sospensione della procedura e fissazione del termine
-per promuovere l’azione
+ordine di pubblicazione sul Bollettino ufficiale di leggi e
+DL scaduto infruttuoso il termine di referendum, con
+data di entrata in vigore già stabilita dalla L o dal DL
 
 CdS
 
-Servizio dei ricorsi del CdS
+Segreteria GC
 
 no
 
 L
 
-165.100
+171.100
 
-47 cpv. 3
+82
 
-richiesta del versamento dell’anticipo a titolo di garanzia CdS
-per le spese processuali e fissazione del termine per il
-pagamento
+ordine di pubblicazione sul Foglio ufficiale di leggi e
+decreti legislativi
 
-Servizio dei ricorsi del CdS
+CdS
 
-no
-
-L
-
-165.100
-
-47 e 49
-
-stralcio dai ruoli di ricorsi su istanza del ricorrente o
-perché divenuti privi di oggetto, compresa la decisione
-su tassa di giustizia e spese ripetibili
-
-Servizio dei ricorsi del CdS
+Segreteria GC
 
 no
 
@@ -572,8 +593,6 @@ generale
 - fino a fr. 100’000: Dipartimento
 
 no
-
-CdS
 
 DIPARTIMENTO DELLE ISTITUZIONI (DI)
 Atto
@@ -6154,6 +6173,6 @@ BU 2013, 300; BU 2013, 427; BU 2014, 50; BU 2014, 68; BU 2014, 115; BU 2014, 126
 BU 2014, 445; BU 2014, 456; BU 2015, 56; BU 2015, 139; BU 2015, 449; BU 2015, 472; BU 2015, 485; BU 2015, 589; BU 2016, 19; BU 2016, 54-55;
 BU 2016, 184; BU 2016, 199; BU 2016, 409; BU 2016, 510; BU 2016, 524; BU 2017, 79; BU 2017, 209; BU 2017, 227; BU 2017, 313; BU 2017, 337;
 BU 2018, 90; BU 2018, 206; BU 2018, 250; BU 2018, 286; BU 2018, 414; BU 2019, 43; BU 2019, 148; BU 2019, 342; BU 2019, 394; BU 2019, 453; BU
-2020, 80; BU 2020, 192; BU 2020, 385; BU 2020, 396; BU 2021, 153; BU 2021, 339; BU 2021, 360; BU 2022, 43; BU 2022, 124.
+2020, 80; BU 2020, 192; BU 2020, 385; BU 2020, 396; BU 2021, 153; BU 2021, 339; BU 2021, 360; BU 2022, 43; BU 2022, 124; BU 2023, 65.
 
 41
