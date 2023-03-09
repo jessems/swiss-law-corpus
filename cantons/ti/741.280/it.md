@@ -1,151 +1,210 @@
 ---
 jurisdiction: "TI"
 number: "741.280"
-title: "Decreto esecutivo concernente le condizioni per l’ottenimento degli incentivi per l’acquisto di automobili totalmente elettriche e per l’installazione di stazioni di ricarica a domicilio e presso datori di lavoro"
+title: "Decreto esecutivo concernente gli incentivi per l'acquisto di veicoli, motoveicoli, quadricicli e tricicli elettrici, lo sviluppo di infrastrutture di ricarica e la messa fuori circolazione di veicoli inquinanti"
 lang: "it"
-version: "2021-07-02"
-source: "https://www.lexfind.ch/tolv/207522/it"
+version: "2023-03-10"
+source: "https://www.lexfind.ch/tolv/226981/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23515"
 format: "pdf"
 ---
 
 741.280
-
 Decreto esecutivo
-concernente le condizioni per l’ottenimento degli incentivi per l’acquisto di
-automobili totalmente elettriche e per l’installazione di stazioni di ricarica a
-domicilio e presso datori di lavoro
-(del 19 giugno 2019)
+concernente gli incentivi per l'acquisto di veicoli, motoveicoli, quadricicli e
+tricicli elettrici, lo sviluppo di infrastrutture di ricarica e la messa fuori
+circolazione di veicoli inquinanti
+dell’8 marzo 2023 (stato 10 marzo 2023)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-visti:
-– il decreto legislativo concernente lo stanziamento di un credito quadro di 3’000’000 di franchi
-destinato a incentivare l’acquisto di veicoli elettrici e lo sviluppo dell’infrastruttura di ricarica
-elettrica domestica e sul posto di lavoro del 13 marzo 2019;
-– la legge cantonale sull’energia dell’8 febbraio 1994 (Len);
-– il Piano energetico cantonale, piano d’azione 2013, del 5 novembre 2014;
-– il Piano di risanamento dell’aria 2017 del 30 maggio 2018,
+vista la legge cantonale sull’energia dell’8 febbraio 1994 (Len);
+visto il decreto legislativo concernente lo stanziamento di un credito quadro di 11'000'000 di franchi
+destinato a incentivi all'acquisto di veicoli totalmente elettrici, allo sviluppo dell'infrastruttura di ricarica
+elettrica domestica e presso i datori di lavoro e all'acquisto di veicoli di ultima generazione vincolato
+alla messa fuori servizio di veicoli ad alte emissioni di CO2 e inquinanti del 19 ottobre 2022 (BU 2023,
+21);
+visto il decreto legislativo concernente lo stanziamento di un credito quadro di 3’000’000 di franchi
+destinato a incentivare l’acquisto di veicoli elettrici e lo sviluppo dell’infrastruttura di ricarica elettrica
+domestica e sul posto di lavoro del 13 marzo 2019 (BU 2019, 168);
+visto il decreto esecutivo concernente le condizioni per l’ottenimento degli incentivi per l’acquisto di
+automobili totalmente elettriche e per l’installazione di stazioni di ricarica elettrica a domicilio e presso
+datori di lavoro del 19 giugno 2019 (BU 2019, 237), di seguito DE 2019,
 decreta:
 Capitolo primo
 Generalità
 Scopo
 Art. 1
-Il presente decreto fissa la ripartizione del credito quadro e regola le condizioni e le
-modalità per la concessione degli incentivi cantonali per l’acquisto di automobili totalmente elettriche
-e l’installazione di stazioni di ricarica per automobili elettriche a domicilio e presso datori di lavoro.
-Ripartizione del credito quadro
-Art. 21
-Per i provvedimenti di cui all’art. 1 l’importo disponibile di 3’000’000 di franchi è così
-ripartito:
-–
-incentivi per l’acquisto di automobili totalmente elettriche
-2,6 Mio
-–
-incentivi per l’installazione di stazioni di ricarica per
-0,4 Mio
-automobili elettriche a domicilio e presso datori di lavoro
+Il presente decreto regola gli incentivi per l'acquisto di veicoli, motoveicoli, quadricicli e
+tricicli elettrici, lo sviluppo di infrastrutture di ricarica e la messa fuori circolazione di veicoli inquinanti.
 Capitolo secondo
 Autorità competenti e procedura
 Autorità competenti
 1Le decisioni di concessione degli incentivi competono alla Sezione della protezione
-Art. 3
+Art. 2
 dell’aria, dell’acqua e del suolo (SPAAS).
 2Nell’applicazione del presente decreto la SPAAS può avvalersi di enti e specialisti esterni.
 3Le autorità competenti possono pubblicare a scopo divulgativo dati statistici sugli oggetti incentivati
 ai sensi del presente decreto.
 Procedura
-1Le richieste d’incentivo per l’acquisto di automobili totalmente elettriche e per
-Art. 4
-l’installazione di stazioni di ricarica per automobili elettriche a domicilio o presso datori di lavoro
-devono essere presentate alla SPAAS mediante l’apposito modulo compilabile al sito internet
-www.ti.ch/incentivi.
-2La priorità per la valutazione e l’evasione delle richieste d’incentivo, corredate da tutte le
-informazioni e dalla documentazione richiesta, sono determinate dalla data del timbro postale.
-3La SPAAS può in ogni tempo richiedere informazioni supplementari.
+1Le richieste per l'ottenimento degli incentivi di cui al presente decreto esecutivo devono
+Art. 3
+essere presentate alla SPAAS, complete di tutta la documentazione necessaria, mediante gli
+appositi moduli disponibili nel sito internet www.ti.ch/incentivi. In particolare:
+a) le richieste per incentivi di cui all’articolo 5 vanno inoltrate alla SPAAS tramite l’apposito
+formulario al più tardi 30 giorni dopo la data della fattura dell’installazione, allegandone i
+giustificativi;
+b) le richieste per incentivi di cui all’articolo 6 soggiacciono alla concessione di una promessa di
+versamento e vanno inoltrate alla SPAAS tramite l’apposito formulario prima dell’esecuzione
+dei lavori, allegandone i giustificativi. La durata della promessa di incentivo è di 12 mesi, al
+termine dei quali dovranno essere trasmessi alla SPAAS i giustificativi dell’esecuzione per
+l’ottenimento dell’incentivo;
+c) le richieste per incentivi di cui agli articoli 7 e 8 vanno inoltrate alla SPAAS tramite l’apposito
+formulario al più tardi 30 giorni dopo l’immatricolazione del veicolo allegando copia della licenza
+di circolazione.
+2La priorità per la valutazione e l’evasione delle richieste d’incentivo, sono determinate dalla data
+di inoltro del modulo di richiesta.
+3La SPAAS può in ogni tempo richiedere informazioni supplementari direttamente all’istante oppure
+a terzi.
+1
+
+741.280
 Capitolo terzo
 Condizioni e ammontare degli incentivi
-Acquisto di automobili totalmente elettriche
+Condizioni generali
+1Il presente decreto esecutivo si applica unicamente per installazioni di ricarica ubicate
+Art. 4
+in Canton Ticino e/o veicoli immatricolati con targhe ticinesi acquistati, da persone fisiche residenti
+in Ticino e da persone giuridiche con sede sociale in Ticino.
+2Per quanto concerne le definizioni tecniche contenute nel presente decreto esecutivo si fa
+riferimento al quaderno tecnico SIA 2060 “Infrastruttura per veicoli elettrici negli edifici”.
+3Per la definizione dei generi di veicolo fanno stato le denominazioni ufficiali emanate dalla Sezione
+della circolazione e indicate al punto 19 della licenza di circolazione.
+4I Comuni sono esclusi dagli incentivi ai sensi del presente decreto esecutivo.
+5L’ammontare dell’incentivo per ogni singola richiesta non può superare il 50% dei costi riconosciuti
+al netto di ulteriori incentivi.
+6Gli incentivi di cui agli articoli 7 e 8 sono concessi unicamente all’ottenimento di una targa definitiva.
+Sono pertanto esclusi veicoli con targhe temporanee.
+Stazione di ricarica per veicoli elettrici
+1Per l’installazione di una stazione di ricarica senza gestione del carico per veicoli elettrici
+Art. 5
+a domicilio o presso datori di lavoro è concesso un incentivo forfettario di:
+a) fr. 500.- per stazioni di ricarica monodirezionali (sia singole che doppie);
+b) fr. 4'000.- per stazioni di ricarica bidirezionali.
+2L’incentivo di cui al capoverso 1 è concesso a datori di lavoro solo se la stazione di ricarica è
+destinata ad uso del personale impiegato.
+3La stazione di ricarica deve essere fissata al muro o su di un supporto dedicato.
+4La stazione di ricarica deve avere una potenza nominale minima di 3.7 kW ed essere conforme al
+Modo 3 o al Modo 4 secondo il quaderno tecnico SIA 2060.
+5L’allacciamento alla rete elettrica deve essere eseguito a regola d’arte da un installatore elettricista
+autorizzato e notificato al gestore di rete.
+Impianto di ricarica con gestione dinamica del carico
+1Per l’installazione di un impianto di ricarica per veicoli elettrici a domicilio o presso datori
+Art. 6
+di lavoro, dotato di un sistema di gestione del carico centralizzato, corrispondente al livello di
+equipaggiamento D del quaderno tecnico SIA 2060, composto da:
+a) un sistema di gestione dinamica del carico centralizzato finalizzato al controllo delle potenze di
+ricarica nei singoli punti di ricarica;
+b) una linea di alimentazione fino alla stazione di ricarica direttamente sopra i posteggi; è
+concesso il seguente incentivo forfettario:
+– fr. 1'200.- a stazione di ricarica installata;
+– fr. 4'000.- a stazione di ricarica bidirezionale installata;
+2L’incentivo di cui al capoverso 1 è concesso a datori di lavoro solo se l’impianto di ricarica è
+destinato ad uso esclusivo del personale impiegato.
+3Le stazioni di ricarica devono avere una potenza minima di 3.7 kW ed essere conformi al Modo 3 o
+al Modo 4 secondo il quaderno tecnico SIA 2060.
+4L’allacciamento alla rete elettrica deve essere eseguito a regola d’arte da un installatore elettricista
+autorizzato e notificato al gestore di rete.
+Acquisto di motoveicoli, quadricicli e tricicli con propulsione totalmente elettrica
+1Per l’acquisto di motoveicoli, quadricicli e tricicli con propulsione totalmente elettrica
+Art. 7
+aventi una velocità massima per la loro costruzione superiore a 45 km/h è concesso un incentivo
+forfettario di 1’000 franchi.
+2L’erogazione dell’incentivo di cui al capoverso 1 è vincolata all’acquisto del veicolo presso un
+rivenditore in Ticino. Fanno eccezione i veicoli che non dispongono di rivenditori in Ticino per i quali
+la consegna deve in ogni caso avvenire in territorio Ticinese. Sono esclusi veicoli acquistati al di
+fuori della Svizzera.
+3L’incentivo di cui al capoverso 1 è concesso unicamente alla prima immatricolazione in
+Ticino di un veicolo mai immatricolato in precedenza, né in un altro Cantone né all’estero. Sono
+esclusi veicoli acquistati al di fuori della Svizzera.
+4In deroga al capoverso 3 la SPAAS si riserva la facoltà di concedere l’incentivo di cui al capoverso
+1 per richieste inerenti motoveicoli, quadricicli o tricicli di dimostrazione di concessionari ufficiali con
 
-1
-
-Art. modificato dal DE 30.6.2021; in vigore dal 2.7.2021 - BU 2021, 198.
-1
+2
 
 741.280
-1Per l’acquisto di automobili totalmente elettriche è concesso un incentivo forfettario di
-Art. 5
-2’000 franchi. Per automobile fa stato la denominazione ufficiale del genere di veicolo indicato al
-punto 19 della licenza di circolazione.
-2L’erogazione dell’incentivo di cui al cpv. 1 è vincolata all’acquisto dell’automobile presso
-concessionari ufficiali con sede in Ticino. Fanno eccezione le automobili acquistate da importatori
-che non dispongono di concessionari ufficiali con sede in Ticino.
-3L’erogazione dell’incentivo di cui al cpv. 1 è subordinata alla disponibilità del credito quadro di cui
-all’art. 2.
-4L’incentivo di cui al cpv. 1 è concesso unicamente se l’importatore ufficiale di marca applica un
-ulteriore premio di 2’000 franchi sul prezzo ufficiale svizzero di listino, IVA inclusa.
-5Il premio di cui al cpv. 4 deve essere in aggiunta a qualsiasi altro premio che l’importatore ufficiale
-di marca conceda nel resto della Svizzera.
-6L’incentivo di cui al cpv. 1 è concesso unicamente alla prima immatricolazione in Ticino di
-un’automobile mai immatricolata in precedenza, né in un altro Cantone né all’estero.
-7In deroga al cpv. 6 la SPAAS si riserva la facoltà di concedere l’incentivo di cui al cpv. 1 per richieste
-inerenti automobili di dimostrazione di concessionari ufficiali con sede in Ticino.
-8L’incentivo di cui al cpv. 1 è negato per immatricolazioni con targhe turistiche o di tipo «Z»
-(automobili non sdoganate).
-9Le richieste d’incentivo di cui al cpv. 1 da parte di persone giuridiche possono essere accolte solo
-se la loro sede sociale è in Ticino e l’automobile è immatricolata con targhe ticinesi.
-10Ogni richiedente (persona fisica o giuridica) può presentare al massimo una richiesta d’incentivo
+sede in Ticino. Veicoli di dimostrazione sono considerati tali solo se sono stati immatricolati da meno
+di un anno e se hanno meno di 2'000 km.
+5Ogni richiedente (persona fisica o giuridica) può presentare al massimo una richiesta d’incentivo
 ai sensi del presente articolo.
-11L’ottenimento dell’incentivo vincola il richiedente a mantenere l’automobile immatricolata a suo
-nome per un periodo di almeno 6 mesi.
-12I Comuni sono esclusi dall’incentivo ai sensi del presente articolo.
-13La richiesta d’incentivo va inoltrata alla SPAAS tramite l’apposito formulario al più tardi 30 giorni
-dopo l’immatricolazione dell’automobile, allegando copia della licenza di circolazione e della fattura
-indicante l’avvenuto premio di 2’000 franchi sul prezzo ufficiale svizzero di listino ai sensi del cpv. 4.
-
-Stazioni di ricarica per automobili elettriche
-1Per l’installazione in Ticino di una stazione di ricarica per automobili elettriche a
-Art. 6
-domicilio o presso datori di lavoro è concesso un incentivo forfettario di 500 franchi.2
-2L’erogazione dell’incentivo di cui al cpv. 1 è subordinata alla disponibilità del credito quadro di cui
-all’art. 2.
-3L’incentivo di cui al cpv. 1 è concesso a datori di lavoro solo se la stazione di ricarica elettrica è
-destinata ad uso del personale impiegato.
-4La stazione di ricarica deve essere fissata a muro o su di un supporto dedicato.
-5La stazione di ricarica deve avere una potenza minima di 3 kW ed essere conforme al Modo 3 o al
-Modo 4 della normativa IEC 61851-1.
-6L’allacciamento alla rete elettrica deve essere eseguito a regola d’arte da un installatore elettricista
-autorizzato.
-7I Comuni sono esclusi dall’incentivo ai sensi del presente articolo.
-8La richiesta d’incentivo va inoltrata alla SPAAS tramite l’apposito formulario al più tardi 30 giorni
-dopo la data della fattura dell’installazione o della stipulazione del contratto di noleggio della
-stazione di ricarica fissa, allegandone i giustificativi.
+6L’ottenimento dell’incentivo vincola il richiedente a mantenere il veicolo immatricolato a proprio
+nome per un periodo di almeno 12 mesi.
+7L'incentivo di cui al presente articolo non è cumulabile con l'incentivo di cui all'articolo 8.
+Messa fuori circolazione di un veicolo ad alte emissioni di CO2 e inquinanti
+1Per la messa fuori circolazione di un'automobile dotata di motore a combustione interna
+Art. 8
+immatricolata prima del 1° gennaio 2009 è concesso l'incentivo seguente:
+–
+fr. 2'000.- in caso di immatricolazione di una nuova automobile ibrida con codice di emissione
+B6a o superiore, oppure
+–
+fr. 4'000.- in caso di immatricolazione di una nuova automobile totalmente elettrica o a celle a
+combustibile, con codice di emissione A24 rispettivamente A27.
+2Per la messa fuori circolazione di motoveicoli, quadricicli a motore o tricicli a motore immatricolati
+prima del 1° gennaio 2005 è concesso l'incentivo seguente:
+–
+fr. 1'000.- in caso di immatricolazione di motoveicoli, quadricicli a motore o tricicli a motore con
+codice di emissione C05 o superiore, oppure
+–
+fr. 2'000.- in caso di immatricolazione di motoveicoli, quadricicli a motore o tricicli a motore
+totalmente elettrici.
+3Gli incentivi di cui ai capoversi 1 e 2 sono concessi unicamente se sono date cumulativamente le
+seguenti condizioni:
+–
+il richiedente è stato detentore del veicolo per almeno gli ultimi 2 anni prima della sua messa
+fuori circolazione;
+–
+il veicolo è stato immatricolato con targhe ticinesi per almeno 3 mesi all'anno nel corso degli
+ultimi 2 anni prima della sua messa fuori circolazione;
+–
+il veicolo messo fuori circolazione deve essere rottamato o ceduto a terzi. In nessun caso il
+veicolo potrà essere rimesso in circolazione in Svizzera;
+–
+il nuovo veicolo è acquistato presso concessionari o rivenditori con sede in Ticino. Fanno
+eccezione i veicoli che non dispongono di concessionari o rivenditori in Ticino, per i quali la
+consegna deve in ogni caso avvenire in territorio Ticinese. Sono esclusi veicoli acquistati al di
+fuori della Svizzera.
+4In deroga ai capoversi 1 e 2 la SPAAS si riserva la facoltà di concedere l’incentivo per l'acquisto di
+veicoli di dimostrazione di concessionari con sede in Ticino. Veicoli di dimostrazione sono
+considerati tali solo se sono stati immatricolati da meno di un anno e se hanno meno di 5'000 km.
+5Ogni richiedente (persona fisica o giuridica) può presentare al massimo una richiesta d’incentivo
+ai sensi del capoverso 1 e una ai sensi del capoverso 2.
+6L’ottenimento dell’incentivo vincola il richiedente a mantenere il nuovo veicolo immatricolato a
+proprio nome per un periodo di almeno 12 mesi.
 Capitolo quarto
 Disposizioni finali
-Norma transitoria
-1Richieste di incentivo per automobili totalmente elettriche acquistate prima dell’entrata
-Art. 7
-in vigore del presente decreto possono essere accettate unicamente se sono rispettati i termini di
-cui all’art. 5 cpv. 13.
-2Richieste di incentivo per stazioni di ricarica per automobili elettriche a domicilio o presso datori di
-lavoro installate prima dell’entrata in vigore del presente decreto possono essere accettate
-unicamente se sono rispettati i termini di cui all’art. 6 cpv. 8.
+Abrogazione
+Art. 9
+Il decreto esecutivo concernente le condizioni per l’ottenimento degli incentivi per
+l’acquisto di automobili totalmente elettriche e per l’installazione di stazioni di ricarica elettrica a
+domicilio e presso datori di lavoro del 19 giugno 2019 è abrogato.
+Norme transitorie
+1Le richieste di incentivo per automobili totalmente elettriche giusta l’articolo 5 del DE
+Art. 10
+2019, pendenti e presentate entro il 30 settembre 2022, sono decise sulla base di tale decreto
+esecutivo.
+2Le richieste di incentivo per stazioni di ricarica giusta l’articolo 6 del DE 2019 pendenti, sono decise
+sulla base di tale decreto.
 Entrata in vigore
+1Il presente decreto esecutivo entra in vigore immediatamente1.
+Art. 11
+2Esso decade con l’esaurimento del credito.
+1
 
-2
-
-2
-
-Cpv. modificato dal DE 10.3.2021; in vigore dal 12.3.2021 - BU 2021, 88.
+Entrata in vigore: 10 marzo 2023 - BU 2023, 74.
+3
 
 741.280
-1Il presente decreto esecutivo è pubblicato nel Bollettino ufficiale delle leggi ed entra
-Art. 8
-immediatamente in vigore.3
-2Esso decade con l’esaurimento del credito.
 
-Pubblicato nel BU 2019, 237.
+Pubblicato nel BU 2023, 74.
 
-3
-
-Entrata in vigore: 25 giugno 2019 - BU 2019, 237.
-3
+4
