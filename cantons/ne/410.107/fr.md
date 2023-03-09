@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.107"
 title: "Arrêté relatif aux cours de langue et de culture d’origine (LCO) dans la scolarité obligatoire"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/225210/fr"
+version: "2023-03-10"
+source: "https://www.lexfind.ch/tolv/232265/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12497"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ relatif aux cours de langue et de culture d’origine (LCO)
 dans la scolarité obligatoire
 
 État au
-25 mai 2021
+10 mars 2023
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu l’article 4, alinéa 4 de l’accord intercantonal sur l’harmonisation de la scolarité
@@ -80,16 +80,19 @@ Rôle de
 l’organisateur
 LCO
 
-Art. 4 1L’organisateur des cours LCO (ci-après : l’organisateur) assume
+Art. 44) 1L’organisateur des cours LCO (ci-après : l’organisateur) assume
 l’organisation des cours LCO en coordination avec les centres scolaires.
 L’organisateur est responsable de l’engagement, de la gestion et des conditions
 d’emploi des enseignant-e-s LCO.
 2
 
+Il les informe de leurs devoirs, notamment ceux énoncés à l’article 6, alinéa 2
+et s’assure qu’ils-elles ne divulguent pas, y compris après la cessation de leur
+activité, des informations dont ils-elles ont eu connaissance dans l'exercice de
+leur fonction et qui doivent rester secrètes en raison de leur nature, des
+circonstances ou d'instructions spéciales.
 3
 
-Il les informe de leurs devoirs et plus particulièrement des principes énoncés à
-l’article 6, alinéa 2.
 L’organisateur est garant des enseignant-e-s LCO qu’il emploie et s’assure
 qu’ils-elles ne font pas l’objet d’une condamnation ou ne font pas l’objet de
 poursuites pénales incompatibles avec la fonction d’enseignant-e.
@@ -98,23 +101,7 @@ poursuites pénales incompatibles avec la fonction d’enseignant-e.
 L’organisateur peut s’adresser au service de l’enseignement obligatoire (ciaprès : le service) pour savoir si un-e enseignant-e LCO est inscrit-e sur la liste
 nominative des personnes privées du droit d’enseigner au terme d’une
 procédure cantonale au sens de l’article 12bis de l’accord intercantonal sur la
-reconnaissance des diplômes de fin d’études, du 18 février 19934).
-5
-
-6
-
-Il renseigne les parents, réceptionne les inscriptions et assure la gestion de
-celles-ci.
-L’organisateur est en charge de la surveillance des élèves dont il assume la
-responsabilité dans le cadre des cours LCO.
-7
-
-L’organisateur peut s’adresser au service des formations postobligatoires et de
-l’orientation (ci-après : le service) pour savoir si un-e enseignant-e LCO est
-inscrit-e sur la liste nominative des personnes privées du droit d’enseigner au
-terme d’une procédure cantonale au sens de l’article 12bis de l’accord
-intercantonal sur la reconnaissance des diplômes de fin d’études, du 18 février
-19935).
+reconnaissance des diplômes de fin d’études, du 18 février 19935).
 5
 
 6
@@ -149,16 +136,6 @@ respect des dispositions cantonales suivantes :
 
 a) article 5 LOS relatif à la laïcité de l’enseignement ;
 b) article 41 LOS relatif aux tâches éducatives du personnel enseignant ;
-
-4)
-5)
-
-2
-
-RSN 415.11
-RSN 415.11
-
-410.107
 c) article 42 LOS relatif au comportement attendu de la part du personnel
 enseignant.
 Enseignant-e-s
@@ -172,6 +149,15 @@ Elles doivent disposer de connaissances suffisantes en français pour pouvoir
 communiquer avec les enseignant-e-s des écoles de la scolarité obligatoire et
 avoir une bonne connaissance du système scolaire neuchâtelois.
 
+4)
+5)
+
+2
+
+Teneur selon A du 8 mars 2023 (FO 2023 N° 10) avec effet au 10 mars 2023
+RSN 415.11
+
+410.107
 CHAPITRE 3
 Reconnaissance par le département
 Reconnaissance
@@ -229,12 +215,107 @@ publique (CDIP) concernant la scolarisation des enfants de langue étrangère.
 
 Coordination
 
-3
-
-410.107
 Art. 15 Le département favorise la coordination et la collaboration entre les
 différents organisateurs dans le cadre de la commission mixte pour
 l’enseignement aux élèves étrangers qu’il préside.
+
+Ressources
+informatiques
+1. accès au RPN
+
+Art. 15a6) 1Les enseignant-e-s LCO en activité bénéficient d’un accès au
+Réseau pédagogique neuchâtelois (RPN) afin de pouvoir notamment :
+- accéder aux ressources informatiques des écoles utiles à l’enseignement des
+LCO ;
+6)
+
+Introduit par A du 8 mars 2023 (FO 2023 N° 10) avec effet au 10 mars 2023
+
+3
+
+410.107
+- accéder à distance au RPN ;
+- bénéficier d’un compte de messagerie RPN ;
+- accéder à la plateforme iClasse et plus particulièrement à la création de
+portfolios de compétences ;
+- utiliser les imprimantes connectées au RPN pour l’impression des
+attestations LCO.
+Les élèves ne peuvent avoir accès au RPN que s’ils-elles sont scolarisé-e-s
+dans un établissement d’enseignement public communal ou intercommunal.
+2
+
+2. accès à CLOEE Art. 15b7)
+
+1
+
+Les enseignant-e-s LCO et les organisateurs en activité bénéficient
+d’un accès à la plateforme CLOEE afin de gérer de façon autonome les données
+scolaires qui sont directement en lien avec les cours LCO.
+2
+
+Dans ce cadre, ils-elles ont plus particulièrement accès aux données suivantes
+pour leurs élèves LCO :
+-
+
+l’identité ;
+l’information d’enclassement ;
+le compte RPN ;
+l’évaluation LCO.
+
+3. demandes
+d’accès
+
+Art. 15c8) Les demandes d’accès au RPN et à CLOEE sont adressées au
+service qui statue.
+
+4. informations
+accessibles
+
+Art. 15d9) Le département détermine, par voie de directive, les informations
+que les enseignant-e-s LCO et les organisateurs peuvent consulter et gérer.
+
+5. cadre et
+responsabilité
+
+Art. 15e10) 1La gestion des accès à CLOEE et au RPN ainsi que l’utilisation de
+ces systèmes, et de manière générale des ressources informatiques mises à
+disposition par l’État, se font dans le respect :
+- des principes régissant le traitement des données personnelles de la
+Convention intercantonale relative à la protection des données et à la
+transparence dans les cantons du Jura et de Neuchâtel (CPDT-JUNE)11) ;
+- du droit de la propriété intellectuelle ;
+- des dispositions légales, en particulier de l’article 60, alinéa 2, du règlement
+général d’application de la loi sur le statut de la fonction publique dans
+l’enseignement (RSten), du 21 décembre 200512), ainsi que des autres règles,
+y compris déontologiques, qui encadrent l’utilisation des ressources
+informatiques mises à disposition par l’État.
+2
+
+Le service vérifie que les données ainsi que les ressources informatiques mises
+à disposition par l’État sont traitées de manière conforme. L’article 61 RSten est
+applicable.
+
+7)
+
+Introduit par A du 8 mars 2023 (FO 2023 N° 10) avec effet au 10 mars 2023
+Introduit par A du 8 mars 2023 (FO 2023 N° 10) avec effet au 10 mars 2023
+9) Introduit par A du 8 mars 2023 (FO 2023 N° 10) avec effet au 10 mars 2023
+10) Introduit par A du 8 mars 2023 (FO 2023 N° 10) avec effet au 10 mars 2023
+11) RSN 150.30
+12) RSN 152.513
+8)
+
+4
+
+410.107
+En cas de non-respect de ces règles ainsi que de l’article 4, alinéa 3, le service
+peut fermer les accès à CLOEE et au RPN des enseignant-e-s et des
+organisateurs concerné-e-s. L’article 17 reste réservé.
+3
+
+Les enseignant-e-s LCO et les organisateurs répondent des dommages qu’ilselles causent sans droit aux ressources informatiques mises à disposition par
+l’État.
+4
 
 CHAPITRE 5
 Dispositions finales
@@ -255,13 +336,14 @@ Entrée en vigueur
 et publication
 
 Art. 18
-2
 
 1
 
 Le présent arrêté entre en vigueur le 18 septembre 2017.
 
+2
+
 Il est publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-4
+5
