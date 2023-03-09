@@ -3,17 +3,16 @@ jurisdiction: "TI"
 number: "411.110"
 title: "Regolamento delle scuole comunali"
 lang: "it"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/207794/it"
+version: "2023-03-10"
+source: "https://www.lexfind.ch/tolv/226982/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20956"
 format: "pdf"
 ---
 
 411.110
-
 Regolamento
 delle scuole comunali1
-(del 3 luglio 1996)
+del 3 luglio 1996 (stato 10 marzo 2023)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 richiamata la legge sulla scuola dell’infanzia e sulla scuola elementare del 7 febbraio 1996,
@@ -58,6 +57,7 @@ Per favorire l’inserimento e la frequenza di allievi disabili in sezioni di sc
 e di scuola elementare, il Dipartimento può autorizzare speciali misure di sostegno individualizzato
 mediante personale qualificato.
 Frequenza di allievi in scuole di altri comuni
+
 Titolo modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precedenti modifiche: BU 2003,
 372; BU 2003, 422.
 2 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279.
@@ -135,7 +135,6 @@ Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precedent
 2
 
 411.110
-
 Iscrizioni di allievi provenienti da scuole private, altri cantoni o paesi
 Art. 1212 1Gli allievi provenienti da scuole dell’infanzia e elementari private parificate possono
 iscriversi alle scuole pubbliche secondo l’esito dell’ultima classe frequentata.13
@@ -181,6 +180,7 @@ sezioni soggette a contributo per l’anno scolastico successivo, invitandolo a 
 osservazioni nel termine di 15 giorni.
 2Entro fine giugno il Dipartimento decide sul numero di sezioni soggette a contributo, considerando
 per quanto possibile le osservazioni del Municipio.
+Criteri per l’assegnazione delle sezioni
 Art. modificato dal R 14.3.2017; in vigore dal 17.3.2017 - BU 2017, 53; precedenti modifiche: BU 2003,
 372; BU 2012, 277; BU 2015, 279.
 13 Cpv. modificato dal R 5.2.2020; in vigore dal 7.2.2020 - BU 2020, 27.
@@ -196,8 +196,6 @@ Art. modificato dal R 14.3.2017; in vigore dal 17.3.2017 - BU 2017, 53; preceden
 3
 
 411.110
-
-Criteri per l’assegnazione delle sezioni
 Art. 1719 Il collegio degli ispettori può stabilire criteri per l’assegnazione delle sezioni ai docenti
 dell’istituto da parte del direttore.
 Art. 18
@@ -244,6 +242,7 @@ hanno completamente raggiunto i traguardi stabiliti dal piano di studio. Il pass
 la promozione al termine delle classi II e V elementare, presuppone di regola il raggiungimento delle
 competenze fondamentali per la prosecuzione del percorso scolastico.
 Variazione dei tempi di percorrenza
+
 Art. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 372.
 Art. abrogato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precedente modifica: BU 2012,
 277.
@@ -942,10 +941,9 @@ Art. 85a102
 2Ai logopedisti e psicomotricisti si applica lo statuto lavorativo previsto dall’art. 79b della legge
 sull’ordinamento degli impiegati dello Stato e dei docenti del 15 marzo 1995.
 Onere di lavoro delle altre figure professionali
-Art. 85b103
-Agli operatori che si occupano della gestione dei casi difficili a scuola si applica lo
-statuto lavorativo previsto dal regolamento sui corsi di lingua italiana e le attività d’integrazione del
-31 maggio 1994.
+Art. 85b103 Agli operatori che si occupano della gestione dei casi difficili a scuola si applica lo statuto
+lavorativo previsto dal regolamento dei corsi di lingua italiana e delle attività d’integrazione del 2
+dicembre 2020.
 Art. 86
 
 …104
@@ -969,8 +967,8 @@ Cpv. modificato dal R 6.11.2001; in vigore dal 1.7.2002 - BU 2001, 367.
 101 Art. abrogato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
 102 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precedente modifica: BU 2012,
 277.
-103 Art. modificato dal R 3.6.2015; in vigore dal 1.8.2015 - BU 2015, 279; precedente modifica: BU 2012,
-277; BU 2014, 472.
+103 Art. modificato dal R 8.3.2023; in vigore dal 10.3.2023 - BU 2023, 67; precedenti modifiche: BU 2012,
+277; BU 2014, 472; BU 2015, 279.
 104 Art. abrogato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
 105 Nota marginale modificata dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 277.
 106 Art. modificato dal R 13.12.2017; in vigore dal 1.1.2018 - BU 2017, 463; precedente modifica: BU 2015,
