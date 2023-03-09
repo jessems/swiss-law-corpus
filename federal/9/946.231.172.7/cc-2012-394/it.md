@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Ordinanza dell' 8 giugno 2012 che istituisce provvedimenti nei confronti della Siria"
 lang: "it"
-version: "2023-03-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20230303/it/xml/fedlex-data-admin-ch-eli-cc-2012-394-20230303-it-xml-2.xml"
+version: "2023-03-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20230310/it/xml/fedlex-data-admin-ch-eli-cc-2012-394-20230310-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>che istituisce provvedimenti nei confronti della Siria
 
-dell’8 giugno 2012 (Stato 3 marzo 2023)
+dell’8 giugno 2012 (Stato 10 marzo 2023) (Stato 10 marzo 2023)
 
 Il Consiglio federale svizzero,
 
@@ -210,6 +210,16 @@ Il divieto di cui al capoverso 2 non si applica quando il trasferimento di averi
 
 <sup>2ter</sup> La SECO può autorizzare deroghe ai divieti di cui al capoverso 2 per permettere lo svolgimento di attività umanitarie o di sostegno alla popolazione civile in Siria.[^19]
 
+<sup>2quater</sup>
+
+Il divieto di cui al capoverso 2 non si applica quando il trasferimento di averi o la messa a disposizione di averi o risorse economiche è necessario per svolgere attività umanitarie o di sostegno alla popolazione civile in Siria oppure per svolgere altre attività volte a soddisfare i bisogni umani fondamentali da parte di:
+
+- a. l’Organizzazione delle Nazioni Unite, anche per il tramite dei suoi programmi, fondi e altre entità e organismi, e dalle sue agenzie specializzate e organizzazioni collegate;
+- b. organizzazioni internazionali;
+- c. organizzazioni umanitarie aventi status di osservatore presso l’Assemblea generale delle Nazioni Unite e i membri di tali organizzazioni umanitarie;
+- d. organizzazioni non governative finanziate a livello bilaterale o multilaterale che partecipano ai piani di risposta umanitaria delle Nazioni Unite, ai piani di risposta per i rifugiati, ad altri appelli delle Nazioni Unite o a strutture umanitarie coordinate dall’Ufficio delle Nazioni Unite per il coordinamento degli affari umanitari (OCHA);
+- e. membri del personale, beneficiari di sovvenzioni, organismi affiliati o partner esecutivi degli organismi di cui alle lettere a-d e al capoverso 2<sup>bis</sup> nella misura in cui agiscono in tale veste.[^20]
+
 <sup>3</sup>
 
 La SECO può eccezionalmente autorizzare prelievi da conti bloccati, trasferimenti di valori patrimoniali bloccati e la liberazione di risorse economiche bloccate per:
@@ -218,13 +228,13 @@ La SECO può eccezionalmente autorizzare prelievi da conti bloccati, trasferimen
 - b. rispettare contratti esistenti;
 - c. rispettare crediti oggetto di una sentenza giudiziaria, amministrativa o arbitrale; oppure
 - d. tutelare interessi svizzeri;
-- e.[^20]
+- e.[^21]
   sostenere finanziariamente i cittadini siriani non menzionati nell’allegato 7 che, in Svizzera:
   - 1. seguono una formazione generale o professionale, oppure
   - 2. effettuano attività di ricerca universitaria;
-- f.[^21] utilizzarli a scopi umanitari;
-- g.[^22] distruggere armi chimiche o impianti destinati alla fabbricazione di armi chimiche;
-- h.[^23] adempiere agli scopi ufficiali di missioni diplomatiche o consolari siriane.
+- f.[^22] utilizzarli a scopi umanitari;
+- g.[^23] distruggere armi chimiche o impianti destinati alla fabbricazione di armi chimiche;
+- h.[^24] adempiere agli scopi ufficiali di missioni diplomatiche o consolari siriane.
 
 <sup>4</sup>
 
@@ -234,7 +244,7 @@ La SECO, eccezionalmente, può autorizzare la liberazione di risorse economiche 
 - b. l’impiego di crediti commerciali;
 - c. l’adempimento di contratti commerciali, purché il pagamento non contribuisca ad una delle attività proibite dalla presente ordinanza.
 
-<sup>5</sup> La SECO autorizza le attività di cui ai capoversi 2<sup>ter</sup>, 3 e 4 d’intesa con gli uffici competenti del DFAE e del Dipartimento federale delle finanze (DFF).[^24]
+<sup>5</sup> La SECO autorizza le attività di cui ai capoversi 2<sup>ter</sup>, 3 e 4 d’intesa con gli uffici competenti del DFAE e del Dipartimento federale delle finanze (DFF).[^25]
 
 ###### Art. 11 Divieti concernenti la Banca Europea d’Investimento
 
@@ -255,7 +265,7 @@ Sono vietati i pagamenti della Banca Europea d’Investimento relativi a contrat
 
 <sup>3</sup> È vietato assistere una persona o un’organizzazione di cui al capoverso 1 nell’emissione di obbligazioni pubbliche o garantite dalle autorità pubbliche prestando servizi di intermediazione, pubblicità o qualsiasi altro servizio relativo a dette obbligazioni.
 
-###### Art. 12a[^25] Restrizione al sostegno finanziario al commercio
+###### Art. 12a[^26] Restrizione al sostegno finanziario al commercio
 
 <sup>1</sup> L’Assicurazione svizzera contro i rischi delle esportazioni non contrae impegni a medio e lungo termine a copertura di operazioni con la Siria.
 
@@ -279,7 +289,7 @@ Alle banche siriane è fatto divieto di:
 - a. aprire una rappresentanza o costituire una succursale o una filiale;
 - b. acquisire una partecipazione o un qualsiasi altro diritto di proprietà in una banca.
 
-###### Art. 13a[^26] Deroghe a scopi umanitari
+###### Art. 13a[^27] Deroghe a scopi umanitari
 
 La SECO può, d’intesa con i competenti uffici del DFAE, autorizzare deroghe a scopi umanitari ai divieti di cui agli articoli 12–13.
 
@@ -302,7 +312,7 @@ La SECO può, d’intesa con i competenti uffici del DFAE, autorizzare deroghe a
 
 # Sezione 4: Ulteriori restrizioni
 
-###### Art. 15[^27] Divieti concernenti il traffico aereo
+###### Art. 15[^28] Divieti concernenti il traffico aereo
 
 <sup>1</sup> Gli aeroporti svizzeri sono chiusi a tutti i voli effettuati dalla Syrian Arab Airlines.
 
@@ -310,7 +320,7 @@ La SECO può, d’intesa con i competenti uffici del DFAE, autorizzare deroghe a
 
 <sup>3</sup> Sono permessi i voli a scopi umanitari.
 
-###### Art. 16[^28] Divieto di soddisfare determinati crediti
+###### Art. 16[^29] Divieto di soddisfare determinati crediti
 
 È vietato soddisfare crediti se sono riconducibili a un contratto o a un’attività la cui esecuzione viene impedita o pregiudicata direttamente o indirettamente da misure previste dalla presente ordinanza. Questo divieto si applica ai crediti:
 
@@ -325,7 +335,7 @@ La SECO può, d’intesa con i competenti uffici del DFAE, autorizzare deroghe a
 
 <sup>2</sup>
 
-La Segreteria di Stato della migrazione (SEM)[^29] può concedere deroghe:
+La Segreteria di Stato della migrazione (SEM)[^30] può concedere deroghe:
 
 - a. per motivi umanitari comprovati;
 - b. se la persona in questione si sposta per partecipare a conferenze internazionali o a un dialogo politico riguardanti la Siria; oppure
@@ -333,7 +343,7 @@ La Segreteria di Stato della migrazione (SEM)[^29] può concedere deroghe:
 
 # Sezione 5: Esecuzione e disposizioni penali
 
-###### Art. 18[^30] Controllo ed esecuzione
+###### Art. 18[^31] Controllo ed esecuzione
 
 <sup>1</sup> La SECO sorveglia l’esecuzione delle misure coercitive di cui agli articoli 2–9, 10–14 e 16.
 
@@ -343,7 +353,7 @@ La Segreteria di Stato della migrazione (SEM)[^29] può concedere deroghe:
 
 <sup>4</sup> L’Ufficio federale della cultura sorveglia l’esecuzione delle misure coercitive di cui all’articolo 9*a*.
 
-<sup>5</sup> Il controllo al confine è di competenza dell’Ufficio federale della dogana e della sicurezza dei confini[^31].
+<sup>5</sup> Il controllo al confine è di competenza dell’Ufficio federale della dogana e della sicurezza dei confini[^32].
 
 <sup>6</sup> Su indicazione della SECO, le autorità competenti adottano i provvedimenti necessari al blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di un divieto di disporre dei beni, oppure il pignoramento o il suggellamento di beni di lusso.
 
@@ -361,15 +371,15 @@ La Segreteria di Stato della migrazione (SEM)[^29] può concedere deroghe:
 
 <sup>3</sup> Le infrazioni di cui ai capoversi 1 e 2 sono perseguite e giudicate dalla SECO; essa può ordinare sequestri o confische.
 
-# Sezione 6: Pubblicazione e disposizioni finali[^32]
+# Sezione 6: Pubblicazione e disposizioni finali[^33]
 
-###### Art. 20a[^33] Pubblicazione
+###### Art. 20a[^34] Pubblicazione
 
 Il contenuto dell’allegato 7 non è pubblicato né nella Raccolta ufficiale delle leggi federali (RU) né nella Raccolta sistematica del diritto federale (RS).
 
 ###### Art. 21 Diritto previgente: abrogazione
 
-L’ordinanza del 18 maggio 2011[^34] che istituisce provvedimenti nei confronti della Siria è abrogata.
+L’ordinanza del 18 maggio 2011[^35] che istituisce provvedimenti nei confronti della Siria è abrogata.
 
 ###### Art. 22 Entrata in vigore
 
@@ -381,7 +391,7 @@ Allegato 1
 
 # Beni che possono essere utilizzati per la repressione interna
 
-- 1. Bombe e bombe a mano non menzionate nell’allegato 1 dell’ordinanza del 25 febbraio 1998[^35]<sup></sup>sul materiale bellico (OMB) e nell’allegato 3 dell’ordinanza del 3 giugno 2016[^36] sul controllo dei beni a duplice impiego (OBDI)[^37].
+- 1. Bombe e bombe a mano non menzionate nell’allegato 1 dell’ordinanza del 25 febbraio 1998[^36]<sup></sup>sul materiale bellico (OMB) e nell’allegato 3 dell’ordinanza del 3 giugno 2016[^37] sul controllo dei beni a duplice impiego (OBDI)[^38].
 - 2.
   I seguenti veicoli, fatta eccezione per i veicoli appositamente progettati per la lotta antincendio:
   - 2.1 veicoli dotati di cannone ad acqua appositamente progettati o modificati a fini antisommossa;
@@ -772,7 +782,7 @@ Allegato 7
 
 (art. 10 cpv. 1, 17 cpv. 1)
 
-# Persone fisiche interessate dalle sanzioni finanziarie e dal divieto di entrata e di transito nonché imprese e organizzazioni interessate dalle sanzioni finanziarie[^38]
+# Persone fisiche interessate dalle sanzioni finanziarie e dal divieto di entrata e di transito nonché imprese e organizzazioni interessate dalle sanzioni finanziarie[^39]
 
 Allegato 8
 
@@ -884,22 +894,23 @@ Allegato 10
 [^17]: Nuovo testo giusta il n. I dell’O del 3 mar. 2023, in vigore dal 3 mar. 2023 alle 18.00 (RU 2023 109).
 [^18]: Introdotto dal n. I dell’O del 16 ott. 2019 (RU 2019 3429). Nuovo testo giusta il n. I dell’O del 3 mar. 2023, in vigore dal 3 mar. 2023 alle 18.00 (RU 2023 109).
 [^19]: Introdotto dal n. I dell’O del 3 mar. 2023, in vigore dal 3 mar. 2023 alle 18.00 (RU 2023 109).
-[^20]: Introdotta dal n. I dell’O del 19 dic. 2012, in vigore dal 21 dic. 2012 (RU 2013 55).
-[^21]: Introdotta dal n. I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
+[^20]: Introdotto dal n. I dell’O del 10 mar. 2023, in vigore dal 10 mar. 2023 alle 18.00 all’11 set. 2023 (RU 2023 118).
+[^21]: Introdotta dal n. I dell’O del 19 dic. 2012, in vigore dal 21 dic. 2012 (RU 2013 55).
 [^22]: Introdotta dal n. I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
 [^23]: Introdotta dal n. I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
-[^24]: Nuovo testo giusta il n. I dell’O del 3 mar. 2023, in vigore dal 3 mar. 2023 alle 18.00 (RU 2023 109).
-[^25]: Introdotto dal n. I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
+[^24]: Introdotta dal n. I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
+[^25]: Nuovo testo giusta il n. I dell’O del 3 mar. 2023, in vigore dal 3 mar. 2023 alle 18.00 (RU 2023 109).
 [^26]: Introdotto dal n. I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
-[^27]: Nuovo testo giusta il n. I dell’O del 19 dic. 2012, in vigore dal 21 dic. 2012 (RU 2013 55).
-[^28]: Nuovo testo giusta il n. I dell’O dell’11 feb. 2015, in vigore dall’11 feb. 2015 (RU 2015 639).
-[^29]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
-[^30]: Nuovo testo giusta il n. I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
-[^31]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
-[^32]: Nuovo testo giusta il n. I 18 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
-[^33]: Introdotto dal n. I 18 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
-[^34]: [RU 2011 2193, 4483, 4515, 6269; 2012 1209, 2339, 3257]
-[^35]: RS 514.511
-[^36]: RS 946.202.1.L’all. 3 può essere consultato sul sito Internet seguente (SECO): www.seco.admin.ch> Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
-[^37]: Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° lug. 2016.
-[^38]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/536 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^27]: Introdotto dal n. I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
+[^28]: Nuovo testo giusta il n. I dell’O del 19 dic. 2012, in vigore dal 21 dic. 2012 (RU 2013 55).
+[^29]: Nuovo testo giusta il n. I dell’O dell’11 feb. 2015, in vigore dall’11 feb. 2015 (RU 2015 639).
+[^30]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
+[^31]: Nuovo testo giusta il n. I dell’O del 17 dic. 2014, in vigore dal 17 dic. 2014 (RU 2015 45).
+[^32]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
+[^33]: Nuovo testo giusta il n. I 18 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
+[^34]: Introdotto dal n. I 18 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
+[^35]: [RU 2011 2193, 4483, 4515, 6269; 2012 1209, 2339, 3257]
+[^36]: RS 514.511
+[^37]: RS 946.202.1.L’all. 3 può essere consultato sul sito Internet seguente (SECO): www.seco.admin.ch> Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
+[^38]: Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° lug. 2016.
+[^39]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/536 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
