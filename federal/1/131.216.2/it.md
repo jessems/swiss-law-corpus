@@ -4,8 +4,8 @@ sr: "131.216.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1965/3_619_631_611_fga"
 title: "Costituzione del Cantone di Nidvaldo, del 10 ottobre 1965"
 lang: "it"
-version: "2011-03-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/3_619_631_611_fga/20110302/it/xml/fedlex-data-admin-ch-eli-cc-1965-3_619_631_611_fga-20110302-it-xml-4.xml"
+version: "2023-03-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/3_619_631_611_fga/20230313/it/xml/fedlex-data-admin-ch-eli-cc-1965-3_619_631_611_fga-20230313-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Traduzione[^1]
 
 Costituzione <br>del Cantone di Nidvaldo[^2]
 
-del 10 ottobre 1965 (Stato 2 marzo 2011)[^3]
+del 10 ottobre 1965 (Stato 13 marzo 2023)[^3]
 
 In nome di Dio Onnipotente!
 
@@ -204,6 +204,14 @@ Il Cantone promuove mediante sussidi, nei limiti fissati dalla legislazione, la 
 
 <sup>2</sup> Esso promuove in particolare le misure di protezione delle acque e dell’aria dall’inquinamento, la conservazione e lo sfruttamento delle foreste, la protezione del mondo alpestre, nonché gli sforzi nell’ambito della pianificazione territoriale nazionale e locale.
 
+### Protezione del clima
+
+###### Art. 21a[^11]
+
+<sup>1</sup> Il Cantone e i Comuni si adoperano per limitare i cambiamenti climatici e i loro effetti; tengono conto degli obiettivi della Confederazione e degli accordi internazionali vincolanti per la Svizzera; le misure che adottano sono volte segnatamente a ridurre le emissioni di gas serra al fine di raggiungere la neutralità climatica.
+
+<sup>2</sup> Possono promuovere lo sviluppo e l’impiego di tecnologie, materiali e processi che contribuiscono alla protezione del clima e all’adattamento ai cambiamenti climatici.
+
 ### Protezione del paesaggio
 
 ###### Art. 22
@@ -296,7 +304,7 @@ Nell’adempimento dei loro compiti, il Cantone e i Comuni si adoperano per sost
 
 ### Perequazione finanziaria
 
-###### Art. 33[^11]
+###### Art. 33[^12]
 
 La perequazione finanziaria fra i Comuni è disciplinata dalla legislazione.
 
@@ -360,13 +368,13 @@ Il Cantone garantisce la sopravvivenza dei conventi e delle fondazioni religiose
 
 <sup>1</sup> I poteri legislativo, esecutivo e giudiziario sono divisi; nessun potere può intromettersi nel settore di competenza di un altro.
 
-<sup>2</sup> I membri del Gran Consiglio non possono far parte di un tribunale cantonale.[^12]
+<sup>2</sup> I membri del Gran Consiglio non possono far parte di un tribunale cantonale.[^13]
 
 <sup>3</sup> I membri del Consiglio di Stato non possono far parte del Gran Consiglio, di un tribunale, di un’autorità comunale o di un Consiglio corporativo.
 
 <sup>4</sup> I membri di una giurisdizione superiore non possono far parte simultaneamente di una giurisdizione subordinata.
 
-<sup>5</sup> La legge può stabilire altre incompatibilità per i membri delle autorità cantonali o comunali.[^13]
+<sup>5</sup> La legge può stabilire altre incompatibilità per i membri delle autorità cantonali o comunali.[^14]
 
 ### Elezioni
 
@@ -394,7 +402,7 @@ Le autorità cantonali e comunali devono essere convocate:
 
 ### Durata del mandato
 
-###### Art. 45[^14]
+###### Art. 45[^15]
 
 La durata del mandato delle autorità è di quattro anni.
 
@@ -416,7 +424,7 @@ La sospensione dalle funzioni e la destituzione dei membri delle autorità e dei
 
 ### Incompatibilità personali
 
-###### Art. 48[^15]
+###### Art. 48[^16]
 
 <sup>1</sup>
 
@@ -448,13 +456,13 @@ Stans è la capitale del Cantone e la sede delle autorità cantonali.
 
 ### Diritto di emergenza
 
-###### Art. 49a[^16]
+###### Art. 49a[^17]
 
 La legge può, per il caso di catastrofi e eventi bellici, conferire al Gran Consiglio, al Consiglio di Stato e agli Esecutivi comunali il potere di ordinare, per un tempo limitato, in deroga alle norme di competenza della presente Costituzione, misure destinate a proteggere la popolazione.
 
 ## B. Poteri cantonali
 
-### 1.[^17] Cittadini attivi
+### 1.[^18] Cittadini attivi
 
 #### Esercizio del diritto di voto
 
@@ -475,9 +483,9 @@ Gli aventi diritto di voto eleggono:
 - 1. il Gran Consiglio;
 - 2. il Consiglio di Stato;
 - 3. la deputazione al Consiglio degli Stati;
-- 4.[^18] …[^19]
+- 4.[^19] …[^20]
 
-<sup>2</sup> … [^20]
+<sup>2</sup> … [^21]
 
 #### Referendum obbligatorio
 
@@ -487,7 +495,7 @@ Sottostanno obbligatoriamente al voto del Popolo:
 
 - 1. l’emanazione e la modifica della Costituzione cantonale, nonché la decisione di procedere a una sua revisione totale;
 - 2. le iniziative ai sensi dell’articolo 54 cui il Gran Consiglio non intende dare seguito;
-- 3.[^21] le leggi emanate o modificate dal Gran Consiglio e cui i cittadini attivi contrappongano un controprogetto ai sensi dell’articolo 54*a* capoverso 3;
+- 3.[^22] le leggi emanate o modificate dal Gran Consiglio e cui i cittadini attivi contrappongano un controprogetto ai sensi dell’articolo 54*a* capoverso 3;
 - 4. fatto salvo l’articolo 61 numero 4, le decisioni relative a spese uniche superiori a 5 000 000 di franchi e a spese annue ricorrenti superiori a 500 000 franchi;
 - 5. i pareri del Consiglio di Stato a destinazione della Confederazione, per quanto si riferiscano a impianti nucleari, segnatamente a depositi di scorie radioattive, e relative operazioni preliminari sul territorio del Cantone;
 - 6. il rilascio di concessioni di sfruttamento del sottosuolo a fini di estrazione, produzione e deposito, nonché l’autorizzazione delle relative operazioni preliminari, eccettuato lo sfruttamento delle falde freatiche e della geotermia.
@@ -500,9 +508,9 @@ Sottostanno obbligatoriamente al voto del Popolo:
 
 Sono sottoposti al voto del Popolo, se entro due mesi dalla loro pubblicazione almeno 250 cittadini attivi ne fanno richiesta o il Gran Consiglio lo decide:
 
-- 1.[^22] le leggi emanate dal Gran Consiglio e i trattati intercantonali da esso approvati;
+- 1.[^23] le leggi emanate dal Gran Consiglio e i trattati intercantonali da esso approvati;
 - 2. le decisioni del Gran Consiglio che comportino spese uniche liberamente determinabili superiori a 250 000 franchi o spese annue ricorrenti superiori a 50 000 franchi;
-- 3.[^23] i decreti del Gran Consiglio che determinano l’aliquota <br> dell’imposta cantonale e quella dell’imposta di culto per le persone giuridiche.
+- 3.[^24] i decreti del Gran Consiglio che determinano l’aliquota <br> dell’imposta cantonale e quella dell’imposta di culto per le persone giuridiche.
 
 <sup>2</sup> La votazione si svolge nell’anno che segue la pubblicazione dell’atto normativo o della decisione.
 
@@ -544,7 +552,7 @@ Possono presentare un’iniziativa:
 
 <sup>2</sup> 500 cittadini attivi possono contrapporre un controprogetto a una proposta del Gran Consiglio concernente una revisione parziale della Costituzione.
 
-<sup>3</sup> 250 cittadini attivi possono contrapporre un controprogetto a una legge adottata o modificata dal Gran Consiglio.[^24]
+<sup>3</sup> 250 cittadini attivi possono contrapporre un controprogetto a una legge adottata o modificata dal Gran Consiglio.[^25]
 
 <sup>4</sup> Per i controprogetti presentati dai cittadini attivi, le firme devono essere raccolte entro due mesi dal deposito del testo presso la Cancelleria dello Stato; il deposito deve avvenire entro due mesi dalla pubblicazione del progetto del Gran Consiglio.
 
@@ -586,13 +594,13 @@ Il Gran Consiglio si compone di 60 membri.
 
 <sup>1</sup> Per l’elezione del Gran Consiglio ogni Comune politico forma un circondario elettorale.
 
-<sup>2</sup> Ogni circondario elettorale elegge, secondo le disposizioni di legge, i membri che gli sono attribuiti in base al numero dei suoi abitanti; è determinante la statistica demografica cantonale del 31 dicembre del penultimo anno civile precedente l’elezione.[^25]
+<sup>2</sup> Ogni circondario elettorale elegge, secondo le disposizioni di legge, i membri che gli sono attribuiti in base al numero dei suoi abitanti; è determinante la statistica demografica cantonale del 31 dicembre del penultimo anno civile precedente l’elezione.[^26]
 
-<sup>3</sup> Ogni circondario elettorale ha diritto ad almeno due seggi.[^26]
+<sup>3</sup> Ogni circondario elettorale ha diritto ad almeno due seggi.[^27]
 
 #### Costituzione
 
-###### Art. 59[^27]
+###### Art. 59[^28]
 
 <sup>1</sup> Il Gran Consiglio elegge per un anno i propri presidente e vicepresidente e gli altri membri dell’Ufficio.
 
@@ -600,23 +608,23 @@ Il Gran Consiglio si compone di 60 membri.
 
 #### Elezioni
 
-###### Art. 59a[^28]
+###### Art. 59a[^29]
 
 <sup>1</sup>
 
 Il Gran Consiglio elegge:
 
 - 1. il landamano e il suo vice, per un anno, fra i membri del Consiglio di Stato; il landamano uscente non è immediatamente rieleggibile;
-- 2.[^29] il presidente e gli altri membri del Tribunale d’appello;
-- 3.[^30] i presidenti e gli altri membri del Tribunale cantonale;
-- 4.[^31] il presidente e gli altri membri del Tribunale amministrativo;
+- 2.[^30] il presidente e gli altri membri del Tribunale d’appello;
+- 3.[^31] i presidenti e gli altri membri del Tribunale cantonale;
+- 4.[^32] il presidente e gli altri membri del Tribunale amministrativo;
 - 5. le altre autorità, nonché i funzionari, secondo quanto previsto dalla legislazione.
 
-<sup>2</sup> L’elezione dei giudici e l’assegnazione della presidenza dei tribunali avvengono due anni dopo le elezioni del Gran Consiglio e del Consiglio di Stato. [^32]
+<sup>2</sup> L’elezione dei giudici e l’assegnazione della presidenza dei tribunali avvengono due anni dopo le elezioni del Gran Consiglio e del Consiglio di Stato. [^33]
 
 #### Legislazione
 
-###### Art. 60[^33]
+###### Art. 60[^34]
 
 <sup>1</sup>
 
@@ -632,19 +640,19 @@ Il Gran Consiglio emana in forma di legge:
 
 #### Altri compiti
 
-###### Art. 61[^34]
+###### Art. 61[^35]
 
 Sono inoltre di competenza del Gran Consiglio:
 
 - 1. l’esercizio dei diritti d’iniziativa e di referendum che spettano al Cantone in sede federale;
 - 2. la decisione relativa all’ammissibilità costituzionale delle iniziative e dei controprogetti conformemente agli articoli 54 e 54*a*;
-- 3.[^35] l’interpretazione della Costituzione cantonale e delle leggi, tranne, tuttavia, nei casi pendenti in giudizio;
+- 3.[^36] l’interpretazione della Costituzione cantonale e delle leggi, tranne, tuttavia, nei casi pendenti in giudizio;
 - 4. le decisioni concernenti tutte le spese obbligatoriamente prescritte al Cantone dal diritto federale o che il Gran Consiglio è abilitato a deliberare in virtù della legge, nonché tutte le spese uniche liberamente determinabili sino a un importo di 5 000 000 di franchi e le spese annue ricorrenti sino a un importo di 500 000 franchi;
 - 5. il diritto di disporre del patrimonio finanziario e, nei limiti del numero 4, del patrimonio amministrativo, fatto salvo l’articolo 65 capoverso 2 numero 10;
 - 6. le decisioni relative alla manutenzione degli edifici e degli impianti in possesso del Cantone, senza riguardo al numero 4, ma fatto salvo l’articolo 65 capoverso 2 numero 9;
-- 7.[^36] la determinazione dell’aliquota dell’imposta cantonale e di quella dell’imposta di culto per le persone giuridiche;
+- 7.[^37] la determinazione dell’aliquota dell’imposta cantonale e di quella dell’imposta di culto per le persone giuridiche;
 - 8. la delibera del bilancio di previsione annuale e l’approvazione del conto di Stato;
-- 9.[^37] l’approvazione di trattati intercantonali nell’ambito di cui al numero 4, fatto salvo l’articolo 65 capoverso 2 numero 9;
+- 9.[^38] l’approvazione di trattati intercantonali nell’ambito di cui al numero 4, fatto salvo l’articolo 65 capoverso 2 numero 9;
 - 10. la risoluzione dei conflitti di competenza in cui sia parte la Corte costituzionale;
 - 11. il diritto di grazia per condanne a una pena privativa della libertà;
 - 12. l’alta vigilanza sull’amministrazione cantonale e sugli istituti autonomi, in particolare l’approvazione dei rendiconti annuali;
@@ -663,7 +671,7 @@ Sono inoltre di competenza del Gran Consiglio:
 
 #### Composizione
 
-###### Art. 62a[^38]
+###### Art. 62a[^39]
 
 Il Consiglio di Stato si compone di sette membri.
 
@@ -679,7 +687,7 @@ Il Consiglio di Stato si compone di sette membri.
 
 #### Attività normativa
 
-###### Art. 64[^39]
+###### Art. 64[^40]
 
 <sup>1</sup>
 
@@ -700,15 +708,15 @@ Il Consiglio di Stato emana:
 
 Il Consiglio di Stato ha segnatamente la facoltà e il mandato di:
 
-- 1.[^40] eseguire gli atti normativi mediante proprie decisioni e mediante istruzioni all’amministrazione che gli è subordinata;
+- 1.[^41] eseguire gli atti normativi mediante proprie decisioni e mediante istruzioni all’amministrazione che gli è subordinata;
 - 2. attuare le decisioni e le sentenze di altre autorità cantonali, per quanto tale attribuzione non sia riservata a organi speciali;
-- 3.[^41] nominare i funzionari e gli impiegati dell’amministrazione cantonale, per quanto tale nomina non competa, in virtù della legislazione, a un’altra autorità;
-- 4.[^42] fatto salvo l’articolo 52 numero 5, dare i pareri che la Confederazione chiede al Cantone;
+- 3.[^42] nominare i funzionari e gli impiegati dell’amministrazione cantonale, per quanto tale nomina non competa, in virtù della legislazione, a un’altra autorità;
+- 4.[^43] fatto salvo l’articolo 52 numero 5, dare i pareri che la Confederazione chiede al Cantone;
 - 5. vigilare sull’insieme dell’amministrazione dello Stato e sugli istituti autogestiti, conformemente a quanto previsto dalla legislazione;
-- 6.[^43] vigilare sui Comuni e sulle corporazioni comunali, conformemente a quanto previsto dalla legislazione, e, in caso di gravi inadempienze, prendere i provvedimenti che s’impongono, fatto salvo il ricorso al Gran Consiglio;
+- 6.[^44] vigilare sui Comuni e sulle corporazioni comunali, conformemente a quanto previsto dalla legislazione, e, in caso di gravi inadempienze, prendere i provvedimenti che s’impongono, fatto salvo il ricorso al Gran Consiglio;
 - 7. pronunciare sui ricorsi contro i Comuni e le corporazioni comunali, nonché contro i dipartimenti, per quanto non ne sia competente un tribunale;
-- [tab] 8.[^44] fatto salvo l’articolo 52 numero 6, rilasciare le autorizzazioni e concessioni cantonali, per quanto tale compito non sia affidato a un’altra autorità in virtù della legge;
-- 9.[^45] fatti salvi poteri più estesi conferitigli dalla legislazione o da una decisione del Gran Consiglio, decidere in merito a spese uniche liberamente determinabili sino a un importo di 200 000 franchi e in merito a spese annue ricorrenti sino a un importo di 40 000 franchi;
+- 8.[^45] fatto salvo l’articolo 52 numero 6, rilasciare le autorizzazioni e concessioni cantonali, per quanto tale compito non sia affidato a un’altra autorità in virtù della legge;
+- 9.[^46] fatti salvi poteri più estesi conferitigli dalla legislazione o da una decisione del Gran Consiglio, decidere in merito a spese uniche liberamente determinabili sino a un importo di 200 000 franchi e in merito a spese annue ricorrenti sino a un importo di 40 000 franchi;
 - 10. amministrare il patrimonio cantonale e disporne nei limiti del numero 9;
 - 11. adempiere tutti gli altri compiti affidatigli dalla legislazione.
 
@@ -720,11 +728,11 @@ Il Consiglio di Stato ha segnatamente la facoltà e il mandato di:
 
 <sup>1</sup> I tribunali sono indipendenti e sottostanno soltanto alla legislazione.
 
-<sup>2</sup> Le leggi che violano la presente Costituzione o sono contrarie al diritto federale, nonché gli atti normativi incostituzionali o contrari alla legge non vincolano i tribunali.[^46]
+<sup>2</sup> Le leggi che violano la presente Costituzione o sono contrarie al diritto federale, nonché gli atti normativi incostituzionali o contrari alla legge non vincolano i tribunali.[^47]
 
 #### Giurisdizione civile
 
-###### Art. 67[^47]
+###### Art. 67[^48]
 
 <sup>1</sup>
 
@@ -737,7 +745,7 @@ La giustizia civile è amministrata da:
 
 #### Giurisdizione penale
 
-###### Art. 67a[^48]
+###### Art. 67a[^49]
 
 <sup>1</sup>
 
@@ -755,7 +763,7 @@ La legislazione:
 
 #### Giurisdizione amministrativa
 
-###### Art. 68[^49]
+###### Art. 68[^50]
 
 La giustizia in materia di diritto amministrativo e di diritto delle assicurazioni sociali è amministrata dal Tribunale amministrativo.
 
@@ -773,12 +781,12 @@ In quanto Corte costituzionale, il Tribunale d’appello giudica:
 - 2. le controversie concernenti la legalità di leggi e ordinanze del Cantone, dei Comuni e delle corporazioni comunali;
 - 3. i conflitti di competenza fra giurisdizioni cantonali, per quanto la Corte costituzionale non sia parte in causa;
 - 4. le controversie concernenti l’autonomia dei Comuni, delle corporazioni comunali e delle Chiese riconosciute quali enti di diritto pubblico;
-- 5.[^50] i ricorsi contro le decisioni del Gran Consiglio o di un Esecutivo comunale in merito all’ammissibilità costituzionale delle iniziative e dei controprogetti conformemente all’articolo 61 numero 2 o all’articolo 83 capoverso 2 numero 5;
+- 5.[^51] i ricorsi contro le decisioni del Gran Consiglio o di un Esecutivo comunale in merito all’ammissibilità costituzionale delle iniziative e dei controprogetti conformemente all’articolo 61 numero 2 o all’articolo 83 capoverso 2 numero 5;
 - 6. le altre cause attribuitegli dalla legge.
 
 #### Organizzazione
 
-###### Art. 69a[^51]
+###### Art. 69a[^52]
 
 <sup>1</sup> La legislazione disciplina l’organizzazione e le competenze dei tribunali.
 
@@ -818,7 +826,7 @@ Nei limiti fissati dalla legislazione, i Comuni hanno facoltà di:
 
 ##### Collaborazione con altri Comuni
 
-###### Art. 72[^52]
+###### Art. 72[^53]
 
 Per adempiere assieme i loro compiti, i Comuni possono, nei limiti fissati dalla legislazione, concludere contratti, costituire consorzi intercomunali o fondare istituti con altri Comuni, dentro o fuori Cantone.
 
@@ -840,7 +848,7 @@ L’Assemblea comunale, nonché l’Esecutivo comunale e il suo presidente sono 
 
 ##### Convocazione
 
-###### Art. 75[^53]
+###### Art. 75[^54]
 
 <sup>1</sup> L’Assemblea comunale è convocata almeno due volte all’anno.
 
@@ -857,15 +865,15 @@ Rientrano nella competenza dell’Assemblea comunale:
 - 1. l’emanazione di ordinanze e regolamenti, per quanto la legislazione o una decisione assembleare non ne abbia dichiarato competente l’Esecutivo comunale;
 - 2. l’elezione delle autorità e dei funzionari che secondo la legislazione devono essere eletti dall’Assemblea; i Comuni sono liberi di organizzare l’elezione dei membri degli Esecutivi comunali e dei revisori dei conti in modo che la metà dei mandati venga assegnata ogni due anni;
 - 3. la determinazione dell’aliquota dell’imposta comunale;
-- 4.[^54] le decisioni in materia di spese e le decisioni finanziarie che eccedano le competenze dell’Esecutivo comunale;
-- [tab] 5.[^55] la delibera del bilancio di previsione annuale;
+- 4.[^55] le decisioni in materia di spese e le decisioni finanziarie che eccedano le competenze dell’Esecutivo comunale;
+- 5.[^56] la delibera del bilancio di previsione annuale;
 - 6. l’approvazione dei conti comunali.
 
 ##### Votazione facoltativa
 
 ###### Art. 77
 
-<sup>1</sup> Le ordinanze e i regolamenti emanati o modificati dall’Esecutivo comunale sono sottoposti all’Assemblea comunale allorché, nei due mesi dopo la loro pubblicazione, un ventesimo degli aventi diritto di voto lo richieda.[^56]
+<sup>1</sup> Le ordinanze e i regolamenti emanati o modificati dall’Esecutivo comunale sono sottoposti all’Assemblea comunale allorché, nei due mesi dopo la loro pubblicazione, un ventesimo degli aventi diritto di voto lo richieda.[^57]
 
 <sup>2</sup> La votazione deve svolgersi nella successiva Assemblea.
 
@@ -881,7 +889,7 @@ Rientrano nella competenza dell’Assemblea comunale:
 
 Possono presentare un’iniziativa:
 
-- 1.[^57] i singoli cittadini attivi, le singole commissioni e l’Esecutivo del Comune competente;
+- 1.[^58] i singoli cittadini attivi, le singole commissioni e l’Esecutivo del Comune competente;
 - 2. le persone giuridiche di diritto pubblico o privato che hanno sede nel Comune, se si tratta di una decisione finanziaria per uno scopo di pubblica utilità o cooperativo.
 
 <sup>4</sup> Le iniziative non devono contenere nulla di contrario al diritto federale o cantonale.
@@ -935,7 +943,7 @@ Fatto salvo l’articolo 80, esso ha segnatamente la facoltà e il mandato di:
 - 4. nominare i funzionari e gli impiegati, per quanto tale nomina non competa a un’altra autorità in virtù della legislazione;
 - 5. decidere in merito all’ammissibilità costituzionale delle iniziative presentate all’Assemblea comunale, conformemente <br> all’articolo 78 capoverso 4;
 - 6. dare i pareri che il Cantone chiede al Comune;
-- [tab] 7.[^58] nei limiti delle competenze finanziarie definite dalla legislazione comunale, decidere in merito a spese uniche liberamente determinabili e in merito a spese annue ricorrenti, nonché in merito a spese cui il Comune è legalmente tenuto o per le quali la legislazione o una decisione dell’Assemblea comunale ha delegato poteri più estesi all’Esecutivo comunale;
+- 7.[^59] nei limiti delle competenze finanziarie definite dalla legislazione comunale, decidere in merito a spese uniche liberamente determinabili e in merito a spese annue ricorrenti, nonché in merito a spese cui il Comune è legalmente tenuto o per le quali la legislazione o una decisione dell’Assemblea comunale ha delegato poteri più estesi all’Esecutivo comunale;
 - 8. amministrare il patrimonio comunale e disporne nei limiti fissati dal numero 7;
 - 9. decidere in merito alle spese di manutenzione degli edifici e impianti in possesso del Comune, senza riguardo al numero 7;
 - 10. adempiere tutti gli altri compiti affidatigli dalla legislazione.
@@ -946,7 +954,7 @@ Fatto salvo l’articolo 80, esso ha segnatamente la facoltà e il mandato di:
 
 ##### Consistenza
 
-###### Art. 84[^59]
+###### Art. 84[^60]
 
 Un Comune politico non può essere smembrato né aggregato a un altro Comune senza il consenso dei cittadini attivi del Comune e del Cantone.
 
@@ -964,9 +972,9 @@ Il Comune politico sbriga, nei limiti fissati dalla legislazione, tutti gli affa
 
 <sup>1</sup> Il territorio del Comune scolastico coincide con quello del Comune politico.
 
-<sup>2</sup> Il Comune scolastico può essere soppresso e i suoi compiti e poteri possono essere ripresi dal Comune politico a condizione che gli aventi diritto di voto acconsentano a tale fusione; la fusione può essere revocata per decisione degli aventi diritto di voto.[^60]
+<sup>2</sup> Il Comune scolastico può essere soppresso e i suoi compiti e poteri possono essere ripresi dal Comune politico a condizione che gli aventi diritto di voto acconsentano a tale fusione; la fusione può essere revocata per decisione degli aventi diritto di voto.[^61]
 
-###### Art. 87[^61]
+###### Art. 87[^62]
 
 #### c. Parrocchia o cappellania
 
@@ -976,13 +984,13 @@ Il Comune politico sbriga, nei limiti fissati dalla legislazione, tutti gli affa
 
 <sup>1</sup> I membri delle Chiese riconosciute quali enti di diritto pubblico formano parrocchie o cappellanie.
 
-<sup>2</sup> L’istituzione, la fusione o la divisione di parrocchie o cappellanie richiede il consenso degli aventi diritto di voto e del Gran Consiglio.[^62]
+<sup>2</sup> L’istituzione, la fusione o la divisione di parrocchie o cappellanie richiede il consenso degli aventi diritto di voto e del Gran Consiglio.[^63]
 
 ##### Diritto di voto
 
 ###### Art. 89
 
-<sup>1</sup> Il diritto di voto è retto dalle disposizioni della presente Costituzione; lo Statuto ecclesiastico può accordare questo diritto ad altri membri della Chiesa.[^63]
+<sup>1</sup> Il diritto di voto è retto dalle disposizioni della presente Costituzione; lo Statuto ecclesiastico può accordare questo diritto ad altri membri della Chiesa.[^64]
 
 <sup>2</sup> Il parroco, cappellano o pastore fa parte d’ufficio del Consiglio parrocchiale o cappellaniale.
 
@@ -994,7 +1002,7 @@ Il Comune politico sbriga, nei limiti fissati dalla legislazione, tutti gli affa
 
 <sup>1</sup> Le parrocchie o cappellanie possono riscuotere imposte di culto soltanto dai loro membri.
 
-<sup>2</sup> Nei limiti fissati dalla legislazione, il Cantone riscuote un supplemento d’imposta sugli utili e sul capitale delle persone giuridiche; la legislazione disciplina la ripartizione del gettito fra le Chiese riconosciute quali enti di diritto pubblico.[^64]
+<sup>2</sup> Nei limiti fissati dalla legislazione, il Cantone riscuote un supplemento d’imposta sugli utili e sul capitale delle persone giuridiche; la legislazione disciplina la ripartizione del gettito fra le Chiese riconosciute quali enti di diritto pubblico.[^65]
 
 # V. Corporazioni comunali
 
@@ -1020,19 +1028,19 @@ Il Comune politico sbriga, nei limiti fissati dalla legislazione, tutti gli affa
 
 ###### Art. 93
 
-<sup>1</sup> Se è chiesta la revisione totale della Costituzione conformemente <br>all’articolo 54, tale domanda è sottoposta al voto alle urne.[^65]
+<sup>1</sup> Se è chiesta la revisione totale della Costituzione conformemente <br>all’articolo 54, tale domanda è sottoposta al voto alle urne.[^66]
 
 <sup>2</sup> Se il responso delle urne è di procedere alla revisione totale, il Gran Consiglio è incaricato di elaborare la nuova Costituzione, eccetto che dal responso medesimo risulti che la revisione debba essere affidata a una Costituente.
 
-<sup>3</sup> La Costituente annovera lo stesso numero di membri del Gran Consiglio e dev’essere eletta entro 90 giorni secondo le disposizioni applicabili all’elezione del Gran Consiglio.[^66]
+<sup>3</sup> La Costituente annovera lo stesso numero di membri del Gran Consiglio e dev’essere eletta entro 90 giorni secondo le disposizioni applicabili all’elezione del Gran Consiglio.[^67]
 
-<sup>4</sup> La Costituzione riveduta è sottoposta al voto alle urne.[^67]
+<sup>4</sup> La Costituzione riveduta è sottoposta al voto alle urne.[^68]
 
 ## Accettazione delle disposizioni costituzionali
 
-###### Art. 94[^68]
+###### Art. 94[^69]
 
-<sup>1</sup> L’accettazione o la reiezione delle nuove disposizioni costituzionali o della nuova Costituzione è decisa alle urne dai cittadini attivi.[^69]
+<sup>1</sup> L’accettazione o la reiezione delle nuove disposizioni costituzionali o della nuova Costituzione è decisa alle urne dai cittadini attivi.[^70]
 
 <sup>2</sup>
 
@@ -1073,7 +1081,7 @@ La presente Costituzione entra in vigore accettata che sia dalla <br>Landsgemein
 
 Sino all’emanazione della nuova legislazione sulla responsabilità degli enti e istituti di diritto pubblico conformemente all’articolo 6, rimane applicabile la normativa prevista dalla vecchia Costituzione (art. 22 cpv. 2).
 
-###### Art. 99 e 100[^70]
+###### Art. 99 e 100[^71]
 
 ## Comuni
 
@@ -1105,7 +1113,7 @@ Se la parte del Comune di Oberdorf che appartiene alla Parrocchia cattolica roma
 
 ## Aliquota dell’imposta cantonale e dell’imposta di culto
 
-###### Art. 104[^71]
+###### Art. 104[^72]
 
 Sino all’entrata in vigore del decreto del Gran Consiglio relativo alla determinazione dell’aliquota dell’imposta cantonale e di un decreto del Gran Consiglio relativo alla determinazione dell’aliquota dell’imposta di culto per le persone giuridiche rimangono in vigore le aliquote d’imposta attuali.
 
@@ -1119,7 +1127,7 @@ Sino all’entrata in vigore del decreto del Gran Consiglio relativo alla determ
 
 ## Elezioni
 
-###### Art. 106[^72]
+###### Art. 106[^73]
 
 <sup>1</sup> La durata del mandato dei giudici di pace e del giudice unico in materia di esecuzione e fallimenti è prorogata sino a fine dicembre 2010.
 
@@ -1129,7 +1137,7 @@ Sino all’entrata in vigore del decreto del Gran Consiglio relativo alla determ
 
 ###### Art. 107
 
-Al Gran Consiglio è conferita piena facoltà di mettere in sintonia con la Costituzione federale[^73] le disposizioni della presente Costituzione che l’Assemblea federale dovesse dichiarare contrarie alla Costituzione federale.
+Al Gran Consiglio è conferita piena facoltà di mettere in sintonia con la Costituzione federale[^74] le disposizioni della presente Costituzione che l’Assemblea federale dovesse dichiarare contrarie alla Costituzione federale.
 
 # Indice delle materie
 
@@ -1268,6 +1276,7 @@ Cantone
   - [tab] – dell’industria 30
   - [tab] – delle arti e mestieri 30
 - [tab] – protezione
+  - [tab] – del clima 21
   - [tab] – del paesaggio 22
   - [tab] – della natura 21
 - [tab] – quorum 44
@@ -1785,11 +1794,11 @@ Proprietà
 
 Protezione
 
-- [tab] – protezione
-  - [tab] – del
+- [tab] – protezione del
+  - [tab] – clima 21*a*
   - – mondo alpestre 21
   - – paesaggio 22
-  - [tab] – della
+- [tab] – protezione della
   - – famiglia 29
   - – natura 21
   - [tab] – delle acque e dell’aria 21
@@ -1966,7 +1975,7 @@ Voto
 
 [^1]: Il testo nella lingua originale è pubblicato sotto lo stesso numero nell’ediz. ted. della presente Raccolta.
 [^2]: Accettato nella votazione popolare del 2 mag. 2010, in vigore dal 2 mag. 2010. Garanzia dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 1, 2010 7007).
-[^3]: La presente pubblicazione si basa sulle modifiche contenute nei messaggi concernenti il conferimento della garanzia federale pubblicati nel FF. Può divergere temporaneamente dalla versione pubblicata nella raccolta cantonale delle leggi. Lo stato corrisponde quindi alla data dell’ultimo decreto dell’AF che accorda la garanzia federale pubblicato nel FF.
+[^3]: La presente pubblicazione si basa sulle modifiche contenute nei messaggi concernenti il conferimento della garanzia federale pubblicati nel FF. Può divergere temporaneamente dalla versione pubblicata nella raccolta cantonale delle leggi.
 [^4]: Accettato nella votazione popolare del 22 set. 1996, in vigore dal 22 set. 1996. Garanzia dell’AF del 4 dic. 1997 (FF 1998 78 art. 1 n. 2, 1997 III 957).
 [^5]: Accettato nella votazione popolare del 22 set. 1996, in vigore dal 22 set. 1996. Garanzia dell’AF del 4 dic. 1997 (FF 1998 78 art. 1 n. 2, 1997 III 957).
 [^6]: Abrogato nella votazione popolare del 2 mag. 2010, con effetto dal 2 mag. 2010. Garanzia dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 1, 2010 7007).
@@ -1974,66 +1983,67 @@ Voto
 [^8]: Accettato nella votazione popolare del 22 set. 1996, in vigore dal 22 set. 1996. Garanzia dell’AF del 4 dic. 1997 (FF 1998 78 art. 1 n. 2, 1997 III 957).
 [^9]: Abrogato nella votazione popolare del 22 set. 1996, con effetto dal 22 set. 1996. Garanzia dell’AF del 4 dic. 1997 (FF 1998 78 art. 1 n. 2, 1997 III 957).
 [^10]: Accettato nella votazione popolare del 1° dic. 1996, in vigore dal 1° dic. 1996. Garanzia dell’AF del 4 dic. 1997 (FF 1998 78 art. 1 n. 2, 1997 III 957).
-[^11]: Accettato nella Landsgemeinde del 30 apr. 1972, in vigore dal 30 apr. 1972. Garanzia dell’AF dell’11 dic. 1972 (FF 1972 II 1333 art. 1 n. 3 1181).
-[^12]: Accettato nella votazione popolare del 1° dic. 1996, in vigore dal 1° dic. 1996. Garanzia dell’AF del 4 dic. 1997 (FF 1998 78 art. 1 n. 2, 1997 III 957).
-[^13]: Accettato nella votazione popolare del 2 mag. 2010, in vigore dal 2 mag. 2010. Garanzia dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 1, 2010 7007).
-[^14]: Accettato nella votazione popolare del 7 giu. 1998, in vigore dal 7 giu. 1998. Garanzia dell’AF del 10 giu. 1999 (FF 1999 4488 art. 1 n. 2 2157).
-[^15]: Accettato nella votazione popolare del 2 mag. 2010, in vigore dal 2 mag. 2010. Garanzia dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 1, 2010 7007).
-[^16]: Accettato nella Landsgemeinde del 28 apr. 1974, in vigore dal 28 apr. 1974. Garanzia dell’AF del 12 dic. 1974 (FF 1974 II 1486 art. 1 n. 1 953).
-[^17]: Accettato nella votazione popolare del 1° dic. 1996, in vigore dal 1° dic. 1996. Garanzia dell’AF del 4 dic. 1997 (FF 1998 78 art. 1 n. 2, 1997 III 957).
-[^18]: Abrogato nella votazione popolare del 28 nov. 1999, in vigore dal 28 nov. 1999. Garanzia dell’AF del 27 set. 2000 (FF 2000 4495 art. 1 n. 1 3123).
-[^19]: Accettato nella votazione popolare dell’8 giu. 1997, in vigore dall’8 giu. 1997. Garanzia dell’AF del 10 giu. 1999 (FF 1999 4488 art. 1 n. 2 2157).
-[^20]: Abrogato nella votazione popolare del 28 nov. 1999, con effetto dal 28 nov. 1999. Garanzia dell’AF del 27 set. 2000 (FF 2000 4495 art. 1 n. 1 3123).
-[^21]: Accettato nella votazione popolare del 7 giu. 1998, in vigore dal 7 giu. 1998. Garanzia dell’AF del 10 giu. 1999 (FF 1999 4488 art. 1 n. 2 2157).
+[^11]: Accettato nella votazione popolare del 12 marz. 2023, in vigore dal 13 mar. 2024. Garanzia dell’AF del 14 mar. 2024 (FF 2024 665 art. 2; 2023 2671).
+[^12]: Accettato nella Landsgemeinde del 30 apr. 1972, in vigore dal 30 apr. 1972. Garanzia dell’AF dell’11 dic. 1972 (FF 1972 II 1333 art. 1 n. 3 1181).
+[^13]: Accettato nella votazione popolare del 1° dic. 1996, in vigore dal 1° dic. 1996. Garanzia dell’AF del 4 dic. 1997 (FF 1998 78 art. 1 n. 2, 1997 III 957).
+[^14]: Accettato nella votazione popolare del 2 mag. 2010, in vigore dal 2 mag. 2010. Garanzia dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 1, 2010 7007).
+[^15]: Accettato nella votazione popolare del 7 giu. 1998, in vigore dal 7 giu. 1998. Garanzia dell’AF del 10 giu. 1999 (FF 1999 4488 art. 1 n. 2 2157).
+[^16]: Accettato nella votazione popolare del 2 mag. 2010, in vigore dal 2 mag. 2010. Garanzia dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 1, 2010 7007).
+[^17]: Accettato nella Landsgemeinde del 28 apr. 1974, in vigore dal 28 apr. 1974. Garanzia dell’AF del 12 dic. 1974 (FF 1974 II 1486 art. 1 n. 1 953).
+[^18]: Accettato nella votazione popolare del 1° dic. 1996, in vigore dal 1° dic. 1996. Garanzia dell’AF del 4 dic. 1997 (FF 1998 78 art. 1 n. 2, 1997 III 957).
+[^19]: Abrogato nella votazione popolare del 28 nov. 1999, in vigore dal 28 nov. 1999. Garanzia dell’AF del 27 set. 2000 (FF 2000 4495 art. 1 n. 1 3123).
+[^20]: Accettato nella votazione popolare dell’8 giu. 1997, in vigore dall’8 giu. 1997. Garanzia dell’AF del 10 giu. 1999 (FF 1999 4488 art. 1 n. 2 2157).
+[^21]: Abrogato nella votazione popolare del 28 nov. 1999, con effetto dal 28 nov. 1999. Garanzia dell’AF del 27 set. 2000 (FF 2000 4495 art. 1 n. 1 3123).
 [^22]: Accettato nella votazione popolare del 7 giu. 1998, in vigore dal 7 giu. 1998. Garanzia dell’AF del 10 giu. 1999 (FF 1999 4488 art. 1 n. 2 2157).
-[^23]: Accettato nella votazione popolare del 24 set. 2000, in vigore dal 24 set. 2000. Garanzia dell’AF dell’11 dic. 2001 (FF 2001 5802 art. 1 n. 2 4365).
-[^24]: Accettato nella votazione popolare del 7 giu. 1998, in vigore dal 7 giu. 1998. Garanzia dell’AF del 10 giu. 1999 (FF 1999 4488 art. 1 n. 2 2157).
-[^25]: Accettato nella Landsgemeinde del 24 apr. 1988, in vigore dal 24 apr. 1988. Garanzia dell’AF del 21 giu. 1989 (FF 1989 II 776 art. 1 n. 3 I 457).
+[^23]: Accettato nella votazione popolare del 7 giu. 1998, in vigore dal 7 giu. 1998. Garanzia dell’AF del 10 giu. 1999 (FF 1999 4488 art. 1 n. 2 2157).
+[^24]: Accettato nella votazione popolare del 24 set. 2000, in vigore dal 24 set. 2000. Garanzia dell’AF dell’11 dic. 2001 (FF 2001 5802 art. 1 n. 2 4365).
+[^25]: Accettato nella votazione popolare del 7 giu. 1998, in vigore dal 7 giu. 1998. Garanzia dell’AF del 10 giu. 1999 (FF 1999 4488 art. 1 n. 2 2157).
 [^26]: Accettato nella Landsgemeinde del 24 apr. 1988, in vigore dal 24 apr. 1988. Garanzia dell’AF del 21 giu. 1989 (FF 1989 II 776 art. 1 n. 3 I 457).
-[^27]: Accettato nella votazione popolare del 7 giu. 1998, in vigore dal 7 giu. 1998. Garanzia dell’AF del 10 giu. 1999 (FF 1999 4488 art. 1 n. 2 2157).
-[^28]: Accettato nella votazione popolare del 1° dic. 1996, in vigore dal 1° dic. 1996. Garanzia dell’AF del 4 dic. 1997 (FF 1998 78 art. 1 n. 2, 1997 III 957).
-[^29]: Accettato nella votazione popolare del 28 nov. 1999, in vigore dal 28 nov. 1999. Garanzia dell’AF del 27 set. 2000 (FF 2000 4495 art. 1 n. 1 3123).
+[^27]: Accettato nella Landsgemeinde del 24 apr. 1988, in vigore dal 24 apr. 1988. Garanzia dell’AF del 21 giu. 1989 (FF 1989 II 776 art. 1 n. 3 I 457).
+[^28]: Accettato nella votazione popolare del 7 giu. 1998, in vigore dal 7 giu. 1998. Garanzia dell’AF del 10 giu. 1999 (FF 1999 4488 art. 1 n. 2 2157).
+[^29]: Accettato nella votazione popolare del 1° dic. 1996, in vigore dal 1° dic. 1996. Garanzia dell’AF del 4 dic. 1997 (FF 1998 78 art. 1 n. 2, 1997 III 957).
 [^30]: Accettato nella votazione popolare del 28 nov. 1999, in vigore dal 28 nov. 1999. Garanzia dell’AF del 27 set. 2000 (FF 2000 4495 art. 1 n. 1 3123).
 [^31]: Accettato nella votazione popolare del 28 nov. 1999, in vigore dal 28 nov. 1999. Garanzia dell’AF del 27 set. 2000 (FF 2000 4495 art. 1 n. 1 3123).
-[^32]: Accettato nella votazione popolare del 2 mag. 2010, in vigore dal 2 mag. 2010. Garanzia dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 1, 2010 7007).
-[^33]: Accettato nella votazione popolare del 7 giu. 1998, in vigore dal 7 giu. 1998. Garanzia dell’AF del 10 giu. 1999 (FF 1999 4488 art. 1 n. 2 2157).
-[^34]: Accettato nella votazione popolare del 1° dic. 1996, in vigore dal 1° dic. 1996. Garanzia dell’AF del 4 dic. 1997 (FF 1998 78 art. 1 n. 2, 1997 III 957).
-[^35]: Accettato nella votazione popolare del 7 giu. 1998, in vigore dal 7 giu. 1998. Garanzia dell’AF del 10 giu. 1999 (FF 1999 4488 art. 1 n. 2 2157).
-[^36]: Accettato nella votazione popolare del 24 set. 2000, in vigore dal 24 set. 2000. Garanzia dell’AF dell’11 dic. 2001 (FF 2001 5802 art. 1 n. 2 4365).
-[^37]: Accettato nella votazione popolare del 7 giu. 1998, in vigore dal 7 giu. 1998. Garanzia dell’AF del 10 giu. 1999 (FF 1999 4488 art. 1 n. 2 2157).
-[^38]: Accettato nella votazione popolare dell’8 giu. 1997, in vigore dall’8 giu. 1997. Garanzia dell’AF del 10 giu. 1999 (FF 1999 4488 art. 1 n. 2 2157).
-[^39]: Accettato nella votazione popolare del 7 giu. 1998, in vigore dal 7 giu. 1998. Garanzia dell’AF del 10 giu. 1999 (FF 1999 4488 art. 1 n. 2 2157).
+[^32]: Accettato nella votazione popolare del 28 nov. 1999, in vigore dal 28 nov. 1999. Garanzia dell’AF del 27 set. 2000 (FF 2000 4495 art. 1 n. 1 3123).
+[^33]: Accettato nella votazione popolare del 2 mag. 2010, in vigore dal 2 mag. 2010. Garanzia dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 1, 2010 7007).
+[^34]: Accettato nella votazione popolare del 7 giu. 1998, in vigore dal 7 giu. 1998. Garanzia dell’AF del 10 giu. 1999 (FF 1999 4488 art. 1 n. 2 2157).
+[^35]: Accettato nella votazione popolare del 1° dic. 1996, in vigore dal 1° dic. 1996. Garanzia dell’AF del 4 dic. 1997 (FF 1998 78 art. 1 n. 2, 1997 III 957).
+[^36]: Accettato nella votazione popolare del 7 giu. 1998, in vigore dal 7 giu. 1998. Garanzia dell’AF del 10 giu. 1999 (FF 1999 4488 art. 1 n. 2 2157).
+[^37]: Accettato nella votazione popolare del 24 set. 2000, in vigore dal 24 set. 2000. Garanzia dell’AF dell’11 dic. 2001 (FF 2001 5802 art. 1 n. 2 4365).
+[^38]: Accettato nella votazione popolare del 7 giu. 1998, in vigore dal 7 giu. 1998. Garanzia dell’AF del 10 giu. 1999 (FF 1999 4488 art. 1 n. 2 2157).
+[^39]: Accettato nella votazione popolare dell’8 giu. 1997, in vigore dall’8 giu. 1997. Garanzia dell’AF del 10 giu. 1999 (FF 1999 4488 art. 1 n. 2 2157).
 [^40]: Accettato nella votazione popolare del 7 giu. 1998, in vigore dal 7 giu. 1998. Garanzia dell’AF del 10 giu. 1999 (FF 1999 4488 art. 1 n. 2 2157).
-[^41]: Accettato nella votazione popolare del 1° dic. 1996, in vigore dal 1° dic. 1996. Garanzia dell’AF del 4 dic. 1997 (FF 1998 78 art. 1 n. 2, 1997 III 957).
+[^41]: Accettato nella votazione popolare del 7 giu. 1998, in vigore dal 7 giu. 1998. Garanzia dell’AF del 10 giu. 1999 (FF 1999 4488 art. 1 n. 2 2157).
 [^42]: Accettato nella votazione popolare del 1° dic. 1996, in vigore dal 1° dic. 1996. Garanzia dell’AF del 4 dic. 1997 (FF 1998 78 art. 1 n. 2, 1997 III 957).
 [^43]: Accettato nella votazione popolare del 1° dic. 1996, in vigore dal 1° dic. 1996. Garanzia dell’AF del 4 dic. 1997 (FF 1998 78 art. 1 n. 2, 1997 III 957).
 [^44]: Accettato nella votazione popolare del 1° dic. 1996, in vigore dal 1° dic. 1996. Garanzia dell’AF del 4 dic. 1997 (FF 1998 78 art. 1 n. 2, 1997 III 957).
 [^45]: Accettato nella votazione popolare del 1° dic. 1996, in vigore dal 1° dic. 1996. Garanzia dell’AF del 4 dic. 1997 (FF 1998 78 art. 1 n. 2, 1997 III 957).
-[^46]: Accettato nella votazione popolare del 7 giu. 1998, in vigore dal 7 giu. 1998. Garanzia dell’AF del 10 giu. 1999 (FF 1999 4488 art. 1 n. 2 2157).
-[^47]: Accettato nella votazione popolare del 2 mag. 2010, in vigore dal 2 mag. 2010. Garanzia dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 1, 2010 7007).
+[^46]: Accettato nella votazione popolare del 1° dic. 1996, in vigore dal 1° dic. 1996. Garanzia dell’AF del 4 dic. 1997 (FF 1998 78 art. 1 n. 2, 1997 III 957).
+[^47]: Accettato nella votazione popolare del 7 giu. 1998, in vigore dal 7 giu. 1998. Garanzia dell’AF del 10 giu. 1999 (FF 1999 4488 art. 1 n. 2 2157).
 [^48]: Accettato nella votazione popolare del 2 mag. 2010, in vigore dal 2 mag. 2010. Garanzia dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 1, 2010 7007).
 [^49]: Accettato nella votazione popolare del 2 mag. 2010, in vigore dal 2 mag. 2010. Garanzia dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 1, 2010 7007).
-[^50]: Accettato nella votazione popolare del 1° dic. 1996, in vigore dal 1° dic. 1996. Garanzia dell’AF del 4 dic. 1997 (FF 1998 78 art. 1 n. 2, 1997 III 957).
-[^51]: Accettato nella votazione popolare del 2 mag. 2010, in vigore dal 2 mag. 2010. Garanzia dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 1, 2010 7007).
-[^52]: Accettato nella Landsgemeinde il 26 apr. 1992, in vigore dal 26 apr. 1992. Garanzia dell’AF del 14 dic. 1993 (FF 1993 IV 548 art. 1 n. 4 II 163).
-[^53]: Accettato nella votazione popolare del 7 giu. 1998, in vigore dal 7 giu. 1998. Garanzia dell’AF del 10 giu. 1999 (FF 1999 4488 art. 1 n. 2 2157).
-[^54]: Accettato nella Landsgemeinde del 28 apr. 1974, in vigore dal 28 apr. 1974. Garanzia dell’AF del 12 dic. 1974 (FF 1974 II 1486 art. 1 n. 1 953).
+[^50]: Accettato nella votazione popolare del 2 mag. 2010, in vigore dal 2 mag. 2010. Garanzia dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 1, 2010 7007).
+[^51]: Accettato nella votazione popolare del 1° dic. 1996, in vigore dal 1° dic. 1996. Garanzia dell’AF del 4 dic. 1997 (FF 1998 78 art. 1 n. 2, 1997 III 957).
+[^52]: Accettato nella votazione popolare del 2 mag. 2010, in vigore dal 2 mag. 2010. Garanzia dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 1, 2010 7007).
+[^53]: Accettato nella Landsgemeinde il 26 apr. 1992, in vigore dal 26 apr. 1992. Garanzia dell’AF del 14 dic. 1993 (FF 1993 IV 548 art. 1 n. 4 II 163).
+[^54]: Accettato nella votazione popolare del 7 giu. 1998, in vigore dal 7 giu. 1998. Garanzia dell’AF del 10 giu. 1999 (FF 1999 4488 art. 1 n. 2 2157).
 [^55]: Accettato nella Landsgemeinde del 28 apr. 1974, in vigore dal 28 apr. 1974. Garanzia dell’AF del 12 dic. 1974 (FF 1974 II 1486 art. 1 n. 1 953).
-[^56]: Accettato nella votazione popolare del 7 giu. 1998, in vigore dal 7 giu. 1998. Garanzia dell’AF del 10 giu. 1999 (FF 1999 4488 art. 1 n. 2 2157).
-[^57]: Accettato nella Landsgemeinde del 28 apr. 1974, in vigore dal 28 apr. 1974. Garanzia dell’AF del 12 dic. 1974 (FF 1974 II 1486 art. 1 n. 1 953).
+[^56]: Accettato nella Landsgemeinde del 28 apr. 1974, in vigore dal 28 apr. 1974. Garanzia dell’AF del 12 dic. 1974 (FF 1974 II 1486 art. 1 n. 1 953).
+[^57]: Accettato nella votazione popolare del 7 giu. 1998, in vigore dal 7 giu. 1998. Garanzia dell’AF del 10 giu. 1999 (FF 1999 4488 art. 1 n. 2 2157).
 [^58]: Accettato nella Landsgemeinde del 28 apr. 1974, in vigore dal 28 apr. 1974. Garanzia dell’AF del 12 dic. 1974 (FF 1974 II 1486 art. 1 n. 1 953).
-[^59]: Accettato nella votazione popolare del 1° dic. 1996, in vigore dal 1° dic. 1996. Garanzia dell’AF del 4 dic. 1997 (FF 1998 78 art. 1 n. 2, 1997 III 957).
-[^60]: Accettato nella Landsgemeinde del 28 apr. 1974, in vigore dal 28 apr. 1974. Garanzia dell’AF del 12 dic. 1974 (FF 1974 II 1486 art. 1 n. 1 953).
-[^61]: Abrogato nella Landsgemeinde il 26 apr. 1992, con effetto dal 26 apr. 1992. Garanzia dell’AF del 14 dic. 1993 (FF 1993 IV 548 art. 1 n. 4 II 163).
-[^62]: Accettato nella Landsgemeinde del 28 apr. 1974, in vigore dal 28 apr. 1974. Garanzia dell’AF del 12 dic. 1974 (FF 1974 II 1486 art. 1 n. 1 953).
-[^63]: Accettato nella votazione popolare del 1° dic. 1996, in vigore dal 1° dic. 1996. Garanzia dell’AF del 4 dic. 1997 (FF 1998 78 art. 1 n. 2, 1997 III 957).
-[^64]: Accettato nella Landsgemeinde del 28 apr. 1974, in vigore dal 28 apr. 1974. Garanzia dell’AF del 12 dic. 1974 (FF 1974 II 1486 art. 1 n. 1 953).
-[^65]: Accettato nella votazione popolare del 1° dic. 1996, in vigore dal 1° dic. 1996. Garanzia dell’AF del 4 dic. 1997 (FF 1998 78 art. 1 n. 2, 1997 III 957).
-[^66]: Accettato nella Landsgemeinde del 23 ott. 1994, in vigore dal 24 ott. 1994. Garanzia dell’AF del 14 mar. 1996 (FF 1996 I 1159 art. 1 n. 3, 1995 III 1241).
+[^59]: Accettato nella Landsgemeinde del 28 apr. 1974, in vigore dal 28 apr. 1974. Garanzia dell’AF del 12 dic. 1974 (FF 1974 II 1486 art. 1 n. 1 953).
+[^60]: Accettato nella votazione popolare del 1° dic. 1996, in vigore dal 1° dic. 1996. Garanzia dell’AF del 4 dic. 1997 (FF 1998 78 art. 1 n. 2, 1997 III 957).
+[^61]: Accettato nella Landsgemeinde del 28 apr. 1974, in vigore dal 28 apr. 1974. Garanzia dell’AF del 12 dic. 1974 (FF 1974 II 1486 art. 1 n. 1 953).
+[^62]: Abrogato nella Landsgemeinde il 26 apr. 1992, con effetto dal 26 apr. 1992. Garanzia dell’AF del 14 dic. 1993 (FF 1993 IV 548 art. 1 n. 4 II 163).
+[^63]: Accettato nella Landsgemeinde del 28 apr. 1974, in vigore dal 28 apr. 1974. Garanzia dell’AF del 12 dic. 1974 (FF 1974 II 1486 art. 1 n. 1 953).
+[^64]: Accettato nella votazione popolare del 1° dic. 1996, in vigore dal 1° dic. 1996. Garanzia dell’AF del 4 dic. 1997 (FF 1998 78 art. 1 n. 2, 1997 III 957).
+[^65]: Accettato nella Landsgemeinde del 28 apr. 1974, in vigore dal 28 apr. 1974. Garanzia dell’AF del 12 dic. 1974 (FF 1974 II 1486 art. 1 n. 1 953).
+[^66]: Accettato nella votazione popolare del 1° dic. 1996, in vigore dal 1° dic. 1996. Garanzia dell’AF del 4 dic. 1997 (FF 1998 78 art. 1 n. 2, 1997 III 957).
 [^67]: Accettato nella Landsgemeinde del 23 ott. 1994, in vigore dal 24 ott. 1994. Garanzia dell’AF del 14 mar. 1996 (FF 1996 I 1159 art. 1 n. 3, 1995 III 1241).
 [^68]: Accettato nella Landsgemeinde del 23 ott. 1994, in vigore dal 24 ott. 1994. Garanzia dell’AF del 14 mar. 1996 (FF 1996 I 1159 art. 1 n. 3, 1995 III 1241).
-[^69]: Accettato nella votazione popolare del 1° dic. 1996, in vigore dal 1° dic. 1996. Garanzia dell’AF del 4 dic. 1997 (FF 1998 78 art. 1 n. 2, 1997 III 957).
-[^70]: Abrogati nella votazione popolare del 2 mag. 2010, con effetto dal 2 mag. 2010. Garanzia dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 1, 2010 7007).
-[^71]: Accettato nella votazione popolare del 24 set. 2000, in vigore dal 24 set. 2000. Garanzia dell’AF dell’11 dic. 2001 (FF 2001 5802 art. 1 n. 2 4365).
-[^72]: Accettato nella votazione popolare del 2 mag. 2010, in vigore dal 2 mag. 2010. Garanzia dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 1, 2010 7007).
-[^73]: RS 101
+[^69]: Accettato nella Landsgemeinde del 23 ott. 1994, in vigore dal 24 ott. 1994. Garanzia dell’AF del 14 mar. 1996 (FF 1996 I 1159 art. 1 n. 3, 1995 III 1241).
+[^70]: Accettato nella votazione popolare del 1° dic. 1996, in vigore dal 1° dic. 1996. Garanzia dell’AF del 4 dic. 1997 (FF 1998 78 art. 1 n. 2, 1997 III 957).
+[^71]: Abrogati nella votazione popolare del 2 mag. 2010, con effetto dal 2 mag. 2010. Garanzia dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 1, 2010 7007).
+[^72]: Accettato nella votazione popolare del 24 set. 2000, in vigore dal 24 set. 2000. Garanzia dell’AF dell’11 dic. 2001 (FF 2001 5802 art. 1 n. 2 4365).
+[^73]: Accettato nella votazione popolare del 2 mag. 2010, in vigore dal 2 mag. 2010. Garanzia dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 1, 2010 7007).
+[^74]: RS 101
