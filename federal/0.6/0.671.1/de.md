@@ -4,8 +4,8 @@ sr: "0.671.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/486"
 title: "Multilaterales Übereinkommen vom 24. November 2016 zur Umsetzung steuerabkommensbezogener Massnahmen zur Verhinderung der Gewinnverkürzung und Gewinnverlagerung"
 lang: "de"
-version: "2019-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/486/20191201/de/xml/fedlex-data-admin-ch-eli-cc-2020-486-20191201-de-xml-2.xml"
+version: "2023-03-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/486/20230313/de/xml/fedlex-data-admin-ch-eli-cc-2020-486-20230313-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,9 +13,9 @@ format: "akn"
 
 AS **2020** 2641; BBl **2018** 5389
 
-Übersetzung*[^1]*
+Übersetzung[^1]
 
-Multilaterales**<sup>[^2]</sup>** Übereinkommen <br>zur Umsetzung steuerabkommensbezogener Massnahmen<br>zur Verhinderung der Gewinnverkürzung und Gewinnverlagerung
+Multilaterales<sup>[^2]</sup> Übereinkommen <br>zur Umsetzung steuerabkommensbezogener Massnahmen<br>zur Verhinderung der Gewinnverkürzung und Gewinnverlagerung
 
 Abgeschlossen am 24. November 2016
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 29. August 2019
 
 Für die Schweiz in Kraft getreten am 1. Dezember 2019
 
-(Stand am 1. Dezember 2019)
+(Stand am 13. März 2023)
 
 Die Vertragsparteien dieses Übereinkommens,
 
@@ -124,19 +124,19 @@ Eine Vertragspartei dieses Übereinkommens kann sich vorbehalten:
 
 <sup>1.</sup> Eine Vertragspartei dieses Übereinkommens kann sich für die Anwendung entweder der Absätze 2 und 3 (Option A) oder der Absätze 4 und 5 (Option B) oder der Absätze 6 und 7 (Option C) oder für die Anwendung keiner der genannten Optionen entscheiden. Entscheiden sich die Vertragsstaaten eines unter das Übereinkommen fallenden Steuerabkommens jeweils für unterschiedliche Optionen (oder entscheidet sich ein Vertragsstaat für die Anwendung einer Option und der andere für die Anwendung keiner der Optionen), so gilt die von jedem Vertragsstaat gewählte Option für die in seinem Gebiet ansässigen Personen.
 
-Option A
+### Option A
 
 <sup>2.</sup> Bestimmungen eines unter das Übereinkommen fallenden Steuerabkommens, nach denen anderenfalls Einkünfte oder Vermögen einer in einem Vertragsstaat ansässigen Person in diesem Vertragsstaat von der Steuer befreit würden, um eine Doppelbesteuerung zu beseitigen, gelten nicht, wenn der andere Vertragsstaat die Bestimmungen des unter das Übereinkommen fallenden Steuerabkommens so anwendet, dass diese Einkünfte oder dieses Vermögen von der Steuer befreit sind beziehungsweise ist oder der Satz, mit dem diese Einkünfte oder dieses Vermögen besteuert werden können, begrenzt ist. In letzterem Fall gewährt der erstgenannte Vertragsstaat von der Steuer vom Einkommen oder Vermögen dieser ansässigen Person einen Abzug in Höhe der im anderen Vertragsstaat entrichteten Steuer. Dieser Abzug darf jedoch den Teil der vor Gewährung des Abzugs berechneten Steuer nicht übersteigen, der den Einkünften oder Vermögenswerten zugerechnet werden kann, die im anderen Vertragsstaat besteuert werden können.
 
 <sup>3.</sup> Absatz 2 gilt für ein unter das Übereinkommen fallendes Steuerabkommen, nach dem ein Vertragsstaat anderenfalls die in Absatz 2 beschriebenen Einkünfte oder das dort beschriebene Vermögen von der Steuer befreien müsste.
 
-Option B
+### Option B
 
 <sup>4.</sup> Bestimmungen eines unter das Übereinkommen fallenden Steuerabkommens, nach denen anderenfalls Einkünfte einer in einem Vertragsstaat ansässigen Person in diesem Vertragsstaat von der Steuer befreit würden, um eine Doppelbesteuerung zu beseitigen, weil diese Einkünfte von diesem Vertragsstaat als Dividende betrachtet werden, gelten nicht, wenn diese Einkünfte bei der Ermittlung der steuerpflichtigen Gewinne einer im anderen Vertragsstaat ansässigen Person nach dem Recht dieses anderen Vertragsstaats zu einem Abzug führen. In diesem Fall gewährt der erstgenannte Vertragsstaat von der Steuer vom Einkommen dieser ansässigen Person einen Abzug in Höhe der im anderen Vertragsstaat entrichteten Steuer vom Einkommen. Dieser Abzug darf jedoch den Teil der vor Gewährung des Abzugs berechneten Steuer vom Einkommen nicht übersteigen, der den Einkünften zugerechnet werden kann, die im anderen Vertragsstaat besteuert werden können.
 
 <sup>5.</sup> Absatz 4 gilt für ein unter das Übereinkommen fallendes Steuerabkommen, nach dem ein Vertragsstaat anderenfalls die in Absatz 4 beschriebenen Einkünfte von der Steuer befreien müsste.
 
-Option C
+### Option C
 
 - 6. a)
   Bezieht eine in einem Vertragsstaat ansässige Person Einkünfte oder hat sie Vermögen, die beziehungsweise das nach einem unter das Übereinkommen fallenden Steuerabkommen im anderen Vertragsstaat besteuert werden können beziehungsweise kann (es sei denn, dass nach diesem Abkommen der andere Vertragsstaat die Einkünfte nur besteuern darf, weil es sich auch um Einkünfte einer in diesem anderen Vertragsstaat ansässigen Person handelt), so gewährt der erstgenannte Vertragsstaat:
@@ -206,7 +206,7 @@ In Fällen, in denen sich einige, jedoch nicht alle Vertragsstaaten eines unter 
 - a) durch alle Vertragsstaaten, sofern alle Vertragsstaaten, die sich nicht nach Absatz 6 für die Anwendung der vereinfachten Bestimmung zur Beschränkung von Vergünstigungen entscheiden, einer derartigen Anwendung zustimmen, indem sie sich für die Anwendung dieses Buchstabens entscheiden und dies dem Depositar notifizieren; oder
 - b) ausschliesslich durch die Vertragsstaaten, die sich für die Anwendung der vereinfachten Bestimmung zur Beschränkung von Vergünstigungen entscheiden, sofern alle Vertragsstaaten, die sich nicht nach Absatz 6 für die Anwendung der vereinfachten Bestimmung zur Beschränkung von Vergünstigungen entscheiden, einer derartigen Anwendung zustimmen, indem sie sich für die Anwendung dieses Buchstabens entscheiden und dies dem Depositar notifizieren.
 
-Vereinfachte Bestimmung zur Beschränkung von Vergünstigungen
+### Vereinfachte Bestimmung zur Beschränkung von Vergünstigungen
 
 <sup>8.</sup>
 
@@ -412,7 +412,7 @@ handelt, das Unternehmen so behandelt, als habe es in Bezug auf alle von dieser 
 
 <sup>1.</sup> Eine Vertragspartei dieses Übereinkommens kann sich entscheiden, Absatz 2 (Option A), Absatz 3 (Option B) oder keine der beiden Optionen anzuwenden.
 
-Option A
+### Option A
 
 <sup>2.</sup>
 
@@ -424,7 +424,7 @@ Ungeachtet der Bestimmungen eines unter das Übereinkommen fallenden Steuerabkom
 
 sofern diese Tätigkeit oder im Fall des Buchstabens c die Gesamttätigkeit der festen Geschäftseinrichtung vorbereitender Art ist oder eine Hilfstätigkeit darstellt.
 
-Option B
+### Option B
 
 <sup>3.</sup>
 
@@ -975,13 +975,16 @@ Geschehen zu Paris am 24. November 2016 in englischer und französischer Sprache
 
 *(Es folgen die Unterschriften)*
 
-Geltungsbereich am 8. Juni 2020
+Geltungsbereich am 13. März 2023
 
 Die Schweiz ist durch die Bestimmungen des Multilateralen Übereinkommens zur Umsetzung steuerabkommensbezogener Massnahmen zur Verhinderung der Gewinnverkürzung und Gewinnverlagerung in Bezug auf die folgenden Staaten und Gebiete gebunden, gemäss Artikel 35(7)(b) in Verbindung mit Artikel 35(7)(a)(i) dieses Übereinkommens:
 
 |  | Wirksam ab |
 |---|---|
-| Luxemburg[^19] | 26. Juni 2020[^20] |
+| Island[^19] | 15. Januar 2023[^20] |
+| Litauen | 17. Januar 2021[^21] |
+| Luxemburg | 26. Juni 2020[^22] |
+| Tschechische Republik | 17. Januar 2021[^23] |
 
 # Vorbehalte und Notifikationen der Schweizerischen Eidgenossenschaft
 
@@ -993,30 +996,30 @@ Gestützt auf Artikel 2 Absatz 1 Buchstabe a Ziffer ii des Übereinkommens falle
 
 | Nr. | Titel | Anderer Vertragsstaat | Original/Folgeurkunde(n) | Datum der Unterzeichnung | Datum des Inkrafttretens |
 |---|---|---|---|---|---|
-| 1 | Convention entre la Confédération suisse et la République d’Afrique du Sud en vue d’éviter les doubles impositions en matière d’impôts sur le revenu (**Originaltext**) *Abkommen zwischen der Schweize**rischen Eidgenossenschaft und der Republik Südafrika zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen* (**Übersetzung**)[^21] | Südafrika | Original | 08.05.2007 | 27.01.2009 |
-| 2 | Convention entre la Confédération suisse et la République argentine en vue d’éviter les doubles impositions en matière d’impôts sur le revenu et sur la fortune (**Originaltext**) *Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Republik Argentinien zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen* (**Übersetzung**)[^22] | Argentinien | Original | 20.03.2014 | 27.11.2015 |
-| 3 | Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen (**Originaltext**)[^23] | Österreich | Original | 30.01.1974 | 04.12.1974 |
+| 1 | Convention entre la Confédération suisse et la République d’Afrique du Sud en vue d’éviter les doubles impositions en matière d’impôts sur le revenu (**Originaltext**) *Abkommen zwischen der Schweize**rischen Eidgenossenschaft und der Republik Südafrika zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen* (**Übersetzung**)[^24] | Südafrika | Original | 08.05.2007 | 27.01.2009 |
+| 2 | Convention entre la Confédération suisse et la République argentine en vue d’éviter les doubles impositions en matière d’impôts sur le revenu et sur la fortune (**Originaltext**) *Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Republik Argentinien zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen* (**Übersetzung**)[^25] | Argentinien | Original | 20.03.2014 | 27.11.2015 |
+| 3 | Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen (**Originaltext**)[^26] | Österreich | Original | 30.01.1974 | 04.12.1974 |
 |  |  |  | Folgeurk. (a) | 18.01.1994 | 01.05.1995 |
 |  |  |  | Folgeurk. (b) | 20.07.2000 | 13.09.2001 |
 |  |  |  | Folgeurk. (c) | 21.03.2006 | 02.02.2007 |
 |  |  |  | Folgeurk. (d) (inkl. Notenaustausch vom 03.09.2009) | 03.09.2009 | 01.03.2011 |
 |  |  |  | Folgeurk. (e) | 04.06.2012 | 14.11.2012 |
-| 4 | Convention entre la Confédération suisse et la République du Chili en vue d’éviter les doubles impositions en matière d’impôts sur le revenu et sur la fortune (**Originaltext**) *Abkommen zwischen der Schweize**rischen Eidgenossenschaft und der Republik Chile zur Vermei**dung der Doppelbesteuerung auf dem Gebiet der Steuern vom Ein**kommen und vom Vermögen* (**Übersetzung**)[^24] | Chile | Original | 02.04.2008 | 05.05.2010 |
-| 5 | Abkommen zwischen der Schweizerischen Eidgenossenschaft und Island zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen (**Originaltext**)[^25] | Island | Original | 10.07.2014 | 06.11.2015 |
-| 6 | Convenzione tra la Confederazione Svizzera e la Repubblica Italiana per evitare le doppie imposizioni e per regolare talune altre questioni in materia di imposte sul reddito e sul patrimonio (**Originaltext**) *Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Italieni**schen Republik zur Vermeidung der Doppelbesteuerung und zur Regelung einiger anderer Fragen auf dem Gebiete der Steuern vom Einkommen und vom Vermögen* (**Übersetzung**)[^26] | Italien | Original | 09.03.1976 | 27.03.1979 |
+| 4 | Convention entre la Confédération suisse et la République du Chili en vue d’éviter les doubles impositions en matière d’impôts sur le revenu et sur la fortune (**Originaltext**) *Abkommen zwischen der Schweize**rischen Eidgenossenschaft und der Republik Chile zur Vermei**dung der Doppelbesteuerung auf dem Gebiet der Steuern vom Ein**kommen und vom Vermögen* (**Übersetzung**)[^27] | Chile | Original | 02.04.2008 | 05.05.2010 |
+| 5 | Abkommen zwischen der Schweizerischen Eidgenossenschaft und Island zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen (**Originaltext**)[^28] | Island | Original | 10.07.2014 | 06.11.2015 |
+| 6 | Convenzione tra la Confederazione Svizzera e la Repubblica Italiana per evitare le doppie imposizioni e per regolare talune altre questioni in materia di imposte sul reddito e sul patrimonio (**Originaltext**) *Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Italieni**schen Republik zur Vermeidung der Doppelbesteuerung und zur Regelung einiger anderer Fragen auf dem Gebiete der Steuern vom Einkommen und vom Vermögen* (**Übersetzung**)[^29] | Italien | Original | 09.03.1976 | 27.03.1979 |
 |  |  |  | Folgeurk. (a) | 28.04.1978 | 27.03.1979 |
 |  |  |  | Folgeurk. (b) | 23.02.2015 | 13.07.2016 |
-| 7 | Abkommen zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Litauen zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen (**Originaltext**)[^27] | Litauen | Original | 27.05.2002 | 18.12.2002 |
-| 8 | Convention entre la Confédération suisse et le Grand-Duché de Luxembourg en vue d’éviter les doubles impositions en matière d’impôts sur le revenu et sur la fortune (**Originaltext**) *Abkommen zwischen der Schweizerischen Eidgenossenschaft und dem Grossherzogtum von Luxemburg zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen*(**Übersetzung**)[^28] | Luxemburg | Original | 21.01.1993 | 19.02.1994 |
+| 7 | Abkommen zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Litauen zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen (**Originaltext**)[^30] | Litauen | Original | 27.05.2002 | 18.12.2002 |
+| 8 | Convention entre la Confédération suisse et le Grand-Duché de Luxembourg en vue d’éviter les doubles impositions en matière d’impôts sur le revenu et sur la fortune (**Originaltext**) *Abkommen zwischen der Schweizerischen Eidgenossenschaft und dem Grossherzogtum von Luxemburg zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen*(**Übersetzung**)[^31] | Luxemburg | Original | 21.01.1993 | 19.02.1994 |
 |  |  |  | Folgeurk. (a) | 25.08.2009 | 19.11.2010 |
 |  |  |  | Folgeurk. (b) | 11.07.2012 | 11.07.2013 |
-| 9 | Convention entre le Conseil fédéral suisse et le Gouvernement des Etats-Unis du Mexique en vue d’éviter les doubles impositions en matière d’impôts sur le revenu (**Originaltext**) *Abkommen zwischen dem Schweizerischen Bun**desrat und der Regierung der Ver**einigten Staaten von Mexiko zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen* (**Übersetzung**)[^29] | Mexiko | Original | 03.08.1993 | 08.09.1994 |
+| 9 | Convention entre le Conseil fédéral suisse et le Gouvernement des Etats-Unis du Mexique en vue d’éviter les doubles impositions en matière d’impôts sur le revenu (**Originaltext**) *Abkommen zwischen dem Schweizerischen Bun**desrat und der Regierung der Ver**einigten Staaten von Mexiko zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen* (**Übersetzung**)[^32] | Mexiko | Original | 03.08.1993 | 08.09.1994 |
 |  |  |  | Folgeurk. (a) | 18.09.2009 | 23.12.2010 |
-| 10 | Convention entre la Suisse et le Portugal en vue d’éviter les doubles impositions en matière d’impôts sur le revenu et sur la fortune (**Originaltext**) *Abkommen zwischen der Schweiz und Portugal zur Vermeidung der Doppel**besteuerung auf dem Gebiete der Steuern vom Ein**kommen und vom Vermögen* (**Übersetzung**)[^30] | Portugal | Original | 26.09.1974 | 17.12.1975 |
+| 10 | Convention entre la Suisse et le Portugal en vue d’éviter les doubles impositions en matière d’impôts sur le revenu et sur la fortune (**Originaltext**) *Abkommen zwischen der Schweiz und Portugal zur Vermeidung der Doppel**besteuerung auf dem Gebiete der Steuern vom Ein**kommen und vom Vermögen* (**Übersetzung**)[^33] | Portugal | Original | 26.09.1974 | 17.12.1975 |
 |  |  |  | Folgeurk. (a) | 25.06.2012 | 21.10.2013 |
-| 11 | Abkommen zwischen dem Schweizerischen Bundesrat und der Regierung der Tschechischen Republik zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen (**Originaltext**)[^31] | Tschechien | Original | 04.12.1995 | 23.10.1996 |
+| 11 | Abkommen zwischen dem Schweizerischen Bundesrat und der Regierung der Tschechischen Republik zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen (**Originaltext**)[^34] | Tschechien | Original | 04.12.1995 | 23.10.1996 |
 |  |  |  | Folgeurk. (a) | 11.09.2012 | 11.10.2013 |
-| 12 | Convention entre la Confédération suisse et la République de Turquie en vue d’éviter les doubles impositions en matière d’impôts sur le revenu (**Originaltext**) *Abkommen zwischen der Schweizerischen Eidgenossen**schaft und der Republik Türkei zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen* (**Übersetzung**)[^32] | Türkei | Original | 18.06.2010 | 08.02.2012 |
+| 12 | Convention entre la Confédération suisse et la République de Turquie en vue d’éviter les doubles impositions en matière d’impôts sur le revenu (**Originaltext**) *Abkommen zwischen der Schweizerischen Eidgenossen**schaft und der Republik Türkei zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen* (**Übersetzung**)[^35] | Türkei | Original | 18.06.2010 | 08.02.2012 |
 
 ## Zu Art. 3Transparente Rechtsträger
 
@@ -1319,16 +1322,19 @@ zu ersetzen durch Bezugnahmen auf den «30. Tag, nachdem die letzte der Notifika
 [^17]: DE und AT hier und im Folgenden: im Abzugsweg
 [^18]: Anm. d. Übers.: im Fall von Gebieten oder Hoheitsgebieten hier und im Folgenden: internen Verfahren
 [^19]: Das Wirksamwerden unterliegt einem Aktivierungsverfahren. Das erwähnte Datum ist dasjenige des ersten Wirksamwerdens zwischen der Schweiz und diesem Vertragsstaat, bzw. Hoheitsgebiet.
-[^20]: Siehe die Verständigungsvereinbarung vom 12. Mai 2020 zwischen der zuständigen Behörde der Schweizerischen Eidgenossenschaft und der zuständigen Behörde des Grossherzogtums von Luxemburg (AS 2020 2715).
-[^21]: SR 0.672.911.82
-[^22]: SR 0.672.915.41
-[^23]: SR 0.672.916.31
-[^24]: SR 0.672.924.51
-[^25]: SR 0.672.944.51
-[^26]: SR 0.672.945.41
-[^27]: SR 0.672.951.61
-[^28]: SR 0.672.951.81
-[^29]: SR 0.672.956.31
-[^30]: SR 0.672.965.41
-[^31]: SR 0.672.974.31
-[^32]: SR 0.672.976.31
+[^20]: Siehe die Verständigungsvereinbarung vom 15. Dezember 2022 zwischen der zuständigen Behörde der Schweizerischen Eidgenossenschaft und der zuständigen Behörde (AS 2023 110).
+[^21]: Siehe die Verständigungsvereinbarung vom 16. November 2020 zwischen der zuständigen Behörde der Schweizerischen Eidgenossenschaft und der zuständigen Behörde der Republik Litauen (AS 2021 28).
+[^22]: Siehe die Verständigungsvereinbarung vom 12. Mai 2020 zwischen der zuständigen Behörde der Schweizerischen Eidgenossenschaft und der zuständigen Behörde des Grossherzogtums von Luxemburg (AS 2020 2715).
+[^23]: Siehe die Verständigungsvereinbarung vom 24. November 2020 zwischen der zuständigen Behörde der Schweizerischen Eidgenossenschaft und der zuständigen Behörde der Tschechischen Republik (AS 2021 29).
+[^24]: SR 0.672.911.82
+[^25]: SR 0.672.915.41
+[^26]: SR 0.672.916.31
+[^27]: SR 0.672.924.51
+[^28]: SR 0.672.944.51
+[^29]: SR 0.672.945.41
+[^30]: SR 0.672.951.61
+[^31]: SR 0.672.951.81
+[^32]: SR 0.672.956.31
+[^33]: SR 0.672.965.41
+[^34]: SR 0.672.974.31
+[^35]: SR 0.672.976.31
