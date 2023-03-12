@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "111"
 title: "Verfassung des Kantons Nidwalden"
 lang: "de"
-version: "2010-05-02"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/111/versions/608/show_as_json"
+version: "2023-03-13"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/111/versions/1270/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13358"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verfassung<br>des Kantons Nidwalden
 
-vom 10.10.1965 (Stand 02.05.2010)
+vom 10.10.1965 (Stand 13.03.2023)
 
 IM NAMEN GOTTES DES ALLMÄCHTIGEN
 
@@ -159,6 +159,12 @@ in der Absicht, Freiheit und Recht zu schützen, die Wohlfahrt aller zu fördern
 <sup>1</sup> Der Kanton schützt die natürlichen Reichtümer des Landes.
 
 <sup>2</sup> Er fördert insbesondere die Massnahmen zur Reinerhaltung der Gewässer und der Luft, zur Erhaltung und Bewirtschaftung der Waldungen, zum Schutz der Bergwelt sowie die Bestrebungen der Landes- und Ortsplanung.
+
+###### Art. 21a \* Klimaschutz
+
+<sup>1</sup> Kanton und Gemeinden setzen sich für die Begrenzung des Klimawandels und dessen Auswirkungen ein; sie berücksichtigen dabei die Ziele des Bundes und der für die Schweiz verbindlichen internationalen Abkommen und richten ihre Massnahmen unter anderem darauf aus, die Treibhausgasemissionen bis zur Treibhausgasneutralität zu vermindern.
+
+<sup>2</sup> Sie können die Entwicklung und Anwendung von Technologien, Materialien und Prozessen fördern, die zum Klimaschutz und zur Anpassung an den Klimawandel beitragen.
 
 ###### Art. 22 Heimatschutz
 
@@ -955,6 +961,7 @@ A 1965, 1083
 | 02.05.2010 | 02.05.2010 | Art. 99 | aufgehoben | A 2009, 2232, A 2010, 826 |
 | 02.05.2010 | 02.05.2010 | Art. 100 | aufgehoben | A 2009, 2232, A 2010, 826 |
 | 02.05.2010 | 02.05.2010 | Art. 106 | totalrevidiert | A 2009, 2232, A 2010, 826 |
+| 12.03.2023 | 13.03.2023 | Art. 21a | eingefügt | 2023-014 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -968,6 +975,7 @@ A 1965, 1083
 | Art. 8 | 22.09.1996 | 22.09.1996 | totalrevidiert | A 1996, 874, 1818 |
 | Art. 9 | 22.09.1996 | 22.09.1996 | aufgehoben | A 1996, 874, 1818 |
 | Art. 13 | 01.12.1996 | 01.12.1996 | totalrevidiert | A 1996, 889, 2293 |
+| Art. 21a | 12.03.2023 | 13.03.2023 | eingefügt | 2023-014 |
 | Art. 33 | 30.04.1972 | 30.04.1972 | totalrevidiert | A 1972, 724 |
 | Art. 41 Abs. 2 | 01.12.1996 | 01.12.1996 | geändert | A 1996, 889, 2293 |
 | Art. 41 Abs. 5 | 02.05.2010 | 02.05.2010 | geändert | A 2009, 2232, A 2010, 826 |
