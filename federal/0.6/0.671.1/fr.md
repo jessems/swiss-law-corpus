@@ -4,8 +4,8 @@ sr: "0.671.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/486"
 title: "Convention multilatérale pour la mise en uvre des mesures relatives aux conventions fiscales pour prévenir l'érosion de la base d'imposition et le transfert de bénéfices"
 lang: "fr"
-version: "2019-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/486/20191201/fr/xml/fedlex-data-admin-ch-eli-cc-2020-486-20191201-fr-xml-2.xml"
+version: "2023-03-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/486/20230313/fr/xml/fedlex-data-admin-ch-eli-cc-2020-486-20230313-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 29 août 2019
 
 Entrée en vigueur pour la Suisse le 1<sup>er</sup> décembre 2019
 
-(Etat le 1<sup>er</sup> décembre 2019)
+(État le 13 mars 2023)
 
 Les Parties à la présente Convention,
 
@@ -124,19 +124,19 @@ Une Partie peut se réserver le droit:
 
 <sup>1.</sup> Une Partie peut choisir d’appliquer les par. 2 et 3 (Option A), les par. 4 et 5 (Option B) ou les par. 6 et 7 (Option C), ou peut choisir de n’appliquer aucune de ces options. Lorsque chaque Juridiction contractante ayant conclu une Convention fiscale couverte choisit une option différente (ou lorsqu’une Juridiction contractante choisit d’appliquer une option et l’autre décide de n’en appliquer aucune), l’option choisie par chaque Juridiction contractante s’applique à ses propres résidents.
 
-Option A
+*Option A*
 
 <sup>2.</sup> Les dispositions d’une Convention fiscale couverte qui auraient pour effet d’exempter d’impôt le revenu ou la fortune d’un résident d’une Juridiction contractante dans cette Juridiction contractante aux fins d’éliminer la double imposition, ne s’appliquent pas lorsque l’autre Juridiction contractante applique les dispositions de la Convention fiscale couverte pour exempter d’impôt ce revenu ou cette fortune ou pour limiter le taux auquel ce revenu ou cette fortune est imposé. Dans ce dernier cas, la première Juridiction contractante accorde sur l’impôt qu’elle perçoit sur le revenu ou la fortune de ce résident une déduction d’un montant égal à l’impôt payé dans cette autre Juridiction contractante. Cette déduction ne peut toutefois excéder la fraction de l’impôt, calculé avant déduction, correspondant aux éléments de revenu ou de fortune imposables dans cette autre Juridiction contractante.
 
 <sup>3.</sup> Le par. 2 s’applique à une Convention fiscale couverte qui exigerait par ailleurs d’une Juridiction contractante qu’elle exempte d’impôt le revenu ou la fortune décrit dans ce paragraphe.
 
-Option B
+*Option B*
 
 <sup>4.</sup> Les dispositions d’une Convention fiscale couverte qui auraient pour effet d’exempter d’impôt dans une Juridiction contractante un revenu d’un résident de cette Juridiction contractante aux fins d’éliminer la double imposition du fait que ce revenu est considéré comme un dividende par cette Juridiction contractante ne s’appliquent pas lorsque ce revenu donne lieu à une déduction pour la détermination des bénéfices imposables d’un résident de l’autre Juridiction contractante en vertu de la législation de cette autre Juridiction contractante. En pareil cas, la première Juridiction contractante accorde sur l’impôt qu’elle perçoit sur le revenu de ce résident une déduction d’un montant égal à l’impôt payé sur le revenu en cause dans cette autre Juridiction contractante. Cette déduction ne peut toutefois excéder la fraction de l’impôt sur le revenu, calculé avant déduction, correspondant à ce revenu imposable dans cette autre Juridiction contractante.
 
 <sup>5.</sup> Le par. 4 s’applique à une Convention fiscale couverte qui exigerait par ailleurs d’une Juridiction contractante qu’elle exempte d’impôt le revenu décrit dans ce paragraphe.
 
-Option C
+*Option C*
 
 - 6. a)
   Lorsqu’un résident d’une Juridiction contractante reçoit des revenus ou possède de la fortune qui sont imposables dans l’autre Juridiction contractante conformément aux dispositions d’une Convention fiscale couverte (sauf dans la mesure où ces dispositions permettent l’imposition par cette autre Juridiction contractante uniquement parce que le revenu est également un revenu reçu par un résident de cette autre Juridiction contractante), la première Juridiction contractante accorde:
@@ -206,7 +206,7 @@ Dans les cas où seulement certaines Juridictions contractantes qui ont conclu u
 - a) par toutes les Juridictions contractantes, si toutes les Juridictions contractantes qui ne choisissent pas d’appliquer la règle simplifiée de limitation des avantages en vertu du par. 6, acceptent cette application en optant pour le présent alinéa et le notifient au Dépositaire, ou
 - b) par les seules Juridictions contractantes qui choisissent d’appliquer la règle simplifiée de limitation des avantages, à condition que l’ensemble des Juridictions contractantes qui ne choisissent pas d’appliquer la règle simplifiée de limitation des avantages en vertu du par. 6, acceptent cette application en optant pour le présent alinéa et le notifient au Dépositaire.
 
-Règle simplifiée de limitation des avantages
+*Règle simplifiée de limitation des avantages*
 
 <sup>8.</sup>
 
@@ -412,7 +412,7 @@ cette entreprise est considérée comme ayant un établissement stable dans cett
 
 <sup>1.</sup> Une Partie peut choisir d’appliquer le par. 2 (Option A) ou le par. 3 (Option B) ou de n’appliquer aucune de ces options.
 
-Option A
+*Option A*
 
 <sup>2.</sup>
 
@@ -424,7 +424,7 @@ Nonobstant les dispositions d’une Convention fiscale couverte qui définissent
 
 à condition que l’activité concernée ou, dans le cas de l’al. c), l’activité d’ensemble de l’installation fixe d’affaires, revête un caractère préparatoire ou auxiliaire.
 
-Option B
+*Option B*
 
 <sup>3.</sup>
 
@@ -975,13 +975,16 @@ Fait à Paris, le 24<sup>ème</sup> jour de novembre 2016, en anglais et frança
 
 *(Suivent les signatures)*
 
-Champ d’application le 8 juin 2020
+Champ d’application le 13 mars 2023
 
 La Suisse est liée par les dispositions de la Convention multilatérale pour la mise en œuvre des mesures relatives aux Conventions fiscales pour prévenir l’érosion de la base d’imposition et le transfert de bénéfices à l’égard des États et territoires suivants en vertu de l’article 35(7)(b) en relation avec l’article 35(7)(a)(i) de cette convention:
 
 |  | Effectif dès le |
 |---|---|
-| Luxembourg[^3] | 26 juin 2020[^4] |
+| Islande[^3] | 15 janvier 2023[^4] |
+| Lituanie | 17 janvier 2021[^5] |
+| Luxembourg | 26 juin 2020[^6] |
+| République tchèque | 17 janvier 2021[^7] |
 
 # Réserves et notifications de la Confédération suisse
 
@@ -993,30 +996,30 @@ En vertu de l’art. 2, par. 1, let. a, ch. ii, de la convention, la Confédéra
 
 | N° | Titre | Autre Juridiction contractante | Original/Instrument(s) subséquent(s) | Date de signature | Date d’entrée en vigueur |
 |---|---|---|---|---|---|
-| 1 | Convention entre la Confédération suisse et la République d’Afrique du Sud en vue d’éviter les doubles impositions en matière d’impôts sur le revenu (**Texte original**)[^5] | Afrique du Sud | Original | 08.05.2007 | 27.01.2009 |
-| 2 | Convention entre la Confédération suisse et la République argentine en vue d’éviter les doubles impositions en matière d’impôts sur le revenu et sur la fortune (**Texte original**)[^6] | Argentine | Original | 20.03.2014 | 27.11.2015 |
-| 3 | Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen (**Texte original**) *Convention entre la Confédération suisse et la République d’Autriche en vue d’éviter les doubles impositions en matière d’impôts sur le revenu et sur la fortune* (**Traduction**)[^7] | Autriche | Original | 30.01.1974 | 04.12.1974 |
+| 1 | Convention entre la Confédération suisse et la République d’Afrique du Sud en vue d’éviter les doubles impositions en matière d’impôts sur le revenu (**Texte original**)[^8] | Afrique du Sud | Original | 08.05.2007 | 27.01.2009 |
+| 2 | Convention entre la Confédération suisse et la République argentine en vue d’éviter les doubles impositions en matière d’impôts sur le revenu et sur la fortune (**Texte original**)[^9] | Argentine | Original | 20.03.2014 | 27.11.2015 |
+| 3 | Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen (**Texte original**) *Convention entre la Confédération suisse et la République d’Autriche en vue d’éviter les doubles impositions en matière d’impôts sur le revenu et sur la fortune* (**Traduction**)[^10] | Autriche | Original | 30.01.1974 | 04.12.1974 |
 |  |  |  | Instrument subséquent (a) | 18.01.1994 | 01.05.1995 |
 |  |  |  | Instrument subséquent (b) | 20.07.2000 | 13.09.2001 |
 |  |  |  | Instrument subséquent (c) | 21.03.2006 | 02.02.2007 |
 |  |  |  | Instrument subséquent (d) (y compris l’échange de notes du 03.09.2009) | 03.09.2009 | 01.03.2011 |
 |  |  |  | Instrument subséquent (e) | 04.06.2012 | 14.11.2012 |
-| 4 | Convention entre la Confédération suisse et la République du Chili en vue d’éviter les doubles impositions en matière d’impôts sur le revenu et sur la fortune (**Texte orignal**)[^8] | Chili | Original | 02.04.2008 | 05.05.2010 |
-| 5 | Abkommen zwischen der Schweizerischen Eidgenossenschaft und Island zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen (**Texte original**) *Convention entre la Confédération suisse et l’Islande en vue d’éviter les doubles impositions en matière d’impôts sur le revenu et sur la fortune* (**Traduction**)[^9] | Islande | Original | 10.07.2014 | 06.11.2015 |
-| 6 | Convenzione tra la Confederazione Svizzera e la Repubblica Italiana per evitare le doppie imposizioni e per regolare talune altre questioni in materia di imposte sul reddito e sul patrimonio (**Texte original**) *Convention entre la Confédération suisse et la République italienne en vue d’éviter les doubles impositions et de régler certaines autres questions en matière d’impôts sur le revenu et sur la fortune* (**Traduction**)[^10] | Italie | Original | 09.03.1976 | 27.03.1979 |
+| 4 | Convention entre la Confédération suisse et la République du Chili en vue d’éviter les doubles impositions en matière d’impôts sur le revenu et sur la fortune (**Texte orignal**)[^11] | Chili | Original | 02.04.2008 | 05.05.2010 |
+| 5 | Abkommen zwischen der Schweizerischen Eidgenossenschaft und Island zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen (**Texte original**) *Convention entre la Confédération suisse et l’Islande en vue d’éviter les doubles impositions en matière d’impôts sur le revenu et sur la fortune* (**Traduction**)[^12] | Islande | Original | 10.07.2014 | 06.11.2015 |
+| 6 | Convenzione tra la Confederazione Svizzera e la Repubblica Italiana per evitare le doppie imposizioni e per regolare talune altre questioni in materia di imposte sul reddito e sul patrimonio (**Texte original**) *Convention entre la Confédération suisse et la République italienne en vue d’éviter les doubles impositions et de régler certaines autres questions en matière d’impôts sur le revenu et sur la fortune* (**Traduction**)[^13] | Italie | Original | 09.03.1976 | 27.03.1979 |
 |  |  |  | Instrument subséquent (a) | 28.04.1978 | 27.03.1979 |
 |  |  |  | Instrument subséquent (b) | 23.02.2015 | 13.07.2016 |
-| 7 | Abkommen zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Litauen zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen (**Texte original**) *Convention entre le Conseil fédéral suisse et le Gouvernement de la République de Lituanie en vue d’éviter les doubles impositions en matière d’impôts sur le revenu et sur la fortune* <br>(**Traduction**)[^11] | Lituanie | Original | 27.05.2002 | 18.12.2002 |
-| 8 | Convention entre la Confédération suisse et le Grand-Duché de Luxembourg en vue d’éviter les doubles impositions en matière d’impôts sur le revenu et sur la fortune (**Texte original**)[^12] | Luxembourg | Original | 21.01.1993 | 19.02.1994 |
+| 7 | Abkommen zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Litauen zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen (**Texte original**) *Convention entre le Conseil fédéral suisse et le Gouvernement de la République de Lituanie en vue d’éviter les doubles impositions en matière d’impôts sur le revenu et sur la fortune* <br>(**Traduction**)[^14] | Lituanie | Original | 27.05.2002 | 18.12.2002 |
+| 8 | Convention entre la Confédération suisse et le Grand-Duché de Luxembourg en vue d’éviter les doubles impositions en matière d’impôts sur le revenu et sur la fortune (**Texte original**)[^15] | Luxembourg | Original | 21.01.1993 | 19.02.1994 |
 |  |  |  | Instrument subséquent (a) | 25.08.2009 | 19.11.2010 |
 |  |  |  | Instrument subséquent (b) | 11.07.2012 | 11.07.2013 |
-| 9 | Convention entre le Conseil fédéral suisse et le Gouvernement des États-Unis du Mexique en vue d’éviter les doubles impositions en matière d’impôts sur le revenu (**Texte original**)[^13] | Mexique | Original | 03.08.1993 | 08.09.1994 |
+| 9 | Convention entre le Conseil fédéral suisse et le Gouvernement des États-Unis du Mexique en vue d’éviter les doubles impositions en matière d’impôts sur le revenu (**Texte original**)[^16] | Mexique | Original | 03.08.1993 | 08.09.1994 |
 |  |  |  | Instrument subséquent (a) | 18.09.2009 | 23.12.2010 |
-| 10 | Convention entre la Suisse et le Portugal en vue d’éviter les doubles impositions en matière d’impôts sur le revenu et sur la fortune (**Texte original**)[^14] | Portugal | Original | 26.09.1974 | 17.12.1975 |
+| 10 | Convention entre la Suisse et le Portugal en vue d’éviter les doubles impositions en matière d’impôts sur le revenu et sur la fortune (**Texte original**)[^17] | Portugal | Original | 26.09.1974 | 17.12.1975 |
 |  |  |  | Instrument subséquent (a) | 25.06.2012 | 21.10.2013 |
-| 11 | Abkommen zwischen dem Schweizerischen Bundesrat und der Regierung der Tschechischen Republik zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen (**Texte original**) *Convention entre le Conseil fédéral suisse et le Gouvernement de la République tchèque en vue d’éviter les doubles impositions en matière d’impôts sur le revenu et sur la fortune* (**Traduction**)[^15] | Tchéquie | Original | 04.12.1995 | 23.10.1996 |
+| 11 | Abkommen zwischen dem Schweizerischen Bundesrat und der Regierung der Tschechischen Republik zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen (**Texte original**) *Convention entre le Conseil fédéral suisse et le Gouvernement de la République tchèque en vue d’éviter les doubles impositions en matière d’impôts sur le revenu et sur la fortune* (**Traduction**)[^18] | Tchéquie | Original | 04.12.1995 | 23.10.1996 |
 |  |  |  | Instrument subséquent (a) | 11.09.2012 | 11.10.2013 |
-| 12 | Convention entre la Confédération suisse et la République de Turquie en vue d’éviter les doubles impositions en matière d’impôts sur le revenu (**Texte original**)[^16] | Turquie | Original | 18.06.2010 | 08.02.2012 |
+| 12 | Convention entre la Confédération suisse et la République de Turquie en vue d’éviter les doubles impositions en matière d’impôts sur le revenu (**Texte original**)[^19] | Turquie | Original | 18.06.2010 | 08.02.2012 |
 
 ## Ad art. 3Entités transparentes
 
@@ -1302,17 +1305,20 @@ par «30 jours après la date de réception par le Dépositaire de la dernière 
 
 [^1]: RO 2020 2625
 [^2]: * Certaines juridictions traduisent le terme anglais «tax avoidance» par «évitement fiscal».
-[^3]: La prise d’effet est soumise à une procédure d’activation. La date mentionnée est celle de la première prise d’effet entre la Suisse et cet Etat partie ou ce territoire.
-[^4]: Voir l’Accord amiable du 12 mai 2020 entre l’autorité compétente de la Confédération suisse et l’autorité compétente du Grand-Duché de Luxembourg (RO 2020 2715).
-[^5]: RS 0.672.911.82
-[^6]: RS 0.672.915.41
-[^7]: RS 0.672.916.31
-[^8]: RS 0.672.924.51
-[^9]: RS 0.672.944.51
-[^10]: RS 0.672.945.41
-[^11]: RS 0.672.951.61
-[^12]: RS 0.672. 951.81
-[^13]: RS 0.672.956.31
-[^14]: RS 0.672.965.41
-[^15]: RS 0.672.974.31
-[^16]: RS 0.672.976.31
+[^3]: La prise d’effet est soumise à une procédure d’activation. La date mentionnée est celle de la première prise d’effet entre la Suisse et cet État partie ou ce territoire.
+[^4]: Voir l’Accord amiable du 15 décembre 2022 entre l’autorité compétente de la Confédération suisse et l’autorité compétente de l’Islande (RO 2023 110).
+[^5]: Voir l’Accord amiable du 16 novembre 2020 entre l’autorité compétente de la Confédération suisse et l’autorité compétente de la République de Lituanie (RO 2021 28).
+[^6]: Voir l’Accord amiable du 12 mai 2020 entre l’autorité compétente de la Confédération suisse et l’autorité compétente du Grand-Duché de Luxembourg (RO 2020 2715).
+[^7]: Voir l’Accord amiable du 24 novembre 2020 entre l’autorité compétente de la Confédération suisse et l’autorité compétente de la République tchèque (RO 2021 29).
+[^8]: RS 0.672.911.82
+[^9]: RS 0.672.915.41
+[^10]: RS 0.672.916.31
+[^11]: RS 0.672.924.51
+[^12]: RS 0.672.944.51
+[^13]: RS 0.672.945.41
+[^14]: RS 0.672.951.61
+[^15]: RS 0.672. 951.81
+[^16]: RS 0.672.956.31
+[^17]: RS 0.672.965.41
+[^18]: RS 0.672.974.31
+[^19]: RS 0.672.976.31
