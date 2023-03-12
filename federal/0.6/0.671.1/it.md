@@ -4,8 +4,8 @@ sr: "0.671.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/486"
 title: "Convenzione multilaterale per l'attuazione di misure relative alle convenzioni fiscali finalizzate a prevenire l'erosione della base imponibile e il trasferimento degli utili"
 lang: "it"
-version: "2019-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/486/20191201/it/xml/fedlex-data-admin-ch-eli-cc-2020-486-20191201-it-xml-2.xml"
+version: "2023-03-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/486/20230313/it/xml/fedlex-data-admin-ch-eli-cc-2020-486-20230313-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,25 +13,19 @@ format: "akn"
 
 RU **2020** 2641; FF **2018** 4513
 
-Traduzione*[^1]*
+Traduzione
 
-Convenzione multilaterale<br>per l’attuazione di misure relative alle convenzioni fiscali finalizzate a prevenire l’erosione della base imponibile<br>e il trasferimento degli utili**<sup>[^2]</sup>**
+Convenzione multilaterale<br>per l’attuazione di misure relative alle convenzioni fiscali finalizzate a prevenire l’erosione della base imponibile<br>e il trasferimento degli utili<sup>[^1]</sup>
 
-Conclusa il 24 novembre 2016
+Conclusa il 24 novembre 2016<br>Approvata dall’Assemblea federale il 22 marzo 2019[^2]<br>Strumento di ratifica depositato dalla Svizzera il 29 agosto 2019<br>Entrata in vigore per la Svizzera il 1° dicembre 2019
 
-Approvata dall’Assemblea federale il 22 marzo 2019[^3]
-
-Strumento di ratifica depositato dalla Svizzera il 29 agosto 2019
-
-Entrata in vigore per la Svizzera il 1° dicembre 2019
-
-(Stato 1° dicembre 2019)
+(Stato 13 marzo 2023)
 
 Le Parti della presente Convenzione,
 
-riconoscendo che i Governi subiscono ingenti perdite di gettito fiscale derivanti da strategie fiscali internazionali aggressive che risultano in un artificioso trasferimento degli utili laddove tali utili[^4] sono soggetti a non imposizione o a un’imposizione ridotta;
+riconoscendo che i Governi subiscono ingenti perdite di gettito fiscale derivanti da strategie fiscali internazionali aggressive che risultano in un artificioso trasferimento degli utili laddove tali utili[^3] sono soggetti a non imposizione o a un’imposizione ridotta;
 
-consapevoli che l’erosione della base imponibile e il trasferimento degli utili («base erosion and profit shifting»[^5], di seguito BEPS) rappresentano una problematica urgente non solo per i Paesi industrializzati ma anche per le economie emergenti e i Paesi in via di sviluppo;
+consapevoli che l’erosione della base imponibile e il trasferimento degli utili («base erosion and profit shifting»[^4], di seguito BEPS) rappresentano una problematica urgente non solo per i Paesi industrializzati ma anche per le economie emergenti e i Paesi in via di sviluppo;
 
 riconoscendo l’importanza di assicurare che gli utili siano tassati laddove vengono svolte rilevanti attività economiche che generano tali utili e laddove il valore aggiunto è creato;
 
@@ -112,9 +106,9 @@ Una Parte si può riservare il diritto:
 Una Parte si può riservare il diritto:
 
 - a) di non applicare la totalità del presente articolo ai suoi Accordi fiscali coperti;
-- b) di non applicare la totalità del presente articolo ai suoi Accordi fiscali coperti che già disciplinano i casi in cui un soggetto diverso da una persona fisica è residente in più di una Giurisdizione contraente esigendo[^6] che le autorità competenti delle Giurisdizioni contraenti facciano del loro meglio per concludere un accordo in via di amichevole composizione che individui un’unica Giurisdizione contraente di residenza;
-- c) di non applicare la totalità del presente articolo ai suoi Accordi fiscali coperti che già disciplinano i casi in cui un soggetto diverso da una persona fisica è residente in più di una Giurisdizione contraente mediante la negazione dei benefici convenzionali senza esigere[^7] che le autorità competenti delle Giurisdizioni contraenti facciano del loro meglio per concludere un accordo in via di amichevole composizione che individui un’unica Giurisdizione contraente di residenza;
-- d) di non applicare la totalità del presente articolo ai suoi Accordi fiscali coperti che già disciplinano i casi in cui un soggetto diverso da una persona fisica è residente in più di una Giurisdizione contraente esigendo[^8] che le autorità competenti delle Giurisdizioni contraenti facciano del loro meglio per concludere un accordo in via di amichevole composizione che individui un’unica Giurisdizione contraente di residenza, e che definiscono il trattamento di tale soggetto ai sensi dell’Accordo fiscale coperto nel caso in cui non sia possibile concludere un tale accordo;
+- b) di non applicare la totalità del presente articolo ai suoi Accordi fiscali coperti che già disciplinano i casi in cui un soggetto diverso da una persona fisica è residente in più di una Giurisdizione contraente esigendo[^5] che le autorità competenti delle Giurisdizioni contraenti facciano del loro meglio per concludere un accordo in via di amichevole composizione che individui un’unica Giurisdizione contraente di residenza;
+- c) di non applicare la totalità del presente articolo ai suoi Accordi fiscali coperti che già disciplinano i casi in cui un soggetto diverso da una persona fisica è residente in più di una Giurisdizione contraente mediante la negazione dei benefici convenzionali senza esigere[^6] che le autorità competenti delle Giurisdizioni contraenti facciano del loro meglio per concludere un accordo in via di amichevole composizione che individui un’unica Giurisdizione contraente di residenza;
+- d) di non applicare la totalità del presente articolo ai suoi Accordi fiscali coperti che già disciplinano i casi in cui un soggetto diverso da una persona fisica è residente in più di una Giurisdizione contraente esigendo[^7] che le autorità competenti delle Giurisdizioni contraenti facciano del loro meglio per concludere un accordo in via di amichevole composizione che individui un’unica Giurisdizione contraente di residenza, e che definiscono il trattamento di tale soggetto ai sensi dell’Accordo fiscale coperto nel caso in cui non sia possibile concludere un tale accordo;
 - e) di sostituire l’ultimo periodo del paragrafo 1 con il seguente testo ai fini dei suoi Accordi fiscali coperti: «In assenza di tale accordo, tale soggetto non avrà diritto ad alcuno sgravio o esenzione fiscale previsti dall’Accordo fiscale coperto.»;
 - f) di non applicare la totalità del presente articolo ai suoi Accordi fiscali coperti conclusi con Parti che hanno formulato la riserva di cui al sottoparagrafo e).
 
@@ -169,7 +163,7 @@ Un’opzione si applica ad una disposizione di un Accordo fiscale coperto soltan
 
 Un Accordo fiscale coperto è modificato con l’inclusione del seguente preambolo:
 
-- «Nell’intento di eliminare la doppia imposizione con riferimento alle imposte oggetto del presente accordo senza creare opportunità di non imposizione o di ridotta imposizione attraverso l’evasione o l’elusione fiscale (incluse le strategie di abuso dei trattati fiscali («treaty-shopping») finalizzate ad ottenere i benefici previsti dal presente accordo[^9] a beneficio indiretto di residenti in Giurisdizioni terze),».
+- «Nell’intento di eliminare la doppia imposizione con riferimento alle imposte oggetto del presente accordo senza creare opportunità di non imposizione o di ridotta imposizione attraverso l’evasione o l’elusione fiscale (incluse le strategie di abuso dei trattati fiscali («treaty-shopping») finalizzate ad ottenere i benefici previsti dal presente accordo[^8] a beneficio indiretto di residenti in Giurisdizioni terze),».
 
 <sup>2.</sup> Il testo di cui al paragrafo 1 è incluso in un Accordo fiscale coperto in luogo o in assenza di espressioni contenute nel preambolo dell’Accordo fiscale coperto che facciano riferimento all’intento di eliminare la doppia imposizione, indipendentemente dal fatto che dette espressioni si riferiscano anche all’intento di non creare opportunità di non imposizione o di imposizione ridotta.
 
@@ -179,7 +173,7 @@ Una Parte può scegliere altresì di includere il seguente testo di preambolo ne
 
 - «Desiderosi di sviluppare ulteriormente le loro relazioni economiche e di migliorare la cooperazione in materia fiscale,».
 
-<sup>4.</sup> Una Parte si può riservare il diritto di non applicare il paragrafo 1 ai suoi Accordi fiscali coperti che già contengono nel preambolo espressioni che facciano riferimento all’intento delle Giurisdizioni contraenti di eliminare la doppia imposizione senza creare opportunità di non imposizione o di imposizione ridotta, indipendentemente dal fatto che dette espressioni siano limitate ai casi di evasione o elusione fiscale (incluse le strategie di abuso dei trattati fiscali («treaty-shopping») finalizzate ad ottenere i benefici previsti dall’Accordo fiscale coperto[^10] a beneficio indiretto di residenti in Giurisdizioni terze) o si applichino in maniera più ampia.
+<sup>4.</sup> Una Parte si può riservare il diritto di non applicare il paragrafo 1 ai suoi Accordi fiscali coperti che già contengono nel preambolo espressioni che facciano riferimento all’intento delle Giurisdizioni contraenti di eliminare la doppia imposizione senza creare opportunità di non imposizione o di imposizione ridotta, indipendentemente dal fatto che dette espressioni siano limitate ai casi di evasione o elusione fiscale (incluse le strategie di abuso dei trattati fiscali («treaty-shopping») finalizzate ad ottenere i benefici previsti dall’Accordo fiscale coperto[^9] a beneficio indiretto di residenti in Giurisdizioni terze) o si applichino in maniera più ampia.
 
 <sup>5.</sup> Ciascuna Parte notifica al Depositario se ciascuno dei suoi Accordi fiscali coperti, diversi da quelli compresi nel campo di applicazione di una riserva ai sensi del paragrafo 4, contiene nel preambolo le espressioni di cui al paragrafo 2 e, in tal caso, il testo del relativo paragrafo del preambolo. Nel caso in cui tutte le Giurisdizioni contraenti abbiano effettuato una tale notifica con riferimento a dette espressioni contenute nel preambolo, tali espressioni contenute nel preambolo sono sostituite dal testo di cui al paragrafo 1. Negli altri casi, il testo di cui al paragrafo 1 è aggiunto alle espressioni contenute nel preambolo esistente.
 
@@ -187,7 +181,7 @@ Una Parte può scegliere altresì di includere il seguente testo di preambolo ne
 
 ###### Art. 7 Prevenzione dell’abuso dei trattati
 
-<sup>1.</sup> Nonostante le disposizioni di un Accordo fiscale coperto, un beneficio ai sensi di un Accordo fiscale coperto non è concesso in relazione ad un elemento di reddito o di patrimonio se è ragionevole concludere, tenuto conto di tutti i fatti e le circostanze pertinenti, che l’ottenimento di tale beneficio era uno degli scopi principali di qualsiasi accordo, strumento o transazione[^11] che ha portato direttamente o indirettamente a tale beneficio, a meno che venga stabilito che la concessione di tale beneficio in dette circostanze sarebbe conforme all’oggetto e allo scopo delle pertinenti disposizioni dell’Accordo fiscale coperto.
+<sup>1.</sup> Nonostante le disposizioni di un Accordo fiscale coperto, un beneficio ai sensi di un Accordo fiscale coperto non è concesso in relazione ad un elemento di reddito o di patrimonio se è ragionevole concludere, tenuto conto di tutti i fatti e le circostanze pertinenti, che l’ottenimento di tale beneficio era uno degli scopi principali di qualsiasi accordo, strumento o transazione[^10] che ha portato direttamente o indirettamente a tale beneficio, a meno che venga stabilito che la concessione di tale beneficio in dette circostanze sarebbe conforme all’oggetto e allo scopo delle pertinenti disposizioni dell’Accordo fiscale coperto.
 
 <sup>2.</sup> Il paragrafo 1 si applica in luogo o in assenza di disposizioni di un Accordo fiscale coperto che negano tutti o parte dei benefici che sarebbero altrimenti previsti ai sensi dell’Accordo fiscale coperto se lo scopo principale o uno degli scopi principali di qualsiasi accordo, strumento o transazione, o di qualsiasi persona interessata da un accordo, strumento o transazione, era di ottenere tali benefici.
 
@@ -213,7 +207,7 @@ Disposizione semplificata sulla limitazione dei benefici
 Salvo quanto diversamente previsto nella Disposizione semplificata sulla limitazione dei benefici, un residente di una Giurisdizione contraente di un Accordo fiscale coperto non ha diritto a un beneficio che sarebbe altrimenti concesso dall’Accordo fiscale coperto, diverso da un beneficio ai sensi delle disposizioni dell’Accordo fiscale coperto:
 
 - a) che determinano la residenza di un soggetto, diverso da una persona fisica, che è residente di più di una Giurisdizione contraente ai sensi delle disposizioni dell’Accordo fiscale coperto che definiscono un residente di una Giurisdizione contraente;
-- b) che dispongono che una Giurisdizione contraente conceda a un’impresa di tale Giurisdizione contraente una rettifica corrispondente a seguito di una rettifica iniziale[^12] effettuata dall’altra Giurisdizione contraente, in conformità all’Accordo fiscale coperto, sull’ammontare delle imposte applicate nella prima Giurisdizione contraente sugli utili di un’impresa associata; o
+- b) che dispongono che una Giurisdizione contraente conceda a un’impresa di tale Giurisdizione contraente una rettifica corrispondente a seguito di una rettifica iniziale[^11] effettuata dall’altra Giurisdizione contraente, in conformità all’Accordo fiscale coperto, sull’ammontare delle imposte applicate nella prima Giurisdizione contraente sugli utili di un’impresa associata; o
 - c) che consentono ai residenti di una Giurisdizione contraente di richiedere all’autorità competente di detta Giurisdizione contraente di prendere in considerazione casi di imposizione non conforme all’Accordo fiscale coperto,
 
 salvo che tale residente sia un «soggetto qualificato», come definito ai sensi del paragrafo 9, al momento in cui il beneficio sarebbe accordato.
@@ -223,7 +217,7 @@ salvo che tale residente sia un «soggetto qualificato», come definito ai sensi
 Un residente di una Giurisdizione contraente di un Accordo fiscale coperto è considerato soggetto qualificato al momento in cui un beneficio sarebbe altrimenti accordatoda un Accordo fiscale coperto se, in quel momento, il residente è:
 
 - a) una persona fisica;
-- b) tale Giurisdizione contraente, oppure una sua suddivisione politica o ente locale, o un’agenzia o persona giuridica di diritto pubblico[^13] di tale Giurisdizione contraente, suddivisione politica o ente locale;
+- b) tale Giurisdizione contraente, oppure una sua suddivisione politica o ente locale, o un’agenzia o persona giuridica di diritto pubblico[^12] di tale Giurisdizione contraente, suddivisione politica o ente locale;
 - c) una società o un’altra entità, la cui principale categoria di azioni è negoziata regolarmente in una o più borse riconosciute;
 - d)
   un soggetto, diverso da una persona fisica, che:
@@ -238,7 +232,7 @@ Un residente di una Giurisdizione contraente di un Accordo fiscale coperto è co
   - i) società di holding;
   - ii) supervisione o amministrazione generale di un gruppo di imprese;
   - iii) attività di finanziamento di gruppo (incluso il «cash pooling»); o
-  - iv) effettuazione o gestione di investimenti, salvo che tali attività siano esercitate da una banca, una impresa di assicurazioni o un commerciante di titoli[^14] autorizzatonel normale svolgimento della sua attività economica in quanto tale.
+  - iv) effettuazione o gestione di investimenti, salvo che tali attività siano esercitate da una banca, una impresa di assicurazioni o un commerciante di titoli[^13] autorizzatonel normale svolgimento della sua attività economica in quanto tale.
 - b) Se un residente di una Giurisdizione contraente di un Accordo fiscale coperto ricava un elemento di reddito da un’attività economica esercitata nell’altra Giurisdizione contraente, o ricava un elemento di reddito nell’altra Giurisdizione contraente da un soggetto collegato, le condizioni di cui al sottoparagrafo a) sono considerate soddisfatte per quanto riguarda tale elemento soltanto se l’attività economica esercitata dal residente nella prima Giurisdizione contraente a cui si ricollega tale elemento è sostanziale rispetto alla stessa attività oppure a un’attività economica complementare esercitata dal residente o da tale soggetto collegato nell’altra Giurisdizione contraente. La determinazione di un’attività economica sostanziale ai fini del presente sottoparagrafo viene effettuata tenuto conto di tutti i fatti e le circostanze.
 - c) Ai fini dell’applicazione del presente paragrafo, le attività esercitate da soggetti collegati rispetto ad un residente di una Giurisdizione contraente di un Accordo fiscale coperto sono considerate esercitate da tale residente.
 
@@ -255,7 +249,7 @@ Ai fini della Disposizione semplificata sulla limitazione dei benefici:
   - i) qualsiasi borsa istituita e disciplinata in quanto tale ai sensi della legislazione di una delle Giurisdizioni contraenti, e
   - ii) qualsiasi altra borsa individuata di comune accordo dalle autorità competenti delle Giurisdizioni contraenti;
 - b) l’espressione «principale categoria di azioni» designa la categoria o le categorie di azioni di un’impresa che rappresentano la maggioranza del totale dei diritti di voto e del valore della società oppure la categoria o le categorie di diritti o partecipazioni in una entità che rappresentano la maggioranza del totale dei diritti di voto e del valore dell’entità;
-- c) l’espressione «beneficiario equivalente» designa qualsiasi soggetto che avrebbe diritto ai benefici relativi ad un elemento di reddito accordati da una Giurisdizione contraente di un Accordo fiscale coperto ai sensi della legislazione nazionale[^15] di tale Giurisdizione contraente, dell’Accordo fiscale coperto o di qualsiasi altro strumento internazionale, che siano equivalenti, o più favorevoli, rispetto ai benefici da accordare in relazione a tale elemento di reddito ai sensi dell’Accordo fiscale coperto; al fine di determinare se un soggetto sia un beneficiario equivalente con riferimento ai dividendi, si considera che il soggetto detenga il medesimo capitale nella società che paga i dividendi del capitale detenuto dalla società che chiede i benefici relativi ai dividendi;
+- c) l’espressione «beneficiario equivalente» designa qualsiasi soggetto che avrebbe diritto ai benefici relativi ad un elemento di reddito accordati da una Giurisdizione contraente di un Accordo fiscale coperto ai sensi della legislazione nazionale[^14] di tale Giurisdizione contraente, dell’Accordo fiscale coperto o di qualsiasi altro strumento internazionale, che siano equivalenti, o più favorevoli, rispetto ai benefici da accordare in relazione a tale elemento di reddito ai sensi dell’Accordo fiscale coperto; al fine di determinare se un soggetto sia un beneficiario equivalente con riferimento ai dividendi, si considera che il soggetto detenga il medesimo capitale nella società che paga i dividendi del capitale detenuto dalla società che chiede i benefici relativi ai dividendi;
 - d) con riferimento alle entità che non sono società, il termine «azioni» designa le partecipazioni paragonabili alle azioni;
 - e) si considera che due soggetti sono «soggetti collegati» se uno di essi detiene, direttamente o indirettamente, almeno il 50 per cento dei diritti o partecipazioninell’altro (o, nel caso di una società, almeno il 50 per cento del totale dei diritti di voto e del valore delle azioni della società) o se un altro soggetto detiene, direttamente o indirettamente, almeno il 50 per cento dei diritti o partecipazioni(o, nel caso di una società, almeno il 50 per cento del totale dei diritti di voto e del valore delle azioni della società) in ciascun soggetto; in ogni caso, un soggetto è collegato ad un altro soggetto se, in base a tutti i fatti e le circostanze pertinenti, uno ha il controllo dell’altro o entrambi sono sotto il controllo dello stesso soggetto o degli stessi soggetti.
 
@@ -265,7 +259,7 @@ Ai fini della Disposizione semplificata sulla limitazione dei benefici:
 
 Una Parte si può riservare il diritto:
 
-- a) di non applicare il paragrafo 1 ai suoi Accordi fiscali coperti in quanto intende adottare una disposizione dettagliata sulla limitazione dei benefici in combinazioneo con regole riguardanti le strutture interposte di finanziamento[^16] («conduit financing structures») o con l’esame (test) dello scopo principale*,*soddisfacendo pertanto lo standard minimo[^17] per la prevenzione dell’abuso dei trattati ai sensi del pacchetto BEPS OCSE/G20; in tali casi, le Giurisdizioni contraenti fanno del loro meglio per giungere aduna soluzione reciprocamente soddisfacente che sia conforme allo standard minimo;
+- a) di non applicare il paragrafo 1 ai suoi Accordi fiscali coperti in quanto intende adottare una disposizione dettagliata sulla limitazione dei benefici in combinazioneo con regole riguardanti le strutture interposte di finanziamento[^15] («conduit financing structures») o con l’esame (test) dello scopo principale*,*soddisfacendo pertanto lo standard minimo[^16] per la prevenzione dell’abuso dei trattati ai sensi del pacchetto BEPS OCSE/G20; in tali casi, le Giurisdizioni contraenti fanno del loro meglio per giungere aduna soluzione reciprocamente soddisfacente che sia conforme allo standard minimo;
 - b) di non applicare il paragrafo 1 (e il paragrafo 4, nel caso di una Parte che ha scelto di applicare detto paragrafo) ai suoi Accordi fiscali coperti che già contengono disposizioni che negano tutti i benefici che sarebbero altrimenti concessi ai sensi dell’Accordo fiscale coperto se lo scopo principale o uno degli scopi principali di qualsiasi accordo, strumento o transazione, o di qualsiasi soggetto interessato da un accordo, strumento o transazione, era l’ottenimento di tali benefici;
 - c) di non applicare la Disposizione semplificata sulla limitazione dei benefici ai suoi Accordi fiscali coperti che già contengono le disposizioni di cui al paragrafo 14.
 
@@ -300,10 +294,10 @@ Una Parte si può riservare il diritto:
 
 <sup>1.</sup>
 
-Le disposizioni di un Accordo fiscale coperto che prevedono che gli utili ricavati da un residente di una Giurisdizione contraente dall’alienazione di azioni o altri diritti di partecipazione in una entità sono imponibili nell’altra Giurisdizione contraente a condizione che tali azioni o diritti abbiano derivato più di una certa quota del loro valore da beni immobili (proprietà immobiliare[^18]) situati nell’altra Giurisdizione contraente (o a condizione che più di una certa quota della proprietà dell’entità sia costituita da tali beni immobili [proprietà immobiliare]):
+Le disposizioni di un Accordo fiscale coperto che prevedono che gli utili ricavati da un residente di una Giurisdizione contraente dall’alienazione di azioni o altri diritti di partecipazione in una entità sono imponibili nell’altra Giurisdizione contraente a condizione che tali azioni o diritti abbiano derivato più di una certa quota del loro valore da beni immobili (proprietà immobiliare[^17]) situati nell’altra Giurisdizione contraente (o a condizione che più di una certa quota della proprietà dell’entità sia costituita da tali beni immobili [proprietà immobiliare]):
 
 - a) si applicano se la soglia del valore pertinente è raggiunta in qualsiasi momento nel corso dei 365 giorni che precedono l’alienazione; e
-- b) si applicano alle azioni o partecipazioni comparabili, quali le partecipazioni in una società di persone[^19] o in un trust (nella misura in cui tali azioni o partecipazioni non siano già coperte) in aggiunta alle azioni o ai diritti già coperti dalle disposizioni.
+- b) si applicano alle azioni o partecipazioni comparabili, quali le partecipazioni in una società di persone[^18] o in un trust (nella misura in cui tali azioni o partecipazioni non siano già coperte) in aggiunta alle azioni o ai diritti già coperti dalle disposizioni.
 
 <sup>2.</sup> Il periodo previsto al sottoparagrafo a) del paragrafo 1 si applica in luogo o in assenza di un periodo di tempo per determinare se la soglia del valore pertinente nelle disposizioni di un Accordo fiscale coperto di cui al paragrafo 1 sia stata raggiunta.
 
@@ -385,11 +379,11 @@ Una Parte si può riservare il diritto:
 
 # Parte IV: Elusione dello status di stabile organizzazione
 
-###### Art. 12 Elusione artificiosa dello status di stabile organizzazione attraverso accordi di commissione («commissionnaire arrangements»)[^20] e strategie simili
+###### Art. 12 Elusione artificiosa dello status di stabile organizzazione attraverso accordi di commissione («commissionnaire arrangements»)[^19] e strategie simili
 
 <sup>1.</sup>
 
-Nonostante le disposizioni di un Accordo fiscale coperto che definiscono il termine «stabile organizzazione», ma fatto salvo il paragrafo 2, se una persona opera in una Giurisdizione contraente di un Accordo fiscale coperto per conto di un’impresa e, ciò facendo, stipula abitualmente contratti o ricopre abitualmente il ruolo principale che porta alla stipula di contratti che sono conclusi in via abitudinaria[^21] senza modifica sostanziale da parte dell’impresa, e tali contratti sono:
+Nonostante le disposizioni di un Accordo fiscale coperto che definiscono il termine «stabile organizzazione», ma fatto salvo il paragrafo 2, se una persona opera in una Giurisdizione contraente di un Accordo fiscale coperto per conto di un’impresa e, ciò facendo, stipula abitualmente contratti o ricopre abitualmente il ruolo principale che porta alla stipula di contratti che sono conclusi in via abitudinaria[^20] senza modifica sostanziale da parte dell’impresa, e tali contratti sono:
 
 - a) a nome dell’impresa; o
 - b) per il trasferimento della proprietà, o per la concessione di un diritto di utilizzo, di beni posseduti da tale impresa o che l’impresa ha il diritto di utilizzare; o
@@ -568,7 +562,7 @@ le questioni non risolte relative al caso sono sottoposte, se la persona ne fa r
 - b)
   La decisione arbitrale è vincolante per entrambe le Giurisdizioni contraenti, salvo nei seguenti casi:
   - i) se una persona direttamente interessata dal caso non accetta l’accordo amichevole che dà attuazione alla decisione arbitrale. In tal caso, il caso non può essere oggetto di ulteriore esame da parte delle autorità competenti. L’accordo amichevole che dà attuazione alla decisione arbitrale concernente il caso si considera non accettato da una persona direttamente interessata dal caso, se ciascuna persona direttamente interessata dal caso non ritira, entro 60 giorni dalla data in cui la notifica dell’accordo amichevole è inviata alla persona, tutte le questioni risolte nell’accordo amichevole che dà attuazione alla decisione arbitrale, dall’esame di qualsiasi sede giudiziaria o tribunale amministrativo o altrimenti termina qualsiasi procedimento giudiziario o amministrativo pendente relativo a tali questioni, coerentemente con detto accordo amichevole;
-  - ii) se una decisione definitiva di un tribunale di una delle Giurisdizioni contraenti dichiara che la decisione arbitrale è invalida. In tal caso, la richiesta di arbitrato ai sensi del paragrafo 1 è considerata come non presentata e la procedura arbitrale è considerata come non avvenuta (salvo ai fini dell’art. 21 [Confidenzialità[^22] delle procedure arbitrali] e 25 [Costi delle procedure di arbitrato]). In tal caso, può essere presentata una nuova richiesta di arbitrato, a meno che le autorità competenti convengano che tale nuova richiesta non è consentita;
+  - ii) se una decisione definitiva di un tribunale di una delle Giurisdizioni contraenti dichiara che la decisione arbitrale è invalida. In tal caso, la richiesta di arbitrato ai sensi del paragrafo 1 è considerata come non presentata e la procedura arbitrale è considerata come non avvenuta (salvo ai fini dell’art. 21 [Confidenzialità[^21] delle procedure arbitrali] e 25 [Costi delle procedure di arbitrato]). In tal caso, può essere presentata una nuova richiesta di arbitrato, a meno che le autorità competenti convengano che tale nuova richiesta non è consentita;
   - iii) se una persona direttamente interessata dal caso promuove un contenzioso, in merito alle questioni che sono state risolte dall’accordo amichevole che dà attuazione alla decisione arbitrale, in qualsiasi sede giudiziaria o tribunale amministrativo.
 
 <sup>5.</sup>
@@ -617,7 +611,7 @@ Se, tuttavia, una o entrambe le autorità competenti inviano la notifica di cui 
 Una Parte si può riservare il diritto di applicare le seguenti regole ai suoi Accordi fiscali coperti, nonostante le altre disposizioni del presente articolo:
 
 - a) qualsiasi questione non risolta concernente un caso di procedura amichevole, che altrimenti rientrerebbe nel campo di applicazione della procedura arbitrale prevista dalla presente Convenzione, non è sottoposta ad arbitrato se una decisione su tale questione è stata già resa in sede giudiziaria o da un tribunale amministrativo di una delle due Giurisdizioni contraenti;
-- b) se, in qualsiasi momento successivo alla presentazione di una richiesta di arbitrato e prima che il collegio arbitrale abbia comunicato la propria decisione alle autorità competenti delle Giurisdizioni contraenti, una decisione concernente la questione è resa in sede giudiziaria o da a un tribunale amministrativo di una delle Giurisdizioni contraenti, la procedura[^23] arbitrale termina.
+- b) se, in qualsiasi momento successivo alla presentazione di una richiesta di arbitrato e prima che il collegio arbitrale abbia comunicato la propria decisione alle autorità competenti delle Giurisdizioni contraenti, una decisione concernente la questione è resa in sede giudiziaria o da a un tribunale amministrativo di una delle Giurisdizioni contraenti, la procedura[^22] arbitrale termina.
 
 ###### Art. 20 Nomina degli arbitri
 
@@ -635,7 +629,7 @@ Le seguenti regole disciplinano la nomina dei membri di un collegio arbitrale:
 
 <sup>4.</sup> Se i due membri del collegio arbitrale inizialmente designati non nominano il Presidente secondo le modalità ed entro i termini temporali specificati nel paragrafo 2 oppure concordati dalle autorità competenti delle Giurisdizioni contraenti, il Presidente viene designato dal funzionario più alto in grado del Centro per le politiche e l’amministrazione fiscali dell’Organizzazione per la cooperazione e lo sviluppo economico che non abbia la nazionalità di alcuna delle due Giurisdizioni contraenti.
 
-###### Art. 21 Confidenzialità delle procedure arbitrali[^24]
+###### Art. 21 Confidenzialità delle procedure arbitrali[^23]
 
 <sup>1.</sup> Soltanto ai fini dell’applicazione delle disposizioni della presente parte e delle disposizioni dell’Accordo fiscale coperto pertinente e della legislazione nazionale delle Giurisdizioni contraenti relative allo scambio di informazioni, alla confidenzialità e all’assistenza amministrativa, i membri del collegio arbitrale e un massimo di tre collaboratori per ogni membro (e i potenziali arbitri soltanto nella misura necessaria a verificare la loro capacità di soddisfare i requisiti per esercitare la funzione di arbitro) sono considerati persone o autorità alle quali si possono comunicare informazioni. Le informazioni ricevute dal collegio arbitrale o dai potenziali arbitri e le informazioni che le autorità competenti ricevono dal collegio arbitrale sono considerate informazioni scambiate ai sensi delle disposizioni dell’Accordo fiscale coperto in materia di scambio di informazioni e di assistenza amministrativa.
 
@@ -654,7 +648,7 @@ Ai fini della presente parte e delle disposizioni del pertinente Accordo fiscale
 
 Salvo nella misura in cui le autorità competenti delle Giurisdizioni contraenti concordino regole diverse, le seguenti regole si applicano ad una procedura arbitrale ai sensi della presente parte:
 
-- a) Dopo che un caso è stato sottoposto ad arbitrato, l’autorità competente di ciascuna Giurisdizione contraente sottopone al collegio arbitrale, entro una data stabilita di comune accordo, una proposta di risoluzione di tutte le questioni irrisolte nel caso (tenendo conto di tutti gli accordi precedentemente raggiunti in tale caso dalle autorità competenti delle Giurisdizioni contraenti). La proposta di risoluzione si limita all’indicazione di specifici importi monetari (per esempio, riguardanti redditi o spese) oppure, laddove specificato, all’aliquota massima d’imposta applicata ai sensi dell’Accordo fiscale coperto, per ciascuna rettifica o questione similare oggetto del caso. Nel caso in cui le autorità competenti delle Giurisdizioni contraenti non siano riuscite a raggiungere un accordo su una questione concernente le condizioni per l’applicazione di una disposizione dell’Accordo fiscale coperto pertinente (qui di seguito indicata come «questione preliminare[^25]»), quali se una persona fisica sia un residente o se sussista una stabile organizzazione, le autorità competenti possono sottoporre proposte di risoluzione alternative concernenti le questioni la cui determinazione è subordinata alla risoluzione di tali questioni preliminari.
+- a) Dopo che un caso è stato sottoposto ad arbitrato, l’autorità competente di ciascuna Giurisdizione contraente sottopone al collegio arbitrale, entro una data stabilita di comune accordo, una proposta di risoluzione di tutte le questioni irrisolte nel caso (tenendo conto di tutti gli accordi precedentemente raggiunti in tale caso dalle autorità competenti delle Giurisdizioni contraenti). La proposta di risoluzione si limita all’indicazione di specifici importi monetari (per esempio, riguardanti redditi o spese) oppure, laddove specificato, all’aliquota massima d’imposta applicata ai sensi dell’Accordo fiscale coperto, per ciascuna rettifica o questione similare oggetto del caso. Nel caso in cui le autorità competenti delle Giurisdizioni contraenti non siano riuscite a raggiungere un accordo su una questione concernente le condizioni per l’applicazione di una disposizione dell’Accordo fiscale coperto pertinente (qui di seguito indicata come «questione preliminare[^24]»), quali se una persona fisica sia un residente o se sussista una stabile organizzazione, le autorità competenti possono sottoporre proposte di risoluzione alternative concernenti le questioni la cui determinazione è subordinata alla risoluzione di tali questioni preliminari.
 - b) L’autorità competente di ciascuna Giurisdizione contraente può anche sottoporre all’esame del collegio arbitrale un documento a supporto della propria posizione. Ciascuna autorità competente che sottopone una proposta di risoluzione o un documento a supporto della propria posizione ne fornisce una copia all’altra autorità competente entro la data in cui devono essere presentati la proposta di risoluzione ed il documento di posizione. Ciascuna autorità competente può anche sottoporre al collegio arbitrale, entro una data stabilita di comune accordo, una memoria di replica alla proposta di risoluzione e al documento di posizione presentati dall’altra autorità competente. Copia di ciascuna memoria di replica viene fornita all’altra autorità competente entro la data in cui deve essere presentata la memoria di replica.
 - c) Il collegio arbitrale sceglie quale propria decisione una delle proposte di risoluzione del caso sottoposte dalle autorità competenti in relazione a ciascuna questione ed a ciascuna questione preliminare, e non è tenuto ad includere una motivazione o qualsiasi altra spiegazione della decisione. La decisione arbitrale è adottata a maggioranza semplice dei membri del collegio. Il collegio arbitrale presenta la sua decisione per iscritto alle autorità competenti delle Giurisdizioni contraenti. La decisione arbitrale non ha valore di precedente.
 
@@ -870,7 +864,7 @@ Le disposizioni della presente Convenzione non pregiudicano successive modifiche
 
 Le disposizioni della presente Convenzione hanno efficacia in ciascuna Giurisdizione contraente con riferimento ad un Accordo fiscale coperto:
 
-- a) con riferimento alle imposte ritenute alla fonte sulle somme pagate o accreditate a non residenti, quando il fatto generatore di tali imposte si verifica il, o successivamente al, primo giorno dell’anno civile[^26] successivo che inizia all’ultima delle date, o successivamente ad essa, in cui la presente Convenzione entra in vigore per ciascuna delle Giurisdizioni contraenti dell’Accordo fiscale coperto; e
+- a) con riferimento alle imposte ritenute alla fonte sulle somme pagate o accreditate a non residenti, quando il fatto generatore di tali imposte si verifica il, o successivamente al, primo giorno dell’anno civile[^25] successivo che inizia all’ultima delle date, o successivamente ad essa, in cui la presente Convenzione entra in vigore per ciascuna delle Giurisdizioni contraenti dell’Accordo fiscale coperto; e
 - b) con riferimento a tutte le altre imposte prelevate da tale Giurisdizione contraente, per le imposte prelevate con riferimento ai periodi d’imposta che iniziano alla, o successivamente alla, conclusione di un periodo di sei mesi di calendario (o di un periodo più breve, se tutte le Giurisdizioni contraenti notificano al Depositario che esse intendono applicare tale periodo più breve) a decorrere dall’ultima delle date in cui la presente Convenzione entra in vigore per ciascuna delle Giurisdizioni contraenti dell’accordo fiscale coperto.
 
 <sup>2.</sup> Soltanto al fine della propria applicazione del sottoparagrafo a) del paragrafo 1 e del sottoparagrafo a) del paragrafo 5, una Parte può scegliere di sostituire l’espressione «anno civile» con l’espressione «periodo di imposta», e notifica al Depositario la sua scelta.
@@ -969,17 +963,20 @@ Fatta a Parigi, il 24 novembre 2016, in inglese e francese, entrambi i testi fac
 
 (Seguono le firme)
 
-Campo d’applicazione l’8 giugno 2020
+Campo d’applicazione il 13 marzo 2023
 
-La Svizzera è vincolata dalle disposizioni della Convenzione multilaterale per l’attuazione di misure relative alle convenzioni fiscali finalizzate a prevenire l’erosione della base imponibile e il trasferimento degli utili verso gli Stati e i territori seguenti conformemente al sottoparagrafo b) del paragrafo 7 dell’articolo 35 in combinato disposto con la clausola i) del sottoparagrafo a) del paragrafo 7 dell’articolo 35 della presente Convenzione:
+La Svizzera è vincolata dalle disposizioni della Convenzione multilaterale per l’attuazione di misure relative alle convenzioni fiscali finalizzate a prevenire l’erosione della base imponibile e il trasferimento degli utili verso gli Stati e i territori seguenti conformemente all’articolo 35 paragrafo 7 lettera b in combinato disposto con l’articolo 35 paragrafo 7 lettera a punto i della presente Convenzione:
 
 |  | Con effetto dal |
 |---|---|
-| Lussemburgo[^27] | 26 giugno 2020[^28] |
+| Islanda[^26] | 15 gennaio 2023[^27] |
+| Lituania | 17 gennaio 2021[^28] |
+| Lussemburgo | 26 giugno 2020[^29] |
+| Repubblica ceca | 17 gennaio 2021[^30] |
 
-# Riserve e notifiche della Confederazione Svizzera
+Riserve e notifiche della Confederazione Svizzera
 
-## Ad art. 2Interpretazione dei termini
+# Ad art. 2Interpretazione dei termini
 
 Notifiche – Accordi fiscali coperti dalla Convenzione
 
@@ -987,44 +984,44 @@ In virtù dell’articolo 2 paragrafo 1 sottoparagrafo a clausola ii) della Conv
 
 | N. | Titolo | Altra <br>Giurisdizione <br>contraente | Originale/<br>Strumento(i) successivo(i) | Data <br>della firma | Data di entrata in vigore |
 |---|---|---|---|---|---|
-| 1 | Convention entre la Confédération suisse et la République d’Afrique du Sud en vue d’éviter les doubles impositions en matière d’impôts sur le revenu (**Testo originale**) *Convenzione tra la Confederazione Svizzera e la Repubblica del Sud**africa intesa a evitare la doppia imposizione in materia di imposte sul reddito* (**Traduzione**)[^29] | Sudafrica | Originale | 08.05.2007 | 27.01.2009 |
-| 2 | Convention entre la Confédération suisse et la République argentine en vue d’éviter les doubles impositions en matière d’impôts sur le revenu et sur la fortune (**Testo originale**) *Convenzione tra la Confederazione Svizzera e la Repubblica Argentina per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio*(**Traduzione**)[^30] | Argentina | Originale | 20.03.2014 | 27.11.2015 |
-| 3 | Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen (**Testo originale**) *Convenzione tra la Confederazione Svizzera e la Repubblica d’Austria intesa ad evitare la doppia imposizione nel campo delle imposte sul reddito e sulla sostanza*(**Tradu****zione**)[^31] | Austria | Originale | 30.01.1974 | 04.12.1974 |
+| 1 | Convention entre la Confédération suisse et la République d’Afrique du Sud en vue d’éviter les doubles impositions en matière d’impôts sur le revenu (**Testo originale**) *Convenzione tra la Confederazione Svizzera e la Repubblica del Sud**africa intesa a evitare la doppia imposizione in materia di imposte sul reddito* (**Traduzione**)[^31] | Sudafrica | Originale | 08.05.2007 | 27.01.2009 |
+| 2 | Convention entre la Confédération suisse et la République argentine en vue d’éviter les doubles impositions en matière d’impôts sur le revenu et sur la fortune (**Testo originale**) *Convenzione tra la Confederazione Svizzera e la Repubblica Argentina per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio*(**Traduzione**)[^32] | Argentina | Originale | 20.03.2014 | 27.11.2015 |
+| 3 | Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Republik Österreich zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen (**Testo originale**) *Convenzione tra la Confederazione Svizzera e la Repubblica d’Austria intesa ad evitare la doppia imposizione nel campo delle imposte sul reddito e sulla sostanza*(**Tradu****zione**)[^33] | Austria | Originale | 30.01.1974 | 04.12.1974 |
 |  |  |  | Strumento successivo (a) | 18.01.1994 | 01.05.1995 |
 |  |  |  | Strumento successivo (b) | 20.07.2000 | 13.09.2001 |
 |  |  |  | Strumento successivo (c) | 21.03.2006 | 02.02.2007 |
 |  |  |  | Strumento successivo (d) (ivi compreso lo scambio di note del 03.09.2009) | 03.09.2009 | 01.03.2011 |
 |  |  |  | Strumento successivo (e) | 04.06.2012 | 14.11.2012 |
-| 4 | Convention entre la Confédération suisse et la République du Chili en vue d’éviter les doubles impositions en matière d’impôts sur le revenu et sur la fortune (**Testo originale**) *Convenzione tra la Confederazione Svizzera e la Repubblica del Cile per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio*(**Traduzione**)[^32] | Cile | Originale | 02.04.2008 | 05.05.2010 |
-| 5 | Abkommen zwischen der Schweizerischen Eidgenossenschaft und Island zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen (**Testo originale**) *Convenzione tra la Confederazione Svizzera e l’Islanda per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio*(**Traduzione**)[^33] | Islanda | Originale | 10.07.2014 | 06.11.2015 |
-| 6 | Convenzione tra la Confederazione Svizzera e la Repubblica Italiana per evitare le doppie imposizioni e per regolare talune altre questioni in materia di imposte sul reddito e sul patrimonio (**Testo originale**)[^34] | Italia | Originale | 09.03.1976 | 27.03.1979 |
+| 4 | Convention entre la Confédération suisse et la République du Chili en vue d’éviter les doubles impositions en matière d’impôts sur le revenu et sur la fortune (**Testo originale**) *Convenzione tra la Confederazione Svizzera e la Repubblica del Cile per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio*(**Traduzione**)[^34] | Cile | Originale | 02.04.2008 | 05.05.2010 |
+| 5 | Abkommen zwischen der Schweizerischen Eidgenossenschaft und Island zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen (**Testo originale**) *Convenzione tra la Confederazione Svizzera e l’Islanda per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio*(**Traduzione**)[^35] | Islanda | Originale | 10.07.2014 | 06.11.2015 |
+| 6 | Convenzione tra la Confederazione Svizzera e la Repubblica Italiana per evitare le doppie imposizioni e per regolare talune altre questioni in materia di imposte sul reddito e sul patrimonio (**Testo originale**)[^36] | Italia | Originale | 09.03.1976 | 27.03.1979 |
 |  |  |  | Strumento successivo (a) | 28.04.1978 | 27.03.1979 |
 |  |  |  | Strumento successivo (b) | 23.02.2015 | 13.07.2016 |
-| 7 | Abkommen zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Litauen zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen(**Testo originale**) *Convenzione tra il Consiglio fede**rale svizzero e il Governo della Repubblica di Lituania per evitare le doppie imposizioni in materia d’imposte sul reddito e sul**patrimonio* (**Traduzione**)[^35] | Lituania | Originale | 27.05.2002 | 18.12.2002 |
-| 8 | Convention entre la Confédération suisse et le Grand-Duché de Luxembourg en vue d’éviter les doubles impositions en matière d’impôts sur le revenu et sur la fortune (**Testo originale**) *Convenzione tra la Confederazione Svizzera e il Granducato del**Lussemburgo**per evitare le doppie imposizioni in materia di imposte sul**reddito e sul patrimonio*(**Traduzione**)[^36] | Lussemburgo | Originale | 21.01.1993 | 19.02.1994 |
+| 7 | Abkommen zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Litauen zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen(**Testo originale**) *Convenzione tra il Consiglio fede**rale svizzero e il Governo della Repubblica di Lituania per evitare le doppie imposizioni in materia d’imposte sul reddito e sul**patrimonio* (**Traduzione**)[^37] | Lituania | Originale | 27.05.2002 | 18.12.2002 |
+| 8 | Convention entre la Confédération suisse et le Grand-Duché de Luxembourg en vue d’éviter les doubles impositions en matière d’impôts sur le revenu et sur la fortune (**Testo originale**) *Convenzione tra la Confederazione Svizzera e il Granducato del**Lussemburgo**per evitare le doppie imposizioni in materia di imposte sul**reddito e sul patrimonio*(**Traduzione**)[^38] | Lussemburgo | Originale | 21.01.1993 | 19.02.1994 |
 |  |  |  | Strumento successivo (a) | 25.08.2009 | 19.11.2010 |
 |  |  |  | Strumento successivo (b) | 11.07.2012 | 11.07.2013 |
-| 9 | Convention entre le Conseil fédéral suisse et le Gouvernement des Etats-Unis du Mexique en vue d’éviter les doubles impositions en matière d’impôts sur le revenu (**Testo originale**) *Convenzione tra il Consiglio fede**rale svizzero e il Governo degli Stati Uniti del Messico per evitare le doppie imposizioni in materia di imposte sul reddito* (**Traduzione**)[^37] | Messico | Originale | 03.08.1993 | 08.09.1994 |
+| 9 | Convention entre le Conseil fédéral suisse et le Gouvernement des Etats-Unis du Mexique en vue d’éviter les doubles impositions en matière d’impôts sur le revenu (**Testo originale**) *Convenzione tra il Consiglio fede**rale svizzero e il Governo degli Stati Uniti del Messico per evitare le doppie imposizioni in materia di imposte sul reddito* (**Traduzione**)[^39] | Messico | Originale | 03.08.1993 | 08.09.1994 |
 |  |  |  | Strumento successivo (a) | 18.09.2009 | 23.12.2010 |
-| 10 | Convention entre la Suisse et le Portugal en vue d’éviter les doubles impositions en matière d’impôts sur le revenu et sur la fortune (**Testo originale**) *Convenzione tra la Confederazione Svizzera e il Portogallo intesa ad evitare la doppia imposizione nel campo delle imposte sul reddito e sulla sostanza*(**Traduzione**)[^38] | Portogallo | Originale | 26.09.1974 | 17.12.1975 |
+| 10 | Convention entre la Suisse et le Portugal en vue d’éviter les doubles impositions en matière d’impôts sur le revenu et sur la fortune (**Testo originale**) *Convenzione tra la Confederazione Svizzera e il Portogallo intesa ad evitare la doppia imposizione nel campo delle imposte sul reddito e sulla sostanza*(**Traduzione**)[^40] | Portogallo | Originale | 26.09.1974 | 17.12.1975 |
 |  |  |  | Strumento<br>successivo (a) | 25.06.2012 | 21.10.2013 |
-| 11 | Abkommen zwischen dem Schweizerischen Bundesrat und der Regierung der Tschechischen Republik zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen (**Testo originale**) *Convenzione tra il Consiglio fede**rale svizzero e il Governo della Repubblica Ceca per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio*(**Traduzione**)[^39] | Cechia | Originale | 04.12.1995 | 23.10.1996 |
+| 11 | Abkommen zwischen dem Schweizerischen Bundesrat und der Regierung der Tschechischen Republik zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen (**Testo originale**) *Convenzione tra il Consiglio fede**rale svizzero e il Governo della Repubblica Ceca per evitare le doppie imposizioni in materia di imposte sul**reddito e sul patrimonio*(**Traduzione**)[^41] | Cechia | Originale | 04.12.1995 | 23.10.1996 |
 |  |  |  | Strumento<br>successivo (a) | 11.09.2012 | 11.10.2013 |
-| 12 | Convention entre la Confédération suisse et la République de Turquie en vue d’éviter les doubles impositions en matière d’impôts sur le revenu (**Testo originale**) *Convenzione tra la Confederazione Svizzera e la Repubblica Turca per evitare la doppia imposizione in materia d’imposte sul reddito*(**Traduzione**)[^40] | Turchia | Originale | 18.06.2010 | 08.02.2012 |
+| 12 | Convention entre la Confédération suisse et la République de Turquie en vue d’éviter les doubles impositions en matière d’impôts sur le revenu (**Testo originale**) *Convenzione tra la Confederazione Svizzera e la Repubblica Turca per evitare la doppia imposizione in materia d’imposte sul reddito*(**Traduzione**)[^42] | Turchia | Originale | 18.06.2010 | 08.02.2012 |
 
-## Ad art. 3Entità trasparenti
+# Ad art. 3Entità trasparenti
 
 Riserva
 
 In virtù dell’articolo 3 paragrafo 5 sottoparagrafo a della Convenzione, la Confederazione Svizzera si riserva il diritto di non applicare la totalità dell’articolo 3 ai suoi Accordi fiscali coperti.
 
-## Ad art. 4Entità con doppia residenza
+# Ad art. 4Entità con doppia residenza
 
 Riserva
 
 In virtù dell’articolo 4 paragrafo 3 sottoparagrafo a della Convenzione, la Confederazione Svizzera si riserva il diritto di non applicare la totalità dell’articolo 4 ai suoi Accordi fiscali coperti.
 
-## Ad art. 5Applicazione dei metodi per l’eliminazione della doppia imposizione
+# Ad art. 5Applicazione dei metodi per l’eliminazione della doppia imposizione
 
 Riserva
 
@@ -1053,7 +1050,7 @@ In virtù dell’articolo 5 paragrafo 10 della Convenzione, la Confederazione Sv
 | 11 | Cechia | Art. 23 par. 2 lett. a<br>(secondo la modifica di cui all’art. VIII par. 2 di (a)) |
 | 12 | Turchia | Art. 22 par. 1 lett. a |
 
-## Ad art. 6Scopo di un Accordo fiscale coperto
+# Ad art. 6Scopo di un Accordo fiscale coperto
 
 Notifica relativa all’opzione scelta
 
@@ -1077,7 +1074,7 @@ In virtù dell’articolo 6 paragrafo 6 della Convenzione, la Confederazione Svi
 | 11 | Cechia |
 | 12 | Turchia |
 
-## Ad art. 7Prevenzione dell’abuso dei trattati
+# Ad art. 7Prevenzione dell’abuso dei trattati
 
 Notifica relativa alle disposizioni pertinenti degli Accordi fiscali coperti
 
@@ -1092,55 +1089,55 @@ In virtù dell’articolo 7 paragrafo 17 sottoparagrafo a della Convenzione, la 
 | 10 | Portogallo | Art. 27 par. 3<br>(secondo la modifica di cui all’art. XVI di (a)) |
 | 11 | Cechia | Protocollo, n. 8<br>(secondo la modifica di cui all’art. XI di (a)) |
 
-## Ad art. 8Transazioni relative al trasferimento dei dividendi
+# Ad art. 8Transazioni relative al trasferimento dei dividendi
 
 Riserva
 
 In virtù dell’articolo 8 paragrafo 3 sottoparagrafo a della Convenzione, la Confederazione Svizzera si riserva il diritto di non applicare la totalità dell’articolo 8 ai suoi Accordi fiscali coperti.
 
-## Ad art. 9Utili di capitale da alienazione di azioni o partecipazioni in entità il cui valore deriva principalmente da beni immobili
+# Ad art. 9Utili di capitale da alienazione di azioni o partecipazioni in entità il cui valore deriva principalmente da beni immobili
 
 Riserva
 
 In virtù dell’articolo 9 paragrafo 6 sottoparagrafo a della Convenzione, la Confederazione Svizzera si riserva il diritto di non applicare l’articolo 9 paragrafo 1 ai suoi Accordi fiscali coperti.
 
-## Ad art. 10Clausola antiabuso per le stabili organizzazioni situate in Giurisdizioni terze
+# Ad art. 10Clausola antiabuso per le stabili organizzazioni situate in Giurisdizioni terze
 
 Riserva
 
 In virtù dell’articolo 10 paragrafo 5 sottoparagrafo a della Convenzione, la Confederazione Svizzera si riserva il diritto di non applicare la totalità dell’articolo 10 ai suoi Accordi fiscali coperti.
 
-## Ad art. 11Applicazione di Accordi fiscali per limitare il diritto di una Parte di assoggettare ad imposta i propri residenti
+# Ad art. 11Applicazione di Accordi fiscali per limitare il diritto di una Parte di assoggettare ad imposta i propri residenti
 
 Riserva
 
 In virtù dell’articolo 11 paragrafo 3 sottoparagrafo a della Convenzione, la Confederazione Svizzera si riserva il diritto di non applicare la totalità dell’articolo 11 ai suoi Accordi fiscali coperti.
 
-## Ad art. 12Elusione artificiosa dello status di stabile organizzazione attraverso accordi di commissione («commissionnaire arrangements») e strategie simili
+# Ad art. 12Elusione artificiosa dello status di stabile organizzazione attraverso accordi di commissione («commissionnaire arrangements») e strategie simili
 
 Riserva
 
 In virtù dell’articolo 12 paragrafo 4 della Convenzione, la Confederazione Svizzera si riserva il diritto di non applicare la totalità dell’articolo 12 ai suoi Accordi fiscali coperti.
 
-## Ad art. 13Elusione artificiosa dello status di stabile organizzazione attraverso esenzioni per specifiche attività
+# Ad art. 13Elusione artificiosa dello status di stabile organizzazione attraverso esenzioni per specifiche attività
 
 Riserva
 
 In virtù dell’articolo 13 paragrafo 6 sottoparagrafo a della Convenzione, la Confederazione Svizzera si riserva il diritto di non applicare la totalità dell’articolo 13 ai suoi Accordi fiscali coperti.
 
-## Ad art. 14Suddivisione («splitting-up») di contratti
+# Ad art. 14Suddivisione («splitting-up») di contratti
 
 Riserva
 
 In virtù dell’articolo 14 paragrafo 3 sottoparagrafo a della Convenzione, la Confederazione Svizzera si riserva il diritto di non applicare la totalità dell’articolo 14 ai suoi Accordi fiscali coperti.
 
-## Ad art. 15Definizione di una persona strettamente correlata a un’impresa
+# Ad art. 15Definizione di una persona strettamente correlata a un’impresa
 
 Riserva
 
 In virtù dell’articolo 15 paragrafo 2 della Convenzione, la Confederazione Svizzera si riserva il diritto di non applicare la totalità dell’articolo 15 ai suoi Accordi fiscali coperti per i quali ha formulato le riserve di cui all’articolo 12 paragrafo 4, all’articolo 13 paragrafo 6 sottoparagrafo a o c oppure all’articolo 14 paragrafo 3 sottoparagrafo a.
 
-## Ad art. 16Procedura amichevole
+# Ad art. 16Procedura amichevole
 
 Riserve
 
@@ -1197,7 +1194,7 @@ In virtù dell’articolo 16 paragrafo 6 sottoparagrafo d clausola ii) della Con
 | 4 | Cile |
 | 9 | Messico |
 
-## Ad art. 17Rettifiche corrispondenti
+# Ad art. 17Rettifiche corrispondenti
 
 Notifica relativa alle disposizioni pertinenti degli Accordi fiscali coperti
 
@@ -1216,19 +1213,19 @@ In virtù dell’articolo 17 paragrafo 4 della Convenzione, la Confederazione Sv
 | 11 | Cechia | Art. 9 par. 2 |
 | 12 | Turchia | Art. 9 par. 2 |
 
-## Ad art. 18Opzione per l’applicazione della parte VI
+# Ad art. 18Opzione per l’applicazione della parte VI
 
 Notifica relativa all’opzione scelta
 
 In virtù dell’articolo 18 della Convenzione, con la presente la Confederazione Svizzera sceglie di applicare la parte VI.
 
-## Ad art. 19Arbitrato obbligatorio e vincolante
+# Ad art. 19Arbitrato obbligatorio e vincolante
 
 Riserva
 
 In virtù dell’articolo 19 paragrafo 11 della Convenzione, ai fini dell’applicazione dell’articolo 19 ai suoi Accordi fiscali coperti, la Confederazione Svizzera si riserva il diritto di sostituire il periodo di due anni indicato nell’articolo 19 paragrafo 1 sottoparagrafo b con un periodo di tre anni.
 
-## Ad art. 24Accordo su una diversa risoluzione
+# Ad art. 24Accordo su una diversa risoluzione
 
 Notifica relativa all’opzione scelta
 
@@ -1238,7 +1235,7 @@ Riserva
 
 In virtù dell’articolo 24 paragrafo 3 della Convenzione, la Confederazione Svizzera si riserva il diritto di applicare l’articolo 24 paragrafo 2 soltanto ai suoi Accordi fiscali coperti ai quali si applica l’articolo 23 paragrafo 2.
 
-## Ad art. 26Compatibilità
+# Ad art. 26Compatibilità
 
 Riserva
 
@@ -1251,7 +1248,7 @@ In virtù dell’articolo 26 paragrafo 4 della Convenzione, la Confederazione Sv
 | 5 | Islanda | Art. 25 par. 5 e 6 |
 | 8 | Lussemburgo | Art. 25 par. 5<br>(secondo la modifica di cui all’art. 2 par. 2 di (a)) |
 
-## Ad art. 28Riserve
+# Ad art. 28Riserve
 
 Riserve
 
@@ -1263,7 +1260,7 @@ In virtù dell’articolo 28 paragrafo 2 della Convenzione, la Confederazione Sv
   - i) è effettuata in un anno di imposta non ancora prescritto, ma concerne dei redditi di anni di imposta già prescritti; o
   - ii) è effettuata conformemente alla legislazione nazionale, che prevede termini di prescrizione più lunghi per i beni immateriali difficilmente valutabili rispetto ai termini di prescrizione usuali applicabili alla correzione di una tassazione.
 
-## Ad art. 35Efficacia
+# Ad art. 35Efficacia
 
 Riserve
 
@@ -1294,43 +1291,45 @@ con «30 giorni successivi alla data di ricezione da parte del Depositario dell�
 
 con «30 giorni successivi alla data di ricezione da parte del Depositario dell’ultima notifica inviata da ciascuna Giurisdizione contraente che ha formulato la riserva di cui all’articolo 35 paragrafo 7 che essa ha completato le sue procedure interne per l’efficacia delle disposizioni della parte VI (Arbitrato) con riferimento a tale specifico Accordo fiscale coperto».
 
-[^1]: Dai testi originali inglese e francese. Le divergenze rispetto alla traduzione dell’Italia (IT) sono debitamente contrassegnate.
-[^2]: IT qui e di seguito: spostamento dei profitti
-[^3]: RU 2020 2625
-[^4]: IT qui e di seguito: profitti
-[^5]: IT senza traduzione di «base erosion and profit shifting»
-[^6]: IT: mediante la previsione
-[^7]: IT: senza la previsione
-[^8]: IT: mediante la previsione
-[^9]: IT: compresi schemi di «treaty-shopping» finalizzati ad ottenere gli sgravi previsti dal presente accordo
-[^10]: IT: inclusi schemi di «treaty-shopping» finalizzati all’ottenimento degli sgravi previsti dall’Accordo fiscale coperto
-[^11]: IT qui e di seguito: intesa o transazione
-[^12]: IT: prima rettifica
-[^13]: IT: ente pubblico
-[^14]: IT qui e di seguito: intermediario mobiliare
-[^15]: N.d.T.: nel caso di territori o Giurisdizioni qui e di seguito: diritto interno
-[^16]: IT: strutture «conduit» di finanziamento
-[^17]: IT qui e di seguito: requisito minimo o «minimum standard»
-[^18]: IT qui e di seguito: «real property»
-[^19]: IT qui e di seguito specifica la nozione inglese tra parentesi: (partnership).
-[^20]: IT qui e di seguito senza traduzione di «commissionnaire arrangements»
-[^21]: IT qui specifica la nozione inglese tra parentesi: (routinely).
-[^22]: IT qui e di seguito: riservatezza
-[^23]: IT qui e di seguito: il processo
-[^24]: IT: di arbitrato
-[^25]: IT qui e di seguito: questione soglia
-[^26]: IT qui e di seguito: anno solare
-[^27]: L’efficacia è soggetta a una procedura d’attivazione. La data menzionata è quella della prima efficacia tra la Svizzera e lo Stato o territorio in questione.
-[^28]: Si veda l’Accordo amichevole del 12 maggio 2020 tra l’autorità competente della Confederazione Svizzera e l’autorità competente del Granducato del Lussemburgo (RU 2020 2715).
-[^29]: RS 0.672.911.82
-[^30]: RS 0.672.915.41
-[^31]: RS 0.672.916.31
-[^32]: RS 0.672.924.51
-[^33]: RS 0.672.944.51
-[^34]: RS 0.672.945.41
-[^35]: RS 0.672.951.61
-[^36]: RS 0.672.951.81
-[^37]: RS 0.672.956.31
-[^38]: RS 0.672.965.41
-[^39]: RS 0.672.974.31
-[^40]: RS 0.672.976.31
+[^1]: IT qui e di seguito: spostamento dei profitti
+[^2]: RU 2020 2625
+[^3]: IT qui e di seguito: profitti
+[^4]: IT senza traduzione di «base erosion and profit shifting»
+[^5]: IT: mediante la previsione
+[^6]: IT: senza la previsione
+[^7]: IT: mediante la previsione
+[^8]: IT: compresi schemi di «treaty-shopping» finalizzati ad ottenere gli sgravi previsti dal presente accordo
+[^9]: IT: inclusi schemi di «treaty-shopping» finalizzati all’ottenimento degli sgravi previsti dall’Accordo fiscale coperto
+[^10]: IT qui e di seguito: intesa o transazione
+[^11]: IT: prima rettifica
+[^12]: IT: ente pubblico
+[^13]: IT qui e di seguito: intermediario mobiliare
+[^14]: N.d.T.: nel caso di territori o Giurisdizioni qui e di seguito: diritto interno
+[^15]: IT: strutture «conduit» di finanziamento
+[^16]: IT qui e di seguito: requisito minimo o «minimum standard»
+[^17]: IT qui e di seguito: «real property»
+[^18]: IT qui e di seguito specifica la nozione inglese tra parentesi: (partnership).
+[^19]: IT qui e di seguito senza traduzione di «commissionnaire arrangements»
+[^20]: IT qui specifica la nozione inglese tra parentesi: (routinely).
+[^21]: IT qui e di seguito: riservatezza
+[^22]: IT qui e di seguito: il processo
+[^23]: IT: di arbitrato
+[^24]: IT qui e di seguito: questione soglia
+[^25]: IT qui e di seguito: anno solare
+[^26]: L’efficacia è soggetta a una procedura d’attivazione. La data menzionata è quella della prima efficacia tra la Svizzera e lo Stato o territorio in questione.
+[^27]: Si veda l’Acc. amichevole del 15 dic. 2022 tra l’autorità competente della Confederazione Svizzera e l’autorità competente della Repubblica d’Islanda (RU 2023 110).
+[^28]: Si veda l’Acc. amichevole del 16 nov. 2020 tra l’autorità competente della Confederazione Svizzera e l’autorità competente della Repubblica di Lituania (RU 2021 28).
+[^29]: Si veda l’Acc. amichevole del 12 mag. 2020 tra l’autorità competente della Confederazione Svizzera e l’autorità competente del Granducato del Lussemburgo (RU 2020 2715).
+[^30]: Si veda l’Acc. amichevole del 24 nov. 2020 tra l’autorità competente della Confederazione Svizzera e l’autorità competente della Repubblica Ceca (RU 2021 29).
+[^31]: RS 0.672.911.82
+[^32]: RS 0.672.915.41
+[^33]: RS 0.672.916.31
+[^34]: RS 0.672.924.51
+[^35]: RS 0.672.944.51
+[^36]: RS 0.672.945.41
+[^37]: RS 0.672.951.61
+[^38]: RS 0.672.951.81
+[^39]: RS 0.672.956.31
+[^40]: RS 0.672.965.41
+[^41]: RS 0.672.974.31
+[^42]: RS 0.672.976.31
