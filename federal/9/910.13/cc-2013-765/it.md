@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/765"
 title: "Ordinanza del 23 ottobre 2013 concernente i pagamenti diretti all'agricoltura (Ordinanza sui pagamenti diretti, OPD)"
 short: "OPD"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/765/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2013-765-20230101-it-xml-15.xml"
+version: "2023-03-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/765/20230314/it/xml/fedlex-data-admin-ch-eli-cc-2013-765-20230314-it-xml-12.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente i pagamenti diretti all’agricoltura
 
 (Ordinanza sui pagamenti diretti, OPD)
 
-del 23 ottobre 2013 (Stato 1° gennaio 2023)
+del 23 ottobre 2013 (Stato 14 marzo 2023)
 
 Il Consiglio federale svizzero,
 
@@ -3921,7 +3921,7 @@ Allegato 8
 | c. La superficie di uscita non è conforme alle esigenze generali | Animali della specie bovina e bufali (all. 6 lett. B n. 1.3) | 110 punti |
 | d. La documentazione delle uscite non è conforme alle esigenze | Animali della specie bovina e bufali (all. 6 lett. B n. 1.6) | 200 fr. Nessuna riduzione se nello stesso anno e per la stessa categoria di animali i PD sono ridotti in relazione al registro delle uscite per la protezione degli animali |
 | e. Agli animali non è concessa l’uscita nei giorni richiesti | Animali della specie bovina <br>e bufali nonché animali delle specie equina, caprina e ovina (all. 6 lett. B n. 2.3, 2.5 e 2.6 nonché C n. 2.1) | 1.5.–31.10.: 4 punti per giorno mancante 1.11.–30.4.: 6 punti per giorno mancante |
-| f. Nei giorni con uscita al <br>pascolo gli animali coprono meno dell’80 per cento del loro fabbisogno giornaliero di sostanza secca con foraggio ottenuto da pascoli | Animali della specie bovina <br>e bufali (all. 6 lett. C n. 2.2) | Meno dell’80 %:<br>60 punti Meno del 25 %:<br>110 punti |
+| f. Nei giorni con uscita al <br>pascolo gli animali coprono meno del 70 per cento del loro fabbisogno giornaliero di sostanza secca con foraggio ottenuto da pascoli | Animali della specie bovina <br>e bufali (all. 6 lett. C n. 2.2) | Meno del 70 %:<br>60 punti Meno del 25 %:<br>110 punti |
 | g. Superficie di uscita troppo piccola | Animali della specie bovina <br>e bufali (all. 6 lett. B n. 2.7) | Differenza inferiore al 10 %: 60 punti Differenza del 10 % o oltre: 110 punti |
 
 - 2.9.6 Progetti per l’evoluzione delle disposizioni sui contributi per il benessere degli animali
