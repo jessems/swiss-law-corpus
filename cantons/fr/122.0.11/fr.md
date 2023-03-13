@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.11"
 title: "Beschluss über die Verteilung der Direktionen des Staatsrats und die Bildung seiner Delegationen"
 lang: "fr"
-version: "2023-01-17"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.11/versions/7723/show_as_json"
+version: "2023-03-14"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.11/versions/8006/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6538"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté répartissant les Directions du Conseil d'Etat et formant ses délégations
 
-du 31.01.2022 (version entrée en vigueur le 17.01.2023)
+du 31.01.2022 (version entrée en vigueur le 14.03.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -41,13 +41,15 @@ Arrête:
 
 ###### Art. 2
 
-<sup>1</sup> Cinq délégations permanentes sont formées, dont la liste et la composition sont les suivantes:
+<sup>1</sup> Sept délégations permanentes sont formées, dont la liste et la composition sont les suivantes:
 
 - a) Délégation des affaires économiques et financières: Olivier Curty (DEEF), Jean-Pierre Siggen (DFIN), Jean-François Steiert (DIME).
 - b) Délégation pour les questions du personnel: Jean-Pierre Siggen (DFIN), Philippe Demierre (DSAS), Sylvie Bonvin-Sansonnens (DFAC).
 - c) Délégation de la santé: Philippe Demierre (DSAS), Jean-François Steiert (DIME), Didier Castella (DIAF).
 - d) Délégation pour les agglomérations et les structures territoriales: Didier Castella (DIAF), Jean-Pierre Siggen (DFIN), Jean-François Steiert (DIME).
-- e) Délégation en matière de digitalisation et de systèmes d'information: Jean-Pierre Siggen (DFIN), Romain Collaud (DSJS), Sylvie Bonvin-Sansonnens (DFAC).
+- e) Délégation en matière de digitalisation et de systèmes d'information: Jean-Pierre Siggen (DFIN), Romain Collaud (DSJS), Sylvie Bonvin-Sansonnens (DFAC);
+- f) Délégation pour les affaires environnementales: Jean-François Steiert (DIME), Olivier Curty (DEEF), Didier Castella (DIAF);
+- g) Délégation pour la durabilité: Jean-François Steiert (DIME), Philippe Demierre (DSAS), Olivier Curty (DEEF).
 
 <sup>2</sup> Trois délégations temporaires sont en outre formées, dont la composition est la suivante:
 
@@ -71,10 +73,16 @@ Arrête:
 |---|---|---|---|---|
 | 31.01.2022 | Acte | acte de base | 01.02.2022 | 2022_008 |
 | 17.01.2023 | Art. 2 al. 1, e) | modifié | 17.01.2023 | 2023_005 |
+| 14.03.2023 | Art. 2 al. 1 | modifié | 14.03.2023 | n.p. |
+| 14.03.2023 | Art. 2 al. 1, f) | introduit | 14.03.2023 | n.p. |
+| 14.03.2023 | Art. 2 al. 1, g) | introduit | 14.03.2023 | n.p. |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 31.01.2022 | 01.02.2022 | 2022_008 |
+| Art. 2 al. 1 | modifié | 14.03.2023 | 14.03.2023 | n.p. |
 | Art. 2 al. 1, e) | modifié | 17.01.2023 | 17.01.2023 | 2023_005 |
+| Art. 2 al. 1, f) | introduit | 14.03.2023 | 14.03.2023 | n.p. |
+| Art. 2 al. 1, g) | introduit | 14.03.2023 | 14.03.2023 | n.p. |
