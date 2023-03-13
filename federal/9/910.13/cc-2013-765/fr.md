@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/765"
 title: "Ordonnance du 23 octobre 2013 sur les paiements directs versés dans l'agriculture (Ordonnance sur les paiements directs, OPD)"
 short: "OPD"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/765/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2013-765-20230101-fr-xml-15.xml"
+version: "2023-03-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/765/20230314/fr/xml/fedlex-data-admin-ch-eli-cc-2013-765-20230314-fr-xml-12.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les paiements directs versés dans l’agriculture
 
 (Ordonnance sur les paiements directs, OPD)
 
-du 23 octobre 2013 (État le 1<sup>er</sup> janvier 2023)
+du 23 octobre 2013 (État le 14 mars 2023)
 
 Le Conseil fédéral suisse,
 
@@ -4118,7 +4118,7 @@ Les ordonnances suivantes sont modifiées comme suit:
 
 [^1]: RS 910.1
 [^2]: Nouvelle teneur selon le ch. I de l’O du 13 avr. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 264).
-[^3]: En vigueur le 1er janv. 2024 (RO 2022 2364).
+[^3]: En vigueur le 1er janv. 2024 (RO 2022 264).
 [^4]: Abrogés par le ch. I de l’O du 13 avr. 2022, avec effet au 1er janv. 2023 (RO 2022 264).
 [^5]: Introduit par le ch. I de l’O du 18 oct. 2017 (RO 2017 6033). Abrogé par le ch. I de l’O du 13 avr. 2022, avec effet au 1er janv. 2023 (RO 2022 264).
 [^6]: Introduit par le ch. I de l’O du 18 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6033).
@@ -4218,7 +4218,7 @@ Les ordonnances suivantes sont modifiées comme suit:
 [^100]: Nouvelle teneur selon le ch. I de l’O du 13 avr. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 264).
 [^101]: Nouvelle teneur selon le ch. III de l’O du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 737).
 [^102]: RS 916.161
-[^103]: La liste est disponible sous www.swissgranum.ch.
+[^103]: La liste est disponible sous www.swissgranum.ch .
 [^104]: RS 916.151
 [^105]: RS 916.161
 [^106]: RS 910.91
@@ -4350,7 +4350,7 @@ Les ordonnances suivantes sont modifiées comme suit:
 [^232]: Les éditions applicables du guide peuvent être consultées sur le site de l’Office fédéral de l’agriculture à l’adresse suivante: www.blw.admin.ch > Instruments > Paiements directs > Prestations écologiques requises > Bilan de fumure équilibré et analyses du sol (art. 13 OPD).
 [^233]: RS 910.91
 [^234]: Le guide est disponible sous www.blw.admin.ch > Instruments > Paiements directs > Prestations écologiques requises > Bilan de fumure équilibré et analyses du sol > Guide Suisse-Bilan, édition 1.13, août 2015.
-[^235]: La norme peut être consultée gratuitement auprès de l’Office fédéral de l’agriculture, 3003 Berne ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^235]: La norme peut être consultée gratuitement auprès de l’Office fédéral de l’agriculture, 3003 Berne ou obtenue contre paiement auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch .
 [^236]: [RO 2011 5453; 2012 6859 annexe ch. 1; 2013 1753, 3041 ch. I 13, 3999; 2014 1389, 2243 annexe ch. 2; 2015 4255 annexe ch. 2, 4573; 2016 3401; 2017 6145; 2018 2085, 4275, 4353 art. 20 ch. 2, 4543 annexe ch. 2; 2019 3673; 2020 2441 annexe 4 ch. 9; 2020 2521 ch. II 1; 2021 219 annexe ch. 1]. Voir actuellement l’O du 3 nov. 2021 relative à Identitas SA et à la banque de données sur le trafic des animaux (RS 916.404.1)
 [^237]: RS 910.18
 [^238]: Les éditions applicables du guide peuvent être consultées sous www.blw.admin.ch > Instruments > Paiements directs > Prestations écologiques requises > Bilan de fumure équilibré et analyses du sol (art. 13 OPD).
