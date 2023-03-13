@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/713"
 title: "Ordinanza dell’USAV del 24 novembre 2022 che istituisce misure destinate a evitare l’ulteriore diffusione dell’influenza aviaria"
 lang: "it"
-version: "2023-03-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/713/20230309/it/xml/fedlex-data-admin-ch-eli-cc-2022-713-20230309-it-xml-2.xml"
+version: "2023-03-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/713/20230314/it/xml/fedlex-data-admin-ch-eli-cc-2022-713-20230314-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza dell’USAV<br>che istituisce misure destinate a evitare l’ulteriore diffusione dell’influenza aviaria
 
-del 24 novembre 2022 (Stato 9 marzo 2023)
+del 24 novembre 2022 (Stato 14 marzo 2023)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 
@@ -34,7 +34,7 @@ La presente ordinanza stabilisce il raggio delle zone di protezione e di sorvegl
 - d. uova da consumo e di trasformazione e prodotti ottenuti da uova di trasformazione;
 - e. sottoprodotti di origine animale di pollame da cortile, inclusi letame e liquame.
 
-<sup>1bis</sup> e <sup>1ter</sup> [^4]
+<sup>1bis</sup> e <sup>1ter</sup>[^4]
 
 <sup>2</sup> Essa stabilisce la zona di controllo di cui all’articolo 122*f*capoverso 2 OFE e disciplina le misure in essa stabilite per proteggere il pollame da cortile dall’influenza aviaria.
 
@@ -118,6 +118,8 @@ Su ordine dell’USAV, il veterinario cantonale provvede affinché nella zona di
 
 <sup>5</sup> Fatto salvo il capoverso 4, la durata di validità della presente ordinanza è prorogata sino al 15 marzo 2023.[^9]
 
+<sup>6</sup> Fatto salvo il capoverso 4, la durata di validità della presente ordinanza è prorogata sino al 30 aprile 2023.[^10]
+
 Allegato
 
 (art. 2)
@@ -129,5 +131,6 @@ Allegato
 [^5]: In vigore fino al 21 dic. 2022 (art. 13 cpv. 4).
 [^6]: Introdotto dal n. I dell’O dell’USAV dell’8 feb. 2023, in vigore dal 9 feb. all’8 mar. 2023 (RU 2023 58).
 [^7]: In vigore fino al 21 dic. 2022 (art. 13 cpv. 4).
-[^8]: In vigore dal 9 feb. al 15 mar. 2023 (RU 2023 58).
+[^8]: Nuovo testo giusta il n. I dell’O dell’USAV dell’8 feb. 2023, in vigore dal 9 feb. al 15 mar. 2023 (RU 2023 58). Prorogato al 30 apr. 2023 (art. 13 cpv. 6).
 [^9]: Introdotto dal n. I dell’O dell’USAV del 3 feb. 2023, in vigore dal 7 feb. 2023 (RU 2023 48).
+[^10]: Introdotto dal n. I dell’O dell’USAV del 10 mar. 2023, in vigore dal 14 mar. 2023 (RU 2023 125).

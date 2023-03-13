@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/713"
 title: "Verordnung des BLV vom 24. November 2022 über Massnahmen zur Verhinderung der Weiterverbreitung der Aviären Influenza"
 lang: "de"
-version: "2023-03-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/713/20230309/de/xml/fedlex-data-admin-ch-eli-cc-2022-713-20230309-de-xml-2.xml"
+version: "2023-03-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/713/20230314/de/xml/fedlex-data-admin-ch-eli-cc-2022-713-20230314-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des BLV<br>über Massnahmen zur Verhinderung <br>der Weiterverbreitung der Aviären Influenza
 
-vom 24. November 2022 (Stand am 9. März 2023)
+vom 24. November 2022 (Stand am 14. März 2023)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 
@@ -118,6 +118,8 @@ Auf Anordnung des BLV sorgt die Kantonstierärztin oder der Kantonstierarzt daf�
 
 <sup>5</sup> Die Geltungsdauer dieser Verordnung wird unter Vorbehalt von Absatz 4 bis zum 15. März 2023 verlängert.[^9]
 
+<sup>6</sup> Die Geltungsdauer dieser Verordnung wird unter Vorbehalt von Absatz 4 bis zum 30. April 2023 verlängert.[^10]
+
 Anhang
 
 [^1]: SR 916.40
@@ -127,5 +129,6 @@ Anhang
 [^5]: In Kraft bis zum 21. Dez. 2022 (siehe Art. 13 Abs. 4).
 [^6]: Eingefügt durch Ziff. I der V des BLV vom 8. Febr. 2023, in Kraft vom 9. Febr. bis zum 8. März 2023 (AS 2023 58).
 [^7]: In Kraft bis zum 21. Dez. 2022 (siehe Art. 13 Abs. 4).
-[^8]: Fassung gemäss Ziff. I der V des BLV vom 8. Febr. 2023, in Kraft vom 9. Febr. bis zum 15. März 2023 (AS 2023 58).
+[^8]: Fassung gemäss Ziff. I der V des BLV vom 8. Febr. 2023, in Kraft vom 9. Febr. bis zum 15. März 2023 (AS 2023 58). Verlängert bis zum 30. April 2023 (siehe Art. 13 Abs. 6).
 [^9]: Eingefügt durch Ziff. I der V des BLV vom 3. Febr. 2023, in Kraft seit 7. Febr. 2023 (AS 2023 48).
+[^10]: Eingefügt durch Ziff. I der V des BLV vom 10. März 2023, in Kraft seit 14. März 2023 (AS 2023 125).
