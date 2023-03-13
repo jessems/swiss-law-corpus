@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "923.013"
 title: "Standeskommissionsbeschluss über die Fischerei"
 lang: "de"
-version: "2022-03-01"
-source: "https://www.lexfind.ch/tolv/227137/de"
+version: "2023-03-14"
+source: "https://www.lexfind.ch/tolv/227672/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32237"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Appenzell Innerrhoden
 Standeskommissionsbeschluss über die
 Fischerei *
 (StKB Fischerei)
-vom 4. Februar 2020 (Stand 1. März 2022)
+vom 4. Februar 2020 (Stand 14. März 2023)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 2 Abs. 1 der Fischereiverordnung vom 28. Oktober 1996
 (FischV), *
@@ -27,13 +27,13 @@ Art. 1
 
 Fangzeiten
 
-In Fliessgewässern kann vom 9. April bis am 10. September gefischt werden. *
+In Fliessgewässern kann vom 8. April bis am 16. September gefischt werden. *
 1
 
-In den Bergseen kann vom 9. April bis am 24. September gefischt werden. *
+In den Bergseen kann vom 8. April bis am 30. September gefischt werden. *
 2
 
-Mit Wochen- und Tagespatenten kann vom 2. Mai bis am 10. September
+Mit Wochen- und Tagespatenten kann vom 15. Mai bis am 16. September
 gefischt werden. *
 3
 
@@ -374,6 +374,36 @@ Inhalt geändert
 
 2022-12
 
+14.03.2023
+
+14.03.2023
+
+Art. 1 Abs. 1
+
+geändert
+
+2023-4
+
+14.03.2023
+
+14.03.2023
+
+Art. 1 Abs. 2
+
+geändert
+
+2023-4
+
+14.03.2023
+
+14.03.2023
+
+Art. 1 Abs. 3
+
+geändert
+
+2023-4
+
 5
 
 923.013
@@ -451,6 +481,16 @@ geändert
 
 2022-12
 
+Art. 1 Abs. 1
+
+14.03.2023
+
+14.03.2023
+
+geändert
+
+2023-4
+
 Art. 1 Abs. 2
 
 02.03.2021
@@ -471,6 +511,16 @@ geändert
 
 2022-12
 
+Art. 1 Abs. 2
+
+14.03.2023
+
+14.03.2023
+
+geändert
+
+2023-4
+
 Art. 1 Abs. 3
 
 02.03.2021
@@ -490,6 +540,16 @@ Art. 1 Abs. 3
 geändert
 
 2022-12
+
+Art. 1 Abs. 3
+
+14.03.2023
+
+14.03.2023
+
+geändert
+
+2023-4
 
 Art. 2 Abs. 1, b)
 
