@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/762"
 title: "Loi du 30 septembre 2016 sur l'énergie (LEne)"
 short: "LEne"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/762/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-762-20230101-fr-xml-11.xml"
+version: "2023-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/762/20230315/fr/xml/fedlex-data-admin-ch-eli-cc-2017-762-20230315-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi<br>sur l’énergie[^1]*
 
 (LEne)
 
-du 30 septembre 2016 (État le 1<sup>er</sup> janvier 2023)
+du 30 septembre 2016 (État le 15 mars 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -1006,17 +1006,17 @@ Est puni d’une amende de 100 000 francs au plus quiconque, intentionnellement:
 
 <sup>1</sup>
 
-Jusqu’à ce que la construction en Suisse de grandes installations photovoltaïques au sens de l’al. 2 permette une production annuelle totale de 2 TWh, les conditions suivantes s’appliquent à ces installations ainsi qu’à leurs lignes de raccordement:
+Jusqu’à ce que la construction en Suisse de grandes installations photovoltaïques au sens de l’al. 2 permette une production annuelle totale de 2 TWh, les conditions suivantes s’appliquent à ces installations ainsi qu’à leurs lignes de raccordement:[^65]
 
 - a. leur nécessité est démontrée;
-- b. elles sont considérées comme des constructions relevant d’un intérêt national et dont l’implantation est imposée par leur destination; pour les installations situées dans les objets visés à l’art. 5 LPN[^65], l’obligation de ménager l’objet le plus possible, y compris au moyen de mesures de reconstitution ou de remplacement, demeure s’il est dérogé au principe de conservation intacte;
+- b. elles sont considérées comme des constructions relevant d’un intérêt national et dont l’implantation est imposée par leur destination; pour les installations situées dans les objets visés à l’art. 5 LPN[^66], l’obligation de ménager l’objet le plus possible, y compris au moyen de mesures de reconstitution ou de remplacement, demeure s’il est dérogé au principe de conservation intacte;
 - c. elles ne sont pas soumises à l’obligation d’aménager le territoire;
 - d. l’intérêt de les réaliser prime en principe d’autres intérêts nationaux, régionaux et locaux;
 - e.
   leur mise en place est exclue dans:
   - 1. les marais et les sites marécageux visés à l’art. 78, al. 5, de la Constitution,
   - 2. les biotopes d’importance nationale visés à l’art. 18*a*, LPN, et
-  - 3. les réserves de sauvagine et d’oiseaux migrateurs visées à l’art. 11 de la loi du 20 juin 1986 sur la chasse[^66].
+  - 3. les réserves de sauvagine et d’oiseaux migrateurs visées à l’art. 11 de la loi du 20 juin 1986 sur la chasse[^67].
 
 <sup>2</sup>
 
@@ -1033,7 +1033,7 @@ Les grandes installations photovoltaïques sont celles qui remplissent les exige
 
 <sup>6</sup> Le présente article reste applicable aux demandes mises à l’enquête publique avant le 31 décembre 2025 ainsi qu’aux éventuelles procédures de recours.
 
-###### Art. 71b[^67] Dispositions transitoires relatives à la modification du 30 septembre 2022 (production d’électricité supplémentaire à l’aide de centrales hydroélectriques à accumulation)
+###### Art. 71b[^68] Dispositions transitoires relatives à la modification du 30 septembre 2022 (production d’électricité supplémentaire à l’aide de centrales hydroélectriques à accumulation)
 
 <sup>1</sup>
 
@@ -1049,7 +1049,7 @@ Les conditions suivantes s’appliquent à l’extension de la centrale hydroél
 
 ###### Art. 72 Dispositions transitoires relatives au système de rétribution de l’injection et au supplément
 
-<sup>1</sup> Les exploitants d’installation qui, à l’entrée en vigueur de la présente loi, reçoivent une rétribution en vertu de l’ancien droit (art. 7*a* de la loi du 26 juin 1998 sur l’énergie[^68]), continueront d’en bénéficier. L’exploitation courante est régie par le nouveau droit; le Conseil fédéral peut prévoir des dérogations dans la mesure où les intérêts d’un exploitant d’installation dignes de protection le requièrent.
+<sup>1</sup> Les exploitants d’installation qui, à l’entrée en vigueur de la présente loi, reçoivent une rétribution en vertu de l’ancien droit (art. 7*a* de la loi du 26 juin 1998 sur l’énergie[^69]), continueront d’en bénéficier. L’exploitation courante est régie par le nouveau droit; le Conseil fédéral peut prévoir des dérogations dans la mesure où les intérêts d’un exploitant d’installation dignes de protection le requièrent.
 
 <sup>2</sup>
 
@@ -1073,13 +1073,13 @@ Lorsqu’un exploitant a reçu une décision positive garantissant l’octroi d�
 
 ###### Art. 73 Dispositions transitoires relatives aux autres affectations du supplément
 
-<sup>1</sup> et <sup>2</sup> …[^69]
+<sup>1</sup> et <sup>2</sup> …[^70]
 
 <sup>3</sup> Quiconque a reçu, entre le 1<sup>er</sup> août 2013 et l’entrée en vigueur de la présente loi, une décision de principe contraignante quant à l’octroi d’une caution couvrant à hauteur de 50 % des coûts d’investissement les risques des installations géothermiques, peut demander auprès de l’OFEN, pendant une période de six mois au plus à compter de l’entrée en vigueur de la présente loi, un réexamen de ladite décision de principe fondé sur le nouveau droit. Nul ne peut prétendre à une augmentation de la garantie.
 
 <sup>4</sup>
 
-En ce qui concerne les contrats existants liant les gestionnaires de réseau à des producteurs indépendants pour la reprise d’électricité produite par des installations utilisant des énergies renouvelables (financement des frais[^70] supplémentaires), les conditions de raccordement prévues à l’art. 7 de l’ancien droit, dans la teneur du 26 juin 1998[^71], sont applicables:
+En ce qui concerne les contrats existants liant les gestionnaires de réseau à des producteurs indépendants pour la reprise d’électricité produite par des installations utilisant des énergies renouvelables (financement des frais[^71] supplémentaires), les conditions de raccordement prévues à l’art. 7 de l’ancien droit, dans la teneur du 26 juin 1998[^72], sont applicables:
 
 - a. jusqu’au 31 décembre 2035 pour les installations hydroélectriques;
 - b. jusqu’au 31 décembre 2025 pour toutes les autres installations.
@@ -1102,15 +1102,15 @@ En ce qui concerne les contrats existants liant les gestionnaires de réseau à 
 
 Pour les consommateurs finaux qui ont conclu une convention d’objectifs selon l’ancien droit, l’obligation de consacrer au moins 20 % du montant remboursé à des mesures visant à accroître leur efficacité énergétique est supprimée pour les périodes de remboursement ultérieures à l’entrée en vigueur de la présente loi.
 
-###### Art. 75a[^72] Dispositions transitoires relatives aux contributions d’investissement ainsi qu’aux contributions à la recherche de ressources géothermiques et aux garanties pour la géothermie
+###### Art. 75a[^73] Dispositions transitoires relatives aux contributions d’investissement ainsi qu’aux contributions à la recherche de ressources géothermiques et aux garanties pour la géothermie
 
-<sup>1</sup> Lorsque l’exploitant d’une installation a reçu, avant l’entrée en vigueur de la modification du 1<sup>er</sup> octobre 2021, une décision de garantie de principe lui confirmant l’octroi d’une rétribution unique, pour les installations photovoltaïques, ou d’une contribution d’investissement, pour les installations hydroélectriques ou les installations de biomasse, il continue d’y avoir droit. Les dispositions du chapitre 5 de l’ancien droit sont applicables dans la version du 30 septembre 2016[^73].
+<sup>1</sup> Lorsque l’exploitant d’une installation a reçu, avant l’entrée en vigueur de la modification du 1<sup>er</sup> octobre 2021, une décision de garantie de principe lui confirmant l’octroi d’une rétribution unique, pour les installations photovoltaïques, ou d’une contribution d’investissement, pour les installations hydroélectriques ou les installations de biomasse, il continue d’y avoir droit. Les dispositions du chapitre 5 de l’ancien droit sont applicables dans la version du 30 septembre 2016[^74].
 
 <sup>2</sup> Les demandes complètes de contribution d’investissement pour les installations hydroélectriques d’une puissance supérieure à 10 MW qui ont été déposées au plus tard le dernier jour de référence précédant l’entrée en vigueur de la modification du 1<sup>er</sup> octobre 2021 sont évaluées selon les dispositions du chapitre 5 de l’ancien droit dans la version du 30 septembre 2016.
 
 <sup>3</sup> Quiconque a déposé, avant l’entrée en vigueur de la modification du 1<sup>er</sup> octobre 2021, une demande de contribution à la recherche de ressources géothermiques ou une demande de garantie pour la géothermie en vertu de l’art. 33 de l’ancien droit dans la version du 30 septembre 2016 ou a déjà conclu un contrat correspondant, peut demander à l’OFEN, dans les six mois qui suivent l’entrée en vigueur de cette modification, une contribution d’investissement au sens de l’art. 27*b*, al. 1, let. b, en remplacement de la contribution à la recherche de ressources géothermiques ou de la garantie pour la géothermie.
 
-###### Art. 75b[^74] Disposition transitoire relative à la modification du 30 septembre 2022 (obligation d’utiliser l’énergie solaire pour les bâtiments)
+###### Art. 75b[^75] Disposition transitoire relative à la modification du 30 septembre 2022 (obligation d’utiliser l’énergie solaire pour les bâtiments)
 
 Les cantons édictent les exceptions visées à l’art. 45*a*, al. 2, d’ici au 1<sup>er</sup> janvier 2023. Les demandes déposées avant cette date ne sont pas soumises à l’obligation prévue à l’art. 45*a*, al. 1.
 
@@ -1124,7 +1124,7 @@ L’abrogation et la modification d’autres actes sont réglées dans l’annex
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2018[^75]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2018[^76]
 
 Annexe
 
@@ -1134,13 +1134,13 @@ Annexe
 
 I
 
-La loi du 26 juin 1998 sur l’énergie[^76] est abrogée.
+La loi du 26 juin 1998 sur l’énergie[^77] est abrogée.
 
 II
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^77]
+…[^78]
 
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: RS 101
@@ -1206,16 +1206,17 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^62]: Nouvelle teneur selon le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
 [^63]: RS 313.0
 [^64]: Introduit par le ch. I de la LF du 30 sept. 2022 (Mesures urgentes visant à assurer rapidement l’approvisionnement en électricité pendant l’hiver), en vigueur du 1er oct. 2022 au 31 déc. 2025 (RO 2022 543; FF 2022 1536, 1540).
-[^65]: RS 451
-[^66]: RS 922.0
-[^67]: Introduit par le ch. I de la LF du 30 sept. 2022 (Mesures urgentes visant à assurer rapidement l’approvisionnement en électricité pendant l’hiver), en vigueur du 1er oct. 2022 au 31 déc. 2025 (RO 2022 543; FF 2022 1536, 1540).
-[^68]: RO 2007 3425
-[^69]: Abrogés par le ch. I de la LF du 1er oct. 2021, avec effet au 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
-[^70]: Rectifié par la CdR de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
-[^71]: RO 1999 197
-[^72]: Introduit par le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
-[^73]: RO 2017 6839
-[^74]: Introduit par le ch. I de la LF du 30 sept. 2022 (Mesures urgentes visant à assurer rapidement l’approvisionnement en électricité pendant l’hiver), en vigueur du 1er oct. 2022 au 31 déc. 2025 (RO 2022 543, ici art. 75a; FF 2022 1536, 1540).
-[^75]: ACF du 1er nov. 2017.
-[^76]: [RO 1999 197, 2004 4719 annexe ch. II 6, 2006 2197 annexe ch. 69, 2007 3425 annexe ch. 2, 2010 4285 II 2 5061 I 2 5065, 2012 3231, 2013 4505, 2014 899 ch. II, 2016 689 annexe ch. 26]
-[^77]: Les mod. peuvent être consultées au RO 2017 6839.
+[^65]: L’erratum de la CdR de l’Ass. féd. du 14 mars 2023, publié le 15 mars 2023, ne concerne que le texte italien (RO 2023 129).
+[^66]: RS 451
+[^67]: RS 922.0
+[^68]: Introduit par le ch. I de la LF du 30 sept. 2022 (Mesures urgentes visant à assurer rapidement l’approvisionnement en électricité pendant l’hiver), en vigueur du 1er oct. 2022 au 31 déc. 2025 (RO 2022 543; FF 2022 1536, 1540).
+[^69]: RO 2007 3425
+[^70]: Abrogés par le ch. I de la LF du 1er oct. 2021, avec effet au 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
+[^71]: Rectifié par la CdR de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
+[^72]: RO 1999 197
+[^73]: Introduit par le ch. I de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 729; FF 2021 1314, 1316).
+[^74]: RO 2017 6839
+[^75]: Introduit par le ch. I de la LF du 30 sept. 2022 (Mesures urgentes visant à assurer rapidement l’approvisionnement en électricité pendant l’hiver), en vigueur du 1er oct. 2022 au 31 déc. 2025 (RO 2022 543, ici art. 75a; FF 2022 1536, 1540).
+[^76]: ACF du 1er nov. 2017.
+[^77]: [RO 1999 197, 2004 4719 annexe ch. II 6, 2006 2197 annexe ch. 69, 2007 3425 annexe ch. 2, 2010 4285 II 2 5061 I 2 5065, 2012 3231, 2013 4505, 2014 899 ch. II, 2016 689 annexe ch. 26]
+[^78]: Les mod. peuvent être consultées au RO 2017 6839.
