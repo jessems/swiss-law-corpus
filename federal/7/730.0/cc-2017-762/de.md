@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/762"
 title: "Energiegesetz vom 30. September 2016 (EnG)"
 short: "EnG"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/762/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2017-762-20230101-de-xml-11.xml"
+version: "2023-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/762/20230315/de/xml/fedlex-data-admin-ch-eli-cc-2017-762-20230315-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Energiegesetz
 
 (EnG)
 
-vom 30. September 2016 (Stand am 1. Januar 2023)
+vom 30. September 2016 (Stand am 15. März 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -1008,17 +1008,17 @@ Mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich:
 
 <sup>1</sup>
 
-Bis die Erstellung von Photovoltaik-Grossanlagen nach Absatz 2 schweizweit eine jährliche Gesamtproduktion von maximal 2 TWh erlaubt, gilt für solche Anlagen, sowie für ihre Anschlussleitungen, dass:
+Bis die Erstellung von Photovoltaik-Grossanlagen nach Absatz 2 schweizweit eine jährliche Gesamtproduktion von maximal 2 TWh erlaubt, gilt für solche Anlagen, sowie für ihre Anschlussleitungen, dass:[^62]
 
 - a. ihr Bedarf ausgewiesen ist;
-- b. sie von nationalem Interesse und standortgebunden sind; bei Anlagen in Objekten nach Artikel 5 NHG[^62] bleibt bei einer Abweichung von der ungeschmälerten Erhaltung die Pflicht zur grösstmöglichen Schonung unter Einbezug von Wiederherstellungs- oder Ersatzmassnahmen bestehen;
+- b. sie von nationalem Interesse und standortgebunden sind; bei Anlagen in Objekten nach Artikel 5 NHG[^63] bleibt bei einer Abweichung von der ungeschmälerten Erhaltung die Pflicht zur grösstmöglichen Schonung unter Einbezug von Wiederherstellungs- oder Ersatzmassnahmen bestehen;
 - c. für sie keine Planungspflicht besteht;
 - d. das Interesse an ihrer Realisierung anderen nationalen, regionalen und lokalen Interessen grundsätzlich vorgeht;
 - e.
   sie ausgeschlossen sind in:
   - 1. Mooren und Moorlandschaften nach Artikel 78 Absatz 5 der Bundesverfassung,
   - 2. Biotopen von nationaler Bedeutung nach Artikel 18*a* NHG, und
-  - 3. Wasser- und Zugvogelreservaten nach Artikel 11 des Jagdgesetzes vom 20. Juni 1986[^63].
+  - 3. Wasser- und Zugvogelreservaten nach Artikel 11 des Jagdgesetzes vom 20. Juni 1986[^64].
 
 <sup>2</sup>
 
@@ -1035,7 +1035,7 @@ Die Photovoltaik-Grossanlagen müssen folgende Voraussetzungen erfüllen:
 
 <sup>6</sup> Dieser Artikel bleibt auf Gesuche, die bis am 31. Dezember 2025 öffentlich aufgelegt werden, sowie bei allfälligen Beschwerdeverfahren anwendbar.
 
-###### Art. 71b[^64] Übergangsbestimmungen zur Änderung vom 30. September 2022 (Produktion von zusätzlicher Elektrizität aus Speicherwasserkraftwerken)
+###### Art. 71b[^65] Übergangsbestimmungen zur Änderung vom 30. September 2022 (Produktion von zusätzlicher Elektrizität aus Speicherwasserkraftwerken)
 
 <sup>1</sup>
 
@@ -1051,7 +1051,7 @@ Für die Erweiterung des Speicherwasserkraftwerks nach Absatz 2 gilt, dass:
 
 ###### Art. 72 Übergangsbestimmungen zum Einspeisevergütungssystem und zum Netzzuschlag
 
-<sup>1</sup> Betreibern von Anlagen, die beim Inkrafttreten dieses Gesetzes bereits eine Vergütung nach bisherigem Recht (Art. 7*a* Energiegesetz vom 26. Juni 1998[^65]) erhalten, steht diese weiterhin zu. Für den laufenden Betrieb gilt das neue Recht; der Bundesrat kann abweichende Regelungen vorsehen, soweit dies aufgrund von schützenswerten Interessen der Betreiber angezeigt ist.
+<sup>1</sup> Betreibern von Anlagen, die beim Inkrafttreten dieses Gesetzes bereits eine Vergütung nach bisherigem Recht (Art. 7*a* Energiegesetz vom 26. Juni 1998[^66]) erhalten, steht diese weiterhin zu. Für den laufenden Betrieb gilt das neue Recht; der Bundesrat kann abweichende Regelungen vorsehen, soweit dies aufgrund von schützenswerten Interessen der Betreiber angezeigt ist.
 
 <sup>2</sup>
 
@@ -1075,13 +1075,13 @@ Für Betreiber, denen die Vergütung vor dem Inkrafttreten dieses Gesetzes zuges
 
 ###### Art. 73 Übergangsbestimmungen zu anderen Netzzuschlags-Verwendungen
 
-<sup>1</sup> und <sup>2</sup> …[^66]
+<sup>1</sup> und <sup>2</sup> …[^67]
 
 <sup>3</sup> Wer zwischen dem 1. August 2013 und dem Inkrafttreten dieses Gesetzes einen verbindlichen Grundsatzbescheid betreffend Gewährung einer Bürgschaft zur Risikoabsicherung von Geothermie-Anlagen in der Höhe von 50 Prozent der Investitionskosten erhalten hat, kann beim BFE bis sechs Monate nach Inkrafttreten dieses Gesetzes eine Neubeurteilung des Grundsatzbescheids nach neuem Recht beantragen. Es besteht kein Rechtsanspruch auf Erhöhung der Garantie.
 
 <sup>4</sup>
 
-Für bestehende Verträge zwischen Netzbetreibern und unabhängigen Produzenten für die Abnahme von Elektrizität aus Anlagen, die erneuerbare Energien nutzen (Mehrkostenfinanzierung), gelten die Anschlussbedingungen nach Artikel 7 des bisherigen Rechts in der Fassung vom 26. Juni 1998[^67]:
+Für bestehende Verträge zwischen Netzbetreibern und unabhängigen Produzenten für die Abnahme von Elektrizität aus Anlagen, die erneuerbare Energien nutzen (Mehrkostenfinanzierung), gelten die Anschlussbedingungen nach Artikel 7 des bisherigen Rechts in der Fassung vom 26. Juni 1998[^68]:
 
 - a. für Wasserkraftanlagen bis zum 31. Dezember 2035;
 - b. für alle übrigen Anlagen bis zum 31. Dezember 2025.
@@ -1104,15 +1104,15 @@ Für bestehende Verträge zwischen Netzbetreibern und unabhängigen Produzenten 
 
 Für Endverbraucherinnen und Endverbraucher, die eine Zielvereinbarung nach bisherigem Recht eingegangen sind, entfällt für die Rückerstattungsperioden nach Inkrafttreten dieses Gesetzes die Pflicht zur Einsetzung von mindestens 20 Prozent des Rückerstattungsbetrages für Energieeffizienzmassnahmen.
 
-###### Art. 75a[^68] Übergangsbestimmungen zu den Investitionsbeiträgen sowie den Geothermie-Erkundungsbeiträgen und -garantien
+###### Art. 75a[^69] Übergangsbestimmungen zu den Investitionsbeiträgen sowie den Geothermie-Erkundungsbeiträgen und -garantien
 
-<sup>1</sup> Wurde dem Betreiber einer Photovoltaikanlage die Einmalvergütung oder dem Betreiber einer Wasserkraft- oder Biomasseanlage der Investitionsbeitrag vor dem Inkrafttreten der Änderung vom 1. Oktober 2021 dem Grundsatz nach zugesichert, so steht ihm diese weiterhin zu. Es gelten die Bestimmungen des 5. Kapitels des bisherigen Rechts in der Fassung vom 30. September 2016[^69].
+<sup>1</sup> Wurde dem Betreiber einer Photovoltaikanlage die Einmalvergütung oder dem Betreiber einer Wasserkraft- oder Biomasseanlage der Investitionsbeitrag vor dem Inkrafttreten der Änderung vom 1. Oktober 2021 dem Grundsatz nach zugesichert, so steht ihm diese weiterhin zu. Es gelten die Bestimmungen des 5. Kapitels des bisherigen Rechts in der Fassung vom 30. September 2016[^70].
 
 <sup>2</sup> Die bis zum letzten Stichtag vor Inkrafttreten der Änderung vom 1. Oktober 2021 eingereichten vollständigen Gesuche um Investitionsbeiträge für Wasserkraftanlagen mit einer Leistung von mehr als 10 MW werden nach den Bestimmungen des 5. Kapitels des bisherigen Rechts in der Fassung vom 30. September 2016 beurteilt.
 
 <sup>3</sup> Wer vor Inkrafttreten der Änderung vom 1. Oktober 2021 ein Gesuch für einen Geothermie-Erkundungsbeitrag oder für eine Geothermie-Garantie nach Artikel 33 des bisherigen Rechts in der Fassung vom 30. September 2016 eingereicht oder bereits einen entsprechenden Vertrag abgeschlossen hat, kann beim BFE bis sechs Monate nach Inkrafttreten dieser Änderung anstelle des Geothermie-Erkundungsbeitrags oder der Geothermie-Garantie einen Investitionsbeitrag nach Artikel 27*b* Absatz 1 Buchstabe b beantragen.
 
-###### Art. 75b[^70] Übergangsbestimmung zur Änderung vom 30. September 2022 (Pflicht zur Nutzung der Sonnenenergie bei Gebäuden)
+###### Art. 75b[^71] Übergangsbestimmung zur Änderung vom 30. September 2022 (Pflicht zur Nutzung der Sonnenenergie bei Gebäuden)
 
 Die Kantone erlassen die Ausnahmebestimmungen gemäss Artikel 45*a* Absatz 2 bis zum 1. Januar 2023. Gesuche, die vor diesem Zeitpunkt eingereicht werden, unterstehen der Pflicht gemäss Artikel 45*a* Absatz 1 nicht.
 
@@ -1126,7 +1126,7 @@ Die Aufhebung und die Änderung anderer Erlasse werden im Anhang geregelt.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 2018[^71]
+Datum des Inkrafttretens: 1. Januar 2018[^72]
 
 Anhang
 
@@ -1136,13 +1136,13 @@ Anhang
 
 I
 
-Das Energiegesetz vom 26. Juni 1998[^72] wird aufgehoben.
+Das Energiegesetz vom 26. Juni 1998[^73] wird aufgehoben.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^73]
+…[^74]
 
 [^1]: SR 101
 [^2]: BBl 2013 7561
@@ -1205,15 +1205,16 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^59]: Fassung gemäss Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
 [^60]: SR 313.0
 [^61]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2022 (Dringliche Massnahmen zur kurzfristigen Bereitstellung einer sicheren Stromversorgung im Winter), in Kraft vom 1. Okt. 2022 bis zum 31. Dez. 2025 (AS 2022 543; BBl 2022 1536, 1540).
-[^62]: SR 451
-[^63]: SR 922.0
-[^64]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2022 (Dringliche Massnahmen zur kurzfristigen Bereitstellung einer sicheren Stromversorgung im Winter), in Kraft vom 1. Okt. 2022 bis zum 31. Dez. 2025 (AS 2022 543; BBl 2022 1536, 1540).
-[^65]: AS 2007 3425
-[^66]: Aufgehoben durch Ziff. I des BG vom 1. Okt. 2021, mit Wirkung seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
-[^67]: AS 1999 197
-[^68]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
-[^69]: AS 2017 6839
-[^70]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2022 (Dringliche Massnahmen zur kurzfristigen Bereitstellung einer sicheren Stromversorgung im Winter), in Kraft vom 1. Okt. 2022 bis zum 31. Dez. 2025 (AS 2022 543, dort Art. 75a; BBl 2022 1536, 1540).
-[^71]: BRB vom 1. Nov. 2017
-[^72]: [AS 1999 197; 2004 4719 Anhang Ziff. II 6; 2006 2197 Anhang Ziff. 69; 2007 3425 Anhang Ziff. 2; 2010 4285 Ziff. II 2, 5061 Ziff. I 2, 5065; 2012 3231; 2013 4505; 2014 899 Ziff. II]
-[^73]: Die Änderungen können unter AS 2017 6839 konsultiert werden.
+[^62]: Die Berichtigung der RedK der BVers vom 14. März 2023, publiziert am 15. März 2023 betrifft nur den italienischen Text (AS 2023 129).
+[^63]: SR 451
+[^64]: SR 922.0
+[^65]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2022 (Dringliche Massnahmen zur kurzfristigen Bereitstellung einer sicheren Stromversorgung im Winter), in Kraft vom 1. Okt. 2022 bis zum 31. Dez. 2025 (AS 2022 543; BBl 2022 1536, 1540).
+[^66]: AS 2007 3425
+[^67]: Aufgehoben durch Ziff. I des BG vom 1. Okt. 2021, mit Wirkung seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^68]: AS 1999 197
+[^69]: Eingefügt durch Ziff. I des BG vom 1. Okt. 2021, in Kraft seit 1. Jan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^70]: AS 2017 6839
+[^71]: Eingefügt durch Ziff. I des BG vom 30. Sept. 2022 (Dringliche Massnahmen zur kurzfristigen Bereitstellung einer sicheren Stromversorgung im Winter), in Kraft vom 1. Okt. 2022 bis zum 31. Dez. 2025 (AS 2022 543, dort Art. 75a; BBl 2022 1536, 1540).
+[^72]: BRB vom 1. Nov. 2017
+[^73]: [AS 1999 197; 2004 4719 Anhang Ziff. II 6; 2006 2197 Anhang Ziff. 69; 2007 3425 Anhang Ziff. 2; 2010 4285 Ziff. II 2, 5061 Ziff. I 2, 5065; 2012 3231; 2013 4505; 2014 899 Ziff. II]
+[^74]: Die Änderungen können unter AS 2017 6839 konsultiert werden.

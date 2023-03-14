@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/762"
 title: "Lescha dals 30 da settember 2016 d'energia (LEn)"
 short: "LEn"
 lang: "rm"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/762/20230101/rm/xml/fedlex-data-admin-ch-eli-cc-2017-762-20230101-rm-xml-2.xml"
+version: "2023-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/762/20230315/rm/xml/fedlex-data-admin-ch-eli-cc-2017-762-20230315-rm-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha d’energia
 
 (LEn)
 
-dals 30 da settember 2016 (versiun dal 1. da schaner 2023)
+dals 30 da settember 2016 (versiun dals 15 da mars 2023)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -1010,17 +1010,17 @@ Cun ina multa fin a 100 000 francs vegn chastià, tgi che fa intenziunadamain il
 
 <sup>1</sup>
 
-Fin che l’installaziun d’implants fotovoltaics gronds tenor l’alinea 2 permetta da producir en Svizra tut en tut 2 TWh per onn, valan las suandantas cundiziuns per tals implants sco er per lur conducts d’attatg:
+Fin che l’installaziun d’implants fotovoltaics gronds tenor l’alinea 2 permetta da producir en Svizra tut en tut 2 TWh per onn, valan las suandantas cundiziuns per tals implants sco er per lur conducts d’attatg:[^62]
 
 - a. lur basegn è cumprovà;
-- b. els èn d’in interess naziunal ed èn liads al lieu; en cas d’implants en objects tenor l’artitgel 5 LPNP[^62] resta en vigur l’obligaziun da schanegiar uschè bain sco pussaivel l’object, e quai cun prender mesiras da restabiliment u da cumpensaziun, sch’i vegn divergià dal princip d’in mantegniment intact;
+- b. els èn d’in interess naziunal ed èn liads al lieu; en cas d’implants en objects tenor l’artitgel 5 LPNP[^63] resta en vigur l’obligaziun da schanegiar uschè bain sco pussaivel l’object, e quai cun prender mesiras da restabiliment u da cumpensaziun, sch’i vegn divergià dal princip d’in mantegniment intact;
 - c. els n’èn betg suttamess a l’obligaziun da planisaziun;
 - d. l’interess d’als realisar ha da princip la precedenza envers auters interess naziunals, regiunals e locals;
 - e.
   els èn exclus en:
   - 1. palids e cuntradas da palì tenor l’artitgel 78 alinea 5 da la Constituziun federala,
   - 2. biotops d’impurtanza naziunala tenor l’artitgel 18*a* LPNP, e
-  - 3. en reservats d’utschels da l’aua e d’utschels migrants tenor l’artitgel 11 da la Lescha da chatscha dals 20 da zercladur 1986[^63].
+  - 3. en reservats d’utschels da l’aua e d’utschels migrants tenor l’artitgel 11 da la Lescha da chatscha dals 20 da zercladur 1986[^64].
 
 <sup>2</sup>
 
@@ -1037,7 +1037,7 @@ Ils implants fotovoltaics gronds ston ademplir las suandantas premissas:
 
 <sup>6</sup> Quest artitgel resta applitgabel per dumondas che vegnan exponidas publicamain fin ils 31 da december 2025 sco er per eventualas proceduras da recurs.
 
-###### Art. 71b[^64] Disposiziun transitorica da la midada dals 30 da settember 2022 (producziun d’electricitad supplementara tras ovras idroelectricas d’accumulaziun)
+###### Art. 71b[^65] Disposiziun transitorica da la midada dals 30 da settember 2022 (producziun d’electricitad supplementara tras ovras idroelectricas d’accumulaziun)
 
 <sup>1</sup>
 
@@ -1053,7 +1053,7 @@ Per amplifitgar l’ovra idroelectrica d’accumulaziun tenor l’alinea 2 valan
 
 ###### Art. 72 Disposiziuns transitoricas tar il sistem d’indemnisaziun per la furniziun d’electricitad e tar il supplement da rait
 
-<sup>1</sup> Ils gestiunaris da stabiliments che survegnan, il mument da l’entrada en vigur da questa lescha, gia ina indemnisaziun tenor il dretg vertent (art. 7*a* da la Lescha d’energia dals 26 da zercladur 1998[^65]), han vinavant il dretg da tala. Per il manaschi current vala il dretg nov; il Cussegl federal po prevair regulaziuns divergentas, sche quai è inditgà sin basa d’interess degns da vegnir protegids dals gestiunaris.
+<sup>1</sup> Ils gestiunaris da stabiliments che survegnan, il mument da l’entrada en vigur da questa lescha, gia ina indemnisaziun tenor il dretg vertent (art. 7*a* da la Lescha d’energia dals 26 da zercladur 1998[^66]), han vinavant il dretg da tala. Per il manaschi current vala il dretg nov; il Cussegl federal po prevair regulaziuns divergentas, sche quai è inditgà sin basa d’interess degns da vegnir protegids dals gestiunaris.
 
 <sup>2</sup>
 
@@ -1077,13 +1077,13 @@ Per gestiunaris, als quals l’indemnisaziun è vegnida garantida avant l’entr
 
 ###### Art. 73 Disposiziuns transitoricas tar autras utilisaziuns dal supplement da rait
 
-<sup>1</sup> e <sup>2</sup> …[^66]
+<sup>1</sup> e <sup>2</sup> …[^67]
 
 <sup>3</sup> Tgi che ha survegnì, tranter il 1. d’avust 2013 e l’entrada en vigur da questa lescha, ina decisiun da princip lianta concernent la concessiun d’ina garanzia en l’autezza da 50 pertschient dals custs d’investiziun per segirar las ristgas da stabiliments da geotermia, po dumandar il UFE, entaifer 6 mais suenter l’entrada en vigur da questa lescha, che la decisiun da princip vegnia giuditgada da nov tenor il dretg nov. I n’exista nagin dretg sin in augment da la garanzia.
 
 <sup>4</sup>
 
-Per contracts existents tranter ils gestiunaris da raits ed ils producents independents per la retratga d’electricitad da stabiliments che utiliseschan energias regenerablas (finanziaziun dals custs supplementars), valan las cundiziuns da colliaziun tenor l’artitgel 7 dal dretg vertent en la versiun dals 26 da zercladur 1998[^67]:
+Per contracts existents tranter ils gestiunaris da raits ed ils producents independents per la retratga d’electricitad da stabiliments che utiliseschan energias regenerablas (finanziaziun dals custs supplementars), valan las cundiziuns da colliaziun tenor l’artitgel 7 dal dretg vertent en la versiun dals 26 da zercladur 1998[^68]:
 
 - a. per ovras idraulicas fin ils 31 da december 2035;
 - b. per tut ils ulteriurs stabiliments fin ils 31 da december 2025.
@@ -1106,15 +1106,15 @@ Per contracts existents tranter ils gestiunaris da raits ed ils producents indep
 
 Per consuments finals che han fatg ina cunvegna da finamiras tenor il dretg vertent scada, per las periodas da restituziun suenter l’entrada en vigur da questa lescha, l’obligaziun d’investir almain 20 pertschient da la summa da restituziun per mesiras da l’effizienza energetica.
 
-###### Art. 75a[^68] Disposiziuns transitoricas tar las contribuziuns d’investiziun sco er tar las contribuziuns per l’exploraziun da resursas geotermicas e las garanzias per la geotermia
+###### Art. 75a[^69] Disposiziuns transitoricas tar las contribuziuns d’investiziun sco er tar las contribuziuns per l’exploraziun da resursas geotermicas e las garanzias per la geotermia
 
-<sup>1</sup> Sch’igl è vegnì garantì da princip ad in gestiunari d’in implant – avant l’entrada en vigur da la midada dal 1. d’october 2021 – ch’el survegnia ina indemnisaziun unica per in implant da fotovoltaica u ina contribuziun d’investiziun per in’ovra idraulica u per in implant da biomassa, ha el er vinavant quest dretg. Valair valan las disposiziuns dal chapitel 5 dal dretg anteriur en la versiun dals 30 da settember 2016[^69].
+<sup>1</sup> Sch’igl è vegnì garantì da princip ad in gestiunari d’in implant – avant l’entrada en vigur da la midada dal 1. d’october 2021 – ch’el survegnia ina indemnisaziun unica per in implant da fotovoltaica u ina contribuziun d’investiziun per in’ovra idraulica u per in implant da biomassa, ha el er vinavant quest dretg. Valair valan las disposiziuns dal chapitel 5 dal dretg anteriur en la versiun dals 30 da settember 2016[^70].
 
 <sup>2</sup> Las dumondas cumplettas per contribuziuns d’investiziun a favur d’ovras idraulicas cun ina prestaziun da passa 10 MW, ch’èn vegnidas inoltradas il pli tard l’ultim di da referenza avant l’entrada en vigur da la midada dal 1. d’october 2021, vegnan giuditgadas tenor las disposiziuns dal chapitel 5 dal dretg anteriur en la versiun dals 30 da settember 2016.
 
 <sup>3</sup> Tgi che ha inoltrà ina dumonda da survegnir ina contribuziun per l’exploraziun da resursas geotermicas u ina garanzia per la geotermia tenor l’artitgel 33 dal dretg anteriur en la versiun dals 30 da settember 2016 u che ha gia concludì in contract correspundent avant l’entrada en vigur da la midada dal 1. d’october 2021, po dumandar il UFE, il pli tard 6 mais suenter l’entrada en vigur da questa midada, da survegnir ina contribuziun d’investiziun tenor l’artitgel 27*b* alinea 1 litera b empè da la contribuziun d’exploraziun u da la garanzia per la geotermia.
 
-###### Art. 75b[^70] Disposiziun transitorica da la midada dals 30 da settember 2022 (obligaziun da trair a niz l’energia solara tar edifizis)
+###### Art. 75b[^71] Disposiziun transitorica da la midada dals 30 da settember 2022 (obligaziun da trair a niz l’energia solara tar edifizis)
 
 Ils chantuns decreteschan las disposiziuns davart las excepziuns tenor l’artitgel 45*a* alinea 2 fin il 1. da schaner 2023. Las dumondas che vegnan inoltradas avant questa data, n’èn betg suttamessas a l’obligaziun tenor l’artitgel 45*a* alinea 1.
 
@@ -1128,7 +1128,7 @@ L’aboliziun e la midada d’auters decrets vegnan regladas en l’agiunta.
 
 <sup>2</sup> Il Cussegl federal fixescha l’entrada en vigur.
 
-Data da l’entrada en vigur: 1. da schaner 2018[^71]
+Data da l’entrada en vigur: 1. da schaner 2018[^72]
 
 Agiunta
 
@@ -1138,13 +1138,13 @@ Agiunta
 
 I
 
-La Lescha d’energia dals 26 da zercladur 1998[^72] vegn abolida.
+La Lescha d’energia dals 26 da zercladur 1998[^73] vegn abolida.
 
 II
 
 Ils decrets qua sutvart vegnan midads sco suonda:
 
-...[^73]
+...[^74]
 
 [^1]: SR 101
 [^2]: BBl 2013 7561
@@ -1207,15 +1207,16 @@ Ils decrets qua sutvart vegnan midads sco suonda:
 [^59]: Versiun tenor la cifra I da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da schan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
 [^60]: SR 313.0
 [^61]: Integrà tras la cifra I da la LF dals 30 da sett. 2022 (mesiras urgentas per garantir a curta vista il provediment d’electricitad durant l’enviern), en vigur dal 1. d’oct. 2022 fin ils 31 da dec. 2025 (AS 2022 543; BBl 2022 1536, 1540).
-[^62]: SR 451
-[^63]: SR 922.0
-[^64]: Integrà tras la cifra I da la LF dals 30 da sett. 2022 (mesiras urgentas per garantir a curta vista il provediment d’electricitad durant l’enviern), en vigur dal 1. d’oct. 2022 fin ils 31 da dec. 2025 (AS 2022 543; BBl 2022 1536, 1540).
-[^65]: AS 2007 3425
-[^66]: Abolì tras la cifra I da la LF dal 1. d’oct. 2021, cun effect dapi il 1. da schan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
-[^67]: AS 1999 197
-[^68]: Integrà tras la cifra I da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da schan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
-[^69]: AS 2017 6839
-[^70]: Oriundamain art. 75a. Integrà tras la cifra I da la LF dals 30 da sett. 2022 (mesiras urgentas per garantir a curta vista il provediment d’electricitad durant l’enviern), en vigur dal 1. d’oct. 2022 fin ils 31 da dec. 2025 (AS 2022 543; BBl 2022 1536, 1540).
-[^71]: COCF dal 1 da nov. 2017.
-[^72]: [AS 1999 197; 2004 4719 agiunta cifra II 6; 2006 2197 agiunta cifra 69; 2007 3425 agiunta cifra 2; 2010 4285 cifra II 2, 5061 cifra I 2, 5065; 2012 3231; 2013 4505; 2014 899 cifra II]
-[^73]: Las midadas pon vegnir consultadas en la AS 2017 6839.
+[^62]: La rectificaziun da la Cumissiun da redacziun da l’AF dals 14 da mars 2023, publitgada ils 15 da mars 2023, concerna mo il text talian (AS 2023 129).
+[^63]: SR 451
+[^64]: SR 922.0
+[^65]: Integrà tras la cifra I da la LF dals 30 da sett. 2022 (mesiras urgentas per garantir a curta vista il provediment d’electricitad durant l’enviern), en vigur dal 1. d’oct. 2022 fin ils 31 da dec. 2025 (AS 2022 543; BBl 2022 1536, 1540).
+[^66]: AS 2007 3425
+[^67]: Abolì tras la cifra I da la LF dal 1. d’oct. 2021, cun effect dapi il 1. da schan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^68]: AS 1999 197
+[^69]: Integrà tras la cifra I da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da schan. 2023 (AS 2022 729; BBl 2021 1314, 1316).
+[^70]: AS 2017 6839
+[^71]: Integrà tras la cifra I da la LF dals 30 da sett. 2022 (mesiras urgentas per garantir a curta vista il provediment d’electricitad durant l’enviern), en vigur dal 1. d’oct. 2022 fin ils 31 da dec. 2025 (AS 2022 543, là art. 75a; BBl 2022 1536, 1540).
+[^72]: COCF dal 1 da nov. 2017.
+[^73]: [AS 1999 197; 2004 4719 agiunta cifra II 6; 2006 2197 agiunta cifra 69; 2007 3425 agiunta cifra 2; 2010 4285 cifra II 2, 5061 cifra I 2, 5065; 2012 3231; 2013 4505; 2014 899 cifra II]
+[^74]: Las midadas pon vegnir consultadas en la AS 2017 6839.
