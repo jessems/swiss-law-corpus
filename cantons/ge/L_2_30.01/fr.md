@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 30.01"
 title: "Règlement d’application de la loi sur l’énergie"
 lang: "fr"
-version: "2022-12-09"
-source: "https://www.lexfind.ch/tolv/223559/fr"
+version: "2023-03-15"
+source: "https://www.lexfind.ch/tolv/227064/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31667"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE L 2 30.01: Règlement d’application de la loi sur l’énergie (REn)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 9 décembre 2022
+Dernières modifications au 15 mars 2023
 
 Règlement d’application de la loi
 sur l’énergie
@@ -549,8 +549,8 @@ plusieurs sites de consommation se trouvant sur le territoire cantonal et respec
 alternatives suivantes :
 1° la réalisation dans les 2 ans des mesures raisonnables d'optimisation de la consommation au sens de
 l'alinéa 19 du présent article, qui sont rentables individuellement ou conjointement en 3 ans,
-2° la réalisation dans les 10 ans des mesures raisonnables d'optimisation de la consommation au sens
-de l'alinéa 19 du présent article, qui sont rentables individuellement ou conjointement en 4 ans pour les
+2° la réalisation dans les 10 ans des mesures raisonnables d'optimisation de la consommation au sens de
+l'alinéa 19 du présent article, qui sont rentables individuellement ou conjointement en 4 ans pour les
 procédés et en 8 ans pour les bâtiments.(29)
 10 Lorsque les conventions d'objectifs ont été conclues au sens de l'alinéa 9, lettre a, du présent article, les
 grands consommateurs remettent un rapport annuel au département, qui fait état du résultat des mesures
@@ -916,11 +916,10 @@ février 2012, et du règlement d'application de la loi sur le ramonage et les c
 de fumée, du 24 mars 1982.
 
 Section 4(19)
-Art. 14(35)
 
 Indice de dépense de chaleur
 
-Indice de dépense de chaleur et mesures en cas de dépassement du seuil
+Art. 14(35) Indice de dépense de chaleur et mesures en cas de dépassement du seuil
 Seuil et dépassement significatif
 1 Le seuil d'indice de dépense de chaleur prévu aux articles 15C, alinéa 4, et 22F, alinéa 5, de la loi, est de
 125 kWh/m2.an (450 MJ/m2.an). Il y a dépassement du seuil d'indice de dépense de chaleur lorsque l'indice de
@@ -969,10 +968,9 @@ c) des raisons de non faisabilité technique démontrées par la personne propri
 d) les propriétaires qui apportent la preuve d'être dans l'incapacité de financer les mesures d'amélioration et
 d'assainissement énergétiques.
 Art. 14A(35) Modalité et obligation de calcul de l'indice de dépense de chaleur
-1 (37)
-2 Le
-
-département organise un réseau de concessionnaires tiers professionnellement qualifiés habilités à
+1 La personne propriétaire d'un bâtiment soumis à l'obligation de calculer l'indice de dépense de chaleur peut
+procéder au calcul.(38)
+2 Le département organise un réseau de concessionnaires tiers professionnellement qualifiés habilités à
 calculer et à communiquer l'indice de dépense de chaleur.
 3 La personne propriétaire peut mandater une personne faisant partie du réseau visé à l'alinéa 2 en lui
 communiquant toutes les données nécessaires au calcul de l'indice de dépense de chaleur. La personne
@@ -993,7 +991,7 @@ de dépense de chaleur visée à l'alinéa 1. L'indice de dépense de chaleur do
 de l'enveloppe du bâtiment, d'installation de panneaux solaires thermiques, de remplacement des fenêtres ou
 d'installation d'un générateur de chaleur.
 8 L'indice de dépense de chaleur ainsi que l'emplacement et le type de système de production de chaleur sont
-des données intégrées au système d'information du territoire à Genève et sont rendues publiques par ce biais. (36)
+des données intégrées au système d'information du territoire à Genève et sont rendues publiques par ce biais.(36)
 Art. 14B(19) Décompte individuel des frais de chauffage
 Champ d’application
 1 Le décompte individuel des frais de chauffage est obligatoire pour tous les bâtiments comptant au moins 5
@@ -1001,7 +999,7 @@ utilisateurs d’une installation de chauffage central.
 Application facultative
 2 Il est facultatif pour les bâtiments qui ont fait l'objet d'un dépôt de requête définitive en autorisation de
 construire avant le 1er janvier 1993 dont la moyenne des 2 dernières années de l'indice de dépense de chaleur,
-défini à l'article 15C de la loi, est inférieure au seuil fixé à l'article 14, alinéa 1, du présent règlement. (35)
+défini à l'article 15C de la loi, est inférieure au seuil fixé à l'article 14, alinéa 1, du présent règlement.(35)
 Exemptions
 3 Sont exemptés les bâtiments visés à l’alinéa précédent qui sont notamment équipés :
 a) d’un chauffage par le sol ou par le plafond ou de toute autre installation fonctionnant sur le principe du
@@ -1131,7 +1129,7 @@ b) un prêt;(2)
 c) un dégrèvement fiscal;(2)
 d) une réduction ou la suppression des taxes et redevances pour l’utilisation du domaine public ou d’autres
 débours pour frais administratifs.(2)
-2 L’aide financière au sens de l’alinéa 1, lettres a, b et d ne constitue pas un droit pour celui qui la sollicite.(2)
+2 L’aide financière au sens de l’alinéa 1, lettres a, b et d ne constitue pas un droit pour celui qui la sollicite. (2)
 Art. 16A(8) Subvention
 1 Une subvention peut être accordée afin de favoriser le recours aux énergies renouvelables en substitution
 d’agents énergétiques non renouvelables. L’installation faisant l’objet de la demande de subvention doit être
@@ -1337,9 +1335,7 @@ délai
 Notification d'une
 100 fr.(30)
 décision d'exécution
-Art. 30(29)
-
-Dispositions transitoires(33)
+Art. 30(29) Dispositions transitoires(33)
 Modifications du 22 juillet 2015
 1 Les nouvelles conditions prévues à l'article 12O, alinéas 3, 9, lettre b, et 15, s'appliquent également aux grands
 consommateurs qui ont déjà conclu une convention d'objectifs sous l'égide de la Confédération qui a été validée
@@ -1873,6 +1869,7 @@ n.t. : 12D/4, 12Q/1
 37. a. : 14A/1 (Arrêt de la chambre
 constitutionnelle de la Cour de justice
 ACST/22/2022)
+38. n. : 14A/1
 
 13.04.2022
 
@@ -1885,5 +1882,9 @@ ACST/22/2022)
 09.12.2022
 
 09.12.2022
+
+08.03.2023
+
+15.03.2023
 
 Source SILGENEVE PUBLIC, 25
