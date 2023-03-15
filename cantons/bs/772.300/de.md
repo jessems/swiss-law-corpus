@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.300"
 title: "Gesetz über die Industriellen Werke Basel"
 lang: "de"
-version: "2021-12-13"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/772.300/versions/5379/show_as_json"
+version: "2023-03-16"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/772.300/versions/5860/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2834"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Industriellen Werke Basel
 
 (IWB-Gesetz)
 
-Vom 11. Februar 2009 (Stand 13. Dezember 2021)
+Vom 11. Februar 2009 (Stand 16. März 2023)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -103,6 +103,12 @@ beschliesst:
 <sup>3</sup> Im Bereich der Elektrizität streben die IWB an, den Absatz vollständig aus erneuerbaren Energien zu decken. Sie stellen durch Beteiligungen und/oder langfristige Lieferverträge sicher, dass durchschnittlich über fünf Jahre mindestens 80% der von den IWB an die Endkundinnen und Endkunden veräusserten Elektrizität aus erneuerbaren Energien erzeugt wird.
 
 <sup>4</sup> Die IWB beteiligen sich nicht an Grosskraftwerken, welche für die Erzeugung von Elektrizität aus nicht erneuerbaren Energien (Kernkraft, Erdgas und Kohle) angelegt sind, und vermeiden, soweit im Rahmen ihres Versorgungsauftrags wirtschaftlich tragbar, den Einkauf von Elektrizität aus solchen Grosskraftwerken.
+
+<sup>5</sup> Die Versorgung mit Erdgas zur Wärmeerzeugung im Kanton Basel-Stadt endet im Jahr 2037. In Bereichen des Fernwärmeversorgungsgebiets nach §1 Abs. 2<sup>bis</sup>, in denen bis dahin eine Abgabe von Fernwärme noch nicht möglich ist, kann der Regierungsrat auf Antrag der IWB hin zeitlich befristete Ausnahmen vorsehen. \*
+
+<sup>6</sup> Die IWB wirken darauf hin, dass die Versorgung mit Erdgas zur Wärmeerzeugung ausserhalb des Kantonsgebietes bis spätestens zum Jahr 2050 beendet wird; vorbehalten bleibt die Versorgung mit Gas auf Basis von erneuerbaren Quellen. Im Rahmen des Leistungsauftrags und der Eigentümerstrategie setzt der Regierungsrat unter Einhaltung der Grundsätze gemäss Abs. 1 entsprechende Zwischenziele. \*
+
+<sup>7</sup> Die IWB stellen sicher, dass Erweiterungen des Netzes für die Versorgung mit Erdgas zur Wärmeerzeugung nur noch im Rahmen der im Zeitpunkt des Inkrafttretens dieser Bestimmung bestehenden vertraglichen Verpflichtungen erfolgen und Investitionen in das Netz für die Erdgasversorgung zur Wärmeerzeugung bis zum Zeitpunkt der Einstellung der Versorgung mit Erdgas für die Wärmeerzeugung so weit als möglich abgeschrieben sind. \*
 
 # III. Organisation der IWB
 
@@ -554,6 +560,9 @@ KB 14.02.2009
 | 20.10.2021 | 13.12.2021 | § 1 Abs. 2<sup>bis</sup> | eingefügt | KB 23.10.2021 |
 | 20.10.2021 | 13.12.2021 | § 3 Abs. 1<sup>bis</sup> | eingefügt | KB 23.10.2021 |
 | 20.10.2021 | 13.12.2021 | § 30 Abs. 1 | geändert | KB 23.10.2021 |
+| 11.01.2023 | 16.03.2023 | § 7 Abs. 5 | eingefügt | KB 14.01.2023 |
+| 11.01.2023 | 16.03.2023 | § 7 Abs. 6 | eingefügt | KB 14.01.2023 |
+| 11.01.2023 | 16.03.2023 | § 7 Abs. 7 | eingefügt | KB 14.01.2023 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -565,6 +574,9 @@ KB 14.02.2009
 | § 3 Abs. 1<sup>bis</sup> | 20.10.2021 | 13.12.2021 | eingefügt | KB 23.10.2021 |
 | § 5 Abs. 1 | 14.12.2017 | 26.07.2018 | geändert | KB 16.12.2017 |
 | § 5 Abs. 2 | 16.11.2016 | 01.10.2017 | geändert | KB 03.12.2016 |
+| § 7 Abs. 5 | 11.01.2023 | 16.03.2023 | eingefügt | KB 14.01.2023 |
+| § 7 Abs. 6 | 11.01.2023 | 16.03.2023 | eingefügt | KB 14.01.2023 |
+| § 7 Abs. 7 | 11.01.2023 | 16.03.2023 | eingefügt | KB 14.01.2023 |
 | § 8 Abs. 2 | 11.01.2017 | 26.02.2017 | eingefügt | KB 14.01.2017 |
 | § 9 Abs. 1 | 11.01.2017 | 26.02.2017 | geändert | KB 14.01.2017 |
 | § 9 Abs. 3 | 11.01.2017 | 26.02.2017 | geändert | KB 14.01.2017 |
