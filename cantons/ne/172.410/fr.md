@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "172.410"
 title: "Règlement d'application de la loi sur le fonds d'aide aux communes"
 lang: "fr"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/226029/fr"
+version: "2023-03-17"
+source: "https://www.lexfind.ch/tolv/230183/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11193"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement d'application
 de la loi sur le fonds d'aide aux communes (RALFAC)
 
 Etat au
-1er janvier 2015
+17 mars 2023
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le fonds d'aide aux communes (LFAC), du 3 décembre 20011);
@@ -36,9 +36,9 @@ communes (LFAC), du 3 décembre 2001 (ci-après: la loi).
 Engagements
 annuels
 
-Art. 2 1Le total des engagements d'un exercice annuel pour le fonds d'aide
-aux communes (ci-après: le fonds) doit si possible être limité à 10% du capital
-du fonds.
+Art. 2 1Le total des engagements d'un exercice annuel pour le fonds d'aide aux
+communes (ci-après: le fonds) doit si possible être limité à 10% du capital du
+fonds.
 2
 
 Si ce capital est réduit à moins de 5 millions de francs, la limite ci-dessus est
@@ -107,8 +107,8 @@ forme et les conditions éventuelles de l'aide.
 2
 
 On entend par investissements rentabilisables, au sens de l'article 6, alinéa 3,
-lettre a, de la loi, des investissements financés par des ventes à des
-particuliers (par exemple: eau, électricité, gaz, chauffage à distance).
+lettre a, de la loi, des investissements financés par des ventes à des particuliers
+(par exemple: eau, électricité, gaz, chauffage à distance).
 3
 
 Les prêts sont généralement remboursables en vingt ans.
@@ -121,10 +121,10 @@ de la loi si cette aide est de nature à consolider ou à améliorer la position
 ou plusieurs communes en situation financière difficile.
 2
 
-Une aide d'assainissement du bilan, accompagnée éventuellement d'un prêt
-de trésorerie, peut en outre être exceptionnellement accordée à une commune
-en situation de déficit structurel, dont la fortune nette s'amenuise fortement et
-qui décide une augmentation sensible de son coefficient d'impôt.
+Une aide d'assainissement du bilan, accompagnée éventuellement d'un prêt de
+trésorerie, peut en outre être exceptionnellement accordée à une commune en
+situation de déficit structurel, dont la fortune nette s'amenuise fortement et qui
+décide une augmentation sensible de son coefficient d'impôt.
 
 III. Aides de fonctionnement
 Conditions fiscales Art. 10
@@ -187,13 +187,13 @@ forme
 
 Art. 14 1Les aides à la collaboration intercommunale ne peuvent êtres
 octroyées que pour des domaines dans lesquels la collaboration n'est ni
-imposée ni subventionnée, notamment par le biais d'un taux plus favorable,
-par l'Etat.
+imposée ni subventionnée, notamment par le biais d'un taux plus favorable, par
+l'Etat.
 2
 
-Celles concernant les investissements sont octroyées sur requête des
-Conseils communaux concernés, sous forme d'un subside fixé en proportion
-de l'investissement à charge de chaque commune.
+Celles concernant les investissements sont octroyées sur requête des Conseils
+communaux concernés, sous forme d'un subside fixé en proportion de
+l'investissement à charge de chaque commune.
 3
 
 Celles concernant les dépenses de fonctionnement sont octroyées sur
@@ -221,26 +221,32 @@ fusion réunissant au moins deux communes parties au premier projet est
 accepté jusqu'au 31 décembre 2020.
 2
 
-Le subside octroyé pour les projets de fusion de communes qui ne
-remplissent pas les conditions de l'alinéa premier est de 200 francs par
-habitant.
+Le subside octroyé pour les projets de fusion de communes qui ne remplissent
+pas les conditions de l'alinéa premier est de 200 francs par habitant.
 3
 
-Ces montants sont pondérés par le coefficient d'impôt relatif moyen et
-l'inverse du revenu fiscal moyen de l'ensemble des communes concernées.
-4
+Ces montants sont augmentés de 5% si le coefficient fiscal moyen des
+communes concernées est supérieur au coefficient fiscal moyen de l’ensemble
+des communes de 10% ou plus.
+3bis
 
-Le chiffre de la population ainsi que le coefficient d'impôt relatif moyen et le
-revenu fiscal relatif moyen sont ceux connus au moment de la décision
-préalable rendue par le Conseil d'Etat en application de l'article 21 ci-après.
+Ces montants sont diminués de 5% si le coefficient fiscal moyen des
+communes concernées est inférieur au coefficient fiscal moyen de l’ensemble
+des communes de 10% ou plus.
 
 4)
 
-Teneur selon A du 22 juin 2015 (FO 2015 N° 25) avec effet rétroactif au 1 er janvier 2015
+Teneur selon A du 22 juin 2015 (FO 2015 N° 25) avec effet rétroactif au 1 er janvier 2015 et A
+du 15 mars 2023 (FO 2023 N° 11) avec effet dès sa publication à la Feuille officielle
 
 3
 
 172.410
+4
+
+Le chiffre de la population ainsi que le coefficient d'impôt relatif moyen et le
+revenu fiscal relatif moyen sont ceux connus au moment de la décision préalable
+rendue par le Conseil d'Etat en application de l'article 21 ci-après.
 5
 
 Exceptionnellement, le Conseil d'Etat peut allouer un subside supérieur au
@@ -248,26 +254,26 @@ montant par habitant fixé à l'alinéa premier, s'agissant de communes dans une
 situation financière difficile malgré un coefficient d'impôt élevé.
 Plafond d'aide
 
-Art. 18 1Lorsque la population d'une des communes qui fusionnent est
-supérieure à 2500 habitants, la part du subside de cette commune se calcule
-sur une population de 2500 habitants.
+Art. 185) 1Lorsque la population d’une des communes qui fusionnent est
+supérieure à 5’000 habitants, la part du subside de cette commune se calcule
+sur une population de 5’000 habitants.
 2
 
-Un plafond plus élevé, de 5000 habitants au maximum, peut
-exceptionnellement être admis pour des communes de plus de 10.000
-habitants.
+Un plafond plus élevé, de 10'000 habitants au maximum, peut
+exceptionnellement être admis pour les communes de plus de 10'000 habitants.
 Aide en cas de
 fusions
 successives
 
-Art. 19 En cas de fusions successives, les anciennes communes qui ont été
-prises en considération pour le calcul d'un premier subside ne le seront plus
-pour le calcul du ou des subsides complémentaires.
+Art. 196) En cas de fusions successives, les anciennes communes qui ont été
+prises en considération pour le calcul d’un précédent subside ne le seront à
+nouveau qu’au terme d’une période de 8 ans suivant l’entrée en vigueur du
+précédent projet de fusion.
 
 Convention de
 fusion
 
-Art. 205) 1Les communes qui envisagent une fusion adoptent une convention
+Art. 207) 1Les communes qui envisagent une fusion adoptent une convention
 de fusion qui comprend au moins les indications suivantes:
 a) noms des anciennes communes et nom de la commune fusionnée;
 b) date de la fusion;
@@ -281,20 +287,36 @@ g) acquisition du droit de cité de la commune fusionnée par les citoyens des
 anciennes communes.
 2
 
-Les communes désireuses de bénéficier des clauses suivantes doivent les
-faire figurer dans la convention de fusion:
+Les communes désireuses de bénéficier des clauses suivantes doivent les faire
+figurer dans la convention de fusion:
 a) garantie d'un siège au Conseil général;
 b) avancement ou retardement de la date de l'élection générale.
 Procédure de
 fusion
 
 Art. 21 1Dans un premier temps, les communes intéressées présentent au
-Conseil d'Etat un projet de convention selon le modèle défini à l'article 20,
-signé par tous les Conseils communaux.
+Conseil d'Etat un projet de convention selon le modèle défini à l'article 20, signé
+par tous les Conseils communaux.
 2
 
 Sur proposition du département, le Conseil d'Etat rend une décision préalable,
 fixant notamment le montant de l'aide d'encouragement.
+
+5)
+
+6)
+
+7)
+
+4
+
+Teneur selon A du 15 mars 2023 (FO 2023 N° 11) avec effet dès sa publication à la Feuille
+officielle
+Teneur selon A du 15 mars 2023 (FO 2023 N° 11) avec effet dès sa publication à la Feuille
+officielle
+Teneur selon A du 23 avril 2007 (FO 2007 N° 30)
+
+172.410
 3
 
 Le projet de convention, éventuellement amendé, est ensuite soumis aux
@@ -308,28 +330,20 @@ La fusion exige l'accord de toutes les communes intéressées.
 
 Une fois acquis l'accord de celles-ci, la convention de fusion est transmise au
 Conseil d'Etat, pour sanction.
-
-5)
-
-4
-
-Teneur selon A du 23 avril 2007 (FO 2007 N° 30)
-
-172.410
 6
 
-La sanction n'intervient qu'après l'approbation de la fusion par le Grand
-Conseil, au travers d'une loi modifiant l'article 2 LCo (Tableau des communes),
-soumise au référendum facultatif.
+La sanction n'intervient qu'après l'approbation de la fusion par le Grand Conseil,
+au travers d'une loi modifiant l'article 2 LCo (Tableau des communes), soumise
+au référendum facultatif.
 Versement du
 subside
 
-Art. 226) 1Le subside d'aide à la fusion est versé en 3 tranches successives,
-le premier tiers étant versé l'année de l'entrée en vigueur de la fusion.
+Art. 228) 1Le subside d'aide à la fusion est versé en 3 tranches successives, le
+premier tiers étant versé l'année de l'entrée en vigueur de la fusion.
 2
 
-L'Etat peut, selon ses disponibilités, verser des acomptes annuels supérieurs
-à ceux prévus à l'alinéa 1er et diminuer ainsi l'échelonnement des versements.
+L'Etat peut, selon ses disponibilités, verser des acomptes annuels supérieurs à
+ceux prévus à l'alinéa 1er et diminuer ainsi l'échelonnement des versements.
 
 V. Dispositions finales
 Abrogation
@@ -337,8 +351,8 @@ Abrogation
 Art. 23 Sont abrogés:
 – le règlement d'exécution de la loi concernant la création et l'utilisation du
 fonds de compensation destiné à venir en aide aux communes dont la
-situation financière est difficile, du 8 février 19527),
-– l'arrêté provisoire d'exécution de la LFAC, du 30 janvier 20028).
+situation financière est difficile, du 8 février 19529),
+– l'arrêté provisoire d'exécution de la LFAC, du 30 janvier 200210).
 
 Exécution
 
@@ -357,12 +371,11 @@ Le présent règlement entre en vigueur immédiatement.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-6)
-7)
 8)
 
 Teneur selon A du 24 octobre 2012 (FO 2012 N° 44) avec effet au 1 er novembre 2012
 RLN II 354
-Non publié
+10) Non publié
+9)
 
 5
