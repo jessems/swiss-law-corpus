@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/135"
 title: "Ordonnance du 16 mars 2023 sur les prêts d'aide supplémentaires sous forme de liquidités et l'octroi par la Confédération de garanties du risque de défaillance pour les prêts d'aide sous forme de liquidités de la Banque nationale suisse à des banques d'importance systémique"
 lang: "fr"
-version: "2023-03-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/135/20230316/fr/xml/fedlex-data-admin-ch-eli-cc-2023-135-20230316-fr-xml-3.xml"
+version: "2023-03-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/135/20230319/fr/xml/fedlex-data-admin-ch-eli-cc-2023-135-20230319-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance<br>sur les prêts d’aide supplémentaires sous forme de liquidités et l’octroi par la Confédération de garanties du risque de défaillance pour les prêts d’aide sous forme de liquidités de la Banque nationale suisse à des banques d’importance systémique
 
-du 16 mars 2023 (État le 16 mars 2023)
+du 16 mars 2023 (État le 19 mars 2023)
 
 Le Conseil fédéral suisse,
 
@@ -35,7 +35,8 @@ La présente ordonnance régit:
 - e. les intérêts, les primes de risque, la prime de mise à disposition et les frais pour les prestations de tiers;
 - f. les obligations de l’emprunteuse;
 - g. d’autres mesures, et
-- h. les privilèges des créances en lien avec les prêts d’aide sous forme de liquidités.
+- h. les privilèges des créances en lien avec les prêts d’aide sous forme de liquidités;
+- i.[^2] la garantie contre les pertes.
 
 <sup>2</sup> L’ordonnance vise à contribuer à la stabilité de l’économie et du système financier suisses en cas de développements imprévus.
 
@@ -43,9 +44,9 @@ La présente ordonnance régit:
 
 <sup>1</sup>
 
-On entend par prêts d’aide sous forme de liquidités de la Banque nationale à une banque d’importance systémique ou faisant partie d’un groupe financier d’importance systémique au sens de l’art. 7 de la loi du 8 novembre 1934 sur les banques (LB)[^2] (l’emprunteuse):
+On entend par prêts d’aide sous forme de liquidités de la Banque nationale à une banque d’importance systémique ou faisant partie d’un groupe financier d’importance systémique au sens de l’art. 7 de la loi du 8 novembre 1934 sur les banques (LB)[^3] (l’emprunteuse):
 
-- a. les prêts d’aide extraordinaires sous forme de liquidités: prêts d’aide sous forme de liquidités au sens des directives générales de la Banque nationale suisse du 25 mars 2004 sur ses instruments de politique monétaire[^3] (état le 1<sup>er</sup> juillet 2021);
+- a. les prêts d’aide extraordinaires sous forme de liquidités: prêts d’aide sous forme de liquidités au sens des directives générales de la Banque nationale suisse du 25 mars 2004 sur ses instruments de politique monétaire[^4] (état le 1<sup>er</sup> juillet 2021);
 - b. les prêts d’aide supplémentaires sous forme de liquidités: prêts d’aide sous forme de liquidités octroyés en plus des prêts d’aide extraordinaires sous forme de liquidités et garantis par un privilège des créances;
 - c. les prêts d’aide sous forme de liquidités assortis d’une garantie du risque de défaillance: prêts d’aide sous forme de liquidités qui vont au-delà des prêts d’aide supplémentaires sous forme de liquidités, et qui sont garantis par un privilège des créances et une garantie du risque de défaillance.
 
@@ -55,13 +56,13 @@ On entend par prêts d’aide sous forme de liquidités de la Banque nationale �
 
 ###### Art. 3
 
-<sup>1</sup> En dérogation à l’art. 219, al. 4, de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP)[^4], les créances de la Banque nationale découlant de prêts d’aide supplémentaires sous forme de liquidités sont attribuées à la deuxième classe selon l’art. 219, al. 4, LP. En dérogation à l’art. 220, al. 1, LP, les autres créances de la deuxième classe visées à l’art. 219, al. 4, let. a à f, LP doivent être acquittées au préalable.
+<sup>1</sup> En dérogation à l’art. 219, al. 4, de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP)[^5], les créances de la Banque nationale découlant de prêts d’aide supplémentaires sous forme de liquidités sont attribuées à la deuxième classe selon l’art. 219, al. 4, LP. En dérogation à l’art. 220, al. 1, LP, les autres créances de la deuxième classe visées à l’art. 219, al. 4, let. a à f, LP doivent être acquittées au préalable.
 
-<sup>2</sup> Le Conseil fédéral fixe le montant maximal que la Banque nationale peut verser au titre de prêts d’aide supplémentaires sous forme de liquidités. Le Conseil fédéral consulte au préalable la Banque nationale.
+<sup>2</sup> Le Conseil fédéral fixe le montant maximal que la Banque nationale peut verser, par groupe financier, au titre de prêts d’aide supplémentaires sous forme de liquidités. Le Conseil fédéral consulte au préalable la Banque nationale.[^6]
 
 <sup>3</sup> La Banque nationale détermine au demeurant les conditions qui régissent les prêts d’aide supplémentaires sous forme de liquidités. Dans le cadre du montant maximal fixé par le Conseil fédéral selon l’al. 2, la Banque nationale peut octroyer différents prêts d’aide supplémentaires sous forme de liquidités à plusieurs banques au sens de l’art. 2, al. 1, au sein d’un même groupe financier.
 
-<sup>4</sup> Les art. 4, al. 3, 8, al. 1 et 7, 9 et 10, al. 1, s’appliquent par analogie à l’octroi des prêts d’aide supplémentaires sous forme de liquidités.
+<sup>4</sup> Les art. 4, al. 3 et 4, 8, al. 1 et 7, 9 et 10, al. 1, s’appliquent par analogie à l’octroi des prêts d’aide supplémentaires sous forme de liquidités.[^7]
 
 # Section 3 Prêts d’aide sous forme de liquidités assortis d’une <br>garantie du risque de défaillance
 
@@ -87,7 +88,11 @@ Pour l’octroi d’une garantie du risque de défaillance, les conditions suiva
 
 ###### Art. 5 Approbation de crédits
 
-L’approbation du crédit d’engagement nécessaire se fonde sur l’art. 28 de la loi du 7 octobre 2005 sur les finances[^5].
+L’approbation du crédit d’engagement nécessaire se fonde sur l’art. 28 de la loi du 7 octobre 2005 sur les finances[^8].
+
+###### Art. 5a[^9] Fonds propres de base supplémentaires
+
+Au moment de l’approbation de crédits visée à l’art. 5, la FINMA peut ordonner à l’emprunteuse et au groupe financier d’amortir des fonds propres de base supplémentaires.
 
 ###### Art. 6 Échange d’informations et traitement des données
 
@@ -95,13 +100,13 @@ L’approbation du crédit d’engagement nécessaire se fonde sur l’art. 28 d
 
 <sup>2</sup> Les autorités visées à l’al. 1 ainsi que le Contrôle fédéral des finances et les tiers chargés de l’exécution de la présente ordonnance peuvent traiter, apparier et se communiquer mutuellement des données personnelles et autres informations, dans la mesure où cela est nécessaire l’exécution de la présente ordonnance, c’est-à-dire à l’octroi, à l’administration, à la surveillance et au traitement des prêts d’aide sous forme de liquidités et des sûretés, ou encore à la surveillance des marchés.
 
-<sup>3</sup> L’accès à ces informations et à ces données en vertu de la loi du 17 décembre 2004 sur la transparence[^6] est exclu.
+<sup>3</sup> L’accès à ces informations et à ces données en vertu de la loi du 17 décembre 2004 sur la transparence[^10] est exclu.
 
 ###### Art. 7 Réduction des risques et remboursement
 
 <sup>1</sup> La FINMA et la Banque nationale en tant que prêteur veillent dans la mesure du possible à ce que les risques encourus par la Confédération du fait des garanties du risque de défaillance soient réduits.
 
-<sup>2</sup> En plus de son activité de surveillance, la FINMA surveille l’utilisation des prêts d’aide sous forme de liquidités assortis d’une garantie du risque de défaillance. À cet effet, elle peut notamment appliquer toutes les mesures prévues à l’art. 26 LB[^7], que des mesures protectrices aient été prises ou non.
+<sup>2</sup> En plus de son activité de surveillance, la FINMA surveille l’utilisation des prêts d’aide sous forme de liquidités assortis d’une garantie du risque de défaillance. À cet effet, elle peut notamment appliquer toutes les mesures prévues à l’art. 26 LB[^11], que des mesures protectrices aient été prises ou non.
 
 <sup>3</sup> L’emprunteuse doit rembourser les prêts d’aide sous forme de liquidités assortis d’une garantie du risque de défaillance avant les autres prêts que la Banque nationale lui a octroyés. Le remboursement préalable de prêts d’aide extraordinaire sous forme de liquidités est réservé s’il n’existe plus de sûretés suffisantes pour ces prêts en raison de l’évolution du marché ou si la Confédération a préalablement consenti, dans des cas justifiés, au remboursement préalable de prêts d’aide extraordinaires ou supplémentaires sous forme de liquidités.
 
@@ -135,15 +140,29 @@ Pendant la durée du contrat de crédit-cadre conclu entre la Banque nationale e
 
 <sup>3</sup> L’emprunteuse et les sociétés du groupe qui y sont directement ou indirectement liées ne doivent effectuer aucun acte qui pourrait retarder ou compromettre le remboursement des prêts ainsi que le paiement intégral des intérêts et des primes visés à l’art. 8, ni omettre un acte qui contribuerait au remboursement du prêt ainsi qu’au paiement intégral des intérêts et des primes visés à l’art. 8.
 
+<sup>4</sup> Les obligations visées à l’al. 1 ne s’appliquent pas si l’emprunteuse ou le groupe financier est repris par une société tierce et que l’emprunteuse ou le groupe financier est absorbé par une entité de ladite société tierce.[^12]
+
 ###### Art. 10 Autres mesures
 
 <sup>1</sup> En cas de recours à un prêt d’aide sous forme de liquidités assorti d’une garantie du risque de défaillance, la FINMA peut exiger le remplacement total ou partiel de l’organe chargé de la haute direction, de la surveillance et du contrôle ainsi que de l’organe de direction de l’emprunteuse, si la FINMA juge qu’une telle mesure est nécessaire à la poursuite de l’activité de l’emprunteuse.
 
-<sup>2</sup> Conformément à l’art. 10*a* LB[^8], le DFF rend une décision portant sur des mesures liées à la rémunération. La FINMA contrôle sa mise en œuvre.
+<sup>2</sup> Conformément à l’art. 10*a* LB[^13], le DFF rend une décision portant sur des mesures liées à la rémunération. La FINMA contrôle sa mise en œuvre.
+
+###### Art. 10a[^14] Dérogations à la loi sur la fusion
+
+<sup>1</sup>
+
+Concernant les transactions selon la loi du 3 octobre 2003 sur la fusion (LFus)[^15] entre des banques surveillées par la FINMA qui sont d’importance systémique ou font partie d’un groupe financier d’importance systémique au sens de l’art. 7 LB et qui sont actives sur le plan international ou leurs sociétés de groupe, dans la mesure où cela est nécessaire à la protection de l’économie suisse et du système financier suisse, les règles suivantes s’appliquent:
+
+- a. l’exécution de telles transactions ne nécessite pas de décision de la part des assemblées générales des sociétés concernées si les transactions s’effectuent avec l’accord de la FINMA;
+- b. les art. 11, 14, 15 et 16 LFus ne s’appliquent pas si les transactions s’effectuent avec l’accord de la FINMA;
+- c. il est possible, avec l’accord de la FINMA, de déroger à d’autres exigences en matière de transactions fixées dans la LFus si les circonstances particulières l’exigent; en pareil cas, la FINMA consulte au préalable les autorités cantonales du registre de commerce concernées ainsi que l’Office fédéral du registre du commerce.
+
+<sup>2</sup> Les décisions de la FINMA sont contraignantes pour les autorités du registre du commerce.
 
 ###### Art. 11 Privilège des créances s’appliquant aux créances découlant de prêts d’aide sous forme de liquidités assortis d’une garantie du risque de défaillance
 
-En dérogation à l’art. 219, al. 4, LP[^9], les créances de la Banque nationale découlant de prêts d’aide sous forme de liquidités assortis d’une garantie du risque de défaillance ainsi que les intérêts et les primes courus visés à l’art. 8 sont attribués à la deuxième classe selon l’art. 219, al. 4, LP. En dérogation à l’art. 220, al. 1, LP, les autres créances de la deuxième classe visées à l’art. 219, al. 4, let. a à f, LP ainsi que les créances découlant de prêts d’aide supplémentaires sous forme de liquidités doivent être acquittées au préalable.
+En dérogation à l’art. 219, al. 4, LP[^16], les créances de la Banque nationale découlant de prêts d’aide sous forme de liquidités assortis d’une garantie du risque de défaillance ainsi que les intérêts et les primes courus visés à l’art. 8 sont attribués à la deuxième classe selon l’art. 219, al. 4, LP. En dérogation à l’art. 220, al. 1, LP, les autres créances de la deuxième classe visées à l’art. 219, al. 4, let. a à f, LP ainsi que les créances découlant de prêts d’aide supplémentaires sous forme de liquidités doivent être acquittées au préalable.
 
 ###### Art. 12 Recours à la garantie du risque de défaillance par la Banque nationale
 
@@ -162,9 +181,27 @@ Les créances couvertes par une garantie du risque de défaillance deviennent ex
 
 ###### Art. 14 Dispositions pénales
 
-<sup>1</sup> À moins qu’il n’ait commis une infraction plus grave au sens du code pénal<sup>[^10]</sup>, est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, intentionnellement, contrevient aux obligations visées à l’art. 9.
+<sup>1</sup> À moins qu’il n’ait commis une infraction plus grave au sens du code pénal<sup>[^17]</sup>, est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, intentionnellement, contrevient aux obligations visées à l’art. 9.
 
-<sup>2</sup> La compétence en la matière repose sur l’art. 50 de la loi du 22 juin 2007 sur la surveillance des marchés financiers[^11].
+<sup>2</sup> La compétence en la matière repose sur l’art. 50 de la loi du 22 juin 2007 sur la surveillance des marchés financiers[^18].
+
+# Section 3a[^19] Garantie contre les pertes
+
+###### Art. 14a
+
+<sup>1</sup> Dans le cadre d’une transaction au sens de la LFus entre des banques surveillées par la FINMA qui sont d’importance systémique ou font partie d’un groupe financier d’importance systémique au sens de l’art. 7 LB et qui sont actives sur le plan international, la Confédération peut accorder à la banque repreneuse une garantie contre les pertes liées aux actifs à liquider de la banque reprise.
+
+<sup>2</sup> L’art. 5 s’applique par analogie à l’octroi de la garantie contre les pertes. Celle-ci s’élève au maximum à 9 milliards de francs suisses.
+
+<sup>3</sup>
+
+Pour le versement de la garantie contre les pertes, les conditions suivantes doivent être remplies:
+
+- a. tous les actifs à liquider ont été réalisés définitivement;
+- b. la banque repreneuse visée à l’al. 1 a assumé les pertes définitives de 5 milliards de francs suisses sur les actifs à liquider;
+- c. la FINMA surveille le respect des conditions fixées aux let. a et b et confirme à la Confédération la perte de 5 milliards de francs suisses subie définitivement par la banque repreneuse et la perte définitive qui doit être couverte par la garantie.
+
+<sup>4</sup> Les détails de la garantie contre les pertes sont réglés dans le contrat de garantie conclu par la Confédération et la banque repreneuse visée à l’al. 1.
 
 # Section 4 Entrée en vigueur
 
@@ -175,13 +212,21 @@ Les créances couvertes par une garantie du risque de défaillance deviennent ex
 <sup>2</sup> Elle a effet pendant six mois à compter de la date d’entrée en vigueur.
 
 [^1]: RS 101
-[^2]: RS 952.0
-[^3]: www.snb.ch > La BNS > Directives et règlements > Directives générales de la Banque nationale suisse du 25 mars 2004 sur ses instruments de politique monétaire
-[^4]: RS 281.1
-[^5]: RS 611.0
-[^6]: RS 152.3
-[^7]: RS 952.0
-[^8]: RS 952.0
-[^9]: RS 281.1
-[^10]: RS 311.0
-[^11]: RS 956.1
+[^2]: Introduite par le ch. I de l’O du 19 mars 2023, en vigueur depuis le 19 mars 2023 à 20 heures (RO 2023 136).
+[^3]: RS 952.0
+[^4]: www.snb.ch > La BNS > Directives et règlements > Directives générales de la Banque nationale suisse du 25 mars 2004 sur ses instruments de politique monétaire
+[^5]: RS 281.1
+[^6]: Nouvelle teneur selon le ch. I de l’O du 19 mars 2023, en vigueur depuis le 19 mars 2023 à 20 heures (RO 2023 136).
+[^7]: Nouvelle teneur selon le ch. I de l’O du 19 mars 2023, en vigueur depuis le 19 mars 2023 à 20 heures (RO 2023 136).
+[^8]: RS 611.0
+[^9]: Introduit par le ch. I de l’O du 19 mars 2023, en vigueur depuis le 19 mars 2023 à 20 heures (RO 2023 136).
+[^10]: RS 152.3
+[^11]: RS 952.0
+[^12]: Introduit par le ch. I de l’O du 19 mars 2023, en vigueur depuis le 19 mars 2023 à 20 heures (RO 2023 136).
+[^13]: RS 952.0
+[^14]: Introduit par le ch. I de l’O du 19 mars 2023, en vigueur depuis le 19 mars 2023 à 20 heures (RO 2023 136).
+[^15]: RS 221.301
+[^16]: RS 281.1
+[^17]: RS 311.0
+[^18]: RS 956.1
+[^19]: Introduite par le ch. I de l’O du 19 mars 2023, en vigueur depuis le 19 mars 2023 à 20 heures (RO 2023 136).
