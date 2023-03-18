@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/135"
 title: "Verordnung vom 16. März 2023 über zusätzliche Liquiditätshilfe-Darlehen und die Gewährung von Ausfallgarantien des Bundes für Liquiditätshilfe-Darlehen der Schweizerischen Nationalbank an systemrelevante Banken"
 lang: "de"
-version: "2023-03-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/135/20230316/de/xml/fedlex-data-admin-ch-eli-cc-2023-135-20230316-de-xml-3.xml"
+version: "2023-03-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/135/20230319/de/xml/fedlex-data-admin-ch-eli-cc-2023-135-20230319-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung <br>über zusätzliche Liquiditätshilfe-Darlehen und die Gewährung von Ausfallgarantien des Bundes für Liquiditätshilfe-Darlehen der Schweizerischen Nationalbank an systemrelevante Banken
 
-vom 16. März 2023 (Stand am 16. März 2023)
+vom 16. März 2023 (Stand am 19. März 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -35,7 +35,8 @@ Diese Verordnung regelt:
 - e. die Zinsen, die Risikoprämien, die Bereitstellungsprämie und die Kosten für Leistungen Dritter;
 - f. die Pflichten der Darlehensnehmerin;
 - g. weitere Massnahmen; und
-- h. die Konkursprivilegien im Zusammenhang mit Liquiditätshilfe-Darlehen.
+- h. die Konkursprivilegien im Zusammenhang mit Liquiditätshilfe-Darlehen;
+- i.[^2] die Garantie zur Verlustabsicherung.
 
 <sup>2</sup> Die Verordnung soll dazu beitragen, die Stabilität der Schweizer Volkswirtschaft und des schweizerischen Finanzsystems bei unvorhergesehenen Entwicklungen zu sichern.
 
@@ -43,9 +44,9 @@ Diese Verordnung regelt:
 
 <sup>1</sup>
 
-Als Liquiditätshilfe-Darlehen der Nationalbank an eine Bank, die systemrelevant oder Teil einer systemrelevanten Finanzgruppe nach Artikel 7 des Bankengesetzes vom 8. November 1934[^2] (BankG) ist (Darlehensnehmerin), gelten:
+Als Liquiditätshilfe-Darlehen der Nationalbank an eine Bank, die systemrelevant oder Teil einer systemrelevanten Finanzgruppe nach Artikel 7 des Bankengesetzes vom 8. November 1934[^3] (BankG) ist (Darlehensnehmerin), gelten:
 
-- a. Ausserordentliche Liquiditätshilfe-Darlehen: Liquiditätshilfe-Darlehen nach den Richtlinien vom 25. März 2004[^3] der Schweizerischen Nationalbank über das geldpolitische Instrumentarium (Stand: 1. Juli 2021).
+- a. Ausserordentliche Liquiditätshilfe-Darlehen: Liquiditätshilfe-Darlehen nach den Richtlinien vom 25. März 2004[^4] der Schweizerischen Nationalbank über das geldpolitische Instrumentarium (Stand: 1. Juli 2021).
 - b. Zusätzliche Liquiditätshilfe-Darlehen: Liquiditätshilfe-Darlehen, die zusätzlich zu den ausserordentlichen Liquiditätshilfe-Darlehen gewährt werden und über ein Konkursprivileg gesichert werden.
 - c. Liquiditätshilfe-Darlehen mit Ausfallgarantie: Liquiditätshilfe-Darlehen, die über die zusätzlichen Liquiditätshilfe-Darlehen hinausgehen und über ein Konkursprivileg sowie eine Ausfallgarantie des Bundes gesichert werden.
 
@@ -55,13 +56,13 @@ Als Liquiditätshilfe-Darlehen der Nationalbank an eine Bank, die systemrelevant
 
 ###### Art. 3
 
-<sup>1</sup> In Abweichung von Artikel 219 Absatz 4 des Bundesgesetzes vom 11. April 1889[^4] über Schuldbetreibung und Konkurs (SchKG) werden Forderungen der Nationalbank aus zusätzlichen Liquiditätshilfe-Darlehen der zweiten Klasse nach Artikel 219 Absatz 4 SchKG zugewiesen. In Abweichung von Artikel 220 Absatz 1 SchKG sind die übrigen Forderungen innerhalb der zweiten Klasse gemäss Artikel 219 Absatz 4 Buchstaben a – f SchKG vorab zu befriedigen.
+<sup>1</sup> In Abweichung von Artikel 219 Absatz 4 des Bundesgesetzes vom 11. April 1889[^5] über Schuldbetreibung und Konkurs (SchKG) werden Forderungen der Nationalbank aus zusätzlichen Liquiditätshilfe-Darlehen der zweiten Klasse nach Artikel 219 Absatz 4 SchKG zugewiesen. In Abweichung von Artikel 220 Absatz 1 SchKG sind die übrigen Forderungen innerhalb der zweiten Klasse gemäss Artikel 219 Absatz 4 Buchstaben a – f SchKG vorab zu befriedigen.
 
-<sup>2</sup> Der Bundesrat bestimmt die Höhe der von der Nationalbank maximal auszahlbaren zusätzlichen Liquiditätshilfe-Darlehen. Der Bundesrat konsultiert vorgängig die Nationalbank.
+<sup>2</sup> Der Bundesrat bestimmt die Höhe der von der Nationalbank höchstens auszahlbaren zusätzlichen Liquiditätshilfe-Darlehen pro Finanzgruppe. Der Bundesrat konsultiert vorgängig die Nationalbank.[^6]
 
 <sup>3</sup> Im Übrigen bestimmt die Nationalbank die Bedingungen der zusätzlichen Liquiditäts-Darlehen. Die Nationalbank kann im Rahmen der vom Bundesrat nach Absatz 2 bestimmten maximalen Höhe separate zusätzliche Liquiditäts-Darlehen an mehrere Banken gemäss Artikel 2 Absatz 1 innerhalb der gleichen Finanzgruppe gewähren.
 
-<sup>4</sup> Die Artikel 4 Absatz 3, 8 Absätze 1 und 7, 9 sowie 10 Absatz 1 gelten analog auch bei Gewährung eines zusätzlichen Liquiditätshilfe-Darlehens.
+<sup>4</sup> Die Artikel 4 Absätze 3 und 4, 8 Absätze 1 und 7, 9 sowie 10 Absatz 1 gelten analog auch bei Gewährung eines zusätzlichen Liquiditätshilfe-Darlehens.[^7]
 
 # 3. Abschnitt: Liquiditätshilfe-Darlehen mit Ausfallgarantie
 
@@ -87,7 +88,11 @@ Für die Gewährung einer Ausfallgarantie müssen die folgenden Voraussetzungen 
 
 ###### Art. 5 Kreditbewilligung
 
-Die Bewilligung des erforderlichen Verpflichtungskredits richtet sich nach Artikel 28 des Finanzhaushaltsgesetzes vom 7. Oktober 2005[^5].
+Die Bewilligung des erforderlichen Verpflichtungskredits richtet sich nach Artikel 28 des Finanzhaushaltsgesetzes vom 7. Oktober 2005[^8].
+
+###### Art. 5a[^9] Zusätzliches Kernkapital
+
+Im Zeitpunkt der Kreditbewilligung nach Artikel 5 kann die FINMA gegenüber der Darlehensnehmerin und der Finanzgruppe anordnen, zusätzliches Kernkapital abzuschreiben.
 
 ###### Art. 6 Informationsaustausch und Datenbearbeitung
 
@@ -95,13 +100,13 @@ Die Bewilligung des erforderlichen Verpflichtungskredits richtet sich nach Artik
 
 <sup>2</sup> Die Behörden nach Absatz 1, zuzüglich der Eidgenössischen Finanzkontrolle, sowie die für den Vollzug dieser Verordnung beigezogenen Dritten dürfen Personendaten und andere Informationen bearbeiten, verknüpfen und untereinander bekanntgeben, soweit dies für den Vollzug dieser Verordnung, namentlich für die Gewährung, die Verwaltung, die Überwachung und die Abwicklung von Liquiditätshilfe-Darlehen und von Sicherheiten oder für die Marktbeobachtung notwendig ist.
 
-<sup>3</sup> Der Zugang nach dem Öffentlichkeitsgesetz vom 17. Dezember 2004[^6] zu diesen Informationen und Daten ist ausgeschlossen.
+<sup>3</sup> Der Zugang nach dem Öffentlichkeitsgesetz vom 17. Dezember 2004[^10] zu diesen Informationen und Daten ist ausgeschlossen.
 
 ###### Art. 7 Risikoreduktion und Rückzahlung
 
 <sup>1</sup> Die FINMA und die Nationalbank als Darlehensgeberin sorgen soweit möglich dafür, dass die Risiken des Bundes aus Ausfallgarantien reduziert werden.
 
-<sup>2</sup> Zusätzlich zu ihrer Aufsichtstätigkeit überwacht die FINMA den Einsatz der Liquiditätshilfe-Darlehen mit Ausfallgarantie. Zu diesem Zweck kann sie namentlich alle Massnahmen nach Artikel 26 BankG[^7] treffen, unabhängig davon, ob Schutzmassnahmen ergriffen wurden.
+<sup>2</sup> Zusätzlich zu ihrer Aufsichtstätigkeit überwacht die FINMA den Einsatz der Liquiditätshilfe-Darlehen mit Ausfallgarantie. Zu diesem Zweck kann sie namentlich alle Massnahmen nach Artikel 26 BankG[^11] treffen, unabhängig davon, ob Schutzmassnahmen ergriffen wurden.
 
 <sup>3</sup> Die Darlehensnehmerin muss die Liquiditätshilfe-Darlehen mit Ausfallgarantie vor anderen Darlehen, die die Nationalbank ihr gewährt hat, zurückzahlen. Vorbehalten bleibt eine vorgängige Rückzahlung von ausserordentlicher Liquiditätshilfe-Darlehen, soweit für diese aufgrund von Marktveränderungen keine ausreichenden Sicherheiten mehr bestehen, oder soweit der Bund einer solchen Rückzahlung eines ausserordentlichen oder zusätzlichen Liquiditätshilfe-Darlehens in begründeten Fällen vorgängig zugestimmt hat.
 
@@ -135,15 +140,29 @@ Während der Laufzeit des Rahmenkreditvertrags zwischen der Nationalbank und der
 
 <sup>3</sup> Die Darlehensnehmerin und die mit ihr direkt oder indirekt verbundenen Konzerngesellschaften dürfen weder Handlungen vornehmen, die die Rückzahlung dieser Darlehen und die vollständige Begleichung der Zinsen und Prämien nach Artikel 8 verzögern oder gefährden könnten, noch dürfen sie Handlungen unterlassen, die der Rückzahlung dieser Darlehen und der vollständigen Begleichung der Zinsen und Prämien nach Artikel 8 dienlich sind.
 
+<sup>4</sup> Die Pflichten nach Absatz 1 gelten nicht, wenn die Darlehensnehmerin oder die Finanzgruppe von einer Drittgesellschaft übernommen und die Darlehensnehmerin oder die Finanzgruppe von einer Einheit der Drittgesellschaft absorbiert werden.[^12]
+
 ###### Art. 10 WeitereMassnahmen
 
 <sup>1</sup> Bei der Inanspruchnahme von Liquiditätshilfe-Darlehen mit Ausfallgarantie kann die FINMA den vollständigen oder teilweisen Wechsel des Organs für die Oberleitung, Aufsicht und Kontrolle sowie des Geschäftsführungsorgans der Darlehensnehmerin verlangen, wenn dies nach Beurteilung der FINMA für die Fortführung der Geschäftstätigkeit der Darlehensnehmerin erforderlich ist.
 
-<sup>2</sup> Das EFD erlässt nach Artikel 10*a* BankG[^8] eine Verfügung über Massnahmen im Bereich der Vergütungen. Die FINMA überprüft deren Umsetzung.
+<sup>2</sup> Das EFD erlässt nach Artikel 10*a* BankG[^13] eine Verfügung über Massnahmen im Bereich der Vergütungen. Die FINMA überprüft deren Umsetzung.
+
+###### Art. 10a[^14] Abweichungen vom Fusionsgesetz
+
+<sup>1</sup>
+
+Bei Transaktionen nach dem Fusionsgesetz vom 3. Oktober 2003[^15] (FusG) zwischen von der FINMA beaufsichtigten Banken, die systemrelevant oder Teil einer systemrelevanten Finanzgruppe nach Artikel 7 BankG und die international tätig sind, oder ihren Gruppengesellschaften gilt, soweit dies zum Schutz der Schweizer Volkswirtschaft und des schweizerischen Finanzsystems notwendig ist, folgendes:
+
+- a. zur Durchführung solcher Transaktionen bedarf es keiner Beschlüsse der Generalversammlungen der beteiligten Gesellschaften, sofern die Transaktion in Abstimmung mit der FINMA erfolgt;
+- b. die Artikel 11, 14, 15 und 16 FusG finden keine Anwendung, sofern die Transaktion in Abstimmung mit der FINMA erfolgt;
+- c. in Abstimmung mit der FINMA kann von weiteren transaktionsbedingten Anforderungen des FusG abgewichen werden, sofern die besonderen Umstände dies erfordern; Die FINMA konsultiert diesfalls vorgängig die betroffenen kantonalen Handelsregisterbehörden sowie das Eidgenössisches Amt für das Handelsregister.
+
+<sup>2</sup> Die Entscheide der FINMA sind für die Handelsregisterbehörden bindend.
 
 ###### Art. 11 Konkursprivileg von Forderungen im Zusammenhang mit Liquiditätshilfe-Darlehen mit Ausfallgarantie
 
-In Abweichung von Artikel 219 Absatz 4 SchKG[^9] werden Forderungen der Nationalbank aus Liquiditätshilfe-Darlehen mit Ausfallgarantie, die aufgelaufenen Zinsen und die aufgelaufenen Prämien gemäss Artikel 8 der zweiten Klasse nach Artikel 219 Absatz 4 SchKG zugewiesen. In Abweichung von Artikel 220 Absatz 1 SchKG, sind die übrigen Forderungen innerhalb der zweiten Klasse gemäss Artikel 219 Absatz 4 Buchstaben a – f SchKG sowie Forderungen aus zusätzlichen Liquiditätshilfe-Darlehen vorab zu befriedigen.
+In Abweichung von Artikel 219 Absatz 4 SchKG[^16] werden Forderungen der Nationalbank aus Liquiditätshilfe-Darlehen mit Ausfallgarantie, die aufgelaufenen Zinsen und die aufgelaufenen Prämien gemäss Artikel 8 der zweiten Klasse nach Artikel 219 Absatz 4 SchKG zugewiesen. In Abweichung von Artikel 220 Absatz 1 SchKG, sind die übrigen Forderungen innerhalb der zweiten Klasse gemäss Artikel 219 Absatz 4 Buchstaben a – f SchKG sowie Forderungen aus zusätzlichen Liquiditätshilfe-Darlehen vorab zu befriedigen.
 
 ###### Art. 12 Inanspruchnahme der Ausfallgarantie durch die Nationalbank
 
@@ -162,9 +181,27 @@ Die durch eine Ausfallgarantie gedeckte Forderung wird 5 Jahre nach dem rechtskr
 
 ###### Art. 14 Strafbestimmung
 
-<sup>1</sup> Sofern keine schwerere strafbare Handlung nach dem Strafgesetzbuch<sup>[^10]</sup> vorliegt, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft, wer vorsätzlich die Pflichten nach Artikel 9 verletzt.
+<sup>1</sup> Sofern keine schwerere strafbare Handlung nach dem Strafgesetzbuch<sup>[^17]</sup> vorliegt, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft, wer vorsätzlich die Pflichten nach Artikel 9 verletzt.
 
-<sup>2</sup> Die Zuständigkeit richtet sich nach Artikel 50 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007[^11].
+<sup>2</sup> Die Zuständigkeit richtet sich nach Artikel 50 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007[^18].
+
+# 3a. Abschnitt:[^19] Garantie zur Verlustabsicherung
+
+###### Art. 14a
+
+<sup>1</sup> Im Rahmen einer Transaktion gemäss FusG zwischen von der FINMA beaufsichtigten Banken, die systemrelevant oder Teil einer systemrelevanten Finanzgruppe nach Artikel 7 BankG und die international tätig sind, kann der Bund zugunsten der übernehmenden Bank eine Garantie zur Verlustabsicherung abzuwickelnder Aktiven der übernommenen Bank gewähren.
+
+<sup>2</sup> Für die Gewährung der Garantie zur Verlustabsicherung ist Artikel 5 analog anzuwenden. Die Garantie zur Verlustabsicherung beträgt höchstens 9 Milliarden Schweizer Franken.
+
+<sup>3</sup>
+
+Für die Auszahlung der Garantie zur Verlustabsicherung müssen folgende Voraussetzungen erfüllt sein:
+
+- a. alle abzuwickelnden Aktiven wurden definitiv verwertet;
+- b. die übernehmende Bank nach Absatz 1 hat auf den abzuwickelnden Aktiven definitive Verluste von 5 Milliarden Schweizer Franken getragen;
+- c. die FINMA überwacht die Voraussetzungen nach den Buchstaben a und b und bestätigt gegenüber dem Bund den definitiv eingetretenen Verlust der übernehmenden Bank von 5 Milliarden Schweizer Franken sowie den definitiven Verlust, der durch die Garantie abzudecken ist.
+
+<sup>4</sup> Die Einzelheiten über die Garantie zur Verlustabsicherung werden im Garantievertrag zwischen dem Bund und der übernehmenden Bank nach Absatz 1 geregelt.
 
 # 4. Abschnitt: Inkrafttreten
 
@@ -175,13 +212,21 @@ Die durch eine Ausfallgarantie gedeckte Forderung wird 5 Jahre nach dem rechtskr
 <sup>2</sup> Sie gilt für die Dauer von sechs Monaten ab Inkrafttreten.
 
 [^1]: SR 101
-[^2]: SR 952.0
-[^3]: www.snb.ch > Die SNB > Richtlinien und Reglemente > Richtlinien der Schweizerischen Nationalbank über das geldpolitische Instrumentarium
-[^4]: SR 281.1
-[^5]: SR 611.0
-[^6]: SR 152.3
-[^7]: SR 952.0
-[^8]: SR 952.0
-[^9]: SR 281.1
-[^10]: SR 311.0
-[^11]: SR 956.1
+[^2]: Eingefügt durch Ziff. I der V vom 19. März 2023, in Kraft seit 19. März 2023 um 20.00 Uhr (AS 2023 136).
+[^3]: SR 952.0
+[^4]: www.snb.ch > Die SNB > Richtlinien und Reglemente > Richtlinien der Schweizerischen Nationalbank über das geldpolitische Instrumentarium
+[^5]: SR 281.1
+[^6]: Fassung gemäss Ziff. I der V vom 19. März 2023, in Kraft seit 19. März 2023 um 20.00 Uhr (AS 2023 136).
+[^7]: Fassung gemäss Ziff. I der V vom 19. März 2023, in Kraft seit 19. März 2023 um 20.00 Uhr (AS 2023 136).
+[^8]: SR 611.0
+[^9]: Eingefügt durch Ziff. I der V vom 19. März 2023, in Kraft seit 19. März 2023 um 20.00 Uhr (AS 2023 136).
+[^10]: SR 152.3
+[^11]: SR 952.0
+[^12]: Eingefügt durch Ziff. I der V vom 19. März 2023, in Kraft seit 19. März 2023 um 20.00 Uhr (AS 2023 136).
+[^13]: SR 952.0
+[^14]: Eingefügt durch Ziff. I der V vom 19. März 2023, in Kraft seit 19. März 2023 um 20.00 Uhr (AS 2023 136).
+[^15]: SR 221.301
+[^16]: SR 281.1
+[^17]: SR 311.0
+[^18]: SR 956.1
+[^19]: Eingefügt durch Ziff. I der V vom 19. März 2023, in Kraft seit 19. März 2023 um 20.00 Uhr (AS 2023 136).
