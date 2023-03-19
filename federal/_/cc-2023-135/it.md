@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/135"
 title: "Ordinanza del 16 marzo 2023 concernente mutui supplementari a sostegno della liquidità e la concessione da parte della Confederazione di garanzie in caso di dissesto per mutui a sostegno della liquidità erogati dalla Banca nazionale svizzera a banche di rilevanza sistemica"
 lang: "it"
-version: "2023-03-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/135/20230319/it/xml/fedlex-data-admin-ch-eli-cc-2023-135-20230319-it-xml-4.xml"
+version: "2023-03-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/135/20230320/it/xml/fedlex-data-admin-ch-eli-cc-2023-135-20230320-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza <br>concernente mutui supplementari a sostegno della liquidità e la concessione da parte della Confederazione di garanzie in caso di dissesto per mutui a sostegno della liquidità erogati dalla Banca nazionale svizzera a banche di rilevanza sistemica
 
-del 16 marzo 2023 (Stato 19 marzo 2023)
+del 16 marzo 2023 (Stato 20 marzo 2023)
 
 Il Consiglio federale svizzero,
 
@@ -34,8 +34,8 @@ La presente ordinanza disciplina:
 - d. la riduzione dei rischi;
 - e. gli interessi, i premi di rischio, il premio per la messa a disposizione di una garanzia in caso di dissesto e i costi per prestazioni di terzi;
 - f. gli obblighi del mutuatario;
-- g. ulteriori provvedimenti; e
-- h. il privilegio nel fallimento per mutui a sostegno della liquidità.
+- g. ulteriori provvedimenti;
+- h. il privilegio nel fallimento per mutui a sostegno della liquidità; e
 - i.[^2] la garanzia a copertura delle perdite.
 
 <sup>2</sup> La presente ordinanza intende contribuire a garantire la stabilità dell’economia svizzera e del sistema finanziario svizzero nel caso di sviluppi imprevisti.
@@ -191,15 +191,15 @@ Il credito coperto da una garanzia in caso di dissesto diventa esigibile cinque 
 
 <sup>1</sup> Nel quadro di una transazione eseguita secondo la LFus tra banche assoggettate alla vigilanza della FINMA che hanno rilevanza sistemica o che fanno parte di un gruppo finanziario di rilevanza sistemica secondo l’articolo 7 LBCR e che sono attive a livello internazionale, la Confederazione può concedere alla banca assuntrice una garanzia a copertura delle perdite per gli attivi da liquidare della banca assunta.
 
-<sup>2</sup> L’articolo 5 si applica per analogia alla concessione della garanzia a copertura delle perdite. La garanzia a copertura delle perdite ammonta al massimo a 9 miliardi di franchi svizzeri.
+<sup>2</sup> L’articolo 5 si applica per analogia alla concessione della garanzia a copertura delle perdite. La garanzia a copertura delle perdite ammonta al massimo a 9 miliardi di franchi svizzeri.[^20]
 
 <sup>3</sup>
 
 Per il versamento della garanzia a copertura delle perdite devono essere adempiute le seguenti condizioni:
 
 - a. tutti gli attivi da liquidare sono stati realizzati definitivamente;
-- b. la banca assuntrice di cui al capoverso 1 ha sostenuto perdite definitive di 5 miliardi di franchi svizzeri sugli attivi da liquidare;
-- c. la FINMA sorveglia l’adempimento delle condizioni di cui alle lettere a e b e conferma alla Confederazione le perdite di 5 miliardi di franchi svizzeri subite definitivamente dalla banca assuntrice e le perdite definitive da coprire con la garanzia.
+- b.[^21] la banca assuntrice di cui al capoverso 1 ha sostenuto perdite definitive di 5 miliardi di franchi svizzeri sugli attivi da liquidare;
+- c.[^22] la FINMA sorveglia l’adempimento delle condizioni di cui alle lettere a e b e conferma alla Confederazione le perdite di 5 miliardi di franchi svizzeri subite definitivamente dalla banca assuntrice e le perdite definitive da coprire con la garanzia.
 
 <sup>4</sup> I dettagli concernenti la garanzia a copertura delle perdite sono disciplinati nel contratto di garanzia concluso tra la Confederazione e la banca assuntrice di cui al capoverso 1.
 
@@ -212,21 +212,24 @@ Per il versamento della garanzia a copertura delle perdite devono essere adempiu
 <sup>2</sup> Si applica per un periodo di sei mesi dalla data d’entrata in vigore.
 
 [^1]: RS 101
-[^2]: Introdotta dal n. I dell’O del 19 mar. 2023, in vigore dal 19 marzo 2023 alle ore 20.00 (RU 2023 136).
+[^2]: Introdotta dal n. I dell’O del 19 mar. 2023, in vigore dal 19 mar. 2023 alle ore 20.00 (RU 2023 136).
 [^3]: RS 952.0
 [^4]: www.snb.ch > La BNS > Direttive e regolamenti > Direttive della Banca nazionale svizzera sugli strumenti di politica monetaria
 [^5]: RS 281.1
-[^6]: Nuovo testo giusta il n. I dell’O del 19 mar. 2023, in vigore dal 19 marzo 2023 alle ore 20.00 (RU 2023 136).
-[^7]: Nuovo testo giusta il n. I dell’O del 19 mar. 2023, in vigore dal 19 marzo 2023 alle ore 20.00 (RU 2023 136).
+[^6]: Nuovo testo giusta il n. I dell’O del 19 mar. 2023, in vigore dal 19 mar. 2023 alle ore 20.00 (RU 2023 136).
+[^7]: Nuovo testo giusta il n. I dell’O del 19 mar. 2023, in vigore dal 19 mar. 2023 alle ore 20.00 (RU 2023 136).
 [^8]: RS 611.0
-[^9]: Introdotto dal n. I dell’O del 19 mar. 2023, in vigore dal 19 marzo 2023 alle ore 20.00 (RU 2023 136).
+[^9]: Introdotto dal n. I dell’O del 19 mar. 2023, in vigore dal 19 mar. 2023 alle ore 20.00 (RU 2023 136).
 [^10]: RS 152.3
 [^11]: RS 952.0
-[^12]: Introdotto dal n. I dell’O del 19 mar. 2023, in vigore dal 19 marzo 2023 alle ore 20.00 (RU 2023 136).
+[^12]: Introdotto dal n. I dell’O del 19 mar. 2023, in vigore dal 19 mar. 2023 alle ore 20.00 (RU 2023 136).
 [^13]: RS 952.0
-[^14]: Introdotto dal n. I dell’O del 19 mar. 2023, in vigore dal 19 marzo 2023 alle ore 20.00 (RU 2023 136).
+[^14]: Introdotto dal n. I dell’O del 19 mar. 2023, in vigore dal 19 mar. 2023 alle ore 20.00 (RU 2023 136).
 [^15]: RS 221.301
 [^16]: RS 281.1
 [^17]: RS 311.0
 [^18]: RS 956.1
-[^19]: Introdotta dal n. I dell’O del 19 mar. 2023, in vigore dal 19 marzo 2023 alle ore 20.00 (RU 2023 136).
+[^19]: Introdotta dal n. I dell’O del 19 mar. 2023, in vigore dal 19 mar. 2023 alle ore 20.00 (RU 2023 136).
+[^20]: La correzione del 20 mar. 2023 concerne soltanto il testo francese (RU 2023 137).
+[^21]: La correzione del 20 mar. 2023 concerne soltanto il testo francese (RU 2023 137).
+[^22]: La correzione del 20 mar. 2023 concerne soltanto il testo francese (RU 2023 137).
