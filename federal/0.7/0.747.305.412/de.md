@@ -4,8 +4,8 @@ sr: "0.747.305.412"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1326_1326_1326"
 title: "Internationales Schiffsvermessungs-Übereinkommen von 1969 vom 23. Juni 1969 (mit Anlagen und Anhängen)"
 lang: "de"
-version: "2020-10-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1326_1326_1326/20201008/de/xml/fedlex-data-admin-ch-eli-cc-1982-1326_1326_1326-20201008-de-xml-2.xml"
+version: "2023-03-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1326_1326_1326/20230321/de/xml/fedlex-data-admin-ch-eli-cc-1982-1326_1326_1326-20230321-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Internationales <br>Schiffsvermessungs-Übereinkommen von 1969
 
 Abgeschlossen in London am 23. Juni 1969 <br>Von der Bundesversammlung genehmigt am 30*.*November 1976[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 21. Juni 1977 <br>In Kraft getreten für die Schweiz am 18. Juli 1982
 
-(Stand am 8. Oktober 2020)
+(Stand am 21. März 2023)
 
 Die Vertragsregierungen,
 
@@ -55,7 +55,7 @@ Im Sinne dieses Übereinkommens haben, soweit nicht ausdrücklich etwas anderes 
 - b) Schiffe, die in einem Hoheitsgebiet registriert sind, auf das dieses Übereinkommen nach Artikel 20 erstreckt wird, sowie
 - c) nicht registrierte Schiffe, welche die Flagge eines Staates führen, dessen Regierung Vertragsregierung ist.
 
-2) Dieses Übereinkommen gilt für
+2) Dieses Übereinkommen gilt für:
 
 - a) neue Schiffe;
 - b) vorhandene Schiffe, an denen Umbauten oder Veränderungen vorgenommen werden, die nach Ansicht der Verwaltung von wesentlichem Einfluss auf ihr geltendes Bruttovermessungsergebnis sind;
@@ -66,7 +66,7 @@ Im Sinne dieses Übereinkommens haben, soweit nicht ausdrücklich etwas anderes 
 
 ###### Art. 4 Ausnahmen
 
-1) Dieses Übereinkommen gilt nicht für
+1) Dieses Übereinkommen gilt nicht für:
 
 - a) Kriegsschiffe sowie
 - b) Schiffe von weniger als 24 Meter (79 Fuss) Länge.
@@ -123,7 +123,7 @@ Messbriefe, die im Namen einer Vertragsregierung nach diesem Übereinkommen ausg
 
 ###### Art. 12 Überprüfung
 
-1) Ein Schiff, das die Flagge eines Staates führt, dessen Regierung Vertragsregierung ist, unterliegt in den Häfen anderer Vertragsregierungen der Überprüfung durch ordnungsgemäss ermächtigte Bedienstete dieser Regierungen. Diese Überprüfung ist auf die Feststellung zu beschränken,
+1) Ein Schiff, das die Flagge eines Staates führt, dessen Regierung Vertragsregierung ist, unterliegt in den Häfen anderer Vertragsregierungen der Überprüfung durch ordnungsgemäss ermächtigte Bedienstete dieser Regierungen. Diese Überprüfung ist auf die Feststellung zu beschränken:
 
 - a) dass das Schiff mit einem gültigen Internationalen Schiffsmessbrief (1969) versehen ist;
 - b) dass die Hauptmerkmale des Schiffes den Angaben im Messbrief entsprechen.
@@ -138,7 +138,7 @@ Die in diesem Übereinkommen vorgesehenen Vergünstigungen können für ein Schi
 
 ###### Art. 14 Frühere Verträge, Übereinkommen und Vereinbarungen
 
-1) Alle anderen Verträge, Übereinkommen und Vereinbarungen über Vermessungsfragen, die gegenwärtig zwischen den an diesem Übereinkommen beteiligten Regierungen in Kraft sind, bleiben während ihrer jeweiligen Geltungsdauer unbeschränkt wirksam in Bezug auf
+1) Alle anderen Verträge, Übereinkommen und Vereinbarungen über Vermessungsfragen, die gegenwärtig zwischen den an diesem Übereinkommen beteiligten Regierungen in Kraft sind, bleiben während ihrer jeweiligen Geltungsdauer unbeschränkt wirksam in Bezug auf:
 
 - a) Schiffe, auf welche dieses Übereinkommen nicht angewendet wird;
 - b) Schiffe, auf welche dieses Übereinkommen angewendet wird, soweit es sich um darin nicht ausdrücklich geregelte Angelegenheiten handelt.
@@ -155,7 +155,7 @@ Die Vertragsregierungen verpflichten sich, der Organisation folgende Unterlagen 
 
 ###### Art. 16 Unterzeichnung, Annahme und Beitritt
 
-1) Dieses Übereinkommen liegt sechs Monate, vom 23. Juni 1969 an gerechnet, zur Unterzeichnung und danach zum Beitritt auf. Die Regierungen der Mitgliedstaaten der Vereinten Nationen oder einer ihrer Sonderorganisationen oder der Internationalen Atomenergie-Organisation oder Vertragsparteien der Satzung des Internationalen Gerichtshofs[^3] können Vertragsparteien des Übereinkommens werden,
+1) Dieses Übereinkommen liegt sechs Monate, vom 23. Juni 1969 an gerechnet, zur Unterzeichnung und danach zum Beitritt auf. Die Regierungen der Mitgliedstaaten der Vereinten Nationen oder einer ihrer Sonderorganisationen oder der Internationalen Atomenergie-Organisation oder Vertragsparteien der Satzung des Internationalen Gerichtshofs[^3] können Vertragsparteien des Übereinkommens werden:
 
 - a) indem sie es ohne Vorbehalt der Annahme unterzeichnen;
 - b) indem sie es vorbehältlich der Annahme unterzeichnen und später annehmen oder
@@ -283,7 +283,7 @@ Ungeachtet des Absatzes 4 werden die unter den Buchstaben a) bis e) aufgeführte
 
 6) Fahrgast
 
-Ein Fahrgast ist jede Person ausser
+Ein Fahrgast ist jede Person ausser:
 
 - a) dem Kapitän und den Mitgliedern der Besatzung oder anderen Personen, die in irgendeiner Eigenschaft an Bord eines Schiffes für dessen Belange angestellt oder beschäftigt sind, sowie
 - b) Kindern unter einem Jahr.
@@ -314,22 +314,22 @@ Der Ausdruck Auditnorm bezeichnet den Anwendungscode.
 
 ## Regel 3Bruttoraumzahl
 
-Die Bruttoraumzahl (BRZ) eines Schiffes wird nach der Formel
+Die Bruttoraumzahl (BRZ) eines Schiffes wird nach der Formel:
 
 - BRZ = K<sub>1</sub> V
 
-ermittelt; hierin bedeuten
+ermittelt; hierin bedeuten:
 
 - V = Zahlenwert des in Kubikmeter gemessenen Inhalts aller geschlossenen Räume
 - K<sub>1</sub> = 0,2 + 0.02 log<sub>10</sub> V (oder entsprechend dem Tabellenwert in Anhang 2).
 
 ## Regel 4Nettoraumzahl
 
-1) Die Nettoraumzahl (NRZ) eines Schiffes wird nach der Formel
+1) Die Nettoraumzahl (NRZ) eines Schiffes wird nach der Formel:
 
 NRZ = K<sub>2</sub>V<sub>c</sub> <sub>[Bild]</sub>
 
-ermittelt; hierin dürfen
+ermittelt; hierin dürfen:
 
 a) der Faktor <sub>[Bild]</sub>Formel niemals grösser als eins,
 
@@ -337,7 +337,7 @@ b) der Ausdruck K<sub>2</sub>V<sub>c</sub> <sub>[Bild]</sub>niemals kleiner als 
 
 c) NRZ niemals kleiner als 0,30 BRZ sein;
 
-in der Formel bedeuten
+in der Formel bedeuten:
 
 - V<sub>c</sub> = Zahlenwert des in Kubikmeter gemessenen Inhalts aller Laderäume,
 - K<sub>2</sub> = 0,2 + 0,02 log<sub>10</sub> V<sub>c</sub> (oder entsprechend dem Tabellenwert in <br> Anhang 2),
@@ -351,7 +351,7 @@ K<sub>3</sub> = 1,25 <sub>[Bild]</sub>
 - N<sub>1</sub> + N<sub>2</sub> = Gesamtzahl der nach dem Fahrgastzeugnis zulässigen Fahrgäste; falls die Summe von N<sub>1</sub> und N<sub>2</sub> kleiner als 13 ist, bleibt sie unberücksichtigt,
 - BRZ = Bruttoraumzahl des Schiffes gemäss Regel 3.
 
-2) Als Tiefgang (T) im Sinne des Absatzes 1 gilt
+2) Als Tiefgang (T) im Sinne des Absatzes 1 gilt:
 
 - a) für Schiffe, die dem in Kraft befindlichen Internationalen Freibord-Übereinkommen[^6] unterliegen, der Tiefgang, der dem nach jenem Übereinkommen erteilten Sommerfreibord (ohne Berücksichtigung eines Holzfreibords) entspricht;
 - b) für Fahrgastschiffe der Tiefgang, der der nach dem in Kraft befindlichen Internationalen Übereinkommen zum Schutz des menschlichen Lebens auf See oder einer anderen anwendbaren Internationalen Übereinkunft erteilten obersten Schottenladelinie entspricht;
@@ -365,7 +365,7 @@ K<sub>3</sub> = 1,25 <sub>[Bild]</sub>
 
 2) Schiffe, denen sowohl ein Freibord nach Buchstabe a) als auch nach Buchstabe b) der Regel 4 Abs. 2 erteilt worden ist, erhalten nur eine nach jener Regel ermittelte Nettoraumzahl, und zwar die, die dem für den jeweiligen Einsatz des Schiffes erteilten Freibord entspricht.
 
-3) Wenn die in der Regel 3 und 4 bestimmten Merkmale eines Schiffes wie z. B. V, V<sub>c</sub>, T, N<sub>1</sub>, oder N<sub>2</sub> verändert werden oder wenn der in Absatz 2 erwähnte Freibord bei einem Wechsel des Einsatzes des Schiffes verändert wird und eine solche Änderung zu einer Verminderung der nach Regel 4 ermittelten Nettoraumzahl führt, darf ein neuer Internationaler Schiffsmessbrief (1969) mit dieser kleineren Nettoraumzahl erst nach Ablauf von zwölf Monaten nach Ausstellung des bis dahin geltenden Messbriefs ausgestellt werden. Diese Vorschrift gilt jedoch nicht,
+3) Wenn die in der Regel 3 und 4 bestimmten Merkmale eines Schiffes wie z. B. V, V<sub>c</sub>, T, N<sub>1</sub>, oder N<sub>2</sub> verändert werden oder wenn der in Absatz 2 erwähnte Freibord bei einem Wechsel des Einsatzes des Schiffes verändert wird und eine solche Änderung zu einer Verminderung der nach Regel 4 ermittelten Nettoraumzahl führt, darf ein neuer Internationaler Schiffsmessbrief (1969) mit dieser kleineren Nettoraumzahl erst nach Ablauf von zwölf Monaten nach Ausstellung des bis dahin geltenden Messbriefs ausgestellt werden. Diese Vorschrift gilt jedoch nicht:
 
 - a) wenn das Schiff zur Flagge eines anderen Staates überwechselt,
 - b) wenn das Schiff Umbauten oder Veränderungen unterzogen wird, die nach Ansicht der Verwaltung von grösserer Bedeutung sind, wie es z. B. bei der Entfernung eines Aufbaues der Fall ist, die eine Änderung des erteilten Freibords erfordert und
@@ -391,7 +391,7 @@ Anhang I
 
 # Bilder, auf die in Regel 2 Abs. 5 Bezug genommen wird
 
-In den folgenden Bildern bedeutet
+In den folgenden Bildern bedeutet:
 
 - O = ausgesonderte Räume
 - C = geschlossene Räume
@@ -581,7 +581,7 @@ Die Vertragsregierungen wenden bei der Wahrnehmung ihrer Verpflichtungen und Ver
 - .1) erfolgt auf der Grundlage eines Gesamtzeitplans, der von dem Generalsekretär der Organisation erstellt wird, unter Berücksichtigung der von der Organisation ausgearbeiteten Richtlinien und
 - .2) wird in regelmässigen Abständen unter Berücksichtigung der von der Organisation ausgearbeiteten Richtlinien durchgeführt.
 
-Geltungsbereich am 8. Oktober 2020
+Geltungsbereich am 21. März 2023
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -634,6 +634,7 @@ Geltungsbereich am 8. Oktober 2020
 | Guatemala | 20. Februar | 2008 B | 20. Mai | 2008 |
 | Guinea | 19. Januar | 1981 B | 18. Juli | 1982 |
 | Guyana | 10. Dezember | 1997 B | 10. März | 1998 |
+| Guinea-Bissau | 12. Mai | 2022 B | 12. August | 2022 |
 | Haiti | 6. April | 1989 B | 6. Juli | 1989 |
 | Honduras | 2. Dezember | 1998 B | 2. März | 1999 |
 | Indien | 26. Mai | 1977 B | 18. Juli | 1982 |
@@ -689,7 +690,7 @@ Geltungsbereich am 8. Oktober 2020
 | Neuseeland* | 6. Januar | 1978 B | 18. Juli | 1982 |
 | Nicaragua | 2. Februar | 1994 B | 2. Mai | 1994 |
 | Niederlande | 16. Juni | 1981 | 18. Juli | 1982 |
-| Aruba | 16. Juni | 1981 | 18. Juli | 1982 |
+| Aruba <sup>c</sup> | 16. Juni | 1981 | 18. Juli | 1982 |
 | Curaçao | 16. Juni | 1981 | 18. Juli | 1982 |
 | Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 16. Juni | 1981 | 18. Juli | 1982 |
 | Sint Maarten | 16. Juni | 1981 | 18. Juli | 1982 |
@@ -710,6 +711,7 @@ Geltungsbereich am 8. Oktober 2020
 | Russland* | 20. November | 1969 | 18. Juli | 1982 |
 | Salomoninseln | 30. Juni | 2004 B | 30. September | 2004 |
 | Samoa | 18. Mai | 2004 B | 18. August | 2004 |
+| San Marino | 19. April | 2021 B | 19. Juli | 2021 |
 | St. Kitts und Nevis | 11. Juni | 2004 B | 11. September | 2004 |
 | St. Lucia | 20. Mai | 2004 B | 20. August | 2004 |
 | St. Vincent und die Grenadinen | 28. Oktober | 1983 B | 28. Januar | 1984 |
@@ -757,7 +759,7 @@ Geltungsbereich am 8. Oktober 2020
 | Kaimaninseln | 9. Mai | 1988 | 23. Juni | 1988 |
 | Vietnam | 18. Dezember | 1990 B | 18. März | 1991 |
 | Zypern | 9. Mai | 1986 B | 9. August | 1986 |
-| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org > Publications > Catalogue & Code Listings oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup>Vom 18. Juli 1982 bis zum 30. Juni 1997 war das Übereink. auf Grund einer <br>Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit <br>dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der <br>Volksrepublik China. Auf Grund der chinesischen Erklärung vom 5. Juni 1997 ist das Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.<sup>b</sup>Vom 19. Nov. 1999 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer <br>Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet Macau eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 13. Dez. 1999 ist das Übereink. seit dem 20. Dez. 1999 auch in der SAR Macau anwendbar. |  |  |  |  |
+| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org > Publications > Catalogue & Code Listings oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Vom 18. Juli 1982 bis zum 30. Juni 1997 war das Übereink. auf Grund einer <br>Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit <br>dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der <br>Volksrepublik China. Auf Grund der chinesischen Erklärung vom 5. Juni 1997 ist das Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.<sup>b</sup> Vom 19. Nov. 1999 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer <br>Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet Macau eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 13. Dez. 1999 ist das Übereink. seit dem 20. Dez. 1999 auch in der SAR Macau anwendbar.<sup>c</sup> Am 1. Januar 1986 erhielt die Insel Aruba, die ein Teil der Niederländischen Antillen war, die innere Autonomie innerhalb des Königreichs der Niederlande. |  |  |  |  |
 
 [^1]: Art. 1 des BB vom 30. Nov. 1976 (AS 1978 167).
 [^2]: Heute: Internationale Seeschifffahrts-Organisation.
