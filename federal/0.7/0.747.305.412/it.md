@@ -4,8 +4,8 @@ sr: "0.747.305.412"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1326_1326_1326"
 title: "Convenzione internazionale del 23 giugno 1969 sulla stazzatura delle navi del 1969 (con App. e All.)"
 lang: "it"
-version: "2020-10-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1326_1326_1326/20201008/it/xml/fedlex-data-admin-ch-eli-cc-1982-1326_1326_1326-20201008-it-xml-2.xml"
+version: "2023-03-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1326_1326_1326/20230321/it/xml/fedlex-data-admin-ch-eli-cc-1982-1326_1326_1326-20230321-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Convenzione internazionale<br>sulla stazzatura delle navi del 1969
 
-Conchiusa a Londra il 23 giugno 1969
+Conchiusa a Londra il 23 giugno 1969<br>Approvata dall’Assemblea federale il 30 novembre 1976[^1]<br>Ratificata con strumenti depositati dalla Svizzera il 21 giugno 1977<br>Entrata in vigore per la Svizzera il 18 luglio 1982
 
-Approvata dall’Assemblea federale il 30 novembre 1976[^1]
-
-Ratificata con strumenti depositati dalla Svizzera il 21 giugno 1977
-
-Entrata in vigore per la Svizzera il 18 luglio 1982
-
-(Stato 8 ottobre 2020)
+(Stato 21 marzo 2023)
 
 I Governi contraenti,
 
@@ -586,7 +580,7 @@ I Governi contraenti applicano le disposizioni del Codice d’applicazione nell�
 - 1. rispettare uno scadenzario globale stabilito dal Segretario Generale dell’Organizzazione che tenga conto delle direttive elaborate dall’Organizzazione; e
 - 2. essere svolto a intervalli regolari, tenendo conto delle direttive elaborate dall’Organizzazione.
 
-Campo d’applicazione l’8 ottobre 2020
+Campo d’applicazione il 21 marzo 2023
 
 | Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -655,6 +649,7 @@ Campo d’applicazione l’8 ottobre 2020
 | Grenada | 28 giugno | 2004 A | 28 settembre | 2004 |
 | Guatemala | 20 febbraio | 2008 A | 20 maggio | 2008 |
 | Guinea | 19 gennaio | 1981 A | 18 luglio | 1982 |
+| Guinea-Bissau | 12 maggio | 2022 A | 12 agosto | 2022 |
 | Guinea equatoriale | 24 aprile | 1996 A | 24 luglio | 1996 |
 | Guyana | 10 dicembre | 1997 A | 10 marzo | 1998 |
 | Haiti | 6 aprile | 1989 A | 6 luglio | 1989 |
@@ -702,9 +697,9 @@ Campo d’applicazione l’8 ottobre 2020
 | Nuova Zelanda<sup>*</sup> | 6 gennaio | 1978 A | 18 luglio | 1982 |
 | Oman | 24 settembre | 1990 A | 24 dicembre | 1990 |
 | Paesi Bassi | 16 giugno | 1981 | 18 luglio | 1982 |
-| Aruba | 16 giugno | 1981 | 18 luglio | 1982 |
+| Aruba <sup>c</sup> | 16 giugno | 1981 | 18 luglio | 1982 |
 | Curaçao | 16 giugno | 1981 | 18 luglio | 1982 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 16 giugno | 1981 | 18 luglio | 1982 |
+| Parte caraibica (Bonaire,<br> Sant’Eustachio e Saba) | 16 giugno | 1981 | 18 luglio | 1982 |
 | Sint Maarten | 16 giugno | 1981 | 18 luglio | 1982 |
 | Pakistan | 17 ottobre | 1994 | 17 gennaio | 1995 |
 | Palau | 29 settembre | 2011 A | 29 dicembre | 2011 |
@@ -730,6 +725,7 @@ Campo d’applicazione l’8 ottobre 2020
 | Saint Vincent e Grenadine | 28 ottobre | 1983 A | 28 gennaio | 1984 |
 | Salomone, Isole | 30 giugno | 2004 A | 30 settembre | 2004 |
 | Samoa | 18 maggio | 2004 A | 18 agosto | 2004 |
+| San Marino | 19 aprile | 2021 A | 19 luglio | 2021 |
 | São Tomé e Príncipe | 29 ottobre | 1998 A | 29 gennaio | 1999 |
 | Seicelle | 17 luglio | 2017 A | 17 ottobre | 2017 |
 | Senegal | 16 gennaio | 1997 A | 16 aprile | 1997 |
@@ -763,8 +759,9 @@ Campo d’applicazione l’8 ottobre 2020
 | Vietnam | 18 dicembre | 1990 A | 18 marzo | 1991 |
 | Yemen | 6 marzo | 1979 A | 18 luglio | 1982 |
 | * Riserve e dichiarazioni** Obiezioni.Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. I testi inglesi possono essere consultati sul sito internet dell’Organizzazione internazionale per la navigazione marittima (IMO): www.imo.org/Conventions oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup>Dal 18 lug. 1982 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 5 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997. |  |  |  |  |
-| <sup>b</sup>Dal 19 nov. 1999 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 13 dic. 1999, la Conv. è applicabile anche alla RAS Macao dal 20 dic. 1999. |  |  |  |  |
+| <sup>a</sup> Dal 18 lug. 1982 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 5 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997. |  |  |  |  |
+| <sup>b</sup> Dal 19 nov. 1999 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 13 dic. 1999, la Conv. è applicabile anche alla RAS Macao dal 20 dic. 1999. |  |  |  |  |
+| <sup>c</sup> Il 1° gennaio 1986 l’isola di Aruba, che faceva parte delle Antille olandesi, ha ottenuto l’autonomia interna in seno al Regno dei Paesi Bassi. Questo cambiamento ha effetti unicamente sulle relazioni di diritto costituzionale interne al Regno. |  |  |  |  |
 
 - [tab]
 

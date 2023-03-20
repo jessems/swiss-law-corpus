@@ -4,8 +4,8 @@ sr: "0.747.305.412"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1326_1326_1326"
 title: "Convention internationale de 1969 sur le jaugeage des navires, du 23 juin 1969 (avec annexes et appendices)"
 lang: "fr"
-version: "2020-10-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1326_1326_1326/20201008/fr/xml/fedlex-data-admin-ch-eli-cc-1982-1326_1326_1326-20201008-fr-xml-2.xml"
+version: "2023-03-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1326_1326_1326/20230321/fr/xml/fedlex-data-admin-ch-eli-cc-1982-1326_1326_1326-20230321-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 21 juin 1977
 
 Entrée en vigueur pour la Suisse le 18 juillet 1982
 
-(Etat le 8 octobre 2020)
+(État le 21 mars 2023)
 
 Les Gouvernements contractants,
 
@@ -44,8 +44,8 @@ Les Gouvernements contractants s’engagent à donner effet aux dispositions de 
 Aux fins de la présente Convention, sauf disposition contraire expresse:
 
 - 1) le terme «règles» désigne les règles figurant en annexe à la présente Convention;
-- 2) le terme «Administration» désigne le gouvernement de l’Etat dont le navire bat pavillon;
-- 3) l’expression «voyage international» désigne un voyage par mer entre un pays auquel s’applique la présente Convention et un port situé en dehors de ce pays, ou inversement. A cet égard, tout territoire dont les relations internationales sont assurées par un Gouvernement contractant ou dont l’Organisation des Nations Unies assure l’administration est considéré comme un pays distinct;
+- 2) le terme «Administration» désigne le gouvernement de l’État dont le navire bat pavillon;
+- 3) l’expression «voyage international» désigne un voyage par mer entre un pays auquel s’applique la présente Convention et un port situé en dehors de ce pays, ou inversement. À cet égard, tout territoire dont les relations internationales sont assurées par un Gouvernement contractant ou dont l’Organisation des Nations Unies assure l’administration est considéré comme un pays distinct;
 - 4) l’expression «jauge brute» traduit les dimensions hors tout d’un navire, déterminées conformément aux dispositions de la présente Convention;
 - 5) l’expression «jauge nette» représente la capacité d’utilisation d’un navire, déterminée conformément aux dispositions de la présente Convention;
 - 6) l’expression «navire neuf» désigne un navire dont la quille est posée, ou qui se trouve dans un état d’avancement équivalent, à la date ou postérieurement à la date d’entrée en vigueur de la présente Convention;
@@ -59,7 +59,7 @@ Aux fins de la présente Convention, sauf disposition contraire expresse:
 
 - a) navires immatriculés dans les pays dont le gouvernement est un Gouvernement contractant;
 - b) navires immatriculés dans les territoires auxquels la présente Convention est étendue en vertu de l’art. 20;
-- c) navires non immatriculés battant pavillon d’un Etat dont le gouvernement est un Gouvernement contractant.
+- c) navires non immatriculés battant pavillon d’un État dont le gouvernement est un Gouvernement contractant.
 
 2) La présente Convention s’applique:
 
@@ -74,7 +74,7 @@ Aux fins de la présente Convention, sauf disposition contraire expresse:
 
 1) La présente Convention ne s’applique pas:
 
-- a) aux navires de guerre; et
+- a) aux navires de guerre, et
 - b) aux navires d’une longueur inférieure à 24 mètres (79 pieds).
 
 2) Aucune des dispositions de la présente Convention ne s’applique aux navires exclusivement affectés à la navigation:
@@ -105,13 +105,13 @@ La détermination des jauges brute et nette est effectuée par l’Administratio
 
 2) Il est remis dès que possible, au gouvernement qui en a fait la demande, copie du certificat et des calculs faits pour déterminer les jauges.
 
-3) Le certificat ainsi délivré comporte une déclaration attestant qu’il est délivré à la requête du gouvernement de l’Etat dont le navire bat ou battra pavillon; il a la même valeur et il est accepté dans les mêmes conditions qu’un certificat délivré en application de l’art. 7.
+3) Le certificat ainsi délivré comporte une déclaration attestant qu’il est délivré à la requête du gouvernement de l’État dont le navire bat ou battra pavillon; il a la même valeur et il est accepté dans les mêmes conditions qu’un certificat délivré en application de l’art. 7.
 
-4) Il n’est pas délivré de certificat international de jaugeage (1969) à un navire qui bat pavillon d’unEtat dont le gouvernement n’est pas un Gouvernement contractant.
+4) Il n’est pas délivré de certificat international de jaugeage (1969) à un navire qui bat pavillon d’unÉtat dont le gouvernement n’est pas un Gouvernement contractant.
 
 ###### Art. 9 Forme du certificat
 
-1) Le certificat est établi dans la langue ou les langues officielles de l’Etat qui le délivre. Si la langue utilisée n’est ni l’anglais ni le français, le texte comprend une traduction dans l’une de ces langues.
+1) Le certificat est établi dans la langue ou les langues officielles de l’État qui le délivre. Si la langue utilisée n’est ni l’anglais ni le français, le texte comprend une traduction dans l’une de ces langues.
 
 2) Ce certificat doit être conforme au modèle figurant à l’Annexe II.
 
@@ -119,9 +119,9 @@ La détermination des jauges brute et nette est effectuée par l’Administratio
 
 1) Sous réserve des exceptions prévues dans les Règles, le certificat international de jaugeage (1969) cesse d’être valable et est annulé par l’Administration si l’aménagement, la construction, la capacité, l’utilisation des espaces, le nombre total de passagers que le navire est autorisé à transporter selon les indications de son certificat de capacité (passagers), le franc‑bord réglementaire ou le tirant d’eau autorisé du navire, ont subi des modifications de nature à nécessiter une augmentation de la jauge brute ou de la jauge nette.
 
-2) Tout certificat délivré à un navire par une Administration cesse d’être valable si le navire passe sous le pavillon d’un autre Etat, sous réserve des dispositions du paragraphe 3 du présent article.
+2) Tout certificat délivré à un navire par une Administration cesse d’être valable si le navire passe sous le pavillon d’un autre État, sous réserve des dispositions du paragraphe 3 du présent article.
 
-3) Lorsqu’un navire passe sous le pavillon d’un autre Etat dont le gouvernement est un Gouvernement contractant, le certificat international de jaugeage (1969) demeure valable pendant une période ne dépassant pas trois mois, ou jusqu’à la date à laquelle l’Administration délivre en remplacement un autre certificat international de jaugeage (1969), si cette dernière date est plus rapprochée. Le Gouvernement de l’Etat dont le navire battait précédemment pavillon adresse à l’Administration, dès que possible après le changement de nationalité, copie du certificat dont le navire était pourvu à la date du changement, ainsi que des calculs des jauges correspondants.
+3) Lorsqu’un navire passe sous le pavillon d’un autre État dont le gouvernement est un Gouvernement contractant, le certificat international de jaugeage (1969) demeure valable pendant une période ne dépassant pas trois mois, ou jusqu’à la date à laquelle l’Administration délivre en remplacement un autre certificat international de jaugeage (1969), si cette dernière date est plus rapprochée. Le Gouvernement de l’État dont le navire battait précédemment pavillon adresse à l’Administration, dès que possible après le changement de nationalité, copie du certificat dont le navire était pourvu à la date du changement, ainsi que des calculs des jauges correspondants.
 
 ###### Art. 11 Acceptation du certificat
 
@@ -129,14 +129,14 @@ Le certificat délivré sous la responsabilité d’un Gouvernement contractant,
 
 ###### Art. 12 Inspection
 
-1) Tout navire battant pavillon d’un Etat dont le gouvernement est un Gouvernement contractant est soumis, dans les ports relevant d’autres Gouvernement contractants, à l’inspection d’agents dûment autorisés à cet effet par lesdits Gouvernements. Cette inspection doit avoir pour seul objet de vérifier:
+1) Tout navire battant pavillon d’un État dont le gouvernement est un Gouvernement contractant est soumis, dans les ports relevant d’autres Gouvernement contractants, à l’inspection d’agents dûment autorisés à cet effet par lesdits Gouvernements. Cette inspection doit avoir pour seul objet de vérifier:
 
 - a) que le navire est pourvu d’un certificat international de jaugeage (1969) en cours de validité;
 - b) que les caractéristiques principales du navire correspondent aux indications portées sur le certificat.
 
 2) Cette inspection ne doit en aucun cas entraîner le moindre retard pour le navire.
 
-3) Dans le cas où l’inspection révèle que les caractéristiques principales du navire diffèrent des indications portées sur le certificat international de jaugeage (1969), de telle manière qu’elles entraînent une augmentation de la jauge brute ou de la jauge nette, le gouvernement de l’Etat dont le navire bat pavillon en est immédiatement informé.
+3) Dans le cas où l’inspection révèle que les caractéristiques principales du navire diffèrent des indications portées sur le certificat international de jaugeage (1969), de telle manière qu’elles entraînent une augmentation de la jauge brute ou de la jauge nette, le gouvernement de l’État dont le navire bat pavillon en est immédiatement informé.
 
 ###### Art. 13 Bénéfice de la Convention
 
@@ -161,17 +161,17 @@ Les Gouvernements contractants s’engagent à communiquer à l’Organisation e
 
 ###### Art. 16 Signature, approbation et adhésion
 
-1) La présente Convention restera ouverte à la signature pendant six mois à compter du 23 juin 1969 et restera ensuite ouverte à l’adhésion. Les gouvernements des Etats membres de l’Organisation des Nations Unies, de l’une de ses institutions spécialisées ou de l’Agence internationale de l’énergie atomique, ou parties au Statut de la Cour internationale de Justice[^3], peuvent devenir parties à la présente Convention par:
+1) La présente Convention restera ouverte à la signature pendant six mois à compter du 23 juin 1969 et restera ensuite ouverte à l’adhésion. Les gouvernements des États membres de l’Organisation des Nations Unies, de l’une de ses institutions spécialisées ou de l’Agence internationale de l’énergie atomique, ou parties au Statut de la Cour internationale de Justice[^3], peuvent devenir parties à la présente Convention par:
 
 - a) signature sans réserve quant à l’approbation;
-- b) signature sous réserve d’approbation, suivie d’approbation; ou
+- b) signature sous réserve d’approbation, suivie d’approbation, ou
 - c) adhésion.
 
 2) L’approbation ou l’adhésion s’effectue par le dépôt d’un instrument d’appro-bation ou d’adhésion auprès de l’Organisation, qui doit informer tous les gouvernements ayant signé la présente Convention, ou y ayant adhéré, de toute nouvelle approbation ou adhésion et de la date de dépôt de l’instrument. L’Organisation informe de même tous les gouvernements ayant déjà signé la Convention de toute signature qui serait apposée pendant le délai de six mois compté du 23 juin 1969.
 
 ###### Art. 17 Entrée en vigueur
 
-1) La présente Convention entre en vigueur vingt‑quatre mois après la date à laquelle au moins vingt‑cinq gouvernements d’Etats dont les flottes de commerce représentent au total 65 % au moins du tonnage brut de la flotte de commerce mondiale ont soit signé la Convention sans réserve quant à l’approbation, soit déposé un instrument d’approbation ou d’adhésion conformément à l’art. 16. L’Organisation informe tous les gouvernements qui ont signé la présente Convention, ou qui y ont adhéré, de la date de son entrée en vigueur.
+1) La présente Convention entre en vigueur vingt‑quatre mois après la date à laquelle au moins vingt‑cinq gouvernements d’États dont les flottes de commerce représentent au total 65 % au moins du tonnage brut de la flotte de commerce mondiale ont soit signé la Convention sans réserve quant à l’approbation, soit déposé un instrument d’approbation ou d’adhésion conformément à l’art. 16. L’Organisation informe tous les gouvernements qui ont signé la présente Convention, ou qui y ont adhéré, de la date de son entrée en vigueur.
 
 2) Pour les gouvernements qui déposent un instrument d’approbation de la présente Convention ou d’adhésion à celle‑ci au cours de la période de vingt-quatre mois prévue au paragraphe 1 du présent article, l’approbation ou l’adhésion prend effet au moment de l’entrée en vigueur de la présente Convention ou trois mois après le dépôt de l’instrument d’approbation ou d’adhésion, si cette dernière date est postérieure.
 
@@ -185,12 +185,12 @@ Les Gouvernements contractants s’engagent à communiquer à l’Organisation e
 
 2) Amendement par approbation unanime:
 
-- a) A la demande d’un Gouvernement contractant, le texte de tout amendement qu’il propose d’apporter à la présente Convention est communiqué par l’Organisation à tous les Gouvernements contractants, pour examen en vue de son approbation unanime.
+- a) À la demande d’un Gouvernement contractant, le texte de tout amendement qu’il propose d’apporter à la présente Convention est communiqué par l’Organisation à tous les Gouvernements contractants, pour examen en vue de son approbation unanime.
 - b) Tout amendement ainsi adopté entre en vigueur douze mois après la date de son approbation par tous les Gouvernements contractants, à moins que ceux‑ci ne conviennent d’une date plus rapprochée. Un Gouvernement contractant qui n’a pas notifié à l’Organisation son approbation ou son refus de l’amendement dans un délai de vingt‑quatre mois à compter de la date où l’Organisation le lui a communiqué, est réputé avoir approuvé ledit amendement.
 
 3) Amendement après examen au sein de l’Organisation:
 
-- a) A la demande d’un Gouvernement contractant, l’Organisation examine tout amendement à la présente Convention qui est présenté par ce gouvernement. Si cet amendement est adopté à la majorité des deux tiers des Membres présents et votants du Comité de la sécurité maritime de l’Organisation, l’amendement est communiqué à tous les Membres de l’Organisation et à tous les Gouvernements contractants six mois au moins avant qu’il ne soit examiné par l’Assemblée de l’Organisation.
+- a) À la demande d’un Gouvernement contractant, l’Organisation examine tout amendement à la présente Convention qui est présenté par ce gouvernement. Si cet amendement est adopté à la majorité des deux tiers des Membres présents et votants du Comité de la sécurité maritime de l’Organisation, l’amendement est communiqué à tous les Membres de l’Organisation et à tous les Gouvernements contractants six mois au moins avant qu’il ne soit examiné par l’Assemblée de l’Organisation.
 - b) S’il est adopté à la majorité des deux tiers des Membres présents et votants de l’Assemblée, l’amendement est communiqué par l’Organisation à tous les Gouvernements contractants pour acceptation.
 - c) Douze mois après la date de son acceptation par les deux tiers des Gouvernements contractants, l’amendement entre en vigueur pour tous les Gouvernements contractants à l’exception de ceux qui, avant son entrée en vigueur, ont fait une déclaration aux termes de laquelle ils ne l’acceptent pas.
 - d) Au moment de l’adoption d’un amendement, l’Assemblée peut proposer, à la majorité des deux tiers des Membres présents et votants, y compris les deux tiers des gouvernements représentés au Comité de la sécurité maritime présents et votants à l’Assemblée, qu’il soit décidé que celui‑ci revêt une importance telle que tout Gouvernement contractant qui fait une déclaration en vertu de l’alinéa c) ci‑dessus et n’approuve pas l’amendement dans un délai de douze mois après son entrée en vigueur cessera, à l’expiration de ce délai, d’être partie à la présente Convention. Une telle décision doit recueillir l’approbation préalable des deux tiers des Gouvernements contractants.
@@ -291,14 +291,14 @@ Nonobstant les dispositions du par. 4 de la présente règle, les espaces décri
 
 Un passager s’entend de toute personne autre que:
 
-- a) le capitaine et les membres de l’équipage ou autres personnes employées ou occupées en quelque qualité que ce soit à bord d’un navire pour les besoins de ce navire; et
+- a) le capitaine et les membres de l’équipage ou autres personnes employées ou occupées en quelque qualité que ce soit à bord d’un navire pour les besoins de ce navire, et
 - b) les enfants de moins d’un an.
 
 ### 7) Espaces à cargaison
 
 Les espaces à cargaison qui doivent être compris dans le calcul de la jauge nette sont les espaces fermés qui sont affectés au transport de marchandises destinées à être déchargées du navire à condition que ces espaces aient été compris dans le calcul de la jauge brute. Ces espaces à cargaison doivent être certifiés comme tels par des marques de caractère permanent, composées des lettres CC (cale à cargaison) qui doivent figurer en un endroit tel qu’elles soient aisément visibles et avoir au moins 100 millimètres (4 pouces) de hauteur.
 
-### 8) Etanche aux intempéries
+### 8) Étanche aux intempéries
 
 Un dispositif est dit étanche aux intempéries lorsque dans toutes les conditions rencontrées en mer il ne laisse pas pénétrer l’eau.
 
@@ -308,7 +308,7 @@ Audit désigne un processus systématique, indépendant et dûment étayé qui v
 
 ### 10) Programme d’audit
 
-Programme d’audit désigne le Programme d’audit des Etats membres de l’OMI que l’Organisation a établi et qui tient compte des directives élaborées par l’Organisation[^5].
+Programme d’audit désigne le Programme d’audit des États membres de l’OMI que l’Organisation a établi et qui tient compte des directives élaborées par l’Organisation[^5].
 
 ### 11) Code d’application
 
@@ -370,7 +370,7 @@ K<sub>3</sub>= 1,25 <sub>[Bild]</sub>,
 
 3) Si les caractéristiques d’un navire, telle que V, V<sub>c</sub>, d, N<sub>1</sub> ou N<sub>2</sub> définies dans les règles 3 et 4 sont modifiées ou si le franc‑bord assigné approprié dont il est question au par. 2 de la présente règle est modifié à la suite d’un changement dans le type d’exploitation du navire et que cette modification entraîne la diminution de la jauge nette déterminée en vertu des dispositions de la règle 4, il n’est pas délivré de nouveau certificat international de jaugeage (1969) indiquant la nouvelle jauge ainsi obtenue, avant l’expiration d’un délai de douze mois à compter de la date à laquelle a été délivré le certificat en cours de validité; toutefois, la présente disposition n’est pas applicable:
 
-- a) si le navire change de pavillon; ou
+- a) si le navire change de pavillon, ou
 - b) si le navire subit des transformations ou des modifications considérées comme importantes par l’Administration, telles que la suppression d’une superstructure entraînant la modification du franc‑bord assigné;
 - c) aux navires à passagers servant au transport d’un grand nombre de passagers sans couchettes lors de voyages de nature particulière, tels que des pèlerinages.
 
@@ -577,12 +577,12 @@ Les Gouvernements contractants utilisent les dispositions du Code d’applicatio
 
 4. L’audit de chaque Gouvernement contractant doit:
 
-- 1) suivre un calendrier global établi par le Secrétaire général de l’Organisation qui tienne compte des directives élaborées par l’Organisation; et
+- 1) suivre un calendrier global établi par le Secrétaire général de l’Organisation qui tienne compte des directives élaborées par l’Organisation, et
 - 2) être effectué à des intervalles réguliers, compte tenu des directives élaborées par l’Organisation.
 
-Champ d’application le 8 octobre 2020
+Champ d’application le 21 mars 2023
 
-| Etats parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud | 24 novembre | 1982 A | 24 février | 1983 |
 | Albanie | 3 avril | 2003 A | 3 juillet | 2003 |
@@ -647,6 +647,7 @@ Champ d’application le 8 octobre 2020
 | Grenade | 28 juin | 2004 A | 28 septembre | 2004 |
 | Guatemala | 20 février | 2008 A | 20 mai | 2008 |
 | Guinée | 19 janvier | 1981 A | 18 juillet | 1982 |
+| Guinée-Bissau | 12 mai | 2022 A | 12 août | 2022 |
 | Guinée équatoriale | 24 avril | 1996 A | 24 juillet | 1996 |
 | Guyana | 10 décembre | 1997 A | 10 mars | 1998 |
 | Haïti | 6 avril | 1989 A | 6 juillet | 1989 |
@@ -654,6 +655,7 @@ Champ d’application le 8 octobre 2020
 | Hongrie* | 23 mai | 1975 A | 18 juillet | 1982 |
 | Îles Cook | 21 décembre | 2001 A | 21 mars | 2002 |
 | Îles Marshall | 25 avril | 1989 A | 25 juillet | 1989 |
+| Îles Salomon | 30 juin | 2004 A | 30 septembre | 2004 |
 | Inde | 26 mai | 1977 A | 18 juillet | 1982 |
 | Indonésie | 14 mars | 1989 | 14 juin | 1989 |
 | Iran | 28 décembre | 1973 A | 18 juillet | 1982 |
@@ -702,7 +704,7 @@ Champ d’application le 8 octobre 2020
 | Panama | 9 mars | 1978 A | 18 juillet | 1982 |
 | Papouasie-Nouvelle-Guinée | 25 octobre | 1993 A | 25 janvier | 1994 |
 | Pays-Bas | 16 juin | 1981 | 18 juillet | 1982 |
-| Aruba | 16 juin | 1981 | 18 juillet | 1982 |
+| Aruba <sup>c</sup> | 16 juin | 1981 | 18 juillet | 1982 |
 | Curaçao | 16 juin | 1981 | 18 juillet | 1982 |
 | Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 16 juin | 1981 | 18 juillet | 1982 |
 | Sint Maarten | 16 juin | 1981 | 18 juillet | 1982 |
@@ -725,8 +727,8 @@ Champ d’application le 8 octobre 2020
 | Russie* | 20 novembre | 1969 | 18 juillet | 1982 |
 | Sainte-Lucie | 20 mai | 2004 A | 20 août | 2004 |
 | Saint-Kitts-et-Nevis | 11 juin | 2004 A | 11 septembre | 2004 |
+| Saint-Marin | 19 avril | 2021 A | 19 juillet | 2021 |
 | Saint-Vincent-et-les Grenadines | 28 octobre | 1983 A | 28 janvier | 1984 |
-| Salomon, Iles | 30 juin | 2004 A | 30 septembre | 2004 |
 | Samoa | 18 mai | 2004 A | 18 août | 2004 |
 | Sao Tomé-et-Principe | 29 octobre | 1998 A | 29 janvier | 1999 |
 | Sénégal | 16 janvier | 1997 A | 16 avril | 1997 |
@@ -756,9 +758,7 @@ Champ d’application le 8 octobre 2020
 | Venezuela | 6 juillet | 1983 | 6 octobre | 1983 |
 | Vietnam | 18 décembre | 1990 A | 18 mars | 1991 |
 | Yémen | 6 mars | 1979 A | 18 juillet | 1982 |
-| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en anglais peuvent être obtenus à l’adresse du site Internet l’Organisation maritime internationale (OMI): www.imo.org > Publications > Catalogue & Code Listings, ou auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
-| <sup>a</sup>Du 18 juillet 1982 au 30 juin 1997, la conv. était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 5 juin 1997, la conv. est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997. |  |  |  |  |
-| <sup>b</sup>Du 19 nov. 1999 au 19 déc. 1999, la conv. était applicable à Macao sur la base d’une déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 13 déc. 1999, la conv. est également applicable à la RAS Macao à partir du 20 déc. 1999. |  |  |  |  |
+| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en anglais peuvent être obtenus à l’adresse du site Internet l’Organisation maritime internationale (OMI): www.imo.org > Publications > Catalogue & Code Listings, ou auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Du 18 juillet 1982 au 30 juin 1997, la conv. était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 5 juin 1997, la conv. est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997.<sup>b</sup> Du 19 nov. 1999 au 19 déc. 1999, la conv. était applicable à Macao sur la base d’une déclaration d’extension territoriale du Portugal. À partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 13 déc. 1999, la conv. est également applicable à la RAS Macao à partir du 20 déc. 1999.<sup>c</sup> Au 1<sup>er</sup> janvier 1986 l’île d’Aruba, qui faisait partie des Antilles néerlandaises, a acquis son autonomie interne au sein du Royaume des Pays-Bas. Ce changement n’affecte que le fonctionnement des relations constitutionnelles internes au sein du Royaume. |  |  |  |  |
 
 [^1]: Art. 1 de l’AF du 30 nov. 1976 (RO 1978 167)
 [^2]: Actuellement: Organisation maritime internationale.
