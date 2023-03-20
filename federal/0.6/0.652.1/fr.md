@@ -4,8 +4,8 @@ sr: "0.652.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/806"
 title: "Convention du 25 janvier 1988 concernant l'assistance administrative mutuelle en matière fiscale, telle qu'amendée par son Protocole"
 lang: "fr"
-version: "2021-02-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/806/20210217/fr/xml/fedlex-data-admin-ch-eli-cc-2016-806-20210217-fr-xml-2.xml"
+version: "2023-03-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/806/20230321/fr/xml/fedlex-data-admin-ch-eli-cc-2016-806-20230321-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,25 +25,25 @@ Instrument de ratification déposé par la Suisse le 26 septembre 2016
 
 Entrée en vigueur pour la Suisse le 1<sup>er</sup> janvier 2017
 
-(Etat le 17 février 2021)
+(État le 21 mars 2023)
 
 *Préambule*
 
 Les États membres du Conseil de l’Europe <br>et<br>les pays membres de l’Organisation de Coopération et de Développement Économiques (OCDE), signataires de la présente Convention,
 
-considérant que le développement des mouvements internationaux de personnes, de capitaux, de biens et de services – par ailleurs largement bénéfique – a accru les possibilités d’évasion et de fraude fiscales, ce qui nécessite une coopération croissante entre les autorités fiscales;
+considérant que le développement des mouvements internationaux de personnes, de capitaux, de biens et de services – par ailleurs largement bénéfique – a accru les possibilités d’évasion et de fraude fiscales, ce qui nécessite une coopération croissante entre les autorités fiscales,
 
-prenant note avec satisfaction de tous les efforts déployés au cours des dernières années sur le plan international, que ce soit à titre bilatéral ou multilatéral, pour lutter contre l’évasion et la fraude fiscales;
+prenant note avec satisfaction de tous les efforts déployés au cours des dernières années sur le plan international, que ce soit à titre bilatéral ou multilatéral, pour lutter contre l’évasion et la fraude fiscales,
 
-considérant qu’une coordination des efforts est nécessaire entre les États pour encourager toutes les formes d’assistance administrative en matière fiscale, pour les impôts de toute nature, tout en assurant une protection appropriée des droits des contribuables;
+considérant qu’une coordination des efforts est nécessaire entre les États pour encourager toutes les formes d’assistance administrative en matière fiscale, pour les impôts de toute nature, tout en assurant une protection appropriée des droits des contribuables,
 
-reconnaissant que la coopération internationale peut jouer un rôle important en facilitant une évaluation correcte des obligations fiscales et en aidant le contribuable à faire respecter ses droits;
+reconnaissant que la coopération internationale peut jouer un rôle important en facilitant une évaluation correcte des obligations fiscales et en aidant le contribuable à faire respecter ses droits,
 
-considérant que les principes fondamentaux en vertu desquels toute personne peut, dans la détermination de ses droits et obligations, prétendre à une procédure régulière doivent être reconnus dans tous les États comme s’appliquant en matière fiscale et que les États devraient s’efforcer de protéger les intérêts légitimes du contribuable, en lui accordant notamment une protection appropriée contre la discrimination et la double imposition;
+considérant que les principes fondamentaux en vertu desquels toute personne peut, dans la détermination de ses droits et obligations, prétendre à une procédure régulière doivent être reconnus dans tous les États comme s’appliquant en matière fiscale et que les États devraient s’efforcer de protéger les intérêts légitimes du contribuable, en lui accordant notamment une protection appropriée contre la discrimination et la double imposition,
 
-convaincus dès lors que les États devraient prendre des mesures ou fournir des renseignements en tenant compte de la nécessité de protéger la confidentialité des renseignements ainsi que des instruments internationaux relatifs à la protection de la vie privée et au flux de données de caractère personnel;
+convaincus dès lors que les États devraient prendre des mesures ou fournir des renseignements en tenant compte de la nécessité de protéger la confidentialité des renseignements ainsi que des instruments internationaux relatifs à la protection de la vie privée et au flux de données de caractère personnel,
 
-considérant qu’un nouveau cadre de coopération s’est mis en place et qu’il est souhaitable de disposer d’un instrument multilatéral pour permettre au plus grand nombre d’États de bénéficier du nouveau cadre de coopération et également d’appliquer les normes internationales de coopération les plus élevées dans le domaine fiscal;
+considérant qu’un nouveau cadre de coopération s’est mis en place et qu’il est souhaitable de disposer d’un instrument multilatéral pour permettre au plus grand nombre d’États de bénéficier du nouveau cadre de coopération et également d’appliquer les normes internationales de coopération les plus élevées dans le domaine fiscal,
 
 désireux de conclure une convention d’assistance administrative mutuelle en matière fiscale,
 
@@ -416,7 +416,7 @@ Le Dépositaire auprès duquel un acte, une notification ou une communication se
 
 Établi par les Dépositaires le 1<sup>er</sup> juin 2011 en vertu de l’art. X.4 du Protocole d’amendement à la Convention concernant l’assistance administrative mutuelle en matière fiscale, en français et en anglais, les deux textes faisant également foi, en deux exemplaires dont un sera déposé dans les archives de chaque Dépositaire. Les Dépositaires en communiqueront copie certifiée conforme à chacune des Parties à la Convention telle qu’amendée par le Protocole et à chacun des États ayant qualité pour devenir partie.
 
-Champ d’application le 17 février 2021
+Champ d’application le 21 mars 2023
 
 | États parties | Ratification |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -429,17 +429,20 @@ Champ d’application le 17 février 2021
 | Argentine* | 13 septembre | 2012 | 1<sup>er</sup> janvier | 2013 |
 | Arménie* | 6 février | 2020 | 1<sup>er</sup> juin | 2020 |
 | Australie* | 30 août | 2012 | 1<sup>er</sup> décembre | 2012 |
-| Autriche* | 28 août | 2014 | 1<sup>er</sup> décembre | 2014 |
+| Autriche* ** | 28 août | 2014 | 1<sup>er</sup> décembre | 2014 |
 | Azerbaïdjan* | 29 mai | 2015 | 1<sup>er</sup> septembre | 2015 |
 | Bahamas* | 26 avril | 2018 | 1<sup>er</sup> août | 2018 |
 | Bahreïn* | 3 mai | 2018 | 1<sup>er</sup> septembre | 2018 |
 | Barbade* | 4 juillet | 2016 | 1<sup>er</sup> novembre | 2016 |
 | Belgique* | 8 décembre | 2014 | 1<sup>er</sup> avril | 2015 |
 | Belize* | 29 mai | 2013 | 1<sup>er</sup> septembre | 2013 |
+| Bénin* | 24 janvier | 2023 | 1<sup>er</sup> mai | 2023 |
 | Bosnie et Herzégovine<sup>*</sup> | 21 septembre | 2020 | 1<sup>er</sup> janvier | 2021 |
+| Botswana* | 15 juin | 2021 | 1<sup>er</sup> octobre | 2021 |
 | Brésil* | 1<sup>er</sup> juin | 2016 | 1<sup>er</sup> octobre | 2016 |
 | Brunéi* | 28 mars | 2019 | 1<sup>er</sup> juillet | 2019 |
 | Bulgarie* | 14 mars | 2016 | 1<sup>er</sup> juillet | 2016 |
+| Burkina Faso* | 13 décembre | 2022 | 1<sup>er</sup> avril | 2023 |
 | Cameroun* | 30 juin | 2015 | 1<sup>er</sup> octobre | 2015 |
 | Canada* | 21 novembre | 2013 | 1<sup>er</sup> mars | 2014 |
 | Cap-Vert | 6 janvier | 2020 | 1<sup>er</sup> mai | 2020 |
@@ -461,6 +464,7 @@ Champ d’application le 17 février 2021
 | Équateur* | 26 août | 2019 | 1<sup>er</sup> décembre | 2019 |
 | Espagne* | 28 septembre | 2012 | 1<sup>er</sup> janvier | 2013 |
 | Estonie* | 8 juillet | 2014 | 1<sup>er</sup> novembre | 2014 |
+| Eswatini* | 16 mars | 2021 | 1<sup>er</sup> juillet | 2021 |
 | États-Unis[^2] |  |  |  |  |
 | Finlande* | 21 décembre | 2010 | 1<sup>er</sup> juin | 2011 |
 | France* | 13 décembre | 2011 | 1<sup>er</sup> avril | 2012 |
@@ -486,14 +490,17 @@ Champ d’application le 17 février 2021
 | Koweït* | 17 août | 2018 | 1<sup>er</sup> décembre | 2018 |
 | Lettonie* | 15 juillet | 2014 | 1<sup>er</sup> novembre | 2014 |
 | Liban* | 12 mai | 2017 | 1<sup>er</sup> septembre | 2017 |
+| Libéria* | 26 août | 2021 | 1<sup>er</sup> décembre | 2021 |
 | Liechtenstein* | 22 août | 2016 | 1<sup>er</sup> décembre | 2016 |
 | Lituanie* | 4 février | 2014 | 1<sup>er</sup> juin | 2014 |
 | Luxembourg* | 11 juillet | 2014 | 1<sup>er</sup> novembre | 2014 |
 | Macédoine du Nord* | 30 septembre | 2019 | 1<sup>er</sup> janvier | 2020 |
 | Malaisie* | 3 janvier | 2017 | 1<sup>er</sup> mai | 2017 |
+| Maldives* | 20 septembre | 2021 | 1<sup>er</sup> janvier | 2022 |
 | Malte* | 29 mai | 2013 | 1<sup>er</sup> septembre | 2013 |
 | Maroc* | 22 mai | 2019 | 1<sup>er</sup> septembre | 2019 |
 | Maurice* | 31 août | 2015 | 1<sup>er</sup> décembre | 2015 |
+| Mauritanie* | 29 avril | 2022 | 1<sup>er</sup> août | 2022 |
 | Mexique* | 23 mai | 2012 | 1<sup>er</sup> septembre | 2012 |
 | Moldova* | 24 novembre | 2011 | 1<sup>er</sup> mars | 2012 |
 | Monaco* | 14 décembre | 2016 | 1<sup>er</sup> mai | 2017 |
@@ -509,6 +516,7 @@ Champ d’application le 17 février 2021
 | Ouganda* | 26 mai | 2016 | 1<sup>er</sup> septembre | 2016 |
 | Pakistan* | 14 décembre | 2016 | 1<sup>er</sup> mai | 2017 |
 | Panama* | 16 mars | 2017 | 1<sup>er</sup> juillet | 2017 |
+| Paraguay* | 15 juillet | 2021 | 1<sup>er</sup> novembre | 2021 |
 | Pays-Bas* | 29 mai | 2013 | 1<sup>er</sup> septembre | 2013 |
 | Aruba* | 29 mai | 2013 | 1<sup>er</sup> septembre | 2013 |
 | Curaçao* | 29 mai | 2013 | 1<sup>er</sup> septembre | 2013 |
@@ -533,6 +541,7 @@ Champ d’application le 17 février 2021
 | Jersey* | 1<sup>er</sup> juin | 2014 | 1<sup>er</sup> juin | 2014 |
 | Montserrat* | 1<sup>er</sup> octobre | 2013 | 1<sup>er</sup> octobre | 2013 |
 | Russie* | 4 mars | 2015 | 1<sup>er</sup> juillet | 2015 |
+| Rwanda* | 29 août | 2022 | 1<sup>er</sup> décembre | 2022 |
 | Saint-Kitts-et-Nevis* | 25 août | 2016 | 1<sup>er</sup> décembre | 2016 |
 | Saint-Marin* | 28 août | 2015 | 1<sup>er</sup> décembre | 2015 |
 | Saint-Vincent-et-les Grenadines* | 31 août | 2016 | 1<sup>er</sup> décembre | 2016 |
@@ -546,6 +555,7 @@ Champ d’application le 17 février 2021
 | Slovénie* | 31 janvier | 2011 | 1<sup>er</sup> mai | 2011 |
 | Suède* | 27 mai | 2011 | 1<sup>er</sup> septembre | 2011 |
 | Suisse* | 26 septembre | 2016 | 1<sup>er</sup> janvier | 2017 |
+| Thaïlande* | 22 décembre | 2021 | 1<sup>er</sup> avril | 2022 |
 | Tunisie* | 31 octobre | 2013 | 1<sup>er</sup> février | 2014 |
 | Turquie* | 26 mars | 2018 | 1<sup>er</sup> juillet | 2018 |
 | Ukraine* | 22 mai | 2013 | 1<sup>er</sup> septembre | 2013 |

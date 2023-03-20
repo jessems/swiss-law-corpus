@@ -4,8 +4,8 @@ sr: "0.652.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/806"
 title: "Übereinkommen vom 25. Januar 1988 über die gegenseitige Amtshilfe in Steuersachen, geändert durch sein Protokoll"
 lang: "de"
-version: "2021-02-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/806/20210217/de/xml/fedlex-data-admin-ch-eli-cc-2016-806-20210217-de-xml-2.xml"
+version: "2023-03-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/806/20230321/de/xml/fedlex-data-admin-ch-eli-cc-2016-806-20230321-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 26. September 2016
 
 Für die Schweiz in Kraft getreten am 1. Januar 2017
 
-(Stand am 17. Februar 2021)
+(Stand am 21. März 2023)
 
 *Präambel*
 
@@ -416,7 +416,7 @@ Der Verwahrer, dem eine Handlung, Notifikation oder Mitteilung zur Kenntnis gebr
 
 Geschehen durch die Verwahrer am 1. Juni 2011 nach Artikel X.4 des Änderungsprotokolls zum Übereinkommen über die gegenseitige Amtshilfe in Steuersachen in französischer und englischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist, in zwei Urschriften, von denen je eine im Archiv jeden Verwahrers hinterlegt wird. Die Verwahrer übermitteln allen Vertragsparteien des Übereinkommens in der durch das Protokoll geänderten Fassung sowie allen zum Beitritt berechtigten Staaten beglaubigte Abschriften.
 
-Geltungsbereich am 17. Februar 2021
+Geltungsbereich am 21. März 2023
 
 | Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -432,10 +432,13 @@ Geltungsbereich am 17. Februar 2021
 | Barbados<sup>*</sup> | 4. Juli | 2016 | 1. November | 2016 |
 | Belgien<sup>*</sup> | 8. Dezember | 2014 | 1. April | 2015 |
 | Belize<sup>*</sup> | 29. Mai | 2013 | 1. September | 2013 |
+| Benin* | 24. Januar | 2023 | 1. Mai | 2023 |
 | Bosnien und Herzegowina<sup>*</sup> | 21. September | 2020 | 1. Januar | 2021 |
+| Botsuana* | 15. Juni | 2021 | 1. Oktober | 2021 |
 | Brasilien<sup>*</sup> | 1. Juni | 2016 | 1. Oktober | 2016 |
 | Brunei* | 28. März | 2019 | 1. Juli | 2019 |
 | Bulgarien<sup>*</sup> | 14. März | 2016 | 1. Juli | 2016 |
+| Burkina Faso* | 13. Dezember | 2022 | 1. April | 2023 |
 | Chile<sup>*</sup> | 7. Juli | 2016 | 1. November | 2016 |
 | China<sup>*</sup> | 16. Oktober | 2015 | 1. Februar | 2016 |
 | Hongkong* | 16. Oktober | 2015 | 1. Februar | 2016 |
@@ -451,6 +454,7 @@ Geltungsbereich am 17. Februar 2021
 | Ecuador* | 26. August | 2019 | 1. Dezember | 2019 |
 | El Salvador* | 26. Februar | 2019 | 1. Juni | 2019 |
 | Estland<sup>*</sup> | 8. Juli | 2014 | 1. November | 2014 |
+| Eswatini* | 16. März | 2021 | 1. Juli | 2021 |
 | Finnland<sup>*</sup> | 21. Dezember | 2010 | 1. Juni | 2011 |
 | Frankreich<sup>*</sup> | 13. Dezember | 2011 | 1. April | 2012 |
 | Neukaledonien* | 1. Dezember | 2018 | 1. Dezember | 2018 |
@@ -479,13 +483,16 @@ Geltungsbereich am 17. Februar 2021
 | Kuwait* | 17. August | 2018 | 1. Dezember | 2018 |
 | Lettland<sup>*</sup> | 15. Juli | 2014 | 1. November | 2014 |
 | Libanon* | 12. Mai | 2017 | 1. September | 2017 |
+| Liberia* | 26. August | 2021 | 1. Dezember | 2021 |
 | Liechtenstein<sup>*</sup> | 22. August | 2016 | 1. Dezember | 2016 |
 | Litauen<sup>*</sup> | 4. Februar | 2014 | 1. Juni | 2014 |
 | Luxemburg<sup>*</sup> | 11. Juli | 2014 | 1. November | 2014 |
 | Malaysia* | 3. Januar | 2017 | 1. Mai | 2017 |
+| Malediven* | 20. September | 2021 | 1. Januar | 2022 |
 | Malta<sup>*</sup> | 29. Mai | 2013 | 1. September | 2013 |
 | Marokko* | 22. Mai | 2019 | 1. September | 2019 |
 | Marshallinseln* | 22. Dezember | 2016 | 1. April | 2017 |
+| Mauretanien* | 29. April | 2022 | 1. August | 2022 |
 | Mauritius<sup>*</sup> | 31. August | 2015 | 1. Dezember | 2015 |
 | Mexiko<sup>*</sup> | 23. Mai | 2012 | 1. September | 2012 |
 | Moldau<sup>*</sup> | 24. November | 2011 | 1. März | 2012 |
@@ -498,19 +505,21 @@ Geltungsbereich am 17. Februar 2021
 | Niederlande<sup>*</sup> | 29. Mai | 2013 | 1. September | 2013 |
 | Aruba<sup>*</sup> | 29. Mai | 2013 | 1. September | 2013 |
 | Curaçao<sup>*</sup> | 29. Mai | 2013 | 1. September | 2013 |
-| Karibische Gebiete (Bonaire, Sint Eustatius und Saba)<sup>*</sup> | 29. Mai | 2013 | 1. September | 2013 |
+| Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba)<sup>*</sup> | 29. Mai | 2013 | 1. September | 2013 |
 | Sint Maarten<sup>*</sup> | 29. Mai | 2013 | 1. September | 2013 |
 | Nigeria<sup>*</sup> | 29. Mai | 2015 | 1. September | 2015 |
 | Niue<sup>*</sup> | 6. Juni | 2016 | 1. Oktober | 2016 |
 | Nordmazedonien* | 30. September | 2019 | 1. Januar | 2020 |
 | Norwegen<sup>*</sup> | 18. Februar | 2011 | 1. Juni | 2011 |
 | Oman<sup>*</sup> | 7. Juli | 2020 | 1. November | 2020 |
-| Österreich<sup>*</sup> | 28. August | 2014 | 1. Dezember | 2014 |
+| Österreich<sup>*</sup><sup>**</sup> | 28. August | 2014 | 1. Dezember | 2014 |
 | Pakistan* | 14. Dezember | 2016 | 1. Mai | 2017 |
 | Panama* | 16. März | 2017 | 1. Juli | 2017 |
+| Paraguay* | 15. Juli | 2021 | 1. November | 2021 |
 | Peru* | 28. Mai | 2018 | 1. September | 2018 |
 | Polen<sup>*</sup> | 22. Juni | 2011 | 1. Oktober | 2011 |
 | Portugal<sup>*</sup> | 17. November | 2014 | 1. März | 2015 |
+| Ruanda* | 29. August | 2022 | 1. Dezember | 2022 |
 | Rumänien<sup>*</sup> | 11. Juli | 2014 | 1. November | 2014 |
 | Russland<sup>*</sup> | 4. März | 2015 | 1. Juli | 2015 |
 | Samoa<sup>*</sup> | 31. August | 2016 | 1. Dezember | 2016 |
@@ -529,6 +538,7 @@ Geltungsbereich am 17. Februar 2021
 | St. Lucia* | 21. November | 2016 | 1. März | 2017 |
 | St. Vincent und die Grenadinen<sup>*</sup> | 31. August | 2016 | 1. Dezember | 2016 |
 | Südafrika<sup>*</sup> | 21. November | 2013 | 1. März | 2014 |
+| Thailand* | 22. Dezember | 2021 | 1. April | 2022 |
 | Tschechische Republik<sup>*</sup> | 11. Oktober | 2013 | 1. Februar | 2014 |
 | Tunesien<sup>*</sup> | 31. Oktober | 2013 | 1. Februar | 2014 |
 | Türkei* | 26. März | 2018 | 1. Juli | 2018 |
