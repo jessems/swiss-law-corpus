@@ -4,8 +4,8 @@ sr: "0.652.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/806"
 title: "Convenzione del 25 gennaio 1988 sulla reciproca assistenza amministrativa in materia fiscale, emendata dal suo protocollo"
 lang: "it"
-version: "2021-02-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/806/20210217/it/xml/fedlex-data-admin-ch-eli-cc-2016-806-20210217-it-xml-2.xml"
+version: "2023-03-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/806/20230321/it/xml/fedlex-data-admin-ch-eli-cc-2016-806-20230321-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Convenzione<br>sulla reciproca assistenza amministrativa in materia fiscale
 
-Conclusa il 25 gennaio 1988, emendata dal Protocollo del 27 maggio 2010
+Conclusa il 25 gennaio 1988, emendata dal Protocollo del 27 maggio 2010<br>Approvata dall’Assemblea federale il 18 dicembre 2015[^1]<br>Strumento di ratifica depositato dalla Svizzera il 26 settembre 2016<br>Entrata in vigore per la Svizzera il 1° gennaio 2017
 
-Approvata dall’Assemblea federale il 18 dicembre 2015[^1]
-
-Strumento di ratifica depositato dalla Svizzera il 26 settembre 2016
-
-Entrata in vigore per la Svizzera il 1° gennaio 2017
-
-(Stato 17 febbraio 2021)
+(Stato 21 marzo 2023)
 
 *Preambolo*
 
@@ -416,7 +410,7 @@ Il Depositario presso cui è compiuto un atto, una notifica o una comunicazione 
 
 Fatto il 1° giugno 2011 dai Depositari in virtù dell’articolo X.4 del Protocollo di modifica della Convenzione sulla reciproca assistenza amministrativa in materia fiscale, in francese e in inglese, entrambi i testi facenti ugualmente fede, in due esemplari che saranno depositati negli archivi di ogni Depositario. I Depositari trasmetteranno una copia autenticata a ogni Parte della Convenzione, come emendata dal Protocollo, e a ogni Stato legittimato a diventarne Parte.
 
-Campo d’applicazione il 17 febbraio 2021
+Campo d’applicazione il 21 marzo 2023
 
 | Stati partecipanti | Ratifica |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -427,17 +421,20 @@ Campo d’applicazione il 17 febbraio 2021
 | Argentina* | 13 settembre | 2012 | 1° gennaio | 2013 |
 | Armenia* | 6 febbraio | 2020 | 1° giugno | 2020 |
 | Australia* | 30 agosto | 2012 | 1° dicembre | 2012 |
-| Austria* | 28 agosto | 2014 | 1° dicembre | 2014 |
+| Austria* ** | 28 agosto | 2014 | 1° dicembre | 2014 |
 | Azerbaigian* | 29 maggio | 2015 | 1° settembre | 2015 |
 | Bahama* | 26 aprile | 2018 | 1° agosto | 2018 |
 | Bahrein* | 3 maggio | 2018 | 1° settembre | 2018 |
 | Barbados* | 4 luglio | 2016 | 1° novembre | 2016 |
 | Belgio* | 8 dicembre | 2014 | 1° aprile | 2015 |
 | Belize* | 29 maggio | 2013 | 1° settembre | 2013 |
+| Benin* | 24 gennaio | 2023 | 1° maggio | 2023 |
 | Bosnia ed Erzegovina<sup>*</sup> | 21 settembre | 2020 | 1° gennaio | 2021 |
+| Botswana* | 15 giugno | 2021 | 1° ottobre | 2021 |
 | Brasile* | 1° giugno | 2016 | 1° ottobre | 2016 |
 | Brunei* | 28 marzo | 2019 | 1° luglio | 2019 |
 | Bulgaria* | 14 marzo | 2016 | 1° luglio | 2016 |
+| Burkina Faso* | 13 dicembre | 2022 | 1° aprile | 2023 |
 | Camerun* | 30 giugno | 2015 | 1° ottobre | 2015 |
 | Canada* | 21 novembre | 2013 | 1° marzo | 2014 |
 | Capo Verde | 6 gennaio | 2020 | 1° maggio | 2020 |
@@ -461,6 +458,7 @@ Campo d’applicazione il 17 febbraio 2021
 | El Salvador* | 26 febbraio | 2019 | 1° giugno | 2019 |
 | Emirati Arabi Uniti* | 21 maggio | 2018 | 1° settembre | 2018 |
 | Estonia* | 8 luglio | 2014 | 1° novembre | 2014 |
+| Eswatini* | 16 marzo | 2021 | 1° luglio | 2021 |
 | Finlandia* | 21 dicembre | 2010 | 1° giugno | 2011 |
 | Francia* | 13 dicembre | 2011 | 1° aprile | 2012 |
 | Nuova Caledonia* | 1° dicembre | 2018 | 1° dicembre | 2018 |
@@ -483,14 +481,17 @@ Campo d’applicazione il 17 febbraio 2021
 | Kuwait* | 17 agosto | 2018 | 1° dicembre | 2018 |
 | Lettonia* | 15 luglio | 2014 | 1° novembre | 2014 |
 | Libano<sup>*</sup> | 12 maggio | 2017 | 1° settembre | 2017 |
+| Liberia* | 26 agosto | 2021 | 1° dicembre | 2021 |
 | Liechtenstein* | 22 agosto | 2016 | 1° dicembre | 2016 |
 | Lituania* | 4 febbraio | 2014 | 1° giugno | 2014 |
 | Lussemburgo* | 11 luglio | 2014 | 1° novembre | 2014 |
 | Macedonia del Nord* | 30 settembre | 2019 | 1° gennaio | 2020 |
 | Malaysia<sup>*</sup> | 3 gennaio | 2017 | 1° maggio | 2017 |
+| Maldive* | 20 settembre | 2021 | 1° gennaio | 2022 |
 | Malta* | 29 maggio | 2013 | 1° settembre | 2013 |
 | Marocco* | 22 maggio | 2019 | 1° settembre | 2019 |
 | Marshall, Isole<sup>*</sup> | 22 dicembre | 2016 | 1° aprile | 2017 |
+| Mauritania* | 29 aprile | 2022 | 1° agosto | 2022 |
 | Maurizio* | 31 agosto | 2015 | 1° dicembre | 2015 |
 | Messico* | 23 maggio | 2012 | 1° settembre | 2012 |
 | Moldova* | 24 novembre | 2011 | 1° marzo | 2012 |
@@ -507,8 +508,9 @@ Campo d’applicazione il 17 febbraio 2021
 | Paesi Bassi* | 29 maggio | 2013 | 1° settembre | 2013 |
 | Aruba* | 29 maggio | 2013 | 1° settembre | 2013 |
 | Curaçao* | 29 maggio | 2013 | 1° settembre | 2013 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba)* | 29 maggio | 2013 | 1° settembre | 2013 |
+| Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba)* | 29 maggio | 2013 | 1° settembre | 2013 |
 | Sint Maarten* | 29 maggio | 2013 | 1° settembre | 2013 |
+| Paraguay* | 15 luglio | 2021 | 1° novembre | 2021 |
 | Pakistan<sup>*</sup> | 14 dicembre | 2016 | 1° maggio | 2017 |
 | Panama<sup>*</sup> | 16 marzo | 2017 | 1° luglio | 2017 |
 | Perù* | 28 maggio | 2018 | 1° settembre | 2018 |
@@ -527,6 +529,7 @@ Campo d’applicazione il 17 febbraio 2021
 | Turks e Caicos, Isole* | 1° dicembre | 2013 | 1° dicembre | 2013 |
 | Vergini Britanniche, Isole* | 1° marzo | 2014 | 1° marzo | 2014 |
 | Romania* | 11 luglio | 2014 | 1° novembre | 2014 |
+| Ruanda* | 29 agosto | 2022 | 1° dicembre | 2022 |
 | Russia* | 4 marzo | 2015 | 1° luglio | 2015 |
 | Saint Kitts e Nevis* | 25 agosto | 2016 | 1° dicembre | 2016 |
 | Saint Vincent e Grenadine* | 31 agosto | 2016 | 1° dicembre | 2016 |
@@ -544,6 +547,7 @@ Campo d’applicazione il 17 febbraio 2021
 | Sudafrica* | 21 novembre | 2013 | 1° marzo | 2014 |
 | Svezia* | 27 maggio | 2011 | 1° settembre | 2011 |
 | Svizzera* | 26 settembre | 2016 | 1° gennaio | 2017 |
+| Thailandia* | 22 dicembre | 2021 | 1° aprile | 2022 |
 | Tunisia* | 31 ottobre | 2013 | 1° febbraio | 2014 |
 | Turchia* | 26 marzo | 2018 | 1° luglio | 2018 |
 | Ucraina* | 22 maggio | 2013 | 1° settembre | 2013 |
@@ -551,7 +555,7 @@ Campo d’applicazione il 17 febbraio 2021
 | Ungheria* | 7 novembre | 2014 | 1° marzo | 2015 |
 | Uruguay* | 31 agosto | 2016 | 1° dicembre | 2016 |
 | Vanuatu* | 23 agosto | 2018 | 1° dicembre | 2018 |
-| * Riserve e dichiarazioni.** ObiezioniLe riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int > Explorer > Bureau des Traités > Liste complète, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna |  |  |  |  |
+| * Riserve e dichiarazioni.** Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, eccetto le riserve e dichiarazioni della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa: https://www.coe.int int > Explorer > Bureau des Traités > Liste complète, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 Riserve e dichiarazioni
 
@@ -608,5 +612,5 @@ confermato che la facoltà di una Giurisdizione di trasmettere rendicontazioni P
 la Svizzera dichiara che la Convenzione emendata è applicabile, conformemente alle disposizioni dell’Accordo, anche all’assistenza amministrativa in virtù dell’Accordo tra la Svizzera e le altre Parti aderenti alla Convenzione emendata che hanno fatto dichiarazioni analoghe, indipendentemente dai periodi fiscali o dagli obblighi fiscali della Giurisdizione che riceve le informazioni, ai quali le informazioni si riferiscono.
 
 [^1]: RU 2016 5059
-[^2]: È stata ratificata soltanto la Conv. sulla reciproca assistenza in materia fiscale del 25.1.1988. I testi francese e inglese possono essere consultati sul sito Internet del Consiglio d’Europa: www.coe.int/fr/web/conventions/full-list/-/conventions/treaty/127.
+[^2]: È stata ratificata soltanto la Conv. sulla reciproca assistenza in materia fiscale del 25.01.1988. I testi francese e inglese possono essere consultati sul sito Internet del Consiglio d’Europa: www.coe.int/fr/web/conventions/full-list/-/conventions/treaty/127.
 [^3]: RS 0.654.1
