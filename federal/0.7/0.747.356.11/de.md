@@ -4,24 +4,26 @@ sr: "0.747.356.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/1512_1512_1512"
 title: "Protokoll vom 19. November 1976 zum Athener Übereinkommen von 1974 über die Beförderung von Reisenden und ihrem Gepäck auf See"
 lang: "de"
-version: "2017-03-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1512_1512_1512/20170316/de/xml/fedlex-data-admin-ch-eli-cc-1989-1512_1512_1512-20170316-de-xml-2.xml"
+version: "2023-03-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1512_1512_1512/20230323/de/xml/fedlex-data-admin-ch-eli-cc-1989-1512_1512_1512-20230323-de-xml-2.xml"
 format: "akn"
 ---
 
 0.747.356.11
 
-Übersetzung*[^1]*
+AS **1989** 1512; BBl **1986** II 717
+
+Übersetzung
 
 Protokoll <br>zum Athener Übereinkommen von 1974 über die <br>Beförderung von Reisenden und ihrem Gepäck auf See
 
-Abgeschlossen in London am 19. November 1976 <br>Von der Bundesversammlung genehmigt am 20. März 1987[^2] <br>Schweizerische Beitrittsurkunde hinterlegt am 15. Dezember 1987 <br>In Kraft getreten für die Schweiz am 30. April 1989
+Abgeschlossen in London am 19. November 1976 <br>Von der Bundesversammlung genehmigt am 20. März 1987[^1] <br>Schweizerische Beitrittsurkunde hinterlegt am 15. Dezember 1987 <br>In Kraft getreten für die Schweiz am 30. April 1989
 
-(Stand am 16. März 2017)
+(Stand am 23. März 2023)
 
 Die Vertragsparteien dieses Protokolls,
 
-als Vertragsparteien des am 13. Dezember 1974[^3] in Athen beschlossenen Übereinkommens über die Beförderung von Reisenden und ihrem Gepäck auf See,
+als Vertragsparteien des am 13. Dezember 1974[^2] in Athen beschlossenen Übereinkommens über die Beförderung von Reisenden und ihrem Gepäck auf See,
 
 sind wie folgt übereingekommen:
 
@@ -116,7 +118,7 @@ Im Sinn dieses Protokolls haben die nachstehenden Ausdrücke folgende Bedeutung:
   - iv) von jeder Änderung dieses Protokolls;
 - b) übermittelt allen Staaten, die dieses Protokoll unterzeichnet haben oder ihm beigetreten sind, beglaubigte Abschriften des Protokolls.
 
-<sup>3.</sup> Nach Inkrafttreten dieses Protokolls übermittelt der Generalsekretär dem Sekretariat der Vereinten Nationen eine beglaubigte Abschrift des Protokolls zur Registrierung und Veröffentlichung nach Artikel 102 der Charta der Vereinten Nationen[^4].
+<sup>3.</sup> Nach Inkrafttreten dieses Protokolls übermittelt der Generalsekretär dem Sekretariat der Vereinten Nationen eine beglaubigte Abschrift des Protokolls zur Registrierung und Veröffentlichung nach Artikel 102 der Charta der Vereinten Nationen[^3].
 
 ###### Art. VIII Sprachen
 
@@ -128,7 +130,7 @@ Geschehen zu London am 19. November 1976.
 
 *(Es folgen die Unterschriften)*
 
-Geltungsbereich am 16. März 2017
+Geltungsbereich am 23. März 2023
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -140,19 +142,18 @@ Geltungsbereich am 16. März 2017
 | [tab] Macau | 24. Juni | 2005 | 24. Juni | 2005 |
 | Dominica | 31. August | 2001 B | 29. November | 2001 |
 | Estland | 8. Oktober | 2002 B | 6. Januar | 2003 |
-| Georgien | 25. August | 1995 B | 23. November | 1995 |
 | Jemen | 28. April | 1987 B | 30. April | 1989 |
 | Liberia | 28. April | 1987 B | 30. April | 1989 |
 | Libyen | 8. November | 2012 B | 6. Februar | 2013 |
 | Luxemburg | 14. Februar | 1991 B | 15. Mai | 1991 |
 | Polen | 28. April | 1987 B | 30. April | 1989 |
-| Russland* | 30. Januar | 1989 B | 30. April | 1989 |
+| Saudi-Arabien | 25. Januar | 2019 B | 25. April | 2019 |
 | Schweiz* | 15. Dezember | 1987 B | 30. April | 1989 |
 | Tonga | 18. September | 2003 B | 17. Dezember | 2003 |
 | Ukraine | 11. November | 1994 B | 9. Februar | 1995 |
 | Vanuatu | 13. Januar | 1989 B | 30. April | 1989 |
 | * Vorbehalte und Erklärungen. |  |  |  |  |
-| Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org > Publications > Catalogue & Code Listings oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 Erklärungen
 
@@ -162,7 +163,6 @@ Der schweizerische Bundesrat erklärt, mit Bezug auf Artikel 9 Absätze 1 und 3 
 
 Die Schweizerische Nationalbank (SNB) meldet täglich dem Internationalen Währungsfonds (IWF) den Mittelkurs des Dollars der Vereinigten Staaten von Amerika auf dem Devisenmarkt von Zürich. Der in Schweizerfranken ausgedrückte Gegenwert eines SZR bestimmt sich nach diesem Dollarkurs und dem vom IWF errechneten Kurs des Dollars zu den SZR. Basierend auf diesen Werten errechnet die SNB einen Mittelkurs des SZR, den sie in ihrem Monatsbericht veröffentlicht.
 
-[^1]: AS 1989 1512; BBl 1986 II 717 Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
-[^2]: AS 1988 1143
-[^3]: SR 0.747.356.1
-[^4]: SR 0.120
+[^1]: AS 1988 1143
+[^2]: SR 0.747.356.1
+[^3]: SR 0.120
