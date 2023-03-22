@@ -4,22 +4,22 @@ sr: "0.747.356.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1144_1144_1144"
 title: "Convenzione d'Atene del 1974 relativa al trasporto per mare di passeggeri e dei loro bagagli, del 13 dicembre 1974"
 lang: "it"
-version: "2017-03-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1144_1144_1144/20170316/it/xml/fedlex-data-admin-ch-eli-cc-1988-1144_1144_1144-20170316-it-xml-2.xml"
+version: "2023-03-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1144_1144_1144/20230323/it/xml/fedlex-data-admin-ch-eli-cc-1988-1144_1144_1144-20230323-it-xml-2.xml"
 format: "akn"
 ---
 
 0.747.356.1
 
-RU **1988** 1144; FF **1986** II 566
+RU **1988** 1144; FF **1986** II 541
 
-Traduzione*[^1]*
+Traduzione
 
-Convenzione d’Atene del 1974<br>relativa al trasporto per mare di passeggeri<br>e dei loro bagagli**[^2]**
+Convenzione d’Atene del 1974<br>relativa al trasporto per mare di passeggeri<br>e dei loro bagagli[^1]
 
-Conclusa ad Atene il 13 dicembre 1974*<br>*Approvata dall’Assemblea federale il 20 marzo 1987[^3]*<br>*Ratificata con strumenti depositati dalla Svizzera il 15 dicembre 1987*<br>*Entrata in vigore per la Svizzera il 14 marzo 1988
+Conclusa ad Atene il 13 dicembre 1974*<br>*Approvata dall’Assemblea federale il 20 marzo 1987[^2]*<br>*Ratificata con strumenti depositati dalla Svizzera il 15 dicembre 1987*<br>*Entrata in vigore per la Svizzera il 14 marzo 1988
 
-(Stato 16 marzo 2017)
+(Stato 23 marzo 2023)
 
 Gli Stati parti della presente Convenzione,
 
@@ -110,11 +110,11 @@ Se il vettore dimostra che la morte o le lesioni personali del passeggero, la pe
 
 ###### Art. 7 Limiti di responsabilità in caso di lesioni personali
 
-1.[^4] La responsabilità del vettore derivante dalla morte o da lesioni personali di un passeggero è limitata, in ogni caso, a 46 666 unità di conto per trasporto. Se, secondo la legge del tribunale adito, l’indennità può essere accordata sotto forma di rendita, il capitale della rendita non può eccedere tale limite.
+1.[^3] La responsabilità del vettore derivante dalla morte o da lesioni personali di un passeggero è limitata, in ogni caso, a 46 666 unità di conto per trasporto. Se, secondo la legge del tribunale adito, l’indennità può essere accordata sotto forma di rendita, il capitale della rendita non può eccedere tale limite.
 
 <sup>2.</sup> Nonostante le disposizioni del paragrafo 1 del presente articolo, la legislazione nazionale di ogni Stato parte della presente Convenzione può fissare per i vettori suoi cittadini un limite più elevato di responsabilità per ogni passeggero.
 
-###### Art. 8[^5] Limite di responsabilità in caso di perdita o di danni subiti dai bagagli
+###### Art. 8[^4] Limite di responsabilità in caso di perdita o di danni subiti dai bagagli
 
 <sup>1.</sup> La responsabilità del vettore derivante da perdita o danni subiti dai bagagli di cabina è limitata, in ogni caso, a 833 unità di conto per passeggero e per trasporto.
 
@@ -124,7 +124,7 @@ Se il vettore dimostra che la morte o le lesioni personali del passeggero, la pe
 
 <sup>4.</sup> Il vettore e il passeggero possono convenire che dall’importo per cui è responsabile il vettore sia dedotta una franchigia non eccedente 117 unità di conto in caso di danni causati a un veicolo e 13 unità di conto per passeggero un caso di perdita o di danni subiti da altri bagagli. Tale ammontare va dedotto dall’importo della perdita o del danno.
 
-###### Art. 9[^6] Unità di conto o unità monetaria e conversione
+###### Art. 9[^5] Unità di conto o unità monetaria e conversione
 
 <sup>1.</sup> L’unità di conto menzionata nella presente Convenzione è il Diritto di prelievo speciale quale definito dal Fondo monetario internazionale. Gli importi di cui agli articoli 7 e 8 sono convertiti nella moneta nazionale dello Stato a cui appartiene il tribunale adito, in base al valore di detta moneta alla data della sentenza o alla data adottata di comune accordo dalle parti. Il valore in Diritto di prelievo speciale della moneta nazionale di uno Stato membro del Fondo monetario internazionale è calcolato secondo il metodo di valutazione applicato dal Fondo monetario internazionale alla data in questione per le sue operazioni e transazioni. Il valore in Diritto di prelievo speciale della moneta nazionale di uno Stato non membro del Fondo monetario internazionale è calcolato secondo quanto stabilito da detto Stato.
 
@@ -290,7 +290,7 @@ Il Segretario generale dell’Organizzazione:
   - iii) del deposito di ogni strumento di denuncia della presente Convenzione e della data in cui la denuncia ha effetto;
 - b) trasmette copie certificate conformi della presente Convenzione a ogni Stato che ha firmato la Convenzione o che vi ha aderito.
 
-<sup>3.</sup> All’entrata in vigore della Convenzione, il Segretario generale dell’Organizzazione ne trasmette una copia certificata conforme al Segretario dell’Organizzazione delle Nazioni Unite per la registrazione e la pubblicazione conformemente all’articolo 102 della Carta delle Nazioni Unite[^7].
+<sup>3.</sup> All’entrata in vigore della Convenzione, il Segretario generale dell’Organizzazione ne trasmette una copia certificata conforme al Segretario dell’Organizzazione delle Nazioni Unite per la registrazione e la pubblicazione conformemente all’articolo 102 della Carta delle Nazioni Unite[^6].
 
 ###### Art. 28 Lingue
 
@@ -302,11 +302,12 @@ Fatto ad Atene il 13 dicembre 1974
 
 (Seguono le firme)
 
-Campo d’applicazione il 16 marzo 2017
+Campo d’applicazione il 23 marzo 2023
 
 | Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Argentina<sup>*</sup> | 26 maggio | 1983 A | 28 aprile | 1987 |
+| Arabia Saudita | 25 gennaio | 2019 A | 25 aprile | 2019 |
 | Bahamas | 7 giugno | 1983 A | 28 aprile | 1987 |
 | Barbados | 6 maggio | 1994 A | 4 agosto | 1994 |
 | Cina | 1° giugno | 1994 A | 30 agosto | 1994 |
@@ -316,7 +317,6 @@ Campo d’applicazione il 16 marzo 2017
 | Dominica | 31 agosto | 2001 A | 29 novembre | 2001 |
 | Egitto | 18 ottobre | 1991 A | 16 gennaio | 1992 |
 | Estonia | 8 ottobre | 2002 A | 6 gennaio | 2003 |
-| Georgia | 25 agosto | 1995 A | 23 novembre | 1995 |
 | Giordania | 3 ottobre | 1995 A | 1° gennaio | 1996 |
 | Guinea equatoriale | 24 aprile | 1996 A | 23 luglio | 1996 |
 | Guyana | 10 dicembre | 1997 A | 10 marzo | 1998 |
@@ -326,20 +326,18 @@ Campo d’applicazione il 16 marzo 2017
 | Malawi | 9 marzo | 1993 A | 7 giugno | 1993 |
 | Nigeria | 24 febbraio | 2004 A | 24 maggio | 2004 |
 | Polonia | 28 gennaio | 1987 | 28 aprile | 1987 |
-| Russia<sup>*</sup> | 27 aprile | 1983 A | 28 aprile | 1987 |
 | Saint Kitts e Nevis | 30 aprile | 2005 A | 28 novembre | 2005 |
 | Svizzera | 15 dicembre | 1987 | 14 marzo | 1988 |
 | Tonga | 15 febbraio | 1977 A | 28 aprile | 1987 |
 | Ucraina | 11 novembre | 1994 A | 9 febbraio | 1995 |
 | Vanuatu | 13 gennaio | 1989 A | 13 aprile | 1989 |
 | Yemen | 6 marzo | 1979 A | 28 aprile | 1987 |
-| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. I testi inglesi possono essere consultati sul sito internet dell’Organizzazione internazionale per la navigazione marittima (IMO): www.imo.org oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup>Dal 28 apr. 1987 al 30 giu. 1997 la Conv. era applicabile a Hong Kong in base ad una dichiarazione d’estensione territoriale del Regno Unito. Il 1° lug. 1997 Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 6 giu. 1997 la Conv. è applicabile dal 1° lug. 1997 anche alla RAS di Hong Kong. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi in inglese possono essere consultati sul sito Internet dell’Organizzazione internazionale marittima (IMO): www.imo.org > Publications > Catalogue & Code Listings, oppure presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>a</sup> Dal 28 apr. 1987 al 30 giu. 1997 la Conv. era applicabile a Hong Kong in base ad una dichiarazione d’estensione territoriale del Regno Unito. Il 1° lug. 1997 Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 6 giu. 1997 la Conv. è applicabile dal 1° lug. 1997 anche alla RAS di Hong Kong. |  |  |  |  |
 
-[^1]: Dal testo originale francese.
-[^2]: Gli em. del 19 nov. 1976 (RS 0.747.356.11; RU 1989 1512) sono inseriti nel presente testo. Questi em. sono in vigore solo nei rapporti tra gli Stati che li hanno ratificati. Vedi dunque i loro campi d’applicazione.
-[^3]: RU 1988 1143
-[^4]: Nuovo testo giusta l’art. II par. 1 del Prot. del 19 nov. 1976, approvato dall’AF il 20 mar. 1987, entrato in vigore per la Svizzera il 30 apr. 1989 (RU 1989 1512, 1988 1143; FF 1986 II 566).
-[^5]: Nuovo testo giusta l’art. II par. 2 del Prot. del 19 nov. 1976, approvato dall’AF il 20 mar. 1987, entrato in vigore per la Svizzera il 30 apr. 1989 (RU 1989 1512, 1988 1143; FF 1986 II 566).
-[^6]: Nuovo testo giusta l’art. II par. 3 del Prot. del 19 nov. 1976, approvato dall’AF il 20 mar. 1987, entrato in vigore per la Svizzera il 30 apr. 1989 (RU 1989 1512, 1988 1143; FF 1986 II 566).
-[^7]: RS 0.120
+[^1]: Gli em. del 19 nov. 1976 (RS 0.747.356.11; RU 1989 1512) sono inseriti nel presente testo. Questi em. sono in vigore solo nei rapporti tra gli Stati che li hanno ratificati. Vedi dunque i loro campi d’applicazione.
+[^2]: RU 1988 1143
+[^3]: Nuovo testo giusta l’art. II par. 1 del Prot. del 19 nov. 1976, approvato dall’AF il 20 mar. 1987, entrato in vigore per la Svizzera il 30 apr. 1989 (RU 1989 1512, 1988 1143; FF 1986 II 566).
+[^4]: Nuovo testo giusta l’art. II par. 2 del Prot. del 19 nov. 1976, approvato dall’AF il 20 mar. 1987, entrato in vigore per la Svizzera il 30 apr. 1989 (RU 1989 1512, 1988 1143; FF 1986 II 566).
+[^5]: Nuovo testo giusta l’art. II par. 3 del Prot. del 19 nov. 1976, approvato dall’AF il 20 mar. 1987, entrato in vigore per la Svizzera il 30 apr. 1989 (RU 1989 1512, 1988 1143; FF 1986 II 566).
+[^6]: RS 0.120

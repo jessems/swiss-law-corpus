@@ -4,20 +4,22 @@ sr: "0.747.356.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1144_1144_1144"
 title: "Athener Übereinkommen von 1974 über die Beförderung von Reisenden und ihrem Gepäck auf See, vom 13. Dezember 1974"
 lang: "de"
-version: "2017-03-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1144_1144_1144/20170316/de/xml/fedlex-data-admin-ch-eli-cc-1988-1144_1144_1144-20170316-de-xml-2.xml"
+version: "2023-03-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1144_1144_1144/20230323/de/xml/fedlex-data-admin-ch-eli-cc-1988-1144_1144_1144-20230323-de-xml-2.xml"
 format: "akn"
 ---
 
 0.747.356.1
 
-Übersetzung*[^1]*
+AS **1989** 1144; BBl **1986** II 717
 
-Athener Übereinkommen von 1974 <br>über die Beförderung von Reisenden und ihrem <br>Gepäck auf See**<sup>[^2]</sup>**
+Übersetzung
 
-Abgeschlossen in Athen am 13. Dezember 1974 <br>Von der Bundesversammlung genehmigt am 20. März 1987[^3] <br>Schweizerische Ratifikationsurkunde hinterlegt am 15. Dezember 1987 <br>In Kraft getreten für die Schweiz am 14. März 1988
+Athener Übereinkommen von 1974 <br>über die Beförderung von Reisenden und ihrem <br>Gepäck auf See<sup>[^1]</sup>
 
-(Stand am 16. März 2017)
+Abgeschlossen in Athen am 13. Dezember 1974 <br>Von der Bundesversammlung genehmigt am 20. März 1987[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 15. Dezember 1987 <br>In Kraft getreten für die Schweiz am 14. März 1988
+
+(Stand am 23. März 2023)
 
 Die Vertragsstaaten dieses Übereinkommens,
 
@@ -62,7 +64,7 @@ In diesem Übereinkommen sind die folgenden Ausdrücke in dem nachstehend angege
 
 <sup>9.</sup> «Internationale Beförderung» bedeutet jede Beförderung, bei der nach dem Beförderungsvertrag der Abgangsort und der Bestimmungsort in zwei verschiedenen Staaten liegen oder in nur einem Staat liegen, wenn nach dem Beförderungsvertrag oder der vorgesehenen Reiseroute in einem anderen Staat ein Zwischenhafen angelaufen werden soll.
 
-<sup>10.</sup> «Organisation» bedeutet die Zwischenstaatliche Beratende Seeschifffahrts-Organisation[^4].
+<sup>10.</sup> «Organisation» bedeutet die Zwischenstaatliche Beratende Seeschifffahrts-Organisation[^3].
 
 ###### Art. 2 Anwendungsbereich
 
@@ -106,11 +108,11 @@ Weist der Beförderer nach, dass der Tod oder die Körperverletzung eines Reisen
 
 ###### Art. 7 Haftungsbeschränkung bei Körperverletzung
 
-1.[^5] Die Haftung des Beförderers bei Tod oder Körperverletzung eines Reisenden ist in jedem Fall auf einen Betrag von 46 666 Rechnungseinheiten je Beförderung beschränkt. Wird nach dem Recht des angerufenen Gerichts die Entschädigung in Form einer Rente festgesetzt, so darf der Kapitalwert der Rente den genannten Höchstbetrag nicht übersteigen.
+1.[^4] Die Haftung des Beförderers bei Tod oder Körperverletzung eines Reisenden ist in jedem Fall auf einen Betrag von 46 666 Rechnungseinheiten je Beförderung beschränkt. Wird nach dem Recht des angerufenen Gerichts die Entschädigung in Form einer Rente festgesetzt, so darf der Kapitalwert der Rente den genannten Höchstbetrag nicht übersteigen.
 
 <sup>2.</sup> Ungeachtet des Absatzes 1 kann das innerstaatliche Recht einer Vertragspartei jedoch für die Beförderer, die Angehörige dieses Staates sind, die Haftung für jeden Reisenden auf einen höheren Betrag festsetzen.
 
-###### Art. 8[^6] Haftungsbeschränkung für Verlust oder Beschädigung von Gepäck
+###### Art. 8[^5] Haftungsbeschränkung für Verlust oder Beschädigung von Gepäck
 
 <sup>1.</sup> Die Haftung des Beförderers für Verlust oder Beschädigung von Kabinengepäck ist in jedem Fall auf einen Betrag von 833 Rechnungseinheiten je Reisenden und je Beförderung beschränkt.
 
@@ -120,7 +122,7 @@ Weist der Beförderer nach, dass der Tod oder die Körperverletzung eines Reisen
 
 <sup>4.</sup> Der Beförderer und der Reisende können vereinbaren, dass der Beförderer nur unter Abzug eines Betrags haftet, der bei Beschädigung eines Fahrzeugs 117 Rechnungseinheiten und bei Verlust oder Beschädigung anderen Gepäcks 13 Rechnungseinheiten je Reisenden nicht übersteigen darf. Dieser Betrag wird von der Schadenssumme abgezogen.
 
-###### Art. 9[^7] Rechnungseinheit oder Werteinheit und Umrechnung
+###### Art. 9[^6] Rechnungseinheit oder Werteinheit und Umrechnung
 
 <sup>1.</sup> Die in diesem Übereinkommen genannte Rechnungseinheit ist das Sonderziehungsrecht des Internationalen Währungsfonds. Die in den Artikeln 7 und 8 genannten Beträge werden in die Landeswährung des Staates des angerufenen Gerichts umgerechnet; die Umrechnung erfolgt entsprechend dem Wert der betreffenden Währung am Tag des Urteils oder an dem von den Parteien vereinbarten Tag. Der in Sonderziehungsrechten ausgedrückte Wert der Landeswährung eines Staates, der Mitglied des Internationalen Währungsfonds ist, wird nach der vom Internationalen Währungsfonds angewendeten Bewertungsmethode errechnet, die an dem betreffenden Tag für seine Operationen und Transaktionen gilt. Der in Sonderziehungsrechten ausgedrückte Wert der Landeswährung eines Staates, der nicht Mitglied des Internationalen Währungsfonds ist, wird auf eine von diesem Staat bestimmte Weise errechnet.
 
@@ -282,7 +284,7 @@ Der Generalsekretär der Organisation:
   - iii) von jeder Kündigung dieses Übereinkommens unter Angabe des Zeitpunkts, zu dem sie wirksam wird;
 - b) übermittelt allen Unterzeichnerstaaten dieses Übereinkommens und allen Staaten, die ihm beigetreten sind, beglaubigte Abschriften des Übereinkommens.
 
-<sup>3.</sup> Nach Inkrafttreten dieses Übereinkommens übermittelt der Generalsekretär der Organisation dem Sekretariat der Vereinten Nationen eine beglaubigte Abschrift des Übereinkommens zur Registrierung und Veröffentlichung nach Artikel 102 der Charta der Vereinten Nationen[^8].
+<sup>3.</sup> Nach Inkrafttreten dieses Übereinkommens übermittelt der Generalsekretär der Organisation dem Sekretariat der Vereinten Nationen eine beglaubigte Abschrift des Übereinkommens zur Registrierung und Veröffentlichung nach Artikel 102 der Charta der Vereinten Nationen[^7].
 
 ###### Art. 28 Sprachen
 
@@ -294,7 +296,7 @@ Geschehen zu Athen am 13. Dezember 1974.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 16. März 2017
+Geltungsbereich am 23. März 2023
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -308,7 +310,6 @@ Geltungsbereich am 16. März 2017
 | Macau | 24. Juni | 2005 | 24. Juni | 2005 |
 | Dominica | 31. August | 2001 B | 29. November | 2001 |
 | Estland | 8. Oktober | 2002 B | 6. Januar | 2003 |
-| Georgien | 25. August | 1995 B | 23. November | 1995 |
 | Guyana | 10. Dezember | 1997 B | 10. März | 1998 |
 | Jemen | 6. März | 1979 B | 28. April | 1987 |
 | Jordanien | 3. Oktober | 1995 B | 1. Januar | 1996 |
@@ -319,21 +320,20 @@ Geltungsbereich am 16. März 2017
 | Malawi | 9. März | 1993 B | 7. Juni | 1993 |
 | Nigeria | 24. Februar | 2004 B | 24. Mai | 2004 |
 | Polen | 28. Januar | 1987 | 28. April | 1987 |
-| Russland* | 27. April | 1987 B | 28. April | 1987 |
+| Saudi-Arabien | 25. Januar | 2019 B | 25. April | 2019 |
 | Schweiz | 15. Dezember | 1987 | 14. März | 1988 |
 | St. Kitts und Nevis | 30. April | 2005 B | 28. November | 2005 |
 | Tonga | 15. Februar | 1977 B | 28. April | 1987 |
 | Ukraine | 11. November | 1994 B | 9. Februar | 1995 |
 | Vanuatu | 13. Januar | 1989 B | 13. April | 1989 |
 | * Vorbehalte und Erklärungen. |  |  |  |  |
-| Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org eingesehen oder bei der Direktion für Völkerrecht, Sektion <br>Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org > Publications > Catalogue & Code Listings oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 | <sup>a</sup> Vom 28. April 1987 bis zum 30. Juni 1997 war das Übereink. auf Grund einer <br>Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. <br>Seit dem 1. Juli 1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |  |
 
-[^1]: AS 1988 1144; BBl 1986 II 717 Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
-[^2]: Die Änd. vom 19. Nov. 1976 (SR 0.747.356.11; AS 1989 1512) sind im vorliegenden Text eingebaut, gelten aber nur im Verhältnis zu jenen Staaten, die ihnen beigetreten sind. Siehe deshalb ihren eigenen Geltungsbereich.
-[^3]: AS 1988 1143.
-[^4]: Die Organisation führt ab 22. Mai 1982 den Namen «internationale Seeschiffahrts-Organisation».
-[^5]: Fassung gemäss Art. II Abs. 1 des Prot. vom 19. Nov. 1976, von der BVers genehmigt am 20. März 1987 und in Kraft getreten für die Schweiz am 30. April 1989 (AS 1989 1512,1988 1143; BBl 1986 II 717).
-[^6]: Fassung gemäss Art. II Abs. 2 des Prot. vom 19. Nov. 1976, von der BVers genehmigt am 20. März 1987 und in Kraft getreten für die Schweiz am 30. April 1989 (AS 1989 1512,1988 1143; BBl 1986 II 717).
-[^7]: Fassung gemäss Art. II Abs. 3 des Prot. vom 19. Nov. 1976, von der BVers genehmigt am 20. März 1987 und in Kraft getreten für die Schweiz am 30. April 1989 (AS 1989 1512,1988 1143; BBl 1986 II 717).
-[^8]: SR 0.120
+[^1]: Die Änd. vom 19. Nov. 1976 (SR 0.747.356.11; AS 1989 1512) sind im vorliegenden Text eingebaut, gelten aber nur im Verhältnis zu jenen Staaten, die ihnen beigetreten sind. Siehe deshalb ihren eigenen Geltungsbereich.
+[^2]: AS 1988 1143
+[^3]: Die Organisation führt ab 22. Mai 1982 den Namen «internationale Seeschiffahrts-Organisation».
+[^4]: Fassung gemäss Art. II Abs. 1 des Prot. vom 19. Nov. 1976, von der BVers genehmigt am 20. März 1987 und in Kraft getreten für die Schweiz am 30. April 1989 (AS 1989 1512,1988 1143; BBl 1986 II 717).
+[^5]: Fassung gemäss Art. II Abs. 2 des Prot. vom 19. Nov. 1976, von der BVers genehmigt am 20. März 1987 und in Kraft getreten für die Schweiz am 30. April 1989 (AS 1989 1512,1988 1143; BBl 1986 II 717).
+[^6]: Fassung gemäss Art. II Abs. 3 des Prot. vom 19. Nov. 1976, von der BVers genehmigt am 20. März 1987 und in Kraft getreten für die Schweiz am 30. April 1989 (AS 1989 1512,1988 1143; BBl 1986 II 717).
+[^7]: SR 0.120
