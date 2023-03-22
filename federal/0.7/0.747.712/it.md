@@ -4,8 +4,8 @@ sr: "0.747.712"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/459"
 title: "Protocollo del 2005 del 14 ottobre 2005 relativo alla Convenzione per la repressione di atti illeciti contro la sicurezza della navigazione marittima"
 lang: "it"
-version: "2020-06-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/459/20200611/it/xml/fedlex-data-admin-ch-eli-cc-2010-459-20200611-it-xml-2.xml"
+version: "2023-03-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/459/20230323/it/xml/fedlex-data-admin-ch-eli-cc-2010-459-20230323-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Protocollo del 2005<br>relativo alla Convenzione per la repressione di atti<br>illeciti contro la sicurezza della navigazione marittima
 
-Concluso a Londra il 14 ottobre 2005
+Concluso a Londra il 14 ottobre 2005<br>Approvato dall’Assemblea federale il 13 giugno 2008[^1]<br>Strumento di ratifica depositato il 15 ottobre 2008<br>Entrato in vigore per la Svizzera il 28 luglio 2010
 
-Approvato dall’Assemblea federale il 13 giugno 2008[^1]
-
-Strumento di ratifica depositato il 15 ottobre 2008
-
-Entrato in vigore per la Svizzera il 28 luglio 2010
-
-(Stato 11 giugno 2020)
+(Stato 23 marzo 2023)
 
 *Preambolo*
 
@@ -517,7 +511,7 @@ Fatto a Londra il quattordici ottobre due mila cinque.
 
 (Seguono le firme)
 
-Campo d’applicazione l’11 giugno 2020
+Campo d’applicazione il 23 marzo 2023
 
 | Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -529,13 +523,13 @@ Campo d’applicazione l’11 giugno 2020
 | Benin | 28 giugno | 2018 A | 26 settembre | 2018 |
 | Bulgaria | 7 ottobre | 2010 | 5 gennaio | 2011 |
 | Congo (Kinshasa) | 28 maggio | 2015 A | 26 agosto | 2015 |
-| Cook, Isole | 12 marzo | 2007 A | 28 luglio | 2010 |
 | Côte d’Ivoire | 23 marzo | 2012 A | 21 giugno | 2012 |
 | Cuba | 10 aprile | 2014 A | 9 luglio | 2014 |
 | Danimarca* <sup>a</sup> | 14 settembre | 2018 | 13 dicembre | 2018 |
 | Dominicana, Repubblica | 9 marzo | 2010 A | 28 luglio | 2010 |
 | Estonia | 16 maggio | 2008 | 28 luglio | 2010 |
 | Figi | 21 maggio | 2008 A | 28 luglio | 2010 |
+| Finlandia | 26 maggio | 2020 | 24 agosto | 2020 |
 | Francia* | 9 maggio | 2018 | 7 agosto | 2018 |
 | Germania | 29 gennaio | 2016 A | 28 aprile | 2016 |
 | Ghana | 18 novembre | 2019 A | 16 febbraio | 2020 |
@@ -543,6 +537,7 @@ Campo d’applicazione l’11 giugno 2020
 | Gibuti | 23 aprile | 2014 A | 22 luglio | 2014 |
 | Grecia | 11 settembre | 2013 | 10 dicembre | 2013 |
 | Guyana | 20 febbraio | 2019 A | 21 maggio | 2019 |
+| Iraq | 19 luglio | 2021 A | 17 ottobre | 2021 |
 | Lettonia | 16 novembre | 2009 A | 28 luglio | 2010 |
 | Liechtenstein | 28 agosto | 2009 A | 28 luglio | 2010 |
 | Marshall, Isole | 9 maggio | 2008 A | 28 luglio | 2010 |
@@ -552,6 +547,7 @@ Campo d’applicazione l’11 giugno 2020
 | Nigeria | 18 giugno | 2015 A | 16 settembre | 2015 |
 | Norvegia | 30 settembre | 2013 | 29 dicembre | 2013 |
 | Nuova Zelanda | 26 febbraio | 2018 | 27 maggio | 2018 |
+| Cook, Isole | 12 marzo | 2007 A | 28 luglio | 2010 |
 | Tokelau | 26 febbraio | 2018 | 27 maggio | 2018 |
 | Paesi Bassi <sup>b</sup> | 1° marzo | 2011 | 30 maggio | 2011 |
 | Palau | 29 settembre | 2011 A | 28 dicembre | 2011 |
