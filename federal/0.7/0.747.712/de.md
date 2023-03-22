@@ -4,8 +4,8 @@ sr: "0.747.712"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/459"
 title: "Protokoll von 2005 vom 14. Oktober 2005 zum Übereinkommen zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschifffahrt"
 lang: "de"
-version: "2020-06-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/459/20200611/de/xml/fedlex-data-admin-ch-eli-cc-2010-459-20200611-de-xml-2.xml"
+version: "2023-03-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/459/20230323/de/xml/fedlex-data-admin-ch-eli-cc-2010-459-20230323-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 15. Oktober 2008
 
 In Kraft getreten für die Schweiz am 28. Juli 2010
 
-(Stand am 11. Juni 2020)
+(Stand am 23. März 2023)
 
 *Präambel*
 
@@ -413,7 +413,7 @@ Jeder Vertragsstaat, der Grund zur Annahme hat, dass eine in Artikel 3, 3<sup>bi
 
 ## Folgender Wortlaut wird als Artikel 16<sup>bis</sup> des Übereinkommens eingefügt:
 
-## Art. 16<sup>bis</sup>Schlussklauseln des Übereinkommens von 2005 zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschiff fahrt
+## Art. 16<sup>bis</sup> Schlussklauseln des Übereinkommens von 2005 zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschiff fahrt
 
 Die Schlussklauseln des Übereinkommens von 2005 zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschifffahrt sind die Artikel 17–24 des Protokolls von 2005 zum Übereinkommen zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschifffahrt. Bezugnahmen auf Vertragsstaaten in dem Übereinkommen gelten als Bezugnahmen auf Vertragsstaaten des Protokolls.
 
@@ -509,7 +509,7 @@ Geschehen zu London am 14. Oktober 2005.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 11. Juni 2020
+Geltungsbereich am 23. März 2023
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -518,7 +518,6 @@ Geltungsbereich am 11. Juni 2020
 | Belgien | 2. Juli | 2019 B | 2. Oktober | 2019 |
 | Benin | 28. Juni | 2018 B | 26. September | 2018 |
 | Bulgarien | 7. Oktober | 2010 | 5. Januar | 2011 |
-| Cook-Inseln | 12. März | 2007 B | 28. Juli | 2010 |
 | Côte d’Ivoire | 23. März | 2012 B | 21. Juni | 2012 |
 | Dänemark* <sup>a</sup> | 14. September | 2018 | 13. Dezember | 2018 |
 | Deutschland | 29. Januar | 2016 B | 28. April | 2016 |
@@ -526,10 +525,12 @@ Geltungsbereich am 11. Juni 2020
 | Dschibuti | 23. April | 2014 B | 22. Juli | 2014 |
 | Estland | 16. Mai | 2008 | 28. Juli | 2010 |
 | Fidschi | 21. Mai | 2008 B | 28. Juli | 2010 |
+| Finnland | 26. Mai | 2020 | 24. August | 2020 |
 | Frankreich* | 9. Mai | 2018 | 7. August | 2018 |
 | Ghana | 18. November | 2019 B | 16. Februar | 2020 |
 | Griechenland | 11. September | 2013 | 10. Dezember | 2013 |
 | Guyana | 20. Februar | 2019 B | 21. Mai | 2019 |
+| Irak | 19. Juli | 2021 B | 17. Oktober | 2021 |
 | Jamaika | 28. November | 2013 B | 26. Februar | 2014 |
 | Katar* | 10. Januar | 2014 B | 10. April | 2014 |
 | Kongo (Kinshasa) | 28. Mai | 2015 B | 26. August | 2015 |
@@ -541,6 +542,7 @@ Geltungsbereich am 11. Juni 2020
 | Montenegro | 6. Januar | 2020 B | 5. April | 2020 |
 | Nauru | 29. April | 2010 B | 28. Juli | 2010 |
 | Neuseeland | 26. Februar | 2018 | 27. Mai | 2018 |
+| Cook-Inseln | 12. März | 2007 B | 28. Juli | 2010 |
 | Tokelau | 26. Februar | 2018 | 27. Mai | 2018 |
 | Niederlande <sup>b</sup> | 1. März | 2011 | 30. Mai | 2011 |
 | Nigeria | 18. Juni | 2015 B | 16. September | 2015 |
@@ -563,7 +565,7 @@ Geltungsbereich am 11. Juni 2020
 | Uruguay | 29. April | 2015 B | 28. Juli | 2015 |
 | Vanuatu | 20. August | 2008 B | 28. Juli | 2010 |
 | Vereinigte Staaten | 28. August | 2015 | 26. November | 2015 |
-| * Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org > Publications > Catalogue & Code Listings oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org > Publications > Catalogue & Code Listings oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
 | <sup>a</sup> Das Protokoll gilt nicht für die Färöer und Grönland. |  |  |  |  |
 | <sup>b</sup> Für das Königreich in Europa und den karibischen Teil der Niederlande (Bonaire, Sint Eustatius und Saba). |  |  |  |  |
 
