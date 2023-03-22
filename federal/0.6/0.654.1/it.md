@@ -4,8 +4,8 @@ sr: "0.654.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/785"
 title: "Accordo multilaterale del 27 gennaio 2016 tra autorità competenti concernente lo scambio di rendicontazioni Paese per Paese"
 lang: "it"
-version: "2020-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/785/20200601/it/xml/fedlex-data-admin-ch-eli-cc-2017-785-20200601-it-xml-2.xml"
+version: "2023-03-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/785/20230323/it/xml/fedlex-data-admin-ch-eli-cc-2017-785-20230323-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,13 +17,9 @@ Traduzione
 
 Accordo multilaterale <br>tra autorità competenti concernente lo scambio <br>di rendicontazioni Paese per Paese
 
-Concluso il 27 gennaio 2016
+Concluso il 27 gennaio 2016<br>Approvato dall’Assemblea federale il 16 giugno 2017[^1]<br>Entrato in vigore il 1° dicembre 2017
 
-Approvato dall’Assemblea federale il 16 giugno 2017[^1]
-
-Entrato in vigore il 1° dicembre 2017
-
-(Stato 1° giugno 2020)
+(Stato 23 marzo 2023)
 
 Considerato che le Giurisdizioni dei firmatari dell’Accordo multilaterale tra autorità competenti concernente lo scambio di rendicontazioni Paese per Paese («Accordo») sono le Parti della Convenzione sulla reciproca assistenza amministrativa in materia fiscale o della stessa Convenzione sulla reciproca assistenza amministrativa in materia fiscale così come emendata dal Protocollo («Convenzione»)[^2] oppure i territori compresi da questa Convenzione o che hanno firmato o espresso la loro intenzione di firmare la Convenzione e riconosciuto che la Convenzione deve essere in vigore ed effettiva nei loro confronti prima che vi sia il primo scambio automatico delle rendicontazioni Paese per Paese;
 
@@ -152,7 +148,7 @@ Salvo se stabilito diversamente nell’Accordo, il Segretariato dell’Organo di
 
 Fatto in francese e in inglese, entrambi i testi facenti ugualmente fede.
 
-Campo d’applicazione il 1° giugno 2020
+Campo d’applicazione il 23 marzo 2023
 
 La Svizzera è vincolata dalle disposizioni dell’Accordo multilaterale tra autorità competenti concernente lo scambio di rendicontazioni Paese per Paese verso gli Stati e i territori seguenti conformemente al paragrafo 2 della sezione 8 del presente Accordo:
 
@@ -164,7 +160,10 @@ La Svizzera è vincolata dalle disposizioni dell’Accordo multilaterale tra aut
 | Argentina | 1° gennaio 2018** |
 | Australia | 1° gennaio 2018** |
 | Austria | 1° gennaio 2018** |
-| Bahama | 1° gennaio 2019* |
+| Azerbaigian | 1° gennaio 2018 |
+| Bahamas | 1° gennaio 2019* |
+| Bahrein | 1° gennaio 2019* |
+| Barbados | 1° gennaio 2018 |
 | Belgio | 1° gennaio 2018** |
 | Belize | 1° gennaio 2018* |
 | Bermuda | 1° gennaio 2018* |
@@ -175,8 +174,9 @@ La Svizzera è vincolata dalle disposizioni dell’Accordo multilaterale tra aut
 | Cechia | 1° gennaio 2018** |
 | Cile | 1° gennaio 2018 |
 | Cina | 1° gennaio 2018 |
+| Cina - Macao | 1° gennaio 2019* |
 | Cipro | 1° gennaio 2018 |
-| Columbia | 1° gennaio 2018** |
+| Colombia | 1° gennaio 2018** |
 | Corea, Repubblica di | 1° gennaio 2018** |
 | Costa Rica | 1° gennaio 2018* |
 | Croazia | 1° gennaio 2018 |
@@ -197,13 +197,16 @@ La Svizzera è vincolata dalle disposizioni dell’Accordo multilaterale tra aut
 | Indonesia | 1° gennaio 2018** |
 | Irlanda | 1° gennaio 2018** |
 | Islanda | 1° gennaio 2018** |
+| Israele | 1° gennaio 2018 |
 | Italia | 1° gennaio 2018** |
 | Jersey | 1° gennaio 2018** |
+| Kazakstan | 1° gennaio 2018 |
 | Lettonia | 1° gennaio 2018 |
 | Liechtenstein | 1° gennaio 2018** |
 | Lituania | 1° gennaio 2018** |
 | Lussemburgo | 1° gennaio 2018** |
 | Malaysia | 1° gennaio 2018** |
+| Maldive | 1° gennaio 2018** |
 | Malta | 1° gennaio 2018** |
 | Man, Isola di | 1° gennaio 2018** |
 | Maurizio | 1° gennaio 2018 |
@@ -212,22 +215,27 @@ La Svizzera è vincolata dalle disposizioni dell’Accordo multilaterale tra aut
 | Nigeria | 1° gennaio 2018* |
 | Norvegia | 1° gennaio 2018** |
 | Nuova Zelanda | 1° gennaio 2018** |
+| Oman | 1° gennaio 2021* |
 | Paesi Bassi | 1° gennaio 2018** |
 | Pakistan | 1° gennaio 2018** |
-| Perù | 1° gennaio 2018* |
+| Panama | 1° gennaio 2018 |
+| Perù | 1° gennaio 2018** |
 | Polonia | 1° gennaio 2018** |
 | Portogallo | 1° gennaio 2018** |
 | Qatar | 1° gennaio 2018* |
 | Romania | 1° gennaio 2018* |
 | Russia | 1° gennaio 2018 |
 | San Marino | 1° gennaio 2018 |
-| Seicelle | 1° gennaio 2018** |
+| Seychelles | 1° gennaio 2018** |
 | Singapore | 1° gennaio 2018** |
 | Slovacchia | 1° gennaio 2018** |
 | Slovenia | 1° gennaio 2018** |
 | Spagna | 1° gennaio 2018** |
 | Sudafrica | 1° gennaio 2018** |
 | Svezia | 1° gennaio 2018** |
+| Thailandia | 1° gennaio 2023 |
+| Tunisia | 1° gennaio 2018* |
+| Turchia | 1° gennaio 2019 |
 | Turks e Caicos, Isole | 1° gennaio 2018* |
 | Ungheria | 1° gennaio 2018 |
 | Uruguay | 1° gennaio 2018** |
