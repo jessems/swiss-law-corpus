@@ -4,8 +4,8 @@ sr: "0.654.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/785"
 title: "Multilaterale Vereinbarung vom 27. Januar 2016 der zuständigen Behörden über den Austausch länderbezogener Berichte"
 lang: "de"
-version: "2020-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/785/20200601/de/xml/fedlex-data-admin-ch-eli-cc-2017-785-20200601-de-xml-2.xml"
+version: "2023-03-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/785/20230323/de/xml/fedlex-data-admin-ch-eli-cc-2017-785-20230323-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 16. Juni 2017[^1]
 
 In Kraft getreten am 1. Dezember 2017
 
-(Stand am 1. Juni 2020)
+(Stand am 23. März 2023)
 
 In der Erwägung, dass die Staaten der Unterzeichner der Multilateralen Vereinbarung der zuständigen Behörden über den Austausch länderbezogener Berichte («Vereinbarung») Vertragsparteien des Übereinkommens über die gegenseitige Amtshilfe in Steuersachen oder des Übereinkommens über die gegenseitige Amtshilfe in Steuersachen in der durch das Protokoll geänderten Fassung («Amtshilfeübereinkommen»)[^2] oder darunter fallende Hoheitsgebiete sind oder das Amtshilfeübereinkommen unterzeichnet oder ihre entsprechende Absicht bekundet haben und anerkennen, dass das Amtshilfeübereinkommen vor dem Beginn des automatischen Austauschs länderbezogener Berichte für sie in Kraft und wirksam sein muss;
 
@@ -152,7 +152,7 @@ Sofern die Vereinbarung nichts anderes vorsieht, benachrichtigt das Sekretariat 
 
 Geschehen in englischer und französischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist.
 
-Geltungsbereich am 1. Juni 2020
+Geltungsbereich am 23. März 2023
 
 Die Schweiz ist durch die Bestimmungen der Multilateralen Vereinbarung der zuständigen Behörden über den Austausch länderbezogener Berichte in Bezug auf die folgenden Staaten und Gebiete gebunden, gemäss Abschnitt 8 Absatz 2 dieser Vereinbarung:
 
@@ -162,7 +162,10 @@ Die Schweiz ist durch die Bestimmungen der Multilateralen Vereinbarung der zust�
 | Anguilla | 1. Januar 2018* |
 | Argentinien | 1. Januar 2018** |
 | Australien | 1. Januar 2018** |
+| Aserbaidschan | 1. Januar 2018 |
 | Bahamas | 1. Januar 2019* |
+| Bahrain | 1. Januar 2019* |
+| Barbados | 1. Januar 2018 |
 | Belgien | 1. Januar 2018** |
 | Belize | 1. Januar 2018* |
 | Bermudas | 1. Januar 2018* |
@@ -171,6 +174,7 @@ Die Schweiz ist durch die Bestimmungen der Multilateralen Vereinbarung der zust�
 | Bulgarien | 1. Januar 2018** |
 | Chile | 1. Januar 2018 |
 | China | 1. Januar 2018 |
+| China - Macau | 1. Januar 2019* |
 | Costa Rica | 1. Januar 2018* |
 | Curacao | 1. Januar 2018* |
 | Dänemark | 1. Januar 2018** |
@@ -188,11 +192,13 @@ Die Schweiz ist durch die Bestimmungen der Multilateralen Vereinbarung der zust�
 | Insel Man | 1. Januar 2018** |
 | Irland | 1. Januar 2018** |
 | Island | 1. Januar 2018** |
+| Israel | 1. Januar 2018 |
 | Italien | 1. Januar 2018** |
 | Japan | 1. Januar 2018** |
 | Jersey | 1. Januar 2018** |
 | Kaimaninseln | 1. Januar 2018* |
 | Kanada | 1. Januar 2018 |
+| Kasachstan | 1. Januar 2018 |
 | Katar | 1. Januar 2018* |
 | Kolumbien | 1. Januar 2018** |
 | Kroatien | 1. Januar 2018 |
@@ -201,17 +207,20 @@ Die Schweiz ist durch die Bestimmungen der Multilateralen Vereinbarung der zust�
 | Litauen | 1. Januar 2018** |
 | Luxemburg | 1. Januar 2018** |
 | Malaysia | 1. Januar 2018** |
+| Malediven | 1. Januar 2018** |
 | Malta | 1. Januar 2018** |
 | Mauritius | 1. Januar 2018 |
 | Mexiko | 1. Januar 2018** |
 | Monaco | 1. Januar 2018 |
 | Neuseeland | 1. Januar 2018** |
 | Niederlande | 1. Januar 2018** |
-| Nigeria | 1. Januar 2018* |
+| Nigeria | 1. Januar 2018 |
 | Norwegen | 1. Januar 2018** |
+| Oman | 1. Januar 2021* |
 | Österreich | 1. Januar 2018** |
 | Pakistan | 1. Januar 2018** |
-| Peru | 1. Januar 2018* |
+| Panama | 1. Januar 2018 |
+| Peru | 1. Januar 2018** |
 | Polen | 1. Januar 2018** |
 | Portugal | 1. Januar 2018** |
 | Republik Korea | 1. Januar 2018** |
@@ -226,7 +235,10 @@ Die Schweiz ist durch die Bestimmungen der Multilateralen Vereinbarung der zust�
 | Slowenien | 1. Januar 2018** |
 | Spanien | 1. Januar 2018** |
 | Südafrika | 1. Januar 2018** |
+| Thailand | 1. Januar 2023 |
 | Tschechien | 1. Januar 2018** |
+| Tunesien | 1. Januar 2018* |
+| Türkei | 1. Januar 2019 |
 | Turks- und Caicosinseln | 1. Januar 2018* |
 | Ungarn | 1. Januar 2018 |
 | Uruguay | 1. Januar 2018** |

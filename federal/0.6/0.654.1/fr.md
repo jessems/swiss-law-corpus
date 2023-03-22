@@ -4,8 +4,8 @@ sr: "0.654.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/785"
 title: "Accord multilatéral du 27 janvier 2016 entre autorités compétentes portant sur l'échange des déclarations pays par pays"
 lang: "fr"
-version: "2020-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/785/20200601/fr/xml/fedlex-data-admin-ch-eli-cc-2017-785-20200601-fr-xml-2.xml"
+version: "2023-03-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/785/20230323/fr/xml/fedlex-data-admin-ch-eli-cc-2017-785-20230323-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Approuvé par l’Assemblée fédérale le 16 juin 2017[^1]
 
 Entré en vigueur le 1<sup>er</sup> décembre 2017
 
-(Etat le 1<sup>er</sup> juin 2020)
+(État le 23 mars 2023)
 
 Considérant que les juridictions des signataires de l’Accord multilatéral entre autorités compétentes concernant l’échange de déclarations pays par pays (l’«Accord») sont des Parties à la Convention concernant l’assistance administrative mutuelle en matière fiscale ou à cette même Convention concernant l’assistance administrative mutuelle en matière fiscale telle qu’amendée par le Protocole (la «Convention»)[^2], ou des territoires couverts par cette Convention, ou ont signé ou exprimé leur intention de signer la Convention et reconnu que la Convention doit être en vigueur et avoir pris effet à leur égard avant le début de l’échange automatique des déclarations pays par pays,
 
@@ -152,11 +152,7 @@ Sauf disposition contraire contenue dans l’Accord, le secrétariat de l’orga
 
 Fait en français et en anglais, les deux textes faisant également foi.
 
-Champ d’application le 1
-
-er
-
-juin 2020
+Champ d’application le 23 mars 2023
 
 La Suisse est liée par les dispositions de l’Accord multilatéral entre autorités compétentes portant sur l’échange des déclarations pays par pays à l’égard des États et territoires suivants en vertu de la section 8, par. 2, de cet accord:
 
@@ -170,7 +166,10 @@ La Suisse est liée par les dispositions de l’Accord multilatéral entre autor
 | Argentine | 1<sup>er</sup> janvier 2018** |
 | Australie | 1<sup>er</sup> janvier 2018** |
 | Autriche | 1<sup>er</sup> janvier 2018** |
+| Azerbaïdjan | 1<sup>er</sup> janvier 2018 |
 | Bahamas | 1<sup>er</sup> janvier 2019* |
+| Bahreïn | 1<sup>er</sup> janvier 2019* |
+| Barbade | 1<sup>er</sup> janvier 2018 |
 | Belize | 1<sup>er</sup> janvier 2018* |
 | Belgique | 1<sup>er</sup> janvier 2018** |
 | Bermudes | 1<sup>er</sup> janvier 2018* |
@@ -179,6 +178,7 @@ La Suisse est liée par les dispositions de l’Accord multilatéral entre autor
 | Canada | 1<sup>er</sup> janvier 2018 |
 | Chili | 1<sup>er</sup> janvier 2018 |
 | Chine | 1<sup>er</sup> janvier 2018 |
+| Chine - Macao | 1<sup>er</sup> janvier 2019* |
 | Chypre | 1<sup>er</sup> janvier 2018 |
 | Colombie | 1<sup>er</sup> janvier 2018** |
 | Costa Rica | 1<sup>er</sup> janvier 2018* |
@@ -203,14 +203,17 @@ La Suisse est liée par les dispositions de l’Accord multilatéral entre autor
 | Indonésie | 1<sup>er</sup> janvier 2018** |
 | Irlande | 1<sup>er</sup> janvier 2018** |
 | Islande | 1<sup>er</sup> janvier 2018** |
+| Israël | 1<sup>er</sup> janvier 2018 |
 | Italie | 1<sup>er</sup> janvier 2018** |
 | Japon | 1<sup>er</sup> janvier 2018** |
 | Jersey | 1<sup>er</sup> janvier 2018** |
+| Kazakhstan | 1<sup>er</sup> janvier 2018 |
 | Lettonie | 1<sup>er</sup> janvier 2018 |
 | Liechtenstein | 1<sup>er</sup> janvier 2018** |
 | Lituanie | 1<sup>er</sup> janvier 2018** |
 | Luxembourg | 1<sup>er</sup> janvier 2018** |
 | Malaisie | 1<sup>er</sup> janvier 2018** |
+| Maldives | 1<sup>er</sup> janvier 2018** |
 | Malte | 1<sup>er</sup> janvier 2018** |
 | Maurice | 1<sup>er</sup> janvier 2018 |
 | Mexique | 1<sup>er</sup> janvier 2018** |
@@ -218,9 +221,11 @@ La Suisse est liée par les dispositions de l’Accord multilatéral entre autor
 | Nigeria | 1<sup>er</sup> janvier 2018* |
 | Norvège | 1<sup>er</sup> janvier 2018** |
 | Nouvelle-Zélande | 1<sup>er</sup> janvier 2018** |
+| Oman | 1<sup>er</sup> janvier 2021* |
 | Pakistan | 1<sup>er</sup> janvier 2018** |
+| Panama | 1<sup>er</sup> janvier 2018 |
 | Pays-Bas | 1<sup>er</sup> janvier 2018** |
-| Pérou | 1<sup>er</sup> janvier 2018* |
+| Pérou | 1<sup>er</sup> janvier 2018** |
 | Pologne | 1<sup>er</sup> janvier 2018** |
 | Portugal | 1<sup>er</sup> janvier 2018** |
 | Qatar | 1<sup>er</sup> janvier 2018* |
@@ -235,6 +240,9 @@ La Suisse est liée par les dispositions de l’Accord multilatéral entre autor
 | Slovénie | 1<sup>er</sup> janvier 2018** |
 | Suède | 1<sup>er</sup> janvier 2018** |
 | Tchéquie | 1<sup>er</sup> janvier 2018** |
+| Thaïlande | 1<sup>er</sup> janvier 2023 |
+| Tunisie | 1<sup>er</sup> janvier 2018* |
+| Turquie | 1<sup>er</sup> janvier 2019 |
 | Uruguay | 1<sup>er</sup> janvier 2018** |
 | * Ces États et territoires appliquent l’échange automatique de renseignements de manière non-réciproque permanente sur la base d’une notification selon l’al. 1 b) de la section 8 de l’Accord multilatéral. Cela veut dire qu’ils ne reçoivent pas de déclarations pays par pays de la part de la Suisse, mais lui transfèrent de telles déclarations.** Y inclus les déclarations pays par pays qui ont été fournies volontairement en Suisse pour les périodes fiscales 2016 et 2017 conformément à la déclaration relative à la date d’effet pour l’échange de renseignements prévus par l’Accord multilatéral entre autorités compétentes portant sur l’échange des déclarations pays par pays[^3]. |  |
 
