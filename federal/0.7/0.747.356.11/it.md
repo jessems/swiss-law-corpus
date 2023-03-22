@@ -4,24 +4,26 @@ sr: "0.747.356.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/1512_1512_1512"
 title: "Protocollo del 19 novembre 1976 della Convenzione d'Atene del 1974 relativa al trasporto per mare di passeggeri e dei loro bagagli"
 lang: "it"
-version: "2017-03-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1512_1512_1512/20170316/it/xml/fedlex-data-admin-ch-eli-cc-1989-1512_1512_1512-20170316-it-xml-2.xml"
+version: "2023-03-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1512_1512_1512/20230323/it/xml/fedlex-data-admin-ch-eli-cc-1989-1512_1512_1512-20230323-it-xml-2.xml"
 format: "akn"
 ---
 
 0.747.356.11
 
-Traduzione*[^1]*
+<sup></sup>
+
+Traduzione
 
 Protocollo<br>della Convenzione d’Atene del 1974<br>relativa al trasporto per mare di passeggeri<br>e dei loro bagagli
 
-Concluso a Londra il 19 novembre 1976<br>Approvato dall’Assemblea federale il 20 marzo 1987[^2]<br>Strumento d’adesione depositato dalla Svizzera il 15 dicembre 1987<br>Entrato in vigore per la Svizzera il 30 aprile 1989
+Concluso a Londra il 19 novembre 1976<br>Approvato dall’Assemblea federale il 20 marzo 1987[^1]<br>Strumento d’adesione depositato dalla Svizzera il 15 dicembre 1987<br>Entrato in vigore per la Svizzera il 30 aprile 1989
 
-(Stato 16 marzo 2017)
+(Stato 23 marzo 2023)
 
 Le Parti del presente Protocollo,
 
-essendo Parti della Convenzione d’Atene relativa al trasporto per mare di passeggeri e dei loro bagagli, fatta ad Atene il 13 dicembre 1974[^3],
+essendo Parti della Convenzione d’Atene relativa al trasporto per mare di passeggeri e dei loro bagagli, fatta ad Atene il 13 dicembre 1974[^2],
 
 hanno convenuto quanto segue:
 
@@ -123,7 +125,7 @@ Il Segretario generale:
   - iv) di ogni emendamento del presente Protocollo;
 - b) trasmette copie certificate conformi del presente Protocollo a ogni Stato che ha firmato il presente Protocollo o che vi ha aderito.
 
-<sup>3.</sup> All’entrata in vigore del presente Protocollo, il Segretario generale ne trasmette una copia certificata conforme alla Segreteria generale dell’Organizzazione delle Nazioni Unite per la sua registrazione e pubblicazione conformemente all’articolo 102 della Carta delle Nazioni Unite[^4].
+<sup>3.</sup> All’entrata in vigore del presente Protocollo, il Segretario generale ne trasmette una copia certificata conforme alla Segreteria generale dell’Organizzazione delle Nazioni Unite per la sua registrazione e pubblicazione conformemente all’articolo 102 della Carta delle Nazioni Unite[^3].
 
 ###### Art. VIII Lingue
 
@@ -135,30 +137,29 @@ Fatto a Londra il 19 novembre 1976
 
 *(Seguono le firme)*
 
-Campo d’applicazione il 16 marzo 2017
+Campo d’applicazione il 23 marzo 2023
 
 | Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
+| Arabia Saudita | 25 gennaio | 2019 A | 25 aprile | 2019 |
 | Argentina | 28 aprile | 1987 A | 30 aprile | 1989 |
 | Bahamas | 28 aprile | 1987 A | 30 aprile | 1989 |
 | Barbados | 6 maggio | 1994 A | 4 agosto | 1994 |
 | Cina<sup>*</sup> | 1° giugno | 1994 A | 30 agosto | 1994 |
-| Hong Kong<sup>a</sup> | 5 giugno | 1997 | 1° luglio | 1997 |
+| Hong Kong <sup>a</sup> | 5 giugno | 1997 | 1° luglio | 1997 |
 | Macao | 24 giugno | 2005 | 24 giugno | 2005 |
 | Dominica | 31 agosto | 2001 A | 29 novembre | 2001 |
 | Estonia | 8 ottobre | 2002 A | 6 gennaio | 2003 |
-| Georgia | 25 agosto | 1995 A | 23 novembre | 1995 |
 | Liberia | 28 aprile | 1987 A | 30 aprile | 1989 |
 | Libia | 8 novembre | 2012 A | 6 febbraio | 2013 |
 | Lussemburgo | 14 febbraio | 1991 A | 15 maggio | 1991 |
 | Polonia | 28 aprile | 1987 A | 30 aprile | 1989 |
-| Russia<sup>*</sup> | 30 gennaio | 1989 A | 30 aprile | 1989 |
 | Svizzera<sup>*</sup> | 15 dicembre | 1987 A | 30 aprile | 1989 |
 | Tonga | 18 settembre | 2003 A | 17 dicembre | 2003 |
 | Ucraina | 11 novembre | 1994 A | 9 febbraio | 1995 |
 | Vanuatu | 13 gennaio | 1989 A | 30 aprile | 1989 |
 | Yemen | 28 aprile | 1987 A | 30 aprile | 1989 |
-| * Riserve e dichiarazioni.<br>Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella RU. I testi inglesi possono essere consultati sul sito Internet dell’Organizzazione internazionale marittima (IMO): www.imo.org ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. I testi in inglese possono essere consultati sul Internet dell’Organizzazione internazionale marittima (IMO): www.imo.org > Publications > Catalogue & Code Listings, oppure presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna |  |  |  |  |
 | <sup>a</sup> Dal 28 apr. 1987 al 30 giu. 1997 la Conv. era applicabile a Hong Kong in base ad una dichiarazione d’estensione territoriale del Regno Unito. Il 1° lug. 1997 Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 5 giu. 1997 la Conv. è applicabile dal 1° lug. 1997 anche alla RAS di Hong Kong. |  |  |  |  |
 
 Riserve e dichiarazioni
@@ -169,7 +170,6 @@ Il Consiglio federale svizzero, riferendosi ai paragrafi 1 e 3 dell’articolo 9
 
 La Banca nazionale svizzera (BNS) comunica ogni giorno al Fondo monetario internazionale (FMI) il corso medio del dollaro degli Stati Uniti d’America sul mercato dei cambi di Zurigo. Il controvalore in franchi svizzeri di un DPS è determinato in funzione di codesto corso del dollaro e del corso del dollaro in DPS, calcolato dal FMI. Fondandosi su questi valori, la BNS calcola un corso medio del DPS che pubblicherà nel suo bollettino mensile.
 
-[^1]: RU 1989 1512; FF 1986 II 541 Dal testo originale francese.
-[^2]: RU 1988 1143
-[^3]: RS 0.747.356.1
-[^4]: RS 0.120
+[^1]: RU 1989 1512; FF 1986 II 541 RU 1988 1143
+[^2]: RS 0.747.356.1
+[^3]: RS 0.120
