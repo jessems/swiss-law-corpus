@@ -4,8 +4,8 @@ sr: "0.747.712"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/459"
 title: "Protocole de 2005 du 14 octobre 2005 relatif à la Convention pour la répression d'actes illicites contre la sécurité de la navigation maritime"
 lang: "fr"
-version: "2020-06-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/459/20200611/fr/xml/fedlex-data-admin-ch-eli-cc-2010-459-20200611-fr-xml-2.xml"
+version: "2023-03-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/459/20230323/fr/xml/fedlex-data-admin-ch-eli-cc-2010-459-20230323-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 15 octobre 2008
 
 Entré en vigueur pour la Suisse le 28 juillet 2010
 
-(Etat le 11 juin 2020)
+(État le 23 mars 2023)
 
 *Préambule*
 
@@ -518,7 +518,7 @@ Fait à Londres, ce quatorze octobre deux mille cinq.
 
 (Suivent les signatures)
 
-Champ d’application le 11 juin 2020
+Champ d’application le 23 mars 2023
 
 | États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -539,12 +539,13 @@ Champ d’application le 11 juin 2020
 | Estonie | 16 mai | 2008 | 28 juillet | 2010 |
 | États-Unis | 28 août | 2015 | 26 novembre | 2015 |
 | Fidji | 21 mai | 2008 A | 28 juillet | 2010 |
+| Finlande | 26 mai | 2020 | 24 août | 2020 |
 | France* | 9 mai | 2018 | 7 août | 2018 |
 | Ghana | 18 novembre | 2019 A | 16 février | 2020 |
 | Grèce | 11 septembre | 2013 | 10 décembre | 2013 |
 | Guyana | 20 février | 2019 A | 21 mai | 2019 |
-| Îles Cook | 12 mars | 2007 A | 28 juillet | 2010 |
 | Îles Marshall | 9 mai | 2008 A | 28 juillet | 2010 |
+| Iraq | 19 juillet | 2021 A | 17 octobre | 2021 |
 | Jamaïque | 28 novembre | 2013 A | 26 février | 2014 |
 | Lettonie | 16 novembre | 2009 A | 28 juillet | 2010 |
 | Liechtenstein | 28 août | 2009 A | 28 juillet | 2010 |
@@ -554,6 +555,7 @@ Champ d’application le 11 juin 2020
 | Nigéria | 18 juin | 2015 A | 16 septembre | 2015 |
 | Norvège | 30 septembre | 2013 | 29 décembre | 2013 |
 | Nouvelle-Zélande | 26 février | 2018 | 27 mai | 2018 |
+| Îles Cook | 12 mars | 2007 A | 28 juillet | 2010 |
 | Tokelau | 26 février | 2018 | 27 mai | 2018 |
 | Palaos | 29 septembre | 2011 A | 28 décembre | 2011 |
 | Panama | 24 février | 2011 A | 25 mai | 2011 |
