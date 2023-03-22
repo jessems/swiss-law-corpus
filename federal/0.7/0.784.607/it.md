@@ -4,30 +4,32 @@ sr: "0.784.607"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/1926_1926_1926"
 title: "Convenzione del 3 settembre 1976 istitutiva dell'Organizzazione internazionale per le telecomunicazioni mobili via satellite (con Acc. operativo e All.)"
 lang: "it"
-version: "2017-07-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1926_1926_1926/20170705/it/xml/fedlex-data-admin-ch-eli-cc-1989-1926_1926_1926-20170705-it-xml-2.xml"
+version: "2023-03-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1926_1926_1926/20230323/it/xml/fedlex-data-admin-ch-eli-cc-1989-1926_1926_1926-20230323-it-xml-9.xml"
 format: "akn"
 ---
 
 0.784.607
 
-Traduzione*[^1]*
+RU **1989** 1926
 
-Convenzione istitutiva<br>dell’Organizzazione internazionale per le telecomunicazioni mobili via satellite**[^2]**
+Traduzione
 
-Conclusa a Londra il 3 settembre 1976<br>Approvata dall’Assemblea federale il 16 dicembre 1988[^3]<br>Strumento d’adesione depositato dalla Svizzera il 17 maggio 1989<br>Entrata in vigore per la Svizzera il 17 maggio 1989
+Convenzione istitutiva<br>dell’Organizzazione internazionale per le telecomunicazioni mobili via satellite[^1]
 
-(Stato 5 luglio 2017)
+Conclusa a Londra il 3 settembre 1976<br>Approvata dall’Assemblea federale il 16 dicembre 1988[^2]<br>Strumento d’adesione depositato dalla Svizzera il 17 maggio 1989<br>Entrata in vigore per la Svizzera il 17 maggio 1989
+
+(Stato 23 marzo 2023)
 
 Gli Stati parti della presente convenzione,
 
 Considerando il principio enunciato nella risoluzione 1721 (XVI) dell’Assemblea generale delle Nazioni Unite, secondo cui le nazioni del Mondo debbono poter comunicare al più presto possibile per mezzo di satellite su base mondiale e non discriminatoria;
 
-Considerando le relative disposizioni del trattato sui princìpi che regolano le attività degli Stati nel campo dell’esplorazione e dell’utilizzazione dello spazio extra‑atmosferico, compresa la luna e gli altri corpi celesti, trattato concluso il 27 gennaio 1967[^4], ed in particolare l’articolo I, il quale afferma che lo spazio extra‑atmosferico deve essere utilizzato a vantaggio e nell’interesse di tutti i Paesi;
+Considerando le relative disposizioni del trattato sui princìpi che regolano le attività degli Stati nel campo dell’esplorazione e dell’utilizzazione dello spazio extra‑atmosferico, compresa la luna e gli altri corpi celesti, trattato concluso il 27 gennaio 1967[^3], ed in particolare l’articolo I, il quale afferma che lo spazio extra‑atmosferico deve essere utilizzato a vantaggio e nell’interesse di tutti i Paesi;
 
 Decisi, a questo scopo, a continuare a fornire per il bene degli utenti di telecomunicazioni di tutti i Paesi, ricorrendo alla tecnica di telecomunicazioni spaziali più avanzata e più appropriata, i mezzi più efficaci e più economici e del tutto compatibili con l’utilizzazione più efficace ed equa dello spettro delle frequenze radioelettriche e delle orbite di satelliti;
 
-Riconoscendo che l’Organizzazione internazionale per le telecomunicazioni mobili via satellite ha creato, conformemente al suo obiettivo originale, un sistema mondiale di comunicazioni mobili via satellite per le comunicazioni marittime, segnatamente dei mezzi che permettono le comunicazioni di soccorso e di sicurezza, che sono specificate nella Convenzione internazionale del 1974[^5] per la salvaguardia della vita umana in mare, con le sue modifiche, e nel Regolamento delle radiocomunicazioni[^6] così come stipulato nella Costituzione[^7] e nella Convenzione[^8] dell’Unione internazionale delle telecomunicazioni, con le sue modifiche, quale risposta ad alcune esigenze di radiocomunicazione del Sistema mondiale di soccorso e sicurezza in mare (SMSSM);
+Riconoscendo che l’Organizzazione internazionale per le telecomunicazioni mobili via satellite ha creato, conformemente al suo obiettivo originale, un sistema mondiale di comunicazioni mobili via satellite per le comunicazioni marittime, segnatamente dei mezzi che permettono le comunicazioni di soccorso e di sicurezza, che sono specificate nella Convenzione internazionale del 1974[^4] per la salvaguardia della vita umana in mare, con le sue modifiche, e nel Regolamento delle radiocomunicazioni[^5] così come stipulato nella Costituzione[^6] e nella Convenzione[^7] dell’Unione internazionale delle telecomunicazioni, con le sue modifiche, quale risposta ad alcune esigenze di radiocomunicazione del Sistema mondiale di soccorso e sicurezza in mare (SMSSM);
 
 Ricordando che l’Organizzazione aveva allargato il suo obiettivo originale creando delle comunicazioni aeronautiche e mobili terrestri, come pure delle comunicazioni aeronautiche via satellite per la gestione del traffico aereo e del controllo operativo degli aeromobili (servizi di sicurezza aeronautica), e che crea inoltre dei servizi di radiolocalizzazione;
 
@@ -193,7 +195,7 @@ Ogni controversia fra le Parti, o fra le Parti e l’Organizzazione, in relazion
 - e) di ogni notifica di ritiro;
 - f) delle altre modifiche e comunicazioni aventi relazione con la presente Convenzione.
 
-3) Al momento dell’entrata in vigore di un emendamento alla Convenzione, il Depositario ne trasmette una copia certificata conforme al Segretariato dell’Organizzazione delle Nazioni Unite per la registrazione e la pubblicazione, conformemente alle disposizioni dell’articolo 102 dello Statuto delle Nazioni Unite[^9].
+3) Al momento dell’entrata in vigore di un emendamento alla Convenzione, il Depositario ne trasmette una copia certificata conforme al Segretariato dell’Organizzazione delle Nazioni Unite per la registrazione e la pubblicazione, conformemente alle disposizioni dell’articolo 102 dello Statuto delle Nazioni Unite[^8].
 
 *In fede di che,* i sottoscritti, debitamente autorizzati dai rispettivi Governi, hanno firmato la presente convenzione.
 
@@ -504,7 +506,7 @@ L’Organizzazione, i Firmatari in quanto tali e, allorché agiscono nell’eser
 - e) di ogni sospensione e di ogni ritiro obbligatorio;
 - f) di altre notifiche e comunicazioni relative al presente accordo.
 
-3) Al momento dell’entrata in vigore del presente accordo, il Depositario ne trasmetterà una copia certificata conforme al Segretariato dell’Organizzazione delle Nazioni Unite per la registrazione e la pubblicazione, conformemente all’articolo 102 della Carta delle Nazioni Unite[^10].
+3) Al momento dell’entrata in vigore del presente accordo, il Depositario ne trasmetterà una copia certificata conforme al Segretariato dell’Organizzazione delle Nazioni Unite per la registrazione e la pubblicazione, conformemente all’articolo 102 della Carta delle Nazioni Unite[^9].
 
 *In fede di che* i sottoscritti, debitamente autorizzati, hanno firmato il presente accordo.
 
@@ -578,11 +580,12 @@ f) Quando una nuova Parte diviene Membro dell’Organizzazione, o quando una Par
 
 g) Le quote di investimento dello 0,05 per cento determinate conformemente al paragrafo 8) dell’articolo V dell’accordo operativo non saranno aumentate sulla base dei paragrafi c), d), e) e f) del presente allegato.
 
-Campo d’applicazione il 5 luglio 2017
+Campo d’applicazione il 23 marzo 2023
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di <br>successione (S) Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Algeria | 15 luglio | 1979 F | 16 luglio | 1979 |
+| Angola | 7 febbraio | 2022 A | 7 febbraio | 2022 |
 | Antigua e Barbuda | 12 ottobre | 2009 A | 12 ottobre | 2009 |
 | Arabia Saudita | 5 ottobre | 1983 A | 5 ottobre | 1983 |
 | Argentina | 2 ottobre | 1979 A | 2 ottobre | 1979 |
@@ -592,6 +595,7 @@ Campo d’applicazione il 5 luglio 2017
 | Bangladesh | 17 settembre | 1993 A | 17 settembre | 1993 |
 | Belarus | 29 marzo | 1979 | 16 luglio | 1979 |
 | Belgio | 14 luglio | 1979 | 16 luglio | 1979 |
+| Bolivia | 9 marzo | 2018 A | 9 marzo | 2018 |
 | Bosnia e Erzegovina | 17 aprile | 1998 A | 17 aprile | 1998 |
 | Brasile | 10 luglio | 1979 | 16 luglio | 1979 |
 | Brunei | 4 ottobre | 1993 A | 4 ottobre | 1993 |
@@ -634,6 +638,8 @@ Campo d’applicazione il 5 luglio 2017
 | Israele | 13 ottobre | 1987 A | 13 ottobre | 1987 |
 | Italia | 10 luglio | 1979 | 16 luglio | 1979 |
 | Kenya | 21 luglio | 1998 A | 21 luglio | 1998 |
+| Honduras | 16 novembre | 2016 A | 16 novembre | 2016 |
+| Isole Salomone | 20 novembre | 2020 A | 20 novembre | 2020 |
 | Kuwait | 25 febbraio | 1977 | 16 luglio | 1979 |
 | Lettonia | 22 marzo | 1995 A | 22 marzo | 1995 |
 | Libano | 29 dicembre | 1994 A | 29 dicembre | 1994 |
@@ -648,7 +654,6 @@ Campo d’applicazione il 5 luglio 2017
 | Monaco | 1° ottobre | 1990 A | 1° ottobre | 1990 |
 | Mongolia | 28 settembre | 2011 A | 28 settembre | 2011 |
 | Montenegro | 6 giugno | 2006 S | 6 giugno | 2006 |
-| Honduras | 16 novembre | 2016 A | 16 novembre | 2016 |
 | Mozambico | 18 aprile | 1990 A | 18 aprile | 1990 |
 | Nigeria | 23 febbraio | 1988 A | 23 febbraio | 1988 |
 | Norvegia | 10 ottobre | 1978 | 16 luglio | 1979 |
@@ -657,7 +662,7 @@ Campo d’applicazione il 5 luglio 2017
 | Paesi Bassi<sup>*</sup> <sup>a</sup> | 15 giugno | 1979 | 16 luglio | 1979 |
 | Aruba | 15 giugno | 1979 | 16 luglio | 1979 |
 | Curaçao | 15 giugno | 1979 | 16 luglio | 1979 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 15 giugno | 1979 | 16 luglio | 1979 |
+| Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 15 giugno | 1979 | 16 luglio | 1979 |
 | Sint Maarten | 15 giugno | 1979 | 16 luglio | 1979 |
 | Pakistan | 6 febbraio | 1985 A | 6 febbraio | 1985 |
 | Palau | 29 settembre | 2011 A | 29 settembre | 2011 |
@@ -687,22 +692,20 @@ Campo d’applicazione il 5 luglio 2017
 | Turchia | 16 novembre | 1989 | 16 novembre | 1989 |
 | Ucraina | 29 marzo | 1979 | 16 luglio | 1979 |
 | Ungheria | 24 luglio | 1997 A | 24 luglio | 1997 |
+| Uruguay | 16 settembre | 2022 A | 16 settembre | 2022 |
 | Vanuatu | 20 agosto | 2008 | 20 agosto | 2008 |
 | Venezuela | 27 aprile | 2005 A | 27 aprile | 2005 |
 | Vietnam | 15 aprile | 1998 A | 15 aprile | 1998 |
 | Yemen | 24 gennaio | 2011 A | 24 gennaio | 2011 |
 | * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. I testi inglesi possono essere consultati sul sito Internet dell’Organizzazione internazionale per la navigazione marittima (IMO): www.imo.org/ oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup>Applicabile al Regno in Europa. |  |  |  |  |
+| <sup>a</sup> Applicabile al Regno in Europa. |  |  |  |  |
 
-- [tab]
-
-[^1]: RU 1989 1926 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
-[^2]: La presente Conv., nonchè il suo all. e l’Acc. operativo, è stata aggiornata giusta gli emendamenti dell’Assemblea Inmarsat del 16 ott. 1985, del 19 gen. 1989 (RU 2007 3365) e del 24 apr. 1998, in vigore dal 31 lug. 2001 (RU 2007 3937).
-[^3]: RU 1989 1925
-[^4]: RS 0.790
-[^5]: RS 0.747.363.33
-[^6]: RS 0.784.403.1
-[^7]: RS 0.784.01
-[^8]: RS 0.784.02
+[^1]: La presente Conv., nonchè il suo all. e l’Acc. operativo, è stata aggiornata giusta gli emendamenti dell’Assemblea Inmarsat del 16 ott. 1985, del 19 gen. 1989 (RU 2007 3365), del 9 dic. 1994 (RU 2007 3949) e del 24 apr. 1998, in vigore dal 31 lug. 2001 (RU 2007 3937).
+[^2]: RU 1989 1925
+[^3]: RS 0.790
+[^4]: RS 0.747.363.33
+[^5]: RS 0.784.403.1
+[^6]: RS 0.784.01
+[^7]: RS 0.784.02
+[^8]: RS 0.120
 [^9]: RS 0.120
-[^10]: RS 0.120
