@@ -4,36 +4,32 @@ sr: "0.784.607"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/1926_1926_1926"
 title: "Übereinkommen vom 3. September 1976 über die Internationale Organisation für mobile Satellitenkommunikation (mit Anhang und Betriebsvereinbarung samt Anhang)"
 lang: "de"
-version: "2017-07-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1926_1926_1926/20170705/de/xml/fedlex-data-admin-ch-eli-cc-1989-1926_1926_1926-20170705-de-xml-2.xml"
+version: "2023-03-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1926_1926_1926/20230323/de/xml/fedlex-data-admin-ch-eli-cc-1989-1926_1926_1926-20230323-de-xml-9.xml"
 format: "akn"
 ---
 
 0.784.607
 
-[^1]as Übersetzung*[^2]*
+AS **1989** 1926
 
-Übereinkommen <br>über die Internationale Organisation für <br>mobile Satellitenkommunikation**[^3]**
+Übersetzung
 
-Abgeschlossen in London am 3. September 1976
+Übereinkommen <br>über die Internationale Organisation für <br>mobile Satellitenkommunikation[^1]
 
-Von der Bundesversammlung genehmigt am 16. Dezember 1988[^4]
+Abgeschlossen in London am 3. September 1976<br>Von der Bundesversammlung genehmigt am 16. Dezember 1988[^2]<br>Schweizerische Beitrittsurkunde hinterlegt am 17. Mai 1989<br>In Kraft getreten für die Schweiz am 17. Mai 1989
 
-Schweizerische Beitrittsurkunde hinterlegt am 17. Mai 1989
-
-In Kraft getreten für die Schweiz am 17. Mai 1989
-
-(Stand am 5. Juli 2017)
+(Stand am 23. März 2023)
 
 Die Vertragsstaaten dieses Übereinkommens,
 
 in Anbetracht des in der Entschliessung 1721 (XVI) der Generalversammlung der Vereinten Nationen niedergelegten Grundsatzes, dass Nachrichtenverbindungen durch Satelliten so bald wie möglich allen Völkern auf der Grundlage der Nichtdiskriminierung weltweit zur Verfügung stehen sollen,
 
-in Anbetracht der einschlägigen Bestimmungen des am 27. Januar 1967[^5] geschlossenen Vertrags über die Grundsätze zur Regelung der Tätigkeiten von Staaten bei der Erforschung und Nutzung des Weltraums einschliesslich des Mondes und anderer Himmelskörper, insbesondere des Artikels I, der besagt, dass der Weltraum zum Vorteil und im Interesse aller Länder genutzt werden soll,
+in Anbetracht der einschlägigen Bestimmungen des am 27. Januar 1967[^3] geschlossenen Vertrags über die Grundsätze zur Regelung der Tätigkeiten von Staaten bei der Erforschung und Nutzung des Weltraums einschliesslich des Mondes und anderer Himmelskörper, insbesondere des Artikels I, der besagt, dass der Weltraum zum Vorteil und im Interesse aller Länder genutzt werden soll,
 
 entschlossen, zu diesem Zweck auf Grund des neuesten Standes der Weltraumtechnik den Telekommunikationsnutzern aller Staaten weiterhin die leistungsfähigsten und wirtschaftlichsten Einrichtungen zugute kommen zu lassen, die mit einer rationellen und gerechten Ausnutzung des Funkfrequenzspektrums und der Satellitenumlaufbahnen vereinbar sind,
 
-in der Erkenntnis, dass die Internationale Organisation für mobile Satellitenkommunikation gemäss ihrem ursprünglichen Zweck ein weltweites mobiles Satellitenkommunikationsnetz für Kommunikationsverbindungen in der Seeschifffahrt errichtet hat, einschliesslich der Möglichkeiten des Seenot- und Sicherheitsfunkverkehrs, die gemäss der jeweils geänderten Fassung des Internationalen Übereinkommens zum Schutz des menschlichen Lebens auf See, 1974,[^6] und gemäss der jeweils geänderten Fassung der Vollzugsordnung für den Funkdienst[^7], welche die Konstitution[^8] und die Konvention[^9] der Internationalen Fernmeldeunion ergänzt, bestimmte Funkverkehrsanforderungen des Weltweiten Seenot- und Sicherheitsfunksystems (GMDSS) erfüllen;
+in der Erkenntnis, dass die Internationale Organisation für mobile Satellitenkommunikation gemäss ihrem ursprünglichen Zweck ein weltweites mobiles Satellitenkommunikationsnetz für Kommunikationsverbindungen in der Seeschifffahrt errichtet hat, einschliesslich der Möglichkeiten des Seenot- und Sicherheitsfunkverkehrs, die gemäss der jeweils geänderten Fassung des Internationalen Übereinkommens zum Schutz des menschlichen Lebens auf See, 1974,[^4] und gemäss der jeweils geänderten Fassung der Vollzugsordnung für den Funkdienst[^5], welche die Konstitution[^6] und die Konvention[^7] der Internationalen Fernmeldeunion ergänzt, bestimmte Funkverkehrsanforderungen des Weltweiten Seenot- und Sicherheitsfunksystems (GMDSS) erfüllen;
 
 eingedenk der Tatsache, dass die Organisation ihren ursprünglichen Zweck erweitert hat, indem sie Funkverbindungen des mobilen Flug- und Landfunkdienstes über Satelliten einschliesslich Flugfunksatellitenverbindungen für die Verwaltung des Luftverkehrs und die Betriebskontrolle von Luftfahrzeugen (Flugsicherungsfunkdienste) bereitstellt, und dass sie ebenfalls Ortungsfunkdienste bereitstellt;
 
@@ -199,7 +195,7 @@ Streitigkeiten zwischen Vertragsparteien oder zwischen Vertragsparteien und der 
 - e) über jede Austrittsnotifikation;
 - f) über sonstige Änderungen und Mitteilungen in Bezug auf das Übereinkommen.
 
-3) Sogleich nach Inkrafttreten einer Änderung des Übereinkommens übermittelt der Depositar dem Sekretariat der Vereinten Nationen eine beglaubigte Abschrift zur Registrierung und Veröffentlichung nach Artikel 102 der Charta der Vereinten Nationen[^10].
+3) Sogleich nach Inkrafttreten einer Änderung des Übereinkommens übermittelt der Depositar dem Sekretariat der Vereinten Nationen eine beglaubigte Abschrift zur Registrierung und Veröffentlichung nach Artikel 102 der Charta der Vereinten Nationen[^8].
 
 *Zu Urkund dessen* haben die von ihren Regierungen gehörig befugten Unterzeichneten dieses Übereinkommen unterschrieben.
 
@@ -510,7 +506,7 @@ Die Organisation, die Unterzeichner in ihrer Eigenschaft als solche, die Bediens
 - e) von jeder Suspendierung oder Beendigung;
 - f) von sonstigen Notifikationen und Mitteilungen in Bezug auf diese Vereinbarung.
 
-3) Sogleich nach Inkrafttreten dieser Vereinbarung übermittelt der Depositar dem Sekretariat der Vereinten Nationen eine beglaubigte Abschrift zur Registrierung und Veröffentlichung nach Artikel 102 der Charta der Vereinten Nationen[^11].
+3) Sogleich nach Inkrafttreten dieser Vereinbarung übermittelt der Depositar dem Sekretariat der Vereinten Nationen eine beglaubigte Abschrift zur Registrierung und Veröffentlichung nach Artikel 102 der Charta der Vereinten Nationen[^9].
 
 *Zu Urkund dessen* haben die hierzu gehörig befugten Unterzeichneten diese Vereinbarung unterschrieben.
 
@@ -584,12 +580,13 @@ f) Tritt eine neue Vertragspartei in die Organisation ein oder tritt eine Vertra
 
 g) Die nach Artikel V Absatz 8 der Betriebsvereinbarung festgelegten Investitionsanteile von 0,05 Prozent werden nicht nach den Buchstaben c, d, e und f dieses Anhangs erhöht.
 
-Geltungsbereich am 5. Juli 2017
+Geltungsbereich am 23. März 2023
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) <br>Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Ägypten | 29. November | 1977 B | 16. Juli | 1979 |
 | Algerien | 15. Juli | 1979 U | 16. Juli | 1979 |
+| Angola | 7. Februar | 2022 B | 7. Februar | 2022 |
 | Antigua und Barbuda | 12. Oktober | 2009 B | 12. Oktober | 2009 |
 | Argentinien | 2. Oktober | 1979 B | 2. Oktober | 1979 |
 | Australien | 16. März | 1979 | 16. Juli | 1979 |
@@ -598,6 +595,7 @@ Geltungsbereich am 5. Juli 2017
 | Bangladesch | 17. September | 1993 B | 17. September | 1993 |
 | Belarus | 29. März | 1979 | 16. Juli | 1979 |
 | Belgien | 14. Juli | 1979 | 16. Juli | 1979 |
+| Bolivien | 9. März | 2018 B | 9. März | 2018 |
 | Bosnien und Herzegowina | 17. April | 1998 B | 17. April | 1998 |
 | Brasilien | 10. Juli | 1979 | 16. Juli | 1979 |
 | Brunei | 4. Oktober | 1993 B | 4. Oktober | 1993 |
@@ -663,7 +661,7 @@ Geltungsbereich am 5. Juli 2017
 | Norwegen | 10. Oktober | 1978 | 16. Juli | 1979 |
 | Oman | 30. Dezember | 1980 B | 30. Dezember | 1980 |
 | Pakistan | 6. Februar | 1985 B | 6. Februar | 1985 |
-| Palau | 29. September | 2011 B | 29. September | 2011 |
+| Palau | 29. September | 2011 | 29. September | 2011 |
 | Panama | 26. Oktober | 1987 B | 26. Oktober | 1987 |
 | Peru | 30. Oktober | 1987 B | 30. Oktober | 1987 |
 | Philippinen | 30. März | 1981 B | 30. März | 1981 |
@@ -671,6 +669,7 @@ Geltungsbereich am 5. Juli 2017
 | Portugal | 13. Juli | 1979 U | 16. Juli | 1979 |
 | Rumänien | 27. September | 1990 B | 27. September | 1990 |
 | Russland | 13. März | 1979 | 16. Juli | 1979 |
+| Salomoninseln | 20. November | 2020 B | 20. November | 2020 |
 | Saudi-Arabien | 5. Oktober | 1983 B | 5. Oktober | 1983 |
 | Schweden | 19. Juni | 1979 U | 16. Juli | 1979 |
 | Schweiz | 17. Mai | 1989 B | 17. Mai | 1989 |
@@ -689,6 +688,7 @@ Geltungsbereich am 5. Juli 2017
 | Türkei | 16. November | 1989 | 16. November | 1989 |
 | Ukraine | 29. März | 1979 | 16. Juli | 1979 |
 | Ungarn | 24. Juli | 1997 B | 24. Juli | 1997 |
+| Uruguay | 16. September | 2022 B | 16. September | 2022 |
 | Vanuatu | 20. August | 2008 | 20. August | 2008 |
 | Venezuela | 27. April | 2005 B | 27. April | 2005 |
 | Vereinigte Arabische Emirate | 13. Januar | 1983 B | 13. Januar | 1983 |
@@ -700,14 +700,12 @@ Geltungsbereich am 5. Juli 2017
 | * Vorbehalte und Erklärungen.<br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): http://www.imo.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 | <sup>a</sup> Für das Königreich in Europa. |  |  |  |  |
 
-[^1]: AS 1989 1926
-[^2]: Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
-[^3]: Das Übereink., sein Anhang und die Betriebsvereinbarung wurden bereinigt gemäss Änd. der Inmarsat-Versammlung vom 16. Okt. 1985, 19. Jan. 1989 (AS 2007 3365) und 24. April 1998, für die Schweiz in Kraft seit 31. Juli 2001 (AS 2007 3937).
-[^4]: AS 1989 1925
-[^5]: SR 0.790
-[^6]: SR 0.747.363.33
-[^7]: SR 0.784.403.1
-[^8]: SR 0.784.01
-[^9]: SR 0.784.02
-[^10]: SR 0.120
-[^11]: SR 0.120
+[^1]: Das Übereink., sein Anhang und die Betriebsvereinbarung wurden bereinigt gemäss Änd. der Inmarsat-Versammlung vom 16. Okt. 1985, 19. Jan. 1989 (AS 2007 3365), 9. Dez. 1994 (AS 2007 3949) und 24. April 1998, für die Schweiz in Kraft seit 31. Juli 2001 (AS 2007 3937).
+[^2]: AS 1989 1925
+[^3]: SR 0.790
+[^4]: SR 0.747.363.33
+[^5]: SR 0.784.403.1
+[^6]: SR 0.784.01
+[^7]: SR 0.784.02
+[^8]: SR 0.120
+[^9]: SR 0.120
