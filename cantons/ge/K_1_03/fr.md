@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 03"
 title: "Loi sur la santé"
 lang: "fr"
-version: "2022-11-19"
-source: "https://www.lexfind.ch/tolv/222775/fr"
+version: "2023-03-25"
+source: "https://www.lexfind.ch/tolv/229646/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31738"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE K 1 03: Loi sur la santé (LS)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 19 novembre 2022
+Dernières modifications au 25 mars 2023
 
 Loi sur la santé
 (LS)
@@ -1191,23 +1191,37 @@ sage-femme et à quelles conditions.(4)
 2 Les ordonnances médicales sont exécutées sous la responsabilité d’un pharmacien dans une officine.
 3 Les professionnels de la santé sont tenus de contribuer à la lutte contre l’usage inadéquat et dangereux des
 produits thérapeutiques.
-Art. 114 Professionnels de la santé autorisés à remettre des médicaments
+Art. 114(32) Professionnels de la santé autorisés à remettre des médicaments
 1 Les professionnels de la santé habilités à remettre des médicaments le font dans la mesure fixée par le droit
-fédéral.(21)
-2 La vente directe de médicaments par le médecin traitant (propharmacie) est interdite. Les médecins et les
+fédéral.
+2 La vente directe de médicaments par le médecin traitant (pro-pharmacie) est interdite. Les médecins et les
 dentistes peuvent cependant administrer directement de manière non renouvelable des médicaments à leurs
-patients dans les cas d’urgence.(21)
-3 Toute autre forme de remise des médicaments est interdite, dans les limites du droit fédéral.(21)
+patients dans les cas d’urgence médicale.
+3 Toute autre forme de remise des médicaments est interdite, dans les limites du droit fédéral.
+4 Le département peut s’adresser en tout temps aux fabricants, aux fournisseurs et aux grossistes afin de vérifier
+que les principes de la pro-pharmacie sont respectés. Il peut également s’adresser aux assureurs-maladie afin
+de procéder à la même vérification par le biais de la facturation des prescripteurs.
+5 Les fabricants, les fournisseurs, les grossistes et les assureurs-maladie sont autorisés à transmettre les
+coordonnées des prescripteurs au département. Le secret médical doit dans tous les cas être respecté.
+6 La remise gratuite de médicaments aux patients précaires est admise sous conditions définies par le Conseil
+d’Etat.
 Art. 115 Vente par correspondance
 Le département est compétent pour délivrer les autorisations de vente par correspondance conformément à la
 législation fédérale en la matière.
-Art. 116 Autorisation du commerce de détail
+Art. 116(32) Autorisation du commerce de détail
 1 La remise des médicaments doit se faire en pharmacie ou dans les lieux ou par les autres personnes
 désignées par ordonnance du Conseil fédéral.
-2 Les institutions de santé remettant des médicaments doivent posséder une autorisation délivrée par le
-département.
-3 Cette autorisation n’est accordée qu’aux institutions disposant du personnel, des locaux et des équipements
-tels que fixés par le Conseil d’Etat, les compétences de l’autorité fédérale compétente étant réservées.
+2 Les institutions de santé remettant des médicaments oncologiques du groupe thérapeutique IT 07.16.10 de la
+liste des spécialités éditée par l’Office fédéral de la santé publique pour la prise en charge de leurs patients
+oncologiques doivent posséder une autorisation idoine délivrée par le département à la pharmacie de
+l’établissement.
+3 Cette autorisation n’est accordée qu’aux institutions disposant d’au moins un pharmacien clinicien, du
+personnel, des locaux et des équipements tels que fixés par les articles 75 et suivants du règlement sur les
+Source SILGENEVE PUBLIC, 19
+
+rsGE K 1 03: Loi sur la santé (LS)
+institutions de santé, du 9 septembre 2020, les compétences de l’autorité fédérale compétente étant réservées.
+Ces institutions doivent discuter et organiser dès que possible le transfert du patient vers les officines de ville.
 4 La remise des médicaments rangés par l’Institut suisse des produits thérapeutiques dans la catégorie des
 médicaments en vente libre n’est pas soumise à autorisation.
 Art. 117 Publicité
@@ -1216,11 +1230,7 @@ de commerce de détail.
 Art. 118 Stockage du sang et des produits sanguins
 1 Les institutions qui entendent stocker du sang et des produits sanguins doivent être au bénéfice d’une
 autorisation délivrée par le département.
-Source SILGENEVE PUBLIC, 19
-
-rsGE K 1 03: Loi sur la santé (LS)
 2 Le Conseil d’Etat fixe les conditions d’octroi et la procédure d’autorisation.
-
 Art. 119 Surveillance et inspection
 Le département s’assure que les conditions d’octroi des autorisations délivrées dans le cadre des attributions
 cantonales sont respectées, en effectuant ou en faisant effectuer des contrôles périodiques.
@@ -1266,7 +1276,11 @@ déclarations prévues au vétérinaire cantonal.
 3 Les données personnelles des individus collectées dans le cadre des enquêtes épidémiologiques et des
 déclarations obligatoires sont traitées conformément à la loi fédérale sur les épidémies.
 Art. 122A(30) Lutte contre les maladies transmissibles – Masques faciaux
+Source SILGENEVE PUBLIC, 20
+
+rsGE K 1 03: Loi sur la santé (LS)
 1 Dans la mesure où il est utile et nécessaire de prévenir la propagation d’une maladie lors d’une épidémie, le
+
 Conseil d’Etat peut, par voie réglementaire, rendre obligatoire le port du masque facial lors de manifestations
 publiques ou privées, ou dans des constructions, installations et équipements, qui sont accessibles au public,
 comportent des places de travail, ou encore dans lesquels des prestations sont proposées. Dans ce cas, les
@@ -1278,9 +1292,6 @@ permettant d’éviter la propagation de la maladie ou en ayant recours à un di
 dans la mesure où il est nécessaire de communiquer avec une personne sourde, malentendante, ou une
 personne qui, pour des raisons particulières, notamment médicales, ne peut pas communiquer
 correctement avec une personne portant un masque;
-Source SILGENEVE PUBLIC, 20
-
-rsGE K 1 03: Loi sur la santé (LS)
 c) il est autorisé de retirer le masque pour boire ou manger, sauf dans les endroits où cela est usuellement
 interdit ou lorsqu’une distance physique minimale permettant d’éviter la propagation de la maladie ne peut
 pas être observée.
@@ -1326,6 +1337,9 @@ cimetières sis sur leur territoire.
 3 Les dispositions concernant la salubrité des constructions demeurent réservées.
 4 Le Conseil d’Etat fixe les prescriptions nécessaires pour assurer l’hygiène des plages et des établissements
 et emplacements de bains publics.
+Source SILGENEVE PUBLIC, 21
+
+rsGE K 1 03: Loi sur la santé (LS)
 
 Chapitre XI
 
@@ -1342,18 +1356,13 @@ infraction à la présente loi ou à ses dispositions d’exécution dans les ca
 cadre de soins prodigués à une personne déterminée par un professionnel de la santé ou une institution de
 santé. La procédure est dans tous les cas réglée par la loi sur la commission de surveillance des professions
 de la santé et des droits des patients, du 7 avril 2006.
-Source SILGENEVE PUBLIC, 21
-
-rsGE K 1 03: Loi sur la santé (LS)
-2 Le
-
-médecin cantonal et le pharmacien cantonal sont compétents pour traiter des autres plaintes et
+2 Le médecin cantonal et le pharmacien cantonal sont compétents pour traiter des autres plaintes et
 dénonciations résultant d’une infraction à la présente loi ou à ses dispositions d’exécution, en fonction de leur
 domaine de compétence.
 3 Les alinéas 1 et 2 s’appliquent par analogie aux affaires vétérinaires.
 Art. 126 Mesures administratives
 1 En cas de violation des dispositions de la présente loi ou de ses dispositions d’exécution, le département peut
-prendre toute mesure utile afin de faire cesser un état de fait contraire au droit.(15) Il peut en particulier :
+prendre toute mesure utile afin de faire cesser un état de fait contraire au droit. (15) Il peut en particulier :
 a) soumettre à conditions, suspendre ou interdire des activités nocives à la santé;
 b) limiter ou interdire la circulation des personnes, des animaux ou des biens;
 c) ordonner la fermeture de locaux;
@@ -1393,8 +1402,13 @@ a) le département, s’agissant des avertissements, des blâmes, des amendes ju
 limitation ou de l’interdiction de recourir à une pratique complémentaire;
 b) le médecin cantonal et le pharmacien cantonal, s’agissant des amendes n’excédant pas 5 000 francs.
 Dispositions particulières
+Source SILGENEVE PUBLIC, 22
+
+rsGE K 1 03: Loi sur la santé (LS)
 5 L’amende peut être prononcée en plus de l’interdiction de pratiquer.
-6 Les sanctions administratives peuvent être accompagnées de l’injonction de suivre une formation
+6 Les
+
+sanctions administratives peuvent être accompagnées de l’injonction de suivre une formation
 complémentaire ou de procéder aux aménagements nécessaires pour se mettre en conformité avec les
 conditions de pratique ou d’exploitation.
 7 A titre de mesure provisionnelle, pendant toute procédure disciplinaire, le département ou, sur délégation, le
@@ -1404,17 +1418,12 @@ de soins.(28)
 Art. 128 Sanctions administratives – Limitation, retrait ou révocation de l’autorisation de pratiquer(28)
 1 L’autorisation de pratiquer d’un professionnel de la santé peut être limitée ou retirée :
 a) si une condition de son octroi n’est plus remplie;
-Source SILGENEVE PUBLIC, 22
-
-rsGE K 1 03: Loi sur la santé (LS)
 b) en cas de violation grave des devoirs professionnels ou malgré des avertissements répétés. (28)
-peut porter sur tout ou partie de l’autorisation de pratiquer et être d’une durée déterminée ou
+2 Le retrait peut porter sur tout ou partie de l’autorisation de pratiquer et être d’une durée déterminée ou
 indéterminée.(28)
 3 Le département peut révoquer l’autorisation de pratiquer lorsqu’il a connaissance après coup de faits qui
 auraient justifié un refus de son octroi.(28)
 4 Le retrait et la révocation de l’autorisation font l’objet d’une publication dans la Feuille d’avis officielle.
-2 Le retrait
-
 Art. 128A(21) Sanctions administratives – Interdiction d’exercer
 1 L’exercice d’une profession médicale universitaire sous la surveillance professionnelle d’un professionnel de
 la santé peut être interdit en cas de violation grave des devoirs professionnels ou d’infractions répétées.
@@ -1456,6 +1465,9 @@ correspondance et le stockage des produits thérapeutiques peuvent être limité
 a) si l’une des conditions d’octroi n’est plus remplie;
 b) si la ou les personnes responsables ne s’acquittent pas, de manière grave ou répétée, de leurs devoirs
 découlant de la présente loi;
+Source SILGENEVE PUBLIC, 23
+
+rsGE K 1 03: Loi sur la santé (LS)
 c) en cas de manquements graves ou répétés dans l’organisation de l’institution, qui en compromettent la
 mission.
 2 Si l’ayant droit ne remédie pas à la situation aux conditions et dans les délais fixés par le département,
@@ -1463,16 +1475,12 @@ l’autorisation est retirée.
 3 Le retrait de l’autorisation fait l’objet d’une publication dans la Feuille d’avis officielle.
 Art. 132 Sanctions administratives – Notification de la décision du département
 1 Les parties, telles que définies dans la loi sur la commission de surveillance des professions de la santé et
-des droits des patients, du 7 avril 2006, reçoivent notification de la décision du département.(21)
+des droits des patients, du 7 avril 2006, reçoivent notification de la décision du département. (21)
 2 La décision est communiquée au médecin cantonal ou au pharmacien cantonal.
 3 Le dénonciateur est informé de manière appropriée du traitement de sa dénonciation. Il est tenu compte à cet
 égard de tous les intérêts publics et privés en présence, notamment, s’il y a lieu, du secret médical protégeant
 des tiers.
-Source SILGENEVE PUBLIC, 23
-
-rsGE K 1 03: Loi sur la santé (LS)
 4 Si un intérêt public le justifie, la direction de l’institution de santé concernée doit être informée de manière
-
 appropriée de l’issue de la procédure concernant l’un de ses employés.
 Art. 133(23) Sanctions administratives – Exécution
 Les décisions définitives infligeant une amende administrative en application de la présente loi et celles mettant
@@ -1514,6 +1522,9 @@ réservées.(4)
 4 La poursuite et le jugement des infractions ont lieu conformément au code de procédure pénale suisse, du 5
 octobre 2007.(9)
 Art. 135(6) Voies de droit
+Source SILGENEVE PUBLIC, 24
+
+rsGE K 1 03: Loi sur la santé (LS)
 Toute décision prise en vertu de la présente loi peut faire l’objet d’un recours dans les 30 jours auprès de la
 chambre administrative de la Cour de justice.(15)
 
@@ -1530,9 +1541,6 @@ c) la loi sur les prélèvements et les transplantations d’organes et de tissu
 d) la loi concernant les rapports entre membres des professions de la santé et patients, du 6 décembre 1987;
 e) la loi sur l’exercice des professions de la santé, les établissements médicaux et diverses entreprises du
 domaine médical, du 11 mai 2001;
-Source SILGENEVE PUBLIC, 24
-
-rsGE K 1 03: Loi sur la santé (LS)
 f) la loi d’application de la loi fédérale sur la lutte contre les maladies transmissibles de l’homme (loi sur les
 épidémies), du 14 décembre 1978.(23)
 Art. 137 Entrée en vigueur
@@ -1577,19 +1585,6 @@ a. : 75/1d, 76, 77
 7. n.t. : 78 phr. 2, 124/4, 135/2
 8. n.t. : rectification selon 7C/1, B 2 05
 (12/5, 35/2)
-9. n.t. : 134/4
-10. n. : (d. : 28/2-4 >> 28/3-5) 28/2; n.t. :
-28/3
-11. n.t. : 35, 38/2, 47, 48, 49, 50/1, 50/2,
-51/2, 59, 67
-12. n.t. : 12/2, 68/1, 69
-13. n. : 57/4, (d. : 58/2-4 >> 58/3-5) 58/2,
-138/3;
-n.t. : 58/1, 58/3
-14. n. : 55A
-15. n. : 75/3, (d. : 97/2a-d >> 97/2b-e) 97/2a,
-125A, 125B;
-n.t. : 25, 71/1, 75/1b, 75/1c, 78 phr. 2,
 
 Date
 d'adoption
@@ -1624,32 +1619,22 @@ vigueur
 01.01.2011
 18.01.2011
 01.01.2011
-
-27.05.2011
-23.09.2011
-
-27.09.2011
-01.01.2012
-
-12.10.2012
-
-01.01.2013
-
-26.04.2013
-29.11.2013
-
-01.10.2013
-01.02.2014
-
-29.11.2013
-14.03.2014
-
-01.02.2014
-10.05.2014
-
 Source SILGENEVE PUBLIC, 25
 
 rsGE K 1 03: Loi sur la santé (LS)
+9. n.t. : 134/4
+10. n. : (d. : 28/2-4 >> 28/3-5) 28/2; n.t. :
+28/3
+11. n.t. : 35, 38/2, 47, 48, 49, 50/1, 50/2,
+51/2, 59, 67
+12. n.t. : 12/2, 68/1, 69
+13. n. : 57/4, (d. : 58/2-4 >> 58/3-5) 58/2,
+138/3;
+n.t. : 58/1, 58/3
+14. n. : 55A
+15. n. : 75/3, (d. : 97/2a-d >> 97/2b-e) 97/2a,
+125A, 125B;
+n.t. : 25, 71/1, 75/1b, 75/1c, 78 phr. 2,
 99/2d, 100/2, 120, chap. XI, 126/1 phr. 1,
 127/1 phr. 1, 127/3 phr. 1, 127/4 phr. 1.
 134/1 phr. 1, 135/1;
@@ -1694,6 +1679,29 @@ a. : 71A, 72A, 80A, 98
 29. n. : 13A
 30. n. : 122A
 31. n. : (d. : 121/3-5 >> 121/4-6) 121/3
+32. n.t. : 114, 116
+
+27.05.2011
+23.09.2011
+
+27.09.2011
+01.01.2012
+
+12.10.2012
+
+01.01.2013
+
+26.04.2013
+29.11.2013
+
+01.10.2013
+01.02.2014
+
+29.11.2013
+14.03.2014
+
+01.02.2014
+10.05.2014
 
 29.01.2016
 18.03.2016
@@ -1736,9 +1744,14 @@ a. : 71A, 72A, 80A, 98
 28.01.2021
 18.03.2022
 23.09.2022
+27.01.2023
 
 27.03.2021
 14.05.2022
 19.11.2022
-
+25.03.2023
 Source SILGENEVE PUBLIC, 26
+
+rsGE K 1 03: Loi sur la santé (LS)
+
+Source SILGENEVE PUBLIC, 27
