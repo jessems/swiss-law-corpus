@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 11"
 title: "Loi sur l’aide aux personnes sans abri"
 lang: "fr"
-version: "2021-11-06"
-source: "https://www.lexfind.ch/tolv/218722/fr"
+version: "2023-03-25"
+source: "https://www.lexfind.ch/tolv/229643/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33635"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 4 11: Loi sur l’aide aux personnes sans abri (LAPSA)
 
 Source SILGENEVE PUBLIC
 
-Nouvelle loi
+Dernières modifications au 25 mars 2023
 
 Loi sur l’aide aux personnes sans
 abri
@@ -52,13 +52,19 @@ d’urgence de personnes sans abri :
 a) l’hébergement collectif d’urgence, incluant les repas qui y sont consommés et les soins élémentaires
 d’hygiène qui y sont dispensés;
 b) l’appui social ponctuel de premier recours et la primo-orientation sociale.
-2 Les communes peuvent déléguer tout ou partie de l’exécution de ces prestations à une autre commune, à une
-entité intercommunale ou à une autre organisation publique ou privée, moyennant une participation financière.
-3 Lorsqu’une personne au bénéfice de prestations sociales financières régies par la loi sur l’insertion et l’aide
+2 Elles assurent toute l’année un dispositif adapté au besoin. Celui-ci est déterminé par l’Association des
+communes genevoises lors de la détermination du forfait par place prévu par l’article 20A, alinéa 3, de la loi sur
+le renforcement de la péréquation financière intercommunale et le développement de l’intercommunalité, du 3
+avril 2009, après consultation de la plateforme de coordination instituée à l’article 6 de la présente loi.(1)
+3 Les communes peuvent déléguer tout ou partie de l’exécution de ces prestations à une autre commune, à une
+entité intercommunale ou à une autre organisation publique ou privée, moyennant une participation financière.(1)
+4 Lorsqu’une personne au bénéfice de prestations sociales financières régies par la loi sur l’insertion et l’aide
 sociale individuelle, du 22 mars 2007, ou par la loi sur les prestations complémentaires cantonales, du
 25 octobre 1968, bénéficie concomitamment des prestations définies à l’alinéa 1, le canton participe au
-financement du dispositif. Le Conseil d’Etat fixe, par règlement, les modalités de cette participation.
-4 Les communes contribuent au financement des prestations communales au sens de la présente loi.
+financement du dispositif. Le Conseil d’Etat fixe, par règlement, les modalités de cette participation. (1)
+5 Les communes qui assument des prestations au sens de l’alinéa 1 bénéficient de l’indemnisation forfaitaire
+régie par la loi sur le renforcement de la péréquation financière intercommunale et le développement de
+l’intercommunalité, du 3 avril 2009.(1)
 Art. 4
 Compétences du canton
 1 Le canton est exclusivement compétent pour les prestations de suivi sanitaire, notamment :
@@ -67,18 +73,14 @@ b) les consultations ambulatoires mobiles de soins communautaires.
 2 Le canton fournit, par l’intermédiaire de l’Hospice général notamment, un accompagnement social au titre de
 la loi sur l’insertion et l’aide sociale individuelle, du 22 mars 2007, pour les personnes sans abri éligibles à des
 prestations sociales individuelles visées à l’article 2 de ladite loi.
-3 Le Conseil d’Etat fixe chaque année par voie d’arrêté les modalités du financement prévu à l’article 3, alinéa
-4. Il applique les modalités proposées par l’assemblée générale de l’Association des communes genevoises. A
-défaut de proposition des communes, le Conseil d’Etat applique les modalités en vigueur l’année précédente.
+Source SILGENEVE PUBLIC, 1
+
+rsGE J 4 11: Loi sur l’aide aux personnes sans abri (LAPSA)
 Art. 5
 Compétences complémentaires
 1 Les communes sont prioritairement responsables de la mise à disposition de locaux ou de terrains pour
 accueillir les dispositifs visés à l’article 3.
-Source SILGENEVE PUBLIC, 1
-
-rsGE J 4 11: Loi sur l’aide aux personnes sans abri (LAPSA)
 2 Le canton identifie des locaux ou des terrains dont il a la propriété pouvant être mis à disposition des dispositifs
-
 visés à l’article 3 et peut accorder des droits de superficie.
 Art. 6
 Plateforme de coordination
@@ -104,13 +106,15 @@ Entrée en vigueur
 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
 
 RSG
+J 4 11
 
 Intitulé
 
 L sur l’aide aux personnes sans
 abri
-Modification : néant
-J 4 11
+Modifications :
+1. n. : (d. : 3/2 >> 3/3) 3/2, 3/5;
+a. : 3/4 (d. : 3/3 >> 3/4), 4/3
 
 Date
 d'adoption
@@ -121,5 +125,9 @@ vigueur
 03.09.2021
 
 06.11.2021
+
+27.01.2023
+
+25.03.2023
 
 Source SILGENEVE PUBLIC, 2
