@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 3 05"
 title: "Loi d’application de la loi fédérale sur l’assurance-maladie"
 lang: "fr"
-version: "2021-04-01"
-source: "https://www.lexfind.ch/tolv/218683/fr"
+version: "2023-03-25"
+source: "https://www.lexfind.ch/tolv/229642/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31701"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 3 05: Loi d’application de la loi fédérale sur l’assurance-maladie 
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er avril 2021
+Dernières modifications au 25 mars 2023
 
 Loi d’application de la loi fédérale
 sur l’assurance-maladie
@@ -133,7 +133,7 @@ Surveillance et statistique
 Art. 9
 Communication des comptes
 1 En vue de la réduction des primes selon les articles 65 et suivants LAMal, les assureurs communiquent au
-service de l'assurance-maladie les données statistiques concernant leurs effectifs dans le canton. (15)
+service de l'assurance-maladie les données statistiques concernant leurs effectifs dans le canton.(15)
 2 Chaque assureur doit en outre communiquer au service de l’assurance-maladie son compte d’exploitation et
 son bilan, sur les formules prescrites par le règlement, et lui remettre le rapport de l’organe de révision.
 3 A la demande du service de l’assurance-maladie, les assureurs sont tenus de fournir tous autres
@@ -151,7 +151,6 @@ Art. 10A(27) Non-paiement des primes et des participations aux coûts
 1 Le service de l’assurance-maladie est compétent pour la prise en charge du contentieux des assurés
 insolvables prévu par l’article 64a, alinéa 4, LAMal.
 2 Les assureurs lui annoncent :
-
 Source SILGENEVE PUBLIC, 2
 
 rsGE J 3 05: Loi d’application de la loi fédérale sur l’assurance-maladie (LaLAMal)
@@ -264,7 +263,7 @@ e) assurer la sécurité des patients;
 f) conclure avec l'Etat un mandat de prestations;
 g) admettre, dans le cadre des prestations pour lesquelles le cofinancement de l’Etat est demandé en vertu
 de la planification hospitalière cantonale, au minimum 50% de patients au bénéfice de la seule assurance
-obligatoire des soins. Les modalités sont précisées dans les mandats de prestations; (37)
+obligatoire des soins. Les modalités sont précisées dans les mandats de prestations;(37)
 h) s’affilier à la communauté de référence prévue par la législation fédérale sur le dossier électronique du
 patient désignée par le canton.(37)
 Art. 16C(26) Mandats de prestations
@@ -305,7 +304,7 @@ incomplet.
 Art. 16E(26) Investissements(36)
 1 Les éventuels montants mis en réserve en vue de l'acquisition d'investissements futurs doivent apparaître
 séparément au bilan. Ils ne peuvent être utilisés par l'établissement que pour financer des équipements
-conformes au but et aux objectifs visés par le mandat de prestations. (36)
+conformes au but et aux objectifs visés par le mandat de prestations.(36)
 2 Tout investissement structurel et/ou lié à l’acquisition de grands appareils, projeté et qui est en rapport avec
 l'activité définie par les mandats de prestations, doit préalablement faire l'objet d’un rapport soumis au
 département chargé de la santé pour approbation de la prise en compte de cet investissement dans le calcul
@@ -361,7 +360,7 @@ Art. 19(15) Réduction des primes par les subsides cantonaux
 primes de l’assurance-maladie.
 2 La participation du canton à la réduction des primes est inscrite au budget de l’Etat.
 3 Le service de l’assurance-maladie est chargé du versement des subsides destinés à la réduction des primes.
-Il est également compétent pour l’échange des données avec les assureurs selon l’article 65, alinéa 2, LAMal.(27)
+Il est également compétent pour l’échange des données avec les assureurs selon l’article 65, alinéa 2, LAMal. (27)
 Art. 20
 Ayants droit
 1 Sous réserve des exceptions prévues par l’article 27, les subsides sont destinés :
@@ -370,7 +369,7 @@ b) aux assurés bénéficiaires des prestations complémentaires à l'AVS/AI ou 
 familiales accordées par le service des prestations complémentaires (ci-après : service).(25)
 2 Les assurés qui disposent d'une fortune brute ou d'un revenu annuel brut importants sont présumés n'étant
 pas de condition économique modeste, à moins qu'ils ne prouvent que leur situation justifie l'octroi de subsides.
-Le Conseil d'Etat détermine les montants considérés comme importants.(7)
+Le Conseil d'Etat détermine les montants considérés comme importants. (7)
 3 Sont également présumés ne pas être de condition économique modeste, à moins qu'ils ne prouvent que leur
 situation justifie l'octroi de subsides :
 a) les assurés majeurs dont le revenu déterminant n'atteint pas la limite fixée par le Conseil d'Etat, mais qui
@@ -509,7 +508,7 @@ fortune.
 2 Le Conseil d’Etat détermine les limites de revenu, les montants des subsides ainsi que les revenus et la fortune
 qui doivent être pris en compte pour le calcul du revenu déterminant le droit aux subsides de l’assuré domicilié
 à l’étranger. Le revenu pris en compte est corrigé en fonction de la différence du pouvoir d’achat entre la Suisse
-et le pays de résidence de l’assuré sur la base du pouvoir d’achat dans le pays de résidence.(34)
+et le pays de résidence de l’assuré sur la base du pouvoir d’achat dans le pays de résidence. (34)
 3 Le droit aux subsides naît le premier jour du mois du dépôt de la requête, sous réserve de situations
 particulières justifiant un effet rétroactif au 1er janvier de l'année en cours.
 Art. 25
@@ -627,7 +626,7 @@ l'assistance gratuite d'un conseil juridique est accordée au demandeur pour la 
 l'assurance-maladie.
 2 Les modalités d'octroi de cette assistance sont définies par le règlement.
 3 En cas de recours au sens de l’article 36 de la présente loi, l’assistance juridique gratuite est accordée au
-demandeur conformément à l’article 10 de la loi sur la procédure administrative, du 12 septembre 1985. (24)
+demandeur conformément à l’article 10 de la loi sur la procédure administrative, du 12 septembre 1985.(24)
 
 Section 3
 
@@ -694,7 +693,7 @@ Le président fixe la date et le lieu des audiences du tribunal et désigne un g
 des tribunaux.
 Art. 45
 Procédure
-1 Le tribunal est saisi par une requête adressée au greffe.(24)
+1 Le tribunal est saisi par une requête adressée au greffe. (24)
 2 Si le cas n’a pas été soumis à un organisme de conciliation prévu par convention, le président du tribunal tente
 de concilier les parties.
 3 En cas d’échec, le tribunal statue après avoir permis aux parties de s’expliquer, soit oralement, soit par un
@@ -786,12 +785,31 @@ en vigueur de la modification du 22 mars 2019 de la loi fédérale sur les prest
 l’ancien et le nouveau droit pendant la période transitoire de 3 ans. Pour effectuer le calcul selon l’ancien droit,
 les dépenses reconnues comprennent le montant forfaitaire annuel pour l’assurance obligatoire des soins, à
 concurrence du montant de la prime moyenne cantonale.(38)
-
+Modification du 27 janvier 2023 – Dérogation relative au montant des subsides pour l’année
+2023
 Source SILGENEVE PUBLIC, 12
 
 rsGE J 3 05: Loi d’application de la loi fédérale sur l’assurance-maladie (LaLAMal)
+9 En dérogation à l’article 22, alinéa 1, le montant des subsides pour l’année 2023 est de :
+
+– Groupe 1 : 320 francs par mois;
+– Groupe 2 : 270 francs par mois;
+– Groupe 3 : 220 francs par mois;
+– Groupe 4 : 180 francs par mois;
+– Groupe 5 : 150 francs par mois;
+– Groupe 6 : 110 francs par mois;
+– Groupe 7 : 80 francs par mois;
+– Groupe 8 : 50 francs par mois.(39)
+10 En dérogation à l’article 22, alinéa 2, lettre a, pour la réduction des primes de chaque enfant mineur à charge,
+le montant des subsides pour l’année 2023 des groupes 1 à 8 couvre le 80% du montant de la prime moyenne
+calculée par l’Office fédéral de la santé publique, arrondi au franc supérieur et augmenté de 10 francs.(39)
+11 En dérogation à l’article 22, alinéa 3, lettre a, pour les jeunes assurés majeurs visés par l’article 20, alinéa 3,
+lettre b, le montant des subsides pour l’année 2023 des groupes 1 à 8 couvre le 50% du montant de la prime
+moyenne calculée par l’Office fédéral de la santé publique, arrondi au franc supérieur et augmenté de
+15 francs.(39)
 
 RSG
+J 3 05
 
 Intitulé
 
@@ -833,23 +851,6 @@ n.t. : 20/3, 23/6, 23/7, 37/c
 21. n.t. : 40/1a, 46/1
 22. a. : 3/2b
 23. a. : 40/2 phr. 2
-24. n.t. : 36, 38/3, 40/1a, 45/1
-25. n. : (d. : 22/7 >> 22/8) 22/7;
-n.t. : 20/1b, 22/6, 23A
-26. n. : chap. IVA, 16A, 16B, 16C, 16D, 16E,
-16F, 16G, 16H, 51/5, 51/6
-27. n. : 10A, 19/3, 33/3, 51/7;
-n.t. : section 5 du chap. III, 10, 11, 31;
-a. : 23A/5
-28. n. : 40/1s, 40/1t, 40/1u; n.t. : 39/1
-29. n.t. : 21/2
-30. n. : 22/9; n.t. : 22/6
-31. n.t. : 39/1
-32. n.t. : 21, 22
-33. n.t. : rectification selon 7C/1, B 2 05
-(25/2)
-34. n.t. : 21, 22, 24A/2
-J 3 05
 
 Date
 d'adoption
@@ -917,13 +918,41 @@ vigueur
 19.03.2010
 07.05.2010
 02.07.2010
-26.09.2010
-11.02.2011
 
 01.01.2010
 18.05.2010
 06.07.2010
 31.08.2010
+Source SILGENEVE PUBLIC, 13
+
+rsGE J 3 05: Loi d’application de la loi fédérale sur l’assurance-maladie (LaLAMal)
+24. n.t. : 36, 38/3, 40/1a, 45/1
+25. n. : (d. : 22/7 >> 22/8) 22/7;
+n.t. : 20/1b, 22/6, 23A
+26. n. : chap. IVA, 16A, 16B, 16C, 16D, 16E,
+16F, 16G, 16H, 51/5, 51/6
+27. n. : 10A, 19/3, 33/3, 51/7;
+n.t. : section 5 du chap. III, 10, 11, 31;
+a. : 23A/5
+28. n. : 40/1s, 40/1t, 40/1u; n.t. : 39/1
+29. n.t. : 21/2
+30. n. : 22/9; n.t. : 22/6
+31. n.t. : 39/1
+32. n.t. : 21, 22
+33. n.t. : rectification selon 7C/1, B 2 05
+(25/2)
+34. n.t. : 21, 22, 24A/2
+35. n.t. : 27/b
+36. n.t. : 16C/2 phr. 2, 16C/3c, 16C/3e, 16E
+(note);
+a. : 16E/1 (d. : 16E/2-3 >> 16E/1-2)
+37. n. : 16B/5g, 16B/5h; n.t. : 16B/2, 16F/2
+38. n. : 51/8; n.t. : 22/7, 23A/1; a. : 23A/5
+39. n. : 51/9, 51/10, 51/11
+
+26.09.2010
+11.02.2011
+
 01.01.2011
 01.11.2012
 
@@ -950,28 +979,19 @@ vigueur
 04.09.2018
 
 19.05.2019
-
-01.01.2020
-Source SILGENEVE PUBLIC, 13
-
-rsGE J 3 05: Loi d’application de la loi fédérale sur l’assurance-maladie (LaLAMal)
-35. n.t. : 27/b
-36. n.t. : 16C/2 phr. 2, 16C/3c, 16C/3e, 16E
-(note);
-a. : 16E/1 (d. : 16E/2-3 >> 16E/1-2)
-37. n. : 16B/5g, 16B/5h; n.t. : 16B/2, 16F/2
-38. n. : 51/8; n.t. : 22/7, 23A/1; a. : 23A/5
-
 13.03.2020
 28.08.2020
 
+01.01.2020
 18.07.2020
 31.10.2020
 
 28.08.2020
 29.01.2021
+27.01.2023
 
 31.10.2020
 01.04.2021
+25.03.2023
 
 Source SILGENEVE PUBLIC, 14
