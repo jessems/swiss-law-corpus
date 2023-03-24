@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "B 6 08"
 title: "Loi sur le renforcement de la péréquation financière intercommunale et le développement de l'intercommunalité"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/218262/fr"
+version: "2023-03-25"
+source: "https://www.lexfind.ch/tolv/229640/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31830"
 format: "pdf"
 ---
 
-rsGE B 6 08: Loi sur le renforcement de la péréquation financière intercommunale ...
+rsGE B 6 08: Loi sur le renforcement de la péréquation financière intercommunale et le ...
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2020
+Dernières modifications au 25 mars 2023
 
 Loi sur le renforcement de la
 péréquation financière
@@ -39,7 +39,8 @@ Buts
 La présente loi a pour buts :
 a) de renforcer les ressources des communes à faible capacité financière;
 b) d’encourager le développement de l’intercommunalité;
-c) d’encourager le développement des politiques publiques dans le domaine de la petite enfance.
+c) d’encourager le développement des politiques publiques dans le domaine de la petite enfance;
+d) de participer au financement de l’accueil d’urgence des personnes sans abri. (6)
 Art. 2
 Moyens
 Pour atteindre les buts définis à l’article 1, la présente loi a pour objets :
@@ -50,7 +51,8 @@ faible potentiel de ressources,
 3° d’une contribution destinée à la prise en charge des intérêts des dettes contractées par les communes
 à faible indice de capacité financière pour leurs équipements publics,
 4° d’une contribution destinée au financement partiel des frais de fonctionnement des structures d’accueil
-à plein temps pour la petite enfance et des places d’accueil familial de jour (2);
+à plein temps pour la petite enfance et des places d’accueil familial de jour (2),
+5° d’une contribution destinée au financement de l’accueil d’urgence des personnes sans abri; (6)
 b) d’instaurer un Fonds intercommunal participant, au moyen de contribution des communes, au financement
 de certains investissements et dépenses de fonctionnement relatifs à des prestations de caractère
 intercommunal assumées par une entité intercommunale, des prestations assumées par une seule
@@ -69,10 +71,10 @@ commune en vertu des articles 293 et suivants de la loi générale sur les contr
 9 novembre 1887, tel qu’approuvé par arrêté du Conseil d’Etat;
 b) valeur du centime : le montant des recettes fiscales pour une commune durant une année fiscale donnée,
 tel que produit par les centimes additionnels sur l’impôt cantonal concerné, divisé par le taux des centimes
-additionnels applicable; les ajustements intervenus durant l’année fiscale en cause mais liés à des années
 Source SILGENEVE PUBLIC, 1
 
-rsGE B 6 08: Loi sur le renforcement de la péréquation financière intercommunale ...
+rsGE B 6 08: Loi sur le renforcement de la péréquation financière intercommunale et le ...
+additionnels applicable; les ajustements intervenus durant l’année fiscale en cause mais liés à des années
 fiscales précédentes sont également pris en considération pour le calcul du montant des recettes,
 indépendamment du taux des centimes additionnels applicable lors des années fiscales précédentes;
 c) centimes moyens pondérés : la somme des montants des recettes fiscales au titre des centimes
@@ -104,8 +106,8 @@ Principes
 Art. 5
 Contribution des communes à fort potentiel de ressources
 1 Les communes à fort potentiel de ressources, apprécié en regard de la moyenne des communes, versent aux
-communes à faible potentiel de ressources une allocation dont le montant total équivaut à 2% de la somme des
-potentiels de ressources de chacune des communes.(4)
+communes à faible potentiel de ressources une allocation dont le montant total équivaut à 3,5% de la somme
+des potentiels de ressources de chacune des communes.(6)
 2 Dans ce cadre, la contribution à charge de chaque commune à fort potentiel de ressources est calculée pour
 chaque année en fonction de l’indice de ressources par habitant, par une formule mathématique exponentielle
 basée sur l’écart dudit indice par rapport à l’indice moyen pondéré de ressources par habitant de l’ensemble
@@ -145,7 +147,8 @@ la commune.
 précédentes.
 Source SILGENEVE PUBLIC, 2
 
-rsGE B 6 08: Loi sur le renforcement de la péréquation financière intercommunale ...
+rsGE B 6 08: Loi sur le renforcement de la péréquation financière intercommunale et le ...
+
 Art. 8
 Potentiel de ressources par habitant
 Le potentiel de ressources par habitant correspond au potentiel de ressources de chaque commune divisé par
@@ -194,9 +197,9 @@ Principe
 1 Il est attribué à la Ville de Genève une contribution, dite de « ville-centre », à charge des autres communes.
 2 Cette contribution est versée au titre des recettes générales de la Ville de Genève, sans affectation à un usage
 déterminé.
-Art. 13(4) Taux de la contribution des autres communes
-La contribution à charge de chaque commune au sens de l’article 12 est calculée en multipliant par 0,6 la valeur
-du centime de la commune concernée.
+Art. 13(6) Taux de la contribution des autres communes
+La contribution à charge de chaque commune au sens de l’article 12 est calculée en multipliant par 0,75 la
+valeur du centime de la commune concernée.
 
 Chapitre III
 
@@ -216,11 +219,11 @@ b) le barème déterminant l’étendue de la prise en charge.
 Art. 16
 Montant de la contribution des communes
 La contribution de chaque commune est calculée en multipliant :
-a) la valeur de centime de chaque commune, au titre des centimes additionnels sur l’impôt cantonal sur le
-revenu et la fortune des personnes physiques et des centimes additionnels sur l’impôt cantonal sur le
 Source SILGENEVE PUBLIC, 3
 
-rsGE B 6 08: Loi sur le renforcement de la péréquation financière intercommunale ...
+rsGE B 6 08: Loi sur le renforcement de la péréquation financière intercommunale et le ...
+a) la valeur de centime de chaque commune, au titre des centimes additionnels sur l’impôt cantonal sur le
+revenu et la fortune des personnes physiques et des centimes additionnels sur l’impôt cantonal sur le
 bénéfice net et le capital des personnes morales (compte tenu également des attributions à la commune
 concernée en provenance du fonds de péréquation intercommunale institué par l’article 295 de la loi
 générale sur les contributions publiques, du 9 novembre 1887);
@@ -232,7 +235,8 @@ Chapitre IV
 
 Financement partiel des frais de fonctionnement des structures
 d’accueil à plein temps pour la petite enfance et des places d’accueil
-familial de jour(2)
+familial de jour
+(2)
 
 Art. 17
 Principe
@@ -248,9 +252,12 @@ b) réservées aux enfants de 0 à 4 ans, dans le cadre de structures d’accuei
 au moins 225 jours par an à raison de 9 heures par jour, et
 c) au bénéfice d’autorisations d’exploiter en force et effectivement exploitées, les places occupées à temps
 partiel étant prises en considération en fractions correspondantes de places à plein temps.
-2 Les financements privés, autres que les contributions des parents, alloués aux structures d’accueil sont portés
+2 Les places d’accueil ouvertes ou subventionnées sur une fraction de l’année ne sont prises en considération
+que pro rata temporis, en fonction du nombre de mois d’ouverture. Les périodes de congés usuelles sont
+réservées.(6)
+3 Les financements privés, autres que les contributions des parents, alloués aux structures d’accueil sont portés
 en déduction par réduction proportionnelle du nombre de places d’accueil effectivement à charge de la
-commune concernée.
+commune concernée.(6)
 Art. 19
 Montant de la contribution des communes
 La contribution de chaque commune est calculée en multipliant :
@@ -270,6 +277,47 @@ de la petite enfance, aux fins d’étendre le financement partiel selon les art
 2 Seules peuvent être prises en considération les places d’accueil familial exploitées en conformité à la loi sur
 l’accueil préscolaire, du 12 septembre 2019.(5)
 
+Chapitre IVA
+
+(6)
+
+Financement de l’accueil d’urgence des personnes sans abri
+
+Art. 20A(6) Principes
+1 Une contribution spécifique est prélevée auprès de l’ensemble des communes pour financer les prestations
+incombant aux communes en vertu de l’article 3 de la loi sur l’aide aux personnes sans abri, du 3 septembre
+2021.
+2 Chaque commune qui assume de telles prestations perçoit une indemnité forfaitaire (forfait) en fonction du
+nombre de places d’accueil d’urgence dont elle a assumé le financement.
+
+Source SILGENEVE PUBLIC, 4
+
+rsGE B 6 08: Loi sur le renforcement de la péréquation financière intercommunale et le ...
+3 Le montant du forfait par place est déterminé chaque année par l’Association des communes genevoises, en
+
+considération du coût réel moyen par place.
+Art. 20B(6) Prestations d’aide prises en considération
+1 Donnent droit aux forfaits les places d’accueil et l’appui social d’urgence, au sens de l’article 3, alinéa 1, lettres
+a et b, de la loi sur l’aide aux personnes sans abri, du 3 septembre 2021, gérés par les communes elles-mêmes
+ou par des tiers au bénéfice d’un subventionnement communal.
+2 Les forfaits sont alloués pro rata temporis pour les places ouvertes ou subventionnées sur une période
+restreinte, respectivement en proportion du coût moyen par place lorsque le subventionnement ne couvre
+qu’une partie des coûts d’exploitation.
+3 Les communes annoncent à l’Association des communes genevoises, au plus tard le 30 avril de l’année
+précédente, le nombre de places d’accueil dont elles prévoient d’assumer le financement et les coûts y relatifs.
+Elles communiquent les chiffres définitifs, avec le détail des coûts (après imputation des participations
+cantonales éventuelles), au plus tard le 30 avril de l’année suivant l’exercice concerné.
+Art. 20C(6) Montant de la contribution des communes
+La contribution de chaque commune est calculée en multipliant :
+a) la valeur de centime de chaque commune, au titre des centimes additionnels sur l’impôt cantonal sur le
+revenu et la fortune des personnes physiques et des centimes additionnels sur l’impôt cantonal sur le
+bénéfice net et le capital des personnes morales (compte tenu également des attributions à la commune
+concernée en provenance du fonds de péréquation intercommunale institué par l’article 295 de la loi
+générale sur les contributions publiques, du 9 novembre 1887);
+par
+b) le quotient obtenu en divisant le montant total annuel des forfaits selon l’article 20A, alinéa 2, par la somme
+des valeurs de centime de toutes les communes.
+
 Chapitre V
 
 Dispositions communes aux contributions péréquatives
@@ -288,12 +336,14 @@ b) la valeur du centime;
 c) l’indice de capacité financière.
 2 La situation de chaque commune au 31 décembre de la deuxième année précédant l’année pour laquelle est
 due la contribution ou l’allocation est déterminante en ce qui concerne :
-Source SILGENEVE PUBLIC, 4
-
-rsGE B 6 08: Loi sur le renforcement de la péréquation financière intercommunale ...
 a) l’état de la population;
 b) les intérêts des dettes et la valeur du patrimoine administratif;
 c) le nombre de places d’accueil dans les structures d’accueil pour la petite enfance.
+3 Pour le financement de l’accueil d’urgence des personnes sans abri, sont déterminants pour le calcul des
+contributions et forfaits le nombre de places d’accueil exploitées et les coûts desdites places et des prestations
+sociales y relatives durant l’année pour laquelle les forfaits doivent être versés, sous déduction des
+participations cantonales au sens de l’article 3, alinéa 4, de la loi sur l’aide aux personnes sans abri, du 3
+septembre 2021.(6)
 Art. 23
 Autorité d’exécution
 1 Le département compétent pour l’application des articles 299 et 300 de la loi générale sur les contributions
@@ -304,8 +354,14 @@ Art. 24
 Procédure de calcul des contributions et allocations
 Le Conseil d’Etat règle la procédure applicable au calcul des contributions et allocations.
 Art. 25
+
 Procédure d’opposition
-1 Les communes peuvent former opposition auprès du Conseil d’Etat contre les montants définitifs des
+Source SILGENEVE PUBLIC, 5
+
+rsGE B 6 08: Loi sur le renforcement de la péréquation financière intercommunale et le ...
+1 Les
+
+communes peuvent former opposition auprès du Conseil d’Etat contre les montants définitifs des
 contributions et allocations calculés par le département, dans les 30 jours suivant leur notification.
 2 A l’issue du délai d’opposition, le Conseil d’Etat approuve par arrêté les contributions et allocations calculées
 par le département. Le Conseil d’Etat tranche simultanément les oppositions éventuelles des communes.
@@ -314,7 +370,11 @@ Prélèvement des contributions et paiement des allocations
 1 Les contributions sont versées et les allocations payées par le département dans le cadre du versement des
 acomptes relatifs aux centimes additionnels aux communes selon l’article 300, alinéa 2, de la loi générale sur
 les contributions publiques, du 9 novembre 1887.
-2 L’Etat ne prélève aucun émolument.
+2 Les contributions et forfaits liés aux prestations d’accueil d’urgence des personnes sans abri sont calculés et
+versés provisoirement durant l’année où ces prestations sont dispensées. L’année suivante, un ajustement est
+effectué dans les contributions votées par l’Association des communes genevoises, sur la base des données
+définitives communiquées par les communes avec, cas échéant, une adaptation du montant du forfait. (6)
+3 L’Etat ne prélève aucun émolument.(6)
 
 Titre III
 
@@ -359,14 +419,10 @@ Art. 30
 Montant
 1 Chaque commune verse au Fonds intercommunal une contribution annuelle.
 2 Le montant des contributions des communes est calculé de manière à ce que le Fonds intercommunal
-encaisse annuellement un montant total de contributions de 23 millions de francs, réduit toutefois du montant
+encaisse annuellement un montant total de contributions de 30 millions de francs, réduit toutefois du montant
 total des contributions des communes pour le financement de la prise en charge des intérêts selon le chapitre
-III du titre II de la présente loi.
-Source SILGENEVE PUBLIC, 5
-
-rsGE B 6 08: Loi sur le renforcement de la péréquation financière intercommunale ...
+III du titre II de la présente loi.(6)
 3 A cet effet, la contribution de chaque commune est calculée en multipliant :
-
 a) la valeur de centime de chaque commune, au titre des centimes additionnels sur l’impôt cantonal sur le
 revenu et la fortune des personnes physiques et des centimes additionnels sur l’impôt cantonal sur le
 bénéfice net et le capital des personnes morales (compte tenu également des attributions à la commune
@@ -374,8 +430,11 @@ concernée en provenance du fonds de péréquation intercommunale institué par 
 générale sur les contributions publiques, du 9 novembre 1887);
 par
 b) le quotient obtenu en divisant, par la somme des valeurs de centime de toutes les communes, le montant
-de 23 millions de francs réduit de la somme des contributions des communes pour le financement de la
-prise en charge des intérêts selon le chapitre III du titre II de la présente loi.
+de 30 millions de francs réduit de la somme des contributions des communes pour le financement de la
+prise en charge des intérêts selon le chapitre III du titre II de la présente loi. (6)
+Source SILGENEVE PUBLIC, 6
+
+rsGE B 6 08: Loi sur le renforcement de la péréquation financière intercommunale et le ...
 Art. 31
 Procédure
 Le calcul et le prélèvement des contributions des communes sont exécutés par le département, sous réserve
@@ -387,7 +446,7 @@ Dispositions finales et transitoires
 
 Art. 32
 Recours à la chambre administrative de la Cour de justice(1)
-Dans la mesure où un recours est recevable auprès de la chambre administrative de la Cour de justice(1) contre
+Dans la mesure où un recours est recevable auprès de la chambre administrative de la Cour de justice (1) contre
 une décision adoptée en application de la présente loi, il n’a en aucun cas effet suspensif.
 Art. 33
 Clause d’évaluation
@@ -403,7 +462,7 @@ Clause abrogatoire
 Art. 35
 Entrée en vigueur
 1 Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi, de manière à ce que l’ensemble des mécanismes
-de contributions et allocations ainsi que le Fonds intercommunal soient opérationnels le 1 er janvier 2010.
+de contributions et allocations ainsi que le Fonds intercommunal soient opérationnels le 1er janvier 2010.
 2 Les contributions et allocations prévues applicables à compter du 1 er janvier 2010 sont calculées sur la base
 des données relatives à l’exercice 2008, conformément à l’article 22.
 Art. 36
@@ -417,23 +476,44 @@ est de 1,5%. Le facteur de multiplication déterminant le taux des contributions
 de la Ville de Genève, au sens de l’article 13, est de 0,5. Les pourcentages, respectivement facteurs de
 multiplication introduits par la modification du 22 septembre 2017 sont pleinement applicables dès l’année
 suivante.(4)
+Modifications du 27 janvier 2023
+3 Pour 2023, aux fins du financement de l’accueil des personnes sans abri, le délai d’annonce à charge des
+communes au sens de l’article 20B, alinéa 3, première phrase, est de 3 mois à compter de l’entrée en vigueur
+de la modification du 27 janvier 2023.(6)
+4 En 2023, le pourcentage déterminant le calcul de la contribution des communes à fort potentiel de ressources,
+selon l’article 5, alinéa 1, est de 2,5%. Le facteur de multiplication déterminant le taux des contributions des
+autres communes en faveur de la Ville de Genève, au sens de l’article 13, est de 0,65. En 2024, le pourcentage
+est porté à 3% et le facteur de multiplication à 0,7. Le pourcentage et le facteur de multiplication introduits par
+la modification du 27 janvier 2023 sont pleinement applicables dès 2025.(6)
+5 L’année de l’entrée en vigueur de la modification du 27 janvier 2023, les montants versés et perçus par chaque
+commune sont calculés pour une année complète, quelle que soit la date d’entrée en vigueur de ladite
+modification.(6)
+6 Les notifications et communications prévues aux articles 11 et 12 du règlement d’application de la présente
+loi, du 18 novembre 2009, sont effectuées dans les meilleurs délais après l’entrée en vigueur de la modification
+du 27 janvier 2023.(6)
+7 Les versements mensuels prévus à l’article 13 du règlement d’application de la présente loi, du 18 novembre
+2009, sont adaptés, dès l’entrée en vigueur de la modification du 27 janvier 2023, de manière à couvrir sur les
+mois restants de l’exercice budgétaire la totalité des sommes dues ou à percevoir par chaque commune. (6)
+8 Les charges communales liées à l’entrée en vigueur de la modification du 27 janvier 2023 ne nécessitent pas
+de crédit budgétaire supplémentaire et seront portées aux comptes de l’exercice. (6)
 
-Annexe n° 1 :(4) formule de calcul de la contribution des communes à fort potentiel de
+Source SILGENEVE PUBLIC, 7
+
+rsGE B 6 08: Loi sur le renforcement de la péréquation financière intercommunale et le ...
+
+Annexe n° 1 : formule de calcul de la contribution des communes à fort potentiel de
 ressources (voir article 10)
+(6)
+
 La contribution d’une commune dont l’indice de ressource par habitant est supérieur à 100 est égale à :
-(IRHc.contr - 100)1+ Pcontr x Habc.contr x 2% x SPRC
+(IRHc.contr – 100)1 + Pcontr x Habc.contr x 3,5% x SPRC
 divisé par :
 N
-
 ∑
-
-[ (IRHc.contr - 100)1+ Pcontr x Habc.contr ]
-
 Ncontr = 1
 
-Source SILGENEVE PUBLIC, 6
+[(IRHc.contr – 100)1 + Pcontr x Habc.contr]
 
-rsGE B 6 08: Loi sur le renforcement de la péréquation financière intercommunale ...
 étant entendu que :
 a) définitions des paramètres :
 SPRC =
@@ -449,36 +529,34 @@ Nombre de communes dont l’indice de ressources par habitant est supérieur à 
 Pcontr =
 Paramètre déterminant la progressivité exponentielle du barème
 b) valeur Pcontr :
-Pour un taux de progression Pcontr donné, la valeur maximale de l’indice de ressources IRH c.contr sera
-égale à la division de :
+Pour un taux de progression Pcontr donné, la valeur maximale de l’indice de ressources IRHc.contr sera égale
+à la division de :
 N
-
 ∑
-
-[ (IRHc.contr - 100)1+ Pcontr x Habc.contr ]
-
 Ncontr = 1
 
+[(IRHc.contr – 100)1 + Pcontr x Habc.contr]
+
 par :
-Hab x (1+ Pcontr) x 2% x 100
+Hab x (1 + Pcontr) x 3,5% x 100
 le tout élevé à la puissance :
 1 / Pcontr
 le tout diminué de 100.
 Pour que cette condition soit dûment remplie, il faut ensuite rechercher la valeur de P contr pour laquelle
 IRHc.contr max = IRHc.contr de la commune ayant l’indice de ressources par habitant le plus élevé
 
-Annexe n° 2 :(4) formule de calcul de l’allocation aux communes à faible potentiel de
+Annexe n° 2 : formule de calcul de l’allocation aux communes à faible potentiel de
 ressources (voir article 11)
+(6)
+
 L’allocation à une commune dont l’indice de ressource par habitant est inférieur à 100 est égale à :
-(100 - IRHc.bénéf)1+ Pbénéf x Habc.bénéf x 2% x SPRC
+(100 – IRHc.bénéf)1 + Pbénéf x Habc.bénéf x 3,5% x SPRC
 divisé par :
 M
-
 ∑
-
-[ (100 - IRHc.bénéf)1+ Pbénéf x Habc.bénéf ]
-
 Mbénéf = 1
+
+[(100 – IRHc.bénéf)1 + Pbénéf x Habc.bénéf]
 
 étant entendu que :
 a) définitions des paramètres :
@@ -486,36 +564,33 @@ SPRC =
 Somme des potentiels de ressources de toutes les communes
 Hab =
 Nombre d’habitants de toutes les communes
+Source SILGENEVE PUBLIC, 8
+
+rsGE B 6 08: Loi sur le renforcement de la péréquation financière intercommunale et le ...
 IRHc.bénéf =
-Indice de ressources par habitant d’une commune dont ledit indice est inférieur à 100
 Habc.bénéf =
-Nombre d’habitants d’une commune dont l’indice de ressources est inférieur à 100
 Mbénéf =
-Nombre de communes dont l’indice de ressources est inférieur à 100
 Pbénéf =
+
+Indice de ressources par habitant d’une commune dont ledit indice est inférieur à 100
+Nombre d’habitants d’une commune dont l’indice de ressources est inférieur à 100
+Nombre de communes dont l’indice de ressources par habitant est inférieur à 100
 Paramètre déterminant la progressivité exponentielle du barème
+
 b) valeur Pbénéf :
-Pour un taux de progression Pbénéf donné, la valeur minimale de l’indice de ressources IRH c.bénéf sera
-égale à la division de :
+Pour un taux de progression Pbénéf donné, la valeur minimale de l’indice de ressources IRHc.bénéf sera égale
+à la division de :
 M
-
 ∑
-
-[ (100 - IRHc.bénéf)1+ Pbénéf x Habc.bénéf ]
-
+[(100 – IRHc.bénéf)1 + Pbénéf x Habc.bénéf]
 Mbénéf = 1
-
 par :
-Hab x (1+ Pbénéf) x 2% x 100
+Hab x (1 + Pbénéf) x 3,5% x 100
 le tout élevé à la puissance :
 1 / Pbénéf
 le tout venant diminuer le montant de 100.
-Source SILGENEVE PUBLIC, 7
-
-rsGE B 6 08: Loi sur le renforcement de la péréquation financière intercommunale ...
-Pour que cette condition soit dûment remplie, il faut ensuite rechercher la valeur de P bénéf pour laquelle
+Pour que cette condition soit dûment remplie, il faut ensuite rechercher la valeur de Pbénéf pour laquelle
 IRHc.bénéf min = IRHc.bénéf de la commune ayant l’indice de ressources par habitant le plus faible
-
 RSG
 B 6 08
 
@@ -529,11 +604,19 @@ l'intercommunalité
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05
 (32 (note), 32)
-2. n.t. : rectification selon 7C/1, B 2 05 (2/a 4°,
-chap. IV du titre II, 20 (note), 20/1, 20/2)
+2. n.t. : rectification selon 7C/1, B 2 05
+(2/a 4°, chap. IV du titre II, 20 (note),
+20/1, 20/2)
 3. n. : 27/1c
-4. n. : 36/2; n.t. : 5/1, 13, annexe 1, annexe 2
+4. n. : 36/2; n.t. : 5/1, 13, annexe 1, annexe
+2
 5. n.t. : 20/2
+6. n. : 1/d, 2/a 5°, (d. : 18/2 >> 18/3) 18/2,
+chap. IVA du titre II, 20A, 20B, 20C, 22/3,
+(d. : 26/2 >> 26/3) 26/2, 36/3, 36/4, 36/5,
+36/6, 36/7, 36/8;
+n.t. : 5/1, 13, 30/2, 30/3, annexe 1,
+annexe 2
 
 Date
 d'adoption
@@ -555,10 +638,14 @@ vigueur
 
 23.09.2016
 22.09.2017
-12.09.2019
 
 19.11.2016
 31.12.2017
-01.01.2020
 
-Source SILGENEVE PUBLIC, 8
+12.09.2019
+27.01.2023
+
+01.01.2020
+25.03.2023
+
+Source SILGENEVE PUBLIC, 9
