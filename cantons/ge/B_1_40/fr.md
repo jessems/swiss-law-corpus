@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 40"
 title: "Loi sur la médiation administrative"
 lang: "fr"
-version: "2020-10-17"
-source: "https://www.lexfind.ch/tolv/218201/fr"
+version: "2023-03-25"
+source: "https://www.lexfind.ch/tolv/229639/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31987"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE B 1 40: Loi sur la médiation administrative(1) (LMéd-GE)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 17 octobre 2020
+Dernières modifications au 25 mars 2023
 
 Loi sur la médiation
 administrative
@@ -78,7 +78,7 @@ République et canton de Genève, du 13 septembre 1985, sont applicables.
 Source SILGENEVE PUBLIC, 1
 
 rsGE B 1 40: Loi sur la médiation administrative(1) (LMéd-GE)
-3 Le médiateur et son suppléant entrent en fonction le 1er décembre de l’année du renouvellement du Grand
+3 Le médiateur et son suppléant entrent en fonction le 1 er décembre de l’année du renouvellement du Grand
 
 Conseil.(1)
 4 En cas de vacance, une élection complémentaire est organisée dans les plus brefs délais pour la fin de la
@@ -119,7 +119,7 @@ Statut
 2 Le bureau est rattaché administrativement à la chancellerie d’Etat qui lui attribue un budget de
 fonctionnement.(2)
 3 Le Conseil d’Etat fixe la rémunération du médiateur et de son suppléant.
-4 Le médiateur est soumis au statut de la fonction publique.(1)
+4 Le médiateur est soumis au statut de la fonction publique. (1)
 5 Le médiateur a la compétence d’engager le personnel du bureau, lequel est soumis au statut de la fonction
 publique.(1)
 Art. 10
@@ -224,6 +224,12 @@ Dispositions finales et transitoires
 Art. 20
 Entrée en vigueur
 La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuille d'avis officielle.
+Art. 21(3)
+
+Dispositions transitoires
+Modification du 27 janvier 2023
+Les mandats des personnes nommées à partir du 1 er décembre 2018 sont prolongés jusqu’au 30 novembre
+2024.
 
 RSG
 
@@ -235,6 +241,7 @@ Modifications :
 9/5, 11/1;
 a. : 21
 2. n.t. : 9/2
+3. n. : 21
 
 Date
 d'adoption
@@ -251,7 +258,9 @@ vigueur
 30.06.2018
 
 21.11.2019
+27.01.2023
 
 17.10.2020
+25.03.2023
 
 Source SILGENEVE PUBLIC, 4
