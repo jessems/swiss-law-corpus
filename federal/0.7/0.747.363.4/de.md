@@ -4,8 +4,8 @@ sr: "0.747.363.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1635_1635_1635"
 title: "Internationales Übereinkommen von 1989 über Bergung vom 28. April 1989"
 lang: "de"
-version: "2020-05-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1635_1635_1635/20200527/de/xml/fedlex-data-admin-ch-eli-cc-1996-1635_1635_1635-20200527-de-xml-2.xml"
+version: "2023-03-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1635_1635_1635/20230327/de/xml/fedlex-data-admin-ch-eli-cc-1996-1635_1635_1635-20230327-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Internationales Übereinkommen <br>von 1989 über Bergung
 
 Abgeschlossen in London am 28. April 1989 <br>Von der Bundesversammlung genehmigt am 28. September 1992[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 12. März 1993 <br>Inkrafttreten für die Schweiz am 14. Juli 1996
 
-(Stand am 27. Mai 2020)
+(Stand am 27. März 2023)
 
 Die Vertragsstaaten dieses Übereinkommens –
 
@@ -307,7 +307,7 @@ Geschehen zu London am 28. April 1989.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 27. Mai 2020
+Geltungsbereich am 27. März 2023
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -316,11 +316,12 @@ Geltungsbereich am 27. Mai 2020
 | Algerien | 26. März | 2012 B | 26. März | 2013 |
 | Aserbaidschan | 12. Juni | 2006 B | 12. Juni | 2007 |
 | Australien* | 8. Januar | 1997 B | 8. Januar | 1998 |
+| Barbados | 8. März | 2023 B | 8. März | 2024 |
 | Belgien | 30. Juni | 2004 B | 30. Juni | 2005 |
 | Brasilien | 29. Juli | 2009 B | 29. Juli | 2010 |
 | Bulgarien* | 14. März | 2005 B | 14. März | 2006 |
 | China* | 30. März | 1994 B | 14. Juli | 1996 |
-| [tab]Hongkong* <sup>a</sup> | 5. Juni | 1997 | 1. Juli | 1997 |
+| Hongkong* <sup>a</sup> | 5. Juni | 1997 | 1. Juli | 1997 |
 | Dänemark | 30. Mai | 1995 | 14. Juli | 1996 |
 | Deutschland* | 8. Oktober | 2001 | 8. Oktober | 2002 |
 | Dominica | 31. August | 2001 B | 31. August | 2002 |
@@ -335,6 +336,7 @@ Geltungsbereich am 27. Mai 2020
 | Guinea | 2. Oktober | 2002 B | 2. Oktober | 2003 |
 | Guyana | 10. Dezember | 1997 B | 10. Dezember | 1998 |
 | Indien | 18. Oktober | 1995 B | 18. Oktober | 1996 |
+| Irak | 1. März | 2023 B | 1. März | 2024 |
 | Iran* | 1. August | 1994 B | 14. Juli | 1996 |
 | Irland* | 6. Januar | 1995 | 14. Juli | 1996 |
 | Island | 21. März | 2002 B | 21. März | 2003 |
@@ -358,7 +360,7 @@ Geltungsbereich am 27. Mai 2020
 | Mongolei | 2. September | 2015 B | 2. September | 2016 |
 | Montenegro | 19. April | 2012 B | 19. April | 2013 |
 | Neuseeland* | 16. Oktober | 2002 B | 16. Oktober | 2003 |
-| [tab]Tokelau | 16. Oktober | 2002 B | 16. Oktober | 2003 |
+| Tokelau | 16. Oktober | 2002 B | 16. Oktober | 2003 |
 | Niederlande* <sup>b</sup> | 10. Dezember | 1997 | 10. Dezember | 1998 |
 | Karibische Gebiete (Bonaire,<br> Sint Eustatius und Saba) | 10. Oktober | 2010 | 1. Oktober | 2010 |
 | Nigeria | 11. Oktober | 1990 | 14. Juli | 1996 |
@@ -369,10 +371,12 @@ Geltungsbereich am 27. Mai 2020
 | Polen | 16. Dezember | 2005 | 16. Dezember | 2006 |
 | Rumänien | 18. Mai | 2001 B | 18. Mai | 2002 |
 | Russland* | 25. Mai | 1999 | 25. Mai | 2000 |
+| San Marino | 19. April | 2021 B | 19. April | 2022 |
 | Saudi-Arabien* | 16. Dezember | 1991 B | 14. Juli | 1996 |
 | Schweden* | 19. Dezember | 1995 | 19. Dezember | 1996 |
 | Schweiz | 12. März | 1993 | 14. Juli | 1996 |
 | Sierra Leone | 26. Juli | 2001 B | 26. Juli | 2002 |
+| Singapur | 24. Juli | 2020 B | 24. Juli | 2021 |
 | Slowenien | 23. Dezember | 2005 B | 23. Dezember | 2006 |
 | Spanien | 27. Januar | 2005 | 27. Januar | 2006 |
 | St. Kitts und Nevis | 7. Oktober | 2004 B | 7. Oktober | 2005 |
@@ -388,7 +392,7 @@ Geltungsbereich am 27. Mai 2020
 | Vereinigtes Königreich* | 29. September | 1994 | 14. Juli | 1996 |
 | Anguilla* | 22. Juli | 1998 | 22. Juli | 1998 |
 | Britische Jungferninseln* | 22. Juli | 1998 | 22. Juli | 1998 |
-| Britisches Antarktis- Territorium* | 22. Juli | 1998 | 22. Juli | 1998 |
+| Britisches Antarktis-<br> Territorium* | 22. Juli | 1998 | 22. Juli | 1998 |
 | Britisches Territorium im <br> Indischen Ozean* | 22. Juli | 1998 | 22. Juli | 1998 |
 | Falkland-Inseln und <br> abhängige Gebiete <br> (Südgeorgien und Südliche <br> Sandwich-Inseln)* | 29. September | 1994 | 14. Juli | 1996 |
 | Guernsey | 14. September | 2001 | 14. September | 2001 |
@@ -397,9 +401,9 @@ Geltungsbereich am 27. Mai 2020
 | Kaimaninseln* | 22. Juli | 1998 | 22. Juli | 1998 |
 | Montserrat* | 29. September | 1994 | 14. Juli | 1996 |
 | Pitcairn-Inseln (Ducie, Oeno, <br> Henderson und Pitcairn)* | 22. Juli | 1998 | 22. Juli | 1998 |
-| St. Helena und Nebengebiete (Ascension und Tristan da <br> Cunha)* | 22. Juli | 1998 | 22. Juli | 1998 |
+| St. Helena und Nebengebiete <br> (Ascension und Tristan da <br> Cunha)* | 22. Juli | 1998 | 22. Juli | 1998 |
 | Turks- und Caicosinseln* | 22. Juli | 1998 | 22. Juli | 1998 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org > Publications > Catalogue & Code Listings oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org > Publications > Catalogue & Code Listings oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 | <sup>a</sup> Vom 29. Mai 1997 bis zum 30. Juni 1997 war das Übereink. auf Grund einer <br>Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem <br>1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der <br>Volksrepublik China. Auf Grund der chinesischen Erklärung vom 5. Juni 1997 ist das Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |  |
 | <sup>b</sup> Das Übereink. gilt für das Königreich in Europa. |  |  |  |  |
 

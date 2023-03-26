@@ -4,8 +4,8 @@ sr: "0.747.363.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1635_1635_1635"
 title: "Convention internationale de 1989 sur l'assistance, du 28 avril 1989"
 lang: "fr"
-version: "2020-05-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1635_1635_1635/20200527/fr/xml/fedlex-data-admin-ch-eli-cc-1996-1635_1635_1635-20200527-fr-xml-2.xml"
+version: "2023-03-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1635_1635_1635/20230327/fr/xml/fedlex-data-admin-ch-eli-cc-1996-1635_1635_1635-20230327-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 12 mars 1993
 
 Entrée en vigueur pour la Suisse le 14 juillet 1996
 
-(Etat le 27 mai 2020)
+(État le 27 mars 2023)
 
 Les États Parties à la présente Convention,
 
@@ -324,7 +324,7 @@ Fait à Londres ce vingt-huit avril mil neuf cent quatre-vingt-neuf.
 
 (Suivent les signatures)
 
-Champ d’application le 27 mai 2020
+Champ d’application le 27 mars 2023
 
 | États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -334,12 +334,13 @@ Champ d’application le 27 mai 2020
 | Arabie Saoudite* | 16 décembre | 1991 A | 14 juillet | 1996 |
 | Australie* | 8 janvier | 1997 A | 8 janvier | 1998 |
 | Azerbaïdjan | 12 juin | 2006 A | 12 juin | 2007 |
+| Barbade | 8 mars | 2023 A | 8 mars | 2024 |
 | Belgique | 30 juin | 2004 A | 30 juin | 2005 |
 | Brésil | 29 juillet | 2009 A | 29 juillet | 2010 |
 | Bulgarie* | 14 mars | 2005 A | 14 mars | 2006 |
 | Canada* | 14 novembre | 1994 | 14 juillet | 1996 |
 | Chine* | 30 mars | 1994 A | 14 juillet | 1996 |
-| [tab] Hong Kong* <sup>a</sup> | 5 juin | 1997 | 1<sup>er</sup> juillet | 1997 |
+| Hong Kong* <sup>a</sup> | 5 juin | 1997 | 1<sup>er</sup> juillet | 1997 |
 | Congo (Brazzaville) | 7 septembre | 2004 A | 7 septembre | 2005 |
 | Croatie* | 10 septembre | 1998 A | 10 septembre | 1999 |
 | Danemark | 30 mai | 1995 | 14 juillet | 1996 |
@@ -361,6 +362,7 @@ Champ d’application le 27 mai 2020
 | Îles Marshall | 16 octobre | 1995 A | 16 octobre | 1996 |
 | Inde | 18 octobre | 1995 A | 18 octobre | 1996 |
 | Iran* | 1<sup>er</sup> août | 1994 A | 14 juillet | 1996 |
+| Iraq | 1<sup>er</sup> mars | 2023 A | 1<sup>er</sup> mars | 2024 |
 | Irlande* | 6 janvier | 1995 | 14 juillet | 1996 |
 | Islande | 21 mars | 2002 A | 21 mars | 2003 |
 | Italie | 14 juillet | 1995 | 14 juillet | 1996 |
@@ -381,7 +383,7 @@ Champ d’application le 27 mai 2020
 | Nioué | 27 juin | 2012 A | 27 juin | 2013 |
 | Norvège* | 3 décembre | 1996 | 3 décembre | 1997 |
 | Nouvelle-Zélande* | 16 octobre | 2002 A | 16 octobre | 2003 |
-| [tab] Tokelau | 16 octobre | 2002 A | 16 octobre | 2003 |
+| Tokelau | 16 octobre | 2002 A | 16 octobre | 2003 |
 | Oman | 14 octobre | 1991 A | 14 juillet | 1996 |
 | Palaos | 29 septembre | 2011 A | 29 septembre | 2012 |
 | Pays-Bas* <sup>b</sup> | 10 décembre | 1997 | 10 décembre | 1998 |
@@ -389,22 +391,24 @@ Champ d’application le 27 mai 2020
 | Pologne | 16 décembre | 2005 | 16 décembre | 2006 |
 | Roumanie | 18 mai | 2001 A | 18 mai | 2002 |
 | Royaume-Uni* | 29 septembre | 1994 | 14 juillet | 1996 |
-| [tab] Anguilla* | 22 juillet | 1998 | 22 juillet | 1998 |
-| [tab] Guernesey | 14 septembre | 2001 | 14 septembre | 2001 |
-| [tab] Île de Man* | 29 septembre | 1994 | 14 juillet | 1996 |
+| Anguilla* | 22 juillet | 1998 | 22 juillet | 1998 |
+| Guernesey | 14 septembre | 2001 | 14 septembre | 2001 |
+| Île de Man* | 29 septembre | 1994 | 14 juillet | 1996 |
 | [tab] Îles Cayman* | 22 juillet | 1998 | 22 juillet | 1998 |
-| [tab] Îles Falkland et dépendances (Géorgie du Sud et îles Sandwich du Sud)* | 29 septembre | 1994 | 14 juillet | 1996 |
-| [tab] Îles Pitcairn (Ducie, Oeno, Henderson et Pitcairn)* | 22 juillet | 1998 | 22 juillet | 1998 |
-| [tab] Îles Turques et Caïques* | 22 juillet | 1998 | 22 juillet | 1998 |
-| [tab] Îles Vierges britanniques* | 22 juillet | 1998 | 22 juillet | 1998 |
-| [tab] Jersey* | 29 septembre | 1994 | 14 juillet | 1996 |
-| [tab] Montserrat* | 29 septembre | 1994 | 14 juillet | 1996 |
-| [tab] Sainte-Hélène et dépendances (Ascension et Tristan da Cunha)* | 22 juillet | 1998 | 22 juillet | 1998 |
-| [tab] Territoire antarctique <br>britannique* | 22 juillet | 1998 | 22 juillet | 1998 |
-| [tab] Territoire britannique de l’Océan Indien* | 22 juillet | 1998 | 22 juillet | 1998 |
+| Îles Falkland et dépendances (Géorgie du Sud et îles Sandwich du Sud)* | 29 septembre | 1994 | 14 juillet | 1996 |
+| Îles Pitcairn (Ducie, Oeno, <br> Henderson et Pitcairn)* | 22 juillet | 1998 | 22 juillet | 1998 |
+| Îles Turques et Caïques* | 22 juillet | 1998 | 22 juillet | 1998 |
+| Îles Vierges britanniques* | 22 juillet | 1998 | 22 juillet | 1998 |
+| Jersey* | 29 septembre | 1994 | 14 juillet | 1996 |
+| Montserrat* | 29 septembre | 1994 | 14 juillet | 1996 |
+| Sainte-Hélène et <br> dépendances (Ascension<br> et Tristan da Cunha)* | 22 juillet | 1998 | 22 juillet | 1998 |
+| Territoire antarctique <br> britannique* | 22 juillet | 1998 | 22 juillet | 1998 |
+| Territoire britannique de<br> l’Océan Indien* | 22 juillet | 1998 | 22 juillet | 1998 |
 | Russie* | 25 mai | 1999 | 25 mai | 2000 |
 | Saint-Kitts-et-Nevis | 7 octobre | 2004 A | 7 octobre | 2005 |
+| Saint-Marin | 19 avril | 2021 A | 19 avril | 2022 |
 | Sierra Leone | 26 juillet | 2001 A | 26 juillet | 2002 |
+| Singapour | 24 juillet | 2020 A | 24 juillet | 2021 |
 | Slovénie | 23 décembre | 2005 A | 23 décembre | 2006 |
 | Suède* | 19 décembre | 1995 | 19 décembre | 1996 |
 | Suisse | 12 mars | 1993 | 14 juillet | 1996 |
@@ -416,7 +420,7 @@ Champ d’application le 27 mai 2020
 | Ukraine | 15 juin | 2017 A | 15 juin | 2018 |
 | Vanuatu | 18 février | 1999 A | 18 février | 2000 |
 | Yémen | 23 septembre | 2008 A | 23 septembre | 2009 |
-| * Réserves et déclarations.<br>Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en anglais peuvent être obtenus à l’adresse du site Internet l’Organisation maritime internationale (OMI): www.imo.org > Publications > Catalogue & Code Listings, ou auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup>Du 29 mai 1997 au 30 juin 1997 la Convention était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, <br>Hong Kong est devenue une Région administrative spéciale (RAS) de la République<br>populaire de Chine. En vertu de la déclaration chinoise du 5 juin 1997, la Convention est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997.<sup>b</sup>La Convention s’applique au Royaume en Europe. |  |  |  |  |
+| * Réserves et déclarations.<br>Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être obtenus à l’adresse du site Internet l’Organisation maritime internationale (OMI): www.imo.org > Publications > Catalogue & Code Listings, ou auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Du 29 mai 1997 au 30 juin 1997 la Convention était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, <br>Hong Kong est devenue une Région administrative spéciale (RAS) de la République<br>populaire de Chine. En vertu de la déclaration chinoise du 5 juin 1997, la Convention est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997.<sup>b</sup> La Convention s’applique au Royaume en Europe. |  |  |  |  |
 
 [^1]: Art. 1 al. 1 let. c de l’AF du 28 sept. 1992 (RO 1993 1909)
 [^2]: RS 0.747.363.2
