@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "735.100"
 title: "Règlement d’exécution de la loi sur les routes et voies publiques"
 lang: "fr"
-version: "2022-09-14"
-source: "https://www.lexfind.ch/tolv/230174/fr"
+version: "2023-03-27"
+source: "https://www.lexfind.ch/tolv/231058/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32564"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ avril
 2020
 
 État au
-14 septembre 2022
+27 mars 2023
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi sur les routes et voies publiques (LRVP), du 21 janvier 20201) ;
