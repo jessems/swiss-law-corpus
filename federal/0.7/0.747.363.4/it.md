@@ -4,8 +4,8 @@ sr: "0.747.363.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/1635_1635_1635"
 title: "Convenzione internazionale del 1989 sull'assistenza, del 28 aprile 1989"
 lang: "it"
-version: "2020-05-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1635_1635_1635/20200527/it/xml/fedlex-data-admin-ch-eli-cc-1996-1635_1635_1635-20200527-it-xml-2.xml"
+version: "2023-03-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1635_1635_1635/20230327/it/xml/fedlex-data-admin-ch-eli-cc-1996-1635_1635_1635-20230327-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Convenzione internazionale del 1989<br>sull’assistenza
 
-Conclusa a Londra il 28 aprile 1989
+Conclusa a Londra il 28 aprile 1989<br>Approvata dall’Assemblea federale il 28 settembre 1992[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il 12 marzo 1993<br>Entrata in vigore per la Svizzera il 14 luglio 1996
 
-Approvata dall’Assemblea federale il 28 settembre 1992[^1]
-
-Istrumento di ratificazione depositato dalla Svizzera il 12 marzo 1993
-
-Entrata in vigore per la Svizzera il 14 luglio 1996
-
-(Stato 27 maggio 2020)
+(Stato 27 marzo 2023)
 
 Gli Stati Parte della presente Convenzione,
 
@@ -324,15 +318,16 @@ Fatto a Londra, il ventotto aprile millenovecentoottantanove.
 
 (Seguono le firme)
 
-Campo d’applicazione il 27 maggio 2020
+Campo d’applicazione il 27 marzo 2023
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 14 giugno | 2006 A | 14 giugno | 2007 |
 | Algeria | 26 marzo | 2012 A | 26 marzo | 2013 |
 | Arabia Saudita<sup>*</sup> | 16 dicembre | 1991 A | 14 luglio | 1996 |
 | Australia<sup>*</sup> | 8 gennaio | 1997 A | 8 gennaio | 1998 |
 | Azerbaigian | 12 giugno | 2006 A | 12 giugno | 2007 |
+| Barbados | 8 marzo | 2023 A | 8 marzo | 2024 |
 | Belgio | 30 giugno | 2000 A | 30 giugno | 2000 |
 | Brasile | 29 luglio | 2009 A | 29 luglio | 2010 |
 | Bulgaria<sup>*</sup> | 14 marzo | 2005 A | 14 marzo | 2006 |
@@ -360,6 +355,7 @@ Campo d’applicazione il 27 maggio 2020
 | Guyana | 10 dicembre | 1997 A | 10 dicembre | 1998 |
 | India | 18 ottobre | 1995 A | 18 ottobre | 1996 |
 | Iran<sup>*</sup> | 1° agosto | 1994 A | 14 luglio | 1996 |
+| Iraq | 1° marzo | 2023 A | 1° marzo | 2024 |
 | Irlanda<sup>*</sup> | 6 gennaio | 1995 | 14 luglio | 1996 |
 | Islanda | 21 marzo | 2002 A | 21 marzo | 2003 |
 | Isole Marshall | 16 ottobre | 1995 A | 16 ottobre | 1996 |
@@ -382,7 +378,7 @@ Campo d’applicazione il 27 maggio 2020
 | Tokelau | 16 ottobre | 2002 A | 16 ottobre | 2003 |
 | Oman | 14 ottobre | 1991 A | 14 luglio | 1996 |
 | Paesi Bassi<sup>*</sup> <sup>b</sup> | 10 dicembre | 1997 | 10 dicembre | 1998 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 10 ottobre | 2010 | 1° ottobre | 2010 |
+| Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 10 ottobre | 2010 | 1° ottobre | 2010 |
 | Palau | 29 settembre | 2011 A | 29 settembre | 2012 |
 | Polonia | 16 dicembre | 2005 | 16 dicembre | 2006 |
 | Regno Unito<sup>*</sup> | 29 settembre | 1994 | 14 luglio | 1996 |
@@ -397,12 +393,14 @@ Campo d’applicazione il 27 maggio 2020
 | Montserrat<sup>*</sup> | 29 settembre | 1994 | 14 luglio | 1996 |
 | Sant’Elena e dipendenze<br> (Ascension e Tristan da Cunha)<sup>*</sup> | 22 luglio | 1998 | 22 luglio | 1998 |
 | Terra antartica britannica<sup>*</sup> | 22 luglio | 1998 | 22 luglio | 1998 |
-| Territorio britannico dell'Oceano Indiano<sup>*</sup> | 22 luglio | 1998 | 22 luglio | 1998 |
-| gruppo Pitcairn (Ducie, Oeno, Henderson e Pitcairn)<sup>*</sup> | 22 luglio | 1998 | 22 luglio | 1998 |
+| Territorio britannico <br> dell’Oceano Indiano<sup>*</sup> | 22 luglio | 1998 | 22 luglio | 1998 |
+| gruppo Pitcairn (Ducie, Oeno,<br> Henderson e Pitcairn)<sup>*</sup> | 22 luglio | 1998 | 22 luglio | 1998 |
 | Romania | 18 maggio | 2001 A | 18 maggio | 2002 |
 | Russia<sup>*</sup> | 25 maggio | 1999 | 25 maggio | 2000 |
 | Saint Kitts e Nevis | 7 ottobre | 2004 A | 7 ottobre | 2005 |
+| San Marino | 19 aprile | 2021 A | 19 aprile | 2022 |
 | Sierra Leone | 26 luglio | 2001 A | 26 luglio | 2002 |
+| Singapore | 24 luglio | 2020 A | 24 luglio | 2021 |
 | Siria<sup>*</sup> | 19 marzo | 2002 A | 19 marzo | 2003 |
 | Slovenia | 23 dicembre | 2005 A | 23 dicembre | 2006 |
 | Spagna | 27 gennaio | 2005 | 27 gennaio | 2006 |
@@ -417,8 +415,8 @@ Campo d’applicazione il 27 maggio 2020
 | Vanuatu | 18 febbraio | 1999 A | 18 febbraio | 2000 |
 | Yemen | 23 settembre | 2008 A | 23 settembre | 2009 |
 | * Riserve e dichiarazioni.Le riserve e dichiarazione non sono pubblicate nella RU. I testi in inglese possono essere ottenuti sul sito Internet dell’Organizzazione internazionale marittima (IMO): www.imo.org > Publications > Catalogue & Code Listings, oppure presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup>Dal 29 mag. 1997 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese de 5 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997. |  |  |  |  |
-| <sup>b</sup>Per il Regno in Europa. |  |  |  |  |
+| <sup>a</sup> Dal 29 mag. 1997 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese de 5 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997. |  |  |  |  |
+| <sup>b</sup> Per il Regno in Europa. |  |  |  |  |
 
 - [tab]
 
