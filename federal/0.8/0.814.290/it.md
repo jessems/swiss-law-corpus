@@ -4,8 +4,8 @@ sr: "0.814.290"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1016_1016_1016"
 title: "Convenzione internazionale del 1990 del 30 novembre 1990 sulla preparazione, la lotta e la cooperazione in materia di inquinamento da idrocarburi (con annesso)"
 lang: "it"
-version: "2019-03-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1016_1016_1016/20190321/it/xml/fedlex-data-admin-ch-eli-cc-1998-1016_1016_1016-20190321-it-xml-2.xml"
+version: "2023-03-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1016_1016_1016/20230328/it/xml/fedlex-data-admin-ch-eli-cc-1998-1016_1016_1016-20230328-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,15 +15,9 @@ Traduzione
 
 Convenzione internazionale del 1990<br>sulla preparazione, la lotta e la cooperazione<br>in materia di inquinamento da idrocarburi
 
-Conclusa a Londra il 30 novembre 1990
+Conclusa a Londra il 30 novembre 1990<br>Approvata dall’Assemblea federale l’11 dicembre 1995[^1]<br>Ratificata dalla Svizzera con strumento depositato il 4 luglio 1996<br>Entrato in vigore per la Svizzera il 4 ottobre 1996
 
-Approvata dall’Assemblea federale l’11 dicembre 1995[^1]
-
-Ratificata dalla Svizzera con strumento depositato il 4 luglio 1996
-
-Entrato in vigore per la Svizzera il 4 ottobre 1996
-
-(Stato 21 marzo 2019)
+(Stato 28 marzo 2023)
 
 Le Parti alla presente Convenzione,
 
@@ -241,7 +235,7 @@ Emendamento dopo esame da parte dell’Organizzazione:
 - e) Se adottati in conformità con il capoverso d), gli emendamenti saranno comunicati dal Segretario generale a tutte le Parti alla Convenzione per accettazione.
 - f) i) Un emendamento ad un articolo o all’Annesso della Convenzione sarà considerato come accettato alla data alla quale è accettato da due terzi delle Parti.
   - ii) Un emendamento ad un’appendice sarà considerato come accettato allo scadere di un periodo stabilito dal Comitato di protezione dell’ambiente marino al momento della sua adozione. La durata di detto periodo non sarà inferiore a dieci mesi, a meno che entro tale periodo un’obiezione non venga comunicata al Segretario generale da non meno di un terzo delle Parti.
-- g) i) Un emendamento ad un articolo o all’Annesso della Convenzione accettato in conformità con il capoverso f)i) entra in vigore sei mesi dopo la data in cui è considerato accettato per quanto riguarda le Parti che hanno notificato al Segretario generale la loro accettazione.
+- g) i) Un emendamento ad un articolo o all’Annesso della Convenzione accet tato in conformità con il capoverso f)i) entra in vigore sei mesi dopo la data in cui è considerato accettato per quanto riguarda le Parti che hanno notificato al Segretario generale la loro accettazione.
   - ii) un emendamento ad un’appendice accettata in conformità con il capoverso f) ii) entra in vigore sei mesi dopo la data in cui è considerato accettato per quanto riguarda tutte le Parti ad eccezione di quelle che, prima di tale data vi hanno fatto obiezione. Una Parte può in ogni tempo ritirare un’obiezione precedentemente comunicata inviando a tal fine una notifica scritta al Segretario generale.
 
 <sup>(3)</sup>
@@ -334,9 +328,9 @@ Annesso
 
 (4) Le disposizioni della presente Convenzione non saranno interpretate nel senso di pregiudicare in alcun modo i diritti delle Parti di ricuperare da terzi il costo dei provvedimenti adottati per far fronte all’inquinamento o alle minacce di inquinamento in base ad altre disposizioni e regole applicabili del diritto nazionale ed internazionale. Si terranno particolarmente in considerazione la Convenzione internazionale del 1969 sulla responsabilità civile per i danni derivanti da inquinamento da idrocarburi e la Convenzione internazionale del 1971 sull’istituzione di un fondo internazionale per l’indennizzo dei danni derivanti da inquinamento da idrocarburi o ogni successivo emendamento a tali Convenzioni.
 
-Campo d’applicazione il 21 marzo 2019
+Campo d’applicazione il 28 marzo 2023
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 2 gennaio | 2008 A | 2 aprile | 2008 |
 | Algeria | 8 marzo | 2005 A | 8 giugno | 2005 |
@@ -349,6 +343,7 @@ Campo d’applicazione il 21 marzo 2019
 | Bahamas | 4 ottobre | 2001 A | 4 gennaio | 2002 |
 | Bahrein | 9 marzo | 2016 A | 9 giugno | 2016 |
 | Bangladesh | 23 luglio | 2004 A | 23 ottobre | 2004 |
+| Barbados | 8 marzo | 2023 A | 8 giugno | 2023 |
 | Belgio | 19 aprile | 2017 A | 19 luglio | 2017 |
 | Benin | 5 febbraio | 2010 A | 5 maggio | 2010 |
 | Brasile | 21 luglio | 1998 | 21 ottobre | 1998 |
@@ -357,27 +352,28 @@ Campo d’applicazione il 21 marzo 2019
 | Canada | 7 marzo | 1994 A | 13 maggio | 1995 |
 | Capo Verde | 4 luglio | 2003 A | 4 ottobre | 2003 |
 | Cile | 15 ottobre | 1997 A | 15 gennaio | 1998 |
-| Cina | 30 marzo | 1998 A | 30 giugno | 1998 |
+| Cina* | 30 marzo | 1998 A | 30 giugno | 1998 |
 | Hong Kong |  |  | 1° maggio | 2001 |
 | Macao |  |  | 1° maggio | 2001 |
 | Colombia | 11 giugno | 2008 A | 11 settembre | 2008 |
 | Comore | 5 gennaio | 2000 A | 5 aprile | 2000 |
 | Congo (Brazzaville) | 7 settembre | 2004 A | 7 dicembre | 2004 |
 | Corea (Sud) | 9 novembre | 1999 A | 9 febbraio | 2000 |
-| Costa d’Avorio | 8 luglio | 2013 A | 8 ottobre | 2013 |
+| Costa d’Avorio | 8 luglio | 2013 | 8 ottobre | 2013 |
 | Croazia | 12 gennaio | 1998 A | 12 aprile | 1998 |
 | Cuba | 10 aprile | 2008 A | 10 luglio | 2008 |
 | Danimarca | 22 ottobre | 1996 | 22 gennaio | 1997 |
 | Isole Faeröer | 18 febbraio | 2003 | 18 febbraio | 2003 |
 | Dominica | 31 agosto | 2001 A | 30 novembre | 2001 |
-| Ecuador | 29 gennaio | 2002 A | 29 aprile | 2002 |
+| Ecuador | 29 gennaio | 2002 | 29 aprile | 2002 |
 | Egitto | 29 giugno | 1992 | 13 maggio | 1995 |
 | El Salvador | 9 ottobre | 1995 A | 9 gennaio | 1996 |
-| Estonia | 16 maggio | 2008 A | 16 agosto | 2008 |
+| Estonia | 16 maggio | 2008 | 16 agosto | 2008 |
 | Filippine | 6 febbraio | 2014 A | 6 maggio | 2014 |
 | Finlandia | 21 luglio | 1993 | 13 maggio | 1995 |
 | Francia | 6 novembre | 1992 | 13 maggio | 1995 |
 | Gabon | 12 aprile | 2005 A | 12 luglio | 2005 |
+| Gambia | 30 ottobre | 2019 | 30 gennaio | 2020 |
 | Georgia | 20 febbraio | 1996 A | 20 maggio | 1996 |
 | Germania | 15 febbraio | 1995 | 15 maggio | 1995 |
 | Ghana | 2 giugno | 2010 | 2 settembre | 2010 |
@@ -390,7 +386,9 @@ Campo d’applicazione il 21 marzo 2019
 | Guyana | 10 dicembre | 1997 A | 10 marzo | 1998 |
 | Honduras | 16 novembre | 2016 A | 16 febbraio | 2017 |
 | India | 17 novembre | 1997 A | 17 febbraio | 1998 |
+| Indonesia | 13 dicembre | 2022 A | 13 marzo | 2023 |
 | Iran | 25 febbraio | 1998 A | 25 maggio | 1998 |
+| Iraq | 19 luglio | 2021 A | 19 ottobre | 2021 |
 | Irlanda | 26 aprile | 2001 A | 26 luglio | 2001 |
 | Islanda | 21 giugno | 1993 | 13 maggio | 1995 |
 | Israele | 24 marzo | 1999 | 24 giugno | 1999 |
@@ -410,6 +408,7 @@ Campo d’applicazione il 21 marzo 2019
 | Maurizio | 2 dicembre | 1999 A | 2 marzo | 2000 |
 | Messico | 13 maggio | 1994 A | 13 maggio | 1995 |
 | Monaco | 19 ottobre | 1999 A | 19 gennaio | 2000 |
+| Montenegro | 12 luglio | 2021 A | 12 ottobre | 2021 |
 | Mozambico | 9 novembre | 2005 A | 10 febbraio | 2006 |
 | Myanmar | 15 dicembre | 2016 A | 15 marzo | 2016 |
 | Namibia | 18 giugno | 2007 A | 18 settembre | 2007 |
@@ -417,10 +416,10 @@ Campo d’applicazione il 21 marzo 2019
 | Norvegia | 8 marzo | 1994 | 13 maggio | 1995 |
 | Nuova Zelanda | 2 luglio | 1999 A | 2 ottobre | 1999 |
 | Oman | 26 giugno | 2008 A | 26 settembre | 2008 |
-| Paesi Bassi <sup>a</sup> | 1° dicembre | 1994 | 13 maggio | 1995 |
+| Paesi Bassi* | 1° dicembre | 1994 | 13 maggio | 1995 |
 | Aruba | 13 ottobre | 2006 | 13 ottobre | 2006 |
 | Curaçao | 10 ottobre | 2010 | 10 ottobre | 2010 |
-| [tab] Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 10 ottobre | 2010 | 10 ottobre | 2010 |
+| [tab] Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 10 ottobre | 2010 | 10 ottobre | 2010 |
 | Sint Maarten | 10 ottobre | 2010 | 10 ottobre | 2010 |
 | Pakistan | 21 luglio | 1993 A | 13 maggio | 1995 |
 | Palau | 29 settembre | 2011 A | 29 dicembre | 2011 |
@@ -458,7 +457,7 @@ Campo d’applicazione il 21 marzo 2019
 | Vanuatu | 18 febbraio | 1999 A | 18 maggio | 1999 |
 | Venezuela | 12 dicembre | 1994 | 13 maggio | 1995 |
 | Yemen | 10 maggio | 2013 A | 10 agosto | 2013 |
-| [tab]<sup>a</sup> Per il Regno in Europa |  |  |  |  |
+| * Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi in inglese possono essere ottenuti sul sito Internet dell’Organizzazione internazionale marittima (IMO): www.imo.org > Publications > Catalogue & Code Listings, oppure presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.[tab] |  |  |  |  |
 
 [^1]: RU 1998 1016; FF 1995 IV 229 Art. 1 cpv. 1 lett. a del DF dell’11 dic. 1995 (RU 1998 1015).
 [^2]: RS 0.747.363.33
