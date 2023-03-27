@@ -4,8 +4,8 @@ sr: "0.814.290"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1016_1016_1016"
 title: "Internationales Übereinkommen von 1990 vom 30. November 1990 über Vorsorge, Bekämpfung und Zusammenarbeit auf dem Gebiet der Ölverschmutzung (mit Anlage)"
 lang: "de"
-version: "2019-03-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1016_1016_1016/20190321/de/xml/fedlex-data-admin-ch-eli-cc-1998-1016_1016_1016-20190321-de-xml-2.xml"
+version: "2023-03-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1016_1016_1016/20230328/de/xml/fedlex-data-admin-ch-eli-cc-1998-1016_1016_1016-20230328-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Internationales Übereinkommen von 1990 <br>über Vorsorge, Bekämpfung und Zusa
 
 Abgeschlossen in London am 30. November 1990 <br>Von der Bundesversammlung genehmigt am 11. Dezember 1995[^1] <br>Schweizerische Beitrittsurkunde hinterlegt am 4. Juli 1996 <br>In Kraft getreten für die Schweiz am 4. Oktober 1996
 
-(Stand am 21. März 2019)
+(Stand am 28. März 2023)
 
 Die Vertragsparteien dieses Übereinkommens,
 
@@ -311,7 +311,7 @@ Anlage
 
 (4) Dieses Übereinkommen ist nicht so auszulegen, als beeinträchtige es in irgendeiner Weise die Rechte der Vertragsparteien, von Dritten die Kosten für Massnahmen zur Bekämpfung einer Verschmutzung oder einer drohenden Verschmutzung aufgrund anderer anwendbarer Bestimmungen und Regeln des innerstaatlichen Rechtes und des Völkerrechts wiederzuerlangen. Hierbei sind das Internationale Übereinkommen von 1969 über die zivilrechtliche Haftung für Ölverschmutzungsschäden und das Internationale Übereinkommen von 1971 über die Errichtung eines Internationalen Fonds zur Entschädigung für Ölverschmutzungsschäden sowie spätere Änderungen dieser Übereinkommen besonders zu beachten.
 
-Geltungsbereich am 21. März 2019
+Geltungsbereich am 28. März 2023
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -326,26 +326,28 @@ Geltungsbereich am 21. März 2019
 | Bahamas | 4. Oktober | 2001 B | 4. Januar | 2002 |
 | Bahrain | 9. März | 2016 B | 9. Juni | 2016 |
 | Bangladesch | 23. Juli | 2004 B | 23. Oktober | 2004 |
+| Barbados | 8. März | 2023 B | 8. Juni | 2023 |
 | Belgien | 19. April | 2017 B | 19. Juli | 2017 |
 | Brasilien | 21. Juli | 1998 | 21. Oktober | 1998 |
 | Benin | 5. Februar | 2010 B | 5. Mai | 2010 |
 | Bulgarien | 5. April | 2001 B | 5. Juli | 2001 |
 | Chile | 15. Oktober | 1997 B | 15. Januar | 1998 |
-| China | 30. März | 1998 B | 30. Juni | 1998 |
+| China* | 30. März | 1998 B | 30. Juni | 1998 |
 | Hongkong | 1. Mai | 2001 | 1. Mai | 2001 |
 | Macau | 1. Mai | 2001 | 1. Mai | 2001 |
-| Côte d’Ivoire | 8. Juli | 2013 B | 8. Oktober | 2013 |
+| Côte d’Ivoire | 8. Juli | 2013 | 8. Oktober | 2013 |
 | Dänemark | 22. Oktober | 1996 | 22. Januar | 1997 |
 | Färöer | 18. Februar | 2003 | 18. Februar | 2003 |
 | Deutschland | 15. Februar | 1995 | 15. Mai | 1995 |
 | Dominica | 31. August | 2001 B | 30. November | 2001 |
 | Dschibuti | 19. Januar | 1998 B | 19. April | 1998 |
-| Ecuador | 29. Januar | 2002 B | 29. April | 2002 |
+| Ecuador | 29. Januar | 2002 | 29. April | 2002 |
 | El Salvador | 9. Oktober | 1995 B | 9. Januar | 1996 |
 | Estland | 16. Mai | 2008 B | 16. August | 2008 |
 | Finnland | 21. Juli | 1993 | 13. Mai | 1995 |
 | Frankreich | 6. November | 1992 | 13. Mai | 1995 |
 | Gabun | 12. April | 2005 B | 12. Juli | 2005 |
+| Gambia | 30. Oktober | 2019 | 30. Januar | 2020 |
 | Georgien | 20. Februar | 1996 B | 20. Mai | 1996 |
 | Ghana | 2. Juni | 2010 | 2. September | 2010 |
 | Griechenland | 7. März | 1995 | 7. Juni | 1995 |
@@ -353,6 +355,8 @@ Geltungsbereich am 21. März 2019
 | Guyana | 10. Dezember | 1997 B | 10. März | 1998 |
 | Honduras | 16. November | 2016 B | 16. Februar | 2017 |
 | Indien | 17. November | 1997 B | 17. Februar | 1998 |
+| Indonesien | 13. Dezember | 2022 B | 13. März | 2023 |
+| Irak | 19. Juli | 2021 B | 19. Oktober | 2021 |
 | Iran | 25. Februar | 1998 B | 25. Mai | 1998 |
 | Irland | 26. April | 2001 B | 26. Juli | 2001 |
 | Island | 21. Juni | 1993 | 13. Mai | 1995 |
@@ -377,8 +381,8 @@ Geltungsbereich am 21. März 2019
 | Libanon | 30. März | 2005 | 30. Juni | 2005 |
 | Liberia | 5. Oktober | 1995 B | 5. Januar | 1996 |
 | Libyen | 18. Juni | 2004 B | 18. September | 2004 |
-| Litauen | 23. Dezember | 2002 | 23. März | 2003 |
-| Madagaskar | 20. Mai | 2002 | 20. August | 2002 |
+| Litauen | 23. Dezember | 2002 B | 23. März | 2003 |
+| Madagaskar | 20. Mai | 2002 B | 20. August | 2002 |
 | Malaysia | 30. Juli | 1997 B | 30. Oktober | 1997 |
 | Malta | 21. Januar | 2003 | 21. April | 2003 |
 | Marokko | 29. April | 2003 | 29. Juli | 2003 |
@@ -387,11 +391,12 @@ Geltungsbereich am 21. März 2019
 | Mauritius | 2. Dezember | 1999 B | 2. März | 2000 |
 | Mexiko | 13. Mai | 1994 B | 13. Mai | 1995 |
 | Monaco | 19. Oktober | 1999 B | 19. Januar | 2000 |
+| Montenegro | 12. Juli | 2021 B | 12. Oktober | 2021 |
 | Mosambik | 9. November | 2005 B | 10. Februar | 2006 |
 | Myanmar | 15. Dezember | 2016 B | 15. März | 2016 |
 | Namibia | 18. Juni | 2007 B | 18. September | 2007 |
 | Neuseeland | 2. Juli | 1999 B | 2. Oktober | 1999 |
-| Niederlande <sup>a</sup> | 1. Dezember | 1994 | 13. Mai | 1995 |
+| Niederlande* | 1. Dezember | 1994 | 13. Mai | 1995 |
 | Aruba | 13. Oktober | 2006 | 13. Oktober | 2006 |
 | Curaçao | 10. Oktober | 2010 | 10. Oktober | 2010 |
 | Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 10. Oktober | 2010 | 10. Oktober | 2010 |
@@ -401,8 +406,8 @@ Geltungsbereich am 21. März 2019
 | Oman | 26. Juni | 2008 B | 26. September | 2008 |
 | Pakistan | 21. Juli | 1993 B | 13. Mai | 1995 |
 | Palau | 29. September | 2011 B | 29. Dezember | 2011 |
-| Peru | 24. April | 2002 | 24. Juli | 2002 |
-| Philippinen | 6. Februar | 2014 B | 6. Mai | 2014 |
+| Peru | 24. April | 2002 B | 24. Juli | 2002 |
+| Philippinen | 6. Februar | 2014 | 6. Mai | 2014 |
 | Polen | 12. Juni | 2003 | 12. September | 2003 |
 | Portugal | 27. Februar | 2006 B | 27. Mai | 2006 |
 | Rumänien | 17. November | 2000 B | 17. Februar | 2001 |
@@ -421,7 +426,7 @@ Geltungsbereich am 21. März 2019
 | St. Kitts und Nevis | 7. Oktober | 2004 B | 7. Januar | 2005 |
 | Südafrika | 4. Juli | 2008 B | 4. Oktober | 2008 |
 | Sudan | 21. Januar | 2015 B | 21. April | 2015 |
-| Syrien | 14. März | 2003 | 14. Juni | 2003 |
+| Syrien | 14. März | 2003 B | 14. Juni | 2003 |
 | Tansania | 16. Mai | 2006 B | 16. August | 2006 |
 | Thailand | 20. April | 2000 B | 20. Juli | 2000 |
 | Tonga | 1. Februar | 1996 B | 1. Mai | 1996 |
@@ -435,7 +440,7 @@ Geltungsbereich am 21. März 2019
 | Vereinigte Staaten | 27. März | 1992 | 13. Mai | 1995 |
 | Vereinigtes Königreich | 16. September | 1997 B | 16. Dezember | 1997 |
 | Insel Man | 16. Mai | 2003 | 16. Mai | 2003 |
-| <sup>a</sup>Das Übereinkommen gilt für das Königreich in Europa. |  |  |  |  |
+| * Vorbehalte und Erklärungen.<br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org > Publications > Catalogue & Code Listings oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
 
 [^1]: Art. 1 Abs. 1 Bst a des BB vom 11. Dez. 1995 (AS 1998 1015)
 [^2]: SR 0.747.363.33
