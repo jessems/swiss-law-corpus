@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 10.04"
 title: "Règlement fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire B"
 lang: "fr"
-version: "2023-01-25"
-source: "https://www.lexfind.ch/tolv/225345/fr"
+version: "2023-03-29"
+source: "https://www.lexfind.ch/tolv/229650/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31276"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant prim
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 25 janvier 2023
+Dernières modifications au 29 mars 2023
 
 Règlement fixant le statut des
 membres du corps enseignant
@@ -79,11 +79,11 @@ Source SILGENEVE PUBLIC, 1
 rsGE B 5 10.04: Règlement fixant le statut des membres du corps enseignant primaire, secondaire et ...
 b) par des maîtresses et maîtres d'enseignement professionnel, titulaires d'un titre professionnel reconnu et
 d'un diplôme ou certificat pédagogique conforme à la législation fédérale sur la formation professionnelle;
-c) par des maîtresses et maîtres de discipline spéciale pour l'économie familiale et les travaux manuels,
-titulaires d'un diplôme professionnel, du diplôme de culture générale et du diplôme d'enseignement requis
-par le règlement concernant la reconnaissance des diplômes de hautes écoles pour les enseignantes et
-enseignants du degré secondaire I, du 26 août 1999, adopté par la Conférence suisse des directeurs
-cantonaux de l'instruction publique;
+c) par des maîtresses et maîtres de discipline spéciale pour l'économie familiale, les travaux manuels et
+l'expression orale, titulaires d’un baccalauréat délivré par une haute école spécialisée ou d'un brevet
+fédéral dans la discipline d’enseignement concernée et d'un diplôme de formation continue (DAS) en
+enseignement desdites disciplines, délivré par l'Institut universitaire de formation des enseignantes et
+enseignants ou d’un titre jugé équivalent;(59)
 d) par des maîtresses et maîtres d'éducation physique titulaires d'un grade universitaire et du diplôme
 d'enseignement requis par :
 1° le règlement concernant la reconnaissance des diplômes d'enseignement pour les écoles de maturité,
@@ -94,7 +94,7 @@ cantonaux de l'instruction publique;
 e) par des maîtresses et maîtres de métier titulaires d'un titre professionnel reconnu et d'un diplôme ou
 certificat pédagogique conforme à la législation fédérale sur la formation professionnelle;
 f) par des maîtresses et maîtres de formation professionnelle, titulaires d'un titre professionnel reconnu et
-d'un diplôme ou certificat pédagogique conforme à la législation fédérale sur la formation professionnelle.(48)
+d'un diplôme ou certificat pédagogique conforme à la législation fédérale sur la formation professionnelle. (48)
 
 Chapitre II
 
@@ -209,11 +209,11 @@ b) la fourchette d'un poste à temps complet peut être dépassée d'une périod
 est résorbé l'année suivante, sauf exception au-dessous de la moyenne du poste.(45)
 8 Pour les maîtresses et maîtres d'ateliers et de métiers, la durée moyenne d'enseignement pour un poste à
 temps complet est de 34 périodes. La gestion du poste s'effectue comme celle de maîtresse ou maître
-d'enseignement général après avoir appliqué un rapport de conversion de périodes de 22 sur 34.(45)
+d'enseignement général après avoir appliqué un rapport de conversion de périodes de 22 sur 34. (45)
 9 La réserve individuelle de carrière, ou cumul des écarts à la moyenne de carrière prévue aux alinéas 5 et 6,
 est égale à zéro au minimum tous les 5 ans et au moment du départ à la retraite planifié. Dans tous les cas, la
-réserve individuelle de carrière ne peut être supérieure à 4 périodes. (45)
-10 La durée d'une période d'enseignement correspond à 45 minutes.(45)
+réserve individuelle de carrière ne peut être supérieure à 4 périodes.(45)
+10 La durée d'une période d'enseignement correspond à 45 minutes. (45)
 Art. 7C(32) Durée du travail et horaire réglementaire des maîtresses et maîtres de l’enseignement
 spécialisé
 1 Pour les classes spécialisées, le temps de travail en présence des élèves est de 24 heures hebdomadaires
@@ -239,7 +239,7 @@ charges.
 heures l’horaire hebdomadaire réglementaire dans le cadre d’un poste complet.
 4 Les dérogations à ce principe doivent être soumises au département avec un exposé des motifs établi par la
 direction de l’école.
-5 La rétribution des heures supplémentaires est fixée par directive du département.(20)
+5 La rétribution des heures supplémentaires est fixée par directive du département. (20)
 Art. 10
 Incompatibilités
 1 Les membres du corps enseignant à charge complète ne peuvent exercer aucune activité rémunérée sans
@@ -405,7 +405,7 @@ peuvent être effectués.
 fonctionnement du service, l’exigent, des contrôles individualisés, et le cas échéant un accès à la liste des
 appels et à leur durée, au poste de travail informatique ou au compte de messagerie, peuvent être ordonnés
 par le chef du département ou son secrétaire général. Ces mesures respectent, dans toute la mesure du
-possible, la sphère privée des membres du personnel concernés. (19)
+possible, la sphère privée des membres du personnel concernés.(19)
 6 Le collège des secrétaires généraux précise par voie de directive l'utilisation de ces ressources par les
 membres du personnel et les mesures de contrôle y relatives. (19)
 Art. 22
@@ -536,7 +536,7 @@ ou 3° d’une personne en faveur de laquelle le
 membre du personnel remplit une obligation
 légale d’entretien,
 atteint dans sa santé : le congé est limité au temps nécessaire à la prise en charge
-et à 15 jours par année civile au total, moyennant un certificat médical dès le 1er
+et à 15 jours par année civile au total, moyennant un certificat médical dès le 1 er
 jour (sauf pour les enfants jusqu’à 10 ans)(55)
 j) déménagement
 2 jours(55)
@@ -953,7 +953,7 @@ Absence pour cause de maladie ou d’accident
 1 En cas d’absence pour cause de maladie ou d’accident attestée par certificat médical, le traitement est
 remplacé par une indemnité pour incapacité de travail.
 2 Moyennant une prime payée par le fonctionnaire, ou un membre du personnel enseignant sous contrat de
-droit public, dès la 2e année d’activité, l’Etat garantit la totalité du traitement à concurrence de 730 jours civils.(20)
+droit public, dès la 2e année d’activité, l’Etat garantit la totalité du traitement à concurrence de 730 jours civils. (20)
 3 Lorsqu’une absence a dépassé 45 jours ininterrompus pour des raisons médicales, la hiérarchie signale le
 cas au médecin-conseil de l’Etat. Ce dernier peut prendre contact avec le médecin traitant du membre du
 personnel et décide de toutes mesures pour respecter tant la mission du médecin traitant que l’intérêt de l’Etat.
@@ -997,7 +997,7 @@ c) prononcés par le Conseil d'Etat à l'encontre d'un membre du personnel ensei
 4° le transfert dans un autre emploi avec le traitement afférent à la nouvelle fonction, pour autant que le
 membre du personnel dispose des qualifications professionnelles et personnelles requises pour
 occuper le nouveau poste,
-5° la révocation, notamment en cas de violations incompatibles avec la mission éducative. (43)
+5° la révocation, notamment en cas de violations incompatibles avec la mission éducative.(43)
 2 Lorsqu'il prononce la révocation, le Conseil d'Etat peut stipuler que celle-ci déploie un effet immédiat si l'intérêt
 public le commande, en dérogation au délai de résiliation ordinaire de 3 mois pour la fin d'un mois.
 Art. 57(7)
@@ -1189,7 +1189,7 @@ au maximum;(43)
 d) l’indication du traitement;
 e) la durée de la période probatoire, qui est, en principe, de 2 ans ou, si le contrat est de durée déterminée,
 le fait qu’il prend fin à son échéance, sous réserve de l’article 76; (43)
-f) la charge de l’enseignement et la répartition des périodes hebdomadaires; (37)
+f) la charge de l’enseignement et la répartition des périodes hebdomadaires;(37)
 g) l’affiliation à la Caisse de prévoyance de l'Etat de Genève.(37)
 3 Le nombre de périodes hebdomadaires confiées à la chargée ou au chargé d’enseignement dépend
 prioritairement des besoins de l’administration et n’est pas nécessairement identique d’une année scolaire à
@@ -2557,6 +2557,7 @@ n.t. : 29/1b, 29/1c, 29/1e, 29/1f, 29/1i,
 (29A/1, 29A/2, 30/2a)
 57. n.t. : 33/1, 33/2, 33/3, 33/4, 33/5
 58. n.t. : 48/1, 48/3, 48/4
+59. n.t. : 1A/c
 
 12.11.2014
 14.01.2015
@@ -2622,8 +2623,10 @@ n.t. : 29/1b, 29/1c, 29/1e, 29/1f, 29/1i,
 
 08.12.2021
 18.01.2023
+22.03.2023
 
 15.12.2021
 25.01.2023
+29.03.2023
 
 Source SILGENEVE PUBLIC, 37
