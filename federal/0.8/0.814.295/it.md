@@ -4,14 +4,14 @@ sr: "0.814.295"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/889"
 title: "Convenzione internazionale del 2001 del 5 ottobre 2001 sul controllo dei sistemi antivegetativi nocivi sulle navi (con all.)"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/889/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2013-889-20230101-it-xml.xml"
+version: "2023-03-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/889/20230329/it/xml/fedlex-data-admin-ch-eli-cc-2013-889-20230329-it-xml-3.xml"
 format: "akn"
 ---
 
 0.814.295
 
-<sup></sup>RU **2013** 5543; FF **2012** 7595
+RU **2013** 5543; FF **2012** 7595
 
 Traduzione
 
@@ -19,7 +19,7 @@ Convenzione internazionale del 2001 <br>sul controllo dei sistemi antivegetativi
 
 Conclusa a Londra il 5 ottobre 2001<br>Approvata dall’Assemblea federale il 22 marzo 2013[^1]<br>Strumento di adesione depositato dalla Svizzera il 24 settembre 2013<br>Entrata in vigore per la Svizzera il 24 dicembre 2013
 
-(Stato 1° gennaio 2023)
+(Stato 29 marzo 2023)
 
 Le Parti contraenti la presente Convenzione,
 
@@ -329,7 +329,7 @@ Fatta a Londra, il 5 ottobre duemilauno.
 
 Allegato 1 a 4
 
-Campo d’applicazione il 21 agosto 2019
+Campo d’applicazione il 29 marzo 2023
 
 | Stati Parti | Ratifica<br>Adesione (A)<br>Firmato senza riserva di ratifica (F) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -343,15 +343,17 @@ Campo d’applicazione il 21 agosto 2019
 | Belgio | 15 aprile | 2009 | 15 luglio | 2009 |
 | Brasile | 20 febbraio | 2012 | 20 maggio | 2012 |
 | Bulgaria | 3 dicembre | 2004 A | 17 settembre | 2008 |
-| Canada | 8 aprile | 2010 | 8 luglio | 2010 |
+| Canada | 8 aprile | 2010 A | 8 luglio | 2010 |
 | Cile | 6 ottobre | 2016 A | 6 gennaio | 2017 |
 | Cina | 7 marzo | 2011 A | 7 giugno | 2011 |
 | Hong Kong | 15 febbraio | 2016 | 15 febbraio | 2016 |
 | Macao | 7 marzo | 2011 | 7 giugno | 2011 |
 | Cipro | 23 dicembre | 2005 A | 17 settembre | 2008 |
-| Congo (Kinshasa) | 19 maggio | 2014 | 19 agosto | 2014 |
+| Congo (Kinshasa) | 19 maggio | 2014 A | 19 agosto | 2014 |
 | Cook, Isole | 12 marzo | 2007 A | 17 settembre | 2008 |
 | Corea del Sud | 24 luglio | 2008 A | 24 ottobre | 2008 |
+| Corea (Nord) | 21 agosto | 2020 A | 21 novembre | 2020 |
+| Côte d’Ivoire | 17 marzo | 2023 A | 17 giugno | 2023 |
 | Croazia | 2 dicembre | 2006 A | 17 settembre | 2008 |
 | Danimarca<sup>*</sup> <sup>a</sup> | 19 febbraio | 2003 F | 17 settembre | 2008 |
 | Isole Färöer | 4 giugno | 2010 | 4 giugno | 2010 |
@@ -364,13 +366,14 @@ Campo d’applicazione il 21 agosto 2019
 | Francia | 12 marzo | 2007 A | 17 settembre | 2008 |
 | Gabon | 17 aprile | 2019 A | 17 luglio | 2019 |
 | Georgia | 13 settembre | 2018 A | 13 dicembre | 2018 |
-| Germania | 20 agosto | 2008 | 20 novembre | 2008 |
+| Germania | 20 agosto | 2008 A | 20 novembre | 2008 |
 | Giappone | 8 luglio | 2003 A | 17 settembre | 2008 |
-| Giordania | 24 marzo | 2010 | 24 giugno | 2010 |
+| Giordania | 24 marzo | 2010 A | 24 giugno | 2010 |
 | Grecia | 22 dicembre | 2005 A | 17 settembre | 2008 |
 | Grenada | 26 luglio | 2018 A | 26 ottobre | 2018 |
+| Guinea-Bissau | 12 maggio | 2022 A | 12 agosto | 2022 |
 | Guyana | 20 febbraio | 2019 A | 20 maggio | 2019 |
-| India | 24 aprile | 2015 | 27 luglio | 2015 |
+| India | 24 aprile | 2015 A | 27 luglio | 2015 |
 | Indonesia | 11 settembre | 2014 A | 11 dicembre | 2014 |
 | Iran<sup>*</sup> | 6 aprile | 2011 A | 6 luglio | 2011 |
 | Irlanda | 20 ottobre | 2011 A | 20 gennaio | 2012 |
@@ -383,13 +386,14 @@ Campo d’applicazione il 21 agosto 2019
 | Lituania | 29 gennaio | 2007 A | 17 settembre | 2008 |
 | Lussemburgo | 21 novembre | 2005 A | 17 settembre | 2008 |
 | Madagascar | 26 luglio | 2019 A | 26 ottobre | 2019 |
-| Malaysia | 27 settembre | 2010 | 27 dicembre | 2010 |
+| Malaysia | 27 settembre | 2010 A | 27 dicembre | 2010 |
 | Malta | 27 marzo | 2009 A | 27 giugno | 2009 |
 | Marocco | 17 aprile | 2010 | 14 luglio | 2010 |
 | Marshall, Isole | 9 maggio | 2008 A | 17 settembre | 2008 |
 | Messico | 7 giugno | 2006 A | 17 settembre | 2008 |
 | Mongolia | 28 settembre | 2011 A | 28 dicembre | 2011 |
 | Montenegro | 29 novembre | 2011 A | 29 febbraio | 2012 |
+| Myanmar | 17 agosto | 2022 A | 17 novembre | 2022 |
 | Nigeria | 5 marzo | 2003 A | 17 settembre | 2008 |
 | Niue | 18 maggio | 2012 A | 18 agosto | 2012 |
 | Norvegia | 5 settembre | 2003 A | 17 settembre | 2008 |
@@ -406,8 +410,10 @@ Campo d’applicazione il 21 agosto 2019
 | Man, Isola di | 21 maggio | 2014 | 21 maggio | 2014 |
 | Vergini Britanniche, Isole | 9 settembre | 2013 | 9 settembre | 2013 |
 | Romania | 16 febbraio | 2005 A | 17 settembre | 2008 |
-| Russia | 19 ottobre | 2012 | 19 gennaio | 2012 |
+| Russia | 19 ottobre | 2012 A | 19 gennaio | 2012 |
 | Saint Kitts e Nevis | 30 agosto | 2005 A | 17 settembre | 2008 |
+| Santa Lucia | 2 dicembre | 2020 A | 2 marzo | 2021 |
+| São Tomé e Príncipe | 15 agosto | 2022 A | 15 novembre | 2022 |
 | Serbia | 8 luglio | 2010 A | 8 ottobre | 2010 |
 | Sierra Leone | 21 novembre | 2007 A | 17 settembre | 2008 |
 | Singapore | 31 dicembre | 2009 A | 31 marzo | 2010 |
@@ -420,14 +426,14 @@ Campo d’applicazione il 21 agosto 2019
 | Svizzera | 24 settembre | 2013 A | 24 dicembre | 2013 |
 | Togo | 6 febbraio | 2017 A | 6 maggio | 2017 |
 | Tonga | 16 aprile | 2014 A | 16 luglio | 2014 |
-| Trinidad e Tobago | 3 gennaio | 2012 | 3 aprile | 2012 |
+| Trinidad e Tobago | 3 gennaio | 2012 A | 3 aprile | 2012 |
 | Tunisia | 5 settembre | 2011 A | 5 dicembre | 2011 |
 | Turchia* | 30 novembre | 2018 A | 28 febbraio | 2019 |
 | Tuvalu | 2 dicembre | 2005 A | 17 settembre | 2008 |
 | Ucraina<sup>*</sup> | 15 giugno | 2017 A | 15 giugno | 2017 |
-| Ungheria | 30 gennaio | 2008 | 17 novembre | 2008 |
+| Ungheria | 30 gennaio | 2008 A | 17 novembre | 2008 |
 | Uruguay | 26 marzo | 2013 A | 26 giugno | 2013 |
-| Vanuatu | 20 agosto | 2008 | 20 novembre | 2008 |
+| Vanuatu | 20 agosto | 2008 A | 20 novembre | 2008 |
 | Vietnam | 27 novembre | 2015 A | 27 febbraio | 2015 |
 | * Riserve e dichiarazioni.Le riserve e dichiarazione non sono pubblicate nella RU. I testi in inglese possono essere ottenuti sul sito Internet dell’Organizzazione internazionale marittima (IMO): www.imo.org > Publications > Catalogue & Code Listings, oppure presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> La Conv. non si applica alla Groenlandia. |  |  |  |  |
 
