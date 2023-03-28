@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 10.12"
 title: "Règlement concernant l’utilisation du domaine public"
 lang: "fr"
-version: "2019-07-03"
-source: "https://www.lexfind.ch/tolv/218827/fr"
+version: "2023-03-29"
+source: "https://www.lexfind.ch/tolv/229653/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31249"
 format: "pdf"
 ---
@@ -13,13 +13,14 @@ rsGE L 1 10.12: Règlement concernant l’utilisation du domaine public(2) (RUDP
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 3 juillet 2019
+Dernières modifications au 29 mars 2023
 
 Règlement concernant
-l’utilisation du domaine public(2)
+l’utilisation du domaine public
 (RUDP)
 
 L 1 10.12
+(2)
 
 du 21 décembre 1988
 (Entrée en vigueur : 1er janvier 1989)
@@ -50,8 +51,8 @@ oppose.
 3 Lors de l’octroi de la permission, l’autorité compétente tient compte des intérêts légitimes du requérant, de
 ceux des autres usagers du domaine public et des voisins, de ceux découlant des concessions ou droits d’usage
 exclusifs concédés par les autorités compétentes, ainsi que du besoin d’animation de la zone concernée.
-4 L'office du patrimoine et des sites doit, dans les limites de ses compétences, être consulté préalablement pour
-les immeubles suivants :(14)
+4 L’autorité compétente peut solliciter un préavis de l'office du patrimoine et des sites pour les immeubles
+suivants :(17)
 a) immeubles classés ou inscrits à l’inventaire ainsi que les immeubles situés dans les périmètres des plans
 de sites, au sens des articles 7, 10 et 38 de la loi sur la protection des monuments, de la nature et des
 sites, du 4 juin 1976;
@@ -68,12 +69,12 @@ Art. 3(2)
 Requêtes
 1 Toute permission doit faire l’objet d’une requête adressée à l’administration compétente.
 2 Les travaux ou poses d’objets ne peuvent en aucun cas être effectués sans l’octroi de cette permission.
+Art. 4
 
+Approbation du propriétaire
 Source SILGENEVE PUBLIC, 1
 
 rsGE L 1 10.12: Règlement concernant l’utilisation du domaine public(2) (RUDP)
-Art. 4
-Approbation du propriétaire
 Les demandes pour l’apposition de tout objet contre la façade d’un bâtiment doivent être accompagnées de
 l’accord du propriétaire ou de son mandataire.
 Art. 5
@@ -122,11 +123,13 @@ a été approuvée.
 
 Chapitre II
 
-Utilisation du domaine public(2)
+Utilisation du domaine public
 
 Section 1
 
 Saillies, enseignes, panneaux et banderoles
+
+(2)
 
 Art. 10
 Saillies sur le domaine public(2)
@@ -134,14 +137,13 @@ Saillies sur le domaine public(2)
 sis à front de la voie publique, est présumé limite de propriété.
 2 La saillie des vitrines ne doit pas excéder 0,30 m à partir de la limite de propriété définie à l’alinéa 1. Cette
 saillie est fixée dans chaque cas par l’autorité compétente.
-Art. 11(3)
-
-Procédés de réclame
+Art. 11(3) Procédés de réclame
+Les procédés de réclame sont régis par la loi sur les procédés de réclame, du 9 juin 2000, et ses dispositions
+d’exécution.
 Source SILGENEVE PUBLIC, 2
 
 rsGE L 1 10.12: Règlement concernant l’utilisation du domaine public(2) (RUDP)
-Les procédés de réclame sont régis par la loi sur les procédés de réclame, du 9 juin 2000, et ses dispositions
-d’exécution.
+
 [Art. 12, 13, 14, 15, 16, 17](3)
 
 Section 2
@@ -206,15 +208,14 @@ de l’extrémité du trottoir.
 2 En cas de diminution de la largeur du trottoir, les tentes existantes doivent être adaptées aux nouvelles
 dimensions dans les meilleurs délais, aux frais du propriétaire.
 Art. 27
-
 Hauteur
-
-Source SILGENEVE PUBLIC, 3
-
-rsGE L 1 10.12: Règlement concernant l’utilisation du domaine public(2) (RUDP)
 Le bord inférieur des joues et lambrequins ajoutés aux tentes doit se trouver, au minimum, à 2,25 m au-dessus
 du trottoir. Les joues peuvent exceptionnellement joindre le trottoir dans les endroits et pendant les heures de
 la journée où le soleil les rend nécessaires pour autant qu’il subsiste un passage suffisant pour les piétons.
+Source SILGENEVE PUBLIC, 3
+
+rsGE L 1 10.12: Règlement concernant l’utilisation du domaine public(2) (RUDP)
+
 Art. 28
 Appareils de mouvement
 Il ne peut être établi aucune boîte à engrenage ou autres appareils destinés à mouvoir les tentes, ayant plus
@@ -282,13 +283,15 @@ Mesures de sécurité
 Toute personne qui a obtenu la permission d’exécuter des travaux ou de faire des dépôts sur ou sous le
 domaine public doit placer un écriteau visible indiquant le nom et l’adresse de l’entrepreneur chargé de
 l’exécution des travaux et responsable, à ce titre, de l’observation des règlements de police et de voirie.
+Art. 39
+
+Canalisations souterraines
 Source SILGENEVE PUBLIC, 4
 
 rsGE L 1 10.12: Règlement concernant l’utilisation du domaine public(2) (RUDP)
+1 Le
 
-Art. 39
-Canalisations souterraines
-1 Le bénéficiaire de la permission doit s’informer auprès des services publics de la situation exacte des
+bénéficiaire de la permission doit s’informer auprès des services publics de la situation exacte des
 canalisations souterraines.
 2 Il demeure responsable des dégâts causés aux canalisations publiques ou privées.
 Art. 40(16) Eclairage et moyens de protection
@@ -347,22 +350,20 @@ Art. 49
 Avis aux autorités
 1 Afin de permettre la surveillance des fouilles le requérant doit prévenir l’autorité compétente avant de
 commencer les travaux.
-
+2 Pour permettre l’exécution et la surveillance des raccordements de canalisations sur tous les réseaux publics,
+communaux et cantonaux, le requérant doit prévenir le département du territoire ainsi que l’autorité
+communale.(16)
 Source SILGENEVE PUBLIC, 5
 
 rsGE L 1 10.12: Règlement concernant l’utilisation du domaine public(2) (RUDP)
-2 Pour permettre l’exécution et la surveillance des raccordements de canalisations sur tous les réseaux publics,
-
-communaux et cantonaux, le requérant doit prévenir le département du territoire ainsi que l’autorité
-communale.(16)
 3 Avant de commencer les travaux le requérant communique au département du territoire la date de mise en
+
 chantier ainsi que la date à laquelle le raccordement doit être exécuté. Suivant l’importance du travail, un
 programme d’avancement des travaux peut être demandé au requérant.(16)
 4 Dans le cas où le remblayage est effectué sans avertissement préalable, l’autorité compétente fait procéder
 à une réouverture totale ou partielle de la fouille, aux frais du requérant, en vue de contrôler si le travail a été
 fait conformément aux normes et règlements en vigueur.
-Art. 49A(5)
-Champ d’application et définitions
+Art. 49A(5) Champ d’application et définitions
 1 Les articles 49A, 49B, 49C et 60A s’appliquent aux canalisations souterraines situées sur le domaine public.
 2 Dans les zones industrielles, les articles 49A, 49B, 49C, alinéa 1, et 60A s’appliquent par analogie aux
 canalisations souterraines situées sur le domaine privé le long des voies publiques.
@@ -409,12 +410,15 @@ qui délivre les attestations de demande de coordination.(15)
 les engagements réciproques, notamment l’encouragement à une utilisation rationnelle du sous-sol en lien avec
 l'aménagement en surface. Cette coordination vise la limitation des nuisances temporelles et spatiales sur le
 domaine public.(15)
+Art. 51
+
+Panneaux clôturés
+
 Source SILGENEVE PUBLIC, 6
 
 rsGE L 1 10.12: Règlement concernant l’utilisation du domaine public(2) (RUDP)
-Art. 51
-Panneaux clôturés
 1 Dans tous les cas où les circonstances l’imposent, l’autorité compétente exige que l’emplacement soit clôturé
+
 au moyen de panneaux pleins ayant au minimum 2,50 m de hauteur.
 2 Sur ces clôtures, l’emploi des procédés de réclame est régi par la loi sur les procédés de réclame, du 9 juin
 2000 et ses dispositions d’exécution.(3)
@@ -467,7 +471,9 @@ Art. 59
 Etat du matériel
 Le matériel de l’entrepreneur, la tuyauterie notamment, doit être entretenu en parfait état.
 
-Chapitre IV(5)
+Chapitre IV
+
+(5)
 
 Dispositions finales et transitoires
 
@@ -480,11 +486,12 @@ Modification du 7 septembre 2005
 Le détenteur d’une canalisation souterraine, dont les géo(méta)données ne sont pas intégrées au système
 d’information du territoire à Genève lors de l’entrée en vigueur de l’article 49B, alinéa 1, est tenu à la même
 obligation dans un délai de 5 ans.
+Art. 61
+
+Entrée en vigueur
 Source SILGENEVE PUBLIC, 7
 
 rsGE L 1 10.12: Règlement concernant l’utilisation du domaine public(2) (RUDP)
-Art. 61
-Entrée en vigueur
 Le présent règlement entre en vigueur le 1er janvier 1989.
 
 RSG
@@ -494,38 +501,42 @@ Intitulé
 L 1 10.12 R concernant l’utilisation du
 domaine public
 Modifications :
-1. n.t. : dénomination du département (1/1a, 7/12, 7/5, 11/2, 40, 48/2, 49/2-3, 50/1, 56/2, 57)
+1. n.t. : dénomination du département
+(1/1a, 7/1-2, 7/5, 11/2, 40, 48/2, 49/2-3,
+50/1, 56/2, 57)
 2. n. : (d. : 1°cons. >> 2°cons.) 1°cons., 7/7;
 n.t. : intitulé du règlement, 1-3, 6, 7/1,
-7/5-6, 8/1, 9/1, chap. II, 10 (note), 11, 12/2-3,
-13-14, 16-17, 21/3, 22, 26, 30/1, 32, 35;
-a. : 24, paragraphe 1 de la section 8, 33-34,
-paragraphe 2 de la section 8, 36
+7/5-6, 8/1, 9/1, chap. II, 10 (note), 11,
+12/2-3, 13-14, 16-17, 21/3, 22, 26, 30/1,
+32, 35;
+a. : 24, paragraphe 1 de la section 8, 3334, paragraphe 2 de la section 8, 36
 3. n.t. : 7/7, 11, 23, 29, 51/2;
 a. : 2, 12-17
 4. n.t. : 50
 5. n. : 49A-49C, 60A; n.t. : chap. IV
-6. n.t. : rectification selon 7C/1, B 2 05 (1, 7, 32,
-40, 48, 49, 50, 56, 57)
-7. n.t. : rectification selon 7C/1, B 2 05 (49B/1,
-49C/1, 49C/2)
-8. n.t. : rectification selon 7C/1, B 2 05 (7/1, 7/2,
-7/5, 32/1, 40, 50/2)
+6. n.t. : rectification selon 7C/1, B 2 05 (1,
+7, 32, 40, 48, 49, 50, 56, 57)
+7. n.t. : rectification selon 7C/1, B 2 05
+(49B/1, 49C/1, 49C/2)
+8. n.t. : rectification selon 7C/1, B 2 05 (7/1,
+7/2, 7/5, 32/1, 40, 50/2)
 9. n. : 3°cons., 9A
-10. n.t. : rectification selon 7C/1, B 2 05 (1/1a,
-7/1, 7/2, 7/5, 9A, 32/1, 40, 48/2, 49/2, 49/3,
-56/2, 57)
+10. n.t. : rectification selon 7C/1, B 2 05
+(1/1a, 7/1, 7/2, 7/5, 9A, 32/1, 40, 48/2,
+49/2, 49/3, 56/2, 57)
 11. n. : 1/1c, 2; n.t. : 50/2
-12. n.t. : rectification selon 7C/1, B 2 05 (1/1c, 2
-(note), 2/1 phr. 1, 2/2, 7/1, 7/2, 7/5, 9A, 32/1,
-40, 48/2, 49/2, 49/3, 49B/1, 49C/1, 49C/2,
-49/3, 50/2, 56/2, 57)
+12. n.t. : rectification selon 7C/1, B 2 05
+(1/1c, 2 (note), 2/1 phr. 1, 2/2, 7/1, 7/2,
+7/5, 9A, 32/1, 40, 48/2, 49/2, 49/3, 49B/1,
+49C/1, 49C/2, 49/3, 50/2, 56/2, 57)
 13. n.t. : 1/1a
 14. n.t. : 1/4 phr. 1
 15. n.t. : 50/2, 50/3, 50/4, 50/5
-16. n.t. : 1/1a, 1/1b, 2, 7/1, 7/2, 7/5, 9A, 32/1, 40,
-48/2, 49/2, 49/3, 49B/1, 49C, 56/2, 57;
+16. n.t. : 1/1a, 1/1b, 2, 7/1, 7/2, 7/5, 9A, 32/1,
+40, 48/2, 49/2, 49/3, 49B/1, 49C, 56/2,
+57;
 a. : 1/1c
+17. n.t. : 1/4 phr. 1
 
 Date
 d'adoption
@@ -586,5 +597,9 @@ vigueur
 25.04.2018
 04.07.2018
 03.07.2019
+
+22.03.2023
+
+29.03.2023
 
 Source SILGENEVE PUBLIC, 8
