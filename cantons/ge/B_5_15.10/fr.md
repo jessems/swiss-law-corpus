@@ -1,36 +1,28 @@
 ---
 jurisdiction: "GE"
 number: "B 5 15.10"
-title: "Règlement relatif au traitement des chargées et chargés d'enseignement, maîtresses et maîtres en formation de l'enseignement secondaire, maîtresses et maîtres stagiaires en responsabilité, suppléantes et suppléants dans l'enseignement primaire, ainsi que suppléantes et suppléants dans l'enseignement secondaire"
+title: "Règlement relatif au traitement des membres du personnel enseignant non nommé"
 lang: "fr"
-version: "2019-10-01"
-source: "https://www.lexfind.ch/tolv/218246/fr"
+version: "2023-03-29"
+source: "https://www.lexfind.ch/tolv/232841/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31095"
 format: "pdf"
 ---
 
-rsGE B 5 15.10: Règlement relatif au traitement des chargées et chargés d'enseignement, ...
+rsGE B 5 15.10: Règlement relatif au traitement des membres du personnel enseignant non nommé(15) ...
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er octobre 2019
+Dernières modifications au 29 mars 2023
 
 Règlement relatif au traitement
-des chargées et chargés
-d'enseignement, maîtresses et
-maîtres en formation de
-l'enseignement secondaire,
-maîtresses et maîtres stagiaires
-en responsabilité, suppléantes et
-suppléants dans l'enseignement
-primaire, ainsi que suppléantes
-et suppléants dans
-l'enseignement secondaire
+des membres du personnel
+enseignant non nommé
 (RTrEns)
 
 B 5 15.10
 
-(6)
+(15)
 
 du 26 février 2003
 (Entrée en vigueur : 1er janvier 2003)
@@ -40,17 +32,16 @@ vu l'accord du 21 juin 1999, entre la Communauté européenne et ses Etats membr
 Confédération suisse, d'autre part, sur la libre circulation des personnes, en particulier la directive 89/48/CEE,
 du 21 décembre 1988;
 vu la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du
-pouvoir judiciaire et des établissements hospitaliers(7), du 21 décembre 1973 (ci-après : la loi), en particulier son
+pouvoir judiciaire et des établissements hospitaliers (7), du 21 décembre 1973 (ci-après : la loi), en particulier son
 article 25, et son règlement d’application, du 17 octobre 1979;
-vu la loi sur l'instruction publique, du 17 septembre 2015, en particulier ses articles 122, 129, 131, 132 et 133,(10)
+vu la loi sur l'instruction publique, du 17 septembre 2015, en particulier ses articles 122, 129, 131, 132 et 133, (10)
 arrête :
 
 Chapitre I
 
-(11)
+(15)
 
-Dispositions communes aux maîtresses et maîtres de l’enseignement
-primaire, secondaire et tertiaire B
+Dispositions communes
 
 Art. 1
 Traitement initial
@@ -72,15 +63,10 @@ et avec l’accord préalable de la direction générale concernée;
 c) pour les années consacrées exclusivement à l'éducation des enfants : à une augmentation annuelle de la
 classe d'engagement pour deux années, le nombre d'années impair étant arrondi à l'unité supérieure;
 5 annuités au plus peuvent être accordées.
-Source SILGENEVE PUBLIC, 1
-
-rsGE B 5 15.10: Règlement relatif au traitement des chargées et chargés d'enseignement, ...
 Limites
 3 Les fractions d'années ou d’augmentations annuelles n'entrent pas en ligne de compte. (4)
-
 Cas particuliers
 4 Demeurent réservées :
-
 a) les dispositions particulières de l'article 4 du présent règlement s'appliquant aux maîtresses et maîtres de
 formation et d'enseignement professionnel et aux maîtresses et maîtres d'atelier et de métier qui doivent
 faire état à l’engagement d’une expérience professionnelle dans le domaine d'enseignement concerné;
@@ -88,11 +74,16 @@ b) les règles particulières s'appliquant aux porteurs de diplôme d'un Etat me
 d'un diplôme d'un autre canton suisse dans les cas de mesures compensatoires prévues par la directive
 du Parlement européen et du Conseil de l’Union européenne relative à la reconnaissance des qualifications
 professionnelles.(12)
+Source SILGENEVE PUBLIC, 1
+
+rsGE B 5 15.10: Règlement relatif au traitement des membres du personnel enseignant non nommé(15) ...
 Art. 3
 Absence de titres requis
 En principe, seuls les candidates et candidats qualifiés peuvent être engagés. Toutefois, la candidate ou le
 candidat qui n'a pas encore tous les titres correspondant à sa fonction peut être engagé en dessous de sa
 classe de traitement selon les articles 10, lettre b, et 12, lettres b et c, du présent règlement.
+Art. 4
+
 Traitement initial – exigence d'une expérience professionnelle dans le domaine
 d'enseignement concerné
 1 La maîtresse ou le maître de formation et d'enseignement professionnel et la maîtresse ou le maître d'atelier
@@ -104,13 +95,11 @@ d'expérience reconnue.(12)
 2 Si le titre HES ou un titre équivalent n'existe pas pour le domaine d'enseignement considéré, ou si, lors de
 l'engagement, l'intéressé n'a pas le titre correspondant au niveau de formation HES requis, la durée de la
 formation manquante peut être compensée par une expérience professionnelle supplémentaire fixée par
-directive du département de l'instruction publique, de la formation et de la jeunesse(13). Dans ce cas, le certificat
+directive du département de l'instruction publique, de la formation et de la jeunesse (13). Dans ce cas, le certificat
 de maturité professionnelle ou un niveau de culture générale équivalent est en outre exigé.
 3 Les années consacrées exclusivement à l'éducation des enfants donnent en outre droit à une majoration du
 traitement initial selon l'article 2, alinéa 2, lettre c, du présent règlement.
 4 Les fractions d'années d'expérience professionnelle ne sont pas prises en compte. (4)
-Art. 4
-
 Art. 5
 
 Transfert
@@ -138,11 +127,7 @@ Art. 6
 Réintégration
 1 Les maîtresses et maîtres qui réintègrent l'enseignement après une interruption d'une année au plus se voient
 octroyer la contre-valeur du nombre d'augmentations annuelles acquises au moment de la démission.
-Source SILGENEVE PUBLIC, 2
-
-rsGE B 5 15.10: Règlement relatif au traitement des chargées et chargés d'enseignement, ...
 2 Toutefois, à la condition que la classe de traitement de la fonction précédemment occupée ait été atteinte,
-
 l'article 5 du présent règlement s'applique à la personne ayant interrompu son activité à l'Etat pour assumer
 exclusivement des tâches éducatives. Le traitement ainsi obtenu ne peut être inférieur à celui découlant de
 l'application de l'article 2, respectivement 4, du présent règlement.
@@ -153,7 +138,12 @@ annuel élaboré sous la responsabilité générale de la direction à laquelle 
 administratif.
 2 Demeure réservée la résiliation des rapports de service selon les dispositions du statut des membres du corps
 enseignant.(12)
-Art. 7A(9) Prolongation de la période probatoire
+Art. 7A(9)
+
+Prolongation de la période probatoire
+Source SILGENEVE PUBLIC, 2
+
+rsGE B 5 15.10: Règlement relatif au traitement des membres du personnel enseignant non nommé(15) ...
 La période probatoire peut être prolongée :
 a) d'un an au maximum en cas d'absence, quels qu'en soient les motifs, dépassant 180 jours civils durant les
 2 années scolaires précédentes. La nomination ne sera possible, en principe, que si les absences, quels
@@ -175,55 +165,72 @@ Chapitre II
 
 Enseignement primaire
 
-Art. 9(14) Catégories de maîtresses et maîtres non nommés
-Les différentes catégories de maîtresses et maîtres sont les suivantes :
-a) chargées et chargés d'enseignement généralistes au bénéfice d'un baccalauréat universitaire et d'un
-certificat complémentaire d'une année, mention « enseignement primaire », délivré par l'Institut
-universitaire de formation des enseignants ou d'un titre jugé équivalent, notamment la licence en sciences
-de l'éducation, mention « enseignement » de la faculté de psychologie et des sciences de l'éducation de
-l'Université de Genève, le brevet genevois d'aptitude à l'enseignement primaire décerné jusqu'en 1995, ou
-le diplôme d'enseignement d'un autre canton reconnu conformément à l'accord intercantonal sur la
-reconnaissance des diplômes de fin d'études, du 18 février 1993;
-b) chargées et chargés d’enseignement spécialistes en éducation physique au bénéfice d’un baccalauréat
+Art. 9(15) Catégories de maîtresses et maîtres non nommés
+Les différentes catégories de maîtresses et maîtres (28 périodes d’enseignement), rattachés à l’enseignement
+primaire, à l’office médico-pédagogique ou à l’office de l'enfance et de la jeunesse, sont les suivantes :
+a) chargées et chargés d'enseignement généralistes de l'enseignement primaire au bénéfice d'un
+baccalauréat universitaire et d'un certificat complémentaire d'une année, mention « enseignement
+primaire », délivré par l'Institut universitaire de formation des enseignantes et enseignants ou d'un titre jugé
+équivalent, notamment la licence en sciences de l'éducation, mention « enseignement » de la faculté de
+psychologie et des sciences de l'éducation de l'Université de Genève, le brevet genevois d'aptitude à
+l'enseignement primaire décerné jusqu'en 1995, ou le diplôme d'enseignement d'un autre canton reconnu
+conformément à l'accord intercantonal sur la reconnaissance des diplômes de fin d'études, du 18 février
+1993;
+b) chargées et chargés d'enseignement généralistes de l’enseignement spécialisé au bénéfice d'une maîtrise
+en enseignement spécialisé (MESP) délivré par l'Institut universitaire de formation des enseignantes et
+enseignants ou d'un titre jugé équivalent, notamment un brevet genevois d'aptitude à l'enseignement
+primaire décerné jusqu'en 1995 ou le diplôme d'enseignement d'un autre canton reconnu conformément à
+l'accord intercantonal sur la reconnaissance des diplômes de fin d'études, du 18 février 1993;
+c) chargées et chargés d’enseignement spécialistes en éducation physique au bénéfice d’un baccalauréat
 universitaire en sciences du mouvement et du sport (SMS) et d'un diplôme de formation continue (DAS)
-disciplines artistiques et sportives, délivré par l'Institut universitaire de formation des enseignants ou d’un
+de la discipline, délivré par l'Institut universitaire de formation des enseignantes et enseignants ou d’un
 titre jugé équivalent;
-c) chargées et chargés d’enseignement spécialistes en disciplines artistiques au bénéfice d’un baccalauréat
-délivré par une haute école dans les domaines arts visuels, activités créatrices et manuelles, en musique
-ou musique et mouvement et d'un diplôme de formation continue (DAS) disciplines artistiques et sportives,
-délivré par l'Institut universitaire de formation des enseignants ou d’un titre jugé équivalent;
-d) suppléantes et suppléants qui poursuivent régulièrement leurs études en vue de l'obtention du titre requis,
+d) chargées et chargés d’enseignement spécialistes d'autres disciplines au bénéfice d’un baccalauréat délivré
+par une haute école spécialisée ou d'un brevet fédéral dans la discipline d’enseignement concernée et
+d'un diplôme de formation continue (DAS) en enseignement desdites disciplines, délivré par l'Institut
+universitaire de formation des enseignantes et enseignants ou d’un titre jugé équivalent;
+e) suppléantes et suppléants qui poursuivent régulièrement leurs études en vue de l'obtention du titre requis,
 en cas de pénurie de maîtresses et maîtres au bénéfice de tous les titres requis pour l'enseignement.
-Art. 10(14) Traitements applicables
-Les traitements applicables dans l'enseignement primaire sont basés sur l'échelle des traitements selon les
-classifications suivantes :
+Art. 10(15) Traitements applicables
+Les traitements applicables aux maîtresses et maîtres visés à l’article 9 sont basés sur l'échelle des traitements
+selon les classifications suivantes :
 a) chargées et chargés d'enseignement :
-1° généralistes :
+1° généralistes en enseignement
 classe 18
-2° spécialistes en éducation physique :
-classe 17
-3° spécialistes en disciplines artistiques : classe 16
+primaire et spécialisé :
+2° spécialistes en éducation physique
+et en santé sexuelle et bien-être :
+classe 18
+3° spécialistes dans les domaines
+artistiques, de l'alimentation, du
+textile et des travaux manuels :
+classe 16
 b) suppléantes et suppléants :
 1° généralistes :
 classe 16
+2° spécialistes en éducation physique
+classe 16
+et en santé sexuelle et bien-être :
 Source SILGENEVE PUBLIC, 3
 
-rsGE B 5 15.10: Règlement relatif au traitement des chargées et chargés d'enseignement, ...
-2°
+rsGE B 5 15.10: Règlement relatif au traitement des membres du personnel enseignant non nommé(15) ...
 3°
 
-spécialistes en éducation physique :
-spécialistes en disciplines artistiques :
+spécialistes dans les domaines
+artistiques, de l'alimentation, du
+textile et des travaux manuels :
 
 Chapitre III
 
-classe 15
+(15)
+
 classe 14
 
-Enseignement secondaire
+Enseignement secondaire I et II et tertiaire B
 
 Art. 11(6) Catégories de maîtresses et maîtres
-Les différentes catégories de membres du corps enseignant secondaire sont les suivantes :
+Les différentes catégories de membres du corps enseignant secondaire (22 périodes d’enseignement),
+rattachés à l’enseignement secondaire I et II ou tertiaire B, sont les suivantes :(15)
 a) chargées et chargés d'enseignement au bénéfice du grade universitaire ou du diplôme professionnel et de
 culture générale exigés, titulaires du diplôme d'enseignement requis par le règlement concernant la
 reconnaissance des diplômes d'enseignement pour les écoles de maturité, du 4 juin 1998, et le règlement
@@ -253,20 +260,20 @@ ou pour une durée inférieure dûment précisée afin de suppléer à un manque
 titulaires des grades des hautes écoles exigés pour l'enseignement tout en poursuivant régulièrement leurs
 études en vue de l'obtention d'un titre requis.
 Art. 12(6) Traitements applicables
-Les traitements applicables dans l'enseignement secondaire sont basés sur l'échelle des traitements selon les
-classifications suivantes :
+Les traitements applicables aux maîtresses et maîtres rattachés à l'enseignement secondaire I et II et tertiaire
+B sont basés sur l'échelle des traitements selon les classifications suivantes :(15)
 a) chargées et chargés d’enseignement :
 1° maîtresses et maîtres d’enseignement général ou de
-formation et d’enseignement professionnel :
 classe 20(12)
+formation et d’enseignement professionnel :
 2° maîtresses et maîtres de métiers :
 classe 19(12)
 3° maîtresses et maîtres de disciplines spéciales :
 – éducation physique :
-classe 18
-– autres disciplines (économie familiale, alimentation et
-classe 16(14)
-textile ainsi que travaux manuels) :
+classe 19
+– autres disciplines (économie familiale, alimentation,
+classe 16(15)
+textile, travaux manuels et expression orale) :
 b) maîtresses et maîtres en formation dans l'enseignement
 professionnel :
 1° maîtresses et maîtres de formation et d’enseignement
@@ -279,44 +286,45 @@ c) maîtresses et maîtres stagiaires en responsabilité :
 classe 18
 2° maîtresses et maîtres de disciplines spéciales :
 – éducation physique :
-classe 16
-– autres disciplines (économie familiale, alimentation et
-textile, ainsi que travaux manuels) :
-classe 14(14)
-d) suppléantes et suppléants dans l'enseignement secondaire :
+classe 17
+– autres disciplines (économie familiale, alimentation,
+textile, travaux manuels et expression orale) :
+classe 14(15)
 Source SILGENEVE PUBLIC, 4
 
-rsGE B 5 15.10: Règlement relatif au traitement des chargées et chargés d'enseignement, ...
-maîtresses et maîtres d’enseignement général ou de
+rsGE B 5 15.10: Règlement relatif au traitement des membres du personnel enseignant non nommé(15) ...
+d)
+
+e)
+
+suppléantes et suppléants dans l'enseignement secondaire :
+1° maîtresses et maîtres d’enseignement général ou de
 formation et d’enseignement professionnel :
 2° maîtresses et maîtres de métiers :
 3° maîtresses et maîtres d'enseignement spécial :
 – éducation physique :
-– autres disciplines (alimentation et textile, ainsi que
-travaux manuels) :
+– autres disciplines (économie familiale, alimentation,
+textile, travaux manuels et expression orale) :
 suppléantes et suppléants auxiliaires :
 1° maîtresses et maîtres d’enseignement général ou de
 formation et d’enseignement professionnel :
 2° maîtresses et maîtres de métiers :
 3° maîtresses et maîtres d'enseignement spécial :
 – éducation physique :
-– autres disciplines (alimentation et textile, ainsi que
-travaux manuels) :
-1°
-
-e)
+– autres disciplines (économie familiale, alimentation,
+textile, travaux manuels et expression orale) :
 
 Chapitre IV
 
 classe 18(12)
 classe 17(12)
-classe 16
-classe 14(14)
+classe 17
+classe 14(15)
 
 classe 16(12)
 classe 15(12)
-classe 14
-classe 12(14)
+classe 15
+classe 12(15)
 
 Dispositions finales et transitoires
 
@@ -340,29 +348,28 @@ Dès cette date, la position dans la classe de traitement est en conséquence au
 3 Les maîtresses et maîtres en formation admis à l’institut de formation de l’enseignement secondaire à la
 rentrée 2001-2002 se voient octroyer la contre-valeur d'une augmentation annuelle au 1er septembre 2002. Dès
 cette date, la position dans la classe de traitement est en conséquence augmentée d'une unité.
+Modification du 22 mars 2023
+4 L'article 10, lettre a, chiffre 2, et lettre b, chiffre 2, concernant les spécialistes en éducation physique, et l'article
+12, lettre a, chiffre 3, premier tiret, lettre c, chiffre 2, premier tiret, lettre d, chiffre 3, premier tiret, et lettre e,
+chiffre 3, premier tiret, sont applicables avec effet au 1er octobre 2019.(15)
+5 L'article 10, lettre a, chiffre 2, et lettre b, chiffre 2, concernant les spécialistes en santé sexuelle et bien-être,
+est applicable avec effet au 1er juin 2022.(15)
+6 L'article 12, lettre c, chiffre 2, deuxième tiret, lettre d, chiffre 3, deuxième tiret, et lettre e, chiffre 3, deuxième
+tiret, prend effet au 1er août 2023.(15)
 
 RSG
 
 Intitulé
 
-B 5 15.10 Règlement relatif au traitement
-des chargées et chargés
-d'enseignement, maîtresses et
-maîtres en formation de
-l'enseignement secondaire,
-maîtresses et maîtres stagiaires
-en responsabilité, suppléantes
-et suppléants dans
-l'enseignement primaire, ainsi
-que suppléantes et suppléants
-dans l'enseignement secondaire
+B 5 15.10 R relatif au traitement des
+membres du personnel
+enseignant non nommé
 Modifications :
 1. n.t. : 5/2
-2. n.t. : 12/a 1°-2°, 12/b 1°-2°, 12/c 2°
+2. n.t. : 12/a 1°, 12/a 2°, 12/b 1°, 12/b 2°,
+12/c 2°
 3. n.t. : 10
 4. n.t. : chap. I, 2/3, 4/4, 5/3
-5. n.t. : rectification selon 7C/1, B 2 05
-(2/2b, 4/2)
 
 Date
 d'adoption
@@ -376,19 +383,20 @@ vigueur
 
 22.10.2003
 29.11.2004
-27.06.2007
-18.12.2008
-18.05.2010
 
 30.10.2003
 01.09.2003
+
+27.06.2007
+18.12.2008
+
 01.09.2007
 01.01.2009
-18.05.2010
-
 Source SILGENEVE PUBLIC, 5
 
-rsGE B 5 15.10: Règlement relatif au traitement des chargées et chargés d'enseignement, ...
+rsGE B 5 15.10: Règlement relatif au traitement des membres du personnel enseignant non nommé(15) ...
+5. n.t. : rectification selon 7C/1, B 2 05
+(2/2b, 4/2)
 6. n.t. : intitulé du règlement, 9, 11, 12
 7. n.t. : rectification selon 7C/1, B 2 05
 (2°cons., 5/2)
@@ -403,6 +411,14 @@ rsGE B 5 15.10: Règlement relatif au traitement des chargées et chargés d'ens
 (2/2b, 4/2, 11/c)
 14. n.t. : 9, 10, 12/a 3°, 12/c 2°, 12/d 3°,
 12/e 3°
+15. n. : 15/4, 15/5, 15/6;
+n.t. : intitulé du règlement, chap. I, 9, 10,
+chap. III, 11 phr. 1, 12 phr. 1, 12/a 3°,
+12/c 2°, 12/d 3°, 12/e 3°
+
+18.05.2010
+
+18.05.2010
 
 09.06.2010
 31.08.2010
@@ -429,5 +445,9 @@ rsGE B 5 15.10: Règlement relatif au traitement des chargées et chargés d'ens
 24.02.2021
 
 01.10.2019
+
+22.03.2023
+
+29.03.2023
 
 Source SILGENEVE PUBLIC, 6
