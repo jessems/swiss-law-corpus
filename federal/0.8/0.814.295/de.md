@@ -4,8 +4,8 @@ sr: "0.814.295"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/889"
 title: "Internationales Übereinkommen von 2001 vom 5. Oktober 2001 über die Beschränkung des Einsatzes schädlicher Bewuchsschutzsysteme auf Schiffen (mit Anlagen)"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/889/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2013-889-20230101-de-xml.xml"
+version: "2023-03-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/889/20230329/de/xml/fedlex-data-admin-ch-eli-cc-2013-889-20230329-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Internationales Übereinkommen von 2001 <br>über die Beschränkung des Einsatze
 
 Abgeschlossen in London am 5. Oktober 2001 <br>Von der Bundesversammlung genehmigt am 22. März 2013[^1] <br>Schweizerische Beitrittsurkunde hinterlegt am 24. September 2013 <br>In Kraft getreten für die Schweiz am 24. Dezember 2013
 
-(Stand am 1. Januar 2023)
+(Stand am 29. März 2023)
 
 Die Vertragsparteien dieses Übereinkommens,
 
@@ -329,7 +329,7 @@ Geschehen zu London am 5. Oktober 2001.
 
 Anlagen 1–4
 
-Geltungsbereich am 21. August 2019
+Geltungsbereich am 29. März 2023
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -349,7 +349,8 @@ Geltungsbereich am 21. August 2019
 | Hongkong | 15. Februar | 2016 | 15. Februar | 2016 |
 | Macau | 7. März | 2011 | 7. Juni | 2011 |
 | Cook-Inseln | 12. März | 2007 B | 17. September | 2008 |
-| Deutschland | 20. August | 2008 | 20. November | 2008 |
+| Côte d’Ivoire | 17. März | 2023 B | 17. Juni | 2023 |
+| Deutschland | 20. August | 2008 B | 20. November | 2008 |
 | Dänemark<sup>*</sup> <sup>a</sup> | 19. Februar | 2003 U | 17. September | 2008 |
 | Färöer | 4. Juni | 2010 | 4. Juni | 2010 |
 | Estland | 23. Januar | 2009 B | 23. April | 2009 |
@@ -360,18 +361,20 @@ Geltungsbereich am 21. August 2019
 | Georgien | 13. September | 2018 B | 13. Dezember | 2018 |
 | Grenada | 26. Juli | 2018 B | 26. Oktober | 2018 |
 | Griechenland | 22. Dezember | 2005 B | 17. September | 2008 |
+| Guinea-Bissau | 12. Mai | 2022 B | 12. August | 2022 |
 | Guyana | 20. Februar | 2019 B | 20. Mai | 2019 |
-| Indien | 24. April | 2015 | 27. Juli | 2015 |
+| Indien | 24. April | 2015 B | 27. Juli | 2015 |
 | Indonesien | 11. September | 2014 B | 11. Dezember | 2014 |
 | Iran<sup>*</sup> | 6. April | 2011 B | 6. Juli | 2011 |
 | Irland | 20. Oktober | 2011 B | 20. Januar | 2012 |
 | Italien | 21. Januar | 2013 B | 21. April | 2013 |
 | Japan | 8. Juli | 2003 B | 17. September | 2008 |
-| Jordanien | 24. März | 2010 | 24. Juni | 2010 |
-| Kanada | 8. April | 2010 | 8. Juli | 2010 |
+| Jordanien | 24. März | 2010 B | 24. Juni | 2010 |
+| Kanada | 8. April | 2010 B | 8. Juli | 2010 |
 | Kenia | 7. Juli | 2015 B | 7. Oktober | 2015 |
 | Kiribati | 5. Februar | 2007 B | 17. September | 2008 |
-| Kongo (Kinshasa) | 19. Mai | 2014 | 19. August | 2014 |
+| Kongo (Kinshasa) | 19. Mai | 2014 B | 19. August | 2014 |
+| Korea (Nord-) | 21. August | 2020 B | 21. November | 2020 |
 | Korea (Süd-) | 24. Juli | 2008 B | 24. Oktober | 2008 |
 | Kroatien | 2. Dezember | 2006 B | 17. September | 2008 |
 | Lettland | 9. Dezember | 2003 B | 17. September | 2008 |
@@ -380,13 +383,14 @@ Geltungsbereich am 21. August 2019
 | Litauen | 29. Januar | 2007 B | 17. September | 2008 |
 | Luxemburg | 21. November | 2005 B | 17. September | 2008 |
 | Madagaskar | 26. Juli | 2019 B | 26. Oktober | 2019 |
-| Malaysia | 27. September | 2010 | 27. Dezember | 2010 |
+| Malaysia | 27. September | 2010 B | 27. Dezember | 2010 |
 | Malta | 27. März | 2009 B | 27. Juni | 2009 |
 | Marokko | 17. April | 2010 | 14. Juli | 2010 |
 | Marshallinseln | 9. Mai | 2008 B | 17. September | 2008 |
 | Mexiko | 7. Juni | 2006 B | 17. September | 2008 |
 | Mongolei | 28. September | 2011 B | 28. Dezember | 2011 |
 | Montenegro | 29. November | 2011 B | 29. Februar | 2012 |
+| Myanmar | 17. August | 2022 B | 17. November | 2022 |
 | Niederlande<sup>*</sup> | 16. April | 2008 B | 17. September | 2008 |
 | Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 10. Oktober | 2010 | 10. Oktober | 2010 |
 | Nigeria | 5. März | 2003 B | 17. September | 2008 |
@@ -400,7 +404,8 @@ Geltungsbereich am 21. August 2019
 | Polen | 9. August | 2004 B | 17. September | 2008 |
 | Portugal | 8. Januar | 2019 B | 8. April | 2019 |
 | Rumänien | 16. Februar | 2005 B | 17. September | 2008 |
-| Russland | 19. Oktober | 2012 | 19. Januar | 2012 |
+| Russland | 19. Oktober | 2012 B | 19. Januar | 2012 |
+| São Tomé und Príncipe | 15. August | 2022 B | 15. November | 2022 |
 | Saudi-Arabien | 25. April | 2018 B | 25. Juli | 2018 |
 | Schweden | 10. Dezember | 2003 | 17. September | 2008 |
 | Schweiz | 24. September | 2013 B | 24. Dezember | 2013 |
@@ -410,18 +415,19 @@ Geltungsbereich am 21. August 2019
 | Slowenien | 18. Mai | 2007 B | 17. September | 2008 |
 | Spanien | 16. Februar | 2004 B | 17. September | 2008 |
 | St. Kitts und Nevis | 30. August | 2005 B | 17. September | 2008 |
+| St. Lucia | 2. Dezember | 2020 B | 2. März | 2021 |
 | Syrien<sup>*</sup> | 24. April | 2009 B | 24. Juli | 2009 |
 | Südafrika | 2. Juli | 2008 B | 2. Oktober | 2008 |
 | Togo | 6. Februar | 2017 B | 6. Mai | 2017 |
 | Tonga | 16. April | 2014 B | 16. Juli | 2014 |
-| Trinidad und Tobago | 3. Januar | 2012 | 3. April | 2012 |
+| Trinidad und Tobago | 3. Januar | 2012 B | 3. April | 2012 |
 | Tunesien | 5. September | 2011 B | 5. Dezember | 2011 |
 | Türkei* | 30. November | 2018 B | 28. Februar | 2019 |
 | Tuvalu | 2. Dezember | 2005 B | 17. September | 2008 |
 | Ukraine* | 15. Juni | 2017 B | 15. Juni | 2017 |
-| Ungarn | 30. Januar | 2008 | 17. November | 2008 |
+| Ungarn | 30. Januar | 2008 B | 17. November | 2008 |
 | Uruguay | 26. März | 2013 B | 26. Juni | 2013 |
-| Vanuatu | 20. August | 2008 | 20. November | 2008 |
+| Vanuatu | 20. August | 2008 B | 20. November | 2008 |
 | Vereinigte Staaten<sup>*</sup> | 21. August | 2012 | 21. November | 2012 |
 | Vereinigtes Königreich | 7. Juni | 2010 B | 7. September | 2010 |
 | Britische Jungferninseln | 9. September | 2013 | 9. September | 2013 |
