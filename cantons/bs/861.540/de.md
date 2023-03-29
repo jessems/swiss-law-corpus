@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "861.540"
 title: "Verordnung über den Schutz von Wohnraum"
 lang: "de"
-version: "2022-05-28"
-source: "https://www.lexfind.ch/tolv/218134/de"
+version: "2023-03-30"
+source: "https://www.lexfind.ch/tolv/254696/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33923"
 format: "pdf"
 ---
@@ -15,10 +15,9 @@ Sozialer Wohnungsbau / Erhaltung von Wohnraum
 
 Verordnung über den Schutz von Wohnraum
 (Wohnraumschutzverordnung, WRSchV)
-Vom 26. April 2022 (Stand 28. Mai 2022)
+Vom 26. April 2022 (Stand 30. März 2023)
 Der Regierungsrat des Kantons Basel-Stadt,
-gestützt auf das Gesetz über die Wohnraumförderung (Wohnraumfördergesetz; WRFG) vom
-5. Juni 2013 1), unter Verweis auf seine Erläuterungen Nr. P220025,
+gestützt auf das Gesetz über die Wohnraumförderung (Wohnraumfördergesetz; WRFG) vom 5. Juni 2013 1), unter Verweis auf seine Erläuterungen Nr. P220025,
 beschliesst:
 
 1. Allgemeine Bestimmungen und Definitionen
@@ -211,7 +210,7 @@ d)
 der Nutzungszweck nicht mehr gegeben ist.
 1
 
-Das Bau- und Gastgewerbeinspektorat entscheidet aufgrund der Gesuchsunterlagen und nach allfälli ger Durchführung eines Augenscheins, ob eine offensichtliche Vernachlässigung des Gebäudeunterhalts vorliegt.
+Das Bau- und Gastgewerbeinspektorat entscheidet aufgrund der Gesuchsunterlagen und nach allfälliger Durchführung eines Augenscheins, ob eine offensichtliche Vernachlässigung des Gebäudeunterhalts vorliegt.
 2
 
 3. Bewilligung bei Abbruch und Ersatzneubau, Umwandlung in Stockwerkeigentum
@@ -260,10 +259,9 @@ c)
 die Festlegung, die Grundbuchanmerkung und die Kontrolle von Auflagen gemäss dieser
 Verordnung für die Bewilligung;
 d)
-den Entscheid über die maximalen Nettomietzinsen bei Ersatzneubau zu Gesuchen betref fend Bewilligung bei Abbruch gemäss § 7 WRFG;
-e)
-den Entscheid über die maximalen Mietzinsaufschläge sowie das Rückkehrrecht zu Gesuchen betreffend Bewilligung bei Sanierung, Renovation und Umbau gemäss §§ 8a - 8e
-WRFG;
+den Entscheid über die maximalen Nettomietzinsen bei Ersatzneubau zu Gesuchen betreffend Bewilligung bei Abbruch gemäss § 7 WRFG;
+e) *
+den Entscheid über die maximalen Mietzinsaufschläge zu Gesuchen betreffend Bewilligung bei Sanierung, Renovation und Umbau gemäss §§ 8a - 8e WRFG;
 f)
 die Kontrolle der Einhaltung der Auflagen gemäss der Bewilligung;
 g)
@@ -288,8 +286,7 @@ Verfügungen der Wohnschutzkommission können nach den Bestimmungen des Gesetzes
 Verfassungs- und Verwaltungsrechtspflege (VRPG) vom 14. Juni 1928 beim Verwaltungsgericht
 angefochten werden.
 5
-Rekurse gegen Verfügungen in Bausachen sowie gegen Verfügungen, für welche die Koordinationspflicht nach dem Bundesgesetz über die Raumplanung (Raumplanungsgesetz, RPG) vom
-22. Juni 1979 gilt, werden von der Baurekurskommission beurteilt.
+Rekurse gegen Verfügungen in Bausachen sowie gegen Verfügungen, für welche die Koordinationspflicht nach dem Bundesgesetz über die Raumplanung (Raumplanungsgesetz, RPG) vom 22. Juni 1979 gilt, werden von der Baurekurskommission beurteilt.
 1
 
 3.2. Bewilligungsverfahren der Wohnschutzkommission bei Abbruch und Ersatzneubau
@@ -308,7 +305,7 @@ ist der Mietzinskontrolle durch die Wohnschutzkommission gemäss § 8b WRFG unte
 Nach Rechtskraft der Bewilligung erfolgt durch die Wohnschutzkommission die Anmerkung im
 Grundbuch gemäss § 8f Abs. 2 WRFG.
 4
-Die jeweils massgebenden Netto-Mietzinsen werden jährlich anhand der Formel in Anhang 2 ermit telt. Die Fachstelle Grundstücksbewertung ermittelt die Landwertkategorien und teilt diese der Wohn schutzkommission mit.
+Die jeweils massgebenden Netto-Mietzinsen werden jährlich anhand der Formel in Anhang 2 ermit telt. Die Fachstelle Grundstücksbewertung ermittelt die Landwertkategorien und teilt diese der Wohnschutzkommission mit.
 1
 
 4
@@ -348,23 +345,9 @@ Verordnung über die Miete und Pacht von Wohn- und Geschäftsräumen (VMWG) vom 
 vorliegt oder seitens der Vermieterschaft geltend gemacht wird.
 1
 
-§ 21
+§ 21 *
 
-Rückkehrrecht
-
-Die Gesuchstellerin oder der Gesuchsteller hat im umfassenden Bewilligungsverfahren durch ein von
-ihr beziehungsweise ihm unterzeichnetes amtliches Formular nachzuweisen, dass das Rückkehrrecht
-der Mieterschaft gemäss § 8a Abs. 3 lit. a WRFG gewährt wird. Die Gesuchstellerin oder der Gesuchsteller hat der Mieterschaft eine Kopie des unterzeichneten Formulars zuzusenden.
-2
-Das Rückkehrrecht der Mieterschaft darf nicht von weiteren Voraussetzungen oder Bedingungen als
-den im amtlichen Formular aufgeführten abhängig gemacht werden und hat sich bei Sanierung auf
-denselben Mietwohnraum, bei Umbau auf denselben Mietwohnraum oder eine nach Lage, Grösse,
-Zimmerzahl und Ausstattung vergleichbaren Mietwohnraum in der umgebauten Liegenschaft zu beziehen. Im Zeitpunkt der Gesuchseingabe auf unbefristete Zeit abgeschlossene Mietverträge dürfen
-nicht durch auf befristete Zeit abgeschlossene Mietverträge ersetzt werden.
-3
-Die Gesuchstellerin oder der Gesuchsteller hat, auf entsprechende Aufforderung der Wohnschutzkommission hin, nachzuweisen, dass der betroffenen Mieterschaft die gemäss Abs. 1 festgehaltene
-Rückkehr gehörig angeboten beziehungsweise gewährt wurde.
-1
+…
 
 § 22
 
@@ -375,13 +358,7 @@ Bei der Beurteilung, ob die Wohnung in derselben Kategorie verbleibt, berücksic
 Sofern einzelne bauliche Massnahmen dem Verbleib der Wohnung in derselben Kategorie entgegenstehen, sind diese in der Berechnung der zulässigen Mietzinsaufschläge nicht zu berücksichtigen.
 1
 
-5
-
-Sozialer Wohnungsbau / Erhaltung von Wohnraum
-
 § 23
-
-861.540
 
 Allgemeine Verfahrensbestimmungen
 
@@ -398,7 +375,14 @@ vereinfachte Bewilligungsverfahren oder das umfassende Bewilligungsverfahren bea
 Parteien des Bewilligungsverfahrens sind die Gesuchstellerin oder der Gesuchsteller sowie die
 Eigentümerschaft. Der Mieterschaft und den privaten kantonalen Organisationen im Kanton gemäss
 Anhang 3 kommt im Bewilligungsverfahren keine Parteistellung zu.
+1
+
 5
+
+Sozialer Wohnungsbau / Erhaltung von Wohnraum
+
+861.540
+
 Die Wohnschutzkommission informiert private kantonale Organisationen im Kanton gemäss Anhang 3 in geeigneter Weise über eingegangene Gesuche.
 6
 Die Verfügung der Wohnschutzkommission ist zeitgleich an die Gesuchstellerin oder den Gesuchsteller, die betroffene Mieterschaft sowie den privaten kantonalen Organisationen im Kanton gemäss
@@ -408,7 +392,7 @@ Nach Rechtskraft der Bewilligung erfolgt durch die Wohnschutzkommission die Anme
 § 8b Abs. 1 WRFG.
 8
 Mit der Ausführung der baulichen Massnahmen darf erst nach Rechtskraft der Bewilligungen begonnen werden.
-1
+5
 
 § 24
 
@@ -419,7 +403,7 @@ Die Wohnschutzkommission prüft das Gesuch und die eingereichten Unterlagen und 
 Der maximale Mietzinsaufschlag bestimmt sich auf Grundlage der baulichen Massnahmen, der damit
 zusammenhängenden Investitionskosten sowie der Bandbreiten gemäss § 8d Abs. 1 WRFG.
 3
-Die Wohnschutzkommission prüft die nach Art des Aufwandes und auf die jeweils betroffenen Woh nungen aufgeschlüsselte Kostenzusammenstellung, die darin enthaltenen baulichen Massnahmen sowie die Investitionskosten auf ihre Konformität mit den überwiegenden Bedürfnissen der Wohnbevölkerung gemäss § 5 Abs. 1. Gleichzeitig prüft sie, ob das Vorhaben dazu führt, dass die Wohnung gemäss § 22 in derselben Kategorie verbleibt. Wird festgestellt, dass einzelne bauliche Massnahmen § 5
+Die Wohnschutzkommission prüft die nach Art des Aufwandes und auf die jeweils betroffenen Wohnungen aufgeschlüsselte Kostenzusammenstellung, die darin enthaltenen baulichen Massnahmen sowie die Investitionskosten auf ihre Konformität mit den überwiegenden Bedürfnissen der Wohnbevölkerung gemäss § 5 Abs. 1. Gleichzeitig prüft sie, ob das Vorhaben dazu führt, dass die Wohnung gemäss § 22 in derselben Kategorie verbleibt. Wird festgestellt, dass einzelne bauliche Massnahmen § 5
 Abs. 1 oder § 22 zuwiderlaufen, werden die Investitionskosten dieser baulichen Massnahme für die
 Berechnung des Mietzinsaufschlages nicht berücksichtigt.
 4
@@ -427,7 +411,7 @@ Wird durch die Gesuchstellerin oder den Gesuchsteller eine Senkung oder Erhöhun
 gemäss § 8d Abs. 2 WRFG geltend gemacht und nachgewiesen, kann die Wohnschutzkommission die
 in § 8d Abs. 1 WRFG festgelegten Pauschalen um maximal 20 Prozentpunkte senken oder erhöhen.
 5
-Der Mietzinsaufschlag pro Monat bestimmt sich anhand der nach Abs. 2 und 3 bestimmten überwälz baren Investitionskosten wie folgt:
+Der Mietzinsaufschlag pro Monat bestimmt sich anhand der nach Abs. 2 und 3 bestimmten überwälzbaren Investitionskosten wie folgt:
 Maximaler Mietzinsaufschlag pro Monat = auf maximal 50 % beschränkter wertvermehrender Anteil
 der Investitionskosten x Überwälzungssatz gemäss Anhang 1 dividiert durch 12.
 Übersteigt der so berechnete maximale Mietzinsaufschlag die Bandbreiten gemäss § 8d Abs. 1
@@ -436,13 +420,7 @@ WRFG, ist, unter Vorbehalt der Erhöhung oder Senkung der Pauschalen gemäss Abs
 Der jeweils massgebende Überwälzungssatz wird anhand der Formel in Anhang 1 ermittelt.
 1
 
-6
-
-Sozialer Wohnungsbau / Erhaltung von Wohnraum
-
 § 25
-
-861.540
 
 Umfassendes Bewilligungsverfahren
 
@@ -450,9 +428,16 @@ Die Wohnschutzkommission prüft das begründete Gesuch und die eingereichten Unt
 2
 Der maximale Mietzinsaufschlag bestimmt sich auf Grundlage der baulichen Massnahme und der damit zusammenhängenden Investitionskosten.
 3
-Die Wohnschutzkommission prüft die nach Art des Aufwandes und auf die jeweils betroffenen Woh nungen aufgeschlüsselte Kostenzusammenstellung, die darin enthaltenen baulichen Massnahmen sowie die Investitionskosten auf ihre Konformität mit den überwiegenden Bedürfnissen der Wohnbevölkerung, dem Charakter der Quartiere, dem aktuellen Wohnbestand sowie den bestehenden Wohn- und
+Die Wohnschutzkommission prüft die nach Art des Aufwandes und auf die jeweils betroffenen Wohnungen aufgeschlüsselte Kostenzusammenstellung, die darin enthaltenen baulichen Massnahmen sowie die Investitionskosten auf ihre Konformität mit den überwiegenden Bedürfnissen der Wohnbevölkerung, dem Charakter der Quartiere, dem aktuellen Wohnbestand sowie den bestehenden Wohn- und
 Lebensverhältnissen gemäss § 5. Es sind ausschliesslich bauliche Massnahmen und deren Investitionskosten zu berücksichtigen, welche kumulativ die Kriterien gemäss § 8e Abs. 3 lit. a - d WRFG erfül len. Wird festgestellt, dass einzelne bauliche Massnahmen § 5 zuwiderlaufen, werden die Investitionskosten dieser baulichen Massnahme für die Berechnung des Mietzinsaufschlages nicht berücksichtigt.
-4
+1
+
+6
+
+Sozialer Wohnungsbau / Erhaltung von Wohnraum
+
+861.540
+
 Gleichzeitig prüft sie, ob das Vorhaben dazu führt, dass die Wohnung gemäss § 22 in derselben Kategorie verbleibt. Wird festgestellt, dass einzelne bauliche Massnahmen § 22 zuwiderlaufen, werden die
 Investitionskosten dieser baulichen Massnahme für die Berechnung des Mietzinsaufschlages nicht berücksichtigt.
 5
@@ -471,7 +456,7 @@ d)
 Wiederverwendung von Bauteilen und Einsatz von Recyclingmaterial;
 e)
 Einsatz biogener Materialien als temporäre Kohlenstoffspeicher.
-1
+4
 
 Der Mietzinsaufschlag pro Monat bestimmt sich anhand der nach Abs. 2 - 6 bestimmten überwälzbaren Investitionskosten wie folgt:
 Maximaler Mietzinsaufschlag pro Monat = auf maximal 50 % beschränkter wertvermehrender Anteil
@@ -480,17 +465,11 @@ Sofern die Gesuchstellerin oder der Gesuchsteller einen darüberhinausgehenden M
 Rahmen des Bundesrechts geltend macht und nachweist, ist dieser zum vorgenannt berechneten maximalen Mietzinsaufschlag hinzuzurechnen.
 8
 Wird im Rahmen von Sanierung, Renovation oder Umbau eine Grundrissanpassung vorgenommen,
-welche zu einer Veränderung der Zimmeranzahl wie auch der Wohnungsgrösse führt, wird der maxi male Mietzinsaufschlag für die Grundrissanpassung gemäss dem vorstehenden Abs. 7 berechnet. Davon ausgehend bestimmt sich der maximal zulässige neue Netto-Mietzins wie folgt:
+welche zu einer Veränderung der Zimmeranzahl wie auch der Wohnungsgrösse führt, wird der maximale Mietzinsaufschlag für die Grundrissanpassung gemäss dem vorstehenden Abs. 7 berechnet. Davon ausgehend bestimmt sich der maximal zulässige neue Netto-Mietzins wie folgt:
 Neuer maximaler Nettomietzins = (Bisherige Netto-Mietzinsen pro Monat + Mietzinsaufschlag gemäss Abs. 7) dividiert durch Anzahl Wohnungen neu.
 9
 Der jeweils massgebende Überwälzungssatz wird anhand der Formel in Anhang 1 ermittelt.
 7
-
-7
-
-Sozialer Wohnungsbau / Erhaltung von Wohnraum
-
-861.540
 
 3.5. Kontroll- und Mietzinskontrollverfahren
 § 26
@@ -511,9 +490,17 @@ die Einhaltung oder Nichteinhaltung der Auflagen beziehungsweise der Verfügung;
 b)
 bei Nichteinhaltung den festgestellten Verstoss sowie den nächsten verbindlichen
 Kontrolltermin;
-c)
-den Hinweis auf die Strafbarkeit nach § 20 WRFG.
 1
+
+7
+
+Sozialer Wohnungsbau / Erhaltung von Wohnraum
+
+c)
+
+861.540
+
+den Hinweis auf die Strafbarkeit nach § 20 WRFG.
 
 Stellt die Wohnschutzkommission einen Verstoss gegen § 20 WRFG fest, kann sie Anzeige bei der
 zuständigen Strafverfolgungsbehörde erstatten.
@@ -526,7 +513,7 @@ Wohnungsnot während der Kontrollfrist
 
 Werden während bestehender Kontrollfrist die maximal zulässigen Mietzinsaufschläge im vereinfachten Bewilligungsverfahren, der Überwälzungssatz oder die maximalen Netto-Mietzinsen bei
 Ersatzneubau im WRFG oder dieser Verordnung angepasst, bleibt der bisherige maximale Mietzinsaufschlag beziehungsweise der Netto-Mietzins gemäss der Verfügung der Wohnschutzkommission
-unverändert massgebend. Es besteht kein Anspruch der Eigentümerschaft zur Anpassung der bisheri gen Verfügung.
+unverändert massgebend. Es besteht kein Anspruch der Eigentümerschaft zur Anpassung der bisherigen Verfügung.
 2
 Endet während noch bestehender Kontrollfrist die Wohnungsnot gemäss § 3, enden auch die Auflagen der Wohnschutzkommission und die Kontrollpflicht.
 1
@@ -551,7 +538,102 @@ werden.
 
 Schlussbestimmung
 Diese Verordnung ist zu publizieren; sie tritt am 28. Mai 2022 in Kraft.
+
 8
+
+861.540
+
+Sozialer Wohnungsbau / Erhaltung von Wohnraum
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+26.04.2022
+
+28.05.2022
+
+Erlass
+
+Erstfassung
+
+KB 30.04.2022
+
+21.03.2023
+
+30.03.2023
+
+§ 15 Abs. 2, lit. e)
+
+geändert
+
+KB 25.03.2023
+
+21.03.2023
+
+30.03.2023
+
+§ 21
+
+aufgehoben
+
+KB 25.03.2023
+
+9
+
+861.540
+
+Sozialer Wohnungsbau / Erhaltung von Wohnraum
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+
+26.04.2022
+
+28.05.2022
+
+Erstfassung
+
+KB 30.04.2022
+
+§ 15 Abs. 2, lit. e)
+
+21.03.2023
+
+30.03.2023
+
+geändert
+
+KB 25.03.2023
+
+§ 21
+
+21.03.2023
+
+30.03.2023
+
+aufgehoben
+
+KB 25.03.2023
+
+10
 
 Sozialer Wohnungsbau / Erhaltung von Wohnraum
 
@@ -575,7 +657,7 @@ Anhang 2 861.540
 Sozialer Wohnungsbau / Erhaltung von Wohnraum
 
 Anhang 2
-Netto-Mietzinse bei Ersatzneubau
+Netto-Mietzinse bei Ersatzneubau 1)
 Zimmeranzahl
 
 1 / 1.5
@@ -641,10 +723,10 @@ Maximale Netto-Mietzinsen
 
 Netto-Mietzins Ersatzneubau ∗
 
+1) Fassung vom 26. April 2022, in Kraft seit 28. Mai 2022 (KB 30. 04.2022)
+
 Mietpreisindex Stand_neu
 Mietpreisindex Stand_alt
-
-1
 
 Sozialer Wohnungsbau / Erhaltung von Wohnraum
 
