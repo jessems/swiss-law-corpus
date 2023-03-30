@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/363"
 title: "Ordonnance du DFI du 30 mai 2011 sur les tableaux des stupéfiants, des substances psychotropes, des précurseurs et des adjuvants chimiques (Ordonnance sur les tableaux des stupéfiants, OTStup-DFI)"
 short: "OTStup-DFI"
 lang: "fr"
-version: "2023-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20230301/fr/xml/fedlex-data-admin-ch-eli-cc-2011-363-20230301-fr-xml-4.xml"
+version: "2023-03-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20230331/fr/xml/fedlex-data-admin-ch-eli-cc-2011-363-20230331-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI<br>sur les tableaux des stupéfiants, des substances psychotro
 
 (Ordonnance sur les tableaux des stupéfiants, OTStup-DFI)
 
-du 30 mai 2011 (État le 1<sup>er</sup> mars 2023)
+du 30 mai 2011 (État le 31 mars 2023)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -1424,6 +1424,17 @@ Annexe 6
 | 289 | Méphédrène N-Méthyl-1-(5-méthylthiophène-2-yl)propane-2-amine 5-Méthylméthiopropamine 5-MMPA |
 | 290 | Méthoxisopropamine 2-Isopropylamino-2-(3-méthoxyphényl)cyclohexane-1-one MXiPr |
 | 291 | Arylcyclohexylamine Toutes les substances (à l’exception des substances soumises à contrôle des tableaux a, b, d et f) dont la structure est dérivée de la phénylcyclohexylamine suite à une substitution d’une ou de plusieurs des manières suivantes: [Bild] – au niveau de l'atome d’azote du groupe aminé avec des structures alkyl ou alkényl à n’importe quelle extension, ou avec des structures cycliques ou hétérocycliques incluant l’atome d’azote;– au niveau du cycle cyclohexyl par des groupes alkyl, aryl, arylalkyl, hydroxy, alkoxy ou oxo à n'importe quelle extension;– au niveau de l’aromate avec des groupes halogène, alkoxy, alkyl ou hydroxy à n’importe quelle extension, quel que soit le système aromatique. L’usage industriel de même que l’usage scientifique sont soustraits au contrôle. L'usage privé n'est pas soustrait au contrôle. |
+| 292 | 4-HO-DET 3-[2-(dipropylamino)éthyl]-1H-indol-4-ole 4-hydroxy-N,N-dipropyltryptamine |
+| 293 | Ortho-desméthyltramadol 3-[2-((diméthylamino)méthyl)-1-hydroxycyclohexyl]phénol O-DMST L’usage industriel de même que l’usage scientifique sont soustraits au contrôle. L’usage privé n’est pas soustrait au contrôle. |
+| 294 | BZO-4ène-POXIZID N-[(Z)-(2-oxo-1-(pent-4-ényl)indoline-3-ylidène)amino]benzamide |
+| 295 | ADB-HEXINACA N-(1-amino-3,3-diméthyl-1-oxobutane-2-yl)-1-hexyl-1H-indazole-3-carboxamide |
+| 296 | MDMB-5Br-INACA Méthyl-2-[5-bromo-1H-indazole-3-carboxamide]-3,3-diméthylbutanoate |
+| 297 | Flubrotizolam 2-bromo-4-(2-fluorophényl)-9-méthyl-6H-thiéno[3,2-f][1,2,4]triazolo[4,3 a][1,4]diazépine L’usage industriel de même que l’usage scientifique sont soustraits au contrôle. L’usage privé n’est pas soustrait au contrôle. |
+| 298 | Cumyl-CBMégaclone 5-(cyclobutylméthyl)-2,5-dihydro-2-(2-phénylpropane-2-yl)-1H-pyrido[4,3‑b]indol-1-one |
+| 299 | ADMB-B-5Br-INACA 5-bromo-1-butyl-N-(1-carbamoyl-2,2-diméthyl-propyl)indazole-3-carboxamide |
+| 300 | Etonitazépipne 2-[(4-éthoxyphényl)méthyl]-5-nitro-1-(2-pipéridine-1-yléthyl)-1H-benzimidazole |
+| 301 | Hexahydrocannabinol 6a,7,8,9,10,10a-hexahydro-6,6,9-triméthyl-3-pentyl-6H-dibenzo[b,d]pyrane‑1-ole HHC |
+| 302 | Hydroxétamine 2-(éthylamino)-2-(3-hydroxyphényl)cyclohexane-1-on HXE |
 
 Annexe 7
 
