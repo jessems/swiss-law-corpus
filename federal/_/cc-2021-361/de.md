@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/361"
 title: "Abkommen vom 13. Mai 2021 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Italien über die gegenseitige Anerkennung und den Umtausch von Führerausweisen (mit Anhang)"
 lang: "de"
-version: "2021-06-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/361/20210612/de/xml/fedlex-data-admin-ch-eli-cc-2021-361-20210612-de-xml-2.xml"
+version: "2023-03-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/361/20230331/de/xml/fedlex-data-admin-ch-eli-cc-2021-361-20230331-de-xml-15.xml"
 format: "akn"
 ---
 
@@ -20,7 +20,7 @@ Abgeschlossen am 13. Mai 2021
 
 In Kraft getreten durch Notenaustausch am 12. Juni 2021
 
-(Stand am 12. Juni 2021)
+(Stand am 31. März 2023)
 
 Der Schweizerische Bundesrat <br>und
 
@@ -173,21 +173,23 @@ Anhang
 
 (neuste Modelle zuerst, älteste zuletzt aufgeführt)
 
-1) Führerausweis im Kreditkartenformat. Ausstellende Behörde: kantonales Amt. Ausgestellt seit dem 1. April 2003. Kann in deutscher, französischer, italienischer oder romanischer Sprache verfasst sein. Unter Punkt 9. (Vorderseite) und in Spalte 9. (Rückseite) sind ausschliesslich diejenigen Fahrzeugkategorien aufgeführt, für die der Führerausweis gültig ist. Der Führerausweis ist unbefristet, ausgenommen in den Fällen, in denen unter Punkt 4b. ein Ablaufdatum angegeben ist.
+1) Führerausweis im Kreditkartenformat. Ausstellende Behörde: kantonales Amt. Ausgestellt seit dem 15. April 2023. Kann in deutscher, französischer, italienischer oder romanischer Sprache verfasst sein. Unter Punkt 9. (Vorderseite) und in Spalte 9. (Rückseite) sind ausschliesslich diejenigen Fahrzeugkategorien aufgeführt, für die der Führerausweis gültig ist. Der Führerausweis ist unbefristet, ausgenommen in den Fällen, in denen unter Punkt 4b. ein Ablaufdatum angegeben ist.
 
-2) «Blaues» Modell, Version 1. Ausstellende Behörde: kantonales Amt. Ausgestellt vom 01.01.1992 bis zum 31.03.2003, mit Übergangsfrist ab 01.06.1991.
+2) Führerausweis im Kreditkartenformat. Ausstellende Behörde: kantonales Amt. Ausgestellt seit dem 1. April 2003. Kann in deutscher, französischer, italienischer oder romanischer Sprache verfasst sein. Unter Punkt 9. (Vorderseite) und in Spalte 9. (Rückseite) sind ausschliesslich diejenigen Fahrzeugkategorien aufgeführt, für die der Führerausweis gültig ist. Der Führerausweis ist unbefristet, ausgenommen in den Fällen, in denen unter Punkt 4b. ein Ablaufdatum angegeben ist.
 
-3) «Blaues» Modell, Version 2. Ausstellende Behörde: kantonales Amt. Ausgestellt vom 01.01.1992 bis zum 31.03.2003, mit Übergangsfrist ab 01.06.1991.
+3) «Blaues» Modell, Version 1. Ausstellende Behörde: kantonales Amt. Ausgestellt vom 01.01.1992 bis zum 31.03.2003, mit Übergangsfrist ab 01.06.1991.
 
-4) «Blaues» Modell, Version 2a. Ausstellende Behörde: kantonales Amt. Ausgestellt vom 01.01.1992 bis zum 31.03.2003, mit Übergangsfrist ab 01.06.1991.
+4) «Blaues» Modell, Version 2. Ausstellende Behörde: kantonales Amt. Ausgestellt vom 01.01.1992 bis zum 31.03.2003, mit Übergangsfrist ab 01.06.1991.
 
-5) «Blaues» Modell. Ausstellende Behörde: kantonales Amt. Ausgestellt von 1977 bis 1991.
+5) «Blaues» Modell, Version 2a. Ausstellende Behörde: kantonales Amt. Ausgestellt vom 01.01.1992 bis zum 31.03.2003, mit Übergangsfrist ab 01.06.1991.
 
-6) «Blaues» Modell. Ausstellende Behörde: kantonales Amt. Ausgestellt bis 1977.
+6) «Blaues» Modell. Ausstellende Behörde: kantonales Amt. Ausgestellt von 1977 bis 1991.
+
+7) «Blaues» Modell. Ausstellende Behörde: kantonales Amt. Ausgestellt bis 1977.
 
 ## In Italien ausgestellte Führerausweismodelle
 
-(älteste Modelle zuerst, neuste zuletzt aufgeführt).
+(älteste Modelle zuerst, neuste zuletzt aufgeführt)
 
 1) Führerausweismodell MC 701/MEC. Ausstellende Behörde: der Präfekt. Ausgestellt von 1959–1989.
 
@@ -225,13 +227,17 @@ Unbefristeter schweizerischer Führerausweis
 
 [Bild]
 
+### Modell 2
+
+Unbefristeter schweizerischer Führerausweis
+
+[Bild]
+
+[Bild]
+
 Schweizerischer Führerausweis mit Ablaufdatum unter Punkt 4b
 
 [Bild]
-
-[Bild]
-
-### Modell 2
 
 [Bild]
 
@@ -248,6 +254,10 @@ Schweizerischer Führerausweis mit Ablaufdatum unter Punkt 4b
 [Bild]
 
 ### Modell 6
+
+[Bild]
+
+### Modell 7
 
 [Bild]
 
@@ -387,7 +397,7 @@ Elenco/Liste/Liste:
 
 <sup>(1)</sup> biffer ce qui *ne* convient *pas*
 
-<sup>(1)</sup>*nicht*Zutreffendes streichen
+<sup>(1)</sup> *nicht*Zutreffendes streichen
 
 ### I Äquivalenztabelle
 

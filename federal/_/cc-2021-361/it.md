@@ -3,24 +3,22 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/361"
 title: "Accordo del 13 maggio 2021 tra il Consiglio federale svizzero e il Governo della Repubblica Italiana per il riconoscimento reciproco in materia di conversione di patenti di guida (con all.)"
 lang: "it"
-version: "2021-06-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/361/20210612/it/xml/fedlex-data-admin-ch-eli-cc-2021-361-20210612-it-xml-2.xml"
+version: "2023-03-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/361/20230331/it/xml/fedlex-data-admin-ch-eli-cc-2021-361-20230331-it-xml-15.xml"
 format: "akn"
 ---
 
 0.741.531.945.4
 
-<sup>RU</sup>**2021** 361
+RU **2021** 361
 
 *Testo originale*
 
-Accordo <br>tra il Consiglio federale svizzero e<br>il Governo della Repubblica Italiana per il riconoscimento reciproco in materia di conversione di patenti di guida
+Accordo <br>tra il Consiglio federale svizzero e <br>il Governo della Repubblica Italiana per il riconoscimento reciproco in materia di conversione di patenti di guida
 
-Adottato il 13 maggio 2021
+Adottato il 13 maggio 2021<br>Entrato in vigore mediante scambio di note il 12 giugno 2021
 
-Entrato in vigore mediante scambio di note il 12 giugno 2021
-
-(Stato 12 giugno 2021)
+(Stato 31 marzo 2023)
 
 Il Consiglio federale svizzero<br>e<br>il Governo della Repubblica Italiana,<br>di seguito denominati «Parti»,
 
@@ -171,45 +169,47 @@ Allegato
 
 (elencati dal più recente al più vecchio)
 
-1) Licenza formato carta di credito. Autorità preposta al rilascio: ufficio cantonale. Rilasciata dal 1° aprile 2003. Il modello può essere redatto in lingua tedesca, francese, italiana e romancia. Al punto 9 (sul fronte) e alla colonna 9 (sul retro) sono indicate esclusivamente le categorie per cui la patente è valida. La patente ha validità illimitata tranne nei casi in cui al punto 4b è indicata la data scadenza.
+1) Licenza formato carta di credito. Autorità preposta al rilascio: ufficio cantonale. Rilasciata dal 15 aprile 2023. Il modello può essere redatto in lingua tedesca, francese, italiana e romancia. Al punto 9 (sul fronte) e alla colonna 9 (sul retro) sono indicate esclusivamente le categorie per cui la patente è valida. La patente ha validità illimitata tranne nei casi in cui al punto 4b è indicata la data scadenza.
 
-2) Modello «blu», versione 1. Autorità preposta al rilascio: ufficio cantonale. Rilasciata dal 01.01.1992 al 31.03.2003, con periodo transitorio dal 01.06.1991.
+2) Licenza formato carta di credito. Autorità preposta al rilascio: ufficio cantonale. Rilasciata dal 1° aprile 2003. Il modello può essere redatto in lingua tedesca, francese, italiana e romancia. Al punto 9 (sul fronte) e alla colonna 9 (sul retro) sono indicate esclusivamente le categorie per cui la patente è valida. La patente ha validità illimitata tranne nei casi in cui al punto 4b è indicata la data scadenza.
 
-3) Modello «blu», versione 2. Autorità preposta al rilascio: ufficio cantonale. Rilasciata dal 01.01.1992 al 31.03.2003, con periodo transitorio dal 01.06.1991.
+3) Modello «blu», versione 1. Autorità preposta al rilascio: ufficio cantonale. Rilasciata dal 01.01.1992 al 31.03.2003, con periodo transitorio dal 01.06.1991.
 
-4) Modello «blu», versione 2a. Autorità preposta al rilascio: ufficio cantonale. Rilasciata dal 01.01.1992 al 31.03.2003, con periodo transitorio dal 01.06.1991.
+4) Modello «blu», versione 2. Autorità preposta al rilascio: ufficio cantonale. Rilasciata dal 01.01.1992 al 31.03.2003, con periodo transitorio dal 01.06.1991.
 
-5) Modello «blu». Autorità preposta al rilascio: ufficio cantonale. Rilasciata dal 1977 al 1991.
+5) Modello «blu», versione 2a. Autorità preposta al rilascio: ufficio cantonale. Rilasciata dal 01.01.1992 al 31.03.2003, con periodo transitorio dal 01.06.1991.
 
-6) Modello «blu». Autorità preposta al rilascio: ufficio cantonale. Rilasciata fino al 1977.
+6) Modello «blu». Autorità preposta al rilascio: ufficio cantonale. Rilasciata dal 1977 al 1991.
+
+7) Modello «blu». Autorità preposta al rilascio: ufficio cantonale. Rilasciata fino al 1977.
 
 ## Modelli di patente di guida rilasciati in Italia
 
 (elencati dal più vecchio al più recente)
 
-1) modello di patente MC 701/MEC. Autorità preposta al rilascio: il Prefetto. Rilasciato dal 1959 al 1989.
+1) Modello di patente MC 701/MEC. Autorità preposta al rilascio: il Prefetto. Rilasciato dal 1959 al 1989.
 
-2) modello di patente MC 701/N. Autorità preposta al rilascio: il Prefetto. Rilasciato dal 1989 al 1990.
+2) Modello di patente MC 701/N. Autorità preposta al rilascio: il Prefetto. Rilasciato dal 1989 al 1990.
 
-3) modello di patente MC 701/C. Autorità preposta al rilascio: il Prefetto. Rilasciato dal 1990 al 1995.
+3) Modello di patente MC 701/C. Autorità preposta al rilascio: il Prefetto. Rilasciato dal 1990 al 1995.
 
-4) modello di patente MC 701 /D. Autorità preposta al rilascio: il Prefetto. Rilasciato nel 1995.
+4) Modello di patente MC 701 /D. Autorità preposta al rilascio: il Prefetto. Rilasciato nel 1995.
 
-5) modello di patente MC 701/E. Autorità preposta al rilascio: M.C.T.C. (Motorizzazione Civile e Trasporti in Concessione). Rilasciato nel 1996.
+5) Modello di patente MC 701/E. Autorità preposta al rilascio: M.C.T.C. (Motorizzazione Civile e Trasporti in Concessione). Rilasciato nel 1996.
 
-6) modello di patente MC 701/F rilasciata dal 1° luglio 1996 ai sensi della Direttiva 91/439 CEE. Autorità preposta al rilascio: M.C.T.C. Rilasciato dal 1996 al 1997.
+6) Modello di patente MC 701/F rilasciata dal 1° luglio 1996 ai sensi della Direttiva 91/439 CEE. Autorità preposta al rilascio: M.C.T.C. Rilasciato dal 1996 al 1997.
 
-7) modello di patente MC 701/ F. La numerazione dei dati contenuti nella pagina 2 rispetto al modello di cui al punto 6 è stata modificata. Autorità preposta al rilascio: M.C.T.C. Rilasciato dal 1997 al 1999.
+7) Modello di patente MC 701/ F. La numerazione dei dati contenuti nella pagina 2 rispetto al modello di cui al punto 6 è stata modificata. Autorità preposta al rilascio: M.C.T.C. Rilasciato dal 1997 al 1999.
 
-8) modello di patente MC 720 F ai sensi della Direttiva 96/47. Autorità preposta al rilascio: M.C.T.C. Questo modello può essere bilingue (italiano-tedesco) solo se la patente di guida è stata rilasciata a Bolzano. Rilasciato dal 1999 al 2004.
+8) Modello di patente MC 720 F ai sensi della Direttiva 96/47. Autorità preposta al rilascio: M.C.T.C. Questo modello può essere bilingue (italiano-tedesco) solo se la patente di guida è stata rilasciata a Bolzano. Rilasciato dal 1999 al 2004.
 
-9) modello di patente MC 720 F ai sensi della Direttiva 96/47. Autorità preposta al rilascio: M.C.T.C. *Differisce dal precedente perché la dicitura*«patente di guida»*sullo sfondo è riportata anche nelle lingue dei* *dieci Stati entrati nell’Unione Europea il 1° maggio 2004*. Rilasciato dal 2005 al 2007.
+9) Modello di patente MC 720 F ai sensi della Direttiva 96/47. Autorità preposta al rilascio: M.C.T.C. *Differisce dal precedente perché la dicitura*«patente di guida»*sullo sfondo è riportata anche nelle lingue dei* *dieci Stati entrati nell’Unione Europea il 1° maggio 2004*. Rilasciato dal 2005 al 2007.
 
-10) modello di patente MC 720 F ai sensi della Direttiva 96/47. Autorità preposta al rilascio: M.C.T.C. *Differisce dal precedente descritto al punto 9 solo perché il numero dello stampato riportato in basso a* *destra, sul retro del documento, non è riprodotto in stampa ma realizzato in laser engraving e quindi* *rilevabile al tatto**.* Questo modello può essere bilingue (italiano-tedesco) solo se la patente di guida è stata rilasciata a Bolzano. Rilasciato dal 2007 al 2013.
+10) Modello di patente MC 720 F ai sensi della Direttiva 96/47. Autorità preposta al rilascio: M.C.T.C. *Differisce dal precedente descritto al punto 9 solo perché il numero dello stampato riportato in basso a* *destra, sul retro del documento, non è riprodotto in stampa ma realizzato in laser engraving e quindi* *rilevabile al tatto**.* Questo modello può essere bilingue (italiano-tedesco) solo se la patente di guida è stata rilasciata a Bolzano. Rilasciato dal 2007 al 2013.
 
-11) modello di patente MC 720 P ai sensi della Direttiva 2006/126. Autorità preposta al rilascio: MIT oppure MC. Questo modello può essere bilingue (italiano-tedesco) solo se la patente di guida è stata rilasciata a Bolzano. Rilasciato dal 2013 al 2014.
+11) Modello di patente MC 720 P ai sensi della Direttiva 2006/126. Autorità preposta al rilascio: MIT oppure MC. Questo modello può essere bilingue (italiano-tedesco) solo se la patente di guida è stata rilasciata a Bolzano. Rilasciato dal 2013 al 2014.
 
-12) modello di patente MC 720 P ai sensi della Direttiva 2006/126. Autorità preposta al rilascio: MIT oppure MC. *Differisce dal precedente indicato al punto 11 perché la dicitura*«patente di guida»*sullo sfondo è* *riportata anche in lingua croata*. Rilasciato dal giugno 2014.
+12) Modello di patente MC 720 P ai sensi della Direttiva 2006/126. Autorità preposta al rilascio: MIT oppure MC. *Differisce dal precedente indicato al punto 11 perché la dicitura*«patente di guida»*sullo sfondo è* *riportata anche in lingua croata*. Rilasciato dal giugno 2014.
 
 Questo modello può essere bilingue (italiano-tedesco) solo se la patente di guida è stata rilasciata a Bolzano. Rilasciato dall’ottobre 2014.
 
@@ -223,13 +223,17 @@ La licenza di condurre svizzera con validità illimitata
 
 [Bild]
 
+### Modello 2
+
+La licenza di condurre svizzera con validità illimitata
+
+[Bild]
+
+[Bild]
+
 La licenza di condurre svizzera con data di scadenza al punto 4b
 
 [Bild]
-
-[Bild]
-
-### Modello 2
 
 [Bild]
 
@@ -246,6 +250,10 @@ La licenza di condurre svizzera con data di scadenza al punto 4b
 [Bild]
 
 ### Modello 6
+
+[Bild]
+
+### Modello 7
 
 [Bild]
 
@@ -398,8 +406,7 @@ per la conversione delle patenti di guida rilasciate in Svizzera in patenti ital
 | A1 (età del conducente: dal compimento dei 16 anni in poi) | A1 |
 | A (con annotazione *«35kW»* al punto 12 della patente) | A2 |
 | [tab]A | A |
-| [tab]A2[^3][tab] | – |
-| [tab]A2[^4] | [tab] |
+| [tab]A2[^3] | – |
 | [tab]B1 | B1 |
 | [tab]B | B |
 | [tab]BE | BE |
@@ -409,7 +416,7 @@ per la conversione delle patenti di guida rilasciate in Svizzera in patenti ital
 | [tab]CE | CE |
 | [tab]D1 | D1 |
 | [tab]D1E | D1E |
-| [tab]D2[^5] | – |
+| [tab]D2[^4] | – |
 | [tab]D | D** |
 | [tab]DE | DE |
 | [tab]F | –*** |
@@ -447,7 +454,7 @@ per la conversione delle patenti di guida rilasciate in Italia in patenti svizze
 
 * In Svizzera la patente di categoria A1 abilita alla guida di veicoli diversi a seconda dell’età del titolare, per cui a 15 anni si possono condurre motocicli con velocità massima per costruzione fino a 45 km/h e potenza fino a 4,00 kW o di cilindrata fino a 50 cm<sup>3</sup>in caso di motore ad accensione comandata, mentre dai 16 anni in poi si è autorizzati a condurre motocicli di cilindrata non superiore a 125 cm<sup>3</sup> con potenza massima di 11,00 kW.
 
-#### Nota:tutte le categorie svizzere (tranne la M) autorizzano a condurre veicoli delle categorie F, G e M.
+*Nota*: tutte le categorie svizzere (tranne la M) autorizzano a condurre veicoli delle categorie F, G e M.
 
 | [Bild] | Eidgenössisches Departement für Umwelt, Verkehr, Energie und Kommunikation UVEK Département fédéral de l’environnement, des transports, de l’énergie et de la communication DETEC Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni DATEC **Bundesamt für Strassen ASTRA/Office fédéral des routes OFROU/Ufficio federale delle strade USTRA** Abteilung Strassenverkehr, Bereich Fahrzeugführer- und Fahrzeugregister Division Circulation routière, Registres des conducteurs et des véhicules Divisione Circolazione stradale, Registri dei conducenti e dei veicoli Postadresse/Adresse postale/Indirizzo postale: CH-3003 Bern Standortadresse/Emplacement/Sede: Weltpoststrasse 5, 3015 Bern Tel. +41 058 462 94 11, Fax +41 058 463 23 03 info@astra.admin.ch <br>www.astra.admin.ch |
 |---|---|
@@ -497,10 +504,7 @@ IT = Italienisch/Italien/Italiano
 
 RU = Rumantsch/Rätoromanisch/Romanche/Romancio
 
-### CH-3003 Bern/Berne/Berna 30.4.2015
-
 [^1]: RS 0.741.10
 [^2]: [RU 2016 2221]
 [^3]: La categoria A2 è presente solo in alcuni modelli svizzeri cartacei e comunque non corrisponde ad alcuna categoria italiana.
-[^4]: La categoria A2 è presente solo in alcuni modelli svizzeri cartacei e comunque non corrisponde ad alcuna categoria italiana.
-[^5]: La categoria D2 è presente solo in alcuni modelli svizzeri cartacei e comunque non corrisponde ad alcuna categoria italiana.
+[^4]: La categoria D2 è presente solo in alcuni modelli svizzeri cartacei e comunque non corrisponde ad alcuna categoria italiana.
