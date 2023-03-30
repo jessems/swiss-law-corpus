@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/361"
 title: "Accord du 13 mai 2021 entre le Conseil fédéral suisse et le Gouvernement de la République italienne sur la reconnaissance mutuelle en matière d'échange de permis de conduire (avec annexe)"
 lang: "fr"
-version: "2021-06-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/361/20210612/fr/xml/fedlex-data-admin-ch-eli-cc-2021-361-20210612-fr-xml-2.xml"
+version: "2023-03-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/361/20230331/fr/xml/fedlex-data-admin-ch-eli-cc-2021-361-20230331-fr-xml-15.xml"
 format: "akn"
 ---
 
@@ -20,7 +20,7 @@ Conclu le 13 mai 2021
 
 Entré en vigueur par échange de notes le 12 juin 2021
 
-(Etat le 12 juin 2021)
+(État le 31 mars 2023)
 
 Le Conseil fédéral suisse<br>et<br>le Gouvernement de la République italienne,<br>ci-après dénommés «Parties»,
 
@@ -171,21 +171,23 @@ Annexe
 
 (du plus récent au plus ancien)
 
-1) Permis de conduire au format carte de crédit. Autorité de délivrance: service cantonal. Octroyé depuis le 1<sup>er</sup> avril 2003. Peut être rédigé en allemand, en français, en italien et en romanche. Comporte uniquement les catégories dont la conduite est autorisée, au point 9 (au recto) et dans la colonne 9 (au verso). Durée de validité illimitée, sauf si une date d’échéance est inscrite au point 4b.
+1) Permis de conduire au format carte de crédit. Autorité de délivrance: service cantonal. Octroyé depuis le 15 avril 2023. Peut être rédigé en allemand, en français, en italien et en romanche. Comporte uniquement les catégories dont la conduite est autorisée, au point 9 (au recto) et dans la colonne 9 (au verso). Durée de validité illimitée, sauf si une date d’échéance est inscrite au point 4b.
 
-2) Permis «bleu», version 1. Autorité de délivrance: service cantonal. Octroyé du 01.01.1992 au 31.03.2003 (période transitoire depuis le 01.06.1991).
+2) Permis de conduire au format carte de crédit. Autorité de délivrance: service cantonal. Octroyé depuis le 1<sup>er</sup> avril 2003. Peut être rédigé en allemand, en français, en italien et en romanche. Comporte uniquement les catégories dont la conduite est autorisée, au point 9 (au recto) et dans la colonne 9 (au verso). Durée de validité illimitée, sauf si une date d’échéance est inscrite au point 4b.
 
-3) Permis «bleu», version 2. Autorité de délivrance: service cantonal. Octroyé du 01.01.1992 au 31.03.2003 (période transitoire depuis le 01.06.1991).
+3) Permis «bleu», version 1. Autorité de délivrance: service cantonal. Octroyé du 01.01.1992 au 31.03.2003 (période transitoire depuis le 01.06.1991).
 
-4) Permis «bleu», version 2a. Autorité de délivrance: service cantonal. Octroyé du 01.01.1992 au 31.03.2003 (période transitoire depuis le 01.06.1991).
+4) Permis «bleu», version 2. Autorité de délivrance: service cantonal. Octroyé du 01.01.1992 au 31.03.2003 (période transitoire depuis le 01.06.1991).
 
-5) Permis «bleu». Autorité de délivrance: service cantonal. Octroyé de 1977 à 1991.
+5) Permis «bleu», version 2a. Autorité de délivrance: service cantonal. Octroyé du 01.01.1992 au 31.03.2003 (période transitoire depuis le 01.06.1991).
 
-6) Permis «bleu». Autorité de délivrance: service cantonal. Octroyé jusqu’en 1977.
+6) Permis «bleu». Autorité de délivrance: service cantonal. Octroyé de 1977 à 1991.
+
+7) Permis «bleu». Autorité de délivrance: service cantonal. Octroyé jusqu’en 1977.
 
 ## Liste des modèles de permis de conduire délivrés en Italie
 
-(du plus ancien au plus récent).
+(du plus ancien au plus récent)
 
 1) Modèle de permis MC 701/MEC. Autorité de délivrance: préfet. Octroyé de 1959 à 1989.
 
@@ -217,19 +219,23 @@ Ce modèle peut être bilingue (italien-allemand) si le permis de conduire a ét
 
 ### Modèle 1
 
-Permis de conduire de durée illimitée
-
-[Bild]
-
-[Bild]
-
-Permis de conduire de durée limitée, avec date d’échéance au point 4b
+Permis de conduire suisse de durée illimitée
 
 [Bild]
 
 [Bild]
 
 ### Modèle 2
+
+Permis de conduire suisse de durée illimitée
+
+[Bild]
+
+[Bild]
+
+Permis de conduire suisse de durée limitée, avec date d’échéance au point 4b
+
+[Bild]
 
 [Bild]
 
@@ -246,6 +252,10 @@ Permis de conduire de durée limitée, avec date d’échéance au point 4b
 [Bild]
 
 ### Modèle 6
+
+[Bild]
+
+### Modèle 7
 
 [Bild]
 
