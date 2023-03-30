@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/363"
 title: "Verordnung des EDI vom 30. Mai 2011 über die Verzeichnisse der Betäubungsmittel, psychotropen Stoffe, Vorläuferstoffe und Hilfschemikalien (Betäubungsmittelverzeichnisverordnung, BetmVV-EDI)"
 short: "BetmVV-EDI"
 lang: "de"
-version: "2023-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20230301/de/xml/fedlex-data-admin-ch-eli-cc-2011-363-20230301-de-xml-4.xml"
+version: "2023-03-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20230331/de/xml/fedlex-data-admin-ch-eli-cc-2011-363-20230331-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI <br>über die Verzeichnisse der Betäubungsmittel, <br>psycho
 
 (Betäubungsmittelverzeichnisverordnung, BetmVV-EDI)
 
-vom 30. Mai 2011 (Stand am 1. März 2023)
+vom 30. Mai 2011 (Stand am 31. März 2023)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -1555,6 +1555,17 @@ Anhang 6
 | 289 | Mephedren N-Methyl-1-(5-methylthiophen-2-yl)propan-2-amin 5-Methylmethiopropamin 5-MMPA |
 | 290 | Methoxisopropamin 2-Isopropylamino-2-(3-methoxyphenyl)cyclohexan-1-on MXiPr |
 | 291 | Arylcyclohexylamine Jede Substanz (ausgenommen kontrollierte Substanzen der Verzeichnisse a, b, d und f), deren Struktur abgeleitet wird von Phenylcyclohexylamin, durch Substitution auf eine oder mehrere der folgenden Arten: [Bild] – am Stickstoffatom der Amingruppe mit Alkyl-, Alkenyl- in beliebigem Ausmass oder cyclischen bzw. heterocyclischen Strukturen unter Einschluss des Stickstoffatoms;– am Cyclohexylring durch Alkyl-, Aryl-, Arylalkyl-, Hydroxy-, Alkoxy-oder Oxogruppen in beliebigem Ausmass;– am Aromat mit Halogen-, Alkoxy-, Alkyl- oder Hydroxygruppen in beliebigem Ausmass, wobei das aromatische System beliebig sein kann. Von der Kontrolle ausgenommen ist die industrielle und die wissenschaftliche Verwendung. Der private Gebrauch ist nicht von der Kontrolle ausgenommen. |
+| 292 | 4-HO-DPT 3-[2-(Dipropylamino)ethyl]-1H-indol-4-ol 4-Hydroxy-N,N-dipropyltryptamin |
+| 293 | ortho-Desmethyltramadol 3-[2-((Dimethylamino)methyl)-1-hydroxycyclohexyl]phenol O-DMST Von der Kontrolle ausgenommen ist die industrielle und die wissenschaftliche Verwendung. Der private Gebrauch ist nicht von der Kontrolle ausgenommen. |
+| 294 | BZO-4en-POXIZID N-[(Z)-(2-Oxo-1-(pent-4-enyl)indolin-3-yliden)amino]benzamid |
+| 295 | ADB-HEXINACA N-(1-Amino-3,3-dimethyl-1-oxobutan-2-yl)-1-hexyl-1H-indazol-3-carboxamid |
+| 296 | MDMB-5Br-INACA Methyl-2-[5-brom-1H-indazol-3-carboxamid]-3,3-dimethylbutanoat |
+| 297 | Flubrotizolam 2-Brom-4-(2-fluorphenyl)-9-methyl-6H-thieno[3,2-f][1,2,4]triazolo[4,3‑a][1,4]diazepin Von der Kontrolle ausgenommen ist die industrielle und die wissenschaftliche Verwendung. Der private Gebrauch ist nicht von der Kontrolle ausgenommen. |
+| 298 | Cumyl-CBMegaclone 5-(Cyclobutylmethyl)-2,5-dihydro-2-(2-phenylpropan-2-yl)-1H-pyrido[4,3‑b]indol-1-on |
+| 299 | ADMB-B-5Br-INACA 5-Brom-1-butyl-N-(1-carbamoyl-2,2-dimethyl-propyl)indazol-3-carboxamid |
+| 300 | Etonitazepipne 2-[(4-Ethoxyphenyl)methyl]-5-nitro-1-(2-piperidin-1-ylethyl)-1H-benzimidazol |
+| 301 | Hexahydrocannabinol 6a,7,8,9,10,10a-Hexahydro-6,6,9-trimethyl-3-pentyl-6H-dibenzo[b,d]pyran‑1-ol HHC |
+| 302 | Hydroxetamin 2-(Ethylamino)-2-(3-hydroxyphenyl)cyclohexan-1-on [tab]HXE |
 
 Anhang 7
 

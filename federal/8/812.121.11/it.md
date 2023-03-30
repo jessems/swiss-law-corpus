@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/363"
 title: "Ordinanza del DFI del 30 maggio 2011 sugli elenchi degli stupefacenti, delle sostanze psicotrope, dei precursori e dei coadiuvanti chimici (Ordinanza del DFI sugli elenchi degli stupefacenti, OEStup-DFI)"
 short: "OEStup-DFI"
 lang: "it"
-version: "2023-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20230301/it/xml/fedlex-data-admin-ch-eli-cc-2011-363-20230301-it-xml-4.xml"
+version: "2023-03-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20230331/it/xml/fedlex-data-admin-ch-eli-cc-2011-363-20230331-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>sugli elenchi degli stupefacenti, delle sostanze psicotrope
 
 (Ordinanza del DFI sugli elenchi degli stupefacenti, OEStup-DFI)
 
-del 30 maggio 2011 (Stato 1° marzo 2023)
+del 30 maggio 2011 (Stato 31 marzo 2023)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -332,7 +332,7 @@ Allegato 1
 | **fenproporex** | 7611746188001 | b |
 | **fentanile** | 7611746047001 | a |
 | **fentermina** | 7611746215004 | b |
-| **f****lualprazolam****,**8-cloro-6-(2-fluorofenil)-1-metil-4H-[1,2,4]triazolo[4,3-a][1,4]benzodiazepina | 7611746943402 | d |
+| **flualprazolam****,**8-cloro-6-(2-fluorofenil)-1-metil-4H-[1,2,4]triazolo[4,3-a][1,4]benzodiazepina | 7611746943402 | d |
 | **flubromazolam****<br>**8-bromo-6-(2-fluorofenil)-1-metil-4H-[1,2,4]triazolo<br>[4,3-a][1,4]benzodiazepina | 7611746013617 | b |
 | **fludiazepam** | 7611746189008 | b |
 | **flunitrazepam** | 7611746190004 | b |
@@ -949,7 +949,7 @@ Allegato 5
 | **m-CPP**vedere sotto m-chlorofenilpiperazina | 7611746991038 | d |
 | **o-CPP**vedere sotto o-chlorofenilpiperazina | 7611746991045 | d |
 | **p-CPP**vedere sotto p-chlorofenilpiperazina | 7611746991021 | d |
-| **c****rotonilfentanil,**N-fenil-N-[1-(2-feniletil)piperidina-4-il]-2-butenammide | 7611746943242 | d |
+| **crotonilfentanil,**N-fenil-N-[1-(2-feniletil)piperidina-4-il]-2-butenammide | 7611746943242 | d |
 | **2C-T-2**vedere sotto 4-etiltio-2,5-dimetossifenetilamina | 7611746137016 | d |
 | **2C-T-7**vedere sotto 2,5-dimetossi-4-(n)-propiltiofenetilamina | 7611746138013 | d |
 | **cumil-pegaclone****<br>**5-pentil-2-(2-fenilpropan-2-il)-2,5-diidro-1H-pirido [4,3-b]indol-1-one | 7611746013624 | d |
@@ -1423,6 +1423,17 @@ Allegato 6
 | 289 | Mefedrene N-metil-1-(5-metiltiofen-2-il)propan-2-ammina 5-metilmetiopropamina 5-MMPA |
 | 290 | Metossisopropamina 2-isopropilamino-2-(3-metossifenil)cicloesan-1-one MXiPr |
 | 291 | Arilcicloesilammine Qualsiasi sostanza (tranne le sostanze controllate degli elenchi a, b, d ed f) la cui struttura deriva dalla fenilcicloesilammina, con una o più delle seguenti sostituzioni: [Bild] – sull’atomo di azoto del gruppo amminico con strutture alchiliche, alcheniliche in qualsiasi misura oppure strutture cicliche ed eterocicliche incluso l’atomo di azoto;– sull’anello cicloesilico con gruppi alchilici, arilici, arilalchilici, idrossilici, alcossi oppure gruppi osso in qualsiasi misura;– sul composto aromatico con gruppi alogeni, alcossi, alchilici o idrossilici in qualsiasi misura, con qualsiasi sistema aromatico. L**’**uso industriale e scientifico è escluso dalle misure di controllo. L**’**impiego privato non è escluso dalle misure di controllo. |
+| 292 | 4-HO-DPT 3-[2-(dipropilammino)etil]-1H-indol-4-olo 4-idrossi-N,N-dipropiltriptamina |
+| 293 | orto-desmetiltramadolo 3-[2-((dimetilamino)metil)-1-idrossicicloesil]fenolo O-DMST L’uso industriale e scientifico è escluso dalle misure di controllo. L’impiego privato non è escluso dalle misure di controllo. |
+| 294 | BZO-4en-POXIZID N-[(Z)-(2-osso-1-(pent-4-enil)indolin-3-ilidene)ammino]benzammide |
+| 295 | ADB-HEXINACA N-(1-ammino-3,3-dimetil-1-ossobutan-2-il)-1-esil-1H-indazolo-3-carbossamide |
+| 296 | MDMB-5Br-INACA metil-2-[5-bromo-1H-indazolo-3-carbossamide]-3,3-dimetilbutanoato |
+| 297 | Flubrotizolam 2-bromo-4-(2-fluorofenil)-9-metil-6H-tieno[3,2-f][1,2,4]triazolo[4,3‑a][1,4]diazepina L’uso industriale e scientifico è escluso dalle misure di controllo. L’impiego privato non è escluso dalle misure di controllo. |
+| 298 | Cumil-CBMegaclone 5-(ciclobutilmetil)-2,5-diidro-2-(2-fenilpropan-2-il)-1H-pirido[4,3-b]indol‑1-one |
+| 299 | ADMB-B-5Br-INACA 5-bromo-1-butil-N-(1-carbamoil-2,2-dimetil-propil)indazolo-3-carbossamide |
+| 300 | Etonitazepipne 2-[(4-etossifenil)metil]-5-nitro-1-(2-piperidin-1-iletil)-1H-benzimidazolo |
+| 301 | Esaidrocannabinolo 6a,7,8,9,10,10a-esaidro-6,6,9-trimetil-3-pentil-6H-dibenzo[b,d]piran-1-olo HHC |
+| 302 | Idrossietamina 2-(etilammino)-2-(3-idrossifenil)cicloesan-1-one HXE |
 
 Allegato 7
 
