@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/982"
 title: "Legge federale del 18 dicembre 2020 concernente i crediti garantiti da una fideiussione solidale in seguito al coronavirus (Legge sulle fideiussioni solidali COVID-19, LFiS-COVID-19)"
 short: "LFiS-COVID-19"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/982/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2020-982-20230101-it-xml-3.xml"
+version: "2023-03-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/982/20230331/it/xml/fedlex-data-admin-ch-eli-cc-2020-982-20230331-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>concernente i crediti garantiti da una fideiussione <br>solida
 
 (Legge sulle fideiussioni solidali COVID-19, LFiS-COVID-19)
 
-del 18 dicembre 2020 (Stato 1° gennaio 2023) (Stato 1° gennaio 2023)
+del 18 dicembre 2020 (Stato 31 marzo 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -84,8 +84,8 @@ La fideiussione solidale dura al massimo otto anni:
 
 Il tasso d’interesse ammonta:
 
-- a. allo 0,0 per cento annuo, per l’importo di credito garantito da una fideiussione solidale di cui all’articolo 3 OFis-COVID-19[^10];
-- b. allo 0,5 per cento annuo in caso di limite sul conto corrente e allo 0,5 per cento annuo in caso di anticipi con scadenza fissa, per l’importo di credito garantito da una fideiussione solidale di cui all’articolo 4 OFis-COVID-19;
+- a.[^10] all’1,5 per cento annuo, per l’importo di credito garantito da una fideiussione solidale di cui all’articolo 3 OFis-COVID-19[^11];
+- b.[^12] all’2,0 per cento annuo in caso di limite sul conto corrente e all’2.0 per cento annuo in caso di anticipi con scadenza fissa, per l’importo di credito garantito da una fideiussione solidale di cui all’articolo 4 OFis-COVID-19;
 - c. al tasso fissato nel contratto di credito, per l’importo di credito non garantito da una fideiussione solidale secondo l’OFis-COVID-19.
 
 <sup>2</sup> Su proposta del Dipartimento federale delle finanze (DFF), a partire dal 2021 il Consiglio federale adegua ogni anno agli sviluppi del mercato, con effetto a decorrere dal 31 marzo, i tassi d’interesse di cui al capoverso 1 lettere a e b. Il tasso d’interesse secondo il capoverso 1 lettera a ammonta ad almeno lo 0,0 per cento e il tasso d’interesse secondo il capoverso 1 lettera b ad almeno lo 0,5 per cento. Il DFF consulta previamente le banche mutuanti.
@@ -96,7 +96,7 @@ Il tasso d’interesse ammonta:
 
 <sup>1</sup>
 
-In relazione alle fideiussioni solidali concesse secondo l’OFis-COVID-19[^11], le organizzazioni che concedono fideiussioni hanno i seguenti compiti:
+In relazione alle fideiussioni solidali concesse secondo l’OFis-COVID-19[^13], le organizzazioni che concedono fideiussioni hanno i seguenti compiti:
 
 - a. la gestione, la sorveglianza e il disbrigo delle pratiche relative alle fideiussioni;
 - b. i compiti loro assegnati in materia di prevenzione, lotta e perseguimento degli abusi;
@@ -137,7 +137,7 @@ La convenzione stabilisce in particolare:
 
 ###### Art. 7 Postergazione del credito e pagamento anticipato della fideiussione solidale
 
-<sup>1</sup> La dichiarazione da parte del mutuante di postergazione parziale o integrale di un credito garantito secondo l’OFis-COVID-19[^12] è valida soltanto se l’organizzazione che concede fideiussioni vi ha previamente acconsentito.
+<sup>1</sup> La dichiarazione da parte del mutuante di postergazione parziale o integrale di un credito garantito secondo l’OFis-COVID-19[^14] è valida soltanto se l’organizzazione che concede fideiussioni vi ha previamente acconsentito.
 
 <sup>2</sup> L’organizzazione che concede fideiussioni può acconsentire a una postergazione del credito nell’ambito di una procedura concordataria, di un risanamento finanziario extragiudiziale finalizzato alla prosecuzione della parte essenziale dell’impresa e di una liquidazione iscritta nel registro di commercio, se vi è da ritenere che ciò non accresca i rischi finanziari per la Confederazione.
 
@@ -159,7 +159,7 @@ Dopo l’escussione della fideiussione da parte del mutuante o il pagamento anti
 
 <sup>3</sup> Se ritiene che nel caso concreto la postergazione non sia utile al risanamento durevole del mutuatario, l’organizzazione che concede fideiussioni può, alle stesse condizioni, rinunciare parzialmente al proprio credito.
 
-<sup>4</sup> Nell’ambito di una procedura concordataria, su richiesta del mutuatario l’organizzazione che concede fideiussioni può partecipare alle spese per l’onorario del commissario (art. 293*b* e 295 della legge federale dell’11 aprile 1889[^13] sulla esecuzione e sul fallimento) fino a un importo massimo di 100 000 franchi se in tal modo i rischi finanziari per la Confederazione non aumentano in maniera significativa.
+<sup>4</sup> Nell’ambito di una procedura concordataria, su richiesta del mutuatario l’organizzazione che concede fideiussioni può partecipare alle spese per l’onorario del commissario (art. 293*b* e 295 della legge federale dell’11 aprile 1889[^15] sulla esecuzione e sul fallimento) fino a un importo massimo di 100 000 franchi se in tal modo i rischi finanziari per la Confederazione non aumentano in maniera significativa.
 
 <sup>5</sup>
 
@@ -183,7 +183,7 @@ Ai fini della prevenzione, della lotta e del perseguimento degli abusi, il DEFR 
 
 ###### Art. 11 Trattamento, collegamento e comunicazione di dati personali <br>e informazioni
 
-<sup>1</sup> Le organizzazioni che concedono fideiussioni, i mutuanti, i servizi competenti della Confederazione e dei Cantoni, il CDF e la BNS possono trattare, collegare tra loro e comunicarsi i dati personali e le informazioni di cui necessitano per la gestione, la sorveglianza e il disbrigo delle pratiche relative ai crediti e alle fideiussioni concessi secondo l’OFis-COVID-19[^14] e la presente legge nonché per la prevenzione, la lotta e il perseguimento degli abusi.
+<sup>1</sup> Le organizzazioni che concedono fideiussioni, i mutuanti, i servizi competenti della Confederazione e dei Cantoni, il CDF e la BNS possono trattare, collegare tra loro e comunicarsi i dati personali e le informazioni di cui necessitano per la gestione, la sorveglianza e il disbrigo delle pratiche relative ai crediti e alle fideiussioni concessi secondo l’OFis-COVID-19[^16] e la presente legge nonché per la prevenzione, la lotta e il perseguimento degli abusi.
 
 <sup>2</sup> L’organizzazione che concede fideiussioni può raccogliere i dati personali e le informazioni di cui necessita per la gestione, la sorveglianza e il disbrigo delle pratiche relative ai crediti e alle fideiussioni concessi secondo l’OFis-COVID-19 e la presente legge nonché per la prevenzione, la lotta e il perseguimento degli abusi. I mutuatari e i loro uffici di revisione nonché le persone e le imprese di cui si avvalgono per le attività contabili e fiduciarie, come pure i mutuanti, sono tenuti a fornire le informazioni richieste.
 
@@ -199,7 +199,7 @@ Ai fini della prevenzione, della lotta e del perseguimento degli abusi, il DEFR 
 
 La SECO pubblica periodicamente statistiche concernenti in particolare:
 
-- a. numero e volume dei crediti garantiti secondo l’OFis-COVID-19[^15];
+- a. numero e volume dei crediti garantiti secondo l’OFis-COVID-19[^17];
 - b. numero e volume delle fideiussioni escusse e di quelle pagate anticipatamente.
 
 <sup>2</sup>
@@ -213,13 +213,13 @@ Ad eccezione dei casi di cui all’articolo 11, non sono resi accessibili i dati
 
 ###### Art. 13 Assunzione delle perdite da fideiussioni da parte <br>della Confederazione
 
-<sup>1</sup> La Confederazione si assume le perdite da fideiussioni subite dalle organizza-<br>zioni che concedono fideiussioni in relazione ai crediti garantiti secondo l’OFis-<br>COVID-19[^16].
+<sup>1</sup> La Confederazione si assume le perdite da fideiussioni subite dalle organizza-<br>zioni che concedono fideiussioni in relazione ai crediti garantiti secondo l’OFis-<br>COVID-19[^18].
 
 <sup>2</sup> Gli elementi determinanti per il calcolo delle perdite assunte dalla Confederazione sono il credito garantito secondo l’articolo 3 capoverso 1 o 4 capoverso 5 OFis-COVID-19, una volta dedotti gli ammortamenti versati, e l’interesse annuo garantito secondo dette disposizioni.
 
 ###### Art. 14 Assunzione delle spese amministrative da parte <br>della Confederazione
 
-<sup>1</sup> La Confederazione si assume le spese amministrative sostenute dalle organizzazioni che concedono fideiussioni per la gestione, la sorveglianza e il disbrigo delle pratiche relative alle fideiussioni concesse secondo l’OFis-COVID-19[^17] nonché quelle per la gestione dei crediti ad esse trasferiti e degli attestati di carenza di beni e di insufficienza del pegno in relazione ai crediti concessi secondo detta ordinanza.
+<sup>1</sup> La Confederazione si assume le spese amministrative sostenute dalle organizzazioni che concedono fideiussioni per la gestione, la sorveglianza e il disbrigo delle pratiche relative alle fideiussioni concesse secondo l’OFis-COVID-19[^19] nonché quelle per la gestione dei crediti ad esse trasferiti e degli attestati di carenza di beni e di insufficienza del pegno in relazione ai crediti concessi secondo detta ordinanza.
 
 <sup>2</sup>
 
@@ -241,7 +241,7 @@ Ogni anno la Confederazione versa un anticipo pari al massimo all’80 per cento
 
 <sup>2</sup> Può dedurre dagli importi di credito recuperati le spese usuali sul mercato sostenute per il recupero, ad eccezione delle spese amministrative di cui all’articolo 14.
 
-###### Art. 17 Fissazione dei contributi per l’assunzione delle perdite <br>da fideiussioni e delle spese amministrative
+###### Art. 17 Fissazione dei contributi per l’assunzione delle perdite da fideiussioni e delle spese amministrative
 
 <sup>1</sup> La SECO stabilisce l’ammontare dei contributi per l’assunzione delle perdite da fideiussioni e delle spese amministrative delle organizzazioni che concedono fideiussioni.
 
@@ -255,7 +255,7 @@ Il DEFR informa periodicamente il Consiglio federale sugli impegni della Confede
 
 ###### Art. 19 Requisiti formali
 
-<sup>1</sup> La cessione alla BNS dei crediti garantiti secondo l’OFis-COVID-19[^18] e di altri crediti di un mutuante nonché il loro ritrasferimento al mutuante stesso non richiedono nessuna forma particolare per la loro validità. La BNS definisce i dati da trasmettere e la modalità di trasmissione.
+<sup>1</sup> La cessione alla BNS dei crediti garantiti secondo l’OFis-COVID-19[^20] e di altri crediti di un mutuante nonché il loro ritrasferimento al mutuante stesso non richiedono nessuna forma particolare per la loro validità. La BNS definisce i dati da trasmettere e la modalità di trasmissione.
 
 <sup>2</sup> Il credito è considerato validamente trasferito alla BNS nel momento in cui questa lo registra nei propri sistemi.
 
@@ -265,7 +265,7 @@ Il DEFR informa periodicamente il Consiglio federale sugli impegni della Confede
 
 ###### Art. 20 Privilegi e diritti accessori
 
-Tutti i privilegi e i diritti accessori legati ai crediti trasferiti passano, nel momento della cessione, alla BNS o, nel momento del ritrasferimento, al mutuante, a prescindere da disposizioni contrattuali o legali contrarie. Questo vale in particolare per le fideiussioni solidali concesse secondo l’OFis-COVID-19[^19].
+Tutti i privilegi e i diritti accessori legati ai crediti trasferiti passano, nel momento della cessione, alla BNS o, nel momento del ritrasferimento, al mutuante, a prescindere da disposizioni contrattuali o legali contrarie. Questo vale in particolare per le fideiussioni solidali concesse secondo l’OFis-COVID-19[^21].
 
 ###### Art. 21 Obbligo e diritto di informazione
 
@@ -287,15 +287,15 @@ I membri dell’organo superiore di amministrazione o di direzione nonché tutte
 
 <sup>3</sup> Il revisore abilitato o l’ufficio di revisione comunica l’esito della sua verifica all’organizzazione che concede fideiussioni e al mutuatario.
 
-###### Art. 24[^20] Perdita di capitale ed eccedenza di debiti
+###### Art. 24[^22] Perdita di capitale ed eccedenza di debiti
 
-<sup>1</sup> Ai fini del calcolo della copertura del capitale e delle riserve secondo l’articolo 725*a* capoverso 1 CO<sup>[^21]</sup> e del calcolo dell’eccedenza di debiti secondo l’articolo 725*b* capoverso 1 CO, i crediti garantiti secondo l’articolo 3 OFis-COVID-19<sup>[^22]</sup> non sono considerati capitale di terzi.
+<sup>1</sup> Ai fini del calcolo della copertura del capitale e delle riserve secondo l’articolo 725*a* capoverso 1 CO<sup>[^23]</sup> e del calcolo dell’eccedenza di debiti secondo l’articolo 725*b* capoverso 1 CO, i crediti garantiti secondo l’articolo 3 OFis-COVID-19<sup>[^24]</sup> non sono considerati capitale di terzi.
 
 <sup>2</sup> Il capoverso 1 si applica per analogia a tutte le forme giuridiche soggette per legge all’avviso obbligatorio in caso di perdita di capitale e di eccedenza di debiti secondo gli articoli 725*a* e 725*b* CO.
 
 ###### Art. 25 Disposizione penale
 
-<sup>1</sup> È punito con la multa fino a 100 000 franchi chiunque intenzionalmente ottenga un credito secondo l’OFis-COVID-19[^23] fornendo informazioni false oppure violi una o più disposizioni dell’articolo 2 capoverso 2–4. È fatta salva la sussistenza di un reato più grave secondo il Codice penale[^24].
+<sup>1</sup> È punito con la multa fino a 100 000 franchi chiunque intenzionalmente ottenga un credito secondo l’OFis-COVID-19[^25] fornendo informazioni false oppure violi una o più disposizioni dell’articolo 2 capoverso 2–4. È fatta salva la sussistenza di un reato più grave secondo il Codice penale[^26].
 
 <sup>2</sup> L’azione penale per le contravvenzioni secondo la presente legge si prescrive in sette anni. Questo termine di prescrizione si applica anche alle infrazioni all’OFis-COVID-19, a condizione che il termine di prescrizione dell’azione penale non sia ancora scaduto all’entrata in vigore della presente legge.
 
@@ -313,7 +313,7 @@ Il Consiglio federale prevede che le fideiussioni solidali possano essere conces
 
 - a. che sono particolarmente colpite dalle conseguenze persistenti dell’epidemia di COVID-19;
 - b.
-  che, con riguardo a un credito bancario garantito mediante fideiussione solidale secondo l’OFis-COVID-19[^25]:
+  che, con riguardo a un credito bancario garantito mediante fideiussione solidale secondo l’OFis-COVID-19[^27]:
   - 1. non hanno ricevuto tale credito,
   - 2. non hanno beneficiato integralmente dell’importo totale secondo l’articolo 7 OFis-COVID-19, o
   - 3. hanno già rimborsato integralmente il credito;
@@ -342,11 +342,11 @@ Il Consiglio federale disciplina i dettagli, in particolare:
 
 <sup>5</sup>
 
-A tal fine, il Consiglio federale può emanare disposizioni che deroghino al CO<sup>[^26]</sup> e alla legge del 17 dicembre 2010<sup>[^27]</sup> sull’organizzazione della Posta con riguardo a:
+A tal fine, il Consiglio federale può emanare disposizioni che deroghino al CO<sup>[^28]</sup> e alla legge del 17 dicembre 2010<sup>[^29]</sup> sull’organizzazione della Posta con riguardo a:
 
 - a. la concessione di fideiussioni (art. 492 segg. CO);
 - b. le attribuzioni dell’ufficio di revisione (art. 728*a* segg. CO);
-- c.[^28] la perdita di capitale e l’eccedenza di debiti (art. 725 segg. CO);
+- c.[^30] la perdita di capitale e l’eccedenza di debiti (art. 725 segg. CO);
 - d. il trasferimento agevolato di crediti, nonché dei relativi privilegi e diritti accessori per il rifinanziamento da parte della BNS (art. 164 segg. CO);
 - e. la concessione di crediti garantiti da fideiussioni solidali da parte di PostFinance SA a chi era cliente prima del 26 marzo 2020, nonché il mantenimento in essere di tali crediti fino al loro ammortamento integrale.
 
@@ -354,7 +354,7 @@ A tal fine, il Consiglio federale può emanare disposizioni che deroghino al CO<
 
 ###### Art. 27 Mantenimento delle fideiussioni e delle condizioni quadro
 
-<sup>1</sup> L’abrogazione dell’OFis-COVID-19[^29] e l’entrata in vigore della presente legge non pregiudicano né la validità delle fideiussioni concesse secondo l’OFis-<br>COVID-19 né le condizioni quadro per i crediti COVID-19 fino a 500 000 franchi secondo l’allegato 1 della medesima ordinanza.
+<sup>1</sup> L’abrogazione dell’OFis-COVID-19[^31] e l’entrata in vigore della presente legge non pregiudicano né la validità delle fideiussioni concesse secondo l’OFis-<br>COVID-19 né le condizioni quadro per i crediti COVID-19 fino a 500 000 franchi secondo l’allegato 1 della medesima ordinanza.
 
 <sup>2</sup> Se, dopo l’entrata in vigore della presente legge, i fondi sono impiegati per nuovi investimenti non consentiti secondo l’OFis-COVID-19 ma permessi dalla presente legge, ciò non costituisce una violazione del contratto da parte del mutuatario.
 
@@ -362,11 +362,11 @@ A tal fine, il Consiglio federale può emanare disposizioni che deroghino al CO<
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^30]
+...[^32]
 
 ###### Art. 29 Coordinamento con la legge federale del 25 settembre 2020 <br>sulla protezione dei dati
 
-All’entrata in vigore della legge federale del 25 settembre 2020<sup>[^31]</sup> sulla protezione dei dati, il titolo prima dell’articolo 49 e l’articolo 49*a* della legge del 3 ottobre 2003[^32] sulla Banca nazionale (art. 28 n. 3) avranno il tenore seguente:
+All’entrata in vigore della legge federale del 25 settembre 2020<sup>[^33]</sup> sulla protezione dei dati, il titolo prima dell’articolo 49 e l’articolo 49*a* della legge del 3 ottobre 2003[^34] sulla Banca nazionale (art. 28 n. 3) avranno il tenore seguente:
 
 Titolo prima dell’art. 49
 
@@ -378,9 +378,9 @@ Per adempiere i propri compiti legali, la Banca nazionale può trattare dati per
 
 ###### Art. 30 Coordinamento con il Codice delle obbligazioni
 
-All’entrata in vigore della modifica del 19 giugno 2020<sup>[^33]</sup> del Codice delle obbligazioni[^34], le disposizioni qui appresso della presente legge avranno il seguente tenore:
+All’entrata in vigore della modifica del 19 giugno 2020<sup>[^35]</sup> del Codice delle obbligazioni[^36], le disposizioni qui appresso della presente legge avranno il seguente tenore:
 
-...[^35]
+...[^37]
 
 ###### Art. 31 Referendum, entrata in vigore e durata di validità
 
@@ -398,30 +398,32 @@ All’entrata in vigore della modifica del 19 giugno 2020<sup>[^33]</sup> del Co
 [^6]: [RU 2020 1077, 1207, 1233 art. 21, 3799]
 [^7]: RS 221.301
 [^8]: RS 220
-[^9]: [RU 2020 1077, 1207, 1233 art. 21, 3799]
-[^10]: [RU 2020 1077, 1207, 1233 art. 21, 3799]]
-[^11]: [RU 2020 1077, 1207, 1233 art. 21, 3799]
-[^12]: [RU 2020 1077, 1207, 1233 art. 21, 3799]
-[^13]: RS 281.1
+[^9]: RU 2020 1077
+[^10]: Nuovo testo giusta il n. I dell’O del 29 mar. 2023 sull’adeguamento dei tassi d’interesse secondo la legge sulle fideiussioni solidali COVID-19, in vigore daö 31 mar. 2023 (RU 2023 169).
+[^11]: RU 2020 1077
+[^12]: Nuovo testo giusta il n. I dell’O del 29 mar. 2023 sull’adeguamento dei tassi d’interesse secondo la legge sulle fideiussioni solidali COVID-19, in vigore daö 31 mar. 2023 (RU 2023 169).
+[^13]: [RU 2020 1077, 1207, 1233 art. 21, 3799]
 [^14]: [RU 2020 1077, 1207, 1233 art. 21, 3799]
-[^15]: [RU 2020 1077, 1207, 1233 art. 21, 3799]
+[^15]: RS 281.1
 [^16]: [RU 2020 1077, 1207, 1233 art. 21, 3799]
 [^17]: [RU 2020 1077, 1207, 1233 art. 21, 3799]
 [^18]: [RU 2020 1077, 1207, 1233 art. 21, 3799]
 [^19]: [RU 2020 1077, 1207, 1233 art. 21, 3799]
-[^20]: Testo giusta l’art. 30 qui avanti.
-[^21]: RS 220
-[^22]: [RU 2020 1077, 1207, 1233 art. 21, 3799]
-[^23]: [RU 2020 1077, 1207, 1233 art. 21, 3799]
-[^24]: RS 311.0
+[^20]: [RU 2020 1077, 1207, 1233 art. 21, 3799]
+[^21]: [RU 2020 1077, 1207, 1233 art. 21, 3799]
+[^22]: Testo giusta l’art. 30 qui avanti.
+[^23]: RS 220
+[^24]: RU 2020 1077
 [^25]: [RU 2020 1077, 1207, 1233 art. 21, 3799]
-[^26]: RS 220
-[^27]: RS 783.1
-[^28]: Testo giusta l’art. 30 qui avanti.
-[^29]: [RU 2020 1077, 1207, 1233 art. 21, 3799]
-[^30]: Le mod. possono essere consultate alla RU 2020 5831.
-[^31]: RS 235.1
-[^32]: RS 951.11
-[^33]: RU 2020 4005
-[^34]: RS 220
-[^35]: Le mod. possono essere consultate alla RU 2020 5831.
+[^26]: RS 311.0
+[^27]: [RU 2020 1077, 1207, 1233 art. 21, 3799]
+[^28]: RS 220
+[^29]: RS 783.1
+[^30]: Testo giusta l’art. 30 qui avanti.
+[^31]: [RU 2020 1077, 1207, 1233 art. 21, 3799]
+[^32]: Le mod. possono essere consultate alla RU 2020 5831.
+[^33]: RS 235.1
+[^34]: RS 951.11
+[^35]: RU 2020 4005
+[^36]: RS 220
+[^37]: Le mod. possono essere consultate alla RU 2020 5831.
