@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/982"
 title: "Loi fédérale du 18 décembre 2020 sur les crédits garantis par un cautionnement solidaire à la suite du coronavirus (Loi sur les cautionnements solidaires liés au COVID-19, LCaS-COVID-19)"
 short: "LCaS-COVID-19"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/982/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-982-20230101-fr-xml-3.xml"
+version: "2023-03-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/982/20230331/fr/xml/fedlex-data-admin-ch-eli-cc-2020-982-20230331-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur les crédits garantis par un cautionnement<br>solidaire à
 
 (Loi sur les cautionnements solidaires liés au COVID-19, <br>LCaS-COVID-19)
 
-du 18 décembre 2020 (État le 1<sup>er</sup> janvier 2023)
+du 18 décembre 2020 (État le 31 mars 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -84,8 +84,8 @@ Un cautionnement solidaire dure au maximum huit ans:
 
 Le taux d’intérêt s’élève à:
 
-- a. pour les crédits garantis par un cautionnement solidaire au sens de l’art. 3 OCaS-COVID-19[^10]: 0,0 % par an;
-- b. pour les crédits garantis par un cautionnement solidaire au sens de l’art. 4 OCaS-COVID-19: en cas de limite en compte courant, 0,5 % par an et, en cas d’avance à échéance fixe, 0,5 % par an;
+- a.[^10] pour les crédits garantis par un cautionnement solidaire au sens de l’art. 3 OCaS-COVID-19[^11]: 1,5 % par an;
+- b.[^12] pour les crédits garantis par un cautionnement solidaire au sens de l’art. 4 OCaS-COVID-19: en cas de limite en compte courant, 2,0 % par an et, en cas d’avance à échéance fixe, 2,0 % par an;
 - c. pour les parts de crédits qui ne sont pas garanties par un cautionnement solidaire au sens de l’OCaS-COVID-19: selon le contrat de crédit.
 
 <sup>2</sup> Sur proposition du Département fédéral des finances (DFF), le Conseil fédéral adapte chaque année au 31 mars les taux d’intérêt définis à l’al. 1, let. a et b, à l’évolution du marché, la première fois le 31 mars 2021. Le taux d’intérêt défini à l’al. 1, let. a, s’élève au moins à 0,0 % et celui défini à l’al. 1, let. b, au moins à 0,5 %. Le DFF entend au préalable les banques créancières.
@@ -96,7 +96,7 @@ Le taux d’intérêt s’élève à:
 
 <sup>1</sup>
 
-En ce qui concerne les cautionnements solidaires octroyés en vertu de l’OCaS-COVID-19[^11], les organisations de cautionnement assument les tâches suivantes:
+En ce qui concerne les cautionnements solidaires octroyés en vertu de l’OCaS-COVID-19[^13], les organisations de cautionnement assument les tâches suivantes:
 
 - a. la gestion, la surveillance et le règlement des cautionnements;
 - b. les tâches qui leur sont attribuées dans le cadre de la prévention, de la lutte et de la poursuite en matière d’abus;
@@ -137,7 +137,7 @@ La convention fixe en particulier:
 
 ###### Art. 7 Postposition de créance et versement anticipé du cautionnement solidaire
 
-<sup>1</sup> Une déclaration de postposition partielle ou totale de créance du donneur de crédit pour un crédit cautionné en vertu de l’OCaS-COVID-19[^12] n’est valable que si l’organisation de cautionnement y a préalablement consenti.
+<sup>1</sup> Une déclaration de postposition partielle ou totale de créance du donneur de crédit pour un crédit cautionné en vertu de l’OCaS-COVID-19[^14] n’est valable que si l’organisation de cautionnement y a préalablement consenti.
 
 <sup>2</sup> L’organisation de cautionnement peut consentir à une postposition de créance dans le cadre de procédures concordataires, d’assainissements financiers extrajudiciaires visant au maintien de la partie essentielle de l’entreprise ainsi que de liquidations inscrites au registre du commerce si cela n’augmente pas les risques financiers pour la Confédération.
 
@@ -159,7 +159,7 @@ Après la sollicitation du cautionnement par le donneur de crédit ou le verseme
 
 <sup>3</sup> Si l’organisation de cautionnement considère cette postposition comme inappropriée dans un cas particulier pour un assainissement durable du preneur de crédit, elle peut abandonner partiellement sa créance à la même condition.
 
-<sup>4</sup> Dans une procédure concordataire, l’organisation de cautionnement peut, sur demande du preneur de crédit, participer aux frais pour les honoraires du commissaire (art. 293*b* et 295 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^13]) jusqu’à concurrence de 100 000 francs sauf s’il est probable que les risques financiers de la Confédération s’en trouveront augmentés de façon déterminante.
+<sup>4</sup> Dans une procédure concordataire, l’organisation de cautionnement peut, sur demande du preneur de crédit, participer aux frais pour les honoraires du commissaire (art. 293*b* et 295 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^15]) jusqu’à concurrence de 100 000 francs sauf s’il est probable que les risques financiers de la Confédération s’en trouveront augmentés de façon déterminante.
 
 <sup>5</sup>
 
@@ -183,7 +183,7 @@ Le DEFR collabore avec le DFF, le Contrôle fédéral des finances (CDF), d’au
 
 ###### Art. 11 Traitement, appariement et communication de données personnelles et d’informations
 
-<sup>1</sup> Les organisations de cautionnement, les donneurs de crédit, les offices fédéraux et cantonaux compétents, le CDF et la BNS peuvent traiter, apparier et se communiquer mutuellement les données personnelles et informations nécessaires à la gestion, à la surveillance et au règlement des crédits et des cautionnements fondés sur l’OCaS-COVID-19[^14] et la présente loi ainsi qu’à la prévention, à la lutte et à la poursuite en matière d’abus.
+<sup>1</sup> Les organisations de cautionnement, les donneurs de crédit, les offices fédéraux et cantonaux compétents, le CDF et la BNS peuvent traiter, apparier et se communiquer mutuellement les données personnelles et informations nécessaires à la gestion, à la surveillance et au règlement des crédits et des cautionnements fondés sur l’OCaS-COVID-19[^16] et la présente loi ainsi qu’à la prévention, à la lutte et à la poursuite en matière d’abus.
 
 <sup>2</sup> L’organisation de cautionnement peut se procurer les données personnelles et informations nécessaires à la gestion, à la surveillance et au règlement des crédits et des cautionnements fondés sur l’OCaS-COVID-19 et la présente loi ainsi qu’à la prévention, à la lutte et à la poursuite en matière d’abus. Les preneurs de crédit, leurs services de révision ainsi que les personnes qu’ils mandatent pour leurs activités comptables et fiduciaires ainsi que les donneurs de crédit sont soumis à l’obligation de renseigner.
 
@@ -199,7 +199,7 @@ Le DEFR collabore avec le DFF, le Contrôle fédéral des finances (CDF), d’au
 
 Le SECO publie régulièrement des statistiques concernant en particulier:
 
-- a. le nombre et le volume des crédits cautionnés en vertu de l’OCaS-COVID 19[^15];
+- a. le nombre et le volume des crédits cautionnés en vertu de l’OCaS-COVID 19[^17];
 - b. le nombre et le volume des cautionnements sollicités et des cautionnements versés de façon anticipée.
 
 <sup>2</sup>
@@ -213,13 +213,13 @@ Sauf dans les cas visés à l’art. 11, les données personnelles et informatio
 
 ###### Art. 13 Prise en charge des pertes sur cautionnements par la Confédération
 
-<sup>1</sup> La Confédération prend en charge les pertes sur cautionnements que les crédits cautionnés en vertu de l’OCaS-COVID-19[^16] occasionnent aux organisations de cautionnement.
+<sup>1</sup> La Confédération prend en charge les pertes sur cautionnements que les crédits cautionnés en vertu de l’OCaS-COVID-19[^18] occasionnent aux organisations de cautionnement.
 
 <sup>2</sup> Sont déterminants pour le calcul des pertes devant être prises en charge le crédit cautionné en vertu de l’art. 3, al. 1, ou de l’art. 4, al. 5, OCaS-COVID-19, déduction faite des amortissements versés, et l’intérêt annuel cautionné conformément à ces dispositions.
 
 ###### Art. 14 Prise en charge des frais administratifs par la Confédération
 
-<sup>1</sup> La Confédération prend en charge les frais administratifs que les organisations de cautionnement supportent dans le cadre de la gestion, de la surveillance et du règlement des cautionnements octroyés en vertu de l’OCaS-COVID-19[^17] ainsi que de la gestion des créances qui leur sont transférées, des actes de défaut de biens et certificats d’insuffisance de gage en relation avec les crédits octroyés en vertu de ladite ordonnance.
+<sup>1</sup> La Confédération prend en charge les frais administratifs que les organisations de cautionnement supportent dans le cadre de la gestion, de la surveillance et du règlement des cautionnements octroyés en vertu de l’OCaS-COVID-19[^19] ainsi que de la gestion des créances qui leur sont transférées, des actes de défaut de biens et certificats d’insuffisance de gage en relation avec les crédits octroyés en vertu de ladite ordonnance.
 
 <sup>2</sup>
 
@@ -255,7 +255,7 @@ Le DEFR informe régulièrement le Conseil fédéral des engagements de la Conf�
 
 ###### Art. 19 Prescriptions de forme
 
-<sup>1</sup> La cession de crédits cautionnés en vertu de l’OCaS-COVID-19[^18] et d’autres créances de crédit d’un donneur de crédit à la BNS ainsi que leur rétrocession au donneur de crédit ne requièrent aucune forme particulière pour être valables. La BNS définit les données à transmettre et les modalités du transfert.
+<sup>1</sup> La cession de crédits cautionnés en vertu de l’OCaS-COVID-19[^20] et d’autres créances de crédit d’un donneur de crédit à la BNS ainsi que leur rétrocession au donneur de crédit ne requièrent aucune forme particulière pour être valables. La BNS définit les données à transmettre et les modalités du transfert.
 
 <sup>2</sup> La créance est considérée comme valablement transférée à la BNS au moment où cette dernière l’enregistre dans ses systèmes.
 
@@ -265,7 +265,7 @@ Le DEFR informe régulièrement le Conseil fédéral des engagements de la Conf�
 
 ###### Art. 20 Droits de préférence et droits accessoires
 
-Tous les droits de préférence et les droits accessoires liés à la créance transférée passent à la BNS lors de sa cession et au donneur de crédit lors de sa rétrocession, indépendamment de dispositions contractuelles ou légales contraires. Ce principe s’applique en particulier aux cautionnements solidaires octroyés en vertu de l’OCaS-COVID-19[^19].
+Tous les droits de préférence et les droits accessoires liés à la créance transférée passent à la BNS lors de sa cession et au donneur de crédit lors de sa rétrocession, indépendamment de dispositions contractuelles ou légales contraires. Ce principe s’applique en particulier aux cautionnements solidaires octroyés en vertu de l’OCaS-COVID-19[^21].
 
 ###### Art. 21 Devoir d’information et droit à l’information
 
@@ -287,15 +287,15 @@ Les membres de l’organe supérieur de direction ou d’administration du prene
 
 <sup>3</sup> Le réviseur agréé ou l’organe de révision rend compte des résultats de son contrôle à l’organisation de cautionnement et au preneur de crédit.
 
-###### Art. 24[^20] Perte de capital et surendettement
+###### Art. 24[^22] Perte de capital et surendettement
 
-<sup>1</sup> Pour le calcul de la couverture du capital et des réserves au sens de l’art. 725*a*, al. 1, CO[^21] et pour le calcul d’un surendettement au sens de l’art. 725*b*, al. 1, CO, les crédits cautionnés au sens de l’art. 3 OCaS-COVID-19[^22] ne sont pas pris en compte en tant que capitaux étrangers.
+<sup>1</sup> Pour le calcul de la couverture du capital et des réserves au sens de l’art. 725*a*, al. 1, CO[^23] et pour le calcul d’un surendettement au sens de l’art. 725*b*, al. 1, CO, les crédits cautionnés au sens de l’art. 3 OCaS-COVID-19[^24] ne sont pas pris en compte en tant que capitaux étrangers.
 
 <sup>2</sup> L’al. 1 s’applique par analogie à toutes les formes juridiques pour lesquelles la loi prévoit un avis obligatoire en cas de perte de capital et de surendettement au sens de l’art. 725*a* et 725*b* CO.
 
 ###### Art. 25 Disposition pénale
 
-<sup>1</sup> Quiconque, de manière intentionnelle, obtient un crédit en vertu de l’OCaS-COVID-19[^23] en fournissant de fausses indications ou viole une ou plusieurs prescriptions de l’art. 2, al. 2 à 4 est puni d’une amende de 100 000 francs au plus. La commission d’une infraction pénale plus grave au sens du code pénal[^24] est réservée.
+<sup>1</sup> Quiconque, de manière intentionnelle, obtient un crédit en vertu de l’OCaS-COVID-19[^25] en fournissant de fausses indications ou viole une ou plusieurs prescriptions de l’art. 2, al. 2 à 4 est puni d’une amende de 100 000 francs au plus. La commission d’une infraction pénale plus grave au sens du code pénal[^26] est réservée.
 
 <sup>2</sup> L’action pénale se prescrit par sept ans pour les contraventions au sens de la présente loi. Ce délai de prescription s’applique également aux infractions à l’OCaS-COVID-19, pour autant que la prescription de l’action pénale ne soit pas encore échue à l’entrée en vigueur de la présente loi.
 
@@ -313,7 +313,7 @@ Le Conseil fédéral prévoit que des cautionnements solidaires peuvent être oc
 
 - a. qui sont particulièrement touchées par les effets persistants de l’épidémie de COVID-19;
 - b.
-  qui, en relation avec un crédit bancaire garanti par un cautionnement solidaire en vertu de l’OCaS-COVID-19[^25]:
+  qui, en relation avec un crédit bancaire garanti par un cautionnement solidaire en vertu de l’OCaS-COVID-19[^27]:
   - 1. n’ont pas obtenu un tel crédit,
   - 2. n’ont pas bénéficié entièrement du montant total visé à l’art. 7 OCaS-COVID-19, ou qui
   - 3. ont déjà remboursé intégralement le crédit;
@@ -342,11 +342,11 @@ Le Conseil fédéral règle les modalités, en particulier:
 
 <sup>5</sup>
 
-À cet effet, il peut édicter des dispositions dérogeant au CO[^26] et à la loi du 17 décembre 2010 sur l’organisation de la Poste[^27] concernant:
+À cet effet, il peut édicter des dispositions dérogeant au CO[^28] et à la loi du 17 décembre 2010 sur l’organisation de la Poste[^29] concernant:
 
 - a. l’octroi de cautionnements (art. 492 ss CO);
 - b. les attributions de l’organe de révision (art.728*a* ss CO);
-- c.[^28] la perte de capital et le surendettement (art. 725 ss CO);
+- c.[^30] la perte de capital et le surendettement (art. 725 ss CO);
 - d. le transfert simplifié des créances de crédit ainsi que celui des privilèges et des droits accessoires en vue du refinancement par la BNS (art. 164 ss CO);
 - e. l’octroi de crédits garantis par des cautionnements solidaires de PostFinance SA aux clients qu’elle servait déjà avant le 26 mars 2020 et la poursuite de ces crédits jusqu’à leur amortissement complet.
 
@@ -354,7 +354,7 @@ Le Conseil fédéral règle les modalités, en particulier:
 
 ###### Art. 27 Maintien des cautionnements et des conditions-cadres
 
-<sup>1</sup> L’abrogation de l’OCaS-COVID-19[^29] et l’entrée en vigueur de la présente loi n’affectent ni la validité des cautionnements octroyés en vertu de l’OCaS-COVID-19 ni les conditions-cadres applicables aux crédits COVID-19 jusqu’à 500 000 francs figurant à l’annexe 1 de l’OCaS-COVID-19.
+<sup>1</sup> L’abrogation de l’OCaS-COVID-19[^31] et l’entrée en vigueur de la présente loi n’affectent ni la validité des cautionnements octroyés en vertu de l’OCaS-COVID-19 ni les conditions-cadres applicables aux crédits COVID-19 jusqu’à 500 000 francs figurant à l’annexe 1 de l’OCaS-COVID-19.
 
 <sup>2</sup> Si, après l’entrée en vigueur de la présente loi, les fonds sont utilisés pour de nouveaux investissements illicites au sens de l’OCaS-COVID-19, mais licites au sens de la présente loi, cette utilisation ne constitue pas une violation de contrat de la part du preneur de crédit.
 
@@ -362,13 +362,13 @@ Le Conseil fédéral règle les modalités, en particulier:
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-...[^30]
+...[^32]
 
 ###### Art. 29 Coordinations avec la loi fédérale du 25 septembre 2020 sur la protection des données
 
-À l’entrée en vigueur de la loi du 25 septembre 2020 sur la protection des données[^31], le titre précédant l’art. 49 et l’art. 49*a* de la loi du 3 octobre 2003 sur la banque nationale[^32] (art. 28, ch. 3) auront la teneur suivante:
+À l’entrée en vigueur de la loi du 25 septembre 2020 sur la protection des données[^33], le titre précédant l’art. 49 et l’art. 49*a* de la loi du 3 octobre 2003 sur la banque nationale[^34] (art. 28, ch. 3) auront la teneur suivante:
 
-Titre précédant l’art. 49
+### Titre précédant l’art. 49
 
 # Section 6 Obligation de garder le secret, traitement de données personnelles et de données concernant des personnes morales, échange d’informations et responsabilité
 
@@ -378,9 +378,9 @@ La Banque nationale peut traiter des données personnelles, y compris des donné
 
 ###### Art. 30 Coordination avec le code des obligations
 
-À l’entrée en vigueur de la modification du 19 juin 2020[^33] du code des obligations[^34], les dispositions suivantes de la présente loi auront la teneur suivante:
+À l’entrée en vigueur de la modification du 19 juin 2020[^35] du code des obligations[^36], les dispositions suivantes de la présente loi auront la teneur suivante:
 
-…[^35]
+…[^37]
 
 ###### Art. 31 Référendum, entrée en vigueur et durée de validité
 
@@ -398,30 +398,32 @@ La Banque nationale peut traiter des données personnelles, y compris des donné
 [^6]: [RO 2020 1077 1207 1233 art. 21 3799]
 [^7]: RS 221.301
 [^8]: RS 220
-[^9]: [RO 2020 1077 1207 1233 art. 21 3799]
-[^10]: [RO 2020 1077 1207 1233 art. 21 3799]
-[^11]: [RO 2020 1077 1207 1233 art. 21 3799]
-[^12]: [RO 2020 1077 1207 1233 art. 21 3799]
-[^13]: RS 281.1
+[^9]: RO 2020 1077
+[^10]: Nouvelle teneur selon le ch. I de l’O du 29 mars 2023 concernant l’adaptation des taux d’intérêt, en vigueur depuis le 31 mars 2023 (RO 2023 169).
+[^11]: RO 2020 1077
+[^12]: Nouvelle teneur selon le ch. I de l’O du 29 mars 2023 concernant l’adaptation des taux d’intérêt, en vigueur depuis le 31 mars 2023 (RO 2023 169).
+[^13]: [RO 2020 1077 1207 1233 art. 21 3799]
 [^14]: [RO 2020 1077 1207 1233 art. 21 3799]
-[^15]: [RO 2020 1077 1207 1233 art. 21 3799]
+[^15]: RS 281.1
 [^16]: [RO 2020 1077 1207 1233 art. 21 3799]
 [^17]: [RO 2020 1077 1207 1233 art. 21 3799]
 [^18]: [RO 2020 1077 1207 1233 art. 21 3799]
 [^19]: [RO 2020 1077 1207 1233 art. 21 3799]
-[^20]: Teneur selon l’art. 30 ci-après, en vigueur depuis le 1er janv. 2023.
-[^21]: RS 220
-[^22]: RO 2020 1077 1207 1233 3799
-[^23]: [RO 2020 1077 1207 1233 art. 21 3799]
-[^24]: RS 311.0
+[^20]: [RO 2020 1077 1207 1233 art. 21 3799]
+[^21]: [RO 2020 1077 1207 1233 art. 21 3799]
+[^22]: Teneur selon l’art. 30 ci-après, en vigueur depuis le 1er janv. 2023.
+[^23]: RS 220
+[^24]: RO 2020 1077
 [^25]: [RO 2020 1077 1207 1233 art. 21 3799]
-[^26]: RS 220
-[^27]: RS 783.1
-[^28]: Teneur selon l’art. 30 ci-après, en vigueur depuis le 1er janv. 2023.
-[^29]: [RO 2020 1077 1207 1233 art. 21 3799]
-[^30]: Les mod. peuvent être consultés au RO 2020 5831.
-[^31]: RS 235.1; FF 2020 7397
-[^32]: RS 951.11
-[^33]: RO 2020 4005
-[^34]: RS 220
-[^35]: Les mod. peuvent être consultés au RO 2020 5831.
+[^26]: RS 311.0
+[^27]: [RO 2020 1077 1207 1233 art. 21 3799]
+[^28]: RS 220
+[^29]: RS 783.1
+[^30]: Teneur selon l’art. 30 ci-après, en vigueur depuis le 1er janv. 2023.
+[^31]: [RO 2020 1077 1207 1233 art. 21 3799]
+[^32]: Les mod. peuvent être consultés au RO 2020 5831.
+[^33]: RS 235.1; FF 2020 7397
+[^34]: RS 951.11
+[^35]: RO 2020 4005
+[^36]: RS 220
+[^37]: Les mod. peuvent être consultés au RO 2020 5831.
