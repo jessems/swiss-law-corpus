@@ -3,17 +3,16 @@ jurisdiction: "TI"
 number: "944.130"
 title: "Regolamento del Fondo Sport-toto"
 lang: "it"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211331/it"
+version: "2023-03-31"
+source: "https://www.lexfind.ch/tolv/229731/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23295"
 format: "pdf"
 ---
 
 944.130
-
 Regolamento
 del Fondo Sport-toto1
-(del 18 gennaio 2011)
+del 18 gennaio 2011 (stato 31 marzo 2023)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 richiamati:
@@ -63,6 +62,7 @@ massimo tre anni.
 1I contributi sono assegnati nei seguenti settori:
 Art. 37
 a) attività delle federazioni cantonali;
+b) istruzione dei quadri, arbitri e giudici;
 
 Titolo modificato dal R 7.11.2012; in vigore dal 1.1.2013 - BU 2012, 531.
 Ingresso modificato dal R 7.11.2012; in vigore dal 1.1.2013 - BU 2012, 531.
@@ -79,10 +79,8 @@ Ingresso modificato dal R 7.11.2012; in vigore dal 1.1.2013 - BU 2012, 531.
 1
 
 944.130
-b)
 c)
 
-istruzione dei quadri, arbitri e giudici;
 costruzione di nuovi impianti sportivi e ristrutturazione e miglioramento di impianti sportivi
 esistenti;
 d) acquisto di attrezzi e materiale sportivo;
@@ -178,7 +176,6 @@ Art. modificato dal R 18.3.2014; in vigore dal 1.4.2014 - BU 2014, 172.
 2
 
 944.130
-
 Art. 913
 Alle federazioni del II gruppo e del III gruppo è assegnato un contributo annuale di fr.
 25’000.–, rispettivamente di fr. 12’500.– ciascuna.
@@ -221,10 +218,8 @@ impianti costruiti a scopo di lucro, riservati casi eccezionali di pubblico inte
 Art. 1619 La richiesta deve essere presentata al Dipartimento con il preventivo di spesa, il piano
 di finanziamento, i progetti esecutivi e la licenza edilizia. L’autorità può richiedere ulteriore
 documentazione ed esigere la modificazione del progetto.
-Art. 1720
-
-1Il contributo massimo è determinato in base al preventivo di spesa.
-
+Art. 1720 1Il contributo massimo è determinato in base al preventivo di spesa.
+2Il richiedente presenta il consuntivo con i documenti comprovanti la spesa.
 Art. modificato dal R 18.3.2014; in vigore dal 1.4.2014 - BU 2014, 172.
 Art. modificato dal R 18.3.2014; in vigore dal 1.4.2014 - BU 2014, 172.
 15 Art. modificato dal R 18.3.2014; in vigore dal 1.4.2014 - BU 2014, 172.
@@ -239,7 +234,6 @@ Art. modificato dal R 18.3.2014; in vigore dal 1.4.2014 - BU 2014, 172.
 3
 
 944.130
-2Il richiedente presenta il consuntivo con i documenti comprovanti la spesa.
 3Il contributo definitivo è fissato in base ai costi effettivi computabili e non può superare l’importo
 
 stabilito sulla scorta del preventivo; il versamento del contributo è inoltre subordinato alla verifica
@@ -317,8 +311,9 @@ di vita (fa stato la prima data d’immatricolazione) e percorso al massimo 60�
 
 Art. 2832 Il contributo ammonta al massimo al 30% dei costi per l’acquisto e al 25% per il leasing,
 ritenuto un importo massimo di fr. 16’500.– per l’acquisto e fr. 3’000.– all’anno per il leasing.
-Art. 2933 1I contributi per l’acquisto devono essere restituiti se, entro 5 anni dal loro versamento, i
-veicoli sono sottratti alla loro destinazione o alienati a enti non soggetti a contributi.
+Art. 2933 1I contributi per l’acquisto devono essere restituiti se, entro 5 anni o percorrenza inferiore
+ai 100’000 km dal loro versamento, i veicoli sono sottratti alla loro destinazione o alienati a enti non
+soggetti a contributi.34
 2La restituzione di contributi è ordinata dal Consiglio di Stato.
 Capitolo nono
 Disposizioni finali
@@ -336,6 +331,7 @@ Art. modificato dal R 7.11.2012; in vigore dal 1.1.2013 - BU 2012, 531.
 31 Cpv. modificato dal R 18.3.2014; in vigore dal 1.4.2014 - BU 2014, 172.
 32 Art. modificato dal R 18.3.2014; in vigore dal 1.4.2014 - BU 2014, 172.
 33 Art. modificato dal R 18.3.2014; in vigore dal 1.4.2014 - BU 2014, 172.
+34 Cpv. modificato dal R 29.3.2023; in vigore dal 31.3.2023 - BU 2023, 124.
 28
 29
 
