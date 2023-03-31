@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/556"
 title: "Ordonnance du 17 août 2005 sur le transport aérien (OTrA)"
 short: "OTrA"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/556/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2005-556-20230101-fr-xml-3.xml"
+version: "2023-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/556/20230401/fr/xml/fedlex-data-admin-ch-eli-cc-2005-556-20230401-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur le transport aérien
 
 (OTrA)
 
-du 17 août 2005 (État le 1<sup>er</sup> janvier 2023)
+du 17 août 2005 (État le 1<sup>er</sup> avril 2023)
 
 Le Conseil fédéral suisse,
 
@@ -284,7 +284,25 @@ La prorogation de la durée de validité des qualifications est subordonnée aux
 
 <sup>6</sup> L’employeur selon l’art. 16*b*, al. 1, veille à ce que les instructeurs et les évaluateurs remplissent les exigences de qualification prévues aux al. 1 à 4.
 
-###### Art. 16d[^24]
+###### Art. 16d[^24] Obligation de déclaration et contrôle de la déclaration
+
+<sup>1</sup> Les entreprises ayant leur siège ou un établissement en Suisse et dont le nom apparaît comme expéditeur sur le document de transport de marchandises dangereuses établi conformément à la partie 5, chapitre 4, des instructions techniques relatives à l’Annexe 18 OACI, doivent produire une déclaration.
+
+<sup>2</sup>
+
+La déclaration doit être adressée à l’OFAC par une personne de l’entreprise autorisée à signer; elle comporte les informations suivantes:
+
+- a. données relatives à l’entreprise;
+- b. numéro d’identification des entreprises (IDE) conformément au registre IDE de l’Office fédéral de la statistique;
+- c. coordonnées;
+- d. données concernant les classes de danger des marchandises transportées;
+- e. attestation de conformité avec les dispositions légales;
+- f. déclaration de consentement concernant le traitement et l’utilisation des données;
+- g. coordonnées de la personne autorisée à signer.
+
+<sup>3</sup> Les entreprises qui sont soumises à l’obligation de déclaration sont tenues de tenir à jour les informations visées à l’al. 2.
+
+<sup>4</sup> L’OFAC invite régulièrement les entreprises qui lui ont adressé une déclaration à confirmer les données communiquées. Faute de confirmation, la validité de la déclaration expire automatiquement au terme du délai communiqué par l’OFAC.
 
 ###### Art. 16e[^25] Enregistrement, traitement et utilisation des données
 
@@ -376,7 +394,7 @@ L’ordonnance du 14 novembre 1973 sur l’aviation[^29] est modifiée comme sui
 [^21]: Introduit par le ch. I de l’O du 12 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 622).
 [^22]: Règlement (UE) no 965/2012 de la Commission du 5 octobre 2012 déterminant les exigences techniques et les procédures administratives applicables aux opérations aériennes conformément au règlement (CE) no 216/2008 du Parlement européen et du Conseil, dans sa version qui lie la Suisse en vertu du ch. 3 de l’annexe de l’accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne sur le transport aérien (RS 0.748.127.192.68).
 [^23]: Introduit par le ch. I de l’O du 12 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 622).
-[^24]: Entre en vigueur ultérieurement (RO 2022 622).
+[^24]: Introduit par le ch. I de l’O du 12 oct. 2022, en vigueur depuis le 1er avr. 2023 (RO 2022 622).
 [^25]: Introduit par le ch. I de l’O du 12 oct. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 622).
 [^26]: RS 0.818.61. Voir aussi l’Ac. du 26 oct. 1973 sur le transfert des corps des personnes décédées (RS 0.818.62).
 [^27]: RO 2008 2301
