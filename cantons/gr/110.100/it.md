@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "110.100"
 title: "Verfassung des Kantons Graubünden"
 lang: "it"
-version: "2021-10-01"
-source: "https://www.lexfind.ch/tolv/208999/it"
+version: "2023-04-01"
+source: "https://www.lexfind.ch/tolv/229845/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9576"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 110.100
 
 Costituzione del Cantone dei Grigioni
-del 14 settembre 2003 (stato 1 ottobre 2021)
+del 14 settembre 2003 (stato 1 aprile 2023)
 
 Noi, Popolo del Cantone dei Grigioni,
 coscienti della nostra responsabilità dinanzi a Dio e nei confronti del prossimo e del
@@ -150,14 +150,14 @@ un'iniziativa, la revisione totale o parziale della Costituzione cantonale.
 3
 
 110.100
-2
-
 3000 aventi diritto di voto o un ottavo dei comuni possono chiedere, mediante
 un'iniziativa:
 1.
 l'emanazione, la modifica o l'abrogazione di una legge o di un decreto sottoposto a votazione popolare ai sensi della Costituzione cantonale;
 2.
 l'inoltro di un'iniziativa cantonale all'Assemblea federale.
+2
+
 Art. 13
 Forma
 1
@@ -262,11 +262,10 @@ I partiti politici cooperano alla formazione dell'opinione e della volontà popo
 5
 
 110.100
-2
-
 A tale scopo essi possono essere sostenuti dal Cantone e dai comuni, se nei loro
 obiettivi e nella loro organizzazione rispecchiano i principi democratici e dello Stato
 di diritto.
+2
 
 4. Autorità e tribunali
 4.1. DISPOSIZIONI GENERALI
@@ -414,9 +413,9 @@ fondamentali del Governo.
 8
 
 110.100
+Può prendere decisioni sull'attuazione del programma e affidare mandati al Governo.
 3
 
-Può prendere decisioni sull'attuazione del programma e affidare mandati al Governo.
 Art. 35
 Finanze
 1
@@ -588,9 +587,9 @@ annuale.
 Le e i presidenti prendono parte alle sedute del Gran Consiglio sul preventivo, sul
 conto annuale e sui rapporti annuali dei tribunali. Essi hanno voto consultivo e pos sono presentare proposte.
 3
-Qualora non sia prescritta la forma di legge, il Tribunale cantonale e il Tribunale
-amministrativo possono emanare ordinanze nell'ambito dell'amministrazione della
-giustizia e della vigilanza sulla giustizia, se sono espressamente autorizzati dalla legge a farlo.
+Qualora non sia prescritta la forma di legge, i tribunali possono emanare ordinanze
+nell'ambito dell'amministrazione della giustizia, se sono espressamente autorizzati
+dalla legge a farlo. *
 Art. 52
 Vigilanza sulla giustizia
 1
@@ -612,14 +611,10 @@ La giurisdizione civile e penale è esercitata:
 1.
 dal Tribunale cantonale;
 2. * dai tribunali regionali quali tribunali cantonali inferiori;
-
+3. * …
 12
 
 110.100
-3. *
-
-…
-
 Art. 55
 Giurisdizione costituzionale e amministrativa
 1
@@ -802,9 +797,9 @@ Sostengono l'iniziativa privata fissando condizioni quadro favorevoli.
 16
 
 110.100
+Nell'adempimento di compiti pubblici devono essere rispettate le basi di vita naturali.
 4
 
-Nell'adempimento di compiti pubblici devono essere rispettate le basi di vita naturali.
 Art. 76
 Competenza e collaborazione
 1
@@ -847,13 +842,13 @@ del suo ambiente naturale da effetti nocivi e molesti. I costi di prevenzione e 
 17
 
 110.100
-2
-
 Il Cantone e i comuni provvedono alla salvaguardia e alla protezione della fauna e
 della flora nonché dei loro spazi vitali.
 3
 Definiscono misure per la salvaguardia e la protezione di paesaggi e insediamenti,
 di siti storici nonché di beni naturali e culturali di valore.
+2
+
 Art. 82
 Infrastruttura
 1
@@ -1076,9 +1071,6 @@ seguito di un'iniziativa popolare o di un decreto del Gran Consiglio.
 In caso di una revisione totale il progetto costituzionale può contenere, al posto di
 una variante giusta l'articolo 19, una o più varianti sulle quali va votato in modo separato, precedentemente o contemporaneamente.
 
-22
-
-110.100
 10. Disposizioni finali
 Art. 102
 Entrata in vigore
@@ -1090,6 +1082,14 @@ Da questa data la Costituzione del Cantone dei Grigioni del 2 ottobre 1892 1) è
 Le modifiche della Costituzione cantonale del 2 ottobre 1892, che intervengono tra
 l'emanazione del decreto del Gran Consiglio concernente la Costituzione cantonale e
 la sua entrata in vigore, vengono integrate dal Gran Consiglio nella nuova Costituzione cantonale. Il relativo decreto non sottostà a referendum.
+
+1)
+
+22
+
+aRB 1 e modifiche secondo l’indice della AGS
+
+110.100
 Art. 103
 Validità limitata del diritto previgente
 1
@@ -1124,21 +1124,7 @@ I membri delle autorità e dei tribunali rimangono in carica fino allo scadere d
 mandato secondo il diritto previgente, riservate le seguenti eccezioni:
 1.
 Il periodo di carica dei membri del Gran Consiglio e delle loro e dei loro sup plenti è prorogato fino al 31 luglio 2006.
-1)
-2)
-
-3)
-
-aRB 1 e modifiche secondo l’indice della AGS
-I testi non vengono qui riportati, ma possono essere consultati in AGS 2003 p. 4002 seg. (in
-tedesco)
-Il testo non viene qui riportato, ma può essere consultato in AGS 2003 p. 4003. (in tedesco)
-
-23
-
-110.100
 2.
-
 Il periodo di carica delle e dei presidenti di circolo nonché delle loro e dei loro
 supplenti è prorogato fino al 31 luglio 2006.
 3.
@@ -1147,7 +1133,18 @@ fino al 25 novembre 2007.
 2
 Nuove elezioni ed elezioni sostitutive sottostanno alle disposizioni della presente
 Costituzione cantonale.
-3
+
+2)
+
+3)
+
+I testi non vengono qui riportati, ma possono essere consultati in AGS 2003 p. 4002 seg. (in
+tedesco)
+Il testo non viene qui riportato, ma può essere consultato in AGS 2003 p. 4003. (in tedesco)
+
+23
+
+110.100
 Fino all'emanazione delle relative disposizioni legali, i membri impiegati a tempo
 pieno di un'autorità giudiziaria necessitano di un'autorizzazione della Commissione
 di giustizia del Gran Consiglio per l'esercizio di un'attività accessoria. Queste attività
@@ -1155,6 +1152,8 @@ non devono pregiudicare l'adempimento illimitato dei doveri d'ufficio, l'indipen
 percepita per l'esercizio di un'attività accessoria. Le disposizioni per i membri impiegati a tempo pieno di un'autorità giudiziaria rimangono applicabili.
 4
 Fino all'emanazione delle relative disposizioni legali, per la procedura di diritto costituzionale vengono applicate per analogia le norme concernenti la procedura di nanzi al Tribunale amministrativo.
+3
+
 Art. 106
 Diritti politici
 1
@@ -1177,10 +1176,6 @@ come corporazioni regionali.
 Il consiglio di direzione delle corporazioni regionali ha il compito di presentare
 agli organi e ai comuni competenti entro il 31 dicembre 2004 proposte per la futura
 configurazione di una corporazione regionale.
-
-24
-
-110.100
 Art. 108
 Circoli, distretti, corporazioni regionali
 1
@@ -1191,13 +1186,17 @@ momento dell'abrogazione. *
 2
 Fino alla fine del 2016, i distretti costituiscono le circoscrizioni giudiziarie per la
 giurisdizione civile e penale. Il loro stato giuridico si conforma alla legge. *
-3
+
+24
+
+110.100
 A partire dall'entrata in vigore della suddivisione del Cantone in regioni, non sarà
 più ammesso assegnare compiti ai circoli e alle corporazioni regionali. *
 4
 La responsabilità dello Stato per i circoli, i distretti e le corporazioni regionali, nonché la vigilanza su di essi sono garantite per l'intera durata della loro esistenza nella
 misura prevista dalla Costituzione del Cantone dei Grigioni del 18 maggio 2003/14
 settembre 2003. *
+3
 
 25
 
@@ -1257,6 +1256,7 @@ Decisione
 13.01.2015
 14.06.2015
 13.06.2021
+27.11.2022
 
 26
 
@@ -1313,6 +1313,7 @@ Entrata in vigore
 01.01.2016
 01.11.2016
 01.10.2021
+01.04.2023
 
 Elemento
 atto normativo
@@ -1367,6 +1368,7 @@ Art. 108 cpv. 3
 Art. 108 cpv. 4
 Art. 83a
 Art. 27 cpv. 2
+Art. 51a cpv. 3
 
 Cambiamento
 prima versione
@@ -1421,6 +1423,7 @@ introduzione
 introduzione
 introduzione
 modifica
+modifica
 
 Rimando AGS
 2015-001
@@ -1463,6 +1466,7 @@ Rimando AGS
 2015-001
 2016-023
 2021-031
+2023-007
 
 110.100
 
@@ -1484,6 +1488,7 @@ Art. 27 cpv. 3
 Art. 35 cpv. 1
 Art. 50 cpv. 3
 Art. 51a
+Art. 51a cpv. 3
 Art. 54 cpv. 1, 2.
 Art. 54 cpv. 1, 3.
 Art. 55 cpv. 2
@@ -1538,6 +1543,7 @@ Decisione
 26.09.2004
 24.09.2006
 26.11.2006
+27.11.2022
 23.09.2012
 17.05.2009
 26.11.2006
@@ -1592,6 +1598,7 @@ Entrata in vigore
 01.01.2005
 01.01.2007
 01.01.2007
+01.04.2023
 01.01.2017
 01.01.2011
 01.01.2007
@@ -1647,6 +1654,7 @@ modifica
 introduzione
 introduzione
 modifica
+modifica
 abrogazione
 modifica
 modifica
@@ -1692,6 +1700,7 @@ Rimando AGS
 2015-001
 2021-031
 2015-001
+2023-007
 2015-001
 2015-001
 2015-001
