@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/296"
 title: "Ordinanza del 28 marzo 2007 sul controllo della circolazione stradale (OCCS)"
 short: "OCCS"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/296/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2007-296-20220101-it-xml-5.xml"
+version: "2023-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/296/20230401/it/xml/fedlex-data-admin-ch-eli-cc-2007-296-20230401-it-xml-10.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul controllo della circolazione stradale
 
 (OCCS)
 
-del 28 marzo 2007 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
+del 28 marzo 2007 (Stato 1° aprile 2023)
 
 Il Consiglio federale svizzero,
 
@@ -32,17 +32,18 @@ La presente ordinanza disciplina i controlli della circolazione e i provvediment
 
 ###### Art. 2 Abbreviazioni e definizioni
 
-<sup>1</sup> Sono utilizzate le seguenti abbreviazioni:
+<sup>1</sup>
 
-| a. USTRA: | Ufficio federale delle strade; |
-|---|---|
-| b. UFT: | Ufficio federale dei trasporti; |
-| c. LCStr: | legge federale del 19 dicembre 1958 sulla circolazione stradale; |
-| d. ONC: | ordinanza del 13 novembre 1962[^2] sulle norme della circolazione stradale; |
-| e. OETV: | ordinanza del 19 giugno 1995[^3] concernente le esigenze tecniche per i veicoli stradali; |
-| f. OAC: | ordinanza del 27 ottobre 1976[^4] sull’ammissione alla circolazione di persone e veicoli; |
-| g. OLR 1: | ordinanza del 19 giugno 1995[^5] per gli autisti; |
-| h.[^6] OLR 2: | Ordinanza del 6 maggio 1981[^7] sulla durata del lavoro e del riposo dei conducenti professionali di veicoli leggeri per il trasporto di persone e di automobili pesanti. |
+Sono utilizzate le seguenti abbreviazioni:
+
+- a. USTRA: Ufficio federale delle strade;
+- b. UFT: Ufficio federale dei trasporti;
+- c. LCStr: legge federale del 19 dicembre 1958 sulla circolazione stradale;
+- d. ONC: ordinanza del 13 novembre 1962[^2] sulle norme della circolazione<br> tradale;
+- e. OETV: ordinanza del 19 giugno 1995[^3] concernente le esigenze tecniche<br> per i veicoli stradali;
+- f. OAC: ordinanza del 27 ottobre 1976[^4] sull’ammissione alla circolazione<br> di persone e veicoli;
+- g. OLR 1: ordinanza del 19 giugno 1995[^5] per gli autisti;
+- h.[^6] OLR 2: Ordinanza del 6 maggio 1981[^7] sulla durata del lavoro e del riposo dei conducenti professionali di veicoli leggeri per il trasporto di persone e di automobili pesanti.
 
 <sup>2</sup> Sono veicoli utilitari i trattori a sella e i rimorchi con un peso totale superiore a 3,5 t nonché gli autobus, i furgoncini e gli autocarri.
 
@@ -278,7 +279,7 @@ I conducenti al beneficio di privilegi e immunità diplomatici o consolari non p
 
 ###### Art. 20[^47] Controlli
 
-Sono effettuati controlli sulla durata del lavoro, della guida e del riposo dei conducenti di veicoli a motore che sottostanno all’OLR 1[^48] e all’OLR 2[^49].
+<sup>1</sup> Sono effettuati controlli sulla durata del lavoro, della guida e del riposo dei conducenti di veicoli a motore che sottostanno all’OLR 1[^48] e all’OLR 2[^49].
 
 <sup>2</sup> Nei confronti dei conducenti che sottostanno all’OLR 1, le autorità cantonali provvedono affinché ogni anno siano effettuati controlli durante il 3 per cento almeno dei giorni lavorativi, almeno il 30 per cento dei quali da effettuarsi nel quadro di controlli stradali e almeno il 50 per cento nel quadro di controlli nell’azienda.
 
@@ -473,7 +474,7 @@ La polizia sequestra sul posto la licenza di circolazione se:
 
 <sup>1</sup> La polizia deve confermare per scritto il sequestro della licenza per allievo conducente, della licenza di condurre, della licenza di circolazione e il divieto di continuare la corsa indicando le conseguenze giuridiche del provvedimento.
 
-<sup>2</sup> Le licenze per allievo conducente e le licenze di condurre devono essere inviate all’autorità del Cantone di domicilio incaricata delle revoche, le licenze di circolazione e le targhe all’autorità del Cantone di stanza incaricata delle revoche. In entrambi i casi deve essere allegato il rapporto di polizia.
+<sup>2</sup> Le licenze per allievo conducente e le licenze di condurre sequestrate devono essere inviate entro tre giorni lavorativi all’autorità di revoca del Cantone di domicilio. Le licenze di circolazione e le targhe sequestrate devono essere inviate entro tre giorni lavorativi all’autorità di revoca del Cantone di stanza. In entrambi i casi devono essere allegati una conferma scritta e brevemente motivata del sequestro e il rapporto di polizia. Se quest’ultimo non è ancora disponibile, deve essere trasmesso appena possibile.[^68]
 
 <sup>3</sup> Se i motivi che hanno originato il sequestro della licenza oppure il divieto di continuare la corsa cessano di esistere, la licenza e le targhe devono essere restituite e il veicolo deve essere riconsegnato per l’ulteriore uso.
 
@@ -481,7 +482,7 @@ La polizia sequestra sul posto la licenza di circolazione se:
 
 <sup>1</sup> Il sequestro della licenza di circolazione e delle targhe, il divieto di continuare a fare uso del veicolo o il sequestro del veicolo sono ammessi se si tratta di veicoli stranieri che sono manifestamente in uno stato non conforme alle prescrizioni.
 
-<sup>2</sup> Il sequestro della licenza di circolazione straniera e delle targhe straniere è pure ammesso in caso di impiego abusivo delle stesse. È fatto salvo l’articolo 60 numero 4 secondo periodo dell’ordinanza del 20 novembre 1959[^68] sull’assicurazione dei veicoli.
+<sup>2</sup> Il sequestro della licenza di circolazione straniera e delle targhe straniere è pure ammesso in caso di impiego abusivo delle stesse. È fatto salvo l’articolo 60 numero 4 secondo periodo dell’ordinanza del 20 novembre 1959[^69] sull’assicurazione dei veicoli.
 
 <sup>3</sup> Le misure ordinate giusta il capoverso 1 devono essere annullate se il veicolo contestato è rimesso in uno stato conforme alle prescrizioni. Se non può essere ripristinato lo stato conforme alle prescrizioni, l’autorità cantonale annulla la licenza e distrugge o oblitera le targhe. Restituisce le licenze all’autorità d’immatricolazione annunciandole che le targhe sono state distrutte o obliterate. Il detentore può esigere la restituzione delle targhe obliterate o la conferma che sono state distrutte.
 
@@ -491,13 +492,13 @@ La polizia sequestra sul posto la licenza di circolazione se:
 
 <sup>2</sup> I documenti di legittimazione come anche le licenze di condurre e di circolazione non possono essere sequestrati.
 
-<sup>3</sup> La polizia vieta al conducente di proseguire la corsa se egli stesso o il veicolo si trovano in uno stato tale da mettere in grave pericolo la circolazione.[^69]
+<sup>3</sup> La polizia vieta al conducente di proseguire la corsa se egli stesso o il veicolo si trovano in uno stato tale da mettere in grave pericolo la circolazione.[^70]
 
 ## Sezione 3: Notifiche degli organi di polizia
 
 ###### Art. 36 Denunce
 
-La polizia notifica all’autorità competente in materia di circolazione stradale del Cantone di domicilio del contravventore le denunce per infrazioni alle norme della circolazione stradale. Non deve essere fatta nessuna notifica se la denuncia si basa sull’articolo 6 capoverso 4 della legge del 18 marzo 2016[^70] sulle multe disciplinari.[^71]
+La polizia notifica all’autorità competente in materia di circolazione stradale del Cantone di domicilio del contravventore le denunce per infrazioni alle norme della circolazione stradale. Non deve essere fatta nessuna notifica se la denuncia si basa sull’articolo 6 capoverso 4 della legge del 18 marzo 2016[^71] sulle multe disciplinari.[^72]
 
 ###### Art. 37 Sospetto di inabilità alla guida
 
@@ -548,7 +549,7 @@ I Cantoni notificano ogni anno all’USTRA:
 - a. i dati rilevati durante i controlli delle merci pericolose giusta l’articolo 48 lettera b numero 1;
 - b. i dati rilevati durante i controlli tecnici giusta l’articolo 48 lettera b numero 2;
 - c. i dati rilevati durante i controlli dei periodi di lavoro, di guida e di controllo giusta l’articolo 48 lettera b numero 3;
-- d. il numero delle aziende sottoposte all’OLR 1[^72] domiciliate nel Cantone e il numero di quelle controllate;
+- d. il numero delle aziende sottoposte all’OLR 1[^73] domiciliate nel Cantone e il numero di quelle controllate;
 - e. le infrazioni alle prescrizioni sui periodi di lavoro, di guida e di riposo commesse da conducenti stranieri in Svizzera e le sanzioni inflitte, nonché le sanzioni per le infrazioni commesse da conducenti svizzeri in uno Stato membro dell’Unione europea.
 
 <sup>2</sup> L’USTRA disciplina la forma delle notifiche e la relativa procedura.
@@ -576,7 +577,7 @@ L’USTRA trasmette:
   alla Commissione europea:
   - 1. un rapporto annuale sui controlli delle merci pericolose,
   - 2. ogni due anni, un rapporto sui controlli relativi ai periodi di lavoro, di guida e di riposo nonché sui controlli tecnici;
-- b.[^73] al «Forum internazionale dei trasporti» (International Transport Forum, ITF) dell’Organizzazione per la cooperazione e lo sviluppo economico (OCSE), ogni due anni, un rapporto sui controlli relativi ai periodi di lavoro, di guida e di riposo.
+- b.[^74] al «Forum internazionale dei trasporti» (International Transport Forum, ITF) dell’Organizzazione per la cooperazione e lo sviluppo economico (OCSE), ogni due anni, un rapporto sui controlli relativi ai periodi di lavoro, di guida e di riposo.
 
 ## Sezione 3: Trattamento dei dati
 
@@ -589,7 +590,7 @@ L’USTRA trasmette:
 La banca dati serve:
 
 - a. ad allestire statistiche sulle attività di controllo svolte conformemente alla presente ordinanza;
-- b.[^74] alla stesura del rapporto, destinato alla Commissione europea e all’ITF, concernente le attività di controllo svolte conformemente alla presente ordinanza.
+- b.[^75] alla stesura del rapporto, destinato alla Commissione europea e all’ITF, concernente le attività di controllo svolte conformemente alla presente ordinanza.
 
 <sup>3</sup> Non possono essere trattati dati (art. 44–46 e 48) relativi a una persona identificata o identificabile.
 
@@ -645,9 +646,9 @@ La banca dati contiene:
 
 ###### Art. 50 Disposizione transitoria
 
-In deroga all’articolo 20, negli anni 2008 e 2009 devono essere effettuati controlli soltanto nel 2 per cento dei giorni lavorativi annui dei conducenti assoggettati all’OLR 1[^75].
+In deroga all’articolo 20, negli anni 2008 e 2009 devono essere effettuati controlli soltanto nel 2 per cento dei giorni lavorativi annui dei conducenti assoggettati all’OLR 1[^76].
 
-###### Art. 50a[^76]
+###### Art. 50a[^77]
 
 ###### Art. 51 Entrata in vigore
 
@@ -720,12 +721,13 @@ La presente ordinanza entra in vigore il 1° gennaio 2008.
 [^65]: RS 741.51
 [^66]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
 [^67]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
-[^68]: RS 741.31
-[^69]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
-[^70]: RS 314.1
-[^71]: Nuovo testo del per. giusta l’all. 3 n. 1 dell’O del 16 gen. 2019 concernente le multe disciplinari, in vigore dal 1° gen. 2020 (RU 2019 529).
-[^72]: RS 822.221
-[^73]: Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4671).
+[^68]: Nuovo testo giusta il n. I dell’O del 22 giu. 2022, in vigore dal 1° apr. 2023 (RU 2022 406).
+[^69]: RS 741.31
+[^70]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
+[^71]: RS 314.1
+[^72]: Nuovo testo del per. giusta l’all. 3 n. 1 dell’O del 16 gen. 2019 concernente le multe disciplinari, in vigore dal 1° gen. 2020 (RU 2019 529).
+[^73]: RS 822.221
 [^74]: Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4671).
-[^75]: RS 822.221
-[^76]: Introdotto dal n. I 1 dell’O del 4 nov. 2009 (prima fase della Riforma delle ferrovie 2) (RU 2009 5959). Abrogato dal n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
+[^75]: Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4671).
+[^76]: RS 822.221
+[^77]: Introdotto dal n. I 1 dell’O del 4 nov. 2009 (prima fase della Riforma delle ferrovie 2) (RU 2009 5959). Abrogato dal n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2585).
