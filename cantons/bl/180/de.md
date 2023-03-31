@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "180"
 title: "Gesetz über die Organisation und die Verwaltung der Gemeinden"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224355/de"
+version: "2023-04-01"
+source: "https://www.lexfind.ch/tolv/229708/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2956"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Gesetz
 über die Organisation und die Verwaltung der Gemeinden
 (Gemeindegesetz)
-Vom 28. Mai 1970 (Stand 1. Januar 2023)
+Vom 28. Mai 1970 (Stand 1. April 2023)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 45 Absatz 1 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841), *
@@ -3404,18 +3404,15 @@ der Urne beschliessen. Besteht keine Bürgergemeinde, kann sich eine Burgergemei
 Die Unvereinbarkeitsregelung gemäss § 9 Absatz 1 Satz 1 in der Fassung
 vom 1. Juni 2017 gilt für Gemeindeangestellte, die am 1. Januar 2016 davon
 betroffen sind, erst mit Ablauf deren Amtsperiode.
-§ 186
-Aufhebung bisherigen Rechts
+§ 185b * Wahl des Führungsmodells der Primarstufe
 1
-Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes sind alle mit ihm in Widerspruch stehenden Bestimmungen aufgehoben, insbesondere
-1.
-das Gesetz betreffend die Organisation und Verwaltung der Gemeinden
-vom 14. März 188158), mit Ausnahme der §§ 92–11259)
+Die Gemeindeversammlung beschliesst bis zum 31. Dezember 2023 über
+das jeweilige Führungsmodell der Primarstufe, sofern ihre Schulen nicht als
+Kreisschule geführt werden.
+
 56) GS 23.701, aufgehoben (27.840) mit Wirkung ab 1. Juli 1982.
 57) Die Vereinigung zur Einwohnergemeinde Biel-Benken erfolgte durch Volksabstimmungen am 15. November 1970 mit
 Wirkung ab 1. Januar 1972.
-58) GS 11.535
-59) Aufgehoben (GS 24.748) mit Wirkung ab 1. Juli 1972.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -3425,8 +3422,14 @@ GS 24.293
 
 180
 
+§ 186
+Aufhebung bisherigen Rechts
+1
+Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes sind alle mit ihm in Widerspruch stehenden Bestimmungen aufgehoben, insbesondere
+1.
+das Gesetz betreffend die Organisation und Verwaltung der Gemeinden
+vom 14. März 188158), mit Ausnahme der §§ 92–11259)
 2.
-
 §§ 74 und 75 Absatz 4 des Gesetzes betreffend die Einführung des
 Schweizerischen Strafgesetzbuches vom 30. Oktober 1941 60)
 3.
@@ -3446,6 +3449,8 @@ Inkrafttreten
 Das Gesetz unterliegt der Volksabstimmung und tritt durch Beschluss des
 Landrates in Kraft.64)
 
+58) GS 11.535
+59) Aufgehoben (GS 24.748) mit Wirkung ab 1. Juli 1972.
 60) GS 18.592; SGS 241
 61) GS 21.303
 62) GS 21.674, aufgehoben (GS 27.840) mit Wirkung ab 1. Juli 1982.
@@ -3461,8 +3466,8 @@ GS 24.293
 
 66
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
+Änderungstabelle - Nach Beschluss
+Beschluss
 
 Inkraft seit
 
@@ -3859,7 +3864,7 @@ GS 24.293
 180
 
 67
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -4286,7 +4291,7 @@ GS 24.293
 180
 
 68
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -4713,7 +4718,7 @@ GS 24.293
 180
 
 69
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -5140,7 +5145,7 @@ GS 24.293
 180
 
 70
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -5234,13 +5239,12 @@ GS 32.266
 
 01.01.1996
 
-Titel 4.3.2.1 Bürgerrat und Bürgergemeindepräsident
+Titel 4.3.2.1 Bürgerrat und Bürgergemeindepräsident bzw.
 
 geändert
 
 GS 32.266
 
-bzw.
 12.06.1995
 
 01.01.1996
@@ -5551,23 +5555,6 @@ totalrevidiert
 
 GS 32.266
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-71
-Beschlussdatum
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
 12.06.1995
 
 01.01.1996
@@ -5577,6 +5564,23 @@ Publiziert mit
 totalrevidiert
 
 GS 32.266
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+71
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
 
 12.06.1995
 
@@ -5978,23 +5982,6 @@ eingefügt
 
 GS 34.1211
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-72
-Beschlussdatum
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
 19.06.2003
 
 01.01.2004
@@ -6004,6 +5991,23 @@ Publiziert mit
 totalrevidiert
 
 GS 34.1211
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+72
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
 
 19.06.2003
 
@@ -6405,23 +6409,6 @@ geändert
 
 GS 34.1211
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-73
-Beschlussdatum
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
 19.06.2003
 
 01.01.2004
@@ -6431,6 +6418,23 @@ Publiziert mit
 geändert
 
 GS 34.1211
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+73
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
 
 19.06.2003
 
@@ -6832,23 +6836,6 @@ totalrevidiert
 
 GS 36.737
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-74
-Beschlussdatum
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
 24.04.2008
 
 01.09.2008
@@ -6858,6 +6845,23 @@ Publiziert mit
 geändert
 
 GS 36.737
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+74
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
 
 12.03.2009
 
@@ -7259,23 +7263,6 @@ geändert
 
 GS 37.749
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-75
-Beschlussdatum
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
 22.09.2011
 
 01.01.2012
@@ -7285,6 +7272,23 @@ Titel 3.3.1.6.3
 eingefügt
 
 GS 37.749
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+75
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
 
 22.09.2011
 
@@ -7686,23 +7690,6 @@ geändert
 
 wg. GS 37.893
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-76
-Beschlussdatum
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
 08.03.2012
 
 01.01.2013
@@ -7712,6 +7699,23 @@ Publiziert mit
 geändert
 
 wg. GS 37.893
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+76
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
 
 08.03.2012
 
@@ -8113,23 +8117,6 @@ Titel geändert
 
 GS 2014.045
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-77
-Beschlussdatum
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
 16.01.2014
 
 01.01.2015
@@ -8139,6 +8126,23 @@ Publiziert mit
 geändert
 
 GS 2014.045
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+77
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
 
 16.01.2014
 
@@ -8466,11 +8470,10 @@ GS 2014.045
 
 Anhang 1
 
-Name und Inhalt geän-
+Name und Inhalt geändert
 
 GS 2014.045
 
-dert
 23.10.2014
 
 01.07.2015
@@ -8531,23 +8534,6 @@ geändert
 
 GS 2015.038
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-78
-Beschlussdatum
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
 23.10.2014
 
 01.07.2015
@@ -8567,6 +8553,23 @@ GS 2015.038
 geändert
 
 GS 2015.038
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+78
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
 
 23.10.2014
 
@@ -8958,23 +8961,6 @@ eingefügt
 
 GS 2017.041
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-79
-Beschlussdatum
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
 01.06.2017
 
 01.01.2018
@@ -8994,6 +8980,23 @@ GS 2017.041
 eingefügt
 
 GS 2017.041
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+79
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
 
 01.06.2017
 
@@ -9385,23 +9388,6 @@ geändert
 
 GS 2021.043
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-80
-Beschlussdatum
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
 28.01.2021
 
 01.07.2021
@@ -9421,6 +9407,23 @@ GS 2021.043
 eingefügt
 
 GS 2021.043
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+80
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
 
 28.01.2021
 
@@ -9482,6 +9485,26 @@ Inhalt geändert
 
 GS 2022.088
 
+15.09.2022
+
+01.04.2023
+
+§ 185b
+
+eingefügt
+
+GS 2023.018
+
+15.09.2022
+
+01.04.2023
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2023.018
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 24.293
@@ -9493,7 +9516,7 @@ GS 24.293
 Änderungstabelle - Nach Artikel
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -9890,7 +9913,7 @@ GS 24.293
 82
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -10317,7 +10340,7 @@ GS 24.293
 83
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -10744,7 +10767,7 @@ GS 24.293
 84
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -11171,7 +11194,7 @@ GS 24.293
 85
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -11598,7 +11621,7 @@ GS 24.293
 86
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -12025,7 +12048,7 @@ GS 24.293
 87
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -12452,7 +12475,7 @@ GS 24.293
 88
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -12879,7 +12902,7 @@ GS 24.293
 89
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -13306,7 +13329,7 @@ GS 24.293
 90
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -13733,7 +13756,7 @@ GS 24.293
 91
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -14141,6 +14164,16 @@ geändert
 
 GS 32.266
 
+Titel 4.3.2.1 Bürgerrat und Bürgergemeindepräsident bzw.
+
+12.06.1995
+
+01.01.1996
+
+geändert
+
+GS 32.266
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 24.293
@@ -14150,23 +14183,13 @@ GS 24.293
 92
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
 Wirkung
 
 Publiziert mit
-
-Titel 4.3.2.1 Bürgerrat und Bürgergemeindepräsident
-
-12.06.1995
-
-01.01.1996
-
-geändert
-
-GS 32.266
 
 § 144 Abs. 1
 
@@ -14558,25 +14581,6 @@ geändert
 
 GS 37.749
 
-bzw.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-93
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 § 160 Abs. 1, lit. c.
 
 01.06.2017
@@ -14596,6 +14600,23 @@ GS 2017.041
 aufgehoben
 
 GS 32.266
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+93
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 160 Abs. 4
 
@@ -14987,23 +15008,6 @@ eingefügt
 
 GS 29.690
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-94
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 § 171a
 
 19.06.2003
@@ -15023,6 +15027,23 @@ GS 34.1211
 aufgehoben
 
 GS 34.1211
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+94
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 171c
 
@@ -15414,23 +15435,6 @@ geändert
 
 GS 32.266
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 24.293
-
-180
-
-95
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 § 185 Abs. 4
 
 12.06.1995
@@ -15451,17 +15455,43 @@ eingefügt
 
 GS 2017.041
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 24.293
+
+180
+
+95
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 185b
+
+15.09.2022
+
+01.04.2023
+
+eingefügt
+
+GS 2023.018
+
 Anhang 1
 
 16.01.2014
 
 01.01.2015
 
-Name und Inhalt geän-
+Name und Inhalt geändert
 
 GS 2014.045
 
-dert
 Anhang 1
 
 23.10.2014
@@ -15512,6 +15542,16 @@ Inhalt geändert
 
 GS 2022.088
 
+Anhang 1
+
+15.09.2022
+
+01.04.2023
+
+Inhalt geändert
+
+GS 2023.018
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 24.293
@@ -15533,7 +15573,7 @@ GS-Nr.
 
 Erlassdatum
 
-28.05.1970 (Entwurf Gemeindegesetz)
+28.05.1970 (1967/642, Entwurf zu einem neuen Gemeindegesetz)
 
 In Kraft seit
 
@@ -15550,6 +15590,13 @@ GS-Nr.
 
 In Kraft seit Dazugehörige Landratsvorlage/Bemerkungen
 
+15.09.2022 2023.018
+
+01.08.2024 2021/568, Variable Führungsstrukturen für die
+kommunalen Schulen
+01.04.2023 §§ 111 Abs. 2/111b Abs. 1 SGS 640, § 185b
+SGS 180
+
 30.06.2022 2022.088
 
 01.01.2023 2022/198, Publikationsgesetz für den Kanton
@@ -15562,11 +15609,12 @@ Anbieter etc.)
 
 28.09.2017 2017.083
 
-01.01.2018 2017/007 LRV
+01.01.2018 2017/007, Totalrevision Gesetz über Org. RR
+und kant. Verwaltung)
 
 01.06.2017 2017.041
 
-01.01.2018 2015/068 / 2016/136 LRV
+01.01.2018 2015/068 / 2016/136, Teilrevisionen
 
 23.10.2014 2015.038
 
@@ -15611,6 +15659,9 @@ Anbieter etc.)
 37.103
 
 01.01.2011 mit EG StPO
+1/2
+
+Vademecum SGS 180
 
 24.04.2008
 
@@ -15629,9 +15680,6 @@ Anbieter etc.)
 35.1085
 
 01.01.2007 2004/236 LRV
-1/2
-
-Vademecum SGS 180
 
 10.06.2004
 
