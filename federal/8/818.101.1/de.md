@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/298"
 title: "Verordnung vom 29. April 2015 über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemienverordnung, EpV)"
 short: "EpV"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2015-298-20230101-de-xml-3.xml"
+version: "2023-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20230401/de/xml/fedlex-data-admin-ch-eli-cc-2015-298-20230401-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Bekämpfung übertragbarer Krankheiten<br>des Menschen
 
 (Epidemienverordnung, EpV)
 
-vom 29. April 2015 (Stand am 1. Januar 2023)
+vom 29. April 2015 (Stand am 1. April 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -1132,7 +1132,7 @@ Das Informationssystem besteht aus:
 - a. dem System «Meldungen»;
 - b. dem Modul «Kontaktmanagement».
 
-<sup>2</sup> Das Modul Kontaktmanagement ist als selbstständiges Modul in das Informations- und Einsatzsystem des Koordinierten Sanitätsdienstes nach Artikel 35 der Verordnung vom 16. Dezember 2009[^40] über die militärischen Informationssysteme integriert.
+<sup>2</sup> Das Modul Kontaktmanagement ist als selbstständiges Modul in das Informations- und Einsatzsystem des Koordinierten Sanitätsdienstes nach Artikel 35 der Verordnung vom 16. Dezember 2009[^40] über militärische und andere Informationssysteme im VBS integriert.[^41]
 
 <sup>3</sup> Das System «Meldungen» enthält die Daten zu den meldepflichtigen Beobachtungen.
 
@@ -1184,7 +1184,7 @@ Die Datenerfassung nach Absatz 1 erfolgt nur, wenn die folgenden Voraussetzungen
 Folgende Personen haben, soweit es zur Erfüllung ihrer Aufgaben nach dem EpG notwendig ist, Zugriff auf das System «Meldungen»:
 
 - a. die Mitarbeiterinnen und Mitarbeiter der Abteilung Übertragbare Krankheiten des BAG;
-- a<sup>bis</sup>.[^41] …
+- a<sup>bis</sup>.[^42] …
 - b. im Abrufverfahren: die Kantonsärztinnen und Kantonsärzte sowie die Mitarbeiterinnen und Mitarbeiter der kantonsärztlichen Dienste.
 
 <sup>2</sup> Die zugriffsberechtigten Personen können Daten im System «Meldungen» lesen, erfassen, mutieren und löschen.
@@ -1199,7 +1199,7 @@ Folgende Personen haben, soweit es zur Erfüllung ihrer Aufgaben nach dem EpG no
 
 - a. Mitarbeiterinnen und Mitarbeiter der Abteilung Übertragbare Krankheiten des BAG;
 - b. im Abrufverfahren: Kantonsärztinnen und Kantonsärzte sowie Mitarbeiterinnen und Mitarbeiter der kantonsärztlichen Dienste;
-- c.[^42] im Abrufverfahren: die Mitarbeiterinnen und Mitarbeiter der Geschäftsstelle Koordinierter Sanitätsdienst und des Militärärztlichen Dienstes.
+- c.[^43] im Abrufverfahren: die Mitarbeiterinnen und Mitarbeiter der Geschäftsstelle Koordinierter Sanitätsdienst und des Militärärztlichen Dienstes.
 
 <sup>2</sup> Die zugriffsberechtigten Personen können Daten im Modul «Kontaktmanagement» lesen, erfassen, mutieren und löschen.
 
@@ -1213,7 +1213,7 @@ Folgende Personen haben, soweit es zur Erfüllung ihrer Aufgaben nach dem EpG no
 
 ###### Art. 96 Datensicherheit
 
-Für die Gewährleistung der Datensicherheit gelten die Artikel 20 und 21 der Verordnung vom 14. Juni 1993[^43] zum Bundesgesetz über den Datenschutz.
+Für die Gewährleistung der Datensicherheit gelten die Artikel 20 und 21 der Verordnung vom 14. Juni 1993[^44] zum Bundesgesetz über den Datenschutz.
 
 ###### Art. 97 Protokollierung
 
@@ -1285,7 +1285,7 @@ Die Kantone überwachen die Einhaltung:
 
 <sup>1</sup> Die kantonalen und die eidgenössischen Vollzugsbehörden arbeiten im Rahmen ihrer Zuständigkeiten zusammen, insbesondere in den Bereichen der Vorbereitung, der Information, der Erkennung und Überwachung von Krankheiten, der Massnahmen im internationalen Personenverkehr und der internationalen Zusammenarbeit.
 
-<sup>2</sup> Bund und Kantone sorgen für die notwendigen organisatorischen Vorkehrungen, damit die internationalen Verpflichtungen der Schweiz nach den IGV[^44] erfüllt werden.
+<sup>2</sup> Bund und Kantone sorgen für die notwendigen organisatorischen Vorkehrungen, damit die internationalen Verpflichtungen der Schweiz nach den IGV[^45] erfüllt werden.
 
 ###### Art. 104 Berichterstattung
 
@@ -1324,15 +1324,15 @@ Das BAG arbeitet mit den zuständigen Behörden des Bundes und der Kantone zusam
 
 Folgende Verordnungen werden aufgehoben:
 
-- 1. Verordnung vom 20. November 2002[^45] über die Prävention der Creutzfeldt-Jakob-Krankheit bei chirurgischen und medizinischen Eingriffen (CJKV);
-- 2. Influenza-Pandemieverordnung vom 27. April 2005[^46];
-- 3. Verordnung vom 17. Juni 1974[^47] über den Grenzsanitätsdienst;
-- 4. Verordnung des EDI vom 9. Dezember 2005[^48] über grenzsanitätsdienstliche Massnahmen;
-- 5. Verordnung des EDI vom 15. Dezember 2003[^49] zur Verhinderung der Einschleppung von neu auftretenden Infektionskrankheiten;
-- 6. Verordnung vom 22. Dezember 1976[^50] über die kostenlosen Impfungen;
-- 7. Melde-Verordnung vom 13. Januar 1999[^51];
-- 8. Verordnung vom 2. Dezember 1985[^52] über Beiträge an die Bekämpfung von Krankheiten;
-- 9. Verordnung vom 17. Juni 1974[^53] über Transport und Beisetzung ansteckungsgefährlicher Leichen sowie Transport von Leichen vom und ins Ausland.
+- 1. Verordnung vom 20. November 2002[^46] über die Prävention der Creutzfeldt-Jakob-Krankheit bei chirurgischen und medizinischen Eingriffen (CJKV);
+- 2. Influenza-Pandemieverordnung vom 27. April 2005[^47];
+- 3. Verordnung vom 17. Juni 1974[^48] über den Grenzsanitätsdienst;
+- 4. Verordnung des EDI vom 9. Dezember 2005[^49] über grenzsanitätsdienstliche Massnahmen;
+- 5. Verordnung des EDI vom 15. Dezember 2003[^50] zur Verhinderung der Einschleppung von neu auftretenden Infektionskrankheiten;
+- 6. Verordnung vom 22. Dezember 1976[^51] über die kostenlosen Impfungen;
+- 7. Melde-Verordnung vom 13. Januar 1999[^52];
+- 8. Verordnung vom 2. Dezember 1985[^53] über Beiträge an die Bekämpfung von Krankheiten;
+- 9. Verordnung vom 17. Juni 1974[^54] über Transport und Beisetzung ansteckungsgefährlicher Leichen sowie Transport von Leichen vom und ins Ausland.
 
 ###### Art. 108 Übergangsbestimmungen
 
@@ -1340,7 +1340,7 @@ Folgende Verordnungen werden aufgehoben:
 
 <sup>2</sup> Bisherige Bewilligungen zur Durchführung von Gelbfieberimpfungen bleiben bis zum Ablauf der Bewilligungsdauer, höchstens aber zwei Jahre nach Inkrafttreten dieser Verordnung gültig.
 
-###### Art. 108a[^54] Übergangsbestimmung zur Änderung vom 24. August 2022
+###### Art. 108a[^55] Übergangsbestimmung zur Änderung vom 24. August 2022
 
 Die Sammelrechnungen nach den Artikeln 64*h* Absatz 1 und 64*j* Absatz 1 sind der zuständigen kantonalen Behörde erstmals per Ende Dezember 2022 zu senden.
 
@@ -1368,7 +1368,7 @@ Anhang 1
     - 1. innerhalb der zugelassenen Indikation, oder
     - 2. vor der Zulassung des Arzneimittels, aber unter Anwendung der Empfehlungen der federführenden Fachgesellschaften und unter Berücksichtigung der epidemiologischen Daten zu den aktuellen besorgniserregenden Sars-CoV-2-Varianten («Variant of Concern», VOC).
 - 3.
-  Er übernimmt die Kosten nur, wenn die Arzneimittel durch folgende Leistungserbringer nach dem KVG[^55]:
+  Er übernimmt die Kosten nur, wenn die Arzneimittel durch folgende Leistungserbringer nach dem KVG[^56]:
   - a.
     verordnet werden:
     - 1. Ärztinnen und Ärzte,
@@ -1439,18 +1439,19 @@ Anhang 2
 [^38]: SR 0.818.61
 [^39]: SR 811.11
 [^40]: SR 510.911
-[^41]: Eingefügt durch Ziff. III der V vom 18. Nov. 2020, in Kraft bis zum 30. Juni 2022 (AS 2020 4733). Aufgehoben durch Art. 6 der V vom 30. März 2022 über die Einstellung des Proximity-Tracing-Systems für das Coronavirus Sars-CoV-2 und des Systems zur Benachrichtigung über eine mögliche Ansteckung mit dem Coronavirus Sars-CoV-2 an Veranstaltungen, mit Wirkung seit 1. April 2022 (AS 2022 207).
-[^42]: Fassung gemäss Ziff. II 3 der V vom 23. Sept. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 570).
-[^43]: SR 235.11
-[^44]: SR 0.818.103
-[^45]: [AS 2002 3902]
-[^46]: [AS 2005 2137; 2007 2941; 2011 5227 Ziff. I 2.9]
-[^47]: [AS 1974 1102; 2003 4837]
-[^48]: [AS 2005 6643]
-[^49]: [AS 2003 4839; 2009 2805]
-[^50]: [AS 1976 2820]
-[^51]: [AS 1999 1092; 2001 3294 Ziff. II 12; 2003 4841; 2013 3041 Ziff. I 10]
-[^52]: [AS 1985 1997; 2006 4705 Ziff. II 83]
-[^53]: [AS 1974 1105; 1991 370 Anhang Ziff. 12; 2007 1469 Anhang 4 Ziff. 48]
-[^54]: Eingefügt durch Ziff. I der V vom 24. Aug. 2022, in Kraft vom 1. Sept. 2022 bis zum 31. Dez. 2023 (AS 2022 467).
-[^55]: SR 832.10
+[^41]: Fassung gemäss Anhang Ziff. 9 der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
+[^42]: Eingefügt durch Ziff. III der V vom 18. Nov. 2020, in Kraft bis zum 30. Juni 2022 (AS 2020 4733). Aufgehoben durch Art. 6 der V vom 30. März 2022 über die Einstellung des Proximity-Tracing-Systems für das Coronavirus Sars-CoV-2 und des Systems zur Benachrichtigung über eine mögliche Ansteckung mit dem Coronavirus Sars-CoV-2 an Veranstaltungen, mit Wirkung seit 1. April 2022 (AS 2022 207).
+[^43]: Fassung gemäss Ziff. II 3 der V vom 23. Sept. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 570).
+[^44]: SR 235.11
+[^45]: SR 0.818.103
+[^46]: [AS 2002 3902]
+[^47]: [AS 2005 2137; 2007 2941; 2011 5227 Ziff. I 2.9]
+[^48]: [AS 1974 1102; 2003 4837]
+[^49]: [AS 2005 6643]
+[^50]: [AS 2003 4839; 2009 2805]
+[^51]: [AS 1976 2820]
+[^52]: [AS 1999 1092; 2001 3294 Ziff. II 12; 2003 4841; 2013 3041 Ziff. I 10]
+[^53]: [AS 1985 1997; 2006 4705 Ziff. II 83]
+[^54]: [AS 1974 1105; 1991 370 Anhang Ziff. 12; 2007 1469 Anhang 4 Ziff. 48]
+[^55]: Eingefügt durch Ziff. I der V vom 24. Aug. 2022, in Kraft vom 1. Sept. 2022 bis zum 31. Dez. 2023 (AS 2022 467).
+[^56]: SR 832.10
