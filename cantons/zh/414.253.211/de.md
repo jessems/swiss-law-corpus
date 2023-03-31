@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.211"
 title: "Studienordnung für die Bachelorstudiengänge Ergotherapie, Gesundheitsförderung und Prävention, Hebamme, Pflege sowie Physiotherapie an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2023-01-01"
-source: "https://zh.odat.ch/cc/414.253.211-108.html"
+version: "2023-04-01"
+source: "https://zh.odat.ch/cc/414.253.211-120.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23593"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -153,32 +153,29 @@ Das Bachelordiplom wird erteilt, wenn
 - a. die Assessmentstufe und das Hauptstudium bzw. das Studium bestanden und
 - b. 180 ECTS-Credits erreicht sind.
 
-###### § 20 Abschlussnote
+###### § 20 Abschlussnote – a. Allgemein
 
-<sup>1</sup> Die Abschlussnote errechnet sich aus sämtlichen promotionsrelevanten Modulen.
+<sup>1</sup> Die Abschlussnote errechnet sich aus den Noten der gemäss Anhang relevanten Module.[^4]
 
 <sup>2</sup> Die Modulnoten werden nach der Anzahl der ECTS-Credits eines Moduls gewichtet.
 
-###### § 21 Überzählige ECTS-Credits aus Wahlpflichtmodulen
+###### § 21[^4] b. ECTS-Credits aus Wahlpflichtmodulen
 
-<sup>1</sup> Werden mehr Wahlpflichtmodule als nötig belegt, so gelten die überzähligen Wahlpflichtmodule als Wahlmodule.
+<sup>1</sup> Es dürfen überzählige Wahlpflichtmodule besucht werden.
 
-<sup>2</sup> Die Studienleitung regelt,
+<sup>2</sup> Über die Anzahl Wahlpflichtmodule hinaus, die für das Bestehen der Modulgruppe notwendig sind, fliessen keine zusätzlichen Wahlpflichtmodule in die Modulgruppennote und in die Abschlussnote ein.
 
-- a. ob die Belegung von überzähligen Wahlpflichtmodulen möglich ist,
-- b. wie die Studierenden bei der Wahl der Module bestimmen, welche Wahlpflichtmodule überzählig sind.
+<sup>3</sup> Nach welchen Kriterien die überzähligen Wahlpflichtmodule wegfallen, wird im Anhang festgelegt.
 
-<sup>3</sup> Die überzähligen Wahlpflichtmodule werden nicht für die Berechnung der Abschlussnote herangezogen.
-
-###### § 22 Titel
+###### § 22[^5] Titel
 
 Die Bachelorstudiengänge werden mit folgenden Titeln abgeschlossen:
 
-- a. Bachelor of Science ZFH in Ergotherapie,
-- b. Bachelor of Science ZFH in Gesundheitsförderung und Prävention,
-- c. Bachelor of Science ZFH Hebamme,
-- d. Bachelor of Science ZFH in Pflege,
-- e. Bachelor of Science ZFH in Physiotherapie.
+- a. Bachelor of Science ZHAW in Ergotherapie,
+- b. Bachelor of Science ZHAW in Gesundheitsförderung und Prävention,
+- c. Bachelor of Science ZHAW Hebamme,
+- d. Bachelor of Science ZHAW in Pflege,
+- e. Bachelor of Science ZHAW in Physiotherapie.
 
 # F. Schluss- und Übergangsbestimmungen
 
@@ -192,13 +189,13 @@ Diese Studienordnung ersetzt die Studienordnung für die Bachelorstudiengänge E
 
 <sup>2</sup> Neueintretende in höhere Semester und Studierende, die ihr Studium vor dem Studienjahr 2020/2021 aufgenommen haben und infolge von Verzögerungen in einen anderen Studienjahrgang wechseln, werden für das weitere Studium den Rechtsgrundlagen des neu zugeteilten Studienjahrgangs unterstellt. Die Studienleitung regelt die Anrechnung bereits erbrachter Leistungen.
 
-# Anhang zur Studienordnung für die Bachelorstudiengänge Ergotherapie, Gesundheitsförderung und Prävention, Hebamme, Pflege sowie Physiotherapie an der Zürcher Hochschule für Angewandte Wissenschaften
+# Anhang[^5] zur Studienordnung für die Bachelorstudiengänge Ergotherapie, Gesundheitsförderung und Prävention, Hebamme, Pflege sowie Physiotherapie an der Zürcher Hochschule für Angewandte Wissenschaften
 
 Der Anhang zur Studienordnung für die Bachelorstudiengänge Ergotherapie, Gesundheitsförderung und Prävention, Hebamme, Pflege sowie Physiotherapie an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
 
 Zürcher Hochschule für Angewandte Wissenschaften
 
-Ressort Lehre
+Ressort Bildung
 
 Gertrudstrasse 15
 
@@ -206,10 +203,10 @@ Postfach
 
 8400 Winterthur
 
-bezogen oder unter (
-
-www.zhaw.ch ) eingesehen werden.
+bezogen oder unter www.zhaw.ch eingesehen werden.
 
 [^1]: OS 75, 113; Begründung siehe ABl 2019-12-06. Vom Fachhochschulrat genehmigt am 12. November 2019.
 [^2]: Inkrafttreten: 1. April 2020.
 [^3]: LS 414.252.3.
+[^4]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 492; ABl 2022-08-19). In Kraft seit 1. April 2023.
+[^5]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 492; ABl 2022-08-19). In Kraft seit 1. Januar 2023.
