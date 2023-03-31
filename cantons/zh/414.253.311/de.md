@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.311"
 title: "Studienordnung für die Bachelorstudiengänge Applied Digital Life Sciences, Biomedizinische Labordiagnostik, Biotechnologie, Chemie, Facility Management, Lebensmitteltechnologie und Umweltingenieurwesen an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/223692/de"
+version: "2023-04-01"
+source: "https://www.lexfind.ch/tolv/229758/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23742"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ a. Applied Digital Life Sciences
 – Digital Health,
 – Digital Labs and Production,
 
-1. 1. 23 - 119
+1. 4. 23 - 120
 
 1
 
@@ -128,7 +128,7 @@ arbeit zusätzlich zum Dozierenden und von diesem unabhängig.
 2 Weichen die Noten der beiden Beurteilungen um mehr als 0,5 Notenpunkte voneinander ab, so haben sich Expertin bzw. Experte und
 Dozentin bzw. Dozent auf eine Note zu einigen. Bei Uneinigkeit wird
 wie in § 9 verfahren.
-1. 1. 23 - 119
+1. 4. 23 - 120
 
 3
 
@@ -159,17 +159,7 @@ Modul gehört, 4,00 erreicht ist
 und
 b. keine Kursnote unter 2,5 liegt und
 c. alle Kurse, die nicht benotet werden, bestanden sind.
-
-Überzählige
-ECTS-Credits15
-aus Wahlpflichtmodulen
-
-§ 14.13 1 Werden mehr Wahlpflichtmodule als nötig belegt, so gelten die überzähligen Wahlpflichtmodule als Wahlmodule.
-2 Die Studienleitung regelt,
-a. ob die Belegung von überzähligen Wahlpflichtmodulen möglich ist,
-b. wie die Studierenden bei der Wahl der Module bestimmen, welche
-Wahlpflichtmodule überzählig sind.
-3 Die überzähligen Wahlpflichtmodule werden nicht für die Berechnung der Abschlussnote herangezogen.
+§ 14.23
 
 Wiederholung
 von Leistungsnachweisen
@@ -178,15 +168,14 @@ in Modulen
 § 15. Der Termin für die Anmeldungen wird von der Studienleitung bekannt gegeben. Bei der Anmeldung zur Wiederholung eines
 Moduls entscheidet sich die oder der Studierende für eine der folgenden Varianten:
 a. Alle bewerteten Leistungsnachweise werden anlässlich der nächsten regulären Moduldurchführung wiederholt;
+b. nur die zeitlich abgesetzten Prüfungen des Moduls werden anlässlich des nächsten regulären Prüfungstermins wiederholt, die alten
+Bewertungen der Leistungsnachweise während des Semesters werden für die Notenberechnung übernommen.
 
 4
 
 Studienordnung für Bachelorstudiengänge an der ZHAW
 
 414.253.311
-
-b. nur die zeitlich abgesetzten Prüfungen des Moduls werden anlässlich des nächsten regulären Prüfungstermins wiederholt, die alten
-Bewertungen der Leistungsnachweise während des Semesters werden für die Notenberechnung übernommen.
 
 F. Studienabschluss und Bachelordiplom
 § 16.19 Die Bachelorstudiengänge werden mit folgenden Titeln ab- Titel
@@ -204,9 +193,13 @@ in [gewählte Vertiefungsrichtung],
 – Bachelor of Science ZHAW in Umweltingenieurwesen mit Vertiefung in [gewählte Vertiefungsrichtung].
 § 17. Das Studium ist bestanden, wenn aus Pflicht- und Wahl- Bestehenspflichtmodulen des Studienganges gemäss Anhang 180 ECTS-Credits15 voraussetzungen
 erworben oder anerkannt wurden.
-§ 18.13 Die Abschlussnote setzt sich aus den Noten aller promo- Abschlussnote
-tionsrelevanten Module zusammen. Die Modulnoten werden nach
-ECTS-Credits15 gewichtet.
+§ 18.22 1 Die Abschlussnote setzt sich aus den Noten der gemäss Abschlussnote
+Anhang relevanten Module zusammen.
+a. Allgemein
+2 Die Modulnoten werden nach ECTS-Credits gewichtet.
+§ 18 a.21 Alle überzähligen Wahlpflichtmodule fliessen in die all- b. ECTS-Credits
+aus Wahlpflichtfällige Modulgruppennote und die Abschlussnote ein.
+modulen
 
 G. Schluss- und Übergangsbestimmungen
 § 19. 1 Diese Studienordnung tritt nach Genehmigung durch den Genehmigung
@@ -214,19 +207,17 @@ und
 Fachhochschulrat am 1. März 2010 in Kraft.
 Inkrafttreten
 2 Sie ersetzt die Studien- und Prüfungsordnung für Bachelor-Studiengänge der Hochschule Wädenswil vom 1. September 2006.
+§ 20. 1 Studierende, die ihr Studium im Herbst 2009 oder früher Übergangsaufgenommen haben, setzen es nach der Studien- und Prüfungsordnung bestimmungen
+für Bachelorstudiengänge der Hochschule Wädenswil vom 1. September 2006 fort.
 
-1. 1. 23 - 119
+1. 4. 23 - 120
 
 5
 
 414.253.311
-Übergangsbestimmungen
 
 Studienordnung für Bachelorstudiengänge an der ZHAW
 
-§ 20. 1 Studierende, die ihr Studium im Herbst 2009 oder früher
-aufgenommen haben, setzen es nach der Studien- und Prüfungsordnung
-für Bachelorstudiengänge der Hochschule Wädenswil vom 1. September 2006 fort.
 2 Studierende im Vollzeitstudium, die bis Ende Frühjahrssemester
 2013 und Studierende im Teilzeitstudium, die bis Ende Frühjahrssemester 2016 ihr Studium nicht abgeschlossen haben, werden für das weitere Studium dieser Studienordnung unterstellt. Die Studienleitung
 regelt die Anrechnung bereits erbrachter Leistungen.
@@ -302,7 +293,7 @@ LS 414.252.3.
 seit 1. August 2014.
 2
 
-1. 1. 23 - 119
+1. 4. 23 - 120
 
 7
 
@@ -346,6 +337,12 @@ seit 1. November 2021.
 1. Januar 2023.
 20 Eingefügt durch B vom 1. September 2022 (OS 77, 563; ABl 2022-10-28). In
 Kraft seit 1. Januar 2023.
+21 Eingefügt durch B vom 2. Juni 2022 (OS 77, 497; ABl 2022-08-19). In Kraft seit
+1. April 2023.
+22 Fassung gemäss B vom 2. Juni 2022 (OS 77, 497; ABl 2022-08-19). In Kraft seit
+1. April 2023.
+23 Aufgehoben durch B vom 2. Juni 2022 (OS 77, 497; ABl 2022-08-19). In Kraft
+seit 1. April 2023.
 
 8
 
@@ -370,6 +367,6 @@ Postfach
 8400 Winterthur
 bezogen oder unter www.zhaw.ch eingesehen werden.
 
-1. 1. 23 - 119
+1. 4. 23 - 120
 
 9
