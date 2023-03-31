@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/351"
 title: "Ordonnance du 21 mai 2008 relative à l'état-major Centrale nationale d'alarme du Conseil fédéral (OEMCN)"
 short: "OEMCN"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/351/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-351-20210101-fr-xml-2.xml"
+version: "2023-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/351/20230401/fr/xml/fedlex-data-admin-ch-eli-cc-2008-351-20230401-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Ordonnance<br>relative à l’état-major Centrale nationale d’alarme du Conseil fédéral
 
-(OEMCN)**[^1]**
+(OEMCN)[^1]
 
-du 21 mai 2008 (Etat le 1<sup>er</sup> janvier 2021)
+du 21 mai 2008 (État le 1<sup>er</sup> avril 2023)
 
 Le Conseil fédéral suisse,
 
@@ -130,7 +130,7 @@ Pour obtenir une promotion, les membres de l’état-major astreints au service 
 
 ###### Art. 14[^19] Contrôles militaires
 
-En dérogation à l’art. 4, al. 2, et à l’annexe 1, ch. 1.8.98 de l’ordonnance du 16 décembre 2009 sur les systèmes d’information de l’armée[^20], les connaissances civiles particulières, comme les langues et les formations spéciales des membres de l’état-major, peuvent être enregistrées sans leur accord.
+En dérogation à l’art. 4, al. 2, et à l’annexe 1*a*, ch. 1.10.1, de l’ordonnance du 16 décembre 2009 sur les systèmes d’information de l’armée et du DDPS[^20], les connaissances civiles particulières, comme les langues et les formations spéciales des membres de l’état-major, peuvent être enregistrées sans leur accord.
 
 ###### Art. 15 Exécution
 
@@ -187,7 +187,7 @@ Les services d’instruction suivants doivent être accomplis pour pouvoir obten
 [^16]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7499).
 [^17]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7499).
 [^18]: RS 512.21
-[^19]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7499).
+[^19]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
 [^20]: RS 510.911
 [^21]: [RO 2001 11]
 [^22]: RS 512.21
