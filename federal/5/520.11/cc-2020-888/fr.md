@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/888"
 title: "Ordonnance du 11 novembre 2020 sur la protection civile (OPCi)"
 short: "OPCi"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/888/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2020-888-20220101-fr-xml-2.xml"
+version: "2023-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/888/20230401/fr/xml/fedlex-data-admin-ch-eli-cc-2020-888-20230401-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur la protection civile
 
 (OPCi)
 
-du 11 novembre 2020 (Etat le 1<sup>er</sup> janvier 2022)
+du 11 novembre 2020 (État le 1<sup>er</sup> avril 2023)
 
 Le Conseil fédéral suisse,
 
@@ -179,7 +179,7 @@ Les personnes qui collaborent ou assistent à l’examen médical ou à l’appr
 
 ###### Art. 16 Traitement des données
 
-<sup>1</sup> Les données sanitaires au sens de l’art. 26, al. 2 et 3, de la loi fédérale du 3 octobre 2008 sur les systèmes d’information de l’armée (LSIA)[^4] qui sont saisies dans le cadre de l’appréciation médicale de l’aptitude au service de protection civile sont traitées dans le Système d’information médicale de l’armée.
+<sup>1</sup> Les données sanitaires au sens de l’art. 26, al. 2 et 3, de la loi fédérale du 3 octobre 2008 sur les systèmes d’information de l’armée et du DDPS (LSIA)[^4] qui sont saisies dans le cadre de l’appréciation médicale de l’aptitude au service de protection civile sont traitées dans le Système d’information médicale de l’armée.[^5]
 
 <sup>2</sup> Les données sanitaires en rapport avec l’aptitude à faire du service de protection civile sont conservées par les médecins-conseils.
 
@@ -406,7 +406,7 @@ Les contrôles effectués par la protection civile dans le Système d’informat
 - d. l’émission d’annonces préalables de services et de convocations;
 - e. l’administration de la correspondance;
 - f. la saisie des jours de service de protection civile accomplis;
-- g. l’administration des personnes effectuant du service volontaire et des autres personnes visées à l’art. 4, al. 4, de l’ordonnance du 16 décembre 2009 sur les systèmes d’information de l’armée (OSIAr)[^5];
+- g.[^6] l’administration des personnes effectuant du service volontaire et des autres personnes visées à l’art. 4, al. 4, de l’ordonnance du 16 décembre 2009 sur les systèmes d’information de l’armée et du DDPS (OSIAr)[^7];
 - h. le classement des documents établis ou reçus en lien avec les personnes astreintes, avec les personnes aptes à servir dans la protection civile, avec les personnes effectuant du service de protection civile ou avec un service de protection civile.
 
 <sup>2</sup> Les contrôles relèvent des services cantonaux compétents.
@@ -465,7 +465,7 @@ Toute personne qui ne peut entrer en service pour des raisons de santé doit ave
 
 <sup>3</sup>
 
-Par employés des autorités responsables de la protection civile au sens de l’art. 1*a*, al. 3, de la loi du 25 septembre 1952 sur les allocations pour perte de gain[^6], on entend les personnes suivantes qui sont liées par un rapport de travail à plein temps ou à temps partiel avec un service public:
+Par employés des autorités responsables de la protection civile au sens de l’art. 1*a*, al. 3, de la loi du 25 septembre 1952 sur les allocations pour perte de gain[^8], on entend les personnes suivantes qui sont liées par un rapport de travail à plein temps ou à temps partiel avec un service public:
 
 - a. les commandants de la protection civile et leurs remplaçants;
 - b. les instructeurs de la protection civile.
@@ -521,7 +521,7 @@ Le canton dans lequel se déroule l’intervention doit prouver qu’il dispose 
 
 ###### Art. 52 Versement d’une part du bénéfice au Fonds de compensation du régime des allocations pour perte de gain
 
-<sup>1</sup> Si la manifestation permet au demandeur de réaliser un bénéfice considérable, il doit en verser une part appropriée au Fonds de compensation du régime des allocations pour perte de gain. Il fournit sur demande à l’OFPP le décompte final de la manifestation.[^7]
+<sup>1</sup> Si la manifestation permet au demandeur de réaliser un bénéfice considérable, il doit en verser une part appropriée au Fonds de compensation du régime des allocations pour perte de gain. Il fournit sur demande à l’OFPP le décompte final de la manifestation.[^9]
 
 <sup>2</sup> Le montant à verser correspond au maximum à la somme versée au titre de l’allocation pour perte de gain aux personnes astreintes engagées.
 
@@ -865,7 +865,7 @@ L’OFPP approuve le projet si les conditions suivantes sont réunies:
 
 <sup>3</sup> Les éventuels dommages causés par des événements plus rares, qui se produisent tous les 1000 ans au plus, doivent être réduits au minimum par des mesures architecturales et organisationnelles.
 
-<sup>4</sup> Les abris pour biens culturels doivent correspondre à l’état actuel de la technique pour résister aux conséquences d’événements dommageables, notamment liés aux dangers naturels, et doivent être réalisés au minimum dans la classe d’ouvrage II selon la norme SIA 261[^8].
+<sup>4</sup> Les abris pour biens culturels doivent correspondre à l’état actuel de la technique pour résister aux conséquences d’événements dommageables, notamment liés aux dangers naturels, et doivent être réalisés au minimum dans la classe d’ouvrage II selon la norme SIA 261[^10].
 
 <sup>5</sup> L’enveloppe de protection doit être conçue pour une durée d’utilisation d’au moins 100 ans.
 
@@ -1248,7 +1248,7 @@ Annexe 2
 | Officier <br>de la logistique | Of log | Sgtm, four, <br>sof (C gr) | CC cond sct CCT C sct log Service pratique | OFPP Canton Canton | 5 5 5 à 9 | Chef de section |
 | Chef du service <br>de la logistique | CS log | Of log | CC CS log CC cond bat | OFPP OFPP | 5 à 7 5 à 7 | Aide de commandement à l’échelon du bataillon |
 
-**7. Légendes**
+**7.****Légendes**
 
 | 1 Organes de conduite cantonaux 2 Organes de conduite communaux AiC Aide à la conduite Assist Assistance AT Appui technique Bat Bataillon C Chef CC Cours de cadres CCT Cours de cadres technique Cdt Commandant C gr Chef de groupe | Cond Conduite Cp Compagnie CS Chef de service C sct Chef de section Cuis Cuisine Four Fourrier Infra Infrastructure Log Logistique Mat Matériel NBC Nucléaire, biologique et chimique OC Organe de conduite Of Officier | PBC Protection des biens culturels Pi Pionnier Rempl Remplaçant San Sanitaire Sct Section Sgtm Sergent-major Sof Sous-officier Spéc Spécialiste Trsp Transports |
 |---|---|---|
@@ -1359,27 +1359,29 @@ I
 
 Les actes suivants sont abrogés:
 
-- 1. ordonnance du 5 décembre 2003 sur la protection civile[^9];
-- 2. ordonnance du DDPS du 9 décembre 2003 sur les fonctions, les grades et la solde dans la protection civile[^10];
-- 3. ordonnance du 6 juin 2008 sur les interventions de la protection civile en faveur de la collectivité[^11];
-- 4. ordonnance du 5 décembre 2003 concernant l’appréciation médicale de l’aptitude au service de protection civile et de l’aptitude à faire du service de protection civile[^12].
+- 1. ordonnance du 5 décembre 2003 sur la protection civile[^11];
+- 2. ordonnance du DDPS du 9 décembre 2003 sur les fonctions, les grades et la solde dans la protection civile[^12];
+- 3. ordonnance du 6 juin 2008 sur les interventions de la protection civile en faveur de la collectivité[^13];
+- 4. ordonnance du 5 décembre 2003 concernant l’appréciation médicale de l’aptitude au service de protection civile et de l’aptitude à faire du service de protection civile[^14].
 
 II
 
 Les actes suivants sont modifiés comme suit:
 
-...[^13]
+...[^15]
 
 [^1]: RS 520.1
 [^2]: RS 511.12
 [^3]: RS 833.1
 [^4]: RS 510.91
-[^5]: RS 510.911
-[^6]: RS 834.1
-[^7]: Erratum du 22 janv. 2021 (RO 2021 27).
-[^8]: La norme SIA 261 peut être obtenue contre paiement auprès de la Société suisse des ingénieurs et des architectes (www.sia.ch> sia.shop > Collection des normes > Architecte > 261).
-[^9]: [RO 2003 5147, 2006 4705 ch. II 41, 2008 2887 art. 15, 2009 6667 annexe 36 ch. 7, 2011 5903, 2012 6493 annexe 2 ch. 3, 2015 195, 2018 641 ch. III]
-[^10]: [RO 2003 5161, 2012 449, 2015 3933]
-[^11]: [RO 2008 2887, 2015 195 annexe ch.2]
-[^12]: [RO 2003 5179, 2005 2885 annexe ch. 6, 2012 6493 annexe 2 ch. 4]
-[^13]: Les mod. peuvent être consultées au RO 2020 5031.
+[^5]: Nouvelle teneur selon l’annexe ch. 8 de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
+[^6]: Nouvelle teneur selon l’annexe ch. 8 de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
+[^7]: RS 510.911
+[^8]: RS 834.1
+[^9]: Erratum du 22 janv. 2021 (RO 2021 27).
+[^10]: La norme SIA 261 peut être obtenue contre paiement auprès de la Société suisse des ingénieurs et des architectes (www.sia.ch > sia.shop > Collection des normes > Architecte > 261).
+[^11]: [RO 2003 5147, 2006 4705 ch. II 41, 2008 2887 art. 15, 2009 6667 annexe 36 ch. 7, 2011 5903, 2012 6493 annexe 2 ch. 3, 2015 195, 2018 641 ch. III]
+[^12]: [RO 2003 5161, 2012 449, 2015 3933]
+[^13]: [RO 2008 2887, 2015 195 annexe ch.2]
+[^14]: [RO 2003 5179, 2005 2885 annexe ch. 6, 2012 6493 annexe 2 ch. 4]
+[^15]: Les mod. peuvent être consultées au RO 2020 5031.
