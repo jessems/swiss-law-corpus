@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/704"
 title: "Ordinanza del 28 settembre 2007 che disciplina l'esercizio della professione di maestro conducente (Ordinanza sui maestri conducenti, OMaeC)"
 short: "OMaeC"
 lang: "it"
-version: "2016-11-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/704/20161122/it/xml/fedlex-data-admin-ch-eli-cc-2007-704-20161122-it-xml-2.xml"
+version: "2023-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/704/20230401/it/xml/fedlex-data-admin-ch-eli-cc-2007-704-20230401-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>che disciplina l’esercizio della professione <br>di maestro condu
 
 (Ordinanza sui maestri conducenti, OMaeC)
 
-del 28 settembre 2007 (Stato 22 novembre 2016)
+del 28 settembre 2007 (Stato 1° aprile 2023)
 
 Il Consiglio federale svizzero,
 
@@ -148,7 +148,7 @@ Per l’insegnamento teorico, il maestro conducente deve disporre di un locale a
 
 Se durante le lezioni di guida sorgono dubbi sull’idoneità dell’allievo, il maestro conducente è autorizzato a informare l’autorità cantonale.
 
-###### Art. 14 Durata massima consentita del lavoro e delle lezioni di guida<br>pratiche
+###### Art. 14 Durata massima consentita del lavoro e delle lezioni di guida pratiche
 
 <sup>1</sup> La durata massima della settimana lavorativa dei maestri conducenti dipendenti è di 55 ore.
 
@@ -227,7 +227,7 @@ Per lo svolgimento di corsi di perfezionamento professionale per maestri conduce
 
 Se durante un’ispezione le lezioni di guida risultano lacunose, l’autorità cantonale può disporre che il maestro conducente sostenga un esame di controllo.
 
-###### Art. 26 Ammonimento e revoca a tempo determinato dell’abilitazione<br>a maestro conducente
+###### Art. 26 Ammonimento e revoca a tempo determinato dell’abilitazione a maestro conducente
 
 <sup>1</sup>
 
@@ -258,7 +258,7 @@ Se il maestro conducente non osserva il divieto di guidare sotto l’influsso de
     - – presenta un tasso alcolemico pari o superiore allo 0,50 per mille, oppure
     - – ha nell’organismo una quantità di alcol tale da determinare un tasso alcolemico di cui al secondo trattino.
 
-###### Art. 27 Revoca a tempo indeterminato dell’abilitazione a maestro<br>conducente
+###### Art. 27 Revoca a tempo indeterminato dell’abilitazione a maestro conducente
 
 L’abilitazione a maestro conducente è revocata per un periodo indeterminato se:
 
@@ -268,9 +268,9 @@ L’abilitazione a maestro conducente è revocata per un periodo indeterminato s
 - d. il maestro conducente non supera l’esame di controllo disposto ai sensi dell’articolo 25;
 - e. è decorso il termine per il recupero della formazione ai sensi dell’articolo 26 capoverso 1.
 
-###### Art. 28 Conseguenze della revoca della licenza di condurre
+###### Art. 28[^21] Conseguenze della revoca della licenza di condurre
 
-Il maestro conducente cui è stata revocata la licenza di condurre non può, per il periodo della revoca, né tenere lezioni pratiche di guida né seguire praticanti in formazione.
+Il maestro conducente cui è stata revocata la licenza di condurre non può, per il periodo della revoca, tenere lezioni pratiche di guida né seguire praticanti in formazione, salvo che disponga di un’autorizzazione corrispondente dell’autorità cantonale secondo l’articolo 33 capoverso 5 OAC[^22].
 
 ###### Art. 29 Disposizioni penali
 
@@ -278,7 +278,7 @@ Il maestro conducente cui è stata revocata la licenza di condurre non può, per
 
 È punito con una multa chiunque:
 
-- a.[^21] violi le disposizioni concernenti la durata del lavoro e la durata delle lezioni pratiche;
+- a.[^23] violi le disposizioni concernenti la durata del lavoro e la durata delle lezioni pratiche;
 - b. non tenga i mezzi di controllo prescritti o ostacola i controlli;
 - c. non osservi gli obblighi di notifica concernenti l’inizio e la fine dell’attività professionale;
 - d. impieghi veicoli per la scuola guida non equipaggiati come prescritto;
@@ -297,7 +297,7 @@ Il maestro conducente cui è stata revocata la licenza di condurre non può, per
 
 ###### Art. 31 Disposizioni transitorie
 
-<sup>1</sup> I titolari delle licenze di maestro conducente rilasciate secondo il diritto previgente devono iscrivere l’abilitazione a maestro conducente nella loro licenza di condurre in formato carta di credito oppure richiedere un licenza di condurre in formato carta di credito entro un anno dall’entrata in vigore della presente ordinanza. Per le licenze della precedente categoria I vengono rilasciate le licenze della categoria B, per quelle della precedente categoria II quelle della categoria C e per quelle della precedente categoria IV quella della categoria A, senza necessità di sostenere un esame né seguire formazioni supplementari. Inoltre va assegnato il permesso per il trasporto professionale di persone conformemente all’articolo 25 OAC[^22] e iscritto nella licenza di condurre. Restano validi i permessi e le limitazioni (p.es. lezioni di guida senza corsi di teoria della circolazione) in vigore.
+<sup>1</sup> I titolari delle licenze di maestro conducente rilasciate secondo il diritto previgente devono iscrivere l’abilitazione a maestro conducente nella loro licenza di condurre in formato carta di credito oppure richiedere un licenza di condurre in formato carta di credito entro un anno dall’entrata in vigore della presente ordinanza. Per le licenze della precedente categoria I vengono rilasciate le licenze della categoria B, per quelle della precedente categoria II quelle della categoria C e per quelle della precedente categoria IV quella della categoria A, senza necessità di sostenere un esame né seguire formazioni supplementari. Inoltre va assegnato il permesso per il trasporto professionale di persone conformemente all’articolo 25 OAC[^24] e iscritto nella licenza di condurre. Restano validi i permessi e le limitazioni (p.es. lezioni di guida senza corsi di teoria della circolazione) in vigore.
 
 <sup>2</sup> I titolari delle licenze della precedente categoria III mantengono il loro titolo e sono esonerati dall’obbligo di conversione della licenza. Il Cantone di domicilio stabilisce caso per caso l’obbligo di seguire corsi di perfezionamento professionale ai sensi dell’articolo 22.
 
@@ -368,5 +368,7 @@ Allegato 2
 [^18]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2633).
 [^19]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° ott. 2016 (RU 2015 2633).
 [^20]: RS 741.51
-[^21]: Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4705).
+[^21]: Nuovo testo giusta il n. I dell’O del 22 giu. 2022, in vigore dal 1° apr. 2023 (RU 2022 408).
 [^22]: RS 741.51
+[^23]: Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4705).
+[^24]: RS 741.51

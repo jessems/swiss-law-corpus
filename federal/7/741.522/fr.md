@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/704"
 title: "Ordonnance du 28 septembre 2007 sur l'admission des moniteurs de conduite et sur l'exercice de leur profession (Ordonnance sur les moniteurs de conduite, OMCo)"
 short: "OMCo"
 lang: "fr"
-version: "2016-11-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/704/20161122/fr/xml/fedlex-data-admin-ch-eli-cc-2007-704-20161122-fr-xml-2.xml"
+version: "2023-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/704/20230401/fr/xml/fedlex-data-admin-ch-eli-cc-2007-704-20230401-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’admission des moniteurs de conduite et sur l’exercice de
 
 (Ordonnance sur les moniteurs de conduite, OMCo)
 
-du 28 septembre 2007 (Etat le 22 novembre 2016)
+du 28 septembre 2007 (Etat le 1<sup>er</sup> avril 2023)
 
 Le Conseil fédéral suisse,
 
@@ -268,9 +268,9 @@ L’autorisation d’enseigner la conduite doit être retirée pour une durée i
 - d. l’examen ordonné conformément à l’art. 25 de la présente ordonnance n’est pas réussi;
 - e. le délai fixé au moniteur pour s’acquitter de son obligation de suivre des cours de perfectionnement conformément à l’art. 26, al. 1, de la présente ordonnance n’est pas observé.
 
-###### Art. 28 Effets du retrait du permis de conduire
+###### Art. 28[^21] Effets du retrait du permis de conduire
 
-Le moniteur de conduite qui s’est vu retirer le permis de conduire n’a pas le droit de dispenser de cours de conduite pratique ou d’accompagner des stagiaires en formation pendant la durée du retrait.
+Le moniteur de conduite qui s’est vu retirer le permis de conduire n’a pas le droit de dispenser de cours de conduite pratique ou d’accompagner des stagiaires en formation pendant la durée du retrait, sauf s’il dispose d’une autorisation en ce sens octroyée par l’autorité cantonale conformément à l’art. 33, al. 5, OAC[^22].
 
 ###### Art. 29 Dispositions pénales
 
@@ -278,7 +278,7 @@ Le moniteur de conduite qui s’est vu retirer le permis de conduire n’a pas l
 
 Est puni de l’amende quiconque:
 
-- a.[^21] enfreint les dispositions relatives à la durée du travail et de l’enseignement pratique;
+- a.[^23] enfreint les dispositions relatives à la durée du travail et de l’enseignement pratique;
 - b. ne tient pas à jour les documents de contrôle prescrits ou fait obstacle aux contrôles;
 - c. n’observe pas l’obligation d’annoncer le début ou la fin de ses activités professionnelles;
 - d. utilise, pour l’enseignement pratique, des véhicules qui ne sont pas équipés selon les prescriptions;
@@ -297,7 +297,7 @@ Est puni de l’amende quiconque:
 
 ###### Art. 31 Dispositions transitoires
 
-<sup>1</sup> Les titulaires d’un permis de moniteur de conduite selon l’ancien droit doivent faire inscrire l’autorisation d’enseigner la conduite dans leur permis de conduire au format carte de crédit ou, s’ils ne disposent pas d’un tel permis, d’en faire la demande au plus tard une année après l’entrée en vigueur de la présente ordonnance. Des permis des nouvelles catégories B, C et A seront délivrés, sans examen ni formation complémentaire, respectivement aux détenteurs des permis des catégories I, II et IV. Par ailleurs, l’autorisation pour le transport de personnes à titre professionnel au sens de l’art. 25 OAC[^22] doit être accordée et inscrite dans le permis de conduire. Les restrictions (p.ex. enseignement de la conduite sans cours de théorie de la circulation) et autorisations en vigueur sont maintenues.
+<sup>1</sup> Les titulaires d’un permis de moniteur de conduite selon l’ancien droit doivent faire inscrire l’autorisation d’enseigner la conduite dans leur permis de conduire au format carte de crédit ou, s’ils ne disposent pas d’un tel permis, d’en faire la demande au plus tard une année après l’entrée en vigueur de la présente ordonnance. Des permis des nouvelles catégories B, C et A seront délivrés, sans examen ni formation complémentaire, respectivement aux détenteurs des permis des catégories I, II et IV. Par ailleurs, l’autorisation pour le transport de personnes à titre professionnel au sens de l’art. 25 OAC[^24] doit être accordée et inscrite dans le permis de conduire. Les restrictions (p.ex. enseignement de la conduite sans cours de théorie de la circulation) et autorisations en vigueur sont maintenues.
 
 <sup>2</sup> Les détenteurs d’un permis de la catégorie III conservent leurs droits et ne sont pas tenus d’échanger leur permis. Le canton de domicile règle, dans des cas particuliers, l’obligation de suivre des cours de perfectionnement en se référant à l’art. 22.
 
@@ -368,5 +368,7 @@ Annexe 2
 [^18]: Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er oct. 2016 (RO 2015 2633).
 [^19]: Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er oct. 2016 (RO 2015 2633).
 [^20]: RS 741.51
-[^21]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4705).
+[^21]: Nouvelle teneur selon le ch. I de l’O du 22 juin 2022, en vigueur depuis le 1er avr. 2023 (RO 2022 408).
 [^22]: RS 741.51
+[^23]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4705).
+[^24]: RS 741.51
