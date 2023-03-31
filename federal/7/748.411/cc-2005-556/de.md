@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/556"
 title: "Verordnung vom 17. August 2005 über den Lufttransport (LTrV)"
 short: "LTrV"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/556/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2005-556-20230101-de-xml-3.xml"
+version: "2023-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/556/20230401/de/xml/fedlex-data-admin-ch-eli-cc-2005-556-20230401-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über den Lufttransport
 
 (Lufttransportverordnung, LTrV)[^1]
 
-vom 17. August 2005 (Stand am 1. Januar 2023)
+vom 17. August 2005 (Stand am 1. April 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -293,7 +293,25 @@ Die Qualifikationen sind für die folgende Dauer gültig:
 
 <sup>6</sup> Der Arbeitgeber gemäss Artikel 16*b* Absatz 1 ist verantwortlich, dass die Instruktoren und Instruktorinnen sowie die Prüfer und Prüferinnen die Qualifikationsanforderungen nach Absatz 1–4 erfüllen.
 
-###### Art. 16d[^25]
+###### Art. 16d[^25] Deklarationspflicht und Deklarationskontrolle
+
+<sup>1</sup> Für Unternehmen mit Sitz oder Niederlassung in der Schweiz, welche auf dem Gefahrgut-Transportdokument gemäss Part 5, Chapter 4 der TI zum ICAO-Anhang 18 als Versender aufgeführt werden, muss eine Deklaration vorliegen.
+
+<sup>2</sup>
+
+Die Deklaration ist durch eine zeichnungsberechtigte Person des Unternehmens beim BAZL einzureichen; sie beinhaltet folgende Informationen:
+
+- a. Angaben zum Betrieb;
+- b. Unternehmens-Identifikationsnummer (UID-Nummer) gemäss dem UID-Register des Bundesamtes für Statistik;
+- c. Kontaktinformationen;
+- d. Angaben zu den zu transportierenden Gefahrgutklassen;
+- e. Konformitätsbestätigung über das Einhalten der gesetzlichen Bestimmungen;
+- f. Einverständniserklärung betreffend Verarbeitung und Nutzung der Daten; sowie
+- g. Angaben zur zeichnungsberechtigten Person.
+
+<sup>3</sup> Deklarationspflichtige Unternehmen sind verpflichtet, die Informationen gemäss Artikel 16*d* Absatz 2 aktuell zu halten.
+
+<sup>4</sup> Das BAZL fordert Unternehmen, die eine Deklaration eingereicht haben, regelmässig auf, die übermittelten Daten zu bestätigen. Wird diese Bestätigung unterlassen, so verfällt die Gültigkeit der Deklaration nach einer vom BAZL mitgeteilten Frist automatisch.
 
 ###### Art. 16e[^26] Datenerfassung, -bearbeitung und -nutzung
 
@@ -384,7 +402,7 @@ II
 [^22]: Eingefügt durch Ziff. I der V vom 12. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 622).
 [^23]: Verordnung (EU) Nr. 965/2012 der Kommission vom 5. Oktober 2012 zur Festlegung technischer Vorschriften und von Verwaltungsverfahren in Bezug auf den Flugbetrieb gemäß der Verordnung (EG) Nr. 216/2008 des Europäischen Parlaments und des Rates, in der für die Schweiz gemäss Ziff. 3 des Anhangs zum Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Luftverkehr (SR 0.748.127.192.68) jeweils verbindlichen Fassung.
 [^24]: Eingefügt durch Ziff. I der V vom 12. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 622).
-[^25]: Tritt zu einem späteren Zeitpunkt in Kraft (AS 2022 622).
+[^25]: Eingefügt durch Ziff. I der V vom 12. Okt. 2022, in Kraft seit 1. April 2023 (AS 2022 622).
 [^26]: Eingefügt durch Ziff. I der V vom 12. Okt. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 622).
 [^27]: SR 0.818.61. Siehe auch das Übereink. vom 26. Okt. 1973 über die Leichenbeförderung (SR 0.818.62).
 [^28]: AS 2008 2301
