@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.415"
 title: "Studienordnung für den Masterstudiengang Angewandte Linguistik an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/223673/de"
+version: "2023-04-01"
+source: "https://www.lexfind.ch/tolv/229761/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23684"
 format: "pdf"
 ---
@@ -13,9 +13,9 @@ Masterstudiengang Angewandte Linguistik an der ZHAW
 
 414.253.415
 
-Studienordnung
-für den Masterstudiengang Angewandte Linguistik
-an der Zürcher Hochschule für Angewandte
+Studienordnung 
+für den Masterstudiengang Angewandte Linguistik 
+an der Zürcher Hochschule für Angewandte 
 Wissenschaften
 (vom 4. Juni 2009)1
 Die Hochschulleitung,
@@ -39,7 +39,7 @@ d. Organisationskommunikation.
 auch im Teilzeitstudium besucht werden.
 2 Ein Wechsel vom Vollzeitstudium ins Teilzeitstudium und umgekehrt ist jeweils auf Semesterbeginn gemäss den im Anhang festgelegten Bedingungen möglich. Über Ausnahmen entscheidet die Studiengangleitung.5
 
-1. 1. 23 - 119
+1. 4. 23 - 120
 
 1
 
@@ -67,8 +67,8 @@ Studienbeginn einen Kompetenznachweis in Angewandter Linguistik
 sowie in den theoretischen Grundlagen für die angestrebte Vertiefung
 erbringen.
 
-Aufnahmeprüfung
-fachliche
+Aufnahmeprüfung 
+fachliche 
 Eignung
 
 § 7. 1 Die ZHAW führt für sämtliche Bewerberinnen und Bewerber eine Aufnahmeprüfung fachliche Eignung für die gewählte Vertiefung durch. Die Prüfung besteht aus folgenden Teilen:10
@@ -91,9 +91,9 @@ Masterstudiengang Angewandte Linguistik an der ZHAW
 
 414.253.415
 
-§ 7 a.8 Bewerberinnen und Bewerber, die an einer anderen Hoch- Endgültige
-schule in einem inhaltlich entsprechenden Masterstudiengang endgültig Abweisung an
-anderen
+§ 7 a.8 Bewerberinnen und Bewerber, die an einer anderen Hoch- Endgültige 
+schule in einem inhaltlich entsprechenden Masterstudiengang endgültig Abweisung an
+anderen
 abgewiesen wurden, wird die Zulassung zum Studium in der entspre- einer
 Hochschule
 chenden Vertiefung verweigert. Die Entscheidung liegt bei der Studiengangleitung.
@@ -122,25 +122,37 @@ D. Studienabschluss und Masterdiplom
 Abschluss
 a. die im Anhang vorgeschriebenen Module beziehungsweise Modulgruppen bestanden sind,
 b. 90 Credits erreicht sind.
-§ 13. 1 Die Abschlussnote setzt sich aus allen Modulnoten zusam- Abschlussnote
-men.
+§ 13. 1 Die Abschlussnote setzt sich aus den gemäss Anhang rele- Abschlussnote
+vanten Modulnoten zusammen.12
+a. Allgemein
 2 Die Modulnoten werden nach Credits gewichtet.
 
-1. 1. 23 - 119
+1. 4. 23 - 120
 
 3
 
 414.253.415
-Titel
 
 Masterstudiengang Angewandte Linguistik an der ZHAW
+
+b. Credits aus
+Wahlpflichtmodulen
+
+§ 13 a.11 1 Werden mehr Wahlpflichtmodule als nötig belegt, so gelten die überzähligen Wahlpflichtmodule als Wahlmodule.
+2 Der Anhang regelt,
+a. ob die Belegung von überzähligen Wahlpflichtmodulen möglich ist,
+b. wie die Studierenden bei der Wahl der Module bestimmen, welche
+Wahlpflichtmodule überzählig sind.
+3 Die überzähligen Wahlpflichtmodule werden nicht für die Berechnung der Abschlussnote herangezogen.
+
+Titel
 
 § 14.9 Der Masterstudiengang wird mit dem Titel «Master of Arts
 ZHAW in Angewandter Linguistik mit Vertiefung in [gewählte Vertiefung]» abgeschlossen.
 
 E. Schlussbestimmung
 Genehmigung
-und
+und 
 Inkrafttreten
 
 § 15. Diese Studienordnung tritt nach der Genehmigung durch
@@ -165,6 +177,10 @@ seit 1. Juli 2022.
 1. Januar 2023.
 10 Fassung gemäss B vom 7. Juli 2022 (OS 77, 567; ABl 2022-10-28). In Kraft seit
 1. Januar 2023.
+11 Eingefügt durch B vom 7. Juli 2022 (OS 77, 567; ABl 2022-10-28). In Kraft seit
+1. April 2023.
+12 Fassung gemäss B vom 7. Juli 2022 (OS 77, 567; ABl 2022-10-28). In Kraft seit
+1. April 2023.
 2
 
 4
@@ -173,9 +189,9 @@ Masterstudiengang Angewandte Linguistik an der ZHAW
 
 414.253.415
 
-Anhang10
-zur Studienordnung für den Masterstudiengang
-Angewandte Linguistik an der Zürcher Hochschule
+Anhang10
+zur Studienordnung für den Masterstudiengang 
+Angewandte Linguistik an der Zürcher Hochschule 
 für Angewandte Wissenschaften
 Der Anhang zur Studienordnung für den Masterstudiengang Angewandte Linguistik an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in
 die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
@@ -186,6 +202,6 @@ Postfach
 8400 Winterthur
 bezogen oder unter www.zhaw.ch eingesehen werden.
 
-1. 1. 23 - 119
+1. 4. 23 - 120
 
 5
