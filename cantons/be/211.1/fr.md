@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "211.1"
 title: "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224177/fr"
+version: "2023-04-01"
+source: "https://www.lexfind.ch/tolv/253425/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22036"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur l'introduction du Code civil suisse * (LiCCS)
-du 28.05.1911 (état au 01.01.2023)
+du 28.05.1911 (état au 01.04.2023)
 
 Le Grand Conseil du canton de Berne,
 vu l'article 52 du titre final du Code civil suisse1),
@@ -27,9 +27,7 @@ Art. 1–4 *
 
 …*
 
-Art. 5 *
-
-Autorités administratives
+Art. 5 * Autorités administratives
 1 Président du conseil municipal (maire)
 1
 Le président du conseil municipal, ou le fonctionnaire désigné par la commune, est compétent dans les cas ci-après prévus par le Code civil suisse:
@@ -38,8 +36,7 @@ a
 Art. 720 et 721, 2e al. CCS: Pour recevoir avis des choses trouvées et en
 permettre la vente aux enchères publiques.
 
-Art. 6 *
-2 Conseil municipal
+Art. 6 * 2 Conseil municipal
 1
 Le conseil municipal ou l'autorité désignée par la commune sont compétents
 dans les cas ci-après prévus par le Code civil suisse et le Code des obligations:
@@ -94,8 +91,7 @@ demeurent réservées. *
 Dans les cas prévus par les articles 557 à 559 du Code civil suisse, les attributions des notaires inscrits au registre des notaires du canton de Berne en
 matière d’ouverture de testaments et de délivrance de certificats d’héritiers au
 sens de la législation sur le notariat sont réservées.
-Art. 7 *
-3 Préfet
+Art. 7 * 3 Préfet
 1
 Le préfet est l’autorité compétente dans les cas ci-après prévus par le Code
 civil suisse et le Code des obligations:
@@ -127,12 +123,8 @@ i
 Art. 246, al. 2 CCS: Pour poursuivre contre le donataire l’exécution d’une
 charge imposée en faveur de l’arrondissement administratif ou de plusieurs communes de ce dernier.
 
-Art. 8 *
-
-…
-
-Art. 9 *
-5 Conseil-exécutif
+Art. 8 * …
+Art. 9 * 5 Conseil-exécutif
 1
 Le Conseil-exécutif ou la Direction désignée par lui est l'autorité compétente
 dans les cas ci-après prévus par le Code civil suisse ou le Code des obligations: *
@@ -168,18 +160,12 @@ marchandises entreposées;
 Art. 515 CO: Pour autoriser les loteries et tirages au sort;
 Art. 522 et 524 CO: Pour reconnaître les asiles d'entretien viager et approuver leurs conditions d'admission et leurs règlements d'ordre intérieur.
 
-Art. 10
-6 Procédure et recours *
+Art. 10 6 Procédure et recours *
 1
 La procédure applicable aux cas prévus dans la présente loi et les voies de
-droit sont régies par les dispositions de la procédure civile 1) et de la procédure
-administrative2), pour autant que la présente loi ne contienne pas de dispositions particulières. *
-
-1)
-2)
-
-RSB 271.1
-RSB 155.21
+droit sont régies par les dispositions de la procédure civile et de la procédure
+administrative, pour autant que la présente loi ne contienne pas de dispositions
+particulières. *
 
 211.1
 
@@ -188,23 +174,27 @@ RSB 155.21
 2
 
 La Cour suprême connaît en tant que dernière instance cantonale, en procédure de recours, des affaires au sens de l’article 72, alinéa 2, lettre b de la loi
-fédérale du 17 juin 2005 sur le Tribunal fédéral (LTF) 3) pour autant que la loi ne
+fédérale du 17 juin 2005 sur le Tribunal fédéral (LTF)2) pour autant que la loi ne
 les attribue pas à une autre autorité. *
+2a
+
+La procédure devant la Cour suprême est régie par les dispositions de la loi
+du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA)3)
+lorsque l'instance précédente était une autorité administrative ou de justice administrative. *
 3
 
 La procédure devant les autorités administratives et les autorités de justice
 administrative statuant avant la Cour suprême est régie par les dispositions de
-la loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA) 4).
-Le recours devant la Cour suprême doit être formé dans un délai de trente
-jours. Les dispositions dérogatoires de la présente loi et de la législation spéciale sont réservées. *
+la LPJA. Le recours devant la Cour suprême doit être formé dans un délai de
+trente jours. Les dispositions dérogatoires de la présente loi et de la législation
+spéciale sont réservées. *
 4
 
 …*
 
 2 Dispositions organiques et droit civil cantonal
 2.1 Dispositions générales
-Art. 11
-Teneur du 8. 2. 1978 *
+Art. 11 Teneur du 8. 2. 1978 *
 1
 Les notaires inscrits au registre des notaires du canton de Berne authentifient
 les actes et reçoivent les testaments publics. *
@@ -217,19 +207,15 @@ dispositions de la législation spéciale. *
 
 Les formes spéciales prescrites par le Code civil suisse et leurs effets quant à
 la validité de certains actes demeurent réservés.
-Art. 12 *
-Art. 13
-
-…
-
-Publication
+Art. 12 * …
+Art. 13 Publication
 1 En général
 1
 Les publications prévues par le droit civil fédéral et les dispositions cantonales d’application ainsi que les communications officielles des autorités ont
 lieu dans les organes de publication officiels des communes. *
 
+2)
 3)
-4)
 
 RS 173.110
 RSB 155.21
@@ -238,20 +224,16 @@ RSB 155.21
 
 211.1
 
-Art. 14
-
-2 Publication spéciale
+Art. 14 2 Publication spéciale
 2.1 Dans la feuille officielle cantonale *
 1
 Les publications prévues aux articles 36, 555, 558, 582, 662 CCS, 43 Titre final du CCS, 359a CO et 68 doivent en outre toujours être faites dans la feuille
 officielle cantonale. *
-Art. 15
-2.2 Triple publication
+Art. 15 2.2 Triple publication
 1
 Dans les cas des articles 36, 555, 558, 582, 662 CCS, 43 du titre final de ce
 code et 68 Li, la publication devra avoir lieu trois fois de suite.
-Art. 16
-3 Dans la Feuille officielle suisse du commerce
+Art. 16 3 Dans la Feuille officielle suisse du commerce
 1
 Les publications dans la Feuille officielle suisse du commerce prescrites par
 le Code civil suisse et le Code des obligations demeurent réservées.
@@ -259,7 +241,8 @@ le Code civil suisse et le Code des obligations demeurent réservées.
 
 Est de même réservé le droit des autorités compétentes d'ordonner toutes
 autres publications qui leur paraîtront convenables.
-Art. 16a * 4 Langue
+Art. 16a *
+4 Langue
 1
 Les registres publics sont tenus dans la langue de l’arrondissement administratif. *
 2
@@ -268,9 +251,7 @@ Le Conseil-exécutif règle les détails concernant l’arrondissement administr
 de Biel/Bienne par voie d'ordonnance. *
 
 2.2 Des personnes
-Art. 17 *
-
-Service de l'état civil
+Art. 17 * Service de l'état civil
 1 Compétence et protection juridique *
 1
 Le service de l'état civil est une tâche relevant du canton.
@@ -285,8 +266,7 @@ L'autorité de surveillance en matière d'état civil est la Direction de la sé
 
 Les décisions sur recours de la Direction de la sécurité sont susceptibles de
 recours dans un délai de trente jours devant la Cour suprême. *
-Art. 18 *
-2 Droit du personnel *
+Art. 18 * 2 Droit du personnel *
 1
 Les officiers et les officières de l'état civil sont des employés et des employées publics du canton.
 
@@ -298,13 +278,13 @@ Les officiers et les officières de l'état civil sont des employés et des empl
 
 Le Conseil-exécutif peut édicter par voie d'ordonnance des prescriptions qui
 dérogent au droit régissant la fonction publique ou qui le complètent.
-Art. 18a * 3 Harmonisation des registres des habitants avec INFOSTAR
+Art. 18a *
+3 Harmonisation des registres des habitants avec INFOSTAR
 1
 Les offices de l’état civil transmettent les modifications de la banque de données centrale selon l’article 45a du Code civil suisse du 10 décembre 1907
 (CC) aux communes compétentes pour la tenue des registres des habitants.
 La transmission peut intervenir par voie électronique.
-Art. 19 *
-4 Prescriptions du Conseil-exécutif *
+Art. 19 * 4 Prescriptions du Conseil-exécutif *
 1
 Le Conseil-exécutif édicte les dispositions nécessaires à l'exécution du droit
 fédéral et du droit cantonal.
@@ -335,20 +315,19 @@ les langues officielles et les traductions,
 l'information du public,
 les communications.
 
-Art. 20 *
-Corporations de droit cantonal *
+Art. 20 * Corporations de droit cantonal *
 1
 Les corporations d'allmends, de forêts, de chemins, d'usagers, de pâturages,
 de digues, les associations de concessionnaires de forces hydrauliques prévues par l'article 20 de la loi du 26 mai 1907, les associations syndicales
 d'améliorations foncières, les caisses d'assurance du bétail (loi du 5 février
-1974 sur l'assurance du bétail1)) et autres corporations du même genre soumises au droit cantonal, acquièrent la personnalité juridique par l'approbation
+1974 sur l'assurance du bétail4)) et autres corporations du même genre soumises au droit cantonal, acquièrent la personnalité juridique par l'approbation
 de leurs statuts et de leurs règlements par l'Etat et sans avoir besoin de se
 faire inscrire au registre du commerce.
 2
 
 La compétence en matière d'approbation et les voies de droit sont régies par
 les prescriptions de la loi sur les communes.
-1)
+4)
 
 Abrogée par L cantonale du 16. 6. 1997 sur l'agriculture; RSB 910.1
 
@@ -361,7 +340,6 @@ Abrogée par L cantonale du 16. 6. 1997 sur l'agriculture; RSB 910.1
 Les corporations de ce genre qui existent déjà sont reconnues comme personnes morales mais sont tenues de soumettre leurs statuts et leurs règlements à l'approbation de l'unité administrative compétente. Celle-ci peut leur
 fixer un délai à cet effet, sous commination des suites pénales.
 Art. 20a *
-
 Protection juridique dans le cadre de la surveillance des fondations *
 1
 Dans le cas des fondations au sens des articles 80 ss CCS, les personnes
@@ -377,7 +355,8 @@ b * d’une opposition lorsque la Direction de l’intérieur et de la justice a
 La décision sur recours ou la nouvelle décision est susceptible de recours devant la Cour suprême dans un délai de trente jours. *
 
 2.3 De la famille *
-Art. 20b * Offices de consultation
+Art. 20b *
+Offices de consultation
 1
 Le canton veille à ce que des offices de consultation conjugale ou familiale
 soient mis à la disposition des époux et des personnes vivant en concubinage,
@@ -390,12 +369,12 @@ ou des Eglises ou des responsables privés à remplir cette tâche cantonale.
 3
 
 Les offices de consultation selon l’alinéa 2 sont considérés comme des programmes d’action sociale au sens de la loi du 9 mars 2021 sur les programmes
-d’action sociale (LPASoc)1). Les dépenses du canton pour les centres de
+d’action sociale (LPASoc)5). Les dépenses du canton pour les centres de
 consultation sont admises à la compensation des charges conformément à la
-loi du 11 juin 2001 sur l’aide sociale (LASoc)2). *
+loi du 11 juin 2001 sur l’aide sociale (LASoc)6). *
 
-1)
-2)
+5)
+6)
 
 RSB 860.2
 RSB 860.1
@@ -404,8 +383,7 @@ RSB 860.1
 
 8
 
-Art. 21 *
-Registre des régimes matrimoniaux
+Art. 21 * Registre des régimes matrimoniaux
 1
 L'Office du registre du commerce est compétent pour recevoir les déclarations d'adoption de la législation du nouveau domicile faites en conformité des
 articles 52 ss LDIP. *
@@ -417,46 +395,34 @@ des régimes matrimoniaux clos le 31 décembre 1987. *
 
 Le droit de consulter le registre des régimes matrimoniaux demeure garanti.
 
-Art. 21a–26d *
-
-…*
-
-Art. 26e * Voies de droit en matière d’adoption *
+Art. 21a–26d * … *
+Art. 26e *
+Voies de droit en matière d’adoption *
 1
 Les décisions et décisions sur recours rendues par la Direction de l’intérieur
 et de la justice en matière d’adoption peuvent faire l’objet d’un recours, dans un
 délai de 30 jours, devant le Tribunal de la protection de l’enfant et de l’adulte. *
 2
 
-La procédure est régie par la loi du 1 er février 2012 sur la protection de l’enfant et de l’adulte (LPEA)3). *
+La procédure est régie par la loi du 1 er février 2012 sur la protection de l’enfant et de l’adulte (LPEA)7). *
 3
 
 …*
 
-Art. 26f–53b *
-
-…*
-
-Art. 54
-Indivision en participation *
+Art. 26f–53b * … *
+Art. 54 Indivision en participation *
 1
 La part du bénéfice net due à chacun des indivis en participation conformément à l'article 347 CCS est déterminée, en ce qui concerne les biens-fonds,
 par les commissions permanentes prévues à l'article 113, chiffre 1 Li.
-Art. 55 *
-
-…*
+Art. 55 * … *
 
 2.4 Des successions
-Art. 56 *
-
-…
-
-Art. 57
-Successions en déshérence
+Art. 56 * …
+Art. 57 Successions en déshérence
 1
 Les successions en deshérence sont dévolues à l'Etat. La moitié de la succession revient à la commune du dernier domicile du défunt. *
 
-3)
+7)
 
 RSB 213.316
 
@@ -464,9 +430,7 @@ RSB 213.316
 
 211.1
 
-Art. 58 *
-
-Mesures conservatoires
+Art. 58 * Mesures conservatoires
 1 Apposition des scellés
 1.1 Dans quels cas elle a lieu
 1
@@ -480,8 +444,7 @@ présumé ou une héritière présumée demande la mise sous scellés.
 
 Des objets de valeur, des papiers-valeurs, des pièces justificatives et d’autres
 biens peuvent être pris en dépôt provisoire, pour autant que cela soit opportun.
-Art. 59
-1.2 Mode de procéder
+Art. 59 1.2 Mode de procéder
 1
 Les héritiers du défunt, et s'ils ne sont pas connus ou présents, les personnes
 de sa famille et de sa maison, de même que les personnes qui ont pris soin de
@@ -493,9 +456,7 @@ l'apposition des scellés. Ils seront levés par le même fonctionnaire.
 3
 
 Le Conseil-exécutif règle la procédure d'apposition des scellés par voie d'ordonnance. *
-Art. 60
-
-2 Inventaire
+Art. 60 2 Inventaire
 2.1 Cas où il est dressé
 1
 Ce fonctionnaire fait dresser inventaire
@@ -509,8 +470,7 @@ lorsqu'un héritier est absent en permanence et sans représentant;
 à la demande d'un des héritiers;
 quand le père ou la mère sont morts et qu'il y a des enfants mineurs.
 
-Art. 61
-2.2 Mode de procéder
+Art. 61 2.2 Mode de procéder
 1
 L’inventaire de la succession est dressé par un ou une notaire inscrite au registre des notaires du canton de Berne; il renfermera un état aussi complet que
 possible des objets de la succession avec leur estimation, ainsi que les dettes
@@ -523,8 +483,7 @@ Le Conseil-exécutif règle la procédure d'établissement des inventaires succe
 
 10
 
-Art. 62
-3 Garde des testaments
+Art. 62 3 Garde des testaments
 1
 Les testaments restent après leur ouverture en la garde de l'autorité qui les a
 ouverts.
@@ -532,15 +491,11 @@ ouverts.
 
 Lorsque la succession est liquidée par un ou une notaire inscrite au registre
 des notaires du canton de Berne, le testament reste déposé en son étude. *
-Art. 63
-
-Bénéfice d'inventaire (Inventaire public)
+Art. 63 Bénéfice d'inventaire (Inventaire public)
 1 Autorité compétente
 1
 La demande en bénéfice d'inventaire doit être faite par écrit au préfet de l’arrondissement administratif où le défunt avait son dernier domicile. *
-Art. 64
-
-2 Mode de procéder
+Art. 64 2 Mode de procéder
 2.1 En général
 1
 Le préfet nomme, pour l'établissement de l'inventaire, sur la proposition non
@@ -548,18 +503,16 @@ obligatoire des héritiers, un administrateur, qui a les droits et les devoirs d
 curateur.
 2
 
-Il exerce la surveillance sur les opérations de l'inventaire et vide, sous réserve
-de recours, les plaintes des héritiers.
-Art. 65
-2.2 Confection de l'inventaire
+Il exerce la surveillance sur les opérations de l'inventaire et vide les plaintes
+des héritiers. *
+Art. 65 2.2 Confection de l'inventaire
 1
 L'administrateur se fait remettre les biens de la succession par le fonctionnaire qui a apposé les scellés, et avec la coopération d'un notaire, nommé par
 le préfet sur la proposition non obligatoire des héritiers, dresse l'inventaire selon les formes légales et dans les soixante jours.
 2
 
 Le Conseil-exécutif règle la procédure d’établissements des inventaires publics par voie d’ordonnance. *
-Art. 66
-2.3 Administration des biens
+Art. 66 2.3 Administration des biens
 1
 L'administrateur gère la succession jusqu'à ce que les héritiers se soient déclarés (art. 588 CCS).
 2
@@ -582,8 +535,7 @@ Il ne pourra être intenté de procès qu'avec l'autorisation du préfet.
 
 211.1
 
-Art. 67
-2.4 Continuation de l'industrie du défunt
+Art. 67 2.4 Continuation de l'industrie du défunt
 1
 Lorsque l'interruption des affaires du défunt pourrait être préjudiciable à la
 succession, l'administrateur est tenu de prendre les mesures nécessaires pour
@@ -593,8 +545,7 @@ qu'elles soient continuées, mais sans danger pour les créanciers.
 L'héritier qui voudra continuer les affaires du défunt devra y avoir été autorisé
 par le préfet, lequel fixera aussi, à la demande des autres héritiers, les sûretés
 qu'il aura à fournir (art. 585 CCS).
-Art. 68
-3 Sommation de produire
+Art. 68 3 Sommation de produire
 1
 La sommation de produire (art. 582 CCS) sera publiée dans le lieu de domicile du défunt, de même que, si l'administrateur le trouve nécessaire, dans les
 journaux par lesquels elle peut le plus sûrement parvenir à la connaissance
@@ -606,25 +557,18 @@ l'administrateur.
 3
 
 Il sera remis, aux frais de la succession, à tout créancier qui en fera la demande un récépissé de sa production.
-Art. 69
-4 Prorogation des délais
+Art. 69 4 Prorogation des délais
 1
 Le préfet statue sur les demandes de prorogation de délai formées en vertu
 de l'article 587, 2e alinéa, CCS.
-Art. 70 *
-
-…
-
-Art. 71
-6 Autres cas d'inventaire public
+Art. 70 * …
+Art. 71 6 Autres cas d'inventaire public
 1
 Les règles ci-dessus concernant le bénéfice d'inventaire (art. 63 à 70) s'appliquent par analogie aux successions en deshérence (art. 592 CCS).
-Art. 72 *
-
-Frais
+Art. 72 * Frais
 1 Principe
 1
-Les frais d’établissement d’inventaires successoraux sont retenus sur l’héritage. S’il est insuffisant, ils sont à la charge des héritiers qui ont demandé l’in ventaire. S’il est insuffisant et que la commune a ordonné l’inventaire de son
+Les frais d’établissement d’inventaires successoraux sont retenus sur l’héritage. S’il est insuffisant, ils sont à la charge des héritiers qui ont demandé l’inventaire. S’il est insuffisant et que la commune a ordonné l’inventaire de son
 propre chef (en cas d’héritiers mineurs ou sous tutelle ou en cas d’absence
 d’héritiers), les frais sont à la charge de la commune.
 
@@ -634,24 +578,23 @@ d’héritiers), les frais sont à la charge de la commune.
 
 2
 
-Les frais d’établissement d’un inventaire public au sens de l’article 398, 3 e alinéa CCS1) sont à la charge du pupille. Si sa fortune est insuffisante, les frais
+Les frais d’établissement d’un inventaire public au sens de l’article 398, 3 e alinéa CCS8) sont à la charge du pupille. Si sa fortune est insuffisante, les frais
 sont à la charge de sa commune de domicile.
 3
 
 Les frais d’établissement d’un inventaire public au sens de l’article 580 CCS
 sont retenus sur l’héritage. S’il est insuffisant, ils sont à la charge des héritiers
 qui ont demandé l’inventaire.
-Art. 73 *
-2 Frais d’apposition des scellés
+Art. 73 * 2 Frais d’apposition des scellés
 1
 La commune perçoit un émolument, en cas d’apposition de scellés, conformément à son règlement sur les émoluments.
-Art. 73a * 3 Autres émoluments
+Art. 73a *
+3 Autres émoluments
 1
 Le préfet ou la préfète perçoit des émoluments pour ses vacations.
 Art. 73b *
-
-4 Administrateur ou administratrice de la masse et estimateurs ou
-estimatrices
+4 Administrateur ou administratrice de la masse et estimateurs
+ou estimatrices
 1
 L’administrateur ou l’administratrice de la masse a droit, en plus du remboursement de ses débours, à une juste rétribution. Le préfet ou la préfète fixe
 celle-ci suivant le travail accompli et l’importance de la fortune nette.
@@ -659,17 +602,17 @@ celle-ci suivant le travail accompli et l’importance de la fortune nette.
 
 Le préfet ou la préfète fixe de même l’indemnité due aux estimateurs ou aux
 estimatrices appelés pour l’inventaire.
-Art. 74 *
-5 Estimation des immeubles en cas de partages successoraux
+Art. 74 * 5 Estimation des immeubles en cas de partages successoraux
 1
 Dans les partages successoraux, la valeur vénale des immeubles est fixée,
 conformément aux articles 617, 618 et 619 CCS, par la commission d'estimation des lettres de rente.
-Art. 74a * Protection juridique
+Art. 74a *
+Protection juridique
 1
 Les décisions et décisions sur recours du préfet ou de la préfète concernant
 la surveillance des exécuteurs testamentaires et autres représentants successoraux, les mesures conservatoires en faveur de la succession ainsi que l’inventaire public sont susceptibles de recours dans un délai de trente jours devant la Cour suprême. *
 
-1)
+8)
 
 RS 210
 
@@ -678,8 +621,7 @@ RS 210
 211.1
 
 2.5 Des droits réels
-Art. 75
-Accessoires
+Art. 75 Accessoires
 1
 Les biens meubles, tels que machines, mobilier d'hôtel et autres choses semblables qui servent à l'exploitation d'un établissement industriel ou commercial
 sont considérés d'après l'usage admis jusqu'à présent, comme accessoires
@@ -690,9 +632,7 @@ temps que ces derniers.
 Cette disposition fera règle pour la nouvelle partie du canton dès l'acceptation
 de la présente loi par le peuple et sera considérée, lors de l'entrée en vigueur
 du Code civil suisse, comme l'expression de l'usage suivi jusque-là.
-Art. 76
-
-Terres nouvelles, choses sans maître et biens du domaine public,
+Art. 76 Terres nouvelles, choses sans maître et biens du domaine public,
 glissements permanents de terrain
 1 Terres nouvelles *
 1
@@ -708,9 +648,7 @@ destiner à l'entretien du cours d'eau.
 Si des terrains boisés ou incultes bordant les rives d'un cours d'eau ne
 servent pas encore à son entretien, le Conseil-exécutif peut les affecter à cette
 destination.
-Art. 77
-
-2 Choses sans maître et biens du domaine public
+Art. 77 2 Choses sans maître et biens du domaine public
 2.1 Occupation
 1
 Les terrains sans maître ne peuvent devenir propriété privée sans l'autorisation de la Direction désignée par le Conseil-exécutif; ceux qui le deviendront
@@ -722,8 +660,7 @@ n'y a pas domaine privé établi par titre.
 3
 
 Les fonds riverains régulièrement inondés par les hautes eaux font partie intégrante du lit de la rivière ou du lac.
-Art. 78
-2.2 Usage et exploitation
+Art. 78 2.2 Usage et exploitation
 1
 L'usage et l'exploitation des terrains sans maître et des choses du domaine
 public, en particulier du lit des lacs et rivières, sont placés sous la surveillance
@@ -742,12 +679,11 @@ interdire. *
 La Direction désignée par le Conseil-exécutif peut concéder exclusivement
 aux associations de digues l'exploitation du lit des lacs et rivières, ou l'assujettir
 au paiement d'un droit, si elle a une importance considérable. *
-Art. 78a * 3 Glissements permanents de terrain
+Art. 78a *
+3 Glissements permanents de terrain
 1
 Les communes désignent, dans le cadre de la mensuration officielle, les territoires en mouvement permanent au sens de l'article 660a CCS.
-Art. 79 *
-
-Droits de voisinage
+Art. 79 * Droits de voisinage
 1 Constructions et plantations:
 1.1 Distances à la limite
 1
@@ -765,13 +701,15 @@ est tenu d'observer une distance à la limite de 6 m.
 Si, en vertu de la législation antérieure, un bâtiment voisin avec mur extérieur
 a été construit à la limite, une construction contiguë de mêmes dimensions est
 autorisée.
-Art. 79a * 1.2 Bâtiments contigus et annexes
+Art. 79a *
+1.2 Bâtiments contigus et annexes
 1
 Pour des constructions à un niveau, contiguës et annexes, qui ne sont pas affectées au séjour permanent d'hommes ou d'animaux, une distance de 2 m par
 rapport à la limite suffit, pour autant que, dans ces bâtiments, la hauteur
 moyenne de la façade ne dépasse pas 4 m et leur superficie ne dépasse pas
 60 m2.
-Art. 79b * 1.3 Parties saillantes du bâtiment
+Art. 79b *
+1.3 Parties saillantes du bâtiment
 1
 Les parties saillantes du bâtiment, telles qu'avant-toits, perrons et balcons, ne
 peuvent empiéter que de 1,20 m au plus sur la distance à la limite, à compter
@@ -781,7 +719,8 @@ du mur extérieur.
 
 211.1
 
-Art. 79c * 1.4 Fosses d'aisances et à fumier
+Art. 79c *
+1.4 Fosses d'aisances et à fumier
 1
 Les installations destinées à recueillir les excréments, le purin, le fumier et
 d'autres détritus malodorants seront construites à une distance de 3 m au
@@ -789,8 +728,9 @@ moins par rapport à la limite.
 2
 
 Si ces installations sont construites de manière à ne pas nuire aux voisins, il
-n'est pas besoin d'observer la distance à la limite, pour autant que ces installa tions ne dépassent pas le sol naturel de plus de 1,20 m.
-Art. 79d * 1.5 Droit de reconstruire
+n'est pas besoin d'observer la distance à la limite, pour autant que ces installations ne dépassent pas le sol naturel de plus de 1,20 m.
+Art. 79d *
+1.5 Droit de reconstruire
 1
 Un bâtiment totalement ou partiellement détruit par l'action d'éléments naturels peut être reconstruit dans ses dimensions antérieures dans un délai de
 cinq ans, sans égard aux distances de droit privé par rapport à la limite.
@@ -799,13 +739,13 @@ cinq ans, sans égard aux distances de droit privé par rapport à la limite.
 Le délai est réputé observé si, avant son expiration, la demande d'un permis
 a été présentée. La reconstruction se fera sans interruption arbitraire.
 Art. 79e *
-
 1.6 Murs coupe-feu
 1.6.1 Obligation
 1
 Les bâtiments construits à la limite seront pourvus, du côté de la limite, d'un
 mur coupe-feu.
-Art. 79f * 1.6.2 Propriété
+Art. 79f *
+1.6.2 Propriété
 1
 Par l'achat, le voisin acquiert en copropriété le droit d'utiliser aussi un mur
 coupe-feu existant.
@@ -816,7 +756,8 @@ voisins concernés à l'existence du mur coupe-feu.
 3
 
 Il peut être fait mention, au registre foncier, des droits de propriété et d'utilisation que le voisin a acquis sur le mur coupe-feu.
-Art. 79g * 1.6.3 Exhaussement
+Art. 79g *
+1.6.3 Exhaussement
 1
 Chaque copropriétaire a le droit d'exhausser le mur coupe-feu ou de l'approfondir. Il supporte seul les frais qui résultent de ces travaux. Si le voisin bâtit en
 contiguïté au nouveau pan de mur, il paiera l'indemnité prévue à l'article 79f, 2 e
@@ -827,7 +768,6 @@ alinéa, ci-dessus.
 16
 
 Art. 79h *
-
 1.7 Murs de soutènement et talus
 1.7.1 Obligation de construire; exécution
 1
@@ -841,15 +781,17 @@ abrupts demeure réservée une inclinaison plus forte des talus qui se sont form
 
 Le mur de soutènement peut être placé à la limite. S'il sert au remblai, il ne
 doit pas dépasser de plus de 1,20 m le sol naturel le plus élevé.
-Art. 79i * 1.7.2 Propriété
+Art. 79i *
+1.7.2 Propriété
 1
 Le mur de soutènement placé sur la limite est considéré comme faisant partie
-intégrante du fonds du propriétaire qui l'a construit. Si cela ne peut être déter miné, le mur est réputé appartenir en copropriété aux deux voisins.
+intégrante du fonds du propriétaire qui l'a construit. Si cela ne peut être déterminé, le mur est réputé appartenir en copropriété aux deux voisins.
 2
 
 Au surplus sont applicables les prescriptions relatives aux murs coupe-feu.
 
-Art. 79k * 1.8 Clôtures
+Art. 79k *
+1.8 Clôtures
 1
 Les clôtures, telles que palissades, murs et haies, peuvent être établies à la
 limite si elles n'excèdent pas une hauteur de 1,20 m à compter du sol naturel
@@ -860,7 +802,8 @@ Les clôtures plus hautes seront éloignées de la limite d'une distance équiva
 3
 
 Pour les haies à feuillage persistant, les distances à observer sont augmentées de 50 cm et comptées jusqu'au milieu de l'endroit où se trouve la plantation.
-Art. 79l * 1.9 Arbres et buissons
+Art. 79l *
+1.9 Arbres et buissons
 1
 Pour les arbres et buissons plantés après l'entrée en vigueur de la présente
 disposition, on observera à tout le moins les distances à la limite suivantes, calculées jusqu'au milieu de l'endroit où se trouve la plantation:
@@ -888,7 +831,8 @@ Ces distances seront observées aussi pour les arbres et buissons sauvages.
 Pour les prétentions tendant à supprimer les plantations trop proches, le délai
 de prescription est de cinq ans. L'observation des hauteurs maximales peut
 être exigée en tout temps.
-Art. 79m * 1.10 Ombre portée
+Art. 79m *
+1.10 Ombre portée
 1
 Si l'ombre projetée par des arbres à haute tige porte une atteinte grave aux
 conditions d'hygiène des logements, le propriétaire de ces arbres est tenu de
@@ -899,21 +843,22 @@ proportions tolérables et, en cas de nécessité, de les supprimer.
 Demeure réservé le maintien de ces arbres en fonction d'intérêts publics, en
 particulier ceux de la protection de la nature et du patrimoine, ainsi que de la
 protection des allées.
-Art. 79n * 1.11 Utilisation de murs placés à la limite
+Art. 79n *
+1.11 Utilisation de murs placés à la limite
 1
-Le voisin a le droit, sans être tenu à indemnité, d'établir, aux murs et aux pa rois situés à ou sur la limite, des installations qui ne causent point de dommages, notamment des espaliers.
-Art. 79o * 1.12 Droit de passage sur le fonds voisin
+Le voisin a le droit, sans être tenu à indemnité, d'établir, aux murs et aux parois situés à ou sur la limite, des installations qui ne causent point de dommages, notamment des espaliers.
+Art. 79o *
+1.12 Droit de passage sur le fonds voisin
 1
 Le voisin tolérera le passage sur son bien-fonds ou l'utilisation temporaire de
 ce fonds, lorsqu'ils sont nécessaires à l'établissement ou à l'entretien de
 constructions, de routes, de plantations le long de la limite ou de toute autre
 installation, telles que les conduites. Il sera informé en temps utile et peut exiger que ces droits soient exercés avec le plus d'égard possible et moyennant
 dédommagement intégral.
-Art. 80
-2 Plantations forestières
+Art. 80 2 Plantations forestières
 1
 Les plantations dans les bois et forêts ne doivent pas s'approcher à plus d'un
-mètre de la limite de la propriété voisine. En outre les trouées de la démarca tion doivent toujours avoir au moins un mètre de large.
+mètre de la limite de la propriété voisine. En outre les trouées de la démarcation doivent toujours avoir au moins un mètre de large.
 2
 
 A côté d'un terrain non boisé, la lisière de la forêt doit se trouver à cinq mètres
@@ -925,15 +870,13 @@ comprise celle du chemin ou fossé qui longe intérieurement la limite.
 
 18
 
-Art. 81
-3 Ouvrages servant à la vidange des forêts
+Art. 81 3 Ouvrages servant à la vidange des forêts
 1
 Les propriétaires dont les bois et forêts ne sont pas reliés suffisamment à une
 voie publique, peuvent exiger, contre pleine et entière indemnité, que leur soit
 concédé le droit d'établir les ouvrages nécessaires pour la vidange, telles que
 dévaloirs, glissoirs, etc.
-Art. 82
-4 Droits de passage, de barre et d'irrigation et clôtures
+Art. 82 4 Droits de passage, de barre et d'irrigation et clôtures
 1
 Demeurent en vigueur les usages suivis jusqu'à présent ainsi que les dispositions de police ou d'ordre économique des droits coutumiers en ce qui
 concerne la faculté accordée aux propriétaires d'emprunter le fonds voisin pour
@@ -946,30 +889,25 @@ en ce qui touche les fossés, haies, murs et autres clôtures.
 Les dispositions y relatives seront réunies et précisées dans un décret du
 Grand Conseil. Les droits qui en découlent ne seront pas inscrits au registre
 foncier.
-Art. 83 *
-
-Restrictions de droit public
+Art. 83 * Restrictions de droit public
 1 Liste des catégories de mentions *
 1
 La liste des catégories de mentions au sens de l’article 962, alinéa 3 CCS est
 établie et mise à jour par la Direction de l’intérieur et de la justice. *
-Art. 84–100 *
-
-…
-
-Art. 101 * Dérivation de sources
+Art. 84–100 * …
+Art. 101 *
+Dérivation de sources
 1
-La loi du 23 novembre 1997 sur l’utilisation des eaux (LUE) 1) est applicable au
+La loi du 23 novembre 1997 sur l’utilisation des eaux (LUE)9) est applicable au
 captage et à la dérivation des sources et des eaux souterraines.
-Art. 102
-Forêts et pâturages communs, etc., qui ne peuvent être partagés
+Art. 102 Forêts et pâturages communs, etc., qui ne peuvent être partagés
 1
 On ne peut partager les forêts, alpages, pâturages, fontaines et ruisseaux qui
 appartiennent à une corporation d'allmend ou à quelque autre association de
 ce genre, ou dont l'exploitation ou l'usage rationnels deviendrait impossible par
 le fait même.
 
-1)
+9)
 
 RSB 752.41
 
@@ -977,9 +915,7 @@ RSB 752.41
 
 211.1
 
-Art. 103
-
-Alpes de corporations
+Art. 103 Alpes de corporations
 1 Actes de disposition
 1
 Les alpages et les mayens appartenant aux corporations au sens de l'article
@@ -998,9 +934,7 @@ Reste réservée la défense énoncée à l'article précédent. *
 4
 
 La mise en gage d'alpages divisés en droits d'alpage est régie par les dispositions sur la copropriété. *
-Art. 104
-
-2 Alpes divisées en droits d'alpage
+Art. 104 2 Alpes divisées en droits d'alpage
 2.1 Registre de ces droits
 1
 Le bureau du registre foncier tient un registre des droits d'alpage pour les
@@ -1013,8 +947,7 @@ registre.
 
 Il forme partie intégrante du registre foncier, et les inscriptions qui y sont
 faites ont les mêmes effets, en ce qui concerne les droits d'alpage, que les inscriptions de celui-ci.
-Art. 105
-2.2 Droits d'alpage
+Art. 105 2.2 Droits d'alpage
 1
 On ne peut acquérir des droits d'alpage ou des droits réels sur iceux que
 moyennant inscription au registre de ces droits.
@@ -1031,8 +964,7 @@ dans la mesure où le droit fédéral le prescrit pour des transactions immobili
 
 20
 
-Art. 106
-2.3 Disposition transitoire
+Art. 106 2.3 Disposition transitoire
 1
 Si une alpe étant divisée en droits de pacage, ces droits ont été donnés en
 gage comme part de copropriété avant le 1 er janvier 1912, ils seront, dès cette
@@ -1040,12 +972,9 @@ date, réputés droits d'alpage au sens de l'article précédent. L'engagement d
 être inscrit d'office dans le registre des droits d'alpage.
 2
 
-S'il n'y a pas plus de six ayants droit et que les deux tiers d'entre eux, dispo sant des deux tiers au moins des droits d'alpage, le décident, il ne sera pas
-tenu registre desdits droits; en ce cas, les droits des intéressés sont réglés par
+S'il n'y a pas plus de six ayants droit et que les deux tiers d'entre eux, disposant des deux tiers au moins des droits d'alpage, le décident, il ne sera pas tenu registre desdits droits; en ce cas, les droits des intéressés sont réglés par
 les dispositions relatives à la copropriété.
-Art. 107
-
-Gages immobiliers
+Art. 107 Gages immobiliers
 1 Purge hypothécaire
 1
 La purge hypothécaire (art. 828 à 830 du CCS) est permise.
@@ -1053,13 +982,11 @@ La purge hypothécaire (art. 828 à 830 du CCS) est permise.
 
 Le montant de la purge peut être fixé par estimation officielle (art. 113 Li) si
 tous les créanciers en font la demande et que l'acquéreur y consent. *
-Art. 108
-2 Créances de la Caisse hypothécaire
+Art. 108 2 Créances de la Caisse hypothécaire
 1
-La loi sur la Caisse hypothécaire, du 18 juillet 1875 1), est, jusqu'à sa révision,
+La loi sur la Caisse hypothécaire, du 18 juillet 1875 10), est, jusqu'à sa révision,
 modifiée et complétée comme il suit:
 Art. 109 *
-
 3 Hypothèques légales
 3.1 En faveur du canton *
 1
@@ -1071,7 +998,7 @@ c
 d
 e
 
-1)
+10)
 
 l’impôt sur la fortune frappant les immeubles et les forces hydrauliques,
 pour l’année où a lieu l’ouverture de la faillite ou la réquisition de vente,
@@ -1094,12 +1021,13 @@ Abrogée, actuellement L du 7. 2. 1990 sur la Dezennium-Finanz AG (LDFAG); abrog
 f
 
 le remboursement des subventions accordées pour les améliorations
-structurelles conformément à la loi cantonale du 16 juin 1997 sur l’agriculture (LCAB)1);
+structurelles conformément à la loi cantonale du 16 juin 1997 sur l’agriculture (LCAB)11);
 g * le remboursement de subventions ou de prêts conformément à la loi du 7
-février 1978 sur l’amélioration de l’offre de logements2);
+février 1978 sur l’amélioration de l’offre de logements12);
 h * les créances qui naissent pour lui en rapport avec l'investigation, la surveillance et l'assainissement d'un site pollué à l'égard des propriétaires de
 l'immeuble concerné.
-Art. 109a * 3.2 En faveur des communes
+Art. 109a *
+3.2 En faveur des communes
 1
 Il existe une hypothèque légale en faveur des communes, indépendamment
 de toute inscription au registre foncier, pour garantir
@@ -1115,8 +1043,8 @@ la taxe immobilière perçue sur le bien-fonds concerné;
 d
 sur l’immeuble concerné, les contributions des propriétaires fonciers aux
 coûts des installations d’équipement conformément à l’article 115 de la loi
-du 9 juin 1985 sur les constructions (LC)3) et au décret édicté par le Grand
-Conseil sur la base de l’article 143, alinéa 1, lettre c LC;
+du 9 juin 1985 sur les constructions (LC)13) et au décret édicté par le
+Grand Conseil sur la base de l’article 143, alinéa 1, lettre c LC;
 d1 * les créances et les intérêts moratoires découlant de la perception de la
 taxe sur la plus-value au sens des articles 142 ss LC;
 e
@@ -1125,41 +1053,43 @@ substitution conformément à l’article 47, alinéa 2 LC;
 f
 le remboursement des subventions accordées pour les améliorations
 structurelles conformément à la loi cantonale sur l’agriculture.
-Art. 109b * 3.3 En faveur d’autres organismes chargés de tâches publiques
+Art. 109b *
+3.3 En faveur d’autres organismes chargés de tâches publiques
 1
 Il existe une hypothèque légale, indépendamment de toute inscription au registre foncier, en faveur
 a
+
+11)
 
 de l’Assurance immobilière Berne, sur le bâtiment assuré, afin de garantir
 les créances de primes dues pour ce bâtiment, pour l’année au cours de
 laquelle la déclaration de faillite du ou de la propriétaire ou la réquisition
 de vente est intervenue ainsi que pour les deux années précédentes;
-b* …
-1)
-2)
-3)
 
 RSB 910.1
 RSB 854.1
+13)
 RSB 721.1
+12)
 
 211.1
-c
-
-d
 
 22
 
+b* …
+c
 de l’organisme responsable d’un projet collectif, sur l’immeuble concerné,
-pour garantir les parts aux frais lors d’améliorations foncières et forestières conformément à la loi du 16 juin 1997 sur la procédure des améliorations foncières et forestières (LPAF)2);
+pour garantir les parts aux frais lors d’améliorations foncières et forestières conformément à la loi du 16 juin 1997 sur la procédure des améliorations foncières et forestières (LPAF)14);
+d
 du syndicat de remaniement, pour garantir ses créances à l’égard des
 propriétaires fonciers participants, conformément au décret édicté par le
 Grand Conseil sur la base de l’article 143, alinéa 1, lettre d LC.
-
-Art. 109c * 3.4 En faveur d’une personne privée
+Art. 109c *
+3.4 En faveur d’une personne privée
 1
 Il existe une hypothèque légale, indépendamment de toute inscription au registre foncier, sur l’immeuble concerné, pour garantir la créance de compensation des charges conformément à l’article 30, alinéa 3 LC.
-Art. 109d * 3.5 Effet
+Art. 109d *
+3.5 Effet
 1
 A l’exception du droit de gage immobilier prévu par l’article 109b, alinéa 1,
 lettre a, les hypothèques légales s’éteignent si elles n’ont pas été inscrites au
@@ -1184,12 +1114,13 @@ peuvent être opposés à des tiers qui se fient de bonne foi au registre foncie
 s’ils ne sont pas inscrits au registre foncier dans les quatre mois à compter de
 l’exigibilité de la créance ou au plus tard dans les deux ans à compter de la
 naissance de la créance.
-Art. 109e * 3.6 Rang
+Art. 109e *
+3.6 Rang
 1
 Les hypothèques légales au sens des articles 109 et 109a sont privilégiées
 par rapport à celles prévues par les articles 109b et 109c et à tous les autres
 droits de gage. Elles sont, entre elles, de même rang.
-2)
+14)
 
 RSB 913.1
 
@@ -1201,17 +1132,13 @@ RSB 913.1
 
 Les hypothèques légales au sens de l’article 109b sont privilégiées par rapport à celles prévues par l’article 109c et aux droits de gage privés. Elles sont,
 entre elles, de même rang.
-Art. 110
-
-4. Constitution de droits de gages immobiliers
+Art. 110 4. Constitution de droits de gages immobiliers
 4.1 Contreseing *
 1
-En cas de contrat de gage immobilier, la participation du créancier à l'authen tification du droit de gage n'est pas nécessaire. *
-Art. 111–112 *
-
-…
-
-Art. 113 * 4.4 Estimation officielle *
+En cas de contrat de gage immobilier, la participation du créancier à l'authentification du droit de gage n'est pas nécessaire. *
+Art. 111–112 * …
+Art. 113 *
+4.4 Estimation officielle *
 1
 Les commissions d’estimation officielle des lettres de rente sont compétentes
 pour procéder à l’estimation officielle du montant de la purge hypothécaire,
@@ -1224,44 +1151,41 @@ nomme les membres des commissions. *
 
 …*
 
-Art. 114
-
-Gages mobiliers
+Art. 114 Gages mobiliers
 1 Engagement du bétail
 1
 Le préposé à l'office des poursuites et faillites de chaque région administrative tiendra registre des engagements de bétail. *
-Art. 115 * 2 Profession de prêteur sur gages
+Art. 115 *
+2 Profession de prêteur sur gages
 1
 Le métier de prêteur sur gages est régi par la loi sur l'industrie.
-Art. 116
-3 Lettres de gage
+Art. 116 3 Lettres de gage
 1
 Un décret du Grand Conseil désignera les établissements de crédit foncier
 admis à émettre des lettres de gage et déterminera les conditions qu'ils devront
 remplir pour être autorisés à le faire ainsi que celles de l'émission desdits titres,
 sauf la future législation fédérale sur la matière.
-Art. 117–120 *
-
-…
+Art. 117–120 * …
 
 211.1
 
 24
 
-Art. 121
-
-Registre foncier
+Art. 121 Registre foncier
 1 Circonscription *
 1
 Chaque commune municipale forme une circonscription pour la tenue du registre foncier.
-Art. 121a * 1a Traitement électronique des données *
+Art. 121a *
+1a Traitement électronique des données *
 1
 La Direction de l’intérieur et de la justice peut, conformément aux prescriptions fédérales, ordonner le recours au traitement électronique des données
 pour la tenue du registre foncier. *
-Art. 121b * 1b Opérations électroniques
+Art. 121b *
+1b Opérations électroniques
 1
 Le Conseil-exécutif peut introduire par voie d’ordonnance les opérations électroniques avec les bureaux du registre foncier. Il édicte les dispositions d’exécution nécessaires.
-Art. 122 * Organisation des bureaux du registre foncier *
+Art. 122 *
+Organisation des bureaux du registre foncier *
 1
 Il y a un bureau du registre foncier dans chacune des cinq régions administratives.
 2
@@ -1289,16 +1213,17 @@ assumant, simultanément, une activité liée à la tenue du registre foncier, d
 se récuser non seulement dans les cas prévus à l’article 9, alinéa 1 LPJA mais
 aussi lorsque l’affaire sur laquelle il convient de statuer émane de l’étude de
 notaire dans laquelle elle exerce une activité notariale. Il en va de même pour
-la personne qui est employée dans une étude de notaire sans exercer la pro fession de notaire. *
-Art. 122a * …
+la personne qui est employée dans une étude de notaire sans exercer la profession de notaire. *
+Art. 122a *
+
+…
 
 25
 
 211.1
 
 Art. 123 *
-Art. 124
-2.4 Autorité de surveillance et protection juridique *
+Art. 124 2.4 Autorité de surveillance et protection juridique *
 1
 La Direction de l’intérieur et de la justice est l’autorité cantonale de surveillance des bureaux du registre foncier. Elle surveille leur conduite dans les
 domaines administratif, organisationnel et technique, et passe avec eux des
@@ -1310,14 +1235,11 @@ susceptibles de recours dans un délai de trente jours devant la Cour suprême. 
 3
 
 Le Conseil-exécutif règle la surveillance et le pilotage par voie d'ordonnance. *
-Art. 125
-3 Responsabilité *
+Art. 125 3 Responsabilité *
 1
 La responsabilité des agents des bureaux du registre foncier est régie par les
 dispositions de la loi sur le personnel. *
-Art. 126
-
-4 Inscription au registre foncier
+Art. 126 4 Inscription au registre foncier
 4.1 Immeubles du domaine public
 1
 Les immeubles du domaine public appartenant soit à l'Etat, soit aux communes, seront immatriculés au registre foncier.
@@ -1325,13 +1247,11 @@ Art. 127 *
 
 …
 
-Art. 128
-4.3 Réquisition des inscriptions par les notaires
+Art. 128 4.3 Réquisition des inscriptions par les notaires
 1
 Dans les trente jours de la réception des actes dressés par eux, les notaires
 en requerront d'office l'inscription au registre foncier.
 Art. 129 *
-
 5 Procédure d’épuration publique
 5.1 Décision ordonnant une épuration *
 1
@@ -1355,7 +1275,8 @@ l’épuration. *
 
 La décision de la Direction de l’intérieur et de la justice peut, dans les 30
 jours, faire l’objet d’un recours auprès du Conseil-exécutif. *
-Art. 130 * 5.2 Mise en œuvre de l’épuration *
+Art. 130 *
+5.2 Mise en œuvre de l’épuration *
 1
 L’épuration est mise en oeuvre par le bureau du registre foncier compétent.
 Elle doit être mentionnée sur les feuillets de tous les immeubles situés dans le
@@ -1370,7 +1291,8 @@ annotations et mentions qui subsistent et de celles qui doivent être radiées.
 Il peut, en particulier dans le cas de servitudes, établir à titre supplémentaire
 un plan sur la situation géographique des charges et des droits restants, qui
 devient un élément de ces charges ou de ces droits.
-Art. 131 * 5.3 Notification et procédure d’opposition *
+Art. 131 *
+5.3 Notification et procédure d’opposition *
 1
 Le bureau du registre foncier notifie par voie de décision les répertoires
 contenant les servitudes, annotations et mentions qui subsistent et celles qui
@@ -1386,7 +1308,7 @@ c
 cadre de l’épuration, un plan au sens de l’article 130, alinéa 3 a été établi
 ou modifié.
 2
-La décision peut, dans les 30 jours, faire l’objet d’une opposition écrite et mo tivée auprès du bureau du registre foncier. Celui-ci peut mener des pourparlers
+La décision peut, dans les 30 jours, faire l’objet d’une opposition écrite et motivée auprès du bureau du registre foncier. Celui-ci peut mener des pourparlers
 de conciliation.
 3
 
@@ -1398,7 +1320,8 @@ si les inscriptions au registre foncier ne subissent aucune modification.
 
 211.1
 
-Art. 131a * 5.4 Voies de droit
+Art. 131a *
+5.4 Voies de droit
 1
 La décision sur opposition rendue par le bureau du registre foncier peut, dans
 les 30 jours, faire l’objet d’un recours auprès de la Direction de l’intérieur et de
@@ -1406,7 +1329,8 @@ la justice. *
 2
 
 Les décisions sur recours rendues par la Direction de l’intérieur et de la justice peuvent, dans les 30 jours, être attaquées auprès de la Cour suprême. *
-Art. 131b * 5.5 Procédure
+Art. 131b *
+5.5 Procédure
 1
 Le canton assume les frais de la décision de la Direction de l’intérieur et de la
 justice ordonnant une épuration ainsi que les frais de la procédure d’épuration
@@ -1417,7 +1341,6 @@ Au surplus, les procédures devant le bureau du registre foncier et les autorit�
 
 2.6 Des obligations
 Art. 132 *
-
 Enchères
 1 Ventes aux enchères publiques *
 1
@@ -1437,12 +1360,10 @@ est empêché, il sera remplacé par une personne qualifiée comme crieur et dé
 Les ventes d'objets mobiliers, dont la valeur totale n'excède pas 5000 francs,
 peuvent être publiées suivant l'usage local; il suffit qu'elles aient lieu avec le
 concours d'un huissier ou d'un fonctionnaire communal.
-Art. 133
-2 Autres ventes aux enchères
+Art. 133 2 Autres ventes aux enchères
 1
 Les ventes aux enchères qui n'ont pas lieu dans les formes prescrites par l'article précédent sont régies par les dispositions relatives aux ventes ordinaires.
-Art. 134
-3 Abus
+Art. 134 3 Abus
 1
 Toutes ventes aux enchères seront clôturées ou suspendues avant l'heure de
 fermeture des auberges.
@@ -1453,7 +1374,7 @@ fermeture des auberges.
 
 2
 
-Il est interdit d'influencer ou de chercher à influencer les enchères en promet tant des boissons spiritueuses aux miseurs ou en leur en servant d'une façon
+Il est interdit d'influencer ou de chercher à influencer les enchères en promettant des boissons spiritueuses aux miseurs ou en leur en servant d'une façon
 abusive.
 3
 
@@ -1463,7 +1384,8 @@ Art. 135 *
 
 …
 
-Art. 136 * Consignation de loyers ou de fermages
+Art. 136 *
+Consignation de loyers ou de fermages
 1
 La consignation de loyers ou de fermages au sens des articles 259g et 288,
 1er alinéa CO s'effectue auprès de l’autorité régionale de conciliation du lieu où
@@ -1472,7 +1394,8 @@ Art. 137 *
 
 …
 
-Art. 137a * Evacuation d'un bien-fonds ordonnée par un tribunal (expulsion)
+Art. 137a *
+Evacuation d'un bien-fonds ordonnée par un tribunal (expulsion)
 1. Principes
 1
 En cas d'évacuation d'un bien-fonds (expulsion) ordonnée par un tribunal, la
@@ -1480,10 +1403,12 @@ compétence de l'exécution incombe au préfet ou à la préfète de l'arrondiss
 2
 
 Les données nécessaires à l'appréciation de la situation peuvent être demandées aux organes de police compétents.
-Art. 137b * 2. Inventaire
+Art. 137b *
+2. Inventaire
 1
 Le préfet ou la préfète dresse un inventaire des objets trouvés dans le bienfonds et organise leur évacuation, leur transport et leur entreposage.
-Art. 137c * 3. Entreposage, réalisation et élimination
+Art. 137c *
+3. Entreposage, réalisation et élimination
 1
 Les biens qui se trouvaient dans le bien-fonds au moment de l'expulsion sont
 entreposés durant trois mois au plus. Les objets manifestement sans valeur ou
@@ -1499,22 +1424,25 @@ Le préfet ou la préfète organise la réalisation ou l'élimination.
 
 211.1
 
-Art. 137d * 4. Frais et décompte
+Art. 137d *
+4. Frais et décompte
 1
 Les frais d'évacuation, de transport, d'entreposage, de réalisation ou d'élimination sont à la charge de la partie qui est expulsée. La partie qui demande
 l'expulsion doit avancer les frais d'évacuation et de transport.
 2
 
-Le préfet ou la préfète établit un décompte final par voie de décision qui pré cise en particulier les frais que la partie expulsée doit rembourser à la partie qui
+Le préfet ou la préfète établit un décompte final par voie de décision qui précise en particulier les frais que la partie expulsée doit rembourser à la partie qui
 a demandé l'expulsion.
-Art. 137e * 5. Voies de droit et procédure
+Art. 137e *
+5. Voies de droit et procédure
 1
 La décision du préfet ou de la préfète peut être attaquée devant la Cour suprême.
 2
 
 Les dispositions du code de procédure civile du 19 décembre 2008 (code de
-procédure civile, CPC)1) s'appliquent à la procédure.
-Art. 137f * 6. Délégation
+procédure civile, CPC)15) s'appliquent à la procédure.
+Art. 137f *
+6. Délégation
 1
 Le Conseil-exécutif fixe les modalités d'application par voie d'ordonnance, notamment
 a
@@ -1525,20 +1453,20 @@ le traitement de catégories d'objets particuliers,
 l'entreposage,
 la réalisation.
 
-Art. 137g * 7. Responsabilité
+Art. 137g *
+7. Responsabilité
 1
 Le canton est responsable des dommages résultant d'actes intentionnels ou
 commis par négligence grave.
 2
 
 Les prétentions récursoires sont régies par les articles 102 ss de la loi du 16
-septembre 2004 sur le personnel (LPers)2).
+septembre 2004 sur le personnel (LPers)16).
 Art. 138–138a *
 
 …
 
 Art. 139 *
-
 Registre du commerce
 1 Organisation, surveillance et protection juridique *
 1
@@ -1547,8 +1475,8 @@ Il y a un office du registre du commerce pour l’ensemble du canton. *
 
 Le préposé ou la préposée au registre du commerce doit avoir suivi une formation juridique complète ou avoir obtenu un titre universitaire ou un diplôme
 d’une haute école spécialisée dans le domaine de l’économie d’entreprise. *
-1)
-2)
+15)
+16)
 
 RS 272
 RSB 153.01
@@ -1584,25 +1512,22 @@ Art. 140 *
 
 …
 
-Art. 140a * 3 Publication de l'inscription d'un représentant d'indivision
+Art. 140a *
+3 Publication de l'inscription d'un représentant d'indivision
 1
 Les inscriptions portant sur les représentants d'indivision (art. 341, 3 e al. CCS)
 seront publiées une fois dans la feuille officielle cantonale. *
 
 3 Dispositions transitoires
 3.1 De la famille
-Art. 141–156 *
-
-…
-
-Art. 157
-Biens de famille
+Art. 141–156 * …
+Art. 157 Biens de famille
 1
-Les dispositions de la loi du 6 mai 1837 1) demeurent réservées pour les
+Les dispositions de la loi du 6 mai 183717) demeurent réservées pour les
 caisses et fondations de famille qui existent encore dans l'ancienne partie du
 canton.
 
-1)
+17)
 
 RSB 212.225.1
 
@@ -1611,17 +1536,12 @@ RSB 212.225.1
 211.1
 
 3.2 Des droits réels
-Art. 158–159 *
-
-…
-
-Art. 160
-
-Gages immobiliers
+Art. 158–159 * …
+Art. 160 Gages immobiliers
 1 Renouvellement des titres hypothécaires
 1.1 Lettre de rente
 1
-Pour remplacer les lettres de rente du droit bernois qui existeront dans l'an cienne partie du canton lors de l'entrée en vigueur du Code civil suisse, il sera
+Pour remplacer les lettres de rente du droit bernois qui existeront dans l'ancienne partie du canton lors de l'entrée en vigueur du Code civil suisse, il sera
 établi dans l'année qui suivra celle-ci, au choix du créancier, de nouvelles
 lettres de rente ou de nouvelles cédules hypothécaires conformes au nouveau
 droit.
@@ -1633,8 +1553,7 @@ du Code civil suisse, il sera pour l'excédent créé des cédules hypothécaire
 
 La case hypothécaire ne subira pas de changement.
 
-Art. 161
-1.2 Créances hypothécaires résultant d'une délégation de dette
+Art. 161 1.2 Créances hypothécaires résultant d'une délégation de dette
 1
 Il sera créé de même dans l'année qui suivra l'entrée en vigueur du Code civil
 suisse un nouveau titre de gage immobilier conforme aux prescriptions de ce
@@ -1644,8 +1563,7 @@ ne le sont devenues que par suite d'une délégation acceptée ou d'une assignat
 
 La case hypothécaire ne subira pas de changement.
 
-Art. 162
-1.3 Annotation au registre foncier
+Art. 162 1.3 Annotation au registre foncier
 1
 Dans les cas des deux articles précédents, il est interdit d'inscrire les anciens
 titres de gage au registre foncier fédéral.
@@ -1656,8 +1574,7 @@ Ces titres ne peuvent être garantis qu'au moyen d'une simple annotation (art.
 3
 
 Lorsqu'il fera l'annotation, le conservateur ou la conservatrice du registre foncier rendra d'office et par une missive spéciale les intéressés attentifs aux prescriptions qui précèdent. *
-Art. 163
-1.4 Hypothèques réservées
+Art. 163 1.4 Hypothèques réservées
 1
 Dans les cas d'hypothèque réservée, les intéressés peuvent aussi demander,
 moyennant convention écrite, que les anciens titres de gage soient remplacés
@@ -1667,8 +1584,7 @@ par des cédules hypothécaires du nouveau droit, avec maintien de la case hypot
 
 32
 
-Art. 164
-1.5 Emoluments
+Art. 164 1.5 Emoluments
 1
 Il ne sera pas perçu d'émoluments pour l'inscription et la confection des nouveaux titres prévus dans les articles 160 et 161 ci-dessus.
 2
@@ -1680,10 +1596,8 @@ l'inscription et la confection des nouveaux titres prévus dans l'article 163; c
 
 Les frais de la réquisition d'inscription seront supportés conjointement par les
 intéressés.
-Art. 165
-
-2 Assimilation des droits de gage immobilier de l'ancien droit à
-ceux du nouveau droit
+Art. 165 2 Assimilation des droits de gage immobilier de l'ancien droit à ceux
+du nouveau droit
 1
 Dès l'introduction du registre foncier fédéral seront assimilés
 1.
@@ -1703,20 +1617,16 @@ nouvelle partie du canton, les privilèges prévus par l'article 2103, chiffres
 1, 3 et 4 du Code civil français, en faveur du vendeur, des cohéritiers et
 des architectes, entrepreneurs, maçons et autres ouvriers.
 
-Art. 166
-
-3 Droit de profiter de la case libre en cas de paiement par amortissements
+Art. 166 3 Droit de profiter de la case libre en cas de paiement par amortissements
 1
 Si, d'après le titre hypothécaire de l'ancien droit, la dette est payable par
 amortissements annuels, les créanciers postérieurs en rang ont le droit d'avancer dans la case libre; le créancier ou le débiteur pourront faire annoter ce droit
 au registre foncier conformément à l'article 814 du Code civil suisse.
-Art. 167
-
-Registre foncier fédéral
+Art. 167 Registre foncier fédéral
 1 Introduction
 1
-Le registre foncier fédéral sera introduit sur la base du cadastre des communes et des feuillets du registre foncier cantonal (loi du 27 juin 1909 1)). *
-1)
+Le registre foncier fédéral sera introduit sur la base du cadastre des communes et des feuillets du registre foncier cantonal (loi du 27 juin 190918)). *
+18)
 
 Abrogée, actuellement L du 11. 6. 2009 sur l'organisation des autorités judiciaires et du Ministère public (LOJM); RSB 161.1
 
@@ -1731,10 +1641,7 @@ Il peut l'être simultanément pour tout le canton ou successivement par distric
 
 La Direction de l’intérieur et de la justice fixe l'époque de cette introduction. *
 
-Art. 168
-
-2 Effets du registre foncier attachés aux formes de publicité de la
-législation cantonale
+Art. 168 2 Effets du registre foncier attachés aux formes de publicité de la législation cantonale
 1
 Jusqu'à son introduction, les effets du registre foncier fédéral concernant la
 formation, la transmission, la modification et l'extinction des droits réels seront
@@ -1753,8 +1660,7 @@ qui sera fixé par le Conseil-exécutif.
 
 Ce délai expiré, le conseil municipal requerra d'office l'inscription, aux frais du
 propriétaire.
-Art. 169
-3 Droits réels inadmissibles
+Art. 169 3 Droits réels inadmissibles
 1
 Les droits réels qui ne peuvent plus être constitués à teneur du Code civil
 suisse, doivent être transformés, sur la demande des intéressés, en droits
@@ -1764,8 +1670,7 @@ Art. 170 *
 
 …
 
-Art. 171
-5 Dispositions complémentaires *
+Art. 171 5 Dispositions complémentaires *
 1
 Les articles 129 à 131b s’appliquent également à l’épuration des registres
 fonciers cantonaux et à l’introduction du registre foncier fédéral. Le Conseilexécutif édicte d’autres dispositions par voie d’ordonnance. *
@@ -1783,30 +1688,21 @@ bien dont le rang est incertain.
 34
 
 3.3 Dispositions diverses
-Art. 172
-Le Code civil suisse applicable comme droit complémentaire
+Art. 172 Le Code civil suisse applicable comme droit complémentaire
 1
 Le Code civil suisse et la loi fédérale du 30 mars 1911 qui le complète (livre
 cinquième: CO) ont force légale comme droit complémentaire pour les matières réservées à la législation cantonale.
-Art. 173
-Droit intracantonal
+Art. 173 Droit intracantonal
 1
-La loi fédérale du 25 juin 1891 sur la condition de droit civil des citoyens établis ou en séjour1) est applicable par analogie aux ressortissants d'une partie
-du canton qui sont domiciliés dans l'autre (art. 61 1er al.2) du Titre final CCS).
-Art. 174
-
-3)
-
-Art. 175
-
-4)
-
+La loi fédérale du 25 juin 1891 sur la condition de droit civil des citoyens établis ou en séjour19) est applicable par analogie aux ressortissants d'une partie
+du canton qui sont domiciliés dans l'autre (art. 61 1er al.20) du Titre final CCS).
+Art. 174 21)
+Art. 175 22)
 Art. 176 *
 
 …
 
-Art. 177
-Abrogation du droit civil cantonal
+Art. 177 Abrogation du droit civil cantonal
 1
 Les dispositions de droit civil de la législation cantonale seront abrogées dès
 l'entrée en vigueur de la présente loi, en tant qu'elles ne sont pas contenues ou
@@ -1819,8 +1715,7 @@ Il en sera de même des dispositions de droit civil en vigueur dans le Jura bern
 
 Seront notamment abrogés les actes législatifs mentionnés dans le second
 appendice de la présente loi.
-Art. 178
-Entrée en vigueur de la loi
+Art. 178 Entrée en vigueur de la loi
 1
 La présente loi entrera en vigueur le 1er janvier 1912.
 2
@@ -1829,15 +1724,15 @@ Les dispositions de ses articles 2, 3, 9 et 14 relatives au droit des obligation
 n'auront force légale que lorsque la loi fédérale du 30 mars 1911 complétant le
 Code civil suisse (livre cinquième: CO) entrera en vigueur.
 
-1)
-2)
-3)
-4)
+19)
 
 RS 211.435.1
 Actuellement article 59, 1er alinéa
+21)
 Obsolet
+22)
 Obsolet
+20)
 
 35
 
@@ -1845,14 +1740,14 @@ Obsolet
 
 3
 
-Celles de ses articles 75, 2 e alinéa, 82 à 86, 141, 142, 143, 170 et 171 entreront en vigueur dès qu'elle aura été acceptée par le peuple.
+Celles de ses articles 75, 2e alinéa, 82 à 86, 141, 142, 143, 170 et 171 entreront en vigueur dès qu'elle aura été acceptée par le peuple.
 4
 
 Pourront être édictés et mis en vigueur dès le même moment les décrets et
 ordonnances prévus par ses articles 18, 21, 30, 65, 70, 82, 104, 113, 122, 123,
 130, 131, 171, 175 et 176.
 
-A1 Appendices I et II1)
+A1 Appendices I et II23)
 Berne, 21 mars 1911
 
 Au nom du Grand Conseil,
@@ -1861,7 +1756,7 @@ le chancelier: Kistler
 
 Approuvée par le Conseil fédéral le 4 août 1911.
 
-1)
+23)
 
 Les appendices I (Aperçu des dispositions principales du droit public cantonal se rapportant au
 droit civil) et II (Dispositions de droit civil abrogées) n'ont pas été repris; ils se trouvent dans le
@@ -2051,8 +1946,8 @@ modifié
 
 GS II/457 | BL II/
 391
-GS V/441 | BL V/
-421
+GS V/441 | BL
+V/421
 1944 d 153 | f 141
 1952 d 30 | f 33
 1961 d 210 | f 235
@@ -2261,8 +2156,8 @@ modifié
 titre modifié
 abrogé
 modifié
-titre modifié
 modifié
+titre modifié
 modifié
 introduit
 modifié
@@ -2479,8 +2374,8 @@ modifié
 modifié
 introduit
 modifié
-modifié
 titre modifié
+modifié
 introduit
 introduit
 introduit
@@ -3212,8 +3107,8 @@ modifié
 modifié
 introduit
 introduit
-titre modifié
 modifié
+titre modifié
 modifié
 titre modifié
 introduit
@@ -3908,8 +3803,8 @@ titre modifié
 modifié
 abrogé
 abrogé
-titre modifié
 modifié
+titre modifié
 introduit
 introduit
 introduit
@@ -4136,8 +4031,8 @@ titre modifié
 modifié
 titre modifié
 modifié
-titre modifié
 modifié
+titre modifié
 abrogé
 titre modifié
 modifié
@@ -4483,6 +4378,11 @@ Décision
 09.03.2021
 09.03.2021
 08.12.2021
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
 
 211.1
 Entrée en vigueur
@@ -4525,6 +4425,11 @@ Entrée en vigueur
 01.01.2022
 01.01.2022
 01.01.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
 
 Elément
 
@@ -4571,6 +4476,11 @@ Art. 109d al. 1
 Art. 109d al. 1, a
 Art. 109d al. 2
 Art. 13 al. 1
+Art. 10 al. 1
+Art. 10 al. 2
+Art. 10 al. 2a
+Art. 10 al. 3
+Art. 17 al. 4
 
 titre modifié
 modifié
@@ -4609,6 +4519,11 @@ modifié
 abrogé
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+introduit
 modifié
 modifié
 
@@ -4651,10 +4566,55 @@ modifié
 21-121
 21-121
 22-062
+23-019
+23-019
+23-019
+23-019
+23-019
 
 211.1
+Décision
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
 
 48
+Entrée en vigueur
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 20a al. 3
+Art. 64 al. 2
+Art. 74a al. 1
+Art. 124 al. 2
+Art. 131a al. 2
+
+modifié
+modifié
+modifié
+modifié
+modifié
+
+23-019
+23-019
+23-019
+23-019
+23-019
+
+49
+
+211.1
 
 Tableau des modifications par disposition
 Elément
@@ -4867,17 +4827,17 @@ modifié
 99-60
 14-70
 06-40
-GS V/441 | BL V/
-421
+GS V/441 | BL
+V/421
 1978 d 47 | f 47
 1990 d 38 | f 40
 1990 d 79 | f 84
 95-64
 95-109
 
-49
-
 211.1
+
+50
 
 Elément
 
@@ -4899,10 +4859,14 @@ Art. 9 al. 1
 Art. 10
 Art. 10 al. 1
 Art. 10 al. 1
+Art. 10 al. 1
 Art. 10 al. 2
 Art. 10 al. 2
 Art. 10 al. 2
 Art. 10 al. 2
+Art. 10 al. 2
+Art. 10 al. 2a
+Art. 10 al. 3
 Art. 10 al. 3
 Art. 10 al. 3
 Art. 10 al. 3
@@ -4923,10 +4887,6 @@ Art. 14 al. 1
 Art. 16a
 Art. 16a al. 1
 Art. 16a al. 2
-Art. 17
-Art. 17
-Art. 17
-Art. 17 al. 2
 
 28.03.2006
 01.02.2012
@@ -4944,13 +4904,17 @@ Art. 17 al. 2
 22.11.1989
 22.11.1989
 14.03.1995
+13.09.2022
 22.11.1989
 14.03.1995
 10.04.2008
 11.06.2009
+13.09.2022
+13.09.2022
 22.11.1989
 10.04.2008
 11.06.2009
+13.09.2022
 22.11.1989
 08.02.1978
 22.11.2005
@@ -4968,10 +4932,6 @@ Art. 17 al. 2
 14.03.1995
 28.03.2006
 28.03.2006
-22.11.1989
-26.11.1998
-10.04.2008
-02.09.2020
 
 Entrée en vigueur
 01.01.2010
@@ -4990,13 +4950,17 @@ Entrée en vigueur
 01.01.1991
 01.01.1991
 01.01.1997
+01.04.2023
 01.01.1991
 01.01.1997
 01.01.2009
 01.01.2011
+01.04.2023
+01.04.2023
 01.01.1991
 01.01.2009
 01.01.2011
+01.04.2023
 01.01.1991
 01.01.1979
 01.07.2006
@@ -5014,10 +4978,6 @@ Entrée en vigueur
 01.01.1997
 01.01.2010
 01.01.2010
-01.01.1991
-01.01.2000
-01.01.2009
-01.11.2020
 
 Modification
 
@@ -5040,11 +5000,15 @@ titre modifié
 modifié
 modifié
 modifié
-abrogé
-introduit
 modifié
 abrogé
 introduit
+modifié
+modifié
+introduit
+abrogé
+introduit
+modifié
 modifié
 abrogé
 titre modifié
@@ -5062,10 +5026,6 @@ modifié
 modifié
 introduit
 modifié
-modifié
-abrogé
-introduit
-titre modifié
 modifié
 
 08-134 | 09-90
@@ -5084,13 +5044,17 @@ modifié
 1990 d 38 | f 40
 1990 d 38 | f 40
 95-64
+23-019
 1990 d 38 | f 40
 95-64
 08-109
 09-148 | 10-44
+23-019
+23-019
 1990 d 38 | f 40
 08-109
 09-148 | 10-44
+23-019
 1990 d 38 | f 40
 1978 d 47 | f 47
 06-40
@@ -5108,20 +5072,21 @@ modifié
 95-64
 08-134 | 09-90
 08-134 | 09-90
-1990 d 38 | f 40
-99-60
-08-109
-20-088
+
+51
 
 211.1
-
-50
 
 Elément
 
 Décision
 
+Art. 17
+Art. 17
+Art. 17
+Art. 17 al. 2
 Art. 17 al. 3
+Art. 17 al. 4
 Art. 17 al. 4
 Art. 17 al. 4
 Art. 17 al. 4
@@ -5145,6 +5110,7 @@ Art. 20a al. 2, a
 Art. 20a al. 2, b
 Art. 20a al. 3
 Art. 20a al. 3
+Art. 20a al. 3
 Titre 2.3
 Titre 2.3
 Art. 20b
@@ -5159,17 +5125,16 @@ Art. 22
 Art. 23
 Art. 23a
 Art. 23a
-Art. 23a
-Art. 23a
-Art. 23a
-Art. 24
-Art. 25
-Art. 25
 
+22.11.1989
+26.11.1998
+10.04.2008
+02.09.2020
 02.09.2020
 10.04.2008
 11.06.2009
 02.09.2020
+13.09.2022
 26.11.1998
 26.11.1998
 28.11.2006
@@ -5190,6 +5155,7 @@ Art. 25
 02.09.2020
 11.06.2001
 11.06.2009
+13.09.2022
 22.11.1989
 10.04.2008
 10.04.2008
@@ -5204,18 +5170,17 @@ Art. 25
 01.02.2012
 08.02.1978
 22.11.1989
-14.03.1995
-11.06.2009
-01.02.2012
-01.02.2012
-09.09.1997
-11.06.2009
 
 Entrée en vigueur
+01.01.1991
+01.01.2000
+01.01.2009
+01.11.2020
 01.11.2020
 01.01.2009
 01.01.2011
 01.11.2020
+01.04.2023
 01.01.2000
 01.01.2000
 01.07.2007
@@ -5236,6 +5201,7 @@ Entrée en vigueur
 01.11.2020
 01.01.2002
 01.01.2011
+01.04.2023
 01.01.1991
 01.01.2009
 01.01.2009
@@ -5250,19 +5216,18 @@ Entrée en vigueur
 01.01.2013
 01.01.1979
 01.01.1991
-01.01.1997
-01.01.2011
-01.01.2013
-01.01.2013
-01.07.1998
-01.01.2011
 
 Modification
 
 Référence ROB
 
+abrogé
+introduit
+titre modifié
+modifié
 modifié
 introduit
+modifié
 modifié
 modifié
 modifié
@@ -5287,29 +5252,29 @@ modifié
 modifié
 modifié
 modifié
-introduit
-modifié
-modifié
-modifié
 modifié
 introduit
+modifié
+modifié
+modifié
+modifié
+introduit
 abrogé
 modifié
 abrogé
 abrogé
 introduit
-modifié
-modifié
-modifié
-abrogé
-abrogé
-modifié
 modifié
 
+1990 d 38 | f 40
+99-60
+08-109
+20-088
 20-088
 08-109
 09-148 | 10-44
 20-088
+23-019
 99-60
 99-60
 07-50
@@ -5330,6 +5295,7 @@ modifié
 20-088
 01-84
 09-148 | 10-44
+23-019
 1990 d 38 | f 40
 08-109
 08-109
@@ -5344,21 +5310,21 @@ modifié
 12-47
 1978 d 47 | f 47
 1990 d 38 | f 40
-95-64
-09-148 | 10-44
-12-47
-12-47
-98-12
-09-148 | 10-44
-
-51
 
 211.1
+
+52
 
 Elément
 
 Décision
 
+Art. 23a
+Art. 23a
+Art. 23a
+Art. 24
+Art. 25
+Art. 25
 Art. 25
 Art. 26
 Art. 26
@@ -5397,13 +5363,13 @@ Art. 26c al. 2
 Art. 26d
 Art. 26d
 Art. 26d
-Art. 26d
-Art. 26d
-Art. 26e
-Art. 26e
-Art. 26e
-Art. 26e
 
+14.03.1995
+11.06.2009
+01.02.2012
+01.02.2012
+09.09.1997
+11.06.2009
 01.02.2012
 03.12.1961
 22.11.1989
@@ -5442,14 +5408,14 @@ Art. 26e
 22.11.1989
 14.03.1995
 29.10.2008
-11.06.2009
-01.02.2012
-14.03.1995
-11.06.2009
-01.02.2012
-03.12.2020
 
 Entrée en vigueur
+01.01.1997
+01.01.2011
+01.01.2013
+01.01.2013
+01.07.1998
+01.01.2011
 01.01.2013
 01.07.1962
 01.01.1991
@@ -5488,17 +5454,17 @@ Entrée en vigueur
 01.01.1991
 01.01.1997
 01.01.2009
-01.01.2011
-01.01.2013
-01.01.1997
-01.01.2011
-01.01.2013
-01.01.2022
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
+abrogé
+abrogé
+modifié
+modifié
 abrogé
 modifié
 modifié
@@ -5513,8 +5479,8 @@ introduit
 modifié
 modifié
 introduit
-titre modifié
 modifié
+titre modifié
 abrogé
 modifié
 modifié
@@ -5537,13 +5503,13 @@ modifié
 introduit
 modifié
 modifié
-modifié
-abrogé
-introduit
-modifié
-titre modifié
-titre modifié
 
+95-64
+09-148 | 10-44
+12-47
+12-47
+98-12
+09-148 | 10-44
 12-47
 1961 d 293 | f 331
 1990 d 38 | f 40
@@ -5582,21 +5548,21 @@ titre modifié
 1990 d 38 | f 40
 95-64
 08-123
-09-148 | 10-44
-12-47
-95-64
-09-148 | 10-44
-12-47
-21-066
+
+53
 
 211.1
-
-52
 
 Elément
 
 Décision
 
+Art. 26d
+Art. 26d
+Art. 26e
+Art. 26e
+Art. 26e
+Art. 26e
 Art. 26e al. 1
 Art. 26e al. 1
 Art. 26e al. 2
@@ -5635,13 +5601,13 @@ Art. 36
 Art. 36
 Art. 37
 Art. 37
-Art. 37
-Art. 37
-Art. 38
-Art. 38
-Art. 39
-Art. 39
 
+11.06.2009
+01.02.2012
+14.03.1995
+11.06.2009
+01.02.2012
+03.12.2020
 01.02.2012
 02.09.2020
 01.02.2012
@@ -5680,14 +5646,14 @@ Art. 39
 01.02.2012
 22.10.1961
 22.11.1989
-14.03.1995
-01.02.2012
-14.03.1995
-01.02.2012
-28.03.2006
-01.02.2012
 
 Entrée en vigueur
+01.01.2011
+01.01.2013
+01.01.1997
+01.01.2011
+01.01.2013
+01.01.2022
 01.01.2013
 01.11.2020
 01.01.2013
@@ -5726,17 +5692,17 @@ Entrée en vigueur
 01.01.2013
 01.01.1962
 01.01.1991
-01.01.1997
-01.01.2013
-01.01.1997
-01.01.2013
-01.01.2010
-01.01.2013
 
 Modification
 
 Référence ROB
 
+modifié
+abrogé
+introduit
+modifié
+titre modifié
+titre modifié
 modifié
 modifié
 modifié
@@ -5775,13 +5741,13 @@ modifié
 abrogé
 modifié
 modifié
-modifié
-abrogé
-modifié
-abrogé
-modifié
-abrogé
 
+09-148 | 10-44
+12-47
+95-64
+09-148 | 10-44
+12-47
+21-066
 12-47
 20-088
 12-47
@@ -5820,21 +5786,21 @@ abrogé
 12-47
 1961 d 210 | f 235
 1990 d 38 | f 40
-95-64
-12-47
-95-64
-12-47
-08-134 | 09-90
-12-47
-
-53
 
 211.1
+
+54
 
 Elément
 
 Décision
 
+Art. 37
+Art. 37
+Art. 38
+Art. 38
+Art. 39
+Art. 39
 Art. 40
 Art. 40a
 Art. 40a
@@ -5873,13 +5839,13 @@ Art. 53
 Art. 53a
 Art. 53a
 Art. 53a
-Art. 53a
-Art. 53b
-Art. 53b
-Art. 54
-Art. 55
-Art. 55
 
+14.03.1995
+01.02.2012
+14.03.1995
+01.02.2012
+28.03.2006
+01.02.2012
 01.02.2012
 14.03.1995
 19.02.2004
@@ -5918,14 +5884,14 @@ Art. 55
 22.11.1989
 14.03.1995
 19.02.2004
-01.02.2012
-19.02.2004
-01.02.2012
-22.11.1989
-22.11.1989
-11.06.2009
 
 Entrée en vigueur
+01.01.1997
+01.01.2013
+01.01.1997
+01.01.2013
+01.01.2010
+01.01.2013
 01.01.2013
 01.01.1997
 01.01.2005
@@ -5964,17 +5930,17 @@ Entrée en vigueur
 01.01.1991
 01.01.1997
 01.01.2005
-01.01.2013
-01.01.2005
-01.01.2013
-01.01.1991
-01.01.1991
-01.01.2011
 
 Modification
 
 Référence ROB
 
+modifié
+abrogé
+modifié
+abrogé
+modifié
+abrogé
 abrogé
 introduit
 modifié
@@ -6013,13 +5979,13 @@ abrogé
 introduit
 titre modifié
 modifié
-abrogé
-introduit
-abrogé
-titre modifié
-titre modifié
-abrogé
 
+95-64
+12-47
+95-64
+12-47
+08-134 | 09-90
+12-47
 12-47
 95-64
 04-70
@@ -6058,21 +6024,21 @@ abrogé
 1990 d 79 | f 84
 95-64
 04-70
-12-47
-04-70
-12-47
-1990 d 38 | f 40
-1990 d 38 | f 40
-09-148 | 10-44
+
+55
 
 211.1
-
-54
 
 Elément
 
 Décision
 
+Art. 53a
+Art. 53b
+Art. 53b
+Art. 54
+Art. 55
+Art. 55
 Art. 56
 Art. 57 al. 1
 Art. 58
@@ -6082,6 +6048,7 @@ Art. 61 al. 1
 Art. 61 al. 2
 Art. 62 al. 2
 Art. 63 al. 1
+Art. 64 al. 2
 Art. 65 al. 2
 Art. 70
 Art. 70
@@ -6093,6 +6060,7 @@ Art. 73a
 Art. 73b
 Art. 74
 Art. 74a
+Art. 74a al. 1
 Art. 74a al. 1
 Art. 76
 Art. 77 al. 1
@@ -6109,15 +6077,13 @@ Art. 79f
 Art. 79g
 Art. 79h
 Art. 79i
-Art. 79k
-Art. 79l
-Art. 79m
-Art. 79n
-Art. 79o
-Art. 83
-Art. 83
-Art. 83
 
+01.02.2012
+19.02.2004
+01.02.2012
+22.11.1989
+22.11.1989
+11.06.2009
 22.11.1989
 20.05.1973
 16.06.2011
@@ -6127,6 +6093,7 @@ Art. 83
 21.05.2000
 22.11.2005
 28.03.2006
+13.09.2022
 21.05.2000
 24.03.1994
 21.05.2000
@@ -6139,6 +6106,7 @@ Art. 83
 21.06.1995
 10.04.2008
 11.06.2009
+13.09.2022
 21.06.1995
 07.06.1970
 07.06.1970
@@ -6154,16 +6122,14 @@ Art. 83
 07.06.1970
 07.06.1970
 07.06.1970
-07.06.1970
-07.06.1970
-07.06.1970
-07.06.1970
-07.06.1970
-23.06.1993
-11.06.2009
-16.06.2011
 
 Entrée en vigueur
+01.01.2013
+01.01.2005
+01.01.2013
+01.01.1991
+01.01.1991
+01.01.2011
 01.01.1991
 01.01.1974
 01.01.2012
@@ -6173,6 +6139,7 @@ Entrée en vigueur
 01.01.2001
 01.07.2006
 01.01.2010
+01.04.2023
 01.01.2001
 01.01.1995
 01.01.2001
@@ -6185,6 +6152,7 @@ Entrée en vigueur
 01.01.1996
 01.01.2009
 01.01.2011
+01.04.2023
 01.01.1996
 01.01.1971
 01.01.1971
@@ -6200,26 +6168,25 @@ Entrée en vigueur
 01.01.1971
 01.01.1971
 01.01.1971
-01.01.1971
-01.01.1971
-01.01.1971
-01.01.1971
-01.01.1971
-01.01.1994
-01.01.2010
-01.01.2012
 
 Modification
 
 Référence ROB
 
 abrogé
+introduit
+abrogé
+titre modifié
+titre modifié
+abrogé
+abrogé
 modifié
 modifié
 introduit
 modifié
 modifié
 introduit
+modifié
 modifié
 modifié
 modifié
@@ -6233,6 +6200,7 @@ introduit
 introduit
 modifié
 introduit
+modifié
 modifié
 titre modifié
 modifié
@@ -6249,15 +6217,13 @@ introduit
 introduit
 introduit
 introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-modifié
-modifié
-titre modifié
 
+12-47
+04-70
+12-47
+1990 d 38 | f 40
+1990 d 38 | f 40
+09-148 | 10-44
 1990 d 38 | f 40
 1973 d 149 | f 170
 11-116
@@ -6267,6 +6233,7 @@ titre modifié
 00-124
 06-40
 08-134 | 09-90
+23-019
 00-124
 94-89
 00-124
@@ -6279,6 +6246,7 @@ titre modifié
 95-109
 08-109
 09-148 | 10-44
+23-019
 95-109
 1970 d 207 | f 218
 1970 d 207 | f 218
@@ -6294,23 +6262,23 @@ titre modifié
 1970 d 163 | f 168
 1970 d 163 | f 168
 1970 d 163 | f 168
-1970 d 163 | f 168
-1970 d 163 | f 168
-1970 d 163 | f 168
-1970 d 163 | f 168
-1970 d 163 | f 168
-1993 d 425 | f 445
-09-148 | 10-5
-11-116
-
-55
 
 211.1
+
+56
 
 Elément
 
 Décision
 
+Art. 79k
+Art. 79l
+Art. 79m
+Art. 79n
+Art. 79o
+Art. 83
+Art. 83
+Art. 83
 Art. 83
 Art. 83 al. 1
 Art. 84
@@ -6347,15 +6315,15 @@ Art. 109
 Art. 109 al. 1, g
 Art. 109 al. 1, h
 Art. 109a
-Art. 109a al. 1, d1
-Art. 109b
-Art. 109b al. 1, b
-Art. 109c
-Art. 109d
-Art. 109d al. 1
-Art. 109d al. 1, a
-Art. 109d al. 2
 
+07.06.1970
+07.06.1970
+07.06.1970
+07.06.1970
+07.06.1970
+23.06.1993
+11.06.2009
+16.06.2011
 16.06.2011
 02.09.2020
 16.06.2011
@@ -6392,16 +6360,16 @@ Art. 109d al. 2
 22.03.2017
 22.03.2017
 16.06.2011
-09.06.2016
-16.06.2011
-09.03.2021
-16.06.2011
-16.06.2011
-09.03.2021
-09.03.2021
-09.03.2021
 
 Entrée en vigueur
+01.01.1971
+01.01.1971
+01.01.1971
+01.01.1971
+01.01.1971
+01.01.1994
+01.01.2010
+01.01.2012
 01.01.2012
 01.11.2020
 01.01.2012
@@ -6438,20 +6406,20 @@ Entrée en vigueur
 01.01.2018
 01.01.2018
 01.01.2012
-01.04.2017
-01.01.2012
-01.01.2022
-01.01.2012
-01.01.2012
-01.01.2022
-01.01.2022
-01.01.2022
 
 Modification
 
 Référence ROB
 
+introduit
+introduit
+introduit
+introduit
+introduit
 modifié
+modifié
+modifié
+titre modifié
 modifié
 abrogé
 abrogé
@@ -6487,15 +6455,15 @@ modifié
 modifié
 introduit
 introduit
-introduit
-introduit
-abrogé
-introduit
-introduit
-modifié
-modifié
-modifié
 
+1970 d 163 | f 168
+1970 d 163 | f 168
+1970 d 163 | f 168
+1970 d 163 | f 168
+1970 d 163 | f 168
+1993 d 425 | f 445
+09-148 | 10-5
+11-116
 11-116
 20-088
 11-116
@@ -6532,23 +6500,23 @@ modifié
 17-049
 17-049
 11-116
-17-008
-11-116
-21-121
-11-116
-11-116
-21-121
-21-121
-21-121
+
+57
 
 211.1
-
-56
 
 Elément
 
 Décision
 
+Art. 109a al. 1, d1
+Art. 109b
+Art. 109b al. 1, b
+Art. 109c
+Art. 109d
+Art. 109d al. 1
+Art. 109d al. 1, a
+Art. 109d al. 2
 Art. 109e
 Art. 110
 Art. 110 al. 1
@@ -6585,15 +6553,15 @@ Art. 122 al. 2
 Art. 122 al. 3
 Art. 122 al. 4
 Art. 122 al. 5
-Art. 122 al. 5
-Art. 122 al. 6
-Art. 122a
-Art. 122a
-Art. 123
-Art. 123
-Art. 123
-Art. 124
 
+09.06.2016
+16.06.2011
+09.03.2021
+16.06.2011
+16.06.2011
+09.03.2021
+09.03.2021
+09.03.2021
 16.06.2011
 16.06.2011
 21.06.1995
@@ -6630,16 +6598,16 @@ Art. 124
 02.09.2020
 02.09.2020
 11.06.2009
-12.03.2020
-12.03.2020
-14.03.1995
-28.03.2006
-14.03.1995
-20.11.2002
-28.03.2006
-14.03.1995
 
 Entrée en vigueur
+01.04.2017
+01.01.2012
+01.01.2022
+01.01.2012
+01.01.2012
+01.01.2022
+01.01.2022
+01.01.2022
 01.01.2012
 01.01.2012
 01.01.1996
@@ -6676,20 +6644,20 @@ Entrée en vigueur
 01.11.2020
 01.11.2020
 01.01.2010
-01.06.2021
-01.06.2021
-01.01.1997
-01.01.2010
-01.01.1997
-01.08.2003
-01.01.2010
-01.01.1997
 
 Modification
 
 Référence ROB
 
 introduit
+introduit
+abrogé
+introduit
+introduit
+modifié
+modifié
+modifié
+introduit
 titre modifié
 modifié
 modifié
@@ -6725,15 +6693,15 @@ modifié
 modifié
 modifié
 modifié
-modifié
-introduit
-introduit
-abrogé
-modifié
-modifié
-abrogé
-titre modifié
 
+17-008
+11-116
+21-121
+11-116
+11-116
+21-121
+21-121
+21-121
 11-116
 11-116
 95-109
@@ -6770,29 +6738,30 @@ titre modifié
 20-088
 20-088
 09-148 | 10-5
-21-038
-21-038
-95-64
-08-134 | 09-90
-95-64
-03-44
-08-134 | 09-90
-95-64
-
-57
 
 211.1
+
+58
 
 Elément
 
 Décision
 
+Art. 122 al. 5
+Art. 122 al. 6
+Art. 122a
+Art. 122a
+Art. 123
+Art. 123
+Art. 123
+Art. 124
 Art. 124
 Art. 124 al. 1
 Art. 124 al. 1
 Art. 124 al. 1
 Art. 124 al. 1
 Art. 124 al. 1
+Art. 124 al. 2
 Art. 124 al. 2
 Art. 124 al. 2
 Art. 124 al. 2
@@ -6822,16 +6791,15 @@ Art. 131
 Art. 131
 Art. 131
 Art. 131a
-Art. 131a al. 1
-Art. 131a al. 2
-Art. 131b
-Art. 131b al. 1
-Art. 131b al. 2
-Art. 132
-Art. 132
-Art. 132 al. 2
-Art. 132 al. 3
 
+12.03.2020
+12.03.2020
+14.03.1995
+28.03.2006
+14.03.1995
+20.11.2002
+28.03.2006
+14.03.1995
 10.04.2008
 14.03.1995
 20.11.2002
@@ -6842,6 +6810,7 @@ Art. 132 al. 3
 10.04.2008
 11.06.2009
 02.09.2020
+13.09.2022
 07.06.1970
 14.03.1995
 11.06.2009
@@ -6867,17 +6836,16 @@ Art. 132 al. 3
 15.01.1996
 16.06.2011
 16.06.2011
-02.09.2020
-02.09.2020
-16.06.2011
-02.09.2020
-02.09.2020
-16.02.1977
-16.02.1977
-28.03.2006
-11.06.2009
 
 Entrée en vigueur
+01.06.2021
+01.06.2021
+01.01.1997
+01.01.2010
+01.01.1997
+01.08.2003
+01.01.2010
+01.01.1997
 01.01.2009
 01.01.1997
 01.08.2003
@@ -6888,6 +6856,7 @@ Entrée en vigueur
 01.01.2009
 01.01.2010
 01.11.2020
+01.04.2023
 01.01.1971
 01.01.1997
 01.01.2010
@@ -6913,20 +6882,19 @@ Entrée en vigueur
 01.01.1998
 01.01.2012
 01.01.2012
-01.11.2020
-01.11.2020
-01.01.2012
-01.11.2020
-01.11.2020
-01.07.1977
-01.07.1977
-01.01.2010
-01.01.2010
 
 Modification
 
 Référence ROB
 
+modifié
+introduit
+introduit
+abrogé
+modifié
+modifié
+abrogé
+titre modifié
 titre modifié
 modifié
 modifié
@@ -6937,6 +6905,7 @@ abrogé
 introduit
 modifié
 modifié
+modifié
 introduit
 abrogé
 introduit
@@ -6962,16 +6931,15 @@ modifié
 abrogé
 introduit
 introduit
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
-titre modifié
-modifié
-abrogé
 
+21-038
+21-038
+95-64
+08-134 | 09-90
+95-64
+03-44
+08-134 | 09-90
+95-64
 08-109
 95-64
 03-44
@@ -6982,6 +6950,7 @@ abrogé
 08-109
 09-148 | 10-5
 20-088
+23-019
 1970 d 207 | f 218
 95-64
 09-148 | 10-5
@@ -7007,24 +6976,25 @@ abrogé
 96-60
 11-116
 11-116
-20-088
-20-088
-11-116
-20-088
-20-088
-1977 d 42 | f 42
-1977 d 42 | f 42
-08-134 | 09-90
-09-148 | 10-5
+
+59
 
 211.1
-
-58
 
 Elément
 
 Décision
 
+Art. 131a al. 1
+Art. 131a al. 2
+Art. 131a al. 2
+Art. 131b
+Art. 131b al. 1
+Art. 131b al. 2
+Art. 132
+Art. 132
+Art. 132 al. 2
+Art. 132 al. 3
 Art. 135
 Art. 136
 Art. 136 al. 1
@@ -7059,17 +7029,17 @@ Art. 139 al. 3
 Art. 139 al. 3
 Art. 139 al. 3
 Art. 139 al. 3
-Art. 139 al. 4
-Art. 139 al. 4
-Art. 139 al. 4
-Art. 139 al. 4
-Art. 139 al. 4
-Art. 139 al. 4
-Art. 139 al. 4
-Art. 139 al. 5
-Art. 139 al. 5
-Art. 139 al. 5
 
+02.09.2020
+02.09.2020
+13.09.2022
+16.06.2011
+02.09.2020
+02.09.2020
+16.02.1977
+16.02.1977
+28.03.2006
+11.06.2009
 05.12.1986
 22.11.1989
 14.03.1995
@@ -7104,18 +7074,18 @@ Art. 139 al. 5
 28.03.2006
 21.09.2007
 02.09.2020
-10.11.1993
-14.03.1995
-20.11.2002
-28.03.2006
-21.09.2007
-11.06.2009
-02.09.2020
-22.11.1989
-14.03.1995
-10.04.2008
 
 Entrée en vigueur
+01.11.2020
+01.11.2020
+01.04.2023
+01.01.2012
+01.11.2020
+01.11.2020
+01.07.1977
+01.07.1977
+01.01.2010
+01.01.2010
 01.07.1987
 01.01.1991
 01.01.1997
@@ -7150,21 +7120,21 @@ Entrée en vigueur
 01.09.2007
 01.12.2007
 01.11.2020
-01.01.1994
-01.01.1997
-01.08.2003
-01.09.2007
-01.12.2007
-01.01.2010
-01.11.2020
-01.01.1991
-01.01.1997
-01.01.2009
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+titre modifié
+modifié
+modifié
+abrogé
 abrogé
 abrogé
 modifié
@@ -7199,17 +7169,17 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-abrogé
-introduit
 
+20-088
+20-088
+23-019
+11-116
+20-088
+20-088
+1977 d 42 | f 42
+1977 d 42 | f 42
+08-134 | 09-90
+09-148 | 10-5
 1987 d 6 | f 8
 1990 d 38 | f 40
 95-64
@@ -7244,25 +7214,25 @@ introduit
 08-134 | 07-73
 07-101
 20-088
-1993 d 696 | f 714
-95-64
-03-44
-08-134 | 07-73
-07-101
-09-148 | 10-5
-20-088
-1990 d 38 | f 40
-95-64
-08-109
-
-59
 
 211.1
+
+60
 
 Elément
 
 Décision
 
+Art. 139 al. 4
+Art. 139 al. 4
+Art. 139 al. 4
+Art. 139 al. 4
+Art. 139 al. 4
+Art. 139 al. 4
+Art. 139 al. 4
+Art. 139 al. 5
+Art. 139 al. 5
+Art. 139 al. 5
 Art. 139 al. 5
 Art. 139 al. 5
 Art. 139 al. 6
@@ -7297,12 +7267,17 @@ Art. 167 al. 3
 Art. 167 al. 3
 Art. 170
 Art. 170
-Art. 170
-Art. 171
-Art. 171 al. 1
-Art. 176
-Art. 177 al. 2
 
+10.11.1993
+14.03.1995
+20.11.2002
+28.03.2006
+21.09.2007
+11.06.2009
+02.09.2020
+22.11.1989
+14.03.1995
+10.04.2008
 11.06.2009
 16.06.2011
 11.06.2009
@@ -7337,13 +7312,18 @@ Art. 177 al. 2
 02.09.2020
 14.03.1995
 28.03.2006
-16.06.2011
-16.06.2011
-16.06.2011
-28.03.2006
-21.06.1978
 
 Entrée en vigueur
+01.01.1994
+01.01.1997
+01.08.2003
+01.09.2007
+01.12.2007
+01.01.2010
+01.11.2020
+01.01.1991
+01.01.1997
+01.01.2009
 01.01.2010
 01.01.2012
 01.01.2010
@@ -7378,16 +7358,21 @@ Entrée en vigueur
 01.11.2020
 01.01.1997
 01.01.2010
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2010
-01.01.1979
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+abrogé
+introduit
 abrogé
 introduit
 introduit
@@ -7421,13 +7406,18 @@ modifié
 modifié
 modifié
 modifié
-modifié
-abrogé
-titre modifié
-modifié
-abrogé
 modifié
 
+1993 d 696 | f 714
+95-64
+03-44
+08-134 | 07-73
+07-101
+09-148 | 10-5
+20-088
+1990 d 38 | f 40
+95-64
+08-109
 09-148 | 10-5
 11-116
 09-148 | 10-5
@@ -7462,6 +7452,44 @@ modifié
 20-088
 95-64
 08-134 | 09-90
+
+61
+
+211.1
+
+Elément
+
+Décision
+
+Art. 170
+Art. 171
+Art. 171 al. 1
+Art. 176
+Art. 177 al. 2
+
+16.06.2011
+16.06.2011
+16.06.2011
+28.03.2006
+21.06.1978
+
+Entrée en vigueur
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2010
+01.01.1979
+
+Modification
+
+Référence ROB
+
+abrogé
+titre modifié
+modifié
+abrogé
+modifié
+
 11-116
 11-116
 11-116
