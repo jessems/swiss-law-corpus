@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "850"
 title: "Gesetz über die Sozial- und die Jugendhilfe"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224357/de"
+version: "2023-04-01"
+source: "https://www.lexfind.ch/tolv/248878/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3444"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Gesetz
 über die Sozial- und die Jugendhilfe * (Sozialhilfegesetz,
 SHG)
-Vom 21. Juni 2001 (Stand 1. Januar 2023)
+Vom 21. Juni 2001 (Stand 1. April 2023)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 63 Abs. 1, § 103, § 105 und § 107 Abs. 2 der Kantonsverfassung
 vom 17. Mai 19841),
@@ -187,6 +187,78 @@ die Teuerung übernimmt er die Empfehlungen der Konferenz der kantonalen
 Sozialdirektorinnen und Sozialdirektoren (SODK). *
 2
 
+§ 6bis *
+Zuschüsse
+1
+Zum Zweck der Anreizsetzung erhalten unterstützte Personen folgende
+pauschale Zuschüsse:
+a.
+Einkommensfreibetrag für Erwerbstätige;
+b.
+Motivationszuschuss;
+c.
+Beschäftigungszuschuss;
+d.
+Gefälligkeitszuwendungen.
+2
+Einkommensfreibetrag für Erwerbstätige
+Eine unterstützte Person erhält einen abgestuften Einkommensfreibetrag, sofern sie einer Erwerbstätigkeit nachgeht.
+3
+Motivationszuschuss
+Eine unterstützte Person erhält den Motivationszuschuss, wenn sie:
+a.
+ein Förderungsprogramm, einen Sprachförderungskurs oder einen
+Grundkompetenzkurs besucht und während weniger als 2 Jahren ununterbrochen Sozialhilfe bezogen hat. Nach Ablauf der 2 Jahre kann die
+Gemeinde während 1 Jahr weiterhin Motivationszuschüsse gewähren.
+b.
+eine Berufsbildung absolviert.
+4
+Beschäftigungszuschuss
+
+5) SGS 850.11
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0143
+
+5
+
+850
+
+Besucht eine unterstützte Person ein Beschäftigungsprogramm, gewährt ihr
+die Gemeinde, bei einer ununterbrochenen Bezugsdauer von unter 2 Jahren,
+einen Beschäftigungszuschuss. Nach Ablauf der 2 Jahre kann die Gemeinde
+während 1 Jahr weiterhin einen Beschäftigungszuschuss gewähren.
+5
+Gefälligkeitszuwendungen
+Gefälligkeitszuwendungen von Dritten an unterstützte Personen bei der Teilnahme an einer Integrationsmassnahme gelten als Zuschüsse.
+6
+Das Nähere regelt der Regierungsrat.
+§ 6ter *
+Langzeitbezug
+1
+Nach einer ununterbrochenen Bezugsdauer von 2 Jahren erhält eine unterstützte Person eine pauschale Minderung des Grundbedarfs. Ausgenommen
+sind:
+a.
+Kinder unter 18 Jahren;
+b.
+Mütter mit Kindern unter 12 Monaten;
+c.
+Personen ab 55 Jahren, die während mindestens 20 Jahren in der
+Schweiz erwerbstätig waren und während dieser Zeit keine Sozialhilfe bezogen haben; Erziehung- und Betreuungsgutschriften werden der Erwerbstätigkeit angerechnet;
+d.
+erwerbstätige Personen;
+e.
+Personen in einer Ausbildung;
+f.
+Personen, die ein Förderungsprogramm, einen Sprachförderungskurs,
+einen Grundkompetenzkurs oder ein Beschäftigungsprogramm besuchen;
+g.
+Personen mit einer zu mindestens 70 % ärztlich attestierten Arbeitsunfähigkeit;
+h.
+andere Personen in begründeten Fällen.
+2
+Das Nähere regelt der Regierungsrat.
 § 6a *
 Besitz, Unterhalt und Betrieb eines Motorfahrzeugs
 1
@@ -200,6 +272,15 @@ Ein Motorfahrzeug, das durch Dritte dauerhaft zur Verfügung gestellt wird, gilt
 als sonstige Leistung Dritter. Wird es nicht aus medizinischen oder beruflichen
 Gründen benötigt, werden die Besitz-, Unterhalts- und Betriebskosten des
 Motorfahrzeugs von der materiellen Unterstützung in Abzug gebracht.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0143
+
+6
+
+850
+
 § 7
 Einkünfte und Vermögen
 1
@@ -208,18 +289,7 @@ oder zu veräussern.
 2
 Belehnt oder veräussert die bedürftige Person ihr Vermögen nicht im festgelegten Umfang, wird die Unterstützung entsprechend eingeschränkt.
 3
-Der Regierungsrat legt freie Einkünfte sowie freie Vermögensbeträge fest.
-
-5) SGS 850.11
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0143
-
-5
-
-850
-
+Der Regierungsrat legt die freien Vermögensbeträge fest. *
 § 7a *
 Gefestigtes Konkubinat
 1
@@ -260,20 +330,21 @@ Unterstützungen dürfen weder abgetreten, verpfändet, gepfändet, noch mit
 Steuer- oder anderen Forderungen der Gemeinwesen verrechnet werden.
 2
 Jede Abtretung oder Verpfändung ist nichtig.
-§ 11
-Pflichten der unterstützten Person
-1
-Die unterstützte Person ist verpflichtet, alle Massnahmen, die der Erreichung
-und Erhaltung ihrer Selbständigkeit dienen, aktiv zu nutzen und zu unterstützen.
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0143
 
-6
+7
 
 850
 
+§ 11
+Pflichten der unterstützten Person
+1
+Die unterstützte Person ist verpflichtet, alle Massnahmen, die der Erreichung
+und Erhaltung ihrer Selbständigkeit dienen, aktiv zu nutzen und zu unterstützen.
+2
 Die unterstützte Person ist insbesondere verpflichtet, bei der Abklärung des
 Anspruchs auf Unterstützungsleistungen mitzuwirken, mit den Behörden und
 Organen zusammenzuarbeiten sowie deren Auflagen und Weisungen zu befolgen. *
@@ -290,8 +361,6 @@ Verletzt die unterstützte Person schuldhaft ihre Pflichten, wird die Unterstüt
 Art. 12 der Bundesverfassung der Schweizerischen Eidgenossenschaft 6), herabgesetzt. *
 4
 Der Regierungsrat regelt die Einzelheiten. *
-2
-
 2.2 Rückerstattung
 § 12
 Rückerstattung aufgrund Leistungen Dritter
@@ -308,21 +377,23 @@ Die unterstützte Person ist verpflichtet, bezogene Unterstützungen zurückzuer
 2
 Die Rückerstattung erstreckt sich auf die materielle Unterstützung, welche die
 unterstützte Person für sich und für die mit ihr gemeinsam unterstützten Personen erhalten hat. *
-§ 13a * Rückerstattung aufgrund unrechtmässig bezogener Leistungen
-1
-Unrechtmässig bezogene Leistungen sind samt 5 % Zins zurückzuzahlen. In
-Fällen grosser Härte ist die Rückerstattungsforderung auf Gesuch hin ganz
-oder teilweise zu erlassen.
+
 6) SR 101
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0143
 
-7
+8
 
 850
 
+§ 13a * Rückerstattung aufgrund unrechtmässig bezogener Leistungen
+1
+Unrechtmässig bezogene Leistungen sind samt 5 % Zins zurückzuzahlen. In
+Fällen grosser Härte ist die Rückerstattungsforderung auf Gesuch hin ganz
+oder teilweise zu erlassen.
+2
 Bei einer laufenden Unterstützung kann die Sozialhilfebehörde die unrechtmässig bezogenen Leistungen bis maximal 30 % des Grundbedarfs in Abzug
 bringen.
 3
@@ -331,8 +402,6 @@ Grundes, spätestens jedoch 10 Jahre seit Ausrichtung der Leistung.
 4
 Rückerstattungsforderungen, die aufgrund einer strafbaren Handlung bestehen, verjähren nach Massgabe des Strafrechts, sofern dieses eine längere
 Verjährungsfrist vorsieht.
-2
-
 § 14
 Rückerstattungsschuld
 1
@@ -355,7 +424,7 @@ Die Kosten für die Integrationsmassnahmen, die Zuschüsse sowie die Anreizbeitr
 § 15
 Gewährung von Überbrückungshilfen
 1
-An Personen, die sich in einer finanziellen Notlage befinden, können rückzah lungspflichtige Überbrückungshilfen gewährt werden, sofern innerhalb 1 Jahres
+An Personen, die sich in einer finanziellen Notlage befinden, können rückzahlungspflichtige Überbrückungshilfen gewährt werden, sofern innerhalb 1 Jahres
 das Ende der Notlage sowie die Rückzahlung absehbar sind.
 2
 Erweist sich das Ende der Notlage und die Rückzahlung nicht als absehbar
@@ -365,7 +434,7 @@ wie angenommen, ist die Überbrückungshilfe in eine Unterstützung umzuwandeln.
 
 GS 34.0143
 
-8
+9
 
 850
 
@@ -417,7 +486,7 @@ GS 34.0143
 
 850
 
-9
+10
 
 Beschäftigungsprogramme dienen einer geordneten Alltagsbewältigung.
 Massnahmen der sozialen Integration dienen der Förderung des Zusammenlebens, insbesondere der einheimischen und der zugewanderten Bevölkerung.
@@ -474,13 +543,12 @@ GS 34.0143
 
 850
 
-10
+11
 
 Bei Drogentherapien von Minderjährigen richtet der Kanton Beiträge aus, welche sich an den Bestimmungen der Jugendhilfe über die Beiträge an die Unterbringung in Wohnheimen orientieren. Die Unterhaltspflichtigen beteiligen sich
 gemäss § 28a an den Beiträgen. Der Regierungsrat regelt die Einzelheiten. *
 3
-Geht die Therapie über die Volljährigkeit hinaus, wird ab diesem Zeitpunkt
-eine Unterstützung gemäss Abs. 1 ausgerichtet. *
+Geht die Therapie über die Volljährigkeit hinaus, wird ab diesem Zeitpunkt eine Unterstützung gemäss Abs. 1 ausgerichtet. *
 2
 
 5 Bevorschussung und Vollstreckungshilfe für Unterhaltsbeiträge *
@@ -521,7 +589,7 @@ Die Unterhaltspflichtigen sind für die Vollstreckungsgebühren ersatzpflichtig.
 
 GS 34.0143
 
-11
+12
 
 850
 
@@ -570,7 +638,7 @@ oder Betreuung tags- oder nachtsüber gewährt.
 
 GS 34.0143
 
-12
+13
 
 850
 
@@ -620,7 +688,7 @@ GS 34.0143
 
 850
 
-13
+14
 
 Beiträge werden bis zur Erreichung der Volljährigkeit gewährt. Bei wichtigen
 Gründen können sie darüber hinaus gewährt werden, sofern eine Leistung
@@ -671,12 +739,12 @@ Die Gemeinden vollziehen die Bestimmungen über die Unterstützung bedürftiger 
 
 GS 34.0143
 
-14
+15
 
 850
 
 Die Gemeinde trägt die Kosten für die Unterstützung bedürftiger Personen,
-die in ihr Unterstützungswohnsitz haben. Vorbehalten bleibt die Weiterbelastung der Kosten aufgrund des Zuständigkeitsgesetzes 7). *
+die in ihr Unterstützungswohnsitz haben. Vorbehalten bleibt die Weiterbelastung der Kosten aufgrund des Zuständigkeitsgesetzes7). *
 3
 Der Kanton trägt die Kosten für die Unterstützung bedürftiger Personen: *
 a. * die keinen Unterstützungswohnsitz und keinen Aufenthaltsort haben;
@@ -729,7 +797,7 @@ Kantonsvergütungen fest. *
 
 GS 34.0143
 
-15
+16
 
 850
 
@@ -782,7 +850,7 @@ Auskunftspflicht besteht.
 
 GS 34.0143
 
-16
+17
 
 850
 
@@ -842,7 +910,7 @@ GS 34.0143
 
 850
 
-17
+18
 
 Die in Abs. 1 genannten Behörden können den für den Vollzug dieses Gesetzes zuständigen Behörden von sich aus Informationen zukommen lassen,
 wenn sie Kenntnis haben, dass die von der Meldung betroffenen Personen
@@ -900,7 +968,7 @@ GS 34.0143
 
 850
 
-18
+19
 3
 
 …*
@@ -930,7 +998,7 @@ d.
 der Einkommens- und Vermögensverhältnisse.
 5
 Im Rahmen von Leistungsabklärungen werden Beweismittel gemäss
-§ 9 Abs. 3 des Verwaltungsverfahrensgesetzes Basel-Landschaft 9) erhoben.
+§ 9 Abs. 3 des Verwaltungsverfahrensgesetzes Basel-Landschaft9) erhoben.
 6
 Soweit erforderlich, können insbesondere auch folgende Beweismittel herangezogen werden:
 a.
@@ -956,21 +1024,21 @@ Zuschüsse gemäss § 6bis und Minderungen gemäss § 6ter werden per Inkrafttre
 
 GS 34.0143
 
-19
+20
 
 850
 
 § 44
 Änderung des Einführungsgesetzes zur AHV und IV
 1
-Das Einführungsgesetz vom 22. September 1994 11) zu den Bundesgesetzen
+Das Einführungsgesetz vom 22. September 199411) zu den Bundesgesetzen
 über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung
-(EG AHVG/IVG - BL) wird wie folgt geändert: ... 12)
+(EG AHVG/IVG - BL) wird wie folgt geändert: ...12)
 § 45
 Änderung des Einführungsgesetzes zur Krankenversicherung
 1
 Das Einführungsgesetz vom 25. März 199613) zum Bundesgesetz über die
-Krankenversicherung wird wie folgt geändert: ... 14)
+Krankenversicherung wird wie folgt geändert: ...14)
 § 46
 Änderung des Gesundheitsgesetzes
 1
@@ -984,8 +1052,8 @@ wie folgt geändert: ...18)
 § 48
 Änderung des Gemeindegesetzes
 1
-Das Gesetz vom 28. Mai 1970 19) über die Organisation und die Verwaltung
-der Gemeinden (Gemeindegesetz) wird wie folgt geändert: ... 20)
+Das Gesetz vom 28. Mai 197019) über die Organisation und die Verwaltung
+der Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...20)
 § 49
 Änderung des Steuer- und Finanzgesetzes
 1
@@ -1017,17 +1085,17 @@ das Gesetz vom 24. September 1951 23) über die Kinder- und Erziehungsheime;
 
 GS 34.0143
 
-20
+21
 
 850
 
 b.
 
 das Gesetz vom 29. April 1965 24) betreffend das Fürsorgewesen für Alkoholgefährdete;
-das Dekret vom 27. September 1965 25) über das Fürsorgewesen für Alkoholgefährdete;
+das Dekret vom 27. September 196525) über das Fürsorgewesen für Alkoholgefährdete;
 das Fürsorgegesetz vom 6. Mai 197426);
 das Fürsorgedekret vom 17. April 197527);
-die Verordnung von 17. Oktober 1983 28) über die Bevorschussung von
+die Verordnung von 17. Oktober 198328) über die Bevorschussung von
 Alimenten;
 die Verordnung vom 27. Mai 1997 29) über Unterstützungsleistungen zugunsten ausgesteuerter Personen (ULAP);
 § 13 Abs. 2 des Ergänzungsleistungsgesetzes vom 15. Februar 197330)
@@ -1071,10 +1139,10 @@ GS 34.0143
 
 850
 
-21
+22
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
+Änderungstabelle - Nach Beschluss
+Beschluss
 
 Inkraft seit
 
@@ -1108,6 +1176,26 @@ GS 2015.$$$
 
 01.01.2000
 
+§8
+
+totalrevidiert
+
+GS 2015.$$$
+
+01.12.1999
+
+01.01.2000
+
+§ 13
+
+totalrevidiert
+
+GS 2015.$$$
+
+01.12.1999
+
+01.01.2000
+
 § 13
 
 totalrevidiert
@@ -1119,6 +1207,26 @@ GS 2015.$$$
 01.01.2000
 
 § 33
+
+totalrevidiert
+
+GS 2015.$$$
+
+01.12.1999
+
+01.01.2000
+
+§ 33
+
+totalrevidiert
+
+GS 2015.$$$
+
+01.12.1999
+
+01.01.2000
+
+§ 38
 
 totalrevidiert
 
@@ -1424,6 +1532,23 @@ geändert
 
 GS 36.0271
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0143
+
+850
+
+23
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
 21.06.2007
 
 01.01.2008
@@ -1464,28 +1589,11 @@ aufgehoben
 
 GS 36.1181
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0143
-
-850
-
-22
-Beschlussdatum
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
 26.11.2009
 
 01.07.2010
 
-§ 1 Abs. 2, lit. c.
+§ 1 Abs. 2, Bst. c.
 
 geändert
 
@@ -1775,7 +1883,7 @@ GS 37.0916
 
 01.01.2014
 
-§ 11 Abs. 2, lit. ebis.
+§ 11 Abs. 2, Bst. ebis.
 
 eingefügt
 
@@ -1851,6 +1959,23 @@ totalrevidiert
 
 GS 38.0205
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0143
+
+850
+
+24
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
 25.04.2013
 
 01.01.2014
@@ -1891,28 +2016,11 @@ geändert
 
 GS 38.0229
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0143
-
-850
-
-23
-Beschlussdatum
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
 30.05.2013
 
 01.01.2014
 
-§ 11 Abs. 2, lit. b.
+§ 11 Abs. 2, Bst. b.
 
 geändert
 
@@ -2142,7 +2250,7 @@ GS 2015.071
 
 01.01.2016
 
-§ 11 Abs. 2, lit. a.
+§ 11 Abs. 2, Bst. a.
 
 aufgehoben
 
@@ -2152,7 +2260,7 @@ GS 2015.071
 
 01.01.2016
 
-§ 11 Abs. 2, lit. b.
+§ 11 Abs. 2, Bst. b.
 
 aufgehoben
 
@@ -2162,7 +2270,7 @@ GS 2015.071
 
 01.01.2016
 
-§ 11 Abs. 2, lit. c.
+§ 11 Abs. 2, Bst. c.
 
 aufgehoben
 
@@ -2172,7 +2280,7 @@ GS 2015.071
 
 01.01.2016
 
-§ 11 Abs. 2, lit. d.
+§ 11 Abs. 2, Bst. d.
 
 aufgehoben
 
@@ -2182,7 +2290,7 @@ GS 2015.071
 
 01.01.2016
 
-§ 11 Abs. 2, lit. e.
+§ 11 Abs. 2, Bst. e.
 
 aufgehoben
 
@@ -2192,7 +2300,7 @@ GS 2015.071
 
 01.01.2016
 
-§ 11 Abs. 2, lit. ebis.
+§ 11 Abs. 2, Bst. ebis.
 
 aufgehoben
 
@@ -2202,7 +2310,7 @@ GS 2015.071
 
 01.01.2016
 
-§ 11 Abs. 2, lit. f.
+§ 11 Abs. 2, Bst. f.
 
 aufgehoben
 
@@ -2212,7 +2320,7 @@ GS 2015.071
 
 01.01.2016
 
-§ 11 Abs. 2, lit. g.
+§ 11 Abs. 2, Bst. g.
 
 aufgehoben
 
@@ -2278,6 +2386,23 @@ geändert
 
 GS 2015.071
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0143
+
+850
+
+25
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
 10.09.2015
 
 01.01.2016
@@ -2312,28 +2437,11 @@ GS 2015.071
 
 01.01.2016
 
-§ 31 Abs. 3, lit. a.
+§ 31 Abs. 3, Bst. a.
 
 geändert
 
 GS 2015.071
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0143
-
-850
-
-24
-Beschlussdatum
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
 
 10.09.2015
 
@@ -2529,7 +2637,7 @@ GS 2016.071
 
 01.01.2017
 
-§ 1 Abs. 2, lit. e.
+§ 1 Abs. 2, Bst. e.
 
 geändert
 
@@ -2705,6 +2813,23 @@ geändert
 
 GS 2021.077
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0143
+
+850
+
+26
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
 16.12.2020
 
 01.01.2022
@@ -2729,7 +2854,7 @@ GS 2021.077
 
 01.01.2022
 
-§ 28 Abs. 1, lit. b.
+§ 28 Abs. 1, Bst. b.
 
 geändert
 
@@ -2739,28 +2864,11 @@ GS 2021.077
 
 01.01.2022
 
-§ 28 Abs. 1, lit. c.
+§ 28 Abs. 1, Bst. c.
 
 eingefügt
 
 GS 2021.077
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0143
-
-850
-
-25
-Beschlussdatum
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
 
 16.12.2020
 
@@ -2846,7 +2954,7 @@ GS 2022.079
 
 01.01.2023
 
-§ 4c Abs. 1, lit. d.
+§ 4c Abs. 1, Bst. d.
 
 geändert
 
@@ -2877,6 +2985,36 @@ GS 2022.079
 01.01.2023
 
 § 6 Abs. 3
+
+geändert
+
+GS 2022.079
+
+04.11.2021
+
+01.04.2023
+
+§ 6bis
+
+eingefügt
+
+GS 2022.079
+
+04.11.2021
+
+01.04.2023
+
+§ 6ter
+
+eingefügt
+
+GS 2022.079
+
+04.11.2021
+
+01.04.2023
+
+§ 7 Abs. 3
 
 geändert
 
@@ -2936,7 +3074,7 @@ GS 2022.079
 
 01.01.2023
 
-§ 16 Abs. 2, lit. a.
+§ 16 Abs. 2, Bst. a.
 
 eingefügt
 
@@ -2946,7 +3084,7 @@ GS 2022.079
 
 01.01.2023
 
-§ 16 Abs. 2, lit. b.
+§ 16 Abs. 2, Bst. b.
 
 eingefügt
 
@@ -2956,7 +3094,7 @@ GS 2022.079
 
 01.01.2023
 
-§ 16 Abs. 2, lit. c.
+§ 16 Abs. 2, Bst. c.
 
 eingefügt
 
@@ -2966,7 +3104,7 @@ GS 2022.079
 
 01.01.2023
 
-§ 16 Abs. 2, lit. d.
+§ 16 Abs. 2, Bst. d.
 
 eingefügt
 
@@ -2976,7 +3114,7 @@ GS 2022.079
 
 01.01.2023
 
-§ 16 Abs. 2, lit. e.
+§ 16 Abs. 2, Bst. e.
 
 eingefügt
 
@@ -2986,7 +3124,7 @@ GS 2022.079
 
 01.01.2023
 
-§ 16 Abs. 2, lit. f.
+§ 16 Abs. 2, Bst. f.
 
 eingefügt
 
@@ -3102,6 +3240,23 @@ geändert
 
 GS 2022.079
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0143
+
+850
+
+27
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
 04.11.2021
 
 01.01.2023
@@ -3162,829 +3317,13 @@ Inhalt geändert
 
 GS 2022.079
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0143
-
-850
-
-26
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
-Erlass
-
-21.06.2001
-
-01.01.2002
-
-Erstfassung
-
-GS 34.0143
-
-Erlasstitel
-
-29.09.2016
-
-01.01.2017
-
-geändert
-
-GS 2016.071
-
-§ 1 Abs. 1
-
-29.09.2016
-
-01.01.2017
-
-geändert
-
-GS 2016.071
-
-§ 1 Abs. 2, lit. c.
-
-26.11.2009
-
-01.07.2010
-
-geändert
-
-GS 37.0062
-
-§ 1 Abs. 2, lit. e.
-
-29.09.2016
-
-01.01.2017
-
-geändert
-
-GS 2016.071
-
-§ 2 Abs. 2
-
-26.01.2006
-
-01.01.2007
-
-geändert
-
-GS 35.1013
-
-§ 2 Abs. 2
-
-16.12.2020
-
-01.01.2022
-
-geändert
-
-GS 2021.077
-
-§ 2 Abs. 3
-
-29.09.2016
-
-01.01.2017
-
-aufgehoben
-
-GS 2016.071
-
-§ 3 Abs. 1
-
-29.09.2016
-
-01.01.2017
-
-geändert
-
-GS 2016.071
-
-§ 3a
-
-26.11.2009
-
-01.07.2010
-
-eingefügt
-
-GS 37.0062
-
-§ 3a
-
-10.09.2015
-
-01.01.2016
-
-aufgehoben
-
-GS 2015.071
-
-§ 4 Abs. 1
-
 04.11.2021
 
-01.01.2023
+01.04.2023
 
-geändert
+Anhang 1
 
-GS 2022.079
-
-§ 4 Abs. 2
-
-10.09.2015
-
-01.01.2016
-
-geändert
-
-GS 2015.071
-
-§ 4 Abs. 2
-
-04.11.2021
-
-01.01.2023
-
-geändert
-
-GS 2022.079
-
-§ 4 Abs. 4
-
-04.11.2021
-
-01.01.2023
-
-eingefügt
-
-GS 2022.079
-
-§ 4a
-
-10.09.2015
-
-01.01.2016
-
-eingefügt
-
-GS 2015.071
-
-§ 4b
-
-10.09.2015
-
-01.01.2016
-
-eingefügt
-
-GS 2015.071
-
-§ 4c
-
-10.09.2015
-
-01.01.2016
-
-eingefügt
-
-GS 2015.071
-
-§ 4c Abs. 1, lit. d.
-
-04.11.2021
-
-01.01.2023
-
-geändert
-
-GS 2022.079
-
-§ 5 Abs. 1
-
-30.05.2013
-
-01.01.2014
-
-geändert
-
-GS 38.0229
-
-§ 5 Abs. 2
-
-30.05.2013
-
-01.01.2014
-
-geändert
-
-GS 38.0229
-
-§ 5 Abs. 3
-
-26.11.2009
-
-01.07.2010
-
-eingefügt
-
-GS 37.0062
-
-§ 5 Abs. 3
-
-10.09.2015
-
-01.01.2016
-
-aufgehoben
-
-GS 2015.071
-
-§ 6 Abs. 1
-
-26.01.2006
-
-01.01.2007
-
-geändert
-
-GS 35.1013
-
-§ 6 Abs. 1bis
-
-04.11.2021
-
-01.01.2023
-
-eingefügt
-
-GS 2022.079
-
-§ 6 Abs. 2
-
-10.09.2015
-
-01.01.2016
-
-geändert
-
-GS 2015.071
-
-§ 6 Abs. 2bis
-
-10.09.2015
-
-01.01.2016
-
-eingefügt
-
-GS 2015.071
-
-§ 6 Abs. 2ter
-
-10.09.2015
-
-01.01.2016
-
-eingefügt
-
-GS 2015.071
-
-§ 6 Abs. 2quater
-
-04.11.2021
-
-01.01.2023
-
-eingefügt
-
-GS 2022.079
-
-§ 6 Abs. 3
-
-10.09.2015
-
-01.01.2016
-
-geändert
-
-GS 2015.071
-
-§ 6 Abs. 3
-
-04.11.2021
-
-01.01.2023
-
-geändert
-
-GS 2022.079
-
-§ 6a
-
-10.09.2015
-
-01.01.2016
-
-eingefügt
-
-GS 2015.071
-
-§ 7a
-
-10.09.2015
-
-01.01.2016
-
-eingefügt
-
-GS 2015.071
-
-§8
-
-01.12.1999
-
-01.01.2000
-
-totalrevidiert
-
-GS 2015.$$$
-
-§8
-
-26.11.2009
-
-01.07.2010
-
-totalrevidiert
-
-GS 37.0062
-
-§8
-
-10.09.2015
-
-01.01.2016
-
-Titel geändert
-
-GS 2015.071
-
-§ 8 Abs. 1
-
-02.11.2006
-
-01.01.2007
-
-geändert
-
-GS 36.0009
-
-§ 8 Abs. 1
-
-10.09.2015
-
-01.01.2016
-
-geändert
-
-GS 2015.071
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0143
-
-850
-
-27
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
-§ 8 Abs. 2
-
-10.09.2015
-
-01.01.2016
-
-geändert
-
-GS 2015.071
-
-§ 11 Abs. 2
-
-10.09.2015
-
-01.01.2016
-
-geändert
-
-GS 2015.071
-
-§ 11 Abs. 2, lit. a.
-
-10.09.2015
-
-01.01.2016
-
-aufgehoben
-
-GS 2015.071
-
-§ 11 Abs. 2, lit. b.
-
-30.05.2013
-
-01.01.2014
-
-geändert
-
-GS 38.0229
-
-§ 11 Abs. 2, lit. b.
-
-10.09.2015
-
-01.01.2016
-
-aufgehoben
-
-GS 2015.071
-
-§ 11 Abs. 2, lit. c.
-
-10.09.2015
-
-01.01.2016
-
-aufgehoben
-
-GS 2015.071
-
-§ 11 Abs. 2, lit. d.
-
-10.09.2015
-
-01.01.2016
-
-aufgehoben
-
-GS 2015.071
-
-§ 11 Abs. 2, lit. e.
-
-10.09.2015
-
-01.01.2016
-
-aufgehoben
-
-GS 2015.071
-
-§ 11 Abs. 2, lit. ebis.
-
-25.04.2013
-
-01.01.2014
-
-eingefügt
-
-GS 38.0204
-
-§ 11 Abs. 2, lit. ebis.
-
-10.09.2015
-
-01.01.2016
-
-aufgehoben
-
-GS 2015.071
-
-§ 11 Abs. 2, lit. f.
-
-10.09.2015
-
-01.01.2016
-
-aufgehoben
-
-GS 2015.071
-
-§ 11 Abs. 2, lit. g.
-
-10.09.2015
-
-01.01.2016
-
-aufgehoben
-
-GS 2015.071
-
-§ 11 Abs. 3
-
-10.09.2015
-
-01.01.2016
-
-geändert
-
-GS 2015.071
-
-§ 11 Abs. 4
-
-10.09.2015
-
-01.01.2016
-
-eingefügt
-
-GS 2015.071
-
-§ 13
-
-01.12.1999
-
-01.01.2000
-
-totalrevidiert
-
-GS 2015.$$$
-
-§ 13 Abs. 1
-
-10.09.2015
-
-01.01.2016
-
-geändert
-
-GS 2015.071
-
-§ 13 Abs. 2
-
-10.09.2015
-
-01.01.2016
-
-geändert
-
-GS 2015.071
-
-§ 13a
-
-10.09.2015
-
-01.01.2016
-
-eingefügt
-
-GS 2015.071
-
-§ 14 Abs. 3
-
-10.09.2015
-
-01.01.2016
-
-geändert
-
-GS 2015.071
-
-§ 14 Abs. 4
-
-10.09.2015
-
-01.01.2016
-
-eingefügt
-
-GS 2015.071
-
-§ 14a
-
-10.09.2015
-
-01.01.2016
-
-eingefügt
-
-GS 2015.071
-
-§ 14a Abs. 2
-
-04.11.2021
-
-01.01.2023
-
-geändert
-
-GS 2022.079
-
-Titel 3
-
-25.04.2013
-
-01.01.2014
-
-geändert
-
-GS 38.0204
-
-§ 15a
-
-04.11.2021
-
-01.01.2023
-
-eingefügt
-
-GS 2022.079
-
-§ 16
-
-25.04.2013
-
-01.01.2014
-
-totalrevidiert
-
-GS 38.0204
-
-§ 16
-
-04.11.2021
-
-01.01.2023
-
-Titel geändert
-
-GS 2022.079
-
-§ 16 Abs. 1
-
-22.06.2006
-
-01.01.2007
-
-geändert
-
-GS 35.0969
-
-§ 16 Abs. 1
-
-04.11.2021
-
-01.01.2023
-
-geändert
-
-GS 2022.079
-
-§ 16 Abs. 2
-
-22.06.2006
-
-01.01.2007
-
-geändert
-
-GS 35.0969
-
-§ 16 Abs. 2
-
-04.11.2021
-
-01.01.2023
-
-geändert
-
-GS 2022.079
-
-§ 16 Abs. 2, lit. a.
-
-04.11.2021
-
-01.01.2023
-
-eingefügt
-
-GS 2022.079
-
-§ 16 Abs. 2, lit. b.
-
-04.11.2021
-
-01.01.2023
-
-eingefügt
-
-GS 2022.079
-
-§ 16 Abs. 2, lit. c.
-
-04.11.2021
-
-01.01.2023
-
-eingefügt
-
-GS 2022.079
-
-§ 16 Abs. 2, lit. d.
-
-04.11.2021
-
-01.01.2023
-
-eingefügt
-
-GS 2022.079
-
-§ 16 Abs. 2, lit. e.
-
-04.11.2021
-
-01.01.2023
-
-eingefügt
-
-GS 2022.079
-
-§ 16 Abs. 2, lit. f.
-
-04.11.2021
-
-01.01.2023
-
-eingefügt
-
-GS 2022.079
-
-§ 16 Abs. 3
-
-04.11.2021
-
-01.01.2023
-
-geändert
-
-GS 2022.079
-
-§ 16 Abs. 4
-
-04.11.2021
-
-01.01.2023
-
-eingefügt
-
-GS 2022.079
-
-§ 16a
-
-04.11.2021
-
-01.01.2023
-
-eingefügt
-
-GS 2022.079
-
-§ 17
-
-25.04.2013
-
-01.01.2014
-
-totalrevidiert
-
-GS 38.0204
-
-§ 17 Abs. 1
-
-04.11.2021
-
-01.01.2023
-
-geändert
+Inhalt geändert
 
 GS 2022.079
 
@@ -3995,15 +3334,891 @@ GS 34.0143
 850
 
 28
+
+Änderungstabelle - Nach Artikel
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
 Wirkung
 
 Publiziert mit
+
+Erlass
+
+21.06.2001
+
+01.01.2002
+
+Erstfassung
+
+GS 34.0143
+
+Erlasstitel
+
+29.09.2016
+
+01.01.2017
+
+geändert
+
+GS 2016.071
+
+§ 1 Abs. 1
+
+29.09.2016
+
+01.01.2017
+
+geändert
+
+GS 2016.071
+
+§ 1 Abs. 2, Bst. c.
+
+26.11.2009
+
+01.07.2010
+
+geändert
+
+GS 37.0062
+
+§ 1 Abs. 2, Bst. e.
+
+29.09.2016
+
+01.01.2017
+
+geändert
+
+GS 2016.071
+
+§ 2 Abs. 2
+
+26.01.2006
+
+01.01.2007
+
+geändert
+
+GS 35.1013
+
+§ 2 Abs. 2
+
+16.12.2020
+
+01.01.2022
+
+geändert
+
+GS 2021.077
+
+§ 2 Abs. 3
+
+29.09.2016
+
+01.01.2017
+
+aufgehoben
+
+GS 2016.071
+
+§ 3 Abs. 1
+
+29.09.2016
+
+01.01.2017
+
+geändert
+
+GS 2016.071
+
+§ 3a
+
+26.11.2009
+
+01.07.2010
+
+eingefügt
+
+GS 37.0062
+
+§ 3a
+
+10.09.2015
+
+01.01.2016
+
+aufgehoben
+
+GS 2015.071
+
+§ 4 Abs. 1
+
+04.11.2021
+
+01.01.2023
+
+geändert
+
+GS 2022.079
+
+§ 4 Abs. 2
+
+10.09.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.071
+
+§ 4 Abs. 2
+
+04.11.2021
+
+01.01.2023
+
+geändert
+
+GS 2022.079
+
+§ 4 Abs. 4
+
+04.11.2021
+
+01.01.2023
+
+eingefügt
+
+GS 2022.079
+
+§ 4a
+
+10.09.2015
+
+01.01.2016
+
+eingefügt
+
+GS 2015.071
+
+§ 4b
+
+10.09.2015
+
+01.01.2016
+
+eingefügt
+
+GS 2015.071
+
+§ 4c
+
+10.09.2015
+
+01.01.2016
+
+eingefügt
+
+GS 2015.071
+
+§ 4c Abs. 1, Bst. d.
+
+04.11.2021
+
+01.01.2023
+
+geändert
+
+GS 2022.079
+
+§ 5 Abs. 1
+
+30.05.2013
+
+01.01.2014
+
+geändert
+
+GS 38.0229
+
+§ 5 Abs. 2
+
+30.05.2013
+
+01.01.2014
+
+geändert
+
+GS 38.0229
+
+§ 5 Abs. 3
+
+26.11.2009
+
+01.07.2010
+
+eingefügt
+
+GS 37.0062
+
+§ 5 Abs. 3
+
+10.09.2015
+
+01.01.2016
+
+aufgehoben
+
+GS 2015.071
+
+§ 6 Abs. 1
+
+26.01.2006
+
+01.01.2007
+
+geändert
+
+GS 35.1013
+
+§ 6 Abs. 1bis
+
+04.11.2021
+
+01.01.2023
+
+eingefügt
+
+GS 2022.079
+
+§ 6 Abs. 2
+
+10.09.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.071
+
+§ 6 Abs. 2bis
+
+10.09.2015
+
+01.01.2016
+
+eingefügt
+
+GS 2015.071
+
+§ 6 Abs. 2ter
+
+10.09.2015
+
+01.01.2016
+
+eingefügt
+
+GS 2015.071
+
+§ 6 Abs. 2quater
+
+04.11.2021
+
+01.01.2023
+
+eingefügt
+
+GS 2022.079
+
+§ 6 Abs. 3
+
+10.09.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.071
+
+§ 6 Abs. 3
+
+04.11.2021
+
+01.01.2023
+
+geändert
+
+GS 2022.079
+
+§ 6bis
+
+04.11.2021
+
+01.04.2023
+
+eingefügt
+
+GS 2022.079
+
+§ 6ter
+
+04.11.2021
+
+01.04.2023
+
+eingefügt
+
+GS 2022.079
+
+§ 6a
+
+10.09.2015
+
+01.01.2016
+
+eingefügt
+
+GS 2015.071
+
+§ 7 Abs. 3
+
+04.11.2021
+
+01.04.2023
+
+geändert
+
+GS 2022.079
+
+§ 7a
+
+10.09.2015
+
+01.01.2016
+
+eingefügt
+
+GS 2015.071
+
+§8
+
+01.12.1999
+
+01.01.2000
+
+totalrevidiert
+
+GS 2015.$$$
+
+§8
+
+01.12.1999
+
+01.01.2000
+
+totalrevidiert
+
+GS 2015.$$$
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0143
+
+850
+
+29
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§8
+
+26.11.2009
+
+01.07.2010
+
+totalrevidiert
+
+GS 37.0062
+
+§8
+
+10.09.2015
+
+01.01.2016
+
+Titel geändert
+
+GS 2015.071
+
+§ 8 Abs. 1
+
+02.11.2006
+
+01.01.2007
+
+geändert
+
+GS 36.0009
+
+§ 8 Abs. 1
+
+10.09.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.071
+
+§ 8 Abs. 2
+
+10.09.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.071
+
+§ 11 Abs. 2
+
+10.09.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.071
+
+§ 11 Abs. 2, Bst. a.
+
+10.09.2015
+
+01.01.2016
+
+aufgehoben
+
+GS 2015.071
+
+§ 11 Abs. 2, Bst. b.
+
+30.05.2013
+
+01.01.2014
+
+geändert
+
+GS 38.0229
+
+§ 11 Abs. 2, Bst. b.
+
+10.09.2015
+
+01.01.2016
+
+aufgehoben
+
+GS 2015.071
+
+§ 11 Abs. 2, Bst. c.
+
+10.09.2015
+
+01.01.2016
+
+aufgehoben
+
+GS 2015.071
+
+§ 11 Abs. 2, Bst. d.
+
+10.09.2015
+
+01.01.2016
+
+aufgehoben
+
+GS 2015.071
+
+§ 11 Abs. 2, Bst. e.
+
+10.09.2015
+
+01.01.2016
+
+aufgehoben
+
+GS 2015.071
+
+§ 11 Abs. 2, Bst. ebis.
+
+25.04.2013
+
+01.01.2014
+
+eingefügt
+
+GS 38.0204
+
+§ 11 Abs. 2, Bst. ebis.
+
+10.09.2015
+
+01.01.2016
+
+aufgehoben
+
+GS 2015.071
+
+§ 11 Abs. 2, Bst. f.
+
+10.09.2015
+
+01.01.2016
+
+aufgehoben
+
+GS 2015.071
+
+§ 11 Abs. 2, Bst. g.
+
+10.09.2015
+
+01.01.2016
+
+aufgehoben
+
+GS 2015.071
+
+§ 11 Abs. 3
+
+10.09.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.071
+
+§ 11 Abs. 4
+
+10.09.2015
+
+01.01.2016
+
+eingefügt
+
+GS 2015.071
+
+§ 13
+
+01.12.1999
+
+01.01.2000
+
+totalrevidiert
+
+GS 2015.$$$
+
+§ 13
+
+01.12.1999
+
+01.01.2000
+
+totalrevidiert
+
+GS 2015.$$$
+
+§ 13 Abs. 1
+
+10.09.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.071
+
+§ 13 Abs. 2
+
+10.09.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.071
+
+§ 13a
+
+10.09.2015
+
+01.01.2016
+
+eingefügt
+
+GS 2015.071
+
+§ 14 Abs. 3
+
+10.09.2015
+
+01.01.2016
+
+geändert
+
+GS 2015.071
+
+§ 14 Abs. 4
+
+10.09.2015
+
+01.01.2016
+
+eingefügt
+
+GS 2015.071
+
+§ 14a
+
+10.09.2015
+
+01.01.2016
+
+eingefügt
+
+GS 2015.071
+
+§ 14a Abs. 2
+
+04.11.2021
+
+01.01.2023
+
+geändert
+
+GS 2022.079
+
+Titel 3
+
+25.04.2013
+
+01.01.2014
+
+geändert
+
+GS 38.0204
+
+§ 15a
+
+04.11.2021
+
+01.01.2023
+
+eingefügt
+
+GS 2022.079
+
+§ 16
+
+25.04.2013
+
+01.01.2014
+
+totalrevidiert
+
+GS 38.0204
+
+§ 16
+
+04.11.2021
+
+01.01.2023
+
+Titel geändert
+
+GS 2022.079
+
+§ 16 Abs. 1
+
+22.06.2006
+
+01.01.2007
+
+geändert
+
+GS 35.0969
+
+§ 16 Abs. 1
+
+04.11.2021
+
+01.01.2023
+
+geändert
+
+GS 2022.079
+
+§ 16 Abs. 2
+
+22.06.2006
+
+01.01.2007
+
+geändert
+
+GS 35.0969
+
+§ 16 Abs. 2
+
+04.11.2021
+
+01.01.2023
+
+geändert
+
+GS 2022.079
+
+§ 16 Abs. 2, Bst. a.
+
+04.11.2021
+
+01.01.2023
+
+eingefügt
+
+GS 2022.079
+
+§ 16 Abs. 2, Bst. b.
+
+04.11.2021
+
+01.01.2023
+
+eingefügt
+
+GS 2022.079
+
+§ 16 Abs. 2, Bst. c.
+
+04.11.2021
+
+01.01.2023
+
+eingefügt
+
+GS 2022.079
+
+§ 16 Abs. 2, Bst. d.
+
+04.11.2021
+
+01.01.2023
+
+eingefügt
+
+GS 2022.079
+
+§ 16 Abs. 2, Bst. e.
+
+04.11.2021
+
+01.01.2023
+
+eingefügt
+
+GS 2022.079
+
+§ 16 Abs. 2, Bst. f.
+
+04.11.2021
+
+01.01.2023
+
+eingefügt
+
+GS 2022.079
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0143
+
+850
+
+30
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 16 Abs. 3
+
+04.11.2021
+
+01.01.2023
+
+geändert
+
+GS 2022.079
+
+§ 16 Abs. 4
+
+04.11.2021
+
+01.01.2023
+
+eingefügt
+
+GS 2022.079
+
+§ 16a
+
+04.11.2021
+
+01.01.2023
+
+eingefügt
+
+GS 2022.079
+
+§ 17
+
+25.04.2013
+
+01.01.2014
+
+totalrevidiert
+
+GS 38.0204
+
+§ 17 Abs. 1
+
+04.11.2021
+
+01.01.2023
+
+geändert
+
+GS 2022.079
 
 § 17 Abs. 1bis
 
@@ -4365,6 +4580,23 @@ Titel geändert
 
 GS 2021.077
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0143
+
+850
+
+31
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 27 Abs. 1bis
 
 26.01.2006
@@ -4415,23 +4647,6 @@ eingefügt
 
 GS 2021.077
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0143
-
-850
-
-29
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 § 28
 
 26.01.2006
@@ -4442,7 +4657,7 @@ totalrevidiert
 
 GS 35.1013
 
-§ 28 Abs. 1, lit. b.
+§ 28 Abs. 1, Bst. b.
 
 16.12.2020
 
@@ -4452,7 +4667,7 @@ geändert
 
 GS 2021.077
 
-§ 28 Abs. 1, lit. c.
+§ 28 Abs. 1, Bst. c.
 
 16.12.2020
 
@@ -4702,7 +4917,7 @@ geändert
 
 GS 37.0064
 
-§ 31 Abs. 3, lit. a.
+§ 31 Abs. 3, Bst. a.
 
 10.09.2015
 
@@ -4721,6 +4936,16 @@ GS 2015.071
 aufgehoben
 
 GS 37.0064
+
+§ 33
+
+01.12.1999
+
+01.01.2000
+
+totalrevidiert
+
+GS 2015.$$$
 
 § 33
 
@@ -4782,6 +5007,23 @@ geändert
 
 GS 2015.071
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0143
+
+850
+
+32
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 33 Abs. 3
 
 23.06.2005
@@ -4841,23 +5083,6 @@ GS 2015.071
 totalrevidiert
 
 GS 38.0205
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0143
-
-850
-
-30
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 34 Abs. 1
 
@@ -4998,6 +5223,16 @@ GS 34.1134
 geändert
 
 GS 37.0064
+
+§ 38
+
+01.12.1999
+
+01.01.2000
+
+totalrevidiert
+
+GS 2015.$$$
 
 § 38
 
@@ -5199,6 +5434,23 @@ aufgehoben
 
 GS 38.0204
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0143
+
+850
+
+33
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 Anhang 1
 
 31.10.2013
@@ -5254,6 +5506,16 @@ Anhang 1
 04.11.2021
 
 01.01.2023
+
+Inhalt geändert
+
+GS 2022.079
+
+Anhang 1
+
+04.11.2021
+
+01.04.2023
 
 Inhalt geändert
 
