@@ -4,8 +4,8 @@ sr: "0.232.121.42"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/236"
 title: "Regolamento d'esecuzione comune del 30 settembre 2003 all'Atto del 1999 e all'Atto del 1960 relativi all'Accordo dell'Aja (con tariffe)"
 lang: "it"
-version: "2022-11-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/236/20221118/it/xml/fedlex-data-admin-ch-eli-cc-2006-236-20221118-it-xml-4.xml"
+version: "2023-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/236/20230401/it/xml/fedlex-data-admin-ch-eli-cc-2006-236-20230401-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ RU **2006** 1375
 
 Traduzione
 
-Regolamento d’esecuzione comune all’Atto del 1999 e all’Atto del 1960 relativi all’Accordo dell’Aja[^1]
+Regolamento d’esecuzione comune<br>all’Atto del 1999 e all’Atto del 1960 <br>relativi all’Accordo dell’Aja[^1]
 
 Adottato dall’Assemblea dell’Unione dell’Aja il 30 settembre 2003<br>Entrato in vigore il 1° aprile 2004
 
-(Stato 18 novembre 2022)
+(Stato 1° aprile 2023)
 
 # Capitolo 1: Disposizioni generali
 
@@ -226,8 +226,7 @@ Le comunicazioni indirizzate all’Ufficio internazionale vanno effettuate secon
   - i) per le parti contraenti il cui Ufficio non procede a un esame materiale: livello uno;
   - ii) per le parti contraenti il cui Ufficio procede a un esame materiale che non è un esame della novità: livello due;
   - iii) per le parti contraenti il cui Ufficio procede a un esame materiale, ivi incluso un esame d’ufficio della novità o un esame della novità in caso di opposizione da parte di terzi: livello tre.
-- c)
-  - i) Ogni parte contraente abilitata dalla propria legislazione ad applicare i livelli due o tre di cui alla lettera b) può notificare il fatto al Direttore generale mediante una dichiarazione. Nella dichiarazione, una parte contraente può altresì precisare che opta per l’applicazione del livello due, anche se la propria legislazione la abilita ad applicare il livello tre.
+- c) i) Ogni parte contraente abilitata dalla propria legislazione ad applicare i livelli due o tre di cui alla lettera b) può notificare il fatto al Direttore generale mediante una dichiarazione. Nella dichiarazione, una parte contraente può altresì precisare che opta per l’applicazione del livello due, anche se la propria legislazione la abilita ad applicare il livello tre.
   - ii) Ogni dichiarazione di cui al punto i) ha effetto dopo tre mesi dalla data in cui è pervenuta al Direttore generale o a partire da qualsiasi data posteriore indicatavi. Può altresì essere ritirata in qualsiasi momento mediante una notifica indirizzata al Direttore generale; in tal caso, il ritiro ha effetto dopo un mese dalla data in cui la notifica perviene al Direttore generale o a qualsiasi data posteriore indicata nella notifica. In assenza di una tale dichiarazione oppure se la dichiarazione è stata ritirata, il livello uno è considerato applicabile all’emolumento di designazione standard per la parte contraente in questione.[^24]
 
 2) [*Momento del pagamento degli emolumenti*] Fatto salvo il capoverso 3), gli emolumenti di cui al capoverso 1) vanno pagati al momento del deposito della domanda internazionale, tranne l’emolumento di pubblicazione che può essere pagato successivamente conformemente alla regola 16.3) a), nel caso in cui la domanda internazionale contiene una richiesta di differimento della pubblicazione.
@@ -254,7 +253,10 @@ Le comunicazioni indirizzate all’Ufficio internazionale vanno effettuate secon
 
 ## Regola 14Esame dell’Ufficio internazionale
 
-1) [*Termine per correggere le irregolarità*] Se, al momento della ricezione, l’Ufficio internazionale constata che la domanda internazionale non soddisfa le condizioni necessarie, invita il depositario a correggere le irregolarità entro un termine di tre mesi a partire dalla data dell’invito da parte dell’Ufficio internazionale.
+1) [*Termine per correggere le irregolarità*]
+
+- a) Se, al momento della ricezione, l’Ufficio internazionale constata che la domanda internazionale non soddisfa le condizioni necessarie, invita il depositario a correggere le irregolarità entro un termine di tre mesi a partire dalla data dell’invito da parte dell’Ufficio internazionale.
+- b) In deroga alla lettera a), se l’importo degli emolumenti riscossi al momento della ricezione della domanda internazionale è inferiore all’importo corrispondente all’emolumento di base per un disegno o modello, l’Ufficio internazionale può innanzitutto invitare il depositario a pagare almeno l’importo corrispondente all’emolumento di base per un disegno o modello entro un termine di due mesi a partire dalla data dell’invito da parte dell’Ufficio internazionale.[^25]
 
 2) [*Irregolarità comportanti il rinvio della data di deposito della domanda internazionale*] Se, alla data in cui perviene all’Ufficio internazionale, la domanda internazionale presenta un’irregolarità tale da comportare il rinvio della data di deposito della domanda internazionale, la data di deposito è la data in cui l’Ufficio internazionale riceve la correzione di tale irregolarità. Le irregolarità che sono tali da comportare il rinvio della data di deposito della domanda internazionale sono le seguenti:
 
@@ -265,7 +267,7 @@ Le comunicazioni indirizzate all’Ufficio internazionale vanno effettuate secon
   - ii) indicazioni che permettono di stabilire l’identità del depositario,
   - iii) indicazioni sufficienti per permettere di prendere contatto con il depositario o con il suo eventuale rappresentante,
   - iv) una raffigurazione o, conformemente all’articolo 5.1)iii) dell’Atto del 1999, un campione di ciascun disegno o modello industriale oggetto della domanda internazionale,
-  - v) la designazione di almeno una parte contraente.[^25]
+  - v) la designazione di almeno una parte contraente.[^26]
 
 3) [*Domanda internazionale considerata abbandonata; Rimborso degli emolumenti*] Se un’irregolarità diversa da quelle oggetto dell’articolo 8.2) b) dell’Atto del 1999 non è corretta entro il termine di cui al capoverso 1) la domanda internazionale è considerata ritirata e l’Ufficio internazionale rimborsa gli emolumenti pagati per tale domanda, previa deduzione di un importo corrispondente all’emolumento di base.
 
@@ -293,14 +295,14 @@ Le comunicazioni indirizzate all’Ufficio internazionale vanno effettuate secon
 3) [*Termine per pagare l’emolumento di pubblicazione*]
 
 - a) L’emolumento di pubblicazione di cui alla regola 12.1)a)iv) deve essere pagato al più tardi tre settimane prima della scadenza del periodo di differimento applicabile giusta l’articolo 11.2) dell’Atto del 1999 o giusta l’articolo 6.4)a) dell’Atto del 1960, o al più tardi tre settimane prima che il periodo di differimento sia considerato scaduto conformemente all’articolo 11.4)a) dell’Atto del 1999 o all’articolo 6.4)b) dell’Atto del 1960.
-- b) Tre mesi prima della scadenza del periodo di differimento di cui alla lettera a), l’Ufficio internazionale invia al titolare della registrazione internazionale un avviso ufficioso nel quale è menzionata la data entro la quale deve essere pagato l’emolumento di pubblicazione di cui alla lettera a).[^26]
+- b) Tre mesi prima della scadenza del periodo di differimento di cui alla lettera a), l’Ufficio internazionale invia al titolare della registrazione internazionale un avviso ufficioso nel quale è menzionata la data entro la quale deve essere pagato l’emolumento di pubblicazione di cui alla lettera a).[^27]
 
 4) [*Termina per la consegna delle raffigurazioni e registrazione delle raffigura**zioni*]
 
 - a) Se invece delle raffigurazioni sono stati consegnati dei campioni in virtù della regola 10, tali raffigurazioni devono essere consegnate al più tardi tre mesi prima della scadenza del termine per pagare l’emolumento di pubblicazione di cui al capoverso 3.a).
-- b) L’Ufficio internazionale registra tutte le raffigurazioni consegnate giusta il capoverso a) nel registro internazionale, sempreché siano soddisfatte le condizioni di cui alla regola 9.1) e 2).[^27]
+- b) L’Ufficio internazionale registra tutte le raffigurazioni consegnate giusta il capoverso a) nel registro internazionale, sempreché siano soddisfatte le condizioni di cui alla regola 9.1) e 2).[^28]
 
-5) [*Esigenze non adempite*] Se non sono adempite le esigenze dei capoversi 3) e 4) la registrazione internazionale è cancellata e non è pubblicata.[^28]
+5) [*Esigenze non adempite*] Se non sono adempite le esigenze dei capoversi 3) e 4) la registrazione internazionale è cancellata e non è pubblicata.[^29]
 
 ## Regola 17Pubblicazione della registrazione internazionale
 
@@ -309,7 +311,7 @@ Le comunicazioni indirizzate all’Ufficio internazionale vanno effettuate secon
 - i) se il depositario lo chiede, subito dopo la registrazione;
 - ii) fatto salvo il punto ii<sup>bis</sup>, se è stato chiesto il differimento della pubblicazione e la richiesta è stata accettata, subito dopo la data in cui è scaduto il periodo di differimento;
 - ii<sup>bis</sup>) se il depositario lo chiede, subito dopo la ricezione da parte dell’Ufficio internazionale di una tale richiesta;
-- iii) in tutti gli altri casi, 12 mesi dopo la data della registrazione internazionale o appena possibile dopo tale data.[^29]
+- iii) in tutti gli altri casi, 12 mesi dopo la data della registrazione internazionale o appena possibile dopo tale data.[^30]
 
 2) [*Contenuto della pubblicazione*] La pubblicazione della registrazione internazionale nel bollettino deve contenere:
 
@@ -355,13 +357,13 @@ Le comunicazioni indirizzate all’Ufficio internazionale vanno effettuate secon
   - iii) se il ritiro non concerne tutti i disegni o modelli industriali oggetto della registrazione internazionale, l’indicazione di quelli interessati dal ritiro o di quelli non interessati;
   - iv) la data in cui la registrazione internazionale produce gli stessi effetti della concessione della protezione in virtù della legislazione applicabile; e
   - v) la data in cui il rifiuto è stato ritirato.
-- c) Se la registrazione internazionale è stata modificata nell’ambito di una procedura presso l’Ufficio, la notifica deve contenere o indicare tutte le modifiche.[^30]
+- c) Se la registrazione internazionale è stata modificata nell’ambito di una procedura presso l’Ufficio, la notifica deve contenere o indicare tutte le modifiche.[^31]
 
 5) [*Iscrizione*] L’Ufficio internazionale iscrive nel registro internazionale ogni notifica ai sensi dei capoversi 1) c) ii), 2) o 4) pervenutagli, indicando, nel caso di una notifica di rifiuto, la data in cui tale notifica di rifiuto è stata spedita all’Ufficio internazionale.
 
 6) [*Trasmissione di copie delle notifiche*] L’Ufficio internazionale trasmette al titolare una copia delle notifiche ricevute ai sensi dei capoversi 1) c) ii), 2) o 4).
 
-## Regola 18<sup>bis</sup> [^31]Dichiarazione di concessione della protezione
+## Regola 18<sup>bis</sup> [^32]Dichiarazione di concessione della protezione
 
 1) [*Dichiarazione di concessione della protezione qualora non sia stata comunicata alcuna notifica di rifiuto*]
 
@@ -375,7 +377,7 @@ Le comunicazioni indirizzate all’Ufficio internazionale vanno effettuate secon
   - v) la data della dichiarazione.
 - c) Se la registrazione internazionale è stata modificata nell’ambito di una procedura presso l’Ufficio, la dichiarazione deve contenere o indicare tutte le modifiche.
 - d) In deroga alla lettera a), se si applica la regola 18.1)c)i) o ii), secondo il caso, o se la protezione è concessa ai disegni o modelli industriali a seguito di modifiche apportate nell’ambito di una procedura presso l’Ufficio, quest’ultimo è tenuto a trasmettere la dichiarazione di cui alla lettera a) all’Ufficio internazionale.
-- e) Il termine applicabile di cui alla lettera a) deve essere concesso in conformità con la regola 18.1)c)i) o ii), secondo il caso, per produrre gli stessi effetti della concessione della protezione in virtù della legislazione applicabile, per quanto concerne la designazione della parte contrante che ha fatto una dichiarazione in virtù di una delle regole summenzionate.[^32]
+- e) Il termine applicabile di cui alla lettera a) deve essere concesso in conformità con la regola 18.1)c)i) o ii), secondo il caso, per produrre gli stessi effetti della concessione della protezione in virtù della legislazione applicabile, per quanto concerne la designazione della parte contrante che ha fatto una dichiarazione in virtù di una delle regole summenzionate.[^33]
 
 2) [*Dichiarazione di concessione della protezione in seguito a un rifiuto*]
 
@@ -387,7 +389,7 @@ Le comunicazioni indirizzate all’Ufficio internazionale vanno effettuate secon
   - iii) se la dichiarazione non concerne tutti i disegni o modelli industriali oggetto della registrazione internazionale, quelli che concerne o non concerne;
   - iv) la data in cui la registrazione internazionale produce gli stessi effetti della concessione della protezione in virtù della legislazione applicabile; e
   - v) la data della dichiarazione.
-- c) Se la registrazione internazionale è stata modificata nell’ambito di una procedura presso l’Ufficio, la dichiarazione deve contenere o indicare tutte le modifiche.[^33]
+- c) Se la registrazione internazionale è stata modificata nell’ambito di una procedura presso l’Ufficio, la dichiarazione deve contenere o indicare tutte le modifiche.[^34]
 
 3) [*Iscrizione**, informazione del titolare e trasmissione di copie*] L’Ufficio internazionale iscrive nel registro internazionale tutte le dichiarazioni ricevute in virtù della presente regola, ne informa il titolare e, qualora la dichiarazione sia stata comunicata, o possa essere riprodotta, sotto forma di documento distinto, trasmette una copia di tale documento al titolare.
 
@@ -428,25 +430,29 @@ Le comunicazioni indirizzate all’Ufficio internazionale vanno effettuate secon
 
 1) [*Presentazione della domanda*]
 
-- a)
+- a)[^35]
   La domanda d’iscrizione di una modifica deve essere presentata all’Ufficio internazionale sul modulo ufficiale appropriato, se tale domanda concerne:
   - i) un cambiamento del titolare della registrazione internazionale per tutti o per una parte dei disegni o modelli industriali oggetto della registrazione internazionale;
   - ii) un cambiamento del nome o dell’indirizzo del titolare;
   - iii) una rinuncia alla registrazione internazionale nei confronti di una, di più o della totalità delle parti contraenti designate;
-  - iv) una limitazione, nei confronti di una, di più o della totalità delle parti contraenti designate, riguardante tutti o una parte dei disegni o modelli industriali oggetto della registrazione internazionale.
-- b)[^34]
+  - iv) una limitazione, nei confronti di una, di più o della totalità delle parti contraenti designate, riguardante tutti o una parte dei disegni o modelli industriali oggetto della registrazione internazionale;
+  - [tab] v) un cambiamento del nome o dell’indirizzo del rappresentante.
+- b)[^36]
   La domanda deve essere presentata e firmata dal titolare; una domanda d’iscrizione del cambiamento del titolare può tuttavia essere presentata dal nuovo proprietario, a condizione che sia:
   - i) firmata dal titolare; o
   - ii) firmata dal nuovo proprietario e accompagnata da un documento che dimostri che il nuovo proprietario risulta essere l’avente causa del titolare.
 
-2) [*Contenuto della domanda*] La domanda d’iscrizione di una modifica deve contenere o indicare, oltre alla modifica richiesta:
+2) [*Contenuto della domanda*]
 
-- i)[^35] il numero della registrazione internazionale in questione;
-- ii)[^36] il nome del titolare, tranne se la modifica riguarda il nome e l’indirizzo del rappresentante;
-- iii)[^37] in caso di cambiamento del titolare della registrazione internazionale, il nome e l’indirizzo, indicati conformemente alle istruzioni amministrative, nonché l’indirizzo di posta elettronica del nuovo proprietario della registrazione internazionale;
-- iv) in caso di cambiamento del titolare della registrazione internazionale, la o le parti contraenti nei confronti delle quali il nuovo proprietario adempie le condizioni per essere il titolare di una registrazione internazionale;
-- v) in caso di cambiamento del titolare della registrazione internazionale che non concerne tutti i disegni o modelli industriali e tutte le parti contraenti, i numeri dei disegni o modelli industriali e le parti contraenti designate interessate dal cambiamento del titolare; e
-- vi) l’importo degli emolumenti pagati e il modo di pagamento oppure le istruzioni atte a permettere il prelievo di tale importo dal conto aperto presso l’Ufficio internazionale, nonché l’identità dell’autore del pagamento o delle istruzioni.
+- a)
+  La domanda d’iscrizione di una modifica deve contenere o indicare, oltre alla modifica richiesta:
+  - i) il numero della registrazione internazionale in questione;
+  - ii) il nome del titolare o il nome del rappresentante se la modifica riguarda il nome e l’indirizzo del rappresentante;
+  - iii) in caso di cambiamento del titolare della registrazione internazionale, il nome e l’indirizzo, indicati conformemente alle istruzioni amministrative, nonché l’indirizzo di posta elettronica del nuovo proprietario della registrazione internazionale;
+  - iv) in caso di cambiamento del titolare della registrazione internazionale, la o le parti contraenti nei confronti delle quali il nuovo proprietario adempie le condizioni per essere il titolare di una registrazione internazionale;
+  - v) in caso di cambiamento del titolare della registrazione internazionale che non concerne tutti i disegni o modelli industriali e tutte le parti contraenti, i numeri dei disegni o modelli industriali e le parti contraenti designate interessate dal cambiamento del titolare; e
+  - vi) l’importo degli emolumenti pagati e il modo di pagamento oppure le istruzioni atte a permettere il prelievo di tale importo dal conto aperto presso l’Ufficio internazionale, nonché l’identità dell’autore del pagamento o delle istruzioni.
+- b) La domanda d’iscrizione di un cambiamento del titolare della registrazione internazionale può essere accompagnata da una comunicazione di costituzione di un rappresentante per il nuovo titolare. Sempreché siano adempiute le condizioni enunciate alla regola 3.2)b) e c), la data a partire dalla quale la costituzione di un rappresentante ha effetto è la data di iscrizione del cambiamento del titolare conformemente al capoverso 6)b). In tal caso, l’iscrizione del cambiamento del titolare nel registro internazionale indica la costituzione di un rappresentante.[^37]
 
 3) [*Domanda irricevibile*] Un cambiamento di titolare di una registrazione internazionale non può essere iscritto nei confronti di una parte contraente designata se tale parte contraente non è vincolata da un Atto a cui la parte contraente, o una delle parti contraenti, indicata giusta il capoverso 2) iv) è vincolata.
 
@@ -531,12 +537,13 @@ Sei mesi prima della scadenza di un periodo di cinque anni, l’Ufficio internaz
 
 ## Regola 26Pubblicazione[^42]
 
-1) *Informazioni concernenti le registrazioni internazionali*] L’Ufficio internazionale pubblica nel bollettino i dati pertinenti relativi:
+1) [*Informazioni concernenti le registrazioni internazionali*] L’Ufficio internazionale pubblica nel bollettino i dati pertinenti relativi:
 
 - i) alle registrazioni internazionali, conformemente alla regola 17;
 - ii) ai rifiuti, indicando se il riesame o il ricorso è possibile, ma senza pubblicare i motivi del rifiuto, e alle altre comunicazioni iscritte in virtù delle regole 18.5) e 18<sup>bis</sup>.3);
 - iii) alle invalidazioni iscritte in virtù della regola 20.2);
-- iv) ai cambiamenti del titolare e alle fusioni, alla modifica del nome o dell’indirizzo del titolare, alle rinunce e alle limitazioni iscritti in virtù della regola 21;
+- iv) ai cambiamenti iscritti in virtù della regola 21;
+- [tab] iv<sup>bis</sup>) alle costituzioni di rappresentanti iscritte in virtù della regola 3.3)a), tranne se sono pubblicate in virtù dei capoversi i) o iv), e alle loro cancellazioni fatte salve le cancellazioni d’ufficio in virtù della regola 3.5)a);
 - v) alle rettifiche effettuate in virtù della regola 22;
 - vi) ai rinnovi iscritti in virtù della regola 25.1);
 - vii) alle registrazioni internazionali che non sono state rinnovate;
@@ -545,7 +552,7 @@ Sei mesi prima della scadenza di un periodo di cinque anni, l’Ufficio internaz
 
 2) [*Informazioni concernenti le dichiarazioni; altre informazioni*] L’Ufficio internazionale pubblica sul sito Internet dell’Organizzazione ogni dichiarazione fatta da una parte contraente in virtù dell’Atto del 1999, dell’Atto del 1960 o del presente regolamento d’esecuzione nonché l’elenco dei giorni dell’anno civile in corso e di quello successivo, in cui è previsto che l’Ufficio internazionale non sarà aperto al pubblico.[^44]
 
-3) [*Modalità di pubblicazione del Bollettino*] Il Bollettino è pubblicato sul sito Internet dell’Organizzazione. La pubblicazione di ogni numero del Bollettino sostituisce l’invio del Bollettino di cui agli articoli 10.3)b) e 16.4) dell’Atto del 1999 e all’articolo 6.3)b) dell’Atto del 1960, e ai fini dell’articolo 8.2) dell’Atto del 1960, si ritiene che il Bollettino perviene ad ognuno degli Uffici interessati il giorno della sua pubblicazione sul sito Internet dell’Organizzazione.[^45]
+3) [*Modalità di pubblicazione del Bollettino*] Il Bollettino è pubblicato sul sito Internet dell’Organizzazione. La pubblicazione di ogni numero del Bollettino sostituisce l’invio del Bollettino di cui agli articoli 10.3)b), 16.4) e 17.5) dell’Atto del 1999 e all’articolo 6.3)b) dell’Atto del 1960, e ai fini dell’articolo 8.2) dell’Atto del 1960, si ritiene che il Bollettino perviene ad ognuno degli Uffici interessati il giorno della sua pubblicazione sul sito Internet dell’Organizzazione.[^45]
 
 # Capitolo 7: Emolumenti
 
@@ -783,28 +790,28 @@ Tariffe
 [^21]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 25 set. 2020, in vigore dal 1° feb. 2021 (RU 2021 106).
 [^22]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 1° ott. 2009, in vigore dal 1° gen. 2010 (RU 2011 969).
 [^23]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 2 ott. 2013, in vigore dal 1° gen. 2014 (RU 2014 2383).
-[^24]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 3 ott. 2007, in vigore dal 1° gen. 2008 (RU 2025 422).
-[^25]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 1° ott. 2009, in vigore dal 1° gen. 2010 (RU 2011 969).
-[^26]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 2 ott. 2013, in vigore dal 1° gen. 2014 (RU 2014 2383).
+[^24]: Nuovo testo giusta la cifra I della Dec. dell’Assemblea dell’Unione dell’Aja del 3 ott. 2007, in vigore dal 1° gen. 2008 (RU 2025 422).
+[^25]: Nuovo testo giusta la cifra II della Dec. dell’Assemblea dell’Unione dell’Aja dell’11 ott. 2016, in vigore dal 1° apr. 2023 (RU 2025 422).
+[^26]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 1° ott. 2009, in vigore dal 1° gen. 2010 (RU 2011 969).
 [^27]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 2 ott. 2013, in vigore dal 1° gen. 2014 (RU 2014 2383).
 [^28]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 2 ott. 2013, in vigore dal 1° gen. 2014 (RU 2014 2383).
-[^29]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja dell’8 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 910). Correzione del 18 nov. 2022 (RU 2022 689).
-[^30]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 30 set. 2014, in vigore dal 1° gen. 2015 (RU 2015 3715).
-[^31]: Introdotta dalla Dec. dell’Assemblea dell’Unione dell’Aja del 30 set. 2008, in vigore dal 1° gen. 2009 (RU 2011 963).
-[^32]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 30 set. 2014, in vigore dal 1° gen. 2015 (RU 2015 3715).
+[^29]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 2 ott. 2013, in vigore dal 1° gen. 2014 (RU 2014 2383).
+[^30]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja dell’8 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 910). Correzione del 18 nov. 2022 (RU 2022 689).
+[^31]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 30 set. 2014, in vigore dal 1° gen. 2015 (RU 2015 3715).
+[^32]: Introdotta dalla Dec. dell’Assemblea dell’Unione dell’Aja del 30 set. 2008, in vigore dal 1° gen. 2009 (RU 2011 963).
 [^33]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 30 set. 2014, in vigore dal 1° gen. 2015 (RU 2015 3715).
-[^34]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja dell’8 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 910). Correzione del 18 nov. 2022 (RU 2022 689).
-[^35]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 25 set. 2020, in vigore dal 1° feb. 2021 (RU 2021 106).
-[^36]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 25 set. 2020, in vigore dal 1° feb. 2021 (RU 2021 106).
-[^37]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 25 set. 2020, in vigore dal 1° feb. 2021 (RU 2021 106).
+[^34]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 30 set. 2014, in vigore dal 1° gen. 2015 (RU 2015 3715).
+[^35]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 22 lug. 2022, in vigore dal 1° apr. 2023 (RU 2023 140).
+[^36]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja dell’8 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 910). Correzione del 18 nov. 2022 (RU 2022 689).
+[^37]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 22 lug. 2022, in vigore dal 1° apr. 2023 (RU 2023 140).
 [^38]: Introdotta dalla Dec. dell’Assemblea dell’Unione dell’Aja dell’8 ott. 2021, in vigore dal 1° gen. 2022 (RU 2021 910). Correzione del 18 nov. 2022 (RU 2022 689).
 [^39]: Introdotta dalla Dec. dell’Assemblea dell’Unione dell’Aja del 5 ott. 2011, in vigore dal 1° gen. 2012 (RU 2012 2557).
 [^40]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 30 set. 2008, in vigore dal 1° gen. 2009 (RU 2011 963).
 [^41]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 5 ott. 2011, in vigore dal 1° gen. 2012 (RU 2012 2557).
 [^42]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 5 ott. 2011, in vigore dal 1° gen. 2012 (RU 2012 2557).
-[^43]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 2 ott. 2013, in vigore dal 1° gen. 2014 (RU 2014 2383).
+[^43]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 22 lug. 2022, in vigore dal 1° apr. 2023 (RU 2023 140).
 [^44]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 5 ott. 2011, in vigore dal 1° gen. 2012 (RU 2012 2557).
-[^45]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 5 ott. 2011, in vigore dal 1° gen. 2012 (RU 2012 2557).
+[^45]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 22 lug. 2022, in vigore dal 1° apr. 2023 (RU 2023 140).
 [^46]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 1° ott. 2009, in vigore dal 1° gen. 2010 (RU 2011 969).
 [^47]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 5 ott. 2011, in vigore dal 1° gen. 2012 (RU 2012 2557).
 [^48]: Nuovo testo giusta la Dec. dell’Assemblea dell’Unione dell’Aja del 5 ott. 2011, in vigore dal 1° gen. 2012 (RU 2012 2557).
