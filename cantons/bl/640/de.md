@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "640"
 title: "Bildungsgesetz"
 lang: "de"
-version: "2021-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/640/versions/3035/show_as_json"
+version: "2023-04-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/640/versions/3764/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2094"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Bildungsgesetz
 
-Vom 06.06.2002 (Stand 01.08.2021)
+Vom 06.06.2002 (Stand 01.04.2023)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
@@ -425,7 +425,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 ###### § 29 \* Schulkreise
 
-<sup>1</sup> Der Landrat legt die Schulkreise und innerhalb dieser die Schulstandorte der Sekundarschule fest[^4].
+<sup>1</sup> Der Landrat legt die Schulkreise und innerhalb dieser die Schulstandorte der Sekundarschule fest.[^4]
 
 ###### § 30 Schulort
 
@@ -894,7 +894,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 - d. das Amt für Volksschulen;
 - e. die Dienststelle Gymnasien;
 - f. das Amt für Berufsbildung und Berufsberatung;
-- g. das Statistische Amt.
+- g. das Amt für Daten und Statistik.
 
 <sup>3</sup> Schülerinnen und Schüler haben Zugriff auf die in der SAL vorhandenen eigenen Daten. Erziehungsberechtigten steht der Zugang zur SAL nur über den Account ihrer Kinder zur Verfügung.
 
@@ -1504,11 +1504,15 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 <sup>1</sup> Die bisherigen Schulpflegen und Aufsichtskommissionen werden mit Inkrafttreten des Bildungsgesetzes zu Schulräten.
 
-<sup>2</sup> Die Amtsperiode der Schulpflegen, welche am 31. Dezember 2003 ablaufen würde, und die Amtsperiode der Aufsichtskommissionen, welche am 31. März 2004 auslaufen würde, werden bis zum 31. Juli 2004 verlängert. Die nächste Amtsperiode der Schulräte beginnt am 1. August 2004.
+<sup>2</sup> Die nächste 4-jährige Amtsperiode der Schulräte der kantonalen Schulen und der kommunalen Schulen beginnt am 1. August 2024. Sofern sich die Einwohnergemeinde für ein Führungsmodell ohne Schulrat entscheidet, endet die Amtsperiode der Schulräte mit Inkrafttreten des neuen Führungsmodells. \*
 
 <sup>3</sup> Die bisherigen Sekundarschulpflegen sind nach Inkrafttreten des Bildungsgesetzes als Schulräte für die aus den bisherigen Real- und Sekundarschulen neu gebildeten Sekundarschulen zuständig.
 
 <sup>4</sup> Die gemäss Schulgesetz vom 26. April 1979[^23] ausschliesslich für Realschulen zuständigen Schulpflegen werden mit Inkrafttreten des Bildungsgesetzes aufgelöst.
+
+###### § 111b \* Schulführung der kommunalen Schulen gemäss Änderung des Bildungsgesetzes vom 15. September 2022 [LRV 2021/568]
+
+<sup>1</sup> Die Einwohnergemeinden müssen den Entscheid der Gemeindeversammlung über das künftige Führungsmodell der Primarstufe gemäss § 185b Gemeindegesetz bis spätestens am 31. Juli 2025 mit den gegebenenfalls notwendigen Erlassanpassungen umsetzen.
 
 ###### § 112 Bildungsrat
 
@@ -1622,7 +1626,7 @@ GS 34.0637
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/10027)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/18673)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -1908,6 +1912,9 @@ GS 34.0637
 | 11.06.2020 | 01.08.2021 | § 74 Abs. 3 | geändert | GS 2021.057 |
 | 11.06.2020 | 01.08.2021 | § 109a | eingefügt | GS 2021.057 |
 | 11.06.2020 | 01.08.2021 | Anhang 1 | Inhalt geändert | GS 2021.057 |
+| 15.09.2022 | 01.04.2023 | § 111 Abs. 2 | geändert | GS 2023.018 |
+| 15.09.2022 | 01.04.2023 | § 111b | eingefügt | GS 2023.018 |
+| 15.09.2022 | 01.04.2023 | Anhang 1 | Inhalt geändert | GS 2023.018 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -2151,6 +2158,8 @@ GS 34.0637
 | § 109a | 11.06.2020 | 01.08.2021 | eingefügt | GS 2021.057 |
 | § 110 | 21.06.2007 | 01.01.2010 | aufgehoben | GS 37.7 |
 | § 110a | 17.06.2010 | 01.08.2014 | eingefügt | GS 2014.068 |
+| § 111 Abs. 2 | 15.09.2022 | 01.04.2023 | geändert | GS 2023.018 |
+| § 111b | 15.09.2022 | 01.04.2023 | eingefügt | GS 2023.018 |
 | Titel 7.3.2 | 10.02.2011 | 01.08.2011 | geändert | GS 37.505 |
 | § 112a | 10.02.2011 | 01.08.2011 | totalrevidiert | GS 37.505 |
 | § 112b | 10.02.2011 | 01.08.2011 | totalrevidiert | GS 37.505 |
@@ -2193,28 +2202,29 @@ GS 34.0637
 | Anhang 1 | 31.10.2019 | 01.02.2020 | Inhalt geändert | GS 2020.002 |
 | Anhang 1 | 11.06.2020 | 01.12.2020 | Inhalt geändert | GS 2020.086 |
 | Anhang 1 | 11.06.2020 | 01.08.2021 | Inhalt geändert | GS 2021.057 |
+| Anhang 1 | 15.09.2022 | 01.04.2023 | Inhalt geändert | GS 2023.018 |
 
 [^1]: In der Volksabstimmung vom 22. September 2002 angenommen.
-[^2]: GS 2016.076, SGS 852
-[^3]: GS 2016.076, SGS 852
-[^4]: GS 37.174, SGS 642.1
+[^2]: SGS 852
+[^3]: SGS 852
+[^4]: SGS 642.1
 [^5]: SR 414.20
-[^6]: GS 32.1008, SGS 150
+[^6]: SGS 150
 [^7]: SR 831.10
-[^8]: GS 37.1165, SGS 162
-[^9]: GS 37.1165, SGS 162
-[^10]: GS 37.0174, SGS 642.1
-[^11]: GS 36.0854, SGS 681.22
-[^12]: GS 32.1008, SGS 150
+[^8]: SGS 162
+[^9]: SGS 162
+[^10]: SGS 642.1
+[^11]: SGS 681.22
+[^12]: SGS 150
 [^13]: GS 34.666
-[^14]: GS 29.677, SGS 175
+[^14]: SGS 175
 [^15]: GS 34.666
-[^16]: GS 24.293, SGS 180
+[^16]: SGS 180
 [^17]: GS 34.666
-[^18]: GS 27.169, SGS 640
-[^19]: GS 29.124, SGS 681
-[^20]: GS 26.112, SGS 664
-[^21]: GS 27.245, SGS 640.1
+[^18]: GS 27.169
+[^19]: GS 29.124
+[^20]: GS 26.112
+[^21]: GS 27.245
 [^22]: GS 27.169
 [^23]: GS 27.169
 [^24]: 1. August 2003.
