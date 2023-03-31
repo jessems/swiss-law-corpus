@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/823"
 title: "Legge federale del 3 ottobre 2008 sui sistemi d’informazione militari e su altri sistemi d’informazione nel DDPS (LSIM)"
 short: "LSIM"
 lang: "it"
-version: "2023-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/823/20230123/it/xml/fedlex-data-admin-ch-eli-cc-2009-823-20230123-it-xml-4.xml"
+version: "2023-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/823/20230401/it/xml/fedlex-data-admin-ch-eli-cc-2009-823-20230401-it-xml-4.xml"
 format: "akn"
 ---
 
 510.91
 
-Legge federale<br>sui sistemi d’informazione militari
+Legge federale<br>sui sistemi d’informazione militari e su altri sistemi <br>d’informazione nel DDPS
 
-(LSIM)
+(LSIM)[^1]
 
-del 3 ottobre 2008 (Stato 23 gennaio 2023)
+del 3 ottobre 2008 (Stato 1° aprile 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visti gli articoli 40 capoverso 2 e 60 capoverso 1 della Costituzione federale[^1];<br>visto il messaggio del Consiglio federale del 7 marzo 2008[^2],
+visti gli articoli 40 capoverso 2, 60 capoverso 1 e 173 capoverso 2 <br>della Costituzione federale[^2];[^3]<br>visto il messaggio del Consiglio federale del 7 marzo 2008[^4],
 
 decreta:
 
@@ -30,25 +30,25 @@ decreta:
 
 <sup>1</sup>
 
-La presente legge disciplina il trattamento di dati personali degni di particolare protezione e di profili della personalità (dati) nei sistemi d’informazione e nell’ambito dell’impiego di mezzi di sorveglianza dell’esercito e dell’amministrazione militare da parte di:
+La presente legge disciplina il trattamento di dati personali di persone fisiche e giuridiche (dati), compresi dati personali degni di particolare protezione, nei sistemi d’informazione e nell’ambito dell’impiego di mezzi di sorveglianza dell’esercito e del Dipartimento federale della difesa, della protezione della popolazione e dello sport (DDPS) da parte di:[^5]
 
 - a. autorità della Confederazione e dei Cantoni;
-- b. comandanti e organi di comando dell’esercito (comandi militari);
-- c. altri militari;
-- d. terzi che adempiono compiti in relazione con gli affari militari.
+- b.[^6] comandanti e organi di comando dell’esercito (comandi militari) nonché comandanti della protezione civile;
+- c.[^7] altri militari e militi della protezione civile;
+- d.[^8] terzi che adempiono compiti in relazione con gli affari militari e della protezione civile o per il DDPS.
 
-<sup>2</sup> La presente legge non si applica al Servizio informazioni.
+<sup>2</sup> La presente legge non si applica al trattamento dei dati da parte dei servizi informazioni.[^9]
 
-<sup>3</sup> Per quanto la presente legge non contenga norme speciali, è applicabile la legge federale del 19 giugno 1992[^3] sulla protezione dei dati.
+<sup>3</sup> Per quanto la presente legge non contenga norme speciali, è applicabile la legge federale del 19 giugno 1992[^10] sulla protezione dei dati (LPD).[^11]
 
 ###### Art. 2 Principi del trattamento dei dati
 
 <sup>1</sup>
 
-Per quanto necessario per adempiere i loro compiti legali o contrattuali, gli organi e le persone di cui all’articolo 1 capoverso 1 possono:
+Per quanto necessario per adempiere i loro compiti legali o contrattuali, nell’esercizio di sistemi di informazione o nell’impiego di mezzi di sorveglianza dell’esercito e del DDPS, gli organi e le persone di cui all’articolo 1 capoverso 1 possono:[^12]
 
-- a. trattare dati e in particolare renderli accessibili mediante procedura di richiamo se la presente legge o un’altra legge federale lo prevede espressamente;
-- b. utilizzare il numero AVS[^4] conformemente alle disposizioni della legge federale del 20 dicembre 1946[^5] sull’assicurazione per la vecchiaia e per i superstiti;
+- a.[^13] ...
+- b. utilizzare il numero AVS[^14] conformemente alle disposizioni della legge federale del 20 dicembre 1946[^15] sull’assicurazione per la vecchiaia e per i superstiti;
 - c. comunicare in forma elettronica i dati sempreché sia garantita un’adeguata protezione contro trattamenti non autorizzati.
 
 <sup>2</sup> Gli organi e le persone presso i quali i dati possono essere raccolti sono tenuti a comunicarli gratuitamente.
@@ -59,7 +59,7 @@ Per quanto necessario per adempiere i loro compiti legali o contrattuali, gli or
 
 <sup>5</sup> Le immagini che raffigurano persone in servizio militare univocamente identificabili possono essere pubblicate unicamente previo consenso scritto di quest’ultime.
 
-###### Art. 2a[^6] Trattamento di dati biometrici
+###### Art. 2a[^16] Trattamento di dati biometrici
 
 <sup>1</sup>
 
@@ -75,13 +75,11 @@ Gli organi responsabili secondo la presente legge possono trattare, a fini di co
 
 <sup>4</sup> I dati rilevati in occasione dell’identificazione biometrica sono distrutti un anno dopo il rilevamento.
 
-###### Art. 3 Esercizio dei sistemi d’informazione
-
-I sistemi d’informazione sono gestiti come applicazioni autonome o sulla piattaforma burotica da parte della Base d’aiuto alla condotta dell’esercito.
+###### Art. 3[^17]
 
 ###### Art. 4 Rete integrata di sistemi d’informazione
 
-<sup>1</sup> L’Aggruppamento Difesa e l’Aggruppamento armasuisse gestiscono una rete integrata dei sistemi d’informazione di cui ai capitoli 2–6.
+<sup>1</sup> Il DDPS e le sue unità amministrative gestiscono congiuntamente una rete integrata dei sistemi d’informazione disciplinati nella presente legge e nelle sue disposizioni d’esecuzione.[^18]
 
 <sup>2</sup>
 
@@ -94,25 +92,24 @@ I sistemi sono interconnessi in maniera da consentire agli organi e alle persone
 
 Il Consiglio federale può raggruppare, sostituire o sopprimere sistemi d’informazione a condizione che tali modifiche non comportino un’estensione della portata e dello scopo del trattamento dei dati, in particolare un’estensione dei diritti d’accesso.
 
-###### Art. 6 Trattamento dei dati nell’ambito della cooperazione internazionale
+###### Art. 6[^19] Trattamento dei dati nell’ambito della cooperazione internazionale
 
-<sup>1</sup> Le autorità e i comandi militari competenti sono autorizzati a trattare dati nell’ambito della cooperazione con autorità e comandi militari di altri Paesi nonché con organizzazioni internazionali, se una legge formale o un trattato internazionale sottoposto a referendum facoltativo lo prevede.
+Nell’ambito della cooperazione con autorità e comandi militari di altri Paesi nonché con organizzazioni internazionali, le autorità e i comandi militari competenti sono autorizzati a trattare dati e in particolare a comunicarli mediante procedura di richiamo, se ciò:
 
-<sup>2</sup> Le autorità e i comandi militari di altri Paesi, nonché le organizzazioni internazionali possono consultare i dati mediante procedura di richiamo unicamente se una legge formale o un trattato internazionale sottoposto a referendum facoltativo lo prevede.
+- a. è previsto in una legge in senso formale o in un trattato internazionale sottostante a referendum facoltativo; o
+- b. è previsto dalle disposizioni d’esecuzione emanate dal Consiglio federale relative alla presente legge o da un trattato internazionale concluso dal Consiglio federale, sempre che secondo la LPD[^20] per il trattamento di tali dati non sia necessaria una base legale figurante in una legge in senso formale.
 
 ###### Art. 7 Trattamento dei dati per il controllo interno e in relazione con lavori ai sistemi d’informazione
 
 <sup>1</sup> Per quanto necessario per adempiere i loro compiti di controllo, gli organi di controllo interni all’esercito e all’Amministrazione, nonché gli organi o le persone interni all’esercito e all’Amministrazione incaricati di verificare il rispetto delle prescrizioni in materia di protezione dei dati possono trattare dati.
 
-<sup>2</sup> Le persone incaricate di compiti di manutenzione, esercizio e programmazione possono trattare dati solo se è assolutamente necessario per adempiere i compiti e se la sicurezza dei dati è garantita. In tale ambito, i dati non possono essere modificati.
+<sup>2</sup> Le persone incaricate di compiti di manutenzione, esercizio e programmazione, inclusi i fornitori di prestazioni esterni incaricati a tal fine, possono trattare dati soltanto se è necessario per adempiere i compiti e se la sicurezza dei dati è garantita.[^21] In tale ambito, i dati non possono essere modificati.
 
-###### Art. 8 Conservazione, cancellazione, archiviazione e distruzione dei dati
+###### Art. 8[^22] Conservazione, archiviazione e distruzione dei dati
 
-<sup>1</sup> I dati sono conservati soltanto finché lo richiede lo scopo del trattamento.
+<sup>1</sup> I dati sono conservati soltanto finché necessario per lo scopo del trattamento.
 
-<sup>2</sup> I dati non più necessari sono cancellati; una volta trascorso il periodo di conservazione di tutti i dati interessati, i dati obbligatoriamente collegati fra loro in un sistema d’informazione sono cancellati in blocco.
-
-<sup>3</sup> I dati non più necessari e la relativa documentazione sono offerti all’Archivio federale per l’archiviazione. I dati e la documentazione che l’Archivio federale ha designato come non aventi valore archivistico sono distrutti.
+<sup>2</sup> I dati non più necessari sono offerti all’Archivio federale per l’archiviazione e in seguito distrutti.
 
 ###### Art. 9 Anonimizzazione
 
@@ -128,26 +125,17 @@ Non possono essere trattati dati concernenti:
 - b. le opinioni o attività filosofiche, politiche e sindacali;
 - c. l’appartenenza a una razza.
 
-###### Art. 11 Limitazioni del trattamento di dati
-
-<sup>1</sup> I dati concernenti la sfera intima possono essere comunicati o essere resi accessibili mediante procedura di richiamo soltanto sotto forma di valori numerici. Tali dati sono conservati al massimo per cinque anni.
-
-<sup>2</sup>
-
-I profili della personalità sono conservati al massimo:
-
-- a. sino al proscioglimento dall’obbligo di prestare servizio militare; o
-- b. per cinque anni dal termine dell’impiego presso l’Aggruppamento Difesa.
+###### Art. 11[^23]
 
 # Capitolo 2: Sistemi d’informazione per la gestione del personale
 
-## Sezione 1: Sistema di gestione del personale dell’esercito e della protezione civile[^7]
+## Sezione 1: Sistema di gestione del personale dell’esercito e della protezione civile[^24]
 
-###### Art. 12[^8] Organo responsabile
+###### Art. 12[^25] Organo responsabile
 
 L’Aggruppamento Difesa gestisce il Sistema di gestione del personale dell’esercito e della protezione civile (PISA).
 
-###### Art. 13[^9] Scopo
+###### Art. 13[^26] Scopo
 
 Il PISA serve all’adempimento dei seguenti compiti:
 
@@ -156,24 +144,39 @@ Il PISA serve all’adempimento dei seguenti compiti:
 - c. ammissione al servizio militare delle Svizzere, nonché delle Svizzere e degli Svizzeri all’estero;
 - d. attribuzione e assegnazione all’esercito o alla protezione civile;
 - e. controllo dell’adempimento dell’obbligo di prestare servizio militare o dell’obbligo di prestare servizio di protezione civile;
-- f. impedimento di abusi in materia d’indennità per perdita di guadagno nell’esercito o nella protezione civile;
+- f.[^27] applicazione dell’ordinamento delle indennità per perdita di guadagno nell’esercito o nella protezione civile;
 - g. controllo dell’impiego volontario nell’esercito o nella protezione civile;
 - h. pianificazione, gestione e controllo degli effettivi del personale dell’esercito e della protezione civile;
 - i. chiamata in servizio, differimento di servizi d’istruzione, dispensa o congedo dal servizio d’appoggio e dal servizio attivo nell’esercito;
 - j. chiamata in servizio, differimento di servizi nella protezione civile nonché congedo o dispensa da servizi nella protezione civile;
 - k. servizio dei morti e dei dispersi dell’esercito e della protezione civile;
 - l. impedimento di un abuso dell’arma personale;
-- m. selezione dei quadri, controllo della procedura per le qualificazioni e mutazioni, nonché controllo delle promozioni e delle nomine nell’esercito e nella protezione civile.
+- m. selezione dei quadri, controllo della procedura per le qualificazioni e mutazioni, nonché controllo delle promozioni e delle nomine nell’esercito e nella protezione civile;
+- n.[^28] esame e controllo dei contributi per la formazione;
+- o.[^29] gestione dei casi di assistenza psicologica di militari durante il servizio militare;
+- p.[^30] utilizzo dei dati del PISA in forma anonima per rispondere alle richieste di informazioni riguardo a valori numerici concernenti il DDPS.
 
-###### Art. 14[^10] Dati
+###### Art. 14[^31] Dati
 
 <sup>1</sup>
 
 Il PISA contiene i seguenti dati delle persone soggette all’obbligo di leva, delle persone soggette all’obbligo di prestare servizio militare, del personale previsto per il promovimento della pace nonché di civili assistiti dalla truppa o chiamati a partecipare a un impiego di durata limitata dell’esercito:
 
 - a. decisioni concernenti l’idoneità al servizio militare e al servizio di protezione civile, il profilo attitudinale e l’attribuzione;
+- a<sup>bis</sup>.[^32]
+  i dati rilevati in occasione del reclutamento mediante esami, test e colloqui e che fungono da base per le decisioni di cui alla lettera a, concernenti:
+  - 1. lo stato di salute: anamnesi, elettrocardiogramma, funzione polmonare, udito e vista, test d’intelligenza, test di comprensione di testi, questionario per l’individuazione di malattie psichiche ed esami di laboratorio e radiologici facoltativi,
+  - 2. le attitudini fisiche: la condizione fisica, considerata nelle sue componenti di resistenza, forza, velocità, nonché le capacità di coordinazione,
+  - 3. le attitudini intellettuali e la personalità: attitudini intellettuali generali, capacità di risolvere problemi, capacità di concentrazione e d’attenzione, flessibilità, scrupolosità e autoconsapevolezza, nonché predisposizione all’azione,
+  - 4. lo stato psichico: assenza di disturbi ansiosi, autoconsapevolezza, resistenza allo stress, stabilità emotiva e capacità di socializzare,
+  - 5. la competenza sociale: comportamento e sensibilità nella società, nella comunità e nel gruppo,
+  - 6. l’idoneità a esercitare determinate funzioni: esami attitudinali specifici, nella misura in cui tale idoneità non risulti dal profilo attitudinale secondo i numeri 1–5,
+  - 7. il potenziale di base per la funzione di quadro: attitudine a servire come sottufficiale, sottufficiale superiore o ufficiale,
+  - 8. l’interesse all’adempimento dell’obbligo di prestare servizio militare,
+  - 9. il rischio potenziale di abuso dell’arma personale;
 - b. dati concernenti il potenziale per la funzione di quadro, le valutazioni per una funzione di quadro e lo stato di servizio;
 - c. dati concernenti l’idoneità a esercitare determinate funzioni nonché funzioni speciali con esigenze più elevate, per quanto tale idoneità non risulti dal profilo attitudinale;
+- c<sup>bis</sup>.[^33] dati concernenti le istruzioni assolte e le autorizzazioni ottenute per il comando di sistemi militari;
 - d. dati concernenti lo statuto militare nonché l’ammissione al servizio civile;
 - e. dati concernenti avvisi di servizio e servizi prestati;
 - f. dati di controllo concernenti le ricerche effettuate quando il luogo di soggiorno è sconosciuto;
@@ -183,7 +186,8 @@ Il PISA contiene i seguenti dati delle persone soggette all’obbligo di leva, d
 - j. dati forniti volontariamente dalla persona interessata;
 - k. dati per il servizio dei morti e dei dispersi;
 - l. dati concernenti la consegna e il ritiro ordinario dell’arma personale e dell’arma in prestito, nonché dati concernenti decisioni in materia di ritiro cautelare e di ritiro definitivo dell’arma personale e dell’arma in prestito;
-- m. dati concernenti i procedimenti penali a carico di militari e persone soggette all’obbligo di leva e comunicazioni ai sensi dell’articolo 113 capoversi 7 e 8 della legge militare del 3 febbraio 1995[^11] (LM), sempre che sussistano seri segni o indizi che la persona interessata possa esporre a pericolo se stessa o terzi con l’arma personale.
+- m. dati concernenti i procedimenti penali a carico di militari e persone soggette all’obbligo di leva e comunicazioni ai sensi dell’articolo 113 capoversi 7 e 8 della legge militare del 3 febbraio 1995[^34] (LM), sempre che sussistano seri segni o indizi che la persona interessata possa esporre a pericolo se stessa o terzi con l’arma personale;
+- n.[^35] dati per l’esame e il controllo di domande di riscossione di contributi per la formazione.
 
 <sup>2</sup>
 
@@ -209,14 +213,30 @@ Il PISA contiene i seguenti dati delle persone soggette all’obbligo di prestar
 - k. dati per il servizio dei morti e dei dispersi;
 - l. dati di controllo concernenti le ricerche effettuate quando il luogo di soggiorno è sconosciuto.
 
+<sup>4</sup>
+
+Il PISA contiene i seguenti dati delle persone assistite dal Servizio psicopedagogico dell’esercito (SPP):
+
+- a. dati concernenti l’incorporazione, il grado, la funzione e l’istruzione nell’esercito;
+- b.
+  i dati psicologici seguenti:
+  - 1. dati concernenti lo stato psichico,
+  - 2. dati concernenti le caratteristiche psichiche rilevati a fini anamnestico-biografici,
+  - 3. risultati di test psicologici,
+  - 4. certificati di specialisti civili in psicologia;
+- c. dati sanitari di carattere psicologico o psichiatrico necessari per l’adempimento dei compiti di cui all’articolo 13;
+
+- d. corrispondenza con le persone assistite nonché con gli organi interessati;
+- e. dati forniti volontariamente dalle persone assistite.[^36]
+
 ###### Art. 15 Raccolta dei dati
 
 <sup>1</sup>
 
-L’Aggruppamento Difesa, i comandanti di circondario e gli organi responsabili della protezione civile in seno alla Confederazione e ai Cantoni raccolgono i dati per il PISA presso:[^12]
+L’Aggruppamento Difesa, i comandanti di circondario e gli organi responsabili della protezione civile in seno alla Confederazione e ai Cantoni raccolgono i dati per il PISA presso:[^37]
 
 - a. la persona interessata o il suo rappresentante legale;
-- b.[^13] le autorità competenti per i registri degli abitanti secondo la legge del 23 giugno 2006[^14] sull’armonizzazione dei registri;
+- b.[^38] le autorità competenti per i registri degli abitanti secondo la legge del 23 giugno 2006[^39] sull’armonizzazione dei registri;
 - c. i comandi militari;
 - d. le competenti unità amministrative della Confederazione e dei Cantoni;
 - e. le autorità penali civili e militari, nonché le autorità preposte alla giurisdizione amministrativa;
@@ -227,57 +247,74 @@ L’Aggruppamento Difesa, i comandanti di circondario e gli organi responsabili 
 
 Il PISA può essere collegato con i seguenti sistemi d’informazione della Confederazione e dei Cantoni, per consentire agli organi e alle persone competenti di trasferire da un sistema all’altro i dati che possono essere registrati in ambedue i sistemi d’informazione:
 
-- a. Sistema di gestione dei corsi (art. 72 cpv. 1<sup>bis</sup> della legge federale del 4 ottobre 2002[^15] sulla protezione della popolazione e sulla protezione civile);
+- a.[^40] sistema di gestione dei corsi (art. 93 cpv. 2 della legge federale del 20 dicembre 2019[^41] sulla protezione della popolazione e sulla protezione civile; LPPC);
 - b. i sistemi d’informazione dei Cantoni impiegati per i controlli, la tenuta dei conti e l’allarme nell’ambito della protezione civile; e
-- c. i sistemi d’informazione dei Comuni e delle amministrazioni militari cantonali.[^16]
+- c. i sistemi d’informazione dei Comuni e delle amministrazioni militari cantonali.[^42]
 
-<sup>3</sup> Il PISA può inoltre essere collegato con il registro centrale delle prestazioni correnti dell’Ufficio centrale di compensazione (art. 71 cpv. 4 lett. b della legge federale del 20 dicembre 1946[^17] sull’assicurazione per la vecchiaia e per i superstiti) per consentire agli organi e alle persone competenti di trasferire dal PISA al suddetto registro i dati che vi possono essere registrati.[^18]
+<sup>3</sup> Il PISA può inoltre essere collegato con il registro centrale delle prestazioni correnti dell’Ufficio centrale di compensazione (art. 71 cpv. 4 lett. b della legge federale del 20 dicembre 1946[^43] sull’assicurazione per la vecchiaia e per i superstiti) per consentire agli organi e alle persone competenti di trasferire dal PISA al suddetto registro i dati che vi possono essere registrati.[^44]
+
+<sup>4</sup>
+
+Il SPP raccoglie i dati di cui all’articolo 14 capoverso 4 presso:
+
+- a. la persona da esso assistita;
+- b. i superiori militari della persona assistita;
+- c. il Servizio medico militare;
+- d. terzi, sempre che la persona assistita abbia dato il suo consenso.[^45]
 
 ###### Art. 16 Comunicazione dei dati
 
 <sup>1</sup>
 
-L’Aggruppamento Difesa rende accessibili mediante procedura di richiamo i dati del PISA agli organi seguenti:[^19]
+L’Aggruppamento Difesa rende accessibili mediante procedura di richiamo i dati del PISA, fatta eccezione per quelli di cui all’articolo 14 capoverso 4, agli organi e alle persone seguenti, nella misura in cui questi dati siano necessari per adempiere i loro compiti legali o contrattuali:[^46]
 
 - a. alle autorità militari;
 - b. ai comandi militari;
-- b<sup>bis</sup>.[^20] agli organi incaricati del reclutamento;
+- b<sup>bis</sup>.[^47] agli organi e alle persone incaricati del reclutamento;
 - c. agli organi della Confederazione e dei Cantoni competenti per la riscossione della tassa d’esenzione;
 - d. alla giustizia militare;
-- e. all’Ufficio federale del servizio civile (CIVI)[^21];
-- f.[^22] agli organi responsabili della protezione civile in seno alla Confederazione e ai Cantoni;
-- g.[^23] alle autorità responsabili dello svolgimento dei controlli di sicurezza relativi alle persone;
-- h.[^24] all’Ufficio centrale di compensazione, per impedire abusi in materia d’indennità per perdita di guadagno;
-- i.[^25] al Servizio delle attività informative della Confederazione per accertare l’identità di persone che, sulla base di riscontri su minacce per la sicurezza interna o esterna ai sensi dell’articolo 6 capoverso 1 lettera a della legge federale del 25 settembre 2015[^26] sulle attività informative, possono rappresentare una minaccia anche per la sicurezza dell’esercito;
-- j.[^27] all’assicurazione militare, se ciò è necessario per il trattamento di casi assicurativi.
+- e. all’Ufficio federale del servizio civile (CIVI)[^48];
+- f.[^49] agli organi responsabili della protezione civile in seno alla Confederazione e ai Cantoni;
+- g.[^50] alle autorità responsabili dello svolgimento dei controlli di sicurezza relativi alle persone;
+- h.[^51] all’Ufficio centrale di compensazione per l’applicazione dell’ordinamento delle indennità per perdita di guadagno;
+- i.[^52] al Servizio delle attività informative della Confederazione per accertare l’identità di persone che, sulla base di riscontri su minacce per la sicurezza interna o esterna ai sensi dell’articolo 6 capoverso 1 lettera a della legge federale del 25 settembre 2015[^53] sulle attività informative (LAIn), possono rappresentare una minaccia per la sicurezza dell’esercito;
+- j.[^54] all’assicurazione militare, se ciò è necessario per il trattamento di casi assicurativi.
 
-<sup>1bis</sup> L’Ufficio centrale di compensazione può comunicare i dati di cui al capoverso 1 lettera h alle casse di compensazione AVS competenti.[^28]
+<sup>1bis</sup> L’Ufficio centrale di compensazione può comunicare i dati di cui al capoverso 1 lettera h alle casse di compensazione AVS competenti.[^55]
+
+<sup>1</sup>
+
+<sup>ter</sup> Il SPP rende accessibili mediante procedura di richiamo i dati di cui all’articolo 14 capoverso 4 agli organi e alle persone seguenti:
+
+- a. agli specialisti del SPP competenti per l’assistenza psicologica dei militari;
+- b. agli organi e ai medici incaricati del reclutamento;
+- c. agli organi competenti per il Servizio medico militare.[^56]
 
 <sup>2</sup>
 
-L’Aggruppamento Difesa e gli organi responsabili della protezione civile in seno alla Confederazione e ai Cantoni comunicano i dati del PISA relativi ai rispettivi settori agli organi e alle persone seguenti:[^29]
+L’Aggruppamento Difesa e gli organi responsabili della protezione civile in seno alla Confederazione e ai Cantoni comunicano i dati del PISA relativi ai rispettivi settori agli organi e alle persone seguenti:[^57]
 
 - a.
-  alle autorità istruttorie penali e alle autorità di perseguimento penale:[^30]
+  alle autorità istruttorie penali e alle autorità di perseguimento penale:[^58]
   - 1. se ciò è necessario per l’istruzione e se la gravità o la natura del reato giustificano l’informazione, o
-  - 2.[^31] se durante il servizio militare o durante il servizio di protezione civile è stato commesso un reato sottoposto alla giurisdizione civile;
-- b.[^32] ...
-- c.[^33] all’Ufficio federale della dogana e della sicurezza dei confini, se ciò è ne-cessario per impieghi d’appoggio dei militari;
+  - 2.[^59] se durante il servizio militare o durante il servizio di protezione civile è stato commesso un reato sottoposto alla giurisdizione civile;
+- b.[^60] ...
+- c.[^61] all’Ufficio federale della dogana e della sicurezza dei confini, se ciò è ne-cessario per impieghi d’appoggio dei militari;
 - d. a terzi, se ciò è necessario per adempiere i loro compiti legali o contrattuali.
 
 <sup>3</sup>
 
-L’Aggruppamento Difesa comunica agli organi e alle persone seguenti i dati del PISA qui appresso:[^34]
+L’Aggruppamento Difesa comunica agli organi e alle persone seguenti i dati del PISA qui appresso:[^62]
 
 - a. alle associazioni militari e società di tiro: l’indirizzo, il grado e l’incorporazione di persone soggette all’obbligo di prestare servizio militare, per favorire nuove adesioni e la sottoscrizione di abbonamenti, nonché per le attività fuori del servizio;
 - b. ai media: il cognome, il grado e l’incorporazione in occasione di promozioni e nomine;
-- c.[^35] all’organo della Confederazione competente per il casellario giudiziale informatizzato VOSTRA: le generalità necessarie per l’adempimento dell’obbligo di comunicazione giusta l’articolo 59 della legge del 17 giugno 2016[^36] sul casellario giudiziale;
+- c.[^63] all’organo della Confederazione competente per il casellario giudiziale informatizzato VOSTRA: le generalità necessarie per l’adempimento dell’obbligo di comunicazione giusta l’articolo 59 della legge del 17 giugno 2016[^64] sul casellario giudiziale;
 - d. all’organo competente per la contrassegnazione delle uniformi e del materiale personale: il cognome e il nome nonché, per il materiale personale, il numero AVS;
-- e.[^37] all’Ufficio centrale Armi e alle autorità cantonali competenti: la decisione concernente i motivi d’impedimento alla consegna dell’arma personale e la decisione concernente il suo ritiro cautelare o definitivo.
+- e.[^65] all’Ufficio centrale Armi e alle autorità cantonali competenti: la decisione concernente i motivi d’impedimento alla consegna dell’arma personale e la decisione concernente il suo ritiro cautelare o definitivo.
 
-<sup>3bis</sup> I dati di cui al capoverso 3 lettera e sono comunicati alla banca dati di cui all’articolo 32*a* capoverso 1 lettera d della legge del 20 giugno 1997[^38] sulle armi (LArm) attraverso il sistema d’informazione per la gestione integrata delle risorse (PSN).[^39]
+<sup>3bis</sup> I dati di cui al capoverso 3 lettera e sono comunicati alla banca dati di cui all’articolo 32*a* capoverso 1 lettera d della legge del 20 giugno 1997[^66] sulle armi (LArm) attraverso il sistema d’informazione per la gestione integrata delle risorse (PSN).[^67]
 
-<sup>4</sup> I militari possono in ogni momento far bloccare, mediante comunicazione scritta all’Aggruppamento Difesa, la comunicazione dei dati di cui al capoverso 3 lettere a e b.[^40]
+<sup>4</sup> I militari possono in ogni momento far bloccare, mediante comunicazione scritta all’Aggruppamento Difesa, la comunicazione dei dati di cui al capoverso 3 lettere a e b.[^68]
 
 ###### Art. 17 Conservazione dei dati
 
@@ -285,23 +322,27 @@ L’Aggruppamento Difesa comunica agli organi e alle persone seguenti i dati del
 
 I dati del PISA concernenti reati, decisioni e misure penali possono essere conservati soltanto se, sulla base di tali dati:
 
-- a.[^41] è stata emanata una decisione di non reclutamento, esclusione o degradazione ai sensi della LM[^42];
+- a.[^69] è stata emanata una decisione di non reclutamento, esclusione o degradazione ai sensi della LM[^70];
 - b. è stata emanata una decisione concernente l’idoneità alla promozione o alla nomina ai sensi della LM;
 - c. in occasione del controllo di sicurezza relativo alle persone, la dichiarazione di sicurezza non è stata rilasciata o è stata vincolata a riserve; o
 - d. è stata emanata una decisione concernente l’esistenza di motivi d’impedimento alla cessione dell’arma personale;
-- e.[^43] è stata emanata una decisione concernente l’esclusione dal servizio di protezione civile secondo la legge federale del 4 ottobre 2002[^44] sulla protezione della popolazione e sulla protezione civile.
+- e.[^71] è stata emanata una decisione concernente l’esclusione dal servizio di protezione civile secondo la LPPC[^72].
 
 <sup>2</sup> I dati del tiro obbligatorio fuori del servizio sono conservati per cinque anni dal momento della loro iscrizione.
 
-<sup>3</sup> I dati concernenti lo svincolo dalla cittadinanza svizzera e il decesso sono tenuti sino all’anno in cui la persona interessata sarebbe stata prosciolta per motivi d’età dall’obbligo di prestare servizio militare o dall’obbligo di prestare servizio di protezione civile.[^45]
+<sup>3</sup> I dati concernenti lo svincolo dalla cittadinanza svizzera e il decesso sono tenuti sino all’anno in cui la persona interessata sarebbe stata prosciolta per motivi d’età dall’obbligo di prestare servizio militare o dall’obbligo di prestare servizio di protezione civile.[^73]
 
 <sup>4</sup> I dati forniti volontariamente sono distrutti su richiesta della persona interessata.
 
-<sup>4bis</sup> I dati relativi al ritiro cautelare e al ritiro definitivo dell’arma personale o dell’arma in prestito nonché alle circostanze connesse al ritiro sono conservati per vent’anni a decorrere dal proscioglimento dall’obbligo di prestare servizio militare.[^46]
+<sup>4bis</sup> I dati relativi al ritiro cautelare e al ritiro definitivo dell’arma personale o dell’arma in prestito nonché alle circostanze connesse al ritiro sono conservati per vent’anni a decorrere dal proscioglimento dall’obbligo di prestare servizio militare.[^74]
 
-<sup>5</sup> Gli altri dati del PISA sono conservati per cinque anni a decorrere dal proscioglimento dall’obbligo di prestare servizio militare o dall’obbligo di prestare servizio di protezione civile.[^47]
+<sup>4ter</sup> I dati di cui all’articolo 14 capoverso 1 lettera a<sup>bis</sup>, che sono al tempo stesso dati sanitari di cui all’articolo 26 capoverso 2, sono conservati fino alla comunicazione al Sistema d’informazione medica dell’esercito (MEDISA), al massimo però per una settimana dalla fine del reclutamento.[^75]
 
-## Sezione 1a:[^48] Sistema d’informazione Gestione dei servizi
+<sup>4quater</sup> I dati di cui all’articolo 14 capoverso 4 sono conservati per cinque anni al massimo a decorrere dalla conclusione del periodo d’assistenza.[^76]
+
+<sup>5</sup> Gli altri dati del PISA sono conservati per cinque anni al massimo a decorrere dal proscioglimento dall’obbligo di prestare servizio militare o dall’obbligo di prestare servizio di protezione civile.[^77]
+
+## Sezione 1a:[^78] Sistema d’informazione Gestione dei servizi
 
 ###### Art. 17a Organo responsabile
 
@@ -403,80 +444,15 @@ Rende accessibili alle unità amministrative competenti della Confederazione, de
 
 I dati del GDS sono conservati per cinque anni al massimo a decorrere dal proscioglimento dall’obbligo di prestare servizio militare o dall’obbligo di prestare servizio di protezione civile o dalla conclusione dell’impiego, del periodo di assistenza o del ricorso a terzi.
 
-## Sezione 2: Sistema d’informazione per il reclutamento
+## Sezione 2: ...
 
-###### Art. 18 Organo responsabile
-
-L’Aggruppamento Difesa[^49] gestisce un sistema d’informazione per il reclutamento (ITR).
-
-###### Art. 19 Scopo
-
-L’ITR serve all’esecuzione del reclutamento delle persone soggette all’obbligo di leva e del personale previsto per il promovimento della pace.
-
-###### Art. 20 Dati
-
-<sup>1</sup>
-
-L’ITR contiene i seguenti dati delle persone soggette all’obbligo di leva e del personale previsto per il promovimento della pace:
-
-- a. decisioni concernenti l’idoneità al servizio militare e al servizio di protezione civile, il profilo attitudinale e l’attribuzione;
-- b. dati forniti volontariamente dalla persona interessata.
-
-<sup>2</sup>
-
-L’ITR contiene inoltre i dati rilevati in occasione del reclutamento mediante esami, test e colloqui e che fungono da base per le decisioni di cui al capoverso 1 lettera a. Tali dati concernono:
-
-- a. lo stato di salute: anamnesi, elettrocardiogramma, funzione polmonare, udito e vista, test d’intelligenza, test di comprensione di testi, questionario per l’individuazione di malattie psichiche ed esami di laboratorio e radiologici facoltativi;
-- b. le attitudini fisiche: la condizione fisica, considerata nelle sue componenti di resistenza, forza, velocità, nonché le capacità di coordinazione;
-- c. le attitudini intellettuali e la personalità: attitudini intellettuali generali, capacità di risolvere problemi, capacità di concentrazione e d’attenzione, flessibilità, scrupolosità e autoconsapevolezza, nonché predisposizione all’azione;
-- d. lo stato psichico: assenza di disturbi ansiosi, resistenza allo stress, stabilità emotiva e capacità di socializzare;
-- e. la competenza sociale: comportamento e sensibilità nella società, nella comunità e nel gruppo;
-- f. l’idoneità a esercitare determinate funzioni: esami attitudinali specifici per quanto tale idoneità non risulti dal profilo attitudinale secondo le lettere a–e;
-- g. il potenziale di base per la funzione di quadro: attitudine a servire come sottufficiale, sottufficiale superiore o ufficiale;
-- h. l'interesse all’adempimento dell’obbligo di prestare servizio militare;
-- i. il rischio potenziale di abuso dell’arma personale.
-
-###### Art. 21 Raccolta dei dati
-
-L’Aggruppamento Difesa raccoglie i dati per l’ITR presso:
-
-- a. la persona interessata o il suo rappresentante legale;
-- b. il controllo degli abitanti;
-- c. i comandi di circondario dei Cantoni;
-- d. gli organi e le persone incaricate del reclutamento;
-- e. le persone di referenza indicate dalla persona interessata.
-
-###### Art. 22 Comunicazione dei dati
-
-<sup>1</sup> L’Aggruppamento Difesa rende accessibili mediante procedura di richiamo i dati dell’ITR agli organi e ai medici incaricati del reclutamento.
-
-<sup>2</sup>
-
-L’Aggruppamento Difesa comunica le decisioni concernenti l’idoneità al servizio militare e al servizio di protezione civile agli organi seguenti:
-
-- a. agli organi della Confederazione e dei Cantoni competenti per la riscossione della tassa d’esenzione;
-- b. alle autorità militari e comandi militari competenti per la tenuta dei controlli militari e l’istruzione, per quanto concerne le persone dichiarate abili al servizio militare;
-- c. alle autorità della protezione civile del Cantone di domicilio competenti per la tenuta dei controlli e l’istruzione, per quanto concerne le persone dichiarate abili al servizio di protezione civile;
-- d. al CIVI, per quanto concerne le persone che hanno presentato una domanda di ammissione al servizio civile.
-
-<sup>3</sup>
-
-L’Aggruppamento Difesa comunica il profilo attitudinale e l’attribuzione agli organi seguenti:
-
-- a. alle autorità militari e comandi militari competenti per la tenuta dei controlli militari e l’istruzione, per quanto concerne le persone dichiarate abili al servizio militare;
-- b. alle autorità della protezione civile del Cantone di domicilio competenti per la tenuta dei controlli e l’istruzione, per quanto concerne le persone dichiarate abili al servizio di protezione civile.
-
-<sup>4</sup> I risultati dei test di cui all’articolo 20 capoverso 2 lettere d e e possono essere comunicati soltanto sotto forma di valori numerici. La comunicazione degli altri dati sanitari è retta dall’articolo 28.
-
-###### Art. 23 Conservazione dei dati
-
-I dati dell’ITR sono conservati per una settimana dalla fine del reclutamento.
+###### Art. 18 a 23[^79]
 
 ## Sezione 3: Sistema d’informazione medica dell’esercito
 
-###### Art. 24 Organo responsabile
+###### Art. 24[^80] Organo responsabile
 
-L’organo competente per il servizio sanitario dell’esercito gestisce un sistema d’informazione medica dell’esercito (Sistema d’informazione medica dell’esercito, MEDISA).
+L’Aggruppamento Difesa gestisce il MEDISA.
 
 ###### Art. 25 Scopo
 
@@ -503,7 +479,7 @@ Sono dati sanitari:
 
 - a. i dati del questionario medico consegnato durante la manifestazione informativa;
 - b. i dati relativi allo stato di salute e alle caratteristiche psichiche;
-- b<sup>bis</sup>.[^50] i dati concernenti i risultati dei controlli di sicurezza relativi alle persone e i motivi d’impedimento alla consegna dell’arma personale ai sensi dell’articolo 113 LM[^51] necessari all’apprezzamento dell’idoneità al servizio e dell’idoneità a prestare servizio;
+- b<sup>bis</sup>.[^81] i dati concernenti i risultati dei controlli di sicurezza relativi alle persone e i motivi d’impedimento alla consegna dell’arma personale ai sensi dell’articolo 113 LM[^82] necessari all’apprezzamento dell’idoneità al servizio e dell’idoneità a prestare servizio;
 - c. i certificati e le perizie medici;
 - d. i certificati e i pareri di specialisti non medici;
 - e. altri dati concernenti la persona e relativi allo stato di salute fisico o mentale delle persone sottoposte all’apprezzamento o in cura.
@@ -519,43 +495,43 @@ Il MEDISA contiene inoltre i seguenti dati delle persone soggette all’obbligo 
 
 ###### Art. 27 Raccolta dei dati
 
-L’Aggruppamento Difesa raccoglie i dati per il MEDISA:[^52]
+L’Aggruppamento Difesa raccoglie i dati per il MEDISA presso:[^83]
 
 - a. la persona interessata o il suo rappresentante legale;
 - b. le competenti unità amministrative della Confederazione e dei Cantoni;
 - c. i comandi militari;
 - d. i medici curanti e i medici incaricati di una perizia;
 - e. le persone di referenza indicate dalla persona interessata;
-- f.[^53] in casi d’emergenza, presso i medici curanti e i medici incaricati di una perizia, nonché le istituzioni mediche, della sanità civile; queste persone e istituzioni sono autorizzate, in caso d’emergenza, a fornire informazioni.
+- f.[^84] in casi d’emergenza, presso i medici curanti e i medici incaricati di una perizia, nonché le istituzioni mediche, della sanità civile; queste persone e istituzioni sono autorizzate, in caso d’emergenza, a fornire informazioni.
 
 ###### Art. 28 Comunicazione dei dati
 
 <sup>1</sup>
 
-L’organo competente per il servizio sanitario dell’esercito rende accessibili mediante procedura di richiamo i dati del MEDISA agli organi e alle persone seguenti:[^54]
+L’Aggruppamento Difesa rende accessibili mediante procedura di richiamo i dati del MEDISA agli organi e alle persone seguenti:[^85]
 
 - a. al medico in capo dell’esercito;
 - b. ai medici competenti per l’apprezzamento dell’idoneità al servizio e dell’idoneità a prestare servizio, nonché per le cure e al loro personale ausiliario;
-- c. agli specialisti del Servizio psicopedagogico (SPP) competenti per l’assistenza psicologica dei militari;
+- c.[^86] agli specialisti del SPP competenti per l’assistenza psicologica dei militari;
 - d. ai medici competenti per gli accertamenti dell’Istituto di medicina aeronautica e al loro personale ausiliario;
-- e.[^55] all’assicurazione militare, se ciò è necessario per il trattamento di casi assicurativi.
+- e.[^87] all’assicurazione militare, se ciò è necessario per il trattamento di casi assicurativi.
 
 <sup>2</sup>
 
-L’organo competente per il servizio sanitario dell’esercito comunica i dati sanitari agli organi e alle persone seguenti:
+L’Aggruppamento Difesa comunica i dati sanitari agli organi e alle persone seguenti:[^88]
 
-- a.[^56] ai medici curanti, ai medici incaricati di una perizia e alle istituzioni mediche della sanità civile, sempre che al riguardo la persona interessata abbia dato il suo consenso per scritto o che sia dato un caso d’emergenza;
+- a.[^89] ai medici curanti, ai medici incaricati di una perizia e alle istituzioni mediche della sanità civile, sempre che al riguardo la persona interessata abbia dato il suo consenso per scritto o che sia dato un caso d’emergenza;
 - b. ai tribunali civili e militari, nonché alle autorità giudiziarie nell’ambito di procedure giudiziarie e amministrative, in quanto il diritto procedurale preveda per i medici un obbligo di informare;
-- c. alle autorità della Confederazione e dei Cantoni competenti per la riscossione della tassa d’esenzione, se necessario per l’esenzione dalla tassa conformemente all’articolo 4 capoverso 1 lettera b della legge federale del 12 giugno 1959[^57] sulla tassa d’esenzione dall’obbligo militare;
-- d.[^58] ...
-- e. ai medici incaricati dal CIVI, se necessario per visite mediche e misure mediche ai sensi dell’articolo 33 della legge federale del 6 ottobre 1995[^59] sul servizio civile;
-- f.[^60] all’Ufficio centrale Armi e alle autorità cantonali competenti, i motivi medici che impediscono la consegna o che giustificano il ritiro ordinario, cautelare o definitivo dell’arma personale.
+- c. alle autorità della Confederazione e dei Cantoni competenti per la riscossione della tassa d’esenzione, se necessario per l’esenzione dalla tassa conformemente all’articolo 4 capoverso 1 lettera b della legge federale del 12 giugno 1959[^90] sulla tassa d’esenzione dall’obbligo militare;
+- d.[^91] ...
+- e. ai medici incaricati dal CIVI, se necessario per visite mediche e misure mediche ai sensi dell’articolo 33 della legge federale del 6 ottobre 1995[^92] sul servizio civile;
+- f.[^93] all’Ufficio centrale Armi e alle autorità cantonali competenti, i motivi medici che impediscono la consegna o che giustificano il ritiro ordinario, cautelare o definitivo dell’arma personale.
 
-<sup>2bis</sup> I dati di cui al capoverso 2 lettera f sono comunicati alla banca dati di cui all’articolo 32*a* capoverso 1 lettera d LArm[^61] attraverso il PSN.[^62]
+<sup>2bis</sup> I dati di cui al capoverso 2 lettera f sono comunicati alla banca dati di cui all’articolo 32*a* capoverso 1 lettera d LArm[^94] attraverso il PSN.[^95]
 
 <sup>3</sup>
 
-L’organo competente per il servizio sanitario dell’esercito comunica le decisioni concernenti l’idoneità al servizio militare e al servizio di protezione civile agli organi seguenti:
+L’Aggruppamento Difesa comunica le decisioni concernenti l’idoneità al servizio militare e al servizio di protezione civile agli organi seguenti:[^96]
 
 - a. agli organi della Confederazione e dei Cantoni competenti per la riscossione della tassa d’esenzione;
 - b. alle autorità militari e comandi militari competenti per la tenuta dei controlli e l’istruzione;
@@ -563,24 +539,24 @@ L’organo competente per il servizio sanitario dell’esercito comunica le deci
 
 <sup>4</sup>
 
-L’organo competente per il servizio sanitario dell’esercito comunica al CIVI:
+L’Aggruppamento Difesa comunica al CIVI:[^97]
 
 - a. le decisioni concernenti l’idoneità al servizio militare e al servizio di protezione civile di persone che hanno presentato una domanda di ammissione al servizio civile;
 - b. le decisioni concernenti la capacità lavorativa di persone soggette all’obbligo di prestare servizio civile.
 
 ###### Art. 29 Conservazione dei dati
 
-<sup>1</sup> I dati del MEDISA sono conservati per 40 anni a decorrere dal proscioglimento dall’obbligo di prestare servizio militare, ma al massimo sino alla data in cui la persona interessata compie 80 anni.[^63]
+<sup>1</sup> I dati del MEDISA sono conservati per 40 anni a decorrere dal proscioglimento dall’obbligo di prestare servizio militare, ma al massimo sino alla data in cui la persona interessata compie 80 anni.[^98]
 
-<sup>2</sup> I dati di civili assistiti dalla truppa o chiamati a partecipare a un impiego di durata limitata dell’esercito sono conservati per 40 anni a decorrere dalla conclusione del periodo d’assistenza o dell’impiego, ma al massimo sino alla data in cui la persona interessata compie 80 anni.[^64]
+<sup>2</sup> I dati di civili assistiti dalla truppa o chiamati a partecipare a un impiego di durata limitata dell’esercito sono conservati per 40 anni a decorrere dalla conclusione del periodo d’assistenza o dell’impiego, ma al massimo sino alla data in cui la persona interessata compie 80 anni.[^99]
 
 <sup>3</sup> Se a una persona sono applicabili i capoversi 1 e 2, i dati sanitari sono conservati sino alla scadenza dei due termini.
 
 ## Sezione 4: Sistemi d’informazione per la registrazione dei pazienti
 
-###### Art. 30 Organo responsabile
+###### Art. 30[^100] Organo responsabile
 
-Gli organi delle piazze d’armi competenti per il servizio sanitario e gli ospedali militari gestiscono ognuno in maniera decentralizzata un sistema d’informazione per la registrazione dei pazienti (ISPE).
+In ogni piazza d’armi e in ogni ospedale militare l’Aggruppamento Difesa gestisce in maniera decentralizzata un sistema d’informazione per la registrazione dei pazienti (ISPE).
 
 ###### Art. 31 Scopo
 
@@ -603,7 +579,7 @@ Gli ISPE contengono i seguenti dati:
 
 ###### Art. 33 Raccolta dei dati
 
-Gli organi competenti per gli ISPE raccolgono i dati presso:
+L’Aggruppamento Difesa raccoglie i dati per gli ISPE presso:[^101]
 
 - a. la persona interessata;
 - b. i medici curanti e il loro personale ausiliario.
@@ -618,75 +594,19 @@ Gli organi competenti per gli ISPE raccolgono i dati presso:
 
 I dati degli ISPE sono conservati per due anni a decorrere dalla conclusione della scuola o dall’uscita dall’ospedale militare.
 
-## Sezione 5: Banca dati di documentazione dei casi del Servizio psicopedagogico
+## Sezione 5: ...
 
-###### Art. 36 Organo responsabile
-
-Il SPP dell’esercito gestisce una banca dati per la documentazione dei casi (Banca dati di documentazione dei casi SPP).
-
-###### Art. 37 Scopo
-
-La Banca dati di documentazione dei casi SPP serve all’adempimento dei seguenti compiti:
-
-- a. gestione dei casi di assistenza psicologica di militari durante il servizio militare;
-- b. apprezzamento dell’idoneità dei militari a prestare servizio;
-- c. ricerca nel campo della psicopedagogia militare.
-
-###### Art. 38 Dati
-
-<sup>1</sup>
-
-La Banca dati di documentazione dei casi SPP contiene i seguenti dati:
-
-- a. dati concernenti l’incorporazione, il grado, la funzione e l’istruzione nell’esercito;
-- b. dati psicologici;
-- c. dati sanitari di carattere psicologico o psichiatrico necessari per l’adempimento dei compiti di cui all’articolo 37;
-- d. corrispondenza con le persone assistite nonché con gli organi interessati;
-- e. dati forniti volontariamente dalle persone assistite.
-
-<sup>2</sup>
-
-I dati psicologici di cui al capoverso 1 lettera c comprendono:
-
-- a. dati concernenti lo stato psichico del militare;
-- b. dati concernenti le caratteristiche psichiche rilevati a fini anamnestico-biografici;
-- c. risultati di test psicologici;
-- d. certificati di specialisti civili in psicologia.
-
-###### Art. 39 Raccolta dei dati
-
-Il SPP raccoglie i dati necessari per la Banca dati di documentazione dei casi SPP presso:
-
-- a. i militari interessati;
-- b. i superiori militari;
-- c. il Servizio medico militare;
-- d. terzi, sempre che il militare abbia dato il suo consenso.
-
-###### Art. 40 Comunicazione dei dati
-
-<sup>1</sup>
-
-Il SPP rende accessibili mediante procedura di richiamo i dati della Banca dati di documentazione dei casi SPP agli organi e alle persone seguenti:
-
-- a. agli specialisti del SPP competenti per l’assistenza psicologica dei militari;
-- b. agli organi e ai medici incaricati del reclutamento;
-- c. agli organi competenti per il Servizio medico militare.
-
-<sup>2</sup> Il SPP comunica il risultato dell’apprezzamento dell’idoneità a prestare servizio alle autorità militari e ai comandi militari competenti per la tenuta dei controlli e l’istruzione.
-
-###### Art. 41 Conservazione dei dati
-
-I dati della Banca dati di documentazione dei casi SPP sono conservati per cinque anni a decorrere dalla conclusione del periodo d’assistenza.
+###### Art. 36 a 41[^102]
 
 ## Sezione 6: Sistema d’informazione di medicina aeronautica
 
-###### Art. 42 Organo responsabile
+###### Art. 42[^103] Organo responsabile
 
-L’Istituto di medicina aeronautica gestisce un sistema d’informazione di medicina aeronautica (MEDIS FA[^65]).
+L’Aggruppamento Difesa gestisce il sistema d’informazione di medicina aeronautica (MEDIS FA).
 
 ###### Art. 43 Scopo
 
-Il MEDIS FA serve all’adempimento dei seguenti compiti:
+Il MEDIS FA[^104] serve all’adempimento dei seguenti compiti:
 
 - a. accertamento dell’idoneità dei candidati all’istruzione aeronautica preparatoria e degli aspiranti membri del personale aeronavigante dell’esercito;
 - b. verifica periodica dell’idoneità medica al volo degli aspiranti membri del personale aeronavigante dell’esercito e del personale aeronavigante dell’esercito;
@@ -713,7 +633,7 @@ Il MEDIS FA contiene i seguenti dati:
 
 ###### Art. 45 Raccolta dei dati
 
-L’Istituto di medicina aeronautica raccoglie i dati per il MEDIS FA presso:
+L’Aggruppamento Difesa raccoglie i dati per il MEDIS FA presso:[^105]
 
 - a. la persona interessata o il suo rappresentante legale;
 - b. le competenti unità amministrative della Confederazione e dei Cantoni;
@@ -724,49 +644,49 @@ L’Istituto di medicina aeronautica raccoglie i dati per il MEDIS FA presso:
 
 <sup>1</sup>
 
-L’Istituto di medicina aeronautica rende accessibili mediante procedura di richiamo i dati del MEDIS FA alle persone seguenti, nella misura in cui ne necessitino per adempiere i rispettivi compiti legali:
+L’Aggruppamento Difesa rende accessibili mediante procedura di richiamo i dati del MEDIS FA alle persone seguenti, nella misura in cui ne necessitino per adempiere i rispettivi compiti legali:[^106]
 
 - a. al medico in capo dell’esercito;
 - b. ai medici competenti per l’apprezzamento dell’idoneità al servizio e dell’idoneità a prestare servizio;
 - c. ai medici competenti per le cure della persona interessata;
-- d. al personale ausiliario dei medici di cui alle lettere a–c.[^66]
+- d. al personale ausiliario dei medici di cui alle lettere a–c.[^107]
 
-<sup>2</sup> L’Istituto di medicina aeronautica consente ai medici curanti e ai medici incaricati di una perizia nonché ai medici dell’assicurazione militare di consultare i dati del MEDIS FA in presenza di un medico o di uno psicologo dell’Istituto.
+<sup>2</sup> L’Aggruppamento Difesa consente ai medici curanti e ai medici incaricati di una perizia nonché ai medici dell’assicurazione militare di consultare i dati del MEDIS FA in presenza di un medico o di uno psicologo dell’Istituto di medicina aeronautica.[^108]
 
-###### Art. 47 Conservazione dei dati
+###### Art. 47[^109] Conservazione dei dati
 
-<sup>1</sup> L’Istituto di medicina aeronautica conserva i dati medici e psicologici in un archivio specifico.
+<sup>1</sup> I dati delle persone in servizio di volo e delle persone soggette all’obbligo di prestare servizio militare sono conservati per 40 anni a decorrere dal proscioglimento dal servizio di volo o dall’obbligo di prestare servizio militare, ma al massimo sino alla data in cui la persona interessata compie 80 anni. I dati delle altre persone sono conservati per cinque anni.
 
-<sup>2</sup> I dati delle persone in servizio di volo e delle persone soggette all’obbligo di prestare servizio militare sono conservati per 40 anni a decorrere dal proscioglimento dal servizio di volo o dall’obbligo di prestare servizio militare, ma al massimo sino alla data in cui la persona interessata compie 80 anni. I dati delle altre persone sono conservati per cinque anni.[^67]
+<sup>2</sup> Se alla scadenza del periodo di conservazione secondo il capoverso 1 la persona interessata è ancora in cura o in assistenza presso l’Istituto di medicina aeronautica, i suoi dati sono conservati per dieci anni dalla fine della cura o dell’assistenza.
 
-## Sezione 7: Sistema d’informazione per le valutazioni relative al distaccamento d’esplorazione dell’esercito
+## Sezione 7: Sistema d’informazione Personale d’impiego del comando forze speciali[^110]
 
-###### Art. 48 Organo responsabile
+###### Art. 48[^111] Organo responsabile
 
-L’Aggruppamento Difesa[^68] gestisce un sistema d’informazione per le valutazioni relative al distaccamento d’esplorazione dell’esercito (EAAD).
+L’Aggruppamento Difesa gestisce il sistema d’informazione Personale d’impiego del comando forze speciali (SIPI CFS).
 
-###### Art. 49[^69] Scopo
+###### Art. 49[^112] Scopo
 
-L’EAAD serve:
+Il SIPI CFS serve:
 
-- a. alla valutazione psicologico-psichiatrica e medica degli aspiranti membri del distaccamento d’esplorazione dell’esercito;
-- b. alla valutazione dell’idoneità all’impiego dei membri del distaccamento d’esplorazione dell’esercito;
+- a. alla valutazione psicologico-psichiatrica e medica degli aspiranti membri del distaccamento d’esplorazione dell’esercito e del distaccamento speciale della polizia militare;
+- b. alla valutazione dell’idoneità all’impiego dei membri del distaccamento d’esplorazione dell’esercito e del distaccamento speciale della polizia militare;
 - c. alla valutazione dell’idoneità all’impiego di singole persone del comando forze speciali impiegate per l’appoggio all’impiego.
 
-###### Art. 50[^70] Dati
+###### Art. 50[^113] Dati
 
-L’EAAD contiene i dati per la valutazione e l’apprezzamento della capacità all’impiego rilevati mediante esami, test e colloqui per la stima biostatistica della capacità di resistenza e del rischio di cedimento nel corso dell’impiego.
+Il SIPI CFS contiene i dati per la valutazione e l’apprezzamento della capacità all’impiego rilevati mediante esami, test e colloqui per la stima biostatistica della capacità di resistenza e del rischio di cedimento nel corso dell’impiego.
 
 ###### Art. 51 Raccolta dei dati
 
-L’Aggruppamento Difesa raccoglie i dati per l’EAAD presso:
+L’Aggruppamento Difesa raccoglie i dati per il SIPI CFS presso:[^114]
 
 - a. la persona interessata;
 - b. terzi, previo consenso della persona interessata.
 
-###### Art. 52[^71] Comunicazione dei dati
+###### Art. 52[^115] Comunicazione dei dati
 
-<sup>1</sup> L’Aggruppamento Difesa rende accessibili mediante procedura di richiamo i dati dell’EAAD agli psicologi incaricati della valutazione e al medico in seno alle Operazioni speciali.
+<sup>1</sup> L’Aggruppamento Difesa rende accessibili mediante procedura di richiamo i dati del SIPI CFS agli psicologi incaricati della valutazione e al medico in seno alle Operazioni speciali.[^116]
 
 <sup>2</sup> Il rapporto di valutazione è elaborato nel MEDIS FA al termine della valutazione.
 
@@ -774,34 +694,40 @@ L’Aggruppamento Difesa raccoglie i dati per l’EAAD presso:
 
 <sup>1</sup> I dati degli aspiranti respinti sono conservati sino al passaggio in giudicato della decisione.
 
-<sup>2</sup> I dati dei membri del distaccamento d’esplorazione dell’esercito e i dati di persone del comando forze speciali impiegate per l’appoggio all’impiego sono conservati sino alla loro uscita dal distaccamento d’esplorazione dell’esercito o dal comando forze speciali.[^72]
+<sup>2</sup> I dati dei membri del distaccamento d’esplorazione dell’esercito, dei membri del distaccamento speciale della polizia militare e delle persone del comando forze speciali impiegate per l’appoggio all’impiego sono conservati sino alla loro uscita dal rispettivo distaccamento o dal comando forze speciali.[^117]
 
-## Sezione 8: Sistema d’informazione del settore sociale
+## Sezione 8: Sistema d’informazione per la consulenza sociale[^118]
 
-###### Art. 54 Organo responsabile
+###### Art. 54[^119] Organo responsabile
 
-Il Servizio sociale dell’esercito (SSEs) gestisce un sistema d’informazione del settore sociale (ISB).
+L’Aggruppamento Difesa gestisce un sistema d’informazione per la consulenza sociale (ISB).
 
-###### Art. 55 Scopo
+###### Art. 55[^120] Scopo
 
-L’ISB serve al sostegno amministrativo della consulenza e dell’assistenza sociale di militari nonché di pazienti militari e dei loro superstiti.
+L’ISB serve al sostegno amministrativo della consulenza e dell’assistenza sociale di militari, di militi della protezione civile, di membri del Servizio della Croce Rossa, di persone in servizio di promovimento della pace, di membri della giustizia militare, di pazienti militari nonché dei parenti e superstiti delle persone summenzionate.
 
-###### Art. 56 Dati
+###### Art. 56[^121] Dati
 
-L’ISB contiene indicazioni concernenti il sostegno finanziario fornito.
+L’ISB contiene indicazioni concernenti il sostegno finanziario fornito e la gestione dei casi, appunti sulla conduzione di colloqui nonché atti e documenti personali necessari per la valutazione di una consulenza o di un’assistenza sociale.
 
-###### Art. 57 Raccolta dei dati
+###### Art. 57[^122] Raccolta dei dati
 
-Il SSEs raccoglie i dati per l’ISB presso:
+L’Aggruppamento Difesa raccoglie i dati per l’ISB presso:
 
 - a. la persona interessata o il suo rappresentante legale;
 - b. i comandi militari;
 - c. le competenti unità amministrative della Confederazione e dei Cantoni;
-- d. le persone di referenza indicate dalla persona interessata.
+- d. le persone di referenza indicate dalla persona interessata;
+- e. il PISA.
 
-###### Art. 58 Comunicazione dei dati
+###### Art. 58[^123] Comunicazione dei dati
 
-Il SSEs rende accessibili i dati dell’ISB ai propri collaboratori mediante procedura di richiamo.
+L’Aggruppamento Difesa rende accessibili i dati dell’ISB agli organi e alle persone seguenti mediante procedura di richiamo:
+
+- a. ai collaboratori del Servizio sociale dell’esercito;
+- b. ai militari incorporati presso lo stato maggiore specializzato del Servizio sociale dell’esercito;
+- c. al servizio specializzato Donne nell’esercito e diversità i dati relativi ai rispettivi clienti;
+- d. all’Assistenza spirituale dell’esercito i dati relativi ai rispettivi clienti.
 
 ###### Art. 59 Conservazione dei dati
 
@@ -830,9 +756,9 @@ L’IPV contiene:
 - c. dati concernenti l’impiego nell’esercito e nella protezione civile;
 - d. dati concernenti lo statuto militare e l’ammissione al servizio civile;
 - e. dati concernenti la carriera professionale;
-- f.[^73] dati concernenti la formazione professionale, la formazione professionale continua, nonché la valutazione;
+- f.[^124] dati concernenti la formazione professionale, la formazione professionale continua, nonché la valutazione;
 - g. dati concernenti le conoscenze linguistiche;
-- g<sup>bis</sup>.[^74] dati concernenti le aspirazioni riguardo alla futura attività professionale, a formazioni e a formazioni continue;
+- g<sup>bis</sup>.[^125] dati concernenti le aspirazioni riguardo alla futura attività professionale, a formazioni e a formazioni continue;
 - h. dati concernenti la pianificazione dei servizi con gli impieghi previsti, le istruzioni e le assenze per ferie;
 - i. dati per il calcolo degli stipendi;
 - j. dati forniti volontariamente dalla persona interessata.
@@ -849,7 +775,7 @@ L’Aggruppamento Difesa raccoglie i dati per l’IPV presso:
 - d. i superiori militari e civili della persona interessata;
 - e. le persone di referenza indicate dalla persona interessata.
 
-<sup>2</sup> I dati di cui all’articolo 62 contenuti nel sistema di gestione del personale BV PLUS sono resi accessibili all’IPV mediante procedura di richiamo.
+<sup>2</sup> I dati di cui all’articolo 62 contenuti nel sistema d’informazione per la gestione dei dati del personale (IGDP) sono resi accessibili all’IPV mediante procedura di richiamo.[^126]
 
 ###### Art. 64 Comunicazione dei dati
 
@@ -867,13 +793,13 @@ L’Aggruppamento Difesa rende accessibili mediante procedura di richiamo i dati
 
 <sup>1</sup> I dati dell’IPV sono conservati per cinque anni al massimo a decorrere dalla conclusione dell’impiego presso l’Aggruppamento Difesa.
 
-<sup>2</sup> I dati dei candidati che non sono stati assunti sono cancellati al più tardi dopo sei mesi.
+<sup>2</sup> I dati dei candidati che non sono stati assunti sono distrutti al più tardi dopo sei mesi.[^127]
 
 ## Sezione 10: Sistema d’informazione per la gestione del personale per impieghi all’estero
 
 ###### Art. 66 Organo responsabile
 
-L’Aggruppamento Difesa gestisce un sistema d’informazione per la gestione del personale per il servizio di promovimento della pace (PERAUS).
+L’Aggruppamento Difesa[^128] gestisce un sistema d’informazione per la gestione del personale per il servizio di promovimento della pace (PERAUS).
 
 ###### Art. 67 Scopo
 
@@ -896,7 +822,7 @@ Il PERAUS contiene i seguenti dati:
 - g. indicazioni concernenti il rapporto di lavoro, segnatamente il contratto di lavoro, la descrizione del posto o decisioni fondate su una valutazione del personale;
 - h. qualificazioni della persona interessata rilasciate dalle organizzazioni partner;
 - i. dati concernenti l’esecuzione e i risultati dei controlli di sicurezza relativi alle persone;
-- j. dati di cui agli articoli 27 e 28 della legge del 24 marzo 2000[^75] sul personale federale (LPers);
+- j. dati di cui agli articoli 27 e 28 della legge del 24 marzo 2000[^129] sul personale federale (LPers);
 - k. dati forniti volontariamente dalla persona interessata;
 - l. dati per il servizio dei morti e dei dispersi;
 - m. l’appartenenza religiosa.
@@ -936,13 +862,13 @@ I dati del PERAUS sono conservati per cinque anni al massimo a decorrere dall’
 
 ## Sezione 1: Sistema d’informazione e d’impiego del Servizio sanitario coordinato
 
-###### Art. 72 Organo responsabile
+###### Art. 72[^130] Organo responsabile
 
-L’organo competente dell’esercito per il Servizio sanitario coordinato (SSC) gestisce un sistema d’informazione e d’impiego del Servizio sanitario coordinato (SII-SSC).
+L’Aggruppamento Difesa gestisce un sistema d’informazione e d’impiego del Servizio sanitario coordinato (SII-SSC).
 
 ###### Art. 73 Scopo
 
-Il SII-SSC serve all’incaricato del Consiglio federale per il SSC e agli organi civili e militari incaricati della pianificazione, della preparazione e dell’esecuzione di misure sanitarie (partner SSC) per la gestione di eventi di rilevanza sanitaria, nell’ambito dei seguenti compiti:
+Il SII-SSC serve all’incaricato del Consiglio federale per il Servizio sanitario coordinato (SSC) e agli organi civili e militari incaricati della pianificazione, della preparazione e dell’esecuzione di misure sanitarie (partner SSC) per la gestione di eventi di rilevanza sanitaria, nell’ambito dei seguenti compiti:[^131]
 
 - a. migliore assistenza possibile dei pazienti in tutte le situazioni;
 - b. appoggio alle forze d’intervento e agli organi di condotta civili e militari;
@@ -971,7 +897,7 @@ Il SII-SSC contiene i seguenti dati del personale medico:
 - a. dati concernenti la funzione e l’istruzione civile o militare;
 - b. dati concernenti l’impiego nell’esercito e nella protezione civile;
 - c. dati concernenti lo statuto militare e l’ammissione al servizio civile;
-- d. dati ai sensi dell’articolo 51 della legge del 23 giugno 2006[^76] sulle professioni mediche, indispensabili per la gestione medica e tecnica di attrezzature del servizio sanitario e veterinario, nonché dei servizi di salvataggio e di trasfusione del sangue della sanità pubblica;
+- d. dati ai sensi dell’articolo 51 della legge del 23 giugno 2006[^132] sulle professioni mediche, indispensabili per la gestione medica e tecnica di attrezzature del servizio sanitario e veterinario, nonché dei servizi di salvataggio e di trasfusione del sangue della sanità pubblica;
 - e. dati forniti volontariamente dalla persona interessata.
 
 <sup>4</sup>
@@ -1020,117 +946,124 @@ I dati del SII-SSC sono accessibili mediante procedura di richiamo agli organi e
 
 ## Sezione 2: ...
 
-###### Art. 78 a 83[^77]
+###### Art. 78 a 83[^133]
 
-## Sezione 3: Sistema d’informazione per l’amministrazione dei servizi[^78]
+## Sezione 3: Sistema d’informazione per l’amministrazione dei servizi[^134]
 
 ###### Art. 84 Organo responsabile
 
-L’Aggruppamento Difesa gestisce un sistema d’informazione per l’amministrazione dei servizi (MIL[^79] Office) e lo mettono a disposizione dei comandi militari.
+L’Aggruppamento Difesa[^135] gestisce un sistema d’informazione per l’amministrazione dei servizi (MIL[^136] Office) e lo mettono a disposizione dei comandi militari.
 
 ###### Art. 85 Scopo
 
-Il MIL Office serve all’amministrazione e all’esercizio delle scuole e dei corsi, in particolare per:[^80]
+<sup>1</sup>
+
+Il MIL Office serve all’amministrazione e all’esercizio delle scuole e dei corsi, in particolare per:[^137]
 
 - a. aggiornare e ampliare i dati ottenuti presso il sistema PISA;
 - b. amministrare i giorni di servizio;
 - c. tenere la contabilità della truppa;
-- d.[^81] registrare le qualificazioni e le proposte d’avanzamento;
+- d.[^138] registrare le qualificazioni e le proposte d’avanzamento;
 - e. compilare automaticamente i formulari;
-- f.[^82] condurre e gestire l’unità;
-- g.[^83] gestire le assenze e le convocazioni;
-- h.[^84] tenere il registro delle punizioni nell’ambito dell’ordinamento disciplinare secondo l’articolo 205 del Codice penale militare del 13 giugno 1927[^85].
+- f.[^139] condurre e gestire l’unità;
+- g.[^140] gestire le assenze e le convocazioni;
+- h.[^141] tenere il registro delle punizioni nell’ambito dell’ordinamento disciplinare secondo l’articolo 205 del Codice penale militare del 13 giugno 1927[^142].
+
+<sup>2</sup> Il MIL Office serve inoltre per l’applicazione dell’ordinamento delle indennità per perdita di guadagno.[^143]
 
 ###### Art. 86 Dati
 
-Il MIL Office contiene i seguenti dati:[^86]
+Il MIL Office contiene i seguenti dati:[^144]
 
-- a. dati concernenti l’incorporazione, il grado, la funzione e l’istruzione;
-- b.[^87] dati concernenti le qualificazioni e le proposte d’avanzamento;
+- a.[^145] generalità, indirizzo e dati di contatto;
+- a<sup>bis</sup>.[^146] dati concernenti l’incorporazione, il grado, la funzione e l’istruzione;
+- b.[^147] dati concernenti le qualificazioni e le proposte d’avanzamento;
 - c. dati concernenti i conteggi del soldo e delle spese;
 - d. referti sanitari concernenti le limitazioni dell’idoneità a prestare servizio;
 - e. dati forniti volontariamente dalla persona interessata;
-- f.[^88] dati concernenti i procedimenti disciplinari;
-- g.[^89] dati concernenti le assenze e le convocazioni.
+- f.[^148] dati concernenti i procedimenti disciplinari;
+- g.[^149] dati concernenti le assenze e le convocazioni,
+- h.[^150] dati per l’amministrazione e l’attribuzione di materiale dell’esercito.
 
 ###### Art. 87 Raccolta dei dati
 
 I comandi militari raccolgono i dati per il MIL Office presso:
 
-- a. la persona interessata;
+- a.[^151] la persona interessata; questa può trasmettere i dati anche volontariamente tramite un portale elettronico gestito dall’Aggruppamento Difesa;
 - b. i superiori militari della persona interessata;
 - c. il sistema PISA.
 
-###### Art. 88 Comunicazione dei dati
+###### Art. 88[^152] Comunicazione dei dati
 
 I comandi militari comunicano i dati del MIL Office agli organi e alle persone seguenti:
 
 - a. agli organi e alle persone competenti per la pianificazione delle carriere;
 - b. agli organi e alle persone competenti per gli impieghi;
-- c. agli organi e alle persone competenti per la tenuta dei controlli militari.
+- c. agli organi e alle persone competenti per la tenuta dei controlli militari;
+- d. all’Ufficio centrale di compensazione per l’applicazione dell’ordinamento delle indennità per perdita di guadagno, i dati di cui all’articolo 86 lettere a, a<sup>bis</sup>, c e g.
 
-###### Art. 89[^90] Conservazione dei dati
+###### Art. 89[^153] Conservazione dei dati
 
 I dati del MIL Office sono conservati per cinque anni; per i dati concernenti i procedimenti disciplinari il termine decorre dalla fine del procedimento.
 
-## Sezione 4: Sistema d’informazione per la gestione delle competenze[^91]
+## Sezione 4: Sistema d’informazione per la gestione delle competenze[^154]
 
-###### Art. 90[^92] Organo responsabile
+###### Art. 90[^155] Organo responsabile
 
-La Segreteria generale del Dipartimento federale della difesa, della protezione della popolazione e dello sport (DDPS) gestisce un sistema d’informazione per la gestione delle competenze (ISKM) e lo mette a disposizione dei responsabili del personale..
+La Segreteria generale del DDPS gestisce un sistema d’informazione per la gestione delle competenze (ISKM) e lo mette a disposizione dei responsabili del personale.
 
 ###### Art. 91 Scopo
 
-L’ISKM serve all’adempimento dei seguenti compiti:[^93]
+L’ISKM serve all’adempimento dei seguenti compiti:[^156]
 
-- a.[^94] sostegno allo sviluppo del personale, in particolare alla pianificazione e allo sviluppo dei quadri, in seno al DDPS;
+- a.[^157] sostegno allo sviluppo del personale, in particolare alla pianificazione e allo sviluppo dei quadri, in seno al DDPS;
 - b. gestione dei posti chiave;
 - c. ricerca e gestione dei candidati per i posti chiave.
 
 ###### Art. 92 Dati
 
-L’ISKM contiene i seguenti dati:[^95]
+L’ISKM contiene i seguenti dati:[^158]
 
 - a. sesso, appartenenza religiosa e stato civile;
 - b. dati concernenti la formazione scolastica e accademica;
 - c. dati concernenti funzioni professionali attuali e precedenti e attività extraprofessionali;
 - d. dati concernenti le conoscenze linguistiche;
 - e. dati concernenti l’incorporazione, il grado, la funzione, l’istruzione e la carriera nell’esercito;
-- f.[^96] profili dei collaboratori, con indicazioni concernenti le competenze personali, sociali, di condotta, metodologiche e specialistiche;
+- f.[^159] profili dei collaboratori, con indicazioni concernenti le competenze personali, sociali, di condotta, metodologiche e specialistiche;
 - g. dati concernenti l’idoneità alla successione e la pianificazione delle successioni.
 
 ###### Art. 93 Raccolta dei dati
 
-La Segreteria generale del DDPS e i responsabili del personale del DDPS raccolgono i dati per l’ISKM[^97] presso:
+La Segreteria generale del DDPS e i responsabili del personale del DDPS raccolgono i dati per l’ISKM[^160] presso:
 
 - a. la persona interessata;
 - b. i superiori civili e militari della persona interessata.
 
-###### Art. 94[^98] Comunicazione dei dati
+###### Art. 94[^161] Comunicazione dei dati
 
-La Segreteria generale del DDPS rende accessibili mediante procedura di richiamo i dati dell’ISKM alle persone che in seno al DDPS sono competenti per la pianificazione e lo sviluppo dei quadri nonché per la gestione delle competenze, ai superiori gerarchici e ai collaboratori interessati.
+La Segreteria generale del DDPS rende accessibili mediante procedura di richiamo i dati dell’ISKM agli organi e alle persone che in seno al DDPS sono competenti per la pianificazione e lo sviluppo dei quadri nonché per la gestione delle competenze, alla persona interessata e ai suoi superiori.
 
 ###### Art. 95 Conservazione dei dati
 
-I dati dell’ISKM[^99] sono conservati sino al termine del rapporto di lavoro della persona interessata.
+I dati dell’ISKM[^162] sono conservati sino al termine del rapporto di lavoro della persona interessata.
 
 ## Sezione 5: ...
 
-###### Art. 96 a 101[^100]
+###### Art. 96 a 101[^163]
 
 ## Sezione 6: Sistema d’informazione e di condotta delle Forze terrestri
 
-###### Art. 102[^101] Organo responsabile
+###### Art. 102[^164] Organo responsabile
 
 L’Aggruppamento Difesa gestisce un sistema d’informazione e di condotta delle Forze terrestri (FIS FT).
 
 ###### Art. 103 Scopo
 
-Il FIS FT serve all’Aggruppamento Difesa e ai loro comandi militari per adempiere i seguenti compiti:
+Il FIS FT serve all’Aggruppamento Difesa e ai comandi militari per adempiere i seguenti compiti:[^165]
 
-- a. pianificazione e condotta delle azioni degli stati maggiori e delle formazioni delle Forze terrestri;
+- a.[^166] pianificazione delle azioni e monitoraggio della situazione degli stati maggiori e delle formazioni del Comando Operazioni e della Base d’aiuto alla condotta;
 - b. condotta integrata delle operazioni;
-- c. interconnessione dei mezzi di esplorazione, condotta e impiego delle Forze terrestri.
+- c.[^167] interconnessione dei mezzi di esplorazione, condotta e impiego del Comando Operazioni e della Base d’aiuto alla condotta.
 
 ###### Art. 104 Dati
 
@@ -1139,6 +1072,7 @@ Il FIS FT contiene i seguenti dati dei militari:
 - a. sesso e appartenenza religiosa;
 - b. dati concernenti l’incorporazione, il grado, la funzione e l’istruzione;
 - c. dati sanitari rilevanti per l’impiego;
+
 - d. dati del sistema IMESS (art. 114);
 - e. dati forniti volontariamente dalla persona interessata.
 
@@ -1163,7 +1097,7 @@ I dati del FIS FT sono conservati per cinque anni.
 
 ## Sezione 7: Sistema d’informazione e di condotta delle Forze aeree
 
-###### Art. 108[^102] Organo responsabile
+###### Art. 108[^168] Organo responsabile
 
 L’Aggruppamento Difesa gestisce un sistema d’informazione e di condotta delle Forze aeree (FIS FA).
 
@@ -1171,7 +1105,7 @@ L’Aggruppamento Difesa gestisce un sistema d’informazione e di condotta dell
 
 Il FIS FA serve alle Forze aeree e ai loro comandi militari per adempiere i seguenti compiti:
 
-- a. pianificazione e condotta delle azioni degli stati maggiori e delle formazioni delle Forze aeree;
+- [tab] a.[^169] pianificazione delle azioni e monitoraggio della situazione degli stati maggiori e delle formazioni delle Forze aeree;
 - b. condotta integrata delle operazioni;
 - c. interconnessione dei mezzi di esplorazione, condotta e impiego delle Forze aeree.
 
@@ -1179,7 +1113,7 @@ Il FIS FA serve alle Forze aeree e ai loro comandi militari per adempiere i segu
 
 Il FIS FA contiene i seguenti dati dei militari:
 
-- a. sesso e appartenenza religiosa;
+- a.[^170] sesso;
 - b. dati concernenti l’incorporazione, il grado, la funzione e l’istruzione;
 - c. dati sanitari rilevanti per l’impiego;
 - d. numero di passaporto;
@@ -1189,7 +1123,7 @@ Il FIS FA contiene i seguenti dati dei militari:
 
 Gli organi e le persone competenti raccolgono i dati necessari per il FIS FA presso i militari interessati.
 
-###### Art. 112[^103] Comunicazione dei dati
+###### Art. 112[^171] Comunicazione dei dati
 
 L’Aggruppamento Difesa rende accessibili mediante procedura di richiamo i dati del FIS FA agli organi e alle persone competenti per la condotta delle Forze aeree.
 
@@ -1239,9 +1173,9 @@ L’Aggruppamento Difesa rende accessibili mediante procedura di richiamo i dati
 
 <sup>2</sup> I dati sono inoltre trasmessi al sistema FIS FT.
 
-###### Art. 119 Conservazione dei dati
+###### Art. 119[^172] Conservazione dei dati
 
-I dati dell’IMESS sono cancellati al termine dell’impiego.
+I dati dell’IMESS sono distrutti al termine dell’impiego.
 
 # Capitolo 4: Sistemi d’informazione per l’istruzione
 
@@ -1251,9 +1185,14 @@ I dati dell’IMESS sono cancellati al termine dell’impiego.
 
 L’Aggruppamento Difesa gestisce sistemi d’informazione per i simulatori e li mette a disposizione dei comandi militari.
 
-###### Art. 121 Scopo
+###### Art. 121[^173] Scopo
 
-I sistemi d’informazione per i simulatori servono a sostenere l’istruzione e la qualificazione dei militari, nonché di civili chiamati a partecipare a un impiego di durata limitata dell’esercito.
+I sistemi d’informazione per i simulatori servono a sostenere l’istruzione e la qualificazione di:
+
+- a. militari;
+
+- b. civili chiamati a partecipare a un impiego di durata limitata dell’esercito; e
+- c. terzi che si allenano al simulatore.
 
 ###### Art. 122 Dati
 
@@ -1268,7 +1207,7 @@ Gli organi e le persone competenti raccolgono i dati per i sistemi d’informazi
 
 - a. la persona interessata;
 - b. i comandi militari;
-- c. i superiori militari della persona interessata.
+- c. [^174] i superiori militari o civili della persona interessata.
 
 ###### Art. 124 Comunicazione dei dati
 
@@ -1284,60 +1223,61 @@ Gli organi e le persone competenti rendono accessibili mediante procedura di ric
 Gli organi e le persone competenti comunicano i dati dei sistemi d’informazione per i simulatori:
 
 - a. alla truppa, sotto forma di graduatorie, per quanto i dati siano essenziali per l’allestimento di graduatorie;
-- b. agli organi e alle persone competenti per l’acquisto e la consegna di distinzioni.
+- b. agli organi e alle persone competenti per l’acquisto e la consegna di distinzioni;
+- c.[^175] ai civili istruiti ai simulatori e a terzi che si allenano ai simulatori, nonché ai rispettivi organi superiori e superiori.
 
 ###### Art. 125 Conservazione dei dati
 
 <sup>1</sup> I dati dei sistemi d’informazione per i simulatori sono conservati sino al termine del servizio d’istruzione.
 
-<sup>2</sup> Nel caso di militari che si allenano regolarmente sui medesimi simulatori, i dati relativi agli allenamenti possono essere conservati per cinque anni al massimo a decorrere dal termine del corrispondente allenamento.
+<sup>2</sup> Nel caso di militari, civili o terzi che si allenano regolarmente sui medesimi simulatori, i dati relativi agli allenamenti possono essere conservati per dieci anni a decorrere dal termine del corrispondente allenamento.[^176]
 
-## Sezione 2: Sistema d’informazione per la gestione dell’istruzione[^104]
+## Sezione 2: Sistema d’informazione per la gestione dell’istruzione[^177]
 
-###### Art. 126[^105] Organo responsabile
+###### Art. 126[^178] Organo responsabile
 
 L’Aggruppamento Difesa gestisce un sistema d’informazione per la gestione dell’istruzione (Learning Management System DDPS; LMS DDPS) e lo mette a disposizione dell’esercito e delle unità amministrative del DDPS.
 
 ###### Art. 127 Scopo
 
-Il LMS DDPS serve all’adempimento dei seguenti compiti nell’ambito della formazione e della formazione continua:[^106]
+Il LMS DDPS serve all’adempimento dei seguenti compiti nell’ambito della formazione e della formazione continua:[^179]
 
 - a. registrazione delle direttive in materia di istruzione;
 - b. pianificazione e svolgimento dell’istruzione;
 - c. gestione dei processi di istruzione;
 - d. controllo dell’istruzione;
 - e. analisi dei risultati dell’istruzione;
-- f.[^107] trasferimento delle conoscenze;
-- g.[^108] gestione delle competenze.
+- f.[^180] trasferimento delle conoscenze;
+- g.[^181] gestione delle competenze.
 
 ###### Art. 128 Dati
 
-Il LMS DDPS contiene i seguenti dati:[^109]
+Il LMS DDPS contiene i seguenti dati:[^182]
 
 - a. dati concernenti l’incorporazione, il grado, la funzione e i servizi prestati nell’esercito;
-- b.[^110] generalità e funzioni degli impiegati del DDPS;
+- b.[^183] generalità e funzioni degli impiegati del DDPS;
 - c. i risultati dell’istruzione;
 - d. un elenco delle prestazioni;
-- e.[^111] dati concernenti le capacità degli impiegati del DDPS nonché dei militari.
+- e.[^184] dati concernenti le capacità degli impiegati del DDPS nonché dei militari.
 
 ###### Art. 129 Raccolta dei dati
 
-L’esercito e le unità amministrative del DDPS raccolgono i dati per il LMS DDPS presso:[^112]
+L’esercito e le unità amministrative del DDPS raccolgono i dati per il LMS DDPS presso:[^185]
 
 - a. la persona interessata;
-- b.[^113] le competenti unità amministrative del DDPS;
+- b.[^186] le competenti unità amministrative del DDPS;
 - c. i comandi militari;
-- d.[^114] i superiori militari e civili della persona interessata.
+- d.[^187] i superiori militari e civili della persona interessata.
 
 ###### Art. 130 Comunicazione dei dati
 
 <sup>1</sup>
 
-L’esercito e le unità amministrative del DDPS rendono accessibili mediante procedura di richiamo i dati del LMS DDPS agli organi e alle persone seguenti:[^115]
+L’esercito e le unità amministrative del DDPS rendono accessibili mediante procedura di richiamo i dati del LMS DDPS agli organi e alle persone seguenti:[^188]
 
 - a. ai superiori della persona interessata incaricati dei compiti di istruzione;
 - b. agli organi competenti per il controllo dell’istruzione;
-- c.[^116] alla persona interessata.
+- c.[^189] alla persona interessata.
 
 <sup>2</sup>
 
@@ -1346,20 +1286,20 @@ Le Forze terrestri e le Forze aeree comunicano i dati:
 - a. alla truppa, sotto forma di graduatorie, per quanto i dati siano indispensabili per l’allestimento di graduatorie;
 - b. agli organi e alle persone competenti per l’acquisto e la consegna di distinzioni.
 
-###### Art. 131[^117] Conservazione dei dati
+###### Art. 131[^190] Conservazione dei dati
 
-I dati del LMS DDPS sono conservati:
+I dati del LMS DDPS sono conservati per una durata massima di dieci anni:
 
-- a. sino al proscioglimento dei militari dall’obbligo di prestare servizio militare;
-- b. sino al termine del rapporto di lavoro degli impiegati del DDPS.
+- a. dopo il proscioglimento dei militari dall’obbligo di prestare servizio militare;
+- b. dopo il termine del rapporto di lavoro degli impiegati del DDPS.
 
 ## Sezione 3: Sistema d’informazione per i certificati di formazione in materia di buona prassi di fabbricazione
 
 ###### Art. 132 Organo responsabile
 
-L’Aggruppamento Difesa[^118] gestisce un sistema d’informazione per i certificati di formazione in materia di buona prassi di fabbricazione (ISGMP) e lo mette a disposizione della Farmacia dell’esercito.
+L’Aggruppamento Difesa[^191] gestisce un sistema d’informazione per i certificati di formazione in materia di buona prassi di fabbricazione (ISGMP) e lo mette a disposizione della Farmacia dell’esercito.
 
-###### Art. 133[^119] Scopo
+###### Art. 133[^192] Scopo
 
 L’ISGMP serve alla pianificazione, allo svolgimento e alla documentazione dell’istruzione e della formazione continua dei collaboratori della Farmacia dell’esercito.
 
@@ -1369,7 +1309,7 @@ L’ISGMP contiene i seguenti dati:
 
 - a. numero AVS;
 - b. dati concernenti la professione, la funzione e il settore d’impiego;
-- c.[^120] dati concernenti l’assolvimento dell’istruzione e della formazione continua.
+- c.[^193] dati concernenti l’assolvimento dell’istruzione e della formazione continua.
 
 ###### Art. 135 Raccolta dei dati
 
@@ -1389,56 +1329,63 @@ L’Aggruppamento Difesa raccoglie i dati per l’ISGMP presso:
 
 I dati dell’ISGMP sono conservati per dieci anni a decorrere dal termine del rapporto di collaborazione.
 
-## Sezione 4: Sistema d’informazione per le autorizzazioni a condurre militari
+## Sezione 4: Sistema d’informazione Circolazione stradale e navigazione dell’esercito[^194]
 
-###### Art. 138 Organo responsabile
+###### Art. 138[^195] Organo responsabile
 
-L’Aggruppamento Difesa gestisce un sistema d’informazione per le autorizzazioni a condurre militari (MIFA).
+L’Aggruppamento Difesa gestisce il sistema d’informazione Circolazione stradale e navigazione dell’esercito (SI CSNE).
 
 ###### Art. 139 Scopo
 
-Il MIFA serve:
+Il SI CSNE serve:[^196]
 
-- a. all’allestimento e all’amministrazione delle autorizzazioni a condurre militari;
+- a.[^197] all’allestimento e all’amministrazione delle autorizzazioni a condurre militari per conducenti di veicoli e di natanti, di licenze di condurre natanti federali nonché di licenze di periti della circolazione militare;
 - b. all’integrazione delle autorizzazioni a condurre militari nella licenza di condurre civile;
-- c. all’esecuzione di misure amministrative nell’ambito della circolazione stradale;
+- [tab] c.[^198]all’attuazione di misure amministrative relative a conducenti militari di veicoli e di natanti, a titolari di una licenza di condurre natanti federale e a periti della circolazione militare;
 - d. alla convocazione a visite di controllo da parte di medici di fiducia;
 - e. al controllo dell’istruzione di futuri conducenti, nonché dei maestri conducenti dell’esercito e dei periti della circolazione militare;
-- f. alla gestione dei certificati ai sensi dell’Accordo europeo del 30 settembre 1957[^121] relativo al trasporto internazionale su strada delle merci pericolose;
+- f.[^199] ...
 - g. all’allestimento di valutazioni e statistiche.
 
 ###### Art. 140 Dati
 
-Il MIFA contiene i seguenti dati concernenti i futuri conducenti, le persone autorizzate a condurre, nonché i maestri conducenti dell’esercito e i periti della circolazione militare:
+Il SI CSNE contiene i seguenti dati concernenti i futuri conducenti, le persone autorizzate a condurre, nonché i maestri conducenti dell’esercito e i periti della circolazione militare:[^200]
 
 - a. numero AVS;
-- b. dati concernenti l’istruzione e le autorizzazioni a condurre militari;
-- c. dati concernenti misure amministrative e i risultati delle visite di controllo.
+- b.[^201] dati concernenti l’istruzione, le autorizzazioni a condurre militari e le licenze;
+- c.[^202] dati concernenti misure amministrative;
+- d.[^203] i risultati dell’ultima visita di controllo e la data della prossima visita di controllo.
 
-###### Art. 141 Raccolta dei dati
+###### Art. 141[^204] Raccolta dei dati
 
-L’Aggruppamento Difesa raccoglie i dati per il MIFA presso:
+L’Aggruppamento Difesa raccoglie i dati per il SI CSNE presso:
 
-- a. il sistema PISA;
-- b. il registro delle autorizzazioni a condurre (FABER) e il registro delle misure amministrative (ADMAS) dell’Ufficio federale delle strade;
-- c. gli organi e le persone incaricati dei compiti di cui all’articolo 139.
+- a. il PISA;
+- b. il sistema d’informazione sull’ammissione alla circolazione (SIAC) dell’Ufficio federale delle strade;
+- c. l’IPV;
+- d. l’IGDP;
+- e. gli organi e le persone incaricati dei compiti di cui all’articolo 139.
 
 ###### Art. 142 Comunicazione dei dati
 
 <sup>1</sup>
 
-L’Aggruppamento Difesa comunica i dati del MIFA a:
+L’Aggruppamento Difesa comunica i dati del SI CSNE:
 
 - a. agli organi e alle persone incaricati dei compiti di cui all’articolo 139;
-- b. ai sistemi PISA, FABER e ADMAS.
+- b. al PISA e al SIAC.[^205]
 
 <sup>2</sup> I dati possono essere trasmessi o richiamati elettronicamente.
 
-###### Art. 143 Conservazione dei dati
+###### Art. 143[^206] Conservazione dei dati
 
-I dati del MIFA sono conservati sino al proscioglimento della persona interessata dall’obbligo di prestare servizio militare.
+<sup>1</sup> I dati del SI CSNE, compresi i dati sulle misure amministrative militari dell’Ufficio della circolazione e della navigazione dell’esercito, sono conservati al massimo per 80 anni dalla registrazione.
 
-## Sezione 5:[^122] Sistema d’informazione per la formazione e il perfezionamento aeronautici
+<sup>2</sup> I dati sulle misure amministrative civili sono conservati al massimo finché sono contenuti nel SIAC.
+
+<sup>3</sup> I dati sulle singole visite di controllo sono conservati di volta in volta soltanto fino alla prossima visita di controllo.
+
+## Sezione 5:[^207] Sistema d’informazione per la formazione e il perfezionamento aeronautici
 
 ###### Art. 143a Organo responsabile
 
@@ -1468,7 +1415,8 @@ Lo SPHAIR-Expert contiene i seguenti dati:
 - h. risultati dei test e loro analisi;
 - i. statuto e decisioni in materia di selezione;
 - j. riscontri scaturiti dal questionario del servizio sanitario destinato a piloti ed esploratori paracadutisti;
-- k. dati concernenti la taglia del vestiario.
+- k. dati concernenti la taglia del vestiario;
+- l.[^208] interessi personali concernenti l’assunzione, la formazione, l’ulteriore sviluppo nonché la scelta della professione e della funzione.
 
 ###### Art. 143d Raccolta dei dati
 
@@ -1498,17 +1446,73 @@ L’Aggruppamento Difesa rende accessibili mediante procedura di richiamo i dati
 
 I dati dello SPHAIR-Expert sono conservati per una durata massima di dieci anni a decorrere dalla conclusione dell’ultimo corso di formazione o di perfezionamento aeronautici della persona interessata.
 
+## Sezione 6:[^209] Sistema d’informazione Formazione alla condotta
+
+###### Art. 143g Organo responsabile
+
+L’Aggruppamento Difesa gestisce il sistema d’informazione Formazione alla condotta (SIFC).
+
+###### Art. 143h Scopo
+
+Il SIFC serve al controllo della formazione, all’analisi dei risultati della formazione e all’organizzazione degli esami.
+
+###### Art. 143i Dati
+
+Il SIFC contiene i dati seguenti:
+
+- a. generalità, domicilio, luogo di origine, Cantone di origine e indirizzi;
+- b. dati concernenti l’incorporazione, il grado, la funzione e i servizi nell’esercito;
+- c. numero AVS;
+- d. sesso;
+- e. data di nascita;
+- f. dati concernenti la formazione e gli esami, numeri dei candidati, lingua d’esame e dati sugli esami (data, ora, luogo, perito);
+- g. dati sulle prestazioni personali (data dell’inoltro, risultato);
+- h. partecipazione all’esame e risultati dell’esame.
+
+###### Art. 143j Raccolta dei dati
+
+L’Aggruppamento Difesa raccoglie i dati per il SIFC presso:
+
+- a. le persone interessate;
+- b. i superiori militari delle persone interessate;
+- c. le unità amministrative competenti dell’Aggruppamento Difesa;
+- d. il PISA.
+
+###### Art. 143k Comunicazione dei dati
+
+<sup>1</sup>
+
+L’Aggruppamento Difesa rende accessibili mediante procedura di richiamo i dati del SIFC agli organi e alle persone:
+
+- a. competenti per l’immissione dei dati nel SIFC;
+- b. competenti per il coordinamento degli esami per i singoli moduli.
+
+<sup>2</sup>
+
+I dati del SIFC sono comunicati:
+
+- a. agli organi civili competenti per il rilascio del certificato attestante l’adempimento con successo dei singoli moduli;
+- b. alle persone registrate nel SIFC, quale certificato personale di formazione.
+
+###### Art. 143l Conservazione dei dati
+
+I dati del SIFC sono conservati per dieci anni al massimo a decorrere dal rilevamento.
+
 # Capitolo 5: Sistemi d’informazione di sicurezza
 
 ## Sezione 1: Sistema d’informazione per i controlli di sicurezza relativi alle persone
 
-###### Art. 144[^123] Organo responsabile
+###### Art. 144[^210] Organo responsabile
 
 Il servizio specializzato del DDPS per i controlli di sicurezza relativi alle persone (servizio specializzato CSP DDPS) gestisce un sistema d’informazione per i controlli di sicurezza relativi alle persone (Sistema informatizzato per i controlli di sicurezza relativi alle persone, SIBAD).
 
-###### Art. 145 Scopo
+###### Art. 145[^211] Scopo
 
-Il SIBAD serve all’esecuzione dei controlli di sicurezza relativi alle persone.
+Il SIBAD serve all’esecuzione di:
+
+- a. controlli di sicurezza relativi alle persone;
+- b. valutazioni del potenziale di pericolo o di abuso per quanto riguarda l’arma personale;
+- c. controlli dell’affidabilità.
 
 ###### Art. 146 Dati
 
@@ -1522,7 +1526,7 @@ Il SIBAD contiene i seguenti dati:
 
 <sup>1</sup>
 
-Le autorità responsabili dello svolgimento dei controlli di sicurezza relativi alle persone raccolgono i dati per il SIBAD presso:[^124]
+Le autorità responsabili dello svolgimento dei controlli di sicurezza relativi alle persone raccolgono i dati per il SIBAD presso:[^212]
 
 - a. la persona interessata o il suo rappresentante legale;
 - b. i comandi militari;
@@ -1534,32 +1538,34 @@ Le autorità responsabili dello svolgimento dei controlli di sicurezza relativi 
 
 <sup>2</sup>
 
-Nella misura prevista dalle pertinenti basi legali, le autorità responsabili dello svolgimento dei controlli di sicurezza relativi alle persone hanno accesso, mediante procedura di richiamo, ai registri e alle banche dati seguenti:[^125]
+Nell’ambito delle pertinenti basi legali, le autorità responsabili dello svolgimento dei controlli di sicurezza relativi alle persone hanno accesso, mediante procedura di richiamo, ai registri e alle banche dati seguenti:[^213]
 
 - a. registro nazionale di polizia;
 - b. casellario giudiziale;
-- c. sistema per il trattamento dei dati relativi alla protezione dello Stato, fatto salvo l’articolo 20 capoverso 2 della legge federale del 21 marzo 1997[^126] sulle misure per la salvaguardia della sicurezza interna.
+- c.[^214] sistema d’informazione INDEX SIC secondo l’articolo 51 LAIn[^215], fatto salvo l’articolo 20 capoverso 2 della legge federale del 21 marzo 1997[^216] sulle misure per la salvaguardia della sicurezza interna;
+- d.[^217] le banche dati dell’Ufficio centrale Armi di cui all’articolo 32*a* capoverso 1 LArm[^218].
 
-<sup>3</sup> Le autorità responsabili dello svolgimento dei controlli di sicurezza relativi alle persone possono chiedere dati agli organi di sicurezza della Confederazione o alle corrispondenti autorità cantonali. Quest’ultimi possono autorizzare le autorità responsabili ad accedere direttamente mediante procedura di richiamo ai loro registri e alle loro banche dati.[^127]
+<sup>3</sup> Le autorità responsabili dello svolgimento dei controlli di sicurezza relativi alle persone possono chiedere dati agli organi di sicurezza della Confederazione o alle corrispondenti autorità cantonali. Quest’ultimi possono autorizzare le autorità responsabili ad accedere direttamente mediante procedura di richiamo ai loro registri e alle loro banche dati.[^219]
 
 ###### Art. 148 Comunicazione dei dati
 
 <sup>1</sup>
 
-Il servizio specializzato CSP DDPS rende accessibili mediante procedura di richiamo i dati del SIBAD agli organi seguenti:[^128]
+Il servizio specializzato CSP DDPS rende accessibili mediante procedura di richiamo i dati del SIBAD agli organi seguenti:[^220]
 
-- a.[^129] alle autorità responsabili dello svolgimento dei controlli di sicurezza relativi alle persone;
+- a.[^221] alle autorità responsabili dello svolgimento dei controlli di sicurezza relativi alle persone;
 - b. all’organo competente per la sicurezza industriale del DDPS;
 - c.
   agli organi incaricati dell’avvio dei controlli di sicurezza relativi alle persone presso:
   - 1. la Confederazione e i Cantoni,
   - 2. i gestori delle centrali nucleari,
+  - 2<sup>bis</sup>.[^222] la società nazionale di rete,
   - 3. terzi;
-- d. agli organi della Confederazione incaricati di compiti di sicurezza.
+- d.[^223] agli organi della Confederazione incaricati di compiti di sicurezza, se per la loro attività detti organi devono fondarsi sui dati dei controlli di sicurezza relativi alle persone e se i dati non sono pregiudizievoli per la persona interessata.
 
 <sup>2</sup>
 
-Le autorità responsabili comunicano i risultati dei controlli di sicurezza relativi alle persone agli organi e alle persone seguenti:[^130]
+Le autorità responsabili comunicano i risultati dei controlli di sicurezza relativi alle persone agli organi e alle persone seguenti:[^224]
 
 - a. alla persona interessata;
 - b. all’organo che ha disposto il controllo di sicurezza relativo alle persone;
@@ -1568,7 +1574,7 @@ Le autorità responsabili comunicano i risultati dei controlli di sicurezza rela
 
 <sup>3</sup>
 
-Il servizio specializzato CSP DDPS può comunicare elettronicamente a organi della Confederazione i seguenti dati dei controlli di sicurezza relativi alle persone a fini di ulteriore utilizzazione in sistemi di sicurezza, se per la loro attività detti organi devono fondarsi sui dati dei controlli di sicurezza relativi alle persone e se i dati non sono pregiudizievoli per la persona interessata:[^131]
+Il servizio specializzato CSP DDPS può comunicare elettronicamente a organi della Confederazione i seguenti dati dei controlli di sicurezza relativi alle persone a fini di ulteriore utilizzazione in sistemi di sicurezza, se per la loro attività detti organi devono fondarsi sui dati dei controlli di sicurezza relativi alle persone e se i dati non sono pregiudizievoli per la persona interessata:[^225]
 
 - a. generalità;
 - b. livello di controllo;
@@ -1578,18 +1584,18 @@ Il servizio specializzato CSP DDPS può comunicare elettronicamente a organi del
 
 <sup>1</sup>
 
-Le autorità responsabili distruggono immediatamente i dati:[^132]
+Le autorità responsabili distruggono immediatamente i dati:[^226]
 
 - a. che si fondano su presunzioni o semplici sospetti;
 - b. che non corrispondono allo scopo del trattamento;
 - c. il cui trattamento non è ammesso per altri motivi; oppure
 - d. che sono errati.
 
-<sup>2</sup> Le autorità responsabili conservano i dati finché la persona interessata occupa il posto, esercita la funzione oppure esegue il mandato, ma al massimo per dieci anni.[^133]
+<sup>2</sup> Le autorità responsabili conservano i dati finché la persona interessata occupa il posto, esercita la funzione oppure esegue il mandato, ma al massimo per dieci anni.[^227]
 
 ## Sezione 2: Sistema d’informazione per il controllo della sicurezza industriale
 
-###### Art. 150[^134] Organo responsabile
+###### Art. 150[^228] Organo responsabile
 
 L’organo del DDPS competente per l’esecuzione della procedura di tutela del segreto gestisce un sistema d’informazione per il controllo della sicurezza industriale (ISKO).
 
@@ -1618,7 +1624,7 @@ I dati dell’ISKO sono conservati per dieci anni.
 
 ## Sezione 3: Sistema d’informazione per le richieste di visita
 
-###### Art. 156[^135] Organo responsabile
+###### Art. 156[^229] Organo responsabile
 
 L’organo del DDPS competente per il trattamento di richieste di visita gestisce un sistema d’informazione per le richieste di visita (SIBE).
 
@@ -1657,7 +1663,7 @@ L’Aggruppamento Difesa gestisce un sistema d’informazione per i controlli de
 
 ###### Art. 163 Scopo
 
-Il sistema ZUKO serve all’adempimento dei seguenti compiti in prossimità e all’interno degli impianti e degli edifici degni di protezione della Confederazione, in particolare di quelli dell’esercito:[^136]
+Il sistema ZUKO serve all’adempimento dei seguenti compiti in prossimità e all’interno degli impianti e degli edifici degni di protezione della Confederazione, in particolare di quelli dell’esercito:[^230]
 
 - a. identificazione e individuazione biometriche delle persone;
 - b. concessione o rifiuto dell’accesso;
@@ -1688,15 +1694,15 @@ I dati del sistema ZUKO possono essere comunicati unicamente alla giustizia mili
 
 I dati del sistema ZUKO sono conservati per dieci anni a decorrere dall’ultima utilizzazione.
 
-## Sezione 5:[^137] Sistema di allestimento di giornali e rapporti per la Sicurezza militare
+## Sezione 5:[^231] Sistema di allestimento di giornali e rapporti per la polizia militare[^232]
 
-###### Art. 167a Organo responsabile
+###### Art. 167a[^233] Organo responsabile
 
-L’Aggruppamento Difesa gestisce un sistema di allestimento di giornali e rapporti per la Sicurezza militare (JORASYS).
+L’Aggruppamento Difesa gestisce un sistema di allestimento di giornali e rapporti per la polizia militare (JORASYS).
 
 ###### Art. 167b Scopo
 
-Lo JORASYS serve all’adempimento dei compiti secondo l’articolo 100 capoverso 1 LM[^138], in particolare:
+Lo JORASYS serve all’adempimento dei compiti secondo l’articolo 100 capoverso 1 LM[^234], in particolare:
 
 - a. alla tenuta dei giornali delle centrali d’intervento del comando della polizia militare;
 - b. all’allestimento dei rapporti relativi ai compiti di polizia giudiziaria e di polizia di sicurezza delle formazioni di professionisti del comando della polizia militare;
@@ -1729,24 +1735,26 @@ In caso di avvenimenti in relazione con l’esercito o con militari, lo JORASYS 
 
 <sup>3</sup> Lo JORASYS può contenere dati concernenti avvenimenti in relazione con l’esercito o con militari anche nei casi in cui l’autore del fatto è ignoto.
 
-###### Art. 167d Raccolta dei dati
-
-<sup>1</sup>
+###### Art. 167d[^235] Raccolta dei dati
 
 Il comando della polizia militare raccoglie i dati per lo JORASYS presso:
 
 - a. la persona interessata;
 - b. i comandi militari;
 - c. le competenti unità amministrative della Confederazione, dei Cantoni e dei Comuni;
-- d. le autorità penali civili e militari, le autorità civili e militari di esecuzione delle pene, nonché le autorità civili e militari preposte alla giurisdizione amministrativa.
-
-<sup>2</sup>
-
-Il comando della polizia militare ha accesso, mediante procedura di richiamo:
-
-- a. al registro nazionale di polizia;
-- b. al MIFA;
-- c. al sistema d’informazione per la gestione integrata delle risorse (PSN).
+- d. le autorità penali civili e militari, le autorità civili e militari di esecuzione delle pene, nonché le autorità civili e militari preposte alla giurisdizione amministrativa;
+- e.
+  mediante procedura di richiamo o automaticamente, tramite un’interfaccia, a partire:
+  - 1. dal registro nazionale di polizia,
+  - 2. dal sistema di ricerca informatizzato di polizia RIPOL dell’Ufficio federale di polizia,
+  - 3. dal SIAC,
+  - 4. dalle banche dati dell’Ufficio centrale Armi di cui all’articolo 32*a* capoverso 1 LArm[^236],
+  - 5. dalla consultazione online dei registri delle armi dei Cantoni,
+  - 6. dal PISA,
+  - 7. dall’IPV,
+  - 8. dal SI CSNE,
+  - 9. dal sistema d’informazione Piattaforma di dati Difesa (SI PDD),
+  - 10. dal PSN.
 
 ###### Art. 167e Comunicazione dei dati
 
@@ -1755,8 +1763,8 @@ Il comando della polizia militare ha accesso, mediante procedura di richiamo:
 Il comando della polizia militare rende accessibili mediante procedura di richiamo i dati dello JORASYS alle persone seguenti:
 
 - a. ai collaboratori presso le centrali d’intervento del comando della polizia militare;
-- b. ai collaboratori del comando della polizia militare per l’adempimento del rispettivo compito secondo l’articolo 100 LM[^139];
-- c. alle persone incaricate della valutazione della situazione in materia di sicurezza sotto il profilo militare e dell’autoprotezione dell’esercito, per l’adempimento dei rispettivi compiti secondo l’articolo 100 LM.
+- b. ai collaboratori del comando della polizia militare per l’adempimento dei rispettivi compiti secondo l’articolo 100 LM[^237];
+- c. ai collaboratori del Servizio di protezione preventiva dell’esercito (SPPEs) per l’adempimento dei rispettivi compiti secondo l’articolo 100 LM.[^238]
 
 <sup>2</sup>
 
@@ -1764,42 +1772,127 @@ Il comando della polizia militare comunica i dati dello JORASYS sotto forma di e
 
 - a. alla giustizia militare;
 - b. ai comandanti della truppa competenti, relativamente al loro ambito;
-- c. all’organo competente per la protezione delle informazioni e delle opere.
+- c.[^239] agli organi competenti per la protezione delle informazioni e delle opere.
 
-###### Art. 167f Conservazione dei dati
+###### Art. 167f[^240] Conservazione dei dati
 
-<sup>1</sup> I dati dello JORASYS sono conservati per dieci anni a decorrere dal proscioglimento dall’obbligo di prestare servizio militare.
+I dati dello JORASYS sono conservati per dieci anni a decorrere dalla conclusione delle attività della polizia militare concernenti un fatto.
 
-<sup>2</sup> I dati di terzi sono cancellati dieci anni dopo la conclusione del procedimento concernente il fatto.
+## Sezione 6:[^241] Sistema d’informazione Protezione preventiva dell’esercito
+
+###### Art. 167g Organo responsabile
+
+L’Aggruppamento Difesa gestisce il sistema d’informazione Protezione preventiva dell’esercito (IPSA).
+
+###### Art. 167h Scopo
+
+L’IPSA serve al SPPEs per l’adempimento dei suoi compiti secondo l’articolo 100 capoverso 1 LM[^242], in particolare:
+
+- a. alla valutazione della situazione in materia di sicurezza sotto il profilo militare;
+- b. alla protezione preventiva dallo spionaggio, dal sabotaggio e da altri atti illeciti;
+- c. alla tenuta dei giornali e alla condotta dell’impiego.
+
+###### Art. 167i Dati
+
+L’IPSA contiene i seguenti dati di persone da cui deriva una possibile minaccia per l’esercito:
+
+- a. generalità;
+- b. stato civile, luogo di nascita, luogo d’origine, professione e istruzione;
+- c. nazionalità, etnia, religione e statuto di soggiorno;
+- d. dati per la prova dell’identità, inclusi i caratteri somatici;
+- e. orientamento politico e ideologico;
+- f. risultati del reclutamento, incorporazione, grado, funzione, istruzione, qualificazioni, servizi prestati, impieghi ed equipaggiamento nell’esercito e nella protezione civile;
+- g. situazione reddituale e patrimoniale;
+- h. dati medici e biometrici;
+- i. riprese videofotografiche e registrazioni audio;
+- j. persone di referenza nonché loro identità;
+- k. dati concernenti i luoghi di permanenza della persona, inclusi i profili di spostamento;
+- l. dati concernenti i mezzi di trasporto e di comunicazione utilizzati dalla persona, inclusi i dati relativi all’utilizzo e alla posizione nonché i profili di spostamento;
+- m. dettagli relativi alla possibile minaccia per l’esercito derivante dalla persona;
+- n. ulteriori informazioni e dati necessari al SPPEs per l’adempimento dei compiti secondo l’articolo 100 capoverso 1 LM[^243].
+
+###### Art. 167j Raccolta dei dati
+
+Il SPPEs raccoglie i dati per l’IPSA:
+
+- a. presso la persona interessata;
+- b. presso i comandi militari;
+- c. presso i servizi delle attività informative svizzeri ed esteri;
+- d. presso le unità amministrative della Confederazione, dei Cantoni e dei Comuni;
+- e. presso le autorità penali civili e militari nonché le autorità preposte alla giurisdizione amministrativa;
+- f. da fonti pubblicamente accessibili;
+- g.
+  mediante procedura di richiamo da:
+  - 1. PISA,
+  - 2. SI CSNE,
+  - 3. JORASYS,
+  - 4. SI PDD,
+  - 5. PSN.
+
+###### Art. 167k Comunicazione dei dati
+
+<sup>1</sup> Il SPPEs rende accessibili mediante procedura di richiamo i dati dell’IPSA ai propri collaboratori per l’adempimento dei rispettivi compiti secondo l’articolo 100 LM[^244].
+
+<sup>2</sup>
+
+Il SPPEs comunica i dati dell’IPSA sotto forma di estratti scritti agli organi e alle persone seguenti, nella misura in cui ne necessitino per adempiere i rispettivi compiti legali:
+
+- a. agli organi competenti per la protezione delle informazioni e delle opere;
+- b. agli organi competenti per la ciberdifesa;
+- c. al Servizio specializzato per l’estremismo in seno all’esercito;
+- d. al comando della polizia militare;
+- e. all’unità organizzativa Personale dell’esercito;
+- f. ai comandanti della truppa competenti, relativamente al loro ambito;
+- g. al Servizio delle attività informative della Confederazione, fatto salvo l’articolo 5 capoverso 5 LAIn[^245];
+- h. all’Ufficio federale di polizia.
+
+###### Art. 167l Conservazione dei dati
+
+Dopo il venir meno della possibile minaccia per l’esercito derivante dalla persona interessata, i dati dell’IPSA sono conservati per cinque anni al massimo.
 
 # Capitolo 6: Altri sistemi d’informazione
 
-## Sezione 1: Sistema d’informazione per il Centro danni DDPS
+## Sezione 1: Sistema d’informazione Centro danni DDPS[^246]
 
-###### Art. 168 Organo responsabile
+###### Art. 168[^247] Organo responsabile
 
-La Segreteria generale del DDPS gestisce un sistema d’informazione per il Centro danni DDPS (SCHAWE).
+La Segreteria generale del DDPS gestisce un sistema d’informazione Centro danni DDPS (SCHAMIS).
 
 ###### Art. 169 Scopo
 
-Il sistema SCHAWE serve:
+Il SCHAMIS serve:[^248]
 
-- a. alla liquidazione delle pretese di risarcimento di danni secondo gli articoli 134–139 LM[^140];
+- a. alla liquidazione delle pretese di risarcimento di danni secondo gli articoli 134–139 LM[^249];
 - b. alla liquidazione dei sinistri in cui sono coinvolti veicoli della Confederazione;
-- c. alle decisioni in merito alle azioni di rivalsa nei confronti di impiegati della Confederazione e alla loro partecipazione alle spese per i sinistri in cui sono coinvolti veicoli della Confederazione.
+- c. alle decisioni in merito alle azioni di rivalsa nei confronti di impiegati della Confederazione e alla loro partecipazione alle spese per i sinistri in cui sono coinvolti veicoli della Confederazione;
+- d.[^250] all’emissione di attestati di assicurazione elettronici per i veicoli della Confederazione;
+- e.[^251] alla liquidazione dei sinistri in cui sono coinvolti veicoli a motore di parlamentari conformemente all’articolo 4 capoverso 2 dell’ordinanza dell’Assemblea federale del 18 marzo 1988[^252] concernente la legge sulle indennità parlamentari.
 
 ###### Art. 170 Dati
 
-Il sistema SCHAWE contiene:
+Il SCHAMIS contiene:[^253]
 
-- a. dati sanitari concernenti le parti lese e gli autori dei danni;
+- a.[^254]
+  i seguenti dati concernenti le parti lese e gli autori dei danni:
+  - 1. generalità, indirizzo, dati di contatto e lingua di corrispondenza,
+  - 2. numero di assicurazione sociale,
+  - 3. indicazioni concernenti la situazione finanziaria e professionale,
+  - 4. dati di assicurazioni,
+  - 5. dati medici e sanitari,
+  - 6. dati da procedimenti penali, civili, disciplinari e amministrativi,
+  - 7. dati di condotta militari,
+  - 8. dati relativi ai detentori dei veicoli;
+- a<sup>bis</sup>.[^255]
+  i seguenti dati di terzi necessari all’adempimento dello scopo:
+  - 1. generalità, indirizzo, dati di contatto e lingua di corrispondenza,
+  - 2. professione;
 - b. indicazioni concernenti i danni;
 - c. indicazioni concernenti l’ammontare dei danni;
 - d. accertamenti di periti.
 
 ###### Art. 171 Raccolta dei dati
 
-La Segreteria generale del DDPS raccoglie i dati per il sistema SCHAWE presso:
+La Segreteria generale del DDPS raccoglie i dati per il SCHAMIS presso:[^256]
 
 - a. la persona interessata o il suo rappresentante legale;
 - b. i comandi militari;
@@ -1808,27 +1901,28 @@ La Segreteria generale del DDPS raccoglie i dati per il sistema SCHAWE presso:
 - e. le autorità penali civili e militari, nonché le autorità preposte alla giurisdizione amministrativa;
 - f. i superiori militari e, previo consenso della persona interessata, i superiori civili;
 - g. i periti;
-- h. le persone di referenza indicate dalla persona interessata.
+- h. le persone di referenza indicate dalla persona interessata;
+- i.[^257] le assicurazioni
 
-###### Art. 172 Comunicazione dei dati
+###### Art. 172[^258] Comunicazione dei dati
 
-<sup>1</sup> La Segreteria generale del DDPS rende accessibili mediante procedura di richiamo i dati del sistema SCHAWE ai collaboratori incaricati dei compiti di cui all’articolo 169.
+<sup>1</sup> La Segreteria generale del DDPS rende accessibili mediante procedura di richiamo i dati del SCHAMIS ai collaboratori incaricati dei compiti di cui all’articolo 169.
 
-<sup>2</sup> La Segreteria generale del DDPS comunica a terzi, che su suo mandato partecipano alla liquidazione di sinistri e di pretese in materia di responsabilità civile, i dati necessari a tal fine.
+<sup>2</sup> La Segreteria generale del DDPS comunica ai terzi che partecipano alla liquidazione di sinistri e di pretese in materia di responsabilità civile i dati necessari a tal fine.
 
-###### Art. 173 Conservazione dei dati
+###### Art. 173[^259] Conservazione dei dati
 
-I dati del sistema SCHAWE sono conservati per dieci anni a decorrere dalla chiusura definitiva della procedura.
+I dati del SCHAMIS sono conservati per dieci anni a decorrere dalla chiusura definitiva della procedura.
 
-## Sezione 2: Sistema d’informazione strategico della logistica
+## Sezione 2: Sistema d’informazione Piattaforma di dati Difesa[^260]
 
-###### Art. 174 Organo responsabile
+###### Art. 174[^261] Organo responsabile
 
-L’Aggruppamento Difesa gestisce un sistema d’informazione strategico della logistica (SISLOG).
+L’Aggruppamento Difesa gestisce il sistema d’informazione Piattaforma di dati Difesa (SI PDD).
 
 ###### Art. 175 Scopo
 
-Il SISLOG serve all’adempimento dei seguenti compiti:
+Il SI PDD serve all’adempimento dei seguenti compiti:[^262]
 
 - a. approntamento di dati logistici per tutti i compiti della logistica dell’esercito;
 - b. approntamento di una base di dati per il fabbisogno di informazioni logistiche di altri organi autorizzati;
@@ -1836,33 +1930,31 @@ Il SISLOG serve all’adempimento dei seguenti compiti:
 
 ###### Art. 176 Dati
 
-Il SISLOG contiene i seguenti dati:
-
+- [tab] Il SI PDD contiene i seguenti dati:[^263]
 - a. dati concernenti l’incorporazione, il grado, la funzione, l’istruzione, le qualificazioni e l’equipaggiamento nell’esercito e nella protezione civile;
 - b. dati concernenti l’impiego nell’esercito e nella protezione civile;
-- c. altri dati per quanto sia necessario per lo scambio di dati di cui all’articolo 175 lettera c.
+- c.[^264] dati necessari per lo scambio di dati di cui all’articolo 175 lettera c.
 
-###### Art. 177 Raccolta dei dati
+###### Art. 177[^265] Raccolta dei dati
 
-L’Aggruppamento Difesa raccoglie i dati per il SISLOG presso:
+L’Aggruppamento Difesa raccoglie i dati per il SI PDD presso:
 
 - a. i comandi militari;
 - b. le competenti unità amministrative della Confederazione e dei Cantoni;
 - c. gli altri sistemi d’informazione militari.
 
-###### Art. 178 Comunicazione dei dati
+###### Art. 178[^266] Comunicazione dei dati
 
-L’Aggruppamento Difesa rende accessibili mediante procedura di richiamo i dati del SISLOG agli organi e alle persone seguenti:
+L’Aggruppamento Difesa rende accessibili mediante procedura di richiamo i dati del SI PDD agli organi e alle persone seguenti:
 
-- a. ai comandi militari;
-- b. alle competenti unità amministrative della Confederazione e dei Cantoni;
-- c. agli organi e alle persone competenti per lo scambio di dati di cui all’articolo 175 lettera c.
+- a. i dati di cui all’articolo 176 lettere a e b, ai comandi militari nonché alle competenti unità amministrative della Confederazione e dei Cantoni;
+- b. i dati di cui all’articolo 176 lettera c, agli organi e alle persone competenti per i sistemi d’informazione militari.
 
-###### Art. 179 Conservazione dei dati
+###### Art. 179[^267] Conservazione dei dati
 
-I dati del SISLOG sono conservati per cinque anni al massimo.
+I dati del SI PDD sono conservati per cinque anni al massimo.
 
-## Sezione 3:[^141] Sistema d’informazione per la gestione integrata delle risorse
+## Sezione 3:[^268] Sistema d’informazione per la gestione integrata delle risorse
 
 ###### Art. 179a Organo responsabile
 
@@ -1875,7 +1967,7 @@ Il PSN serve alla gestione della logistica, delle finanze e del personale dell�
 - a. garantire la prontezza materiale sino al momento della restituzione dell’equipaggiamento personale dei militari e del materiale di corpo della truppa;
 - b. assicurare i controlli relativi alla consegna di materiale dell’esercito a terzi e i controlli relativi al ritiro di materiale dell’esercito consegnato a terzi;
 - c. assicurare i controlli relativi alla consegna, al ritiro ordinario, al deposito, al ritiro cautelare e al ritiro definitivo dell’arma personale e dell’arma in prestito, nonché i controlli relativi alla cessione in proprietà;
-- d. consentire lo scambio di dati con la banca dati di cui all’articolo 32*a* capoverso 1 lettera d LArm[^142];
+- d. consentire lo scambio di dati con la banca dati di cui all’articolo 32*a* capoverso 1 lettera d LArm[^269];
 - e. consentire l’amministrazione, la gestione e l’archiviazione di dati personali e dati concernenti conteggi relativi al personale civile e militare.
 
 ###### Art. 179c Dati
@@ -1884,7 +1976,7 @@ Il PSN serve alla gestione della logistica, delle finanze e del personale dell�
 
 Il PSN contiene i seguenti dati dei militari:
 
-- a. le generalità e i dati di controllo, con l’incorporazione, il grado, la funzione, l’istruzione militare, l’impiego e l’equipaggiamento nonché lo statuto secondo la LM[^143];
+- a. le generalità e i dati di controllo, con l’incorporazione, il grado, la funzione, l’istruzione militare, l’impiego e l’equipaggiamento nonché lo statuto secondo la LM[^270];
 - b. la corrispondenza e il controllo delle pratiche;
 - c. i dati sul servizio militare;
 - d. i dati sanitari necessari per l’equipaggiamento;
@@ -1898,11 +1990,11 @@ Per quanto riguarda le persone soggette all’obbligo di leva e i militari nonch
 - b. i dati sulla consegna, il ritiro ordinario, il deposito, il ritiro cautelare e il ritiro definitivo di un’arma personale o di un’arma in prestito;
 - c. i dati comunicati volontariamente dalle persone interessate;
 - d. i dati sulla cessione in proprietà dell’arma personale o sugli eventuali relativi motivi d’impedimento;
-- e. le comunicazioni dell’Ufficio centrale Armi concernenti persone soggette all’obbligo di leva e militari ai quali il diritto di acquisto, possesso e porto di armi è stato rifiutato o revocato in virtù della LArm[^144].
+- e. le comunicazioni dell’Ufficio centrale Armi concernenti persone soggette all’obbligo di leva e militari ai quali il diritto di acquisto, possesso e porto di armi è stato rifiutato o revocato in virtù della LArm[^271].
 
 <sup>3</sup> Il PSN contiene i dati di controllo relativi alla consegna e al ritiro di materiale dell’esercito consegnato a terzi nonché le generalità di questi ultimi.
 
-<sup>4</sup> Il PSN contiene i dati dei candidati a un impiego contenuti nel dossier di candidatura secondo l’articolo 27*b* LPers[^145] nonché i dati degli impiegati contenuti negli atti del personale secondo l’articolo 27*c* LPers.
+<sup>4</sup> Il PSN contiene i dati dei candidati a un impiego nonché i dati degli impiegati contenuti, rispettivamente, nei dossier di candidatura e negli atti del personale tenuti in virtù della LPers[^272] e delle sue disposizioni d’esecuzione.[^273]
 
 ###### Art. 179d Raccolta dei dati
 
@@ -1912,7 +2004,7 @@ Le unità amministrative dell’Aggruppamento Difesa raccolgono i dati per il PS
 - b. terzi;
 - c. i candidati a un impiego;
 - d. gli impiegati e i rispettivi superiori diretti;
-- e. le competenti unità amministrative della Confederazione e dei Cantoni: dai sistemi d’informazione militari, dal sistema d’informazione concernente il personale dell’Amministrazione federale (BV PLUS) e dalla banca dati di cui all’articolo 32*a* capoverso 1 lettera c LArm[^146].
+- e.[^274] le competenti unità amministrative della Confederazione e dei Cantoni: dai sistemi d’informazione militari, dall’IGDP e dalla banca dati di cui all’articolo 32*a* capoverso 1 lettera c LArm[^275].
 
 ###### Art. 179e Comunicazione dei dati
 
@@ -1936,9 +2028,9 @@ Le unità amministrative dell’Aggruppamento Difesa comunicano i dati del PSN, 
 - c.
   all’Ufficio centrale Armi, mediante procedura automatizzata:
   - 1. generalità e numero AVS di militari ai quali è stata ceduta in proprietà l’arma personale, nonché il tipo e il numero dell’arma,
-  - 2. i dati del PSN concernenti decisioni in materia di consegna dell’arma personale e indicazioni sui motivi d’impedimento, nonché decisioni in materia di ritiro cautelare o ritiro definitivo dell’arma personale, per l’elaborazione nella banca dati di cui all’articolo 32*a* capoverso 1 lettera d LArm[^147];
+  - 2. i dati del PSN concernenti decisioni in materia di consegna dell’arma personale e indicazioni sui motivi d’impedimento, nonché decisioni in materia di ritiro cautelare o ritiro definitivo dell’arma personale, per l’elaborazione nella banca dati di cui all’articolo 32*a* capoverso 1 lettera d LArm[^276];
 - d. alle persone autorizzate presso la RUAG, per l’equipaggiamento;
-- e. all’attenzione delle unità amministrative dell’Amministrazione federale, a BV PLUS, tramite un’interfaccia;
+- e.[^277] alle unità amministrative dell’Amministrazione federale tramite un’interfaccia con l’IGDP;
 - f. a terzi, per quanto necessario ai fini dell’adempimento dei loro compiti legali o contrattuali.
 
 ###### Art. 179f Conservazione dei dati
@@ -1951,15 +2043,15 @@ Le unità amministrative dell’Aggruppamento Difesa comunicano i dati del PSN, 
 
 <sup>4</sup> I dati degli impiegati contenuti negli atti del personale sono conservati per una durata massima di dieci anni a decorrere dal termine del rapporto di lavoro con l’Aggruppamento Difesa. I risultati dei test della personalità e le valutazioni del potenziale sono conservati per cinque anni al massimo. Le valutazioni delle prestazioni nonché le decisioni fondate su valutazioni sono conservate per cinque anni; nel caso di una causa giudiziaria in corso, al più tardi fino alla conclusione del procedimento.
 
-## Sezione 4:[^148] Sistema d’informazione Amministrazione della federazione e delle società
+## Sezione 4:[^278] Sistema d’informazione per il tiro fuori del servizio[^279]
 
-###### Art. 179g Organo responsabile
+###### Art. 179g[^280] Organo responsabile
 
-L’Aggruppamento Difesa gestisce il Sistema d’informazione Amministrazione della federazione e delle società (AFS).
+L’Aggruppamento Difesa gestisce il sistema d’informazione per il tiro fuori del servizio (TFS).
 
 ###### Art. 179h Scopo
 
-L’AFS serve all’amministrazione e alla gestione del tiro fuori del servizio per:
+Il TFS serve all’amministrazione e alla gestione del tiro fuori del servizio per:[^281]
 
 - a. la pianificazione, lo svolgimento e il controllo di esercizi federali, esercizi di tiro e corsi di tiro;
 - b. il controllo dell’adempimento del tiro obbligatorio;
@@ -1971,7 +2063,7 @@ L’AFS serve all’amministrazione e alla gestione del tiro fuori del servizio 
 
 ###### Art. 179i Dati
 
-L’AFS contiene i seguenti dati che, nell’interesse della difesa nazionale, sono necessari per il controllo dei tiri obbligatori e di altri tiri e che concernono militari obbligati al tiro, funzionari per il tiro fuori del servizio, società di tiro riconosciute e i rispettivi membri, nonché tiratori:
+Il TFS contiene i seguenti dati che, nell’interesse della difesa nazionale, sono necessari per il controllo dei tiri obbligatori e di altri tiri e che concernono militari obbligati al tiro, funzionari per il tiro fuori del servizio, società di tiro riconosciute e i rispettivi membri, nonché tiratori:[^282]
 
 - a. generalità;
 - b. numero AVS;
@@ -1983,7 +2075,7 @@ L’AFS contiene i seguenti dati che, nell’interesse della difesa nazionale, s
 
 ###### Art. 179j Raccolta dei dati
 
-L’Aggruppamento Difesa raccoglie i dati per l’AFS presso:
+L’Aggruppamento Difesa raccoglie i dati per il TFS presso:[^283]
 
 - a. le società di tiro riconosciute;
 - b. i funzionari per il tiro fuori del servizio;
@@ -1993,18 +2085,18 @@ L’Aggruppamento Difesa raccoglie i dati per l’AFS presso:
 
 <sup>1</sup>
 
-L’Aggruppamento Difesa rende accessibili mediante procedura di richiamo i dati dell’AFS agli organi e alle persone seguenti, ai fini dell’adempimento dei rispettivi compiti:
+L’Aggruppamento Difesa rende accessibili mediante procedura di richiamo i dati del TFS agli organi e alle persone seguenti, ai fini dell’adempimento dei rispettivi compiti:[^284]
 
 - a. alle società e alle federazioni di tiro riconosciute;
 - b. ai funzionari per il tiro fuori del servizio;
 - c. ai detentori di armi in prestito;
 - d. alle autorità militari.
 
-<sup>2</sup> L’Aggruppamento Difesa comunica all’assicurazione per la vecchiaia e per i superstiti, alle amministrazioni delle contribuzioni e all’organo incaricato del traffico dei pagamenti i dati dell’AFS necessari per i conteggi e i controlli di cui all’artcolo 179*h*.
+<sup>2</sup> L’Aggruppamento Difesa comunica all’assicurazione per la vecchiaia e per i superstiti, alle amministrazioni delle contribuzioni e all’organo incaricato del traffico dei pagamenti i dati del TFS necessari per i conteggi e i controlli di cui all’articolo 179*h*.[^285]
 
 ###### Art. 179l Conservazione dei dati
 
-<sup>1</sup> I dati dell’AFS sono conservati per cinque anni a decorrere dall’ultima registrazione.
+<sup>1</sup> I dati del TFS sono conservati per cinque anni a decorrere dall’ultima registrazione.[^286]
 
 <sup>2</sup>
 
@@ -2014,6 +2106,61 @@ I dati dell’AFS sono conservati per due anni al massimo a decorrere dagli avve
 - b. cessazione dell’attività di funzionario per il tiro fuori del servizio;
 - c. restituzione dell’arma in prestito;
 - d. decesso.
+
+## Sezione 5:[^287] Sistema d’informazione Master Data Management
+
+###### Art. 179m Organo responsabile
+
+La Segreteria generale del DDPS gestisce il sistema d’informazione Master Data Management (MDM).
+
+###### Art. 179n Scopo
+
+Il MDM serve all’amministrazione e alla messa a disposizione di dati dei partner commerciali esistenti e potenziali per i processi operativi del DDPS nei settori finanze, acquisizione, logistica, immobili e personale.
+
+###### Art. 179o Dati
+
+Il MDM contiene i seguenti dati di partner commerciali esistenti e potenziali:
+
+- a. dati relativi al nome o alla ditta;
+- b. dati relativi agli indirizzi;
+- c. conto bancario;
+- d. dati di contatto;
+- e. sesso;
+- f. nazionalità;
+- g. lingua di corrispondenza;
+- h. categoria di stranieri;
+- i. professione;
+- j. data di nascita;
+- k. numero d’assicurazione sociale;
+- l. forma giuridica;
+- m. numero unico d’identificazione delle imprese (IDI), numero di identificazione fiscale nonché ulteriori numeri e codici di incorporazione specifici dell’impresa;
+- n. indicazioni concernenti fallimenti;
+- o. statuto quale partner commerciale;
+- p. dati di base logistici, quali i dati di base relativi al materiale e alla struttura sistemica, connessi con il partner commerciale.
+
+###### Art. 179p Raccolta dei dati
+
+La Segreteria generale del DDPS raccoglie i dati per il MDM:
+
+- a. presso i partner commerciali esistenti e potenziali;
+- b. presso le unità amministrative della Confederazione, dei Cantoni e dei Comuni;
+- c. tramite un’interfaccia dal sistema d’informazione della Confederazione gestito al di fuori del DDPS per il Master Data Management;
+- d. presso fornitori e fabbricanti di materiale svizzeri ed esteri.
+
+###### Art. 179q Comunicazione dei dati
+
+La Segreteria generale del DDPS rende accessibili mediante procedura di richiamo i dati del MDM agli organi e alle persone competenti per i processi operativi del DDPS nei settori finanze, acquisizione, logistica, immobili e personale.
+
+###### Art. 179r Conservazione dei dati
+
+<sup>1</sup>
+
+Dopo la conclusione della relazione d’affari con un partner commerciale, i dati del MDM sono conservati come segue:
+
+- a. i dati di cui all’articolo 179*o* lettere a–o, per dieci anni;
+- b. i dati di cui all’articolo 179*o* lettera p, per 50 anni.
+
+<sup>2</sup> Se è chiaro che una persona non diventerà partner commerciale, i suoi dati sono conservati per due anni.
 
 # Capitolo 7: Mezzi di sorveglianza
 
@@ -2027,13 +2174,14 @@ L’esercito e l’amministrazione militare gestiscono apparecchi e impianti di 
 
 I mezzi di sorveglianza servono all’adempimento dei seguenti compiti:
 
-- a. garanzia della sicurezza dei militari, delle installazioni e del materiale dell’esercito nei settori della truppa o degli oggetti militari;
+- a.[^288]
+  garanzia della sicurezza dei militari, delle installazioni e del materiale dell’esercito nei settori:
+  - 1. della truppa,
+  - 2. degli oggetti utilizzati a scopi militari dell’esercito, dell’amministrazione militare o di terzi;
 - b. adempimento del mandato in occasione di impieghi nel servizio di promovimento della pace, nel servizio d’appoggio e nel servizio attivo, nell’ambito delle decisioni delle competenti autorità;
 - c. istruzione in vista dei compiti di cui alle lettere a e b.
 
-<sup>2</sup>
-
-L’esercito può mettere a disposizione delle autorità civili, a loro richiesta, mezzi di sorveglianza aerotrasportati, unitamente al personale necessario:
+<sup>2</sup> Con i suoi mezzi di sorveglianza e con il personale necessario, l’esercito può fornire alle autorità civili, su richiesta, prestazioni di sorveglianza aerotrasportate.[^289]
 
 - a.
   per compiti di polizia e per la sorveglianza delle frontiere in occasione di impieghi urgenti e di durata limitata:
@@ -2092,6 +2240,8 @@ Il Consiglio federale disciplina i dettagli:
 - a. della Rete integrata di sistemi d’informazione;
 - b. dell’impiego di mezzi di sorveglianza, stabilendo in particolare quali mezzi di sorveglianza sono autorizzati e in quali casi è ammessa la raccolta segreta di dati.
 
+<sup>3</sup> Nell’ambito della politica estera e della politica di sicurezza il Consiglio federale può concludere trattati internazionali sul trattamento transfrontaliero di dati personali, sempre che secondo la LPD[^290] non sia necessaria una base legale figurante in una legge in senso formale.[^291]
+
 ###### Art. 187 Modifica del diritto vigente
 
 La modifica del diritto vigente è disciplinata nell’allegato.
@@ -2102,7 +2252,7 @@ La modifica del diritto vigente è disciplinata nell’allegato.
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell'entrata in vigore: 1° gennaio 2010[^149]
+Data dell'entrata in vigore: 1° gennaio 2010[^292]
 
 Allegato
 
@@ -2110,155 +2260,298 @@ Allegato
 
 # Modifica del diritto vigente
 
-...[^150]
+...[^293]
 
-[^1]: RS 101
-[^2]: FF 2008 2685
-[^3]: RS 235.1
-[^4]: Nuova espr. giusta l’all. n. 14 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), in vigore dal 1° gen. 2022 (RU 2021 758; FF 2019 6043). Di detta mod. é tenuto in tutto il testo.
-[^5]: RS 831.10
-[^6]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^7]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^8]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^9]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^10]: Nuovo testo giusto il n. II della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^11]: RS 510.10
-[^12]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^13]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^14]: RS 431.02
-[^15]: [RU 2003 4187, 4327; 2005 2881 n. II cpv. 1 lett. c; 2006 2197 all. n. 47; 2009 6617 all. n. 3; 2010 6015 all. n. 4; 2011 5891; 2014 3545 art. 23; 2015 187; 2016 4277 all. n. 7; 2018 5343 all. n. 7. RU 2020 4995 all. n. I]. Vedi ora: LF del 20 dic. 2019 (RS 520.1).
+[^1]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^2]: RS 101
+[^3]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^4]: FF 2008 2685
+[^5]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^6]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^7]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^8]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^9]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^10]: RS 235.1
+[^11]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^12]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^13]: Abrogata dal n. I della LF del 17 giu. 2022, con effetto dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^14]: Nuova espr. giusta l’all. n. 14 della LF del 18 dic. 2020 (Utilizzazione sistematica del numero AVS da parte delle autorità), in vigore dal 1° gen. 2022 (RU 2021 758; FF 2019 6043). Di detta mod. é tenuto in tutto il testo.
+[^15]: RS 831.10
 [^16]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^17]: RS 831.10
-[^18]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^19]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^20]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^21]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2019. Di detta mod. è tenuto conto in tutto il presente testo.
-[^22]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^23]: Introdotta dall’all. n. 5 della LF del 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
-[^24]: Introdotta dal n. II 1 della LF del 27 set. 2013, in vigore dal 1° feb. 2015 (RU 2015 187; FF 2013 1801).
-[^25]: Nuovo testo giusta l’all. n. II 9 della LF del 25 set. 2015 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
-[^26]: RS 121
-[^27]: Originaria lett. i. Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^28]: Introdotto dal n. II 1 della LF del 27 set. 2013, in vigore dal 1° feb. 2015 (RU 2015 187; FF 2013 1801).
-[^29]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^30]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^31]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^32]: Abrogata dal n. I della LF del 18 mar. 2016, con effetto dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^33]: Nuovo testo giusta il n. I 12 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
-[^34]: Nuovo testo giusta l’all. 2 n. 4 della LF del 17 giu. 2016 sul casellario giudiziale informatizzato VOSTRA, in vigore dal 23 gen. 2023 (RU 2022 600; FF 2014 4929).
-[^35]: Nuovo testo giusta l’all. 2 n. 4 della LF del 17 giu. 2016 sul casellario giudiziale informatizzato VOSTRA, in vigore dal 23 gen. 2023 (RU 2022 600; FF 2014 4929).
-[^36]: RS 330
-[^37]: Introdotta dal n. I 4 della LF del 25 set. 2015 sul miglioramento dello scambio d’informazioni tra autorità in materia di armi, in vigore dal 1° lug. 2016 (RU 2016 1831; FF 2014 277).
-[^38]: RS 514.54
-[^39]: Introdotto dal n. I 4 della LF del 25 set. 2015 sul miglioramento dello scambio d’informazioni tra autorità in materia di armi, in vigore dal 1° lug. 2016 (RU 2016 1831; FF 2014 277).
-[^40]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^41]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^42]: RS 510.10
-[^43]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^44]: [RU 2003 4187, 4327; 2005 2881 n. II cpv. 1 lett. c; 2006 2197 all. n. 47; 2009 6617 all. n. 3; 2010 6015 all. n. 4; 2011 5891; 2014 3545 art. 23; 2015 187; 2016 4277 all. n. 7; 2018 5343 all. n. 7. RU 2020 4995 all. n. I]. Vedi ora: LF del 20 dic. 2019 (RS 520.1).
-[^45]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^46]: Introdotto dal n. II della LF del 23 dic. 2011 (RU 2012 4551 6775; FF 2011 4077). Nuovo testo giusta il n. I 4 della LF del 25 set. 2015 sul miglioramento dello scambio d’informazioni tra autorità in materia di armi, in vigore dal 1° lug. 2016 (RU 2016 1831; FF 2014 277).
-[^47]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^48]: Introdotta dall’all. n. 4 della LF del 18 mar. 2022, in vigore dal 1° gen. 2023 (RU 2022 725; FF 2021 2198).).
-[^49]: Nuova espr. giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939). Di detta mod. é tenuto conto in tutto il presente testo.
-[^50]: Introdotta dal n. I 4 della LF del 25 set. 2015 sul miglioramento dello scambio d’informazioni tra autorità in materia di armi, in vigore dal 1° lug. 2016 (RU 2016 1831; FF 2014 277).
-[^51]: RS 510.10
-[^52]: Nuovo testo giusta l’all. n. 4 della LF del 18 mar. 2022, in vigore dal 1° gen. 2023 (RU 2022 725; FF 2021 2198).
-[^53]: Introdotta dall’all. n. 4 della LF del 18 mar. 2022, in vigore dal 1° gen. 2023 (RU 2022 725; FF 2021 2198).
-[^54]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^55]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^56]: Nuovo testo giusta l’all. n. 4 della LF del 18 mar. 2022, in vigore dal 1° gen. 2023 (RU 2022 725; FF 2021 2198).
-[^57]: RS 661
-[^58]: Abrogata dal n. I della LF del 18 mar. 2016, con effetto dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^59]: RS 824.0
-[^60]: Introdotta dal n. I 4 della LF del 25 set. 2015 sul miglioramento dello scambio d’informazioni tra autorità in materia di armi, in vigore dal 1° lug. 2016 (RU 2016 1831; FF 2014 277).
-[^61]: RS 514.54
-[^62]: Introdotto dal n. I 4 della LF del 25 set. 2015 sul miglioramento dello scambio d’informazioni tra autorità in materia di armi, in vigore dal 1° lug. 2016 (RU 2016 1831; FF 2014 277).
-[^63]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^64]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^65]: Nuova espr. giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939). Di detta mod. é tenuto conto in tutto il presente testo.
-[^66]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^67]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^68]: Nuova espr. giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939). Di detta mod. é tenuto conto in tutto il presente testo.
+[^17]: Abrogato dal n. I della LF del 17 giu. 2022, con effetto dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^18]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^19]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^20]: RS 235.1
+[^21]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^22]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^23]: Abrogato dal n. I della LF del 17 giu. 2022, con effetto dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^24]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^25]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^26]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^27]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^28]: Introdotta dal n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^29]: Introdotta dal n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^30]: Introdotta dal n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^31]: Nuovo testo giusto il n. II della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^32]: Introdotta dal n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^33]: Introdotta dal n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^34]: RS 510.10
+[^35]: Introdotta dal n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^36]: Introdotto dal n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^37]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^38]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^39]: RS 431.02
+[^40]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^41]: RS 520.1
+[^42]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^43]: RS 831.10
+[^44]: Introdotto dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^45]: Introdotto dal n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^46]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^47]: Introdotta dal n. I della LF del 18 mar. 2016 (RU 2016 4307; FF 2014 5939). Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^48]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2019. Di detta mod. è tenuto conto in tutto il presente testo.
+[^49]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^50]: Introdotta dall’all. n. 5 della LF del 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
+[^51]: Introdotta dal n. II 1 della LF del 27 set. 2013 (RU 2015 187; FF 2013 1801). Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^52]: Introdotto dall’all. n. II 9 della LF del 25 set. 2015 sulle attività informative (RU 2017 4095; FF 2014 1885). Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^53]: RS 121
+[^54]: Originaria lett. i. Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^55]: Introdotto dal n. II 1 della LF del 27 set. 2013, in vigore dal 1° feb. 2015 (RU 2015 187; FF 2013 1801).
+[^56]: Introdotto dal n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^57]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^58]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^59]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^60]: Abrogata dal n. I della LF del 18 mar. 2016, con effetto dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^61]: Nuovo testo giusta il n. I 12 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^62]: Nuovo testo giusta l’all. 2 n. 4 della LF del 17 giu. 2016 sul casellario giudiziale informatizzato VOSTRA, in vigore dal 23 gen. 2023 (RU 2022 600; FF 2014 4929).
+[^63]: Nuovo testo giusta l’all. 2 n. 4 della LF del 17 giu. 2016 sul casellario giudiziale informatizzato VOSTRA, in vigore dal 23 gen. 2023 (RU 2022 600; FF 2014 4929).
+[^64]: RS 330
+[^65]: Introdotta dal n. I 4 della LF del 25 set. 2015 sul miglioramento dello scambio d’informazioni tra autorità in materia di armi, in vigore dal 1° lug. 2016 (RU 2016 1831; FF 2014 277).
+[^66]: RS 514.54
+[^67]: Introdotto dal n. I 4 della LF del 25 set. 2015 sul miglioramento dello scambio d’informazioni tra autorità in materia di armi, in vigore dal 1° lug. 2016 (RU 2016 1831; FF 2014 277).
+[^68]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
 [^69]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^70]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^71]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^72]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^73]: Nuovo testo giusta l’all. n. 22 della LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
-[^74]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^75]: RS 172.220.1
-[^76]: RS 811.11
-[^77]: Abrogati dal n. I della LF del 18 mar. 2016, con effetto dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^78]: Nuova espr. giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939). Di detta mod. é tenuto conto in tutto il presente testo.
-[^79]: Nuova espr. giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939). Di detta mod. é tenuto conto in tutto il presente testo.
-[^80]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^81]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^82]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^83]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^84]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^85]: RS 321.0
-[^86]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^87]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^88]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^89]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^90]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^91]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^92]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^93]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^94]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^95]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^96]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^97]: Nuova espr. giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^70]: RS 510.10
+[^71]: Introdotta dal n. I della LF del 18 mar. 2016 (RU 2016 4307; FF 2014 5939). Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^72]: RS 520.1
+[^73]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^74]: Introdotto dal n. II della LF del 23 dic. 2011 (RU 2012 4551 6775; FF 2011 4077). Nuovo testo giusta il n. I 4 della LF del 25 set. 2015 sul miglioramento dello scambio d’informazioni tra autorità in materia di armi, in vigore dal 1° lug. 2016 (RU 2016 1831; FF 2014 277).
+[^75]: Introdotto dal n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^76]: Introdotto dal n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^77]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^78]: Introdotta dall’all. n. 4 della LF del 18 mar. 2022, in vigore dal 1° gen. 2023 (RU 2022 725; FF 2021 2198).).
+[^79]: Abrogati dal n. I della LF del 17 giu. 2022, con effetto dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^80]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^81]: Introdotta dal n. I 4 della LF del 25 set. 2015 sul miglioramento dello scambio d’informazioni tra autorità in materia di armi, in vigore dal 1° lug. 2016 (RU 2016 1831; FF 2014 277).
+[^82]: RS 510.10
+[^83]: Nuovo testo giusta l’all. n. 3 della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^84]: Introdotta dall’all. n. 4 della LF del 18 mar. 2022, in vigore dal 1° gen. 2023 (RU 2022 725; FF 2021 2198).
+[^85]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^86]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^87]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^88]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^89]: Nuovo testo giusta l’all. n. 4 della LF del 18 mar. 2022, in vigore dal 1° gen. 2023 (RU 2022 725; FF 2021 2198).
+[^90]: RS 661
+[^91]: Abrogata dal n. I della LF del 18 mar. 2016, con effetto dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^92]: RS 824.0
+[^93]: Introdotta dal n. I 4 della LF del 25 set. 2015 sul miglioramento dello scambio d’informazioni tra autorità in materia di armi, in vigore dal 1° lug. 2016 (RU 2016 1831; FF 2014 277).
+[^94]: RS 514.54
+[^95]: Introdotto dal n. I 4 della LF del 25 set. 2015 sul miglioramento dello scambio d’informazioni tra autorità in materia di armi, in vigore dal 1° lug. 2016 (RU 2016 1831; FF 2014 277).
+[^96]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^97]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
 [^98]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^99]: Nuova espr. giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^100]: Abrogati dal n. I della LF del 18 mar. 2016, con effetto dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^101]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^102]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^103]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^104]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^105]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^106]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^107]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^108]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^109]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^110]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^111]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^112]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^113]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^114]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^99]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^100]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^101]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^102]: Abrogati dal n. I della LF del 17 giu. 2022, con effetto dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^103]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^104]: Nuova espr. giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939). Di detta mod. é tenuto conto in tutto il presente testo.
+[^105]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^106]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^107]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^108]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^109]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^110]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^111]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^112]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^113]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^114]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
 [^115]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^116]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^117]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^118]: Nuova espr. giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939). Di detta mod. é tenuto conto in tutto il presente testo.
-[^119]: Nuovo testo giusta l’all. n. 22 della LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
-[^120]: Nuovo testo giusta l’all. n. 22 della LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
-[^121]: RS 0.741.621
-[^122]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^123]: Nuovo testo giusta l’all. n. 5 della LF del 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
-[^124]: Nuovo testo giusta l’all. n. 5 della LF del 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
-[^125]: Nuovo testo giusta l’all. n. 5 della LF del 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
-[^126]: RS 120
-[^127]: Nuovo testo giusta l’all. n. 5 della LF del 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
-[^128]: Nuovo testo giusta l’all. n. 5 della LF del 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
-[^129]: Nuovo testo giusta l’all. n. 5 della LF del 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
-[^130]: Nuovo testo giusta l’all. n. 5 della LF del 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
-[^131]: Nuovo testo giusta l’all. n. 5 della LF del 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
-[^132]: Nuovo testo giusta l’all. n. 5 della LF del 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
-[^133]: Nuovo testo giusta l’all. n. 5 della LF del 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
-[^134]: Nuovo testo giusta il n. I dell’O del 12 dic. 2008 (subordinazione della Protezione delle informazioni e delle opere alla Segreteria generale del DDPS), in vigore dal 1° gen. 2010 (RU 2009 6615).
-[^135]: Nuovo testo giusta il n. I dell’O del 12 dic. 2008 (subordinazione della Protezione delle informazioni e delle opere alla Segreteria generale del DDPS), in vigore dal 1° gen. 2010 (RU 2009 6615).
-[^136]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^137]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^138]: RS 510.10
-[^139]: RS 510.10
-[^140]: RS 510.10
+[^116]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^117]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^118]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^119]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^120]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^121]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^122]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^123]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^124]: Nuovo testo giusta l’all. n. 22 della LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
+[^125]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^126]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^127]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^128]: Nuova espr. giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939). Di detta mod. é tenuto conto in tutto il presente testo.
+[^129]: RS 172.220.1
+[^130]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^131]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^132]: RS 811.11
+[^133]: Abrogati dal n. I della LF del 18 mar. 2016, con effetto dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^134]: Nuova espressione giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939). Di detta mod. é tenuto conto in tutto il presente testo.
+[^135]: Nuova espressione giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939). Di detta mod. é tenuto conto in tutto il presente testo.
+[^136]: Nuova espressione giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939). Di detta mod. é tenuto conto in tutto il presente testo.
+[^137]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^138]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^139]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^140]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
 [^141]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^142]: RS 514.54
-[^143]: RS 510.10
-[^144]: RS 514.54
-[^145]: RS 172.220.1
-[^146]: RS 514.54
-[^147]: RS 514.54
+[^142]: RS 321.0
+[^143]: Introdotto dal n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^144]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^145]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^146]: Introdotta dal n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^147]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
 [^148]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
-[^149]: DCF del 16 dic. 2009.
-[^150]: Le mod. possono essere consultate alla RU 2009 6617.
+[^149]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^150]: Introdotta dal n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^151]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^152]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^153]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^154]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^155]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^156]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^157]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^158]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^159]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^160]: Nuova espr. giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^161]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^162]: Nuova espr. giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^163]: Abrogati dal n. I della LF del 18 mar. 2016, con effetto dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^164]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^165]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^166]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^167]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^168]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^169]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^170]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^171]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^172]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^173]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^174]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^175]: Introdotto dal n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^176]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^177]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^178]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^179]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^180]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^181]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^182]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^183]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^184]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^185]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^186]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^187]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^188]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^189]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^190]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^191]: Nuova espressione giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939). Di detta mod. é tenuto conto in tutto il presente testo.
+[^192]: Nuovo testo giusta l’all. n. 22 della LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
+[^193]: Nuovo testo giusta l’all. n. 22 della LF del 20 giu. 2014 sulla formazione continua, in vigore dal 1° gen. 2017 (RU 2016 689; FF 2013 3085).
+[^194]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^195]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^196]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^197]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^198]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^199]: Abrogata dal n. I della LF del 17 giu. 2022, con effetto dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^200]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^201]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^202]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^203]: Introdotta dal n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^204]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^205]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^206]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^207]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^208]: Introdotta dal n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^209]: Introdotta dal n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^210]: Nuovo testo giusta l’all. n. 5 della LF del 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
+[^211]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^212]: Nuovo testo giusta l’all. n. 5 della LF del 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
+[^213]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^214]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^215]: RS 121
+[^216]: RS 120
+[^217]: Introdotta dal n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^218]: RS 514.54
+[^219]: Nuovo testo giusta l’all. n. 5 della LF del 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
+[^220]: Nuovo testo giusta l’all. n. 5 della LF del 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
+[^221]: Nuovo testo giusta l’all. n. 5 della LF del 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
+[^222]: Introdotto dal n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^223]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^224]: Nuovo testo giusta l’all. n. 5 della LF del 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
+[^225]: Nuovo testo giusta l’all. n. 5 della LF del 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
+[^226]: Nuovo testo giusta l’all. n. 5 della LF del 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
+[^227]: Nuovo testo giusta l’all. n. 5 della LF del 23 dic. 2011, in vigore dal 16 lug. 2012 (RU 2012 3745; FF 2007 4613, 2010 6923).
+[^228]: Nuovo testo giusta il n. I dell’O del 12 dic. 2008 (subordinazione della Protezione delle informazioni e delle opere alla Segreteria generale del DDPS), in vigore dal 1° gen. 2010 (RU 2009 6615).
+[^229]: Nuovo testo giusta il n. I dell’O del 12 dic. 2008 (subordinazione della Protezione delle informazioni e delle opere alla Segreteria generale del DDPS), in vigore dal 1° gen. 2010 (RU 2009 6615).
+[^230]: Nuovo testo giusta il n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^231]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^232]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^233]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^234]: RS 510.10
+[^235]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^236]: RS 514.54
+[^237]: RS 510.10
+[^238]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^239]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^240]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^241]: Introdotta dal n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^242]: RS 510.10
+[^243]: RS 510.10
+[^244]: RS 510.10
+[^245]: RS 121
+[^246]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^247]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^248]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^249]: RS 510.10
+[^250]: Introdotta dal n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^251]: Introdotta dal n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^252]: RS 171.211
+[^253]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^254]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^255]: Introdotta dal n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^256]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^257]: Introdotta dal n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^258]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^259]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^260]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^261]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^262]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^263]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^264]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^265]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^266]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^267]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^268]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^269]: RS 514.54
+[^270]: RS 510.10
+[^271]: RS 514.54
+[^272]: RS 172.220.1
+[^273]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^274]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^275]: RS 514.54
+[^276]: RS 514.54
+[^277]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^278]: Introdotta dal n. I della LF del 18 mar. 2016, in vigore dal 1° gen. 2017 (RU 2016 4307; FF 2014 5939).
+[^279]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^280]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^281]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^282]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^283]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^284]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^285]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^286]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^287]: Introdotta dal n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^288]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^289]: Nuovo testo giusta il n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^290]: RS 235.1
+[^291]: Introdotto dal n. I della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
+[^292]: DCF del 16 dic. 2009.
+[^293]: Le mod. possono essere consultate alla RU 2009 6617.
