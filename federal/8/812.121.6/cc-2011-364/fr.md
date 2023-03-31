@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/364"
 title: "Ordonnance du 25 mai 2011 relative à l'addiction aux stupéfiants et aux autres troubles liés à l'addiction (Ordonnance relative à l'addiction aux stupéfiants, OAStup)"
 short: "OAStup"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/364/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2011-364-20220101-fr-xml-2.xml"
+version: "2023-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/364/20230401/fr/xml/fedlex-data-admin-ch-eli-cc-2011-364-20230401-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordonnance<br>relative à l’addiction aux stupéfiants et aux autres troubles 
 
 (Ordonnance relative à l’addiction aux stupéfiants, OAStup)
 
-du 25 mai 2011 (Etat le 1<sup>er</sup> janvier 2022)
+du 25 mai 2011 (État le 1<sup>er</sup> avril 2023)
 
 Le Conseil fédéral suisse,
 
-vu les art. 3*b*, al. 2, 3*d*, al. 5, 3*e*, al. 2 et 3, 3*f*, al. 3, 29, al. 4, 29*c*, al. 1 et 2, et 30, al. 1 et 2, de la loi du 3 octobre 1951 sur les stupéfiants (LStup)[^1],
+vu les art. 3*e*, al. 2 et 3, 18*d*, al. 3, 29*c*, al. 1 et 2, et 30, al. 1 et 2, <br>de la loi du 3 octobre 1951 sur les stupéfiants (LStup)[^1],[^2]
 
 arrête:
 
@@ -35,20 +35,20 @@ La présente ordonnance régit:
 - c. les mesures visant à réduire les risques chez les personnes présentant des troubles liés à l’addiction et à leur apporter une aide à la survie;
 - d. les autorisations exceptionnelles visées à l’art. 8, al. 5, 6 et 8, LStup et les contrôles y afférents;
 - e. la promotion de la recherche, la formation, le perfectionnement, la formation continue et l’assurance qualité dans le domaine des addictions;
-- f.[^2] la commission d’experts.
+- f.[^3] …
 
 ###### Art. 2 Définitions
 
 Au sens de la présente ordonnance, on entend par:
 
 - a. *dépendance ou addiction:* ensemble de phénomènes physiologiques, cognitifs et comportementaux qui peuvent se développer après la consommation répétée de substances psychoactives;
-- b. *traitement avec prescription de stupéfiants ou de produits de subst**i**tution:* remplacement, sur prescription médicale, d’un stupéfiant consommé sans autorisation par une préparation remise dans le cadre d’un traitement médical et psychosocial;
-- c. *diacétylmorphine:* dérivé pharmaceutique de la morphine fabriqué légalement en pharmacie pour le traitement médical des personnes dépendantes à un opiacé;
+- b. *traitement avec prescription de stupéfiants ou de produits de substitution:* remplacement, sur prescription médicale, d’un stupéfiant consommé sans autorisation par une préparation remise dans le cadre d’un traitement médical et psychosocial;
+- c.[^4] *diacétylmorphine*: dérivé pharmaceutique de la morphine fabriqué légalement pour le traitement médical des personnes dépendantes à un opiacé;
 - d. *traitement avec prescription de diacétylmorphine:* thérapie destinée aux personnes gravement dépendantes à l’héroïne, recourant à la diacétylmorphine dans le cadre d’un traitement médical et psychosocial;
 - e. *bonnes pratiques de laboratoire:* système d’assurance qualité comprenant l’organisation du déroulement des études, les conditions générales dans lesquelles ces études sont planifiées, réalisées et contrôlées, l’enregistrement et la diffusion de ces études ainsi que l’archivage de leurs enregistrements;
 - f. *substance psychoactive:* substance qui agit sur le psychisme de l’être humain;
-- g. *personne gravement dépendante à l’héroïne:* personne remplissant les critères de ce diagnostic selon la Classification internationale des maladies de l’Organisation mondiale de la santé (OMS), *International Statistical Class**i**fication of Diseases and Related Health Problems*, ICD-10 F11.2, version 2007, publiée en janvier 2008[^3];
-- h. *santé:* état de bien-être physique, psychique et social complet selon la définition de l’OMS[^4].
+- g.[^5] *personne gravement dépendante à l’héroïne:* personne remplissant les critères de ce diagnostic selon la Classification internationale des maladies de l’Organisation mondiale de la santé (OMS), *Classification Internationale des Maladies*, CIM-11, version 01/2023, publiée en janvier 2023[^6];
+- h. *santé:* état de bien-être physique, psychique et social complet selon la définition de l’OMS[^7].
 
 # Chapitre 2 Prévention
 
@@ -163,46 +163,78 @@ Le médecin responsable pose l’indication. Il doit au préalable procéder à 
 
 <sup>2</sup> Au cours de la thérapie, elles évaluent régulièrement le plan thérapeutique avec le concours du patient. Elles étudient notamment la possibilité pour le patient de passer à une autre forme de traitement adaptée.
 
-###### Art. 13 Administration, remise et prise de diacétylmorphine
+###### Art. 13[^8] Administration, remise et prise de diacétylmorphine
 
-<sup>1</sup> En principe, l’administration et la prise de diacétylmorphine dans le cadre de la thérapie doivent avoir lieu à l’intérieur de l’institution visée à l’art. 16, sous contrôle visuel d’un membre de l’équipe chargée du traitement.
+<sup>1</sup> En principe, l’administration et la prise de diacétylmorphine dans le cadre de la thérapie doivent avoir lieu à l’intérieur d’une institution titulaire d’une autorisation visée à l’art. 16, al. 1, sous contrôle visuel d’un membre de l’équipe chargée du traitement.
 
-<sup>2</sup> Le médecin responsable ou une personne mandatée par ses soins peut aussi administrer la diacétylmorphine à domicile, sous contrôle visuel.[^5]
+<sup>2</sup> Le médecin responsable ou une personne mandatée par ses soins peut aussi administrer la diacétylmorphine à domicile ou dans une institution externe appropriée selon l’art. 14*a* ou la remettre dans un de ces lieux en doses quotidiennes étiquetées au nom du patient.
 
 <sup>3</sup>
 
-Un patient considéré comme particulièrement vulnérable en raison de l’épidémie de COVID-19 peut se voir remettre jusqu’à quatre doses quotidiennes dans l’institution, ou celles-ci peuvent lui être administrées à domicile par le médecin responsable ou une personne mandatée par ses soins, si les conditions suivantes sont remplies:
+Un patient peut se voir remettre jusqu’à sept doses quotidiennes par le médecin responsable ou une personne mandatée par ses soins, si les conditions suivantes sont remplies:
 
 - a. le patient a suivi un traitement avec prescription de diacétylmorphine pendant au moins six mois sans interruption;
 - b. le patient présente un état sanitaire et social suffisamment stabilisé;
-- c. les deux dernières analyses d’urine n’ont pas mis en évidence de stupéfiants hormis la diacétylmorphine;
-- d. on estime que le risque d’abus est très faible.[^6]
+- c. on estime que le risque d’abus est très faible.
 
-<sup>4</sup> Chez les patients présentant des facteurs de risque accrus comme des comorbidités, le médecin traitant peut augmenter à sept le nombre de doses quotidiennes remises ou administrées visées à l’al. 3 et réduire le délai fixé à l’al. 3, let. a.[^7]
+<sup>4</sup> Sur demande motivée du médecin responsable, l’OFSP peut réduire le délai fixé à l’al. 3, let. a, lorsqu’il est difficile pour le patient de se rendre régulièrement dans l’institution titulaire d’une autorisation visée à l’art. 16, al. 1, notamment en cas de comorbidité ou d’activité professionnelle.
 
-<sup>5</sup> En cas de remise ou d’administration visée aux al. 3 et 4, le médecin responsable ou la personne mandatée par ses soins contacte au moins deux fois par semaine le patient pour contrôler si celui-ci prend les doses quotidiennes conformément à la prescription. En cas de doute, il renonce aux possibilités visées aux al. 2 à 4.[^8]
+<sup>5</sup>
 
-<sup>6</sup> Les institutions chargées des traitements avec prescription de diacétylmorphine présentent chaque trimestre à l’OFSP un rapport sur les remises et les administrations visées aux al. 3 et 4, la première fois le 15 janvier 2021.[^9]
+Exceptionnellement, sur demande motivée du médecin responsable, l’OFSP peut autoriser un patient à se voir remettre jusqu’à un mois de doses quotidiennes:
+
+- a. si les conditions visées à l’al. 3, let. a et c, sont remplies;
+- b. si l’état du patient est particulièrement bien stabilisé, et
+- c. s’il doit se déplacer pendant une certaine période pour des raisons personnelles ou professionnelles.
+
+<sup>6</sup> En cas de remise visée aux al. 3 à 5, le médecin responsable ou une personne mandatée par ses soins contacte au moins deux fois par semaine le patient pour contrôler si celui-ci prend les doses quotidiennes conformément à la prescription. En cas de doute, il renonce aux possibilités visées aux al. 3 à 5.
 
 ###### Art. 14 Institution de traitement avec prescription de diacétylmorphine
 
 <sup>1</sup>
 
-Sont habilitées à dispenser un traitement avec prescription de diacétylmorphine les institutions:
+Sont des institutions de traitement avec prescription de diacétylmorphine (institutions de traitement) les institutions habilitées à administrer et remettre ce stupéfiant, qui:
 
-- a. qui assurent un traitement et une prise en charge interdisciplinaires;
-- b. qui concentrent les compétences médicales et autres qui sont requises;
-- c. qui disposent d’un effectif suffisant de personnel soignant et de personnel de prise en charge;
-- d. dont les locaux possèdent une infrastructure appropriée; et
-- e. qui peuvent assurer la sécurité et la qualité des opérations liées à la diacétylmorphine.
+- a. sont titulaires d’une autorisation visée à l’art. 16, al. 1;
+- b. assurent un traitement et une prise en charge interdisciplinaires;
+- c. concentrent les compétences médicales et autres qui sont requises;
+- d. disposent d’un effectif suffisant de personnel soignant et de personnel de prise en charge;
+- e. disposent de locaux à l’infrastructure appropriée, et
+- f. peuvent assurer la sécurité et la qualité des opérations liées à la diacétylmorphine.[^9]
 
 <sup>2</sup> Les autorités responsables des institutions de traitement avec prescription de diacétylmorphine peuvent être des cantons, des communes ou des organisations privées.
+
+###### Art. 14a[^10] Institution externe appropriée
+
+<sup>1</sup>
+
+L’institution de traitement peut déléguer l’administration et la remise de diacétylmorphine à une institution externe appropriée si cette dernière:
+
+- a. reçu des informations et des instructions adéquates de la part de l’institution de traitement;
+- b. dispose d’un personnel qui a été suffisamment formé, et
+- c. dispose des locaux et des infrastructures appropriées.
+
+<sup>2</sup> Pour chaque patient, l’institution de traitement fait une annonce à l’OFSP et aux autorités cantonales compétentes dans les plus brefs délais en cas d’administration ou de remise de diacétylmorphine en doses quotidiennes étiquetées au nom du patient dans une institution externe appropriée mandatée.
+
+<sup>3</sup>
+
+L’OFSP prévoit des charges et conditions adaptées dans l’autorisation délivrée à l’institution de traitement, notamment:
+
+- a. si les conditions visées à l’al. 1 ne sont pas entièrement remplies;
+- b. si le bon suivi thérapeutique du patient n’est pas assuré.
+
+<sup>4</sup>
+
+L’OFSP refuse la délégation, notamment:
+
+- a. si les conditions visées à l’al. 1 ne sont pas remplies;
+- b. si le bon suivi thérapeutique du patient ne peut pas être assuré.
 
 ###### Art. 15 Personnel soignant
 
 <sup>1</sup>
 
-Le personnel soignant d’une institution dispensant des traitements avec prescription de diacétylmorphine doit être composé au moins:
+Le personnel soignant d’une institution de traitement doit être composé au moins:[^11]
 
 - a. d’un médecin habilité à prescrire de la diacétylmorphine et responsable de la direction médicale;
 - b. d’une personne qualifiée responsable de la prise en charge psychosociale; et
@@ -212,20 +244,20 @@ Le personnel soignant d’une institution dispensant des traitements avec prescr
 
 <sup>3</sup> Une personne qualifiée peut assumer la responsabilité de deux secteurs de prise en charge si elle possède la formation nécessaire et si elle dispose des capacités de prise en charge suffisantes.
 
-<sup>4</sup> Dans des cas exceptionnels justifiés, lorsque la coordination de la prise en charge interdisciplinaire le permet, certains secteurs du traitement et de la prise en charge peuvent être délégués à des personnes ou institutions extérieures qualifiées. La prescription de diacétylmorphine ne peut pas être déléguée.
+<sup>4</sup> …[^12]
 
 ###### Art. 16 Autorisation délivrée à l’institution
 
-<sup>1</sup> Toute institution souhaitant dispenser des traitements avec prescription de diacétylmorphine doit obtenir une autorisation de l’OFSP.
+<sup>1</sup> Toute institution de traitement doit être titulaire d’une autorisation de l’OFSP.[^13]
 
 <sup>2</sup>
 
 L’OFSP délivre l’autorisation:
 
 - a. si l’institution a obtenu l’autorisation cantonale visée à l’art. 3*e*, al. 1, LStup;
-- b. si les conditions pour dispenser un traitement avec prescription de diacétylmorphine et les exigences imposées au personnel soignant et à l’institution qui figurent dans la présente ordonnance sont remplies.
+- b. si les conditions pour prescrire un traitement avec diacétylmorphine et les exigences imposées au personnel soignant et à l’institution qui figurent dans la présente ordonnance sont remplies.[^14]
 
-<sup>3</sup> Exceptionnellement, une autorisation peut être délivrée à une institution non spécialisée si c’est le seul moyen de permettre au patient de poursuivre le traitement avec prescription de diacétylmorphine. L’autorisation délivrée est valable uniquement pour la durée du séjour du patient.
+<sup>3</sup> …[^15]
 
 <sup>4</sup> L’autorisation est valable cinq ans au plus. Elle peut être renouvelée sur demande.
 
@@ -237,7 +269,7 @@ L’OFSP délivre l’autorisation:
 
 ###### Art. 18 Autorisation délivrée au médecin
 
-<sup>1</sup> L’OFSP octroie à tout médecin habilité à prescrire des stupéfiants l’autorisation de se procurer, d’utiliser et de remettre de la diacétylmorphine dans le cadre d’un traitement avec prescription de diacétylmorphine (autorisation délivrée au médecin) s’il justifie d’une expérience dans le traitement de personnes gravement dépendantes à l’héroïne.
+<sup>1</sup> L’OFSP octroie à tout médecin habilité à prescrire des stupéfiants destinés au traitement des personnes dépendantes l’autorisation de se procurer, d’administrer et de remettre de la diacétylmorphine dans le cadre d’un traitement avec prescription de ce stupéfiant (autorisation délivrée au médecin) s’il justifie d’une expérience suffisante dans le domaine des addictions.[^16]
 
 <sup>2</sup> L’autorisation est valable cinq ans au plus. Elle peut être renouvelée sur demande.
 
@@ -262,11 +294,13 @@ L’OFSP octroie à tout patient l’autorisation de suivre un traitement avec p
 - a. s’il remplit les critères d’admission fixés à l’art. 10;
 - b. si la direction médicale a présenté la demande d’admission à un traitement avec prescription de diacétylmorphine et d’octroi d’une autorisation au patient au sens de l’al. 2;
 - c. si l’autorité cantonale compétente au sens de l’art. 3*e*, al. 1, LStup ne s’y oppose pas, et
-- d. si le traitement avec prescription de diacétylmorphine est dispensé dans une institution titulaire d’une autorisation visée à l’art. 16.
+- d.[^17] si le traitement avec prescription de diacétylmorphine est prescrit dans une institution titulaire d’une autorisation visée à l’art. 16, al. 1.
 
 <sup>2</sup> La demande d’octroi au patient de l’autorisation de suivre un traitement avec prescription de diacétylmorphine doit contenir les indications énumérées à l’art. 9.
 
-<sup>3</sup> L’autorisation est valable deux ans au plus. Elle peut être renouvelée sur demande, pour autant que les conditions de son octroi soient remplies.
+<sup>3</sup> En cas d’autorisation d’une remise selon l’art. 13, al. 5, ou d’annonce de délégation à une institution externe appropriée selon l’art. 14*a*, al. 2, l’OFSP peut adapter l’autorisation délivrée au patient et prévoir des charges et conditions adaptées.[^18]
+
+<sup>4</sup> L’autorisation est valable cinq ans au plus. Elle peut être renouvelée sur demande, pour autant que les conditions de son octroi soient remplies.[^19]
 
 ###### Art. 22 Extinction de l’autorisation délivrée au patient
 
@@ -285,9 +319,9 @@ L’OFSP peut retirer au patient l’autorisation de suivre un traitement avec p
 - d. s’il refuse par principe et de façon répétée de suivre les traitements annexes ou s’il refuse de manière générale la prise en charge;
 - e. s’il contrevient aux autres dispositions légales ou internes à l’institution.
 
-###### Art. 24 Information
+###### Art. 24[^20] Information
 
-L’OFSP publie annuellement un rapport sur la mise en œuvre, le déroulement et l’évolution du traitement avec prescription de diacétylmorphine.
+L’OFSP publie tous les deux ans un rapport sur la mise en œuvre, le déroulement et l’évolution du traitement avec prescription de diacétylmorphine.
 
 ###### Art. 25 Contrôle
 
@@ -337,7 +371,7 @@ Les indications suivantes doivent obligatoirement être fournies:
   - 2. les but de l’utilisation du stupéfiant, et
   - 3. la quantité et le lieu d’approvisionnement du stupéfiant;
 - b. pour l’autorisation visée à l’al. 1, let. b, la preuve que les bonnes pratiques de laboratoire sont respectées;
-- c.[^10] pour l’autorisation visée à l’al.1, let. c, la preuve du respect des règles des bonnes pratiques de fabrication énoncées à l’annexe 1 de l’ordonnance du 14 novembre 2018 sur les autorisations dans le domaine des médicaments[^11] et des dispositions applicables aux essais cliniques figurant dans la loi du 15 décembre 2000 sur les produits thérapeutiques[^12] et dans l’ordonnance du 20 septembre 2013 sur les essais cliniques[^13];
+- c.[^21] pour l’autorisation visée à l’al.1, let. c, la preuve du respect des règles des bonnes pratiques de fabrication énoncées à l’annexe 1 de l’ordonnance du 14 novembre 2018 sur les autorisations dans le domaine des médicaments[^22] et des dispositions applicables aux essais cliniques figurant dans la loi du 15 décembre 2000 sur les produits thérapeutiques[^23] et dans l’ordonnance du 20 septembre 2013 sur les essais cliniques[^24];
 - d. pour l’autorisation visée à l’al. 1, let. d et e, une déclaration écrite du patient par laquelle celui-ci consent à l’application.
 
 ###### Art. 29 Contrôle
@@ -368,26 +402,13 @@ L’OFSP élabore notamment avec les autorités et les organisations spécialis�
 
 <sup>2</sup> Les services fédéraux et les services cantonaux fournissent sur demande à l’observatoire national les informations et les données statistiques dont il a besoin.
 
-# Chapitre 7 Commission d’experts, émoluments et protection des données[^14]
+# Chapitre 7 Émoluments et protection des données[^25]
 
-## Section 1 Commission d’experts[^15]
+## Section 1 …
 
-###### Art. 34 Tâches
+###### Art. 34[^26]
 
-<sup>1</sup>
-
-La commission d’experts a les tâches et compétences suivantes:[^16]
-
-- a. elle conseille le Conseil fédéral et l’administration fédérale sur les questions de fond concernant la politique en matière d’addiction et la problématique de l’addiction;
-- b. elle observe et analyse les évolutions nationales et internationales dans le domaine des addictions;
-- c. elle élabore des plans et des idées d’avenir pour une politique suisse en matière d’addiction;
-- d. elle présente régulièrement des rapports d’activité.
-
-<sup>2</sup> Elle est indépendante dans l’accomplissement de ses tâches.
-
-<sup>3</sup> Elle peut se renseigner auprès des services fédéraux concernés sur les informations existantes.
-
-###### Art. 35 à 37[^17]
+###### Art. 35 à 37[^27]
 
 ## Section 2 Émoluments
 
@@ -406,7 +427,7 @@ Les émoluments suivants sont perçus:
 
 <sup>3</sup> Les émoluments sont calculés sur la base d’un taux horaire compris entre 100 et 250 francs, selon les compétences requises et le niveau hiérarchique du personnel ayant effectué le travail.
 
-<sup>4</sup> Sauf disposition particulière figurant dans la présente ordonnance, les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^18] sont applicables.
+<sup>4</sup> Sauf disposition particulière figurant dans la présente ordonnance, les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^28] sont applicables.
 
 ###### Art. 39 Émoluments spéciaux
 
@@ -426,7 +447,7 @@ Sont exonérées des émoluments:
 
 ###### Art. 41 Traitement des données personnelles
 
-Les collaborateurs de l’OFSP, des autorités cantonales et des institutions qui sont compétents pour contrôler le respect des conditions et le déroulement du traitement des personnes dépendantes à des stupéfiants dans le cadre de l’art. 3*f* LStup traitent les données personnelles suivantes:
+Les collaborateurs de l’OFSP, des autorités cantonales et des institutions qui sont compétents pour contrôler le respect des conditions et le déroulement du traitement des personnes dépendantes à des stupéfiants dans le cadre de l’art. 18*e*, LStup traitent les données personnelles suivantes:[^29]
 
 - a. le nom et le prénom;
 - b. l’adresse et le numéro de téléphone;
@@ -462,8 +483,8 @@ L’OFSP et l’institut ont le droit de communiquer à des tiers des données p
 
 Les ordonnances suivantes sont abrogées:
 
-- 1. l’ordonnance du 8 mars 1999 sur la prescription médicale d’héroïne[^19];
-- 2. l’ordonnance du 23 octobre 1978 fixant les émoluments que perçoit le Laboratoire des stupéfiants du Service fédéral de l’hygiène publique[^20].
+- 1. l’ordonnance du 8 mars 1999 sur la prescription médicale d’héroïne[^30];
+- 2. l’ordonnance du 23 octobre 1978 fixant les émoluments que perçoit le Laboratoire des stupéfiants du Service fédéral de l’hygiène publique[^31].
 
 ###### Art. 47 Dispositions transitoires
 
@@ -474,22 +495,33 @@ Les autorisations et autorisations exceptionnelles délivrées avant l’entrée
 La présente ordonnance entre en vigueur le 1<sup>er</sup> juillet 2011.
 
 [^1]: RS 812.121
-[^2]: Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 14 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 155).
-[^3]: Le texte de cette classification peut être obtenu gratuitement auprès de l’Office fédéral de la santé publique, division Programmes nationaux de prévention, 3003 Berne, et consulté sur Internet à l’adresse http://apps.who.int/classifications/apps/icd/icd10online/.
-[^4]: La définition de l’OMS peut être obtenue gratuitement auprès de l’Office fédéral de la santé publique, division Programmes nationaux de prévention, 3003 Berne, et consultée sur Internet à l’adresse http://apps.who.int/gb/bd/PDF/bd47/EN/constitution-en.pdf.
-[^5]: Nouvelle teneur selon le ch. I de l’O du 25 sept. 2020, en vigueur du 28 sept. 2020 au 31 mars 2023 (RO 2020 3829; 2021 808).
-[^6]: Nouvelle teneur selon le ch. I de l’O du 25 sept. 2020, en vigueur du 28 sept. 2020 au 31 mars 2023 (RO 2020 3829; 2021 808).
-[^7]: Nouvelle teneur selon le ch. I de l’O du 25 sept. 2020, en vigueur du 28 sept. 2020 au 31 mars 2023 (RO 2020 3829; 2021 808).
-[^8]: Introduit par le ch. I de l’O du 25 sept. 2020, en vigueur du 28 sept. 2020 au 31 mars 2023 (RO 2020 3829; 2021 808).
-[^9]: Introduit par le ch. I de l’O du 25 sept. 2020, en vigueur du 28 sept. 2020 au 31 mars 2023 (RO 2020 3829; 2021 808).
-[^10]: Nouvelle teneur selon le ch. II 2 de l’annexe 8 à l’O du 14 nov. 2018 sur les autorisations dans le domaine des médicaments, en vigueur depuis le 1er janv. 2019 (RO 2018 5029).
-[^11]: RS 812.212.1
-[^12]: RS 812.21
-[^13]: RS 810.305
-[^14]: Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 14 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 155).
-[^15]: Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 14 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 155).
-[^16]: Nouvelle teneur selon le ch. 4 de l’annexe à l’O du 14 déc. 2018, en vigueur depuis le 1er fév. 2019 (RO 2019 155).
-[^17]: Abrogés par le ch. 4 de l’annexe à l’O du 14 déc. 2018, avec effet au 1er fév. 2019 (RO 2019 155).
-[^18]: RS 172.041.1
-[^19]: [RO 1999 1313, 2009 2641]
-[^20]: [RO 1978 1622]
+[^2]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 138).
+[^3]: Abrogée par le ch. I de l’O du 3 mars 2023, avec effet au 1er avr. 2023 (RO 2023 138).
+[^4]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 138).
+[^5]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 138).
+[^6]: Le texte de cette classification peut être obtenu gratuitement auprès de l’Office fédéral de la santé publique, division Programmes nationaux de prévention, 3003 Berne, et consulté sur Internet à l’adresse suivante: https://icd.who.int/browse11/l-m/fr
+[^7]: La définition de l’OMS peut être obtenue gratuitement auprès de l’Office fédéral de la santé publique, division Programmes nationaux de prévention, 3003 Berne, et consultée sur Internet à l’adresse http://apps.who.int/gb/bd/PDF/bd47/EN/constitution-en.pdf.
+[^8]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 138).
+[^9]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 138).
+[^10]: Introduit par le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 138).
+[^11]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 138).
+[^12]: Abrogé par le ch. I de l’O du 3 mars 2023, avec effet au 1er avr. 2023 (RO 2023 138).
+[^13]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 138).
+[^14]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 138).
+[^15]: Abrogé par le ch. I de l’O du 3 mars 2023, avec effet au 1er avr. 2023 (RO 2023 138).
+[^16]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 138).
+[^17]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 138).
+[^18]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 138).
+[^19]: Introduit par le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 138).
+[^20]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 138).
+[^21]: Nouvelle teneur selon l’annexe 8 ch. II 2 de l’O du 14 nov. 2018 sur les autorisations dans le domaine des médicaments, en vigueur depuis le 1er janv. 2019 (RO 2018 5029).
+[^22]: RS 812.212.1
+[^23]: RS 812.21
+[^24]: RS 810.305
+[^25]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 138).
+[^26]: Abrogé par le ch. I de l’O du 3 mars 2023, avec effet au 1er avr. 2023 (RO 2023 138).
+[^27]: Abrogés par l’annexe ch. 4 de l’O du 14 déc. 2018, avec effet au 1er fév. 2019 (RO 2019 155).
+[^28]: RS 172.041.1
+[^29]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 138).
+[^30]: [RO 1999 1313; 2009 2641]
+[^31]: [RO 1978 1622]
