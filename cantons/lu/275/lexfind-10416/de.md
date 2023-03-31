@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "275"
 title: "Verordnung über die Staatsanwaltschaft"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/192763/de"
+version: "2023-04-01"
+source: "https://www.lexfind.ch/tolv/237026/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10416"
 format: "pdf"
 ---
@@ -12,16 +12,14 @@ format: "pdf"
 Nr. 275
 Verordnung
 über die Staatsanwaltschaft
-vom 14. Dezember 2010 (Stand 1. Januar 2021)
+vom 14. Dezember 2010 (Stand 1. April 2023)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 64 Absatz 3, 70 Absatz 3, 74 Absatz 3, 78 Absatz 2 und 87 Absatz 4
 des Justizgesetzes vom 10. Mai 20101, auf Artikel 367 Absatz 5 des Schweizerischen
-Strafgesetzbuches vom 21. Dezember 19372, auf Artikel 14 Absatz 2 der Verordnung
-über das Strafregister (Vostra-Verordnung) vom 29. September 20063, auf Artikel 22 der
-Verordnung über die Bearbeitung biometrischer erkennungsdienstlicher Daten vom
-6. Dezember 20134 und auf Artikel 12 der DNA-Profil-Verordnung vom 3. Dezember
-20045,
+Strafgesetzbuches vom 21. Dezember 19372, auf Artikel 22 der Verordnung über die
+Bearbeitung biometrischer erkennungsdienstlicher Daten vom 6. Dezember 20133 und
+auf Artikel 12 der DNA-Profil-Verordnung vom 3. Dezember 20044,
 auf Antrag des Justiz- und Sicherheitsdepartementes, *
 beschliesst:
 
@@ -40,17 +38,16 @@ Sursee führen in den drei Gebieten des Kantons gemäss Anhang Strafverfahren du
 3
 
 Die Abteilung Spezialdelikte, die Abteilung Wirtschaftsdelikte und die Jugendanwaltschaft führen im ganzen Kantonsgebiet Strafverfahren durch. *
+
 1
 2
 3
 4
-5
 
 *
 
 SRL Nr. 260
 SR 311.0
-SR 331
 SR 361.3
 SR 363.1
 Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
@@ -100,7 +97,7 @@ Rechtshilfe-, Gerichtsstands-, Beschwerde- und Rechtsmittelverfahren.
 
 Der Oberstaatsanwalt oder die Oberstaatsanwältin kann ihnen gestützt auf § 65 Absatz
 3 des Gesetzes über die Organisation der Gerichte und Behörden in Zivil-, Straf- und
-verwaltungsgerichtlichen Verfahren vom 10. Mai 20106 (JusG) die Führung von Strafverfahren namentlich übertragen *
+verwaltungsgerichtlichen Verfahren vom 10. Mai 20105 (JusG) die Führung von Strafverfahren namentlich übertragen *
 a.
 bei personellen Wechseln oder grosser Arbeitslast in den untersuchungsführenden
 Abteilungen,
@@ -111,7 +108,7 @@ wenn die Anklageerhebung und -vertretung vor kantonalen Gerichten wegen
 grundsätzlicher Fragestellungen oder aus anderen wichtigen Gründen erforderlich
 ist.
 
-6
+5
 
 SRL Nr. 260. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
@@ -123,8 +120,7 @@ Nr. 275
 
 Aufgaben der untersuchungsführenden Abteilungen
 Die Abteilung Spezialdelikte bearbeitet insbesondere Fälle aus dem Gebiet der schweren Betäubungsmittel-, der schweren Vermögens- und der Internetkriminalität sowie
-Strafverfahren zu Bestechung und Menschenhandel und gegen Intensivtäterinnen und
--täter. *
+Strafverfahren zu Bestechung und Menschenhandel und gegen Intensivtäterinnen und täter. *
 1
 
 2
@@ -135,7 +131,7 @@ sachverhaltsmässig komplex sind oder deren Untersuchung umfassende Kenntnisse i
 Finanz- und Rechnungswesen erfordert. *
 3
 
-Die Jugendanwaltschaft bearbeitet die Fälle, die nach der Schweizerischen Jugendstrafprozessordnung vom 20. März 20097 zu erledigen sind (§ 71 JusG). *
+Die Jugendanwaltschaft bearbeitet die Fälle, die nach der Schweizerischen Jugendstrafprozessordnung vom 20. März 20096 zu erledigen sind (§ 71 JusG). *
 4
 
 Die übrigen Abteilungen bearbeiten die Fälle ihres Gebietes, soweit sie nicht von der
@@ -148,8 +144,7 @@ In dringlichen Angelegenheiten können strafprozessuale Massnahmen vor der Zutei
 § 6
 
 Geschäftserfassung und -zuteilung
-Die Abteilungen erfassen die eingehenden Geschäfte und teilen sie nach der Reihenfolge der Eintragung den Staatsanwältinnen und -anwälten, den Jugendanwältinnen und
--anwälten und den Übertretungsstrafrichterinnen und -richtern zu. Über die Zuteilung ist
+Die Abteilungen erfassen die eingehenden Geschäfte und teilen sie nach der Reihenfolge der Eintragung den Staatsanwältinnen und -anwälten, den Jugendanwältinnen und anwälten und den Übertretungsstrafrichterinnen und -richtern zu. Über die Zuteilung ist
 eine Kontrolle zu führen.
 1
 
@@ -184,7 +179,7 @@ j.
 Mitteilungen über den Abschluss der Untersuchung.
 1
 
-7
+6
 
 SR 312.1
 
@@ -265,7 +260,7 @@ In Verfahren vor Gericht überträgt der zuständige leitende Staatsanwalt oder 
 Strafregisterdaten
 Die Berechtigung von Behörden zur Eintragung, zur Abfrage und zur Entfernung von
 Daten aus dem automatisierten Strafregister sowie zum Einholen von Registerauszügen
-richtet sich nach der eidgenössischen Verordnung über das Strafregister (Vostra-Verordnung) vom 29. September 20068.
+richtet sich nach dem Bundesgesetz über das Strafregister-Informationssystem VOSTRA (Strafregistergesetz) vom 17. Juni 20167. *
 1
 
 2
@@ -274,14 +269,14 @@ Die Staatsanwaltschaft ist die kantonale Koordinationsstelle und steht hierin un
 Aufsicht des Justiz- und Sicherheitsdepartementes.
 3
 
-Die kantonale Koordinationsstelle erfüllt die Aufgaben nach Artikel 14 der Vostra-Verordnung für alle kantonalen Behörden und unterstützt die am Strafregister angeschlossenen kantonalen Behörden bei der Handhabung des Registers.
+Die kantonale Koordinationsstelle erfüllt die Aufgaben nach Artikel 4 des Strafregistergesetzes für alle kantonalen Behörden und unterstützt die am Strafregister angeschlossenen kantonalen Behörden bei der Handhabung des Registers. *
 
 § 12a *
 
 Biometrische erkennungsdienstliche Daten und DNA-Profile
 Die Staatsanwaltschaft ist die zentrale kantonale Stelle für die Meldung des Eintretens
 der gesetzlichen Voraussetzungen für die Löschung der Daten von Personen und von
-Spuren gemäss Artikel 22 der Verordnung über die Bearbeitung biometrischer erkennungsdienstlicher Daten vom 6. Dezember 20139 und für die Löschung von Profilen gemäss Artikel 12 der DNA-Profil-Verordnung vom 3. Dezember 200410 an den Bund.
+Spuren gemäss Artikel 22 der Verordnung über die Bearbeitung biometrischer erkennungsdienstlicher Daten vom 6. Dezember 20138 und für die Löschung von Profilen gemäss Artikel 12 der DNA-Profil-Verordnung vom 3. Dezember 20049 an den Bund.
 1
 
 4 Zusammenarbeit mit Behörden
@@ -300,11 +295,11 @@ Weisungen und Aufträge.
 
 Das Polizeikommando legt Dienstbefehle, die das Vorgehen im Ermittlungsverfahren
 regeln, dem Oberstaatsanwalt oder der Oberstaatsanwältin zur Genehmigung vor.
+7
 8
 9
-10
 
-SR 331. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
+SR 330
 SR 361.3
 SR 363.1
 
@@ -322,12 +317,12 @@ Verhaltens beschuldigt wird, welches ihre Tätigkeit im Rahmen des beruflichen
 Auftrages beeinträchtigen könnte,
 b. * die zuständigen Aufsichtsbehörden im Gesundheits- und Sozialdepartement bei
 Widerhandlungen gegen Bestimmungen über Arzneimittel und Medizinprodukte
-und wenn Angehörige universitärer Medizinalberufe und anderer Berufe im Gesundheitswesen oder weitere Personen in bewilligungspflichtigen Betrieben gemäss dem Gesundheitsgesetz vom 13. September 200511 gegen die Betäubungsmittelgesetzgebung verstossen oder eines anderen strafbaren Verhaltens beschuldigt werden, durch welches sie Berufspflichten verletzen könnten,
+und wenn Angehörige universitärer Medizinalberufe und anderer Berufe im Gesundheitswesen oder weitere Personen in bewilligungspflichtigen Betrieben gemäss dem Gesundheitsgesetz vom 13. September 200510 gegen die Betäubungsmittelgesetzgebung verstossen oder eines anderen strafbaren Verhaltens beschuldigt werden, durch welches sie Berufspflichten verletzen könnten,
 c.
 die Schulleitung, wenn ein Schüler oder eine Schülerin die physische, psychische
 oder sexuelle Integrität von Dritten beeinträchtigt oder gefährdet,
 d. * das Gesundheits- und Sozialdepartement, wenn eine Person, die gestützt auf die
-§§ 60 und 61 des Sozialhilfegesetzes vom 24. Oktober 198912 betreut wird, eines
+§§ 60 und 61 des Sozialhilfegesetzes vom 24. Oktober 198911 betreut wird, eines
 strafbaren Verhaltens beschuldigt wird, welches den Betreuungsauftrag beeinträchtigen könnte.
 2
 Der Luzerner Polizei ist in der Regel durch Entscheid mitzuteilen, wie das Strafverfahren erledigt wurde, wenn die Polizei
@@ -343,11 +338,11 @@ ergangenen Strafentscheide informieren.
 
 Die Staatsanwaltschaft informiert die Luzerner Polizei über Fälle gemäss Artikel 13
 Absatz 1e und f der Interkantonalen Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten (ViCLAS-Konkordat)
-vom 2. April 200913. *
+vom 2. April 200912. *
 
+10
 11
 12
-13
 
 SRL Nr. 800
 SRL Nr. 892
@@ -384,7 +379,7 @@ Rahmen des Controllings Bericht über die Erfüllung des Leistungsauftrags. Das 
 3
 
 Der Oberstaatsanwalt oder die Oberstaatsanwältin stellt den Jahresbericht auch dem
-Kantonsgericht14 zu.
+Kantonsgericht13 zu.
 
 6 Information der Öffentlichkeit
 § 17
@@ -399,11 +394,11 @@ die Tätigkeit der Staatsanwaltschaft.
 Er oder sie erlässt Richtlinien über die Information der Öffentlichkeit und der Medien
 durch die Staatsanwältinnen und -anwälte sowie die Jugendanwältinnen und -anwälte im
 polizeilichen Ermittlungsverfahren und im Untersuchungsverfahren. Vorbehalten bleibt
-Artikel 74 der Schweizerischen Strafprozessordnung vom 5. Oktober 200715.
+Artikel 74 der Schweizerischen Strafprozessordnung vom 5. Oktober 200714.
+
+13
 
 14
-
-15
 
 Gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187), wurde die Bezeichnung «Obergericht» durch «Kantonsgericht» ersetzt.
 SR 312.0 (AS 2010 1881)
@@ -415,7 +410,7 @@ Nr. 275
 3
 
 Im Übrigen gilt das Reglement über die Information der Öffentlichkeit durch den Regierungsrat und die kantonale Verwaltung (Informationsrichtlinien) vom 21. November
-199716.
+199715.
 
 § 18
 1
@@ -427,8 +422,8 @@ Die Staatsanwaltschaft betreibt mit der Luzerner Polizei eine Medienstelle.
 § 19
 
 Aufhebung eines Erlasses
-Die Kantonale Verordnung zur eidgenössischen Verordnung über das Strafregister vom
-18. April 200017 wird aufgehoben.
+Die Kantonale Verordnung zur eidgenössischen Verordnung über das Strafregister
+vom 18. April 200016 wird aufgehoben.
 1
 
 § 20
@@ -454,8 +449,8 @@ Malters, Meggen, Meierskappel, Rain, Römerswil, Root, Rothenburg, Schongau,
 Schwarzenberg, Udligenswil, Vitznau, Weggis. *
 1
 
+15
 16
-17
 
 SRL Nr. 28
 G 2000 188 (SRL Nr. 316)
@@ -467,9 +462,11 @@ Nr. 275
 9
 
 Abteilung 3 (Sitz Sursee)
-Alberswil, Altbüron, Altishofen, Beromünster, Büron, Buttisholz, Dagmersellen, Doppleschwand, Egolzwil, Eich, Entlebuch, Escholzmatt-Marbach, Ettiswil, Fischbach, Flühli, Geuensee, Grossdietwil, Grosswangen, Hasle, Hergiswil, Hildisrieden, Knutwil, Luthern, Mauensee, Menznau, Nebikon, Neuenkirch, Nottwil, Oberkirch, Pfaffnau, Reiden,
-Rickenbach, Roggliswil, Romoos, Ruswil, Schenkon, Schlierbach, Schötz, Schüpfheim,
-Sempach, Sursee, Triengen, Ufhusen, Wauwil, Werthenstein, Wikon, Willisau, Wolhusen, Zell. *
+Alberswil, Altbüron, Altishofen, Beromünster, Büron, Buttisholz, Dagmersellen,
+Doppleschwand, Egolzwil, Eich, Entlebuch, Escholzmatt-Marbach, Ettiswil, Fischbach,
+Flühli, Geuensee, Grossdietwil, Grosswangen, Hasle, Hergiswil, Hildisrieden, Knutwil,
+Luthern, Mauensee, Menznau, Nebikon, Neuenkirch, Nottwil, Oberkirch, Pfaffnau, Reiden, Rickenbach, Roggliswil, Romoos, Ruswil, Schenkon, Schlierbach, Schötz, Schüpfheim, Sempach, Sursee, Triengen, Ufhusen, Wauwil, Werthenstein, Wikon, Willisau,
+Wolhusen, Zell. *
 1
 
 10
@@ -479,6 +476,7 @@ Nr. 275
 Änderungstabelle - nach Paragraf
 Element
 Erlass
+Ingress
 Ingress
 § 1 Abs. 1
 § 1 Abs. 3
@@ -492,6 +490,8 @@ Ingress
 § 11 Abs. 2
 § 11 Abs. 3
 § 11 Abs. 4
+§ 12 Abs. 1
+§ 12 Abs. 3
 § 12a
 § 14 Abs. 1
 § 14 Abs. 1, a.
@@ -505,6 +505,7 @@ Ingress
 Beschlussdatum
 14.12.2010
 22.09.2015
+28.02.2023
 13.10.2015
 13.10.2015
 28.08.2012
@@ -517,6 +518,8 @@ Beschlussdatum
 03.02.2015
 03.02.2015
 03.02.2015
+28.02.2023
+28.02.2023
 22.09.2015
 03.12.2013
 24.05.2016
@@ -530,6 +533,7 @@ Beschlussdatum
 Inkrafttreten
 01.01.2011
 01.11.2015
+01.04.2023
 01.04.2016
 01.04.2016
 01.09.2012
@@ -542,6 +546,8 @@ Inkrafttreten
 01.03.2015
 01.03.2015
 01.03.2015
+01.04.2023
+01.04.2023
 01.11.2015
 01.01.2014
 01.08.2016
@@ -557,16 +563,19 @@ Erstfassung
 geändert
 geändert
 geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
 geändert
 eingefügt
 geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
 eingefügt
 eingefügt
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -580,6 +589,7 @@ geändert
 Fundstelle G
 G 2010 350
 G 2015 238
+G 2023-026
 G 2015 248
 G 2015 248
 G 2012 227
@@ -592,6 +602,8 @@ G 2015 248
 G 2015 82
 G 2015 82
 G 2015 82
+G 2023-026
+G 2023-026
 G 2015 238
 G 2013 624
 G 2016 83
@@ -631,6 +643,9 @@ Beschlussdatum
 20.08.2019
 09.12.2020
 09.12.2020
+28.02.2023
+28.02.2023
+28.02.2023
 
 Inkrafttreten
 01.01.2011
@@ -656,6 +671,9 @@ Inkrafttreten
 01.01.2020
 01.01.2021
 01.01.2021
+01.04.2023
+01.04.2023
+01.04.2023
 
 Element
 Erlass
@@ -681,6 +699,9 @@ Ingress
 § A1-3 Abs. 1
 § A1-2 Abs. 1
 § A1-3 Abs. 1
+Ingress
+§ 12 Abs. 1
+§ 12 Abs. 3
 
 Änderung
 Erstfassung
@@ -702,6 +723,9 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -731,3 +755,6 @@ G 2016 83
 G 2019-036
 G 2020-099
 G 2020-099
+G 2023-026
+G 2023-026
+G 2023-026
