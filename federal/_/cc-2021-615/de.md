@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/615"
 title: "Verordnung des BLV vom 15. Oktober 2021 über Massnahmen zur Verhinderung der Einschleppung der Aviären Influenza aus bestimmten Mitgliedstaaten der Europäischen Union sowie Nordirland"
 lang: "de"
-version: "2023-03-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/615/20230308/de/xml/fedlex-data-admin-ch-eli-cc-2021-615-20230308-de-xml-2.xml"
+version: "2023-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/615/20230401/de/xml/fedlex-data-admin-ch-eli-cc-2021-615-20230401-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des BLV <br>über Massnahmen zur Verhinderung <br>der Einschleppung der Aviären Influenza aus bestimmten <br>Mitgliedstaaten der Europäischen Union<sup>[^1]</sup>
 
-vom 15. Oktober 2021 (Stand am 8. März 2023)
+vom 15. Oktober 2021 (Stand am 1. April 2023)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 
@@ -64,9 +64,9 @@ Anhang
 
 Die betroffenen Mitgliedstaaten der EU sowie die dort festgelegten Sperrzonen werden in folgendem Durchführungsbeschluss festgelegt:
 
-| EU-Grunderlass | Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit Publikationsdaten |
+| EU-Grunderlass | Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse <br>mit Publikationsdaten |
 |---|---|
-| Durchführungsbeschluss (EU) 2021/641 | Durchführungsbeschluss (EU) 2021/641 der Kommission vom 16. April 2021 betreffend Sofortmassnahmen im Zusammenhang mit Ausbrüchen der hochpathogenen Aviären Influenza in bestimmten Mitgliedstaaten, ABl. L 134 vom 20.4.2021, S. 166; zuletzt geändert durch Durchführungsbeschluss (EU) 2023/343, ABl. L 48 vom 16.2.2023, S. 26 |
+| Durchführungsbeschluss (EU) 2021/641 | Durchführungsbeschluss (EU) 2021/641 der Kommission vom 16. April 2021 betreffend Sofortmassnahmen im Zusammenhang mit Ausbrüchen der hochpathogenen Aviären Influenza in bestimmten Mitgliedstaaten, ABl. L 134 vom 20.4.2021, S. 166; zuletzt geändert durch Durchführungsbeschluss (EU) 2023/665, ABl. L 83 vom 22.3.2023, S. 70 |
 
 ## 2 Betroffene Mitgliedstaaten der EU
 
@@ -74,23 +74,21 @@ In folgenden Mitgliedstaaten der EU bestehen Sperrzonen:
 
 Belgien
 
-Bulgarien
-
-Dänemark
-
 Deutschland
+
+Estland
 
 Frankreich
 
-Niederlande
+Italien
 
-Österreich
+Niederlande
 
 Polen
 
-Rumänien
+Slowenien
 
-Slowakei
+Spanien
 
 Tschechien
 
