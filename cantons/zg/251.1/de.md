@@ -3,241 +3,233 @@ jurisdiction: "ZG"
 number: "251.1"
 title: "Einführungsgesetz zum Bundesgesetz über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/115974/de"
+version: "2023-04-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/251.1/versions/2418/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21200"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Zug
-
 251.1
 
-Einführungsgesetz zum Bundesgesetz über die
-Harmonisierung der Einwohnerregister und anderer
-amtlicher Personenregister
+Einführungsgesetz zum Bundesgesetz über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister
+
 (EG RHG)
-Vom 30. Oktober 2008 (Stand 1. Januar 2009)
+
+Vom 24. September 2020 (Stand 1. April 2023)
 
 Der Kantonsrat des Kantons Zug,
-gestützt auf Art. 21 Abs. 1 des Bundesgesetzes über die Harmonisierung der
-Einwohnerregister und anderer amtlicher Personenregister (Registerharmonisierungsgesetz)1), Art. 50e Abs. 3 des Bundesgesetzes über die Alters- und
-Hinterlassenenversicherung2) sowie § 41 Abs. 1 Bst. b der Kantonsverfassung3),
+
+gestützt auf Art. 21 Abs. 1 des Bundesgesetzes über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister (Registerharmonisierungsgesetz)[^1], Art. 50e Abs. 3 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung[^2] sowie § 41 Abs. 1 Bst. b der Kantonsverfassung[^3],
+
 beschliesst:
 
-1. Allgemeines
-§ 1
-Geltungsbereich
-1
-Das Gesetz regelt den Datenaustausch zwischen dem Kanton und den
-Einwohnergemeinden sowie zwischen den Einwohnergemeinden untereinander über die kantonalen Informatik- und Kommunikationsmittel.
-2
-Der Geltungsbereich dieses Gesetzes bestimmt sich im Übrigen nach dem
-Registerharmonisierungsgesetz.
+# 1. Allgemeines
 
-2. Einwohnerregister
-§ 2
-Elektronische Registerführung
-1
-Die Einwohnergemeinden führen das Einwohnerregister elektronisch.
-1)
-2)
-3)
+###### § 1 Gegenstand
 
-SR 431.02
-SR 831.11
-BGS 111.1
+<sup>1</sup> Dieses Gesetz vollzieht das Registerharmonisierungsgesetz[^4] und regelt den Aufbau, die Organisation und den Betrieb der kantonalen Personenregister und der gemeindlichen Einwohnerregister.
 
-GS 30, 31
+# 2. Kantonale Personenregister
 
-1
+###### § 2 Zweck
 
-251.1
-2
+<sup>1</sup> Die kantonalen Personenregister bezwecken
 
-Der Kanton trägt 60 Prozent, die Gemeinden zusammen 40 Prozent der
-kantonalen Kosten für die elektronischen Hilfsmittel.
-3
-Der Eintrag umfasst die Daten nach den Vorgaben des Registerharmonisierungsgesetzes sowie folgende zusätzliche Daten der natürlichen Person:
-a) die Zentrale Personenkoordinationsnummer (ZPK);
-b) allfällige Vormundschaft mit den Angaben zur verantwortlichen Behörde;
-c) Wegzugsadresse;
-d) Umzugsadresse;
-e) Datum von allfälligen Änderungen der Heimatorte;
-f)
-Datum von allfälligen Änderungen der Konfession;
-g) Datum von allfälligen Änderungen des Zivilstandes sowie des Eheoder Partnerschaftsstatus.
-§ 3
-Bestimmung und Nachführung von Wohnungsidentifikatoren
-1
-Die industriellen Werke und andere registerführende Stellen stellen die
-Daten gemäss Art. 8 Abs. 2 des Registerharmonisierungsgesetzes unentgeltlich zur Verfügung.
-§ 4
-Wohnungsnummern
-1
-Die Einwohnergemeinden führen die Wohnungsnummern in ihren
-Einwohnerregistern, damit Personen den Wohnungen zugeordnet werden
-können.
-2
-Die Wohnungsnummern der Einwohnergemeinden werden im eidgenössischen Gebäude- und Wohnungsregister (GWR) geführt.
-§ 5
-Physische Wohnungsnummer
-1
-Die Einwohnergemeinden können die physischen Wohnungsnummern vorschreiben und werden ermächtigt, den Eigentümerinnen und Eigentümern
-die physische Wohnungsnummerierung kostendeckend abzugeben.
-2
-Die Einwohnergemeinden können mit Dritten zusammenarbeiten.
-3
-Soweit erforderlich ist für die Vergabe der physischen Wohnungsnummern
-der Zugang zum Gebäude zu gewährleisten.
+- 1. die Vereinfachung des Datenaustauschs innerhalb der kantonalen Verwaltung, zwischen den Gemeinden und dem Kanton sowie zwischen den Gemeinden untereinander;
+- 2. die Vereinfachung des Datenaustauschs mit dem Bund;
+- 3. die Bereitstellung der Grundlagen für die statistischen Aufgaben des Bundes, des Kantons und der Gemeinden.
 
-2
+###### § 3 Voraussetzungen für das Führen von Personendaten in den Personenregistern
 
-251.1
-§ 6
-Zuständige Stelle
-1
-Die Direktion des Innern1) ist die zuständige Stelle für die Koordination,
-Durchführung und Qualitätskontrolle der Harmonisierung der Register und
-der kantonalen Informatik- und Kommunikationsmittel.
-§ 7
-Zentrale Datenführung
-1
-Die Einwohnergemeinden geben in elektronischer Form die Daten des
-Einwohnerregisters sowie die Mutationen dieser Daten auf den kantonalen
-Informatik- und Kommunikationsmitteln ein.
+<sup>1</sup> Personendaten dürfen nur dann in den Personenregistern geführt werden, wenn eine gesetzliche Grundlage dafür besteht; besonders schützenswerte Personendaten nur dann, wenn ein formelles Gesetz dies ausdrücklich vorsieht.
 
-3. AHV-Versichertennummer
-§ 8
-AHV-Versichertennummer
-1
-Die Stellen und Institutionen, die mit dem Vollzug von kantonalem Recht
-betraut sind, dürfen zu diesem Zweck die AHV-Versichertennummer systematisch verwenden, wenn die Bedingungen des Bundesrechts erfüllt sind.
+###### § 4 Inhalt der kantonalen Personenregister
 
-4. Aufgaben des Kantons
-§ 9
-Kantonale Informatik- und Kommunikationsmittel
-1
-Das Amt für Informatik und Organisation betreibt die kantonalen Informatik- und Kommunikationsmittel zum Zweck der Zentralen Personenkoordination (ZPK), auf der die Daten der natürlichen Personen gespeichert und
-den berechtigten Amtsstellen für die sichere Datenübermittlung zur Verfügung gestellt werden.
-2
-Die kantonalen Informatik- und Kommunikationsmittel für die natürlichen
-Personen dienen
-a) den berechtigten kantonalen und kommunalen Behörden als zentrale
-Adress- und Kontaktdatei im Abruf- oder Meldeverfahren sowie statistischen Zwecken;
-b) bei einem Wegzug aus einer Gemeinde dazu, der betreffenden
-Gemeinde Meldung über den bevorstehenden Zuzug zu erstatten;
-c) den Einwohnergemeinden als Grundlage für Datenlieferungen, soweit
-sie hierzu ermächtigt oder verpflichtet sind.
+<sup>1</sup> In den kantonalen Personenregistern werden geführt:
 
-1)
+- 1. Personendaten und besonders schützenswerte Personendaten von natürlichen Personen, die Aufenthalt oder Niederlassung im Kanton Zug haben oder hatten; und
+- 2. Daten von juristischen Personen und Personengesellschaften.
 
-Gemäss RRB vom 18. Juni 2013 obliegt diese Zuständigkeit seit 1. Januar 2014 beim Amt
-für Raumplanung.
+###### § 5 Datenübermittlung
 
-3
+<sup>1</sup> In die kantonalen Personenregister werden übermittelt:
 
-251.1
-3
+- 1. Personendaten und besonders schützenswerte Personendaten aus den Einwohnerregistern gemäss § 13 Abs. 3;
+- 2. Personendaten, besonders schützenswerte Personendaten und andere Daten aus weiteren durch Gesetz oder Verordnung bestimmten amtlichen Personenregistern.
 
-Die Einwohnergemeinden haben die Datenhoheit über ihre auf den kantonalen Informatik- und Kommunikationsmitteln aufbewahrten Daten. Sie
-stellen ihre Daten den kantonalen Informatik- und Kommunikationsmitteln
-unentgeltlich zur Verfügung.
-4
-Das Amt für Informatik und Organisation verwaltet und koordiniert den
-Zugriff zu diesen Daten und stellt die kantonalen Informatik- und Kommunikationsmittel zur Verfügung.
-5
-Der Regierungsrat bezeichnet die amtlichen Register, welche die ZPKNummern führen.
-§ 10
-Datenabgleich
-1
-Das Amt für Informatik und Organisation gleicht die Daten der natürlichen
-Personen auf den kantonalen Informatik- und Kommunikationsmitteln zum
-Zweck der Qualitätssicherung regelmässig mit den Daten auf der
-Einwohnerkontrolle ab.
-2
-Es erstattet den Einwohnergemeinden schriftlich oder elektronisch Meldung, falls Unterschiede in den Einträgen bestehen, damit die Einwohnergemeinden Unstimmigkeiten in ihren amtlichen Registern bereinigen können.
+<sup>2</sup> Die Organe des Kantons und der Gemeinden sind verpflichtet, die erforderlichen Personendaten, besonders schützenswerten Personendaten und anderen Daten unentgeltlich zur Verfügung zu stellen.
 
-5. Weitere Bestimmungen
-§ 11
-Datensperre
-1
-Sperrvermerke in der Einwohnerkontrolle nach § 9 des Datenschutzgesetzes1) gelten in gleicher Weise auch für die kantonalen Informatik- und Kommunikationsmittel.
-2
-Einzelauskünfte und systematisch geordnete Datenbekanntgaben aus den
-kantonalen Informatik- und Kommunikationsmittel an Private sind unzulässig. Im Übrigen gelten die Bestimmungen des Datenschutzgesetzes.
-§ 12
-Ausführungsbestimmungen
-1
-Der Regierungsrat erlässt Bestimmungen zum Vollzug dieses Gesetzes,
-insbesondere über
-a) die technischen Anforderungen an die Datenlieferung und die Schnittstellen;
-b) das Meldeverfahren.
+<sup>3</sup> Für die Datenübermittlung werden nur Kommunikationsmittel verwendet, die einen angemessenen Schutz vor unbefugter Kenntnisnahme oder Veränderung der Daten während des Übermittlungsvorgangs gewährleisten.
 
-1)
+###### § 6 Datenbezug
 
-4
+<sup>1</sup> Kantonale und gemeindliche Organe dürfen Personendaten, besonders schützenswerte Personendaten und andere Daten aus den kantonalen Personenregistern beziehen, sofern der Datenbezug gesetzlich vorgesehen oder gemäss der Verordnung über das Bewilligungsverfahren für den elektronischen Datenaustausch[^5] bewilligt worden ist.
 
-BGS 157.1
+<sup>2</sup> Überdies dürfen sie nur diejenigen Daten aus den kantonalen Personenregistern beziehen, die für die Erfüllung ihrer gesetzlichen Aufgaben erforderlich sind.
 
-251.1
-6. Übergangs- und Schlussbestimmungen
-§ 13
+<sup>3</sup> Die datenliefernden Organe des Kantons und der Gemeinden dürfen alle von ihnen gelieferten Daten beziehen. Die für das Einwohnerregister zuständigen Stellen dürfen zusätzlich die von den anderen für das Einwohnerregister zuständigen Stellen gelieferten Personendaten und besonders schützenswerten Personendaten beziehen.
 
-Änderung bisherigen Rechts1)
+###### § 7 Datenbekanntgabe
 
-§ 14
-Inkrafttreten
-1
-Dieses Gesetz unterliegt dem fakultativen Referendum gemäss § 34
-Kantonsverfassung. Es tritt nach unbenutztem Ablauf der Referendumsfrist
-oder nach Annahme in der Volksabstimmung an einem vom Regierungsrat
-festgelegten Termin in Kraft2).
+<sup>1</sup> Kantonale und gemeindliche Organe können Bundesorganen Personendaten, besonders schützenswerte Personendaten und andere Daten aus den kantonalen Personenregistern bekannt geben, soweit sie hierzu gesetzlich verpflichtet oder ermächtigt sind.
 
-1)
-2)
+###### § 8 Verfahren für Datenbezug und -bekanntgabe
 
-GS 22, 95; die Änderungen sind im GG publiziert (BGS 171.1)
-Inkrafttreten am 1. Jan. 2009
+<sup>1</sup> Datenbezug und -bekanntgabe können erfolgen:
 
-5
+- 1. über einen elektronischen Zugriff im Abrufverfahren durch
+  -  Einzelabfragen über eine Benutzungsoberfläche;
+  -  Dienste, die einen direkten Datenabgleich mit einer Fachanwendung ermöglichen;
+  -  periodisches und automatisiertes Zurverfügungstellen von Auszügen.
+- 2. durch die Bekanntgabe von Auszügen im Einzelfall im Auftrag des datenlieferenden Organs.
 
-251.1
+<sup>2</sup> Für den Datenbezug müssen sich einzelne Benutzerinnen und Benutzer oder Fachanwendungen mittels eines dem Schutzbedarf entsprechenden Verfahrens authentisieren.
 
-Änderungstabelle - Nach Beschluss
-Beschluss
-30.10.2008
+# 3. Datenschutz
 
-6
+###### § 9 Auskunfts- und Einsichtsrecht
 
-Inkrafttreten
-01.01.2009
+<sup>1</sup> Das Recht der betroffenen Personen, Auskunft über Personendaten und besonders schützenswerte Personendaten der kantonalen Personenregister zu verlangen und in sie Einsicht zu nehmen, richtet sich nach dem Datenschutzgesetz[^6].
 
-Element
-Erlass
+###### § 10 Datensperre und Auskünfte an Private
 
-Änderung
-Erstfassung
+<sup>1</sup> Sperrvermerke gemäss Datenschutzgesetz[^7] gelten auch für die in den kantonalen Personenregistern geführten Personendaten und besonders schützenswerten Personendaten.
 
-GS Fundstelle
-GS 30, 31
+<sup>2</sup> Einzelauskünfte und Sammelauskünfte aus den kantonalen Personenregistern an Private sind unzulässig. Im Übrigen gelten die Bestimmungen des Datenschutzgesetzes[^8].
 
-251.1
+###### § 11 Datenlöschung in den kantonalen Personenregistern
 
-Änderungstabelle - Nach Artikel
-Element
-Erlass
+<sup>1</sup> Personendaten und besonders schützenswerte Personendaten von Personen, die im Kanton keine Niederlassung und keinen Aufenthalt mehr haben, werden zehn Jahre nach der letzten Änderung gelöscht.
 
-Beschluss
-30.10.2008
+###### § 12 Auflösung der kantonalen Personenregister
 
-Inkrafttreten
-01.01.2009
+<sup>1</sup> Werden die kantonalen Personenregister aufgelöst, sind die darin enthaltenen Datenbestände zu löschen.
 
-Änderung
-Erstfassung
+# 4. Einwohnerregister
 
-GS Fundstelle
-GS 30, 31
+###### § 13 Elektronische Registerführung
 
-7
+<sup>1</sup> Die Einwohnergemeinden führen das Einwohnerregister elektronisch.
+
+<sup>2</sup> Der Kanton trägt 60 Prozent, die Einwohnergemeinden zusammen 40 Prozent der Kosten für die notwendigen Informatikmittel und Informatikdienste.
+
+<sup>3</sup> In den Einwohnerregistern werden geführt:
+
+- 1. Daten nach den Vorgaben des Registerharmonisierungsgesetzes[^9];
+- 2. Angaben betreffend Vormundschaft, Beistandschaft oder Vorsorgeauftrag sowie Angaben zur Feuerwehrpflicht;
+- 3. Daten gemäss der Verordnung zum Einführungsgesetz zum Bundesgesetz über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister[^10].
+
+###### § 14 Bestimmung und Nachführung von Wohnungsidentifikatoren
+
+<sup>1</sup> Die Einwohnergemeinden führen die eidgenössischen Wohnungsidentifikatoren (EWID) in ihren Einwohnerregistern, damit Personen den Wohnungen zugeordnet werden können.
+
+<sup>2</sup> Die EWID der Einwohnergemeinden werden im eidgenössischen Gebäude- und Wohnungsregister (GWR) geführt.
+
+<sup>3</sup> Die industriellen Werke und andere registerführende Stellen stellen die Daten gemäss Art. 8 Abs. 2 des Registerharmonisierungsgesetzes[^11] unentgeltlich zur Verfügung.
+
+###### § 15 Physische Wohnungsnummer
+
+<sup>1</sup> Die Einwohnergemeinden können die physischen Wohnungsnummern vorschreiben und werden ermächtigt, den Eigentümerinnen und Eigentümern die physischen Wohnungsnummern kostendeckend abzugeben.
+
+<sup>2</sup> Die Einwohnergemeinden können mit Dritten zusammenarbeiten.
+
+<sup>3</sup> Soweit erforderlich, ist für die Vergabe der physischen Wohnungsnummern der Zugang zum Gebäude zu gewährleisten.
+
+# 5. AHV-Versichertennummer
+
+###### § 16 AHV-Versichertennummer
+
+<sup>1</sup> Die Stellen und Institutionen, die mit dem Vollzug von kantonalem Recht betraut sind, dürfen zu diesem Zweck die AHV-Versichertennummer systematisch verwenden, wenn die Bedingungen des Bundesrechts erfüllt sind.
+
+# 6. Zuständigkeiten
+
+###### § 17 Regierungsrat
+
+<sup>1</sup> Der Regierungsrat bezeichnet
+
+- 1. die weiteren amtlichen Personenregister gemäss § 5 Abs. 1 Ziff. 2 und die von diesen zu liefernden Daten;
+- 2. die Personenidentifikatoren, mit denen die datenbeziehenden Organe die Personendaten und besonders schützenswerten Personendaten der natürlichen Personen in ihren Datensammlungen mit den entsprechenden Daten aus den kantonalen Personenregistern abgleichen können;
+- 3. die Identifikatoren, mit denen die datenbeziehenden Organe die Daten der juristischen Personen und Personengesellschaften in ihren Datensammlungen mit den entsprechenden Daten aus den kantonalen Personenregistern abgleichen können.
+
+<sup>2</sup> Er erlässt Bestimmungen über das Meldeverfahren bei der für das Einwohnerregister zuständigen Stelle.
+
+###### § 18 Zuständige Direktion[^12]
+
+<sup>1</sup> Die zuständige Direktion ist verantwortlich für die Koordination, Durchführung und Qualitätskontrolle der Harmonisierung der Einwohnerregister.
+
+<sup>2</sup> Sie koordiniert die Datenlieferungen an den Bund.
+
+###### § 19 Informatikkonferenz Kanton-Gemeinden (IKG)
+
+<sup>1</sup> Die IKG ist verantwortlich für
+
+- 1. die Verabschiedung der Anforderungen an den Datenschutz und die Datensicherheit, welche die kantonalen Personenregister in Bezug auf die Personendaten aus den Einwohnerregistern erfüllen müssen;
+- 2. die Verabschiedung der Regeln zur Prüfung der Personendatenlieferungen aus den Einwohnerregistern;
+- 3. die Genehmigung des Verfahrens zur Löschung der aus den Einwohnerregistern gelieferten Personendaten;
+- 4. die Genehmigung des Verfahrens zur Gewährleistung der Rechte der betroffenen Personen;
+- 5. die Genehmigung des Verfahrens zur Berücksichtigung von Datensperren;
+- 6. die Genehmigung von bedarfsgerechten Abrufverfahren;
+- 7. die Stellungnahme zu Gesuchen um Zugriff auf Personendaten und besonders schützenswerte Personendaten der kantonalen Personenregister.
+
+###### § 20 Zuständiges Amt[^13]
+
+<sup>1</sup> Das zuständige Amt ist verantwortlich für
+
+- 1. den Betrieb der kantonalen Personenregister und die Sicherheit der für den Betrieb notwendigen Informatikmittel;
+- 2. die Erarbeitung der von den kantonalen Personenregistern zu erfüllenden Anforderungen an den Datenschutz und die Datensicherheit nach Rücksprache mit der kantonalen Datenschutzstelle;
+- 3. die Gewährleistung der Sicherheit der Daten, die in den kantonalen Personenregistern bearbeitet werden;
+- 4. die Festlegung der technischen Anforderungen an die Datenlieferungen und die Schnittstellen nach Rücksprache mit der kantonalen Datenschutzstelle;
+- 5. die Koordination und Verwaltung der Zugriffe auf Daten der kantonalen Personenregister;
+- 6. die Qualitätskontrolle und die Meldung von Unstimmigkeiten zuhanden der datenliefernden Organe.
+
+<sup>2</sup> Es erstellt periodisch einen Bericht über den Betrieb der kantonalen Personenregister zuhanden der IKG und der zuständigen Direktion.
+
+# 7. Übergangs- und Schlussbestimmungen
+
+###### § 21 Übergangsbestimmung
+
+<sup>1</sup> Die folgenden kantonalen Register können bis zur Ablösung der jeweiligen IT-Anwendungen die ZPK-Nummer weiterführen:
+
+- 1. das Steuerregister;
+- 2. das Handelsregister;
+- 3. das Grundbuch;
+- 4. das Einbürgerungsregister;
+- 5. der Debitoren- und Kreditorenstamm (Finanz- und Rechnungswesen der Finanzdirektion);
+- 6. die Register beim Strassenverkehrsamt;
+- 7. die Schulverwaltungsregister der kantonalen Schulen, welche die ZPK-Nummer führen;
+- 8. die Berufsbildungsregister des Amts für Berufsbildung;
+- 9. das Benutzerregister des Amts für Informatik und Organisation.
+
+<sup>2</sup> Die folgenden gemeindlichen Register können bis zur Ablösung der jeweiligen IT-Anwendungen die ZPK-Nummer weiterführen:
+
+- 1. die Einwohnerregister;
+- 2. die Kreditoren- und Debitorenbuchhaltungen der Einwohnergemeinden;
+- 3. die Schulverwaltungsregister der Einwohnergemeinden.
+
+GS 2023/013
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 24.09.2020 | 01.04.2023 | Erlass | Erstfassung | GS 2023/013 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 24.09.2020 | 01.04.2023 | Erstfassung | GS 2023/013 |
+
+[^1]: SR 431.02
+[^2]: SR 831.11
+[^3]: BGS 111.1
+[^4]: SR 431.02
+[^5]: BGS 157.22
+[^6]: BGS 157.1
+[^7]: BGS 157.1
+[^8]: BGS 157.1
+[^9]: SR 431.02
+[^10]: BGS 251.12
+[^11]: SR 431.02
+[^12]: Gesundheitsdirektion
+[^13]: Amt für Informatik und Organisation (AIO)
