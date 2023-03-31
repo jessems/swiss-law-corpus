@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "251.12"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister"
 lang: "de"
-version: "2016-03-05"
-source: "https://bgs.zg.ch/api/de/texts_of_law/251.12/versions/1538/show_as_json"
+version: "2023-04-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/251.12/versions/2419/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21205"
 format: "lexwork"
 ---
@@ -15,59 +15,57 @@ Verordnung<br>zum Einführungsgesetz zum Bundesgesetz über die Harmonisierung d
 
 (Verordnung zum EG RHG)
 
-Vom 3. März 2009 (Stand 5. März 2016)
+Vom 3. März 2009 (Stand 1. April 2023)
 
 Der Regierungsrat des Kantons Zug,
 
-gestützt auf die §§ 9 Abs. 2 und 12 des Einführungsgesetzes zum Bundesgesetz über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister (Einführungsgesetz Registerharmonisierungsgesetz, EG RHG) vom 30. Oktober 2008[^1] sowie gestützt auf die §§ 57b Abs. 2 und 57e Abs. 3 des Gesetzes über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz; GG) vom 4. September 1980[^2],
+gestützt auf die §§ 13 Abs. 3 Ziff. 3 und 17 des Einführungsgesetzes zum Bundesgesetz über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister (Einführungsgesetz Registerharmonisierungsgesetz, EG RHG) vom 24. September 2020[^1] sowie gestützt auf die §§ 57b Abs. 2 und 57e Abs. 3 des Gesetzes über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz; GG) vom 4. September 1980[^2], \*
 
 beschliesst:
 
-# 1. Amtliche Register mit Zentralen Personenkoordinationsnummern (ZPK-Nummern)
+# 1. … \*
 
-###### § 1 Kantonale Register
+###### § 1 \* …
 
-<sup>1</sup> Folgende kantonale amtliche Register führen die ZPK-Nummern:
+###### § 2 \* …
 
-- a) das Steuerregister;
-- b) das Handelsregister;
-- c) das Grundbuch;
-- d) das Einbürgerungsregister;
-- e) der Debitoren- und Kreditorenstamm (Finanz- und Rechungswesen der Finanzdirektion);
-- f) die Register beim Strassenverkehrsamt;
-- g) \* die Schulverwaltungsregister des Gewerblich-industriellen Bildungszentrums Zug (GIBZ), des Kaufmännischen Bildungszentrums Zug (KBZ), der Kantonsschule Zug (KSZ), der Kantonsschule Menzingen (KSM) und der Fachmittelschule (FMS);
-- g1) \* die Berufsbildungsregister des Amtes für Berufsbildung (AFB);
-- h) \* das Benutzerregister des Amtes für Informatik und Organisation.
+# 2. Kantonale Personenregister \*
 
-###### § 2 Gemeindliche Register
+###### § 2a \* Datenübermittlung
 
-<sup>1</sup> Folgende gemeindliche amtliche Register führen die ZPK-Nummern:
+<sup>1</sup> In die kantonalen Personenregister übermittelt werden:
 
-- a) die Einwohnerkontrollregister;
-- b) die Kreditoren- und Debitorenbuchhaltungen der Einwohnergemeinden;
-- c) die Schulverwaltungsregister der Einwohnergemeinden.
+- 1. die Daten aus dem Betriebs- und Unternehmensregister des Bundesamts für Statistik.
 
-# 2. Datenlieferung
+###### § 3 Identifikatoren \*
 
-###### § 3 Datenlieferung
+<sup>1</sup> Der Abgleich der Daten der angeschlossenen Fachanwendungen mit den Daten der kantonalen Personenregister erfolgt mittels der AHV-Versichertennummer, der Unternehmens-Identifikationsnummer (UID) oder einer eindeutigen Personenidentifikation, welche von einer Fachanwendung mitgeliefert wird. \*
 
-<sup>1</sup> Die Direktion des Innern ist zuständig für die Datenlieferung an den Bund im Sinne von Art. 8 Registerharmonisierungsverordnung (RHV)[^3].
+<sup>2</sup> Als Daten gemäss Abs. 1 gelten Personendaten und besonders schützenswerte Personendaten von natürlichen Personen sowie Daten von juristischen Personen und Personengesellschaften. \*
 
-###### § 4 Innerkantonaler Datenaustausch
+###### § 4 Liste der erteilten Zugriffsberechtigungen \*
 
-<sup>1</sup> Der Kanton stellt für den Austausch der Daten zwischen den Registern gemäss § 1 und § 2 die dafür erforderliche Datenaustauschplattform zur Verfügung. Der innerkantonale Datenaustausch hat auf dieser Datenaustauschplattform zu erfolgen.
+<sup>1</sup> Das Amt für Informatik und Organisation führt eine Liste, welche die erteilten Zugriffsberechtigungen auf die kantonalen Personenregister abbildet. \*
 
-<sup>2</sup> Das Amt für Informatik und Organisation des Kantons Zug koordiniert die technischen Vorbereitungsarbeiten zur Einführung des Datenaustausches über die Datenaustauschplattform und bestimmt die technischen Anforderungen an die Datenlieferung und die Schnittstellen, welche es den für die Führung der Register zuständigen Stellen mitteilt.
+<sup>1a</sup> Die Liste enthält: \*
 
-<sup>3</sup> Beim innerkantonalen Datenaustausch sind die Bestimmungen der Online-Verordnung[^4] einzuhalten.
+- a) den Namen des zugriffsberechtigten Organs;
+- b) die Art des Verfahrens des Datenbezugs bzw. der Datenbekanntgabe;
+- c) die bezogenen bzw. die bekanntgegebenen Personendaten.
+
+<sup>1b</sup> Die Liste wird an geeigneter Stelle auf der Website des Kantons publiziert. \*
+
+<sup>2</sup> … \*
+
+<sup>3</sup> … \*
 
 # 3. Meldeverfahren bei der Einwohnerkontrolle
 
 ###### § 5 Erfüllung der Meldepflicht
 
-<sup>1</sup> Meldepflichtige können sich persönlich, schriftlich, durch eine zur Vertretung berechtigte Drittperson oder per Internet bei der Einwohnerkontrolle anmelden.
+<sup>1</sup> Meldepflichtige können sich persönlich, durch eine zur Vertretung berechtigte Drittperson oder per Online-Schalter bei der Einwohnerkontrolle anmelden. \*
 
-<sup>2</sup> Die Anmeldung per Internet darf nur mittels verschlüsselter Übertragung erfolgen.
+<sup>2</sup> Die Anmeldung per Online-Schalter darf nur mittels verschlüsselter Übertragung erfolgen. \*
 
 ###### § 6 Meldepflichten von Kollektivhaushalten
 
@@ -79,36 +77,43 @@ beschliesst:
 
 ###### § 7 Allgemeines
 
-<sup>1</sup> Bei Gleichwertigkeit zweier örtlicher Anknüpfungspunkte gilt derjenige Ort als Niederlassungsgemeinde, an welchem zuerst die Wohnsitznahme erfolgt und der Heimatschein hinterlegt worden ist. Der Ort der späteren Niederlassung gilt als Aufenthaltsgemeinde, wo in der Regel der Heimatausweis zu hinterlegen ist.
+<sup>1</sup> … \*
 
-###### § 8 Empfangsbestätigung
+###### § 7a \* Einwohnerregister
 
-<sup>1</sup> Die Einwohnerkontrolle bestätigt die bei der Anmeldung erfolgte Hinterlegung des Heimatscheins mit einem Dokument.
+<sup>1</sup> Die Gemeinden führen im Einwohnerregister folgende Daten:
 
-<sup>2</sup> Bei einer Abmeldung ist dieses Dokument der Einwohnerkontrolle einzureichen, worauf die Einwohnerkontrolle den Heimatschein zurückzugeben hat.
+- 1. Personendaten nach den Vorgaben der Zivilstandsverordnung[^3]
+- 2. Wegzugsadresse
+- 3. Umzugsadresse
+- 4. Datum von Änderungen der Heimatorte
+- 5. Datum von Änderungen der Konfession
+- 6. Name und Vorname der Ehegattin bzw. des Ehegatten, Name und Vorname der eingetragenen Partnerin bzw. des eingetragenen Partners
+- 7. Name und Vorname der Mutter und des Vaters zum Zeitpunkt der Geburt
+- 8. weitere Namen einer Person
+- 9. Hinterlegung des Heimatausweises mit Ausstellungsdatum und Ausstellungsort
+- 10. Beziehungsdaten:
+  -  Kindesverhältnis
+  -  Pflegeverhältnis
+  -  Haushalt
+- 11. Erfüllung der Krankenpflegeversicherungspflicht gemäss Vorgaben des Bundesrechts
+- 12. Versicherer für die obligatorische Krankenpflegeversicherung zum Zeitpunkt der Anmeldung
+- 13. kantonale Referenznummer des Amts für Migration
+- 14. ZEMIS-Nummer
+- 15. Debitorennummer (NSP)
+- 16. Gemeinde-ID
+- 17. Sperrvermerke gemäss Datenschutzgesetz
+- 18. Telefonnummer und E-Mail-Adresse zum Zeitpunkt der Anmeldung
 
-###### § 9 Bestellung von Heimatscheinen
+###### § 8 \* …
 
-<sup>1</sup> Die Einwohnerkontrollen sind in den folgenden Fällen berechtigt, bei den zuständigen Zivilstandsämtern die Heimatscheine zu bestellen:
-
-- a) bei Änderungen des Zivilstands;
-- b) bei Änderungen des Bürgerrechts;
-- c) bei Namensänderungen;
-- d) \* beim Eintreten der Volljährigkeit;
-- e) \* bei minderjährigen Kindern von geschiedenen Eltern;
-- f) \* bei minderjährigen Kindern im Falle der Wiederverheiratung des verwitweten oder geschiedenen Elternteils;
-- g) \* bei minderjährigen Kindern ab dem Zeitpunkt, ab welchem sie nicht mehr in der Familiengemeinschaft leben;
-- h) bei der verweigerten Hinterlegung des Heimatscheins im Falle einer Anmeldung.
-
-<sup>2</sup> Die Einwohnerkontrollen sind berechtigt, die von den zuständigen Zivilstandsämtern für das Ausstellen der Heimatscheine erhobenen Gebühren bei den betroffenen Personen oder deren gesetzlichen Vertreterinnen oder Vertretern in Rechnung zu stellen. Diese Gebühren richten sich nach dem Kantonsratsbeschluss über die Gebühren in Verwaltungs- und Zivilsachen[^5].
+###### § 9 \* …
 
 ###### § 10 Minderjährige und unter umfassender Beistandschaft stehende Personen \*
 
-<sup>1</sup> Die Meldepflicht für minderjährige und unter umfassender Beistandschaft stehende Personen ist von der gesetzlichen Vertreterin oder vom gesetzlichen Vertreter wahrzunehmen. Minderjährige sind bei der Einwohnerkontrolle am Wohnsitz ihrer gesetzlichen Vertretung, unter umfassender Beistandschaft stehende Personen am Sitz der Kindes- und Erwachsenenschutzbehörde (KESB) gemäss § 30a des Gesetzes betreffend die Einführung des Schweizerischen Zivilgesetzbuches für den Kanton Zug (EG ZGB)[^6] anzumelden. \*
+<sup>1</sup> Die Meldepflicht für minderjährige und unter umfassender Beistandschaft stehende Personen ist von der gesetzlichen Vertreterin oder vom gesetzlichen Vertreter wahrzunehmen. Minderjährige sind bei der Einwohnerkontrolle am Wohnsitz ihrer gesetzlichen Vertretung, unter umfassender Beistandschaft stehende Personen am Sitz der Kindes- und Erwachsenenschutzbehörde (KESB) gemäss § 30a des Gesetzes betreffend die Einführung des Schweizerischen Zivilgesetzbuches für den Kanton Zug (EG ZGB)[^4] anzumelden. \*
 
-###### § 11 Auslandaufenthalt zu Sonderzwecken
-
-<sup>1</sup> Bei einem Auslandaufenthalt bleibt die Meldung bestehen, wenn der Aufenthalt zu Sonderzwecken erfolgt und zur Niederlassung eine tatsächliche Beziehung besteht, die eine jederzeitige Rückkehr gewährleistet.
+###### § 11 \* …
 
 ###### § 12 Unbekannter Aufenthalt
 
@@ -116,17 +121,15 @@ beschliesst:
 
 ###### § 13 Fahrende
 
-<sup>1</sup> Fahrende haben sich in der Gemeinde, in der sie über einen festen Standplatz für längere Aufenthalte (mehrere Monate bis ganzjährig) verfügen, zur Niederlassung anzumelden. Den Aufenthalt auf Durchgangsplätzen haben sie in der Regel nicht zu melden.
+<sup>1</sup> Fahrende haben sich in der Gemeinde, in der sie über einen festen Standplatz verfügen, melderechtlich anzumelden, sofern der Aufenthalt länger als drei Monate dauert. Den Aufenthalt auf Durchgangsplätzen haben sie in der Regel nicht zu melden. \*
 
 ###### § 14 Aufenthalt auf einem Campingplatz
 
-<sup>1</sup> Die Niederlassung auf einem Campingplatz ist nur möglich, wenn es sich um einen öffentlichen, ganzjährig geöffneten Platz handelt, der über eine entsprechende Infrastruktur verfügt.
+<sup>1</sup> Der melderechtliche Wohnsitz auf einem Campingplatz kann nur begründet werden, wenn es sich um einen öffentlichen, ganzjährig geöffneten Platz handelt, der über eine entsprechende Infrastruktur verfügt. \*
 
-# 5. Schlussbestimmungen
+# 5. … \*
 
-###### § 15 Inkrafttreten
-
-<sup>1</sup> Die Verordnung tritt rückwirkend am 1. Januar 2009 in Kraft.
+###### § 15 \* …
 
 GS 30, 81
 
@@ -147,28 +150,78 @@ GS 30, 81
 | 01.09.2015 | 01.01.2016 | § 1 Abs. 1, h) | eingefügt | GS 2015/041 |
 | 01.03.2016 | 05.03.2016 | § 1 Abs. 1, g) | geändert | GS 2016/010 |
 | 01.03.2016 | 05.03.2016 | § 1 Abs. 1, g1) | eingefügt | GS 2016/010 |
+| 14.03.2023 | 01.04.2023 | Ingress | geändert | GS 2023/014 |
+| 14.03.2023 | 01.04.2023 | Titel 1. | aufgehoben | GS 2023/014 |
+| 14.03.2023 | 01.04.2023 | § 1 | aufgehoben | GS 2023/014 |
+| 14.03.2023 | 01.04.2023 | § 2 | aufgehoben | GS 2023/014 |
+| 14.03.2023 | 01.04.2023 | Titel 2. | geändert | GS 2023/014 |
+| 14.03.2023 | 01.04.2023 | § 2a | eingefügt | GS 2023/014 |
+| 14.03.2023 | 01.04.2023 | § 3 | Titel geändert | GS 2023/014 |
+| 14.03.2023 | 01.04.2023 | § 3 Abs. 1 | geändert | GS 2023/014 |
+| 14.03.2023 | 01.04.2023 | § 3 Abs. 2 | eingefügt | GS 2023/014 |
+| 14.03.2023 | 01.04.2023 | § 4 | Titel geändert | GS 2023/014 |
+| 14.03.2023 | 01.04.2023 | § 4 Abs. 1 | geändert | GS 2023/014 |
+| 14.03.2023 | 01.04.2023 | § 4 Abs. 1a | eingefügt | GS 2023/014 |
+| 14.03.2023 | 01.04.2023 | § 4 Abs. 1b | eingefügt | GS 2023/014 |
+| 14.03.2023 | 01.04.2023 | § 4 Abs. 2 | aufgehoben | GS 2023/014 |
+| 14.03.2023 | 01.04.2023 | § 4 Abs. 3 | aufgehoben | GS 2023/014 |
+| 14.03.2023 | 01.04.2023 | § 5 Abs. 1 | geändert | GS 2023/014 |
+| 14.03.2023 | 01.04.2023 | § 5 Abs. 2 | geändert | GS 2023/014 |
+| 14.03.2023 | 01.04.2023 | § 7 Abs. 1 | aufgehoben | GS 2023/014 |
+| 14.03.2023 | 01.04.2023 | § 7a | eingefügt | GS 2023/014 |
+| 14.03.2023 | 01.04.2023 | § 8 | aufgehoben | GS 2023/014 |
+| 14.03.2023 | 01.04.2023 | § 9 | aufgehoben | GS 2023/014 |
+| 14.03.2023 | 01.04.2023 | § 11 | aufgehoben | GS 2023/014 |
+| 14.03.2023 | 01.04.2023 | § 13 Abs. 1 | geändert | GS 2023/014 |
+| 14.03.2023 | 01.04.2023 | § 14 Abs. 1 | geändert | GS 2023/014 |
+| 14.03.2023 | 01.04.2023 | Titel 5. | aufgehoben | GS 2023/014 |
+| 14.03.2023 | 01.04.2023 | § 15 | aufgehoben | GS 2023/014 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 03.03.2009 | 01.01.2009 | Erstfassung | GS 30, 81 |
+| Ingress | 14.03.2023 | 01.04.2023 | geändert | GS 2023/014 |
+| Titel 1. | 14.03.2023 | 01.04.2023 | aufgehoben | GS 2023/014 |
+| § 1 | 14.03.2023 | 01.04.2023 | aufgehoben | GS 2023/014 |
 | § 1 Abs. 1, g) | 30.04.2013 | 04.05.2013 | geändert | GS 2013/016 |
 | § 1 Abs. 1, g) | 24.06.2014 | 01.08.2014 | geändert | GS 2014/031 |
 | § 1 Abs. 1, g) | 01.09.2015 | 01.01.2016 | geändert | GS 2015/041 |
 | § 1 Abs. 1, g) | 01.03.2016 | 05.03.2016 | geändert | GS 2016/010 |
 | § 1 Abs. 1, g1) | 01.03.2016 | 05.03.2016 | eingefügt | GS 2016/010 |
 | § 1 Abs. 1, h) | 01.09.2015 | 01.01.2016 | eingefügt | GS 2015/041 |
+| § 2 | 14.03.2023 | 01.04.2023 | aufgehoben | GS 2023/014 |
+| Titel 2. | 14.03.2023 | 01.04.2023 | geändert | GS 2023/014 |
+| § 2a | 14.03.2023 | 01.04.2023 | eingefügt | GS 2023/014 |
+| § 3 | 14.03.2023 | 01.04.2023 | Titel geändert | GS 2023/014 |
+| § 3 Abs. 1 | 14.03.2023 | 01.04.2023 | geändert | GS 2023/014 |
+| § 3 Abs. 2 | 14.03.2023 | 01.04.2023 | eingefügt | GS 2023/014 |
+| § 4 | 14.03.2023 | 01.04.2023 | Titel geändert | GS 2023/014 |
+| § 4 Abs. 1 | 14.03.2023 | 01.04.2023 | geändert | GS 2023/014 |
+| § 4 Abs. 1a | 14.03.2023 | 01.04.2023 | eingefügt | GS 2023/014 |
+| § 4 Abs. 1b | 14.03.2023 | 01.04.2023 | eingefügt | GS 2023/014 |
+| § 4 Abs. 2 | 14.03.2023 | 01.04.2023 | aufgehoben | GS 2023/014 |
+| § 4 Abs. 3 | 14.03.2023 | 01.04.2023 | aufgehoben | GS 2023/014 |
+| § 5 Abs. 1 | 14.03.2023 | 01.04.2023 | geändert | GS 2023/014 |
+| § 5 Abs. 2 | 14.03.2023 | 01.04.2023 | geändert | GS 2023/014 |
+| § 7 Abs. 1 | 14.03.2023 | 01.04.2023 | aufgehoben | GS 2023/014 |
+| § 7a | 14.03.2023 | 01.04.2023 | eingefügt | GS 2023/014 |
+| § 8 | 14.03.2023 | 01.04.2023 | aufgehoben | GS 2023/014 |
+| § 9 | 14.03.2023 | 01.04.2023 | aufgehoben | GS 2023/014 |
 | § 9 Abs. 1, d) | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
 | § 9 Abs. 1, e) | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
 | § 9 Abs. 1, f) | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
 | § 9 Abs. 1, g) | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
 | § 10 | 27.11.2012 | 01.01.2013 | Titel geändert | GS 31, 687 |
 | § 10 Abs. 1 | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
+| § 11 | 14.03.2023 | 01.04.2023 | aufgehoben | GS 2023/014 |
+| § 13 Abs. 1 | 14.03.2023 | 01.04.2023 | geändert | GS 2023/014 |
+| § 14 Abs. 1 | 14.03.2023 | 01.04.2023 | geändert | GS 2023/014 |
+| Titel 5. | 14.03.2023 | 01.04.2023 | aufgehoben | GS 2023/014 |
+| § 15 | 14.03.2023 | 01.04.2023 | aufgehoben | GS 2023/014 |
 
 [^1]: BGS 251.1
 [^2]: BGS 171.1
-[^3]: SR 431.021
-[^4]: BGS 157.22
-[^5]: Verwaltungsgebührentarif; BGS 641.1
-[^6]: BGS 211.1
+[^3]: SR 211.112.2
+[^4]: BGS 211.1
