@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/38"
 title: "Verordnung des VBS vom 3. April 2020 über die Gebühren des Bundesamtes für Landestopografie (GebV-swisstopo)"
 lang: "de"
-version: "2021-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/38/20210301/de/xml/fedlex-data-admin-ch-eli-cc-2021-38-20210301-de-xml-2.xml"
+version: "2023-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/38/20230401/de/xml/fedlex-data-admin-ch-eli-cc-2021-38-20230401-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des VBS <br>über die Gebühren des Bundesamtes für Landestopografie
 
 (GebV-swisstopo)
 
-vom 3. April 2020 (Stand am 1. März 2021)
+vom 3. April 2020 (Stand am 1. April 2023)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz <br>und Sport (VBS),
 
@@ -106,15 +106,14 @@ Für analoge Produkte werden auf der Gebühr nach den Ziffern 3.1 und 3.2 folgen
 
 ### 4.1 Positionierungsdienst
 
-<sup>1</sup> Die Gebühr für den Positionierungsdienst Swiss Positioning Service nach Artikel 3 Absatz 3 der Verordnung des VBS vom 5. Juni 2008[^3] über die Landesvermessung beträgt:
+<sup>1</sup> Die Jahresgebühr für den Positionierungsdienst Swiss Positioning Service nach Artikel 3 Absatz 3 der Verordnung des VBS vom 5. Juni 2008[^3] über die Landesvermessung beträgt:
 
 - a. 0,5 Franken pro Minute bei Einzelabfragen, oder
-- b. 2000 Franken pro Jahr.
+- b. 1500 Franken für eine Lizenz;
+- c. sofern mehrere Lizenzen vom gleichen Verkäufer, sei es das Bundesamt für Landestopografie oder ein Wiederverkäufer, bezogen werden: 600 Franken für die zweite und dritte Lizenz sowie 200 Franken für jede weitere Lizenz;
+- d. für staatlich anerkannte Bildungseinrichtungen: 150 Franken pro Lizenz.
 
-<sup>2</sup> Auf der Jahresgebühr werden folgende Rabatte gewährt:
-
-- a. beim Bezug für den Wiederverkauf: 20–80 Prozent;
-- b. bei Endkundinnen und Endkunden mit Mehrfachlizenzen: Multiplikation mit √n, wobei n die Anzahl Lizenzen für die gleiche natürliche Person oder den gleichen Betrieb ist.
+<sup>2</sup> Beim Bezug für den Wiederverkauf wird auf der Jahresgebühr ein Rabatt von <br>20–80 Prozent gewährt.
 
 ### 4.2 Weitere Dienste
 
@@ -136,6 +135,6 @@ Für analoge Produkte werden auf der Gebühr nach den Ziffern 3.1 und 3.2 folgen
 Die Gebühren für Verfügungen richten sich nach der Allgemeinen Gebührenverordnung vom 8. September 2004[^4].
 
 [^1]: SR 510.620
-[^2]: [AS 2009 6195, 2016 3031, 2017 5905]
+[^2]: [AS 2009 6195; 2016 3031; 2017 5905]
 [^3]: SR 510.626.1
 [^4]: SR 172.041.1
