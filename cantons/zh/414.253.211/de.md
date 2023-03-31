@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.211"
 title: "Studienordnung für die Bachelorstudiengänge Ergotherapie, Gesundheitsförderung und Prävention, Hebamme, Pflege sowie Physiotherapie an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/223712/de"
+version: "2023-04-01"
+source: "https://www.lexfind.ch/tolv/229757/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23593"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ werden während zehn Jahren ab dem Semester ihres Erwerbs angerech- von ECTSCred
 net.
 2 Die Studienleitung entscheidet über Ausnahmen.
 
-1. 4. 20 - 108
+1. 4. 23 - 120
 
 1
 
@@ -141,7 +141,7 @@ jahr des Vollzeitstudiums begonnen werden.
 3 Einzelheiten zur Bachelorarbeit und deren Abgabe werden in der
 Modulbeschreibung geregelt.
 
-1. 4. 20 - 108
+1. 4. 23 - 120
 
 3
 
@@ -176,38 +176,33 @@ a. die Assessmentstufe und das Hauptstudium bzw. das Studium bestanden und
 b. 180 ECTS-Credits erreicht sind.
 
 Abschlussnote
+a. Allgemein
 
-§ 20. 1 Die Abschlussnote errechnet sich aus sämtlichen promotionsrelevanten Modulen.
+§ 20. 1 Die Abschlussnote errechnet sich aus den Noten der gemäss Anhang relevanten Module.5
 2 Die Modulnoten werden nach der Anzahl der ECTS-Credits eines
 Moduls gewichtet.
 
-Überzählige
-ECTS-Credits
+b. ECTS-Credits
 aus Wahlpflichtmodulen
 
-§ 21. 1 Werden mehr Wahlpflichtmodule als nötig belegt, so gelten
-die überzähligen Wahlpflichtmodule als Wahlmodule.
-2 Die Studienleitung regelt,
-a. ob die Belegung von überzähligen Wahlpflichtmodulen möglich ist,
-b. wie die Studierenden bei der Wahl der Module bestimmen, welche
-Wahlpflichtmodule überzählig sind.
-3 Die überzähligen Wahlpflichtmodule werden nicht für die Berechnung der Abschlussnote herangezogen.
+§ 21.5 1 Es dürfen überzählige Wahlpflichtmodule besucht werden.
+2 Über die Anzahl Wahlpflichtmodule hinaus, die für das Bestehen
+der Modulgruppe notwendig sind, fliessen keine zusätzlichen Wahlpflichtmodule in die Modulgruppennote und in die Abschlussnote ein.
+3 Nach welchen Kriterien die überzähligen Wahlpflichtmodule wegfallen, wird im Anhang festgelegt.
 
 Titel
 
 § 22.4 Die Bachelorstudiengänge werden mit folgenden Titeln abgeschlossen:
 a. Bachelor of Science ZHAW in Ergotherapie,
 b. Bachelor of Science ZHAW in Gesundheitsförderung und Prävention,
-
+c. Bachelor of Science ZHAW Hebamme,
+d. Bachelor of Science ZHAW in Pflege,
+e. Bachelor of Science ZHAW in Physiotherapie.
 4
 
 Ergo, Gesundheit, Prävention, Hebamme, Pflege und Physio
 
 414.253.211
-
-c. Bachelor of Science ZHAW Hebamme,
-d. Bachelor of Science ZHAW in Pflege,
-e. Bachelor of Science ZHAW in Physiotherapie.
 
 F. Schluss- und Übergangsbestimmungen
 § 23. Diese Studienordnung ersetzt die Studienordnung für die Ba- Aufhebung bischelorstudiengänge Ergotherapie, Physiotherapie, Hebammen, Pflege herigen Rechts
@@ -229,7 +224,9 @@ OS 75, 113; Begründung siehe ABl 2019-12-06. Vom Fachhochschulrat genehmigt am 
 3 LS 414.252.3.
 4 Fassung gemäss B vom 2. Juni 2022 (OS 77, 492; ABl 2022-08-19). In Kraft seit
 1. Januar 2023.
-1. 4. 20 - 108
+5 Fassung gemäss B vom 2. Juni 2022 (OS 77, 492; ABl 2022-08-19). In Kraft seit
+1. April 2023.
+1. 4. 23 - 120
 
 5
 
