@@ -3,18 +3,17 @@ jurisdiction: "TI"
 number: "801.140"
 title: "Regolamento concernente le tasse previste dalla legge sulla promozione della salute e il coordinamento sanitario"
 lang: "it"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213733/it"
+version: "2023-04-01"
+source: "https://www.lexfind.ch/tolv/229737/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33842"
 format: "pdf"
 ---
 
 801.140
-
 Regolamento
-concernente le tasse previste dalla legge sulla promozione della
-salute e il coordinamento sanitario1
-(del 16 dicembre 2008)
+concernente le tasse previste dalla legge sulla promozione della salute e il
+coordinamento sanitario1
+del 16 dicembre 2008 (stato 1° aprile 2023)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 visto l’art. 94 della legge per la promozione della salute e il coordinamento sanitario del 18 aprile
@@ -88,6 +87,8 @@ Art. modificato dal DE 24.6.2014; in vigore dal 27.6.2014 - BU 2014, 325.
 
 801.140
 m) …6
+n) autorizzazione per la pratica professionale sotto da fr. 200.- a fr. 400.-.
+supervisione/mentorato7
 Strutture e servizi sanitari
 Art. 3
 a) autorizzazione d’esercizio per strutture sanitarie
@@ -99,7 +100,7 @@ c) autorizzazione d’esercizio per servizi di urgenza
 medica negli ospedali e nelle cliniche
 d) autorizzazione d’esercizio per servizi di
 assistenza e cura a domicilio, centri terapeutici
-somatici diurni e notturni7
+somatici diurni e notturni8
 e) rinnovi e modifiche di autorizzazioni per
 sostituzioni, limitazioni o estensioni di attività o
 simili
@@ -116,7 +117,7 @@ controlli, visite e ispezioni che richiedono
 l’adozione di provvedimenti
 sopralluoghi a carattere informativo o di
 consulenza
-…8
+…9
 
 fr. 1'300.–
 + le spese per collaudi e ispezioni
@@ -157,7 +158,7 @@ delle sue ordinanze
 b) controlli, visite e ispezioni
 le spese effettive
 Polizia mortuaria
-Art. 5a9
+Art. 5a10
 a) autorizzazione d’esercizio per aziende di pompe fr. 600.–
 funebri
 b) rinnovi e modifiche di autorizzazioni per
@@ -167,31 +168,37 @@ simili
 collaudi e ispezioni
 c) nulla osta all’esercizio per aziende di pompe
 fr. 400.–
-funebri estere attive a titolo di prestatori di servizi
-transfrontalieri per un periodo non superiore ai
-90 giorni
 Lett. abrogata dal R 1.12.2021; in vigore dal 1.1.2022 - BU 2021, 361; precedente modifica: BU 2020,
 59.
-7 Lett. modificata dal DE 24.6.2014; in vigore dal 27.6.2014 - BU 2014, 325.
-8 Lett. abrogata dal R 1.12.2021; in vigore dal 1.1.2022 - BU 2021, 361; precedente modifica: BU 2020,
+7 Lett. introdotta dal R 8.3.2023; in vigore dal 1.4.2023 - BU 2023, 71.
+8 Lett. modificata dal DE 24.6.2014; in vigore dal 27.6.2014 - BU 2014, 325.
+9 Lett. abrogata dal R 1.12.2021; in vigore dal 1.1.2022 - BU 2021, 361; precedente modifica: BU 2020,
 59.
-9 Art. introdotto dal DE 24.6.2014; in vigore dal 27.6.2014 - BU 2014, 325.
+10 Art. introdotto dal DE 24.6.2014; in vigore dal 27.6.2014 - BU 2014, 325.
 6
 
 2
 
 801.140
+
 d)
-
-revoca di un’autorizzazione
-
 e)
-
-autorizzazione per l’esumazione di una salma
-nei 20 anni successivi alla sepoltura10
-autorizzazione per il trasporto di salme11
-
 f)
+
+funebri estere attive a titolo di prestatori di servizi
+transfrontalieri per un periodo non superiore ai
+90 giorni
+revoca di un’autorizzazione
+fino a fr. 500.– + spese per eventuali
+perizie
+autorizzazione per l’esumazione di una salma
+fr. 200. –
+nei 20 anni successivi alla sepoltura11
+autorizzazione per il trasporto di salme12
+fr. 50.– per l’autorizzazione
+comunale;
+da 100.– a fr. 250.– per
+l’autorizzazione cantonale
 
 Fotocopie e lavori di cancelleria
 Art. 6
@@ -201,14 +208,6 @@ b)
 altri lavori di cancelleria (dichiarazioni,
 attestazioni, informazioni, telefono, telefax,
 telegrammi, spese postali ecc.)
-
-fino a fr. 500.– + spese per eventuali
-perizie
-fr. 200. –
-fr. 50.– per l’autorizzazione
-comunale;
-da 100.– a fr. 250.– per
-l’autorizzazione cantonale
 
 fr. 2.– a pagina, risp. fr. 1.–
 a partire dall’11. pagina
@@ -226,8 +225,8 @@ Il presente decreto esecutivo è pubblicato nel Bollettino ufficiale delle leggi
 esecutivi ed entra in vigore il 1° gennaio 2009.
 Pubblicato nel BU 2008, 720.
 
-10
 11
+12
 
 Lett. introdotta dal DE 1.4.2015; in vigore dal 1.5.2015 - BU 2015, 134.
 Lett. introdotta dal DE 1.4.2015; in vigore dal 1.5.2015 - BU 2015, 134.
