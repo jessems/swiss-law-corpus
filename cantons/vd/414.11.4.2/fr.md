@@ -1,0 +1,63 @@
+---
+jurisdiction: "VD"
+number: "414.11.4.2"
+title: "ARRÊTÉ autorisant l'Université de Lausanne à reconduire, pour l'année académique 2023-2024, la mise en place d'un concours pour l'admission en deuxième année du cursus Baccalauréat universitaire en médecine"
+lang: "fr"
+version: "2023-04-01"
+source: "https://www.lexfind.ch/tolv/229741/fr"
+lexfind: "https://www.lexfind.ch/fe/de/tol/34240"
+format: "pdf"
+---
+
+Entrée en vigueur dès le 01.04.2023 (Actuelle)
+Document généré le : 01.04.2023
+
+ARRÊTÉ
+414.11.4.2
+autorisant l'Université de Lausanne à reconduire, pour l'année
+académique 2023-2024, la mise en place d'un concours pour
+l'admission en deuxième année du cursus Baccalauréat
+universitaire en médecine
+(ABMéd - UL)
+du 25 janvier 2023
+LE CONSEIL D'ÉTAT DU CANTON DE VAUD
+vu l'article 74, alinéa 2 de la loi du 6 juillet 2004 sur l'Université de Lausanne [A]
+vu le préavis du Département de l'enseignement et de la formation professionnelle
+arrête
+[A] Loi du 06.07.2004 sur l'Université de Lausanne (BLV 414.11)
+
+Art. 1
+
+But
+
+1 En raison de la capacité d'accueil insuffisante pour la formation en médecine, l'Université de
+
+Lausanne est autorisée, pour l'année académique 2023-2024, à reconduire la mise en place d'un
+concours pour l'admission en deuxième année du cursus du Baccalauréat universitaire en médecine.
+
+Art. 2
+
+Dispositif réglementaire
+
+1 Les règles relatives au concours sont fixées par l'Université de Lausanne dans le règlement sur le
+
+Baccalauréat universitaire en médecine.
+
+Art. 3
+
+Information au département
+
+1 Au plus tard à fin mai 2023, la Direction de l'Université de Lausanne informe le département en charge
+
+de la formation de la capacité d'accueil pour l'année académique 2023-2024 et du nombre de candidats
+préinscrits aux études de médecine.
+
+Art. 4
+
+Entrée en vigueur et durée
+
+1 Le présent arrêté entre en vigueur le 1er avril 2023 pour l'année académique 2023-2024 et échoit à
+
+son issue, soit le 31 juillet 2024.
+
+1
