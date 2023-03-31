@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "850"
 title: "Gesetz über die Sozial- und die Jugendhilfe"
 lang: "de"
-version: "2023-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/850/versions/3428/show_as_json"
+version: "2023-04-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/850/versions/3429/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3444"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Sozial- und die Jugendhilfe \*
 
 (Sozialhilfegesetz, SHG)
 
-Vom 21.06.2001 (Stand 01.01.2023)
+Vom 21.06.2001 (Stand 01.04.2023)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -116,6 +116,51 @@ beschliesst:
 
 <sup>3</sup> Der Regierungsrat regelt das Mass der Unterstützungen und stuft sie nach der Grösse des Haushalts, Alterskategorie und weiteren Kriterien ab. Er kann sich dabei an den Richtlinien der Schweizerischen Konferenz für Sozialhilfe (SKOS) orientieren. Er passt die Unterstützung der Teuerung an. Betreffend die Teuerung übernimmt er die Empfehlungen der Konferenz der kantonalen Sozialdirektorinnen und Sozialdirektoren (SODK). \*
 
+###### § 6<sup>bis</sup> \* Zuschüsse
+
+<sup>1</sup> Zum Zweck der Anreizsetzung erhalten unterstützte Personen folgende pauschale Zuschüsse:
+
+- a. Einkommensfreibetrag für Erwerbstätige;
+- b. Motivationszuschuss;
+- c. Beschäftigungszuschuss;
+- d. Gefälligkeitszuwendungen.
+
+<sup>2</sup> Einkommensfreibetrag für Erwerbstätige
+
+Eine unterstützte Person erhält einen abgestuften Einkommensfreibetrag, sofern sie einer Erwerbstätigkeit nachgeht.
+
+<sup>3</sup> Motivationszuschuss
+
+Eine unterstützte Person erhält den Motivationszuschuss, wenn sie:
+
+- a. ein Förderungsprogramm, einen Sprachförderungskurs oder einen Grundkompetenzkurs besucht und während weniger als 2 Jahren ununterbrochen Sozialhilfe bezogen hat. Nach Ablauf der 2 Jahre kann die Gemeinde während 1 Jahr weiterhin Motivationszuschüsse gewähren.
+- b. eine Berufsbildung absolviert.
+
+<sup>4</sup> Beschäftigungszuschuss
+
+Besucht eine unterstützte Person ein Beschäftigungsprogramm, gewährt ihr die Gemeinde, bei einer ununterbrochenen Bezugsdauer von unter 2 Jahren, einen Beschäftigungszuschuss. Nach Ablauf der 2 Jahre kann die Gemeinde während 1 Jahr weiterhin einen Beschäftigungszuschuss gewähren.
+
+<sup>5</sup> Gefälligkeitszuwendungen
+
+Gefälligkeitszuwendungen von Dritten an unterstützte Personen bei der Teilnahme an einer Integrationsmassnahme gelten als Zuschüsse.
+
+<sup>6</sup> Das Nähere regelt der Regierungsrat.
+
+###### § 6<sup>ter</sup> \* Langzeitbezug
+
+<sup>1</sup> Nach einer ununterbrochenen Bezugsdauer von 2 Jahren erhält eine unterstützte Person eine pauschale Minderung des Grundbedarfs. Ausgenommen sind:
+
+- a. Kinder unter 18 Jahren;
+- b. Mütter mit Kindern unter 12 Monaten;
+- c. Personen ab 55 Jahren, die während mindestens 20 Jahren in der Schweiz erwerbstätig waren und während dieser Zeit keine Sozialhilfe bezogen haben; Erziehung- und Betreuungsgutschriften werden der Erwerbstätigkeit angerechnet;
+- d. erwerbstätige Personen;
+- e. Personen in einer Ausbildung;
+- f. Personen, die ein Förderungsprogramm, einen Sprachförderungskurs, einen Grundkompetenzkurs oder ein Beschäftigungsprogramm besuchen;
+- g. Personen mit einer zu mindestens 70 % ärztlich attestierten Arbeitsunfähigkeit;
+- h. andere Personen in begründeten Fällen.
+
+<sup>2</sup> Das Nähere regelt der Regierungsrat.
+
 ###### § 6a \* Besitz, Unterhalt und Betrieb eines Motorfahrzeugs
 
 <sup>1</sup> An die Aufwendungen für den Besitz, Unterhalt und Betrieb eines Motorfahrzeugs werden keine Unterstützungen gewährt, sofern es nicht aus medizinischen oder beruflichen Gründen benötigt wird.
@@ -130,7 +175,7 @@ beschliesst:
 
 <sup>2</sup> Belehnt oder veräussert die bedürftige Person ihr Vermögen nicht im festgelegten Umfang, wird die Unterstützung entsprechend eingeschränkt.
 
-<sup>3</sup> Der Regierungsrat legt freie Einkünfte sowie freie Vermögensbeträge fest.
+<sup>3</sup> Der Regierungsrat legt die freien Vermögensbeträge fest. \*
 
 ###### § 7a \* Gefestigtes Konkubinat
 
@@ -661,7 +706,7 @@ GS 34.0143
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/13998)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/14363)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -840,6 +885,9 @@ GS 34.0143
 | 04.11.2021 | 01.01.2023 | § 6 Abs. 1<sup>bis</sup> | eingefügt | GS 2022.079 |
 | 04.11.2021 | 01.01.2023 | § 6 Abs. 2<sup>quater</sup> | eingefügt | GS 2022.079 |
 | 04.11.2021 | 01.01.2023 | § 6 Abs. 3 | geändert | GS 2022.079 |
+| 04.11.2021 | 01.04.2023 | § 6<sup>bis</sup> | eingefügt | GS 2022.079 |
+| 04.11.2021 | 01.04.2023 | § 6<sup>ter</sup> | eingefügt | GS 2022.079 |
+| 04.11.2021 | 01.04.2023 | § 7 Abs. 3 | geändert | GS 2022.079 |
 | 04.11.2021 | 01.01.2023 | § 14a Abs. 2 | geändert | GS 2022.079 |
 | 04.11.2021 | 01.01.2023 | § 15a | eingefügt | GS 2022.079 |
 | 04.11.2021 | 01.01.2023 | § 16 | Titel geändert | GS 2022.079 |
@@ -868,6 +916,7 @@ GS 34.0143
 | 04.11.2021 | 01.01.2023 | Titel 10 | geändert | GS 2022.079 |
 | 04.11.2021 | 01.01.2023 | § 43a | eingefügt | GS 2022.079 |
 | 04.11.2021 | 01.01.2023 | Anhang 1 | Inhalt geändert | GS 2022.079 |
+| 04.11.2021 | 01.04.2023 | Anhang 1 | Inhalt geändert | GS 2022.079 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -904,7 +953,10 @@ GS 34.0143
 | § 6 Abs. 2<sup>quater</sup> | 04.11.2021 | 01.01.2023 | eingefügt | GS 2022.079 |
 | § 6 Abs. 3 | 10.09.2015 | 01.01.2016 | geändert | GS 2015.071 |
 | § 6 Abs. 3 | 04.11.2021 | 01.01.2023 | geändert | GS 2022.079 |
+| § 6<sup>bis</sup> | 04.11.2021 | 01.04.2023 | eingefügt | GS 2022.079 |
+| § 6<sup>ter</sup> | 04.11.2021 | 01.04.2023 | eingefügt | GS 2022.079 |
 | § 6a | 10.09.2015 | 01.01.2016 | eingefügt | GS 2015.071 |
+| § 7 Abs. 3 | 04.11.2021 | 01.04.2023 | geändert | GS 2022.079 |
 | § 7a | 10.09.2015 | 01.01.2016 | eingefügt | GS 2015.071 |
 | § 8 | 01.12.1999 | 01.01.2000 | totalrevidiert | GS 2015.$$$ |
 | § 8 | 26.11.2009 | 01.07.2010 | totalrevidiert | GS 37.0062 |
@@ -1074,6 +1126,7 @@ GS 34.0143
 | Anhang 1 | 19.11.2020 | 01.01.2021 | Inhalt geändert | GS 2021.007 |
 | Anhang 1 | 16.12.2020 | 01.01.2022 | Inhalt geändert | GS 2021.077 |
 | Anhang 1 | 04.11.2021 | 01.01.2023 | Inhalt geändert | GS 2022.079 |
+| Anhang 1 | 04.11.2021 | 01.04.2023 | Inhalt geändert | GS 2022.079 |
 
 [^1]: SGS 100
 [^2]: SGS 180
