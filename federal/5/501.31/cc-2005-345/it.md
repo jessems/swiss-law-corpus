@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/345"
 title: "Ordinanza del 27 aprile 2005 sul servizio sanitario coordinato (OSSC)"
 short: "OSSC"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/345/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2005-345-20230101-it-xml-3.xml"
+version: "2023-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/345/20230401/it/xml/fedlex-data-admin-ch-eli-cc-2005-345-20230401-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul servizio sanitario coordinato
 
 (OSSC)
 
-del 27 aprile 2005 (Stato 1° gennaio 2023)
+del 27 aprile 2005 (Stato 1° aprile 2023)
 
 Il Consiglio federale svizzero,
 
@@ -62,11 +62,11 @@ L’UFPP in relazione al SSC ha seguenti compiti:[^5]
 
 ###### Art. 6[^9] Elaborazione dei dati
 
-L’UFPP[^10] elabora dati personali per il SCC secondo l’articolo 35 dell’ordinanza del 16 dicembre 2009[^11] sui sistemi d’informazione militari.
+L’UFPP elabora dati personali per il SCC secondo l’articolo 35 dell’ordinanza del 16 dicembre 2009[^10] sui sistemi d’informazione militari e su altri sistemi d’informazione nel DDPS.
 
 ###### Art. 7 Istituzioni interessate
 
-A livello federale l’UFPP è appoggiato dalle istituzioni seguenti:
+A livello federale l’UFPP[^11] è appoggiato dalle istituzioni seguenti:
 
 - a. la Conferenza direttiva SSC;
 - b. l’OCSAN;
@@ -147,9 +147,9 @@ La presente ordinanza entra in vigore il 1° giugno 2005.
 [^6]: Novo testo giusta il n. I dell’O del 18 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 103).
 [^7]: Introdotta dal n. I dell’O del 18 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 103).
 [^8]: Abrogato dal n. I dell’O del 23 set. 2022, con effetto dal 1° gen. 2023 (RU 2022 570).
-[^9]: Nuovo testo giusta il n. I 3 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5971).
-[^10]: Nuova espr. giusta il n. I dell’O del 23 set. 2022, in vigore dal 1° gen. 2023 (RU 2022 570). Di detta mod. é tenuto conto in tutto il presente testo.
-[^11]: RS 510.911
+[^9]: Nuovo testo giusta l’all. n. 4 dell’O del 3 mar. 2023, in vigore dal 1° apr. 2023 (RU 2023 133).
+[^10]: RS 510.911
+[^11]: Nuova espr. giusta il n. I dell’O del 23 set. 2022, in vigore dal 1° gen. 2023 (RU 2022 570). Di detta mod. é tenuto conto in tutto il presente testo.
 [^12]: Novo testo giusta il n. I dell’O del 18 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 103).
 [^13]: Introdotto dal n. I dell’O del 18 dic. 2015, in vigore dal 1° feb. 2016 (RU 2016 103).
 [^14]: Nuovo testo giusta il n. I dell’O del 23 set. 2022, in vigore dal 1° gen. 2023 (RU 2022 570).
