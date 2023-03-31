@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.345"
 title: "Studienordnung für den Masterstudiengang in Preneurship for Regenerative Food Systems an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2023-01-01"
-source: "https://zh.odat.ch/cc/414.253.345-119.html"
+version: "2023-04-01"
+source: "https://zh.odat.ch/cc/414.253.345-120.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33579"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -132,7 +132,7 @@ Das Masterstudium ist erfolgreich abgeschlossen, wenn
 - b. die Master Thesis bestanden ist und
 - c. 90 ECTS-Credits erreicht sind.
 
-###### § 16 Abschlussnote
+###### § 16 Abschlussnote – a. allgemein
 
 <sup>1</sup> Die Abschlussnote errechnet sich aus den Noten der Module der Modulkategorien «Agro Food Project» und «Master Thesis».
 
@@ -141,16 +141,11 @@ Das Masterstudium ist erfolgreich abgeschlossen, wenn
 - a. 50% Agro Food Project,
 - b. 50% Master Thesis.
 
-###### § 17 Überzählige ECTS-Credits aus Wahlpflichtmodulen
+###### § 17[^5] b. ECTS-Credits aus Wahlpflichtmodulen
 
-<sup>1</sup> Werden mehr Wahlpflichtmodule als nötig belegt, gelten die überzähligen Wahlpflichtmodule als Wahlmodule.
+<sup>1</sup> Es können überzählige Wahlpflichtmodule belegt werden, sofern dies im Anhang vorgesehen ist.
 
-<sup>2</sup> Die Studiengangleitung regelt,
-
-- a. ob die Belegung von überzähligen Wahlpflichtmodulen möglich ist,
-- b. wie die Studierenden bei der Wahl der Module bestimmen, welche Wahlpflichtmodule überzählig sind.
-
-<sup>3</sup> Die überzähligen Wahlpflichtmodule werden nicht für die Berechnung der Abschlussnote herangezogen.
+<sup>2</sup> Alle überzähligen Wahlpflichtmodule fliessen in die allfällige Modulgruppennote und die Abschlussnote ein, soweit dies gemäss § 16 vorgesehen ist.
 
 ###### § 18 Abschlussbericht
 
@@ -182,3 +177,5 @@ bezogen oder unter www.zhaw.ch eingesehen werden.
 [^2]: Inkrafttreten: 1. September 2021.
 [^3]: LS 414.252.3.
 [^4]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 502; ABl 2022-08-19). In Kraft seit 1. Januar 2023.
+[^5]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 502; ABl 2022-08-19). In Kraft seit 1. April 2023.
+[^6]: Eingefügt durch B vom 2. Juni 2022 (OS 77, 502; ABl 2022-08-19). In Kraft seit 1. April 2023.
