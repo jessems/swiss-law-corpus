@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/351"
 title: "Verordnung vom 21. Mai 2008 über den Stab Bundesrat Nationale Alarmzentrale (VSBN)"
 short: "VSBN"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/351/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2008-351-20210101-de-xml-2.xml"
+version: "2023-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/351/20230401/de/xml/fedlex-data-admin-ch-eli-cc-2008-351-20230401-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Verordnung <br>über den Stab Bundesrat Nationale Alarmzentrale
 
-(VSBN)**[^1]**
+(VSBN)[^1]
 
-vom 21. Mai 2008 (Stand am 1. Januar 2021)
+vom 21. Mai 2008 (Stand am 1. April 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -44,9 +44,9 @@ Der Stab ist dem Bundesamt für Bevölkerungsschutz (BABS) unterstellt.
 
 Die NAZ:
 
-- a.[^5] ...
+- a.[^5] …
 - b. trifft die Vorbereitungen für den Einsatz des Stabes;
-- c.[^6] ...
+- c.[^6] …
 - d. führt die Korpskontrolle des Stabes;
 - e. stellt, sofern eine geeignete Person verfügbar ist, den Kommandanten oder die Kommandantin des Stabes.
 
@@ -130,7 +130,7 @@ Für die Beförderung von militärdienstpflichtigen Stabsangehörigen in stabsei
 
 ###### Art. 14[^19] Militärisches Kontrollwesen
 
-Von den Stabsangehörigen können in Abweichung von Artikel 4 Absatz 2 und Anhang 1 Ziffer 1.8.98 der Verordnung vom 16. Dezember 2009[^20] über die militärischen Informationssysteme die besonderen zivilen Kenntnisse, wie Sprachen und Spezialausbildung, ohne deren Einwilligung erfasst werden.
+Von den Stabsangehörigen können in Abweichung von Artikel 4 Absatz 2 und Anhang 1*a* Ziffer 1.10.1 der Verordnung vom 16. Dezember 2009[^20] über militärische und andere Informationssysteme im VBS die besonderen zivilen Kenntnisse, wie Sprachen und Spezialausbildung, ohne deren Einwilligung erfasst werden.
 
 ###### Art. 15 Vollzug
 
@@ -187,7 +187,7 @@ Für die folgenden Grade ist die Absolvierung folgender Ausbildungsdienste erfor
 [^16]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7499).
 [^17]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7499).
 [^18]: SR 512.21
-[^19]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7499).
+[^19]: Fassung gemäss Anhang Ziff. 6 der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
 [^20]: SR 510.911
 [^21]: [AS 2001 11]
 [^22]: SR 512.21
