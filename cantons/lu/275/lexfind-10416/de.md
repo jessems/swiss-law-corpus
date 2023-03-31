@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "275"
 title: "Verordnung über die Staatsanwaltschaft"
 lang: "de"
-version: "2021-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/275/versions/3687/show_as_json"
+version: "2023-04-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/275/versions/4063/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10416"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>über die Staatsanwaltschaft
 
-vom 14.12.2010 (Stand 01.01.2021)
+vom 14.12.2010 (Stand 01.04.2023)
 
 Der Regierungsrat des Kantons Luzern,
 
-gestützt auf die §§ 64 Absatz 3, 70 Absatz 3, 74 Absatz 3, 78 Absatz 2 und 87 Absatz 4 des Justizgesetzes vom 10. Mai 2010[^1], auf Artikel 367 Absatz 5 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^2], auf Artikel 14 Absatz 2 der Verordnung über das Strafregister (Vostra-Verordnung) vom 29. September 2006[^3], auf Artikel 22 der Verordnung über die Bearbeitung biometrischer erkennungsdienstlicher Daten vom 6. Dezember 2013[^4] und auf Artikel 12 der DNA-Profil-Verordnung vom 3. Dezember 2004[^5],
+gestützt auf die §§ 64 Absatz 3, 70 Absatz 3, 74 Absatz 3, 78 Absatz 2 und 87 Absatz 4 des Justizgesetzes vom 10. Mai 2010[^1], auf Artikel 367 Absatz 5 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^2], auf Artikel 22 der Verordnung über die Bearbeitung biometrischer erkennungsdienstlicher Daten vom 6. Dezember 2013[^3] und auf Artikel 12 der DNA-Profil-Verordnung vom 3. Dezember 2004[^4],
 
 auf Antrag des Justiz- und Sicherheitsdepartementes, \*
 
@@ -53,7 +53,7 @@ beschliesst:
 
 <sup>1</sup> Die stellvertretenden Oberstaatsanwältinnen und -staatsanwälte sowie die besonderen Staatsanwältinnen und -anwälte der Oberstaatsanwaltschaft unterstützen den Oberstaatsanwalt oder die Oberstaatsanwältin in der Aufsicht über die Strafuntersuchungen und in Rechtshilfe-, Gerichtsstands-, Beschwerde- und Rechtsmittelverfahren.
 
-<sup>2</sup> Der Oberstaatsanwalt oder die Oberstaatsanwältin kann ihnen gestützt auf § 65 Absatz 3 des Gesetzes über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren vom 10. Mai 2010[^6] (JusG) die Führung von Strafverfahren namentlich übertragen \*
+<sup>2</sup> Der Oberstaatsanwalt oder die Oberstaatsanwältin kann ihnen gestützt auf § 65 Absatz 3 des Gesetzes über die Organisation der Gerichte und Behörden in Zivil-, Straf- und verwaltungsgerichtlichen Verfahren vom 10. Mai 2010[^5] (JusG) die Führung von Strafverfahren namentlich übertragen \*
 
 - a. bei personellen Wechseln oder grosser Arbeitslast in den untersuchungsführenden Abteilungen,
 - b. bei grosser Tragweite eines Falles,
@@ -65,7 +65,7 @@ beschliesst:
 
 <sup>2</sup> Die Abteilung Wirtschaftsdelikte bearbeitet insbesondere Fälle aus dem Gebiet des kaufmännischen und wirtschaftlichen Verkehrs, die umfangreich sowie rechtlich und sachverhaltsmässig komplex sind oder deren Untersuchung umfassende Kenntnisse im Finanz- und Rechnungswesen erfordert. \*
 
-<sup>3</sup> Die Jugendanwaltschaft bearbeitet die Fälle, die nach der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009[^7] zu erledigen sind (§ 71 JusG). \*
+<sup>3</sup> Die Jugendanwaltschaft bearbeitet die Fälle, die nach der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009[^6] zu erledigen sind (§ 71 JusG). \*
 
 <sup>4</sup> Die übrigen Abteilungen bearbeiten die Fälle ihres Gebietes, soweit sie nicht von der Abteilung Spezialdelikte, der Abteilung Wirtschaftsdelikte und der Jugendanwaltschaft erledigt werden, und weitere von der Oberstaatsanwaltschaft zugewiesene Geschäfte. \*
 
@@ -128,15 +128,15 @@ beschliesst:
 
 ###### § 12 Strafregisterdaten
 
-<sup>1</sup> Die Berechtigung von Behörden zur Eintragung, zur Abfrage und zur Entfernung von Daten aus dem automatisierten Strafregister sowie zum Einholen von Registerauszügen richtet sich nach der eidgenössischen Verordnung über das Strafregister (Vostra-Verordnung) vom 29. September 2006[^8].
+<sup>1</sup> Die Berechtigung von Behörden zur Eintragung, zur Abfrage und zur Entfernung von Daten aus dem automatisierten Strafregister sowie zum Einholen von Registerauszügen richtet sich nach dem Bundesgesetz über das Strafregister-Informationssystem VOSTRA (Strafregistergesetz) vom 17. Juni 2016[^7]. \*
 
 <sup>2</sup> Die Staatsanwaltschaft ist die kantonale Koordinationsstelle und steht hierin unter der Aufsicht des Justiz- und Sicherheitsdepartementes.
 
-<sup>3</sup> Die kantonale Koordinationsstelle erfüllt die Aufgaben nach Artikel 14 der Vostra-Verordnung für alle kantonalen Behörden und unterstützt die am Strafregister angeschlossenen kantonalen Behörden bei der Handhabung des Registers.
+<sup>3</sup> Die kantonale Koordinationsstelle erfüllt die Aufgaben nach Artikel 4 des Strafregistergesetzes für alle kantonalen Behörden und unterstützt die am Strafregister angeschlossenen kantonalen Behörden bei der Handhabung des Registers. \*
 
 ###### § 12a \* Biometrische erkennungsdienstliche Daten und DNA-Profile
 
-<sup>1</sup> Die Staatsanwaltschaft ist die zentrale kantonale Stelle für die Meldung des Eintretens der gesetzlichen Voraussetzungen für die Löschung der Daten von Personen und von Spuren gemäss Artikel 22 der Verordnung über die Bearbeitung biometrischer erkennungsdienstlicher Daten vom 6. Dezember 2013[^9] und für die Löschung von Profilen gemäss Artikel 12 der DNA-Profil-Verordnung vom 3. Dezember 2004[^10] an den Bund.
+<sup>1</sup> Die Staatsanwaltschaft ist die zentrale kantonale Stelle für die Meldung des Eintretens der gesetzlichen Voraussetzungen für die Löschung der Daten von Personen und von Spuren gemäss Artikel 22 der Verordnung über die Bearbeitung biometrischer erkennungsdienstlicher Daten vom 6. Dezember 2013[^8] und für die Löschung von Profilen gemäss Artikel 12 der DNA-Profil-Verordnung vom 3. Dezember 2004[^9] an den Bund.
 
 # 4 Zusammenarbeit mit Behörden
 
@@ -153,9 +153,9 @@ beschliesst:
 <sup>1</sup> Die Staatsanwaltschaft informiert über die Eröffnung und die Erledigung von Strafverfahren bei Verbrechen und Vergehen gemäss § 87 Absatz 2 JusG insbesondere \*
 
 - a. \* das Bildungs- und Kulturdepartement, wenn eine Lehrperson, eine Fachperson der schulischen Dienste oder eine Lehrperson an einer Musikschule eines strafbaren Verhaltens beschuldigt wird, welches ihre Tätigkeit im Rahmen des beruflichen Auftrages beeinträchtigen könnte,
-- b. \* die zuständigen Aufsichtsbehörden im Gesundheits- und Sozialdepartement bei Widerhandlungen gegen Bestimmungen über Arzneimittel und Medizinprodukte und wenn Angehörige universitärer Medizinalberufe und anderer Berufe im Gesundheitswesen oder weitere Personen in bewilligungspflichtigen Betrieben gemäss dem Gesundheitsgesetz vom 13. September 2005[^11] gegen die Betäubungsmittelgesetzgebung verstossen oder eines anderen strafbaren Verhaltens beschuldigt werden, durch welches sie Berufspflichten verletzen könnten,
+- b. \* die zuständigen Aufsichtsbehörden im Gesundheits- und Sozialdepartement bei Widerhandlungen gegen Bestimmungen über Arzneimittel und Medizinprodukte und wenn Angehörige universitärer Medizinalberufe und anderer Berufe im Gesundheitswesen oder weitere Personen in bewilligungspflichtigen Betrieben gemäss dem Gesundheitsgesetz vom 13. September 2005[^10] gegen die Betäubungsmittelgesetzgebung verstossen oder eines anderen strafbaren Verhaltens beschuldigt werden, durch welches sie Berufspflichten verletzen könnten,
 - c. die Schulleitung, wenn ein Schüler oder eine Schülerin die physische, psychische oder sexuelle Integrität von Dritten beeinträchtigt oder gefährdet,
-- d. \* das Gesundheits- und Sozialdepartement, wenn eine Person, die gestützt auf die §§ 60 und 61 des Sozialhilfegesetzes vom 24. Oktober 1989[^12] betreut wird, eines strafbaren Verhaltens beschuldigt wird, welches den Betreuungsauftrag beeinträchtigen könnte.
+- d. \* das Gesundheits- und Sozialdepartement, wenn eine Person, die gestützt auf die §§ 60 und 61 des Sozialhilfegesetzes vom 24. Oktober 1989[^11] betreut wird, eines strafbaren Verhaltens beschuldigt wird, welches den Betreuungsauftrag beeinträchtigen könnte.
 
 <sup>2</sup> Der Luzerner Polizei ist in der Regel durch Entscheid mitzuteilen, wie das Strafverfahren erledigt wurde, wenn die Polizei
 
@@ -164,7 +164,7 @@ beschliesst:
 
 In den übrigen Fällen kann die Staatsanwaltschaft die Polizei auf Anfrage hin über die ergangenen Strafentscheide informieren.
 
-<sup>3</sup> Die Staatsanwaltschaft informiert die Luzerner Polizei über Fälle gemäss Artikel 13 Absatz 1e und f der Interkantonalen Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten (ViCLAS-Konkordat) vom 2. April 2009[^13]. \*
+<sup>3</sup> Die Staatsanwaltschaft informiert die Luzerner Polizei über Fälle gemäss Artikel 13 Absatz 1e und f der Interkantonalen Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten (ViCLAS-Konkordat) vom 2. April 2009[^12]. \*
 
 # 5 Aufsicht
 
@@ -180,7 +180,7 @@ In den übrigen Fällen kann die Staatsanwaltschaft die Polizei auf Anfrage hin 
 
 <sup>2</sup> Im Übrigen erstattet die Staatsanwaltschaft dem Justiz- und Sicherheitsdepartement im Rahmen des Controllings Bericht über die Erfüllung des Leistungsauftrags. Das Justiz- und Sicherheitsdepartement kann weitere Berichte verlangen.
 
-<sup>3</sup> Der Oberstaatsanwalt oder die Oberstaatsanwältin stellt den Jahresbericht auch dem Kantonsgericht[^14] zu.
+<sup>3</sup> Der Oberstaatsanwalt oder die Oberstaatsanwältin stellt den Jahresbericht auch dem Kantonsgericht[^13] zu.
 
 # 6 Information der Öffentlichkeit
 
@@ -188,9 +188,9 @@ In den übrigen Fällen kann die Staatsanwaltschaft die Polizei auf Anfrage hin 
 
 <sup>1</sup> Der Oberstaatsanwalt oder die Oberstaatsanwältin informiert die Öffentlichkeit über die Tätigkeit der Staatsanwaltschaft.
 
-<sup>2</sup> Er oder sie erlässt Richtlinien über die Information der Öffentlichkeit und der Medien durch die Staatsanwältinnen und -anwälte sowie die Jugendanwältinnen und -anwälte im polizeilichen Ermittlungsverfahren und im Untersuchungsverfahren. Vorbehalten bleibt Artikel 74 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007[^15].
+<sup>2</sup> Er oder sie erlässt Richtlinien über die Information der Öffentlichkeit und der Medien durch die Staatsanwältinnen und -anwälte sowie die Jugendanwältinnen und -anwälte im polizeilichen Ermittlungsverfahren und im Untersuchungsverfahren. Vorbehalten bleibt Artikel 74 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007[^14].
 
-<sup>3</sup> Im Übrigen gilt das Reglement über die Information der Öffentlichkeit durch den Regierungsrat und die kantonale Verwaltung (Informationsrichtlinien) vom 21. November 1997[^16].
+<sup>3</sup> Im Übrigen gilt das Reglement über die Information der Öffentlichkeit durch den Regierungsrat und die kantonale Verwaltung (Informationsrichtlinien) vom 21. November 1997[^15].
 
 ###### § 18 Medienstelle
 
@@ -200,7 +200,7 @@ In den übrigen Fällen kann die Staatsanwaltschaft die Polizei auf Anfrage hin 
 
 ###### § 19 Aufhebung eines Erlasses
 
-<sup>1</sup> Die Kantonale Verordnung zur eidgenössischen Verordnung über das Strafregister vom 18. April 2000[^17] wird aufgehoben.
+<sup>1</sup> Die Kantonale Verordnung zur eidgenössischen Verordnung über das Strafregister vom 18. April 2000[^16] wird aufgehoben.
 
 ###### § 20 Inkrafttreten
 
@@ -228,6 +228,7 @@ G 2010 350
 |---|---|---|---|---|
 | Erlass | 14.12.2010 | 01.01.2011 | Erstfassung | G 2010 350 |
 | Ingress | 22.09.2015 | 01.11.2015 | geändert | G 2015 238 |
+| Ingress | 28.02.2023 | 01.04.2023 | geändert | G 2023-026 |
 | § 1 Abs. 1 | 13.10.2015 | 01.04.2016 | geändert | G 2015 248 |
 | § 1 Abs. 3 | 13.10.2015 | 01.04.2016 | geändert | G 2015 248 |
 | § 4 Abs. 2 | 28.08.2012 | 01.09.2012 | eingefügt | G 2012 227 |
@@ -240,6 +241,8 @@ G 2010 350
 | § 11 Abs. 2 | 03.02.2015 | 01.03.2015 | geändert | G 2015 82 |
 | § 11 Abs. 3 | 03.02.2015 | 01.03.2015 | eingefügt | G 2015 82 |
 | § 11 Abs. 4 | 03.02.2015 | 01.03.2015 | eingefügt | G 2015 82 |
+| § 12 Abs. 1 | 28.02.2023 | 01.04.2023 | geändert | G 2023-026 |
+| § 12 Abs. 3 | 28.02.2023 | 01.04.2023 | geändert | G 2023-026 |
 | § 12a | 22.09.2015 | 01.11.2015 | eingefügt | G 2015 238 |
 | § 14 Abs. 1 | 03.12.2013 | 01.01.2014 | geändert | G 2013 624 |
 | § 14 Abs. 1, a. | 24.05.2016 | 01.08.2016 | geändert | G 2016 83 |
@@ -277,21 +280,23 @@ G 2010 350
 | 20.08.2019 | 01.01.2020 | § A1-3 Abs. 1 | geändert | G 2019-036 |
 | 09.12.2020 | 01.01.2021 | § A1-2 Abs. 1 | geändert | G 2020-099 |
 | 09.12.2020 | 01.01.2021 | § A1-3 Abs. 1 | geändert | G 2020-099 |
+| 28.02.2023 | 01.04.2023 | Ingress | geändert | G 2023-026 |
+| 28.02.2023 | 01.04.2023 | § 12 Abs. 1 | geändert | G 2023-026 |
+| 28.02.2023 | 01.04.2023 | § 12 Abs. 3 | geändert | G 2023-026 |
 
 [^1]: SRL Nr. 260
 [^2]: SR 311.0
-[^3]: SR 331
-[^4]: SR 361.3
-[^5]: SR 363.1
-[^6]: SRL Nr. 260. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^7]: SR 312.1
-[^8]: SR 331. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-[^9]: SR 361.3
-[^10]: SR 363.1
-[^11]: SRL Nr. 800
-[^12]: SRL Nr. 892
-[^13]: SRL Nr. 354
-[^14]: Gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187), wurde die Bezeichnung «Obergericht» durch «Kantonsgericht» ersetzt.
-[^15]: SR 312.0 (AS 2010 1881)
-[^16]: SRL Nr. 28
-[^17]: G 2000 188 (SRL Nr. 316)
+[^3]: SR 361.3
+[^4]: SR 363.1
+[^5]: SRL Nr. 260. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^6]: SR 312.1
+[^7]: SR 330
+[^8]: SR 361.3
+[^9]: SR 363.1
+[^10]: SRL Nr. 800
+[^11]: SRL Nr. 892
+[^12]: SRL Nr. 354
+[^13]: Gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187), wurde die Bezeichnung «Obergericht» durch «Kantonsgericht» ersetzt.
+[^14]: SR 312.0 (AS 2010 1881)
+[^15]: SRL Nr. 28
+[^16]: G 2000 188 (SRL Nr. 316)
