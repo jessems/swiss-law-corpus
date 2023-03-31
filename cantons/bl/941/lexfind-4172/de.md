@@ -3,755 +3,468 @@ jurisdiction: "BL"
 number: "941"
 title: "Altersbetreuungs- und Pflegegesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/227365/de"
+version: "2023-04-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/941/versions/3601/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4172"
-format: "pdf"
+format: "lexwork"
 ---
 
-1
-
 941
 
-Altersbetreuungs- und Pflegegesetz (APG)
-Vom 16. November 2017 (Stand 1. Januar 2018)
+Altersbetreuungs- und Pflegegesetz
+
+(APG)
+
+Vom 16.11.2017 (Stand 01.04.2023)
+
 Der Landrat,
-gestützt auf § 63 Absatz 1, § 107 Absatz 2 und § 111 der Verfassung des
-Kantons Basel-Landschaft vom 17. Mai 19841),
-beschliesst:2)
 
-1 Allgemeine Bestimmungen
-§ 1
-Zweck
-1
-Dieses Gesetz schafft die Grundlage für die bedarfsgerechte, qualitativ gute
-und wirtschaftliche Pflege von nicht spitalbedürftigen Personen aller Altersstufen sowie die Betreuung von betagten Personen.
-2
-Es regelt die Aufgaben von Kanton und Gemeinden sowie die Finanzierung
-der Leistungen.
-§ 2
-Persönlichkeitsschutz
-1
-Die Persönlichkeit, Selbstbestimmung und Würde der Betreuten und Gepflegten ist zu respektieren.
-2
-Jede Person soll ungeachtet ihrer wirtschaftlichen Situation bedarfsgerechte
-Betreuung und Pflege in Anspruch nehmen können.
-§ 3
-Zuständigkeit
-1
-Die Gemeinden sind für den Vollzug des Gesetzes zuständig, soweit dieses
-die Aufgaben nicht dem Kanton zuweist.
-2
-Der Kanton nimmt seine Aufgaben durch die zuständige Direktion (kurz: Direktion) wahr, soweit dieses Gesetz nichts anderes bestimmt.
+gestützt auf § 63 Absatz 1, § 107 Absatz 2 und § 111 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1],
 
-1) GS 29.276, SGS 100
-2) Vom Landrat mit 4/5-Mehr beschlossen. Referendumsfrist unbenützt abgelaufen am 18. Januar 2018. Mit Verfügung der
-Landeskanzlei vom 19. Januar 2018 für rechtskräftig erklärt.
+beschliesst:[^2]
 
-* Änderungstabellen am Schluss des Erlasses
+# 1 Allgemeine Bestimmungen
 
-GS 2018.005
+###### § 1 Zweck
 
-2
+<sup>1</sup> Dieses Gesetz schafft die Grundlage für die bedarfsgerechte, qualitativ gute und wirtschaftliche Pflege von nicht spitalbedürftigen Personen aller Altersstufen sowie die Betreuung von betagten Personen.
 
-941
+<sup>2</sup> Es regelt die Aufgaben von Kanton und Gemeinden sowie die Finanzierung der Leistungen.
 
-§ 4
-Versorgungsregionen
-1
-Die Gemeinden schliessen sich zur Planung und Sicherstellung der Versorgung der Bevölkerung mit Angeboten zur Betreuung und Pflege nach diesem
-Gesetz zu Versorgungsregionen zusammen.
-2
-Die Gemeinden regeln die Einteilung der Versorgungsregionen. Können sie
-sich nicht einigen, so entscheidet der Regierungsrat.
-3
-Die Versorgungregionen organisieren sich in den im Gemeindegesetz 3) vorgesehenen Formen der Zusammenarbeit von Gemeinden.
+###### § 2 Persönlichkeitsschutz
 
-2 Bewilligung, Aufsicht und Qualität
-§ 5
-Betriebsbewilligung
-1
-Eröffnung und Betrieb von Institutionen, welche Pflegeleistungen im Rahmen
-einer Organisation anbieten, wie Pflegeheime, Pflegewohnungen, Tages- und
-Nachtstätten oder Organisationen der spitalexternen Krankenpflege (Spitex),
-einschliesslich Erweiterung und Änderung des Angebots, benötigen eine
-Betriebsbewilligung der Direktion.
-2
-Pflegefachpersonen, die ihren Beruf in eigener fachlicher Verantwortung ausüben, benötigen eine Berufsausübungsbewilligung nach dem Gesundheitsgesetz4).
-§ 6
-Bewilligungsvoraussetzungen
-1
-Die Betriebsbewilligung wird auf Gesuch hin erteilt, wenn die Institution:
-a.
-über das erforderliche Fachpersonal verfügt;
-b.
-mindestens 1 für die Pflege verantwortliche Fachperson bezeichnet hat,
-welche die Voraussetzungen gemäss Absatz 2 erfüllt;
-c.
-über geeignete Räumlichkeiten und Einrichtungen verfügt;
-d.
-eine zweckentsprechende pharmazeutische Versorgung gewährleistet;
-e.
-ein Qualitätssicherungssystem gemäss § 11 nachweist;
-f.
-sich der Ombudsstelle gemäss § 18 angeschlossen hat;
-g.
-über eine Haftpflichtversicherung verfügt, welche die mit der Tätigkeit der
-Institution verbundenen Risiken abdeckt.
-2
-Die für die Pflege verantwortliche Fachperson muss:
-a.
-die fachlichen Voraussetzungen für eine selbständige Berufsausübung
-als Pflegefachfrau oder Pflegefachmann erfüllen und
-b.
-vertrauenswürdig sein sowie physisch und psychisch Gewähr für eine
-einwandfreie Berufsausübung bieten.
-3
-Die Betriebsbewilligung wird befristet auf maximal 5 Jahre erteilt.
-3) GS 24.293, SGS 180
-4) GS 36.0808, SGS 901
+<sup>1</sup> Die Persönlichkeit, Selbstbestimmung und Würde der Betreuten und Gepflegten ist zu respektieren.
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>2</sup> Jede Person soll ungeachtet ihrer wirtschaftlichen Situation bedarfsgerechte Betreuung und Pflege in Anspruch nehmen können.
 
-GS 2018.005
+###### § 3 Zuständigkeit
 
-941
+<sup>1</sup> Die Gemeinden sind für den Vollzug des Gesetzes zuständig, soweit dieses die Aufgaben nicht dem Kanton zuweist.
 
-3
-4
+<sup>2</sup> Der Kanton nimmt seine Aufgaben durch die zuständige Direktion (kurz: Direktion) wahr, soweit dieses Gesetz nichts anderes bestimmt.
 
-Der Regierungsrat regelt die Einzelheiten.
+###### § 4 Versorgungsregionen
 
-§ 7
-Einschränkung und Entzug der Betriebsbewilligung
-1
-Die Direktion kann die Betriebsbewilligung einschränken oder mit Auflagen
-versehen sowie die zur Behebung von Mängeln erforderlichen Massnahmen
-anordnen.
-2
-Die Betriebsbewilligung wird entzogen, wenn:
-a.
-ihre Voraussetzungen nicht mehr erfüllt sind oder nachträglich Tatsachen
-festgestellt werden, aufgrund derer sie hätte verweigert werden müssen;
-b.
-Auflagen nicht eingehalten werden oder angeordnete Massnahmen erfolglos geblieben sind.
-3
-Der Entzug der Betriebsbewilligung gemäss Abs. 2 Bst. b. wird vorgängig unter Ansetzung einer angemessenen Frist zur Behebung der festgestellten Mängel angedroht.
-4
-Die vorgängige Androhung entfällt, wenn für betreute Personen eine ernsthafte Gefahr besteht oder unmittelbar droht.
-§ 8
-Aufsicht
-1
-Die Aufsicht über die bewilligungspflichtigen Institutionen obliegt derjenigen
-Gemeinde oder Versorgungsregion, welche mit der Institution eine Leistungsvereinbarung abgeschlossen hat. Diese beinhaltet insbesondere die Aufsicht
-gemäss Art. 387 ZGB5).
-2
-Ausgenommen sind jene Aufsichtsbereiche, die vom Kanton wahrgenommen
-werden. Dies betrifft insbesondere die gesundheitspolizeiliche Aufsicht, die
-Aufsicht über den Heilmittelbereich und die Lebensmittelkontrolle.
-3
-Dem Kanton obliegt zudem die Aufsicht über diejenigen bewilligungspflichtigen Institutionen, welche keine Leistungsvereinbarung mit einer Gemeinde
-oder Versorgungsregion abgeschlossen haben.
-§ 9
-Inspektionen
-1
-Die kantonalen und kommunalen Behörden können angemeldete und unangemeldete Inspektionen bei den bewilligungspflichtigen Institutionen durchführen.
-§ 10
-Sofortige Vollstreckbarkeit von Verfügungen
-1
-Verfügungen, welche die Abwendung einer unmittelbaren Gefahr für die Gesundheit betreffen, sind sofort vollstreckbar.
-2
-Der Beschwerde gegen solche Verfügungen kommt keine aufschiebende Wirkung zu.
-5) SR 210
+<sup>1</sup> Die Gemeinden schliessen sich zur Planung und Sicherstellung der Versorgung der Bevölkerung mit Angeboten zur Betreuung und Pflege nach diesem Gesetz zu Versorgungsregionen zusammen.
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>2</sup> Die Gemeinden regeln die Einteilung der Versorgungsregionen. Können sie sich nicht einigen, so entscheidet der Regierungsrat.
 
-GS 2018.005
+<sup>3</sup> Die Versorgungregionen organisieren sich in den im Gemeindegesetz[^3] vorgesehenen Formen der Zusammenarbeit von Gemeinden.
 
-4
+# 2 Bewilligung, Aufsicht und Qualität
 
-941
+###### § 5 Betriebsbewilligung
 
-§ 11
-Qualitätssicherung
-1
-Die Gemeinden setzen je 1 aus Vertretungen der Gemeinden, der Leistungserbringer und der Direktion bestehende Qualitätskommission für den ambulanten und den stationären Bereich ein. Die beteiligten Gemeinwesen und Verbände tragen die Kosten für ihre Vertretungen selber.
-2
-Der Regierungsrat legt auf Antrag der Qualitätskommissionen das Qualitätsverfahren, die Grundanforderungen an die Qualität sowie die Qualitätskontrollstelle für die Leistungserbringer fest.
-3
-Die Qualitätskontrollstellen müssen über eine Zertifizierung verfügen.
-4
-Die Gemeinden und Versorgungsregionen können in der Leistungsvereinbarung über die Grundanforderungen hinausgehende Qualitätsanforderungen
-festlegen.
-5
-Leistungserbringer, welche keine Leistungsvereinbarung abgeschlossen haben, sind verpflichtet, gegenüber der Direktion ein anerkanntes Qualitätssicherungssystem nachzuweisen.
-6
-Die Leistungserbringer stellen das Ergebnis der Qualitätskontrollen der Direktion sowie den Gemeinden und Versorgungsregionen, mit welchen sie eine
-Leistungsvereinbarung abgeschlossen haben, zur Verfügung.
-7
-Die Kosten der Qualitätskontrollen werden von den Leistungserbringern getragen.
-§ 12
-Ausbildungsverpflichtung
-1
-Ambulante und stationäre Leistungserbringer sind verpflichtet, entsprechend
-den betrieblichen Möglichkeiten und Gegebenheiten Aus- und Weiterbildungsplätze für Pflegeberufe anzubieten.
-2
-Die Leistungserbringer können verpflichtet werden, an einem Programm teilzunehmen, in welchem die Zahl der Ausbildungsplätze für jeden Betrieb verbindlich festgelegt wird.
-3
-Der Regierungsrat kann vorsehen, dass eine Kompensationszahlung geleistet werden muss, wenn die vorgegebene Zahl der Ausbildungsplätze nicht erreicht wird.
-4
-Die Einnahmen aus den Kompensationszahlungen werden zweckgebunden
-für die Nachwuchsförderung der Pflegeberufe verwendet oder an die Betriebe
-ausbezahlt, welche mehr als die vorgegebene Zahl der Ausbildungsplätze
-schaffen.
-§ 13
-Datenlieferung
-1
-Die Leistungserbringer sind verpflichtet, dem Kanton, den Versorgungsregionen und den Gemeinden die zu deren Aufgabenerfüllung zwingend erforderlichen Daten zur Verfügung zu stellen.
+<sup>1</sup> Eröffnung und Betrieb von Institutionen, welche Pflegeleistungen im Rahmen einer Organisation anbieten, wie Pflegeheime, Pflegewohnungen, Tages- und Nachtstätten oder Organisationen der spitalexternen Krankenpflege (Spitex), einschliesslich Erweiterung und Änderung des Angebots, benötigen eine Betriebsbewilligung der Direktion.
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>2</sup> Pflegefachpersonen, die ihren Beruf in eigener fachlicher Verantwortung ausüben, benötigen eine Berufsausübungsbewilligung nach dem Gesundheitsgesetz[^4].
 
-GS 2018.005
+###### § 6 Bewilligungsvoraussetzungen
 
-5
+<sup>1</sup> Die Betriebsbewilligung wird auf Gesuch hin erteilt, wenn die Institution:
 
-941
+- a. über das erforderliche Fachpersonal verfügt;
+- b. mindestens 1 für die Pflege verantwortliche Fachperson bezeichnet hat, welche die Voraussetzungen gemäss Absatz 2 erfüllt;
+- c. über geeignete Räumlichkeiten und Einrichtungen verfügt;
+- d. eine zweckentsprechende pharmazeutische Versorgung gewährleistet;
+- e. ein Qualitätssicherungssystem gemäss § 11 nachweist;
+- f. sich der Ombudsstelle gemäss § 18 angeschlossen hat;
+- g. über eine Haftpflichtversicherung verfügt, welche die mit der Tätigkeit der Institution verbundenen Risiken abdeckt.
 
-Der Regierungsrat regelt die Einzelheiten. Er bestimmt insbesondere den Inhalt der Erhebungen, die Termine für die Einreichung der Daten sowie Sanktionen bei Nichteinhaltung.
-2
+<sup>2</sup> Die für die Pflege verantwortliche Fachperson muss:
 
-§ 14
-Monitoring
-1
-Die Direktion führt ein Monitoring betreffend die Kosten- und Leistungsdaten
-durch.
-2
-Das Monitoring stützt sich ab auf:
-a.
-statistische Daten des Kantons;
-b.
-Erhebungen zu den Kosten und Leistungen der Leistungserbringer.
-3
-Die Direktion erstellt periodisch einen Bericht über die Ergebnisse des Monitorings.
-4
-Die Direktion stellt den Gemeinden und den Versorgungsregionen die erforderlichen Kennzahlen derjenigen Institutionen, welche auf ihrem Gebiet über
-eine Betriebsbewilligung nach diesem Gesetz verfügen, sowie Vergleichswerte
-über den ganzen Kanton zur Verfügung.
-5
-Der Regierungsrat kann die Erfassungsmethodik sowie Vorschriften zur
-Rechnungslegung und Leistungserfassung erlassen.
+- a. die fachlichen Voraussetzungen für eine selbständige Berufsausübung als Pflegefachfrau oder Pflegefachmann erfüllen und
+- b. vertrauenswürdig sein sowie physisch und psychisch Gewähr für eine einwandfreie Berufsausübung bieten.
 
-3 Information und Beratung
-§ 15
-Informations- und Beratungsstelle
-1
-Die Gemeinden betreiben innerhalb der Versorgungsregion eine Informations- und Beratungsstelle zu Fragen der Betreuung und Pflege im Alter oder
-beauftragen eine Institution mit der Führung einer solchen Stelle.
-2
-Die Informations- und Beratungsstelle umfasst mindestens folgende Angebote:
-a.
-Information der Einwohnerinnen und Einwohner;
-b.
-Beratung und Bedarfsabklärung durch eine Pflegefachperson, insbesondere vor einem Ersteintritt in eine stationäre Pflegeeinrichtung;
-c.
-Vermittlung von geeigneten Angeboten.
-3
-Die Gemeinden können die Informations- und Beratungsstelle mit weiteren
-Aufgaben betrauen, insbesondere aus dem Bereich Gesundheitsförderung und
-Prävention im Alter.
-4
-Die Informations- und Beratungsstelle ist organisatorisch unabhängig von den
-Leistungserbringern zu führen.
+<sup>3</sup> Die Betriebsbewilligung wird befristet auf maximal 5 Jahre erteilt.
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>4</sup> Der Regierungsrat regelt die Einzelheiten.
 
-GS 2018.005
+###### § 7 Einschränkung und Entzug der Betriebsbewilligung
 
-6
+<sup>1</sup> Die Direktion kann die Betriebsbewilligung einschränken oder mit Auflagen versehen sowie die zur Behebung von Mängeln erforderlichen Massnahmen anordnen.
 
-941
+<sup>2</sup> Die Betriebsbewilligung wird entzogen, wenn:
 
-§ 16
-Überregionale Beratungsangebote
-1
-Der Kanton kann überregionale, spezialisierte Beratungsangebote zu Fragen
-der Betreuung und Pflege im Alter fördern.
-2
-Er kann zu diesem Zweck Leistungsvereinbarungen abschliessen.
-§ 17
-Informationsplattform
-1
-Die Direktion betreibt eine Informationsplattform für Fragen im Zusammenhang mit Betreuung und Pflege im Alter.
-2
-Die Gemeinden und die bewilligungspflichtigen Institutionen sind verpflichtet,
-Informationen zur Verfügung zu stellen.
-3
-Der Regierungsrat regelt die Einzelheiten.
-§ 18
-Ombudsstelle
-1
-Die Gemeinden stellen den Betrieb einer zentralen Ombudsstelle für Altersfragen und Spitex sicher.
-2
-Sie können die Aufgabe mit Leistungsvereinbarung einer privaten Person
-oder einer Institution übertragen.
-3
-Die Beratung durch die Ombudsstelle ist kostenlos.
-4
-Die nach diesem Gesetz bewilligungspflichtigen Institutionen finanzieren
-gemeinsam die Ombudsstelle.
+- a. ihre Voraussetzungen nicht mehr erfüllt sind oder nachträglich Tatsachen festgestellt werden, aufgrund derer sie hätte verweigert werden müssen;
+- b. Auflagen nicht eingehalten werden oder angeordnete Massnahmen erfolglos geblieben sind.
 
-4 Planung und Versorgung
-4.1 Allgemeines
-§ 19
-Kantonale Alterspolitik
-1
-Der Regierungsrat beschliesst ein Altersleitbild, in welchem die Grundsätze
-der Alterspolitik festgelegt werden. Dieses wird periodisch überprüft und angepasst.
-§ 20
-Versorgungskonzept
-1
-Die Versorgungsregionen erstellen ein Versorgungskonzept. Die Direktion
-berät und unterstützt sie dabei.
-2
-Das Versorgungskonzept bezweckt die Sicherstellung eines bedarfsgerechten ambulanten, intermediären und stationären Betreuungs- und Pflegeangebots. Es umfasst insbesondere auch Angebote für betreutes Wohnen, Palliative Care und an Demenz erkrankte Personen.
-3
-Das Versorgungskonzept berücksichtigt die Angebote in den angrenzenden
-Gebieten.
-* Änderungstabellen am Schluss des Erlasses
+<sup>3</sup> Der Entzug der Betriebsbewilligung gemäss Abs. 2 Bst. b. wird vorgängig unter Ansetzung einer angemessenen Frist zur Behebung der festgestellten Mängel angedroht.
 
-GS 2018.005
+<sup>4</sup> Die vorgängige Androhung entfällt, wenn für betreute Personen eine ernsthafte Gefahr besteht oder unmittelbar droht.
 
-7
+###### § 8 Aufsicht
 
-941
+<sup>1</sup> Die Aufsicht über die bewilligungspflichtigen Institutionen obliegt derjenigen Gemeinde oder Versorgungsregion, welche mit der Institution eine Leistungsvereinbarung abgeschlossen hat. Diese beinhaltet insbesondere die Aufsicht gemäss Art. 387 ZGB[^5].
 
-§ 21
-Abschluss von Leistungsvereinbarungen
-1
-Die Versorgungsregionen schliessen mit den Leistungserbringern, deren
-Angebote gemäss Versorgungskonzept erforderlich sind, Leistungsvereinbarungen ab.
-2
-Die Gemeinden können mit weiteren Leistungserbringern ambulanter und intermediärer Angebote Leistungsvereinbarungen abschliessen.
-3
-Mit Zustimmung der übrigen Gemeinden der Versorgungsregion können einzelne Gemeinden auch Leistungsvereinbarungen für stationäre Angebote abschliessen. Das Statut der Versorgungsregion kann ein Quorum für die Zustimmung vorsehen.
-4
-Die Direktion schliesst mit Institutionen, an die der Kanton Beiträge leistet,
-eigene Leistungsvereinbarungen ab.
-5
-Die Leistungsvereinbarungen werden auf maximal 10 Jahre abgeschlossen.
-§ 22
-Inhalt der Leistungsvereinbarungen
-1
-Die Leistungsvereinbarungen regeln insbesondere:
-a.
-Art, Umfang und Abgeltung der Leistungen;
-b.
-die Genehmigung der Tarife, welche den Bezügerinnen und Bezügern
-der Leistungen verrechnet werden;
-c.
-die Qualitätsanforderungen und Qualitätskontrollstellen;
-d.
-die Mitwirkung, die Information und die Aufsicht der Gemeinden und Versorgungsregionen;
-e.
-die Sanktionen bei Nichteinhaltung der Leistungsvereinbarung.
-2
-Die Gemeinden und Versorgungsregionen können in den Leistungsvereinbarungen einen Vorrang ihrer Einwohnerinnen und Einwohner festlegen.
-3
-Bei stationären Pflegeeinrichtungen wird in der Leistungsvereinbarung festgelegt, ab welchem Pflegebedarf die Aufnahme in der Regel möglich ist.
-4.2 Ambulante und intermediäre Angebote
-§ 23
-Ambulante und intermediäre Angebote
-1
-Die Versorgungsregion stellt sicher, dass ihre Einwohnerinnen und
-Einwohner mit Bedarf an ambulanter oder intermediärer Pflege oder Betreuung
-Zugang zu einem geeigneten Angebot erhalten.
-2
-Das Angebot umfasst mindestens die Pflegeleistungen, welche durch die
-Sozialversicherungen als Pflichtleistungen vergütet werden, die erforderlichen
-Hauswirtschaftsleistungen, die Betreuungsangebote, die Mahlzeitendienste sowie die Tages- und Nachtangebote.
+<sup>2</sup> Ausgenommen sind jene Aufsichtsbereiche, die vom Kanton wahrgenommen werden. Dies betrifft insbesondere die gesundheitspolizeiliche Aufsicht, die Aufsicht über den Heilmittelbereich und die Lebensmittelkontrolle.
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>3</sup> Dem Kanton obliegt zudem die Aufsicht über diejenigen bewilligungspflichtigen Institutionen, welche keine Leistungsvereinbarung mit einer Gemeinde oder Versorgungsregion abgeschlossen haben.
 
-GS 2018.005
+###### § 9 Inspektionen
 
-8
+<sup>1</sup> Die kantonalen und kommunalen Behörden können angemeldete und unangemeldete Inspektionen bei den bewilligungspflichtigen Institutionen durchführen.
 
-941
+###### § 10 Sofortige Vollstreckbarkeit von Verfügungen
 
-§ 24
-Finanzierung von ambulanten Pflegeleistungen
-1
-Die Finanzierung von ambulanten Pflegeleistungen richtet sich nach dem Einführungsgesetz zum Bundesgesetz über die Krankenversicherung 6).
-2
-Die Gemeinden und Versorgungsregionen können darüber hinaus den Leistungserbringern, mit welchen sie eine Leistungsvereinbarung abgeschlossen
-haben oder welche im Einzelfall beigezogen wurden, besondere Leistungen,
-welche diese im Dienst der Allgemeinheit erbringen, zusätzlich abgelten.
-§ 25
-Finanzierung von Tages- und Nachtangeboten
-1
-Die Gemeinden und Versorgungsregionen regeln in den Leistungsvereinbarungen mit den Leistungserbringern die Finanzierung der Tages- und Nachtangebote.
-§ 26
+<sup>1</sup> Verfügungen, welche die Abwendung einer unmittelbaren Gefahr für die Gesundheit betreffen, sind sofort vollstreckbar.
 
-Finanzierung von überregionalen ambulanten und intermediären Spezialangeboten
-1
-Der Kanton beteiligt sich mit Beiträgen an den Kosten von überregionalen
-ambulanten und intermediären Spezialangeboten, sofern das Angebot für die
-Versorgung notwendig ist.
-2
-Die Direktion schliesst Leistungsvereinbarungen mit entsprechenden Leistungserbringern ab und berücksichtigt dabei insbesondere Angebote für Kinder
-sowie für Onkologiepatientinnen und -patienten.
-§ 27
-Finanzierung von anderen ambulanten Leistungen
-1
-Die Gemeinden und Versorgungsregionen regeln in den Leistungsvereinbarungen mit den Leistungserbringern die Finanzierung von anderen ambulanten
-Leistungen wie Betreuungs- und Hauswirtschaftsleistungen.
-§ 28
-Betreuung und Pflege durch Bezugspersonen
-1
-Die Gemeinden können Beiträge zur Anerkennung und Förderung von
-Betreuung und Pflege durch Bezugspersonen ausrichten.
-2
-Die Gemeinden legen die Voraussetzungen für die Ausrichtung der Beiträge
-in einem Reglement fest.
-3
-Der Kanton richtet Beiträge an die Durchführung von Kursen in der Grundpflege für Bezugspersonen aus.
+<sup>2</sup> Der Beschwerde gegen solche Verfügungen kommt keine aufschiebende Wirkung zu.
 
-6) GS 32.474, SGS 362
+###### § 11 Qualitätssicherung
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>1</sup> Die Gemeinden setzen je 1 aus Vertretungen der Gemeinden, der Leistungserbringer und der Direktion bestehende Qualitätskommission für den ambulanten und den stationären Bereich ein. Die beteiligten Gemeinwesen und Verbände tragen die Kosten für ihre Vertretungen selber.
 
-GS 2018.005
+<sup>2</sup> Der Regierungsrat legt auf Antrag der Qualitätskommissionen das Qualitätsverfahren, die Grundanforderungen an die Qualität sowie die Qualitätskontrollstelle für die Leistungserbringer fest.
 
-941
+<sup>3</sup> Die Qualitätskontrollstellen müssen über eine Zertifizierung verfügen.
 
-9
-4.3 Betreutes Wohnen
+<sup>4</sup> Die Gemeinden und Versorgungsregionen können in der Leistungsvereinbarung über die Grundanforderungen hinausgehende Qualitätsanforderungen festlegen.
 
-§ 29
-Betreutes Wohnen
-1
-Als betreutes Wohnen gelten Angebote, welche mindestens folgende Voraussetzungen erfüllen:
-a.
-Eine Ansprechperson steht zur Verfügung, welche Betreuungs- und ambulante Pflegeleistungen sowie hauswirtschaftliche Dienste anbieten oder
-vermitteln kann;
-b.
-die Wohnungen sind in der Regel hindernisfrei;
-c.
-es besteht ein 24-Stunden-Notrufsystem.
-§ 30
-Angebot für betreutes Wohnen
-1
-Die Versorgungsregionen fördern Angebote für betreutes Wohnen.
-§ 31
+<sup>5</sup> Leistungserbringer, welche keine Leistungsvereinbarung abgeschlossen haben, sind verpflichtet, gegenüber der Direktion ein anerkanntes Qualitätssicherungssystem nachzuweisen.
 
-Finanzierung der Angebote für betreutes Wohnen und der integrierten Versorgung
-1
-Die Gemeinden und Versorgungsregionen regeln in den Leistungsvereinbarungen mit den Leistungserbringern die Finanzierung von Angeboten für
-betreutes Wohnen.
-2
-Der Kanton fördert innovative Projekte zum betreuten Wohnen und zum Aufbau einer integrierten Versorgung.
-3
-Er richtet Beiträge an solche Projekte im Sinne einer befristeten Anschubfinanzierung aus.
-4
-Die Direktion entscheidet über entsprechende Gesuche. Sie kann zur Beurteilung der Gesuche eine Fachkommission beiziehen.
-5
-Der Regierungsrat regelt die Einzelheiten.
-§ 32
-Zuständigkeit
-1
-Der Aufenthalt in Angeboten für betreutes Wohnen ändert die Zuständigkeit
-für die Ausrichtungen von Beiträgen an Pflegeleistungen, Zusatzbeiträgen gemäss Ergänzungsleistungsgesetz zur AHV und IV 7) sowie von Gemeindebeiträgen nach § 40 nicht.
-2
-Diese Regelung gilt während 5 Jahren ab Niederlassung in der Gemeinde, in
-welcher sich das Angebot für betreutes Wohnen befindet. Nach Ablauf dieser
-Frist ist die Niederlassungsgemeinde zuständig.
+<sup>6</sup> Die Leistungserbringer stellen das Ergebnis der Qualitätskontrollen der Direktion sowie den Gemeinden und Versorgungsregionen, mit welchen sie eine Leistungsvereinbarung abgeschlossen haben, zur Verfügung.
 
-7) GS 25.130, SGS 833
+<sup>7</sup> Die Kosten der Qualitätskontrollen werden von den Leistungserbringern getragen.
 
-* Änderungstabellen am Schluss des Erlasses
+###### § 12 Ausbildungsverpflichtung
+
+<sup>1</sup> Ambulante und stationäre Leistungserbringer sind verpflichtet, entsprechend den betrieblichen Möglichkeiten und Gegebenheiten Aus- und Weiterbildungsplätze für Pflegeberufe anzubieten.
+
+<sup>2</sup> Die Leistungserbringer können verpflichtet werden, an einem Programm teilzunehmen, in welchem die Zahl der Ausbildungsplätze für jeden Betrieb verbindlich festgelegt wird.
+
+<sup>3</sup> Der Regierungsrat kann vorsehen, dass eine Kompensationszahlung geleistet werden muss, wenn die vorgegebene Zahl der Ausbildungsplätze nicht erreicht wird.
+
+<sup>4</sup> Die Einnahmen aus den Kompensationszahlungen werden zweckgebunden für die Nachwuchsförderung der Pflegeberufe verwendet oder an die Betriebe ausbezahlt, welche mehr als die vorgegebene Zahl der Ausbildungsplätze schaffen.
+
+###### § 13 Datenlieferung
+
+<sup>1</sup> Die Leistungserbringer sind verpflichtet, dem Kanton, den Versorgungsregionen und den Gemeinden die zu deren Aufgabenerfüllung zwingend erforderlichen Daten zur Verfügung zu stellen.
+
+<sup>2</sup> Der Regierungsrat regelt die Einzelheiten. Er bestimmt insbesondere den Inhalt der Erhebungen, die Termine für die Einreichung der Daten sowie Sanktionen bei Nichteinhaltung.
+
+###### § 14 Monitoring
+
+<sup>1</sup> Die Direktion führt ein Monitoring betreffend die Kosten- und Leistungsdaten durch.
+
+<sup>2</sup> Das Monitoring stützt sich ab auf:
+
+- a. statistische Daten des Kantons;
+- b. Erhebungen zu den Kosten und Leistungen der Leistungserbringer.
+
+<sup>3</sup> Die Direktion erstellt periodisch einen Bericht über die Ergebnisse des Monitorings.
+
+<sup>4</sup> Die Direktion stellt den Gemeinden und den Versorgungsregionen die erforderlichen Kennzahlen derjenigen Institutionen, welche auf ihrem Gebiet über eine Betriebsbewilligung nach diesem Gesetz verfügen, sowie Vergleichswerte über den ganzen Kanton zur Verfügung.
+
+<sup>5</sup> Der Regierungsrat kann die Erfassungsmethodik sowie Vorschriften zur Rechnungslegung und Leistungserfassung erlassen.
+
+# 3 Information und Beratung
+
+###### § 15 Informations- und Beratungsstelle
+
+<sup>1</sup> Die Gemeinden betreiben innerhalb der Versorgungsregion eine Informations- und Beratungsstelle zu Fragen der Betreuung und Pflege im Alter oder beauftragen eine Institution mit der Führung einer solchen Stelle.
+
+<sup>2</sup> Die Informations- und Beratungsstelle umfasst mindestens folgende Angebote:
+
+- a. Information der Einwohnerinnen und Einwohner;
+- b. Beratung und Bedarfsabklärung durch eine Pflegefachperson, insbesondere vor einem Ersteintritt in eine stationäre Pflegeeinrichtung;
+- c. Vermittlung von geeigneten Angeboten.
+
+<sup>3</sup> Die Gemeinden können die Informations- und Beratungsstelle mit weiteren Aufgaben betrauen, insbesondere aus dem Bereich Gesundheitsförderung und Prävention im Alter.
+
+<sup>4</sup> Die Informations- und Beratungsstelle ist organisatorisch unabhängig von den Leistungserbringern zu führen.
+
+###### § 16 Überregionale Beratungsangebote
+
+<sup>1</sup> Der Kanton kann überregionale, spezialisierte Beratungsangebote zu Fragen der Betreuung und Pflege im Alter fördern.
+
+<sup>2</sup> Er kann zu diesem Zweck Leistungsvereinbarungen abschliessen.
+
+###### § 17 Informationsplattform
+
+<sup>1</sup> Die Direktion betreibt eine Informationsplattform für Fragen im Zusammenhang mit Betreuung und Pflege im Alter.
+
+<sup>2</sup> Die Gemeinden und die bewilligungspflichtigen Institutionen sind verpflichtet, Informationen zur Verfügung zu stellen.
+
+<sup>3</sup> Der Regierungsrat regelt die Einzelheiten.
+
+###### § 18 Ombudsstelle
+
+<sup>1</sup> Die Gemeinden stellen den Betrieb einer zentralen Ombudsstelle für Altersfragen und Spitex sicher.
+
+<sup>2</sup> Sie können die Aufgabe mit Leistungsvereinbarung einer privaten Person oder einer Institution übertragen.
+
+<sup>3</sup> Die Beratung durch die Ombudsstelle ist kostenlos.
+
+<sup>4</sup> Die nach diesem Gesetz bewilligungspflichtigen Institutionen finanzieren gemeinsam die Ombudsstelle.
+
+# 4 Planung und Versorgung
+
+## 4.1 Allgemeines
+
+###### § 19 Kantonale Alterspolitik
+
+<sup>1</sup> Der Regierungsrat beschliesst ein Altersleitbild, in welchem die Grundsätze der Alterspolitik festgelegt werden. Dieses wird periodisch überprüft und angepasst.
+
+###### § 20 Versorgungskonzept
+
+<sup>1</sup> Die Versorgungsregionen erstellen ein Versorgungskonzept. Die Direktion berät und unterstützt sie dabei.
+
+<sup>2</sup> Das Versorgungskonzept bezweckt die Sicherstellung eines bedarfsgerechten ambulanten, intermediären und stationären Betreuungs- und Pflegeangebots. Es umfasst insbesondere auch Angebote für betreutes Wohnen, Palliative Care und an Demenz erkrankte Personen.
+
+<sup>3</sup> Das Versorgungskonzept berücksichtigt die Angebote in den angrenzenden Gebieten.
+
+###### § 21 Abschluss von Leistungsvereinbarungen
+
+<sup>1</sup> Die Versorgungsregionen schliessen mit den Leistungserbringern, deren Angebote gemäss Versorgungskonzept erforderlich sind, Leistungsvereinbarungen ab.
+
+<sup>2</sup> Die Gemeinden können mit weiteren Leistungserbringern ambulanter und intermediärer Angebote Leistungsvereinbarungen abschliessen.
+
+<sup>3</sup> Mit Zustimmung der übrigen Gemeinden der Versorgungsregion können einzelne Gemeinden auch Leistungsvereinbarungen für stationäre Angebote abschliessen. Das Statut der Versorgungsregion kann ein Quorum für die Zustimmung vorsehen.
+
+<sup>4</sup> Die Direktion schliesst mit Institutionen, an die der Kanton Beiträge leistet, eigene Leistungsvereinbarungen ab.
+
+<sup>5</sup> Die Leistungsvereinbarungen werden auf maximal 10 Jahre abgeschlossen.
+
+###### § 22 Inhalt der Leistungsvereinbarungen
+
+<sup>1</sup> Die Leistungsvereinbarungen regeln insbesondere:
+
+- a. Art, Umfang und Abgeltung der Leistungen;
+- b. die Genehmigung der Tarife, welche den Bezügerinnen und Bezügern der Leistungen verrechnet werden;
+- b<sup>bis</sup>. \* allfällige Taxzuschläge für besondere Angebote wie Demenzbetreuung oder Palliative Care;
+- c. die Qualitätsanforderungen und Qualitätskontrollstellen;
+- d. die Mitwirkung, die Information und die Aufsicht der Gemeinden und Versorgungsregionen;
+- e. die Sanktionen bei Nichteinhaltung der Leistungsvereinbarung.
+
+<sup>2</sup> Die Gemeinden und Versorgungsregionen können in den Leistungsvereinbarungen einen Vorrang ihrer Einwohnerinnen und Einwohner festlegen.
+
+<sup>3</sup> Bei stationären Pflegeeinrichtungen wird in der Leistungsvereinbarung festgelegt, ab welchem Pflegebedarf die Aufnahme in der Regel möglich ist.
+
+## 4.2 Ambulante und intermediäre Angebote
+
+###### § 23 Ambulante und intermediäre Angebote
+
+<sup>1</sup> Die Versorgungsregion stellt sicher, dass ihre Einwohnerinnen und Einwohner mit Bedarf an ambulanter oder intermediärer Pflege oder Betreuung Zugang zu einem geeigneten Angebot erhalten.
+
+<sup>2</sup> Das Angebot umfasst mindestens die Pflegeleistungen, welche durch die Sozialversicherungen als Pflichtleistungen vergütet werden, die erforderlichen Hauswirtschaftsleistungen, die Betreuungsangebote, die Mahlzeitendienste sowie die Tages- und Nachtangebote.
+
+###### § 24 Finanzierung von ambulanten Pflegeleistungen
+
+<sup>1</sup> Die Finanzierung von ambulanten Pflegeleistungen richtet sich nach dem Einführungsgesetz zum Bundesgesetz über die Krankenversicherung[^6].
+
+<sup>2</sup> Die Gemeinden und Versorgungsregionen können darüber hinaus den Leistungserbringern, mit welchen sie eine Leistungsvereinbarung abgeschlossen haben oder welche im Einzelfall beigezogen wurden, besondere Leistungen, welche diese im Dienst der Allgemeinheit erbringen, zusätzlich abgelten.
+
+###### § 25 Finanzierung von Tages- und Nachtangeboten
+
+<sup>1</sup> Die Gemeinden und Versorgungsregionen regeln in den Leistungsvereinbarungen mit den Leistungserbringern die Finanzierung der Tages- und Nachtangebote.
+
+###### § 26 Finanzierung von überregionalen ambulanten und intermediären Spezialangeboten
+
+<sup>1</sup> Der Kanton beteiligt sich mit Beiträgen an den Kosten von überregionalen ambulanten und intermediären Spezialangeboten, sofern das Angebot für die Versorgung notwendig ist.
+
+<sup>2</sup> Die Direktion schliesst Leistungsvereinbarungen mit entsprechenden Leistungserbringern ab und berücksichtigt dabei insbesondere Angebote für Kinder sowie für Onkologiepatientinnen und -patienten.
+
+###### § 27 Finanzierung von anderen ambulanten Leistungen
+
+<sup>1</sup> Die Gemeinden und Versorgungsregionen regeln in den Leistungsvereinbarungen mit den Leistungserbringern die Finanzierung von anderen ambulanten Leistungen wie Betreuungs- und Hauswirtschaftsleistungen.
+
+###### § 28 Betreuung und Pflege durch Bezugspersonen
+
+<sup>1</sup> Die Gemeinden können Beiträge zur Anerkennung und Förderung von Betreuung und Pflege durch Bezugspersonen ausrichten.
+
+<sup>2</sup> Die Gemeinden legen die Voraussetzungen für die Ausrichtung der Beiträge in einem Reglement fest.
+
+<sup>3</sup> Der Kanton richtet Beiträge an die Durchführung von Kursen in der Grundpflege für Bezugspersonen aus.
+
+## 4.3 Betreutes Wohnen
+
+###### § 29 Betreutes Wohnen
+
+<sup>1</sup> Als betreutes Wohnen gelten Angebote, welche mindestens folgende Voraussetzungen erfüllen:
+
+- a. Eine Ansprechperson steht zur Verfügung, welche Betreuungs- und ambulante Pflegeleistungen sowie hauswirtschaftliche Dienste anbieten oder vermitteln kann;
+- b. die Wohnungen sind in der Regel hindernisfrei;
+- c. es besteht ein 24-Stunden-Notrufsystem.
+
+###### § 30 Angebot für betreutes Wohnen
+
+<sup>1</sup> Die Versorgungsregionen fördern Angebote für betreutes Wohnen.
+
+###### § 31 Finanzierung der Angebote für betreutes Wohnen und der integrierten Versorgung
+
+<sup>1</sup> Die Gemeinden und Versorgungsregionen regeln in den Leistungsvereinbarungen mit den Leistungserbringern die Finanzierung von Angeboten für betreutes Wohnen.
+
+<sup>2</sup> Der Kanton fördert innovative Projekte zum betreuten Wohnen und zum Aufbau einer integrierten Versorgung.
+
+<sup>3</sup> Er richtet Beiträge an solche Projekte im Sinne einer befristeten Anschubfinanzierung aus.
+
+<sup>4</sup> Die Direktion entscheidet über entsprechende Gesuche. Sie kann zur Beurteilung der Gesuche eine Fachkommission beiziehen.
+
+<sup>5</sup> Der Regierungsrat regelt die Einzelheiten.
+
+###### § 32 Zuständigkeit
+
+<sup>1</sup> Der Aufenthalt in Angeboten für betreutes Wohnen ändert die Zuständigkeit für die Ausrichtungen von Beiträgen an Pflegeleistungen, Zusatzbeiträgen gemäss Ergänzungsleistungsgesetz zur AHV und IV[^7] sowie von Gemeindebeiträgen nach § 40 nicht.
+
+<sup>2</sup> Diese Regelung gilt während 5 Jahren ab Wohnsitznahme in der Gemeinde, in welcher sich das Angebot für betreutes Wohnen befindet. Nach Ablauf dieser Frist ist die Wohngemeinde zuständig. \*
+
+## 4.4 Stationäre Angebote
+
+###### § 33 Bedarfsplanung
+
+<sup>1</sup> Die Direktion legt in Absprache mit den Versorgungsregionen den Bedarf an stationären Pflegeplätzen pro Versorgungsregion mit einer Unter- und einer Obergrenze fest. Sie hört dazu die Leistungserbringer an.
+
+<sup>2</sup> Die Direktion plant überregionale Spezialangebote.
+
+###### § 34 Pflegeheimliste
+
+<sup>1</sup> Der Regierungsrat erlässt die Pflegeheimliste gemäss den Vorgaben der Krankenversicherungsgesetzgebung.
+
+<sup>2</sup> Die Aufnahme auf die Pflegeheimliste ist abhängig von:
+
+- a. einer Betriebsbewilligung der Direktion;
+- b. einer Leistungsvereinbarung mit einer Versorgungsregion, einer Gemeinde mit Zustimmung der Versorgungsregion oder der Direktion, welche der Bedarfsplanung entspricht.
+
+<sup>3</sup> Heime, welche über eine Anerkennung nach dem Behindertenhilfegesetz[^8] verfügen, können auf Antrag der für die Behindertenhilfe zuständigen Direktion auf die Pflegeheimliste aufgenommen werden.
+
+###### § 35 Vergabe der Heimplätze
+
+<sup>1</sup> Die stationären Pflegeeinrichtungen müssen freie Plätze der Versorgungsregion bekannt geben.
+
+<sup>2</sup> Für die bedarfsgerechte Vergabe der freien Plätze an pflegebedürftige Personen sind die Versorgungsregionen zuständig. Dabei sind die Bedürfnisse der pflegebedürftigen Personen zu berücksichtigen.
+
+<sup>3</sup> Die stationären Pflegeeinrichtungen sind im Rahmen ihrer Leistungsvereinbarung und ihrer Kapazität verpflichtet, die Aufnahme von pflegebedürftigen Personen zu gewährleisten.
+
+<sup>4</sup> Die pflegebedürftigen Personen haben die freie Wahl unter den stationären Pflegeeinrichtungen im Rahmen ihrer finanziellen Möglichkeiten.
+
+###### § 36 Überprüfung des Pflegebedarfs
+
+<sup>1</sup> Die Direktion kann Pflegeeinstufungen von Bewohnerinnen und Bewohnern der stationären Pflegeeinrichtungen auf eigene Kosten durch eigene Pflegefachkräfte oder durch eine beauftragte Fachstelle überprüfen lassen.
+
+###### § 37 Finanzierung von stationären Pflegeleistungen
+
+<sup>1</sup> Die Finanzierung von stationären Pflegeleistungen richtet sich nach dem Einführungsgesetz zum Bundesgesetz über die Krankenversicherung[^9].
+
+###### § 38 Finanzierung von überregionalen stationären Spezialangeboten
+
+<sup>1</sup> Der Kanton kann sich bei überregionalen stationären Spezialangeboten an den Kosten beteiligen, sofern der Aufwand für Pflege oder Betreuung ausserordentlich hoch ist.
+
+###### § 39 Taxen
+
+<sup>1</sup> Die stationären Pflegeeinrichtungen erheben bei den Bewohnerinnen und Bewohnern separate Taxen für Pflege, Betreuung und Unterbringung.
+
+<sup>2</sup> Eine stationäre Pflegeeinrichtung darf für die gleiche Leistung keine unterschiedlichen Taxen für Selbstzahlende und Bezügerinnen und Bezüger von Ergänzungsleistungen erheben.
+
+###### § 40 Gemeindebeiträge
+
+<sup>1</sup> Die Gemeinde richtet Bewohnerinnen und Bewohnern, deren Einkommen und Barvermögen unter Berücksichtigung allfälliger Ergänzungsleistungen sowie allfälliger Zusatzbeiträge gemäss Ergänzungsleistungsgesetz zur AHV und IV[^10] nicht ausreicht, rückzahlbare Beiträge zur Deckung der Heimkosten aus.
+
+<sup>2</sup> Zuständig ist die Gemeinde, in welcher die Bewohnerin oder der Bewohner vor dem Heimeintritt ihren oder seinen Wohnsitz gehabt hat. Vorbehalten bleibt § 32. \*
+
+<sup>3</sup> Gemeindebeiträge sind gegenüber Ergänzungsleistungen und Zusatzbeiträgen subsidiär.
+
+###### § 41 Rückforderung von Gemeindebeiträgen
+
+<sup>1</sup> Die Gemeinde kann die an die Deckung der Heimkosten ausgerichteten Beiträge gemäss § 40 samt Zinsen bei der Bewohnerin oder beim Bewohner zurückfordern.
+
+<sup>2</sup> Beiträge, die die Gemeinde wegen eines Einkünfte- oder Vermögenswerteverzichts ausgerichtet hat, kann sie samt Zinsen bei den Begünstigten zurückfordern.
+
+<sup>3</sup> Werden Beiträge weder von der Bewohnerin oder dem Bewohner noch von den Begünstigten zurückerstattet, so hat die Gemeinde eine Forderung gegenüber dem Nachlass der Bewohnerin oder des Bewohners.
+
+<sup>4</sup> Die Höhe des Zinses entspricht dem hypothekarischen Referenzzinssatz des Bundesamts für Wohnungswesen (BWG).
+
+###### § 42 Sicherstellung
+
+<sup>1</sup> Die stationären Pflegeeinrichtungen sind berechtigt, von den Bewohnerinnen und Bewohnern beim Eintritt eine Sicherstellung für allfällige Forderungen in der Höhe von maximal 2 Monatsbetreffnissen der selbst zu tragenden Kosten zu verlangen.
+
+<sup>2</sup> Kann eine Bewohnerin oder ein Bewohner die Sicherstellung nachweislich nicht aus eigenen Mitteln bezahlen, kann die Pflegeeinrichtung bei der Gemeinde eine subsidiäre Kostengutsprache beantragen.
+
+<sup>3</sup> Die Gemeinde übernimmt eine Forderung der Pflegeeinrichtung maximal in der Höhe der Kostengutsprache, wenn diese von der Bewohnerin oder vom Bewohner oder im Todesfall von den Erben nicht einbringlich ist. Die Pflegeeinrichtung hat den entsprechenden Nachweis zu erbringen.
+
+<sup>4</sup> Der Regierungsrat regelt die Einzelheiten.
+
+# 5 Schlussbestimmungen
+
+###### § 43 Strafbestimmungen
+
+<sup>1</sup> Mit Busse wird bestraft, wer:
+
+- a. eine nach diesem Gesetz bewilligungspflichtige Tätigkeit ausübt, ohne im Besitz der entsprechenden Bewilligung zu sein;
+- b. diesem Gesetz oder den auf ihm beruhenden Erlassen in anderer Weise zuwiderhandelt.
+
+<sup>2</sup> Mit Busse bis CHF 100'000 wird bestraft, wer einen Tatbestand nach Absatz 1 erfüllt und dabei gewerbsmässig handelt oder die Gesundheit von Menschen gefährdet.
+
+###### § 44 Gebühren
+
+<sup>1</sup> Für die Erteilung von Bewilligungen, die Durchführung von Kontrollen, Prüfungen und Inspektionen sowie für weitere Amtshandlungen aufgrund dieses Gesetzes werden kostendeckende Gebühren erhoben.
+
+<sup>2</sup> Der Regierungsrat erlässt eine Gebührenverordnung.
+
+###### § 45 Bildung von Versorgungsregionen
+
+<sup>1</sup> Die Gemeinden schliessen sich innert 3 Jahren ab Inkrafttreten dieses Gesetzes zu Versorgungsregionen gemäss § 4 zusammen.
+
+<sup>2</sup> Bis zur Bildung der Versorgungsregionen erfüllen die einzelnen Gemeinden die Aufgaben der Versorgungsregion sinngemäss.
+
+###### § 46 Abschluss von Leistungsvereinbarungen
+
+<sup>1</sup> Innerhalb von 4 Jahren ab Inkrafttreten dieses Gesetzes müssen die Leistungsvereinbarungen gemäss den Anforderungen dieses Gesetzes mit den Leistungserbringern neu abgeschlossen werden.
+
+<sup>2</sup> Bestehende Leistungsvereinbarungen werden spätestens auf diesen Zeitpunkt hin unwirksam.
+
+<sup>3</sup> Leistungsvereinbarungen, welche die Gemeinden aufgrund ihrer Zuständigkeit gemäss § 45 Absatz 2 abschliessen, dürfen auf maximal 3 Jahre abgeschlossen werden.
+
+###### § 47 Investitionsbeiträge
+
+<sup>1</sup> Investitionsbeiträge nach §§ 17 bis 21 des Gesetzes vom 20. Oktober 2005[^11] über die Betreuung und Pflege im Alter werden ausgerichtet, wenn bis zum Inkrafttreten dieses Gesetzes ein vollständiges Beitragsgesuch inklusive Baubewilligung eingereicht worden ist.
+
+<sup>2</sup> Der Regierungsrat regelt die Einzelheiten.
+
+###### § 48 Rückerstattungspflicht
+
+<sup>1</sup> Die Rückerstattungspflicht von Investitionsbeiträgen gemäss § 22 des Gesetzes vom 20. Oktober 2005[^12] über die Betreuung und Pflege im Alter besteht weiterhin.
+
+###### § 49 Verzinsung der Investitionsbeiträge
+
+<sup>1</sup> Die Verzinsung der Investitionsbeiträge gemäss § 23 des Gesetzes vom 20. Oktober 2005[^13] über die Betreuung und Pflege im Alter muss bis zum Ablauf von 25 Jahren seit der Schlusszahlung bei einem Aufenthalt in einem Alters- und Pflegeheim oder von 10 Jahren seit der Schlusszahlung bei einem Aufenthalt in einer Pflegewohnung weiterhin geleistet werden.
 
 GS 2018.005
 
-10
+# Anhänge
 
-941
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/16233)
 
-4.4 Stationäre Angebote
-§ 33
-Bedarfsplanung
-1
-Die Direktion legt in Absprache mit den Versorgungsregionen den Bedarf an
-stationären Pflegeplätzen pro Versorgungsregion mit einer Unter- und einer
-Obergrenze fest. Sie hört dazu die Leistungserbringer an.
-2
-Die Direktion plant überregionale Spezialangebote.
-§ 34
-Pflegeheimliste
-1
-Der Regierungsrat erlässt die Pflegeheimliste gemäss den Vorgaben der
-Krankenversicherungsgesetzgebung.
-2
-Die Aufnahme auf die Pflegeheimliste ist abhängig von:
-a.
-einer Betriebsbewilligung der Direktion;
-b.
-einer Leistungsvereinbarung mit einer Versorgungsregion, einer Gemeinde mit Zustimmung der Versorgungsregion oder der Direktion, welche der
-Bedarfsplanung entspricht.
-3
-Heime, welche über eine Anerkennung nach dem Behindertenhilfegesetz 8)
-verfügen, können auf Antrag der für die Behindertenhilfe zuständigen Direktion
-auf die Pflegeheimliste aufgenommen werden.
-§ 35
-Vergabe der Heimplätze
-1
-Die stationären Pflegeeinrichtungen müssen freie Plätze der Versorgungsregion bekannt geben.
-2
-Für die bedarfsgerechte Vergabe der freien Plätze an pflegebedürftige Personen sind die Versorgungsregionen zuständig. Dabei sind die Bedürfnisse der
-pflegebedürftigen Personen zu berücksichtigen.
-3
-Die stationären Pflegeeinrichtungen sind im Rahmen ihrer Leistungsvereinbarung und ihrer Kapazität verpflichtet, die Aufnahme von pflegebedürftigen Personen zu gewährleisten.
-4
-Die pflegebedürftigen Personen haben die freie Wahl unter den stationären
-Pflegeeinrichtungen im Rahmen ihrer finanziellen Möglichkeiten.
-§ 36
-Überprüfung des Pflegebedarfs
-1
-Die Direktion kann Pflegeeinstufungen von Bewohnerinnen und Bewohnern
-der stationären Pflegeeinrichtungen auf eigene Kosten durch eigene Pflegefachkräfte oder durch eine beauftragte Fachstelle überprüfen lassen.
+# Änderungstabelle - Nach Beschlussdatum
 
-8) GS 2016.071, SGS 853
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 16.11.2017 | 01.01.2018 | Erlass | Erstfassung | GS 2018.005 |
+| 16.03.2023 | 01.04.2023 | § 22 Abs. 1, Bst. b<sup>bis</sup>. | eingefügt | GS 2023.036 |
+| 16.03.2023 | 01.04.2023 | § 32 Abs. 2 | geändert | GS 2023.036 |
+| 16.03.2023 | 01.04.2023 | § 40 Abs. 2 | geändert | GS 2023.036 |
+| 16.03.2023 | 01.04.2023 | Anhang 1 | Inhalt geändert | GS 2023.036 |
 
-* Änderungstabellen am Schluss des Erlasses
+# Änderungstabelle - Nach Paragraf
 
-GS 2018.005
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 16.11.2017 | 01.01.2018 | Erstfassung | GS 2018.005 |
+| § 22 Abs. 1, Bst. b<sup>bis</sup>. | 16.03.2023 | 01.04.2023 | eingefügt | GS 2023.036 |
+| § 32 Abs. 2 | 16.03.2023 | 01.04.2023 | geändert | GS 2023.036 |
+| § 40 Abs. 2 | 16.03.2023 | 01.04.2023 | geändert | GS 2023.036 |
+| Anhang 1 | 16.03.2023 | 01.04.2023 | Inhalt geändert | GS 2023.036 |
 
-11
-
-941
-
-§ 37
-Finanzierung von stationären Pflegeleistungen
-1
-Die Finanzierung von stationären Pflegeleistungen richtet sich nach dem Einführungsgesetz zum Bundesgesetz über die Krankenversicherung 9).
-§ 38
-Finanzierung von überregionalen stationären Spezialangeboten
-1
-Der Kanton kann sich bei überregionalen stationären Spezialangeboten an
-den Kosten beteiligen, sofern der Aufwand für Pflege oder Betreuung ausserordentlich hoch ist.
-§ 39
-Taxen
-1
-Die stationären Pflegeeinrichtungen erheben bei den Bewohnerinnen und Bewohnern separate Taxen für Pflege, Betreuung und Unterbringung.
-2
-Eine stationäre Pflegeeinrichtung darf für die gleiche Leistung keine unterschiedlichen Taxen für Selbstzahlende und Bezügerinnen und Bezüger von Ergänzungsleistungen erheben.
-§ 40
-Gemeindebeiträge
-1
-Die Gemeinde richtet Bewohnerinnen und Bewohnern, deren Einkommen
-und Barvermögen unter Berücksichtigung allfälliger Ergänzungsleistungen sowie allfälliger Zusatzbeiträge gemäss Ergänzungsleistungsgesetz zur AHV und
-IV10) nicht ausreicht, rückzahlbare Beiträge zur Deckung der Heimkosten aus.
-2
-Zuständig ist die Gemeinde, in welcher die Bewohnerin oder der Bewohner
-vor dem Heimeintritt sowie gegebenenfalls vor Eintritt in ein Angebot für
-betreutes Wohnen Niederlassung gehabt hat.
-3
-Gemeindebeiträge sind gegenüber Ergänzungsleistungen und Zusatzbeiträgen subsidiär.
-§ 41
-Rückforderung von Gemeindebeiträgen
-1
-Die Gemeinde kann die an die Deckung der Heimkosten ausgerichteten Beiträge gemäss § 40 samt Zinsen bei der Bewohnerin oder beim Bewohner zurückfordern.
-2
-Beiträge, die die Gemeinde wegen eines Einkünfte- oder Vermögenswerteverzichts ausgerichtet hat, kann sie samt Zinsen bei den Begünstigten zurückfordern.
-3
-Werden Beiträge weder von der Bewohnerin oder dem Bewohner noch von
-den Begünstigten zurückerstattet, so hat die Gemeinde eine Forderung gegenüber dem Nachlass der Bewohnerin oder des Bewohners.
-4
-Die Höhe des Zinses entspricht dem hypothekarischen Referenzzinssatz des
-Bundesamts für Wohnungswesen (BWG).
-9) GS 32.474, SGS 362
-10) GS 25.130, SGS 833
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2018.005
-
-12
-
-941
-
-§ 42
-Sicherstellung
-1
-Die stationären Pflegeeinrichtungen sind berechtigt, von den Bewohnerinnen
-und Bewohnern beim Eintritt eine Sicherstellung für allfällige Forderungen in
-der Höhe von maximal 2 Monatsbetreffnissen der selbst zu tragenden Kosten
-zu verlangen.
-2
-Kann eine Bewohnerin oder ein Bewohner die Sicherstellung nachweislich
-nicht aus eigenen Mitteln bezahlen, kann die Pflegeeinrichtung bei der
-Gemeinde eine subsidiäre Kostengutsprache beantragen.
-3
-Die Gemeinde übernimmt eine Forderung der Pflegeeinrichtung maximal in
-der Höhe der Kostengutsprache, wenn diese von der Bewohnerin oder vom
-Bewohner oder im Todesfall von den Erben nicht einbringlich ist. Die Pflegeeinrichtung hat den entsprechenden Nachweis zu erbringen.
-4
-Der Regierungsrat regelt die Einzelheiten.
-
-5 Schlussbestimmungen
-§ 43
-Strafbestimmungen
-1
-Mit Busse wird bestraft, wer:
-a.
-eine nach diesem Gesetz bewilligungspflichtige Tätigkeit ausübt, ohne im
-Besitz der entsprechenden Bewilligung zu sein;
-b.
-diesem Gesetz oder den auf ihm beruhenden Erlassen in anderer Weise
-zuwiderhandelt.
-2
-Mit Busse bis CHF 100'000 wird bestraft, wer einen Tatbestand nach Absatz 1 erfüllt und dabei gewerbsmässig handelt oder die Gesundheit von Menschen gefährdet.
-§ 44
-Gebühren
-1
-Für die Erteilung von Bewilligungen, die Durchführung von Kontrollen, Prüfungen und Inspektionen sowie für weitere Amtshandlungen aufgrund dieses Gesetzes werden kostendeckende Gebühren erhoben.
-2
-Der Regierungsrat erlässt eine Gebührenverordnung.
-§ 45
-Bildung von Versorgungsregionen
-1
-Die Gemeinden schliessen sich innert 3 Jahren ab Inkrafttreten dieses Gesetzes zu Versorgungsregionen gemäss § 4 zusammen.
-2
-Bis zur Bildung der Versorgungsregionen erfüllen die einzelnen Gemeinden
-die Aufgaben der Versorgungsregion sinngemäss.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2018.005
-
-13
-
-941
-
-§ 46
-Abschluss von Leistungsvereinbarungen
-1
-Innerhalb von 4 Jahren ab Inkrafttreten dieses Gesetzes müssen die Leistungsvereinbarungen gemäss den Anforderungen dieses Gesetzes mit den
-Leistungserbringern neu abgeschlossen werden.
-2
-Bestehende Leistungsvereinbarungen werden spätestens auf diesen Zeitpunkt hin unwirksam.
-3
-Leistungsvereinbarungen, welche die Gemeinden aufgrund ihrer Zuständigkeit gemäss § 45 Absatz 2 abschliessen, dürfen auf maximal 3 Jahre abgeschlossen werden.
-§ 47
-Investitionsbeiträge
-1
-Investitionsbeiträge nach §§ 17 bis 21 des Gesetzes vom 20. Oktober 200511)
-über die Betreuung und Pflege im Alter werden ausgerichtet, wenn bis zum Inkrafttreten dieses Gesetzes ein vollständiges Beitragsgesuch inklusive Baubewilligung eingereicht worden ist.
-2
-Der Regierungsrat regelt die Einzelheiten.
-§ 48
-Rückerstattungspflicht
-1
-Die Rückerstattungspflicht von Investitionsbeiträgen gemäss § 22 des Gesetzes vom 20. Oktober 200512) über die Betreuung und Pflege im Alter besteht
-weiterhin.
-§ 49
-Verzinsung der Investitionsbeiträge
-1
-Die Verzinsung der Investitionsbeiträge gemäss § 23 des Gesetzes vom
-20. Oktober 200513) über die Betreuung und Pflege im Alter muss bis zum Ablauf von 25 Jahren seit der Schlusszahlung bei einem Aufenthalt in einem Alters- und Pflegeheim oder von 10 Jahren seit der Schlusszahlung bei einem
-Aufenthalt in einer Pflegewohnung weiterhin geleistet werden.
-
-11) GS 35.0828
-12) GS 35.0828
-13) GS 35.0828
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2018.005
-
-941
-
-14
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
-16.11.2017
-
-01.01.2018
-
-Erlass
-
-Erstfassung
-
-GS 2018.005
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2018.005
-
-941
-
-15
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
-Erlass
-
-16.11.2017
-
-01.01.2018
-
-Erstfassung
-
-GS 2018.005
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2018.005
-
-Erlasstitel
-
-Altersbetreuung- und Pflegegesetz (APG)
-
-SGS-Nr.
-
-941
-
-GS-Nr.
-
-2018.005
-
-Erlassdatum 16. November 2017 (LRV 2017-139)
-In Kraft seit
-
-1. Januar 2018
-
-> Übersicht Systematische Gesetzessammlung des Kantons BL
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
-woselbst weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an den Landrat und das Landratsprotokoll der 1. Lesung zu finden
-sind. > Mehr
-Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
-Datum
-
-GS-Nr.
-
-In Kraft seit
-
-Bemerkungen
+[^1]: GS 29.276, SGS 100
+[^2]: Vom Landrat mit 4/5-Mehr beschlossen. Referendumsfrist unbenützt abgelaufen am 18. Januar 2018. Mit Verfügung der Landeskanzlei vom 19. Januar 2018 für rechtskräftig erklärt.
+[^3]: GS 24.293, SGS 180
+[^4]: GS 36.0808, SGS 901
+[^5]: SR 210
+[^6]: GS 32.474, SGS 362
+[^7]: GS 25.130, SGS 833
+[^8]: GS 2016.071, SGS 853
+[^9]: GS 32.474, SGS 362
+[^10]: GS 25.130, SGS 833
+[^11]: GS 35.0828
+[^12]: GS 35.0828
+[^13]: GS 35.0828
