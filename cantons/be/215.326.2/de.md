@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BE"
 number: "215.326.2"
-title: "Gesetz betreffend die Handänderungssteuer"
+title: "Handänderungssteuergesetz"
 lang: "de"
-version: "2022-05-01"
-source: "https://www.lexfind.ch/tolv/215425/de"
+version: "2023-04-01"
+source: "https://www.lexfind.ch/tolv/253764/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21875"
 format: "pdf"
 ---
@@ -13,35 +13,30 @@ format: "pdf"
 
 215.326.2
 
-Gesetz
-betreffend die Handänderungssteuer * (HG)
-vom 18.03.1992 (Stand 01.05.2022)
+Handänderungssteuergesetz * (HStG)
+vom 18.03.1992 (Stand 01.04.2023)
 
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
 beschliesst:
 
 1 Allgemeines und gemeinsame Bestimmungen
-Art. 1 *
-Grundsatz
+Art. 1 * Grundsatz
 1
 Beim Erwerb eines Grundstücks ist dem Kanton gemäss den nachfolgenden
 Bestimmungen eine Steuer zu entrichten.
-Art. 2 *
-Steuerpflicht
+Art. 2 * Steuerpflicht
 1
 Steuerpflichtig für die Handänderungssteuer sind die Rechtserwerberin oder
 der Rechtserwerber und im Falle von Artikel 5 Absatz 2 Buchstaben c und d
 die Abtreterin oder der Abtreter der Rechte.
-Art. 3
-Verjährung
+Art. 3 Verjährung
 1
 Die Steuer verjährt zehn Jahre nach Eintritt der Steuerpflicht.
 
 2 Die Handänderungssteuer
 2.1 Begriffsbestimmungen
-Art. 4
-Grundstücke
+Art. 4 Grundstücke
 1
 Grundstücke im Sinne dieses Gesetzes sind
 a
@@ -66,8 +61,7 @@ Miteigentumsanteile an Grundstücken.
 
 2
 
-Art. 5
-Handänderungen
+Art. 5 Handänderungen
 1
 Handänderungen von Grundstücken im Sinne dieses Gesetzes sind
 a
@@ -95,20 +89,15 @@ Im übrigen stellt die Übertragung wirtschaftlicher Verfügungsmacht keine
 Handänderung dar; die Steuerumgehung bleibt vorbehalten.
 
 2.2 Bemessung der Steuer und Ausnahmen von der Steuerpflicht
-Art. 6
-
-Bemessungsgrundlagen
+Art. 6 Bemessungsgrundlagen
 1. Grundsatz
 1
 Die Steuer wird auf Grund der Gegenleistung für den Grundstückerwerb bemessen. Diese besteht aus allen vermögensrechtlichen Leistungen, die die Erwerberin oder der Erwerber der Veräusserin oder dem Veräusserer oder Dritten für das Grundstück zu erbringen hat.
-Art. 6a *
-
-1a. Schlüsselfertige Baute oder Stockwerkeinheit, Verbindung von
+Art. 6a * 1a. Schlüsselfertige Baute oder Stockwerkeinheit, Verbindung von
 Kauf- und Werkvertrag *
 1
 Bei Kaufverträgen über eine schlüsselfertige Baute oder Stockwerkeinheit
-und bei Kaufverträgen, die mit einem Werkvertrag so verbunden sind, dass
-eine schlüsselfertige Baute oder Stockwerkeinheit erworben wird, ist die Steuer
+und bei Kaufverträgen, die mit einem Werkvertrag so verbunden sind, dass eine schlüsselfertige Baute oder Stockwerkeinheit erworben wird, ist die Steuer
 auf dem Gesamtpreis (Landpreis und Werklohn) zu bemessen.
 2
 
@@ -120,8 +109,7 @@ der Veräusserin oder dem Veräusserer oder einer dieser oder diesem nahestehend
 
 215.326.2
 
-Art. 7
-2. Wiederkehrende Leistungen
+Art. 7 2. Wiederkehrende Leistungen
 1
 Sind zeitlich wiederkehrende Leistungen vereinbart, so gilt als Gegenleistung
 die Summe aller während der ersten 20 Vertragsjahre zu erbringenden Leistungen.
@@ -129,29 +117,25 @@ die Summe aller während der ersten 20 Vertragsjahre zu erbringenden Leistungen.
 
 Wurde eine wiederkehrende Leistung bis zum Ableben der berechtigten Person vereinbart, so wird die Jahresleistung mit der Anzahl der Jahre der
 Lebenserwartung gemäss Rententabelle, höchstens aber mit 20, multipliziert.
-Art. 8
-3. Tausch
+Art. 8 3. Tausch
 1
 Beim Tauschvertrag werden alle Leistungen oder Werte zusammengezählt.
 Werden die Tauschgegenstände ohne Angabe eines Betrages als gleichwertig
 bezeichnet, so wird der Tauschgegenstand mit dem höheren amtlichen Wert
 doppelt gerechnet. Er ist zu berichtigen, wenn vorher eingetretene Wertveränderungen noch nicht geschätzt worden sind.
-Art. 9
-4. Realteilung
+Art. 9 4. Realteilung
 1
 Erfolgt die ganze oder teilweise Aufhebung von gemeinschaftlichem Grundeigentum durch Übertragung von Grundstücken der Gemeinschaft auf einzelne
 oder alle beteiligten Mitglieder der Gemeinschaft, wird die Handänderungssteuer nur auf den Ausgleichsleistungen erhoben. Änderungen der Beteiligungsquoten gelten nicht als Ausgleichsleistungen. Artikel 5 Absatz 2 Buchstabe a
 findet in diesem Fall keine Anwendung.
-Art. 10
-Gesamteigentum
+Art. 10 Gesamteigentum
 1
 Gesamteigentum wird zur Berechnung der Steuer wie Miteigentum behandelt.
 2
 
 Ist die Höhe der Anteile nicht bekannt, so wird vermutet, sie seien gleich
 gross.
-Art. 11
-Steuersatz
+Art. 11 Steuersatz
 1
 Die Handänderungssteuer beträgt 1,8 Prozent. *
 2
@@ -163,7 +147,6 @@ Die Handänderungssteuer beträgt 1,8 Prozent. *
 Steuern unter 100 Franken werden nicht erhoben. *
 
 Art. 11a *
-
 Nachträgliche Steuerbefreiung
 1. Gesuch, Stundung
 1
@@ -189,12 +172,13 @@ nimmt das Grundbuchamt den Eintrag im Hauptbuch vor.
 5
 
 Für die gestundete Steuer besteht ein gesetzliches Grundpfandrecht gemäss
-Artikel 22 Absatz 2.
+Artikel 22 Absatz 2, das vom Grundbuchamt zusammen mit dem Erwerbsgeschäft im Hauptbuch eingetragen wird. *
 6
 
 Für das Verfahren gelten die Artikel 17 ff.
 
-Art. 11b * 2. Voraussetzungen
+Art. 11b *
+2. Voraussetzungen
 1
 Die gestundete Steuer gemäss Artikel 11a Absatz 1 wird nicht erhoben, wenn
 das Grundstück der Erwerberin oder dem Erwerber als Hauptwohnsitz dient.
@@ -204,8 +188,7 @@ Ein Hauptwohnsitz ist von der Erwerberin oder vom Erwerber während mindestens z
 Der Hauptwohnsitz muss innert einem Jahr ab Grundstückserwerb in der entsprechenden Baute begründet werden, wenn diese bereits besteht. Muss die
 Baute noch erstellt werden, hat der Bezug innert zwei Jahren ab Grundstückserwerb zu erfolgen. In begründeten Ausnahmefällen können diese Fristen
 durch das Grundbuchamt erstreckt werden.
-Art. 12 *
-Ausnahmen von der Steuerpflicht *
+Art. 12 * Ausnahmen von der Steuerpflicht *
 1
 Keine Handänderungssteuer ist zu entrichten
 a * beim Erwerb durch die Eidgenossenschaft, den Kanton oder durch eine
@@ -255,23 +238,35 @@ Art. 13–15 *
 …
 
 4 Veranlagung
-Art. 16 *
-Veranlagungsbehörde
+Art. 16 * Veranlagungsbehörde
 1
 Die Steuer wird vom Grundbuchamt veranlagt und schriftlich eröffnet.
-Art. 17 *
-
-Veranlagung bei Grundbuchanmeldung, Stundung bei nachträglicher Steuerbefreiung
+Art. 16a *
+Bearbeitung von Daten aus zentralen Personendatensammlungen
 1
-Die Steuer wird aufgrund der Selbstdeklaration der steuerpflichtigen Person
-und der bei der Grundbuchanmeldung eingereichten Ausweise veranlagt. Das
-Grundbuchamt kann ergänzende Unterlagen verlangen. Abweichungen von
-der Selbstdeklaration sind zu begründen.
+Zur Erfüllung der sich aus diesem Gesetz ergebenden Aufgaben steht dem
+Grundbuchamt das Basisprofil gemäss Artikel 4 Absatz 1 Buchstabe d des Gesetzes vom 10. März 2020 über die zentralen Personendatensammlungen
+(Personendatensammlungsgesetz, PDSG)2) einschliesslich früherer Daten im
+Abrufverfahren zu Verfügung.
+2)
+
+BSG 152.05
 
 215.326.2
 
 6
 
+2
+
+Zur Beurteilung, ob die Voraussetzungen zur Gewährung der nachträglichen
+Steuerbefreiung gemäss Artikel 11a erfüllt sind, stehen dem Grundbuchamt zudem insbesondere die Angaben zum Zivilstand, zur Eltern-Kind-Beziehung sowie zum Haushalt einschliesslich früherer Daten im Abrufverfahren zur Verfügung.
+Art. 17 * Veranlagung bei Grundbuchanmeldung, Stundung bei nachträglicher
+Steuerbefreiung
+1
+Die Steuer wird aufgrund der Selbstdeklaration der steuerpflichtigen Person
+und der bei der Grundbuchanmeldung eingereichten Ausweise veranlagt. Das
+Grundbuchamt kann ergänzende Unterlagen verlangen. Abweichungen von
+der Selbstdeklaration sind zu begründen.
 2
 
 Stellt die Erwerberin oder der Erwerber ein Gesuch um nachträgliche Steuerbefreiung gemäss Artikel 11a, veranlagt das Grundbuchamt die Steuer auf der
@@ -280,14 +275,13 @@ auf die ersten 800 000 Franken entfallenden Steuerbetrag für maximal vier
 Jahre ab Grundstückserwerb. Diese Frist verlängert sich um die Dauer einer
 allfälligen Erstreckung gemäss Artikel 11b Absatz 2.
 Art. 17a *
-
 Nachträgliche Steuerbefreiung gemäss Artikel 11a
 1. Verfahren
 1
-Die Erwerberin oder der Erwerber hat gegenüber dem Grundbuchamt vor Ablauf der Stundung gemäss Artikel 17 Absatz 2 unaufgefordert den Nachweis zu
-erbringen, dass alle Voraussetzungen zur Steuerbefreiung gemäss Artikel 11b
-erfüllt sind oder zum Zeitpunkt des Ablaufs der Stundung erfüllt sein werden.
-Es sind sämtliche Beweismittel beizulegen.
+Die Erwerberin oder der Erwerber hat gegenüber dem Grundbuchamt innert
+30 Tagen nach Ablauf der Stundung gemäss Artikel 17 Absatz 2 unaufgefordert den Nachweis zu erbringen, dass alle Voraussetzungen zur nachträglichen
+Steuerbefreiung gemäss Artikel 11b erfüllt sind. Es sind sämtliche Beweismittel
+beizulegen. *
 2
 
 Sind die Voraussetzungen zur Steuerbefreiung erfüllt, heisst das Grundbuchamt das Gesuch um eine nachträgliche Steuerbefreiung gut, verfügt diese
@@ -295,15 +289,19 @@ und löscht das gesetzliche Grundpfandrecht gemäss Artikel 11a Absatz 5.
 3
 
 Kommt das Grundbuchamt zum Schluss, dass die Voraussetzungen zur
-Steuerbefreiung gemäss Artikel 11b nicht erfüllt sind, weist es das Gesuch ab
-und hebt die Stundung auf.
-Art. 17b * 2. Bezug der gestundeten Steuer
+nachträglichen Steuerbefreiung gemäss Artikel 11b nicht erfüllt sind, weist es
+das Gesuch ab und hebt die Stundung auf. *
+Art. 17b *
+2. Bezug der gestundeten Steuer
 1
-Liegt eine rechtskräftige Verfügung gemäss Artikel 17a Absatz 3 vor oder fällt
-die Stundung gemäss Artikel 17 Absatz 2 infolge Fristablaufs dahin, bezieht
-das Grundbuchamt die Steuer samt Zins ab dem Zeitpunkt des Grundstückserwerbs. Artikel 21 findet Anwendung.
-Art. 18
-Veranlagung ohne Grundbuchanmeldung
+Liegt eine rechtskräftige Verfügung gemäss Artikel 17a Absatz 3 vor, bezieht
+das Grundbuchamt die Steuer samt Zins ab dem Zeitpunkt des Grundstückserwerbs. Artikel 21 findet Anwendung. *
+
+7
+
+215.326.2
+
+Art. 18 Veranlagung ohne Grundbuchanmeldung
 1
 In Fällen, in denen kein Grundbucheintrag erfolgt, hat die oder der Pflichtige
 innert 30 Tagen seit dem Erwerb demjenigen Grundbuchamt, in dessen Region
@@ -312,37 +310,28 @@ und die nötigen Ausweise vorzulegen. *
 2
 
 Die verurkundende Notarin oder der verurkundende Notar und das Handelsregisteramt haben die Parteien auf die Steuer- und Meldepflicht hinzuweisen.
-
-7
-
-215.326.2
-
 3
 
-Das Handelsregisteramt hat dem Grundbuchamt von jeder Änderung, die
-eine Steuerpflicht begründet, Kenntnis zu geben. Die kantonale Steuerverwaltung meldet unverzüglich jede von ihr festgestellte neue Mehrheitsbeteiligung
-an einer Immobiliengesellschaft; sie hat dem Grundbuchamt die für die Veran lagung erforderlichen Auskünfte zu erteilen.
-Art. 18a * Veranlagung nach Ermessen
+Das Handelsregisteramt hat dem Grundbuchamt von jeder Änderung, die eine Steuerpflicht begründet, Kenntnis zu geben. Die kantonale Steuerverwaltung meldet unverzüglich jede von ihr festgestellte neue Mehrheitsbeteiligung
+an einer Immobiliengesellschaft; sie hat dem Grundbuchamt die für die Veranlagung erforderlichen Auskünfte zu erteilen.
+Art. 18a *
+Veranlagung nach Ermessen
 1
 Hat die steuerpflichtige Person die verlangten Unterlagen trotz Mahnung nicht
 eingereicht und kann deswegen mangels zuverlässiger Angaben die Gegenleistung nicht einwandfrei ermittelt werden, so nimmt das Grundbuchamt die
 Veranlagung nach pflichtgemässem Ermessen vor.
-Art. 19
-Nachveranlagung
+Art. 19 Nachveranlagung
 1
 Ergibt sich aus Tatsachen oder Beweismitteln, die dem Grundbuchamt vorher
 auch bei pflichtgemässer Sorgfalt nicht bekannt sein konnten, dass eine Veranlagung unvollständig ist, so findet eine Nachveranlagung statt.
 
 5 Bezug, Erlass und Stundung
-Art. 20 *
-
-Bezug
+Art. 20 * Bezug
 1. Grundsatz
 1
 Die Steuer wird bei der Grundbuchanmeldung fällig und ist gleichzeitig aufgrund der Selbstdeklaration zu entrichten. Bei der Veranlagung ohne Grundbuchanmeldung wird die Steuer mit der Eröffnung der Veranlagungsverfügung
 fällig und ist innert 30 Tagen zu entrichten.
-Art. 21
-2. Verzinsung
+Art. 21 2. Verzinsung
 1
 Zu viel bezahlte Beträge werden mit Zins zurückerstattet. Zu wenig bezogene
 Beträge werden mit Zins nachgefordert. *
@@ -350,27 +339,23 @@ Beträge werden mit Zins nachgefordert. *
 
 Bei verspäteter Zahlung der Steuer ist ein Verzugszins zu entrichten.
 
+215.326.2
+
+8
+
 3
 
 Für die Höhe des Verzugs- bzw. des Vergütungszinses gilt der Satz, welcher
 vom Regierungsrat für den Verzugs- und Vergütungszins bei der direkten
 Kantonssteuer festgesetzt wird. *
-Art. 22
-3. Sicherung
+Art. 22 3. Sicherung
 1
 Vor der Bezahlung der Steuer darf kein Eintrag ins Hauptbuch erfolgen; Artikel 25 Absatz 3 bleibt vorbehalten.
-
-215.326.2
-
-8
-
 2
 
 Für die Steuer besteht ein gesetzliches Grundpfandrecht im Sinne von Artikel
-109 Absatz 1 Buchstabe d des Gesetzes vom 28. Mai 1911 betreffend die Einführung des Schweizerischen Zivilgesetzbuches (EG ZGB) 1). *
-Art. 23 *
-
-Erlass und Stundung
+109 Absatz 1 Buchstabe d des Gesetzes vom 28. Mai 1911 betreffend die Einführung des Schweizerischen Zivilgesetzbuches (EG ZGB)3). *
+Art. 23 * Erlass und Stundung
 1. Durch die Direktion für Inneres und Justiz *
 1
 Die Direktion für Inneres und Justiz erlässt oder stundet auf Gesuch hin die
@@ -378,34 +363,29 @@ Steuer ganz oder teilweise, wenn deren Bezahlung für die betreffende Person
 eine offenbare Härte bedeutet oder sie in ihrer wirtschaftlichen Existenz gefährdet. *
 2
 
-Sie stundet auf Gesuch hin die Steuer für die Dauer des Erlassverfahrens.
+Sie stundet die Steuer für die Dauer des Erlassverfahrens. *
 
-Art. 24 *
-2. Durch den Regierungsrat
+Art. 24 * 2. Durch den Regierungsrat
 1
 Der Regierungsrat kann auf Gesuch hin die Steuer ganz oder teilweise erlassen, wenn bedeutende Interessen der bernischen Volkswirtschaft, namentlich
 die Förderung der Wirtschaft, den Erlass rechtfertigen. Sein Beschluss ist
 kantonal letztinstanzlich.
-Art. 24a * 3. Durch die Wirtschafts-, Energie- und Umweltdirektion *
+Art. 24a *
+3. Durch die Wirtschafts-, Energie- und Umweltdirektion *
 1
 Bei Erlassverfahren gemäss Artikel 24 stundet die Wirtschafts-, Energie- und
-Umweltdirektion auf Gesuch hin die Steuer für die Dauer des Verfahrens. *
-Art. 25
-4. Gemeinsame Bestimmungen *
+Umweltdirektion die Steuer für die Dauer des Verfahrens. *
+Art. 25 4. Gemeinsame Bestimmungen *
 1
 Das Erlass- oder Stundungsgesuch ist spätestens innert 30 Tagen seit Eintritt
-der Rechtskraft der Steuerveranlagung beim Grundbuchamt zuhanden der
-Stundungs- beziehungsweise Erlassbehörde einzureichen. *
+der Rechtskraft der Steuerveranlagung bzw. der Verfügung gemäss Artikel 17a
+Absatz 3 beim Grundbuchamt zuhanden der Stundungs- bzw. Erlassbehörde
+einzureichen. *
 2
 
 An den Erlass oder die Stundung können Bedingungen geknüpft und im
 Grundbuch angemerkt werden.
-3
-
-Aufgrund der Stundungsverfügung der Wirtschafts-, Energie- und Umweltdirektion oder der Direktion für Inneres und Justiz nimmt das Grundbuchamt den
-Eintrag im Hauptbuch vor. *
-
-1)
+3)
 
 BSG 211.1
 
@@ -413,21 +393,25 @@ BSG 211.1
 
 215.326.2
 
+3
+
+Aufgrund der Stundungsverfügung der Wirtschafts-, Energie- und Umweltdirektion oder der Direktion für Inneres und Justiz nimmt das Grundbuchamt den
+Eintrag im Hauptbuch vor. *
+
 6 Rechtspflege
-Art. 26
-Verfahren
+Art. 26 Verfahren
 1
-Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die
-Verwaltungsrechtspflege1) soweit dieses Gesetz nichts Abweichendes bestimmt.
+Das Verfahren richtet sich nach den Bestimmungen des Gesetzes vom 23.
+Mai 1989 über die Verwaltungsrechtspflege (VRPG) 4), soweit dieses Gesetz
+nichts Abweichendes bestimmt. *
 2
 
 Die Steuerpflichtigen können sich vor den kantonalen Instanzen durch im Notariatsregister des Kantons Bern eingetragene Notarinnen und Notare vertreten
 lassen. *
-Art. 27
-Rechtsweg
+Art. 27 Rechtsweg
 1
-Gegen die Veranlagung durch das Grundbuchamt kann Einsprache erhoben
-werden.
+Gegen die nach diesem Gesetz erlassenen Verfügungen des Grundbuchamts
+kann Einsprache erhoben werden. *
 2
 
 Gegen die Einspracheverfügung kann bei der Direktion für Inneres und Justiz
@@ -437,30 +421,27 @@ Beschwerde erhoben werden. *
 Gegen den Entscheid der Direktion für Inneres und Justiz kann beim Verwaltungsgericht Beschwerde geführt werden. *
 4
 
-Gegen die Erlass- oder Stundungsverfügung der Direktion für Inneres und
-Justiz kann beim Verwaltungsgericht Beschwerde geführt werden. *
+Gegen die Erlass- oder Stundungsverfügung gemäss Artikel 23 kann beim
+Verwaltungsgericht Beschwerde geführt werden. *
+5
+
+Einsprachen und Beschwerden gegen Pfandrechtsverfügungen kommt keine
+aufschiebende Wirkung zu. *
 
 7 Widerhandlungen und Nachsteuer
 Art. 28 *
 1
-Die Bestimmungen des Steuergesetzes vom 21. Mai 2000 (StG) 2) über Widerhandlungen und Nachsteuer sind sinngemäss anwendbar. *
+Die Bestimmungen des Steuergesetzes vom 21. Mai 2000 (StG) 5) über Widerhandlungen und Nachsteuer sind sinngemäss anwendbar. *
 2
 
 Zuständige Behörde ist das Grundbuchamt.
 
 3
 
-Zuständige Behörde im Sinne von Artikel 228 Absatz 2 StG ist die Direktion
+Zuständige Behörde im Sinne von Artikel 225 Absatz 2 StG ist die Direktion
 für Inneres und Justiz. *
-
-8 Übergangs- und Schlussbestimmungen
-Art. 29
-Vollzug
-1
-Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes nötigen Vorschriften.
-
-1)
-2)
+4)
+5)
 
 BSG 155.21
 BSG 661.11
@@ -469,28 +450,28 @@ BSG 661.11
 
 10
 
-Art. 30
-Übergangsbestimmungen
+8 Übergangs- und Schlussbestimmungen
+Art. 29 Vollzug
+1
+Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes nötigen Vorschriften.
+Art. 30 Übergangsbestimmungen
 1
 Für Steuertatbestände, die vor dem Zeitpunkt der Inkraftsetzung dieses Gesetzes verwirklicht wurden, gelten die bisherigen Vorschriften. Das Verfahren
 richtet sich in jedem Fall nach den neuen Vorschriften.
-Art. 31
-Änderung von Erlassen
+Art. 31 Änderung von Erlassen
 1
 Folgende Erlasse werden geändert:
 1.
 
 Dekret vom 12. Februar 1985 über die Umlegung von Baugebieten, die
 Grenzregulierung und die Ablösung oder Verlegung von Dienstbarkeiten
-(Baulandumlegungsdekret)2)
-2. * Dekret vom 11. November 1980 über die Wohnbaulandsicherung 3)
-Art. 32
-Aufhebung eines Erlasses
+(Baulandumlegungsdekret)6)
+2. * Dekret vom 11. November 1980 über die Wohnbaulandsicherung7)
+Art. 32 Aufhebung eines Erlasses
 1
 Das Gesetz vom 15. November 1970 betreffend die Handänderungs- und
 Pfandrechtsabgaben wird aufgehoben.
-Art. 33
-Inkrafttreten
+Art. 33 Inkrafttreten
 1
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 
@@ -503,8 +484,8 @@ Der Vizestaatsschreiber: Krähenbühl
 RRB Nr: 3404 vom 2. September 1992:
 Inkraftsetzung auf den 1. Oktober 1992
 
-2)
-3)
+6)
+7)
 
 BSG 728.1
 Aufgehoben durch BAG 03–119 Änderung des D über die Wohnbau- und Eigentumsförderung,
@@ -747,6 +728,20 @@ Beschluss
 02.09.2020
 16.09.2021
 16.09.2021
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
 
 12
 Inkrafttreten
@@ -761,6 +756,20 @@ Inkrafttreten
 01.11.2020
 01.05.2022
 01.05.2022
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
 
 Element
 Art. 23 Abs. 1
@@ -774,6 +783,20 @@ Art. 28 Abs. 1
 Art. 28 Abs. 3
 Art. 6a
 Art. 6a Abs. 2
+Erlasstitel
+Art. 11a Abs. 5
+Art. 16a
+Art. 17a Abs. 1
+Art. 17a Abs. 3
+Art. 17b Abs. 1
+Art. 23 Abs. 2
+Art. 24a Abs. 1
+Art. 25 Abs. 1
+Art. 26 Abs. 1
+Art. 27 Abs. 1
+Art. 27 Abs. 4
+Art. 27 Abs. 5
+Art. 28 Abs. 3
 
 Änderung
 geändert
@@ -787,6 +810,20 @@ geändert
 geändert
 Titel geändert
 eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
 
 BAG-Fundstelle
 20-088
@@ -800,6 +837,20 @@ BAG-Fundstelle
 20-088
 22-029
 22-029
+23-019
+23-019
+23-019
+23-019
+23-019
+23-019
+23-019
+23-019
+23-019
+23-019
+23-019
+23-019
+23-019
+23-019
 
 13
 
@@ -808,6 +859,7 @@ BAG-Fundstelle
 Änderungstabelle - nach Artikel
 Element
 Erlass
+Erlasstitel
 Erlasstitel
 Art. 1
 Art. 2
@@ -818,6 +870,7 @@ Art. 11 Abs. 1
 Art. 11 Abs. 2
 Art. 11 Abs. 3
 Art. 11a
+Art. 11a Abs. 5
 Art. 11b
 Art. 12
 Art. 12
@@ -827,9 +880,13 @@ Art. 13
 Art. 14
 Art. 15
 Art. 16
+Art. 16a
 Art. 17
 Art. 17a
+Art. 17a Abs. 1
+Art. 17a Abs. 3
 Art. 17b
+Art. 17b Abs. 1
 Art. 18 Abs. 1
 Art. 18a
 Art. 20
@@ -840,19 +897,14 @@ Art. 23
 Art. 23
 Art. 23
 Art. 23 Abs. 1
+Art. 23 Abs. 2
 Art. 24
 Art. 24a
-Art. 24a
-Art. 24a Abs. 1
-Art. 25
-Art. 25 Abs. 1
-Art. 25 Abs. 3
-Art. 25 Abs. 3
-Art. 26 Abs. 2
 
 Beschluss
 18.03.1992
 09.04.2009
+13.09.2022
 17.11.2009
 17.11.2009
 26.01.1999
@@ -862,6 +914,7 @@ Beschluss
 09.04.2009
 09.04.2009
 18.05.2014
+13.09.2022
 18.05.2014
 23.11.2004
 09.04.2009
@@ -871,9 +924,13 @@ Beschluss
 09.04.2009
 09.04.2009
 26.01.1999
+13.09.2022
 18.05.2014
 18.05.2014
+13.09.2022
+13.09.2022
 18.05.2014
+13.09.2022
 28.03.2006
 26.01.1999
 26.01.1999
@@ -884,19 +941,14 @@ Beschluss
 09.04.2009
 02.09.2020
 02.09.2020
+13.09.2022
 10.04.2008
 09.04.2009
-02.09.2020
-02.09.2020
-09.04.2009
-09.04.2009
-09.04.2009
-02.09.2020
-22.11.2005
 
 Inkrafttreten
 01.10.1992
 01.01.2009
+01.04.2023
 01.01.2010
 01.01.2010
 01.08.1999
@@ -906,6 +958,7 @@ Inkrafttreten
 01.01.2009
 01.01.2009
 01.01.2015
+01.04.2023
 01.01.2015
 01.01.2005
 01.01.2009
@@ -915,9 +968,13 @@ Inkrafttreten
 01.01.2009
 01.01.2009
 01.08.1999
+01.04.2023
 01.01.2015
 01.01.2015
+01.04.2023
+01.04.2023
 01.01.2015
+01.04.2023
 01.01.2010
 01.08.1999
 01.08.1999
@@ -928,21 +985,16 @@ Inkrafttreten
 01.01.2009
 01.11.2020
 01.11.2020
+01.04.2023
 01.01.2009
 01.01.2009
-01.11.2020
-01.11.2020
-01.01.2009
-01.01.2009
-01.01.2009
-01.11.2020
-01.07.2006
 
 Änderung
 Erstfassung
 geändert
 geändert
 geändert
+geändert
 eingefügt
 Titel geändert
 eingefügt
@@ -950,6 +1002,7 @@ geändert
 aufgehoben
 geändert
 eingefügt
+geändert
 eingefügt
 Titel geändert
 geändert
@@ -959,9 +1012,13 @@ aufgehoben
 aufgehoben
 aufgehoben
 geändert
+eingefügt
 geändert
 eingefügt
+geändert
+geändert
 eingefügt
+geändert
 geändert
 eingefügt
 geändert
@@ -973,18 +1030,13 @@ geändert
 Titel geändert
 geändert
 geändert
+geändert
 eingefügt
-Titel geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
 
 BAG-Fundstelle
 1992 d 67 | f 69
 09-99
+23-019
 09-145
 09-145
 99-62
@@ -994,6 +1046,7 @@ BAG-Fundstelle
 09-99
 09-99
 14-55
+23-019
 14-55
 05-27
 09-99
@@ -1003,9 +1056,13 @@ BAG-Fundstelle
 09-99
 09-99
 99-62
+23-019
 14-55
 14-55
+23-019
+23-019
 14-55
+23-019
 08-134
 99-62
 99-62
@@ -1016,18 +1073,23 @@ BAG-Fundstelle
 09-99
 20-088
 20-088
+23-019
 08-109
 09-99
-20-088
-20-088
-09-99
-09-99
-09-99
-20-088
-06-40
 
 215.326.2
 Element
+Art. 24a
+Art. 24a Abs. 1
+Art. 24a Abs. 1
+Art. 25
+Art. 25 Abs. 1
+Art. 25 Abs. 1
+Art. 25 Abs. 3
+Art. 25 Abs. 3
+Art. 26 Abs. 1
+Art. 26 Abs. 2
+Art. 27 Abs. 1
 Art. 27 Abs. 2
 Art. 27 Abs. 2
 Art. 27 Abs. 2
@@ -1035,13 +1097,27 @@ Art. 27 Abs. 3
 Art. 27 Abs. 3
 Art. 27 Abs. 4
 Art. 27 Abs. 4
+Art. 27 Abs. 4
+Art. 27 Abs. 5
 Art. 28
 Art. 28 Abs. 1
+Art. 28 Abs. 3
 Art. 28 Abs. 3
 Art. 31 Abs. 1, 2.
 
 14
 Beschluss
+02.09.2020
+02.09.2020
+13.09.2022
+09.04.2009
+09.04.2009
+13.09.2022
+09.04.2009
+02.09.2020
+13.09.2022
+22.11.2005
+13.09.2022
 10.11.1993
 29.10.2008
 02.09.2020
@@ -1049,12 +1125,26 @@ Beschluss
 02.09.2020
 10.04.2008
 02.09.2020
+13.09.2022
+13.09.2022
 21.05.2000
 02.09.2020
 02.09.2020
+13.09.2022
 07.04.2003
 
 Inkrafttreten
+01.11.2020
+01.11.2020
+01.04.2023
+01.01.2009
+01.01.2009
+01.04.2023
+01.01.2009
+01.11.2020
+01.04.2023
+01.07.2006
+01.04.2023
 01.01.1994
 01.01.2009
 01.11.2020
@@ -1062,18 +1152,35 @@ Inkrafttreten
 01.11.2020
 01.01.2009
 01.11.2020
+01.04.2023
+01.04.2023
 01.01.2001
 01.11.2020
 01.11.2020
+01.04.2023
 keine Angabe
 
 Änderung
+Titel geändert
+geändert
+geändert
+Titel geändert
 geändert
 geändert
 geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -1081,6 +1188,17 @@ geändert
 aufgehoben
 
 BAG-Fundstelle
+20-088
+20-088
+23-019
+09-99
+09-99
+23-019
+09-99
+20-088
+23-019
+06-40
+23-019
 1993 d 696 | f 714
 08-123
 20-088
@@ -1088,7 +1206,10 @@ BAG-Fundstelle
 20-088
 08-109
 20-088
+23-019
+23-019
 00-124
 20-088
 20-088
+23-019
 -
