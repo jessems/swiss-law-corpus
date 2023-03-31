@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/610"
 title: "Verordnung vom 19. Oktober 2016 über Identitätsverwaltungs-Systeme und Verzeichnisdienste des Bundes (IAMV)"
 short: "IAMV"
 lang: "de"
-version: "2022-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/610/20220601/de/xml/fedlex-data-admin-ch-eli-cc-2016-610-20220601-de-xml-2.xml"
+version: "2023-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/610/20230401/de/xml/fedlex-data-admin-ch-eli-cc-2016-610-20230401-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Verordnung<br>über Identitätsverwaltungs-Systeme und Verzeichnisdienste des Bu
 
 (IAMV)
 
-vom 19. Oktober 2016 (Stand am 1. Juni 2022)
+vom 19. Oktober 2016 (Stand am 1. April 2023)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf das Regierungs- und Verwaltungsorganisationsgesetz vom <br>21. März 1997[^1] (RVOG), <br>auf Artikel 27 Absätze 5 und 6 des Bundespersonalgesetzes vom 24. März 2000[^2] <br>und auf die Artikel 2*a* Absatz 2 und 186 des Bundesgesetzes vom 3. Oktober 2008[^3] über die militärischen Informationssysteme (MIG),[^4]
+gestützt auf das Regierungs- und Verwaltungsorganisationsgesetz vom 21. März 1997[^1] (RVOG), <br>auf Artikel 27 Absätze 5 und 6 des Bundespersonalgesetzes vom 24. März 2000[^2] <br>und auf die Artikel 2*a* Absatz 2 und 186 Absätze 1 und 2 des Bundesgesetzes vom 3. Oktober 2008[^3] über militärische und andere Informationssysteme im VBS (MIG),[^4]
 
 verordnet:
 
@@ -388,7 +388,7 @@ Vorbemerkung: Zur Bedeutung der Sterne (*) siehe Artikel 11 Absatz 4.
 [^1]: SR 172.010
 [^2]: SR 172.220.1
 [^3]: SR 510.91
-[^4]: Fassung gemäss Ziff. I der V vom 14. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4739).
+[^4]: Fassung gemäss Anhang Ziff. 2 der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
 [^5]: IAM = Identity and Access Management
 [^6]: SR 172.010.1
 [^7]: Fassung gemäss Anhang Ziff. 8 der V vom 25. Nov. 2020 über die digitale Transformation und die Informatik, in Kraft seit 1. Jan. 2021 (AS 2020 5871).
