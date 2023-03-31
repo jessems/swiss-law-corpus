@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/888"
 title: "Ordinanza sulla protezione civile (OPCi)"
 short: "OPCi"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/888/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2020-888-20220101-it-xml-2.xml"
+version: "2023-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/888/20230401/it/xml/fedlex-data-admin-ch-eli-cc-2020-888-20230401-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sulla protezione civile
 
 (OPCi)
 
-dell’11 novembre 2020 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
+dell’11 novembre 2020 (Stato 1° aprile 2023)
 
 Il Consiglio federale svizzero,
 
@@ -183,7 +183,7 @@ Le persone che collaborano o che sono presenti alla visita medica o all’apprez
 
 ###### Art. 16 Trattamento dei dati
 
-<sup>1</sup> I dati secondo l’articolo 26 capoversi 2 e 3 della legge federale del 3 ottobre 2008[^4] sui sistemi d’informazione militari (LSIM) registrati sulla base dell’apprezzamento medico dell’idoneità al servizio di protezione civile sono trattati nel sistema d’informazione medica dell’esercito.
+<sup>1</sup> I dati secondo l’articolo 26 capoversi 2 e 3 della legge federale del 3 ottobre 2008[^4] sui sistemi d’informazione militari e su altri sistemi d’informazione nel DDPS (LSIM) registrati sulla base dell’apprezzamento medico dell’idoneità al servizio di protezione civile sono trattati nel sistema d’informazione medica dell’esercito.[^5]
 
 <sup>2</sup> I dati sanitari concernenti l’idoneità a prestare servizio di protezione civile sono conservati dai medici di fiducia.
 
@@ -412,7 +412,7 @@ La tenuta dei controlli da parte della protezione civile nel Sistema di gestione
 - d. l’allestimento di preavvisi di servizio e convocazioni;
 - e. l’amministrazione della corrispondenza;
 - f. la registrazione dei giorni di servizio prestati;
-- g. l’amministrazione dei volontari e di altre persone secondo l’articolo 4 capoverso 4 dell’ordinanza del 16 dicembre 2009[^5] sui sistemi d’informazione militari (OSIM);
+- g.[^6] l’amministrazione dei volontari e di altre persone secondo l’articolo 4 capoverso 4 dell’ordinanza del 16 dicembre 2009[^7] sui sistemi d’informazione militari e su altri sistemi d’informazione nel DDPS (OSIM);
 - h. l’archiviazione dei documenti allestiti o ricevuti in relazione alle persone soggette all’obbligo di prestare servizio, dichiarate abili al servizio o che prestano servizio oppure a una prestazione di servizio.
 
 <sup>2</sup> La tenuta dei controlli è di competenza degli organi cantonali responsabili della protezione civile.
@@ -471,7 +471,7 @@ Chi, per motivi di salute, non può entrare in servizio, deve informare senza in
 
 <sup>3</sup>
 
-Per «personale degli organi cantonali e comunali responsabili della protezione civile» secondo l’articolo 1*a* capoverso 3 della legge federale del 25 settembre 1952[^6] sulle indennità di perdita di guadagno s’intendono le seguenti persone impiegate a tempo pieno o parziale presso un organo statale:
+Per «personale degli organi cantonali e comunali responsabili della protezione civile» secondo l’articolo 1*a* capoverso 3 della legge federale del 25 settembre 1952[^8] sulle indennità di perdita di guadagno s’intendono le seguenti persone impiegate a tempo pieno o parziale presso un organo statale:
 
 - a. comandanti della protezione civile e loro sostituti;
 - b. istruttori della protezione civile.
@@ -524,7 +524,7 @@ Gli interventi di pubblica utilità possono essere prestati quando:
 
 ###### Art. 52 Versamento di una parte dell’introito al fondo di compensazione dell’ordinamento delle indennità di perdita di guadagno
 
-<sup>1</sup> Se l’evento gli permette di conseguire un cospicuo introito, il richiedente è tenuto a versare una parte adeguata dello stesso al fondo di compensazione dell’ordinamento delle indennità di perdita di guadagno. Su relativa richiesta presenta il conteggio finale dell’evento all’UFPP.[^7]
+<sup>1</sup> Se l’evento gli permette di conseguire un cospicuo introito, il richiedente è tenuto a versare una parte adeguata dello stesso al fondo di compensazione dell’ordinamento delle indennità di perdita di guadagno. Su relativa richiesta presenta il conteggio finale dell’evento all’UFPP.[^9]
 
 <sup>2</sup> L’importo da versare corrisponde al massimo alla somma delle indennità di perdita di guadagno versate ai militi della protezione civile impiegati conformemente all’ordinamento delle indennità di perdita di guadagno.
 
@@ -865,7 +865,7 @@ L’UFPP approva il progetto se le seguenti condizioni sono soddisfatte:
 
 <sup>3</sup> Nel caso di eventi più rari con un periodo di ritorno fino a 1000 anni, i danni devono essere limitati al minimo grazie a misure architettoniche e organizzative.
 
-<sup>4</sup> Nell’eventualità di possibili danni causati da eventi dannosi, in particolare anche da pericoli naturali, i rifugi per beni culturali devono essere conformi allo stato attuale della tecnica e realizzati almeno nella classe di costruzione II secondo la norma SIA 261[^8].
+<sup>4</sup> Nell’eventualità di possibili danni causati da eventi dannosi, in particolare anche da pericoli naturali, i rifugi per beni culturali devono essere conformi allo stato attuale della tecnica e realizzati almeno nella classe di costruzione II secondo la norma SIA 261[^10].
 
 <sup>5</sup> L’involucro protettivo deve essere concepito per una durata d’utilizzo di almeno 100 anni.
 
@@ -1250,7 +1250,7 @@ Allegato 2
 | Ufficiale logistica | uff log | sgtm, fur, suff (C gr) | CQ cond sez CQT C sez log Servizio pratico | UFPP Cantone Cantone | 5 5 5–9 | Capo sezione |
 | Capo logistica | C log | uff log | CQ C log CQ cond bat | UFPP UFPP | 5–7 5–7 | Aiutante al <br>comando a livello di battaglione |
 
-**7. Legenda**
+**7.****Legenda**
 
 | 1 organi di condotta cantonali 2 organi di condotta comunali AiC aiuto alla condotta assist assistenza bat battaglione C capo mat materiale NBC nucleare, biologico e chimico OC organo di condotta pi pioniere PBC protezione dei beni culturali | cdt comandante C gr capo gruppo cond condotta CQ corso quadri (istruzione dei quadri) CQT corso quadri tecnico (istruzione dei <br> quadri) san sanitario sez sezione sgtm sergente maggiore sost sostituto spec specialista | cp compagnia C sez capo sezione cuc cucina fur furiere infra infrastruttura log logistica ST supporto tecnico trsp trasporti suff sottufficiale uff ufficiale |
 |---|---|---|
@@ -1361,27 +1361,29 @@ I
 
 Sono abrogate:
 
-- 1. l’ordinanza del 5 dicembre 2003[^9] sulla protezione civile;
-- 2. l’ordinanza del DDPS del 9 dicembre 2003[^10] sulle funzioni, i gradi e il soldo nella protezione civile;
-- 3. l’ordinanza del 6 giugno 2008[^11] sugli interventi di pubblica utilità della protezione civile;
-- 4. l’ordinanza del 5 dicembre 2003[^12] concernente l’apprezzamento medico dell’idoneità al servizio di protezione civile e all’idoneità a prestare servizio di protezione civile.
+- 1. l’ordinanza del 5 dicembre 2003[^11] sulla protezione civile;
+- 2. l’ordinanza del DDPS del 9 dicembre 2003[^12] sulle funzioni, i gradi e il soldo nella protezione civile;
+- 3. l’ordinanza del 6 giugno 2008[^13] sugli interventi di pubblica utilità della protezione civile;
+- 4. l’ordinanza del 5 dicembre 2003[^14] concernente l’apprezzamento medico dell’idoneità al servizio di protezione civile e all’idoneità a prestare servizio di protezione civile.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^13]
+...[^15]
 
 [^1]: RS 520.1
 [^2]: RS 511.12
 [^3]: RS 833.1
 [^4]: RS 510.91
-[^5]: RS 510.911
-[^6]: RS 834.1
-[^7]: La correzione del 22 gen. 2021 concerne soltanto il testo francese (RU 2021 27).
-[^8]: La Norma SIA 261 è disponibile a pagamento nel sito Internet della Società svizzera degli ingegneri e degli architetti (www.sia.ch> sia-shop > Normenwerk > Architekt > 261).
-[^9]: [RU 2003 5147, 2006 4705 n. II 41, 2008 2887 art. 15, 2009 6667 all. 36 n. 7, 2011 5903, 2012 6493 all. 2 n. 3, 2015 195, 2018 641 n. III]
-[^10]: [RU 2003 5161, 2012 449, 2015 3933]
-[^11]: [RU 2008 2887, 2015 195 all. n. 2]
-[^12]: [RU 2003 5179, 2005 2885 all. n. 6, 2012 6493 all. 2 n. 4]
-[^13]: Le mod. possono essere consultate alla RU 2020 5031.
+[^5]: Nuovo testo giusta l’all. n. 8 dell’O del 3 mar. 2023, in vigore dal 1° apr. 2023 (RU 2023 133).
+[^6]: Nuovo testo giusta l’all. n. 8 dell’O del 3 mar. 2023, in vigore dal 1° apr. 2023 (RU 2023 133).
+[^7]: RS 510.911
+[^8]: RS 834.1
+[^9]: La correzione del 22 gen. 2021 concerne soltanto il testo francese (RU 2021 27).
+[^10]: La Norma SIA 261 è disponibile a pagamento nel sito Internet della Società svizzera degli ingegneri e degli architetti (www.sia.ch> sia-shop > Normenwerk > Architekt > 261).
+[^11]: [RU 2003 5147, 2006 4705 n. II 41, 2008 2887 art. 15, 2009 6667 all. 36 n. 7, 2011 5903, 2012 6493 all. 2 n. 3, 2015 195, 2018 641 n. III]
+[^12]: [RU 2003 5161, 2012 449, 2015 3933]
+[^13]: [RU 2008 2887, 2015 195 all. n. 2]
+[^14]: [RU 2003 5179, 2005 2885 all. n. 6, 2012 6493 all. 2 n. 4]
+[^15]: Le mod. possono essere consultate alla RU 2020 5031.
