@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/345"
 title: "Verordnung vom 27. April 2005 über den Koordinierten Sanitätsdienst (VKSD)"
 short: "VKSD"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/345/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2005-345-20230101-de-xml-3.xml"
+version: "2023-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/345/20230401/de/xml/fedlex-data-admin-ch-eli-cc-2005-345-20230401-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über den Koordinierten Sanitätsdienst
 
 (VKSD)
 
-vom 27. April 2005 (Stand am 1. Januar 2023)
+vom 27. April 2005 (Stand am 1. April 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -62,11 +62,11 @@ Das BABS hat in Bezug auf den KSD folgende Aufgaben:[^5]
 
 ###### Art. 6[^9] Bearbeitung von Daten
 
-Das BABS[^10] bearbeitet Personendaten für den KSD nach Artikel 35 der Verordnung vom 16. Dezember 2009[^11] über die militärischen Informationssysteme.
+Das BABS bearbeitet für den KSD Personendaten nach Artikel 35 der Verordnung vom 16. Dezember 2009[^10] über militärische und andere Informationssysteme im VBS.
 
 ###### Art. 7 Beteiligte Institutionen
 
-Das BABS wird auf Stufe Bund durch folgende Institutionen unterstützt:
+Das BABS[^11] wird auf Stufe Bund durch folgende Institutionen unterstützt:
 
 - a. Leitungskonferenz KSD;
 - b. SANKO;
@@ -147,9 +147,9 @@ Diese Verordnung tritt am 1. Juni 2005 in Kraft.
 [^6]: Fassung gemäss Ziff. I der V vom 18. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 103).
 [^7]: Eingefügt durch Ziff. I der V vom 18. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 103).
 [^8]: Aufgehoben durch Ziff. I der V vom 23. Sept. 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 570).
-[^9]: Fassung gemäss Ziff. I 3 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5971).
-[^10]: Ausdruck gemäss Ziff. I der V vom 23. Sept. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 570). Die Anpassung wurde im ganzen Erlass berücksichtigt.
-[^11]: SR 510.911
+[^9]: Fassung gemäss Anhang Ziff. 4 der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
+[^10]: SR 510.911
+[^11]: Ausdruck gemäss Ziff. I der V vom 23. Sept. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 570). Die Anpassung wurde im ganzen Erlass berücksichtigt.
 [^12]: Fassung gemäss Ziff. I der V vom 18. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 103).
 [^13]: Eingefügt durch Ziff. I der V vom 18. Dez. 2015, in Kraft seit 1. Febr. 2016 (AS 2016 103).
 [^14]: Fassung gemäss Ziff. I der V vom 23. Sept. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 570).
