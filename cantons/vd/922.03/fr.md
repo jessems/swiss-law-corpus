@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "922.03"
 title: "LOI sur la faune"
 lang: "fr"
-version: "2023-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/1b42e614-2b1a-41ac-a36f-a2d4baf7ecb5/html"
+version: "2023-04-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/922.03?id=66977325-2744-458f-ae38-0dc01792207b"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21690"
 format: "portal-html"
 ---
@@ -73,13 +73,29 @@ décrète
 
 <sup>3</sup> Le Conseil d'Etat désigne le département (ci-après : le département) et le service (ci-après : le service)[^9] chargés de l'application de la législation en matière de faune[^10] .
 
+###### Art. 6a Etude, recherche et connaissance de la faune[^11]
+
+<sup>1</sup> Dans un but d'étude, de recherche et de connaissance de la faune, y compris ses biotopes et ses maladies, le service peut prendre les mesures utiles pour notamment observer, recenser et suivre l'évolution des espèces.
+
+<sup>2</sup> A cette fin, il peut utiliser notamment des appareils de prise de vues et des pièges-photographiques.
+
+<sup>3</sup> Le service veille à ce que, dans la mesure du possible, aucune donnée personnelle au sens de la loi sur protection des données ne soit traitée.
+
+<sup>4</sup> Si des données personnelles devaient, dans le cadre des tâches prévues au présent article, être potentiellement ou fortuitement traitées, le service est autorisé à procéder au traitement dans la mesure nécessaire. Les dispositions sur la protection des données s'appliquent, en particulier celles relatives au devoir d'informer.
+
+<sup>5</sup> En cas de traitement de données personnelles, le service procède à leur effacement, au besoin par floutage ou tout autre procédé d'anonymisation, dans les 7 jours dès leur visionnage.
+
+<sup>6</sup> Le Conseil d'Etat fixe les dispositions d'exécution, notamment les droits d'accès et les mesures de sécurité techniques et organisationnelles destinées à empêcher le traitement de données par un tiers non-autorisé.
+
+<sup>7</sup> L'utilisation de pièges photographiques est soumise à l'autorisation du service.
+
 # Chapitre II Conservation de la faune
 
 ###### Art. 7 Principe
 
 <sup>1</sup> Le Conseil d'Etat prend les mesures nécessaires pour assurer le développement optimum et la tranquillité de la faune indigène en tenant compte des conditions locales.
 
-###### Art. 8 Mesures de prévention[^11]
+###### Art. 8 Mesures de prévention[^12]
 
 <sup>1</sup> Après consultation des milieux intéressés, le Conseil d'Etat peut limiter ou réglementer l'usage d'engins ou d'équipements susceptibles de compromettre l'existence de la faune.
 
@@ -89,7 +105,7 @@ décrète
 
 <sup>1</sup> Là où il le juge opportun, le Conseil d'Etat crée des réserves assurant une protection totale ou partielle de la faune.
 
-<sup>2</sup> Il édicte les dispositions particulières concernant ces réserves[^12] .
+<sup>2</sup> Il édicte les dispositions particulières concernant ces réserves[^13] .
 
 ###### Art. 10 Repeuplement
 
@@ -101,9 +117,9 @@ décrète
 
 <sup>1</sup> Toute introduction d'une espèce animale sauvage dans le canton en vue de son lâcher est soumise à l'approbation du Conseil d'Etat.
 
-###### Art. 12 …[^13]
+###### Art. 12 …[^14]
 
-###### Art. 13 Fonds de conservation de la faune[^14]
+###### Art. 13 Fonds de conservation de la faune[^15]
 
 <sup>1</sup> Le Fonds de conservation de la faune, inscrit au bilan de l'Etat, est affecté au financement :
 
@@ -139,7 +155,7 @@ décrète
 
 <sup>1</sup> A des fins scientifiques, didactiques ou pour des raisons d'hygiène ou d'aménagement, le département peut autoriser des personnes qualifiées à capturer, tenir en captivité ou tuer des animaux de toutes espèces. Il fixe dans chaque cas les conditions d'autorisation.
 
-###### Art. 16 b) marquage[^15]
+###### Art. 16 b) marquage[^16]
 
 <sup>1</sup> Le service délivre les autorisations pour les campagnes de marquage d'oiseaux et de mammifères.
 
@@ -147,13 +163,13 @@ décrète
 
 ###### Art. 17 Dispositions réservées
 
-<sup>1</sup> Dans tous les cas prévus aux articles 14 à 16, les dispositions de la législation sur la protection des animaux[^16] sont réservées.
+<sup>1</sup> Dans tous les cas prévus aux articles 14 à 16, les dispositions de la législation sur la protection des animaux[^17] sont réservées.
 
-###### Art. 18 Causes de mortalité diverses[^17]
+###### Art. 18 Causes de mortalité diverses[^18]
 
 <sup>1</sup> Celui qui blesse ou tue de manière illicite ou par inadvertance du gibier ou un mammifère ou un oiseau protégé ou qui ramasse un tel animal mort ou une partie de celui-ci est tenu de l'annoncer ou de l'apporter au poste de gendarmerie ou de police le plus proche ou à un agent permanent et de se conformer aux prescriptions du département.
 
-###### Art. 19 Naturalisation d'animaux sauvages[^18]
+###### Art. 19 Naturalisation d'animaux sauvages[^19]
 
 <sup>1</sup> Toute personne désirant naturaliser ou faire naturaliser un animal protégé doit l'annoncer au service.
 
@@ -175,7 +191,7 @@ décrète
 
 <sup>2</sup> Il encourage également la création de biotopes.
 
-###### Art. 22 Mesures conservatoires[^19]
+###### Art. 22 Mesures conservatoires[^20]
 
 <sup>1</sup> Toute atteinte à un milieu qui risque de porter préjudice à la faune locale doit faire l'objet d'une autorisation du service qui fixe dans chaque cas les mesures conservatoires à prendre.
 
@@ -231,7 +247,7 @@ décrète
 
 <sup>3</sup> Le département fixe le prix des permis.
 
-###### Art. 31 Conditions d'obtention[^20]
+###### Art. 31 Conditions d'obtention[^21]
 
 <sup>1</sup> Celui qui veut obtenir un permis de chasse doit:
 
@@ -254,11 +270,11 @@ décrète
 
 <sup>3</sup> Les accords avec d'autres cantons concernant la réciprocité en matière d'examen de chasse et les cas exceptionnels sont réservés.
 
-###### Art. 33 Recours[^21]
+###### Art. 33 Recours[^22]
 
 <sup>1</sup> La loi sur la procédure administrative est applicable aux décisions rendues en matière d'examen de chasse, ainsi qu'aux recours contre dites décisions.
 
-###### Art. 34 Refus ou retrait du permis[^22]
+###### Art. 34 Refus ou retrait du permis[^23]
 
 <sup>1</sup> Le permis est refusé ou retiré à celui qui fait l'objet d'une interdiction de chasser judiciaire ou administrative.
 
@@ -266,13 +282,13 @@ décrète
 
 - a. cesse de remplir les conditions prévues à l'article 31;
 - b. pourrait, en raison de son état physique ou mental, mettre en danger la vie ou les biens d'autrui;
-- c. fait l'objet d'une poursuite pénale pour infraction à la législation sur la chasse[^23] , pour autant que l'infraction puisse justifier un retrait judiciaire de l'autorisation de chasser;
+- c. fait l'objet d'une poursuite pénale pour infraction à la législation sur la chasse[^24] , pour autant que l'infraction puisse justifier un retrait judiciaire de l'autorisation de chasser;
 - d. a provoqué un accident de chasse, mis en danger la vie ou les biens d'autrui, manipulé une arme à feu ou tiré sans prendre les précautions indispensables ou n'a pas déchargé son arme en dehors de l'action de chasse;
 - e. a résisté ou a porté atteinte à l'intégrité corporelle d'un agent de police faune-nature;
 - f. a contrevenu aux dispositions d'application des articles 47 et 48;
 - g. a abandonné du gibier mort ou un animal protégé tué involontairement;
 - h. a eu un comportement contraire aux règles de l'éthique cynégétique ou incorrect à l'égard de tiers dans l'exercice de la chasse;
-- i. a été condamné pour infraction intentionnelle ou trois fois durant les cinq dernières années pour infraction par négligence à la législation sur la faune ou sur la protection des animaux[^16] ;
+- i. a été condamné pour infraction intentionnelle ou trois fois durant les cinq dernières années pour infraction par négligence à la législation sur la faune ou sur la protection des animaux[^17] ;
 - j. a contrevenu intentionnellement aux dispositions limitant le tir du gibier;
 - k. n'a pas renvoyé la feuille de statistique de chasse de l'année précédente ou ne l'a pas remplie avec exactitude;
 - l. a obtenu, frauduleusement, au cours des cinq années précédentes, un permis alors qu'il ne remplissait pas les conditions fixées par l'article 31;
@@ -324,12 +340,12 @@ décrète
 
 <sup>1</sup> Tout porteur de permis peut pénétrer sur le fonds d'autrui pour chasser.
 
-###### Art. 41 Territoires interdits à la chasse[^24]
+###### Art. 41 Territoires interdits à la chasse[^25]
 
 <sup>1</sup> Toute chasse est interdite:
 
 - a. dans les districts francs;
-- b. dans les réserves de chasse et autres lieux désignés par le Conseil d'Etat[^12] ;
+- b. dans les réserves de chasse et autres lieux désignés par le Conseil d'Etat[^13] ;
 - c. à moins de 200 mètres des habitations occupées;
 - d. dans les ports, sur les quais, débarcadères et môles assurant un service public;
 - e. sur les lacs à moins de 200 mètres des habitations occupées et des lieux mentionnés sous lettre d);
@@ -342,13 +358,13 @@ décrète
 
 <sup>3</sup> Le département peut en outre autoriser la chasse de façon périodique ou occasionnelle dans les lieux mentionnés aux lettres a), b) et c) ci-dessus, en cas de surpopulation, de risque d'épizootie ou de dégâts graves causés par le gibier.
 
-###### Art. 42 Présentation du permis et d'autres documents[^25]
+###### Art. 42 Présentation du permis et d'autres documents[^26]
 
 <sup>1</sup> Tout chasseur doit pouvoir présenter en tout temps à un agent de police faune-nature le permis, la carte de contrôle de l'arme, l'attestation de tir pour l'arme utilisée et les documents permettant le contrôle du gibier tué, y compris les marques de contrôle.
 
 <sup>2</sup> Il est également tenu de présenter son permis à un autre chasseur qui lui en fait la demande.
 
-###### Art. 43 Chasse en groupe[^26]
+###### Art. 43 Chasse en groupe[^27]
 
 <sup>1</sup> Le Conseil d'Etat peut limiter le nombre de participants d'un groupe de chasse .
 
@@ -376,7 +392,7 @@ décrète
 
 ###### Art. 48 b) contrôle technique
 
-<sup>1</sup> Seules les armes à feu dont le système et la structure techniques répondent aux prescriptions fédérales et cantonales[^27] et qui ont été déclarées propres à la chasse lors du contrôle des armes sont admises dans l'exercice de la chasse.
+<sup>1</sup> Seules les armes à feu dont le système et la structure techniques répondent aux prescriptions fédérales et cantonales[^28] et qui ont été déclarées propres à la chasse lors du contrôle des armes sont admises dans l'exercice de la chasse.
 
 <sup>2</sup> Le Conseil d'Etat fixe les modalités du contrôle et les émoluments à percevoir.
 
@@ -392,7 +408,7 @@ décrète
 
 <sup>2</sup> Le Conseil d'Etat fixe les distances maximum de tir et édicte les dispositions concernant la recherche du gibier blessé[^7] .
 
-###### Art. 51 Moyens artificiels[^28]
+###### Art. 51 Moyens artificiels[^29]
 
 <sup>1</sup> L'usage de moyens artificiels destinés à déloger ou à attirer le gibier est interdit. Le Conseil d'Etat peut prévoir des dispositions particulières pour certains types de gibier.
 
@@ -414,7 +430,7 @@ décrète
 
 <sup>2</sup> Le département peut imposer ou limiter l'usage de certains chiens pour des périodes ou des chasses déterminées.
 
-###### Art. 55 Vente de gibier[^29]
+###### Art. 55 Vente de gibier[^30]
 
 <sup>1</sup> Le département peut restreindre ou interdire la vente du gibier.
 
@@ -426,17 +442,17 @@ décrète
 
 <sup>2</sup> Les renseignements individuels donnés sont confidentiels.
 
-# Chapitre VIbis Subventions[^30]
+# Chapitre VIbis Subventions[^31]
 
 ## Section I Principes
 
-###### Art. 56a Objectifs[^31]
+###### Art. 56a Objectifs[^32]
 
 <sup>1</sup> L'Etat peut octroyer des subventions dans le cadre des objectifs fixés à l'article 6 de la présente loi.
 
 <sup>2</sup> Le service assure la coordination avec les subventions accordées sur la base de législations spéciales, notamment dans le domaine de l'agriculture, des forêts, de la protection de la nature et de la revitalisation des eaux.
 
-###### Art. 56b Autorité compétente et bénéficiaires[^32]
+###### Art. 56b Autorité compétente et bénéficiaires[^33]
 
 <sup>1</sup> Les subventions sont accordées par le service.
 
@@ -444,7 +460,7 @@ décrète
 
 <sup>3</sup> La présente loi ne confère aucun droit à l'octroi d'une subvention.
 
-###### Art. 56c Conditions d'octroi[^33]
+###### Art. 56c Conditions d'octroi[^34]
 
 <sup>1</sup> Le service lie l'octroi de subventions aux conditions suivantes :
 
@@ -456,23 +472,23 @@ décrète
 
 <sup>3</sup> Le service peut subordonner l'octroi d'une subvention à des charges et conditions spécifiques nécessaires à la bonne exécution de l'activité subventionnée.
 
-<sup>4</sup> Le bénéficiaire de subventions cantonales dont le montant est égal ou supérieur à CHF 100'000.- est tenu de soumettre ses comptes au contrôle restreint d'un organe de révision selon les prescriptions du Code des obligations[^34] .
+<sup>4</sup> Le bénéficiaire de subventions cantonales dont le montant est égal ou supérieur à CHF 100'000.- est tenu de soumettre ses comptes au contrôle restreint d'un organe de révision selon les prescriptions du Code des obligations[^35] .
 
 <sup>5</sup> L'inobservation des conditions fixées entraîne l'obligation pour le bénéficiaire de rembourser tout ou partie des subventions perçues.
 
-###### Art. 56d Conditions spécifiques de révocation ou d'adaptation[^35]
+###### Art. 56d Conditions spécifiques de révocation ou d'adaptation[^36]
 
 <sup>1</sup> Sous réserve de la bonne foi, l'autorité d'octroi peut supprimer ou réduire la subvention lorsque les priorités ou objectifs définis à l'article 56c, lettre a) sont modifiés.
 
 <sup>2</sup> L'inobservation des conditions fixées lors de l'octroi de la subvention entraîne l'obligation pour le bénéficiaire de rembourser tout ou partie des subventions perçues.
 
-###### Art. 56e Modalités d'octroi et de calcul des subventions[^36]
+###### Art. 56e Modalités d'octroi et de calcul des subventions[^37]
 
 <sup>1</sup> La subvention est versée selon un régime forfaitaire ou en pourcentage des coûts effectifs.
 
 <sup>2</sup> Les forfaits et les taux maximaux des subventions ainsi que les critères permettant d'arrêter le montant de la subvention sont précisés par des directives départementales.
 
-###### Art. 56f Contrôle et suivi[^37]
+###### Art. 56f Contrôle et suivi[^38]
 
 <sup>1</sup> Le service est chargé du contrôle et du suivi des subventions, notamment de l'approbation des décomptes.
 
@@ -486,7 +502,7 @@ décrète
 
 ## Section II Domaines de subventionnement
 
-###### Art. 56g Généralités[^38]
+###### Art. 56g Généralités[^39]
 
 <sup>1</sup> Dans les limites du Fonds de conservation de la faune et du Fonds de prévention et d'indemnisation des dégâts causés par la faune, l'Etat encourage les mesures visant :
 
@@ -495,7 +511,7 @@ décrète
 - c. la formation et la sensibilisation du public relatives aux espèces animales et à leurs biotopes ;
 - d. la prévention des dommages causés par la faune.
 
-###### Art. 56h Protection et conservation de la faune, recherche et formation[^39]
+###### Art. 56h Protection et conservation de la faune, recherche et formation[^40]
 
 <sup>1</sup> En matière de protection, conservation et gestion des espèces animales et de leurs biotopes, l'Etat peut subventionner :
 
@@ -511,7 +527,7 @@ décrète
 - a. les mesures éducatives en faveur de la conservation et de la gestion de la faune ;
 - b. la formation des acteurs, tels que les communes, entreprises, institutions, associations, fédérations, ou particuliers impliqués dans la conservation ou la gestion des espèces.
 
-###### Art. 56i Prévention des dommages causés par la faune[^40] – a) Principes de subventionnement
+###### Art. 56i Prévention des dommages causés par la faune[^41] – a) Principes de subventionnement
 
 <sup>1</sup> Les propriétaires et les ayants droit sont tenus de prendre, dans toute la mesure du possible, les mesures de prévention nécessaires rationnelles et adaptées aux conditions locales pour protéger les cultures et les biens-fonds contre les dommages que la faune est susceptible de leur causer.
 
@@ -521,7 +537,7 @@ décrète
 
 <sup>4</sup> Le règlement d'application précise les mesures de prévention pouvant être subventionnées, et les modalités de fixation du montant des subventions pour l'acquisition du matériel de protection ainsi que pour les frais de pose et d'entretien.
 
-###### Art. 56j b) Prévention des dommages dans les cultures, les prairies et les pâturages[^41]
+###### Art. 56j b) Prévention des dommages dans les cultures, les prairies et les pâturages[^42]
 
 <sup>1</sup> En fonction de la présence durable de gibier, le département définit les zones à risque pour les dommages qu'il est susceptible de causer aux cultures, aux prairies et aux pâturages. Le département peut redéfinir ces zones en tout temps.
 
@@ -532,15 +548,15 @@ décrète
 - a. lorsqu'il existe un risque important que les mesures de protection induisent des dommages sur des cultures adjacentes plus vulnérables ;
 - b. lorsque les mesures de protection entravent des corridors biologiques importants et risquent d'isoler des populations animales, ou lorsqu'elles aggravent considérablement le risque de collision entre la faune et le trafic routier.
 
-###### Art. 56k c) Prévention des dommages dans les forêts[^42]
+###### Art. 56k c) Prévention des dommages dans les forêts[^43]
 
-<sup>1</sup> Conformément aux règles prescrites par la loi forestière vaudoise (LVLFo)[^43] , les dommages causés par le gibier aux forêts sont indemnisés dans les limites fixées par l'article 56l de la présente loi, sans qu'il soit nécessaire de prendre des mesures de prévention pour protéger les arbres. Des mesures de prévention peuvent toutefois être exigées dans une zone où des dommages ont déjà donné lieu à une indemnisation.
+<sup>1</sup> Conformément aux règles prescrites par la loi forestière vaudoise (LVLFo)[^44] , les dommages causés par le gibier aux forêts sont indemnisés dans les limites fixées par l'article 56l de la présente loi, sans qu'il soit nécessaire de prendre des mesures de prévention pour protéger les arbres. Des mesures de prévention peuvent toutefois être exigées dans une zone où des dommages ont déjà donné lieu à une indemnisation.
 
 <sup>2</sup> La subvention n'est octroyée que pour prévenir les dommages causés aux jeunes peuplements ou aux peuplements en voie de rajeunissement.
 
 <sup>3</sup> Lorsque des subventions pour protéger les forêts peuvent être accordées en application d'autres législations, l'allocation de subventions fondée sur les articles 56i à 56k de la présente loi ne peut être que complémentaire.
 
-###### Art. 56l Indemnisation des dommages causés par la faune[^44] – a) Principes d'indemnisation
+###### Art. 56l Indemnisation des dommages causés par la faune[^45] – a) Principes d'indemnisation
 
 <sup>1</sup> Sont indemnisés par le Fonds de prévention et d'indemnisation des dégâts causés par la faune, sous réserve des restrictions prévues par l'alinéa 2 du présent article et l'article 56m de la présente loi :
 
@@ -560,7 +576,7 @@ décrète
 
 <sup>3</sup> Le département fixe les modalités des demandes d'indemnités et le service statue sur les demandes.
 
-###### Art. 56m b) Réduction ou refus de l'indemnité[^45]
+###### Art. 56m b) Réduction ou refus de l'indemnité[^46]
 
 <sup>1</sup> Le service peut réduire l'indemnité de 20% au moins et de 80% au plus, en particulier:
 
@@ -577,7 +593,7 @@ décrète
 
 # Chapitre VII Dommages causés par la faune
 
-###### Art. 57 Limitation de certaines espèces[^46]
+###### Art. 57 Limitation de certaines espèces[^47]
 
 <sup>1</sup> En tout temps, le département peut ordonner ou autoriser le tir ou la capture d'animaux d'une espèce déterminée lorsqu'ils :
 
@@ -595,7 +611,7 @@ décrète
 
 <sup>1</sup> Le Conseil d'Etat fixe dans quelles conditions des tirs ponctuels peuvent être exécutés à titre individuel contre certaines espèces de gibier ou contre les espèces protégées désignées par le Conseil fédéral qui causent des dégâts dans les cultures, dans les habitations et leurs dépendances directes ou dans certains ouvrages techniques.
 
-###### Art. 59 Fonds de prévention et d'indemnisation des dégâts causés par la faune[^47]
+###### Art. 59 Fonds de prévention et d'indemnisation des dégâts causés par la faune[^48]
 
 <sup>1</sup> Le Fonds de prévention et d'indemnisation des dégâts causés par la faune inscrit au bilan de l'Etat, est affecté au financement d'activités et de prestations liées à la prévention et à l'indemnisation des dégâts causés par la faune.
 
@@ -608,9 +624,9 @@ décrète
 
 <sup>3</sup> Le Conseil d'Etat fixe les compétences pour décider du financement d'une opération.
 
-###### Art. 60 …[^48]
+###### Art. 60 …[^49]
 
-###### Art. 61 …[^49]
+###### Art. 61 …[^50]
 
 ###### Art. 62 Estimation du dommage
 
@@ -620,19 +636,19 @@ décrète
 
 <sup>1</sup> Le département désigne les experts chargés de l'estimation des dégâts.
 
-###### Art. 64 Indemnisation[^50]
+###### Art. 64 Indemnisation[^51]
 
 <sup>1</sup> Le département décide si la réparation du dommage doit intervenir sous forme de prestation en nature ou sous forme d'indemnité.
 
 <sup>2</sup> L'Etat perçoit un émolument administratif correspondant à 5% du montant de l'indemnisation prévue par l'expertise.
 
-###### Art. 65 …[^51]
+###### Art. 65 …[^52]
 
-###### Art. 66 …[^52]
+###### Art. 66 …[^53]
 
 # Chapitre VIII Gardiennage
 
-###### Art. 67 Police faune-nature[^53]
+###### Art. 67 Police faune-nature[^54]
 
 <sup>1</sup> La police faune-nature contribue à la police de l'environnement.
 
@@ -653,7 +669,7 @@ décrète
 
 <sup>4</sup> Les personnes mentionnées aux alinéas 2 et 3 qui précèdent disposent des droits et obligations prévus aux articles 68 à 73.
 
-###### Art. 68 Droits et obligations des agents[^54] – a) mission générale
+###### Art. 68 Droits et obligations des agents[^55] – a) mission générale
 
 <sup>1</sup> Les agents de police faune-nature sont tenus de dénoncer à l'autorité compétente toutes les infractions à la législation sur la faune et sur la chasse qui parviennent à leur connaissance. Ils prennent toutes les mesures utiles pour établir les faits, identifier les délinquants et prévenir de nouvelles infractions.
 
@@ -671,15 +687,15 @@ décrète
 
 <sup>2</sup> Ils peuvent contrôler les armes et munitions, intercepter et visiter les véhicules, sacs et autres récipients pouvant servir à transporter des armes et munitions, ainsi que des animaux capturés ou abattus.
 
-###### Art. 71 …[^55]
+###### Art. 71 …[^56]
 
-###### Art. 72 e) accès aux fonds privés et visite domiciliaire[^56]
+###### Art. 72 e) accès aux fonds privés et visite domiciliaire[^57]
 
 <sup>1</sup> Pour les besoins de leur mission, les agents de police faune-nature ont accès aux fonds privés.
 
-<sup>2</sup> Ils ne peuvent toutefois pénétrer dans une maison, une habitation, un local fermé faisant partie d'une maison, dans un espace, cour ou jardin clos attenant à une maison, que sur délégation du juge, du préfet ou, s'il y a péril en la demeure, d'un des fonctionnaires de police désignés par le règlement d'application de la loi sur la police cantonale[^57] . La visite domiciliaire est ordonnée et exécutée conformément aux dispositions du code de procédure pénale[^58] et de la loi sur les contraventions[^59] .
+<sup>2</sup> Ils ne peuvent toutefois pénétrer dans une maison, une habitation, un local fermé faisant partie d'une maison, dans un espace, cour ou jardin clos attenant à une maison, que sur délégation du juge, du préfet ou, s'il y a péril en la demeure, d'un des fonctionnaires de police désignés par le règlement d'application de la loi sur la police cantonale[^58] . La visite domiciliaire est ordonnée et exécutée conformément aux dispositions du code de procédure pénale[^59] et de la loi sur les contraventions[^60] .
 
-###### Art. 73 Secret de fonction[^60]
+###### Art. 73 Secret de fonction[^61]
 
 <sup>1</sup> Les agents de police faune-nature sont tenus de garder le secret sur toutes les opérations auxquelles ils procèdent et sur les faits qui parviennent à leur connaissance dans l'exercice de leur fonction.
 
@@ -687,7 +703,7 @@ décrète
 
 <sup>3</sup> Les intéressés peuvent toutefois en être déliés par le chef du département.
 
-###### Art. 74 Agents permanents[^61]
+###### Art. 74 Agents permanents[^62]
 
 <sup>1</sup> Les agents permanents sont en charge soit d'une circonscription, soit de la surveillance d'un ou plusieurs sites de protection de la faune.
 
@@ -697,19 +713,19 @@ décrète
 
 <sup>4</sup> ...
 
-###### Art. 75 Agents auxiliaires[^62]
+###### Art. 75 Agents auxiliaires[^63]
 
 <sup>1</sup> Le service nomme également les agents auxiliaires. Il fixe leurs compétences et la durée de leur mandat.
 
 <sup>2</sup> Les agents auxiliaires travaillent à titre bénévole. Ils peuvent recevoir une indemnité pour l'exécution de tâches spéciales.
 
-###### Art. 76 Formation[^63]
+###### Art. 76 Formation[^64]
 
 <sup>1</sup> Le service assure la formation de base et la formation continue des agents permanents, des agents auxiliaires et de ceux qui contribuent aux tâches de police faune-nature.
 
 # Chapitre IX Dispositions pénales
 
-###### Art. 77 Contraventions cantonales[^64]
+###### Art. 77 Contraventions cantonales[^65]
 
 <sup>1</sup> Celui qui, intentionnellement ou par négligence, contrevient à la présente loi ou à ses dispositions d'application[^7] sera puni de l'amende, sans préjudice de l'obligation de réparer le dommage causé.
 
@@ -719,21 +735,21 @@ décrète
 
 <sup>4</sup> La poursuite a lieu conformément à la loi sur les contraventions, sous réserve de la procédure d'amendes d'ordre prévue par la présente loi.
 
-###### Art. 77a Amendes d'ordre - procédure[^65]
+###### Art. 77a Amendes d'ordre - procédure[^66]
 
 <sup>1</sup> La procédure d'amendes d'ordre prévue par la loi fédérale du 18 mars 2016 sur les amendes d'ordre (LAO ; RS 314.1) est directement applicable aux contraventions au droit cantonal.
 
-###### Art. 77b Amendes d'ordre - définition et montants[^66]
+###### Art. 77b Amendes d'ordre - définition et montants[^67]
 
 <sup>1</sup> Le Conseil d'Etat définit les contraventions cantonales qui peuvent être sanctionnées par des amendes d'ordre et détermine le montant forfaitaire de ces dernières.
 
-###### Art. 78 Interdiction de chasser[^67]
+###### Art. 78 Interdiction de chasser[^68]
 
 <sup>1</sup> A titre de peine accessoire, le préfet ou le Ministère public peut interdire la chasse, pour une durée d'un an au moins et de cinq ans au plus, à l'auteur d'une infraction grave ou d'infractions répétées à la présente loi.
 
 ###### Art. 79 Confiscation
 
-<sup>1</sup> La confiscation des armes, engins et véhicules utilisés pour commettre une infraction peut être prononcée en application de l'article 58 du Code pénal suisse[^68] .
+<sup>1</sup> La confiscation des armes, engins et véhicules utilisés pour commettre une infraction peut être prononcée en application de l'article 58 du Code pénal suisse[^69] .
 
 ###### Art. 80 Confiscation du gibier
 
@@ -745,7 +761,7 @@ décrète
 
 <sup>2</sup> Elle sert de base au calcul des dommages et intérêts consécutifs à un délit ou une contravention de chasse, à moins qu'il ne soit établi qu'au moment où il a été tiré de façon illicite l'animal était déjà malade ou blessé.
 
-###### Art. 82 Produit des amendes[^69]
+###### Art. 82 Produit des amendes[^70]
 
 <sup>1</sup> Le produit des amendes et des amendes d'ordre est versé au Fonds de conservation de la faune et au Fonds de conservation de la nature s'agissant de biotopes ou d'espèces entrant dans le champ de la loi fédérale sur la protection de la nature et du paysage (LPN; RS 451).
 
@@ -759,7 +775,7 @@ décrète
 
 <sup>1</sup> La Commission consultative de la faune nommée par le Conseil d'Etat comprend notamment des représentants des milieux intéressés à la faune, des milieux agricoles et forestiers et des chasseurs.
 
-###### Art. 85 Tâches de la commission[^70]
+###### Art. 85 Tâches de la commission[^71]
 
 <sup>1</sup> La Commission consultative donne notamment son avis sur les problèmes de conservation de la faune, de protection des animaux, de réintroduction d'espèces animales disparues du canton, de conservation des biotopes, de réserves, de protection des diverses espèces ainsi que sur le plan de tir et sur ses modalités d'exécution.
 
@@ -781,72 +797,73 @@ décrète
 [^8]: Historique: Modif. 3 du 07.11.2006 (Introduction Al. 3; entrée en vigueur au 01.01.2007)
 [^9]: Voir l'organigramme de l'Etat de Vaud
 [^10]: Loi du 28.02.1989 sur la faune (BLV 922.03) et règlement d'exécution du 07.07.2004 de la loi du 28.02.1989 sur la faune (BLV 922.03.1)
-[^11]: Historique: Modif. 3 du 07.11.2006 (Modification Al. 2; entrée en vigueur au 01.01.2007)
-[^12]: Voir règlement du 29.06.2005 sur les réserves de chasse et de protection de la faune du Canton de Vaud (BLV 922.03.3)
-[^13]: Historique: Modif. 7 du 06.09.2016 (Abrogation Art. 12; entrée en vigueur au 01.01.2017)
-[^14]: Historique: Modif. 7 du 06.09.2016 (Modification Al. 1,2; entrée en vigueur au 01.01.2017; Introduction Al. 3; entrée en vigueur au 01.01.2017) / Modif. 8 du 20.09.2022 (Modification Al. 1, a; entrée en vigueur au 01.01.2023; Modification Al. 2, e; entrée en vigueur au 01.01.2023)
-[^15]: Historique: Modif. 3 du 07.11.2006 (Modification Art. 16; entrée en vigueur au 01.01.2007)
-[^16]: Règlement du 02.06.1982 sur la protection des animaux (BLV 922.05.1.1))
-[^17]: Historique: Modif. 8 du 20.09.2022 (Modification Al. 1; entrée en vigueur au 01.01.2023)
-[^18]: Historique: Modif. 3 du 07.11.2006 (Modification Al. 1,3; entrée en vigueur au 01.01.2007)
-[^19]: Historique: Modif. 2 du 05.12.2001 (Modification Art. 22; entrée en vigueur au 01.01.2003) / Modif. 3 du 07.11.2006 (Modification Art. 22; entrée en vigueur au 01.01.2007)
-[^20]: Historique: Modif. 8 du 20.09.2022 (Modification Al. 1, g; entrée en vigueur au 01.01.2023)
-[^21]: Historique: Modif. 4 du 06.05.2008 (Modification Art. 33; entrée en vigueur au 01.01.2009) / Modif. 8 du 20.09.2022 (Modification Al. 1; entrée en vigueur au 01.01.2023)
-[^22]: Historique: Modif. 8 du 20.09.2022 (Modification Al. 2, e; entrée en vigueur au 01.01.2023; Modification Al. 4-5; entrée en vigueur au 01.01.2023)
-[^23]: Loi fédérale du 20.06.1986 sur la chasse et la protection des mammifères et oiseaux sauvages (RS 922.0) et ordonnance du 29.02.1988 sur la chasse et la protection des mammifères et oiseaux sauvages (RS 922.01)
-[^24]: Historique: Modif. 8 du 20.09.2022 (Modification Al. 1, h; entrée en vigueur au 01.01.2023)
-[^25]: Historique: Modif. 8 du 20.09.2022 (Modification Al. 1; entrée en vigueur au 01.01.2023)
-[^26]: Historique: Modif. 8 du 20.09.2022 (Abrogation Al. 2; entrée en vigueur au 01.01.2023)
-[^27]: Voir loi fédérale du 13.12.1996 sur le matériel de guerre (RS 514.51), ordonnance du 25.02.1998 sur le matériel de guerre (RS 514.511), loi du 05.09.2000 sur les armes, les accessoires d’armes, les munitions et les substances explosibles (BLV 502.11) et règlement d'exécution du 07.07.2004 de la loi du 28.02.1989 sur la faune (BLV 922.03.1)
-[^28]: Historique: Modif. 8 du 20.09.2022 (Modification Al. 1; entrée en vigueur au 01.01.2023)
-[^29]: Historique: Modif. 4 du 06.05.2008 (Modification Art. 55; entrée en vigueur au 01.01.2009)
-[^30]: Historique: Modif. 7 du 06.09.2016 (Introduction ; entrée en vigueur au 01.01.2017)
-[^31]: Historique: Modif. 7 du 06.09.2016 (Introduction Art. 56a; entrée en vigueur au 01.01.2017)
-[^32]: Historique: Modif. 7 du 06.09.2016 (Introduction Art. 56b; entrée en vigueur au 01.01.2017)
-[^33]: Historique: Modif. 7 du 06.09.2016 (Introduction Art. 56c; entrée en vigueur au 01.01.2017)
-[^34]: Code des obligations du 30 mars 1911, RS 220
-[^35]: Historique: Modif. 7 du 06.09.2016 (Introduction Art. 56d; entrée en vigueur au 01.01.2017)
-[^36]: Historique: Modif. 7 du 06.09.2016 (Introduction Art. 56e; entrée en vigueur au 01.01.2017)
-[^37]: Historique: Modif. 7 du 06.09.2016 (Introduction Art. 56f; entrée en vigueur au 01.01.2017)
-[^38]: Historique: Modif. 7 du 06.09.2016 (Introduction Art. 56g; entrée en vigueur au 01.01.2017)
-[^39]: Historique: Modif. 7 du 06.09.2016 (Introduction Art. 56h; entrée en vigueur au 01.01.2017)
-[^40]: Historique: Modif. 7 du 06.09.2016 (Introduction Art. 56i; entrée en vigueur au 01.01.2017)
-[^41]: Historique: Modif. 7 du 06.09.2016 (Introduction Art. 56j; entrée en vigueur au 01.01.2017)
-[^42]: Historique: Modif. 7 du 06.09.2016 (Introduction Art. 56k; entrée en vigueur au 01.01.2017)
-[^43]: Loi forestière du 08.05.2012 (BLV 921.01)
-[^44]: Historique: Modif. 7 du 06.09.2016 (Introduction Art. 56l; entrée en vigueur au 01.01.2017)
-[^45]: Historique: Modif. 7 du 06.09.2016 (Introduction Art. 56m; entrée en vigueur au 01.01.2017)
-[^46]: Historique: Modif. 4 du 06.05.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009)
-[^47]: Historique: Modif. 7 du 06.09.2016 (Modification Al. t,1,2; entrée en vigueur au 01.01.2017; Introduction Al. 3; entrée en vigueur au 01.01.2017)
-[^48]: Historique: Modif. 7 du 06.09.2016 (Abrogation Art. 60; entrée en vigueur au 01.01.2017)
-[^49]: Historique: Modif. 6 du 16.03.2010 (Modification Al. 1 ch.2; entrée en vigueur au 01.06.2010; Introduction Al. 1 ch.4; entrée en vigueur au 01.06.2010) / Modif. 7 du 06.09.2016 (Abrogation Art. 61; entrée en vigueur au 01.01.2017)
-[^50]: Historique: Modif. 7 du 06.09.2016 (Introduction Al. 2; entrée en vigueur au 01.01.2017)
-[^51]: Historique: Modif. 7 du 06.09.2016 (Abrogation Art. 65; entrée en vigueur au 01.01.2017)
-[^52]: Historique: Modif. 1 du 27.02.1991 (Abrogation Art. 66; entrée en vigueur au 01.07.1991)
-[^53]: Historique: Modif. 3 du 07.11.2006 (Modification Al. 1 a; entrée en vigueur au 01.01.2007; Abrogation Al. 1 b; entrée en vigueur au 01.01.2007) / Modif. 8 du 20.09.2022 (Modification tArt; entrée en vigueur au 01.01.2023; Modification Al. 1; entrée en vigueur au 01.01.2023; Abrogation Al. 1, a,c,d,e; entrée en vigueur au 01.01.2023; Introduction Al. 2-4; entrée en vigueur au 01.01.2023)
-[^54]: Historique: Modif. 8 du 20.09.2022 (Modification Al. 1; entrée en vigueur au 01.01.2023; Introduction Al. 2-3; entrée en vigueur au 01.01.2023)
-[^55]: Historique: Modif. 5 du 19.05.2009 (Abrogation Art. 71; entrée en vigueur au 01.01.2011)
-[^56]: Historique: Modif. 8 du 20.09.2022 (Modification Al. 1; entrée en vigueur au 01.01.2023)
-[^57]: Règlement du 30.06.1976 d'application de la loi du 17.11.1975 sur la police cantonale (BLV 133.11.1)
-[^58]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (BLV 312.01)
-[^59]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^60]: Historique: Modif. 8 du 20.09.2022 (Modification Al. 1; entrée en vigueur au 01.01.2023)
-[^61]: Historique: Modif. 3 du 07.11.2006 (Modification Al. 3; entrée en vigueur au 01.01.2007; Introduction Al. 4; entrée en vigueur au 01.01.2007) / Modif. 8 du 20.09.2022 (Modification tArt; entrée en vigueur au 01.01.2023; Modification Al. 1-3; entrée en vigueur au 01.01.2023; Abrogation Al. 4; entrée en vigueur au 01.01.2023)
-[^62]: Historique: Modif. 8 du 20.09.2022 (Modification tArt; entrée en vigueur au 01.01.2023; Modification Al. 1-2; entrée en vigueur au 01.01.2023)
-[^63]: Historique: Modif. 8 du 20.09.2022 (Modification Al. 1; entrée en vigueur au 01.01.2023)
-[^64]: Historique: Modif. 8 du 20.09.2022 (Modification Al. 4; entrée en vigueur au 01.01.2023)
-[^65]: Historique: Modif. 8 du 20.09.2022 (Introduction Art. 77a; entrée en vigueur au 01.01.2023)
-[^66]: Historique: Modif. 8 du 20.09.2022 (Introduction tArt; entrée en vigueur au 01.01.2023; Introduction Al. 1; entrée en vigueur au 01.01.2023; Introduction Art. 77b; entrée en vigueur au 01.01.2023)
-[^67]: Historique: Modif. 5 du 19.05.2009 (Modification Art. 78; entrée en vigueur au 01.01.2011)
-[^68]: Code pénal suisse du 21.12.1937, RS 311.0
-[^69]: Historique: Modif. 8 du 20.09.2022 (Modification Al. 1; entrée en vigueur au 01.01.2023)
+[^11]: Historique: Modif. 9 du 20.12.2022 (Introduction Art. 6a; entrée en vigueur au 01.04.2023)
+[^12]: Historique: Modif. 3 du 07.11.2006 (Modification Al. 2; entrée en vigueur au 01.01.2007)
+[^13]: Voir règlement du 29.06.2005 sur les réserves de chasse et de protection de la faune du Canton de Vaud (BLV 922.03.3)
+[^14]: Historique: Modif. 7 du 06.09.2016 (Abrogation Art. 12; entrée en vigueur au 01.01.2017)
+[^15]: Historique: Modif. 7 du 06.09.2016 (Modification Al. 1,2; entrée en vigueur au 01.01.2017; Introduction Al. 3; entrée en vigueur au 01.01.2017) / Modif. 8 du 20.09.2022 (Modification Al. 1, a; entrée en vigueur au 01.01.2023; Modification Al. 2, e; entrée en vigueur au 01.01.2023)
+[^16]: Historique: Modif. 3 du 07.11.2006 (Modification Art. 16; entrée en vigueur au 01.01.2007)
+[^17]: Règlement du 02.06.1982 sur la protection des animaux (BLV 922.05.1.1))
+[^18]: Historique: Modif. 8 du 20.09.2022 (Modification Al. 1; entrée en vigueur au 01.01.2023)
+[^19]: Historique: Modif. 3 du 07.11.2006 (Modification Al. 1,3; entrée en vigueur au 01.01.2007)
+[^20]: Historique: Modif. 2 du 05.12.2001 (Modification Art. 22; entrée en vigueur au 01.01.2003) / Modif. 3 du 07.11.2006 (Modification Art. 22; entrée en vigueur au 01.01.2007)
+[^21]: Historique: Modif. 8 du 20.09.2022 (Modification Al. 1, g; entrée en vigueur au 01.01.2023)
+[^22]: Historique: Modif. 4 du 06.05.2008 (Modification Art. 33; entrée en vigueur au 01.01.2009) / Modif. 8 du 20.09.2022 (Modification Al. 1; entrée en vigueur au 01.01.2023)
+[^23]: Historique: Modif. 8 du 20.09.2022 (Modification Al. 2, e; entrée en vigueur au 01.01.2023; Modification Al. 4-5; entrée en vigueur au 01.01.2023)
+[^24]: Loi fédérale du 20.06.1986 sur la chasse et la protection des mammifères et oiseaux sauvages (RS 922.0) et ordonnance du 29.02.1988 sur la chasse et la protection des mammifères et oiseaux sauvages (RS 922.01)
+[^25]: Historique: Modif. 8 du 20.09.2022 (Modification Al. 1, h; entrée en vigueur au 01.01.2023)
+[^26]: Historique: Modif. 8 du 20.09.2022 (Modification Al. 1; entrée en vigueur au 01.01.2023)
+[^27]: Historique: Modif. 8 du 20.09.2022 (Abrogation Al. 2; entrée en vigueur au 01.01.2023)
+[^28]: Voir loi fédérale du 13.12.1996 sur le matériel de guerre (RS 514.51), ordonnance du 25.02.1998 sur le matériel de guerre (RS 514.511), loi du 05.09.2000 sur les armes, les accessoires d’armes, les munitions et les substances explosibles (BLV 502.11) et règlement d'exécution du 07.07.2004 de la loi du 28.02.1989 sur la faune (BLV 922.03.1)
+[^29]: Historique: Modif. 8 du 20.09.2022 (Modification Al. 1; entrée en vigueur au 01.01.2023)
+[^30]: Historique: Modif. 4 du 06.05.2008 (Modification Art. 55; entrée en vigueur au 01.01.2009)
+[^31]: Historique: Modif. 7 du 06.09.2016 (Introduction ; entrée en vigueur au 01.01.2017)
+[^32]: Historique: Modif. 7 du 06.09.2016 (Introduction Art. 56a; entrée en vigueur au 01.01.2017)
+[^33]: Historique: Modif. 7 du 06.09.2016 (Introduction Art. 56b; entrée en vigueur au 01.01.2017)
+[^34]: Historique: Modif. 7 du 06.09.2016 (Introduction Art. 56c; entrée en vigueur au 01.01.2017)
+[^35]: Code des obligations du 30 mars 1911, RS 220
+[^36]: Historique: Modif. 7 du 06.09.2016 (Introduction Art. 56d; entrée en vigueur au 01.01.2017)
+[^37]: Historique: Modif. 7 du 06.09.2016 (Introduction Art. 56e; entrée en vigueur au 01.01.2017)
+[^38]: Historique: Modif. 7 du 06.09.2016 (Introduction Art. 56f; entrée en vigueur au 01.01.2017)
+[^39]: Historique: Modif. 7 du 06.09.2016 (Introduction Art. 56g; entrée en vigueur au 01.01.2017)
+[^40]: Historique: Modif. 7 du 06.09.2016 (Introduction Art. 56h; entrée en vigueur au 01.01.2017)
+[^41]: Historique: Modif. 7 du 06.09.2016 (Introduction Art. 56i; entrée en vigueur au 01.01.2017)
+[^42]: Historique: Modif. 7 du 06.09.2016 (Introduction Art. 56j; entrée en vigueur au 01.01.2017)
+[^43]: Historique: Modif. 7 du 06.09.2016 (Introduction Art. 56k; entrée en vigueur au 01.01.2017)
+[^44]: Loi forestière du 08.05.2012 (BLV 921.01)
+[^45]: Historique: Modif. 7 du 06.09.2016 (Introduction Art. 56l; entrée en vigueur au 01.01.2017)
+[^46]: Historique: Modif. 7 du 06.09.2016 (Introduction Art. 56m; entrée en vigueur au 01.01.2017)
+[^47]: Historique: Modif. 4 du 06.05.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009)
+[^48]: Historique: Modif. 7 du 06.09.2016 (Modification Al. t,1,2; entrée en vigueur au 01.01.2017; Introduction Al. 3; entrée en vigueur au 01.01.2017)
+[^49]: Historique: Modif. 7 du 06.09.2016 (Abrogation Art. 60; entrée en vigueur au 01.01.2017)
+[^50]: Historique: Modif. 6 du 16.03.2010 (Modification Al. 1 ch.2; entrée en vigueur au 01.06.2010; Introduction Al. 1 ch.4; entrée en vigueur au 01.06.2010) / Modif. 7 du 06.09.2016 (Abrogation Art. 61; entrée en vigueur au 01.01.2017)
+[^51]: Historique: Modif. 7 du 06.09.2016 (Introduction Al. 2; entrée en vigueur au 01.01.2017)
+[^52]: Historique: Modif. 7 du 06.09.2016 (Abrogation Art. 65; entrée en vigueur au 01.01.2017)
+[^53]: Historique: Modif. 1 du 27.02.1991 (Abrogation Art. 66; entrée en vigueur au 01.07.1991)
+[^54]: Historique: Modif. 3 du 07.11.2006 (Modification Al. 1 a; entrée en vigueur au 01.01.2007; Abrogation Al. 1 b; entrée en vigueur au 01.01.2007) / Modif. 8 du 20.09.2022 (Modification tArt; entrée en vigueur au 01.01.2023; Modification Al. 1; entrée en vigueur au 01.01.2023; Abrogation Al. 1, a,c,d,e; entrée en vigueur au 01.01.2023; Introduction Al. 2-4; entrée en vigueur au 01.01.2023)
+[^55]: Historique: Modif. 8 du 20.09.2022 (Modification Al. 1; entrée en vigueur au 01.01.2023; Introduction Al. 2-3; entrée en vigueur au 01.01.2023)
+[^56]: Historique: Modif. 5 du 19.05.2009 (Abrogation Art. 71; entrée en vigueur au 01.01.2011)
+[^57]: Historique: Modif. 8 du 20.09.2022 (Modification Al. 1; entrée en vigueur au 01.01.2023)
+[^58]: Règlement du 30.06.1976 d'application de la loi du 17.11.1975 sur la police cantonale (BLV 133.11.1)
+[^59]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (BLV 312.01)
+[^60]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^61]: Historique: Modif. 8 du 20.09.2022 (Modification Al. 1; entrée en vigueur au 01.01.2023)
+[^62]: Historique: Modif. 3 du 07.11.2006 (Modification Al. 3; entrée en vigueur au 01.01.2007; Introduction Al. 4; entrée en vigueur au 01.01.2007) / Modif. 8 du 20.09.2022 (Modification tArt; entrée en vigueur au 01.01.2023; Modification Al. 1-3; entrée en vigueur au 01.01.2023; Abrogation Al. 4; entrée en vigueur au 01.01.2023)
+[^63]: Historique: Modif. 8 du 20.09.2022 (Modification tArt; entrée en vigueur au 01.01.2023; Modification Al. 1-2; entrée en vigueur au 01.01.2023)
+[^64]: Historique: Modif. 8 du 20.09.2022 (Modification Al. 1; entrée en vigueur au 01.01.2023)
+[^65]: Historique: Modif. 8 du 20.09.2022 (Modification Al. 4; entrée en vigueur au 01.01.2023)
+[^66]: Historique: Modif. 8 du 20.09.2022 (Introduction Art. 77a; entrée en vigueur au 01.01.2023)
+[^67]: Historique: Modif. 8 du 20.09.2022 (Introduction tArt; entrée en vigueur au 01.01.2023; Introduction Al. 1; entrée en vigueur au 01.01.2023; Introduction Art. 77b; entrée en vigueur au 01.01.2023)
+[^68]: Historique: Modif. 5 du 19.05.2009 (Modification Art. 78; entrée en vigueur au 01.01.2011)
+[^69]: Code pénal suisse du 21.12.1937, RS 311.0
 [^70]: Historique: Modif. 8 du 20.09.2022 (Modification Al. 1; entrée en vigueur au 01.01.2023)
-[^71]: Voir ordonnance du 29.02.1988 sur la chasse et la protection des mammifères et oiseaux sauvages (RS 922.01)
-[^72]: Voir plan de tir du 9 juin 2015 sur la chasse en 2015-2016 (FAO 12.06.2015), modifié le 17 juillet 2015 (FAO 24.07.2015).
-[^73]: Voir règlement d'exécution du 07.07.2004 de la loi du 28.02.1989 sur la faune (BLV 922.03.1) et décisions du 02.05.2006 sur la chasse en 2006-2007, 2007-2008, 2008-2009, 2009-2010 et 2010 (FAO 16.05.2006), modifiées le 22.08.2006 (FAO 01.09.2006) disponibles auprès du Service des forêts, de la faune et de la nature
-[^74]: Voir art.11 du concordat du 22.05.1978 sur l'exercice et la surveillance de la chasse (BLV 922.91)
-[^75]: Voir règlement d'exécution du 07.07.2004 de la loi du 28.02.1989 sur la faune (BLV 922.03.1)
-[^76]: Règlement du 02.06.1982 sur la protection des animaux (BLV 922.05.1)
-[^77]: Voir règlement d'exécution du 07.07.2004 de la loi du 28.02.1989 sur la faune (BLV 922.03.1) et décisions du 02.05.2006 sur la chasse en 2006-2007, 2007-2008, 2008-2009, 2009-2010 et 2010, publiées dans la FAO du 16.05.2006 et disponible auprès de la Direction générale de l'environnement
-[^78]: Voir art.17 et ss de la loi fédérale du 20.06.1986 sur la chasse et la protection des mammifères et oiseaux sauvages (RS 922.0)
-[^79]: Voir règlement d'exécution du 07.07.2004 de la loi du 28.02.1989 sur la faune (BLV 922.03.1) et décisions du 02.05.2006 sur la chasse en 2006-2007, 2007-2008, 2008-2009, 2009-2010 et 2010 (FAO 16.05.2006), modifiées le 22.08.2006 (FAO 01.09.2006), publiées dans la FAO du 16.05.2006 et disponible auprès du Service des forêts, de la faune et de la nature
+[^71]: Historique: Modif. 8 du 20.09.2022 (Modification Al. 1; entrée en vigueur au 01.01.2023)
+[^72]: Voir ordonnance du 29.02.1988 sur la chasse et la protection des mammifères et oiseaux sauvages (RS 922.01)
+[^73]: Voir plan de tir du 9 juin 2015 sur la chasse en 2015-2016 (FAO 12.06.2015), modifié le 17 juillet 2015 (FAO 24.07.2015).
+[^74]: Voir règlement d'exécution du 07.07.2004 de la loi du 28.02.1989 sur la faune (BLV 922.03.1) et décisions du 02.05.2006 sur la chasse en 2006-2007, 2007-2008, 2008-2009, 2009-2010 et 2010 (FAO 16.05.2006), modifiées le 22.08.2006 (FAO 01.09.2006) disponibles auprès du Service des forêts, de la faune et de la nature
+[^75]: Voir art.11 du concordat du 22.05.1978 sur l'exercice et la surveillance de la chasse (BLV 922.91)
+[^76]: Voir règlement d'exécution du 07.07.2004 de la loi du 28.02.1989 sur la faune (BLV 922.03.1)
+[^77]: Règlement du 02.06.1982 sur la protection des animaux (BLV 922.05.1)
+[^78]: Voir règlement d'exécution du 07.07.2004 de la loi du 28.02.1989 sur la faune (BLV 922.03.1) et décisions du 02.05.2006 sur la chasse en 2006-2007, 2007-2008, 2008-2009, 2009-2010 et 2010, publiées dans la FAO du 16.05.2006 et disponible auprès de la Direction générale de l'environnement
+[^79]: Voir art.17 et ss de la loi fédérale du 20.06.1986 sur la chasse et la protection des mammifères et oiseaux sauvages (RS 922.0)
+[^80]: Voir règlement d'exécution du 07.07.2004 de la loi du 28.02.1989 sur la faune (BLV 922.03.1) et décisions du 02.05.2006 sur la chasse en 2006-2007, 2007-2008, 2008-2009, 2009-2010 et 2010 (FAO 16.05.2006), modifiées le 22.08.2006 (FAO 01.09.2006), publiées dans la FAO du 16.05.2006 et disponible auprès du Service des forêts, de la faune et de la nature
