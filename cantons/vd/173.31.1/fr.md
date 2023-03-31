@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "173.31.1"
 title: "RÈGLEMENT organique du Tribunal cantonal"
 lang: "fr"
-version: "2020-03-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/d4ac85fc-a6fd-47b1-8e80-f19e11e40e23/html"
+version: "2023-04-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/d5434eba-3477-42ab-b003-6dcdc1b99aa8/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19576"
 format: "portal-html"
 ---
@@ -45,13 +45,13 @@ arrête
 - d. du juge compétent en matière de rectification des dossiers de police judiciaire (art. 8b de la loi du 1er décembre 1980 sur les dossiers de police judiciaire[^6] ) ;
 - e. des trois membres de l'organe de conciliation et d'arbitrage prévu par la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud (art. 53 LPers-VD)[^7] .
 
-###### Art. 3 b) En cours de législature[^8]
+###### Art. 3 En cours de législature[^8]
 
 <sup>1</sup> Lors de l'une des dernières séances de chaque année, la Cour plénière, statuant pour l'année suivante :
 
 - a. élit le président et le vice-président du Tribunal cantonal, le troisième membre de la Cour administrative et le suppléant ;
 - b. constitue ses cours et sections ;
-- c. désigne les membres de l'autorité de surveillance ;
+- c. ...
 - d. désigne hors la Cour administrative:
   - un juge délégué à la Chambre patrimoniale cantonale, aux tribunaux d'arrondissement et au Tribunal des baux ;
   - un juge délégué au Tribunal des mineurs et au Tribunal des mesures de contrainte et juge d'application des peines ;
@@ -67,6 +67,10 @@ arrête
 
 <sup>1</sup> Le président et le vice-président du Tribunal cantonal sont élus, parmi les juges à plein temps, sur une base volontaire, indépendamment de l'ancienneté. Ils sont rééligibles (art. 70 LOJV[^1] ).
 
+###### Art. 4a Membres et membres suppléants juges cantonaux du Conseil de la magistrature (art. 5 al. 1 let. a, 7 et 11 LCM)[^10]
+
+<sup>1</sup> La Cour plénière désigne après mise au concours auprès des juges cantonaux, les membres ordinaires et les membres suppléants proposés par le Tribunal cantonal pour l'élection au Conseil de la magistrature.
+
 ## Section II Cour administrative
 
 ###### Art. 5 Composition
@@ -75,22 +79,22 @@ arrête
 
 <sup>2</sup> En cas d'empêchement, un membre de la Cour administrative est remplacé par le suppléant ou, à son défaut, par un autre juge, dans l'ordre d'élection.
 
-###### Art. 6[^10]
+###### Art. 6[^11]
 
 <sup>1</sup> La Cour administrative statue :
 
-- a. sur les récusations (art. 50, al. 2 CPC[^11] , 4a, al. 2 LVCPP[^12] , 8a, al. 3, 5 et 7 CDPJ[^13] , 22 LVLP[^14] , 9 ss LPA-VD[^9] ) ;
+- a. sur les récusations (art. 50, al. 2 CPC[^12] , 4a, al. 2 LVCPP[^13] , 8a, al. 3, 5 et 7 CDPJ[^14] , 22 LVLP[^15] , 9 ss LPA-VD[^9] ) ;
 - b. sur la récusation du président de la Chambre des avocats ou de la Chambre du stage (art. 17 LPAv[^4] ) ;
 - c. sur la récusation du président de la Chambre des agents d'affaires brevetés (art. 56 LPAg[^5] ) ;
 - d. sur l'interdiction de la représentation professionnelle à une personne pour de justes motifs (art. 44 LVLP).
 
 ## Section III Président du Tribunal cantonal
 
-###### Art. 7 Attributions juridictionnelles[^15]
+###### Art. 7 Attributions juridictionnelles[^16]
 
 <sup>1</sup> Outre ses compétences administratives (art. 39 RAOJ[^2] ), le président du Tribunal cantonal est compétent pour :
 
-- a. transmettre les demandes d'entraide judiciaire adressées à une autorité de la Confédération, d'un autre canton ou d'un Etat étranger, en matière civile et de poursuite (art. 194 ss CPC[^11]) ;
+- a. transmettre les demandes d'entraide judiciaire adressées à une autorité de la Confédération, d'un autre canton ou d'un Etat étranger, en matière civile et de poursuite (art. 194 ss CPC[^12]) ;
 - b. refuser, le cas échéant, l'exécution d'une demande d'entraide judiciaire en matière civile émanant de l'une de ces autorités ;
 - c. ...
 - d. ...
@@ -137,7 +141,7 @@ arrête
 
 <sup>4</sup> Sont réservés les articles 27 et suivants.
 
-###### Art. 13 Cursus[^16] – a) Présidents et vice-présidents de cour ou de section
+###### Art. 13 Cursus[^17] – a) Présidents et vice-présidents de cour ou de section
 
 <sup>1</sup> Les membres de chaque cour ou section nomment leurs président et vice-président.
 
@@ -163,40 +167,40 @@ arrête
 
 <sup>1</sup> Le juge qui n'est plus membre de la Cour administrative peut, à son choix, reprendre place dans les cours ou sections auxquelles il était affecté précédemment ou demander à changer aux conditions de l'article 14.
 
-###### Art. 16 d) Préséance[^17]
+###### Art. 16 d) Préséance[^18]
 
 <sup>1</sup> Le rang des juges cantonaux selon l'article 60 LOJV[^1] détermine :
 
-- a. l'ordre dans lequel ils sont énumérés dans le tableau général de composition des cours et sections (art. 9) et dans la désignation de la composition de la cour figurant en tête d'un jugement ou d'un arrêt (art. 238, al. 1, litt. a CPC[^11] ) ;
+- a. l'ordre dans lequel ils sont énumérés dans le tableau général de composition des cours et sections (art. 9) et dans la désignation de la composition de la cour figurant en tête d'un jugement ou d'un arrêt (art. 238, al. 1, litt. a CPC[^12] ) ;
 - b. l'ordre des places et l'ordre de la délibération (art. 63) en Cour plénière.
 
-###### Art. 17 Cour d'appel pénale[^18]
+###### Art. 17 Cour d'appel pénale[^19]
 
 <sup>1</sup> La Cour d'appel pénale exerce les attributions prévues à l'article 79 LOJV[^1] .
 
-###### Art. 18 Chambre des recours civile[^19]
+###### Art. 18 Chambre des recours civile[^20]
 
-<sup>1</sup> La Chambre des recours civile prononce sur les recours formés en application de l'article 319 CPC[^11] , ceux énumérés à l'article 73 LOJV[^1] , ainsi qu'en matière d'arbitrage (art. 110, al. 3 CDPJ[^13] ).
+<sup>1</sup> La Chambre des recours civile prononce sur les recours formés en application de l'article 319 CPC[^12] , ceux énumérés à l'article 73 LOJV[^1] , ainsi qu'en matière d'arbitrage (art. 110, al. 3 CDPJ[^14] ).
 
 <sup>2</sup> ...
 
 <sup>3</sup> Elle exerce les compétences du Tribunal cantonal comme autorité de surveillance et de recours en matière de :
 
 - a. registre du commerce (art. 85 LOJV, 7 de la loi sur le registre du commerce) ;
-- b. registre pour l'engagement du bétail (art. 85 LOJV, 6 du règlement du 29 septembre 1961 concernant l'engagement du bétail et la tenue des registres[^20] ) ;
+- b. registre pour l'engagement du bétail (art. 85 LOJV, 6 du règlement du 29 septembre 1961 concernant l'engagement du bétail et la tenue des registres[^21] ) ;
 - c. ...
 
-###### Art. 19 …[^21]
+###### Art. 19 …[^22]
 
-###### Art. 20 …[^22]
+###### Art. 20 …[^23]
 
-###### Art. 21 …[^23]
+###### Art. 21 …[^24]
 
-###### Art. 22 Chambre des curatelles[^24]
+###### Art. 22 Chambre des curatelles[^25]
 
 <sup>1</sup> La Chambre des curatelles est l'autorité de surveillance et de recours en matière de protection de l'adulte et de l'enfant (art. 76 LOJV[^1] ).
 
-<sup>1bis</sup> En matière d'enlèvement international d'enfants, la Chambre des curatelles est l'instance cantonale judiciaire unique chargée d'ordonner la procédure de retour d'enfants et des mesures de protection (art.7 LF-EEA)[^25] .
+<sup>1bis</sup> En matière d'enlèvement international d'enfants, la Chambre des curatelles est l'instance cantonale judiciaire unique chargée d'ordonner la procédure de retour d'enfants et des mesures de protection (art.7 LF-EEA)[^26] .
 
 <sup>2</sup> ...
 
@@ -204,7 +208,7 @@ arrête
 
 <sup>1</sup> La Cour civile exerce les attributions que désigne l'article 74 LOJV[^1] .
 
-###### Art. 24[^26]
+###### Art. 24[^27]
 
 <sup>1</sup> Hormis le président, chaque membre de la cour est désigné à tour de rôle pour diriger l'instruction des causes et des mesures provisionnelles.
 
@@ -214,21 +218,21 @@ arrête
 
 <sup>1</sup> La Cour des poursuites et faillites a les attributions que désigne l'article 75 LOJV[^1] .
 
-<sup>2</sup> A ce titre, elle est autorité de surveillance et de recours en matière de registre des pactes de réserve de propriété (art. 21 de l'ordonnance du 19 décembre 1910 concernant l'inscription des pactes de réserve de propriété[^27] ).
+<sup>2</sup> A ce titre, elle est autorité de surveillance et de recours en matière de registre des pactes de réserve de propriété (art. 21 de l'ordonnance du 19 décembre 1910 concernant l'inscription des pactes de réserve de propriété[^28] ).
 
-###### Art. 26 Chambre des recours pénale[^28]
+###### Art. 26 Chambre des recours pénale[^29]
 
-<sup>1</sup> La Chambre des recours pénale a les attributions que désigne l'article 80 LOJV[^1] ; elle statue en outre sur les recours contre les décisions rendues par l'Office d'exécution des peines, contre les décisions rendues sur recours par le Service pénitentiaire, contre les décisions rendues par le Tribunal des mesures de contrainte en vertu de la loi d'application dans le Canton de Vaud de la législation fédérale sur les étrangers (art. 25 al. 3 et 30 LVLEtr[^29] ) ainsi que sur tout recours au Tribunal cantonal en matière pénale qui ne relève pas de la compétence d'une autre section.
+<sup>1</sup> La Chambre des recours pénale a les attributions que désigne l'article 80 LOJV[^1] ; elle statue en outre sur les recours contre les décisions rendues par l'Office d'exécution des peines, contre les décisions rendues sur recours par le Service pénitentiaire, contre les décisions rendues par le Tribunal des mesures de contrainte en vertu de la loi d'application dans le Canton de Vaud de la législation fédérale sur les étrangers (art. 25 al. 3 et 30 LVLEtr[^30] ) ainsi que sur tout recours au Tribunal cantonal en matière pénale qui ne relève pas de la compétence d'une autre section.
 
-<sup>2</sup> Elle statue également sur les demandes de distraction de for en matière pénale (art. 38, al. 2 CPP[^12] ).
+<sup>2</sup> Elle statue également sur les demandes de distraction de for en matière pénale (art. 38, al. 2 CPP[^13] ).
 
-###### Art. 26bis Président de la Chambre des recours pénale[^30]
+###### Art. 26bis Président de la Chambre des recours pénale[^31]
 
-<sup>1</sup> Le président de la Chambre des recours pénale exerce la haute surveillance sur les conditions de la détention et sur l'existence des raisons qui la justifient (art. 19 LVLEtr[^29] ).
+<sup>1</sup> Le président de la Chambre des recours pénale exerce la haute surveillance sur les conditions de la détention et sur l'existence des raisons qui la justifient (art. 19 LVLEtr[^30] ).
 
 <sup>2</sup> Il est également l'autorité de réclamation au sens des articles 27 et 34 LVLEtr.
 
-###### Art. 27 Cour de droit administratif et public[^31]
+###### Art. 27 Cour de droit administratif et public[^32]
 
 <sup>1</sup> La Cour de droit administratif et public connaît des causes qui lui sont attribuées par l'article 92 LPA-VD[^9] .
 
@@ -250,25 +254,25 @@ arrête
 - estimation fiscale des immeubles (EF) ;
 - marchés publics (MP).
 
-###### Art. 30 Troisième Cour de droit administratif et public[^32]
+###### Art. 30 Troisième Cour de droit administratif et public[^33]
 
 <sup>1</sup> La troisième Cour de droit administratif et public connaît des recours dans les domaines suivants :
 
-- mesures administratives prises en application du titre deuxième de la LCR (CR)[^33] ;
+- mesures administratives prises en application du titre deuxième de la LCR (CR)[^34] ;
 - action sociale (PS) ;
-- séjour et établissement des étrangers, y compris les assignations à résidence et les interdictions de périmètre (art. 13 et 14 LVLEtr[^29] ) ainsi que la mise en oeuvre des expulsions judiciaires et les décisions sur leur report (art. 3 al. 1 ch. 3ter LVLEtr) (PE) ;
+- séjour et établissement des étrangers, y compris les assignations à résidence et les interdictions de périmètre (art. 13 et 14 LVLEtr[^30] ) ainsi que la mise en oeuvre des expulsions judiciaires et les décisions sur leur report (art. 3 al. 1 ch. 3ter LVLEtr) (PE) ;
 - bourses d'études et d'apprentissage (BO) ;
 - décisions incidentes du juge instructeur (RE).
 
 <sup>2</sup> Elle connaît en outre du contentieux qui n'est pas attribué à une autre section du Tribunal cantonal ou à une autre autorité (GE).
 
-<sup>3</sup> Un juge de la troisième Cour de droit administratif et public statue sur les demandes d'observation au sens de l'article 39e LASV[^34] (PS).
+<sup>3</sup> Un juge de la troisième Cour de droit administratif et public statue sur les demandes d'observation au sens de l'article 39e LASV[^35] (PS).
 
 ###### Art. 31 Répartition des affaires
 
 <sup>1</sup> En règle générale, les affaires sont attribuées au sein de chaque cour à tour de rôle, y compris aux présidents de cour.
 
-###### Art. 32 Juge instructeur[^35]
+###### Art. 32 Juge instructeur[^36]
 
 <sup>1</sup> Le juge auquel la cause est attribuée (art. 31) ordonne les mesures d'instruction nécessaires et préside la cour appelée à statuer.
 
@@ -306,13 +310,13 @@ arrête
 
 <sup>2</sup> Dans les causes qui lui sont déléguées et sous la direction du juge, le greffier conduit l'instruction, sous réserve des audiences et des inspections locales. Il prépare les projets de décisions et d'arrêts et met au net l'arrêt adopté par la section.
 
-###### Art. 36 Cour des assurance sociales, Tribunal arbitral des assurances[^36] – a) Attributions
+###### Art. 36 Cour des assurance sociales, Tribunal arbitral des assurances[^37] – a) Attributions
 
 <sup>1</sup> La Cour des assurances sociales connaît des causes qui lui sont attribuées par les articles 93 et 110 LPA-VD[^9] .
 
 <sup>2</sup> Le Tribunal arbitral des assurances, dont les attributions sont prévues par le droit fédéral (cf. art. 113 LPA-VD), est rattaché à la Cour des assurances sociales.
 
-###### Art. 37 b) Composition[^37]
+###### Art. 37 b) Composition[^38]
 
 <sup>1</sup> La Cour des assurances sociales statue à trois juges, à deux juges et un assesseur, ou à un juge et deux assesseurs, en fonction de la nécessité de connaissances techniques ou scientifiques, du degré de complexité de l'affaire ou de l'importance des questions juridiques à résoudre.
 
@@ -322,17 +326,17 @@ arrête
 
 <sup>4</sup> La Cour des assurances sociales statue à trois juges sur les recours contre des décisions incidentes notifiées séparément, dans les cas prévus à l'article 74, alinéa 4 LPA-VD, applicable par renvoi de l'article 99 LPA-VD.
 
-###### Art. 38 c) Coordination[^38]
+###### Art. 38 c) Coordination[^39]
 
 <sup>1</sup> Les questions juridiques de principe et les changements de jurisprudence sont discutés entre tous les juges de la cour. La solution adoptée par la majorité des juges de la cour lie tous les juges et assesseurs.
 
-###### Art. 39 Cour d'appel civile[^39]
+###### Art. 39 Cour d'appel civile[^40]
 
 <sup>1</sup> La Cour d'appel civile exerce les attributions que lui confère l'article 84 LOJV[^1] .
 
 <sup>2</sup> ...
 
-###### Art. 40 …[^40]
+###### Art. 40 …[^41]
 
 ## Section V Commissions d'examens
 
@@ -346,7 +350,7 @@ arrête
 
 ## Section VI Greffe
 
-###### Art. 42[^41]
+###### Art. 42[^42]
 
 <sup>1</sup> Le greffe est au service des cours et sections du Tribunal cantonal.
 
@@ -396,11 +400,11 @@ arrête
 
 <sup>1</sup> Si la loi ou le règlement n'en dispose pas autrement, l'ordre d'élection (art. 60 LOJV[^1] ) détermine le tour de rôle des juges, notamment dans les délibérations et les suppléances.
 
-###### Art. 49[^42]
+###### Art. 49[^43]
 
 <sup>1</sup> Toute cour ou section qui, à l'occasion d'une affaire qui lui est soumise, constate un manquement d'un magistrat ou collaborateur judiciaire, adresse une observation à l'intéressé, après avoir recueilli, le cas échéant, les renseignements nécessaires. Une copie de la lettre d'observation est remise, respectivement, à la Cour administrative ou au secrétaire général.
 
-<sup>2</sup> S'il lui paraît qu'une procédure disciplinaire se justifie, la cour ou la section en informe la Cour administrative, laquelle se saisit du cas, respectivement le transmet à l'autorité de surveillance ou au secrétaire général.
+<sup>2</sup> S'il lui paraît qu'une procédure disciplinaire se justifie, la cour ou la section en informe la Cour administrative, laquelle se saisit du cas, respectivement le transmet au Conseil de la magistrature ou au secrétaire général.
 
 ###### Art. 50
 
@@ -414,7 +418,7 @@ arrête
 
 <sup>2</sup> Il peut retirer la parole à l'avocat, à la partie ou au mandataire de celle-ci et, au besoin, faire évacuer la salle.
 
-###### Art. 52 …[^43]
+###### Art. 52 …[^44]
 
 ###### Art. 53
 
@@ -452,9 +456,9 @@ arrête
 
 <sup>1</sup> Le président établit l'ordre du jour des séances de la Cour plénière et le communique aux membres.
 
-###### Art. 61[^44]
+###### Art. 61[^45]
 
-<sup>1</sup> Le procès-verbal est tenu par le secrétaire général ou l'un de ses adjoints.
+<sup>1</sup> Le procès-verbal est tenu par le secrétaire général ou le secrétaire général adjoint.
 
 ###### Art. 62
 
@@ -474,13 +478,19 @@ arrête
 
 <sup>2</sup> Chaque juge présent dispose d'une voix délibérative.
 
-###### Art. 66 Mode de nomination[^45]
+###### Art. 66 Mode de nomination[^46]
 
-<sup>1</sup> Les nominations ont lieu au scrutin secret et à la majorité absolue des suffrages.
+<sup>1</sup> Les nominations ont lieu à bulletin secret et à la majorité absolue des suffrages.
 
 <sup>2</sup> Pour déterminer la majorité absolue, les bulletins blancs sont comptés.
 
 <sup>3</sup> Si, après deux tours de scrutin, il n'y a pas de majorité absolue, la Cour plénière surseoit à la nomination et procède selon l'article 25, alinéa 2 LOJV[^1] .
+
+###### Art. 66a Mode de désignation et d'élection[^47]
+
+<sup>1</sup> Les désignations et élections ont lieu à bulletin secret.
+
+<sup>2</sup> Le mode de scrutin est individuel et majoritaire à deux tours, soit majorité absolue au premier tour et majorité relative au deuxième tour. L'article 66 alinéa 2 du présent règlement est applicable pour le surplus.
 
 ## Section IV Cours et sections
 
@@ -490,15 +500,15 @@ arrête
 
 <sup>2</sup> Le juge atteste par sa signature apposée sur le dossier qu'il en a pris connaissance.
 
-###### Art. 68 …[^46]
+###### Art. 68 …[^48]
 
-###### Art. 69 …[^47]
+###### Art. 69 …[^49]
 
-###### Art. 70 …[^48]
+###### Art. 70 …[^50]
 
-###### Art. 71 …[^49]
+###### Art. 71 …[^51]
 
-###### Art. 72 Chambre des curatelles[^50]
+###### Art. 72 Chambre des curatelles[^52]
 
 <sup>1</sup> Lorsqu'une affaire est soumise à la Chambre des curatelles autrement que par voie de recours, le président, d'office ou sur réquisition, réunit tous les renseignements nécessaires et assigne, le cas échéant, les personnes dont l'audition lui paraît utile.
 
@@ -508,13 +518,13 @@ arrête
 
 <sup>1</sup> La Chambre statue toujours à huis clos.
 
-###### Art. 74 …[^51]
+###### Art. 74 …[^53]
 
-###### Art. 75 …[^52]
+###### Art. 75 …[^54]
 
-###### Art. 76 …[^53]
+###### Art. 76 …[^55]
 
-###### Art. 77 Cour de droit administratif et public et Cour des assurances sociales[^54]
+###### Art. 77 Cour de droit administratif et public et Cour des assurances sociales[^56]
 
 <sup>1</sup> La Cour de droit administratif et public et la Cour des assurances sociales siègent en audience publique si le juge instructeur a fixé des débats (art. 97 LPA-VD[^9] ). Elles délibèrent à huis clos.
 
@@ -530,7 +540,7 @@ arrête
 
 <sup>4</sup> Dans les dix jours qui suivent, le juge dont l'argumentation a été écartée lors de la délibération, totalement ou partiellement, que ce soit sur la solution retenue ou sur la motivation, peut rédiger un avis minoritaire qui est annexé au jugement ou à l'arrêt.
 
-###### Art. 79[^55]
+###### Art. 79[^57]
 
 <sup>1</sup> Sauf cas particulier, les jugements ou arrêts rendus en audience publique ou à huis clos sont communiqués d'office aux parties, dans toute leur teneur.
 
@@ -542,13 +552,13 @@ arrête
 
 # Chapitre III Disposition transitoire
 
-###### Art. 81 …[^56]
+###### Art. 81 …[^58]
 
-###### Art. 81a[^57]
+###### Art. 81a[^59]
 
-<sup>1</sup> La Cour de cassation pénale et le Tribunal d'accusation, tels que régis par les articles 17 et 26 ROTC[^58] dans leur teneur en vigueur jusqu'au 31 décembre 2010, restent compétents pour statuer sur les recours soumis au Code de procédure pénale du 12 septembre 1967 (CPP-VD[^12] ).
+<sup>1</sup> La Cour de cassation pénale et le Tribunal d'accusation, tels que régis par les articles 17 et 26 ROTC[^60] dans leur teneur en vigueur jusqu'au 31 décembre 2010, restent compétents pour statuer sur les recours soumis au Code de procédure pénale du 12 septembre 1967 (CPP-VD[^13] ).
 
-<sup>2</sup> La première et la seconde Chambre des recours, telles que régies par les articles 18 à 20 ROTC dans leur teneur en vigueur jusqu'au 31 décembre 2010, restent compétentes pour statuer sur les recours soumis au Code de procédure civile du 14 décembre 1966 (CPC-VD[^13] ).
+<sup>2</sup> La première et la seconde Chambre des recours, telles que régies par les articles 18 à 20 ROTC dans leur teneur en vigueur jusqu'au 31 décembre 2010, restent compétentes pour statuer sur les recours soumis au Code de procédure civile du 14 décembre 1966 (CPC-VD[^14] ).
 
 # Chapitre IV Disposition finale
 
@@ -565,60 +575,62 @@ arrête
 [^5]: Loi du 20.05.1957 sur la profession d'agent d'affaires breveté (BLV 179.11)
 [^6]: Loi du 01.12.1980 sur les dossiers de police judiciaire (BLV 133.17)
 [^7]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
-[^8]: Historique: Modif. 5 du 07.12.2010 (Modification Al. 1; entrée en vigueur au 01.01.2011) / Modif. 8 du 08.12.2015 (Modification Al. t,2; entrée en vigueur au 01.01.2016; Introduction Al. 3; entrée en vigueur au 01.01.2016) / Modif. 13 du 21.03.2023 (Modification tArt; entrée en vigueur au 01.04.2023; Abrogation Al. 1, c; entrée en vigueur au 01.04.2023; Introduction Art. 4a; entrée en vigueur au 01.04.2023; Introduction Art. 66a; entrée en vigueur au 01.04.2023)
+[^8]: Historique: Modif. 5 du 07.12.2010 (Modification Al. 1; entrée en vigueur au 01.01.2011) / Modif. 8 du 08.12.2015 (Modification Al. t,2; entrée en vigueur au 01.01.2016; Introduction Al. 3; entrée en vigueur au 01.01.2016) / Modif. 13 du 21.03.2023 (Modification tArt; entrée en vigueur au 01.04.2023; Abrogation Al. 1, c; entrée en vigueur au 01.04.2023)
 [^9]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^10]: Historique: Modif. 2 du 02.12.2008 (Modification Art. 6; entrée en vigueur au 01.01.2009) / Modif. 5 du 07.12.2010 (Modification Al. 1; entrée en vigueur au 01.01.2011) / Modif. 8 du 08.12.2015 (Modification Al. 1 b; entrée en vigueur au 01.01.2016) / Modif. 10 du 07.11.2017 (Introduction Al. 1d; entrée en vigueur au 01.01.2018)
-[^11]: Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
-[^12]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse ( BLV 312.01)
-[^13]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
-[^14]: Loi du 18.05.1955 d'application dans le Canton de Vaud de la loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (BLV 280.05)
-[^15]: Historique: Modif. 5 du 07.12.2010 (Modification Al. 1; entrée en vigueur au 01.01.2011; Abrogation Al. 2; entrée en vigueur au 01.01.2011)
-[^16]: Historique: Modif. 2 du 02.12.2008 (Abrogation Al. 5; entrée en vigueur au 01.01.2009)
-[^17]: Historique: Modif. 5 du 07.12.2010 (Modification Al. 1; entrée en vigueur au 01.01.2011)
-[^18]: Historique: Modif. 5 du 07.12.2010 (Modification Art. 17; entrée en vigueur au 01.01.2011)
-[^19]: Historique: Modif. 5 du 07.12.2010 (Modification Art. 18; entrée en vigueur au 01.01.2011) / Modif. 9 du 13.06.2017 (Modification Al. 3; entrée en vigueur au 01.09.2017; Abrogation Al. 3 c; entrée en vigueur au 01.09.2017)
-[^20]: Règlement du 29.09.1961 concernant l'engagement du bétail et la tenue des registres (BLV 211.45.1)
-[^21]: Historique: Modif. 5 du 07.12.2010 (Abrogation Art. 19; entrée en vigueur au 01.01.2011)
-[^22]: Historique: Modif. 3 du 10.03.2009 (Modification Al. 1; entrée en vigueur au 01.04.2009) / Modif. 5 du 07.12.2010 (Abrogation Art. 20; entrée en vigueur au 01.01.2011)
-[^23]: Historique: Modif. 5 du 07.12.2010 (Abrogation Art. 21; entrée en vigueur au 01.01.2011)
-[^24]: Historique: Modif. 1 du 24.06.2008 (Modification Al. 2; entrée en vigueur au 01.07.2008) / Modif. 4 du 05.05.2009 (Introduction Al. 1bis; entrée en vigueur au 01.07.2009) / Modif. 5 du 07.12.2010 (Modification Al. 1; entrée en vigueur au 01.01.2011) / Modif. 6 du 18.12.2012 (Modification Al. 1,1bis,t; entrée en vigueur au 01.01.2013; Abrogation Al. 2; entrée en vigueur au 01.01.2013)
-[^25]: Loi fédérale du 21.12.2007 sur l’enlèvement international d’enfants et les Conventions de La Haye sur la protection des enfants et des adultes (RS 211.222.32)
-[^26]: Historique: Modif. 5 du 07.12.2010 (Modification Al. 1; entrée en vigueur au 01.01.2011)
-[^27]: Ordonnance du 19.12.1910 concernant l'inscription des pactes de réserve de propriété (RS 211.413.1)
-[^28]: Historique: Modif. 5 du 07.12.2010 (Modification Art. 26; entrée en vigueur au 01.01.2011) / Modif. 7 du 30.06.2015 (Modification Al. 1; entrée en vigueur au 01.09.2015) / Modif. 9 du 13.06.2017 (Modification Al. 1; entrée en vigueur au 01.09.2017)
-[^29]: Loi du 29.08.1934 d'application dans le Canton de Vaud de la loi fédérale du 26.03.1931 sur le séjour et l'établissement des étrangers (BLV 142.11)
-[^30]: Historique: Modif. 9 du 13.06.2017 (Introduction Art. 26bis; entrée en vigueur au 01.09.2017)
-[^31]: Historique: Modif. 2 du 02.12.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009)
-[^32]: Historique: Modif. 9 du 13.06.2017 (Modification Al. 1; entrée en vigueur au 01.09.2017) / Modif. 12 du 25.02.2020 (Introduction Al. 3; entrée en vigueur au 01.03.2020) / Modif. 14 du 20.09.2023 (Introduction Al. 1, Tiret 6; entrée en vigueur au 01.10.2023)
-[^33]: Loi fédérale du 19.12.1958 sur la circulation routière (RS 741.01)
-[^34]: Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
-[^35]: Historique: Modif. 11 du 24.09.2019 (Abrogation Al. 3; entrée en vigueur au 01.11.2019)
-[^36]: Historique: Modif. 2 du 02.12.2008 (Modification Art. 36; entrée en vigueur au 01.01.2009)
-[^37]: Historique: Modif. 2 du 02.12.2008 (Modification Art. 37; entrée en vigueur au 01.01.2009)
-[^38]: Historique: Modif. 2 du 02.12.2008 (Modification Art. 38; entrée en vigueur au 01.01.2009)
-[^39]: Historique: Modif. 5 du 07.12.2010 (Modification Art. 39; entrée en vigueur au 01.01.2011)
-[^40]: Historique: Modif. 5 du 07.12.2010 (Abrogation Art. 40; entrée en vigueur au 01.01.2011)
-[^41]: Historique: Modif. 11 du 24.09.2019 (Modification Al. 2; entrée en vigueur au 01.11.2019; Introduction Al. 3-5; entrée en vigueur au 01.11.2019)
-[^42]: Historique: Modif. 13 du 21.03.2023 (Introduction Art. 4a; entrée en vigueur au 01.04.2023; Modification Al. 2; entrée en vigueur au 01.04.2023; Introduction Art. 66a; entrée en vigueur au 01.04.2023)
-[^43]: Historique: Modif. 5 du 07.12.2010 (Abrogation Art. 52; entrée en vigueur au 01.01.2011)
-[^44]: Historique: Modif. 13 du 21.03.2023 (Introduction Art. 4a; entrée en vigueur au 01.04.2023; Modification Al. 1; entrée en vigueur au 01.04.2023; Introduction Art. 66a; entrée en vigueur au 01.04.2023)
-[^45]: Historique: Modif. 13 du 21.03.2023 (Introduction Art. 4a; entrée en vigueur au 01.04.2023; Modification Al. 1; entrée en vigueur au 01.04.2023; Introduction Art. 66a; entrée en vigueur au 01.04.2023)
-[^46]: Historique: Modif. 5 du 07.12.2010 (Abrogation Art. 68; entrée en vigueur au 01.01.2011)
-[^47]: Historique: Modif. 5 du 07.12.2010 (Abrogation Art. 69; entrée en vigueur au 01.01.2011)
-[^48]: Historique: Modif. 5 du 07.12.2010 (Abrogation Art. 70; entrée en vigueur au 01.01.2011)
-[^49]: Historique: Modif. 5 du 07.12.2010 (Abrogation Art. 71; entrée en vigueur au 01.01.2011)
-[^50]: Historique: Modif. 6 du 18.12.2012 (Modification Art. 72; entrée en vigueur au 01.01.2013)
-[^51]: Historique: Modif. 5 du 07.12.2010 (Abrogation Art. 74; entrée en vigueur au 01.01.2011)
-[^52]: Historique: Modif. 5 du 07.12.2010 (Abrogation Art. 75; entrée en vigueur au 01.01.2011)
-[^53]: Historique: Modif. 5 du 07.12.2010 (Abrogation Art. 76; entrée en vigueur au 01.01.2011)
-[^54]: Historique: Modif. 2 du 02.12.2008 (Modification Art. 77; entrée en vigueur au 01.01.2009)
-[^55]: Historique: Modif. 9 du 13.06.2017 (Modification Al. 1; entrée en vigueur au 01.09.2017)
-[^56]: Historique: Modif. 2 du 02.12.2008 (Abrogation Art. 81; entrée en vigueur au 01.01.2009)
-[^57]: Historique: Modif. 5 du 07.12.2010 (Introduction Art. 81a; entrée en vigueur au 01.01.2011)
-[^58]: Règlement organique du Tribunal cantonal du 13.11.2007 ( BLV 173.31.1)
-[^59]: Loi du 12.12.1979 d’organisation judiciaire (BLV 173.01)
-[^60]: Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (BLV 172.31)
-[^61]: Loi du 20.05.1957 sur la profession d'agent d'affaires brevetés (BLV 179.11)
-[^62]: Règlement du 13.11.2007 d'administration de l'ordre judiciaire (BLV 173.01.3)
-[^63]: Loi du 18.05.1995 d'application dans le Canton de Vaud de la loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (BLV 280.05)
-[^64]: Loi du 12 décembre 1979 d'organisation judiciaire (BLV 173.01)
+[^10]: Historique: Modif. 13 du 21.03.2023 (Introduction Art. 4a; entrée en vigueur au 01.04.2023)
+[^11]: Historique: Modif. 2 du 02.12.2008 (Modification Art. 6; entrée en vigueur au 01.01.2009) / Modif. 5 du 07.12.2010 (Modification Al. 1; entrée en vigueur au 01.01.2011) / Modif. 8 du 08.12.2015 (Modification Al. 1 b; entrée en vigueur au 01.01.2016) / Modif. 10 du 07.11.2017 (Introduction Al. 1d; entrée en vigueur au 01.01.2018)
+[^12]: Abrogé et remplacé par Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^13]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse ( BLV 312.01)
+[^14]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^15]: Loi du 18.05.1955 d'application dans le Canton de Vaud de la loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (BLV 280.05)
+[^16]: Historique: Modif. 5 du 07.12.2010 (Modification Al. 1; entrée en vigueur au 01.01.2011; Abrogation Al. 2; entrée en vigueur au 01.01.2011)
+[^17]: Historique: Modif. 2 du 02.12.2008 (Abrogation Al. 5; entrée en vigueur au 01.01.2009)
+[^18]: Historique: Modif. 5 du 07.12.2010 (Modification Al. 1; entrée en vigueur au 01.01.2011)
+[^19]: Historique: Modif. 5 du 07.12.2010 (Modification Art. 17; entrée en vigueur au 01.01.2011)
+[^20]: Historique: Modif. 5 du 07.12.2010 (Modification Art. 18; entrée en vigueur au 01.01.2011) / Modif. 9 du 13.06.2017 (Modification Al. 3; entrée en vigueur au 01.09.2017; Abrogation Al. 3 c; entrée en vigueur au 01.09.2017)
+[^21]: Règlement du 29.09.1961 concernant l'engagement du bétail et la tenue des registres (BLV 211.45.1)
+[^22]: Historique: Modif. 5 du 07.12.2010 (Abrogation Art. 19; entrée en vigueur au 01.01.2011)
+[^23]: Historique: Modif. 3 du 10.03.2009 (Modification Al. 1; entrée en vigueur au 01.04.2009) / Modif. 5 du 07.12.2010 (Abrogation Art. 20; entrée en vigueur au 01.01.2011)
+[^24]: Historique: Modif. 5 du 07.12.2010 (Abrogation Art. 21; entrée en vigueur au 01.01.2011)
+[^25]: Historique: Modif. 1 du 24.06.2008 (Modification Al. 2; entrée en vigueur au 01.07.2008) / Modif. 4 du 05.05.2009 (Introduction Al. 1bis; entrée en vigueur au 01.07.2009) / Modif. 5 du 07.12.2010 (Modification Al. 1; entrée en vigueur au 01.01.2011) / Modif. 6 du 18.12.2012 (Modification Al. 1,1bis,t; entrée en vigueur au 01.01.2013; Abrogation Al. 2; entrée en vigueur au 01.01.2013)
+[^26]: Loi fédérale du 21.12.2007 sur l’enlèvement international d’enfants et les Conventions de La Haye sur la protection des enfants et des adultes (RS 211.222.32)
+[^27]: Historique: Modif. 5 du 07.12.2010 (Modification Al. 1; entrée en vigueur au 01.01.2011)
+[^28]: Ordonnance du 19.12.1910 concernant l'inscription des pactes de réserve de propriété (RS 211.413.1)
+[^29]: Historique: Modif. 5 du 07.12.2010 (Modification Art. 26; entrée en vigueur au 01.01.2011) / Modif. 7 du 30.06.2015 (Modification Al. 1; entrée en vigueur au 01.09.2015) / Modif. 9 du 13.06.2017 (Modification Al. 1; entrée en vigueur au 01.09.2017)
+[^30]: Loi du 29.08.1934 d'application dans le Canton de Vaud de la loi fédérale du 26.03.1931 sur le séjour et l'établissement des étrangers (BLV 142.11)
+[^31]: Historique: Modif. 9 du 13.06.2017 (Introduction Art. 26bis; entrée en vigueur au 01.09.2017)
+[^32]: Historique: Modif. 2 du 02.12.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009)
+[^33]: Historique: Modif. 9 du 13.06.2017 (Modification Al. 1; entrée en vigueur au 01.09.2017) / Modif. 12 du 25.02.2020 (Introduction Al. 3; entrée en vigueur au 01.03.2020) / Modif. 14 du 20.09.2023 (Introduction Al. 1, Tiret 6; entrée en vigueur au 01.10.2023)
+[^34]: Loi fédérale du 19.12.1958 sur la circulation routière (RS 741.01)
+[^35]: Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
+[^36]: Historique: Modif. 11 du 24.09.2019 (Abrogation Al. 3; entrée en vigueur au 01.11.2019)
+[^37]: Historique: Modif. 2 du 02.12.2008 (Modification Art. 36; entrée en vigueur au 01.01.2009)
+[^38]: Historique: Modif. 2 du 02.12.2008 (Modification Art. 37; entrée en vigueur au 01.01.2009)
+[^39]: Historique: Modif. 2 du 02.12.2008 (Modification Art. 38; entrée en vigueur au 01.01.2009)
+[^40]: Historique: Modif. 5 du 07.12.2010 (Modification Art. 39; entrée en vigueur au 01.01.2011)
+[^41]: Historique: Modif. 5 du 07.12.2010 (Abrogation Art. 40; entrée en vigueur au 01.01.2011)
+[^42]: Historique: Modif. 11 du 24.09.2019 (Modification Al. 2; entrée en vigueur au 01.11.2019; Introduction Al. 3-5; entrée en vigueur au 01.11.2019)
+[^43]: Historique: Modif. 13 du 21.03.2023 (Modification Al. 2; entrée en vigueur au 01.04.2023)
+[^44]: Historique: Modif. 5 du 07.12.2010 (Abrogation Art. 52; entrée en vigueur au 01.01.2011)
+[^45]: Historique: Modif. 13 du 21.03.2023 (Modification Al. 1; entrée en vigueur au 01.04.2023)
+[^46]: Historique: Modif. 13 du 21.03.2023 (Modification Al. 1; entrée en vigueur au 01.04.2023)
+[^47]: Historique: Modif. 13 du 21.03.2023 (Introduction tArt; entrée en vigueur au 01.04.2023; Introduction Al. 1-2; entrée en vigueur au 01.04.2023; Introduction Art. 66a; entrée en vigueur au 01.04.2023)
+[^48]: Historique: Modif. 5 du 07.12.2010 (Abrogation Art. 68; entrée en vigueur au 01.01.2011)
+[^49]: Historique: Modif. 5 du 07.12.2010 (Abrogation Art. 69; entrée en vigueur au 01.01.2011)
+[^50]: Historique: Modif. 5 du 07.12.2010 (Abrogation Art. 70; entrée en vigueur au 01.01.2011)
+[^51]: Historique: Modif. 5 du 07.12.2010 (Abrogation Art. 71; entrée en vigueur au 01.01.2011)
+[^52]: Historique: Modif. 6 du 18.12.2012 (Modification Art. 72; entrée en vigueur au 01.01.2013)
+[^53]: Historique: Modif. 5 du 07.12.2010 (Abrogation Art. 74; entrée en vigueur au 01.01.2011)
+[^54]: Historique: Modif. 5 du 07.12.2010 (Abrogation Art. 75; entrée en vigueur au 01.01.2011)
+[^55]: Historique: Modif. 5 du 07.12.2010 (Abrogation Art. 76; entrée en vigueur au 01.01.2011)
+[^56]: Historique: Modif. 2 du 02.12.2008 (Modification Art. 77; entrée en vigueur au 01.01.2009)
+[^57]: Historique: Modif. 9 du 13.06.2017 (Modification Al. 1; entrée en vigueur au 01.09.2017)
+[^58]: Historique: Modif. 2 du 02.12.2008 (Abrogation Art. 81; entrée en vigueur au 01.01.2009)
+[^59]: Historique: Modif. 5 du 07.12.2010 (Introduction Art. 81a; entrée en vigueur au 01.01.2011)
+[^60]: Règlement organique du Tribunal cantonal du 13.11.2007 ( BLV 173.31.1)
+[^61]: Loi du 12.12.1979 d’organisation judiciaire (BLV 173.01)
+[^62]: Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (BLV 172.31)
+[^63]: Loi du 20.05.1957 sur la profession d'agent d'affaires brevetés (BLV 179.11)
+[^64]: Règlement du 13.11.2007 d'administration de l'ordre judiciaire (BLV 173.01.3)
+[^65]: Loi du 18.05.1995 d'application dans le Canton de Vaud de la loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (BLV 280.05)
+[^66]: Loi du 12 décembre 1979 d'organisation judiciaire (BLV 173.01)
