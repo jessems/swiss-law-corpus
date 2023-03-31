@@ -3,594 +3,321 @@ jurisdiction: "GR"
 number: "210.350"
 title: "Notariatsverordnung"
 lang: "it"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/49164/it"
+version: "2023-04-01"
+source: "https://www.lexfind.ch/tolv/263072/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9278"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-210.350
+Ordinanza sul notariato \* (ONot)
 
-Ordinanza sul notariato * (ONot)
-del 26 aprile 2005 (stato 1 gennaio 2019)
+del 26 aprile 2005 (stato 1 aprile 2023)
 
 emanata dal Governo il 26 aprile 2005
-visto l'art. 50 della legge sul notariato1)
 
-1. Esame di notariato
-Art. 1
-Annuncio dell'esame
-1
-La Commissione notarile svolge ogni anno un esame di notariato. L'esame viene
-annunciato dalla Commissione notarile nel Foglio ufficiale cantonale.
-2
-La domanda di ammissione all'esame deve essere presentata alla Commissione
-notarile per la decisione sull'ammissione entro il termine annunciato, corredata del
-certificato grigionese di capacità per avvocati.
-Art. 2
-Svolgimento dell'esame
-1
-Viene prima sostenuto l'esame scritto. Esso dura una giornata intera e consiste
-nell'elaborazione di compiti (di regola nella stesura di atti). La Commissione notarile
-comunica i mezzi ausiliari ammessi.
-2
-L'esame orale dura almeno un'ora. Esso consiste nel rispondere a domande sul
-diritto notarile generale di Confederazione e Cantone, sul Codice civile svizzero con
-atti normativi affini e sul Codice svizzero delle obbligazioni. Non sono ammessi
-mezzi ausiliari.
-Art. 3
-Valutazione dell'esame
-1
-La valutazione dell'esame avviene con i voti 6 per ottimo, 5,5 per molto buono, 5
-per buono, 4,5 per soddisfacente, 4 per sufficiente, 3,5 per insufficiente, 3 per scarso
-e 2,5 e meno per molto scarso.
-2
-Viene ammesso all'esame orale soltanto chi nell'esame scritto raggiunge per ogni
-lavoro almeno il voto 3 e quale media almeno il voto 4.
+visto l'art. 50 della legge sul notariato[^1]
 
-1)
+# 1. Esame di notariato
 
-CSC 210.300
+###### Art. 1 Annuncio dell'esame
 
-* Tabelle con le modifiche in fondo all'atto normativo
+<sup>1</sup> La Commissione notarile svolge ogni anno un esame di notariato. L'esame viene annunciato dalla Commissione notarile nel Foglio ufficiale cantonale.
 
-1
+<sup>2</sup> La domanda di ammissione all'esame deve essere presentata alla Commissione notarile per la decisione sull'ammissione entro il termine annunciato, corredata del certificato grigionese di capacità per avvocati.
 
-210.350
-3
+###### Art. 2 Svolgimento dell'esame
 
-Per la valutazione globale finale viene attribuito lo stesso peso ai voti medi
-dell'esame scritto e ai voti dell'esame orale. Supera l'esame di notariato chi
-raggiunge un voto medio di almeno 4 in entrambi gli esami.
+<sup>1</sup> Viene prima sostenuto l'esame scritto. Esso dura una giornata intera e consiste nell'elaborazione di compiti (di regola nella stesura di atti). La Commissione notarile comunica i mezzi ausiliari ammessi.
 
-1a. Condizioni per la nomina di notai regionali *
-Art. 3a *
-Idoneità personale
-1
-L'idoneità personale dei notai regionali sussiste se questi ultimi:
-a)
-adempiono alle condizioni di cui all'articolo 16 capoverso 4 della legge sul
-notariato1);
-b)
-godono dell'esercizio dei diritti civili;
-c)
-non hanno subito condanne penali pronunciate per fatti incompatibili con
-l'attività di notaio regionale, salvo che tali condanne non figurino più negli
-estratti del casellario giudiziale destinati a privati;
-d)
-non sono gravati da attestati di carenza di beni.
-Art. 3b *
-Idoneità professionale
-1
-L'idoneità professionale dei notai regionali sussiste se questi ultimi dispongono di
-un diploma riconosciuto in diritto o in ambito fiduciario.
-2
-In casi eccezionali motivati è possibile derogare al requisito di un diploma
-riconosciuto, se è dimostrata una pluriennale attività pratica nel settore del notariato.
+<sup>2</sup> L'esame orale dura almeno un'ora. Esso consiste nel rispondere a domande sul diritto notarile generale di Confederazione e Cantone, sul Codice civile svizzero con atti normativi affini e sul Codice svizzero delle obbligazioni. Non sono ammessi mezzi ausiliari.
 
-2. Assunzione della funzione
-Art. 4
-Domanda di rilascio della patente
-1
-La domanda di rilascio della patente di notaio deve essere indirizzata al presidente
-della Commissione notarile unitamente ai seguenti documenti:
-a)
-certificato grigionese di capacità per notai;
-b)
-attestato di residenza in un comune grigionese;
-c)
-estratto del casellario giudiziale centrale;
-d)
-ricevuta del versamento della tassa di patente.
-Art. 5
-Tasse
-1
-Vengono riscosse le tasse seguenti: *
-a) * per l'esame
-b) * per la stesura del certificato di capacità
-c) * per la patente
+###### Art. 2a \* Interruzione dell'esame
 
-1)
+<sup>1</sup> Chi interrompe un esame deve comunicarlo senza indugio alla Commissione notarile e deve presentare a quest'ultima la documentazione necessaria come prova dell'esistenza di un grave motivo.
 
-2
+###### Art. 2b \* Comportamento disonesto
 
-CSC 210.300
+<sup>1</sup> Si comporta in modo disonesto chi sostiene l'esame di notariato con mezzi ausiliari non ammessi o non consegnati oppure con l'aiuto di terzi.
 
-fr. 1000. –
-fr. 200. –
-fr. 1000. –
+<sup>2</sup> È considerato impiego di mezzi ausiliari non ammessi in particolare il recare con sé mezzi di comunicazione o di informazione non ammessi.
 
-210.350
-Art. 6
-Modello di firma
-1
-Al momento dell'assunzione della funzione ogni notaio deposita la propria firma
-all'attenzione della Cancelleria dello Stato. L'esecuzione compete alla persona che
-procede al giuramento.
-Art. 7
-Timbro e sigillo
-1
-Ogni notaio riceve un timbro con il proprio nome e un sigillo. Le spese sono a suo
-carico.
-2
-Il timbro e il sigillo sono confezionati secondo le direttive della Commissione
-notarile. Il fabbricante è tenuto a rivolgersi esclusivamente alla Commissione
-notarile per incarichi e consegne.
-Art. 8
-Assicurazione di responsabilità civile
-1
-La somma garantita ammonta per ogni notaio ad almeno 10 000 000 di franchi per
-sinistro. Per i notai degli uffici del registro fondiario, la somma garantita è da
-intendersi per circondario del registro fondiario e sinistro. *
-2
-Nei limiti del contratto stipulato dal Cantone i notai possono scegliere
-un'assicurazione con una somma garantita più elevata. Una somma garantita più
-elevata va scelta in ogni caso, se il campo d'attività del notaio presenta un elevato
-potenziale di danno. *
-3
-I notai con patente, i notai regionali, nonché i circondari del registro fondiario
-devono sostenere autonomamente e in misura proporzionale la loro quota delle spese
-per l'assicurazione stipulata dal Cantone. La fatturazione annuale viene effettuata
-dall'Amministrazione delle finanze. *
+<sup>3</sup> Se si fa capo ad aiuto di terzi o se si utilizza un mezzo ausiliario non ammesso, il sorvegliante confisca senza indugio il mezzo ausiliario non ammesso, raccoglie le prove del comportamento non ammesso e informa la Commissione notarile.
 
-3. Verbali
-Art. 9
-Strumenti
-1
-Ogni notaio tiene un libro verbali A per legalizzazioni e un libro verbali B per
-documentazioni pubbliche.
-2
-Entrambi i libri verbali vengono allestiti secondo le direttive della Commissione
-notarile. Essi devono essere richiesti dal notaio a proprie spese alla Centrale
-cantonale stampati e materiale d’ufficio.
-3
-La Commissione notarile può ammettere registrazioni elettroniche al posto di
-tenute di libri ed emanare relative direttive.
-Art. 10
-Libro verbali A
-1
-Nel libro verbali A vengono subito iscritte tutte le legalizzazioni effettuate in ordine
-cronologico con:
-a)
-numero di registro progressivo;
-3
+###### Art. 3 Valutazione dell'esame
 
-210.350
-b)
-c)
-d)
-e)
+<sup>1</sup> La valutazione dell'esame avviene con i voti 6 per ottimo, 5,5 per molto buono, 5 per buono, 4,5 per soddisfacente, 4 per sufficiente, 3,5 per insufficiente, 3 per scarso e 2,5 e meno per molto scarso.
 
-data della legalizzazione (anno, mese, giorno);
-cognome, nome e domicilio del richiedente;
-oggetto della legalizzazione;
-in caso di legalizzazione della firma: cognome, nome e domicilio della
-persona interessata;
-f)
-tassa di legalizzazione.
-2
-Il documento recante la formula di legalizzazione deve essere munito della lettera
-del libro, dell'annata e del numero.
-Art. 11
-Libro verbali B
-1
-Nel libro verbali B vengono subito iscritte tutte le documentazioni pubbliche
-effettuate in ordine cronologico con:
-a)
-numero di registro progressivo;
-b)
-data della documentazione pubblica (anno, mese, giorno);
-c)
-cognome, nome e domicilio delle parti richiedenti l'atto;
-d)
-oggetto della documentazione pubblica;
-e)
-numero degli atti redatti in originale e nome del destinatario, se questi dati non
-sono contenuti nell'atto stesso.
-2
-Il libro verbali B deve essere completato con un registro separato contenente i nomi
-delle parti richiedenti l'atto
-3
-Il documento recante la formula di documentazione pubblica deve essere munito
-della lettera del libro, dell'annata e del numero.
+<sup>2</sup> Viene ammesso all'esame orale soltanto chi nell'esame scritto raggiunge per ogni lavoro almeno il voto 3 e quale media almeno il voto 4.
 
-4. Custodia
-Art. 12
-Atti e allegati
-1
-Il notaio deve custodire in ordine cronologico una copia originale firmata di ogni
-atto con i suoi allegati.
-2
-Sono considerati allegati i documenti che sono parte integrante dell'atto e che sono
-ad esso attaccati.
-Art. 13
-Documenti giustificativi
-1
-Il notaio deve prendere in consegna e custodire ordinatamente gli originali e le
-copie dei documenti giustificativi.
-2
-Sono considerati documenti giustificativi i documenti che sono stati presentati per
-singole documentazioni pubbliche e che non sono allegati (ad es. procure, estratti del
-registro, attestazioni, autorizzazioni di autorità o uffici).
+<sup>3</sup> Per la valutazione globale finale viene attribuito lo stesso peso ai voti medi dell'esame scritto e ai voti dell'esame orale. Supera l'esame di notariato chi raggiunge un voto medio di almeno 4 in entrambi gli esami.
 
-4
+# 1a. Condizioni per la nomina di notai regionali \*
 
-210.350
-Art. 14
-Luogo e durata
-1
-Il notaio deve custodire al sicuro e a tempo indeterminato i libri verbali A e B, gli
-originali degli atti con i loro allegati ed i documenti giustificativi, nonché il timbro e
-il sigillo. Essi rientrano nel segreto professionale.
+###### Art. 3a \* Idoneità personale
 
-5. Deposito al termine dell'attività
-Art. 15
-Notai con patente
-1
-Il notaio o i suoi eredi devono depositare, in presenza di un membro della
-Commissione notarile, tutto il materiale soggetto all'obbligo di custodia presso
-l'Archivio di Stato dei Grigioni.
-2
-La Commissione notarile può dispensare il notaio o i suoi eredi da questo obbligo,
-se un altro notaio con patente riprende tutto il materiale soggetto all'obbligo di
-deposito per custodirlo nella propria sede.
-3
-In ogni caso deve essere redatto un verbale di consegna e inviato alla Commissione
-notarile.
-Art. 16
-Notai regionali *
-1
-I notai regionali o i loro eredi devono depositare tutto il materiale soggetto
-all'obbligo di custodia presso la relativa regione oppure consegnarlo al successore, in
-presenza di un membro della Commissione notarile. *
-2
-Si applica per analogia l'articolo 15 capoverso 3.
-Art. 17
-Ufficiali del registro fondiario
-1
-Tutto il materiale soggetto all'obbligo di custodia rimane nel rispettivo ufficio del
-registro fondiario.
+<sup>1</sup> L'idoneità personale dei notai regionali sussiste se questi ultimi:
 
-6. Modifiche di atti
-Art. 18
+- a) adempiono alle condizioni di cui all'articolo 16 capoverso 4 della legge sul notariato[^2];
+- b) godono dell'esercizio dei diritti civili;
+- c) non hanno subito condanne penali pronunciate per fatti incompatibili con l'attività di notaio regionale, salvo che tali condanne non figurino più negli estratti del casellario giudiziale destinati a privati;
+- d) non sono gravati da attestati di carenza di beni.
 
-Modifiche e correzioni dell'atto in occasione della documentazione
-pubblica
-1
-Se le parti intendono apportare modifiche o correzioni all'atto loro sottoposto,
-queste devono essere effettuate in modo ben leggibile e incluse nella
-documentazione pubblica.
-2
-Il notaio deve munire ogni modifica del suo timbro, della firma e della data.
+###### Art. 3b \* Idoneità professionale
 
-5
+<sup>1</sup> L'idoneità professionale dei notai regionali sussiste se questi ultimi dispongono di un diploma riconosciuto in diritto o in ambito fiduciario.
 
-210.350
-Art. 19
-Eliminazione di vizi non concernenti elementi essenziali dell'atto
-1
-Se una volta eseguita la documentazione pubblica mancano indicazioni che
-secondo le prescrizioni del Codice civile svizzero non costituiscono né requisiti di
-validità né elementi essenziali, oppure tali indicazioni si rivelano inesatte, l'aggiunta
-o la modifica necessitano di una dichiarazione scritta della parte interessata, nella
-quale dichiari di averne preso atto e, nella misura in cui sia necessaria l'iscrizione in
-un registro, di aver acconsentito a questa nonostante la nuova situazione di fatto.
-2
-Le aggiunte o le modifiche devono essere comunicate a tutte le parti.
-Art. 20
-Eliminazione di vizi di tecnica dei registri
-1
-Se una volta eseguita la documentazione pubblica mancano indicazioni aventi
-esclusivamente carattere di tecnica dei registri, come le indicazioni concernenti il
-comune d'origine o la data di nascita o la designazione del titolo d'acquisto, oppure
-tali indicazioni si rivelano inesatte, il notaio può apportare di propria iniziativa le
-relative aggiunte o correzioni sull'atto pubblico e attestarne l'esecuzione con il
-timbro, la firma e la data.
+<sup>2</sup> In casi eccezionali motivati è possibile derogare al requisito di un diploma riconosciuto, se è dimostrata una pluriennale attività pratica nel settore del notariato.
 
-7. Tasse e indennità della Commissione notarile
-Art. 21
-Tasse per ispezioni
-1
-La Commissione notarile fattura ai notai le ispezioni a seconda del dispendio.
-2
-I lavori di ispezione devono essere indennizzati secondo il tempo impiegato sulla
-base di una tariffa oraria di 200 franchi. *
-3
-…*
-Art. 21a *
-Tasse per atti d'ufficio e decisioni
-1
-Per quanto la presente ordinanza non contenga una regolamentazione delle tasse, le
-spese di procedura per atti ufficiali e decisioni della Commissione notarile si
-conformano alle disposizioni generali vigenti per le autorità amministrative
-cantonali.
-2
-L'importo massimo delle tasse si conforma alla legge sul notariato.
-Art. 22
-Indennità e spese
-1
-I membri della Commissione notarile ricevono una diaria di 500 franchi. Se
-l'impegno compreso il tempo di trasferta dura meno di quattro ore, viene versata
-soltanto metà della diaria. *
-2
-Il Governo può versare al presidente della Commissione notarile un'indennità di
-presidenza a seconda della spesa di quest'ultimo.
-2bis
-L'attività dell'ispettore notarile viene indennizzata sulla base di una tariffa oraria
-di 150 franchi. *
-6
+# 2. Assunzione della funzione
 
-210.350
-3
+###### Art. 4 Domanda di rilascio della patente
 
-Per il resto si applicano per analogia le disposizioni dell'ordinanza per i
-collaboratori a titolo accessorio del Cantone dei Grigioni 1). *
+<sup>1</sup> La domanda di rilascio della patente di notaio deve essere indirizzata al presidente della Commissione notarile unitamente ai seguenti documenti:
 
-8. Disposizioni finali
-Art. 23
+- a) certificato grigionese di capacità per notai;
+- b) attestato di residenza in un comune grigionese;
+- c) estratto del casellario giudiziale centrale;
+- d) ricevuta del versamento della tassa di patente.
 
-Modifica del diritto previgente2)
+###### Art. 5 Tasse
 
-Art. 24
-Abrogazione del diritto previgente, entrata in vigore
-1
-La presente ordinanza è posta in vigore 3) dal Governo.
-2
-A questa data vengono abrogate le disposizioni di attuazione dell'ordinanza sul
-notariato del 3 aprile 1959.
+<sup>1</sup> Vengono riscosse le tasse seguenti: \*
 
-1)
-2)
-3)
+- a) \* per l'esame fr. 1000. –
+- b) \* per la stesura del certificato di capacità fr. 200. –
+- c) \* per la patente fr. 1000. –
 
-CSC 170.420
-Le modifiche del diritto previgente non vengono indicate.
-Posta in vigore il 1° mag. 2005 con DG del 26 apr. 2005
+###### Art. 6 Modello di firma
 
-7
+<sup>1</sup> Al momento dell'assunzione della funzione ogni notaio deposita la propria firma all'attenzione della Cancelleria dello Stato. L'esecuzione compete alla persona che procede al giuramento.
 
-210.350
+###### Art. 7 Timbro, sigillo e Registro svizzero dei pubblici ufficiali \*
+
+<sup>1</sup> Ogni notaio riceve un timbro con il proprio nome e un sigillo. Inoltre può richiedere l'iscrizione nel Registro svizzero dei pubblici ufficiali. Le spese sono a suo carico. \*
+
+<sup>2</sup> Il timbro e il sigillo sono confezionati secondo le direttive della Commissione notarile. Il fabbricante è tenuto a rivolgersi esclusivamente alla Commissione notarile per incarichi e consegne.
+
+<sup>3</sup> Se l'abilitazione all'esercizio della professione di notaio si estingue o viene revocata, la Commissione notarile ritira il timbro e il sigillo e cancella l'iscrizione del notaio dal Registro svizzero dei pubblici ufficiali. \*
+
+###### Art. 8 Assicurazione di responsabilità civile
+
+<sup>1</sup> La somma garantita ammonta per ogni notaio ad almeno 10 000 000 di franchi per sinistro. Per i notai degli uffici del registro fondiario, la somma garantita è da intendersi per circondario del registro fondiario e sinistro. \*
+
+<sup>2</sup> Nei limiti del contratto stipulato dal Cantone i notai possono scegliere un'assicurazione con una somma garantita più elevata. Una somma garantita più elevata va scelta in ogni caso, se il campo d'attività del notaio presenta un elevato potenziale di danno. \*
+
+<sup>3</sup> I notai con patente, i notai regionali, nonché i circondari del registro fondiario devono sostenere autonomamente e in misura proporzionale la loro quota delle spese per l'assicurazione stipulata dal Cantone. La fatturazione annuale viene effettuata dall'Amministrazione delle finanze. \*
+
+# 2a. Documentazione pubblica \*
+
+###### Art. 8a \* Documentazione pubblica di decisioni di assemblee o sedute
+
+<sup>1</sup> Se decisioni da documentare pubblicamente vengono prese in occasione di assemblee o sedute che si svolgono in uno o più luoghi, il notaio è competente per la loro documentazione pubblica se almeno uno di questi luoghi si trova nel Cantone dei Grigioni. Il notaio assiste a queste assemblee o sedute insieme al presidente in uno dei luoghi situati nel Cantone dei Grigioni.
+
+<sup>2</sup> Se decisioni da documentare pubblicamente vengono prese in occasione di assemblee o sedute che si tengono senza luogo di riunione fisico, il notaio è competente per la loro documentazione pubblica se durante le assemblee o le riunioni egli si trova nel Cantone dei Grigioni.
+
+<sup>3</sup> Il notaio si assicura di poter osservare personalmente e senza interruzioni lo svolgimento delle assemblee o delle sedute e le constatazioni del presidente.
+
+# 3. Verbali
+
+###### Art. 9 Strumenti
+
+<sup>1</sup> Ogni notaio tiene un libro verbali A per legalizzazioni e un libro verbali B per documentazioni pubbliche.
+
+<sup>2</sup> Entrambi i libri verbali vengono allestiti secondo le direttive della Commissione notarile. Essi devono essere richiesti dal notaio a proprie spese alla Centrale cantonale stampati e materiale d’ufficio.
+
+<sup>3</sup> La Commissione notarile può ammettere registrazioni elettroniche al posto di tenute di libri ed emanare relative direttive.
+
+###### Art. 10 Libro verbali A
+
+<sup>1</sup> Nel libro verbali A vengono subito iscritte tutte le legalizzazioni effettuate in ordine cronologico con:
+
+- a) numero di registro progressivo;
+- b) data della legalizzazione (anno, mese, giorno);
+- c) cognome, nome e domicilio del richiedente;
+- d) oggetto della legalizzazione;
+- e) in caso di legalizzazione della firma: cognome, nome e domicilio della persona interessata;
+- f) tassa di legalizzazione.
+
+<sup>2</sup> Il documento recante la formula di legalizzazione deve essere munito della lettera del libro, dell'annata e del numero.
+
+###### Art. 11 Libro verbali B
+
+<sup>1</sup> Nel libro verbali B vengono subito iscritte tutte le documentazioni pubbliche effettuate in ordine cronologico con:
+
+- a) numero di registro progressivo;
+- b) data della documentazione pubblica (anno, mese, giorno);
+- c) cognome, nome e domicilio delle parti richiedenti l'atto;
+- d) oggetto della documentazione pubblica;
+- e) numero degli atti redatti in originale e nome del destinatario, se questi dati non sono contenuti nell'atto stesso.
+
+<sup>2</sup> Il libro verbali B deve essere completato con un registro separato contenente i nomi delle parti richiedenti l'atto
+
+<sup>3</sup> Il documento recante la formula di documentazione pubblica deve essere munito della lettera del libro, dell'annata e del numero.
+
+# 4. Custodia
+
+###### Art. 12 Atti e allegati
+
+<sup>1</sup> Il notaio deve custodire in ordine cronologico una copia originale firmata di ogni atto con i suoi allegati.
+
+<sup>2</sup> Sono considerati allegati i documenti che sono parte integrante dell'atto e che sono ad esso attaccati.
+
+###### Art. 13 Documenti giustificativi
+
+<sup>1</sup> Il notaio deve prendere in consegna e custodire ordinatamente gli originali e le copie dei documenti giustificativi.
+
+<sup>2</sup> Sono considerati documenti giustificativi i documenti che sono stati presentati per singole documentazioni pubbliche e che non sono allegati (ad es. procure, estratti del registro, attestazioni, autorizzazioni di autorità o uffici).
+
+###### Art. 14 Luogo e durata
+
+<sup>1</sup> Il notaio deve custodire al sicuro e a tempo indeterminato i libri verbali A e B, gli originali degli atti con i loro allegati ed i documenti giustificativi, nonché il timbro e il sigillo. Essi rientrano nel segreto professionale.
+
+# 5. Deposito al termine dell'attività
+
+###### Art. 15 Notai con patente
+
+<sup>1</sup> Il notaio o i suoi eredi devono depositare, in presenza di un membro della Commissione notarile, tutto il materiale soggetto all'obbligo di custodia presso l'Archivio di Stato dei Grigioni.
+
+<sup>2</sup> La Commissione notarile può dispensare il notaio o i suoi eredi da questo obbligo, se un altro notaio con patente riprende tutto il materiale soggetto all'obbligo di deposito per custodirlo nella propria sede.
+
+<sup>3</sup> In ogni caso deve essere redatto un verbale di consegna e inviato alla Commissione notarile.
+
+###### Art. 16 Notai regionali \*
+
+<sup>1</sup> I notai regionali o i loro eredi devono depositare tutto il materiale soggetto all'obbligo di custodia presso la relativa regione oppure consegnarlo al successore, in presenza di un membro della Commissione notarile. \*
+
+<sup>2</sup> Si applica per analogia l'articolo 15 capoverso 3.
+
+###### Art. 17 Ufficiali del registro fondiario
+
+<sup>1</sup> Tutto il materiale soggetto all'obbligo di custodia rimane nel rispettivo ufficio del registro fondiario.
+
+# 6. Modifiche di atti
+
+###### Art. 18 Modifiche e correzioni dell'atto in occasione della documentazione pubblica
+
+<sup>1</sup> Se le parti intendono apportare modifiche o correzioni all'atto loro sottoposto, queste devono essere effettuate in modo ben leggibile e incluse nella documentazione pubblica.
+
+<sup>2</sup> Il notaio deve munire ogni modifica del suo timbro, della firma e della data.
+
+###### Art. 19 Eliminazione di vizi non concernenti elementi essenziali dell'atto
+
+<sup>1</sup> Se una volta eseguita la documentazione pubblica mancano indicazioni che secondo le prescrizioni del Codice civile svizzero non costituiscono né requisiti di validità né elementi essenziali, oppure tali indicazioni si rivelano inesatte, l'aggiunta o la modifica necessitano di una dichiarazione scritta della parte interessata, nella quale dichiari di averne preso atto e, nella misura in cui sia necessaria l'iscrizione in un registro, di aver acconsentito a questa nonostante la nuova situazione di fatto.
+
+<sup>2</sup> Le aggiunte o le modifiche devono essere comunicate a tutte le parti.
+
+###### Art. 20 Eliminazione di vizi di tecnica dei registri
+
+<sup>1</sup> Se una volta eseguita la documentazione pubblica mancano indicazioni aventi esclusivamente carattere di tecnica dei registri, come le indicazioni concernenti il comune d'origine o la data di nascita o la designazione del titolo d'acquisto, oppure tali indicazioni si rivelano inesatte, il notaio può apportare di propria iniziativa le relative aggiunte o correzioni sull'atto pubblico e attestarne l'esecuzione con il timbro, la firma e la data.
+
+# 7. Tasse e indennità \*
+
+###### Art. 21 Tasse per ispezioni
+
+<sup>1</sup> La Commissione notarile fattura ai notai le ispezioni a seconda del dispendio.
+
+<sup>2</sup> I lavori di ispezione devono essere indennizzati secondo il tempo impiegato sulla base di una tariffa oraria di 200 franchi. \*
+
+<sup>3</sup> … \*
+
+###### Art. 21a \* Tasse per atti d'ufficio e decisioni
+
+<sup>1</sup> Per quanto la presente ordinanza non contenga una regolamentazione delle tasse, le spese di procedura per atti ufficiali e decisioni della Commissione notarile si conformano alle disposizioni generali vigenti per le autorità amministrative cantonali.
+
+<sup>2</sup> L'importo massimo delle tasse si conforma alla legge sul notariato.
+
+###### Art. 22 Indennità e spese
+
+<sup>1</sup> I membri della Commissione notarile ricevono una diaria di 500 franchi. Se l'impegno compreso il tempo di trasferta dura meno di quattro ore, viene versata soltanto metà della diaria. \*
+
+<sup>2</sup> Il Governo può versare al presidente della Commissione notarile un'indennità di presidenza dipendente dalle spese. \*
+
+<sup>2bis</sup> L'attività dell'ispettore notarile viene indennizzata sulla base di una tariffa oraria di 150 franchi. \*
+
+<sup>3</sup> Per il resto si applicano per analogia le disposizioni dell'ordinanza per i collaboratori a titolo accessorio del Cantone dei Grigioni[^3]. \*
+
+# 8. Disposizioni finali
+
+###### Art. 23 Modifica del diritto previgente[^4]
+
+###### Art. 24 Abrogazione del diritto previgente, entrata in vigore
+
+<sup>1</sup> La presente ordinanza è posta in vigore[^5] dal Governo.
+
+<sup>2</sup> A questa data vengono abrogate le disposizioni di attuazione dell'ordinanza sul notariato del 3 aprile 1959.
 
 Tabella modifiche - Secondo decisione
-Decisione
-26.04.2005
-12.12.2006
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-06.11.2018
-06.11.2018
-06.11.2018
-06.11.2018
 
-8
-
-Entrata in vigore
-01.05.2005
-01.01.2007
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2019
-01.01.2019
-01.01.2019
-01.01.2019
-
-Elemento
-atto normativo
-Art. 21a
-titolo dell'atto normativo
-Titolo 1a.
-Art. 3a
-Art. 3b
-Art. 5 cpv. 1
-Art. 5 cpv. 1, a)
-Art. 5 cpv. 1, b)
-Art. 5 cpv. 1, c)
-Art. 8 cpv. 1
-Art. 8 cpv. 2
-Art. 8 cpv. 3
-Art. 16
-Art. 16 cpv. 1
-Art. 22 cpv. 3
-Art. 21 cpv. 2
-Art. 21 cpv. 3
-Art. 22 cpv. 1
-Art. 22 cpv. 2bis
-
-Cambiamento
-prima versione
-introduzione
-modifica
-introduzione
-introduzione
-introduzione
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica titolo
-modifica
-modifica
-modifica
-abrogazione
-modifica
-introduzione
-
-Rimando AGS
-2015-044
-2015-044
-2015-044
-2015-044
-2015-044
-2015-044
-2015-044
-2015-044
-2015-044
-2015-044
-2015-044
-2015-044
-2015-044
-2015-044
-2018-017
-2018-017
-2018-017
-2018-017
-
-210.350
+| Decisione | Entrata in vigore | Elemento | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| 26.04.2005 | 01.05.2005 | atto normativo | prima versione | - |
+| 12.12.2006 | 01.01.2007 | Art. 21a | introduzione | - |
+| 01.12.2015 | 01.01.2016 | titolo dell'atto normativo | modifica | 2015-044 |
+| 01.12.2015 | 01.01.2016 | Titolo 1a. | introduzione | 2015-044 |
+| 01.12.2015 | 01.01.2016 | Art. 3a | introduzione | 2015-044 |
+| 01.12.2015 | 01.01.2016 | Art. 3b | introduzione | 2015-044 |
+| 01.12.2015 | 01.01.2016 | Art. 5 cpv. 1 | modifica | 2015-044 |
+| 01.12.2015 | 01.01.2016 | Art. 5 cpv. 1, a) | modifica | 2015-044 |
+| 01.12.2015 | 01.01.2016 | Art. 5 cpv. 1, b) | modifica | 2015-044 |
+| 01.12.2015 | 01.01.2016 | Art. 5 cpv. 1, c) | modifica | 2015-044 |
+| 01.12.2015 | 01.01.2016 | Art. 8 cpv. 1 | modifica | 2015-044 |
+| 01.12.2015 | 01.01.2016 | Art. 8 cpv. 2 | modifica | 2015-044 |
+| 01.12.2015 | 01.01.2016 | Art. 8 cpv. 3 | modifica | 2015-044 |
+| 01.12.2015 | 01.01.2016 | Art. 16 | modifica titolo | 2015-044 |
+| 01.12.2015 | 01.01.2016 | Art. 16 cpv. 1 | modifica | 2015-044 |
+| 01.12.2015 | 01.01.2016 | Art. 22 cpv. 3 | modifica | 2015-044 |
+| 06.11.2018 | 01.01.2019 | Art. 21 cpv. 2 | modifica | 2018-017 |
+| 06.11.2018 | 01.01.2019 | Art. 21 cpv. 3 | abrogazione | 2018-017 |
+| 06.11.2018 | 01.01.2019 | Art. 22 cpv. 1 | modifica | 2018-017 |
+| 06.11.2018 | 01.01.2019 | Art. 22 cpv. 2<sup>bis</sup> | introduzione | 2018-017 |
+| 04.04.2023 | 01.04.2023 | Art. 2a | introduzione | 2023-010 |
+| 04.04.2023 | 01.04.2023 | Art. 2b | introduzione | 2023-010 |
+| 04.04.2023 | 01.04.2023 | Art. 7 | modifica titolo | 2023-010 |
+| 04.04.2023 | 01.04.2023 | Art. 7 cpv. 1 | modifica | 2023-010 |
+| 04.04.2023 | 01.04.2023 | Art. 7 cpv. 3 | introduzione | 2023-010 |
+| 04.04.2023 | 01.04.2023 | Titolo 2a. | introduzione | 2023-010 |
+| 04.04.2023 | 01.04.2023 | Art. 8a | introduzione | 2023-010 |
+| 04.04.2023 | 01.04.2023 | Titolo 7. | modifica | 2023-010 |
+| 04.04.2023 | 01.04.2023 | Art. 22 cpv. 2 | modifica | 2023-010 |
+| 04.04.2023 | 01.04.2023 | Art. 22 cpv. 2<sup>bis</sup> | modifica | 2023-010 |
 
 Tabella modifiche - Secondo articolo
-Elemento
-atto normativo
-titolo dell'atto normativo
-Titolo 1a.
-Art. 3a
-Art. 3b
-Art. 5 cpv. 1
-Art. 5 cpv. 1, a)
-Art. 5 cpv. 1, b)
-Art. 5 cpv. 1, c)
-Art. 8 cpv. 1
-Art. 8 cpv. 2
-Art. 8 cpv. 3
-Art. 16
-Art. 16 cpv. 1
-Art. 21 cpv. 2
-Art. 21 cpv. 3
-Art. 21a
-Art. 22 cpv. 1
-Art. 22 cpv. 2bis
-Art. 22 cpv. 3
 
-Decisione
-26.04.2005
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-01.12.2015
-06.11.2018
-06.11.2018
-12.12.2006
-06.11.2018
-06.11.2018
-01.12.2015
+| Elemento | Decisione | Entrata in vigore | Cambiamento | Rimando AGS |
+|---|---|---|---|---|
+| atto normativo | 26.04.2005 | 01.05.2005 | prima versione | - |
+| titolo dell'atto normativo | 01.12.2015 | 01.01.2016 | modifica | 2015-044 |
+| Art. 2a | 04.04.2023 | 01.04.2023 | introduzione | 2023-010 |
+| Art. 2b | 04.04.2023 | 01.04.2023 | introduzione | 2023-010 |
+| Titolo 1a. | 01.12.2015 | 01.01.2016 | introduzione | 2015-044 |
+| Art. 3a | 01.12.2015 | 01.01.2016 | introduzione | 2015-044 |
+| Art. 3b | 01.12.2015 | 01.01.2016 | introduzione | 2015-044 |
+| Art. 5 cpv. 1 | 01.12.2015 | 01.01.2016 | modifica | 2015-044 |
+| Art. 5 cpv. 1, a) | 01.12.2015 | 01.01.2016 | modifica | 2015-044 |
+| Art. 5 cpv. 1, b) | 01.12.2015 | 01.01.2016 | modifica | 2015-044 |
+| Art. 5 cpv. 1, c) | 01.12.2015 | 01.01.2016 | modifica | 2015-044 |
+| Art. 7 | 04.04.2023 | 01.04.2023 | modifica titolo | 2023-010 |
+| Art. 7 cpv. 1 | 04.04.2023 | 01.04.2023 | modifica | 2023-010 |
+| Art. 7 cpv. 3 | 04.04.2023 | 01.04.2023 | introduzione | 2023-010 |
+| Art. 8 cpv. 1 | 01.12.2015 | 01.01.2016 | modifica | 2015-044 |
+| Art. 8 cpv. 2 | 01.12.2015 | 01.01.2016 | modifica | 2015-044 |
+| Art. 8 cpv. 3 | 01.12.2015 | 01.01.2016 | modifica | 2015-044 |
+| Titolo 2a. | 04.04.2023 | 01.04.2023 | introduzione | 2023-010 |
+| Art. 8a | 04.04.2023 | 01.04.2023 | introduzione | 2023-010 |
+| Art. 16 | 01.12.2015 | 01.01.2016 | modifica titolo | 2015-044 |
+| Art. 16 cpv. 1 | 01.12.2015 | 01.01.2016 | modifica | 2015-044 |
+| Titolo 7. | 04.04.2023 | 01.04.2023 | modifica | 2023-010 |
+| Art. 21 cpv. 2 | 06.11.2018 | 01.01.2019 | modifica | 2018-017 |
+| Art. 21 cpv. 3 | 06.11.2018 | 01.01.2019 | abrogazione | 2018-017 |
+| Art. 21a | 12.12.2006 | 01.01.2007 | introduzione | - |
+| Art. 22 cpv. 1 | 06.11.2018 | 01.01.2019 | modifica | 2018-017 |
+| Art. 22 cpv. 2 | 04.04.2023 | 01.04.2023 | modifica | 2023-010 |
+| Art. 22 cpv. 2<sup>bis</sup> | 06.11.2018 | 01.01.2019 | introduzione | 2018-017 |
+| Art. 22 cpv. 2<sup>bis</sup> | 04.04.2023 | 01.04.2023 | modifica | 2023-010 |
+| Art. 22 cpv. 3 | 01.12.2015 | 01.01.2016 | modifica | 2015-044 |
 
-Entrata in vigore
-01.05.2005
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2019
-01.01.2019
-01.01.2007
-01.01.2019
-01.01.2019
-01.01.2016
-
-Cambiamento
-prima versione
-modifica
-introduzione
-introduzione
-introduzione
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica
-modifica titolo
-modifica
-modifica
-abrogazione
-introduzione
-modifica
-introduzione
-modifica
-
-Rimando AGS
-2015-044
-2015-044
-2015-044
-2015-044
-2015-044
-2015-044
-2015-044
-2015-044
-2015-044
-2015-044
-2015-044
-2015-044
-2015-044
-2018-017
-2018-017
-2018-017
-2018-017
-2015-044
-
-9
+[^1]: CSC 210.300
+[^2]: CSC 210.300
+[^3]: CSC 170.420
+[^4]: Le modifiche del diritto previgente non vengono indicate.
+[^5]: Posta in vigore il 1° mag. 2005 con DG del 26 apr. 2005
