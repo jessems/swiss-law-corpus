@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/748"
 title: "Verordnung vom 24. November 2004 über die medizinische Beurteilung der Militärdiensttauglichkeit und der Militärdienstfähigkeit (VMBM)"
 short: "VMBM"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/748/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2004-748-20230101-de-xml-3.xml"
+version: "2023-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/748/20230401/de/xml/fedlex-data-admin-ch-eli-cc-2004-748-20230401-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die medizinische Beurteilung <br>der Militärdiensttauglich
 
 (VMBM)[^1]
 
-vom 24. November 2004 (Stand am 1. Januar 2023)
+vom 24. November 2004 (Stand am 1. April 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -112,7 +112,7 @@ Alle Wahrnehmungen anlässlich der medizinischen Beurteilung der Militärdienstt
 
 ###### Art. 12[^15] Bearbeitung von Daten
 
-Die Sanität der LBA bearbeitet die Personendaten nach den Artikeln 6 und 7 der Verordnung vom 16. Dezember 2009[^16] über die militärischen Informationssysteme.
+Die Sanität der LBA bearbeitet die Personendaten nach den Artikeln 6 und 7 der Verordnung vom 16. Dezember 2009[^16] über militärische und andere Informationssysteme im VBS.
 
 ###### Art. 13[^17]
 
@@ -193,8 +193,7 @@ Die Entscheide der UC betreffend die Militärdiensttauglichkeit lauten wie folgt
 ## 4. Entscheid der Spezial UC
 
 - *«Militärdiensttauglich nur für besondere Funktionen, mit Auflagen, schiessuntauglich»:*
-
-Die beurteilte Person müsste grundsätzlich aus medizinischen Gründen militär- und schutzdienstuntauglich erklärt werden. Falls sie ersatzpflichtig ist oder sich der Armee freiwillig als zugeteilte oder zugewiesene Person zur Verfügung stellen will und ihren Dienstwillen ausdrücklich schriftlich bekundet hat, kann sie von einer speziell gebildeten UC als Betriebssoldat oder Betriebssoldatin in eine Formation Ausbildung und Support Betriebssoldat und Betriebssoldatin (Betriebsdetachement) eingeteilt werden. Die Anforderungen des Dienstes müssen auf die zivile Tätigkeit sowie die körperlichen und geistigen Fähigkeiten der betroffenen Person abgestimmt werden. Der vorsitzende Arzt oder die vorsitzende Ärztin der UC kann verbindliche Auflagen für die Dienstausübung machen. Als Auflagen immer zu prüfen sind folgende Punkte: Sportaktivitäten und die Notwendigkeit zu Hause zu übernachten. Die betroffene Person erhält keine persönliche Waffe bzw. muss diese abgeben.
+- Die beurteilte Person müsste grundsätzlich aus medizinischen Gründen militär- und schutzdienstuntauglich erklärt werden. Falls sie ersatzpflichtig ist oder sich der Armee freiwillig als zugeteilte oder zugewiesene Person zur Verfügung stellen will und ihren Dienstwillen ausdrücklich schriftlich bekundet hat, kann sie von einer speziell gebildeten UC als Betriebssoldat oder Betriebssoldatin in eine Formation Ausbildung und Support Betriebssoldat und Betriebssoldatin (Betriebsdetachement) eingeteilt werden. Die Anforderungen des Dienstes müssen auf die zivile Tätigkeit sowie die körperlichen und geistigen Fähigkeiten der betroffenen Person abgestimmt werden. Der vorsitzende Arzt oder die vorsitzende Ärztin der UC kann verbindliche Auflagen für die Dienstausübung machen. Als Auflagen immer zu prüfen sind folgende Punkte: Sportaktivitäten und die Notwendigkeit zu Hause zu übernachten. Die betroffene Person erhält keine persönliche Waffe bzw. muss diese abgeben.
 
 ## 5. Kombinationsentscheide
 
@@ -230,7 +229,7 @@ Anhang 3
 [^12]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7397). Berichtigung vom 16. Jan. 2018 (AS 2018 85).
 [^13]: Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6493).
 [^14]: Fassung gemäss Anhang 36 Ziff. 4 der V vom 16. Dez. 2009 über die militärischen Informationssysteme, in Kraft seit 1. Jan. 2010 (AS 2009 6667).
-[^15]: Fassung gemäss Ziff. I 7 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5971).
+[^15]: Fassung gemäss Anhang Ziff. 5 der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
 [^16]: SR 510.911
 [^17]: Aufgehoben durch Anhang 36 Ziff. 4 der V vom 16. Dez. 2009 über die militärischen Informationssysteme, mit Wirkung seit 1. Jan. 2010 (AS 2009 6667).
 [^18]: Fassung gemäss Ziff. I der V vom 14. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6493).
