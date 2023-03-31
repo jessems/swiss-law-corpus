@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.140"
 title: "Geschäftsordnung des Grossen Rates"
 lang: "de"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/207187/de"
+version: "2023-04-01"
+source: "https://www.lexfind.ch/tolv/229874/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9467"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.140
 
 Geschäftsordnung des Grossen Rates (GGO)
-Vom 8. Dezember 2005 (Stand 1. August 2019)
+Vom 8. Dezember 2005 (Stand 1. April 2023)
 
 Der Grosse Rat des Kantons Graubünden1),
 gestützt auf Art. 32 Abs. 1 der Kantonsverfassung2) und Art. 69 des Gesetzes über
@@ -40,8 +40,8 @@ am Montag nach dem dritten Sonntag des Monats Oktober (Oktobersession);
 f)
 am Montag nach dem ersten Sonntag des Monats Dezember (Dezembersession).
 2
-Wenn die Geschäftslast es erfordert, kann die Präsidentenkonferenz hinsichtlich der
-Eröffnung der Sessionen von den in Absatz 1 genannten Wochentagen abweichen.
+Wenn die Geschäftslast es erfordert, kann die Präsidentenkonferenz hinsichtlich
+der Eröffnung der Sessionen von den in Absatz 1 genannten Wochentagen abweichen.
 3
 Der Grosse Rat tagt in der Regel drei Tage.
 4
@@ -61,11 +61,11 @@ BR 170.100
 1
 
 170.140
-5
-
-Zu allfälligen weiteren Sessionen wird der Grosse Rat nach Massgabe von Artikel 6 Absatz 2 des Grossratsgesetzes4) einberufen.
+Zu allfälligen weiteren Sessionen wird der Grosse Rat nach Massgabe von Arti kel 6 Absatz 2 des Grossratsgesetzes3) einberufen.
 6
 Nicht erledigte Geschäfte werden auf das Geschäftsverzeichnis der nächsten Session übertragen.
+5
+
 Art. 2
 2. Verzicht und Verlegung
 1
@@ -83,8 +83,8 @@ Stellvertretern spätestens am Freitag vor der Eröffnung der Session der Stande
 Art. 4
 4. Zustellung der Unterlagen
 1
-Das Ratssekretariat bedient die Mitglieder des Grossen Rates und die Stellvertreterinnen und Stellvertreter mindestens 20 Tage vor der Eröffnungssitzung mit den Botschaften und allfälligen weiteren Unterlagen. Vorbehalten bleiben dringliche Fälle,
-für welche eine Zustellung der Unterlagen innert dieser Frist nicht möglich ist.
+Das Ratssekretariat bedient die Mitglieder des Grossen Rates und die Stellvertreterinnen und Stellvertreter mindestens 20 Tage vor der Eröffnungssitzung mit den
+Botschaften und allfälligen weiteren Unterlagen. Vorbehalten bleiben dringliche Fälle, für welche eine Zustellung der Unterlagen innert dieser Frist nicht möglich ist.
 Art. 5
 5. Eröffnung
 1
@@ -101,7 +101,7 @@ nur die zwei Kandidatinnen oder Kandidaten mit der höchsten Stimmenzahl in der
 Wahl. Stimmen zugunsten anderer Kandidatinnen oder Kandidaten sind ungültig.
 Beim Einstehen der Stimmen entscheidet das Los.
 
-4)
+3)
 
 2
 
@@ -114,7 +114,7 @@ Vereidigung und Amtsgelübde
 Die Formel des Eides lautet: „Sie als gewählte Präsidentin beziehungsweise
 gewählter Präsident des Grossen Rates (als gewählte Mitglieder des Grossen Rates),
 schwören zu Gott, alle Pflichten Ihres Amtes nach bestem Wissen und Gewissen zu
-erfüllen.“ Der Eid wird durch das Nachsprechen der Worte „Ich schwöre es“ geleistet.
+erfüllen.“ Der Eid wird durch das Nachsprechen der Worte „Ich schwöre es“ geleis tet.
 2
 Die Formel des Gelübdes lautet: „Sie als gewählte Präsidentin beziehungsweise als
 gewählter Präsident des Grossen Rates (als gewählte Mitglieder des Grossen Rates),
@@ -186,9 +186,7 @@ die Festsetzung von Zeitpunkt und Dauer von ausserordentlichen Sessionen;
 i) * die Festlegung des Verteilschlüssels, nach dem während der Amtsperiode die
 Sitze, die Präsidien und die Vizepräsidien in den Kommissionen auf die Fraktionen verteilt werden;
 j)
-die Antragstellung an den Grossen Rat auf Vorschlag der Fraktionen bezüglich
-der Wahl der Mitglieder sowie der Grösse der ständigen und nichtständigen
-Kommissionen;
+die Antragstellung an den Grossen Rat auf Vorschlag der Fraktionen bezüglich der Wahl der Mitglieder sowie der Grösse der ständigen und nichtständigen Kommissionen;
 k)
 die Wahl der Vorberatungskommissionen in dringlichen Fällen;
 l)
@@ -218,6 +216,8 @@ die Durchführung besonderer Anlässe des Grossen Rates;
 170.140
 u) * die Vorbereitung der Wahlen gemäss Artikel 57 des Gesetzes1), soweit nicht
 eine Kommission zuständig ist;
+ubis) * die Ermittlung der Fraktion, die rechnerisch Anspruch auf eine auszuschreibende Richterstelle am Obergericht erheben kann. Sie teilt dieses Ergebnis der
+Kommission für Justiz und Sicherheit mit;
 v)
 weitere Geschäfte, die ihr der Rat zuweist.
 
@@ -253,7 +253,6 @@ Art. 15
 Sekretariat und Protokoll
 1
 Die Sekretariats- und Protokollführung für die Kommissionen obliegt dem Ratssekretariat soweit Gesetz oder Verordnung nichts anderes vorsehen.
-
 1)
 
 BR 170.100
@@ -261,8 +260,6 @@ BR 170.100
 5
 
 170.140
-2
-
 Die Kommissionen bestimmen die Ausführlichkeit des Protokolls selbst, wobei das
 Beschlussprotokoll die Regel ist. Protokolle über Kommissionsverhandlungen, die
 nicht dem Amtsgeheimnis unterliegen, erhalten:
@@ -283,14 +280,16 @@ Protokolle über die Vorberatung von Ratsgeschäften erhalten überdies alle Rat
 4
 Protokolle über Kommissionsverhandlungen, die dem Amtsgeheimnis unterliegen,
 erhalten nur die Kommissionsmitglieder, die Regierung und, soweit ihr Aufgabenbereich betroffen ist, die kantonalen Gerichte.
+2
+
 Art. 16
 Öffentlichkeit und Information
 1
 Die Kommissionssitzungen sind nicht öffentlich. *
 2
 Die Kommissionen orientieren durch eine von ihnen bezeichnete Sprecherin oder
-durch einen von ihnen bezeichneten Sprecher die Öffentlichkeit über den Verlauf der
-Kommissionsverhandlungen, wenn diese von erheblichem allgemeinen Interesse
+durch einen von ihnen bezeichneten Sprecher die Öffentlichkeit über den Verlauf
+der Kommissionsverhandlungen, wenn diese von erheblichem allgemeinen Interesse
 sind.
 Art. 17
 Mitwirkung der Regierung
@@ -298,7 +297,8 @@ Mitwirkung der Regierung
 Die Kommissionen sind befugt, Mitglieder der Regierung für die Erteilung von
 Auskünften zu ihren Sitzungen einzuladen.
 2
-Gelangen Kommissionen zu neuen Erkenntnissen oder Anträgen, bieten sie vor Abschluss ihrer Beratungen der Regierung die Möglichkeit zur Stellungnahme.
+Gelangen Kommissionen zu neuen Erkenntnissen oder Anträgen, bieten sie vor
+Abschluss ihrer Beratungen der Regierung die Möglichkeit zur Stellungnahme.
 Art. 18
 Berichterstattung
 1
@@ -318,11 +318,11 @@ c)
 Kommission für Staatspolitik und Strategie;
 d)
 Kommission für Justiz und Sicherheit;
+e)
+Kommission für Bildung und Kultur;
 6
 
 170.140
-e)
-Kommission für Bildung und Kultur;
 f)
 Kommission für Gesundheit und Soziales;
 g)
@@ -349,7 +349,7 @@ Koordination mit den Kommissionen, die dieselben oder ähnliche Fragen bearbeite
 Art. 21
 Kommission für Staatspolitik und Strategie
 1
-Die Kommission für Staatspolitik und Strategie ist für die Ausarbeitung der übergeordneten politischen Ziele und Leitsätze des Grossen Rates zuständig.
+Die Kommission für Staatspolitik und Strategie ist für die Ausarbeitung der über geordneten politischen Ziele und Leitsätze des Grossen Rates zuständig.
 2
 Sie berät die von der Regierung vorgelegten mittelfristigen Planungen im Aufgaben- und Finanzbereich vor und sorgt für die Koordination der Planungen.
 3
@@ -375,13 +375,16 @@ prüft den Stand der Behandlung der überwiesenen Aufträge und stellt allenfall
 e)
 überwacht, ob ihren in früheren Tätigkeitsberichten gemachten Bemerkungen
 Rechnung getragen wurde;
+f)
+instruiert im Sinne von Artikel 56 des Grossratsgesetzes1) an den Grossen Rat
+gerichtete Aufsichtsbeschwerden gegen die Regierung.
+1)
+
+BR 170.100
 
 7
 
 170.140
-instruiert im Sinne von Artikel 56 des Grossratsgesetzes1) an den Grossen Rat
-gerichtete Aufsichtsbeschwerden gegen die Regierung.
-3
 Die Geschäftsprüfungskommission als Finanzprüfungsinstanz:
 a)
 überwacht den gesamten Finanzhaushalt und befasst sich mit seiner längerfristigen Entwicklung;
@@ -400,7 +403,7 @@ von anderen Kommissionen vorzuberatende Vorlagen und Geschäfte mit finanziellen
 Der Grosse Rat kann der Geschäftsprüfungskommission weitere Aufgaben überweisen.
 5
 Verfügungen und Entscheide der Regierung, der Departemente und der Dienststellen können durch die Geschäftsprüfungskommission weder aufgehoben noch abgeändert werden.
-f)
+3
 
 Art. 23
 2. Prüfungskriterien
@@ -424,18 +427,13 @@ Art. 25
 4. Berichterstattung und Protokolle
 1
 Die Geschäftsprüfungskommission erstellt jährlich über ihre Tätigkeit einen Bericht mit Anträgen an den Grossen Rat.
-1)
+2
+Über besonders wichtige Geschäfte orientiert die Geschäftsprüfungskommission
+den Grossen Rat während des Jahres und stellt allenfalls Anträge.
 
 8
 
-BR 170.100
-
 170.140
-2
-
-Über besonders wichtige Geschäfte orientiert die Geschäftsprüfungskommission
-den Grossen Rat während des Jahres und stellt allenfalls Anträge.
-3
 Die Präsidentenkonferenz, die Mitglieder der Regierung, das Ratssekretariat und
 die Standeskanzlei erhalten zur Information eine Traktandenliste der Sitzung der Gesamtkommission.
 4
@@ -443,6 +441,8 @@ Mittels Protokollauszügen werden die Regierung über Grundsatzentscheide der
 Geschäftsprüfungskommission und die einzelnen Departementsvorsteherinnen oder
 Departementsvorsteher über wichtige behandelte Sachgeschäfte ihres Departementes
 informiert.
+3
+
 Art. 26
 
 Kommission für Justiz und Sicherheit
@@ -472,8 +472,12 @@ betreffen, nimmt sie zuhanden der Geschäftsprüfungskommission Stellung. *
 5
 Sie entscheidet Beschwerden gegen die Regierungsratswahlen.
 6
-Sie bereitet die Wahlen in das Kantons- und das Verwaltungsgericht sowie in die
-Schlichtungsbehörde für Gleichstellungssachen im Sinne des Gerichtsorganisationsgesetzes2) vor. *
+Sie bereitet die Wahlen in das Obergericht sowie in das Justizgericht vor. *
+7
+Sie überprüft die Angemessenheit der Dotierung des Obergerichts sowie der Regionalgerichte und bereitet den entsprechenden Beschluss des Grossen Rates vor.
+Zieht sie in Betracht, den Gesamtstellenumfang für die Mitglieder des Obergerichts
+oder für die hauptamtlichen Mitglieder eines beziehungsweise mehrerer Regionalgerichte zu erhöhen, holt sie bei der Geschäftsprüfungskommission einen Mitbericht
+ein. *
 Art. 27
 2. Berichterstattung und Protokolle
 1
@@ -483,18 +487,16 @@ Bericht mit Anträgen an den Grossen Rat.
 Über wichtige Geschäfte orientiert die Kommission für Justiz und Sicherheit den
 Grossen Rat während des Jahres und stellt allenfalls Anträge.
 1)
-2)
 
 BR 170.100
-BR 173.000
 
 9
 
 170.140
-3
-
 Die Kommission für Justiz und Sicherheit kann mittels Protokollauszügen die
 betroffenen Stellen über wichtige behandelte Sachgeschäfte informieren.
+3
+
 Art. 28
 Redaktionskommission
 1
@@ -606,9 +608,10 @@ Wortlautprotokoll
 1
 Die Verhandlungen des Grossen Rates werden zusätzlich auf einen Tonträger aufgenommen und in einem Wortlautprotokoll schriftlich festgehalten. *
 2
-Das Wortlautprotokoll liegt 20 Tage nach Sessionsende für die Ratsmitglieder beim
-Ratssekretariat zur Einsicht auf. Auf Begehren wird ein Protokollauszug zugesandt.
-Die Mitglieder der Regierung erhalten mit der Auflage des Protokolls einen Protokollauszug über jene Geschäfte, die sie selber vor dem Grossen Rat vertreten haben.
+Das Wortlautprotokoll liegt 20 Tage nach Sessionsende für die Ratsmitglieder
+beim Ratssekretariat zur Einsicht auf. Auf Begehren wird ein Protokollauszug zugesandt. Die Mitglieder der Regierung erhalten mit der Auflage des Protokolls einen
+Protokollauszug über jene Geschäfte, die sie selber vor dem Grossen Rat vertreten
+haben.
 3
 Über die Berichtigungsanträge und die formelle Genehmigung des Wortlautprotokolls entscheidet die Redaktionskommission.
 
@@ -618,10 +621,8 @@ FRAKTIONEN
 Art. 37
 Taggeld
 1
-Die Mitglieder des Grossen Rates haben für jeden Tag ihrer Anwesenheit bei Sitzungen Anspruch auf ein Taggeld von 300 Franken. Das Taggeld entschädigt die Anwesenheit bei Sitzungen und die Tätigkeit, welche ein Mitglied des Grossen Rates
-ausserhalb der Session und der Sitzungen am Wohnsitz, am Ort seiner beruflichen
-Hauptbeschäftigung oder an einem anderen Ort für die Vor- und Nachbearbeitung
-verrichtet. *
+Die Mitglieder des Grossen Rates haben für jeden Tag ihrer Anwesenheit bei Sitzungen Anspruch auf ein Taggeld von 300 Franken. Das Taggeld entschädigt die
+Anwesenheit bei Sitzungen und die Tätigkeit, welche ein Mitglied des Grossen Rates ausserhalb der Session und der Sitzungen am Wohnsitz, am Ort seiner beruflichen Hauptbeschäftigung oder an einem anderen Ort für die Vor- und Nachbearbeitung verrichtet. *
 2
 Die Standespräsidentin oder der Standespräsident erhält ausserdem eine einmalige
 Präsidial- und Repräsentationszulage von 12 000 Franken, die Standesvizepräsidentin oder der Standesvizepräsident eine einmalige Repräsentationszulage von 4000
@@ -661,7 +662,7 @@ Für Reisen zu den Ratssitzungen erhält jedes Mitglied des Grossen Rates eine R
 2
 Die Mitglieder des Grossen Rates erhalten zusätzlich zur Reisekostenentschädigung gemäss Absatz 1 eine Reisezeitentschädigung in gleicher Höhe. *
 3
-Die Mitfahrerinnen und Mitfahrer in einer Fahrgemeinschaft erhalten eine Reise zeitentschädigung in der Höhe der Kilometerentschädigung gemäss Absatz 1. *
+Die Mitfahrerinnen und Mitfahrer in einer Fahrgemeinschaft erhalten eine Reisezeitentschädigung in der Höhe der Kilometerentschädigung gemäss Absatz 1. *
 
 2.6.2. Kommissionen
 Art. 41
@@ -669,15 +670,12 @@ Art. 41
 Taggeld und Spesenentschädigung
 1. Im Allgemeinen
 1
-Die Mitglieder der Kommissionen des Grossen Rates erhalten für ihre Anwesenheit
-bei Sitzungen, die nicht während der Session stattfinden, die gleichen Taggelder,
-Spesen-, Reisekosten- und Reisezeitentschädigungen wie die Ratsmitglieder während der Session. Die Präsidentinnen und Präsidenten der ständigen Kommissionen
-erhalten zusätzlich 1000 Franken je Amtsjahr als Präsidialzulage. *
+Die Mitglieder der Kommissionen des Grossen Rates erhalten für ihre Anwesenheit bei Sitzungen, die nicht während der Session stattfinden, die gleichen Taggelder, Spesen-, Reisekosten- und Reisezeitentschädigungen wie die Ratsmitglieder
+während der Session. Die Präsidentinnen und Präsidenten der ständigen Kommissionen erhalten zusätzlich 1000 Franken je Amtsjahr als Präsidialzulage. *
 2
 Die Spesenentschädigung beträgt für die Teilnahme an Kommissionssitzungen ausserhalb der Session 60 Franken. Kann der Wohnsitz nach Schluss der Kommissionssitzung bei Benützung der öffentlichen Verkehrsmittel nicht erreicht werden, beträgt
 die Spesenentschädigung 210 Franken. Das Gleiche gilt, wenn ein Ratsmitglied bei
-Benützung der öffentlichen Verkehrsmittel nicht rechtzeitig zur Kommissionssitzung
-erscheinen kann.
+Benützung der öffentlichen Verkehrsmittel nicht rechtzeitig zur Kommissionssitzung erscheinen kann.
 3
 …*
 4
@@ -731,9 +729,9 @@ Nachmittag von 14.00 bis 18.00 Uhr.
 14
 
 170.140
+Je nach Geschäftslast können Nachmittagssitzungen verlängert oder Abendsitzungen durchgeführt werden.
 4
 
-Je nach Geschäftslast können Nachmittagssitzungen verlängert oder Abendsitzungen durchgeführt werden.
 Art. 45
 Präsenzpflicht
 1
@@ -763,7 +761,7 @@ jede Äusserung von Beifall oder Missbilligung zu unterlassen. Befolgen sie die
 Mahnung der Präsidentin oder des Präsidenten zur Ruhe nicht, so kann diese oder
 dieser die Tribüne räumen lassen.
 2
-Den Vertreterinnen oder Vertretern der Medien wird ein besonderer Platz angewiesen. Das Betreten des Saales ist ohne Bewilligung der Vorsitzenden oder des Vorsit zenden nicht zulässig.
+Den Vertreterinnen oder Vertretern der Medien wird ein besonderer Platz angewiesen. Das Betreten des Saales ist ohne Bewilligung der Vorsitzenden oder des Vorsitzenden nicht zulässig.
 3
 Bild- und Tonaufnahmen im Sitzungssaal, in den Vorräumen oder auf der Tribüne
 sind nur mit einer Bewilligung der Vorsitzenden oder des Vorsitzenden gestattet.
@@ -785,8 +783,8 @@ Art. 49
 Eintreten
 1
 Bei Sachvorlagen behandelt der Rat zunächst die Eintretensfrage. Liegt kein begründeter Antrag der Regierung oder bei Vorlagen über Anträge auf Direktbeschluss
-und parlamentarische Initiativen der zuständigen Vorberatungskommission vor, kann
-Eintreten nur mit Zweidrittelmehrheit beschlossen werden.
+und parlamentarische Initiativen der zuständigen Vorberatungskommission vor,
+kann Eintreten nur mit Zweidrittelmehrheit beschlossen werden.
 Art. 50
 Detailberatung
 1
@@ -838,7 +836,9 @@ Bei aller Freiheit der Diskussion hat sich die oder der Sprechende aller ehrverl
 von der Präsidentin oder dem Präsidenten sogleich gerügt werden (Ordnungsruf).
 2
 Missachtet eine Rednerin oder ein Redner die Mahnung der Präsidentin oder des
-Präsidenten, zur Sache zu sprechen, oder lässt sich diese Person wiederholt eine Verletzung des parlamentarischen Anstandes zu Schulden kommen, so kann ihr die Präsidentin oder der Präsident das Wort entziehen.
+Präsidenten, zur Sache zu sprechen, oder lässt sich diese Person wiederholt eine
+Verletzung des parlamentarischen Anstandes zu Schulden kommen, so kann ihr die
+Präsidentin oder der Präsident das Wort entziehen.
 3
 Erhebt die Rednerin oder der Redner Einspruch gegen den Entzug des Wortes, so
 entscheidet der Rat. Bei fortgesetztem ungebührlichem Benehmen kann der Rat mit
@@ -859,7 +859,7 @@ Zweidrittelmehrheit beschliessen.
 4
 Die Bestimmungen dieses Artikels gelten nicht für die Behandlung von Beschwerden.
 5
-Es ist stets gestattet, das Wort zu begehren, um die Beachtung der Geschäftsord nung zu verlangen, Ordnungsanträge zu stellen oder auf eine persönliche Bemerkung zu antworten.
+Es ist stets gestattet, das Wort zu begehren, um die Beachtung der Geschäftsordnung zu verlangen, Ordnungsanträge zu stellen oder auf eine persönliche Bemerkung zu antworten.
 
 17
 
@@ -878,7 +878,7 @@ Für die Behandlung eines Geschäftes kann der Rat auf Antrag der Präsidentenko
 Art. 59
 Einleitung
 1
-Vor der Abstimmung gibt die Präsidentin oder der Präsident dem Rate die gestellten Anträge im Wortlaut bekannt und ordnet an, in welcher Weise abgestimmt werden soll. Einwendungen dagegen werden vom Rate sogleich erledigt.
+Vor der Abstimmung gibt die Präsidentin oder der Präsident dem Rate die gestell ten Anträge im Wortlaut bekannt und ordnet an, in welcher Weise abgestimmt werden soll. Einwendungen dagegen werden vom Rate sogleich erledigt.
 Art. 60
 Mehrere Anträge
 1
@@ -888,11 +888,11 @@ Hauptanträgen zur Abstimmung zu bringen.
 Liegen mehr als zwei Hauptanträge vor, so werden sie nebeneinander zur Abstimmung gebracht, wobei jedes Mitglied nur einem von ihnen stimmen darf. Hat keiner
 die absolute Mehrheit der Stimmen erreicht, so ist darüber abzustimmen, welcher
 von denjenigen Anträgen, welche die wenigsten Stimmen erhielten, wegzufallen
-habe. Hierauf wird das gleiche Verfahren auf die übrig gebliebenen Anträge angewendet, bis einer die absolute Mehrheit erhält.
+habe. Hierauf wird das gleiche Verfahren auf die übrig gebliebenen Anträge ange wendet, bis einer die absolute Mehrheit erhält.
 3
 Wer einem Unterabänderungsantrag zugestimmt hat, ist nicht gehalten, auch für
-den Abänderungsantrag zu stimmen; ebenso wenig verpflichtet die Zustimmung zum
-Abänderungsantrag zur Bejahung des Hauptantrages.
+den Abänderungsantrag zu stimmen; ebenso wenig verpflichtet die Zustimmung
+zum Abänderungsantrag zur Bejahung des Hauptantrages.
 Art. 61
 Zusammengesetzte Anträge
 1
@@ -908,8 +908,6 @@ Während der Abstimmungen haben sich die Abgeordneten an ihren Plätzen aufzuhal
 18
 
 170.140
-2
-
 Die Stimmabgabe erfolgt offen und mit dem elektronischen Abstimmungssystem.
 Bei defekter Anlage und in besonderen Fällen kann eine Abstimmung durch Aufstehen durchgeführt werden. *
 3
@@ -924,6 +922,8 @@ Die Standespräsidentin oder der Standespräsident gibt das Abstimmungsergebnis
 bekannt. *
 7
 …*
+2
+
 Art. 62a *
 2. Elektronische Stimmabgabe
 1
@@ -957,10 +957,9 @@ Bei Beschlüssen zur Geschäftsordnung genügt die einfache Mehrheit.
 19
 
 170.140
-4
-
 Beschlüsse des Grossen Rates, für welche gemäss Absatz 1 eine Wiedererwägung
 ausgeschlossen ist, können nur auf dem Wege des ordentlichen Rechtssetzungsverfahrens geändert werden.
+4
 
 4. Verhandlungsgegenstände
 4.1. PARLAMENTARISCHE VORSTÖSSE
@@ -1002,22 +1001,20 @@ nach Einreichung schriftlichen Bericht und Antrag zum Auftrag.
 2
 Die Regierung kann beantragen, einen Auftrag ganz oder teilweise zu überweisen,
 abzuändern, abzuschreiben oder abzulehnen.
-
 20
 
 170.140
-3
-
-Der Text des Auftrages kann auf Antrag aus der Mitte des Rates oder der Regierung
-geändert werden.
+Der Text des Auftrages kann auf Antrag aus der Mitte des Rates oder der Regierung geändert werden.
 4
 Die Unterzeichnenden können durch Mehrheitsbeschluss:
 a)
 den Auftrag bis zum Abschluss der Beratungen im Rat zurückziehen;
 b)
-eine Gegenüberstellung des ursprünglichen Textes des Auftrages und eines allfällig abgeänderten Textes in einer Abstimmung verlangen. Ein nachfolgender
-Rückzug des Auftrages ist diesfalls ausgeschlossen.
+eine Gegenüberstellung des ursprünglichen Textes des Auftrages und eines
+allfällig abgeänderten Textes in einer Abstimmung verlangen. Ein nachfolgender Rückzug des Auftrages ist diesfalls ausgeschlossen.
 Für die Meinungsbildung der Unterzeichnenden kann die Behandlung im Rat unterbrochen werden.
+3
+
 Art. 68
 Beratung
 1
@@ -1028,7 +1025,8 @@ diesfalls die allgemeinen Regeln über die Redezeit.
 Wenn ein sachlicher Zusammenhang mit einem hängigen Geschäft besteht, können
 beantwortete Aufträge gleichzeitig beraten werden.
 3
-Ist ein Auftrag im Zeitpunkt der Beratung im Grossen Rat vollzogen, kann der Auftrag mit der Überweisung als erfüllt abgeschrieben werden.
+Ist ein Auftrag im Zeitpunkt der Beratung im Grossen Rat vollzogen, kann der
+Auftrag mit der Überweisung als erfüllt abgeschrieben werden.
 4
 Am Schluss der Beratung beschliesst der Rat, ob der Vorstoss der Regierung zu
 überweisen oder abzulehnen ist.
@@ -1105,7 +1103,6 @@ Wenn die Rückweisung nicht akzeptiert wird, entscheidet der Grosse Rat endgült
 Die Standespräsidentin oder der Standespräsident stellt nach der Beratung durch
 Abstimmung fest, ob die parlamentarische Initiative von der Mehrheit der anwesenden Ratsmitglieder erheblich erklärt wird. Trifft dies zu, wird die Initiative einer
 Kommission zur Vorberatung überwiesen. *
-
 22
 
 170.140
@@ -1136,7 +1133,7 @@ Die Präsidentenkonferenz nimmt die notwendigen Abklärungen zur Besetzung der
 Ämter gemäss Artikel 36 Ziffern 3 und 4 der Kantonsverfassung1) vor.
 2
 Vorschläge müssen der Konferenz in der Regel bis zwei Monate vor der Wahl
-schriftlich eingereicht werden. Als Unterlagen sind ein Lebenslauf der kandidierenden Person sowie Angaben zu Ausbildung, Beruf und spezifischer Eignung für das
+schriftlich eingereicht werden. Als Unterlagen sind ein Lebenslauf der kandidieren den Person sowie Angaben zu Ausbildung, Beruf und spezifischer Eignung für das
 zu besetzende Amt beizulegen.
 3
 Die Präsidentenkonferenz ist verpflichtet, sich durch eigene Erhebungen, Befragungen und Beschaffung von Unterlagen ein Bild von den Anforderungen an das zu
@@ -1308,6 +1305,9 @@ Beschluss
 19.10.2016
 04.12.2018
 30.08.2019
+14.06.2022
+14.06.2022
+14.06.2022
 
 26
 
@@ -1355,6 +1355,9 @@ Inkrafttreten
 01.11.2016
 01.01.2018
 01.08.2019
+01.04.2023
+01.04.2023
+01.04.2023
 
 Element
 Erlass
@@ -1400,6 +1403,9 @@ Art. 40 Abs. 2
 Art. 40 Abs. 3
 Art. 37 Abs. 1
 Art. 43 Abs. 2
+Art. 11 Abs. 4, ubis)
+Art. 26 Abs. 6
+Art. 26 Abs. 7
 
 Änderung
 Erstfassung
@@ -1445,6 +1451,9 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
+eingefügt
 
 AGS Fundstelle
 2007, 1043
@@ -1457,6 +1466,9 @@ AGS Fundstelle
 2016-024
 2018-018
 2019-020
+2023-008
+2023-008
+2023-008
 
 170.140
 
@@ -1466,6 +1478,7 @@ Erlass
 Art. 3 Abs. 1
 Art. 11 Abs. 4, i)
 Art. 11 Abs. 4, u)
+Art. 11 Abs. 4, ubis)
 Art. 16 Abs. 1
 Art. 22 Abs. 2, c)
 Art. 22 Abs. 3, b)
@@ -1474,6 +1487,8 @@ Art. 22 Abs. 4, a)
 Art. 24
 Art. 26 Abs. 4
 Art. 26 Abs. 6
+Art. 26 Abs. 6
+Art. 26 Abs. 7
 Art. 32 Abs. 1, b)
 Art. 32 Abs. 2
 Art. 32 Abs. 3
@@ -1511,6 +1526,7 @@ Beschluss
 13.01.2015
 18.04.2012
 31.08.2006
+14.06.2022
 19.04.2016
 17.10.2006
 19.10.2011
@@ -1519,6 +1535,8 @@ Beschluss
 29.05.2007
 23.04.2013
 16.06.2010
+14.06.2022
+14.06.2022
 29.05.2007
 29.05.2007
 29.05.2007
@@ -1556,6 +1574,7 @@ Inkrafttreten
 01.01.2016
 01.08.2012
 01.01.2008
+01.04.2023
 01.11.2016
 01.05.2007
 01.12.2012
@@ -1564,6 +1583,8 @@ Inkrafttreten
 01.01.2008
 01.06.2013
 01.01.2011
+01.04.2023
+01.04.2023
 01.01.2008
 01.01.2008
 01.01.2008
@@ -1601,6 +1622,7 @@ Erstfassung
 geändert
 geändert
 geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -1609,6 +1631,8 @@ aufgehoben
 Titel geändert
 geändert
 geändert
+geändert
+eingefügt
 geändert
 geändert
 eingefügt
@@ -1644,8 +1668,11 @@ geändert
 AGS Fundstelle
 2015-002
 2007, 1043
+2023-008
 2016-020
 2010, 4820
+2023-008
+2023-008
 2018-018
 2016-024
 2016-024
