@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/296"
 title: "Verordnung vom 28. März 2007 über die Kontrolle des Strassenverkehrs (Strassenverkehrskontrollverordnung, SKV)"
 short: "SKV"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/296/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2007-296-20220101-de-xml-5.xml"
+version: "2023-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/296/20230401/de/xml/fedlex-data-admin-ch-eli-cc-2007-296-20230401-de-xml-10.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Kontrolle des Strassenverkehrs
 
 (Strassenverkehrskontrollverordnung, SKV)
 
-vom 28. März 2007 (Stand am 1. Januar 2022)
+vom 28. März 2007 (Stand am 1. April 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -181,7 +181,7 @@ Massgebend ist der tiefere Wert der beiden Messungen. Dieser kann von der betrof
 
 <sup>4</sup> Die Testgeräte müssen die Anforderungen der Messmittelverordnung vom 15. Februar 2006[^35] und der entsprechenden Ausführungsvorschriften des Eidgenössischen Justiz- und Polizeidepartements erfüllen.
 
-- [tab] <sup>5</sup> Das ASTRA regelt die Handhabung der Testgeräte.
+<sup>5</sup> Das ASTRA regelt die Handhabung der Testgeräte.
 
 ###### Art. 11a[^36] Durchführung der Atemalkoholprobe mit einem Messgerät
 
@@ -474,7 +474,7 @@ Die Polizei nimmt den Fahrzeugausweis auf der Stelle ab, wenn:
 
 <sup>1</sup> Die Abnahme des Lernfahrausweises, Führerausweises und Fahrzeugausweises und die Verhinderung der Weiterfahrt sind schriftlich zu bestätigen unter Hinweis auf die gesetzliche Wirkung dieser Massnahmen.
 
-<sup>2</sup> Abgenommene Lernfahrausweise und Führerausweise sind der Entzugsbehörde des Wohnsitzkantons, abgenommene Fahrzeugausweise und Kontrollschilder der Entzugsbehörde des Standortkantons zu übermitteln. In beiden Fällen ist der Polizeirapport beizufügen.
+<sup>2</sup> Abgenommene Lernfahrausweise und Führerausweise sind der Entzugsbehörde des Wohnsitzkantons innert drei Arbeitstagen zu übermitteln. Abgenommene Fahrzeugausweise und Kontrollschilder sind der Entzugsbehörde des Standortkantons innert drei Arbeitstagen zu übermitteln. In beiden Fällen sind eine schriftliche Abnahmebestätigung mit einer Kurzbegründung der Abnahme und der Polizeirapport beizufügen. Liegt der Polizeirapport noch nicht vor, so ist er ohne Verzug nachzureichen.[^65]
 
 <sup>3</sup> Entfallen die Gründe, die zur Abnahme eines Ausweises oder zur Verhinderung der Weiterfahrt geführt haben, so sind Ausweis und Kontrollschilder zurückzugeben und das Fahrzeug zur Weiterverwendung freizugeben.
 
@@ -482,7 +482,7 @@ Die Polizei nimmt den Fahrzeugausweis auf der Stelle ab, wenn:
 
 <sup>1</sup> Die Abnahme des Fahrzeugausweises und der Kontrollschilder, das Verbot der Weiterverwendung des Fahrzeugs oder die Sicherstellung sind bei ausländischen Fahrzeugen zulässig, wenn sie sich offensichtlich in einem nicht vorschriftsgemässen Zustand befinden.
 
-<sup>2</sup> Die Abnahme ausländischer Fahrzeugausweise und Kontrollschilder ist auch bei deren missbräuchlichen Verwendung zulässig. Artikel 60 Ziffer 4 zweiter Satz der Verkehrsversicherungsverordnung vom 20. November 1959[^65] bleibt vorbehalten.
+<sup>2</sup> Die Abnahme ausländischer Fahrzeugausweise und Kontrollschilder ist auch bei deren missbräuchlichen Verwendung zulässig. Artikel 60 Ziffer 4 zweiter Satz der Verkehrsversicherungsverordnung vom 20. November 1959[^66] bleibt vorbehalten.
 
 <sup>3</sup> Die nach Absatz 1 angeordneten Massnahmen sind aufzuheben, wenn sich das beanstandete Fahrzeug wieder in vorschriftsgemässem Zustand befindet. Kann der vorschriftsgemässe Zustand nicht wiederhergestellt werden, so annulliert die kantonale Behörde die Ausweise und vernichtet oder entwertet die Kontrollschilder. Sie sendet die Ausweise an die Zulassungsbehörde unter Hinweis auf die Vernichtung oder Entwertung der Kontrollschilder. Der Halter oder die Halterin kann verlangen, dass ihm oder ihr entwertete Kontrollschilder zurückgegeben werden oder die Vernichtung bestätigt wird.
 
@@ -498,7 +498,7 @@ Die Polizei nimmt den Fahrzeugausweis auf der Stelle ab, wenn:
 
 ###### Art. 36 Verzeigungen
 
-Die Polizei meldet Verzeigungen wegen Widerhandlungen gegen Strassenverkehrsvorschriften der für den Strassenverkehr zuständigen Behörde des Kantons, in dem der Täter oder die Täterin wohnt. Keine Meldung ist zu erstatten, wenn die Verzeigung gestützt auf Artikel 6 Absatz 4 des Ordnungsbussengesetzes vom 18. März 2016[^66] erfolgt.[^67]
+Die Polizei meldet Verzeigungen wegen Widerhandlungen gegen Strassenverkehrsvorschriften der für den Strassenverkehr zuständigen Behörde des Kantons, in dem der Täter oder die Täterin wohnt. Keine Meldung ist zu erstatten, wenn die Verzeigung gestützt auf Artikel 6 Absatz 4 des Ordnungsbussengesetzes vom 18. März 2016[^67] erfolgt.[^68]
 
 ###### Art. 37 Verdacht auf fehlende Fahreignung
 
@@ -549,7 +549,7 @@ Die Kantone melden dem ASTRA jährlich:
 - a. die bei Gefahrgutkontrollen erhobenen Daten nach Artikel 48 Buchstabe b Ziffer 1;
 - b. die bei technischen Kontrollen erhobenen Daten nach Artikel 48 Buchstabe b Ziffer 2;
 - c. die bei Kontrollen der Arbeits-, Lenk- und Ruhezeit erhobenen Daten nach Artikel 48 Buchstabe b Ziffer 3;
-- d. die Anzahl der im Kanton niedergelassenen und die Anzahl der kontrollierten Betriebe, die der ARV 1[^68] unterstehen;
+- d. die Anzahl der im Kanton niedergelassenen und die Anzahl der kontrollierten Betriebe, die der ARV 1[^69] unterstehen;
 - e. die von ausländischen Fahrzeugführern und -führerinnen in der Schweiz begangenen Widerhandlungen gegen die Arbeits-, Lenk- und Ruhezeitvorschriften und deren Ahndung sowie die Ahndung von solchen Widerhandlungen, die inländische Fahrzeugführer und Fahrzeugführerinnen in einem Mitgliedstaat der Europäischen Union begangen haben.
 
 <sup>2</sup> Das ASTRA regelt die Form der Meldungen und das Meldeverfahren.
@@ -577,7 +577,7 @@ Das ASTRA erstattet:
   der Europäischen Kommission:
   - 1. jährlich einen Bericht über die Gefahrgutkontrollen,
   - 2. jedes zweite Jahr einen Bericht über die Arbeits-, Lenk- und Ruhezeitkontrollen sowie über die technischen Kontrollen;
-- b.[^69] dem Weltverkehrsforum (International Transport Forum, ITF) der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung (OECD) jedes zweite Jahr einen Bericht über die Arbeits-, Lenk- und Ruhezeitkontrollen.
+- b.[^70] dem Weltverkehrsforum (International Transport Forum, ITF) der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung (OECD) jedes zweite Jahr einen Bericht über die Arbeits-, Lenk- und Ruhezeitkontrollen.
 
 ## 3. Abschnitt: Datenbearbeitung
 
@@ -590,7 +590,7 @@ Das ASTRA erstattet:
 Die Datenbank dient:
 
 - a. der Erstellung von Statistiken über die Kontrolltätigkeit nach dieser Verordnung;
-- b.[^70] der Berichterstattung an die Europäische Kommission und an das ITF über die Kontrolltätigkeit nach dieser Verordnung.
+- b.[^71] der Berichterstattung an die Europäische Kommission und an das ITF über die Kontrolltätigkeit nach dieser Verordnung.
 
 <sup>3</sup> Es dürfen keine Daten bearbeitet werden (Art. 44–46 und 48), die sich auf eine bestimmte oder bestimmbare Person beziehen.
 
@@ -646,9 +646,9 @@ Mit Busse wird bestraft, wer:
 
 ###### Art. 50 Übergangsbestimmung
 
-In Abweichung von Artikel 20 müssen in den Jahren 2008 und 2009 jährlich lediglich 2 Prozent der Arbeitstage der der ARV 1[^71] unterstehenden Fahrzeugführer und ‑führerinnen kontrolliert werden.
+In Abweichung von Artikel 20 müssen in den Jahren 2008 und 2009 jährlich lediglich 2 Prozent der Arbeitstage der der ARV 1[^72] unterstehenden Fahrzeugführer und ‑führerinnen kontrolliert werden.
 
-###### Art. 50a[^72]
+###### Art. 50a[^73]
 
 ###### Art. 51 Inkrafttreten
 
@@ -718,11 +718,12 @@ Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 [^62]: SR 741.11
 [^63]: SR 741.51
 [^64]: Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2016 (AS 2015 2585).
-[^65]: SR 741.31
-[^66]: SR 314.1
-[^67]: Fassung des zweiten Satzes gemäss Anhang 3 Ziff. 1 der Ordnungsbussenverordnung vom 16. Jan. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 529).
-[^68]: SR 822.221
-[^69]: Fassung gemäss Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4671).
+[^65]: Fassung gemäss Ziff. I der V vom 22. Juni 2022, in Kraft seit 1. April 2023 (AS 2022 406).
+[^66]: SR 741.31
+[^67]: SR 314.1
+[^68]: Fassung des zweiten Satzes gemäss Anhang 3 Ziff. 1 der Ordnungsbussenverordnung vom 16. Jan. 2019, in Kraft seit 1. Jan. 2020 (AS 2019 529).
+[^69]: SR 822.221
 [^70]: Fassung gemäss Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4671).
-[^71]: SR 822.221
-[^72]: Eingefügt durch Ziff. I 1 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2) (AS 2009 5959). Aufgehoben durch Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2016 (AS 2015 2585).
+[^71]: Fassung gemäss Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4671).
+[^72]: SR 822.221
+[^73]: Eingefügt durch Ziff. I 1 der V vom 4. Nov. 2009 (erste Phase der Bahnreform 2) (AS 2009 5959). Aufgehoben durch Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2016 (AS 2015 2585).

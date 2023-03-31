@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/296"
 title: "Ordonnance du 28 mars 2007 sur le contrôle de la circulation routière (OCCR)"
 short: "OCCR"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/296/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-296-20220101-fr-xml-5.xml"
+version: "2023-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/296/20230401/fr/xml/fedlex-data-admin-ch-eli-cc-2007-296-20230401-fr-xml-10.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le contrôle de la circulation routière
 
 (OCCR)
 
-du 28 mars 2007 (Etat le 1<sup>er</sup> janvier 2022)
+du 28 mars 2007 (État le 1<sup>er</sup> avril 2023)
 
 Le Conseil fédéral suisse,
 
@@ -32,19 +32,18 @@ La présente ordonnance règle les contrôles de la circulation ainsi que les me
 
 ###### Art. 2 Abréviations et définitions
 
-<sup>1</sup> Les abréviations suivantes sont utilisées dans la présente ordonnance:
+<sup>1</sup>
 
-| a. OFROU: | Office fédéral des routes; |
-|---|---|
-| b. OFT: | Office fédéral des transports; |
-| c. LCR: | Loi fédérale du 19 décembre 1958 sur la circulation routière; |
-| d. OCR: | Ordonnance du 13 novembre 1962 sur les règles de la circulation routière[^2]; |
-| e. OETV: | Ordonnance du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers[^3]; |
-| f. OAC: | Ordonnance du 27 octobre 1976 réglant l’admission à la circulation routière[^4]; |
-| g. OTR 1: | Ordonnance du 19 juin 1995 sur les chauffeurs[^5]; |
+Les abréviations suivantes sont utilisées dans la présente ordonnance:
 
-| h.[^6] OTR 2: | Ordonnance du 6 mai 1981 sur la durée du travail et du repos des conducteurs professionnels de véhicules légers affectés au transport de personnes et de voitures de tourisme lourdes[^7]. |
-|---|---|
+- a. OFROU: Office fédéral des routes;
+- b. OFT: Office fédéral des transports;
+- c. LCR: Loi fédérale du 19 décembre 1958 sur la circulation routière;
+- d. OCR: Ordonnance du 13 novembre 1962 sur les règles de la circulation routière[^2];
+- e. OETV: Ordonnance du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers[^3];
+- f. OAC: Ordonnance du 27 octobre 1976 réglant l’admission à la circula- tion routière[^4];
+- g. OTR 1: Ordonnance du 19 juin 1995 sur les chauffeurs[^5];
+- h.[^6] OTR 2: Ordonnance du 6 mai 1981 sur la durée du travail et du repos des conducteurs professionnels de véhicules légers affectés au<br> transport de personnes et de voitures de tourisme lourdes[^7].
 
 <sup>2</sup> Par véhicules utilitaires, on entend les tracteurs à sellette et les remorques d’un poids total supérieur à 3,5 t ainsi que les autocars, minibus et camions.
 
@@ -475,7 +474,7 @@ La police saisit le permis de circulation sur-le-champ:
 
 <sup>1</sup> L’organe de contrôle confirme par écrit la saisie du permis d’élève conducteur, du permis de conduire et du permis de circulation et l’interdiction de reprendre la route, en indiquant les conséquences juridiques de ces mesures.
 
-<sup>2</sup> Les permis d’élève conducteur et de conduire saisis seront transmis à l’autorité du canton de domicile chargée des retraits de permis; les plaques et les permis de circulation saisis, à l’autorité chargée des retraits de permis du canton de stationnement du véhicule. Le rapport de police sera joint dans les deux cas.
+<sup>2</sup> Les permis d’élève conducteur et les permis de conduire saisis seront transmis dans les trois jours ouvrés à l’autorité chargée des retraits de permis du canton de domicile du titulaire. Les permis de circulation et les plaques de contrôle saisis seront remis dans le même délai à l’autorité chargée des retraits de permis du canton de stationnement du véhicule. Une attestation écrite indiquant brièvement le motif de de la saisie et un rapport de police seront joints au dossier dans les deux cas. Si le rapport de police n’est pas encore disponible, il sera fourni sans délai.[^62]
 
 <sup>3</sup> Si les motifs qui ont donné lieu à la saisie d’un permis ou à l’interdiction de reprendre la route deviennent sans objet, le permis, les plaques et le véhicule seront restitués immédiatement, avec permission d’en faire usage.
 
@@ -483,7 +482,7 @@ La police saisit le permis de circulation sur-le-champ:
 
 <sup>1</sup> La saisie du permis de circulation et des plaques, l’interdiction de reprendre la route ou la saisie du véhicule sont admissibles lorsqu’il s’agit de véhicules étrangers qui se trouvent manifestement dans un état non réglementaire.
 
-<sup>2</sup> La saisie de plaques et de permis de circulation étrangers est également admissible si les permis ou les plaques sont utilisés abusivement. L’art. 60, ch. 4, 2<sup>e</sup> phrase, de l’ordonnance du 20 novembre 1959 sur l’assurance des véhicules[^62] est réservé.
+<sup>2</sup> La saisie de plaques et de permis de circulation étrangers est également admissible si les permis ou les plaques sont utilisés abusivement. L’art. 60, ch. 4, 2<sup>e</sup> phrase, de l’ordonnance du 20 novembre 1959 sur l’assurance des véhicules[^63] est réservé.
 
 <sup>3</sup> Les mesures ordonnées selon l’al. 1 doivent être annulées lorsque le véhicule incriminé se trouve de nouveau dans l’état réglementaire. S’il n’est pas possible de rétablir celui-ci, l’autorité cantonale annule les permis et détruit ou rend caduques les plaques. Elle envoie les permis à l’autorité d’immatriculation en lui annonçant que les plaques ont été détruites ou rendues caduques. Le détenteur peut exiger la restitution des plaques devenues caduques ou une preuve de leur destruction.
 
@@ -499,7 +498,7 @@ La police saisit le permis de circulation sur-le-champ:
 
 ###### Art. 36 Dénonciations
 
-La police communique à l’autorité compétente dans le domaine de la circulation routière du canton de domicile de l’auteur les dénonciations pour cause d’infraction à des prescriptions en la matière. Il n’y a pas lieu de communiquer les dénonciations effectuées en vertu de l’art. 6, al. 4, de la loi du 18 mars 2016 sur les amendes d’ordre[^63].[^64]
+La police communique à l’autorité compétente dans le domaine de la circulation routière du canton de domicile de l’auteur les dénonciations pour cause d’infraction à des prescriptions en la matière. Il n’y a pas lieu de communiquer les dénonciations effectuées en vertu de l’art. 6, al. 4, de la loi du 18 mars 2016 sur les amendes d’ordre[^64].[^65]
 
 ###### Art. 37 Soupçon d’inaptitude à la conduite
 
@@ -550,7 +549,7 @@ Les cantons communiquent annuellement à l’OFROU:
 - a. les données relevées lors des contrôles des marchandises dangereuses au sens de l’art. 48, let. b, ch. 1;
 - b. les données relevées lors des contrôles techniques au sens de l’art. 48, let. b, ch. 2;
 - c. les données relevées lors des contrôles des périodes de travail, de conduite et de repos au sens de l’art. 48, let. b, ch. 3;
-- d. le nombre des entreprises établies sur leur territoire et de celles qui, soumises à l’OTR 1[^65], ont été contrôlées;
+- d. le nombre des entreprises établies sur leur territoire et de celles qui, soumises à l’OTR 1[^66], ont été contrôlées;
 - e. les infractions commises en matière de périodes de travail, de conduite et de repos par les conducteurs étrangers en Suisse et les sanctions infligées ainsi que les sanctions pour les infractions commises par des conducteurs suisses dans un État membre de l’Union européenne.
 
 <sup>2</sup> L’OFROU règle les modalités des communications et la procédure qui s’y rapporte.
@@ -572,15 +571,13 @@ Les cantons communiquent à l’OFT:
 
 ###### Art. 46
 
-<sup>1</sup>
-
 L’OFROU envoie un rapport:
 
 - a.
   à la Commission de l’Union européenne:
   - 1. annuellement, concernant les contrôles relatifs aux marchandises dangereuses,
   - 2. tous les deux ans, concernant les contrôles relatifs aux périodes de travail, de conduite et de repos et les contrôles techniques;
-- b.[^66] au Forum international des transports de l’Organisation de coordination et de développement économiques, tous les deux ans, concernant les contrôles relatifs aux périodes de travail, de conduite et de repos.
+- b.[^67] au Forum international des transports de l’Organisation de coordination et de développement économiques, tous les deux ans, concernant les contrôles relatifs aux périodes de travail, de conduite et de repos.
 
 ## Section 3 Traitement des données
 
@@ -593,7 +590,7 @@ L’OFROU envoie un rapport:
 La base de données sert:
 
 - a. à établir les statistiques relatives aux contrôles exécutés conformément à la présente ordonnance;
-- b.[^67] à dresser le rapport à l’intention de la Commission européenne et du Forum international des transports concernant les contrôles exécutés conformément à la présente ordonnance.
+- b.[^68] à dresser le rapport à l’intention de la Commission européenne et du Forum international des transports concernant les contrôles exécutés conformément à la présente ordonnance.
 
 <sup>3</sup> Il est interdit de traiter toute donnée (art. 44 à 46 et 48) qui se rapporte à une personne identifiée ou identifiable.
 
@@ -649,9 +646,9 @@ Sera puni de l’amende quiconque:
 
 ###### Art. 50 Disposition transitoire
 
-En dérogation à l’art. 20, seuls 2 % par année des jours de travail des conducteurs soumis à l’OTR 1[^68] devront être contrôlés en 2008 et en 2009.
+En dérogation à l’art. 20, seuls 2 % par année des jours de travail des conducteurs soumis à l’OTR 1[^69] devront être contrôlés en 2008 et en 2009.
 
-###### Art. 50a[^69]
+###### Art. 50a[^70]
 
 ###### Art. 51 Entrée en vigueur
 
@@ -718,11 +715,12 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2008.
 [^59]: RS 741.11
 [^60]: RS 741.51
 [^61]: Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 1er oct. 2016 (RO 2015 2585).
-[^62]: RS 741.31
-[^63]: RS 314.1
-[^64]: Nouvelle teneur de la phrase selon l’annexe 3 ch. 1 de l’O du 16 janv. 2019 sur les amendes d’ordre, en vigueur depuis le 1er janv. 2020 (RO 2019 529).
-[^65]: RS 822.221
-[^66]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4671).
+[^62]: Nouvelle teneur selon le ch. I de l’O du 22 juin 2022, en vigueur depuis le 1er avr. 2023 (RO 2022 406).
+[^63]: RS 741.31
+[^64]: RS 314.1
+[^65]: Nouvelle teneur de la phrase selon l’annexe 3 ch. 1 de l’O du 16 janv. 2019 sur les amendes d’ordre, en vigueur depuis le 1er janv. 2020 (RO 2019 529).
+[^66]: RS 822.221
 [^67]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4671).
-[^68]: RS 822.221
-[^69]: Introduit par le ch. I 1 de l’O du 4 nov. 2009 (1re phase de la réforme des chemins de fer 2; RO 2009 5959). Abrogé par le ch. I de l’O du 1er juil. 2015, avec effet au 1er oct. 2016 (RO 2015 2585).
+[^68]: Nouvelle teneur selon le ch. I de l’O du 29 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 4671).
+[^69]: RS 822.221
+[^70]: Introduit par le ch. I 1 de l’O du 4 nov. 2009 (1re phase de la réforme des chemins de fer 2; RO 2009 5959). Abrogé par le ch. I de l’O du 1er juil. 2015, avec effet au 1er oct. 2016 (RO 2015 2585).
