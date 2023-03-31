@@ -3,28 +3,38 @@ jurisdiction: "SZ"
 number: "142.211"
 title: "Regierungsratsbeschluss über die Verteilung der Kantonsratssitze auf die Gemeinden"
 lang: "de"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/82815/de"
+version: "2023-04-01"
+source: "https://www.lexfind.ch/tolv/263550/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16777"
 format: "pdf"
 ---
 
 142.211
 Regierungsratsbeschluss über die Verteilung der Kantonsratssitze auf die
-Gemeinden 1
-(Vom 12. März 2019)
-
+­Gemeinden 1
+(Vom 14. März 2023)
 Der Regierungsrat des Kantons Schwyz,
-gestützt auf § 2 Abs. 3 des Kantonsratswahlgesetzes vom 17. Dezember 2014, 2
-
+gestützt auf § 2 Abs. 3 des Kantonsratswahlgesetzes vom 17. Dezember 2014,2
 beschliesst:
 §1
 
 Sitzverteilung
 
-Die 100 Sitze des Kantonsrates werden auf die Gemeinden (Wahlkreise) wie
-folgt verteilt:
+Die 100 Sitze des Kantonsrates werden auf die Gemeinden (Wahlkreise) wie folgt
+verteilt:
 Gemeinde
+
+Wohnbe­
+Vorweg­
+Haupt­
+Rest­
+völkerung verteilung verteilung verteilung
+Ende 2022
+Sitze
+Sitze
+Sitze
+
+Sitze
 
 Schwyz
 Arth
@@ -57,149 +67,38 @@ Wollerau
 Freienbach
 Feusisberg
 Total
-SRSZ 1.2.2020
 
-Wohnbevölkerung
-Ende 2018
-
-Vorwegverteilung
-Sitze
-
-Hauptverteilung
-Sitze
-
-Restverteilung
-Sitze
-
-Total
-
-15 053
-11 857
-8 840
-3 507
-3 397
-1 923
-2 391
-890
-2 381
-1 084
-937
-1 144
-612
-798
-90
-2 304
-8 685
-7 020
-5 173
-1 010
-173
-9 158
-3 269
-5 018
-3 715
-15 755
-12 988
-7 202
-16 261
-5 216
-157 851
-
-0
-0
-0
-0
-0
-0
-0
-1
-0
-1
-1
-1
-1
-1
-1
-0
-0
-0
-0
-1
-1
-0
-0
-0
-0
-0
-0
-0
-0
-0
-9
-
-9
-7
-5
-2
-2
-1
-1
-0
-1
-0
-0
-0
-0
-0
-0
-1
-5
-4
-3
-0
-0
-5
-1
-3
-2
-9
-7
-4
-9
-3
+15 575
+12 270
+9 165
+3 491
+3 675
+2 010
+2 511
+854
+2 429
+1 118
+949
+1 191
+615
+806
 84
-
-0
-0
-0
-0
-0
-0
-1
-0
-1
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-0
-1
-1
-0
-0
-1
-1
-0
-1
-0
-7
+2 376
+9 341
+7 183
+5 316
+975
+178
+9 543
+3 322
+5 451
+4 045
+16 229
+13 840
+7 496
+16 750
+5 442
+164 230
 
 9
 7
@@ -217,7 +116,7 @@ Total
 1
 1
 1
-5
+6
 4
 3
 1
@@ -226,14 +125,112 @@ Total
 2
 3
 2
-10
+9
 8
 4
 10
 3
 100
 
-Sitze
+SRSZ 1.2.2024
+
+0
+0
+0
+0
+0
+0
+0
+1
+0
+1
+1
+1
+1
+1
+1
+0
+0
+0
+0
+1
+1
+0
+0
+0
+0
+0
+0
+0
+0
+0
+9
+
+8
+7
+5
+2
+2
+1
+1
+0
+1
+0
+0
+0
+0
+0
+0
+1
+5
+4
+3
+0
+0
+5
+1
+3
+2
+9
+7
+4
+9
+3
+83
+
+1
+0
+0
+0
+0
+0
+1
+0
+1
+0
+0
+0
+0
+0
+0
+0
+1
+0
+0
+0
+0
+1
+1
+0
+0
+0
+1
+0
+1
+0
+8
+
+Total
 
 1
 
@@ -242,24 +239,22 @@ Sitze
 
 Aufhebung bisherigen Rechts
 
-Der Regierungsratsbeschluss über die Vertretung der Gemeinden im Kantonsrat
-vom 16. Juni 2015 3 wird aufgehoben.
+Der Regierungsratsbeschluss über die Verteilung der Kantonsratssitze auf die Ge­
+meinden vom 12. März 20193 wird aufgehoben.
 §3
 
 Veröffentlichung und Inkrafttreten
 
-Dieser Beschluss wird im Amtsblatt veröffentlicht und in die Gesetzsammlung
+1 Dieser Beschluss wird im Amtsblatt4 veröffentlicht und in die Gesetzsammlung
+
 aufgenommen.
-2
-Er wird auf den 1. April 2019 in Kraft gesetzt und tritt bei den Erneuerungswahlen des Kantonsrates im Frühjahr 2020 erstmals in Wirksamkeit.
-1
+2 Er wird auf den 1. April 2023 in Kraft gesetzt und tritt bei den Erneuerungs­
 
-1
+wahlen des Kantonsrates im Frühjahr 2024 erstmals in Wirksamkeit.
 
-GS 25-47.
-SRSZ 120.200.
-3
-SRSZ 142.211.
-2
+1 GS 27-3.
+2 SRSZ 120.200.
+3 SRSZ 142.211.
+4 Abl 2023 658.
 
 2
