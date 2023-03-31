@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/207"
 title: "Ordonnance du DFI du 24 mars 2021 sur les attestations de compétences pour les traitements à visées esthétiques à l’aide de rayonnement non ionisant et de son"
 lang: "fr"
-version: "2022-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/207/20221001/fr/xml/fedlex-data-admin-ch-eli-cc-2021-207-20221001-fr-xml-3.xml"
+version: "2023-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/207/20230401/fr/xml/fedlex-data-admin-ch-eli-cc-2021-207-20230401-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance du DFI <br>sur les attestations de compétences <br>pour les traitements à visées esthétiques à l’aide <br>de rayonnement non ionisant et de son
 
-du 24 mars 2021 (Etat le 1<sup>er</sup> octobre 2022)
+du 24 mars 2021 (État le 1<sup>er</sup> avril 2023)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -62,14 +62,14 @@ Annexe
 
 - 1. Les attestations de compétences indiquées ci-dessous autorisent à réaliser les traitements indiqués dans l’annexe 2, ch. 1, O-LRNIS:
 
-| Désignation de l’attestation de compétences (AC) | Traitements autorisés selon l’annexe 2, ch. 1, O-LRNIS | Organismes responsables de l’examen |
+| Désignation de l’attestation <br>de compétences (AC) | Traitements autorisés selon l’annexe 2, ch. 1, O-LRNIS | Organismes responsables de l’examen |
 |---|---|---|
-| AC Acupuncture au moyen d’un laser | Acupuncture au moyen d’un laser |  |
-| AC Élimination du système pileux au moyen d’un laser | Élimination du système pileux au moyen d’un laser | – ASEPIB – Association suisse d’esthéticiennes propriétaires d’instituts de beauté, rue des Platanes 53, 1752 Villars-sur-Glâne – AESI Associazione Estetiste della Svizzera Italiana, A. Feradign 11, 6678 Lodano– CarolineSaintPierre Medizinische Kosmetik-Fachschulen, Freie Strasse 17, 4001 Basel– Schweizerische Gesellschaft für medizinische Kosmetik SGMK, Dorfstrasse 19a, 6340 Baar– Schweizerischer Laserschutzverband, Leimgrubenweg 9, 4053 Bâle– Ästhetik Verband Schweiz (AVS)[^2], Freiburgstrasse 19, 3150 Schwarzenburg |
-| AC Élimination du système pileux au moyen de sources de lumière pulsées et non cohérentes de forte puissance (IPL) | Élimination du système pileux au moyen de sources de lumière pulsées et non cohérentes de forte puissance (IPL) | – ASEPIB – Association suisse d’esthéticiennes propriétaires d’instituts de beauté, rue des Platanes 53, 1752 Villars-sur-Glâne– AESI Associazione Estetiste della Svizzera Italiana, A. Feradign 11, 6678 Lodano– Schweizerische Gesellschaft für medizinische Kosmetik SGMK, Dorfstrasse 19a, 6340 Baar– Ästhetik Verband Schweiz (AVS), Freiburgstrasse 19, 3150 Schwarzenburg |
-| AC Maquillage permanent <br>et tatouage | Élimination du maquillage permanent et des tatouages au moyen d’un laser sous réserve de l’annexe 2, ch. 2.2, O‑LRNIS | – ASEPIB - Association Suisse d’Esthéticiennes Propriétaires d’Instituts de Beauté, Rue des Platanes 53, 1752 Villars-sur-Glâne– AESI Associazione Estetiste della Svizzera Italiana, A. Feradign 11, 6678 Lodano– Schweizerische Gesellschaft für medizinische Kosmetik SGMK, Dorfstrasse 19a, 6340 Baar– Schweizerischer Laserschutzverband, Leimgrubenweg 9, 4053 Basel |
-| AC Peau et pigmentation | Traitement de l’acné, de rides, de cicatrices, de l’hyperpigmentation post-inflammatoire, de striæ ainsi que de couperose, de lésions vasculaires bénignes et de nævi non néoplasiques d’une taille inférieure ou égale à 3 mm, sous réserve de l’annexe 2, ch. 2.2, <br>O-LRNIS | – ASEPIB – Association suisse d’esthéticiennes propriétaires d’instituts de beauté, rue des Platanes 53, 1752 Villars-sur-Glâne– AESI Associazione Estetiste della Svizzera Italiana, A. Feradign 11, 6678 Lodano– Schweizerische Gesellschaft für medizinische Kosmetik SGMK, Dorfstrasse 19a, 6340 Baar– Schweizerischer Laserschutzverband, Leimgrubenweg 9, 4053 Basel |
-| AC Cellulite et capitons | Traitement de la cellulite et des capitons | – ASEPIB – Association suisse d’esthéticiennes propriétaires d’instituts de beauté, rue des Platanes 53, 1752 Villars-sur-Glâne– AESI Associazione Estetiste della Svizzera Italiana, A. Feradign 11, 6678 Lodano– Schweizerische Gesellschaft für medizinische Kosmetik SGMK, Dorfstrasse 19a, 6340 Baar– Schweizerischer Laserschutzverband, Leimgrubenweg 9, 4053 Basel |
+| AC Acupuncture au moyen <br>d’un laser | Acupuncture au moyen d’un laser | – Chiway AG, Unterer Graben 1, 8400 Winterthour |
+| AC Élimination du système pileux au moyen d’un laser | Élimination du système pileux au moyen d’un laser | – Association Suisse d’Esthéticiennes Propriétaires d’Instituts de Beauté (ASEPIB), Rue des Platanes 53, 1752 Villars-sur-Glâne – Associazione Estetiste della Svizzera Italiana (AESI), A Feradign 11, 6678 Lodano– Ästhetik Verband Schweiz (AVS), Freiburgstrasse 19, 3150 Schwarzenburg– CarolineSaintPierre Medizinische Kosmetik-Fachschulen, Freie Strasse 17, 4001 Bâle– Schweizerische Gesellschaft für medizinische Kosmetik (SGMK), Dorfstrasse 19a, 6340 Baar– Laserschule Schweiz GmbH, Leimgrubenweg 9, 4053 Bâle– Schweizerischer Fachverband für Kosmetik (SFK), Bernstrasse‑West 64, 5034 Suhr– Simon Keller AG, Lyssachstrasse 83, 3400 Berthoud |
+| AC Élimination du système pileux au moyen de sources de lumière pulsées et non cohérentes de forte puissance (IPL) | Élimination du système pileux au moyen de sources de lumière pulsées et non cohérentes de forte puissance (IPL) | – Association Suisse d’Esthéticiennes Propriétaires d’Instituts de Beauté (ASEPIB), Rue des Platanes 53, 1752 Villars-sur-Glâne– Associazione Estetiste della Svizzera Italiana (AESI), A Feradign 11, 6678 Lodano– Ästhetik Verband Schweiz (AVS), Freiburgstrasse 19, 3150 Schwarzenburg– Schweizerische Gesellschaft für medizinische Kosmetik (SGMK), Dorfstrasse 19a, 6340 Baar– Schweizerischer Fachverband für Kosmetik (SFK), Bernstrasse‑West 64, 5034 Suhr– Simon Keller AG, Lyssachstrasse 83, 3400 Berthoud |
+| AC Maquillage permanent et tatouage | Élimination du maquillage permanent et des tatouages au moyen d’un laser sous réserve de l’annexe 2, ch. 2.2, O‑LRNIS | – Association Suisse d’Esthéticiennes Propriétaires d’Instituts de Beauté (ASEPIB), Rue des Platanes 53, 1752 Villars-sur-Glâne– Associazione Estetiste della Svizzera Italiana (AESI), A Feradign 11, 6678 Lodano– Schweizerische Gesellschaft für medizinische Kosmetik (SGMK), Dorfstrasse 19a, 6340 Baar– Laserschule Schweiz GmbH, Leimgrubenweg 9, 4053 Bâle |
+| AC Peau et pigmentation | Traitement de l’acné, de rides, de cicatrices, de l’hyperpigmentation post-inflammatoire, de striæ ainsi que de couperose, de lésions vasculaires bénignes et de nævi non néoplasiques d’une taille inférieure ou égale à 3 mm, sous réserve de l’annexe 2, ch. 2.2, <br>O-LRNIS | – Association Suisse d’Esthéticiennes Propriétaires d’Instituts de Beauté (ASEPIB), Rue des Platanes 53, 1752 Villars-sur-Glâne– Associazione Estetiste della Svizzera Italiana (AESI), A Feradign 11, 6678 Lodano– Schweizerische Gesellschaft für medizinische Kosmetik (SGMK), Dorfstrasse 19a, 6340 Baar– Laserschule Schweiz GmbH, Leimgrubenweg 9, 4053 Bâle– Schweizerischer Fachverband für Kosmetik (SFK), Bernstrasse‑West 64, 5034 Suhr– Simon Keller AG, Lyssachstrasse 83, 3400 Berthoud |
+| AC Cellulite et capitons | Traitement de la cellulite et des capitons | – Association suisse d’esthéticiennes propriétaires d’instituts de beauté (ASEPIB), Rue des Platanes 53, 1752 Villars-sur-Glâne– Associazione Estetiste della Svizzera Italiana (AESI), A Feradign 11, 6678 Lodano– Schweizerische Gesellschaft für medizinische Kosmetik (SGMK), Dorfstrasse 19a, 6340 Baar– Laserschule Schweiz GmbH, Leimgrubenweg 9, 4053 Bâle |
 | AC Onychomycose | Traitement de l’onychomycose |  |
 
 - 2. Les AC comprennent les données suivantes:
@@ -81,4 +81,3 @@ Annexe
 - f. Lieux et dates des examens.
 
 [^1]: RS 814.711
-[^2]: La dénomination de l’organisme responsable de l’examen a été adaptée en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512). Il a été tenu compte de cette mod. dans tout le texte.
