@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "180"
 title: "Gesetz über die Organisation und die Verwaltung der Gemeinden"
 lang: "de"
-version: "2023-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/180/versions/3454/show_as_json"
+version: "2023-04-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/180/versions/3548/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2956"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation und die Verwaltung der Gemeinden
 
 (Gemeindegesetz)
 
-Vom 28.05.1970 (Stand 01.01.2023)
+Vom 28.05.1970 (Stand 01.04.2023)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -2174,6 +2174,10 @@ Derselben Aufsicht unterstehen auch die Zweckverbände und die Burgerkorporation
 
 <sup>1</sup> Die Unvereinbarkeitsregelung gemäss § 9 Absatz 1 Satz 1 in der Fassung vom 1. Juni 2017 gilt für Gemeindeangestellte, die am 1. Januar 2016 davon betroffen sind, erst mit Ablauf deren Amtsperiode.
 
+###### § 185b \* Wahl des Führungsmodells der Primarstufe
+
+<sup>1</sup> Die Gemeindeversammlung beschliesst bis zum 31. Dezember 2023 über das jeweilige Führungsmodell der Primarstufe, sofern ihre Schulen nicht als Kreisschule geführt werden.
+
 ###### § 186 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes sind alle mit ihm in Widerspruch stehenden Bestimmungen aufgehoben, insbesondere
@@ -2194,7 +2198,7 @@ GS 24.293
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/13519)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/15613)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -2777,6 +2781,8 @@ GS 24.293
 | 30.06.2022 | 01.01.2023 | § 46b Abs. 3 | eingefügt | GS 2022.088 |
 | 30.06.2022 | 01.01.2023 | § 46b Abs. 4 | eingefügt | GS 2022.088 |
 | 30.06.2022 | 01.01.2023 | Anhang 1 | Inhalt geändert | GS 2022.088 |
+| 15.09.2022 | 01.04.2023 | § 185b | eingefügt | GS 2023.018 |
+| 15.09.2022 | 01.04.2023 | Anhang 1 | Inhalt geändert | GS 2023.018 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -3353,12 +3359,14 @@ GS 24.293
 | § 185 Abs. 3 | 12.06.1995 | 01.01.1996 | geändert | GS 32.266 |
 | § 185 Abs. 4 | 12.06.1995 | 01.01.1996 | geändert | GS 32.266 |
 | § 185a | 01.06.2017 | 01.01.2018 | eingefügt | GS 2017.041 |
+| § 185b | 15.09.2022 | 01.04.2023 | eingefügt | GS 2023.018 |
 | Anhang 1 | 16.01.2014 | 01.01.2015 | Name und Inhalt geändert | GS 2014.045 |
 | Anhang 1 | 23.10.2014 | 01.07.2015 | Inhalt geändert | GS 2015.038 |
 | Anhang 1 | 01.06.2017 | 01.01.2018 | Inhalt geändert | GS 2017.041 |
 | Anhang 1 | 28.09.2017 | 01.01.2018 | Inhalt geändert | GS 2017.083 |
 | Anhang 1 | 28.01.2021 | 01.07.2021 | Inhalt geändert | GS 2021.043 |
 | Anhang 1 | 30.06.2022 | 01.01.2023 | Inhalt geändert | GS 2022.088 |
+| Anhang 1 | 15.09.2022 | 01.04.2023 | Inhalt geändert | GS 2023.018 |
 
 [^1]: GS 29.276, SGS 100
 [^2]: In der Volksabstimmung vom 27. September 1970 angenommen.
