@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/704"
 title: "Verordnung vom 28. September 2007 über die Zulassung von Fahrlehrern und Fahrlehrerinnen und ihre Berufsausübung (Fahrlehrerverordnung, FV)"
 short: "FV"
 lang: "de"
-version: "2016-11-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/704/20161122/de/xml/fedlex-data-admin-ch-eli-cc-2007-704-20161122-de-xml-2.xml"
+version: "2023-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/704/20230401/de/xml/fedlex-data-admin-ch-eli-cc-2007-704-20230401-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Zulassung von Fahrlehrern und <br>Fahrlehrerinnen und ih
 
 (Fahrlehrerverordnung, FV)
 
-vom 28. September 2007 (Stand am 22. November 2016)
+vom 28. September 2007 (Stand am 1. April 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -36,7 +36,7 @@ In dieser Verordnung werden folgende Begriffe verwendet:
 
 - a. *Fahrlehrer und Fahrlehrerinnen:* Inhaber und Inhaberinnen einer Fahrlehrerbewilligung;
 - b. *Fahrschule:* Betrieb, dessen Hauptzweck die Erteilung von Fahrunterricht durch eine oder mehrere Personen ist;
-- c. *selbstständig erwerbende Fahrlehrer und Fahrlehreri**n**nen:* Fahrlehrer und Fahrlehrerinnen, die in keinerlei Anstellungs- oder Unterstellungsverhältnis stehen;
+- c. *selbstständig erwerbende Fahrlehrer und Fahrlehrerinnen:* Fahrlehrer und Fahrlehrerinnen, die in keinerlei Anstellungs- oder Unterstellungsverhältnis stehen;
 - d. *Arbeitszeit:* Zeit, während der sich ein angestellter Fahrlehrer oder eine angestellte Fahrlehrerin zur Verfügung des Arbeitgebers halten muss; sie umfasst auch die blosse Präsenzzeit und die Arbeitspausen von weniger als einer Viertelstunde; zur Arbeitszeit zählt ferner die Dauer jeder Erwerbstätigkeit bei einem andern Arbeitgeber sowie die Dauer einer selbstständigen Erwerbstätigkeit.
 - e. *Fahrunterricht:* theoretische und praktische Ausbildung von Fahrschülern und Fahrschülerinnen im Hinblick auf den Erwerb eines Führerausweises oder der Bewilligung zum berufsmässigen Personentransport nach Artikel 25 der Verkehrszulassungsverordnung vom 27. Oktober 1976[^2] (VZV) einschliesslich Unterricht mit Hilfe von Fahrsimulatoren;
 - f.[^3] *Ausbildungspraktikum:* die in den Modulen B7, A7 und C7 von Anhang 1 beschriebene Ausbildung von Fahrschülern und Fahrschülerinnen durch angehende Fahrlehrer und Fahrlehrerinnen unter Aufsicht der anerkannten Modulanbieter.
@@ -268,9 +268,9 @@ Die Fahrlehrerbewilligung ist für eine unbefristete Dauer zu entziehen, wenn:
 - d. die nach Artikel 25 angeordnete Kontrollprüfung nicht bestanden wird;
 - e. die Frist zum Nachholen der Weiterbildung nach Artikel 26 Absatz 1 unbenutzt verstrichen ist.
 
-###### Art. 28 Wirkung des Führerausweisentzugs
+###### Art. 28[^21] Wirkung des Führerausweisentzugs
 
-Wird dem Fahrlehrer oder der Fahrlehrerin der Führerausweis entzogen, so darf er oder sie während der Entzugsdauer weder praktischen Fahrunterricht erteilen noch Ausbildungspraktikanten und -praktikantinnen begleiten.
+Wird dem Fahrlehrer oder der Fahrlehrerin der Führerausweis entzogen, so darf er oder sie während der Entzugsdauer weder praktischen Fahrunterricht erteilen noch Ausbildungspraktikanten und -praktikantinnen begleiten, ausser er oder sie verfügt über eine entsprechende Bewilligung der kantonalen Behörde nach Artikel 33 Absatz 5 VZV[^22].
 
 ###### Art. 29 Strafbestimmungen
 
@@ -278,7 +278,7 @@ Wird dem Fahrlehrer oder der Fahrlehrerin der Führerausweis entzogen, so darf e
 
 Mit Busse bestraft wird, wer:
 
-- a.[^21] die Bestimmungen über die Arbeits- und die praktische Unterrichtszeit missachtet;
+- a.[^23] die Bestimmungen über die Arbeits- und die praktische Unterrichtszeit missachtet;
 - b. die vorgeschriebenen Kontrollmittel nicht führt oder die Kontrollen behindert;
 - c. der vorgeschriebenen Meldepflicht bei der Aufnahme oder Aufgabe der beruflichen Tätigkeit nicht nachkommt;
 - d. Fahrschulfahrzeuge verwendet, die nicht mit den vorgeschriebenen Vorrichtungen ausgerüstet sind;
@@ -297,7 +297,7 @@ Mit Busse bestraft wird, wer:
 
 ###### Art. 31 Übergangsbestimmungen
 
-<sup>1</sup> Inhaber und Inhaberinnen von Fahrlehrerausweisen nach bisherigem Recht müssen die Fahrlehrerbewilligung bis spätestens ein Jahr nach Inkrafttreten dieser Verordnung im Führerausweis im Kreditkartenformat eintragen lassen bzw. einen Führerausweis im Kreditkartenformat beantragen. Dabei wird für die bisherige Kategorie I die Kategorie B, für die bisherige Kategorie II die Kategorie C und für die bisherige Kategorie IV die Kategorie A prüfungsfrei und ohne weitere Ausbildung erteilt. Zudem ist die Bewilligung für den berufsmässigen Personentransport nach Artikel 25 VZV[^22] zu erteilen und im Führerausweis einzutragen. Vorhandene Beschränkungen (z. B. auf Erteilung von Fahrunterricht ohne Verkehrskundeunterricht) und Berechtigungen bleiben bestehen.
+<sup>1</sup> Inhaber und Inhaberinnen von Fahrlehrerausweisen nach bisherigem Recht müssen die Fahrlehrerbewilligung bis spätestens ein Jahr nach Inkrafttreten dieser Verordnung im Führerausweis im Kreditkartenformat eintragen lassen bzw. einen Führerausweis im Kreditkartenformat beantragen. Dabei wird für die bisherige Kategorie I die Kategorie B, für die bisherige Kategorie II die Kategorie C und für die bisherige Kategorie IV die Kategorie A prüfungsfrei und ohne weitere Ausbildung erteilt. Zudem ist die Bewilligung für den berufsmässigen Personentransport nach Artikel 25 VZV[^24] zu erteilen und im Führerausweis einzutragen. Vorhandene Beschränkungen (z. B. auf Erteilung von Fahrunterricht ohne Verkehrskundeunterricht) und Berechtigungen bleiben bestehen.
 
 <sup>2</sup> Inhaber und Inhaberinnen der bisherigen Kategorie III behalten ihre Berechtigung und sind von der Umtauschpflicht befreit. Der Wohnsitzkanton legt die Weiterbildungspflicht in Anlehnung an Artikel 22 im Einzelfall fest.
 
@@ -368,5 +368,7 @@ Anhang 2
 [^18]: Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2016 (AS 2015 2633).
 [^19]: Fassung gemäss Ziff. I der V vom 1. Juli 2015, in Kraft seit 1. Okt. 2016 (AS 2015 2633).
 [^20]: SR 741.51
-[^21]: Fassung gemäss Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4705).
+[^21]: Fassung gemäss Ziff. I der V vom 22. Juni 2022, in Kraft seit 1. April 2023 (AS 2022 408).
 [^22]: SR 741.51
+[^23]: Fassung gemäss Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 4705).
+[^24]: SR 741.51
