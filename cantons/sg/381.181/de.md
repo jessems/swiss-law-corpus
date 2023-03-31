@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "381.181"
 title: "Regierungsbeschluss über die Pflegeheimliste"
 lang: "de"
-version: "2022-10-01"
-source: "https://www.lexfind.ch/tolv/222683/de"
+version: "2023-04-01"
+source: "https://www.lexfind.ch/tolv/230260/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32122"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Regierungsbeschluss
 über die Pflegeheimliste
-vom 20. Dezember 2011 (Stand 1. Oktober 2022)
+vom 20. Dezember 2011 (Stand 1. April 2023)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -114,9 +114,11 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 Änderungstyp
 Grunderlass
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -158,6 +160,7 @@ nGS-Fundstelle
 2021-087
 2022-050
 2022-051
+2023-021
 
 Erlassdatum
 20.12.2011
@@ -180,6 +183,7 @@ Erlassdatum
 19.10.2021
 23.08.2022
 13.09.2022
+21.03.2023
 
 Vollzugsbeginn
 01.01.2012
@@ -202,10 +206,10 @@ Vollzugsbeginn
 01.11.2021
 01.09.2022
 01.10.2022
+01.04.2023
 
 Änderungstyp
 Grunderlass
-Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -235,7 +239,6 @@ nGS-Fundstelle
 2018-066
 2019-041
 2019-080
-2020-006
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -253,7 +256,6 @@ Erlassdatum
 14.08.2018
 30.04.2019
 29.10.2019
-03.03.2020
 
 Vollzugsbeginn
 01.01.2012
@@ -270,11 +272,9 @@ Vollzugsbeginn
 01.10.2018
 01.06.2019
 01.01.2020
-01.05.2020
 
 Bestimmung
 Erlass
-Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -293,22 +293,28 @@ Anhang 1
 
 381.181
 Erlassdatum
+03.03.2020
 26.01.2021
 25.05.2021
 19.10.2021
 23.08.2022
 13.09.2022
+21.03.2023
 
 4
 
 Vollzugsbeginn
+01.05.2020
 01.02.2021
 01.07.2021
 01.11.2021
 01.09.2022
 01.10.2022
+01.04.2023
 
 Bestimmung
+Anhang 1
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -321,13 +327,17 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
+2020-006
 2021-024
 2021-044
 2021-087
 2022-050
 2022-051
+2023-021
 
 381.181
 Anhang
@@ -382,10 +392,7 @@ Evang. Pflegeheim Heiligkreuz
 Kursana Residenz
 1.217
 obvita Wohnen im Seniorenalter
-1.221
-Pflegeheim St.Otmar
-1.2310
-…
+
 1
 2
 3
@@ -395,7 +402,6 @@ Pflegeheim St.Otmar
 7
 8
 9
-10
 
 Standort
 
@@ -436,8 +442,6 @@ St.Gallen
 …
 St.Gallen
 St.Gallen
-St.Gallen
-…
 
 15
 108
@@ -448,8 +452,6 @@ St.Gallen
 …
 64
 60
-93
-…
 
 Geändert durch XII. Nachtrag vom 6. März 2018, nGS 2018-035.
 Geändert durch XIV. Nachtrag vom 30. April 2019, nGS 2019-041.
@@ -460,23 +462,24 @@ Geändert durch III. Nachtrag vom 9. September 2014, nGS 2015-013.
 Geändert durch IX. Nachtrag vom 20. Juni 2017, nGS 2017-048.
 Geändert durch XV. Nachtrag vom 29. Oktober 2019, nGS 2019-080.
 Aufgehoben durch XV. Nachtrag vom 29. Oktober 2019, nGS 2019-080.
-Aufgehoben durch XX. Nachtrag vom 23. August 2022, nGS 2022-050.
 
 381.181
 Nr.
 (nach Pflege­heim-Versorgungsgebiet)
 
-1.241
-1.252
+1.221
+1.232
+1.243
+1.254
 1.26
-1.27 3
-1.284
-1.295
-1.306
-1.312
-1.327
-1.338
-1.348
+1.27 5
+1.286
+1.297
+1.308
+1.314
+1.329
+1.3310
+1.3410
 
 1
 2
@@ -486,6 +489,8 @@ Nr.
 6
 7
 8
+9
+10
 
 Name der Einrichtung
 
@@ -493,6 +498,8 @@ Standort
 
 Plätze
 
+Pflegeheim St.Otmar
+…
 Verein Altersheime Sömmerli
 Wienerberg Wohn- und Pflegehaus
 Alterszentrum Kappelhof
@@ -508,6 +515,8 @@ zum Betrieb von Wohnmöglichkeiten
 für Körperbehinderte
 
 St.Gallen
+…
+St.Gallen
 St.Gallen
 Wittenbach
 Gossau
@@ -519,6 +528,8 @@ Abtwil
 Wittenbach
 St.Gallen
 
+87
+…
 117
 75
 100
@@ -531,6 +542,8 @@ St.Gallen
 41
 36
 
+Geändert durch XXII. Nachtrag vom 21. März 2023, nGS 2023-021.
+Aufgehoben durch XX. Nachtrag vom 23. August 2022, nGS 2022-050.
 Geändert durch VI. Nachtrag vom 8. September 2015, nGS 2016-011.
 Geändert durch XIX. Nachtrag vom 19. Oktober 2021, nGS 2021-087.
 Eingefügt durch IV. Nachtrag vom 9. Dezember 2014, nGS 2015-036.
@@ -570,12 +583,15 @@ Altersheim Trüeterhof
 Alters- und Pflegeheim Hächleren AG
 2.11
 Pflegewohnheim Thal-Rheineck
+GHG Maurini
+2.126
 
 1
 2
 3
 4
 5
+6
 
 Standort
 
@@ -600,18 +616,21 @@ Steinach
 Thal
 Thal
 Thal
+Mörschwil
 
 98
 56
 31
 49
 42
+65
 
 Geändert durch VIII. Nachtrag vom 10. Januar 2017, nGS 2017-026.
 Geändert durch XII. Nachtrag vom 6. März 2018, nGS 2018-035.
 Geändert durch XIX. Nachtrag vom 19. Oktober 2021, nGS 2021-087.
 Geändert durch XV. Nachtrag vom 29. Oktober 2019, nGS 2019-080.
 Geändert durch XVI. Nachtrag vom 3. März 2020, nGS 2020-006.
+Eingefügt durch XXII. Nachtrag vom 21. März 2023, nGS 2023-021.
 
 381.181
 Nr.
@@ -877,7 +896,7 @@ Pflegezentren Eschenbach «Mürtschen»
 …
 6.052
 Alterszentrum Sonnhalde
-6.06
+6.0612
 Altersheim Bürgerspital Rapperswil
 6.072
 RaJoVita Pflegewohnung Porthof
@@ -923,6 +942,7 @@ Porthof AG
 9
 10
 11
+12
 
 Standort
 
@@ -960,6 +980,7 @@ Geändert durch XII. Nachtrag vom 6. März 2018, nGS 2018-035.
 Eingefügt durch XVIII. Nachtrag vom 25. Mai 2021, nGS 2021-044.
 Eingefügt durch XIX. Nachtrag vom 19. Oktober 2021, nGS 2021-087.
 Aufgehoben durch XX. Nachtrag vom 23. August 2022, nGS 2022-050.
+Geändert durch XXII. Nachtrag vom 21. März 2023, nGS 2023-021.
 
 Plätze
 
@@ -968,7 +989,7 @@ Plätze
 42
 …
 64
-41
+28
 10
 …
 70
@@ -1014,7 +1035,7 @@ Alters- und Pflegeheim Hofwis
 7.10 7
 Alterszentrum Churfirsten
 7.118
-7.12 2
+7.12 11
 7.139
 7.144
 7.1510
@@ -1029,9 +1050,10 @@ Alterszentrum Churfirsten
 8
 9
 10
+11
 
 …
-Dorfplatz Pflege und Kur für Betagte
+Pflege- und Kurhaus Dorfplatz
 …
 Alters- und Pflegeheim Risi
 Tertianum Krone
@@ -1076,10 +1098,11 @@ Geändert durch III. Nachtrag vom 9. September 2014, nGS 2015-013.
 Aufgehoben durch III. Nachtrag vom 9. September 2014, nGS 2015-013.
 Aufgehoben durch VI. Nachtrag vom 8. September 2015, nGS 2016-011.
 Geändert durch X. Nachtrag vom 12. September 2017, nGS 2017-065.
+Geändert durch XXII. Nachtrag vom 21. März 2023, nGS 2023-021.
 
 66
 …
-33
+36
 …
 109
 36
