@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "831.02"
 title: "Arrêté fixant les normes pour le calcul de l'aide matérielle"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/226239/fr"
+version: "2023-04-01"
+source: "https://www.lexfind.ch/tolv/230186/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10749"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ fixant les normes pour le calcul de l'aide matérielle
 (ANCAM)1)
 
 Etat au
-25 mai 2021
+1er avril 2023
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 38 de la loi sur l'action sociale (LASoc), du 25 juin 19962);
@@ -56,37 +56,37 @@ Montant total
 
 1
 
-997.–
+1.031.-
 
-997.–
+1.031.-
 
 2
 
-762.–
+789.–
 
-1.524.–
+1.578.–
 
 3
 
-618.–
+639.–
 
-1.854.–
+1.917.–
 
 4
 
-534.–
+552.–
 
-2.136.–
+2.208.–
 
 5
 
-482.–
+499.–
 
-2.410.–
+2.495.–
 
 Par personne supplémentaire
 
-+ 202.–
++ 209.–
 
 3
 
@@ -102,9 +102,9 @@ Les personnes âgées de 18 ans ou plus mais de moins de 35 ans, sans enfants
 Teneur selon A du 16 décembre 2020 (FO 2020 N° 51) avec effet au 1er avril 2021
 FO 2011 No 49
 2) RSN 831.0
-3) Teneur selon A du 14 novembre 2017 (FO 2017 N° 46) avec effet au 1 er février 2018 et A du
-20 juin 2018 (FO 2018 N° 25) avec effet au 1er juillet 2018 et A du 16 décembre 2020 (FO
-2020 N° 51) avec effet au 1er avril 2021
+3) Teneur selon A du 20 juin 2018 (FO 2018 N° 25) avec effet au 1 er juillet 2018, A du 16
+décembre 2020 (FO 2020 N° 51) avec effet au 1er avril 2021 et A du 15 février 2023 (FO 2023
+N° 7) avec effet au 1er avril 2023
 
 1
 
@@ -251,12 +251,12 @@ valable et qu'elle s'est vu impartir un délai de départ par l'autorité compé
 11)
 
 Introduit par A du 29 mai 2007 (FO 2007 N° 39), modifié par A du 5 décembre 2011 (FO 2011
-N° 49) avec effet au 1er janvier 2012 et A du 7 janvier 2014 (FO 2014 N° 2) avec effet au 1er
+N° 49) avec effet au 1er janvier 2012 et A du 7 janvier 2014 (FO 2014 N° 2) avec effet au 1 er
 mars 2014
 12) Introduit par A du 29 mai 2007 (FO 2007 N° 39)
 13) Introduit par A du 7 janvier 2014 (FO 2014 N° 2) avec effet au 1 er mars 2014
-14) Teneur selon A du 31 octobre 2005 (FO 2005 N° 85) et A du 7 janvier 2014 (FO 2014 N° 2)
-avec effet au 1er mars 2014
+14) Teneur selon A du 31 octobre 2005 (FO 2005 N° 85), A du 7 janvier 2014 (FO 2014 N° 2) avec
+effet au 1er mars 2014 et A du 15 février 2023 (FO 2023 N° 7) avec effet au 1 er avril 2023
 
 3
 
@@ -265,7 +265,7 @@ une aide matérielle minimum au sens de l'article 39 LASoc peut lui être allou�
 par l'autorité d'aide sociale, sous la forme d'un forfait d'aide d'urgence.
 2
 
-Le forfait d'aide d'urgence est de 300 francs par mois.
+Le forfait d'aide d'urgence est de 310 francs par mois.
 
 Section 3: Frais de logement
 Loyer
@@ -330,7 +330,7 @@ franchise
 15)
 
 Teneur selon A du 18 décembre 2002 (FO 2002 N° 97)
-Teneur selon A du 7 janvier 2014 (FO 2014 N° 2) avec effet au 1 er mars 2014
+Teneur selon A du 7 janvier 2014 (FO 2014 N° 2) avec effet au 1er mars 2014
 17) Introduit par A du 14 novembre 2017 (FO 2017 N° 46) avec effet au 1 er février 2018
 18) Teneur selon A du 5 décembre 2011 (FO 2011 N° 49) avec effet au 1 er janvier 2012
 19) RSN 821.10
@@ -403,7 +403,7 @@ Fortune
 
 20)
 
-Teneur selon A du 7 janvier 2014 (FO 2014 N° 2) avec effet au 1 er mars 2014 et A du 18 janvier
+Teneur selon A du 7 janvier 2014 (FO 2014 N° 2) avec effet au 1er mars 2014 et A du 18 janvier
 2017 (FO 2017 N° 3) avec effet au 1er mars 2017
 21) Teneur selon A du 14 novembre 2017 (FO 2017 N° 46) avec effet au 1 er février 2018
 22) Abrogé par A du 16 décembre 2020 (FO 2020 N° 51) avec effet au 1er avril 2021
