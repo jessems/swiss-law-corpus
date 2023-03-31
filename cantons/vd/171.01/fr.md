@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "171.01"
 title: "LOI sur le Grand Conseil"
 lang: "fr"
-version: "2023-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/7a883fd4-762c-43ef-8b2f-990125a741d5/html"
+version: "2023-04-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/fb8c1596-b0e6-4b0f-8384-e23e27a82037/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19728"
 format: "portal-html"
 ---
@@ -258,6 +258,8 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 <sup>2</sup> Il contrôle le fonctionnement du Secrétariat général. Le secrétaire général lui est subordonné, par l'intermédiaire du président du Grand Conseil.
 
 <sup>3</sup> Il vérifie les titres d'éligibilité des députés élus en cours de législature.
+
+<sup>3bis</sup> Il prend toute mesure utile à la prévention, la sensibilisation et la lutte contre le harcèlement sexuel dès lors que sont impliquées des personnes en leur qualité de député, notamment en prévoyant une procédure indépendante du traitement des plaintes.
 
 <sup>4</sup> Il veille à une collaboration étroite avec le Conseil d'Etat, notamment la présidence de celui-ci.
 
@@ -1641,7 +1643,7 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 
 [^1]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
 [^2]: Constitution fédérale de la Confédération suisse du 18.04.1999, RS 101
-[^3]: Loi du 16.05.1989 sur l'exercice des droits politiques (BLV 160.01)
+[^3]: Loi du 05.10.2021 sur l'exercice des droits politiques (BLV 160.01)
 [^4]: Historique: Modif. 19 du 18.05.2021 (Introduction Art. 9a; entrée en vigueur au 01.09.2021)
 [^5]: Historique: Modif. 7 du 05.04.2011 (Modification Al. 1,3-6; entrée en vigueur au 01.07.2011; Introduction Al. 1bis; entrée en vigueur au 01.07.2011)
 [^6]: Historique: Modif. 7 du 05.04.2011 (Abrogation Art. 11; entrée en vigueur au 01.07.2011)
@@ -1752,4 +1754,4 @@ A l'appel de son nom, chaque député lève la main droite et dit : "Je le prome
 [^111]: Règlement du 29.05.2007 d'application de la loi du 08.05.2007 sur le Grand Conseil ( BLV 171.01.1)
 [^112]: Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (BLV 172.31)
 [^113]: Loi du 19.05.2009 sur le Ministère public ( BLV 173.21)
-[^114]: Loi du 05.10.2021 sur l'exercice des droits politiques (BLV 160.01)
+[^114]: Loi du 16.05.1989 sur l'exercice des droits politiques (BLV 160.01)
