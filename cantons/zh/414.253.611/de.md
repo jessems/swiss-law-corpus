@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.611"
 title: "Studienordnung für den Bachelorstudiengang Soziale Arbeit an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2023-01-01"
-source: "https://zh.odat.ch/cc/414.253.611-119.html"
+version: "2023-04-01"
+source: "https://zh.odat.ch/cc/414.253.611-120.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23811"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -122,13 +122,19 @@ Das Bachelorstudium wird mit dem Titel «Bachelor of Science ZHAW in Sozialer Ar
 
 Das Bachelordiplom wird erteilt, wenn die gemäss Anhang erforderlichen Module bestanden sind.
 
-###### § 15 Abschlussnote
+###### § 15 Abschlussnote – a. allgemein
 
-<sup>1</sup> Die Abschlussnote errechnet sich aus sämtlichen promotionsrelevanten Modulnoten.
+<sup>1</sup> Die Abschlussnote errechnet sich aus den Noten der gemäss Anhang relevanten Module.[^8]
 
 <sup>2</sup> Die Modulnoten werden grundsätzlich nach der Anzahl Credits eines Moduls gewichtet.
 
 <sup>3</sup> Die Praxismodule und das Bachelormodul können besonders gewichtet werden. Die Gewichtung wird im Anhang festgehalten.
+
+###### § 15a[^9] b. Credits aus Wahlpflichtmodulen
+
+<sup>1</sup> Es können überzählige Wahlpflichtmodule belegt werden, sofern dies im Anhang vorgesehen ist.
+
+<sup>2</sup> Alle überzähligen Wahlpflichtmodule fliessen in die allfällige Modulgruppennote und in die Abschlussnote ein.
 
 # F. Schlussbestimmung
 
@@ -167,3 +173,5 @@ bezogen oder unter www.zhaw.ch eingesehen werden.
 [^5]: Fassung gemäss B vom 26. August 2021 (OS 77, 13; ABl 2021-10-29). In Kraft seit 1. Februar 2022.
 [^6]: Fassung gemäss B vom 23. August 2018 (OS 74, 26; ABl 2018-12-07). In Kraft seit 1. Februar 2019.
 [^7]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 508; ABl 2022-08-19). In Kraft seit 1. Januar 2023.
+[^8]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 508; ABl 2022-08-19). In Kraft seit 1. April 2023.
+[^9]: Eingefügt durch B vom 2. Juni 2022 (OS 77, 508; ABl 2022-08-19). In Kraft seit 1. April 2023.
