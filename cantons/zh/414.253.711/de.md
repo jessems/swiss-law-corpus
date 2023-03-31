@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.711"
 title: "Studienordnung für die Bachelorstudiengänge des Departements Technik und Informatik (School of Engineering) an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/223722/de"
+version: "2023-04-01"
+source: "https://www.lexfind.ch/tolv/229764/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23663"
 format: "pdf"
 ---
@@ -13,9 +13,9 @@ Bachelorstudiengänge School of Engineering – ZHAW
 
 414.253.711
 
-Studienordnung
+Studienordnung 
 für die Bachelorstudiengänge des Departements
-Technik und Informatik (School of Engineering)
+Technik und Informatik (School of Engineering) 
 an der Zürcher Hochschule für Angewandte
 Wissenschaften
 (vom 25. März 2010)1
@@ -45,7 +45,7 @@ j.11 Wirtschaftsingenieurwesen mit Vertiefung in
 – Wirtschaftsmathematik
 – Industrial Engineering
 – Data & Service Engineering
-1. 1. 23 - 119
+1. 4. 23 - 120
 
 1
 
@@ -65,13 +65,14 @@ als Teilzeitstudium geführt werden. Ein Wechsel vom Teilzeit- zum Vollzeitstudi
 an die Studiengangleitung möglich.
 
 Anrechnung
-von ECTSCredits
+von ECTS-
+Credits
 
 § 4. 1 An der ZHAW oder andernorts erworbene ECTS-Credits
 werden in der Regel während fünf Jahren ab dem Semester ihres Erwerbs angerechnet.
 2 Die Studiengangleitung entscheidet über Ausnahmen.
 
-Endgültige
+Endgültige 
 Abweisung an
 einer anderen
 Hochschule
@@ -106,7 +107,7 @@ Bachelorstudiengänge School of Engineering – ZHAW
 414.253.711
 
 D. Hauptstudium
-§ 8.11 Module des Hauptstudiums dürfen erst dann belegt werden, Besuch von
+§ 8.11 Module des Hauptstudiums dürfen erst dann belegt werden, Besuch von 
 wenn das Assessment bestanden ist. Ausgenommen sind die Module aus Modulen des
 der Modulkategorie «Kontextmodule» sowie für Teilzeitstudierende Hauptstudiums
 die im Anhang aufgeführten Module.
@@ -124,10 +125,10 @@ oder dem prüfenden Dozierenden zu.
 § 12. Mit der Bachelorarbeit kann frühestens nach erfolgreich Bachelorarbeit
 abgeschlossener Projektarbeit gemäss Anhang sowie Erreichen von
 mindestens 130 ECTS-Credits begonnen werden.
-§ 13. Die Kursnoten werden auf halbe Noten gerundet.
-
-Rundung
+Rundung 
 von Kursnoten
+
+§ 13. Die Kursnoten werden auf halbe Noten gerundet.
 
 F. Studienabschluss und Bachelordiplom
 § 14. Das Bachelorstudium ist bestanden, wenn
@@ -138,7 +139,7 @@ erworben wurden und
 c. mindestens 60 ECTS-Credits im Hauptstudium an der School of
 Engineering, im gewählten Studiengang, erreicht wurden.
 
-1. 1. 23 - 119
+1. 4. 23 - 120
 
 3
 
@@ -147,13 +148,13 @@ Engineering, im gewählten Studiengang, erreicht wurden.
 Bachelorstudiengänge School of Engineering – ZHAW
 
 Abschlussnote
+a. Allgemein
 
-§ 15.11 Die Abschlussnote errechnet sich aus sämtlichen promotionsrelevanten Pflicht- und Wahlpflichtmodulen. Die Module werden
-nach ECTS-Credits gewichtet.
+§ 15.20 Die Abschlussnote errechnet sich aus den Noten der gemäss
+Anhang relevanten Pflicht- und Wahlpflichtmodule. Die Module werden nach ECTS-Credits gewichtet.
 
-Überzählige
 ECTS-Credits
-aus Wahlpflichtmodulen
+aus Wahlpflichtmodulen20
 
 § 15 a.14 1 Werden mehr Wahlpflichtmodule als nötig belegt, so gelten die überzähligen Wahlpflichtmodule als Wahlmodule.
 2 Im Anhang wird geregelt,
@@ -183,7 +184,7 @@ Allgemein
 § 17. Studierende, die ihr Studium vor dem Herbstsemester 2010/
 2011 aufgenommen haben, unterstehen den nachfolgenden Übergangsbestimmungen.
 
-Studierende
+Studierende
 im Assessment
 (Studien- und
 Prüfungsordnung 2006)
@@ -219,7 +220,7 @@ Bachelorstudienhaben, wiederholen das Assessment nach dieser Studienordnung.
 gangs Verkehrs2 Studierende im Teilzeitstudium Verkehrssysteme, die im Herbst- systeme (Stusemester 2009/2010 das Assessment begonnen haben, werden in diese dienordnung für
 den BachelorStudienordnung übergeführt.
 studiengang
-3 Die Studiengangleitung regelt die Anrechnung bereits erbrachter Verkehrssysteme vom
+3 Die Studiengangleitung regelt die Anrechnung bereits erbrachter Verkehrssysteme vom 
 Leistungen.
 4. Juni 2009)
 
@@ -237,13 +238,13 @@ Leistungen.
 
 H. Schlussbestimmungen
 § 22. Diese Studienordnung tritt nach der Genehmigung durch Genehmigung
-den Fachhochschulrat am 1. Juni 2010 in Kraft. Sie ersetzt die Studien- und
+den Fachhochschulrat am 1. Juni 2010 in Kraft. Sie ersetzt die Studien- und 
 und Prüfungsordnung für Bachelorstudiengänge der Zürcher Hoch- Inkrafttreten
 schule Winterthur vom 8. Juni 2006 und die Studienordnung für den
 Bachelorstudiengang Verkehrssysteme an der Zürcher Hochschule für
 Angewandte Wissenschaften vom 4. Juni 2009.
 
-1. 1. 23 - 119
+1. 4. 23 - 120
 
 5
 
@@ -262,7 +263,7 @@ in einen Bachelorstudiengang übertreten, in welchem kein Teilzeitstudium mehr a
 mit den Vollzeitstudierenden.
 
 J. Übergangsbestimmungen zur Änderung vom 30. Oktober 20148
-Studiengang
+Studiengang
 Aviatik
 
 § 24.8 Studierende im Studiengang Aviatik, die im Herbstsemester 2014/2015 das Hauptstudium begonnen oder bereits einen Teil des
@@ -322,7 +323,7 @@ LS 414.252.3.
 1. September 2012.
 2
 
-1. 1. 23 - 119
+1. 4. 23 - 120
 
 7
 
@@ -364,6 +365,8 @@ seit 1. Oktober 2020.
 seit 1. Januar 2023.
 19 Fassung gemäss B vom 1. September 2022 (OS 77, 569; ABl 2022-10-28). In Kraft
 seit 1. Januar 2023.
+20 Fassung gemäss B vom 1. September 2022 (OS 77, 569; ABl 2022-10-28). In Kraft
+seit 1. April 2023.
 
 8
 
@@ -371,10 +374,10 @@ Bachelorstudiengänge School of Engineering – ZHAW
 
 414.253.711
 
-Anhang19
-zur Studienordnung für die Bachelorstudiengänge
-des Departements Technik und Informatik
-(School of Engineering) an der Zürcher Hochschule
+Anhang19
+zur Studienordnung für die Bachelorstudiengänge
+des Departements Technik und Informatik
+(School of Engineering) an der Zürcher Hochschule
 für Angewandte Wissenschaften
 Der Anhang zur Studienordnung für die Bachelorstudiengänge des
 Departements Technik und Informatik (School of Engineering) an der
@@ -387,6 +390,6 @@ Postfach
 8400 Winterthur
 bezogen oder unter www.zhaw.ch eingesehen werden.
 
-1. 1. 23 - 119
+1. 4. 23 - 120
 
 9
