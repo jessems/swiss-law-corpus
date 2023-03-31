@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.252.3"
 title: "Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/223678/de"
+version: "2023-04-01"
+source: "https://www.lexfind.ch/tolv/229756/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23531"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ können für praxisbezogene Ausbildungseinheiten (z.B. Praxisausbildung, Praktik
 werden.
 2 Für Modulgruppen wird auf Grund der in den Modulen erzielten
 Bewertungen die Modulgruppenbewertung errechnet.
-1. 1. 23 - 119
+1. 4. 23 - 120
 
 1
 
@@ -66,7 +66,7 @@ e. Modultypen
 von allen Studierenden eines Studiengangs im Laufe des Studiums
 belegt werden müssen (Pflichtmodule),
 b. aus einer vorgegebenen Liste in vorgegebenem Umfang auszuwählen sind (Wahlpflichtmodule),
-c.13 frei wählbar und nicht promotionsrelevant sind (Wahlmodule).
+c.16 frei wählbar sind (Wahlmodule).
 2 Die Studienordnungen regeln die Zuordnung der Module zu
 einem Modultyp und ihre Belegung.
 a.
@@ -151,7 +151,7 @@ modulen
 andere Wahlpflicht- oder Wahlmodule nachmelden. Nachmeldungen
 werden im Rahmen der organisatorischen Möglichkeiten berücksichtigt.
 
-1. 1. 23 - 119
+1. 4. 23 - 120
 
 3
 
@@ -249,7 +249,7 @@ endgültig abgewiesen wurden, kann die Zulassung zum Studium im gleichen Fachber
 Einzelheiten.
 4 Personen, die an der ZHAW in einem Studiengang endgültig abgewiesen wurden, werden nicht erneut zum Studium im gleichen Studiengang zugelassen.12
 
-1. 1. 23 - 119
+1. 4. 23 - 120
 
 5
 
@@ -317,13 +317,13 @@ Fachbereich an einer andern Hochschule endgültig abgewiesen wurden.5
 
 § 32. Die Studienordnungen regeln die im Masterstudium zu Masterstudiengänge
 absolvierenden Module.
-§ 33. 1 Die ZHAW verleiht den Mastertitel den Absolventinnen Verleihung des
-Mastertitels
-und Absolventen eines Masterstudiengangs, welche
-a. die erforderlichen Credits im Masterstudiengang erworben haben,
+§ 33.16 1 Ein Masterstudiengang umfasst 90 oder 120 Credits.
+Verleihung des
+2 Die ZHAW verleiht den Mastertitel den Absolventinnen und Ab- Mastertitels
+solventen eines Masterstudiengangs, welche
+a. mindestens die gemäss Abs. 1 erforderlichen Credits im Masterstudiengang erworben haben,
 b. mindestens einen Drittel der Credits an der ZHAW erworben haben,
 c. die Masterarbeit an der ZHAW abgelegt haben.
-2 Ein Masterstudiengang umfasst 90 bis 120 Credits.
 
 3. Abschnitt: Prüfungen und andere Leistungsnachweise
 A. Allgemeine Bestimmungen
@@ -340,7 +340,7 @@ g. Standortgespräche,
 h. Bachelorarbeit,
 i. Masterarbeit.
 
-1. 1. 23 - 119
+1. 4. 23 - 120
 
 7
 
@@ -437,7 +437,7 @@ Leistungsnachweise innerhalb eines Kurses.
 § 43. 1 Modulnoten werden aus dem Durchschnitt der Kursnoten c. Modulnoten
 eines Moduls und einer allfälligen Modulbewertung gebildet. Modulnoten werden auf zwei Stellen nach dem Komma gerundet.
 
-1. 1. 23 - 119
+1. 4. 23 - 120
 
 9
 
@@ -456,8 +456,7 @@ d. Modulgruppennoten
 innerhalb einer Modulgruppe.
 3 Ist eine Modulgruppe bestanden, gelten alle zur Modulgruppe
 gehörenden Module als bestanden.
-4 Die Studienordnung regelt die Berücksichtigung überzähliger
-Wahlpflichtmodule.13
+4 . . .17
 
 Wiederholung
 von Leistungsnachweisen
@@ -531,7 +530,7 @@ mit der Bachelorarbeit begonnen werden kann.
 betreuende Lehrperson regelt die Einzelheiten.
 4 Wer die Bachelorarbeit nicht besteht, kann innerhalb eines Jahres eine neue Arbeit mit einem anderen Thema verfassen.13
 
-1. 1. 23 - 119
+1. 4. 23 - 120
 
 11
 
@@ -570,7 +569,11 @@ werden für die Berechnung der Abschlussnote übernommen.5
 Module und
 Credits
 
-§ 55. Die Studienordnungen legen fest, welche Module bzw. Credits für die Ermittlung der Abschlussnote berücksichtigt werden.
+§ 55.16 1 Die Studienordnungen legen fest, ob überzählige Wahlpflichtmodule und Wahlmodule gewählt werden können.
+2 Die Studienordnungen legen fest, nach welchen Kriterien bestimmt
+wird, welche der überzähligen Wahlpflichtmodule in die allfällige Modulgruppennote und die Abschlussnote einfliessen.
+3 Eine Note eines überzähligen Wahlpflichtmoduls, die in der Modulgruppennote berücksichtigt wird, fliesst auch in die Abschlussnote ein.
+4 Wahlmodule werden für die Abschlussnote nicht berücksichtigt.
 
 Credits für
 gleiche oder
@@ -580,20 +583,15 @@ gleiche oder
 einmal Credits angerechnet.
 2 Im Zweifelsfall entscheidet die Studienleitung.
 
-ECTS-Einstufungstabelle
-
-§ 57.5 1 Die Häufigkeit der erteilten Noten gemäss § 41 wird zur
-Vergleichbarkeit der Bewertungen für den Studiengang oder dessen
-Vertiefungen zusammenfassend dargestellt. Berücksichtigt werden die
-Modulnoten im Zeitraum von höchstens drei Jahren.
-2 Die ECTS-Einstufungstabelle wird jährlich erneuert.
-
 12
 
 Bachelor- und Masterstudiengänge an der ZHAW
 
 414.252.3
 
+§ 57. 1 Die Häufigkeit der erteilten Noten in Pflicht- und Wahl- ECTS-Einstupflichtmodulen gemäss § 41 wird zur Vergleichbarkeit der Bewertungen fungstabelle
+für den Studiengang oder dessen Vertiefungen zusammenfassend dargestellt. Berücksichtigt werden die Modulnoten im Zeitraum von höchstens drei Jahren.16
+2 Die ECTS-Einstufungstabelle wird jährlich erneuert.
 § 58. Die Datenabschrift (Transcript of Records) umfasst alle an Datenabschrift
 der ZHAW besuchten Module mit Modultitel, Bewertung und Semester sowie die erworbenen Credits.
 
@@ -607,8 +605,8 @@ Diplomurkunde
 einem weiteren Mitglied der Hochschulleitung unterzeichnet.
 § 61. 1 Das Diplomzeugnis enthält:5
 Diplomzeugnis
-a. die im Studiengang besuchten promotionsrelevanten Module mit
-den erworbenen Credits,
+a. sämtliche im Studiengang besuchten Module mit den erworbenen
+Credits,
 b. die im Studiengang angerechneten, an einer anderen Hochschule
 oder in einem anderen Studiengang erbrachten Studienleistungen
 mit den übernommenen Credits,
@@ -616,22 +614,27 @@ c. die Modulbewertungen,
 d. die Abschlussnote.
 2 Das Diplomzeugnis wird von der Departementsleiterin oder dem
 Departementsleiter und der Studienleitung unterzeichnet.
+16
+
 § 62. Zu jedem Diplom wird ein Diplomzusatz (Diploma Supple- Diplomzusatz
 ment) ausgestellt, der Angaben in standardisierter Form über den Studiengang enthält.
 
-5. Abschnitt: Rechtsschutz und Übergangsbestimmungen
-§ 63.13 1 Die Anfechtbarkeit von Anordnungen der ZHAW richtet Rechtsmitttel
-sich nach dem Fachhochschulgesetz3 und dem Verwaltungsrechtspflegegesetz2.
-2 Leistungsbewertungen werden auf Rechtsverletzungen und Verletzungen von Verfahrensvorschriften überprüft. Die Rüge der Unangemessenheit ist ausgeschlossen.
-
-1. 1. 23 - 119
+1. 4. 23 - 120
 
 13
 
 414.252.3
-Übergangsbestimmung
 
 Bachelor- und Masterstudiengänge an der ZHAW
+
+5. Abschnitt: Rechtsschutz und Übergangsbestimmungen
+Rechtsmitttel
+
+§ 63.13 1 Die Anfechtbarkeit von Anordnungen der ZHAW richtet
+sich nach dem Fachhochschulgesetz3 und dem Verwaltungsrechtspflegegesetz2.
+2 Leistungsbewertungen werden auf Rechtsverletzungen und Verletzungen von Verfahrensvorschriften überprüft. Die Rüge der Unangemessenheit ist ausgeschlossen.
+
+Übergangsbestimmung
 
 § 64. 1 Diese Rahmenprüfungsordnung tritt am 1. März 2008 in
 Kraft.
@@ -661,12 +664,26 @@ Kraft seit 1. März 2018.
 Kraft seit 1. März 2018.
 12 Eingefügt durch B vom 13. November 2018 (OS 74, 94; ABl 2018-12-07). In
 Kraft seit 1. Juli 2019.
-13 Fassung gemäss B vom 13. November 2018 (OS 74, 94; ABl 2018-12-07). In
+2
+
+14
+
+Bachelor- und Masterstudiengänge an der ZHAW
+
+414.252.3
+
+13
+
+Fassung gemäss B vom 13. November 2018 (OS 74, 94; ABl 2018-12-07). In
 Kraft seit 1. Juli 2019.
 14 Aufgehoben durch B vom 13. November 2018 (OS 74, 94; ABl 2018-12-07). In
 Kraft seit 1. Juli 2019.
 15 Fassung gemäss B vom 12. Juli 2022 (OS 77, 488; ABl 2022-08-19). In Kraft seit
 1. Januar 2023.
-2
+16 Fassung gemäss B vom 12. Juli 2022 (OS 77, 488; ABl 2022-08-19). In Kraft seit
+1. April 2023.
+17 Aufgehoben durch B vom 12. Juli 2022 (OS 77, 488; ABl 2022-08-19). In Kraft
+seit 1. April 2023.
+1. 4. 23 - 120
 
-14
+15
