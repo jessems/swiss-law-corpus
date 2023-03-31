@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4093_4093_4093"
 title: "Loi fédérale du 3 février 1995 sur l'armée et l'administration militaire (Loi sur l'armée, LAAM)"
 short: "LAAM"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4093_4093_4093/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-1995-4093_4093_4093-20230101-fr-xml-4.xml"
+version: "2023-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4093_4093_4093/20230401/fr/xml/fedlex-data-admin-ch-eli-cc-1995-4093_4093_4093-20230401-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur l’armée et l’administration militaire
 
 (Loi sur l’armée, LAAM)[^1]
 
-du 3 février 1995 (État le 1<sup>er</sup> janvier 2023)
+du 3 février 1995 (État le 1<sup>er</sup> avril 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -1823,9 +1823,9 @@ Les personnes astreintes au service militaire peuvent être dispensées du servi
 
 ## Chapitre 7[^275] Traitement des données personnelles
 
-###### Art. 146 Systèmes d’information de l’armée[^276]
+###### Art. 146[^276] Systèmes d’information de l’armée
 
-Le traitement des données sensibles et des profils de la personnalité dans les systèmes d’information et lors de l’engagement de moyens de surveillance de l’armée et de l’administration militaire est réglé par la loi fédérale du 3 octobre 2008 sur les systèmes d’information de l’armée[^277].
+Le traitement des données personnelles dans les systèmes d’information et lors de l’engagement de moyens de surveillance de l’armée et de l’administration militaire est réglé par la loi fédérale du 3 octobre 2008 sur les systèmes d’information de l’armée et du DDPS[^277].
 
 ###### Art. 146a[^278] Enquêtes à des fins scientifiques
 
@@ -2000,8 +2000,8 @@ Abrogé
 [^45]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
 [^46]: La désignation de l’unité administrative a été adaptée au 1er janv. 2019 en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1).
 [^47]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
-[^48]: Correct: Commandement de l’instruction.
-[^49]: Correct: Commandement de l’instruction.
+[^48]: Correct: Commandement de l'Instruction.
+[^49]: Correct: Commandement de l'Instruction.
 [^50]: Nouvelle teneur de la 2e et 3e phrases selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
 [^51]: Anciennement 1bis. Introduit par le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
 [^52]: Introduit par le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
@@ -2016,8 +2016,8 @@ Abrogé
 [^61]: Introduit par le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
 [^62]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
 [^63]: Nouvelle expression selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198). Il n’a été tenu compte de cette mod. que dans les disp. mentionnées au RO.
-[^64]: Correct: Commandement de l’instruction.
-[^65]: Correct: Commandement de l’instruction.
+[^64]: Correct: Commandement de l'Instruction.
+[^65]: Correct: Commandement de l'Instruction.
 [^66]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
 [^67]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
 [^68]: Introduit par le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
@@ -2028,7 +2028,7 @@ Abrogé
 [^73]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
 [^74]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
 [^75]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-[^76]: Correct: Commandement de l’instruction.
+[^76]: Correct: Commandement de l'Instruction.
 [^77]: Introduit par le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
 [^78]: Nouvelle teneur selon le ch. I de la LF du 4 oct. 2002, en vigueur depuis le 1er janv. 2004 (RO 2003 3957; FF 2002 816).
 [^79]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 725; FF 2021 2198).
@@ -2228,7 +2228,7 @@ Abrogé
 [^273]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
 [^274]: Nouvelle teneur selon le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
 [^275]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 3 oct. 2008 sur les systèmes d’information de l’armée, en vigueur depuis le 1er janv. 2010 (RO 2009 6617; FF 2008 2841).
-[^276]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
+[^276]: Nouvelle teneur selon le ch. II 1 de la LF du 17 juin 2022, en vigueur depuis le 1er avr. 2023 (RO 2023 117; FF 2021 3046).
 [^277]: RS 510.91
 [^278]: Introduit par le ch. I de la LF du 18 mars 2016, en vigueur depuis le 1er janv. 2018 (RO 2016 4277, 2017 2297; FF 2014 6693).
 [^279]: Introduit par le ch. I de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
