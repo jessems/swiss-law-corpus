@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "155.21"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "fr"
-version: "2020-11-01"
-source: "https://www.lexfind.ch/tolv/202013/fr"
+version: "2023-04-01"
+source: "https://www.lexfind.ch/tolv/229693/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22313"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur la procédure et la juridiction administratives (LPJA)
-du 23.05.1989 (état au 01.11.2020)
+du 23.05.1989 (état au 01.04.2023)
 
 Le Grand Conseil du canton de Berne,
 en application de l'article 100 de la Constitution cantonale 1), sur proposition du
@@ -38,11 +38,8 @@ domaine des assurances sociales, et les traités internationaux, sont réservés
 Art. 2
 1
 Sont réputés autorités
-a*
-b*
-
-les organes du canton, de ses établissements et de ses collectivités,
-les organes des communes, de leurs établissements et d'autres collectivités, pour autant qu'elles soient soumises à la loi sur les communes,
+a * les organes du canton, de ses établissements et de ses collectivités,
+b * les organes des communes, de leurs établissements et d'autres collectivités, pour autant qu'elles soient soumises à la loi sur les communes,
 c * les personnes privées, lorsqu'elles agissent dans l'accomplissement de
 tâches de droit public à elles confiées,
 d * les organes des Eglises nationales et de leurs entités régionales.
@@ -50,20 +47,18 @@ d * les organes des Eglises nationales et de leurs entités régionales.
 Quiconque rend une décision, agit en qualité d'autorité administrative au sens
 de la présente loi.
 
-1)
-
 RSB 101.1
 * Tableaux des modifications à la fin du document
 1989 d 277 | f 285
+1)
 
 155.21
 
 2
 
-3
-
 Les autorités de justice administrative rendent des décisions sur recours ou
 statuent sur des actions ou des appels.
+3
 
 1.2.2 Compétence
 Art. 3
@@ -76,10 +71,10 @@ Des conventions y dérogeant, conclues entre autorités et parties, sont sans
 effet. Les communes peuvent instituer des tribunaux arbitraux pour connaître
 des litiges qui les opposent entre elles en tant que collectivités exerçant les
 mêmes droits. *
-3
-
 Sauf disposition contraire du règlement d’organisation, l’organe communal
 compétent statue définitivement au niveau communal. *
+3
+
 4
 
 L'autorité examine d'office si elle est compétente.1)
@@ -90,10 +85,10 @@ Transmission de l'affaire et échange de vues
 Si l'autorité saisie d'une requête s'estime incompétente, elle la transmet à
 l'autorité administrative ou à l'autorité de justice administrative compétente et
 en avise l'expéditeur.
-2
-
 Si elle a des doutes sur sa compétence, elle ouvre un échange de vues avec
 l'autorité qu'elle considère comme compétente.
+2
+
 3
 
 Les alinéas 1 et 2 s’appliquent également aux relations avec les tribunaux civils ou pénaux dans la mesure où ces derniers doivent connaître d’affaires de
@@ -106,9 +101,8 @@ Autorités administratives
 L'autorité administrative qui s'estime compétente peut le constater dans une
 décision incidente séparément susceptible de recours lorsque sa compétence
 est contestée.
-2
-
 Si une autorité administrative, contrairement aux allégués des parties, s'estime incompétente et qu'une transmission de la requête selon l'article 4, 1 er alinéa s'avère impossible, elle déclare cette dernière irrecevable.
+2
 
 1)
 
@@ -137,10 +131,10 @@ Si la compétence dans une affaire de droit public est revendiquée ou niée tan
 par le Conseil-exécutif que par le Tribunal administratif, et qu’un échange de
 vues n’a pas abouti, le Grand Conseil désigne l’autorité compétente (art. 79, al.
 1, lit. d de la Constitution cantonale1)).
-2
-
 Si l’échange de vues entre les tribunaux suprêmes au sujet d’une affaire de
 droit public n’aboutit pas, le Grand Conseil désigne l’autorité compétente.
+2
+
 3
 
 Si l’échange de vues entre une autorité inférieure de justice administrative et
@@ -148,13 +142,12 @@ une autorité judiciaire civile ou pénale de première instance au sujet d’un
 lieu transmet le dossier au tribunal suprême dont elle relève. Celui-ci procède à
 un échange de vues avec l’autre tribunal suprême. Si le désaccord subsiste, le
 Grand Conseil désigne l’autorité compétente.
-4
-
 Si l’échange de vues entre une autorité inférieure de justice administrative et
 la Cour suprême ou entre une autorité judiciaire civile ou pénale de première
 instance et le Tribunal administratif au sujet d’une affaire au sens de l’alinéa 2
 n’aboutit pas, il appartient aux deux tribunaux suprêmes de s’entendre conformément à l’alinéa 2 appliqué par analogie. Si le désaccord subsiste, le Grand
 Conseil désigne l’autorité compétente.
+4
 
 1)
 
@@ -198,18 +191,18 @@ f
 si, pour d'autres raisons, elle pourrait apparaître comme prévenue en faveur de l'une des parties.
 2
 L’autorité de recours compétente au fond statue sur les demandes de récusation ainsi que sur les contestations de récusations. S’il s’agit de la récusation
-de membres d’un collège, celui-ci statue en l’absence des membres concernés. Si un collaborateur ou une collaboratrice d’une autorité administrative ou
-d’une autorité de justice administrative est concernée, la décision appartient à
-son supérieur ou à sa supérieure hiérarchique. La Direction de l’intérieur et de
-la justice statue dans tous les cas où un préfet est concerné. *
+de membres d’un collège, celui-ci statue en l’absence des membres concernés. Si une collaboratrice ou un collaborateur d’une autorité administrative ou
+d’une autorité de justice administrative est concerné, la décision appartient à
+sa supérieure ou à son supérieur hiérarchique. La Direction de l’intérieur et de
+la justice statue dans tous les cas où une préfète ou un préfet est concerné. *
 
 5
 
 155.21
 
+Sont réservées les prescriptions spéciales régissant l'organisation du Conseilexécutif ainsi que les dispositions de la loi sur les communes relatives aux motifs d'incompatibilité et de récusation.
 3
 
-Sont réservées les prescriptions spéciales régissant l'organisation du Conseilexécutif ainsi que les dispositions de la loi sur les communes relatives aux motifs d'incompatibilité et de récusation.
 4
 
 La Cour suprême statue sur la demande de récusation de tous les membres
@@ -217,10 +210,9 @@ ou de la majorité des membres du Tribunal administratif. Si la récusation est
 admise pour un nombre de membres du Tribunal administratif tel que l'autorité
 de jugement ne peut plus être valablement constituée à l'aide de suppléants,
 un tribunal extraordinaire de cinq membres remplissant les conditions d'éligibilité est élu par le Grand Conseil pour connaître de l'affaire au fond. *
-5
-
-La décision sur une demande de récusation peut être rendue sans que la partie adverse ait été entendue. Au surplus, les prescriptions du code de procé dure civile suisse du 19 décembre 2008 (CPC) 1) sont applicables par analogie
+La décision sur une demande de récusation peut être rendue sans que la partie adverse ait été entendue. Au surplus, les prescriptions du code de procédure civile suisse du 19 décembre 2008 (CPC) 1) sont applicables par analogie
 à la demande et aux conséquences de l’inobservation des règles de récusation. *
+5
 
 1.2.5 Concours
 Art. 10
@@ -231,9 +223,8 @@ réciproque.
 
 Les dispositions du code de procédure civile suisse sont applicables par analogie à l'examen des requêtes d'entraide judiciaire provenant d'autres cantons
 ou de l'étranger. *
-3
-
 Les prescriptions sur le devoir d'informer et de dénoncer ainsi que sur les dépositions faites en justice, la protection des données et le secret fiscal sont réservées.
+3
 
 1.3. Participants à la procédure
 Art. 11
@@ -297,10 +288,10 @@ jugement leur devient dans ce cas opposable.
 
 En procédure, les appelés en cause disposent des droits de partie.
 
-3
-
 L'intervention de tiers n'est admissible qu'en procédure d'action; elle est régie
 par les dispositions du code de procédure civile suisse. *
+3
+
 Art. 15
 Représentation
 1
@@ -314,32 +305,31 @@ l'autorité chargée de l'instruction peut leur impartir un délai pour élire u
 
 155.21
 
-3
-
 Les avocats et avocates autorisés à représenter des tiers en justice dans le
 canton de Berne selon la législation sur les avocats et les avocates sont répu tés disposer des pouvoirs nécessaires; une procuration sera toutefois produite
 en temps utile. *
+3
+
 4
 
 Sauf dans le domaine du droit des assurances sociales et sous réserve de
 toute disposition légale contraire, seuls les avocats et avocates sont admis
 comme mandataires dans les procès du ressort des autorités de justice administrative. Ils doivent être autorisés à représenter des tiers en justice dans le
 canton de Berne selon la législation sur les avocats et les avocates. *
-5
-
 Le canton et les communes peuvent également exercer leurs droits de partie
 par l'intermédiaire d'agents ou d'agentes autorisés. *
+5
+
 6
 
 Lorsque le recours vise un arrêté ou une élection émanant du corps électoral
 ou du parlement communal, le conseil communal représente la commune dans
 la procédure, à moins que le parlement ne fixe différemment sa représentation
 dans le cas de recours contre les arrêtés ou élections lui incombant. *
-7
-
 Les parties vivant à l'étranger doivent indiquer un domicile de notification en
 Suisse. La notification aux parties qui n'ont pas indiqué de domicile de notification peut ne pas être faite ou être effectuée par voie de publication dans la
 Feuille officielle. *
+7
 
 2 Règles de procédure
 2.1 Litispendance
@@ -356,11 +346,10 @@ Art. 17
 1
 L'autorité chargée de l'instruction peut ordonner la jonction de procédures
 lorsque des écrits déposés séparément concernent le même objet.
-2
-
 L'autorité chargée de l'instruction peut ordonner la disjonction de procédures
 introduites par des écrits déposés conjointement, si le traitement en commun
 de ces procédures est de nature à créer des difficultés.
+2
 
 155.21
 
@@ -403,10 +392,10 @@ expertises et
 moyens techniques revêtant le caractère de titres.
 2
 Les dispositions du code de procédure civile suisse sont en principe applicables à la preuve des faits et à la production des moyens de preuve; toute disposition contraire du droit fiscal est réservée. *
-3
-
 En dehors de l'autorité compétente même, seule une personne au bénéfice
 d'une formation juridique complète est habilitée à procéder à une audition formelle (art. 19, 1er al., lit. d et e) .
+3
+
 4
 
 Le Conseil-exécutif, ses Directions et les communes peuvent confier une enquête officielle à des personnes ne faisant pas partie d'une autorité administrative et les autoriser à administrer des preuves.
@@ -415,10 +404,10 @@ Collaboration des parties
 1
 Quiconque revendique un droit est tenu de collaborer à la constatation des
 faits y relatifs.
-2
-
 S'il ou elle refuse de collaborer, la conclusion prise est déclarée irrecevable, à
 moins qu'un intérêt public n'en requière l'examen.
+2
+
 3
 
 Au surplus, il convient d'observer les devoirs de collaborer particuliers prévus
@@ -472,11 +461,11 @@ des intérêts publics ou privés prépondérants n'exigent que le secret soit g
 
 Une pièce dont la consultation a été refusée à une partie ne peut être utilisée
 à son désavantage que si l'autorité lui en a communiqué, oralement ou par
-écrit, le contenu essentiel se rapportant à l'affaire et lui a donné en outre l'occa sion de s'exprimer et de fournir des contre-preuves.
-3
-
+écrit, le contenu essentiel se rapportant à l'affaire et lui a donné en outre l'occasion de s'exprimer et de fournir des contre-preuves.
 La loi du 19 février 1986 sur la protection des données (LCPD) 1) s’applique en
 sus aux procédures administratives. *
+3
+
 Art. 24
 Droit de se prononcer
 1
@@ -535,10 +524,10 @@ pour déposer l'action ou la requête au fond si l'instance n'a pas encore été
 
 155.21
 
-2
-
 L'ordonnance de la mesure provisionnelle tombe dès que le jugement au fond
 est passé en force.
+2
+
 Art. 29 *
 Protection juridique
 1
@@ -557,10 +546,10 @@ convenables; ces dernières ne seront restituées qu'à partir du moment où il 
 établi qu'aucune action en dommages-intérêts n'a été intentée. L'autorité peut
 impartir un délai pour l'ouverture de cette action; les sûretés seront restituées
 une fois que ce délai aura expiré sans avoir été mis à profit.
-3
-
 Le Tribunal administratif connaît de l'action en dommages-intérêts; elle doit
 être introduite dans le délai d'une année à compter de la suppression de la me sure.
+3
+
 4
 
 Des prétentions en responsabilité contre les collectivités publiques sont réservées.
@@ -597,39 +586,39 @@ la langue officielle de l'arrondissement administratif concerné. *
 Ils doivent contenir les conclusions, l'indication des faits, moyens de preuve et
 motifs et porter une signature; les moyens de preuve disponibles y seront
 joints.
-3
-
 Dans les procédures de justice administrative, les écrits des parties doivent
 être produits en deux exemplaires au moins. Si le deuxième exemplaire
 manque ou que l'autorité en a besoin de plus de deux, celle-ci peut exiger des
 parties la remise des exemplaires manquants.
+3
+
 Art. 33
-Renvoi en vue de corriger l'écrit
+Renvoi pour correction ou traduction *
 1
-L'autorité renvoie les écrits peu clairs, incomplets, qui contreviennent aux
-bonnes mœurs ou qui sont inconvenants, ceux qui ne sont pas rédigés dans
-une des deux langues officielles ou qui le sont dans une langue officielle incorrecte pour qu'ils soient corrigés ou traduits.
+L'autorité renvoie les écrits peu clairs, prolixes, incomplets, qui contreviennent
+aux bonnes mœurs ou qui sont inconvenants, ainsi que ceux qui ne sont pas
+rédigés dans une des deux langues officielles ou qui le sont dans une langue
+officielle incorrecte, pour qu'ils soient corrigés ou traduits. *
 2
 
 A cet effet, elle impartit un bref délai supplémentaire en précisant que si l'écrit
 n'est pas produit à nouveau dans ce délai, il sera tenu pour retiré.
-3
-
 Lorsqu'un écrit doit être déposé dans un délai déterminé, les conclusions et
 les motifs doivent être indiqués dans ce délai.
+3
+
 Art. 34
 Langue de l'instruction
 1
-Les autorités communales et les préfets instruisent dans la langue officielle de
-leur arrondissement administratif. *
+Les autorités communales ainsi que les préfètes et les préfets instruisent
+dans la langue officielle de leur arrondissement administratif. *
 2
 
 Les autres autorités instruisent dans la langue de l'arrondissement administratif dont relève l'affaire. Au surplus, le choix de la langue de l'instruction est
 déterminé par la langue officielle utilisée dans l'écrit de la personne qui a introduit la procédure. *
-3
-
 D'entente avec les parties, les autorités de justice indépendantes de l'administration et compétentes pour tout le canton peuvent instruire dans l'autre
 langue nationale.
+3
 
 13
 
@@ -651,10 +640,10 @@ Débats
 1
 Les tiers n’ont accès aux audiences d’instruction qu’avec l’accord de l’autorité
 chargée de l’instruction et des participants à la procédure.
-2
-
 Les débats au sens de l’article 6, chiffre 1 CEDH sont publics sous réserve
 des motifs d’exclusion prévus par la convention.
+2
+
 Art. 37 *
 Délibérations
 1
@@ -710,12 +699,11 @@ Annulation d'office
 Les autorités de justice administrative ont la faculté d'annuler d'office une procédure administrative ou de justice administrative pendante devant elles,
 lorsque des règles essentielles de procédure ont été violées au point qu'une
 juste solution de l'affaire est impossible ou considérablement compromise.
-2
-
 Elles ont en outre la faculté d'annuler d'office une décision, une décision sur
 recours ou un jugement d'une autorité qui leur est inférieure ou d'une instance
 précédente lorsque ces dernières n'étaient manifestement pas compétentes
 pour rendre la décision, la décision sur recours ou le jugement.
+2
 
 2.10 Délais
 Art. 41
@@ -726,9 +714,8 @@ Les délais dont le début dépend d’une communication, d’une publication of
 
 Si le dernier jour du délai est un samedi, un dimanche ou un jour férié selon le
 droit fédéral ou cantonal, le délai expire le premier jour ouvrable qui suit. *
-3
-
 Les dispositions spéciales en matière de délais découlant du droit fédéral ainsi que de la législation applicable aux votations et élections sont réservées.
+3
 
 15
 
@@ -742,10 +729,10 @@ Pour que le délai soit observé, l'acte considéré doit être accompli avant l
 
 Les écrits sont remis, avant l'expiration du délai, à l'autorité, à un bureau de
 poste suisse ou à une représentation diplomatique ou consulaire suisse.
-3
-
 Les délais sont également observés lorsque l'écrit est adressé en temps utile
 à une autorité administrative ou judiciaire bernoise ou fédérale qui est incompétente.
+3
+
 4
 
 Le délai pour le versement d’avances ou la fourniture de sûretés est observé
@@ -755,13 +742,13 @@ Prolongation et restitution
 1
 Les délais impartis par l'autorité peuvent être prolongés si la requête en est
 faite avant leur expiration; les délais légaux ne peuvent pas être prolongés.
-2
-
 Si, pour un autre motif qu’une notification irrégulière, la partie, ou son ou sa
 mandataire, a été empêchée d’agir dans le délai fixé sans avoir commis de
 faute, le délai est restitué pour autant que la partie en fasse la demande, avec
 indication du motif, dans les trente jours à compter de celui où l’empêchement
 a cessé; l’acte omis doit être exécuté dans ce délai. *
+2
+
 3
 
 …*
@@ -770,10 +757,10 @@ a cessé; l’acte omis doit être exécuté dans ce délai. *
 Art. 44
 1
 Les décisions, les décisions sur recours et les jugements sont en principe notifiés par la poste.
-2
-
 Hormis les décisions rendues en grand nombre et sous réserve de dispositions légales contraires, les décisions, les décisions sur recours et les jugements sont notifiés par pli recommandé ou par acte judiciaire. La notification
 par pli ordinaire est possible si aucune preuve de celle-ci n’est nécessaire. *
+2
+
 3
 
 Une communication qui n’est remise que contre la signature du ou de la destinataire ou d’un tiers habilité est réputée reçue au plus tard sept jours après la
@@ -783,10 +770,10 @@ première tentative infructueuse de distribution. *
 
 16
 
-4
-
 Au surplus, les dispositions du code de procédure civile suisse relatives à la
 notification et à la citation sont applicables par analogie. *
+4
+
 5
 
 L'autorité peut notifier ses décisions, ses décisions sur recours et ses jugements, sans les motifs, par publication dans la Feuille officielle 1)
@@ -930,36 +917,35 @@ Art. 56
 Révision
 1
 L'autorité administrative procède, d'office ou sur demande, à la révision d'une
-procédure passée en force
+procédure passée en force *
 a
 
 lorsqu'une procédure pénale a établi que la décision a été influencée par
 un crime ou un délit au détriment de la partie; si l'action pénale n'est pas
 possible, la preuve peut être administrée d'une autre manière;
-b
-lorsque la partie a connaissance subséquemment de faits importants ou
-trouve des preuves concluantes qu'elle n'avait pas pu invoquer dans la
-procédure précédente, les faits et moyens de preuve survenus après le
-prononcé de la décision en cause n'étant toutefois pas pris en considération;
+b * lorsque la partie ou elle-même a connaissance subséquemment de faits
+importants ou trouve des preuves concluantes qu'elle n'avait pas pu invoquer dans la procédure précédente, les faits et moyens de preuve survenus après le prononcé de la décision en cause n'étant toutefois pas pris
+en considération;
 c
 lorsque des intérêts publics impérieux le justifient.
-L'autorité peut en tout temps réviser la procédure en faveur du destinataire de
-la décision.
+1a
+L'autorité peut en tout temps réviser la procédure en faveur du destinataire
+de la décision. *
 
 19
 
 155.21
 
-2
-
 Une réglementation légale différente de la révision de la procédure et de la
 modification de la décision est réservée.
+2
+
 3
 
 Les demandes de révision doivent être présentées dans les 60 jours à compter de la découverte du motif de révision.
+Si dix ans se sont écoulés depuis la notification de la décision, une modifica tion de celle-ci n'est admise que pour les motifs relevant du 1er alinéa, lettre a.
 4
 
-Si dix ans se sont écoulés depuis la notification de la décision, une modifica tion de celle-ci n'est admise que pour les motifs relevant du 1er alinéa, lettre a.
 Art. 57
 Nouvelle décision
 1
@@ -974,10 +960,10 @@ Dommages-intérêts
 1
 Quiconque a pris de bonne foi des mesures et subit un dommage du fait de
 l'annulation ou de la modification de la décision, a droit à des dommages-intérêts lorsque la nouvelle décision n'a pas été provoquée par son attitude.
-2
-
 La prétention est dirigée contre la collectivité dont l'autorité administrative a
 statué à nouveau.
+2
+
 Art. 59
 Rectification
 1
@@ -1070,8 +1056,7 @@ a
 
 des organes de l'administration qui lui sont subordonnés (offices, divisions, services), pour autant que la législation ne prévoie pas un moyen
 de droit permettant de saisir directement une autre instance de recours,
-b
-les préfets, dans la mesure où la législation le prévoit,
+b * les préfètes et les préfets, dans la mesure où la législation le prévoit,
 c
 les autorités au sens de l'article 2, 1er alinéa, lettre b, pour autant que la
 législation le prévoie,
@@ -1080,39 +1065,31 @@ autant que la législation ne prévoie pas d'autre instance de recours.
 2
 La Direction statue en qualité de dernière instance cantonale lorsque la législation le prévoit.
 Art. 63 *
-Préfet
+Préfète ou préfet *
 1
-Le préfet connaît des recours formés contre
-a*
-
-les décisions d’autorités au sens de l’article 2, alinéa 1, lettre b et d’autorités communales au sens de l’article 2, alinéa 1, lettre c, à moins que la loi
+La préfète ou le préfet connaît des recours formés contre *
+a * les décisions d’autorités au sens de l’article 2, alinéa 1, lettre b et d’autorités communales au sens de l’article 2, alinéa 1, lettre c, à moins que la loi
 ne prévoie le recours à une autre instance, et
 b * les actes au sens de l’article 60, alinéa 1, lettre b, sauf si la loi prévoit le
 recours à une autre instance.
 2
-La compétence appartient au préfet du siège de l’autorité qui a agi. Les recours formés contre des actes émanant d’organes d’une conférence régionale
-sont traités par le préfet de l’arrondissement administratif dans lequel cette
-conférence compte le plus d’habitants.
+La compétence appartient à la préfète ou au préfet du siège de l’autorité qui a
+agi. Les recours formés contre des actes émanant d’organes d’une conférence
+régionale sont traités par la préfète ou le préfet de l’arrondissement administratif dans lequel cette conférence compte le plus d’habitants. *
 Art. 64
 Conseil-exécutif
 1
-Le Conseil-exécutif connaît des recours formés contre les décisions et décisions sur recours de ses Directions ainsi que des préfets et, si la législation le
-prévoit, contre les décisions des organes administratifs des Directions ou des
-communes, dans la mesure où *
-a
-b*
-
-un moyen de droit permettant de saisir directement une autorité cantonale
-de justice indépendante de l'administration n'est pas ouvert,
-le droit fédéral ne prévoit pas de moyen de droit permettant de saisir directement le Conseil fédéral ou une autorité de justice administrative de la
-Confédération,
+Le Conseil-exécutif connaît des recours formés contre les décisions et décisions sur recours de ses Directions ainsi que des préfètes et des préfets et, si
+la législation le prévoit, contre les décisions des organes administratifs des Directions ou des communes, dans la mesure où *
+a * aucun moyen de droit permettant de saisir directement le Tribunal administratif ou une autre autorité cantonale de justice indépendante de l'administration n'est ouvert,
 
 155.21
-c*
 
 22
 
-la Direction ou le préfet ne statue pas en qualité de dernière instance cantonale.
+b * le droit fédéral ne prévoit pas de moyen de droit permettant de saisir directement le Conseil fédéral ou une autorité de justice administrative de la
+Confédération,
+c * la Direction ne statue pas en qualité de dernière instance cantonale.
 
 4.3 Procédure de recours *
 Art. 65
@@ -1161,19 +1138,22 @@ Motifs de recours
 1
 Le recourant ou la recourante peut invoquer
 a
-b
 
 la constatation inexacte ou incomplète des faits,
-d'autres violations du droit, y compris celles qui sont commises dans
-l'exercice du pouvoir d'appréciation,
 
 23
-c
 
 155.21
+
+b
+
+d'autres violations du droit, y compris celles qui sont commises dans
+l'exercice du pouvoir d'appréciation,
 l’inopportunité, sauf
 1. dans les cas prévus à l’article 60, alinéa 1, lettre b,
 2. lorsque la législation en dispose autrement.
+
+c
 
 Art. 67 *
 
@@ -1186,9 +1166,9 @@ Art. 67a * Elections, scrutins populaires et votes communaux *
 1
 En matière électorale, le recours doit être formé dans les dix jours à compter
 de l’élection. *
+En matière de votations, le recours doit être formé dans les 30 jours à compter du scrutin populaire ou du vote. Le délai pour attaquer les actes prépara toires (al. 3) est de dix jours. *
 2
 
-En matière de votations, le recours doit être formé dans les 30 jours à compter du scrutin populaire ou du vote. Le délai pour attaquer les actes prépara toires (al. 3) est de dix jours. *
 3
 
 Lorsqu’un acte en relation avec la préparation d’une élection, d’un scrutin populaire ou d’un vote est contesté et que le délai de recours de dix jours n’échoit
@@ -1198,31 +1178,29 @@ Art. 68
 Effet suspensif
 1
 Le recours a effet suspensif à moins que la législation n'en dispose autrement. *
+L'autorité qui rend la décision peut, pour de justes motifs, ordonner qu'un recours éventuel n'ait pas d'effet suspensif.
 2
 
-L'autorité qui rend la décision peut, pour de justes motifs, ordonner qu'un recours éventuel n'ait pas d'effet suspensif.
 3
 
 En tant que décision incidente, une telle décision est séparément susceptible
 de recours si elle peut causer un préjudice irréparable; ce recours n’a pas d’effet suspensif. *
-4
-
 Pendant la litispendance d'une procédure de recours, l'autorité chargée de
 l'instruction peut, d'office ou sur requête, retirer ou rétablir pour de justes motifs
 l'effet suspensif.
+4
+
+155.21
 5
 
 a
-
-Sont notamment réputés justes motifs
-un intérêt public exigeant l'exécution immédiate d'une décision imposant
-un devoir ou
-
-155.21
 b
 
 24
 
+Sont notamment réputés justes motifs
+un intérêt public exigeant l'exécution immédiate d'une décision imposant
+un devoir ou
 un intérêt privé à ce qu'une décision favorable prenne immédiatement effet, pour autant que l'issue de la procédure n'en soit pas influencée ou
 qu'un examen sommaire révèle que le recours est manifestement mal fondé.
 
@@ -1237,9 +1215,9 @@ autres participants à la procédure et dirige l'échange des mémoires. *
 
 L'instance précédente doit remettre son dossier à l'autorité de recours dans le
 même délai.
+L'autorité de recours peut ordonner un nouvel échange de mémoires ou prévoir une audience.
 3
 
-L'autorité de recours peut ordonner un nouvel échange de mémoires ou prévoir une audience.
 Art. 70
 2. Conseil-exécutif en tant qu'autorité de recours
 1
@@ -1257,10 +1235,9 @@ la décision attaquée.3)
 L'autorité chargée de l'instruction soumet sa proposition au Conseil-exécutif
 et exerce, jusqu'à droit connu sur le recours, les pouvoirs du Conseil-exécutif
 en sa qualité d'autorité de recours.
-3
-
 Le Conseil-exécutif est compétent pour statuer sur les recours contre les décisions incidentes attaquables rendues par la Direction chargée de l'instruction
 du recours ou par la Chancellerie d'Etat. *
+3
 
 1)
 2)
@@ -1286,12 +1263,11 @@ L'instance de recours continue à traiter le recours dans la mesure où la nouve
 Art. 72
 Décision sur recours
 1
-Si le recours est recevable, l'instance de recours statue sur l'affaire ou, exceptionnellement, renvoie le dossier à l'instance précédente avec des instructions
-impératives.
-2
-
+Si le recours est recevable, l'instance de recours statue sur l'affaire ou, exceptionnellement, renvoie le dossier à l'instance précédente avec des instructions impératives.
 La décision sur recours contient par analogie les éléments énoncés à l'article
 52.
+2
+
 3
 
 L’article 84a est applicable par analogie aux décisions sur recours rendues en
@@ -1301,10 +1277,10 @@ Modification de la décision par l'autorité de recours
 1
 La décision ou la décision sur recours attaquée peut être modifiée au détriment de la partie recourante seulement pour violation du droit, mais non pas
 pour inopportunité.
-2
-
 L'autorité de recours sauvegarde à cet égard le droit d'être entendu; elle doit
 prendre acte d'un retrait du recours à moins que la législation n'en dispose autrement.
+2
+
 3
 
 Si l'autorité de recours envisage de modifier la décision ou la décision sur recours attaquée, elle accordera au préalable le droit d'être entendu aux tiers
@@ -1329,9 +1305,7 @@ public.
 
 Il connaît en outre, en qualité de dernière instance cantonale, des recours *
 
-a*
-
-en matière de votations et d’élections cantonales selon les prescriptions
+a * en matière de votations et d’élections cantonales selon les prescriptions
 de la loi sur les droits politiques,
 a1 * en matière de votations et d’élections des Eglises nationales,
 b
@@ -1391,10 +1365,10 @@ d–e *
 2
 Le recours de droit administratif n’est pas recevable contre les décisions et
 décisions sur recours d’autres autorités si celles-ci statuent en qualité de dernière instance cantonale selon la loi.
-3
-
 Le recours de droit administratif n’est en outre pas recevable contre les décisions et décisions sur recours qui peuvent être déférées directement au
 Conseil fédéral ou à une autorité de justice administrative fédérale.
+3
+
 Art. 77 *
 3 Selon la matière
 1
@@ -1422,7 +1396,7 @@ g
 28
 
 des affaires de droit public dans des matières connexes au droit civil, en
-particulier des affaires au sens de l’article 72, alinéa 2, lettre b de la loi fé dérale du 17 juin 2005 sur le Tribunal fédéral (LTF) 1) ainsi que des articles
+particulier des affaires au sens de l’article 72, alinéa 2, lettre b de la loi fédérale du 17 juin 2005 sur le Tribunal fédéral (LTF) 1) ainsi que des articles
 5 à 9 de la loi du 28 mai 1911 sur l’introduction du Code civil suisse
 (LiCCS)2);
 l’exécution des peines et des mesures.
@@ -1536,18 +1510,18 @@ attaquée, il se prononce sur le fond ou renvoie le dossier à l'instance préc�
 
 30
 
+A défaut d'une disposition légale particulière y dérogeant, le Tribunal administratif ne peut aller dans son jugement au-delà des conclusions des parties.
 2
 
-A défaut d'une disposition légale particulière y dérogeant, le Tribunal administratif ne peut aller dans son jugement au-delà des conclusions des parties.
 3
 
 Dans le domaine du droit des assurances sociales, le Tribunal administratif
 n'est pas lié par les conclusions des parties. Il peut, tout en préservant le droit
 d'être entendu, modifier la décision au détriment de la partie recourante ou accorder à cette dernière plus qu'elle n'a demandé.
-4
-
 Au surplus, le jugement contient par analogie les éléments énoncés à l'article
 52.
+4
+
 Art. 84a * Renonciation à la motivation du jugement
 1
 Le Tribunal administratif peut notifier son jugement sans le motiver, ou en le
@@ -1557,10 +1531,9 @@ motivant succinctement. Les parties peuvent en demander une expédition intégra
 Les parties doivent être rendues attentives à la possibilité de la motivation du
 jugement et aux conséquences juridiques, notamment en ce qui concerne les
 frais.
-3
-
 Si une partie demande une motivation, le jugement est motivé par écrit et notifié en expédition intégrale aux parties. Le délai de recours commence à courir
 dès la notification du jugement motivé.
+3
 
 5.2 Devant d'autres autorités de justice indépendantes de
 l'administration
@@ -1574,10 +1547,9 @@ Procédure
 Si la législation ne prévoit pas de règles de procédure particulières, la procé dure devant les autres autorités de justice indépendantes de l’administration
 est régie par la présente loi; les articles 65 à 73 notamment sont applicables
 par analogie.
-2
-
 Les articles 79 ainsi que 80 à 84a s’appliquent par analogie à la procédure
 devant la Cour suprême.
+2
 
 31
 
@@ -1589,44 +1561,33 @@ Art. 87
 Tribunal administratif
 1
 Le Tribunal administratif connaît en instance unique des actions portant sur
-a*
-b*
-
-c
-d
-e*
-
-…
-des litiges découlant de contrats de droit public auxquels le canton, une
+a* …
+b * des litiges découlant de contrats de droit public auxquels le canton, une
 Eglise nationale ou l’une de ses entités régionales est partie pour autant
 que la loi ne confère pas à l’autorité compétente l’obligation de régler le litige par voie de décision;
+c
 des prétentions issues du domaine du droit des assurances sociales, pour
 autant que la législation le prévoie;
+d
 des prétentions pécuniaires découlant du droit public, lorsque la législation le prévoit ou qu'aucune autre autorité de justice administrative n'est
 compétente pour en connaître;
-…
-
+e* …
 Art. 88
-Préfets *
+Préfètes et préfets *
 1
-Le préfet connaît des actions portant sur *
-a*
+La préfète ou le préfet connaît des actions portant sur *
+a* …
 b
-c
-d*
-e
-
-…
 des litiges de nature pécuniaire découlant du droit public et opposant des
 communes;
+c
 des prétentions pécuniaires découlant du droit public avancées par des
 personnes privées contre des communes;
-des litiges découlant de contrats de droit public sous réserve de l’article
-87, lettre b pour autant que la loi ne confère pas à l’autorité compétente
-l’obligation de régler le litige par voie de décision;
+d * des litiges découlant de contrats de droit public sous réserve de l’article
+87, alinéa 1, lettre b pour autant que la loi ne confère pas à l’autorité com pétente l’obligation de régler le litige par voie de décision;
+e
 des litiges de nature pécuniaire découlant du droit public et opposant des
 personnes privées.
-
 Art. 89
 Autres autorités de justice indépendantes de l'administration
 1
@@ -1643,10 +1604,10 @@ L'action de droit administratif n'est pas recevable lorsque la prétention avanc
 
 32
 
-2
-
 La recevabilité de la demande reconventionnelle est régie par les dispositions
 du code de procédure civile suisse. *
+2
+
 3
 
 Dans les procédures devant le Tribunal administratif statuant en qualité de
@@ -1670,12 +1631,12 @@ limites de son pouvoir d'appréciation.
 2
 
 A défaut d'une disposition légale particulière y dérogeant, l'autorité ne peut aller au-delà des conclusions des parties.
-3
-
 Dans le domaine du droit des assurances sociales, le Tribunal administratif
 n'est pas lié par les conclusions des parties. Il peut, tout en préservant le droit
 d'être entendu, statuer au détriment de la partie demanderesse ou lui accorder
 plus qu'elle n'a demandé.
+3
+
 4
 
 Au surplus, le jugement contient par analogie les éléments énoncés à l'article
@@ -1742,9 +1703,9 @@ Demande de révision
 1
 La demande de révision sera adressée à l'autorité de justice administrative
 dont la décision sur recours ou le jugement devraient être révisés.
+La demande indiquera en quoi consistent la modification de la décision sur recours ou du jugement et, le cas échéant, la restitution demandées.
 2
 
-La demande indiquera en quoi consistent la modification de la décision sur recours ou du jugement et, le cas échéant, la restitution demandées.
 3
 
 La demande de révision, tout en respectant par analogie les conditions de
@@ -1759,10 +1720,10 @@ Les prescriptions de procédure applicables à la décision sur recours ou au ju
 
 34
 
-2
-
 Pendant la procédure de révision, l'autorité de justice administrative peut suspendre l'exécution de la décision sur recours ou du jugement attaqués et
 prendre d'autres mesures provisionnelles; elle peut exiger des sûretés.
+2
+
 Art. 99
 Décision sur demande de révision
 1
@@ -1779,20 +1740,20 @@ Art. 100
 1
 Lorsqu'une décision sur recours ou un jugement sont incomplets ou peu clairs
 ou que leurs éléments sont contradictoires entre eux ou avec les motifs, ou
-qu'ils contiennent des fautes de rédaction ou de calcul, l'autorité de justice administrative interprète ou rectifie la décision ou le jugement d'office ou sur requête écrite.
-2
-
+qu'ils contiennent des fautes de rédaction ou de calcul, l'autorité de justice administrative interprète ou rectifie la décision ou le jugement d'office ou sur re quête écrite.
 La demande d'interprétation ou de rectification doit être présentée dans les 30
 jours à compter de la notification de la décision sur recours ou du jugement;
 elle peut être traitée sans qu'il soit procédé à l'audition des autres parties.
+2
+
 3
 
 La demande d'interprétation ou de rectification n'interrompt pas le cours du
 délai de recours.
-4
-
 La décision sur recours ou le jugement interprétés ou rectifiés remplacent
 l'ancienne décision ou l'ancien jugement.
+4
+
 5
 
 Au surplus, l'article 98 est applicable par analogie.
@@ -1802,9 +1763,8 @@ Art. 101
 1
 Les faits qui semblent appeler une intervention contre une autorité peuvent
 être dénoncés à l'autorité de surveillance.
-2
-
 La personne qui dénonce n'a, sauf disposition contraire, pas de droits de partie, mais peut demander que des informations sur la liquidation de sa dénonciation lui soient fournies.
+2
 
 35
 
@@ -1828,11 +1788,11 @@ les expertises ou d'autres mesures d'instruction. *
 
 L'autorité fixe l'émolument dans les limites de son pouvoir d'appréciation, en
 se fondant sur la réglementation légale en matière de tarif.
-3
-
 Les frais découlant de mesures ordonnées par l'autorité pour l'administration
 des preuves sont provisoirement supportés par la collectivité; l'autorité peut demander une avance appropriée lorsque la mesure probatoire a été requise par
 une partie.
+3
+
 4
 
 Les frais de procédure sont exigibles à la date d'entrée en force de la décision, de la décision sur recours ou du jugement. *
@@ -1840,20 +1800,21 @@ Art. 104
 Dépens
 1
 Les dépens comprennent les frais découlant de la représentation d’une partie
-par un avocat ou une avocate agissant à titre professionnel. La législation sur
-les avocats et les avocates s’applique à la détermination du montant du remboursement des dépens. *
-2
-
+à titre professionnel. La législation sur les avocats et les avocates s’applique à
+la détermination du montant du remboursement des dépens. *
 Dans le cas d'une procédure onéreuse, l'autorité de justice administrative
 peut adjuger aux personnes privées ayant elles-mêmes conduit leur procès
 une indemnité de partie équitable et le remboursement de leurs débours.
+2
+
 3
 
-Les autorités administratives au sens de l’article 2, alinéa 1, lettre a n'ont pas
-droit au remboursement de leurs dépens en procédure de recours.
+Les autorités au sens de l’article 2, alinéa 1, lettre a et, sous réserve de l’alinéa 4, les autorités au sens de l’article 2, alinéa 1, lettre c n'ont pas droit au
+remboursement de leurs dépens en procédure de recours. *
+Les autorités au sens de l’article 2, alinéa 1, lettre b et, pour autant qu’elles
+soient chargées par celles-ci de tâches de droit public, les autorités au sens de
+l’article 2, alinéa 1, lettre c ont droit au remboursement de leurs dépens en pro cédure de recours si les circonstances de fait et de droit le justifient. *
 4
-
-Les autorités au sens de l’article 2, alinéa 1, lettres b et c n’ont en règle générale pas droit au remboursement de leurs dépens en procédure de recours. *
 
 155.21
 
@@ -1863,20 +1824,32 @@ Les autorités au sens de l’article 2, alinéa 1, lettres b et c n’ont en r�
 Art. 105 *
 1
 En procédure administrative ou de recours interne à l’administration, il n'y a
-en principe pas d'obligation de faire une avance de frais. Cependant, si la partie requérante n'a pas de domicile en Suisse ou que son insolvabilité est établie, l'autorité chargée de l'instruction peut exiger une avance de frais appropriée.
-2
+pas d'obligation de verser une avance de frais, sous réserve de l'alinéa 1a. *
+1a
 
+Si la partie n'a pas de siège ni de domicile en Suisse ou que son insolvabilité
+est établie, l'autorité chargée de l'instruction peut exiger une avance de frais
+appropriée dans les cas suivants: *
+a
+
+en procédure administrative et dans la procédure de recours interne à
+l’administration subséquente, si la procédure administrative a été engagée sur requête;
+b
+dans la procédure de recours interne à l’administration faisant suite à la
+procédure administrative, si celle-ci a été engagée d'office.
+2
 En procédure de recours devant une autorité de justice indépendante de l'administration ainsi qu'en procédure d'action, la partie recourante ou demanderesse ou la partie appelante est tenue de verser une avance de frais appropriée. Dans des cas particuliers, l'autorité chargée de l'instruction peut les délier de cette obligation.
 3
 
 Si la partie requérante, demanderesse, appelante ou recourante n'a pas de
-domicile en Suisse ou que son insolvabilité est établie, elle peut être tenue, sur
-requête de la partie adverse, de fournir des sûretés pour les dépens.
-4
-
+siège ni de domicile en Suisse ou que son insolvabilité est établie, elle peut
+être tenue, sur requête de la partie adverse, de fournir des sûretés en garantie
+des dépens. *
 Si la partie ne paie pas le montant exigé dans le délai imparti ni ne fait usage
 du court délai supplémentaire qui lui a été accordé, sa demande sera déclarée
 irrecevable.
+4
+
 5
 
 …*
@@ -1893,6 +1866,8 @@ Principes régissant la répartition
 1. En procédure administrative
 1
 L'autorité fixe dans la décision les frais de procédure éventuels.
+
+37
 2
 
 La procédure d'opposition est gratuite.
@@ -1900,8 +1875,6 @@ La procédure d'opposition est gratuite.
 3
 
 Il n'est pas adjugé de dépens.
-
-37
 
 155.21
 
@@ -1911,17 +1884,21 @@ Art. 108
 Les frais de procédure sont mis à la charge de la partie qui succombe à
 moins que le comportement d'une partie au cours de la procédure permette
 une répartition différente ou qu'il soit justifié par des circonstances particulières
-de ne pas percevoir de frais.
-2
-
+de ne pas percevoir de frais. *
 Il n'est pas mis de frais de procédure à la charge des autorités au sens de
 l'article 2, 1er alinéa, lettre a. Des frais de procédure ne seront mis à la charge
 d'autres instances précédentes ou d'autres autorités recourantes et succombantes que si elles sont atteintes dans leurs intérêts pécuniaires.
-3
+2
 
+2a
+
+Les parts des frais qui ne peuvent pas être perçues ne doivent pas être
+mises à la charge des autres parties qui succombent. *
 La partie qui succombe doit payer les dépens de la partie adverse, à moins
 que le comportement de cette dernière au cours de la procédure ou des circonstances particulières justifient une autre répartition ou la compensation des
 dépens, ou encore qu'ils ne doivent être mis à la charge de la collectivité.
+3
+
 Art. 108a * 3. En procédure de recours en matière d’élections et de votations
 communales
 1
@@ -1946,6 +1923,11 @@ Si la partie qui a eu gain de cause a réclamé plus qu'elle n'obtient ou si ell
 augmenté les frais par des longueurs inutiles, les frais de procédure et dépens
 pourront, suivant les circonstances, être répartis proportionnellement entre les
 parties.
+
+155.21
+
+38
+
 Art. 110
 
 5. En cas de retrait, de désistement ou de procédure devenue
@@ -1954,21 +1936,15 @@ sans objet *
 Quiconque retire une requête, une action ou un moyen de droit, acquiesce ou
 s'arrange de toute autre manière pour que la procédure devienne sans objet,
 est considéré comme partie succombante.
-
-155.21
-
-38
-
 2
 
 Si une procédure devient sans objet autrement que par l'effet d'une partie, les
 frais de procédure et les dépens seront répartis entre les parties en fonction du
-sort probable qu'aurait connu la procédure sur la base du dossier. Pour des rai sons d'équité, les frais de procédure et les dépens peuvent être mis à la charge
+sort probable qu'aurait connu la procédure sur la base du dossier. Pour des raisons d'équité, les frais de procédure et les dépens peuvent être mis à la charge
 de la collectivité.
-3
-
 Les parties peuvent déroger à cette règle avec l'accord de l'autorité chargée
 de l'instruction.
+3
 
 8.5 Assistance judiciaire *
 Art. 111
@@ -1985,11 +1961,11 @@ dont la cause ne paraît pas dépourvue de toute chance de succès.
 2
 Aux mêmes conditions, une avocate ou un avocat peut en outre être désigné
 à une partie si les circonstances de fait et de droit le justifient.
-3
-
 L’assistance judiciaire peut être octroyée avec effet totalement ou partiellement rétroactif à l’ouverture de la procédure devant l’autorité saisie de l’affaire.
 Elle ne dispense pas du versement des dépens ou d’une indemnité à la partie
 adverse. *
+3
+
 4
 
 L’autorité chargée de l’instruction retire l’assistance judiciaire lorsque les
@@ -2001,26 +1977,23 @@ Il n'est pas perçu de frais de procédure pour la décision sur la requête d'a
 aux dispositions particulières de la législation sur les avocats et les avocates. Il
 n'est pas adjugé de dépens à la partie adverse qui obtient gain de cause dans
 la procédure de requête. *
-2
-
-Au surplus, la requête et la procédure sont régies par les dispositions du code
-de procédure civile suisse. *
-3
-
-Si l'assistance judiciaire est refusée ou retirée, la décision est sujette aux
-mêmes moyens de droit que l'affaire au fond. Le 1er alinéa s'applique par analogie.1) *
-1)
-
-Ancien alinéa 2
 
 39
 
 155.21
 
-4
+Au surplus, la requête et la procédure sont régies par les dispositions du code
+de procédure civile suisse. *
+2
 
+3
+
+Si l'assistance judiciaire est refusée ou retirée, la décision est sujette aux
+mêmes moyens de droit que l'affaire au fond. Le 1er alinéa s'applique par analogie.1) *
 L’avocat ou l’avocate ainsi que la partie représentée peuvent attaquer la décision sur le montant de la rémunération selon les mêmes moyens de droit que
 l’affaire au fond. *
+4
+
 Art. 113 * Perception des frais et remboursement
 1
 L’obligation de remboursement incombant à une partie dont la situation économique s’est améliorée est régie par les dispositions du code de procédure civile et de la législation sur les avocats et les avocates.
@@ -2036,42 +2009,46 @@ Condition de la force de chose jugée
 Les décisions, décisions sur recours et jugements sont exécutoires lorsqu'ils
 ne peuvent plus être attaqués par un moyen de droit ordinaire ou que l'effet
 suspensif a été retiré ou n'est pas accordé par la loi.
-2
-
 Les décisions et décisions sur recours d'autorités au sens de l'article 2 portant
 condamnation à payer une somme d'argent ou à fournir des sûretés et qui sont
 entrées en force, sont assimilables à des jugements exécutoires au sens de la
-loi fédérale sur la poursuite pour dettes et la faillite 1).
+loi fédérale sur la poursuite pour dettes et la faillite 2).
+2
+
 3
 
 Une transaction conclue devant une autorité de justice administrative ou approuvée par cette dernière ainsi qu'un retrait ou un acquiescement qu'elle a approuvé sont exécutoires comme un jugement passé en force.
 Art. 115
 Compétence
 1
-L'exécution relève de la compétence du préfet dans la mesure où elle n'est
+L'exécution relève de la compétence préfectorale dans la mesure où elle n'est
 pas assumée par l'autorité qui a statué ou lorsque la législation n'en dispose
-pas autrement.
-Art. 116
-Mode de procéder
-1
-Si cela n'a pas encore été fait, l'autorité impartit aux obligés un délai convenable pour s'exécuter en les menaçant d'exécution forcée s'ils n'obtempèrent
-pas. A cette commination sera jointe l'indication de la peine dont les obligés
-sont passibles en cas d'insoumission conformément à l'article 292 du Code pénal suisse2).
+pas autrement. *
+
 1)
 2)
 
+Ancien alinéa 2
 RS 281.1
-RS 311.0
 
 155.21
 
 40
 
+Art. 116
+Mode de procéder
+1
+Si cela n'a pas encore été fait, l'autorité impartit aux obligés un délai convenable pour s'exécuter en les menaçant d'exécution forcée s'ils n'obtempèrent
+pas. A cette commination sera jointe l'indication de la peine dont les obligés
+sont passibles en cas d'insoumission conformément à l'article 292 du Code pénal suisse1).
 2
 
 Conjointement à la menace d'exécution forcée ou, au plus tard, à l'expiration
 du délai non utilisé fixé pour l'exécution, l'autorité décide à quel moment et de
 quelle manière se déroulera l'exécution forcée (décision d'exécution).
+Si la communication du moment de l'exécution forcée est susceptible d'entraver cette dernière, il est possible d'y renoncer. *
+2a
+
 3
 
 La décision d'exécution est sujette au même moyen de droit que la décision
@@ -2082,12 +2059,12 @@ Exécution forcée
 1. Envers des personnes privées
 1
 Les décisions, décisions sur recours et jugements condamnant à payer une
-somme d'argent ou à fournir des sûretés sont exécutés conformément aux dispositions de la loi fédérale sur la poursuite pour dettes et la faillite 1).
-2
-
+somme d'argent ou à fournir des sûretés sont exécutés conformément aux dispositions de la loi fédérale sur la poursuite pour dettes et la faillite 2).
 Si la décision, la décision sur recours ou le jugement condamne la personne
 obligée à accomplir, à souffrir ou à ne pas accomplir un acte, l'exécution forcée
 a lieu à ses frais, sous forme d'exécution par substitution ou de contrainte directe, avec le concours de la police si besoin est.
+2
+
 3
 
 …*
@@ -2096,18 +2073,16 @@ Art. 118
 2. Envers des collectivités de droit public
 1
 Les décisions, décisions sur recours et jugements condamnant une collectivité de droit public à payer une somme d'argent ou à fournir des sûretés sont
-exécutés, si l'obligée n'obtempère pas, d'après les dispositions de la loi fédérale sur la poursuite pour dettes et la faillite 2) ainsi que celles de la loi fédérale
+exécutés, si l'obligée n'obtempère pas, d'après les dispositions de la loi fédérale sur la poursuite pour dettes et la faillite 3) ainsi que celles de la loi fédérale
 réglant la poursuite pour dettes contre les communes et autres collectivités de
-droit public cantonal3).
-2
-
-Dans les autres cas, l'autorité de surveillance impartit un délai d'exécution
-convenable et prend, en cas de défaut, les mesures prévues par le droit applicable en matière de surveillance.
+droit public cantonal4).
 
 1)
 2)
 3)
+4)
 
+RS 311.0
 RS 281.1
 RS 281.1
 RS 282.11
@@ -2115,6 +2090,10 @@ RS 282.11
 41
 
 155.21
+
+Dans les autres cas, l'autorité de surveillance impartit un délai d'exécution
+convenable et prend, en cas de défaut, les mesures prévues par le droit applicable en matière de surveillance.
+2
 
 10 Election et organisation du Tribunal administratif
 10.1 … *
@@ -2164,9 +2143,9 @@ présente loi
 Art. 134
 1
 Les procédures administratives pendantes sont liquidées par l'autorité compétente selon l'ancien droit.
+Dans de tels cas, les recours administratifs sont également tranchés par l'autorité de justice compétente selon l'ancien droit.
 2
 
-Dans de tels cas, les recours administratifs sont également tranchés par l'autorité de justice compétente selon l'ancien droit.
 3
 
 Dans tous les cas, la recevabilité d'un moyen de droit dont est saisie une autorité de justice indépendante de l'administration s'apprécie d'après le nouveau
@@ -2178,24 +2157,23 @@ Art. 135
 Si l'affaire est susceptible de recours de droit administratif et si la Direction est
 l'autorité de décision selon l'ancien droit, la compétence pour prendre des décisions est transmise à l'organe de l'administration directement subordonné à la
 Direction, à moins que la Direction ne doive statuer conformément à la législation en qualité d'autorité de surveillance.
-2
-
 Sont réservées les compétences pour statuer fondées sur la réglementation
 des compétences en matière financière, les dispositions contraires nouvelles
 concernant l'organisation des différentes Directions du Conseil-exécutif ainsi
 que la compétence de ce dernier pour statuer dans le domaine des rapports de
 service de droit public.
+2
 
 11.4 Modifications dans la terminologie de l'ancien droit
 Art. 136
 1
 Le terme «recours» dans la procédure d'action est remplacé par le terme «appel».
 2
-3
 
 Ne concerne pas le texte français.
 
 Les termes «Tribunal des assurances» et «Tribunal administratif et des assurances» sont remplacés par le terme «Tribunal administratif»
+3
 
 43
 
@@ -2253,10 +2231,10 @@ Abrogé par L du 11.6.2009 portant introduction du code de procédure civile, du
 
 44
 
-3
-
 Sont abrogées les dispositions du droit en vigueur en vertu desquelles recours peut être formé selon les dispositions de la loi sur les communes contre
 des décisions d'organes communaux.
+3
+
 4
 
 Sont abrogées les dispositions du droit en vigueur en vertu desquelles opposition doit être faite auprès de l'autorité qui a rendu la décision avant que la
@@ -2342,14 +2320,22 @@ Art. T1-2 * Mise au net de lois et de décrets
 1
 Le Grand Conseil peut adapter par voie de décret des dispositions légales
 contraires à la présente modification qui n'ont pas encore été formellement modifiées.
+Le Conseil-exécutif est habilité à apporter par voie d'ordonnance des modifications à des lois et à des décrets ne concernant que la terminologie de la présente modification.
 2
 
-Le Conseil-exécutif est habilité à apporter par voie d'ordonnance des modifications à des lois et à des décrets ne concernant que la terminologie de la présente modification.
-
 155.21
-Berne, le 23 mai 1989
 
 46
+
+T2 Disposition transitoire de la modification du 13.09.2022 *
+Art. T2-1 * Disposition transitoire de la modification de l’article 104, alinéas 3
+et 4
+1
+Les procédures en cours au moment de l'entrée en vigueur de la présente
+modification sont menées à terme selon l'ancien droit.
+
+Berne, le 23 mai 1989
+
 Au nom du Grand Conseil,
 le président: Schmidlin
 le chancelier: Nuspliger
@@ -3091,6 +3077,8 @@ Décision
 02.09.2020
 02.09.2020
 02.09.2020
+13.09.2022
+13.09.2022
 
 50
 Entrée en vigueur
@@ -3136,6 +3124,8 @@ Entrée en vigueur
 01.11.2020
 01.11.2020
 01.11.2020
+01.04.2023
+01.04.2023
 
 Elément
 
@@ -3185,6 +3175,8 @@ Art. 9 al. 5
 Art. 70 al. 1, b
 Art. 70 al. 1, c
 Art. 70 al. 1, d
+Art. 9 al. 2
+Art. 33
 
 titre modifié
 modifié
@@ -3228,6 +3220,8 @@ modifié
 modifié
 modifié
 modifié
+modifié
+titre modifié
 
 10-75
 10-75
@@ -3271,10 +3265,167 @@ modifié
 20-091
 20-091
 20-091
+23-019
+23-019
 
 51
+Décision
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
 
 155.21
+Entrée en vigueur
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 33 al. 1
+Art. 34 al. 1
+Art. 56 al. 1
+Art. 56 al. 1, b
+Art. 56 al. 1a
+Art. 62 al. 1, b
+Art. 63
+Art. 63 al. 1
+Art. 63 al. 2
+Art. 64 al. 1
+Art. 64 al. 1, a
+Art. 64 al. 1, b
+Art. 64 al. 1, c
+Art. 88
+Art. 88 al. 1
+Art. 88 al. 1, d
+Art. 104 al. 1
+Art. 104 al. 3
+Art. 104 al. 4
+Art. 105 al. 1
+Art. 105 al. 1a
+Art. 105 al. 3
+Art. 108 al. 1
+Art. 108 al. 2a
+Art. 115 al. 1
+Art. 116 al. 2a
+Titre T2
+Art. T2-1
+
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+modifié
+introduit
+introduit
+introduit
+
+23-019
+23-019
+23-019
+23-019
+23-019
+23-019
+23-019
+23-019
+23-019
+23-019
+23-019
+23-019
+23-019
+23-019
+23-019
+23-019
+23-019
+23-019
+23-019
+23-019
+23-019
+23-019
+23-019
+23-019
+23-019
+23-019
+23-019
+23-019
+
+155.21
+
+52
 
 Tableau des modifications par disposition
 Elément
@@ -3296,6 +3447,7 @@ Art. 6 al. 2
 Art. 7
 Art. 8
 Art. 9 al. 1, c
+Art. 9 al. 2
 Art. 9 al. 2
 Art. 9 al. 2
 Art. 9 al. 4
@@ -3320,8 +3472,7 @@ Art. 28 al. 1
 Art. 29
 Art. 31 al. 1
 Art. 32 al. 1
-Art. 34 al. 1
-Art. 34 al. 2
+Art. 33
 
 23.05.1989
 10.04.2008
@@ -3340,6 +3491,7 @@ Art. 34 al. 2
 08.09.2005
 10.04.2008
 02.09.2020
+13.09.2022
 14.03.1995
 11.06.2009
 02.09.2020
@@ -3362,8 +3514,7 @@ Art. 34 al. 2
 10.04.2008
 10.04.2008
 28.03.2006
-28.03.2006
-28.03.2006
+13.09.2022
 
 Entrée en vigueur
 01.01.1990
@@ -3383,6 +3534,7 @@ Entrée en vigueur
 01.01.2007
 01.01.2009
 01.11.2020
+01.04.2023
 01.01.1997
 01.01.2011
 01.11.2020
@@ -3405,8 +3557,7 @@ Entrée en vigueur
 01.01.2009
 01.01.2009
 01.01.2007
-01.01.2010
-01.01.2010
+01.04.2023
 
 Modification
 
@@ -3429,20 +3580,9 @@ modifié
 modifié
 modifié
 modifié
-introduit
-introduit
 modifié
 introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
+introduit
 modifié
 introduit
 modifié
@@ -3453,6 +3593,17 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
 
 1989 d 277 | f 285
 08-109
@@ -3471,6 +3622,7 @@ modifié
 06-39
 08-109
 20-091
+23-019
 95-64
 09-147
 20-091
@@ -3493,17 +3645,20 @@ modifié
 08-109
 08-109
 08-134
-08-134
-08-134
+23-019
+
+53
 
 155.21
-
-52
 
 Elément
 
 Décision
 
+Art. 33 al. 1
+Art. 34 al. 1
+Art. 34 al. 1
+Art. 34 al. 2
 Titre 2.8
 Art. 36
 Art. 37
@@ -3522,17 +3677,222 @@ Art. 47
 Art. 49 al. 1
 Art. 51
 Art. 53 al. 2
+Art. 56 al. 1
+Art. 56 al. 1, b
+Art. 56 al. 1a
 Titre 4.1
 Art. 60
 Art. 60 al. 3
 Art. 61
 Art. 62 al. 1
+Art. 62 al. 1, b
 Art. 62 al. 1, d
 Art. 63
+Art. 63
+Art. 63 al. 1
 Art. 63 al. 1, a
 Art. 63 al. 1, b
+Art. 63 al. 2
 Art. 64 al. 1
+Art. 64 al. 1
+Art. 64 al. 1, a
 Art. 64 al. 1, b
+Art. 64 al. 1, b
+Art. 64 al. 1, c
+
+13.09.2022
+28.03.2006
+13.09.2022
+28.03.2006
+10.04.2008
+10.04.2008
+10.04.2008
+20.11.2012
+20.11.2012
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+11.06.2009
+10.04.2008
+11.06.2009
+10.04.2008
+20.11.2012
+10.04.2008
+10.04.2008
+13.09.2022
+13.09.2022
+13.09.2022
+10.04.2008
+10.04.2008
+05.06.2012
+10.04.2008
+10.04.2008
+13.09.2022
+24.03.2010
+10.04.2008
+13.09.2022
+13.09.2022
+24.03.2010
+05.06.2012
+13.09.2022
+10.04.2008
+13.09.2022
+13.09.2022
+10.04.2008
+13.09.2022
+10.04.2008
+
+Entrée en vigueur
+01.04.2023
+01.01.2010
+01.04.2023
+01.01.2010
+01.01.2009
+01.01.2009
+01.01.2009
+01.06.2013
+01.06.2013
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2011
+01.01.2009
+01.01.2011
+01.01.2009
+01.06.2013
+01.01.2009
+01.01.2009
+01.04.2023
+01.04.2023
+01.04.2023
+01.01.2009
+01.01.2009
+01.01.2014
+01.01.2009
+01.01.2009
+01.04.2023
+01.11.2010
+01.01.2009
+01.04.2023
+01.04.2023
+01.11.2010
+01.01.2014
+01.04.2023
+01.01.2009
+01.04.2023
+01.04.2023
+01.01.2009
+01.04.2023
+01.01.2009
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+23-019
+08-134
+23-019
+08-134
+08-109
+08-109
+08-109
+13-23
+13-23
+08-109
+08-109
+08-109
+08-109
+08-109
+08-109
+09-147
+08-109
+09-147
+08-109
+13-23
+08-109
+08-109
+23-019
+23-019
+23-019
+08-109
+08-109
+13-68
+08-109
+08-109
+23-019
+10-75
+08-109
+23-019
+23-019
+10-75
+13-68
+23-019
+08-109
+23-019
+23-019
+08-109
+23-019
+08-109
+
+155.21
+
+54
+
+Elément
+
+Décision
+
 Art. 64 al. 1, c
 Titre 4.3
 Art. 65
@@ -3548,200 +3908,6 @@ Art. 67a al. 2
 Art. 68 al. 1
 Art. 68 al. 3
 Art. 69 al. 1
-
-10.04.2008
-10.04.2008
-10.04.2008
-20.11.2012
-20.11.2012
-10.04.2008
-10.04.2008
-10.04.2008
-10.04.2008
-10.04.2008
-10.04.2008
-11.06.2009
-10.04.2008
-11.06.2009
-10.04.2008
-20.11.2012
-10.04.2008
-10.04.2008
-10.04.2008
-10.04.2008
-05.06.2012
-10.04.2008
-10.04.2008
-24.03.2010
-10.04.2008
-24.03.2010
-05.06.2012
-10.04.2008
-10.04.2008
-10.04.2008
-10.04.2008
-10.04.2008
-10.04.2008
-10.04.2008
-10.04.2008
-10.04.2008
-10.04.2008
-10.04.2008
-24.03.2010
-24.03.2010
-24.03.2010
-10.04.2008
-10.04.2008
-10.04.2008
-
-Entrée en vigueur
-01.01.2009
-01.01.2009
-01.01.2009
-01.06.2013
-01.06.2013
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2011
-01.01.2009
-01.01.2011
-01.01.2009
-01.06.2013
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2014
-01.01.2009
-01.01.2009
-01.11.2010
-01.01.2009
-01.11.2010
-01.01.2014
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.11.2010
-01.11.2010
-01.11.2010
-01.01.2009
-01.01.2009
-01.01.2009
-
-Modification
-
-Référence ROB
-
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-introduit
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-titre modifié
-introduit
-introduit
-introduit
-modifié
-modifié
-introduit
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-
-08-109
-08-109
-08-109
-13-23
-13-23
-08-109
-08-109
-08-109
-08-109
-08-109
-08-109
-09-147
-08-109
-09-147
-08-109
-13-23
-08-109
-08-109
-08-109
-08-109
-13-68
-08-109
-08-109
-10-75
-08-109
-10-75
-13-68
-08-109
-08-109
-08-109
-08-109
-08-109
-08-109
-08-109
-08-109
-08-109
-08-109
-08-109
-10-75
-10-75
-10-75
-08-109
-08-109
-08-109
-
-53
-
-155.21
-
-Elément
-
-Décision
-
 Art. 70 al. 1, b
 Art. 70 al. 1, b
 Art. 70 al. 1, c
@@ -3771,22 +3937,22 @@ Art. 87 al. 1, b
 Art. 87 al. 1, b
 Art. 87 al. 1, e
 Art. 88
-Art. 88 al. 1
-Art. 88 al. 1, a
-Art. 88 al. 1, d
-Art. 90 al. 2
-Art. 90 al. 3
-Art. 94 al. 2
-Art. 94 al. 3
-Art. 103 al. 1
-Art. 103 al. 4
-Art. 104 al. 1
-Art. 104 al. 4
-Art. 105
-Art. 105 al. 5
-Art. 108a
-Art. 109
 
+13.09.2022
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+24.03.2010
+24.03.2010
+24.03.2010
+10.04.2008
+10.04.2008
+10.04.2008
 25.11.2004
 02.09.2020
 02.09.2020
@@ -3816,23 +3982,23 @@ Art. 109
 21.03.2018
 16.09.2004
 10.04.2008
-10.04.2008
-10.04.2008
-16.09.2004
-11.06.2009
-06.06.2000
-10.04.2008
-10.04.2008
-24.03.1994
-24.03.1994
-28.03.2006
-10.04.2008
-24.03.1994
-06.06.2000
-05.06.2012
-05.06.2012
 
 Entrée en vigueur
+01.04.2023
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.11.2010
+01.11.2010
+01.11.2010
+01.01.2009
+01.01.2009
+01.01.2009
 01.08.2005
 01.11.2020
 01.11.2020
@@ -3862,21 +4028,6 @@ Entrée en vigueur
 01.01.2020
 01.07.2005
 01.01.2009
-01.01.2009
-01.01.2009
-01.07.2005
-01.01.2011
-01.01.2001
-01.01.2009
-01.01.2009
-01.01.1995
-01.01.1995
-01.01.2007
-01.01.2009
-01.01.1995
-01.01.2001
-01.01.2014
-01.01.2014
 
 Modification
 
@@ -3884,49 +4035,64 @@ Référence ROB
 
 modifié
 modifié
-modifié
-modifié
-modifié
+titre modifié
 introduit
-modifié
-modifié
+introduit
 introduit
 modifié
 modifié
 introduit
-abrogé
-abrogé
-modifié
-abrogé
-modifié
-introduit
-introduit
-introduit
-abrogé
-modifié
-introduit
-modifié
-abrogé
-modifié
-modifié
-abrogé
 titre modifié
 modifié
-abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
 modifié
 modifié
 introduit
 abrogé
+abrogé
 modifié
+abrogé
 modifié
 introduit
+introduit
+introduit
+abrogé
 modifié
 introduit
 modifié
 abrogé
-introduit
+modifié
+modifié
+abrogé
 titre modifié
 
+23-019
+08-109
+08-109
+08-109
+08-109
+08-109
+08-109
+08-109
+08-109
+10-75
+10-75
+10-75
+08-109
+08-109
+08-109
 05-49
 20-091
 20-091
@@ -3956,30 +4122,41 @@ titre modifié
 18-062
 05-45
 08-109
-08-109
-08-109
-05-45
-09-147
-00-121
-08-109
-08-109
-94-89
-94-89
-06-94
-08-109
-94-89
-00-121
-13-68
-13-68
+
+55
 
 155.21
-
-54
 
 Elément
 
 Décision
 
+Art. 88
+Art. 88 al. 1
+Art. 88 al. 1
+Art. 88 al. 1, a
+Art. 88 al. 1, d
+Art. 88 al. 1, d
+Art. 90 al. 2
+Art. 90 al. 3
+Art. 94 al. 2
+Art. 94 al. 3
+Art. 103 al. 1
+Art. 103 al. 4
+Art. 104 al. 1
+Art. 104 al. 1
+Art. 104 al. 3
+Art. 104 al. 4
+Art. 104 al. 4
+Art. 105
+Art. 105 al. 1
+Art. 105 al. 1a
+Art. 105 al. 3
+Art. 105 al. 5
+Art. 108 al. 1
+Art. 108 al. 2a
+Art. 108a
+Art. 109
 Art. 110
 Titre 8.5
 Art. 111 al. 1
@@ -3994,8 +4171,204 @@ Art. 112 al. 2
 Art. 112 al. 3
 Art. 112 al. 4
 Art. 113
+Art. 115 al. 1
+Art. 116 al. 2a
 Art. 117 al. 3
 Titre 10.1
+
+13.09.2022
+10.04.2008
+13.09.2022
+10.04.2008
+16.09.2004
+13.09.2022
+11.06.2009
+06.06.2000
+10.04.2008
+10.04.2008
+24.03.1994
+24.03.1994
+28.03.2006
+13.09.2022
+13.09.2022
+10.04.2008
+13.09.2022
+24.03.1994
+13.09.2022
+13.09.2022
+13.09.2022
+06.06.2000
+13.09.2022
+13.09.2022
+05.06.2012
+05.06.2012
+05.06.2012
+22.11.2012
+11.06.2009
+11.06.2009
+20.11.2012
+11.06.2009
+20.11.2012
+28.03.2006
+09.06.2010
+20.11.2012
+11.06.2009
+20.11.2012
+09.06.2010
+20.11.2012
+13.09.2022
+13.09.2022
+10.04.2008
+11.06.2009
+
+Entrée en vigueur
+01.04.2023
+01.01.2009
+01.04.2023
+01.01.2009
+01.07.2005
+01.04.2023
+01.01.2011
+01.01.2001
+01.01.2009
+01.01.2009
+01.01.1995
+01.01.1995
+01.01.2007
+01.04.2023
+01.04.2023
+01.01.2009
+01.04.2023
+01.01.1995
+01.04.2023
+01.04.2023
+01.04.2023
+01.01.2001
+01.04.2023
+01.04.2023
+01.01.2014
+01.01.2014
+01.01.2014
+01.06.2013
+01.01.2011
+01.01.2011
+01.06.2013
+01.01.2011
+01.06.2013
+01.01.2007
+01.01.2011
+01.06.2013
+01.01.2011
+01.06.2013
+01.01.2011
+01.06.2013
+01.04.2023
+01.04.2023
+01.01.2009
+01.01.2011
+
+Modification
+
+Référence ROB
+
+titre modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+introduit
+abrogé
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+modifié
+abrogé
+modifié
+introduit
+introduit
+titre modifié
+titre modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+abrogé
+abrogé
+
+23-019
+08-109
+23-019
+08-109
+05-45
+23-019
+09-147
+00-121
+08-109
+08-109
+94-89
+94-89
+06-94
+23-019
+23-019
+08-109
+23-019
+94-89
+23-019
+23-019
+23-019
+00-121
+23-019
+23-019
+13-68
+13-68
+13-68
+13-23
+09-147
+09-147
+13-23
+09-147
+13-23
+06-94
+10-115
+13-23
+09-147
+13-23
+10-115
+13-23
+23-019
+23-019
+08-109
+09-147
+
+155.21
+
+56
+
+Elément
+
+Décision
+
 Art. 119
 Art. 119
 Art. 119 al. 1
@@ -4022,23 +4395,9 @@ Art. 139
 Titre T1
 Art. T1-1
 Art. T1-2
+Titre T2
+Art. T2-1
 
-05.06.2012
-22.11.2012
-11.06.2009
-11.06.2009
-20.11.2012
-11.06.2009
-20.11.2012
-28.03.2006
-09.06.2010
-20.11.2012
-11.06.2009
-20.11.2012
-09.06.2010
-20.11.2012
-10.04.2008
-11.06.2009
 06.06.2000
 11.06.2009
 20.11.2012
@@ -4065,24 +4424,10 @@ Art. T1-2
 10.04.2008
 10.04.2008
 10.04.2008
+13.09.2022
+13.09.2022
 
 Entrée en vigueur
-01.01.2014
-01.06.2013
-01.01.2011
-01.01.2011
-01.06.2013
-01.01.2011
-01.06.2013
-01.01.2007
-01.01.2011
-01.06.2013
-01.01.2011
-01.06.2013
-01.01.2011
-01.06.2013
-01.01.2009
-01.01.2011
 01.01.2001
 01.01.2011
 01.06.2013
@@ -4109,27 +4454,13 @@ Entrée en vigueur
 01.01.2009
 01.01.2009
 01.01.2009
+01.04.2023
+01.04.2023
 
 Modification
 
 Référence ROB
 
-titre modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-abrogé
 modifié
 modifié
 modifié
@@ -4153,26 +4484,12 @@ abrogé
 abrogé
 abrogé
 abrogé
+introduit
+introduit
 introduit
 introduit
 introduit
 
-13-68
-13-23
-09-147
-09-147
-13-23
-09-147
-13-23
-06-94
-10-115
-13-23
-09-147
-13-23
-10-115
-13-23
-08-109
-09-147
 00-121
 09-147
 13-23
@@ -4199,3 +4516,5 @@ introduit
 08-109
 08-109
 08-109
+23-019
+23-019
