@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "640"
 title: "Bildungsgesetz"
 lang: "de"
-version: "2021-08-01"
-source: "https://www.lexfind.ch/tolv/221936/de"
+version: "2023-04-01"
+source: "https://www.lexfind.ch/tolv/231116/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2094"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 640
 
 Bildungsgesetz
-Vom 6. Juni 2002 (Stand 1. August 2021)
+Vom 6. Juni 2002 (Stand 1. April 2023)
 Der Landrat des Kantons Basel-Landschaft beschliesst: 1)
 
 1 Grundlegende Bestimmungen
@@ -600,7 +600,7 @@ Kindergartenbesuch in einer andern als der Wohngemeinde. *
 3
 Die Verordnung legt den Beitrag fest, den die Wohngemeinde an die Gemeinde, in der das Kind tagsüber regelmässig betreut wird, zu bezahlen hat.
 
-2) GS 2016.076, SGS 852
+2) SGS 852
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -648,7 +648,7 @@ Schulbesuch in einer andern als der Wohngemeinde. *
 3
 Die Verordnung legt den Beitrag fest, den die Wohngemeinde an die Gemeinde, in der das Kind tagsüber regelmässig betreut wird, zu bezahlen hat.
 
-3) GS 2016.076, SGS 852
+3) SGS 852
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -690,12 +690,12 @@ An den Sekundarschulen werden die Fächer Geschichte, Geographie, Physik, Biolog
 Schulkreise
 1
 Der Landrat legt die Schulkreise und innerhalb dieser die Schulstandorte der
-Sekundarschule fest4).
+Sekundarschule fest.4)
 § 30
 Schulort
 1
 Die Sekundarschule wird in der Regel im Schulkreis der Wohngemeinde besucht.
-4) GS 37.174, SGS 642.1
+4) SGS 642.1
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1364,7 +1364,7 @@ die Administration von Leistungserhebungen und Leistungsbeurteilungen
 von Schülerinnen und Schülern;
 d.
 die gruppenspezifische Kommunikation;
-6) GS 32.1008, SGS 150
+6) SGS 150
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1410,15 +1410,15 @@ die Dienststelle Gymnasien;
 f.
 das Amt für Berufsbildung und Berufsberatung;
 g.
-das Statistische Amt.
+das Amt für Daten und Statistik.
 3
 Schülerinnen und Schüler haben Zugriff auf die in der SAL vorhandenen eigenen Daten. Erziehungsberechtigten steht der Zugang zur SAL nur über den Account ihrer Kinder zur Verfügung.
 4
 Der Regierungsrat legt in der Verordnung die Abfrageberechtigung im Einzelnen fest.
 
 7) SR 831.10
-8) GS 37.1165, SGS 162
-9) GS 37.1165, SGS 162
+8) SGS 162
+9) SGS 162
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -2050,7 +2050,7 @@ Beschwerden
 1
 Gegen Verfügungen von Lehrerinnen und Lehrern sowie Klassenkonventen
 kann innert 10 Tagen seit ihrer Eröffnung bei der Schulleitung Beschwerde erhoben werden.
-10) GS 37.0174, SGS 642.1
+10) SGS 642.1
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -2151,7 +2151,7 @@ an die Kosten von Einrichtungen und ausserordentlichen Anschaffungen;
 c.
 an die Kosten für Massnahmen, die der Qualitätssicherung und -entwicklung der Ausbildung dienen.
 
-11) GS 36.0854, SGS 681.22
+11) SGS 681.22
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -2296,9 +2296,9 @@ des Kantons (Personalgesetz) vom 25. September 1997 12) wird wie folgt geändert
 Änderung des Verwaltungsverfahrensgesetzes
 1
 Das Verwaltungsverfahrensgesetz vom 13. Juni 1988 14) wird wie folgt geändert: ...15)
-12) GS 32.1008, SGS 150
+12) SGS 150
 13) GS 34.666
-14) GS 29.677, SGS 175
+14) SGS 175
 15) GS 34.666
 
 * Änderungstabellen am Schluss des Erlasses
@@ -2344,12 +2344,12 @@ Die Einführung des 6. Primarschuljahres setzt mit dem Schuljahr 2015/16 ein.
 § 107c * Einführung der 3-jährigen Sekundarschule
 1
 Die Einführung der 3-jährigen Sekundarschule setzt mit dem Schuljahr 2016/17 ein.
-16) GS 24.293, SGS 180
+16) SGS 180
 17) GS 34.666
-18) GS 27.169, SGS 640
-19) GS 29.124, SGS 681
-20) GS 26.112, SGS 664
-21) GS 27.245, SGS 640.1
+18) GS 27.169
+19) GS 29.124
+20) GS 26.112
+21) GS 27.245
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -2411,10 +2411,10 @@ GS 34.0637
 
 640
 
-Die Amtsperiode der Schulpflegen, welche am 31. Dezember 2003 ablaufen
-würde, und die Amtsperiode der Aufsichtskommissionen, welche am 31. März
-2004 auslaufen würde, werden bis zum 31. Juli 2004 verlängert. Die nächste
-Amtsperiode der Schulräte beginnt am 1. August 2004.
+Die nächste 4-jährige Amtsperiode der Schulräte der kantonalen Schulen und
+der kommunalen Schulen beginnt am 1. August 2024. Sofern sich die
+Einwohnergemeinde für ein Führungsmodell ohne Schulrat entscheidet, endet
+die Amtsperiode der Schulräte mit Inkrafttreten des neuen Führungsmodells. *
 3
 Die bisherigen Sekundarschulpflegen sind nach Inkrafttreten des Bildungsgesetzes als Schulräte für die aus den bisherigen Real- und Sekundarschulen
 neu gebildeten Sekundarschulen zuständig.
@@ -2423,6 +2423,12 @@ Die gemäss Schulgesetz vom 26. April 1979 23) ausschliesslich für Realschulen 
 aufgelöst.
 2
 
+§ 111b * Schulführung der kommunalen Schulen gemäss Änderung des
+Bildungsgesetzes vom 15. September 2022 [LRV 2021/568]
+1
+Die Einwohnergemeinden müssen den Entscheid der Gemeindeversammlung
+über das künftige Führungsmodell der Primarstufe gemäss § 185b Gemeindegesetz bis spätestens am 31. Juli 2025 mit den gegebenenfalls notwendigen
+Erlassanpassungen umsetzen.
 § 112
 Bildungsrat
 1
@@ -2454,6 +2460,16 @@ h.
 Laufen, Schulanlage Brislachstrasse;
 i.
 Liestal, Schulanlagen Burg und Frenkenbündten;
+23) GS 27.169
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+47
+
+640
+
 j.
 Münchenstein, Schulanlage Lärchen;
 k.
@@ -2467,16 +2483,6 @@ o.
 Reinach, Schulanlagen Bachmatten und Lochacker;
 p.
 Reigoldswil; Schulanlage Paul-Suter Weg;
-23) GS 27.169
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0637
-
-640
-
-47
-
 q.
 Sissach, Schulanlage Tannenbrunnen;
 r.
@@ -2508,7 +2514,16 @@ Bei Eigentumsentflechtungen von Schulbauten, für welche der Kanton in der
 Vergangenheit Annuitäten entrichtet hat, werden bei der Wertermittlung einerseits Unterhaltsrückstände durch eine ausserordentliche Altersentwertung,
 andererseits Unterhaltsvorsprünge durch entsprechende Gutschrift in angemessener Höhe berücksichtigt.
 § 112d * …
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+640
+
+48
 7.3.3 Annuität *
+
 § 112e * Auszahlung
 1
 Die Auszahlung der Annuitäten erfolgt letztmals am 31. Juli 2011 für 7 Monate.
@@ -2518,15 +2533,7 @@ Die Auszahlung der Annuitäten erfolgt letztmals am 31. Juli 2011 für 7 Monate.
 …
 
 § 112g * …
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0637
-
-640
-
-48
 § 112h * …
-
 § 112i * Auszahlung
 1
 Die Auszahlung der bisherigen Unterhaltsbeiträge erfolgt letztmals am 31. Juli
@@ -2547,6 +2554,15 @@ für 7 Monate.
 § 112p * Rückerstattung der Einwohnergemeinden
 1
 Die bisherige Rückerstattung wird letztmals am 31. Juli 2011 für 7 Monate fällig.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+49
+
+640
+
 § 112q * …
 7.3.7 Beiträge des Kantons *
 § 112r * Beiträge zum Besuch von Privatschulen
@@ -2558,15 +2574,6 @@ Privatschule.
 2
 Der Beitrag in der Höhe von CHF 2‘500.– wird auf Gesuch gewährt, sofern
 die Privatschule über eine Betriebsbewilligung verfügt.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0637
-
-49
-
-640
-
 7.4 Inkrafttreten *
 § 113
 Inkrafttreten
@@ -2583,8 +2590,8 @@ GS 34.0637
 
 50
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
+Änderungstabelle - Nach Beschluss
+Beschluss
 
 Inkraft seit
 
@@ -2981,7 +2988,7 @@ GS 34.0637
 640
 
 51
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -3408,7 +3415,7 @@ GS 34.0637
 640
 
 52
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -3835,7 +3842,7 @@ GS 34.0637
 640
 
 53
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -4262,7 +4269,7 @@ GS 34.0637
 640
 
 54
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -4689,7 +4696,7 @@ GS 34.0637
 640
 
 55
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -5116,7 +5123,7 @@ GS 34.0637
 640
 
 56
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -5496,6 +5503,36 @@ Inhalt geändert
 
 GS 2021.057
 
+15.09.2022
+
+01.04.2023
+
+§ 111 Abs. 2
+
+geändert
+
+GS 2023.018
+
+15.09.2022
+
+01.04.2023
+
+§ 111b
+
+eingefügt
+
+GS 2023.018
+
+15.09.2022
+
+01.04.2023
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2023.018
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0637
@@ -5507,7 +5544,7 @@ GS 34.0637
 Änderungstabelle - Nach Artikel
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -5904,7 +5941,7 @@ GS 34.0637
 58
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -6331,7 +6368,7 @@ GS 34.0637
 59
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -6758,7 +6795,7 @@ GS 34.0637
 60
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -7185,7 +7222,7 @@ GS 34.0637
 61
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -7612,7 +7649,7 @@ GS 34.0637
 62
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -7980,6 +8017,26 @@ eingefügt
 
 GS 2014.068
 
+§ 111 Abs. 2
+
+15.09.2022
+
+01.04.2023
+
+geändert
+
+GS 2023.018
+
+§ 111b
+
+15.09.2022
+
+01.04.2023
+
+eingefügt
+
+GS 2023.018
+
 Titel 7.3.2
 
 10.02.2011
@@ -8010,6 +8067,23 @@ totalrevidiert
 
 GS 37.505
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0637
+
+640
+
+63
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 112c
 
 10.02.2011
@@ -8029,23 +8103,6 @@ GS 37.505
 aufgehoben
 
 GS 37.505
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0637
-
-640
-
-63
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 Titel 7.3.3
 
@@ -8417,9 +8474,21 @@ Inhalt geändert
 
 GS 2021.057
 
+Anhang 1
+
+15.09.2022
+
+01.04.2023
+
+Inhalt geändert
+
+GS 2023.018
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0637
+
+Vademecum SGS 640
 
 Erlasstitel
 
@@ -8433,100 +8502,156 @@ GS-Nr.
 
 34.637
 
-Erlassdatum 06.06.2002 (LRV 2001/105 // 2001/105a)
+Erlassdatum
+
+06.06.2002 (2001/105 // 2001/105a, Neue Bildungsgesetzgebung)
+
 In Kraft seit
 
 01.08.2003
 
-> Übersicht Systematische Gesetzessammlung des Kantons BL
+> Übersicht Gesetzessammlung des Kantons BL
 www.bl.ch
-Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst weitere Links auf die entsprechende Landratsvorlage,
-auf den Kommissionsbericht an den Landrat und das Landratsprotokoll
-der 1. Lesung zu finden sind. > Mehr
+Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung), woselbst
+weitere Links auf die entsprechende Landratsvorlage, auf den Kommissionsbericht an
+den Landrat und das Landratsprotokoll der 1. Lesung zu finden sind. > Mehr
 Änderungen / Ergänzungen / Aufhebungen (chronologisch absteigend)
 Datum
 
 GS-Nr.
 
-In Kraft seit Zugehörige Landratsvorlage
+In Kraft seit Dazugehörige Landratsvorlage/Bemerkungen
 
-11.06.2020 2020.086
+15.09.2022
+
+2023.018
+
+01.08.2024 2021/568, Variable Führungsstrukturen für
+die kommunalen Schulen
+01.04.2023 §§ 111 Abs. 2/111b Abs. 1 SGS 640, § 185b
+SGS 180
+
+15.09.2022
+
+2023.016
+
+01.08.2024 2021/567, Klare Führungsstrukturen für die
+kantonalen Schulen, Stärkung von Qualität
+und Aufsicht im Bildungswesen BL
+
+11.06.2020
+
+2020.086
 
 01.12.2020 2020/123, Beiträge an Dritte für Erfüllung Bildungsauftrag
 
-11.06.2020 2021.057
+11.06.2020
 
-01.08.2021 2019/139, Bildungsqualität Volksschule
-– Angebote Spezielle Förderung / Sonderschulung
+2021.057
 
-31.10.2019 2020.003
+01.08.2021 2019/139, Bildungsqualität Volksschule – Angebote Spezielle Förderung / Sonderschulung
+
+31.10.2019
+
+2020.003
 
 01.02.2020 2019/509, Akkreditierung / Bezeichnungs-/Titelschutz im Hochschulbereich
 
-27.06.2019 2020.035
+27.06.2019
 
-01.05.2020 2019/166, Umsetzung «Stopp dem Verheizen von Schüler/-innen: Ausstieg
-Passepartout»
+2020.035
 
-21.03.2019 2019.034
+01.05.2020 2019/166, Umsetzung «Stopp dem Verheizen
+von Schüler/-innen: Ausstieg Passepartout»
+
+21.03.2019
+
+2019.034
 
 01.08.2020 2018/813, Neupositionierung Brückenangebote
 
-28.02.2019 2020.114
+28.02.2019
 
-01.01.2021 2018/809, Nichtformulierte Volksinitiative «Niveaugetrennter Unterricht in
-Promotionsfächern»; Ablehnung und
-Gegenvorschlag
+2020.114
 
-31.01.2019 2019.032
+01.01.2021 2018/809, Nichtformulierte Volksinitiative «Niveaugetrennter Unterricht in Promotionsfächern»; Ablehnung und Gegenvorschlag
 
-01.08.2020 2018/810, Überführung BWB/CMBB in
-Regelbetrieb
+31.01.2019
 
-13.12.2018 2019.015
+2019.032
+
+01.08.2020 2018/810, Überführung BWB/CMBB in Regelbetrieb
+
+1/3
+
+Vademecum SGS 640
+
+13.12.2018
+
+2019.015
 
 01.10.2019 2018/204, Wirtschaftsförderungsgesetz
 
-17.05.2018 2018.055
+17.05.2018
+
+2018.055
 
 01.08.2018 2017/251, Meldepflicht bei Integrationsproblemen
 
-19.04.2018 2018.053
+19.04.2018
+
+2018.053
 
 01.08.2018 2017/297, Schulsozialarbeit Primarstufe
 
-13.12.2017 2018.054
+13.12.2017
 
-01.08.2018 2017/270, Gegenvorschlag Initiative
-«Ja zu Lehrplänen mit klar definierten
-Stoffinhalten und Themen»
+2018.054
 
-06.04.2017 2017.066
+01.08.2018 2017/270, Gegenvorschlag Initiative «Ja zu
+Lehrplänen mit klar definierten Stoffinhalten
+und Themen»
 
-01.08.2017 2016/252, Streichung Pauschalbeiträge
-Privatschulbesuch
+06.04.2017
 
-30.06.2016 2016.049
+2017.066
+
+01.08.2017 2016/252, Streichung Pauschalbeiträge Privatschulbesuch
+
+30.06.2016
+
+2016.049
 
 01.08.2016 2016/064, Einführung SAL
 
-28.01.2016 2016.002
+28.01.2016
 
-01.08.2016 2015/284, Umsetzung «Bildungsqualität auch für schulisch Schwächere» Brückenangebote im Bildungsgesetz
+2016.002
 
-05.11.2015 2015.064
+01.08.2016 2015/284, Umsetzung «Bildungsqualität auch
+für schulisch Schwächere» - Brückenangebote im Bildungsgesetz
+
+05.11.2015
+
+2015.064
 
 01.08.2016 2015/113, Motion 2010/383
 
-24.09.2015 2016.044
+24.09.2015
+
+2016.044
 
 01.08.2016 2015/246 , Parl. Initiative 2014/161
 
-25.06.2015 2015.056
+25.06.2015
+
+2015.056
 
 01.08.2015 2015/037 , Motion 2009/167
 
-21.05.2015 2016.076
+21.05.2015
+
+2016.076
 
 01.01.2017 2014/271, FEB-Gesetz
 
@@ -8540,13 +8665,14 @@ Privatschulbesuch
 
 38.33
 
-01.08.2013 2012/202, Senkung Höchstzahlen aufgrund diverser Vorstösse
+01.08.2013 2012/202, Senkung Höchstzahlen aufgrund
+diverser Vorstösse
 
 08.03.2012
 
 37.893
 
-01.01.2013 2011/295, Revision EG ZGB, Kindesund Erwachsenenschutz
+01.01.2013 2011/295, Revision EG ZGB, Kindes- und Erwachsenenschutz
 
 22.09.2011
 
@@ -8560,25 +8686,24 @@ Privatschulbesuch
 
 01.08.2011 2010/317, Übernahme Sek-schulbauten
 
-17.06.2010 2014.069
+17.06.2010
+
+2014.069
 2014.068
 38.31
 37.628
 37.297
 
-01.08.2014
-01.08.2014
-01.01.2013
+01.08.2014 2009/351, Harmonisierung Bildungswesen
+01.08.2014 (Konkordat Sonderpädagogik, HarmoS-Kon01.01.2013 kordat, Bildungsraum Nordwestschweiz)
 01.01.2012
 01.01.2011
-
-2009/351, Harmonisierung Bildungswesen (Konkordat Sonderpädagogik, HarmoS-Konkordat, Bildungsraum Nordwestschweiz)
 
 28.01.2010
 
 37.173
 
-01.08.2010 2009/181, Festlegung Sekundarschulkreise/-standorte
+01.08.2010 2009/181, Festlegung Sekundarschulkreise/standorte
 
 09.12.2009
 
@@ -8590,8 +8715,11 @@ Privatschulbesuch
 
 36.873
 
-01.08.2009 2008/100, Initiative «Ja, Bildungsvielfalt
-für alle» mit Gegenvorschlag
+01.08.2009 2008/100, Initiative «Ja, Bildungsvielfalt für
+alle» mit Gegenvorschlag
+2/3
+
+Vademecum SGS 640
 
 11.09.2008
 
@@ -8621,8 +8749,7 @@ für alle» mit Gegenvorschlag
 
 36.88
 
-01.01.2007 2006/179, gemeinsame Trägerschaft
-Universität Basel
+01.01.2007 2006/179, gemeinsame Trägerschaft Universität Basel
 
 14.12.2005
 
@@ -8641,3 +8768,5 @@ Universität Basel
 34.1134
 
 01.08.2003 2003/086, Neuorganisation Sek.schulen
+
+3/3
