@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "155.21"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2020-11-01"
-source: "https://www.lexfind.ch/tolv/202013/de"
+version: "2023-04-01"
+source: "https://www.lexfind.ch/tolv/229693/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22313"
 format: "pdf"
 ---
@@ -15,10 +15,10 @@ format: "pdf"
 
 Gesetz
 über die Verwaltungsrechtspflege (VRPG)
-vom 23.05.1989 (Stand 01.11.2020)
+vom 23.05.1989 (Stand 01.04.2023)
 
 Der Grosse Rat des Kantons Bern,
-in Ausführung von Artikel 100 der Kantonsverfassung1),
+in Ausführung von Artikel 100 der Kantonsverfassung 1),
 auf Antrag des Regierungsrates, *
 beschliesst:
 
@@ -38,11 +38,8 @@ Sozialversicherung, und staatliche Abkommen bleiben vorbehalten.
 Art. 2
 1
 Als Behörden gelten
-a*
-b*
-
-Organe des Kantons, seiner Anstalten und seiner Körperschaften,
-Organe der Gemeinden, ihrer Anstalten und von Körperschaften, soweit
+a * Organe des Kantons, seiner Anstalten und seiner Körperschaften,
+b * Organe der Gemeinden, ihrer Anstalten und von Körperschaften, soweit
 diese dem Gemeindegesetz unterstellt sind,
 c * Private, soweit sie in Erfüllung ihnen übertragener öffentlich-rechtlicher
 Aufgaben verfügen,
@@ -52,11 +49,10 @@ Wer verfügt, handelt als Verwaltungsbehörde im Sinne dieses Gesetzes.
 3
 
 Die Verwaltungsjustizbehörden entscheiden über Beschwerden und beurteilen Klagen oder Appellationen.
-1)
-
 BSG 101.1
 * Änderungstabellen am Schluss des Erlasses
 1989 d 277 | f 285
+1)
 
 155.21
 
@@ -71,11 +67,11 @@ Die Gesetzgebung legt die Zuständigkeit der Behörden fest.
 
 Abweichende Absprachen zwischen Behörden und Parteien sind unbeachtlich. Die Gemeinden können unter sich Schiedsgerichte einsetzen für Streitigkeiten über Angelegenheiten, in denen sie als gleichberechtigte Körperschaften
 auftreten. *
-3
-
 In kommunalen Angelegenheiten beschliesst das zuständige Gemeindeorgan
 gemeindeintern endgültig, soweit das Organisationsreglement nichts anderes
 bestimmt. *
+3
+
 4
 
 Die Behörden prüfen ihre Zuständigkeit von Amtes wegen. 1)
@@ -86,15 +82,15 @@ Weiterleitung, Meinungsaustausch
 Hält sich die angerufene Behörde für unzuständig, so leitet sie die Eingabe an
 die zuständige Verwaltungs- oder Verwaltungsjustizbehörde weiter und teilt
 dies dem Absender mit.
-2
-
 Hat sie Zweifel an ihrer Zuständigkeit, so pflegt sie einen Meinungsaustausch
 mit jener Behörde, deren Zuständigkeit in Frage kommt.
+2
+
 3
 
 Die Absätze 1 und 2 gelten auch im Verhältnis zu Zivil- oder Strafgerichten,
-soweit diese über öffentlich-rechtliche Angelegenheiten, einschliesslich solcher,
-die in unmittelbarem Zusammenhang mit Zivil- oder Strafrecht stehen, zu entscheiden haben. *
+soweit diese über öffentlich-rechtliche Angelegenheiten, einschliesslich solcher, die in unmittelbarem Zusammenhang mit Zivil- oder Strafrecht stehen, zu
+entscheiden haben. *
 
 1.2.3 Streitigkeiten um die Zuständigkeit
 Art. 5
@@ -102,11 +98,10 @@ Verwaltungsbehörden
 1
 Hält sich eine Verwaltungsbehörde für zuständig, so kann sie dies in einer
 selbständig anfechtbaren Zwischenverfügung feststellen, wenn ihre Zuständigkeit bestritten wird.
-2
-
 Hält sich eine Verwaltungsbehörde im Gegensatz zu den Parteivorbringen für
 unzuständig und scheidet auch eine Weiterleitung nach Artikel 4 Absatz 1 aus,
 so tritt sie auf die Eingabe nicht ein.
+2
 
 1)
 
@@ -119,9 +114,9 @@ Entspricht dem bisherigen Absatz 3
 Art. 6
 Untere Verwaltungsjustizbehörden
 1
-Hält sich eine untere Verwaltungsjustizbehörde für zuständig, so kann sie dies
-in einem selbständig anfechtbaren Zwischenentscheid feststellen, wenn ihre
-Zuständigkeit bestritten wird.
+Hält sich eine untere Verwaltungsjustizbehörde für zuständig, so kann sie
+dies in einem selbständig anfechtbaren Zwischenentscheid feststellen, wenn
+ihre Zuständigkeit bestritten wird.
 2
 
 Hält sich eine untere Verwaltungsjustizbehörde im Gegensatz zu den Parteivorbringen für unzuständig und scheidet auch eine Weiterleitung nach Artikel 4
@@ -134,21 +129,19 @@ Wird die Zuständigkeit in einer öffentlich-rechtlichen Angelegenheit sowohl
 vom Regierungsrat als auch vom Verwaltungsgericht beansprucht oder verneint und kann im Rahmen des Meinungsaustausches keine Einigung erzielt
 werden, so bezeichnet der Grosse Rat die zuständige Behörde (Art. 79 Abs. 1
 Bst. d der Kantonsverfassung1)).
-2
-
 Können die obersten Gerichte in einer öffentlich-rechtlichen Angelegenheit in
 einem Meinungsaustausch keine Einigung erzielen, so bezeichnet der Grosse
 Rat die zuständige Behörde.
+2
+
 3
 
-Können eine untere Verwaltungsjustizbehörde und eine erstinstanzliche Ziviloder Strafgerichtsbehörde in einer Angelegenheit nach Absatz 2 keine Einigung
-erzielen, so leitet die zuerst befasste Behörde die Akten an das für sie zustän dige oberste Gericht weiter. Dieses pflegt einen Meinungsaustausch mit dem
-anderen obersten Gericht. Führt dies zu keiner Einigung, so bezeichnet der
-Grosse Rat die zuständige Behörde.
-4
-
+Können eine untere Verwaltungsjustizbehörde und eine erstinstanzliche Ziviloder Strafgerichtsbehörde in einer Angelegenheit nach Absatz 2 keine Einigung erzielen, so leitet die zuerst befasste Behörde die Akten an das für sie zuständige oberste Gericht weiter. Dieses pflegt einen Meinungsaustausch mit
+dem anderen obersten Gericht. Führt dies zu keiner Einigung, so bezeichnet
+der Grosse Rat die zuständige Behörde.
 Kann eine untere Verwaltungsjustizbehörde in einer Angelegenheit nach Absatz 2 keine Einigung mit dem Obergericht erzielen oder kann eine erstinstanzliche Zivil- oder Strafgerichtsbehörde in einer Angelegenheit nach Absatz 2 keine Einigung mit dem Verwaltungsgericht erzielen, so ist die Auseinandersetzung in sinngemässer Anwendung von Absatz 2 durch die beiden obersten Gerichte auszutragen. Führt dies zu keiner Einigung, so bezeichnet der Grosse
 Rat die zuständige Behörde.
+4
 
 1)
 
@@ -204,19 +197,17 @@ die Regierungsstatthalterin oder der Regierungsstatthalter betroffen, so entsche
 
 155.21
 
-3
-
 Für den Regierungsrat gelten die besonderen Vorschriften über seine Organisation; vorbehalten bleiben auch die Vorschriften über die Unvereinbarkeiten
 und den Ausstand nach dem Gemeindegesetz.
+3
+
 4
 
-Über die Ablehnung des Verwaltungsgerichts in der Mehrheit oder Gesamtheit
-seiner Mitglieder entscheidet das Obergericht. Im Falle des Ausstandes so vieler Mitglieder des Verwaltungsgerichts, dass unter Einschluss der Ersatzleute
-die Spruchbehörde nicht mehr ordnungsgemäss besetzt werden kann, entscheidet ein vom Grossen Rat gewähltes ausserordentliches Gericht von fünf
+Über die Ablehnung des Verwaltungsgerichts in der Mehrheit oder Gesamtheit seiner Mitglieder entscheidet das Obergericht. Im Falle des Ausstandes so
+vieler Mitglieder des Verwaltungsgerichts, dass unter Einschluss der Ersatzleute die Spruchbehörde nicht mehr ordnungsgemäss besetzt werden kann, entscheidet ein vom Grossen Rat gewähltes ausserordentliches Gericht von fünf
 Mitgliedern, welche die Wählbarkeitsvoraussetzungen erfüllen müssen. *
-5
-
 Über Ablehnung oder Ausstand kann ohne Anhörung der Gegenpartei entschieden werden. Im Übrigen gelten für das Gesuch und die Folgen der Verletzung der Ausstandsvorschriften die Vorschriften der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 (Zivilprozessordnung, ZPO) 1) sinngemäss. *
+5
 
 1.2.5 Rechtshilfe
 Art. 10
@@ -227,10 +218,9 @@ verpflichtet.
 
 Zur Behandlung ausserkantonaler oder ausländischer Rechtshilfegesuche
 sind die Vorschriften der Schweizerischen Zivilprozessordnung sinngemäss anwendbar. *
-3
-
 Vorbehalten bleiben die Vorschriften über die Auskunfts- und Anzeigepflicht
 sowie über die Aussage vor Gericht, den Datenschutz und das Steuergeheimnis.
+3
 
 1.3. Beteiligte
 Art. 11
@@ -292,10 +282,10 @@ den Entscheid betroffen werden; dadurch wird die Verfügung oder der Entscheid a
 
 Beigeladene haben im Verfahren Parteistellung.
 
-3
-
 Die Intervention Dritter ist nur im Klageverfahren zulässig; sie richtet sich
 nach den Vorschriften der Schweizerischen Zivilprozessordnung. *
+3
+
 Art. 15
 Vertretung
 1
@@ -309,10 +299,10 @@ Behörde Frist zur Bezeichnung eines gemeinsamen Zustellungsdomizils setzen. Bei
 
 155.21
 
-3
-
 Bei Anwältinnen und Anwälten, die nach der Anwaltsgesetzgebung zur Parteivertretung im Kanton Bern berechtigt sind, wird die Vollmacht vermutet; diese
 ist jedoch innert nützlicher Frist nachzureichen. *
+3
+
 4
 
 Ausser auf dem Gebiet des Sozialversicherungsrechts und vorbehältlich
@@ -320,16 +310,15 @@ anderslautender Gesetzgebung sind vor den Verwaltungsjustizbehörden zur
 Prozessvertretung nur Anwältinnen und Anwälte zugelassen. Sie müssen nach
 der Anwaltsgesetzgebung zur Parteivertretung im Kanton Bern berechtigt
 sein. *
+Kanton und Gemeinden können ihre Parteirechte auch durch dazu ermächtigte Mitarbeiterinnen oder Mitarbeiter ausüben. *
 5
 
-Kanton und Gemeinden können ihre Parteirechte auch durch dazu ermächtigte Mitarbeiterinnen oder Mitarbeiter ausüben. *
 6
 
 Bei Beschlüssen oder Wahlen der Stimmberechtigten oder des Gemeindeparlaments obliegt die Vertretung der Gemeinde im Beschwerdeverfahren dem
 Gemeinderat, sofern das Parlament für seine Vertretung für Beschwerden gegen seine Beschlüsse oder Wahlen nicht anders beschliesst. *
-7
-
 Parteien, die im Ausland wohnen, haben in der Schweiz ein Zustellungsdomizil zu verzeigen. Zustellungen an Parteien, die kein Zustellungsdomizil verzeigen, können unterbleiben oder durch Veröffentlichung im Amtsblatt erfolgen. 1) *
+7
 
 2 Verfahrensgrundsätze
 2.1 Rechtshängigkeit eines Verfahrens
@@ -347,10 +336,10 @@ Art. 17
 1
 Betreffen getrennt eingereichte Eingaben den gleichen Gegenstand, so kann
 die instruierende Behörde die Verfahren vereinigen.
-2
-
 Die instruierende Behörde kann gemeinsam eingereichte Eingaben trennen,
 wenn sich aus der gemeinsamen Durchführung des Verfahrens Schwierigkeiten ergeben.
+2
+
 1)
 
 Entspricht dem bisherigen Absatz 6
@@ -395,10 +384,10 @@ Gutachten von Sachverständigen und
 technische Mittel mit Urkundencharakter.
 2
 Die Ermittlung des Sachverhalts und die Beschaffung der Beweismittel erfolgen grundsätzlich nach den Vorschriften der Schweizerischen Zivilprozessordnung; vorbehalten bleiben abweichende Bestimmungen des Steuerrechts. *
-3
-
 Ausser der zuständigen Behörde selber ist zur förmlichen Einvernahme (Art.
 19 Abs. 1 Buchst. d und e) nur befugt, wer über eine abgeschlossene juristische Ausbildung verfügt.
+3
+
 4
 
 Der Regierungsrat, seine Direktionen sowie die Gemeinden können Personen
@@ -407,10 +396,10 @@ Art. 20
 Mitwirkung der Parteien
 1
 Wer aus einem Begehren eigene Rechte ableitet, ist verpflichtet, an der Feststellung des Sachverhalts mitzuwirken.
-2
-
 Verweigert er die Mitwirkung, so wird auf das Begehren nicht eingetreten, es
 sei denn, an dessen Behandlung bestehe ein öffentliches Interesse.
+2
+
 3
 
 Im übrigen gelten die in der Gesetzgebung vorgesehenen besonderen Mitwirkungspflichten.
@@ -454,16 +443,16 @@ Die Parteien sind berechtigt, an Instruktionsverhandlungen und amtlichen Augensc
 Art. 23
 Akteneinsicht
 1
-Die Parteien haben Anspruch auf Einsicht in die Verfahrensakten, soweit nicht
-überwiegende öffentliche oder private Interessen deren Geheimhaltung erfordern.
+Die Parteien haben Anspruch auf Einsicht in die Verfahrensakten, soweit
+nicht überwiegende öffentliche oder private Interessen deren Geheimhaltung
+erfordern.
 2
 
 Wird einer Partei die Einsichtnahme in ein Aktenstück verweigert, so darf auf
 dieses zum Nachteil der Partei nur abgestellt werden, wenn ihr die Behörde
 von seinem für die Sache wesentlichen Inhalt mündlich oder schriftlich Kenntnis und ihr ausserdem Gelegenheit gegeben hat, sich zu äussern und Gegenbeweismittel zu bezeichnen.
-3
-
 Auf Verwaltungsverfahren ist überdies das Datenschutzgesetz vom 19. Februar 1986 (KDSG1)) anwendbar. *
+3
 
 1)
 
@@ -534,14 +523,14 @@ Schadenersatz, Sicherstellung
 Wird der Partei, gegen welche sich die vorsorgliche Massnahme richtet,
 Schaden verursacht, so kann sie von der antragstellenden Gegenpartei Ersatz
 verlangen, wenn diese in der Hauptsache unterliegt.
-2
-
 Ist ein Schaden zu befürchten, so kann die gesuchstellende Partei vor Erlass
 der vorsorglichen Massnahme zu einer angemessenen Sicherheitsleistung
 angehalten werden; diese darf erst zurückgegeben werden, wenn feststeht,
 dass eine Schadenersatzklage nicht angehoben wird. Die Behörde ist befugt,
 zur Klageanhebung eine Frist anzusetzen; nach deren unbenütztem Ablauf
 wird die Sicherheitsleistung zurückgegeben.
+2
+
 3
 
 Die Schadenersatzklage wird vom Verwaltungsgericht beurteilt; sie muss innert Jahresfrist seit dem Wegfall der Massnahme eingereicht werden.
@@ -561,7 +550,7 @@ Schutze der Menschenrechte und Grundfreiheiten (EMRK) 2) oder eine Urteilsberatu
 
 2)
 
-Durch die Redaktionskommission am 8. August 2008 in Anwendung von Artikel 25 des Publikationsgesetzes berichtigt.
+Durch die Redaktionskommission am 8. August 2008 in Anwendung von Artikel 25 des Publika tionsgesetzes berichtigt.
 SR 0.101
 
 155.21
@@ -576,24 +565,25 @@ Parteieingaben sind in deutscher oder französischer Sprache bei der zuständige
 
 Sie müssen einen Antrag, die Angabe von Tatsachen und Beweismitteln, eine
 Begründung sowie eine Unterschrift enthalten; greifbare Beweismittel sind beizulegen.
-3
-
 Im Verwaltungsjustizverfahren sind Parteieingaben mindestens im Doppel
 einzureichen. Fehlt die zweite Ausfertigung, oder benötigt die Behörde mehr
 als zwei Ausfertigungen, so kann sie die Partei auffordern, diese nachzureichen.
+3
+
 Art. 33
-Rückweisung zur Verbesserung
+Rückweisung zur Verbesserung bzw. zur Übersetzung *
 1
-Die Behörde weist unklare, unvollständige, Sitte und Anstand verletzende
-oder nicht in einer der beiden Landessprachen bzw. nicht in der richtigen Amtssprache verfasste Eingaben zur Verbesserung bzw. Übersetzung zurück.
+Die Behörde weist unklare, weitschweifige, unvollständige, Sitte und Anstand
+verletzende oder nicht in einer der beiden Landessprachen bzw. nicht in der
+richtigen Amtssprache verfasste Eingaben zur Verbesserung bzw. Übersetzung zurück. *
 2
 
 Sie setzt dazu eine kurze Nachfrist mit dem Hinweis darauf, dass die Eingabe
 als zurückgezogen gilt, wenn sie nicht innert der Frist wieder eingereicht wird.
-3
-
 Bei fristgebundenen Eingaben müssen Antrag und Begründung innert der
 Frist eingereicht sein.
+3
+
 Art. 34
 Sprache der Instruktion
 1
@@ -603,9 +593,9 @@ instruieren in der für ihren Verwaltungskreis geltenden Amtssprache. *
 
 Die übrigen Behörden instruieren in der Sprache des von der Sache her
 betroffenen Verwaltungskreises. Ansonsten richtet sich die Sprache der Instruktion nach der in der Eingabe gewählten Amtssprache. *
+Im Einverständnis mit den Parteien können die für den ganzen Kanton zuständigen verwaltungsunabhängigen Justizbehörden in der andern Landessprache instruieren.
 3
 
-Im Einverständnis mit den Parteien können die für den ganzen Kanton zuständigen verwaltungsunabhängigen Justizbehörden in der andern Landessprache instruieren.
 Art. 35
 Übersetzung
 1
@@ -677,11 +667,10 @@ Aufhebung von Amtes wegen
 1
 Die Verwaltungsjustizbehörden sind befugt, ein bei ihnen hängiges Verwaltungs- und Verwaltungsjustizverfahren von Amtes wegen aufzuheben, wenn
 wesentliche Verfahrensgrundsätze derart verletzt sind, dass die richtige Beurteilung unmöglich oder wesentlich erschwert wird.
-2
-
 Sie sind ferner befugt, eine Verfügung oder einen Entscheid einer ihnen untergeordneten Behörde oder einer Vorinstanz von Amtes wegen aufzuheben,
-wenn diese zum Erlass der Verfügung oder des Entscheides offensichtlich nicht
-zuständig waren.
+wenn diese zum Erlass der Verfügung oder des Entscheides offensichtlich
+nicht zuständig waren.
+2
 
 2.10 Fristen
 Art. 41
@@ -693,9 +682,9 @@ eines Ereignisses ausgelöst werden, beginnen am folgenden Tag zu laufen. *
 
 Ist der letzte Tag der Frist ein Samstag, ein Sonntag oder ein vom Bundesrecht oder vom kantonalen Recht anerkannter Feiertag, so endet sie am
 nächstfolgenden Werktag. *
+Besondere Fristbestimmungen des Bundesrechts sowie der Abstimmungsund Wahlgesetzgebung bleiben vorbehalten.
 3
 
-Besondere Fristbestimmungen des Bundesrechts sowie der Abstimmungsund Wahlgesetzgebung bleiben vorbehalten.
 Art. 42
 Wahrung
 1
@@ -711,9 +700,9 @@ oder einer schweizerischen diplomatischen oder konsularischen Vertretung
 
 155.21
 
+Fristen sind auch gewahrt, wenn die Eingabe rechtzeitig bei einer unzuständigen bernischen oder eidgenössischen Verwaltungs- oder Gerichtsbehörde eingereicht worden ist.
 3
 
-Fristen sind auch gewahrt, wenn die Eingabe rechtzeitig bei einer unzuständigen bernischen oder eidgenössischen Verwaltungs- oder Gerichtsbehörde eingereicht worden ist.
 4
 
 Die Frist für die Zahlung eines Vorschusses oder für eine Sicherstellung ist
@@ -725,11 +714,11 @@ Erstreckung und Wiederherstellung
 1
 Behördlich angesetzte Fristen können erstreckt werden, wenn vor Ablauf der
 Frist darum nachgesucht wird; gesetzliche Fristen können nicht erstreckt werden.
-2
-
 Ist eine Partei oder ihre Vertreterin bzw. ihr Vertreter durch einen anderen
 Grund als die mangelhafte Eröffnung unverschuldeterweise abgehalten worden, fristgerecht zu handeln, so wird die Frist wiederhergestellt, sofern die Partei unter Angabe des Grundes innert 30 Tagen nach Wegfall des Hindernisses
 darum ersucht und die versäumte Rechtshandlung nachholt. *
+2
+
 3
 
 …*
@@ -738,27 +727,26 @@ darum ersucht und die versäumte Rechtshandlung nachholt. *
 Art. 44
 1
 Verfügungen und Entscheide werden grundsätzlich durch die Post zugestellt.
-2
-
 Ausser bei Massenverfügungen und vorbehältlich anders lautender Gesetzgebung werden Verfügungen und Entscheide entweder mit eingeschriebener
 Post oder mit gerichtlicher Urkunde eröffnet. Die Zustellung kann auch mit
 gewöhnlicher Post erfolgen, soweit kein Zustellungsnachweis erforderlich ist. *
+2
+
 3
 
 Eine Mitteilung, die nur gegen Unterschrift der Adressatin oder des Adressaten oder einer anderen berechtigten Person überbracht wird, gilt spätestens am
 siebenten Tag nach dem ersten erfolglosen Zustellungsversuch als erfolgt. *
-4
-
 Im Übrigen gelten für die Zustellung und die Vorladung die Vorschriften der
 Schweizerischen Zivilprozessordnung sinngemäss. *
+4
 
 155.21
 
 16
 
+Die Behörde kann Verfügungen und Entscheide ohne Begründung im Amtsblatt eröffnen1)
 5
 
-Die Behörde kann Verfügungen und Entscheide ohne Begründung im Amtsblatt eröffnen1)
 a
 
 gegenüber einer Partei, die unbekannten Aufenthalts ist oder sich im Ausland aufhält und in der Schweiz keine Zustelladresse bezeichnet hat,
@@ -805,7 +793,7 @@ Absätze 5 und 6 entsprechen den bisherigen Absätzen 4 und 5
 Art. 49
 1
 Die zuständige Behörde regelt öffentlich-rechtliche Rechtsverhältnisse von
-Amtes wegen oder auf Gesuch hin mit einer Verfügung, es sei denn, das Ge setz sehe ausdrücklich etwas anderes vor oder verweise zur Streiterledigung
+Amtes wegen oder auf Gesuch hin mit einer Verfügung, es sei denn, das Gesetz sehe ausdrücklich etwas anderes vor oder verweise zur Streiterledigung
 auf den Klageweg. *
 2
 
@@ -817,9 +805,9 @@ Zweck und Durchführung
 1
 Die Verwaltungsbehörde führt das Verfahren auf Erlass einer Verfügung von
 Amtes wegen oder auf Gesuch hin durch.
+Auf das Gesuch ist einzutreten, wenn ein schutzwürdiges Interesse nachgewiesen wird.
 2
 
-Auf das Gesuch ist einzutreten, wenn ein schutzwürdiges Interesse nachgewiesen wird.
 Art. 51 *
 
 …
@@ -845,8 +833,7 @@ das Datum und
 g
 die Unterschrift; bei Massenverfügungen kann darauf verzichtet werden.
 2
-Die Verwaltungsbehörden können eine Verfügung ohne Begründung eröffnen,
-wenn
+Die Verwaltungsbehörden können eine Verfügung ohne Begründung eröffnen, wenn
 a
 b
 c
@@ -892,40 +879,43 @@ neu verfügt wird.
 Art. 56
 Wiederaufnahme
 1
-Ein rechtskräftig erledigtes Verfahren ist auf Gesuch hin oder von Amtes wegen durch die Verwaltungsbehörde wiederaufzunehmen, wenn
+Ein rechtskräftig erledigtes Verfahren ist auf Gesuch hin oder von Amtes wegen durch die Verwaltungsbehörde wiederaufzunehmen, wenn *
 a
 
-ein Strafverfahren ergeben hat, dass durch ein Verbrechen oder Vergehen
-zum Nachteil der Partei auf die Verfügung eingewirkt wurde; ist das Strafverfahren nicht durchführbar, so kann der Beweis anderswie erbracht werden;
-b
-die Partei nachträglich erhebliche Tatsachen erfährt oder entscheidende
-Beweismittel auffindet, die sie im früheren Verfahren nicht anrufen konnte,
-unter Ausschluss derjenigen, die nach der fraglichen Verfügung entstanden sind;
+ein Strafverfahren ergeben hat, dass durch ein Verbrechen oder Vergehen zum Nachteil der Partei auf die Verfügung eingewirkt wurde; ist das
+Strafverfahren nicht durchführbar, so kann der Beweis anderswie erbracht
+werden;
+b * die Partei oder die Behörde nachträglich erhebliche Tatsachen erfährt
+oder entscheidende Beweismittel auffindet, die sie im früheren Verfahren
+nicht anrufen konnte, unter Ausschluss derjenigen, die nach der fraglichen
+Verfügung entstanden sind;
 c
 zwingende öffentliche Interessen es rechtfertigen.
-Zugunsten des Verfügungsadressaten kann die Behörde das Verfahren jederzeit wiederaufnehmen.
+1a
+Zugunsten des Verfügungsadressaten kann die Behörde das Verfahren jederzeit wiederaufnehmen. *
 
 19
 
 155.21
 
-2
-
 Vorbehalten bleibt eine andere gesetzliche Regelung der Wiederaufnahme
 des Verfahrens und der Änderung der Verfügung.
+2
+
 3
 
 Begehren um Wiederaufnahme des Verfahrens müssen innert 60 Tagen seit
 Entdeckung des Wiederaufnahmegrundes gestellt werden.
-4
-
 Nach Ablauf von zehn Jahren seit Eröffnung der Verfügung ist eine Abänderung der Verfügung nur aus den in Absatz 1 Buchstabe a genannten Gründen
 zulässig.
+4
+
 Art. 57
 Neue Verfügung
 1
-Tritt die Verwaltungsbehörde auf das Begehren um Wiederaufnahme des Verfahrens ein und erachtet sie es als begründet oder hat sie von Amtes wegen zu
-handeln, so hebt sie die Verfügung ganz oder teilweise auf und verfügt gegebenenfalls neu.
+Tritt die Verwaltungsbehörde auf das Begehren um Wiederaufnahme des
+Verfahrens ein und erachtet sie es als begründet oder hat sie von Amtes wegen zu handeln, so hebt sie die Verfügung ganz oder teilweise auf und verfügt
+gegebenenfalls neu.
 2
 
 Verfügungen über ein Wiederaufnahmebegehren und die neue Verfügung in
@@ -935,10 +925,10 @@ Schadenersatz
 1
 Wer gutgläubig Vorkehren getroffen hat und durch die Aufhebung oder Änderung der Verfügung Schaden erleidet, hat Anspruch auf Ersatz, wenn er oder
 sie den Grund zur neuen Verfügung nicht selber gesetzt hat.
-2
-
 Der Anspruch richtet sich gegen die Körperschaft, deren Verwaltungsbehörde
 neu verfügt hat.
+2
+
 Art. 59
 Berichtigung
 1
@@ -1034,8 +1024,7 @@ a
 von ihr untergeordneten Verwaltungseinheiten (Ämtern, Abteilungen,
 Dienststellen), sofern nicht die Gesetzgebung ein Rechtsmittel unmittelbar
 an eine andere Rechtsmittelinstanz vorsieht,
-b
-der Regierungsstatthalterinnen oder Regierungsstatthalter, soweit die Gesetzgebung es vorsieht,
+b * der Regierungsstatthalterinnen und Regierungsstatthalter, soweit die Gesetzgebung es vorsieht,
 c
 der Behörden im Sinne von Artikel 2 Absatz 1 Buchstabe b, soweit die Gesetzgebung es vorsieht,
 d * anderer kantonaler Behörden im Sinne von Artikel 2 Absatz 1 Buchstabe
@@ -1043,19 +1032,17 @@ c, soweit die Gesetzgebung nicht eine andere Rechtsmittelinstanz vorsieht.
 2
 Die Direktion entscheidet als letzte kantonale Instanz, wenn es die Gesetzgebung vorsieht.
 Art. 63 *
-Regierungsstatthalter
+Regierungsstatthalterinnen und Regierungsstatthalter *
 1
-Die Regierungsstatthalterin oder der Regierungsstatthalter beurteilt Beschwerden gegen
-a*
-
-Verfügungen von Behörden im Sinne von Artikel 2 Absatz 1 Buchstabe b
+Die Regierungsstatthalterin oder der Regierungsstatthalter beurteilt Beschwerden gegen *
+a * Verfügungen von Behörden im Sinne von Artikel 2 Absatz 1 Buchstabe b
 und kommunalen Behörden im Sinne von Artikel 2 Absatz 1 Buchstabe c,
 ausser das Gesetz sehe die Beschwerde an eine andere Instanz vor,
 b * Akte im Sinne von Artikel 60 Absatz 1 Buchstabe b, ausser das Gesetz
 sehe eine Beschwerde an eine andere Instanz vor.
 2
 Zuständig ist die Regierungsstatthalterin oder der Regierungsstatthalter am
-Sitz der handelnden Behörde. Über Beschwerden gegen Akte von Organen einer Regionalkonferenz entscheidet die Regierungsstatthalterin oder der Regierungsstatthalter desjenigen Verwaltungskreises, in dem das Einwohnerschwergewicht liegt.
+Sitz der handelnden Behörde. Über Beschwerden gegen Akte von Organen einer Regionalkonferenz entscheidet die Regierungsstatthalterin oder der Regierungsstatthalter desjenigen Verwaltungskreises, in dem das Einwohnerschwergewicht liegt. *
 
 155.21
 
@@ -1065,18 +1052,13 @@ Art. 64
 Regierungsrat
 1
 Der Regierungsrat beurteilt Beschwerden gegen Verfügungen oder Beschwerdeentscheide seiner Direktionen und der Regierungsstatthalterinnen
-und Regierungsstatthalter, und, wenn es die Gesetzgebung vorsieht, gegen
+und Regierungsstatthalter und, wenn es die Gesetzgebung vorsieht, gegen
 Verfügungen von Verwaltungseinheiten der Direktionen oder von Gemeinden,
-sofern nicht *
-a
-b*
-c*
-
-ein Rechtsmittel unmittelbar an eine verwaltungsunabhängige kantonale
-Justizbehörde offensteht,
-das eidgenössische Recht ein Rechtsmittel unmittelbar an den Bundesrat
-oder an eine eidgenössische Verwaltungsjustizbehörde vorsieht,
-die Direktion beziehungsweise die Regierungsstatthalterin oder der Regierungsstatthalter kantonal letztinstanzlich entscheidet.
+sofern *
+a * kein Rechtsmittel unmittelbar an das Verwaltungsgericht oder an eine
+andere verwaltungsunabhängige kantonale Justizbehörde offensteht,
+b * das eidgenössische Recht kein Rechtsmittel unmittelbar an den Bundesrat oder an eine eidgenössische Verwaltungsjustizbehörde vorsieht,
+c * die Direktion nicht kantonal letztinstanzlich entscheidet.
 
 4.3 Beschwerdeverfahren *
 Art. 65
@@ -1087,8 +1069,7 @@ Beschwerdebefugnis
 Zur Beschwerde ist befugt, wer
 a
 
-vor der Vorinstanz am Verfahren teilgenommen hat oder keine Möglichkeit
-zur Teilnahme erhalten hat,
+vor der Vorinstanz am Verfahren teilgenommen hat oder keine Möglichkeit zur Teilnahme erhalten hat,
 b
 durch die angefochtene Verfügung oder den angefochtenen Entscheid besonders berührt ist und
 c
@@ -1131,8 +1112,7 @@ b
 c
 
 unrichtige oder unvollständige Feststellung des Sachverhalts,
-andere Rechtsverletzungen einschliesslich Rechtsfehler bei der Ausübung
-des Ermessens,
+andere Rechtsverletzungen einschliesslich Rechtsfehler bei der Ausübung des Ermessens,
 Unangemessenheit, ausser
 1. in den Fällen nach Artikel 60 Absatz 1 Buchstabe b,
 2. die Gesetzgebung sehe etwas anderes vor.
@@ -1152,12 +1132,12 @@ In Wahlsachen ist die Beschwerde innert zehn Tagen nach der Wahl zu erheben. *
 
 In Abstimmungssachen ist die Beschwerde innert 30 Tagen nach der Abstimmung zu erheben. Für die Anfechtung von Vorbereitungshandlungen (Abs. 3)
 beträgt die Frist zehn Tage. *
-3
-
 Werden Handlungen im Zusammenhang mit der Vorbereitung einer Wahl
 oder einer Abstimmung gerügt und endet die zehntägige Beschwerdefrist nicht
-erst nach dem Wahl- oder Abstimmungstermin, so ist gegen die Vorbereitungshandlung Beschwerde zu führen. Die Beschwerdefrist beginnt am Tag nach der
-Eröffnung oder Veröffentlichung des angefochtenen Akts zu laufen.
+erst nach dem Wahl- oder Abstimmungstermin, so ist gegen die Vorbereitungshandlung Beschwerde zu führen. Die Beschwerdefrist beginnt am Tag nach
+der Eröffnung oder Veröffentlichung des angefochtenen Akts zu laufen.
+3
+
 Art. 68
 Aufschiebende Wirkung
 1
@@ -1172,27 +1152,25 @@ allfälligen Beschwerde keine aufschiebende Wirkung zukomme.
 
 24
 
-3
-
 Eine solche Anordnung ist als Zwischenverfügung selbstständig anfechtbar,
 wenn sie einen nicht wieder gutzumachenden Nachteil bewirken kann; diese
 Beschwerde hat keine aufschiebende Wirkung. *
+3
+
 4
 
 Während der Rechtshängigkeit eines Beschwerdeverfahrens kann die instruierende Behörde von Amtes wegen oder auf Antrag die aufschiebende Wirkung
 aus wichtigen Gründen entziehen oder wiederherstellen.
 5
 
-Als wichtige Gründe gelten insbesondere
-
 a
+b
 
+Als wichtige Gründe gelten insbesondere
 ein öffentliches Interesse, das den sofortigen Vollzug einer belastenden
 Verfügung erfordert, oder
 ein privates Interesse an der sofortigen Wirksamkeit einer begünstigenden Verfügung, sofern dadurch der Ausgang des Verfahrens nicht beeinflusst wird oder eine summarische Prüfung ergibt, dass die Beschwerde
 offensichtlich unbegründet ist.
-
-b
 
 Art. 69
 
@@ -1204,29 +1182,26 @@ Verfahren Beteiligten Doppel zu und führt den Schriftenwechsel durch. *
 2
 
 Die Vorinstanz hat der Beschwerdeinstanz innert gleicher Frist die Akten einzureichen.
-3
-
 Es kann ein weiterer Schriftenwechsel angeordnet oder eine Verhandlung
 durchgeführt werden.
+3
+
 Art. 70
 2. Regierungsrat als Beschwerdeinstanz
 1
 Ist der Regierungsrat Beschwerdeinstanz, so obliegt die Beschwerdeinstruktion
 a
-b*
-c*
-d*
+
+der sachlich zuständigen Direktion, wenn sie nicht selber verfügt hat oder
+nicht durch anderes Mitwirken befangen erscheint,
+b * der Bau- und Verkehrsdirektion bei kantonalen Überbauungsordnungen
+(Art.102 Abs. 3 des Baugesetzes vom 9. Juni 19851)),
+c * der Direktion für Inneres und Justiz in den übrigen Fällen und2)
+d * der Staatskanzlei, wenn die Direktion für Inneres und Justiz verfügt hat. 3)
 
 1)
 2)
 3)
-
-der sachlich zuständigen Direktion, wenn sie nicht selber verfügt hat oder
-nicht durch anderes Mitwirken befangen erscheint,
-der Bau- und Verkehrsdirektion bei kantonalen Überbauungsordnungen
-(Art.102 Abs. 3 des Baugesetzes vom 9. Juni 19851)),
-der Direktion für Inneres und Justiz in den übrigen Fällen und2)
-der Staatskanzlei, wenn die Direktion für Inneres und Justiz verfügt hat. 3)
 
 BSG 721.0
 Die Buchstaben c und d entsprechen den bisherigen Buchstaben b und c
@@ -1236,10 +1211,10 @@ Die Buchstaben c und d entsprechen den bisherigen Buchstaben b und c
 
 155.21
 
-2
-
 Die instruierende Behörde stellt dem Regierungsrat Antrag und übt bis zum
 Entscheid die dem Regierungsrat als Beschwerdeinstanz zustehenden Befugnisse aus.
+2
+
 3
 
 Zuständig für die Beurteilung von Beschwerden gegen anfechtbare Zwischenverfügungen der instruierenden Direktion oder der Staatskanzlei ist der Regierungsrat. *
@@ -1249,10 +1224,10 @@ Neue Verfügung
 Statt eine Beschwerdevernehmlassung einzureichen, kann die verfügende
 Behörde zugunsten der beschwerdeführenden Partei ganz oder teilweise neu
 verfügen oder die angefochtene Verfügung aufheben.
-2
-
 Die Beschwerdeinstanz setzt das Verfahren fort, soweit es durch die neue
 Verfügung nicht gegenstandslos geworden ist.
+2
+
 Art. 72
 Beschwerdeentscheid
 1
@@ -1261,9 +1236,9 @@ Kann auf die Beschwerde eingetreten werden, so entscheidet die Beschwerdeinstanz
 
 Der Beschwerdeentscheid enthält sinngemäss die in Artikel 52 genannten
 Elemente.
+Für kantonal letztinstanzliche Beschwerdeentscheide ist Artikel 84a sinngemäss anwendbar. *
 3
 
-Für kantonal letztinstanzliche Beschwerdeentscheide ist Artikel 84a sinngemäss anwendbar. *
 Art. 73
 Änderung der Verfügung durch die Beschwerdeinstanz
 1
@@ -1272,12 +1247,11 @@ Zuungunsten der beschwerdeführenden Partei darf die angefochtene Verfügung ode
 
 Die Beschwerdeinstanz gewährt dazu das rechtliche Gehör; einem Beschwerderückzug muss sie stattgeben, ausser die Gesetzgebung bestimme es
 anders.
-3
-
 Beabsichtigt die Beschwerdeinstanz, die angefochtene Verfügung oder den
 angefochtenen Beschwerdeentscheid zu ändern, so gewährt sie erstmalig
 betroffenen Dritten dazu vorgängig das rechtliche Gehör, wenn sich diese am
 bisherigen Beschwerdeverfahren nicht haben beteiligen können.
+3
 
 155.21
 
@@ -1296,9 +1270,7 @@ gegen Verfügungen und Entscheide, die sich auf öffentliches Recht stützen.
 
 Es beurteilt ferner kantonal letztinstanzlich Beschwerden betreffend *
 
-a*
-
-kantonale Wahl- und Abstimmungssachen nach den Vorschriften des
+a * kantonale Wahl- und Abstimmungssachen nach den Vorschriften des
 PRG,
 a1 * Wahl- und Abstimmungssachen der Landeskirchen,
 b
@@ -1355,7 +1327,8 @@ c1 * der Rekurskommission der evangelisch-reformierten Landeskirche, ausgenommen
 d–e *
 …
 2
-Gegen Verfügungen und Entscheide anderer Behörden ist die Verwaltungsgerichtsbeschwerde unzulässig, wenn diese Behörden nach dem Gesetz kantonal letztinstanzlich entscheiden.
+Gegen Verfügungen und Entscheide anderer Behörden ist die Verwaltungsgerichtsbeschwerde unzulässig, wenn diese Behörden nach dem Gesetz
+kantonal letztinstanzlich entscheiden.
 3
 
 Die Verwaltungsgerichtsbeschwerde ist ferner unzulässig gegen Verfügungen
@@ -1407,8 +1380,7 @@ Beschwerdebefugnis
 Zur Verwaltungsgerichtsbeschwerde ist befugt, wer
 a
 
-vor der Vorinstanz am Verfahren teilgenommen hat oder keine Möglichkeit
-zur Teilnahme erhalten hat,
+vor der Vorinstanz am Verfahren teilgenommen hat oder keine Möglichkeit zur Teilnahme erhalten hat,
 b
 durch die angefochtene Verfügung oder den angefochtenen Entscheid besonders berührt ist und
 c
@@ -1448,8 +1420,7 @@ a
 b
 
 unrichtige oder unvollständige Feststellung des Sachverhalts,
-andere Rechtsverletzungen einschliesslich Rechtsfehler bei der Ausübung
-des Ermessens und
+andere Rechtsverletzungen einschliesslich Rechtsfehler bei der Ausübung des Ermessens und
 
 29
 c
@@ -1477,8 +1448,8 @@ Entscheiden betreffend Vorbereitungshandlungen in kommunalen Abstimmungssachen.
 Art. 82
 Aufschiebende Wirkung
 1
-Die Verwaltungsgerichtsbeschwerde hat aufschiebende Wirkung; Artikel 68 ist
-sinngemäss anwendbar.
+Die Verwaltungsgerichtsbeschwerde hat aufschiebende Wirkung; Artikel 68
+ist sinngemäss anwendbar.
 Art. 83
 Instruktion
 1
@@ -1491,12 +1462,12 @@ Hebt das Verwaltungsgericht den angefochtenen Entscheid oder die angefochtene Ve
 
 Vorbehältlich besonderer gesetzlicher Vorschrift darf das Verwaltungsgericht
 in seinem Urteil nicht über die Parteibegehren hinausgehen.
-3
-
 Im Bereich des Sozialversicherungsrechts ist das Verwaltungsgericht nicht an
 die Begehren der Parteien gebunden. Es kann unter Wahrung des rechtlichen
 Gehörs die Verfügung zuungunsten der beschwerdeführenden Partei ändern
 oder dieser mehr zusprechen, als sie verlangt hat.
+3
+
 4
 
 Im übrigen enthält das Urteil sinngemäss die in Artikel 52 genannten Elemente.
@@ -1513,11 +1484,10 @@ eine vollständige Ausfertigung des Urteils verlangen.
 2
 
 Die Parteien sind auf die Möglichkeit der Urteilsbegründung und die Rechtsfolgen, insbesondere auf die Kostenfolgen aufmerksam zu machen.
-3
-
 Verlangt eine Partei eine Begründung, wird das Urteil schriftlich begründet
 und den Parteien in vollständiger Ausfertigung eröffnet. Die Rechtsmittelfrist
 wird mit dieser Eröffnung ausgelöst.
+3
 
 5.2 Vor anderen verwaltungsunabhängigen Justizbehörden
 Art. 85
@@ -1540,15 +1510,11 @@ Art. 87
 Verwaltungsgericht
 1
 Das Verwaltungsgericht beurteilt auf Klage hin als einzige Instanz
-a*
-b*
-
-c
-
-…
-Streitigkeiten aus öffentlich-rechtlichen Verträgen, an denen der Kanton,
+a* …
+b * Streitigkeiten aus öffentlich-rechtlichen Verträgen, an denen der Kanton,
 eine Landeskirche oder eine ihrer regionalen Einheiten beteiligt ist, soweit
 die zuständige Behörde die Streitigkeit nach dem Gesetz nicht durch Verfügung zu regeln hat,
+c
 Ansprüche aus dem Gebiet des Sozialversicherungsrechts, soweit es die
 Gesetzgebung vorsieht,
 
@@ -1559,31 +1525,23 @@ Gesetzgebung vorsieht,
 d
 
 vermögensrechtliche Ansprüche aus öffentlichem Recht, wenn es die Gesetzgebung vorsieht oder keine andere Verwaltungsjustizbehörde zuständig ist,
-…
-
-e*
-
+e* …
 Art. 88
 Regierungsstatthalterinnen und Regierungsstatthalter *
 1
 Die Regierungsstatthalterin oder der Regierungsstatthalter beurteilt auf Klage
 hin *
-a*
+a* …
 b
-c
-d*
-e
-
-…
 vermögensrechtliche Streitigkeiten aus öffentlichem Recht zwischen
 Gemeinden,
+c
 vermögensrechtliche Ansprüche Privater aus öffentlichem Recht gegen
 Gemeinden,
-unter Vorbehalt von Artikel 87 Buchstabe b Streitigkeiten aus öffentlichrechtlichen Verträgen, soweit die zuständige Behörde die Streitigkeit nach
-dem Gesetz nicht durch Verfügung zu regeln hat,
+d * unter Vorbehalt von Artikel 87 Absatz 1 Buchstabe b Streitigkeiten aus öffentlich-rechtlichen Verträgen, soweit die zuständige Behörde die Streitigkeit nach dem Gesetz nicht durch Verfügung zu regeln hat,
+e
 vermögensrechtliche Streitigkeiten zwischen Privaten aus öffentlichem
 Recht.
-
 Art. 89
 Andere verwaltungsunabhängige Justizbehörden
 1
@@ -1595,10 +1553,10 @@ Art. 90
 Subsidiarität, Widerklage
 1
 Die verwaltungsrechtliche Klage ist unzulässig, wenn der behauptete Anspruch auf dem Beschwerdeweg geltend gemacht werden kann.
-2
-
 Die Zulässigkeit der Widerklage richtet sich nach den Vorschriften der
 Schweizerischen Zivilprozessordnung. *
+2
+
 3
 
 Im Verfahren vor dem Verwaltungsgericht als Schiedsgericht in Sozialversicherungsstreitigkeiten ist die Widerklage nur zulässig, wenn sie auch als
@@ -1624,11 +1582,11 @@ Die Behörde würdigt die Vorbringen der Parteien in tatsächlicher und rechtlic
 
 Vorbehältlich besonderer gesetzlicher Vorschrift darf die Behörde nicht über
 die Parteibegehren hinausgehen.
-3
-
 Im Bereich des Sozialversicherungsrechts ist das Verwaltungsgericht nicht an
 die Begehren der Parteien gebunden. Es kann unter Wahrung des rechtlichen
 Gehörs zuungunsten der klagenden Partei entscheiden oder dieser mehr zusprechen, als sie verlangt hat.
+3
+
 4
 
 Im übrigen enthält das Urteil sinngemäss die in Artikel 52 genannten Elemente.
@@ -1672,8 +1630,9 @@ a
 
 b
 
-ein Strafverfahren ergeben hat, dass durch ein Verbrechen oder Vergehen
-zum Nachteil der Partei auf den Entscheid eingewirkt wurde; ist das Strafverfahren nicht durchführbar, so kann der Beweis auf andere Weise erbracht werden,
+ein Strafverfahren ergeben hat, dass durch ein Verbrechen oder Vergehen zum Nachteil der Partei auf den Entscheid eingewirkt wurde; ist das
+Strafverfahren nicht durchführbar, so kann der Beweis auf andere Weise
+erbracht werden,
 die Partei nachträglich erhebliche Tatsachen erfährt oder entscheidende
 Beweismittel auffindet, die sie im früheren Verfahren nicht anrufen konnte,
 unter Ausschluss derjenigen, die nach dem fraglichen Entscheid entstanden sind.
@@ -1689,9 +1648,9 @@ Art. 97
 Revisionsgesuch
 1
 Das Revisionsgesuch ist bei der Verwaltungsjustizbehörde einzureichen, deren Entscheid revidiert werden soll.
+Im Gesuch ist anzugeben, welche Änderung des früheren Entscheids und gegebenenfalls welche Rückleistung verlangt wird.
 2
 
-Im Gesuch ist anzugeben, welche Änderung des früheren Entscheids und gegebenenfalls welche Rückleistung verlangt wird.
 3
 
 Ferner sind im Revisionsgesuch unter sinngemässer Beachtung der Formvorschriften von Artikel 32 der Revisionsgrund und dessen rechtzeitige Geltendmachung darzulegen.
@@ -1699,11 +1658,10 @@ Art. 98
 Verfahren, aufschiebende Wirkung, vorsorgliche Massnahmen
 1
 Zur Behandlung des Revisionsgesuchs gelten sinngemäss die gleichen Verfahrensvorschriften wie für den angefochtenen Entscheid.
-2
-
 Die Verwaltungsjustizbehörde kann während des Revisionsverfahrens den
 Vollzug des angefochtenen Entscheids aufschieben und weitere vorsorgliche
 Anordnungen treffen; sie kann dafür eine Sicherheitsleistung verlangen.
+2
 
 155.21
 
@@ -1727,11 +1685,11 @@ untereinander oder mit den Entscheidgründen im Widerspruch oder enthält er
 Redaktions- oder Rechnungsfehler, so nimmt die Verwaltungsjustizbehörde
 von Amtes wegen oder auf schriftliches Gesuch hin die nötige Erläuterung oder
 Berichtigung vor.
-2
-
 Das Gesuch um Erläuterung oder Berichtigung ist binnen 30 Tagen seit der
 Eröffnung des Entscheids zu stellen; zu seiner Erledigung brauchen die andern
 Parteien nicht angehört zu werden.
+2
+
 3
 
 Das Gesuch um Erläuterung oder Berichtigung hemmt den Lauf der Rechtsmittelfrist nicht.
@@ -1747,11 +1705,10 @@ Im übrigen gilt Artikel 98 sinngemäss.
 Art. 101
 1
 Tatsachen, die ein Einschreiten gegen eine Behörde als erforderlich erscheinen lassen, können der Aufsichtsbehörde angezeigt werden.
-2
-
 Wer anzeigt, hat vorbehältlich anderer Vorschrift keine Parteirechte, kann
 aber verlangen, dass ihm Auskunft über die Erledigung der Anzeige gegeben
 werde.
+2
 
 8 Kosten
 8.1 Spezialgesetzlicher Vorbehalt
@@ -1774,11 +1731,11 @@ Untersuchungen, Gutachten und dergleichen können zusätzliche Gebühren erhoben
 
 Die Behörde setzt die Gebühr gestützt auf die gesetzliche Gebührenordnung
 nach pflichtgemässem Ermessen fest.
-3
-
 Kosten für behördlich angeordnete Beweismassnahmen trägt vorläufig das
 Gemeinwesen; die Behörde kann angemessenen Kostenvorschuss verlangen,
 wenn die Beweismassnahme von einer Partei beantragt worden ist.
+3
+
 4
 
 Die Verfahrenskosten werden mit Rechtskraft der Verfügung oder des Entscheides fällig. *
@@ -1787,41 +1744,47 @@ Parteikosten
 1
 Die Parteikosten umfassen den durch die berufsmässige Parteivertretung anfallenden Aufwand. Die Bemessung des Parteikostenersatzes richtet sich nach
 den Vorschriften der Anwaltsgesetzgebung. *
-2
-
 Bei aufwendigen Verfahren kann die Verwaltungsjustizbehörde Privaten, die
 ihren Prozess selber geführt haben, eine angemessene Parteientschädigung
 und Auslagenersatz zuerkennen.
+2
+
 3
 
-Verwaltungsbehörden im Sinne von Artikel 2 Absatz 1 Buchstabe a haben im
-Beschwerdeverfahren keinen Anspruch auf Parteikostenersatz.
+Behörden im Sinne von Artikel 2 Absatz 1 Buchstabe a und, unter Vorbehalt
+von Absatz 4, Behörden im Sinne von Artikel 2 Absatz 1 Buchstabe c haben im
+Beschwerdeverfahren keinen Anspruch auf Parteikostenersatz. *
+Behörden im Sinne von Artikel 2 Absatz 1 Buchstaben b und, soweit von diesen mit öffentlich-rechtlichen Aufgaben betraut, Behörden im Sinne von Artikel
+2 Absatz 1 Buchstabe c haben im Beschwerdeverfahren Anspruch auf Parteikostenersatz, wenn die tatsächlichen und rechtlichen Verhältnisse es rechtfertigen. *
 4
-
-Behörden im Sinne von Artikel 2 Absatz 1 Buchstaben b und c haben im Beschwerdeverfahren in der Regel keinen Anspruch auf Parteikostenersatz. *
 
 8.3 Kostenvorschuss, Kostensicherstellung, Kostenbefreiung
 Art. 105 *
 1
 Im Verwaltungsverfahren und im verwaltungsinternen Beschwerdeverfahren
-besteht grundsätzlich keine Pflicht, die Verfahrenskosten vorzuschiessen. Hat
-jedoch die gesuchstellende Partei keinen Wohnsitz in der Schweiz oder ist ihre
-Zahlungsunfähigkeit nachgewiesen, so kann die instruierende Behörde einen
-angemessenen Kostenvorschuss verlangen.
+besteht unter Vorbehalt von Absatz 1a keine Pflicht, die Verfahrenskosten vorzuschiessen. *
 
 155.21
 
 36
 
-2
+Hat die Partei keinen Sitz oder Wohnsitz in der Schweiz oder ist ihre Zahlungsunfähigkeit nachgewiesen, kann die instruierende Behörde einen angemessenen Kostenvorschuss verlangen, wenn *
+1a
 
+a
+
+das Verwaltungsverfahren auf Gesuch durchgeführt wird: in diesem Verfahren und im anschliessenden verwaltungsinternen Beschwerdeverfahren,
+b
+das Verwaltungsverfahren von Amtes wegen durchgeführt wird: im anschliessenden verwaltungsinternen Beschwerdeverfahren.
+2
 Im Beschwerdeverfahren vor verwaltungsunabhängigen Verwaltungsjustizbehörden sowie im Klageverfahren hat die beschwerdeführende bzw. klagende
 oder appellierende Partei einen angemessenen Kostenvorschuss zu leisten. In
 besonderen Fällen kann die instruierende Behörde von dieser Pflicht entbinden.
+Hat die gesuchstellende, klagende, appellierende oder beschwerdeführende
+Partei keinen Sitz oder Wohnsitz in der Schweiz oder ist ihre Zahlungsunfähigkeit nachgewiesen, so kann sie auf Gesuch der Gegenpartei zur Sicherstellung
+der Parteikosten verhalten werden. *
 3
 
-Hat die gesuchstellende, klagende, appellierende oder beschwerdeführende
-Partei keinen Wohnsitz in der Schweiz oder ist ihre Zahlungsunfähigkeit nachgewiesen, so kann sie auf Gesuch der Gegenpartei zur Sicherstellung der Parteikosten verhalten werden.
 4
 
 Bezahlt die Partei nicht fristgemäss den verlangten Betrag und lässt sie auch
@@ -1850,34 +1813,38 @@ Das Einspracheverfahren wird kostenlos durchgeführt.
 
 Es besteht kein Anspruch auf Parteikostenersatz.
 
+37
+
+155.21
+
 Art. 108
 2. im Beschwerdeverfahren
 1
 Die Verfahrenskosten werden der unterliegenden Partei auferlegt, es sei
-denn, das prozessuale Verhalten einer Partei gebiete eine andere Verlegung
-oder die besonderen Umstände rechtfertigten, keine Verfahrenskosten zu erheben.
+denn, das prozessuale Verhalten einer Partei gebietet eine andere Verlegung
+oder die besonderen Umstände rechtfertigen, keine Verfahrenskosten zu erheben. *
 2
 
 Behörden im Sinne von Artikel 2 Absatz 1 Buchstabe a werden keine Verfahrenskosten auferlegt. Anderen Vorinstanzen oder beschwerdeführenden und
 unterliegenden Behörden werden Verfahrenskosten nur auferlegt, wenn sie in
 ihren Vermögensinteressen betroffen sind.
-
-37
-
-155.21
+Kostenanteile, die nicht erhoben werden können, dürfen nicht den übrigen
+unterliegenden Parteien auferlegt werden. *
+2a
 
 3
 
 Die unterliegende Partei hat der Gegenpartei die Parteikosten zu ersetzen,
-sofern nicht deren prozessuales Verhalten oder die besonderen Umstände eine
-andere Teilung oder die Wettschlagung gebieten oder die Auflage der Parteikosten an das Gemeinwesen als gerechtfertigt erscheint.
+sofern nicht deren prozessuales Verhalten oder die besonderen Umstände
+eine andere Teilung oder die Wettschlagung gebieten oder die Auflage der
+Parteikosten an das Gemeinwesen als gerechtfertigt erscheint.
 Art. 108a * 3. im Beschwerdeverfahren in kommunalen Wahl– und Abstimmungssachen
 1
 Im Beschwerdeverfahren in kommunalen Wahl- und Abstimmungssachen
 werden vorbehältlich mutwilliger oder leichtfertiger Prozessführung keine Verfahrenskosten erhoben.
+Die Kosten für besondere Untersuchungen im Rahmen des Beschwerdeverfahrens können ganz oder teilweise der Gemeinde auferlegt werden, deren Organe die Unregelmässigkeit zu vertreten haben.
 2
 
-Die Kosten für besondere Untersuchungen im Rahmen des Beschwerdeverfahrens können ganz oder teilweise der Gemeinde auferlegt werden, deren Organe die Unregelmässigkeit zu vertreten haben.
 3
 
 Der Anspruch auf Parteikostenersatz richtet sich nach diesem Gesetz.
@@ -1887,28 +1854,29 @@ Art. 109
 1
 Verfahrens- und Parteikosten sind nach Massgabe des Unterliegens auf die
 Parteien zu verlegen.
-2
-
 Hat die obsiegende Partei zuviel gefordert oder den Prozessaufwand durch
 unnötige Weitläufigkeiten vermehrt, so kann je nach den Umständen auf eine
 verhältnismässige Teilung der Verfahrens- und Parteikosten erkannt werden.
+2
+
 Art. 110
 5. bei Rückzug, Abstand oder Gegenstandslosigkeit *
 1
 Wer ein Gesuch, eine Klage oder ein Rechtsmittel zurückzieht, den Abstand
 erklärt oder auf andere Weise dafür sorgt, dass das Verfahren gegenstandslos
 wird, gilt als unterliegende Partei.
-2
-
-Wird ein Verfahren ohne Zutun einer Partei gegenstandslos, so sind die Verfahrens- und Parteikosten nach den abgeschätzten Prozessaussichten zu verlegen. Die Verfahrens- und Parteikosten können aus Billigkeitsgründen dem
-Gemeinwesen auferlegt werden.
-3
-
-Mit Zustimmung der instruierenden Behörde können die Parteien Abweichendes vereinbaren.
 
 155.21
 
 38
+
+Wird ein Verfahren ohne Zutun einer Partei gegenstandslos, so sind die Verfahrens- und Parteikosten nach den abgeschätzten Prozessaussichten zu verlegen. Die Verfahrens- und Parteikosten können aus Billigkeitsgründen dem
+Gemeinwesen auferlegt werden.
+2
+
+3
+
+Mit Zustimmung der instruierenden Behörde können die Parteien Abweichendes vereinbaren.
 
 8.5 Unentgeltliche Rechtspflege *
 Art. 111
@@ -1921,18 +1889,17 @@ b
 nicht über die erforderlichen Mittel verfügt und
 ihr Rechtsbegehren nicht aussichtslos erscheint.
 2
-Unter den gleichen Voraussetzungen kann überdies einer Partei eine Anwältin
-oder ein Anwalt beigeordnet werden, wenn die tatsächlichen und rechtlichen
+Unter den gleichen Voraussetzungen kann überdies einer Partei eine Anwältin oder ein Anwalt beigeordnet werden, wenn die tatsächlichen und rechtlichen
 Verhältnisse es rechtfertigen.
 3
 
 Die unentgeltliche Rechtspflege kann ganz oder teilweise rückwirkend auf
 den Beginn des Verfahrens vor der jeweils mit der Sache befassten Behörde
 bewilligt werden. Sie befreit nicht von der Bezahlung der Parteikosten oder einer Parteientschädigung an die Gegenpartei. *
-4
-
 Die instruierende Behörde entzieht die unentgeltliche Rechtspflege, wenn der
 Anspruch darauf nicht mehr besteht oder nie bestanden hat. *
+4
+
 Art. 112
 Verfahren und Rechtsmittel
 1
@@ -1943,15 +1910,10 @@ kein Parteikostenersatz zu. *
 
 Gesuch und Verfahren richten sich im Übrigen nach den Vorschriften der
 Schweizerischen Zivilprozessordnung. *
-3
-
 Wird das Recht zur unentgeltliche Rechtspflege verweigert oder entzogen, so
 unterliegt dieser Entscheid dem gleichen Rechtsmittel wie die Sache selber.
 Absatz 1 ist sinngemäss anwendbar.1) *
-4
-
-Die Anwältin oder der Anwalt sowie die vertretene Partei können den Entscheid über die Höhe der Entschädigung mit dem gleichen Rechtsmittel wie die
-Sache selber anfechten. *
+3
 
 1)
 
@@ -1960,6 +1922,10 @@ Absatz 3 entspricht dem bisherigen Absatz 2
 39
 
 155.21
+
+Die Anwältin oder der Anwalt sowie die vertretene Partei können den Entscheid über die Höhe der Entschädigung mit dem gleichen Rechtsmittel wie die
+Sache selber anfechten. *
+4
 
 Art. 113 * Kostenbezug und Nachzahlung
 1
@@ -1978,9 +1944,9 @@ Verfügungen, Beschwerdeentscheide und Urteile sind vollstreckbar, wenn sie
 keinem ordentlichen Rechtsmittel mehr unterliegen oder wenn einem solchen
 die aufschiebende Wirkung entzogen worden ist oder von Gesetzes wegen
 fehlt.
+Auf Geldzahlung oder Sicherheitsleistung lautende, rechtskräftige Verfügungen und Beschwerdeentscheide von Behörden im Sinne von Artikel 2 sind vollstreckbaren gerichtlichen Urteilen im Sinne des Bundesgesetzes über Schuldbetreibung und Konkurs1) gleichgestellt.
 2
 
-Auf Geldzahlung oder Sicherheitsleistung lautende, rechtskräftige Verfügungen und Beschwerdeentscheide von Behörden im Sinne von Artikel 2 sind vollstreckbaren gerichtlichen Urteilen im Sinne des Bundesgesetzes über Schuldbetreibung und Konkurs1) gleichgestellt.
 3
 
 Ein vor einer Verwaltungsjustizbehörde abgeschlossener oder von ihr genehmigter Vergleich sowie ein von ihr genehmigter Rückzug oder Abstand sind
@@ -1988,30 +1954,31 @@ vollstreckbar wie ein rechtskräftiges Urteil.
 Art. 115
 Zuständigkeit
 1
-Die Regierungsstatthalterin oder der Regierungsstatthalter ist für die Vollstreckung zuständig, soweit diese nicht durch die verfügende Behörde durchgeführt wird oder die Gesetzgebung nicht etwas anderes vorsieht.
-Art. 116
-Vorgehen
-1
-Die Behörde setzt den Pflichtigen eine angemessene Frist zur Erfüllung und
-droht ihnen für den Versäumnisfall die Zwangsvollstreckung an, wenn dies
-nicht bereits geschehen ist. Mit dieser Androhung ist der Hinweis auf die Bestrafung nach Artikel 292 des Schweizerischen Strafgesetzbuches 2)im Falle des
-Ungehorsams zu verbinden.
+Die Regierungsstatthalterin oder der Regierungsstatthalter ist für die Vollstreckung zuständig, soweit diese nicht durch die verfügende Behörde durchgeführt wird oder die Gesetzgebung nicht etwas anderes vorsieht. *
 
 1)
-2)
 
 SR 281.1
-SR 311.0
 
 155.21
 
 40
 
+Art. 116
+Vorgehen
+1
+Die Behörde setzt den Pflichtigen eine angemessene Frist zur Erfüllung und
+droht ihnen für den Versäumnisfall die Zwangsvollstreckung an, wenn dies
+nicht bereits geschehen ist. Mit dieser Androhung ist der Hinweis auf die Bestrafung nach Artikel 292 des Schweizerischen Strafgesetzbuches 1)im Falle
+des Ungehorsams zu verbinden.
 2
 
 Zusammen mit der Androhung der Zwangsvollstreckung oder spätestens
 nach unbenütztem Ablauf der zur Erfüllung gesetzten Frist verfügt die Behörde,
 wann und wie die Zwangsvollstreckung durchgeführt wird (Vollstreckungsverfügung).
+Falls die Mitteilung des Zeitpunkts der Zwangsvollstreckung die Vollstreckung erschweren könnte, kann darauf verzichtet werden. *
+2a
+
 3
 
 Die Vollstreckungsverfügung unterliegt dem gleichen Rechtsmittel wie die
@@ -2022,12 +1989,12 @@ Zwangsvollstreckung
 1. gegenüber Privaten
 1
 Verfügungen, Beschwerdeentscheide und Urteile auf Geldzahlung oder Sicherheitsleistung werden nach den Vorschriften des Bundesgesetzes über
-Schuldbetreibung und Konkurs1) vollstreckt.
-2
-
+Schuldbetreibung und Konkurs2) vollstreckt.
 Verpflichtet die Verfügung, der Beschwerdeentscheid oder das Urteil zu einem Tun, Dulden oder Unterlassen, so erfolgt die Zwangsvollstreckung durch
 kostenpflichtige Ersatzvornahme oder amtlichen Zwang, notfalls mit Hilfe der
 Polizei.
+2
+
 3
 
 …*
@@ -2036,17 +2003,14 @@ Art. 118
 2. gegenüber Körperschaften des öffentlichen Rechts
 1
 Verfügungen, Beschwerdeentscheide oder Urteile, die eine Körperschaft des
-öffentlichen Rechts zur Geldzahlung oder Sicherheitsleistung verpflichten, werden bei Verzug nach den Vorschriften des Bundesgesetzes über Schuldbetreibung und Konkurs2) sowie des Bundesgesetzes über die Schuldbetreibung gegen Gemeinden und andere Körperschaften des kantonalen öffentlichen
-Rechts3)vollstreckt.
-2
-
-In den übrigen Fällen setzt die Aufsichtsbehörde eine angemessene Frist zur
-Erfüllung und trifft bei Säumnis aufsichtsrechtliche Massnahmen.
-
+öffentlichen Rechts zur Geldzahlung oder Sicherheitsleistung verpflichten, werden bei Verzug nach den Vorschriften des Bundesgesetzes über Schuldbetreibung und Konkurs3) sowie des Bundesgesetzes über die Schuldbetreibung gegen Gemeinden und andere Körperschaften des kantonalen öffentlichen
+Rechts4)vollstreckt.
 1)
 2)
 3)
+4)
 
+SR 311.0
 SR 281.1
 SR 281.1
 SR 282.11
@@ -2054,6 +2018,10 @@ SR 282.11
 41
 
 155.21
+
+In den übrigen Fällen setzt die Aufsichtsbehörde eine angemessene Frist zur
+Erfüllung und trifft bei Säumnis aufsichtsrechtliche Massnahmen.
+2
 
 10 Wahl und Organisation des Verwaltungsgerichts
 10.1 … *
@@ -2105,9 +2073,10 @@ Gesetzes
 Art. 134
 1
 Hängige Verwaltungsverfahren werden von der nach bisherigem Recht zuständigen Behörde erledigt.
+In diesen Fällen werden Verwaltungsbeschwerden ebenfalls von der nach
+bisherigem Recht zuständigen Justizbehörde beurteilt.
 2
 
-In diesen Fällen werden Verwaltungsbeschwerden ebenfalls von der nach bisherigem Recht zuständigen Justizbehörde beurteilt.
 3
 
 Die Zulässigkeit eines an eine verwaltungsunabhängige Justizbehörde gerichteten Rechtsmittels beurteilt sich in jedem Fall nach neuem Recht.
@@ -2116,10 +2085,9 @@ Die Zulässigkeit eines an eine verwaltungsunabhängige Justizbehörde gerichtet
 Art. 135
 1
 Unterliegt die Streitsache der Verwaltungsgerichtsbeschwerde und ist die Direktion nach altem Recht verfügende Behörde, so geht die Befugnis, Verfügungen zu erlassen, an die der Direktion unmittelbar unterstellte Verwaltungseinheit über, es sei denn, die Direktion habe nach der Gesetzgebung als Aufsichtsbehörde zu verfügen.
-2
-
 Vorbehalten bleiben die auf der Finanzkompetenzordnung beruhenden Verfügungsbefugnisse, abweichende neue Bestimmungen über die Organisation
 einzelner Direktionen des Regierungsrates und die Verfügungsbefugnis im Bereich des öffentlichen Dienstrechts.
+2
 
 11.4 Änderung von Begriffen des bisherigen Rechts
 Art. 136
@@ -2128,9 +2096,8 @@ Der Begriff «Weiterziehung» wird für das Beschwerdeverfahren durch «Beschwer
 2
 
 Ausser im Steuerrecht wird der Begriff «Rekurs» durch «Beschwerde» ersetzt.
-3
-
 Die Begriffe «Versicherungsgericht» und «Verwaltungs- und Versicherungsgericht» werden durch «Verwaltungsgericht» ersetzt.
+3
 
 43
 
@@ -2210,9 +2177,9 @@ dieses Gesetz bestimme etwas anderes oder
 die Gesetzgebung sehe für den Entscheid über Ansprüche in erster Instanz eine besondere verwaltungsunabhängige Justizbehörde vor.
 2
 Vorschriften des bisherigen Rechts, wonach der Regierungsrat über Beschwerden endgültig entscheidet, werden aufgehoben, soweit sie in Widerspruch zu diesem Gesetz stehen.
+Vorschriften des bisherigen Rechts, wonach gegen Verfügungen der Gemeindeorgane nach den Bestimmungen des Gemeindegesetzes Beschwerde geführt werden kann, werden aufgehoben.
 3
 
-Vorschriften des bisherigen Rechts, wonach gegen Verfügungen der Gemeindeorgane nach den Bestimmungen des Gemeindegesetzes Beschwerde geführt werden kann, werden aufgehoben.
 4
 
 Vorschriften des bisherigen Rechts, wonach bei der verfügenden Behörde
@@ -2270,10 +2237,9 @@ Art. 141
 Der Grosse Rat bringt bis spätestens 1994 durch Dekret die Verfahrens- und
 Zuständigkeitsvorschriften in Gesetzen und Dekreten mit diesem Gesetz in
 Übereinstimmung.
-2
-
 Entsprechend bereinigt der Regierungsrat auf den gleichen Zeitpunkt hin die
 Verordnungen.
+2
 
 11.8 Inkrafttreten
 Art. 142
@@ -2288,10 +2254,10 @@ Art. T1-1 *
 1
 Bei Inkrafttreten dieser Änderung hängige Verwaltungs- und Verwaltungsbeschwerdeverfahren werden von der nach bisherigem Recht zuständigen Behörde zu Ende geführt. Das oder die weiteren Rechtsmittel und die Zulässigkeit eines an eine verwaltungsunabhängige Justizbehörde gerichteten Rechtsmittels
 beurteilen sich nach dem neuen Recht.
-2
-
 Für nach bisherigem Recht kantonal letztinstanzliche Verfügungen und Entscheide von Verwaltungsbehörden und verwaltungsinternen Justizbehörden,
 die vor dem 1. Januar 2009 ergangen sind, steht das nach neuem Recht zulässige Rechtsmittel an eine verwaltungsunabhängige Justizbehörde nicht offen.
+2
+
 Art. T1-2 * Bereinigung von Gesetzen und Dekreten
 1
 Der Grosse Rat kann dieser Änderung widersprechende, aber formell noch
@@ -2301,11 +2267,15 @@ nicht geänderte Bestimmungen in Gesetzen durch Dekret anpassen.
 
 46
 
+Der Regierungsrat wird ermächtigt, Änderungen von Gesetzen und Dekreten,
+welche die Terminologie dieser Gesetzesänderung betreffen, durch Verordnung vorzunehmen.
 2
 
-Der Regierungsrat wird ermächtigt, Änderungen von Gesetzen und Dekreten,
-welche die Terminologie dieser Gesetzesänderung betreffen, durch Verordnung
-vorzunehmen.
+T2 Übergangsbestimmung der Änderung vom 13.09.2022 *
+Art. T2-1 * Übergangsbestimmung der Änderung zu Artikel 104 Absatz 3 und
+4
+1
+Beim Inkrafttreten dieser Änderung hängige Verfahren werden nach bisherigem Recht zu Ende geführt.
 
 Bern, 23. Mai 1989
 
@@ -3056,6 +3026,11 @@ Beschluss
 02.09.2020
 02.09.2020
 02.09.2020
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
 
 50
 Inkrafttreten
@@ -3099,6 +3074,11 @@ Inkrafttreten
 01.11.2020
 01.11.2020
 01.11.2020
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
 
 Element
 Art. 67a Abs. 2
@@ -3141,6 +3121,11 @@ Art. 9 Abs. 5
 Art. 70 Abs. 1, b
 Art. 70 Abs. 1, c
 Art. 70 Abs. 1, d
+Art. 9 Abs. 2
+Art. 33
+Art. 33 Abs. 1
+Art. 34 Abs. 1
+Art. 56 Abs. 1
 
 Änderung
 geändert
@@ -3180,6 +3165,11 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
 geändert
 geändert
 geändert
@@ -3225,10 +3215,152 @@ BAG-Fundstelle
 20-091
 20-091
 20-091
+23-019
+23-019
+23-019
+23-019
+23-019
 
 51
+Beschluss
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
 
 155.21
+Inkrafttreten
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+
+Element
+Art. 56 Abs. 1, b
+Art. 56 Abs. 1a
+Art. 62 Abs. 1, b
+Art. 63
+Art. 63 Abs. 1
+Art. 63 Abs. 2
+Art. 64 Abs. 1
+Art. 64 Abs. 1, a
+Art. 64 Abs. 1, b
+Art. 64 Abs. 1, c
+Art. 88
+Art. 88 Abs. 1
+Art. 88 Abs. 1, d
+Art. 104 Abs. 1
+Art. 104 Abs. 3
+Art. 104 Abs. 4
+Art. 105 Abs. 1
+Art. 105 Abs. 1a
+Art. 105 Abs. 3
+Art. 108 Abs. 1
+Art. 108 Abs. 2a
+Art. 115 Abs. 1
+Art. 116 Abs. 2a
+Titel T2
+Art. T2-1
+
+Änderung
+geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+23-019
+23-019
+23-019
+23-019
+23-019
+23-019
+23-019
+23-019
+23-019
+23-019
+23-019
+23-019
+23-019
+23-019
+23-019
+23-019
+23-019
+23-019
+23-019
+23-019
+23-019
+23-019
+23-019
+23-019
+23-019
+
+155.21
+
+52
 
 Änderungstabelle - nach Artikel
 Element
@@ -3247,6 +3379,7 @@ Art. 6 Abs. 2
 Art. 7
 Art. 8
 Art. 9 Abs. 1, c
+Art. 9 Abs. 2
 Art. 9 Abs. 2
 Art. 9 Abs. 2
 Art. 9 Abs. 4
@@ -3271,9 +3404,8 @@ Art. 28 Abs. 1
 Art. 29
 Art. 31 Abs. 1
 Art. 32 Abs. 1
-Art. 34 Abs. 1
-Art. 34 Abs. 2
-Titel 2.8
+Art. 33
+Art. 33 Abs. 1
 
 Beschluss
 23.05.1989
@@ -3293,6 +3425,7 @@ Beschluss
 08.09.2005
 10.04.2008
 02.09.2020
+13.09.2022
 14.03.1995
 11.06.2009
 02.09.2020
@@ -3315,9 +3448,8 @@ Beschluss
 10.04.2008
 10.04.2008
 28.03.2006
-28.03.2006
-28.03.2006
-10.04.2008
+13.09.2022
+13.09.2022
 
 Inkrafttreten
 01.01.1990
@@ -3337,6 +3469,7 @@ Inkrafttreten
 01.01.2007
 01.01.2009
 01.11.2020
+01.04.2023
 01.01.1997
 01.01.2011
 01.11.2020
@@ -3359,9 +3492,8 @@ Inkrafttreten
 01.01.2009
 01.01.2009
 01.01.2007
-01.01.2010
-01.01.2010
-01.01.2009
+01.04.2023
+01.04.2023
 
 Änderung
 Erstfassung
@@ -3381,20 +3513,9 @@ geändert
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
 geändert
 eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
+eingefügt
 geändert
 eingefügt
 geändert
@@ -3405,6 +3526,17 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
 geändert
 
 BAG-Fundstelle
@@ -3425,6 +3557,7 @@ BAG-Fundstelle
 06-39
 08-109
 20-091
+23-019
 95-64
 09-147
 20-091
@@ -3447,12 +3580,15 @@ BAG-Fundstelle
 08-109
 08-109
 08-134
-08-134
-08-134
-08-109
+23-019
+23-019
 
-155.21
+53
 Element
+Art. 34 Abs. 1
+Art. 34 Abs. 1
+Art. 34 Abs. 2
+Titel 2.8
 Art. 36
 Art. 37
 Art. 37 Abs. 1, c
@@ -3470,19 +3606,222 @@ Art. 47
 Art. 49 Abs. 1
 Art. 51
 Art. 53 Abs. 2
+Art. 56 Abs. 1
+Art. 56 Abs. 1, b
+Art. 56 Abs. 1a
 Titel 4.1
 Art. 60
 Art. 60 Abs. 3
 Art. 61
 Art. 62 Abs. 1
+Art. 62 Abs. 1, b
 Art. 62 Abs. 1, d
 Art. 63
+Art. 63
+Art. 63 Abs. 1
 Art. 63 Abs. 1, a
 Art. 63 Abs. 1, b
+Art. 63 Abs. 2
 Art. 64 Abs. 1
+Art. 64 Abs. 1
+Art. 64 Abs. 1, a
+Art. 64 Abs. 1, b
 Art. 64 Abs. 1, b
 Art. 64 Abs. 1, c
+Art. 64 Abs. 1, c
 Titel 4.3
+
+155.21
+Beschluss
+28.03.2006
+13.09.2022
+28.03.2006
+10.04.2008
+10.04.2008
+10.04.2008
+20.11.2012
+20.11.2012
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+11.06.2009
+10.04.2008
+11.06.2009
+10.04.2008
+20.11.2012
+10.04.2008
+10.04.2008
+13.09.2022
+13.09.2022
+13.09.2022
+10.04.2008
+10.04.2008
+05.06.2012
+10.04.2008
+10.04.2008
+13.09.2022
+24.03.2010
+10.04.2008
+13.09.2022
+13.09.2022
+24.03.2010
+05.06.2012
+13.09.2022
+10.04.2008
+13.09.2022
+13.09.2022
+10.04.2008
+13.09.2022
+10.04.2008
+13.09.2022
+10.04.2008
+
+Inkrafttreten
+01.01.2010
+01.04.2023
+01.01.2010
+01.01.2009
+01.01.2009
+01.01.2009
+01.06.2013
+01.06.2013
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2011
+01.01.2009
+01.01.2011
+01.01.2009
+01.06.2013
+01.01.2009
+01.01.2009
+01.04.2023
+01.04.2023
+01.04.2023
+01.01.2009
+01.01.2009
+01.01.2014
+01.01.2009
+01.01.2009
+01.04.2023
+01.11.2010
+01.01.2009
+01.04.2023
+01.04.2023
+01.11.2010
+01.01.2014
+01.04.2023
+01.01.2009
+01.04.2023
+01.04.2023
+01.01.2009
+01.04.2023
+01.01.2009
+01.04.2023
+01.01.2009
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+08-134
+23-019
+08-134
+08-109
+08-109
+08-109
+13-23
+13-23
+08-109
+08-109
+08-109
+08-109
+08-109
+08-109
+09-147
+08-109
+09-147
+08-109
+13-23
+08-109
+08-109
+23-019
+23-019
+23-019
+08-109
+08-109
+13-68
+08-109
+08-109
+23-019
+10-75
+08-109
+23-019
+23-019
+10-75
+13-68
+23-019
+08-109
+23-019
+23-019
+08-109
+23-019
+08-109
+23-019
+08-109
+
+155.21
+Element
 Art. 65
 Art. 65a
 Art. 65b
@@ -3498,198 +3837,6 @@ Art. 68 Abs. 3
 Art. 69 Abs. 1
 Art. 70 Abs. 1, b
 Art. 70 Abs. 1, b
-
-52
-Beschluss
-10.04.2008
-10.04.2008
-20.11.2012
-20.11.2012
-10.04.2008
-10.04.2008
-10.04.2008
-10.04.2008
-10.04.2008
-10.04.2008
-11.06.2009
-10.04.2008
-11.06.2009
-10.04.2008
-20.11.2012
-10.04.2008
-10.04.2008
-10.04.2008
-10.04.2008
-05.06.2012
-10.04.2008
-10.04.2008
-24.03.2010
-10.04.2008
-24.03.2010
-05.06.2012
-10.04.2008
-10.04.2008
-10.04.2008
-10.04.2008
-10.04.2008
-10.04.2008
-10.04.2008
-10.04.2008
-10.04.2008
-10.04.2008
-10.04.2008
-24.03.2010
-24.03.2010
-24.03.2010
-10.04.2008
-10.04.2008
-10.04.2008
-25.11.2004
-02.09.2020
-
-Inkrafttreten
-01.01.2009
-01.01.2009
-01.06.2013
-01.06.2013
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2011
-01.01.2009
-01.01.2011
-01.01.2009
-01.06.2013
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2014
-01.01.2009
-01.01.2009
-01.11.2010
-01.01.2009
-01.11.2010
-01.01.2014
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.11.2010
-01.11.2010
-01.11.2010
-01.01.2009
-01.01.2009
-01.01.2009
-01.08.2005
-01.11.2020
-
-Änderung
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-BAG-Fundstelle
-08-109
-08-109
-13-23
-13-23
-08-109
-08-109
-08-109
-08-109
-08-109
-08-109
-09-147
-08-109
-09-147
-08-109
-13-23
-08-109
-08-109
-08-109
-08-109
-13-68
-08-109
-08-109
-10-75
-08-109
-10-75
-13-68
-08-109
-08-109
-08-109
-08-109
-08-109
-08-109
-08-109
-08-109
-08-109
-08-109
-08-109
-10-75
-10-75
-10-75
-08-109
-08-109
-08-109
-05-49
-20-091
-
-53
-Element
 Art. 70 Abs. 1, c
 Art. 70 Abs. 1, d
 Art. 70 Abs. 3
@@ -3718,26 +3865,26 @@ Art. 87 Abs. 1, b
 Art. 87 Abs. 1, b
 Art. 87 Abs. 1, e
 Art. 88
+Art. 88
 Art. 88 Abs. 1
-Art. 88 Abs. 1, a
-Art. 88 Abs. 1, d
-Art. 90 Abs. 2
-Art. 90 Abs. 3
-Art. 94 Abs. 2
-Art. 94 Abs. 3
-Art. 103 Abs. 1
-Art. 103 Abs. 4
-Art. 104 Abs. 1
-Art. 104 Abs. 4
-Art. 105
-Art. 105 Abs. 5
-Art. 108a
-Art. 109
-Art. 110
-Titel 8.5
 
-155.21
+54
 Beschluss
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+10.04.2008
+24.03.2010
+24.03.2010
+24.03.2010
+10.04.2008
+10.04.2008
+10.04.2008
+25.11.2004
+02.09.2020
 02.09.2020
 02.09.2020
 10.11.1993
@@ -3759,6 +3906,21 @@ Beschluss
 10.04.2008
 
 Inkrafttreten
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.11.2010
+01.11.2010
+01.11.2010
+01.01.2009
+01.01.2009
+01.01.2009
+01.08.2005
+01.11.2020
 01.11.2020
 01.11.2020
 01.01.1994
@@ -3780,6 +3942,21 @@ Inkrafttreten
 01.01.2009
 
 Änderung
+Titel geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -3801,6 +3978,21 @@ eingefügt
 aufgehoben
 
 BAG-Fundstelle
+08-109
+08-109
+08-109
+08-109
+08-109
+08-109
+08-109
+10-75
+10-75
+10-75
+08-109
+08-109
+08-109
+05-49
+20-091
 20-091
 20-091
 1993 d 696 | f 714
@@ -3829,23 +4021,8 @@ BAG-Fundstelle
 21.03.2018
 16.09.2004
 10.04.2008
+13.09.2022
 10.04.2008
-10.04.2008
-16.09.2004
-11.06.2009
-06.06.2000
-10.04.2008
-10.04.2008
-24.03.1994
-24.03.1994
-28.03.2006
-10.04.2008
-24.03.1994
-06.06.2000
-05.06.2012
-05.06.2012
-05.06.2012
-22.11.2012
 
 01.01.2009
 01.01.2009
@@ -3855,23 +4032,8 @@ BAG-Fundstelle
 01.01.2020
 01.07.2005
 01.01.2009
+01.04.2023
 01.01.2009
-01.01.2009
-01.07.2005
-01.01.2011
-01.01.2001
-01.01.2009
-01.01.2009
-01.01.1995
-01.01.1995
-01.01.2007
-01.01.2009
-01.01.1995
-01.01.2001
-01.01.2014
-01.01.2014
-01.01.2014
-01.06.2013
 
 geändert
 eingefügt
@@ -3880,21 +4042,6 @@ aufgehoben
 geändert
 geändert
 aufgehoben
-Titel geändert
-geändert
-aufgehoben
-geändert
-geändert
-eingefügt
-aufgehoben
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-aufgehoben
-eingefügt
 Titel geändert
 Titel geändert
 geändert
@@ -3907,26 +4054,37 @@ geändert
 18-062
 05-45
 08-109
+23-019
 08-109
-08-109
-05-45
-09-147
-00-121
-08-109
-08-109
-94-89
-94-89
-06-94
-08-109
-94-89
-00-121
-13-68
-13-68
-13-68
-13-23
 
-155.21
+55
 Element
+Art. 88 Abs. 1
+Art. 88 Abs. 1, a
+Art. 88 Abs. 1, d
+Art. 88 Abs. 1, d
+Art. 90 Abs. 2
+Art. 90 Abs. 3
+Art. 94 Abs. 2
+Art. 94 Abs. 3
+Art. 103 Abs. 1
+Art. 103 Abs. 4
+Art. 104 Abs. 1
+Art. 104 Abs. 1
+Art. 104 Abs. 3
+Art. 104 Abs. 4
+Art. 104 Abs. 4
+Art. 105
+Art. 105 Abs. 1
+Art. 105 Abs. 1a
+Art. 105 Abs. 3
+Art. 105 Abs. 5
+Art. 108 Abs. 1
+Art. 108 Abs. 2a
+Art. 108a
+Art. 109
+Art. 110
+Titel 8.5
 Art. 111 Abs. 1
 Art. 111 Abs. 3
 Art. 111 Abs. 3
@@ -3939,11 +4097,205 @@ Art. 112 Abs. 2
 Art. 112 Abs. 3
 Art. 112 Abs. 4
 Art. 113
+Art. 115 Abs. 1
+Art. 116 Abs. 2a
 Art. 117 Abs. 3
 Titel 10.1
 Art. 119
 Art. 119
 Art. 119 Abs. 1
+
+155.21
+Beschluss
+13.09.2022
+10.04.2008
+16.09.2004
+13.09.2022
+11.06.2009
+06.06.2000
+10.04.2008
+10.04.2008
+24.03.1994
+24.03.1994
+28.03.2006
+13.09.2022
+13.09.2022
+10.04.2008
+13.09.2022
+24.03.1994
+13.09.2022
+13.09.2022
+13.09.2022
+06.06.2000
+13.09.2022
+13.09.2022
+05.06.2012
+05.06.2012
+05.06.2012
+22.11.2012
+11.06.2009
+11.06.2009
+20.11.2012
+11.06.2009
+20.11.2012
+28.03.2006
+09.06.2010
+20.11.2012
+11.06.2009
+20.11.2012
+09.06.2010
+20.11.2012
+13.09.2022
+13.09.2022
+10.04.2008
+11.06.2009
+06.06.2000
+11.06.2009
+20.11.2012
+
+Inkrafttreten
+01.04.2023
+01.01.2009
+01.07.2005
+01.04.2023
+01.01.2011
+01.01.2001
+01.01.2009
+01.01.2009
+01.01.1995
+01.01.1995
+01.01.2007
+01.04.2023
+01.04.2023
+01.01.2009
+01.04.2023
+01.01.1995
+01.04.2023
+01.04.2023
+01.04.2023
+01.01.2001
+01.04.2023
+01.04.2023
+01.01.2014
+01.01.2014
+01.01.2014
+01.06.2013
+01.01.2011
+01.01.2011
+01.06.2013
+01.01.2011
+01.06.2013
+01.01.2007
+01.01.2011
+01.06.2013
+01.01.2011
+01.06.2013
+01.01.2011
+01.06.2013
+01.04.2023
+01.04.2023
+01.01.2009
+01.01.2011
+01.01.2001
+01.01.2011
+01.06.2013
+
+Änderung
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+23-019
+08-109
+05-45
+23-019
+09-147
+00-121
+08-109
+08-109
+94-89
+94-89
+06-94
+23-019
+23-019
+08-109
+23-019
+94-89
+23-019
+23-019
+23-019
+00-121
+23-019
+23-019
+13-68
+13-68
+13-68
+13-23
+09-147
+09-147
+13-23
+09-147
+13-23
+06-94
+10-115
+13-23
+09-147
+13-23
+10-115
+13-23
+23-019
+23-019
+08-109
+09-147
+00-121
+09-147
+13-23
+
+155.21
+Element
 Art. 120
 Art. 121
 Art. 122
@@ -3967,26 +4319,11 @@ Art. 139
 Titel T1
 Art. T1-1
 Art. T1-2
+Titel T2
+Art. T2-1
 
-54
+56
 Beschluss
-11.06.2009
-11.06.2009
-20.11.2012
-11.06.2009
-20.11.2012
-28.03.2006
-09.06.2010
-20.11.2012
-11.06.2009
-20.11.2012
-09.06.2010
-20.11.2012
-10.04.2008
-11.06.2009
-06.06.2000
-11.06.2009
-20.11.2012
 11.06.2009
 11.06.2009
 11.06.2009
@@ -4010,25 +4347,10 @@ Beschluss
 10.04.2008
 10.04.2008
 10.04.2008
+13.09.2022
+13.09.2022
 
 Inkrafttreten
-01.01.2011
-01.01.2011
-01.06.2013
-01.01.2011
-01.06.2013
-01.01.2007
-01.01.2011
-01.06.2013
-01.01.2011
-01.06.2013
-01.01.2011
-01.06.2013
-01.01.2009
-01.01.2011
-01.01.2001
-01.01.2011
-01.06.2013
 01.01.2011
 01.01.2011
 01.01.2011
@@ -4052,25 +4374,10 @@ Inkrafttreten
 01.01.2009
 01.01.2009
 01.01.2009
+01.04.2023
+01.04.2023
 
 Änderung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -4091,28 +4398,13 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
 
 BAG-Fundstelle
-09-147
-09-147
-13-23
-09-147
-13-23
-06-94
-10-115
-13-23
-09-147
-13-23
-10-115
-13-23
-08-109
-09-147
-00-121
-09-147
-13-23
 09-147
 09-147
 09-147
@@ -4136,3 +4428,5 @@ BAG-Fundstelle
 08-109
 08-109
 08-109
+23-019
+23-019
