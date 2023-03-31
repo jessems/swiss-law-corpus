@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "214.305"
 title: "Geoinformationsverordnung"
 lang: "de"
-version: "2022-04-01"
-source: "https://www.lexfind.ch/tolv/223307/de"
+version: "2023-04-01"
+source: "https://www.lexfind.ch/tolv/229942/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4798"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Geoinformationsverordnung
 
 Geoinformationsverordnung
 (KGeoIV)
-Vom 7. August 2012 (Stand 1. April 2022)
+Vom 7. August 2012 (Stand 1. April 2023)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Geoinformationsgesetz (KGeoIG) vom 16. November 2011 1),
 beschliesst:
@@ -473,7 +473,7 @@ Anhang 1 214.305
 
 Geoinformationsverordnung
 
-Anhang I - Katalog der Geobasisdaten des Bundesrechts in Zuständigkeit Kanton 1)
+Anhang I - Katalog der Geobasisdaten des Bundesrechts in Zuständigkeit Kanton1
 (mit Ausnahme der Spalten "Rechtsgrundlage Kanton", "Zuständige Fachstelle" und "Zuständigkeit Gemeinde" ist ausschliesslich die GeoIV SR 510.620 verbindlich)
 
 Rechtsgrundlage
@@ -516,7 +516,7 @@ SG 214.310
 
 SR 431.012.1 An- SG 780.100
 hang
-§ 13a
+§ 13, Abs 6
 
 Zuständige
 Stelle Bund
@@ -560,7 +560,7 @@ ja
 
 1)
 
-Fassung vom 17. März 2022, in Kraft seit 1. April 2022 (KB 02.04.2022)
+Fassung vom 2. März 2023, in Kraft seit 1. April 2023 (KB 19.04.2023)
 Bundesamt für Justiz
 3)
 Bau- und Verkehrsdepartement
@@ -577,9 +577,6 @@ Amt für Mobilität
 Anhang 1 214.305
 
 Geoinformationsverordnung
-
-7)
-8)
 
 Rechtsgrundlage Kanton
 
@@ -722,16 +719,21 @@ ja
 
 ÖREBKataster
 
+7)
+
 Städtebau & Architektur
 Bundesamt für Umwelt
-
-9) Stadtgärtnerei
+9)
+Stadtgärtnerei
+8)
 
 2
 
 Anhang 1 214.305
 
 Geoinformationsverordnung
+
+10)
 
 ID
 
@@ -885,7 +887,7 @@ A
 
 ja
 
-10) Eidgenössische Vermessungsdirektion
+Eidgenössische Vermessungsdirektion
 
 3
 
@@ -1075,7 +1077,12 @@ Geoinformationsverordnung
 
 ID
 
-13)
+Bezeichnung
+
+Rechtsgrundlage
+Bund
+
+Rechtsgrundlage Kanton
 
 Zuständige
 Stelle Bund
@@ -1100,6 +1107,14 @@ Gemeinde
 ÖREBKataster
 
 64
+
+SR 211.432.2
+Art. 6
+Rohrleitungen
+SR 510.62
+(amtliche Vermessung)
+Art. 29 ff.
+SR 746.1 Art. 1
 
 SG 214.300
 § 20
@@ -1183,28 +1198,9 @@ Richtpläne der Kantone
 SR 700.1 Art. 4 ff. SG 730.110
 § 70
 
-73
-
-12)
-
-Rechtsgrundlage Kanton
-
-SR 211.432.2
-Art. 6
-Rohrleitungen
-SR 510.62
-(amtliche Vermessung)
-Art. 29 ff.
-SR 746.1 Art. 1
-
 67
 
-11)
-
-Bezeichnung
-
-Rechtsgrundlage
-Bund
+73
 
 Nutzungsplanung (kantonal/kommunal)
 
@@ -1222,9 +1218,13 @@ A
 
 ja
 
+11)
+
 Departement für Wirtschaft, Soziales und Umwelt
 Industrielle Werke Basel
+13)
 Bundesamt für Raumentwicklung
+12)
 
 5
 
@@ -1441,7 +1441,6 @@ Gemeinde
 Zugangsberechtigungsstufe
 
 Downloaddienst
-
 ja
 
 Kantonale Erhebungen
@@ -1923,6 +1922,9 @@ BVD - TBA
 
 A
 
+Gefahrenkataster (Er167
+eigniskataster)
+
 SR 721.100 Art. 6
 SR 721.100.1
 Art. 21, 27
@@ -2031,8 +2033,6 @@ Art. 15 ff.
 
 ID
 
-167
-
 21)
 22)
 
@@ -2042,8 +2042,6 @@ Kanton
 
 Rechtsgrundlage
 Bund
-
-Gefahrenkataster (Ereigniskataster)
 
 Zuständigkeit
 Gemeinde
@@ -2348,7 +2346,6 @@ Art. 41f, 42b
 SR 923.01 Art. 9b
 Stauanlagen unter kan194
 tonaler Aufsicht
-
 195
 
 28)
@@ -2381,31 +2378,6 @@ ID
 
 Bezeichnung
 
-Rechtsgrundlage
-Bund
-
-SR 814.01 Art. 34
-Nutzungseinschränkun- Abs. 2
-199 gen bei belasteten Bö- SR 814.12 Art. 9
-den
-Abs. 2, Art. 10
-Abs. 1
-Lage und angrenzende
-Bereiche gemäss Stör210
-fallverordnung (Erhebung der Kantone)
-
-Rechtsgrundlage Kanton
-
-Zuständige
-Stelle Bund
-
-[BAFU]
-
-SR 814.01 Art. 10
-SR 814.012 Art.
-SG 780.100 § 5 [BAFU]
-13
-
 Zugangsberechtigungsstufe
 
 Downloaddienst
@@ -2416,9 +2388,48 @@ A
 
 ja
 
+SR 814.01 Art. 10
+SR 814.012 Art.
+SG 780.100 § 5 [BAFU]
+13
+
 GD - KL - KCB
 
 A
+
+SR 913.1 Art. 59
+
+WSU - AUE
+
+A
+
+Rechtsgrundlage
+Bund
+
+Rechtsgrundlage Kanton
+
+SR 814.01 Art. 34
+Nutzungseinschränkun- Abs. 2
+199 gen bei belasteten Bö- SR 814.12 Art. 9
+den
+Abs. 2, Art. 10
+Abs. 1
+Lage und angrenzende
+Bereiche gemäss Stör210
+fallverordnung (Erhebung der Kantone)
+227
+
+Landwirtschaftliche
+Infrastrukturanlagen
+
+Zuständige
+Stelle Bund
+
+[BAFU]
+
+SG 911.200 §1
+
+BLW
 
 Zuständige
 Fachstelle
@@ -2429,20 +2440,22 @@ Gemeinde
 
 ÖREBKataster
 
+ja
+
 13
 
 Anhang 2 214.305
 
 Geoinformationsverordnung
 
-Anhang II - Katalog der Geobasisdaten nach kantonalem Recht 1)
+Anhang II - Katalog der Geobasisdaten nach kantonalem Recht1
 Zugangs-berechtigungsstufe
 
 Downloaddienst
 
 BVD 2) - S&A 3)
 
-A
+B
 
 ja
 
@@ -2542,7 +2555,9 @@ ja
 15-BS
 
 Nomenklatur der Strassennamen
-(Gemeinde Basel und Kantonsstrassen)
+
+SG 214.320 § 39
+SG 730.110 § 22
 
 BVD - GVA
 
@@ -2556,7 +2571,7 @@ Kanton
 Zuständige Fachstelle
 oder Aufsichtsbehörde
 
-Gebietseinteilung Gebäudeunterhalt
+Standorte und Zuständigkeiten Gebäudemanagement
 
 SG 153.100 § 32
 
@@ -2572,18 +2587,16 @@ Bezeichnung
 
 01-BS
 
-SG 214.320 § 39
-SG 730.110 § 22
-
 Zuständigkeit
 Gemeinde
 
 ÖREBKataster
 
-1) Fassung vom 17. März 2022, in Kraft seit 1. April 2022 (KB 02.04.2022)
-2)
+1)
 
+Fassung vom 2. März 2023, in Kraft seit 1. April 2023 (KB 19.04.2023)
 Bau- und Verkehrsdepartement
+3)
 Städtebau & Architektur
 4)
 Präsidialdepartement
@@ -2591,7 +2604,7 @@ Präsidialdepartement
 Statistisches Amt
 6)
 Grundbuch- und Vermessungsamt
-3)
+2)
 
 1
 
@@ -2622,6 +2635,7 @@ A
 
 ja
 
+(Gemeinde Basel und Kantonsstrassen)
 16-BS
 
 Nomenklatur der Strassennamen
@@ -2697,6 +2711,8 @@ A
 
 ja
 
+23-BS
+
 Gastro-Sekundärlärm
 
 SG 563.100 §§ 4,
@@ -2710,23 +2726,19 @@ A
 
 ja
 
+24-BS
+
 Zivilschutzkataster
 
 SG 576.100 §§ 1, 3
 SG 576.200 §§ 4, 9
 und 13
-SG 576.700 §§ 1-4,
-12
 
 JSD 13) - Rettung
 
 B
 
 ja
-
-23-BS
-
-24-BS
 
 Gemeinde
 
@@ -2736,7 +2748,6 @@ X
 
 Gesundheitsdepartement
 Veterinäramt
-9)
 Abteilung Kultur
 10)
 Archäologische Bodenforschung
@@ -2748,6 +2759,8 @@ Amt für Umwelt und Energie
 Justiz- und Sicherheitsdepartement
 8)
 
+9)
+
 2
 
 Anhang 2 214.305
@@ -2756,10 +2769,10 @@ Geoinformationsverordnung
 
 ID
 
-14)
-15)
-
 Bezeichnung
+
+Rechtsgrundlage
+Kanton
 
 Zugangs-berechtigungsstufe
 
@@ -2771,22 +2784,24 @@ A
 
 ja
 
-Rechtsgrundlage
-Kanton
-
 Zuständige Fachstelle
 oder Aufsichtsbehörde
-
-SG 717.100 § 2
 
 Zuständigkeit
 Gemeinde
 
 ÖREBKataster
 
+SG 576.700 §§ 1-4,
+12
+
+14)
+
 26-BS
 
 Grundstückswerte
+
+SG 717.100 § 2
 
 27-BS
 
@@ -2906,19 +2921,6 @@ A
 
 ja
 
-39-BS
-
-Baubegehren Bauprojekte
-
-SG 730.100
-§§ 84 ff.
-
-BVD - BGI 15)
-
-B
-
-ja
-
 Gemeinde
 
 Gemeinde
@@ -2926,7 +2928,6 @@ Gemeinde
 Gemeinde
 
 Tiefbauamt
-Bau- und Gastgewerbeinspektorat
 
 3
 
@@ -2934,34 +2935,15 @@ Anhang 2 214.305
 
 Geoinformationsverordnung
 
-ID
-
-Bezeichnung
-
-Rechtsgrundlage
-Kanton
-
-Zuständige Fachstelle
-oder Aufsichtsbehörde
-
-Zuständigkeit
-Gemeinde
-
-ÖREBKataster
-
 Zugangs-berechtigungsstufe
 
 Downloaddienst
 
-SG 730.110 §§ 26,
-37, 38 und 45
+BVD - BGI 15)
 
-16)
-17)
+B
 
-40-BS
-
-Gebäudekennzeichnung
+ja
 
 SG 730.100 § 76
 Abs. 3
@@ -2971,8 +2953,6 @@ BVD - GVA
 A
 
 ja
-
-41-BS
 
 Gebietseinteilung Baubewilligungsverfahren
 
@@ -3095,6 +3075,79 @@ A
 
 ja
 
+Bezeichnung
+
+Rechtsgrundlage
+Kanton
+
+Zuständige Fachstelle
+oder Aufsichtsbehörde
+
+39-BS
+
+Baubegehren Bauprojekte
+
+SG 730.100
+§§ 84 ff.
+SG 730.110 §§ 26,
+37, 38 und 45
+
+40-BS
+
+Gebäudekennzeichnung
+
+41-BS
+
+ID
+
+Zuständigkeit
+Gemeinde
+
+ÖREBKataster
+
+15)
+
+Bau- und Gastgewerbeinspektorat
+Kantonales Laboratorium
+17)
+Amt für Mobilität
+16)
+
+4
+
+Anhang 2 214.305
+
+Geoinformationsverordnung
+
+ID
+
+Bezeichnung
+
+Rechtsgrundlage
+Kanton
+
+Zuständige Fachstelle
+oder Aufsichtsbehörde
+
+Zuständigkeit
+Gemeinde
+
+ÖREBKataster
+
+Gemeinde
+
+Zugangs-berechtigungsstufe
+
+Downloaddienst
+
+A
+
+ja
+
+A
+
+ja
+
 58-BS
 
 Versickerungskataster
@@ -3103,38 +3156,30 @@ SG 783.200 § 4
 
 WSU - AUE
 
-A
+60-BS
 
-ja
+Kantonales Inventar der geschützten
+Naturobjekte
 
-Gemeinde
+SG 789.100 § 6
 
-Kantonales Laboratorium
-Amt für Mobilität
+BVD - STG 18)
 
-4
+62-BS
 
-Anhang 2 214.305
+Invasive Neophyten
 
-Geoinformationsverordnung
-
-ÖREBKataster
-
-Zugangs-berechtigungsstufe
-
-Downloaddienst
-
-X
-
-A
-
-ja
+SG 789.100 § 10
 
 BVD - STG
 
 A
 
 ja
+
+64-BS
+
+Baumkataster (Gemeinde Basel)
 
 SG 789.700 § 18
 
@@ -3143,6 +3188,8 @@ BVD - STG
 A
 
 ja
+
+65-BS
 
 Baumkataster (Landgemeinden)
 
@@ -3221,74 +3268,28 @@ Standorte und Perimeter Mobilfunkund Rundfunkantennen
 
 SG 781.110 § 4
 
-78-BS
-
-Leitbild Strassenbäume (Gemeinde
-Basel)
-
-SG 730.100 § 120
-SG 730.110 § 86
-
-Rechtsgrundlage
-Kanton
-
-Zuständige Fachstelle
-oder Aufsichtsbehörde
-
-Kantonales Inventar der geschützten
-Naturobjekte
-
-SG 789.100 § 6
-
-BVD - STG 18)
-
-62-BS
-
-Invasive Neophyten
-
-SG 789.100 § 10
-
-64-BS
-
-Baumkataster (Gemeinde Basel)
-
-65-BS
-
-ID
-
-Bezeichnung
-
-60-BS
-
-Zuständigkeit
-Gemeinde
-
-Gemeinde
-
-Gemeinde
-
-B
-A
-
-ja
-
-A
-
-ja
-
 WSU - LHA 20)
 
+X
+
+Gemeinde
+
+Gemeinde
+
+Gemeinde
+
+B
 A
 
 ja
 
-BVD - S&A
-
-B
+A
 
 ja
 
-Gemeinde
+A
+
+ja
 
 18)
 
@@ -3304,30 +3305,17 @@ Anhang 2 214.305
 
 Geoinformationsverordnung
 
-ID
-
 21)
-
-Bezeichnung
-
-Rechtsgrundlage
-Kanton
-
-Zuständige Fachstelle
-oder Aufsichtsbehörde
-
-Zuständigkeit
-Gemeinde
-
-ÖREBKataster
 
 Zugangs-berechtigungsstufe
 
 Downloaddienst
 
-79-BS
+BVD - S&A
 
-Karten der öffentlichen Statistik
+B
+
+ja
 
 SG 153.260 § 20
 
@@ -3336,8 +3324,6 @@ PD - StatA
 A
 
 ja
-
-80-BS
 
 Öffentlicher Raum
 
@@ -3470,6 +3456,35 @@ Gemeinde
 A
 
 ja
+
+ID
+
+Bezeichnung
+
+Rechtsgrundlage
+Kanton
+
+Zuständige Fachstelle
+oder Aufsichtsbehörde
+
+78-BS
+
+Leitbild Strassenbäume (Gemeinde
+Basel)
+
+SG 730.100 § 120
+SG 730.110 § 86
+
+79-BS
+
+Karten der öffentlichen Statistik
+
+80-BS
+
+Zuständigkeit
+Gemeinde
+
+ÖREBKataster
 
 Kantonspolizei
 
@@ -3700,7 +3715,7 @@ SG 494.300 §§ 4, 6
 
 BVD - S&A
 
-B
+A
 
 ja
 
@@ -3812,6 +3827,9 @@ Geoinformationsverordnung
 
 ID
 
+26)
+27)
+
 Bezeichnung
 
 Rechtsgrundlage
@@ -3858,7 +3876,7 @@ ja
 
 Friedhofseinteilung
 
-SG 390.100 § 6
+SG 390.100 § 25
 
 BVD - STG
 
@@ -3908,21 +3926,11 @@ WSU - AUE
 
 A
 
-124-BS
-
-Corona Teststellen
-
-GD - MD 28)
-
-A
-
-ja
-
 125-BS
 
 Bienenstände
 
-SR 916.401 § 18a
+SG 361.300 §5
 
 GD - VA
 
@@ -3934,7 +3942,7 @@ ja
 
 Inventar schützenswerter Gartenanlagen
 
-SG 497.100
+SG 497.100 §5
 
 BVD - STG
 
@@ -3950,33 +3958,15 @@ SG 300.100 § 51a
 
 GD - KL
 
-A
+B
 
 ja
 
-26)
-
-Gebäudeversicherung Basel-Stadt
-Feuerpolizei
-28)
-Medizinische Dienste
-27)
-
-9
-
-Anhang 2 214.305
-
-Geoinformationsverordnung
-
-ID
-
 128-BS
 
-129-BS
+Polizeiposten
 
-Zugangs-berechtigungsstufe
-
-Downloaddienst
+SG 510.100 § 2
 
 JSD - KAPO
 
@@ -3984,11 +3974,95 @@ A
 
 ja
 
-PD - AK - ABF
+Gebäudeversicherung Basel-Stadt
+Feuerpolizei
+
+9
+
+Anhang 2 214.305
+
+Geoinformationsverordnung
+
+Zugangs-berechtigungsstufe
+
+Downloaddienst
+
+PD - AK
 
 A
 
 ja
+
+SG 869.700
+SG 869.100
+
+WSU-ASB28
+
+A
+
+ja
+
+Gebietseinteilung Tiefbauamt
+
+SG 153.100 §32
+
+BVD-TBA
+
+A
+
+ja
+
+132-BS
+
+Strassenverkehrsunfälle
+
+SG 952.200 §7a
+
+JSD-KAPO
+
+A
+
+ja
+
+133-BS
+
+Grundlagen der Parkraumbewirtschaftung
+
+SG 730.310 §§ 5,
+11
+
+BVD-MOB
+
+A
+
+ja
+
+134-BS
+
+Grundwasserstand und -temperatur
+
+SG 771.510 §7
+
+WSU-AUE
+
+A
+
+ja
+
+135-BS
+
+Fokusgebiete Stadtklimakonzept
+
+SG 780.100
+SG 730.100
+
+BVD-S&A
+
+A
+
+ja
+
+Bezeichnung
 
 Rechtsgrundlage
 Kanton
@@ -3996,9 +4070,7 @@ Kanton
 Zuständige Fachstelle
 oder Aufsichtsbehörde
 
-Polizeiposten
-
-SG 510.100 § 2
+129-BS
 
 Archäologische Informationsstellen
 
@@ -4008,12 +4080,22 @@ Ziff. 7
 SG 497.120 § 4
 Abs. 1 Ziff. 6
 
-Bezeichnung
+130-BS
+
+Angebot Behindertenhilfe
+
+131-BS
+
+ID
+
+28
 
 Zuständigkeit
 Gemeinde
 
 ÖREBKataster
+
+Amt für Sozialbeiträge
 
 10
 
@@ -4021,8 +4103,8 @@ Anhang 3 214.305
 
 Geoinformationsverordnung
 
-Anhang III 1)
-Katalog der "anderen Geodaten"
+Anhang III
+Katalog der "anderen Geodaten"1
 
 Zuständige Fachstelle
 Kanton
@@ -4193,8 +4275,8 @@ B
 
 22-Geo
 
-Angebote für Familien mit
-Kindern von 0-4 Jahren
+Schatzsuche - Bärenstark
+durch frühe Förderung
 
 GD7) - MD8)
 
@@ -4202,22 +4284,41 @@ A
 
 ja
 
-1)
+1) Fassung vom 2. März 2023, in Kraft seit 1. April 2023 (KB 19.04.2023)
+2) Grundbuch- und Vermessungsamt
+3) Finanzdepartement
 
-Fassung vom 17. März 2022, in Kraft seit 1. April 2022 (KB 02.04.2022)
-Grundbuch- und Vermessungsamt
-Finanzdepartement
-4)
-Immobilien Basel-Stadt
-5)
-Departement für Wirtschaft, Soziales und Umwelt
+4) Immobilien Basel-Stadt
+
+5) Departement für Wirtschaft, Soziales und Umwelt
 6) Amt für Umwelt und Energie
-7)
-Gesundheitsdepartement
-8)
-Medizinische Dienste
-2)
-
-3)
+7) Gesundheitsdepartement
+8) Medizinische Dienste
 
 1
+
+Anhang 3 214.305
+
+Geoinformationsverordnung
+
+ID
+
+Bezeichnung
+
+Zuständige Fachstelle
+Kanton
+
+24-Geo
+
+Abfuhrzonen Gemeinden
+Riehen und Bettingen
+
+Gemeinde
+
+Zugangs-berechtigungsstufe
+A
+
+Downloaddienst
+ja
+
+2
