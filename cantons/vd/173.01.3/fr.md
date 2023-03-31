@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "173.01.3"
 title: "RÈGLEMENT d'administration de l'ordre judiciaire"
 lang: "fr"
-version: "2018-05-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/0da0421f-8c89-4884-a49c-4dd99230b58e/html"
+version: "2023-04-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/173.01.3?id=9c134424-7fd2-40f0-a13d-61a69f560f01"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21790"
 format: "portal-html"
 ---
@@ -32,7 +32,7 @@ arrête
 <sup>2</sup> Ces organes sont :
 
 - a. la Cour plénière ;
-- b. l'autorité de surveillance ;
+- b. ...
 - c. la Cour administrative ;
 - d. le président du Tribunal cantonal et le vice-président ;
 - e. le secrétaire général ;
@@ -64,17 +64,17 @@ arrête
 
 ###### Art. 4 Magistrats judiciaires[^6] – a) Nominations au début de la législature
 
-<sup>1</sup> Dans le mois de janvier de la première année de chaque législature, la Cour plénière nomme pour cinq ans les magistrats judiciaires professionnels énumérés à l'article 17 LOJV[^1] , sur préavis de la Cour administrative.
+<sup>1</sup> Dans le mois de janvier de la troisième année suivant celle du renouvellement du Grand Conseil, la Cour plénière nomme pour cinq ans les magistrats judiciaires professionnels énumérés à l'article 17 LOJV, à l'exception des juges cantonaux, sur préavis de la Cour administrative (art. 24 al. 1 LOJV).
 
-###### Art. 5 b) Nominations en cours de législature[^7]
+###### Art. 5 Nominations en cours de législature[^7]
 
-<sup>1</sup> En cas de vacance au cours des cinq ans, la Cour plénière procède à la nomination des magistrats indiqués à l'article précédent, pour la fin de la période, sur préavis de la Cour administrative.
+<sup>1</sup> En cas de vacance au cours des cinq ans, la Cour plénière procède à la nomination des magistrats indiqués à l'article précédent, pour la fin de la période, sur préavis de la Cour administrative (art. 24 al. 2 LOJV).
 
 <sup>2</sup> Elle nomme des magistrats ad hoc lorsque la durée du mandat excède la compétence de la Cour administrative (art. 63 LOJV[^1] et 22, al. 2 ci-après).
 
 ###### Art. 5a Chambre des avocats[^8]
 
-<sup>1</sup> Dans le mois de janvier de la première année de chaque législature, la Cour plénière nomme pour cinq ans les membres et membres suppléants de la Chambre des avocats, sur préavis de la Cour administrative.
+<sup>1</sup> Dans le mois de janvier de la troisième année suivant celle du renouvellement du Grand Conseil, la Cour plénière nomme pour cinq ans les membres et membres suppléants de la Chambre des avocats, sur préavis de la Cour administrative.
 
 <sup>2</sup> En cas de vacance au cours des cinq ans, la Cour procède à une nomination pour la fin de la période selon les mêmes modalités.
 
@@ -94,19 +94,19 @@ arrête
 - b. examine les questions que la Cour administrative lui soumet ;
 - c. peut demander à la Cour administrative des informations sur les décisions que celle-ci prend et sur la marche des affaires de l'ordre judiciaire.
 
-## Section III Autorité de surveillance[^9]
+## Section III ...[^9]
 
-###### Art. 9 Compétences[^10]
+###### Art. 9 ...[^10]
 
-<sup>1</sup> L'autorité de surveillance est compétente en matière disciplinaire et de renvoi pour justes motifs en ce qui concerne les magistrats (art. 31b, al. 1 LOJV[^1] ).
+<sup>1</sup> ...
 
-<sup>2</sup> Elle intervient d'office ou sur dénonciation.
+<sup>2</sup> ...
 
 <sup>3</sup> …
 
-###### Art. 10 Organisation et procédure[^11]
+###### Art. 10 ...[^11]
 
-<sup>1</sup> L'organisation de l'autorité de surveillance ainsi que les procédures qui régissent son fonctionnement sont définies par la loi (art. 31 à 45 LOJV[^1] ).
+...
 
 ## Section IV Cour administrative
 
@@ -179,19 +179,19 @@ arrête
 - a. définit et contrôle la délégation des compétences administratives ;
 - b. édicte les règles en matière de signature.
 
-###### Art. 21 Nominations[^13] – a) Au début de la législature
+###### Art. 21 Nominations[^13] – a) au début de la législature
 
-<sup>1</sup> Dans le mois de janvier de la première année de chaque législature, la Cour administrative nomme pour cinq ans :
+<sup>1</sup> Dans le mois de janvier de la troisième année suivant celle du renouvellement du Grand Conseil, la Cour administrative nomme pour cinq ans :
 
-- a. les magistrats judiciaires, à l'exception des magistrats professionnels énumérés à l'article 17 LOJV[^1] ;
+- a. les magistrats judiciaires, à l'exception des magistrats professionnels énumérés à l'article 17 LOJV (art. 24 al. 1 LOJV).
 - b. les experts du Tribunal des baux (art. 4, al. 1, litt. c LJB[^14] ) ;
 - c. ...
 - d. les membres et suppléants de la Chambre des agents d'affaires brevetés, sur préavis de l'Association des agents d'affaires brevetés (art. 54 LPAg[^15] ) ;
 - e. les membres de la Chambre patrimoniale cantonale (art. 96f, al. 3 LOJV).
 
-###### Art. 22 b) En cours de législature[^16]
+###### Art. 22 En cours de législature[^16]
 
-<sup>1</sup> En cas de vacance au cours des cinq ans, la Cour administrative procède aux nominations nécessaires.
+<sup>1</sup> En cas de vacance au cours des cinq ans, la Cour administrative procède aux nominations nécessaires (art. 24 al. 2 LOJV).
 
 <sup>2</sup> Elle nomme des magistrats ad hoc pour une durée de six mois au plus lorsque les circonstances le justifient (art. 63 LOJV[^1] ).
 
@@ -205,7 +205,7 @@ arrête
 
 ###### Art. 24 d) Collaborateurs[^19]
 
-<sup>1</sup> La Cour administrative est l'autorité d'engagement du secrétaire général adjoint, du chargé de communication, des préposés aux poursuites et faillites et du préposé au registre du commerce.
+<sup>1</sup> La Cour administrative est l'autorité d'engagement du secrétaire général adjoint, du responsable de communication, des préposés aux poursuites et faillites et du préposé au registre du commerce.
 
 <sup>2</sup> Hormis le Tribunal cantonal et le Tribunal neutre, la Cour administrative désigne pour chaque autorité judiciaire (art. 2 LOJV[^1] ) un chef d'office parmi les magistrats professionnels qui la composent.
 
@@ -213,7 +213,7 @@ arrête
 
 <sup>1</sup> La Cour administrative rappelle à l'ordre les magistrats judiciaires (art. 31, al. 2 LOJV[^1] ).
 
-<sup>2</sup> Elle peut soumettre un cas particulier à l'autorité de surveillance.
+<sup>2</sup> Elle peut soumettre un cas particulier au Conseil de la magistrature.
 
 ###### Art. 26 b) En matière de LP
 
@@ -227,9 +227,9 @@ arrête
 
 <sup>1</sup> La Cour administrative est compétente pour statuer en matière d'activités accessoires ou de charges publiques (art. 89) s'agissant des magistrats, du secrétaire général et des collaborateurs énumérés à l'article 24.
 
-###### Art. 29 Description de postes[^26]
+###### Art. 29 Cahier des charges[^26]
 
-<sup>1</sup> La Cour administrative adopte les descriptions de postes du secrétaire général, de ses adjoints, des chefs d'office et de leurs remplaçants, ainsi que des premiers greffiers.
+<sup>1</sup> La Cour administrative adopte les cahiers des charges du secrétaire général, du secrétaire général adjoint, du responsable de communication ainsi que des chefs d'office.
 
 ###### Art. 30 Formation
 
@@ -261,11 +261,11 @@ arrête
 
 ###### Art. 35 Examens professionnels[^31]
 
-<sup>1</sup> La Cour administrative nomme, sur proposition des présidents des commissions concernées, les membres des commissions d'examens pour l'obtention du brevet d'agent d'affaires breveté (art. 16 LPAg[^15] ) et de préposé aux poursuites et faillites (art. 10 LVLP[^22] ), ainsi que les membres chargés de l'examen d'aptitude pour les représentants professionnels autorisés conformément à l'article 27, alinéa 2 LP[^21] (art. 5 RRPLP ).
+<sup>1</sup> La Cour administrative nomme, sur proposition des présidents des commissions concernées, les membres des commissions d'examens pour l'obtention du brevet d'agent d'affaires breveté (art. 16 LPAg ) et de préposé aux poursuites et faillites (art. 10 LVLP).
 
 <sup>2</sup> En fonction du nombre prévisible de candidats et de sessions d'examens, elle nomme pour deux ans les personnes susceptibles de fonctionner dans la commission d'examens d'avocat (art. 33, al. 1 LPAv[^17] ).
 
-<sup>3</sup> Au vu du rapport de la commission d'examens, elle accorde ou refuse les brevets ou l'autorisation mentionnés à l'alinéa 1 (art. 35, al. 1 LPAv, art. 15 LPAg, art. 6 RRPLP).
+<sup>3</sup> Au vu du rapport de la commission d'examens, elle accorde ou refuse les brevets mentionnés à l'alinéa 1 (art. 35, al. 1 LPAv, art. 15 LPAg).
 
 ###### Art. 36 Avocats et agents d'affaires brevetés[^32]
 
@@ -322,7 +322,7 @@ arrête
 
 ###### Art. 41 En général[^37]
 
-<sup>1</sup> Le secrétaire général assume la direction administrative de l'ordre judiciaire. Il est assisté par des adjoints.
+<sup>1</sup> Le secrétaire général assume la direction administrative de l'ordre judiciaire. Il est assisté par un secrétaire général adjoint.
 
 <sup>2</sup> Dans ses domaines de compétence, il exerce les fonctions de chef de service, en particulier au sens de la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud[^2] et de ses dispositions d'application[^38] .
 
@@ -386,13 +386,13 @@ arrête
 
 <sup>1</sup> Le secrétaire général adopte les décisions d'organisation des offices judiciaires.
 
-<sup>2</sup> Il organise le secrétariat général et détermine les attributions qu'il délègue à chacun de ses adjoints.
+<sup>2</sup> Il organise le secrétariat général et détermine les attributions qu'il délègue au secrétaire général adjoint et aux autres collaborateurs du Secrétariat général.
 
-###### Art. 52 b) Description et niveau des postes[^41]
+###### Art. 52 Cahier des charges et niveau des postes[^41]
 
-<sup>1</sup> Le secrétaire général établit les descriptions de postes de ses adjoints, des chefs d'office et de leurs remplaçants ainsi que des premiers greffiers. Il les soumet à la Cour administrative.
+<sup>1</sup> Le secrétaire général établit les cahiers des charges du secrétaire général adjoint, du responsable de communication et des chefs d'office. Il les soumet à la Cour administrative.
 
-<sup>2</sup> Il adopte les descriptions de postes des autres collaborateurs du Secrétariat général.
+<sup>2</sup> Il adopte les cahiers des charges des autres collaborateurs du Secrétariat général.
 
 ###### Art. 53 c) Recrutement
 
@@ -444,7 +444,7 @@ arrête
 - b. des magistrats et collaborateurs de l'ordre judiciaire, ainsi que des experts du Tribunal des baux ;
 - c. des avocats, des avocats-conseils et des stagiaires ;
 - d. des agents d'affaires brevetés ;
-- e. des porteurs du certificat de capacité pour l'exercice de la profession d'agent d'affaires breveté ;
+- e. ...
 - f. des stagiaires d'un agent d'affaires breveté.
 
 <sup>2</sup> Il tient à jour les registres prescrits par la loi sur la profession d'avocat[^17] et la loi sur la profession d'agent d'affaires breveté[^15] .
@@ -494,9 +494,9 @@ arrête
 
 <sup>2</sup> Il veille à son application.
 
-###### Art. 67 b) Description des postes[^45]
+###### Art. 67 b) Cahier des charges[^45]
 
-<sup>1</sup> Le chef d'office établit et tient à jour les descriptions de poste de chacun de ses collaborateurs.
+<sup>1</sup> Le chef d'office établit et tient à jour les cahiers des charges de chacun de ses collaborateurs
 
 ###### Art. 68 c) Démarches préalables à l'engagement
 
@@ -632,7 +632,7 @@ arrête
 
 <sup>1</sup> Le magistrat qui doit prendre sa retraite ou résigner sa charge pour raison d'âge reste en charge jusqu'à la fin du mois au cours duquel il atteint l'âge prévu par la loi.
 
-<sup>2</sup> L'application de l'article 48, alinéa 3 LOJV[^1] est réservée.
+<sup>2</sup> ...
 
 <sup>3</sup> Dans la mesure où le magistrat résigne sa charge avant d'y être tenu par la loi, il prévient la Cour administrative de la date pour laquelle il y renonce moyennant un préavis de six mois.
 
@@ -656,9 +656,9 @@ arrête
 
 <sup>2</sup> Lorsqu'un huissier entre en fonction, le chef d'office veille à ce qu'il reçoive de son prédécesseur les objets dont celui-ci avait la garde, en particulier la plaque officielle.
 
-###### Art. 95 Enquête disciplinaire (art. 14, al. 2 LP)[^54]
+###### Art. 95 ...[^54]
 
-<sup>1</sup> La procédure disciplinaire dirigée contre un collaborateur d'un office des poursuites et faillites est régie par analogie par les articles 33 à 45 LOJV[^1] .
+...
 
 ###### Art. 96 Remise des sceaux et archives
 
