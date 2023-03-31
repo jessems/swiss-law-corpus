@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "160.1"
 title: "Gesetz über die politischen Rechte"
 lang: "fr"
-version: "2020-11-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/160.1/versions/2718/show_as_json"
+version: "2023-04-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/160.1/versions/3202/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19034"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur les droits politiques
 
 (LcDP)
 
-du 13.05.2004 (état 01.11.2020)
+du 13.05.2004 (état 01.04.2023)
 
 Le Grand Conseil du canton du Valais
 
@@ -353,9 +353,11 @@ ordonne:
 
 ###### Art. 48 Bulletins de vote et messages explicatifs
 
-<sup>1</sup> Pour toutes les votations cantonales, le Conseil d'Etat fait établir des bulletins de vote officiels ainsi qu'un bref message explicatif qui doit rester objectif et exposer également les arguments d'importantes minorités représentées au Grand Conseil ou, en cas de référendum, les arguments du ou des comités référendaires.
+<sup>1</sup> Pour toutes les votations cantonales, le Conseil d'Etat fait établir des bulletins de vote officiels ainsi qu'un bref message explicatif, qui contient le texte soumis à la votation et le libellé exact de la question figurant sur le bulletin de vote. \*
 
-<sup>2</sup> En cas d'initiative populaire, le Conseil d'Etat fait imprimer, s'il y a lieu, les recommandations du Grand Conseil. Celles-ci tiennent également compte des arguments des auteurs de l'initiative.
+<sup>2</sup> Le message explicatif doit rester objectif et exposer aussi les arguments d'importantes minorités représentées au Grand Conseil. En cas d'initiative populaire, le Conseil d'Etat fait imprimer, s'il y a lieu, les recommandations ou le préavis du Grand Conseil. \*
+
+<sup>3</sup> En cas d’initiative populaire ou de référendum, le comité remet au département concerné, dans le délai imparti par celui-ci, un court texte présentant ses arguments. Le Conseil d’Etat les reprend dans son message explicatif. Il peut, le comité entendu, modifier ou refuser de reprendre des commentaires portant atteinte à l’honneur, manifestement contraires à la vérité, hors sujet ou trop longs. \*
 
 ###### Art. 49 Rectification de faits erronés
 
@@ -365,7 +367,7 @@ ordonne:
 
 ###### Art. 50 Dispositions communales
 
-<sup>1</sup> Par la voie du règlement d'organisation, les communes peuvent régler les questions d'information des citoyens lors des votations communales. A défaut, le conseil communal peut appliquer par analogie les articles 48 et 49 de la présente loi.
+<sup>1</sup> Les articles 48 et 49 précités s’appliquent par analogie aux votations communales qui se déroulent selon la présente loi. \*
 
 ### 2.3.3 Elections cantonales
 
@@ -382,7 +384,13 @@ ordonne:
 
 <sup>2</sup> Les mandataires de listes peuvent obtenir au prix coûtant, auprès de la Chancellerie d'Etat, des bulletins imprimés supplémentaires. Les partis ou groupements politiques ne peuvent pas en imprimer eux-mêmes.
 
+<sup>3</sup> La présente disposition ne s’applique pas à l’élection du Conseil des Etats. \*
+
 ### 2.3.4 Elections communales
+
+###### Art. 52a \* Notice explicative
+
+<sup>1</sup> Avant chaque élection de renouvellement intégral des autorités communales, le conseil communal établit une brève notice explicative.
 
 ###### Art. 53 Bulletins électoraux
 
@@ -406,7 +414,7 @@ ordonne:
 
 <sup>1</sup> Avant chaque élection ou votation, les communes adressent personnellement à chaque citoyen:
 
-- a) un bulletin de vote ou, en cas d'élection, un exemplaire de chaque bulletin imprimé ainsi qu'un bulletin blanc officiel;
+- a) \* un bulletin de vote ou, en cas d'élection, un exemplaire de chaque bulletin imprimé et un bulletin blanc officiel, ou le bulletin unique officiel;
 - b) la notice explicative lors d'une élection;
 - c) \* les textes soumis au vote ainsi que le message explicatif du Conseil d'Etat ou la recommandation du Grand Conseil, lors d'une votation;
 - d) une enveloppe de transmission;
@@ -417,7 +425,7 @@ ordonne:
 
 ###### Art. 56 Délai
 
-<sup>1</sup> Les communes veillent à ce que tous les citoyens reçoivent l'ensemble des documents au plus tard 15 jours avant l'élection ou la votation. Ce délai est réduit à cinq jours pour les seconds tours de scrutin. \*
+<sup>1</sup> Les communes veillent à ce que tous les citoyens reçoivent l'ensemble des documents au plus tard 15 jours avant l'élection ou la votation. Ce délai est réduit à 8 jours pour les seconds tours de scrutin. \*
 
 <sup>2</sup> Lorsqu'un scrutin fédéral et un scrutin cantonal ont lieu le même jour, l'envoi du matériel de vote aux citoyens est effectué simultanément, selon les délais prévus par le droit fédéral. \*
 
@@ -541,7 +549,7 @@ ordonne:
 
 ###### Art. 73 Dépouillement partiel
 
-<sup>1</sup> Pour toutes les élections et votations fédérales, cantonales et communales, le bureau de dépouillement procède à un dépouillement partiel après la clôture du vote par correspondance et par dépôt mais avant l'ouverture des bureaux de vote. \*
+<sup>1</sup> Pour toutes les élections et votations fédérales, cantonales et communales, le bureau de dépouillement procède à un dépouillement partiel avant l'ouverture des bureaux de vote. Le dépouillement partiel peut débuter dès le jeudi qui précède le scrutin. \*
 
 <sup>2</sup> L'ordonnance fixe les modalités du dépouillement partiel, en particulier le dénombrement séparé des votes par correspondance et par dépôt à la commune. \*
 
@@ -583,12 +591,13 @@ ordonne:
 - f) s'ils sont imprimés et différents d'une liste officiellement déposée;
 - g) \* si, avec dénomination ou numéro de liste, ils ne contiennent aucun des noms des candidats présentés dans la circonscription électorale;
 - h) s'ils ne permettent pas de déterminer clairement la volonté du citoyen;
-- i) si, s'agissant de l'élection d'un seul membre d'une autorité, ils comportent plus d'un nom;
+- i) \* si, s’agissant de l’élection d’un seul membre d’une autorité, ils comportent plus d’un nom; demeure réservée l’élection du Conseil des Etats (bulletin unique officiel);
 - j) \* …
 - k) s'ils ne sont pas destinés à l'élection ou à la votation en cause;
 - l) s'ils ne renferment aucun nom lisible;
 - m) si tous les suffrages sont nuls;
-- n) s'ils sont contenus dans des enveloppes de transmission non conformes.
+- n) \* s'ils sont contenus dans des enveloppes de transmission non conformes;
+- o) \* si, s’agissant de l’élection du Conseil des Etats, le bulletin unique officiel comporte plus de cases cochées qu'il y a de personnes à élire.
 
 <sup>2</sup> Les enveloppes ne contenant aucun bulletin sont assimilées à un bulletin nul.
 
@@ -596,7 +605,7 @@ ordonne:
 
 ###### Art. 78 Bulletins blancs
 
-<sup>1</sup> Sont blancs les bulletins de vote qui ne renferment aucun nom d'une personne candidate ou aucune réponse à la question posée. Si un bulletin comprend plus d'une question, les questions restées sans réponse sont déclarées votes blancs.
+<sup>1</sup> Sont blancs les bulletins de vote qui ne renferment aucun nom d'une personne candidate ou aucune coche (bulletin unique officiel) ou aucune réponse à la question posée. Si un bulletin comprend plus d'une question, les questions restées sans réponse sont déclarées votes blancs. \*
 
 ###### Art. 79 Radiation et conservation du matériel de vote
 
@@ -918,19 +927,34 @@ ordonne:
 
 <sup>1</sup> Les citoyens du canton peuvent prendre connaissance des listes de candidatures et des noms des signataires auprès de la Chancellerie d'Etat.
 
-###### Art. 122 Bulletins électoraux
+###### Art. 122 Bulletins électoraux pour l’élection du Conseil d’Etat \*
 
-<sup>1</sup> Un bulletin électoral ne peut porter plus de noms que de personnes à élire.
+<sup>1</sup> Un bulletin électoral ne peut porter plus de noms que de personnes à élire. \*
 
 <sup>2</sup> Un parti ou un groupement politique peut faire figurer sur le bulletin électoral la désignation du parti ou du groupement politique.
 
 <sup>3</sup> Une personne ne peut figurer sur plus d'un bulletin imprimé.
 
-<sup>4</sup> Les candidats de deux ou plusieurs listes déposées peuvent convenir à l'unanimité de figurer sur un seul et même bulletin. Cet accord doit être donné par écrit à la Chancellerie d'Etat le huitième lundi avant l'élection, à 14 heures au plus tard. \*
+<sup>4</sup> … \*
 
-###### Art. 123 Impression des bulletins électoraux
+###### Art. 123 Impression des bulletins électoraux pour l’élection du Conseil d’Etat \*
 
 <sup>1</sup> La Chancellerie d'Etat fait imprimer les bulletins électoraux de chaque liste déposée ainsi qu'un bulletin blanc officiel. Seuls ces bulletins imprimés ou blancs officiels sont valables.
+
+###### Art. 123a \* Bulletin unique officiel pour l’élection du Conseil des Etats
+
+<sup>1</sup> Le bulletin unique officiel présente les personnes candidates.
+
+<sup>2</sup> Les personnes candidates sont présentées dans l’ordre suivant:
+
+- a) les élus sortants, par ordre alphabétique;
+- b) les autres personnes candidates, par ordre alphabétique.
+
+<sup>3</sup> Le bulletin indique le nombre maximum de candidats auquel l’électeur peut accorder son suffrage en apposant de sa main une croix dans la ou les cases correspondantes.
+
+###### Art. 123b \* Impression du bulletin unique officiel pour l’élection du Conseil des Etats
+
+<sup>1</sup> La Chancellerie d'Etat fait imprimer le bulletin unique officiel. Seuls ces bulletins imprimés officiels sont valables.
 
 ###### Art. 124 Désignation des élus
 
@@ -973,9 +997,9 @@ Pour l'élection du Conseil d'Etat, ne peuvent être candidates que les personne
 
 <sup>2</sup> Une liste ne peut renfermer plus de noms de candidats que de membres à élire. Les candidatures qui ne sont pas accompagnées d'une attestation de la qualité de citoyen d'une commune et de la déclaration d'acceptation, ainsi que les personnes inéligibles ou en surplus sont biffées d'office par la Chancellerie d'Etat.
 
-<sup>3</sup> Les candidats de deux ou plusieurs listes peuvent convenir à l'unanimité de figurer sur un seul et même bulletin. Cet accord doit être donné par écrit à la Chancellerie d'Etat le mardi qui suit le premier tour du scrutin, à 18 heures au plus tard.
+<sup>3</sup> … \*
 
-<sup>4</sup> Pour le surplus les articles 117 à 123 sont applicables.
+<sup>4</sup> Pour le surplus, les articles 117 à 123b sont applicables. \*
 
 ###### Art. 129 Election tacite
 
@@ -991,7 +1015,7 @@ Pour l'élection du Conseil d'Etat, ne peuvent être candidates que les personne
 
 ## 5.4 Modalités de vote
 
-###### Art. 131 Expression du vote
+###### Art. 131 Expression du vote pour l’élection du Conseil d’Etat \*
 
 <sup>1</sup> Le citoyen exerce son droit de vote en se servant soit d'un bulletin imprimé, soit d'un bulletin blanc officiel.
 
@@ -1001,13 +1025,21 @@ Pour l'élection du Conseil d'Etat, ne peuvent être candidates que les personne
 
 <sup>4</sup> S'il utilise le bulletin blanc officiel, il doit le remplir de sa main.
 
+###### Art. 131a \* Expression du vote pour l’élection du Conseil des Etats
+
+<sup>1</sup> Le citoyen exerce son droit de vote en se servant du bulletin unique officiel.
+
+<sup>2</sup> Le citoyen attribue ses suffrages aux personnes candidates en apposant de sa main une croix dans la case figurant à côté de leur nom.
+
+<sup>3</sup> Le bulletin unique officiel est nul s’il comporte plus de cases cochées qu'il y a de personnes à élire.
+
 ###### Art. 132 Nombre de suffrages
 
 <sup>1</sup> Au premier et au deuxième tour, le citoyen dispose d'autant de suffrages qu'il y a de sièges à repourvoir.
 
 <sup>2</sup> Dans tous les cas, on ne peut voter que pour les personnes figurant sur l'une des listes valablement déposée. Le suffrage donné à une personne qui n'y figure pas est nul. Demeurent réservés les articles 125 et 130.
 
-###### Art. 133 Epuration des votes
+###### Art. 133 Epuration des votes pour l’élection du Conseil d’Etat \*
 
 <sup>1</sup> Si un bulletin porte plus de noms qu'il y a de personnes à élire, le bureau de dépouillement biffe ceux qui sont de trop en commençant par les noms inscrits au verso du bulletin. La radiation s'opère de bas en haut. \*
 
@@ -1035,7 +1067,7 @@ Pour l'élection du Conseil d'Etat, ne peuvent être candidates que les personne
 
 <sup>1</sup> Les députés et les députés-suppléants sont élus directement par le peuple selon le système de la représentation bi-proportionnelle. \*
 
-<sup>2</sup> L'élection des députés et des députés-suppléants se fait selon des scrutins séparés. \*
+<sup>2</sup> L'élection des députés et des députés-suppléants se fait sur le même bulletin de vote selon des scrutins séparés. \*
 
 <sup>3</sup> Sous peine de nullité, la liste doit renfermer au moins la candidature d'un député et d'un député-suppléant. \*
 
@@ -1670,7 +1702,7 @@ Les listes déposées doivent être signées préalablement par les candidats et
 
 ###### Art. 210 Elections de remplacement en système majoritaire
 
-<sup>1</sup> Les élections de remplacement, en système majoritaire, sont précédées d'un dépôt de liste obligatoire de candidature au greffe communal, au plus tard le deuxième mardi qui précède l'élection à 12 heures. \*
+<sup>1</sup> Les élections de remplacement, en système majoritaire, sont précédées d'un dépôt de liste obligatoire de candidature au greffe communal, au plus tard le troisième mardi qui précède l'élection à 12 heures. \*
 
 <sup>2</sup> Pour le surplus, les dispositions régissant l'élection au système majoritaire sont applicables.
 
@@ -1741,6 +1773,50 @@ Les listes déposées doivent être signées préalablement par les candidats et
 <sup>1</sup> Le Conseil d'Etat peut infliger une amende jusqu'à 5'000 francs au maximum aux membres des autorités communales, aux fonctionnaires et employés communaux ainsi qu'aux membres des bureaux électoraux et de dépouillement qui violent les devoirs de fonction que leur imposent la présente loi et ses dispositions d'application, soit intentionnellement, soit par négligence grave. \*
 
 <sup>2</sup> Les procédures pénales administratives sont régies par la loi sur la procédure et juridiction administrative ainsi que par les dispositions du code de procédure pénale.
+
+# 8a Transparence du financement de la vie politique \*
+
+###### Art. 221a \* Partis politiques
+
+<sup>1</sup> Tout parti politique représenté au Grand Conseil tient à disposition:
+
+- a) ses comptes annuels et la liste de ses donateurs, avant le 30 juin;
+- b) ses comptes de campagne et la liste de ses donateurs, dans les 180 jours après le scrutin.
+
+<sup>2</sup> Chaque liste des donateurs doit mentionner:
+
+- a) la raison sociale des personnes morales ayant procédé à un don d’un montant total supérieur à 5'000 francs en sa faveur avec le montant de chaque don perçu;
+- b) le nom et le prénom des personnes physiques ayant procédé à un don d'un montant total supérieur à 5'000 francs en sa faveur avec le montant de chaque don perçu.
+
+<sup>3</sup> Constituent des dons au sens de la présente disposition les versements en espèces et les prestations en nature. Les prestations bénévoles ne sont pas prises en considération.
+
+<sup>4</sup> Les dons dont l’auteur ne peut être identifié sont interdits. Ils doivent être remboursés ou remis à une personne morale poursuivant un but d’utilité publique. Dans ces cas, une pièce justificative doit être établie.
+
+<sup>5</sup> Les documents sont consultables sur une période de 60 jours.
+
+###### Art. 221b \* Comités de campagne et organisations
+
+<sup>1</sup> Tout comité de campagne ou organisation prenant part de façon significative à des campagnes électorales ou de votations au niveau cantonal tient à disposition, dans les 180 jours après le scrutin, ses comptes de campagne et la liste de ses donateurs.
+
+<sup>2</sup> L’article 221a alinéas 2 à 5 s’applique par analogie.
+
+<sup>3</sup> Les prestations effectuées par du personnel employé par le comité de campagne ou l’organisation doivent être chiffrées dans les comptes.
+
+<sup>4</sup> Pour les initiatives et les référendums, la période de référence débute le jour de l'ouverture du délai de récolte des signatures; dans les autres cas, le décompte repose sur les 12 mois précédant la votation.
+
+###### Art. 221c \* Candidat aux élections cantonales
+
+<sup>1</sup> Tout candidat à l’élection au Conseil d’Etat ou au Conseil des Etats tient à disposition, dans les 180 jours après le scrutin, la liste de ses donateurs.
+
+<sup>2</sup> L’article 221a alinéas 2 à 5 s’applique par analogie.
+
+###### Art. 221d \* Accès aux informations
+
+<sup>1</sup> Les informations devant être tenues à disposition en vertu des articles 221a à 221c doivent être communiquées, dans un délai de 10 jours, à tout intéressé qui en fait la demande écrite auprès des personnes visées par ces dispositions. Si celles-ci ne donnent pas suite à la demande dans le délai utile, l’intéressé peut saisir le préposé à la protection des données et à la transparence, qui ouvre une procédure de médiation au sens de la LIPDA.
+
+###### Art. 221e \* Amendes
+
+<sup>1</sup> Sur requête du préposé à la protection des données et à la transparence, le Conseil d’Etat peut infliger une amende jusqu’à 10'000 francs au maximum aux personnes mentionnées aux articles 221a, 221b et 221c, ou à leurs membres, qui refusent de transmettre à tout intéressé les comptes ou la liste des donateurs, ou qui transmettent des informations erronées ou incomplètes.
 
 # 9 Dispositions finales et transitoires
 
@@ -1995,6 +2071,38 @@ RCV BO/Abl. 29/2004, 52/2004
 | 14.12.2017 | 01.07.2018 | Art. 210 al. 1 | modifié | BO/Abl. 3/2018, 24/2018 |
 | 14.12.2017 | 01.07.2018 | Art. 221 al. 1 | modifié | BO/Abl. 3/2018, 24/2018 |
 | 17.06.2020 | 01.11.2020 | Art. 127 al. 4 | modifié | RO/AGS 2020-080, 2020-081 |
+| 17.11.2022 | 01.04.2023 | Art. 48 al. 1 | modifié | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 48 al. 2 | modifié | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 48 al. 3 | introduit | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 50 al. 1 | modifié | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 52 al. 3 | introduit | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 52a | introduit | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 55 al. 1, a) | modifié | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 56 al. 1 | modifié | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 73 al. 1 | modifié | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 77 al. 1, i) | modifié | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 77 al. 1, n) | modifié | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 77 al. 1, o) | introduit | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 78 al. 1 | modifié | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 122 | titre modifié | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 122 al. 1 | modifié | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 122 al. 4 | abrogé | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 123 | titre modifié | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 123a | introduit | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 123b | introduit | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 128 al. 3 | abrogé | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 128 al. 4 | modifié | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 131 | titre modifié | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 131a | introduit | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 133 | titre modifié | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 136 al. 2 | modifié | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 210 al. 1 | modifié | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Titre 8a | introduit | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 221a | introduit | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 221b | introduit | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 221c | introduit | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 221d | introduit | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 221e | introduit | RO/AGS 2023-038, 2023-039 |
 
 # Tableau des modifications par disposition
 
@@ -2026,9 +2134,17 @@ RCV BO/Abl. 29/2004, 52/2004
 | Art. 34 al. 1 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
 | Art. 37 al. 1 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
 | Art. 45 al. 4 | 12.12.2007 | 01.04.2008 | introduit | BO/Abl. 51/2007, 13/2008 |
+| Art. 48 al. 1 | 17.11.2022 | 01.04.2023 | modifié | RO/AGS 2023-038, 2023-039 |
+| Art. 48 al. 2 | 17.11.2022 | 01.04.2023 | modifié | RO/AGS 2023-038, 2023-039 |
+| Art. 48 al. 3 | 17.11.2022 | 01.04.2023 | introduit | RO/AGS 2023-038, 2023-039 |
+| Art. 50 al. 1 | 17.11.2022 | 01.04.2023 | modifié | RO/AGS 2023-038, 2023-039 |
+| Art. 52 al. 3 | 17.11.2022 | 01.04.2023 | introduit | RO/AGS 2023-038, 2023-039 |
+| Art. 52a | 17.11.2022 | 01.04.2023 | introduit | RO/AGS 2023-038, 2023-039 |
+| Art. 55 al. 1, a) | 17.11.2022 | 01.04.2023 | modifié | RO/AGS 2023-038, 2023-039 |
 | Art. 55 al. 1, c) | 12.12.2007 | 01.04.2008 | modifié | BO/Abl. 51/2007, 13/2008 |
 | Art. 55 al. 2 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
 | Art. 56 al. 1 | 12.12.2007 | 01.04.2008 | modifié | BO/Abl. 51/2007, 13/2008 |
+| Art. 56 al. 1 | 17.11.2022 | 01.04.2023 | modifié | RO/AGS 2023-038, 2023-039 |
 | Art. 56 al. 2 | 12.12.2007 | 01.04.2008 | introduit | BO/Abl. 51/2007, 13/2008 |
 | Art. 56 al. 2 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
 | Art. 59 al. 2 | 12.12.2007 | 01.04.2008 | modifié | BO/Abl. 51/2007, 13/2008 |
@@ -2041,12 +2157,17 @@ RCV BO/Abl. 29/2004, 52/2004
 | Art. 72 al. 3 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
 | Art. 73 al. 1 | 12.12.2007 | 01.04.2008 | modifié | BO/Abl. 51/2007, 13/2008 |
 | Art. 73 al. 1 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 73 al. 1 | 17.11.2022 | 01.04.2023 | modifié | RO/AGS 2023-038, 2023-039 |
 | Art. 73 al. 2 | 12.12.2007 | 01.04.2008 | introduit | BO/Abl. 51/2007, 13/2008 |
 | Art. 73 al. 3 | 12.12.2007 | 01.04.2008 | introduit | BO/Abl. 51/2007, 13/2008 |
 | Art. 73 al. 3 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
 | Art. 77 al. 1, g) | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 77 al. 1, i) | 17.11.2022 | 01.04.2023 | modifié | RO/AGS 2023-038, 2023-039 |
 | Art. 77 al. 1, j) | 14.12.2017 | 01.07.2018 | abrogé | BO/Abl. 3/2018, 24/2018 |
+| Art. 77 al. 1, n) | 17.11.2022 | 01.04.2023 | modifié | RO/AGS 2023-038, 2023-039 |
+| Art. 77 al. 1, o) | 17.11.2022 | 01.04.2023 | introduit | RO/AGS 2023-038, 2023-039 |
 | Art. 77 al. 3 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 78 al. 1 | 17.11.2022 | 01.04.2023 | modifié | RO/AGS 2023-038, 2023-039 |
 | Art. 80 al. 2 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
 | Art. 98 al. 1 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
 | Art. 100 al. 1 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
@@ -2055,7 +2176,13 @@ RCV BO/Abl. 29/2004, 52/2004
 | Art. 118 al. 1 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
 | Art. 118 al. 2 | 12.12.2007 | 01.04.2008 | modifié | BO/Abl. 51/2007, 13/2008 |
 | Art. 118 al. 4 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 122 | 17.11.2022 | 01.04.2023 | titre modifié | RO/AGS 2023-038, 2023-039 |
+| Art. 122 al. 1 | 17.11.2022 | 01.04.2023 | modifié | RO/AGS 2023-038, 2023-039 |
 | Art. 122 al. 4 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 122 al. 4 | 17.11.2022 | 01.04.2023 | abrogé | RO/AGS 2023-038, 2023-039 |
+| Art. 123 | 17.11.2022 | 01.04.2023 | titre modifié | RO/AGS 2023-038, 2023-039 |
+| Art. 123a | 17.11.2022 | 01.04.2023 | introduit | RO/AGS 2023-038, 2023-039 |
+| Art. 123b | 17.11.2022 | 01.04.2023 | introduit | RO/AGS 2023-038, 2023-039 |
 | Art. 125 al. 2 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
 | Art. 126 al. 1 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
 | Art. 127 al. 2 | 12.12.2007 | 01.04.2008 | modifié | BO/Abl. 51/2007, 13/2008 |
@@ -2065,7 +2192,12 @@ RCV BO/Abl. 29/2004, 52/2004
 | Art. 127 al. 2, b) | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
 | Art. 127 al. 4 | 17.06.2020 | 01.11.2020 | modifié | RO/AGS 2020-080, 2020-081 |
 | Art. 128 al. 1 | 12.12.2007 | 01.04.2008 | modifié | BO/Abl. 51/2007, 13/2008 |
+| Art. 128 al. 3 | 17.11.2022 | 01.04.2023 | abrogé | RO/AGS 2023-038, 2023-039 |
+| Art. 128 al. 4 | 17.11.2022 | 01.04.2023 | modifié | RO/AGS 2023-038, 2023-039 |
 | Art. 130 al. 2 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 131 | 17.11.2022 | 01.04.2023 | titre modifié | RO/AGS 2023-038, 2023-039 |
+| Art. 131a | 17.11.2022 | 01.04.2023 | introduit | RO/AGS 2023-038, 2023-039 |
+| Art. 133 | 17.11.2022 | 01.04.2023 | titre modifié | RO/AGS 2023-038, 2023-039 |
 | Art. 133 al. 1 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
 | Art. 135 al. 2 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
 | Art. 136 | 14.12.2017 | 01.07.2018 | titre modifié | BO/Abl. 3/2018, 24/2018 |
@@ -2073,6 +2205,7 @@ RCV BO/Abl. 29/2004, 52/2004
 | Art. 136 al. 1 | 09.03.2016 | 09.04.2017 | modifié | BO/Abl. 15/2016 |
 | Art. 136 al. 1 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
 | Art. 136 al. 2 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 136 al. 2 | 17.11.2022 | 01.04.2023 | modifié | RO/AGS 2023-038, 2023-039 |
 | Art. 136 al. 3 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
 | Art. 136a | 09.03.2016 | 08.04.2016 | introduit | BO/Abl. 15/2016 |
 | Art. 136a | 09.03.2016 | 09.04.2017 | abrogé | BO/Abl. 15/2016 |
@@ -2217,5 +2350,12 @@ RCV BO/Abl. 29/2004, 52/2004
 | Art. 208 al. 1 | 12.12.2007 | 01.04.2008 | modifié | BO/Abl. 51/2007, 13/2008 |
 | Art. 208a | 12.12.2007 | 01.04.2008 | introduit | BO/Abl. 51/2007, 13/2008 |
 | Art. 210 al. 1 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Art. 210 al. 1 | 17.11.2022 | 01.04.2023 | modifié | RO/AGS 2023-038, 2023-039 |
 | Art. 221 al. 1 | 14.12.2017 | 01.07.2018 | modifié | BO/Abl. 3/2018, 24/2018 |
+| Titre 8a | 17.11.2022 | 01.04.2023 | introduit | RO/AGS 2023-038, 2023-039 |
+| Art. 221a | 17.11.2022 | 01.04.2023 | introduit | RO/AGS 2023-038, 2023-039 |
+| Art. 221b | 17.11.2022 | 01.04.2023 | introduit | RO/AGS 2023-038, 2023-039 |
+| Art. 221c | 17.11.2022 | 01.04.2023 | introduit | RO/AGS 2023-038, 2023-039 |
+| Art. 221d | 17.11.2022 | 01.04.2023 | introduit | RO/AGS 2023-038, 2023-039 |
+| Art. 221e | 17.11.2022 | 01.04.2023 | introduit | RO/AGS 2023-038, 2023-039 |
 | Art. 224 al. 2 | 12.12.2007 | 01.04.2008 | introduit | BO/Abl. 51/2007, 13/2008 |

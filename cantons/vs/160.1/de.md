@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "160.1"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2020-11-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/160.1/versions/2718/show_as_json"
+version: "2023-04-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/160.1/versions/3202/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19034"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die politischen Rechte
 
 (kGPR)
 
-vom 13.05.2004 (Stand 01.11.2020)
+vom 13.05.2004 (Stand 01.04.2023)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -353,9 +353,11 @@ verordnet:
 
 ###### Art. 48 Stimmzettel und Erläuterungen
 
-<sup>1</sup> Für alle kantonalen Abstimmungen lässt der Staatsrat amtliche Stimmzettel erstellen sowie eine kurze Erläuterung, die objektiv zu sein hat, und ebenfalls die Argumente der im Grossen Rat vertretenen bedeutenden Minderheiten enthalten muss, sowie im Fall von Referenden die Argumente des oder der Referendumskomitees.
+<sup>1</sup> Für alle kantonalen Abstimmungen lässt der Staatsrat amtliche Stimmzettel erstellen sowie eine kurze Erläuterung, die den Text, über den abgestimmt werden soll, sowie den genauen Wortlaut der auf dem Stimmzettel gestellten Frage enthält. \*
 
-<sup>2</sup> Bei Volksinitiativen lässt der Staatsrat nötigenfalls die Empfehlungen des Grossen Rates drucken. Diese berücksichtigen ebenfalls die Argumente der Initianten.
+<sup>2</sup> Die Erläuterung hat objektiv zu sein und muss auch die Argumente der im Grossen Rat vertretenen bedeutenden Minderheiten darlegen. Bei Volksinitiativen lässt der Staatsrat nötigenfalls die Empfehlungen oder die Vormeinung des Grossen Rates abdrucken. \*
+
+<sup>3</sup> Bei Volksinitiativen oder Referenden übermittelt das Komitee dem betreffenden Departement innert der von diesem gesetzten Frist einen kurzen Text mit seinen Argumenten. Der Staatsrat übernimmt diesen in seiner Erläuterung. Er kann nach Anhörung des Komitees ehrverletzende, offensichtlich wahrheitswidrige, das Thema verfehlende oder zu lange Äusserungen ändern oder zurückweisen. \*
 
 ###### Art. 49 Berichtigung von Tatsachenwidrigkeiten
 
@@ -365,7 +367,7 @@ verordnet:
 
 ###### Art. 50 Kommunale Bestimmungen
 
-<sup>1</sup> Die Gemeinden können mittels eines Organisationsreglements die Fragen der Information der Stimmbürger bei kommunalen Abstimmungen regeln. Andernfalls kann der Gemeinderat die Artikel 48 und 49 des vorliegenden Gesetzes analog anwenden.
+<sup>1</sup> Die Artikel 48 und 49 des vorliegenden Gesetzes sind für kommunale Abstimmungen, die nach dem vorliegenden Gesetz durchgeführt werden, analog anzuwenden. \*
 
 ### 2.3.3 Kantonale Wahlen
 
@@ -382,7 +384,13 @@ verordnet:
 
 <sup>2</sup> Die Listenvertreter können zum Selbstkostenpreis bei der Staatskanzlei zusätzliche gedruckte Wahlzettel beziehen. Die politischen Parteien und Gruppierungen dürfen selbst keine solchen drucken.
 
+<sup>3</sup> Die vorliegende Bestimmung gilt nicht für die Ständeratswahl. \*
+
 ### 2.3.4 Kommunale Wahlen
+
+###### Art. 52a \* Erläuterung
+
+<sup>1</sup> Vor jeder Gesamterneuerungswahl der Gemeindebehörden erstellt der Gemeinderat eine kurze Erläuterung.
 
 ###### Art. 53 Wahlzettel
 
@@ -406,7 +414,7 @@ verordnet:
 
 <sup>1</sup> Vor jeder Wahl oder Abstimmung adressieren die Gemeinden persönlich an jeden Stimmbürger:
 
-- a) einen Stimmzettel oder, im Fall von Wahlen, ein Exemplar jedes gedruckten Wahlzettels sowie einen leeren amtlichen Wahlzettel;
+- a) \* einen Stimmzettel oder im Fall von Wahlen ein Exemplar jedes gedruckten Wahlzettels und einen leeren amtlichen Wahlzettel, oder den einzigen amtlichen Wahlzettel;
 - b) die Erläuterung bei einer Wahl;
 - c) \* die Abstimmungstexte sowie die erläuternde Botschaft des Staatsrats oder die Empfehlungen des Grossen Rates bei einer Abstimmung;
 - d) einen Übermittlungsumschlag;
@@ -417,7 +425,7 @@ verordnet:
 
 ###### Art. 56 Frist
 
-<sup>1</sup> Die Gemeinden sorgen dafür, dass alle Stimmbürger spätestens 15 Tage vor der Wahl oder Abstimmung alle Dokumente erhalten. Diese Frist wird für die zweiten Wahlgänge auf fünf Tage herabgesetzt. \*
+<sup>1</sup> Die Gemeinden sorgen dafür, dass alle Stimmbürger spätestens 15 Tage vor der Wahl oder Abstimmung alle Dokumente erhalten. Diese Frist wird für die zweiten Wahlgänge auf 8 Tage herabgesetzt. \*
 
 <sup>2</sup> Finden am gleichen Tag ein eidgenössischer und ein kantonaler Urnengang statt, erfolgt die Zustellung des Stimmmaterials an die Stimmbürger gleichzeitig gemäss den bundesrechtlichen Fristen. \*
 
@@ -541,7 +549,7 @@ verordnet:
 
 ###### Art. 73 Teilauszählung
 
-<sup>1</sup> Für alle eidgenössischen, kantonalen und kommunalen Wahlen und Abstimmungen nimmt das Auszählbüro nach Schluss der brieflichen Stimmabgabe sowie jener durch Hinterlegung, aber vor der Öffnung der Stimmbüros, eine Teilauszählung vor. \*
+<sup>1</sup> Für alle eidgenössischen, kantonalen und kommunalen Wahlen und Abstimmungen nimmt das Auszählbüro vor der Öffnung der Stimmbüros eine Teilauszählung vor. Mit der Teilauszählung kann ab dem Donnerstag vor dem Urnengang begonnen werden. \*
 
 <sup>2</sup> Die Verordnung bestimmt die Modalitäten der Teilauszählung, insbesondere die getrennte Zählung der brieflichen Stimmabgaben und der Stimmabgaben durch Hinterlegung auf der Gemeinde. \*
 
@@ -583,12 +591,13 @@ verordnet:
 - f) wenn sie gedruckt sind und nicht mit einer offiziellen hinterlegten Liste übereinstimmen;
 - g) \* wenn sie mit Listenbezeichnung oder Listennummer keinen Namen eines im Wahlkreis vorgeschlagenen Kandidaten tragen;
 - h) wenn sie nicht erlauben, den Willen des Stimmbürgers klar festzustellen;
-- i) wenn sie bei der Wahl eines einzigen Mitglieds einer Behörde mehr als einen Namen enthalten;
+- i) \* wenn sie bei der Wahl eines einzigen Mitglieds einer Behörde mehr als einen Namen enthalten; vorbehalten bleibt die Ständeratswahl (einziger amtlicher Wahlzettel);
 - j) \* …
 - k) wenn sie nicht für die betreffende Wahl oder Abstimmung bestimmt sind;
 - l) wenn sie keinen lesbaren Namen enthalten;
 - m) wenn alle Stimmen ungültig sind;
-- n) wenn sie sich in nicht den Vorschriften entsprechenden Übermittlungsumschlägen befinden.
+- n) \* wenn sie sich in nicht den Vorschriften entsprechenden Übermittlungsumschlägen befinden;
+- o) \* wenn bei der Ständeratswahl auf dem einzigen amtlichen Wahlzettel mehr Kästchen angekreuzt sind, als Personen zu wählen sind.
 
 <sup>2</sup> Die Stimmkuverts, welche keinen Stimmzettel enthalten, werden einem ungültigen Stimmzettel gleichgestellt.
 
@@ -596,7 +605,7 @@ verordnet:
 
 ###### Art. 78 Leere Stimmzettel
 
-<sup>1</sup> Leer sind jene Stimmzettel, die keinen Namen einer kandidierenden Person oder keine Antwort auf die gestellte Frage enthalten. Enthält ein Stimmzettel mehr als eine Frage, so werden die unbeantworteten Fragen als leere Stimmen erklärt.
+<sup>1</sup> Leer sind jene Stimmzettel, die keinen Namen einer kandidierenden Person oder kein Kreuz (einziger amtlicher Wahlzettel) oder keine Antwort auf die gestellte Frage enthalten. Enthält ein Stimmzettel mehr als eine Frage, so werden die unbeantworteten Fragen als leere Stimmen erklärt. \*
 
 ###### Art. 79 Streichung und Aufbewahrung des Stimmmaterials
 
@@ -918,19 +927,34 @@ verordnet:
 
 <sup>1</sup> Die Stimmbürger des Kantons können von den Listen der Kandidaturen und den Namen der Listenunterzeichner auf der Staatskanzlei Kenntnis nehmen.
 
-###### Art. 122 Wahlzettel
+###### Art. 122 Wahlzettel für die Staatsratswahl \*
 
-<sup>1</sup> Ein Wahlzettel kann nicht mehr Namen enthalten als Personen zu wählen sind.
+<sup>1</sup> Ein Wahlzettel darf nicht mehr Namen enthalten, als Personen zu wählen sind. \*
 
 <sup>2</sup> Eine politische Partei oder Gruppierung kann auf dem Wahlzettel die Bezeichnung der politischen Partei oder Gruppierung anbringen lassen.
 
 <sup>3</sup> Eine Person darf nicht auf mehr als einem gedruckten Wahlzettel stehen.
 
-<sup>4</sup> Die Kandidaten von zwei oder mehreren hinterlegten Listen können einstimmig übereinkommen, auf ein und demselben Wahlzettel zu stehen. Diese Zustimmung muss der Staatskanzlei spätestens am achten Montag vor der Wahl bis 14 Uhr schriftlich abgegeben werden. \*
+<sup>4</sup> … \*
 
-###### Art. 123 Druck der Wahlzettel
+###### Art. 123 Druck der Wahlzettel für die Staatsratswahl \*
 
 <sup>1</sup> Die Staatskanzlei lässt die Wahlzettel jeder hinterlegten Liste sowie einen leeren amtlichen Wahlzettel drucken. Nur diese gedruckten oder leeren amtlichen Wahlzettel sind gültig.
+
+###### Art. 123a \* Einziger amtlicher Wahlzettel für die Ständeratswahl
+
+<sup>1</sup> Der einzige amtliche Wahlzettel enthält die kandidierenden Personen.
+
+<sup>2</sup> Die kandidierenden Personen werden in folgender Reihenfolge aufgeführt:
+
+- a) bisherige Amtsinhaber in alphabetischer Reihenfolge;
+- b) die anderen kandidierenden Personen in alphabetischer Reihenfolge.
+
+<sup>3</sup> Auf dem einzigen Wahlzettel ist die maximale Anzahl Kandidaten angegeben, denen der Wähler seine Stimme geben kann, indem er das oder die entsprechenden Kästchen ankreuzt.
+
+###### Art. 123b \* Druck des einzigen amtlichen Wahlzettels für die Ständeratswahl
+
+<sup>1</sup> Die Staatskanzlei lässt den einzigen amtlichen Wahlzettel drucken. Nur diese gedruckten amtlichen Wahlzettel sind gültig.
 
 ###### Art. 124 Bestimmung der Gewählten
 
@@ -973,9 +997,9 @@ Kandidaten für die Staatsratswahlen dürfen nur jene Personen sein, welche die 
 
 <sup>2</sup> Eine Liste darf nicht mehr Kandidatennamen aufweisen als Mitglieder zu wählen sind. Die Kandidaturen, die nicht von einer Bestätigung einer Gemeinde über die Stimmberechtigung und von der Annahmeerklärung begleitet sind, sowie die nicht wählbaren oder überzähligen Personen werden von der Staatskanzlei von Amtes wegen gestrichen.
 
-<sup>3</sup> Die Kandidaten von zwei oder mehreren Listen können einstimmig übereinkommen, auf ein und demselben Wahlzettel zu stehen. Diese Annahme muss spätestens am Dienstag nach dem ersten Wahlgang um 18 Uhr schriftlich gegenüber der Staatskanzlei erklärt werden.
+<sup>3</sup> … \*
 
-<sup>4</sup> Im Übrigen sind die Artikel 117 bis 123 anwendbar.
+<sup>4</sup> Im Übrigen sind die Artikel 117 bis 123b anwendbar. \*
 
 ###### Art. 129 Stille Wahl
 
@@ -991,7 +1015,7 @@ Kandidaten für die Staatsratswahlen dürfen nur jene Personen sein, welche die 
 
 ## 5.4 Modalitäten der Stimmabgabe
 
-###### Art. 131 Stimmabgabe
+###### Art. 131 Stimmabgabe bei der Staatsratswahl \*
 
 <sup>1</sup> Der Stimmbürger übt sein Stimmrecht aus, indem er sich entweder eines gedruckten Wahlzettels, oder eines leeren amtlichen Wahlzettels bedient.
 
@@ -1001,13 +1025,21 @@ Kandidaten für die Staatsratswahlen dürfen nur jene Personen sein, welche die 
 
 <sup>4</sup> Benutzt er den leeren amtlichen Wahlzettel, muss er ihn von Hand ausfüllen.
 
+###### Art. 131a \* Stimmabgabe bei der Ständeratswahl
+
+<sup>1</sup> Der stimmberechtigte Bürger übt sein Stimmrecht unter Verwendung des einzigen amtlichen Wahlzettels aus.
+
+<sup>2</sup> Der stimmberechtigte Bürger gibt seine Stimmen den kandidierenden Personen, indem er von Hand das Kästchen neben ihrem Namen ankreuzt.
+
+<sup>3</sup> Der einzige amtliche Wahlzettel ist ungültig, wenn er mehr angekreuzte Kästchen aufweist, als Personen zu wählen sind.
+
 ###### Art. 132 Anzahl Stimmen
 
 <sup>1</sup> Im ersten und zweiten Wahlgang verfügt der Stimmbürger über so viele Stimmen wie es Sitze zu verteilen gibt.
 
 <sup>2</sup> In allen Fällen darf nur für Personen gestimmt werden, die auf einer der gültig hinterlegten Listen aufgeführt sind. Die Stimme, die einer Person gegeben wird, die nicht auf einer Liste aufgeführt ist, ist ungültig. Vorbehalten bleiben die Artikel 125 und 130.
 
-###### Art. 133 Bereinigung der Stimmen
+###### Art. 133 Bereinigung der Stimmen bei der Staatsratswahl \*
 
 <sup>1</sup> Trägt ein Wahlzettel mehr Namen als es zu wählende Personen gibt, so streicht das Auszählbüro die Überzähligen, indem es mit den Namen auf der Rückseite des Wahlzettels beginnt. Die Streichung erfolgt von unten nach oben. \*
 
@@ -1035,7 +1067,7 @@ Kandidaten für die Staatsratswahlen dürfen nur jene Personen sein, welche die 
 
 <sup>1</sup> Die Abgeordneten und die Suppleanten werden nach dem System der doppelt-proportionalen Zuteilung direkt vom Volk gewählt. \*
 
-<sup>2</sup> Die Wahl der Abgeordneten und der Suppleanten findet in getrennten Urnengängen statt. \*
+<sup>2</sup> Die Wahl der Abgeordneten und der Suppleanten erfolgt auf dem gleichen Wahlzettel in getrennten Urnengängen. \*
 
 <sup>3</sup> Unter Nichtigkeitsstrafe muss die Liste mindestens die Kandidatur eines Abgeordneten und eines Suppleanten enthalten. \*
 
@@ -1670,7 +1702,7 @@ Die hinterlegten Listen müssen von den Kandidaten vorgängig unterzeichnet sein
 
 ###### Art. 210 Ergänzungswahlen beim Majorzsystem
 
-<sup>1</sup> Den Ergänzungswahlen beim Majorzsystem geht die obligatorische Hinterlegung der Kandidatenliste bei der Gemeindekanzlei spätestens am zweiten Dienstag vor der Wahl um 12 Uhr voraus. \*
+<sup>1</sup> Den Ergänzungswahlen im Majorzsystem geht die obligatorische Hinterlegung der Kandidatenliste bei der Gemeindekanzlei spätestens am dritten Dienstag vor der Wahl um 12 Uhr voraus. \*
 
 <sup>2</sup> Im Übrigen finden die Bestimmungen über die Wahl im Majorzsystem Anwendung.
 
@@ -1741,6 +1773,50 @@ Die hinterlegten Listen müssen von den Kandidaten vorgängig unterzeichnet sein
 <sup>1</sup> Der Staatsrat kann den Mitgliedern der kommunalen Behörden, den kommunalen Beamten und Angestellten sowie den Mitgliedern der Wahl- und Auszählbüros, welche die ihnen vom vorliegenden Gesetz und seinen Ausführungsbestimmungen auferlegten Amtspflichten vorsätzlich oder grobfahrlässig verletzen, eine Busse bis höchstens 5'000 Franken auferlegen. \*
 
 <sup>2</sup> Die administrativen Strafverfahren werden vom Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege sowie von der Strafprozessordnung geregelt.
+
+# 8a Transparenz bei der Finanzierung des politischen Lebens \*
+
+###### Art. 221a \* Politische Parteien
+
+<sup>1</sup> Jede politische Partei, die im Grossen Rat vertreten ist, hält zur Verfügung:
+
+- a) ihre Jahresrechnung und die Liste ihrer Spender, vor dem 30. Juni;
+- b) ihre Kampagnenrechnung und die Liste ihrer Spender, innert 180 Tagen nach dem Urnengang.
+
+<sup>2</sup> Jede Liste der Spender muss enthalten:
+
+- a) die Firma der juristischen Personen, die einen Gesamtbetrag von mehr als 5’000 Franken zu Gunsten der Partei gespendet haben, unter Angabe jedes gespendeten Betrags;
+- b) Name und Vorname der natürlichen Personen, die einen Gesamtbetrag von mehr als 5’000 Franken zu Gunsten der Partei gespendet haben, unter Angabe jedes gespendeten Betrags.
+
+<sup>3</sup> Als Spenden im Sinne der vorliegenden Bestimmung gelten Geldzuwendungen und Naturalleistungen. Freiwilligenarbeit wird nicht berücksichtigt.
+
+<sup>4</sup> Spenden, die von Spendern stammen, die nicht identifiziert werden können, sind verboten. Sie müssen zurückbezahlt oder einer juristischen Person, die einen gemeinnützigen Zweck verfolgt, übergeben werden. In diesen Fällen muss ein entsprechender Beleg erstellt werden.
+
+<sup>5</sup> Die Dokumente können während 60 Tagen eingesehen werden.
+
+###### Art. 221b \* Kampagnenkomitees und Organisationen
+
+<sup>1</sup> Jedes Kampagnenkomitee oder jede Organisation, die massgeblich an Wahl- oder Abstimmungskampagnen auf kantonaler Ebene beteiligt ist, hält innert 180 Tagen nach dem Urnengang seine/ihre Kampagnenrechnung und die Liste seiner/ihrer Spender zur Verfügung.
+
+<sup>2</sup> Artikel 221a Absätze 2 bis 5 gilt sinngemäss.
+
+<sup>3</sup> Leistungen, die von Personal erbracht werden, das vom Kampagnenkomitee oder von der Organisation angestellt wurde, müssen in der Rechnung beziffert werden.
+
+<sup>4</sup> Für Initiativen und Referenden beginnt der Referenzzeitraum mit der Eröffnung der Frist für die Unterschriftensammlung; in den anderen Fällen beruht die Zählung auf den 12 Monaten vor der Abstimmung.
+
+###### Art. 221c \* Kandidaten für kantonale Wahlen
+
+<sup>1</sup> Jeder Kandidat für die Staatsrats- oder Ständeratswahl hält innert 180 Tagen nach dem Wahlgang die Liste seiner Spender zur Verfügung.
+
+<sup>2</sup> Artikel 221a Absätze 2 bis 5 gilt sinngemäss.
+
+###### Art. 221d \* Zugang zu Informationen
+
+<sup>1</sup> Die gemäss den Artikeln 221a bis 221c zur Verfügung zu haltenden Informationen müssen innert 10 Tagen jedem Interessierten mitgeteilt werden, der ein schriftliches Gesuch an die in diesen Bestimmungen genannten Personen stellt. Leisten diese Personen dem Gesuch nicht innert nützlicher Frist Folge, kann sich der Interessierte an den Datenschutz- und Öffentlichkeitsbeauftragten wenden, der ein Schlichtungsverfahren gemäss GIDA einleitet.
+
+###### Art. 221e \* Bussen
+
+<sup>1</sup> Auf Gesuch des Datenschutz- und Öffentlichkeitsbeauftragten hin kann der Staatsrat den in den Artikeln 221a, 221b und 221c genannten Personen oder deren Mitgliedern, die sich weigern, Interessierten die Rechnungen oder die Liste der Spender zuzustellen, oder die falsche oder unvollständige Informationen zustellen, eine Busse bis zu maximal 10’000 Franken auferlegen.
 
 # 9 Schluss- und Übergangsbestimmungen
 
@@ -1995,6 +2071,38 @@ CSW BO/Abl. 29/2004, 52/2004
 | 14.12.2017 | 01.07.2018 | Art. 210 Abs. 1 | geändert | BO/Abl. 3/2018, 24/2018 |
 | 14.12.2017 | 01.07.2018 | Art. 221 Abs. 1 | geändert | BO/Abl. 3/2018, 24/2018 |
 | 17.06.2020 | 01.11.2020 | Art. 127 Abs. 4 | geändert | RO/AGS 2020-080, 2020-081 |
+| 17.11.2022 | 01.04.2023 | Art. 48 Abs. 1 | geändert | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 48 Abs. 2 | geändert | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 48 Abs. 3 | eingefügt | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 50 Abs. 1 | geändert | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 52 Abs. 3 | eingefügt | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 52a | eingefügt | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 55 Abs. 1, a) | geändert | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 56 Abs. 1 | geändert | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 73 Abs. 1 | geändert | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 77 Abs. 1, i) | geändert | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 77 Abs. 1, n) | geändert | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 77 Abs. 1, o) | eingefügt | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 78 Abs. 1 | geändert | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 122 | Titel geändert | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 122 Abs. 1 | geändert | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 122 Abs. 4 | aufgehoben | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 123 | Titel geändert | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 123a | eingefügt | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 123b | eingefügt | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 128 Abs. 3 | aufgehoben | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 128 Abs. 4 | geändert | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 131 | Titel geändert | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 131a | eingefügt | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 133 | Titel geändert | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 136 Abs. 2 | geändert | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 210 Abs. 1 | geändert | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Titel 8a | eingefügt | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 221a | eingefügt | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 221b | eingefügt | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 221c | eingefügt | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 221d | eingefügt | RO/AGS 2023-038, 2023-039 |
+| 17.11.2022 | 01.04.2023 | Art. 221e | eingefügt | RO/AGS 2023-038, 2023-039 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -2026,9 +2134,17 @@ CSW BO/Abl. 29/2004, 52/2004
 | Art. 34 Abs. 1 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 37 Abs. 1 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 45 Abs. 4 | 12.12.2007 | 01.04.2008 | eingefügt | BO/Abl. 51/2007, 13/2008 |
+| Art. 48 Abs. 1 | 17.11.2022 | 01.04.2023 | geändert | RO/AGS 2023-038, 2023-039 |
+| Art. 48 Abs. 2 | 17.11.2022 | 01.04.2023 | geändert | RO/AGS 2023-038, 2023-039 |
+| Art. 48 Abs. 3 | 17.11.2022 | 01.04.2023 | eingefügt | RO/AGS 2023-038, 2023-039 |
+| Art. 50 Abs. 1 | 17.11.2022 | 01.04.2023 | geändert | RO/AGS 2023-038, 2023-039 |
+| Art. 52 Abs. 3 | 17.11.2022 | 01.04.2023 | eingefügt | RO/AGS 2023-038, 2023-039 |
+| Art. 52a | 17.11.2022 | 01.04.2023 | eingefügt | RO/AGS 2023-038, 2023-039 |
+| Art. 55 Abs. 1, a) | 17.11.2022 | 01.04.2023 | geändert | RO/AGS 2023-038, 2023-039 |
 | Art. 55 Abs. 1, c) | 12.12.2007 | 01.04.2008 | geändert | BO/Abl. 51/2007, 13/2008 |
 | Art. 55 Abs. 2 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 56 Abs. 1 | 12.12.2007 | 01.04.2008 | geändert | BO/Abl. 51/2007, 13/2008 |
+| Art. 56 Abs. 1 | 17.11.2022 | 01.04.2023 | geändert | RO/AGS 2023-038, 2023-039 |
 | Art. 56 Abs. 2 | 12.12.2007 | 01.04.2008 | eingefügt | BO/Abl. 51/2007, 13/2008 |
 | Art. 56 Abs. 2 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 59 Abs. 2 | 12.12.2007 | 01.04.2008 | geändert | BO/Abl. 51/2007, 13/2008 |
@@ -2041,12 +2157,17 @@ CSW BO/Abl. 29/2004, 52/2004
 | Art. 72 Abs. 3 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 73 Abs. 1 | 12.12.2007 | 01.04.2008 | geändert | BO/Abl. 51/2007, 13/2008 |
 | Art. 73 Abs. 1 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 73 Abs. 1 | 17.11.2022 | 01.04.2023 | geändert | RO/AGS 2023-038, 2023-039 |
 | Art. 73 Abs. 2 | 12.12.2007 | 01.04.2008 | eingefügt | BO/Abl. 51/2007, 13/2008 |
 | Art. 73 Abs. 3 | 12.12.2007 | 01.04.2008 | eingefügt | BO/Abl. 51/2007, 13/2008 |
 | Art. 73 Abs. 3 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 77 Abs. 1, g) | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 77 Abs. 1, i) | 17.11.2022 | 01.04.2023 | geändert | RO/AGS 2023-038, 2023-039 |
 | Art. 77 Abs. 1, j) | 14.12.2017 | 01.07.2018 | aufgehoben | BO/Abl. 3/2018, 24/2018 |
+| Art. 77 Abs. 1, n) | 17.11.2022 | 01.04.2023 | geändert | RO/AGS 2023-038, 2023-039 |
+| Art. 77 Abs. 1, o) | 17.11.2022 | 01.04.2023 | eingefügt | RO/AGS 2023-038, 2023-039 |
 | Art. 77 Abs. 3 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 78 Abs. 1 | 17.11.2022 | 01.04.2023 | geändert | RO/AGS 2023-038, 2023-039 |
 | Art. 80 Abs. 2 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 98 Abs. 1 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 100 Abs. 1 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
@@ -2055,7 +2176,13 @@ CSW BO/Abl. 29/2004, 52/2004
 | Art. 118 Abs. 1 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 118 Abs. 2 | 12.12.2007 | 01.04.2008 | geändert | BO/Abl. 51/2007, 13/2008 |
 | Art. 118 Abs. 4 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 122 | 17.11.2022 | 01.04.2023 | Titel geändert | RO/AGS 2023-038, 2023-039 |
+| Art. 122 Abs. 1 | 17.11.2022 | 01.04.2023 | geändert | RO/AGS 2023-038, 2023-039 |
 | Art. 122 Abs. 4 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 122 Abs. 4 | 17.11.2022 | 01.04.2023 | aufgehoben | RO/AGS 2023-038, 2023-039 |
+| Art. 123 | 17.11.2022 | 01.04.2023 | Titel geändert | RO/AGS 2023-038, 2023-039 |
+| Art. 123a | 17.11.2022 | 01.04.2023 | eingefügt | RO/AGS 2023-038, 2023-039 |
+| Art. 123b | 17.11.2022 | 01.04.2023 | eingefügt | RO/AGS 2023-038, 2023-039 |
 | Art. 125 Abs. 2 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 126 Abs. 1 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 127 Abs. 2 | 12.12.2007 | 01.04.2008 | geändert | BO/Abl. 51/2007, 13/2008 |
@@ -2065,7 +2192,12 @@ CSW BO/Abl. 29/2004, 52/2004
 | Art. 127 Abs. 2, b) | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 127 Abs. 4 | 17.06.2020 | 01.11.2020 | geändert | RO/AGS 2020-080, 2020-081 |
 | Art. 128 Abs. 1 | 12.12.2007 | 01.04.2008 | geändert | BO/Abl. 51/2007, 13/2008 |
+| Art. 128 Abs. 3 | 17.11.2022 | 01.04.2023 | aufgehoben | RO/AGS 2023-038, 2023-039 |
+| Art. 128 Abs. 4 | 17.11.2022 | 01.04.2023 | geändert | RO/AGS 2023-038, 2023-039 |
 | Art. 130 Abs. 2 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 131 | 17.11.2022 | 01.04.2023 | Titel geändert | RO/AGS 2023-038, 2023-039 |
+| Art. 131a | 17.11.2022 | 01.04.2023 | eingefügt | RO/AGS 2023-038, 2023-039 |
+| Art. 133 | 17.11.2022 | 01.04.2023 | Titel geändert | RO/AGS 2023-038, 2023-039 |
 | Art. 133 Abs. 1 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 135 Abs. 2 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 136 | 14.12.2017 | 01.07.2018 | Titel geändert | BO/Abl. 3/2018, 24/2018 |
@@ -2073,6 +2205,7 @@ CSW BO/Abl. 29/2004, 52/2004
 | Art. 136 Abs. 1 | 09.03.2016 | 09.04.2017 | geändert | BO/Abl. 15/2016 |
 | Art. 136 Abs. 1 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 136 Abs. 2 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 136 Abs. 2 | 17.11.2022 | 01.04.2023 | geändert | RO/AGS 2023-038, 2023-039 |
 | Art. 136 Abs. 3 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
 | Art. 136a | 09.03.2016 | 08.04.2016 | eingefügt | BO/Abl. 15/2016 |
 | Art. 136a | 09.03.2016 | 09.04.2017 | aufgehoben | BO/Abl. 15/2016 |
@@ -2217,5 +2350,12 @@ CSW BO/Abl. 29/2004, 52/2004
 | Art. 208 Abs. 1 | 12.12.2007 | 01.04.2008 | geändert | BO/Abl. 51/2007, 13/2008 |
 | Art. 208a | 12.12.2007 | 01.04.2008 | eingefügt | BO/Abl. 51/2007, 13/2008 |
 | Art. 210 Abs. 1 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Art. 210 Abs. 1 | 17.11.2022 | 01.04.2023 | geändert | RO/AGS 2023-038, 2023-039 |
 | Art. 221 Abs. 1 | 14.12.2017 | 01.07.2018 | geändert | BO/Abl. 3/2018, 24/2018 |
+| Titel 8a | 17.11.2022 | 01.04.2023 | eingefügt | RO/AGS 2023-038, 2023-039 |
+| Art. 221a | 17.11.2022 | 01.04.2023 | eingefügt | RO/AGS 2023-038, 2023-039 |
+| Art. 221b | 17.11.2022 | 01.04.2023 | eingefügt | RO/AGS 2023-038, 2023-039 |
+| Art. 221c | 17.11.2022 | 01.04.2023 | eingefügt | RO/AGS 2023-038, 2023-039 |
+| Art. 221d | 17.11.2022 | 01.04.2023 | eingefügt | RO/AGS 2023-038, 2023-039 |
+| Art. 221e | 17.11.2022 | 01.04.2023 | eingefügt | RO/AGS 2023-038, 2023-039 |
 | Art. 224 Abs. 2 | 12.12.2007 | 01.04.2008 | eingefügt | BO/Abl. 51/2007, 13/2008 |
