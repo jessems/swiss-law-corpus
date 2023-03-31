@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "351.0"
 title: "Loi sur l'exécution des peines et des mesures pour les personnes adultes"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/225821/fr"
+version: "2023-04-01"
+source: "https://www.lexfind.ch/tolv/230194/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12064"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur l'exécution des peines et des mesures pour les
 personnes adultes (LPMPA)
 
 État au
-1er janvier 2018
+1er avril 2023
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu le code pénal (CP), du 21 décembre 19371) ;
@@ -44,8 +44,8 @@ Art. 2 1Les dispositions de la présente loi relatives à l'exécution des sanct
 sont applicables :
 a) aux personnes condamnées par les autorités neuchâteloises ;
 b) aux personnes condamnées par les autorités d’un autre canton ou de la
-Confédération, mais dont l’exécution de la sanction est confiée au canton
-de Neuchâtel.
+Confédération, mais dont l’exécution de la sanction est confiée au canton de
+Neuchâtel.
 2
 
 Les dispositions de la présente loi relatives aux conditions de détention
@@ -53,10 +53,9 @@ s'appliquent à toutes les personnes détenues sur le territoire neuchâtelois.
 Exceptions
 
 Art. 3 Les personnes détenues dans le cadre de l'exécution d’une mesure de
-placement à des fins d’assistance et celles frappées d'une mesure de
-contrainte en vertu des lois fédérale3) ou cantonale4) sur les étrangers ou
-retenues en détention dans les locaux de police ne sont pas soumises à la
-présente loi.
+placement à des fins d’assistance et celles frappées d'une mesure de contrainte
+en vertu des lois fédérale3) ou cantonale4) sur les étrangers ou retenues en
+détention dans les locaux de police ne sont pas soumises à la présente loi.
 
 Droit intercantonal
 
@@ -84,8 +83,8 @@ jugement pénal. Sont notamment garantis le respect de la dignité humaine,
 l’interdiction de la torture et des traitements inhumains ou dégradants, la liberté
 de pensée, d'expression, de conscience et de religion.
 Les garanties constitutionnelles de procédure s’imposent dans toutes les
-procédures afférentes à l’exécution des peines et mesures et aux conditions
-de détention.
+procédures afférentes à l’exécution des peines et mesures et aux conditions de
+détention.
 2
 
 Restrictions aux
@@ -94,9 +93,9 @@ fondamentaux
 
 Art. 6 1Les droits fondamentaux des personnes soumises à la présente loi ne
 peuvent être restreints que dans la mesure où la privation de liberté ou
-l'exécution de la sanction, la vie commune ou encore des impératifs de
-sécurité dans l’établissement ou de la collectivité l’exigent et dans la mesure
-où ces restrictions reposent sur une base légale suffisante.
+l'exécution de la sanction, la vie commune ou encore des impératifs de sécurité
+dans l’établissement ou de la collectivité l’exigent et dans la mesure où ces
+restrictions reposent sur une base légale suffisante.
 2
 
 Les mesures de contrainte directes sont admissibles dans les cas prévus par
@@ -109,29 +108,29 @@ Les restrictions doivent être proportionnées au but poursuivi.
 
 Devoirs
 
-Art. 7 1La personne prévenue ou soumise à une sanction pénale doit
-respecter les prescriptions d’exécution et suivre les ordres donnés par la
-direction et le personnel de l’établissement, ainsi que par les autres autorités
-compétentes. Elle s’abstient de tout acte qui pourrait compromettre l’exécution,
-la réalisation de ses buts ou le maintien de l’ordre et de la sécurité dans
-l’établissement ainsi que celle de la collectivité.
+Art. 7 1La personne prévenue ou soumise à une sanction pénale doit respecter
+les prescriptions d’exécution et suivre les ordres donnés par la direction et le
+personnel de l’établissement, ainsi que par les autres autorités compétentes.
+Elle s’abstient de tout acte qui pourrait compromettre l’exécution, la réalisation
+de ses buts ou le maintien de l’ordre et de la sécurité dans l’établissement ainsi
+que celle de la collectivité.
 2
 
 La personne soumise à une sanction pénale a l'obligation de participer
-activement aux efforts de resocialisation mis en œuvre et à la préparation de
-sa libération à travers le plan d'exécution (art. 75, al. 4 et 90, al. 2 CP).
+activement aux efforts de resocialisation mis en œuvre et à la préparation de sa
+libération à travers le plan d'exécution (art. 75, al. 4 et 90, al. 2 CP).
 Droits de la victime Art. 8
 (art. 92a CP)
 
 1
 
 Les victimes et les proches de la victime au sens de la législation sur
-l'aide aux victimes d'infractions, ainsi que des tiers, dans la mesure où ils ont
-un intérêt digne de protection, peuvent demander par écrit à l'autorité
-compétente qu'elle les informe du début de l'exécution de la sanction, de
-l'établissement d'exécution, de la forme d'exécution, de l'interruption de
-l'exécution, de l'allégement dans l'exécution, de la libération conditionnelle ou
-définitive et de la réintégration dans l'exécution.
+l'aide aux victimes d'infractions, ainsi que des tiers, dans la mesure où ils ont un
+intérêt digne de protection, peuvent demander par écrit à l'autorité compétente
+qu'elle les informe du début de l'exécution de la sanction, de l'établissement
+d'exécution, de la forme d'exécution, de l'interruption de l'exécution, de
+l'allégement dans l'exécution, de la libération conditionnelle ou définitive et de la
+réintégration dans l'exécution.
 2
 
 Ils sont renseignés, par la même autorité, sans délai, de toute fuite de la
@@ -151,7 +150,7 @@ institutionnel (art. 59 CP), un traitement ambulatoire (art. 63 CP) ou un
 
 2
 
-Introduit par L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 er janvier 2018
+Introduit par L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1er janvier 2018
 
 351.0
 internement (art. 64 CP) ou que son caractère dangereux est admis ou encore
@@ -159,10 +158,10 @@ lorsqu’une personne est sous assistance de probation (art. 93 CP) ou sous
 règles de conduite à caractère médical (art. 94 CP), les autorités cantonales et
 communales, les médecins, les psychologues et tous autres intervenants
 thérapeutiques en charge de cette personne sont libérés du secret de fonction
-et du secret médical dès lors qu’il s’agit d’informer l'autorité compétente sur
-des faits importants pouvant avoir une influence sur les mesures en cours ou
-sur les allègements dans l’exécution ou, d’une manière générale, sur
-l’appréciation de la dangerosité de la personne considérée.
+et du secret médical dès lors qu’il s’agit d’informer l'autorité compétente sur des
+faits importants pouvant avoir une influence sur les mesures en cours ou sur les
+allègements dans l’exécution ou, d’une manière générale, sur l’appréciation de
+la dangerosité de la personne considérée.
 2
 
 En tout état, les personnes tenues au secret professionnel peuvent en être
@@ -178,9 +177,9 @@ d’exécution et aux établissements tous les renseignements nécessaires, y
 compris les données sensibles, à l'accomplissement de leurs tâches.
 2
 
-Sont toutefois exclues les données relatives à la santé, aux opinions et
-activités politiques, philosophiques et syndicales, et à la sphère intime de la
-personne détenue.
+Sont toutefois exclues les données relatives à la santé, aux opinions et activités
+politiques, philosophiques et syndicales, et à la sphère intime de la personne
+détenue.
 3
 
 Le service pénitentiaire et les établissements peuvent collecter directement
@@ -190,16 +189,16 @@ auprès de la personne détenue, avec son consentement, les données relatives
 
 Art. 10a7) 1Le service pénitentiaire et ses entités peuvent communiquer à un
 autre service, sur requête, le lieu de séjour, la date d'entrée en détention et de
-libération de la personne soumise à une sanction pénale si ces
-renseignements sont nécessaires à l’accomplissement de ses tâches.
+libération de la personne soumise à une sanction pénale si ces renseignements
+sont nécessaires à l’accomplissement de ses tâches.
 En cas de transfert, les autorités d’exécution et les établissements peuvent se
 communiquer les données récoltées conformément à l’article 10.
 2
 
 3. Fichier
 
-Art. 10b8) 1Les données récoltées conformément à l’article 10 sont
-conservées dans un dossier papier et sous forme de fichier électronique.
+Art. 10b8) 1Les données récoltées conformément à l’article 10 sont conservées
+dans un dossier papier et sous forme de fichier électronique.
 2
 
 Le service pénitentiaire a qualité de maître du fichier.
@@ -235,20 +234,20 @@ moyen de la
 surveillance
 électronique
 
-Art. 10d11) 1Durant la phase de surveillance, les autorités et les tiers en
-charge de la surveillance électronique peuvent traiter les données récoltées au
-moyen de la surveillance électronique, dans le respect des dispositions
-applicables en matière de protection des données et de sécurité informatique.
+Art. 10d11) 1Durant la phase de surveillance, les autorités et les tiers en charge
+de la surveillance électronique peuvent traiter les données récoltées au moyen
+de la surveillance électronique, dans le respect des dispositions applicables en
+matière de protection des données et de sécurité informatique.
 2
 
-On entend par données récoltées au moyen de la surveillance électronique
-les informations relatives à la localisation de la personne surveillée obtenues
-grâce à un système de positionnement par radiofréquence ou par satellite.
+On entend par données récoltées au moyen de la surveillance électronique les
+informations relatives à la localisation de la personne surveillée obtenues grâce
+à un système de positionnement par radiofréquence ou par satellite.
 3
 
 Les données sont traitées et stockées en Suisse exclusivement. Elles sont
-effacées une année après la fin de la surveillance par l’autorité ou le tiers
-chargé de leur traitement.
+effacées une année après la fin de la surveillance par l’autorité ou le tiers chargé
+de leur traitement.
 4
 
 Sur requête, le service pénitentiaire peut transmettre les données :
@@ -285,14 +284,12 @@ e) nommer les membres de la commission de dangerosité ;
 f) désigner les départements et, au besoin, les services compétents.
 3
 
-Le Conseil d'État peut, par contrat de prestations, confier à des tiers le
-contrôle des personnes munies d’un appareil de surveillance électronique,
-ainsi que l’hébergement et la conservation des données récoltées au moyen
-de la surveillance électronique.
+Le Conseil d'État peut, par contrat de prestations, confier à des tiers le contrôle
+des personnes munies d’un appareil de surveillance électronique, ainsi que
+l’hébergement et la conservation des données récoltées au moyen de la
+surveillance électronique.
 Département
 
-Art. 13 1Le département désigné par le Conseil d'État est chargé d’exécuter
-les sanctions pénales sous réserve des compétences attribuées au juge.
 11)
 
 Introduit par L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 er janvier 2018
@@ -303,13 +300,15 @@ Abrogé par L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1er janvier 2018
 4
 
 351.0
+Art. 13 1Le département désigné par le Conseil d'État est chargé d’exécuter
+les sanctions pénales sous réserve des compétences attribuées au juge.
 2
 
 Le département est compétent :
 
 a) en matière d'entraide intercantonale et internationale ;
-b) pour solliciter les approbations et les autorisations exigées par le code
-pénal suisse ou les lois annexes.
+b) pour solliciter les approbations et les autorisations exigées par le code pénal
+suisse ou les lois annexes.
 3
 
 Il se prononce également sur toutes les autres questions qui peuvent surgir à
@@ -359,24 +358,21 @@ Art. 17 1Les établissements de détention sont compétents pour l'exécution
 stationnaire des sanctions pénales.
 2
 
-Les établissements thérapeutiques appropriés exécutent les mesures
-pénales.
+Les établissements thérapeutiques appropriés exécutent les mesures pénales.
+
 Missions
 
-Art. 18 1Les établissements de détention et les établissements
-thérapeutiques assurent la garde, l'hébergement, l'encadrement et le
-traitement des personnes détenues qui leur sont confiées.
+Art. 18 1Les établissements de détention et les établissements thérapeutiques
+assurent la garde, l'hébergement, l'encadrement et le traitement des personnes
+détenues qui leur sont confiées.
 2
 
-Ils participent à la réalisation des objectifs assignés à l'exécution des
-sanctions pénales.
+Ils participent à la réalisation des objectifs assignés à l'exécution des sanctions
+pénales.
 
 Section 3 : Commission de dangerosité
 Composition
 
-Art. 19 1La commission de dangerosité se compose de trois ou cinq
-membres, avec un suppléant chacun, nommés par le Conseil d’État au début
-de chaque législature.
 14)
 
 Teneur selon L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 er janvier 2018
@@ -384,22 +380,25 @@ Teneur selon L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 er janvier 20
 5
 
 351.0
+Art. 19 1La commission de dangerosité se compose de trois ou cinq membres,
+avec un suppléant chacun, nommés par le Conseil d’État au début de chaque
+législature.
 2
 
-Elle comprend au moins un représentant des autorités de poursuite pénale,
-un représentant des autorités d’exécution, un représentant des milieux de la
+Elle comprend au moins un représentant des autorités de poursuite pénale, un
+représentant des autorités d’exécution, un représentant des milieux de la
 psychiatrie et, avec voix consultative, un représentant du service pénitentiaire.
 Compétences
 
-Art. 20 1Dans les cas prévus aux articles 62d, alinéa 2, 64b et 75a CP, le
-juge et le service pénitentiaire requièrent l'appréciation de la commission de
+Art. 20 1Dans les cas prévus aux articles 62d, alinéa 2, 64b et 75a CP, le juge
+et le service pénitentiaire requièrent l'appréciation de la commission de
 dangerosité.
 2
 
-Dans ces cas, elle est compétente pour apprécier le caractère dangereux
-pour la collectivité des auteurs ou des personnes détenues.
-Cette appréciation fait l’objet d’un préavis qu’elle rend sur requête de
-l’autorité.
+Dans ces cas, elle est compétente pour apprécier le caractère dangereux pour
+la collectivité des auteurs ou des personnes détenues.
+Cette appréciation fait l’objet d’un préavis qu’elle rend sur requête de l’autorité.
+
 3
 
 Un préavis de la commission peut en outre être requis par l’autorité dans
@@ -426,13 +425,17 @@ Le Conseil d’État fixe l’indemnisation des membres de la commission.
 CHAPITRE 4
 Compétences
 Section 1 : Exécution des peines
-Peines pécuniaires Art. 22 1Le service désigné par le Conseil d'État pourvoit à l’encaissement et
-et amendes
+Le service désigné par le Conseil d'État pourvoit à l’encaissement et
 au recouvrement des peines pécuniaires et des amendes.
 
+Peines pécuniaires Art. 22
+et amendes
+
+1
+
 Si la peine pécuniaire ou l’amende n’est pas payée et qu’elle est inexécutable
-par la voie de la poursuite pour dettes, le service transmet le dossier au
-service pénitentiaire qui ordonne l’exécution de la peine privative de liberté de
+par la voie de la poursuite pour dettes, le service transmet le dossier au service
+pénitentiaire qui ordonne l’exécution de la peine privative de liberté de
 substitution.
 2
 
@@ -456,21 +459,21 @@ semi-détention (art. 77b CP) ;
 b) prononcer l’avertissement à l’endroit de la personne condamnée qui
 n’exécute pas la semi-détention conformément aux conditions et charges
 fixées (art. 77b CP) ;
-c) interrompre l’exécution de la semi-détention et ordonner l’exécution
-ordinaire (art. 77b CP) ;
 
 15)
 16)
 
 6
 
-Teneur selon L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 er janvier 2018
+Teneur selon L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1er janvier 2018
 Teneur selon L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 er janvier 2018
 
 351.0
+c) interrompre l’exécution de la semi-détention et ordonner l’exécution ordinaire
+(art. 77b CP) ;
 d) autoriser la personne condamnée à exécuter la peine privative de liberté, la
-peine pécuniaire ou l’amende sous la forme d’un travail d’intérêt général
-(art. 79a CP) ;
+peine pécuniaire ou l’amende sous la forme d’un travail d’intérêt général (art.
+79a CP) ;
 e) prononcer un avertissement à l’endroit de la personne condamnée qui
 n’accomplit pas le travail d’intérêt général conformément aux modalités et
 charges fixées ou ne l’accomplit pas dans le délai imparti (art. 79a CP) ;
@@ -481,14 +484,14 @@ g) autoriser la personne condamnée à exécuter sa peine ou le travail externe
 ou le travail et logement externes en la forme de surveillance électronique
 (art. 79b CP) ;
 h) interrompre la surveillance électronique et ordonner l’exécution du solde de
-la peine privative de liberté en détention ou limiter le temps libre accordé à
-la personne condamnée (art. 79b CP) ;
-i) rendre les décisions de libération, notamment de libération conditionnelle
-(art. 86 et ss ; 94 CP).
+la peine privative de liberté en détention ou limiter le temps libre accordé à la
+personne condamnée (art. 79b CP) ;
+i) rendre les décisions de libération, notamment de libération conditionnelle (art.
+86 et ss ; 94 CP).
 2
 
-Une peine privative de liberté de substitution ne peut pas être exécutée sous
-la forme de travail d’intérêt général.
+Une peine privative de liberté de substitution ne peut pas être exécutée sous la
+forme de travail d’intérêt général.
 Peine privative de
 liberté
 
@@ -513,13 +516,11 @@ g) accorder des allégements dont notamment des congés (art. 84, al. 6, CP) et
 les assortir de directives ;
 h) autoriser la personne condamnée à exécuter sa peine sous le régime de la
 semi-détention (art. 77b CP) ;
-i) ordonner le transfert de la personne détenue dans un autre établissement
-ou un autre régime ;
+i) ordonner le transfert de la personne détenue dans un autre établissement ou
+un autre régime ;
 j) autoriser la personne détenue à exécuter le solde de sa peine sous la forme
 de travail externe ou sous la forme de travail et de logement externes (art.
 77a CP) ;
-k) rendre toutes les décisions de libération, notamment de libération
-conditionnelle (art. 86 et ss ; 94 CP) ;
 
 17)
 
@@ -528,8 +529,10 @@ Teneur selon L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 er janvier 20
 7
 
 351.0
-l) arrêter les règles de conduite dans le cadre de la libération conditionnelle
-(art. 93 CP) ;
+k) rendre toutes les décisions de libération, notamment de libération
+conditionnelle (art. 86 et ss ; 94 CP) ;
+l) arrêter les règles de conduite dans le cadre de la libération conditionnelle (art.
+93 CP) ;
 m) se prononcer en matière de modification des conditions assortissant une
 libération conditionnelle (art. 95, al. 4 CP) dans les cas prévus à l’article 95,
 alinéa 3 CP ;
@@ -576,20 +579,19 @@ thérapeutique
 institutionnel
 
 Art. 2619) Le service pénitentiaire est compétent pour :
-a) désigner l’établissement approprié (art. 59, al. 2 et 3 ; 60, al. 3 et 61, al. 1 et
-5 CP) et le thérapeute ou l'entité thérapeutique en charge du traitement ;
 
 18)
 19)
 
 8
 
-Introduit par L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 er janvier 2018
+Introduit par L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1er janvier 2018
 Teneur selon L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 er janvier 2018
 
 351.0
-b) proposer au juge la prolongation du traitement (art. 59, al. 4 et 60, al. 4,
-CP) ;
+a) désigner l’établissement approprié (art. 59, al. 2 et 3 ; 60, al. 3 et 61, al. 1 et
+5 CP) et le thérapeute ou l'entité thérapeutique en charge du traitement ;
+b) proposer au juge la prolongation du traitement (art. 59, al. 4 et 60, al. 4, CP) ;
 c) ordonner, pour la durée d’épreuve, une assistance de probation et imposer
 des règles de conduite (art. 62, al. 3 CP) ;
 d) proposer au juge la prolongation du délai d’épreuve (art. 62, al. 4 CP) ;
@@ -602,13 +604,8 @@ conduite nécessaires (art. 90, al. 2 CP) ;
 i) ordonner un placement allégé ou l’exécution du solde de la mesure sous la
 forme de travail externe ou sous la forme de travail et de logement externe
 (art. 90, al. 2bis CP) ;
-j) prendre des décisions concernant le travail, la
-perfectionnement et la rémunération (art. 90, al. 3 CP) ;
-
-formation,
-
-le
-
+j) prendre des décisions concernant le travail, la formation, le perfectionnement
+et la rémunération (art. 90, al. 3 CP) ;
 k) prendre des décisions concernant les relations avec le monde extérieur (art.
 90, al. 4 CP) ;
 l) interrompre l’exécution de la mesure (art. 92 CP).
@@ -626,30 +623,28 @@ d) se prononcer en matière de modification des conditions assortissant une
 libération conditionnelle (art. 95, al. 4 CP) dans les cas prévus à l’article 95,
 alinéa 3, CP (art. 64a, al. 4 CP) ;
 e) saisir le président de l’autorité judiciaire qui a statué dans la cause lorsque
-les conditions à une mesure (art. 59 à 61 CP) paraissent réunies (art. 65
-CP) ;
-f) établir la planification de l'exécution de la mesure (art. 90, al. 2 CP) et
-imposer les règles de conduite nécessaires ;
+les conditions à une mesure (art. 59 à 61 CP) paraissent réunies (art. 65 CP)
+;
+f) établir la planification de l'exécution de la mesure (art. 90, al. 2 CP) et imposer
+les règles de conduite nécessaires ;
 g) accorder des allégements, notamment des congés (art. 90, al. 4 CP) et
 imposer les règles de conduite nécessaires ;
 h) interrompre l’exécution de la mesure (art. 92 CP) ;
 i) proposer au juge qui a prononcé la mesure la révocation de la libération
 conditionnelle et la réintégration dans l'exécution de la mesure dans les cas
-prévus aux articles 64a, alinéa 3, et 95, alinéa 3, CP (art. 64a, al. 3 et 4
-CP) ;
+prévus aux articles 64a, alinéa 3, et 95, alinéa 3, CP (art. 64a, al. 3 et 4 CP) ;
 j) proposer au juge la réintégration dans la mesure (art. 95, al. 5 CP) ;
-
 9
 
 351.0
 k) prononcer la libération définitive de la mesure (art. 64a, al. 5 CP).
 2
 
-Le service pénitentiaire examine au moins une fois tous les deux ans et pour
-la première fois avant le début de l'internement si les conditions d'un traitement
-thérapeutique institutionnel sont réunies et si une demande en ce sens doit
-être faite auprès du président de l’autorité judiciaire qui a statué dans la cause
-(art. 64b, al. 1, let. b CP).
+Le service pénitentiaire examine au moins une fois tous les deux ans et pour la
+première fois avant le début de l'internement si les conditions d'un traitement
+thérapeutique institutionnel sont réunies et si une demande en ce sens doit être
+faite auprès du président de l’autorité judiciaire qui a statué dans la cause (art.
+64b, al. 1, let. b CP).
 3
 
 Il examine au moins une fois par année et pour la première fois après une
@@ -661,8 +656,8 @@ Art. 28 Le service pénitentiaire est compétent pour :
 a) désigner l’établissement dans lequel la personne condamnée sera placée ;
 b) examiner, d’office ou sur demande, si de nouvelles connaissances
 scientifiques pourraient permettre de traiter la personne condamnée de
-manière qu’elle ne représente plus de danger pour la collectivité (art. 64c,
-al. 1 CP) ;
+manière qu’elle ne représente plus de danger pour la collectivité (art. 64c, al.
+1 CP) ;
 c) proposer un traitement à la personne condamnée (art. 64c, al. 2 CP) ;
 d) proposer au juge de lever l’internement à vie et ordonner une mesure
 thérapeutique institutionnelle dans un établissement fermé (art. 64c, al. 3
@@ -673,8 +668,8 @@ Peines assorties
 du sursis (42 CP)
 
 Art. 2920) Lorsqu’une peine a été suspendue et des règles de conduite ou une
-assistance de probation ont été ordonnées, le service pénitentiaire est en
-charge de :
+assistance de probation ont été ordonnées, le service pénitentiaire est en charge
+de :
 a) exercer l'assistance de probation ;
 b) contrôler le respect des règles de conduite ;
 c) prolonger le délai d’épreuve, lever l’assistance de probation ou en ordonner
@@ -702,27 +697,27 @@ ordonnées.
 20)
 
 Teneur selon L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 er janvier 2018
-Teneur selon L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 er janvier 2018
+Teneur selon L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1er janvier 2018
 22) Introduit par L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 er janvier 2018
 21)
 
 10
 
 351.0
-Il est notamment compétent pour lever l’assistance de probation ou en
-ordonner une nouvelle, modifier les règles de conduite imposées, les révoquer
-ou en imposer de nouvelles (art. 95, al. 4 CP).
+Il est notamment compétent pour lever l’assistance de probation ou en ordonner
+une nouvelle, modifier les règles de conduite imposées, les révoquer ou en
+imposer de nouvelles (art. 95, al. 4 CP).
 2
 
 Traitement
 ambulatoire
 
 Art. 31 1Le service pénitentiaire est compétent pour assurer le respect de
-l’assistance de probation et des règles de conduites ordonnées pendant la
-durée du traitement (art. 63, al. 2 CP).
-Il est notamment compétent pour lever l’assistance de probation ou en
-ordonner une nouvelle, modifier les règles de conduite imposées, les révoquer
-ou en imposer de nouvelles (art. 95, al. 4 CP).
+l’assistance de probation et des règles de conduites ordonnées pendant la durée
+du traitement (art. 63, al. 2 CP).
+Il est notamment compétent pour lever l’assistance de probation ou en ordonner
+une nouvelle, modifier les règles de conduite imposées, les révoquer ou en
+imposer de nouvelles (art. 95, al. 4 CP).
 2
 
 Traitement
@@ -732,10 +727,9 @@ institutionnel
 Art. 32 1Le service pénitentiaire est compétent pour mettre en œuvre la
 libération conditionnelle de la mesure institutionnelle, exercer l’assistance de
 probation et contrôler les règles de conduites ordonnées.
-Il est également compétent pour prolonger le délai d’épreuve, lever
-l’assistance de probation ou en ordonner une nouvelle, modifier les règles de
-conduite imposées, les révoquer ou en imposer de nouvelles (art. 95, al. 4
-CP).
+Il est également compétent pour prolonger le délai d’épreuve, lever l’assistance
+de probation ou en ordonner une nouvelle, modifier les règles de conduite
+imposées, les révoquer ou en imposer de nouvelles (art. 95, al. 4 CP).
 2
 
 Internement
@@ -743,9 +737,9 @@ Internement
 Art. 33 1Le service pénitentiaire est compétent pour mettre en œuvre la
 libération conditionnelle de l’internement, exercer l’assistance de probation et
 contrôler le respect des règles de conduites ordonnées.
-Il est également compétent pour prolonger le délai d’épreuve, lever
-l’assistance de probation ou en ordonner une nouvelle, modifier les règles de
-conduite, les révoquer ou en imposer de nouvelles (art. 95, al. 4 CP).
+Il est également compétent pour prolonger le délai d’épreuve, lever l’assistance
+de probation ou en ordonner une nouvelle, modifier les règles de conduite, les
+révoquer ou en imposer de nouvelles (art. 95, al. 4 CP).
 2
 
 Mesures de
@@ -757,14 +751,14 @@ mesures de substitution (art. 237 CPP) et signaler au tribunal le non-respect.
 Section 4 : Autres mesures
 Autres mesures
 
-Art. 3523) 1Dans le cas où la personne condamnée fait l’objet d’une
-interdiction d’exercer une profession, le service pénitentiaire est compétent
-pour la levée de l’interdiction d’exercer une profession, la limitation de sa durée
-ou son contenu (art. 67a, al. 3 à 5 CP).
+Art. 3523) 1Dans le cas où la personne condamnée fait l’objet d’une interdiction
+d’exercer une profession, le service pénitentiaire est compétent pour la levée de
+l’interdiction d’exercer une profession, la limitation de sa durée ou son contenu
+(art. 67a, al. 3 à 5 CP).
 Le service pénitentiaire est l’autorité compétente pour ordonner l’utilisation
 d’un appareil technique, tel que la surveillance électronique, fixé à la personne
-faisant l’objet d’une interdiction de contact ou géographique prononcée au
-sens de l’article 67b CP.
+faisant l’objet d’une interdiction de contact ou géographique prononcée au sens
+de l’article 67b CP.
 1bis
 
 2
@@ -779,9 +773,9 @@ Confiscation et
 biens dévolus à
 l’État
 
-Art. 36 Sous réserve de l’article 73 CP, le service désigné par le Conseil
-d’État est compétent pour statuer sur l’affectation du produit des biens
-confisqués ou dévolus à l’État en vertu de la loi.
+Art. 36 Sous réserve de l’article 73 CP, le service désigné par le Conseil d’État
+est compétent pour statuer sur l’affectation du produit des biens confisqués ou
+dévolus à l’État en vertu de la loi.
 
 23)
 
@@ -795,15 +789,15 @@ Placement pour
 raisons médicales
 
 Art. 37 Le service pénitentiaire est compétent pour placer la personne
-prévenue en détention dans un hôpital ou une clinique psychiatrique lorsque
-des raisons médicales l’exigent (art. 234, al. 2 CPP).
+prévenue en détention dans un hôpital ou une clinique psychiatrique lorsque des
+raisons médicales l’exigent (art. 234, al. 2 CPP).
 
 Détention pour
 motifs de sûreté
 
-Art. 38 En cas d’urgence, le service pénitentiaire peut, pour garantir
-l’exécution d’une peine ou d’une mesure, ordonner la détention de la personne
-condamnée pour motifs de sûreté (art. 440 CPP).
+Art. 38 En cas d’urgence, le service pénitentiaire peut, pour garantir l’exécution
+d’une peine ou d’une mesure, ordonner la détention de la personne condamnée
+pour motifs de sûreté (art. 440 CPP).
 
 CHAPITRE 5
 Exécution des peines privatives de liberté et des mesures
@@ -812,8 +806,8 @@ Buts
 
 Art. 39 1L’exécution de la peine privative de liberté et de la mesure doit
 améliorer le comportement social de la personne détenue, en particulier son
-aptitude à vivre sans commettre d’infractions. Elle doit correspondre autant
-que possible à des conditions de vie ordinaires, assurer à la personne détenue
+aptitude à vivre sans commettre d’infractions. Elle doit correspondre autant que
+possible à des conditions de vie ordinaires, assurer à la personne détenue
 l’assistance nécessaire, combattre les effets nocifs de la privation de liberté et
 tenir compte de manière adéquate du besoin de protection de la collectivité, du
 personnel et des personnes codétenues.
@@ -848,17 +842,8 @@ et la juridiction administratives (LPJA), du 27 juin 197924).
 Section 3: Régimes d'exécution
 Principe
 
-Art. 42 1Les peines privatives de liberté
-établissement fermé ou ouvert (art. 76 CP).
-
-sont
-
-exécutées
-
-dans
-
-un
-
+Art. 42 1Les peines privatives de liberté sont exécutées dans un établissement
+fermé ou ouvert (art. 76 CP).
 En règle générale, la personne détenue travaille dans l’établissement et y
 passe ses heures de loisirs et de repos (art. 77 CP).
 2
@@ -881,22 +866,21 @@ condamnée, être exécutés sous la forme de la semi-détention.
 Travail d’intérêt
 général
 
-Art. 43a27) Aux conditions de l’article 79a CP, une peine privative de liberté
-de six mois au plus, un solde de peine de six mois au plus après imputation de
-la détention avant jugement, une peine pécuniaire ou une amende, peuvent, à
-la demande de la personne condamnée, être exécutés sous la forme d’un
-travail d’intérêt général.
+Art. 43a27) Aux conditions de l’article 79a CP, une peine privative de liberté de
+six mois au plus, un solde de peine de six mois au plus après imputation de la
+détention avant jugement, une peine pécuniaire ou une amende, peuvent, à la
+demande de la personne condamnée, être exécutés sous la forme d’un travail
+d’intérêt général.
 
 Surveillance
 électronique
 
 Art. 43b28) Aux conditions de l’article 79b CP, l’utilisation d’un appareil
-électronique fixé à la personne condamnée peut, à sa demande, être
-ordonnée :
-a) au titre de l’exécution d’une peine privative de liberté ou d’une peine
-privative de liberté de substitution de vingt jours à douze mois ; ou
-b) à la place du travail externe ou du travail et logement externes pour une
-durée de trois à douze mois.
+électronique fixé à la personne condamnée peut, à sa demande, être ordonnée :
+a) au titre de l’exécution d’une peine privative de liberté ou d’une peine privative
+de liberté de substitution de vingt jours à douze mois ; ou
+b) à la place du travail externe ou du travail et logement externes pour une durée
+de trois à douze mois.
 
 Travail externe
 
@@ -928,9 +912,16 @@ la personne soumise à un traitement ne le suit pas ou plus régulièrement, ou
 s'ils ne sont plus en mesure d'assurer le suivi du traitement.
 2
 
+Section 5 : Dispositions régissant des groupes de détenus particuliers
+Formes
+d'exécution
+dérogatoires
+
+Art. 48 1Il est possible de déroger en faveur de la personne détenue aux règles
+d’exécution de la peine privative de liberté ou des mesures :
 25)
 
-Introduit par L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 er janvier 2018
+Introduit par L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1er janvier 2018
 Teneur selon L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 er janvier 2018
 27) Introduit par L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 er janvier 2018
 28) Introduit par L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 er janvier 2018
@@ -941,13 +932,6 @@ Teneur selon L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 er janvier 20
 13
 
 351.0
-Section 5 : Dispositions régissant des groupes de détenus particuliers
-Formes
-d'exécution
-dérogatoires
-
-Art. 48 1Il est possible de déroger en faveur de la personne détenue aux
-règles d’exécution de la peine privative de liberté ou des mesures :
 a) lorsque son état de santé l’exige ;
 b) durant la grossesse, lors de l’accouchement et immédiatement après ;
 c) pour que la mère puisse vivre avec son enfant en bas âge, pour autant que
@@ -976,9 +960,9 @@ l’exécution des
 mesures
 
 Art. 50 1La personne qui subit une mesure thérapeutique institutionnelle ne
-peut être isolée que lorsque cet isolement est provisoirement indispensable
-pour des raisons thérapeutiques, pour sa propre protection ou pour la
-protection d’autrui.
+peut être isolée que lorsque cet isolement est provisoirement indispensable pour
+des raisons thérapeutiques, pour sa propre protection ou pour la protection
+d’autrui.
 
 2
 
@@ -990,14 +974,13 @@ Les sanctions disciplinaires sont réservées.
 
 3
 
-La personne placée, apte à travailler, doit être incitée à travailler dans la
-mesure où le traitement ou les soins dispensés dans l’établissement l’exigent
-ou le permettent.
+La personne placée, apte à travailler, doit être incitée à travailler dans la mesure
+où le traitement ou les soins dispensés dans l’établissement l’exigent ou le
+permettent.
 4
 
 Les dispositions concernant les contrôles, fouilles et examens corporels
-effectués dans le but de maintenir l’ordre et la sécurité s’appliquent par
-analogie.
+effectués dans le but de maintenir l’ordre et la sécurité s’appliquent par analogie.
 
 CHAPITRE 6
 Phases d'exécution et libération
@@ -1033,9 +1016,6 @@ placement ou d’autres décisions d’exécution de sanctions pénales.
 
 Elle peut requérir la force publique.
 
-14
-
-351.0
 Exécution
 anticipée (236
 CPP)
@@ -1047,6 +1027,9 @@ L’exécution anticipée d’une mesure est soumise à l’assentiment du servi
 pénitentiaire.
 2
 
+14
+
+351.0
 3
 
 Dès son entrée dans l'établissement, l'exécution de la peine ou de la mesure
@@ -1071,10 +1054,10 @@ mesures privatives de liberté sont exécutés sans retard.
 Ajournement
 
 Art. 55 1L’autorité compétente peut ajourner, à la demande de la personne
-condamnée, l’exécution d’une peine ou une mesure, si l’exécution est de
-nature à entraîner pour la personne condamnée ou pour sa famille un
-préjudice considérable et en dehors du but de la condamnation. Toutefois,
-l’exécution ne peut être différée plus de six mois.
+condamnée, l’exécution d’une peine ou une mesure, si l’exécution est de nature
+à entraîner pour la personne condamnée ou pour sa famille un préjudice
+considérable et en dehors du but de la condamnation. Toutefois, l’exécution ne
+peut être différée plus de six mois.
 
 2
 
@@ -1086,15 +1069,16 @@ L'autorité compétente tiendra compte de la durée probable de l’exécution a
 que d’un éventuel risque d’évasion ou de récidive.
 2
 
-L’ajournement de l’exécution peut être assorti de directives dont le nonrespect entraîne la révocation de l’ajournement et l’arrestation immédiate.
+L’ajournement de l’exécution peut être assorti de directives dont le non-respect
+entraîne la révocation de l’ajournement et l’arrestation immédiate.
 3
 
 Prescription de la
 peine
 
-Art. 56 1Un jugement ne peut pas être exécuté si la peine est prescrite. En
-cas de doute, l’autorité compétente soumet la question au juge qui a statué
-dans la cause.
+Art. 56 1Un jugement ne peut pas être exécuté si la peine est prescrite. En cas
+de doute, l’autorité compétente soumet la question au juge qui a statué dans la
+cause.
 2
 
 La personne qui veut invoquer la prescription de la peine saisit le juge qui a
@@ -1120,17 +1104,17 @@ l’exécution
 
 Art. 58 1L’exécution d’une peine ou une mesure peut être interrompue pour
 des motifs graves.
-
-15
-
-351.0
 L’autorité compétente statue sur l’interruption et sur la révocation, sur requête
 de la personne détenue ou de la direction de l’établissement.
 2
 
-L’interruption de l’exécution peut être assortie de directives dont le nonrespect entraîne la révocation de l’interruption et l’arrestation immédiate.
+L’interruption de l’exécution peut être assortie de directives dont le non-respect
+entraîne la révocation de l’interruption et l’arrestation immédiate.
 3
 
+15
+
+351.0
 Interruption d’une
 mesure de
 placement
@@ -1152,8 +1136,8 @@ Conditions de détention
 Section 1 : Conditions de détention en général et assistance
 Logement
 
-Art. 61 La personne détenue dispose d’une cellule individuelle dans la
-mesure où les disponibilités de l’établissement le permettent.
+Art. 61 La personne détenue dispose d’une cellule individuelle dans la mesure
+où les disponibilités de l’établissement le permettent.
 
 Confiscation
 
@@ -1167,20 +1151,20 @@ Le Conseil d’État en règle les modalités.
 Alimentation,
 drogues et alcool
 
-Art. 63 1Les règles de nutrition liées à l’appartenance religieuse sont prises
-en compte dans la mesure du possible.
+Art. 63 1Les règles de nutrition liées à l’appartenance religieuse sont prises en
+compte dans la mesure du possible.
 L’introduction dans l’établissement, la possession, la consommation et le
-commerce d’alcool, de médicaments non prescrits ainsi que de stupéfiants et
-de produits semblables sont interdits.
+commerce d’alcool, de médicaments non prescrits ainsi que de stupéfiants et de
+produits semblables sont interdits.
 2
 
 Assistance
 médicale
 
-Art. 6431) 1La personne détenue a droit à une assistance médicale et des
-soins médicaux adaptés aux circonstances.
-L’assistance et les soins peuvent être délégués, par contrat de prestations,
-à une entité médicale externe.
+Art. 6431) 1La personne détenue a droit à une assistance médicale et des soins
+médicaux adaptés aux circonstances.
+L’assistance et les soins peuvent être délégués, par contrat de prestations, à
+une entité médicale externe.
 1bis
 
 Le libre choix du médecin traitant ou d’autres thérapeutes est exclu.
@@ -1190,19 +1174,12 @@ Le libre choix du médecin traitant ou d’autres thérapeutes est exclu.
 Assistance sociale
 
 Art. 65 1Le service pénitentiaire assure, pendant la procédure pénale et
-pendant l’exécution de la peine, l'assistance sociale de la personne détenue
-(art. 96 CP).
+pendant l’exécution de la peine, l'assistance sociale de la personne détenue (art.
+96 CP).
 Il assume l’animation socioculturelle dans les établissements.
 
 2
 
-31)
-
-16
-
-Teneur selon L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 er janvier 2018
-
-351.0
 Aumônerie
 
 Art. 66 Un service d’aumônerie est à disposition de la personne détenue.
@@ -1212,6 +1189,13 @@ Travail
 Art. 67 La personne détenue est astreinte au travail qui lui est attribué. Il n’y a
 pas d’obligation de travailler pendant la détention avant jugement.
 
+31)
+
+16
+
+Teneur selon L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1er janvier 2018
+
+351.0
 Formation et
 perfectionnement
 
@@ -1229,8 +1213,8 @@ La personne détenue qui suit une formation ou se perfectionne a droit à une
 indemnité équitable comparable à la rémunération versée pour le travail.
 Assurances
 
-Art. 70 La personne détenue doit être assurée contre les risques de la
-maladie et des accidents.
+Art. 70 La personne détenue doit être assurée contre les risques de la maladie
+et des accidents.
 
 Section 2 : Contacts avec l'extérieur
 Principes
@@ -1245,9 +1229,8 @@ procédure destinées à garantir la poursuite pénale sont réservées.
 
 3
 
-Pour les personnes en détention provisoire, toutes les relations avec
-l'extérieur sont soumises préalablement à l'autorisation de la direction de la
-procédure.
+Pour les personnes en détention provisoire, toutes les relations avec l'extérieur
+sont soumises préalablement à l'autorisation de la direction de la procédure.
 Les relations des personnes détenues avec l’autorité de surveillance ne
 peuvent être soumises à un contrôle.
 4
@@ -1270,17 +1253,13 @@ destinataire.
 
 4
 
-Aucune correspondance n'est autorisée aux personnes en détention
-provisoire sans l'accord de la direction de la procédure.
+Aucune correspondance n'est autorisée aux personnes en détention provisoire
+sans l'accord de la direction de la procédure.
 Téléphone
 
 Art. 73 1La personne détenue peut téléphoner à ses frais au moyen des
 installations mises à disposition par l'établissement dans les limites du
 règlement d’utilisation.
-
-17
-
-351.0
 2
 
 Les communications peuvent être écoutées. Elles sont enregistrées et
@@ -1298,10 +1277,13 @@ Art. 74
 
 Les colis destinés à la personne détenue sont soumis à un contrôle.
 
+17
+
+351.0
 2
 
-Les personnes en détention provisoire ne peuvent recevoir ni envoyer des
-colis sans l'accord de la direction de la procédure.
+Les personnes en détention provisoire ne peuvent recevoir ni envoyer des colis
+sans l'accord de la direction de la procédure.
 Journaux, revues,
 livres
 
@@ -1342,8 +1324,8 @@ Les relations avec les avocats doivent être autorisées.
 
 Art. 79 1Les visites des avocats peuvent être surveillées, mais l’écoute des
 conversations est interdite.
-En cas d’abus, l’autorité compétente peut interdire les relations avec un
-avocat.
+En cas d’abus, l’autorité compétente peut interdire les relations avec un avocat.
+
 2
 
 Mesures de
@@ -1366,8 +1348,7 @@ Ils peuvent être soumis à une fouille aux conditions de l’article 84.
 
 2. Objets
 
-Art. 81 Les objets destinés aux personnes détenues sont soumis à un
-contrôle.
+Art. 81 Les objets destinés aux personnes détenues sont soumis à un contrôle.
 
 3. Avocats
 
@@ -1377,15 +1358,11 @@ Allégements et
 congés
 
 Art. 83 1Des congés d’une longueur appropriée sont accordés aux personnes
-détenues pour leur permettre d’entretenir des relations avec le monde
-
-18
-
-351.0
-extérieur, de préparer leur libération ou pour des motifs particuliers, pour
-autant que leur comportement pendant l’exécution de la peine ou de la mesure
-ne s’y oppose pas et qu’il n’y ait pas lieu de craindre qu’elles ne s’enfuient ou
-ne commettent d’autres infractions (art. 84, al. 6 CP).
+détenues pour leur permettre d’entretenir des relations avec le monde extérieur,
+de préparer leur libération ou pour des motifs particuliers, pour autant que leur
+comportement pendant l’exécution de la peine ou de la mesure ne s’y oppose
+pas et qu’il n’y ait pas lieu de craindre qu’elles ne s’enfuient ou ne commettent
+d’autres infractions (art. 84, al. 6 CP).
 2
 
 Les dispositions relatives aux allégements et aux congés ne s'appliquent pas
@@ -1396,6 +1373,9 @@ L'autorité d'exécution compétente peut autoriser l'utilisation de mesures de
 contrôle et de surveillance électronique lors des allégements accordés aux
 personnes soumises aux mesures particulières de sécurité de l'article 75a CP.
 
+18
+
+351.0
 CHAPITRE 8
 Ordre et sécurité
 Dispositions de
@@ -1444,18 +1424,12 @@ Le défaut de dépôt des documents d’identité est consigné en tant que pert
 dans le système RIPOL.
 2
 
-La direction de l’établissement signale
-d’information relatif aux documents d’identité.
+La direction de l’établissement signale l’incarcération au système d’information
+relatif aux documents d’identité.
 3
 
 Mesures
 d’identification
-
-l’incarcération
-
-au
-
-système
 
 Art. 87 Pour garantir l’exécution, les mesures d’identification suivantes sont
 admises :
@@ -1468,10 +1442,6 @@ Contrôles, fouilles
 Art. 88 1La direction de l’établissement peut en tout temps faire fouiller la
 personne détenue (fouille corporelle superficielle), ses effets personnels et sa
 cellule.
-
-19
-
-351.0
 2
 
 La personne détenue soupçonnée de dissimuler des objets interdits dans son
@@ -1485,32 +1455,34 @@ l’absence d’autres personnes.
 
 Les fouilles corporelles intimes sont effectuées par un médecin.
 
-La personne soupçonnée d’abuser d’alcool ou de stupéfiants peut être
-soumise à des prises d’urine, des contrôles de l’haleine, des prises de sang
-ainsi qu’à une fouille corporelle intime.
+La personne soupçonnée d’abuser d’alcool ou de stupéfiants peut être soumise
+à des prises d’urine, des contrôles de l’haleine, des prises de sang ainsi qu’à
+une fouille corporelle intime.
 5
 
+19
+
+351.0
 Mesures de sûreté Art. 8932) 1La direction de l’établissement ordonne des mesures de sûreté
 particulières
-particulières lorsqu’il existe un risque élevé que la personne détenue s’évade
+particulières lorsqu’il existe un risque élevé que la personne détenue s’évade ou
 
-ou commette des actes de violence.
+commette des actes de violence.
 2
 
 Sont notamment considérés comme des mesures de sûreté particulières :
 
-a) la consignation de la personne dans sa cellule ou dans une autre cellule
-libre ;
-b) le retrait ou la confiscation d’objets d’usage courant, de pièces du mobilier
-ou d’éléments de l’habillement qui pourraient être utilisés à mauvais
-escient ;
+a) la consignation de la personne dans sa cellule ou dans une autre cellule libre
+;
+b) le retrait ou la confiscation d’objets d’usage courant, de pièces du mobilier ou
+d’éléments de l’habillement qui pourraient être utilisés à mauvais escient ;
 c) le changement de cellule ;
 d) l’emploi de menottes ou de liens ;
 e) le placement dans une cellule de sûreté aménagée à cet effet.
 3
 
-La personne placée dans une cellule de sûreté ou maintenue par des liens
-doit être observée et assistée de manière appropriée, le cas échéant avec la
+La personne placée dans une cellule de sûreté ou maintenue par des liens doit
+être observée et assistée de manière appropriée, le cas échéant avec la
 collaboration d’un médecin.
 4
 
@@ -1527,9 +1499,9 @@ surveillées
 Art. 9033) 1Pour des motifs de sécurité, les espaces communs intérieurs et
 extérieurs ainsi que le périmètre extérieur des établissements peuvent être
 surveillés au moyen d'installations de vidéosurveillance.
-Les cellules disciplinaires, les cellules de sûreté et les cellules d’attente
-peuvent être surveillées au moyen d'installations de vidéosurveillance si la
-personne détenue représente un risque pour elle-même ou pour un tiers.
+Les cellules disciplinaires, les cellules de sûreté et les cellules d’attente peuvent
+être surveillées au moyen d'installations de vidéosurveillance si la personne
+détenue représente un risque pour elle-même ou pour un tiers.
 2
 
 3
@@ -1545,37 +1517,40 @@ et enregistrent les images 24 heures sur 24, et 7 jours sur 7.
 Art. 9134) La direction de l'établissement s’assure du fonctionnement des
 installations et prend les mesures organisationnelles et techniques propres à
 assurer l’intégrité, la disponibilité et la confidentialité des données.
-32)
 
-Teneur selon L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 er janvier 2018
-Teneur selon L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 er janvier 2018
-34) Teneur selon L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 er janvier 2018
-33)
-
-20
-
-351.0
 3. Enregistrement
 
 Art. 9235) 1Les installations de vidéosurveillance sont équipées d’un système
 d’enregistrement.
 2
 
-Les images enregistrées peuvent être conservées pour une durée maximale
-de quatre mois.
+Les images enregistrées peuvent être conservées pour une durée maximale de
+quatre mois.
 3
 
-En cas d'évènement particulier ou en cas de procédure pénale ou
-disciplinaire, la direction de l’établissement, respectivement l'autorité en charge
-de la procédure, peut décider de prolonger la conservation des données
-enregistrées pendant la durée de l'évènement particulier ou de la procédure.
+En cas d'évènement particulier ou en cas de procédure pénale ou disciplinaire,
+la direction de l’établissement, respectivement l'autorité en charge de la
+procédure, peut décider de prolonger la conservation des données enregistrées
+pendant la durée de l'évènement particulier ou de la procédure.
+
+32)
+
+Teneur selon L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 er janvier 2018
+Teneur selon L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 er janvier 2018
+34) Teneur selon L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 er janvier 2018
+35) Teneur selon L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 er janvier 2018
+33)
+
+20
+
+351.0
 4. Accès
 
 Art. 92a36) 1Dans le cadre de leur travail, les collaborateurs du service
-pénitentiaire peuvent visionner les images captées à des seules fins de
-sécurité du personnel et des personnes détenues. En cas d'alarme ou
-d’intervention, les images peuvent également être visionnées, sur place, par la
-police, aux mêmes fins.
+pénitentiaire peuvent visionner les images captées à des seules fins de sécurité
+du personnel et des personnes détenues. En cas d'alarme ou d’intervention, les
+images peuvent également être visionnées, sur place, par la police, aux mêmes
+fins.
 2
 
 La direction de l'établissement et la direction du service pénitentiaire sont
@@ -1589,9 +1564,9 @@ Un système de protection par mot de passe permet de restreindre les accès
 aux données.
 5. Information
 
-Art. 92b37) 1Des panneaux clairs et visibles, faisant référence à la présente
-loi, indiquent la présence d’installations de vidéosurveillance destinées à
-surveiller le périmètre des établissements.
+Art. 92b37) 1Des panneaux clairs et visibles, faisant référence à la présente loi,
+indiquent la présence d’installations de vidéosurveillance destinées à surveiller
+le périmètre des établissements.
 2
 
 Les personnes détenues en cellule disciplinaire, en cellule de sûreté ou en
@@ -1619,21 +1594,9 @@ Principe
 périmètre de
 l'établissement
 
-Art. 93 1La contrainte directe est notamment admissible contre des
-personnes détenues violentes ou récalcitrantes pour les empêcher de s’évader
-ou pour les appréhender.
-
-35)
-
-Teneur selon L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 er janvier 2018
-Introduit par L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1er janvier 2018
-37) Introduit par L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 er janvier 2018
-38) Introduit par L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 er janvier 2018
-36)
-
-21
-
-351.0
+Art. 93 1La contrainte directe est notamment admissible contre des personnes
+détenues violentes ou récalcitrantes pour les empêcher de s’évader ou pour les
+appréhender.
 Elle est aussi admissible contre les personnes qui se trouvent dans l’enceinte
 de l’établissement sans y être autorisées, qui tentent d’y pénétrer ou de libérer
 des personnes détenues.
@@ -1653,6 +1616,16 @@ personne détenue se comporte d’une manière violente.
 Alimentation
 forcée
 
+36)
+
+Introduit par L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1er janvier 2018
+Introduit par L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1er janvier 2018
+38) Introduit par L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 er janvier 2018
+37)
+
+21
+
+351.0
 Art. 95 1En cas de grève de la faim, la direction de l’établissement peut
 ordonner une alimentation forcée sous la conduite d’un médecin, pour autant
 que la personne concernée soit en danger de mort ou coure un danger grave.
@@ -1685,44 +1658,19 @@ Sont notamment considérées comme des infractions disciplinaires :
 a) l’évasion et tout acte visant manifestement à préparer l’évasion ;
 b) la perturbation du travail et le refus de travailler ;
 c) les atteintes illicites au patrimoine d’autrui ;
-d) l’insubordination
-l’établissement ;
-
-et
-
-les
-
-incivilités
-
-à
-
-l’encontre
-
-du
-
-personnel
-
-de
-
-e) les menaces dirigées contre le personnel de l’établissement, les
-intervenants extérieurs ou des codétenus et les atteintes portées à leur
-intégrité corporelle ;
+d) l’insubordination et les incivilités à l’encontre du personnel de l’établissement
+;
+e) les menaces dirigées contre le personnel de l’établissement, les intervenants
+extérieurs ou des codétenus et les atteintes portées à leur intégrité corporelle
+;
 f) le fait d’entretenir des contacts interdits avec des codétenus ou des
 personnes extérieures à l’établissement ;
 g) les abus dans le domaine des congés ;
 h) l’introduction, la sortie, l’acquisition, la transmission et la possession
 frauduleuses d’objets interdits tels que des armes, des documents, des
 appareils de communication ou de l’argent liquide ;
-i) l’introduction, la possession, la consommation et le commerce d’alcool ou
-de stupéfiants et de produits semblables ainsi que l’abus de médicaments ;
-
-39)
-
-22
-
-Teneur selon L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 er janvier 2018
-
-351.0
+i) l’introduction, la possession, la consommation et le commerce d’alcool ou de
+stupéfiants et de produits semblables ainsi que l’abus de médicaments ;
 j) l’introduction,
 l’acquisition,
 la
@@ -1746,24 +1694,30 @@ disciplinaires
 
 Art. 97
 
+39)
+
+22
+
 1
 
 Les sanctions disciplinaires sont :
 
+Teneur selon L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 er janvier 2018
+
+351.0
 a) l’avertissement écrit ;
 b) l'amende disciplinaire pour un montant maximal de 1'000 francs,
 compensable avec la rémunération de la personne détenue ;
 c) l’application de restrictions de liberté supplémentaires pour une durée
 maximale de six mois ;
-d) la consignation dans sa propre cellule pour une durée maximale de 30
-jours ;
+d) la consignation dans sa propre cellule pour une durée maximale de 30 jours ;
 e) les arrêts disciplinaires pour une durée maximale de 30 jours.
 2
 
 La consignation ou les arrêts peuvent être assortis de restrictions de liberté.
 
-L’exécution des sanctions disciplinaires peut être prononcée avec un sursis
-ou un sursis partiel de six mois au maximum.
+L’exécution des sanctions disciplinaires peut être prononcée avec un sursis ou
+un sursis partiel de six mois au maximum.
 3
 
 Le sursis à l’exécution est révoqué lorsque la personne détenue s’est rendue
@@ -1774,9 +1728,9 @@ nouveau une sanction disciplinaire.
 Confiscation et
 destruction
 
-Art. 98 1Les objets et les valeurs patrimoniales qui ont été obtenus par le
-biais d’une infraction disciplinaire, qui ont servi ou qui devaient être utilisés
-pour commettre une infraction disciplinaire, sont confisqués.
+Art. 98 1Les objets et les valeurs patrimoniales qui ont été obtenus par le biais
+d’une infraction disciplinaire, qui ont servi ou qui devaient être utilisés pour
+commettre une infraction disciplinaire, sont confisqués.
 2
 
 Ils peuvent être réalisés en faveur du canton, être rendus inutilisables ou
@@ -1801,16 +1755,13 @@ détention, le service pénitentiaire est compétent.
 Prescription
 
 Art. 100 1La poursuite d’une infraction disciplinaire se prescrit par trois mois à
-compter de la commission de celle-ci. La prescription est suspendue tant que
-la personne détenue est absente de l’établissement. Au terme d’une année,
+compter de la commission de celle-ci. La prescription est suspendue tant que la
+personne détenue est absente de l’établissement. Au terme d’une année,
 l’infraction disciplinaire ne peut plus être poursuivie.
 L’exécution d’une sanction disciplinaire se prescrit par six mois à compter de
 l’entrée en force de la décision.
 2
 
-23
-
-351.0
 CHAPITRE 11
 Frais d'exécution
 Participation de la
@@ -1831,12 +1782,15 @@ Les frais d’exécution sont compensables avec la rémunération de la personne
 détenue.
 2
 
+23
+
+351.0
 CHAPITRE 12
 Procédure
 Principe
 
-Art. 103 Le service pénitentiaire, les services désignés par le Conseil d’État
-et les unités d’organisation qui leur sont subordonnées rendent leurs décisions
+Art. 103 Le service pénitentiaire, les services désignés par le Conseil d’État et
+les unités d’organisation qui leur sont subordonnées rendent leurs décisions
 dans les formes prévues par la LPJA.
 
 Droit d’être
@@ -1845,8 +1799,8 @@ entendu
 Art. 104 1L'autorité appelée à prendre une décision concernant l'exécution
 d'une peine ou d'une mesure, notamment en matière de réintégration ou de
 révocation de sursis, ne peut statuer sans avoir préalablement invité les
-intéressés à présenter leurs observations, s'ils peuvent être atteints. Elle doit
-en outre leur rappeler qu'ils ont le droit de se pourvoir d'un défenseur.
+intéressés à présenter leurs observations, s'ils peuvent être atteints. Elle doit en
+outre leur rappeler qu'ils ont le droit de se pourvoir d'un défenseur.
 2
 
 Pour toutes les décisions relatives à la libération conditionnelle des peines et
@@ -1886,15 +1840,6 @@ suspensif
 Art. 105a41) Le recours contre une décision de révocation d’un régime
 d’exécution particulier n’a pas d’effet suspensif.
 
-40)
-41)
-
-24
-
-Teneur selon L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 er janvier 2018
-Introduit par L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 er janvier 2018
-
-351.0
 Ordre donné
 oralement
 
@@ -1905,8 +1850,8 @@ recours.
 Décision
 disciplinaire
 
-Art. 107 1Les décisions disciplinaires de la direction de l’établissement
-peuvent être portées, dans un délai de trois jours, devant le département.
+Art. 107 1Les décisions disciplinaires de la direction de l’établissement peuvent
+être portées, dans un délai de trois jours, devant le département.
 2
 
 Les décisions du département peuvent faire l'objet d'un recours au tribunal
@@ -1918,21 +1863,36 @@ Le recours disciplinaire n’a pas d’effet suspensif.
 
 Au surplus, la LPJA est applicable.
 
+40)
+41)
+
+24
+
+Teneur selon L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1er janvier 2018
+Introduit par L du 7 novembre 2017 (FO 2017 N° 48) avec effet au 1 er janvier 2018
+
+351.0
 Frais
 
-Art. 108 1Lorsque la décision administrative est prise dans le cours ordinaire
+Art. 10842) 1Lorsque la décision administrative est prise dans le cours ordinaire
 de l'exécution des peines et mesures, elle est rendue sans frais à la charge de
 la personne condamnée.
 2
 
 Dans tous les autres cas, les frais sont mis à la charge de la personne
 condamnée.
+La gratuité de l’alinéa 1 ne s’applique pas aux procédures de recours.
+
+3
 
 CHAPITRE 13
 Dispositions finales
-Abrogation du droit Art. 109 La loi sur l’exécution des peines privatives de liberté et des mesures
+La loi sur l’exécution des peines privatives de liberté et des mesures
+pour les personnes adultes (LPMPA), du 27 janvier 201043), est abrogée.
+
+Abrogation du droit Art. 109
 en vigueur
-pour les personnes adultes (LPMPA), du 27 janvier 201042), est abrogée.
+
 Référendum
 
 Art. 110 La présente loi est soumise au référendum facultatif.
@@ -1953,7 +1913,9 @@ Le Conseil d'État pourvoit, s'il y a lieu, à sa promulgation et à son exécut
 Loi promulguée par le Conseil d'État le 4 juillet 2016.
 
 42)
+43)
 
+Teneur selon L du 24 janvier 2023 (FO 2023 N° 6) avec effet au 1 er avril 2023
 FO 2010 N° 5
 
 25
