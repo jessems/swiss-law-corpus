@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/673"
 title: "Verordnung vom 13. November 2019 über das Bundesinventar der schützenswerten Ortsbilder der Schweiz (VISOS)"
 short: "VISOS"
 lang: "de"
-version: "2022-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/673/20220501/de/xml/fedlex-data-admin-ch-eli-cc-2019-673-20220501-de-xml-2.xml"
+version: "2023-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/673/20230401/de/xml/fedlex-data-admin-ch-eli-cc-2019-673-20230401-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über das Bundesinventar der <br>schützenswerten Ortsbilder der 
 
 (VISOS)
 
-vom 13. November 2019 (Stand am 1. Mai 2022)
+vom 13. November 2019 (Stand am 1. April 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -531,6 +531,7 @@ Anhang 1
 | FR | 1646 | Villarvolard | village |
 | FR | 1648 | Vuippens (Marsens) | cas particulier |
 | FR | 1589 | Vuissens | village |
+| GE | 6283 | Avanchets, Les (Vernier) | cas particulier |
 | GE | 1802 | Avully | village |
 | GE | 1812 | Carouge | ville |
 | GE | 1813 | Carre, Le (Meinier, Choulex) | hameau |
@@ -561,8 +562,8 @@ Anhang 1
 | GL | 1925 | Steinibach (Elm) | Weiler |
 | GL | 1928 | Ziegelbrücke (Niederurnen) | Spezialfall |
 | GR | 1934 | Almens (Domleschg) | Dorf |
-| GR | 1935 | Alvaneu | vitg |
-| GR | 1937 | Alvaschein | vitg |
+| GR | 1935 | Alvaneu (Albula/Alvra) | Dorf |
+| GR | 1937 | Alvaschein (Albula/Alvra) | Dorf |
 | GR | 1938 | Andeer | vitg |
 | GR | 1943 | Ardez (Scuol) | vitg |
 | GR | 1946 | Augio (Rossa) | villaggio |
@@ -572,13 +573,12 @@ Anhang 1
 | GR | 2319 | Bondo | villaggio |
 | GR | 2320 | Borgonovo (Stampa) | villaggio |
 | GR | 1956 | Braggio con Aira, Mezzana, Miaddi, Oer, Refontana, Stabbio (Braggio) | villaggio |
-| GR | 1959 | Brienz | vitg |
 | GR | 1960 | Brün (Valendas) | Weiler |
 | GR | 1966 | Calfreisen (Arosa) | Weiler |
 | GR | 1977 | Cantone (Poschiavo) | casale/piccolo villaggio |
 | GR | 2322 | Castasegna | villaggio |
 | GR | 1983 | Castrisch | vitg |
-| GR | 1984 | Cavaione (Brusio) | casale/piccolo villaggio |
+| GR | 1984 | Cavaione (Brusio) | caso particolare |
 | GR | 1985 | Cavardiras (Disentis/Mustér) | fracziun |
 | GR | 1991 | Chur | Stadt |
 | GR | 1993 | Cinuos-chel (S-chanf) | fracziun |
@@ -608,29 +608,30 @@ Anhang 1
 | GR | 2093 | Luven | vitg |
 | GR | 2094 | Luzein | Dorf |
 | GR | 2096 | Maienfeld | Kleinstadt/Flecken |
-| GR | 2099 | Malans | Dorf |
+| GR | 2099 | Malans | Kleinstadt/Flecken |
 | GR | 2108 | Medergen (Arosa) | Spezialfall |
 | GR | 2110 | Mesocco | villaggio |
+| GR | 2111 | Miralago (Brusio, Poschiavo) | caso particolare |
+| GR | 2117 | Mon (Albula/Alvra) | Dorf |
 | GR | 2119 | Monstein (Davos) | Dorf |
+| GR | 2123 | Mulegns (Surses) | vitg |
 | GR | 2125 | Müstair (Val Müstair) | vitg urban |
 | GR | 2130 | Obermutten (Thusis) | Weiler |
 | GR | 2146 | Pignia (Andeer) | vitg |
 | GR | 2153 | Pontresina | cas spezial |
-| GR | 2155 | Poschiavo | cittadina/borgo |
-| GR | 2156 | Prada (Poschiavo) | villaggio |
+| GR | 2155 | Poschiavo | villaggio urbanizzato |
 | GR | 2159 | Präz (Cazis) | Dorf |
 | GR | 2326 | Promontogno (Bondo) | villaggio |
 | GR | 2161 | Punt, La (La Punt Chamues-ch) | cas spezial |
 | GR | 2163 | Putz (Luzein) | Weiler |
 | GR | 2171 | Reichenau (Tamins) | Spezialfall |
 | GR | 2172 | Reischen (Zillis-Reischen) | fracziun |
-| GR | 2176 | Riom (Riom-Parsonz) | vitg |
+| GR | 2176 | Riom (Surses) | vitg |
 | GR | 2181 | Rossa | villaggio |
 | GR | 2183 | Roveredo con Ai Rogg, Beffeno, Carasole, Guerra, Mot, Rugno, San Fedele, San Giulio (Roveredo) | villaggio urbanizzato |
 | GR | 2193 | Sagogn | vitg |
-| GR | 2194 | Salouf | vitg |
+| GR | 2194 | Salouf (Surses) | vitg |
 | GR | 2195 | Samedan | vitg urban |
-| GR | 2198 | San Carlo (Poschiavo) | villaggio |
 | GR | 2199 | San Vittore | villaggio |
 | GR | 2203 | Santa Maria in Calanca | villaggio |
 | GR | 2202 | Santa Maria Val Müstair (Val Müstair) | vitg |
@@ -647,9 +648,8 @@ Anhang 1
 | GR | 2234 | Soazza | villaggio |
 | GR | 2328 | Soglio | villaggio |
 | GR | 2237 | Splügen (Rheinwald) | Dorf |
-| GR | 2240 | St. Luzisteig (Maienfeld) | Spezialfall |
+| GR | 6289 | St. Luzisteig, Alte Zollstation <br>(Fläsch, Maienfeld) | Spezialfall |
 | GR | 2330 | Stampa | villaggio |
-| GR | 2244 | Stierva | vitg |
 | GR | 2248 | Strassberg (Arosa) | Spezialfall |
 | GR | 2249 | Stugl/Stuls (Bergün Filisur) | fracziun |
 | GR | 2251 | Somvix | vitg |
@@ -658,6 +658,7 @@ Anhang 1
 | GR | 2265 | Tarasp (Scuol) | cas spezial |
 | GR | 6288 | Tarasp, Kurhaus (Scuol) | cas spezial |
 | GR | 2269 | Tersnaus | vitg |
+| GR | 2271 | Tiefencastel (Albula/Alvra) | Dorf |
 | GR | 2277 | Trun | vitg urban |
 | GR | 2283 | Tschlin (Valsot) | vitg |
 | GR | 2295 | Valendas | Dorf |
