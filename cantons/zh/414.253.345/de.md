@@ -3,216 +3,179 @@ jurisdiction: "ZH"
 number: "414.253.345"
 title: "Studienordnung für den Masterstudiengang in Preneurship for Regenerative Food Systems an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/226954/de"
+version: "2023-04-01"
+source: "https://zh.odat.ch/cc/414.253.345-120.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33579"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Preneurship for Regenerative Food Systems – ZHAW
+Studienordnung für den Masterstudiengang in Preneurship for Regenerative Food Systems an der Zürcher Hochschule für Angewandte Wissenschaften
 
-414.253.345
+(vom 4. März 2021)[^1][^2]
 
-Studienordnung
-für den Masterstudiengang in Preneurship
-for Regenerative Food Systems an der
-Zürcher Hochschule für Angewandte Wissenschaften
-(vom 4. März 2021)1, 2
 Die Hochschulleitung,
-gestützt auf § 2 der Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften (ZHAW) vom 29. Januar 20083,
+
+gestützt auf § 2 der Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften (ZHAW) vom 29. Januar 2008[^3],
+
 beschliesst:
 
-A. Allgemeine Bestimmungen
-§ 1. Diese Studienordnung mit Anhang regelt in Ergänzung zur Gegenstand
-Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an
-der ZHAW vom 29. Januar 2008 (RPO)3 den Masterstudiengang in Preneurship for Regenerative Food Systems (PREFS) des Departements
-Life Sciences und Facility Management.
-§ 2. Einzelheiten zum Studiengang, insbesondere zu Modulen, Mo- Anhang
-dulgruppen, Modultypen oder Anzahl ECTS-Credits pro Modul werden in einem Anhang geregelt.
-§ 3. 1 Das Masterstudium wird als Teilzeitstudium angeboten.
-Studienform
-2 Der Studiengang umfasst Studienleistungen im Umfang von
-90 ECTS-Credits.
-§ 4. 1 An der ZHAW oder andernorts erworbene ECTS-Credits Anrechnung
-werden während fünf Jahren ab dem Semester ihres Erwerbs angerech- von ECTSCredits
-net.
-2 Die Studiengangleitung entscheidet über Ausnahmen.
+# A. Allgemeine Bestimmungen
 
-B. Zulassung zum Studium
-§ 5. 1 Zum Masterstudium wird zugelassen, wer einen Bachelor- Vorausabschluss von 180 ECTS-Credits oder einen gleichwertigen Hochschul- setzungen
-abschluss erworben hat.
-1. 1. 23 - 119
+###### § 1 Gegenstand
 
-1
+Diese Studienordnung mit Anhang regelt in Ergänzung zur Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der ZHAW vom 29. Januar 2008 (RPO)[^3] den Masterstudiengang in Preneurship for Regenerative Food Systems (PREFS) des Departements Life Sciences und Facility Management.
 
-414.253.345
+###### § 2 Anhang
 
-Preneurship for Regenerative Food Systems – ZHAW
+Einzelheiten zum Studiengang, insbesondere zu Modulen, Modulgruppen, Modultypen oder Anzahl ECTS-Credits pro Modul werden in einem Anhang geregelt.
 
-2 Die Studienanwärterinnen und -anwärter müssen ausserdem ein
-Standortgespräch absolvieren.
-3 Im Standortgespräch setzen sich die Studienanwärterinnen und
--anwärter mit den Zielen und Anforderungen des Studiengangs auseinander. Einzelheiten zum Standortgespräch werden im Anhang geregelt.
+###### § 3 Studienform
 
-Eignungsabklärung
+<sup>1</sup> Das Masterstudium wird als Teilzeitstudium angeboten.
 
-§ 6.4 1 Bewerberinnen und Bewerber mit folgenden Abschlüssen
-gemäss § 5 müssen eine Eignungsabklärung bestehen:
-a. Bachelorabschluss oder gleichwertiger Hochschulabschluss in einem
-Fachgebiet gemäss Anhang, dessen Abschlussnote weniger als 4,75
-gemäss Schweizer Notensystem (6–1) beträgt,
-b. Bachelorabschluss oder gleichwertiger Hochschulabschluss ausserhalb der Fachgebiete gemäss Anhang.
-2 Details zu Inhalt, Bewertung und Ablauf der Eignungsabklärung
-sind im Anhang geregelt.
-3 Den Bewerberinnen und Bewerbern, die eine Eignungsabklärung
-durchlaufen müssen, wird bei positivem Aufnahmeentscheid während
-der nächsten zwei Jahre ein Studienplatz zur Verfügung gestellt. Nach
-Ablauf dieser Frist ist das gesamte Zulassungsverfahren erneut zu durchlaufen.
+<sup>2</sup> Der Studiengang umfasst Studienleistungen im Umfang von 90 ECTS-Credits.
 
-Auflagen und
-Arbeitswelterfahrung
+###### § 4 Anrechnung von ECTS-Credits
 
-§ 7. 1 Für Studienanwärterinnen und -anwärter, welche die Zulassungsbedingungen nicht vollständig erfüllen, kann die Studiengangleitung zusätzliche Auflagen in der Form von abgestimmten Kompetenznachweisen oder Ergänzungsleistungen im Rahmen von höchstens
-20 ECTS-Credits vorsehen. Diese müssen spätestens im Verlauf des
-ersten Studienjahres des Masterstudiums erbracht werden.
-2 Bei fachfremden Abschlüssen gemäss § 6 Abs. 1 lit. b kann Arbeitserfahrung im Bereich Agro Food von höchstens zwölf Monaten verlangt werden. Die Studiengangleitung entscheidet über den Umfang.4
+<sup>1</sup> An der ZHAW oder andernorts erworbene ECTS-Credits werden während fünf Jahren ab dem Semester ihres Erwerbs angerechnet.
 
-C. Module
-Durchführung
+<sup>2</sup> Die Studiengangleitung entscheidet über Ausnahmen.
 
-§ 8. Es besteht kein Anspruch auf einen Platz in einem bestimmten Wahlpflicht- oder Wahlmodul.
+# B. Zulassung zum Studium
 
-2
+###### § 5 Voraussetzungen
 
-Preneurship for Regenerative Food Systems – ZHAW
+<sup>1</sup> Zum Masterstudium wird zugelassen, wer einen Bachelorabschluss von 180 ECTS-Credits oder einen gleichwertigen Hochschulabschluss erworben hat.
 
-414.253.345
+<sup>2</sup> Die Studienanwärterinnen und -anwärter müssen ausserdem ein Standortgespräch absolvieren.
 
-D. Prüfungen und andere Leistungsnachweise
-§ 9. 1 Für Leistungsnachweise in Form einer schriftlichen Arbeit Modulangebot
-durchgeführt
-kann eine Nachbesserung erbracht werden, wenn
-vom Studiena. der Leistungsnachweis mit einer Note zwischen 3,50 und 3,99 oder gang PREFS
-mit dem Prädikat «nicht bestanden (Nachbesserung möglich)» be- a. Nachbesserung
-wertet wurde und
-b. die Modulbeschreibung die Möglichkeit einer Nachbesserung vorsieht.
-2 Eine erfolgreiche Nachbesserung wird mit der Note 4,00 oder dem
-Prädikat «bestanden» bewertet.
-§ 10. Für einzelne Leistungsnachweise können Nachprüfungen an- b. Nachprüfung
-geboten werden, wenn es die Modulbeschreibung vorsieht.
-§ 11. 1 Mündliche Prüfungen finden unter Beizug von Expertin- c. Expertinnen
-und Experten
-nen und Experten statt.
-2 Die Expertinnen und Experten haben Beisitzfunktion und achten
-auf die korrekte Durchführung der Prüfung.
-3 Die Bewertung erfolgt einvernehmlich mit der oder dem prüfenden Dozierenden.
-4 Kommt keine Einigung zustande, steht der Stichentscheid der prüfenden Dozentin oder dem prüfenden Dozenten zu.
-§ 12. 1 Der Masterstudiengang wird mit einer Master Thesis basie- d. Master Thesis
-rend auf dem bearbeiteten Agro Food Project abgeschlossen. Über
-begründete Ausnahmen entscheidet die Studiengangleitung.
-2 Die Master Thesis ist eine eigenständige Arbeit und muss als Einzelarbeit geleistet werden.
-3 Mit der Master Thesis kann ab dem zweiten Semester begonnen
-werden.
-4 Die Master Thesis wird von zwei Expertinnen oder Experten beurteilt.
-5 Für Leistungsnachweise in der Master Thesis kann eine Nachbesserung erbracht werden, wenn die Gesamtbeurteilung zwischen 3,50 und
-3,99 liegt. Für eine erfolgreiche Nachbesserung wird die Note 4,00 erteilt. Wurde die Master Thesis mit der Note 3,49 oder tiefer bewertet
-oder wird die nachgebesserte Master Thesis erneut als ungenügend beurteilt, muss sie wiederholt werden.
+<sup>3</sup> Im Standortgespräch setzen sich die Studienanwärterinnen und -anwärter mit den Zielen und Anforderungen des Studiengangs auseinander. Einzelheiten zum Standortgespräch werden im Anhang geregelt.
 
-1. 1. 23 - 119
+###### § 6[^4] Eignungsabklärung
 
-3
+<sup>1</sup> Bewerberinnen und Bewerber mit folgenden Abschlüssen gemäss § 5 müssen eine Eignungsabklärung bestehen:
 
-414.253.345
+- a. Bachelorabschluss oder gleichwertiger Hochschulabschluss in einem Fachgebiet gemäss Anhang, dessen Abschlussnote weniger als 4,75 gemäss Schweizer Notensystem (6–1) beträgt,
+- b. Bachelorabschluss oder gleichwertiger Hochschulabschluss ausserhalb der Fachgebiete gemäss Anhang.
 
-Preneurship for Regenerative Food Systems – ZHAW
+<sup>2</sup> Details zu Inhalt, Bewertung und Ablauf der Eignungsabklärung sind im Anhang geregelt.
 
-e. Wiederholung
+<sup>3</sup> Den Bewerberinnen und Bewerbern, die eine Eignungsabklärung durchlaufen müssen, wird bei positivem Aufnahmeentscheid während der nächsten zwei Jahre ein Studienplatz zur Verfügung gestellt. Nach Ablauf dieser Frist ist das gesamte Zulassungsverfahren erneut zu durchlaufen.
 
-§ 13. 1 Wer ein Modul nicht besteht, muss die nicht bestandenen
-Leistungsnachweise des Moduls wiederholen.
-2 Die Bewertungen der bestandenen Leistungsnachweise werden für
-die Beurteilung des Moduls übernommen.
+###### § 7 Auflagen und Arbeitswelterfahrung
 
-Modulangebot
-durchgeführt
-von anderen
-Studiengängen
+<sup>1</sup> Für Studienanwärterinnen und -anwärter, welche die Zulassungsbedingungen nicht vollständig erfüllen, kann die Studiengangleitung zusätzliche Auflagen in der Form von abgestimmten Kompetenznachweisen oder Ergänzungsleistungen im Rahmen von höchstens 20 ECTS-Credits vorsehen. Diese müssen spätestens im Verlauf des ersten Studienjahres des Masterstudiums erbracht werden.
 
-§ 14. Bei Modulen, die von anderen Studiengängen durchgeführt
-werden, gilt für Nachbesserungen und Nachprüfungen, für Expertinnen und Experten sowie für Wiederholungen von nicht bestandenen
-Modulen die Regelung dieser Studiengänge.
+<sup>2</sup> Bei fachfremden Abschlüssen gemäss § 6 Abs. 1 lit. b kann Arbeitserfahrung im Bereich Agro Food von höchstens zwölf Monaten verlangt werden. Die Studiengangleitung entscheidet über den Umfang.[^4]
 
-E. Studienabschluss und Masterdiplom
-Bestehensvoraussetzungen
+# C. Module
 
-§ 15. Das Masterstudium ist erfolgreich abgeschlossen, wenn
-a. die gemäss Anhang zu belegenden Module bestanden sind,
-b. die Master Thesis bestanden ist und
-c. 90 ECTS-Credits erreicht sind.
+###### § 8 Durchführung
 
-Abschlussnote
+Es besteht kein Anspruch auf einen Platz in einem bestimmten Wahlpflicht- oder Wahlmodul.
 
-§ 16. 1 Die Abschlussnote errechnet sich aus den Noten der Module der Modulkategorien «Agro Food Project» und «Master Thesis».
-2 Die Abschlussnote setzt sich wie folgt zusammen:
-a. 50% Agro Food Project,
-b. 50% Master Thesis.
+# D. Prüfungen und andere Leistungsnachweise
 
-Überzählige
-ECTS-Credits
-aus Wahlpflichtmodulen
+###### § 9 Modulangebot durchgeführt vom Studiengang PREFS – a. Nachbesserung
 
-§ 17. 1 Werden mehr Wahlpflichtmodule als nötig belegt, gelten
-die überzähligen Wahlpflichtmodule als Wahlmodule.
-2 Die Studiengangleitung regelt,
-a. ob die Belegung von überzähligen Wahlpflichtmodulen möglich
-ist,
-b. wie die Studierenden bei der Wahl der Module bestimmen, welche
-Wahlpflichtmodule überzählig sind.
-3 Die überzähligen Wahlpflichtmodule werden nicht für die Berechnung der Abschlussnote herangezogen.
+<sup>1</sup> Für Leistungsnachweise in Form einer schriftlichen Arbeit kann eine Nachbesserung erbracht werden, wenn
 
-Abschlussbericht
+- a. der Leistungsnachweis mit einer Note zwischen 3,50 und 3,99 oder mit dem Prädikat «nicht bestanden (Nachbesserung möglich)» bewertet wurde und
+- b. die Modulbeschreibung die Möglichkeit einer Nachbesserung vorsieht.
 
-§ 18. 1 Die Studierenden erhalten einen Bericht, der ihre Leistungen und ihre Entwicklung während des Studiums aufzeigt.
-2 Der Bericht wird von der Studiengangleitung bewilligt.
+<sup>2</sup> Eine erfolgreiche Nachbesserung wird mit der Note 4,00 oder dem Prädikat «bestanden» bewertet.
 
-4
+###### § 10 b. Nachprüfung
 
-Preneurship for Regenerative Food Systems – ZHAW
+Für einzelne Leistungsnachweise können Nachprüfungen angeboten werden, wenn es die Modulbeschreibung vorsieht.
 
-414.253.345
+###### § 11 c. Expertinnen und Experten
 
-§ 19.4 Das Masterstudium wird mit dem Titel «Master of Science Titel
-ZHAW in Preneurship for Regenerative Food Systems» abgeschlossen.
+<sup>1</sup> Mündliche Prüfungen finden unter Beizug von Expertinnen und Experten statt.
 
-1
+<sup>2</sup> Die Expertinnen und Experten haben Beisitzfunktion und achten auf die korrekte Durchführung der Prüfung.
 
-OS 76, 275; Begründung siehe ABl 2021-06-25.
-Inkrafttreten: 1. September 2021.
-3 LS 414.252.3.
-4 Fassung gemäss B vom 2. Juni 2022 (OS 77, 502; ABl 2022-08-19). In Kraft seit
-1. Januar 2023.
-2
+<sup>3</sup> Die Bewertung erfolgt einvernehmlich mit der oder dem prüfenden Dozierenden.
 
-1. 1. 23 - 119
+<sup>4</sup> Kommt keine Einigung zustande, steht der Stichentscheid der prüfenden Dozentin oder dem prüfenden Dozenten zu.
 
-5
+###### § 12 d. Master Thesis
 
-414.253.345
+<sup>1</sup> Der Masterstudiengang wird mit einer Master Thesis basierend auf dem bearbeiteten Agro Food Project abgeschlossen. Über begründete Ausnahmen entscheidet die Studiengangleitung.
 
-Preneurship for Regenerative Food Systems – ZHAW
+<sup>2</sup> Die Master Thesis ist eine eigenständige Arbeit und muss als Einzelarbeit geleistet werden.
 
-Anhang4
-zur Studienordnung für den Masterstudiengang
-in Preneurship for Regenerative Food Systems an der
+<sup>3</sup> Mit der Master Thesis kann ab dem zweiten Semester begonnen werden.
+
+<sup>4</sup> Die Master Thesis wird von zwei Expertinnen oder Experten beurteilt.
+
+<sup>5</sup> Für Leistungsnachweise in der Master Thesis kann eine Nachbesserung erbracht werden, wenn die Gesamtbeurteilung zwischen 3,50 und 3,99 liegt. Für eine erfolgreiche Nachbesserung wird die Note 4,00 erteilt. Wurde die Master Thesis mit der Note 3,49 oder tiefer bewertet oder wird die nachgebesserte Master Thesis erneut als ungenügend beurteilt, muss sie wiederholt werden.
+
+###### § 13 e. Wiederholung
+
+<sup>1</sup> Wer ein Modul nicht besteht, muss die nicht bestandenen Leistungsnachweise des Moduls wiederholen.
+
+<sup>2</sup> Die Bewertungen der bestandenen Leistungsnachweise werden für die Beurteilung des Moduls übernommen.
+
+###### § 14 Modulangebot durchgeführt von anderen Studiengängen
+
+Bei Modulen, die von anderen Studiengängen durchgeführt werden, gilt für Nachbesserungen und Nachprüfungen, für Expertinnen und Experten sowie für Wiederholungen von nicht bestandenen Modulen die Regelung dieser Studiengänge.
+
+# E. Studienabschluss und Masterdiplom
+
+###### § 15 Bestehensvoraussetzungen
+
+Das Masterstudium ist erfolgreich abgeschlossen, wenn
+
+- a. die gemäss Anhang zu belegenden Module bestanden sind,
+- b. die Master Thesis bestanden ist und
+- c. 90 ECTS-Credits erreicht sind.
+
+###### § 16 Abschlussnote – a. allgemein
+
+<sup>1</sup> Die Abschlussnote errechnet sich aus den Noten der Module der Modulkategorien «Agro Food Project» und «Master Thesis».
+
+<sup>2</sup> Die Abschlussnote setzt sich wie folgt zusammen:
+
+- a. 50% Agro Food Project,
+- b. 50% Master Thesis.
+
+###### § 17[^5] b. ECTS-Credits aus Wahlpflichtmodulen
+
+<sup>1</sup> Es können überzählige Wahlpflichtmodule belegt werden, sofern dies im Anhang vorgesehen ist.
+
+<sup>2</sup> Alle überzähligen Wahlpflichtmodule fliessen in die allfällige Modulgruppennote und die Abschlussnote ein, soweit dies gemäss § 16 vorgesehen ist.
+
+###### § 18 Abschlussbericht
+
+<sup>1</sup> Die Studierenden erhalten einen Bericht, der ihre Leistungen und ihre Entwicklung während des Studiums aufzeigt.
+
+<sup>2</sup> Der Bericht wird von der Studiengangleitung bewilligt.
+
+###### § 19[^4] Titel
+
+Das Masterstudium wird mit dem Titel «Master of Science ZHAW in Preneurship for Regenerative Food Systems» abgeschlossen.
+
+# Anhang[^4] zur Studienordnung für den Masterstudiengang in Preneurship for Regenerative Food Systems an der Zürcher Hochschule für Angewandte Wissenschaften
+
+Der Anhang zur Studienordnung für den Masterstudiengang in Preneurship for Regenerative Food Systems an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
+
 Zürcher Hochschule für Angewandte Wissenschaften
-Der Anhang zur Studienordnung für den Masterstudiengang in Preneurship for Regenerative Food Systems an der Zürcher Hochschule für
-Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen.
-Er kann bei der
-Zürcher Hochschule für Angewandte Wissenschaften
+
 Ressort Bildung
+
 Gertrudstrasse 15
+
 Postfach
+
 8400 Winterthur
+
 bezogen oder unter www.zhaw.ch eingesehen werden.
 
-6
+[^1]: OS 76, 275; Begründung siehe ABl 2021-06-25.
+[^2]: Inkrafttreten: 1. September 2021.
+[^3]: LS 414.252.3.
+[^4]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 502; ABl 2022-08-19). In Kraft seit 1. Januar 2023.
+[^5]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 502; ABl 2022-08-19). In Kraft seit 1. April 2023.
+[^6]: Eingefügt durch B vom 2. Juni 2022 (OS 77, 502; ABl 2022-08-19). In Kraft seit 1. April 2023.
