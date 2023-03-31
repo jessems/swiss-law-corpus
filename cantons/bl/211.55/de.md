@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "211.55"
 title: "Verordnung über die Gebühren für die Nachführungsarbeiten in der amtlichen Vermessung"
 lang: "de"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/222019/de"
+version: "2023-04-01"
+source: "https://www.lexfind.ch/tolv/229707/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2892"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Gebühren für die Nachführungsarbeiten in der
 amtlichen Vermessung
-Vom 25. November 1997 (Stand 1. Februar 2022)
+Vom 25. November 1997 (Stand 1. April 2023)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 174 des Gesetzes vom 16. November 20061) über die Einführung des Zivilgesetzbuches (EG ZGB), *
 beschliesst:
@@ -74,19 +74,7 @@ f. * Änderung von bestehenden Gebäudeadressen:
 2. * Gebäude: CHF 16.– pro geänderter Gebäudeadresse;
 3. * Liegenschaftsbeschreibung: unabhängig von der Anzahl der Änderungen in einer Mutation einmalig: CHF 70.90.
 2
-Materialkosten inklusive Administration und Lagerungskosten liegen im Anhang 1 auf. *
-a. * …
-b. * …
-c. * …
-d. * …
-e. * …
-f. * …
-g. * …
-h. * …
-i. * …
-k. * …
-l. * …
-m. * …
+Materialkosten inklusive Administration und Lagerungskosten sind in Anhang 1 aufgeführt.
 3
 Aus dem HO33-Unterkapitel 334, Datenbewirtschaftung, finden Anwendung: *
 a. * Position 3342.1, EDV-Daten;
@@ -94,21 +82,8 @@ b. * Position 3344, Auskunftserteilung im Zusammenhang mit der amtlichen
 Vermessung:
 1.
 Zuschlag von 5% auf den Gesamtbetrag des Auftrages.
-
-3) SGS 400.11
-4) SGS 211
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.947
-
-3
-
-211.55
-
-Für die Abgabe der digitalen Daten und analoge Produkte gilt die Gebührenverordnung vom 12. Januar 20105) für Geobasisdaten und Geodienste. *
 4
-
+Für die Abgabe der digitalen Daten und analoge Produkte gilt die Gebührenverordnung vom 12. Januar 20105) für Geobasisdaten und Geodienste. *
 § 3*
 Gebühren für Arbeiten nach Zeitaufwand
 1
@@ -121,6 +96,18 @@ d. * weitere beauftragte übergeordnete Vorabklärungen.
 e. * …
 f. * …
 g. * …
+3) SGS 400.11
+4) SGS 211
+5) SGS 211.57, GS 37.0001
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.947
+
+3
+
+211.55
+
 h. * …
 i. * …
 2
@@ -144,7 +131,6 @@ Die Verordnung vom 5. Dezember 1978 6) über die Gebühren für Nachführungsarb
 2
 Diese Verordnung tritt am 1. Januar 1998 in Kraft.
 
-5) SGS 211.57, GS 37.0001
 6) GS 26.870, SGS 211.55
 
 * Änderungstabellen am Schluss des Erlasses
@@ -155,8 +141,8 @@ GS 32.947
 
 4
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
+Änderungstabelle - Nach Beschluss
+Beschluss
 
 Inkraft seit
 
@@ -185,16 +171,6 @@ GS 32.947
 totalrevidiert
 
 GS 35.909
-
-24.06.2008
-
-01.07.2008
-
-§ 2 Abs. 2
-
-geändert
-
-GS 36.716
 
 03.02.2009
 
@@ -520,153 +496,6 @@ GS 2022.012
 
 01.02.2022
 
-§ 2 Abs. 2
-
-geändert
-
-GS 2022.012
-
-18.01.2022
-
-01.02.2022
-
-§ 2 Abs. 2, lit. a.
-
-aufgehoben
-
-GS 2022.012
-
-18.01.2022
-
-01.02.2022
-
-§ 2 Abs. 2, lit. b.
-
-aufgehoben
-
-GS 2022.012
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.947
-
-211.55
-
-5
-Beschlussdatum
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
-18.01.2022
-
-01.02.2022
-
-§ 2 Abs. 2, lit. c.
-
-aufgehoben
-
-GS 2022.012
-
-18.01.2022
-
-01.02.2022
-
-§ 2 Abs. 2, lit. d.
-
-aufgehoben
-
-GS 2022.012
-
-18.01.2022
-
-01.02.2022
-
-§ 2 Abs. 2, lit. e.
-
-aufgehoben
-
-GS 2022.012
-
-18.01.2022
-
-01.02.2022
-
-§ 2 Abs. 2, lit. f.
-
-aufgehoben
-
-GS 2022.012
-
-18.01.2022
-
-01.02.2022
-
-§ 2 Abs. 2, lit. g.
-
-aufgehoben
-
-GS 2022.012
-
-18.01.2022
-
-01.02.2022
-
-§ 2 Abs. 2, lit. h.
-
-aufgehoben
-
-GS 2022.012
-
-18.01.2022
-
-01.02.2022
-
-§ 2 Abs. 2, lit. i.
-
-aufgehoben
-
-GS 2022.012
-
-18.01.2022
-
-01.02.2022
-
-§ 2 Abs. 2, lit. k.
-
-aufgehoben
-
-GS 2022.012
-
-18.01.2022
-
-01.02.2022
-
-§ 2 Abs. 2, lit. l.
-
-aufgehoben
-
-GS 2022.012
-
-18.01.2022
-
-01.02.2022
-
-§ 2 Abs. 2, lit. m.
-
-aufgehoben
-
-GS 2022.012
-
-18.01.2022
-
-01.02.2022
-
 § 2 Abs. 3
 
 geändert
@@ -702,6 +531,23 @@ GS 2022.012
 geändert
 
 GS 2022.012
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.947
+
+211.55
+
+5
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
 
 18.01.2022
 
@@ -823,6 +669,26 @@ eingefügt
 
 GS 2022.012
 
+28.03.2023
+
+01.04.2023
+
+§ 2 Abs. 2
+
+totalrevidiert
+
+GS 2023.027
+
+28.03.2023
+
+01.04.2023
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2023.027
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 32.947
@@ -834,7 +700,7 @@ GS 32.947
 Änderungstabelle - Nach Artikel
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -1104,160 +970,13 @@ GS 2022.012
 
 § 2 Abs. 2
 
-24.06.2008
+28.03.2023
 
-01.07.2008
+01.04.2023
 
-geändert
+totalrevidiert
 
-GS 36.716
-
-§ 2 Abs. 2
-
-18.01.2022
-
-01.02.2022
-
-geändert
-
-GS 2022.012
-
-§ 2 Abs. 2, lit. a.
-
-18.01.2022
-
-01.02.2022
-
-aufgehoben
-
-GS 2022.012
-
-§ 2 Abs. 2, lit. b.
-
-18.01.2022
-
-01.02.2022
-
-aufgehoben
-
-GS 2022.012
-
-§ 2 Abs. 2, lit. c.
-
-18.01.2022
-
-01.02.2022
-
-aufgehoben
-
-GS 2022.012
-
-§ 2 Abs. 2, lit. d.
-
-18.01.2022
-
-01.02.2022
-
-aufgehoben
-
-GS 2022.012
-
-§ 2 Abs. 2, lit. e.
-
-18.01.2022
-
-01.02.2022
-
-aufgehoben
-
-GS 2022.012
-
-§ 2 Abs. 2, lit. f.
-
-18.01.2022
-
-01.02.2022
-
-aufgehoben
-
-GS 2022.012
-
-§ 2 Abs. 2, lit. g.
-
-18.01.2022
-
-01.02.2022
-
-aufgehoben
-
-GS 2022.012
-
-§ 2 Abs. 2, lit. h.
-
-18.01.2022
-
-01.02.2022
-
-aufgehoben
-
-GS 2022.012
-
-§ 2 Abs. 2, lit. i.
-
-18.01.2022
-
-01.02.2022
-
-aufgehoben
-
-GS 2022.012
-
-§ 2 Abs. 2, lit. k.
-
-18.01.2022
-
-01.02.2022
-
-aufgehoben
-
-GS 2022.012
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 32.947
-
-211.55
-
-7
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
-§ 2 Abs. 2, lit. l.
-
-18.01.2022
-
-01.02.2022
-
-aufgehoben
-
-GS 2022.012
-
-§ 2 Abs. 2, lit. m.
-
-18.01.2022
-
-01.02.2022
-
-aufgehoben
-
-GS 2022.012
+GS 2023.027
 
 § 2 Abs. 3
 
@@ -1368,6 +1087,23 @@ GS 2022.012
 geändert
 
 GS 2022.012
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 32.947
+
+211.55
+
+7
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 3 Abs. 1, lit. c.
 
@@ -1488,6 +1224,16 @@ Anhang 1
 eingefügt
 
 GS 2022.012
+
+Anhang 1
+
+28.03.2023
+
+01.04.2023
+
+Inhalt geändert
+
+GS 2023.027
 
 Anhang 2
 
@@ -1509,15 +1255,15 @@ SGS 211.55 – Anhang 1
 
 Anhang 1: Materialkosten in CHF zur laufenden
 Nachführung amtliche Vermessung
-(Stand 01.02.2022)
+(Stand 01.04.2023)
 Tabelle:
 Gussschacht Camponovo Typ II, 4-eckig (604.20)
 
-190.–
+230.–
 
 Gussschacht Camponovo Typ I (604.10)
 
-136.–
+166.–
 
 Ring mit Aufschrift «Vermessung»
 
@@ -1525,11 +1271,11 @@ Ring mit Aufschrift «Vermessung»
 
 Stein für Lagefixpunkt 3 (LFP3) rund
 
-28.–
+31.–
 
 Fixpunktbolzen aus Messing
 
-10.–
+11.–
 
 Gemeinde- oder Kantonsgrenzbolzen Messing
 
@@ -1537,19 +1283,19 @@ Gemeinde- oder Kantonsgrenzbolzen Messing
 
 Grenzstein aus Granit
 
-24.–
+26.50
 
 Kunststoffgrenzmarke
 
-24.–
+25.–
 
 Grenzbolzen aus Messing
 
-7.–
+8.–
 
 Dübel-Bolzen
 
-6.–
+6.50
 
 Bodenpfahl, Zeigerpfahl oder Vermessungsnagel
 
