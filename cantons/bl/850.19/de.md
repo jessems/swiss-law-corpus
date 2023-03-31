@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "850.19"
 title: "Kantonale Asylverordnung"
 lang: "de"
-version: "2023-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/850.19/versions/3459/show_as_json"
+version: "2023-04-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/850.19/versions/3461/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3422"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Kantonale Asylverordnung
 
 (kAV)
 
-Vom 16.10.2007 (Stand 01.01.2023)
+Vom 16.10.2007 (Stand 01.04.2023)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -94,13 +94,7 @@ beschliesst:
 
 # 2 Unterstützung
 
-###### § 7 Anrechnung von Einkünften und Vermögen
-
-<sup>1</sup> Zur Festlegung der Unterstützung von Personen gemäss § 1 werden alle Einkünfte sowie alle Vermögen angerechnet. Vorbehalten bleibt Abs. 2.
-
-<sup>2</sup> Bei Personen gemäss § 1 Bst. a, b und c werden Erwerbseinkünfte von CHF 400.– pro Person und Monat oder von CHF 700.– pro Haushalt und Monat anteilsmässig nicht angerechnet (freie Einkünfte). Der Anteil richtet sich nach dem Beschäftigungsgrad.
-
-<sup>3</sup> Gefälligkeitszuwendungen bei der Teilnahme an einem Förderungprogramm oder für die Ausübung einer Beschäftigung werden nicht an das Einkommen angerechnet. \*
+###### § 7 \* …
 
 ###### § 8 Mass des Grundbedarfs in einer Individualunterkunft \*
 
@@ -188,6 +182,16 @@ beschliesst:
 <sup>4</sup> Das Amt kann von der gesuchstellenden Person eine Überprüfung durch den Vertrauenszahnarzt seiner Wahl verlangen. Die Kosten der Überprüfung trägt der Kanton.
 
 <sup>5</sup> Das Amt leitet den Bericht der zahnärztlichen Person sowie gegebenenfalls des Vertrauenszahnarztes an die Sozialhilfebehörde zum Entscheid über das Gesuch weiter. \*
+
+###### § 15a \* Zuschüsse und Abzüge (§ 6<sup>bis</sup> und 6<sup>ter</sup> SHG)
+
+<sup>1</sup> Personen gemäss § 1 Bst. d und e haben keinen Anspruch auf Einkommensfreibeträge.
+
+<sup>2</sup> Personen gemäss § 1 erhalten keine pauschale Minderung.
+
+###### § 15b \* Freie Vermögensbeträge (§ 7 Abs. 3 SHG)
+
+<sup>1</sup> Unterstützte Personen gemäss § 1 haben keinen Anspruch auf freie Vermögensbeträge.
 
 ###### § 16 Herabsetzung
 
@@ -334,6 +338,7 @@ GS 36.0303
 | 25.10.2022 | 01.01.2023 | § 18 Abs. 1 <sup>bis</sup>, Bst. b. | geändert | GS 2022.080 |
 | 25.10.2022 | 01.01.2023 | § 18 Abs. 3, Bst. a. | geändert | GS 2022.080 |
 | 25.10.2022 | 01.01.2023 | § 18 Abs. 5 | geändert | GS 2022.080 |
+| 29.11.2022 | 01.04.2023 | § 7 | aufgehoben | GS 2022.093 |
 | 29.11.2022 | 01.01.2023 | § 8 Abs. 1, Bst. a. | geändert | GS 2022.093 |
 | 29.11.2022 | 01.01.2023 | § 8 Abs. 1, Bst. b. | geändert | GS 2022.093 |
 | 29.11.2022 | 01.01.2023 | § 8 Abs. 1, Bst. c. | geändert | GS 2022.093 |
@@ -349,6 +354,8 @@ GS 36.0303
 | 29.11.2022 | 01.01.2023 | § 9 Abs. 1 | geändert | GS 2022.093 |
 | 29.11.2022 | 01.01.2023 | § 10 Abs. 1 | geändert | GS 2022.093 |
 | 29.11.2022 | 01.01.2023 | § 10a Abs. 2 | geändert | GS 2022.093 |
+| 29.11.2022 | 01.04.2023 | § 15a | eingefügt | GS 2022.093 |
+| 29.11.2022 | 01.04.2023 | § 15b | eingefügt | GS 2022.093 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -370,6 +377,7 @@ GS 36.0303
 | § 4 Abs. 2 | 25.10.2022 | 01.01.2023 | geändert | GS 2022.080 |
 | § 4 Abs. 3 | 25.10.2022 | 01.01.2023 | eingefügt | GS 2022.080 |
 | § 4a | 11.12.2018 | 01.01.2019 | eingefügt | GS 2018.080 |
+| § 7 | 29.11.2022 | 01.04.2023 | aufgehoben | GS 2022.093 |
 | § 7 Abs. 3 | 29.10.2013 | 01.01.2014 | eingefügt | GS 38.290 |
 | § 8 | 11.12.2018 | 01.01.2019 | Titel geändert | GS 2018.080 |
 | § 8 Abs. 1 | 05.07.2011 | 01.01.2012 | geändert | GS 37.605 |
@@ -401,6 +409,8 @@ GS 36.0303
 | § 15 | 11.12.2018 | 01.01.2019 | Titel geändert | GS 2018.080 |
 | § 15 Abs. 3 | 26.05.2009 | 01.06.2009 | geändert | GS 36.1106 |
 | § 15 Abs. 5 | 26.05.2009 | 01.06.2009 | geändert | GS 36.1106 |
+| § 15a | 29.11.2022 | 01.04.2023 | eingefügt | GS 2022.093 |
+| § 15b | 29.11.2022 | 01.04.2023 | eingefügt | GS 2022.093 |
 | § 16 Abs. 1 | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
 | § 16 Abs. 1 | 11.12.2018 | 01.01.2019 | geändert | GS 2018.080 |
 | § 18 Abs. 1 | 05.07.2011 | 01.01.2012 | geändert | GS 37.605 |
