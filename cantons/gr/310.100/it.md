@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "310.100"
 title: "Anwaltsgesetz"
 lang: "it"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/48603/it"
+version: "2023-04-01"
+source: "https://www.lexfind.ch/tolv/242153/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9167"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 310.100
 
 Legge sugli avvocati
-del 14 febbraio 2006 (stato 1 gennaio 2011)
+del 14 febbraio 2006 (stato 1 aprile 2023)
 
 Il Gran Consiglio del Cantone dei Grigioni,
 visto l'art. 31 della Costituzione cantonale1);
@@ -26,7 +26,7 @@ Oggetto
 La presente legge disciplina l'acquisto della patente di avvocato, la vigilanza
 sull'attività degli avvocati, indipendentemente dalla loro iscrizione nel registro degli
 avvocati, ed attua le disposizioni della legge federale del 23 giugno 2000 sulla libera
-circolazione degli avvocati (LLCA) 3).
+circolazione degli avvocati (LLCA)3).
 Art. 2 *
 
 …
@@ -35,7 +35,7 @@ Art. 3
 Monopolio degli avvocati, eccezioni
 1
 Chi compare quale rappresentante legale dinanzi a tribunali, autorità di conciliazione o nella procedura di istruzione penale, deve essere iscritto nel registro cantonale
-degli avvocati o godere della libera circolazione secondo la LLCA 4). *
+degli avvocati o godere della libera circolazione secondo la LLCA4). *
 2
 Fa eccezione la rappresentanza in controversie in materia fiscale o di assicurazioni
 sociali, nonché dinanzi al giudice unico in materia di esecuzione e di fallimento.
@@ -66,7 +66,7 @@ Commissione di vigilanza
 Il Tribunale cantonale e il Tribunale amministrativo nominano di comune accordo
 una Commissione di vigilanza composta di cinque membri e tre supplenti, per un periodo di carica di quattro anni.
 2
-Fanno di regola parte della Commissione di vigilanza due avvocati iscritti nel regi stro del Cantone dei Grigioni e un membro ciascuno del Tribunale cantonale e del
+Fanno di regola parte della Commissione di vigilanza due avvocati iscritti nel registro del Cantone dei Grigioni e un membro ciascuno del Tribunale cantonale e del
 Tribunale amministrativo.
 3
 Tutti i membri e i supplenti devono essere in possesso della patente di avvocato.
@@ -85,8 +85,8 @@ In particolare ha i seguenti compiti:
 a)
 vigila sull'attività degli avvocati ed esercita il diritto disciplinare;
 b)
-tiene il registro degli avvocati e l'albo pubblico dei cittadini degli Stati mem bri dell'UE o dell'AELS;
-c) * decide sull'ammissione all'esame di avvocatura, organizza gli esami di avvo catura e rilascia la patente d'avvocato e l'autorizzazione al praticantato e decide in merito alla revoca della patente d'avvocato;
+tiene il registro degli avvocati e l'albo pubblico dei cittadini degli Stati membri dell'UE o dell'AELS;
+c) * decide sull'ammissione all'esame di avvocatura, organizza gli esami di avvocatura e rilascia la patente d'avvocato e l'autorizzazione al praticantato e decide in merito alla revoca della patente d'avvocato;
 d)
 decide sulla liberazione dal segreto professionale;
 e)
@@ -97,26 +97,31 @@ Gran Consiglio.
 Art. 7 *
 Procedura, rimedi giuridici
 1
-Se la presente legge non prevede disposizioni particolari, si applica per analogia la
-legge sulla giustizia amministrativa 1).
+Se la presente legge non prevede disposizioni particolari, per tutti i procedimenti
+dinanzi alla Commissione di vigilanza si applica la legge sulla giustizia amministrativa5). *
 2
 Decisioni della Commissione di vigilanza possono essere impugnate mediante ricorso al Tribunale amministrativo. Fanno eccezione le decisioni sulla valutazione
 dell'esame di avvocatura.
 
-1)
+5)
 
 2
 
 CSC 370.100
 
 310.100
+3
+
+La Commissione di vigilanza può emanare decisioni in merito all'esame di avvocatura nel dispositivo. Le persone interessate possono richiedere per iscritto una decisione motivata alla Commissione di vigilanza entro dieci giorni dalla comunicazione. Per il resto l'articolo 48 della legge sulla giustizia amministrativa fa stato per
+analogia. *
+
 3. La patente di avvocato
 Art. 8
 Autorizzazione al praticantato
 1
 Dopo un periodo di pratica di due mesi, ai praticanti che soddisfano le condizioni
 di cui all'articolo 10 lettere a e b della presente legge e che operano sotto la vigilanza
-di un avvocato iscritto nel registro degli avvocati può essere rilasciata un'autorizza zione all'esercizio della propria attività in tribunale, dinanzi ad autorità di concilia zione e nella procedura di istruzione penale. *
+di un avvocato iscritto nel registro degli avvocati può essere rilasciata un'autorizzazione all'esercizio della propria attività in tribunale, dinanzi ad autorità di concilia zione e nella procedura di istruzione penale. *
 2
 L'autorizzazione al praticantato viene rilasciata per tre anni. Per motivi importanti,
 essa può venire prolungata al massimo di due anni.
@@ -132,6 +137,13 @@ L'esame si compone di una parte scritta e di una parte orale. Esso deve basarsi 
 diritto federale e cantonale ed essere orientato alla pratica.
 3
 L'esame di avvocatura può essere ripetuto due volte. Si contano anche esami sostenuti in altri Cantoni.
+4
+Una volta scaduto il termine di iscrizione, gli esaminandi possono ritirarsi soltanto
+per motivi importanti. Se non si presentano all'esame senza un motivo sufficiente o
+se interrompono l'esame senza un motivo sufficiente, l'esame è considerato come
+non superato. *
+5
+Se durante l'esame una persona agisce in modo disonesto, la Commissione di vigilanza può dichiarare l'esame come non superato. *
 Art. 10
 Condizioni
 1
@@ -139,10 +151,19 @@ La Commissione di vigilanza ammette all'esame chi
 a) * possiede la cittadinanza svizzera o abita legalmente in Svizzera ed è autorizzato ad esercitare un'attività lucrativa indipendente;
 b)
 comprova di disporre delle condizioni di formazione e personali secondo la
-LLCA2) che può soddisfare a quel momento e
+LLCA6) che può soddisfare a quel momento e
+6)
+
+RS 935.61
+
+3
+
+310.100
 c)
+
 ha concluso un praticantato di almeno un anno nel Cantone dei Grigioni sotto
 la vigilanza di un avvocato.
+
 Art. 11
 Patente di avvocato, denominazione professionale
 1
@@ -153,16 +174,7 @@ Revoca
 1
 La Commissione di vigilanza revoca la patente d'avvocato se non sono più date le
 condizioni per il rilascio.
-
-2)
-
-RS 935.61
-
-3
-
-310.100
 2
-
 Se la patente deve essere revocata per violazione delle regole professionali, di norma la revoca va preceduta da un'altra misura disciplinare.
 3
 L'iscrizione nel registro cantonale degli avvocati non è una condizione per una revoca della patente.
@@ -190,9 +202,14 @@ Applicazione
 1
 Per quanto riguarda l'attività di avvocato, per gli avvocati fanno stato le disposizioni della LLCA sulle regole professionali e sul segreto professionale, indipendentemente dalla loro iscrizione nel registro degli avvocati. Essi sottostanno, sempre indipendentemente dalla loro iscrizione, alla vigilanza e al potere disciplinare della
 Commissione di vigilanza; le misure disciplinari sono applicate per analogia. *
+
+4
+
+310.100
 2
+
 Esercita un'attività di avvocato chi è in possesso di una patente di avvocato e rappresenta persone dinanzi al tribunale, ad altre autorità o nei confronti di terzi o chi
-offre consulenza in questioni giuridiche, facendo uso del titolo professionale di "av vocato", "Rechtsanwaltin" o "Rechtsanwalt", "advocata" o "advocat" o di un titolo
+offre consulenza in questioni giuridiche, facendo uso del titolo professionale di "avvocato", "Rechtsanwaltin" o "Rechtsanwalt", "advocata" o "advocat" o di un titolo
 professionale equivalente.
 Art. 14
 Procedura disciplinare
@@ -203,9 +220,6 @@ Prima dell'emanazione della decisione disciplinare le persone interessate hanno 
 possibilità di prendere visione degli atti e di prendere posizione. Esse possono richiedere completamenti delle indagini.
 3
 La decisione disciplinare viene pubblicata per iscritto dietro indicazione della fattispecie e dei considerandi.
-4
-
-310.100
 Art. 15
 Esercizio della professione non autorizzato e uso illecito del titolo
 1
@@ -232,28 +246,24 @@ Il diritto a ripetibili si conforma alla legislazione sulla giustizia civile, pe
 Le ripetibili per le spese di rappresentanza legale in procedure davanti ad autorità
 giudiziarie e amministrative cantonali si calcolano in base al dispendio di tempo necessario per un'assistenza giudiziaria appropriata, nonché in base alla difficoltà e importanza della causa.
 
+5
+
+310.100
 7. Avvocati di Stati membri dell'UE e dell'AELS
 Art. 17
 Iscrizione nel registro cantonale degli avvocati
 1
 La Commissione di vigilanza stabilisce, nel singolo caso, il contenuto dell'esame
-attitudinale secondo la LLCA1) e del colloquio di verifica delle competenze professionali secondo la LLCA. Si applicano per analogia le disposizioni del regolamento
+attitudinale secondo la LLCA7) e del colloquio di verifica delle competenze professionali secondo la LLCA. Si applicano per analogia le disposizioni del regolamento
 d'esame.
 
-1)
-
-RS 935.61
-
-5
-
-310.100
 8. Tasse
 Art. 18
 Tasse
 1
 Il Governo fissa le tasse per gli atti d'ufficio, le decisioni e le prestazioni fornite in
 base alla legislazione sugli avvocati, in particolare per l'esame, il rilascio della pa tente di avvocato, l'iscrizione e la radiazione nel registro degli avvocati e nell'albo
-dei cittadini di Stati membri dell'UE e dell'AELS, nonché per un certificato di prati cantato e per un'attestazione disciplinare.
+dei cittadini di Stati membri dell'UE e dell'AELS, nonché per un certificato di praticantato e per un'attestazione disciplinare.
 2
 Esse ammontano al massimo a 5000 franchi, si commisurano all'entità e alla difficoltà della pratica e sono a carico di chi beneficia della prestazione o di chi è interessato. In procedure che causano spese particolarmente elevate il limite delle tasse sale
 a 20 000 franchi.
@@ -264,11 +274,20 @@ In caso di denunce totalmente infondate, le spese procedurali possono essere acc
 Art. 19 *
 Atti normativi di esecuzione
 1
-Il Governo emana le necessarie disposizioni esecutive e, su richiesta della Commissione di vigilanza, un regolamento d'esame. Esso disciplina i dettagli delle ripetibili, nonché l'onorario per il mandato di gratuito patrocinio e per la difesa d'ufficio.
+Il Governo emana le necessarie disposizioni esecutive e, su richiesta della Commissione di vigilanza, un'ordinanza sull'esame di avvocatura. Esso disciplina i dettagli delle ripetibili, nonché l'onorario per il mandato di gratuito patrocinio e per la difesa d'ufficio. *
 Art. 20
 
-Modifica del diritto previgente1)
+7)
+8)
 
+6
+
+Modifica del diritto previgente8)
+
+RS 935.61
+Le modifiche del diritto previgente non vengono indicate.
+
+310.100
 Art. 21
 Disposizione transitoria
 1
@@ -280,16 +299,14 @@ Referendum, entrata in vigore
 1
 La presente legge è soggetta a referendum facoltativo.
 2
-Il Governo stabilisce l'entrata in vigore 2) della presente legge.
+Il Governo stabilisce l'entrata in vigore9) della presente legge.
 
-1)
-2)
+9)
 
-6
-
-Le modifiche del diritto previgente non vengono indicate.
 Il termine di referendum è scaduto il 24 mag. 2006. Posta in vigore il 1° lug. 2006 con DG
 del 20 giu. 2006
+
+7
 
 310.100
 
@@ -310,6 +327,13 @@ Decisione
 16.06.2010
 16.06.2010
 16.06.2010
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+
+8
 
 Entrata in vigore
 01.07.2006
@@ -327,6 +351,11 @@ Entrata in vigore
 01.01.2011
 01.01.2011
 01.01.2011
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
 
 Elemento
 atto normativo
@@ -344,6 +373,11 @@ Art. 10 cpv. 1, a)
 Art. 11a
 Art. 13 cpv. 1
 Art. 18 cpv. 3
+Art. 7 cpv. 1
+Art. 7 cpv. 3
+Art. 9 cpv. 4
+Art. 9 cpv. 5
+Art. 19 cpv. 1
 
 Cambiamento
 prima versione
@@ -361,6 +395,11 @@ modifica
 introduzione
 modifica
 introduzione
+modifica
+introduzione
+introduzione
+introduzione
+modifica
 
 Rimando AGS
 2006, 3313
@@ -369,9 +408,11 @@ Rimando AGS
 2010, 2550
 2010, 2550
 2010, 2490
--
-
-7
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
 
 310.100
 
@@ -384,7 +425,11 @@ Art. 3 cpv. 1
 Art. 4
 Art. 6 cpv. 2, c)
 Art. 7
+Art. 7 cpv. 1
+Art. 7 cpv. 3
 Art. 8 cpv. 1
+Art. 9 cpv. 4
+Art. 9 cpv. 5
 Art. 10 cpv. 1, a)
 Art. 11a
 Art. 13 cpv. 1
@@ -392,8 +437,7 @@ Art. 16 cpv. 2
 Art. 16a
 Art. 18 cpv. 3
 Art. 19
-
-8
+Art. 19 cpv. 1
 
 Decisione
 14.02.2006
@@ -403,7 +447,11 @@ Decisione
 16.06.2010
 16.06.2010
 31.08.2006
+14.06.2022
+14.06.2022
 16.06.2010
+14.06.2022
+14.06.2022
 16.06.2010
 16.06.2010
 16.06.2010
@@ -411,6 +459,7 @@ Decisione
 21.10.2008
 16.06.2010
 21.10.2008
+14.06.2022
 
 Entrata in vigore
 01.07.2006
@@ -420,7 +469,11 @@ Entrata in vigore
 01.01.2011
 01.01.2011
 01.01.2007
+01.04.2023
+01.04.2023
 01.01.2011
+01.04.2023
+01.04.2023
 01.01.2011
 01.01.2011
 01.01.2011
@@ -428,6 +481,7 @@ Entrata in vigore
 01.04.2009
 01.01.2011
 01.04.2009
+01.04.2023
 
 Cambiamento
 prima versione
@@ -438,6 +492,10 @@ abrogazione
 modifica
 revisione totale
 modifica
+introduzione
+modifica
+introduzione
+introduzione
 modifica
 introduzione
 modifica
@@ -445,6 +503,7 @@ modifica
 introduzione
 introduzione
 revisione totale
+modifica
 
 Rimando AGS
 2010, 2550
@@ -452,5 +511,11 @@ Rimando AGS
 2010, 2550
 2010, 2550
 2006, 3313
+2023-008
+2023-008
 2010, 2490
--
+2023-008
+2023-008
+2023-008
+
+9
