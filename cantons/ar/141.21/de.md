@@ -3,250 +3,135 @@ jurisdiction: "AR"
 number: "141.21"
 title: "Weisung über Entschädigungen für Mitglieder und Fraktionen des Kantonsrates"
 lang: "de"
-version: "2019-08-23"
-source: "https://www.lexfind.ch/tolv/9689/de"
+version: "2023-04-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/141.21/versions/1460/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2714"
-format: "pdf"
+format: "lexwork"
 ---
 
 141.21
 
-Weisung über Entschädigungen für
-Mitglieder und Fraktionen des Kantonsrates
-vom 12. August 2019 (Stand 23. August 2019)
+Weisung über Entschädigungen für Mitglieder und Fraktionen des Kantonsrates
+
+vom 12.08.2019 (Stand 01.04.2023)
 
 Das Büro des Kantonsrates von Appenzell Ausserrhoden,
-gestützt auf Art. 42 der Geschäftsordnung des Kantonsrates vom 24. September 20181),
+
+gestützt auf Art. 42 der Geschäftsordnung des Kantonsrates vom 24. September 2018[^1],
+
 beschliesst:
 
-A. Zulagen (Art. 34 GO KR)
-Art. 1
-1
+# (A.) A. Zulagen (Art. 34 GO KR)
 
-(A.)
+###### Art. 1 Abgegoltene Tätigkeiten
 
-Abgegoltene Tätigkeiten
+<sup>1</sup> Die Zulagen decken insbesondere folgende Tätigkeiten ab:
 
-Die Zulagen decken insbesondere folgende Tätigkeiten ab:
+- a) Ratspräsidentin/Ratspräsident: Planung der Tätigkeit des Büros; Vor- und Nachbereitung der Sitzungen des Kantonsrates; Kommunikation; Repräsentationen;
+- b) 1. Vizepräsidentin/1. Vizepräsident: Vor- und Nachbereitung der Sitzungen des Plenums; Vertretung der Ratspräsidentin oder des Ratspräsidenten; Studium des Wortprotokolls des Kantonsrates; Repräsentationen;
+- c) Präsidentin/Präsident der Geschäftsprüfungskommission: Planung der Arbeiten der Kommission; Vor- und Nachbereitung der Vertretung der Kommission in den Sitzungen des Kantonsrates; Koordination mit Büro, anderen Kommissionen, Finanzkontrolle, Regierungsrat und Verwaltung;
+- d) Präsidentin/Präsident einer ständigen vorbereitenden Kommission: Planung der Arbeiten der Kommission; Vor- und Nachbereitung der Vertretung der Kommission in den Sitzungen des Kantonsrates; Koordination mit Büro, anderen Kommissionen, Regierungsrat und Verwaltung;
+- e) Mitglieder der Geschäftsprüfungskommission: Aktenstudium; Planung und Koordination der Arbeiten in Subkommissionen.
 
-a)
+###### Art. 2 Zulagen für die Präsidentinnen und Präsidenten der besonderen Kommissionen
 
-b)
+<sup>1</sup> Die Zulagen decken insbesondere folgende Tätigkeiten ab: Planung der Arbeiten der Kommission, Vor- und Nachbereitung der Vertretung der Kommission in den Sitzungen des Kantonsrates, Koordination mit Büro, anderen Kommissionen, Regierungsrat und Verwaltung. Allfällige Festlegungen des Kantonsrates im Wahlbeschluss nach Art. 34 Abs. 3 GO KR gehen vor.
 
-c)
+<sup>2</sup> Die Zulage für das erste Jahr der Tätigkeit der Kommission wird mit der Abrechnung der Taggelder für die erste Sitzung ausgerichtet. Sie ist auf der Abrechnung entsprechend zu vermerken.
 
-d)
+<sup>3</sup> Dauert die Tätigkeit der Kommission mehr als ein Jahr, so entsteht wiederum ein Anspruch auf eine Zulage. Gleiches gilt für die Folgejahre.
 
-Ratspräsidentin/Ratspräsident: Planung der Tätigkeit des Büros; Vorund Nachbereitung der Sitzungen des Kantonsrates; Kommunikation;
-Repräsentationen;
-1. Vizepräsidentin/1. Vizepräsident: Vor- und Nachbereitung der Sitzungen des Plenums; Vertretung der Ratspräsidentin oder des Ratspräsidenten; Studium des Wortprotokolls des Kantonsrates; Repräsentationen;
-Präsidentin/Präsident der Geschäftsprüfungskommission: Planung
-der Arbeiten der Kommission; Vor- und Nachbereitung der Vertretung
-der Kommission in den Sitzungen des Kantonsrates; Koordination mit
-Büro, anderen Kommissionen, Finanzkontrolle, Regierungsrat und
-Verwaltung;
-Präsidentin/Präsident einer ständigen vorbereitenden Kommission:
-Planung der Arbeiten der Kommission; Vor- und Nachbereitung der
-Vertretung der Kommission in den Sitzungen des Kantonsrates; Koordination mit Büro, anderen Kommissionen, Regierungsrat und Verwaltung;
+# (B.) B. Taggelder (Art. 35 GO KR)
 
-1)
+###### Art. 3 Abgegoltene Tätigkeiten
 
-GO KR (bGS 141.2)
-* vgl. Änderungstabelle am Schluss des Erlasses
+<sup>1</sup> Mit den Taggeldern werden abgegolten:
+
+- a) Vor- und Nachbereitung der Sitzungen, insb. Studium der Sitzungsunterlagen;
+- b) Teilnahme an den Sitzungen;
+- c) Aufwendungen für die Infrastruktur zur Ausübung der Ämter, wie Netzanschlüsse oder Geräte (Telefon, Smartphones, Tablets, PC, Notebooks, Drucker etc.).
+
+###### Art. 4 Voraussetzungen zum Bezug von Taggeldern
+
+<sup>1</sup> Sitzungen einer Subkommission berechtigen zum Bezug von Taggeldern, sofern:
+
+- a) die Subkommission auf Beschluss des Kantonsrates oder einer Kommission beruht,
+- b) aus mindestens zwei Mitgliedern besteht,
+- c) eine Traktandenliste vorliegt
+- d) und Protokoll geführt wird.
+
+<sup>2</sup> Rekrutierungsgespräche von Wahlausschüssen berechtigen zum Bezug von Taggeldern. Für das Studium der Rekrutierungsunterlagen wird gesondert ein ganzes Taggeld ausgerichtet. \*
+
+<sup>3</sup> Die Teilnahme an Informations- und Weiterbildungsveranstaltungen des Kantonsrates berechtigt zum Bezug von Taggeldern, sofern die Veranstaltungen vom Büro genehmigt wurden.
+
+<sup>4</sup> Das Büro kann für Abordnungen des Kantonsrates an interkantonale oder internationale Konferenzen mit statutarischem Rahmen, sowie an Weiterbildungsveranstaltungen für Parlamentarierinnen und Parlamentarier die Ausrichtung von Taggeldern bewilligen.
+
+###### Art. 5 Ganze und halbe Taggelder
+
+<sup>1</sup> Zum Bezug eines ganzen Taggelds berechtigt eine Sitzung, welche mehr als vier Stunden dauert. Dauert eine Sitzung mehr als einen Tag, so wird das Taggeld für jeden Tag separat bestimmt.
+
+<sup>2</sup> Finden am selben Tag mehrere Sitzungen unterschiedlicher Gremien statt, so berechtigt dies zum Bezug mehr als eines Taggeldes. Pro Person und Tag können nicht mehr als drei halbe Taggelder oder ein ganzes und ein halbes Taggeld bezogen werden.
+
+# (C.) C. Spesen (Art. 37 ff. GO KR)
+
+###### Art. 6 Abrechnung bei Sitzungen und Veranstaltungen des Rates
+
+<sup>1</sup> Der Parlamentsdienst erhebt die Aufwendungen für die Anreise zu einer Ratssitzung, einer Informations- oder Weiterbildungsveranstaltung mittels Umfrage unter den teilnehmenden Ratsmitgliedern.
+
+# (D.) D. Abrechnung und Auszahlung
+
+###### Art. 7 Visa
+
+<sup>1</sup> Die Abrechnungen für Zulagen, Taggelder und Spesen sind mit einem Erstvisum eines Ratsmitglieds und mit einem Zweitvisum gemäss Organisationsreglement der Kantonskanzlei zu versehen.
+
+###### Art. 8 Datenerfassung, Auszahlung und Belege
+
+<sup>1</sup> Die Mitglieder des Kantonsrates erfassen bei Amtsantritt ihre persönlichen Daten auf einem Personalblatt und reichen dieses dem Parlamentsdienst ein.
+
+<sup>2</sup> Die Zulagen werden nach Ablauf des Amtsjahres ausgerichtet. Der Parlamentsdienst erstellt zuhanden des Amtes für Finanzen eine Abrechnung sämtlicher Zulagen.
+
+<sup>3</sup> Taggelder und Spesenentschädigungen werden auf den dafür vorgesehenen Formularen des Parlamentsdienstes abgerechnet.
+
+<sup>4</sup> Taggelder und Spesenentschädigungen werden zweimal jährlich, Ende Juni und Ende Dezember, ausbezahlt.
+
+<sup>5</sup> Für ausbezahlte Zulagen, Taggelder und Betreuungsentschädigungen wird ein Lohnausweis ausgestellt.
+
+# (E.) E. Fraktionsentschädigungen (Art. 33 GO KR)
+
+###### Art. 9
+
+<sup>1</sup> Die Fraktionsentschädigungen werden zu Beginn jedes Amtsjahres ausbezahlt.
+
+<sup>2</sup> Die Fraktionen melden dem Parlamentsdienst jeweils zu Beginn des Amtsjahres die aktuelle Zahlstelle.
+
+# (F.) F. Betreuungsentschädigung (Art. 36 GO KR)
+
+###### Art. 10
+
+<sup>1</sup> Eine Betreuungsentschädigung kann für Sitzungen des Kantonsrates und seiner Organe beantragt werden.
+
+<sup>2</sup> Für den Antrag an das Büro ist das Formular «Antrag Betreuungsentschädigung» zu verwenden.
+
+<sup>3</sup> Die Betreuungsentschädigung ist innert eines Monats nach einer Sitzung geltend zu machen.
+
+<sup>4</sup> Das Büro behandelt Anträge zweimal jährlich. Es kann Belege einfordern. Negative Entscheide werden begründet.
+
+<sup>5</sup> Die Auszahlung erfolgt zweimal jährlich (Ende Juni und Ende Dezember).
+
 Lf. Nr. / Abl. 1381 / 2019, S. 1108
 
-1
+# Änderungstabelle - Nach Beschluss
 
-141.21
-e)
+| Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| 12.08.2019 | 23.08.2019 | Erlass | Erstfassung | 1381 / 2019, S. 1108 |
+| 13.03.2023 | 01.04.2023 | Art. 4 Abs. 2 | geändert | 12 / 24.03.2023 |
 
-Art. 2
+# Änderungstabelle - Nach Artikel
 
-Ausserrhodische Gesetzessammlung
+| Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| Erlass | 12.08.2019 | 23.08.2019 | Erstfassung | 1381 / 2019, S. 1108 |
+| Art. 4 Abs. 2 | 13.03.2023 | 01.04.2023 | geändert | 12 / 24.03.2023 |
 
-Mitglieder der Geschäftsprüfungskommission: Aktenstudium; Planung
-und Koordination der Arbeiten in Subkommissionen.
-Zulagen für die Präsidentinnen und Präsidenten der besonderen Kommissionen
-
-1
-
-Die Zulagen decken insbesondere folgende Tätigkeiten ab: Planung der
-Arbeiten der Kommission, Vor- und Nachbereitung der Vertretung der Kommission in den Sitzungen des Kantonsrates, Koordination mit Büro, anderen
-Kommissionen, Regierungsrat und Verwaltung. Allfällige Festlegungen des
-Kantonsrates im Wahlbeschluss nach Art. 34 Abs. 3 GO KR gehen vor.
-2
-
-Die Zulage für das erste Jahr der Tätigkeit der Kommission wird mit der Abrechnung der Taggelder für die erste Sitzung ausgerichtet. Sie ist auf der Abrechnung entsprechend zu vermerken.
-3
-
-Dauert die Tätigkeit der Kommission mehr als ein Jahr, so entsteht wiederum ein Anspruch auf eine Zulage. Gleiches gilt für die Folgejahre.
-
-B. Taggelder (Art. 35 GO KR)
-Art. 3
-1
-
-(B.)
-
-Abgegoltene Tätigkeiten
-
-Mit den Taggeldern werden abgegolten:
-
-a)
-b)
-c)
-
-Art. 4
-
-Vor- und Nachbereitung der Sitzungen, insb. Studium der Sitzungsunterlagen;
-Teilnahme an den Sitzungen;
-Aufwendungen für die Infrastruktur zur Ausübung der Ämter, wie
-Netzanschlüsse oder Geräte (Telefon, Smartphones, Tablets, PC,
-Notebooks, Drucker etc.).
-Voraussetzungen zum Bezug von Taggeldern
-
-1
-
-Sitzungen einer Subkommission berechtigen zum Bezug von Taggeldern,
-sofern:
-a)
-b)
-c)
-2
-
-die Subkommission auf Beschluss des Kantonsrates oder einer Kommission beruht,
-aus mindestens zwei Mitgliedern besteht,
-eine Traktandenliste vorliegt
-
-Ausserrhodische Gesetzessammlung
-
-d)
-
-141.21
-
-und Protokoll geführt wird.
-
-2
-
-Rekrutierungsgespräche von Wahlausschüssen berechtigen zum Bezug
-von Taggeldern.
-3
-
-Die Teilnahme an Informations- und Weiterbildungsveranstaltungen des
-Kantonsrates berechtigt zum Bezug von Taggeldern, sofern die Veranstaltungen vom Büro genehmigt wurden.
-4
-
-Das Büro kann für Abordnungen des Kantonsrates an interkantonale oder
-internationale Konferenzen mit statutarischem Rahmen, sowie an Weiterbildungsveranstaltungen für Parlamentarierinnen und Parlamentarier die Ausrichtung von Taggeldern bewilligen.
-Art. 5
-
-Ganze und halbe Taggelder
-
-1
-
-Zum Bezug eines ganzen Taggelds berechtigt eine Sitzung, welche mehr
-als vier Stunden dauert. Dauert eine Sitzung mehr als einen Tag, so wird das
-Taggeld für jeden Tag separat bestimmt.
-2
-
-Finden am selben Tag mehrere Sitzungen unterschiedlicher Gremien statt,
-so berechtigt dies zum Bezug mehr als eines Taggeldes. Pro Person und
-Tag können nicht mehr als drei halbe Taggelder oder ein ganzes und ein halbes Taggeld bezogen werden.
-
-C. Spesen (Art. 37 ff. GO KR)
-Art. 6
-
-(C.)
-
-Abrechnung bei Sitzungen und Veranstaltungen des Rates
-
-1
-
-Der Parlamentsdienst erhebt die Aufwendungen für die Anreise zu einer
-Ratssitzung, einer Informations- oder Weiterbildungsveranstaltung mittels
-Umfrage unter den teilnehmenden Ratsmitgliedern.
-
-D. Abrechnung und Auszahlung
-Art. 7
-
-(D.)
-
-Visa
-
-1
-
-Die Abrechnungen für Zulagen, Taggelder und Spesen sind mit einem Erstvisum eines Ratsmitglieds und mit einem Zweitvisum gemäss Organisationsreglement der Kantonskanzlei zu versehen.
-
-3
-
-141.21
-Art. 8
-
-Ausserrhodische Gesetzessammlung
-
-Datenerfassung, Auszahlung und Belege
-
-1
-
-Die Mitglieder des Kantonsrates erfassen bei Amtsantritt ihre persönlichen
-Daten auf einem Personalblatt und reichen dieses dem Parlamentsdienst
-ein.
-2
-
-Die Zulagen werden nach Ablauf des Amtsjahres ausgerichtet. Der Parlamentsdienst erstellt zuhanden des Amtes für Finanzen eine Abrechnung
-sämtlicher Zulagen.
-3
-
-Taggelder und Spesenentschädigungen werden auf den dafür vorgesehenen Formularen des Parlamentsdienstes abgerechnet.
-4
-
-Taggelder und Spesenentschädigungen werden zweimal jährlich, Ende
-Juni und Ende Dezember, ausbezahlt.
-5
-
-Für ausbezahlte Zulagen, Taggelder und Betreuungsentschädigungen wird
-ein Lohnausweis ausgestellt.
-
-E. Fraktionsentschädigungen (Art. 33 GO KR)
-
-(E.)
-
-Art. 9
-1
-
-Die Fraktionsentschädigungen werden zu Beginn jedes Amtsjahres ausbezahlt.
-2
-
-Die Fraktionen melden dem Parlamentsdienst jeweils zu Beginn des Amtsjahres die aktuelle Zahlstelle.
-
-F. Betreuungsentschädigung (Art. 36 GO KR)
-
-(F.)
-
-Art. 10
-1
-
-Eine Betreuungsentschädigung kann für Sitzungen des Kantonsrates und
-seiner Organe beantragt werden.
-2
-
-Für den Antrag an das Büro ist das Formular «Antrag Betreuungsentschädigung» zu verwenden.
-3
-
-Die Betreuungsentschädigung ist innert eines Monats nach einer Sitzung
-geltend zu machen.
-
-4
-
-Ausserrhodische Gesetzessammlung
-
-141.21
-
-4
-
-Das Büro behandelt Anträge zweimal jährlich. Es kann Belege einfordern.
-Negative Entscheide werden begründet.
-5
-
-Die Auszahlung erfolgt zweimal jährlich (Ende Juni und Ende Dezember).
-
-5
+[^1]: GO KR (bGS 141.2)
