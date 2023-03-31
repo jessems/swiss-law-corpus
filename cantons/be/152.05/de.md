@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.05"
 title: "Gesetz über die zentralen Personendatensammlungen"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224176/de"
+version: "2023-04-01"
+source: "https://www.lexfind.ch/tolv/245331/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23212"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Gesetz
 über die zentralen Personendatensammlungen
 (Personendatensammlungsgesetz, PDSG)
-vom 10.03.2020 (Stand 01.01.2023)
+vom 10.03.2020 (Stand 01.04.2023)
 
 Der Grosse Rat des Kantons Bern,
 gestützt auf die Artikel 8 Absätze 2 bis 4, Artikel 10 Absatz 1, Artikel 12 Absatz
@@ -48,13 +48,14 @@ Art. 2
 Geltungsbereich
 1
 Dieses Gesetz gilt für die Behörden nach Artikel 2 Absatz 6 des Datenschutzgesetzes vom 19. Februar 1986 (KDSG)3).
+1)
+
 SR 431.02
 SR 831.10
 3)
 BSG 152.04
 * Änderungstabellen am Schluss des Erlasses
 21-005
-1)
 2)
 
 152.05
@@ -115,20 +116,21 @@ Erfüllung ihrer gesetzlichen Aufgaben zur Verfügung stehen.
 
 152.05
 
-Eine zentrale Personendatensammlung enthält diejenigen Merkmale, die von
-mehreren Behörden zur Erfüllung ihrer gesetzlichen Aufgaben nach der besonderen Gesetzgebung des Bundes und des Kantons benötigt werden und bearbeitet werden dürfen.
 2
 
+Eine zentrale Personendatensammlung enthält diejenigen Merkmale, die von
+mehreren Behörden zur Erfüllung ihrer gesetzlichen Aufgaben nach der besonderen Gesetzgebung des Bundes und des Kantons benötigt werden und bearbeitet werden dürfen.
 3
 
 Die mit dem Vollzug der besonderen Gesetzgebung betrauten Behörden können in zentralen Personendatensammlungen im Abruf- oder Meldeverfahren
 diejenigen Personendaten bearbeiten, die sie zur Erfüllung ihrer gesetzlichen
 Aufgaben benötigen.
+4
+
 Soweit für die Erfüllung ihrer gesetzlichen Aufgaben zwingend erforderlich,
 können die Behörden in zentralen Personendatensammlungen auch besonders
 schützenswerte Personendaten bearbeiten. Der Anhang 1 legt die einzelnen
 Daten, Datenkategorien und Funktionalitäten fest und ordnet diese den betreffenden Gesetzen zu.
-4
 
 2 Inhalt, Organisation und Zugriff
 Art. 6
@@ -151,7 +153,7 @@ g
 h
 i
 
-1)
+4)
 
 den Zweck der Personendatensammlung;
 die innerhalb einer Direktion, der Staatskanzlei oder der Justiz für die Personendatensammlung verantwortliche Behörde;
@@ -163,7 +165,7 @@ die Standardprofile;
 die Funktionalitäten, die ein Profiling ermöglichen oder die in anderer
 Form besonders schützenswerte Personendaten erzeugen;
 die Behörden, die trotz Sperre der Datenbekanntgabe nach Artikel
-14 KDSG nach der besonderen Gesetzgebung zugriffsberechtig sind; 1)
+14 KDSG nach der besonderen Gesetzgebung zugriffsberechtig sind;4)
 
 Durch die Redaktionskommission am 23. Oktober 2020 in Anwendung von Artikel 25 des Publikationsgesetzes berichtigt.
 
@@ -195,9 +197,9 @@ Er kann vorsehen, dass
 die Direktionen, die Staatskanzlei und die Justiz die Zugriffsrechte ihrer
 unterstellten Organisationseinheiten sowie der anderen Trägerinnen und
 Träger öffentlicher Aufgaben in ihrem Aufgabenbereich durch Direktionsverordnungen oder Reglemente regeln,
-die Behörden nach dem Gemeindegesetz vom 16. März 1998 (GG) 2) und
+die Behörden nach dem Gemeindegesetz vom 16. März 1998 (GG) 5) und
 dem Gesetz vom 21. März 2018 über die bernischen Landeskirchen
-(Landeskirchengesetz, LKG)3) die Zugriffsrechte ihrer unterstellten Organisationseinheiten sowie beaufsichtigten anderen Trägerinnen und Trägern
+(Landeskirchengesetz, LKG)6) die Zugriffsrechte ihrer unterstellten Organisationseinheiten sowie beaufsichtigten anderen Trägerinnen und Trägern
 öffentlicher Aufgaben durch Verordnung regeln.
 
 Art. 9
@@ -216,8 +218,8 @@ Art. 10
 Zugriff auf Basisprofile
 1
 Der Regierungsrat kann vorsehen, dass Basisprofile allen Behörden zur Verfügung stehen, die diese Personendaten zur Erfüllung der gesetzlichen Aufgaben benötigen.
-2)
-3)
+5)
+6)
 
 BSG 170.11
 BSG 410.11
@@ -235,8 +237,9 @@ KDSG). Die Stellungnahme kann in der Form eines begründeten Antrags erfolgen (A
 
 Die für eine zentrale Personendatensammlung verantwortliche Organisationseinheit stellt sicher, dass die Benutzerkonti gemäss den Berechtigungsregeln
 verwaltet werden.
-Sie veröffentlicht die Verordnungen der Behörden nach GG und LKG im Internet, nachdem die Publikation nach den Vorschriften der Gemeindegesetzgebung stattgefunden hat.
 3
+
+Sie veröffentlicht die Verordnungen der Behörden nach GG und LKG im Internet, nachdem die Publikation nach den Vorschriften der Gemeindegesetzgebung stattgefunden hat.
 
 3 Identifikationsnummern
 Art. 12
@@ -255,10 +258,11 @@ Datenverantwortung
 Die Behörde, die nach der besonderen Gesetzgebung für die Erfassung und
 Aktualisierung von Personendaten zuständig ist, verantwortet die Richtigkeit
 und die Vollständigkeit der entsprechenden Merkmale in den zentralen Personendatensammlungen.
+2
+
 Der Regierungsrat kann vorsehen, dass das Einsichtsrecht nach Artikel 21
 Absatz 4 KDSG in zentrale Personendatensammlungen durch die betroffene
 Person direkt und auf elektronischem Weg ausgeübt werden kann.
-2
 
 152.05
 
@@ -290,9 +294,9 @@ Art. 17
 1
 Der Regierungsrat regelt, ob und nach welchen Kriterien der Aufwand, der
 durch die vorschriftswidrige Erfassung oder Veränderung von Personendaten verursacht worden ist, von der für den Betrieb verantwortlichen Organisationseinheit den Verursacherinnen und Verursachern in Rechnung gestellt wird.
-Er regelt die Verrechnung der Kosten für die Nutzung der Informatik- und Telekommunikationsmittel der Kantonsverwaltung.
 2
 
+Er regelt die Verrechnung der Kosten für die Nutzung der Informatik- und Telekommunikationsmittel der Kantonsverwaltung.
 3
 
 Er kann vorsehen, dass für die Lieferung von Personendaten an Behörden
@@ -309,7 +313,7 @@ Elektronische Registerführung
 1
 Der Kanton betreibt eine zentrale Personendatensammlung zur Erfüllung der
 Aufgaben gemäss dem RHG sowie dem Gesetz vom 12. September 1985 über
-Niederlassung und Aufenthalt der Schweizer (GNA)1).
+Niederlassung und Aufenthalt der Schweizer (NAG)7).
 2
 
 Die zentrale Personendatensammlung enthält insbesondere auch diese besonders schützenswerten Personendaten:
@@ -320,7 +324,7 @@ Konfession,
 Angaben über den persönlichen Geheimbereich, insbesondere den seelischen, geistigen und körperlichen Zustand,
 c
 Ausweis- und Schriftensperre nach Artikel 237 Absatz 2 Buchstabe b der
-Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (Strafprozessordnung, StPO)2),
+Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (Strafprozessordnung, StPO)8),
 d
 Angaben zum Kindes- und Erwachsenenschutz,
 e
@@ -341,16 +345,16 @@ Art. 20
 Datenlieferung durch die Gemeinden
 1
 Die Gemeinden übermitteln die Personendaten ihrer Einwohnerregister laufend an die zentrale Personendatensammlung nach Artikel 18 Absatz 1.
-Der Regierungsrat bezeichnet eine sichere Übermittlungsplattform, worüber
-die Datenlieferung zu erfolgen hat.
 2
 
+Der Regierungsrat bezeichnet eine sichere Übermittlungsplattform, worüber
+die Datenlieferung zu erfolgen hat.
 3
 
 Er regelt die weiteren technischen, organisatorischen und finanziellen Einzelheiten durch Verordnung.
 
-1)
-2)
+7)
+8)
 
 BSG 122.11
 SR 312.0
@@ -374,9 +378,9 @@ Meldung einer Person
 Wenn eine Person bei der Einwohnerkontrolle sie betreffende Daten ändern
 lässt, muss sie diese Änderung den kantonalen Behörden, die auf die entsprechenden Personendatensammlungen zugreifen können, nicht mehr melden.
 Bundesrechtliche Meldepflichten bleiben vorbehalten.
-Die Einwohnerkontrolle teilt der betroffenen Person mit, welche Meldepflichten mit der Änderungsmeldung erfüllt sind.
 2
 
+Die Einwohnerkontrolle teilt der betroffenen Person mit, welche Meldepflichten mit der Änderungsmeldung erfüllt sind.
 3
 
 Erhalten zuständige Behörden Kenntnis von einem meldepflichtigen Sachverhalt, fordern sie die betroffene Person mit angemessener Nachfrist zur Meldung auf.
@@ -394,15 +398,15 @@ Konkurrenz- und Übergangsbestimmung
 1
 Artikel 5 Absatz 4 inklusive Anhang 1 geht abweichenden Bestimmungen
 anderer Gesetze über die Bearbeitung besonders schützenswerter Personendaten in zentralen Personendatensammlungen vor.
-Absatz 1 gilt, bis besondere Gesetze die Bearbeitung besonders schützenswerter Personendaten in ihrem Anwendungsbereich abschliessend regeln.
 2
 
+Absatz 1 gilt, bis besondere Gesetze die Bearbeitung besonders schützenswerter Personendaten in ihrem Anwendungsbereich abschliessend regeln.
 Art. 25
 Änderung eines Erlasses
 1
-Das Steuergesetz vom 21. Mai 2000 (StG)1) wird geändert.
+Das Steuergesetz vom 21. Mai 2000 (StG)9) wird geändert.
 
-1)
+9)
 
 BSG 661.11
 
@@ -413,7 +417,7 @@ BSG 661.11
 Art. 26
 Aufhebung eines Erlasses
 1
-Das Gesetz vom 28. November 2006 über die Harmonisierung amtlicher Register (RegG)2) wird aufgehoben.
+Das Gesetz vom 28. November 2006 über die Harmonisierung amtlicher Register (RegG)10) wird aufgehoben.
 Art. 27
 Inkrafttreten
 1
@@ -464,7 +468,7 @@ StPO; SR 312.0)
 Schweizerische Jugendstrafprozessordnung (Jugendstrafprozessordnung, JStPO;
 SR 312.1)
 
-2)
+10)
 
 BSG 152.05
 
@@ -549,7 +553,7 @@ c, d, e, f
 
 Gesetz über Niederlassung
 und Aufenthalt der Schweizer
-(GNA; BSG122.11)
+(NAG; BSG122.11)
 
 a, c, d, e, f
 
@@ -621,14 +625,16 @@ d, e, f
 
 10.
 
-Gesetz betreffend die Handän- f
-derungssteuer (HG;
-BSG 215.326.2)
+... *
+
+... *
 
 11.
 
 Kantonales Geoinformationsgesetz (KGeolG;
 BSG 215.341)
+
+f
 
 12.
 
@@ -636,7 +642,13 @@ Einführungsgesetz zur Zivilpro- a, c, d, e, f
 zessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung (EG ZSJ;
 BSG 271.1)
 
-f
+13.
+
+Gesetz über den Justizvollzug
+(Justizvollzugsgesetz, JVG;
+BSG 341.1)
+
+c, d, e, f
 
 152.05
 
@@ -648,14 +660,6 @@ Gesetz
 
 Daten, Datenkategorien und
 Funktionalitäten (Abs. 1)
-
-13.
-
-Gesetz über den Justizvollzug
-(Justizvollzugsgesetz, JVG;
-BSG 341.1)
-
-c, d, e, f
 
 14.
 
@@ -738,6 +742,11 @@ Baugesetz (BauG; BSG 721.0) f
 Strassengesetz (SG;
 BSG 732.11)
 
+27.
+
+Gesetz über Gewässerunterf
+halt und Wasserbau (Wasserbaugesetz, WBG; BSG 751.11)
+
 f
 
 13
@@ -750,11 +759,6 @@ Gesetz
 
 Daten, Datenkategorien und
 Funktionalitäten (Abs. 1)
-
-27.
-
-Gesetz über Gewässerunterf
-halt und Wasserbau (Wasserbaugesetz, WBG; BSG 751.11)
 
 28.
 
@@ -833,6 +837,13 @@ d, e
 Gesetz über Jagd und Wildtier- f
 schutz (JWG; BSG 922.11)
 
+40.
+
+Gastgewerbegesetz (GGG;
+BSG 935.11)
+
+d, e, f
+
 152.05
 
 14
@@ -840,16 +851,6 @@ schutz (JWG; BSG 922.11)
 Nr.
 
 Gesetz
-
-Daten, Datenkategorien und
-Funktionalitäten (Abs. 1)
-
-40.
-
-Gastgewerbegesetz (GGG;
-BSG 935.11)
-
-d, e, f
 
 41.
 
@@ -859,6 +860,9 @@ sowie zum Asylgesetz (EG AIG
 und AsylG; BSG 122.20)
 
 Bern, 10. März 2020
+
+Daten, Datenkategorien und
+Funktionalitäten (Abs. 1)
 
 Im Namen des Grossen Rates
 Der Präsident: Zaugg-Graf
@@ -915,6 +919,10 @@ Inkrafttreten
 
 01.01.2023
 
+13.09.2022
+
+01.04.2023
+
 Element
 Erlass
 Art. A1-1 Abs. 2,
@@ -949,6 +957,9 @@ Tabelle, "21." /
 "Daten, Datenkategorien und
 Funktionalitäten
 (Abs. 1)"
+Art. A1-1 Abs. 2,
+Tabelle, "10." /
+"Gesetz"
 
 Änderung
 Erstfassung
@@ -986,14 +997,47 @@ geändert
 
 22-098
 
+geändert
+
+23-019
+
 152.05
+Beschluss
+13.09.2022
 
 16
+Inkrafttreten
+01.04.2023
+
+Element
+Art. A1-1 Abs. 2,
+Tabelle, "10." /
+"Daten, Datenkategorien und
+Funktionalitäten
+(Abs. 1)"
+
+Änderung
+geändert
+
+BAG-Fundstelle
+23-019
+
+17
+
+152.05
 
 Änderungstabelle - nach Artikel
 Element
 Erlass
 Art. A1-1 Abs. 2,
+Tabelle, "10." /
+"Gesetz"
+Art. A1-1 Abs. 2,
+Tabelle, "10." /
+"Daten, Datenkategorien und
+Funktionalitäten
+(Abs. 1)"
+Art. A1-1 Abs. 2,
 Tabelle, "21." /
 "Gesetz"
 Art. A1-1 Abs. 2,
@@ -1020,19 +1064,14 @@ Funktionalitäten
 Art. A1-1 Abs. 2,
 Tabelle, "37." /
 "Gesetz"
-Art. A1-1 Abs. 2,
-Tabelle, "37." /
-"Daten, Datenkategorien und
-Funktionalitäten
-(Abs. 1)"
 
 Beschluss
 10.03.2020
-15.06.2022
+13.09.2022
 
 Inkrafttreten
 01.03.2021
-01.01.2023
+01.04.2023
 
 Änderung
 Erstfassung
@@ -1040,6 +1079,22 @@ geändert
 
 BAG-Fundstelle
 21-005
+23-019
+
+13.09.2022
+
+01.04.2023
+
+geändert
+
+23-019
+
+15.06.2022
+
+01.01.2023
+
+geändert
+
 22-098
 
 15.06.2022
@@ -1090,10 +1145,23 @@ geändert
 
 21-100
 
+152.05
+Element
+Art. A1-1 Abs. 2,
+Tabelle, "37." /
+"Daten, Datenkategorien und
+Funktionalitäten
+(Abs. 1)"
+
+18
+Beschluss
 15.06.2021
 
+Inkrafttreten
 01.12.2021
 
+Änderung
 geändert
 
+BAG-Fundstelle
 21-100
