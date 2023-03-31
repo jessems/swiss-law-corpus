@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "120.111"
 title: "Wahl- und Abstimmungsverordnung"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/85478/de"
+version: "2023-04-01"
+source: "https://www.lexfind.ch/tolv/230360/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17379"
 format: "pdf-layout"
 ---
@@ -21,9 +21,9 @@ beschliesst:
 
 # I. Allgemeine Bestimmungen
 
-###### § 1 Zustellung des Materials
+###### § 1[^4] Zustellung des Materials
 
-<sup>1</sup> Die Gemeinden stellen den Stimmberechtigten den Stimmrechtsausweis und das Material für die Stimmabgabe in einem Kuvert zu, das von den Stimmberechtigten als Rücksendekuvert für die briefliche Stimmabgabe verwendet werden kann.
+<sup>1</sup> Die Gemeinden stellen den Stimmberechtigten den Stimmrechtsausweis und das amtliche Material für die Stimmabgabe in einem Kuvert zu, das von den Stimmberechtigten als Rücksendekuvert für die briefliche Stimmabgabe verwendet werden kann.
 
 <sup>2</sup> Auf dem Stimmrechtsausweis ist mindestens auf die Urnenöffnungszeiten, auf dem Rücksende- und Stimmkuvert auf die Modalitäten für die Stimmabgabe hinzuweisen.
 
@@ -87,7 +87,7 @@ Stimmberechtigte, die das Stimmrecht brieflich ausüben, gehen wie folgt vor:
 
 <sup>3</sup> Die unterzeichneten Stimmrechtsausweise und die Stimmkuverts werden voneinander getrennt. Die Stimmrechtsausweise werden gezählt.
 
-<sup>4</sup> Die Stimmkuverts werden geöffnet und ihnen wird der Inhalt entnommen. Befinden sich für die gleiche Abstimmung oder Wahl mehrere Zettel im Kuvert, werden sie zusammengeheftet, mit „mehrfach, ungültig“ gekennzeichnet und beiseitegelegt.
+<sup>4</sup> Die Stimmkuverts werden geöffnet und ihnen wird der Inhalt entnommen. Befinden sich für die gleiche Abstimmung oder Wahl mehrere Zettel im Kuvert, werden sie zusammengeheftet, mit «mehrfach, ungültig» gekennzeichnet und beiseitegelegt.
 
 ###### § 9 Vorbereitung der Auszählung der Urnenstimmen
 
@@ -95,7 +95,7 @@ Stimmberechtigte, die das Stimmrecht brieflich ausüben, gehen wie folgt vor:
 
 <sup>2</sup> Die abgegebenen Stimmrechtsausweise und die abgestempelten Stimmkuverts werden je für sich gezählt.
 
-<sup>3</sup> Die abgestempelten Stimmkuverts werden geöffnet und ihnen wird der Inhalt entnommen. Befinden sich für die gleiche Abstimmung oder Wahl mehrere Zettel im Kuvert, werden sie zusammengeheftet, mit „mehrfach, ungültig“ gekennzeichnet und beiseitegelegt.
+<sup>3</sup> Die abgestempelten Stimmkuverts werden geöffnet und ihnen wird der Inhalt entnommen. Befinden sich für die gleiche Abstimmung oder Wahl mehrere Zettel im Kuvert, werden sie zusammengeheftet, mit «mehrfach, ungültig» gekennzeichnet und beiseitegelegt.
 
 ###### § 10 Weitere Vorbereitungsarbeiten
 
@@ -127,21 +127,33 @@ Stimmberechtigte, die das Stimmrecht brieflich ausüben, gehen wie folgt vor:
 
 <sup>2</sup> Bei Nationalratswahlen kann ein Wahlvorschlag nach seiner Einreichung, bei den übrigen Wahlen nach Ablauf des Wahlanmeldeschlusses nicht mehr zurückgezogen werden.
 
-###### § 14 Einsicht
+###### § 14[^5] Einsicht in Wahlvorschläge
 
-Bis zum Wahltag kann jedermann auf Anfrage die Wahlvorschläge bei der Einreichungsstelle des Wahlkreises einsehen.
+Bis zum Wahltag kann jedermann auf Anfrage die Wahlvorschläge mit den vorgeschlagenen Personen und den Unterzeichnern bei der Einreichungsstelle des Wahlkreises einsehen.
 
-###### § 15 Majorzwahlen – a) Wahlvorschläge und Wahlzettel
+###### § 15[^6] Majorzwahlen – a) Wahlvorschläge
 
-<sup>1</sup> Die Einreichungsstelle teilt den Wahlvorschlägen eine Ordnungsnummer oder einen Buchstaben in der Reihenfolge des Eingangs zu.
+<sup>1</sup> Die Wahlvorschläge müssen zum festgesetzten Zeitpunkt bei der Einreichungsstelle eingegangen sein.
 
-<sup>2</sup> Die Einreichungsstelle lässt auf die amtlichen Wahlzettel einen amtlichen Stempel aufdrucken.
+<sup>2</sup> Nach Wahlanmeldeschluss prüft die Einreichungsstelle die Wahlvorschläge umgehend und gibt bei Mängeln der Vertretung des Wahlvorschlags Gelegenheit, diese innert zwei Tagen zu beheben.
 
-<sup>3</sup> Die Einreichungsstellen sind dafür besorgt, dass die amtlichen Wahlzettel für alle Kandidaten einheitliche Angaben enthalten. Neben Name, Vorname und Adresse (§ 23d Abs. 2 WAG) können Jahrgang, Beruf oder Tätigkeit und in Klammer der Zusatz „bisher“ oder „neu“ angegeben werden.
+<sup>3</sup> Nach Bereinigung der Wahlvorschläge werden diese im Amtsblatt oder in den örtlichen Publikationsorganen veröffentlicht.
 
-###### § 16 b) Kandidatur auf mehreren Wahlvorschlägen
+###### § 16[^7] b) Kandidatur auf mehreren Wahlvorschlägen
 
-Bei Majorzwahlen kann eine Person mehrere Wahlvorschläge als Kandidat unterzeichnen. Sie wird auf allen Wahlvorschlägen aufgeführt, die sie unterzeichnet hat.
+<sup>1</sup> Bei Majorzwahlen kann eine Person nur einen Wahlvorschlag als Kandidat unterzeichnen.
+
+<sup>2</sup> Wird eine wählbare Person auf mehreren Wahlvorschlägen aufgeführt, setzt ihr die Einreichungsstelle eine Frist von zwei Tagen für die Erklärung, auf welchem Wahlvorschlag ihr Name stehen bleiben soll.
+
+<sup>3</sup> Ohne fristgerechte Erklärung entscheidet der Präsident des Wahl- und Abstimmungsbüros durch Los. Er gibt der betroffenen Person den Zeitpunkt der Losziehung bekannt.
+
+###### § 16a[^8] c) Amtliche Wahlzettel
+
+<sup>1</sup> Die Einreichungsstelle ist dafür besorgt, dass die amtlichen Wahlzettel für alle Kandidaten die Angaben gemäss § 23d Abs. 2 WAG enthalten.
+
+<sup>2</sup> Die Losziehung für die Reihenfolge der vorgeschlagenen Personen auf den Wahlzetteln erfolgt durch die Einreichungsstelle und ist öffentlich.
+
+<sup>3</sup> Die Einreichungsstelle lässt auf die amtlichen Wahlzettel einen amtlichen Stempel aufdrucken. Sie gibt für jede Wahl die Anzahl Sitze an, die zu besetzen sind, und wie gültig gewählt werden kann.
 
 ###### § 17 Kantonsratswahlen – a) Listengruppen
 
@@ -172,16 +184,21 @@ Bei Majorzwahlen kann eine Person mehrere Wahlvorschläge als Kandidat unterzeic
 
 ###### § 20 Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieser Verordnung wird die Verordnung zum Wahl- und Abstimmungsgesetz vom 19. Oktober 1999[^4] aufgehoben.
+Mit dem Inkrafttreten dieser Verordnung wird die Verordnung zum Wahl- und Abstimmungsgesetz vom 19. Oktober 1999[^9] aufgehoben.
 
 ###### § 21 Veröffentlichung, Inkrafttreten
 
 <sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie tritt am 1. Januar 2017 in Kraft.[^5]
+<sup>2</sup> Sie tritt am 1. Januar 2017 in Kraft.[^10]
 
-[^1]: GS 24-83.
+[^1]: GS 24-83 mit Änderungen vom 28. März 2023 (GS 27-4).
 [^2]: SRSZ 120.100.
 [^3]: SRSZ 120.200.
-[^4]: GS 19-449.
-[^5]: Abl 2016 2675, von der Bundeskanzlei am 16. Dezember 2016 genehmigt.
+[^4]: Abs. 1 in der Fassung vom 28. März 2023.
+[^5]: Überschrift und Abs. 1 in der Fassung vom 28. März 2023.
+[^6]: Überschrift und Abs. 1 bis 3 in der Fassung vom 28. März 2023.
+[^7]: Abs. 1 in der Fassung vom, Abs. 2 und 3 neu eingefügt am 28. März 2023.
+[^8]: Neu eingefügt am 28. März 2023.
+[^9]: GS 19-449.
+[^10]: Abl 2016 2675, von der Bundeskanzlei am 16. Dezember 2016 genehmigt; Änderungen vom 28. März 2023 am 1. April 2023 (Abl 2023 741) in Kraft getreten.
