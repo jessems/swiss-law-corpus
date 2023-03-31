@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.615"
 title: "Studienordnung für den Masterstudiengang in Sozialer Arbeit an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2023-01-01"
-source: "https://zh.odat.ch/cc/414.253.615-119.html"
+version: "2023-04-01"
+source: "https://zh.odat.ch/cc/414.253.615-120.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23585"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -87,13 +87,18 @@ An der ZHAW oder andernorts erworbene ECTS-Credits werden während sechs Jahren 
 
 <sup>2</sup> Eine Nachprüfung von unbegründet versäumten Leistungsnachweisen ist ausgeschlossen.
 
-###### § 10 Expertinnen und Experten
+###### § 10[^4] Expertinnen und Experten
 
 <sup>1</sup> Masterarbeiten und deren Verteidigung sowie mündliche Modulschlussprüfungen finden unter Beizug von Expertinnen oder Experten statt.
 
-<sup>2</sup> Die Benotung erfolgt einvernehmlich mit den prüfenden Dozierenden. Kommt keine Einigung zustande, steht der Stichentscheid der oder dem prüfenden Dozierenden zu.
+<sup>2</sup> Für die Benotung der Masterarbeit werden zwei separate Gutachten mit Note erstellt. Die Abschlussnote für die Masterarbeit setzt sich aus dem Durchschnitt der Noten der beiden Gutachten zusammen. Ein Drittgutachten, mit dem abschliessend die Note festgelegt wird, wird in den folgenden Fällen erstellt:
 
-<sup>3</sup> Die Studiengangleitung ernennt die Expertinnen und Experten.
+- a. die Gutachten weichen um mehr als 1,0 Notenpunkte voneinander ab oder
+- b. sowohl die Bewertung mindestens eines Gutachtens als auch der Durchschnitt der beiden Gutachten liegt unter der Note 4,0.
+
+<sup>3</sup> Die Benotung der Verteidigung der Masterarbeit und der mündlichen Modulschlussprüfungen erfolgt einvernehmlich mit den prüfenden Dozierenden. Kommt keine Einigung zustande, steht der Stichentscheid der oder dem prüfenden Dozierenden zu.
+
+<sup>4</sup> Die Studiengangleitung ernennt die Expertinnen und Experten.
 
 ###### § 11 Masterarbeit
 
@@ -114,13 +119,17 @@ Der Mastertitel wird vergeben, wenn die Masterarbeit bestanden ist und insgesamt
 - a. 30 ECTS-Credits in Grundlagenmodulen,
 - b. 60 ECTS-Credits in Profilbildungsmodulen.
 
-###### § 14 Abschlussnote
+###### § 14 Abschlussnote – a. allgemein
 
-<sup>1</sup> Die Abschlussnote setzt sich aus allen promotionsrelevanten Modulnoten zusammen.
+<sup>1</sup> Die Abschlussnote setzt sich aus den Noten der gemäss Anhang relevanten Module zusammen.[^4]
 
 <sup>2</sup> Die Modulnoten werden nach ECTS-Credits gewichtet.
 
-###### § 15[^4] Titel
+###### § 14a[^5] b. ECTS-Credits aus Wahlpflichtmodulen
+
+Werden mehr Wahlpflichtmodule als nötig belegt, gelten als überzählige Wahlpflichtmodule diejenigen mit der tiefsten Bewertung. Diese fliessen nicht in die Abschlussnote ein.
+
+###### § 15[^6] Titel
 
 Das Masterstudium wird mit dem Titel «Master of Science ZHAW in Sozialer Arbeit mit Vertiefung in Transitionen und Interventionen» abgeschlossen.
 
@@ -141,7 +150,7 @@ Studierende, die ihr Studium vor dem Frühlingssemester 2016 begonnen haben, sch
 
 Studierende, die ihr Studium bis Ende Frühlingssemester 2019 nicht abgeschlossen haben, werden in die Studienordnung vom 23. August 2018 überführt.
 
-# Anhang[^5] zur Studienordnung für den Masterstudiengang in Sozialer Arbeit an der Zürcher Hochschule für Angewandte Wissenschaften
+# Anhang[^7] zur Studienordnung für den Masterstudiengang in Sozialer Arbeit an der Zürcher Hochschule für Angewandte Wissenschaften
 
 Der Anhang zur Studienordnung für den Masterstudiengang in Sozialer Arbeit an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
 
@@ -160,5 +169,7 @@ bezogen oder unter www.zhaw.ch eingesehen werden.
 [^1]: OS 74, 28; Begründung siehe ABl 2018-12-07. Vom Fachhochschulrat genehmigt am 13. November 2018.
 [^2]: Inkrafttreten: 1. August 2019.
 [^3]: LS 414.252.3.
-[^4]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 510; ABl 2022-08-19). In Kraft seit 1. Januar 2023.
-[^5]: Eingefügt durch B vom 2. Juni 2022 (OS 77, 510; ABl 2022-08-19). In Kraft seit 1. Januar 2023.
+[^4]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 510; ABl 2022-08-19). In Kraft seit 1. April 2023.
+[^5]: Eingefügt durch B vom 2. Juni 2022 (OS 77, 510; ABl 2022-08-19). In Kraft seit 1. April 2023.
+[^6]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 510; ABl 2022-08-19). In Kraft seit 1. Januar 2023.
+[^7]: Eingefügt durch B vom 2. Juni 2022 (OS 77, 510; ABl 2022-08-19). In Kraft seit 1. Januar 2023.
