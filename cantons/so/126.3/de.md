@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "126.3"
 title: "Gesamtarbeitsvertrag"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/225531/de"
+version: "2023-04-01"
+source: "https://www.lexfind.ch/tolv/229716/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15653"
 format: "pdf"
 ---
 
 126.3
 Gesamtarbeitsvertrag (GAV)
-vom 25. Oktober 2004 (Stand 1. Januar 2023)
+vom 25. Oktober 2004 (Stand 1. April 2023)
 
 zwischen dem Kanton Solothurn
 vertreten durch den Regierungsrat
@@ -1375,10 +1375,9 @@ möglich zu berücksichtigen.
 1
 
 § 83.1) Arbeitnehmende ohne Dienstplan
-Für Arbeitnehmende ohne Dienstplan gilt die Zeit von 06.30 bis 19.30 Uhr
+Für Arbeitnehmende ohne Dienstplan gilt die Zeit von 06.00 bis 22.00 Uhr
 von Montag bis Freitag als Gleitzeit. Blockzeiten sind in der Regel nicht
-vorgesehen. Angeordnete dienstliche Tätigkeiten vor 06.30 bzw. nach
-19.30 Uhr gelten als Arbeitszeit.
+vorgesehen.
 § 84. Tägliche Ruhezeit
 Den Arbeitnehmenden ist eine tägliche Ruhezeit von mindestens 11 zusammenhängenden Stunden zu gewähren.
 2
@@ -1388,17 +1387,22 @@ verkürzten Ruhezeiten und darf nur ausnahmsweise vorkommen.
 
 § 85. Arbeitsweg
 1
-Der Arbeitsweg zählt nicht zur Arbeitszeit, ausser bei Einsätzen aus Bereitschaftsdiensten.
+Der Arbeitsweg zählt grundsätzlich nicht zur Arbeitszeit. Davon ausgenommen sind Einsätze aus Bereitschaftsdiensten. Weitere Ausnahmen wie
+beispielsweise Arbeiten im öffentlichen Verkehr regelt das Personalamt
+beziehungsweise der Personaldienst des Spitals.2)
 2
 Verlangt der Arbeitgeber, dass die Arbeit an mehreren Arbeitsorten geleistet wird, wird der Weg als Arbeitszeit angerechnet. Der Weg ist nicht
 anzurechnen, wenn auf Wunsch des oder der Arbeitnehmenden mehrere
 Arbeitsorte bewilligt werden.
 
 )
+)
 
 1
+2
 
-§ 83 Fassung vom 8. Juni 2010.
+§ 83 Fassung vom 28. März 2023.
+§ 85 Absatz 1 Fassung vom 28. März 2023.
 
 29
 
@@ -8514,8 +8518,11 @@ Bst. d);
 - 7. Juni 2022 am 1. August 2022;
 
 126.3
-- 30. August 2022 am 1. September 2022;
-- 24. Oktober 2022 am 1. November 2022;
-- 31. Januar 2023 am 1. Januar 2023.
+-
+
+30. August 2022 am 1. September 2022;
+24. Oktober 2022 am 1. November 2022;
+31. Januar 2023 am 1. Januar 2023;
+28. März 2023 am 1. April 2023.
 
 161
