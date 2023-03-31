@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/308"
 title: "Legge federale del 17 giugno 2016 sull'approvvigionamento economico del Paese (Legge sull'approvvigionamento del Paese, LAP)"
 short: "LAP"
 lang: "it"
-version: "2022-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/308/20221001/it/xml/fedlex-data-admin-ch-eli-cc-2017-308-20221001-it-xml-4.xml"
+version: "2023-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/308/20230401/it/xml/fedlex-data-admin-ch-eli-cc-2017-308-20230401-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sull’approvvigionamento economico del Paese
 
 (Legge sull’approvvigionamento del Paese, LAP)
 
-del 17 giugno 2016 (Stato 1° ottobre 2022)
+del 17 giugno 2016 (Stato 1° aprile 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -634,12 +634,12 @@ Il Consiglio federale può dichiarare temporaneamente inapplicabili le seguenti 
 - 1. l’articolo 2 capoverso 2 della legge federale del 19 dicembre 1958[^16] sulla circolazione stradale;
 - 2.[^17] gli articoli 2, 8 capoverso 2 e 22 della legge del 22 giugno 1979[^18] sulla pianificazione del territorio;
 - 3.[^19] l’articolo 10*a* della legge del 7 ottobre 1983[^20] sulla protezione dell’ambiente;
-- 3<sup>bis</sup>.[^21] l’articolo 15*e* della legge del 24 giugno 1902[^22] sugli impianti elettrici;
-- 4.[^23] l’articolo 16 capoverso 1 della legge del 24 giugno 1902[^24] sugli impianti elettrici;
-- 5.[^25] gli articoli 7 e 8 della legge del 13 marzo 1964[^26] sul lavoro;
-- 6.[^27] l’articolo 2 capoverso 1 della legge del 4 ottobre 1963[^28] sugli impianti di trasporto in condotta;
-- 7.[^29] gli articoli 31 capoverso 2 e 33 della legge federale del 24 gennaio 1991[^30] sulla protezione delle acque;
-- 8.[^31] l’articolo 9 capoverso 1 lettere a e b della legge federale del 21 giugno 1991[^32] sulla pesca.
+- 3<sup>bis</sup>.[^21] l’articolo 15e della legge del 24 giugno 19022 sugli impianti elettrici;
+- 4.[^22] l’articolo 16 capoverso 1 della legge del 24 giugno 1902[^23] sugli impianti elettrici;
+- 5.[^24] gli articoli 7 e 8 della legge del 13 marzo 1964[^25] sul lavoro;
+- 6.[^26] l’articolo 2 capoverso 1 della legge del 4 ottobre 1963[^27] sugli impianti di trasporto in condotta;
+- 7.[^28] ...
+- 8.[^29] ...
 
 Allegato 2
 
@@ -649,13 +649,13 @@ Allegato 2
 
 I
 
-La legge dell’8 ottobre 1982[^33] sull’approvvigionamento del Paese è abrogata.
+La legge dell’8 ottobre 1982[^30] sull’approvvigionamento del Paese è abrogata.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-## ...[^34]
+## ...[^31]
 
 [^1]: RS 101
 [^2]: FF 2014 6105
@@ -678,16 +678,13 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^19]: Introdotto dal n. I dell’O del 23 set. 2022, in vigore dal 24 set. 2022 al 31 mag. 2023 (RU 2022 528)
 [^20]: RS 814.01
 [^21]: Introdotto dal n. I dell’O del 30 set. 2022, in vigore dal 1° ott. 2022 al 30 apr. 2023 (RU 2022 545).
-[^22]: RS 734.0
-[^23]: Introdotto dal n. I dell’O del 23 set. 2022, in vigore dal 24 set. 2022 al 31 mag. 2023 (RU 2022 528)
-[^24]: RS 734.0
-[^25]: Introdotto dal n. I dell’O del 23 set. 2022, in vigore dal 24 set. 2022 al 31 mag. 2023 (RU 2022 528)
-[^26]: RS 822.11
-[^27]: Introdotto dal n. I dell’O del 23 set. 2022, in vigore dal 24 set. 2022 al 31 mag. 2023 (RU 2022 528)
-[^28]: RS 746.1
-[^29]: Introdotto dal n. I dell’O del 30 set. 2022, in vigore dal 1° ott. 2022 al 30 apr. 2023 (RU 2022 546).
-[^30]: RS 814.20
-[^31]: Introdotto dal n. I dell’O del 30 set. 2022, in vigore dal 1° ott. 2022 al 30 apr. 2023 (RU 2022 546).
-[^32]: RS 923.0
-[^33]: [RU 1983 931, 1992 288 all. n. 24, 1995 1018 1794, 1996 3371 all. 2 n. 1, 2001 1439, 2006 2197 all. n. 48, 2010 1881 all. 1 n. II 18, 2012 3655 I 15]
-[^34]: Le mod. possono essere consultate alla RU 2017 3097.
+[^22]: Introdotto dal n. I dell’O del 23 set. 2022, in vigore dal 24 set. 2022 al 31 mag. 2023 (RU 2022 528)
+[^23]: RS 734.0
+[^24]: Introdotto dal n. I dell’O del 23 set. 2022, in vigore dal 24 set. 2022 al 31 mag. 2023 (RU 2022 528)
+[^25]: RS 822.11
+[^26]: Introdotto dal n. I dell’O del 23 set. 2022, in vigore dal 24 set. 2022 al 31 mag. 2023 (RU 2022 528)
+[^27]: RS 746.1
+[^28]: Introdotto dal n. I dell’O del 30 set. 2022 (RU 2022 546). Abrogato dal n. I dell’O del 17 mar. 2023, con effetto dal 1° apr. 2023 (RU 2023 151).
+[^29]: Introdotto dal n. I dell’O del 30 set. 2022 (RU 2022 546). Abrogato dal n. I dell’O del 17 mar. 2023, con effetto dal 1° apr. 2023 (RU 2023 151).
+[^30]: [RU 1983 931; 1992 288 all. n. 24; 1995 1018, 1794; 1996 3371 all. 2 n. 1; 2001 1439; 2006 2197 all. n. 48; 2010 1881 all. 1 n. II 18; 2012 3655 I 15]
+[^31]: Le mod. possono essere consultate alla RU 2017 3097.

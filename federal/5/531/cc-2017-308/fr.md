@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/308"
 title: "Loi fédérale du 17 juin 2016 sur l'approvisionnement économique du pays (Loi sur l'approvisionnement du pays, LAP)"
 short: "LAP"
 lang: "fr"
-version: "2022-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/308/20221001/fr/xml/fedlex-data-admin-ch-eli-cc-2017-308-20221001-fr-xml-4.xml"
+version: "2023-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/308/20230401/fr/xml/fedlex-data-admin-ch-eli-cc-2017-308-20230401-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur l’approvisionnement économique du pays
 
 (Loi sur l’approvisionnement du pays, LAP)
 
-du 17 juin 2016 (État le 1<sup>er</sup> octobre 2022)
+du 17 juin 2016 (État le 1<sup>er</sup> avril 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -638,8 +638,8 @@ Le Conseil fédéral peut suspendre les dispositions suivantes:
 - 4.[^23] l’art. 16, al. 1, de la loi du 24 juin 1902 sur les installations électriques[^24];
 - 5.[^25] les art. 7 et 8 de la loi du 13 mars 1964 sur le travail[^26];
 - 6.[^27] l’art. 2, al. 1, de la loi du 4 octobre 1963 sur les installations de transport par conduites[^28].
-- 7.[^29] les art. 31, al. 2, et 33 de la loi fédérale du 24 janvier 1991 sur la protection des eaux[^30];
-- 8.[^31] l’art. 9, al. 1, let. a et b, de la loi fédérale du 21 juin 1991 sur la pêche[^32].
+- 7.[^29] …
+- 8.[^30] …
 
 Annexe 2
 
@@ -649,13 +649,13 @@ Annexe 2
 
 I
 
-La loi du 8 octobre 1982 sur l’approvisionnement du pays[^33] est abrogée.
+La loi du 8 octobre 1982 sur l’approvisionnement du pays[^31] est abrogée.
 
 II
 
 Les actes ci-après sont modifiés comme suit:
 
-...[^34]
+...[^32]
 
 [^1]: RS 101
 [^2]: FF 2014 6859
@@ -685,9 +685,7 @@ Les actes ci-après sont modifiés comme suit:
 [^26]: RS 822.11
 [^27]: Introduit par le ch. I de l’O du 23 sept. 2022, en vigueur du 24 sept. 2022 au 31 mai 2023 (RO 2022 528).
 [^28]: RS 746.1
-[^29]: Introduit par le ch. I de l’O du 30 sept. 2022, en vigueur du 1er oct. 2022 au 30 avr. 2023 (RO 2022 546).
-[^30]: RS 814.20
-[^31]: Introduit par le ch. I de l’O du 30 sept. 2022, en vigueur du 1er oct. 2022 au 30 avr. 2023 (RO 2022 546).
-[^32]: RS 923.0
-[^33]: [RO 1983 931, 1992 288 annexe ch. 24, 1995 1018 1794, 1996 3371 annexe 2 ch. 1, 2001 1439, 2006 2197 annexe ch. 48, 2010 1881 annexe 1 ch. II 18, 2012 3655 ch. I 15]
-[^34]: Les mod. peuvent être consultées au RO 2017 3097.
+[^29]: Introduit par le ch. I de l’O du 30 sept. 2022 (RO 2022 546). Abrogé par le ch. I de l’O du 17 mars 2023, avec effet au 1er avr. 2023 (RO 2023 151).
+[^30]: Introduit par le ch. I de l’O du 30 sept. 2022 (RO 2022 546). Abrogé par le ch. I de l’O du 17 mars 2023, avec effet au 1er avr. 2023 (RO 2023 151).
+[^31]: [RO 1983 931, 1992 288 annexe ch. 24, 1995 1018 1794, 1996 3371 annexe 2 ch. 1, 2001 1439, 2006 2197 annexe ch. 48, 2010 1881 annexe 1 ch. II 18, 2012 3655 ch. I 15]
+[^32]: Les mod. peuvent être consultées au RO 2017 3097.
