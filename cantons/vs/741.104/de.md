@@ -3,17 +3,19 @@ jurisdiction: "VS"
 number: "741.104"
 title: "Reglement über den Tarif der Gebühren und Kosten im Bereich der Zulassung von Personen und Fahrzeugen zum Strassenverkehr"
 lang: "de"
-version: "2023-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/741.104/versions/3141/show_as_json"
+version: "2023-04-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/741.104/versions/3201/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19261"
 format: "lexwork"
 ---
 
 741.104
 
-Reglement<br>über den Tarif der Gebühren und Kosten im Bereich der Zulassung von Personen und Fahrzeugen zum Strassenverkehr
+Reglement<br>über den Tarif der Gebühren und Kosten im Bereich der Zulassung von Personen und Fahrzeugen zum Strassenverkehr \*
 
-vom 15.12.2021 (Stand 01.01.2023)
+(RTarVZV)
+
+vom 15.12.2021 (Stand 01.04.2023)
 
 Der Staatsrat des Kantons Wallis
 
@@ -93,8 +95,8 @@ beschliesst:
 - b) individuelle Kontrolle eines nicht oder teilweise abgenommenen Fahrzeugs oder eines Fahrzeugs nach einem einzigen Umbau oder einer einzigen Änderung:
   -  leichte Motorwagen mit einem Gesamtgewicht bis und mit 3,50 t, einschliesslich Fahrzeuge zur Beförderung von Personen und Gütern sowie Arbeitskarren, Arbeitsmaschinen und landwirtschaftliche Fahrzeuge
   -  Transport- und Arbeitsanhänger mit einem Gesamtgewicht bis und mit 3,50 t
-  -  schwere Motorwagen mit einem Gesamtgewicht grösser als 3,50 t, aber kleiner oder gleich 18 t, einschliesslich Fahrzeuge für den Transport von Gütern sowie Arbeitskarren, Arbeitsmaschinen und landwirtschaftliche Fahrzeuge; Gesellschaftswagen mit einem Gesamtgewicht bis und mit 19,50 t; Transport- und Arbeitsanhänger mit einem Gesamtgewicht grösser als 3,50 t
-  -  schwere Motorwagen mit einem Gesamtgewicht grösser als 18 t, einschliesslich Fahrzeuge für den Transport von Gütern sowie Arbeitskarren, Arbeitsmaschinen und landwirtschaftliche Fahrzeuge; Gesellschaftswagen mit einem Gesamtgewicht grösser als 19,50 t
+  -  schwere Motorwagen mit einem Gesamtgewicht grösser als 3,50 t, aber kleiner oder gleich 18 t, einschliesslich Fahrzeuge für den Transport von Gütern sowie Arbeitskarren, Arbeitsmaschinen; Gesellschaftswagen mit einem Gesamtgewicht bis und mit 19,50 t; Transport- und Arbeitsanhänger mit einem Gesamtgewicht grösser als 3,50 t
+  -  schwere Motorwagen mit einem Gesamtgewicht grösser als 18 t, einschliesslich Fahrzeuge für den Transport von Gütern sowie Arbeitskarren, Arbeitsmaschinen; Gesellschaftswagen mit einem Gesamtgewicht grösser als 19,50 t; landwirtschaftliche Fahrzeuge
   -  Motorräder, drei- und vierrädrige Kleinmotorfahrzeuge
 - c) Kontrolle der Anhängervorrichtung:
   -  leichte Motorfahrzeuge deren Gesamtgewicht 3,50 t nicht überschreitet; darunter fallen Fahrzeuge für Personenbeförderung und Warentransport, Arbeitskarren und Arbeitsmaschinen sowie landwirtschaftliche Fahrzeuge
@@ -244,15 +246,15 @@ beschliesst:
 - a) Erstellen einer Bewilligung zur Ausbildung von Lastwagenchauffeuren
 - b) Immatrikulations-, Änderungskosten
 - c) Rückvergütung für die Erfassung einer Anmeldung zur Inverkehrsetzung mit dem dafür vorgesehenen Internet-Modul
-- d) Besondere Auskünfte: nach Zeitaufwand;
+- d) \* Besondere Auskünfte: ach Zeitaufwand
 - e) Fotokopien: ab 10 Seiten, Fr. 1 pro Seite
 - f) Fotokopien von Dokumenten auf Mikrofilm: pro Seite
 - g) Bescheinigungen, Erklärungen, Zeugnisse
-- h) Kosten der ärztlichen Untersuchungen, der ärztlichen, psychotechnischen psychologischen und psychiatrischen Gutachten: zu Lasten der betroffenen Person mit direkter Bezahlung an die oder das mit dem Gutachten betraute Person oder Institut;
+- h) \* Kosten der ärztlichen Untersuchungen, der ärztlichen, psychotechnischen psychologischen und psychiatrischen Gutachten: zu Lasten der betroffenen Person mit direkter Bezahlung an die oder das mit dem Gutachten betraute Person oder Institut
 - i) Nachkontrolle von Unternehmen, die Inhaber eines kollektiven Fahrzeugausweises und von Händlerschildern sind
-- j) Haftpflichtversicherung: gemäss Tarif der Versicherungsgesellschaften;
-- k) jedes Mal, wenn die Kosten der Dienstleistung nach Zeitaufwand berechnet werden, kostet die Arbeitsstunde Fr. 120 pro Person;
-- l) zu nach Zeitaufwand berechneten Beträgen kommen die Reisekosten, welche eine nach Buchstabe d berechnete Stundenentschädigung und eine Kilometerentschädigung von Fr. 0,70 pro tatsächlich zurückgelegtem Kilometer umfassen. Die Reisekosten werden nicht erhoben bei Führer-prüfungen und bei Kontrollen von landwirtschaftlichen Fahrzeugen, die ausserhalb der offiziellen Kontrollhallen durchgeführt werden;
+- j) \* Haftpflichtversicherung: gemäss Tarif der Versicherungsgesellschaften
+- k) \* jedes Mal, wenn die Kosten der Dienstleistung nach Zeitaufwand berechnet werden, kostet die Arbeitsstunde Fr. 120 pro Person
+- l) \* zu nach Zeitaufwand berechneten Beträgen kommen die Reisekosten, welche eine nach Buchstabe d berechnete Stundenentschädigung und eine Kilometerentschädigung von Fr. 0,70 pro tatsächlich zurückgelegtem Kilometer umfassen. Die Reisekosten werden nicht erhoben bei Führerprüfungen
 - m) Grundausbildung zur Gewährung der Befreiung der Einzelprüfung vor der erstmaligen Inverkehrsetzung von typengenehmigten leichten Motorwagen
 - n) \* Verwaltungsgebühren für technische Kontrollen von landwirtschaftlichen Fahrzeugen durch Delegationsbetriebe
 - o) Expressversand
@@ -275,12 +277,21 @@ CSW RO/AGS 2021-176
 | 21.12.2022 | 01.01.2023 | Art. 5 Abs. 1, b), 4. | geändert | RO/AGS 2022-105 |
 | 21.12.2022 | 01.01.2023 | Art. 5 Abs. 1, d), 2. | geändert | RO/AGS 2022-105 |
 | 21.12.2022 | 01.01.2023 | Art. 13 Abs. 1, n) | geändert | RO/AGS 2022-105 |
+| 22.03.2023 | 01.04.2023 | Erlasstitel | geändert | RO/AGS 2023-037 |
+| 22.03.2023 | 01.04.2023 | Art. 5 Abs. 1, b), 3. | geändert | RO/AGS 2023-037 |
+| 22.03.2023 | 01.04.2023 | Art. 5 Abs. 1, b), 4. | geändert | RO/AGS 2023-037 |
+| 22.03.2023 | 01.04.2023 | Art. 13 Abs. 1, d) | geändert | RO/AGS 2023-037 |
+| 22.03.2023 | 01.04.2023 | Art. 13 Abs. 1, h) | geändert | RO/AGS 2023-037 |
+| 22.03.2023 | 01.04.2023 | Art. 13 Abs. 1, j) | geändert | RO/AGS 2023-037 |
+| 22.03.2023 | 01.04.2023 | Art. 13 Abs. 1, k) | geändert | RO/AGS 2023-037 |
+| 22.03.2023 | 01.04.2023 | Art. 13 Abs. 1, l) | geändert | RO/AGS 2023-037 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 15.12.2021 | 01.01.2022 | Erstfassung | RO/AGS 2021-176 |
+| Erlasstitel | 22.03.2023 | 01.04.2023 | geändert | RO/AGS 2023-037 |
 | Art. 3 Abs. 1, d) | 21.12.2022 | 01.01.2023 | geändert | RO/AGS 2022-105 |
 | Art. 3 Abs. 1, e) | 21.12.2022 | 01.01.2023 | geändert | RO/AGS 2022-105 |
 | Art. 3 Abs. 1, h) | 21.12.2022 | 01.01.2023 | geändert | RO/AGS 2022-105 |
@@ -288,6 +299,13 @@ CSW RO/AGS 2021-176
 | Art. 5 Abs. 1, a), 3. | 21.12.2022 | 01.01.2023 | geändert | RO/AGS 2022-105 |
 | Art. 5 Abs. 1, a), 4. | 21.12.2022 | 01.01.2023 | geändert | RO/AGS 2022-105 |
 | Art. 5 Abs. 1, b), 3. | 21.12.2022 | 01.01.2023 | geändert | RO/AGS 2022-105 |
+| Art. 5 Abs. 1, b), 3. | 22.03.2023 | 01.04.2023 | geändert | RO/AGS 2023-037 |
 | Art. 5 Abs. 1, b), 4. | 21.12.2022 | 01.01.2023 | geändert | RO/AGS 2022-105 |
+| Art. 5 Abs. 1, b), 4. | 22.03.2023 | 01.04.2023 | geändert | RO/AGS 2023-037 |
 | Art. 5 Abs. 1, d), 2. | 21.12.2022 | 01.01.2023 | geändert | RO/AGS 2022-105 |
+| Art. 13 Abs. 1, d) | 22.03.2023 | 01.04.2023 | geändert | RO/AGS 2023-037 |
+| Art. 13 Abs. 1, h) | 22.03.2023 | 01.04.2023 | geändert | RO/AGS 2023-037 |
+| Art. 13 Abs. 1, j) | 22.03.2023 | 01.04.2023 | geändert | RO/AGS 2023-037 |
+| Art. 13 Abs. 1, k) | 22.03.2023 | 01.04.2023 | geändert | RO/AGS 2023-037 |
+| Art. 13 Abs. 1, l) | 22.03.2023 | 01.04.2023 | geändert | RO/AGS 2023-037 |
 | Art. 13 Abs. 1, n) | 21.12.2022 | 01.01.2023 | geändert | RO/AGS 2022-105 |

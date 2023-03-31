@@ -3,17 +3,19 @@ jurisdiction: "VS"
 number: "741.104"
 title: "Reglement über den Tarif der Gebühren und Kosten im Bereich der Zulassung von Personen und Fahrzeugen zum Strassenverkehr"
 lang: "fr"
-version: "2023-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/741.104/versions/3141/show_as_json"
+version: "2023-04-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/741.104/versions/3201/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19261"
 format: "lexwork"
 ---
 
 741.104
 
-Règlement<br>fixant le tarif des émoluments et des frais en matière d'admission des personnes et des véhicules à la circulation routière
+Règlement<br>fixant le tarif des émoluments et des frais en matière d'admission des personnes et des véhicules à la circulation routière \*
 
-du 15.12.2021 (état 01.01.2023)
+(RTarOAC)
+
+du 15.12.2021 (état 01.04.2023)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -93,8 +95,8 @@ arrête:
 - b) contrôle individuel d'un véhicule non réceptionné ou partiellement réceptionné ou ayant subi une seule transformation ou modification:
   -  voitures automobiles légères dont le poids total est inférieur ou égal à 3,50 t comprenant les véhicules pour le transport de personnes et de choses, les chariots et les machines de travail, les véhicules agricoles
   -  remorques de transport et de travail dont le poids total est inférieur ou égal à 3,50 t
-  -  voitures automobiles lourdes dont le poids total est supérieur à 3,50 t mais inférieur ou égal à 18 t comprenant les véhicules pour le transport de choses, les chariots et les machines de travail, les véhicules agricoles; autocars dont le poids total est inférieur ou égal à 19,50 t; remorques de transport et de travail dont le poids total est supérieur à 3,50 t
-  -  voitures automobiles lourdes dont le poids total est supérieur à 18 t comprenant les véhicules pour le transport de choses, les chariots et les machines de travail, les véhicules agricoles; autocars dont le poids total est supérieur à 19,50 t
+  -  voitures automobiles lourdes dont le poids total est supérieur à 3,50 t mais inférieur ou égal à 18 t comprenant les véhicules pour le transport de choses, les chariots et les machines de travail; autocars dont le poids total est inférieur ou égal à 19,50 t; remorques de transport et de travail dont le poids total est supérieur à 3,50 t
+  -  voitures automobiles lourdes dont le poids total est supérieur à 18 t comprenant les véhicules pour le transport de choses, les chariots et les machines de travail; autocars dont le poids total est supérieur à 19,50 t; les véhicules agricoles
   -  motocycles, tricycles et quadricycles à moteur
 - c) contrôle du dispositif d’attelage:
   -  voitures automobiles légères dont le poids total est inférieur ou égal 3,50 t comprenant les véhicules pour le transport de personnes et de choses, les chariots et les machines de travail, les véhicules agricoles
@@ -244,15 +246,15 @@ arrête:
 - a) délivrance d'une autorisation de former des apprentis conducteurs de camions
 - b) frais d'immatriculation, de mutation
 - c) ristourne pour saisie d'une demande d'immatriculation dans le module internet ad hoc
-- d) renseignements spéciaux: selon le temps consacré;
+- d) \* renseignements spéciaux: selon le temps consacré
 - e) photocopies: dès 10 pages, Fr. 1 la page
 - f) photocopies de documents microfilmés: la page
 - g) attestations, déclarations, certificats
-- h) frais des examens médicaux, des expertises médicales, psychotechniques, psychologiques, psychiatriques: à la charge de l'intéressé et paiement direct à la personne ou à l'institut chargés de l'examen ou de l'expertise;
+- h) \* frais des examens médicaux, des expertises médicales, psychotechniques, psychologiques, psychiatriques: à la charge de l'intéressé et paiement direct à la personne ou à l'institut chargés de l'examen ou de l'expertise
 - i) contrôle subséquent des entreprises titulaires d'un permis de circulation collectif et de plaques professionnelles
-- j) assurance RC: selon tarif des compagnies;
-- k) chaque fois que le coût de la prestation doit être déterminé en fonction du temps consacré, le prix de l’heure est de Fr. 120 par personne;
-- l) aux montants facturés en fonction du temps consacré, s’ajoutent les frais de déplacement qui comprennent une indemnité horaire calculée conformément à la lettre d ci-devant et une indemnité de Fr. 0,70 par kilomètre effectif parcouru. Les frais de déplacement ne sont pas perçus pour les examens de conduite ainsi que pour les contrôles des véhicules agricoles effectués à l’extérieur des halles officielles de contrôle;
+- j) \* assurance RC: selon tarif des compagnies
+- k) \* chaque fois que le coût de la prestation doit être déterminé en fonction du temps consacré, le prix de l’heure est de Fr. 120 par personne
+- l) \* aux montants facturés en fonction du temps consacré, s’ajoutent les frais de déplacement qui comprennent une indemnité horaire calculée conformément à la lettre d ci-devant et une indemnité de Fr. 0,70 par kilomètre effectif parcouru. Les frais de déplacement ne sont pas perçus pour les examens de conduite
 - m) formation de base pour l'octroi de la dispense de contrôle individuel précédant la première mise en circulation pour les véhicules automobiles légers réceptionnés
 - n) \* émoluments administratifs pour l’expertise agricole des délégataires
 - o) envoi EXPRESS
@@ -275,12 +277,21 @@ RCV RO/AGS 2021-176
 | 21.12.2022 | 01.01.2023 | Art. 5 al. 1, b), 4. | modifié | RO/AGS 2022-105 |
 | 21.12.2022 | 01.01.2023 | Art. 5 al. 1, d), 2. | modifié | RO/AGS 2022-105 |
 | 21.12.2022 | 01.01.2023 | Art. 13 al. 1, n) | modifié | RO/AGS 2022-105 |
+| 22.03.2023 | 01.04.2023 | Titre de l'acte législatif | modifié | RO/AGS 2023-037 |
+| 22.03.2023 | 01.04.2023 | Art. 5 al. 1, b), 3. | modifié | RO/AGS 2023-037 |
+| 22.03.2023 | 01.04.2023 | Art. 5 al. 1, b), 4. | modifié | RO/AGS 2023-037 |
+| 22.03.2023 | 01.04.2023 | Art. 13 al. 1, d) | modifié | RO/AGS 2023-037 |
+| 22.03.2023 | 01.04.2023 | Art. 13 al. 1, h) | modifié | RO/AGS 2023-037 |
+| 22.03.2023 | 01.04.2023 | Art. 13 al. 1, j) | modifié | RO/AGS 2023-037 |
+| 22.03.2023 | 01.04.2023 | Art. 13 al. 1, k) | modifié | RO/AGS 2023-037 |
+| 22.03.2023 | 01.04.2023 | Art. 13 al. 1, l) | modifié | RO/AGS 2023-037 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 15.12.2021 | 01.01.2022 | première version | RO/AGS 2021-176 |
+| Titre de l'acte législatif | 22.03.2023 | 01.04.2023 | modifié | RO/AGS 2023-037 |
 | Art. 3 al. 1, d) | 21.12.2022 | 01.01.2023 | modifié | RO/AGS 2022-105 |
 | Art. 3 al. 1, e) | 21.12.2022 | 01.01.2023 | modifié | RO/AGS 2022-105 |
 | Art. 3 al. 1, h) | 21.12.2022 | 01.01.2023 | modifié | RO/AGS 2022-105 |
@@ -288,6 +299,13 @@ RCV RO/AGS 2021-176
 | Art. 5 al. 1, a), 3. | 21.12.2022 | 01.01.2023 | modifié | RO/AGS 2022-105 |
 | Art. 5 al. 1, a), 4. | 21.12.2022 | 01.01.2023 | modifié | RO/AGS 2022-105 |
 | Art. 5 al. 1, b), 3. | 21.12.2022 | 01.01.2023 | modifié | RO/AGS 2022-105 |
+| Art. 5 al. 1, b), 3. | 22.03.2023 | 01.04.2023 | modifié | RO/AGS 2023-037 |
 | Art. 5 al. 1, b), 4. | 21.12.2022 | 01.01.2023 | modifié | RO/AGS 2022-105 |
+| Art. 5 al. 1, b), 4. | 22.03.2023 | 01.04.2023 | modifié | RO/AGS 2023-037 |
 | Art. 5 al. 1, d), 2. | 21.12.2022 | 01.01.2023 | modifié | RO/AGS 2022-105 |
+| Art. 13 al. 1, d) | 22.03.2023 | 01.04.2023 | modifié | RO/AGS 2023-037 |
+| Art. 13 al. 1, h) | 22.03.2023 | 01.04.2023 | modifié | RO/AGS 2023-037 |
+| Art. 13 al. 1, j) | 22.03.2023 | 01.04.2023 | modifié | RO/AGS 2023-037 |
+| Art. 13 al. 1, k) | 22.03.2023 | 01.04.2023 | modifié | RO/AGS 2023-037 |
+| Art. 13 al. 1, l) | 22.03.2023 | 01.04.2023 | modifié | RO/AGS 2023-037 |
 | Art. 13 al. 1, n) | 21.12.2022 | 01.01.2023 | modifié | RO/AGS 2022-105 |
