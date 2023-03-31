@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/261"
 title: "Ordinanza del 22 maggio 2002 concernente la libera circolazione delle persone tra la Svizzera e l'Unione europea e i suoi Stati membri, tra la Svizzera e il Regno Unito e tra gli Stati membri dell'Associazione europea di libero scambio (Ordinanza sulla libera circolazione delle persone, OLCP)"
 short: "OLCP"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2002-261-20230101-it-xml-3.xml"
+version: "2023-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20230401/it/xml/fedlex-data-admin-ch-eli-cc-2002-261-20230401-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente la libera circolazione delle persone tra la Svizzera e 
 
 (Ordinanza sulla libera circolazione delle persone, OLCP)[^1]
 
-del 22 maggio 2002 (Stato 1° gennaio 2023)
+del 22 maggio 2002 (Stato 1° aprile 2023)
 
 Il Consiglio federale svizzero,
 
@@ -276,10 +276,10 @@ Per le procedure pendenti al momento dell’entrata in vigore della presente ord
 
 ###### Art. 38[^84] Disciplinamento transitorio (art. 10 dell’Acc. sulla libera circolazione delle persone e art. 26–34 all. I dell’Acc. sulla libera circolazione delle persone)
 
-In applicazione dell’articolo 10 paragrafo 4*d* primo e secondo periodo dell’Accordo sulla libera circolazione delle persone, i contingenti annuali massimi di nuovi permessi rilasciati ai lavoratori (salariati e indipendenti) della Croazia sono fissati provvisoriamente come segue:
+In applicazione dell’articolo 10 paragrafo 4*d* primo e secondo periodo dell’Accordo sulla libera circolazione delle persone, i contingenti annuali massimi di nuovi permessi rilasciati ai lavoratori (salariati e indipendenti) della Croazia sono fissati come segue:
 
-- a. 1007 permessi di soggiorno di breve durata UE/AELS;
-- b. 1150 permessi di dimora UE/AELS.
+- a. 1053 permessi di soggiorno di breve durata UE/AELS;
+- b. 1204 permessi di dimora UE/AELS.
 
 # Sezione 17: Entrata in vigore
 
@@ -315,7 +315,7 @@ La presente ordinanza entra in vigore il 1° giugno 2002.
 [^26]: Nuova espr. giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5533). Di detta mod. é tenuto conto in tutto il presente testo.
 [^27]: Nuovo testo giusta il n. I dell’O del 30 apr. 2014, in vigore dal 1° giu. 2014 (RU 2014 1099).
 [^28]: Nuovo testo giusta il n. I dell’O del 3 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 827).
-[^29]: Introdotto dal n. I dell’O del 2 mag. 2007 (RU 2007 2231). Abrogato dal n. I dell’O del 3 dic. 2021, con vigore effetto dal 1° gen. 2022 (RU 2021 827).
+[^29]: Introdotto dal n. I dell’O del 2 mag. 2007 (RU 2007 2231). Abrogato dal n. I dell’O del 3 dic. 2021, con effetto dal 1° gen. 2022 (RU 2021 827).
 [^30]: Introdotto dal n. I dell’O del 18 feb. 2004 (RU 2004 1569). Nuovo testo giusta il n. I dell’O del 3 dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 827).
 [^31]: Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5533).
 [^32]: RS 142.201
@@ -346,18 +346,18 @@ La presente ordinanza entra in vigore il 1° giugno 2002.
 [^57]: Nuovo testo giusta il n. I dell’O del 18 feb. 2004, in vigore dal 1° giu. 2004 (RU 2004 1569).
 [^58]: Stati membri al momento della firma dell’Acc. del 21 giu. 1999 sulla libera circolazione delle persone.
 [^59]: Nuovo testo giusta il n. I dell’O del 2 nov. 2005, in vigore dal 1° apr. 2006 (RU 2006 923).
-[^60]: Abrogato dal n. I dell’O del 3 dic. 2021, con vigore effetto dal 1° gen. 2022 (RU 2021 827).
+[^60]: Abrogato dal n. I dell’O del 3 dic. 2021, con effetto dal 1° gen. 2022 (RU 2021 827).
 [^61]: Nuovo testo giusta il n. I dell’O del 30 mar. 2011, in vigore dal 1° mag. 2011 (RU 2011 1371).
 [^62]: RS 142.201
 [^63]: Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5533).
 [^64]: Queste direttive possono essere ordinate presso la Conferenza svizzera delle istituzioni dell’azione sociale (CSIAS), Mühlenplatz 3, 3000 Berna 13.
 [^65]: [RU 1965 535,1972 2314 n. III, 1974 1589, 1978 391 n. II 2, 1985 2017, 1986 699, 1996 2466 all. n. 4, 1997 2952, 2000 2687, 2002 701 n. I 6 3371 all. n. 9 3453, 2003 3837 all. n. 4, 2006 979 art. 2 n. 8, 2007 5259 n. IV. RU 2007 6055 art. 35]. Vedi ora la LF del 6 ott. 2006 (RS 831.30).
 [^66]: Nuovo testo giusta il n. I dell’O del 13 mar. 2015, in vigore dal 1° apr. 2015 (RU 2015 849).
-[^67]: Abrogato dal n. I dell’O del 3 dic. 2021, con vigore effetto dal 1° gen. 2022 (RU 2021 827).
+[^67]: Abrogato dal n. I dell’O del 3 dic. 2021, con effetto dal 1° gen. 2022 (RU 2021 827).
 [^68]: Nuovo testo giusta il n. I dell’O del 30 mar. 2011, in vigore dal 1° mag. 2011 (RU 2011 1371).
 [^69]: Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5533).
 [^70]: Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5533).
-[^71]: Abrogato dal n. I dell’O del 3 dic. 2021, con vigore effetto dal 1° gen. 2022 (RU 2021 827).
+[^71]: Abrogato dal n. I dell’O del 3 dic. 2021, con effetto dal 1° gen. 2022 (RU 2021 827).
 [^72]: Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5533).
 [^73]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
 [^74]: RS 142.201
@@ -370,4 +370,4 @@ La presente ordinanza entra in vigore il 1° giugno 2002.
 [^81]: Introdotto dal n. I dell’O del 13 mar. 2009 (RU 2009 1825). Nuovo testo giusta l’all. n. 1 dell’O del 20 set. 2019, in vigore dal 1° nov. 2019 (RU 2019 3041).
 [^82]: [RU 2002 1729]
 [^83]: Le mod. possono essere consultate alla RU 2002 1741.
-[^84]: Nuovo testo giusta il n. I dell’O del 16 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 722).
+[^84]: Nuovo testo giusta il n. I dell’O del 3 mar. 2023, in vigore dal 1° apr. 2023 (RU 2023 123).

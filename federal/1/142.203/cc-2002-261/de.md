@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/261"
 title: "Verordnung vom 22. Mai 2002 über den freien Personenverkehr zwischen der Schweiz und der Europäischen Union und deren Mitgliedstaaten, zwischen der Schweiz und dem Vereinigten Königreich sowie unter den Mitgliedstaaten der Europäischen Freihandelsassoziation (Verordnung über den freien Personenverkehr, VFP)"
 short: "VFP"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2002-261-20230101-de-xml-3.xml"
+version: "2023-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20230401/de/xml/fedlex-data-admin-ch-eli-cc-2002-261-20230401-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Verordnung<br>über den freien Personenverkehr zwischen der Schweiz und der Euro
 
 (Verordnung über den freien Personenverkehr, VFP)[^1]
 
-vom 22. Mai 2002 (Stand am 1. Januar 2023)
+vom 22. Mai 2002 (Stand am 1. April 2023)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf das Ausländer- und Integrationsgesetz vom 16. Dezember 2005[^2] (AIG), <br>in Ausführung des Abkommens vom 21. Juni 1999[^3] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen), <br>des Protokolls vom 4. März 2016[^4] über die Ausdehnung des Freizügigkeitsabkommens auf Kroatien,<br>des Abkommens vom 21. Juni 2001[^5] zur Änderung des Übereinkommens vom <br>4. Januar 1960[^6] zur Errichtung der Europäischen Freihandelsassoziation (EFTA) (EFTA-Übereinkommen),<br>des Abkommens vom 25. Februar 2019[^7] zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland über die Rechte der Bürgerinnen und Bürger infolge des Austritts des Vereinigten Königreichs aus der Europäischen Union und des Wegfalls des Freizügigkeitsabkommens (Abkommen über die erworbenen Rechte),<br>sowie des Abkommens vom 14. Dezember 2020[^8] zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland zur Mobilität von Dienstleistungserbringern (Abkommen über die Mobilität von Dienstleistungserbringern),[^9]
+gestützt auf das Ausländer- und Integrationsgesetz vom 16. Dezember 2005[^2] (AIG), <br>in Ausführung des Abkommens vom 21. Juni 1999[^3] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen), <br>des Protokolls vom 4. März 2016[^4] über die Ausdehnung des Freizügigkeitsabkommens auf Kroatien, <br>des Abkommens vom 21. Juni 2001[^5] zur Änderung des Übereinkommens vom <br>4. Januar 1960[^6] zur Errichtung der Europäischen Freihandelsassoziation (EFTA) (EFTA-Übereinkommen), <br>des Abkommens vom 25. Februar 2019[^7] zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland über die Rechte der Bürgerinnen und Bürger infolge des Austritts des Vereinigten Königreichs aus der Europäischen Union und des Wegfalls des Freizügigkeitsabkommens (Abkommen über die erworbenen Rechte), <br>sowie des Abkommens vom 14. Dezember 2020[^8] zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland zur Mobilität von Dienstleistungserbringern (Abkommen über die Mobilität von Dienstleistungserbringern),[^9]
 
 verordnet:
 
@@ -60,9 +60,7 @@ verordnet:
 
 # 2. Abschnitt: Bewilligungsarten und Ausländerausweise[^24]
 
-###### Art. 4 Kurzaufenthaltsbewilligung EU/EFTA, Aufenthaltsbewilligung EU/EFTA und Grenzgängerbewilligung EU/EFTA (Art. 6, 7, 12, 13, 20 und 24 Anhang I Freizügigkeitsabkommen und
-
-Art. 6, 7, 11, 12, 19 und 23 Anhang K Anlage 1 EFTA-Übereinkommen)<sup>[^25]</sup>
+###### Art. 4 Kurzaufenthaltsbewilligung EU/EFTA, Aufenthaltsbewilligung EU/EFTA und Grenzgängerbewilligung EU/EFTA (Art. 6, 7, 12, 13, 20 und 24 Anhang I Freizügigkeitsabkommen und<br> Art. 6, 7, 11, 12, 19 und 23 Anhang K Anlage 1 EFTA-Übereinkommen)<sup>[^25]</sup>
 
 <sup>1</sup> EU- und EFTA-Angehörigen wird nach den Bestimmungen des Freizügigkeitsabkommens oder des EFTA-Übereinkommens eine Kurzaufenthaltsbewilligung EU/ EFTA, eine Aufenthaltsbewilligung EU/EFTA oder eine Grenzgängerbewilligung EU/EFTA erteilt.
 
@@ -278,10 +276,10 @@ Für Verfahren, die bei Inkrafttreten dieser Verordnung hängig sind, gilt das n
 
 ###### Art. 38[^82] Übergangsregelung (Art. 10 und Anhang I Art. 26–34 Freizügigkeitsabkommen)
 
-In Anwendung von Artikel 10 Absatz 4*d* erster und zweiter Satz des Freizügigkeitsabkommens werden die jährlichen Höchstzahlen der neuen Bewilligungen für Arbeitnehmerinnen und Arbeitnehmer sowie Selbstständige aus Kroatien provisorisch wie folgt festgesetzt:
+In Anwendung von Artikel 10 Absatz 4*d* erster und zweiter Satz des Freizügigkeitsabkommens werden die jährlichen Höchstzahlen der neuen Bewilligungen für Arbeitnehmerinnen und Arbeitnehmer sowie Selbstständige aus Kroatien wie folgt festgesetzt:
 
-- a. 1007 Kurzaufenthaltsbewilligungen EU/EFTA;
-- b. 1150 Aufenthaltsbewilligungen EU/EFTA.
+- a. 1053 Kurzaufenthaltsbewilligungen EU/EFTA;
+- b. 1204 Aufenthaltsbewilligungen EU/EFTA.
 
 # 17. Abschnitt: Inkrafttreten
 
@@ -370,4 +368,4 @@ Diese Verordnung tritt am 1. Juni 2002 in Kraft.
 [^79]: Eingefügt durch Ziff. I der V vom 13. März 2009 (AS 2009 1825). Fassung gemäss Anhang Ziff. 1 der V vom 20. Sept. 2019, in Kraft seit 1. Nov. 2019 (AS 2019 3041).
 [^80]: [AS 2002 1729]
 [^81]: Die Änderungen können unter AS 2002 1741 konsultiert werden.
-[^82]: Fassung gemäss Ziff. I der V vom 16. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 722).
+[^82]: Fassung gemäss Ziff. I der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 123).
