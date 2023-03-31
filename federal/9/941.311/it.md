@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/50/363_375_420"
 title: "Ordinanza dell'8 maggio 1934 sul controllo del commercio in metalli preziosi e in lavori di metalli preziosi (Ordinanza sul controllo dei metalli preziosi, OCMP)"
 short: "OCMP"
 lang: "it"
-version: "2023-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/363_375_420/20230123/it/xml/fedlex-data-admin-ch-eli-cc-50-363_375_420-20230123-it-xml-4.xml"
+version: "2023-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/363_375_420/20230401/it/xml/fedlex-data-admin-ch-eli-cc-50-363_375_420-20230401-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sul controllo del commercio in metalli preziosi <br>e in lavori di
 
 (Ordinanza sul controllo dei metalli preziosi, OCMP)[^1]
 
-dell’8 maggio 1934 (Stato 23 gennaio 2023)
+dell’8 maggio 1934 (Stato 1° aprile 2023)
 
 Il Consiglio federale svizzero,
 
@@ -1303,13 +1303,14 @@ Sono fatti salvi i seguenti trattati internazionali:
 - c. Scambio di lettere del 30 ottobre 1935[^121] tra la Svizzera e la Spagna concernente la punzonatura dei metalli preziosi;
 - d.[^122] Convenzione del 19 giugno 2018[^123] tra il Consiglio federale svizzero e il Governo della Repubblica Francese relativa al riconoscimento reciproco dei marchi ufficiali impressi sui lavori di metalli preziosi e sui lavori plurimetallici;
 - e. Convenzione del 15 gennaio 1970[^124] tra la Confederazione Svizzera e la Repubblica italiana relativa al riconoscimento reciproco dei marchi impressi sui lavori in metalli preziosi;
-- f.[^125] Convenzione del 14 dicembre 2011[^126] tra il Consiglio federale della Confederazione Svizzera e il Governo della Federazione Russa relativa al riconoscimento reciproco dei marchi ufficiali impressi sui lavori di metalli preziosi dell’industria orologiera.
+- f.[^125] Convenzione del 14 dicembre 2011[^126] tra il Consiglio federale della Confederazione Svizzera e il Governo della Federazione Russa relativa al riconoscimento reciproco dei marchi ufficiali impressi sui lavori di metalli preziosi dell’industria orologiera;
+- g.[^127] Convenzione del 29 novembre 2021[^128] tra il Consiglio federale della Confederazione Svizzera e il Governo della Repubblica del Kazakstan relativa al riconoscimento reciproco dei marchi ufficiali impressi sui lavori di metalli preziosi.
 
-###### Art. 127[^127]
+###### Art. 127[^129]
 
 ### 2. Eccezioni
 
-###### Art. 128[^128]
+###### Art. 128[^130]
 
 Anche se non sono conformi alle disposizioni della legge, i seguenti lavori sono ammessi all’importazione:
 
@@ -1317,7 +1318,7 @@ Anche se non sono conformi alle disposizioni della legge, i seguenti lavori sono
 - b. beni di trasloco e di successione;
 - c. effetti personali;
 - d. regali, ricordi, ecc. indirizzati da privati a privati o inviati su domanda di privati;
-- e.[^129] merci importate nel traffico turistico destinate esclusivamente all’uso personale dell’importatore o per regalo;
+- e.[^131] merci importate nel traffico turistico destinate esclusivamente all’uso personale dell’importatore o per regalo;
 - f. distinzioni ottenute all’estero;
 - g. doni di fedeltà di ditte ai loro collaboratori.
 
@@ -1325,13 +1326,13 @@ Anche se non sono conformi alle disposizioni della legge, i seguenti lavori sono
 
 #### a. Uffici di <br>sdoganamento
 
-###### Art. 129[^130]
+###### Art. 129[^132]
 
 La Direzione generale delle dogane decide da quali uffici doganali possono essere importati i lavori soggetti alla legge.
 
 #### b. Dichiarazione d’importazione
 
-###### Art. 130[^131]
+###### Art. 130[^133]
 
 <sup>1</sup> I lavori soggetti alla legge devono essere dichiarati al momento dell’importazione e notificati all’ufficio di controllo competente.
 
@@ -1339,7 +1340,7 @@ La Direzione generale delle dogane decide da quali uffici doganali possono esser
 
 #### c. Sdoganamento
 
-###### Art. 131[^132]
+###### Art. 131[^134]
 
 <sup>1</sup> Al momento del controllo dei lavori importati, gli uffici di controllo possono effettuare le verifiche analitiche necessarie. Gli articoli 43 capoverso 6 e 91–96 sono applicabili.
 
@@ -1349,11 +1350,11 @@ La Direzione generale delle dogane decide da quali uffici doganali possono esser
 
 <sup>4</sup> I lavori conformi alle prescrizioni sono spediti senza indugio e senza spese al destinatario.
 
-###### Art. 132 e 133[^133]
+###### Art. 132 e 133[^135]
 
 ### 4. Importazione temporanea
 
-###### Art. 134[^134]
+###### Art. 134[^136]
 
 I campioni di lavori importati temporaneamente ai sensi dell’articolo 20 capoverso 5 della legge non devono essere conformi alle prescrizioni legali. Per garantire che siano riesportati o messi in regola, può essere richiesto un deposito di garanzia.
 
@@ -1361,7 +1362,7 @@ I campioni di lavori importati temporaneamente ai sensi dell’articolo 20 capov
 
 ### 1. Designazione dei lavori
 
-###### Art. 135[^135]
+###### Art. 135[^137]
 
 <sup>1</sup> I lavori destinati all’esportazione possono essere muniti soltanto delle designazioni prescritte o usuali nel Paese di destinazione, a condizione che la loro composizione corrisponda effettivamente a tali designazioni.
 
@@ -1371,19 +1372,19 @@ I campioni di lavori importati temporaneamente ai sensi dell’articolo 20 capov
 
 #### a. Uffici doganali
 
-###### Art. 136[^136]
+###### Art. 136[^138]
 
 La Direzione generale delle dogane decide da quali uffici doganali possono essere esportati i lavori soggetti alla legge
 
 #### b. Dichiarazione d’esportazione
 
-###### Art. 137[^137]
+###### Art. 137[^139]
 
 I lavori soggetti alla legge devono essere dichiarati al momento dell’esportazione e notificati all’ufficio di controllo competente.
 
 #### c. Esportazione di casse <br>d’orologio non marchiate
 
-###### Art. 138[^138]
+###### Art. 138[^140]
 
 <sup>1</sup> Le casse d’orologio che, conformemente all’articolo 82 capoverso 4, sono spedite temporaneamente all’estero per esservi controllate e marchiate devono essere accompagnate da una carta di passo.
 
@@ -1391,7 +1392,7 @@ I lavori soggetti alla legge devono essere dichiarati al momento dell’esportaz
 
 #### d. Sdogana-mento
 
-###### Art. 139[^139]
+###### Art. 139[^141]
 
 Per il controllo all’esportazione dei lavori soggetti alla legge è applicabile l’articolo 131.
 
@@ -1401,9 +1402,9 @@ Per il controllo all’esportazione dei lavori soggetti alla legge è applicabil
 
 ###### Art. 140
 
-<sup>1</sup> …[^140]
+<sup>1</sup> …[^142]
 
-<sup>2</sup> Invece, i lavori che non sono stati introdotti nella circolazione interna libera e sono rimasti sotto la vigilanza doganale, ma saranno rispediti, non tassati, all’estero con titoli di trasporto svizzeri, non possono essere ammessi all’esportazione se non quando siano adempite le condizioni richieste per l’importazione (art. 126–128; art. 22 cpv. 2 della legge).[^141]
+<sup>2</sup> Invece, i lavori che non sono stati introdotti nella circolazione interna libera e sono rimasti sotto la vigilanza doganale, ma saranno rispediti, non tassati, all’estero con titoli di trasporto svizzeri, non possono essere ammessi all’esportazione se non quando siano adempite le condizioni richieste per l’importazione (art. 126–128; art. 22 cpv. 2 della legge).[^143]
 
 <sup>3</sup> Per stabilire se queste condizioni sono adempite, si applicano per analogia gli articoli 129 a 132.
 
@@ -1411,59 +1412,59 @@ Per il controllo all’esportazione dei lavori soggetti alla legge è applicabil
 
 ###### Art. 141
 
-<sup>1</sup> I lavori importati che sono messi in un deposito doganale aperto o in un deposito franco doganale possono, durante il tempo in cui vi restano, essere muniti, per l’esportazione, delle indicazioni di titolo, marchi d’artefice e menzioni, prescritti dagli articoli 6–9 della legge o essere assoggettati al controllo e alla marchiatura ufficiale.[^142]
+<sup>1</sup> I lavori importati che sono messi in un deposito doganale aperto o in un deposito franco doganale possono, durante il tempo in cui vi restano, essere muniti, per l’esportazione, delle indicazioni di titolo, marchi d’artefice e menzioni, prescritti dagli articoli 6–9 della legge o essere assoggettati al controllo e alla marchiatura ufficiale.[^144]
 
 <sup>2</sup> Sono applicabili per analogia le disposizioni degli articoli 129 a 132.
 
 # Capo settimo: …
 
-###### Art. 142 a 144[^143]
+###### Art. 142 a 144[^145]
 
-###### Art. 144a e 144b [^144]
+###### Art. 144a e 144b [^146]
 
-###### Art. 145 e 146[^145]
+###### Art. 145 e 146[^147]
 
-###### Art. 147[^146]
+###### Art. 147[^148]
 
-###### Art. 148 a 152[^147]
+###### Art. 148 a 152[^149]
 
-###### Art. 153[^148]
+###### Art. 153[^150]
 
-###### Art. 154 a 161[^149]
+###### Art. 154 a 161[^151]
 
-###### Art. 162 e 163[^150]
+###### Art. 162 e 163[^152]
 
-# Capo ottavo: Commercio di prodotti della fusione e di materie da fondere[^151]
+# Capo ottavo: Commercio di prodotti della fusione e di materie da fondere[^153]
 
 ## I. Definizione del carattere industriale
 
-###### Art. 164[^152]
+###### Art. 164[^154]
 
 <sup>1</sup> È considerata industriale la fabbricazione di prodotti della fusione a scopo di rivendita o per conto di terzi.
 
 <sup>2</sup> Non è considerata industriale la fabbricazione di prodotti destinati ad essere utilizzati nella propria azienda.
 
-<sup>3</sup> Per acquisto a titolo professionale si intende l’acquisto di materie da fondere nel quadro di un’attività economica indipendente diretta al conseguimento di un guadagno durevole. È irrilevante se nella fattispecie si tratta di un’attività principale o accessoria.[^153]
+<sup>3</sup> Per acquisto a titolo professionale si intende l’acquisto di materie da fondere nel quadro di un’attività economica indipendente diretta al conseguimento di un guadagno durevole. È irrilevante se nella fattispecie si tratta di un’attività principale o accessoria.[^155]
 
-<sup>4</sup> L’acquisto di materie da fondere non è considerato a titolo professionale se il valore complessivo della merce negoziata è inferiore a 50 000 franchi per anno civile.[^154]
+<sup>4</sup> L’acquisto di materie da fondere non è considerato a titolo professionale se il valore complessivo della merce negoziata è inferiore a 50 000 franchi per anno civile.[^156]
 
 ## II. Patente di fonditore
 
 ### 1. Domanda
 
-###### Art. 165[^155]
+###### Art. 165[^157]
 
 La patente di fonditore deve essere richiesta per scritto all’Ufficio centrale.
 
 ### 2. Condizioni personali
 
-###### Art. 165a[^156]
+###### Art. 165a[^158]
 
 La buona reputazione secondo l’articolo 25 capoversi 2 e 3 della legge va provata mediante la presentazione di un estratto per privati del casellario giudiziale informatizzato VOSTRA.
 
 ### 3. Documenti giustificativi
 
-###### Art. 165b[^157]
+###### Art. 165b[^159]
 
 <sup>1</sup>
 
@@ -1472,8 +1473,8 @@ Per i privati la domanda deve essere corredata da:
 - a. un attestato di domicilio rilasciato dall’autorità comunale;
 - b. un estratto dell’iscrizione nel registro svizzero di commercio;
 - c. un estratto per privati del casellario giudiziale informatizzato VOSTRA;
-- d.[^158] indicazioni su tutte le procedure civili, penali, amministrative, di vigilanza, di esecuzione o di fallimento pendenti o concluse in Svizzera o all’estero, se queste indicazioni possono influenzare la buona reputazione e la garanzia di un’attività commerciale ineccepibile; e
-- e.[^159] un’attestazione delle autorità comunali o cantonali competenti che certifichi la conformità degli impianti e dei locali destinati alla fusione dei metalli preziosi per quanto concerne la protezione dell’ambiente e la protezione antincendio.
+- d.[^160] indicazioni su tutte le procedure civili, penali, amministrative, di vigilanza, di esecuzione o di fallimento pendenti o concluse in Svizzera o all’estero, se queste indicazioni possono influenzare la buona reputazione e la garanzia di un’attività commerciale ineccepibile; e
+- e.[^161] un’attestazione delle autorità comunali o cantonali competenti che certifichi la conformità degli impianti e dei locali destinati alla fusione dei metalli preziosi per quanto concerne la protezione dell’ambiente e la protezione antincendio.
 
 <sup>2</sup>
 
@@ -1481,12 +1482,12 @@ Per le società commerciali e le cooperative nonché le succursali svizzere di s
 
 - a. un estratto dell’iscrizione nel registro svizzero di commercio;
 - b. un estratto per privati del casellario giudiziale informatizzato VOSTRA dei dirigenti e delle persone incaricate delle operazioni commerciali con le materie da fondere e i prodotti della fusione;
-- c.[^160] indicazioni su tutte le procedure civili, penali, amministrative, di vigilanza, di esecuzione o di fallimento pendenti o concluse in Svizzera o all’estero nei confronti delle persone incaricate della gestione nonché delle persone incaricate delle operazioni commerciali con le materie da fondere e i prodotti della fusione, se queste indicazioni possono influenzare la buona reputazione e la garanzia di un’attività commerciale ineccepibile; e
-- d.[^161] un’attestazione delle autorità comunali o cantonali competenti che certifichi la conformità degli impianti e dei locali destinati alla fusione dei metalli preziosi per quanto concerne la protezione dell’ambiente e la protezione antincendio.
+- c.[^162] indicazioni su tutte le procedure civili, penali, amministrative, di vigilanza, di esecuzione o di fallimento pendenti o concluse in Svizzera o all’estero nei confronti delle persone incaricate della gestione nonché delle persone incaricate delle operazioni commerciali con le materie da fondere e i prodotti della fusione, se queste indicazioni possono influenzare la buona reputazione e la garanzia di un’attività commerciale ineccepibile; e
+- d.[^163] un’attestazione delle autorità comunali o cantonali competenti che certifichi la conformità degli impianti e dei locali destinati alla fusione dei metalli preziosi per quanto concerne la protezione dell’ambiente e la protezione antincendio.
 
 ### 4. Decisione
 
-###### Art. 165c[^162]
+###### Art. 165c[^164]
 
 <sup>1</sup> L’Ufficio centrale si accerta che le condizioni per il rilascio della patente di fonditore siano adempiute. Può incaricare gli uffici di controllo di effettuare le necessarie inchieste.
 
@@ -1494,35 +1495,35 @@ Per le società commerciali e le cooperative nonché le succursali svizzere di s
 
 ### 5. Rinnovo
 
-###### Art. 166[^163]
+###### Art. 166[^165]
 
 Per il rinnovo della patente di fonditore, l’Ufficio centrale può richiedere le stesse indicazioni e documenti giustificativi come per il rilascio della patente.
 
 ### 6. Revoca
 
-###### Art. 166a[^164]
+###### Art. 166a[^166]
 
 <sup>1</sup> Se una delle condizioni previste nell’articolo 25 della legge per il rilascio di una patente di fonditore non è più adempiuta o il titolare ha mancato più volte agli obblighi che gli incombono in virtù degli articoli 168–168*c*, l’Ufficio centrale gli revoca la patente di fonditore.
 
 <sup>2</sup> Gli uffici di controllo sono tenuti a comunicare immediatamente all’Ufficio centrale i fatti di questo genere, fornendogli in pari tempo le prove come documenti e testimonianze.
 
-<sup>3</sup> L’Ufficio centrale fa conoscere, per scritto, al titolare della patente di fonditore i motivi della revoca e gli assegna un congruo termine per presentare, pure per scritto, le sue osservazioni.[^165]
+<sup>3</sup> L’Ufficio centrale fa conoscere, per scritto, al titolare della patente di fonditore i motivi della revoca e gli assegna un congruo termine per presentare, pure per scritto, le sue osservazioni.[^167]
 
-<sup>4</sup> Ricevuto che abbia queste osservazioni, l’Ufficio centrale ordina le misure d’inchiesta necessarie e pronuncia la sua decisione. La decisione è comunicata per scritto al titolare della patente di fonditore.[^166]
+<sup>4</sup> Ricevuto che abbia queste osservazioni, l’Ufficio centrale ordina le misure d’inchiesta necessarie e pronuncia la sua decisione. La decisione è comunicata per scritto al titolare della patente di fonditore.[^168]
 
 ### 7. Pubblicazione
 
-###### Art. 166b[^167]
+###### Art. 166b[^169]
 
 Nella pubblicazione sul Foglio ufficiale svizzero di commercio del rilascio o della revoca della patente di fonditore devono essere indicati esattamente il titolare della patente di fonditore e, quando si tratti di società commerciali o cooperative, gli organi dirigenti e i locali commerciali.
 
-###### Art. 167[^168]
+###### Art. 167[^170]
 
 ## III. Esercizio della professione a cui autorizza la patente di fonditore
 
-### 1. Obblighi generali[^169]
+### 1. Obblighi generali[^171]
 
-###### Art. 168[^170]
+###### Art. 168[^172]
 
 <sup>1</sup> Nell’esercizio della sua attività commerciale, il titolare di una patente di fonditore deve uniformarsi scrupolosamente alle disposizioni della legge e alle prescrizioni esecutive, come pure alle istruzioni speciali dell’Ufficio centrale, ed evitare tutto quello che potrebbe incitare terzi a commettere un’infrazione.
 
@@ -1530,31 +1531,31 @@ Nella pubblicazione sul Foglio ufficiale svizzero di commercio del rilascio o de
 
 ### 2. Accettazione di materie da fondere
 
-###### Art. 168a[^171]
+###### Art. 168a[^173]
 
 <sup>1</sup> Il titolare di una patente di fonditore non deve accettare materie da fondere se non da persone che siano in grado di provare la loro qualità di legittimi possessori.
 
 <sup>2</sup> L’identità di colui che presenta la merce deve essere verificata mediante un documento probante come il passaporto o la carta d’identità.
 
-<sup>3</sup> Se vi sono dubbi sulla provenienza dei lavori o se le offerte provengono da sconosciuti, il titolare della patente di fonditore è tenuto a chiarire in modo particolarmente accurato la provenienza delle materie da fondere*.*[^172]
+<sup>3</sup> Se vi sono dubbi sulla provenienza dei lavori o se le offerte provengono da sconosciuti, il titolare della patente di fonditore è tenuto a chiarire in modo particolarmente accurato la provenienza delle materie da fondere*.*[^174]
 
-<sup>4</sup> Per ciò che concerne l’obbligo che il titolare di una patente di fonditore ha di denunziare le infrazioni alle leggi penali cantonali, sono applicabili le prescrizioni cantonali. Le infrazioni alle disposizioni del diritto federale saranno denunziate all’Ufficio centrale, all’ufficio di controllo interessato o all’ufficio doganale più vicino. Per il resto si applicano le disposizioni della legge del 10 ottobre 1997[^173] sul riciclaggio di denaro.
+<sup>4</sup> Per ciò che concerne l’obbligo che il titolare di una patente di fonditore ha di denunziare le infrazioni alle leggi penali cantonali, sono applicabili le prescrizioni cantonali. Le infrazioni alle disposizioni del diritto federale saranno denunziate all’Ufficio centrale, all’ufficio di controllo interessato o all’ufficio doganale più vicino. Per il resto si applicano le disposizioni della legge del 10 ottobre 1997[^175] sul riciclaggio di denaro.
 
 <sup>5</sup> Quando si sospetti che la persona che offre materie da fondere e prodotti della fusione li abbia acquistati illecitamente, si avvertirà subito le autorità di polizia competenti chiedendo loro istruzioni.
 
 ### 3. Provvedimenti organizzativi e documentazione
 
-###### Art. 168b[^174]
+###### Art. 168b[^176]
 
-<sup>1</sup> Il titolare della patente di fonditore prende nella sua azienda i provvedimenti organizzativi necessari per impedire la fusione di materie da fondere di provenienza illecita. Vigila affinché i controlli siano effettuati e provvede a un’appropriata sorveglianza interna e a un’adeguata formazione del personale.[^175]
+<sup>1</sup> Il titolare della patente di fonditore prende nella sua azienda i provvedimenti organizzativi necessari per impedire la fusione di materie da fondere di provenienza illecita. Vigila affinché i controlli siano effettuati e provvede a un’appropriata sorveglianza interna e a un’adeguata formazione del personale.[^177]
 
-<sup>2</sup> In caso di obbligo di chiarire in modo più approfondito la provenienza dei lavori in applicazione dell’articolo 168*a* capoverso 3, il tiolare della patente di fonditore deve conservare i lavori nello stato in cui si trovano fino al chiarimento del caso.[^176]
+<sup>2</sup> In caso di obbligo di chiarire in modo più approfondito la provenienza dei lavori in applicazione dell’articolo 168*a* capoverso 3, il tiolare della patente di fonditore deve conservare i lavori nello stato in cui si trovano fino al chiarimento del caso.[^178]
 
 <sup>3</sup> I documenti sul commercio di materie da fondere e prodotti della fusione devono essere conservati per dieci anni.
 
 ## IV. Contabilità
 
-###### Art. 168c[^177]
+###### Art. 168c[^179]
 
 <sup>1</sup> Il titolare di una patente di fonditore deve tenere una contabilità dei suoi acquisti di materie da fondere e prodotti della fusione.
 
@@ -1572,11 +1573,11 @@ La contabilità deve contenere almeno le seguenti indicazioni:
 
 <sup>3</sup> Le disposizioni dell’articolo 33 sono pure applicabili ai saggiatori del commercio che sono titolari della patente di fonditore.
 
-<sup>4</sup> Rimane salvo l’obbligo di tenere una contabilità commerciale secondo le prescrizioni del Codice delle obbligazioni[^178].
+<sup>4</sup> Rimane salvo l’obbligo di tenere una contabilità commerciale secondo le prescrizioni del Codice delle obbligazioni[^180].
 
 ## V. Vigilanza
 
-###### Art. 168d[^179]
+###### Art. 168d[^181]
 
 <sup>1</sup> L’Ufficio centrale tiene un registro dei titolari di patenti di fonditore e ne pubblica periodicamente il contenuto.
 
@@ -1584,31 +1585,31 @@ La contabilità deve contenere almeno le seguenti indicazioni:
 
 <sup>3</sup> Gli organi di controllo hanno il diritto di consultare i documenti d’affari, la contabilità commerciale e di controllare le partite di merce.
 
-## VI.[^180] Marchio di fonditore
+## VI.[^182] Marchio di fonditore
 
-###### Art. 169[^181]
+###### Art. 169[^183]
 
-<sup>1</sup> Il marchio di fonditore è costituito dal nome del titolare, per esteso o abbreviato, inquadrato, e dal termine «fonditore». Se il fonditore è anche titolare di un’autorizzazione di esercitare la professione, può depositare un marchio combinato di saggiatore-fonditore.[^182]
+<sup>1</sup> Il marchio di fonditore è costituito dal nome del titolare, per esteso o abbreviato, inquadrato, e dal termine «fonditore». Se il fonditore è anche titolare di un’autorizzazione di esercitare la professione, può depositare un marchio combinato di saggiatore-fonditore.[^184]
 
 <sup>2</sup> Per la registrazione del marchio di fonditore, sono applicabili per analogia le prescrizioni secondo il capo 4 per la registrazione di un marchio d’artefice. Il marchio di fonditore ha la stessa durata di validità della patente di fonditore.
 
 <sup>3</sup> La domanda di registrazione per un marchio di fonditore deve essere presentata insieme alla domanda per la patente di fonditore. Il richiedente può chiedere la registrazione di più marchi di fonditore.
 
-###### Art. 170[^183]
+###### Art. 170[^185]
 
-## VII.[^184] Patente individuale di fonditore
+## VII.[^186] Patente individuale di fonditore
 
 ### 1. Patente
 
-###### Art. 171[^185]
+###### Art. 171[^187]
 
 <sup>1</sup> I fabbricanti che fondono i loro cascami di fabbricazione per la vendita devono essere titolari di una patente individuale di fonditore. Non possono effettuare fusioni per conto di terzi.
 
 <sup>2</sup> I prodotti della fusione destinati ad essere controllati o venduti, provenienti da titolari di una patente individuale di fonditore, devono essere contrassegnati dal marchio individuale di fonditore.
 
-### 2.[^186] Marchio individuale di fonditore
+### 2.[^188] Marchio individuale di fonditore
 
-###### Art. 172[^187]
+###### Art. 172[^189]
 
 <sup>1</sup> Il marchio individuale di fonditore non deve contenere il termine «fonditore».
 
@@ -1620,7 +1621,7 @@ La contabilità deve contenere almeno le seguenti indicazioni:
 
 ### 1. Registrazione o autorizzazione
 
-###### Art. 172a[^188]
+###### Art. 172a[^190]
 
 VIII. Patente di acquirente
 
@@ -1628,7 +1629,7 @@ La domanda di registrazione o di autorizzazione per l’acquisto a titolo profes
 
 ### 2. Documenti giustificativi
 
-###### Art. 172b[^189]
+###### Art. 172b[^191]
 
 <sup>1</sup> La garanzia di un’attività commerciale ineccepibile di cui all’articolo 31*a* capoverso 3 della legge deve essere provata per scritto.
 
@@ -1652,13 +1653,13 @@ Per le società straniere la domanda deve essere corredata da:
 
 ### 3. Rilascio, rinnovo, revoca e pubblicazione
 
-###### Art. 172c[^190]
+###### Art. 172c[^192]
 
 l rilascio, al rinnovo, alla revoca e alla pubblicazione della patente di acquirente si applicano per analogia gli articoli 165*c*, 166, 166*a* e 166*b.*
 
 ### 1. Obblighi generali
 
-###### Art. 172d[^191]
+###### Art. 172d[^193]
 
 IX. Obblighi per l’acquisto a titolo professionale di materie da fondere
 
@@ -1666,7 +1667,7 @@ L’articolo 168 si applica per analogia agli acquirenti registrati e ai titolar
 
 ### 2. Obblighi di diligenza e di documentazione
 
-###### Art. 172e [^192]
+###### Art. 172e [^194]
 
 <sup>1</sup> Gli articoli 168*a* e 168*b* si applicano per analogia all’accettazione di materie da fondere sia da parte degli acquirenti registrati sia da parte dei titolari di una patente di acquirente.
 
@@ -1683,37 +1684,37 @@ Gli acquisti devono essere documentati in forma adeguata. A tal fine devono esse
 
 ### X. Vigilanza
 
-###### Art. 172f [^193]
+###### Art. 172f [^195]
 
 Alla vigilanza da parte dell’Ufficio centrale si applica per analogia l’articolo 168*d*.
 
-### 1. Condizioni[^194]
+### 1. Condizioni[^196]
 
 ###### Art. 173
 
 XI. Saggio dei prodotti della fusione
 
-<sup>1</sup> I prodotti della fusione destinati ad essere rivenduti devono essere controllati. Quest’operazione è attestata con l’apposizione del marchio di un ufficio di controllo (numero 4 dell’allegato) o di un saggiatore del commercio.[^195]
+<sup>1</sup> I prodotti della fusione destinati ad essere rivenduti devono essere controllati. Quest’operazione è attestata con l’apposizione del marchio di un ufficio di controllo (numero 4 dell’allegato) o di un saggiatore del commercio.[^197]
 
-<sup>2</sup> L’apposizione dell’indicazione del titolo da parte del titolare della patente di fonditore stesso non è ammessa se non quando quest’ultimo possiede pure un’autorizzazione di esercitare la professione.[^196]
+<sup>2</sup> L’apposizione dell’indicazione del titolo da parte del titolare della patente di fonditore stesso non è ammessa se non quando quest’ultimo possiede pure un’autorizzazione di esercitare la professione.[^198]
 
-### 2. Procedimento[^197]
+### 2. Procedimento[^199]
 
 ###### Art. 174
 
 <sup>1</sup> Il saggio ha per iscopo di determinare il titolo reale dei prodotti della fusione (art. 32 cpv. 2 L).
 
-<sup>2</sup> Alle modalità di quest’operazione si applicano per analogia gli articoli 91, 93 e 95.[^198]
+<sup>2</sup> Alle modalità di quest’operazione si applicano per analogia gli articoli 91, 93 e 95.[^200]
 
 <sup>3</sup> Il titolo è indicato in millesimi e in frazioni di millesimi.
 
 <sup>4</sup> Il titolo è scolpito su ciascun prodotto della fusione se la sua grandezza lo permette. Esso è garantito dal marchio dell’ufficio di controllo o del saggiatore del commercio.
 
-### 3.[^199] Operazioni
+### 3.[^201] Operazioni
 
 #### a. Verifica della provenienza
 
-###### Art. 175[^200]
+###### Art. 175[^202]
 
 <sup>1</sup> I prodotti della fusione presentati per il controllo ad un ufficio di controllo o ad un saggiatore del commercio devono essere iscritti nel registro delle operazioni o nella contabilità. Ne è rilasciata ricevuta al commerciante.
 
@@ -1729,11 +1730,11 @@ XI. Saggio dei prodotti della fusione
 
 <sup>2</sup> Il saggio e la segnatura si fanno conformemente all’articolo 174.
 
-<sup>3</sup> …[^201]
+<sup>3</sup> …[^203]
 
 #### c. Controperizia
 
-###### Art. 177[^202]
+###### Art. 177[^204]
 
 <sup>1</sup> Il possessore dei prodotti della fusione che non è d’accordo circa l’indicazione del titolo scolpita, egli può chiedere una controperizia all’Ufficio centrale.
 
@@ -1745,9 +1746,9 @@ XI. Saggio dei prodotti della fusione
 
 <sup>5</sup> Se si è dovuta rettificare l’indicazione del titolo, chi ha compiuto il primo controllo sopporta le spese della controperizia.
 
-### 4. Riconoscimento delle determinazioni di titolo estere[^203]
+### 4. Riconoscimento delle determinazioni di titolo estere[^205]
 
-###### Art. 178[^204]
+###### Art. 178[^206]
 
 <sup>1</sup> Le determinazioni del titolo di prodotti della fusione eseguite all’estero sono riconosciute in Svizzera soltanto se provengono da un saggiatore-fonditore riconosciuto o se i prodotti della fusione sono considerati metalli preziosi bancari.
 
@@ -1769,11 +1770,11 @@ Sono considerati metalli preziosi bancari:
 
 ## I. Denunzia dei reati
 
-### 1.[^205] Da parte dei titolari di una patente del fonditori e del saggiatori del commercio
+### 1.[^207] Da parte dei titolari di una patente del fonditori e del saggiatori del commercio
 
 ###### Art. 179
 
-<sup>1</sup> I titolari di una patente di fonditore, come pure i saggiatori del commercio, sono tenuti a denunziare al prossimo ufficio di controllo ogni infrazione alle disposizioni della legge, di cui vengono a conoscenza.[^206]
+<sup>1</sup> I titolari di una patente di fonditore, come pure i saggiatori del commercio, sono tenuti a denunziare al prossimo ufficio di controllo ogni infrazione alle disposizioni della legge, di cui vengono a conoscenza.[^208]
 
 <sup>2</sup> La denunzia sarà accompagnata da un’esposizione dei fatti il più possibile esatta e, dato il caso, dell’indicazione delle prove. Dei moduli stampati sono messi a disposizione dei denunzianti.
 
@@ -1785,9 +1786,9 @@ Sono considerati metalli preziosi bancari:
 
 <sup>1</sup> Gli uffici di controllo sono tenuti a denunziare all’Ufficio centrale tutte le infrazioni alle disposizioni della legge di cui vengono a conoscenza. È applicabile per analogia l’articolo 179.
 
-<sup>2</sup> Le denunzie emananti da titolari di una patente di fonditore, come pure quelle dei saggiatori del commercio sono riscontrate e, per quanto possibile, completate dall’ufficio di controllo, poi trasmesse all’Ufficio centrale.[^207]
+<sup>2</sup> Le denunzie emananti da titolari di una patente di fonditore, come pure quelle dei saggiatori del commercio sono riscontrate e, per quanto possibile, completate dall’ufficio di controllo, poi trasmesse all’Ufficio centrale.[^209]
 
-<sup>3</sup> L’obbligo di denunciare le infrazioni ai sensi del capoverso 1 si applica pure agli uffici doganali.[^208]
+<sup>3</sup> L’obbligo di denunciare le infrazioni ai sensi del capoverso 1 si applica pure agli uffici doganali.[^210]
 
 ## II. Constatazione dei reati e <br>inchieste
 
@@ -1797,7 +1798,7 @@ Sono considerati metalli preziosi bancari:
 
 <sup>2</sup> L’Ufficio centrale procede nella stessa guisa quando gli sono segnalate delle contravvenzioni alle leggi penali.
 
-###### Art. 182[^209]
+###### Art. 182[^211]
 
 # Capo decimo: Ricorso
 
@@ -1805,27 +1806,27 @@ Sono considerati metalli preziosi bancari:
 
 ###### Art. 183
 
-<sup>1</sup> …[^210]
+<sup>1</sup> …[^212]
 
-<sup>2</sup> Non è dato ricorso contro gli uffici di controllo e i saggiatori del commercio che posseggono anche una patente di fonditore, per atti relativi ad operazioni di fusione eseguite per conto di terzi; non si può ricorrere neppure contro gli atti dei titolari di una patente di fonditore. In questo caso le vertenze saranno giudicate dai tribunali civili competenti, conformemente alle regole della procedura.[^211]
+<sup>2</sup> Non è dato ricorso contro gli uffici di controllo e i saggiatori del commercio che posseggono anche una patente di fonditore, per atti relativi ad operazioni di fusione eseguite per conto di terzi; non si può ricorrere neppure contro gli atti dei titolari di una patente di fonditore. In questo caso le vertenze saranno giudicate dai tribunali civili competenti, conformemente alle regole della procedura.[^213]
 
-###### Art. 184 e 185[^212]
+###### Art. 184 e 185[^214]
 
-# Capo undecimo: Tasse[^213]
+# Capo undecimo: Tasse[^215]
 
 ## I. Tasse
 
-###### Art. 186[^214]
+###### Art. 186[^216]
 
 <sup>1</sup> L’Ufficio centrale e gli uffici di controllo riscuotono tasse per le loro prestazioni e le loro decisioni.
 
 <sup>2</sup> I saggiatori riscuotono tasse per le determinazioni di titolo effettuate.
 
-<sup>3</sup> Le tasse sono stabilite nell’ordinanza del 17 agosto 2005[^215] sulla tariffa del controllo dei metalli preziosi.[^216]
+<sup>3</sup> Le tasse sono stabilite nell’ordinanza del 17 agosto 2005[^217] sulla tariffa del controllo dei metalli preziosi.[^218]
 
 <sup>4</sup> Gli uffici di controllo cantonali e i saggiatori del commercio incassano le tasse da loro riscosse.
 
-###### Art. 187 a 189[^217]
+###### Art. 187 a 189[^219]
 
 ## II. Entrata in vigore e abrogazione di disposizioni precedenti
 
@@ -1835,37 +1836,37 @@ Sono considerati metalli preziosi bancari:
 
 <sup>2</sup> A contare da questa data sono abrogate tutte le prescrizioni contrarie, particolarmente i decreti e regolamenti seguenti:
 
-Regolamento d’esecuzione del 15 novembre 1892[^218] concernente il controllo e la garanzia del titolo dei lavori d’oro e d’argento.
+Regolamento d’esecuzione del 15 novembre 1892[^220] concernente il controllo e la garanzia del titolo dei lavori d’oro e d’argento.
 
-Decreto del Consiglio federale del 25 novembre 1892[^219] sulla organizzazione e le attribuzioni dell’ufficio federale per le materie d’oro e d’argento.
+Decreto del Consiglio federale del 25 novembre 1892[^221] sulla organizzazione e le attribuzioni dell’ufficio federale per le materie d’oro e d’argento.
 
-Decreto del Consiglio federale dell’8 giugno 1896[^220] concernente la bollatura delle casse d’orologio destinate alla Russia.
+Decreto del Consiglio federale dell’8 giugno 1896[^222] concernente la bollatura delle casse d’orologio destinate alla Russia.
 
-Decreto del Consiglio federale del 23 ottobre 1906[^221] concernente il controllo delle casse d’orologio d’oro del titolo di 14 carati a destinazione dell’Austria-Ungheria.
+Decreto del Consiglio federale del 23 ottobre 1906[^223] concernente il controllo delle casse d’orologio d’oro del titolo di 14 carati a destinazione dell’Austria-Ungheria.
 
-Decreto del Consiglio federale del 10 febbraio 1914[^222] sul controllo dei lavori di platino.
+Decreto del Consiglio federale del 10 febbraio 1914[^224] sul controllo dei lavori di platino.
 
-Decreto del Consiglio federale dell’8 settembre 1916[^223] concernente l’esecuzione dell’articolo 1 della legge federale per il controllo e la garanzia del titolo dei lavori d’oro e d’argento.
+Decreto del Consiglio federale dell’8 settembre 1916[^225] concernente l’esecuzione dell’articolo 1 della legge federale per il controllo e la garanzia del titolo dei lavori d’oro e d’argento.
 
-Decreto del Consiglio federale del 2 febbraio 1917[^224] sul controllo obbligatorio dei lavori di platino.
+Decreto del Consiglio federale del 2 febbraio 1917[^226] sul controllo obbligatorio dei lavori di platino.
 
-Decreto del Consiglio federale del 16 giugno 1917[^225] sul controllo dei lavori d’oro, d’argento e di platino importati.
+Decreto del Consiglio federale del 16 giugno 1917[^227] sul controllo dei lavori d’oro, d’argento e di platino importati.
 
-Decreto del Consiglio federale del 2 luglio 1918[^226] concernente le tasse per il saggio e il controllo dei lavori d’oro , d’argento e di platino.
+Decreto del Consiglio federale del 2 luglio 1918[^228] concernente le tasse per il saggio e il controllo dei lavori d’oro , d’argento e di platino.
 
-Decreto del Consiglio federale del 31 marzo 1924[^227] concernente la bollatura ufficiale facoltativa delle casse d’orologio dôro di titoli inferiori ai legali.
+Decreto del Consiglio federale del 31 marzo 1924[^229] concernente la bollatura ufficiale facoltativa delle casse d’orologio dôro di titoli inferiori ai legali.
 
-Decreto del Consiglio federale del 15 febbraio 1929[^228] concernente le tasse di marchiatura all’importazione dei lavori d’oro, d’argento e di platino di fabbricazione estera.
+Decreto del Consiglio federale del 15 febbraio 1929[^230] concernente le tasse di marchiatura all’importazione dei lavori d’oro, d’argento e di platino di fabbricazione estera.
 
-Decreto del Consiglio federale del 2 luglio 1929[^229] sui lavori placcati o doppiati d’oro.
+Decreto del Consiglio federale del 2 luglio 1929[^231] sui lavori placcati o doppiati d’oro.
 
-Decreto del Consiglio federale del 29 novembre 1932[^230] sulle casse d’orologio placcate o doppiate d’oro.
+Decreto del Consiglio federale del 29 novembre 1932[^232] sulle casse d’orologio placcate o doppiate d’oro.
 
-Regolamento del 29 ottobre 1886[^231] per l’esecuzione della legge federale sul commercio dei cascami d’oro e d’argento.
+Regolamento del 29 ottobre 1886[^233] per l’esecuzione della legge federale sul commercio dei cascami d’oro e d’argento.
 
-Decreto del Consiglio federale del 13 marzo 1916[^232] concernente il commercio dei cascami d’oro, d’argento e di platino.
+Decreto del Consiglio federale del 13 marzo 1916[^234] concernente il commercio dei cascami d’oro, d’argento e di platino.
 
-# Disposizione finale della modifica del 19 giugno 1995[^233]
+# Disposizione finale della modifica del 19 giugno 1995[^235]
 
 I lavori di metalli preziosi che sono conformi alle nuove prescrizioni ma recano ancora un vecchio marchio ufficiale possono essere messi in commercio.
 
@@ -2071,110 +2072,112 @@ Uffici cantonali di controllo:
 [^124]: RS 0.941.345.4
 [^125]: Introdotta dal n. I dell’O del 2 nov. 2011, in vigore dal 2 ago. 2013 (RU 2013 2345).
 [^126]: RS 0.941.366.5
-[^127]: Abrogato dal n. I dell’O del 19 giu. 1995, con effetto dal 1° ago. 1995 (RU 1995 3113).
-[^128]: Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995 (RU 1995 3113).
-[^129]: Nuovo testo giusta l’all. 4 n. 62 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^127]: Introdotta dal n. I dell’O del 10 nov. 2021, in vigore dal 1° apr. 2023 (RU 2023 166).
+[^128]: RS 0.941.347.0
+[^129]: Abrogato dal n. I dell’O del 19 giu. 1995, con effetto dal 1° ago. 1995 (RU 1995 3113).
 [^130]: Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995 (RU 1995 3113).
-[^131]: Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995 (RU 1995 3113).
+[^131]: Nuovo testo giusta l’all. 4 n. 62 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
 [^132]: Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995 (RU 1995 3113).
-[^133]: Abrogati dal n. I dell’O del 19 giu. 1995, con effetto dal 1° ago. 1995 (RU 1995 3113).
+[^133]: Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995 (RU 1995 3113).
 [^134]: Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995 (RU 1995 3113).
-[^135]: Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995 (RU 1995 3113).
-[^136]: Nuovo testo giusta l’all. 4 n. 62 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^135]: Abrogati dal n. I dell’O del 19 giu. 1995, con effetto dal 1° ago. 1995 (RU 1995 3113).
+[^136]: Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995 (RU 1995 3113).
 [^137]: Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995 (RU 1995 3113).
-[^138]: Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995 (RU 1995 3113).
+[^138]: Nuovo testo giusta l’all. 4 n. 62 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
 [^139]: Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995 (RU 1995 3113).
-[^140]: Abrogato dal n. I dell’O del 17 feb. 1993, con effetto dal 1° apr. 1995 (RU 1993 984).
-[^141]: Nuovo testo giusta l’all. 4 n. 62 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
-[^142]: Nuovo testo giusta l’all. 4 n. 62 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
-[^143]: Abrogati dal n. I dell’O del 26 mag. 2010, con effetto dal 1° lug. 2010 (RU 2010 2219).
-[^144]: Introdotti dal n. I dell’O del 19 giu. 1995 (RU 1995 3113). Abrogati dal n. I dell’O del 26 mag. 2010, con effetto dal 1° lug. 2010 (RU 2010 2219).
+[^140]: Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995 (RU 1995 3113).
+[^141]: Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995 (RU 1995 3113).
+[^142]: Abrogato dal n. I dell’O del 17 feb. 1993, con effetto dal 1° apr. 1995 (RU 1993 984).
+[^143]: Nuovo testo giusta l’all. 4 n. 62 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^144]: Nuovo testo giusta l’all. 4 n. 62 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
 [^145]: Abrogati dal n. I dell’O del 26 mag. 2010, con effetto dal 1° lug. 2010 (RU 2010 2219).
-[^146]: Abrogato dal n. I dell’O del 19 giu. 1995, con effetto dal 1° ago. 1995 (RU 1995 3113).
+[^146]: Introdotti dal n. I dell’O del 19 giu. 1995 (RU 1995 3113). Abrogati dal n. I dell’O del 26 mag. 2010, con effetto dal 1° lug. 2010 (RU 2010 2219).
 [^147]: Abrogati dal n. I dell’O del 26 mag. 2010, con effetto dal 1° lug. 2010 (RU 2010 2219).
 [^148]: Abrogato dal n. I dell’O del 19 giu. 1995, con effetto dal 1° ago. 1995 (RU 1995 3113).
 [^149]: Abrogati dal n. I dell’O del 26 mag. 2010, con effetto dal 1° lug. 2010 (RU 2010 2219).
-[^150]: Abrogati dal n. I dell’O del 19 giu. 1995, con effetto dal 1° ago. 1995 (RU 1995 3113).
-[^151]: Nuovo testo giusta l’all. n. 4 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
-[^152]: Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995 (RU 1995 3113).
-[^153]: Introdotto dall’all. n. 4 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
-[^154]: Introdotto dall’all. n. 4 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
-[^155]: Nuovo testo giusta il n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).
-[^156]: Introdotto dal n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).
-[^157]: Introdotto dal n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).
-[^158]: Nuovo testo giusta l’all. n. 4 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
-[^159]: Introdotta dall’all. n. 4 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^150]: Abrogato dal n. I dell’O del 19 giu. 1995, con effetto dal 1° ago. 1995 (RU 1995 3113).
+[^151]: Abrogati dal n. I dell’O del 26 mag. 2010, con effetto dal 1° lug. 2010 (RU 2010 2219).
+[^152]: Abrogati dal n. I dell’O del 19 giu. 1995, con effetto dal 1° ago. 1995 (RU 1995 3113).
+[^153]: Nuovo testo giusta l’all. n. 4 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^154]: Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995 (RU 1995 3113).
+[^155]: Introdotto dall’all. n. 4 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^156]: Introdotto dall’all. n. 4 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^157]: Nuovo testo giusta il n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).
+[^158]: Introdotto dal n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).
+[^159]: Introdotto dal n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).
 [^160]: Nuovo testo giusta l’all. n. 4 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
 [^161]: Introdotta dall’all. n. 4 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
-[^162]: Introdotto dal n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).
-[^163]: Nuovo testo giusta il n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).
+[^162]: Nuovo testo giusta l’all. n. 4 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^163]: Introdotta dall’all. n. 4 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
 [^164]: Introdotto dal n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).
-[^165]: Nuovo testo giusta l’all. n. 4 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
-[^166]: Nuovo testo giusta l’all. n. 4 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
-[^167]: Introdotto dal n. I dell’O del 26 mag. 2010 (RU 2010 2219). Nuovo testo giusta l’all. n. 4 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
-[^168]: Abrogato dal n. I dell’O del 26 mag. 2010, con effetto dal 1° lug. 2010 (RU 2010 2219).
-[^169]: Nuovo testo giusta l’all. n. 4 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
-[^170]: Nuovo testo giusta il n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).
-[^171]: Introdotto dal n. I dell’O del 19 giu. 1995 (RU 1995 3113). Nuovo testo giusta il n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).
-[^172]: Nuovo testo giusta l’all. n. 4 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
-[^173]: RS 955.0
-[^174]: Introdotto dal n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).
-[^175]: Nuovo testo giusta l’all. n. 4 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
-[^176]: Nuovo testo giusta l’all. n. 4 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
-[^177]: Introdotto dal n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).
-[^178]: RS 220
+[^165]: Nuovo testo giusta il n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).
+[^166]: Introdotto dal n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).
+[^167]: Nuovo testo giusta l’all. n. 4 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^168]: Nuovo testo giusta l’all. n. 4 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^169]: Introdotto dal n. I dell’O del 26 mag. 2010 (RU 2010 2219). Nuovo testo giusta l’all. n. 4 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^170]: Abrogato dal n. I dell’O del 26 mag. 2010, con effetto dal 1° lug. 2010 (RU 2010 2219).
+[^171]: Nuovo testo giusta l’all. n. 4 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^172]: Nuovo testo giusta il n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).
+[^173]: Introdotto dal n. I dell’O del 19 giu. 1995 (RU 1995 3113). Nuovo testo giusta il n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).
+[^174]: Nuovo testo giusta l’all. n. 4 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^175]: RS 955.0
+[^176]: Introdotto dal n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).
+[^177]: Nuovo testo giusta l’all. n. 4 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^178]: Nuovo testo giusta l’all. n. 4 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
 [^179]: Introdotto dal n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).
-[^180]: Nuovo testo giusta il n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).
-[^181]: Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995 (RU 1995 3113).
-[^182]: Nuovo testo giusta l’all. n. 4 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
-[^183]: Abrogato dal n. I dell’O del 19 giu. 1995, con effetto dal 1° ago. 1995 (RU 1995 3113).
-[^184]: Nuovo testo giusta il n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).
-[^185]: Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995 (RU 1995 3113).
+[^180]: RS 220
+[^181]: Introdotto dal n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).
+[^182]: Nuovo testo giusta il n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).
+[^183]: Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995 (RU 1995 3113).
+[^184]: Nuovo testo giusta l’all. n. 4 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^185]: Abrogato dal n. I dell’O del 19 giu. 1995, con effetto dal 1° ago. 1995 (RU 1995 3113).
 [^186]: Nuovo testo giusta il n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).
 [^187]: Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995 (RU 1995 3113).
-[^188]: Introdotto dall’all. n. 4 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
-[^189]: Introdotto dall’all. n. 4 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^188]: Nuovo testo giusta il n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).
+[^189]: Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995 (RU 1995 3113).
 [^190]: Introdotto dall’all. n. 4 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
 [^191]: Introdotto dall’all. n. 4 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
 [^192]: Introdotto dall’all. n. 4 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
 [^193]: Introdotto dall’all. n. 4 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
-[^194]: Nuovo testo giusta l’all. n. 4 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
-[^195]: Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995 (RU 1995 3113).
+[^194]: Introdotto dall’all. n. 4 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
+[^195]: Introdotto dall’all. n. 4 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
 [^196]: Nuovo testo giusta l’all. n. 4 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
-[^197]: Nuovo testo giusta il n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).
-[^198]: Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995 (RU 1995 3113).
+[^197]: Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995 (RU 1995 3113).
+[^198]: Nuovo testo giusta l’all. n. 4 dell’O del 31 ago. 2022, in vigore dal 1° gen. 2023 (RU 2022 552).
 [^199]: Nuovo testo giusta il n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).
 [^200]: Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995 (RU 1995 3113).
-[^201]: Abrogato dal n. I dell’O del 19 giu. 1995, con effetto dal 1° ago. 1995 (RU 1995 3113).
+[^201]: Nuovo testo giusta il n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).
 [^202]: Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995 (RU 1995 3113).
-[^203]: Nuovo testo giusta il n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).
-[^204]: Nuovo testo giusta il n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).
+[^203]: Abrogato dal n. I dell’O del 19 giu. 1995, con effetto dal 1° ago. 1995 (RU 1995 3113).
+[^204]: Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995 (RU 1995 3113).
 [^205]: Nuovo testo giusta il n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).
 [^206]: Nuovo testo giusta il n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).
 [^207]: Nuovo testo giusta il n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).
-[^208]: Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995 (RU 1995 3113).
-[^209]: Abrogato dall’O del 25 nov. 1974, con effetto dal 1° gen. 1975 (RU 1974 1984).
-[^210]: Abrogato dal n. I dell’O del 19 giu. 1995, con effetto dal 1° ago. 1995 (RU 1995 3113).
-[^211]: Nuovo testo giusta il n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).
-[^212]: Abrogati dal n. I dell’O del 19 giu. 1995, con effetto dal 1° ago. 1995 (RU 1995 3113).
-[^213]: Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995 (RU 1995 3113).
-[^214]: Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995 (RU 1995 3113).
-[^215]: [RU 2005 4317, 2010 2219n. II. RU 2019 3773 art. 16]. Vedi ora l’O del 6 nov. 2019 sugli emolumenti per il controllo dei metalli preziosi (RS 941.319).
-[^216]: Nuovo testo giusta l’art. 21 dell’O del 17 ago. 2005 sulla tariffa del controllo dei metalli preziosi, in vigore il 1° set. 2005 (RU 2005 4317).
-[^217]: Abrogati dal n. I dell’O del 19 giu. 1995, con effetto dal 1° ago. 1995 (RU 1995 3113).
-[^218]: [RU 13 169, 15 477, 24 11 184]
-[^219]: [RU 13 194]
-[^220]: [RU 15 477]
-[^221]: [RU 22 667]
-[^222]: [RU 30 55]
-[^223]: [RU 32 337]
-[^224]: [RU 33 37]
-[^225]: [RU 33 386]
-[^226]: [RU 34 729]
-[^227]: [RU 40 101]
-[^228]: [RU 45 38]
-[^229]: [RU 45 339]
-[^230]: [RU 48 732]
-[^231]: [RU 9 247, 37 19]
-[^232]: [RU 32 85]
-[^233]: RU 1995 3113
+[^208]: Nuovo testo giusta il n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).
+[^209]: Nuovo testo giusta il n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).
+[^210]: Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995 (RU 1995 3113).
+[^211]: Abrogato dall’O del 25 nov. 1974, con effetto dal 1° gen. 1975 (RU 1974 1984).
+[^212]: Abrogato dal n. I dell’O del 19 giu. 1995, con effetto dal 1° ago. 1995 (RU 1995 3113).
+[^213]: Nuovo testo giusta il n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).
+[^214]: Abrogati dal n. I dell’O del 19 giu. 1995, con effetto dal 1° ago. 1995 (RU 1995 3113).
+[^215]: Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995 (RU 1995 3113).
+[^216]: Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995 (RU 1995 3113).
+[^217]: [RU 2005 4317, 2010 2219n. II. RU 2019 3773 art. 16]. Vedi ora l’O del 6 nov. 2019 sugli emolumenti per il controllo dei metalli preziosi (RS 941.319).
+[^218]: Nuovo testo giusta l’art. 21 dell’O del 17 ago. 2005 sulla tariffa del controllo dei metalli preziosi, in vigore il 1° set. 2005 (RU 2005 4317).
+[^219]: Abrogati dal n. I dell’O del 19 giu. 1995, con effetto dal 1° ago. 1995 (RU 1995 3113).
+[^220]: [RU 13 169, 15 477, 24 11 184]
+[^221]: [RU 13 194]
+[^222]: [RU 15 477]
+[^223]: [RU 22 667]
+[^224]: [RU 30 55]
+[^225]: [RU 32 337]
+[^226]: [RU 33 37]
+[^227]: [RU 33 386]
+[^228]: [RU 34 729]
+[^229]: [RU 40 101]
+[^230]: [RU 45 38]
+[^231]: [RU 45 339]
+[^232]: [RU 48 732]
+[^233]: [RU 9 247, 37 19]
+[^234]: [RU 32 85]
+[^235]: RU 1995 3113
