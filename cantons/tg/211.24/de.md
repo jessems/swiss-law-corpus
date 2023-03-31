@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "211.24"
 title: "Verordnung des Obergerichts zum Kindes- und Erwachsenenschutz"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/214380/de"
+version: "2023-04-01"
+source: "https://www.lexfind.ch/tolv/229924/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18547"
 format: "pdf"
 ---
@@ -14,64 +14,70 @@ format: "pdf"
 Verordnung des Obergerichts zum Kindes- und
 Erwachsenenschutz (Kindes- und
 Erwachsenenschutzverordnung, KESV)
-vom 22. Oktober 2012 (Stand 1. Januar 2021)
+vom 22. Oktober 2012 (Stand 1. April 2023)
 
 1. Organisation der Kindes- und Erwachsenenschutzbehörden
 § 1
 Pensum der Behörden
 1 Der gesamte Beschäftigungsgrad der Präsidien und Mitglieder der Kindes- und Erwachsenenschutzbehörde beträgt:
 1. * für den Bezirk Arbon
-440 %;
+440 %
 2. * für den Bezirk Frauenfeld
-540 %;
+550 %
 3. * für den Bezirk Kreuzlingen
-370 %;
+370 %
 4. * für den Bezirk Münchwilen
-350 %;
+350 %
 5. * für den Bezirk Weinfelden
-410 %.
+410 %
 § 2
 Pensum der Fachsekretariate
 1 Der gesamte Beschäftigungsgrad der Fachsekretariate der Kindes- und Erwachsenenschutzbehörde beträgt:
 1. * für den Bezirk Arbon
-600 %;
+600 %
 2. * für den Bezirk Frauenfeld
-690 %;
+680 %
 3. * für den Bezirk Kreuzlingen
-490 %;
+490 %
 4. * für den Bezirk Münchwilen
-480 %;
+480 %
 5. * für den Bezirk Weinfelden
-740 %.
-§ 3
-Stellvertretung
-1 Die Kindes- und Erwachsenenschutzbehörde Frauenfeld ist in der Regel Stellvertretung für die Behörde Münchwilen, die Behörde Münchwilen für die Behörde
-Weinfelden, die Behörde Weinfelden für die Behörde Arbon, die Behörde Arbon für
-die Behörde Kreuzlingen und die Behörde Kreuzlingen für die Behörde Frauenfeld.
-2 Ist Gefahr in Verzug, kann jede der in Abs. 1 erwähnten Behörden stellvertretend
-eingreifen. Die zuständige Behörde ist von der stellvertretend eingreifenden Behörde
-über die getroffenen Massnahmen unverzüglich zu informieren.
-3 Das Obergericht kann nach vorgängiger Anhörung zum Ausgleich der Geschäftslast eine Behörde mit der Übernahme von Fällen einer anderen Behörde beauftragen.
+740 %
+§ 2a *
+Umwandlung von Pensen
+1 Das Obergericht kann auf Antrag einer Kindes- und Erwachsenenschutzbehörde
+bei Bedarf deren Gesamtpensum gemäss § 1 und § 2 in beschränktem Umfang neu
+verteilen, sofern es die Verhältnisse zulassen. Für die Umwandlung von Pensen der
+Behördenmitglieder zu Pensen des Fachsekretariats gilt ein Faktor von 1.5.
 
 * Änderungstabelle am Schluss des Erlasses
 
 1
 
 211.24
-§ 4
+§ 3
 
 KESV
 
-Amtsübergabe im Präsidium der Behörde
+Stellvertretung
 
-Bei der Amtsübergabe hat die abtretende Präsidentin oder der abtretende Präsident
+Die Kindes- und Erwachsenenschutzbehörde Frauenfeld ist in der Regel Stellvertretung für die Behörde Münchwilen, die Behörde Münchwilen für die Behörde
+Weinfelden, die Behörde Weinfelden für die Behörde Arbon, die Behörde Arbon für
+die Behörde Kreuzlingen und die Behörde Kreuzlingen für die Behörde Frauenfeld.
+2 Ist Gefahr in Verzug, kann jede der in Abs. 1 erwähnten Behörden stellvertretend
+eingreifen. Die zuständige Behörde ist von der stellvertretend eingreifenden Behörde
+über die getroffenen Massnahmen unverzüglich zu informieren.
+3 Das Obergericht kann nach vorgängiger Anhörung zum Ausgleich der Geschäftslast eine Behörde mit der Übernahme von Fällen einer anderen Behörde beauftragen.
+1
+
+§ 4
+Amtsübergabe im Präsidium der Behörde
+1 Bei der Amtsübergabe hat die abtretende Präsidentin oder der abtretende Präsident
 der Kindes- und Erwachsenenschutzbehörde der Nachfolgerin oder dem Nachfolger
 sämtliche Bücher, Register und Kontrollen sowie Akten, Kassen und alle elektronischen Daten zu übergeben.
 2 Das von den beteiligten Amtspersonen unterzeichnete Protokoll der Amtsübergabe
 ist dem Departement für Justiz und Sicherheit sowie dem Obergerichtspräsidium
 einzureichen.
-1
-
 § 5
 Einführung in das Amt
 1 Mitarbeitende der Fachsekretariate sowie neu gewählte Mitglieder der Kindes- und
@@ -84,15 +90,8 @@ zu absolvieren sind.
 Weiterbildung und Supervision
 1 Präsidium, Mitglieder und Mitarbeitende der Kindes- und Erwachsenenschutzbehörden haben jedes Jahr mindestens eine Weiterbildungsveranstaltung zu besuchen.
 2 Das Präsidium der Behörde ordnet in seinem Zuständigkeitsbereich obligatorische
-Weiterbildung an und bewilligt freiwillige Weiterbildung und Supervision. Bei einem Ausfall von mehr als acht Arbeitstagen oder bei Kosten von über Fr. 3'000 pro
-Person und Jahr ist vorgängig eine Bewilligung des Obergerichtspräsidiums einzuholen.
-§ 7
-Überprüfungen
-1 Das Obergerichtspräsidium prüft jährlich die Amtsführung der Kindes- und Erwachsenenschutzbehörden mindestens im Rahmen einer Visitation und erstattet dem
-Obergericht Bericht.
-§ 8
-Jahreskonferenz
-1 Das Obergerichtspräsidium führt jedes Jahr mit den Präsidien der Kindes- und Erwachsenenschutzbehörden ein Treffen zur Behandlung aktueller Fragen durch. Dabei können zur Vereinheitlichung der Rechtsanwendung Richtlinien erlassen werden; diese bedürfen der Genehmigung durch das Obergericht.
+Weiterbildung an und bewilligt freiwillige Weiterbildung und Supervision. Bei einem Ausfall von mehr als fünf Arbeitstagen oder bei Kosten von über Fr. 3'000 pro
+Person und Jahr ist vorgängig eine Bewilligung des Obergerichtspräsidiums einzuholen. *
 
 2
 
@@ -100,24 +99,34 @@ Jahreskonferenz
 
 KESV
 
+§ 7
+
+Überprüfungen
+
+Das Obergerichtspräsidium prüft jährlich die Amtsführung der Kindes- und Erwachsenenschutzbehörden mindestens im Rahmen einer Visitation und erstattet dem
+Obergericht Bericht.
+1
+
+§ 8
+Jahreskonferenz
+1 Das Obergerichtspräsidium führt jedes Jahr mit den Präsidien der Kindes- und Erwachsenenschutzbehörden mindestens ein Treffen zur Behandlung aktueller Fragen
+durch. Dabei können zur Vereinheitlichung der Rechtsanwendung Richtlinien erlassen werden; diese bedürfen der Genehmigung durch das Obergericht. *
 § 9
-
 Jahresbericht und Statistik
-
-Die Kindes- und Erwachsenenschutzbehörden erstatten zuhanden des Obergerichts
-zu Beginn des Jahres die statistischen Zahlen über ihre Tätigkeit im Vorjahr. Grundsätzlich sind die statistischen Vorgaben der Konferenz für Kindes- und Erwachsenenschutz (KOKES) massgebend. Das Obergerichtspräsidium kann nach Absprache mit der oder dem Informatikbeauftragten des Obergerichts weitere Vorgaben festlegen. *
+1 Die Kindes- und Erwachsenenschutzbehörden erstatten zuhanden des Obergerichts
+zu Beginn des Jahres die statistischen Zahlen über ihre Tätigkeit im Vorjahr. Grundsätzlich sind die statistischen Vorgaben der Konferenz für Kindes- und Erwachsenenschutz (KOKES) massgebend. Das Obergerichtspräsidium kann nach
+Rücksprache mit den Präsidien der Kindes- und Erwachsenenschutzbehörden weitere Vorgaben festlegen. *
 2 Die Behörden liefern ausserdem der KOKES die von dieser verlangten statistischen
 Angaben. *
 3 Statistische Daten sind in elektronischer Form zu übermitteln.
-1
-
 § 10
 Konstituierung und Geschäftsordnung
 1 Die Kindes- und Erwachsenenschutzbehörde bestimmt das Vizepräsidium.
 2 Soweit nicht ein Mitglied Protokoll führt, bezeichnet die Behörde aus dem Fachsekretariat ein Aktuariat; alsdann hat die Aktuarin oder der Aktuar in den Sitzungen
 beratende Stimme.
 3 Die Behörde regelt in ihrer Geschäftsordnung die Aufgabenverteilung zwischen
-Präsidium, Vizepräsidium und Mitgliedern der Behörde sowie die interne Organisation, namentlich die Aufgabenbereiche des Fachsekretariats, die Vertretungsbefugnisse und die Unterschriftsberechtigung.
+Präsidium, Vizepräsidium und Mitgliedern der Behörde sowie die interne
+Organisation, namentlich die Aufgabenbereiche des Fachsekretariats, die Vertretungsbefugnisse und die Unterschriftsberechtigung.
 4 Die Geschäftsordnung ist nach der Genehmigung durch das Obergericht auf der
 Webseite der Behörde im Internet zu publizieren.
 5 Ist die Aufgabenverteilung innerhalb der Behörde strittig, vermittelt das Obergerichtspräsidium. Kommt keine Einigung zustande, entscheidet das Obergericht.
@@ -125,22 +134,23 @@ Webseite der Behörde im Internet zu publizieren.
 Plenum
 1 An den Plenarsitzungen der Kindes- und Erwachsenenschutzbehörde nehmen alle
 Mitglieder teil.
-2 Im Plenum erfolgt der Erlass der Geschäftsordnung, die Wahl des Vizepräsidiums
-und die Behandlung von Verwaltungsgeschäften von besonderer Bedeutung.
-3 Dem Plenum können vom Präsidium weitere Verwaltungsgeschäfte vorgelegt werden.
-4 Jedes Mitglied der Behörde kann die Einberufung einer Plenarsitzung verlangen.
-5 Massgebend ist das absolute Mehr der anwesenden Behördenmitglieder. Bei Stimmengleichheit entscheidet das Präsidium.
 
 3
 
 211.24
-§ 12
 
 KESV
 
-Präsidium
+Im Plenum erfolgt der Erlass der Geschäftsordnung, die Wahl des Vizepräsidiums
+und die Behandlung von Verwaltungsgeschäften von besonderer Bedeutung.
+3 Dem Plenum können vom Präsidium weitere Verwaltungsgeschäfte vorgelegt werden.
+4 Jedes Mitglied der Behörde kann die Einberufung einer Plenarsitzung verlangen.
+5 Massgebend ist das absolute Mehr der anwesenden Behördenmitglieder. Bei Stimmengleichheit entscheidet das Präsidium.
+2
 
-Das Präsidium der Kindes- und Erwachsenenschutzbehörde führt die Behörde in
+§ 12
+Präsidium
+1 Das Präsidium der Kindes- und Erwachsenenschutzbehörde führt die Behörde in
 personeller, betrieblicher und fachlicher Hinsicht. Es ist für die allgemeinen Verwaltungsgeschäfte zuständig und sorgt für die notwendige Infrastruktur der Behörde.
 2 Dem Präsidium obliegt die allgemeine Geschäftsleitung. Es regelt die Erfassung
 der eingehenden Fälle, verteilt die Geschäfte, bezeichnet für jedes Geschäft die Ver fahrensleitung und die weiteren mitwirkenden Mitglieder und überwacht die gesamte Geschäftstätigkeit.
@@ -150,41 +160,39 @@ der eingehenden Fälle, verteilt die Geschäfte, bezeichnet für jedes Geschäft
 6 Das Präsidium wird bei Verhinderung durch das Vizepräsidium vertreten. Ist auch
 dieses verhindert, ist für die präsidialen Aufgaben in der Regel das dienstälteste, bei
 gleichem Dienstalter das älteste Mitglied der Behörde zuständig, soweit die Geschäftsordnung nichts anderes vorsieht.
-1
-
 § 13
-Behördemitglieder
+Behördenmitglieder *
 1 Die Mitglieder der Kindes- und Erwachsenenschutzbehörde üben ihre Tätigkeit in
-der Regel hauptberuflich aus. Sie müssen mindestens mit einem Pensum von 50%
-tätig sein; der Beschäftigungsgrad des Präsidiums muss mindestens 80% betragen.
+der Regel hauptberuflich aus. Sie müssen mindestens mit einem Pensum von 50 %
+tätig sein; der Beschäftigungsgrad des Präsidiums muss mindestens 80 % betragen.
 2 Alle Mitglieder der Kindes- und Erwachsenenschutzbehörde sind entsprechend ihrem Pensum möglichst gleichmässig einzusetzen.
-3 Liegt das gesamte von den Behördenmitgliedern einer Kindes- und Erwachsenenschutzbehörde festgelegte Pensum zu tief, um die Aufgabenerfüllung der Behörde zu
-gewährleisten, kann sie dem Obergericht eine Umwandlung von Pensen beantragen.
-Das Obergericht kann mit einem Faktor von 1,5 in beschränktem Umfang der Umwandlung von Pensen der Behördenmitglieder in Pensen des Fachsekretariats zustimmen, sofern es die Verhältnisse zulassen. Andernfalls ordnet das Obergericht
-Neuwahlen an. *
-§ 14
-Fachsekretariat
-1 Das Fachsekretariat unterstützt die Kindes- und Erwachsenenschutzbehörde bei der
-Aufgabenerfüllung, namentlich in den Bereichen Abklärung und Beratung, Revisorat und Administration, Buchhaltung und Inkasso.
+3 … *
 
 4
 
-KESV
-
 211.24
 
-Das Präsidium bestimmt, wer unter seiner Verantwortung für das Rechnungswesen
+KESV
+
+§ 14
+
+Fachsekretariat
+
+Das Fachsekretariat unterstützt die Kindes- und Erwachsenenschutzbehörde bei der
+Aufgabenerfüllung, namentlich in den Bereichen Abklärung und Beratung, Revisorat und Administration, Buchhaltung und Inkasso.
+2 Das Präsidium bestimmt, wer unter seiner Verantwortung für das Rechnungswesen
 und das Inkasso, das Budget, die Mobiliar- und Materialbeschaffung sowie das Archiv zuständig ist.
-3 Die Behörde legt in ihrer Geschäftsordnung fest, inwieweit die Mitarbeiterinnen
-und Mitarbeiter des Fachsekretariats im Rahmen ihrer Aufgaben berechtigt sind, im
-Namen der Behörde zu handeln.
-2
+3 Das Präsidium legt fest, inwieweit die Mitarbeiterinnen und Mitarbeiter des Fachsekretariats im Rahmen ihrer Aufgaben berechtigt sind, im Namen der Behörde zu
+handeln. *
+1
 
 § 14a * Ausserordentliche Ersatzmitglieder
 1 Kann aufgrund von Krankheit, Unfall, Schwangerschaft oder Ortsabwesenheit die
 notwendige Besetzung nicht erreicht werden, kann das Obergerichtspräsidium die
 Behörde für eine befristete Zeit durch ein Mitglied oder mehrere Mitglieder einer
 anderen Kindes- und Erwachsenenschutzbehörde ergänzen.
+§ 14b * Ausserordentliche Mitarbeiter im Fachsekretariat
+1 Über den befristeten Einsatz von Mitarbeiterinnen und Mitarbeitern bis zu drei Monaten entscheidet die Behörde. Eine längere Anstellungsdauer von mehr als drei Monaten bedarf einer Bewilligung des Obergerichtspräsidiums.
 § 15
 Praktika
 1 Die Anstellung von Praktikantinnen und Praktikanten durch die Kindes- und Erwachsenenschutzbehörde bedarf der Bewilligung des Obergerichtspräsidiums.
@@ -195,14 +203,8 @@ entsprechenden Pflichten ausdrücklich aufmerksam zu machen.
 (ZSRV)1) sinngemäss.
 § 16
 Erfahrungsaustausch
-1 Die Kindes- und Erwachsenenschutzbehörde sorgt für einen regelmässigen Erfahrungsaustausch mit den Berufsbeistandschaften sowie den Vertreterinnen und Vertretern der Politischen Gemeinden des Bezirks. Sie führt dazu jedes Jahr ein Treffen
-durch.
-§ 17
-Nebenerwerb
-1 Als wesentlicher Nebenerwerb gilt bei vollzeitbeschäftigten Mitgliedern der Kindes- und Erwachsenenschutzbehörde jede Tätigkeit, mit welcher mehr als ein Zehntel der beim Kanton bezogenen Jahresbesoldung angestrebt oder erzielt wird.
-2 Bei teilzeitbeschäftigten Mitgliedern darf der maximale Beschäftigungsgrad aller
-Anstellungen und Engagements 110% nicht übersteigen. Darüber hinausgehende
-Beschäftigungen können vom Obergericht mit einer zeitlichen Beschränkung bewilligt werden.
+1 Die Kindes- und Erwachsenenschutzbehörde sorgt für einen regelmässigen Erfahrungsaustausch mit den Berufsbeistandschaften sowie den Vertreterinnen und Vertretern der Politischen Gemeinden des Bezirks. *
+
 1)
 
 RB 271.11
@@ -210,33 +212,36 @@ RB 271.11
 5
 
 211.24
+§ 17
 
 KESV
 
-Blosse Sitzungsgelder für die Tätigkeit bei Behörden, öffentlich-rechtlichen Körperschaften oder Anstalten sowie gemeinnützigen Organisationen werden nicht eingerechnet. Dasselbe gilt für eine befristete Tätigkeit als Sachverständige oder in Expertenkommissionen.
+Nebenerwerb
+
+Als wesentlicher Nebenerwerb gilt bei vollzeitbeschäftigten Mitgliedern der Kindes- und Erwachsenenschutzbehörde jede Tätigkeit, mit welcher mehr als ein Zehntel der beim Kanton bezogenen Jahresbesoldung angestrebt oder erzielt wird.
+2 Bei teilzeitbeschäftigten Mitgliedern darf der maximale Beschäftigungsgrad aller
+Anstellungen und Engagements 110 % nicht übersteigen. Darüber hinausgehende
+Beschäftigungen können vom Obergericht mit einer zeitlichen Beschränkung bewilligt werden.
+3 Blosse Sitzungsgelder für die Tätigkeit bei Behörden, öffentlich-rechtlichen Körperschaften oder Anstalten sowie gemeinnützigen Organisationen werden nicht eingerechnet. Dasselbe gilt für eine befristete Tätigkeit als Sachverständige oder in Expertenkommissionen.
 4 Das Obergerichtspräsidium kann von den Mitgliedern der Behörden mit Bezug auf
 ihre nebenamtliche Tätigkeit Auskunft über die zeitliche Beanspruchung und die erhaltene Entschädigung verlangen.
 5 Die Bewilligung des Nebenerwerbs kann verweigert werden, wenn sie die Aufgabenerfüllung beeinträchtigt, zu Interessenkollisionen führen kann oder mit der Unabhängigkeit oder dem Ansehen der Behörde nicht vereinbar ist.
 6 Diese Bestimmung gilt sinngemäss auch für die Mitarbeiterinnen und Mitarbeiter
 der Fachsekretariate.
-3
+1
 
 § 18
 Interessenkollision
 1 Das Amt als Mitglied einer Kindes- und Erwachsenenschutzbehörde oder die Tätigkeit als Mitarbeiterin oder Mitarbeiter der Behörde ist unvereinbar mit dem Amt
 als Mitglied des Gemeinderates oder der Schulbehörde einer im Bezirk liegenden
 Gemeinde, mit der Tätigkeit als Beiständin oder Beistand und als Vormundin oder
-Vormund sowie mit der berufsmässigen Vertretung von Personen vor den Kindesund Erwachsenenschutzbehörden sowie vor der Beschwerdeinstanz. Vorbehalten
-bleiben private kindes- und erwachsenenschutzrechtliche Mandate aus familiären
+Vormund sowie mit der berufsmässigen Vertretung von Personen in familienrechtlichen Angelegenheiten vor den Kindes- und Erwachsenenschutzbehörden sowie vor
+der Beschwerdeinstanz. Vorbehalten bleiben private kindes- und erwachsenenschutzrechtliche Mandate und Vorsorgebeauftragungen aus familiären
 Gründen und private Mandate ausserhalb des Kantons. *
-2 Nebenbeschäftigungen beruflicher oder politischer Art sind so auszuüben, dass die
-richterliche Unabhängigkeit der Behörde nicht beeinträchtigt werden kann.
+2 Nebenamtliche Tätigkeiten und Nebenbeschäftigungen von Richterinnen und Richtern dürfen die richterliche Unabhängigkeit nicht beeinträchtigen. *
 § 19
 Ausstand
 1 Für die Mitglieder sowie die Mitarbeiterinnen und Mitarbeiter der Kindes- und Er wachsenenschutzbehörde gelten die Ausstandsregeln gemäss der Zivilprozessordnung (ZPO)1).
-2 Die Mitwirkung in einem früheren Verfahren der Kindes- und Erwachsenenschutzbehörde bildet für sich allein keinen Ausstandsgrund.
-3 Über strittige Ausstandsbegehren gegen einzelne Mitglieder oder gegen Mitarbeiterinnen oder Mitarbeiter entscheidet die Behörde.
-
 1)
 
 6
@@ -247,11 +252,15 @@ KESV
 
 211.24
 
-Muss die Gesamtheit oder müssen so viele Mitglieder der Kindes- und Erwach senenschutzbehörde den Ausstand wahren, dass eine genügende Besetzung nicht
+Die Mitwirkung in einem früheren Verfahren der Kindes- und Erwachsenenschutzbehörde bildet für sich allein keinen Ausstandsgrund.
+3 Über strittige Ausstandsbegehren gegen einzelne Mitglieder oder gegen Mitarbeiterinnen oder Mitarbeiter entscheidet die Behörde.
+4 Muss die Gesamtheit oder müssen so viele Mitglieder der Kindes- und Erwach senenschutzbehörde den Ausstand wahren, dass eine genügende Besetzung nicht
 möglich ist, kann das Obergerichtspräsidium die Behörde durch ein Mitglied oder
 mehrere Mitglieder einer anderen Kindes- und Erwachsenenschutzbehörde ergänzen. Das Obergerichtspräsidium kann stattdessen auch die stellvertretende Behörde
 gemäss § 3 als zuständig erklären.
-4
+5 Entscheide des Obergerichtspräsidiums sind mit Beschwerde nach Art. 319 ff. ZPO
+bei der 2. Abteilung des Obergerichts anfechtbar. *
+2
 
 § 20
 Verschwiegenheit
@@ -272,46 +281,41 @@ Geschäftskontrolle und Sammlungen
 2 Die Geschäftskontrolle enthält ein Register über die betroffenen Personen, die
 angeordneten oder geprüften Massnahmen beziehungsweise die getroffenen Entscheide und über die dabei gegebenenfalls eingesetzten Beiständinnen und Beistände
 beziehungsweise Vormundinnen und Vormunde.
-3 Das Präsidium führt ausserdem eine chronologisch nach Entscheiddatum geordnete
-Sammlung der von der Behörde und der in einzelrichterlicher Zuständigkeit getroffenen Entscheide. Die Sammlung ist gemäss den Weisungen des Staatsarchivs zu
-binden. Die einzelnen Bände sind mit einem alphabetischen Namensregister zu versehen.
 
 7
 
 211.24
-§ 24
 
 KESV
 
+Das Präsidium führt ausserdem eine chronologisch nach Entscheiddatum geordnete
+Sammlung der von der Behörde und der in einzelrichterlicher Zuständigkeit getroffenen Entscheide. Die Sammlung ist gemäss den Weisungen des Staatsarchivs zu
+binden. Die einzelnen Bände sind mit einem alphabetischen Namensregister zu versehen.
+3
+
+§ 24
 Informatik
-
-Die Kindes- und Erwachsenenschutzbehörde bestimmt eine Informatikbeauftragte
-oder einen Informatikbeauftragten, die oder der für die Anwendung der elektronischen Geschäftsverwaltung und die Koordination mit der oder dem Informatikbeauftragten des Obergerichts zuständig ist.
+1 Die Kindes- und Erwachsenenschutzbehörde bestimmt eine Informatikbeauftragte
+oder einen Informatikbeauftragten, die oder der für die Anwendung der elektronischen Geschäftsverwaltung und die Koordination mit dem Präsidium des Obergerichts zuständig ist. *
 2 Die Behörden können eine gemeinsame Beauftragte oder einen gemeinsamen Beauftragten bestimmen.
-3 Die oder der Informatikbeauftragte des Obergerichts stellt eine einheitliche Anwendung der elektronischen Geschäftsverwaltung sicher und regelt den Datenaustausch. Sie oder er kann in Absprache mit dem Obergerichtspräsidium verbindliche
-Weisungen über die EDV-Anwendung erlassen, insbesondere über die Gestaltung
-von Standardbriefen mit Fristansetzungen und von Entscheiden.
-1
-
+3 Das Obergerichtspräsidium stellt eine einheitliche Anwendung der elektronischen
+Geschäftsverwaltung sicher und regelt den Datenaustausch. Es kann verbindliche
+Weisungen über die IT-Anwendung erlassen, insbesondere über die Gestaltung von
+Standardbriefen mit Fristansetzungen und von Entscheiden. *
 § 25
 Dringliche Fälle
 1 Die Kindes- und Erwachsenenschutzbehörden stellen mit einem Pikettdienst sicher,
 dass innerhalb des Kantons stets ein Behördenmitglied erreichbar ist. Die Behörden
 liefern dem Obergerichtspräsidium zu Beginn des Jahres eine Kopie des letztjährigen Pikettjournals ab. *
-2 Bei Dringlichkeit sind ausserhalb der üblichen Geschäftszeiten alle Mitglieder der
-Behörde berechtigt, vorsorgliche Massnahmen oder superprovisorische Anordnungen zu treffen. Das Präsidium und gegebenenfalls die Verfahrensleitung sind darüber umgehend zu orientieren.
-3 Wird vom Präsidium oder einem Mitglied der Behörde eine vorsorgliche Massnahme verfügt, welche nicht in die einzelrichterliche Zuständigkeit fällt und die eine
-wesentliche Einschränkung der Rechtsstellung der betroffenen Person bewirkt, hat
-darüber innert fünf Tagen nach der Verfügung ein Entscheid der Behörde zu ergehen.
-§ 26
-Vorsorgeaufträge und Patientenverfügungen
-1 Vorsorgeaufträge und Patientenverfügungen können bei der Kindes- und Erwachsenenschutzbehörde am Wohnsitz oder Aufenthalt der betreffenden Person hinterlegt werden. Die Behörde überprüft diese Dokumente anlässlich der Hinterlegung
-nicht auf ihre formelle und materielle Gültigkeit, und es werden auch verschlossen
-eingereichte Dokumente entgegengenommen. Die Behörde händigt die bei ihr hinterlegten Unterlagen auf Begehren der betreffenden Person aus. *
-2 Das Präsidium der Behörde führt ein Verzeichnis der hinterlegten Dokumente.
-3 Die Bemessung der Entschädigung der beauftragten Person richtet sich, soweit im
-Vorsorgeauftrag keine Anordnung enthalten ist, in der Regel sinngemäss nach den
-Bestimmungen über die Beistandschaft.
+2 Vorsorgliche Massnahmen, mit denen die Handlungsfähigkeit eingeschränkt wird
+oder die persönliche Freiheiten schwerwiegend beeinträchtigen, werden von der
+Kollegialbehörde angeordnet. *
+3 Müssen Massnahmen gemäss Abs. 2 ausserhalb der üblichen Geschäftszeiten sofort ohne Anhörung der am Verfahren beteiligten Personen getroffen werden
+(Art. 445 Abs. 2 ZGB), können sie von allen Mitgliedern der Behörden angeordnet
+werden. Die Kollegialbehörde entscheidet innert fünf Werktagen. *
+4 Ausserhalb der Geschäftszeiten können vorsorgliche Massnahmen, die nicht unter
+Abs. 2 aber in den Kompetenzbereich der Behörde fallen, von allen Mitgliedern der
+Behörde angeordnet werden. Wer eine solche Massnahme anordnet, orientiert umgehend das Präsidium oder die Verfahrensleitung. *
 
 8
 
@@ -319,22 +323,36 @@ Bestimmungen über die Beistandschaft.
 
 KESV
 
+§ 26
+
+Vorsorgeaufträge und Patientenverfügungen
+
+Vorsorgeaufträge und Patientenverfügungen können bei der Kindes- und Erwachsenenschutzbehörde am Wohnsitz oder Aufenthalt der betreffenden Person hinterlegt werden. Die Behörde überprüft diese Dokumente anlässlich der Hinterlegung
+nicht auf ihre formelle und materielle Gültigkeit, und es werden auch verschlossen
+eingereichte Dokumente entgegengenommen. Die Behörde händigt die bei ihr hinterlegten Unterlagen auf Begehren der betreffenden Person aus. *
+2 Das Präsidium der Behörde führt ein Verzeichnis der hinterlegten Dokumente.
+3 Die Bemessung der Entschädigung der beauftragten Person richtet sich, soweit im
+Vorsorgeauftrag keine Anordnung enthalten ist, in der Regel sinngemäss nach den
+Bestimmungen über die Beistandschaft.
+1
+
 § 27
-
 Leistungen für Private ausserhalb von formellen Verfahren
-
-Einfache mündliche Auskünfte werden in der Regel unentgeltlich erteilt.
-Für mündliche und schriftliche Auskünfte und Berichte, die mit Mehraufwand verbunden sind, kann von den Mitgliedern der Kindes- und Erwachsenenschutzbehörde
+1 Einfache mündliche Auskünfte werden in der Regel unentgeltlich erteilt.
+2 Für mündliche und schriftliche Auskünfte und Berichte, die mit Mehraufwand verbunden sind, kann von den Mitgliedern der Kindes- und Erwachsenenschutzbehörde
 ein Stundenansatz von Fr. 80 und seitens des Fachsekretariats von Fr. 60 verrechnet
 werden, soweit nicht § 14 ZSRV Anwendung findet.
 3 Für Bearbeitungsaufwand und Beratungen sowie für Leistungen, zu denen die Behörde nicht gesetzlich verpflichtet ist, gelten die Ansätze gemäss Abs. 2.
-1
-2
-
 § 28
 Visumsberechtigung
 1 Visumsberechtigt in finanzrechtlicher Hinsicht ist das Präsidium und das Vizepräsidium der Kindes- und Erwachsenenschutzbehörde sowie die Rechnungsführerin
 oder der Rechnungsführer der Behörde.
+
+9
+
+211.24
+
+KESV
 
 2. Verfahren
 2.1 Allgemeines
@@ -346,24 +364,43 @@ gelten ausserdem, soweit keine besonderen Vorschriften bestehen, die Bestimmunge
 ZSRV5).
 2 Insbesondere finden sinngemässe Anwendung die Bestimmungen über:
 1.
-die Mitteilung der Besetzung der Behörde (§ 71 ZSRV);
+die Mitteilung der Besetzung der Behörde (§ 71 ZSRV)
 2.
-prozessleitende Verfügungen (§ 68 ZSRV);
+prozessleitende Verfügungen (§ 68 ZSRV)
 3.
-die berufsmässige Vertretung (§ 62 Abs. 1 und Abs. 2 Ziff. 2 ZSRV);
+die berufsmässige Vertretung (§ 62 Abs. 1 und Abs. 2 Ziff. 2 ZSRV)
 4.
 die Zulassung von Anwaltspraktikantinnen und Anwaltspraktikanten (§ 63
-Abs. 2 ZSRV);
+Abs. 2 ZSRV)
 5.
-die Verfahrensakten (§ 65 ZSRV);
+die Verfahrensakten (§ 65 ZSRV)
 6.
 die Einreichung und Rückgabe von Akten durch Verfahrensbeteiligte
-(Art. 180 ZPO und § 64 ZSRV);
+(Art. 180 ZPO und § 64 ZSRV)
+7.
+die Entschädigung von Zeuginnen und Zeugen (§ 60 ZSRV)
+8.
+die Entschädigung von Sachverständigen (Art. 184 Abs. 3 ZPO und § 61
+ZSRV)
+9.
+den Einsatz von Dolmetscherinnen und Dolmetschern (§ 8 Abs. 3 ZSRV)
+9a. * die Vollstreckbarkeitserklärung (§ 9a ZSRV)
+10. die Verfahrensdisziplin und die Sitzungspolizei (Art. 128 ZPO und § 57
+ZSRV)
+11. * die Aufsichtsbeschwerde und Anzeige (§ 16 f. ZSRV)
+12. die Protokolle (§ 72 ZSRV)
+13. die Kanzleigebühren (§ 14 ZSRV)
+14. die Entscheide oberer Instanzen (§ 81 ZSRV)
+15. die Aktenüberweisung an die Rechtsmittelinstanz (§ 79 Abs. 1 und Abs. 3
+ZSRV)
+
 1)
 2)
 3)
 4)
 5)
+
+10
 
 SR 210
 RB 210.1
@@ -371,42 +408,22 @@ SR 272
 RB 271.1
 RB 271.11
 
-9
-
 211.24
-7.
-8.
-9.
-10.
-11.
-12.
-13.
-14.
-15.
 
 KESV
 
-die Entschädigung von Zeuginnen und Zeugen (§ 60 ZSRV);
-die Entschädigung von Sachverständigen (Art. 184 Abs. 3 ZPO und § 61
-ZSRV);
-den Einsatz von Dolmetscherinnen und Dolmetschern (§ 8 Abs. 3 ZSRV);
-die Verfahrensdisziplin und die Sitzungspolizei (Art. 128 ZPO und § 57
-ZSRV);
-die Aufsichtsbeschwerde (§ 16 ZSRV);
-die Protokolle (§ 72 ZSRV);
-die Kanzleigebühren (§ 14 ZSRV);
-die Entscheide oberer Instanzen (§ 81 ZSRV);
-die Aktenüberweisung an die Rechtsmittelinstanz (§ 79 Abs. 1 und Abs. 3
-ZSRV).
-
 § 30
+
 Verfahrensart
-1 Im Verfahren vor der Kindes- und Erwachsenenschutzbehörde und vor der Beschwerdeinstanz gelten, soweit keine besonderen Bestimmungen bestehen, sinngemäss die Bestimmungen der Zivilprozessordnung über das summarische Verfahren.
+
+Im Verfahren vor der Kindes- und Erwachsenenschutzbehörde und vor der Beschwerdeinstanz gelten, soweit keine besonderen Bestimmungen bestehen, sinngemäss die Bestimmungen der Zivilprozessordnung über das summarische Verfahren.
+1
+
 § 31
 Kostenvorschüsse
 1 Im Verfahren vor der Kindes- und Erwachsenenschutzbehörde und vor der Beschwerdeinstanz werden in der Regel keine Kostenvorschüsse verlangt. Vorbehalten
 bleiben insbesondere Fälle, in welchen das Verfahren offensichtlich mutwillig oder
-leichtfertig veranlasst wurde. Der Kostenvorschuss ist in bar zu leisten.
+leichtfertig veranlasst wurde. *
 2 Im Übrigen darf den Verfahrensbeteiligten keine Sicherheitsleistung auferlegt werden.
 § 32
 Persönliches Erscheinen
@@ -416,33 +433,32 @@ Schlichtungs- und Beschleunigungsgebot
 1 Die Verfahrensleitung der Kindes- und Erwachsenenschutzbehörde kann in jedem
 Stadium des Verfahrens versuchen, zwischen den Beteiligten eine Einigung herbeizuführen.
 2 Die Verfahren sind möglichst beförderlich durchzuführen.
-
-10
-
-211.24
-
-KESV
-
 § 34
 
-Unentgeltliche Rechtspflege
-
-Wird die unentgeltliche Rechtspflege bewilligt, ist im Endentscheid im Hinblick
+Unentgeltliche Rechtspflege im Verfahren vor der Kindes- und Erwachsenenschutzbehörde *
+1 Wird die unentgeltliche Rechtspflege bewilligt, ist im Endentscheid im Hinblick
 auf die Nachzahlungspflicht gegebenenfalls eine Verfahrensgebühr festzusetzen.
 2 Entscheide, mit denen zufolge Gewährung der unentgeltlichen Rechtspflege auf
-Verfahrenskosten verzichtet wird oder Offizialanwaltsentschädigungen zugesprochen werden, sind auszugsweise der zuständigen Stelle der Finanzverwaltung zuzustellen.
-1
-
+Verfahrenskosten verzichtet wird oder Offizialanwaltsentschädigungen zugesprochen werden, sind im Dispositiv der zuständigen Stelle der Finanzverwaltung zuzustellen. *
 § 35
 Fristenstillstand
 1 Die Verfahrensbeteiligten sind ausdrücklich, insbesondere in der Rechtsmittelbelehrung, darauf hinzuweisen, dass im Verfahren vor der Kindes- und Erwachsenenschutzbehörde sowie vor der Beschwerdeinstanz die Gerichtsferien keine Anwendung finden.
+
+11
+
+211.24
 § 36
+
+KESV
+
 Information von Gerichten und anderen Behörden
-1 Soweit keine besonderen Vorschriften bestehen, richtet sich die Auskunftserteilung
+
+Soweit keine besonderen Vorschriften bestehen, richtet sich die Auskunftserteilung
 und die Gewährung der Einsicht in Entscheide und Akten gegenüber Gerichten und
-Verwaltungsbehörden sinngemäss nach § 25 ff. der Verordnung des Obergerichts
+Verwaltungsbehörden sinngemäss nach § 24 ff. der Verordnung des Obergerichts
 über die Information in Zivil- und Strafgerichtsverfahren und die Akteneinsicht
-durch Dritte (Informationsverordnung)1).
+durch Dritte (Informationsverordnung)1). *
+1
 
 2.2 Verfahren vor der Kindes- und Erwachsenenschutzbehörde
 § 37
@@ -455,30 +471,34 @@ vorgesehenen Fällen oder mit dem Eingang einer begründet scheinenden Gefährdu
 gegen aussen eine erkennbare Wirkung haben.
 4 Mit Eintritt der Rechtshängigkeit bleibt die Zuständigkeit der betreffenden Behörde
 bis zum Abschluss des Verfahrens erhalten.
-
+5 Jedes Verfahren ist mit einem Dokument für die Entscheidsammlung der Behörde
+abzuschliessen, entweder mit einem Entscheid oder einem Brief oder einer Aktennotiz. *
+§ 38
+Verfahrensleitung
+1 Die Verfahrensleitung leitet und instruiert das Verfahren. Sie entscheidet über: *
+1. * vorsorgliche Massnahmen, sofern Dringlichkeit besteht und diese nicht gemäss § 25 Abs. 2 dieser Verordnung in die Zuständigkeit der Kollegialbehörde fallen
+2. * superprovisorische Anordnungen
+3. * Gewährung der unentgeltlichen Rechtspflege
+4. * Vertretung der betroffenen Partei im Verfahren
+5. * Abschreibungen im Sinne von § 9 ZSRG
+6. * Anordnung oder den Entzug der aufschiebenden Wirkung nach Art. 450c und
+Art. 450e ZGB
 1)
+
+12
 
 RB 271.31
 
-11
+KESV
+
+7. *
+8. *
 
 211.24
 
-KESV
+Vernehmlassung im Sinn von Art. 450d Abs. 1 ZGB an die Beschwerdeinstanz
+Vollstreckungen gemäss Art. 450g ZGB
 
-Jedes Verfahren ist mit einem Dokument für die Entscheidsammlung der Behörde
-abzuschliessen, entweder mit einem Entscheid oder einem Brief oder einer Aktennotiz. *
-5
-
-§ 38
-Verfahrensleitung
-1 Die Verfahrensleitung leitet und instruiert das Verfahren, erlässt bei Dringlichkeit
-vorsorgliche Massnahmen oder superprovisorische Anordnungen, entscheidet über
-die Gewährung der unentgeltlichen Rechtspflege sowie die Vertretung der betroffenen Partei im Verfahren und erlässt Abschreibungs- und Nichteintretensentscheide.
-Sie entscheidet über die Anordnung oder den Entzug der aufschiebenden Wirkung
-nach Art. 450c und Art. 450e ZGB, erstattet die Vernehmlassung im Sinn von
-Art. 450d Abs. 1 ZGB und erlässt Vollstreckungsverfügungen gemäss Art. 450g
-ZGB.
 § 39
 Spruchkörper
 1 Der für den einzelnen Fall bezeichnete Spruchkörper bleibt während der ganzen
@@ -487,115 +507,95 @@ Dauer des Verfahrens bestehen, sofern nicht triftige Gründe gegeben sind.
 bekannt zu geben.
 3 Wird der Spruchkörper im Verlauf des Verfahrens geändert, kann die betroffene
 Person eine erneute Anhörung verlangen. Die Unterlagen über die früher vorgenommenen Verfahrenshandlungen verbleiben bei den Akten.
+4 Massgebend ist im Spruchkörper das Mehr der Behördenmitglieder. Stimmenthaltung ist nicht zulässig. *
 § 39a * Einzelrichterzuständigkeit
 1 Das Präsidium oder ein von diesem oder von der Geschäftsordnung bezeichnetes
 Mitglied der Kindes- und Erwachsenenschutzbehörde ist für folgende Aufgaben und
 Entscheide zuständig:
 1.
 Antragstellung betreffend Neuregelung der elterlichen Sorge (Art. 134 Abs. 1
-ZGB);
+ZGB)
 2.
 Neuregelung der elterlichen Sorge und Obhut bei Einigkeit der Eltern oder
-wenn ein Elternteil verstorben ist, sowie Genehmigung entsprechender Unterhaltsverträge (Art. 134 Abs. 3 und Art. 297 Abs. 2 ZGB);
+wenn ein Elternteil verstorben ist, sowie Genehmigung entsprechender Unterhaltsverträge (Art. 134 Abs. 3 und Art. 297 Abs. 2 ZGB)
 3.
-Neuregelung des persönlichen Verkehrs oder der Betreuungsanteile in nichtstreitigen Fällen ohne Neubeurteilung der elterlichen Sorge oder des Unterhalts (Art. 134 Abs. 4, Art. 179 Abs. 1 und Art. 298d ZGB);
+Neuregelung des persönlichen Verkehrs oder der Betreuungsanteile in nichtstreitigen Fällen ohne Neubeurteilung der elterlichen Sorge oder des Unterhalts (Art. 134 Abs. 4, Art. 179 Abs. 1 und Art. 298d ZGB)
 4.
 Genehmigung von Unterhaltsverträgen sowie der Nichtabänderbarkeit von
-Unterhaltsbeiträgen (Art. 287 Abs. 1 und Abs. 2 ZGB);
-5.
-Übertragung der elterlichen Sorge auf den anderen Elternteil oder auf beide
-Elternteile bei Vorliegen eines gemeinsamen Antrags (Art. 298 Abs. 3 sowie
-Art. 298a Abs. 1 ZGB);
-
-12
-
-KESV
-
+Unterhaltsbeiträgen (Art. 287 Abs. 1 und Abs. 2 ZGB)
+5. * Übertragung der elterlichen Sorge auf den anderen Elternteil oder auf beide
+Elternteile bei Vorliegen eines gemeinsamen Antrags (Art. 298a Abs. 1 ZGB)
 6.
+Ernennung einer Vormundin oder eines Vormunds auf Anordnung des Gerichts (Art. 298 Abs. 3 ZGB)
 7.
-8.
-
-9.
-10.
-11.
-
-12.
-13.
-
-14.
-15.
-16.
-17.
-18.
-19.
-20.
-21.
-22.
-23.
-
-211.24
-
-Ernennung einer Vormundin oder eines Vormunds auf Anordnung des Gerichts (Art. 298 Abs. 3 ZGB);
 Anordnung einer Beistandschaft für das Kind (Art. 306 Abs. 2 ZGB) und Anordnung einer Beistandschaft bei der Feststellung der Vaterschaft und zur
-Wahrung des Unterhaltsanspruchs (Art. 308 Abs. 2 ZGB);
-Massnahmen zum Schutz und Bewilligung zur Anzehrung des Kindesvermögens sowie Anhalten von Dritten zur periodischen Rechnungstellung und Berichterstattung (Art. 318 Abs. 3, Art. 320 Abs. 2 und Art. 322 Abs. 2 ZGB)
-sowie Genehmigung des Inventars über das Kindesvermögen nach dem Tod
-eines Elternteils (Art. 318 Abs. 2 ZGB);
-Anordnung der Hinterlegung und der Sicherheitsleistung (Art. 324 Abs. 2
-ZGB);
-Anordnung von Vorkehrungen (Art. 333 Abs. 3 ZGB);
-Überprüfung, Auslegung und Ergänzung des Vorsorgeauftrags einschliesslich
-Einweisung der beauftragten Person in ihre Pflichten (Art. 363 und Art. 364
-ZGB) sowie Festlegung der Entschädigung beim Vorsorgeauftrag (Art. 366
-Abs. 1 ZGB);
-Zustimmung zu Rechtshandlungen des Ehegatten beziehungsweise der eingetragenen Partnerin oder des eingetragenen Partners im Rahmen der ausserordentlichen Vermögensverwaltung (Art. 374 Abs. 3 ZGB);
-Prüfung der Voraussetzungen zur Vertretungsbefugnis des Ehegatten beziehungsweise der eingetragenen Partnerin oder des eingetragenen Partners und
-Ausstellung einer Urkunde über die Vertretungsbefugnis (Art. 376 Abs. 1
-ZGB);
-Errichtung einer Vertretungsbeistandschaft oder Bestimmung der vertretungsberechtigten Person bei medizinischen Massnahmen (Art. 381 und Art. 382
-Abs. 3 ZGB);
-Ernennung der Beiständin oder des Beistands (Art. 400 bis Art. 403 ZGB) sowie deren Entlassung aus dem Amt (Art. 422 und Art. 423 ZGB);
-Festlegung der Mandatsentschädigung (Art. 404 Abs. 2 ZGB);
-Feststellung der Beendigung einer Massnahme aus gesetzlichen Gründen;
-Aufnahme und Anordnung eines öffentlichen Inventars (Art. 405 Abs. 2 und
-Abs. 3, ZGB) und Antrag auf Aufnahme eines Erbschaftsinventars (Art. 553
-Abs. 1 Ziff. 3 ZGB);
-Entbindung von der Pflicht zur Ablage des Schlussberichts und der Schlussrechnung (Art. 425 Abs. 1 Satz 2 ZGB);
-Übertragung der bestehenden Massnahme an die Behörde des neuen Wohnsitzes sowie Übernahme einer bestehenden Massnahme von der Behörde des bisherigen Wohnsitzes (Art. 442 und Art. 444 ZGB);
-Erteilung der Zustimmung bei zustimmungsbedürftigen Geschäften (Art. 416
-und Art. 417 ZGB);
-Entscheid über Zuständigkeitsfragen (Art. 444 ZGB);
-Entscheid über die Akteneinsicht (Art. 449b ZGB);
+Wahrung des Unterhaltsanspruchs (Art. 308 Abs. 2 ZGB)
+7a. * Vollzug der gerichtlich angeordneten Kindesschutzmassnahmen (Art. 315a
+Abs. 1 ZGB)
 
 13
 
 211.24
-24.
-25.
-26.
-27.
-28.
-29.
-
-30.
+8. *
 
 KESV
 
+Massnahmen zum Schutz und Bewilligung zur Anzehrung des Kindesvermögens sowie Anhalten von Dritten zur periodischen Rechnungstellung und Berichterstattung (Art. 318 Abs. 3, Art. 320 Abs. 2 und Art. 322 Abs. 2 ZGB)
+sowie Kenntnisnahme und Genehmigung des Inventars über das Kindesvermögen nach dem Tod eines Elternteils (Art. 318 Abs. 2 ZGB)
+9.
+Anordnung der Hinterlegung und der Sicherheitsleistung (Art. 324 Abs. 2
+ZGB)
+10. Anordnung von Vorkehrungen (Art. 333 Abs. 3 ZGB)
+11. * Überprüfung, Auslegung und Ergänzung des Vorsorgeauftrags einschliesslich
+Einweisung der beauftragten Person in ihre Pflichten (Art. 363 und Art. 364
+ZGB), Festlegung der Entschädigung beim Vorsorgeauftrag (Art. 366 Abs. 1
+ZGB) sowie die Prüfung der Kündigung eines Vorsorgeauftrags (Art. 367
+Abs. 1 ZGB)
+12. Zustimmung zu Rechtshandlungen des Ehegatten beziehungsweise der eingetragenen Partnerin oder des eingetragenen Partners im Rahmen der ausserordentlichen Vermögensverwaltung (Art. 374 Abs. 3 ZGB)
+13. Prüfung der Voraussetzungen zur Vertretungsbefugnis des Ehegatten beziehungsweise der eingetragenen Partnerin oder des eingetragenen Partners und
+Ausstellung einer Urkunde über die Vertretungsbefugnis (Art. 376 Abs. 1
+ZGB)
+14. Errichtung einer Vertretungsbeistandschaft oder Bestimmung der vertretungsberechtigten Person bei medizinischen Massnahmen (Art. 381 und Art. 382
+Abs. 3 ZGB)
+14a. *Erteilung der Zustimmung zum Betreten der Wohnräume und Öffnen der Post
+(Art. 391 Abs. 3 ZGB);
+15. Ernennung der Beiständin oder des Beistands (Art. 400 bis Art. 403 ZGB) sowie deren Entlassung aus dem Amt (Art. 422 und Art. 423 ZGB)
+16. Festlegung der Mandatsentschädigung (Art. 404 Abs. 2 ZGB)
+17. Feststellung der Beendigung einer Massnahme aus gesetzlichen Gründen
+18. * Anordnung eines öffentlichen Inventars (Art. 405 Abs. 2 und Abs. 3 ZGB)
+und Antrag auf Aufnahme eines Erbschaftsinventars (Art. 553 Abs. 1 Ziff. 3
+ZGB)
+18a. *Rechnungsführung (Art. 415 Abs. 1 und Art. 425 Abs. 2 ZGB);
+19. Entbindung von der Pflicht zur Ablage des Schlussberichts und der Schlussrechnung (Art. 425 Abs. 1 Satz 2 ZGB)
+20. Übertragung der bestehenden Massnahme an die Behörde des neuen Wohnsitzes sowie Übernahme einer bestehenden Massnahme von der Behörde des bisherigen Wohnsitzes (Art. 442 und Art. 444 ZGB)
+21. Erteilung der Zustimmung bei zustimmungsbedürftigen Geschäften (Art. 416
+und Art. 417 ZGB)
+22. Entscheid über Zuständigkeitsfragen (Art. 444 ZGB)
+23. Entscheid über die Akteneinsicht (Art. 449b ZGB)
+
+14
+
+KESV
+
+211.24
+
+24.
+
 Vollstreckung von Entscheiden (Art. 450g Abs. 1 ZGB) sowie Amts- und
-Rechtshilfemassnahmen;
-Erteilung von Auskunft über das Vorliegen und die Wirkungen einer Massnahme (Art. 451 Abs. 2 ZGB);
-Mitteilung an Schuldnerinnen und Schuldner (Art. 452 Abs. 2 ZGB);
-Antrag auf Verschollenerklärung (Art. 550 ZGB);
-Anordnung der Vertretungsbeistandschaft für das ungeborene Kind zur Wahrung erbrechtlicher Ansprüche (Art. 544 Abs. 1bis ZGB);
-Ausstellung einer Bescheinigung über die Berechtigung zum Handeln und die
+Rechtshilfemassnahmen
+25. Erteilung von Auskunft über das Vorliegen und die Wirkungen einer Massnahme (Art. 451 Abs. 2 ZGB)
+26. Mitteilung an Schuldnerinnen und Schuldner (Art. 452 Abs. 2 ZGB)
+27. Antrag auf Verschollenerklärung (Art. 550 ZGB)
+28. Anordnung der Vertretungsbeistandschaft für das ungeborene Kind zur Wahrung erbrechtlicher Ansprüche (Art. 544 Abs. 1bis ZGB)
+29. Ausstellung einer Bescheinigung über die Berechtigung zum Handeln und die
 übertragenen Befugnisse (Art. 40 Abs. 3 des Haager Übereinkommens über
 die Zuständigkeit, das anzuwendende Recht, die Anerkennung, Vollstreckung
 und Zusammenarbeit auf dem Gebiet der elterlichen Verantwortung und der
 Massnahmen zum Schutz von Kindern [Haager Kindesschutzübereinkommen,
-HKsÜ]1) sowie Art. 38 Abs. 3 des Haager Übereinkommens über den internationalen Schutz von Erwachsenen [Haager Erwachsenenschutzübereinkommen, HEsÜ]2));
-Regelung über die Anrechnung der Erziehungsgutschriften (Art. 52fbis der
-Verordnung über die Alters- und Hinterlassenenversicherung3)).
-
+HKsÜ]1) sowie Art. 38 Abs. 3 des Haager Übereinkommens über den internationalen Schutz von Erwachsenen [Haager Erwachsenenschutzübereinkommen, HEsÜ]2))
+30. * Regelung über die Anrechnung der Erziehungsgutschriften (Art. 52fbis der
+Verordnung über die Alters- und Hinterlassenenversicherung3))
+31. * Antrag zur Anordnung einer Kindesvertretung im Scheidungs- oder Trennungsprozess (Art. 299 Abs. 2 lit. b ZPO)
 § 40
 Angeordnete Vertretung
 1 Die Verfahrensleitung der Kindes- und Erwachsenenschutzbehörde prüft von
@@ -607,34 +607,36 @@ Anwaltstarif in Zivil- und Strafsachen4), bei anderen Personen nach dem Stundena
 Mitwirkungspflicht
 1 Die am Verfahren beteiligten Personen und Dritte sind nach Massgabe von
 Art. 160 ff. ZPO zur Mitwirkung am Verfahren verpflichtet.
-2 Verweigern Verfahrensbeteiligte die Mitwirkung, kann gestützt auf Art. 167 ZPO
-eine zwangsweise Durchsetzung der Mitwirkungspflicht erfolgen. Zulässig sind insbesondere:
-1.
-die persönliche Vorführung;
-2.
-die Untersuchung durch eine Ärztin oder einen Arzt;
+
 1)
 2)
 3)
 4)
-
-14
 
 SR 0.211.231.011
 SR 0.211.232.1
 SR 831.101
 RB 176.31
 
-KESV
+15
 
 211.24
 
-3.
+KESV
 
-die Herausgabe oder Sicherstellung von Dokumenten, Gegenständen und Vermögenswerten;
+Verweigern Verfahrensbeteiligte die Mitwirkung, kann gestützt auf Art. 167 ZPO
+eine zwangsweise Durchsetzung der Mitwirkungspflicht erfolgen. Zulässig sind insbesondere:
+1.
+die persönliche Vorführung
+2.
+die Untersuchung durch eine Ärztin oder einen Arzt
+3.
+die Herausgabe oder Sicherstellung von Dokumenten, Gegenständen und Vermögenswerten
 4.
-die Auferlegung der zusätzlich entstehenden Kosten.
+die Auferlegung der zusätzlich entstehenden Kosten
 3 Verweigern Dritte die Mitwirkung, ist nach Art. 167 ZPO vorzugehen.
+2
+
 § 42
 Ausschluss der Öffentlichkeit
 1 Das Verfahren vor der Kindes- und Erwachsenenschutzbehörde ist nicht öffentlich.
@@ -655,23 +657,28 @@ und Anwälte erfolgen. Werden Originalakten verspätet oder unvollständig oder
 anderweitig unkorrekt zurückgegeben, kann die Herausgabe von Akten künftig verweigert werden.
 3 Besteht keine anwaltliche Vertretung, erfolgt die Einsichtnahme, wo nötig unter
 Aufsicht, in den Räumen der Kindes- und Erwachsenenschutzbehörde. Auf Verlangen können gegen Gebühr Aktenkopien angefertigt werden.
-§ 45
-Abklärung des Sachverhalts
-1 Grundsätzlich ist die Kindes- und Erwachsenenschutzbehörde für die Abklärung
-des Sachverhalts zuständig. In geeigneten Fällen kann sie diese ganz oder teilweise
-an die zuständige Berufsbeistandschaft oder an die Sozialen Dienste der Politischen
-Gemeinde delegieren. Ausnahmsweise können auch andere Stellen oder Drittpersonen damit beauftragt werden.
 
-15
+16
 
 211.24
-§ 46
 
 KESV
 
-Amts- und Sozialberichte
+§ 45
 
-Die Kindes- und Erwachsenenschutzbehörde kann bei den Politischen Gemeinden
+Abklärung des Sachverhalts
+
+Die Behörde oder ein von ihr beauftragtes Behördenmitglied ermittelt den Sachverhalt von Amtes wegen und erhebt die Beweise durch Befragung von Beteiligten,
+Zeugen, Auskunftspersonen, durch den Beizug von Urkunden, Amtsberichten oder
+Gutachten von Sachverständigen, durch Augenschein oder auf andere geeignete
+Weise. *
+2 In geeigneten Fällen kann sie für die Abklärungen die zuständige Berufsbeistandschaft, die Sozialen Dienste der Politischen Gemeinden oder ausnahmsweise Dritte
+beiziehen. *
+1
+
+§ 46
+Amts- und Sozialberichte
+1 Die Kindes- und Erwachsenenschutzbehörde kann bei den Politischen Gemeinden
 Amts- oder Sozialberichte einholen.
 2 Amtsberichte stellen die bei der Politischen Gemeinde bereits vorhandenen Informationen zusammen, ohne Analyse und Bewertung der Daten.
 3 Sozialberichte beschreiben die Lebenssituation der betroffenen Person, analysieren
@@ -682,8 +689,6 @@ des Kindeswohls, bei Sorge- und Besuchsrechtsfragen und bei Personen mit psychis
 5 Soweit der betroffenen Person nicht die unentgeltliche Rechtspflege bewilligt wurde, kann die Politische Gemeinde bei ihr für die Erstellung von Amts- und Sozialberichten eine Aufwandentschädigung entsprechend § 27 Abs. 2 geltend machen.
 6 Die Kindes- und Erwachsenenschutzbehörde kann bei der Politischen Gemeinde
 zusätzliche Informationen verlangen.
-1
-
 § 47
 Einbezug der Politischen Gemeinden
 1 Die Kindes- und Erwachsenenschutzbehörde kann die Politische Gemeinde, in welcher die betroffene Person ihren Wohnsitz oder Aufenthalt hat, im Verfahren zur
@@ -693,28 +698,25 @@ insbesondere wenn die Massnahme direkte und mindestens vorläufige Kosten von
 über Fr. 10'000 pro Jahr auslöst, gibt die Kindes- und Erwachsenenschutzbehörde
 der Gemeinde vorgängig Gelegenheit zur Stellungnahme. Bei Gefahr im Verzug ist
 der Gemeinde nachträglich Gelegenheit zur Stellungnahme zu geben. *
-3 Die Behörde gibt der Gemeinde Akteneinsicht, soweit dies zur Wahrung ihres Anhörungsrechts gemäss Abs. 1 und Abs. 2 notwendig ist. Die Personen, denen Akteneinsicht gewährt wird, unterstehen der Verschwiegenheitspflicht. *
-4 Die Gemeinde wird durch den Einbezug in das Verfahren nicht zur Verfahrenspartei. *
-5 Die Politischen Gemeinden sind in hängigen Verfahren im Übrigen auch ohne entsprechende Aufforderung berechtigt, der Kindes- und Erwachsenenschutzbehörde
-eine schriftliche Stellungnahme einzureichen. *
 
-16
+17
 
 211.24
 
 KESV
 
+Die Behörde gibt der Gemeinde Akteneinsicht, soweit dies zur Wahrung ihres Anhörungsrechts gemäss Abs. 1 und Abs. 2 notwendig ist. Die Personen, denen Akteneinsicht gewährt wird, unterstehen der Verschwiegenheitspflicht. *
+4 Die Gemeinde wird durch den Einbezug in das Verfahren nicht zur Verfahrenspartei. *
+5 Die Politischen Gemeinden sind in hängigen Verfahren im Übrigen auch ohne entsprechende Aufforderung berechtigt, der Kindes- und Erwachsenenschutzbehörde
+eine schriftliche Stellungnahme einzureichen. *
+3
+
 § 48
-
 Amtshilfe und Zusammenarbeit
-
-Bei Differenzen im Zusammenhang mit Art. 448 Abs. 4 ZGB vermittelt das Obergerichtspräsidium.
-2 Kommt keine Einigung zustande, hat die Kindes- und Erwachsenenschutzbehörde
-bei Verwaltungsstellen deren Aufsichtsbehörde anzurufen. Im Bereich der Zivil- und
-Strafrechtspflege entscheidet das Obergericht.
+1 … *
+2 Bei Verweigerung der Amtshilfe gemäss Art. 448 Abs. 4 ZGB hat die Kindes- und
+Erwachsenenschutzbehörde bei Verwaltungsstellen deren Aufsichtsbehörde anzurufen. Im Bereich der Zivil- und Strafrechtspflege entscheidet das Obergericht. *
 3 Bei Problemen im Bereich von Art. 317 ZGB vermittelt das Obergerichtspräsidium; über Kompetenzkonflikte entscheidet das Obergericht.
-1
-
 § 49
 Zusammenarbeit mit anderen Stellen
 1 Die Kindes- und Erwachsenenschutzbehörden arbeiten im Rahmen des Bundesrechts mit beteiligten Stellen und Personen zusammen, namentlich mit Schulbehörden, Schulleitungen und deren Beratungsdiensten, Lehrpersonen, Betreuungs- und
@@ -728,28 +730,31 @@ voraus, dass die Anbieterin oder der Anbieter bei der zuständigen kantonalen Be
 § 50
 Zusammenarbeit mit der Polizei
 1 Die Kindes- und Erwachsenenschutzbehörden arbeiten im Rahmen des Bundesrechts mit den Polizeiorganen zusammen.
-2 Die Kindes- und Erwachsenenschutzbehörden oder die mit dem Vollzug von Massnahmen beauftragte Person können zur Vollstreckung von Anordnungen beim Polizeikommando die Unterstützung der Polizeiorgane anfordern, namentlich zur Vorführung von betroffenen Personen oder zu deren Überführung in eine Einrichtung.
-3 Wenn Massnahmen des Erwachsenenschutzes angezeigt erscheinen, meldet das
-Polizeikommando der zuständigen Kindes- und Erwachsenenschutzbehörde, wenn
-eine Person in Gewahrsam genommen wurde, oder wenn ihr gegenüber eine Wegweisung oder Fernhaltung verfügt wurde.
 
-17
-
-211.24
-§ 51
+18
 
 KESV
 
-Zusammenarbeit mit Privaten
+211.24
 
-Die Kindes- und Erwachsenenschutzbehörden können im Rahmen ihrer Aufgabenerfüllung mit gemeinnützigen Organisationen oder Privatpersonen zusammenarbeiten.
+Die Kindes- und Erwachsenenschutzbehörden oder die mit dem Vollzug von Massnahmen beauftragte Person können beim Polizeikommando die Unterstützung der
+Polizeiorgane anfordern, namentlich zur Zustellung von Vorladungen und Entscheiden, zur Überführung von Personen in eine Einrichtung, zur Durchsetzung von
+Zwangsmassnahmen und Ersatzvornahmen, zur Urteilsvollstreckung sowie zur
+Durchsetzung von Beweisanordnungen, vorsorglichen oder superprovisorischen
+Massnahmen. *
+3 Wenn Massnahmen des Erwachsenenschutzes angezeigt erscheinen, meldet das
+Polizeikommando der zuständigen Kindes- und Erwachsenenschutzbehörde, wenn
+eine Person in Gewahrsam genommen wurde, oder wenn ihr gegenüber eine Wegweisung oder Fernhaltung verfügt wurde.
+2
+
+§ 51
+Zusammenarbeit mit Privaten
+1 Die Kindes- und Erwachsenenschutzbehörden können im Rahmen ihrer Aufgabenerfüllung mit gemeinnützigen Organisationen oder Privatpersonen zusammenarbeiten.
 2 Werden Aufgaben dauerhaft an gemeinnützige Organisationen oder Privatpersonen
 übertragen, so ist mit ihnen, soweit nicht das Departement für Justiz und Sicherheit
 bereits eine entsprechende Vereinbarung getroffen hat, eine Leistungsvereinbarung
 abzuschliessen, in der die Art, die Menge und die Qualität der Leistungen, deren Abgeltung und die Qualitätssicherung geregelt werden. Die Einhaltung der Vereinbarung ist durch die Behörde regelmässig zu kontrollieren.
 3 Die abgeschlossenen Leistungsvereinbarungen sind dem Obergericht zur Genehmigung zu unterbreiten.
-1
-
 § 51a * Fallkonferenzen
 1 Zur Sicherstellung der Zusammenarbeit im Rahmen eines kindes- oder erwachsenenschutzrechtlichen Verfahrens oder des Vollzugs einer angeordneten Kindes- oder Erwachsenenschutzmassnahme kann die Kindes- und Erwachsenenschutzbehörde betroffene öffentliche und private Stellen zu Fallkonferenzen einberufen.
 2 Sie bestimmt die Personen oder Stellen, die an den Fallkonferenzen teilnehmen.
@@ -761,34 +766,30 @@ vorbehalten.
 Mündliche Verhandlungen
 1 Die Kindes- und Erwachsenenschutzbehörde kann eine mündliche Verhandlung
 durchführen. Diese findet in der Regel am Sitz der Behörde statt.
-2 In der Regel führt die Behörde eine mündliche Verhandlung durch,
-1.
-wenn es um eine fürsorgerische Unterbringung oder um weitgehende ambulante Massnahmen oder Massnahmen zur Nachbetreuung geht;
-2.
-wenn im Erwachsenenschutz eine Beistandschaft mit einer erheblichen Beschränkung der Handlungsfähigkeit gegen den Willen der betroffenen Person
-vorgesehen ist;
-3.
-wenn ein Entzug der elterlichen Obhut oder der elterlichen Sorge von Amtes
-wegen vorgesehen ist;
-4.
-wenn zwischen den Eltern Kinderbelange strittig sind.
-3 Die Verfahrensleitung der Behörde kann ausnahmsweise eine mündliche Verhandlung ohne Teilnahme der betroffenen Person anordnen, sofern an ihrer Stelle eine
-Vertreterin oder ein Vertreter teilnimmt.
 
-18
+19
 
 211.24
 
 KESV
 
+In der Regel führt die Behörde eine mündliche Verhandlung durch,
+1.
+wenn es um eine fürsorgerische Unterbringung oder um weitgehende ambulante Massnahmen oder Massnahmen zur Nachbetreuung geht,
+2.
+wenn im Erwachsenenschutz eine Beistandschaft mit einer erheblichen Beschränkung der Handlungsfähigkeit gegen den Willen der betroffenen Person
+vorgesehen ist,
+3. * wenn ein Entzug des Aufenthaltsbestimmungsrechts oder der elterlichen Sorge von Amtes wegen vorgesehen ist oder
+4.
+wenn zwischen den Eltern Kinderbelange strittig sind.
+3 Die Verfahrensleitung der Behörde kann ausnahmsweise eine mündliche Verhandlung ohne Teilnahme der betroffenen Person anordnen, sofern an ihrer Stelle eine
+Vertreterin oder ein Vertreter teilnimmt.
+2
+
 § 53
-
 Schriftenwechsel
-
-Führt die Kindes- und Erwachsenenschutzbehörde einen Schriftenwechsel durch,
+1 Führt die Kindes- und Erwachsenenschutzbehörde einen Schriftenwechsel durch,
 sind den in ihrer Rechtsstellung betroffenen Personen die Eingaben der übrigen Verfahrensbeteiligten oder die von der Behörde neu zu den Akten genommenen Unterlagen vor dem Entscheid zur Kenntnis zu bringen. Werden neue Akten von Belang eingereicht, ist in der Regel Frist zur Stellungnahme zu diesen Unterlagen anzusetzen. *
-1
-
 § 54
 Notwendigkeit von Anhörungen
 1 Die betroffene Person ist grundsätzlich persönlich anzuhören, soweit dies nicht als
@@ -796,15 +797,24 @@ unverhältnismässig erscheint oder aus objektiven Gründen nicht in Betracht ko
 wie etwa wenn Gefahr im Verzug ist.
 2 Soweit notwendig sind neben der betroffenen Person auch die Angehörigen oder
 der betroffenen Person nahe stehende Personen und gegebenenfalls ihre Vertrauensperson anzuhören.
-3 Im Verfahren bezüglich Massnahmen zum Schutz des Kindes ist das Kind persönlich anzuhören, soweit nicht sein Alter oder andere triftige Gründe dagegen sprechen.
+3 … *
 4 Bei Behörden und Stellen, die sich mit der betroffenen Person befasst haben, wird
 in der Regel ein schriftlicher Bericht eingeholt.
 § 55
 Vorladung zur Anhörung
 1 Die Einladung zu einer Anhörung ergeht entsprechend Art. 133 ff. ZPO. Die Einladung kann vorerst auch formlos und ohne Androhung von Säumnisfolgen erfolgen.
+
+20
+
+211.24
+
+KESV
+
 § 56
+
 Durchführung von Anhörungen
-1 Anhörungen erfolgen durch die Behörde oder eine Delegation der Behörde. Ausser
+
+Anhörungen erfolgen durch die Behörde oder eine Delegation der Behörde. Ausser
 in Fällen der fürsorgerischen Unterbringung darf die Anhörung in geeigneten Fällen
 auch durch entsprechend qualifizierte Mitarbeitende des Fachsekretariats durchgeführt werden. *
 2 Die Anhörung von Kindern erfolgt durch ein geeignetes Mitglied der Behörde oder
@@ -813,19 +823,12 @@ durch eine Fachperson.
 die Aktuarin oder der Aktuar ebenso wie die Mitglieder berechtigt, Ergänzungsfragen zu stellen.
 4 In der Regel ist der wesentliche Inhalt von Aussagen zu protokollieren.
 5 Ist eine förmliche Anhörung nicht möglich, so ist über die Wahrnehmungen der befragenden Personen ein Protokoll zu führen.
-
-19
-
-211.24
-
-KESV
-
-Das Anhörungsprotokoll ist von der angehörten Person und von der befragenden
+6 Das Anhörungsprotokoll ist von der angehörten Person und von der befragenden
 Person beziehungsweise von der Verfahrensleitung sowie gegebenenfalls von der
 Übersetzerin oder vom Übersetzer zu unterzeichnen. Im Verfahren betreffend fürsorgerische Unterbringung und bei der Anhörung von Kindern kann auf die Unterzeichnung durch die angehörte Person verzichtet werden. *
 7 Zur Unterstützung des Protokolls können Bild- oder Tonaufnahmegeräte verwendet
 werden. Dies ist den Beteiligten zu Beginn der Anhörung bekannt zu geben.
-6
+1
 
 § 57
 Gutachten
@@ -840,23 +843,25 @@ Gutachten eingeholt wird.
 Beratung
 1 Die Kindes- und Erwachsenenschutzbehörde berät ihre Entscheide in der Regel
 mündlich.
-2 In einfachen Verfahren oder in dringenden Fällen kann die Behörde Entscheide auf
+
+21
+
+211.24
+
+KESV
+
+In einfachen Verfahren oder in dringenden Fällen kann die Behörde Entscheide auf
 dem Zirkulationsweg fällen. Zirkularentscheide sind als solche zu bezeichnen. Sobald ein Mitglied der Behörde es verlangt, ist eine mündliche Beratung durchzufüh ren.
 3 Die beteiligten Mitglieder der Behörde sind zur Stimmabgabe verpflichtet.
+2
+
 § 59
 Ausfertigung der Entscheide
 1 Das Rubrum der Entscheide beginnt mit dem Kantonswappen und der Bezeichnung
 der Kindes- und Erwachsenenschutzbehörde; es enthält ausserdem die Besetzung der
 Behörde, Ort und Datum des Entscheids und den Gegenstand des Verfahrens, die
 Personalien der betroffenen Person und deren Vertretung, gegebenenfalls ihrer Vertrauensperson und der übrigen Verfahrensbeteiligten sowie die Geschäftsnummer.
-
-20
-
-KESV
-
-211.24
-
-Als Angaben über die betroffene Person sind aufzuführen: Name, Vorname, Wohnort und Adresse sowie Geburtsdatum und Heimatort oder Staatsangehörigkeit.
+2 Als Angaben über die betroffene Person sind aufzuführen: Name, Vorname, Wohnort und Adresse sowie Geburtsdatum und Heimatort oder Staatsangehörigkeit.
 3 Jeder Entscheid hat das Dispositiv, die Entscheidgründe, die Angabe der Personen
 und Stellen, denen der Entscheid mitzuteilen ist, die Rechtsmittelbelehrung und das
 Datum der Spedition zu enthalten.
@@ -867,13 +872,21 @@ werden.
 unterzeichnet. Die Unterzeichnung kann vertretungsweise durch ein anderes Mitglied der Behörde, das an der Entscheidfällung beteiligt war, und durch das stellvertretende Aktuariat erfolgen. Prozesserledigende einzelrichterliche Entscheide werden vom urteilenden Behördenmitglied und, soweit es an der Beratung des Entscheids teilnahm, vom Aktuariat unterzeichnet. Im Verhinderungsfall unterzeichnet
 das durch die Geschäftsordnung oder durch das urteilende Behördenmitglied als
 Stellvertretung bezeichnete Mitglied der Behörde. *
-7 Entscheide, die in einzelrichterlicher Zuständigkeit ergehen, sowie Entscheide der
-Verfahrensleitung werden vom zuständigen Mitglied unterzeichnet.
-2
+7 Prozessleitende Entscheide der Verfahrensleitung werden vom zuständigen Mitglied unterzeichnet. *
+8 Entscheide, mit denen innerhalb derselben Berufsbeistandschaft nur die Person der
+Beiständin oder des Beistands geändert wird, können in Briefform ergehen, in welchem die bisherigen Anordnungen gemäss ursprünglichem Entscheid bestätigt werden. Der Brief enthält eine Rechtmittelbelehrung. *
+
+22
+
+211.24
+
+KESV
 
 § 60
+
 Eröffnung und Publikation der Entscheide
-1 Die Entscheide der Kindes- und Erwachsenenschutzbehörde werden den am Verfahren Beteiligten in schriftlicher Ausfertigung zugestellt.
+
+Die Entscheide der Kindes- und Erwachsenenschutzbehörde werden den am Verfahren Beteiligten in schriftlicher Ausfertigung eingeschrieben zugestellt. *
 2 Führt die Behörde eine mündliche Verhandlung durch, kann sie den Entscheid zunächst mündlich eröffnen.
 3 Wird bei Entscheiden eine zweite Zustellung vorgenommen, ist auf den Lauf der
 Rechtsmittelfrist hinzuweisen.
@@ -881,47 +894,32 @@ Rechtsmittelfrist hinzuweisen.
 zu veröffentlichen. Aus triftigen Gründen und mit Rücksicht auf die Interessen der
 betroffenen Person oder allenfalls anderer Verfahrensbeteiligter kann die Publikation in abgekürzter Form erfolgen und sich auf die wesentlichen Punkte beschränken.
 Die Rechtsmittelfrist beginnt bei öffentlicher Publikation am Tag nach dem Erscheinen des Amtsblatts zu laufen.
+1
 
-21
-
-211.24
 § 61
-
-KESV
-
 Mitteilungen im Allgemeinen *
-
-Die Kindes- und Erwachsenenschutzbehörde teilt ihre Entscheide den Behörden
+1 Die Kindes- und Erwachsenenschutzbehörde teilt ihre Entscheide den Behörden
 mit, die zur Erfüllung ihrer gesetzlichen Aufgabe Kenntnis von Anordnungen und
 Massnahmen sowie deren Beendigung haben müssen.
 2 Mitteilungen an Amtsstellen und an Drittpersonen können auf dem Korrespondenzweg oder mit Formular erfolgen, insbesondere in den Fällen von Art. 413 Abs. 3 und
 Art. 452 Abs. 2 ZGB sowie an: *
 1.
 das Betreibungsamt gemäss Art. 68c und Art. 68d des Bundesgesetzes über
-Schuldbetreibung und Konkurs (SchKG)1);
+Schuldbetreibung und Konkurs (SchKG)1)
 2.
-das Grundbuchamt gemäss Art. 395 Abs. 4 ZGB;
+das Grundbuchamt gemäss Art. 395 Abs. 4 ZGB
 3.
-die Banken und andere Institute gemäss Art. 395 Abs. 3 ZGB;
-4. * das Zivilstandsamt gemäss Art. 449c ZGB und Art. 42 Abs. 1 lit. c der Zivilstandsverordnung2);
+die Banken und andere Institute gemäss Art. 395 Abs. 3 ZGB
+4. * das Zivilstandsamt gemäss Art. 449c ZGB und Art. 42 Abs. 1 lit. c der Zivilstandsverordnung2)
 5.
-das kantonale Migrationsamt gemäss Art. 82 Abs. 2 der Verordnung über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE)3);
+das kantonale Migrationsamt gemäss Art. 82 Abs. 2 der Verordnung über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE)3)
 6.
 die Kantonale Ausweisstelle gemäss Art. 13 Abs. 1 lit. c des Bundesgesetzes
-über die Ausweise für Schweizer Staatsangehörige (AwG)4);
+über die Ausweise für Schweizer Staatsangehörige (AwG)4)
 7.
-den zuständigen konsularischen Posten gemäss Art. 37 lit. b des Wiener Übereinkommens über die konsularischen Beziehungen5);
+den zuständigen konsularischen Posten gemäss Art. 37 lit. b des Wiener Übereinkommens über die konsularischen Beziehungen5)
 8.
-die Zentrale Ausgleichskasse gemäss Art. 18c der Verordnung über die Familienzulagen (FamZV)6);
-9. * die Sozialen Dienste der Politischen Gemeinde, in welcher die betroffene Person ihren Wohnsitz oder Aufenthalt hat, soweit es um die Anordnung und
-Aufhebung von Massnahmen oder um den Verzicht auf Massnahmen geht;
-10. * die zuständige Schulbehörde, wenn durch den Entscheid schulpflichtige Kinder betroffen sind und diese Behörde vom Entscheid Kenntnis haben muss.
-11.–12. *…
-3 Einem Kind, welches das 14. Altersjahr vollendet hat, ist der Entscheid zuzustellen, wenn damit Kinderbelange geregelt werden. Kindern unter 14 Jahren können
-Entscheide über Kinderbelange zugestellt werden, sofern die Behörde dies als notwendig erachtet.
-4 Entscheide betreffend die fürsorgerische Unterbringung oder ambulante Massnahmen oder Massnahmen zur Nachbetreuung sind gegebenenfalls der Vertrauensperson der betroffenen Person ebenfalls zuzustellen.
-1
-
+die Zentrale Ausgleichskasse gemäss Art. 18c der Verordnung über die Familienzulagen (FamZV)6)
 1)
 2)
 3)
@@ -929,37 +927,43 @@ Entscheide über Kinderbelange zugestellt werden, sofern die Behörde dies als n
 5)
 6)
 
-22
-
 SR 281.1
 SR 211.112.2
 SR 142.201
-SR 143.1
+SRB143.1
 SR 0.191.02
 SR 836.21
+
+23
 
 211.24
 
 KESV
 
-§ 61a *
+9. *
 
-Meldungen an das Einwohneramt
-
-Die Kindes- und Erwachsenenschutzbehörde meldet dem Einwohneramt der Politischen Gemeinde, in welcher die betroffene Person ihren aktuellen oder zuletzt be kannten Hauptwohnsitz hat:
+die Sozialen Dienste der Politischen Gemeinde, in welcher die betroffene Person ihren Wohnsitz oder Aufenthalt hat, soweit es um die Anordnung und
+Aufhebung von Massnahmen oder um den Verzicht auf Massnahmen geht
+10. * die zuständige Schulbehörde, wenn durch den Entscheid schulpflichtige Kinder betroffen sind und diese Behörde vom Entscheid Kenntnis haben muss
+11.–12. *…
+3 Einem Kind, welches das 14. Altersjahr vollendet hat, ist der Entscheid zuzustellen, wenn damit Kinderbelange geregelt werden. Kindern unter 14 Jahren können
+Entscheide über Kinderbelange zugestellt werden, sofern die Behörde dies als notwendig erachtet.
+4 Entscheide betreffend die fürsorgerische Unterbringung oder ambulante Massnahmen oder Massnahmen zur Nachbetreuung sind gegebenenfalls der Vertrauensperson der betroffenen Person ebenfalls zuzustellen.
+§ 61a * Meldungen an das Einwohneramt
+1 Die Kindes- und Erwachsenenschutzbehörde meldet dem Einwohneramt der Politischen Gemeinde, in welcher die betroffene Person ihren aktuellen oder zuletzt be kannten Hauptwohnsitz hat:
 1.
 die Anordnung, Übertragung, Übernahme, Änderung oder Aufhebung von
 umfassenden Beistandschaften sowie von anderen Beistandschaften unter Angabe der Art der Beistandschaft sowie mit einem ausdrücklichem Vermerk,
 wenn durch die Massnahme die Handlungsfähigkeit der betroffenen Person
-eingeschränkt wird;
+eingeschränkt wird
 2.
 die Feststellung oder den Verlust der Wirksamkeit des Vorsorgeauftrags für
-eine dauernd urteilsunfähige Person;
+eine dauernd urteilsunfähige Person
 3.
 die Anordnung, Übertragung, Übernahme, Änderung oder Aufhebung einer
-Vormundschaft über eine minderjährige Person;
-4.
-andere Entscheide, welche einen Einfluss auf den Wohnsitz einer Person haben, insbesondere im Zusammenhang mit der Obhut über minderjährige Personen.
+Vormundschaft über eine minderjährige Person
+4. * andere Entscheide, welche einen Einfluss auf den Wohnsitz einer Person haben, insbesondere im Zusammenhang mit dem Aufenthaltsbestimmungsrecht
+über minderjährige Personen
 2 In diesen Fällen teilt die Behörde dem Einwohneramt gleichzeitig die Kontaktadresse der zuständigen Mandatsträgerin oder des zuständigen Mandatsträgers sowie
 gegebenenfalls des Aufenthaltsorts der betroffenen Partei, wie etwa Erziehungs-,
 Versorgungs-, Heil- oder Strafanstalt oder Pflegefamilie, sowie den Wechsel dieser
@@ -969,59 +973,6 @@ das Amtsgeheimnis gemäss Art. 451 ZGB gebunden und vorbehältlich besonderer
 rechtlicher Grundlagen nicht berechtigt, diese Informationen an andere Amtsstellen
 oder Dritte weiterzugeben. Vorbehalten bleiben Mitteilungen an andere
 Einwohnerämter.
-1
-
-§ 62
-Verfahrenskosten
-1 Die Kosten des Verfahrens vor der Kindes- und Erwachsenenschutzbehörde bestehen aus der Verfahrensgebühr und den Kosten einer von der Behörde angeordneten
-Vertretung sowie den Barauslagen.
-2 Als Barauslagen gelten alle der Behörde entstandenen Auslagen, insbesondere für
-Leistungen Dritter, wie die Kosten für Gutachten und ärztliche Fachberichte sowie
-die Auslagen für Übersetzungen, für Publikationen und für entrichtete Gebühren.
-§ 63
-Kostenverlegung
-1 Die Kostenverlegung wird in der Regel im verfahrenserledigenden Entscheid vorgenommen.
-
-23
-
-211.24
-
-KESV
-
-Die Verfahrenskosten werden der betroffenen Person auferlegt, sofern nicht besondere Umstände eine andere Verlegung der Kosten oder den Verzicht auf Verfahrenskosten rechtfertigen. Vorbehalten bleibt die Gewährung der unentgeltlichen Rechtspflege.
-3 Soweit die betroffene Person das Verfahren nicht mutwillig oder leichtfertig veranlasst oder dessen Durchführung in vorwerfbarer Weise erschwert hat, werden keine
-Verfahrenskosten erhoben:
-1.
-in Verfahren betreffend fürsorgerische Unterbringung;
-2.
-in Verfahren nach Art. 419 ZGB;
-3.
-bei Aufsichtsbeschwerden;
-4.
-gegenüber Minderjährigen;
-5.
-in Verfahren betreffend die Sterilisation.
-4 In Verfahren betreffend fürsorgerische Unterbringung und betreffend Sterilisation
-können die Barauslagen der Behörde, insbesondere die Kosten für Gutachten und
-Fachberichte, der betroffenen Partei auferlegt werden, wenn sie sich in günstigen
-wirtschaftlichen Verhältnissen befindet.
-5 In Kindesschutzverfahren und in Verfahren betreffend den persönlichen Verkehr,
-die elterliche Sorge oder den Unterhalt sind die Verfahrenskosten in der Regel von
-den Eltern zu tragen.
-2
-
-§ 64
-Inkasso, Erlass und Stundung
-1 Das Inkasso der Verfahrenskosten ist Sache der Kindes- und Erwachsenenschutzbehörde.
-2 Über Stundung, Reduktion und Erlass der Verfahrenskosten entscheidet die Behörde, bis zu einem Betrag von Fr. 500 deren Präsidium.
-3 Bei einem Weiterzug von Entscheiden regelt die Beschwerdeinstanz in ihrem Entscheid, welche Kosten durch welche Instanz bezogen werden.
-§ 65
-Parteikosten und Parteientschädigungen
-1 Im Verfahren vor der Kindes- und Erwachsenenschutzbehörde besteht kein Anspruch auf Parteikostenersatz oder Entschädigung. Die Behörde kann indessen,
-wenn sie von einer Massnahme absieht oder besondere Umstände vorliegen, ausnahmsweise eine angemessene Entschädigung zusprechen, wenn eine anwaltliche
-Vertretung besteht und diese sachlich geboten war, oder wenn in einem aufwändigen
-Verfahren eine betroffene Person sich selber vertritt oder sich durch jemanden ver treten lässt, der nicht Anwältin oder Anwalt ist.
-2 Minderjährigen werden keine Parteikosten auferlegt.
 
 24
 
@@ -1029,19 +980,68 @@ Verfahren eine betroffene Person sich selber vertritt oder sich durch jemanden v
 
 KESV
 
-§ 66
+§ 62
 
-Aktenrückgabe
+Verfahrenskosten
 
-Die von den Verfahrensbeteiligten eingereichten Akten werden in der Regel auch
-nach Abschluss des Verfahrens nur auf deren ausdrückliches Verlangen zurückgegeben.
-2 Die Rückgabe solcher Akten darf in jedem Fall erst nach Ablauf der Rechtsmittelfrist zuzüglich 14 Tagen erfolgen.
+Die Kosten des Verfahrens vor der Kindes- und Erwachsenenschutzbehörde bestehen aus der Verfahrensgebühr und den Kosten einer von der Behörde angeordneten
+Vertretung sowie den Barauslagen.
+2 Als Barauslagen gelten alle der Behörde entstandenen Auslagen, insbesondere für
+Leistungen Dritter, wie die Kosten für Gutachten und ärztliche Fachberichte sowie
+die Auslagen für Übersetzungen, für Publikationen und für entrichtete Gebühren.
 1
 
-§ 67
-Rechtskraftbescheinigungen
-1 Die Obergerichtskanzlei stellt Rechtskraftbescheinigungen für die Entscheide der
-Kindes- und Erwachsenenschutzbehörde aus. Vorbehalten bleibt § 9 Abs. 4 ZSRV. *
+§ 63
+Kostenverlegung
+1 Die Kostenverlegung wird in der Regel im verfahrenserledigenden Entscheid vorgenommen.
+2 Die Verfahrenskosten werden der betroffenen Person auferlegt, sofern nicht besondere Umstände eine andere Verlegung der Kosten oder den Verzicht auf Verfahrenskosten rechtfertigen. Vorbehalten bleibt die Gewährung der unentgeltlichen Rechtspflege.
+3 Soweit die betroffene Person das Verfahren nicht mutwillig oder leichtfertig veranlasst oder dessen Durchführung in vorwerfbarer Weise erschwert hat, werden keine
+Verfahrenskosten erhoben:
+1.
+in Verfahren betreffend fürsorgerische Unterbringung
+2.
+in Verfahren nach Art. 419 ZGB
+3.
+bei Aufsichtsbeschwerden
+4.
+gegenüber Minderjährigen
+5.
+in Verfahren betreffend die Sterilisation
+4 In Verfahren betreffend fürsorgerische Unterbringung und betreffend Sterilisation
+können die Barauslagen der Behörde, insbesondere die Kosten für Gutachten und
+Fachberichte, der betroffenen Partei auferlegt werden, wenn sie sich in günstigen
+wirtschaftlichen Verhältnissen befindet.
+5 In Kindesschutzverfahren und in Verfahren betreffend den persönlichen Verkehr,
+die elterliche Sorge oder den Unterhalt sind die Verfahrenskosten in der Regel von
+den Eltern zu tragen.
+§ 64
+Inkasso, Erlass und Stundung
+1 Das Inkasso der Verfahrenskosten ist Sache der Kindes- und Erwachsenenschutzbehörde.
+2 Über Stundung, Reduktion und Erlass der Verfahrenskosten entscheidet die Verfahrensleitung. *
+3 Bei einem Weiterzug von Entscheiden regelt die Beschwerdeinstanz in ihrem Entscheid, welche Kosten durch welche Instanz bezogen werden.
+
+25
+
+211.24
+
+KESV
+
+§ 65
+
+Parteikosten und Parteientschädigungen im Verfahren vor der Kindesund Erwachsenenschutzbehörde *
+1 Im Verfahren vor der Kindes- und Erwachsenenschutzbehörde besteht kein Anspruch auf Parteientschädigung. Eine solche kann ausnahmsweise zugesprochen
+werden, wenn sich dies bei komplizierter Sachlage oder schwierigen Rechtsfragen
+rechtfertigt. *
+2 Minderjährigen werden keine Parteikosten auferlegt.
+§ 66
+Aktenrückgabe
+1 Die von den Verfahrensbeteiligten eingereichten Akten werden in der Regel auch
+nach Abschluss des Verfahrens nur auf deren ausdrückliches Verlangen zurückgegeben.
+2 Die Rückgabe solcher Akten darf in jedem Fall erst nach Ablauf der Rechtsmittelfrist zuzüglich 14 Tagen erfolgen.
+§ 67 *
+
+…
+
 § 68
 Archivierung
 1 Die Kindes- und Erwachsenenschutzbehörde archiviert die Akten der von ihr geführten abgeschlossenen Verfahren.
@@ -1056,28 +1056,31 @@ das Obergericht.
 6 Über die Übernahme von Archivmaterial durch das Staatsarchiv und die Vernichtung von Akten ist ein Protokoll zu erstellen, welches im Archiv der Kindes- und Erwachsenenschutzbehörde verbleibt.
 7 Abs. 1 bis Abs. 6 finden sinngemässe Anwendung, wenn die Produktion der Akten
 rein elektronisch erfolgt.
-§ 69
-Akteneinsicht bei abgeschlossenen Verfahren
-1 Über die Akteneinsicht bei abgeschlossenen Verfahren entscheidet die Instanz,
-welche die Akten aufbewahrt.
-2 Die Akteneinsicht wird gewährt, wenn ein schutzwürdiges Interesse geltend gemacht werden kann.
-3 Entscheide über die Akteneinsicht unterliegen der Beschwerde.
 
-25
+26
 
 211.24
 
 KESV
+
+§ 69
+
+Akteneinsicht bei abgeschlossenen Verfahren
+
+Über die Akteneinsicht bei abgeschlossenen Verfahren entscheidet die Instanz,
+welche die Akten aufbewahrt.
+2 Die Akteneinsicht wird gewährt, wenn ein schutzwürdiges Interesse geltend gemacht werden kann.
+3 Entscheide über die Akteneinsicht unterliegen der Beschwerde.
+1
 
 2.3 Verfahren vor der Beschwerdeinstanz
 § 70
 Untersuchungsgrundsatz
 1 Für das Verfahren vor der Beschwerdeinstanz gilt Art. 446 ZGB sinngemäss.
 § 71
-Beschränkte Öffentlichkeit
-1 Das Verfahren vor der Beschwerdeinstanz ist nicht öffentlich. Auf Antrag eines
-Verfahrensbeteiligten kann die Beschwerdeinstanz die Durchführung einer öffentlichen Verhandlung anordnen, sofern nicht überwiegende Interessen entgegenstehen.
-2 Die Urteilsberatung ist nicht öffentlich.
+Öffentlichkeit *
+1 Das Verfahren vor der Beschwerdeinstanz ist nicht öffentlich. *
+2 … *
 § 72
 Verfahren
 1 Die Beschwerdeinstanz setzt den am Verfahren beteiligten Personen Frist zur
@@ -1089,33 +1092,38 @@ mündliche Verhandlung durch, kann sie auf die Einholung schriftlicher Stellungn
 3 Aus zureichenden Gründen kann die Beschwerdeinstanz die Vorinstanz zur Abgabe einer Vernehmlassung verpflichten.
 4 Bei Beschwerden gegen Entscheide betreffend fürsorgerische Unterbringung findet
 Art. 450e ZGB Anwendung. Die Beschwerdeinstanz kann die ärztlich verantwortliche Person der Einrichtung verpflichten, an der mündlichen Verhandlung teilzunehmen; diese ist zur Auskunft verpflichtet.
+
+27
+
+211.24
 § 73
+
+KESV
+
 Vorsorgliche Massnahmen
-1 Vorsorgliche Massnahmen und superprovisorische Anordnungen können während
+
+Vorsorgliche Massnahmen und superprovisorische Anordnungen können während
 des Beschwerdeverfahrens von der Verfahrensleitung der Beschwerdeinstanz oder
-von der Kindes- und Erwachsenenschutzbehörde getroffen werden.
+von der Kindes- und Erwachsenenschutzbehörde getroffen werden. Ausgenommen
+sind vorsorgliche Massnahmen, welche die Handlungsfähigkeit der betroffenen Person einschränken oder auf andere Weise ihre persönliche Freiheit schwerwiegend
+beeinträchtigen, sofern es sich nicht um dringende vorsorgliche Massnahmen im
+Sinne von Art. 445 Abs. 2 ZGB handelt. *
+1
+
 § 74
 Schlechterstellung
 1 Nimmt die Beschwerdeinstanz einen Entscheid in Aussicht, der eine Schlechterstellung der beschwerdeführenden Person zur Folge haben kann, macht sie die am
 Verfahren Beteiligten vorgängig darauf aufmerksam und ermöglicht ihnen eine entsprechende Stellungnahme.
-
-26
-
-211.24
-
-KESV
-
+§ 74a * Mitteilungen
+1 Die Entscheide werden den Parteien und der Vorinstanz sowie allenfalls weiteren
+Behörden zugestellt. Die Vorinstanz sorgt wo nötig für die Information der Beistän din oder des Beistands.
 § 75
-
 Beschwerdeentscheid
-
-Hebt die Beschwerdeinstanz den angefochtenen Entscheid auf, urteilt sie in der Sache selbst oder weist die Akten zu neuer Beurteilung an die Kindes- und Erwachsenenschutzbehörde zurück.
+1 Hebt die Beschwerdeinstanz den angefochtenen Entscheid auf, urteilt sie in der Sache selbst oder weist die Akten zu neuer Beurteilung an die Kindes- und Erwachsenenschutzbehörde zurück.
 2 Bei Verfahren betreffend fürsorgerische Unterbringung erfolgt in der Regel keine
 Rückweisung. Das Verfahren ist indessen zu neuer Beurteilung zurückzuweisen,
 wenn es die Vorinstanz versäumt hat, bei psychischen Störungen der betroffenen
 Person ein Gutachten einzuholen.
-1
-
 § 76
 Kostenverlegung
 1 Die Kostenverlegung richtet sich sinngemäss nach den Bestimmungen der ZPO. *
@@ -1123,7 +1131,17 @@ Kostenverlegung
 Verfahren betreffend fürsorgerische Unterbringung und in Verfahren betreffend Sterilisation keine Gebühren erhoben.
 3 Die Beschwerdeinstanz kann in aufwändigen oder komplizierten Verfahren statt einer blossen Umtriebsentschädigung ausnahmsweise eine angemessene Parteientschädigung zusprechen, wenn eine betroffene Person sich selber vertritt oder sich
 durch jemanden vertreten lässt, der nicht Anwältin oder Anwalt ist.
-4 Minderjährigen werden weder Verfahrenskosten noch Parteientschädigungen auferlegt, sofern sie sich nicht in günstigen Verhältnissen befinden.
+
+28
+
+KESV
+
+211.24
+
+Minderjährigen werden weder Verfahrenskosten noch Parteientschädigungen auferlegt, sofern sie sich nicht in günstigen Verhältnissen befinden.
+5 Dem Gemeinwesen wird in der Regel keine Parteientschädigung zugesprochen. *
+4
+
 § 77
 Aktenrückgabe und Archivierung
 1 Die Beschwerdeinstanz gibt nach Ablauf der Rechtsmittelfrist zuzüglich 14 Tagen
@@ -1132,30 +1150,47 @@ aus triftigen Gründen früher erfolgen, insbesondere bei Rückweisungen an die 
 2 Die Beschwerdeinstanz archiviert die Rechtsmittelakten in den vor ihr geführten
 Verfahren.
 
+2.4 Schadenfälle *
+§ 77a * Verfahren
+1 Ansprüche aus Art. 454 Abs. 1 bis Abs. 3 ZGB sind im Klageverfahren nach
+§ 64 ff. des Gesetzes über die Verwaltungsrechtspflege (VRG) 1) beim Verwaltungsgericht geltend zu machen. Es ist durch die Kindes- und Erwachsenenschutzbehörde
+kein Entscheid zu erlassen und das Beschwerdeverfahren steht nicht zur Verfügung.
+§ 77b * Regress
+1 Ob Regress auf die fehlbare Beistandsperson nach Art. 454 Abs. 4 ZGB und § 9
+des Verantwortlichkeitsgesetzes2) genommen wird, entscheidet der Kanton.
+
 3. Beistandschaften
 § 78
 Berufsbeistandschaften
 1 Die Politischen Gemeinden stellen sicher, dass bei den von ihnen bestellten Berufsbeistandschaften genügend Personen tätig sind, welche die Anforderungen von
 Art. 400 Abs. 1 ZGB erfüllen.
+2 Personen, die als Berufsbeiständin oder Berufsbeistand tätig sind, haben in der Regel über einen anerkannten Abschluss in den Bereichen Soziale Arbeit, Recht,
+Psychologie, Pädagogik oder über einen Nachdiplomkurs für vormundschaftliche
+Mandatsführung, je verbunden mit entsprechender Berufspraxis und Weiterbildung,
+sowie über Grundkenntnisse in Administration und Buchhaltung zu verfügen.
+1)
+2)
 
-27
+RB 170.1
+RB 170.3
+
+29
 
 211.24
 
 KESV
 
-Personen, die als Berufsbeiständin oder Berufsbeistand tätig sind, haben in der Regel über einen anerkannten Abschluss in den Bereichen Soziale Arbeit, Recht,
-Psychologie, Pädagogik oder über einen Nachdiplomkurs für vormundschaftliche
-Mandatsführung, je verbunden mit entsprechender Berufspraxis und Weiterbildung,
-sowie über Grundkenntnisse in Administration und Buchhaltung zu verfügen.
-3 Hinsichtlich des Beizugs von Privatbeiständinnen und Privatbeiständen können die
-fachlichen Anforderungen reduziert werden, doch hat eine entsprechende Unterstützung solcher Personen durch die Berufsbeistandschaft zu erfolgen.
+Hinsichtlich des Beizugs von Privatbeiständinnen und Privatbeiständen können die
+fachlichen Anforderungen angepasst werden. Die Berufsbeistandschaften stehen den
+privaten Beistandspersonen zur Seite. Sie haben namentlich die Gründe und den Inhalt des Entscheids sowie ihre Aufgaben zu erklären und sie über ihre Pflichten im
+Rahmen der Zuständigkeit sowie über die Entlöhnung zu unterrichten. Sie informieren die private Beistandsperson zudem regelmässig über Weiterbildungen, rechtliche
+Neuerungen und Themen von allgemeinem Interesse. Sie können ferner mit ihnen
+im Voraus Einzelgespräche oder Erfahrungsaustausche vereinbaren. *
 4 Die Kindes- und Erwachsenenschutzbehörde kann die Vorlage von Belegen verlangen. Stellt sie fest, dass die Berufsbeistandschaft in quantitativer oder qualitativer
 Hinsicht ungenügend besetzt ist, meldet sie den Missstand der Trägerschaft der
 Berufsbeistandschaft und erstattet, wenn nicht innert nützlicher Frist Abhilfe geschaffen wird, dem Obergericht einen entsprechenden Bericht.
-5 Die Berufsbeistandschaften sorgen in Absprache mit der Behörde für eine regelmässige Weiterbildung der Beiständinnen und Beistände, weisen die Behörde auf
-hilfsbedürftige Personen hin und unterstützen die Behörde gegebenenfalls bei Abklärungen.
-2
+5 … *
+3
 
 § 79
 Information der Kindes- und Erwachsenenschutzbehörde
@@ -1172,23 +1207,26 @@ Verfügbarkeit mit der Leitung der Berufsbeistandschaft Rücksprache.
 Formulierung des Auftrags und die Instruktion der Beiständin oder des Beistands.
 Sie ist ihr oder ihm gegenüber weisungsbefugt, greift jedoch nicht ohne Not in die
 auftragsgemäss ausgeführte Tätigkeit der Beiständin oder des Beistands ein.
+3 Die
+fachliche Aufsicht der Leitung der Berufsbeistandschaft sowie die
+administrative Aufsicht der Trägerschaft der Berufsbeistandschaft bleiben vorbehalten.
 
-28
-
-KESV
+30
 
 211.24
 
-Die fachliche Aufsicht der Leitung der Berufsbeistandschaft sowie die
-administrative Aufsicht der Trägerschaft der Berufsbeistandschaft bleiben vorbehalten.
-3
+KESV
 
 § 81
+
 Pflicht zur Übernahme einer Beistandschaft
-1 Als wichtiger Grund im Sinn von Art. 400 Abs. 2 ZGB gilt namentlich das Amt als
-Mitglied einer vom Volk oder vom Grossen Rat gewählten Behörde.
-2 Lehnt eine Beiständin oder ein Beistand die Wahl ab oder wird die Ernennung
+
+…*
+Lehnt eine Beiständin oder ein Beistand die Wahl ab oder wird die Ernennung
 angefochten, ist das Mandat weiterzuführen, bis die Kindes- und Erwachsenenschutzbehörde oder gegebenenfalls die Beschwerdeinstanz entschieden hat.
+1
+2
+
 § 82
 Aktenführung
 1 Die Beiständin oder der Beistand hat alle für die Situation der betroffenen Person
@@ -1209,70 +1247,70 @@ und übersichtlich zu verzeichnen und soweit erforderlich in ihrem Wert zu schä
 Erbrecht sinngemäss, insbesondere die Verordnung des Obergerichts über die Errichtung des öffentlichen Inventars (Inventarverordnung) 1). Das zuständige Mitglied
 der Kindes- und Erwachsenenschutzbehörde entscheidet anstelle der Einzelrichterin
 oder des Einzelrichters des Bezirksgerichts.
+§ 83a * Budget
+1 Die Kindes- und Erwachsenenschutzbehörde kann von der Beiständin oder vom
+Beistand verlangen, dass zusammen mit dem Inventar ein Budget vorgelegt wird.
 
 1)
 
 RB 211.34
 
-29
+31
 
 211.24
-§ 83a *
+§ 84
 
 KESV
 
-Budget
-
-Die Kindes- und Erwachsenenschutzbehörde kann von der Beiständin oder vom
-Beistand verlangen, dass zusammen mit dem Inventar ein Budget vorgelegt wird.
-1
-
-§ 84
 Bericht über die persönlichen Verhältnisse
-1 Der Rechenschaftsbericht hat unter Beilage der massgeblichen Akten (allfällige
+
+Der Rechenschaftsbericht hat unter Beilage der massgeblichen Akten (allfällige
 Berichte von Einrichtungen oder Heimen, Gutachten oder Arztberichte) zu enthal ten: *
-1. * Personalien der betroffenen Person (Name, Geburtsdatum, Adresse) sowie Bezeichnung der Person der Beiständin oder des Beistands;
-2. * Angaben zur Beistandschaft (Daten der Errichtung oder Änderung der Massnahme; Datum der Ernennung der Beiständin oder des Beistands);
+1. * Personalien der betroffenen Person (Name, Geburtsdatum, Adresse) sowie Bezeichnung der Person der Beiständin oder des Beistands
+2. * Angaben zur Beistandschaft (Daten der Errichtung oder Änderung der Massnahme; Datum der Ernennung der Beiständin oder des Beistands)
 3. * Art der Massnahme mit der Zusammenfassung des Schwächezustands, des
-Schutzbedarfs und des behördlichen Auftrags;
+Schutzbedarfs und des behördlichen Auftrags
 4. * persönliche Verhältnisse (je nach Auftrag: Wohnsituation oder Unterbringungsort; Gesundheitszustand und allenfalls Behandlungsplan; finanzielle
 Verhältnisse, wie Einkommen, Vermögen, Schulden; Versicherungen; Schule
-oder Beruf beziehungsweise Tagesstruktur; Lebensziele und Lebensgestaltung; besondere Vorkommnisse in der Berichtsperiode);
+oder Beruf beziehungsweise Tagesstruktur; Lebensziele und Lebensgestaltung; besondere Vorkommnisse in der Berichtsperiode)
 5. * Tätigkeit und Arbeitsweise der Beiständin oder des Beistands in der Berichtsperiode (Art und Gestaltung der persönlichen Betreuung und Unterstützung;
 Kontakte zur betroffenen Person, zu Bezugspersonen und zu Institutionen; Erledigung von konkreten behördlichen Aufträgen), erreichter und künftiger
-Handlungsbedarf, künftige Ziele;
+Handlungsbedarf, künftige Ziele
 6. * Begründung für Beibehaltung, Aufhebung oder Änderung der Massnahme,
-verbunden mit einem konkreten Antrag;
-7. * Angaben zu Entschädigung und Spesen, allenfalls Stundenaufwand.
+verbunden mit einem konkreten Antrag
+7. * Angaben zu Entschädigung und Spesen, allenfalls Stundenaufwand
+1
+
 § 85
 Rechnungslegung
 1 Die Rechnung hat zu enthalten:
 1.
-Personalien der betroffenen Person;
+Personalien der betroffenen Person
 2.
-Rechnung mit Einnahmen und Ausgaben;
+Rechnung mit Einnahmen und Ausgaben
 3. * die Vermögensrechnung mit dem gesamten Bestand an Aktiven und Passiven
-am Ende der Rechnungsperiode, einschliesslich Vergleich mit dem Anfangsinventar oder der Vorperiode;
+am Ende der Rechnungsperiode, einschliesslich Vergleich mit dem Anfangsinventar oder der Vorperiode
 4. * fortlaufende und nummerierte Sammlung der Belege über Einnahmen und
 Ausgaben, gegebenenfalls Quittungen über Barbeträge; Sammlung der Depotund Kontoauszüge. Fehlende Belege sind durch Hilfsbelege zu ersetzen, mit
 Angaben über die Art der Einnahme oder Ausgabe, den Betrag, Ort und Datum, Unterschrift, allenfalls den Grund, weshalb der offizielle Beleg fehlt.
+5.
+Nachweise zu Rechnung und Bilanz mit Originalbelegen und zugehöriger
+Korrespondenz
 
-30
+32
 
 KESV
 
 211.24
 
-5.
-
-Nachweise zu Rechnung und Bilanz mit Originalbelegen und zugehöriger
-Korrespondenz.
-2 Soweit nicht ein Berufsbeistand eingesetzt wird, entscheidet die Kindes- und Erwachsenenschutzbehörde, ob die Rechnung in der Form der doppelten Buchhaltung
+Soweit nicht ein Berufsbeistand eingesetzt wird, entscheidet die Kindes- und Erwachsenenschutzbehörde, ob die Rechnung in der Form der doppelten Buchhaltung
 oder als einfache Kassenrechnung zu führen ist. Die Behörde legt nötigenfalls den
 Kontenplan beziehungsweise die Rubriken der Kassenrechnung fest. Die Behörde
 kann in der Rechnung bezüglich der Auslagen zugunsten der verbeiständeten Person
 gegebenenfalls Pauschalierungen zulassen. *
 3 Die Buchführung für Geschäftsbetriebe richtet sich nach den üblichen Grundsätzen. Eigenkapital oder Bilanzfehlbeträge sind in die Bilanz betreffend Beistandschaft aufzunehmen.
+2
+
 § 86
 Berichterstattung
 1 Die Beiständin oder der Beistand legt den Bericht über die persönlichen Verhältnisse und die Rechnung innerhalb von vier Monaten nach Ablauf der Berichts- oder
@@ -1281,42 +1319,32 @@ Rechnungsperiode oder nach Beendigung des Mandats vor. Die Kindes- und Erwachsen
 3 Sie prüft Bericht und Rechnung, insbesondere hinsichtlich Vollständigkeit und
 Korrektheit sowie hinsichtlich der Vorgaben des Bundes über die Anlage und Aufbewahrung von Vermögen, und entscheidet in der Regel innert vier Monaten über
 die Genehmigung. Die Revision der Rechnung kann sich auf Stichproben beschränken. *
-4 Der Bericht und die Rechnung werden den Akten beigefügt. Der Beiständin oder
-dem Beistand sind Bericht und Rechnung samt Genehmigungsvermerk in einer Kopie auszuhändigen.
+4 Der Bericht und die Rechnung werden den Akten beigefügt. *
 5 Wird die Rechnung innert einer Nachfrist nicht eingereicht oder weist sie erhebliche Mängel auf, kann die Behörde die Rechnung durch einen Dritten erstellen las sen. Die entstehenden Kosten können der Beiständin oder dem Beistand auferlegt
 werden; dieser oder diesem steht das Beschwerderecht zu.
 6 Wird der Bericht innert einer Nachfrist nicht oder mangelhaft eingereicht, erstattet
 die Behörde zunächst eine Meldung an die Leitung der Berufsbeistandschaft und sodann an deren Trägerschaft. Vorbehalten bleibt eine Untersuchung der Amtsführung
 der Beiständin oder des Beistands sowie eine Entlassung im Sinn von Art. 423
 ZGB. *
+§ 86a * Unterzeichnung von Bericht und Rechnung
+1 Bericht und Rechnung sind von der Beiständin oder vom Beistand unter Angabe
+von Datum und Ort zu unterzeichnen.
 
-31
+33
 
 211.24
-§ 86a *
 
 KESV
 
-Unterzeichnung von Bericht und Rechnung
-
-Bericht und Rechnung sind von der Beiständin oder vom Beistand unter Angabe
-von Datum und Ort zu unterzeichnen.
-2 Bericht und Rechnung sind mit der betroffenen Person zu besprechen und von ihr
-als "Eingesehen und mit der Beiständin oder dem Beistand besprochen" zu unterzeichnen. Ist ein solcher Einbezug der betroffenen Person in die Berichterstattung
+Bericht und Rechnung sind mit der betroffenen Person zu besprechen und von ihr
+als «Eingesehen und mit der Beiständin oder dem Beistand besprochen» zu unterzeichnen. Ist ein solcher Einbezug der betroffenen Person in die Berichterstattung
 beziehungsweise Rechnungslegung nicht möglich oder nicht sinnvoll, ist ein entsprechender Vermerk mit Angabe der Gründe anzufügen.
-1
+2
 
-§ 87
-Versteigerung
-1 Der Verkauf von Gegenständen oder Rechten mit einem geschätzten Wert von über
-Fr. 10'000 sowie der Verkauf von Grundstücken erfolgt durch öffentliche Versteigerung, sofern die Kindes- und Erwachsenenschutzbehörde nicht einen freihändigen
-Verkauf bewilligt.
-2 Die öffentliche Versteigerung erfolgt nach den Grundsätzen von § 79 ff. EG
-ZGB. *
-3 Vor dem Verkauf ist die Schätzung eines Experten einzuholen, wenn bei Gegenständen die Schätzung gemäss Eingangsinventar als nicht mehr zutreffend erscheint,
-oder wenn ein Grundstück einen Wert von offensichtlich über Fr. 50'000 aufweist.
-4 Vor der Versteigerung sind Ort, Tag und Stunde der Versteigerung im Amtsblatt zu
-publizieren. Die Publikation hat zweimal zu erfolgen, wenn ein Grundstück versteigert wird.
+§ 87 *
+
+…
+
 § 88
 Kosten der Beistandschaft
 1 Die Kindes- und Erwachsenenschutzbehörde legt die Entschädigung der Beiständin
@@ -1329,32 +1357,37 @@ auf das Doppelte erhöht werden.
 in der Regel Fr. 1'000 bis Fr. 10'000. Mit der Pauschalentschädigung werden die ordentlichen Leistungen der Beiständin oder des Beistands abgedeckt, wie insbesondere soziale Betreuung und Kontaktpflege, Kontakte mit Amtsstellen und Behörden,
 Mitwirkung bei der Inventaraufnahme, Rechnungsführung und Rechenschaftsbericht, Steuererklärung und Verrechnungssteuerantrag, Anträge für Sozialhilfeleistungen, Ergänzungsleistungen, Versicherungsleistungen und Zuschüsse, Organisation
 von Therapiestellen, Unterkunft, Haushaltsauflösungen. *
-
-32
-
-KESV
-
-211.24
-
-Erfordert die Beistandschaft den Einsatz einer privaten Fachperson, kann diese
+4 Erfordert die Beistandschaft den Einsatz einer privaten Fachperson, kann diese
 nach den üblichen Ansätzen oder Berufstarifen entschädigt werden.
 5 Spesen und Auslagen, wie insbesondere Fahrspesen für Besuche bei der betroffenen Person im Rahmen der persönlichen Fürsorge, sind zusätzlich zu ersetzen; die
 entsprechenden Kosten sind soweit möglich zu belegen. Massgebend für die Spesenansätze sind die Bestimmungen der Verordnung des Regierungsrates über die
-Rechtsstellung des Staatspersonals1). Bei geringem Spesenaufwand können pauschale Spesen von Fr. 100 bis Fr. 400 pro Jahr zugesprochen werden.
+Rechtsstellung des Staatspersonals (RSV)1). Bei geringem Spesenaufwand können
+pauschale Spesen von Fr. 100 bis Fr. 400 pro Jahr zugesprochen werden.
 6 Wird die Tätigkeit als Beiständin oder Beistand in Erfüllung einer sittlichen Pflicht
 geleistet, kann die Entschädigung auf Spesen und Auslagen beschränkt werden.
-7 Bei privaten Beiständinnen und Beiständen rechnet die Behörde gegebenenfalls die
-Sozialversicherungsbeiträge ab.
-4
+7 Bei privaten Beiständinnen und Beiständen rechnet die Berufsbeistandschaft gegebenenfalls die Sozialversicherungsbeiträge ab. *
+
+1)
+
+34
+
+RB 177.112
+
+211.24
+
+KESV
 
 § 89
+
 Kostentragung
-1 Die Kosten für die Entschädigung an die Beiständin oder den Beistand samt Spesen
+
+Die Kosten für die Entschädigung an die Beiständin oder den Beistand samt Spesen
 und Auslagen sind von der betroffenen Person zu tragen.
 2 Verstirbt die betroffene Person, sind die Kosten aus ihrem Nachlass zu bezahlen.
 3 Können die Entschädigung und der Spesen- und Auslagenersatz nicht oder nur teilweise aus dem Vermögen der betroffenen Person bezahlt werden, sind diese Kosten
 von der Politischen Gemeinde zu tragen, in welcher die betroffene Person ihren
 Wohnsitz oder Aufenthalt hat.
+1
 
 4. Fürsorgerische Unterbringung
 § 90
@@ -1366,25 +1399,13 @@ eine Beiständin oder einen Beistand zu beantragen.
 Information der Behörde und der Einrichtung
 1 Die Kindes- und Erwachsenenschutzbehörde und die Einrichtung zur fürsorgerischen Unterbringung informieren sich gegenseitig über die getroffenen Entscheide
 und über weitere relevante Tatsachen; die Behörde sorgt gegebenenfalls für die notwendige Information der Beiständin oder des Beistands.
-
-1)
-
-RB 177.112
-
-33
-
-211.24
+2 Die Einrichtung meldet der Behörde unverzüglich die Aufnahme und Entlassung
+von ärztlich untergebrachten Minderjährigen. *
 § 92
-
-KESV
-
 Information der Beschwerdeinstanz
-
-Versendet die Kindes- und Erwachsenenschutzbehörde im Bereich der fürsorgerischen Unterbringung einen zulasten der betroffenen Person lautenden Entscheid,
+1 Versendet die Kindes- und Erwachsenenschutzbehörde im Bereich der fürsorgerischen Unterbringung einen zulasten der betroffenen Person lautenden Entscheid,
 sind der Beschwerdeinstanz gleichzeitig die für ein allfälliges Beschwerdeverfahren
 massgeblichen Akten samt einem Exemplar des Entscheids zuzustellen.
-1
-
 § 93
 Weiterbildung der Ärzteschaft
 1 Ärztinnen und Ärzte, die zur Anordnung der fürsorgerischen Unterbringung befugt
@@ -1393,37 +1414,36 @@ sind, sind um ihre regelmässige fachliche Fortbildung besorgt.
 Ärztliche Unterbringung
 1 Die einweisende Ärztin oder der einweisende Arzt können für den Vollzug der
 Einweisung die Polizei beiziehen.
-2 Der Einweisungsentscheid ist unverzüglich der Kindes- und Erwachsenenschutzbehörde zuzustellen.
+
+35
+
+211.24
+
+KESV
+
+Der Einweisungsentscheid ist unverzüglich der Kindes- und Erwachsenenschutzbehörde zuzustellen.
 3 Die Einrichtung beantragt bei der Kindes- und Erwachsenenschutzbehörde spätestens sieben Tage vor dem Ablauf der sechswöchigen Frist für die ärztliche Unterbringung deren Weiterführung, wenn sie diese als notwendig erachtet. Dem Antrag
 sind die notwendigen Unterlagen beizulegen, insbesondere die ärztlichen Berichte
 über den Verlauf der Unterbringung.
 4 Die Kindes- und Erwachsenenschutzbehörde entscheidet über die Weiterführung
 der Massnahme innert sieben Tagen.
+2
+
 § 94a * Örtliche Zuständigkeit
-1 In den Fällen von Art. 439 Abs. 1 Ziff. 2 bis Ziff. 4 ZGB richtet sich die Zuständigkeit innerkantonal nach dem Wohnsitz der betroffenen Person.
+1 In den Fällen von Art. 439 Abs. 1 Ziff. 2 bis Ziff. 4 ZGB richtet sich die Zuständigkeit innerkantonal nach dem Wohnsitz der betroffenen Person. Interkantonal ist für
+die Beurteilung von Beschwerden gegen ärztlich angeordnete fürsorgerische Unterbringungen das Gericht am Ort, wo die Unterbringung angeordnet wurde, zuständig. *
 § 95 *
 
 …
 
 § 96
 Verlegung in eine andere Einrichtung
-1 Für die Verlegung einer untergebrachten Person in eine andere Einrichtung ist kein
-neues Einweisungsverfahren erforderlich.
-2 Die Zuständigkeit für den Verlegungsentscheid richtet sich nach der Zuständigkeit
-für die Entlassung aus der Einrichtung. Der Kindes- und Erwachsenenschutzbehörde
-ist die Verlegung mitzuteilen, wenn die Unterbringung auf einem Entscheid der Be hörde beruht.
-
-34
-
-211.24
-
-KESV
-
+1 Für die Verlegung einer untergebrachten Person von einer offenen in eine geschlossene Einrichtung ist die Kindes- und Erwachsenenschutzbehörde zuständig.
+Sie kann auf eine erneute Einholung eines Gutachtens verzichten. *
+2 … *
 § 97
-
 Beurlaubte oder entwichene Personen
-
-Die Einrichtung kann eine fürsorgerisch untergebrachte Person in Absprache mit
+1 Die Einrichtung kann eine fürsorgerisch untergebrachte Person in Absprache mit
 der zuständigen Kindes- und Erwachsenenschutzbehörde beurlauben.
 2 Entwichene oder nicht wie vereinbart aus dem Urlaub zurückgekehrte Personen
 können seitens der Behörde oder der Einrichtung polizeilich zugeführt werden.
@@ -1431,17 +1451,26 @@ können seitens der Behörde oder der Einrichtung polizeilich zugeführt werden.
 4 Erfolgt der Wiedereintritt solcher Personen in die Einrichtung innerhalb von drei
 Monaten nach Beginn des Urlaubs oder der Entweichung und sind die Voraussetzungen gemäss Art. 426 Abs. 1 und Abs. 2 ZGB nach wie vor erfüllt, ist kein neues
 Einweisungsverfahren erforderlich.
-1
+
+36
+
+211.24
+
+KESV
 
 § 98
+
 Entlassung
-1 Die Einrichtung sorgt soweit notwendig rechtzeitig vor der Entlassung der betroffenen Person für eine geeignete Nachbetreuung. Die entsprechende Vereinbarung mit
+
+Die Einrichtung sorgt soweit notwendig rechtzeitig vor der Entlassung der betroffenen Person für eine geeignete Nachbetreuung. Die entsprechende Vereinbarung mit
 der betroffenen Person ist in den Entlassungsentscheid aufzunehmen.
 2 Stimmt die betroffene Person den vorgeschlagenen Möglichkeiten nicht zu, kann
 die Einrichtung bei der zuständigen Kindes- und Erwachsenenschutzbehörde die zur
 persönlichen Unterstützung erforderlichen Massnahmen beantragen.
 3 Entlassungsgesuche der betroffenen Person oder einer ihr nahe stehenden Person
 sind mit einem begründeten Antrag unverzüglich der Kindes- und Erwachsenenschutzbehörde weiterzuleiten, sofern die Einrichtung nicht selbst über die Entlassung entscheiden kann.
+1
+
 § 99
 Massnahmen zur Nachbetreuung und ambulante Massnahmen
 1 Die Kindes- und Erwachsenenschutzbehörde kann die Beiständin oder den Beistand sowie Dritte ermächtigen, durch geeignete Kontrollen die Befolgung der
@@ -1450,39 +1479,36 @@ Wohnung der betroffenen Person in deren Anwesenheit zu betreten.
 2 Die betroffene Person kann für die Dauer der ambulanten Massnahmen oder der
 Nachbetreuung in sinngemässer Anwendung von Art. 432 ZGB eine Person ihres
 Vertrauens beiziehen. Der beigezogenen Person steht für ihre Tätigkeit keine Entschädigung zu.
-3 Werden Massnahmen nicht befolgt, kann die Behörde gestützt auf Art. 128 ZPO1)
-Ordnungsbussen verhängen, nach Art. 292 des Strafgesetzbuchs (StGB)2) vorgehen
+3 Werden Massnahmen nicht befolgt, kann die Behörde gestützt auf Art. 128 ZPO
+Ordnungsbussen verhängen, nach Art. 292 des Strafgesetzbuchs (StGB)1) vorgehen
 oder nach vorgängiger Androhung die zwangsweise Vollstreckung anordnen.
+4 Die Anordnung von ambulanten Massnahmen oder von Massnahmen zur Nachbetreuung ist in der Regel auf die Dauer von zwei Jahren zu beschränken; sie kann jeweils für höchstens zwei Jahre verlängert werden.
+§ 100
+Kosten
+1 Die Kosten der Unterbringung und Nachbetreuung sowie von ambulanten Massnahmen werden der betroffenen Person auferlegt, soweit sie nicht von einer Kran ken- oder Unfallversicherung getragen werden.
 
 1)
-2)
 
-SR 272
 SR 311.0
 
-35
+37
 
 211.24
 
 KESV
-
-Die Anordnung von ambulanten Massnahmen oder von Massnahmen zur Nachbetreuung ist in der Regel auf die Dauer von zwei Jahren zu beschränken; sie kann jeweils für höchstens zwei Jahre verlängert werden.
-4
-
-§ 100
-Kosten
-1 Die Kosten der Unterbringung und Nachbetreuung sowie von ambulanten Massnahmen werden der betroffenen Person auferlegt, soweit sie nicht von einer Kran ken- oder Unfallversicherung getragen werden.
 
 5. Kindesschutz
 § 101
 Vormundschaft
 1 Für die Vormundschaft finden sinngemäss die Bestimmungen über die Beistandschaft Anwendung.
 § 101a * Fremdplatzierungen
-1 Wird bei einem Entzug der elterlichen Obhut eine minderjährige Person fremdplatziert, ist für sie in der Regel eine Beistandschaft zu bestellen.
+1 Wird bei einem Entzug des elterlichen Aufenthaltsbestimmungsrechts eine minderjährige Person fremdplatziert, ist für sie in der Regel eine Beistandschaft zu bestel len. *
+2 Wird eine minderjährige Person fremdplatziert und soll ausnahmsweise eine externe Organisation zur Unterstützung beigezogen werden, ist dies im Entscheid näher
+zu begründen. *
 § 102
 Kosten
-1 Die Kosten der Vormundschaft und von Kindesschutzmassnahmen werden in der
-Regel den Eltern auferlegt.
+1 Die Kosten der Vormundschaft und von Kindesschutzmassnahmen gehören zum
+Unterhalt des Kindes und werden im Entscheid der Kindes- und Erwachsenenschutzbehörde in der Regel den Eltern auferlegt. *
 
 5a. Besondere Bestimmungen für das Sterilisationsverfahren *
 § 102a * Zuständigkeit
@@ -1491,18 +1517,17 @@ Abs. 1 ZGB findet sinngemässe Anwendung.
 § 102b * Meldungen
 1 Meldungen nach Art. 10 Abs. 1 des Sterilisationsgesetzes erfolgen an die Kindesund Erwachsenenschutzbehörde am Ort, an dem der Eingriff nach Art. 2 Abs. 2 des
 Sterilisationsgesetzes durchgeführt worden ist.
+2 Meldungen nach Art. 10 Abs. 2 des Sterilisationsgesetzes erfolgen an den Kantonsärztlichen Dienst.
+
 1)
 
-36
+38
 
 SR 211.111.1
 
 211.24
 
 KESV
-
-Meldungen nach Art. 10 Abs. 2 des Sterilisationsgesetzes erfolgen an den Kantonsärztlichen Dienst.
-2
 
 6. Übergangs- und Schlussbestimmungen
 § 103 *
@@ -1513,11 +1538,11 @@ Meldungen nach Art. 10 Abs. 2 des Sterilisationsgesetzes erfolgen an den Kantons
 Übergangsregel zur Mandatsentschädigung
 1 Die Entschädigung für Mandate, die zum Teil noch die Zeit vor dem 1. Januar
 2013 betreffen, erfolgt je für den Zeitraum vor und nach dem Inkrafttreten nach altem und neuem Recht.
-§ 105
-Inkrafttreten
-1 Diese Verordnung tritt auf den 1. Januar 2013 in Kraft.
+§ 105 *
 
-37
+…
+
+39
 
 211.24
 
@@ -1528,6 +1553,7 @@ Element
 Erlass
 § 1 Abs. 1, 1.
 § 1 Abs. 1, 2.
+§ 1 Abs. 1, 2.
 § 1 Abs. 1, 3.
 § 1 Abs. 1, 3.
 § 1 Abs. 1, 4.
@@ -1536,46 +1562,46 @@ Erlass
 § 2 Abs. 1, 1.
 § 2 Abs. 1, 2.
 § 2 Abs. 1, 2.
+§ 2 Abs. 1, 2.
 § 2 Abs. 1, 3.
 § 2 Abs. 1, 3.
 § 2 Abs. 1, 4.
 § 2 Abs. 1, 4.
 § 2 Abs. 1, 5.
 § 2 Abs. 1, 5.
+§ 2a
 § 5 Abs. 1
+§ 6 Abs. 2
+§ 8 Abs. 1
+§ 9 Abs. 1
 § 9 Abs. 1
 § 9 Abs. 2
+§ 13
 § 13 Abs. 3
+§ 13 Abs. 3
+§ 14 Abs. 3
 § 14a
+§ 14b
+§ 16 Abs. 1
 § 18 Abs. 1
+§ 18 Abs. 1
+§ 18 Abs. 2
+§ 19 Abs. 5
+§ 24 Abs. 1
+§ 24 Abs. 3
 § 25 Abs. 1
+§ 25 Abs. 2
+§ 25 Abs. 3
+§ 25 Abs. 4
 § 26 Abs. 1
-§ 37 Abs. 5
-§ 39a
-§ 47 Abs. 2
-§ 47 Abs. 3
-§ 47 Abs. 4
-§ 47 Abs. 5
-§ 49 Abs. 3
-§ 51a
-§ 53 Abs. 1
-§ 56 Abs. 1
-§ 56 Abs. 6
-§ 59 Abs. 4
-§ 59 Abs. 6
-§ 61
-§ 61 Abs. 2
-§ 61 Abs. 2, 4.
-§ 61 Abs. 2, 9.
-§ 61 Abs. 2, 10.
-§ 61 Abs. 2, 11.
 
-38
+40
 
 Beschluss
 22.10.2012
 23.08.2018
 26.03.2021
+21.03.2023
 23.08.2018
 26.03.2021
 23.08.2018
@@ -1584,44 +1610,44 @@ Beschluss
 26.03.2021
 23.08.2018
 26.03.2021
+21.03.2023
 23.08.2018
 26.03.2021
 23.08.2018
 26.03.2021
 23.08.2018
 26.03.2021
+21.03.2023
 21.04.2016
+21.03.2023
+21.03.2023
 21.04.2016
+21.03.2023
 21.04.2016
+21.03.2023
 26.03.2021
+21.03.2023
+21.03.2023
 21.04.2016
+21.03.2023
+21.03.2023
 21.04.2016
+21.03.2023
+21.03.2023
+21.03.2023
+21.03.2023
+21.03.2023
 21.04.2016
+21.03.2023
+21.03.2023
+21.03.2023
 21.04.2016
-21.04.2016
-23.08.2018
-21.04.2016
-21.04.2016
-21.04.2016
-21.04.2016
-21.04.2016
-21.04.2016
-21.04.2016
-21.04.2016
-21.04.2016
-21.04.2016
-21.04.2016
-26.11.2013
-26.11.2013
-26.11.2013
-26.11.2013
-26.11.2013
-26.11.2013
 
 Inkrafttreten
 01.01.2013
 01.10.2018
 01.01.2021
+01.04.2023
 01.10.2018
 01.01.2021
 01.10.2018
@@ -1630,39 +1656,38 @@ Inkrafttreten
 01.01.2021
 01.10.2018
 01.01.2021
+01.04.2023
 01.10.2018
 01.01.2021
 01.10.2018
 01.01.2021
 01.10.2018
 01.01.2021
+01.04.2023
 01.06.2016
+01.04.2023
+01.04.2023
 01.06.2016
+01.04.2023
 01.06.2016
+01.04.2023
 01.01.2021
+01.04.2023
+01.04.2023
 01.06.2016
+01.04.2023
+01.04.2023
 01.06.2016
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
 01.06.2016
+01.04.2023
+01.04.2023
+01.04.2023
 01.06.2016
-01.06.2016
-01.10.2018
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
 
 Änderung
 Erstfassung
@@ -1684,36 +1709,37 @@ geändert
 geändert
 geändert
 geändert
-geändert
-eingefügt
 eingefügt
 geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-eingefügt
 geändert
 geändert
 geändert
 geändert
 geändert
 Titel geändert
-geändert
-geändert
-geändert
-geändert
+eingefügt
 aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
 
 Amtsblatt
 45/2012
 38/2018
 21/2021
+14/2023
 38/2018
 21/2021
 38/2018
@@ -1722,49 +1748,318 @@ Amtsblatt
 21/2021
 38/2018
 21/2021
+14/2023
 38/2018
 21/2021
 38/2018
 21/2021
 38/2018
 21/2021
+14/2023
 20/2016
+14/2023
+14/2023
 20/2016
+14/2023
 20/2016
+14/2023
 21/2021
+14/2023
+14/2023
 20/2016
+14/2023
+14/2023
 20/2016
+14/2023
+14/2023
+14/2023
+14/2023
+14/2023
 20/2016
+14/2023
+14/2023
+14/2023
 20/2016
-20/2016
-38/2018
-20/2016
-20/2016
-20/2016
-20/2016
-20/2016
-20/2016
-20/2016
-20/2016
-20/2016
-20/2016
-20/2016
-50/2013
-50/2013
-50/2013
-50/2013
-50/2013
-50/2013
 
 211.24
 
 KESV
 
 Element
+§ 29 Abs. 2, 9a.
+§ 29 Abs. 2, 11.
+§ 31 Abs. 1
+§ 34
+§ 34 Abs. 2
+§ 36 Abs. 1
+§ 37 Abs. 5
+§ 38 Abs. 1
+§ 38 Abs. 1, 1.
+§ 38 Abs. 1, 2.
+§ 38 Abs. 1, 3.
+§ 38 Abs. 1, 4.
+§ 38 Abs. 1, 5.
+§ 38 Abs. 1, 6.
+§ 38 Abs. 1, 7.
+§ 38 Abs. 1, 8.
+§ 39 Abs. 4
+§ 39a
+§ 39a Abs. 1, 5.
+§ 39a Abs. 1, 7a.
+§ 39a Abs. 1, 8.
+§ 39a Abs. 1, 11.
+§ 39a Abs. 1,
+14a.
+§ 39a Abs. 1, 18.
+§ 39a Abs. 1,
+18a.
+§ 39a Abs. 1, 30.
+§ 39a Abs. 1, 31.
+§ 45 Abs. 1
+§ 45 Abs. 2
+§ 47 Abs. 2
+§ 47 Abs. 3
+§ 47 Abs. 4
+§ 47 Abs. 5
+§ 48 Abs. 1
+§ 48 Abs. 2
+§ 49 Abs. 3
+§ 50 Abs. 2
+§ 51a
+§ 52 Abs. 2, 3.
+§ 53 Abs. 1
+§ 54 Abs. 3
+§ 56 Abs. 1
+§ 56 Abs. 6
+§ 59 Abs. 4
+
+Beschluss
+21.03.2023
+21.03.2023
+21.03.2023
+21.03.2023
+21.03.2023
+21.03.2023
+21.04.2016
+21.03.2023
+21.03.2023
+21.03.2023
+21.03.2023
+21.03.2023
+21.03.2023
+21.03.2023
+21.03.2023
+21.03.2023
+21.03.2023
+23.08.2018
+21.03.2023
+21.03.2023
+21.03.2023
+21.03.2023
+21.03.2023
+
+Inkrafttreten
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.06.2016
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.10.2018
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+
+Änderung
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+
+Amtsblatt
+14/2023
+14/2023
+14/2023
+14/2023
+14/2023
+14/2023
+20/2016
+14/2023
+14/2023
+14/2023
+14/2023
+14/2023
+14/2023
+14/2023
+14/2023
+14/2023
+14/2023
+38/2018
+14/2023
+14/2023
+14/2023
+14/2023
+14/2023
+
+21.03.2023
+21.03.2023
+
+01.04.2023
+01.04.2023
+
+geändert
+eingefügt
+
+14/2023
+14/2023
+
+21.03.2023
+21.03.2023
+21.03.2023
+21.03.2023
+21.04.2016
+21.04.2016
+21.04.2016
+21.04.2016
+21.03.2023
+21.03.2023
+21.04.2016
+21.03.2023
+21.04.2016
+21.03.2023
+21.04.2016
+21.03.2023
+21.04.2016
+21.04.2016
+21.04.2016
+
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.04.2023
+01.04.2023
+01.06.2016
+01.04.2023
+01.06.2016
+01.04.2023
+01.06.2016
+01.04.2023
+01.06.2016
+01.06.2016
+01.06.2016
+
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+
+14/2023
+14/2023
+14/2023
+14/2023
+20/2016
+20/2016
+20/2016
+20/2016
+14/2023
+14/2023
+20/2016
+14/2023
+20/2016
+14/2023
+20/2016
+14/2023
+20/2016
+20/2016
+20/2016
+
+41
+
+211.24
+Element
+§ 59 Abs. 6
+§ 59 Abs. 7
+§ 59 Abs. 8
+§ 60 Abs. 1
+§ 61
+§ 61 Abs. 2
+§ 61 Abs. 2, 4.
+§ 61 Abs. 2, 9.
+§ 61 Abs. 2, 10.
+§ 61 Abs. 2, 11.
 § 61 Abs. 2, 12.
 § 61a
+§ 61a Abs. 1, 4.
+§ 64 Abs. 2
+§ 65
+§ 65 Abs. 1
+§ 67
 § 67 Abs. 1
+§ 71
+§ 71 Abs. 1
+§ 71 Abs. 2
+§ 73 Abs. 1
+§ 74a
 § 76 Abs. 1
+§ 76 Abs. 5
+Titel 2.4
+§ 77a
+§ 77b
+§ 78 Abs. 3
+§ 78 Abs. 5
+§ 81 Abs. 1
 § 82 Abs. 2
 § 83a
 § 84 Abs. 1
@@ -1780,149 +2075,330 @@ Element
 § 85 Abs. 2
 § 86 Abs. 1
 § 86 Abs. 3
+
+42
+
+KESV
+
+Beschluss
+21.04.2016
+21.03.2023
+21.03.2023
+21.03.2023
+26.11.2013
+26.11.2013
+26.11.2013
+26.11.2013
+26.11.2013
+26.11.2013
+26.11.2013
+26.11.2013
+21.03.2023
+21.03.2023
+21.03.2023
+21.03.2023
+21.03.2023
+26.11.2013
+21.03.2023
+21.03.2023
+21.03.2023
+21.03.2023
+21.03.2023
+26.11.2013
+21.03.2023
+21.03.2023
+21.03.2023
+21.03.2023
+21.03.2023
+21.03.2023
+21.03.2023
+21.04.2016
+21.04.2016
+21.04.2016
+21.04.2016
+21.04.2016
+21.04.2016
+21.04.2016
+21.04.2016
+21.04.2016
+21.04.2016
+21.04.2016
+21.04.2016
+26.11.2013
+26.11.2013
+26.11.2013
+
+Inkrafttreten
+01.06.2016
+01.04.2023
+01.04.2023
+01.04.2023
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.01.2014
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.01.2014
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.06.2016
+01.01.2014
+01.01.2014
+01.01.2014
+
+Änderung
+geändert
+geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+geändert
+Titel geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+
+Amtsblatt
+20/2016
+14/2023
+14/2023
+14/2023
+50/2013
+50/2013
+50/2013
+50/2013
+50/2013
+50/2013
+50/2013
+50/2013
+14/2023
+14/2023
+14/2023
+14/2023
+14/2023
+50/2013
+14/2023
+14/2023
+14/2023
+14/2023
+14/2023
+50/2013
+14/2023
+14/2023
+14/2023
+14/2023
+14/2023
+14/2023
+14/2023
+20/2016
+20/2016
+20/2016
+20/2016
+20/2016
+20/2016
+20/2016
+20/2016
+20/2016
+20/2016
+20/2016
+20/2016
+50/2013
+50/2013
+50/2013
+
+211.24
+
+KESV
+
+Element
 § 86 Abs. 3
+§ 86 Abs. 4
 § 86 Abs. 6
 § 86a
+§ 87
 § 87 Abs. 2
 § 88 Abs. 3
+§ 88 Abs. 7
+§ 91 Abs. 2
 § 94a
+§ 94a Abs. 1
 § 95
+§ 96 Abs. 1
+§ 96 Abs. 2
 § 101a
+§ 101a Abs. 1
+§ 101a Abs. 2
+§ 102 Abs. 1
 Titel 5a.
 § 102a
 § 102b
 § 103
+§ 105
 
 Beschluss
-26.11.2013
-26.11.2013
-26.11.2013
-26.11.2013
 21.04.2016
-21.04.2016
-21.04.2016
-21.04.2016
-21.04.2016
-21.04.2016
-21.04.2016
-21.04.2016
-21.04.2016
-21.04.2016
-21.04.2016
-21.04.2016
-26.11.2013
-26.11.2013
+21.03.2023
 26.11.2013
 21.04.2016
+21.03.2023
 26.11.2013
 21.04.2016
-26.11.2013
+21.03.2023
+21.03.2023
+21.04.2016
+21.03.2023
+21.04.2016
+21.03.2023
+21.03.2023
+21.04.2016
+21.03.2023
+21.03.2023
+21.03.2023
 21.04.2016
 21.04.2016
 21.04.2016
 21.04.2016
-21.04.2016
-21.04.2016
-21.04.2016
-21.04.2016
+21.03.2023
 
 Inkrafttreten
-01.01.2014
-01.01.2014
-01.01.2014
-01.01.2014
 01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.01.2014
-01.01.2014
+01.04.2023
 01.01.2014
 01.06.2016
+01.04.2023
 01.01.2014
 01.06.2016
-01.01.2014
+01.04.2023
+01.04.2023
+01.06.2016
+01.04.2023
+01.06.2016
+01.04.2023
+01.04.2023
+01.06.2016
+01.04.2023
+01.04.2023
+01.04.2023
 01.06.2016
 01.06.2016
 01.06.2016
 01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
-01.06.2016
+01.04.2023
 
 Änderung
-aufgehoben
-eingefügt
 geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
 geändert
 geändert
 eingefügt
 aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+geändert
+eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
-eingefügt
+aufgehoben
 aufgehoben
 
 Amtsblatt
-50/2013
-50/2013
-50/2013
-50/2013
 20/2016
-20/2016
-20/2016
-20/2016
-20/2016
-20/2016
-20/2016
-20/2016
-20/2016
-20/2016
-20/2016
-20/2016
-50/2013
-50/2013
+14/2023
 50/2013
 20/2016
+14/2023
 50/2013
 20/2016
-50/2013
+14/2023
+14/2023
+20/2016
+14/2023
+20/2016
+14/2023
+14/2023
+20/2016
+14/2023
+14/2023
+14/2023
 20/2016
 20/2016
 20/2016
 20/2016
-20/2016
-20/2016
-20/2016
-20/2016
+14/2023
 
-39
+43
