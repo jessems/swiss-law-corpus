@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "210.300"
 title: "Notariatsgesetz"
 lang: "it"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/49216/it"
+version: "2023-04-01"
+source: "https://www.lexfind.ch/tolv/242142/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9281"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 210.300
 
 Legge sul notariato * (LNot)
-del 18 ottobre 2004 (stato 1 gennaio 2017)
+del 18 ottobre 2004 (stato 1 aprile 2023)
 
 Il Gran Consiglio del Cantone dei Grigioni,
 visto l'art. 31 della Costituzione cantonale1),
@@ -54,9 +54,9 @@ Pagina 671
 3
 
 Le e gli ufficiali del registro fondiario sono competenti per le documentazioni pubbliche di negozi giuridici concernenti fondi nel loro circondario del registro fondiario. Se questi negozi sono legati a quelli del diritto delle persone, matrimoniale, di
-famiglia, dell'unione domestica registrata, successorio, delle società o ad un contratto di vitalizio, viene meno la loro competenza tranne che per i contratti sulla cessio ne a favore di una successione futura e sull'apporto di fondi in società di persone. *
+famiglia, dell'unione domestica registrata, successorio, delle società o ad un contratto di vitalizio, viene meno la loro competenza tranne che per i contratti sulla cessione a favore di una successione futura e sull'apporto di fondi in società di persone. *
 4
-Se un fondo si estende su più circondari del registro fondiario, è competente l'uffi ciale del registro fondiario del circolo in cui si trova la maggior parte del fondo.
+Se un fondo si estende su più circondari del registro fondiario, è competente l'ufficiale del registro fondiario del circolo in cui si trova la maggior parte del fondo.
 Art. 3
 Competenza per legalizzazioni
 1
@@ -69,13 +69,13 @@ loro settore di competenza. *
 Le e gli ufficiali del registro fondiario sono competenti per tutte le legalizzazioni
 nel loro circondario del registro fondiario. Restano riservati i certificati d'identità ufficiali secondo il diritto federale.
 4
-I segretari comunali sono competenti per tutte le legalizzazioni nella loro cancelle ria e devono applicare per analogia gli articoli 26 e segg.
+I segretari comunali sono competenti per tutte le legalizzazioni nella loro cancelleria e devono applicare per analogia gli articoli 26 e segg.
 Art. 4
 
 Commissione notarile
 1. Nomina, composizione, indennizzo
 1
-Il Tribunale cantonale e il Tribunale amministrativo nominano insieme una Commissione notarile composta di cinque membri e tre supplenti, per un periodo di carica di quattro anni.
+Il Tribunale cantonale e il Tribunale amministrativo nominano insieme una Com missione notarile composta di cinque membri e tre supplenti, per un periodo di carica di quattro anni.
 2
 Della Commissione notarile fanno parte di regola: *
 a) * una notaia o un notaio con patente, una notaia regionale o un notaio regionale
@@ -114,9 +114,9 @@ f)
 l'evasione di denunce e ricorsi contro notaie e notai;
 g)
 l'apertura e lo svolgimento di inchieste disciplinari, nonché l'adozione di misure disciplinari;
-h)
-la comunicazione di raccomandazioni e il rilascio d'informazioni su questioni
-di diritto notarile di importanza generale.
+h) * la comunicazione di raccomandazioni e il rilascio d'informazioni su questioni
+di diritto notarile di importanza generale;
+i) * l'evasione dei compiti concernenti la legalizzazione elettronica e la documentazione pubblica elettronica che non sono stati attribuiti a nessun'altra autorità.
 3
 La Commissione notarile presenta annualmente rapporto all'attenzione del Gran
 Consiglio.
@@ -135,7 +135,7 @@ Le persone incaricate dell'ispezione presentano rapporto all'attenzione della Co
 Art. 7
 Segretezza
 1
-Le notaie e i notai ed il loro personale ausiliario, la Commissione notarile e le per sone incaricate delle ispezioni devono mantenere il segreto sulla propria attività e su
+Le notaie e i notai ed il loro personale ausiliario, la Commissione notarile e le persone incaricate delle ispezioni devono mantenere il segreto sulla propria attività e su
 quanto hanno appreso nell'esercizio delle loro funzioni.
 2
 Dati di fatto generalmente noti o consultabili nei registri pubblici non soggiacciono
@@ -146,8 +146,7 @@ Incompatibilità
 Non può ricoprire la carica di notaia o notaio chi:
 a) * ha un impiego a tempo pieno o lavora a titolo principale al servizio della Confederazione, del Cantone, di una regione o di un comune;
 b)
-è impiegato oppure partecipa in modo importante ad una ditta assoggettata
-alla legge federale sulle banche.
+è impiegato oppure partecipa in modo importante ad una ditta assoggettata alla legge federale sulle banche.
 2
 Per quanto riguarda le e gli ufficiali del registro fondiario non esistono incompatibilità ai sensi del capoverso 1 lettera a.
 3
@@ -159,10 +158,13 @@ La Commissione notarile può ammettere eccezioni nel singolo caso.
 Art. 9 *
 Procedura, rimedi giuridici
 1
-Se la presente legge non prevede disposizioni particolari, si applica per analogia la
-legge sulla giustizia amministrativa.
+Se la presente legge non prevede disposizioni particolari, per tutti i procedimenti
+dinanzi alla Commissione notarile si applica la legge sulla giustizia amministrativa3). *
 2
 Le decisioni della Commissione notarile, salvo quelle ai sensi dell'articolo 10 capoverso 2, possono essere impugnate mediante ricorso al Tribunale amministrativo.
+3
+La Commissione notarile può emanare decisioni in merito all'esame di notaio nel
+dispositivo. Le persone interessate possono richiedere per iscritto una decisione motivata alla Commissione notarile entro dieci giorni dalla comunicazione. L'articolo 48 della legge sulla giustizia amministrativa fa stato per analogia. *
 
 2. Notaie e notai con patente
 Art. 10
@@ -175,6 +177,12 @@ L'esame si compone di una parte scritta e di una parte orale. Esso viene tenuto 
 certificato di capacità per notaie e notai.
 3
 Chi per la terza volta non supera l'esame, non può più essere ammesso ad un ulte riore esame.
+4
+Una volta iniziati, gli esami possono essere interrotti soltanto per motivi importanti. Se un esame viene interrotto senza un motivo sufficiente, viene considerato come
+non superato. *
+5
+Se durante l'esame una persona agisce in modo disonesto, la Commissione notarile
+può dichiarare l'esame come non superato. *
 Art. 11
 Certificato di capacità
 1
@@ -183,7 +191,7 @@ di capacità per notaie e notai sotto forma di un diploma.
 Art. 12
 Rilascio della patente
 1
-La patente cantonale di notaia e notaio viene rilasciata su richiesta dalla Commis sione notarile a una persona che
+La patente cantonale di notaia e notaio viene rilasciata su richiesta dalla Commissione notarile a una persona che
 a)
 è in possesso del certificato grigionese di capacità per notaie e notai;
 b)
@@ -194,6 +202,13 @@ d)
 gode di buona reputazione e offre garanzia per un'attività coscienziosa;
 e)
 non presenta motivo d'incompatibilità.
+3)
+
+4
+
+CSC 370.100
+
+210.300
 Art. 13
 Assunzione del mandato
 1
@@ -204,10 +219,6 @@ secondo scienza e coscienza tutti i doveri del suo ufficio."
 "Lo giuro (prometto)."
 2
 Dopo il giuramento la presidente o il presidente della Commissione notarile consegna il decreto di rilascio della patente, il timbro e il sigillo.
-
-4
-
-210.300
 Art. 14
 Estinzione della patente
 1
@@ -220,10 +231,9 @@ Revoca della patente
 1
 La patente di notaia e notaio può venire revocata:
 a)
-per disposizione giudiziaria ai sensi del Codice penale svizzero 1);
+per disposizione giudiziaria ai sensi del Codice penale svizzero4);
 b)
-per decisione amministrativa della Commissione notarile, se si verifica un
-caso di cui all'articolo 14 capoverso 2 e la notaia o il notaio non intende rinunciare alla propria patente;
+per decisione amministrativa della Commissione notarile, se si verifica un caso di cui all'articolo 14 capoverso 2 e la notaia o il notaio non intende rinunciare alla propria patente;
 c)
 per sanzione disciplinare della Commissione notarile in virtù dell'articolo 46 capoverso 1.
 
@@ -240,6 +250,14 @@ Il comitato regionale deve dimostrare l'idoneità professionale e personale dell
 4
 Possono essere nominate soltanto persone che soddisfano le condizioni di cui
 all'articolo 12 lettere b – e che padroneggiano inoltre la lingua ufficiale del corrispondente settore di competenza. *
+
+4)
+
+RS 311.0
+
+5
+
+210.300
 Art. 16a *
 Nomina
 1
@@ -251,18 +269,10 @@ nomina avviene per la durata residua del periodo amministrativo in corso.
 3
 Il Governo comunica per iscritto la propria decisione al comitato regionale e alla
 Commissione notarile. La decisione deve inoltre essere pubblicata in forma adeguata.
-
-1)
-
-RS 311.0
-
-5
-
-210.300
 Art. 16b *
 Indennizzo
 1
-Le notaie regionali e i notai regionali vengono indennizzati tramite le tasse confor memente all'ordinanza sulle tasse notarili.
+Le notaie regionali e i notai regionali vengono indennizzati tramite le tasse conformemente all'ordinanza sulle tasse notarili.
 2
 Se la notaia regionale o il notaio regionale è al contempo nominata o nominato ufficiale del registro fondiario, l'indennizzo avviene tramite i circondari del registro
 fondiario. Le tasse per le operazioni d'ufficio delle notaie regionali e dei notai regionali spettano ai circondari del registro fondiario.
@@ -295,6 +305,9 @@ Nei casi di cui al capoverso 1 lettera c la Commissione notarile comunica al Gov
 4
 Al termine del mandato gli atti devono essere consegnati alla regione in questione. *
 
+6
+
+210.300
 4. Ufficiali del registro fondiario
 Art. 19
 Assunzione del mandato
@@ -305,12 +318,7 @@ ai sensi dell'articolo 1 capoversi 1 e 2.
 L'ufficiale del registro fondiario presta giuramento quale notaia o notaio dinanzi
 all'Ispettore cantonale del registro fondiario. L'articolo 13 capoverso 1 è applicabile
 per analogia.
-
-6
-
-210.300
 3
-
 L'Ispettorato cantonale del registro fondiario comunica la nomina alla Commissione notarile.
 Art. 20
 Cessazione del mandato
@@ -346,11 +354,16 @@ Ricusa
 La notaia o il notaio deve astenersi dal cooperare ad un atto pubblico se è interessata risp. interessato attivamente o passivamente al medesimo, segnatamente se
 a) * essa stessa risp. esso stesso, il coniuge, il partner registrato o una persona con
 cui vive in una convivenza di fatto, i parenti in linea diretta, fratelli e sorelle o
-i loro coniugi e il partner registrato di queste persone sono interessati direttamente o come rappresentanti oppure se viene presa una decisione in loro favo re;
+i loro coniugi e il partner registrato di queste persone sono interessati direttamente o come rappresentanti oppure se viene presa una decisione in loro favore;
 b)
 è interessata una società in nome collettivo o in accomandita di cui è membro
 oppure se viene presa una decisione in favore di questa;
+
+7
+
+210.300
 c)
+
 è interessata una corporazione o un istituto del diritto privato o pubblico dei
 cui organi fa parte;
 d)
@@ -359,18 +372,13 @@ per via di un rapporto di affiliazione o di dipendenza;
 e)
 esistono altre circostanze che motivano un interesse diretto o indiretto della
 notaia o del notaio alla documentazione pubblica oppure sono tali da non garantire più un esercizio oggettivo delle funzioni.
-
-7
-
-210.300
 2
-
-Per invocare o contestare un motivo di ricusa fanno stato per analogia le disposizioni procedurali della legge sull'organizzazione giudiziaria 1). *
+Per invocare o contestare un motivo di ricusa fanno stato per analogia le disposizioni procedurali della legge sull'organizzazione giudiziaria5). *
 Art. 23
 Immediatezza
 1
 La notaia o il notaio può registrare unicamente fatti o pratiche di cui è venuta risp.
-è venuto a conoscenza in prima persona. Deve redigere in modo inequivocabile for mule di legalizzazione e atti pubblici secondo le sue constatazioni.
+è venuto a conoscenza in prima persona. Deve redigere in modo inequivocabile formule di legalizzazione e atti pubblici secondo le sue constatazioni.
 2
 La notaia o il notaio può far ricevere il protesto cambiario o d'assegno da un'ausi liaria o un ausiliario.
 Art. 24
@@ -392,28 +400,31 @@ Registrazione e conservazione degli atti
 Ogni notaia o notaio tiene un registro in cui vanno iscritte con numero progressivo
 tutte le legalizzazioni e le documentazioni pubbliche compiute.
 2
-Di ogni atto pubblico deve conservare una copia originale firmata come pure i rela tivi allegati e documenti giustificativi.
+Di ogni atto pubblico deve conservare una copia originale firmata come pure i relativi allegati e documenti giustificativi.
 
 6. Legalizzazioni
 Art. 26
-Disposizioni comuni
+Forma di legalizzazione *
 1
 La formula di legalizzazione deve essere apposta sul documento a cui essa serve.
 La notaia o il notaio può allestire anche un allegato e unirlo adeguatamente al relati vo documento.
-2
-La notaia o il notaio aggiunge ad ogni formula di legalizzazione il luogo, la data, la
-sua firma ed il suo timbro.
-3
-La formula di legalizzazione è ammessa in una lingua qualsiasi che la notaia o il
-notaio padroneggia a sufficienza.
-
-1)
+5)
 
 8
 
 CSC 173.000
 
 210.300
+2
+
+La notaia o il notaio aggiunge ad ogni formula di legalizzazione il luogo, la data, la
+sua firma ed il suo timbro.
+3
+La formula di legalizzazione è ammessa in una lingua qualsiasi che la notaia o il
+notaio padroneggia a sufficienza.
+4
+Il notaio può procedere a legalizzazioni elettroniche secondo le direttive del diritto
+federale. *
 Art. 27
 Firma, segno a mano
 1
@@ -450,7 +461,11 @@ Se in virtù del diritto federale è ammessa la rappresentanza, la o il rapprese
 deve esibire una procura scritta pertinente. La notaia o il notaio decide sulla validità
 della procura.
 2
-La notaia o il notaio deve annotare la rappresentanza nella formula di documenta zione pubblica e prendere la procura come documento giustificativo.
+La notaia o il notaio deve annotare la rappresentanza nella formula di documentazione pubblica e prendere la procura come documento giustificativo.
+
+9
+
+210.300
 Art. 31
 Creditrice ipotecaria o creditore ipotecario come parte
 1
@@ -462,65 +477,66 @@ Identità e volontà delle parti
 1
 La notaia o il notaio deve accertarsi dell'identità delle parti comparenti e annotare il
 risultato nella formula di documentazione pubblica.
-9
-
-210.300
 2
-
 Se la notaia o il notaio ritiene non capace d'intendere una persona, che deve fare
 una dichiarazione giuridicamente rilevante, si deve astenere dal collaborare. In caso
 di dubbio può procedere alla documentazione pubblica, aggiungendo alla relativa
 formula una riserva sulle proprie constatazioni e sui propri apprezzamenti.
 Art. 33
-Lettura e sottoscrizione, unitarietà dell'atto
+
+Documentazione pubblica di dichiarazioni di volontà
+1. Unitarietà dell'atto, lettura e sottoscrizione *
 1
-Le parti comparenti devono leggere l'atto pubblico da sole o ascoltarne la lettura da
-parte della notaia o del notaio, quindi approvarlo esplicitamente e in seguito sotto scriverlo di proprio pugno con il proprio nome.
+Durante la documentazione pubblica di dichiarazioni di volontà tutte le persone
+partecipanti devono essere presenti. La procedura deve essere condotta senza sostanziali interruzioni. *
 2
-Durante la documentazione pubblica tutte le persone partecipanti devono essere
-presenti e la procedura deve essere condotta senza sostanziali interruzioni.
+Le persone partecipanti devono leggere l'atto pubblico da sole o farselo leggere
+dalla notaia o dal notaio, quindi approvarlo esplicitamente e in seguito sottoscriverlo
+di proprio pugno. *
 3
 Restano riservate particolari forme di documentazione pubblica secondo il diritto
 federale e secondo altre disposizioni della presente legge.
 Art. 34
-Documentazione pubblica di dichiarazioni di volontà
+2. Formula di documentazione pubblica *
 1
-La documentazione pubblica consiste nella conferma formale da parte della notaia
-o del notaio, alla fine dell'atto pubblico, che questo è stato portato a conoscenza delle parti, che contiene la volontà delle parti comunicata al notaio o alla notaia e che è
-stato sottoscritto da esse.
+La formula di documentazione pubblica consiste nella conferma formale da parte
+della notaia o del notaio, alla fine dell'atto pubblico, che questo è stato portato a conoscenza delle parti, che contiene la volontà delle parti comunicata alla notaia o al
+notaio e che è stato sottoscritto da esse. La notaia o il notaio aggiunge a questa conferma il luogo, la data, la sua firma e il suo timbro. *
 2
-La notaia o il notaio aggiunge ad ogni formula di documentazione pubblica il luogo, la data, la sua firma ed il suo timbro.
+…*
 Art. 35
-Documentazione pubblica di deliberazioni
+
+Documentazione di fatti
+1. Documentazione pubblica di decisioni di assemblee o sedute *
 1
-La notaia o il notaio deve partecipare all'assemblea o alla seduta e redigere un verbale quale atto pubblico.
-2
-Il verbale deve contenere almeno:
-a)
-l'indicazione del luogo e la data dell'assemblea o della seduta;
-b)
-la nomina della o del presidente, di chi stende il verbale, nonché delle scrutatrici o degli scrutatori;
-c)
-le osservazioni della o del presidente sulla convocazione, sulla presenza e sul
-quorum, nonché eventuali opposizioni allo svolgimento;
-d)
-tutte le decisioni prese e tutti i risultati delle votazioni, nella misura in cui necessitino di una documentazione pubblica.
-3
-La notaia o il notaio aggiunge a questo verbale il luogo, la data, la sua firma ed il
-suo timbro.
-4
-Può allestire e sottoscrivere l'atto pubblico solo dopo l'assemblea o la seduta.
-Art. 36
-Altre documentazioni pubbliche
-1
-La notaia o il notaio deve indicare, quale atto pubblico, la procedura o lo stato da
-documentare pubblicamente nel modo più preciso possibile in un verbale.
+La notaia o il notaio procede alla documentazione pubblica di decisioni di assemblee o sedute redigendo un verbale quale atto pubblico. La notaia o il notaio deve
+partecipare alle assemblee o alle sedute documentate pubblicamente. *
+1bis
+La notaia o il notaio può documentare pubblicamente le decisioni di assemblee o
+sedute prese per iscritto o per via elettronica, se la sua partecipazione è garantita e se
+il diritto federale ammette questa forma di adozione delle decisioni. *
 
 10
 
 210.300
 2
 
+Il verbale deve contenere almeno le indicazioni necessarie secondo il diritto federale nonché gli accertamenti della o del presidente concernenti la convocazione, la partecipazione e il numero legale nonché eventuali obiezioni allo svolgimento. *
+a) * …
+b) * …
+c) * …
+d) * …
+3
+La notaia o il notaio aggiunge a questo verbale il luogo, la data, la sua firma ed il
+suo timbro.
+4
+Può allestire e sottoscrivere l'atto pubblico solo dopo l'assemblea o la seduta.
+Art. 36
+2. Altre documentazioni di fatti *
+1
+La notaia o il notaio deve indicare, quale atto pubblico, la procedura o lo stato da
+documentare pubblicamente nel modo più preciso possibile in un verbale.
+2
 Il verbale deve contenere almeno:
 a)
 il nome della committente o del committente e il negozio notarile;
@@ -551,7 +567,12 @@ La notaia o il notaio ricorre ad una traduttrice risp. ad un traduttore di fiduc
 nell'atto pubblico o se l'atto pubblico viene steso in una lingua straniera o non usuale
 nel Cantone e se la notaia stessa o il notaio stesso non è in grado di tradurre in modo
 sufficiente
+
+11
+
+210.300
 3
+
 La traduttrice o il traduttore deve confermare mediante apposizione della firma
 sull'atto pubblico che le traduzioni sono state eseguite in modo completo e secondo
 scienza. Per le traduttrici e i traduttori fanno stato i medesimi motivi di ricusa validi
@@ -572,12 +593,7 @@ Se una delle parti è muta, essa è tenuta a confermare apponendo la propria fir
 sull'atto pubblico che quest'ultimo corrisponde alla sua volontà.
 4
 Se una delle parti è sordomuta, fanno stato cumulativamente i capoversi 2 e 3.
-
-11
-
-210.300
 5
-
 Se una delle parti è cieca, prima della sottoscrizione deve dichiarare esplicitamente
 alla notaia o al notaio di aver capito esattamente il contenuto dell'atto pubblico che
 le è stato letto.
@@ -610,7 +626,11 @@ poi munire del suo timbro, della data e della firma.
 2
 Se a documentazione pubblica avvenuta devono essere aggiunte o modificate indicazioni di natura tecnica, la notaia o il notaio può procedere secondo il capoverso 1
 senza rivolgersi alle parti.
+12
+
+210.300
 3
+
 Se a documentazione pubblica avvenuta devono essere aggiunte o modificate altre
 indicazioni che non necessitano di documentazione pubblica, sono necessari una dichiarazione scritta di consenso della parte interessata e la comunicazione a tutte le
 parti.
@@ -619,15 +639,7 @@ parti.
 Art. 42
 Diritto penale
 1
-La responsabilità di diritto penale della notaia o del notaio si conforma alle prescrizioni del Codice penale svizzero1).
-
-1)
-
-12
-
-RS 311.0
-
-210.300
+La responsabilità di diritto penale della notaia o del notaio si conforma alle prescrizioni del Codice penale svizzero6).
 Art. 43
 Risarcimento danni
 1
@@ -641,10 +653,10 @@ il comune per i segretari comunali.
 Per il resto, la responsabilità di diritto patrimoniale si conforma alle disposizioni
 della legge cantonale sulla responsabilità dello Stato. *
 3
-Il Cantone si assicura contro pretese di risarcimento danni sollevate nei suoi con fronti a causa dell'attività dei notai. Viene coassicurata la responsabilità personale
+Il Cantone si assicura contro pretese di risarcimento danni sollevate nei suoi confronti a causa dell'attività dei notai. Viene coassicurata la responsabilità personale
 dei notai. *
 4
-Il Governo fissa nell'ordinanza d'esecuzione 2) le esigenze minime per l'assicurazione, determinanti per tutte le notaie e tutti i notai.
+Il Governo fissa nell'ordinanza d'esecuzione 7) le esigenze minime per l'assicurazione, determinanti per tutte le notaie e tutti i notai.
 Art. 44
 Denuncia
 1
@@ -666,11 +678,22 @@ c)
 la revoca della patente o la sospensione fino a quattro anni;
 d)
 la revoca definitiva della patente o la destituzione.
+6)
+7)
+
+RS 311.0
+CSC 210.350
+
+13
+
+210.300
 2
+
 Le singole sanzioni disciplinari possono essere collegate tra loro.
-3
 La Commissione notarile tiene conto in particolare della gravità della violazione
 dei doveri d'ufficio e dei pericoli da essa causati, nonché della colpa e della precedente attività della notaia o del notaio.
+3
+
 Art. 47
 Prescrizione
 1
@@ -679,18 +702,8 @@ a conoscenza del caso contestato.
 2
 Il termine viene interrotto da ogni atto d'istruzione dell'autorità di vigilanza
 3
-L'azione disciplinare si prescrive in ogni caso cinque anni dopo il verificarsi del
-caso contestato.
-
-2)
-
-CSC 210.350
-
-13
-
-210.300
+L'azione disciplinare si prescrive in ogni caso cinque anni dopo il verificarsi del caso contestato.
 4
-
 Se la violazione dei doveri d'ufficio costituisce un'azione passibile di pena, fa stato
 il termine di prescrizione più lungo previsto dal diritto penale.
 Art. 48
@@ -706,16 +719,22 @@ Art. 49
 Tasse
 1
 Il Governo fissa le tasse per atti ufficiali, ispezioni e decisioni che vengono forniti
-o disposti sulla base della legislazione sul notariato. Esse ammontano nel singolo
-caso al massimo a 30 000 franchi, si commisurano al dispendio di tempo e alla difficoltà della pratica e sono a carico di chi beneficia della prestazione o di chi è interessato.
+o disposti sulla base della legislazione sul notariato. Esse ammontano nel singolo caso al massimo a 30 000 franchi, si commisurano al dispendio di tempo e alla difficoltà della pratica e sono a carico di chi beneficia della prestazione o di chi è interessato.
 Art. 50
 Atti normativi di esecuzione
 1
 Il Governo emana le necessarie disposizioni esecutive e su richiesta della Commissione notarile un regolamento d'esame.
 Art. 51
 
-Modifica del diritto previgente1)
+8)
 
+14
+
+Modifica del diritto previgente8)
+
+Le modifiche del diritto previgente non vengono indicate.
+
+210.300
 Art. 51a *
 Disposizioni transitorie
 1
@@ -730,21 +749,15 @@ Referendum, entrata in vigore, diritto transitorio
 1
 La presente legge è soggetta a referendum facoltativo.
 2
-Il Governo stabilisce l'entrata in vigore 2) della presente legge.
-1)
-2)
-
-14
-
-Le modifiche del diritto previgente non vengono indicate.
-Il termine di referendum è scaduto inutilizzato il 26 gen. 2005. Posta in vigore il 1° mag.
-2005 con DG del 26 apr. 2005.
-
-210.300
+Il Governo stabilisce l'entrata in vigore9) della presente legge.
 3
-
 Alle procedure in sospeso dinanzi alla Commissione notarile deve essere applicato
 il nuovo diritto. Fanno eccezione le procedure disciplinari, se il vecchio diritto risulta più favorevole per gli interessati.
+
+9)
+
+Il termine di referendum è scaduto inutilizzato il 26 gen. 2005. Posta in vigore il 1° mag.
+2005 con DG del 26 apr. 2005.
 
 15
 
@@ -789,6 +802,29 @@ Decisione
 13.01.2015
 02.02.2016
 02.02.2016
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
 
 16
 
@@ -830,6 +866,29 @@ Entrata in vigore
 01.01.2016
 01.01.2017
 01.01.2017
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
 
 Elemento
 atto normativo
@@ -869,6 +928,29 @@ Art. 48 cpv. 1
 Art. 51a
 titolo dell'atto normativo
 Art. 4 cpv. 2, c)
+Art. 5 cpv. 2, h)
+Art. 5 cpv. 2, i)
+Art. 9 cpv. 1
+Art. 9 cpv. 3
+Art. 10 cpv. 4
+Art. 10 cpv. 5
+Art. 26
+Art. 26 cpv. 4
+Art. 33
+Art. 33 cpv. 1
+Art. 33 cpv. 2
+Art. 34
+Art. 34 cpv. 1
+Art. 34 cpv. 2
+Art. 35
+Art. 35 cpv. 1
+Art. 35 cpv. 1bis
+Art. 35 cpv. 2
+Art. 35 cpv. 2, a)
+Art. 35 cpv. 2, b)
+Art. 35 cpv. 2, c)
+Art. 35 cpv. 2, d)
+Art. 36
 
 Cambiamento
 prima versione
@@ -908,6 +990,29 @@ modifica
 introduzione
 modifica
 modifica
+modifica
+introduzione
+modifica
+introduzione
+introduzione
+introduzione
+modifica titolo
+introduzione
+modifica titolo
+modifica
+modifica
+modifica titolo
+modifica
+abrogazione
+modifica titolo
+modifica
+introduzione
+modifica
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+modifica titolo
 
 Rimando AGS
 2006, 3312
@@ -943,6 +1048,29 @@ Rimando AGS
 2015-006
 2016-001
 2016-001
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
 
 210.300
 
@@ -959,8 +1087,14 @@ Art. 3 cpv. 2
 Art. 4 cpv. 2
 Art. 4 cpv. 2, a)
 Art. 4 cpv. 2, c)
+Art. 5 cpv. 2, h)
+Art. 5 cpv. 2, i)
 Art. 8 cpv. 1, a)
 Art. 9
+Art. 9 cpv. 1
+Art. 9 cpv. 3
+Art. 10 cpv. 4
+Art. 10 cpv. 5
 Titolo 3.
 Art. 16
 Art. 16 cpv. 1
@@ -978,6 +1112,23 @@ Art. 18 cpv. 3
 Art. 18 cpv. 4
 Art. 22 cpv. 1, a)
 Art. 22 cpv. 2
+Art. 26
+Art. 26 cpv. 4
+Art. 33
+Art. 33 cpv. 1
+Art. 33 cpv. 2
+Art. 34
+Art. 34 cpv. 1
+Art. 34 cpv. 2
+Art. 35
+Art. 35 cpv. 1
+Art. 35 cpv. 1bis
+Art. 35 cpv. 2
+Art. 35 cpv. 2, a)
+Art. 35 cpv. 2, b)
+Art. 35 cpv. 2, c)
+Art. 35 cpv. 2, d)
+Art. 36
 Art. 43 cpv. 1
 Art. 43 cpv. 1, 2.
 Art. 43 cpv. 2
@@ -998,8 +1149,14 @@ Decisione
 13.01.2015
 13.01.2015
 02.02.2016
+14.06.2022
+14.06.2022
 13.01.2015
 31.08.2006
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
 13.01.2015
 13.01.2015
 13.01.2015
@@ -1017,6 +1174,23 @@ Decisione
 13.01.2015
 06.12.2006
 31.08.2006
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
+14.06.2022
 05.12.2006
 13.01.2015
 05.12.2006
@@ -1037,8 +1211,14 @@ Entrata in vigore
 01.01.2016
 01.01.2016
 01.01.2017
+01.04.2023
+01.04.2023
 01.01.2016
 01.01.2007
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
 01.01.2016
 01.01.2016
 01.01.2016
@@ -1056,6 +1236,23 @@ Entrata in vigore
 01.01.2016
 01.04.2007
 01.01.2008
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
 01.05.2007
 01.01.2016
 01.05.2007
@@ -1077,7 +1274,13 @@ modifica
 modifica
 modifica
 modifica
+introduzione
+modifica
 revisione totale
+modifica
+introduzione
+introduzione
+introduzione
 modifica
 modifica titolo
 modifica
@@ -1095,6 +1298,23 @@ modifica
 modifica
 modifica
 modifica
+modifica titolo
+introduzione
+modifica titolo
+modifica
+modifica
+modifica titolo
+modifica
+abrogazione
+modifica titolo
+modifica
+introduzione
+modifica
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+modifica titolo
 modifica
 modifica
 modifica
@@ -1114,8 +1334,14 @@ Rimando AGS
 2015-006
 2015-006
 2016-001
+2023-008
+2023-008
 2015-006
 2006, 3312
+2023-008
+2023-008
+2023-008
+2023-008
 2015-006
 2015-006
 2015-006
@@ -1133,9 +1359,30 @@ Rimando AGS
 2015-006
 2006, 4885
 2006, 4572
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
 2015-006
 2015-006
 2015-006
 2015-006
 
 17
+
+210.300
+
+18
