@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "740.1"
 title: "Loi cantonale sur l’énergie"
 lang: "fr"
-version: "2021-05-01"
-source: "https://www.lexfind.ch/tolv/206462/fr"
+version: "2023-04-01"
+source: "https://www.lexfind.ch/tolv/230182/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11405"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Loi
 cantonale sur l’énergie (LCEn)
 
 État au
-1er mai 2021
+1er avril 2023
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu le décret sur la Conception directrice de l’énergie 2015, du 24 janvier 2017 ;
@@ -36,7 +36,7 @@ CHAPITRE PREMIER
 Dispositions générales
 Buts
 
-Article premier 1Conformément au droit fédéral et dans la perspective du
+Article premier5) 1Conformément au droit fédéral et dans la perspective du
 développement durable, la présente loi vise à assurer à un approvisionnement
 énergétique du canton suffisant, diversifié, sûr, économique et compatible avec
 les impératifs de la protection de l’environnement ainsi qu’à diminuer la
@@ -64,20 +64,26 @@ FO 2020 No 38
 2) RSN 101
 3) RSN 631.0
 4) RSN 150.30
+5) Teneur selon L du 24 janvier 2023 (FO 2023 N° 6) avec effet au 1 er avril 2023
 
 1
 
 740.1
-a) une réduction de la consommation d’énergie finale de -15% en 2025, de
--30% en 2035 et de -40% en 2050 ;
+a) une réduction de la consommation d’énergie finale de -15% en 2025, de 35% en 2035 et de -50% en 2040 ;
 b) une augmentation de la production d’énergies renouvelables de +150% en
-2025, de +200% en 2035 et de +450% en 2050 ;
+2025, de +300% en 2035 et de +500% en 2040 ;
 c) une réduction de la consommation d’énergie finale par habitant de -25% en
-2025, de -40% en 2035 et de -55% en 2050 ;
+2025, de -45% en 2035 et de -60% en 2040 ;
 d) une réduction de la puissance primaire en watt par habitant de -30% en 2025,
-de -45% en 2035 et de -60% en 2050 ;
-e) une réduction des émissions de gaz à effet de serre en tonne équivalent CO2
-par habitant de -40% en 2025, de -60% en 2035 et de -80% en 2050.
+de -50% en 2035 et de -60% en 2040 ;
+e) une réduction des émissions de gaz à effet de serre en tonnes équivalent
+CO2 par habitant de -40% en 2025, de -60% en 2035 et de -90% en 2040 ;
+f) les économies d’énergie extraterritoriales ne sont pas comptabilisées dans
+les valeurs de réduction visées aux lettres a, b, c et e ;
+g) l’ensemble des émissions de gaz à effet de serre produites sur le territoire
+neuchâtelois par la raffinerie et la cimenterie est compris dans les objectifs
+de réduction des émissions de gaz à effet de serre proportionnellement à la
+population sous réserve d’un système péréquatif fédéral.
 Champ
 d’application
 
@@ -122,6 +128,10 @@ Sont notamment considérés comme circonstances particulières des obstacles
 techniques ou opérationnels, la non-proportionnalité économique, ou encore
 des motifs de conservation du patrimoine (atteinte à la conservation de la
 substance historique).
+
+2
+
+740.1
 3
 
 Il n'y a pas de droit à la dérogation.
@@ -134,10 +144,6 @@ limitations temporelles.
 
 Le requérant peut être appelé à fournir des justifications spécifiques
 (notamment concernant les monuments historiques, la physique du bâtiment).
-
-2
-
-740.1
 Obligations des
 autorités
 a) principe
@@ -204,14 +210,13 @@ Organisation et exécution
 Grand Conseil
 
 Art. 7 Le Grand Conseil :
+3
+
+740.1
 a) approuve la conception directrice de l’énergie ;
 b) adopte les crédits nécessaires à l’exécution de la présente loi ;
 c) est informé tous les 5 ans de la mise en application de la présente loi en
 fonction des objectifs fixés.
-
-3
-
-740.1
 Conseil d’État
 
 Art. 8
@@ -281,14 +286,13 @@ a) proposer une politique globale en matière d’énergie permettant d’attein
 les buts et objectifs de la présente loi ;
 b) donner son avis sur les modifications de la présente loi et ses règlements
 d’application ;
+4
+
+740.1
 c) contribuer à l’élaboration et à l’adaptation de la conception directrice et du
 plan cantonal de l’énergie ;
 d) débattre des options énergétiques importantes dans lesquelles l’État est
 impliqué en tant que propriétaire ou partenaire financier.
-
-4
-
-740.1
 Communes
 
 Art. 12 Les communes participent à l’application de la présente loi.
@@ -365,6 +369,9 @@ sont des plans directeurs présentés sous forme de rapports et de cartes
 définissant, dans les grandes lignes pour le plan cantonal, les zones
 énergétiques.
 
+5
+
+740.1
 a) établissement
 
 2
@@ -375,9 +382,6 @@ a) l’économie énergétique, en particulier les infrastructures existantes et
 aspects économiques ;
 b) l’aménagement du territoire ;
 c) la protection de l’environnement, de la nature et du paysage ;
-5
-
-740.1
 d) la protection des biens culturels ;
 e) le maintien d’activités dans les régions périphériques.
 b) approbation
@@ -441,6 +445,9 @@ Art. 23 Les bâtiments, dont plus des deux tiers des besoins de chaleur sont
 couverts par des énergies renouvelables ou des rejets de chaleur, sont
 dispensés de l’obligation de raccordement.
 
+6
+
+740.1
 Obligation de
 consommation
 
@@ -449,10 +456,6 @@ distance alimenté par des énergies renouvelables ou des rejets de chaleur, les
 bâtiments couvrent plus des deux tiers de leurs besoins de chaleur par l’agent
 énergétique fourni par le réseau correspondant :
 a) dès leur occupation pour les bâtiments à construire ;
-
-6
-
-740.1
 b) dans un délai fixé d’un commun accord entre le fournisseur et le preneur
 d’énergie, mais au plus tard, pour les bâtiments existants, lors du
 renouvellement des installations de production de chaleur.
@@ -512,6 +515,10 @@ a) participer à la recherche et au développement de ces techniques,
 b) en faciliter l’exploitation ;
 c) soutenir des essais dans le terrain, des expérimentations, des études, des
 analyses, des installations et des projets pilotes et de démonstration.
+
+7
+
+740.1
 2
 
 Le département donne le préavis du canton à la Confédération, lorsque celleci a l’intention de soutenir elle-même des mesures telles que citées à l’alinéa
@@ -523,10 +530,6 @@ et de soutien
 Art. 29 1Le canton et les communes encouragent l’utilisation économe et
 efficace de toute énergie et le recours aux énergies renouvelables ; ils peuvent
 soutenir des associations poursuivant l’un des buts prévus dans la présente loi.
-
-7
-
-740.1
 2
 
 À cet effet, ils peuvent soutenir des mesures permettant :
@@ -588,6 +591,10 @@ L’approvisionnement doit être compatible
 développement durable, ce qui implique :
 2
 
+a) une utilisation mesurée des ressources ;
+
+8
+
 avec
 
 les
@@ -596,14 +603,16 @@ exigences
 
 du
 
-a) une utilisation mesurée des ressources ;
+740.1
 b) le recours aux énergies renouvelables et indigènes ;
 c) la prévention des
 l’environnement.
 
 effets gênants
 
-ou nuisibles
+ou
+
+nuisibles
 
 pour
 
@@ -614,9 +623,6 @@ cas de crise, en particulier par la mise en valeur des ressources énergétiques
 indigènes.
 3
 
-8
-
-740.1
 L’origine géographique et le mode de production des énergies consommées
 font annuellement l’objet d’une information publique.
 4
@@ -687,14 +693,14 @@ stations, dans les cas où celle-ci ne se justifie pas sur le plan économique e
 énergétique.
 2
 
+9
+
+740.1
 Compostage
 
 Art. 40 Les déchets verts qui s’y prêtent sont, en principe, valorisés par
 méthanisation.
 
-9
-
-740.1
 CHAPITRE 6
 Utilisation économe et efficace de l’énergie
 Mesures
@@ -757,6 +763,10 @@ pour atteindre les objectifs de l’alinéa premier.
 Les bâtiments à construire produisent eux-mêmes une part de l'électricité dont
 ils ont besoin. Cette installation ne peut pas être prise en compte pour l’atteinte
 des objectifs de l’alinéa 1 et 2. Le Conseil d’État fixe les exigences à respecter.
+
+10
+
+740.1
 4
 
 Les bâtiments à construire auront une partie de leurs places de stationnement
@@ -765,16 +775,13 @@ mise en place ultérieure de bornes de recharge électrique.
 c) bâtiments
 existants
 
-10
-
 Art. 44 Les bâtiments, parties de bâtiments ou installations existants ne
 répondant pas aux exigences minimales les concernant et auxquelles ils sont
-
-740.1
 soumis seront assainis de manière à atteindre ces exigences minimales lors de
 la prochaine transformation ou lorsqu’un changement d'affectation influence la
 consommation d'énergie, mais au plus tard dans un délai de 30 ans à dater de
 l’entrée en force de la présente loi.
+
 Détermination des
 performances
 énergétiques des
@@ -838,14 +845,14 @@ constructions
 Art. 50 1Les constructions neuves, chauffées ou refroidies, doivent présenter
 des caractéristiques adéquates dans les domaines de l’isolation et de
 l’accumulation thermiques, ainsi que de la perméabilité à l’air.
+11
+
+740.1
 Le Conseil d’État fixe les exigences relatives à l’isolation thermique,
 conformément à l’état de la technique, en particulier les valeurs admissibles de
 demande d’énergie thermique.
 2
 
-11
-
-740.1
 Installations
 techniques et
 équipement des
@@ -921,26 +928,25 @@ Chauffe-eau
 électrique
 centralisé
 
+Chauffage au
+mazout
+
+12
+
 Art. 55 Dans les bâtiments d’habitation, les chauffe-eau centralisés existants
 alimentés exclusivement électriquement doivent être remplacées ou complétées
 par d’autres installations d’ici au 1er janvier 2030.
 
-Chauffage au
-mazout
-
+740.1
 Art. 56 L’utilisation de l’énergie fossile pour le chauffage des nouveaux
 bâtiments est soumise à autorisation.
-
 Piscines chauffées Art. 57
 
 Lors de la construction, du renouvellement ou de la transformation
 importante des équipements techniques de piscines chauffées, l’usage des
-
-12
-
-740.1
 énergies renouvelables, la récupération de chaleur et la couverture des bassins
 sont exigés, dans des proportions fixées selon les types de piscines.
+
 Aération des
 locaux
 
@@ -1012,15 +1018,14 @@ les conditions en matière d’efficacité énergétique et de pollution lumineu
 Gros
 consommateurs
 
+13
+
+740.1
 Art. 63 1Le département peut exiger de chaque consommateur final, localisé
 sur un site, qui a une consommation annuelle de chaleur supérieure à 5
 gigawattheures (GWh) ou une consommation annuelle d’électricité supérieure à
 0,5 GWh (désigné ci-après gros consommateur), qu’il analyse et qu’il prenne
 des mesures raisonnables visant à l’optimiser.
-
-13
-
-740.1
 L’alinéa 1 ne s’applique pas aux gros consommateurs, qui s’engagent, de façon
 individuelle ou au sein d’un groupe, à atteindre un objectif d’évolution de leur
 consommation spécifique fixé par le Conseil d’État ; ils seront dispensés du
@@ -1079,15 +1084,15 @@ a) aux bâtiments sis sur sol neuchâtelois :
 bâtiment) ;
 b) et à leur propriétaire :
 1. Titre de la personne
+
+14
+
+740.1
 2. Nom ou raison sociale
 3. Prénom
 4. N° de la base de données personnes (BDP)
 5. N° de la base de données des entreprises et des établissements (BDEE)
 6. Complément d'adresse
-
-14
-
-740.1
 7. Rue
 8. Numéro du bâtiment
 9. Numéro postal
@@ -1144,16 +1149,15 @@ personnes morales ou à des particuliers.
 
 Au même titre, le canton peut accorder des subventions aux communes.
 
+15
+
+740.1
 Fonds cantonal de
 l’énergie
 
 Art. 73 1Le fonds cantonal de l'énergie est destiné à financer les subventions
 cantonales octroyées conformément à la présente loi et à ses dispositions
 d'exécution.
-
-15
-
-740.1
 2
 
 Ce fonds est alimenté par une redevance à vocation énergétique sur la
@@ -1191,7 +1195,7 @@ Recours
 
 Art. 76 1Les décisions des communes et du service sont susceptibles d’un
 recours auprès du département, conformément à la loi sur la procédure et la
-juridiction administratives (LPJA), du 27 juin 19795).
+juridiction administratives (LPJA), du 27 juin 19796).
 Les décisions du département et du Conseil d’État sont susceptibles d’un
 recours au Tribunal cantonal.
 2
@@ -1225,6 +1229,13 @@ Le jugement pénal fixe l’étendue de cette responsabilité.
 
 3
 
+6)
+
+16
+
+RSN 152.130
+
+740.1
 Communication
 des décisions
 pénales
@@ -1232,13 +1243,6 @@ pénales
 Art. 79 1Toute décision, prise par une autorité pénale du canton en vertu de la
 présente loi ou de ses dispositions d’exécution, doit être communiquée au
 département.
-5)
-
-16
-
-RSN 152.130
-
-740.1
 2
 
 Si le service en fait la demande, le dossier doit lui être communiqué.
@@ -1271,10 +1275,10 @@ Art. 81
 
 1
 
-La loi sur l'énergie (LCEn), du 18 juin 20016), est abrogée.
+La loi sur l'énergie (LCEn), du 18 juin 20017), est abrogée.
 
 Le décret sur la conception directrice cantonale de l’énergie 2006, du
-1er novembre 20067), est abrogé.
+1er novembre 20068), est abrogé.
 2
 
 Référendum
@@ -1294,8 +1298,8 @@ Il fixe la date de son entrée en vigueur.
 Loi promulguée par le Conseil d'État le 21 octobre 2020.
 L’entrée en vigueur est fixée avec effet au 1er mai 2021.
 
-6)
 7)
+8)
 
 FO 2001 N° 47
 FO 2006 N° 85
