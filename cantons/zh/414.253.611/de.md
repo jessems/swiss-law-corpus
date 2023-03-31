@@ -3,193 +3,175 @@ jurisdiction: "ZH"
 number: "414.253.611"
 title: "Studienordnung für den Bachelorstudiengang Soziale Arbeit an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/223684/de"
+version: "2023-04-01"
+source: "https://zh.odat.ch/cc/414.253.611-120.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23811"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Bachelorstudiengang Soziale Arbeit an der ZHAW
+Studienordnung für den Bachelorstudiengang Soziale Arbeit an der Zürcher Hochschule für Angewandte Wissenschaften
 
-414.253.611
+(vom 8. November 2010)[^1][^2]
 
-Studienordnung
-für den Bachelorstudiengang Soziale Arbeit an der
-Zürcher Hochschule für Angewandte Wissenschaften
-(vom 8. November 2010)1, 2
 Die Hochschulleitung,
-gestützt auf § 2 der Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften (ZHAW) vom 29. Januar 20083,
+
+gestützt auf § 2 der Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften (ZHAW) vom 29. Januar 2008[^3],
+
 beschliesst:
 
-A. Allgemeine Bestimmungen
-§ 1. Diese Studienordnung mit Anhang regelt in Ergänzung zur Gegenstand
-Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der
-ZHAW vom 29. Januar 2008 (RPO)3 den Bachelorstudiengang Soziale
-Arbeit des Departements Soziale Arbeit.
-§ 2. Einzelheiten zum Studiengang werden in einem Anhang gere- Anhang
-gelt.
-§ 3. 1 Der Bachelorstudiengang Soziale Arbeit wird als Vollzeit- Studienform
-und als Teilzeitstudium geführt.
-2 Ein Wechsel vom Vollzeitstudium ins Teilzeitstudium und umgekehrt ist schriftlich bei der Studienleitung zu beantragen.
-§ 4. 1 An der ZHAW oder andernorts erworbene Credits werden Anrechnung
-von Credits
-während zehn Jahren ab dem Semester ihres Erwerbs angerechnet.
-2 Die Studienleitung entscheidet über Ausnahmen.
-§ 5. Wer ein Modul nicht besteht, muss die nicht bestandenen Wiederholung
-von Modulen
-Leistungsnachweise des Moduls wiederholen.
+# A. Allgemeine Bestimmungen
 
-B. Zulassung zum Studium
-§ 6. 1 Nicht prüfungsfrei zugelassene Studienanwärterinnen und AufnahmeStudienanwärter müssen eine Aufnahmeprüfung ablegen. Die Anforde- prüfung
-rungen der Aufnahmeprüfung entsprechen dem allgemeinbildenden
-Teil der Berufsmaturität.
-1. 1. 23 - 119
+###### § 1 Gegenstand
 
-1
+Diese Studienordnung mit Anhang regelt in Ergänzung zur Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der ZHAW vom 29. Januar 2008 (RPO)[^3] den Bachelorstudiengang Soziale Arbeit des Departements Soziale Arbeit.
 
-414.253.611
-2
+###### § 2 Anhang
 
-Bachelorstudiengang Soziale Arbeit an der ZHAW
+Einzelheiten zum Studiengang werden in einem Anhang geregelt.
 
-Die Einzelheiten zur Aufnahmeprüfung werden im Anhang gere-
+###### § 3 Studienform
 
-gelt.
-3 Die Studienleitung entscheidet über die prüfungsfreie Aufnahme
-von Studienanwärterinnen und Studienanwärtern, die eine der Aufnahmeprüfung entsprechende gleichwertige Prüfung bestanden haben.
+<sup>1</sup> Der Bachelorstudiengang Soziale Arbeit wird als Vollzeit- und als Teilzeitstudium geführt.
 
-Eignungsabklärung
+<sup>2</sup> Ein Wechsel vom Vollzeitstudium ins Teilzeitstudium und umgekehrt ist schriftlich bei der Studienleitung zu beantragen.
 
-§ 7. 1 Alle Bewerberinnen und Bewerber müssen eine Eignungsabklärung bestehen.
-2 Die Modalitäten der Eignungsabklärung werden im Anhang festgehalten.
-3 Die Studienleitung ist für die Eignungsabklärung zuständig und
-entscheidet über die Zulassung zum Studium.
+###### § 4 Anrechnung von Credits
 
-Endgültige
-Abweisung an
-einer anderen
-Hochschule
+<sup>1</sup> An der ZHAW oder andernorts erworbene Credits werden während zehn Jahren ab dem Semester ihres Erwerbs angerechnet.
 
-§ 7 a.4 Studienanwärterinnen und Studienanwärter, die an einer
-anderen Hochschule im Fachbereich Soziale Arbeit endgültig abgewiesen wurden, werden nicht zugelassen.
+<sup>2</sup> Die Studienleitung entscheidet über Ausnahmen.
 
-C. Praxisausbildung
-Praxisorganisationen
-und Begleitung
+###### § 5 Wiederholung von Modulen
 
-§ 8. Die Praxisausbildung findet in einer vom Departement Soziale
-Arbeit anerkannten Praxisorganisation statt und wird von qualifizierten Praxisausbildnerinnen und Praxisausbildnern begleitet.
+Wer ein Modul nicht besteht, muss die nicht bestandenen Leistungsnachweise des Moduls wiederholen.
 
-Studierende
-in der Praxisausbildung
+# B. Zulassung zum Studium
 
-§ 9. 1 Die Studierenden absolvieren die Praxisausbildung als Mitarbeiterin oder Mitarbeiter in Ausbildung oder als Praktikantin oder
-Praktikant.
-2 Die Praxisausbildung erfolgt in Modulen. Ein Modul erstreckt
-sich über ein oder zwei Semester. Die Studienleitung kann für Teilzeitstudierende Ausnahmen bewilligen.
+###### § 6 Aufnahmeprüfung
 
-D. Prüfungen und andere Leistungsnachweise
-Expertinnen
-und Experten
+<sup>1</sup> Nicht prüfungsfrei zugelassene Studienanwärterinnen und Studienanwärter müssen eine Aufnahmeprüfung ablegen. Die Anforderungen der Aufnahmeprüfung entsprechen dem allgemeinbildenden Teil der Berufsmaturität.
 
-§ 10. 1 Expertinnen und Experten können zur Beurteilung von
-Leistungsnachweisen, insbesondere von Bachelorarbeiten und mündlichen Prüfungen, herangezogen werden.6
-2 Die Benotung erfolgt einvernehmlich mit den prüfenden Dozierenden. Kommt keine Einigung zustande, steht der Stichentscheid dem
-oder der prüfenden Dozierenden zu.
-3 Die Studienleitung ernennt die Expertinnen und Experten.
+<sup>2</sup> Die Einzelheiten zur Aufnahmeprüfung werden im Anhang geregelt.
 
-2
+<sup>3</sup> Die Studienleitung entscheidet über die prüfungsfreie Aufnahme von Studienanwärterinnen und Studienanwärtern, die eine der Aufnahmeprüfung entsprechende gleichwertige Prüfung bestanden haben.
 
-Bachelorstudiengang Soziale Arbeit an der ZHAW
+###### § 7 Eignungsabklärung
 
-414.253.611
+<sup>1</sup> Alle Bewerberinnen und Bewerber müssen eine Eignungsabklärung bestehen.
 
-§ 11.5 1 Für Leistungsnachweise in Form einer schriftlichen Arbeit, Nachbesserung
-die mit Noten zwischen 3,50 und 3,99 oder mit dem Prädikat «nicht
-bestanden (Nachbesserung möglich)» bewertet wurden, kann eine Nachbesserung erbracht werden, wenn die Modulbeschreibung die Möglichkeit einer Nachbesserung vorsieht oder es sich um Module zur Praxisausbildung oder die Bachelorarbeit handelt.
-2 Eine erfolgreiche Nachbesserung wird mit der Note 4,00 oder mit
-dem Prädikat «bestanden» bewertet.
-3 Die Nachbesserung von unbegründet versäumten Leistungsnachweisen ist ausgeschlossen.
-§ 11 a.4 1 Für andere Formen von Leistungsnachweisen, die mit Nachprüfung
-Noten zwischen 3,50 und 3,99 oder mit dem Prädikat «nicht bestanden
-(Nachprüfung möglich)» bewertet wurden, kann eine Nachprüfung angeboten werden, wenn die Modulbeschreibung die Möglichkeit einer
-Nachprüfung vorsieht.
-2 Eine Nachprüfung von unbegründet versäumten Leistungsnachweisen ist ausgeschlossen.
-§ 12.5 1 Die Bachelorarbeit wird frühestens im fünften Semester Bachelorarbeit
-des Vollzeitstudiums verfasst. Mit der Bachelorarbeit kann begonnen
-werden, wenn die Voraussetzungen gemäss Anhang erfüllt sind.
-2 Die Studienleitung legt für Teilzeitstudierende aufgrund ihres bisherigen Studienverlaufs fest, zu welchem Zeitpunkt sie mit der Bachelorarbeit beginnen können.
-3 Der Abgabetermin der Bachelorarbeit wird bei Beginn der Bachelorarbeit festgelegt.
+<sup>2</sup> Die Modalitäten der Eignungsabklärung werden im Anhang festgehalten.
 
-E. Studienabschluss und Bachelordiplom
-§ 13.7 Das Bachelorstudium wird mit dem Titel «Bachelor of Sci- Titel
-ence ZHAW in Sozialer Arbeit» abgeschlossen.
-§ 14. Das Bachelordiplom wird erteilt, wenn die gemäss Anhang Bestehensvoraussetzungen
-erforderlichen Module bestanden sind.
-§ 15. 1 Die Abschlussnote errechnet sich aus sämtlichen promo- Abschlussnote
-tionsrelevanten Modulnoten.
-2 Die Modulnoten werden grundsätzlich nach der Anzahl Credits
-eines Moduls gewichtet.
+<sup>3</sup> Die Studienleitung ist für die Eignungsabklärung zuständig und entscheidet über die Zulassung zum Studium.
 
-1. 1. 23 - 119
+###### § 7a[^4] Endgültige Abweisung an einer anderen Hochschule
 
-3
+Studienanwärterinnen und Studienanwärter, die an einer anderen Hochschule im Fachbereich Soziale Arbeit endgültig abgewiesen wurden, werden nicht zugelassen.
 
-414.253.611
+# C. Praxisausbildung
 
-Bachelorstudiengang Soziale Arbeit an der ZHAW
+###### § 8 Praxisorganisationen und Begleitung
 
-3 Die Praxismodule und das Bachelormodul können besonders
-gewichtet werden. Die Gewichtung wird im Anhang festgehalten.
+Die Praxisausbildung findet in einer vom Departement Soziale Arbeit anerkannten Praxisorganisation statt und wird von qualifizierten Praxisausbildnerinnen und Praxisausbildnern begleitet.
 
-F. Schlussbestimmung
-Aufhebung bisherigen Rechts
+###### § 9 Studierende in der Praxisausbildung
 
-§ 16. Diese Studienordnung ersetzt das Reglement betreffend den
-Bachelorstudiengang in Sozialer Arbeit der Hochschule für Soziale
-Arbeit Zürich vom 13. April 2005 und dessen ausführende Bestimmungen.
+<sup>1</sup> Die Studierenden absolvieren die Praxisausbildung als Mitarbeiterin oder Mitarbeiter in Ausbildung oder als Praktikantin oder Praktikant.
 
-G. Übergangsbestimmung
-Allgemein
+<sup>2</sup> Die Praxisausbildung erfolgt in Modulen. Ein Modul erstreckt sich über ein oder zwei Semester. Die Studienleitung kann für Teilzeitstudierende Ausnahmen bewilligen.
 
-§ 17. 1 Studierende, die ihr Studium vor dem Herbstsemester 2011/
-2012 aufgenommen haben, werden für das weitere Studium dieser Studienordnung unterstellt.
-2 Die Studienleitung regelt die Anrechnung bereits erbrachter Leistungen durch individuelle Transferregelungen.
+# D. Prüfungen und andere Leistungsnachweise
 
-1
+###### § 10 Expertinnen und Experten
 
-OS 66, 264; Begründung siehe ABl 2011, 36. Vom Fachhochschulrat genehmigt
-am 14. Dezember 2010.
-2 Inkrafttreten: 1. August 2011.
-3 LS 414.252.3.
-4 Eingefügt durch B vom 23. August 2018 (OS 74, 26; ABl 2018-12-07). In Kraft
-seit 1. Februar 2019.
-5 Fassung gemäss B vom 23. August 2018 (OS 74, 26; ABl 2018-12-07). In Kraft
-seit 1. Februar 2019.
-6 Fassung gemäss B vom 26. August 2021 (OS 77, 13; ABl 2021-10-29). In Kraft
-seit 1. Februar 2022.
-7 Fassung gemäss B vom 2. Juni 2022 (OS 77, 508; ABl 2022-08-19). In Kraft seit
-1. Januar 2023.
+<sup>1</sup> Expertinnen und Experten können zur Beurteilung von Leistungsnachweisen, insbesondere von Bachelorarbeiten und mündlichen Prüfungen, herangezogen werden.[^5]
 
-4
+<sup>2</sup> Die Benotung erfolgt einvernehmlich mit den prüfenden Dozierenden. Kommt keine Einigung zustande, steht der Stichentscheid dem oder der prüfenden Dozierenden zu.
 
-Bachelorstudiengang Soziale Arbeit an der ZHAW
+<sup>3</sup> Die Studienleitung ernennt die Expertinnen und Experten.
 
-414.253.611
+###### § 11[^6] Nachbesserung
 
-Anhang7
-zur Studienordnung für den Bachelorstudiengang Soziale
-Arbeit an der Zürcher Hochschule für Angewandte Wissenschaften
-Der Anhang zur Studienordnung für den Bachelorstudiengang Soziale
-Arbeit an der Zürcher Hochschule für Angewandte Wissenschaften
-wird weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
+<sup>1</sup> Für Leistungsnachweise in Form einer schriftlichen Arbeit, die mit Noten zwischen 3,50 und 3,99 oder mit dem Prädikat «nicht bestanden (Nachbesserung möglich)» bewertet wurden, kann eine Nachbesserung erbracht werden, wenn die Modulbeschreibung die Möglichkeit einer Nachbesserung vorsieht oder es sich um Module zur Praxisausbildung oder die Bachelorarbeit handelt.
+
+<sup>2</sup> Eine erfolgreiche Nachbesserung wird mit der Note 4,00 oder mit dem Prädikat «bestanden» bewertet.
+
+<sup>3</sup> Die Nachbesserung von unbegründet versäumten Leistungsnachweisen ist ausgeschlossen.
+
+###### § 11a[^4] Nachprüfung
+
+<sup>1</sup> Für andere Formen von Leistungsnachweisen, die mit Noten zwischen 3,50 und 3,99 oder mit dem Prädikat «nicht bestanden (Nachprüfung möglich)» bewertet wurden, kann eine Nachprüfung angeboten werden, wenn die Modulbeschreibung die Möglichkeit einer Nachprüfung vorsieht.
+
+<sup>2</sup> Eine Nachprüfung von unbegründet versäumten Leistungsnachweisen ist ausgeschlossen.
+
+###### § 12[^6] Bachelorarbeit
+
+<sup>1</sup> Die Bachelorarbeit wird frühestens im fünften Semester des Vollzeitstudiums verfasst. Mit der Bachelorarbeit kann begonnen werden, wenn die Voraussetzungen gemäss Anhang erfüllt sind.
+
+<sup>2</sup> Die Studienleitung legt für Teilzeitstudierende aufgrund ihres bisherigen Studienverlaufs fest, zu welchem Zeitpunkt sie mit der Bachelorarbeit beginnen können.
+
+<sup>3</sup> Der Abgabetermin der Bachelorarbeit wird bei Beginn der Bachelorarbeit festgelegt.
+
+# E. Studienabschluss und Bachelordiplom
+
+###### § 13[^7] Titel
+
+Das Bachelorstudium wird mit dem Titel «Bachelor of Science ZHAW in Sozialer Arbeit» abgeschlossen.
+
+###### § 14 Bestehensvoraussetzungen
+
+Das Bachelordiplom wird erteilt, wenn die gemäss Anhang erforderlichen Module bestanden sind.
+
+###### § 15 Abschlussnote – a. allgemein
+
+<sup>1</sup> Die Abschlussnote errechnet sich aus den Noten der gemäss Anhang relevanten Module.[^8]
+
+<sup>2</sup> Die Modulnoten werden grundsätzlich nach der Anzahl Credits eines Moduls gewichtet.
+
+<sup>3</sup> Die Praxismodule und das Bachelormodul können besonders gewichtet werden. Die Gewichtung wird im Anhang festgehalten.
+
+###### § 15a[^9] b. Credits aus Wahlpflichtmodulen
+
+<sup>1</sup> Es können überzählige Wahlpflichtmodule belegt werden, sofern dies im Anhang vorgesehen ist.
+
+<sup>2</sup> Alle überzähligen Wahlpflichtmodule fliessen in die allfällige Modulgruppennote und in die Abschlussnote ein.
+
+# F. Schlussbestimmung
+
+###### § 16 Aufhebung bisherigen Rechts
+
+Diese Studienordnung ersetzt das Reglement betreffend den Bachelorstudiengang in Sozialer Arbeit der Hochschule für Soziale Arbeit Zürich vom 13. April 2005 und dessen ausführende Bestimmungen.
+
+# G. Übergangsbestimmung
+
+###### § 17 Allgemein
+
+<sup>1</sup> Studierende, die ihr Studium vor dem Herbstsemester 2011/ 2012 aufgenommen haben, werden für das weitere Studium dieser Studienordnung unterstellt.
+
+<sup>2</sup> Die Studienleitung regelt die Anrechnung bereits erbrachter Leistungen durch individuelle Transferregelungen.
+
+# Anhang[^7] zur Studienordnung für den Bachelorstudiengang Soziale Arbeit an der Zürcher Hochschule für Angewandte Wissenschaften
+
+Der Anhang zur Studienordnung für den Bachelorstudiengang Soziale Arbeit an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
+
 Zürcher Hochschule für Angewandte Wissenschaften
+
 Ressort Bildung
+
 Gertrudstrasse 15
+
 Postfach
+
 8400 Winterthur
+
 bezogen oder unter www.zhaw.ch eingesehen werden.
 
-1. 1. 23 - 119
-
-5
+[^1]: OS 66, 264; Begründung siehe ABl 2011, 36. Vom Fachhochschulrat genehmigt am 14. Dezember 2010.
+[^2]: Inkrafttreten: 1. August 2011.
+[^3]: LS 414.252.3.
+[^4]: Eingefügt durch B vom 23. August 2018 (OS 74, 26; ABl 2018-12-07). In Kraft seit 1. Februar 2019.
+[^5]: Fassung gemäss B vom 26. August 2021 (OS 77, 13; ABl 2021-10-29). In Kraft seit 1. Februar 2022.
+[^6]: Fassung gemäss B vom 23. August 2018 (OS 74, 26; ABl 2018-12-07). In Kraft seit 1. Februar 2019.
+[^7]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 508; ABl 2022-08-19). In Kraft seit 1. Januar 2023.
+[^8]: Fassung gemäss B vom 2. Juni 2022 (OS 77, 508; ABl 2022-08-19). In Kraft seit 1. April 2023.
+[^9]: Eingefügt durch B vom 2. Juni 2022 (OS 77, 508; ABl 2022-08-19). In Kraft seit 1. April 2023.
