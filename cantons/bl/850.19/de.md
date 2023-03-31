@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "850.19"
 title: "Kantonale Asylverordnung"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/227339/de"
+version: "2023-04-01"
+source: "https://www.lexfind.ch/tolv/229703/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3422"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 850.19
 
 Kantonale Asylverordnung (kAV)
-Vom 16. Oktober 2007 (Stand 1. Januar 2023)
+Vom 16. Oktober 2007 (Stand 1. April 2023)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841) sowie auf die §§ 6 Abs. 3 und 32 Abs. 3 des Gesetzes über die
@@ -107,9 +107,9 @@ Die Sozialhilfebehörden vollziehen die Gemeindeaufgaben dieser Verordnung.
 
 GS 36.0303
 
-3
-
 850.19
+
+3
 
 Das Kantonale Sozialamt (kurz: Amt) vollzieht die Kantonsaufgaben dieser
 Verordnung. Es ist Kontaktstelle zum Bund und gibt ein Handbuch zum Vollzug
@@ -127,18 +127,10 @@ Ausrichtung der Unterstützungen an diese Dritten übertragen.
 Die Verfügungskompetenz ist nicht übertragbar.
 
 2 Unterstützung
-§ 7
-Anrechnung von Einkünften und Vermögen
-1
-Zur Festlegung der Unterstützung von Personen gemäss § 1 werden alle Einkünfte sowie alle Vermögen angerechnet. Vorbehalten bleibt Abs. 2.
-2
-Bei Personen gemäss § 1 Bst. a, b und c werden Erwerbseinkünfte von
-CHF 400.– pro Person und Monat oder von CHF 700.– pro Haushalt und Monat anteilsmässig nicht angerechnet (freie Einkünfte). Der Anteil richtet sich
-nach dem Beschäftigungsgrad.
-3
-Gefälligkeitszuwendungen bei der Teilnahme an einem Förderungprogramm
-oder für die Ausübung einer Beschäftigung werden nicht an das Einkommen
-angerechnet. *
+§ 7*
+
+…
+
 § 8
 Mass des Grundbedarfs in einer Individualunterkunft *
 1
@@ -155,6 +147,12 @@ h. * 8 Personen CHF 2'766.–;
 i. * 9 Personen CHF 2'942.–;
 k. * 10 Personen CHF 3'048.–;
 l. * 11 Personen CHF 3'250.–;
+m. * 12 Personen CHF 3'470.–.
+2
+Sie decken pauschal alle Aufwendungen ab, so insbesondere für Nahrung,
+Kleidung, persönliche Auslagen, Haushaltsverbrauchsmaterial, Post, Telefon,
+Radio- und Fernsehgebühren, Elektrizität, Gas, Kehrichtgebühren, Transportkosten sowie Prämien für Hausrat- und Haftpflichtversicherung.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0303
@@ -163,11 +161,6 @@ GS 36.0303
 
 850.19
 
-m. * 12 Personen CHF 3'470.–.
-2
-Sie decken pauschal alle Aufwendungen ab, so insbesondere für Nahrung,
-Kleidung, persönliche Auslagen, Haushaltsverbrauchsmaterial, Post, Telefon,
-Radio- und Fernsehgebühren, Elektrizität, Gas, Kehrichtgebühren, Transportkosten sowie Prämien für Hausrat- und Haftpflichtversicherung.
 § 9
 Mass des Grundbedarfs in einer Kollektivunterkunft *
 1
@@ -203,6 +196,12 @@ Das Mass der Unterstützung deckt pauschal alle Aufwendungen ab, so insbesondere
 1
 Unterstützten Personen, die in einer Privatunterkunft wohnen, werden keine
 Wohnungskosten ausgerichtet.
+§ 11 *
+Kranken- und Unfallversicherung
+1
+Die Gemeinden schliessen für die Personen gemäss § 1, Personen mit einer
+vorläufigen Aufnahme als Flüchtling sowie Personen mit einem positiven Asylentscheid die obligatorische Kranken- und Unfallversicherung ab. *
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0303
@@ -211,11 +210,6 @@ GS 36.0303
 
 850.19
 
-§ 11 *
-Kranken- und Unfallversicherung
-1
-Die Gemeinden schliessen für die Personen gemäss § 1, Personen mit einer
-vorläufigen Aufnahme als Flüchtling sowie Personen mit einem positiven Asylentscheid die obligatorische Kranken- und Unfallversicherung ab. *
 § 12
 Aufwendungen für medizinische Behandlung und Pflege
 1
@@ -254,6 +248,14 @@ Gesuche um Unterstützung gemäss § 14 sind der Sozialhilfebehörde einzureiche
 2
 Die Sozialhilfebehörde entscheidet über die Gesuche bis CHF 300.– direkt.
 Höhere Gesuche leitet sie an das Amt weiter.
+3
+Das Amt unterbreitet die Gesuche der zuständigen zahnärztlichen Person gemäss § 14 Abs. 3 der Sozialhilfeverordnung4). Die zahnärztliche Person erstattet dem Amt Bericht nach Massgabe des Vertrags gemäss § 14 Abs. 3 der
+Sozialhilfeverordnung. *
+4
+Das Amt kann von der gesuchstellenden Person eine Überprüfung durch den
+Vertrauenszahnarzt seiner Wahl verlangen. Die Kosten der Überprüfung trägt
+der Kanton.
+4) SGS 850.11
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -263,18 +265,19 @@ GS 36.0303
 
 850.19
 
-Das Amt unterbreitet die Gesuche der zuständigen zahnärztlichen Person gemäss § 14 Abs. 3 der Sozialhilfeverordnung4). Die zahnärztliche Person erstattet dem Amt Bericht nach Massgabe des Vertrags gemäss § 14 Abs. 3 der
-Sozialhilfeverordnung. *
-4
-Das Amt kann von der gesuchstellenden Person eine Überprüfung durch den
-Vertrauenszahnarzt seiner Wahl verlangen. Die Kosten der Überprüfung trägt
-der Kanton.
-5
 Das Amt leitet den Bericht der zahnärztlichen Person sowie gegebenenfalls
 des Vertrauenszahnarztes an die Sozialhilfebehörde zum Entscheid über das
 Gesuch weiter. *
-3
+5
 
+§ 15a * Zuschüsse und Abzüge (§ 6bis und 6ter SHG)
+1
+Personen gemäss § 1 Bst. d und e haben keinen Anspruch auf Einkommensfreibeträge.
+2
+Personen gemäss § 1 erhalten keine pauschale Minderung.
+§ 15b * Freie Vermögensbeträge (§ 7 Abs. 3 SHG)
+1
+Unterstützte Personen gemäss § 1 haben keinen Anspruch auf freie Vermögensbeträge.
 § 16
 Herabsetzung
 1
@@ -295,12 +298,9 @@ Art und Höhe
 Der Kanton entschädigt die Gemeinden für die Kosten für die Betreuung, Unterbringung, Unterstützung und Verwaltung: *
 a. * der bedürftigen Personen gemäss § 1 Bst. a, b und c pauschal mit
 CHF 37.50 pro Person und Tag,
-*
-b.
-der bedürftigen Personen gemäss § 1 Bst. d und e pauschal mit
+b. * der bedürftigen Personen gemäss § 1 Bst. d und e pauschal mit
 CHF 26.– pro Person und Tag.
 
-4) SGS 850.11
 5) SGS 850.11
 
 * Änderungstabellen am Schluss des Erlasses
@@ -991,6 +991,16 @@ GS 2022.080
 
 29.11.2022
 
+01.04.2023
+
+§7
+
+aufgehoben
+
+GS 2022.093
+
+29.11.2022
+
 01.01.2023
 
 § 8 Abs. 1, lit. a.
@@ -1136,6 +1146,26 @@ GS 2022.093
 § 10a Abs. 2
 
 geändert
+
+GS 2022.093
+
+29.11.2022
+
+01.04.2023
+
+§ 15a
+
+eingefügt
+
+GS 2022.093
+
+29.11.2022
+
+01.04.2023
+
+§ 15b
+
+eingefügt
 
 GS 2022.093
 
@@ -1317,6 +1347,16 @@ GS 2022.080
 eingefügt
 
 GS 2018.080
+
+§7
+
+29.11.2022
+
+01.04.2023
+
+aufgehoben
+
+GS 2022.093
 
 § 7 Abs. 3
 
@@ -1528,16 +1568,6 @@ geändert
 
 GS 2022.093
 
-§ 10a
-
-11.12.2018
-
-01.01.2019
-
-eingefügt
-
-GS 2018.080
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0303
@@ -1554,6 +1584,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 10a
+
+11.12.2018
+
+01.01.2019
+
+eingefügt
+
+GS 2018.080
 
 § 10a Abs. 2
 
@@ -1644,6 +1684,26 @@ GS 36.1106
 geändert
 
 GS 36.1106
+
+§ 15a
+
+29.11.2022
+
+01.04.2023
+
+eingefügt
+
+GS 2022.093
+
+§ 15b
+
+29.11.2022
+
+01.04.2023
+
+eingefügt
+
+GS 2022.093
 
 § 16 Abs. 1
 
