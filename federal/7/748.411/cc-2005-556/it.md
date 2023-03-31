@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/556"
 title: "Ordinanza del 17 agosto 2005 sul trasporto aereo (OTrA)"
 short: "OTrA"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/556/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2005-556-20230101-it-xml-3.xml"
+version: "2023-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/556/20230401/it/xml/fedlex-data-admin-ch-eli-cc-2005-556-20230401-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul trasporto aereo
 
 (OTrA)
 
-del 17 agosto 2005 (Stato 1° gennaio 2023)
+del 17 agosto 2005 (Stato 1° aprile 2023)
 
 Il Consiglio federale svizzero,
 
@@ -284,7 +284,25 @@ Per una prorog della validità delle qualifiche devono essere soddisfatte le seg
 
 <sup>6</sup> Il datore di lavoro del personale di cui all’articolo 16*b* capoverso 1 è responsabile del rispetto dei requisiti di qualifica di cui ai capoversi 1–4 da parte degli istruttori e degli esaminatori.
 
-###### Art. 16d[^24]
+###### Art. 16d[^24] Obbligo di dichiarazione e controllo della dichiarazione
+
+<sup>1</sup> Le imprese con sede o filiale in Svizzera indicate come mittenti nella documentazione di trasporto delle merci pericolose di cui alla Part 5, Chapter 4 delle T.I. dell’Annesso 18 ICAO devono disporre di una dichiarazione.
+
+<sup>2</sup>
+
+La dichiarazione deve essere presentata all’UFAC da una persona dell’impresa con diritto di firma e deve contenere le seguenti informazioni:
+
+- a. dati dell’impresa;
+- b. numero di identificazione dell’impresa (numero IDI), come riportato nel registro IDI dell’Ufficio federale di statistica;
+- c. contatti;
+- d. informazioni sulle classi di merci pericolose da trasportare;
+- e. dichiarazione di conformità ai requisiti di legge;
+- f. consenso al trattamento e all’utilizzo dei dati; e
+- g. dati sulla persona con diritto di firma.
+
+<sup>3</sup> Le imprese soggette all’obbligo di dichiarazione sono tenute ad aggiornare le informazioni di cui all’articolo 16*d* capoverso 2.
+
+<sup>4</sup> L’UFAC invita regolarmente le imprese che hanno presentato una dichiarazione a confermare i dati forniti. In mancanza di conferma, la validità della dichiarazione decade automaticamente entro un periodo di tempo comunicato dall’UFAC.
 
 ###### Art. 16e[^25] Acquisizione, trattamento e utilizzo dei dati
 
@@ -374,7 +392,7 @@ II
 [^21]: Introdotto dal n. I dell’O del 12 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 622).
 [^22]: Regolamento (UE) n. 965/2012 della Commissione del 5 ottobre 2012 che stabilisce i requisiti tecnici e le procedure amministrative per quanto riguarda le operazioni di volo ai sensi del regolamento (CE) n. 216/2008 del Parlamento europeo e del Consiglio, nell’edizione vincolante per la Svizzera secondo il numero 3 dell’allegato all’accordo del 21 giugno 1999 tra la Confederazione Svizzera e la Comunità europea sul trasporto aereo (RS 0.748.127.192.68).
 [^23]: Introdotto dal n. I dell’O del 12 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 622).
-[^24]: Entra in vigore vigore in un secondo tempo.
+[^24]: Introdotto dal n. I dell’O del 12 ott. 2022, in vigore dal 1° apr. 2023 (RU 2022 622)
 [^25]: Introdotto dal n. I dell’O del 12 ott. 2022, in vigore dal 1° gen. 2023 (RU 2022 622).
 [^26]: RS 0.818.61. Vedi anche l’Acc. del 26 ott. 1973 sulla traslazione delle salme (RS 0.818.62).
 [^27]: RU 2008 2301
