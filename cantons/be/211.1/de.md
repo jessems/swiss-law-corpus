@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "211.1"
 title: "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224177/de"
+version: "2023-04-01"
+source: "https://www.lexfind.ch/tolv/253425/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22036"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Gesetz
 betreffend die Einführung des Schweizerischen Zivilgesetzbuches * (EG
 ZGB)
-vom 28.05.1911 (Stand 01.01.2023)
+vom 28.05.1911 (Stand 01.04.2023)
 
 Der Grosse Rat des Kantons Bern,
 in Vollziehung des Artikels 52 des Schlusstitels des schweizerischen Zivilgesetzbuches1),
@@ -28,19 +28,16 @@ Art. 1–4 *
 
 …*
 
-Art. 5 *
-
-Verwaltungsbehörden
+Art. 5 * Verwaltungsbehörden
 1 Präsident des Einwohnergemeinderates
 1
-Der Präsident des Einwohnergemeinderates oder die von der Gemeinde hierfür bezeichnete Amtsstelle ist die zuständige Behörde in folgenden vom Zivil gesetzbuch vorgesehenen Fällen:
+Der Präsident des Einwohnergemeinderates oder die von der Gemeinde hierfür bezeichnete Amtsstelle ist die zuständige Behörde in folgenden vom Zivilgesetzbuch vorgesehenen Fällen:
 a
 
 Art. 720 und 721 Abs. 2 ZGB: Entgegennahme von Fundanzeigen und
 Genehmigung der Versteigerung gefundener Sachen.
 
-Art. 6 *
-2 Einwohnergemeinderat
+Art. 6 * 2 Einwohnergemeinderat
 1
 Der Einwohnergemeinderat oder die von der Gemeinde hiefür bezeichnete
 Amtsstelle ist die zuständige Behörde in folgenden vom Zivilgesetzbuch und
@@ -93,8 +90,7 @@ vorbehalten. *
 
 In den Fällen der Artikel 557 bis 559 des Zivilgesetzbuches bleibt die gleiche
 Zuständigkeit der im Notariatsregister des Kantons Bern eingetragenen Notarinnen und Notare zur Eröffnung von letztwilligen Verfügungen und zur Ausstellung von Erbenscheinen gemäss der Notariatsgesetzgebung vorbehalten.
-Art. 7 *
-3 Regierungsstatthalter
+Art. 7 * 3 Regierungsstatthalter
 1
 Der Regierungsstatthalter ist die zuständige Behörde in folgenden vom Zivilgesetzbuch und vom Obligationenrecht vorgesehenen Fällen:
 a
@@ -125,12 +121,8 @@ i
 Art. 246 Abs. 2 OR: Begehren um Vollziehung von im Interesse des Verwaltungskreises oder mehrerer Gemeinden desselben liegenden Auflagen
 gegenüber einem Beschenkten.
 
-Art. 8 *
-
-…
-
-Art. 9 *
-5 Regierungsrat
+Art. 8 * …
+Art. 9 * 5 Regierungsrat
 1
 Der Regierungsrat oder die von ihm bezeichnete Direktion ist die zuständige
 Behörde in folgenden vom Zivilgesetzbuch und vom Obligationenrecht vorgesehenen Fällen: *
@@ -164,16 +156,11 @@ Art. 482 OR: Bewilligung der Ausgabe von Warenpapieren;
 Art. 515 OR: Bewilligung von Lotterien und Ausspielgeschäften;
 Art. 522 und 524 OR: Anerkennung von Pfrundanstalten und Genehmigung der Aufnahmebestimmungen und der Hausordnung von Pfrundanstalten.
 
-Art. 10
-6 Verfahren und Rechtsmittel *
+Art. 10 6 Verfahren und Rechtsmittel *
 1
 Das Verfahren der in diesem Gesetz vorgesehenen Fälle und die Ordnung
-von Rechtsmitteln richtet sich nach den Bestimmungen des Zivilprozessrechtes
-und der Verwaltungsrechtspflege1), soweit dieses Gesetz keine besondere Regelung enthält. *
-
-1)
-
-BSG 155.21
+von Rechtsmitteln richten sich nach den Bestimmungen des Zivilprozessrechtes und der Verwaltungsrechtspflege, soweit dieses Gesetz keine besondere
+Regelung enthält. *
 
 211.1
 
@@ -181,23 +168,27 @@ BSG 155.21
 
 2
 
-Das Obergericht beurteilt im Weiterziehungsverfahren als letzte kantonale Instanz Angelegenheiten nach Artikel 72 Absatz 2 Buchstabe b des Bundesgesetzes vom 17. Juni 2005 über das Bundesgericht (Bundesgerichtsgesetz,
+Das Obergericht beurteilt im Beschwerdeverfahren als letzte kantonale Instanz Angelegenheiten nach Artikel 72 Absatz 2 Buchstabe b des Bundesgesetzes vom 17. Juni 2005 über das Bundesgericht (Bundesgerichtsgesetz,
 BGG)2), soweit das Gesetz sie nicht einer anderen Behörde zuweist. *
+2a
+
+Das Verfahren vor dem Obergericht richtet sich nach dem Gesetz vom 23.
+Mai 1989 über die Verwaltungsrechtspflege (VRPG)3), wenn es sich bei der
+Vorinstanz um eine Verwaltungs- oder Verwaltungsjustizbehörde handelt. *
 3
 
 Das Verfahren vor den Verwaltungs- und Verwaltungsjustizbehörden, die als
-Vorinstanzen des Obergerichts entscheiden, richtet sich nach den Bestimmungen des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege
-(VRPG). Die Weiterziehung an das Obergericht ist binnen 30 Tagen zu erheben. Abweichende Vorschriften dieses Gesetzes und der besonderen Gesetzgebung bleiben vorbehalten. *
+Vorinstanzen des Obergerichts entscheiden, richtet sich nach den Bestimmungen des VRPG. Die Beschwerde an das Obergericht ist binnen 30 Tagen zu
+erheben. Abweichende Vorschriften dieses Gesetzes und der besonderen Gesetzgebung bleiben vorbehalten. *
 4
 
 …*
 
 2 Organisatorische Bestimmungen und kantonales Zivilrecht
 2.1 Allgemeine Bestimmungen
-Art. 11
-Öffentliche Beurkundung *
+Art. 11 Öffentliche Beurkundung *
 1
-Die öffentliche Beurkundung sowie die Beurkundung der öffentlichen letztwilligen Verfügungen erfolgen durch die im Notariatsregister des Kantons Bern ein getragenen Notarinnen und Notare. *
+Die öffentliche Beurkundung sowie die Beurkundung der öffentlichen letztwilligen Verfügungen erfolgen durch die im Notariatsregister des Kantons Bern eingetragenen Notarinnen und Notare. *
 2
 
 Die Zuständigkeit sowie die Amtspflichten der im Notariatsregister des
@@ -206,46 +197,40 @@ Kantons Bern eingetragenen Notarinnen und Notare und die Formen der Notariatsurk
 
 Die besondern Formvorschriften des Zivilgesetzbuches und ihre Bedeutung
 für die Gültigkeit bestimmter Rechtsgeschäfte bleiben vorbehalten.
-Art. 12 *
-Art. 13
-
-…
-
-Veröffentlichung
+Art. 12 * …
+Art. 13 Veröffentlichung
 1 Im allgemeinen
 1
 Die durch das Bundeszivilrecht und die kantonalen Ausführungsbestimmungen vorgeschriebenen Veröffentlichungen und die amtlichen Mitteilungen der
 Behörden erfolgen in den amtlichen Publikationsorganen der Gemeinden. *
-
 2)
+3)
 
 SR 173.110
+BSG 155.21
 
 5
 
 211.1
 
-Art. 14
-
-2 Besondere Bekanntmachung
+Art. 14 2 Besondere Bekanntmachung
 2.1 Im kantonalen Amtsblatt *
 1
 In den Fällen der Artikel 36, 555, 558, 582, 662 ZGB, 43 Schlusstitel ZGB,
 des Artikels 359a OR und des Artikels 68 hat die Veröffentlichung ausserdem
 stets im kantonalen Amtsblatt zu erfolgen. *
-Art. 15
-2.2 Dreimalige Bekanntmachung
+Art. 15 2.2 Dreimalige Bekanntmachung
 1
 In den Fällen der Artikel 36, 555, 558, 582, 662, 43 Schlusstitel ZGB und des
 Artikels 68 EG muss die Bekanntmachung dreimal nacheinander geschehen.
-Art. 16
-3 Im Handelsamtsblatt
+Art. 16 3 Im Handelsamtsblatt
 1
 Die vom Zivilgesetzbuch und vom Obligationenrecht vorgeschriebene Publikation im Schweizerischen Handelsamtsblatt bleibt vorbehalten.
 2
 
 Ebenso bleibt die Befugnis der zuständigen Behörde zu weitern angemessenen Publikationen vorbehalten.
-Art. 16a * 4 Sprache
+Art. 16a *
+4 Sprache
 1
 Die öffentlichen Register werden in der Sprache des Verwaltungskreises geführt. *
 2
@@ -254,9 +239,7 @@ Für den Verwaltungskreis Biel/Bienne regelt der Regierungsrat das Nähere
 durch Verordnung. *
 
 2.2 Personenrecht
-Art. 17 *
-
-Zivilstandsdienst
+Art. 17 * Zivilstandsdienst
 1 Zuständigkeit und Rechtsschutz *
 1
 Der Zivilstandsdienst ist Aufgabe des Kantons.
@@ -269,10 +252,9 @@ Aufsichtsbehörde in Zivilstandssachen ist die Sicherheitsdirektion. *
 
 4
 
-Beschwerdeentscheide der Sicherheitsdirektion können binnen 30 Tagen an
-das Obergericht weitergezogen werden. *
-Art. 18 *
-2 Dienstrecht *
+Beschwerdeentscheide der Sicherheitsdirektion können binnen 30 Tagen
+beim Obergericht angefochten werden. *
+Art. 18 * 2 Dienstrecht *
 1
 Die Zivilstandsbeamtinnen und Zivilstandsbeamten sind öffentlichrechtliche
 Angestellte des Kantons.
@@ -284,13 +266,13 @@ Angestellte des Kantons.
 2
 
 Der Regierungsrat kann durch Verordnung Vorschriften erlassen, die vom öffentlichen Dienstrecht abweichen oder dieses ergänzen.
-Art. 18a * 3 Abgleich der Einwohnerregister mit INFOSTAR
+Art. 18a *
+3 Abgleich der Einwohnerregister mit INFOSTAR
 1
 Die Zivilstandsämter leiten die Mutationen in der zentralen Datenbank gemäss Artikel 45a des Schweizerischen Zivilgesetzbuches vom 10. Dezember
 1907 (ZGB) an die für die Einwohnerregisterführung zuständigen Gemeinden
 weiter. Die Meldung kann auf elektronischem Weg erfolgen.
-Art. 19 *
-4 Vorschriften des Regierungsrates *
+Art. 19 * 4 Vorschriften des Regierungsrates *
 1
 Der Regierungsrat erlässt die zum Vollzug des Bundesrechts und des kantonalen Rechts nötigen Bestimmungen.
 2
@@ -320,17 +302,16 @@ die Amtssprachen und das Übersetzungswesen,
 die Information der Öffentlichkeit,
 das Meldewesen.
 
-Art. 20 *
-Körperschaften nach kantonalem Recht *
+Art. 20 * Körperschaften nach kantonalem Recht *
 1
-Allmend-, Wald- und Weggenossenschaften, Rechtsamegemeinden, Alpgenossenschaften, Schwellengenossenschaften, Wassergenossenschaften, Flurgenossenschaften, Viehversicherungskassen (Viehversicherungsgesetz 1) vom
+Allmend-, Wald- und Weggenossenschaften, Rechtsamegemeinden, Alpgenossenschaften, Schwellengenossenschaften, Wassergenossenschaften, Flurgenossenschaften, Viehversicherungskassen (Viehversicherungsgesetz4) vom
 5. Februar 1974) und dergleichen dem kantonalen Recht unterstellte Körperschaften erhalten das Recht der Persönlichkeit ohne Eintragung in das Handelsregister durch die staatliche Genehmigung ihrer Statuten und Reglemente.
 2
 
 Die Zuständigkeit zur Genehmigung sowie der Rechtsmittelweg richten sich
 nach den Vorschriften des Gemeindegesetzes.
 
-1)
+4)
 
 Aufgehoben durch Kantonales Landwirtschaftsgesetz vom 16. 6. 1997; BSG 910.1
 
@@ -342,7 +323,8 @@ Aufgehoben durch Kantonales Landwirtschaftsgesetz vom 16. 6. 1997; BSG 910.1
 
 Schon bestehende derartige Körperschaften werden als juristische Personen
 anerkannt, sollen aber ihre Statuten und Reglemente der zuständigen Verwaltungseinheit zur Genehmigung vorlegen. Diese kann ihnen hierfür unter Strafandrohung eine Frist ansetzen.
-Art. 20a * Rechtsschutz bei der Aufsicht über die Stiftungen *
+Art. 20a *
+Rechtsschutz bei der Aufsicht über die Stiftungen *
 1
 Bei Stiftungen im Sinne von Artikel 80 ff. ZGB können die Betroffenen gegen
 Verfügungen der Aufsichtsbehörden Beschwerde an die Direktion für Inneres
@@ -356,10 +338,11 @@ BBSA verfügt hat, und
 b * Einsprache erheben, wenn die Direktion für Inneres und Justiz verfügt hat.
 3
 Der Beschwerdeentscheid oder die neue Verfügung kann binnen 30 Tagen
-an das Obergericht weitergezogen werden. *
+beim Obergericht angefochten werden. *
 
 2.3 Familienrecht *
-Art. 20b * Beratungsstellen
+Art. 20b *
+Beratungsstellen
 1
 Der Kanton sorgt dafür, dass Ehegatten und in eheähnlicher Gemeinschaft
 lebende Personen bei partnerschaftlichen Schwierigkeiten Ehe- oder Familienberatungsstellen (Partnerschaftsberatungsstellen) zur Verfügung stehen.
@@ -368,14 +351,13 @@ lebende Personen bei partnerschaftlichen Schwierigkeiten Ehe- oder Familienberat
 Er kann entweder eigene Beratungsstellen schaffen oder kommunale, kirchliche oder private Träger durch Verträge und finanzielle Unterstützung dazu veranlassen, diese kantonale Aufgabe wahrzunehmen.
 3
 
-Partnerschaftsberatungsstellen gemäss Absatz 2 gelten als soziale Leistungsangebote nach dem Gesetz vom 9. März 2021 über die sozialen Leistungsangebote (SLG)1). Die Aufwendungen des Kantons für die Beratungsstellen unterliegen dem Lastenausgleich nach dem Gesetz vom 11. Juni 2001 über
-die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG)2). *
-Art. 21 *
-Güterrechtsregister
+Partnerschaftsberatungsstellen gemäss Absatz 2 gelten als soziale Leistungsangebote nach dem Gesetz vom 9. März 2021 über die sozialen Leistungsangebote (SLG)5). Die Aufwendungen des Kantons für die Beratungsstellen unterliegen dem Lastenausgleich nach dem Gesetz vom 11. Juni 2001 über
+die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG)6). *
+Art. 21 * Güterrechtsregister
 1
 Das Handelsregisteramt ist zuständig für die Entgegennahme von Unterstellungserklärungen gemäss Art. 52 ff IPRG. *
-1)
-2)
+5)
+6)
 
 BSG 860.2
 BSG 860.1
@@ -391,55 +373,41 @@ Dem Handelsregisteramt obliegt die Aufbewahrung des auf den 31. Dezember 1987 ge
 
 Das Recht, in das Güterrechtsregister Einsicht zu nehmen, bleibt gewahrt.
 
-Art. 21a–26d *
-
-…*
-
-Art. 26e * Rechtspflege in Adoptionssachen *
+Art. 21a–26d * … *
+Art. 26e *
+Rechtspflege in Adoptionssachen *
 1
 Gegen Verfügungen und Entscheide der Direktion für Inneres und Justiz in
 Adoptionssachen kann innert 30 Tagen Beschwerde beim Kindes- und Erwachsenenschutzgericht geführt werden. *
 2
 
 Das Verfahren richtet sich nach dem Gesetz vom 1. Februar 2012 über den
-Kindes- und Erwachsenenschutz (KESG)3). *
+Kindes- und Erwachsenenschutz (KESG)7). *
 3
 
 …*
 
-Art. 26f–53b *
-
-…*
-
-Art. 54
-Ertragsgemeinderschaft *
+Art. 26f–53b * … *
+Art. 54 Ertragsgemeinderschaft *
 1
 Die Festsetzung des Anteils am Reingewinn einer Ertragsgemeinderschaft
 nach Artikel 347 ZGB findet bei Grundstücken durch die in Artikel 113 Ziffer 1
 EG genannten ständigen Kommissionen statt.
-Art. 55 *
-
-…*
+Art. 55 * … *
 
 2.4 Erbrecht
-Art. 56 *
-
-…
-
-Art. 57
-Erbberechtigtes Gemeinwesen
+Art. 56 * …
+Art. 57 Erbberechtigtes Gemeinwesen
 1
 Erbberechtigtes Gemeinwesen ist der Staat. Die Hälfte des Nachlasses fällt
 der letzten Wohnsitzgemeinde des Erblassers zu. *
-Art. 58 *
-
-Massregeln für die Sicherung der Erbschaft
+Art. 58 * Massregeln für die Sicherung der Erbschaft
 1 Siegelung
 1.1 Fälle
 1
 Bei einem Todesfall nimmt die für die Siegelung zuständige Behörde ein Siegelungsprotokoll auf.
 
-3)
+7)
 
 BSG 213.316
 
@@ -455,8 +423,7 @@ eine voraussichtlich erbberechtigte Person die Siegelung verlangt.
 
 Wertgegenstände, Wertschriften, Belege und andere Vermögenswerte sind
 soweit tunlich in vorläufige Verwahrung zu nehmen.
-Art. 59
-1.2 Verfahren
+Art. 59 1.2 Verfahren
 1
 Die Erben des Verstorbenen, und wenn diese nicht bekannt oder nicht anwesend sind, seine Familien- und Hausgenossen und die Personen, die ihm abgewartet haben, sind verpflichtet, dem Einwohnergemeinderatspräsidenten
 oder der von der Gemeinde hierfür bezeichneten Amtsstelle sogleich den Todesfall anzuzeigen.
@@ -468,9 +435,7 @@ legen. Der gleiche Beamte hat auch die Entsiegelung vorzunehmen.
 
 Der Regierungsrat regelt das Siegelungsverfahren durch Verordnung. *
 
-Art. 60
-
-2 Inventar
+Art. 60 2 Inventar
 2.1 Fälle
 1
 Die Aufnahme eines Inventars wird angeordnet:
@@ -484,8 +449,7 @@ wenn ein Erbe dauernd und ohne Vertretung abwesend ist;
 wenn einer der Erben sie verlangt;
 wenn der Vater oder die Mutter gestorben ist und unmündige Kinder vorhanden sind.
 
-Art. 61
-2.2 Verfahren
+Art. 61 2.2 Verfahren
 1
 Das Erbschaftsinventar wird durch eine im Notariatsregister des Kantons
 Bern eingetragene Notarin oder einen im Notariatsregister des Kantons Bern
@@ -493,8 +457,7 @@ eingetragenen Notar aufgenommen und soll ein möglichst genaues Verzeichnis der 
 2
 
 Der Regierungsrat regelt das Verfahren des Erbschaftsinventars durch Verordnung. *
-Art. 62
-3 Aufbewahrung letztwilliger Verfügungen
+Art. 62 3 Aufbewahrung letztwilliger Verfügungen
 1
 Die letztwilligen Verfügungen bleiben nach ihrer Eröffnung in der Verwahrung
 der Eröffnungsbehörde.
@@ -508,25 +471,21 @@ der Eröffnungsbehörde.
 Wird die Erbschaft durch eine im Notariatsregister des Kantons Bern eingetragene Notarin oder einen im Notariatsregister des Kantons Bern eingetragenen
 Notar liquidiert, so bleibt die Verfügung in der Verwahrung der Notarin oder des
 Notars. *
-Art. 63
-
-Öffentliches Inventar
+Art. 63 Öffentliches Inventar
 1 Zuständige Behörde
 1
 Das Begehren auf Anordnung eines öffentlichen Inventars ist dem Regierungsstatthalter, in dessen Verwaltungskreis der Erblasser seinen letzten
 Wohnsitz gehabt hat, einzureichen. *
-Art. 64
-
-2 Verfahren
+Art. 64 2 Verfahren
 2.1 Im allgemeinen
 1
 Der Regierungsstatthalter ernennt auf den unverbindlichen Vorschlag der Erben zur Durchführung des Inventars einen Massaverwalter, der die Rechte und
 Pflichten eines Beistandes hat.
 2
 
-Er führt die Aufsicht über die Durchführung des Inventars und entscheidet unter Vorbehalt der Weiterziehung über Beschwerden der Erben.
-Art. 65
-2.2 Inventaraufnahme
+Er führt die Aufsicht über die Durchführung des Inventars und entscheidet
+über Beanstandungen der Erben. *
+Art. 65 2.2 Inventaraufnahme
 1
 Der Massaverwalter hat sich die Erbschaft vom Beamten, der die Siegel
 angelegt hat, übergeben zu lassen und unter Mitwirkung eines Notars, der auf
@@ -534,8 +493,7 @@ den unverbindlichen Vorschlag der Erben durch den Regierungsstatthalter bezeichn
 2
 
 Der Regierungsrat regelt das Verfahren des öffentlichen Inventars durch Verordnung. *
-Art. 66
-2.3 Vermögensverwaltung
+Art. 66 2.3 Vermögensverwaltung
 1
 Der Massaverwalter hat die Erbschaft bis zur Abgabe der Erklärung der Erben (Art. 588 ZGB) zu verwalten.
 2
@@ -558,8 +516,7 @@ Grundstücke können mit Einwilligung sämtlicher Erben veräussert werden.
 5
 
 Prozesse dürfen nur mit Genehmigung des Regierungsstatthalters angehoben werden.
-Art. 67
-2.4 Fortsetzung des Geschäftes
+Art. 67 2.4 Fortsetzung des Geschäftes
 1
 Der Massaverwalter hat die Massnahmen dafür zu treffen, dass das Geschäft
 des Erblassers auf eine für die Gläubiger ungefährliche Weise fortgesetzt wird,
@@ -569,8 +526,7 @@ gereichen könnte.
 
 Die Fortsetzung des Geschäftes durch einen Erben bedarf der Genehmigung
 des Regierungsstatthalters, der, wenn die Miterben es verlangen, auch die Sicherstellung verfügen kann (Art. 585 ZGB).
-Art. 68
-3 Rechnungsruf
+Art. 68 3 Rechnungsruf
 1
 Der Rechnungsruf (Art. 582 ZGB) ist am Wohnsitze des Erblassers öffentlich
 bekannt zu machen und, wo der Massaverwalter es für nötig findet, auch in
@@ -583,16 +539,11 @@ Die Ansprachen der Gläubiger sind innerhalb der vom Massaverwalter bestimmten F
 
 Jedem Ansprecher ist auf sein Verlangen und auf Kosten der Erbschaft eine
 Bescheinigung über die erfolgte Ansprache einzuhändigen.
-Art. 69
-4 Fristverlängerung
+Art. 69 4 Fristverlängerung
 1
 Über Fristverlängerungsgesuche im Sinne des Artikels 587 Abs. 2 ZGB entscheidet der Regierungsstatthalter.
-Art. 70 *
-
-…
-
-Art. 71
-6 Andere Fälle des öffentlichen Inventars
+Art. 70 * …
+Art. 71 6 Andere Fälle des öffentlichen Inventars
 1
 Die Bestimmungen über das öffentliche Inventar (Art. 63 bis 70 EG) finden
 sinngemässe Anwendung auf den Rechnungsruf beim Anfalle einer Erbschaft
@@ -602,9 +553,7 @@ an das Gemeinwesen (Art. 592 ZGB).
 
 12
 
-Art. 72 *
-
-Kosten
+Art. 72 * Kosten
 1 Allgemeines
 1
 Die Kosten des Erbschaftsinventars gelten als Schulden der Erbschaft. Reicht
@@ -620,22 +569,22 @@ Wohnsitzgemeinde die Kosten.
 Die Kosten des öffentlichen Inventars im Sinne von Artikel 580 ZGB trägt die
 Erbschaft. Reicht diese nicht aus, tragen die Erbinnen oder die Erben, die das
 Inventar verlangt haben, die Kosten.
-Art. 73 *
-2 Siegelungskosten
+Art. 73 * 2 Siegelungskosten
 1
 Die Gemeinde erhebt für die Siegelung eine Gebühr nach Massgabe ihres
 Gebührenreglementes.
-Art. 73a * 3 Übrige Gebühren
+Art. 73a *
+3 Übrige Gebühren
 1
 Das Regierungsstatthalteramt erhebt für seine Tätigkeiten Gebühren.
-Art. 73b * 4 Massaverwalter und Schätzer
+Art. 73b *
+4 Massaverwalter und Schätzer
 1
 Die Massaverwalterin oder der Massaverwalter erhält ihre oder seine Barauslagen vergütet und bezieht eine angemessene Entschädigung. Die Regierungsstatthalterin oder der Regierungsstatthalter bestimmt sie nach Arbeitsaufwand und Umfang des reinen Vermögens.
 2
 
 Die Regierungsstatthalterin oder der Regierungsstatthalter bestimmt die Entschädigung der beigezogenen Schätzerinnen oder Schätzer.
-Art. 74 *
-5 Schätzung von Grundstücken bei Erbteilungen
+Art. 74 * 5 Schätzung von Grundstücken bei Erbteilungen
 1
 Bei Erbteilungen erfolgt die Feststellung des Verkehrswertes nach den Artikeln 617, 618 und 619 ZGB durch die Gültschätzungskommission.
 
@@ -643,16 +592,16 @@ Bei Erbteilungen erfolgt die Feststellung des Verkehrswertes nach den Artikeln 6
 
 211.1
 
-Art. 74a * Rechtsschutz
+Art. 74a *
+Rechtsschutz
 1
 Verfügungen und Beschwerdeentscheide der Regierungstatthalterin oder des
 Regierungsstatthalters betreffend die Aufsicht über Willensvollstreckerinnen
-und Willensvollstrecker und andere erbrechtliche Vertreterinnen und Vertreter,
-Massregeln für die Sicherung der Erbschaft sowie das öffentliche Inventar können binnen 30 Tagen an das Obergericht weitergezogen werden. *
+und Willensvollstrecker sowie andere erbrechtliche Vertreterinnen und Vertreter, Massregeln für die Sicherung der Erbschaft sowie das öffentliche Inventar
+können binnen 30 Tagen beim Obergericht angefochten werden. *
 
 2.5 Sachenrecht
-Art. 75
-Zugehör
+Art. 75 Zugehör
 1
 Bei industriellen und gewerblichen Etablissementen gelten nach bisheriger
 Übung die zum Geschäftsbetrieb dienenden Beweglichkeiten, wie Maschinen,
@@ -661,9 +610,7 @@ Hotelmobiliar und dergleichen, als Zugehör und können als solche mit den Gebä
 
 Für den neuen Kantonsteil tritt diese Bestimmung mit der Annahme dieses
 Gesetzes durch das Volk in Kraft und gilt nach Inkrafttreten des Zivilgesetzbuches als Ausdruck bisheriger Übung.
-Art. 76
-
-Neues Land, herrenlose und öffentliche Sachen, dauernde Bodenverschiebung
+Art. 76 Neues Land, herrenlose und öffentliche Sachen, dauernde Bodenverschiebung
 1 Neues Land *
 1
 Entsteht durch Anschwemmung, Anschüttung, Bodenverschiebung, Veränderung im Laufe oder Stand eines öffentlichen Gewässers, Rückgang eines Gletschers oder in anderer Weise aus herrenlosem Boden der Ausbeutung fähiges
@@ -677,9 +624,7 @@ des Flussunterhaltes bestimmen.
 Bestehende Reisgründe, Griene, Auen oder Schächen, die nicht schon vorher
 zum Flussunterhalt bestimmt waren, können durch den Regierungsrat dieser
 Bestimmung gewidmet werden.
-Art. 77
-
-2 Herrenlose und öffentliche Sachen
+Art. 77 2 Herrenlose und öffentliche Sachen
 2.1 Aneignung
 1
 Herrenloses Land kann nur mit Bewilligung der vom Regierungsrat bezeichneten Direktion in das Privateigentum übergehen und ist in diesem Falle in das
@@ -696,8 +641,7 @@ durch besondere Titel Privateigentum nachgewiesen ist.
 3
 
 Ufergebiete, die durch das Hochwasser regelmässig überflutet werden, gehören zum Fluss- oder Seebett.
-Art. 78
-2.2 Benutzung und Ausbeutung
+Art. 78 2.2 Benutzung und Ausbeutung
 1
 Die Benutzung und Ausbeutung des herrenlosen Landes und der öffentlichen
 Sachen, insbesondere der See- und Flussbetten, steht unter staatlicher Aufsicht.
@@ -709,12 +653,11 @@ Werden durch die Benutzung und Ausbeutung öffentliche Interessen, namentlich di
 Die vom Regierungsrat bezeichnete Direktion kann die Ausbeutung der Seeund Flussbetten der Schwellengenossenschaft ausschliesslich überlassen oder
 sie, wenn sie von erheblichem Umfange ist, von der Bezahlung einer Gebühr
 abhängig machen. *
-Art. 78a * 3 Dauernde Bodenverschiebung
+Art. 78a *
+3 Dauernde Bodenverschiebung
 1
 Die Gemeinden bezeichnen im Rahmen der amtlichen Vermessung die Gebiete mit dauernder Bodenverschiebung gemäss Artikel 660a ZGB.
-Art. 79 *
-
-Nachbarrecht
+Art. 79 * Nachbarrecht
 1 Bauten und Pflanzungen
 1.1 Grenzabstände
 1
@@ -729,7 +672,8 @@ stellt, einen Grenzabstand von 6 m einzuhalten.
 3
 
 Wurde nach früherem Baurecht ein Nachbargebäude mit einer Umfassungsmauer an der Grenze erstellt, so ist der Anbau im gleichen Umfang gestattet.
-Art. 79a * 1.2 An- und Nebenbauten
+Art. 79a *
+1.2 An- und Nebenbauten
 1
 Für eingeschossige An- und Nebenbauten, die nicht für den dauernden Aufenthalt von Menschen oder Tieren bestimmt sind, genügt ein Grenzabstand
 von 2 m, sofern die mittlere Fassadenhöhe dieser Bauten 4 m und ihre Grundfläche 60 m2 nicht übersteigen.
@@ -738,11 +682,13 @@ von 2 m, sofern die mittlere Fassadenhöhe dieser Bauten 4 m und ihre Grundfläc
 
 211.1
 
-Art. 79b * 1.3 Vorspringende Bauteile
+Art. 79b *
+1.3 Vorspringende Bauteile
 1
 Vorspringende offene Bauteile, wie Vordächer, Vortreppen, Balkone, dürfen
 von der Umfassungsmauer aus gemessen höchstens 1,20 m in den Grenzabstand hineinragen.
-Art. 79c * 1.4 Abort- und Düngergruben
+Art. 79c *
+1.4 Abort- und Düngergruben
 1
 Anlagen zur Aufnahme von Abortstoffen, Jauche, Dünger und anderen übelriechenden Abfällen sind in einem Abstand von wenigstens 3 m von der Grenze zu erstellen.
 2
@@ -750,7 +696,8 @@ Anlagen zur Aufnahme von Abortstoffen, Jauche, Dünger und anderen übelriechend
 Werden diese Anlagen so gebaut, dass keine Beeinträchtigung der Nachbarn
 eintreten kann, so braucht der Grenzabstand nicht eingehalten zu werden,
 wenn sie den gewachsenen Boden nicht um mehr als 1,20 m überragen.
-Art. 79d * 1.5 Hofstattrecht
+Art. 79d *
+1.5 Hofstattrecht
 1
 Wird eine Gebäude durch Elementarereignisse ganz oder teilweise zerstört,
 so darf es innert fünf Jahren ohne Rücksicht auf den privatrechtlichen Grenzabstand in seinem früheren Ausmass wieder aufgebaut werden.
@@ -759,12 +706,12 @@ so darf es innert fünf Jahren ohne Rücksicht auf den privatrechtlichen Grenzab
 Die Frist ist eingehalten, wenn vor ihrem Ablauf das Baugesuch gestellt ist.
 Der Wiederaufbau ist ohne willkürliche Unterbrechung durchzuführen.
 Art. 79e *
-
 1.6 Brandmauern
 1.6.1 Pflicht
 1
 Gebäude, die an die Grenze gestellt werden, sind grenzseitig mit einer Brandmauer zu versehen.
-Art. 79f * 1.6.2 Mitbenützung
+Art. 79f *
+1.6.2 Mitbenützung
 1
 Das Recht, eine vom Nachbar erstellte Brandmauer mitzubenützen, wird
 durch Einkauf in das Miteigentum erworben.
@@ -780,11 +727,11 @@ Brandmauer erworben hat, können im Grundbuch angemerkt werden.
 
 16
 
-Art. 79g * 1.6.3 Erhöhung
+Art. 79g *
+1.6.3 Erhöhung
 1
 Jeder Miteigentümer ist berechtigt, die Brandmauer auf seine Kosten zu erhöhen oder tiefer in den Boden hinunterzuführen. Baut der Nachbar an das neuerstellte Mauerstück an, so hat er sich gemäss Artikel 79f Absatz 2 einzukaufen.
 Art. 79h *
-
 1.7 Stützmauern und Böschungen
 1.7.1 Pflicht zur Errichtung; Ausführung
 1
@@ -798,14 +745,16 @@ Böschungsneigungen dürfen höchstens 45° (100%) betragen. In steilem Gelände
 Die Stützmauer darf an die Grenze gestellt werden. Dient sie der Auffüllung,
 so darf sie den gewachsenen Boden des höher gelegenen Grundstückes
 höchstens um 1,20 m überragen.
-Art. 79i * 1.7.2 Eigentum
+Art. 79i *
+1.7.2 Eigentum
 1
 Eine Stützmauer, welche auf der Grenze steht, gilt als Bestandteil des Grundstücks, dessen Eigentümer sie erstellt hat. Kann dies nicht festgestellt werden,
 so wird Miteigentum beider Nachbarn angenommen.
 2
 
 Im übrigen sind die Vorschriften über die Brandmauern sinngemäss anwendbar.
-Art. 79k * 1.8 Einfriedungen
+Art. 79k *
+1.8 Einfriedungen
 1
 Einfriedungen wie Holzwände, Mauern, Zäune, bis zu einer Höhe von 1,20 m
 vom gewachsenen Boden des höher gelegenen Grundstücks aus gemessen,
@@ -822,7 +771,8 @@ der Pflanzstelle zu messen.
 
 211.1
 
-Art. 79l * 1.9 Bäume und Sträucher
+Art. 79l *
+1.9 Bäume und Sträucher
 1
 Für Bäume und Sträucher, die nach Inkrafttreten dieser Bestimmungen gepflanzt werden, sind wenigstens die folgenden, bis zur Mitte der Pflanzstelle zu
 messenden Grenzabstände einzuhalten:
@@ -832,8 +782,7 @@ a
 b
 3 m für hochstämmige Obstbäume;
 c
-1 m für Zwergobstbäume, Zierbäume und Spaliere, sofern sie stets auf
-eine Höhe von 3 m zurückgeschnitten werden;
+1 m für Zwergobstbäume, Zierbäume und Spaliere, sofern sie stets auf eine Höhe von 3 m zurückgeschnitten werden;
 d
 50 cm für Ziersträucher bis zu einer Höhe von 2 m sowie für Beerensträucher und Reben.
 2
@@ -842,7 +791,8 @@ Diese Abstände gelten auch für wild wachsende Bäume und Sträucher.
 
 Der Anspruch auf Beseitigung zu naher Pflanzungen verjährt nach fünf
 Jahren. Die Einhaltung der Maximalhöhen kann jederzeit verlangt werden.
-Art. 79m * 1.10 Entzug von Licht und Sonne
+Art. 79m *
+1.10 Entzug von Licht und Sonne
 1
 Werden wohnhygienische Verhältnisse durch den Schattenwurf hochstämmiger Bäume wesentlich beeinträchtigt, so ist deren Eigentümer verpflichtet, die
 störenden Bäume gegen angemessene Entschädigung auf ein tragbares Mass
@@ -851,11 +801,13 @@ zurückzuschneiden und sie nötigenfalls zu beseitigen.
 
 Vorbehalten bleiben entgegenstehende öffentliche Interessen, insbesondere
 des Natur- und Heimatschutzes und des Schutzes von Alleen.
-Art. 79n * 1.11 Benützung von Mauern an der Grenze
+Art. 79n *
+1.11 Benützung von Mauern an der Grenze
 1
 An Mauern und Wänden, die sich an oder auf der Grenze befinden, darf der
 Nachbar unentgeltlich unschädliche Vorrichtungen, namentlich Spaliere, anbringen.
-Art. 79o * 1.12 Betreten des nachbarlichen Grundes
+Art. 79o *
+1.12 Betreten des nachbarlichen Grundes
 1
 Der Nachbar hat das Betreten oder die vorübergehende Benützung seines
 Grundstückes zu gestatten, wenn dies erforderlich ist für die Errichtung oder
@@ -867,8 +819,7 @@ Anspruch auf möglichste Schonung und vollen Schadenersatz.
 
 18
 
-Art. 80
-2 Pflanzungen im Walde
+Art. 80 2 Pflanzungen im Walde
 1
 Pflanzungen im Walde dürfen nicht näher als einen Meter an die Eigentumsgrenze heranrücken. Die Marchlinien sind überdies fortwährend auf wenigstens
 einen Meter Breite offen zu halten.
@@ -878,14 +829,12 @@ Wo der Wald an offenes Land grenzt, soll der Waldsaum bei Neuanlagen auf
 fünf Meter Breite und bei Wiederverjüngung bisheriger Waldbestände auf wenigstens drei Meter Distanz von der Marchlinie zurückgenommen werden.
 Führt ein Weg oder ein Graben längs der Marche, so darf die Breite desselben
 in diesen Abstand einbezogen werden.
-Art. 81
-3 Holztransportanlagen
+Art. 81 3 Holztransportanlagen
 1
 Waldeigentümer, die zur Holzabfuhr keine genügende Verbindung mit einer
 öffentlichen Strasse haben, sind berechtigt, gegen volle Entschädigung die Einräumung des Rechtes auf Erstellung von Holztransportanlagen, wie Holzlasse,
 Holzriesen aller Art, Rollbahnen und dergleichen zu verlangen.
-Art. 82
-4 Wegrechte, Zaunbann, Wässerungsrechte, Einfriedigungen
+Art. 82 4 Wegrechte, Zaunbann, Wässerungsrechte, Einfriedigungen
 1
 Für die Befugnis des Grundeigentümers, zum Zwecke der Bewirtschaftung
 oder Vornahme von Ausbesserungen oder Errichtung von Bauten das nachbarliche Grundstück zu betreten, für das Steck- oder Tretrecht, den Tränkeweg,
@@ -898,35 +847,27 @@ der Statutarrechte auch fernerhin Geltung.
 Die bezüglichen Vorschriften sind in einem Dekret des Grossen Rates zu
 sammeln und näher zu ordnen. Die daraus sich ergebenden Rechte sind im
 Grundbuch nicht einzutragen.
-Art. 83 *
-
-Öffentlich-rechtliche Beschränkungen
+Art. 83 * Öffentlich-rechtliche Beschränkungen
 1 Liste der Anmerkungstatbestände *
 1
 Die Liste der Anmerkungstatbestände nach Artikel 962 Absatz 3 ZGB wird
 von der Direktion für Inneres und Justiz erstellt und nachgeführt. *
-Art. 84–100 *
-
-…
+Art. 84–100 * …
 
 19
 
 211.1
 
-Art. 101 * Fortleitung von Quellen
+Art. 101 *
+Fortleitung von Quellen
 1
-In Bezug auf die Fortleitung von Quell- und Grundwasser findet das Wassernutzungsgesetz vom 23. November 1997 (WNG1)) Anwendung.
-Art. 102
-
-Gemeinschaftliche Alpen, Wälder, Weiden u. a. Ausschluss der
-Teilung
+In Bezug auf die Fortleitung von Quell- und Grundwasser findet das Wassernutzungsgesetz vom 23. November 1997 (WNG8)) Anwendung.
+Art. 102 Gemeinschaftliche Alpen, Wälder, Weiden u. a. Ausschluss der Teilung
 1
 Bei Alpen, Weiden, Wäldern, Brunnen und Bächen, die Allmendgenossenschaften oder andern derartigen Korporationen gehören oder bei denen durch
 die Teilung ein sachgemässer Betrieb oder Gebrauch verunmöglicht würde, ist
 die Teilung ausgeschlossen.
-Art. 103
-
-Korporationsalpen
+Art. 103 Korporationsalpen
 1 Verfügungen über die Alp
 1
 Alpen und Vorsassen, die Korporationen im Sinne des Artikels 20 gehören,
@@ -944,9 +885,7 @@ Das Verbot der Teilung in Artikel 102 bleibt vorbehalten. *
 
 Die Verpfändung von geseyeten Alpen richtet sich nach den Vorschriften über
 das Miteigentum. *
-Art. 104
-
-2 Geseyte Alpen
+Art. 104 2 Geseyte Alpen
 2.1 Das Seybuch
 1
 Für Alpen, die in Kuhrechte eingeteilt sind, wird vom Grundbuchamt ein Seybuch geführt.
@@ -959,7 +898,7 @@ des Seybuches die nötigen Bestimmungen aufstellen.
 Das Seybuch bildet einen Bestandteil des Grundbuches, die Eintragungen in
 das Seybuch haben für die Kuhrechte die gleichen Wirkungen wie die Eintragungen in das Grundbuch.
 
-1)
+8)
 
 BSG 752.41
 
@@ -967,8 +906,7 @@ BSG 752.41
 
 20
 
-Art. 105
-2.2 Kuhrechte
+Art. 105 2.2 Kuhrechte
 1
 Zum Erwerb der Kuhrechte und dinglicher Rechte an denselben bedarf es der
 Eintragung in das Seybuch.
@@ -979,8 +917,7 @@ unter einem Viertel Kuhrecht untersagt und darf nicht in das Seybuch eingetragen
 3
 
 Die Veräusserungs- und Verpfändungsverträge bedürfen der öffentlichen Beurkundung, soweit dies das Bundesrecht im Zusammenhang mit Grundstücksgeschäften vorschreibt. *
-Art. 106
-2.3 Übergangsbestimmung
+Art. 106 2.3 Übergangsbestimmung
 1
 Wenn bei geseyten Alpen vor dem 1. Januar 1912 Kuhrechte als Miteigentumsanteile verpfändet worden sind, so gelten die letztern vom 1. Januar 1912
 an als Kuhrechte im Sinne des Artikels 105 EG. Die Verpfändung ist von Amtes
@@ -991,9 +928,7 @@ Sind nicht mehr als sechs Anteilhaber vorhanden, so kann durch Beschluss
 von zwei Dritteln der Anteilhaber, die gleichzeitig über mindestens zwei Drittel
 der Kuhrechte verfügen, auf die Führung des Seybuches verzichtet werden; in
 diesem Falle stehen die Rechtsverhältnisse an der Alp unter den Bestimmungen des Miteigentums.
-Art. 107
-
-Grundpfandrechte
+Art. 107 Grundpfandrechte
 1 Einseitige Ablösung
 1
 Die einseitige Ablösung von Grundpfandrechten (Art. 828 bis 830 ZGB) ist gestattet.
@@ -1001,12 +936,11 @@ Die einseitige Ablösung von Grundpfandrechten (Art. 828 bis 830 ZGB) ist gestat
 
 Der Betrag der Ablösungssumme kann auf Begehren der sämtlichen Gläubiger und im Einverständnis mit dem Erwerber durch amtliche Schätzung (Art.
 113 EG) festgesetzt werden. *
-Art. 108
-2 Grundpfandrechte der Hypothekarkasse
+Art. 108 2 Grundpfandrechte der Hypothekarkasse
 1
-Bis zu seiner Revision wird das Gesetz vom 18. Juli 1875 über die Hypothekarkasse1) abgeändert und ergänzt wie folgt:
+Bis zu seiner Revision wird das Gesetz vom 18. Juli 1875 über die Hypothekarkasse9) abgeändert und ergänzt wie folgt:
 
-1)
+9)
 
 Aufgehoben durch BAG 03–108
 
@@ -1015,7 +949,6 @@ Aufgehoben durch BAG 03–108
 211.1
 
 Art. 109 *
-
 3 Gesetzliche Grundpfandrechte
 3.1 Zu Gunsten des Kantons *
 1
@@ -1037,13 +970,14 @@ e
 der zwei letzten zur Zeit der Konkurseröffnung oder des Verwertungsbegehrens verfallenen und der laufenden Wasserrechtsabgaben an den Anlagen und Bauten des Wasserwerkes und am dazu gehörenden Grund
 und Boden,
 f
-der Rückforderung von Strukturverbesserungsbeiträgen nach dem Kantonalen Landwirtschaftsgesetz vom 16. Juni 1997 (KLwG)2),
+der Rückforderung von Strukturverbesserungsbeiträgen nach dem Kantonalen Landwirtschaftsgesetz vom 16. Juni 1997 (KLwG)10),
 g * der Rückforderung von Beiträgen oder Darlehen nach dem Gesetz vom 7.
-Februar 1978 über die Verbesserung des Wohnungsangebotes 3),
+Februar 1978 über die Verbesserung des Wohnungsangebotes11),
 h * seiner Forderungen, die ihm aus der Untersuchung, Überwachung und
 Sanierung eines belasteten Standorts gegenüber den Eigentümerinnen
 und Eigentümern des betroffenen Grundstücks entstehen.
-Art. 109a * 3.2 Zu Gunsten der Gemeinden
+Art. 109a *
+3.2 Zu Gunsten der Gemeinden
 1
 Zu Gunsten der Gemeinden besteht ohne Eintragung in das Grundbuch ein
 gesetzliches Grundpfandrecht zur Sicherung
@@ -1052,8 +986,8 @@ a
 b
 c
 
-2)
-3)
+10)
+11)
 
 der auf die Grundstücke und Wasserkräfte entfallenden Vermögenssteuer
 der zwei letzten zur Zeit der Konkurseröffnung oder des Verwertungsbegehrens abgelaufenen Steuerjahre und des laufenden Jahres an den der
@@ -1072,7 +1006,7 @@ d
 
 der Beiträge der Grundeigentümerinnen und Grundeigentümer an die
 Kosten von Erschliessungsanlagen nach Artikel 115 des Baugesetzes
-vom 9. Juni 1985 (BauG)1) und nach dem vom Grossen Rat gestützt auf
+vom 9. Juni 1985 (BauG)12) und nach dem vom Grossen Rat gestützt auf
 Artikel 143 Absatz 1 Buchstabe c BauG erlassenen Dekret am betreffenden Grundstück,
 d1 * der Forderung und Verzugszinsen aus der Erhebung der Mehrwertabgabe
 nach den Artikeln 142 ff. BauG,
@@ -1080,7 +1014,8 @@ e
 der Rückforderung von Kosten der Ersatzvornahme nach Artikel 47 Absatz 2 BauG am betreffenden Grundstück,
 f
 der Rückforderung von Strukturverbesserungsbeiträgen nach dem KLwG.
-Art. 109b * 3.3 Zu Gunsten anderer Träger öffentlicher Aufgaben
+Art. 109b *
+3.3 Zu Gunsten anderer Träger öffentlicher Aufgaben
 1
 Ein gesetzliches Grundpfandrecht besteht ohne Eintragung in das Grundbuch
 zu Gunsten
@@ -1094,19 +1029,20 @@ b* …
 c
 der Trägerschaft eines gemeinschaftlichen Unternehmens zur Sicherung
 der Kostenanteile bei Boden- und Waldverbesserungen nach dem Gesetz
-vom 16. Juni 1997 über das Verfahren bei Boden- und Waldverbesserungen (VBWG)2) am betreffenden Grundstück,
+vom 16. Juni 1997 über das Verfahren bei Boden- und Waldverbesserungen (VBWG)13) am betreffenden Grundstück,
 d
 der Umlegungsgenossenschaft zur Sicherung ihrer Forderungen gegen
 beteiligte Grundeigentümerinnen und Grundeigentümer nach dem vom
 Grossen Rat gestützt auf Artikel 143 Absatz 1 Buchstabe d BauG erlassenen Dekret.
-Art. 109c * 3.4 Zu Gunsten einer Privatperson
+Art. 109c *
+3.4 Zu Gunsten einer Privatperson
 1
 Zur Sicherung der Lastenausgleichsforderung nach Artikel 30 Absatz 3 BauG
 besteht ohne Eintragung in das Grundbuch ein gesetzliches Grundpfandrecht
 am betreffenden Grundstück.
 
-1)
-2)
+12)
+13)
 
 BSG 721.0
 BSG 913.1
@@ -1115,7 +1051,8 @@ BSG 913.1
 
 211.1
 
-Art. 109d * 3.5 Wirksamkeit
+Art. 109d *
+3.5 Wirksamkeit
 1
 Mit Ausnahme des Grundpfandrechts nach Artikel 109b Absatz 1 Buchstabe
 a erlöschen die gesetzlichen Grundpfandrechte, wenn sie nicht innerhalb von
@@ -1136,7 +1073,8 @@ Teilzahlungen verschiebt sich die Frist zur Eintragung um dessen Dauer.
 
 Grundpfandrechte im Betrag von über 1000 Franken können gegenüber Dritten, die sich in gutem Glauben auf das Grundbuch verlassen, nur geltend gemacht werden, wenn sie innert vier Monaten seit Fälligkeit der Forderung oder
 spätestens innert zwei Jahren seit der Entstehung der Forderung im Grundbuch eingetragen werden.
-Art. 109e * 3.6 Rangfolge
+Art. 109e *
+3.6 Rangfolge
 1
 Die gesetzlichen Grundpfandrechte nach den Artikeln 109 und 109a gehen
 den gesetzlichen Grundpfandrechten nach den Artikeln 109b und 109c sowie
@@ -1144,21 +1082,18 @@ allen anderen Pfandrechten vor. Sie stehen untereinander im gleichen Rang.
 2
 
 Die gesetzlichen Grundpfandrechte nach Artikel 109b gehen dem Grundpfandrecht nach Artikel 109c und den privaten Grundpfandrechten vor. Sie stehen untereinander im gleichen Rang.
-Art. 110
-
-4 Errichtung von Grundpfandrechten
+Art. 110 4 Errichtung von Grundpfandrechten
 4.1 Mitunterzeichnung *
 1
 Beim Grundpfandvertrag ist die Mitwirkung des Gläubigers bei der Beurkundung des Pfandrechtes nicht erforderlich. *
-Art. 111–112 *
-
-…
+Art. 111–112 * …
 
 211.1
 
 24
 
-Art. 113 * 4.4 Amtliche Schätzung *
+Art. 113 *
+4.4 Amtliche Schätzung *
 1
 Die Gültschätzungskommissionen sind zuständig für die amtliche Schätzung
 bei einseitigen Ablösungen von Grundpfandrechten nach Artikel 107. *
@@ -1169,36 +1104,31 @@ Der Regierungsrat regelt durch Verordnung die Organisation dieser Kommissionen s
 
 …*
 
-Art. 114
-
-Fahrnispfandrecht
+Art. 114 Fahrnispfandrecht
 1 Viehverpfändung
 1
 Für jede Verwaltungsregion wird durch den Betreibungsbeamten ein Verschreibungsprotokoll für die Viehverpfändung geführt. *
-Art. 115 * 2 Pfandleihgewerbe
+Art. 115 *
+2 Pfandleihgewerbe
 1
 Das Pfandleihgewerbe wird durch das Gewerbegesetz geordnet.
-Art. 116
-3 Pfandbriefe
+Art. 116 3 Pfandbriefe
 1
 Die Bezeichnung der Pfandbriefanstalten, die Vorschriften über deren Ermächtigung und die Bedingungen für die Ausgabe von Pfandbriefen erfolgt bis
 zum Inkrafttreten der bundesrechtlichen Ordnung durch Dekret des Grossen
 Rates.
-Art. 117–120 *
-
-…
-
-Art. 121
-
-Grundbuch
+Art. 117–120 * …
+Art. 121 Grundbuch
 1 Anlage *
 1
 Die Anlage des Grundbuches erfolgt nach Einwohnergemeinden.
-Art. 121a * 1a Elektronische Datenverarbeitung *
+Art. 121a *
+1a Elektronische Datenverarbeitung *
 1
 Die Direktion für Inneres und Justiz kann im Rahmen der Vorschriften des
 Bundes die Führung des Grundbuches mit Hilfe der elektronischen Datenverarbeitung verfügen. *
-Art. 121b * 1b Elektronischer Geschäftsverkehr
+Art. 121b *
+1b Elektronischer Geschäftsverkehr
 1
 Der Regierungsrat kann durch Verordnung den elektronischen Geschäftsverkehr mit den Grundbuchämtern einführen. Er erlässt die erforderlichen Ausführungsbestimmungen.
 
@@ -1206,7 +1136,8 @@ Der Regierungsrat kann durch Verordnung den elektronischen Geschäftsverkehr mit
 
 211.1
 
-Art. 122 * Organisation der Grundbuchämter *
+Art. 122 *
+Organisation der Grundbuchämter *
 1
 In jeder der fünf Verwaltungsregionen des Kantons besteht ein Grundbuchamt.
 2
@@ -1230,23 +1161,24 @@ Absatz 1 VRPG genannten Gründen zusätzlich in den Ausstand, wenn das zu
 beurteilende Geschäft aus dem gleichen Notariatsbüro stammt, in dem sie den
 Notariatsberuf ausübt. Dasselbe gilt für eine Person, die in einem Notariatsbüro
 angestellt ist, ohne den Notariatsberuf auszuüben. *
-Art. 122a * …
+Art. 122a *
+
+…
+
 Art. 123 *
-Art. 124
-2.4 Aufsichtsbehörde und Rechtsschutz *
+Art. 124 2.4 Aufsichtsbehörde und Rechtsschutz *
 1
 Die Direktion für Inneres und Justiz ist die kantonale Aufsichtsbehörde über
 die Grundbuchämter. Sie übt die Aufsicht über deren administrative, organisatorische und fachliche Führung aus und legt mit ihnen Leistungsvereinbarungen fest. *
 2
 
 Beschwerdeentscheide der Direktion für Inneres und Justiz können binnen 30
-Tagen an das Obergericht weitergezogen werden. *
+Tagen beim Obergericht angefochten werden. *
 3
 
 Der Regierungsrat regelt die Aufsicht und Steuerung durch Verordnung. *
 
-Art. 125
-3 Haftung *
+Art. 125 3 Haftung *
 1
 Die Haftung der kantonalen Mitarbeiterinnen und Mitarbeiter der Grundbuchämter richtet sich nach den Bestimmungen des Personalgesetzes. *
 
@@ -1254,9 +1186,7 @@ Die Haftung der kantonalen Mitarbeiterinnen und Mitarbeiter der Grundbuchämter 
 
 26
 
-Art. 126
-
-4 Eintragung ins Grundbuch
+Art. 126 4 Eintragung ins Grundbuch
 4.1 Öffentliche Grundstücke
 1
 Die öffentlichen Grundstücke des Staates und der Gemeinden sind in das
@@ -1265,13 +1195,11 @@ Art. 127 *
 
 …
 
-Art. 128
-4.3 Anmeldung der Eintragung durch den Notar
+Art. 128 4.3 Anmeldung der Eintragung durch den Notar
 1
 Der Notar hat die von ihm beurkundeten Geschäfte binnen 30 Tagen nach
 der Beurkundung von Amtes wegen zur Eintragung in das Grundbuch anzumelden.
 Art. 129 *
-
 5 Öffentliches Bereinigungsverfahren
 5.1 Bereinigungsanordnung *
 1
@@ -1288,7 +1216,8 @@ Die Verfügung wird im kantonalen Amtsblatt veröffentlicht und den Eigentümeri
 4
 
 Gegen die Verfügung der Direktion für Inneres und Justiz kann innert 30 Tagen Beschwerde beim Regierungsrat geführt werden. *
-Art. 130 * 5.2 Durchführung der Bereinigung *
+Art. 130 *
+5.2 Durchführung der Bereinigung *
 1
 Die Bereinigung wird durch das zuständige Grundbuchamt durchgeführt. Sie
 ist auf allen Grundstücken im Bereinigungsperimeter anzumerken.
@@ -1307,7 +1236,8 @@ Es kann, insbesondere bei Dienstbarkeiten, zusätzlich einen Plan über die
 
 211.1
 
-Art. 131 * 5.3 Bekanntgabe und Einspracheverfahren *
+Art. 131 *
+5.3 Bekanntgabe und Einspracheverfahren *
 1
 Das Grundbuchamt eröffnet die Verzeichnisse mit den bleibenden und zu
 löschenden Dienstbarkeiten, Vor- und Anmerkungen durch Verfügung
@@ -1329,15 +1259,17 @@ Einspracheverhandlung durchführen.
 Rechtskräftige Änderungen trägt das Grundbuchamt von Amtes wegen in das
 Grundbuch ein. Es löscht die Anmerkung der Bereinigung zusammen mit dem
 Eintrag oder mit dem Abschluss des Bereinigungsverfahrens für das betreffende Grundstück, wenn die Einträge im Grundbuch keine Änderung erfahren.
-Art. 131a * 5.4 Rechtspflege
+Art. 131a *
+5.4 Rechtspflege
 1
 Gegen die Einspracheverfügung des Grundbuchamts kann innert 30 Tagen
 Beschwerde bei der Direktion für Inneres und Justiz erhoben werden. *
 2
 
 Beschwerdeentscheide der Direktion für Inneres und Justiz können innert 30
-Tagen an das Obergericht weitergezogen werden. *
-Art. 131b * 5.5 Verfahren
+Tagen beim Obergericht angefochten werden. *
+Art. 131b *
+5.5 Verfahren
 1
 Die Kosten für die Anordnung der Bereinigung durch die Direktion für Inneres
 und Justiz sowie für das Bereinigungsverfahren vor dem Grundbuchamt trägt
@@ -1353,7 +1285,6 @@ Rechtspflegebehörden nach den Bestimmungen des VRPG. *
 
 2.6 Obligationenrecht
 Art. 132 *
-
 Versteigerung
 1 Öffentliche Versteigerung *
 1
@@ -1370,12 +1301,10 @@ An der Versteigerung wirken ein Notar als Protokollführer und der örtlich zust
 Bei Versteigerungen von Fahrnis, deren Gesamtwert 5000 Franken nicht
 übersteigt, genügt die ortsübliche Bekanntmachung und die Mitwirkung eines
 Betreibungsweibels oder eines Gemeindebeamten.
-Art. 133
-2 Andere Versteigerungen
+Art. 133 2 Andere Versteigerungen
 1
 Versteigerungen, bei denen die Vorschriften des Artikels 132 EG nicht beobachtet werden, stehen unter den Vorschriften des gewöhnlichen Kaufvertrages.
-Art. 134
-3 Verbot von Missbräuchen
+Art. 134 3 Verbot von Missbräuchen
 1
 Jede Versteigerung muss vor der Polizeistunde geschlossen werden.
 2
@@ -1390,7 +1319,8 @@ Art. 135 *
 
 …
 
-Art. 136 * Hinterlegung von Miet- und Pachtzinsen
+Art. 136 *
+Hinterlegung von Miet- und Pachtzinsen
 1
 Die Hinterlegung von Miet- und Pachtzinsen nach Artikel 259 g und 288 Absatz 1 OR hat bei der regionalen Schlichtungsbehörde am Ort der Miet- oder
 Pachtsache zu erfolgen. *
@@ -1402,7 +1332,8 @@ Art. 137 *
 
 211.1
 
-Art. 137a * Gerichtlich bewilligte Räumung von Liegenschaften (Exmissionen)
+Art. 137a *
+Gerichtlich bewilligte Räumung von Liegenschaften (Exmissionen)
 1. Grundsätze
 1
 Zuständig für den Vollzug bei gerichtlich bewilligter Räumung einer Liegenschaft (Exmission) ist die Regierungsstatthalterin oder der Regierungsstatthalter des Verwaltungskreises, in dem sich die Liegenschaft befindet.
@@ -1410,11 +1341,13 @@ Zuständig für den Vollzug bei gerichtlich bewilligter Räumung einer Liegensch
 
 Zur Abklärung der Verhältnisse können die hierzu notwendigen Daten bei den
 zuständigen Polizeiorganen erhoben werden.
-Art. 137b * 2. Inventar
+Art. 137b *
+2. Inventar
 1
 Die Regierungsstatthalterin oder der Regierungsstatthalter erstellt für die in
 der Liegenschaft vorgefundenen Gegenstände ein Inventar und organisiert deren Räumung, den Abtransport und die Einlagerung.
-Art. 137c * 3. Einlagerung, Verwertung und Entsorgung
+Art. 137c *
+3. Einlagerung, Verwertung und Entsorgung
 1
 Das Exmissionsgut ist während längstens drei Monaten einzulagern. Offensichtlich wertlose oder verderbliche Gegenstände werden sofort entsorgt.
 2
@@ -1424,7 +1357,8 @@ Sofern die Eigentümerin oder der Eigentümer die Gegenstände nicht herausverla
 
 Die Regierungsstatthalterin oder der Regierungsstatthalter organisiert die
 Verwertung oder Entsorgung.
-Art. 137d * 4. Kosten und Abrechnung
+Art. 137d *
+4. Kosten und Abrechnung
 1
 Die Kosten für die Räumung, den Abtransport und die Einlagerung sowie
 für die Verwertung oder Entsorgung gehen zu Lasten der ausgewiesenen Partei. Die ausweisende Partei hat die Kosten für die Räumung und den Abtransport zu bevorschussen.
@@ -1432,22 +1366,21 @@ für die Verwertung oder Entsorgung gehen zu Lasten der ausgewiesenen Partei. Di
 
 Die Regierungsstatthalterin oder der Regierungsstatthalter erlässt eine
 Schlussabrechnung durch Verfügung. Darin ist insbesondere festzuhalten, welche Kosten die ausgewiesene Partei der ausweisenden Partei zu ersetzen hat.
-Art. 137e * 5. Rechtsmittel und Verfahren
+Art. 137e *
+5. Rechtsmittel und Verfahren
 1
 Die Verfügung der Regierungsstatthalterin oder des Regierungsstatthalters
 kann mit Beschwerde beim Obergericht angefochten werden.
-2
-
-Das Verfahren richtet sich nach den Bestimmungen der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 (Zivilprozessordnung, ZPO)1).
-1)
-
-SR 272
 
 211.1
 
 30
 
-Art. 137f * 6. Delegation
+2
+
+Das Verfahren richtet sich nach den Bestimmungen der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 (Zivilprozessordnung, ZPO)14).
+Art. 137f *
+6. Delegation
 1
 Der Regierungsrat regelt die Einzelheiten durch Verordnung, namentlich
 a
@@ -1458,19 +1391,19 @@ den Umgang mit besonderen Gegenstandskategorien,
 die Einlagerung,
 die Verwertung.
 
-Art. 137g * 7. Haftung
+Art. 137g *
+7. Haftung
 1
 Der Kanton haftet für vorsätzlich oder grobfahrlässig zugefügte Schäden.
 2
 
 Der Rückgriff richtet sich nach den Artikeln 102 ff. des Personalgesetzes vom
-16. September 2004 (PG)2).
+16. September 2004 (PG)15).
 Art. 138–138a *
 
 …
 
 Art. 139 *
-
 Handelsregister
 1 Organisation, Aufsicht und Rechtsschutz *
 1
@@ -1494,46 +1427,43 @@ Geschäftsleitung ernennen. *
 
 Die Direktion für Inneres und Justiz ist die kantonale Aufsichtsbehörde über
 das Handelsregisteramt. Sie übt die Aufsicht über dessen administrative, organisatorische und fachliche Führung aus und legt mit ihm die Leistungsvereinbarung fest. *
+14)
+15)
+
+SR 272
+BSG 153.01
+
+31
+
+211.1
+
 5
 
 Gegen Verfügungen des Handelsregisteramtes kann innert 30 Tagen Beschwerde beim Obergericht geführt werden. *
 6
 
-2)
-
 Der Regierungsrat regelt die Aufsicht und Steuerung durch Verordnung. *
-BSG 153.01
 
-31
 Art. 140 *
 
-211.1
 …
 
-Art. 140a * 3 Veröffentlichung der Eintragung eines Gemeinderschaftsvertreters
+Art. 140a *
+3 Veröffentlichung der Eintragung eines Gemeinderschaftsvertreters
 1
 Die Eintragungen über die Gemeinderschaftsvertreter (Art. 341 Abs. 3 ZGB)
 sind einmal im kantonalen Amtsblatt zu veröffentlichen. *
 
 3 Übergangsbestimmungen
 3.1 Familienrecht
-Art. 141–156 *
-
-…
-
-Art. 157
-Familiengüter
+Art. 141–156 * …
+Art. 157 Familiengüter
 1
-Für die im alten Kantonsteile bestehenden Familienkisten und Familienstiftungen bleiben die Bestimmungen des Gesetzes vom 6. Mai 1837 1) vorbehalten.
+Für die im alten Kantonsteile bestehenden Familienkisten und Familienstiftungen bleiben die Bestimmungen des Gesetzes vom 6. Mai 183716) vorbehalten.
 
 3.2 Sachenrecht
-Art. 158–159 *
-
-…
-
-Art. 160
-
-Grundpfandrechte
+Art. 158–159 * …
+Art. 160 Grundpfandrechte
 1 Neuausfertigung der Pfandtitel
 1.1 Gültbriefe
 1
@@ -1548,25 +1478,24 @@ ZGB) überschreiten, sind Schuldbriefe auszufertigen.
 
 Die Pfandstelle bleibt unverändert.
 
-Art. 161
-1.2 Grundpfandforderung aus Überbund
-1
-In gleicher Weise ist bei Forderungen, die ursprünglich kein Grundpfandrecht
-hatten, solches vielmehr erst durch Überbund oder Anweisung erhalten haben,
-innert Jahresfrist vom Inkrafttreten des Zivilgesetzbuches an ein neuer Pfandtitel auf Grundlage des neuen Rechtes auszufertigen.
-1)
+16)
 
 BSG 212.225.1
 
 211.1
-2
 
 32
 
+Art. 161 1.2 Grundpfandforderung aus Überbund
+1
+In gleicher Weise ist bei Forderungen, die ursprünglich kein Grundpfandrecht
+hatten, solches vielmehr erst durch Überbund oder Anweisung erhalten haben,
+innert Jahresfrist vom Inkrafttreten des Zivilgesetzbuches an ein neuer Pfandtitel auf Grundlage des neuen Rechtes auszufertigen.
+2
+
 Die Pfandstelle bleibt unverändert.
 
-Art. 162
-1.3 Vormerkung im Grundbuch
+Art. 162 1.3 Vormerkung im Grundbuch
 1
 Die Eintragung der alten Pfandtitel in das schweizerische Grundbuch ist im
 Falle der Artikel 160 und 161 EG untersagt.
@@ -1578,15 +1507,13 @@ Die alten Pfandtitel sind durch blosse Vormerkung (Art. 961 ZGB) sicherzustellen
 Die Grundbuchverwalterin oder der Grundbuchverwalter hat die Beteiligten
 bei der Vormerkung von Amtes wegen durch besonderes Sendschreiben auf
 diese Vorschriften aufmerksam zu machen. *
-Art. 163
-1.4 Vorbehaltene Pfandrechte
+Art. 163 1.4 Vorbehaltene Pfandrechte
 1
 Die Beteiligten können auf Grund einer schriftlichen Vereinbarung verlangen,
 dass auch in den Fällen des vorbehaltenen Pfandrechtes an Stelle der alten
 Pfandtitel Schuldbriefe des neuen Rechts mit Beibehaltung der Pfandstelle
 ausgestellt werden.
-Art. 164
-1.5 Gebühren
+Art. 164 1.5 Gebühren
 1
 Für die Eintragung und die Ausstellung der gemäss den Bestimmungen in Artikel 160 und 161 ausgefertigten neuen Titel darf keine Gebühr erhoben werden.
 2
@@ -1599,43 +1526,40 @@ festzusetzen ist.
 
 Die Kosten der Anmeldung tragen die Beteiligten gemeinsam.
 
-Art. 165
-2 Gleichstellung alter Pfandrechte mit solchen des neuen Rechts
+Art. 165 2 Gleichstellung alter Pfandrechte mit solchen des neuen Rechts
 1
 Mit der Einführung des schweizerischen Grundbuches werden gleichgestellt:
 1.
-2.
 
 Dem Schuldbrief des neuen Rechtes: die Pfandobligationen des alten
 Kantonsteils; die «obligations hypothécaires» für Darlehen im neuen
 Kantonsteil; die Pfandbriefe der Hypothekarkasse.
-Der Grundpfandverschreibung des neuen Rechtes: die Titel über vorbehaltene Pfandrechte im alten Kantonsteil, wie Kaufbeilen, Abtretungsbeilen, sowie die Schadlosbriefe; die übrigen «titres hypothécaires» des neuen Kantonsteils.
 
 33
 
 211.1
 
-3.
+2.
 
+Der Grundpfandverschreibung des neuen Rechtes: die Titel über vorbehaltene Pfandrechte im alten Kantonsteil, wie Kaufbeilen, Abtretungsbeilen, sowie die Schadlosbriefe; die übrigen «titres hypothécaires» des neuen Kantonsteils.
 Dem gesetzlichen Pfandrecht des Artikels 837 ZGB: im neuen Kantonsteil
 die im Artikel 2103 Ziffern 1, 3 und 4 des französischen Zivilgesetzbuches
 vorgesehenen Vorzugsrechte der Verkäufer, der Miterben und Miteigentümer und der Baumeister, Bauunternehmer, Maurer und anderer Arbeiter.
 
-Art. 166
-3 Nachrücken bei amortisationsweiser Rückzahlung
+3.
+
+Art. 166 3 Nachrücken bei amortisationsweiser Rückzahlung
 1
 Hat nach dem Grundpfandtitel des bisherigen Rechtes die Rückzahlung durch
 jährliche Amortisationen stattzufinden, so werden die nachfolgenden Pfandgläubiger als zum Nachrücken berechtigt betrachtet. Sowohl der Gläubiger als
 der Schuldner kann dieses Recht auf das Nachrücken im Sinne des Artikels
 814 ZGB im Grundbuch vormerken lassen.
-Art. 167
-
-Grundbuch
+Art. 167 Grundbuch
 1 Einführung
 1
 Das Grundbuch wird auf Grundlage der Vermessungswerke der Gemeinden
 und der Grundbuchblätter des kantonalen Grundbuches (Gesetz vom 27. Juni
-1909 über die Bereinigung der Grundbücher im Kanton Bern) 1) eingeführt. *
+1909 über die Bereinigung der Grundbücher im Kanton Bern)17) eingeführt. *
 2
 
 Es kann gleichzeitig für den ganzen Kanton oder nacheinander für einzelne
@@ -1644,8 +1568,7 @@ Bezirke oder Gemeinden eingeführt werden.
 
 Die Direktion für Inneres und Justiz bestimmt den Zeitpunkt der Einführung. *
 
-Art. 168
-2 Grundbuchwirkung kantonaler Formen
+Art. 168 2 Grundbuchwirkung kantonaler Formen
 1
 Bis zur Einführung des schweizerischen Grundbuches kommt für die Entstehung, die Übertragung, die Umänderung und den Untergang dinglicher Rechte
 der Eintragung in das kantonale Grundbuch die Grundbuchwirkung des neuen
@@ -1655,15 +1578,8 @@ Rechts zu.
 Wo das kantonale Grundbuch bis zum Inkrafttreten des Zivilgesetzbuches
 nicht erstellt ist, kommt der Eintragung in das Tagebuch die Grundbuchwirkung
 des neuen Rechtes zu.
-3
 
-Die Grundeigentümer, die im Zeitpunkt der Einführung des schweizerischen
-Grundbuches ihr Eigentumsrecht nicht nach gesetzlicher Vorschrift im kantonalen Grundbuch haben eintragen lassen, sind gehalten, das innerhalb einer vom
-Regierungsrat zu bestimmenden Frist zu tun.
-4
-
-Nach Ablauf dieser Frist hat der zuständige Einwohnergemeinderat die Eintragung auf Kosten des Säumigen von Amtes wegen zu veranlassen.
-1)
+17)
 
 Aufgehoben, jetzt G vom 11. 6. 2009 über die Organisation der Gerichtsbehörden und der
 Staatsanwaltschaft (GSOG); BSG 161.1
@@ -1672,8 +1588,15 @@ Staatsanwaltschaft (GSOG); BSG 161.1
 
 34
 
-Art. 169
-3 Unzulässige dingliche Rechte
+3
+
+Die Grundeigentümer, die im Zeitpunkt der Einführung des schweizerischen
+Grundbuches ihr Eigentumsrecht nicht nach gesetzlicher Vorschrift im kantonalen Grundbuch haben eintragen lassen, sind gehalten, das innerhalb einer vom
+Regierungsrat zu bestimmenden Frist zu tun.
+4
+
+Nach Ablauf dieser Frist hat der zuständige Einwohnergemeinderat die Eintragung auf Kosten des Säumigen von Amtes wegen zu veranlassen.
+Art. 169 3 Unzulässige dingliche Rechte
 1
 Dingliche Rechte, die nach dem Zivilgesetzbuch nicht mehr begründet werden können, sind entweder auf Verlangen der Beteiligten in zulässige dingliche
 Rechte (z. B. Miteigentum oder Grunddienstbarkeit) umzuwandeln und als solche einzutragen oder in zweckdienlicher Weise anzumerken.
@@ -1681,8 +1604,7 @@ Art. 170 *
 
 …
 
-Art. 171
-5 Ergänzende Bestimmungen *
+Art. 171 5 Ergänzende Bestimmungen *
 1
 Die Artikel 129 bis 131b gelten auch für die Bereinigung der kantonalen
 Grundbücher und die Einführung des schweizerischen Grundbuchs. Die weiteren Vorschriften erlässt der Regierungsrat durch Verordnung. *
@@ -1694,43 +1616,27 @@ eines Grundstückes oder mehrere nicht demselben Eigentümer gehörende
 Grundstücke haften oder der Rang eines Pfandrechtes unsicher ist.
 
 3.3 Verschiedene Bestimmungen
-Art. 172
-Zivilgesetzbuch als ergänzendes Recht
+Art. 172 Zivilgesetzbuch als ergänzendes Recht
 1
 Für diejenigen zivilrechtlichen Verhältnisse, deren Ordnung dem kantonalen
 Recht überlassen bleibt, gelten das schweizerische Zivilgesetzbuch und das
 Bundesgesetz vom 30. März 1911 betreffend die Ergänzung desselben (fünfter
 Teil: Obligationenrecht) als ergänzendes Recht.
-Art. 173
-Innerkantonales Recht
-1
-Das Bundesgesetz vom 25. Juni 1891 betreffend die zivilrechtlichen Verhältnisse der Niedergelassenen und Aufenthalter 1) findet entsprechende Anwendung auf die in einem Kantonsteil wohnenden Niedergelassenen und Aufenthalter des andern Kantonsteils (Art. 61 Abs. 12) Schlusstitel ZGB).
-Art. 174
-
-Abänderung des Artikels 36 des Gemeindegesetzes3)
-
-Art. 175
-
-Ordnung des gerichtlichen Verfahrens4)
-
-1)
-2)
-3)
-4)
-
-SR 211.435.1
-Jetzt Artikel 59 Absatz 1
-Hinfällig
-Hinfällig
 
 35
-Art. 176 *
 
 211.1
+
+Art. 173 Innerkantonales Recht
+1
+Das Bundesgesetz vom 25. Juni 1891 betreffend die zivilrechtlichen Verhältnisse der Niedergelassenen und Aufenthalter18) findet entsprechende Anwendung auf die in einem Kantonsteil wohnenden Niedergelassenen und Aufenthalter des andern Kantonsteils (Art. 61 Abs. 119) Schlusstitel ZGB).
+Art. 174 Abänderung des Artikels 36 des Gemeindegesetzes20)
+Art. 175 Ordnung des gerichtlichen Verfahrens21)
+Art. 176 *
+
 …
 
-Art. 177
-Aufhebung des kantonalen Zivilrechtes
+Art. 177 Aufhebung des kantonalen Zivilrechtes
 1
 Die zivilrechtlichen Bestimmungen der kantonalen Gesetzgebung sind mit
 dem Inkrafttreten dieses Gesetzes aufgehoben, soweit sie nicht darin enthalten
@@ -1742,8 +1648,7 @@ Bestimmungen, insbesondere das französische Zivilgesetz- und Zivilprozessbuch. 
 3
 
 Aufgehoben sind namentlich die im Anhang II zu diesem Gesetze aufgezählten gesetzgeberischen Erlasse.
-Art. 178
-Inkrafttreten des Gesetzes
+Art. 178 Inkrafttreten des Gesetzes
 1
 Dieses Gesetz tritt auf 1. Januar 1912 in Kraft.
 2
@@ -1760,22 +1665,32 @@ Die Bestimmungen der Artikel 75 Absatz 2, 82 bis 86, 141, 142, 143, 170 und
 Die in den Artikeln 18, 21, 30, 65, 70, 82, 104, 113, 122, 123, 130, 131, 171,
 175 und 176 dieses Gesetzes vorgesehenen Dekrete des Grossen Rates und
 Verordnungen des Regierungsrates können vom Zeitpunkt der Annahme dieses Gesetzes durch das Volk an erlassen und in Kraft gesetzt werden.
+18)
 
-A1 Anhänge I und II1)
+SR 211.435.1
+Jetzt Artikel 59 Absatz 1
+20)
+Hinfällig
+21)
+Hinfällig
+19)
+
+211.1
+
+36
+
+A1 Anhänge I und II22)
 Bern, 21. März 1911
-
-1)
 
 Im Namen des Grossen Rates
 Der Präsident: Morgenthaler
 Der Staatsschreiber: Kistler
 
-Der weitgehend überholte Anhang I (Übersicht der wichtigeren das Zivilrecht betreffenden Bestimmungen des kantonalen öffentlichen Rechtes) und der Anhang II (aufgehobene zivilrechtliche Bestimmungen) sind hier weggelassen; sie befinden sich im Band II der GS, Seiten 515 ff.
-
-211.1
 Vom Bundesrat genehmigt am 4. August 1911.
 
-36
+22)
+
+Der weitgehend überholte Anhang I (Übersicht der wichtigeren das Zivilrecht betreffenden Bestimmungen des kantonalen öffentlichen Rechtes) und der Anhang II (aufgehobene zivilrechtliche Bestimmungen) sind hier weggelassen; sie befinden sich im Band II der GS, Seiten 515 ff.
 
 37
 
@@ -1961,8 +1876,8 @@ geändert
 BAG-Fundstelle
 GS II/457 | BL II/
 391
-GS V/441 | BL V/
-421
+GS V/441 | BL
+V/421
 1944 d 153 | f 141
 1952 d 30 | f 33
 1961 d 210 | f 235
@@ -2170,8 +2085,8 @@ geändert
 Titel geändert
 aufgehoben
 geändert
-Titel geändert
 geändert
+Titel geändert
 geändert
 eingefügt
 geändert
@@ -2389,8 +2304,8 @@ geändert
 geändert
 eingefügt
 geändert
-geändert
 Titel geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -3107,8 +3022,8 @@ geändert
 geändert
 eingefügt
 eingefügt
-Titel geändert
 geändert
+Titel geändert
 geändert
 Titel geändert
 eingefügt
@@ -3822,8 +3737,8 @@ Titel geändert
 geändert
 aufgehoben
 aufgehoben
-Titel geändert
 geändert
+Titel geändert
 eingefügt
 eingefügt
 eingefügt
@@ -4051,8 +3966,8 @@ Titel geändert
 geändert
 Titel geändert
 geändert
-Titel geändert
 geändert
+Titel geändert
 aufgehoben
 Titel geändert
 geändert
@@ -4438,9 +4353,29 @@ Inkrafttreten
 
 09.03.2021
 08.12.2021
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
+13.09.2022
 
 01.01.2022
 01.01.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
 
 Element
 Art. 122 Abs. 4
@@ -4473,6 +4408,16 @@ Art. 109d Abs. 1,
 a
 Art. 109d Abs. 2
 Art. 13 Abs. 1
+Art. 10 Abs. 1
+Art. 10 Abs. 2
+Art. 10 Abs. 2a
+Art. 10 Abs. 3
+Art. 17 Abs. 4
+Art. 20a Abs. 3
+Art. 64 Abs. 2
+Art. 74a Abs. 1
+Art. 124 Abs. 2
+Art. 131a Abs. 2
 
 Änderung
 geändert
@@ -4534,9 +4479,29 @@ geändert
 
 geändert
 geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 21-121
 22-062
+23-019
+23-019
+23-019
+23-019
+23-019
+23-019
+23-019
+23-019
+23-019
+23-019
 
 49
 
@@ -4753,8 +4718,8 @@ GS II/457 | BL II/
 99-60
 14-70
 06-40
-GS V/441 | BL V/
-421
+GS V/441 | BL
+V/421
 1978 d 47 | f 47
 1990 d 38 | f 40
 1990 d 79 | f 84
@@ -4779,10 +4744,14 @@ Art. 9 Abs. 1
 Art. 10
 Art. 10 Abs. 1
 Art. 10 Abs. 1
+Art. 10 Abs. 1
 Art. 10 Abs. 2
 Art. 10 Abs. 2
 Art. 10 Abs. 2
 Art. 10 Abs. 2
+Art. 10 Abs. 2
+Art. 10 Abs. 2a
+Art. 10 Abs. 3
 Art. 10 Abs. 3
 Art. 10 Abs. 3
 Art. 10 Abs. 3
@@ -4806,10 +4775,6 @@ Art. 16a Abs. 2
 Art. 17
 Art. 17
 Art. 17
-Art. 17 Abs. 2
-Art. 17 Abs. 3
-Art. 17 Abs. 4
-Art. 17 Abs. 4
 
 50
 Beschluss
@@ -4827,13 +4792,17 @@ Beschluss
 22.11.1989
 22.11.1989
 14.03.1995
+13.09.2022
 22.11.1989
 14.03.1995
 10.04.2008
 11.06.2009
+13.09.2022
+13.09.2022
 22.11.1989
 10.04.2008
 11.06.2009
+13.09.2022
 22.11.1989
 08.02.1978
 22.11.2005
@@ -4854,10 +4823,6 @@ Beschluss
 22.11.1989
 26.11.1998
 10.04.2008
-02.09.2020
-02.09.2020
-10.04.2008
-11.06.2009
 
 Inkrafttreten
 01.01.2011
@@ -4874,13 +4839,17 @@ Inkrafttreten
 01.01.1991
 01.01.1991
 01.01.1997
+01.04.2023
 01.01.1991
 01.01.1997
 01.01.2009
 01.01.2011
+01.04.2023
+01.04.2023
 01.01.1991
 01.01.2009
 01.01.2011
+01.04.2023
 01.01.1991
 01.01.1979
 01.07.2006
@@ -4901,10 +4870,6 @@ Inkrafttreten
 01.01.1991
 01.01.2000
 01.01.2009
-01.11.2020
-01.11.2020
-01.01.2009
-01.01.2011
 
 Änderung
 aufgehoben
@@ -4922,11 +4887,15 @@ Titel geändert
 geändert
 geändert
 geändert
-aufgehoben
-eingefügt
 geändert
 aufgehoben
 eingefügt
+geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+geändert
 geändert
 aufgehoben
 Titel geändert
@@ -4948,10 +4917,6 @@ geändert
 aufgehoben
 eingefügt
 Titel geändert
-geändert
-geändert
-eingefügt
-geändert
 
 BAG-Fundstelle
 09-148 | 10-44
@@ -4968,13 +4933,17 @@ BAG-Fundstelle
 1990 d 38 | f 40
 1990 d 38 | f 40
 95-64
+23-019
 1990 d 38 | f 40
 95-64
 08-109
 09-148 | 10-44
+23-019
+23-019
 1990 d 38 | f 40
 08-109
 09-148 | 10-44
+23-019
 1990 d 38 | f 40
 1978 d 47 | f 47
 06-40
@@ -4995,13 +4964,14 @@ BAG-Fundstelle
 1990 d 38 | f 40
 99-60
 08-109
-20-088
-20-088
-08-109
-09-148 | 10-44
 
 51
 Element
+Art. 17 Abs. 2
+Art. 17 Abs. 3
+Art. 17 Abs. 4
+Art. 17 Abs. 4
+Art. 17 Abs. 4
 Art. 17 Abs. 4
 Art. 18
 Art. 18
@@ -5023,6 +4993,7 @@ Art. 20a Abs. 2, a
 Art. 20a Abs. 2, b
 Art. 20a Abs. 3
 Art. 20a Abs. 3
+Art. 20a Abs. 3
 Titel 2.3
 Titel 2.3
 Art. 20b
@@ -5041,16 +5012,15 @@ Art. 23a
 Art. 23a
 Art. 23a
 Art. 24
-Art. 25
-Art. 25
-Art. 25
-Art. 26
-Art. 26
-Art. 26
 
 211.1
 Beschluss
 02.09.2020
+02.09.2020
+10.04.2008
+11.06.2009
+02.09.2020
+13.09.2022
 26.11.1998
 26.11.1998
 28.11.2006
@@ -5071,6 +5041,7 @@ Beschluss
 02.09.2020
 11.06.2001
 11.06.2009
+13.09.2022
 22.11.1989
 10.04.2008
 10.04.2008
@@ -5089,15 +5060,14 @@ Beschluss
 11.06.2009
 01.02.2012
 01.02.2012
-09.09.1997
-11.06.2009
-01.02.2012
-03.12.1961
-22.11.1989
-22.11.1989
 
 Inkrafttreten
 01.11.2020
+01.11.2020
+01.01.2009
+01.01.2011
+01.11.2020
+01.04.2023
 01.01.2000
 01.01.2000
 01.07.2007
@@ -5118,6 +5088,7 @@ Inkrafttreten
 01.11.2020
 01.01.2002
 01.01.2011
+01.04.2023
 01.01.1991
 01.01.2009
 01.01.2009
@@ -5136,16 +5107,15 @@ Inkrafttreten
 01.01.2011
 01.01.2013
 01.01.2013
-01.07.1998
-01.01.2011
-01.01.2013
-01.07.1962
-01.01.1991
-01.01.1991
 
 Änderung
 geändert
 geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
 Titel geändert
 eingefügt
 Titel geändert
@@ -5167,31 +5137,31 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
 eingefügt
 geändert
 geändert
 geändert
-geändert
-eingefügt
-aufgehoben
-geändert
 aufgehoben
 aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-Titel geändert
 
 BAG-Fundstelle
 20-088
+20-088
+08-109
+09-148 | 10-44
+20-088
+23-019
 99-60
 99-60
 07-50
@@ -5212,6 +5182,7 @@ BAG-Fundstelle
 20-088
 01-84
 09-148 | 10-44
+23-019
 1990 d 38 | f 40
 08-109
 08-109
@@ -5230,15 +5201,15 @@ BAG-Fundstelle
 09-148 | 10-44
 12-47
 12-47
-98-12
-09-148 | 10-44
-12-47
-1961 d 293 | f 331
-1990 d 38 | f 40
-1990 d 38 | f 40
 
 211.1
 Element
+Art. 25
+Art. 25
+Art. 25
+Art. 26
+Art. 26
+Art. 26
 Art. 26
 Art. 26
 Art. 26
@@ -5278,15 +5249,15 @@ Art. 26d
 Art. 26e
 Art. 26e
 Art. 26e
-Art. 26e
-Art. 26e Abs. 1
-Art. 26e Abs. 1
-Art. 26e Abs. 2
-Art. 26e Abs. 3
-Art. 26f
 
 52
 Beschluss
+09.09.1997
+11.06.2009
+01.02.2012
+03.12.1961
+22.11.1989
+22.11.1989
 14.03.1995
 01.02.2012
 03.12.2020
@@ -5326,14 +5297,14 @@ Beschluss
 14.03.1995
 11.06.2009
 01.02.2012
-03.12.2020
-01.02.2012
-02.09.2020
-01.02.2012
-01.02.2012
-19.02.2004
 
 Inkrafttreten
+01.07.1998
+01.01.2011
+01.01.2013
+01.07.1962
+01.01.1991
+01.01.1991
 01.01.1997
 01.01.2013
 01.01.2022
@@ -5373,14 +5344,14 @@ Inkrafttreten
 01.01.1997
 01.01.2011
 01.01.2013
-01.01.2022
-01.01.2013
-01.11.2020
-01.01.2013
-01.01.2013
-01.01.2005
 
 Änderung
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+Titel geändert
 Titel geändert
 Titel geändert
 aufgehoben
@@ -5391,8 +5362,8 @@ eingefügt
 geändert
 geändert
 eingefügt
-Titel geändert
 geändert
+Titel geändert
 aufgehoben
 geändert
 geändert
@@ -5420,14 +5391,14 @@ aufgehoben
 eingefügt
 geändert
 Titel geändert
-Titel geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
 
 BAG-Fundstelle
+98-12
+09-148 | 10-44
+12-47
+1961 d 293 | f 331
+1990 d 38 | f 40
+1990 d 38 | f 40
 95-64
 12-47
 21-066
@@ -5467,15 +5438,15 @@ BAG-Fundstelle
 95-64
 09-148 | 10-44
 12-47
-21-066
-12-47
-20-088
-12-47
-12-47
-04-70
 
 53
 Element
+Art. 26e
+Art. 26e Abs. 1
+Art. 26e Abs. 1
+Art. 26e Abs. 2
+Art. 26e Abs. 3
+Art. 26f
 Art. 26f
 Art. 26f
 Art. 27
@@ -5515,15 +5486,15 @@ Art. 38
 Art. 38
 Art. 39
 Art. 39
-Art. 40
-Art. 40a
-Art. 40a
-Art. 40a
-Art. 40b
-Art. 40b
 
 211.1
 Beschluss
+03.12.2020
+01.02.2012
+02.09.2020
+01.02.2012
+01.02.2012
+19.02.2004
 11.06.2009
 01.02.2012
 07.06.1970
@@ -5563,14 +5534,14 @@ Beschluss
 01.02.2012
 28.03.2006
 01.02.2012
-01.02.2012
-14.03.1995
-19.02.2004
-01.02.2012
-19.02.2004
-29.10.2008
 
 Inkrafttreten
+01.01.2022
+01.01.2013
+01.11.2020
+01.01.2013
+01.01.2013
+01.01.2005
 01.01.2011
 01.01.2013
 01.01.1971
@@ -5610,61 +5581,61 @@ Inkrafttreten
 01.01.2013
 01.01.2010
 01.01.2013
-01.01.2013
-01.01.1997
-01.01.2005
-01.01.2013
-01.01.2005
-01.01.2009
 
 Änderung
-geändert
-aufgehoben
-geändert
+Titel geändert
 geändert
 geändert
 geändert
-geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-aufgehoben
 aufgehoben
 eingefügt
 geändert
 aufgehoben
-eingefügt
 geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
 
 BAG-Fundstelle
+21-066
+12-47
+20-088
+12-47
+12-47
+04-70
 09-148 | 10-44
 12-47
 1970 d 207 | f 218
@@ -5704,15 +5675,15 @@ BAG-Fundstelle
 12-47
 08-134 | 09-90
 12-47
-12-47
-95-64
-04-70
-12-47
-04-70
-08-123
 
 211.1
 Element
+Art. 40
+Art. 40a
+Art. 40a
+Art. 40a
+Art. 40b
+Art. 40b
 Art. 40b
 Art. 40b
 Art. 41
@@ -5752,15 +5723,15 @@ Art. 54
 Art. 55
 Art. 55
 Art. 56
-Art. 57 Abs. 1
-Art. 58
-Art. 59 Abs. 3
-Art. 61 Abs. 1
-Art. 61 Abs. 1
-Art. 61 Abs. 2
 
 54
 Beschluss
+01.02.2012
+14.03.1995
+19.02.2004
+01.02.2012
+19.02.2004
+29.10.2008
 11.06.2009
 01.02.2012
 22.11.1989
@@ -5800,14 +5771,14 @@ Beschluss
 22.11.1989
 11.06.2009
 22.11.1989
-20.05.1973
-16.06.2011
-21.05.2000
-21.05.2000
-22.11.2005
-21.05.2000
 
 Inkrafttreten
+01.01.2013
+01.01.1997
+01.01.2005
+01.01.2013
+01.01.2005
+01.01.2009
 01.01.2011
 01.01.2013
 01.01.1991
@@ -5847,14 +5818,14 @@ Inkrafttreten
 01.01.1991
 01.01.2011
 01.01.1991
-01.01.1974
-01.01.2012
-01.01.2001
-01.01.2001
-01.07.2006
-01.01.2001
 
 Änderung
+aufgehoben
+eingefügt
+geändert
+aufgehoben
+eingefügt
+geändert
 geändert
 aufgehoben
 geändert
@@ -5894,14 +5865,14 @@ Titel geändert
 Titel geändert
 aufgehoben
 aufgehoben
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
 
 BAG-Fundstelle
+12-47
+95-64
+04-70
+12-47
+04-70
+08-123
 09-148 | 10-44
 12-47
 1990 d 38 | f 40
@@ -5941,17 +5912,18 @@ BAG-Fundstelle
 1990 d 38 | f 40
 09-148 | 10-44
 1990 d 38 | f 40
-1973 d 149 | f 170
-11-116
-00-124
-00-124
-06-40
-00-124
 
 55
 Element
+Art. 57 Abs. 1
+Art. 58
+Art. 59 Abs. 3
+Art. 61 Abs. 1
+Art. 61 Abs. 1
+Art. 61 Abs. 2
 Art. 62 Abs. 2
 Art. 63 Abs. 1
+Art. 64 Abs. 2
 Art. 65 Abs. 2
 Art. 70
 Art. 70
@@ -5963,6 +5935,7 @@ Art. 73a
 Art. 73b
 Art. 74
 Art. 74a
+Art. 74a Abs. 1
 Art. 74a Abs. 1
 Art. 76
 Art. 77 Abs. 1
@@ -5987,19 +5960,18 @@ Art. 79o
 Art. 83
 Art. 83
 Art. 83
-Art. 83
-Art. 83 Abs. 1
-Art. 84
-Art. 85
-Art. 86
-Art. 87
-Art. 88
-Art. 89
 
 211.1
 Beschluss
+20.05.1973
+16.06.2011
+21.05.2000
+21.05.2000
+22.11.2005
+21.05.2000
 22.11.2005
 28.03.2006
+13.09.2022
 21.05.2000
 24.03.1994
 21.05.2000
@@ -6012,6 +5984,7 @@ Beschluss
 21.06.1995
 10.04.2008
 11.06.2009
+13.09.2022
 21.06.1995
 07.06.1970
 07.06.1970
@@ -6035,18 +6008,17 @@ Beschluss
 23.06.1993
 11.06.2009
 16.06.2011
-16.06.2011
-02.09.2020
-16.06.2011
-16.06.2011
-15.01.1996
-26.05.1963
-26.05.1963
-26.05.1963
 
 Inkrafttreten
+01.01.1974
+01.01.2012
+01.01.2001
+01.01.2001
+01.07.2006
+01.01.2001
 01.07.2006
 01.01.2010
+01.04.2023
 01.01.2001
 01.01.1995
 01.01.2001
@@ -6059,6 +6031,7 @@ Inkrafttreten
 01.01.1996
 01.01.2009
 01.01.2011
+01.04.2023
 01.01.1996
 01.01.1971
 01.01.1971
@@ -6082,18 +6055,17 @@ Inkrafttreten
 01.01.1994
 01.01.2010
 01.01.2012
-01.01.2012
-01.11.2020
-01.01.2012
-01.01.2012
-01.09.1996
-01.10.1963
-01.10.1963
-01.10.1963
 
 Änderung
 geändert
 geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
 geändert
 geändert
 aufgehoben
@@ -6105,6 +6077,7 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
 geändert
 Titel geändert
 geändert
@@ -6128,19 +6101,18 @@ eingefügt
 eingefügt
 geändert
 geändert
-Titel geändert
 geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 
 BAG-Fundstelle
+1973 d 149 | f 170
+11-116
+00-124
+00-124
+06-40
+00-124
 06-40
 08-134 | 09-90
+23-019
 00-124
 94-89
 00-124
@@ -6153,6 +6125,7 @@ BAG-Fundstelle
 95-109
 08-109
 09-148 | 10-44
+23-019
 95-109
 1970 d 207 | f 218
 1970 d 207 | f 218
@@ -6176,17 +6149,17 @@ BAG-Fundstelle
 1993 d 425 | f 445
 09-148 | 10-5
 11-116
-11-116
-20-088
-11-116
-11-116
-96-60
-1963 d 73 | f 81
-1963 d 73 | f 81
-1963 d 73 | f 81
 
 211.1
 Element
+Art. 83
+Art. 83 Abs. 1
+Art. 84
+Art. 85
+Art. 86
+Art. 87
+Art. 88
+Art. 89
 Art. 90
 Art. 91
 Art. 92
@@ -6223,18 +6196,17 @@ b
 Art. 109c
 Art. 109d
 Art. 109d Abs. 1
-Art. 109d Abs. 1,
-a
-Art. 109d Abs. 2
-Art. 109e
-Art. 110
-Art. 110 Abs. 1
-Art. 111
-Art. 111
-Art. 112
 
 56
 Beschluss
+16.06.2011
+02.09.2020
+16.06.2011
+16.06.2011
+15.01.1996
+26.05.1963
+26.05.1963
+26.05.1963
 26.05.1963
 26.05.1963
 26.05.1963
@@ -6266,6 +6238,14 @@ Beschluss
 09.06.2016
 
 Inkrafttreten
+01.01.2012
+01.11.2020
+01.01.2012
+01.01.2012
+01.09.1996
+01.10.1963
+01.10.1963
+01.10.1963
 01.10.1963
 01.10.1963
 01.10.1963
@@ -6297,6 +6277,14 @@ Inkrafttreten
 01.04.2017
 
 Änderung
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -6328,6 +6316,14 @@ eingefügt
 eingefügt
 
 BAG-Fundstelle
+11-116
+20-088
+11-116
+11-116
+96-60
+1963 d 73 | f 81
+1963 d 73 | f 81
+1963 d 73 | f 81
 1963 d 73 | f 81
 1963 d 73 | f 81
 1963 d 73 | f 81
@@ -6373,57 +6369,30 @@ aufgehoben
 16.06.2011
 16.06.2011
 09.03.2021
-09.03.2021
 
 01.01.2012
 01.01.2012
-01.01.2022
 01.01.2022
 
 eingefügt
 eingefügt
 geändert
-geändert
 
 11-116
 11-116
 21-121
-21-121
-
-09.03.2021
-16.06.2011
-16.06.2011
-21.06.1995
-28.03.2006
-16.06.2011
-14.03.1995
-
-01.01.2022
-01.01.2012
-01.01.2012
-01.01.1996
-01.01.2010
-01.01.2012
-01.01.1997
-
-geändert
-eingefügt
-Titel geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-
-21-121
-11-116
-11-116
-95-109
-08-134 | 09-90
-11-116
-95-64
 
 57
 Element
+Art. 109d Abs. 1,
+a
+Art. 109d Abs. 2
+Art. 109e
+Art. 110
+Art. 110 Abs. 1
+Art. 111
+Art. 111
+Art. 112
 Art. 113
 Art. 113
 Art. 113 Abs. 1
@@ -6460,18 +6429,27 @@ Art. 122a
 Art. 122a
 Art. 123
 Art. 123
-Art. 123
-Art. 124
-Art. 124
-Art. 124 Abs. 1
-Art. 124 Abs. 1
-Art. 124 Abs. 1
-Art. 124 Abs. 1
-Art. 124 Abs. 1
-Art. 124 Abs. 2
 
 211.1
 Beschluss
+09.03.2021
+
+Inkrafttreten
+01.01.2022
+
+Änderung
+geändert
+
+BAG-Fundstelle
+21-121
+
+09.03.2021
+16.06.2011
+16.06.2011
+21.06.1995
+28.03.2006
+16.06.2011
+14.03.1995
 21.06.1995
 21.06.1995
 16.06.2011
@@ -6508,17 +6486,14 @@ Beschluss
 28.03.2006
 14.03.1995
 20.11.2002
-28.03.2006
-14.03.1995
-10.04.2008
-14.03.1995
-20.11.2002
-10.04.2008
-11.06.2009
-02.09.2020
-14.03.1995
 
-Inkrafttreten
+01.01.2022
+01.01.2012
+01.01.2012
+01.01.1996
+01.01.2010
+01.01.2012
+01.01.1997
 01.01.1996
 01.01.1996
 01.01.2012
@@ -6555,17 +6530,14 @@ Inkrafttreten
 01.01.2010
 01.01.1997
 01.08.2003
-01.01.2010
-01.01.1997
-01.01.2009
-01.01.1997
-01.08.2003
-01.01.2009
-01.01.2010
-01.11.2020
-01.01.1997
 
-Änderung
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
 Titel geändert
 geändert
 geändert
@@ -6602,17 +6574,14 @@ eingefügt
 aufgehoben
 geändert
 geändert
-aufgehoben
-Titel geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
 
-BAG-Fundstelle
+21-121
+11-116
+11-116
+95-109
+08-134 | 09-90
+11-116
+95-64
 95-109
 95-109
 11-116
@@ -6649,18 +6618,19 @@ BAG-Fundstelle
 08-134 | 09-90
 95-64
 03-44
-08-134 | 09-90
-95-64
-08-109
-95-64
-03-44
-08-109
-09-148 | 10-5
-20-088
-95-64
 
 211.1
 Element
+Art. 123
+Art. 124
+Art. 124
+Art. 124 Abs. 1
+Art. 124 Abs. 1
+Art. 124 Abs. 1
+Art. 124 Abs. 1
+Art. 124 Abs. 1
+Art. 124 Abs. 2
+Art. 124 Abs. 2
 Art. 124 Abs. 2
 Art. 124 Abs. 2
 Art. 124 Abs. 2
@@ -6691,27 +6661,27 @@ Art. 131
 Art. 131a
 Art. 131a Abs. 1
 Art. 131a Abs. 2
+Art. 131a Abs. 2
 Art. 131b
 Art. 131b Abs. 1
 Art. 131b Abs. 2
 Art. 132
-Art. 132
-Art. 132 Abs. 2
-Art. 132 Abs. 3
-Art. 135
-Art. 136
-Art. 136 Abs. 1
-Art. 136 Abs. 1
-Art. 137
-Art. 137
-Art. 137
-Art. 137a
 
 58
 Beschluss
+28.03.2006
+14.03.1995
+10.04.2008
+14.03.1995
+20.11.2002
 10.04.2008
 11.06.2009
 02.09.2020
+14.03.1995
+10.04.2008
+11.06.2009
+02.09.2020
+13.09.2022
 07.06.1970
 14.03.1995
 11.06.2009
@@ -6739,26 +6709,26 @@ Beschluss
 16.06.2011
 02.09.2020
 02.09.2020
+13.09.2022
 16.06.2011
 02.09.2020
 02.09.2020
 16.02.1977
-16.02.1977
-28.03.2006
-11.06.2009
-05.12.1986
-22.11.1989
-14.03.1995
-11.06.2009
-07.06.1970
-06.09.1972
-22.11.1989
-05.09.2017
 
 Inkrafttreten
+01.01.2010
+01.01.1997
+01.01.2009
+01.01.1997
+01.08.2003
 01.01.2009
 01.01.2010
 01.11.2020
+01.01.1997
+01.01.2009
+01.01.2010
+01.11.2020
+01.04.2023
 01.01.1971
 01.01.1997
 01.01.2010
@@ -6786,24 +6756,24 @@ Inkrafttreten
 01.01.2012
 01.11.2020
 01.11.2020
+01.04.2023
 01.01.2012
 01.11.2020
 01.11.2020
 01.07.1977
-01.07.1977
-01.01.2010
-01.01.2010
-01.07.1987
-01.01.1991
-01.01.1997
-01.01.2011
-01.01.1971
-01.01.1973
-01.01.1991
-01.01.2019
 
 Änderung
+aufgehoben
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
 eingefügt
+geändert
 geändert
 geändert
 eingefügt
@@ -6833,26 +6803,26 @@ eingefügt
 eingefügt
 geändert
 geändert
-eingefügt
 geändert
+eingefügt
 geändert
 geändert
 Titel geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
 
 BAG-Fundstelle
+08-134 | 09-90
+95-64
+08-109
+95-64
+03-44
 08-109
 09-148 | 10-5
 20-088
+95-64
+08-109
+09-148 | 10-5
+20-088
+23-019
 1970 d 207 | f 218
 95-64
 09-148 | 10-5
@@ -6880,24 +6850,25 @@ BAG-Fundstelle
 11-116
 20-088
 20-088
+23-019
 11-116
 20-088
 20-088
 1977 d 42 | f 42
-1977 d 42 | f 42
-08-134 | 09-90
-09-148 | 10-5
-1987 d 6 | f 8
-1990 d 38 | f 40
-95-64
-09-148 | 10-44
-1970 d 222 | f 234
-1972 d 300 | f 301
-1990 d 38 | f 40
-18-015
 
 59
 Element
+Art. 132
+Art. 132 Abs. 2
+Art. 132 Abs. 3
+Art. 135
+Art. 136
+Art. 136 Abs. 1
+Art. 136 Abs. 1
+Art. 137
+Art. 137
+Art. 137
+Art. 137a
 Art. 137b
 Art. 137c
 Art. 137d
@@ -6932,20 +6903,20 @@ Art. 139 Abs. 4
 Art. 139 Abs. 4
 Art. 139 Abs. 4
 Art. 139 Abs. 5
-Art. 139 Abs. 5
-Art. 139 Abs. 5
-Art. 139 Abs. 5
-Art. 139 Abs. 5
-Art. 139 Abs. 6
-Art. 140
-Art. 140
-Art. 140
-Art. 140a
-Art. 140a Abs. 1
-Art. 141
 
 211.1
 Beschluss
+16.02.1977
+28.03.2006
+11.06.2009
+05.12.1986
+22.11.1989
+14.03.1995
+11.06.2009
+07.06.1970
+06.09.1972
+22.11.1989
+05.09.2017
 05.09.2017
 05.09.2017
 05.09.2017
@@ -6980,19 +6951,19 @@ Beschluss
 11.06.2009
 02.09.2020
 22.11.1989
-14.03.1995
-10.04.2008
-11.06.2009
-16.06.2011
-11.06.2009
-07.06.1970
-22.11.1989
-11.06.2009
-22.11.1989
-08.03.2021
-22.11.1989
 
 Inkrafttreten
+01.07.1977
+01.01.2010
+01.01.2010
+01.07.1987
+01.01.1991
+01.01.1997
+01.01.2011
+01.01.1971
+01.01.1973
+01.01.1991
+01.01.2019
 01.01.2019
 01.01.2019
 01.01.2019
@@ -7027,19 +6998,19 @@ Inkrafttreten
 01.01.2010
 01.11.2020
 01.01.1991
-01.01.1997
-01.01.2009
-01.01.2010
-01.01.2012
-01.01.2010
-01.01.1971
-01.01.1991
-01.01.2010
-01.01.1991
-01.12.2021
-01.01.1991
 
 Änderung
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -7074,19 +7045,19 @@ geändert
 geändert
 geändert
 eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-eingefügt
-geändert
-geändert
-aufgehoben
-eingefügt
-geändert
-aufgehoben
 
 BAG-Fundstelle
+1977 d 42 | f 42
+08-134 | 09-90
+09-148 | 10-5
+1987 d 6 | f 8
+1990 d 38 | f 40
+95-64
+09-148 | 10-44
+1970 d 222 | f 234
+1972 d 300 | f 301
+1990 d 38 | f 40
+18-015
 18-015
 18-015
 18-015
@@ -7121,20 +7092,20 @@ BAG-Fundstelle
 09-148 | 10-5
 20-088
 1990 d 38 | f 40
-95-64
-08-109
-09-148 | 10-5
-11-116
-09-148 | 10-5
-1970 d 207 | f 218
-1990 d 38 | f 40
-09-148 | 10-5
-1990 d 38 | f 40
-21-094
-1990 d 38 | f 40
 
 211.1
 Element
+Art. 139 Abs. 5
+Art. 139 Abs. 5
+Art. 139 Abs. 5
+Art. 139 Abs. 5
+Art. 139 Abs. 6
+Art. 140
+Art. 140
+Art. 140
+Art. 140a
+Art. 140a Abs. 1
+Art. 141
 Art. 142
 Art. 143
 Art. 144
@@ -7168,6 +7139,17 @@ Art. 177 Abs. 2
 
 60
 Beschluss
+14.03.1995
+10.04.2008
+11.06.2009
+16.06.2011
+11.06.2009
+07.06.1970
+22.11.1989
+11.06.2009
+22.11.1989
+08.03.2021
+22.11.1989
 22.11.1989
 22.11.1989
 22.11.1989
@@ -7200,6 +7182,17 @@ Beschluss
 21.06.1978
 
 Inkrafttreten
+01.01.1997
+01.01.2009
+01.01.2010
+01.01.2012
+01.01.2010
+01.01.1971
+01.01.1991
+01.01.2010
+01.01.1991
+01.12.2021
+01.01.1991
 01.01.1991
 01.01.1991
 01.01.1991
@@ -7233,6 +7226,17 @@ Inkrafttreten
 
 Änderung
 aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+aufgehoben
+aufgehoben
 aufgehoben
 aufgehoben
 geändert
@@ -7264,6 +7268,17 @@ aufgehoben
 geändert
 
 BAG-Fundstelle
+95-64
+08-109
+09-148 | 10-5
+11-116
+09-148 | 10-5
+1970 d 207 | f 218
+1990 d 38 | f 40
+09-148 | 10-5
+1990 d 38 | f 40
+21-094
+1990 d 38 | f 40
 1990 d 38 | f 40
 1990 d 38 | f 40
 1990 d 38 | f 40
