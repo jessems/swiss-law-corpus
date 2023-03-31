@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/748"
 title: "Ordonnance du 24 novembre 2004 concernant l'appréciation médicale de l'aptitude au service militaire et de l'aptitude à faire du service militaire (OAMAS)"
 short: "OAMAS"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/748/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2004-748-20230101-fr-xml-3.xml"
+version: "2023-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/748/20230401/fr/xml/fedlex-data-admin-ch-eli-cc-2004-748-20230401-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>concernant l’appréciation médicale de l’aptitude au service 
 
 (OAMAS)[^1]
 
-du 24 novembre 2004 (État le 1<sup>er</sup> janvier 2023)
+du 24 novembre 2004 (État le 1<sup>er</sup> avril 2023)
 
 Le Conseil fédéral suisse,
 
@@ -114,7 +114,7 @@ Toutes les constatations faites durant l’appréciation médicale de l’aptitu
 
 ###### Art. 12[^16] Traitement des données
 
-Les Affaires sanitaires de la BLA traitent les données personnelles selon les art. 6 et 7 de l’ordonnance du 16 décembre 2009 sur les systèmes d’information de l’armée[^17].
+Les Affaires sanitaires de la BLA traitent les données personnelles selon les art. 6 et 7 de l’ordonnance du 16 décembre 2009 sur les systèmes d’information de l’armée et du DDPS[^17].
 
 ###### Art. 13[^18]
 
@@ -232,7 +232,7 @@ Annexe 3
 [^13]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7397). Erratum du 16 janv. 2018 (RO 2018 85).
 [^14]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6493).
 [^15]: Nouvelle teneur selon l’annexe 36 ch. 4 de l’O du 16 déc. 2009 sur les systèmes d’information de l’armée, en vigueur depuis le 1er janv. 2010 (RO 2009 6667).
-[^16]: Nouvelle teneur selon le ch. I 7 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5971).
+[^16]: Nouvelle teneur selon l’annexe ch. 5 de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
 [^17]: RS 510.911
 [^18]: Abrogé par l’annexe 36 ch. 4 de l’O du 16 déc. 2009 sur les systèmes d’information de l’armée, avec effet au 1er janv. 2010 (RO 2009 6667).
 [^19]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6493).
