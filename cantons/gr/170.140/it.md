@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "170.140"
 title: "Geschäftsordnung des Grossen Rates"
 lang: "it"
-version: "2019-08-01"
-source: "https://www.lexfind.ch/tolv/207187/it"
+version: "2023-04-01"
+source: "https://www.lexfind.ch/tolv/229874/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9467"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 170.140
 
 Regolamento organico del Gran Consiglio (ROGC)
-del 8 dicembre 2005 (stato 1 agosto 2019)
+del 8 dicembre 2005 (stato 1 aprile 2023)
 
 Il Gran Consiglio del Cantone dei Grigioni1),
 visti l'art. 32 cpv. 1 della Costituzione cantonale 2) e l'art. 69 della legge sul Gran
@@ -60,13 +60,13 @@ CSC 170.100
 1
 
 170.140
-4
-
-La Segreteria del Gran Consiglio pubblica di volta in volta nel Foglio ufficiale cantonale la data dell'apertura delle sessioni.
+La Segreteria del Gran Consiglio pubblica di volta in volta nel Foglio ufficiale can tonale la data dell'apertura delle sessioni.
 5
-Il Gran Consiglio viene convocato per eventuali ulteriori sessioni a norma dell'articolo 6 capoverso 2 della legge sul Gran Consiglio1).
+Il Gran Consiglio viene convocato per eventuali ulteriori sessioni a norma dell'articolo 6 capoverso 2 della legge sul Gran Consiglio3).
 6
 Gli affari non sbrigati vengono riportati sull'elenco delle trattande della sessione seguente.
+4
+
 Art. 2
 2. Rinuncia e rinvio
 1
@@ -102,7 +102,7 @@ bianche e nulle.
 I primi due turni di scrutinio sono completamente liberi. Il terzo turno concerne
 solo i due candidati che hanno ottenuto il maggior numero di voti nell'elezione. I
 voti a favore di altri candidati sono nulli. In caso di parità decide la sorte.
-1)
+3)
 
 2
 
@@ -117,7 +117,7 @@ Consiglio (eletto/-a quale membro del Gran Consiglio), giura innanzi a Dio di ad
 prestato ripetendo: „Lo giuro“.
 2
 La formula della promessa solenne è la seguente: „Lei, eletto/-a quale Presidente
-del Gran Consiglio (eletto/-a quale membro del Gran Consiglio), promette di adempiere tutti i doveri del suo ufficio secondo scienza e coscienza.“ La promessa solen ne viene prestata ripetendo: „Lo prometto“.
+del Gran Consiglio (eletto/-a quale membro del Gran Consiglio), promette di adempiere tutti i doveri del suo ufficio secondo scienza e coscienza.“ La promessa solenne viene prestata ripetendo: „Lo prometto“.
 Art. 8
 Festeggiamenti per il presidente del Gran Consiglio
 1
@@ -214,8 +214,7 @@ t)
 l'organizzazione di particolari eventi del Gran Consiglio;
 u) * la preparazione delle elezioni conformemente all'articolo 57 della legge1), se la
 competenza non spetta a una commissione;
-v)
-altri affari affidatile dal Gran Consiglio.
+
 1)
 
 4
@@ -223,6 +222,11 @@ altri affari affidatile dal Gran Consiglio.
 CSC 170.100
 
 170.140
+ubis) * la determinazione della frazione che dal punto di vista aritmetico può rivendicare un posto di giudice del Tribunale d'appello da pubblicare. Essa comunica
+questo risultato alla Commissione di giustizia e sicurezza;
+v)
+altri affari affidatile dal Gran Consiglio.
+
 2.3. FRAZIONI
 Art. 12
 Costituzione
@@ -267,18 +271,16 @@ c)
 i membri della Conferenza dei presidenti;
 d)
 il Governo e il Cancelliere;
+5
+
+170.140
 e)
 altri deputati interessati;
 f)
 i tribunali cantonali, nella misura in cui venga toccata la loro sfera d'attività.
 3
-Ricevono inoltre copia dei protocolli delle deliberazioni di affari del Gran Consiglio tutti i deputati, nella misura in cui non vi si opponga il segreto d'ufficio.
-
-5
-
-170.140
+Ricevono inoltre copia dei protocolli delle deliberazioni di affari del Gran Consi glio tutti i deputati, nella misura in cui non vi si opponga il segreto d'ufficio.
 4
-
 I protocolli sulle deliberazioni delle commissioni sottostanti al segreto d'ufficio,
 vengono distribuiti unicamente ai membri delle commissioni, al Governo e, nella
 misura in cui venga toccata la loro sfera di attività, ai tribunali cantonali.
@@ -333,7 +335,7 @@ Gran Consiglio procede ad una nomina sostitutiva per il periodo di carica rimane
 Art. 20
 Compiti
 1
-Alle commissioni permanenti secondo l'articolo 19 capoverso 1 lettere c -h vengono assegnati settori specifici dalla Conferenza dei presidenti. Ad esse spettano i seguenti compiti:
+Alle commissioni permanenti secondo l'articolo 19 capoverso 1 lettere c -h vengono assegnati settori specifici dalla Conferenza dei presidenti. Ad esse spettano i se guenti compiti:
 a)
 l'esercizio delle funzioni d'iniziativa parlamentari nel loro settore;
 b)
@@ -470,9 +472,11 @@ sui notai e sugli avvocati. *
 5
 Essa decide in merito a ricorsi contro le elezioni dei Consiglieri di Stato.
 6
-Essa prepara le elezioni nel Tribunale cantonale e nel Tribunale amministrativo,
-nonché nell'autorità di conciliazione in materia di parità dei sessi conformemente
-alla legge sull'organizzazione giudiziaria2). *
+Essa prepara le elezioni nel Tribunale d'appello nonché nel Tribunale della magistratura. *
+7
+Essa verifica l'adeguatezza della dotazione del Tribunale d'appello nonché dei tribunali regionali e prepara la corrispondente decisione del Gran Consiglio. Se prende
+in considerazione la possibilità di aumentare il volume di impiego complessivo per i
+giudici del Tribunale d'appello o per i giudici a titolo principale di uno o più tribuna li regionali, richiede un corapporto alla Commissione della gestione. *
 Art. 27
 2. Rapporto e protocolli
 1
@@ -482,24 +486,21 @@ In merito ad affari importanti la Commissione di giustizia e sicurezza informa i
 Gran Consiglio durante l'anno e se necessario formula proposte
 3
 La Commissione di giustizia e sicurezza può informare, tramite estratti dei protocolli, gli uffici competenti in merito ad importanti affari trattati.
+
+1)
+
+CSC 170.100
+
+9
+
+170.140
 Art. 28
 Commissione di redazione
 1
 La Commissione di redazione si compone di quattro membri.
 2
 Ne fanno inoltre parte d'ufficio il presidente e il vicepresidente del Gran Consiglio.
-
-1)
-2)
-
-CSC 170.100
-CSC 173.000
-
-9
-
-170.140
 3
-
 Il presidente del Gran Consiglio dirige le sedute, alle quali sono chiamati a parteci pare anche i responsabili del protocollo
 4
 Alla Commissione di redazione competono:
@@ -536,6 +537,10 @@ Art. 31
 Direzione della Cancelleria
 1
 Il Cancelliere assiste la presidenza nell'esercizio della funzione, provvede all'organizzazione amministrativa delle sessioni e coordina i rapporti con il Governo.
+
+10
+
+170.140
 Art. 32
 Segreteria del Gran Consiglio
 1
@@ -547,9 +552,6 @@ c)
 la stesura dei protocolli in Gran Consiglio;
 d)
 la redazione dei decreti del Gran Consiglio;
-10
-
-170.140
 e)
 l'informazione del pubblico su incarico del Gran Consiglio.
 2
@@ -598,18 +600,16 @@ Art. 36
 Processo verbale
 1
 I dibattiti in Gran Consiglio vengono inoltre registrati su un supporto audio e tra scritti in un processo verbale. *
-2
+11
+
+170.140
 Il processo verbale rimane a disposizione dei deputati per la presa in visione presso
 la Segreteria del Gran Consiglio, per 20 giorni dopo la fine della sessione. Su richiesta viene inviato un estratto dello stesso. Unitamente alla copia del protocollo i
 membri del Governo ricevono un estratto del protocollo relativo agli affari che essi
 stessi hanno sostenuto dinanzi al Gran Consiglio.
-
-11
-
-170.140
 3
-
 La Commissione di redazione decide in merito alle proposte di rettifica e all'approvazione formale del protocollo.
+2
 
 2.6. INDENNITÀ DEI DEPUTATI E DELLE FRAZIONI
 2.6.1. Deputati
@@ -645,15 +645,16 @@ Casi speciali
 1
 Durante la sessione le indennità e i rimborsi di cui all'articolo 37 capoverso 1 e
 all'articolo 38 vengono versati anche per le domeniche ed i giorni festivi.
-2
-Se durante la sessione un deputato viene convocato a sedute che danno diritto ad
-una diaria del Cantone, ma che non fanno parte della sfera delle attività del Gran
-Consiglio, la diaria viene versata solo una volta; se le diarie sono differenti, quella
-più alta. Questa regolamentazione vale anche per il rimborso viaggi.
 
 12
 
 170.140
+Se durante la sessione un deputato viene convocato a sedute che danno diritto ad
+una diaria del Cantone, ma che non fanno parte della sfera delle attività del Gran
+Consiglio, la diaria viene versata solo una volta; se le diarie sono differenti, quella
+più alta. Questa regolamentazione vale anche per il rimborso viaggi.
+2
+
 Art. 40
 Indennità per spese e tempo di trasferta
 1
@@ -692,6 +693,10 @@ Art. 41a *
 1
 I membri della Commissione di redazione del Gran Consiglio ricevono una diaria
 di 600 franchi per la loro presenza a sedute che non si tengono durante la sessione.
+
+13
+
+170.140
 Art. 42
 3. Commissione della gestione *
 1
@@ -699,12 +704,7 @@ I membri della Commissione della gestione, che partecipano ad almeno due terzi
 delle sedute sull'arco di un anno di carica, hanno inoltre diritto ad un fisso di 4000
 franchi all'anno. II presidente percepisce in più un'indennità a titolo di presidenza di
 1000 franchi all'anno.
-
-13
-
-170.140
 2
-
 Per i rimborsi spese e viaggio dovuti a sedute è applicabile la regolamentazione vigente per le altre commissioni. Fanno eccezione i sopralluoghi e le ispezioni, per i
 quali vengono rimborsate le spese effettive.
 
@@ -738,6 +738,10 @@ il pomeriggio dalle ore 14.00 alle 18.00.
 4
 A seconda della mole di lavoro possono essere prolungate le sedute pomeridiane o
 tenute sedute serali.
+
+14
+
+170.140
 Art. 45
 Obbligo di presenza
 1
@@ -747,11 +751,7 @@ mediante iscrizione nella lista delle presenze. Questa viene chiusa un'ora dopo 
 I deputati che fino a quel momento non sono presenti perdono l'indennità di seduta,
 a meno che in precedenza abbiano annunciato e motivato l'assenza al presidente del
 Gran Consiglio. Anche chi è assente tutto il giorno perde l'indennità di seduta.
-14
-
-170.140
 3
-
 In caso di frequente assenza ingiustificata da parte di un membro durante le sedute,
 la Conferenza dei presidenti decide dopo un unico ammonimento circa il diritto al
 versamento della diaria. In caso di malattia durante la seduta non vi è perdita della
@@ -785,6 +785,9 @@ Ordine del giorno
 1
 Alla fine di ogni seduta il presidente deve comunicare, per quanto possibile, l'ordine del giorno della seduta successiva.
 
+15
+
+170.140
 3.2. DELIBERAZIONE
 3.2.1. Procedura
 Art. 49
@@ -793,10 +796,6 @@ Entrata in materia
 In caso di progetti concernenti oggetti il Gran Consiglio discute innanzitutto se si
 debba entrare in materia. Qualora non vi sia una proposta motivata del Governo oppure della competente commissione preparatoria, in caso di progetti riguardanti proposte di decreto diretto e in caso di iniziative parlamentari, l'entrata in materia può
 essere decisa solo con la maggioranza dei due terzi.
-
-15
-
-170.140
 Art. 50
 Deliberazione di dettaglio
 1
@@ -811,7 +810,7 @@ Seconda lettura
 1
 Prima della votazione finale su un progetto di legge il presidente deve chiedere al
 Gran Consiglio se debba avvenire una seconda lettura. Se richiesta, una seconda lettura può essere decisa anche per le ordinanze. Nel caso di progetti importanti la
-commissione preparatoria esamina d'ufficio la questione di una seconda lettura e formula proposte all'indirizzo del Gran Consiglio.
+commissione preparatoria esamina d'ufficio la questione di una seconda lettura e for mula proposte all'indirizzo del Gran Consiglio.
 
 3.2.2. Proposte
 Art. 53
@@ -823,9 +822,13 @@ iscritto al presidente del Gran Consiglio, al presidente della commissione e al 
 Proposte importanti concernenti progetti di legge o di ordinanza vanno presentate
 dalla commissione al proprio presidente prima della deliberazione. Il proponente può
 venire invitato alla seduta della commissione per esporre i motivi della sua proposta.
-3
+
+16
+
+170.140
 Se vengono presentate proposte di questo genere durante la deliberazione in Gran
 Consiglio, la commissione può richiedere che le vengano trasmesse per l'esame preliminare.
+3
 
 3.2.3. Interventi
 Art. 54
@@ -835,12 +838,7 @@ Prima di ogni votazione il presidente apre la discussione sull'oggetto presentat
 Egli dà la parola ai relatori e ai membri delle commissioni prima di avviare la discussione generale. Nella discussione generale che segue, gli oratori si succedono
 nell'ordine in cui hanno chiesto la parola, fatta eccezione soltanto per i relatori e per
 i membri del Governo.
-
-16
-
-170.140
 2
-
 Se il presidente del Gran Consiglio vuole partecipare alla discussione, il vicepresidente assume la direzione.
 Art. 55
 Decoro parlamentare
@@ -870,7 +868,11 @@ Il Gran Consiglio può decidere con una maggioranza di due terzi eccezioni alle 
 4
 Le disposizioni di questo articolo non si applicano ai ricorsi.
 5
-Può essere sempre chiesta la parola per esigere il rispetto del regolamento organi co, per presentare proposte d'ordine o per rispondere ad un'osservazione personale.
+Può essere sempre chiesta la parola per esigere il rispetto del regolamento organico, per presentare proposte d'ordine o per rispondere ad un'osservazione personale.
+
+17
+
+170.140
 Art. 57
 Fine della discussione
 1
@@ -882,9 +884,6 @@ Dibattito organizzato
 Per la trattazione di un affare il Gran Consiglio può, su richiesta della Conferenza
 dei presidenti, limitare il dibattito e le richieste di parola.
 
-17
-
-170.140
 3.3. VOTAZIONI
 Art. 59
 Introduzione
@@ -919,9 +918,10 @@ espressi dal proprio posto. *
 2
 Le votazioni si svolgono a scrutinio aperto mediante procedimento elettronico. In
 caso di difetto del dispositivo e in casi particolari, la votazione può avvenire per alzata e seduta. *
-3
+18
+
+170.140
 Un deputato deve esprimere il suo voto (sì o no) oppure astenersi dal voto. *
-4
 La votazione avviene in forma scritta e segreta in questioni relative a domande di
 grazia oppure se 25 deputati accolgono una proposta in tal senso. *
 5
@@ -930,10 +930,9 @@ Non si vota in merito a proposte incontestate. *
 Il presidente del Gran Consiglio comunica il risultato della votazione. *
 7
 …*
+3
+4
 
-18
-
-170.140
 Art. 62a *
 2. Voto elettronico
 1
@@ -1196,11 +1195,11 @@ La formula del giuramento è la seguente: „Voi, eletti quali membri del Govern
 giurate innanzi a Dio di adempiere tutti i doveri del vostro ufficio secondo scienza e
 coscienza“. Testo del giuramento: „Lo giuro.“
 3
-La formula della promessa solenne è la seguente: „Voi, eletti quali membri del Go verno, promettete di adempiere tutti i doveri del vostro ufficio secondo scienza e co scienza“. Testo della promessa solenne: „Lo prometto.“
+La formula della promessa solenne è la seguente: „Voi, eletti quali membri del Governo, promettete di adempiere tutti i doveri del vostro ufficio secondo scienza e coscienza“. Testo della promessa solenne: „Lo prometto.“
 Art. 83
 Presidenti dei tribunali
 1
-I presidenti del Tribunale cantonale e del Tribunale amministrativo prestano il giuramento prescritto o la promessa prescritta al cospetto del Gran Consiglio.
+I presidenti del Tribunale cantonale e del Tribunale amministrativo prestano il giu ramento prescritto o la promessa prescritta al cospetto del Gran Consiglio.
 1)
 
 24
@@ -1295,6 +1294,9 @@ Decisione
 19.10.2016
 04.12.2018
 30.08.2019
+14.06.2022
+14.06.2022
+14.06.2022
 
 26
 
@@ -1342,6 +1344,9 @@ Entrata in vigore
 01.11.2016
 01.01.2018
 01.08.2019
+01.04.2023
+01.04.2023
+01.04.2023
 
 Elemento
 atto normativo
@@ -1387,6 +1392,9 @@ Art. 40 cpv. 2
 Art. 40 cpv. 3
 Art. 37 cpv. 1
 Art. 43 cpv. 2
+Art. 11 cpv. 4, ubis)
+Art. 26 cpv. 6
+Art. 26 cpv. 7
 
 Cambiamento
 prima versione
@@ -1432,6 +1440,9 @@ modifica
 modifica
 modifica
 modifica
+introduzione
+modifica
+introduzione
 
 Rimando AGS
 2007, 1043
@@ -1444,6 +1455,9 @@ Rimando AGS
 2016-024
 2018-018
 2019-020
+2023-008
+2023-008
+2023-008
 
 170.140
 
@@ -1453,6 +1467,7 @@ atto normativo
 Art. 3 cpv. 1
 Art. 11 cpv. 4, i)
 Art. 11 cpv. 4, u)
+Art. 11 cpv. 4, ubis)
 Art. 16 cpv. 1
 Art. 22 cpv. 2, c)
 Art. 22 cpv. 3, b)
@@ -1461,6 +1476,8 @@ Art. 22 cpv. 4, a)
 Art. 24
 Art. 26 cpv. 4
 Art. 26 cpv. 6
+Art. 26 cpv. 6
+Art. 26 cpv. 7
 Art. 32 cpv. 1, b)
 Art. 32 cpv. 2
 Art. 32 cpv. 3
@@ -1498,6 +1515,7 @@ Decisione
 13.01.2015
 18.04.2012
 31.08.2006
+14.06.2022
 19.04.2016
 17.10.2006
 19.10.2011
@@ -1506,6 +1524,8 @@ Decisione
 29.05.2007
 23.04.2013
 16.06.2010
+14.06.2022
+14.06.2022
 29.05.2007
 29.05.2007
 29.05.2007
@@ -1543,6 +1563,7 @@ Entrata in vigore
 01.01.2016
 01.08.2012
 01.01.2008
+01.04.2023
 01.11.2016
 01.05.2007
 01.12.2012
@@ -1551,6 +1572,8 @@ Entrata in vigore
 01.01.2008
 01.06.2013
 01.01.2011
+01.04.2023
+01.04.2023
 01.01.2008
 01.01.2008
 01.01.2008
@@ -1588,6 +1611,7 @@ prima versione
 modifica
 modifica
 modifica
+introduzione
 modifica
 modifica
 modifica
@@ -1596,6 +1620,8 @@ abrogazione
 modifica titolo
 modifica
 modifica
+modifica
+introduzione
 modifica
 modifica
 introduzione
@@ -1631,8 +1657,11 @@ modifica
 Rimando AGS
 2015-002
 2007, 1043
+2023-008
 2016-020
 2010, 4820
+2023-008
+2023-008
 2018-018
 2016-024
 2016-024
