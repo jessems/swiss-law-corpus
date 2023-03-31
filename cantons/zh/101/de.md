@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "101"
 title: "Verfassung des Kantons Zürich"
 lang: "de"
-version: "2022-11-01"
-source: "https://zh.odat.ch/cc/101-119.html"
+version: "2023-04-01"
+source: "https://zh.odat.ch/cc/101-120.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21736"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -882,6 +882,12 @@ Kanton und Gemeinden sorgen für eine geordnete Besiedlung, die zweckmässige un
 
 <sup>3</sup> Er sorgt für eine sichere und wirtschaftliche Elektrizitätsversorgung.
 
+###### Art. 106a[^9] Stoffkreisläufe
+
+<sup>1</sup> Kanton und Gemeinden schaffen günstige Rahmenbedingungen für einen schonenden Umgang mit Rohstoffen, Materialien und Gütern sowie für die Schliessung von Stoffkreisläufen.
+
+<sup>2</sup> Sie treffen Massnahmen zur Vermeidung von Abfällen sowie zur Wiederverwendung und stofflichen Verwertung von Materialien und Gütern.
+
 ###### Art. 107 Wirtschaft und Arbeit
 
 <sup>1</sup> Kanton und Gemeinden schaffen günstige Rahmenbedingungen für eine vielseitige, wettbewerbsfähige, soziale und freiheitliche Wirtschaft. Sie berücksichtigen dabei insbesondere die Entwicklung kleiner und mittlerer Unternehmen sowie die Sozialpartnerschaft.
@@ -1166,7 +1172,7 @@ Die Zweckverbände regeln innert vier Jahren nach Inkrafttreten dieser Verfassun
 
 <sup>2</sup> Bis zur Neuregelung des kirchlichen Stimm- und Wahlrechts gelten die Bestimmungen des kantonalen Rechts.
 
-<sup>3</sup> Bis zur Neuregelung der Zuständigkeiten für die Neubildung, den Zusammenschluss und die Auflösung von Kirchgemeinden gelten die Bestimmungen des Gemeindegesetzes[^9].
+<sup>3</sup> Bis zur Neuregelung der Zuständigkeiten für die Neubildung, den Zusammenschluss und die Auflösung von Kirchgemeinden gelten die Bestimmungen des Gemeindegesetzes[^10].
 
 # Übergangsbestimmung zur Änderung vom 23. April 2012
 
@@ -1182,4 +1188,5 @@ Hat der Kantonsrat vor Inkraftsetzung dieser Verfassungsänderung eine Vorlage b
 [^6]: Fassung gemäss Änderung vom 10. Mai 2010 (OS 65, 696; ABl 2009, 1489). In Kraft seit 1. Januar 2011. Vom Bund gewährleistet durch Bundesbeschluss vom 29. September 2011 (BBl 2011, 7619).
 [^7]: Eingefügt durch Änderung vom 25. Oktober 2021 (OS 77, 457; ABl 2021-04-30). In Kraft seit 1. November 2022.
 [^8]: Eingefügt durch Änderung vom 13. März 2017 (OS 73, 5; ABl 2016-02-05). In Kraft seit 1. Februar 2018. Vom Bund gewährleistet durch Bundesbeschluss vom 17. September 2018 (BBl 2018, 6287).
-[^9]: LS 131.1.
+[^9]: Eingefügt durch Änderung vom 31. Januar 2022 (OS 78, 123; ABl 2020-12-24). In Kraft seit 1. April 2023.
+[^10]: LS 131.1.
