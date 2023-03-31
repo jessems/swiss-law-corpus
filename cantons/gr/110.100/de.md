@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "110.100"
 title: "Verfassung des Kantons Graubünden"
 lang: "de"
-version: "2021-10-01"
-source: "https://www.lexfind.ch/tolv/208999/de"
+version: "2023-04-01"
+source: "https://www.lexfind.ch/tolv/229845/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9576"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 110.100
 
 Verfassung des Kantons Graubünden
-Vom 14. September 2003 (Stand 1. Oktober 2021)
+Vom 14. September 2003 (Stand 1. April 2023)
 
 Wir, das Volk des Kantons Graubünden,
 im Bewusstsein unserer Verantwortung vor Gott sowie gegenüber den Mitmenschen
@@ -248,13 +248,12 @@ Der Grosse Rat kann Volksabstimmungen über Grundsatzfragen beschliessen.
 5
 
 110.100
-2
-
 Er kann zu einer Vorlage, die dem obligatorischen oder dem fakultativen Referendum untersteht, eine Variante vorschlagen.
 3
 Findet die Volksabstimmung statt, so ist neben der Hauptvorlage auch die Variante
 den Stimmberechtigten zu unterbreiten. Findet keine Volksabstimmung statt, so fällt
 die Variante dahin.
+2
 
 3.4. POLITISCHE PARTEIEN
 Art. 20
@@ -448,7 +447,6 @@ Zusammensetzung
 Die Regierung besteht aus fünf Mitgliedern.
 2
 Sie fasst und vertritt ihre Beschlüsse als Kollegialbehörde.
-
 9
 
 110.100
@@ -585,8 +583,9 @@ Die Präsidentinnen und Präsidenten nehmen an den Sitzungen des Grossen Rates
 zum Budget, zur Rechnung und zu den Jahresberichten der Gerichte teil. Sie haben
 beratende Stimme und können Anträge stellen.
 3
-Soweit nicht die Form des Gesetzes vorgeschrieben ist, können das Kantons- und
-das Verwaltungsgericht auf dem Gebiet der Justizverwaltung und -aufsicht Verordnungen erlassen, wenn sie durch Gesetz ausdrücklich dazu ermächtigt werden.
+Soweit nicht die Form des Gesetzes vorgeschrieben ist, können die Gerichte auf
+dem Gebiet der Justizverwaltung Verordnungen erlassen, wenn sie durch Gesetz
+ausdrücklich dazu ermächtigt werden. *
 Art. 52
 Justizaufsicht
 1
@@ -689,7 +688,6 @@ Art. 63
 Zusammenschluss
 1
 Der Zusammenschluss von Gemeinden wird durch Gesetz geregelt.
-
 14
 
 110.100
@@ -780,7 +778,6 @@ Art. 72 *
 
 5.2.3. Organisation und Aufsicht
 Art. 73 *
-
 16
 
 …
@@ -1245,6 +1242,7 @@ Beschluss
 13.01.2015
 14.06.2015
 13.06.2021
+27.11.2022
 
 26
 
@@ -1301,6 +1299,7 @@ Inkrafttreten
 01.01.2016
 01.11.2016
 01.10.2021
+01.04.2023
 
 Element
 Erlass
@@ -1355,6 +1354,7 @@ Art. 108 Abs. 3
 Art. 108 Abs. 4
 Art. 83a
 Art. 27 Abs. 2
+Art. 51a Abs. 3
 
 Änderung
 Erstfassung
@@ -1409,6 +1409,7 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+geändert
 
 AGS Fundstelle
 2015-001
@@ -1451,6 +1452,7 @@ AGS Fundstelle
 2015-001
 2016-023
 2021-031
+2023-007
 
 110.100
 
@@ -1472,6 +1474,7 @@ Art. 27 Abs. 3
 Art. 35 Abs. 1
 Art. 50 Abs. 3
 Art. 51a
+Art. 51a Abs. 3
 Art. 54 Abs. 1, 2.
 Art. 54 Abs. 1, 3.
 Art. 55 Abs. 2
@@ -1526,6 +1529,7 @@ Beschluss
 26.09.2004
 24.09.2006
 26.11.2006
+27.11.2022
 23.09.2012
 17.05.2009
 26.11.2006
@@ -1580,6 +1584,7 @@ Inkrafttreten
 01.01.2005
 01.01.2007
 01.01.2007
+01.04.2023
 01.01.2017
 01.01.2011
 01.01.2007
@@ -1635,6 +1640,7 @@ geändert
 eingefügt
 eingefügt
 geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -1680,6 +1686,7 @@ AGS Fundstelle
 2015-001
 2021-031
 2015-001
+2023-007
 2015-001
 2015-001
 2015-001

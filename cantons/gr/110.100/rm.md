@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "110.100"
 title: "Verfassung des Kantons Graubünden"
 lang: "rm"
-version: "2021-10-01"
-source: "https://www.lexfind.ch/tolv/208999/rm"
+version: "2023-04-01"
+source: "https://www.lexfind.ch/tolv/229845/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9576"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 110.100
 
 Constituziun dal chantun Grischun
-dals 14-09-2003 (versiun dals 01-10-2021)
+dals 14-09-2003 (versiun dals 01-04-2023)
 
 Nus, il pievel dal chantun Grischun,
 conscients da nossa responsabladad avant Dieu sco er envers ils conumans e la
@@ -55,8 +55,6 @@ M dals 15 da schaner 2002, 479; PCG 2002/2003, 216 e 346 (emprima lectura) e 464
 1
 
 110.100
-2
-
 Il chantun e las vischnancas sustegnan e prendan las mesiras necessarias per
 mantegnair e per promover la lingua rumantscha e taliana. Els promovan la
 communicaziun ed il barat tranter las cuminanzas linguisticas.
@@ -65,6 +63,8 @@ Las vischnancas determineschan lur linguas uffizialas e lur linguas da scola, e 
 en il rom da lur cumpetenza ed en cooperaziun cun il chantun. En quest connex
 respectan ellas la cumposiziun linguistica usitada e resguardan las minoritads
 linguisticas tradiziunalas. *
+2
+
 Art. 4
 Separaziun e limitaziun da las pussanzas
 1
@@ -268,14 +268,13 @@ Il cussegl grond po concluder votaziuns dal pievel davart dumondas da princip.
 5
 
 110.100
-2
-
 El po proponer ina varianta per in project suttamess al referendum obligatoric u
 facultativ.
 3
 Sch'i dat ina votaziun dal pievel, è da suttametter ultra dal project principal er la
 varianta a las persunas cun dretg da votar. Sch'i na dat betg ina votaziun dal pievel,
 scroda la varianta.
+2
 
 3.4. PARTIDAS POLITICAS
 Art. 20
@@ -319,14 +318,14 @@ u ad in'autra autoritad giudiziala en il chantun.
 6
 
 110.100
-4
-
 Las commembras ed ils commembers da la regenza sco er las commembras ed ils
 commembers en uffizi cumplain d'ina autoritad giudiziala na pon betg appartegnair a
 l'assamblea federala u al tribunal federal.
 5
 La lescha regla ulteriurs cas d'incumpatibilitad d'uffizis e d'incumbensas,
 l'exclusiun da parentas e da parents sco er las excepziuns.
+4
+
 Art. 23
 Perioda d'uffizi
 1
@@ -370,8 +369,6 @@ quorums minimals ed ina cundiziun da maiorz. *
 7
 
 110.100
-3
-
 Il chantun è dividì en maximalmain 39 circuls electorals. La lescha regla, a tge
 circul electoral che las vischnancas appartegnan, sco er las consequenzas da fusiuns
 da vischnancas per il dumber dals circuls electorals. *
@@ -380,6 +377,8 @@ Ils mandats vegnan repartids sin ils circuls electorals correspundentamain a lur
 populaziun svizra.
 5
 La lescha regla la suppleanza.
+3
+
 Art. 28
 Posiziun da las commembras e dals commembers dal cussegl grond
 1
@@ -543,12 +542,11 @@ cussegl grond.
 10
 
 110.100
-2
-
 Ella fa regularmain in program da la regenza.
 Ella exequescha las leschas e las ordinaziuns sco er ils conclus dal cussegl grond.
 4
 Ella represchenta il chantun vers l'intern e vers l'extern.
+2
 3
 
 Art. 43
@@ -665,10 +663,9 @@ Las presidentas ed ils presidents prendan part da las sesidas dal cussegl grond
 davart il preventiv, davart il quint e davart ils rapports annuals da las dretgiras. Ellas
 ed els han vusch consultativa e pon far propostas.
 3
-Uschenavant che la furma da la lescha n'è betg prescritta, pon la dretgira
-chantunala e la dretgira administrativa relaschar ordinaziuns en il sectur da
-l'administraziun giudiziala e da la surveglianza da la giustia, sch'ellas vegnan
-autorisadas explicitamain tras la lescha da far quai.
+Uschenavant che la furma da la lescha n'è betg prescritta, pon las dretgiras
+relaschar ordinaziuns en il sectur da l'administraziun giudiziala, sch'ellas vegnan
+autorisadas explicitamain tras la lescha da far quai. *
 Art. 52
 Surveglianza da la giustia
 1
@@ -815,10 +812,10 @@ ulteriuras autoritads a norma da la legislaziun.
 15
 
 110.100
-2
-
 Las vischnancas pon remplazzar u cumplettar la radunanza communala cun in
 parlament communal.
+2
+
 Art. 67
 Surveglianza
 1
@@ -973,13 +970,13 @@ spargnus e raziunal da quella sco er l'utilisaziun da las energias regenerablas.
 18
 
 110.100
-3
-
 Els procuran per in urden da traffic confurm al basegn, ecologic ed economic e
 promovan il traffic public.
 4
 Il chantun promova la collavuraziun intercommunala e regiunala e garantescha la
 gulivaziun da finanzas.
+3
+
 Art. 83
 Auas
 1
@@ -1140,7 +1137,6 @@ vegnan schanegiadas, che la voluntad da prestar resta, che l'atgna prevenziun ve
 promovida e che la capacitad da concurrer vegn mantegnida.
 3
 L'imposiziun dubla da taglia intercommunala è scumandada.
-
 21
 
 110.100
@@ -1316,11 +1312,11 @@ constituziun èn suttamess a la votaziun dal pievel tenor il dretg vertent.
 24
 
 110.100
-3
-
 Iniziativas dal pievel per ina revisiun parziala da la constituziun vertenta che
 vegnan inoltradas fin a l'acceptaziun da la nova constituziun, transfurma il cussegl
 grond en projects per ina revisiun parziala da la nova constituziun.
+3
+
 Art. 107
 Corporaziuns regiunalas
 1
@@ -1410,6 +1406,7 @@ Conclus
 13-01-2015
 14-06-2015
 13-06-2021
+27-11-2022
 
 26
 
@@ -1466,6 +1463,7 @@ Entrada en vigur
 01-01-2016
 01-11-2016
 01-10-2021
+01-04-2023
 
 Element
 relasch
@@ -1520,6 +1518,7 @@ Art. 108 al. 3
 Art. 108 al. 4
 Art. 83a
 Art. 27 al. 2
+Art. 51a al. 3
 
 Modificaziun
 emprima versiun
@@ -1574,6 +1573,7 @@ integraziun
 integraziun
 integraziun
 midada
+midada
 
 Publicaziun en la CUL
 2015-001
@@ -1616,6 +1616,7 @@ Publicaziun en la CUL
 2015-001
 2016-023
 2021-031
+2023-007
 
 110.100
 
@@ -1637,6 +1638,7 @@ Art. 27 al. 3
 Art. 35 al. 1
 Art. 50 al. 3
 Art. 51a
+Art. 51a al. 3
 Art. 54 al. 1, 2.
 Art. 54 al. 1, 3.
 Art. 55 al. 2
@@ -1691,6 +1693,7 @@ Conclus
 26-09-2004
 24-09-2006
 26-11-2006
+27-11-2022
 23-09-2012
 17-05-2009
 26-11-2006
@@ -1745,6 +1748,7 @@ Entrada en vigur
 01-01-2005
 01-01-2007
 01-01-2007
+01-04-2023
 01-01-2017
 01-01-2011
 01-01-2007
@@ -1800,6 +1804,7 @@ midada
 integraziun
 integraziun
 midada
+midada
 aboliziun
 midada
 midada
@@ -1845,6 +1850,7 @@ Publicaziun en la CUL
 2015-001
 2021-031
 2015-001
+2023-007
 2015-001
 2015-001
 2015-001
