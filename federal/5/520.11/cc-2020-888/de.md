@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/888"
 title: "Verordnung vom 11. November 2020 über den Zivilschutz (Zivilschutzverordnung, ZSV)"
 short: "ZSV"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/888/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2020-888-20220101-de-xml-2.xml"
+version: "2023-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/888/20230401/de/xml/fedlex-data-admin-ch-eli-cc-2020-888-20230401-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über den Zivilschutz
 
 (Zivilschutzverordnung, ZSV)
 
-vom 11. November 2020 (Stand am 1. Januar 2022)
+vom 11. November 2020 (Stand am 1. April 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -183,7 +183,7 @@ Die an der medizinischen Untersuchung oder Beurteilung beteiligten und anwesende
 
 ###### Art. 16 Datenbearbeitung
 
-<sup>1</sup> Daten nach Artikel 26 Absatz 2 und 3 des Bundesgesetzes vom 3. Oktober 2008[^4] über die militärischen Informationssysteme (MIG), die aufgrund der medizinischen Beurteilung der Schutzdiensttauglichkeit erfasst werden, werden im Medizinischen Informationssystem der Armee bearbeitet.
+<sup>1</sup> Daten nach Artikel 26 Absätze 2 und 3 des Bundesgesetzes vom 3. Oktober 2008[^4] über militärische und andere Informationssysteme im VBS (MIG), die aufgrund der medizinischen Beurteilung der Schutzdiensttauglichkeit erfasst werden, werden im Medizinischen Informationssystem der Armee bearbeitet.[^5]
 
 <sup>2</sup> Die sanitätsdienstlichen Daten im Zusammenhang mit der Schutzdienstfähigkeit werden von den Vertrauensärzten und Vertrauensärztinnen aufbewahrt.
 
@@ -410,7 +410,7 @@ Die Kontrollführung durch den Zivilschutz im Personalinformationssystem der Arm
 - d. Erstellung von Dienstvoranzeigen und Aufgeboten;
 - e. Korrespondenzverwaltung;
 - f. Erfassung der geleisteten Schutzdiensttage;
-- g. Verwaltung von freiwilligen Schutzdienstleistenden sowie der übrigen Personen nach Artikel 4 Absatz 4 der Verordnung vom 16. Dezember 2009[^5] über die militärischen Informationssysteme (MIV);
+- g.[^6] Verwaltung von freiwilligen Schutzdienstleistenden sowie der übrigen Personen nach Artikel 4 Absatz 4 der Verordnung vom 16. Dezember 2009[^7] über militärische und andere Informationssysteme im VBS (MIV);
 - h. Ablage der im Zusammenhang mit Schutzdienstpflichtigen, Schutzdiensttauglichen, Schutzdienstleistenden oder einer Schutzdienstleistung erstellten oder erhaltenen Dokumente.
 
 <sup>2</sup> Die Kontrollführung ist Sache der zuständigen Stellen der Kantone.
@@ -469,7 +469,7 @@ Wer aus gesundheitlichen Gründen nicht einrücken kann, hat die aufbietende Ste
 
 <sup>3</sup>
 
-Als Personal der für den Zivilschutz zuständigen Stellen nach Artikel 1*a* Absatz 3 des Erwerbsersatzgesetzes vom 25. September 1952[^6] gelten folgende Personen, die in einem Voll- oder Teilzeitarbeitsverhältnis mit einer staatlichen Stelle stehen:
+Als Personal der für den Zivilschutz zuständigen Stellen nach Artikel 1*a* Absatz 3 des Erwerbsersatzgesetzes vom 25. September 1952[^8] gelten folgende Personen, die in einem Voll- oder Teilzeitarbeitsverhältnis mit einer staatlichen Stelle stehen:
 
 - a. Zivilschutzkommandanten und Zivilschutzkommandantinnen sowie ihre Stellvertreter und Stellvertreterinnen;
 - b. Zivilschutzinstruktoren und Zivilschutzinstruktorinnen.
@@ -525,7 +525,7 @@ Der Kanton, in dem der Einsatz erfolgen soll, hat den Nachweis zu erbringen, das
 
 ###### Art. 52 Überweisung eines Gewinnanteils an den Ausgleichsfonds der Erwerbsersatzordnung
 
-<sup>1</sup> Erwirtschaftet der Gesuchsteller oder die Gesuchstellerin mit dem Anlass einen namhaften Gewinn, so ist er oder sie verpflichtet, dem Ausgleichsfonds der Erwerbsersatzordnung einen angemessenen Teil zu überweisen. Dem BABS ist auf Verlangen die Schlussabrechnung des Anlasses vorzulegen.[^7]
+<sup>1</sup> Erwirtschaftet der Gesuchsteller oder die Gesuchstellerin mit dem Anlass einen namhaften Gewinn, so ist er oder sie verpflichtet, dem Ausgleichsfonds der Erwerbsersatzordnung einen angemessenen Teil zu überweisen. Dem BABS ist auf Verlangen die Schlussabrechnung des Anlasses vorzulegen.[^9]
 
 <sup>2</sup> Der zu überweisende Betrag entspricht höchstens der Summe des nach der Erwerbsersatzordnung an die eingesetzten Schutzdienstpflichtigen ausbezahlten Erwerbsersatzes.
 
@@ -869,7 +869,7 @@ Das BABS genehmigt das Projekt, sofern die folgenden Voraussetzungen erfüllt si
 
 <sup>3</sup> Bei sehr seltenen Ereignissen mit einer Wiederkehrperiode von bis zu 1000 Jahren sind allfällige Schäden durch bauliche und organisatorische Massnahmen auf ein Minimum zu begrenzen.
 
-<sup>4</sup> Kulturgüterschutzräume müssen im Hinblick auf mögliche Einwirkungen, insbesondere auch durch Naturgefahren, dem aktuellen Stand der Technik entsprechen und mindestens in der Bauwerksklasse II nach der SIA-Norm 261[^8] errichtet werden.
+<sup>4</sup> Kulturgüterschutzräume müssen im Hinblick auf mögliche Einwirkungen, insbesondere auch durch Naturgefahren, dem aktuellen Stand der Technik entsprechen und mindestens in der Bauwerksklasse II nach der SIA-Norm 261[^10] errichtet werden.
 
 <sup>5</sup> Die Schutzhülle muss auf eine Nutzungsdauer von mindestens 100 Jahren ausgerichtet sein.
 
@@ -1252,7 +1252,7 @@ Anhang 2
 | Logistikoffizier/in | Log Of | Fw, Four, Uof (Grfhr) | KK Fhr Z KKT Zfhr Log Praktischer Dienst | BABS Kanton Kanton | 5 5 5–9 | Zugführer/in |
 | Chef/in Logistik | C Log | Log Of | KK C Log KK Fhr Bat | BABS BABS | 5–7 5–7 | Führungsgehilfe/-gehilfin Stufe Bataillon |
 
-**7. Legende**
+**7.****Legende**
 
 | 1 Kantonale Führungsorgane 2 Kommunale Führungsorgane ABC atomar, biologisch und chemisch Bat Bataillon Betreu Betreuung C Chef/in Fhr Führung FO Führungsorgan Four Fourier/in FU Führungsunterstützung Fw Feldweibel | Grfhr Gruppenführer/in Infra Infrastruktur Kdt Kommandant/in KGS Kulturgüterschutz KK Kaderkurs (Kaderausbildung) KKT Kaderkurs Technik (Kaderausbildung) Kp Kompanie Kü Küche Log Logistik Mat Material Of Offizier/in | Pi Pionier/in San Sanität Spez Spezialist/in Stv Stellvertreter/in TH Technische Hilfe Trsp Transport Uof Unteroffizier/in Z Zug Zfhr Zugführer/in |
 |---|---|---|
@@ -1363,27 +1363,29 @@ I
 
 Die folgenden Erlasse werden aufgehoben:
 
-- 1. Verordnung vom 5. Dezember 2003[^9] über den Zivilschutz;
-- 2. Verordnung des VBS vom 9. Dezember 2003[^10] über die Funktionen, die Grade und den Sold im Zivilschutz;
-- 3. Verordnung vom 6. Juni 2008[^11] über Einsätze des Zivilschutzes zugunsten der Gemeinschaft;
-- 4. Verordnung vom 5. Dezember 2003[^12] über die medizinische Beurteilung der Schutzdiensttauglichkeit und der Schutzdienstfähigkeit.
+- 1. Verordnung vom 5. Dezember 2003[^11] über den Zivilschutz;
+- 2. Verordnung des VBS vom 9. Dezember 2003[^12] über die Funktionen, die Grade und den Sold im Zivilschutz;
+- 3. Verordnung vom 6. Juni 2008[^13] über Einsätze des Zivilschutzes zugunsten der Gemeinschaft;
+- 4. Verordnung vom 5. Dezember 2003[^14] über die medizinische Beurteilung der Schutzdiensttauglichkeit und der Schutzdienstfähigkeit.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^13]
+…[^15]
 
 [^1]: SR 520.1
 [^2]: SR 511.12
 [^3]: SR 833.1
 [^4]: SR 510.91
-[^5]: SR 510.911
-[^6]: SR 834.1
-[^7]: Die Berichtigung vom 22. Jan. 2021 betrifft nur den französischen Text (AS 2021 27).
-[^8]: Die SIA-Norm 261 kann im Internet beim Schweizerischen Ingenieur- und Architektenverein kostenpflichtig abgerufen werden (www.sia.ch> sia.shop > Normenwerk > Architekt > 261).
-[^9]: [AS 2003 5147; 2006 4705 Ziff. II 41; 2008 2887 Art. 15; 2009 6667 Anhang 36 Ziff. 7; 2011 5903; 2012 6493 Anhang 2 Ziff. 3; 2015 195; 2018 641 Ziff. III]
-[^10]: [AS 2003 5161; 2012 449; 2015 3933]
-[^11]: [AS 2008 2887; 2015 195 Anhang Ziff. 2]
-[^12]: [AS 2003 5179; 2005 2885 Anhang Ziff. 6; 2012 6493 Anhang 2 Ziff. 4]
-[^13]: Die Änderungen können unter AS 2020 5031 konsultiert werden.
+[^5]: Fassung gemäss Anhang Ziff. 8 der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
+[^6]: Fassung gemäss Anhang Ziff. 8 der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
+[^7]: SR 510.911
+[^8]: SR 834.1
+[^9]: Die Berichtigung vom 22. Jan. 2021 betrifft nur den französischen Text (AS 2021 27).
+[^10]: Die SIA-Norm 261 kann im Internet beim Schweizerischen Ingenieur- und Architektenverein kostenpflichtig abgerufen werden (www.sia.ch> sia.shop > Normenwerk > Architekt > 261).
+[^11]: [AS 2003 5147; 2006 4705 Ziff. II 41; 2008 2887 Art. 15; 2009 6667 Anhang 36 Ziff. 7; 2011 5903; 2012 6493 Anhang 2 Ziff. 3; 2015 195; 2018 641 Ziff. III]
+[^12]: [AS 2003 5161; 2012 449; 2015 3933]
+[^13]: [AS 2008 2887; 2015 195 Anhang Ziff. 2]
+[^14]: [AS 2003 5179; 2005 2885 Anhang Ziff. 6; 2012 6493 Anhang 2 Ziff. 4]
+[^15]: Die Änderungen können unter AS 2020 5031 konsultiert werden.
