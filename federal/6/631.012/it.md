@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2023-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20230201/it/xml/fedlex-data-admin-ch-eli-cc-2007-252-20230201-it-xml-3.xml"
+version: "2023-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20230401/it/xml/fedlex-data-admin-ch-eli-cc-2007-252-20230401-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFF<br>sulle agevolazioni doganali per le merci in base allo scopo
 
 (Ordinanza sulle agevolazioni doganali, OADo)
 
-del 4 aprile 2007 (Stato 1° febbraio 2023)
+del 4 aprile 2007 (Stato 1° aprile 2023)
 
 Il Dipartimento federale delle finanze (DFF),
 
@@ -379,10 +379,10 @@ Allegato 1
 | 1008. 10 29 | Grano saraceno | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | esente |
 | 1008. 29 29 | Miglio | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | esente |
 | 1008. 30 20 | Scagliola | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | esente |
-| 1008. 40 29 | Fonio (*Digitaria spp.*) | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 1.— |
-| 1008. 50 29 | Quinoa (*Chenopodium quinoa*) | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 1.— |
-| 1008. 60 39 | Triticale | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 1.50 |
-| 1008. 90 27 | Altri cereali | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 1.— |
+| 1008. 40 29 | Fonio (*Digitaria spp.*) | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 2.00 |
+| 1008. 50 29 | Quinoa (*Chenopodium quinoa*) | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 2.00 |
+| 1008. 60 39 | Triticale | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 2.50 |
+| 1008. 90 27 | Altri cereali | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 2.00 |
 | 1102. 20 10 | Farina di granturco | per l’alimentazione umana, senza residui per il foraggiamento | 20.— |
 | 1102. 90 51 | Farina di riso | per l’alimentazione umana, senza residui per il foraggiamento | 20.— |
 | 1102. 90 61 | Farine di altri cereali | per l’alimentazione umana, senza residui per il foraggiamento | 20.— |
@@ -410,7 +410,7 @@ Allegato 1
 | 1104. 29 18 | Altri cereali lavorati di frumento (grano), di segala, di frumento segalato o di triticale, mondati o perlati | per usi tecnici | 40.— |
 | 1104. 29 22 | Altri cereali lavorati, di miglio | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | ––.50 |
 | 1104. 29 22 | Altri cereali lavorati di miglio | per l’alimentazione umana, senza residui per il foraggiamento | 10.— |
-| 1104. 29 32 | Altri cereali lavorati, di orzo | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 5.40 |
+| 1104. 29 32 | Altri cereali lavorati, di orzo | per la fabbricazione di derrate alimentari, con residui per il foraggiamento | 6.60 |
 | 1104. 29 32 | Altri cereali lavorati di orzo | per l’alimentazione umana, senza residui per il foraggiamento | 10.— |
 | 1104. 29 99 | Altri cereali lavorati di altri cereali | per l’alimentazione umana, senza residui per il foraggiamento | 10.— |
 | 1104. 30 89 | Germi di frumento | per la sgrassatura parziale, per l’alimentazione umana | 28.80 |
@@ -491,8 +491,8 @@ Allegato 1
 | 1602. 50 98 | Carne di manzo, cotta e congelata, in cubi di una lunghezza laterale di circa 2 cm o macinata | per la fabbricazione di prodotti della voce di tariffa 2103.9000 | ––.10 |
 | 1701. 12 0013 0014 0099 99 | Zucchero cristallizzato, allo stato solido, non lavorato, senza aggiunta di aromatizzanti o di coloranti | per la fabbricazione di mannite, sorbite, dei loro esteri e di acido gluconico | esente |
 | 1701. 12 0013 0014 00 | Zuccheri greggi, allo stato solido, non lavorati, senza aggiunta di aromatizzanti o di coloranti | per la raffinazione | esente |
-| 1702. 30 2930 38 | Glucosio, allo stato solido, chimicamente puro o no | per usi tecnici | —.80 |
-| 1702. 30 48 | Sciroppo di glucosio | utilizzato come sostanza nutritiva per i batteri nell’ambito della fabbricazione di prodotti farmaceutici | —.10 |
+| 1702. 30 2930 38 | Glucosio, allo stato solido, chimicamente puro o no | per usi tecnici | 1.10 |
+| 1702. 30 48 | Sciroppo di glucosio | utilizzato come sostanza nutritiva per i batteri nell’ambito della fabbricazione di prodotti farmaceutici | —.20 |
 | 1904. 90 90 | Grani di cereali, frantumati e preparati Osservazione: Aliquota di dazio per le merci provenienti dall’Unione europea (UE) e dall’Associazione europea di libero scambio (AELS) (O del 18 giu. 2008[^16] sul libero scambio 1) e di altri partner di libero scambio (O del 27 giu. 1995[^17] sul libero scambio 2): fr. 4.80. | per la fabbricazione di corn flakes e prodotti simili | 6.–– |
 | 2001. 10 10 | Cetriolini, in recipienti eccedenti 10 kg | per l’ulteriore lavorazione industriale | 3.–– |
 | 2001. 90 91 | Cetriolini, in recipienti eccedenti 50 kg | per l’ulteriore lavorazione industriale | 3.— |

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2023-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20230201/fr/xml/fedlex-data-admin-ch-eli-cc-2007-252-20230201-fr-xml-3.xml"
+version: "2023-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20230401/fr/xml/fedlex-data-admin-ch-eli-cc-2007-252-20230401-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFF<br>sur les marchandises bénéficiant d’allégements douanie
 
 (Ordonnance sur les allégements douaniers, OADou)
 
-du 4 avril 2007 (État le 1<sup>er</sup> février 2023)
+du 4 avril 2007 (État le 1<sup>er</sup> avril 2023)
 
 Le Département fédéral des finances (DFF),
 
@@ -379,10 +379,10 @@ Annexe 1
 | 1008. 10 29 | Sarrasin | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | exempt |
 | 1008. 29 29 | Millet | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | exempt |
 | 1008. 30 20 | Alpiste | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | exempt |
-| 1008. 40 29 | Fonio (*Digitaria spp.*) | pour la fabrication de<br>denrées alimentaires avec résidus pour <br>l’affouragement | 1.– |
-| 1008. 50 29 | Quinoa (*Chenopodium quinoa*) | pour la fabrication de<br>denrées alimentaires avec résidus pour <br>l’affouragement | 1.– |
-| 1008. 60 39 | Triticale | pour la fabrication de<br>denrées alimentaires avec résidus pour <br>l’affouragement | 1.50 |
-| 1008. 90 27 | Autres céréales | pour la fabrication de<br>denrées alimentaires avec résidus pour <br>l’affouragement | 1.– |
+| 1008. 40 29 | Fonio (*Digitaria spp.*) | pour la fabrication de<br>denrées alimentaires avec résidus pour <br>l’affouragement | 2.00 |
+| 1008. 50 29 | Quinoa (*Chenopodium quinoa*) | pour la fabrication de<br>denrées alimentaires avec résidus pour <br>l’affouragement | 2.00 |
+| 1008. 60 39 | Triticale | pour la fabrication de<br>denrées alimentaires avec résidus pour <br>l’affouragement | 2.50 |
+| 1008. 90 27 | Autres céréales | pour la fabrication de<br>denrées alimentaires avec résidus pour <br>l’affouragement | 2.00 |
 | 1102. 20 10 | Farine de maïs | pour l’alimentation humaine sans résidus pour l’affouragement | 20.— |
 | 1102. 90 51 | Farine de riz | pour l’alimentation humaine sans résidus pour l’affouragement | 20.— |
 | 1102. 90 61 | Farines d’autres céréales | pour l’alimentation humaine sans résidus pour l’affouragement | 20.— |
@@ -410,7 +410,7 @@ Annexe 1
 | 1104. 29 18 | Autres grains travaillés de froment (blé), de seigle, de méteil ou de triticale, mondés ou perlés | pour usages techniques | 40.— |
 | 1104. 29 22 | Autres grains travaillés de millet | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | ––.50 |
 | 1104. 29 22 | Autres grains travaillés de millet | pour l’alimentation humaine sans résidus pour l’affouragement | 10.— |
-| 1104. 29 32 | Autres grains travaillés d’orge | pour la fabrication de<br>denrées alimentaires avec résidus pour <br>l’affouragement | 5.40 |
+| 1104. 29 32 | Autres grains travaillés d’orge | pour la fabrication de<br>denrées alimentaires avec résidus pour <br>l’affouragement | 6.60 |
 | 1104. 29 32 | Autres grains travaillés d’orge | pour l’alimentation humaine sans résidus pour l’affouragement | 10.— |
 | 1104. 29 99 | Autres grains travaillés d’autres céréales | pour l’alimentation humaine sans résidus pour l’affouragement | 10.— |
 | 1104. 30 89 | Germes de froment (blé) | pour dégraissage partiel pour l’alimentation humaine | 28.80 |
@@ -490,8 +490,8 @@ Annexe 1
 | 1602. 50 98 | Viande de bœuf, cuite et congelée, <br>en cubes d’une longueur d’arête <br>d’environ 2 cm ou hachée | pour la fabrication de produits du numéro du tarif 2103.9000 | ––.10 |
 | 1701. 12 0013 0014 0099 99 | Sucre cristallisé, à l’état solide, non travaillé, sans addition d’aromatisants ou de colorants | pour la fabrication de mannite, de sorbite, de leurs esters et d’acide gluconique | exempt |
 | 1701. 12 0013 0014 00 | Sucre brut, à l’état solide, non travaillé, sans addition d’aromatisants ou de colorants | pour le raffinage | exempt |
-| 1702. 30 2930 38 | Glucose, à l’état solide, chimiquement pur ou non | pour usages techniques | ––.80 |
-| 1702. 30 48 | Sirop de glucose | utilisé comme substance nutritive pour les bactéries lors de la fabrication de produits pharmaceutiques | ––.10 |
+| 1702. 30 29<br>30 38 | Glucose, à l’état solide, <br>chimiquement pur ou non | pour usages techniques | 1.10 |
+| 1702. 30 48 | Sirop de glucose | utilisé comme substance nutritive pour les bactéries lors de la fabrication de produits pharmaceutiques | —.20 |
 | 1904. 90 90 | Grains de céréales, concassés et préparés Remarque: Taux du droit de douane applicable aux marchandises provenant de l’Union européenne (UE) et de l’Association européenne de libre-échange (AELE) (ordonnance du 18 juin 2008 sur le libre-échange 1[^16]) et d’autres États partenaires de libre-échange (ordonnance du 27 juin 1995 sur le libre-échange 2[^17]): Fr. 4.80. | pour la fabrication de corn flakes et produits similaires | 6.–– |
 | 2001. 10 10 | Cornichons, en récipients excédant 10 kg | pour la mise en œuvre industrielle | 3.–– |
 | 2001. 90 91 | Oignons perlés, en récipients excédant 50 kg | pour la mise en œuvre industrielle | 3.— |
