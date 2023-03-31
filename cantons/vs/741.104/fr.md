@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "741.104"
 title: "Reglement über den Tarif der Gebühren und Kosten im Bereich der Zulassung von Personen und Fahrzeugen zum Strassenverkehr"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/227627/fr"
+version: "2023-04-01"
+source: "https://www.lexfind.ch/tolv/229747/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19261"
 format: "pdf"
 ---
@@ -14,8 +14,9 @@ format: "pdf"
 Règlement
 fixant le tarif des émoluments et des frais en
 matière d'admission des personnes et des
-véhicules à la circulation routière
-du 15.12.2021 (état 01.01.2023)
+véhicules à la circulation routière *
+(RTarOAC)
+du 15.12.2021 (état 01.04.2023)
 
 Le Conseil d'Etat du canton du Valais
 vu la loi fédérale sur la circulation routière du 19 décembre 1958 (LCR) et
@@ -40,32 +41,31 @@ matière d’admission des personnes et des véhicules à la circulation routiè
 
 Les droits de timbre sont perçus en sus.
 
+* Tableaux des modifications à la fin du document
+
+1
+
+741.104
 1 Admission des personnes à la circulation
 Art. 2
 1
 
-Permis d'élève conducteur
-
 Permis d'élève conducteur:
 
 a)
-
-délivrance d'un permis d'élève conducteur
-
-* Tableaux des modifications à la fin du document
-
-Fr. 40
-1
-
-741.104
 b)
 
+délivrance d'un permis d'élève conducteur
 établissement d'un duplicata ou d'un nouveau
 permis d'élève conducteur suite à perte, vol ou
 toute autre circonstance nécessitant son remplacement
 
 Art. 3
 1
+
+Permis d'élève conducteur
+
+Fr. 30
 
 Examens de conduite
 
@@ -100,16 +100,10 @@ C1E, D1E et catégorie spéciale F
 catégorie C, CE, sous-catégories C1, D1
 4.
 catégorie D
-5.
-examen complémentaire pratique exigé
-pour la délivrance de l'autorisation d'effectuer des transports à titre professionnel aux
-titulaires d'un permis de conduire des catégories B ou C, des sous-catégories B1 ou
-C1 ou de la catégorie spéciale F
-h) * examen théorique OACP
 
 2
 
-Fr. 30
+Fr. 40
 
 Fr. 10
 Fr. 10
@@ -123,12 +117,17 @@ Fr. 90
 Fr. 135
 Fr. 180
 
-Fr. 90
-Fr. 60
-
 741.104
-i)
+5.
 
+examen complémentaire pratique exigé
+pour la délivrance de l'autorisation d'effectuer des transports à titre professionnel aux
+titulaires d'un permis de conduire des catégories B ou C, des sous-catégories B1 ou
+C1 ou de la catégorie spéciale F
+Fr. 90
+h) * examen théorique OACP
+Fr. 60
+i)
 examens particuliers: pour les examens particuliers suivants ordonnés
 par l'autorité, il sera perçu un émolument fixé entre Fr. 30 et Fr. 180
 selon l'importance de la prestation, si l'émolument pour cette dernière
@@ -247,21 +246,22 @@ d)
 
 e)
 
+f)
+
 voitures automobiles lourdes dont le poids
 total est supérieur à 3,50 t mais inférieur ou
 égal à 18 t comprenant les véhicules pour
 le transport de choses, les chariots et les
-machines de travail, les véhicules agricoles;
-autocars dont le poids total est inférieur ou
-égal à 19,50 t; remorques de transport et
-de travail dont le poids total est supérieur à
-3,50 t
+machines de travail; autocars dont le poids
+total est inférieur ou égal à 19,50 t; remorques de transport et de travail dont le
+poids total est supérieur à 3,50 t
 Fr. 200
 4. * voitures automobiles lourdes dont le poids
 total est supérieur à 18 t comprenant les
 véhicules pour le transport de choses, les
-chariots et les machines de travail, les véhicules agricoles; autocars dont le poids total
-est supérieur à 19,50 t
+chariots et les machines de travail; autocars
+dont le poids total est supérieur à 19,50 t;
+les véhicules agricoles
 Fr. 240
 5.
 motocycles, tricycles et quadricycles à moteur
@@ -293,35 +293,27 @@ dont le poids total est supérieur à 3,50 t
 Fr. 50 à Fr.120
 contrôles des véhicules spéciaux et travaux particuliers (étude du dossier, cumul de transformations ou de modifications, mesures des émissions sonores ou polluantes, étalonnage de compteur, tests en charge,
 etc.): selon le temps consacré;
-
+contrôle non décommandé 4 jours ouvrables avant le jour fixé: émolument identique à celui prévu pour le contrôle;
 5
 
 741.104
-f)
 g)
 h)
 i)
 
-contrôle non décommandé 4 jours ouvrables avant le jour fixé: émolument identique à celui prévu pour le contrôle;
 annulation dans le délai prescrit d’un rendezvous pour un contrôle technique demandé par le
 détenteur
-Fr. 20
 préparation du dossier pour les véhicules importés et les véhicules modifiés
-Fr. 25 à Fr. 100
 modification d'un poids autorisé d'un véhicule
-Fr. 40
 
 Art. 6
 1
 
-Permis de circulation:
-
-a)
-b)
-c)
 d)
 
 e)
+
+Permis de circulation
 
 délivrance d'un permis de circulation
 délivrance d'un permis de remplacement
@@ -338,7 +330,6 @@ permis de circulation suite à perte, vol ou toute
 autre circonstance nécessitant son remplacement
 
 Art. 7
-1
 
 Fr. 50
 Fr. 50
@@ -357,7 +348,18 @@ a)
 
 6
 
-Permis de circulation
+Fr. 25 à Fr. 100
+Fr. 40
+
+Permis de circulation:
+
+a)
+b)
+c)
+
+1
+
+Fr. 20
 
 délivrance d'une autorisation d'emprunter la voie publique, sur un court
 tronçon déterminé, avec des véhicules dépourvus de permis de circulation et de plaques (par véhicule pour la durée de l’autorisation):
@@ -369,19 +371,18 @@ Fr. 60
 véhicule dont le poids total est supérieur à
 3,50 t mais inférieur ou égal à 18 t
 Fr. 120
+3.
+véhicule dont le poids total est supérieur à
+18 t
+Fr. 250
 
 741.104
-3.
-
+4.
 b)
 c)
 d)
 e)
 
-véhicule dont le poids total est supérieur à
-18 t
-Fr. 250
-4.
 enquête relative à la délivrance d'une autorisation selon lettre a
 et contrôle de sécurité du véhicule: selon le temps consacré;
 délivrance d'une autorisation pour circuler de
@@ -441,11 +442,18 @@ Fr. 1'500
 1.5 numéros à 5 chiffres présentant un intérêt
 particulier
 Fr. 250
-
+1.6 numéros à 6 chiffres présentant un intérêt
+particulier
+Fr. 100
+2.
+motocycles:
 7
 
 741.104
-1.6
+2.1.
+2.2.
+2.3.
+2.4.
 
 g)
 
@@ -453,20 +461,13 @@ h)
 i)
 j)
 
-8
-
-numéros à 6 chiffres présentant un intérêt
-particulier
-Fr. 100
-2.
-motocycles:
-2.1. numéros à 1 chiffre
+numéros à 1 chiffre
 Fr. 5'000
-2.2. numéros à 2 chiffres
+numéros à 2 chiffres
 Fr. 3'000
-2.3. numéros à 3 chiffres
+numéros à 3 chiffres
 Fr. 1'500
-2.4. numéros à 4 chiffres présentant un intérêt
+numéros à 4 chiffres présentant un intérêt
 particulier
 Fr. 250
 2.5 numéros à 5 chiffres présentant un intérêt
@@ -510,29 +511,33 @@ dépôt de garantie pour plaques de contrôle de
 motocycles et remorques délivrées avec un permis à court terme
 Fr. 50
 
-741.104
 Art. 9
 1
-
-Dispositions propres aux cyclomoteurs
 
 Dispositions propres aux cyclomoteurs:
 
 a)
 b)
+8
+
+Dispositions propres aux cyclomoteurs
+
+délivrance d'un permis de circulation
+plaque pour cyclomoteur
+
+Fr. 20
+Fr. 4
+
+741.104
 c)
 d)
 e)
 
-délivrance d'un permis de circulation
-plaque pour cyclomoteur
 vignette pour cyclomoteur avec impôt (assurance
 RC non comprise)
 contrôle obligatoire extraordinaire suite à un rapport de police
 frais de délivrance d'une plaque et/ou d’une vignette pour cyclomoteur
 
-Fr. 20
-Fr. 4
 Fr. 17
 Fr. 50
 Fr. 7
@@ -580,16 +585,23 @@ Mesures administratives:
 
 a)
 
+b)
+c)
+
 décision ordonnant un examen médical, un examen psychologique ou psychiatrique, un nouvel
 examen théorique ou pratique ou tous les deux,
 une course de contrôle
+retrait du permis de circulation collectif et des
+plaques professionnelles
+retrait de la délégation ou du sceau de contrôle à
+un garage
 
+Fr. 80 à Fr. 300
+Fr. 80 à Fr. 300
 Fr. 80 à Fr. 300
 9
 
 741.104
-b)
-c)
 d)
 e)
 f)
@@ -609,14 +621,6 @@ p)
 q)
 r)
 
-10
-
-retrait du permis de circulation collectif et des
-plaques professionnelles
-Fr. 80 à Fr. 300
-retrait de la délégation ou du sceau de contrôle à
-un garage
-Fr. 80 à Fr. 300
 refus de délivrer un permis d’élève conducteur ou
 un permis de conduire
 Fr. 80 à Fr. 300
@@ -665,19 +669,23 @@ Fr. 80 à Fr. 300
 les débours de l’autorité sont calculés conformément aux articles 2 et
 5 à 9 de la loi fixant le tarif des frais et dépens devant les autorités judiciaires ou administratives.
 
-741.104
 Art. 12
 1
-
-Sanctions
 
 Sanctions:
 
 a)
-b)
+10
+
+Sanctions
 
 émolument de la décision pénale
+
 Fr. 60 à Fr. 200
+
+741.104
+b)
+
 les débours de l'autorité sont calculés conformément aux articles 2 et 5
 à 9 de la loi fixant le tarif des frais et dépens devant les autorités judiciaires ou administratives.
 
@@ -690,57 +698,49 @@ Autres émoluments et débours
 Autres émoluments et débours:
 
 a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-
-i)
-j)
-k)
 
 délivrance d'une autorisation de former des apprentis conducteurs de camions
 Fr. 60
+b)
 frais d'immatriculation, de mutation
 Fr. 30
+c)
 ristourne pour saisie d'une demande d'immatriculation dans le module internet ad hoc
 Fr. 10
-renseignements spéciaux: selon le temps consacré;
+d) * renseignements spéciaux: selon le temps consacré
+e)
 photocopies: dès 10 pages, Fr. 1 la page
 Fr. max. 30
+f)
 photocopies de documents microfilmés: la page
 Fr. 5
+g)
 attestations, déclarations, certificats
 Fr. 20 à Fr. 50
-frais des examens médicaux, des expertises médicales, psychotechniques, psychologiques, psychiatriques: à la charge de l'intéressé et
+h) * frais des examens médicaux, des expertises médicales, psychotechniques, psychologiques, psychiatriques: à la charge de l'intéressé et
 paiement direct à la personne ou à l'institut chargés de l'examen ou de
-l'expertise;
+l'expertise
+i)
 contrôle subséquent des entreprises titulaires
 d'un permis de circulation collectif et de plaques
 professionnelles
 Fr. 150
-assurance RC: selon tarif des compagnies;
-chaque fois que le coût de la prestation doit être déterminé en fonction
-du temps consacré, le prix de l’heure est de Fr. 120 par personne;
-
-11
-
-741.104
-l)
-
-aux montants facturés en fonction du temps consacré, s’ajoutent les
+j) * assurance RC: selon tarif des compagnies
+k) * chaque fois que le coût de la prestation doit être déterminé en fonction
+du temps consacré, le prix de l’heure est de Fr. 120 par personne
+l) * aux montants facturés en fonction du temps consacré, s’ajoutent les
 frais de déplacement qui comprennent une indemnité horaire calculée
 conformément à la lettre d ci-devant et une indemnité de Fr. 0,70 par
-kilomètre effectif parcouru. Les frais de déplacement ne sont pas perçus pour les examens de conduite ainsi que pour les contrôles des véhicules agricoles effectués à l’extérieur des halles officielles de
-contrôle;
+kilomètre effectif parcouru. Les frais de déplacement ne sont pas perçus pour les examens de conduite
 m) formation de base pour l'octroi de la dispense de
 contrôle individuel précédant la première mise en
 circulation pour les véhicules automobiles légers
 réceptionnés
 Fr. 150
+
+11
+
+741.104
 n) * émoluments administratifs pour l’expertise agricole des délégataires
 Fr. 10
 o)
@@ -782,6 +782,7 @@ RO/AGS 2021-176
 21.12.2022
 21.12.2022
 21.12.2022
+22.03.2023
 
 01.01.2023
 01.01.2023
@@ -793,6 +794,23 @@ RO/AGS 2021-176
 01.01.2023
 01.01.2023
 01.01.2023
+01.04.2023
+
+22.03.2023
+22.03.2023
+22.03.2023
+22.03.2023
+22.03.2023
+22.03.2023
+22.03.2023
+
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
 
 Art. 3 al. 1, d)
 Art. 3 al. 1, e)
@@ -804,6 +822,15 @@ Art. 5 al. 1, b), 3.
 Art. 5 al. 1, b), 4.
 Art. 5 al. 1, d), 2.
 Art. 13 al. 1, n)
+Titre de l'acte
+législatif
+Art. 5 al. 1, b), 3.
+Art. 5 al. 1, b), 4.
+Art. 13 al. 1, d)
+Art. 13 al. 1, h)
+Art. 13 al. 1, j)
+Art. 13 al. 1, k)
+Art. 13 al. 1, l)
 
 première
 version
@@ -817,6 +844,22 @@ modifié
 modifié
 modifié
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+RO/AGS 2023-037
+RO/AGS 2023-037
+RO/AGS 2023-037
+RO/AGS 2023-037
+RO/AGS 2023-037
+RO/AGS 2023-037
+RO/AGS 2023-037
 
 RO/AGS 2022-105
 RO/AGS 2022-105
@@ -828,6 +871,7 @@ RO/AGS 2022-105
 RO/AGS 2022-105
 RO/AGS 2022-105
 RO/AGS 2022-105
+RO/AGS 2023-037
 
 13
 
@@ -846,6 +890,8 @@ Entrée en
 vigueur
 01.01.2022
 
+Titre de l'acte
+législatif
 Art. 3 al. 1, d)
 Art. 3 al. 1, e)
 Art. 3 al. 1, h)
@@ -853,10 +899,18 @@ Art. 3 al. 1, m)
 Art. 5 al. 1, a), 3.
 Art. 5 al. 1, a), 4.
 Art. 5 al. 1, b), 3.
+Art. 5 al. 1, b), 3.
+Art. 5 al. 1, b), 4.
 Art. 5 al. 1, b), 4.
 Art. 5 al. 1, d), 2.
+Art. 13 al. 1, d)
+Art. 13 al. 1, h)
+Art. 13 al. 1, j)
+Art. 13 al. 1, k)
+Art. 13 al. 1, l)
 Art. 13 al. 1, n)
 
+22.03.2023
 21.12.2022
 21.12.2022
 21.12.2022
@@ -864,30 +918,56 @@ Art. 13 al. 1, n)
 21.12.2022
 21.12.2022
 21.12.2022
+22.03.2023
 21.12.2022
+22.03.2023
 21.12.2022
+22.03.2023
+22.03.2023
+22.03.2023
+22.03.2023
+22.03.2023
 21.12.2022
-
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
-01.01.2023
 
 14
 
 Modification
 
 Source publication
+RO/AGS 2021-176
+
+01.04.2023
 
 première
 version
 modifié
+
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.01.2023
+01.04.2023
+01.01.2023
+01.04.2023
+01.01.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.01.2023
+
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 modifié
 modifié
 modifié
@@ -898,7 +978,6 @@ modifié
 modifié
 modifié
 
-RO/AGS 2021-176
 RO/AGS 2022-105
 RO/AGS 2022-105
 RO/AGS 2022-105
@@ -906,6 +985,15 @@ RO/AGS 2022-105
 RO/AGS 2022-105
 RO/AGS 2022-105
 RO/AGS 2022-105
+RO/AGS 2023-037
 RO/AGS 2022-105
+RO/AGS 2023-037
 RO/AGS 2022-105
+RO/AGS 2023-037
+RO/AGS 2023-037
+RO/AGS 2023-037
+RO/AGS 2023-037
+RO/AGS 2023-037
 RO/AGS 2022-105
+
+RO/AGS 2023-037

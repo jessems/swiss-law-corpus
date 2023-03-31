@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "741.104"
 title: "Reglement über den Tarif der Gebühren und Kosten im Bereich der Zulassung von Personen und Fahrzeugen zum Strassenverkehr"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/227627/de"
+version: "2023-04-01"
+source: "https://www.lexfind.ch/tolv/229747/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19261"
 format: "pdf"
 ---
@@ -14,8 +14,9 @@ format: "pdf"
 Reglement
 über den Tarif der Gebühren und Kosten im
 Bereich der Zulassung von Personen und
-Fahrzeugen zum Strassenverkehr
-vom 15.12.2021 (Stand 01.01.2023)
+Fahrzeugen zum Strassenverkehr *
+(RTarVZV)
+vom 15.12.2021 (Stand 01.04.2023)
 
 Der Staatsrat des Kantons Wallis
 eingesehen das Strassenverkehrsgesetz vom 19. Dezember 1958 (SVG)
@@ -239,13 +240,14 @@ Gesamtgewicht bis und mit 3,50 t
 Fr. 100
 3. * schwere Motorwagen mit einem Gesamtgewicht grösser als 3,50 t, aber kleiner oder
 gleich 18 t, einschliesslich Fahrzeuge für
-den Transport von Gütern sowie Arbeitskarren, Arbeitsmaschinen und landwirtschaftliche Fahrzeuge; Gesellschaftswagen mit einem Gesamtgewicht bis und mit 19,50 t;
-Transport- und Arbeitsanhänger mit einem
-Gesamtgewicht grösser als 3,50 t
+den Transport von Gütern sowie Arbeitskarren, Arbeitsmaschinen; Gesellschaftswagen
+mit einem Gesamtgewicht bis und mit 19,50
+t; Transport- und Arbeitsanhänger mit einem Gesamtgewicht grösser als 3,50 t
 Fr. 200
 4. * schwere Motorwagen mit einem Gesamtgewicht grösser als 18 t, einschliesslich Fahrzeuge für den Transport von Gütern sowie
-Arbeitskarren, Arbeitsmaschinen und landwirtschaftliche Fahrzeuge; Gesellschaftswagen mit einem Gesamtgewicht grösser
-als 19,50 t
+Arbeitskarren, Arbeitsmaschinen; Gesellschaftswagen mit einem Gesamtgewicht
+grösser als 19,50 t; landwirtschaftliche
+Fahrzeuge
 Fr. 240
 5.
 Motorräder, drei- und vierrädrige Kleinmotorfahrzeuge
@@ -262,6 +264,7 @@ schwere Motorfahrzeuge deren Gesamtgewicht 3,50 t überschreitet; darunter falle
 Fahrzeuge für Personenbeförderung und
 Warentransport, Arbeitskarren und Arbeitsmaschinen sowie landwirtschaftliche Fahrzeuge
 Fr. 60
+
 5
 
 741.104
@@ -662,21 +665,20 @@ Andere Gebühren und Auslagen
 Andere Gebühren und Auslagen:
 
 a)
-b)
-c)
-d)
-e)
-f)
-g)
 
 Erstellen einer Bewilligung zur Ausbildung von
 Lastwagenchauffeuren
+b)
 Immatrikulations-, Änderungskosten
+c)
 Rückvergütung für die Erfassung einer Anmeldung zur Inverkehrsetzung mit dem dafür vorgesehenen Internet-Modul
-Besondere Auskünfte: nach Zeitaufwand;
+d) * Besondere Auskünfte: ach Zeitaufwand
+e)
 Fotokopien: ab 10 Seiten, Fr. 1 pro Seite
+f)
 Fotokopien von Dokumenten auf Mikrofilm: pro
 Seite
+g)
 Bescheinigungen, Erklärungen, Zeugnisse
 
 Fr. 60
@@ -689,24 +691,19 @@ Fr. 20 bis 50
 11
 
 741.104
-h)
-
-Kosten der ärztlichen Untersuchungen, der ärztlichen, psychotechnischen psychologischen und psychiatrischen Gutachten: zu Lasten der
+h) * Kosten der ärztlichen Untersuchungen, der ärztlichen, psychotechnischen psychologischen und psychiatrischen Gutachten: zu Lasten der
 betroffenen Person mit direkter Bezahlung an die oder das mit dem
-Gutachten betraute Person oder Institut;
+Gutachten betraute Person oder Institut
 i)
 Nachkontrolle von Unternehmen, die Inhaber eines kollektiven Fahrzeugausweises und von
 Händlerschildern sind
 Fr. 150
-j)
-Haftpflichtversicherung: gemäss Tarif der Versicherungsgesellschaften;
-k)
-jedes Mal, wenn die Kosten der Dienstleistung nach Zeitaufwand berechnet werden, kostet die Arbeitsstunde Fr. 120 pro Person;
-l)
-zu nach Zeitaufwand berechneten Beträgen kommen die Reisekosten,
+j) * Haftpflichtversicherung: gemäss Tarif der Versicherungsgesellschaften
+k) * jedes Mal, wenn die Kosten der Dienstleistung nach Zeitaufwand berechnet werden, kostet die Arbeitsstunde Fr. 120 pro Person
+l) * zu nach Zeitaufwand berechneten Beträgen kommen die Reisekosten,
 welche eine nach Buchstabe d berechnete Stundenentschädigung und
 eine Kilometerentschädigung von Fr. 0,70 pro tatsächlich zurückgelegtem Kilometer umfassen. Die Reisekosten werden nicht erhoben bei
-Führer-prüfungen und bei Kontrollen von landwirtschaftlichen Fahrzeugen, die ausserhalb der offiziellen Kontrollhallen durchgeführt werden;
+Führerprüfungen
 m) Grundausbildung zur Gewährung der Befreiung
 der Einzelprüfung vor der erstmaligen Inverkehrsetzung von typengenehmigten leichten Motorwagen
 Fr. 150
@@ -737,6 +734,14 @@ Beschluss
 21.12.2022
 21.12.2022
 21.12.2022
+22.03.2023
+22.03.2023
+22.03.2023
+22.03.2023
+22.03.2023
+22.03.2023
+22.03.2023
+22.03.2023
 
 Inkrafttreten
 01.01.2022
@@ -750,6 +755,14 @@ Inkrafttreten
 01.01.2023
 01.01.2023
 01.01.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
 
 Element
 Erlass
@@ -763,9 +776,25 @@ Art. 5 Abs. 1, b), 3.
 Art. 5 Abs. 1, b), 4.
 Art. 5 Abs. 1, d), 2.
 Art. 13 Abs. 1, n)
+Erlasstitel
+Art. 5 Abs. 1, b), 3.
+Art. 5 Abs. 1, b), 4.
+Art. 13 Abs. 1, d)
+Art. 13 Abs. 1, h)
+Art. 13 Abs. 1, j)
+Art. 13 Abs. 1, k)
+Art. 13 Abs. 1, l)
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -789,6 +818,14 @@ RO/AGS 2022-105
 RO/AGS 2022-105
 RO/AGS 2022-105
 RO/AGS 2022-105
+RO/AGS 2023-037
+RO/AGS 2023-037
+RO/AGS 2023-037
+RO/AGS 2023-037
+RO/AGS 2023-037
+RO/AGS 2023-037
+RO/AGS 2023-037
+RO/AGS 2023-037
 
 13
 
@@ -797,6 +834,7 @@ RO/AGS 2022-105
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Erlasstitel
 Art. 3 Abs. 1, d)
 Art. 3 Abs. 1, e)
 Art. 3 Abs. 1, h)
@@ -804,14 +842,22 @@ Art. 3 Abs. 1, m)
 Art. 5 Abs. 1, a), 3.
 Art. 5 Abs. 1, a), 4.
 Art. 5 Abs. 1, b), 3.
+Art. 5 Abs. 1, b), 3.
+Art. 5 Abs. 1, b), 4.
 Art. 5 Abs. 1, b), 4.
 Art. 5 Abs. 1, d), 2.
+Art. 13 Abs. 1, d)
+Art. 13 Abs. 1, h)
+Art. 13 Abs. 1, j)
+Art. 13 Abs. 1, k)
+Art. 13 Abs. 1, l)
 Art. 13 Abs. 1, n)
 
 14
 
 Beschluss
 15.12.2021
+22.03.2023
 21.12.2022
 21.12.2022
 21.12.2022
@@ -819,12 +865,20 @@ Beschluss
 21.12.2022
 21.12.2022
 21.12.2022
+22.03.2023
 21.12.2022
+22.03.2023
 21.12.2022
+22.03.2023
+22.03.2023
+22.03.2023
+22.03.2023
+22.03.2023
 21.12.2022
 
 Inkrafttreten
 01.01.2022
+01.04.2023
 01.01.2023
 01.01.2023
 01.01.2023
@@ -832,8 +886,15 @@ Inkrafttreten
 01.01.2023
 01.01.2023
 01.01.2023
+01.04.2023
 01.01.2023
+01.04.2023
 01.01.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
+01.04.2023
 01.01.2023
 
 Änderung
@@ -848,9 +909,18 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 Quelle Publikation
 RO/AGS 2021-176
+RO/AGS 2023-037
 RO/AGS 2022-105
 RO/AGS 2022-105
 RO/AGS 2022-105
@@ -858,6 +928,13 @@ RO/AGS 2022-105
 RO/AGS 2022-105
 RO/AGS 2022-105
 RO/AGS 2022-105
+RO/AGS 2023-037
 RO/AGS 2022-105
+RO/AGS 2023-037
 RO/AGS 2022-105
+RO/AGS 2023-037
+RO/AGS 2023-037
+RO/AGS 2023-037
+RO/AGS 2023-037
+RO/AGS 2023-037
 RO/AGS 2022-105
