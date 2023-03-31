@@ -4,8 +4,8 @@ sr: "0.232.121.42"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/236"
 title: "Règlement d'exécution commun du 30 septembre 2003 à l'Acte de 1999 et l'Acte de 1960 de l'Arrangement de La Haye (avec barème)"
 lang: "fr"
-version: "2022-11-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/236/20221118/fr/xml/fedlex-data-admin-ch-eli-cc-2006-236-20221118-fr-xml-4.xml"
+version: "2023-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/236/20230401/fr/xml/fedlex-data-admin-ch-eli-cc-2006-236-20230401-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,13 +15,13 @@ RO **2006** 1375
 
 Texte original
 
-Règlement d’exécution <br>commun à l’Acte de 1999 et l’Acte de 1960 de l’Arrangement de La Haye[^1]
+Règlement d’exécution <br>commun à l’Acte de 1999 et l’Acte de 1960 de l’Arrangement de La Haye<sup>[^1]</sup>
 
 Adopté par l’Assemblée de l’Union de La Haye le 30 septembre 2003
 
 Entré en vigueur le 1<sup>er</sup> avril 2004
 
-(État le 18 novembre 2022)
+(État le 1<sup>er</sup> avril 2023)
 
 # Chapitre 1 Dispositions générales
 
@@ -230,7 +230,8 @@ Les communications adressées au Bureau international doivent être effectuées 
   - i) pour les parties contractantes dont l’Office n’effectue pas un examen quant au fond: niveau un;
   - ii) pour les parties contractantes dont l’Office effectue un examen quant au fond qui n’est pas un examen de nouveauté: niveau deux;
   - iii) pour les parties contractantes dont l’Office effectue un examen quant au fond, y compris un examen d’office quant à la nouveauté ou un examen de nouveauté à la suite d’une opposition formée par des tiers: niveau trois.
-- c) i) Toute partie contractante dont la législation l’habilite à appliquer les niveaux deux ou trois visés au sous-alinéa b) peut, dans une déclaration, notifier ce fait au Directeur général. Une partie contractante peut aussi préciser, dans sa déclaration, qu’elle opte pour l’application du niveau deux, même si sa législation l’habilite à appliquer le niveau trois.
+- c)
+  - i) Toute partie contractante dont la législation l’habilite à appliquer les niveaux deux ou trois visés au sous-alinéa b) peut, dans une déclaration, notifier ce fait au Directeur général. Une partie contractante peut aussi préciser, dans sa déclaration, qu’elle opte pour l’application du niveau deux, même si sa législation l’habilite à appliquer le niveau trois.
   - ii) Toute déclaration visée au point i) prend effet trois mois après sa réception par le Directeur général ou à toute date ultérieure indiquée dans la déclaration. Elle peut aussi être retirée en tout temps par notification adressée au Directeur général; dans ce cas, le retrait prend effet un mois après sa réception par le Directeur général ou à toute date ultérieure indiquée dans la notification. En l’absence d’une telle déclaration ou lorsque la déclaration a été retirée, le niveau un est réputé être le niveau applicable à la taxe de désignation standard pour ladite partie contractante.[^22]
 
 2) [*Date à laquelle les taxes doivent être payées*] Les taxes visées à l’al. 1) doivent, sous réserve de l’al. 3), être payées au moment du dépôt de la demande internationale, à l’exception de la taxe de publication qui, lorsque la demande internationale contient une demande d’ajournement de la publication, peut être payée postérieurement conformément à la règle 16.3) a).
@@ -257,7 +258,10 @@ Les communications adressées au Bureau international doivent être effectuées 
 
 ###### Règle 14 Examen par le Bureau international
 
-1) [*Délai pour corriger les irrégularités*] Si le Bureau international constate que la demande internationale ne remplit pas, au moment de sa réception par le Bureau international, les conditions requises, il invite le déposant à la régulariser dans un délai de trois mois à compter de la date de l’invitation adressée par le Bureau international.
+1) [*Délai pour corriger les irrégularités*]
+
+- a) Si le Bureau international constate que la demande internationale ne remplit pas, au moment de sa réception par le Bureau international, les conditions requises, il invite le déposant à la régulariser dans un délai de trois mois à compter de la date de l’invitation adressée par le Bureau international.
+- b) Nonobstant le sous-alinéa a), si le montant des taxes perçues au moment de la réception de la demande internationale est inférieur au montant correspondant à la taxe de base pour un dessin ou modèle, le Bureau international peut en premier lieu inviter le déposant à payer au moins le montant correspondant à la taxe de base pour un dessin ou modèle dans un délai de deux mois à compter de la date de l’invitation adressée par le Bureau international.[^23]
 
 2) [*Irrégularités entraînant le report de la date de dépôt de la demande internatio**nale*] Lorsque, à la date à laquelle elle est reçue par le Bureau international, la demande internationale comporte une irrégularité qui est prescrite comme une irrégularité entraînant le report de la date de dépôt de la demande internationale, la date de dépôt est la date à laquelle la correction de cette irrégularité est reçue par le Bureau international. Les irrégularités qui sont prescrites comme des irrégularités entraînant le report de la date de dépôt de la demande internationale sont les suivantes:
 
@@ -268,7 +272,7 @@ Les communications adressées au Bureau international doivent être effectuées 
   - ii) des indications permettant d’établir l’identité du déposant,
   - iii) des indications suffisantes pour permettre d’entrer en relations avec le déposant ou son mandataire éventuel,
   - iv) une reproduction ou, conformément à l’art. 5.1)iii) de l’Acte de 1999, un spécimen de chaque dessin ou modèle industriel faisant l’objet de la demande internationale,
-  - v) la désignation d’au moins une Partie contractante.[^23]
+  - v) la désignation d’au moins une Partie contractante.[^24]
 
 3) [*Demande internationale réputée abandonnée; remboursement des taxes*] Lorsqu’une irrégularité, autre qu’une irrégularité visée à l’art. 8.2) b) de l’Acte de 1999, n’est pas corrigée dans le délai visé à l’al. 1), la demande internationale est réputée abandonnée et le Bureau international rembourse les taxes payées pour cette demande, après déduction d’un montant correspondant à la taxe de base.
 
@@ -296,14 +300,14 @@ Les communications adressées au Bureau international doivent être effectuées 
 3) [*Délai pour payer la taxe de publication*]
 
 - a) La taxe de publication visée à la règle 12.1)a)iv) doit être payée au plus tard trois semaines avant l’expiration de la période d’ajournement applicable en vertu de l’art. 11.2) de l’Acte de 1999 ou en vertu de l’art. 6.4)a) de l’Acte de 1960, ou au plus tard trois semaines avant que la période d’ajournement soit considérée comme ayant expiré conformément à l’art. 11.4)a) de l’Acte de 1999 ou à l’art. 6.4)b) de l’Acte de 1960.
-- b) Trois mois avant l’expiration de la période d’ajournement visée au sous‑al. a), le Bureau international adresse au titulaire de l’enregistrement international un avis officieux lui rappelant, le cas échéant, la date avant laquelle la taxe de publication visée au sous‑al. a) doit être payée.[^24]
+- b) Trois mois avant l’expiration de la période d’ajournement visée au sous‑al. a), le Bureau international adresse au titulaire de l’enregistrement international un avis officieux lui rappelant, le cas échéant, la date avant laquelle la taxe de publication visée au sous‑al. a) doit être payée.[^25]
 
 4) [*Délai pour remettre les reproductions et enregistrement des reproductions*]
 
 - a) Lorsque des spécimens ont été remis au lieu des reproductions conformément à la règle 10, ces reproductions doivent être remises au plus tard trois mois avant l’expiration du délai pour payer la taxe de publication prévu à l’al. 3.a).
-- b) Le Bureau international enregistre toute reproduction remise en vertu du sous‑al. a) dans le registre international, pour autant que les exigences de la règle 9.1) et 2) soient satisfaites.[^25]
+- b) Le Bureau international enregistre toute reproduction remise en vertu du sous‑al. a) dans le registre international, pour autant que les exigences de la règle 9.1) et 2) soient satisfaites.[^26]
 
-5) [*Exigences non satisfaites*] Si les exigences des al. 3) et 4) ne sont pas satisfaites, l’enregistrement international est radié et n’est pas publié.[^26]
+5) [*Exigences non satisfaites*] Si les exigences des al. 3) et 4) ne sont pas satisfaites, l’enregistrement international est radié et n’est pas publié.[^27]
 
 ###### Règle 17 Publication de l’enregistrement international
 
@@ -312,7 +316,7 @@ Les communications adressées au Bureau international doivent être effectuées 
 - i) lorsque le déposant le demande, immédiatement après l’enregistrement;
 - ii) sous réserve du sous-alinéa ii<sup>bis</sup>), lorsque l’ajournement de la publication a été demandé et que cette demande a été prise en compte, immédiatement après la date à laquelle la période d’ajournement a expiré;
 - ii<sup>bis</sup>) lorsque le déposant le demande, immédiatement après la réception d’une telle demande par le Bureau international;
-- iii) dans tous les autres cas, 12 mois après la date de l’enregistrement international ou dès que possible après cette date.[^27]
+- iii) dans tous les autres cas, 12 mois après la date de l’enregistrement international ou dès que possible après cette date.[^28]
 
 2) [*Contenu de la publication*] La publication de l’enregistrement international dans le bulletin doit contenir:
 
@@ -357,13 +361,13 @@ Les communications adressées au Bureau international doivent être effectuées 
   - iii) si le retrait ne concerne pas tous les dessins ou modèles auxquels le refus s’appliquait, ceux qu’il concerne ou ne concerne pas;
   - iv) la date à laquelle l’enregistrement international produit les mêmes effets que l’octroi de la protection en vertu de la législation applicable, et
   - v) la date à laquelle le refus a été retiré.
-- c) Lorsque l’enregistrement international a été modifié dans une procédure devant l’Office, la notification doit également contenir ou indiquer toutes les modifications.[^28]
+- c) Lorsque l’enregistrement international a été modifié dans une procédure devant l’Office, la notification doit également contenir ou indiquer toutes les modifications.[^29]
 
 5) [*Inscription*] Le Bureau international inscrit au registre international toute notification reçue en vertu de l’al. 1) c) ii), 2) ou 4) avec une indication, dans le cas d’une notification de refus, de la date à laquelle cette notification de refus a été envoyée au Bureau international.
 
 6) [*Transmission de copies des notifications*] Le Bureau international transmet au titulaire une copie des notifications reçues en vertu de l’al. 1) c) ii), 2) ou 4).
 
-###### Règle 18<sup>bis</sup>[^29] Déclaration d’octroi de la protection
+###### Règle 18<sup>bis</sup>[^30] Déclaration d’octroi de la protection
 
 1) [D*éclaration d’octroi de la protection lorsque aucune notification de refus n’a été communiquée*]
 
@@ -377,7 +381,7 @@ Les communications adressées au Bureau international doivent être effectuées 
   - v) la date de la déclaration.
 - c) Lorsque l’enregistrement international a été modifié dans une procédure devant l’Office, la déclaration doit également contenir ou indiquer toutes les modifications.
 - d) Nonobstant le sous-alinéa a), lorsque la règle 18.1)c)i) ou ii) s’applique, selon le cas, ou lorsque la protection est accordée aux dessins ou modèles industriels suite à des modifications apportées dans une procédure devant l’Office, celui-ci doit envoyer au Bureau international la déclaration visée au sous-alinéa a).
-- e) Le délai applicable visé au sous-alinéa a) doit être le délai accordé conformément à la règle 18.1)c)i) ou ii), selon le cas, pour produire les mêmes effets que l’octroi de la protection en vertu de la législation applicable, en ce qui concerne la désignation de la Partie contractante ayant fait une déclaration en vertu de l’une des règles susmentionnées.[^30]
+- e) Le délai applicable visé au sous-alinéa a) doit être le délai accordé conformément à la règle 18.1)c)i) ou ii), selon le cas, pour produire les mêmes effets que l’octroi de la protection en vertu de la législation applicable, en ce qui concerne la désignation de la Partie contractante ayant fait une déclaration en vertu de l’une des règles susmentionnées.[^31]
 
 2) [*Déclaration d’octroi de la protection à la suite d’un refus*]
 
@@ -389,7 +393,7 @@ Les communications adressées au Bureau international doivent être effectuées 
   - iii) si la déclaration ne concerne pas tous les dessins ou modèles industriels faisant l’objet de l’enregistrement international, ceux qu’elle concerne ou ne concerne pas;
   - iv) la date à laquelle l’enregistrement international produit les mêmes effets que l’octroi de la protection en vertu de la législation applicable, et
   - v) la date de la déclaration.
-- c) Lorsque l’enregistrement international a été modifié dans une procédure devant l’Office, la déclaration doit également contenir ou indiquer toutes les modifications.[^31]
+- c) Lorsque l’enregistrement international a été modifié dans une procédure devant l’Office, la déclaration doit également contenir ou indiquer toutes les modifications.[^32]
 
 3) [*Inscription, information du titulaire et transmission de copies*] Le Bureau international inscrit au registre international toute déclaration reçue en vertu de la présente règle, il en informe le titulaire et, lorsque la déclaration a été communiquée, ou peut être reproduite, sous forme de document distinct, il transmet une copie de ce document au titulaire.
 
@@ -431,25 +435,29 @@ le Bureau international inscrit toutefois le refus au registre international et 
 
 1) [*Présentation de la demande*]
 
-- a)
+- a)[^33]
   Une demande d’inscription doit être présentée au Bureau international sur le formulaire officiel approprié lorsque cette demande se rapporte à:
   - i) un changement de titulaire de l’enregistrement international pour tout ou partie des dessins ou modèles industriels qui font l’objet de l’enregistrement international;
   - ii) un changement de nom ou d’adresse du titulaire;
-  - iii) une renonciation à l’enregistrement international à l’égard d’une, de plusieurs ou de la totalité des Parties contractantes désignées;
-  - iv) une limitation, à l’égard d’une, de plusieurs ou de la totalité des Parties contractantes désignées, portant sur une partie des dessins ou modèles industriels qui font l’objet de l’enregistrement international.
-- b)[^32]
+  - iii) une renonciation à l’enregistrement international à l’égard d’une, de plusieurs ou de la totalité des parties contractantes désignées;
+  - iv) une limitation, à l’égard d’une, de plusieurs ou de la totalité des parties contractantes désignées, portant sur une partie des dessins ou modèles industriels qui font l’objet de l’enregistrement international;
+  - v) un changement de nom ou d’adresse du mandataire.
+- b)[^34]
   La demande doit être présentée par le titulaire et signée par celui-ci; toutefois, une demande d’inscription de changement de titulaire peut être présentée par le nouveau propriétaire, à condition qu’elle soit:
   - i) signée par le titulaire, ou
   - ii) signée par le nouveau propriétaire et accompagnée d’un document apportant la preuve que le nouveau propriétaire semble être l’ayant cause du titulaire.
 
-2) [*Contenu de la demande*] La demande d’inscription d’une modification doit contenir ou indiquer, en sus de la modification demandée:
+2) [*Contenu de la demande*]
 
-- i)[^33] le numéro de l’enregistrement international concerné;
-- ii)[^34] le nom du titulaire, sauf lorsque la modification porte sur le nom ou l’adresse du mandataire;
-- iii)[^35] en cas de changement de titulaire de l’enregistrement international, le nom et l’adresse, indiqués conformément aux instructions administratives, ainsi que l’adresse électronique, du nouveau propriétaire de l’enregistrement international;
-- iv) en cas de changement de titulaire de l’enregistrement international, la ou les Parties contractantes à l’égard desquelles le nouveau propriétaire remplit les conditions pour être le titulaire d’un enregistrement international;
-- v) en cas de changement de titulaire de l’enregistrement international qui ne concerne pas tous les dessins ou modèles industriels et toutes les Parties contractantes, les numéros des dessins ou modèles industriels et les Parties contractantes désignées concernés par le changement de titulaire, et
-- vi) le montant des taxes payées et le mode de paiement, ou l’instruction de prélever le montant requis des taxes sur un compte ouvert auprès du Bureau international, ainsi que l’identité de l’auteur du paiement ou des instructions.
+- a)
+  La demande d’inscription d’une modification doit contenir ou indiquer, en sus de la modification demandée:
+  - i) le numéro de l’enregistrement international concerné;
+  - ii) le nom du titulaire, ou le nom du mandataire lorsque la modification porte sur le nom ou l’adresse du mandataire;
+  - iii) en cas de changement de titulaire de l’enregistrement international, le nom et l’adresse, indiqués conformément aux instructions administratives, ainsi que l’adresse électronique du nouveau propriétaire de l’enregistrement international;
+  - iv) en cas de changement de titulaire de l’enregistrement international, la ou les parties contractantes à l’égard desquelles le nouveau propriétaire remplit les conditions pour être le titulaire d’un enregistrement international;
+  - v) en cas de changement de titulaire de l’enregistrement international qui ne concerne pas tous les dessins ou modèles industriels et toutes les parties contractantes, les numéros des dessins ou modèles industriels et les parties contractantes désignées concernés par le changement de titulaire, et
+  - vi) le montant des taxes payées et le mode de paiement, ou l’instruction de prélever le montant requis des taxes sur un compte ouvert auprès du Bureau international, ainsi que l’identité de l’auteur du paiement ou des instructions.
+- b) La demande d’inscription d’un changement de titulaire de l’enregistrement international peut être accompagnée d’une communication visant à constituer un mandataire pour le nouveau titulaire. Pour autant que les conditions énoncées à la règle 3.2)b) et c) soient remplies, la date de prise d’effet de cette constitution de mandataire est la date d’inscription du changement de titulaire conformément à l’al. 6)b). Dans ce cas, l’inscription du changement de titulaire au registre international indique cette constitution de mandataire.[^35]
 
 3) [*Demande irrecevable*] Un changement de titulaire d’un enregistrement international ne peut être inscrit à l’égard d’une Partie contractante désignée lorsque cette Partie contractante n’est pas liée par un Acte auquel la Partie contractante, ou l’une des Parties contractantes, indiquée selon l’al. 2) iv) est liée.
 
@@ -536,18 +544,19 @@ Six mois avant l’expiration d’une période de cinq ans, le Bureau internatio
 1) [*Informations concernant les enregistrements internationaux*] Le Bureau international publie dans le bulletin les données pertinentes relatives:
 
 - i) aux enregistrements internationaux, conformément à la règle 17;
-- ii) aux refus, en indiquant s’il y a une possibilité de réexamen ou de recours, mais sans publier les motifs de refus, et aux autres communications inscrites en vertu des règles 18.5) et 18<sup>bis</sup>*.*3);
+- ii) aux refus, en indiquant s’il y a une possibilité de réexamen ou de recours, mais sans publier les motifs de refus, et aux autres communications inscrites en vertu des règles 18.5) et 18<sup>bis</sup>.3);
 - iii) aux invalidations inscrites en vertu de la règle 20.2);
-- iv) aux changements de titulaire et fusions, modifications du nom ou de l’adresse du titulaire, renonciations et limitations inscrits en vertu de la règle 21;
+- iv) aux changements inscrits en vertu de la règle 21;
+- iv<sup>bis</sup>) aux constitutions de mandataires inscrites en vertu de la règle 3.3)a), sauf si elles sont publiées en vertu des al. i) ou iv), et leurs radiations autres que les radiations d’office en vertu de la règle 3.5)a);
 - v) aux rectifications effectuées en vertu de la règle 22;
 - vi) aux renouvellements inscrits en vertu de la règle 25.1);
 - vii) aux enregistrements internationaux qui n’ont pas été renouvelés;
 - viii) aux radiations inscrites en vertu de la règle 12.3)d);
-- xi) aux déclarations selon lesquelles un changement de titulaire est sans effet et au retrait de telles déclarations inscrites en vertu de la règle 21<sup>bis</sup>.[^41]
+- ix) aux déclarations selon lesquelles un changement de titulaire est sans effet, et au retrait de telles déclarations, inscrits en vertu de la règle 21<sup>bis</sup>.[^41]
 
 2) [*Informations concernant les déclarations; autres informations*] Le Bureau international publie sur le site Internet de l’Organisation toute déclaration faite par une Partie contractante en vertu de l’Acte de 1999, de l’Acte de 1960 ou du présent règlement d’exécution ainsi que la liste des jours où il est prévu que le Bureau international ne sera pas ouvert au public pendant l’année civile en cours et l’année suivante.[^42]
 
-3) [*Mode de publication du bulletin*] Le bulletin est publié sur le site Internet de l’Organisation. La publication de chaque numéro du bulletin est réputée remplacer l’envoi du bulletin visé aux art. 10.3)b) et 16.4) de l’Acte de 1999 et à l’art. 6.3)b) de l’Acte de 1960, et, aux fins de l’art. 8.2) de l’Acte de 1960, chaque numéro du bulletin est réputé être reçu par chaque Office concerné à la date de sa publication sur le site Internet de l’Organisation.[^43]
+3) [*Mode de publication du bulletin*] Le bulletin est publié sur le site Internet de l’Organisation. La publication de chaque numéro du bulletin est réputée remplacer l’envoi du bulletin visé aux art. 10.3)b), 16.4) et 17.5) de l’Acte de 1999 et à l’art. 6.3)b) de l’Acte de 1960, et, aux fins de l’art. 8.2) de l’Acte de 1960, chaque numéro du bulletin est réputé être reçu par chaque Office concerné à la date de sa publication sur le site Internet de l’Organisation.[^43]
 
 # Chapitre 7 Taxes
 
@@ -562,7 +571,7 @@ Six mois avant l’expiration d’une période de cinq ans, le Bureau internatio
 
 3) [*Modes de paiement*] Les taxes sont payées au Bureau international conformément aux instructions administratives.
 
-4) [*Indications accompagnant le paiement*] Lors du paiement d’une taxe au Bureau international, il y a lieu d’indiquer,
+4) [*Indications accompagnant le paiement*] Lors du paiement d’une taxe au Bureau international, il y a lieu d’indiquer:
 
 - i) avant l’enregistrement international, le nom du déposant, le dessin ou modèle industriel concerné et l’objet du paiement;
 - ii) après l’enregistrement international, le nom du titulaire, le numéro de l’enregistrement international concerné et l’objet du paiement.
@@ -780,27 +789,27 @@ Barème des taxes
 [^20]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 1er oct. 2009, en vigueur depuis le 1er janv. 2010 (RO 2011 969).
 [^21]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 2 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2014 2383).
 [^22]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 3 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2025 422).
-[^23]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 1er oct. 2009, en vigueur depuis le 1er janv. 2010 (RO 2011 969).
-[^24]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 2 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2014 2383).
+[^23]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 11 oct. 2016, en vigueur depuis le 1er avr. 2023 (RO 2025 422).
+[^24]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 1er oct. 2009, en vigueur depuis le 1er janv. 2010 (RO 2011 969).
 [^25]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 2 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2014 2383).
 [^26]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 2 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2014 2383).
-[^27]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 8 oct. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 910). Erratum du 18 nov. 2022 (RO 2022 689).
-[^28]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 30 sept. 2014, en vigueur depuis le 1er janv. 2015 (RO 2015 3715).
-[^29]: Introduit par la D de l’Ass. de l’Union de la Haye du 30 sept. 2008 (RO 2011 963).
-[^30]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 30 sept. 2014, en vigueur depuis le 1er janv. 2015 (RO 2015 3715).
+[^27]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 2 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2014 2383).
+[^28]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 8 oct. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 910). Erratum du 18 nov. 2022 (RO 2022 689).
+[^29]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 30 sept. 2014, en vigueur depuis le 1er janv. 2015 (RO 2015 3715).
+[^30]: Introduit par la D de l’Ass. de l’Union de la Haye du 30 sept. 2008 (RO 2011 963).
 [^31]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 30 sept. 2014, en vigueur depuis le 1er janv. 2015 (RO 2015 3715).
-[^32]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 8 oct. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 910). Erratum du 18 nov. 2022 (RO 2022 689).
-[^33]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 25 sept. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 106).
-[^34]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 25 sept. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 106).
-[^35]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 25 sept. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 106).
+[^32]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 30 sept. 2014, en vigueur depuis le 1er janv. 2015 (RO 2015 3715).
+[^33]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 22 juil. 2022, en vigueur depuis le 1er avr. 2023 (RO 2023 140).
+[^34]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 8 oct. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 910). Erratum du 18 nov. 2022 (RO 2022 689).
+[^35]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 22 juil. 2022, en vigueur depuis le 1er avr. 2023 (RO 2023 140).
 [^36]: Introduite par la D de l’Ass. de l’Union de la Haye du 8 oct. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 910). Erratum du 18 nov. 2022 (RO 2022 689).
 [^37]: Introduite par la D de l’Ass. de l’Union de la Haye du 5 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2012 2557).
 [^38]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 30 sept. 2008, en vigueur depuis le 1er janv. 2009 (RO 2011 963).
 [^39]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 5 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2012 2557).
 [^40]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 5 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2012 2557).
-[^41]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 2 oct. 2013, en vigueur depuis le 1er janv. 2014 (RO 2014 2383).
+[^41]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 22 juil. 2022, en vigueur depuis le 1er avr. 2023 (RO 2023 140).
 [^42]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 5 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2012 2557).
-[^43]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 5 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2012 2557).
+[^43]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 22 juil. 2022, en vigueur depuis le 1er avr. 2023 (RO 2023 140).
 [^44]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 1er oct. 2009, en vigueur depuis le 1er janv. 2010 (RO 2011 969).
 [^45]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 5 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2012 2557).
 [^46]: Nouvelle teneur selon la D de l’Ass. de l’Union de la Haye du 5 oct. 2011, en vigueur depuis le 1er janv. 2012 (RO 2012 2557).
