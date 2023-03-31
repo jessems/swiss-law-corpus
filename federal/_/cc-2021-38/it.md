@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/38"
 title: "Ordinanza del DDPS del 3 aprile 2020 sugli emolumenti dell’Ufficio federale di topografia (OEm-swisstopo)"
 lang: "it"
-version: "2021-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/38/20210301/it/xml/fedlex-data-admin-ch-eli-cc-2021-38-20210301-it-xml-2.xml"
+version: "2023-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/38/20230401/it/xml/fedlex-data-admin-ch-eli-cc-2021-38-20230401-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza del DDPS<br>sugli emolumenti dell’Ufficio federale di topografia
 
 (OEm-swisstopo)
 
-del 3 aprile 2020 (Stato 1° marzo 2021)
+del 3 aprile 2020 (Stato 1° aprile 2023)
 
 Il Dipartimento federale della difesa, della protezione della popolazione e <br>dello sport (DDPS),
 
@@ -106,15 +106,14 @@ Per quanto riguarda i prodotti analogici, sugli emolumenti secondo i numeri 3.1 
 
 ### 4.1 Swiss positioning service (swipos)
 
-<sup>1</sup> L’emolumento per il Swiss positioning service (swipos) secondo l’articolo 3 capoverso 3 dell’ordinanza del DDPS del 5 giugno 2008[^3] sulla misurazione nazionale ammonta a:
+<sup>1</sup> L’emolumento annuo per il servizio di posizionamento Swiss Positioning Service secondo l’articolo 3 capoverso 3 dell’ordinanza del DDPS del 5 giugno 2008[^3] sulla misurazione nazionale ammonta a:
 
 - a. 0,5 franchi al minuto per consultazioni singole (pay per use); o
-- b. 2000 franchi l’anno (flat rate).
+- b. 1500 franchi per una licenza;
+- c. in caso di acquisizione di più licenze presso lo stesso venditore, che si tratti dell’Ufficio federale di topografia o di un rivenditore: 600 franchi per la seconda e terza licenza e 200 franchi per ogni licenza supplementare;
+- d. per gli istituti d’insegnamento riconosciuti dallo Stato: 150 franchi per ogni licenza.
 
-<sup>2</sup> Sull’emolumento secondo il capoverso 1 lettera b sono concessi i seguenti sconti:
-
-- a. in caso di acquisizione per la rivendita: 20–80 per cento;
-- b. nel caso di clienti finali con licenze multiple: moltiplicazione per √n, dove n equivale al numero di licenze per la medesima persona fisica o la medesima azienda.
+<sup>2</sup> In caso di acquisizione per la rivendita, sull’emolumento annuo è concesso uno sconto del 20–80 per cento.
 
 ### 4.2 Altri servizi
 
