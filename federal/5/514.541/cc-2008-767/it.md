@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/767"
 title: "Ordinanza del 2 luglio 2008 sulle armi, gli accessori di armi e le munizioni (Ordinanza sulle armi, OArm)"
 short: "OArm"
 lang: "it"
-version: "2023-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/767/20230123/it/xml/fedlex-data-admin-ch-eli-cc-2008-767-20230123-it-xml-3.xml"
+version: "2023-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/767/20230401/it/xml/fedlex-data-admin-ch-eli-cc-2008-767-20230401-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sulle armi, gli accessori di armi e le munizioni
 
 (Ordinanza sulle armi, OArm)
 
-del 2 luglio 2008 (Stato 23 gennaio 2023)
+del 2 luglio 2008 (Stato 1° aprile 2023)
 
 Il Consiglio federale svizzero,
 
@@ -271,7 +271,7 @@ Per fornire la prova, la persona interessata deve inviare alla competente autori
 
 ###### Art. 13f Prova delle condizioni specifiche (art. 5 cpv. 6, 28c e 28d LArm)
 
-<sup>1</sup> La prova dell’appartenenza a una società di tiro può essere fornita segnatamente mediante una conferma della società, un estratto del sistema d’informazione Amministrazione della federazione e delle società del Dipartimento federale della difesa, della protezione della popolazione e dello sport (art. 179*g*–179*l* della LF del 3 ott. 2008[^36] sui sistemi d’informazione militari) o una licenza di una federazione sportiva svizzera di tiro.
+<sup>1</sup> La prova dell’appartenenza a una società di tiro può essere fornita segnatamente mediante una conferma della società o una licenza di una federazione sportiva svizzera di tiro.[^36]
 
 <sup>2</sup> La prova della pratica regolare del tiro sportivo deve essere fornita utilizzando l’apposito modulo; su di esso i singoli esercizi di tiro eseguiti devono essere indicati con relativi luogo e data e devono essere vidimati dalla persona responsabile in loco o da un’altra persona competente.
 
@@ -1443,7 +1443,7 @@ Le ordinanze qui appresso sono modificate come segue:
 [^33]: Introdotta dal n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
 [^34]: Introdotta dal n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
 [^35]: Abrogata dall’all. 10 n. II 19 dell’O del 19 ott. 2022 sul casellario giudiziale, con effetto dal 23 gen. 2023 (RU 2022 698).
-[^36]: RS 510.91
+[^36]: Nuovo testo giusta l’all. n. 7 dell’O del 3 mar. 2023, in vigore dal 1° apr. 2023 (RU 2023 133).
 [^37]: Introdotta dal n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
 [^38]: Abrogata dall’all. 10 n. II 19 dell’O del 19 ott. 2022 sul casellario giudiziale, con effetto dal 23 gen. 2023 (RU 2022 698).
 [^39]: Introdotto dal n. I dell’O del 14 giu. 2019, in vigore dal 15 ago. 2019 (RU 2019 2377).
