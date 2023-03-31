@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/207"
 title: "Verordnung des EDI vom 24. März 2021 über die Sachkundenachweise für Behandlungen zu kosmetischen Zwecken mit nichtionisierender Strahlung und Schall"
 lang: "de"
-version: "2022-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/207/20221001/de/xml/fedlex-data-admin-ch-eli-cc-2021-207-20221001-de-xml-3.xml"
+version: "2023-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/207/20230401/de/xml/fedlex-data-admin-ch-eli-cc-2021-207-20230401-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des EDI <br>über die Sachkundenachweise <br>für Behandlungen zu kosmetischen Zwecken <br>mit nichtionisierender Strahlung und Schall
 
-vom 24. März 2021 (Stand am 1. Oktober 2022)
+vom 24. März 2021 (Stand am 1. April 2023)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -64,12 +64,12 @@ Anhang
 
 | Bezeichnung Sachkundenachweis (SN) | Zulässige Behandlungen nach Anhang 2 Ziffer 1 <br>V-NISSG | Prüfungsstellen |
 |---|---|---|
-| SN Laser-Akupunktur | Akupunktur mittels Laser |  |
-| SN Haarentfernung mit Laser | Entfernung von Haaren mit Laser | – ASEPIB - Association Suisse d’Esthéticiennes Propriétaires d’Instituts de Beauté, Rue des Platanes 53, 1752 Villars-sur-Glâne – AESI Associazione Estetiste della Svizzera Italiana, A. Feradign 11, 6678 Lodano– CarolineSaintPierre Medizinische Kosmetik-Fachschulen, Freie Strasse 17, 4001 Basel– Schweizerische Gesellschaft für medizinische Kosmetik SGMK, Dorfstrasse 19a, 6340 Baar– Schweizerischer Laserschutzverband, Leimgrubenweg 9, 4053 Basel– Ästhetik Verband Schweiz (AVS)[^2], Freiburgstrasse 19, 3150 Schwarzenburg |
-| SN Haarentfernung mit hochenergetisch gepulstem nichtkohärenten Licht (IPL) | Entfernung von Haaren mit hochenergetisch gepulstem nichtkohärentem Licht (IPL) | – ASEPIB - Association Suisse d’Esthéticiennes Propriétaires d’Instituts de Beauté, Rue des Platanes 53, 1752 Villars-sur-Glâne– AESI Associazione Estetiste della Svizzera Italiana, A. Feradign 11, 6678 Lodano– Schweizerische Gesellschaft für medizinische Kosmetik SGMK, Dorfstrasse 19a, 6340 Baar– Ästhetik Verband Schweiz (AVS), Freiburgstrasse 19, 3150 Schwarzenburg |
-| SN Permanent-Make-up <br>und Tattoo | Entfernung von Permanent-Make-up und Tätowierungen mittels Laser vorbehältlich Anhang 2 Ziffer 2.2 V‑NISSG | – ASEPIB - Association Suisse d’Esthéticiennes Propriétaires d’Instituts de Beauté, Rue des Platanes 53, 1752 Villars-sur-Glâne– AESI Associazione Estetiste della Svizzera Italiana, A. Feradign 11, 6678 Lodano– Schweizerische Gesellschaft für medizinische Kosmetik SGMK, Dorfstrasse 19a, 6340 Baar– Schweizerischer Laserschutzverband, Leimgrubenweg 9, 4053 Basel |
-| SN Haut und Pigmentierung | Behandlung von Akne, Falten, Narben, postinflammatorischer Hyperpigmentierung, Striae sowie Couperose, Blutschwämmchen und Spinnennävi, die kleiner als oder gleich 3 mm sind vorbehältlich Anhang 2 Ziffer 2.2 V-NISSG | – ASEPIB – Association Suisse d’Esthéticiennes Propriétaires d’Instituts de Beauté, Rue des Platanes 53, 1752 Villars-sur-Glâne– AESI Associazione Estetiste della Svizzera Italiana, A. Feradign 11, 6678 Lodano– Schweizerische Gesellschaft für medizinische Kosmetik SGMK, Dorfstrasse 19a, 6340 Baar– Schweizerischer Laserschutzverband, Leimgrubenweg 9, 4053 Basel |
-| SN Cellulite und Fettpolster | Behandlung von Cellulite und Fettpolster | – ASEPIB - Association Suisse d’Esthéticiennes Propriétaires d’Instituts de Beauté, Rue des Platanes 53, 1752 Villars-sur-Glâne– AESI Associazione Estetiste della Svizzera Italiana, A. Feradign 11, 6678 Lodano– Schweizerische Gesellschaft für medizinische Kosmetik SGMK, Dorfstrasse 19a, 6340 Baar– Schweizerischer Laserschutzverband, Leimgrubenweg 9, 4053 Basel |
+| SN Laser-Akupunktur | Akupunktur mittels Laser | – Chiway AG, Unterer Graben 1, 8400 Winterthur |
+| SN Haarentfernung mit Laser | Entfernung von Haaren mit Laser | – Association Suisse d'Esthéticiennes Propriétaires d'Instituts de Beauté (ASEPIB), Rue des Platanes 53, 1752 Villars-sur-Glâne – Associazione Estetiste della Svizzera Italiana (AESI), A Feradign 11, 6678 Lodano– Ästhetik Verband Schweiz (AVS), Freiburgstrasse 19, 3150 Schwarzenburg– CarolineSaintPierre Medizinische Kosmetik-Fachschulen, Freie Strasse 17, 4001 Basel– Schweizerische Gesellschaft für medizinische Kosmetik SGMK, Dorfstrasse 19a, 6340 Baar– Laserschule Schweiz GmbH, Leimgrubenweg 9, 4053 Basel– Schweizerischer Fachverband für Kosmetik (SFK), Bernstrasse‑West 64, 5034 Suhr– Simon Keller AG, Lyssachstrasse 83, 3400 Burgdorf |
+| SN Haarentfernung mit hochenergetisch gepulstem nichtkohärenten Licht (IPL) | Entfernung von Haaren mit hochenergetisch gepulstem nichtkohärentem Licht (IPL) | – Association Suisse d'Esthéticiennes Propriétaires d'Instituts de Beauté (ASEPIB), Rue des Platanes 53, 1752 Villars-sur-Glâne– Associazione Estetiste della Svizzera Italiana (AESI), A Feradign 11, 6678 Lodano– Ästhetik Verband Schweiz (AVS), Freiburgstrasse 19, 3150 Schwarzenburg– Schweizerische Gesellschaft für medizinische Kosmetik (SGMK), Dorfstrasse 19a, 6340 Baar– Schweizerischer Fachverband für Kosmetik (SFK), Bernstrasse‑West 64, 5034 Suhr– Simon Keller AG, Lyssachstrasse 83, 3400 Burgdorf |
+| SN Permanent-Make-up <br>und Tattoo | Entfernung von Permanent-Make-up und Tätowierungen mittels Laser vorbehältlich Anhang 2 Ziffer 2.2 V‑NISSG | – Association Suisse d'Esthéticiennes Propriétaires d'Instituts de Beauté (ASEPIB), Rue des Platanes 53, 1752 Villars-sur-Glâne– Associazione Estetiste della Svizzera Italiana (AESI), A Feradign 11, 6678 Lodano– Schweizerische Gesellschaft für medizinische Kosmetik (SGMK), Dorfstrasse 19a, 6340 Baar– Laserschule Schweiz GmbH, Leimgrubenweg 9, 4053 Basel |
+| SN Haut und Pigmentierung | Behandlung von Akne, Falten, Narben, postinflammatorischer Hyperpigmentierung, Striae sowie Couperose, Blutschwämmchen und Spinnennävi, die kleiner als oder gleich 3 mm sind vorbehältlich Anhang 2 Ziffer 2.2 V-NISSG | – Association Suisse d'Esthéticiennes Propriétaires d'Instituts de Beauté (ASEPIB ), Rue des Platanes 53, 1752 Villars-sur-Glâne– Associazione Estetiste della Svizzera Italiana (AESI), A Feradign 11, 6678 Lodano– Schweizerische Gesellschaft für medizinische Kosmetik (SGMK), Dorfstrasse 19a, 6340 Baar– Laserschule Schweiz GmbH, Leimgrubenweg 9, 4053 Basel– Schweizerischer Fachverband für Kosmetik (SFK), Bernstrasse‑West 64, 5034 Suhr– Simon Keller AG, Lyssachstrasse 83, 3400 Burgdorf |
+| SN Cellulite und Fettpolster | Behandlung von Cellulite und Fettpolster | – Association Suisse d'Esthéticiennes Propriétaires d'Instituts de Beauté (ASEPIB ), Rue des Platanes 53, 1752 Villars-sur-Glâne– Associazione Estetiste della Svizzera Italiana (AESI), A Feradign 11, 6678 Lodano– Schweizerische Gesellschaft für medizinische Kosmetik (SGMK), Dorfstrasse 19a, 6340 Baar– Laserschule Schweiz GmbH, Leimgrubenweg 9, 4053 Basel |
 | SN Nagelpilz | Behandlung von Nagelpilz |  |
 
 - 2. Die SN enthalten die folgenden Angaben:
@@ -80,7 +80,5 @@ Anhang
 - e. Name der Prüfungsstelle gemäss Anhang Ziffer 1;
 - f. Daten und Orte der Prüfungen.
 - [tab]
-- [tab]
 
 [^1]: SR 814.711
-[^2]: Die Bezeichnung der Prüfungsstelle wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.

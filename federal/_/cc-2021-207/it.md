@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/207"
 title: "Ordinanza del DFI del 24 marzo 2021 sugli attestati di competenza per trattamenti estetici con radiazioni non ionizzanti e stimoli sonori"
 lang: "it"
-version: "2022-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/207/20221001/it/xml/fedlex-data-admin-ch-eli-cc-2021-207-20221001-it-xml-3.xml"
+version: "2023-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/207/20230401/it/xml/fedlex-data-admin-ch-eli-cc-2021-207-20230401-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza del DFI <br>sugli attestati di competenza per trattamenti estetici con radiazioni non ionizzanti e stimoli sonori
 
-del 24 marzo 2021 (Stato 1° ottobre 2022) (Stato 1° ottobre 2022)
+del 24 marzo 2021 (Stato 1° aprile 2023)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -62,14 +62,14 @@ Allegato
 
 - 1. Gli attestati di competenza seguenti autorizzano l’esecuzione dei trattamenti di cui all’allegato 2 numero 1 O-LRNIS
 
-| Designazione dell’attestato di competenza (AC) | Trattamenti autorizzati secondo l’allegato 2 numero 1<br> O-LRNIS | Organi d’esame |
+| Designazione dell’attestato di competenza (AC) | Trattamenti autorizzati secondo l’allegato 2 numero 1 <br>O-LRNIS | Organi d’esame |
 |---|---|---|
-| AC agopuntura laser | Agopuntura mediante laser |  |
-| AC epilazione mediante laser | Epilazione mediante laser | – ASEPIB – Association Suisse d’Esthéticiennes Propriétaires d’Instituts de Beauté, Rue des Platanes 53, 1752 Villars-sur-Glâne– AESI Associazione Estetiste della Svizzera Italiana, A. Feradign 11, 6678 Lodano– CarolineSaintPierre Medizinische Kosmetik-Fachschulen, Freie Strasse 17, 4001 Basel– Schweizerische Gesellschaft für medizinische Kosmetik SGMK, Dorfstrasse 19a, 6340 Baar– Schweizerischer Laserschutzverband, Leimgrubenweg 9, 4053 Basel– Ästhetik Verband Schweiz (AVS)[^2], Freiburgstrasse 19, 3150 Schwarzenburg |
-| AC epilazione a luce pulsata ad ampio spettro e non coerente (IPL) | Epilazione mediante luce pulsata ad ampio spettro e non coerente (IPL) | – ASEPIB – Association Suisse d’Esthéticiennes Propriétaires d’Instituts de Beauté, Rue des Platanes 53, 1752 Villars-sur-Glâne– AESI Associazione Estetiste della Svizzera Italiana, A. Feradign 11, 6678 Lodano– Schweizerische Gesellschaft für medizinische Kosmetik SGMK, Dorfstrasse 19a, 6340 Baar– Ästhetik Verband Schweiz (AVS), Freiburgstrasse 19, 3150 Schwarzenburg |
-| AC trucco permanente e tatuaggi | Rimozione di trucco permanente <br>e di tatuaggi mediante laser, fatto salvo il numero 2.2 dell’allegato 2 O‑LRNIS | – ASEPIB – Association Suisse d’Esthéticiennes Propriétaires d’Instituts de Beauté, Rue des Platanes 53, 1752 Villars-sur-Glâne– AESI Associazione Estetiste della Svizzera Italiana, A. Feradign 11, 6678 Lodano– Schweizerische Gesellschaft für medizinische Kosmetik SGMK, Dorfstrasse 19a, 6340 Baar– Schweizerischer Laserschutzverband, Leimgrubenweg 9, 4053 Basel |
-| AC pelle e pigmentazione | Trattamento di acne, rughe, cicatrici, iperpigmentazione postinfiammatoria, smagliature, couperose, emangiomi e angiomi stellari di dimensioni pari o inferiori a 3 mm, fatto salvo il numero 2.2 dell’allegato 2 O-LRNIS | – ASEPIB – Association Suisse d’Esthéticiennes Propriétaires d’Instituts de Beauté, Rue des Platanes 53, 1752 Villars-sur-Glâne– AESI Associazione Estetiste della Svizzera Italiana, A. Feradign 11, 6678 Lodano– Schweizerische Gesellschaft für medizinische Kosmetik SGMK, Dorfstrasse 19a, 6340 Baar– Schweizerischer Laserschutzverband, Leimgrubenweg 9, 4053 Basel |
-| AC cellulite e cuscinetti di grasso | Trattamento di cellulite e cuscinetti di grasso | – ASEPIB – Association Suisse d’Esthéticiennes Propriétaires d’Instituts de Beauté, Rue des Platanes 53, 1752 Villars-sur-Glâne– AESI Associazione Estetiste della Svizzera Italiana, A. Feradign 11, 6678 Lodano– Schweizerische Gesellschaft für medizinische Kosmetik SGMK, Dorfstrasse 19a, 6340 Baar– Schweizerischer Laserschutzverband, Leimgrubenweg 9, 4053 Basel |
+| AC agopuntura laser | Agopuntura mediante laser | – Chiway AG, Unterer Graben 1, 8400 Winterthur |
+| AC epilazione mediante laser | Epilazione mediante laser | – Association Suisse d’Esthéticiennes Propriétaires d’Instituts de Beauté (ASEPIB), Rue des Platanes 53, 1752 Villars-sur-Glâne – Associazione Estetiste della Svizzera Italiana (AESI), A Feradign 11, 6678 Lodano– Ästhetik Verband Schweiz (AVS), Freiburgstrasse 19, 3150 Schwarzenburg– CarolineSaintPierre Medizinische Kosmetik-Fachschulen, Freie Strasse 17, 4001 Basilea– Schweizerische Gesellschaft für medizinische Kosmetik (SGMK), Dorfstrasse 19a, 6340 Baar– Laserschule Schweiz GmbH, Leimgrubenweg 9, 4053 Basilea– Schweizerischer Fachverband für Kosmetik (SFK), Bernstrasse‑West 64, 5034 Suhr– Simon Keller AG, Lyssachstrasse 83, 3400 Burgdorf |
+| AC epilazione a luce pulsata ad ampio spettro e non coerente (IPL) | Epilazione mediante luce pulsata ad ampio spettro e non coerente (IPL) | – Association Suisse d’Esthéticiennes Propriétaires d’Instituts de Beauté (ASEPIB), Rue des Platanes 53, 1752 Villars-sur-Glâne– Associazione Estetiste della Svizzera Italiana (AESI), A Feradign 11, 6678 Lodano– Ästhetik Verband Schweiz (AVS), Freiburgstrasse 19, 3150 Schwarzenburg– Schweizerische Gesellschaft für medizinische Kosmetik (SGMK), Dorfstrasse 19a, 6340 Baar– Schweizerischer Fachverband für Kosmetik (SFK), Bernstrasse‑West 64, 5034 Suhr– Simon Keller AG, Lyssachstrasse 83, 3400 Burgdorf |
+| AC trucco permanente e tatuaggi | Rimozione di trucco permanente e di tatuaggi mediante laser, fatto salvo l’allegato 2 numero 2.2 O‑LRNIS | – Association Suisse d’Esthéticiennes Propriétaires d’Instituts de Beauté (ASEPIB), Rue des Platanes 53, 1752 Villars-sur-Glâne– Associazione Estetiste della Svizzera Italiana (AESI), A. Feradign 11, 6678 Lodano– Schweizerische Gesellschaft für medizinische Kosmetik (SGMK), Dorfstrasse 19a, 6340 Baar– Laserschule Schweiz GmbH,, Leimgrubenweg 9, 4053 Basilea |
+| AC pelle e pigmentazione | Trattamento di acne, rughe, cicatrici, iperpigmentazione postinfiammatoria, smagliature, couperose, emangiomi e angiomi stellari di dimensioni pari o inferiori a 3 mm, fatto salvo l’allegato 2 numero 2.2 O-LRNIS | – Association Suisse d’Esthéticiennes Propriétaires d’Instituts de Beauté (ASEPIB), Rue des Platanes 53, 1752 Villars-sur-Glâne– Associazione Estetiste della Svizzera Italiana (AESI), A Feradign 11, 6678 Lodano– Schweizerische Gesellschaft für medizinische Kosmetik (SGMK), Dorfstrasse 19a, 6340 Baar– Laserschule Schweiz GmbH, Leimgrubenweg 9, 4053 Basilea– Schweizerischer Fachverband für Kosmetik (SFK), Bernstrasse‑West 64, 5034 Suhr– Simon Keller AG, Lyssachstrasse 83, 3400 Burgdorf |
+| AC cellulite e cuscinetti di grasso | Trattamento di cellulite e cuscinetti di grasso | – Association Suisse d’Esthéticiennes Propriétaires d’Instituts de Beauté (ASEPIB), Rue des Platanes 53, 1752 Villars-sur-Glâne– Associazione Estetiste della Svizzera Italiana (AESI), A. Feradign 11, 6678 Lodano– Schweizerische Gesellschaft für medizinische Kosmetik (SGMK), Dorfstrasse 19a, 6340 Baar– Laserschule Schweiz GmbH, Leimgrubenweg 9, 4053 Basilea |
 | AC onicomicosi | Trattamento di onicomicosi |  |
 
 - 2. Gli AC contengono i dati seguenti:
@@ -78,7 +78,6 @@ Allegato
 - c. data di nascita della persona che ha conseguito l’AC;
 - d. trattamento autorizzato secondo l’allegato numero 1 della presente ordinanza e dell’allegato 2 numero 1 O-LRNIS;
 - e. nome dell’organo d’esame secondo l’allegato numero 1;
-- f. data e sede dell’esame.
+- f. data e sede dell’esame
 
 [^1]: RS 814.711
-[^2]: La designazione dell’organo d’esame è stata adattata in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512). Di detta modifica è tenuto conto in tutto il presente testo.
