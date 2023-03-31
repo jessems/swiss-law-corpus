@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "941"
 title: "Altersbetreuungs- und Pflegegesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/941/versions/2126/show_as_json"
+version: "2023-04-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/941/versions/3601/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4172"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Altersbetreuungs- und Pflegegesetz
 
 (APG)
 
-Vom 16.11.2017 (Stand 01.01.2018)
+Vom 16.11.2017 (Stand 01.04.2023)
 
 Der Landrat,
 
@@ -232,6 +232,7 @@ beschliesst:[^2]
 
 - a. Art, Umfang und Abgeltung der Leistungen;
 - b. die Genehmigung der Tarife, welche den Bezügerinnen und Bezügern der Leistungen verrechnet werden;
+- b<sup>bis</sup>. \* allfällige Taxzuschläge für besondere Angebote wie Demenzbetreuung oder Palliative Care;
 - c. die Qualitätsanforderungen und Qualitätskontrollstellen;
 - d. die Mitwirkung, die Information und die Aufsicht der Gemeinden und Versorgungsregionen;
 - e. die Sanktionen bei Nichteinhaltung der Leistungsvereinbarung.
@@ -306,7 +307,7 @@ beschliesst:[^2]
 
 <sup>1</sup> Der Aufenthalt in Angeboten für betreutes Wohnen ändert die Zuständigkeit für die Ausrichtungen von Beiträgen an Pflegeleistungen, Zusatzbeiträgen gemäss Ergänzungsleistungsgesetz zur AHV und IV[^7] sowie von Gemeindebeiträgen nach § 40 nicht.
 
-<sup>2</sup> Diese Regelung gilt während 5 Jahren ab Niederlassung in der Gemeinde, in welcher sich das Angebot für betreutes Wohnen befindet. Nach Ablauf dieser Frist ist die Niederlassungsgemeinde zuständig.
+<sup>2</sup> Diese Regelung gilt während 5 Jahren ab Wohnsitznahme in der Gemeinde, in welcher sich das Angebot für betreutes Wohnen befindet. Nach Ablauf dieser Frist ist die Wohngemeinde zuständig. \*
 
 ## 4.4 Stationäre Angebote
 
@@ -359,7 +360,7 @@ beschliesst:[^2]
 
 <sup>1</sup> Die Gemeinde richtet Bewohnerinnen und Bewohnern, deren Einkommen und Barvermögen unter Berücksichtigung allfälliger Ergänzungsleistungen sowie allfälliger Zusatzbeiträge gemäss Ergänzungsleistungsgesetz zur AHV und IV[^10] nicht ausreicht, rückzahlbare Beiträge zur Deckung der Heimkosten aus.
 
-<sup>2</sup> Zuständig ist die Gemeinde, in welcher die Bewohnerin oder der Bewohner vor dem Heimeintritt sowie gegebenenfalls vor Eintritt in ein Angebot für betreutes Wohnen Niederlassung gehabt hat.
+<sup>2</sup> Zuständig ist die Gemeinde, in welcher die Bewohnerin oder der Bewohner vor dem Heimeintritt ihren oder seinen Wohnsitz gehabt hat. Vorbehalten bleibt § 32. \*
 
 <sup>3</sup> Gemeindebeiträge sind gegenüber Ergänzungsleistungen und Zusatzbeiträgen subsidiär.
 
@@ -432,19 +433,27 @@ GS 2018.005
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/3727)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/16233)
 
 # Änderungstabelle - Nach Beschlussdatum
 
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 16.11.2017 | 01.01.2018 | Erlass | Erstfassung | GS 2018.005 |
+| 16.03.2023 | 01.04.2023 | § 22 Abs. 1, Bst. b<sup>bis</sup>. | eingefügt | GS 2023.036 |
+| 16.03.2023 | 01.04.2023 | § 32 Abs. 2 | geändert | GS 2023.036 |
+| 16.03.2023 | 01.04.2023 | § 40 Abs. 2 | geändert | GS 2023.036 |
+| 16.03.2023 | 01.04.2023 | Anhang 1 | Inhalt geändert | GS 2023.036 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 16.11.2017 | 01.01.2018 | Erstfassung | GS 2018.005 |
+| § 22 Abs. 1, Bst. b<sup>bis</sup>. | 16.03.2023 | 01.04.2023 | eingefügt | GS 2023.036 |
+| § 32 Abs. 2 | 16.03.2023 | 01.04.2023 | geändert | GS 2023.036 |
+| § 40 Abs. 2 | 16.03.2023 | 01.04.2023 | geändert | GS 2023.036 |
+| Anhang 1 | 16.03.2023 | 01.04.2023 | Inhalt geändert | GS 2023.036 |
 
 [^1]: GS 29.276, SGS 100
 [^2]: Vom Landrat mit 4/5-Mehr beschlossen. Referendumsfrist unbenützt abgelaufen am 18. Januar 2018. Mit Verfügung der Landeskanzlei vom 19. Januar 2018 für rechtskräftig erklärt.
