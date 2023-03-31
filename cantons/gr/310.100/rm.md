@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "310.100"
 title: "Anwaltsgesetz"
 lang: "rm"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/48603/rm"
+version: "2023-04-01"
+source: "https://www.lexfind.ch/tolv/242153/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9167"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 310.100
 
 Lescha davart las advocatas ed ils advocats
-dals 14-02-2006 (versiun dals 01-01-2011)
+dals 14-02-2006 (versiun dals 01-04-2023)
 
 Il cussegl grond dal chantun Grischun,
 sa basond sin l'art. 31 da la constituziun chantunala1), suenter avair gì invista da la
@@ -38,7 +38,7 @@ Monopol d'advocatas e d'advocats, excepziuns
 Tgi che sa preschenta sco represchentanta legala u sco represchentant legal davant
 dretgiras, davant autoritads da mediaziun ubain en proceduras d'inquisiziun penala,
 sto esser inscrit en il register chantunal da las advocatas e dals advocats u giudair la
-libra circulaziun tenor la LLCA 4). *
+libra circulaziun tenor la LLCA4). *
 2
 La represchentanza en dispitas da taglia e d'assicuranzas socialas sco er davant la
 derschadra singula u davant il derschader singul en chaussas da scussiun e da
@@ -106,12 +106,12 @@ d'advocata u d'advocat;
 d)
 ella decida davart la liberaziun dal secret professiunal;
 e)
-ella è incumbensada cun l'execuziun da la LLCA 1), uschenavant che questa
+ella è incumbensada cun l'execuziun da la LLCA 5), uschenavant che questa
 lescha na declera betg expressivamain in'autra instanza sco cumpetenta.
 3
 La cumissiun da surveglianza rapporta annualmain al cussegl grond.
 
-1)
+5)
 
 2
 
@@ -122,11 +122,18 @@ Art. 7 *
 Procedura, meds legals
 1
 Uschenavant che questa lescha na cuntegna naginas disposiziuns spezialas, vala la
-lescha davart la giurisdicziun administrativa 1) confurm al senn.
+Lescha davart la giurisdicziun administrativa6) per tut las proceduras davant la
+cumissiun da surveglianza. *
 2
 Cunter decisiuns da la cumissiun da surveglianza po vegnir fatg recurs tar la
 dretgira administrativa. Exceptadas èn decisiuns davart la valitaziun da l'examen
 d'advocatas e d'advocats.
+3
+La cumissiun da surveglianza po decretar decisiuns davart l'examen da notariat en
+il dispositiv. Entaifer 10 dis dapi la communicaziun pon las persunas pertutgadas
+pretender en scrit ina decisiun motivada tar la cumissiun da surveglianza. Dal rest
+vala l'artitgel 48 da la Lescha davart la giurisdicziun administrativa confurm al
+senn. *
 
 3. La patenta d'advocata u d'advocat
 Art. 8
@@ -156,6 +163,20 @@ uschia ch'el sa referescha a la pratica dal dretg federal e chantunal.
 3
 L'examen d'advocatas e d'advocats po vegnir repetì duas giadas. Emprovas
 d'examen en auters chantuns vegnan er quintadas.
+4
+Suenter il termin d'annunzia pon las candidatas ed ils candidats sa retrair mo per
+motivs impurtants. Sch'ellas ed els manchentan l'examen senza motiv suffizient u na
+termineschan betg l'examen senza motiv suffizient, vala l'examen sco betg reussì. *
+5
+Sch'ina persuna engiona durant l'examen, po la cumissiun da surveglianza declerar
+che l'examen na saja betg reussì. *
+6)
+
+DG 370.100
+
+3
+
+310.100
 Art. 10
 Premissas
 1
@@ -164,19 +185,10 @@ a) * possedan il dretg da burgais svizzer u che vivan legalmain en Svizra ed èn
 autorisadas da pratitgar autonomamain in'activitad da gudogn;
 b)
 cumprovan las premissas professiunalas e persunalas che pon vegnir
-ademplidas en quest mument tenor la LLCA 2); e
+ademplidas en quest mument tenor la LLCA7); e
 c)
 han absolvì in praticum d'advocata u d'advocat d'almain in onn sut la
 surveglianza d'ina advocata u d'in advocat en il chantun Grischun.
-1)
-2)
-
-DG 370.100
-CS 935.61
-
-3
-
-310.100
 Art. 11
 Patenta d'advocata u d'advocat, designaziun da la professiun
 1
@@ -204,7 +216,7 @@ Inscripziun
 L'inscripziun en il register chantunal da las advocatas e dals advocats succeda, sche
 l'advocata u l'advocat:
 a)
-cumprova che las premissas professiunalas e persunalas tenor la LLCA 2) èn
+cumprova che las premissas professiunalas e persunalas tenor la LLCA 8) èn
 avant maun;
 b)
 cumprova ch'igl exista d'ina assicuranza da responsabladad cun ina garanzia
@@ -216,6 +228,15 @@ Ils mussaments necessaris per cumprovar las premissas persunalas na dastgan betg
 esser pli vegls che trais mais il mument ch'els vegnan inoltrads a la cumissiun da
 surveglianza.
 
+7)
+8)
+
+4
+
+CS 935.61
+CS 935.61
+
+310.100
 5. Reglas da la professiun e surveglianza disciplinara
 Art. 13
 Applicaziun
@@ -226,15 +247,7 @@ las disposiziuns da la LLCA davart las reglas da la professiun e davart il secre
 professiunal. Er independentamain da lur inscripziun èn ellas ed els suttamess a la
 surveglianza ed a la pussanza disciplinara da la cumissiun da surveglianza; las
 mesiras disciplinaras vegnan applitgadas confurm al senn. *
-2)
-
-4
-
-CS 935.61
-
-310.100
 2
-
 In'activitad d'advocata u d'advocat vegn exequida da quella persuna che dispona
 d'ina patenta d'advocata u d'advocat e che represchenta persunas davant dretgira,
 davant autras autoritads u davant terzas persunas u las cusseglia en dumondas
@@ -270,7 +283,12 @@ Onurari, indemnisaziun
 1
 L'onurari da l'advocata u da l'advocat sa drizza tenor la cunvegna ch'è vegnida
 fatga cun la clientella.
+
+5
+
+310.100
 2
+
 En cas da defensiuns uffizialas e da represchentanzas legalas gratuitas vegn
 l'indemnisaziun da l'advocata u da l'advocat fixada da l'instanza che sa fatschenta
 cun la chaussa, e quai tenor il temp impundì ch'è stà necessari per manar
@@ -280,12 +298,7 @@ Indemnisaziun da partida
 1
 Il dretg da survegnir ina indemnisaziun da partida sa drizza tenor la legislaziun
 davart la giurisdicziun civila, penala ed administrativa.
-
-5
-
-310.100
 2
-
 L'indemnisaziun da partida per ils custs da la represchentanza tras in'advocata u
 tras in advocat en la procedura davant autoritads giudizialas e davant autoritads
 administrativas chantunalas vegn calculada tenor il temp impundì ch'è stà necessari
@@ -298,7 +311,7 @@ Art. 17
 Inscripziun en il register chantunal da las advocatas e dals advocats
 1
 La cumissiun da surveglianza fixescha en il cas singul il cuntegn da l'examen da
-qualificaziun tenor la LLCA1) e dal discurs per examinar las cumpetenzas
+qualificaziun tenor la LLCA9) e dal discurs per examinar las cumpetenzas
 professiunalas tenor la LLCA. Las disposiziuns dal reglament d'examen valan
 confurm al senn.
 
@@ -321,24 +334,24 @@ chaschunan custs spezialmain gronds s'augmenta il rom da taxas a 20 000 francs.
 En cas da denunzias ch'èn absolutamain nunmotivadas pon ils custs da procedura
 vegnir adossads a la persuna che ha fatg la denunzia. *
 
-9. Disposiziuns finalas
-Art. 19 *
-Relaschs executivs
-1
-La regenza relascha las disposiziuns executivas necessarias e – sin dumonda da la
-cumissiun da surveglianza – in reglament d'examen. Ella regla ils detagls da
-l'indemnisaziun da partida sco er l'onurari per la represchentanza legala gratuita e
-per la defensiun uffiziala.
-1)
+9)
 
 6
 
 CS 935.61
 
 310.100
+9. Disposiziuns finalas
+Art. 19 *
+Relaschs executivs
+1
+La Regenza relascha las disposiziuns executivas necessarias e – sin dumonda da la
+cumissiun da surveglianza – in'ordinaziun davart l'examen d'advocata u d'advocat.
+Ella regla ils detagls da l'indemnisaziun da partida sco er l'onurari per la
+represchentanza legala gratuita e per la defensiun uffiziala. *
 Art. 20
 
-Midada dal dretg vertent1)
+Midada dal dretg vertent10)
 
 Art. 21
 Disposiziun transitorica
@@ -352,10 +365,10 @@ Referendum, entrada en vigur
 1
 Questa lescha è suttamessa al referendum facultativ.
 2
-La regenza fixescha il termin da l'entrada en vigur 2) da questa lescha.
+La regenza fixescha il termin da l'entrada en vigur11) da questa lescha.
 
-1)
-2)
+10)
+11)
 
 Las midadas dal dretg vertent na vegnan betg inditgadas.
 Il termin da referendum è scadì ils 24 da matg 2006; messa en vigur cun CR dals 20 da
@@ -382,6 +395,11 @@ Conclus
 16-06-2010
 16-06-2010
 16-06-2010
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
 
 8
 
@@ -401,6 +419,11 @@ Entrada en vigur
 01-01-2011
 01-01-2011
 01-01-2011
+01-04-2023
+01-04-2023
+01-04-2023
+01-04-2023
+01-04-2023
 
 Element
 relasch
@@ -418,6 +441,11 @@ Art. 10 al. 1, a)
 Art. 11a
 Art. 13 al. 1
 Art. 18 al. 3
+Art. 7 al. 1
+Art. 7 al. 3
+Art. 9 al. 4
+Art. 9 al. 5
+Art. 19 al. 1
 
 Modificaziun
 emprima versiun
@@ -435,6 +463,11 @@ midada
 integraziun
 midada
 integraziun
+midada
+integraziun
+integraziun
+integraziun
+midada
 
 Publicaziun en la CUL
 2006, 3313
@@ -443,7 +476,11 @@ Publicaziun en la CUL
 2010, 2550
 2010, 2550
 2010, 2490
--
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
 
 310.100
 
@@ -456,7 +493,11 @@ Art. 3 al. 1
 Art. 4
 Art. 6 al. 2, c)
 Art. 7
+Art. 7 al. 1
+Art. 7 al. 3
 Art. 8 al. 1
+Art. 9 al. 4
+Art. 9 al. 5
 Art. 10 al. 1, a)
 Art. 11a
 Art. 13 al. 1
@@ -464,6 +505,7 @@ Art. 16 al. 2
 Art. 16a
 Art. 18 al. 3
 Art. 19
+Art. 19 al. 1
 
 Conclus
 14-02-2006
@@ -473,7 +515,11 @@ Conclus
 16-06-2010
 16-06-2010
 31-08-2006
+14-06-2022
+14-06-2022
 16-06-2010
+14-06-2022
+14-06-2022
 16-06-2010
 16-06-2010
 16-06-2010
@@ -481,6 +527,7 @@ Conclus
 21-10-2008
 16-06-2010
 21-10-2008
+14-06-2022
 
 Entrada en vigur
 01-07-2006
@@ -490,7 +537,11 @@ Entrada en vigur
 01-01-2011
 01-01-2011
 01-01-2007
+01-04-2023
+01-04-2023
 01-01-2011
+01-04-2023
+01-04-2023
 01-01-2011
 01-01-2011
 01-01-2011
@@ -498,6 +549,7 @@ Entrada en vigur
 01-04-2009
 01-01-2011
 01-04-2009
+01-04-2023
 
 Modificaziun
 emprima versiun
@@ -508,6 +560,10 @@ aboliziun
 midada
 revisiun totala
 midada
+integraziun
+midada
+integraziun
+integraziun
 midada
 integraziun
 midada
@@ -515,6 +571,7 @@ midada
 integraziun
 integraziun
 revisiun totala
+midada
 
 Publicaziun en la CUL
 2010, 2550
@@ -522,7 +579,11 @@ Publicaziun en la CUL
 2010, 2550
 2010, 2550
 2006, 3313
+2023-008
+2023-008
 2010, 2490
--
+2023-008
+2023-008
+2023-008
 
 9
