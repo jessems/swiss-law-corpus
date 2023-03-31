@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/298"
 title: "Ordonnance du 29 avril 2015 sur la lutte contre les maladies transmissibles de l'homme (Ordonnance sur les épidémies, OEp)"
 short: "OEp"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-298-20230101-fr-xml-3.xml"
+version: "2023-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/298/20230401/fr/xml/fedlex-data-admin-ch-eli-cc-2015-298-20230401-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la lutte contre les maladies transmissibles de l’homme
 
 (Ordonnance sur les épidémies, OEp)
 
-du 29 avril 2015 (État le 1<sup>er</sup> janvier 2023)
+du 29 avril 2015 (État le 1<sup>er</sup> avril 2023)
 
 Le Conseil fédéral suisse,
 
@@ -1138,7 +1138,7 @@ Le système d’information se compose:
 - a. du système «déclarations»;
 - b. du module «gestion des contacts».
 
-<sup>2</sup> Le module «gestion des contacts» est un module autonome intégré dans le système d’information et de conduite du Service sanitaire coordonné visé à l’art. 35 de l’ordonnance du 16 décembre 2009 sur les systèmes d’information de l’armée[^40].
+<sup>2</sup> Le module «gestion des contacts» est un module autonome intégré dans le système d’information et de conduite du Service sanitaire coordonné visé à l’art. 35 de l’ordonnance du 16 décembre 2009 sur les systèmes d’information de l’armée et du DDPS[^40].[^41]
 
 <sup>3</sup> Le système «déclarations» contient les données relatives aux observations soumises à déclaration.
 
@@ -1188,7 +1188,7 @@ La saisie des données selon l’al. 1 s’effectue uniquement si les conditions
 Les personnes suivantes ont accès au système «déclarations» lorsque cela est nécessaire à l’accomplissement de leurs tâches selon la LEp:
 
 - a. collaborateurs de la division Maladies transmissibles de l’OFSP;
-- a<sup>bis</sup>.[^41] …
+- a<sup>bis</sup>.[^42] …
 - b. accès en ligne: médecins cantonaux et collaborateurs des services des médecins cantonaux.
 
 <sup>2</sup> Les personnes bénéficiant d’une autorisation d’accès peuvent lire, saisir, muter et effacer des données dans le système «déclarations».
@@ -1203,7 +1203,7 @@ Les personnes suivantes ont accès au module «gestion des contacts» lorsque ce
 
 - a. collaborateurs de la division Maladies transmissibles de l’OFSP;
 - b. accès en ligne: médecins cantonaux et collaborateurs des services des médecins cantonaux;
-- c.[^42] accès en ligne: collaborateurs du bureau du Service sanitaire coordonné et du Service médico-militaire.
+- c.[^43] accès en ligne: collaborateurs du bureau du Service sanitaire coordonné et du Service médico-militaire.
 
 <sup>2</sup> Les personnes bénéficiant d’une autorisation d’accès peuvent lire, saisir, muter et effacer des données dans le module «gestion des contacts».
 
@@ -1217,7 +1217,7 @@ Les personnes suivantes ont accès au module «gestion des contacts» lorsque ce
 
 ###### Art. 96 Sécurité des données
 
-La sauvegarde de la sécurité des données est régie par les art. 20 et 21 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^43].
+La sauvegarde de la sécurité des données est régie par les art. 20 et 21 de l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^44].
 
 ###### Art. 97 Journalisation
 
@@ -1289,7 +1289,7 @@ Les cantons veillent au respect des dispositions suivantes:
 
 <sup>1</sup> Les autorités d’exécution cantonales et fédérales collaborent dans la mesure de leurs compétences respectives, en particulier dans les domaines suivants: la préparation, l’information, le dépistage et la surveillance des maladies, les mesures visant le transport international de personnes et la coopération internationale.
 
-<sup>2</sup> La Confédération et les cantons prennent les dispositions organisationnelles nécessaires pour que la Suisse se conforme aux engagements internationaux découlant du RSI[^44].
+<sup>2</sup> La Confédération et les cantons prennent les dispositions organisationnelles nécessaires pour que la Suisse se conforme aux engagements internationaux découlant du RSI[^45].
 
 ###### Art. 104 Rapports
 
@@ -1328,15 +1328,15 @@ L’OFSP collabore avec les autorités fédérales et cantonales compétentes po
 
 Les ordonnances suivantes sont abrogées:
 
-- 1. ordonnance du 20 novembre 2002 sur la prévention de la maladie de Creutzfeldt-Jakob lors des interventions médico-chirurgicales (OMCJ)[^45];
-- 2. ordonnance du 27 avril 2005 sur la pandémie d’influenza[^46];
-- 3. ordonnance du 17 juin 1974 sur le Service sanitaire de frontière[^47];
-- 4. ordonnance du DFI du 9 décembre 2005 sur les mesures à prendre par le Service sanitaire de frontière[^48];
-- 5. ordonnance du DFI du 15 décembre 2003 sur la prévention de l’introduction de nouvelles maladies infectieuses émergentes[^49];
-- 6. ordonnance du 22 décembre 1976 sur les vaccinations gratuites[^50];
-- 7. ordonnance du 13 janvier 1999 sur la déclaration[^51];
-- 8. ordonnance du 2 décembre 1985 sur l’octroi de subventions pour la lutte contre les maladies[^52];
-- 9. ordonnance du 17 juin 1974 sur le transport et la sépulture de cadavres présentant un danger de contagion ainsi que le transport des cadavres en provenance ou à destination de l’étranger[^53].
+- 1. ordonnance du 20 novembre 2002 sur la prévention de la maladie de Creutzfeldt-Jakob lors des interventions médico-chirurgicales (OMCJ)[^46];
+- 2. ordonnance du 27 avril 2005 sur la pandémie d’influenza[^47];
+- 3. ordonnance du 17 juin 1974 sur le Service sanitaire de frontière[^48];
+- 4. ordonnance du DFI du 9 décembre 2005 sur les mesures à prendre par le Service sanitaire de frontière[^49];
+- 5. ordonnance du DFI du 15 décembre 2003 sur la prévention de l’introduction de nouvelles maladies infectieuses émergentes[^50];
+- 6. ordonnance du 22 décembre 1976 sur les vaccinations gratuites[^51];
+- 7. ordonnance du 13 janvier 1999 sur la déclaration[^52];
+- 8. ordonnance du 2 décembre 1985 sur l’octroi de subventions pour la lutte contre les maladies[^53];
+- 9. ordonnance du 17 juin 1974 sur le transport et la sépulture de cadavres présentant un danger de contagion ainsi que le transport des cadavres en provenance ou à destination de l’étranger[^54].
 
 ###### Art. 108 Dispositions transitoires
 
@@ -1344,7 +1344,7 @@ Les ordonnances suivantes sont abrogées:
 
 <sup>2</sup> Les autorisations de vaccination contre la fièvre jaune restent valables jusqu’à leur échéance, mais elles expirent au plus tard deux ans après l’entrée en vigueur de la présente ordonnance.
 
-###### Art. 108a[^54] Disposition transitoire relative à la modification du 24 août 2022
+###### Art. 108a[^55] Disposition transitoire relative à la modification du 24 août 2022
 
 Les factures groupées visées aux art. 64*h*, al. 1, et 64*j*, al. 1, doivent être transmises à l’autorité cantonale compétente pour la première fois à la fin décembre 2022.
 
@@ -1375,7 +1375,7 @@ Annexe 1
 - 3.
   Elle prend en charge les coûts uniquement dans les cas suivants:
   - a.
-    si les médicaments sont ordonnés par les fournisseurs de prestations au sens de la LAMal[^55] suivants:
+    si les médicaments sont ordonnés par les fournisseurs de prestations au sens de la LAMal[^56] suivants:
     - 1. médecins,
     - 2. hôpitaux;
   - b.
@@ -1444,18 +1444,19 @@ Annexe 2
 [^38]: RS 0.818.61
 [^39]: RS 811.11
 [^40]: RS 510.911
-[^41]: Introduite par le ch. III de l’O du 18 nov. 2020, en vigueur jusqu’au 30 juin 2022 (RO 2020 4733). Abrogée par l’art. 6 de l’O du 30 mars 2022 sur l’arrêt du système de traçage de proximité pour le coronavirus SARS-CoV-2 et du système visant à informer d’une infection possible au coronavirus SARS-CoV-2 lors de manifestations, avec effet au 1er avr. 2022 (RO 2022 207).
-[^42]: Nouvelle teneur selon le ch. II 3 de l’O du 23 sept. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 570).
-[^43]: RS 235.11
-[^44]: RS 0.818.103
-[^45]: [RO 2002 3902]
-[^46]: [RO 2005 2137; 2007 2941; 2011 5227 ch. I 2.9]
-[^47]: [RO 1974 1103; 2003 4837]
-[^48]: [RO 2005 6643]
-[^49]: [RO 2003 4839; 2009 2805]
-[^50]: [RO 1976 2820]
-[^51]: [RO 1999 1092; 2001 3294 ch. II 12; 2003 4841; 2013 3041 ch. I 10]
-[^52]: [RO 1985 1997; 2006 4705 ch. II 83]
-[^53]: [RO 1974 1106; 1991 370 annexe ch. 12; 2007 1469 annexe 4 ch. 48]
-[^54]: Introduit par le ch. I de l’O du 24 août 2022, en vigueur du 1er sept. 2022 au 31 déc. 2023 (RO 2022 467).
-[^55]: RS 832.10
+[^41]: Nouvelle teneur selon l’annexe ch. 9 de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
+[^42]: Introduite par le ch. III de l’O du 18 nov. 2020, en vigueur jusqu’au 30 juin 2022 (RO 2020 4733). Abrogée par l’art. 6 de l’O du 30 mars 2022 sur l’arrêt du système de traçage de proximité pour le coronavirus SARS-CoV-2 et du système visant à informer d’une infection possible au coronavirus SARS-CoV-2 lors de manifestations, avec effet au 1er avr. 2022 (RO 2022 207).
+[^43]: Nouvelle teneur selon le ch. II 3 de l’O du 23 sept. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 570).
+[^44]: RS 235.11
+[^45]: RS 0.818.103
+[^46]: [RO 2002 3902]
+[^47]: [RO 2005 2137; 2007 2941; 2011 5227 ch. I 2.9]
+[^48]: [RO 1974 1103; 2003 4837]
+[^49]: [RO 2005 6643]
+[^50]: [RO 2003 4839; 2009 2805]
+[^51]: [RO 1976 2820]
+[^52]: [RO 1999 1092; 2001 3294 ch. II 12; 2003 4841; 2013 3041 ch. I 10]
+[^53]: [RO 1985 1997; 2006 4705 ch. II 83]
+[^54]: [RO 1974 1106; 1991 370 annexe ch. 12; 2007 1469 annexe 4 ch. 48]
+[^55]: Introduit par le ch. I de l’O du 24 août 2022, en vigueur du 1er sept. 2022 au 31 déc. 2023 (RO 2022 467).
+[^56]: RS 832.10
