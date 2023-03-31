@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "362"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2020-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/362/versions/2533/show_as_json"
+version: "2023-04-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/362/versions/4310/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2684"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Bundesgesetz über die Krankenversicherung
 
 (EG KVG)
 
-Vom 25.03.1996 (Stand 01.01.2020)
+Vom 25.03.1996 (Stand 01.04.2023)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
@@ -23,15 +23,15 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 ###### § 1 Geltungsbereich
 
-<sup>1</sup> Dieses Gesetz regelt die Einführung des Bundesgesetzes vom 18. März 1994[^2] über die Krankenversicherung (KVG) und der sich darauf stützenden Bundeserlasse.
+<sup>1</sup> Dieses Gesetz regelt die Einführung des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994[^2] und der sich darauf stützenden Bundeserlasse.
 
 <sup>2</sup> ... \*
 
 ###### § 2 Vollzug durch Dritte
 
-<sup>1</sup> Der Regierungsrat kann Dritte, zum Beispiel die Versicherer und/oder die Ausgleichskasse Basel-Landschaft, mit dem Vollzug von Abschnitt D dieses Gesetzes betrauen.
+<sup>1</sup> Der Regierungsrat kann Dritte, zum Beispiel die Versicherer und/oder die Ausgleichskasse Basel-Landschaft, mit dem Vollzug von Abschnitt 4 dieses Gesetzes betrauen.
 
-<sup>2</sup> Die Übertragung des Vollzugs an die Ausgleichskasse Basel-Landschaft bedarf der Genehmigung des Bundesamtes für Sozialversicherung.
+<sup>2</sup> Die Übertragung des Vollzugs an die Ausgleichskasse Basel-Landschaft bedarf der Genehmigung des Bundesamts für Sozialversicherung.
 
 # 2 Versicherungsobligatorium Krankenpflegeversicherung
 
@@ -53,7 +53,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 <sup>1</sup> Die Krankenversicherer melden der zuständigen Behörde unverzüglich und unaufgefordert diejenigen Versicherten, die wegen ausstehender Prämien oder Kostenbeteiligungen in der obligatorischen Krankenpflegeversicherung betrieben werden. Die Meldung umfasst die im Bundesrecht vorgesehenen Daten. \*
 
-<sup>2</sup> Die Behörde informiert das kantonale Sozialamt über den Eingang der Meldung nach Absatz 1. Sie kann diesem die gemeldeten Daten weitergeben. Das kantonale Sozialamt informiert die kommunale Sozialhilfebehörde. \*
+<sup>2</sup> Die Behörde informiert das kantonale Sozialamt über den Eingang der Meldung nach Abs. 1. Sie kann diesem die gemeldeten Daten weitergeben. Das kantonale Sozialamt informiert die kommunale Sozialhilfebehörde. \*
 
 <sup>3</sup> Die Sozialhilfebehörde berät die ihr gemeldeten Versicherten und unterstützt sie bei Bedürftigkeit gemäss der Sozialhilfegesetzgebung. \*
 
@@ -104,49 +104,49 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 <sup>2</sup> Der Regierungsrat legt fest: \*
 
-- a. \* die Jahresrichtprämien für jede bundesrechtliche Prämienkategorie, wobei diejenige für Erwachsene mindestens 20% unter dem kantonalen Prämiendurchschnitt für die obligatorische Krankenpflegeversicherung liegt;
-- b. \* die Untergrenzen des massgebenden Jahreseinkommens für günstige, wirtschaftliche Verhältnisse von Eltern junger Erwachsener, wobei diese mindestens um den Faktor 2,75 grösser sind als die anspruchsabschliessenden Obergrenzen des massgebenden Jahreinkommens der jeweiligen Berechnungseinheiten.
+- a. \* die Jahresrichtprämien für jede bundesrechtliche Prämienkategorie, wobei diejenige für Erwachsene mindestens 20 % unter dem kantonalen Prämiendurchschnitt für die obligatorische Krankenpflegeversicherung liegt;
+- b. \* die Untergrenzen des massgebenden Jahreseinkommens für günstige, wirtschaftliche Verhältnisse von Eltern junger Erwachsener, wobei diese mindestens um den Faktor 2,75 grösser sind als die anspruchsabschliessenden Obergrenzen des massgebenden Jahreseinkommens der jeweiligen Berechnungseinheiten.
 
 ###### § 9 \* Massgebendes Jahreseinkommen
 
-<sup>1</sup> Das massgebende Jahreseinkommen entspricht dem Zwischentotal der steuerbaren Einkünfte (ohne Einkünfte aus Liegenschaften) vermehrt um \*
+<sup>1</sup> Das massgebende Jahreseinkommen entspricht dem Zwischentotal der steuerbaren Einkünfte (ohne Einkünfte aus Liegenschaften) vermehrt um: \*
 
-- a. das Nettoeinkommen aus nicht selbst bewohnten Liegenschaften,
-- b. 20 Prozent des steuerbaren Vermögens, sowie vermindert um
-- c. geleistete Unterhaltsbeiträge, für die bei der Staatsteuer ein Abzug gewährt wird,
-- d. 5'000 Franken für jedes Kind, für welches bei der Staatssteuer ein Kinderabzug gewährt wird.
+- a. das Nettoeinkommen aus nicht selbst bewohnten Liegenschaften;
+- b. 20 % des steuerbaren Vermögens, sowie vermindert um
+- c. geleistete Unterhaltsbeiträge, für die bei der Staatsteuer ein Abzug gewährt wird;
+- d. CHF 5'000 für jedes Kind, für welches bei der Staatssteuer ein Kinderabzug gewährt wird.
 
-<sup>2</sup> Das Nettoeinkommen aus nicht selbst bewohnten Liegenschaften gemäss Absatz 1 Buchstabe a entspricht den steuerbaren Einkünften aus diesen Liegenschaften abzüglich dem Pauschalabzug für Liegenschaftsunterhaltskosten. \*
+<sup>2</sup> Das Nettoeinkommen aus nicht selbst bewohnten Liegenschaften gemäss Abs. 1 Bst. a entspricht den steuerbaren Einkünften aus diesen Liegenschaften abzüglich dem Pauschalabzug für Liegenschaftsunterhaltskosten. \*
 
 <sup>3</sup> Massgebend ist die rechtskräftige Steuerveranlagung für das Vor-Vorjahr.
 
-<sup>4</sup> Die Personen, die durch die Steuerveranlagung gemäss Absatz 3 als Steuersubjekte erfasst sind, werden zur Berechnung der Prämienverbilligung zusammengefasst (Berechnungseinheit).
+<sup>4</sup> Die Personen, die durch die Steuerveranlagung gemäss Abs. 3 als Steuersubjekte erfasst sind, werden zur Berechnung der Prämienverbilligung zusammengefasst (Berechnungseinheit).
 
-<sup>5</sup> Für Personen, die keine Steuerveranlagung gemäss Absatz 3 haben
+<sup>5</sup> Für Personen, die keine Steuerveranlagung gemäss Abs. 3 haben:
 
-- a. und die die Volljährigkeit erreichen, richten sich das massgebende Jahreseinkommen und die Berechnungseinheit nach den Verhältnissen des Vorjahres,
+- a. und die die Volljährigkeit erreichen, richten sich das massgebende Jahreseinkommen und die Berechnungseinheit nach den Verhältnissen des Vorjahres;
 - b. bestimmt in den übrigen Fällen der Regierungsrat das massgebende Jahreseinkommen und die Berechnungseinheit.
 
 ###### § 9a \* Veränderte Verhältnisse
 
-<sup>1</sup> Hat sich im Vorjahr gegenüber der Steuerveranlagung gemäss § 9 Absatz 3 das massgebende Jahreseinkommen um mehr als 20% oder die personelle Zusammensetzung der Berechnungseinheit verändert, wird die Prämienverbilligung auf Gesuch hin entsprechend angepasst.
+<sup>1</sup> Hat sich im Vorjahr gegenüber der Steuerveranlagung gemäss § 9 Abs. 3 das massgebende Jahreseinkommen um mehr als 20 % oder die personelle Zusammensetzung der Berechnungseinheit verändert, wird die Prämienverbilligung auf Gesuch hin entsprechend angepasst.
 
-<sup>2</sup> Wirkt sich das Gesuch auf die Prämienverbilligung einer anderen Person aus, ist deren Prämienverbilligung von Amtes wegen und unter Wahrung deren Verfahrensrechte anzupassen.
+<sup>2</sup> Wirkt sich das Gesuch auf die Prämienverbilligung einer anderen Person aus, ist deren Prämienverbilligung von Amts wegen und unter Wahrung deren Verfahrensrechte anzupassen.
 
 ###### § 9b \* Beginn und Ende des Anspruchs
 
 <sup>1</sup> Der Anspruch auf Prämienverbilligung beginnt und endet mit dem Kalenderjahr.
 
-<sup>2</sup> Er endet während des Kalenderjahres
+<sup>2</sup> Er endet während des Kalenderjahres:
 
-- a. bei Wegzug ins Ausland,
+- a. bei Wegzug ins Ausland;
 - b. bei Tod einer Person, die eine Berechnungseinheit gebildet hat.
 
 ###### § 9c \* Verwirkung
 
 <sup>1</sup> Gesuche um Prämienverbilligung sind bis Ende des Anspruchsjahres einzureichen, ansonsten der Anspruch verwirkt.
 
-<sup>2</sup> Antragsformulare für Prämienverbilligung, die von Amtes wegen oder auf Gesuch hin zugestellt worden sind, sind innerhalb eines Jahres seit Zustellung einzureichen, ansonsten der Anspruch verwirkt.
+<sup>2</sup> Antragsformulare für Prämienverbilligung, die von Amts wegen oder auf Gesuch hin zugestellt worden sind, sind innerhalb 1 Jahres seit Zustellung einzureichen, ansonsten der Anspruch verwirkt.
 
 ###### § 10 \* …
 
@@ -186,7 +186,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 ###### § 13 Rückerstattungen
 
-<sup>1</sup> Zu Unrecht ausgerichtete Leistungen sind zurückzuerstatten. Das Verfahren richtet sich nach den Bestimmungen des Bundesgesetzes vom 6. Oktober 2000[^5] über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG). \*
+<sup>1</sup> Zu Unrecht ausgerichtete Leistungen sind zurückzuerstatten. Das Verfahren richtet sich nach den Bestimmungen des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG) vom 6. Oktober 2000[^5]. \*
 
 <sup>2</sup> Kleinbeträge werden nicht zurückerstattet. Der Regierungsrat legt die Grenze fest. \*
 
@@ -208,20 +208,20 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 ###### § 15a \* Finanzierung von Pflegeleistungen durch die Gemeinde
 
-<sup>1</sup> Bei Pflegeleistungen nach der Krankenversicherungsgesetzgebung, ausgenommen bei Leistungen der Akut- und Übergangspflege, übernimmt die Niederlassungsgemeinde die Differenz zwischen den anrechenbaren Kosten der Pflegeleistungen und dem Beitrag der obligatorischen Krankenversicherung abzüglich des Anteils der versicherten Person. \*
+<sup>1</sup> Bei Pflegeleistungen nach der Krankenversicherungsgesetzgebung, ausgenommen bei Leistungen der Akut- und Übergangspflege, übernimmt die Gemeinde die Differenz zwischen den anrechenbaren Kosten der Pflegeleistungen und dem Beitrag der obligatorischen Krankenversicherung abzüglich des Anteils der versicherten Person. \*
+
+<sup>1<sup>bis</sup></sup> Zuständig ist unter Vorbehalt von § 32 des Altersbetreuungs- und Pflegegesetzes[^6]: \*
+
+- a. bei ambulanten Pflegeleistungen die Gemeinde, in welcher die versicherte Person ihren Wohnsitz hat;
+- b. bei stationären Pflegeleistungen die Gemeinde, in welcher die versicherte Person vor dem Heimeintritt ihren Wohnsitz hatte.
 
 <sup>2</sup> Die Beiträge der Gemeinde werden an den Leistungserbringer ausgerichtet und können pauschaliert werden.
 
-###### § 15b \* Finanzierte Leistungen
+###### § 15b \* Finanzierung von Pflegeleistungen durch den Kanton \*
 
-<sup>1</sup> Die Beiträge der Gemeinde nach § 15a erstrecken sich auf ambulante und stationäre Pflegeleistungen, welche zur Deckung des Bedarfs der Bevölkerung erforderlich sind.
+<sup>1</sup> … \*
 
-<sup>2</sup> Die Gemeinde finanziert die Pflegeleistungen von:
-
-- a. \* Spitex-Organisationen mit Betriebsbewilligung und Pflegefachpersonen mit Bewilligung zur selbständigen Berufsausübung des Kantons;
-- a.<sup>bis</sup> \* Spitex-Organisationen und Pflegefachpersonen mit Bewilligung eines anderen Kantons, wenn sich die versicherte Person vorübergehend dort aufhält;
-- b. Pflegeheimen und Spitälern, die auf der Pflegeheimliste des Kantons aufgeführt sind;
-- c. anderen Pflegeheimen und Spitälern, jedoch höchstens mit demjenigen Betrag, den die Gemeinde bei einem Aufenthalt in einem Pflegeheim oder Spital, welches auf der Pflegeheimliste des Kantons aufgeführt ist, ausrichten würde.
+<sup>2</sup> … \*
 
 <sup>3</sup> Bei Personen, die in Heimen leben, welche über eine Anerkennung nach dem Behindertenhilfegesetz verfügen, werden die Beiträge nach § 15a durch den Kanton übernommen. \*
 
@@ -233,22 +233,40 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 <sup>3</sup> Der Regierungsrat regelt die Einzelheiten.
 
-###### § 15c \* Anrechenbare Normkosten der Pflegeleistungen
+###### § 15c \* Anrechenbare Kosten von ambulanten Pflegeleistungen \*
 
-<sup>1</sup> Der Regierungsrat legt periodisch, mindestens alle 4 Jahre, nach Anhörung der Gemeinden und der Leistungserbringer die anrechenbaren Normkosten der Pflegeleistungen pro Leistungskategorie kantonsweit einheitlich fest.
+<sup>1</sup> Der Regierungsrat legt periodisch, mindestens alle 4 Jahre, nach Anhörung der Gemeinden und der Leistungserbringer die anrechenbaren Kosten für ambulante Pflegeleistungen pro Leistungskategorie kantonsweit einheitlich fest (Normkosten). \*
 
-<sup>2</sup> Die anrechenbaren Normkosten decken die Kosten der Pflegeleistungen, an welche die obligatorische Krankenpflegeversicherung nach der Bundesgesetzgebung einen Beitrag leistet, unter Berücksichtigung einer wirksamen, zweckmässigen und wirtschaftlichen Leistungserbringung.
+<sup>2</sup> Die Normkosten decken die Kosten der ambulanten Pflegeleistungen nach der Krankenversicherungsgesetzgebung unter Berücksichtigung einer wirksamen, zweckmässigen und wirtschaftlichen Leistungserbringung. \*
 
-<sup>3</sup> Die zuständige Direktion kann zum Zweck der Ermittlung der anrechenbaren Normkosten bei den Leistungserbringern Daten erheben und Betriebsvergleiche durchführen.
+<sup>3</sup> Die zuständige Direktion kann zum Zweck der Ermittlung der Normkosten bei den Leistungserbringern Daten erheben und Betriebsvergleiche durchführen. \*
+
+###### § 15c<sup>bis</sup> \* Anrechenbare Kosten von stationären Pflegeleistungen
+
+<sup>1</sup> Die Versorgungsregionen gemäss Altersbetreuungs- und Pflegegesetz legen periodisch, mindestens alle 2 Jahre, nach Anhörung der Leistungserbringer die anrechenbaren Kosten der Pflegeleistungen für diejenigen stationären Pflegeeinrichtungen fest, mit denen sie eine Leistungsvereinbarung abgeschlossen haben.
+
+<sup>2</sup> Für die Festlegung der anrechenbaren Kosten von Leistungserbringern, welche mit mehreren Versorgungsregionen eine Leistungsvereinbarung abgeschlossen haben, ist diejenige Versorgungsregion zuständig, in welcher der Leistungserbringer seinen Betriebsstandort hat.
+
+<sup>3</sup> Die anrechenbaren Kosten decken die Kosten der stationären Pflegeleistungen nach der Krankenversicherungsgesetzgebung unter Berücksichtigung einer wirksamen, zweckmässigen und wirtschaftlichen Leistungserbringung.
+
+<sup>4</sup> Zum Zweck der Ermittlung der anrechenbaren Kosten stellt der Kanton den Versorgungsregionen jeweils die Daten zur Verfügung, die er gestützt auf §§ 13 und 14 des Altersbetreuungs- und Pflegegesetzes[^7] erhoben hat.
+
+<sup>5</sup> Eine Neufestlegung der anrechenbaren Kosten erfolgt mindestens 3 Monate im Voraus auf den Beginn eines Kalenderjahres.
+
+###### § 15c<sup>ter</sup> \* Finanzierung von Pflegeleistungen in ausserkantonalen Pflegeheimen
+
+<sup>1</sup> Bei einem Aufenthalt in einem ausserkantonalen Pflegeheim leistet die Gemeinde einen Beitrag gemäss § 15a nach der Regelung des Standortkantons des Pflegeheims, jedoch höchstens zu demjenigen Betrag, den sie bei einem Aufenthalt im Pflegeheim mit den höchsten anrechenbaren Kosten im Kanton übernehmen würde.
+
+<sup>2</sup> Sofern die Gemeinde der versicherten Person zum Zeitpunkt des Heimeintritts keinen Pflegeheimplatz im Kanton zur Verfügung stellen kann, leistet sie einen Beitrag gemäss § 15a nach der Regelung des Standortkantons des Pflegeheims.
 
 ###### § 15d \* Kostenanteil der versicherten Person
 
-<sup>1</sup> Der Kostenanteil der versicherten Person entspricht
+<sup>1</sup> Der Kostenanteil der versicherten Person entspricht:
 
 - a. bei stationären Pflegeleistungen dem höchsten Anteil nach der Bundesgesetzgebung;
 - b. bei ambulanten Pflegeleistungen der Hälfte des höchsten Anteils nach der Bundesgesetzgebung.
 
-<sup>2</sup> Der Kostenanteil der versicherten Person darf im Einzelfall die anrechenbaren Normkosten abzüglich des Beitrags der obligatorischen Krankenpflegeversicherung nicht übersteigen.
+<sup>2</sup> Der Kostenanteil der versicherten Person darf im Einzelfall die anrechenbaren Kosten abzüglich des Beitrags der obligatorischen Krankenpflegeversicherung nicht übersteigen. \*
 
 <sup>3</sup> Bei Kindern bis zum vollendeten 18. Altersjahr wird kein Kostenanteil erhoben.
 
@@ -256,7 +274,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 <sup>1</sup> Die Leistungen der Akut- und Übergangspflege erfolgen im Anschluss an einen Akutspitalaufenthalt während längstens 2 Wochen unter folgenden Voraussetzungen:
 
-- a. medizinische Notwendigkeit begründet durch einen vorübergehend erhöhten Pflegebedarf;
+- a. medizinische Notwendigkeit, begründet durch einen vorübergehend erhöhten Pflegebedarf;
 - b. keine Notwendigkeit eines Aufenthalts in einer Rehabilitationsklinik oder einer geriatrischen Abteilung eines Spitals;
 - c. Überweisung durch einen Spitalarzt mit einem Zeugnis, aus dem der Pflegebedarf und die erforderlichen Pflegemassnahmen hervorgehen.
 
@@ -266,17 +284,17 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 ###### § 16 Änderung bisherigen Rechts
 
-<sup>1</sup> Die Verwaltungsprozessordnung vom 16. Dezember 1993[^6] wird wie folgt geändert: ...[^7]
+<sup>1</sup> Die Verwaltungsprozessordnung vom 16. Dezember 1993[^8] wird wie folgt geändert: ...[^9]
 
-<sup>2</sup> Das Spitalgesetz vom 24. Juni 1976[^8] wird wie folgt geändert: ...[^9]
+<sup>2</sup> Das Spitalgesetz vom 24. Juni 1976[^10] wird wie folgt geändert: ...[^11]
 
-<sup>3</sup> Das Schulgesetz vom 26. April 1979[^10] wird wie folgt geändert: ...[^11]
+<sup>3</sup> Das Schulgesetz vom 26. April 1979[^12] wird wie folgt geändert: ...[^13]
 
 ###### § 17 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Gesetz vom 18. Mai 1989[^12] über die Krankenpflegeversicherung (GKV) wird aufgehoben.
+<sup>1</sup> Das Gesetz vom 18. Mai 1989[^14] über die Krankenpflegeversicherung (GKV) wird aufgehoben.
 
-<sup>2</sup> Das Dekret vom 5. Juni 1989[^13] über die Krankenpflegeversicherung (DKV) wird aufgehoben.
+<sup>2</sup> Das Dekret vom 5. Juni 1989[^15] über die Krankenpflegeversicherung (DKV) wird aufgehoben.
 
 ###### § 17a \* …
 
@@ -284,15 +302,19 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 <sup>1</sup> Für Forderungen der Versicherer, für welche gemäss Übergangsbestimmung zur Änderung des Bundesgesetzes über die Krankenversicherung vom 19. März 2010 der Leistungsaufschub bestehen bleibt, gilt § 6b während 6 Monaten ab dem Inkrafttreten weiter, sofern die sozialhilferechtliche Unterstützung im Jahr 2011 entstanden ist.
 
+###### § 17c \* Übergangsbestimmung betreffend Mehrkosten in der Pflege infolge der Covid-19-Epidemie
+
+<sup>1</sup> Bei der erstmaligen Festlegung der anrechenbaren Kosten der Pflegeleistungen gemäss § 15c<sup>bis</sup> berücksichtigen die Versorgungsregionen die Mehrkosten, die den einzelnen stationären Pflegeeinrichtungen in den Jahren 2020 und 2021 infolge der Covid-19-Epidemie entstanden sind. Diese Mehrkosten werden in Form eines zeitlich befristeten Zuschlags zu den anrechenbaren Kosten abgegolten.
+
 ###### § 18 Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz tritt am 1. Januar 1996 in Kraft. Es untersteht der nachträglichen Volksabstimmung innert 6 Monaten gemäss § 63 Absatz 4 der Kantonsverfassung vom 17. Mai 1984[^14].
+<sup>1</sup> Dieses Gesetz tritt am 1. Januar 1996 in Kraft. Es untersteht der nachträglichen Volksabstimmung innert 6 Monaten gemäss § 63 Abs. 4 der Kantonsverfassung vom 17. Mai 1984[^16].
 
 GS 32.474
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/6096)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/24261)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -359,6 +381,20 @@ GS 32.474
 | 16.11.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | GS 2018.005 |
 | 31.10.2019 | 01.01.2020 | § 8 Abs. 3 | geändert | GS 2020.001 |
 | 31.10.2019 | 01.01.2020 | Anhang 1 | Inhalt geändert | GS 2020.001 |
+| 16.03.2023 | 01.04.2023 | § 15a Abs. 1 | geändert | GS 2023.036 |
+| 16.03.2023 | 01.04.2023 | § 15a Abs. 1<sup>bis</sup> | eingefügt | GS 2023.036 |
+| 16.03.2023 | 01.04.2023 | § 15b | Titel geändert | GS 2023.036 |
+| 16.03.2023 | 01.04.2023 | § 15b Abs. 1 | aufgehoben | GS 2023.036 |
+| 16.03.2023 | 01.04.2023 | § 15b Abs. 2 | aufgehoben | GS 2023.036 |
+| 16.03.2023 | 01.04.2023 | § 15c | Titel geändert | GS 2023.036 |
+| 16.03.2023 | 01.04.2023 | § 15c Abs. 1 | geändert | GS 2023.036 |
+| 16.03.2023 | 01.04.2023 | § 15c Abs. 2 | geändert | GS 2023.036 |
+| 16.03.2023 | 01.04.2023 | § 15c Abs. 3 | geändert | GS 2023.036 |
+| 16.03.2023 | 01.04.2023 | § 15c<sup>bis</sup> | eingefügt | GS 2023.036 |
+| 16.03.2023 | 01.04.2023 | § 15c<sup>ter</sup> | eingefügt | GS 2023.036 |
+| 16.03.2023 | 01.04.2023 | § 15d Abs. 2 | geändert | GS 2023.036 |
+| 16.03.2023 | 01.04.2023 | § 17c | eingefügt | GS 2023.036 |
+| 16.03.2023 | 01.04.2023 | Anhang 1 | Inhalt geändert | GS 2023.036 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -411,32 +447,48 @@ GS 32.474
 | Titel 5 | 09.12.2010 | 01.01.2011 | eingefügt | GS 37.481 |
 | § 15a | 09.12.2010 | 01.01.2011 | eingefügt | GS 37.481 |
 | § 15a Abs. 1 | 16.11.2017 | 01.01.2018 | geändert | GS 2018.005 |
+| § 15a Abs. 1 | 16.03.2023 | 01.04.2023 | geändert | GS 2023.036 |
+| § 15a Abs. 1<sup>bis</sup> | 16.03.2023 | 01.04.2023 | eingefügt | GS 2023.036 |
 | § 15b | 09.12.2010 | 01.01.2011 | eingefügt | GS 37.481 |
+| § 15b | 16.03.2023 | 01.04.2023 | Titel geändert | GS 2023.036 |
+| § 15b Abs. 1 | 16.03.2023 | 01.04.2023 | aufgehoben | GS 2023.036 |
+| § 15b Abs. 2 | 16.03.2023 | 01.04.2023 | aufgehoben | GS 2023.036 |
 | § 15b Abs. 2, Bst. a. | 16.11.2017 | 01.01.2018 | geändert | GS 2018.005 |
 | § 15b Abs. 2, Bst. a.<sup>bis</sup> | 16.11.2017 | 01.01.2018 | eingefügt | GS 2018.005 |
 | § 15b Abs. 3 | 16.11.2017 | 01.01.2018 | eingefügt | GS 2018.005 |
 | § 15b<sup>bis</sup> | 16.11.2017 | 01.01.2018 | eingefügt | GS 2018.005 |
 | § 15c | 09.12.2010 | 01.01.2011 | eingefügt | GS 37.481 |
+| § 15c | 16.03.2023 | 01.04.2023 | Titel geändert | GS 2023.036 |
+| § 15c Abs. 1 | 16.03.2023 | 01.04.2023 | geändert | GS 2023.036 |
+| § 15c Abs. 2 | 16.03.2023 | 01.04.2023 | geändert | GS 2023.036 |
+| § 15c Abs. 3 | 16.03.2023 | 01.04.2023 | geändert | GS 2023.036 |
+| § 15c<sup>bis</sup> | 16.03.2023 | 01.04.2023 | eingefügt | GS 2023.036 |
+| § 15c<sup>ter</sup> | 16.03.2023 | 01.04.2023 | eingefügt | GS 2023.036 |
 | § 15d | 09.12.2010 | 01.01.2011 | eingefügt | GS 37.481 |
+| § 15d Abs. 2 | 16.03.2023 | 01.04.2023 | geändert | GS 2023.036 |
 | § 15e | 09.12.2010 | 01.01.2011 | eingefügt | GS 37.481 |
 | § 17a | 01.12.2011 | 01.07.2011 | aufgehoben | GS 37.823 |
 | § 17b | 01.12.2011 | 01.07.2011 | totalrevidiert | GS 37.823 |
+| § 17c | 16.03.2023 | 01.04.2023 | eingefügt | GS 2023.036 |
 | Anhang 1 | 08.05.2014 | 01.01.2015 | Name und Inhalt geändert | GS 2014.078 |
 | Anhang 1 | 23.10.2014 | 16.03.2015 | Inhalt geändert | GS 2015.016 |
 | Anhang 1 | 16.11.2017 | 01.01.2018 | Inhalt geändert | GS 2018.005 |
 | Anhang 1 | 31.10.2019 | 01.01.2020 | Inhalt geändert | GS 2020.001 |
+| Anhang 1 | 16.03.2023 | 01.04.2023 | Inhalt geändert | GS 2023.036 |
 
 [^1]: In der Volksabstimmung vom 9. Juni 1996 angenommen.
 [^2]: SR 832.10
 [^3]: SR 836.2
 [^4]: SR 832.102.2
 [^5]: SR 830.1
-[^6]: GS 31.847, SGS 271
-[^7]: GS 32.477
-[^8]: GS 26.187, SGS 930
+[^6]: SGS 941
+[^7]: SGS 941
+[^8]: GS 31.847, SGS 271
 [^9]: GS 32.477
-[^10]: GS 27.169, SGS 640
-[^11]: GS 32.478
-[^12]: GS 30.160, SGS 362
-[^13]: GS 30.166, SGS 362.1
-[^14]: GS 29.276, SGS 100
+[^10]: GS 26.187, SGS 930
+[^11]: GS 32.477
+[^12]: GS 27.169, SGS 640
+[^13]: GS 32.478
+[^14]: GS 30.160, SGS 362
+[^15]: GS 30.166, SGS 362.1
+[^16]: SGS 100
