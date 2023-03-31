@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "210.300"
 title: "Notariatsgesetz"
 lang: "rm"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/49216/rm"
+version: "2023-04-01"
+source: "https://www.lexfind.ch/tolv/242142/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9281"
 format: "pdf"
 ---
@@ -12,11 +12,11 @@ format: "pdf"
 210.300
 
 Lescha davart il notariat * (LNot)
-dals 18-10-2004 (versiun dals 01-01-2017)
+dals 18-10-2004 (versiun dals 01-04-2023)
 
 Il cussegl grond dal chantun Grischun,
 sa basond sin l'art. 31 da la constituziun chantunala1),
-suenter avair gì invista da la missiva da la regenza dals 18 da matg 2004 2),
+suenter avair gì invista da la missiva da la regenza dals 18 da matg 20042),
 concluda:
 
 1. Disposiziuns generalas
@@ -137,9 +137,11 @@ f)
 tractar accusaziuns e recurs cunter las persunas da notariat;
 g)
 avrir e realisar inquisiziuns disciplinaras sco er ordinar mesiras disciplinaras;
-h)
-communitgar recumandaziuns e dar scleriments davart fatgs dal dretg notarial
-ch'èn d'impurtanza generala.
+h) * communitgar recumandaziuns e dar scleriments davart fatgs dal dretg notarial
+ch'èn d'impurtanza generala;
+i) * liquidar las incumbensas che pertutgan la legalisaziun electronica e la
+documentaziun electronica e che n'èn betg vegnidas attribuidas ad in'autra
+autoritad.
 3
 La cumissiun da notariat rapporta annualmain al cussegl grond.
 Art. 6
@@ -178,7 +180,7 @@ a) * che ha ina funcziun cumplaina tar la confederaziun, tar il chantun, tar ina
 regiun u tar ina vischnanca;
 b)
 ch'è engaschà tar ina interpresa suttamessa a la lescha federala davart las
-bancas1) u ch'è participà essenzialmain ad ina tala.
+bancas3) u ch'è participà essenzialmain ad ina tala.
 2
 Naginas incumpatibilitads tenor l'alinea 1 litera a n'existan tar las administraturas e
 tar ils administraturs dal register funsil.
@@ -188,10 +190,16 @@ Art. 9 *
 Procedura, meds legals
 1
 Uschenavant che questa lescha na cuntegna naginas disposiziuns spezialas, vala la
-lescha davart la giurisdicziun administrativa 2) confurm al senn.
+Lescha davart la giurisdicziun administrativa4) per tut las proceduras davant la
+Cumissiun da notariat. *
 2
 Cunter decisiuns da la cumissiun da notariat, cun excepziun da quellas tenor
 l'artitgel 10 alinea 2, po vegnir fatg recurs tar la dretgira administrativa.
+3
+La Cumissiun da notariat po decretar decisiuns davart l'examen da notariat en il
+dispositiv. Entaifer 10 dis dapi la communicaziun pon las persunas pertutgadas
+pretender en scrit ina decisiun motivada tar la Cumissiun da notariat. L'artitgel 48 da
+la Lescha davart la giurisdicziun administrativa vala confurm al senn. *
 
 2. Notaras patentadas e notars patentads
 Art. 10
@@ -206,6 +214,23 @@ l'attest da qualificaziun per persunas da notariat.
 3
 Tgi che na reussescha la terza giada betg l'examen, na po betg pli vegnir admess ad
 in ulteriur examen.
+4
+Suenter il cumenzament pon ils examens vegnir interruts mo per motivs
+impurtants. Sch'in examen vegn interrut senza motiv suffizient, vala el sco betg
+reussì. *
+5
+Sch'ina persuna engiona durant l'examen, po la Cumissiun da notariat declerar che
+l'examen na saja betg reussì. *
+
+3)
+4)
+
+4
+
+CS 952.0
+DG 370.100
+
+210.300
 Art. 11
 Attest da qualificaziun
 1
@@ -222,22 +247,11 @@ b)
 posseda il dretg da burgais svizzer u ina permissiun da domicil;
 c)
 è domiciliada en ina vischnanca grischuna;
-1)
-2)
-
-4
-
-CS 952.0
-DG 370.100
-
-210.300
 d)
-e)
-
 ha ina buna reputaziun e garantescha in'administraziun conscienziusa da
 l'uffizi;
+e)
 na demussa nagins motivs d'incumpatibilitad.
-
 Art. 13
 Entrada en uffizi
 1
@@ -265,7 +279,7 @@ Retratga da la patenta
 La patenta da notariat po vegnir retratga:
 a)
 tras in'ordinaziun d'ina derschadra u d'in derschader tenor il cudesch penal
-svizzer1);
+svizzer5);
 b)
 tras in'ordinaziun administrativa da la cumissiun da notariat, sch'i dat in cas
 tenor l'artitgel 14 alinea 2 e sche la persuna da notariat na vul betg renunziar a
@@ -273,7 +287,13 @@ sia patenta;
 c)
 tras ina mesira disciplinara da la cumissiun da notariat tenor
 l'artitgel 46 alinea 1.
+5)
 
+CS 311.0
+
+5
+
+210.300
 3. Notaras regiunalas e notars regiunals *
 Art. 16
 Proposta *
@@ -285,15 +305,7 @@ Il territori da cumpetenza sto vegnir circumscrit exactamain en la proposta. *
 3
 La cumissiun regiunala sto cumprovar che la persuna proponida ha las
 qualificaziuns professiunalas e persunalas. *
-1)
-
-CS 311.0
-
-5
-
-210.300
 4
-
 Elegiblas èn mo persunas che adempleschan las pretensiuns da l'artitgel 12 literas b
 fin e, e che san la lingua uffiziala dal territori da cumpetenza respectiv. *
 Art. 16a *
@@ -311,7 +323,7 @@ Art. 16b *
 Indemnisaziun
 1
 Las notaras regiunalas ed ils notars regiunals vegnan indemnisads sur las taxas
-tenor l'ordinaziun davart las taxas da notariat1).
+tenor l'ordinaziun davart las taxas da notariat6).
 2
 Sche la notara regiunala u il notar regiunal è elegì a medem temp sco
 administratura u administratur dal register funsil, vegn ella u el indemnisà sur il
@@ -331,6 +343,14 @@ La cumissiun da notariat organisescha periodicamain curs da scolaziun per notara
 regiunalas e per notars regiunals. La frequentaziun da quests curs è obligatorica per
 tut las notaras regiunalas e per tut ils notars regiunals che n'èn betg notaras
 patentadas u notars patentads. *
+
+6)
+
+6
+
+DG 210.370
+
+210.300
 Art. 18
 Finiziun da l'uffizi
 1
@@ -348,15 +368,7 @@ l'alinea 1 literas a e b. *
 3
 En ils cas da l'alinea 1 litera c communitgescha la cumissiun da notariat ses conclus
 d'introducziun e sias decisiuns a la regenza ed a la regiun respectiva. *
-1)
-
-6
-
-DG 210.370
-
-210.300
 4
-
 Tar la finiziun da l'uffizi ston las actas vegnir consegnadas a la regiun respectiva. *
 
 4. Administraturas ed administraturs dal register funsil
@@ -395,17 +407,18 @@ igl exista in motiv da recusaziun tenor l'artitgel 22;
 b)
 i duai vegnir fatga ina fatschenta illegala, ina fatschenta cunter la morala u ina
 fatschenta nunpussaivla.
+
+7
+
+210.300
 3
+
 La persuna da notariat po refusar ina funcziun d'uffizi, sche:
 a)
 ina realisaziun a temp è difficila per ella e po vegnir garantida en autra moda;
 b)
 in pajament anticipà dals custs ch'ella ha pretendì e ch'è giustifitgà na vegn
 betg prestà.
-
-7
-
-210.300
 Art. 22
 Recusaziun
 1
@@ -434,7 +447,7 @@ direct da la persuna da notariat a la fatschenta da documentaziun u che na
 garanteschan betg in'administraziun objectiva da l'uffizi.
 2
 Per far valair u per contestar in motiv da recusaziun valan las disposiziuns da
-procedura da la lescha davart l'organisaziun giudiziala 1) confurm al senn. *
+procedura da la lescha davart l'organisaziun giudiziala7) confurm al senn. *
 Art. 23
 Directadad
 1
@@ -453,19 +466,19 @@ dretg e cun la buna isanza.
 2
 Ella ha da salvar ils interess da las persunas pertutgadas en moda eguala ed
 objectiva. Ella procura per la garanzia da la buna fai.
-3
-Ella ha da retschertgar las imaginaziuns e las intenziuns da las persunas
-pertutgadas, d'instruir ellas davart il cuntegn vesaivel e davart l'impurtanza da la
-fatschenta sco er da s'engaschar per eliminar cuntradicziuns ed intschertezzas. Ella
-na dastga betg influenzar la libra decisiun da las persunas pertutgadas.
-
-1)
+7)
 
 8
 
 DG 173.000
 
 210.300
+3
+
+Ella ha da retschertgar las imaginaziuns e las intenziuns da las persunas
+pertutgadas, d'instruir ellas davart il cuntegn vesaivel e davart l'impurtanza da la
+fatschenta sco er da s'engaschar per eliminar cuntradicziuns ed intschertezzas. Ella
+na dastga betg influenzar la libra decisiun da las persunas pertutgadas.
 Art. 25
 Registraziun ed archivaziun da las actas
 1
@@ -477,7 +490,7 @@ sco er las agiuntas ed ils mussaments ch'appartegnan a quel.
 
 6. Legalisaziuns
 Art. 26
-Disposiziuns communablas
+Furma da la legalisaziun *
 1
 La furmla da legalisaziun sto vegnir fixada sin quel document, al qual ella serva.
 La persuna da notariat po er elavurar in fegl agiuntà e colliar quel en moda adequata
@@ -488,6 +501,9 @@ la data, sia suttascripziun e ses bul.
 3
 La furmla da legalisaziun è permessa en mintga lingua che la persuna da notariat sa
 suffizientamain.
+4
+La persuna da notariat po emetter legalisaziuns electronicas tenor las prescripziuns
+dal dretg federal. *
 Art. 27
 Suttascripziun, segn a maun
 1
@@ -510,7 +526,11 @@ d'in document preschentà ad ella.
 2
 Il duplicat e l'extract ston cuntegnair ils sbagls da scriver, las eliminaziuns, las
 agiuntas e chaussas sumegliantas dal document preschentà.
+9
+
+210.300
 3
+
 La persuna da notariat menziunescha en la furmla da legalisaziun, sch'il document
 preschentà è in original u betg.
 Art. 29
@@ -520,9 +540,7 @@ Cun la legalisaziun attesta la persuna da notariat, cura e tras tgi ch'in docume
 vegnì preschentà ad ella.
 2
 Dal rest valan l'artitgel 27 alinea 2 e l'artitgel 28 alinea 3.
-9
 
-210.300
 7. Documentaziuns
 Art. 30
 Substituziun d'ina partida
@@ -550,50 +568,56 @@ decleraziun giuridicamain relevanta na saja betg abla da giuditgar, ha ella da r
 l'ulteriura cooperaziun. En cas da dubi po ella far la documentaziun e fixar en la
 furmla ina resalva en connex cun sias percepziuns e cun sias valitaziuns.
 Art. 33
-Leger e suttascriver, unitad da l'act
+
+Documentaziun da decleraziuns da voluntad
+1. unitad da l'act, leger e suttascriver *
 1
-Las partidas che cumparan ston ubain leger sezzas il document public ubain al
-laschar preleger da la persuna da notariat, alura approvar explicitamain e suenter
-suttascriver cun agen maun cun lur num.
+Durant la documentaziun da decleraziuns da voluntad ston tut las persunas
+participadas esser preschentas. La procedura sto vegnir exequida senza interrupziuns
+essenzialas. *
 2
-Durant la documentaziun ston tut las persunas participadas esser preschentas e la
-procedura sto vegnir exequida senza interrupziuns essenzialas.
+Las persunas participadas ston ubain leger sezzas il document public ubain al
+laschar preleger da la persuna da notariat, alura al approvar explicitamain e suenter
+al suttascriver cun agen maun cun lur num. *
 3
 Resalvadas restan furmlas da documentaziun spezialas tenor il dretg federal e tenor
 autras disposiziuns da questa lescha.
-Art. 34
-Documentaziun da decleraziuns da voluntad
-1
-La documentaziun succeda uschia che la persuna da notariat attesta formalmain a
-la fin dal document public che quel saja vegnì fatg enconuschent a las partidas, che
-quel cuntegnia lur voluntad e che quella saja vegnida communitgada a la persuna da
-notariat, sco er ch'il document public saja vegnì suttascrit da las partidas.
-2
-A questa furmla da documentaziun agiunta la persuna da notariat l'indicaziun dal
-lieu, la data, sia suttascripziun e ses bul.
-
 10
 
 210.300
-Art. 35
-Documentaziun da conclus
+Art. 34
+2. furmla da documentaziun *
 1
-La persuna da notariat sto esser preschenta a la radunanza u a la sesida e sto manar
-in protocol sco document public.
+La furmla da documentaziun prevesa che la persuna da notariat attesta formalmain
+a la fin dal document public che quel saja vegnì rendì enconuschent a las partidas,
+che quel cuntegnia lur voluntad e che quella saja vegnida communitgada a la
+persuna da notariat, sco er ch'il document public saja vegnì suttascrit da las partidas.
+A questa conferma agiuntescha la persuna da notariat l'indicaziun dal lieu, la data,
+sia suttascripziun e ses bul. *
 2
-Il protocol sto almain cuntegnair:
-a)
-l'indicaziun dal lieu e da la data da la radunanza u da la sesida;
-b)
-la nominaziun da la parsura u dal parsura, da la protocollista u dal protocollist
-e da las dumbravuschs u dals dumbravuschs;
-c)
-las constataziuns da la parsura u dal parsura davart la convocaziun, davart la
-preschientscha e davart la cumpetenza da decider sco er davart eventualas
-objecziuns cunter la realisaziun;
-d)
-tut ils conclus prendids e tut ils resultats da las votaziuns, uschenavant ch'igl è
-necessari da documentar quels.
+…*
+Art. 35
+
+Documentaziun da fatgs
+1. documentaziun da conclus da radunanzas u da sesidas *
+1
+La persuna da notariat documentescha ils conclus da radunanzas u da sesidas cun
+scriver in protocol sco document public. Ella sto esser preschenta a las radunanzas u
+a las sesidas che vegnan documentadas. *
+1bis
+Conclus da radunanzas u da sesidas, che vegnan prendids per correspundenza u
+cun agid da meds electronics, pon vegnir documentads da la persuna da notariat,
+sche sia participaziun è garantida e sch'il dretg federal permetta questa furma da
+deliberaziun. *
+2
+Il protocol sto cuntegnair almain las indicaziuns che vegnan pretendidas dal dretg
+federal e plinavant las constataziuns da la parsura u dal parsura davart la
+convocaziun, davart la participaziun e davart l'abilitad da decider sco er eventualas
+objecziuns cunter la realisaziun. *
+a) * …
+b) * …
+c) * …
+d) * …
 3
 A quest protocol agiunta la persuna da notariat l'indicaziun dal lieu, la data, sia
 suttascripziun e ses bul.
@@ -601,7 +625,7 @@ suttascripziun e ses bul.
 Ella è autorisada d'elavurar e da suttascriver il document public pir suenter la
 radunanza u suenter la sesida.
 Art. 36
-Autras documentaziuns da fatgs
+2. documentaziun d'auters fatgs *
 1
 La persuna da notariat ha da constatar uschè exactamain sco pussaivel la situaziun
 u l'andament che sto vegnir documentà en in protocol sco document public.
@@ -615,6 +639,10 @@ c)
 la descripziun da l'andament u da la situaziun.
 3
 Dal rest valan l'artitgel 35 alineas 3 e 4.
+
+11
+
+210.300
 Art. 37
 Furma exteriura
 1
@@ -634,12 +662,7 @@ Lingua
 1
 Il document public è permess en mintga lingua che la persuna da notariat sa
 suffizientamain.
-
-11
-
-210.300
 2
-
 La persuna da notariat engascha a quint da la partida respectiva ina translatura
 fidada u in translatur fidà, sche la partida na chapescha betg bain avunda la lingua
 che vegn duvrada en il document public u sch'il document vegn scrit en ina lingua
@@ -674,6 +697,10 @@ document public prelegì.
 Sch'ina partida ha plirs impediments surmenziunads, sto la persuna da notariat
 proceder en moda adattada e consultar persunas cumpetentas en cas da basegn. Per
 talas persunas cumpetentas vala l'artitgel 38 alineas 3 e 4 confurm al senn.
+
+12
+
+210.300
 Art. 40
 Nunvalaivladad
 1
@@ -694,10 +721,6 @@ l'indicaziun dal lieu, la data u la suttascripziun da la persuna da notariat man
 en la furmla da documentaziun.
 2
 Resalvadas restan prescripziuns dal dretg federal.
-
-12
-
-210.300
 Art. 41
 Midadas da documents
 1
@@ -719,7 +742,7 @@ Art. 42
 Dretg penal
 1
 La responsabladad da dretg penal da la persuna da notariat sa drizza tenor las
-prescripziuns dal cudesch penal svizzer1).
+prescripziuns dal cudesch penal svizzer8).
 Art. 43
 Indemnisaziun
 1
@@ -731,33 +754,30 @@ administraturs dal register funsil;
 2. * il chantun tar notaras regiunalas e tar notars regiunals;
 3.
 la vischnanca tar chanzlistas communalas e tar chanzlists communals.
+
+8)
+
+CS 311.0
+
+13
+
+210.300
 2
+
 Dal rest sa drizza la responsabladad da dretg patrimonial tenor las disposiziuns da
-la lescha chantunala davart la responsabladad dal stadi 2). *
+la lescha chantunala davart la responsabladad dal stadi9). *
 3
 Il chantun s'assicurescha cunter pretensiuns d'indemnisaziun che vegnan fatgas
 valair envers el pervia da l'activitad notariala da las persunas da notariat. La
 responsabladad persunala da las persunas da notariat vegn cunassicurada. *
 4
-En l'ordinaziun executiva 3) fixescha la regenza las pretensiuns minimalas decisivas
+En l'ordinaziun executiva10) fixescha la regenza las pretensiuns minimalas decisivas
 per l'assicuranza da tut las persunas da notariat.
 Art. 44
 Annunzia
 1
 Mintgina e mintgin è legitimà d'annunziar a la cumissiun da notariat violaziuns da
 l'obligaziun d'uffizi da persunas da notariat.
-
-1)
-2)
-3)
-
-CS 311.0
-DG 170.050
-DG 210.350
-
-13
-
-210.300
 Art. 45
 Responsabladad disciplinara
 1
@@ -795,6 +815,16 @@ contestà.
 4
 Sche la violaziun da l'obligaziun d'uffizi è in act chastiabel, vala il termin da
 surannaziun pli lung, il qual è previs dal dretg penal.
+
+9)
+10)
+
+14
+
+DG 170.050
+DG 210.350
+
+210.300
 Art. 48
 Purtar nunautorisadamain il titel e pratitgar l'activitad da notariat
 1
@@ -812,10 +842,6 @@ notariat. Ellas importan en il cas singul maximalmain 30 000 francs, vegnan
 calculadas tenor ils custs e tenor la difficultad da la chaussa e ston vegnir pajadas
 ubain da las retschavidras u dals retschaviders da las prestaziuns ubain da las
 persunas pertutgadas.
-
-14
-
-210.300
 Art. 50
 Relaschs executivs
 1
@@ -823,7 +849,7 @@ La regenza relascha las disposiziuns executivas necessarias e – sin dumonda da
 cumissiun da notariat – in reglament d'examen.
 Art. 51
 
-Midada dal dretg vertent1)
+Midada dal dretg vertent11)
 
 Art. 51a *
 Disposiziuns transitoricas
@@ -844,14 +870,10 @@ Referendum, entrada en vigur, dretg transitoric
 1
 Questa lescha è suttamessa al referendum facultativ.
 2
-La regenza fixescha il termin da l'entrada en vigur 2) da questa lescha.
-3
-Per proceduras pendentas davant la cumissiun da notariat sto vegnir applitgà il
-dretg nov. Exceptadas da quai èn proceduras disciplinaras, uschenavant ch'il dretg
-vegl è pli favuraivel per las persunas pertutgadas.
+La regenza fixescha il termin da l'entrada en vigur12) da questa lescha.
 
-1)
-2)
+11)
+12)
 
 Las midadas dal dretg vertent na vegnan betg inditgadas.
 Il termin da referendum è scadì ils 26 da schaner 2005. Entaifer quest termin n'èn vegnids
@@ -859,6 +881,15 @@ inoltrads nagins referendums. Messa en vigur cun CR dals 26 d'avrigl 2005 per il
 2005.
 
 15
+
+210.300
+3
+
+Per proceduras pendentas davant la cumissiun da notariat sto vegnir applitgà il
+dretg nov. Exceptadas da quai èn proceduras disciplinaras, uschenavant ch'il dretg
+vegl è pli favuraivel per las persunas pertutgadas.
+
+16
 
 210.300
 
@@ -901,8 +932,29 @@ Conclus
 13-01-2015
 02-02-2016
 02-02-2016
-
-16
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
 
 Entrada en vigur
 01-01-2005
@@ -942,6 +994,29 @@ Entrada en vigur
 01-01-2016
 01-01-2017
 01-01-2017
+01-04-2023
+01-04-2023
+01-04-2023
+01-04-2023
+01-04-2023
+01-04-2023
+01-04-2023
+01-04-2023
+01-04-2023
+01-04-2023
+01-04-2023
+01-04-2023
+01-04-2023
+01-04-2023
+01-04-2023
+01-04-2023
+01-04-2023
+01-04-2023
+01-04-2023
+01-04-2023
+01-04-2023
+01-04-2023
+01-04-2023
 
 Element
 relasch
@@ -981,6 +1056,29 @@ Art. 48 al. 1
 Art. 51a
 titel dal relasch
 Art. 4 al. 2, c)
+Art. 5 al. 2, h)
+Art. 5 al. 2, i)
+Art. 9 al. 1
+Art. 9 al. 3
+Art. 10 al. 4
+Art. 10 al. 5
+Art. 26
+Art. 26 al. 4
+Art. 33
+Art. 33 al. 1
+Art. 33 al. 2
+Art. 34
+Art. 34 al. 1
+Art. 34 al. 2
+Art. 35
+Art. 35 al. 1
+Art. 35 al. 1bis
+Art. 35 al. 2
+Art. 35 al. 2, a)
+Art. 35 al. 2, b)
+Art. 35 al. 2, c)
+Art. 35 al. 2, d)
+Art. 36
 
 Modificaziun
 emprima versiun
@@ -1020,6 +1118,29 @@ midada
 integraziun
 midada
 midada
+midada
+integraziun
+midada
+integraziun
+integraziun
+integraziun
+midada dal titel
+integraziun
+midada dal titel
+midada
+midada
+midada dal titel
+midada
+aboliziun
+midada dal titel
+midada
+integraziun
+midada
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+midada dal titel
 
 Publicaziun en la CUL
 2006, 3312
@@ -1055,6 +1176,31 @@ Publicaziun en la CUL
 2015-006
 2016-001
 2016-001
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+
+17
 
 210.300
 
@@ -1071,8 +1217,14 @@ Art. 3 al. 2
 Art. 4 al. 2
 Art. 4 al. 2, a)
 Art. 4 al. 2, c)
+Art. 5 al. 2, h)
+Art. 5 al. 2, i)
 Art. 8 al. 1, a)
 Art. 9
+Art. 9 al. 1
+Art. 9 al. 3
+Art. 10 al. 4
+Art. 10 al. 5
 Titel 3.
 Art. 16
 Art. 16 al. 1
@@ -1090,6 +1242,23 @@ Art. 18 al. 3
 Art. 18 al. 4
 Art. 22 al. 1, a)
 Art. 22 al. 2
+Art. 26
+Art. 26 al. 4
+Art. 33
+Art. 33 al. 1
+Art. 33 al. 2
+Art. 34
+Art. 34 al. 1
+Art. 34 al. 2
+Art. 35
+Art. 35 al. 1
+Art. 35 al. 1bis
+Art. 35 al. 2
+Art. 35 al. 2, a)
+Art. 35 al. 2, b)
+Art. 35 al. 2, c)
+Art. 35 al. 2, d)
+Art. 36
 Art. 43 al. 1
 Art. 43 al. 1, 2.
 Art. 43 al. 2
@@ -1097,6 +1266,8 @@ Art. 43 al. 3
 Art. 43 al. 3
 Art. 48 al. 1
 Art. 51a
+
+18
 
 Conclus
 18-10-2004
@@ -1110,8 +1281,14 @@ Conclus
 13-01-2015
 13-01-2015
 02-02-2016
+14-06-2022
+14-06-2022
 13-01-2015
 31-08-2006
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
 13-01-2015
 13-01-2015
 13-01-2015
@@ -1129,6 +1306,23 @@ Conclus
 13-01-2015
 06-12-2006
 31-08-2006
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
+14-06-2022
 05-12-2006
 13-01-2015
 05-12-2006
@@ -1149,8 +1343,14 @@ Entrada en vigur
 01-01-2016
 01-01-2016
 01-01-2017
+01-04-2023
+01-04-2023
 01-01-2016
 01-01-2007
+01-04-2023
+01-04-2023
+01-04-2023
+01-04-2023
 01-01-2016
 01-01-2016
 01-01-2016
@@ -1168,6 +1368,23 @@ Entrada en vigur
 01-01-2016
 01-04-2007
 01-01-2008
+01-04-2023
+01-04-2023
+01-04-2023
+01-04-2023
+01-04-2023
+01-04-2023
+01-04-2023
+01-04-2023
+01-04-2023
+01-04-2023
+01-04-2023
+01-04-2023
+01-04-2023
+01-04-2023
+01-04-2023
+01-04-2023
+01-04-2023
 01-05-2007
 01-01-2016
 01-05-2007
@@ -1189,7 +1406,13 @@ midada
 midada
 midada
 midada
+integraziun
+midada
 revisiun totala
+midada
+integraziun
+integraziun
+integraziun
 midada
 midada dal titel
 midada
@@ -1207,6 +1430,23 @@ midada
 midada
 midada
 midada
+midada dal titel
+integraziun
+midada dal titel
+midada
+midada
+midada dal titel
+midada
+aboliziun
+midada dal titel
+midada
+integraziun
+midada
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+midada dal titel
 midada
 midada
 midada
@@ -1226,8 +1466,14 @@ Publicaziun en la CUL
 2015-006
 2015-006
 2016-001
+2023-008
+2023-008
 2015-006
 2006, 3312
+2023-008
+2023-008
+2023-008
+2023-008
 2015-006
 2015-006
 2015-006
@@ -1245,9 +1491,28 @@ Publicaziun en la CUL
 2015-006
 2006, 4885
 2006, 4572
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
+2023-008
 2015-006
 2015-006
 2015-006
 2015-006
 
-17
+210.300
+
+19
