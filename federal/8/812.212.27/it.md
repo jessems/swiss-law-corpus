@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/592"
 title: "Ordinanza del 18 agosto 2004 sui medicamenti per uso veterinario (Ordinanza sui medicamenti veterinari, OMVet)"
 short: "OMvet"
 lang: "it"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/592/20220701/it/xml/fedlex-data-admin-ch-eli-cc-2004-592-20220701-it-xml-3.xml"
+version: "2023-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/592/20230401/it/xml/fedlex-data-admin-ch-eli-cc-2004-592-20230401-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sui medicamenti per uso veterinario
 
 (Ordinanza sui medicamenti veterinari, OMVet)
 
-del 18 agosto 2004 (Stato 1° luglio 2022) (Stato 1° luglio 2022)
+del 18 agosto 2004 (Stato 1° aprile 2023)
 
 Il Consiglio federale svizzero,
 
@@ -196,41 +196,53 @@ L’autorizzazione è rilasciata se:
 - b. non è possibile il cambiamento di destinazione di un medicamento omologato in Svizzera; e
 - c. sono rispettati per analogia i requisiti per il cambiamento di destinazione di cui all’articolo 6 e, per i medicamenti veterinari per animali da reddito, all’articolo 12.
 
-###### Art. 7c[^21] Importazione e dispensazione di medicamenti da parte di veterinari esteri
+<sup>3</sup>
 
-<sup>1</sup> I veterinari esteri che operano in Svizzera in virtù di un trattato internazionale[^22], se autorizzati in virtù di tale trattato, possono utilizzare o dispensare nell’ambito della presente ordinanza, oltre ai medicamenti veterinari omologati in Svizzera, anche medicamenti veterinari omologati nel loro Paese di provenienza. L’importazione di tali medicamenti si basa sull’articolo 20 OAMed[^23].
+I veterinari che dispongono di un’autorizzazione alla dispensazione di medicamenti rilasciata dal Cantone competente possono importare medicamenti per il cambiamento di destinazione destinati ad animali da compagnia con una notifica secondo l’articolo 7 capoversi 2 e 3 se:
+
+- a. i medicamenti sono omologati in un Paese con un sistema di controllo equivalente dei medicamenti;
+- b. non si tratta di medicamenti di cui all’articolo 7 capoverso 4; e
+- c. sono soddisfatti i requisiti di cui al capoverso 2.[^21]
+
+###### Art. 7c[^22] Importazione e dispensazione di medicamenti da parte di veterinari esteri
+
+<sup>1</sup> I veterinari esteri che operano in Svizzera in virtù di un trattato internazionale[^23], se autorizzati in virtù di tale trattato, possono utilizzare o dispensare nell’ambito della presente ordinanza, oltre ai medicamenti veterinari omologati in Svizzera, anche medicamenti veterinari omologati nel loro Paese di provenienza. L’importazione di tali medicamenti si basa sull’articolo 20 OAMed[^24].
 
 <sup>2</sup> Nell’ambito di una convenzione Mvet, possono essere dispensati per la scorta medicamenti omologati in Svizzera.
 
 <sup>3</sup> I medicamenti omologati nel Paese di provenienza possono essere dispensati per la scorta solo se importati con una notifica o un’autorizzazione secondo gli articoli 7‒7*b*.
 
-###### Art. 7d[^24] Divieto di importazione di medicamenti
+###### Art. 7d[^25] Divieto di importazione di medicamenti
 
 L’importazione di medicamenti non omologati che contengono organismi geneticamente modificati è vietata.
 
-###### Art. 7e[^25] Notifiche e autorizzazioni per l’importazione di medicamenti veterinari
+###### Art. 7e[^26] Notifiche e autorizzazioni per l’importazione di medicamenti veterinari
 
 <sup>1</sup> L’USAV mette a disposizione un modulo elettronico per la notifica di importazione dei medicamenti e per le domande di autorizzazione all’importazione di medicamenti.
 
-<sup>2</sup> I dati relativi allo studio veterinario o alla clinica veterinaria vengono confrontati elettronicamente con i dati del sistema d’informazione sugli antibiotici nella medicina veterinaria (SI AMV) secondo l’ordinanza del 31 ottobre 2018[^26] concernente il sistema d’informazione sugli antibiotici nella medicina veterinaria (O-SIAMV).
+<sup>2</sup> I dati relativi allo studio veterinario o alla clinica veterinaria vengono confrontati elettronicamente con i dati del sistema d’informazione sugli antibiotici nella medicina veterinaria (SI AMV) secondo l’ordinanza del 31 ottobre 2018[^27] concernente il sistema d’informazione sugli antibiotici nella medicina veterinaria (O-SIAMV).
 
-<sup>3</sup> Le notifiche e le autorizzazioni vengono registrate nel sistema d’informazione per i dati del servizio veterinario pubblico raccolti nell’ambito dell’esecuzione (ASAN) secondo l’ordinanza del 27 aprile 2022[^27] concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare.
+<sup>3</sup> Le notifiche e le autorizzazioni vengono registrate nel sistema d’informazione per i dati del servizio veterinario pubblico raccolti nell’ambito dell’esecuzione (ASAN) secondo l’ordinanza del 27 aprile 2022[^28] concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare.
 
 <sup>4</sup> L’USAV mette a disposizione di Swissmedic e dell’Ufficio federale della dogana e della sicurezza dei confini (UDSC) i dati delle notifiche e delle autorizzazioni necessari all’adempimento dei loro compiti.
 
 <sup>5</sup> Se l’UDSC al confine oppure i Cantoni nell’ambito dei controlli in Svizzera rilevano medicamenti importati senza notifica o senza autorizzazione dell’USAV, ne informano Swissmedic.
 
-###### Art. 8 Restrizioni per l’utilizzo e la dispensazione[^28]
+###### Art. 8 Restrizioni per l’utilizzo e la dispensazione[^29]
 
 <sup>1</sup> Per le vaccinazioni che devono essere confermate da un certificato veterinario, i vaccini possono essere somministrati esclusivamente in presenza del veterinario.
 
-<sup>2</sup> I medicamenti veterinari utilizzati a scopo anestetico per la decornazione o la castrazione possono essere dispensati solo ai detentori di animali titolari di un attestato di competenza di cui all’articolo 32 capoverso 2 dell’ordinanza del 23 aprile 2008[^29] sulla protezione degli animali.[^30]
+<sup>2</sup> I medicamenti veterinari utilizzati a scopo anestetico per la decornazione o la castrazione possono essere dispensati solo ai detentori di animali titolari di un attestato di competenza di cui all’articolo 32 capoverso 2 dell’ordinanza del 23 aprile 2008[^30] sulla protezione degli animali.[^31]
 
-<sup>3</sup> I medicamenti considerati sostanze stupefacenti non possono essere dispensati per animali da reddito. È fatta salva la dispensazione per una telesedazione immediata di selvaggina tenuta in parchi e allo stato libero.[^31]
+<sup>3</sup> I medicamenti considerati sostanze stupefacenti non possono essere dispensati per animali da reddito. È fatta salva la dispensazione per una telesedazione immediata di selvaggina tenuta in parchi e allo stato libero.[^32]
 
-<sup>4</sup> Gli antibiotici non possono essere prescritti, dispensati o utilizzati abitudinariamente per compensare carenze di igiene, condizioni di detenzione o di accudimento inadeguate o una gestione aziendale insufficiente.[^32]
+<sup>4</sup> Gli antibiotici non possono essere prescritti, dispensati o utilizzati abitudinariamente per compensare carenze di igiene, condizioni di detenzione o di accudimento inadeguate o una gestione aziendale insufficiente.[^33]
 
-###### Art. 8a[^33] Confezionamento parziale
+<sup>5</sup> I medicamenti con sostanze attive antimicrobiche come specificato al numero 1 dell’allegato al regolamento di esecuzione (UE) 2022/1255[^34] non possono essere utilizzati per gli animali da reddito. L’uso per gli animali da compagnia è consentito solo come ultima possibilità terapeutica nel caso di una buona prognosi di guarigione.[^35]
+
+<sup>6</sup> In caso di modifica del regolamento di esecuzione (UE) 2022/1255, il DFI può adeguare il rimando.[^36]
+
+###### Art. 8a[^37] Confezionamento parziale
 
 <sup>1</sup> I medicamenti omologati esclusivamente con confezioni di dimensioni troppo grandi per un determinato trattamento possono essere suddivisi dal veterinario in unità più piccole e dispensati immediatamente, se la stabilità del medicamento lo consente.
 
@@ -261,33 +273,33 @@ Per i medicamenti per i quali vige l’obbligo di tenere un registro devono esse
 
 ###### Art. 9 Dispensazione di medicamenti in commerci zoologici e di apicoltura
 
-<sup>1</sup> Chi può tenere e vendere animali vivi in un commercio zoologico, può dispensare, in virtù dell’autorizzazione cantonale concessa secondo l’articolo 30 della legge del 15 dicembre 2000[^34] sugli agenti terapeutici, medicamenti per pesci ornamentali, uccelli canori e ornamentali, piccioni viaggiatori, rettili, anfibi e piccoli mammiferi, se possiede una formazione approvata dall’USAV[^35].[^36]
+<sup>1</sup> Chi può tenere e vendere animali vivi in un commercio zoologico, può dispensare, in virtù dell’autorizzazione cantonale concessa secondo l’articolo 30 della legge del 15 dicembre 2000[^38] sugli agenti terapeutici, medicamenti per pesci ornamentali, uccelli canori e ornamentali, piccioni viaggiatori, rettili, anfibi e piccoli mammiferi, se possiede una formazione approvata dall’USAV[^39].[^40]
 
 <sup>2</sup> Chi intende dispensare medicamenti per api ad apicoltori, necessita di un’autorizzazione cantonale per il commercio al dettaglio. Quest’ultima può essere rilasciata se il richiedente ha frequentato un corso approvato dall’USAV e segue regolarmente corsi di perfezionamento. L’autorizzazione consente anche al titolare di inviare ad apicoltori medicamenti antiparassitari per le api senza ricetta.
 
 <sup>3</sup> Gli ispettorati cantonali degli apiari sono autorizzati anche a dispensare medicamenti.
 
-<sup>4</sup> Swissmedic stabilisce i medicamenti che possono essere dispensati. ...[^37]
+<sup>4</sup> Swissmedic stabilisce i medicamenti che possono essere dispensati. ...[^41]
 
 ## Sezione 2: Prescrizione e dispensazione di medicamenti veterinari per animali da reddito
 
 ###### Art. 10 Esame dello stato di salute, convenzione Mvet
 
-<sup>1</sup> Prima di prescrivere o dispensare un medicamento per il quale vige l’obbligo di tenere un registro secondo l’articolo 26 lettere a–e, i veterinari devono esaminare personalmente lo stato di salute dell’animale da reddito o del gruppo di animali da reddito da trattare (visita dell’effettivo).[^38]
+<sup>1</sup> Prima di prescrivere o dispensare un medicamento per il quale vige l’obbligo di tenere un registro secondo l’articolo 26 lettere a–e, i veterinari devono esaminare personalmente lo stato di salute dell’animale da reddito o del gruppo di animali da reddito da trattare (visita dell’effettivo).[^42]
 
 <sup>2</sup> I veterinari e gli studi veterinari possono stipulare con il detentore di animali una convenzione scritta relativa a visite regolari all’azienda e al corretto impiego di medicamenti veterinari (convenzione Mvet). In questo caso possono prescrivere o dispensare medicamenti veterinari anche senza una visita preliminare dell’effettivo.
 
-<sup>3</sup> Per ciascuna specie di animali da reddito si può stipulare una sola convenzione Mvet.[^39]
+<sup>3</sup> Per ciascuna specie di animali da reddito si può stipulare una sola convenzione Mvet.[^43]
 
 <sup>4</sup> I criteri di valutazione, la frequenza delle visite e il contenuto della convenzione Mvet sono disciplinati nell’allegato 1.
 
-###### Art. 10a[^40] Condizioni per la stipulazione di una convenzione Mvet
+###### Art. 10a[^44] Condizioni per la stipulazione di una convenzione Mvet
 
 <sup>1</sup> Una convenzione Mvet può essere stipulata unicamente dai veterinari che soddisfano i requisiti di veterinario responsabile tecnico di cui all’articolo 20.
 
 <sup>2</sup> Presso uno studio veterinario che stipula una convenzione Mvet deve essere impiegato almeno un veterinario responsabile tecnico.
 
-###### Art. 10b[^41] Compiti del veterinario nel quadro della convenzione Mvet
+###### Art. 10b[^45] Compiti del veterinario nel quadro della convenzione Mvet
 
 <sup>1</sup> Il veterinario che stipula una convenzione Mvet esercita la sorveglianza tecnica diretta sulle questioni inerenti alla medicina veterinaria in relazione alla pertinente specie animale. Egli garantisce le condizioni per l’utilizzazione corretta dei medicamenti.
 
@@ -297,12 +309,12 @@ Per i medicamenti per i quali vige l’obbligo di tenere un registro devono esse
 
 <sup>4</sup> È fatto salvo l’articolo 11 capoverso 3.
 
-###### Art. 10c[^42] Sostanze e preparati vietati
+###### Art. 10c[^46] Sostanze e preparati vietati
 
 È vietato somministrare ad animali da reddito le sostanze e i preparati seguenti:
 
 - a. le sostanze e i preparati di cui all’allegato 4;
-- b. le sostanze farmacologicamente attive vietate dal DFI sulla base dell’articolo 10 capoverso 4 lettera e dell’ordinanza del 16 dicembre 2016[^43] sulle derrate alimentari e gli oggetti d’uso (ODerr).
+- b. le sostanze farmacologicamente attive vietate dal DFI sulla base dell’articolo 10 capoverso 4 lettera e dell’ordinanza del 16 dicembre 2016[^47] sulle derrate alimentari e gli oggetti d’uso (ODerr).
 
 ###### Art. 11 Quantità di medicamenti veterinari prescritti o dispensati
 
@@ -312,32 +324,32 @@ Per i medicamenti per i quali vige l’obbligo di tenere un registro devono esse
 
 Se esiste una convenzione Mvet, il veterinario può prescrivere o dispensare per una determinata indicazione medicamenti veterinari in funzione delle dimensioni dell’effettivo, anche per la scorta:
 
-- a.[^44] a scopo di profilassi: il fabbisogno per quattro mesi al massimo; fanno eccezione i medicamenti con sostanze attive antimicrobiche;
-- b.[^45] per il trattamento di animali: il fabbisogno per tre mesi al massimo; fanno eccezione i medicamenti con sostanze attive antimicrobiche di cui all’allegato 5;
+- a.[^48] a scopo di profilassi: il fabbisogno per quattro mesi al massimo; fanno eccezione i medicamenti con sostanze attive antimicrobiche;
+- b.[^49] per il trattamento di animali: il fabbisogno per tre mesi al massimo; fanno eccezione i medicamenti con sostanze attive antimicrobiche di cui all’allegato 5;
 - c. a scopo di anestesia in caso di decornazione nelle prime settimane o in caso di castrazione precoce: il fabbisogno per tre mesi al massimo;
 - d. per trattamenti antiparassitari: il fabbisogno per 12 mesi al massimo.
 
 <sup>3</sup> Chi sostituisce la persona o rappresenta lo studio che ha concluso la convenzione Mvet può prescrivere o dispensare medicamenti veterinari solo per l’indicazione data, il trattamento scelto e il seguito del trattamento nonché il numero degli animali da trattare.
 
-###### Art. 12[^46] Cambiamento di destinazione di medicamenti omologati
+###### Art. 12[^50] Cambiamento di destinazione di medicamenti omologati
 
 <sup>1</sup>
 
 Nel caso di animali da reddito, possono essere utilizzati per una diversa destinazione solo medicamenti:
 
-- a.[^47] che contengono esclusivamente sostanze attive per le quali il DFI ha stabilito, conformemente all’articolo 10 capoverso 4 lettera e ODerr[^48], una concentrazione massima omologata per i residui di sostanze farmacologicamente attive o per le quali non ha ritenuto necessario fissare concentrazioni massime;
-- b.[^49] ...
+- a.[^51] che contengono esclusivamente sostanze attive per le quali il DFI ha stabilito, conformemente all’articolo 10 capoverso 4 lettera e ODerr[^52], una concentrazione massima omologata per i residui di sostanze farmacologicamente attive o per le quali non ha ritenuto necessario fissare concentrazioni massime;
+- b.[^53] ...
 - c. le cui sostanze attive, nel caso di medicamenti omeopatici e antroposofici, presentano un potenziamento D6 o più.
 
 <sup>2</sup> Le sostanze e i preparati vietati (art. 10*c*) non possono essere utilizzati diversamente dalla loro destinazione.
 
-<sup>3</sup> Per gli animali addomesticati della famiglia zoologica delle *Equidae*, destinati alla produzione di derrate alimentari, oltre ai medicamenti con sostanze attive di cui al capoverso 1, possono anche essere prescritti o dispensati medicamenti con sostanze attive che figurano nell’allegato del regolamento (UE) n. 122/2013[^50].
+<sup>3</sup> Per gli animali addomesticati della famiglia zoologica delle *Equidae*, destinati alla produzione di derrate alimentari, oltre ai medicamenti con sostanze attive di cui al capoverso 1, possono anche essere prescritti o dispensati medicamenti con sostanze attive che figurano nell’allegato del regolamento (UE) n. 122/2013[^54].
 
 <sup>4</sup> Se il regolamento (UE) n. 122/2013 è modificato, il DFI può adeguare il rimando ad esso in caso di necessità.
 
 <sup>5</sup> Per gli animali addomesticati della famiglia zoologica delle *Camelidae* e per la selvaggina tenuta in cattività, ammessi per la produzione di derrate alimentari, possono anche essere prescritti o dispensati medicamenti con sostanze attive che non soddisfano i requisiti di cui al capoverso 1.
 
-<sup>6</sup> Nel caso delle api e degli insetti destinati alla produzione di derrate alimentari o di alimenti per animali, nessun medicamento può essere utilizzato diversamente dalla sua destinazione.[^51]
+<sup>6</sup> Nel caso delle api e degli insetti destinati alla produzione di derrate alimentari o di alimenti per animali, nessun medicamento può essere utilizzato diversamente dalla sua destinazione.[^55]
 
 ###### Art. 13 Termini d’attesa per medicamenti utilizzati per una diversa destinazione
 
@@ -347,9 +359,9 @@ Nel caso di animali da reddito, possono essere utilizzati per una diversa destin
 
 I medicamenti veterinari omologati per un’altra specie animale nonché i medicamenti per uso umano possono essere utilizzati solo conformemente all’omologazione. Per questi medicamenti sono applicabili i seguenti termini d’attesa:
 
-- a.[^52] se le sostanze attive contenute nel medicamento figurano nell’allegato 2, non è necessario alcun termine d’attesa;
-- b.[^53] se per le sostanze attive contenute in un medicamento il DFI non ha stabilito concentrazioni massime conformemente all’articolo 10 capoverso 4 lettera e ODerr[^54] o non ha ritenuto necessario fissare concentrazioni massime, e il medicamento è somministrato a un animale della stessa classe zoologica dell’animale per il quale è stato omologato, si applica il termine d’attesa più lungo valido per questa classe, moltiplicato per il fattore 1,5; è fatta salva la lettera a;
-- c.[^55]
+- a.[^56] se le sostanze attive contenute nel medicamento figurano nell’allegato 2, non è necessario alcun termine d’attesa;
+- b.[^57] se per le sostanze attive contenute in un medicamento il DFI non ha stabilito concentrazioni massime conformemente all’articolo 10 capoverso 4 lettera e ODerr[^58] o non ha ritenuto necessario fissare concentrazioni massime, e il medicamento è somministrato a un animale della stessa classe zoologica dell’animale per il quale è stato omologato, si applica il termine d’attesa più lungo valido per questa classe, moltiplicato per il fattore 1,5; è fatta salva la lettera a;
+- c.[^59]
   se, per le sostanze attive di un medicamento, la legislazione sulle derrate alimentari prevede concentrazioni massime, se il medicamento non è ammesso per animali che servono alla produzione di derrate alimentari o se il medicamento è somministrato ad animali di una classe zoologica per la quale non è stato omologato, per ogni singola derrata alimentare ottenuta dall’animale occorre rispettare almeno i seguenti termini d’attesa:
   - 1. 7 giorni per il latte,
   - 2. 10 giorni per le uova,
@@ -358,16 +370,16 @@ I medicamenti veterinari omologati per un’altra specie animale nonché i medic
 
 <sup>3</sup> Se esistono indizi secondo cui le concentrazioni massime non possono essere rispettate mediante i termini d’attesa minimi, il veterinario prescrittore deve prorogare il termine.
 
-<sup>4</sup> Per i medicamenti utilizzati per una diversa destinazione conformemente all’articolo 12 capoversi 3 e 5, il termine d’attesa è di sei mesi.[^56]
+<sup>4</sup> Per i medicamenti utilizzati per una diversa destinazione conformemente all’articolo 12 capoversi 3 e 5, il termine d’attesa è di sei mesi.[^60]
 
 <sup>5</sup>
 
 Per medicamenti omeopatici, antroposofici e fitoterapeutici omologati si può rinunciare ai termini d’attesa, se il medicamento contiene esclusivamente sostanze attive:
 
 - a. per le quali il DFI non ha ritenuto necessario determinare concentrazioni massime; oppure
-- b. che presentano un potenziamento D6 o più.[^57]
+- b. che presentano un potenziamento D6 o più.[^61]
 
-###### Art. 14[^58] Medicamenti di cui all’articolo 9 capoverso 2 lettere a–c<sup>bis</sup> LATer
+###### Art. 14[^62] Medicamenti di cui all’articolo 9 capoverso 2 lettere a–c<sup>bis</sup> LATer
 
 <sup>1</sup> I medicamenti di cui all’articolo 9 capoverso 2 lettere a–c<sup>bis</sup> LATer possono essere prescritti o dispensati o utilizzati per gli animali da reddito soltanto se non esiste nessun medicamento omologato e se nessun medicamento omologato può essere utilizzato diversamente dalla sua destinazione.
 
@@ -377,27 +389,27 @@ Per medicamenti omeopatici, antroposofici e fitoterapeutici omologati si può ri
 
 <sup>4</sup> Per trattare le api e gli insetti destinati alla produzione di derrate alimentari o di alimenti per animali, non possono essere prescritti, dispensati né utilizzati i medicamenti di cui all’articolo 9 capoverso 2 lettere a–c<sup>bis</sup> LATer.
 
-###### Art. 15[^59] Disposizioni speciali per animali della specie equina
+###### Art. 15[^63] Disposizioni speciali per animali della specie equina
 
 <sup>1</sup> Un animale della famiglia zoologica degli Equidi è considerato, dalla nascita, un animale da reddito.
 
-<sup>2</sup> Se non è destinato alla produzione di derrate alimentari deve essere designato come animale da compagnia. Questo scopo d’utilizzo non può più essere modificato.[^60]
+<sup>2</sup> Se non è destinato alla produzione di derrate alimentari deve essere designato come animale da compagnia. Questo scopo d’utilizzo non può più essere modificato.[^64]
 
-<sup>3</sup> Lo scopo d’utilizzo va iscritto nella banca dati sul traffico di animali e nel passaporto per equide di cui all’articolo 15*c* dell’ordinanza del 27 giugno 1995[^61] sulle epizoozie.
+<sup>3</sup> Lo scopo d’utilizzo va iscritto nella banca dati sul traffico di animali e nel passaporto per equide di cui all’articolo 15*c* dell’ordinanza del 27 giugno 1995[^65] sulle epizoozie.
 
 <sup>4</sup> Se le indicazioni nel passaporto per equide divergono da quelle nella banca dati sul traffico di animali prevalgono le indicazioni della banca dati sul traffico di animali.
 
 ## Sezione 3: Fabbricazione di foraggi medicinali nonché dispensazione e somministrazione di foraggi medicinali e premiscele di medicamenti
 
-###### Art. 15a[^62] Condizione per la prescrizione
+###### Art. 15a[^66] Condizione per la prescrizione
 
 I foraggi medicinali e le premiscele di medicamenti per la terapia di gruppo per via orale possono essere prescritti esclusivamente da un veterinario responsabile tecnico di cui all’articolo 20.
 
-###### Art. 16[^63] Prescrizione e istruzione per l’uso
+###### Art. 16[^67] Prescrizione e istruzione per l’uso
 
 <sup>1</sup>
 
-Il veterinario responsabile tecnico che prescrive un mangime medicato[^64] o una premiscela di medicamenti per la terapia di gruppo per via orale deve avvalersi del modulo elettronico della ricetta dell’USAV e fornire in particolare le seguenti indicazioni:
+Il veterinario responsabile tecnico che prescrive un mangime medicato[^68] o una premiscela di medicamenti per la terapia di gruppo per via orale deve avvalersi del modulo elettronico della ricetta dell’USAV e fornire in particolare le seguenti indicazioni:
 
 - a. nome e indirizzo del detentore;
 - b. specie e numero degli animali da trattare;
@@ -407,21 +419,21 @@ Il veterinario responsabile tecnico che prescrive un mangime medicato[^64] o una
 - f. nome e indirizzo del veterinario responsabile tecnico o dello studio;
 - g. data della prescrizione.
 
-<sup>1bis</sup> La prescrizione di mangime medicato o di premiscele di medicamenti con sostanze attive antimicrobiche per la terapia di gruppo per via orale deve essere effettuata nel SI AMV con il modulo elettronico della ricetta secondo l’O-SIAMV[^65]. Anche per la prescrizione di mangime medicato o di premiscele di medicamenti senza sostanze antimicrobiche è possibile utilizzare il modulo elettronico della ricetta nel SI AMV. In questi casi i dati non vengono salvati nel SI AMV.[^66]
+<sup>1bis</sup> La prescrizione di mangime medicato o di premiscele di medicamenti con sostanze attive antimicrobiche per la terapia di gruppo per via orale deve essere effettuata nel SI AMV con il modulo elettronico della ricetta secondo l’O-SIAMV[^69]. Anche per la prescrizione di mangime medicato o di premiscele di medicamenti senza sostanze antimicrobiche è possibile utilizzare il modulo elettronico della ricetta nel SI AMV. In questi casi i dati non vengono salvati nel SI AMV.[^70]
 
 <sup>2</sup> L’istruzione per l’uso riguardante la terapia di gruppo per via orale deve essere iscritta sul modulo elettronico della ricetta.
 
-<sup>3</sup> Il veterinario responsabile tecnico fornisce la ricetta all’azienda di produzione e al detentore di animali e ne conserva un esemplare nella cartella medica.[^67]
+<sup>3</sup> Il veterinario responsabile tecnico fornisce la ricetta all’azienda di produzione e al detentore di animali e ne conserva un esemplare nella cartella medica.[^71]
 
 ###### Art. 17 Ricetta
 
-<sup>1</sup> Le aziende di fabbricazione possono dispensare foraggi medicinali solo dietro presentazione di una ricetta allestita su modulo elettronico. È vietato allestire una ricetta a posteriori.[^68]
+<sup>1</sup> Le aziende di fabbricazione possono dispensare foraggi medicinali solo dietro presentazione di una ricetta allestita su modulo elettronico. È vietato allestire una ricetta a posteriori.[^72]
 
 <sup>2</sup> Le ricette possono essere eseguite solo una volta.
 
-###### Art. 18 Aggiunta di medicamenti veterinari nelle aziende agricole[^69]
+###### Art. 18 Aggiunta di medicamenti veterinari nelle aziende agricole[^73]
 
-<sup>1</sup> Chi, negli impianti tecnici della propria azienda agricola, aggiunge medicamenti agli alimenti per animali, necessita di un’autorizzazione di fabbricazione di Swissmedic conformemente alle disposizioni dell’OaMed[^70].[^71]
+<sup>1</sup> Chi, negli impianti tecnici della propria azienda agricola, aggiunge medicamenti agli alimenti per animali, necessita di un’autorizzazione di fabbricazione di Swissmedic conformemente alle disposizioni dell’OaMed[^74].[^75]
 
 <sup>2</sup>
 
@@ -430,7 +442,7 @@ Non necessita di un’autorizzazione di fabbricazione chi, per il proprio effett
 - a. fabbrica al massimo una razione giornaliera per gli animali da trattare;
 - b. aggiunge manualmente nella mangiatoia medicamenti veterinari alla razione.
 
-###### Art. 19[^72] Requisiti posti all’azienda e convenzione per l’aggiunta e la somministrazione di medicamenti
+###### Art. 19[^76] Requisiti posti all’azienda e convenzione per l’aggiunta e la somministrazione di medicamenti
 
 <sup>1</sup>
 
@@ -447,7 +459,7 @@ Un’azienda agricola, nei cui impianti tecnici sono aggiunti medicamenti agli a
 
 <sup>3</sup> La convenzione può essere stipulata nell’ambito di una convenzione Mvet.
 
-###### Art. 20[^73] Requisiti posti al veterinario responsabile tecnico
+###### Art. 20[^77] Requisiti posti al veterinario responsabile tecnico
 
 <sup>1</sup> Il veterinario responsabile tecnico deve disporre di un diploma universitario in medicina veterinaria e delle necessarie conoscenze specifiche e deve aver seguito una formazione continua approvata dall’USAV.
 
@@ -459,15 +471,15 @@ Un’azienda agricola, nei cui impianti tecnici sono aggiunti medicamenti agli a
 
 <sup>5</sup> La formazione continua di cui al capoverso 1 deve essere assolta entro 12 mesi dall’inizio di un’attività per la quale tale formazione continua è richiesta.
 
-###### Art. 20a[^74] Compiti del veterinario responsabile tecnico
+###### Art. 20a[^78] Compiti del veterinario responsabile tecnico
 
 <sup>1</sup>
 
-Il veterinario responsabile tecnico svolge i seguenti compiti nell’ambito della convenzione:[^75]
+Il veterinario responsabile tecnico svolge i seguenti compiti nell’ambito della convenzione:[^79]
 
-- a.[^76] esercita la sorveglianza tecnica diretta nel settore d’attività assegnatogli secondo la convenzione e assicura in particolare le condizioni per il corretto impiego dei medicamenti e la gestione degli impianti tecnici dal profilo igienico;
+- a.[^80] esercita la sorveglianza tecnica diretta nel settore d’attività assegnatogli secondo la convenzione e assicura in particolare le condizioni per il corretto impiego dei medicamenti e la gestione degli impianti tecnici dal profilo igienico;
 - b. è responsabile della qualità e della corretta somministrazione dei foraggi medicinali fabbricati nell’azienda per il rispettivo settore d’attività, nonché della corretta somministrazione di premiscele di medicamenti mediante aggiunta manuale direttamente nella mangiatoia («top dressing»);
-- c.[^77] verifica che i criteri di cui all’articolo 19 capoverso 1 lettere e ed f siano soddisfatti.
+- c.[^81] verifica che i criteri di cui all’articolo 19 capoverso 1 lettere e ed f siano soddisfatti.
 
 <sup>2</sup> È autorizzato a impartire istruzioni nel suo settore di competenza di cui al capoverso 1. In particolare dispone che siano prese tutte le misure correttive necessarie.
 
@@ -486,11 +498,11 @@ L’impianto utilizzato in un’azienda agricola per l’aggiunta di medicamenti
 - c. sia facile da pulire.
 - [tab] <sup>2</sup> Il produttore, il suo rappresentante domiciliato in Svizzera o l’importatore collauda l’impianto prima della messa in esercizio e istruisce il detentore di animali da reddito circa la corretta utilizzazione.
 
-<sup>3</sup> Sono fatte salve le condizioni per l’immissione in commercio secondo le disposizioni della legge federale del 12 giugno 2009[^78] sulla sicurezza dei prodotti (LSPro).[^79]
+<sup>3</sup> Sono fatte salve le condizioni per l’immissione in commercio secondo le disposizioni della legge federale del 12 giugno 2009[^82] sulla sicurezza dei prodotti (LSPro).[^83]
 
 # Capitolo 3: Obbligo di diligenza e di comunicazione dei detentori di animali da reddito
 
-###### Art. 22[^80] Obblighi di diligenza
+###### Art. 22[^84] Obblighi di diligenza
 
 <sup>1</sup> I detentori di animali da reddito impiegano i medicamenti veterinari secondo le istruzioni della persona che effettua la prescrizione o la dispensazione.
 
@@ -511,21 +523,21 @@ I detentori di animali da reddito, che trasferiscono in un’altra azienda un an
 
 Queste indicazioni devono figurare:
 
-- a. nel caso di animali ad unghia fessa: nel certificato d’accompagnamento di cui all’articolo 12 dell’ordinanza del 27 giugno 1995[^81] sulle epizoozie;
+- a. nel caso di animali ad unghia fessa: nel certificato d’accompagnamento di cui all’articolo 12 dell’ordinanza del 27 giugno 1995[^85] sulle epizoozie;
 - b.
   nel caso di equidi considerati animali da reddito:
   - 1. nel passaporto per equide,
-  - 2. nell’attestato di registrazione di cui all’articolo 27 capoverso 2 dell’ordinanza del 3 novembre 2021[^82] concernente Identitas AG e la banca dati sul traffico di animali, se l’equide è macellato prima del 31 dicembre dell’anno di nascita.[^83]
+  - 2. nell’attestato di registrazione di cui all’articolo 27 capoverso 2 dell’ordinanza del 3 novembre 2021[^86] concernente Identitas AG e la banca dati sul traffico di animali, se l’equide è macellato prima del 31 dicembre dell’anno di nascita.[^87]
 
-###### Art. 24[^84] Particolari obblighi di diligenza nella produzione di derrate alimentari
+###### Art. 24[^88] Particolari obblighi di diligenza nella produzione di derrate alimentari
 
-<sup>1</sup> La carne, il latte, le uova e il miele, nonché i prodotti che ne derivano non possono essere utilizzati quali derrate alimentari, fintanto che per gli animali interessati non è scaduto il termine d’attesa per il medicamento veterinario utilizzato. Sono fatte salve le disposizioni dell’articolo 8 capoverso 2 dell’ordinanza del 16 dicembre 2016[^85] concernente la macellazione e il controllo delle carni.
+<sup>1</sup> La carne, il latte, le uova e il miele, nonché i prodotti che ne derivano non possono essere utilizzati quali derrate alimentari, fintanto che per gli animali interessati non è scaduto il termine d’attesa per il medicamento veterinario utilizzato. Sono fatte salve le disposizioni dell’articolo 8 capoverso 2 dell’ordinanza del 16 dicembre 2016[^89] concernente la macellazione e il controllo delle carni.
 
 <sup>2</sup> Il latte raccolto prima della scadenza del termine d’attesa può essere utilizzato quale mangime per gli animali da reddito nella stessa azienda di detenzione. Per gli animali abbeverati, ogni utilizzazione di questo latte deve essere documentata quale impiego di medicamenti e devono essere rispettati i termini d’attesa validi per il medicamento in questione.
 
 # Capitolo 4: Obbligo di tenere un registro e obbligo di registrazione
 
-###### Art. 25[^86] Persone soggette all’obbligo del registro
+###### Art. 25[^90] Persone soggette all’obbligo del registro
 
 Ha l’obbligo di tenere un registro chi è autorizzato a dispensare medicamenti ad animali da reddito secondo l’articolo 24 LATer o secondo l’articolo 9 capoversi 2 e 3 (persone autorizzate a dispensare medicamenti) e chi detiene animali da reddito.
 
@@ -535,10 +547,10 @@ Vanno iscritti a registro:
 
 - a. i medicamenti veterinari soggetti a prescrizione;
 - b. i medicamenti veterinari per i quali occorre rispettare un termine d’attesa;
-- c.[^87] i medicamenti utilizzati secondo gli articoli 6 e 12, eccettuati quelli di cui all’articolo 13 capoverso 5;
+- c.[^91] i medicamenti utilizzati secondo gli articoli 6 e 12, eccettuati quelli di cui all’articolo 13 capoverso 5;
 - d. i medicamenti veterinari non soggetti a omologazione (art. 9 cpv. 2 LATer);
-- e.[^88] i medicamenti importati secondo gli articoli 7−7*c*;
-- f.[^89] i medicamenti per le api.
+- e.[^92] i medicamenti importati secondo gli articoli 7−7*c*;
+- f.[^93] i medicamenti per le api.
 
 ###### Art. 27 Persone autorizzate a dispensare medicamenti
 
@@ -551,17 +563,17 @@ Le persone autorizzate a dispensare medicamenti devono indicare per ogni dispens
 - c. la data della dispensazione o dell’utilizzazione;
 - d. il nome e l’indirizzo del detentore degli animali.
 
-<sup>2</sup> Le persone autorizzate a dispensare e a prescrivere medicamenti veterinari devono iscrivere queste indicazioni nella cartella medica dell’animale o del gruppo di animali di un effettivo o memorizzarle su un supporto comparabile accessibile in ogni momento. Se dispensano medicamenti sia per animali da reddito sia per animali da compagnia, la documentazione deve indicare in modo sufficientemente chiaro le quantità rispettive di medicamenti somministrati.[^90]
+<sup>2</sup> Le persone autorizzate a dispensare e a prescrivere medicamenti veterinari devono iscrivere queste indicazioni nella cartella medica dell’animale o del gruppo di animali di un effettivo o memorizzarle su un supporto comparabile accessibile in ogni momento. Se dispensano medicamenti sia per animali da reddito sia per animali da compagnia, la documentazione deve indicare in modo sufficientemente chiaro le quantità rispettive di medicamenti somministrati.[^94]
 
 <sup>3</sup> Le persone autorizzate a dispensare ma non a prescrivere medicamenti veterinari devono inoltre allegare la prescrizione veterinaria o, nel caso non sia necessaria una prescrizione, indicare il nome e l’indirizzo del destinatario.
 
 <sup>4</sup> Chi dispensa medicamenti secondo l’articolo 26 deve conservare in ordine cronologico i bollettini di consegna di tutti i medicamenti acquistati nonché i documenti relativi a ogni restituzione o distruzione di medicamenti. Deve anche allegare le corrispondenti istruzioni per l’uso.
 
-###### Art. 28 Detentori di animali da reddito e veterinari[^91]
+###### Art. 28 Detentori di animali da reddito e veterinari[^95]
 
 <sup>1</sup>
 
-I detentori di animali da reddito provvedono affinché le persone che utilizzano un medicamento veterinario secondo l’articolo 26 registrino le seguenti indicazioni in un giornale dei trattamenti:[^92]
+I detentori di animali da reddito provvedono affinché le persone che utilizzano un medicamento veterinario secondo l’articolo 26 registrino le seguenti indicazioni in un giornale dei trattamenti:[^96]
 
 - a. la data della prima e dell’ultima utilizzazione;
 - b. l’identificazione degli animali trattati o del gruppo di animali trattato, come ad esempio le marche auricolari;
@@ -581,11 +593,11 @@ Essi sono tenuti, per ogni entrata destinata alla scorta e per ogni restituzione
 - c. la quantità in unità di confezioni;
 - d. la ditta distributrice o la persona che riprende il medicamento.
 
-<sup>3</sup> All’occorrenza, il veterinario deve mettere a disposizione dei detentori di animali da reddito le indicazioni di cui al capoverso 1 necessarie per le registrazioni.[^93]
+<sup>3</sup> All’occorrenza, il veterinario deve mettere a disposizione dei detentori di animali da reddito le indicazioni di cui al capoverso 1 necessarie per le registrazioni.[^97]
 
 ###### Art. 29 Durata di conservazione
 
-<sup>1</sup> I documenti di cui agli articoli 10, 19 e 26–28 come pure l’originale e le copie della prescrizione di foraggi medicinali e premiscele di medicamenti vanno conservati durante tre anni, ma almeno sino alla conclusione di una procedura in corso.[^94]
+<sup>1</sup> I documenti di cui agli articoli 10, 19 e 26–28 come pure l’originale e le copie della prescrizione di foraggi medicinali e premiscele di medicamenti vanno conservati durante tre anni, ma almeno sino alla conclusione di una procedura in corso.[^98]
 
 <sup>2</sup> Sono fatti salvi termini di conservazione più lunghi secondo altri testi legislativi.
 
@@ -597,32 +609,32 @@ Essi sono tenuti, per ogni entrata destinata alla scorta e per ogni restituzione
 
 <sup>1</sup>
 
-I veterinari cantonali sono responsabili per i controlli e per l’esecuzione della legislazione sugli agenti terapeutici in:[^95]
+I veterinari cantonali sono responsabili per i controlli e per l’esecuzione della legislazione sugli agenti terapeutici in:[^99]
 
 - a. farmacie veterinarie private;
 - b. altre aziende di commercio al dettaglio il cui assortimento di medicamenti è costituito prevalentemente da medicamenti veterinari;
-- c.[^96] aziende registrate secondo l’articolo 3 capoverso 3 dell’ordinanza del 23 novembre 2005[^97] sulla produzione primaria.
+- c.[^100] aziende registrate secondo l’articolo 3 capoverso 3 dell’ordinanza del 23 novembre 2005[^101] sulla produzione primaria.
 
 <sup>2</sup>
 
-Gli organi di controllo possono in particolare:[^98]
+Gli organi di controllo possono in particolare:[^102]
 
 - a. accedere nelle ore di apertura abituali, senza preavviso, a tutti i locali nonché ispezionare i veicoli nei quali sono conservati, lavorati o utilizzati medicamenti veterinari o foraggi;
 - b. consultare e mettere al sicuro tutti i registri e documenti, che devono essere allestiti o conservati conformemente alla presente ordinanza, come pure la contabilità;
-- c.[^99] prescrivere, in casi singoli, visite all’azienda supplementari a quelle previste nella convenzione Mvet, se nel quadro di controlli vengono constatati difetti che mettono in pericolo la sicurezza alimentare o la salute degli animali;
+- c.[^103] prescrivere, in casi singoli, visite all’azienda supplementari a quelle previste nella convenzione Mvet, se nel quadro di controlli vengono constatati difetti che mettono in pericolo la sicurezza alimentare o la salute degli animali;
 - d. prelevare campioni da animali vivi o macellati, nonché da medicamenti e foraggi;
 - e. mettere al sicuro, sequestrare, custodire ufficialmente all’indirizzo dell’autorità competente o distruggere medicamenti veterinari nocivi per la salute, vietati, non conformi alle prescrizioni della legislazione sugli agenti terapeutici o acquisiti illecitamente;
 - f. controllare aziende e persone che riforniscono i detentori di animali da reddito di prodotti per il trattamento e la cura di animali.
 
 <sup>3</sup> I titolari di autorizzazioni per la fabbricazione e il commercio all’ingrosso forniscono ai veterinari cantonali, su richiesta, le indicazioni relative alle quantità di medicamenti veterinari consegnati ai singoli acquirenti nel loro settore di controllo.
 
-<sup>4</sup> Previa consultazione degli organi di controllo, l’USAV fissa in una direttiva tecnica forma e contenuto dei controlli. Insieme all’Ufficio federale dell’agricoltura (UFAG) provvede affinché i controlli effettuati in virtù della presente ordinanza siano coordinati con i controlli nel settore di competenza di tali organismi.[^100]
+<sup>4</sup> Previa consultazione degli organi di controllo, l’USAV fissa in una direttiva tecnica forma e contenuto dei controlli. Insieme all’Ufficio federale dell’agricoltura (UFAG) provvede affinché i controlli effettuati in virtù della presente ordinanza siano coordinati con i controlli nel settore di competenza di tali organismi.[^104]
 
-<sup>5</sup> Esso si adopera per garantire un’esecuzione uniforme della presente ordinanza da parte dei Cantoni.[^101]
+<sup>5</sup> Esso si adopera per garantire un’esecuzione uniforme della presente ordinanza da parte dei Cantoni.[^105]
 
-###### Art. 31[^102] Intervallo dei controlli
+###### Art. 31[^106] Intervallo dei controlli
 
-I controlli si basano sull’ordinanza del 27 maggio 2020[^103] sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso
+I controlli si basano sull’ordinanza del 27 maggio 2020[^107] sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso
 
 ###### Art. 32 Obbligo di collaborazione
 
@@ -637,26 +649,26 @@ I titolari di farmacie veterinarie private o di altre aziende di commercio al de
 
 <sup>2</sup> La collaborazione durante i controlli non è indennizzata.
 
-###### Art. 33[^104] Rapporto
+###### Art. 33[^108] Rapporto
 
 <sup>1</sup>
 
-Oltre a registrare i dati relativi ai controlli di cui all’articolo 31, le competenti autorità cantonali inseriscono regolarmente i dati seguenti nel sistema d’informazione per i dati del servizio veterinario pubblico raccolti nell’ambito dell’esecuzione di cui all’ordinanza del 27 aprile 2022[^105] concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare:[^106]
+Oltre a registrare i dati relativi ai controlli di cui all’articolo 31, le competenti autorità cantonali inseriscono regolarmente i dati seguenti nel sistema d’informazione per i dati del servizio veterinario pubblico raccolti nell’ambito dell’esecuzione di cui all’ordinanza del 27 aprile 2022[^109] concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare:[^110]
 
 - a. le misure amministrative ordinate;
 - b. le denunce penali depositate.
 
 <sup>2</sup> LʼUSAV valuta i dati e li pubblica in forma adeguata.
 
-###### Art. 34[^107] Requisiti posti agli organi di controllo
+###### Art. 34[^111] Requisiti posti agli organi di controllo
 
 <sup>1</sup> I singoli controllori devono disporre, nel loro settore specifico, di una qualifica sufficiente e di esperienza; devono inoltre perfezionarsi costantemente.
 
-<sup>2</sup> I controllori devono essere indipendenti dalle aziende che controllano. Nei casi di cui all’articolo 10 della legge federale del 20 dicembre 1968[^108] sulla procedura amministrativa devono ricusarsi.
+<sup>2</sup> I controllori devono essere indipendenti dalle aziende che controllano. Nei casi di cui all’articolo 10 della legge federale del 20 dicembre 1968[^112] sulla procedura amministrativa devono ricusarsi.
 
 ## Sezione 2: Requisiti in materia di trattamento di dati sul consumo di medicamenti veterinari
 
-###### Art. 35[^109] Obbligo di comunicazione dei dati
+###### Art. 35[^113] Obbligo di comunicazione dei dati
 
 <sup>1</sup>
 
@@ -666,29 +678,29 @@ Su richiesta dell’USAV:
 - b. i veterinari responsabili tecnici che prescrivono foraggi medicinali o premiscele di medicamenti devono mettere a disposizione i dati rilevati sul modulo elettronico della ricetta;
 - c. le competenti autorità e organizzazioni devono mettere a disposizione i dati necessari all’esecuzione della presente ordinanza.
 
-<sup>2</sup> I veterinari devono notificare all’USAV la prescrizione, la dispensazione e l’utilizzo di antibiotici a uso non topico per il tramite del SI AMV secondo l’O-SIAMV[^110].[^111]
+<sup>2</sup> I veterinari devono notificare all’USAV la prescrizione, la dispensazione e l’utilizzo di antibiotici a uso non topico per il tramite del SI AMV secondo l’O-SIAMV[^114].[^115]
 
 ###### Art. 36 Collezione di dati
 
-<sup>1</sup> L’USAV tratta i dati personali secondo gli articoli 7‒7*b*, 16, 33 e 35.[^112]
+<sup>1</sup> L’USAV tratta i dati personali secondo gli articoli 7‒7*b*, 16, 33 e 35.[^116]
 
 <sup>2</sup> Gli organi di controllo competenti secondo la presente ordinanza possono trattare autonomamente dati personali.
 
-<sup>2bis</sup> Per lo svolgimento dei loro compiti sanciti dalla legge, le autorità cantonali competenti possono scambiarsi i dati rilevati nell’ambito dell’esecuzione della presente ordinanza.[^113]
+<sup>2bis</sup> Per lo svolgimento dei loro compiti sanciti dalla legge, le autorità cantonali competenti possono scambiarsi i dati rilevati nell’ambito dell’esecuzione della presente ordinanza.[^117]
 
-<sup>3</sup> L’USAV e Swissmedic possono scambiarsi e mettere a disposizione dell’UFSP e dell’UFAG i dati rilevati.[^114]
+<sup>3</sup> L’USAV e Swissmedic possono scambiarsi e mettere a disposizione dell’UFSP e dell’UFAG i dati rilevati.[^118]
 
 <sup>4</sup> I dati possono essere pubblicati in forma anonima.
 
-<sup>5</sup> Tutti i trattamenti sottostanno alla legge federale del 19 giugno 1992[^115] sulla protezione dei dati.
+<sup>5</sup> Tutti i trattamenti sottostanno alla legge federale del 19 giugno 1992[^119] sulla protezione dei dati.
 
-<sup>6</sup> Per il trattamento dei dati sulla prescrizione, la dispensazione e l’utilizzo di antibiotici non topici si applicano le disposizioni dell’O-SIAMV[^116].[^117]
+<sup>6</sup> Per il trattamento dei dati sulla prescrizione, la dispensazione e l’utilizzo di antibiotici non topici si applicano le disposizioni dell’O-SIAMV[^120].[^121]
 
-## Sezione 3:[^118] Misure in caso di un consumo maggiorato di antibiotici
+## Sezione 3:[^122] Misure in caso di un consumo maggiorato di antibiotici
 
 ###### Art. 36a Valutazione dei dati sul consumo di antibiotici
 
-<sup>1</sup> Per ciascuna azienda di detenzione di animali da reddito e studio veterinario o clinica veterinaria, l’USAV conteggia ogni anno, in base ai dati notificati secondo l’articolo 4 capoverso 2 O-SIAMV[^119], i dati comparativi di cui all’articolo 2 capoverso 1 lettera b numero 1 O-SIAMV.
+<sup>1</sup> Per ciascuna azienda di detenzione di animali da reddito e studio veterinario o clinica veterinaria, l’USAV conteggia ogni anno, in base ai dati notificati secondo l’articolo 4 capoverso 2 O-SIAMV[^123], i dati comparativi di cui all’articolo 2 capoverso 1 lettera b numero 1 O-SIAMV.
 
 <sup>2</sup> Sulla base dei dati comparativi, stabilisce valori di segnalazione e di azione. Il valore di segnalazione definisce il limite tra un consumo normale e un consumo maggiorato. Il valore di azione definisce il limite tra un consumo maggiorato e un consumo eccessivo.
 
@@ -739,23 +751,23 @@ Se dopo l’esecuzione delle misure di cui all’articolo 36*c*, i dati comparat
 
 La modifica del diritto vigente è disciplinata nell’allegato 3.
 
-###### Art. 38[^120] Modifica degli allegati 2 e 5
+###### Art. 38[^124] Modifica degli allegati 2 e 5
 
 All’occorrenza, il DFI adegua allo stato attuale della tecnica e della scienza l’allegato 2 e, d’intesa con il Dipartimento federale dell’economia, della formazione e della ricerca, l’allegato 5.
 
 ###### Art. 39 Disposizione transitoria
 
-<sup>1</sup> …[^121]
+<sup>1</sup> …[^125]
 
 <sup>2</sup> Gli organi di controllo devono soddisfare i requisiti di cui all’articolo 34 al più tardi entro cinque anni dall’entrata in vigore della presente ordinanza.
 
-<sup>3</sup> …[^122]
+<sup>3</sup> …[^126]
 
 <sup>4</sup> Le premiscele di medicamenti, la cui informazione sul medicamento non contiene indicazioni sull’idoneità della miscela nel processo di lavorazione previsto (art. 19 lett. c), possono essere utilizzate sino al 1° gennaio 2007.
 
 <sup>5</sup> I medicamenti conservati dopo il 1° gennaio 2005 da una persona non autorizzata a dispensare medicamenti, devono essere muniti di etichetta e di istruzioni per l’uso conformemente agli articoli 4 e 5.
 
-###### Art. 39a[^123] Disposizioni transitorie della modifica dell’11 marzo 2016
+###### Art. 39a[^127] Disposizioni transitorie della modifica dell’11 marzo 2016
 
 <sup>1</sup> Finché non sarà disponibile la ricetta elettronica, gli articoli 16, 17 capoverso 1, 35 capoverso 1 lettera b e 36 capoverso 1 si applicano per analogia alla ricetta dell’USAV utilizzata in forma cartacea.
 
@@ -767,11 +779,11 @@ All’occorrenza, il DFI adegua allo stato attuale della tecnica e della scienza
 
 <sup>5</sup> I medicamenti contenenti fenilbutazone possono continuare a essere somministrati agli equidi di cui all’articolo 12 capoverso 3 fino al 1° aprile 2018. Vige un termine d’attesa di 6 mesi.
 
-###### Art. 39b[^124] Disposizione transitoria relativa alla modifica del 16 dicembre 2016
+###### Art. 39b[^128] Disposizione transitoria relativa alla modifica del 16 dicembre 2016
 
 Le sostanze attive che figurano negli elenchi a e b dell’allegato 2 secondo il diritto anteriore e che secondo il nuovo diritto non possono più essere utilizzate nel rispetto dei requisiti del diritto anteriore possono ancora essere somministrate ad animali da reddito come medicamenti veterinari fino al 31 dicembre 2020.
 
-###### Art. 39c[^125] Disposizioni transitorie relative alla modifica del 3 giugno 2022
+###### Art. 39c[^129] Disposizioni transitorie relative alla modifica del 3 giugno 2022
 
 <sup>1</sup> Le autorizzazioni per l’importazione di medicamenti che Swissmedic ha emesso prima della modifica del 3 giugno 2022 valgono fino al termine della loro validità.
 
@@ -854,7 +866,7 @@ Allegato 2
 
 L’elenco contiene le sostanze attive che, rispettando gli scopi di utilizzazione e le modalità di somministrazione indicati, possono essere somministrate agli animali da reddito come medicamenti veterinari e non richiedono che siano fissati termini d’attesa.
 
-Le sostanze attive che figurano nell’elenco possono essere utilizzate per fabbricare un medicamento veterinario di cui all’articolo 9 capoverso 2 lettere a–c<sup>bis</sup> LATer[^126] destinato agli animali da reddito.
+Le sostanze attive che figurano nell’elenco possono essere utilizzate per fabbricare un medicamento veterinario di cui all’articolo 9 capoverso 2 lettere a–c<sup>bis</sup> LATer[^130] destinato agli animali da reddito.
 
 ### 1 Scopo dell’utilizzazione
 
@@ -1061,7 +1073,7 @@ Allegato 3
 
 Le seguenti ordinanze sono modificate come segue:
 
-...[^127]
+...[^131]
 
 Allegato 4
 
@@ -1107,110 +1119,114 @@ I medicamenti contenenti le seguenti sostanze attive antimicrobiche non possono 
 [^18]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
 [^19]: Introdotto dal n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
 [^20]: Introdotto dal n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
-[^21]: Introdotto dal n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
-[^22]: RS 0.811.119.136, 0.811.119.163, 0.811.119.349, 0.811.119.454.1, 0.142.112.681
-[^23]: RS 812.212.1
-[^24]: Introdotto dal n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
+[^21]: Introdotto dal n. I dell’O del 25 gen. 2023, in vigore dal 1° apr. 2023 (RU 2023 40).
+[^22]: Introdotto dal n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
+[^23]: RS 0.811.119.136, 0.811.119.163, 0.811.119.349, 0.811.119.454.1, 0.142.112.681
+[^24]: RS 812.212.1
 [^25]: Introdotto dal n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
-[^26]: RS 812.214.4
-[^27]: RS 916.408
-[^28]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
-[^29]: RS 455.1
-[^30]: Nuovo testo giusta l’all. 6 n. II 5 dell’O del 23 apr. 2008 sulla protezione degli animali, in vigore dal 1° set. 2008 (RU 2008 2985).
-[^31]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
-[^32]: Introdotto dal n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
+[^26]: Introdotto dal n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
+[^27]: RS 812.214.4
+[^28]: RS 916.408
+[^29]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
+[^30]: RS 455.1
+[^31]: Nuovo testo giusta l’all. 6 n. II 5 dell’O del 23 apr. 2008 sulla protezione degli animali, in vigore dal 1° set. 2008 (RU 2008 2985).
+[^32]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
 [^33]: Introdotto dal n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
-[^34]: RS 812.21
-[^35]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2014. Di detta mod. è tenuto conto in tutto il presente testo.
-[^36]: Nuovo testo giusta l’all. 2 n. II 1 dell’O del 23 nov. 2005 sulle derrate alimentari e gli oggetti d’uso, in vigore dal 1° gen. 2006 (RU 2005 5451).
-[^37]: Abrogato dall’all. 8 n. II 4 dell’O del 14 nov. 2018 sull’autorizzazione dei medicamenti, con effetto dal 1° gen. 2019 (RU 2018 5029).
-[^38]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
-[^39]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 961).
-[^40]: Introdotto dal n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 961).
-[^41]: Introdotto dal n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 961).
-[^42]: Originario art. 10a. Introdotto dall’all. 2 n. II 1 dell’O del 23 nov. 2005 sulle derrate alimentari e gli oggetti d’uso (RU 2005 5451). Nuovo testo giusta l’all. n. 2 dell’O del 16 dic. 2016 sulle derrate alimentari e gli oggetti d’uso, in vigore dal 1° mag. 2017 (RU 2017 283).
-[^43]: RS 817.02
-[^44]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 961).
-[^45]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
-[^46]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 961).
-[^47]: Nuovo testo giusta l’all. n. 2 dell’O del 16 dic. 2016 sulle derrate alimentari e gli oggetti d’uso, in vigore dal 1° mag. 2017 (RU 2017 283).
-[^48]: RS 817.02
-[^49]: Abrogata dall’all. n. 2 dell’O del 16 dic. 2016 sulle derrate alimentari e gli oggetti d’uso, con effetto dal 1° mag. 2017 (RU 2017 283).
-[^50]: Regolamento (UE) n. 122/2013 della Commissione, del 12 febbraio 2013, che modifica il regolamento (CE) n. 1950/2006 che istituisce, conformemente alla direttiva 2001/82/CE del Parlamento europeo e del Consiglio recante un codice comunitario relativo ai prodotti medicinali per uso veterinario, un elenco di sostanze essenziali per il trattamento degli equidi, GU L 42 del 13.2.2013, pag. 1.
-[^51]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
-[^52]: Nuovo testo giusta l’all. n. 2 dell’O del 16 dic. 2016 sulle derrate alimentari e gli oggetti d’uso, in vigore dal 1° mag. 2017 (RU 2017 283).
-[^53]: Nuovo testo giusta il n. I 3 dell’O del 12 gen. 2022 concernente gli adeguamenti al nuovo diritto UE sui medicamenti veterinari, in vigore dal 28 gen. 2022 (RU 2022 16).
-[^54]: RS 817.02
-[^55]: Nuovo testo giusta il n. I 3 dell’O del 12 gen. 2022 concernente gli adeguamenti al nuovo diritto UE sui medicamenti veterinari, in vigore dal 28 gen. 2022 (RU 2022 16).
-[^56]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 961).
-[^57]: Nuovo testo giusta l’all. n. 2 dell’O del 16 dic. 2016 sulle derrate alimentari e gli oggetti d’uso, in vigore dal 1° mag. 2017 (RU 2017 283).
-[^58]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
-[^59]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° gen. 2011 (RU 2010 2311).
-[^60]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
-[^61]: RS 916.401
-[^62]: Introdotto dal n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 961).
-[^63]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 961).
-[^64]: Nuova espr. giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349). Di detta mod. é tenuto conto in tutto il presente testo.
-[^65]: RS 812.214.4
-[^66]: Introdotto dal n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
-[^67]: Nuovo testo giusta l’art. 20 n. 1 dell’O del 31 ott. 2018 concernente il sistema d’informazione sugli antibiotici nella medicina veterinaria, in vigore dal 1° gen. 2019 (RU 2018 4353).
-[^68]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 961).
-[^69]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
-[^70]: RS 812.212.1
-[^71]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
-[^72]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
-[^73]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 961).
-[^74]: Introdotto dal n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 961).
+[^34]: Regolamento di esecuzione (UE) 2022/1255 della Commissione del 19 luglio 2022 che designa gli antimicrobici o i gruppi di antimicrobici riservati al trattamento di determinate infezioni nell’uomo, conformemente al regolamento (UE) 2019/6 del Parlamento europeo e del Consiglio, versione pubblicata nella GU L 191 del 20.7.2022, pag. 58.
+[^35]: Introdotto dal n. I dell’O del 25 gen. 2023, in vigore dal 1° apr. 2023 (RU 2023 40).
+[^36]: Introdotto dal n. I dell’O del 25 gen. 2023, in vigore dal 1° apr. 2023 (RU 2023 40).
+[^37]: Introdotto dal n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
+[^38]: RS 812.21
+[^39]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2014. Di detta mod. è tenuto conto in tutto il presente testo.
+[^40]: Nuovo testo giusta l’all. 2 n. II 1 dell’O del 23 nov. 2005 sulle derrate alimentari e gli oggetti d’uso, in vigore dal 1° gen. 2006 (RU 2005 5451).
+[^41]: Abrogato dall’all. 8 n. II 4 dell’O del 14 nov. 2018 sull’autorizzazione dei medicamenti, con effetto dal 1° gen. 2019 (RU 2018 5029).
+[^42]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
+[^43]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 961).
+[^44]: Introdotto dal n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 961).
+[^45]: Introdotto dal n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 961).
+[^46]: Originario art. 10a. Introdotto dall’all. 2 n. II 1 dell’O del 23 nov. 2005 sulle derrate alimentari e gli oggetti d’uso (RU 2005 5451). Nuovo testo giusta l’all. n. 2 dell’O del 16 dic. 2016 sulle derrate alimentari e gli oggetti d’uso, in vigore dal 1° mag. 2017 (RU 2017 283).
+[^47]: RS 817.02
+[^48]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 961).
+[^49]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
+[^50]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 961).
+[^51]: Nuovo testo giusta l’all. n. 2 dell’O del 16 dic. 2016 sulle derrate alimentari e gli oggetti d’uso, in vigore dal 1° mag. 2017 (RU 2017 283).
+[^52]: RS 817.02
+[^53]: Abrogata dall’all. n. 2 dell’O del 16 dic. 2016 sulle derrate alimentari e gli oggetti d’uso, con effetto dal 1° mag. 2017 (RU 2017 283).
+[^54]: Regolamento (UE) n. 122/2013 della Commissione, del 12 febbraio 2013, che modifica il regolamento (CE) n. 1950/2006 che istituisce, conformemente alla direttiva 2001/82/CE del Parlamento europeo e del Consiglio recante un codice comunitario relativo ai prodotti medicinali per uso veterinario, un elenco di sostanze essenziali per il trattamento degli equidi, GU L 42 del 13.2.2013, pag. 1.
+[^55]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
+[^56]: Nuovo testo giusta l’all. n. 2 dell’O del 16 dic. 2016 sulle derrate alimentari e gli oggetti d’uso, in vigore dal 1° mag. 2017 (RU 2017 283).
+[^57]: Nuovo testo giusta il n. I 3 dell’O del 12 gen. 2022 concernente gli adeguamenti al nuovo diritto UE sui medicamenti veterinari, in vigore dal 28 gen. 2022 (RU 2022 16).
+[^58]: RS 817.02
+[^59]: Nuovo testo giusta il n. I 3 dell’O del 12 gen. 2022 concernente gli adeguamenti al nuovo diritto UE sui medicamenti veterinari, in vigore dal 28 gen. 2022 (RU 2022 16).
+[^60]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 961).
+[^61]: Nuovo testo giusta l’all. n. 2 dell’O del 16 dic. 2016 sulle derrate alimentari e gli oggetti d’uso, in vigore dal 1° mag. 2017 (RU 2017 283).
+[^62]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
+[^63]: Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° gen. 2011 (RU 2010 2311).
+[^64]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
+[^65]: RS 916.401
+[^66]: Introdotto dal n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 961).
+[^67]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 961).
+[^68]: Nuova espr. giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349). Di detta mod. é tenuto conto in tutto il presente testo.
+[^69]: RS 812.214.4
+[^70]: Introdotto dal n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
+[^71]: Nuovo testo giusta l’art. 20 n. 1 dell’O del 31 ott. 2018 concernente il sistema d’informazione sugli antibiotici nella medicina veterinaria, in vigore dal 1° gen. 2019 (RU 2018 4353).
+[^72]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 961).
+[^73]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
+[^74]: RS 812.212.1
 [^75]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
 [^76]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
-[^77]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
-[^78]: RS 930.11
-[^79]: Nuovo testo giusta l’all. 4 n. II 3 dell’O del 19 mag. 2010 sulla sicurezza dei prodotti, in vigore dal 1° lug. 2010 (RU 2010 2583).
+[^77]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 961).
+[^78]: Introdotto dal n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 961).
+[^79]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
 [^80]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
-[^81]: RS 916.401
-[^82]: RS 916.404.1
-[^83]: Nuovo testo giusta l’all. 3 n. II 3 dell’O del 3 nov. 2021 concernente Identitas AG e la banca dati sul traffico di animali, in vigore dal 1° gen. 2022 (RU 2021 751).
+[^81]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
+[^82]: RS 930.11
+[^83]: Nuovo testo giusta l’all. 4 n. II 3 dell’O del 19 mag. 2010 sulla sicurezza dei prodotti, in vigore dal 1° lug. 2010 (RU 2010 2583).
 [^84]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
-[^85]: RS 817.190
-[^86]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
-[^87]: Nuovo testo giusta l’all. 2 n. II 1 dell’O del 23 nov. 2005 sulle derrate alimentari e gli oggetti d’uso, in vigore dal 1° gen. 2006 (RU 2005 5451).
+[^85]: RS 916.401
+[^86]: RS 916.404.1
+[^87]: Nuovo testo giusta l’all. 3 n. II 3 dell’O del 3 nov. 2021 concernente Identitas AG e la banca dati sul traffico di animali, in vigore dal 1° gen. 2022 (RU 2021 751).
 [^88]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
-[^89]: Introdotta dal n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
+[^89]: RS 817.190
 [^90]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
-[^91]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 961).
-[^92]: Nuovo testo giusta il n. I dell’O del 24 mar. 2010, in vigore dal 15 apr. 2010 (RU 2010 1299).
-[^93]: Introdotto dal n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 961).
-[^94]: Nuovo testo giusta il n. I dell’O del 24 mar. 2010, in vigore dal 15 apr. 2010 (RU 2010 1299).
-[^95]: Nuovo testo giusta l’all. 2 n. 2 dell’O del 26 ott. 2011 sul coordinamento dei controlli, in vigore dal 1° gen. 2012 (RU 2011 5297).
-[^96]: Nuovo testo giusta l’all.n. 4 dell’O del 14 nov. 2007 sul coordinamento dei controlli, in vigore dal 1° gen. 2008 (RU 2007 6167).
-[^97]: RS 916.020
-[^98]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
+[^91]: Nuovo testo giusta l’all. 2 n. II 1 dell’O del 23 nov. 2005 sulle derrate alimentari e gli oggetti d’uso, in vigore dal 1° gen. 2006 (RU 2005 5451).
+[^92]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
+[^93]: Introdotta dal n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
+[^94]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
+[^95]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 961).
+[^96]: Nuovo testo giusta il n. I dell’O del 24 mar. 2010, in vigore dal 15 apr. 2010 (RU 2010 1299).
+[^97]: Introdotto dal n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 961).
+[^98]: Nuovo testo giusta il n. I dell’O del 24 mar. 2010, in vigore dal 15 apr. 2010 (RU 2010 1299).
 [^99]: Nuovo testo giusta l’all. 2 n. 2 dell’O del 26 ott. 2011 sul coordinamento dei controlli, in vigore dal 1° gen. 2012 (RU 2011 5297).
-[^100]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
-[^101]: Introdotto dal n. I dell’O dell’8 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1455).
-[^102]: Nuovo testo giusta l’all. 4 n. 3 dell’O del 27 mag. 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso, in vigore dal 1° lug. 2020 (RU 2020 2441).
-[^103]: RS 817.032
-[^104]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 961).
-[^105]: RS 916.408
-[^106]: Nuovo testo giusta l’all. 4 n. II 2 dell’O del 27 apr. 2022 concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare, in vigore dal 1° giu. 2022 (RU 2022 272).
-[^107]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 961).
-[^108]: RS 172.021
-[^109]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 961).
-[^110]: RS 812.214.4
-[^111]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
-[^112]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
-[^113]: Introdotto dal n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
-[^114]: Nuovo testo giusta il n. I dell’O dell’8 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1455).
-[^115]: RS 235.1
-[^116]: RS 812.214.4
+[^100]: Nuovo testo giusta l’all.n. 4 dell’O del 14 nov. 2007 sul coordinamento dei controlli, in vigore dal 1° gen. 2008 (RU 2007 6167).
+[^101]: RS 916.020
+[^102]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
+[^103]: Nuovo testo giusta l’all. 2 n. 2 dell’O del 26 ott. 2011 sul coordinamento dei controlli, in vigore dal 1° gen. 2012 (RU 2011 5297).
+[^104]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
+[^105]: Introdotto dal n. I dell’O dell’8 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1455).
+[^106]: Nuovo testo giusta l’all. 4 n. 3 dell’O del 27 mag. 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso, in vigore dal 1° lug. 2020 (RU 2020 2441).
+[^107]: RS 817.032
+[^108]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 961).
+[^109]: RS 916.408
+[^110]: Nuovo testo giusta l’all. 4 n. II 2 dell’O del 27 apr. 2022 concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare, in vigore dal 1° giu. 2022 (RU 2022 272).
+[^111]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 961).
+[^112]: RS 172.021
+[^113]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 961).
+[^114]: RS 812.214.4
+[^115]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
+[^116]: Nuovo testo giusta il n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
 [^117]: Introdotto dal n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
-[^118]: Introdotta dal n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
-[^119]: RS 812.214.4
-[^120]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 961).
-[^121]: Abrogato dall’all. 2 n. II 1 dell’O del 23 nov. 2005 sulle derrate alimentari e gli oggetti d’uso, con effetto al 1° gen. 2006 (RU 2005 5451).
-[^122]: Abrogato dall’all. 2 n. II 1 dell’O del 23 nov. 2005 sulle derrate alimentari e gli oggetti d’uso, con effetto al 1° gen. 2006 (RU 2005 5451).
-[^123]: Introdotto dal n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 961).
-[^124]: Introdotto dall’all. n. 2 dell’O del 16 dic. 2016 sulle derrate alimentari e gli oggetti d’uso, in vigore dal 1° mag. 2017 (RU 2017 283).
-[^125]: Introdotto dal n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
-[^126]: RS 812.21
-[^127]: Le mod. possono essere consultate alla RU 2004 4057.
+[^118]: Nuovo testo giusta il n. I dell’O dell’8 mag. 2013, in vigore dal 1° lug. 2013 (RU 2013 1455).
+[^119]: RS 235.1
+[^120]: RS 812.214.4
+[^121]: Introdotto dal n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
+[^122]: Introdotta dal n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
+[^123]: RS 812.214.4
+[^124]: Nuovo testo giusta il n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 961).
+[^125]: Abrogato dall’all. 2 n. II 1 dell’O del 23 nov. 2005 sulle derrate alimentari e gli oggetti d’uso, con effetto al 1° gen. 2006 (RU 2005 5451).
+[^126]: Abrogato dall’all. 2 n. II 1 dell’O del 23 nov. 2005 sulle derrate alimentari e gli oggetti d’uso, con effetto al 1° gen. 2006 (RU 2005 5451).
+[^127]: Introdotto dal n. I dell’O dell’11 mar. 2016, in vigore dal 1° apr. 2016 (RU 2016 961).
+[^128]: Introdotto dall’all. n. 2 dell’O del 16 dic. 2016 sulle derrate alimentari e gli oggetti d’uso, in vigore dal 1° mag. 2017 (RU 2017 283).
+[^129]: Introdotto dal n. I dell’O del 3 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 349).
+[^130]: RS 812.21
+[^131]: Le mod. possono essere consultate alla RU 2004 4057.
