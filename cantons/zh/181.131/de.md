@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.131"
 title: "Vollzugsverordnung zur Finanzverordnung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211949/de"
+version: "2023-04-01"
+source: "https://www.lexfind.ch/tolv/229752/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23786"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ a. für die Kirchgemeinden unter Vorbehalt abweichender Bestimmungen der Finanzv
 b.11 für die Zentralkasse der Landeskirche der Standard Swiss GAAP
 FER.
 
-1. 1. 22 - 115
+1. 4. 23 - 120
 
 1
 
@@ -136,7 +136,7 @@ b. die verfolgten und umgesetzten Projekte,
 c. den Stand der Umsetzung von Legislaturzielen und Arbeitsschwerpunkten.
 § 12.15
 
-1. 1. 22 - 115
+1. 4. 23 - 120
 
 3
 
@@ -227,7 +227,7 @@ je als Sonderrechnung. § 91 Abs. 2 GG3 ist nicht anwendbar.
 führen die Kirchenpflege sowie die Pfarrerinnen und Pfarrer die Kontobewegungen im Spendgut und in der Pfarramtskasse so, dass bei der
 Rechnungs- und Buchprüfung keine Rückschlüsse auf die begünstigten Personen möglich sind.
 
-1. 1. 22 - 115
+1. 4. 23 - 120
 
 5
 
@@ -329,7 +329,7 @@ b. die geprüften und die vorgenommenen Kompensationen.
 ein Verpflichtungskredit notwendig, so muss dieser vom Kirchenrat
 spätestens mit dem Nachtragskredit beschlossen oder der Kirchensynode beantragt werden.
 4 Reicht ein Budgetkredit der Erfolgsrechnung nicht aus, weil Erträge tiefer als budgetiert ausfallen, so ist kein Nachtragskredit erforderlich.
-1. 1. 22 - 115
+1. 4. 23 - 120
 
 7
 
@@ -424,7 +424,7 @@ eingerechnet. Reserven für Unvorgesehenes werden besonders ausgewiesen.
 bestimmt sich nach dem Höchstbetrag der Verpflichtung der Landeskirche. Lässt sich der Höchstbetrag nicht zuverlässig ermitteln, so
 beschliesst die Kirchensynode über die Bürgschaft oder die Garantieverpflichtung.
 
-1. 1. 22 - 115
+1. 4. 23 - 120
 
 9
 
@@ -524,7 +524,7 @@ und 2 FiVO)
 den Nutzungsdauern in einem Reglement.
 3 Grundstücke, Darlehen und Beteiligungen des Verwaltungsvermögens werden nicht abgeschrieben. Bei Bedarf findet eine Wertberichtigung statt.
 §§ 49–53.15
-1. 1. 22 - 115
+1. 4. 23 - 120
 
 11
 
@@ -623,7 +623,7 @@ auf das Rechnungsjahr folgenden Jahres zu.
 7. Abschnitt: Beiträge
 A. Beiträge der Landeskirche
 §§ 67–74.15
-1. 1. 22 - 115
+1. 4. 23 - 120
 
 13
 
@@ -638,7 +638,7 @@ Vollzugsverordnung zur Finanzverordnung
 Rahmen von § 86 a Abs. 1 und 2 FiVO auf Gesuch hin nach Massgabe
 der bewilligten Kredite ausgerichtet.14
 2 Jährlich können höchstens zwei Teilzahlungen geleistet werden.
-3 Teilzahlungen unter Fr. 10 000 werden nicht ausgerichtet.
+3 . . .23
 §§ 76–78.15
 
 B. Beiträge an Gemeindezusammenschlüsse14
@@ -715,7 +715,7 @@ Zusammenschluss.
 5 Der Anspruch auf Beiträge gemäss § 79 verwirkt drei Jahre nach
 Ablauf der Fristen gemäss Abs. 4.
 6 Im Übrigen regelt der Kirchenrat das Verfahren.
-1. 1. 22 - 115
+1. 4. 23 - 120
 
 15
 
@@ -806,7 +806,7 @@ FiVO)
 Dienste, so beachten sie bei der Verrechnung des Aufwands, dass ihre
 Erträge aus den Leistungen zugunsten der Kirchgemeinden ihre jährlichen Kosten nicht übersteigen.
 
-1. 1. 22 - 115
+1. 4. 23 - 120
 
 17
 
@@ -896,7 +896,7 @@ a. das Finanzvermögen nach Verkehrswerten,
 b. die Rückstellungen und die Rechnungsabgrenzungen nach den Nominalwerten.
 IV. Das Verwaltungsvermögen wird nicht neu bewertet.
 
-1. 1. 22 - 115
+1. 4. 23 - 120
 
 19
 
@@ -966,9 +966,11 @@ LS 181.10.
 21 Fassung gemäss B des Kirchenrates vom 3. Februar 2021 (OS 76, 118; ABl
 2021-02-05). In Kraft seit 1. Juni 2021.
 22 Eingefügt durch B des Kirchenrates vom 22. September 2021 (OS 76, 466; ABl
-2021-09-24. In Kraft seit 1. Januar 2022.
+2021-09-24). In Kraft seit 1. Januar 2022.
+23 Aufgehoben durch B des Kirchenrates vom 1. Februar 2023 (OS 78, 125; ABl
+2023-02-03). In Kraft seit 1. April 2023.
 7
 
-1. 1. 22 - 115
+1. 4. 23 - 120
 
 21
