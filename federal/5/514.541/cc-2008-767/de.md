@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/767"
 title: "Verordnung vom 2. Juli 2008 über Waffen, Waffenzubehör und Munition (Waffenverordnung, WV)"
 short: "WV"
 lang: "de"
-version: "2023-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/767/20230123/de/xml/fedlex-data-admin-ch-eli-cc-2008-767-20230123-de-xml-3.xml"
+version: "2023-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/767/20230401/de/xml/fedlex-data-admin-ch-eli-cc-2008-767-20230401-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über Waffen, Waffenzubehör und Munition
 
 (Waffenverordnung, WV)
 
-vom 2. Juli 2008 (Stand am 23. Januar 2023)
+vom 2. Juli 2008 (Stand am 1. April 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -271,7 +271,7 @@ Um den Nachweis zu erbringen, muss die betreffende Person der zuständigen kanto
 
 ###### Art. 13f Nachweis der besonderen Voraussetzungen (Art. 5 Abs. 6, 28c und 28d WG)
 
-<sup>1</sup> Der Nachweis der Mitgliedschaft in einem Schiessverein kann namentlich mit einer Bestätigung des Vereins, mit einem Auszug aus der Vereins- und Verbandsadministration des Eidgenössischen Departements für Verteidigung, Bevölkerungsschutz und Sport (Art. 179*g*–179*l* des BG vom 3. Okt. 2008[^36] über die militärischen Informationssysteme) oder mit einer Lizenz eines schweizerischen Schiesssportverbands erbracht werden.
+<sup>1</sup> Der Nachweis der Mitgliedschaft in einem Schiessverein kann namentlich mit einer Bestätigung des Vereins oder mit einer Lizenz eines schweizerischen Schiesssportverbands erbracht werden.[^36]
 
 <sup>2</sup> Der Nachweis des regelmässigen sportlichen Schiessens ist mit dem dafür vorgesehenen Formular zu erbringen; auf diesem sind die einzelnen absolvierten Schiessen mit Ort und Datum anzugeben und von der vor Ort verantwortlichen oder einer anderen zuständigen Person zu visieren.
 
@@ -1446,7 +1446,7 @@ Die nachfolgenden Verordnungen werden wie folgt geändert:
 [^33]: Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
 [^34]: Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
 [^35]: Aufgehoben durch Anhang 10 Ziff. II 19 der Strafregisterverordnung vom 19. Okt. 2022, mit Wirkung seit 23. Jan. 2023 (AS 2022 698).
-[^36]: SR 510.91
+[^36]: Fassung gemäss Anhang Ziff. 7 der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
 [^37]: Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).
 [^38]: Aufgehoben durch Anhang 10 Ziff. II 19 der Strafregisterverordnung vom 19. Okt. 2022, mit Wirkung seit 23. Jan. 2023 (AS 2022 698).
 [^39]: Eingefügt durch Ziff. I der V vom 14. Juni 2019, in Kraft seit 15. Aug. 2019 (AS 2019 2377).

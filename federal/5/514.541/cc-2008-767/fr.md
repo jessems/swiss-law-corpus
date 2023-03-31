@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/767"
 title: "Ordonnance du 2 juillet 2008 sur les armes, les accessoires d'armes et les munitions (Ordonnance sur les armes, OArm)"
 short: "OArm"
 lang: "fr"
-version: "2023-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/767/20230123/fr/xml/fedlex-data-admin-ch-eli-cc-2008-767-20230123-fr-xml-3.xml"
+version: "2023-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/767/20230401/fr/xml/fedlex-data-admin-ch-eli-cc-2008-767-20230401-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les armes, les accessoires d’armes et les munitions
 
 (Ordonnance sur les armes, OArm)
 
-du 2 juillet 2008 (État le 23 janvier 2023)
+du 2 juillet 2008 (État le 1<sup>er</sup> avril 2023)
 
 Le Conseil fédéral suisse,
 
@@ -271,7 +271,7 @@ Pour apporter la démonstration, la personne concernée doit remettre le formula
 
 ###### Art. 13f Preuve des conditions particulières (art. 5, al. 6, 28c et 28d LArm)
 
-<sup>1</sup> La démonstration de l’appartenance à une société de tir peut notamment être apportée sous la forme d’une confirmation de la société, d’un extrait du Système d’information de l’administration des fédérations et des sociétés de tir du Département fédéral de la défense, de la protection de la population et des sports (art. 179*g* à 179*l* de la loi fédérale du 3 octobre 2008 sur les systèmes d’information de l’armée[^36]) ou d’une licence d’une fédération sportive suisse de tir.
+<sup>1</sup> La démonstration de l’appartenance à une société de tir peut notamment être apportée sous la forme d’une confirmation de la société ou d’une licence d’une fédération sportive suisse de tir.[^36]
 
 <sup>2</sup> La démonstration de l’exercice régulier du tir sportif doit être apportée au moyen du formulaire prévu à cet effet; les tirs effectués, ainsi que le lieu et la date où ils se sont déroulés, doivent être consignés sur ce formulaire et visés par la personne responsable sur place ou par une autre personne responsable.
 
@@ -1447,7 +1447,7 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 [^33]: Introduite par le ch. I de l’O du 14 juin 2019, en vigueur depuis le 15 août 2019 (RO 2019 2377).
 [^34]: Introduite par le ch. I de l’O du 14 juin 2019, en vigueur depuis le 15 août 2019 (RO 2019 2377).
 [^35]: Abrogée par l’annexe 10 ch. II 19 de l’O du 19 oct. 2022 sur le casier judiciaire, avec effet au 23 janv. 2023 (RO 2022 698).
-[^36]: RS 510.91
+[^36]: Nouvelle teneur selon l’annexe ch. 7 de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
 [^37]: Introduite par le ch. I de l’O du 14 juin 2019, en vigueur depuis le 15 août 2019 (RO 2019 2377).
 [^38]: Abrogée par l’annexe 10 ch. II 19 de l’O du 19 oct. 2022 sur le casier judiciaire, avec effet au 23 janv. 2023 (RO 2022 698).
 [^39]: Introduite par le ch. I de l’O du 14 juin 2019, en vigueur depuis le 15 août 2019 (RO 2019 2377).
