@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/748"
 title: "Ordinanza del 24 novembre 2004 concernente l'apprezzamento medico dell'idoneità al servizio militare e dell'idoneità a prestare servizio militare (OAMM)"
 short: "OAMM"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/748/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2004-748-20230101-it-xml-3.xml"
+version: "2023-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/748/20230401/it/xml/fedlex-data-admin-ch-eli-cc-2004-748-20230401-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’apprezzamento medico dell’idoneità al <br>serviz
 
 (OAMM)[^1]
 
-del 24 novembre 2004 (Stato 1° gennaio 2023)
+del 24 novembre 2004 (Stato 1° aprile 2023)
 
 Il Consiglio federale svizzero,
 
@@ -112,7 +112,7 @@ Tutte le constatazioni fatte in occasione dell’apprezzamento medico dell’ido
 
 ###### Art. 12[^15] Elaborazione di dati
 
-La Sanità militare della BLEs elabora i dati personali secondo gli articoli 6 e 7 dell’ordinanza del 16 dicembre 2009[^16] sui sistemi d’informazione militari.
+La Sanità militare della BLEs elabora i dati personali secondo gli articoli 6 e 7 dell’ordinanza del 16 dicembre 2009[^16] sui sistemi d’informazione militari e su altri sistemi d’informazione nel DDPS.
 
 ###### Art. 13[^17]
 
@@ -228,10 +228,10 @@ Allegato 3
 [^11]: Nuovo testo giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6493).
 [^12]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7397). Correzione del 16 gen. 2018 (RU 2018 85).
 [^13]: Nuovo testo giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6493).
-[^14]: Nuovo testo giusta il n. 4 dell’all. 36 dell’O del 16 dic. 2009 sui sistemi d’informazione militari, in vigore dal 1° gen. 2010 (RU 2009 6667).
-[^15]: Nuovo testo giusta il n. I 7 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5971).
+[^14]: Nuovo testo giusta l’all. 36 n. 4 dell’O del 16 dic. 2009 sui sistemi d’informazione militari, in vigore dal 1° gen. 2010 (RU 2009 6667).
+[^15]: Nuovo testo giusta l’all. n. 5 dell’O del 3 mar. 2023, in vigore dal 1° apr. 2023 (RU 2023 133).
 [^16]: RS 510.911
-[^17]: Abrogato dal n. 4 dell’all. 36 dell’O del 16 dic. 2009 sui sistemi d’informazione militari, con effetto dal 1° gen. 2010 (RU 2009 6667).
+[^17]: Abrogato dall’all. 36 n. 4 dell’O del 16 dic. 2009 sui sistemi d’informazione militari, con effetto dal 1° gen. 2010 (RU 2009 6667).
 [^18]: Nuovo testo giusta il n. I dell’O del 14 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6493).
 [^19]: RS 172.021
 [^20]: [RU 1998 2656, 2002 723 all. 2 n.3]
