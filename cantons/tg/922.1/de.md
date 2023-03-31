@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "922.1"
 title: "Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
 lang: "de"
-version: "2018-04-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/922.1/versions/2312/show_as_json"
+version: "2023-04-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/922.1/versions/2635/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18334"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel
 
 (JG)
 
-vom 13.05.1992 (Stand 01.04.2018)
+vom 13.05.1992 (Stand 01.04.2023)
 
 # 1. Allgemeine Bestimmungen
 
@@ -115,10 +115,10 @@ vom 13.05.1992 (Stand 01.04.2018)
 
 <sup>1</sup> Die Pacht eines Jagdreviers erlischt:
 
-- 1. mit Ablauf der Pachtdauer;
-- 2. bei Nichtbezahlung des Pachtzinses;
-- 3. wenn die Mindestzahl der Pächter während mehr als sechs Monaten unterschritten wird;
-- 4. wenn ein ordnungsgemässer Jagdbetrieb oder die erforderliche Hege nicht gewährleistet sind.
+- 1. mit Ablauf der Pachtdauer
+- 2. bei Nichtbezahlung des Pachtzinses
+- 3. wenn die Mindestzahl der Pächter während mehr als sechs Monaten unterschritten wird
+- 4. wenn ein ordnungsgemässer Jagdbetrieb oder die erforderliche Hege nicht gewährleistet sind
 
 <sup>2</sup> In den Fällen gemäss Ziff. 2 bis Ziff. 4 ist die Jagdgesellschaft vorgängig zu mahnen.
 
@@ -129,6 +129,18 @@ vom 13.05.1992 (Stand 01.04.2018)
 <sup>1</sup> Für die Arten jagdbarer Tiere und deren Schonzeiten gelten das Bundesgesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel (JSG)[^1] sowie die Verordnung über die Jagd und den Schutz wildlebender Säugetiere und Vögel (JSV)[^2]. \*
 
 <sup>2</sup> Abweichungen regelt der Regierungsrat.
+
+###### § 14a \* Schiesswesen, Aus- und Weiterbildung
+
+<sup>1</sup> Der Kanton fördert das jagdliche Schiesswesen.
+
+<sup>2</sup> Er regelt die Aus- und Weiterbildung der Jäger und der Organe der Jagdpolizei.
+
+###### § 14b \* Jagdschiessstand
+
+<sup>1</sup> Der Kanton erstellt und betreibt die Infrastruktur für die Sicherstellung der jagdlichen Schiessausbildung und Weiterbildung, für die Abnahme von Jagdprüfungen sowie für das Erbringen der periodischen Treffsicherheitsnachweise.
+
+<sup>2</sup> Er kann den Betrieb an Dritte auslagern und entsprechende Leistungsvereinbarungen abschliessen.
 
 ###### § 15 Jagdberechtigung
 
@@ -147,8 +159,8 @@ vom 13.05.1992 (Stand 01.04.2018)
 
 <sup>1</sup> Ohne Prüfung sind jagdberechtigt:
 
-- 1. Personen, welche beim Inkrafttreten dieses Gesetzes Pächter oder Jagdaufseher eines thurgauischen Reviers sind;
-- 2. \* kantonale und ausserkantonale Jägerprüfungskandidaten in der Zeit zwischen bestandener Schiessprüfung und Prüfungsende an höchstens fünf Tagen pro Jahr;
+- 1. Personen, die beim Inkrafttreten dieses Gesetzes Pächter oder Jagdaufseher eines thurgauischen Reviers sind
+- 2. \* kantonale und ausserkantonale Jägerprüfungskandidaten in der Zeit zwischen bestandener Schiessprüfung und Prüfungsende an höchstens fünf Tagen pro Jahr
 - 3. Jagdgäste, die in einem anderen Kanton oder im Ausland jagdberechtigt sind, jedoch keine anerkannte Jägerprüfung bestanden haben, an höchstens fünf Tagen pro Jahr.
 
 ###### § 17 Jagdkarten
@@ -189,11 +201,11 @@ vom 13.05.1992 (Stand 01.04.2018)
 
 <sup>2</sup> Ohne Bewilligung des Besitzers ist die Jagd untersagt:
 
-- 1. in Wohn- und Wirtschaftsgebäuden und deren nächster Umgebung;
-- 2. in Baumschulen und eingefriedeten Obstanlagen;
-- 3. in Weinbergen bis nach der Weinlese;
-- 4. in Park- und Gartenanlagen;
-- 5. auf allseitig eingefriedeten Grundstücken ausserhalb des Waldes.
+- 1. in Wohn- und Wirtschaftsgebäuden und deren nächster Umgebung
+- 2. in Baumschulen und eingefriedeten Obstanlagen
+- 3. in Weinbergen bis nach der Weinlese
+- 4. in Park- und Gartenanlagen
+- 5. auf allseitig eingefriedeten Grundstücken ausserhalb des Waldes
 
 <sup>3</sup> Vor der Errichtung von Ansitzbauten sind die Grundbesitzer zu orientieren.
 
@@ -231,15 +243,15 @@ vom 13.05.1992 (Stand 01.04.2018)
 
 <sup>2</sup> Werden Hunde bei der Verfolgung von Wild oder verwilderte Katzen im Wald angetroffen, können sie durch Organe der Jagdpolizei oder durch Mitglieder der Jagdgesellschaft abgeschossen werden. \*
 
-<sup>3</sup> Nicht in Gebrauch stehende Zäune in Wald und Flur, die für Wildtiere eine Verletzungsgefahr darstellen, sind durch den Eigentümer zu entfernen. Kommt der Eigentümer dieser Verpflichtung nicht nach, setzt ihm die für die Jagd zuständige Fachstelle eine angemessene Frist zur Entfernung der Zäune an und droht ihm die Ersatzvornahme im Sinne von § 86 des Gesetzes über die Verwaltungsrechtspflege[^4] an. \*
+<sup>3</sup> Nicht in Gebrauch stehende Zäune in Wald und Flur, die für Wildtiere eine Verletzungsgefahr darstellen, sind durch den Eigentümer zu entfernen. Kommt der Eigentümer dieser Verpflichtung nicht nach, setzt ihm die für die Jagd zuständige Fachstelle eine angemessene Frist zur Entfernung der Zäune an und droht ihm die Ersatzvornahme im Sinne von § 86 des Gesetzes über die Verwaltungsrechtspflege (VRG)[^4] an. \*
 
 <sup>4</sup> Revierpächter und Jagdaufseher sind verpflichtet, verletzte oder kranke Tiere während des ganzen Jahres zu erlegen. \*
 
-###### § 27 Information, Ausbildung
+###### § 27 Information \*
 
 <sup>1</sup> Der Regierungsrat kann Massnahmen treffen, durch welche die Bevölkerung über die Lebensweise der wildlebenden Tiere, deren Bedürfnisse und deren Schutz orientiert wird.
 
-<sup>2</sup> Er regelt die Aus- und Weiterbildung der Jäger und der Organe der Jagdpolizei. \*
+<sup>2</sup> … \*
 
 ###### § 28 Haltung jagdbarer sowie nicht einheimischer Tiere \*
 
@@ -293,7 +305,7 @@ vom 13.05.1992 (Stand 01.04.2018)
 
 ###### § 34 Haftung des Kantons
 
-<sup>1</sup> Der Kanton haftet für Schäden an Wald, landwirtschaftlichen Kulturen, Nutztieren oder Infrastrukturanlagen, die durch geschützte Tiere gemäss Art. 13 Abs. 4 JSG[^6] oder durch Hirsche, Wildschweine, Dachse, Krähen oder durch kantonal geschützte Tierarten verursacht werden. \*
+<sup>1</sup> Der Kanton haftet für Schäden an Wald, landwirtschaftlichen Kulturen oder Nutztieren, die durch geschützte Tiere gemäss Art. 13 Abs. 4 JSG, durch Hirsche, Wildschweine, Dachse, Krähen oder durch kantonal geschützte Tierarten verursacht werden. Die Haftung gilt auch für Schäden an Infrastrukturanlagen, die durch Biber verursacht werden. \*
 
 <sup>2</sup> An den Aufwendungen für die von Hirschen, Wildschweinen oder Dachsen verursachten Schäden hat sich die Jagdgesellschaft in der Regel mit 15 Prozent zu beteiligen. \*
 
@@ -315,10 +327,10 @@ vom 13.05.1992 (Stand 01.04.2018)
 
 <sup>1</sup> Die Jagdpolizei wird ausgeübt durch:
 
-- 1. die Jagdaufseher;
-- 2. die Revierförster und die kantonalen Fischereiaufseher;
-- 3. \* die Kantonspolizei;
-- 4. \* die Aufseher der eidgenössischen Wildtierschutzgebiete.
+- 1. die Jagdaufseher
+- 2. die Revierförster und die kantonalen Fischereiaufseher
+- 3. \* die Kantonspolizei
+- 4. \* die Aufseher der eidgenössischen Wildtierschutzgebiete
 
 <sup>2</sup> In jedem Revier ist durch die Jagdgesellschaft mindestens ein Jagdaufseher zu bezeichnen, der selber Pächter sein kann. Dieser muss im Revier oder in dessen Nähe wohnen. Die Ernennung bedarf der Genehmigung durch die für die Jagd zuständige Fachstelle. \*
 
@@ -348,13 +360,9 @@ vom 13.05.1992 (Stand 01.04.2018)
 
 <sup>2</sup> … \*
 
-<sup>3</sup> Strafurteile und Einstellungsverfügungen, die in Anwendung dieses Gesetzes oder des JSG[^7] ergehen, sind der für die Jagd zuständigen Fachstelle mitzuteilen. \*
+<sup>3</sup> Strafurteile und Einstellungsverfügungen, die in Anwendung dieses Gesetzes oder des JSG ergehen, sind der für die Jagd zuständigen Fachstelle mitzuteilen. \*
 
-###### § 39 ...[^8]
-
-###### § 40 Inkrafttreten
-
-<sup>1</sup> Dieses Gesetz tritt auf einen vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^9].
+###### § 39–40 \* …
 
 ABl. 20/1992; ABl. 38/1992
 
@@ -375,6 +383,8 @@ ABl. 20/1992; ABl. 38/1992
 | § 12 Abs. 1 | 17.05.2017 | 01.04.2018 | geändert | 21/2017 |
 | § 12 Abs. 2 | 22.04.2015 | 01.01.2016 | geändert | 18/2015 |
 | § 14 Abs. 1 | 17.05.2017 | 01.04.2018 | geändert | 21/2017 |
+| § 14a | 23.11.2022 | 01.04.2023 | eingefügt | 48/2022 |
+| § 14b | 23.11.2022 | 01.04.2023 | eingefügt | 48/2022 |
 | § 15 Abs. 1, 5. | 17.05.2017 | 01.04.2018 | geändert | 21/2017 |
 | § 15 Abs. 1, 6. | 17.05.2017 | 01.04.2018 | eingefügt | 21/2017 |
 | § 16 Abs. 1, 2. | 17.05.2017 | 01.04.2018 | geändert | 21/2017 |
@@ -399,7 +409,9 @@ ABl. 20/1992; ABl. 38/1992
 | § 26 Abs. 2 | 17.05.2017 | 01.04.2018 | geändert | 21/2017 |
 | § 26 Abs. 3 | 17.05.2017 | 01.04.2018 | eingefügt | 21/2017 |
 | § 26 Abs. 4 | 17.05.2017 | 01.04.2018 | eingefügt | 21/2017 |
+| § 27 | 23.11.2022 | 01.04.2023 | Titel geändert | 48/2022 |
 | § 27 Abs. 2 | 17.05.2017 | 01.04.2018 | geändert | 21/2017 |
+| § 27 Abs. 2 | 23.11.2022 | 01.04.2023 | aufgehoben | 48/2022 |
 | § 28 | 17.05.2017 | 01.04.2018 | Titel geändert | 21/2017 |
 | § 28 Abs. 1 | 17.05.2017 | 01.04.2018 | geändert | 21/2017 |
 | § 30 Abs. 1 | 17.05.2017 | 01.04.2018 | geändert | 21/2017 |
@@ -417,6 +429,7 @@ ABl. 20/1992; ABl. 38/1992
 | § 33 Abs. 1 | 17.05.2017 | 01.04.2018 | geändert | 21/2017 |
 | § 33 Abs. 3 | 17.05.2017 | 01.04.2018 | geändert | 21/2017 |
 | § 34 Abs. 1 | 17.05.2017 | 01.04.2018 | geändert | 21/2017 |
+| § 34 Abs. 1 | 23.11.2022 | 01.04.2023 | geändert | 48/2022 |
 | § 34 Abs. 2 | 17.05.2017 | 01.04.2018 | geändert | 21/2017 |
 | § 34a | 17.05.2017 | 01.04.2018 | eingefügt | 21/2017 |
 | § 35 Abs. 2 | 17.05.2017 | 01.04.2018 | geändert | 21/2017 |
@@ -430,13 +443,11 @@ ABl. 20/1992; ABl. 38/1992
 | § 38 Abs. 1 | 17.05.2017 | 01.04.2018 | geändert | 21/2017 |
 | § 38 Abs. 2 | 17.05.2017 | 01.04.2018 | aufgehoben | 21/2017 |
 | § 38 Abs. 3 | 17.05.2017 | 01.04.2018 | geändert | 21/2017 |
+| § 39 | 23.11.2022 | 01.04.2023 | aufgehoben | 48/2022 |
+| § 40 | 23.11.2022 | 01.04.2023 | aufgehoben | 48/2022 |
 
 [^1]: SR 922.0
 [^2]: SR 922.01
 [^3]: RB 922.13
 [^4]: RB 170.1
 [^5]: SR 922.01
-[^6]: SR 922.0
-[^7]: SR 922.0
-[^8]: Aufhebung bisherigen Rechtes, ABl. 1992, Seite 923.
-[^9]: § 14 Abs. 2, § 20, § 25, § 26 und § 31 vom Bund genehmigt am 13. August 1992, in Kraft gesetzt auf den 1. Januar 1993.
