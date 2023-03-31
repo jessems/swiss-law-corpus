@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4093_4093_4093"
 title: "Legge federale del 3 febbraio 1995 sull'esercito e sull'amministrazione militare (Legge militare, LM)"
 short: "LM"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4093_4093_4093/20230101/it/xml/fedlex-data-admin-ch-eli-cc-1995-4093_4093_4093-20230101-it-xml-4.xml"
+version: "2023-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4093_4093_4093/20230401/it/xml/fedlex-data-admin-ch-eli-cc-1995-4093_4093_4093-20230401-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale <br>sull’esercito e sull’amministrazione militare
 
 (Legge militare, LM)
 
-del 3 febbraio 1995 (Stato 1° gennaio 2023)
+del 3 febbraio 1995 (Stato 1° aprile 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -1823,9 +1823,9 @@ Per l’adempimento di compiti importanti nei settori civili della Rete integrat
 
 ## Capitolo 7:[^278] Trattamento di dati personali
 
-###### Art. 146 Sistemi d’informazione militari[^279]
+###### Art. 146[^279] Sistemi d’informazione militari
 
-Il trattamento di dati personali degni di particolare protezione e di profili della personalità in sistemi d’informazione e nell’ambito dell’impiego di mezzi di sorveglianza dell’esercito e dell’amministrazione militare è disciplinato nella legge federale del 3 ottobre 2008[^280] sui sistemi d’informazione militari.
+Il trattamento di dati personali nei sistemi d’informazione e nell’ambito dell’impiego di mezzi di sorveglianza dell’esercito e dell’amministrazione militare è disciplinato nella legge federale del 3 ottobre 2008[^280] sui sistemi d’informazione militari e su altri sistemi d’informazione nel DDPS.
 
 ###### Art. 146a[^281] Inchieste per scopi scientifici
 
@@ -2231,7 +2231,7 @@ Abrogato
 [^276]: Nuovo testo giusta il n. I della LF 18 mar. 2016, in vigore dal 1° gen. 2018 (RU 2016 4277, 2017 2297; FF 2014 5939).
 [^277]: Nuovo testo giusta il n. I della LF 18 mar. 2016, in vigore dal 1° gen. 2018 (RU 2016 4277, 2017 2297; FF 2014 5939).
 [^278]: Nuovo testo giusta l’all. n. 2 della LF del 3 ott. 2008 sui sistemi d’informazione militari, in vigore dal 1° gen. 2010 (RU 2009 6617; FF 2008 2685).
-[^279]: Introdotto dal n. I della LF 18 mar. 2016, in vigore dal 1° gen. 2018 (RU 2016 4277, 2017 2297; FF 2014 5939).
+[^279]: Nuovo testo giusta il n. II 1 della LF del 17 giu. 2022, in vigore dal 1° apr. 2023 (RU 2023 117; FF 2021 3046).
 [^280]: RS 510.91
 [^281]: Introdotto dal n. I della LF 18 mar. 2016, in vigore dal 1° gen. 2018 (RU 2016 4277, 2017 2297; FF 2014 5939).
 [^282]: Introdotto dal n. I della LF del 19 mar. 2010, in vigore dal 1° gen. 2011 (RU 2010 6015; FF 2009 5137).
