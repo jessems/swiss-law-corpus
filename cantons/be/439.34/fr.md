@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.34"
 title: "Grossratsbeschluss betreffend den Abschluss der Vereinbarung zwischen dem Kanton Bern und der Interkantonalen Hochschule für Heilpädagogik Zürich (HfH)"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/112220/fr"
+version: "2023-04-01"
+source: "https://www.lexfind.ch/tolv/242510/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20814"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Arrêté du Grand Conseil
 concernant la conclusion d'un accord entre le canton de Berne et
 l'«Interkantonale Hochschule für Heilpädagogik» HfH de Zurich
-du 21.04.2004 (état au 01.01.2015)
+du 21.04.2004 (état au 01.04.2023)
 
 Le Grand Conseil du canton de Berne,
 vu l’article 74, alinéa 2 de la Constitution du canton de Berne du 6 juin 1993
@@ -29,15 +29,17 @@ Art. 1
 L'accord du 22 septembre 2003/3 novembre 2003, conclu entre le canton de
 Berne et l'«Interkantonale Hochschule für Heilpädagogik» de Zürich (HfH) et
 publié sous le numéro RSB 439.34-1, est approuvé.
+2
+
+La modification de l'accord du 15 février 2023 / 4 mars 2023 est approuvée. *
+
 Art. 2
 1
-Le Conseil-exécutif est compétent pour approuver les modifications de
-l'accord dès lors qu'elles concernent les coûts, la procédure, le nombre de
-places d'études et leur répartition ou la durée des formations. *
+Le Conseil-exécutif est compétent pour approuver les modifications de l'accord dès lors qu'elles concernent les coûts, la procédure, le nombre de places
+d'études et leur répartition ou la durée des formations. *
 Art. 2a *
 1
-Le Conseil-exécutif est compétent pour résilier l'accord conformément à
-l'article 8 dudit accord.
+Le Conseil-exécutif est compétent pour résilier l'accord conformément à l'article 8 dudit accord.
 Art. 3
 1
 L'accord doit être inséré dans le Recueil officiel des lois bernoises.
@@ -68,12 +70,13 @@ Décision
 21.04.2004
 12.06.2007
 20.03.2014
+15.02.2023
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.09.2004
 01.08.2007
 01.01.2015
+01.04.2023
 
 Elément
 
@@ -84,14 +87,17 @@ Référence ROB
 Texte législatif
 Art. 2a
 Art. 2 al. 1
+Art. 1 al. 2
 
 première version
 introduit
 modifié
+introduit
 
 04-47
 07-72
 14-72
+23-013
 
 439.34
 
@@ -103,16 +109,18 @@ Elément
 Décision
 
 Texte législatif
+Art. 1 al. 2
 Art. 2 al. 1
 Art. 2a
 
 21.04.2004
+15.02.2023
 20.03.2014
 12.06.2007
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.09.2004
+01.04.2023
 01.01.2015
 01.08.2007
 
@@ -121,9 +129,11 @@ Modification
 Référence ROB
 
 première version
+introduit
 modifié
 introduit
 
 04-47
+23-013
 14-72
 07-72
