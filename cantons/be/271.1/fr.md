@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "271.1"
 title: "Einführungsgesetz zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/225375/fr"
+version: "2023-04-01"
+source: "https://www.lexfind.ch/tolv/230574/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21761"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Loi
 portant introduction du code de procédure civile, du code de procédure
 pénale et de la loi sur la procédure pénale applicable aux mineurs
 (LiCPM)
-du 11.06.2009 (état au 01.01.2022)
+du 11.06.2009 (état au 01.04.2023)
 
 Le Grand Conseil du canton de Berne,
 en application des articles 3 ss du code de procédure civile du 19 décembre
@@ -318,7 +318,7 @@ obligation de fournir des sûretés en garantie des dépens (art. 99 CPC);
 administration des preuves à futur une fois que la procédure principale est
 pendante (art. 158 CPC);
 c
-toutes les affaires auxquelles s'applique la procédure sommaire conformément aux articles 248 ss CPC une fois que la procédure principale edst
+toutes les affaires auxquelles s'applique la procédure sommaire conformément aux articles 248 ss CPC une fois que la procédure principale est
 pendante;
 d * non-respect de l'obligation de fournir des avances ou des sûretés (art.
 101, al. 3 CPC).
@@ -477,6 +477,9 @@ Frais
 1
 Le Grand Conseil fixe les frais en matière civile par voie de décret (art. 96
 CPC).
+Art. 21a * Projets pilotes (art. 401 CPC)
+1
+Le Conseil-exécutif peut édicter par voie d'ordonnance des dispositions relatives aux projets pilotes menés en application de l'article 401 CPC.
 
 3 Procédure pénale
 3.1 Autorités pénales
@@ -520,18 +523,21 @@ Compétence (art. 22 à 42 CPP)
 1
 Le Parquet général
 a
-b
-c
 
 représente les intérêts de la poursuite pénale cantonale vis-à-vis des autorités fédérales lors de la détermination de la compétence à raison de la
 matière;
-règle la question du for intercantonal et représente le canton devant la
-cour des plaintes du Tribunal pénal fédéral;
-règle les conflits de fors intracantonaux entre plusieurs ministères publics.
 
 11
 
 271.1
+
+b
+
+règle la question du for intercantonal et représente le canton devant la
+cour des plaintes du Tribunal pénal fédéral;
+règle les conflits de fors intracantonaux entre plusieurs ministères publics.
+
+c
 
 Art. 25
 2. Ministères publics
@@ -561,14 +567,14 @@ Art. 28
 3. Compétences
 1
 Les ministères publics cantonaux et les ministères publics régionaux accordent l’entraide judiciaire aux plans intracantonal, intercantonal et international.
+La Cour suprême accorde l’entraide judiciaire à des Etats étrangers lorsqu’une décision judiciaire est nécessaire à cet égard.
 2
 
-La Cour suprême accorde l’entraide judiciaire à des Etats étrangers lorsqu’une décision judiciaire est nécessaire à cet égard.
+3
+
 Le Parquet général représente le canton vis-à-vis des autorités étrangères
 dans les procédures de délégation ou d’acceptation de poursuites pénales, à
 moins que des traités internationaux ne prévoient une communication directe.
-3
-
 Art. 29
 Décisions de récusation (art. 59 CPP)
 1
@@ -1785,14 +1791,14 @@ RSB 432.210
 6.
 7.
 
-Loi du 27 mars 2007 sur les écoles moyennes (LEM)6)
+Loi du 27 mars 2007 sur les écoles moyennes (LEM)1)
 Loi du 14 juin 2005 sur la formation professionnelle, la formation continue
-et l’orientation professionnelle (LFOP)7)
-8. Loi du 2 décembre 1984 sur la santé publique (LSP)8)
-9. Loi du 7 février 1978 concernant les chambres cantonales de conciliation 9)
-10. Loi du 6 juin 2000 portant introduction des lois fédérales sur l’assurancemaladie, sur l’assurance-accidents et sur l’assurance militaire (LiLAMAM)10)
-11. Loi du 11 juin 2001 sur l’aide sociale (LASoc)11)
-12. Loi cantonale du 16 juin 1997 sur l’agriculture (LCAB) 12)
+et l’orientation professionnelle (LFOP)2)
+8. Loi du 2 décembre 1984 sur la santé publique (LSP)3)
+9. Loi du 7 février 1978 concernant les chambres cantonales de conciliation 4)
+10. Loi du 6 juin 2000 portant introduction des lois fédérales sur l’assurancemaladie, sur l’assurance-accidents et sur l’assurance militaire (LiLAMAM)5)
+11. Loi du 11 juin 2001 sur l’aide sociale (LASoc)6)
+12. Loi cantonale du 16 juin 1997 sur l’agriculture (LCAB) 7)
 Art. 98
 Adaptations relevant de la technique législative
 1
@@ -1811,6 +1817,14 @@ Les actes législatifs suivants sont abrogés:
 6.
 7.
 
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+
 décret du 9 novembre 1971 sur les tribunaux du travail (RSB 162.71),
 décret du 17 novembre 1938 sur le Tribunal de commerce (RSB 162.81),
 décret du 16 mars 1995 sur les offices des locations (RSB 222.131.1),
@@ -1824,18 +1838,11 @@ arrêté du Grand Conseil du 14 février 1990 concernant l’adhésion du canton
 
 RSB 433.12
 RSB 435.11
-8)
 RSB 811.01
-9)
 RSB 833.21
-10)
 RSB 842.11
-11)
 RSB 860.1
-12)
 RSB 910.1
-6)
-7)
 
 271.1
 
@@ -2364,8 +2371,28 @@ modifié
 21-094
 
 271.1
+Décision
+13.09.2022
 
 40
+Entrée en vigueur
+01.04.2023
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 21a
+
+introduit
+
+23-019
+
+41
+
+271.1
 
 Tableau des modifications par disposition
 Elément
@@ -2387,6 +2414,7 @@ Art. 12 al. 3, d
 Art. 13 al. 3
 Art. 14 al. 1
 Art. 14a
+Art. 21a
 Art. 31 al. 2
 Art. 32 al. 1
 Art. 32a
@@ -2412,7 +2440,6 @@ Art. 69 al. 2
 Art. 69 al. 3
 Art. 69 al. 3, a
 Art. 69 al. 3, f
-Art. 69 al. 3, g
 
 11.06.2009
 20.11.2012
@@ -2429,6 +2456,7 @@ Art. 69 al. 3, g
 20.11.2012
 20.11.2012
 20.11.2012
+13.09.2022
 29.11.2016
 08.03.2021
 29.11.2016
@@ -2454,7 +2482,6 @@ Art. 69 al. 3, g
 02.09.2020
 23.01.2018
 29.11.2016
-29.11.2016
 
 Entrée en vigueur
 01.01.2010
@@ -2472,6 +2499,7 @@ Entrée en vigueur
 01.06.2013
 01.06.2013
 01.06.2013
+01.04.2023
 01.10.2017
 01.12.2021
 01.10.2017
@@ -2497,7 +2525,6 @@ Entrée en vigueur
 01.11.2020
 01.12.2018
 01.10.2017
-01.10.2017
 
 Modification
 
@@ -2518,6 +2545,7 @@ introduit
 modifié
 modifié
 introduit
+introduit
 modifié
 modifié
 introduit
@@ -2542,7 +2570,6 @@ modifié
 modifié
 modifié
 abrogé
-modifié
 modifié
 
 09-148
@@ -2560,6 +2587,7 @@ modifié
 13-23
 13-23
 13-23
+23-019
 17-038
 21-094
 17-038
@@ -2585,16 +2613,16 @@ modifié
 20-088
 18-074
 17-038
-17-038
-
-41
 
 271.1
+
+42
 
 Elément
 
 Décision
 
+Art. 69 al. 3, g
 Art. 69 al. 3, h
 Art. 69 al. 3, l
 Art. 69 al. 3, q
@@ -2638,8 +2666,8 @@ Art. 90
 Art. 90
 Art. 93 al. 2
 Art. 93 al. 3
-Art. 94 al. 4
 
+29.11.2016
 29.11.2016
 01.02.2012
 29.11.2016
@@ -2683,9 +2711,9 @@ Art. 94 al. 4
 23.01.2018
 03.12.2020
 03.12.2020
-20.11.2012
 
 Entrée en vigueur
+01.10.2017
 01.10.2017
 01.01.2013
 01.10.2017
@@ -2729,7 +2757,6 @@ Entrée en vigueur
 01.12.2018
 01.01.2022
 01.01.2022
-01.06.2013
 
 Modification
 
@@ -2737,49 +2764,50 @@ Référence ROB
 
 modifié
 modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-modifié
-introduit
-introduit
-modifié
-modifié
-introduit
-modifié
-modifié
-introduit
-titre modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-modifié
-titre modifié
-titre modifié
 modifié
 abrogé
 modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+introduit
+introduit
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+titre modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+titre modifié
+titre modifié
+modifié
+abrogé
 
+17-038
 17-038
 12-47
 17-038
@@ -2823,8 +2851,26 @@ modifié
 18-074
 21-066
 21-066
-13-23
+
+43
 
 271.1
 
-42
+Elément
+
+Décision
+
+Art. 94 al. 4
+
+20.11.2012
+
+Entrée en vigueur
+01.06.2013
+
+Modification
+
+Référence ROB
+
+modifié
+
+13-23
