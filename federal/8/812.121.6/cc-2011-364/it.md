@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/364"
 title: "Ordinanza del 25 maggio 2011 sulla dipendenza da stupefacenti e sulle altre turbe legate alla dipendenza (Ordinanza sulla dipendenza da stupefacenti, ODStup)"
 short: "ODStup"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/364/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2011-364-20220101-it-xml-2.xml"
+version: "2023-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/364/20230401/it/xml/fedlex-data-admin-ch-eli-cc-2011-364-20230401-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordinanza<br>sulla dipendenza da stupefacenti e sulle altre turbe legate alla di
 
 (Ordinanza sulla dipendenza da stupefacenti, ODStup)
 
-del 25 maggio 2011 (Stato 1° gennaio 2022)
+del 25 maggio 2011 (Stato 1° aprile 2023)
 
 Il Consiglio federale svizzero,
 
-visti gli articoli 3*b*capoverso 2, 3*d* capoverso 5, 3*e* capoversi 2 e 3, 3*f* capoverso 3, 29 capoverso 4, 29*c* capoversi 1 e 2 e 30 capoversi 1 e 2 della legge del <br>3 ottobre 1951[^1] sugli stupefacenti (LStup),
+visti gli articoli 3*e* capoversi 2 e 3, 18*d* capoverso 3, 29*c* capoversi 1 e 2 e 30 capoversi 1 e 2 della legge del 3 ottobre 1951[^1] sugli stupefacenti (LStup),[^2]
 
 ordina:
 
@@ -35,7 +35,7 @@ La presente ordinanza disciplina:
 - c. le misure di riduzione dei danni e di aiuto alla sopravvivenza per le persone affette da turbe legate alla dipendenza;
 - d. le autorizzazioni eccezionali previste nell’articolo 8 capoversi 5, 6 e 8 LStup e i relativi controlli;
 - e. la promozione della ricerca, la formazione, il perfezionamento e la formazione continua, nonché la garanzia della qualità nel settore delle dipendenze;
-- f.[^2] la Commissione peritale.
+- f.[^3] ...
 
 ###### Art. 2 Definizioni
 
@@ -43,12 +43,12 @@ Ai sensi della presente ordinanza si intende per:
 
 - a. *dipendenza:* complesso di fenomeni fisiologici, cognitivi e comportamentali che possono insorgere in seguito al ripetuto consumo di sostanze psicoattive;
 - b. *cure basate sulla prescrizione di stupefacenti o cure sostitutive:* sostituzione, su prescrizione medica, di uno stupefacente consumato senza autorizzazione con un preparato dispensato nell’ambito di una cura medica e psicosociale;
-- c. *diacetilmorfina:* derivato della morfina prodotto legalmente in ambito farmaceutico e destinato alla cura medica di persone dipendenti da oppiacei;
+- c.[^4] *diacetilmorfina:* derivato farmacologico della morfina prodotto legalmente e destinato alla cura medica di persone dipendenti da oppiacei;
 - d. *cura basata sulla prescrizione di diacetilmorfina*: terapia destinata alle persone gravemente dipendenti da eroina che prevede la somministrazione di diacetilmorfina nell’ambito di una cura medica e psicosociale;
 - e. *buona prassi di laboratorio:* sistema di garanzia della qualità che comprende l’organizzazione dello svolgimento degli studi, le condizioni quadro in cui essi sono programmati, eseguiti e controllati, la loro registrazione e i pertinenti rapporti nonché l’archiviazione delle registrazioni;
 - f. *sostanza psicoattiva:* una sostanza che ha un’influenza sulla psiche umana;
-- g. *persona gravemente dipendente da eroina:* una persona che soddisfa la definizione diagnostica secondo la Classificazione internazionale delle malattie dell’Organizzazione mondiale della sanità (OMS), International Statistical Classification of Diseases and Related Health Problems, ICD-10 F11.2 nella versione del 2007 pubblicata nel gennaio 2008[^3];
-- h. *salute:* stato di completo benessere fisiologico, mentale e sociale, conformemente alla definizione dell’OMS<sup>[^4]</sup>.
+- g.[^5] *persona gravemente dipendente da eroina:* una persona che soddisfa la definizione diagnostica secondo la Classificazione internazionale delle malattie dell’Organizzazione mondiale della sanità (OMS), *International Statistical Classification of Diseases and Related Health Problems*, ICD-11 nella versione 01/2023 pubblicata nel gennaio 2023[^6];
+- h. *salute:* stato di completo benessere fisiologico, mentale e sociale, conformemente alla definizione dell’OMS<sup>[^7]</sup>.
 
 # Capitolo 2: Prevenzione
 
@@ -163,46 +163,78 @@ Il medico responsabile stabilisce l’indicazione. In precedenza deve compiere u
 
 <sup>2</sup> Durante la terapia, il team di cura verifica regolarmente il piano terapeutico insieme al paziente. Esamina in particolare se il paziente può passare a un’altra forma adeguata di terapia.
 
-###### Art. 13 Somministrazione, consegna e assunzione di diacetilmorfina
+###### Art. 13[^8] Somministrazione, consegna e assunzione di diacetilmorfina
 
-<sup>1</sup> La diacetilmorfina deve essere somministrata e assunta nell’ambito della terapia, in linea di massima all’interno di un’istituzione secondo l’articolo 16 e sotto il controllo a vista di un membro del team di cura.
+<sup>1</sup> La diacetilmorfina deve essere somministrata e assunta nell’ambito della terapia, in linea di massima all’interno di un’istituzione titolare di un’autorizzazione secondo l’articolo 16 capoverso 1 e sotto il controllo a vista di un membro del team di cura.
 
-<sup>2</sup> Il medico competente o una persona da esso incaricata può somministrare la diacetilmorfina anche a casa sotto il suo controllo a vista.[^5]
+<sup>2</sup> Il medico competente o una persona da esso incaricata può somministrare la diacetilmorfina anche a casa o presso un’istituzione esterna appropriata secondo l’articolo 14*a* oppure consegnarla in uno di questi luoghi in dosi giornaliere etichettate specificamente a nome del paziente.
 
 <sup>3</sup>
 
-A un paziente considerato particolarmente a rischio a causa dell’epidemia di COVID-19 possono essere consegnate nell’istituzione o dispensate a casa dal medico competente o da una persona da esso incaricata fino a quattro dosi giornaliere, se sono adempite le seguenti condizioni:
+A un paziente possono essere consegnate dal medico competente o da una persona da esso incaricata fino a sette dosi giornaliere, se sono adempite le seguenti condizioni:
 
 - a. il paziente ha seguito una cura basata sulla prescrizione di diacetilmorfina ininterrottamente per almeno sei mesi;
-- b. la salute e la situazione sociale del paziente sono sufficientemente stabiliz­zate;
-- c. gli ultimi due prelievi di urina non hanno rilevato la presenza di stupefacenti eccetto la diacetilmorfina;
-- d. il pericolo di abuso è valutato come molto esiguo.[^6]
+- b. la salute e la situazione sociale del paziente sono sufficientemente stabilizzate;
+- c. il pericolo di abuso è valutato come molto esiguo.
 
-<sup>4</sup> Ai pazienti che presentano fattori di rischio elevati quali la comorbilità, il medico curante può aumentare fino a sette il numero di dosi giornaliere consegnate o dispensate di cui al capoverso 3 e ridurre il periodo stabilito di cui al capoverso 3 lettera a.[^7]
+<sup>4</sup> Su richiesta motivata del medico competente, l’UFSP può ridurre il periodo stabilito di cui al capoverso 3 lettera a se per il paziente è difficile recarsi regolarmente presso l’istituzione titolare dell’autorizzazione secondo l’articolo 16 capoverso 1, segnatamente in caso di comorbilità o di attività professionale.
 
-<sup>5</sup> In caso di consegna o dispensazione di cui ai capoversi 3 e 4, il medico competente o la persona da esso incaricata prende contatto almeno due volte alla settimana con il paziente per verificare se quest’ultimo assume le dosi conformemente alla prescrizione. In caso di dubbio rinuncia alle possibilità di cui ai capoversi 2–4. [^8]
+<sup>5</sup>
 
-<sup>6</sup> Le istituzioni per le cure basate sulla prescrizione di diacetilmorfina presentano ogni trimestre all’UFSP un rapporto sulla consegna e sulla dispensazione di cui ai capoversi 3 e 4, la prima volta il 15 gennaio 2021.[^9]
+In casi eccezionali, su richiesta motivata del medico competente, l’UFSP può autorizzare la consegna a un paziente di dosi giornaliere fino a un mese se:
+
+- a. sono adempite le condizioni secondo il capoverso 3 lettere a e c;
+- b. il paziente è particolarmente ben stabilizzato; e
+- c. il paziente deve partire per un determinato periodo per motivi personali o professionali.
+
+<sup>6</sup> In caso di consegna di cui ai capoversi 3–5, il medico competente o la persona da esso incaricata prende contatto almeno due volte alla settimana con il paziente per verificare se quest’ultimo assume le dosi conformemente alla prescrizione. In caso di dubbio rinuncia alle agevolazioni di cui ai capoversi 3–5.
 
 ###### Art. 14 Istituzione per cure basate sulla prescrizione di diacetilmorfina
 
 <sup>1</sup>
 
-Possono dispensare cure basate sulla prescrizione di diacetilmorfina le istituzioni che:
+Le istituzioni per cure basate sulla prescrizione di diacetilmorfina (istituzioni di cura) sono istituzioni autorizzate a somministrare e consegnare la diacetilmorfina che:
 
-- a. garantiscono una cura e un’assistenza interdisciplinari;
-- b. riuniscono le competenze specifiche del personale medico e di altri specialisti;
-- c. dispongono di sufficiente personale di cura e di assistenza;
-- d. dispongono di locali dotati dell’infrastruttura appropriata; e
-- e. sono in grado di garantire la sicurezza e la qualità nell’impiego della diacetilmorfina.
+- a. dispongono di un’autorizzazione secondo l’articolo 16 capoverso 1;
+- b. garantiscono una cura e un’assistenza interdisciplinari;
+- c. riuniscono le competenze specifiche del personale medico e di altri specialisti;
+- d. dispongono di sufficiente personale di cura e di assistenza;
+- e. hanno locali dotati dell’infrastruttura appropriata; e
+- f. sono in grado di garantire la sicurezza e la qualità nell’impiego della diacetilmorfina.[^9]
 
 <sup>2</sup> Cantoni, Comuni o organizzazioni private possono essere responsabili delle istituzioni che dispensano cure basate sulla prescrizione di diacetilmorfina.
+
+###### Art. 14a[^10] Istituzione esterna appropriata
+
+<sup>1</sup>
+
+L’istituzione di cura può delegare la somministrazione e la consegna di diacetilmorfina a un’istituzione esterna appropriata se quest’ultima:
+
+- a. ha ricevuto informazioni e istruzioni adeguate da parte dell’istituzione di cura;
+- b. dispone di personale sufficientemente formato; e
+- c. dispone di locali e infrastrutture appropriate.
+
+<sup>2</sup> Se un’istituzione esterna appropriata è incaricata della somministrazione o della consegna di diacetilmorfina in dosi giornaliere etichettate specificamente a nome del paziente, l’istituzione di cura presenta immediatamente un annuncio per ciascun paziente all’UFSP o alle autorità cantonali competenti.
+
+<sup>3</sup>
+
+Nell’autorizzazione rilasciata all’istituzione di cura, l’UFSP prevede oneri e condizioni adattati, segnatamente se:
+
+- a. le condizioni di cui al capoverso 1 non sono interamente adempite;
+- b. l’adeguato accompagnamento terapeutico del paziente non è garantito.
+
+<sup>4</sup>
+
+L’UFSP rifiuta la delega segnatamente se:
+
+- a. le condizioni di cui al capoverso 1 non sono adempite;
+- b. l’adeguato accompagnamento terapeutico del paziente non può essere garantito.
 
 ###### Art. 15 Personale di cura
 
 <sup>1</sup>
 
-Il personale di cura di un’istituzione che dispensa cure basate sulla prescrizione di diacetilmorfina deve comprendere almeno:
+Il personale di cura di un’istituzione di cura deve comprendere almeno:[^11]
 
 - a. un medico autorizzato a prescrivere la diacetilmorfina e responsabile della direzione medica;
 - b. uno specialista responsabile dell’assistenza psicosociale; e
@@ -212,20 +244,20 @@ Il personale di cura di un’istituzione che dispensa cure basate sulla prescriz
 
 <sup>3</sup> Uno specialista può essere responsabile di due settori di assistenza se possiede la formazione necessaria e le sue capacità di assistenza lo consentono.
 
-<sup>4</sup> Se il coordinamento interdisciplinare dell’assistenza lo permette, in casi eccezionali motivati è possibile delegare a persone o a istituzioni esterne qualificate la responsabilità di singoli settori di cura e di assistenza. La prescrizione di diacetilmorfina non può essere delegata.
+<sup>4</sup> ...[^12]
 
 ###### Art. 16 Autorizzazione dell’istituzione
 
-<sup>1</sup> Ogni istituzione che intende dispensare cure basate sulla prescrizione di diacetilmorfina deve ottenere un’autorizzazione dell’UFSP.
+<sup>1</sup> Ogni istituzione di cura deve disporre di un’autorizzazione dell’UFSP.[^13]
 
 <sup>2</sup>
 
-L’UFSP rilascia l’autorizzazione se:
+L’autorizzazione è rilasciata se:
 
 - a. è stata rilasciata l’autorizzazione cantonale di cui all’articolo 3*e* capoverso 1 LStup;
-- b. sono adempite le condizioni per dispensare cure basate sulla prescrizione di diacetilmorfina, nonché i requisiti riguardanti il personale di cura e l’istituzione stabiliti dalla presente ordinanza.
+- b. sono adempite le condizioni per prescrivere una cura a base di diacetilmorfina nonché i requisiti riguardanti il personale di cura e l’istituzione stabiliti dalla presente ordinanza.[^14]
 
-<sup>3</sup> In casi eccezionali è possibile rilasciare un’autorizzazione a un’istituzione non specializzata se è il solo mezzo per permettere a un paziente di proseguire la cura basata sulla prescrizione di diacetilmorfina. L’autorizzazione è limitata alla durata del soggiorno del paziente nell’istituzione.
+<sup>3</sup> ...[^15]
 
 <sup>4</sup> L’autorizzazione è valida al massimo cinque anni. Può essere rinnovata su richiesta.
 
@@ -237,7 +269,7 @@ L’UFSP rilascia l’autorizzazione se:
 
 ###### Art. 18 Autorizzazione del medico
 
-<sup>1</sup> L’UFSP rilascia ai medici autorizzati a prescrivere stupefacenti un’autorizzazione per l’acquisizione, l’impiego e la dispensazione di diacetilmorfina nell’ambito di una cura basata sulla prescrizione di questa sostanza (autorizzazione del medico) se dispongono di esperienza nella cura di persone gravemente dipendenti da eroina.
+<sup>1</sup> L’UFSP rilascia ai medici autorizzati a prescrivere stupefacenti destinati alla cura di persone affette da dipendenza un’autorizzazione per l’acquisizione, la somministrazione e la consegna di diacetilmorfina nell’ambito di una cura basata sulla prescrizione di questa sostanza (autorizzazione del medico) se essi dispongono di sufficiente esperienza nel settore delle dipendenze.[^16]
 
 <sup>2</sup> L’autorizzazione è valida al massimo cinque anni. Può essere rinnovata su richiesta.
 
@@ -262,11 +294,11 @@ L’UFSP rilascia a un paziente un’autorizzazione per seguire una cura basata 
 - a. sono adempiti i criteri di ammissione di cui all’articolo 10;
 - b. la direzione medica ha presentato la domanda di ammissione a una cura basata sulla prescrizione di diacetilmorfina e di rilascio di un’autorizzazione del paziente conformemente al capoverso 2;
 - c. l’autorità cantonale competente secondo l’articolo 3*e* capoverso 1 LStup non ha sollevato obiezioni; e
-- d. la cura basata sulla prescrizione di diacetilmorfina è eseguita in un’istituzione che dispone dell’autorizzazione secondo l’articolo 16.
+- d.[^17] la cura basata sulla prescrizione di diacetilmorfina è prescritta presso un’istituzione titolare di un’autorizzazione secondo l’articolo 16 capoverso 1.
 
-<sup>2</sup> La domanda di rilascio al paziente dell’autorizzazione per seguire una cura basata sulla prescrizione di diacetilmorfina deve contenere i dati menzionati nell’articolo 9.
+<sup>3</sup> In caso di autorizzazione di una consegna secondo l’articolo 13 capoverso 5 o di annuncio di delega a un’istituzione esterna appropriata secondo l’articolo 14*a* capoverso 2, l’UFSP può adeguare l’autorizzazione del paziente e prevedere oneri e condizioni adattati.[^18]
 
-<sup>3</sup> L’autorizzazione è valida al massimo due anni. Può essere rinnovata su richiesta se i presupposti per il rilascio sono adempiti.
+<sup>4</sup> L’autorizzazione è valida al massimo cinque anni. Può essere rinnovata su richiesta se i presupposti per il rilascio sono adempiti.[^19]
 
 ###### Art. 22 Scadenza dell’autorizzazione del paziente
 
@@ -285,9 +317,9 @@ L’UFSP può revocare al paziente l’autorizzazione a seguire la cura basata s
 - d. rifiuta di principio e reiteratamente le cure concomitanti o rifiuta in generale di ricevere assistenza;
 - e. viola le ulteriori disposizioni legali o il regolamento interno dell’istituzione.
 
-###### Art. 24 Informazione
+###### Art. 24[^20] Informazione
 
-L’UFSP pubblica ogni anno un rapporto sull’esecuzione, lo svolgimento e l’evoluzione delle cure basate sulla prescrizione di diacetilmorfina.
+L’UFSP pubblica ogni due anni un rapporto sull’esecuzione, l’andamento e l’evoluzione delle cure basate sulla prescrizione di diacetilmorfina.
 
 ###### Art. 25 Controllo
 
@@ -337,7 +369,7 @@ Sono necessarie le seguenti indicazioni:
   - 2. lo scopo dell’uso dello stupefacente, e
   - 3. il quantitativo e il luogo d’acquisto dello stupefacente;
 - b. per ottenere l’autorizzazione secondo il capoverso 1 lettera b va fornita la prova che i presupposti della buona prassi di laboratorio sono rispettati;
-- c.[^10] per ottenere l’autorizzazione secondo il capoverso 1 lettera c va fornita la prova che sono rispettate le norme della Buona prassi di fabbricazione di cui all’allegato 1 dell’ordinanza del 14 novembre 2018[^11] sull’autorizzazione dei medicamenti e le disposizioni sulle sperimentazioni cliniche previste nella legge del 15 dicembre 2000[^12] sugli agenti terapeutici e l’ordinanza del 20 settembre 2013[^13] sulle sperimentazioni cliniche con agenti terapeutici;
+- c.[^21] per ottenere l’autorizzazione secondo il capoverso 1 lettera c va fornita la prova che sono rispettate le norme della Buona prassi di fabbricazione di cui all’allegato 1 dell’ordinanza del 14 novembre 2018[^22] sull’autorizzazione dei medicamenti e le disposizioni sulle sperimentazioni cliniche previste nella legge del 15 dicembre 2000[^23] sugli agenti terapeutici e l’ordinanza del 20 settembre 2013[^24] sulle sperimentazioni cliniche con agenti terapeutici;
 - d. per ottenere l’autorizzazione secondo il capoverso 1 lettere d ed e va fornita una dichiarazione scritta del paziente con cui egli consente alla somministrazione.
 
 ###### Art. 29 Controllo
@@ -368,26 +400,13 @@ L’UFSP elabora raccomandazioni sulla garanzia della qualità negli ambiti dell
 
 <sup>2</sup> I servizi federali e i servizi cantonali forniscono su richiesta all’Osservatorio nazionale le informazioni e i dati statistici che gli occorrono.
 
-# Capitolo 7: Commissione peritale, emolumenti e protezione dei dati[^14]
+# Capitolo 7: Emolumenti e protezione dei dati[^25]
 
-## Sezione 1: Commissione peritale[^15]
+## Sezione 1: ...
 
-###### Art. 34 Compiti
+###### Art. 34[^26]
 
-<sup>1</sup>
-
-La Commissione peritale ha i compiti e le competenze seguenti:[^16]
-
-- a. funge da consulente del Consiglio federale e dell’Amministrazione federale su questioni fondamentali della politica in materia di dipendenze e della problematica della dipendenza;
-- b. osserva e analizza gli sviluppi nazionali e internazionali nell’ambito delle dipendenze;
-- c. elabora piani e idee per il futuro della politica svizzera in materia di dipendenze;
-- d. riferisce regolarmente sulle proprie attività.
-
-<sup>2</sup> Adempie i suoi compiti in maniera indipendente.
-
-<sup>3</sup> Può ottenere le informazioni disponibili presso i servizi federali interessati.
-
-###### Art. 35 a 37[^17]
+###### Art. 35 a 37[^27]
 
 ## Sezione 2: Emolumenti
 
@@ -406,7 +425,7 @@ Sono riscossi i seguenti emolumenti:
 
 <sup>3</sup> Le spese sono calcolate in base a una tariffa oraria compresa fra 100 e 250 franchi, a seconda delle qualifiche e del livello gerarchico degli impiegati che eseguono il lavoro.
 
-<sup>4</sup> Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale dell’ 8 settembre 2004[^18] sugli emolumenti.
+<sup>4</sup> Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale dell’ 8 settembre 2004[^28] sugli emolumenti.
 
 ###### Art. 39 Emolumenti speciali
 
@@ -426,7 +445,7 @@ Sono esenti da emolumenti:
 
 ###### Art. 41 Trattamento di dati personali
 
-I collaboratori dell’UFSP, delle autorità cantonali e delle istituzioni, i quali nell’ambito dell’articolo 3*f* LStup sono competenti per verificare le condizioni e l’andamento delle cure di persone dipendenti da stupefacenti, trattano i seguenti dati personali:
+I collaboratori dell’UFSP, delle autorità cantonali e delle istituzioni, i quali nell’ambito dell’articolo 18*e* LStup sono competenti per verificare le condizioni e l’andamento delle cure di persone dipendenti da stupefacenti, trattano i seguenti dati personali:[^29]
 
 - a. il cognome e il nome;
 - b. l’indirizzo e il numero di telefono;
@@ -462,8 +481,8 @@ L’UFSP e l’istituto hanno il diritto di trasmettere a terzi soltanto dati pe
 
 Le seguenti ordinanze sono abrogate:
 
-- 1. ordinanza dell’8 marzo 1999[^19] concernente la prescrizione medica di eroina;
-- 2. ordinanza del 23 ottobre 1978[^20] che fissa gli emolumenti del Laboratorio degli stupefacenti del Servizio federale dell’igiene pubblica.
+- 1. ordinanza dell’8 marzo 1999[^30] concernente la prescrizione medica di eroina;
+- 2. ordinanza del 23 ottobre 1978[^31] che fissa gli emolumenti del Laboratorio degli stupefacenti del Servizio federale dell’igiene pubblica.
 
 ###### Art. 47 Disposizioni transitorie
 
@@ -474,22 +493,33 @@ Le autorizzazioni e autorizzazioni eccezionali rilasciate prima dell’entrata i
 La presente ordinanza entra in vigore il 1° luglio 2011.
 
 [^1]: RS 812.121
-[^2]: Nuovo testo giusta l’all. n. 4 dell’O del 14 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 155).
-[^3]: Il testo della classificazione è disponibile gratuitamente presso l’Ufficio federale della sanità pubblica, Divisione programmi nazionali di prevenzione, 3003 Berna e può essere consultato all’indirizzo Internet http://apps.who.int/classifications/apps/icd/icd10online/.
-[^4]: La definizione dell’OMS è disponibile gratuitamente presso l’Ufficio federale della sanità pubblica, Divisione programmi nazionali di prevenzione, 3003 Berna e può essere consultata all’indirizzo Internet http://apps.who.int/gb/bd/PDF/bd47/EN/constitution-en.pdf/.
-[^5]: Nuovo testo giusta il n. I dell’O del 25 set. 2020, in vigore dal 28 set. 2020 al 31 mar. 2023 (RU 2020 3829; 2021 808).
-[^6]: Nuovo testo giusta il n. I dell’O del 25 set. 2020, in vigore dal 28 set. 2020 al 31 mar. 2023 (RU 2020 3829; 2021 808).
-[^7]: Nuovo testo giusta il n. I dell’O del 25 set. 2020, in vigore dal 28 set. 2020 al 31 mar. 2023 (RU 2020 3829; 2021 808).
-[^8]: Introdotto dal n. I dell’O del 25 set. 2020, in vigore dal 28 set. 2020 al 31 mar. 2023 (RU 2020 3829; 2021 808).
-[^9]: Introdotto dal n. I dell’O del 25 set. 2020, in vigore dal 28 set. 2020 al 31 mar. 2023 (RU 2020 3829; 2021 808).
-[^10]: Nuovo testo giusta l’all. 8 n. II 2 dell’O del 14 nov. 2018 sull’autorizzazione dei medicamenti, in vigore dal 1° gen. 2019 (RU 2018 5029).
-[^11]: RS 812.212.1
-[^12]: RS 812.21
-[^13]: RS 810.305
-[^14]: Nuovo testo giusta l’all. n. 4 dell’O del 14 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 155).
-[^15]: Nuovo testo giusta l’all. n. 4 dell’O del 14 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 155).
-[^16]: Nuovo testo giusta l’all. n. 4 dell’O del 14 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 155).
-[^17]: Abrogati dall’all. n. 4 dell’O del 14 dic. 2018, con effetto dal 1° feb. 2019 (RU 2019 155).
-[^18]: RS 172.041.1
-[^19]: [RU 1999 1313, 2009 2641]
-[^20]: [RU 1978 1622]
+[^2]: Nuovo testo giusta il n. I dell’O del 3 mar. 2023, in vigore il 1° apr. 2023 (RU 2023 138).
+[^3]: Abrogata dal n. I dell’O del 3 mar. 2023, con effetto dal 1° apr. 2023 (RU 2023 138).
+[^4]: Nuovo testo giusta il n. I dell’O del 3 mar. 2023, in vigore il 1° apr. 2023 (RU 2023 138).
+[^5]: Nuovo testo giusta il n. I dell’O del 3 mar. 2023, in vigore il 1° apr. 2023 (RU 2023 138).
+[^6]: Il testo della classificazione è disponibile gratuitamente presso l’Ufficio federale della sanità pubblica, divisione Programmi nazionali di prevenzione, 3003 Berna e può essere consultato all’indirizzo Internet https://icd.who.int/browse11/l-m/en.
+[^7]: La definizione dell’OMS è disponibile gratuitamente presso l’Ufficio federale della sanità pubblica, Divisione programmi nazionali di prevenzione, 3003 Berna e può essere consultata all’indirizzo Internet http://apps.who.int/gb/bd/PDF/bd47/EN/constitution-en.pdf/.
+[^8]: Nuovo testo giusta il n. I dell’O del 3 mar. 2023, in vigore il 1° apr. 2023 (RU 2023 138).
+[^9]: Nuovo testo giusta il n. I dell’O del 3 mar. 2023, in vigore il 1° apr. 2023 (RU 2023 138).
+[^10]: Introdotto dal n. I dell’O del 3 mar. 2023, in vigore il 1° apr. 2023 (RU 2023 138).
+[^11]: Nuovo testo giusta il n. I dell’O del 3 mar. 2023, in vigore il 1° apr. 2023 (RU 2023 138).
+[^12]: Abrogato dal n. I dell’O del 3 mar. 2023, con effetto dal 1° apr. 2023 (RU 2023 138).
+[^13]: Nuovo testo giusta il n. I dell’O del 3 mar. 2023, in vigore il 1° apr. 2023 (RU 2023 138).
+[^14]: Nuovo testo giusta il n. I dell’O del 3 mar. 2023, in vigore il 1° apr. 2023 (RU 2023 138).
+[^15]: Abrogato dal n. I dell’O del 3 mar. 2023, con effetto dal 1° apr. 2023 (RU 2023 138).
+[^16]: Nuovo testo giusta il n. I dell’O del 3 mar. 2023, in vigore il 1° apr. 2023 (RU 2023 138).
+[^17]: Nuovo testo giusta il n. I dell’O del 3 mar. 2023, in vigore il 1° apr. 2023 (RU 2023 138).
+[^18]: Nuovo testo giusta il n. I dell’O del 3 mar. 2023, in vigore il 1° apr. 2023 (RU 2023 138).
+[^19]: Introdotto dal n. I dell’O del 3 mar. 2023, in vigore il 1° apr. 2023 (RU 2023 138).
+[^20]: Nuovo testo giusta il n. I dell’O del 3 mar. 2023, in vigore il 1° apr. 2023 (RU 2023 138).
+[^21]: Nuovo testo giusta l’all. 8 n. II 2 dell’O del 14 nov. 2018 sull’autorizzazione dei medicamenti, in vigore dal 1° gen. 2019 (RU 2018 5029).
+[^22]: RS 812.212.1
+[^23]: RS 812.21
+[^24]: RS 810.305
+[^25]: Nuovo testo giusta il n. I dell’O del 3 mar. 2023, in vigore il 1° apr. 2023 (RU 2023 138).
+[^26]: Abrogato dal n. I dell’O del 3 mar. 2023, con effetto dal 1° apr. 2023 (RU 2023 138).
+[^27]: Abrogati dall’all. n. 4 dell’O del 14 dic. 2018, con effetto dal 1° feb. 2019 (RU 2019 155).
+[^28]: RS 172.041.1
+[^29]: Nuovo testo giusta il n. I dell’O del 3 mar. 2023, in vigore il 1° apr. 2023 (RU 2023 138).
+[^30]: [RU 1999 1313; 2009 2641]
+[^31]: [RU 1978 1622]
