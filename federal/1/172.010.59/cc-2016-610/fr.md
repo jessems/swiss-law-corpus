@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/610"
 title: "Ordonnance du 19 octobre 2016 sur les systèmes de gestion des données d'identification et les services d'annuaires de la Confédération (OIAM)"
 short: "OIAM"
 lang: "fr"
-version: "2022-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/610/20220601/fr/xml/fedlex-data-admin-ch-eli-cc-2016-610-20220601-fr-xml-2.xml"
+version: "2023-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/610/20230401/fr/xml/fedlex-data-admin-ch-eli-cc-2016-610-20230401-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordonnance<br>sur les systèmes de gestion des données d’identification et le
 
 (OIAM)
 
-du 19 octobre 2016 (Etat le 1<sup>er</sup> juin 2022)
+du 19 octobre 2016 (État le 1<sup>er</sup> avril 2023)
 
 Le Conseil fédéral suisse,
 
-vu la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration (LOGA)[^1],<br>vu l’art. 27, al. 5 et 6, de la loi du 24 mars 2000 sur le personnel de<br>la Confédération[^2],<br>vu les art. 2*a*, al. 2, et 186 de la loi fédérale du 3 octobre 2008 sur les systèmes d’informations de l’armée (LSIA)[^3],[^4]
+vu la loi du 21 mars 1997 sur l’organisation du gouvernement et de l’administration (LOGA)[^1],<br>vu l’art. 27, al. 5 et 6, de la loi du 24 mars 2000 sur le personnel de la Confédération[^2],<br>vu les art. 2*a*, al. 2, et 186, al. 1 et 2, de la loi fédérale du 3 octobre 2008 sur les systèmes d’information de l’armée et du DDPS (LSIA)[^3],[^4]
 
 arrête:
 
@@ -381,13 +381,13 @@ Remarque préliminaire: pour la signification des astérisques (*), voir l’art
 | 1. Degré de contrôle |  | x |  |
 | 2. Date de la prochaine répétition du contrôle |  | x |  |
 | [tab] g. Données qui ne peuvent être traitées que dans le système IAM exploité par la Base d’aide au commandement de l’armée suisse (art. 5, al. 1, let. c) |  |  |  |
-| 1. ... |  |  |  |
+| 1. … |  |  |  |
 | 2. Caractéristiques biométriques personnelles particulières: scan de l’iris, scan des veines, empreinte digitale, empreinte de la main, caractéristiques de la forme du visage et profil de la voix (art. 2*a* LSIA) |  | x |  |
 
 [^1]: RS 172.010
 [^2]: RS 172.220.1
 [^3]: RS 510.91
-[^4]: Nouvelle teneur selon le ch. I de l’O du 14 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4739).
+[^4]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
 [^5]: IAM = Identity and Access Management (gestion des identités et des accès)
 [^6]: RS 172.010.1
 [^7]: Nouvelle teneur selon l’annexe ch. 8 de l’O du 25 nov. 2020 sur la transformation numérique et l’informatique, en vigueur depuis le 1er janv. 2021 (RO 2020 5871).
