@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "I 3 17.03"
 title: "Règlement sur le Fonds de répartition des bénéfices de la Loterie romande"
 lang: "fr"
-version: "2021-03-10"
-source: "https://www.lexfind.ch/tolv/218649/fr"
+version: "2023-04-01"
+source: "https://www.lexfind.ch/tolv/229822/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33398"
 format: "pdf"
 ---
 
-rsGE I 3 17.03: Règlement sur le Fonds de répartition des bénéfices de la Loterie ...
+rsGE I 3 17.03: Règlement sur le Fonds de répartition des bénéfices de la Loterie romande (RFRBLoRo)
 
 Source SILGENEVE PUBLIC
 
-Nouveau règlement
+Dernières modifications au 1er avril 2023
 
 Règlement sur le Fonds de
 répartition des bénéfices de la
@@ -72,7 +72,7 @@ Art. 5
 Liquidités
 Source SILGENEVE PUBLIC, 1
 
-rsGE I 3 17.03: Règlement sur le Fonds de répartition des bénéfices de la Loterie ...
+rsGE I 3 17.03: Règlement sur le Fonds de répartition des bénéfices de la Loterie romande (RFRBLoRo)
 Les liquidités du fonds sont déposées selon des modalités définies par convention liant le fonds et le
 département des finances et des ressources humaines.
 Art. 6
@@ -88,12 +88,10 @@ département.
 Art. 8
 Approbation des états financiers
 Les états financiers du fonds sont soumis, après révision, à l'approbation du Conseil d'Etat.
-Art. 9
+Art. 9(1)
 Rapport d'activité annuel
-L'organe de répartition publie annuellement un rapport d'activité qui contient au minimum les données
-suivantes :
-a) la nature des projets soutenus;
-b) les états financiers synthétiques du fonds.
+L'organe de répartition publie annuellement un rapport d'activité conformément à l'article 13, alinéa 2, de la
+convention romande.
 
 Chapitre II
 
@@ -109,48 +107,46 @@ b) 6 membres pour siéger à l'assemblée générale de la Loterie romande en qu
 représentant le canton de Genève.
 Art. 11
 Rémunération, secret de fonction et récusation
-1 Les membres de l’organe de répartition sont rémunérés selon les modalités prévues par le règlement sur les
-commissions officielles, du 10 mars 2010.
+1 La rémunération des membres de l’organe de répartition et le remboursement de leurs frais s'effectuent selon
+les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010. (1)
 2 Ils sont soumis au secret de fonction conformément à l'article 10 de la convention romande.
-3 Ils se récusent conformément à l'article 11 de la convention romande et à l'article 15 de la loi sur la procédure
-administrative, du 12 septembre 1985.
+3 Ils se récusent conformément à l'article 11 de la convention romande. La loi sur la procédure administrative,
+du 12 septembre 1985, s'applique pour le surplus.(1)
 Art. 12
 Contributions
 1 Les contributions versées doivent être considérées comme des subventions sous l'angle de la loi fédérale
 régissant la taxe sur la valeur ajoutée, du 12 juin 2009; elles conduisent en règle générale à une réduction du
 droit à déduction de l'impôt préalable auprès du bénéficiaire s’il est contribuable TVA.
 2 Nul ne peut se prévaloir d'un droit à une contribution en provenance du fonds.
-3 Le Conseil d'Etat publie les noms des bénéficiaires des contributions versées par le fonds et les montants
-alloués.
-Art. 13
-Attributions
-L'organe de répartition a notamment pour tâches :
-a) d'étudier les demandes de contributions qui lui sont adressées et de proposer périodiquement au Conseil
-d'Etat la répartition des bénéfices d'exploitation de la Loterie romande attribués au canton de Genève;
+Art. 13(1) Attributions
+1 L'organe de répartition a notamment pour attributions :
+a) de statuer sur les demandes de contributions qui lui sont adressées et de proposer périodiquement au
+Conseil d'Etat la répartition des bénéfices d'exploitation de la Loterie romande attribués au fonds;
 b) de statuer sur les propositions de contributions à des bénéficiaires actifs dans plusieurs cantons, en
 application de l'article 15, alinéa 4, de la convention romande;
 c) de veiller à une utilisation des contributions accordées conforme aux projets présentés et aux conditions
 fixées;
-d) de formuler les propositions de révocation de contributions;
+d) de statuer sur les révocations de contributions;
 e) d'assurer le versement des contributions et le recouvrement des montants devant être restitués;
 f) de mettre en place et de maintenir le système de contrôle interne;
 g) d'assurer la gestion du fonds et l'établissement des états financiers;
-
-Source SILGENEVE PUBLIC, 2
-
-rsGE I 3 17.03: Règlement sur le Fonds de répartition des bénéfices de la Loterie ...
 h) d'engager et de licencier le personnel éventuel du fonds, soumis par analogie à la loi générale relative au
 personnel de l'administration cantonale, du pouvoir judiciaire et des établissements publics médicaux, du
 4 décembre 1997;
-i) d'établir un règlement de fonctionnement qui doit être soumis à la ratification du département;
-j) d'établir et de publier un rapport d'activité annuel, conformément à l'article 9 du présent règlement.
+i) d'établir un règlement de fonctionnement ou des directives internes qui doivent être soumis à la ratification
+du département.
+Source SILGENEVE PUBLIC, 2
+
+rsGE I 3 17.03: Règlement sur le Fonds de répartition des bénéfices de la Loterie romande (RFRBLoRo)
+2 Les compétences du Conseil d'Etat selon l'article 16 sont réservées.
+
 Art. 14
 Critères de répartition
 1 Dans l'élaboration de ses propositions, l'organe de répartition applique les articles 17 à 21 de la convention
 romande, ainsi que les critères du présent règlement.
-2 Les bénéfices ne peuvent être attribués qu'en faveur de la bienfaisance ou de l'utilité publique; ils ne peuvent
-être destinés à assurer l'exécution d'obligations légales, de droit public, au sens de l'article 125 de la loi fédérale
-sur les jeux d'argent, du 29 septembre 2017.
+2 Les bénéfices ne peuvent être attribués qu'en faveur de l'utilité publique; ils ne peuvent être destinés à assurer
+l'exécution d'obligations légales, de droit public, conformément à l'article 125 de la loi fédérale sur les jeux
+d'argent, du 29 septembre 2017.(1)
 Art. 15
 Révocation et restitution
 1 Une contribution peut être révoquée, en tout ou partie, lorsque, notamment :
@@ -173,14 +169,14 @@ d'utilité publique.
 2 Le montant ayant fait l'objet de la révocation doit être restitué au fonds.
 3 Lorsqu'une institution bénéficiaire renonce en tout ou partie à la contribution accordée, elle restitue au fonds
 le montant en cause.
-Art. 16
-Compétences du Conseil d'Etat
-1 Le Conseil d'Etat décide des contributions et des révocations au vu des propositions de l'organe de répartition.
+Art. 16(1) Compétences du Conseil d'Etat
+1 Le Conseil d'Etat ratifie les contributions, les refus et les révocations au vu des décisions de l'organe de
+répartition, conformément aux articles 21, alinéa 2, et 22, alinéa 2, de la convention romande.
 2 Le Conseil d'Etat prend acte des restitutions.
-3 Il désigne, en plus des membres constituant l'organe de répartition, une personne représentant le canton pour
-siéger au conseil d'administration de la Loterie romande conformément à l'article 24 des statuts de la Loterie
-romande.
-4 Les décisions du Conseil d'Etat ne sont pas susceptibles de recours.
+3 En application de l'article 21, alinéa 8, de la convention romande, les décisions relatives aux demandes de
+contributions ratifiées par le Conseil d'Etat ne sont pas susceptibles de recours.
+4 Le Conseil d'Etat publie les noms des bénéficiaires des contributions versées par le fonds et les montants
+alloués.
 
 Chapitre III
 
@@ -201,9 +197,9 @@ en vertu du présent règlement, et ce jusqu'au terme de leur mandat initial.
 droits et obligations du fonds institué par le règlement relatif à la répartition des bénéfices de la Loterie romande,
 du 23 novembre 2009.
 
-Source SILGENEVE PUBLIC, 3
+RSG
 
-rsGE I 3 17.03: Règlement sur le Fonds de répartition des bénéfices de la Loterie ...
+Intitulé
 
 Date
 d'adoption
@@ -211,14 +207,16 @@ d'adoption
 Entrée en
 vigueur
 
+Source SILGENEVE PUBLIC, 3
+
+rsGE I 3 17.03: Règlement sur le Fonds de répartition des bénéfices de la Loterie romande (RFRBLoRo)
 I 3 17.03 R sur le Fonds de répartition des 03.03.2021
 bénéfices de la Loterie romande
-Modification : néant
+Modifications :
+1. n.t. : 9, 11/1, 11/3, 13, 14/2, 16; a. : 12/3 01.03.2023
 
 10.03.2021
 
-RSG
-
-Intitulé
+01.04.2023
 
 Source SILGENEVE PUBLIC, 4
