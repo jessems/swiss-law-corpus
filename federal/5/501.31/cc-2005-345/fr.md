@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/345"
 title: "Ordonnance du 27 avril 2005 sur le Service sanitaire coordonné (OSSC)"
 short: "OSSC"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/345/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2005-345-20230101-fr-xml-3.xml"
+version: "2023-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/345/20230401/fr/xml/fedlex-data-admin-ch-eli-cc-2005-345-20230401-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le Service sanitaire coordonné
 
 (OSSC)
 
-du 27 avril 2005 (État le 1<sup>er</sup> janvier 2023)
+du 27 avril 2005 (État le 1<sup>er</sup> avril 2023)
 
 Le Conseil fédéral suisse,
 
@@ -62,11 +62,11 @@ L’OFPP est chargé des tâches suivantes en lien avec le SSC:[^5]
 
 ###### Art. 6[^9] Traitement de données
 
-L’OFPP[^10] traite les données personnelles pour le SSC conformément à l’art. 35 de l’ordonnance du 16 décembre 2009 sur les systèmes d’information de l’armée[^11].
+L’OFPP traite pour le SSC les données personnelles visées à l’art. 35 de l’ordonnance du 16 décembre 2009 sur les systèmes d’information de l’armée et du DDPS[^10].
 
 ###### Art. 7 Institutions concernées
 
-À l’échelon de la Confédération, l’OFPP est appuyé par les institutions suivantes:
+À l’échelon de la Confédération, l’OFPP[^11] est appuyé par les institutions suivantes:
 
 - a. la conférence de direction du SSC;
 - b. l’OSANC;
@@ -147,9 +147,9 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> juin 2005.
 [^6]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 103).
 [^7]: Introduite par le ch. I de l’O du 18 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 103).
 [^8]: Abrogé par le ch. I de l’O du 23 sept. 2022, avec effet au 1er janv. 2023 (RO 2022 570).
-[^9]: Nouvelle teneur selon le ch. I 3 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5971).
-[^10]: Nouvelle expression selon le ch. I de l’O du 23 sept. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 570). Il a été tenu compte de cette mod. dans tout le texte.
-[^11]: RS 510.911
+[^9]: Nouvelle teneur selon l’annexe ch. 4 de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 133).
+[^10]: RS 510.911
+[^11]: Nouvelle expression selon le ch. I de l’O du 23 sept. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 570). Il a été tenu compte de cette mod. dans tout le texte.
 [^12]: Nouvelle teneur selon le ch. I de l’O du 18 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 103).
 [^13]: Introduit par le ch. I de l’O du 18 déc. 2015, en vigueur depuis le 1er fév. 2016 (RO 2016 103).
 [^14]: Nouvelle teneur selon le ch. I de l’O du 23 sept. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 570).
