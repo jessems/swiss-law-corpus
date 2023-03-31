@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "141.21"
 title: "Weisung über Entschädigungen für Mitglieder und Fraktionen des Kantonsrates"
 lang: "de"
-version: "2019-08-23"
-source: "https://ar.clex.ch/api/de/texts_of_law/141.21/versions/1272/show_as_json"
+version: "2023-04-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/141.21/versions/1460/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2714"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Weisung über Entschädigungen für Mitglieder und Fraktionen des Kantonsrates
 
-vom 12.08.2019 (Stand 23.08.2019)
+vom 12.08.2019 (Stand 01.04.2023)
 
 Das Büro des Kantonsrates von Appenzell Ausserrhoden,
 
@@ -60,7 +60,7 @@ beschliesst:
 - c) eine Traktandenliste vorliegt
 - d) und Protokoll geführt wird.
 
-<sup>2</sup> Rekrutierungsgespräche von Wahlausschüssen berechtigen zum Bezug von Taggeldern.
+<sup>2</sup> Rekrutierungsgespräche von Wahlausschüssen berechtigen zum Bezug von Taggeldern. Für das Studium der Rekrutierungsunterlagen wird gesondert ein ganzes Taggeld ausgerichtet. \*
 
 <sup>3</sup> Die Teilnahme an Informations- und Weiterbildungsveranstaltungen des Kantonsrates berechtigt zum Bezug von Taggeldern, sofern die Veranstaltungen vom Büro genehmigt wurden.
 
@@ -125,11 +125,13 @@ Lf. Nr. / Abl. 1381 / 2019, S. 1108
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 12.08.2019 | 23.08.2019 | Erlass | Erstfassung | 1381 / 2019, S. 1108 |
+| 13.03.2023 | 01.04.2023 | Art. 4 Abs. 2 | geändert | 12 / 24.03.2023 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 12.08.2019 | 23.08.2019 | Erstfassung | 1381 / 2019, S. 1108 |
+| Art. 4 Abs. 2 | 13.03.2023 | 01.04.2023 | geändert | 12 / 24.03.2023 |
 
 [^1]: GO KR (bGS 141.2)
