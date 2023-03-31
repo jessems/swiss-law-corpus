@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "850.11"
 title: "Sozialhilfeverordnung"
 lang: "de"
-version: "2023-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/850.11/versions/3458/show_as_json"
+version: "2023-04-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/850.11/versions/3460/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3436"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Sozialhilfeverordnung
 
 (SHV)
 
-Vom 25.09.2001 (Stand 01.01.2023)
+Vom 25.09.2001 (Stand 01.04.2023)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -182,26 +182,55 @@ beschliesst:
 
 - a. bei Wegzug aus der Gemeinde ein Zehrgeld für 1 Monat in der Höhe von § 9 sowie die angemessenen Wohnungskosten der Zuzugsgemeinde für 1 Monat.
 
-###### § 16 Freie Einkünfte und freie Vermögensbeträge (§ 7 Abs. 3 SHG)
+###### § 15a \* Zuschüsse (§ 6<sup>bis</sup> SHG)
 
-<sup>1</sup> Als freie Einkünfte gelten:
+<sup>1</sup> Als Einkommensfreibetrag nach § 6<sup>bis</sup> Abs. 2 SHG gilt ein die Selbständigkeit und Selbsthilfe erhaltender und fördernder Anteil am Erwerbseinkommen, jedoch pro Monat mindestens CHF 100.– und höchstens CHF 400.– pro Person.
 
-- a. \* ein die Selbständigkeit und Selbsthilfe erhaltender und fördernder Anteil am Erwerbseinkommen, jedoch pro Monat mindestens CHF 100.– und höchstens CHF 400.– pro Person oder CHF 700.– pro Haushalt;
-- b. \* zusätzlich CHF 3'000.– pro Jahr bei Erwerbseinkommen, das Personen ohne eigenen Haushalt bis zum 20. Altersjahr neben der Ausbildung verdienen;
-- c. ein angemessenes Mass von Genugtuungssummen und Integritätsentschädigungen;
-- d. \* Gefälligkeitszuwendungen bei der Teilnahme an einem Förderungsprogramm oder bei der Ausübung einer Beschäftigung.
+<sup>2</sup> Die Höhe des Motivationszuschusses nach § 6<sup>bis</sup> Abs. 3 SHG beträgt CHF 100.– pro Person pro Monat.
+
+<sup>3</sup> Die Höhe des Beschäftigungszuschusses nach § 6<sup>bis</sup> Abs. 4 SHG beträgt CHF 80.– pro Person pro Monat.
+
+<sup>4</sup> Die Höhe der Gefälligkeitszuwendungen von Dritten nach § 6<sup>bis</sup> Abs. 5 SHG beträgt höchstens CHF 50.– pro Person pro Monat.
+
+<sup>5</sup> Personen, die Anrecht auf einen Motivationszuschuss nach § 6<sup>bis</sup> Abs. 3 Bst. a SHG haben, erhalten diesen rückwirkend nach erfolgreichem Abschluss der Massnahme ausbezahlt.
+
+###### § 15b \* Langzeitbezug (§ 6<sup>ter</sup> SHG)
+
+<sup>1</sup> Die Höhe der Minderung nach § 6<sup>ter</sup> Abs. 1 SHG beträgt CHF 40.– pro Person pro Monat.
+
+<sup>2</sup> Nach Wegfallen des Ausnahmegrunds wird keine neue 2-Jahres-Frist ausgelöst bei:
+
+- a. Müttern mit Kindern unter 12 Monaten;
+- b. erwerbstätigen Personen;
+- c. Personen in Ausbildung;
+- d. Personen, die ein Förderungsprogramm, einen Sprachförderungskurs, einen Grundkompetenzkurs oder ein Beschäftigungsprogramm besuchen;
+- e. Personen mit einer zu mindestens 70 % ärztlich attestierten Arbeitsunfähigkeit;
+- f. andere Personen in begründeten Ausnahmefällen.
+
+<sup>3</sup> Bei Kindern wird die Frist im Sinne einer Bezugsdauer von 2 Jahren mit dem Erreichen des 18. Lebensjahrs ausgelöst.
+
+###### § 16 Freie Vermögensbeträge (§ 7 Abs. 3 SHG) \*
+
+<sup>1</sup> … \*
 
 <sup>2</sup> Die freien Vermögensbeträge betragen für: \*
 
-- a. \* 1 unterstützte Person: CHF 2'200.–;
-- b. \* 2 unterstützte Personen: CHF 3'400.–;
-- c. \* 3 unterstützte Personen: CHF 4'200.–;
-- d. \* 4 unterstützte Personen: CHF 4'700.–;
-- e. \* 5 und mehr unterstützte Personen: CHF 5'300.–.
+- a. \* 1 unterstützte Person
+- b. \* 2 unterstützte Personen
+- c. \* 3 unterstützte Personen
+- d. \* 4 unterstützte Personen
+- e. \* 5 und mehr unterstützte Personen
+
+<sup>2<sup>bis</sup></sup> Die freien Vermögensbeträge für Personen ab 55 Jahren betragen für: \*
+
+- a. eine Einzelperson
+- b. ein Ehepaar oder eine eingetragene Partnerschaft
 
 <sup>3</sup> … \*
 
 <sup>4</sup> Der Vermögensfreibetrag wird nur einmal pro Unterstützungsperiode, in der Regel bei Unterstützungsbeginn, gewährt. \*
+
+<sup>5</sup> Als freie Vermögensbeträge gelten unabhängig von Abs. 2–4 ein angemessenes Mass von Genugtuungssummen und Integritätsentschädigungen. \*
 
 ###### § 17 \* …
 
@@ -795,6 +824,17 @@ GS 34.0262
 | 29.11.2022 | 01.01.2023 | § 9 Abs. 1, Bst. f. | geändert | GS 2022.093 |
 | 29.11.2022 | 01.01.2023 | § 9 Abs. 3 | geändert | GS 2022.093 |
 | 29.11.2022 | 01.01.2023 | § 10 Abs. 1 | geändert | GS 2022.093 |
+| 29.11.2022 | 01.04.2023 | § 15a | eingefügt | GS 2022.093 |
+| 29.11.2022 | 01.04.2023 | § 15b | eingefügt | GS 2022.093 |
+| 29.11.2022 | 01.04.2023 | § 16 | Titel geändert | GS 2022.093 |
+| 29.11.2022 | 01.04.2023 | § 16 Abs. 1 | aufgehoben | GS 2022.093 |
+| 29.11.2022 | 01.04.2023 | § 16 Abs. 2, Bst. a. | geändert | GS 2022.093 |
+| 29.11.2022 | 01.04.2023 | § 16 Abs. 2, Bst. b. | geändert | GS 2022.093 |
+| 29.11.2022 | 01.04.2023 | § 16 Abs. 2, Bst. c. | geändert | GS 2022.093 |
+| 29.11.2022 | 01.04.2023 | § 16 Abs. 2, Bst. d. | geändert | GS 2022.093 |
+| 29.11.2022 | 01.04.2023 | § 16 Abs. 2, Bst. e. | geändert | GS 2022.093 |
+| 29.11.2022 | 01.04.2023 | § 16 Abs. 2<sup>bis</sup> | eingefügt | GS 2022.093 |
+| 29.11.2022 | 01.04.2023 | § 16 Abs. 5 | eingefügt | GS 2022.093 |
 | 29.11.2022 | 01.01.2023 | § 18 Abs. 5 | geändert | GS 2022.093 |
 | 29.11.2022 | 01.01.2023 | § 18a Abs. 2 | geändert | GS 2022.093 |
 
@@ -882,17 +922,28 @@ GS 34.0262
 | § 15 Abs. 1, Bst. l | 24.11.2015 | 01.01.2016 | eingefügt | GS 2015.072 |
 | § 15 Abs. 1, Bst. m. | 24.11.2015 | 01.01.2016 | eingefügt | GS 2015.072 |
 | § 15 Abs. 2 | 25.10.2022 | 01.01.2023 | eingefügt | GS 2022.080 |
+| § 15a | 29.11.2022 | 01.04.2023 | eingefügt | GS 2022.093 |
+| § 15b | 29.11.2022 | 01.04.2023 | eingefügt | GS 2022.093 |
+| § 16 | 29.11.2022 | 01.04.2023 | Titel geändert | GS 2022.093 |
+| § 16 Abs. 1 | 29.11.2022 | 01.04.2023 | aufgehoben | GS 2022.093 |
 | § 16 Abs. 1, Bst. a. | 06.09.2005 | 01.01.2006 | geändert | GS 35.654 |
 | § 16 Abs. 1, Bst. b. | 06.09.2005 | 01.01.2006 | geändert | GS 35.654 |
 | § 16 Abs. 1, Bst. d. | 19.11.2013 | 01.01.2014 | eingefügt | GS 38.301 |
 | § 16 Abs. 2 | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
 | § 16 Abs. 2, Bst. a. | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
+| § 16 Abs. 2, Bst. a. | 29.11.2022 | 01.04.2023 | geändert | GS 2022.093 |
 | § 16 Abs. 2, Bst. b. | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
+| § 16 Abs. 2, Bst. b. | 29.11.2022 | 01.04.2023 | geändert | GS 2022.093 |
 | § 16 Abs. 2, Bst. c. | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
+| § 16 Abs. 2, Bst. c. | 29.11.2022 | 01.04.2023 | geändert | GS 2022.093 |
 | § 16 Abs. 2, Bst. d. | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
+| § 16 Abs. 2, Bst. d. | 29.11.2022 | 01.04.2023 | geändert | GS 2022.093 |
 | § 16 Abs. 2, Bst. e. | 24.11.2015 | 01.01.2016 | geändert | GS 2015.072 |
+| § 16 Abs. 2, Bst. e. | 29.11.2022 | 01.04.2023 | geändert | GS 2022.093 |
+| § 16 Abs. 2<sup>bis</sup> | 29.11.2022 | 01.04.2023 | eingefügt | GS 2022.093 |
 | § 16 Abs. 3 | 24.11.2015 | 01.01.2016 | aufgehoben | GS 2015.072 |
 | § 16 Abs. 4 | 24.11.2015 | 01.01.2016 | eingefügt | GS 2015.072 |
+| § 16 Abs. 5 | 29.11.2022 | 01.04.2023 | eingefügt | GS 2022.093 |
 | § 17 | 24.10.2006 | 01.01.2007 | aufgehoben | GS 35.1011 |
 | § 17a | 24.11.2015 | 01.01.2016 | eingefügt | GS 2015.072 |
 | § 17a Abs. 1, Bst. i. | 25.10.2022 | 01.01.2023 | geändert | GS 2022.080 |
