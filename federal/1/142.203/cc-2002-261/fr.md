@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/261"
 title: "Ordonnance du 22 mai 2002 sur la libre circulation des personnes entre la Suisse et l'Union européenne et ses États membres, entre la Suisse et le Royaume-Uni, ainsi qu'entre les États membres de l'Association européenne de libre-échange (Ordonnance sur la libre circulation des personnes, OLCP)"
 short: "OLCP"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2002-261-20230101-fr-xml-3.xml"
+version: "2023-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20230401/fr/xml/fedlex-data-admin-ch-eli-cc-2002-261-20230401-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la libre circulation des personnes entre la Suisse et l’Unio
 
 (Ordonnance sur la libre circulation des personnes, OLCP)<sup>[^1]</sup>
 
-du 22 mai 2002 (État le 1<sup>er</sup> janvier 2023)
+du 22 mai 2002 (État le 1<sup>er</sup> avril 2023)
 
 Le Conseil fédéral suisse,
 
@@ -60,7 +60,7 @@ arrête:
 
 # Section 2 Catégories d’autorisations et de titres pour étrangers [^24]
 
-###### Art. 4 Autorisation de séjour de courte durée, de séjour et frontalière UE/AELE (art. 6, 7, 12, 13, 20 et 24 de l’annexe I de l’ac. sur la libre circulation des personnes et<br> art. 6, 7, 11, 12, 19 et 23 de l’app. 1 de l’annexe K de la Conv. instituant l’AELE)[^25]
+###### Art. 4 Autorisation de séjour de courte durée, de séjour et frontalière UE/AELE (art. 6, 7, 12, 13, 20 et 24 de l’annexe I de l’Ac. sur la libre circulation des personnes et<br> art. 6, 7, 11, 12, 19 et 23 de l’app. 1 de l’annexe K de la Conv. instituant l’AELE)[^25]
 
 <sup>1</sup> Les ressortissants de l’UE et de l’AELE reçoivent une autorisation de séjour de courte durée UE/AELE, une autorisation de séjour UE/AELE ou une autorisation frontalière UE/AELE en application des dispositions de l’accord sur la libre circulation des personnes ou de la Convention instituant l’AELE.
 
@@ -90,7 +90,7 @@ Les ressortissants de l’UE et de l’AELE ainsi que les membres de leur famill
 
 Les membres de la famille d’un ressortissant de l’UE ou de l’AELE et les prestataires de services selon l’art. 2, al. 3, qui ne sont pas ressortissants d’un État membre de l’UE ou de l’AELE, sont soumis aux dispositions relatives à l’obligation du visa prévues aux art. 8 et 9 de l’ordonnance du 15 août 2018 sur l’entrée et l’octroi de visas[^36]. Le visa leur est octroyé si les conditions requises pour l’octroi d’une autorisation de séjour de courte durée ou de séjour UE/AELE selon l’accord sur la libre circulation des personnes ou selon la Convention instituant l’AELE sont remplies.
 
-###### Art. 8[^37] Assurance de l’autorisation (art. 1, par. 1, et 27, par. 2, de l’annexe I en relation avec l’art. 10, par. 4d, de l’ac. sur la libre circulation des personnes)
+###### Art. 8[^37] Assurance de l’autorisation (art. 1, par. 1, et 27, par. 2, de l’annexe I en relation avec l’art. 10, par. 4d, de l’Ac. sur la libre circulation des personnes)
 
 Pour entrer en Suisse en vue d’y exercer une activité lucrative soumise à autorisation UE/AELE, les ressortissants de la Croatie peuvent demander une assurance de l’autorisation (art. 5 OASA[^38]).
 
@@ -110,7 +110,7 @@ Pour entrer en Suisse en vue d’y exercer une activité lucrative soumise à au
 
 # Section 4 Séjour avec exercice d’une activité lucrative[^50]
 
-###### Art. 10[^51] Imputation sur les nombres maximums (art. 10 de l’ac. sur la libre circulation des personnes)
+###### Art. 10[^51] Imputation sur les nombres maximums (art. 10 de l’Ac. sur la libre circulation des personnes)
 
 Il n’y a pas imputation sur les nombres maximums fixés conformément à l’accord sur la libre circulation des personnes pour les ressortissants de la Croatie:
 
@@ -121,7 +121,7 @@ Il n’y a pas imputation sur les nombres maximums fixés conformément à l’a
 
 Le Secrétariat d’État aux migrations (SEM) répartit pour les ressortissants de la Croatie les nombres maximums fixés conformément à l’art. 10 de l’accord sur la libre circulation des personnes.
 
-###### Art. 12[^53] Exceptions aux nombres maximums (art. 10, par. 4d, de l’ac. sur la libre circulation des personnes)
+###### Art. 12[^53] Exceptions aux nombres maximums (art. 10, par. 4d, de l’Ac. sur la libre circulation des personnes)
 
 <sup>1</sup> Les exceptions prévues dans la LEI et dans l’OASA[^54] s’appliquent par analogie aux nombres maximums fixés pour les ressortissants de la Croatie.
 
@@ -274,12 +274,12 @@ Les actes législatifs mentionnés ci-après sont modifiés comme suit:
 
 Le nouveau droit s’applique aux procédures pendantes au moment de l’entrée en vigueur de la présente ordonnance.
 
-###### Art. 38[^83] Réglementation transitoire (art. 10 de l’ac. sur la libre circulation des personnes et 26 à 34 de l’annexe I de l’ac. sur la libre circulation des personnes)
+###### Art. 38[^83] Réglementation transitoire (art. 10 de l’Ac. sur la libre circulation des personnes et 26 à 34 de l’annexe I de l’Ac. sur la libre circulation des personnes)
 
-En application de l’art. 10, par. 4*d*, 1<sup>re</sup> et 2<sup>e</sup> phrases, de l’accord sur la libre circulation des personnes, les nombres annuels maximums de nouvelles autorisations délivrées aux travailleurs (salariés et indépendants) de la Croatie sont provisoirement fixés comme suit:
+En application de l’art. 10, par. 4*d*, 1<sup>re</sup> et 2<sup>e</sup> phrases, de l’accord sur la libre circulation des personnes, les nombres annuels maximums de nouvelles autorisations délivrées aux travailleurs (salariés et indépendants) de la Croatie sont fixés comme suit:
 
-- a. 1007 autorisations de séjour de courte durée UE/AELE
-- b. 1150 autorisations de séjour UE/AELE.
+- a. 1053 autorisations de séjour de courte durée UE/AELE;
+- b. 1204 autorisations de séjour UE/AELE.
 
 # Section 17 Entrée en vigueur
 
@@ -369,4 +369,4 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> juin 2002.
 [^80]: Introduit par le ch. I de l’O du 13 mars 2009 (RO 2009 1825). Nouvelle teneur selon l’annexe ch. 1 de l’O du 20 sept. 2019, en vigueur depuis le 1er nov. 2019 (RO 2019 3041).
 [^81]: [RO 2002 1729]
 [^82]: Les mod. peuvent être consultées au RO 2002 1741.
-[^83]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 722).
+[^83]: Nouvelle teneur selon le ch. I de l’O du 3 mars 2023, en vigueur depuis le 1er avr. 2023 (RO 2023 123).
