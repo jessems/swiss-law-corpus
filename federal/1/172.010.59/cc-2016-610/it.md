@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/610"
 title: "Ordinanza del 19 ottobre 2016 sui sistemi di gestione delle identità e sui servizi di elenchi della Confederazione (OIAM)"
 short: "OIAM"
 lang: "it"
-version: "2022-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/610/20220601/it/xml/fedlex-data-admin-ch-eli-cc-2016-610-20220601-it-xml-2.xml"
+version: "2023-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/610/20230401/it/xml/fedlex-data-admin-ch-eli-cc-2016-610-20230401-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordinanza <br>sui sistemi di gestione delle identità e sui servizi di elenchi d
 
 (OIAM)
 
-del 19 ottobre 2016 (Stato 1° giugno 2022)
+del 19 ottobre 2016 (Stato 1° aprile 2023)
 
 Il Consiglio federale svizzero,
 
-vista la legge del 21 marzo 1997[^1] sull’organizzazione del Governo e dell’Amministrazione (LOGA);<br>visto l’articolo 27 capoversi 5 e 6 della legge del 24 marzo 2000[^2] sul <br>personale federale;<br>visti gli articoli 2*a* capoverso 2 e 186 della legge federale del 3 ottobre 2008[^3] sui sistemi d’informazione militari (LSIM),[^4]
+vista la legge del 21 marzo 1997[^1] sull’organizzazione del Governo e dell’Amministrazione (LOGA);<br>visto l’articolo 27 capoversi 5 e 6 della legge del 24 marzo 2000[^2] <br>sul personale federale; <br>visti gli articoli 2*a* capoverso 2 e 186 capoversi 1 e 2 della legge federale del 3 ottobre 2008[^3] sui sistemi d’informazione militari e su altri sistemi d’informazione nel DDPS (LSIM),[^4]
 
 ordina:
 
@@ -387,7 +387,7 @@ Osservazione preliminare: per il significato degli asterischi (*) si veda l’ar
 [^1]: RS 172.010
 [^2]: RS 172.220.1
 [^3]: RS 510.91
-[^4]: Nuovo testo giusta il n. I dell’O del 14 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4739).
+[^4]: Nuovo testo giusta l’all. n. 2 dell’O del 3 mar. 2023, in vigore dal 1° apr. 2023 (RU 2023 133).
 [^5]: IAM = Identity and Access Management
 [^6]: RS 172.010.1
 [^7]: Nuovo testo giusta l’all. n. 8 dell’O del 25 nov. 2020 sulla trasformazione digitale e l’informatica, in vigore dal 1° gen. 2021 (RU 2020 5871).
