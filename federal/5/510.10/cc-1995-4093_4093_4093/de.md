@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4093_4093_4093"
 title: "Bundesgesetz vom 3. Februar 1995 über die Armee und die Militärverwaltung (Militärgesetz, MG)"
 short: "MG"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4093_4093_4093/20230101/de/xml/fedlex-data-admin-ch-eli-cc-1995-4093_4093_4093-20230101-de-xml-4.xml"
+version: "2023-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4093_4093_4093/20230401/de/xml/fedlex-data-admin-ch-eli-cc-1995-4093_4093_4093-20230401-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über die Armee und die Militärverwaltung
 
 (Militärgesetz, MG)
 
-vom 3. Februar 1995 (Stand am 1. Januar 2023)
+vom 3. Februar 1995 (Stand am 1. April 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -1823,9 +1823,9 @@ Für die Erfüllung wichtiger Aufgaben in den zivilen Bereichen des Sicherheitsv
 
 ## 7. Kapitel:[^270] Bearbeitung von Personendaten
 
-###### Art. 146 Militärische Informationssysteme[^271]
+###### Art. 146[^271] Militärische Informationssysteme
 
-Die Bearbeitung von besonders schützenswerten Personendaten sowie von Persönlichkeitsprofilen in Informationssystemen und beim Einsatz von Überwachungsmitteln der Armee und der Militärverwaltung wird im Bundesgesetz vom 3. Oktober 2008[^272] über die militärischen Informationssysteme geregelt.
+Die Bearbeitung von Personendaten in Informationssystemen und beim Einsatz von Überwachungsmitteln der Armee und der Militärverwaltung wird im Bundesgesetz vom 3. Oktober 2008[^272] über militärische und andere Informationssysteme im VBS geregelt.
 
 ###### Art. 146a[^273] Befragungen zu wissenschaftlichen Zwecken
 
@@ -2225,7 +2225,7 @@ Aufgehoben
 [^268]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
 [^269]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
 [^270]: Fassung gemäss Anhang Ziff. 2 des BG vom 3. Okt. 2008 über die militärischen Informationssysteme, in Kraft seit 1. Jan. 2010 (AS 2009 6617; BBl 2008 3213).
-[^271]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^271]: Fassung gemäss Ziff. II 1 des BG vom 17. Juni 2022, in Kraft seit 1. April 2023 (AS 2023 117; BBl 2021 3046).
 [^272]: SR 510.91
 [^273]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
 [^274]: Eingefügt durch Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
