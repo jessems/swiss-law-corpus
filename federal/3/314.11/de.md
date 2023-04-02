@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordnungsbussenverordnung vom 16. Januar 2019 (OBV)"
 short: "OBV"
 lang: "de"
-version: "2022-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20220401/de/xml/fedlex-data-admin-ch-eli-cc-2019-93-20220401-de-xml-5.xml"
+version: "2023-04-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20230403/de/xml/fedlex-data-admin-ch-eli-cc-2019-93-20230403-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordnungsbussenverordnung
 
 (OBV)
 
-vom 16. Januar 2019 (Stand am 1. April 2022)
+vom 16. Januar 2019 (Stand am 3. April 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -570,21 +570,21 @@ Anhang 2
 
 |  | Fr. |
 |---|---|
-| I. Ausländer- und Integrationsgesetz vom 16. Dezember 2005**[^15]** (AIG) |  |
+| I. Ausländer- und Integrationsgesetz vom 16. Dezember 2005[^15] (AIG) |  |
 | 1001. Missachtung der Mitwirkungspflicht bei der Beschaffung der Ausweispapiere (Art. 120 Abs. 1 Bst. e AIG) | [tab]100 |
-| II. Asylgesetz vom 26. Juni 1998**[^16]** (AsylG) |  |
+| II. Asylgesetz vom 26. Juni 1998[^16] (AsylG) |  |
 | 2001. Verletzung der Auskunftspflicht durch Verweigerung von Angaben (Art. 116 Bst. a AsylG) | [tab]200 |
-| III. Bundesgesetz vom 19. Dezember 1986**[^17]** gegen den unlauteren Wettbewerb (UWG) |  |
+| III. Bundesgesetz vom 19. Dezember 1986[^17] gegen den unlauteren Wettbewerb (UWG) |  |
 | 3001. Verletzung der Pflicht zur Preisbekanntgabe oder zur Grundpreisbekanntgabe (Art. 24 Abs. 1 Bst. a und Abs. 2 UWG) | [tab]200 |
-| IV. Bundesgesetz vom 1. Juli 1966**[^18]** über den Natur- und Heimatschutz (NHG) |  |
+| IV. Bundesgesetz vom 1. Juli 1966[^18] über den Natur- und Heimatschutz (NHG) |  |
 | 4001. Unberechtigtes Pflücken, Ausgraben, Ausreissen, Wegführen, Anbieten, Verkaufen, Kaufen oder Vernichten von nicht mehr als fünf Stück wildlebender Pflanzen der in Anhang 2 zur NHV[^19] aufgeführten Arten (Art. 24*a* Abs. 1 Bst. b NHG, Art. 20 Abs. 1 und 5 NHV) | [tab]100 |
-| V. Waffengesetz vom 20. Juni 1997**[^20]** (WG) |  |
+| V. Waffengesetz vom 20. Juni 1997[^20] (WG) |  |
 | 5001. Nichtmitführen der Waffentragbewilligung (Art. 34 Abs. 1 Bst. h WG) | [tab]20 |
 | 5002. Transportieren von Feuerwaffen, ohne Waffe und Munition zu trennen (Art. 34 Abs. 1 Bst. n WG) | [tab]300 |
-| VI. Nationalstrassenabgabegesetz vom 19. März 2010**[^21]** (NSAG) |  |
+| VI. Nationalstrassenabgabegesetz vom 19. März 2010[^21] (NSAG) |  |
 | 6001. Benutzung einer abgabepflichtigen Nationalstrasse ohne die für die Abgabeperiode erforderliche Vignette (Art. 14 Abs. 1 i. V. m. Art. 7 und 8 NSAG) | [tab]200 |
 | 6002. Benutzung einer abgabepflichtigen Nationalstrasse mit einer für die Abgabeperiode erforderlichen Vignette, die nicht oder nicht an der vorgeschriebenen Stelle direkt am Fahrzeug aufgeklebt oder beschädigt ist (Art. 14 Abs. 1 i. V. m. Art. 7 und 8 NSAG) | [tab]200 |
-| VII. Bundesgesetz vom 3. Oktober 1975**[^22]** über die Binnenschifffahrt (BSG) |  |
+| VII. Bundesgesetz vom 3. Oktober 1975[^22] über die Binnenschifffahrt (BSG) |  |
 | **1.****Administrative Bestimmungen** | [tab] |
 | 7100. Nichtmitführen der erforderlichen Ausweise oder Urkunden (Art. 45 und 46 BSG, Art. 8 BSV[^23], Art. 1.06 BSO[^24]) |  |
 | 1. Nichtmitführen des erforderlichen Führerausweises oder Schifferpatentes (Art. 45 BSG, Art. 8 BSV, Art. 1.06 BSO) | 20 |
@@ -662,17 +662,17 @@ Anhang 2
 | 7504. Tauchen in markierten Fahrwassern (Art. 40 Abs. 1 BSG, Art. 11.04 Abs. 2 BSO) | 100 |
 | 7505. Nichtbeachten des Verbotszeichens A14 nach Anhang 4 BSV (Art. 40 Abs. 1 BSG i. V. m. Art. 36 Abs. 1 BSV) | 50 |
 | 7506. Unberechtigtes Verwenden eines Tauchscooters (Art. 40 Abs. 1 BSG, Art. 54*a* Abs. 1 und 2 BSV) | 100 |
-| VIII. Betäubungsmittelgesetz vom 3. Oktober 1951**[^27]** (BetmG) |  |
+| VIII. Betäubungsmittelgesetz vom 3. Oktober 1951[^27] (BetmG) |  |
 | 8001. Unbefugter vorsätzlicher Konsum von Betäubungsmitteln des Wirkungstyps Cannabis (Art. 19*a* Ziff. 1 BetmG) | [tab]100 |
-| IX. Umweltschutzgesetz vom 7. Oktober 1983**[^28]** (USG) |  |
+| IX. Umweltschutzgesetz vom 7. Oktober 1983[^28] (USG) |  |
 | 9001. Benutzen einer öffentlichen Wertstoffsammelstelle ausserhalb der vorgeschriebenen Betriebszeiten (Art. 61 Abs. 1 Bst. a, Art. 12 Abs. 1 Bst. c USG) | [tab]50 |
 | 9002. Nichtmitführen des Begleitscheins beim Transport von Abfällen (Art. 61 Abs. 1 Bst. k USG, Art. 31 Abs. 4<sup>bis</sup> und 6 VeVA[^29]) | [tab]100 |
-| X. Bundesgesetz vom 3. Oktober 2008**[^30]** zum Schutz vor Passivrauchen |  |
+| X. Bundesgesetz vom 3. Oktober 2008[^30] zum Schutz vor Passivrauchen |  |
 | 10001. Rauchen in geschlossenen, öffentlich zugänglichen Räumen <br>(Art. 2 Abs. 1, Art. 5 Abs. 1 Bst. a des Bundesgesetzes zum Schutz vor Passivrauchen) | [tab]80 |
-| XI. Waldgesetz vom 4. Oktober 1991**[^31]** (WaG) |  |
+| XI. Waldgesetz vom 4. Oktober 1991[^31] (WaG) |  |
 | 11001. Missachtung von Zugänglichkeitsbeschränkungen in bestimmten Waldgebieten (Art. 14 Abs. 2 Bst. a und 43 Abs. 1 Bst. c WaG) | [tab]100 |
 | 11002. Unberechtigtes Befahren von Wald oder Waldstrassen mit Motorfahrzeugen (Art. 15 und 43 Abs. 1 Bst. d WaG) | [tab]100 |
-| XII. Jagdgesetz vom 20. Juni 1986**[^32]** (JSG) |  |
+| XII. Jagdgesetz vom 20. Juni 1986[^32] (JSG) |  |
 | 12001. Betreten von Jagdgebieten ohne ausreichenden Grund mit einer Schusswaffe (Art. 18 Abs. 1 Bst. b und Abs. 3 JSG) | [tab]200 |
 | 12002. Wildernlassen von Hunden (Art. 18 Abs. 1 Bst. d und Abs. 3 JSG) | [tab]150 |
 | 12003. Betreten oder Befahren von Ruhezonen für Wildtiere ausserhalb der bezeichneten Routen und Wege (Art. 18 Abs. 1 Bst. e und Abs. 3 JSG, Art. 4<sup>ter</sup> JSV[^33]) | [tab]150 |
@@ -684,17 +684,17 @@ Anhang 2
 | 12009. Fahren mit Drachensegelbrettern oder ähnlichen Geräten und Betreiben von Modellbooten in Wasser- und Zugvogelreservaten (Art. 18 Abs. 1 Bst. e und Abs. 3 JSG, Art. 5 Abs. 1 Bst. g WZVV) | [tab]150 |
 | 12010. Füttern von wildlebenden Tieren und das Einrichten von Salzlecken in eidgenössischen Jagdbanngebieten (Art. 18 Abs. 1 Bst. e und Abs. 3 JSG, Art. 5 Abs. 1 Bst. b<sup>bis</sup> VEJ) und in Wasser- und Zugvogelreservaten (Art. 18 Abs. 1 Bst. e und Abs. 3 JSG, Art. 5 Abs. 1 Bst. b<sup>bis</sup> WZVV) | [tab]150 |
 | 12011. Nichtmitführen der vorgeschriebenen Ausweise während der Jagd (Art. 18 Abs. 4 JSG), je fehlender Ausweis | [tab]20 |
-| XIII. Bundesgesetz vom 21. Juni 1991**[^36]** über die Fischerei (BGF) |  |
+| XIII. Bundesgesetz vom 21. Juni 1991[^36] über die Fischerei (BGF) |  |
 | 13001. Fangen von Fischen oder Krebsen während der Schonzeit (Art. 17 Abs. 1 Bst. a und Abs. 3 BGF, Art. 1 Abs. 1–3 VBGF[^37]), je Fisch <br>oder Krebs | [tab]100 |
 | 13002. Unterschreiten der Fangmindestmasse (Art. 17 Abs. 1 Bst. a und Abs. 3 BGF, Art. 2 Abs. 1 und 4 VBGF), je Fisch oder Krebs | [tab]100 |
 | 13003. Missachtung von Fangverboten (Art. 17 Abs. 1 Bst. a und Abs. 3 BGF, Art. 2*a* VBGF), je Fisch oder Krebs | [tab]150 |
-| XIV. Bundesgesetz vom 23. März 2001**[^38]** über das Gewerbe der Reisenden |  |
+| XIV. Bundesgesetz vom 23. März 2001[^38] über das Gewerbe der Reisenden |  |
 | 14001. Ausübung des Reisendengewerbes ohne Bewilligung (Art. 14 Abs. 1 Bst. b und Abs. 2 des Bundesgesetzes über das Gewerbe der Reisenden) | [tab]200 |
 | 14002. Anbieten von Waren oder Dienstleistungen, deren Vertrieb im Reisendengewerbe gegen Einschränkungen oder Verbote verstösst (Art. 14 Abs. 1 Bst. e und Abs. 2 des Bundesgesetzes über das Gewerbe der Reisenden) | [tab]200 |
 | 14003. Nichtmitführen der Bewilligung bei der Ausübung des Reisendengewerbes (Art. 14 Abs. 1 Bst. f und Abs. 2 des Bundesgesetzes über das Gewerbe der Reisenden) | [tab]20 |
 | XV. … |  |
 | XVI. … |  |
-| **XVII.**[^39]**Epidemiengesetz vom 28. September 2012**[^40]**(EpG) i.V.m. <br>**Covid-19-Verordnung internationaler Personenverkehr vom <br>**23. Juni 2021**[^41] | [tab] |
+| **XVII.**[^39]**Epidemiengesetz vom 28. September 2012**[^40]**(EpG) i.V.m.****<br>****Covid-19-Verordnung internationaler Personenverkehr vom****<br>****23. Juni 2021**[^41] | [tab] |
 | 17001. Fehlender Nachweis einer molekularbiologischen Analyse auf<br>Sars-Cov-2 oder eines Sars-CoV-2-Schnelltests zur Fachanwendung mit negativem Ergebnis bei der Einreise in die Schweiz (Art. 83 Abs. 1 Bst. k EpG i.V.m. Art. 8 Abs. 1 Covid-19-Verordnung internationaler Personenverkehr) | [tab]200 |
 | 17002. Fehlende oder falsche Angaben der Kontaktdaten bei der Einreise in die Schweiz (Art. 83 Abs. 1 Bst. k EpG und Art. 3 Abs. 1 Covid-19-Verordnung internationaler Personenverkehr) | 100 |
 
