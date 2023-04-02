@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordinanza del 16 gennaio 2019 concernente le multe disciplinari (OMD)"
 short: "OMD"
 lang: "it"
-version: "2022-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20220401/it/xml/fedlex-data-admin-ch-eli-cc-2019-93-20220401-it-xml-5.xml"
+version: "2023-04-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20230403/it/xml/fedlex-data-admin-ch-eli-cc-2019-93-20230403-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente le multe disciplinari
 
 (OMD)
 
-del 16 gennaio 2019 (Stato 1° aprile 2022)
+del 16 gennaio 2019 (Stato 3 aprile 2023) (Stato 3 aprile 2023)
 
 Il Consiglio federale svizzero,
 
@@ -567,21 +567,21 @@ Allegato 2
 
 |  | Fr. |
 |---|---|
-| I. Legge federale del 16 dicembre 2005**[^15]** sugli stranieri e la loro integrazione (LStrI) |  |
+| I. Legge federale del 16 dicembre 2005[^15] sugli stranieri e la loro integrazione (LStrI) |  |
 | 1001. Violazione dell’obbligo di cooperare all’acquisizione di documenti d’identità (art. 120 cpv. 1 lett. e LStrI) | [tab]100 |
-| II. Legge del 26 giugno 1998**[^16]** sull’asilo (LAsi) |  |
+| II. Legge del 26 giugno 1998[^16] sull’asilo (LAsi) |  |
 | 2001. Violazione dell’obbligo di informare rifiutando di fornire un’informazione (art. 116 lett. a LAsi) | [tab]200 |
-| III. Legge federale del 19 dicembre 1986**[^17]** contro la concorrenza sleale (LCSl) |  |
+| III. Legge federale del 19 dicembre 1986[^17] contro la concorrenza sleale (LCSl) |  |
 | 3001. Violazione dell’obbligo d’indicare i prezzi o il prezzo unitario (art. 24 cpv. 1 lett. a e cpv. 2 LCSl) | [tab]200 |
-| IV. Legge federale del 1° luglio 1966**[^18]** sulla protezione della natura e del paesaggio (LPN) |  |
+| IV. Legge federale del 1° luglio 1966[^18] sulla protezione della natura e del paesaggio (LPN) |  |
 | 4001. Raccogliere, dissotterrare, sradicare, trasportare, offrire in vendita, vendere, acquistare o distruggere, senza autorizzazione, non più di cinque esemplari di piante selvatiche delle specie designate nell’allegato 2 OPN[^19] (art. 24*a* cpv. 1 lett. b LPN, art. 20 cpv. 1 e 5 OPN) | [tab]100 |
-| V. Legge del 20 giugno 1997**[^20]** sulle armi (LArm) |  |
+| V. Legge del 20 giugno 1997[^20] sulle armi (LArm) |  |
 | 5001. Omissione di recare con sé il permesso di porto di armi (art. 34 cpv. 1 lett. h LArm) | [tab]20 |
 | 5002. Trasporto di un’arma da fuoco senza tenere separate arma e munizioni (art. 34 cpv. 1 lett. n LArm) | [tab]300 |
-| VI. Legge del 19 marzo 2010**[^21]** sul contrassegno stradale (LUSN) |  |
+| VI. Legge del 19 marzo 2010[^21] sul contrassegno stradale (LUSN) |  |
 | 6001. Utilizzo di una strada nazionale assoggettata alla tassa senza il contrassegno necessario per il periodo di tassazione (art. 14 cpv. 1 in combinato disposto con art. 7 e 8 LUSN) | [tab]200 |
 | 6002. Utilizzo di una strada nazionale assoggettata alla tassa con il contrassegno necessario per il periodo di tassazione non incollato direttamente sul veicolo oppure non al posto prescritto o danneggiato (art. 14 cpv. 1 in combinato disposto con art. 7 e 8 LUSN) | [tab]200 |
-| VII. Legge federale del 3 ottobre 1975**[^22]** sulla navigazione interna (LNI) |  |
+| VII. Legge federale del 3 ottobre 1975[^22] sulla navigazione interna (LNI) |  |
 | **1.****Disposizioni amministrative** | [tab] |
 | 7100. Omissione di tenere a bordo i documenti necessari (art. 45 e 46 LNI, art. 8 ONI[^23], art. 1.06 RNC[^24]) |  |
 | 1. Omissione di tenere a bordo la licenza di condurre necessaria (art. 45 LNI, art. 8 ONI, art. 1.06 RNC) | 20 |
@@ -659,17 +659,17 @@ Allegato 2
 | 7504. Immersione in un canale di navigazione segnalato (art. 40 cpv. 1 LNI, art. 11.04 cpv. 2 RNC) | 100 |
 | 7505. Inosservanza del segnale di divieto A14 di cui all’allegato 4 ONI (art. 40 cpv. 1 LNI in combinato disposto con art. 36 cpv. 1 ONI) | 50 |
 | 7506. Impiego non autorizzato di scooter da immersione (art. 40 cpv. 1 LNI, art. 54*a* cpv. 1 e 2 ONI) | 100 |
-| VIII. Legge del 3 ottobre 1971**[^27]** sugli stupefacenti (LStup) |  |
+| VIII. Legge del 3 ottobre 1971[^27] sugli stupefacenti (LStup) |  |
 | 8001. Consumo non autorizzato e intenzionale di stupefacenti del tipo della canapa (art. 19*a* n. 1 LStup) | [tab]100 |
-| IX. Legge del 7 ottobre 1983**[^28]** sulla protezione dell’ambiente (LPAmb) |  |
+| IX. Legge del 7 ottobre 1983[^28] sulla protezione dell’ambiente (LPAmb) |  |
 | 9001. Utilizzo di un punto di raccolta dei materiali riciclabili al di fuori degli orari d’esercizio prescritti (art. 61 cpv. 1 lett. a, art. 12 cpv. 1 lett. C LPAmb) | [tab]50 |
 | 9002. Omissione di allegare il modulo di accompagnamento in occasione del trasporto di rifiuti (art. 61 cpv. 1 lett. k LPAmb, art. 31 cpv. 4<sup>bis</sup> e 6 OTRif[^29]) | [tab]100 |
-| X. Legge federale del 3 ottobre 2008**[^30]** concernente la protezione contro il fumo passivo |  |
+| X. Legge federale del 3 ottobre 2008[^30] concernente la protezione contro il fumo passivo |  |
 | 10001. Fumare in locali chiusi accessibili al pubblico (art. 2 cpv. 1 e 5 cpv. 1 lett. a della LF concernente la protezione contro il fumo passivo) | [tab]80 |
-| XI. Legge forestale del 4 ottobre 1991**[^31]** (LFo) |  |
+| XI. Legge forestale del 4 ottobre 1991[^31] (LFo) |  |
 | 11001. Inosservanza delle limitazioni d’accesso a determinate zone forestali (art. 14 cpv. 2 lett. a e 43 cpv. 1 lett. c LFo) | [tab]100 |
 | 11002. Circolazione non autorizzata con veicoli a motore in foresta o su strade forestali (art. 15 e 43 cpv. 1 lett. d LFo) | [tab]100 |
-| XII. Legge del 20 giugno 1986**[^32]** sulla caccia (LCP) |  |
+| XII. Legge del 20 giugno 1986[^32] sulla caccia (LCP) |  |
 | 12001. Entrare, senza un motivo sufficiente, in una zona di caccia muniti di un’arma da tiro (art. 18 cpv. 1 lett. b e cpv. 3 LCP) | [tab]200 |
 | 12002. Lasciare cacciare cani (art. 18 cpv. 1 lett. d e cpv. 3 LCP) | [tab]150 |
 | 12003. Accedere a o circolare in zone di tranquillità per la selvaggina al di fuori dei percorsi e sentieri utilizzabili (art. 18 cpv. 1 lett. e e cpv. 3 LCP, art. 4<sup>ter</sup> OCP[^33]) | [tab]150 |
@@ -681,11 +681,11 @@ Allegato 2
 | 12009. Pratica del kitesurf o impiego di attrezzature analoghe come pure pratica del modellismo navale in riserve d’uccelli acquatici e migratori (art. 18 cpv. 1 lett. e e cpv. 3 LCP, art. 5 cpv. 1 lett. g ORUAM) | [tab]150 |
 | 12010. Foraggiamento di animali selvatici e posa di lecche saline in bandite federali (art. 18 cpv. 1 lett. e e cpv. 3 LCP, art. 5 cpv. 1 lett. b<sup>bis</sup> OBAF) e in riserve d’uccelli acquatici e migratori (art. 18 cpv. 1 lett. e e cpv. 3 LCP, art. 5 cpv. 1 lett. b<sup>bis</sup> ORUAM) | [tab]150 |
 | 12011. Omissione di recare seco i documenti prescritti durante la caccia (art. 18 cpv. 4 LCP) per documento mancante | [tab]20 |
-| XIII. Legge federale del 21 giugno 1991**[^36]** sulla pesca (LFSP) |  |
+| XIII. Legge federale del 21 giugno 1991[^36] sulla pesca (LFSP) |  |
 | 13001. Pesca di pesci o gamberi durante il periodo protetto (art. 17 cpv. 1 lett. a e cpv. 3 LFSP, art. 1 cpv. 1–3 OLFP[^37], per pesce o gambero | [tab]100 |
 | 13002. Inosservanza della lunghezza minima del pescato (art. 17 cpv. 1 lett. a e cpv. 3 LFSP, art. 2 cpv. 1 e 4 OLFP), per pesce o gambero | [tab]100 |
 | 13003. Inosservanza dei divieti di pesca (art. 17 cpv. 1 lett. a e cpv. 3 LFSP, art. 2*a* OLFP), per pesce o gambero | [tab]150 |
-| XIV. Legge federale del 23 marzo 2001**[^38]** sul commercio ambulante |  |
+| XIV. Legge federale del 23 marzo 2001[^38] sul commercio ambulante |  |
 | 14001. Esercizio del commercio ambulante senza autorizzazione (art. 14 cpv. 1 lett. b e cpv. 2 della LF sul commercio ambulante) | [tab]200 |
 | 14002. Offerta di merci o servizi la cui vendita nell’ambito del commercio ambulante infrange limitazioni o divieti (art. 14 cpv. 1 lett. e e cpv. 2 della LF sul commercio ambulante) | [tab]200 |
 | 14003. Omissione di avere con sé l’autorizzazione mentre si esercita il commercio ambulante (art. 14 cpv. 1 lett. f e cpv. 2 della LF sul commercio ambulante) | [tab]20 |

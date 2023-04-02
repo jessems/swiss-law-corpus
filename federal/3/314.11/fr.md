@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/93"
 title: "Ordonnance du 16 janvier 2019 sur les amendes d'ordre (OAO)"
 short: "OAO"
 lang: "fr"
-version: "2022-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20220401/fr/xml/fedlex-data-admin-ch-eli-cc-2019-93-20220401-fr-xml-5.xml"
+version: "2023-04-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/93/20230403/fr/xml/fedlex-data-admin-ch-eli-cc-2019-93-20230403-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les amendes d’ordre
 
 (OAO)
 
-du 16 janvier 2019 (Etat le 1<sup>er</sup> avril 2022)
+du 16 janvier 2019 (État le 3 avril 2023)
 
 Le Conseil fédéral suisse,
 
@@ -566,7 +566,7 @@ Annexe 2
 |---|---|
 | I**.****Loi fédérale du 16 décembre 2005 sur les étrangers et l’intégration (LEI)**[^15] |  |
 | 1001. Ne pas collaborer à l’obtention de documents de voyage (art. 120, al. 1, let. e, LEI) | 100 |
-| **II.****Loi du****26 juin 1998 sur l’asile (LAsi)**[^16] |  |
+| **II.****Loi du 26 juin 1998 sur l’asile (LAsi)**[^16] |  |
 | 2001. Violer l’obligation d’informer en refusant de donner un renseignement (art. 116, let. a, LAsi) | 200 |
 | **III.****Loi fédérale du 19 décembre 1986 contre la concurrence déloyale (LCD)**[^17] |  |
 | 3001. Violer l’obligation d’indiquer les prix ou le prix unitaire (art. 24, al. 1, let. a, et al. 2, LCD) | 200 |
@@ -644,7 +644,7 @@ Annexe 2
 | [tab]1. par équipement | [tab]20 |
 | [tab]2. par engin de sauvetage | [tab]50 |
 | 7408. Emmener un nombre de personnes supérieur à celui mentionné dans le permis de navigation (art. 46 LNI, art. 7, al. 1 et 3, ONI, art. 1.05, al. 3, RNC) | 60 |
-| 7409. Ne pas observer les signaux d’interdiction A1 à A6 et A10 de l’annexe 4 ONI ou A.1 à A.3 et A.7 à A.12 de l’annexe B RNC (art. 40, al. 1, LNI, art. 36, al. 1, ONI, art. 5.01, al. 1, RNC) | 100 |
+| 7409. Ne pas observer les signaux d’interdiction A1 à A6 et A10 à A13 de l’annexe 4 ONI ou A.1 à A.3 et A.7 à A.12 de l’annexe B RNC (art. 40, al. 1, LNI, art. 36, al. 1, ONI, art. 5.01, al. 1, RNC) | 100 |
 | 7410. Dépasser de 15 km/h au plus la vitesse maximale signalisée ou la vitesse maximale autorisée sur le lac de Constance (art. 40, al. 1, LNI, art. 36, al. 1, ONI, art. 5.01 et 6.02 RNC) | 100 |
 | 7411. Dépasser de 15 km/h au plus la vitesse maximale autorisée par le canton (art. 3, al. 2, et 40 LNI) | 100 |
 | 5. Baignade et plongée |  |
@@ -688,7 +688,7 @@ Annexe 2
 | 14003. Ne pas porter sur soi l’autorisation de pratiquer le commerce itinérant dans l’exercice de cette activité (art. 14, al. 1, let. f, et al. 2 de la loi fédérale sur le commerce itinérant) | 20 |
 | **XV.****…** |  |
 | **XVI.****…** | [tab] |
-| [tab]**XVII.**[^39]**Loi du 28 septembre 2012 sur les épidémies (LEp) , en relation avec l’ordonnance COVID-19 du 23 juin****2021 transport international de voyageurs** | [tab] |
+| [tab]**XVII.**[^39]**Loi du 28 septembre 2012 sur les épidémies (LEp) , en relation avec l’ordonnance COVID-19 du 23 juin 2021 transport international de voyageurs** | [tab] |
 | 17001. Ne pas fournir la preuve d’un résultat négatif à une analyse de biologie moléculaire pour le SARS-CoV-2 ou à un test rapide SARS-CoV-2 avec application par un professionnel lors de l’entrée en Suisse (art. 83, al. 1, let. k, LEp, en relation avec l’art. 8, al. 1, de l’ordonnance COVID-19 transport international de voyageurs) | 200 |
 | 17002. Fournir des coordonnées incomplètes ou erronées lors de l’entrée en Suisse (art. 83, al. 1, let. k, LEp et 3, al. 1, de l’ordonnance COVID-19 transport international de voyageurs) | 100 |
 
