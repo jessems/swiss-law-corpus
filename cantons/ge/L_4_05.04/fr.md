@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 05.04"
 title: "Règlement sur la conservation de la végétation arborée"
 lang: "fr"
-version: "2019-10-01"
-source: "https://www.lexfind.ch/tolv/218879/fr"
+version: "2023-04-05"
+source: "https://www.lexfind.ch/tolv/229840/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30993"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE L 4 05.04: Règlement sur la conservation de la végétation arborée (RCVA
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 29 janvier 2020
+Dernières modifications au 5 avril 2023
 
 Règlement sur la conservation de
 la végétation arborée
@@ -27,8 +27,8 @@ du 27 octobre 1999
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l’article 36 de la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976 (ci-après : la
 loi);(12)
-vu l’article 2 du règlement général d’exécution de la loi sur la protection des monuments, de la nature et des
-sites, du 29 novembre 1976;
+vu l’article 2 du règlement d’application de la loi sur la protection des monuments, de la nature et des sites, du
+29 mars 2023;(15)
 vu l'article 11 de la loi sur la biodiversité, du 14 septembre 2012,(14)
 arrête :
 
@@ -60,7 +60,7 @@ a) pour les arbres désignés par le département dans une directive qu'il édic
 b) pour la végétation mentionnée comme à sauvegarder et à créer dans les plans localisés de quartier, en
 application de l'article 8;
 c) pour les végétaux de compensation au sens de l'article 17;
-d) pour les plantations nouvelles financées par le fonds de compensation prévu à l'article 18A.(11)
+d) pour les plantations nouvelles financées par le fonds de compensation prévu à l'article 18A. (11)
 3 La taille d'entretien régulière des arbres créant un risque de propagation de maladies phytosanitaires (ciaprès : arbres « à risque ») est soumise à autorisation du département.(11)
 
 Chapitre II
@@ -72,10 +72,10 @@ Requête en abattage ou en défrichage
 1 La requête doit être adressée au département et comporter les indications suivantes :
 a) le nom, le prénom ou la raison sociale et l’adresse du propriétaire;
 b) le nom, le prénom ou la raison sociale et l’adresse du requérant si celui-ci est autre que le propriétaire;
+c) (11)
 Source SILGENEVE PUBLIC, 1
 
 rsGE L 4 05.04: Règlement sur la conservation de la végétation arborée (RCVA)
-c) (11)
 d) l’adresse des travaux (nom de la commune, nom et numéro de l’artère, numéro de la parcelle);
 e) la localisation, sur un plan, des arbres à abattre, de la haie vive ou du boqueteau à couper ou défricher,
 permettant leur identification formelle;
@@ -93,7 +93,7 @@ Publication
 1 Les requêtes visées à l'article 4 sont publiées dans la Feuille d'avis officielle, à l'exception :
 a) de celles liées à des demandes d'autorisation de construire ou de démolir soumises à la procédure
 d'autorisation accélérée; et(12)
-b) de celles non liées à des projets de construction. (11)
+b) de celles non liées à des projets de construction.(11)
 2 La publication des requêtes en autorisation de construire impliquant des abattages d’arbres vaut publication
 au sens de l’alinéa 1.
 Art. 6(12) Observations
@@ -115,7 +115,7 @@ formule son préavis dans un délai de 30 jours.
 Art. 7
 Autorisations
 1 Toutes les autorisations d’abattage et de défrichage, sauf exception prévue par le présent règlement, sont
-publiées dans la Feuille d’avis officielle et comportent l’indication des délais et voies de recours. (12)
+publiées dans la Feuille d’avis officielle et comportent l’indication des délais et voies de recours.(12)
 2 Elles ne sont exécutoires qu’après leur entrée en force, soit après l’expiration du délai de recours, soit après
 l’épuisement des voies de recours, y compris devant une juridiction fédérale.
 Art. 8
@@ -135,7 +135,8 @@ informe l'office cantonal de manière à ce que ce dernier puisse se prononcer. 
 Source SILGENEVE PUBLIC, 2
 
 rsGE L 4 05.04: Règlement sur la conservation de la végétation arborée (RCVA)
-Art. 9(9) Coordination avec les autorisations de construire
+Art. 9(9)
+Coordination avec les autorisations de construire
 Lorsqu'une autorisation d'abattage ou de défrichage est liée à une demande d'autorisation de construire, l'article
 3A de la loi sur les constructions et les installations diverses, du 14 avril 1988, s'applique.
 Art. 10
@@ -258,7 +259,7 @@ en nature.
 Art. 18A(2) Fonds de compensation pour les arbres (14)
 1 Le fonds de compensation pour les arbres dépend du fonds en faveur de la biodiversité institué par l'article 11
 de la loi sur la biodiversité, du 14 septembre 2012.(14)
-2 Il est alimenté par les contributions de remplacement prévues à l'article 18.(12)
+2 Il est alimenté par les contributions de remplacement prévues à l'article 18. (12)
 Source SILGENEVE PUBLIC, 4
 
 rsGE L 4 05.04: Règlement sur la conservation de la végétation arborée (RCVA)
@@ -270,7 +271,7 @@ rural.(14)
 4 Les modalités d'exécution et la part d'aide attribuée sont fixées dans des directives édictées par le
 département, qui gère le fonds.
 5 Le département peut confier, sur la base de conventions, la gestion de contributions de remplacement à des
-collectivités publiques, des fondations ou des établissements de droit public. (14)
+collectivités publiques, des fondations ou des établissements de droit public.(14)
 Art. 19
 Responsabilité
 1 Le propriétaire est responsable vis-à-vis du département de l’exécution des compensations en nature et,
@@ -366,19 +367,19 @@ Intitulé
 L 4 05.04 R sur la conservation de la
 végétation arborée
 Modifications :
-1. n.t. : rectification selon 7C/1, B 2 05 (3, 6, 8/4,
-9/1)
+1. n.t. : rectification selon 7C/1, B 2 05 (3,
+6, 8/4, 9/1)
 2. n. : 3/2, 17/4, 18A, 21/4;
 n.t. : 5/1, 8/1, 11/1, 12/4, 15/3, 21/1;
 a. : 18/3
-3. n.t. : rectification selon 7C/1, B 2 05 (6, 8/1,
-8/4)
+3. n.t. : rectification selon 7C/1, B 2 05 (6,
+8/1, 8/4)
 4. n.t. : rectification selon 7C/1, B 2 05 (3/1)
 5. n. : 21/5, 21/6, 22A
-6. n.t. : rectification selon 7C/1, B 2 05 (3/1, 8/4,
-9/1)
-7. n.t. : rectification selon 7C/1, B 2 05 (3/1, 8/4,
-9/1)
+6. n.t. : rectification selon 7C/1, B 2 05 (3/1,
+8/4, 9/1)
+7. n.t. : rectification selon 7C/1, B 2 05 (3/1,
+8/4, 9/1)
 8. n. : 17A, 20/3; n.t. : 20/1
 9. n.t. : 5/1, 9
 10. n.t. : 6
@@ -386,11 +387,13 @@ a. : 18/3
 n.t. : 3/1, 5/1b;
 a. : 4/1c, 12/1c
 12. n. : 6A, (d. : 12/2-4 >> 12/3-5) 12/2;
-n.t. : 1°cons., 3/1, 4/3, 5/1a, 6, 7/1, 8/1, 8/4,
-10/1, 11/2, 11/3, 17A/3, 18A/2, 21A/1, 21A/4
+n.t. : 1°cons., 3/1, 4/3, 5/1a, 6, 7/1, 8/1,
+8/4, 10/1, 11/2, 11/3, 17A/3, 18A/2,
+21A/1, 21A/4
 13. n. : (d. : 2/3 >> 2/4) 2/3, 14/2c
 14. n. : 3°cons.;
 n.t. : 18A (note), 18A/1, 18A/3, 18A/5
+15. n.t. : 2°cons.
 
 Date
 d'adoption
@@ -445,5 +448,9 @@ vigueur
 
 01.10.2019
 29.01.2020
+
+29.03.2023
+
+05.04.2023
 
 Source SILGENEVE PUBLIC, 6
