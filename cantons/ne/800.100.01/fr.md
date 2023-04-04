@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "800.100.01"
 title: "Règlement sur l'autorisation d'exploitation et la surveillance des institutions"
 lang: "fr"
-version: "2022-07-04"
-source: "https://www.lexfind.ch/tolv/219703/fr"
+version: "2023-04-05"
+source: "https://www.lexfind.ch/tolv/235046/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10883"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur l'autorisation d'exploitation et la surveillance des
 institutions (RASI)1)
 
 Etat au
-4 juillet 2022
+5 avril 2023
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 19942);
@@ -136,7 +136,7 @@ fédérales et cantonales ainsi que toutes autres données nécessaires à la
 
 2
 
-Teneur selon A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1 er janvier 2013, A du 16
+Teneur selon A du 19 décembre 2012 (FO 2012 N° 51) avec effet au 1er janvier 2013, A du 16
 septembre 2015 (FO 2015 N° 37) avec effet au 1er octobre 2015 et A du 20 octobre 2021 (FO
 2021 N° 42) avec effet immédiat
 Teneur selon A du 20 octobre 2021 (FO 2021 N° 42) avec effet immédiat
@@ -699,7 +699,7 @@ Introduit par A du 20 octobre 2021 (FO 2021 N° 42 avec effet immédiat
 Teneur selon A du 20 octobre 2021 (FO 2021 N° 42) avec effet immédiat
 31) Teneur selon A du 20 octobre 2021 (FO 2021 N° 42) avec effet immédiat
 32) RSN 832.30
-33) Teneur selon A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 er janvier 2011, A du 19
+33) Teneur selon A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1er janvier 2011, A du 19
 décembre 2012 (FO 2012 N° 51) avec effet au 1 er janvier 2013 et A du 20 octobre 2021 (FO
 2021 N° 42) avec effet immédiat
 34) Introduit par A du 20 octobre 2021 (FO 2021 N° 42) avec effet immédiat
@@ -1708,12 +1708,12 @@ par une sage-femme ou par un homme sage-femme au bénéfice d'une
 
 79)
 
-Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1er février 2013
 Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 er février 2013
-81) Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 er février 2013
-82) Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1er février 2013
+Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 er février 2013
+81) Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1er février 2013
+82) Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 er février 2013
 83) Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 er février 2013
-84) Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 er février 2013 et modifié par A
+84) Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1er février 2013 et modifié par A
 du 20 octobre 2021 (FO 2021 N° 42) avec effet immédiat
 80)
 
@@ -1797,7 +1797,7 @@ du 20 octobre 2021 (FO 2021 N° 42) avec effet immédiat
 86) Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 er février 2013
 87) Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 er février 2013
 88) Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 er février 2013
-89) Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1er février 2013
+89) Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 er février 2013
 90) Introduit par A du 6 février 2013 (FO 2013 N° 5) avec effet au 1 er février 2013
 
 23
@@ -2040,18 +2040,14 @@ d’exploiter
 
 Art. 69a101) 1Les ES autorisés avant le 20 octobre 2021 bénéficient d’une
 prolongation de leur autorisation d’exploiter selon l’ancien droit jusqu’au 31
-décembre 2023.
+décembre 2024.
 Cette prolongation de l’autorisation d’exploiter ne présume pas d’une
 autorisation de facturer à charge de l’assurance obligatoire des soins.
 2
 
-S’ils envisagent de demander une nouvelle autorisation pour la période
-débutant au 1er janvier 2024, ils transmettent au service un plan quinquennal
-dans lequel apparaissent les travaux de mise en conformité de leurs
-infrastructures aux nouvelles dispositions d’ici au 31 mars 2022 pour
-approbation en fonction des missions qu’ils envisagent de remplir. L’article 69b
-est réservé.
 3
+
+Abrogé.
 
 En cas d’approbation de son plan quinquennal, l’ES transmet au service le
 projet institutionnel et le plan d’affaires dans les six mois qui suivent
@@ -2087,7 +2083,9 @@ Il sera publié dans la Feuille officielle et inséré au Recueil de la législa
 neuchâteloise.
 
 100) Introduit par A du 20 octobre 2021 (FO 2012 N° 42) avec effet immédiat
-101) Introduit par A du 20 octobre 2021 (FO 2021 N° 42) avec effet immédiat
+101) Introduit par A du 20 octobre 2021 (FO 2021 N° 42) avec effet immédiat et modifié par A du 5
+
+avril 2023 (FO 2023 N° 14) avec effet immédiat
 102) Introduit par A du 20 octobre 2021 (FO 2021 N° 42) avec effet immédiat
 103) Introduit par A du 20 octobre 2021 (FO 2021 N° 42) avec effet immédiat
 
