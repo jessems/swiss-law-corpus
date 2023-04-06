@@ -3,35 +3,39 @@ jurisdiction: "ZG"
 number: "331.31"
 title: "Verordnung betreffend Koordinationsstelle für das Strafregister"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/331.31/versions/923/show_as_json"
+version: "2023-04-07"
+source: "https://bgs.zg.ch/api/de/texts_of_law/331.31/versions/2421/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21276"
 format: "lexwork"
 ---
 
 331.31
 
-Verordnung<br>betreffend Koordinationsstelle für das Strafregister
+Verordnung<br>betreffend Koordinationsstelle für das Strafregister \*
 
-Vom 21. Dezember 2010 (Stand 1. Januar 2011)
+(VO KOST)
+
+Vom 21. Dezember 2010 (Stand 7. April 2023)
 
 Das Obergericht des Kantons Zug,
 
-gestützt auf Art. 367 Abs. 5 des Schweizerischen Strafgesetzbuches (StGB) vom 21. Dezember 1937[^1] sowie auf Art. 14 Abs. 1 der Verordnung über das Strafregister (VOSTRA-Verordnung) vom 29. September 2006[^2],
+gestützt auf Art. 4 Abs. 1 und Art. 6 Abs. 1 des Bundesgesetzes über das Strafregister-Informationssystem VOSTRA (Strafregistergesetz, StReG) vom 17. Juni 2016[^1] sowie auf § 54 Abs. 1 des Gesetzes über die Organisation der Zivil- und Strafrechtspflege (Gerichtsorganisationsgesetz, GOG[^2]) und in Absprache mit dem Regierungsrat, \*
 
 beschliesst:
 
 ###### § 1 Koordinationsstelle
 
-<sup>1</sup> Mit der Führung der Koordinationsstelle für das Strafregister wird das Strafgericht betraut.
+<sup>1</sup> Mit der Führung der kantonalen Koordinationsstelle für das Strafregister (KOST) wird das Strafgericht betraut. \*
 
 ###### § 2 Aufgaben
 
-<sup>1</sup> Die Koordinationsstelle nimmt die Aufgaben gemäss Art. 14 Abs. 1 derVOSTRA-Verordnung wahr.
+<sup>1</sup> Die Koordinationsstelle nimmt die Aufgaben gemäss Art. 4 Abs. 2 StReG[^3] wahr, soweit diese Verordnung nichts anderes bestimmt. \*
 
-###### § 3 In-Kraft-Treten
+<sup>2</sup> Die eintragungspflichtigen Behörden gemäss Art. 6 Abs. 1 StReG tragen ihre Daten selbst in VOSTRA ein. Das Obergericht kann diese Aufgabe innerhalb seines Zuständigkeitsbereichs anderen Stellen übertragen. \*
 
-<sup>1</sup> Diese Verordnung tritt am 1. Januar 2011 in Kraft.
+<sup>3</sup> Das Obergericht kann der Koordinationsstelle weitere Aufgaben im Zusammenhang mit VOSTRA zuweisen. \*
+
+###### § 3 \* …
 
 GS 30, 839
 
@@ -40,12 +44,27 @@ GS 30, 839
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 21.12.2010 | 01.01.2011 | Erlass | Erstfassung | GS 30, 839 |
+| 29.03.2023 | 07.04.2023 | Erlasstitel | geändert | GS 2023/016 |
+| 29.03.2023 | 07.04.2023 | Ingress | geändert | GS 2023/016 |
+| 29.03.2023 | 07.04.2023 | § 1 Abs. 1 | geändert | GS 2023/016 |
+| 29.03.2023 | 07.04.2023 | § 2 Abs. 1 | geändert | GS 2023/016 |
+| 29.03.2023 | 07.04.2023 | § 2 Abs. 2 | eingefügt | GS 2023/016 |
+| 29.03.2023 | 07.04.2023 | § 2 Abs. 3 | eingefügt | GS 2023/016 |
+| 29.03.2023 | 07.04.2023 | § 3 | aufgehoben | GS 2023/016 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.12.2010 | 01.01.2011 | Erstfassung | GS 30, 839 |
+| Erlasstitel | 29.03.2023 | 07.04.2023 | geändert | GS 2023/016 |
+| Ingress | 29.03.2023 | 07.04.2023 | geändert | GS 2023/016 |
+| § 1 Abs. 1 | 29.03.2023 | 07.04.2023 | geändert | GS 2023/016 |
+| § 2 Abs. 1 | 29.03.2023 | 07.04.2023 | geändert | GS 2023/016 |
+| § 2 Abs. 2 | 29.03.2023 | 07.04.2023 | eingefügt | GS 2023/016 |
+| § 2 Abs. 3 | 29.03.2023 | 07.04.2023 | eingefügt | GS 2023/016 |
+| § 3 | 29.03.2023 | 07.04.2023 | aufgehoben | GS 2023/016 |
 
-[^1]: SR 311.0
-[^2]: SR 331
+[^1]: SR 330
+[^2]: BGS 161.1
+[^3]: SR 330
