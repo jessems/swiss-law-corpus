@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "J 7 20.01"
 title: "Règlement d'application de la loi sur la gestion des établissements pour personnes âgées"
 lang: "fr"
-version: "2021-08-31"
-source: "https://www.lexfind.ch/tolv/218751/fr"
+version: "2023-04-12"
+source: "https://www.lexfind.ch/tolv/229882/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31616"
 format: "pdf"
 ---
 
-rsGE J 7 20.01: Règlement d'application de la loi sur la gestion des établissements ...
+rsGE J 7 20.01: Règlement d'application de la loi sur la gestion des établissements pour personnes ...
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 31 août 2021
+Dernières modifications au 12 avril 2023
 
 Règlement d'application de la loi
 sur la gestion des établissements
@@ -75,11 +75,10 @@ Dérogation
 1 En application de l'article 4, alinéa 2, de la loi, les personnes qui ne sont pas en âge de bénéficier des
 prestations selon la loi fédérale sur l'assurance-vieillesse et survivants, du 20 décembre 1946, peuvent être
 admises dans un établissement, sur dérogation.
+2 Une dérogation est accordée sur la base du préavis positif :
 Source SILGENEVE PUBLIC, 1
 
-rsGE J 7 20.01: Règlement d'application de la loi sur la gestion des établissements ...
-2 Une dérogation est accordée sur la base du préavis positif :
-
+rsGE J 7 20.01: Règlement d'application de la loi sur la gestion des établissements pour personnes ...
 a) de la commission d'indication instituée par les articles 48 et suivants de la loi sur l'intégration des personnes
 handicapées, du 16 mai 2003; et
 b) de l'organe chargé de la surveillance des soins en application de la loi sur la santé, du 7 avril 2006.
@@ -138,16 +137,15 @@ Standards de construction
 1 La conception fonctionnelle du bâtiment tient compte de la situation des personnes âgées dépendantes.
 2 Les standards de construction au sens de l'article 30, alinéa 1, lettre b, de la loi sont définis dans la directive
 relative au programme des locaux des établissements médico-sociaux, établie en collaboration avec le
-département auquel est rattaché l’office cantonal des bâtiments(8). Les standards de construction portent
+département auquel est rattaché l’office cantonal des bâtiments (8). Les standards de construction portent
 notamment sur l'organisation spatiale de l'établissement, les chambres des résidants ainsi que la délimitation
-et la circulation entre les espaces dévolus aux différentes activités.(3)
+et la circulation entre les espaces dévolus aux différentes activités. (3)
 Art. 10
-
 Autorisation d'exploitation
+1 La demande d'autorisation d'exploitation est adressée par écrit à la direction générale de la santé. (4)
 Source SILGENEVE PUBLIC, 2
 
-rsGE J 7 20.01: Règlement d'application de la loi sur la gestion des établissements ...
-1 La demande d'autorisation d'exploitation est adressée par écrit à la direction générale de la santé. (4)
+rsGE J 7 20.01: Règlement d'application de la loi sur la gestion des établissements pour personnes ...
 2 La demande est accompagnée des informations ou des documents suivants :
 
 a) la raison sociale et les statuts de l'exploitant de l'établissement ainsi que la composition de ses organes;
@@ -174,7 +172,7 @@ Art. 11
 Publication et émoluments
 1 Les autorisations d'exploitation délivrées par le département sont publiées dans la Feuille d'avis officielle.
 2 La direction générale de la santé tient un registre public des autorisations délivrées par le département et, sur
-cette base, le département édicte la liste des établissements reconnus par le canton. (4)
+cette base, le département édicte la liste des établissements reconnus par le canton.(4)
 3 Il est perçu :
 a) un émolument de 1 000 francs pour une autorisation d'exploitation;
 b) un émolument de 300 francs pour les modifications de ladite autorisation.
@@ -210,12 +208,11 @@ a) les actions à mener pour transmettre les informations aux résidants et à l
 informations et les démarches légales concernant le personnel;
 b) la mise en place, si nécessaire, d'un groupe d'accompagnement;
 c) les mesures prévues à l'article 10, alinéa 3, de la loi;
-
-Source SILGENEVE PUBLIC, 3
-
-rsGE J 7 20.01: Règlement d'application de la loi sur la gestion des établissements ...
 d) les modalités de contrôle des démarches de l'établissement par la direction générale de la santé, en
 application de la loi sur la santé, du 7 avril 2006.(3)
+Source SILGENEVE PUBLIC, 3
+
+rsGE J 7 20.01: Règlement d'application de la loi sur la gestion des établissements pour personnes ...
 3 Le retrait de l'autorisation d'exploitation fait l'objet d'une décision du département.
 
 Section 4
@@ -260,7 +257,7 @@ conditions de l'article 77 du règlement sur les institutions de santé, du 9 se
 l'alinéa 1, lettre a, de l'article précité, un titre de postgrade en pharmacie d'officine suffit pour le pharmacien
 responsable.(12)
 3 Le département délivre l'autorisation d'exploitation sur préavis de la direction générale de la santé concernant
-les éléments financiers qui justifieraient la mise en place d'une assistance pharmaceutique.(4)
+les éléments financiers qui justifieraient la mise en place d'une assistance pharmaceutique. (4)
 4 Le changement de pharmacien responsable et/ou de tout autre élément relatif à l'autorisation d'assistance
 pharmaceutique doit être annoncé au pharmacien cantonal. Le cas échéant, l'autorisation est modifiée ou
 retirée par le département.
@@ -276,15 +273,12 @@ médicaments nécessaires aux résidants auprès d'une pharmacie reconnue comme 
 2 L'acquisition des médicaments des listes A et B se fait au moyen d'ordonnances médicales nominatives.
 3 Il appartient à l'établissement de mettre en place, le cas échéant avec le pharmacien fournisseur, les
 procédures relatives à l'acquisition, au stockage, à la distribution, à la remise et à l'élimination des médicaments.
-
-Source SILGENEVE PUBLIC, 4
-
-rsGE J 7 20.01: Règlement d'application de la loi sur la gestion des établissements ...
-4 Lorsque
-
-l'établissement gère un stock intermédiaire de médicaments, celui-ci doit être placé sous la
+4 Lorsque l'établissement gère un stock intermédiaire de médicaments, celui-ci doit être placé sous la
 responsabilité d'un professionnel de la santé au bénéfice d'une formation concernant l'utilisation de
 médicaments. Son nom doit être communiqué au pharmacien cantonal.
+Source SILGENEVE PUBLIC, 4
+
+rsGE J 7 20.01: Règlement d'application de la loi sur la gestion des établissements pour personnes ...
 Art. 22
 Directives et contrôles
 1 Le pharmacien cantonal peut émettre des directives concernant l'application des articles précédents.
@@ -345,15 +339,17 @@ les voies de droit.
 3 Le département est chargé de vérifier la réalisation des conditions définies à l'alinéa 2.
 4 Le contrat de prestations porte, en principe, sur une période quadriennale.
 5 Il est signé par le titulaire de l'autorisation d'exploitation.
-Source SILGENEVE PUBLIC, 5
-
-rsGE J 7 20.01: Règlement d'application de la loi sur la gestion des établissements ...
 Art. 29
 Subvention cantonale
 1 Le montant de la subvention cantonale est déterminé notamment sur la base des données issues :
 a) de l'outil d'évaluation des soins reconnu par le département et par les assureurs;
 b) des coûts des soins, selon la comptabilité analytique, admis par le département.
-2 Le montant de la subvention annuelle et les modalités de son versement sont fixés par le contrat de
+Source SILGENEVE PUBLIC, 5
+
+rsGE J 7 20.01: Règlement d'application de la loi sur la gestion des établissements pour personnes ...
+2 Le
+
+montant de la subvention annuelle et les modalités de son versement sont fixés par le contrat de
 prestations.
 3 La procédure de demande de subvention s'intègre au processus relatif à l'établissement et à la signature du
 contrat de prestations et fait l'objet, si nécessaire, de directives du département.
@@ -380,17 +376,18 @@ gestion des salaires, et logistiques, telles que la buanderie ainsi que les autr
 c) la mise en place d'un pool de remplacement du personnel.
 2 Le département peut demander la mise en œuvre des mesures définies à l'alinéa 1 lors de la détermination
 du forfait socio-hôtelier retenu.
-Art. 33(5) Sous-traitance
-1 La sous-traitance n'est admise que dans les cas ci-dessous et pour autant qu'elle respecte le principe
-d'économicité.
-2 En application de l'article 27 de la loi, le département se fonde sur les principes suivants pour examiner les
-prestations sous-traitées :
-a) les prestations de soins ne peuvent être externalisées ni durablement sous-traitées;
-b) (10)
-c) dans le cas d'une sous-traitance ou d'une externalisation des prestations visées à la lettre b, l'établissement
-garantit qu'il n'a pas d'intérêt économique avec le fournisseur de prestations.
-3 Les principes ci-dessus ne sont pas applicables dans les structures mixtes reconnues comme telles par la
-direction générale de la santé.
+Art. 33(15) Sous-traitance
+En application de l’article 27, alinéa 2, de la loi, seules peuvent être externalisées ou sous-traitées, pour autant
+que le principe d'économicité soit respecté, les prestations suivantes :
+a) les prestations relatives au traitement du linge plat et du linge de forme, à l’exclusion du linge personnel
+des résidantes et résidants;
+b) les prestations relatives au traitement du linge personnel des résidantes et résidants, à condition qu’elles
+soient confiées à des établissements ou des institutions qui disposent d’une autorisation d’exploiter au
+sens de la loi sur l’intégration des personnes handicapées, du 16 mai 2003, ou qui œuvrent pour la
+réinsertion professionnelle et sont reconnus comme tels par l'Etat;
+c) les prestations relatives à la confection des repas et le service en salle d’un restaurant d’établissement
+ouvert au public, disposant d’une patente d’exploitation, pour autant que le personnel ne soit pas en contact
+régulier avec les résidantes et résidants dans leurs chambres.
 Art. 34
 Organe de contrôle
 1 La directive de bouclement des états financiers et le mandat complémentaire établis par le département
@@ -411,14 +408,12 @@ moins une fois par an et par établissement, afin de s'assurer que les condition
 d'exploitation sont remplies.
 3 Cette surveillance porte sur l'organisation et le fonctionnement de l'encadrement nécessaires à la prise en
 charge des résidants.
+4 Les visites de contrôle sont en principe annoncées. Elles peuvent être inopinées si la situation le requiert.
+5 Les constatations et les injonctions documentées, y compris le calendrier des mesures à prendre, sont
+transmises à la direction de l'établissement, au médecin-répondant, ainsi qu'à la direction générale de la santé.(4)
 Source SILGENEVE PUBLIC, 6
 
-rsGE J 7 20.01: Règlement d'application de la loi sur la gestion des établissements ...
-4 Les visites de contrôle sont en principe annoncées. Elles peuvent être inopinées si la situation le requiert.
-5 Les
-
-constatations et les injonctions documentées, y compris le calendrier des mesures à prendre, sont
-transmises à la direction de l'établissement, au médecin-répondant, ainsi qu'à la direction générale de la santé.(4)
+rsGE J 7 20.01: Règlement d'application de la loi sur la gestion des établissements pour personnes ...
 Art. 36
 Instruction des réclamations
 La procédure de réclamation au sens des articles 32, alinéa 1, et 35 de la loi est précisée par une directive.
@@ -448,7 +443,7 @@ Résidences
 
 Art. 39
 Autorisation d'exploitation
-1 La demande d'autorisation d'exploitation est adressée par écrit à la direction générale de la santé. (4)
+1 La demande d'autorisation d'exploitation est adressée par écrit à la direction générale de la santé.(4)
 2 Le département indique les documents, les informations et les préavis des départements nécessaires.
 3 L'autorisation d'exploitation est délivrée par le conseiller d’Etat chargé du département et publiée dans la
 Feuille d'avis officielle.
@@ -471,10 +466,13 @@ Entrée en vigueur
 Le présent règlement entre en vigueur le 1er avril 2010.
 Art. 43(5)
 
-Disposition transitoire
+Dispositions transitoires
 Modification du 28 février 2018 – Sous-traitance
-Les établissements et résidences ont un délai de 3 ans dès l’entrée en vigueur de la modification du 28 février
+1 Les établissements et résidences ont un délai de 3 ans dès l’entrée en vigueur de la modification du 28 février
 2018 pour s’y conformer.
+Modification du 5 avril 2023 – Sous-traitance
+2 Les établissements ont un délai de 3 ans dès l’entrée en vigueur de la modification du 5 avril 2023 pour s’y
+conformer.(15)
 Date
 d'adoption
 
@@ -499,7 +497,7 @@ Intitulé
 15.05.2014
 Source SILGENEVE PUBLIC, 7
 
-rsGE J 7 20.01: Règlement d'application de la loi sur la gestion des établissements ...
+rsGE J 7 20.01: Règlement d'application de la loi sur la gestion des établissements pour personnes ...
 3. n.t. : 9/2, 15/2d, 18/1, 20/3, 35/1
 4. n.t. : 2, 4/3, 5/1, 5/3, 6/1, 10/1, 11/2,
 12/1, 13/3, 15/1, 20/3, 22/2, 35/5, 38/1,
@@ -517,6 +515,7 @@ ACST/5/2019)
 12. n.t. : 20/2
 13. n.t. : 3/1, 3/2
 14. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+15. n. : 43/2; n.t. : 33
 
 25.06.2014
 01.11.2017
@@ -542,10 +541,12 @@ ACST/5/2019)
 09.09.2020
 10.03.2021
 31.08.2021
+05.04.2023
 
 14.05.2019
 16.09.2020
 27.03.2021
 31.08.2021
+12.04.2023
 
 Source SILGENEVE PUBLIC, 8
