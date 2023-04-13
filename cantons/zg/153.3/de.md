@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.3"
 title: "Delegationsverordnung"
 lang: "de"
-version: "2021-10-23"
-source: "https://www.lexfind.ch/tolv/209836/de"
+version: "2023-04-14"
+source: "https://www.lexfind.ch/tolv/229888/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19835"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Delegationsverordnung
 (DelV)
-Vom 28. November 2017 (Stand 23. Oktober 2021)
+Vom 28. November 2017 (Stand 14. April 2023)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 6 Abs. 1 des Gesetzes über die Organisation der Staatsverwaltung (Organisationsgesetz, OG) vom 29. Oktober 19981),
@@ -139,21 +139,13 @@ BGS 162.1
 3
 
 153.3
-4
-
-Die zuständige Direktion kann in folgenden Fällen über Einsprachen gemäss § 38 des Planungs- und Baugesetzes (PBG) vom 26. November
-19981), Verwaltungsbeschwerden, Stimmrechtsbeschwerden, Rechtsverweigerungs- und Aufsichtsbeschwerden, die an den Regierungsrat gerichtet
-sind, entscheiden (§ 6 Abs. 1 des Gesetzes über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz; VRG) vom 1. April
-19762)): *
+Die zuständige Direktion kann in folgenden Fällen über Einsprachen, Verwaltungsbeschwerden, Stimmrechtsbeschwerden, Rechtsverweigerungsund Aufsichtsbeschwerden, die an den Regierungsrat gerichtet sind, entscheiden (§ 6 Abs. 1 des Gesetzes über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz; VRG) vom 1. April 19761)): *
 1.
 Der Regierungsrat ist offensichtlich nicht zuständig.
-2.
-Die Beschwerdeführerin oder der Beschwerdeführer ist offensichtlich
-nicht zur Beschwerde legitimiert.
+2. * Die Einsprechenden oder die Beschwerdeführenden sind offensichtlich nicht zur Beschwerde legitimiert.
 3.
 Die Frist wurde offensichtlich nicht eingehalten.
-4.
-Die Beschwerde wird vollumfänglich zurückgezogen.
+4. * Die Einsprache oder Beschwerde wird vollumfänglich zurückgezogen.
 5.
 Die angefochtene Verfügung wird in Wiedererwägung gezogen und
 vollumfänglich aufgehoben.
@@ -162,41 +154,41 @@ Die Verfügung wird durch Vergleich im angefochtenen Teil aufgehoben oder wird g
 7.
 Der verlangte Kostenvorschuss oder die für die unentgeltliche Rechtspflege notwendigen Formulare oder Unterlagen werden innert der
 angesetzten Frist weder geleistet noch eingereicht.
-8.
-Die Form der Beschwerdeschrift ist offensichtlich mangelhaft und die
-verlangte Verbesserung erfolgte nicht innert der angesetzten Frist.
+8. * Die Form der Einsprache- oder Beschwerdeschrift ist offensichtlich
+mangelhaft und die verlangte Verbesserung erfolgte nicht innert der
+angesetzten Frist.
 9.
 Bei einer Rechtsverweigerungs- oder Rechtsverzögerungsbeschwerde
 ist der fehlende Entscheid von der Vorinstanz inzwischen vollständig
 erlassen worden.
-10. Die Beschwerde erweist sich aus anderen Gründen offensichtlich als
-gegenstandslos.
+10. * Die Einsprache oder Beschwerde erweist sich aus anderen Gründen
+offensichtlich als gegenstandslos.
 5
 In Fällen von Abs. 4 entscheidet die zuständige Direktion im Entscheid
 ausserdem über Verfahrenskosten, die Parteientschädigung sowie die Bezifferung der finanziellen Entschädigung an den unentgeltlichen Rechtsbeistand. Soweit noch kein Zwischenentscheid über die Gewährung der unentgeltlichen Rechtspflege sowie des unentgeltlichen Rechtsbeistandes ergangen ist, wird darüber im Abschreibungsentscheid entschieden (§ 6 Abs. 1
-des Gesetzes über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz; VRG) vom 1. April 19763)).
+des Gesetzes über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz; VRG) vom 1. April 19762)).
 6
 Wird gegen einen Entscheid des Regierungsrats ein Rechtsmittel ergriffen,
-vertritt die instruierende Direktion den Regierungsrat als Vorinstanz im
-Rechtsmittelverfahren. *
+vertritt die instruierende Direktion oder die instruierende Staatskanzlei den
+Regierungsrat als Vorinstanz im Rechtsmittelverfahren. *
+4
+
 1)
 2)
-3)
 
 4
 
-BGS 721.11
 BGS 162.1
 BGS 162.1
 
 153.3
-7
-
 Die Staatskanzlei nimmt die gegen den Kanton zugestellten Zahlungsbefehle entgegen. Sie ist zur Erhebung des Rechtsvorschlags berechtigt und
 verpflichtet. Der Regierungsrat regelt die Zuständigkeiten und Abläufe in
 einem Beschluss. *
 8
 Im Übrigen vertritt die zuständige Direktion den Kanton in Schuldbetreibungs- und Konkurssachen. *
+7
+
 § 4
 Direktion des Innern
 1
@@ -339,14 +331,11 @@ BGS 423.11
 7
 
 153.3
-16.
-
-Ausrichtung von Beiträgen aus einer Programmvereinbarung mit dem
+16. * Ausrichtung von Beiträgen aus einer Programmvereinbarung mit dem
 Bund betreffend Umsetzung der spezifischen Integrationsförderung im
-Kanton (KIP); Art. 55 Abs. 1 des Bundesgesetzes über die Ausländerinnen und Ausländer (Ausländergesetz, AuG) vom 16. Dezember
-20051) sowie Art. 17a Abs. 5 der Verordnung über die Integration von
-Ausländerinnen und Ausländern (VIntA) vom 24. Oktober 20072). Davon ausgenommen sind die Themenbereiche «Zugang Arbeitsmarkt
-für Frauen» sowie «Angebot IBA 20+»;
+Kanton (KIP); Art. 53 und Art. 58 und die Integrationdes Bundesgesetzes über die Ausländerinnen und Ausländer (Ausländer und Integrationsgesetz, AIG) vom 16. Dezember 20051) sowie Art. 14 der Verordnung über die Integration von Ausländerinnen und Ausländern
+(VIntA) vom 15. August 20182). Davon ausgenommen sind die Themenbereiche «Zugang Arbeitsmarkt für Frauen» sowie «Angebot IBA
+20+»;
 17. * Ernennung der Grundbuchverwalterin oder des Grundbuchverwalters
 (§ 6 Abs. 1 des Gesetzes über die öffentliche Beurkundung und die
 Beglaubigung in Zivilsachen (Beurkundungsgesetz; BeurkG) vom
@@ -370,7 +359,6 @@ des Gesetzes über die Förderung des kulturellen Lebens vom 25. März
 19656), § 9 Abs. 2 des Gesetzes über den Finanzhaushalt des Kantons
 und der Gemeinden (Finanzhaushaltgesetz, FHG) vom 31. August
 20067) und § 27bis Abs. 3 des Gesetzes über Lotterien und gewerbsmässige Wetten (Lotteriegesetz) vom 6. Juli 19788));
-
 1)
 2)
 3)
@@ -1014,6 +1002,13 @@ Beschluss
 19.10.2021
 19.10.2021
 19.10.2021
+11.04.2023
+11.04.2023
+11.04.2023
+11.04.2023
+11.04.2023
+11.04.2023
+11.04.2023
 
 Inkrafttreten
 23.10.2021
@@ -1024,6 +1019,13 @@ Inkrafttreten
 23.10.2021
 23.10.2021
 23.10.2021
+14.04.2023
+14.04.2023
+14.04.2023
+14.04.2023
+14.04.2023
+14.04.2023
+14.04.2023
 
 Element
 § 5 Abs. 1
@@ -1034,8 +1036,22 @@ Element
 § 10 Abs. 1
 § 11 Abs. 1
 § 14 Abs. 1
+§ 3 Abs. 4
+§ 3 Abs. 4, 2.
+§ 3 Abs. 4, 4.
+§ 3 Abs. 4, 8.
+§ 3 Abs. 4, 10.
+§ 3 Abs. 6
+§ 4 Abs. 1, 16.
 
 Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1054,6 +1070,13 @@ GS 2021/050
 GS 2021/050
 GS 2021/050
 GS 2021/050
+GS 2023/018
+GS 2023/018
+GS 2023/018
+GS 2023/018
+GS 2023/018
+GS 2023/018
+GS 2023/018
 
 19
 
@@ -1070,6 +1093,12 @@ Erlass
 § 3 Abs. 1
 § 3 Abs. 1, 2.
 § 3 Abs. 4
+§ 3 Abs. 4
+§ 3 Abs. 4, 2.
+§ 3 Abs. 4, 4.
+§ 3 Abs. 4, 8.
+§ 3 Abs. 4, 10.
+§ 3 Abs. 6
 § 3 Abs. 6
 § 3 Abs. 6
 § 3 Abs. 7
@@ -1077,6 +1106,7 @@ Erlass
 § 4 Abs. 1
 § 4 Abs. 1, 3.
 § 4 Abs. 1, 10.
+§ 4 Abs. 1, 16.
 § 4 Abs. 1, 17.
 § 4 Abs. 1, 18.
 § 5 Abs. 1
@@ -1090,13 +1120,6 @@ Erlass
 § 7 Abs. 1, 1.
 § 7 Abs. 1, 2.
 § 7 Abs. 1, 11.
-§ 7 Abs. 1, 12.
-§ 7 Abs. 1, 13.
-§ 8 Abs. 1
-§ 9 Abs. 1
-§ 9 Abs. 1, 1.
-§ 9 Abs. 1, 2.
-§ 9 Abs. 1, 3.
 
 20
 
@@ -1110,13 +1133,20 @@ Beschluss
 19.10.2021
 12.03.2019
 10.12.2019
+11.04.2023
+11.04.2023
+11.04.2023
+11.04.2023
+11.04.2023
 12.03.2019
 19.10.2021
+11.04.2023
 19.10.2021
 19.10.2021
 19.10.2021
 10.12.2019
 12.03.2019
+11.04.2023
 12.03.2019
 12.03.2019
 19.10.2021
@@ -1130,13 +1160,6 @@ Beschluss
 20.11.2018
 20.11.2018
 12.03.2019
-12.03.2019
-12.03.2019
-19.10.2021
-19.10.2021
-12.03.2019
-12.03.2019
-12.03.2019
 
 Inkrafttreten
 01.01.2018
@@ -1148,13 +1171,20 @@ Inkrafttreten
 23.10.2021
 23.03.2019
 14.12.2019
+14.04.2023
+14.04.2023
+14.04.2023
+14.04.2023
+14.04.2023
 23.03.2019
 23.10.2021
+14.04.2023
 23.10.2021
 23.10.2021
 23.10.2021
 14.12.2019
 23.03.2019
+14.04.2023
 23.03.2019
 23.03.2019
 23.10.2021
@@ -1167,13 +1197,6 @@ Inkrafttreten
 23.10.2021
 01.01.2019
 01.01.2019
-23.03.2019
-23.03.2019
-23.03.2019
-23.10.2021
-23.10.2021
-23.03.2019
-23.03.2019
 23.03.2019
 
 Änderung
@@ -1188,8 +1211,15 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1206,13 +1236,6 @@ geändert
 aufgehoben
 aufgehoben
 geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
 
 GS Fundstelle
 GS 2017/075
@@ -1224,13 +1247,20 @@ GS 2018/033
 GS 2021/050
 GS 2019/020
 GS 2019/086
+GS 2023/018
+GS 2023/018
+GS 2023/018
+GS 2023/018
+GS 2023/018
 GS 2019/020
 GS 2021/050
+GS 2023/018
 GS 2021/050
 GS 2021/050
 GS 2021/050
 GS 2019/086
 GS 2019/020
+GS 2023/018
 GS 2019/020
 GS 2019/020
 GS 2021/050
@@ -1244,16 +1274,16 @@ GS 2021/050
 GS 2018/056
 GS 2018/056
 GS 2019/020
-GS 2019/020
-GS 2019/020
-GS 2021/050
-GS 2021/050
-GS 2019/020
-GS 2019/020
-GS 2019/020
 
 153.3
 Element
+§ 7 Abs. 1, 12.
+§ 7 Abs. 1, 13.
+§ 8 Abs. 1
+§ 9 Abs. 1
+§ 9 Abs. 1, 1.
+§ 9 Abs. 1, 2.
+§ 9 Abs. 1, 3.
 § 10 Abs. 1
 § 11 Abs. 1
 § 12 Abs. 1, 2.
@@ -1264,6 +1294,13 @@ Element
 § 14 Abs. 1
 
 Beschluss
+12.03.2019
+12.03.2019
+19.10.2021
+19.10.2021
+12.03.2019
+12.03.2019
+12.03.2019
 19.10.2021
 19.10.2021
 18.12.2018
@@ -1274,6 +1311,13 @@ Beschluss
 19.10.2021
 
 Inkrafttreten
+23.03.2019
+23.03.2019
+23.10.2021
+23.10.2021
+23.03.2019
+23.03.2019
+23.03.2019
 23.10.2021
 23.10.2021
 01.01.2019
@@ -1284,6 +1328,13 @@ Inkrafttreten
 23.10.2021
 
 Änderung
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
 geändert
 geändert
 aufgehoben
@@ -1294,6 +1345,13 @@ eingefügt
 geändert
 
 GS Fundstelle
+GS 2019/020
+GS 2019/020
+GS 2021/050
+GS 2021/050
+GS 2019/020
+GS 2019/020
+GS 2019/020
 GS 2021/050
 GS 2021/050
 GS 2018/065
