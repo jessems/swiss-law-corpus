@@ -3,1356 +3,609 @@ jurisdiction: "VS"
 number: "800.10"
 title: "Gesetz über die Krankenanstalten und -institutionen"
 lang: "fr"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/93928/fr"
+version: "2023-04-15"
+source: "https://lex.vs.ch/api/fr/texts_of_law/800.10/versions/3203/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18660"
-format: "pdf"
+format: "lexwork"
 ---
 
 800.10
 
-Loi
-sur les établissements et institutions
-sanitaires
+Loi<br>sur les établissements et institutions sanitaires
+
 (LEIS)
-du 13.03.2014 (état 01.01.2017)
+
+du 13.03.2014 (état 15.04.2023)
 
 Le Grand Conseil du canton du Valais
+
 vu les articles 19, 31 et 42 de la Constitution cantonale;
+
 vu la loi fédérale sur l'assurance-maladie du 18 mars 1994 (LAMal), en particulier la modification du 21 décembre 2007 sur le financement hospitalier;
+
 sur la proposition du Conseil d'Etat,
-ordonne: 1)
 
-1 Dispositions générales
-1.1 Principes généraux
-Art. 1
+ordonne:[^1]
 
-But
+# 1 Dispositions générales
 
-La présente loi a pour but d'assurer la couverture des besoins en soins
-dispensés par les établissements et institutions sanitaires.
-1
+## 1.1 Principes généraux
 
-Art. 2
-1
+###### Art. 1 But
 
-Objet
+<sup>1</sup> La présente loi a pour but d'assurer la couverture des besoins en soins dispensés par les établissements et institutions sanitaires.
 
-La présente loi porte sur:
+###### Art. 2 Objet
 
-a)
-b)
+<sup>1</sup> La présente loi porte sur:
 
-les dispositions générales concernant la planification et le financement des établissements et institutions sanitaires;
-les dispositions spécifiques concernant la planification et le financement des établissements hospitaliers.
+- a) les dispositions générales concernant la planification et le financement des établissements et institutions sanitaires;
+- b) les dispositions spécifiques concernant la planification et le financement des établissements hospitaliers.
 
-1)
+<sup>2</sup> Demeurent réservées:
 
-Dans la présente loi, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.
-* Tableaux des modifications à la fin du document
+- a) les dispositions spécifiques concernant les établissements et institutions de soins de longue durée;
+- b) la loi sur la santé du 14 février 2008, en particulier son chapitre 3 (relations entre les patients et les professionnels de la santé, les établissements et institutions sanitaires) et son chapitre 5 (surveillance des établissements et des institutions sanitaires).
 
-1
+###### Art. 3 Définitions
 
-800.10
-2
+<sup>1</sup> Dans la présente loi, on entend par:
 
-Demeurent réservées:
+- a) établissements et institutions sanitaires: ceux mentionnés aux articles 25a et 39 de la LAMal et à l'article 85 alinéa 1 lettres a, c, d et f de la loi sur la santé du 14 février 2008, à savoir: les établissements hospitaliers, les établissements de réadaptation, les maisons de naissance, les établissements médico-sociaux, les centres médico-sociaux, les structures de soins de jour ou de nuit et les instituts médico-techniques liés aux hôpitaux;
+- b) autres établissements ou institutions: notamment les réseaux régionaux de santé ainsi que des établissements ou institutions spécifiques dont la création ou l'exploitation est dictée par des dispositions légales fédérales, en particulier les dispositions du code civil sur le placement à des fins d'assistance et le droit pénal des mineurs;
+- c) participation financière: les obligations financières découlant de la LAMal;
+- d) subventionnement: les obligations financières découlant d'une base légale cantonale;
+- e) hôpital répertorié: un hôpital figurant sur la liste du canton de résidence de l'assuré ou celle du canton où se situe l'hôpital selon l'article 41 alinéa 1<sup>bis</sup> LAMal;
+- f) hôpital conventionné: un hôpital non répertorié, mais qui peut conclure des conventions sur la rémunération des prestations fournies au titre de l'assurance obligatoire des soins selon l'article 49a alinéa 4 LAMal;
+- g) assurés valaisans: les personnes domiciliées dans le canton selon les articles 23 et suivants du code civil.
 
-a)
-b)
+###### Art. 4 Bilinguisme
 
-les dispositions spécifiques concernant les établissements et institutions de soins de longue durée;
-la loi sur la santé du 14 février 2008, en particulier son chapitre 3 (re lations entre les patients et les professionnels de la santé, les établissements et institutions sanitaires) et son chapitre 5 (surveillance des
-établissements et des institutions sanitaires).
+<sup>1</sup> La pratique du français et de l'allemand est assurée pour la prise en charge des patients dans les établissements hospitaliers auxquels la planification attribue une mission centralisée.
 
-Art. 3
-1
+###### Art. 5 Autorités compétentes
 
-Dans la présente loi, on entend par:
+<sup>1</sup> Le Conseil d'Etat définit périodiquement, par la planification, sa politique sanitaire. La planification des hôpitaux et des autres établissements et institutions sanitaires, établie en collaboration avec les partenaires concernés, est intégrée à la planification sanitaire cantonale.
 
-a)
+<sup>2</sup> Le Conseil d'Etat exerce la surveillance des établissements et institutions sanitaires.
 
-b)
+<sup>3</sup> Le Grand Conseil exerce la haute surveillance sur les établissements et institutions sanitaires.
 
-c)
-d)
-e)
+## 1.2 Planification sanitaire
 
-f)
+###### Art. 6 Planification sanitaire
 
-g)
+<sup>1</sup> La planification sanitaire est établie conformément à la législation fédérale en la matière. Elle porte notamment sur:
 
-2
+- a) l'évaluation des besoins de santé;
+- b) la définition des objectifs de la politique de santé;
+- c) la promotion de la santé et la prévention des maladies et des accidents;
+- d) la liste des établissements et institutions sanitaires au sens de la LAMal en prenant en considération de manière adéquate les institutions et établissements publics et privés;
+- e) les prestations reconnues pour couvrir les besoins en soins somatiques aigus; demeure réservée la rémunération par le canton au sens de l'article 13 de la loi;
+- f) le nombre total de lits pour chaque fournisseur de soins de réadaptation ou de psychiatrie ainsi que pour chaque établissement médico-social;
+- g) la coordination de l'action des différents partenaires de la santé dans le cadre d'une conception globale du système de santé intégrant les hôpitaux, les établissements médico-sociaux, les centres médico-sociaux, les autres établissements et institutions sanitaires, les urgences pré-hospitalières et les partenaires du secteur ambulatoire;
+- h) l'évaluation de la qualité des soins, de la sécurité des patients et de l'efficience des prestations fournies en fonction des besoins de santé de la population et des objectifs de la politique de santé.
 
-Définitions
+<sup>2</sup> Lors de l'élaboration de la planification, le Conseil d'Etat veille à couvrir les besoins en garantissant prioritairement des soins de qualité. Dans la mesure compatible avec la maîtrise des coûts, il veille à répartir les activités sanitaires et les ressources équitablement sur tout le territoire du canton, en considérant les impacts socio-économiques de la politique sanitaire.
 
-établissements et institutions sanitaires: ceux mentionnés aux articles
-25a et 39 de la LAMal et à l'article 85 alinéa 1 lettres a, c, d et f de la
-loi sur la santé du 14 février 2008, à savoir: les établissements hospitaliers, les établissements de réadaptation, les maisons de naissance,
-les établissements médico-sociaux, les centres médico-sociaux, les
-structures de soins de jour ou de nuit et les instituts médico-techniques liés aux hôpitaux;
-autres établissements ou institutions: notamment les réseaux régionaux de santé ainsi que des établissements ou institutions spécifiques dont la création ou l'exploitation est dictée par des dispositions
-légales fédérales, en particulier les dispositions du code civil sur le
-placement à des fins d'assistance et le droit pénal des mineurs;
-participation financière: les obligations financières découlant de la LAMal;
-subventionnement: les obligations financières découlant d'une base
-légale cantonale;
-hôpital répertorié: un hôpital figurant sur la liste du canton de résidence de l'assuré ou celle du canton où se situe l'hôpital selon l'article
-41 alinéa 1bis LAMal;
-hôpital conventionné: un hôpital non répertorié, mais qui peut
-conclure des conventions sur la rémunération des prestations fournies au titre de l'assurance obligatoire des soins selon l'article 49a alinéa 4 LAMal;
-assurés valaisans: les personnes domiciliées dans le canton selon les
-articles 23 et suivants du code civil.
+<sup>3</sup> Le département dont relève la santé publique (ci-après: le département) règle, en collaboration avec les partenaires concernés, l'établissement, l'analyse et la publication des statistiques que requiert l'application de la présente loi. Les établissements et institutions sanitaires sont tenus de fournir gratuitement les données.
 
-800.10
-Art. 4
+<sup>4</sup> Le Conseil d'Etat prévoit annuellement, par voie budgétaire, les moyens nécessaires pour définir la planification sanitaire.
 
-Bilinguisme
+<sup>5</sup> Les soins stationnaires de base et aigus ainsi que la réadaptation stationnaire sont impérativement offerts chacun dans les trois régions correspondant au Haut-Valais, au Valais central et au Chablais. Les soins psychiatriques le sont dans les deux régions linguistiques.
 
-La pratique du français et de l'allemand est assurée pour la prise en
-charge des patients dans les établissements hospitaliers auxquels la planification attribue une mission centralisée.
-1
+<sup>6</sup> Les prestations médicales hautement spécialisées de l'Hôpital du Valais sont centralisées à l'Hôpital de Sion. A ce titre, l'Hôpital de Sion porte la dénomination d'hôpital cantonal.
 
-Art. 5
+###### Art. 7 Liste hospitalière et mandats de prestations
 
-Autorités compétentes
+<sup>1</sup> Le Conseil d'Etat inscrit sur la liste prévue à l'article 6 alinéa 1 lettre d les établissements hospitaliers intra-cantonaux et extra-cantonaux nécessaires pour garantir la couverture des besoins en soins, sous réserve de l'alinéa 2 du présent article. Le Conseil d'Etat attribue à chaque établissement figurant sur la liste un mandat de prestations au sens de l'article 39 alinéa 1 lettre e LAMal. Demeure réservé l'article 41a LAMal concernant l'obligation d'admission.
 
-Le Conseil d'Etat définit périodiquement, par la planification, sa politique
-sanitaire. La planification des hôpitaux et des autres établissements et institutions sanitaires, établie en collaboration avec les partenaires concernés,
-est intégrée à la planification sanitaire cantonale.
-1
+<sup>2</sup> La liste et les mandats doivent garantir une offre suffisante de prestations par rapport aux besoins de la population valaisanne en matière d'hospitalisation, déduction faite des besoins couverts par l'offre des hôpitaux conventionnés ou par des hôpitaux hors canton consécutivement à l'exercice du libre choix au sens de la LAMal.
 
-Le Conseil d'Etat exerce la surveillance des établissements et institutions
-sanitaires.
-2
+<sup>3</sup> Le choix des établissements hospitaliers figurant sur la liste et l'attribution de mandats de prestations concernant les différentes disciplines médicales se réfèrent aux critères de planification prévus dans la LAMal et ses dispositions d'application. Ces critères portent notamment sur le nombre minimum de cas nécessaires pour garantir la qualité des prestations, leur caractère économique ainsi que sur l'accès des patients au traitement.
 
-Le Grand Conseil exerce la haute surveillance sur les établissements et
-institutions sanitaires.
-3
+###### Art. 8 Conditions pour l'inscription sur la liste hospitalière cantonale et pour l'octroi de mandats de prestations aux établissements situés en Valais
 
-1.2 Planification sanitaire
-Art. 6
+<sup>1</sup> Les établissements hospitaliers situés en Valais inscrits sur la liste du canton du Valais et bénéficiant d'un mandat de prestations doivent se soumettre aux conditions suivantes:
 
-Planification sanitaire
+- a) respect des modalités d'exécution de la planification fixées par le département sur délégation du Conseil d'Etat par voie d'ordonnance;
+- b) coordination avec les autres fournisseurs de soins portant sur l'accès de tous les patients à des soins appropriés et de qualité;
+- c) remise des budgets et des comptes liés aux activités correspondant au mandat de prestations au département pour vérification de l'économicité sous l'angle de la planification et de la participation financière du canton;
+- d) établissement des statistiques et autres instruments de mesure nécessaires à l'application de la présente loi, selon les modalités fixées par le département en collaboration avec les établissements concernés;
+- e) participation à la formation du personnel et respect des directives du département sur les modalités d'organisation de la formation ainsi que justification des charges y relatives;
+- f) remise des budgets d'investissements au Conseil d'Etat pour vérification de l'économicité, du respect des mandats de prestations ainsi que du respect des principes de comptabilisation relatifs aux investissements et à l'utilisation de la part de la rémunération y relative définis par voie d'ordonnance par le Conseil d'Etat;
+- g) les charges d'exploitation et d'investissements qui ne satisfont pas au principe d'économicité et/ou ne respectent pas le mandat de prestations ne sont pas imputées dans le calcul des coûts liés au mandat de prestations;
+- h) reconnaissance de l'établissement par l'Institut suisse pour la formation médicale post-graduée et continue (ISFM) comme établissement de formation post-graduée pour les médecins.
 
-La planification sanitaire est établie conformément à la législation fédérale
-en la matière. Elle porte notamment sur:
-1
+<sup>2</sup> Les critères d'établissement et de retrait de la liste hospitalière sont précisés dans une ordonnance du Conseil d'Etat.
 
-a)
-b)
-c)
-d)
+###### Art. 9 Mandats de prestations
 
-e)
+<sup>1</sup> Le Conseil d'Etat attribue à chaque établissement figurant sur la liste hospitalière un mandat de prestations au sens de l'article 39 alinéa 1 lettre e LAMal.
 
-f)
+<sup>2</sup> Le mandat de prestations fixe l'éventail de prestations que l'établissement peut offrir à charge de l'assurance obligatoire des soins. Il fait partie intégrante de la liste hospitalière. L'éventail de prestations peut être défini notamment sur la base de groupes de prestations ou à partir d'un catalogue négatif des prestations exclues.
 
-l'évaluation des besoins de santé;
-la définition des objectifs de la politique de santé;
-la promotion de la santé et la prévention des maladies et des accidents;
-la liste des établissements et institutions sanitaires au sens de la LAMal en prenant en considération de manière adéquate les institutions
-et établissements publics et privés;
-les prestations reconnues pour couvrir les besoins en soins somatiques aigus; demeure réservée la rémunération par le canton au
-sens de l'article 13 de la loi;
-le nombre total de lits pour chaque fournisseur de soins de réadaptation ou de psychiatrie ainsi que pour chaque établissement médicosocial;
+<sup>3</sup> Le mandat de prestations peut contenir notamment:
 
-3
+- a) l'obligation de disposer d'un service d'urgences;
+- b) l'obligation de garantir la prise en charge d'un éventail de prestations déterminées;
+- c) les exigences spécifiques en matière d'infrastructures, de dotation en personnel et de services de soutien pour la fourniture de prestations déterminées;
+- d) la répartition régionale de l'offre pour les établissements multi-sites de manière à garantir l'accès des patients au traitement dans un délai utile;
+- e) l'obligation de contribuer aux activités de promotion de la santé et de prévention.
 
-800.10
-g)
+<sup>4</sup> Le mandat de prestations s'accompagne d'un contrat de prestations fixant les modalités d'exécution du mandat, notamment les quantités, les prix et la qualité au sens de l'article 10 de la présente loi, ainsi que de la fixation d'un délai de résiliation du mandat de prestations dans un laps de temps raisonnable. Les contrats de prestations ne font pas partie intégrante de la liste hospitalière cantonale.
 
-h)
+<sup>5</sup> Le Conseil d'Etat peut confier des mandats de prestations à d'autres établissements ou institutions s'agissant notamment des soins de longue durée conformément à la législation spécifique.
 
-la coordination de l'action des différents partenaires de la santé dans
-le cadre d'une conception globale du système de santé intégrant les
-hôpitaux, les établissements médico-sociaux, les centres médico-sociaux, les autres établissements et institutions sanitaires, les urgences pré-hospitalières et les partenaires du secteur ambulatoire;
-l'évaluation de la qualité des soins, de la sécurité des patients et de
-l'efficience des prestations fournies en fonction des besoins de santé
-de la population et des objectifs de la politique de santé.
+###### Art. 10 Contrats de prestations
 
-Lors de l'élaboration de la planification, le Conseil d'Etat veille à couvrir les
-besoins en garantissant prioritairement des soins de qualité. Dans la mesure compatible avec la maîtrise des coûts, il veille à répartir les activités
-sanitaires et les ressources équitablement sur tout le territoire du canton,
-en considérant les impacts socio-économiques de la politique sanitaire.
-2
+<sup>1</sup> Le département conclut périodiquement des contrats de prestations avec les établissements hospitaliers inscrits sur la liste prévue aux articles 6 alinéa 1 lettre d et 7.
 
-Le département dont relève la santé publique (ci-après: le département)
-règle, en collaboration avec les partenaires concernés, l'établissement,
-l'analyse et la publication des statistiques que requiert l'application de la
-présente loi. Les établissements et institutions sanitaires sont tenus de
-fournir gratuitement les données.
-3
+<sup>2</sup> Les contrats de prestations fixent les modalités d'exécution des mandats. Ils portent notamment sur:
 
-Le Conseil d'Etat prévoit annuellement, par voie budgétaire, les moyens
-nécessaires pour définir la planification sanitaire.
-4
+- a) les résultats attendus de la part des hôpitaux, les modalités d'évaluation, de suivi et de contrôle;
+- b) la participation financière de l'Etat, les bases de son calcul et les modalités de son versement;
+- c) les charges et conditions imposées aux hôpitaux, ainsi que les conséquences en cas de non-respect de leurs obligations s'agissant notamment de la participation financière du canton.
 
-Les soins stationnaires de base et aigus ainsi que la réadaptation stationnaire sont impérativement offerts chacun dans les trois régions correspondant au Haut-Valais, au Valais central et au Chablais. Les soins psychiatriques le sont dans les deux régions linguistiques.
-5
+###### Art. 11 Commission de planification sanitaire
 
-Les prestations médicales hautement spécialisées de l'Hôpital du Valais
-sont centralisées à l'Hôpital de Sion. A ce titre, l'Hôpital de Sion porte la dénomination d'hôpital cantonal.
-6
+<sup>1</sup> Le Conseil d'Etat nomme une commission de planification sanitaire. Il veille à une représentation équilibrée des régions du canton. Cette commission est un organe de préavis du Conseil d'Etat en matière de planification sanitaire cantonale. Elle doit être consultée notamment dans les domaines mentionnés à l'alinéa 2. Elle émet toute proposition utile dans ce domaine.
 
-Art. 7
+<sup>2</sup> Les attributions de la commission de planification sanitaire portent sur l'élaboration de la planification sanitaire et des mandats de prestations. Pour ce faire, la commission prend connaissance des évaluations prévues à l'article 10.
 
-Liste hospitalière et mandats de prestations
+<sup>3</sup> Elle peut constituer des sous-commissions.
 
-Le Conseil d'Etat inscrit sur la liste prévue à l'article 6 alinéa 1 lettre d les
-établissements hospitaliers intra-cantonaux et extra-cantonaux nécessaires
-pour garantir la couverture des besoins en soins, sous réserve de l'alinéa 2
-du présent article. Le Conseil d'Etat attribue à chaque établissement figurant sur la liste un mandat de prestations au sens de l'article 39 alinéa 1
-lettre e LAMal. Demeure réservé l'article 41a LAMal concernant l'obligation
-d'admission.
-1
+<sup>4</sup> La commission se réunit périodiquement sur convocation de son président. Trois membres de la commission peuvent demander au président de convoquer la commission pour débattre d'une question particulière. Le secrétariat est assuré par le Service de la santé publique.
 
-4
+<sup>5</sup> Elle établit un rapport écrit de son activité à l'intention du Conseil d'Etat et le rend public.
 
-800.10
-La liste et les mandats doivent garantir une offre suffisante de prestations
-par rapport aux besoins de la population valaisanne en matière d'hospitalisation, déduction faite des besoins couverts par l'offre des hôpitaux
-conventionnés ou par des hôpitaux hors canton consécutivement à l'exercice du libre choix au sens de la LAMal.
-2
+<sup>6</sup> La commission de planification sanitaire comprend:
 
-Le choix des établissements hospitaliers figurant sur la liste et l'attribution
-de mandats de prestations concernant les différentes disciplines médicales
-se réfèrent aux critères de planification prévus dans la LAMal et ses dispositions d'application. Ces critères portent notamment sur le nombre minimum de cas nécessaires pour garantir la qualité des prestations, leur caractère économique ainsi que sur l'accès des patients au traitement.
-3
+- a) le chef du Service de la santé publique qui la préside;
+- b) le médecin cantonal;
+- c) trois représentants des communes proposés par la Fédération valaisanne des communes;
+- d) trois représentants de l'Hôpital du Valais, dont un représentant de chaque centre hospitalier et au moins un médecin, proposés par l'Hôpital du Valais;
+- e) un représentant des hôpitaux privés proposé par les établissements privés situés en Valais;
+- f) un médecin du Haut-Valais et un médecin du Valais romand proposés par la Société médicale du Valais, respectivement par son groupement du Haut-Valais et son groupement du Valais romand;
+- g) un représentant des établissements médico-sociaux, proposé par l'Association valaisanne des établissements médico-sociaux (AVALEMS);
+- h) un représentant des centres médico-sociaux, proposé par le Groupement valaisan des centres médico-sociaux;
+- i) deux représentants infirmiers proposés par l'Association suisse des infirmières et infirmiers Section Valais;
+- j) un représentant des patients du Valais romand et un représentant des patients du Haut-Valais proposés par les milieux concernés;
+- k) un représentant de l'Organisation cantonale valaisanne des secours (OCVS) proposé par l'OCVS;
+- l) un représentant des assureurs-maladie proposé par les assureurs autorisés à pratiquer en Valais l'assurance-maladie sociale.
 
-Art. 8
+<sup>7</sup> Le Conseil d'Etat précise dans une ordonnance les attributions de la commission de planification sanitaire et en fixe les modalités de fonctionnement.
 
-Conditions pour l'inscription sur la liste hospitalière cantonale et
-pour l'octroi de mandats de prestations aux établissements situés en Valais
+## 1.3 Financement LAMal
 
-Les établissements hospitaliers situés en Valais inscrits sur la liste du canton du Valais et bénéficiant d'un mandat de prestations doivent se soumettre aux conditions suivantes:
-1
+###### Art. 12 Prestations hospitalières LAMal
 
-a)
-b)
-c)
+<sup>1</sup> Le canton participe au financement des prestations stationnaires LAMal fournies par les hôpitaux répertoriés aux assurés valaisans selon les dispositions fédérales en la matière.
 
-d)
+<sup>2</sup> Après consultation des fournisseurs de prestations concernés et des assureurs, le canton peut fixer un budget global au sens de l'article 51 LAMal pour le financement de certaines prestations.
 
-e)
+<sup>3</sup> Les prestations stationnaires LAMal font l'objet de tarifs qui comprennent la rémunération des charges d'exploitation, y compris les charges liées aux investissements. Les tarifs LAMal sont soumis à l'approbation du Conseil d'Etat.
 
-f)
+<sup>4</sup> Le Conseil d'Etat fixe, au moins neuf mois avant le début de l'année civile, la part cantonale pour la rémunération des prestations stationnaires LAMal pour les assurés valaisans.
 
-respect des modalités d'exécution de la planification fixées par le département sur délégation du Conseil d'Etat par voie d'ordonnance;
-coordination avec les autres fournisseurs de soins portant sur l'accès
-de tous les patients à des soins appropriés et de qualité;
-remise des budgets et des comptes liés aux activités correspondant
-au mandat de prestations au département pour vérification de l'économicité sous l'angle de la planification et de la participation financière
-du canton;
-établissement des statistiques et autres instruments de mesure nécessaires à l'application de la présente loi, selon les modalités fixées
-par le département en collaboration avec les établissements concernés;
-participation à la formation du personnel et respect des directives du
-département sur les modalités d'organisation de la formation ainsi
-que justification des charges y relatives;
-remise des budgets d'investissements au Conseil d'Etat pour vérification de l'économicité, du respect des mandats de prestations ainsi
-que du respect des principes de comptabilisation relatifs aux investissements et à l'utilisation de la part de la rémunération y relative définis par voie d'ordonnance par le Conseil d'Etat;
+<sup>5</sup> En cas d'hospitalisation extracantonale d'un assuré valaisan dans un hôpital figurant sur la liste valaisanne, ainsi qu'en cas d'hospitalisation extracantonale pour des raisons médicales au sens de la LAMal, le canton assume sa part selon le tarif convenu de l'hôpital concerné.
 
-5
+<sup>6</sup> En cas d'hospitalisation extracantonale d'un assuré valaisan dans un hôpital figurant sur la liste LAMal de son canton siège, le canton assume sa part selon le tarif à charge de l'autre canton, mais au maximum à hauteur de la part qu'il assumerait pour une hospitalisation dans un hôpital figurant sur la liste valaisanne.
 
-800.10
-g)
+<sup>7</sup> Le canton du Valais ne participe pas au financement du séjour hospitalier d'un assuré valaisan qui recourt, sans raisons médicales au sens de la LAMal, aux services d'un établissement ou institution sanitaire ne figurant ni sur la liste hospitalière du Valais ni sur la liste du canton où il se situe.
 
-h)
+<sup>8</sup> Le Conseil d'Etat fixe dans une ordonnance les modalités d'application des dispositions du présent article concernant en particulier les instances habilitées à se prononcer sur la participation du canton à des hospitalisations hors canton pour des raisons médicales.
 
-les charges d'exploitation et d'investissements qui ne satisfont pas au
-principe d'économicité et/ou ne respectent pas le mandat de prestations ne sont pas imputées dans le calcul des coûts liés au mandat de
-prestations;
-reconnaissance de l'établissement par l'Institut suisse pour la formation médicale post-graduée et continue (ISFM) comme établissement
-de formation post-graduée pour les médecins.
+###### Art. 13 Volume total de rémunération du canton
 
-Les critères d'établissement et de retrait de la liste hospitalière sont précisés dans une ordonnance du Conseil d'Etat.
-2
+<sup>1</sup> La participation financière totale du canton est budgétée annuellement sur la base de la planification hospitalière, de l'activité effective (nombre de cas et casemix index) des années antérieures, du libre choix de l'hôpital, de l'efficacité et de l'utilité des prestations, de l'évolution de la structure tarifaire et des tarifs reconnus.
 
-Art. 9
+<sup>2</sup> Si le volume total de rémunération calculé sur la base de l'activité effective de l'année en cours est supérieur à la participation financière cantonale budgétée, le canton limite sa participation sur le montant excédant le budget à 30 pour cent (part variable).
 
-Mandats de prestations
+<sup>3</sup> La répartition du financement cantonal entre les fournisseurs de soins est proportionnelle à l'activité effective de chaque fournisseur y compris pour la participation financière variable au sens de l'alinéa 2.
 
-Le Conseil d'Etat attribue à chaque établissement figurant sur la liste hospitalière un mandat de prestations au sens de l'article 39 alinéa 1 lettre e
-LAMal.
-1
+<sup>4</sup> Le canton peut exceptionnellement renoncer à limiter la participation financière excédant le budget lors d'événements imprévisibles tels que, par exemple, pandémie, augmentation démographique supérieure à la planification cantonale ou diminution des hospitalisations hors canton.
 
-Le mandat de prestations fixe l'éventail de prestations que l'établissement
-peut offrir à charge de l'assurance obligatoire des soins. Il fait partie intégrante de la liste hospitalière. L'éventail de prestations peut être défini notamment sur la base de groupes de prestations ou à partir d'un catalogue
-négatif des prestations exclues.
-2
+<sup>5</sup> Le Conseil d'Etat règle les modalités d'application par voie d'ordonnance.
 
-3
+## 1.4 Subventionnement du canton aux établissements et institutions sanitaires
 
-Le mandat de prestations peut contenir notamment:
+###### Art. 14 Conditions générales de subventionnement
 
-a)
-b)
-c)
+<sup>1</sup> Le subventionnement des établissements et institutions sanitaires ou des secteurs d'activités d'établissements et institutions qui ne poursuivent pas un but lucratif est soumis aux conditions générales suivantes:
 
-d)
+- a) être reconnus indispensables à la couverture des besoins de santé de la population valaisanne conformément à la planification sanitaire;
+- b) accepter, pour les traitements et les soins, tout patient que leur équipement et leur mandat leur permettent de soigner;
+- c) se soumettre aux dispositions de la présente loi, de la législation spécifique sur les soins de longue durée et de la loi sur la santé;
+- d) respecter les modalités de planification et de subventionnement fixées par le Conseil d'Etat ou par le département;
+- e) respecter les décisions et les directives du Conseil d'Etat et du département en matière tarifaire, de conventions et de contrat de prestations;
+- f) appliquer un plan comptable financier et analytique uniforme approuvé par le département;
+- g) remettre au département les budgets et les comptes pour approbation sous l'angle du subventionnement;
+- h) établir les statistiques et autres instruments de mesure nécessaires à l'application de la présente loi, selon les modalités fixées par le département;
+- i) participer à des projets d'études et de recherche en matière de santé publique et de prévention, selon les modalités fixées par le département;
+- j) dans le cadre des moyens financiers à disposition, respecter les statuts du personnel fixés par les organisations faîtières reconnues d'utilité publique ou les conventions collectives de travail, subsidiairement les normes édictées par le département en matière de conditions sociales et salariales du personnel;
+- k) participer à la formation du personnel des établissements et institutions sanitaires, selon les modalités fixées par le département;
+- l) respecter les décisions du Conseil d'Etat concernant l'informatisation des dossiers de soins et leur transfert.
 
-e)
+###### Art. 15 Retrait du subventionnement cantonal
 
-l'obligation de disposer d'un service d'urgences;
-l'obligation de garantir la prise en charge d'un éventail de prestations
-déterminées;
-les exigences spécifiques en matière d'infrastructures, de dotation en
-personnel et de services de soutien pour la fourniture de prestations
-déterminées;
-la répartition régionale de l'offre pour les établissements multi-sites de
-manière à garantir l'accès des patients au traitement dans un délai
-utile;
-l'obligation de contribuer aux activités de promotion de la santé et de
-prévention.
+<sup>1</sup> Si un établissement ou une institution ne remplit plus les conditions de subventionnement cantonal, le Conseil d'Etat peut demander la restitution des subventions, y compris l'intérêt à partir de la naissance du droit à la restitution.
 
-Le mandat de prestations s'accompagne d'un contrat de prestations fixant
-les modalités d'exécution du mandat, notamment les quantités, les prix et
-la qualité au sens de l'article 10 de la présente loi, ainsi que de la fixation
-d'un délai de résiliation du mandat de prestations dans un laps de temps
-raisonnable. Les contrats de prestations ne font pas partie intégrante de la
-liste hospitalière cantonale.
-4
+<sup>2</sup> Le montant à restituer est fonction du rapport entre la durée pendant laquelle l'établissement ou l'institution sanitaire a poursuivi son activité conformément aux conditions de subventionnement et la durée prévue de cette activité.
 
-6
+<sup>3</sup> Le Conseil d'Etat précise dans une ordonnance les conditions et modalités de restitution des subventions.
 
-800.10
-Le Conseil d'Etat peut confier des mandats de prestations à d'autres établissements ou institutions s'agissant notamment des soins de longue durée conformément à la législation spécifique.
-5
+###### Art. 16 Dépenses retenues et non retenues
 
-Art. 10
+<sup>1</sup> Le subventionnement des établissements et institutions sanitaires au sens de la présente loi ne porte que sur les dépenses retenues, à savoir:
 
-Contrats de prestations
+- a) les dépenses en rapport avec la planification sanitaire;
+- b) les dépenses approuvées annuellement, par voie budgétaire, par le département.
 
-Le département conclut périodiquement des contrats de prestations avec
-les établissements hospitaliers inscrits sur la liste prévue aux articles 6 alinéa 1 lettre d et 7.
-1
+<sup>2</sup> Les établissements et institutions sanitaires subventionnés peuvent déposer des demandes de crédits supplémentaires en cours d'exercice auprès du département. Ce dernier décide de l'acceptation ou du refus de ces demandes dans les limites prévues par la loi sur la gestion et le contrôle administratifs et financiers du canton (LGCAF).
 
-Les contrats de prestations fixent les modalités d'exécution des mandats.
-Ils portent notamment sur:
-2
+<sup>3</sup> Les dépenses non retenues sont prises en charge par l'établissement ou l'institution concernés.
 
-a)
-b)
-c)
+###### Art. 17 Assurés bénéficiant d'assurances sociales autres que la LAMal
 
-les résultats attendus de la part des hôpitaux, les modalités d'évaluation, de suivi et de contrôle;
-la participation financière de l'Etat, les bases de son calcul et les modalités de son versement;
-les charges et conditions imposées aux hôpitaux, ainsi que les conséquences en cas de non-respect de leurs obligations s'agissant notamment de la participation financière du canton.
+<sup>1</sup> Pour les assurés valaisans, les prestations fournies par les hôpitaux subventionnés relevant d'assurances sociales autres que la LAMal (assurance-accidents, assurance-invalidité, assurance militaire) sont financées conformément à la législation fédérale applicable en la matière.
 
-Art. 11
+<sup>2</sup> Si la législation fédérale ne garantit pas une couverture complète du coût des prestations concernées, la différence peut être prise en charge par le canton dans la mesure et selon les modalités fixées par le Conseil d'Etat par voie d'ordonnance.
 
-Commission de planification sanitaire
+###### Art. 18 Etablissements intercantonaux
 
-Le Conseil d'Etat nomme une commission de planification sanitaire. Il
-veille à une représentation équilibrée des régions du canton. Cette commission est un organe de préavis du Conseil d'Etat en matière de planification
-sanitaire cantonale. Elle doit être consultée notamment dans les domaines
-mentionnés à l'alinéa 2. Elle émet toute proposition utile dans ce domaine.
-1
+<sup>1</sup> Le Conseil d'Etat pourvoit à l'exécution du droit fédéral (LAMal) et des conventions intercantonales sous réserve des compétences du Grand Conseil s'agissant de la participation financière et du subventionnement du canton ainsi que de l'organisation et de la surveillance concernant des établissements intercantonaux.
 
-Les attributions de la commission de planification sanitaire portent sur
-l'élaboration de la planification sanitaire et des mandats de prestations.
-Pour ce faire, la commission prend connaissance des évaluations prévues
-à l'article 10.
-2
-
-3
+###### Art. 19 Activités déléguées - Dépenses d'exploitation et d'investissements
 
-Elle peut constituer des sous-commissions.
-
-La commission se réunit périodiquement sur convocation de son président. Trois membres de la commission peuvent demander au président
-de convoquer la commission pour débattre d'une question particulière. Le
-secrétariat est assuré par le Service de la santé publique.
-4
+<sup>1</sup> Le Conseil d'Etat, dans le cadre de la planification sanitaire, peut déléguer, de façon temporaire ou permanente, l'exécution de certaines activités médicales ou de santé publique officielles à des établissements hospitaliers ou à des institutions sanitaires.
 
-Elle établit un rapport écrit de son activité à l'intention du Conseil d'Etat et
-le rend public.
-5
+<sup>2</sup> Les dépenses retenues des activités déléguées sont prises en charge par le canton.
 
-7
+###### Art. 20 Autres établissements ou institutions
 
-800.10
-6
+<sup>1</sup> Le Conseil d'Etat peut accorder, dans le cadre de ses compétences financières et du budget, des subventions aux dépenses d'exploitation ou d'investissements à d'autres établissements ou institutions sanitaires.
 
-La commission de planification sanitaire comprend:
-
-a)
-b)
-c)
-d)
+<sup>2</sup> Le Conseil d'Etat précise dans une ordonnance les modalités d'application en tenant compte de la planification sanitaire.
 
-e)
-f)
-
-g)
+###### Art. 21 Prestations d'intérêt général
 
-h)
-i)
-j)
-k)
-l)
+<sup>1</sup> Le Conseil d'Etat peut subventionner de manière temporaire ou permanente, dans le cadre de ses compétences financières et du budget, les prestations d'intérêt général, notamment dans les domaines suivants:
 
-le chef du Service de la santé publique qui la préside;
-le médecin cantonal;
-trois représentants des communes proposés par la Fédération valaisanne des communes;
-trois représentants de l'Hôpital du Valais, dont un représentant de
-chaque centre hospitalier et au moins un médecin, proposés par l'Hôpital du Valais;
-un représentant des hôpitaux privés proposé par les établissements
-privés situés en Valais;
-un médecin du Haut-Valais et un médecin du Valais romand proposés
-par la Société médicale du Valais, respectivement par son groupement du Haut-Valais et son groupement du Valais romand;
-un représentant des établissements médico-sociaux, proposé par
-l'Association valaisanne des établissements médico-sociaux (AVALEMS);
-un représentant des centres médico-sociaux, proposé par le Groupement valaisan des centres médico-sociaux;
-deux représentants infirmiers proposés par l'Association suisse des
-infirmières et infirmiers Section Valais;
-un représentant des patients du Valais romand et un représentant
-des patients du Haut-Valais proposés par les milieux concernés;
-un représentant de l'Organisation cantonale valaisanne des secours
-(OCVS) proposé par l'OCVS;
-un représentant des assureurs-maladie proposé par les assureurs autorisés à pratiquer en Valais l'assurance-maladie sociale.
+- a) maintien des capacités hospitalières pour des raisons de politique régionale;
+- b) recherche et formation universitaire au sens de l'article 49 alinéa 3 lettre b LAMal;
+- c) mesures ponctuelles permettant d'éviter une pénurie de personnel;
+- d) accompagnement spirituel;
+- e) préparation et prévention en cas de situations extraordinaires sur le plan sanitaire;
+- f) utilité publique de certaines prestations relevant de la planification sanitaire dont le financement ne peut être assuré malgré une gestion rationnelle et efficace en particulier l'organisation d'un service de garde, d'un service de piquet 24 heures sur 24 et d'un service d'urgences 24 heures sur 24 en collaboration avec les médecins installés et la Société médicale du Valais;
+- g) service médical pénitentiaire.
 
-Le Conseil d'Etat précise dans une ordonnance les attributions de la commission de planification sanitaire et en fixe les modalités de fonctionnement.
-7
+<sup>2</sup> Pour des raisons de santé publique, en particulier pour assurer la couverture des besoins de la population valaisanne, l'Etat peut imposer aux établissements et institutions sanitaires d'offrir des prestations d'intérêt général. Il en assure alors le financement.
 
-1.3 Financement LAMal
-Art. 12
+<sup>3</sup> Le canton peut participer à la prise en charge de certaines dépenses d'investissements hospitaliers non couvertes par la LAMal pour des secteurs ayant fait l'objet d'un mandat de prestations et qui ont une mission reconnue d'utilité publique.
 
-Prestations hospitalières LAMal
+###### Art. 22 Compétences du Conseil d'Etat
 
-Le canton participe au financement des prestations stationnaires LAMal
-fournies par les hôpitaux répertoriés aux assurés valaisans selon les dispositions fédérales en la matière.
-1
+<sup>1</sup> Pour les activités déléguées, les autres établissements et institutions sanitaires et les prestations d'intérêt général prévues aux articles 19 à 21 de la présente loi, le Conseil d'Etat précise dans une ordonnance les conditions et modalités de la subvention du canton portant notamment sur:
 
-8
+- a) leur mission générale;
+- b) leurs tâches spécifiques;
+- c) leur organisation et leur fonctionnement;
+- d) leur financement;
+- e) les modalités de collaboration.
 
-800.10
-Après consultation des fournisseurs de prestations concernés et des assureurs, le canton peut fixer un budget global au sens de l'article 51 LAMal
-pour le financement de certaines prestations.
-2
-
-Les prestations stationnaires LAMal font l'objet de tarifs qui comprennent
-la rémunération des charges d'exploitation, y compris les charges liées aux
-investissements. Les tarifs LAMal sont soumis à l'approbation du Conseil
-d'Etat.
-3
-
-Le Conseil d'Etat fixe, au moins neuf mois avant le début de l'année civile,
-la part cantonale pour la rémunération des prestations stationnaires LAMal
-pour les assurés valaisans.
-4
-
-En cas d'hospitalisation extracantonale d'un assuré valaisan dans un hôpital figurant sur la liste valaisanne, ainsi qu'en cas d'hospitalisation extracantonale pour des raisons médicales au sens de la LAMal, le canton assume
-sa part selon le tarif convenu de l'hôpital concerné.
-5
-
-En cas d'hospitalisation extracantonale d'un assuré valaisan dans un hôpital figurant sur la liste LAMal de son canton siège, le canton assume sa
-part selon le tarif à charge de l'autre canton, mais au maximum à hauteur
-de la part qu'il assumerait pour une hospitalisation dans un hôpital figurant
-sur la liste valaisanne.
-6
-
-Le canton du Valais ne participe pas au financement du séjour hospitalier
-d'un assuré valaisan qui recourt, sans raisons médicales au sens de la LAMal, aux services d'un établissement ou institution sanitaire ne figurant ni
-sur la liste hospitalière du Valais ni sur la liste du canton où il se situe.
-7
-
-Le Conseil d'Etat fixe dans une ordonnance les modalités d'application
-des dispositions du présent article concernant en particulier les instances
-habilitées à se prononcer sur la participation du canton à des hospitalisations hors canton pour des raisons médicales.
-8
-
-Art. 13
-
-Volume total de rémunération du canton
+## 1.5 Coordination entre fournisseurs de soins
 
-La participation financière totale du canton est budgétée annuellement sur
-la base de la planification hospitalière, de l'activité effective (nombre de cas
-et casemix index) des années antérieures, du libre choix de l'hôpital, de l'efficacité et de l'utilité des prestations, de l'évolution de la structure tarifaire et
-des tarifs reconnus.
-1
+###### Art. 23 Organe cantonal de coordination
 
-Si le volume total de rémunération calculé sur la base de l'activité effective
-de l'année en cours est supérieur à la participation financière cantonale
-budgétée, le canton limite sa participation sur le montant excédant le budget à 30 pour cent (part variable).
-2
+<sup>1</sup> Un organe cantonal de coordination est constitué par le canton. Il regroupe les établissements hospitaliers, la Société médicale du Valais et les organisations faîtières des établissements médico-sociaux et des centres médico-sociaux reconnues d'utilité publique. D'autres institutions peuvent y être associées.
 
-9
+<sup>2</sup> Cet organe assure l'information et l'accompagnement des patients entre institutions de soins, garantissant la continuité de la prise en charge.
 
-800.10
-La répartition du financement cantonal entre les fournisseurs de soins est
-proportionnelle à l'activité effective de chaque fournisseur y compris pour la
-participation financière variable au sens de l'alinéa 2.
-3
+<sup>3</sup> Il est placé sous la conduite d'un comité présidé par un représentant désigné par le département. Tous les partenaires sont représentés au sein de ce comité.
 
-Le canton peut exceptionnellement renoncer à limiter la participation financière excédant le budget lors d'événements imprévisibles tels que, par
-exemple, pandémie, augmentation démographique supérieure à la planification cantonale ou diminution des hospitalisations hors canton.
-4
+<sup>4</sup> Le personnel de l'organe cantonal de coordination est soumis hiérarchiquement au comité et rattaché administrativement à l'une des institutions partenaires.
 
-5
+<sup>5</sup> L'organe cantonal de coordination constitue une activité déléguée au sens de l'article 19 de la présente loi et est financé comme telle. Il demeure sous l'autorité et la responsabilité du département. Les missions ainsi que les modalités d'organisation et de financement sont réglées par voie d'ordonnance.
 
-Le Conseil d'Etat règle les modalités d'application par voie d'ordonnance.
+# 2 Hôpital du Valais
 
-1.4 Subventionnement du canton aux établissements et institutions
-sanitaires
-Art. 14
+## 2.1 Statut et organisation
 
-Conditions générales de subventionnement
+###### Art. 24 Statut et buts de l'Hôpital du Valais
 
-Le subventionnement des établissements et institutions sanitaires ou des
-secteurs d'activités d'établissements et institutions qui ne poursuivent pas
-un but lucratif est soumis aux conditions générales suivantes:
-1
+<sup>1</sup> L'Hôpital du Valais est un établissement de droit public autonome, doté de la personnalité morale, ayant son siège à Sion. Il est inscrit au registre du commerce sous la dénomination "Hôpital du Valais".
 
-a)
-b)
-c)
-d)
-e)
+<sup>2</sup> L'Hôpital du Valais a une mission d'intérêt public au service de la population valaisanne et des autres patients auxquels il fournit des soins et un service de qualité.
 
-f)
-g)
-h)
+<sup>3</sup> L'Hôpital du Valais fournit des prestations notamment dans les domaines suivants:
 
-i)
+- a) les soins hospitaliers stationnaires, ambulatoires et d'urgence;
+- b) la prévention;
+- c) la formation;
+- d) la recherche.
 
-10
+<sup>4</sup> Le Conseil d'Etat peut lui confier d'autres mandats.
 
-être reconnus indispensables à la couverture des besoins de santé de
-la population valaisanne conformément à la planification sanitaire;
-accepter, pour les traitements et les soins, tout patient que leur équipement et leur mandat leur permettent de soigner;
-se soumettre aux dispositions de la présente loi, de la législation spécifique sur les soins de longue durée et de la loi sur la santé;
-respecter les modalités de planification et de subventionnement
-fixées par le Conseil d'Etat ou par le département;
-respecter les décisions et les directives du Conseil d'Etat et du département en matière tarifaire, de conventions et de contrat de prestations;
-appliquer un plan comptable financier et analytique uniforme approuvé par le département;
-remettre au département les budgets et les comptes pour approbation sous l'angle du subventionnement;
-établir les statistiques et autres instruments de mesure nécessaires à
-l'application de la présente loi, selon les modalités fixées par le département;
-participer à des projets d'études et de recherche en matière de santé
-publique et de prévention, selon les modalités fixées par le départe ment;
+###### Art. 25 Composition de l'Hôpital du Valais[^2]
 
-800.10
-j)
+<sup>1</sup> A l'entrée en vigueur de la présente loi, l'Hôpital du Valais est un établissement hospitalier composé:
 
-k)
-l)
+- a) du centre hospitalier du Haut-Valais, composé des sites hospitaliers de Brigue et Viège;
+- b) du centre hospitalier du Valais romand, composé des sites hospitaliers de Sierre y compris la Clinique Sainte-Claire, Montana (Centre valaisan de pneumologie - CVP), Sion, Martigny, Saint-Maurice (Clinique de Saint-Amé) et Monthey (Institutions psychiatriques du Valais Romand - IPVR);
+- c) de l'Institut central des hôpitaux valaisans (ICHV) dont les activités déléguées demeurent sous l'autorité du département.
 
-dans le cadre des moyens financiers à disposition, respecter les statuts du personnel fixés par les organisations faîtières reconnues d'utilité publique ou les conventions collectives de travail, subsidiairement
-les normes édictées par le département en matière de conditions sociales et salariales du personnel;
-participer à la formation du personnel des établissements et institutions sanitaires, selon les modalités fixées par le département;
-respecter les décisions du Conseil d'Etat concernant l'informatisation
-des dossiers de soins et leur transfert.
+<sup>2</sup> Le Conseil d'Etat peut modifier la liste des sites hospitaliers dans une ordonnance soumise à l'approbation du Grand Conseil. L'article 6 alinéa 5 de la présente loi est réservé.
 
-Art. 15
+###### Art. 26 Relations à l'Hôpital Riviera-Chablais Vaud-Valais
 
-Retrait du subventionnement cantonal
+<sup>1</sup> Les relations entre l'Hôpital du Valais et l'Hôpital Riviera-Chablais Vaud-Valais sont régies par voie de conventions intercantonales.
 
-Si un établissement ou une institution ne remplit plus les conditions de
-subventionnement cantonal, le Conseil d'Etat peut demander la restitution
-des subventions, y compris l'intérêt à partir de la naissance du droit à la
-restitution.
-1
+###### Art. 27 Planification et financement de l'Hôpital du Valais
 
-Le montant à restituer est fonction du rapport entre la durée pendant laquelle l'établissement ou l'institution sanitaire a poursuivi son activité
-conformément aux conditions de subventionnement et la durée prévue de
-cette activité.
-2
+<sup>1</sup> Les conditions et modalités de planification et de financement de la présente loi (notamment liste hospitalière, mandats de prestations, contrats de prestations, prestations hospitalières LAMal) s'appliquent à l'Hôpital du Valais.
 
-Le Conseil d'Etat précise dans une ordonnance les conditions et modalités de restitution des subventions.
-3
+###### Art. 28 Organes de l'Hôpital du Valais
 
-Art. 16
+<sup>1</sup> Les organes de l'Hôpital du Valais sont:
 
-Dépenses retenues et non retenues
+- a) le conseil d'administration;
+- b) la direction générale;
+- c) les directions des centres hospitaliers et de l'ICHV;
+- d) l'organe de révision.
 
-Le subventionnement des établissements et institutions sanitaires au sens
-de la présente loi ne porte que sur les dépenses retenues, à savoir:
-1
+###### Art. 29 Composition du conseil d'administration
 
-a)
-b)
+<sup>1</sup> Le conseil d'administration est composé de sept membres désignés, pour la durée d'une période administrative et durant trois périodes administratives au maximum, par le Conseil d'Etat. Celui-ci veille à ce que les professions médicales et les patients soient représentés. Il prend aussi en considération les régions du canton correspondant au Haut-Valais, au Valais central et au Chablais.
 
-les dépenses en rapport avec la planification sanitaire;
-les dépenses approuvées annuellement, par voie budgétaire, par le
-département.
+<sup>2</sup> Ne peuvent être membres du conseil d'administration:
 
-Les établissements et institutions sanitaires subventionnés peuvent déposer des demandes de crédits supplémentaires en cours d'exercice auprès
-du département. Ce dernier décide de l'acceptation ou du refus de ces demandes dans les limites prévues par la loi sur la gestion et le contrôle ad ministratifs et financiers du canton (LGCAF).
-2
+- a) les directeurs, les médecins et le personnel de l'Hôpital du Valais;
+- b) les employés d'Etat;
+- c) les personnes se trouvant en situation de conflit d'intérêts;
+- d) les personnes âgées de 70 ans et plus au moment de la nomination.
 
-Les dépenses non retenues sont prises en charge par l'établissement ou
-l'institution concernés.
-3
+<sup>3</sup> Un membre du conseil d'administration ne peut être présent lors de discussions et de votes dans les cas prévus par l'article 10 de la loi sur la procédure et la juridiction administratives (LPJA) sur la récusation.
 
-11
+<sup>4</sup> Le Conseil d'Etat fixe les indemnités des membres du conseil d'administration de l'Hôpital du Valais.
 
-800.10
-Art. 17
+<sup>5</sup> Le Conseil d'Etat peut mettre fin en tout temps aux fonctions d'un administrateur pour de justes motifs.
 
-Assurés bénéficiant d'assurances sociales autres que la LAMal
+###### Art. 30 Compétences du conseil d'administration
 
-Pour les assurés valaisans, les prestations fournies par les hôpitaux subventionnés relevant d'assurances sociales autres que la LAMal (assuranceaccidents, assurance-invalidité, assurance militaire) sont financées conformément à la législation fédérale applicable en la matière.
-1
+<sup>1</sup> Le conseil d'administration exerce les compétences inaliénables suivantes:
 
-Si la législation fédérale ne garantit pas une couverture complète du coût
-des prestations concernées, la différence peut être prise en charge par le
-canton dans la mesure et selon les modalités fixées par le Conseil d'Etat
-par voie d'ordonnance.
-2
+- a) il définit la stratégie d'entreprise dans le cadre de la lettre de mission octroyée par le Conseil d'Etat en application de la loi sur les participations de l'Etat à des personnes morales et autres entités, ainsi que dans le respect de la planification sanitaire et des mandats et contrats de prestations;
+- b) il définit l'organisation et le fonctionnement de la direction générale ainsi que des directions des centres hospitaliers et fixe les délégations de compétences aux divers niveaux de la structure hiérarchique de l'Hôpital du Valais;
+- c) il approuve les directives de l'Hôpital du Valais;
+- d) il définit les conditions, critères et procédures pour l'engagement et le licenciement du personnel;
+- e) il nomme le directeur général et les autres membres de la direction générale et des directions des centres hospitaliers; ce faisant, il porte une attention particulière à assurer une représentation médico-soignante forte; il soumet la nomination du directeur général à l'approbation préalable du Conseil d'Etat;
+- f) il nomme les médecins-chefs de département et les médecins-chefs de service;
+- g) il approuve la création de postes de médecins-cadres dans le respect des conditions et modalités de subventionnement de la rémunération des médecins-cadres fixées par le Conseil d'Etat par voie d'ordonnance;
+- h) il promeut une concertation entre les différentes professions soignantes et la direction générale et les directions des centres hospitaliers de façon à permettre à ces professions d'être consultées et entendues;
+- i) il met en place le système de contrôle interne;
+- j) il arrête le budget et les comptes annuels consolidés et par centres;
+- k) il veille à l'équilibre budgétaire;
+- l) il adopte le rapport annuel soumis à l'attention du Conseil d'Etat et du Grand Conseil;
+- m) il participe à l'élaboration de la planification sanitaire et décide de la répartition des disciplines médicales sur les différents sites de l'Hôpital du Valais sur la base du mandat de prestations délivré par le Conseil d'Etat;
+- n) il signe les conventions tarifaires dans le cadre des moyens financiers à disposition;
+- o) il fixe avec les partenaires sociaux, le cas échéant au moyen de conventions collectives de travail, les conditions salariales et sociales, dans le cadre des moyens financiers à disposition;
+- p) il définit, conformément à la législation sur les marchés publics, les modalités d'approbation des adjudications de travaux, de marchés de services et de fournitures pour l'Hôpital du Valais, selon les conditions et modalités fixées par le Conseil d'Etat par voie d'ordonnance;
+- q) il assure l'information et la communication, en allemand comme en français, à l'égard des patients et de l'ensemble de la population valaisanne.
 
-Art. 18
+###### Art. 31 Direction générale de l'Hôpital du Valais et directions des centres hospitaliers
 
-Etablissements intercantonaux
+<sup>1</sup> La direction générale participe à l'élaboration de la stratégie d'entreprise et assume la gestion opérationnelle de l'Hôpital du Valais conformément au cahier des charges établi par le conseil d'administration.
 
-Le Conseil d'Etat pourvoit à l'exécution du droit fédéral (LAMal) et des
-conventions intercantonales sous réserve des compétences du Grand
-Conseil s'agissant de la participation financière et du subventionnement du
-canton ainsi que de l'organisation et de la surveillance concernant des établissements intercantonaux.
-1
+<sup>2</sup> Les directions des centres hospitaliers et de l'ICHV dépendent de la direction générale. Elles exécutent les tâches qui leur sont confiées par la direction générale de l'Hôpital du Valais.
 
-Art. 19
+<sup>3</sup> Le Conseil d'Etat fixe les directives relatives à la rémunération des membres de la direction générale et des directions des centres hospitaliers.
 
-Activités déléguées - Dépenses d'exploitation et d'investissements
+###### Art. 32 Collèges des médecins des centres hospitaliers
 
-Le Conseil d'Etat, dans le cadre de la planification sanitaire, peut déléguer, de façon temporaire ou permanente, l'exécution de certaines activités
-médicales ou de santé publique officielles à des établissements hospitaliers
-ou à des institutions sanitaires.
-1
+<sup>1</sup> Un collège des médecins-cadres est constitué dans chaque centre hospitalier. Il comprend des représentants des médecins installés. Son règlement est approuvé par le conseil d'administration.
 
-Les dépenses retenues des activités déléguées sont prises en charge par
-le canton.
-2
+<sup>2</sup> Il exerce une fonction consultative et informative auprès des directions des centres hospitaliers et du conseil d'administration.
 
-Art. 20
+<sup>3</sup> Ses domaines de compétences concernent la stratégie médicale, la politique de la qualité, les ressources humaines médicales et les investissements médicotechniques. Il veille à maintenir la cohésion des différents secteurs de l'Hôpital du Valais et les liens avec les partenaires extérieurs.
 
-Autres établissements ou institutions
+###### Art. 33 Contrôle de la qualité des prestations médicales et des soins
 
-Le Conseil d'Etat peut accorder, dans le cadre de ses compétences financières et du budget, des subventions aux dépenses d'exploitation ou d'investissements à d'autres établissements ou institutions sanitaires.
-1
+<sup>1</sup> Le contrôle de la qualité des prestations médicales et des soins est notamment assuré par un service qualité. Ce contrôle doit porter entre autres sur les dossiers médicaux et comporter un suivi régulier des indicateurs de qualité.
 
-Le Conseil d'Etat précise dans une ordonnance les modalités d'application
-en tenant compte de la planification sanitaire.
-2
+<sup>2</sup> Si le service constate un dysfonctionnement, il en avise sans délai la direction générale ainsi que le conseil d'administration qui prennent les mesures correctrices nécessaires.
 
-12
+<sup>3</sup> Le conseil d'administration établit les directives nécessaires à l'application du présent article, notamment concernant le traitement des incidents. Il les soumet à l'approbation du département.
 
-800.10
-Art. 21
+<sup>4</sup> Demeurent réservés les articles 40 à 48 de la loi sur la santé sur la qualité des soins et la sécurité des patients.
 
-Prestations d'intérêt général
+###### Art. 34 Procédure de consultation du dossier médical
 
-Le Conseil d'Etat peut subventionner de manière temporaire ou permanente, dans le cadre de ses compétences financières et du budget, les
-prestations d'intérêt général, notamment dans les domaines suivants:
-1
+<sup>1</sup> Les requêtes tendant à consulter le dossier médical peuvent être adressées au service juridique de l'hôpital qui les traite dans le respect des droits des patients.
 
-a)
-b)
-c)
-d)
-e)
-f)
+<sup>2</sup> Si l'hôpital est d'avis qu'il peut être donné suite à la requête sans réserve ou condition, il transmet une copie des données médicales dans les meilleurs délais au requérant.
 
-g)
+<sup>3</sup> Si l'hôpital considère que la consultation est possible à certaines conditions, il rend le requérant attentif aux exigences à réaliser. Si celles-ci ne sont pas remplies dans le délai imparti ou s'il existe un motif empêchant la communication des données, le service juridique rend une décision au sens de l'article 5 de la LPJA. La décision peut faire l'objet d'un recours auprès du Tribunal cantonal (art. 72 ss LPJA).
 
-maintien des capacités hospitalières pour des raisons de politique régionale;
-recherche et formation universitaire au sens de l'article 49 alinéa 3
-lettre b LAMal;
-mesures ponctuelles permettant d'éviter une pénurie de personnel;
-accompagnement spirituel;
-préparation et prévention en cas de situations extraordinaires sur le
-plan sanitaire;
-utilité publique de certaines prestations relevant de la planification sanitaire dont le financement ne peut être assuré malgré une gestion rationnelle et efficace en particulier l'organisation d'un service de garde,
-d'un service de piquet 24 heures sur 24 et d'un service d'urgences 24
-heures sur 24 en collaboration avec les médecins installés et la Société médicale du Valais;
-service médical pénitentiaire.
+###### Art. 35 Rapports de travail
 
-Pour des raisons de santé publique, en particulier pour assurer la couverture des besoins de la population valaisanne, l'Etat peut imposer aux établissements et institutions sanitaires d'offrir des prestations d'intérêt général. Il en assure alors le financement.
-2
+<sup>1</sup> Les rapports de travail concernant l'ensemble du personnel de l'Hôpital du Valais sont régis exclusivement par le droit privé. Demeure réservé l'article 36 de la présente loi.
 
-Le canton peut participer à la prise en charge de certaines dépenses d'investissements hospitaliers non couvertes par la LAMal pour des secteurs
-ayant fait l'objet d'un mandat de prestations et qui ont une mission reconnue d'utilité publique.
-3
+###### Art. 36 Responsabilité
 
-Art. 22
+<sup>1</sup> La responsabilité des organes et du personnel de l'Hôpital du Valais est régie, par analogie, par la loi cantonale sur la responsabilité des collectivités publiques et de leurs agents.
 
-Compétences du Conseil d'Etat
+<sup>2</sup> L'Hôpital du Valais assume la responsabilité primaire envers le lésé. L'Etat est responsable à titre subsidiaire envers le lésé pour le dommage que l'Hôpital du Valais n'est pas en mesure de réparer.
 
-Pour les activités déléguées, les autres établissements et institutions sanitaires et les prestations d'intérêt général prévues aux articles 19 à 21 de la
-présente loi, le Conseil d'Etat précise dans une ordonnance les conditions
-et modalités de la subvention du canton portant notamment sur:
-1
+<sup>3</sup> L'Hôpital du Valais, respectivement l'Etat disposent d'une action récursoire envers l'auteur du dommage conformément aux articles 14 et suivants de la loi sur la responsabilité des collectivités publiques et de leurs agents.
 
-a)
-b)
-c)
-d)
+<sup>4</sup> Les membres des organes et du personnel cités à l'alinéa 1, auteurs d'un dommage direct envers l'Hôpital du Valais ou l'Etat, répondent à titre primaire envers ceux-ci conformément à l'article 13 de la loi sur la responsabilité des collectivités publiques et de leurs agents. Si le dommage est causé à l'Etat, l'Hôpital du Valais répond à titre subsidiaire.
 
-leur mission générale;
-leurs tâches spécifiques;
-leur organisation et leur fonctionnement;
-leur financement;
-13
+<sup>5</sup> Le présent article ne s'applique pas à l'activité ambulatoire privée des médecins-cadres dans leurs cabinets privés au sein de l'Hôpital du Valais. Le médecin informe le patient du caractère privé de cette activité.
 
-800.10
-e)
+## 2.2 Compétences du Grand Conseil et du Conseil d'Etat
 
-les modalités de collaboration.
+###### Art. 37 Grand Conseil
 
-1.5 Coordination entre fournisseurs de soins
-Art. 23
+<sup>1</sup> Le Grand Conseil exerce la haute surveillance sur l'Hôpital du Valais. Il se prononce, après examen par une commission, sur le rapport annuel de gestion.
 
-Organe cantonal de coordination
+###### Art. 38 Conseil d'Etat
 
-Un organe cantonal de coordination est constitué par le canton. Il regroupe les établissements hospitaliers, la Société médicale du Valais et les
-organisations faîtières des établissements médico-sociaux et des centres
-médico-sociaux reconnues d'utilité publique. D'autres institutions peuvent y
-être associées.
-1
+<sup>1</sup> Le Conseil d'Etat désigne les membres du conseil d'administration de l'Hôpital du Valais ainsi que son président.
 
-Cet organe assure l'information et l'accompagnement des patients entre
-institutions de soins, garantissant la continuité de la prise en charge.
-2
+<sup>2</sup> Il désigne l'organe de révision de l'Hôpital du Valais.
 
-Il est placé sous la conduite d'un comité présidé par un représentant désigné par le département. Tous les partenaires sont représentés au sein de
-ce comité.
-3
+<sup>3</sup> Il exerce la surveillance sur l'Hôpital du Valais en contrôlant, notamment, la mise en oeuvre de la planification sanitaire, sa gestion et ses comptes, par l'intermédiaire du département. Il prend position par écrit sur le rapport annuel de gestion de l'Hôpital du Valais avant son examen par le Grand Conseil.
 
-Le personnel de l'organe cantonal de coordination est soumis hiérarchiquement au comité et rattaché administrativement à l'une des institutions
-partenaires.
-4
+<sup>4</sup> Il soumet au Grand Conseil, dans le budget, le montant de la participation financière à accorder à l'Hôpital du Valais.
 
-L'organe cantonal de coordination constitue une activité déléguée au sens
-de l'article 19 de la présente loi et est financé comme telle. Il demeure sous
-l'autorité et la responsabilité du département. Les missions ainsi que les
-modalités d'organisation et de financement sont réglées par voie d'ordonnance.
-5
+<sup>5</sup> Il approuve les comptes annuels de l'Hôpital du Valais.
 
-2 Hôpital du Valais
-2.1 Statut et organisation
-Art. 24
+## 2.3 Subventionnement cantonal de l'Hôpital du Valais
 
-Statut et buts de l'Hôpital du Valais
+###### Art. 39 Conditions spécifiques pour l'Hôpital du Valais
 
-L'Hôpital du Valais est un établissement de droit public autonome, doté de
-la personnalité morale, ayant son siège à Sion. Il est inscrit au registre du
-commerce sous la dénomination "Hôpital du Valais".
-1
+<sup>1</sup> En complément à l'article 14, le subventionnement de l'Hôpital du Valais par le canton est soumis aux conditions spécifiques supplémentaires suivantes:
 
-L'Hôpital du Valais a une mission d'intérêt public au service de la population valaisanne et des autres patients auxquels il fournit des soins et un
-service de qualité.
-2
+- a) approbation par le département de l'affectation des bénéfices d'exploitation;
+- b) approbation par le département des mesures pour la couverture des pertes d'exploitation;
+- c) approbation par le département de la création ou du renouvellement d'un poste de médecin-chef sous l'angle de la planification sanitaire et respect des conditions et modalités de subventionnement de la rémunération des médecins-cadres fixées par le Conseil d'Etat par voie d'ordonnance;
+- d) organisation d'une permanence médicale et organisation de services d'urgences conformément à la planification sanitaire décidée par le Conseil d'Etat;
+- e) collaboration à l'organisation, conformément à la planification, d'un service d'urgences pré-hospitalières couvrant tout le canton en collaboration avec les partenaires concernés.
 
-14
+<sup>2</sup> Demeurent réservés les articles 18, 19 et 21 de la présente loi concernant les établissements sanitaires intercantonaux, les activités déléguées ainsi que les prestations d'intérêt général.
 
-800.10
-L'Hôpital du Valais fournit des prestations notamment dans les domaines
-suivants:
-3
+###### Art. 40 Fonds de roulement
 
-a)
-b)
-c)
-d)
-4
+<sup>1</sup> L'Etat du Valais accorde les cautionnements et/ou les prêts jusqu'à un montant maximal de 30 pour cent du budget annuel pour garantir le fonds de roulement indispensable à l'exploitation et aux investissements de l'Hôpital du Valais.
 
-les soins hospitaliers stationnaires, ambulatoires et d'urgence;
-la prévention;
-la formation;
-la recherche.
+<sup>2</sup> L'Etat du Valais peut accorder un cautionnement supplémentaire à l'Hôpital du Valais pour les nouvelles constructions.
 
-Le Conseil d'Etat peut lui confier d'autres mandats.
+<sup>3</sup> En cas de perte, le montant cumulé et reporté au bilan ne peut excéder trois pour cent du budget annuel d'exploitation. Au-delà de ce montant, l'Hôpital du Valais doit financer les découverts dès l'exercice suivant.
 
-Art. 25
+<sup>4</sup> Le Conseil d'Etat est compétent pour fixer la forme, le montant et les conditions du fonds de roulement dans la limite maximale octroyée.
 
-Composition de l'Hôpital du Valais1)
+## 2.4 Infrastructures
 
-A l'entrée en vigueur de la présente loi, l'Hôpital du Valais est un établissement hospitalier composé:
-1
+###### Art. 41 Infrastructures immobilières propriété du canton
 
-a)
-b)
+<sup>1</sup> Les infrastructures immobilières actuelles ou futures, soit les terrains et les constructions nécessaires à l'exercice des activités relevant de la planification sanitaire, sont la propriété du canton qui les met à disposition de l'Hôpital du Valais.
 
-c)
+<sup>2</sup> L'Hôpital du Valais finance la valeur résiduelle des infrastructures immobilières propriété du canton. Le canton facture les amortissements et les intérêts selon les dispositions légales fédérales. Ces frais sont mis à la charge des tarifs hospitaliers.
 
-du centre hospitalier du Haut-Valais, composé des sites hospitaliers
-de Brigue et Viège;
-du centre hospitalier du Valais romand, composé des sites hospitaliers de Sierre y compris la Clinique Sainte-Claire, Montana (Centre
-valaisan de pneumologie - CVP), Sion, Martigny, Saint-Maurice (Clinique de Saint-Amé) et Monthey (Institutions psychiatriques du Valais
-Romand - IPVR);
-de l'Institut central des hôpitaux valaisans (ICHV) dont les activités
-déléguées demeurent sous l'autorité du département.
+<sup>3</sup> Les infrastructures immobilières propriété du canton sont gérées par l'Hôpital du Valais d'entente avec le département. Les frais de gestion, les nouveaux investissements ainsi que les frais d'entretien et de rénovation relatifs aux infrastructures immobilières sont financés par l'Hôpital du Valais et mis à la charge des tarifs hospitaliers.
 
-Le Conseil d'Etat peut modifier la liste des sites hospitaliers dans une or donnance soumise à l'approbation du Grand Conseil. L'article 6 alinéa 5 de
-la présente loi est réservé.
-2
+<sup>4</sup> L'achat de nouveaux terrains peut être financé par le canton dans la mesure où les coûts y relatifs ne peuvent pas être inclus dans les tarifs.
 
-Art. 26
+<sup>5</sup> Le Conseil d'Etat précise dans une ordonnance les modalités de la mise à disposition des infrastructures.
 
-Relations à l'Hôpital Riviera-Chablais Vaud-Valais
+###### Art. 42 Infrastructures immobilières qui n'ont pas été transférées au canton
 
-Les relations entre l'Hôpital du Valais et l'Hôpital Riviera-Chablais VaudValais sont régies par voie de conventions intercantonales.
-1
+<sup>1</sup> Pour les infrastructures immobilières qui n'ont pas été transférées au canton, les charges y relatives sont financées par l'Hôpital du Valais et intégrées dans les tarifs hospitaliers.
 
-Art. 27
+###### Art. 43 Infrastructures mobilières
 
-Planification et financement de l'Hôpital du Valais
+<sup>1</sup> Les infrastructures mobilières sont la propriété de l'Hôpital du Valais.
 
-Les conditions et modalités de planification et de financement de la présente loi (notamment liste hospitalière, mandats de prestations, contrats de
-prestations, prestations hospitalières LAMal) s'appliquent à l'Hôpital du Valais.
-1
+<sup>2</sup> Les charges liées aux infrastructures mobilières sont financées par l'Hôpital du Valais et intégrées dans les tarifs hospitaliers.
 
-1)
+###### Art. 44 Approbation des investissements par le canton
 
-Modifié par l'ordonnance sur la composition de l'Hôpital du Valais du 17 février 2016
+<sup>1</sup> L'Hôpital du Valais soumet au Conseil d'Etat pour approbation, au moins tous les deux ans, un plan stratégique quadriennal d'investissements.
 
-15
+<sup>2</sup> L'Hôpital du Valais soumet au Conseil d'Etat, pour approbation, le budget annuel détaillé des investissements.
 
-800.10
-Art. 28
-1
+<sup>3</sup> Les modifications notables du budget annuel détaillé des investissements sont soumises au Conseil d'Etat pour approbation.
 
-Organes de l'Hôpital du Valais
+<sup>4</sup> Le Conseil d'Etat fixe, par voie d'ordonnance, les modalités d'application du présent article.
 
-Les organes de l'Hôpital du Valais sont:
+###### Art. 45 Participation au bénéfice en cas de vente des infrastructures hospitalières
 
-a)
-b)
-c)
-d)
+<sup>1</sup> Si le canton aliène une infrastructure qui lui a été transférée en application de la loi sur les établissements et institutions sanitaires du 12 octobre 2006, jusqu'au 31 janvier 2057, l'ancien propriétaire a droit au minimum à 50 pour cent du bénéfice.
 
-le conseil d'administration;
-la direction générale;
-les directions des centres hospitaliers et de l'ICHV;
-l'organe de révision.
+<sup>2</sup> L'ancien propriétaire, à défaut la commune sur laquelle est située l'infrastructure, bénéficie d'un droit de préemption jusqu'au 31 janvier 2057.
 
-Art. 29
+<sup>3</sup> Le Conseil d'Etat précise dans une ordonnance les modalités de calcul de la participation au bénéfice ainsi que les modalités d'exercice du droit de préemption.
 
-Composition du conseil d'administration
+# 2a Hospices de soins palliatifs \*
 
-Le conseil d'administration est composé de sept membres désignés, pour
-la durée d'une période administrative et durant trois périodes administratives au maximum, par le Conseil d'Etat. Celui-ci veille à ce que les profes sions médicales et les patients soient représentés. Il prend aussi en considération les régions du canton correspondant au Haut-Valais, au Valais
-central et au Chablais.
-1
+###### Art. 45a \* Définition
 
-2
+<sup>1</sup> Les hospices de soins palliatifs sont des établissements indépendants ou des unités d’établissements sanitaires offrant une prise en charge palliative spécialisée.
 
-Ne peuvent être membres du conseil d'administration:
+<sup>2</sup> Les hospices de soins palliatifs reconnus dans la planification cantonale figurent sur la liste cantonale des EMS.
 
-a)
-b)
-c)
-d)
+###### Art. 45b \* Financement
 
-les directeurs, les médecins et le personnel de l'Hôpital du Valais;
-les employés d'Etat;
-les personnes se trouvant en situation de conflit d'intérêts;
-les personnes âgées de 70 ans et plus au moment de la nomination.
+<sup>1</sup> Les coûts reconnus des hospices de soins palliatifs sont financés par le canton et les assureurs-maladie.
 
-Un membre du conseil d'administration ne peut être présent lors de discussions et de votes dans les cas prévus par l'article 10 de la loi sur la pro cédure et la juridiction administratives (LPJA) sur la récusation.
-3
+<sup>2</sup> La part des pouvoirs publics est financée sur la base d’un forfait journalier arrêté par le Conseil d’Etat. Les charges d'investissement sont comprises dans le forfait.
 
-Le Conseil d'Etat fixe les indemnités des membres du conseil d'administration de l'Hôpital du Valais.
-4
+<sup>3</sup> Les hospices de soins palliatifs facturent aux bénéficiaires une participation qui correspond uniquement à la contribution aux frais de séjour hospitalier au sens de la LAMal.
 
-Le Conseil d'Etat peut mettre fin en tout temps aux fonctions d'un administrateur pour de justes motifs.
-5
+# 3 Contrôles et sanctions
 
-Art. 30
+###### Art. 46 Surveillance et contrôles
 
-Compétences du conseil d'administration
+<sup>1</sup> Les établissements et institutions sanitaires inscrits sur la liste hospitalière et/ou subventionnés font l'objet de contrôles de la part du département portant notamment sur le respect du mandat de prestations, des contrats de prestations, du subventionnement et de la qualité des prestations.
 
-Le conseil d'administration exerce les compétences inaliénables suivantes:
-1
+###### Art. 47 Sanctions
 
-a)
+<sup>1</sup> Sur proposition du département, le Conseil d'Etat réduit, suspend ou supprime sa participation au financement par le retrait de la liste et son subventionnement aux établissements et institutions sanitaires si les contrôles effectués révèlent des violations de la présente loi.
 
-16
+# 4 Dispositions finales et transitoires
 
-il définit la stratégie d'entreprise dans le cadre de la lettre de mission
-octroyée par le Conseil d'Etat en application de la loi sur les participations de l'Etat à des personnes morales et autres entités, ainsi que
-dans le respect de la planification sanitaire et des mandats et contrats
-de prestations;
+###### Art. 48 Directives
 
-800.10
-b)
+<sup>1</sup> Le département édicte les directives utiles à l'application de la présente loi.
 
-c)
-d)
-e)
+###### Art. 49 Hôpital du Chablais
 
-f)
-g)
+<sup>1</sup> S'agissant de l'Hôpital du Chablais, dans l'attente de l'ouverture de l'Hôpital Riviera-Chablais Vaud-Valais qui sera exploité sous la forme d'un établissement autonome de droit public, les compétences de l'Hôpital du Valais sont exercées en application de la présente loi, sous réserve des dispositions légales particulières fixant les compétences des autorités sanitaires vaudoises et valaisannes.
 
-h)
+###### Art. 50 Modifications de la loi sur la santé
 
-i)
-j)
-k)
-l)
-m)
+<sup>1</sup> La loi sur la santé du 14 février 2008 est modifiée.
 
-n)
-o)
+###### Art. 51 Abrogation de dispositions légales
 
-p)
+<sup>1</sup> Toutes les dispositions contraires à la présente loi sont abrogées, notamment la loi sur les établissements et institutions sanitaires du 12 octobre 2006.
 
-il définit l'organisation et le fonctionnement de la direction générale
-ainsi que des directions des centres hospitaliers et fixe les délégations de compétences aux divers niveaux de la structure hiérarchique
-de l'Hôpital du Valais;
-il approuve les directives de l'Hôpital du Valais;
-il définit les conditions, critères et procédures pour l'engagement et le
-licenciement du personnel;
-il nomme le directeur général et les autres membres de la direction
-générale et des directions des centres hospitaliers; ce faisant, il porte
-une attention particulière à assurer une représentation médico-soignante forte; il soumet la nomination du directeur général à l'approbation préalable du Conseil d'Etat;
-il nomme les médecins-chefs de département et les médecins-chefs
-de service;
-il approuve la création de postes de médecins-cadres dans le respect
-des conditions et modalités de subventionnement de la rémunération
-des médecins-cadres fixées par le Conseil d'Etat par voie d'ordonnance;
-il promeut une concertation entre les différentes professions soignantes et la direction générale et les directions des centres hospitaliers de façon à permettre à ces professions d'être consultées et entendues;
-il met en place le système de contrôle interne;
-il arrête le budget et les comptes annuels consolidés et par centres;
-il veille à l'équilibre budgétaire;
-il adopte le rapport annuel soumis à l'attention du Conseil d'Etat et du
-Grand Conseil;
-il participe à l'élaboration de la planification sanitaire et décide de la
-répartition des disciplines médicales sur les différents sites de l'Hôpital du Valais sur la base du mandat de prestations délivré par le
-Conseil d'Etat;
-il signe les conventions tarifaires dans le cadre des moyens financiers
-à disposition;
-il fixe avec les partenaires sociaux, le cas échéant au moyen de
-conventions collectives de travail, les conditions salariales et sociales,
-dans le cadre des moyens financiers à disposition;
-il définit, conformément à la législation sur les marchés publics, les
-modalités d'approbation des adjudications de travaux, de marchés de
-services et de fournitures pour l'Hôpital du Valais, selon les conditions
-et modalités fixées par le Conseil d'Etat par voie d'ordonnance;
-17
+###### Art. 52 Entrée en vigueur
 
-800.10
-q)
+<sup>1</sup> Cet acte législatif est soumis au référendum facultatif.
 
-il assure l'information et la communication, en allemand comme en
-français, à l'égard des patients et de l'ensemble de la population valaisanne.
+<sup>2</sup> Le Conseil d'Etat fixe l'entrée en vigueur.
 
-Art. 31
+# T1 Disposition transitoire de la modification du 17 novembre 2022 \*
 
-Direction générale de l'Hôpital du Valais et directions des
-centres hospitaliers
+###### Art. T1-1 \*
 
-La direction générale participe à l'élaboration de la stratégie d'entreprise
-et assume la gestion opérationnelle de l'Hôpital du Valais conformément au
-cahier des charges établi par le conseil d'administration.
-1
+<sup>1</sup> Le chapitre 2a et ses articles 45a et 45b sont appliqués jusqu’à l’entrée en vigueur de dispositions fédérales spécifiques.
 
-Les directions des centres hospitaliers et de l'ICHV dépendent de la direction générale. Elles exécutent les tâches qui leur sont confiées par la direction générale de l'Hôpital du Valais.
-2
+RCV BO/Abl. 15/2014, 39/2014
 
-Le Conseil d'Etat fixe les directives relatives à la rémunération des
-membres de la direction générale et des directions des centres hospitaliers.
-3
+# Tableau des modifications par date de décision
 
-Art. 32
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 13.03.2014 | 01.01.2015 | Acte législatif | première version | BO/Abl. 15/2014, 39/2014 |
+| 17.11.2022 | 15.04.2023 | Titre 2a | introduit | RO/AGS 2023-045 |
+| 17.11.2022 | 15.04.2023 | Art. 45a | introduit | RO/AGS 2023-045 |
+| 17.11.2022 | 15.04.2023 | Art. 45b | introduit | RO/AGS 2023-045 |
+| 17.11.2022 | 15.04.2023 | Titre T1 | introduit | RO/AGS 2023-045 |
+| 17.11.2022 | 15.04.2023 | Art. T1-1 | introduit | RO/AGS 2023-045 |
 
-Collèges des médecins des centres hospitaliers
+# Tableau des modifications par disposition
 
-Un collège des médecins-cadres est constitué dans chaque centre hospitalier. Il comprend des représentants des médecins installés. Son règlement est approuvé par le conseil d'administration.
-1
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 13.03.2014 | 01.01.2015 | première version | BO/Abl. 15/2014, 39/2014 |
+| Titre 2a | 17.11.2022 | 15.04.2023 | introduit | RO/AGS 2023-045 |
+| Art. 45a | 17.11.2022 | 15.04.2023 | introduit | RO/AGS 2023-045 |
+| Art. 45b | 17.11.2022 | 15.04.2023 | introduit | RO/AGS 2023-045 |
+| Titre T1 | 17.11.2022 | 15.04.2023 | introduit | RO/AGS 2023-045 |
+| Art. T1-1 | 17.11.2022 | 15.04.2023 | introduit | RO/AGS 2023-045 |
 
-Il exerce une fonction consultative et informative auprès des directions
-des centres hospitaliers et du conseil d'administration.
-2
-
-Ses domaines de compétences concernent la stratégie médicale, la politique de la qualité, les ressources humaines médicales et les investissements médicotechniques. Il veille à maintenir la cohésion des différents
-secteurs de l'Hôpital du Valais et les liens avec les partenaires extérieurs.
-3
-
-Art. 33
-
-Contrôle de la qualité des prestations médicales et des soins
-
-Le contrôle de la qualité des prestations médicales et des soins est notamment assuré par un service qualité. Ce contrôle doit porter entre autres
-sur les dossiers médicaux et comporter un suivi régulier des indicateurs de
-qualité.
-1
-
-Si le service constate un dysfonctionnement, il en avise sans délai la direction générale ainsi que le conseil d'administration qui prennent les mesures correctrices nécessaires.
-2
-
-Le conseil d'administration établit les directives nécessaires à l'application
-du présent article, notamment concernant le traitement des incidents. Il les
-soumet à l'approbation du département.
-3
-
-18
-
-800.10
-Demeurent réservés les articles 40 à 48 de la loi sur la santé sur la qualité
-des soins et la sécurité des patients.
-4
-
-Art. 34
-
-Procédure de consultation du dossier médical
-
-Les requêtes tendant à consulter le dossier médical peuvent être adressées au service juridique de l'hôpital qui les traite dans le respect des droits
-des patients.
-1
-
-Si l'hôpital est d'avis qu'il peut être donné suite à la requête sans réserve
-ou condition, il transmet une copie des données médicales dans les
-meilleurs délais au requérant.
-2
-
-Si l'hôpital considère que la consultation est possible à certaines conditions, il rend le requérant attentif aux exigences à réaliser. Si celles-ci ne
-sont pas remplies dans le délai imparti ou s'il existe un motif empêchant la
-communication des données, le service juridique rend une décision au sens
-de l'article 5 de la LPJA. La décision peut faire l'objet d'un recours auprès
-du Tribunal cantonal (art. 72 ss LPJA).
-3
-
-Art. 35
-
-Rapports de travail
-
-Les rapports de travail concernant l'ensemble du personnel de l'Hôpital du
-Valais sont régis exclusivement par le droit privé. Demeure réservé l'article
-36 de la présente loi.
-1
-
-Art. 36
-
-Responsabilité
-
-La responsabilité des organes et du personnel de l'Hôpital du Valais est
-régie, par analogie, par la loi cantonale sur la responsabilité des collectivités publiques et de leurs agents.
-1
-
-L'Hôpital du Valais assume la responsabilité primaire envers le lésé. L'Etat
-est responsable à titre subsidiaire envers le lésé pour le dommage que
-l'Hôpital du Valais n'est pas en mesure de réparer.
-2
-
-L'Hôpital du Valais, respectivement l'Etat disposent d'une action récursoire
-envers l'auteur du dommage conformément aux articles 14 et suivants de
-la loi sur la responsabilité des collectivités publiques et de leurs agents.
-3
-
-Les membres des organes et du personnel cités à l'alinéa 1, auteurs d'un
-dommage direct envers l'Hôpital du Valais ou l'Etat, répondent à titre primaire envers ceux-ci conformément à l'article 13 de la loi sur la responsabilité des collectivités publiques et de leurs agents. Si le dommage est causé
-à l'Etat, l'Hôpital du Valais répond à titre subsidiaire.
-4
-
-19
-
-800.10
-Le présent article ne s'applique pas à l'activité ambulatoire privée des médecins-cadres dans leurs cabinets privés au sein de l'Hôpital du Valais. Le
-médecin informe le patient du caractère privé de cette activité.
-5
-
-2.2 Compétences du Grand Conseil et du Conseil d'Etat
-Art. 37
-
-Grand Conseil
-
-Le Grand Conseil exerce la haute surveillance sur l'Hôpital du Valais. Il se
-prononce, après examen par une commission, sur le rapport annuel de
-gestion.
-1
-
-Art. 38
-
-Conseil d'Etat
-
-Le Conseil d'Etat désigne les membres du conseil d'administration de
-l'Hôpital du Valais ainsi que son président.
-1
-
-2
-
-Il désigne l'organe de révision de l'Hôpital du Valais.
-
-Il exerce la surveillance sur l'Hôpital du Valais en contrôlant, notamment,
-la mise en oeuvre de la planification sanitaire, sa gestion et ses comptes,
-par l'intermédiaire du département. Il prend position par écrit sur le rapport
-annuel de gestion de l'Hôpital du Valais avant son examen par le Grand
-Conseil.
-3
-
-Il soumet au Grand Conseil, dans le budget, le montant de la participation
-financière à accorder à l'Hôpital du Valais.
-4
-
-5
-
-Il approuve les comptes annuels de l'Hôpital du Valais.
-
-2.3 Subventionnement cantonal de l'Hôpital du Valais
-Art. 39
-
-Conditions spécifiques pour l'Hôpital du Valais
-
-En complément à l'article 14, le subventionnement de l'Hôpital du Valais
-par le canton est soumis aux conditions spécifiques supplémentaires suivantes:
-1
-
-a)
-b)
-
-20
-
-approbation par le département de l'affectation des bénéfices d'exploitation;
-approbation par le département des mesures pour la couverture des
-pertes d'exploitation;
-
-800.10
-c)
-
-d)
-
-e)
-
-approbation par le département de la création ou du renouvellement
-d'un poste de médecin-chef sous l'angle de la planification sanitaire et
-respect des conditions et modalités de subventionnement de la rémunération des médecins-cadres fixées par le Conseil d'Etat par voie
-d'ordonnance;
-organisation d'une permanence médicale et organisation de services
-d'urgences conformément à la planification sanitaire décidée par le
-Conseil d'Etat;
-collaboration à l'organisation, conformément à la planification, d'un
-service d'urgences pré-hospitalières couvrant tout le canton en collaboration avec les partenaires concernés.
-
-Demeurent réservés les articles 18, 19 et 21 de la présente loi concernant
-les établissements sanitaires intercantonaux, les activités déléguées ainsi
-que les prestations d'intérêt général.
-2
-
-Art. 40
-
-Fonds de roulement
-
-L'Etat du Valais accorde les cautionnements et/ou les prêts jusqu'à un
-montant maximal de 30 pour cent du budget annuel pour garantir le fonds
-de roulement indispensable à l'exploitation et aux investissements de l'Hôpital du Valais.
-1
-
-L'Etat du Valais peut accorder un cautionnement supplémentaire à l'Hôpital du Valais pour les nouvelles constructions.
-2
-
-En cas de perte, le montant cumulé et reporté au bilan ne peut excéder
-trois pour cent du budget annuel d'exploitation. Au-delà de ce montant,
-l'Hôpital du Valais doit financer les découverts dès l'exercice suivant.
-3
-
-Le Conseil d'Etat est compétent pour fixer la forme, le montant et les
-conditions du fonds de roulement dans la limite maximale octroyée.
-4
-
-2.4 Infrastructures
-Art. 41
-
-Infrastructures immobilières propriété du canton
-
-Les infrastructures immobilières actuelles ou futures, soit les terrains et
-les constructions nécessaires à l'exercice des activités relevant de la planification sanitaire, sont la propriété du canton qui les met à disposition de
-l'Hôpital du Valais.
-1
-
-21
-
-800.10
-L'Hôpital du Valais finance la valeur résiduelle des infrastructures immobilières propriété du canton. Le canton facture les amortissements et les intérêts selon les dispositions légales fédérales. Ces frais sont mis à la charge
-des tarifs hospitaliers.
-2
-
-Les infrastructures immobilières propriété du canton sont gérées par l'Hôpital du Valais d'entente avec le département. Les frais de gestion, les nouveaux investissements ainsi que les frais d'entretien et de rénovation relatifs aux infrastructures immobilières sont financés par l'Hôpital du Valais et
-mis à la charge des tarifs hospitaliers.
-3
-
-L'achat de nouveaux terrains peut être financé par le canton dans la mesure où les coûts y relatifs ne peuvent pas être inclus dans les tarifs.
-4
-
-Le Conseil d'Etat précise dans une ordonnance les modalités de la mise à
-disposition des infrastructures.
-5
-
-Art. 42
-
-Infrastructures immobilières qui n'ont pas été transférées au
-canton
-
-Pour les infrastructures immobilières qui n'ont pas été transférées au canton, les charges y relatives sont financées par l'Hôpital du Valais et intégrées dans les tarifs hospitaliers.
-1
-
-Art. 43
-1
-
-Infrastructures mobilières
-
-Les infrastructures mobilières sont la propriété de l'Hôpital du Valais.
-
-Les charges liées aux infrastructures mobilières sont financées par l'Hôpital du Valais et intégrées dans les tarifs hospitaliers.
-2
-
-Art. 44
-
-Approbation des investissements par le canton
-
-L'Hôpital du Valais soumet au Conseil d'Etat pour approbation, au moins
-tous les deux ans, un plan stratégique quadriennal d'investissements.
-1
-
-L'Hôpital du Valais soumet au Conseil d'Etat, pour approbation, le budget
-annuel détaillé des investissements.
-2
-
-Les modifications notables du budget annuel détaillé des investissements
-sont soumises au Conseil d'Etat pour approbation.
-3
-
-Le Conseil d'Etat fixe, par voie d'ordonnance, les modalités d'application
-du présent article.
-4
-
-22
-
-800.10
-Art. 45
-
-Participation au bénéfice en cas de vente des infrastructures
-hospitalières
-
-Si le canton aliène une infrastructure qui lui a été transférée en application
-de la loi sur les établissements et institutions sanitaires du 12 octobre 2006,
-jusqu'au 31 janvier 2057, l'ancien propriétaire a droit au minimum à 50 pour
-cent du bénéfice.
-1
-
-L'ancien propriétaire, à défaut la commune sur laquelle est située l'infrastructure, bénéficie d'un droit de préemption jusqu'au 31 janvier 2057.
-2
-
-Le Conseil d'Etat précise dans une ordonnance les modalités de calcul de
-la participation au bénéfice ainsi que les modalités d'exercice du droit de
-préemption.
-3
-
-3 Contrôles et sanctions
-Art. 46
-
-Surveillance et contrôles
-
-Les établissements et institutions sanitaires inscrits sur la liste hospitalière
-et/ou subventionnés font l'objet de contrôles de la part du département portant notamment sur le respect du mandat de prestations, des contrats de
-prestations, du subventionnement et de la qualité des prestations.
-1
-
-Art. 47
-
-Sanctions
-
-Sur proposition du département, le Conseil d'Etat réduit, suspend ou supprime sa participation au financement par le retrait de la liste et son sub ventionnement aux établissements et institutions sanitaires si les contrôles
-effectués révèlent des violations de la présente loi.
-1
-
-4 Dispositions finales et transitoires
-Art. 48
-
-Directives
-
-Le département édicte les directives utiles à l'application de la présente
-loi.
-1
-
-23
-
-800.10
-Art. 49
-
-Hôpital du Chablais
-
-S'agissant de l'Hôpital du Chablais, dans l'attente de l'ouverture de l'Hôpital Riviera-Chablais Vaud-Valais qui sera exploité sous la forme d'un établissement autonome de droit public, les compétences de l'Hôpital du Valais sont exercées en application de la présente loi, sous réserve des dispositions légales particulières fixant les compétences des autorités sanitaires
-vaudoises et valaisannes.
-1
-
-Art. 50
-1
-
-Modifications de la loi sur la santé
-
-La loi sur la santé du 14 février 2008 est modifiée.
-
-Art. 51
-
-Abrogation de dispositions légales
-
-Toutes les dispositions contraires à la présente loi sont abrogées, notam ment la loi sur les établissements et institutions sanitaires du 12 octobre
-2006.
-1
-
-Art. 52
-
-Entrée en vigueur
-
-1
-
-Cet acte législatif est soumis au référendum facultatif.
-
-2
-
-Le Conseil d'Etat fixe l'entrée en vigueur.
-
-24
-
-800.10
-
-Tableau des modifications par date de décision
-Décision
-13.03.2014
-
-Entrée en
-vigueur
-01.01.2015
-
-Elément
-
-Modification
-
-Source publication
-
-Acte législatif
-
-première
-version
-
-BO/Abl. 15/2014,
-39/2014
-
-25
-
-800.10
-
-Tableau des modifications par disposition
-Elément
-
-Décision
-
-Acte législatif
-
-13.03.2014
-
-26
-
-Entrée en
-vigueur
-01.01.2015
-
-Modification
-
-Source publication
-
-première
-version
-
-BO/Abl. 15/2014,
-39/2014
+[^1]: Dans la présente loi, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.
+[^2]: Modifié par l'ordonnance sur la composition de l'Hôpital du Valais du 17 février 2016
