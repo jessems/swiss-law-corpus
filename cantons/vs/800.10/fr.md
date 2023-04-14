@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "800.10"
 title: "Gesetz über die Krankenanstalten und -institutionen"
 lang: "fr"
-version: "2017-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/800.10/versions/2055/show_as_json"
+version: "2023-04-15"
+source: "https://lex.vs.ch/api/fr/texts_of_law/800.10/versions/3203/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18660"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur les établissements et institutions sanitaires
 
 (LEIS)
 
-du 13.03.2014 (état 01.01.2017)
+du 13.03.2014 (état 15.04.2023)
 
 Le Grand Conseil du canton du Valais
 
@@ -527,6 +527,22 @@ ordonne:[^1]
 
 <sup>3</sup> Le Conseil d'Etat précise dans une ordonnance les modalités de calcul de la participation au bénéfice ainsi que les modalités d'exercice du droit de préemption.
 
+# 2a Hospices de soins palliatifs \*
+
+###### Art. 45a \* Définition
+
+<sup>1</sup> Les hospices de soins palliatifs sont des établissements indépendants ou des unités d’établissements sanitaires offrant une prise en charge palliative spécialisée.
+
+<sup>2</sup> Les hospices de soins palliatifs reconnus dans la planification cantonale figurent sur la liste cantonale des EMS.
+
+###### Art. 45b \* Financement
+
+<sup>1</sup> Les coûts reconnus des hospices de soins palliatifs sont financés par le canton et les assureurs-maladie.
+
+<sup>2</sup> La part des pouvoirs publics est financée sur la base d’un forfait journalier arrêté par le Conseil d’Etat. Les charges d'investissement sont comprises dans le forfait.
+
+<sup>3</sup> Les hospices de soins palliatifs facturent aux bénéficiaires une participation qui correspond uniquement à la contribution aux frais de séjour hospitalier au sens de la LAMal.
+
 # 3 Contrôles et sanctions
 
 ###### Art. 46 Surveillance et contrôles
@@ -561,6 +577,12 @@ ordonne:[^1]
 
 <sup>2</sup> Le Conseil d'Etat fixe l'entrée en vigueur.
 
+# T1 Disposition transitoire de la modification du 17 novembre 2022 \*
+
+###### Art. T1-1 \*
+
+<sup>1</sup> Le chapitre 2a et ses articles 45a et 45b sont appliqués jusqu’à l’entrée en vigueur de dispositions fédérales spécifiques.
+
 RCV BO/Abl. 15/2014, 39/2014
 
 # Tableau des modifications par date de décision
@@ -568,12 +590,22 @@ RCV BO/Abl. 15/2014, 39/2014
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 13.03.2014 | 01.01.2015 | Acte législatif | première version | BO/Abl. 15/2014, 39/2014 |
+| 17.11.2022 | 15.04.2023 | Titre 2a | introduit | RO/AGS 2023-045 |
+| 17.11.2022 | 15.04.2023 | Art. 45a | introduit | RO/AGS 2023-045 |
+| 17.11.2022 | 15.04.2023 | Art. 45b | introduit | RO/AGS 2023-045 |
+| 17.11.2022 | 15.04.2023 | Titre T1 | introduit | RO/AGS 2023-045 |
+| 17.11.2022 | 15.04.2023 | Art. T1-1 | introduit | RO/AGS 2023-045 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 13.03.2014 | 01.01.2015 | première version | BO/Abl. 15/2014, 39/2014 |
+| Titre 2a | 17.11.2022 | 15.04.2023 | introduit | RO/AGS 2023-045 |
+| Art. 45a | 17.11.2022 | 15.04.2023 | introduit | RO/AGS 2023-045 |
+| Art. 45b | 17.11.2022 | 15.04.2023 | introduit | RO/AGS 2023-045 |
+| Titre T1 | 17.11.2022 | 15.04.2023 | introduit | RO/AGS 2023-045 |
+| Art. T1-1 | 17.11.2022 | 15.04.2023 | introduit | RO/AGS 2023-045 |
 
 [^1]: Dans la présente loi, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.
 [^2]: Modifié par l'ordonnance sur la composition de l'Hôpital du Valais du 17 février 2016

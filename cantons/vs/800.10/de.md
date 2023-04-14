@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "800.10"
 title: "Gesetz über die Krankenanstalten und -institutionen"
 lang: "de"
-version: "2017-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/800.10/versions/2055/show_as_json"
+version: "2023-04-15"
+source: "https://lex.vs.ch/api/fr/texts_of_law/800.10/versions/3203/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18660"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Krankenanstalten und -institutionen
 
 (GKAI)
 
-vom 13.03.2014 (Stand 01.01.2017)
+vom 13.03.2014 (Stand 15.04.2023)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -527,6 +527,22 @@ verordnet:[^1]
 
 <sup>3</sup> Der Staatsrat präzisiert in einer Verordnung sowohl die Modalitäten für die Berechnung der Gewinnbeteiligung als auch die Modalitäten für die Ausübung des Vorkaufsrechts.
 
+# 2a Hospize für Palliative Care \*
+
+###### Art. 45a \* Definition
+
+<sup>1</sup> Hospize für Palliative Care sind selbstständige Einrichtungen oder Abteilungen von Gesundheitseinrichtungen, die eine spezialisierte Palliativbetreuung anbieten.
+
+<sup>2</sup> Die in der kantonalen Planung anerkannten Hospize für Palliative Care sind auf der kantonalen Liste der Pflegeheime aufgeführt.
+
+###### Art. 45b \* Finanzierung
+
+<sup>1</sup> Die anerkannten Kosten der Hospize für Palliative Care werden durch den Kanton und die Krankenversicherer finanziert.
+
+<sup>2</sup> Der Anteil der öffentlichen Hand wird auf der Grundlage einer Tagespauschale finanziert, die vom Staatsrat beschlossen wird. Die Investitionskosten sind in der Pauschale enthalten.
+
+<sup>3</sup> Die Hospize für Palliative Care stellen den Leistungsempfängern eine Beteiligung in Rechnung, die ausschliesslich dem Beitrag an den Kosten eines Spitalaufenthalts im Sinne des KVG entspricht.
+
 # 3 Kontrollen und Sanktionen
 
 ###### Art. 46 Aufsicht und Kontrolle
@@ -561,6 +577,12 @@ verordnet:[^1]
 
 <sup>2</sup> Der Staatsrat legt das Inkrafttreten fest.
 
+# T1 Übergangsbestimmung der Änderung vom 17. November 2022 \*
+
+###### Art. T1-1 \*
+
+<sup>1</sup> Das Kapitel 2a und seine Artikel 45a und 45b werden bis zum Inkrafttreten spezifischer bundesrechtlicher Bestimmungen angewendet.
+
 CSW BO/Abl. 15/2014, 39/2014
 
 # Änderungstabelle - Nach Beschluss
@@ -568,12 +590,22 @@ CSW BO/Abl. 15/2014, 39/2014
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 13.03.2014 | 01.01.2015 | Erlass | Erstfassung | BO/Abl. 15/2014, 39/2014 |
+| 17.11.2022 | 15.04.2023 | Titel 2a | eingefügt | RO/AGS 2023-045 |
+| 17.11.2022 | 15.04.2023 | Art. 45a | eingefügt | RO/AGS 2023-045 |
+| 17.11.2022 | 15.04.2023 | Art. 45b | eingefügt | RO/AGS 2023-045 |
+| 17.11.2022 | 15.04.2023 | Titel T1 | eingefügt | RO/AGS 2023-045 |
+| 17.11.2022 | 15.04.2023 | Art. T1-1 | eingefügt | RO/AGS 2023-045 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 13.03.2014 | 01.01.2015 | Erstfassung | BO/Abl. 15/2014, 39/2014 |
+| Titel 2a | 17.11.2022 | 15.04.2023 | eingefügt | RO/AGS 2023-045 |
+| Art. 45a | 17.11.2022 | 15.04.2023 | eingefügt | RO/AGS 2023-045 |
+| Art. 45b | 17.11.2022 | 15.04.2023 | eingefügt | RO/AGS 2023-045 |
+| Titel T1 | 17.11.2022 | 15.04.2023 | eingefügt | RO/AGS 2023-045 |
+| Art. T1-1 | 17.11.2022 | 15.04.2023 | eingefügt | RO/AGS 2023-045 |
 
 [^1]: Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Mann und Frau.
 [^2]: Änderung gemäss Verordnung über die Zusammensetzung des Spital Wallis vom 17. Februar 2016
