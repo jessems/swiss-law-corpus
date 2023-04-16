@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/151"
 title: "Ordinanza del 4 marzo 2022 che istituisce provvedimenti in relazione alla situazione in Ucraina"
 lang: "it"
-version: "2023-03-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20230329/it/xml/fedlex-data-admin-ch-eli-cc-2022-151-20230329-it-xml-3.xml"
+version: "2023-04-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20230417/it/xml/fedlex-data-admin-ch-eli-cc-2022-151-20230417-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza <br>che istituisce provvedimenti in relazione <br>alla situazione in Ucraina
 
-del 4 marzo 2022 (Stato 29 marzo 2023)
+del 4 marzo 2022 (Stato 17 aprile 2023)
 
 Il Consiglio federale svizzero,
 
@@ -1221,9 +1221,9 @@ Allegato 1
 
 Allegato 2
 
-(art. 35 cpv. 4)
+(art. 6 cpv. 3 lett. a, 35 cpv. 4)
 
-# Destinatari finali secondo l’articolo 35 capoverso 4[^236]
+# Destinatari finali secondo gli articoli 6 capoverso 3 lettera a e<br>35 capoverso 4[^236]
 
 Allegato 3
 
