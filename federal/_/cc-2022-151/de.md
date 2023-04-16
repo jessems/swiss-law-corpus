@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/151"
 title: "Verordnung vom 4. März 2022 über Massnahmen im Zusammenhang mit der Situation in der Ukraine"
 lang: "de"
-version: "2023-03-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20230329/de/xml/fedlex-data-admin-ch-eli-cc-2022-151-20230329-de-xml-3.xml"
+version: "2023-04-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20230417/de/xml/fedlex-data-admin-ch-eli-cc-2022-151-20230417-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung<br>über Massnahmen im Zusammenhang <br>mit der Situation in der Ukraine
 
-vom 4. März 2022 (Stand am 29. März 2023)
+vom 4. März 2022 (Stand am 17. April 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -1221,9 +1221,9 @@ Anhang 1
 
 Anhang 2
 
-(Art. 35 Abs. 4)
+(Art. 6 Abs. 3 Bst. a, 35 Abs. 4)
 
-# Endempfänger nach Art. 35 Abs. 4[^235]
+# Endempfänger nach Art. 6 Abs. 3 Bst. a, 35 Abs. 4[^235]
 
 Anhang 3
 
@@ -2207,7 +2207,6 @@ Anhang 20
 
 |  | Zolltarifnummer | Bezeichnung |
 |---|---|---|
-|  | 9403 | Andere Möbel und Teile davon |
 |  | 2402 | Zigarren (einschliesslich Stumpen), Zigarillos und Zigaretten, aus Tabak oder Tabakersatzstoffen |
 |  | 2811 | Andere anorganische Säuren und andere anorganische Sauerstoffverbindungen der Nichtmetalle (ausgenommen Chlorwasserstoff [Salzsäure], Chlorschwefelsäure, Schwefelsäure, Oleum, Salpetersäure, Sulfonitersäuren, Diphosphorpentaoxid, Phosphorsäure, Polyphosphorsäuren, Boroxide und Borsäuren) |
 |  | 2818 | Künstlicher Korund, auch chemisch nicht einheitlich Aluminiumoxid; Aluminiumhydroxid |
