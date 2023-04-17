@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "497.300"
 title: "Denkmalverzeichnis"
 lang: "de"
-version: "2023-02-07"
-source: "https://www.lexfind.ch/tolv/227061/de"
+version: "2023-04-18"
+source: "https://www.lexfind.ch/tolv/230009/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3216"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Denkmalverzeichnis
 497.300
 
 Denkmalverzeichnis
-Vom 23. Juni 1981 (Stand 7. Februar 2023)
+Vom 23. Juni 1981 (Stand 18. April 2023)
 Der Regierungsrat des Kantons Basel-Stadt,
 Der Regierungsrat veröffentlicht, gestützt auf die §§ 14 und 15 des Denkmalschutzgesetzes vom
 20. März 1980 1), erlässt folgendes Denkmalverzeichnis: 2)
@@ -1403,15 +1403,13 @@ Stadthausgasse 24 / Fischmarkt 5 192)
 Stapfelberg 1 / Freie Strasse 23 193)
 Stapfelberg 2, 4 / Schlüsselberg 3
 Stapfelberg 9
-Steinenberg 2/Freie Strasse 90 194)
+Starenstrasse 37 194)
+Steinenberg 2/Freie Strasse 90 195)
 Steinentorberg 20, 26, 28, 30 /
 Viaduktstrasse 8, 10, 12, 14 / Innere
-Margarethenstrasse 25, 27, 29 195)
+Margarethenstrasse 25, 27, 29 196)
 Steinenvorstadt 4
 Steinenvorstadt 6
-Steinenvorstadt 55 196)
-
-Stiftsgasse 1 / Nadelberg 4
 
 Anhang 1
 
@@ -1431,14 +1429,11 @@ Urs Graf-Haus
 Füglistaller (Fassade und Dach)
 Zum Venedig/Zum Fälkli
 Bärenfelserhof
+
 Markthalle
 
 Zum schwarzen Widder
 Zum schwarzen Rad
-Theater Küchlin (umfassend die Fassade zur Steinenvorstadt und den grossen Kinosaal, ausgenommen
-den Bühnenturm und den Bühnenbereich hinter dem
-Vorhang)
-Engelhof
 
 184) RRB vom 13.8.1991 (wirksam seit 18.8.1991).
 
@@ -1467,16 +1462,19 @@ Singerhauses weniger stark in Erscheinung treten zu lassen (Fussnote ist Bestand
 Respektierung der Architektur im Zusammenhang mit der Einrichtung von Ladengeschäften geändert werden können und dass eine teilweise Aufstockung der Liegenschaften zugelassen werden kann, um im Interesse des Strassen- und Ortsbildes die überhohe Mauer an der Nordseite des
 Singerhauses weniger stark in Erscheinung treten zu lassen (Fussnote ist Bestandteil des Erlasses).
 193) RRB vom 6.12.2005 (wirksam seit 12.2.2006).
-194) Die Adresse Steinenberg 2 redaktionell ergänzt.
-195) RRB vom 29.6.2010 (wirksam seit 4.7.2010).
-196) RRB vom 23.3.1993 (wirksam seit 28.3.1993), geändert durch RRB vom 18.3.2003 (wirksam seit 27.3.2003).
+194) RRB vom 18. 4.2023 (KB 22. 4.2023). Schutzumfang gemäss Vertrag vom 9. 3.2023 (einsehbar bei der Kantonalen Denkmalpflege).
+195) Die Adresse Steinenberg 2 redaktionell ergänzt.
+196) RRB vom 29.6.2010 (wirksam seit 4.7.2010).
 14
 
 Denkmalverzeichnis: Basel
-Strassburgerallee 5197)
+Steinenvorstadt 55 197)
+
+Stiftsgasse 1 / Nadelberg 4
+Strassburgerallee 5198)
 Theodorskirchplatz 7 / Oberer Rheinweg 95
 Tiergartenrain 1 - 5 / Birsigstrasse 54
-und 74 / Pelikanweg 3 - 7 198)
+und 74 / Pelikanweg 3 - 7 199)
 Totengässlein 3
 Totengässlein 6 / Stadthausgasse 13
 Totengässlein 9, 11
@@ -1486,6 +1484,10 @@ Anhang 1
 
 497.300
 
+Theater Küchlin (umfassend die Fassade zur Steinenvorstadt und den grossen Kinosaal, ausgenommen
+den Bühnenturm und den Bühnenbereich hinter dem
+Vorhang)
+Engelhof
 Kartause
 
 Zum Sessel
@@ -1501,24 +1503,24 @@ Totentanz 2
 Hebels Geburtshaus
 Totentanz 17, 18
 Bockstecherhof
-Türkheimerstrasse 17 199) 200)
+Türkheimerstrasse 17 200) 201)
 (Südlicher Hof samt angrenzender Bebauung)
-Untere Rheingasse 12 / Sägergässlein 2, 4 201)
+Untere Rheingasse 12 / Sägergässlein 2, 4 202)
 Utengasse 11, 13
 Utengasse 31
-Utengasse 32 / Rheingasse 31202)
-Utengasse 48 / Reverenzgässlein 8 203)
+Utengasse 32 / Rheingasse 31203)
+Utengasse 48 / Reverenzgässlein 8 204)
 Utengasse 50
 Viaduktstrasse 8, 10, 12, 14 /
 Steinentorberg 20, 26, 28, 30 /
-Innere Margarethenstrasse 25, 27, 29 204)
-Webergasse 25 205)
+Innere Margarethenstrasse 25, 27, 29 205)
+Webergasse 25 206)
 Webergasse 27
 Weilerweg 1
 Wiesenschanzweg 9 /
 Müllheimerstrasse 170 - 178 /
 Horburgstrasse 33 - 57 /
-Badenweilerstrasse 34, 40, 44 206) 207)
+Badenweilerstrasse 34, 40, 44 207) 208)
 
 Zum Silberberg
 Zur Himmelspforte
@@ -1539,12 +1541,6 @@ Barfüsserplatz
 Blumenrain
 Claramatte
 Fischmarkt
-Hermann Kinkelin-Strasse
-St. Johanns-Vorstadt
-Martinskirchplatz
-Münsterberg
-Münsterplatz
-Petersplatz
 
 Schöneckbrunnen
 König David- oder Sammler-Brunnen
@@ -1555,39 +1551,41 @@ Samson- und Delila-Brunnen
 Urbanbrunnen
 Widderbrunnen (im Depot)
 Fischmarktbrunnen
-Jakobsbrunnen
-Faule Magd-Brunnen
-Sevogelbrunnen
-Dreizackbrunnen
-Pisonibrunnen
-Grabeneckbrunnen
 
-197) RRB vom 7.6.2022 (KB 11.6.2022). Schutzumfang gemäss Vertrag vom 28.4.2022 (einsehbar bei der Kantonalen Denkmalpflege).
+197) RRB vom 23.3.1993 (wirksam seit 28.3.1993), geändert durch RRB vom 18.3.2003 (wirksam seit 27.3.2003).
 
-198) RRB vom 10. 5.2022 (KB 14. 5.2022). Schutzumfang gemäss Vertrag vom 29. 4.2022 (einsehbar bei der Kantonalen Denkmalpflege).
-199) RRB vom 11. 5.2021 (KB 15. 5.2021). Schutzumfang gemäss Vertrag vom 18. 3.2021 (einsehbar bei der Kantonalen Denkmalpflege).
+198) RRB vom 7.6.2022 (KB 11.6.2022). Schutzumfang gemäss Vertrag vom 28.4.2022 (einsehbar bei der Kantonalen Denkmalpflege).
 
-200) RRB vom 17. 1.2023 (KB 21. 1.2023). Schutzumfang gemäss Zusatzvereinbarung vom 16.12.2022 zum Vertrag vom 18. 3.2021 (einsehbar bei der
+199) RRB vom 10. 5.2022 (KB 14. 5.2022). Schutzumfang gemäss Vertrag vom 29. 4.2022 (einsehbar bei der Kantonalen Denkmalpflege).
+200) RRB vom 11. 5.2021 (KB 15. 5.2021). Schutzumfang gemäss Vertrag vom 18. 3.2021 (einsehbar bei der Kantonalen Denkmalpflege).
+
+201) RRB vom 17. 1.2023 (KB 21. 1.2023). Schutzumfang gemäss Zusatzvereinbarung vom 16.12.2022 zum Vertrag vom 18. 3.2021 (einsehbar bei der
 
 Kantonalen Denkmalpflege).
 
-201) Schutzumfang gemäss farbig angelegten «Werteplänen» vom Juni 2017 (einsehbar bei der Kantonalen Denkmalpflege). RRB vom 22.5.2018 (in
+202) Schutzumfang gemäss farbig angelegten «Werteplänen» vom Juni 2017 (einsehbar bei der Kantonalen Denkmalpflege). RRB vom 22.5.2018 (in
 
 Kraft seit 31.5.2018).
 
-202) RRB vom 16.10.2018 (in Kraft seit 25.10.2018).
+203) RRB vom 16.10.2018 (in Kraft seit 25.10.2018).
 
-203) Infolge Umnummerierung gelten heute anstelle der Adresse Utengasse 48 die Adressen Reverenzgässlein 8/Utengasse 48.
-204) RRB vom 29.6.2010 (wirksam seit 4.7.2010).
+204) Infolge Umnummerierung gelten heute anstelle der Adresse Utengasse 48 die Adressen Reverenzgässlein 8/Utengasse 48.
+205) RRB vom 29.6.2010 (wirksam seit 4.7.2010).
 
-205) RRB vom 17.8.2004 (wirksam seit 29.8.2004).
+206) RRB vom 17.8.2004 (wirksam seit 29.8.2004).
 
-206) Schutzumfang gemäss Vertrag vom 14 5.2021 (einsehbar bei der Kantonalen Denkmalpflege).
-207) RRB vom 19.10.2021 (in Kraft seit 28.10.2021).
+207) Schutzumfang gemäss Vertrag vom 14 5.2021 (einsehbar bei der Kantonalen Denkmalpflege).
+208) RRB vom 19.10.2021 (in Kraft seit 28.10.2021).
 
 15
 
 Denkmalverzeichnis: Basel
+Hermann Kinkelin-Strasse
+St. Johanns-Vorstadt
+Martinskirchplatz
+Münsterberg
+Münsterplatz
+Petersplatz
 Riehentorstrasse
 Rittergasse 4
 Spalenberg 52
@@ -1600,6 +1598,12 @@ Anhang 1
 
 497.300
 
+Jakobsbrunnen
+Faule Magd-Brunnen
+Sevogelbrunnen
+Dreizackbrunnen
+Pisonibrunnen
+Grabeneckbrunnen
 Rebhausbrunnen
 Urnenbrunnen Rittergass-Schule
 Nischenbrunnen
@@ -1609,11 +1613,11 @@ Weberbrunnen
 Caritasbrunnen Waisenhaus
 
 Archäologische Denkmäler
-Voltaplatz (Osthälfte) 208)
+Voltaplatz (Osthälfte) 209)
 
 Basel Gasfabrik
 
-208) RRB vom 14.8.2007 (wirksam seit 19.8.2007).
+209) RRB vom 14.8.2007 (wirksam seit 19.8.2007).
 
 16
 
