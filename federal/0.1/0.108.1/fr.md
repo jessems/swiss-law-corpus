@@ -4,8 +4,8 @@ sr: "0.108.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/44"
 title: "Protocole facultatif du 6 octobre 1999 se rapportant à la Convention sur l'élimination de toutes les formes de discrimination à l'égard des femmes"
 lang: "fr"
-version: "2019-10-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/44/20191018/fr/xml/fedlex-data-admin-ch-eli-cc-2009-44-20191018-fr-xml-2.xml"
+version: "2023-04-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/44/20230419/fr/xml/fedlex-data-admin-ch-eli-cc-2009-44-20230419-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Texte original
 
 Protocole facultatif du 6 octobre 1999 <br>se rapportant à la Convention sur l’élimination de toutes les formes de discrimination à l’égard des femmes
 
-Conclu à New York le 6 octobre 1999
+Conclu à New York le 6 octobre 1999<br>Approuvé par l’Assemblée fédérale le 20 mars 2008[^1]<br>Instrument de ratification déposé par la Suisse le 29 septembre 2008<br>Entré en vigueur pour la Suisse le 29 décembre 2008
 
-Approuvé par l’Assemblée fédérale le 20 mars 2008[^1]
-
-Instrument de ratification déposé par la Suisse le 29 septembre 2008
-
-Entré en vigueur pour la Suisse le 29 décembre 2008
-
-(Etat le 18 octobre 2019)
+(État le 19 avril 2023)
 
 Les États Parties au présent Protocole,
 
@@ -181,9 +175,9 @@ Le Secrétaire général de l’Organisation des Nations Unies informe tous les 
 
 (Suivent les signatures)
 
-Champ d’application le 18 octobre 2019
+Champ d’application le 19 avril 2023
 
-| États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud | 18 octobre | 2005 A | 18 janvier | 2006 |
 | Albanie | 23 juin | 2003 A | 23 septembre | 2003 |
@@ -211,8 +205,9 @@ Champ d’application le 18 octobre 2019
 | Cameroun | 7 janvier | 2005 A | 7 avril | 2005 |
 | Canada | 18 octobre | 2002 A | 18 janvier | 2003 |
 | Cap-Vert | 10 octobre | 2011 A | 10 janvier | 2012 |
+| Chili* | 12 mars | 2020 | 12 juin | 2020 |
 | Chypre | 26 avril | 2002 | 26 juillet | 2002 |
-| Colombie* | 23 janvier | 2007 | 23 avril | 2007 |
+| Colombie | 23 janvier | 2007 | 23 avril | 2007 |
 | Corée (Sud) | 18 octobre | 2006 A | 18 janvier | 2007 |
 | Costa Rica | 20 septembre | 2001 | 20 décembre | 2001 |
 | Côte d’Ivoire | 20 janvier | 2012 A | 20 avril | 2012 |
@@ -247,6 +242,7 @@ Champ d’application le 18 octobre 2019
 | Maldives | 13 mars | 2006 A | 13 juin | 2006 |
 | Mali | 5 décembre | 2000 A | 5 mars | 2001 |
 | Malte | 14 mars | 2019 A | 14 juin | 2019 |
+| Maroc | 22 avril | 2022 A | 22 juillet | 2022 |
 | Maurice | 31 octobre | 2008 | 31 janvier | 2009 |
 | Mexique | 15 mars | 2002 | 15 juin | 2002 |
 | Moldova | 28 février | 2006 A | 28 mai | 2006 |
@@ -264,10 +260,10 @@ Champ d’application le 18 octobre 2019
 | Panama | 9 mai | 2001 | 9 août | 2001 |
 | Paraguay | 14 mai | 2001 | 14 août | 2001 |
 | Pays-Bas <sup>b</sup> | 22 mai | 2002 | 22 août | 2002 |
-| [tab] Aruba | 22 mai | 2002 | 22 août | 2002 |
-| [tab] Curaçao | 22 mai | 2002 | 22 août | 2002 |
-| Partie caraïbe (Bonaire, Sint Eustatius et Saba) | 22 mai | 2002 | 22 août | 2002 |
-| [tab] Sint Maarten | 22 mai | 2002 | 22 août | 2002 |
+| Aruba | 22 mai | 2002 | 22 août | 2002 |
+| Curaçao | 22 mai | 2002 | 22 août | 2002 |
+| Partie caraïbe (Bonaire,<br> Sint Eustatius et Saba) | 22 mai | 2002 | 22 août | 2002 |
+| Sint Maarten | 22 mai | 2002 | 22 août | 2002 |
 | Pérou | 9 avril | 2001 | 9 juillet | 2001 |
 | Philippines | 12 novembre | 2003 | 12 février | 2004 |
 | Pologne | 22 décembre | 2003 A | 22 mars | 2004 |
@@ -277,8 +273,8 @@ Champ d’application le 18 octobre 2019
 | République tchèque | 26 février | 2001 | 26 mai | 2001 |
 | Roumanie | 25 août | 2003 | 25 novembre | 2003 |
 | Royaume-Uni | 17 décembre | 2004 A | 17 mars | 2005 |
-| [tab] Île de Man | 17 décembre | 2004 | 17 mars | 2005 |
-| [tab] Îles Falkland | 17 décembre | 2004 | 17 mars | 2005 |
+| Île de Man | 17 décembre | 2004 | 17 mars | 2005 |
+| Îles Falkland | 17 décembre | 2004 | 17 mars | 2005 |
 | Russie | 28 juillet | 2004 | 28 octobre | 2004 |
 | Rwanda | 15 décembre | 2008 A | 15 mars | 2009 |
 | Saint-Kitts-et-Nevis | 20 janvier | 2006 A | 20 avril | 2006 |
@@ -304,7 +300,7 @@ Champ d’application le 18 octobre 2019
 | Uruguay | 26 juillet | 2001 | 26 octobre | 2001 |
 | Vanuatu | 17 mai | 2007 A | 17 août | 2007 |
 | Venezuela | 13 mai | 2002 | 13 août | 2002 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup>Le protocole ne s’applique pas aux Tokélaou.<sup>b</sup>Pour le Royaume en Europe. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: https://treaties.un.org ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Le protocole ne s’applique pas aux Tokélaou.<sup>b</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 [^1]: RO 2009 263
 [^2]: RS 0.120

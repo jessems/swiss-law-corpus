@@ -4,8 +4,8 @@ sr: "0.108.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/44"
 title: "Protocollo facoltativo del 6 ottobre 1999 alla Convenzione sull'eliminazione di ogni forma di discriminazione nei confronti della donna"
 lang: "it"
-version: "2019-10-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/44/20191018/it/xml/fedlex-data-admin-ch-eli-cc-2009-44-20191018-it-xml-2.xml"
+version: "2023-04-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/44/20230419/it/xml/fedlex-data-admin-ch-eli-cc-2009-44-20230419-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Protocollo facoltativo del 6 ottobre 1999<br>alla Convenzione sull’eliminazione di ogni forma<br>di discriminazione nei confronti della donna
 
-Concluso a New York il 6 ottobre 1999
+Concluso a New York il 6 ottobre 1999<br>Approvato dall’Assemblea federale il 20 marzo 2008[^1]<br>Ratificato con strumenti depositati dalla Svizzera il 29 settembre 2008<br>Entrato in vigore per la Svizzera il 29 dicembre 2008
 
-Approvato dall’Assemblea federale il 20 marzo 2008[^1]
-
-Ratificato con strumenti depositati dalla Svizzera il 29 settembre 2008
-
-Entrato in vigore per la Svizzera il 29 dicembre 2008
-
-(Stato 18 ottobre 2019)
+(Stato 19 aprile 2023)
 
 Gli Stati parte al presente Protocollo,
 
@@ -181,9 +175,9 @@ Il Segretario generale dell’Organizzazione delle Nazioni Unite informa tutti g
 
 (Seguono le firme)
 
-Campo d’applicazione il 18 ottobre 2019
+Campo d’applicazione il 19 aprile 2023
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 23 giugno | 2003 A | 23 settembre | 2003 |
 | Andorra | 14 ottobre | 2002 | 14 gennaio | 2003 |
@@ -211,8 +205,9 @@ Campo d’applicazione il 18 ottobre 2019
 | Capo Verde | 10 ottobre | 2011 A | 10 gennaio | 2012 |
 | Ceca, Repubblica | 26 febbraio | 2001 | 26 maggio | 2001 |
 | Centrafricana, Repubblica | 11 ottobre | 2016 A | 11 gennaio | 2017 |
+| Cile* | 12 marzo | 2020 | 12 giugno | 2020 |
 | Cipro | 26 aprile | 2002 | 26 luglio | 2002 |
-| Colombia<sup>*</sup> | 23 gennaio | 2007 | 23 aprile | 2007 |
+| Colombia | 23 gennaio | 2007 | 23 aprile | 2007 |
 | Corea (Sud) | 18 ottobre | 2006 A | 18 gennaio | 2007 |
 | Costa d’Avorio | 20 gennaio | 2012 A | 20 aprile | 2012 |
 | Costa Rica | 20 settembre | 2001 | 20 dicembre | 2001 |
@@ -247,6 +242,7 @@ Campo d’applicazione il 18 ottobre 2019
 | Mali | 5 dicembre | 2000 A | 5 marzo | 2001 |
 | Malta | 14 marzo | 2019 A | 14 giugno | 2019 |
 | Marshall, Isole | 29 gennaio | 2019 A | 29 aprile | 2019 |
+| Marocco | 22 aprile | 2022 A | 22 luglio | 2022 |
 | Maurizio | 31 ottobre | 2008 | 31 gennaio | 2009 |
 | Messico | 15 marzo | 2002 | 15 giugno | 2002 |
 | Moldova | 28 febbraio | 2006 A | 28 maggio | 2006 |
@@ -263,7 +259,7 @@ Campo d’applicazione il 18 ottobre 2019
 | Paesi Bassi <sup>b</sup> | 22 maggio | 2002 | 22 agosto | 2002 |
 | Aruba | 22 maggio | 2002 | 22 agosto | 2002 |
 | Curaçao | 22 maggio | 2002 | 22 agosto | 2002 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 22 maggio | 2002 | 22 agosto | 2002 |
+| Parte caraibica (Bonaire,<br> Sant’Eustachio e Saba) | 22 maggio | 2002 | 22 agosto | 2002 |
 | Sint Maarten | 22 maggio | 2002 | 22 agosto | 2002 |
 | Palestina | 10 aprile | 2019 A | 10 luglio | 2019 |
 | Panama | 9 maggio | 2001 | 9 agosto | 2001 |
@@ -304,9 +300,7 @@ Campo d’applicazione il 18 ottobre 2019
 | Uruguay | 26 luglio | 2001 | 26 ottobre | 2001 |
 | Vanuatu | 17 maggio | 2007 A | 17 agosto | 2007 |
 | Venezuela | 13 maggio | 2002 | 13 agosto | 2002 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), <br>Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup> Il Prot. non si applica a Tokelau. |  |  |  |  |
-| <sup>b</sup>Al Regno in Europa. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): https://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Il Prot. non si applica a Tokelau.<sup>b</sup> Al Regno in Europa. |  |  |  |  |
 
 [^1]: RU 2009 263
 [^2]: RS 0.120
