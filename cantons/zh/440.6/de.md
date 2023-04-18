@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "440.6"
 title: "Gesetz über den Beitritt zur interkantonalen Kulturlastenvereinbarung"
 lang: "de"
-version: "2022-01-01"
-source: "https://zh.odat.ch/cc/440.6-115.html"
+version: "2023-04-19"
+source: "https://zh.odat.ch/cc/440.6-127.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23717"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -194,7 +194,7 @@ Die Kantone Zürich und Aargau erklären zu Art. 11 Folgendes:
 
 <sup>1</sup> Aufgrund des vielfältigen Kulturangebots des Kantons Aargau, das auch von Zürcher Besuchenden in Ergänzung zu ihrem überregionalen Kulturangebot genutzt wird, reduziert sich die errechnete Aargauer Abgeltung um 16%.
 
-<sup>2</sup> Nach Abschluss der 5. Abgeltungsperiode gemäss Art. 8 der Vereinbarung wird über die Berechtigung und den Umfang der gewährten Reduktion neu verhandelt.
+<sup>2</sup> Nach Abschluss der 6. Abgeltungsperiode gemäss Art. 8 der Vereinbarung wird über die Berechtigung und den Umfang der gewährten Reduktion neu verhandelt.
 
 # Anhang 4[^6] Zusatzprotokoll der Kantone Zürich und Uri
 
@@ -222,8 +222,9 @@ Der Regierungsrat regelt die Einzelheiten über den Vollzug der Vereinbarung.
 [^2]: ABl 2004, 595.
 [^3]: Der Regierungsrat des Kantons Schwyz hat die Vereinbarung auf den 31. Dezember 2021 gekündigt.
 [^4]: LS 615.
-[^5]: Fassung gemäss RRB vom 26. September 2018 (OS 73, 582).
+[^5]: Fassung gemäss RRB vom 19. April 2023 (OS 78, 369).
 [^6]: Fassung gemäss RRB vom 25. August 2021 (OS 76, 492).
 [^7]: Fassung gemäss RRB vom 11. März 2015 (OS 70, 102).
 [^8]: Fassung gemäss RRB vom 11. März 2015 (OS 70, 103).
 [^9]: Obsolet.
+[^10]: Fassung gemäss RRB vom 26. September 2018 (OS 73, 582).
