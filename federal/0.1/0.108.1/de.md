@@ -4,8 +4,8 @@ sr: "0.108.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/44"
 title: "Fakultativprotokoll vom 6. Oktober 1999 zum Übereinkommen zur Beseitigung jeder Form von Diskriminierung der Frau"
 lang: "de"
-version: "2019-10-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/44/20191018/de/xml/fedlex-data-admin-ch-eli-cc-2009-44-20191018-de-xml-2.xml"
+version: "2023-04-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/44/20230419/de/xml/fedlex-data-admin-ch-eli-cc-2009-44-20230419-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -17,11 +17,9 @@ AS **2009** 265; BBl **2006** 9787
 
 Fakultativprotokoll vom 6. Oktober 1999 <br>zum Übereinkommen zur Beseitigung jeder Form <br>von Diskriminierung der Frau
 
-Abgeschlossen in New York am 6. Oktober 1999
+Abgeschlossen in New York am 6. Oktober 1999<br>Von der Bundesversammlung genehmigt am 20. März 2008[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 29. September 2008 <br>In Kraft getreten für die Schweiz am 29. Dezember 2008
 
-Von der Bundesversammlung genehmigt am 20. März 2008[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 29. September 2008 <br>In Kraft getreten für die Schweiz am 29. Dezember 2008
-
-(Stand am 18. Oktober 2019)
+(Stand am 19. April 2023)
 
 Die Vertragsstaaten dieses Protokolls,
 
@@ -53,7 +51,9 @@ Mitteilungen sind schriftlich abzufassen und dürfen nicht anonym sein. Der Auss
 
 <sup>1.</sup> Der Ausschuss prüft eine Mitteilung nur, wenn er sich vergewissert hat, dass alle zur Verfügung stehenden innerstaatlichen Rechtsbehelfe erschöpft worden sind, sofern nicht das Verfahren bei der Anwendung solcher Rechtsbehelfe unangemessen lange dauert oder keine wirksame Abhilfe erwarten lässt.
 
-<sup>2.</sup> Der Ausschuss erklärt eine Mitteilung für unzulässig, wenn
+<sup>2.</sup>
+
+Der Ausschuss erklärt eine Mitteilung für unzulässig, wenn:
 
 - a) dieselbe Sache bereits vom Ausschuss untersucht worden ist oder in einem anderen internationalen Untersuchungs- oder Streitregelungsverfahren geprüft worden ist oder geprüft wird;
 - b) sie unvereinbar mit den Bestimmungen des Übereinkommens ist;
@@ -99,7 +99,7 @@ Mitteilungen sind schriftlich abzufassen und dürfen nicht anonym sein. Der Auss
 
 ###### Art. 9
 
-1 Der Ausschuss kann den betreffenden Vertragsstaat auffordern, in seinen Bericht nach Artikel 18 des Übereinkommens Einzelheiten über Massnahmen aufzunehmen, die als Reaktion auf eine nach Artikel 8 dieses Protokolls durchgeführte Untersuchung getroffen wurden.
+<sup>1.</sup> Der Ausschuss kann den betreffenden Vertragsstaat auffordern, in seinen Bericht nach Artikel 18 des Übereinkommens Einzelheiten über Massnahmen aufzunehmen, die als Reaktion auf eine nach Artikel 8 dieses Protokolls durchgeführte Untersuchung getroffen wurden.
 
 <sup>2.</sup> Sofern erforderlich, kann der Ausschuss nach Ablauf des in Artikel 8 Absatz 4 genannten Zeitraums von sechs Monaten den betreffenden Vertragsstaat auffordern, ihn über die als Reaktion auf eine solche Untersuchung getroffenen Massnahmen zu unterrichten.
 
@@ -175,7 +175,7 @@ Der Generalsekretär der Vereinten Nationen unterrichtet alle Staaten von:
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 18. Oktober 2019
+Geltungsbereich am 19. April 2023
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -199,6 +199,7 @@ Geltungsbereich am 18. Oktober 2019
 | Brasilien | 28. Juni | 2002 | 28. September | 2002 |
 | Bulgarien | 20. September | 2006 | 20. Dezember | 2006 |
 | Burkina Faso | 10. Oktober | 2005 | 10. Januar | 2006 |
+| Chile* | 12. März | 2020 | 12. Juni | 2020 |
 | Cook-Inseln | 27. November | 2007 B | 27. Februar | 2008 |
 | Costa Rica | 20. September | 2001 | 20. Dezember | 2001 |
 | Côte d’Ivoire | 20. Januar | 2012 B | 20. April | 2012 |
@@ -223,7 +224,7 @@ Geltungsbereich am 18. Oktober 2019
 | Kap Verde | 10. Oktober | 2011 B | 10. Januar | 2012 |
 | Kasachstan | 24. August | 2001 | 24. November | 2001 |
 | Kirgisistan | 22. Juli | 2002 B | 20. Oktober | 2002 |
-| Kolumbien* | 23. Januar | 2007 | 23. April | 2007 |
+| Kolumbien | 23. Januar | 2007 | 23. April | 2007 |
 | Korea (Süd-) | 18. Oktober | 2006 B | 18. Januar | 2007 |
 | Kroatien | 7. März | 2001 | 7. Juni | 2001 |
 | Lesotho | 24. September | 2004 | 24. Dezember | 2004 |
@@ -234,6 +235,7 @@ Geltungsbereich am 18. Oktober 2019
 | Malediven | 13. März | 2006 B | 13. Juni | 2006 |
 | Mali | 5. Dezember | 2000 B | 5. März | 2001 |
 | Malta | 14. März | 2019 B | 14. Juni | 2019 |
+| Marokko | 22. April | 2022 B | 22. Juli | 2022 |
 | Marshallinseln | 29. Januar | 2019 B | 29. April | 2019 |
 | Mauritius | 31. Oktober | 2008 | 31. Januar | 2009 |
 | Mexiko | 15. März | 2002 | 15. Juni | 2002 |
@@ -298,7 +300,7 @@ Geltungsbereich am 18. Oktober 2019
 | Insel Man | 17. Dezember | 2004 | 17. März | 2005 |
 | Zentralafrikanische Republik | 11. Oktober | 2016 B | 11. Januar | 2017 |
 | Zypern | 26. April | 2002 | 26. Juli | 2002 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup> Das Protokoll ist nicht auf Tokelau anwendbar.<sup>b</sup> Für das Königreich in Europa. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: https://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Protokoll ist nicht auf Tokelau anwendbar.<sup>b</sup> Für das Königreich in Europa. |  |  |  |  |
 
 [^1]: AS 2009 263
 [^2]: SR 0.120
