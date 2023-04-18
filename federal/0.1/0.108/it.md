@@ -4,28 +4,22 @@ sr: "0.108"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/239"
 title: "Convenzione del 18 dicembre 1979 sull'eliminazione di ogni forma di discriminazione nei confronti della donna"
 lang: "it"
-version: "2020-04-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/239/20200428/it/xml/fedlex-data-admin-ch-eli-cc-1999-239-20200428-it-xml-2.xml"
+version: "2023-04-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/239/20230419/it/xml/fedlex-data-admin-ch-eli-cc-1999-239-20230419-it-xml-6.xml"
 format: "akn"
 ---
 
 0.108
 
-RU **1999** 1579; FF **1995**IV 809
+<sup></sup>RU **1999** 1579; FF **1995**IV 809
 
 Traduzione
 
 Convenzione<br>sull’eliminazione di ogni forma di discriminazione<br>nei confronti della donna
 
-Conclusa il 18 dicembre 1979
+Conclusa il 18 dicembre 1979<br>Approvata dall’Assemblea federale il 4 ottobre 1996[^1]<br>Ratificata dalla Svizzera con strumento depositato il 27 marzo 1997<br>Entrata in vigore per la Svizzera il 26 aprile 1997
 
-Approvata dall’Assemblea federale il 4 ottobre 1996[^1]
-
-Ratificata dalla Svizzera con strumento depositato il 27 marzo 1997
-
-Entrata in vigore per la Svizzera il 26 aprile 1997
-
-(Stato 28 aprile 2020)
+(Stato 19 aprile 2023)
 
 Gli Stati parte della presente Convenzione,
 
@@ -335,7 +329,7 @@ Fatto a New York il 18 dicembre 1979.
 
 (Seguono le firme)
 
-Campo d’applicazione il 28 aprile 2020
+Campo d’applicazione il 19 aprile 2023
 
 | Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -489,12 +483,14 @@ Campo d’applicazione il 28 aprile 2020
 | Qatar<sup>*</sup> | 29 aprile | 2009 A | 29 maggio | 2009 |
 | Regno Unito<sup>* **</sup> | 7 aprile | 1986 | 7 maggio | 1986 |
 | Anguilla<sup>*</sup> | 16 marzo | 2016 | 16 marzo | 2016 |
+| Bermuda<sup>*</sup> | 16 marzo | 2017 | 16 marzo | 2017 |
 | Cayman, Isole<sup>*</sup> | 16 marzo | 2016 | 16 marzo | 2016 |
-| Georgia del Sud e Isole Sandwich del Sud<sup>*</sup> | 7 aprile | 1986 | 7 maggio | 1986 |
+| Georgia del Sud e Isole <br> Sandwich del Sud<sup>*</sup> | 7 aprile | 1986 | 7 maggio | 1986 |
 | Isola di Man<sup>*</sup> | 7 aprile | 1986 | 7 maggio | 1986 |
 | Isole Falkland<sup>*</sup> | 7 aprile | 1986 | 7 maggio | 1986 |
 | Isole Turche e Caicos<sup>*</sup> | 7 aprile | 1986 | 7 maggio | 1986 |
 | Isole Vergini britanniche<sup>*</sup> | 7 aprile | 1986 | 7 maggio | 1986 |
+| Jersey<sup>*</sup> | 16 febbraio | 2021 | 16 febbraio | 2021 |
 | Sant’Elena e dipendenze <br> (Ascension e Tristan da Cunha) | 16 marzo | 2017 | 16 marzo | 2017 |
 | Rep. Centrafricana | 21 giugno | 1991 A | 21 luglio | 1991 |
 | Romania<sup>**</sup> | 7 gennaio | 1982 | 6 febbraio | 1982 |
@@ -542,21 +538,17 @@ Campo d’applicazione il 28 aprile 2020
 | Yemen<sup>*</sup> | 30 maggio | 1984 A | 29 giugno | 1984 |
 | Zambia | 21 giugno | 1985 | 21 luglio | 1985 |
 | Zimbabwe | 13 maggio | 1991 A | 12 giugno | 1991 |
-| <sup>*</sup> Riserve e dichiarazioni. |  |  |  |  |
-| <sup>**</sup> Obiezioni.Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, eccetto le riserve e dichiarazioni della Svizzera. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup> Fino al 30 giu. 1997, la Conv. è stata applicata a Hong Kong sulla base di una dichiarazione d’estensione territoriale del Regno Unito. A partire dal 1° lugl. 1997, Hong Kong è divenuta una Regione amministrativa specile (RAS) della Repubblica popolare di Cina. In virtù della dichiarazione sino-britannica del 19 dic. 1984, gli acc. che sono stati applicati a Hong Kong prima della sua retrocessione. |  |  |  |  |
-| <sup>b</sup> Dal 27 apr. 1999 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 19 ott. 1999, la Conv. è applicabile anche alla RAS Macao dal 20 dic. 1999. |  |  |  |  |
-| <sup>c</sup> Per il Regno in Europa. |  |  |  |  |
+| <sup>*</sup> Riserve e dichiarazioni.<sup>**</sup> Obiezioni.Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, eccetto le riserve e dichiarazioni della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): https://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Fino al 30 giu. 1997, la Conv. è stata applicata a Hong Kong sulla base di una dichiarazione d’estensione territoriale del Regno Unito. A partire dal 1° lugl. 1997, Hong Kong è divenuta una Regione amministrativa specile (RAS) della Repubblica popolare di Cina. In virtù della dichiarazione sino-britannica del 19 dic. 1984, gli acc. che sono stati applicati a Hong Kong prima della sua retrocessione.<sup>b</sup> Dal 27 apr. 1999 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 19 ott. 1999, la Conv. è applicabile anche alla RAS Macao dal 20 dic. 1999.<sup>c</sup> Per il Regno in Europa. |  |  |  |  |
 
-Riserva
+# Riserva
 
-**Svizzera**[^4]
+Svizzera[^4]
 
-a. Riserva relativa all’articolo 7 lettera b:*[^5]*
+a. Riserva relativa all’articolo 7 lettera b:[^5]
 
 ...
 
-b. Riserva relativa all’articolo 16 paragrafo 1 lettera g:*[^6]*
+b. Riserva relativa all’articolo 16 paragrafo 1 lettera g:[^6]
 
 ...
 

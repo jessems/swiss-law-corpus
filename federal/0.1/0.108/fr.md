@@ -4,8 +4,8 @@ sr: "0.108"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/239"
 title: "Convention du 18 décembre 1979 sur l'élimination de toutes les formes de discrimination à l'égard des femmes"
 lang: "fr"
-version: "2020-04-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/239/20200428/fr/xml/fedlex-data-admin-ch-eli-cc-1999-239-20200428-fr-xml-2.xml"
+version: "2023-04-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/239/20230419/fr/xml/fedlex-data-admin-ch-eli-cc-1999-239-20230419-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Texte original
 
 Convention<br>sur l’élimination de toutes les formes de discrimination à l’égard des femmes
 
-Conclue le 18 décembre 1979
+Conclue le 18 décembre 1979<br>Approuvée par l’Assemblée fédérale le 4 octobre 1996[^1]<br>Instrument de ratification déposé par la Suisse le 27 mars 1997<br>Entrée en vigueur pour la Suisse le 26 avril 1997
 
-Approuvée par l’Assemblée fédérale le 4 octobre 1996[^1]
-
-Instrument de ratification déposé par la Suisse le 27 mars 1997
-
-Entrée en vigueur pour la Suisse le 26 avril 1997
-
-(Etat le 28 avril 2020)
+(État le 19 avril 2023)
 
 Les États parties à la présente Convention,
 
@@ -335,7 +329,7 @@ Fait à New York le 18 décembre 1979.
 
 (Suivent les signatures)
 
-Champ d’application le 28 avril 2020
+Champ d’application le 19 avril 2023
 
 | États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -496,12 +490,14 @@ Champ d’application le 28 avril 2020
 | Roumanie** | 7 janvier | 1982 | 6 février | 1982 |
 | Royaume-Uni* ** | 7 avril | 1986 | 7 mai | 1986 |
 | Anguilla* | 16 mars | 2016 | 16 mars | 2016 |
-| Géorgie du Sud et Îles Sandwich du Sud* | 7 avril | 1986 | 7 mai | 1986 |
+| Bermudes* | 16 mars | 2017 | 16 mars | 2017 |
+| Géorgie du Sud et Îles Sandwich<br> du Sud* | 7 avril | 1986 | 7 mai | 1986 |
 | Îles Cayman* | 16 mars | 2016 | 16 mars | 2016 |
 | Île de Man* | 7 avril | 1986 | 7 mai | 1986 |
-| Îles Falkland<sup>*</sup> | 7 avril | 1986 | 7 mai | 1986 |
+| Îles Falkland* | 7 avril | 1986 | 7 mai | 1986 |
 | Îles Turques et Caïques* | 7 avril | 1986 | 7 mai | 1986 |
 | Îles Vierges britanniques* | 7 avril | 1986 | 7 mai | 1986 |
+| Jersey* | 16 février | 2021 | 16 février | 2021 |
 | Sainte-Hélène et dépendances <br> (Ascension et Tristan da Cunha) | 16 mars | 2017 | 16 mars | 2017 |
 | Russie | 23 janvier | 1981 | 3 septembre | 1981 |
 | Rwanda | 2 mars | 1981 | 3 septembre | 1981 |
@@ -542,17 +538,17 @@ Champ d’application le 28 avril 2020
 | Yémen* | 30 mai | 1984 A | 29 juin | 1984 |
 | Zambie | 21 juin | 1985 | 21 juillet | 1985 |
 | Zimbabwe | 13 mai | 1991 A | 12 juin | 1991 |
-| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO, à l’exception des réserves et déclarations de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Jusqu’au 30 juin 1997, la convention était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration sino-britannique du 19 déc. 1984, les accords qui étaient applicables à Hong Kong avant sa rétrocession à la République populaire de Chine demeurent applicables à la RAS.<sup>b</sup> Du 27 avril 1999 au 19 déc. 1999, la convention était applicable à Macao sur la base d’une déclaration d’extension territoriale du Portugal. À partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 19 oct. 1999, la convention est également applicable à la RAS Macao à partir du 20 déc. 1999.<sup>c</sup> Pour le Royaume en Europe. |  |  |  |  |
+| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO, à l’exception des réserves et déclarations de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: https://treaties.un.org ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Jusqu’au 30 juin 1997, la convention était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration sino-britannique du 19 déc. 1984, les accords qui étaient applicables à Hong Kong avant sa rétrocession à la République populaire de Chine demeurent applicables à la RAS.<sup>b</sup> Du 27 avril 1999 au 19 déc. 1999, la convention était applicable à Macao sur la base d’une déclaration d’extension territoriale du Portugal. À partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 19 oct. 1999, la convention est également applicable à la RAS Macao à partir du 20 déc. 1999.<sup>c</sup> Pour le Royaume en Europe. |  |  |  |  |
 
-Réserves
+# Réserves
 
-Suisse**[^4]**
+Suisse[^4]
 
-Réserve portant sur l’art. 7, let. b*[^5]*
+Réserve portant sur l’art. 7, let. b[^5]
 
 …
 
-Réserve portant sur l’art. 16, par. 1, let. g*[^6]*
+Réserve portant sur l’art. 16, par. 1, let. g[^6]
 
 …
 
