@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/713"
 title: "Verordnung des BLV vom 24. November 2022 über Massnahmen zur Verhinderung der Weiterverbreitung der Aviären Influenza"
 lang: "de"
-version: "2023-03-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/713/20230325/de/xml/fedlex-data-admin-ch-eli-cc-2022-713-20230325-de-xml-2.xml"
+version: "2023-04-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/713/20230420/de/xml/fedlex-data-admin-ch-eli-cc-2022-713-20230420-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des BLV<br>über Massnahmen zur Verhinderung <br>der Weiterverbreitung der Aviären Influenza
 
-vom 24. November 2022 (Stand am 25. März 2023)
+vom 24. November 2022 (Stand am 20. April 2023)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 
@@ -42,61 +42,13 @@ Sie regelt die Ausfuhr folgender Tiere und Tierprodukte aus der Schutz-, der Üb
 
 <sup>3</sup> Die ordentlichen Bekämpfungsmassnahmen nach der TSV bleiben vorbehalten.
 
-# 2. Abschnitt:[^7] Schutz-, Überwachungs- und Zwischenzone für Hausgeflügel und andere in Gefangenschaft gehaltene Vögel, Schlachtung von Hausgeflügel aus der Zwischenzone sowie Ausfuhr aus den Zonen
+# 2. Abschnitt: ...
 
-###### Art. 2 Schutz-, Überwachungs- und Zwischenzone
-
-Die Schutz-, die Überwachungs- und die Zwischenzone für Hausgeflügel und andere in Gefangenschaft gehaltene Vögel sowie die betroffenen Kantone und Gemeinden sind im Anhang aufgeführt.
-
-###### Art. 2a Schlachtung von Hausgeflügel aus der Zwischenzone
-
-<sup>1</sup> Tierhalterinnen und Tierhalter in der Zwischenzone, welche die Einstallung von Geflügelherden nach Artikel 18*b* Absatz 1 TSV melden müssen, müssen der Kantonstierärztin oder dem Kantonstierarzt geplante Schlachtungen fünf Arbeitstage vorher anmelden.
-
-<sup>2</sup> Die Kantonstierärztin oder der Kantonstierarzt sorgt dafür, dass das Hausgeflügel vor der Schlachtung auf Aviäre Influenza untersucht wird. Ist das Untersuchungsergebnis negativ, so darf die Schlachtung auch ausserhalb der Zwischenzone stattfinden.
-
-###### Art. 3 Ausfuhr von Hausgeflügel, Junglegehennen, Eintagsküken und Bruteiern aus der Schutz-, der Überwachungs- und der Zwischenzone nach Mitgliedstaaten der EU, Nordirland und Norwegen
-
-<sup>1</sup> Die Ausfuhr von Hausgeflügel, Junglegehennen, Eintagsküken und Bruteiern aus der Schutz-, der Überwachungs- und der Zwischenzone nach Mitgliedstaaten der EU, Nordirland und Norwegen ist verboten.
-
-<sup>2</sup> Die Kantonstierärztin oder der Kantonstierarzt kann die Ausfuhr von Hausgeflügel zur direkten Schlachtung bewilligen, wenn die Behörde am Bestimmungsort ihre Zustimmung gegeben hat.
-
-###### Art. 4 Ausfuhr von Geflügelfleisch, Konsum- und Verarbeitungseiern, Erzeugnissen aus Verarbeitungseiern sowie tierischen Nebenprodukten aus der Schutz-, der Überwachungs- und der Zwischenzone nach Mitgliedstaaten der EU, Nordirland und Norwegen
-
-<sup>1</sup> Die Ausfuhr von Geflügelfleisch aus der Schutz-, der Überwachungs- und der Zwischenzone nach Mitgliedstaaten der EU, Nordirland und Norwegen ist verboten, ausser wenn das Geflügelfleisch einer Wärmebehandlung nach Anhang VII der Delegierten Verordnung (EU) 2020/687[^8] unterzogen wurde.
-
-<sup>2</sup> Die Ausfuhr von Konsum- und Verarbeitungseiern und von Erzeugnissen aus Verarbeitungseiern aus der Schutz-, der Überwachungs- und der Zwischenzone nach Mitgliedstaaten der EU, Nordirland und Norwegen ist verboten. Die Ausfuhr von Erzeugnissen aus Verarbeitungseiern ist erlaubt, wenn die Eier einer Wärmebehandlung nach Anhang VII der Delegierten Verordnung (EU) 2020/687 unterzogen wurden.
-
-<sup>3</sup>
-
-Die Ausfuhr von tierischen Nebenprodukten von Hausgeflügel aus der Schutz-, der Überwachungs- und der Zwischenzone nach Mitgliedstaaten der EU, Nordirland und Norwegen ist verboten, ausser wenn:
-
-- a. die tierischen Nebenprodukte einer zugelassenen Verarbeitungsmethode nach Anhang IV Kapitel III der Verordnung (EU) Nr. 142/2011[^9] oder einer anderen validierten Hitzebehandlung unterzogen werden, die den Erreger der Aviären Influenza abtötet;
-- b. die Behörde am Bestimmungsort ihre Zustimmung gegeben hat.
-
-<sup>4</sup> Die Ausfuhr von Geflügelfleisch, von Erzeugnissen aus Verarbeitungseiern sowie von tierischen Nebenprodukten von Hausgeflügel nach den Absätzen 1–3 bedarf einer Bewilligung der Kantonstierärztin oder des Kantonstierarztes.
-
-###### Art. 5 Gesundheitsbescheinigungen für Sendungen nach Mitgliedstaaten der EU, Nordirland und Norwegen
-
-Hausgeflügel zur direkten Schlachtung, Geflügelfleisch, Erzeugnisse aus Verarbeitungseiern und tierische Nebenprodukte aus der Schutz-, der Überwachungs- und der Zwischenzone müssen bei der Ausfuhr nach Mitgliedstaaten der EU, Nordirland und Norwegen von einer Gesundheitsbescheinigung begleitet werden, welche die Einhaltung der Bedingungen nach den Artikeln 3 und 4 bestätigt.
-
-###### Art. 6 Ausfuhr von Tieren und Tierprodukten aus der Schutz-, der Überwachungs- und der Zwischenzone nach Drittstaaten
-
-<sup>1</sup> Die Ausfuhr von Tieren und Tierprodukten nach Artikel 1 Absatz 1<sup>ter</sup> Buchstaben a und b aus der Schutz-, der Überwachungs- und der Zwischenzone nach Drittstaaten ist verboten.
-
-<sup>2</sup>
-
-Die Ausfuhr von Tierprodukten nach Artikel 1 Absatz 1<sup>ter</sup> Buchstaben c–e aus der Schutz-, der Überwachungs- und der Zwischenzone nach Drittstaaten bedarf einer Bewilligung. Die Kantonstierärztin oder der Kantonstierarzt bewilligt die Ausfuhr, wenn:
-
-- a. der Exporteur Dokumente vorlegt, welche die Rückverfolgbarkeit der Tierprodukte, eingeschlossen alle Herstellungsschritte, ermöglichen;
-- b. die Geflügelhaltungen, aus denen der Exporteur Tierprodukte beziehungsweise deren Bestandteile tierischer Herkunft bezogen hat, mit negativem Resultat auf Aviäre Influenza untersucht wurden;
-- c. für tierische Nebenprodukte die Anforderungen nach Artikel 4 Absatz 3 erfüllt sind;
-- d. die Einfuhrbedingungen des Bestimmungsstaates eingehalten werden;
-- e. die Durchfuhrbedingungen allfälliger Durchfuhrstaaten eingehalten werden; und
-- f. aufgrund der aktuellen Seuchenlage keine Gründe gegen eine Ausfuhr sprechen.
+###### Art. 2–6[^7]
 
 # 3. Abschnitt: Kontrollgebiet
 
-###### Art. 7[^10] Umfang des Kontrollgebiets
+###### Art. 7[^8] Umfang des Kontrollgebiets
 
 Das Kontrollgebiet umfasst die ganze Schweiz und die deutsche Enklave Büsingen.
 
@@ -162,107 +114,13 @@ Auf Anordnung des BLV sorgt die Kantonstierärztin oder der Kantonstierarzt daf�
 
 <sup>4</sup> Die Artikel 2–6 und der Anhang gelten bis zum 21. Dezember 2022.
 
-<sup>5</sup> Die Geltungsdauer dieser Verordnung wird unter Vorbehalt von Absatz 4 bis zum 15. März 2023 verlängert.[^11]
+<sup>5</sup> Die Geltungsdauer dieser Verordnung wird unter Vorbehalt von Absatz 4 bis zum 15. März 2023 verlängert.[^9]
 
-<sup>6</sup> Die Geltungsdauer dieser Verordnung wird unter Vorbehalt von Absatz 4 bis zum 30. April 2023 verlängert.[^12]
+<sup>6</sup> Die Geltungsdauer dieser Verordnung wird unter Vorbehalt von Absatz 4 bis zum 30. April 2023 verlängert.[^10]
 
 Anhang
 
 (Art. 2)
-
-# Schutz-, Überwachungs- und Zwischenzone
-
-Im Kanton Zürich sind die folgende Schutz-, die folgende Überwachungs- und die folgende Zwischenzone festgelegt:
-
-## Schutzzone
-
-Die Schutzzone umfasst die verseuchte Tierhaltung in der Gemeinde Fehraltorf.
-
-## Überwachungszone
-
-Die Überwachungszone umfasst das Gebiet in einem Radius von 3 km um die verseuchte Tierhaltung in der Gemeinde Fehraltorf. Betroffen sind die folgenden Gemeinden:
-
-Fehraltorf
-
-Illnau-Effretikon
-
-Pfäffikon
-
-Russikon
-
-Uster
-
-Volketswil
-
-## Zwischenzone
-
-Die Zwischenzone umfasst das Gebiet in einem Radius von 3–10 km um die verseuchte Tierhaltung in der Gemeinde Fehraltorf. Betroffen sind die folgenden Gemeinden:
-
-Bäretswil
-
-Bassersdorf
-
-Bauma
-
-Brütten
-
-Dietlikon
-
-Dübendorf
-
-Egg
-
-Fällanden
-
-Gossau (ZH)
-
-Greifensee
-
-Hinwil
-
-Hittnau
-
-Illnau-Effretikon
-
-Lindau
-
-Maur
-
-Mönchaltorf
-
-Nürensdorf
-
-Pfäffikon
-
-Russikon
-
-Schlatt (ZH)
-
-Schwerzenbach
-
-Seegräben
-
-Turbenthal
-
-Uster
-
-Volketswil
-
-Wangen-Brüttisellen
-
-Weisslingen
-
-Wetzikon (ZH)
-
-Wila
-
-Wildberg
-
-Winterthur
-
-Zell (ZH)
-
-Zumikon
 
 [^1]: SR 916.40
 [^2]: SR 916.401
@@ -270,9 +128,7 @@ Zumikon
 [^4]: Fassung gemäss Ziff. I der V des BLV vom 23. März 2023, in Kraft seit 25. März 2023 (AS 2023 153).
 [^5]: Eingefügt durch Ziff. I der V des BLV vom 8. Febr. 2023 (AS 2023 58). Fassung gemäss Ziff. I der V des BLV vom 23. März 2023, in Kraft seit 25. März 2023 (AS 2023 153).
 [^6]: Eingefügt durch Ziff. I der V des BLV vom 8. Febr. 2023 (AS 2023 58). Fassung gemäss Ziff. I der V des BLV vom 23. März 2023, in Kraft seit 25. März 2023 (AS 2023 153).
-[^7]: Fassung gemäss Ziff. I der V des BLV vom 23. März 2023, in Kraft vom 25. März bis zum 19. April 2023 (AS 2023 153).
-[^8]: Delegierte Verordnung (EU) 2020/687 der Kommission vom 17. Dezember 2019 zur Ergänzung der Verordnung (EU) 2016/429 des Europäischen Parlaments und des Rates hinsichtlich Vorschriften für die Prävention und Bekämpfung bestimmter gelisteter Seuchen, ABl. L 174 vom 3.6.2020, S. 64; geändert durch Delegierte Verordnung (EU) 2021/1140, ABl. L 247 vom 13.7.2021, S. 50.
-[^9]: Verordnung (EU) Nr. 142/2011 der Kommission vom 25. Februar 2011 zur Durchführung der Verordnung (EG) Nr. 1069/2009 des Europäischen Parlaments und des Rates mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte sowie zur Durchführung der Richtlinie 97/78/EG des Rates hinsichtlich bestimmter gemäss der genannten Richtlinie von Veterinärkontrollen an der Grenze befreiter Proben und Waren, ABl. L 54 vom 26.2.2011, S. 1; zuletzt geändert durch Verordnung (EU) 2020/1720, ABl. L 386 vom 18.11.2020, S. 6.
-[^10]: Fassung gemäss Ziff. I der V des BLV vom 8. Febr. 2023, in Kraft vom 9. Febr. bis zum 15. März 2023 (AS 2023 58). Verlängert bis zum 30. April 2023 (siehe Art. 13 Abs. 6).
-[^11]: Eingefügt durch Ziff. I der V des BLV vom 3. Febr. 2023, in Kraft seit 7. Febr. 2023 (AS 2023 48).
-[^12]: Eingefügt durch Ziff. I der V des BLV vom 10. März 2023, in Kraft seit 14. März 2023 (AS 2023 125).
+[^7]: Fassung gemäss Ziff. I der V des BLV vom 23. März 2023, in Kraft vom 25. März 2023 bis zum 19. April 2023 (AS 2023 153).
+[^8]: Fassung gemäss Ziff. I der V des BLV vom 8. Febr. 2023, in Kraft vom 9. Febr. 2023 bis zum 15. März 2023 (AS 2023 58). Verlängert bis zum 30. April 2023 (siehe Art. 13 Abs. 6).
+[^9]: Eingefügt durch Ziff. I der V des BLV vom 3. Febr. 2023, in Kraft seit 7. Febr. 2023 (AS 2023 48).
+[^10]: Eingefügt durch Ziff. I der V des BLV vom 10. März 2023, in Kraft seit 14. März 2023 (AS 2023 125).
