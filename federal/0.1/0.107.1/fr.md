@@ -4,8 +4,8 @@ sr: "0.107.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/542"
 title: "Protocole facultatif du 25 mai 2000 à la Convention relative aux droits de l'enfant, concernant l'implication d'enfants dans les conflits armés"
 lang: "fr"
-version: "2020-11-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20201113/fr/xml/fedlex-data-admin-ch-eli-cc-2002-542-20201113-fr-xml-2.xml"
+version: "2023-04-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20230420/fr/xml/fedlex-data-admin-ch-eli-cc-2002-542-20230420-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Texte original
 
 Protocole facultatif<br>à la Convention relative aux droits de l’enfant, concernant l’implication d’enfants dans les conflits armés
 
-Conclu à New York le 25 mai 2000
+Conclu à New York le 25 mai 2000<br>Approuvé par l’Assemblée fédérale le 12 juin 2002[^1]<br>Instrument de ratification déposé par la Suisse le 26 juin 2002<br>Entré en vigueur pour la Suisse le 26 juillet 2002
 
-Approuvé par l’Assemblée fédérale le 12 juin 2002[^1]
-
-Instrument de ratification déposé par la Suisse le 26 juin 2002
-
-Entré en vigueur pour la Suisse le 26 juillet 2002
-
-(Etat le 13 novembre 2020)
+(État le 20 avril 2023)
 
 Les États Parties au présent Protocole,
 
@@ -164,7 +158,7 @@ Aucune disposition du présent Protocole ne peut être interprétée comme empê
 
 (Suivent les signatures)
 
-Champ d’application le 13 novembre 2020
+Champ d’application le 20 avril 2023
 
 | États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -228,6 +222,7 @@ Champ d’application le 13 novembre 2020
 | Eswatini* | 24 septembre | 2012 A | 24 octobre | 2012 |
 | États-Unis* | 23 décembre | 2002 | 23 janvier | 2003 |
 | Éthiopie<sup>*</sup> | 14 mai | 2014 | 14 juin | 2014 |
+| Fidji<sup>*</sup> | 29 mars | 2021 | 29 avril | 2021 |
 | Finlande* ** | 10 avril | 2002 | 10 mai | 2002 |
 | France* | 5 février | 2003 | 5 mars | 2003 |
 | Gabon* | 21 septembre | 2010 | 21 octobre | 2010 |
@@ -242,6 +237,7 @@ Champ d’application le 13 novembre 2020
 | Guyana* | 11 août | 2010 A | 11 septembre | 2010 |
 | Honduras* | 14 août | 2002 A | 14 septembre | 2002 |
 | Hongrie* ** | 24 février | 2010 | 24 mars | 2010 |
+| Îles Salomon* | 20 janvier | 2023 | 20 février | 2023 |
 | Inde* | 30 novembre | 2005 | 30 décembre | 2005 |
 | Indonésie* | 24 septembre | 2012 | 24 octobre | 2012 |
 | Iraq* | 24 juin | 2008 A | 24 juillet | 2008 |
@@ -308,6 +304,7 @@ Champ d’application le 13 novembre 2020
 | Royaume-Uni* ** | 24 juin | 2003 | 24 juillet | 2003 |
 | Aurigny | 4 novembre | 2020 | 4 novembre | 2020 |
 | Guernesey | 4 novembre | 2020 | 4 novembre | 2020 |
+| Île de Man | 14 avril | 2023 | 14 avril | 2023 |
 | Jersey | 29 avril | 2014 | 29 avril | 2014 |
 | Russie* | 24 septembre | 2008 | 24 octobre | 2008 |
 | Rwanda* | 23 avril | 2002 A | 23 mai | 2002 |
@@ -324,10 +321,11 @@ Champ d’application le 13 novembre 2020
 | Slovaquie* | 7 juillet | 2006 | 7 août | 2006 |
 | Slovénie* | 23 septembre | 2004 | 23 octobre | 2004 |
 | Soudan* | 26 juillet | 2005 | 26 août | 2005 |
-| Soudan du Sud<sup>*</sup> | 27 septembre | 2018 | 27 octobre | 2018 |
+| Soudan du Sud<sup>*</sup> | 27 septembre | 2018 A | 27 octobre | 2018 |
 | Sri Lanka* | 8 septembre | 2000 | 12 février | 2002 |
 | Suède* ** | 20 février | 2003 | 20 mars | 2003 |
 | Suisse* | 26 juin | 2002 | 26 juillet | 2002 |
+| Suriname<sup>*</sup> | 16 novembre | 2021 | 16 décembre | 2021 |
 | Syrie* | 17 octobre | 2003 A | 17 novembre | 2003 |
 | Tadjikistan* | 5 août | 2002 A | 5 septembre | 2002 |
 | Tanzanie* | 11 novembre | 2004 A | 11 décembre | 2004 |
@@ -345,7 +343,7 @@ Champ d’application le 13 novembre 2020
 | Vietnam* | 20 décembre | 2001 | 12 février | 2002 |
 | Yémen* | 2 mars | 2007 A | 2 avril | 2007 |
 | Zimbabwe<sup>*</sup> | 22 mai | 2013 A | 22 juin | 2013 |
-| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections, à l’exception des réserves et déclarations de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Cette signature est effectuée pour le Royaume de Belgique; elle engage également la Communauté française, la Communauté flamande et la Communauté germanophone.<sup>b</sup> La présente acceptation ne s’appliquera aux Tokélaou que lorsque le Gouvernement néo‑zélandais aura déposé une déclaration à ce sujet auprès du dépositaire. |  |  |  |  |
+| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections, à l’exception des réserves et déclarations de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Cette signature est effectuée pour le Royaume de Belgique; elle engage également la Communauté française, la Communauté flamande et la Communauté germanophone.<sup>b</sup> La présente acceptation ne s’appliquera aux Tokélaou que lorsque le Gouvernement néo‑zélandais aura déposé une déclaration à ce sujet auprès du dépositaire. |  |  |  |  |
 
 Réserves et déclarations
 
