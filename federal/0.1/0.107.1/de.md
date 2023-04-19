@@ -4,8 +4,8 @@ sr: "0.107.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/542"
 title: "Fakultativprotokoll vom 25. Mai 2000 zum Übereinkommen über die Rechte des Kindes betreffend die Beteiligung von Kindern an bewaffneten Konflikten"
 lang: "de"
-version: "2020-11-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20201113/de/xml/fedlex-data-admin-ch-eli-cc-2002-542-20201113-de-xml-2.xml"
+version: "2023-04-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20230420/de/xml/fedlex-data-admin-ch-eli-cc-2002-542-20230420-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Fakultativprotokoll <br>zum Übereinkommen über die Rechte des Kindes <br>betre
 
 Abgeschlossen in New York am 25. Mai 2000 <br>Von der Bundesversammlung genehmigt am 12. Juni 2002[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 26. Juni 2002 <br>In Kraft getreten für die Schweiz am 26. Juli 2002
 
-(Stand am 13. November 2020)
+(Stand am 20. April 2023)
 
 Die Vertragsstaaten dieses Protokolls,
 
@@ -75,7 +75,9 @@ Die Vertragsstaaten stellen sicher, dass Personen, die das 18. Lebensjahr noch n
 
 <sup>2.</sup> Jeder Vertragsstaat hinterlegt bei der Ratifikation dieses Protokolls oder dem Beitritt dazu eine verbindliche Erklärung, in der das Mindestalter festgelegt ist, ab dem er die Einziehung von Freiwilligen zu seinen nationalen Streitkräften gestattet, sowie eine Beschreibung der von ihm getroffenen Schutzmassnahmen, mit denen er sicherstellt, dass eine solche Einziehung nicht gewaltsam oder zwangsweise erfolgt.
 
-<sup>3.</sup> Vertragsstaaten, welche die Einziehung von Freiwilligen unter 18 Jahren zu ihren nationalen Streitkräften gestatten, treffen Schutzmassnahmen, durch die mindestens gewährleistet wird, dass
+<sup>3.</sup>
+
+Vertragsstaaten, welche die Einziehung von Freiwilligen unter 18 Jahren zu ihren nationalen Streitkräften gestatten, treffen Schutzmassnahmen, durch die mindestens gewährleistet wird, dass:
 
 - a) die Einziehung tatsächlich freiwillig erfolgt;
 - b) die Einziehung mit der in Kenntnis der Sachlage abgegebenen Zustimmung der Eltern oder des Vormunds der Person erfolgt;
@@ -156,7 +158,7 @@ Dieses Protokoll ist nicht so auszulegen, als schlösse es Bestimmungen im Recht
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 13. November 2020
+Geltungsbereich am 20. April 2023
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -205,6 +207,7 @@ Geltungsbereich am 13. November 2020
 | Eritrea* | 16. Februar | 2005 B | 16. März | 2005 |
 | Estland<sup>*</sup> | 12. Februar | 2014 | 12. März | 2014 |
 | Eswatini* | 24. September | 2012 B | 24. Oktober | 2012 |
+| Fidschi<sup>*</sup> | 29. März | 2021 | 29. April | 2021 |
 | Finnland* ** | 10. April | 2002 | 10. Mai | 2002 |
 | Frankreich* | 5. Februar | 2003 | 5. März | 2003 |
 | Gabun* | 21. September | 2010 | 21. Oktober | 2010 |
@@ -291,6 +294,7 @@ Geltungsbereich am 13. November 2020
 | Ruanda* | 23. April | 2002 B | 23. Mai | 2002 |
 | Rumänien** | 10. November | 2001 | 12. Februar | 2002 |
 | Russland* | 24. September | 2008 | 24. Oktober | 2008 |
+| Salomoninseln<sup>*</sup> | 20. Januar | 2023 | 20. Februar | 2023 |
 | Samoa* | 17. Mai | 2016 B | 17. Juni | 2016 |
 | San Marino<sup>*</sup> | 26. September | 2011 | 26. Oktober | 2011 |
 | Saudi-Arabien<sup>*</sup> | 10. Juni | 2011 B | 10. Juli | 2011 |
@@ -311,6 +315,7 @@ Geltungsbereich am 13. November 2020
 | Sudan* | 26. Juli | 2005 | 26. August | 2005 |
 | Südafrika* | 24. September | 2009 | 24. Oktober | 2009 |
 | Südsudan<sup>*</sup> | 27. September | 2018 B | 27. Oktober | 2018 |
+| Suriname* | 16. November | 2021 | 16. Dezember | 2021 |
 | Syrien* | 17. Oktober | 2003 B | 17. November | 2003 |
 | Tadschikistan* | 5. August | 2002 B | 5. September | 2002 |
 | Tansania* | 11. November | 2004 B | 11. Dezember | 2004 |
@@ -333,17 +338,16 @@ Geltungsbereich am 13. November 2020
 | Vereinigtes Königreich* ** | 24. Juni | 2003 | 24. Juli | 2003 |
 | Alderney | 4. November | 2020 | 4. November | 2020 |
 | Guernsey | 4. November | 2020 | 4. November | 2020 |
+| Insel Man | 14. April | 2023 | 14. April | 2023 |
 | Jersey | 29. April | 2014 | 29. April | 2014 |
 | Vietnam* | 20. Dezember | 2001 | 12. Februar | 2002 |
 | Zentralafrikanische Republik<sup>*</sup> | 21. September | 2017 | 21. Oktober | 2017 |
 | Zypern* ** | 2. Juli | 2010 | 2. August | 2010 |
-| <sup>*</sup> Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
-| <sup>a</sup> Diese Unterzeichnung wird für das Königreich Belgien vorgenommen; sie bindet <br>gleichermassen die französischsprachige, die flämischsprachige und die deutschsprachige Gemeinschaft. |  |  |  |  |
-| <sup>b</sup> Für Tokelau wird diese Annahme erst dann gelten, wenn die neuseeländische Regierung beim Depositar eine diesbezügliche Erklärung hinterlegt hat. |  |  |  |  |
+| <sup>*</sup> Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Diese Unterzeichnung wird für das Königreich Belgien vorgenommen; sie bindet <br>gleichermassen die französischsprachige, die flämischsprachige und die deutschsprachige Gemeinschaft.<sup>b</sup> Für Tokelau wird diese Annahme erst dann gelten, wenn die neuseeländische Regierung beim Depositar eine diesbezügliche Erklärung hinterlegt hat. |  |  |  |  |
 
 Vorbehalte und Erklärungen
 
-Schweiz**[^7]**
+Schweiz[^7]
 
 Die schweizerische Regierung erklärt in Übereinstimmung mit Art. 3 Abs. 2 des Fakultativprotokolls, dass das Mindestalter für die Rekrutierung von Freiwilligen in ihre nationalen Streitkräfte 18 Jahre beträgt. Die schweizerische Rechtsordnung sieht dieses Alter vor.
 

@@ -4,8 +4,8 @@ sr: "0.107.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/542"
 title: "Protocollo facoltativo del 25 maggio 2000 alla Convenzione sui diritti del fanciullo relativo alla partecipazione di fanciulli a conflitti armati"
 lang: "it"
-version: "2020-11-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20201113/it/xml/fedlex-data-admin-ch-eli-cc-2002-542-20201113-it-xml-2.xml"
+version: "2023-04-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20230420/it/xml/fedlex-data-admin-ch-eli-cc-2002-542-20230420-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Protocollo facoltativo<br>alla Convenzione sui diritti del fanciullo relativo<br>alla partecipazione di fanciulli a conflitti armati
 
-Concluso a New York il 25 maggio 2000
+Concluso a New York il 25 maggio 2000<br>Approvato dall’Assemblea federale il 12 giugno 2002[^1]<br>Ratificato con strumenti di ratifica depositati dalla Svizzera il 26 giugno 2002<br>Entrato in vigore per la Svizzera il 26 luglio 2002
 
-Approvato dall’Assemblea federale il 12 giugno 2002[^1]
-
-Ratificato con strumenti di ratifica depositati dalla Svizzera il 26 giugno 2002
-
-Entrato in vigore per la Svizzera il 26 luglio 2002
-
-(Stato 13 novembre 2020)
+(Stato 20 aprile 2023)
 
 Gli Stati parte al presente Protocollo,
 
@@ -164,7 +158,7 @@ Nessuna disposizione del presente Protocollo sarà interpretata nel senso di imp
 
 (Seguono le firme)
 
-Campo d’applicazione il 13 novembre 2020
+Campo d’applicazione il 20 aprile 2023
 
 | Stati partecipanti | Ratifica Adesione (A) Successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -227,6 +221,7 @@ Campo d’applicazione il 13 novembre 2020
 | Estonia<sup>*</sup> | 12 febbraio | 2014 | 12 marzo | 2014 |
 | Eswatini | 24 settembre | 2012 A | 24 ottobre | 2012 |
 | Etiopia<sup>*</sup> | 14 maggio | 2014 | 14 giugno | 2014 |
+| Figi<sup>*</sup> | 29 marzo | 2021 | 29 aprile | 2021 |
 | Filippine<sup>*</sup> | 26 agosto | 2003 | 26 settembre | 2003 |
 | Finlandia<sup>*</sup> <sup>**</sup> | 10 aprile | 2002 | 10 maggio | 2002 |
 | Francia<sup>*</sup> | 5 febbraio | 2003 | 5 marzo | 2003 |
@@ -251,6 +246,7 @@ Campo d’applicazione il 13 novembre 2020
 | Iraq<sup>*</sup> | 24 giugno | 2008 A | 24 luglio | 2008 |
 | Irlanda<sup>*</sup> | 18 novembre | 2002 | 18 dicembre | 2002 |
 | Islanda<sup>*</sup> | 1° ottobre | 2001 | 12 febbraio | 2002 |
+| Isole Salomone<sup>*</sup> | 20 gennaio | 2023 | 20 febbraio | 2023 |
 | Israele<sup>*</sup> | 18 luglio | 2005 | 18 agosto | 2005 |
 | Italia<sup>*</sup> | 9 maggio | 2002 | 9 giugno | 2002 |
 | Kazakistan<sup>*</sup> | 10 aprile | 2003 | 10 maggio | 2003 |
@@ -288,7 +284,7 @@ Campo d’applicazione il 13 novembre 2020
 | Niger<sup>*</sup> | 13 marzo | 2012 A | 13 aprile | 2012 |
 | Nigeria<sup>*</sup> | 25 settembre | 2012 | 25 ottobre | 2012 |
 | Norvegia<sup>*</sup> <sup>**</sup> | 23 settembre | 2003 | 23 ottobre | 2003 |
-| Nuova Zelanda<sup>*</sup> <sup>b</sup> | 12 novembre | 2001 | 12 febbraio | 2002 |
+| Nuova Zelanda<sup>*</sup><sup>b</sup> | 12 novembre | 2001 | 12 febbraio | 2002 |
 | Oman<sup>*</sup> | 17 settembre | 2004 A | 17 ottobre | 2004 |
 | Paesi Bassi<sup>**</sup> | 24 settembre | 2009 | 24 ottobre | 2009 |
 | Pakistan<sup>*</sup> | 17 novembre | 2016 | 17 dicembre | 2016 |
@@ -301,6 +297,7 @@ Campo d’applicazione il 13 novembre 2020
 | Qatar<sup>*</sup> | 25 luglio | 2002 A | 25 agosto | 2002 |
 | Regno Unito<sup>*</sup> <sup>**</sup> | 24 giugno | 2003 | 24 luglio | 2003 |
 | Alderney | 4 novembre | 2020 | 4 novembre | 2020 |
+| Isola di Man | 14 aprile | 2023 | 14 aprile | 2023 |
 | Jersey | 29 aprile | 2014 | 29 aprile | 2014 |
 | Romania<sup>**</sup> | 10 novembre | 2001 | 12 febbraio | 2002 |
 | Ruanda<sup>*</sup> | 23 aprile | 2002 A | 23 maggio | 2002 |
@@ -324,6 +321,7 @@ Campo d’applicazione il 13 novembre 2020
 | Sudafrica<sup>*</sup> | 24 settembre | 2009 | 24 ottobre | 2009 |
 | Sudan del Sud<sup>*</sup> | 27 settembre | 2018 A | 27 ottobre | 2018 |
 | Sudan<sup>*</sup> | 26 luglio | 2005 | 26 agosto | 2005 |
+| Suriname<sup>*</sup> | 16 novembre | 2021 | 16 dicembre | 2021 |
 | Svezia<sup>*</sup> <sup>**</sup> | 20 febbraio | 2003 | 20 marzo | 2003 |
 | Svizzera<sup>*</sup> | 26 giugno | 2002 | 26 luglio | 2002 |
 | Tagikistan<sup>*</sup> | 5 agosto | 2002 A | 5 settembre | 2002 |
@@ -344,9 +342,7 @@ Campo d’applicazione il 13 novembre 2020
 | Vietnam<sup>*</sup> | 20 dicembre | 2001 | 12 febbraio | 2002 |
 | Yemen<sup>*</sup> | 2 marzo | 2007 A | 2 aprile | 2007 |
 | Zimbabwe<sup>*</sup> | 22 maggio | 2013 A | 22 giugno | 2013 |
-| * Riserve e dichiarazioni.** Obiezioni.Le riserve, le dichiarazioni e le obiezioni non sono pubblicate nella RU, eccetto le riserve e le dichiarazioni della Svizzera. Il testo, in francese e inglese, può essere consultato sul <br>sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup> La firma é effettuata per il Regno del Belgio. Questa impegna pure la comunità francese, fiamminga e germanofona. |  |  |  |  |
-| <sup>b</sup> La presente accettazione non s’applicherà a Tokelau che a far data dal momento in cui il Governo neozelandese a tal proposito avrà depositato una dichiarazione presso il depositario. |  |  |  |  |
+| * Riserve e dichiarazioni.** Obiezioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): http://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> La firma é effettuata per il Regno del Belgio. Questa impegna pure la comunità francese, fiamminga e germanofona.<sup>b</sup> La presente accettazione non s’applicherà a Tokelau che a far data dal momento in cui il Governo neozelandese a tal proposito avrà depositato una dichiarazione presso il depositario. |  |  |  |  |
 
 Riserve e dichiarazioni
 
