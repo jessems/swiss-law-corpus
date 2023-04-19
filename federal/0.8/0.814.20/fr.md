@@ -4,8 +4,8 @@ sr: "0.814.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/835_835_835"
 title: "Convention du 17 mars 1992 sur la protection et l'utilisation des cours d'eau transfrontières et des lacs internationaux (avec annexes)"
 lang: "fr"
-version: "2020-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/835_835_835/20200706/fr/xml/fedlex-data-admin-ch-eli-cc-1997-835_835_835-20200706-fr-xml-2.xml"
+version: "2023-04-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/835_835_835/20230420/fr/xml/fedlex-data-admin-ch-eli-cc-1997-835_835_835-20230420-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 23 mai 1995
 
 Entrée en vigueur pour la Suisse le 6 octobre 1996
 
-(Etat le 6 juillet 2020)
+(État le 20 avril 2023)
 
 *Préambule*
 
@@ -268,7 +268,7 @@ Lors de leurs réunions, les Parties suivent l’application de la présente Con
 Le Secrétaire exécutif de la Commission économique pour l’Europe exerce les fonctions de secrétariat suivantes:
 
 - a) il convoque et prépare les réunions des Parties;
-- b) il transmet aux Parties les rapports et autres renseignements reçus en application des dispositions de la présente Convention; et
+- b) il transmet aux Parties les rapports et autres renseignements reçus en application des dispositions de la présente Convention, et
 - c) il s’acquitte des autres fonctions que les Parties peuvent lui assigner.
 
 ###### Art. 20 Annexes
@@ -421,7 +421,7 @@ Annexe IV
 
 9. Les Parties au différend facilitent la tâche du tribunal arbitral et, en particulier, par tous les moyens à leur disposition:
 
-- a) lui fournissent tous les documents, facilités et renseignements pertinents; et
+- a) lui fournissent tous les documents, facilités et renseignements pertinents, et
 - b) lui permettent, si cela est nécessaire, de citer et d’entendre des témoins ou des experts.
 
 10. Les Parties et les arbitres protègent le secret de tout renseignement qu’ils reçoivent à titre confidentiel pendant la procédure d’arbitrage.
@@ -442,7 +442,7 @@ Annexe IV
 
 18. Tout différend entre les Parties au sujet de l’interprétation ou de l’exécution de la sentence peut être soumis par l’une des Parties au tribunal arbitral qui a rendu ladite sentence ou, si ce dernier ne peut en être saisi, à un autre tribunal constitué à cet effet de la même manière que le premier.
 
-Champ d’application le 6 juillet 2020
+Champ d’application le 20 avril 2023
 
 | États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -450,18 +450,22 @@ Champ d’application le 6 juillet 2020
 | Allemagne* <sup>a</sup> | 30 janvier | 1995 | 6 octobre | 1996 |
 | Autriche* <sup>a</sup> | 25 juillet | 1996 | 23 octobre | 1996 |
 | Azerbaïdjan <sup>a</sup> | 3 août | 2000 A | 1<sup>er</sup> novembre | 2000 |
-| Bélarus | 29 mai | 2003 A | 27 août | 2003 |
+| Bélarus <sup>a</sup> | 29 mai | 2003 A | 27 août | 2003 |
 | Belgique <sup>a</sup> | 8 novembre | 2000 | 6 février | 2001 |
 | Bosnie et Herzégovine <sup>a</sup> | 3 décembre | 2009 A | 3 mars | 2010 |
 | Bulgarie <sup>a</sup> | 28 octobre | 2003 | 27 janvier | 2004 |
+| Cameroun <sup>a</sup> | 1<sup>er</sup> novembre | 2022 A | 30 janvier | 2023 |
 | Croatie <sup>a</sup> | 8 juillet | 1996 A | 6 octobre | 1996 |
-| Danemark* <sup>a c</sup> | 28 mai | 1997 | 26 août | 1997 |
+| Danemark* <sup>a</sup> | 28 mai | 1997 | 26 août | 1997 |
 | Espagne* <sup>a</sup> | 16 février | 2000 | 16 mai | 2000 |
 | Estonie <sup>a</sup> | 16 juin | 1995 | 6 octobre | 1996 |
 | Finlande <sup>a</sup> | 21 février | 1996 | 6 octobre | 1996 |
 | France* <sup>a</sup> | 30 juin | 1998 | 28 septembre | 1998 |
-| Grèce | 6 septembre | 1996 | 5 décembre | 1996 |
+| Ghana <sup>a</sup> | 22 juin | 2020 A | 20 septembre | 2020 |
+| Grèce <sup>a</sup> | 6 septembre | 1996 | 5 décembre | 1996 |
+| Guinée-Bissau <sup>a</sup> | 14 juin | 2021 A | 12 septembre | 2021 |
 | Hongrie <sup>a</sup> | 2 septembre | 1994 | 6 octobre | 1996 |
+| Iraq <sup>a</sup> | 24 mars | 2023 A | 22 juin | 2023 |
 | Italie <sup>a</sup> | 23 mai | 1996 | 6 octobre | 1996 |
 | Kazakhstan <sup>a</sup> | 11 janvier | 2001 A | 11 avril | 2001 |
 | Lettonie <sup>a</sup> | 10 décembre | 1996 | 10 mars | 1997 |
@@ -471,6 +475,7 @@ Champ d’application le 6 juillet 2020
 | Macédoine du Nord <sup>a</sup> | 28 juillet | 2015 A | 26 octobre | 2015 |
 | Moldova <sup>a</sup> | 4 janvier | 1994 A | 6 octobre | 1996 |
 | Monténégro <sup>a</sup> | 23 juin | 2014 A | 21 septembre | 2014 |
+| Nigéria <sup>a</sup> | 22 mars | 2023 A | 20 juin | 2023 |
 | Norvège <sup>a</sup> | 1<sup>er</sup> avril | 1993 | 6 octobre | 1996 |
 | Ouzbékistan <sup>a</sup> | 4 septembre | 2007 A | 3 décembre | 2007 |
 | Pays-Bas* <sup>a b</sup> | 14 mars | 1995 | 6 octobre | 1996 |
@@ -478,21 +483,19 @@ Champ d’application le 6 juillet 2020
 | Portugal <sup>a</sup> | 9 décembre | 1994 | 6 octobre | 1996 |
 | République tchèque <sup>a</sup> | 12 juin | 2000 A | 10 septembre | 2000 |
 | Roumanie <sup>a</sup> | 31 mai | 1995 | 6 octobre | 1996 |
-| Russie | 2 novembre | 1993 | 6 octobre | 1996 |
-| Sénégal | 31 août | 2018 A | 29 novembre | 2018 |
-| Serbie <sup>a</sup> | 27 août | 2010 A | 25 novembre | 2010 |
-| Slovaquie | 7 juillet | 1999 A | 5 octobre | 1999 |
+| Russie <sup>a</sup> | 2 novembre | 1993 | 6 octobre | 1996 |
+| Sénégal <sup>a</sup> | 31 août | 2018 A | 29 novembre | 2018 |
+| Serbie* <sup>a</sup> | 27 août | 2010 A | 25 novembre | 2010 |
+| Slovaquie <sup>a</sup> | 7 juillet | 1999 A | 5 octobre | 1999 |
 | Slovénie <sup>a</sup> | 13 avril | 1999 A | 12 juillet | 1999 |
 | Suède <sup>a</sup> | 5 août | 1993 | 6 octobre | 1996 |
 | Suisse <sup>a</sup> | 23 mai | 1995 | 6 octobre | 1996 |
-| Tchad | 22 février | 2018 A | 23 mai | 2018 |
+| Tchad <sup>a</sup> | 22 février | 2018 A | 23 mai | 2018 |
+| Togo <sup>a</sup> | 28 septembre | 2021 A | 27 décembre | 2021 |
 | Turkménistan | 29 août | 2012 A | 27 novembre | 2012 |
 | Ukraine <sup>a</sup> | 8 octobre | 1999 A | 6 janvier | 2000 |
-| Union européenne (UE) | 14 septembre | 1995 | 6 octobre | 1996 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l'adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
-| <sup>a</sup>Cet État partie a accepté la décision III/1 du 28 novembre 2003 (amendements aux art. 25 et 26 de la convention). |  |  |  |  |
-| <sup>b</sup>Pour le Royaume en Europe |  |  |  |  |
-| <sup>c</sup>La mod. n’est pas applicable aux Iles Féroé et Groenland |  |  |  |  |
+| Union européenne (UE) <sup>a</sup> | 14 septembre | 1995 | 6 octobre | 1996 |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: https://treaties.un.org > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Cet État partie a accepté la décision III/1 du 28 novembre 2003 (amendements aux art. 25 et 26 de la convention).<sup>b</sup> Pour le Royaume en Europe |  |  |  |  |
 
 [^1]: RO 1997 834
 [^2]: Actuellement: Organisation pour la sécurité et la coopération en Europe (OSCE).
