@@ -4,8 +4,8 @@ sr: "0.107.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/824"
 title: "Protocollo facoltativo del 25 maggio 2000 alla Convenzione sui diritti del fanciullo concernente la vendita di fanciulli, la prostituzione infantile e la pedopornografia"
 lang: "it"
-version: "2020-11-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20201113/it/xml/fedlex-data-admin-ch-eli-cc-2006-824-20201113-it-xml-2.xml"
+version: "2023-04-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20230420/it/xml/fedlex-data-admin-ch-eli-cc-2006-824-20230420-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Protocollo facoltativo<br>alla Convenzione sui diritti del fanciullo<br>concernente la vendita di fanciulli, la prostituzione <br>infantile e la pedopornografia
 
-Concluso a New York il 25 maggio 2000
+Concluso a New York il 25 maggio 2000<br>Approvato dall’Assemblea federale il 24 marzo 2006[^1]<br>Ratificato con strumenti depositati dalla Svizzera il 19 settembre 2006<br>Entrato in vigore per la Svizzera il 19 ottobre 2006
 
-Approvato dall’Assemblea federale il 24 marzo 2006[^1]
-
-Ratificato con strumenti depositati dalla Svizzera il 19 settembre 2006
-
-Entrato in vigore per la Svizzera il 19 ottobre 2006
-
-(Stato 13 novembre 2020)
+(Stato 20 aprile 2023)
 
 Gli Stati parti al presente Protocollo,
 
@@ -231,9 +225,9 @@ Nessuna delle disposizioni del presente Protocolla pregiudica le disposizioni pi
 
 (Seguono le firme)
 
-Campo d’applicazione il 13 novembre 2020
+Campo d’applicazione il 20 aprile 2023
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 19 settembre | 2002 A | 19 ottobre | 2002 |
 | Albania | 5 febbraio | 2008 A | 5 marzo | 2008 |
@@ -294,6 +288,7 @@ Campo d’applicazione il 13 novembre 2020
 | Estonia | 3 agosto | 2004 | 3 settembre | 2004 |
 | Eswatini | 24 settembre | 2012 A | 24 ottobre | 2012 |
 | Etiopia | 25 marzo | 2014 A | 25 aprile | 2014 |
+| Figi | 9 marzo | 2021 | 9 aprile | 2021 |
 | Filippine | 28 maggio | 2002 | 28 giugno | 2002 |
 | Finlandia | 1° giugno | 2012 | 1° luglio | 2012 |
 | Francia<sup>**</sup> | 5 febbraio | 2003 | 5 marzo | 2003 |
@@ -319,6 +314,7 @@ Campo d’applicazione il 13 novembre 2020
 | Iran | 26 settembre | 2007 A | 26 ottobre | 2007 |
 | Iraq | 24 giugno | 2008 A | 24 luglio | 2008 |
 | Islanda | 9 luglio | 2001 | 18 gennaio | 2002 |
+| Isole Salomone | 5 maggio | 2022 | 5 giugno | 2022 |
 | Israele<sup>*</sup> | 23 luglio | 2008 | 23 agosto | 2008 |
 | Italia | 9 maggio | 2002 | 9 giugno | 2002 |
 | Kazakstan | 24 agosto | 2001 | 18 gennaio | 2002 |
@@ -362,6 +358,7 @@ Campo d’applicazione il 13 novembre 2020
 | Oman<sup>*</sup> | 17 settembre | 2004 A | 17 ottobre | 2004 |
 | Paesi Bassi <sup>e</sup> | 23 agosto | 2005 | 23 settembre | 2005 |
 | [tab] Aruba | 17 ottobre | 2006 | 17 ottobre | 2006 |
+| Curaçao | 20 settembre | 2022 | 20 settembre | 2022 |
 | [tab] Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 10 ottobre | 2010 | 10 ottobre | 2010 |
 | Pakistan | 5 luglio | 2011 | 5 agosto | 2011 |
 | Palestina | 29 dicembre | 2017 A | 29 gennaio | 2018 |
@@ -374,6 +371,7 @@ Campo d’applicazione il 13 novembre 2020
 | Regno Unito<sup>**</sup> | 20 febbraio | 2009 | 20 marzo | 2009 |
 | Alderney | 4 novembre | 2020 | 4 novembre | 2020 |
 | Guernesey | 4 novembre | 2020 | 4 novembre | 2020 |
+| Isola di Man | 14 aprile | 2023 | 14 aprile | 2023 |
 | Jersey | 29 aprile | 2014 | 29 aprile | 2014 |
 | Romania | 18 ottobre | 2001 | 18 gennaio | 2002 |
 | Ruanda | 14 marzo | 2002 A | 14 aprile | 2002 |
@@ -417,12 +415,7 @@ Campo d’applicazione il 13 novembre 2020
 | Vietnam | 20 dicembre | 2001 | 18 gennaio | 2002 |
 | Yemen | 15 dicembre | 2004 A | 15 gennaio | 2005 |
 | Zimbabwe | 14 febbraio | 2012 A | 14 marzo | 2012 |
-| * Riserve e dichiarazioni.** Obiezioni.Le riserve, le dichiarazioni e le obiezioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup>Per il Regno del Belgio. |  |  |  |  |
-| <sup>b</sup>Il Prot. non si applica alla Regione amministrativa speciale (RAS) di Hong Kong. |  |  |  |  |
-| <sup>c</sup>Il Prot. facoltativo è applicabile alle Isole Faeröer e alla Groenlandia. |  |  |  |  |
-| <sup>d</sup>Il Prot. non si applica a Tokelau. |  |  |  |  |
-| <sup>e</sup>Per il Regno in Europa. |  |  |  |  |
+| * Riserve e dichiarazioni.** Obiezioni.Le riserve, le dichiarazioni e le obiezioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite http://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Per il Regno del Belgio.<sup>b</sup> Il Prot. non si applica alla Regione amministrativa speciale (RAS) di Hong Kong.<sup>c</sup> Il Prot. facoltativo è applicabile alle Isole Faeröer e alla Groenlandia.<sup>d</sup> Il Prot. non si applica a Tokelau.<sup>e</sup> Per il Regno in Europa. |  |  |  |  |
 
 [^1]: Art. 1 cpv. 1 del DF del 24 mar. 2006 (RU 2006 5437).
 [^2]: RS 0.107

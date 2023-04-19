@@ -4,8 +4,8 @@ sr: "0.107.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/824"
 title: "Fakultativprotokoll vom 25. Mai 2000 zum Übereinkommen über die Rechte des Kindes betreffend den Verkauf von Kindern, die Kinderprostitution und die Kinderpornografie"
 lang: "de"
-version: "2020-11-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20201113/de/xml/fedlex-data-admin-ch-eli-cc-2006-824-20201113-de-xml-2.xml"
+version: "2023-04-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20230420/de/xml/fedlex-data-admin-ch-eli-cc-2006-824-20230420-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Fakultativprotokoll <br>zum Übereinkommen über die Rechte des Kindes <br>betre
 
 Abgeschlossen in New York am 25. Mai 2000 <br>Von der Bundesversammlung genehmigt am 24. März 2006[^1] <br>Ratifikationsurkunde von der Schweiz hinterlegt am 19. September 2006 <br>In Kraft getreten für die Schweiz am 19. Oktober 2006
 
-(Stand am 13. November 2020)
+(Stand am 20. April 2023)
 
 Die Vertragsstaaten dieses Protokolls,
 
@@ -225,7 +225,7 @@ Dieses Protokoll lässt zur Verwirklichung der Rechte des Kindes besser geeignet
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 13. November 2020
+Geltungsbereich am 20. April 2023
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -273,6 +273,7 @@ Geltungsbereich am 13. November 2020
 | Eritrea | 16. Februar | 2005 B | 16. März | 2005 |
 | Estland | 3. August | 2004 | 3. September | 2004 |
 | Eswatini | 24. September | 2012 B | 24. Oktober | 2012 |
+| Fidschi | 9. März | 2021 | 9. April | 2021 |
 | Finnland | 1. Juni | 2012 | 1. Juli | 2012 |
 | Frankreich** | 5. Februar | 2003 | 5. März | 2003 |
 | Gabun | 1. Oktober | 2007 | 1. November | 2007 |
@@ -346,6 +347,7 @@ Geltungsbereich am 13. November 2020
 | Nicaragua | 2. Dezember | 2004 B | 2. Januar | 2005 |
 | Niederlande <sup>e</sup> | 23. August | 2005 | 23. September | 2005 |
 | Aruba | 17. Oktober | 2006 | 17. Oktober | 2006 |
+| Curaçao | 20. September | 2022 | 20. September | 2022 |
 | Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 10. Oktober | 2010 | 10. Oktober | 2010 |
 | Niger | 26. Oktober | 2004 | 26. November | 2004 |
 | Nigeria | 27. September | 2010 | 27. Oktober | 2010 |
@@ -364,6 +366,7 @@ Geltungsbereich am 13. November 2020
 | Ruanda | 14. März | 2002 B | 14. April | 2002 |
 | Rumänien | 18. Oktober | 2001 | 18. Januar | 2002 |
 | Russland | 24. September | 2013 | 24. Oktober | 2013 |
+| Salomoninseln | 5. Mai | 2022 | 5. Juni | 2022 |
 | Samoa | 29. April | 2016 B | 29. Mai | 2016 |
 | San Marino | 26. September | 2011 | 26. Oktober | 2011 |
 | Saudi-Arabien | 18. August | 2010 B | 18. September | 2010 |
@@ -406,19 +409,15 @@ Geltungsbereich am 13. November 2020
 | Vereinigtes Königreich** | 20. Februar | 2009 | 20. März | 2009 |
 | Alderney | 4. November | 2020 | 4. November | 2020 |
 | Guernsey | 4. November | 2020 | 4. November | 2020 |
+| Insel Man | 14. April | 2023 | 14. April | 2023 |
 | Jersey | 29. April | 2014 | 29. April | 2014 |
 | Vereinigte Staaten* | 23. Dezember | 2002 | 23. Januar | 2003 |
 | Vietnam | 20. Dezember | 2001 | 18. Januar | 2002 |
 | Zentralafrikanische Republik | 24. Oktober | 2012 | 24. November | 2012 |
 | Zypern** | 6. April | 2006 | 6. Mai | 2006 |
-| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
-| <sup>a</sup> Für das Königreich Belgien. |  |  |  |  |
-| <sup>b</sup> Das Protokoll gilt nicht für die Besondere Verwaltungsregion (SAR) Hongkong. |  |  |  |  |
-| <sup>c</sup> Das Fakultativprotokoll gilt für die Färöer und Grönland. |  |  |  |  |
-| <sup>d</sup> Das Protokoll gilt nicht für Tokelau. |  |  |  |  |
-| <sup>e</sup> Für das Königreich in Europa. |  |  |  |  |
+| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Für das Königreich Belgien.<sup>b</sup> Das Protokoll gilt nicht für die Besondere Verwaltungsregion (SAR) Hongkong.<sup>c</sup> Das Fakultativprotokoll gilt für die Färöer und Grönland.<sup>d</sup> Das Protokoll gilt nicht für Tokelau.<sup>e</sup> Für das Königreich in Europa. |  |  |  |  |
 
-[^1]: Art. 1 Abs. 1 des BB vom 24. März 2006 (AS 2006 5437)
+[^1]: Art. 1 Abs. 1 des BB vom 24. März 2006 (AS 2006 5437).
 [^2]: SR 0.107
 [^3]: SR 0.211.221.311
 [^4]: SR 0.211.230.02

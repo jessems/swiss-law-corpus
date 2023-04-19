@@ -4,8 +4,8 @@ sr: "0.107.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/824"
 title: "Protocole facultatif du 25 mai 2000 à la Convention relative aux droits de l'enfant, concernant la vente d'enfants, la prostitution des enfants et la pornographie mettant en scène des enfants"
 lang: "fr"
-version: "2020-11-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20201113/fr/xml/fedlex-data-admin-ch-eli-cc-2006-824-20201113-fr-xml-2.xml"
+version: "2023-04-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20230420/fr/xml/fedlex-data-admin-ch-eli-cc-2006-824-20230420-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Texte original
 
 Protocole facultatif <br>à la Convention relative aux droits de l’enfant, <br>concernant la vente d’enfants, la prostitution des enfants <br>et la pornographie mettant en scène des enfants
 
-Conclu à New York le 25 mai 2000
+Conclu à New York le 25 mai 2000<br>Approuvé par l’Assemblée fédérale le 24 mars 2006[^1]<br>Instrument de ratification déposé par la Suisse le 19 septembre 2006<br>Entré en vigueur pour la Suisse le 19 octobre 2006
 
-Approuvé par l’Assemblée fédérale le 24 mars 2006[^1]
-
-Instrument de ratification déposé par la Suisse le 19 septembre 2006
-
-Entré en vigueur pour la Suisse le 19 octobre 2006
-
-(Etat le 13 novembre 2020)
+(État le 20 avril 2023)
 
 Les États Parties au présent Protocole,
 
@@ -39,9 +33,7 @@ profondément préoccupés par la pratique répandue et persistante du tourisme 
 
 conscients qu’un certain nombre de groupes particulièrement vulnérables, notamment les fillettes, sont davantage exposés au risque d’exploitation sexuelle, et que l’on recense un nombre anormalement élevé de fillettes parmi les victimes de l’exploitation sexuelle,
 
-préoccupés par l’offre croissante de matériels pornographiques mettant en scène des enfants sur l’Internet et autres nouveaux supports technologiques, et rappelant que, dans ses conclusions, la Conférence internationale sur la lutte contre la pornographie impliquant des enfants sur l’Internet, tenue à Vienne en 1999, a notamment demandé
-
-la criminalisation dans le monde entier de la production, la distribution, l’exportation, l’importation, la transmission, la possession intentionnelle et la publicité de matériels pornographiques impliquant des enfants, et soulignant l’importance d’une coopération et d’un partenariat plus étroits entre les pouvoirs publics et les professionnels de l’Internet,
+préoccupés par l’offre croissante de matériels pornographiques mettant en scène des enfants sur l’Internet et autres nouveaux supports technologiques, et rappelant que, dans ses conclusions, la Conférence internationale sur la lutte contre la pornographie impliquant des enfants sur l’Internet, tenue à Vienne en 1999, a notamment demandé la criminalisation dans le monde entier de la production, la distribution, l’exportation, l’importation, la transmission, la possession intentionnelle et la publicité de matériels pornographiques impliquant des enfants, et soulignant l’importance d’une coopération et d’un partenariat plus étroits entre les pouvoirs publics et les professionnels de l’Internet,
 
 convaincus que l’élimination de la vente d’enfants, de la prostitution des enfants et de la pornographie mettant en scène des enfants sera facilitée par l’adoption d’une approche globale tenant compte des facteurs qui contribuent à ces phénomènes, notamment le sous-développement, la pauvreté, les disparités économiques, l’inéquité des structures socioéconomiques, les dysfonctionnements familiaux, le manque d’éducation, l’exode rural, la discrimination fondée sur le sexe, le comportement sexuel irresponsable des adultes, les pratiques traditionnelles préjudiciables, les conflits armés et la traite des enfants,
 
@@ -233,7 +225,7 @@ Aucune des dispositions du présent Protocole ne porte atteinte aux dispositions
 
 (Suivent les signatures)
 
-Champ d’application le 13 novembre 2020
+Champ d’application le 20 avril 2023
 
 | États parties | Ratification Adhésion (A) Déclaraion de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -297,6 +289,7 @@ Champ d’application le 13 novembre 2020
 | Eswatini | 24 septembre | 2012 A | 24 octobre | 2012 |
 | États-Unis* | 23 décembre | 2002 | 23 janvier | 2003 |
 | Éthiopie | 25 mars | 2014 A | 25 avril | 2014 |
+| Fidji | 9 mars | 2021 | 9 avril | 2021 |
 | Finlande | 1<sup>er</sup> juin | 2012 | 1<sup>er</sup> juillet | 2012 |
 | France** | 5 février | 2003 | 5 mars | 2003 |
 | Gabon | 1<sup>er</sup> octobre | 2007 | 1<sup>er</sup> novembre | 2007 |
@@ -313,6 +306,7 @@ Champ d’application le 13 novembre 2020
 | Honduras | 8 mai | 2002 A | 8 juin | 2002 |
 | Hongrie** | 24 février | 2010 | 24 mars | 2010 |
 | Îles Marshall | 29 janvier | 2019 A | 28 février | 2019 |
+| Îles Salomon | 5 mai | 2022 | 5 juin | 2022 |
 | Inde | 16 août | 2005 | 16 septembre | 2005 |
 | Indonésie | 24 septembre | 2012 | 24 octobre | 2012 |
 | Iran | 26 septembre | 2007 A | 26 octobre | 2007 |
@@ -369,6 +363,7 @@ Champ d’application le 13 novembre 2020
 | Paraguay | 18 août | 2003 | 18 septembre | 2003 |
 | Pays-Bas <sup>e</sup> | 23 août | 2005 | 23 septembre | 2005 |
 | Aruba | 17 octobre | 2006 | 17 octobre | 2006 |
+| Curaçao | 20 septembre | 2022 | 20 septembre | 2022 |
 | Partie caraïbe (Bonaire, Sint<br> Eustatius et Saba) | 10 octobre | 2010 | 10 octobre | 2010 |
 | Pérou | 8 mai | 2002 | 8 juin | 2002 |
 | Philippines | 28 mai | 2002 | 28 juin | 2002 |
@@ -382,6 +377,7 @@ Champ d’application le 13 novembre 2020
 | Royaume-Uni** | 20 février | 2009 | 20 mars | 2009 |
 | Aurigny | 4 novembre | 2020 | 4 novembre | 2020 |
 | Guernesey | 4 novembre | 2020 | 4 novembre | 2020 |
+| Île de Man | 14 avril | 2023 | 14 avril | 2023 |
 | Jersey | 29 avril | 2014 | 29 avril | 2014 |
 | Russie | 24 septembre | 2013 | 24 octobre | 2013 |
 | Rwanda | 14 mars | 2002 A | 14 avril | 2002 |
@@ -419,7 +415,7 @@ Champ d’application le 13 novembre 2020
 | Vietnam | 20 décembre | 2001 | 18 janvier | 2002 |
 | Yémen | 15 décembre | 2004 A | 15 janvier | 2005 |
 | Zimbabwe | 14 février | 2012 A | 14 mars | 2012 |
-| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup>Pour le Royaume de Belgique.<sup>b</sup>Le Protocole ne s’applique pas à la Région administrative spéciale (RAS) de Hong Kong.<sup>c</sup>Le Protocole s’applique aux îles Féroé et au Groenland.<sup>d</sup>Le Protocole ne s'applique pas au Tokélaou.<sup>e</sup>Pour le Royaume en Europe. |  |  |  |  |
+| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: <br> http://treaties.un.org ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Pour le Royaume de Belgique.<sup>b</sup> Le Protocole ne s’applique pas à la Région administrative spéciale (RAS) de Hong Kong.<sup>c</sup> Le Protocole s’applique aux Îles Féroé et au Groenland.<sup>d</sup> Le Protocole ne s’applique pas au Tokélaou.<sup>e</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 [^1]: Art. 1 al. 1 de l’AF du 24 mars 2006 (RO 2006 5437)
 [^2]: RS 0.107
