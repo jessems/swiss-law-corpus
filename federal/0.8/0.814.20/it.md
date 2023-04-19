@@ -4,8 +4,8 @@ sr: "0.814.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/835_835_835"
 title: "Convenzione del 17 marzo 1992 sulla protezione e l'utilizzazione dei corsi d'acqua transfrontalieri e dei laghi internazionali (con All.)"
 lang: "it"
-version: "2020-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/835_835_835/20200706/it/xml/fedlex-data-admin-ch-eli-cc-1997-835_835_835-20200706-it-xml-2.xml"
+version: "2023-04-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/835_835_835/20230420/it/xml/fedlex-data-admin-ch-eli-cc-1997-835_835_835-20230420-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione<br>sulla protezione e l’utilizzazione dei corsi d’acqua<br>trans
 
 Conclusa a Helsinki 17 marzo 1992<br>Approvata dall’Assemblea federale il 2 giugno 1994[^1]<br>Ratificata dalla Svizzera con strumento depositato il 23 maggio 1995<br>Entrata in vigore per la Svizzera il 6 ottobre 1996
 
-(Stato 6 luglio 2020)
+(Stato 20 aprile 2023)
 
 Preambolo
 
@@ -444,26 +444,30 @@ Annesso IV
 
 18. Ogni controversia tra le Parti riguardo all’interpretazione o all’esecuzione del lodo arbitrale può essere sottoposta da una delle Parti al Tribunale arbitrale che ha reso la sentenza oppure, se quest’ultimo non può esserne investito, ad un altro Tribunale costituito a tal fine nella stessa maniera del primo.
 
-Campo d’applicazione il 6 luglio 2020
+Campo d’applicazione il 20 aprile 2023
 
 | Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania <sup>a</sup> | 5 gennaio | 1994 | 6 ottobre | 1996 |
-| Austria<sup>* a</sup> | 25 luglio | 1996 | 23 ottobre | 1996 |
+| Austria<sup>*</sup><sup>a</sup> | 25 luglio | 1996 | 23 ottobre | 1996 |
 | Azerbaigian <sup>a</sup> | 3 agosto | 2000 A | 1° novembre | 2000 |
-| Belarus | 29 maggio | 2003 A | 27 agosto | 2003 |
+| Belarus <sup>a</sup> | 29 maggio | 2003 A | 27 agosto | 2003 |
 | Belgio <sup>a</sup> | 8 novembre | 2000 | 6 febbraio | 2001 |
 | Bosnia e Erzegovina <sup>a</sup> | 3 dicembre | 2009 A | 3 marzo | 2010 |
 | Bulgaria <sup>a</sup> | 28 ottobre | 2003 | 27 gennaio | 2004 |
+| Camerun <sup>a</sup> | 1° novembre | 2022 A | 30 gennaio | 2023 |
 | Ceca, Repubblica <sup>a</sup> | 12 giugno | 2000 A | 10 settembre | 2000 |
-| Ciad | 22 febbraio | 2018 A | 23 maggio | 2018 |
+| Ciad <sup>a</sup> | 22 febbraio | 2018 A | 23 maggio | 2018 |
 | Croazia <sup>a</sup> | 8 luglio | 1996 A | 6 ottobre | 1996 |
-| Danimarca<sup>*</sup> <sup>a</sup> <sup>b</sup> | 28 maggio | 1997 | 26 agosto | 1997 |
+| Danimarca<sup>*</sup> <sup>a</sup> | 28 maggio | 1997 | 26 agosto | 1997 |
 | Estonia <sup>a</sup> | 16 giugno | 1995 | 6 ottobre | 1996 |
 | Finlandia <sup>a</sup> | 21 febbraio | 1996 | 6 ottobre | 1996 |
 | Francia<sup>*</sup> <sup>a</sup> | 30 giugno | 1998 | 28 settembre | 1998 |
 | Germania<sup>*</sup> <sup>a</sup> | 30 gennaio | 1995 | 6 ottobre | 1996 |
-| Grecia | 6 settembre | 1996 | 5 dicembre | 1996 |
+| Ghana <sup>a</sup> | 22 giugno | 2020 A | 20 settembre | 2020 |
+| Grecia <sup>a</sup> | 6 settembre | 1996 | 5 dicembre | 1996 |
+| Guinea-Bissau <sup>a</sup> | 14 giugno | 2021 A | 12 settembre | 2021 |
+| Iraq <sup>a</sup> | 24 marzo | 2023 A | 22 giugno | 2023 |
 | Italia <sup>a</sup> | 23 maggio | 1996 | 6 ottobre | 1996 |
 | Kazakstan <sup>a</sup> | 11 gennaio | 2001 A | 11 aprile | 2001 |
 | Lettonia <sup>a</sup> | 10 dicembre | 1996 | 10 marzo | 1997 |
@@ -473,28 +477,29 @@ Campo d’applicazione il 6 luglio 2020
 | Macedonia del Nord <sup>a</sup> | 28 luglio | 2015 A | 26 ottobre | 2015 |
 | Moldova <sup>a</sup> | 4 gennaio | 1994 A | 6 ottobre | 1996 |
 | Montenegro <sup>a</sup> | 23 giugno | 2014 A | 21 settembre | 2014 |
+| Nigeria <sup>a</sup> | 22 marzo | 2023 A | 20 giugno | 2023 |
 | Norvegia <sup>a</sup> | 1° aprile | 1993 | 6 ottobre | 1996 |
-| Paesi Bassi<sup>*a c</sup> | 14 marzo | 1995 | 6 ottobre | 1996 |
+| Paesi Bassi<sup>*</sup> <sup>a</sup> <sup>b</sup> | 14 marzo | 1995 | 6 ottobre | 1996 |
 | Polonia <sup>a</sup> | 15 marzo | 2000 | 13 giugno | 2000 |
 | Portogallo <sup>a</sup> | 9 dicembre | 1994 | 6 ottobre | 1996 |
 | Romania <sup>a</sup> | 31 maggio | 1995 | 6 ottobre | 1996 |
-| Russia | 2 novembre | 1993 | 6 ottobre | 1996 |
-| Senegal | 31 agosto | 2018 A | 29 novembre | 2018 |
-| Serbia <sup>a</sup> | 27 agosto | 2010 A | 25 novembre | 2010 |
-| Slovacchia | 7 luglio | 1999 A | 5 ottobre | 1999 |
+| Russia <sup>a</sup> | 2 novembre | 1993 | 6 ottobre | 1996 |
+| Senegal <sup>a</sup> | 31 agosto | 2018 A | 29 novembre | 2018 |
+| Serbia<sup>*</sup><sup>a</sup> | 27 agosto | 2010 A | 25 novembre | 2010 |
+| Slovacchia <sup>a</sup> | 7 luglio | 1999 A | 5 ottobre | 1999 |
 | Slovenia <sup>a</sup> | 13 aprile | 1999 A | 12 luglio | 1999 |
 | Spagna<sup>*</sup> <sup>a</sup> | 16 febbraio | 2000 | 16 maggio | 2000 |
 | Svezia <sup>a</sup> | 5 agosto | 1993 | 6 ottobre | 1996 |
-| Svizzera<sup>a</sup> | 23 maggio | 1995 | 6 ottobre | 1996 |
+| Svizzera <sup>a</sup> | 23 maggio | 1995 | 6 ottobre | 1996 |
+| Togo <sup>a</sup> | 28 settembre | 2021 A | 27 dicembre | 2021 |
 | Turkmenistan | 29 agosto | 2012 A | 27 novembre | 2012 |
 | Ucraina <sup>a</sup> | 8 ottobre | 1999 A | 6 gennaio | 2000 |
 | Ungheria <sup>a</sup> | 2 settembre | 1994 | 6 ottobre | 1996 |
-| Unione europea | 14 settembre | 1995 | 6 ottobre | 1996 |
+| Unione europea (UE) <sup>a</sup> | 14 settembre | 1995 | 6 ottobre | 1996 |
 | Uzbekistan <sup>a</sup> | 4 settembre | 2007 A | 3 dicembre | 2007 |
-| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): https://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 | <sup>a</sup> Questo Stato partecipante ha accettato la dec. III/1 del 28 nov. 2003 (emendamento agli art. 25 e 26). |  |  |  |  |
-| <sup>b</sup> L’emendamento non vale né per le isole Faeröer né per la Groenlandia. |  |  |  |  |
-| <sup>c</sup>Al Regno in Europa. |  |  |  |  |
+| <sup>b</sup> Al Regno in Europa. |  |  |  |  |
 
 [^1]: RU 1997 834
 [^2]: Introdotto dalla Dec. n. III/1 del 28 nov. 2003, in vigore dal 6 feb. 2013 (RU 2013 377).

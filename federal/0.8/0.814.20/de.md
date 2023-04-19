@@ -4,8 +4,8 @@ sr: "0.814.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/835_835_835"
 title: "Übereinkommen vom 17. März 1992 zum Schutz und zur Nutzung grenzüberschreitender Wasserläufe und internationaler Seen (mit Anhängen)"
 lang: "de"
-version: "2020-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/835_835_835/20200706/de/xml/fedlex-data-admin-ch-eli-cc-1997-835_835_835-20200706-de-xml-2.xml"
+version: "2023-04-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/835_835_835/20230420/de/xml/fedlex-data-admin-ch-eli-cc-1997-835_835_835-20230420-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS **1997** 835; BBl **1994** I 261
 
 Abgeschlossen in Helsinki am 17. März 1992 <br>Von der Bundesversammlung genehmigt am 2. Juni 1994[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 23. Mai 1995 <br>In Kraft getreten für die Schweiz am 6. Oktober 1996
 
-(Stand am 6. Juli 2020)
+(Stand am 20. April 2023)
 
 Präambel
 
@@ -35,11 +35,11 @@ in lobender Anerkennung der bereits von den ECE-Regierungen unternommenen Anstre
 
 unter Hinweis auf die diesbezüglichen Bestimmungen und Grundsätze der Erklärung der Konferenz von Stockholm über die menschliche Umwelt, der Schlussakte der Konferenz über Sicherheit und Zusammenarbeit in Europa (KSZE), der Schlussdokumente des Treffens der Vertreter der KSZE-Teilnehmerstaaten in Madrid und Wien sowie der regionalen Strategie für Umweltschutz und rationelle Nutzung der natürlichen Ressourcen in den ECE-Mitgliedsländern für den Zeitraum bis zum Jahr 2000 und darüber hinaus,
 
-eingedenk der Rolle der Wirtschaftskommission der Vereinten Nationen für Europa bei der Förderung der internationalen Zusammenarbeit zur Vermeidung, Kontrolle und Verringerung der grenzüberschreitenden Wasserverschmutzung sowie zur dauerhaften Nutzung von grenzüberschreitenden Gewässern und in diesem Zusammenhang unter Hinweis auf die ECE-Erklärung zum Verfahren für die Vermeidung und Kontrolle der Gewässerverschmutzung, einschliesslich der grenzüberschreitenden Verschmutzung, die ECE-Erklärung zum Verfahren für eine rationelle Verwendung von Wasser, die ECE-Grundsätze in bezug auf die Zusammenarbeit auf dem Gebiet grenzüberschreitender Gewässer, die ECE-Charta zur Grundwasserbewirtschaftung und den Verhaltenskodex bei unfallbedingter Verschmutzung grenzüberschreitender Binnengewässer,
+eingedenk der Rolle der Wirtschaftskommission der Vereinten Nationen für Europa bei der Förderung der internationalen Zusammenarbeit zur Vermeidung, Kontrolle und Verringerung der grenzüberschreitenden Wasserverschmutzung sowie zur dauerhaften Nutzung von grenzüberschreitenden Gewässern und in diesem Zusammenhang unter Hinweis auf die ECE-Erklärung zum Verfahren für die Vermeidung und Kontrolle der Gewässerverschmutzung, einschliesslich der grenzüberschreitenden Verschmutzung, die ECE-Erklärung zum Verfahren für eine rationelle Verwendung von Wasser, die ECE-Grundsätze in Bezug auf die Zusammenarbeit auf dem Gebiet grenzüberschreitender Gewässer, die ECE-Charta zur Grundwasserbewirtschaftung und den Verhaltenskodex bei unfallbedingter Verschmutzung grenzüberschreitender Binnengewässer,
 
 unter Bezugnahme auf die von der Wirtschaftskommission für Europa während ihrer 42. und 44. Tagung gefassten Beschlüsse I (42) und I (44) sowie auf das Ergebnis des KSZE-Treffens zum Schutz der Umwelt (Sofia, Bulgarien, 16. Oktober bis 3. November 1989),
 
-unter Betonung der Tatsache, dass die Zusammenarbeit zwischen den Mitgliedsländern in bezug auf den Schutz und die Nutzung grenzüberschreitender Gewässer in erster Linie durch Abkommen zwischen den an dasselbe Gewässer angrenzenden Ländern erfolgen soll, insbesondere in den Fällen, in denen solche Abkommen bisher noch nicht abgeschlossen werden konnten –
+unter Betonung der Tatsache, dass die Zusammenarbeit zwischen den Mitgliedsländern in Bezug auf den Schutz und die Nutzung grenzüberschreitender Gewässer in erster Linie durch Abkommen zwischen den an dasselbe Gewässer angrenzenden Ländern erfolgen soll, insbesondere in den Fällen, in denen solche Abkommen bisher noch nicht abgeschlossen werden konnten –
 
 sind wie folgt übereingekommen:
 
@@ -144,14 +144,14 @@ Die Bestimmungen dieses Übereinkommens wirken sich nicht auf die Rechte oder di
 
 ###### Art. 9 Bilaterale und multilaterale Zusammenarbeit
 
-<sup>1.</sup> Die Anrainerstaaten gehen auf der Grundlage der Gleichberechtigung und Gegenseitigkeit bilaterale oder multilaterale Abkommen oder andere Vereinbarungen ein, soweit diese noch nicht bestehen, oder passen, soweit notwendig, bereits vorhandene Abkommen oder Vereinbarungen dahingehend an, dass Widersprüche zu den Grundprinzipien dieses Übereinkommens ausgeräumt werden, um so ihre gegenseitigen Beziehungen und ihr Verhalten in bezug auf die Vermeidung, Kontrolle und Verringerung grenzüberschreitender Beeinträchtigungen festzulegen. Die Anrainerstaaten legen das Einzugsgebiet oder Teile dieses Einzugsgebietes, in welchem die Zusammenarbeit stattfinden soll, fest. Diese Abkommen oder Vereinbarungen umfassen die diesbezüglichen und durch dieses Übereinkommen abgedeckten Themen sowie alle weiteren Bereiche, in welchen die Anrainerstaaten eine Zusammenarbeit für notwendig halten.
+<sup>1.</sup> Die Anrainerstaaten gehen auf der Grundlage der Gleichberechtigung und Gegenseitigkeit bilaterale oder multilaterale Abkommen oder andere Vereinbarungen ein, soweit diese noch nicht bestehen, oder passen, soweit notwendig, bereits vorhandene Abkommen oder Vereinbarungen dahingehend an, dass Widersprüche zu den Grundprinzipien dieses Übereinkommens ausgeräumt werden, um so ihre gegenseitigen Beziehungen und ihr Verhalten in Bezug auf die Vermeidung, Kontrolle und Verringerung grenzüberschreitender Beeinträchtigungen festzulegen. Die Anrainerstaaten legen das Einzugsgebiet oder Teile dieses Einzugsgebietes, in welchem die Zusammenarbeit stattfinden soll, fest. Diese Abkommen oder Vereinbarungen umfassen die diesbezüglichen und durch dieses Übereinkommen abgedeckten Themen sowie alle weiteren Bereiche, in welchen die Anrainerstaaten eine Zusammenarbeit für notwendig halten.
 
 <sup>2.</sup>
 
 Die in Absatz 1 dieses Artikels erwähnten Abkommen und Vereinbarungen sehen die Einrichtung gemeinsamer Gremien vor. Die Aufgabe dieser gemeinsamen Gremien umfasst unter anderem und unbeschadet diesbezüglich bereits vorhandener Abkommen oder Vereinbarungen folgende Teilaufgaben:
 
 - a) Sammlung, Zusammenstellung und Auswertung von Daten, um so die vermutlich zu grenzüberschreitenden Beeinträchtigungen führenden Verschmutzungsquellen feststellen zu können;
-- b) Ausarbeitung gemeinsamer Überwachungsprogramme in bezug auf die Wasserqualität und Wassermenge;
+- b) Ausarbeitung gemeinsamer Überwachungsprogramme in Bezug auf die Wasserqualität und Wassermenge;
 - c) Erstellung von Verzeichnissen und Austausch von Informationen über Verschmutzungsquellen nach Absatz 2 Buchstabe a) dieses Artikels;
 - d) Ausarbeitung von Emissionsgrenzwerten für Abwasser und die Bewertung der Effektivität der Kontrollprogramme;
 - e) Ausarbeitung gemeinsamer Wasserqualitätsziele und -kriterien mit Bezug auf die Bestimmungen des Artikels 3 Absatz 3 dieses Übereinkommens und Vorschlag diesbezüglicher Massnahmen zur Aufrechterhaltung und gegebenenfalls Verbesserung der vorhandenen Wasserqualität;
@@ -159,7 +159,7 @@ Die in Absatz 1 dieses Artikels erwähnten Abkommen und Vereinbarungen sehen die
 - g) Einsetzung von Alarm- und Warnverfahren;
 - h) Erfüllung der Funktion eines Forums für den Austausch von Informationen über gegenwärtige und geplante Nutzungen von Wasser und Einrichtungen, durch welche wahrscheinlich grenzüberschreitende Beeinträchtigungen verursacht werden;
 - i) Förderung der Zusammenarbeit und des Austausches von Informationen über die beste verfügbare Technologie nach Artikel 13 dieses Übereinkommens sowie Unterstützung der Zusammenarbeit in wissenschaftlichen Forschungsprogrammen;
-- j) Teilnahme an der Durchführung von Umweltverträglichkeitsprüfungen in bezug auf grenzüberschreitende Gewässer gemäss den entsprechenden internationalen Bestimmungen.
+- j) Teilnahme an der Durchführung von Umweltverträglichkeitsprüfungen in Bezug auf grenzüberschreitende Gewässer gemäss den entsprechenden internationalen Bestimmungen.
 
 <sup>3.</sup> Wenn ein Küstenstaat, der Vertragspartei dieses Übereinkommens ist, direkt und beträchtlich von grenzüberschreitenden Beeinträchtigungen betroffen ist, so können die Anrainerstaaten diesen Küstenstaat nach allgemeiner Zustimmung dazu auffordern, sich in angemessener Weise an den Aktivitäten multilateraler, von den Vertragsparteien, die Anrainerstaaten an solchen grenzüberschreitenden Gewässern sind, eingerichteter gemeinsamer Gremien zu beteiligen.
 
@@ -240,7 +240,7 @@ Die Anrainerstaaten stellen sicher, dass Informationen über die Beschaffenheit 
 
 <sup>2.</sup> Auf ihren Tagungen überprüfen die Vertragsparteien laufend die Umsetzung dieses Übereinkommens und aus diesem Grund
 
-- a) überprüfen sie die Verfahren und methodischen Ansätze der Vertragsparteien zum Schutz und zur Nutzung grenzüberschreitender Gewässer in bezug auf die weitere Verbesserung des Schutzes und der Nutzung der grenzüberschreitenden Gewässer;
+- a) überprüfen sie die Verfahren und methodischen Ansätze der Vertragsparteien zum Schutz und zur Nutzung grenzüberschreitender Gewässer in Bezug auf die weitere Verbesserung des Schutzes und der Nutzung der grenzüberschreitenden Gewässer;
 - b) tauschen sie Informationen aus über die im Zusammenhang mit dem Abschluss und der Umsetzung bilateraler und multilateraler Abkommen oder anderer Vereinbarungen zum Schutz und zur Nutzung grenzüberschreitender Gewässer, bezüglich deren eine oder mehrere Vertragsparteien Anrainerstaaten sind, gesammelte Erfahrung;
 - c) erbitten sie gegebenenfalls die Dienste der diesbezüglichen ECE-Gremien sowie anderer zuständiger internationaler Gremien und fachlicher Ausschüsse bei allen Aspekten im Zusammenhang mit der Erfüllung des Zwecks dieses Übereinkommens;
 - d) beraten sie auf ihrer ersten Tagung über Verfahrensregeln für ihre Tagungen und nehmen diese an;
@@ -281,7 +281,7 @@ Die Anhänge zu diesem Übereinkommen bilden einen Bestandteil dieses Übereinko
 
 <sup>2.</sup>
 
-Bei Unterzeichnung, Ratifikation, Annahme, Genehmigung oder Beitritt zu diesem Übereinkommen oder zu jedem späteren Zeitpunkt kann eine Vertragspartei dem Depositar schriftlich erklären, dass sie für eine nicht nach Absatz 1 dieses Artikels beigelegte Streitigkeit eine oder beide der folgenden Möglichkeiten der Streitschlichtung als verpflichtend in bezug auf jede andere Vertragspartei ansieht, welche dieselbe Verpflichtung eingeht:
+Bei Unterzeichnung, Ratifikation, Annahme, Genehmigung oder Beitritt zu diesem Übereinkommen oder zu jedem späteren Zeitpunkt kann eine Vertragspartei dem Depositar schriftlich erklären, dass sie für eine nicht nach Absatz 1 dieses Artikels beigelegte Streitigkeit eine oder beide der folgenden Möglichkeiten der Streitschlichtung als verpflichtend in Bezug auf jede andere Vertragspartei ansieht, welche dieselbe Verpflichtung eingeht:
 
 - a) Verweisung der Streitigkeit an den Internationalen Gerichtshof;
 - b) Schiedsverfahren entsprechend dem in Anhang IV festgelegten Verfahren.
@@ -308,7 +308,7 @@ In der Beitrittsurkunde erklärt der betreffende Staat, dass sein Beitritt zum �
 
 4.[^3] Jede in Artikel 23 genannte Organisation, die Vertragspartei dieses Übereinkommens wird, ohne dass einer ihrer Mitgliedstaaten Vertragspartei ist, unterliegt allen Verpflichtungen aus diesem Übereinkommen. In den Fällen, in denen ein oder mehrere Mitgliedstaaten dieser Organisation Vertragsparteien dieses Übereinkommens sind, entscheiden die Organisation und ihre Mitgliedstaaten über ihre jeweilige Verantwortlichkeit für die Erfüllung ihrer Verpflichtungen aus diesem Übereinkommen. In solchen Fällen sind die Organisation und die Mitgliedstaaten nicht dazu berechtigt, ihre Rechte nach diesem Übereinkommen gleichzeitig auszuüben.
 
-5.[^4] In ihren Ratifizierungs-, Annahme-, Genehmigungs- oder Beitrittsurkunden geben die in Artikel 23 genannten Organisationen zur regionalen Wirtschaftsintegration den Umfang ihrer Zuständigkeit in bezug auf Angelegenheiten an, die durch dieses Übereinkommen geregelt werden. Diese Organisationen informieren den Depositar auch über jede wesentliche Veränderung im Umfang ihrer Zuständigkeit.
+5.[^4] In ihren Ratifizierungs-, Annahme-, Genehmigungs- oder Beitrittsurkunden geben die in Artikel 23 genannten Organisationen zur regionalen Wirtschaftsintegration den Umfang ihrer Zuständigkeit in Bezug auf Angelegenheiten an, die durch dieses Übereinkommen geregelt werden. Diese Organisationen informieren den Depositar auch über jede wesentliche Veränderung im Umfang ihrer Zuständigkeit.
 
 ###### Art. 26 Inkrafttreten
 
@@ -336,7 +336,7 @@ Anhang I
 
 # Definition des Begriffs «Beste verfügbare Technologie»
 
-1. Unter dem Begriff «beste verfügbare Technologie» ist der neueste Stand in der Entwicklung von Verfahren, Einrichtungen oder Betriebsmethoden zu verstehen, welche die praktische Eignung einer bestimmten Massnahme zur Begrenzung von Ableitungen, Emissionen und Abfall anzeigen. Bei der Prüfung der Frage, ob miteinander in Zusammenhang stehende Verfahren, Einrichtungen und Betriebsmethoden die beste verfügbare Technologie im allgemeinen oder in speziellen Fällen darstellen, sollten insbesondere folgende Punkte berücksichtigt werden:
+1. Unter dem Begriff «beste verfügbare Technologie» ist der neueste Stand in der Entwicklung von Verfahren, Einrichtungen oder Betriebsmethoden zu verstehen, welche die praktische Eignung einer bestimmten Massnahme zur Begrenzung von Ableitungen, Emissionen und Abfall anzeigen. Bei der Prüfung der Frage, ob miteinander in Zusammenhang stehende Verfahren, Einrichtungen und Betriebsmethoden die beste verfügbare Technologie im Allgemeinen oder in speziellen Fällen darstellen, sollten insbesondere folgende Punkte berücksichtigt werden:
 
 - a) vergleichbare Verfahren, Einrichtungen oder Betriebsmethoden, die in jüngster Zeit erfolgreich getestet wurden;
 - b) technische Fortschritte und Erneuerungen in den wissenschaftlichen Erkenntnissen und im wissenschaftlichen Verständnis;
@@ -386,7 +386,7 @@ Bei den Qualitätszielen und -kriterien für Gewässer ist bzw. sind
 - a) das Ziel der Erhaltung und gegebenenfalls Verbesserung der vorhandenen Wasserqualität zu berücksichtigen;
 - b) auf die Verringerung der durchschnittlichen Schadstoffbelastung (insbesondere durch gefährliche Stoffe) während eines bestimmten Zeitraums bis zu einem bestimmten Grad abzuzielen;
 - c) die spezifischen Wasserqualitätsbedingungen (Rohwasser für Trinkzwecke, Bewässerung usw.) zu berücksichtigen;
-- d) die spezifischen Bedingungen in bezug auf empfindliche und besonders geschützte Gewässer und deren Umgebung, z. B. Seen und Grundwasservorräte, zu berücksichtigen;
+- d) die spezifischen Bedingungen in Bezug auf empfindliche und besonders geschützte Gewässer und deren Umgebung, z. B. Seen und Grundwasservorräte, zu berücksichtigen;
 - e) die Anwendung ökologischer Klassifizierungsmethoden und chemischer Verzeichnisse für die mittel- und langfristige Prüfung der Erhaltung und Verbesserung der Wasserqualität als Grundlage heranzuziehen;
 - f) das Mass, bis zu welchem die Ziele erreicht werden, und die zusätzlichen Schutzmassnahmen auf der Grundlage von Emissionsgrenzwerten, die im Einzelfall notwendig sind, zu berücksichtigen.
 
@@ -435,54 +435,60 @@ indem sie alle ihnen zur Verfügung stehenden Mittel nutzen.
 
 18. Jede sich zwischen den Vertragsparteien aufgrund der Auslegung oder der Ausführung des Schiedsspruchs ergebende Streitigkeit kann von jeder Partei dem Schiedsgericht, welches den Schiedsspruch aussprach, vorgelegt werden oder kann, wenn dieses Schiedsgericht nicht zur Verfügung steht, einem für diesen Zweck in derselben Art und Weise eingesetzten Gericht vorgelegt werden.
 
-Geltungsbereich am 6. Juli 2020
+Geltungsbereich am 20. April 2023
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
-| Albanien<sup>a</sup> | 5. Januar | 1994 | 6. Oktober | 1996 |
-| Aserbaidschan<sup>a</sup> | 3. August | 2000 B | 1. November | 2000 |
-| Belarus | 29. Mai | 2003 B | 27. August | 2003 |
-| Belgien<sup>a</sup> | 8. November | 2000 | 6. Februar | 2001 |
-| Bosnien und Herzegowina<sup>a</sup> | 3. Dezember | 2009 B | 3. März | 2010 |
-| Bulgarien<sup>a</sup> | 28. Oktober | 2003 | 27. Januar | 2004 |
-| Dänemark*<sup>a</sup> <sup>b</sup> | 28. Mai | 1997 | 26. August | 1997 |
-| Deutschland*<sup>a</sup> | 30. Januar | 1995 | 6. Oktober | 1996 |
-| Estland<sup>a</sup> | 16. Juni | 1995 | 6. Oktober | 1996 |
-| Europäische Union | 14. September | 1995 | 6. Oktober | 1996 |
-| Finnland<sup>a</sup> | 21. Februar | 1996 | 6. Oktober | 1996 |
-| Frankreich*<sup>a</sup> | 30. Juni | 1998 | 28. September | 1998 |
-| Griechenland | 6. September | 1996 | 5. Dezember | 1996 |
-| Italien<sup>a</sup> | 23. Mai | 1996 | 6. Oktober | 1996 |
-| Kasachstan<sup>a</sup> | 11. Januar | 2001 B | 11. April | 2001 |
-| Kroatien<sup>a</sup> | 8. Juli | 1996 B | 6. Oktober | 1996 |
-| Lettland<sup>a</sup> | 10. Dezember | 1996 | 10. März | 1997 |
-| Liechtenstein*<sup>a</sup> | 19. November | 1997 B | 17. Februar | 1998 |
-| Litauen*<sup>a</sup> | 28. April | 2000 | 27. Juli | 2000 |
-| Luxemburg<sup>a</sup> | 7. Juni | 1994 | 6. Oktober | 1996 |
-| Moldau<sup>a</sup> | 4. Januar | 1994 B | 6. Oktober | 1996 |
-| Montenegro<sup>a</sup> | 23. Juni | 2014 B | 21. September | 2014 |
-| Niederlande*<sup>a</sup> <sup>c</sup> | 14. März | 1995 | 6. Oktober | 1996 |
+| Albanien <sup>a</sup> | 5. Januar | 1994 | 6. Oktober | 1996 |
+| Aserbaidschan <sup>a</sup> | 3. August | 2000 B | 1. November | 2000 |
+| Belarus <sup>a</sup> | 29. Mai | 2003 B | 27. August | 2003 |
+| Belgien <sup>a</sup> | 8. November | 2000 | 6. Februar | 2001 |
+| Bosnien und Herzegowina <sup>a</sup> | 3. Dezember | 2009 B | 3. März | 2010 |
+| Bulgarien <sup>a</sup> | 28. Oktober | 2003 | 27. Januar | 2004 |
+| Dänemark* <sup>a</sup> | 28. Mai | 1997 | 26. August | 1997 |
+| Deutschland* <sup>a</sup> | 30. Januar | 1995 | 6. Oktober | 1996 |
+| Estland <sup>a</sup> | 16. Juni | 1995 | 6. Oktober | 1996 |
+| Europäische Union (EU)<sup>a</sup> | 14. September | 1995 | 6. Oktober | 1996 |
+| Finnland <sup>a</sup> | 21. Februar | 1996 | 6. Oktober | 1996 |
+| Frankreich* <sup>a</sup> | 30. Juni | 1998 | 28. September | 1998 |
+| Ghana <sup>a</sup> | 22. Juni | 2020 B | 20. September | 2020 |
+| Griechenland <sup>a</sup> | 6. September | 1996 | 5. Dezember | 1996 |
+| Guinea-Bissau <sup>a</sup> | 14. Juni | 2021 B | 12. September | 2021 |
+| Italien <sup>a</sup> | 23. Mai | 1996 | 6. Oktober | 1996 |
+| Irak <sup>a</sup> | 24. März | 2023 B | 22. Juni | 2023 |
+| Kamerun <sup>a</sup> | 1. November | 2022 B | 30. Januar | 2023 |
+| Kasachstan <sup>a</sup> | 11. Januar | 2001 B | 11. April | 2001 |
+| Kroatien <sup>a</sup> | 8. Juli | 1996 B | 6. Oktober | 1996 |
+| Lettland <sup>a</sup> | 10. Dezember | 1996 | 10. März | 1997 |
+| Liechtenstein* <sup>a</sup> | 19. November | 1997 B | 17. Februar | 1998 |
+| Litauen* <sup>a</sup> | 28. April | 2000 | 27. Juli | 2000 |
+| Luxemburg <sup>a</sup> | 7. Juni | 1994 | 6. Oktober | 1996 |
+| Moldau <sup>a</sup> | 4. Januar | 1994 B | 6. Oktober | 1996 |
+| Montenegro <sup>a</sup> | 23. Juni | 2014 B | 21. September | 2014 |
+| Niederlande* <sup>a b</sup> | 14. März | 1995 | 6. Oktober | 1996 |
+| Nigeria <sup>a</sup> | 22. März | 2023 B | 20. Juni | 2023 |
 | Nordmazedonien <sup>a</sup> | 28. Juli | 2015 B | 26. Oktober | 2015 |
-| Norwegen<sup>a</sup> | 1. April | 1993 | 6. Oktober | 1996 |
-| Österreich*<sup>a</sup> | 25. Juli | 1996 | 23. Oktober | 1996 |
-| Polen<sup>a</sup> | 15. März | 2000 | 13. Juni | 2000 |
-| Portugal<sup>a</sup> | 9. Dezember | 1994 | 6. Oktober | 1996 |
-| Rumänien<sup>a</sup> | 31. Mai | 1995 | 6. Oktober | 1996 |
-| Russland | 2. November | 1993 | 6. Oktober | 1996 |
-| Schweden<sup>a</sup> | 5. August | 1993 | 6. Oktober | 1996 |
-| Schweiz<sup>a</sup> | 23. Mai | 1995 | 6. Oktober | 1996 |
-| Senegal | 31. August | 2018 B | 29. November | 2018 |
-| Serbien <sup>a</sup> | 27. August | 2010 B | 25. November | 2010 |
-| Slowakei | 7. Juli | 1999 B | 5. Oktober | 1999 |
-| Slowenien<sup>a</sup> | 13. April | 1999 B | 12. Juli | 1999 |
-| Spanien*<sup>a</sup> | 16. Februar | 2000 | 16. Mai | 2000 |
-| Tschad | 22. Februar | 2018 B | 23. Mai | 2018 |
-| Tschechische Republik<sup>a</sup> | 12. Juni | 2000 B | 10. September | 2000 |
+| Norwegen <sup>a</sup> | 1. April | 1993 | 6. Oktober | 1996 |
+| Österreich* <sup>a</sup> | 25. Juli | 1996 | 23. Oktober | 1996 |
+| Polen <sup>a</sup> | 15. März | 2000 | 13. Juni | 2000 |
+| Portugal <sup>a</sup> | 9. Dezember | 1994 | 6. Oktober | 1996 |
+| Rumänien <sup>a</sup> | 31. Mai | 1995 | 6. Oktober | 1996 |
+| Russland <sup>a</sup> | 2. November | 1993 | 6. Oktober | 1996 |
+| Schweden <sup>a</sup> | 5. August | 1993 | 6. Oktober | 1996 |
+| Schweiz <sup>a</sup> | 23. Mai | 1995 | 6. Oktober | 1996 |
+| Senegal <sup>a</sup> | 31. August | 2018 B | 29. November | 2018 |
+| Serbien* <sup>a</sup> | 27. August | 2010 B | 25. November | 2010 |
+| Slowakei <sup>a</sup> | 7. Juli | 1999 B | 5. Oktober | 1999 |
+| Slowenien <sup>a</sup> | 13. April | 1999 B | 12. Juli | 1999 |
+| Spanien* <sup>a</sup> | 16. Februar | 2000 | 16. Mai | 2000 |
+| Togo <sup>a</sup> | 28. September | 2021 B | 27. Dezember | 2021 |
+| Tschad <sup>a</sup> | 22. Februar | 2018 B | 23. Mai | 2018 |
+| Tschechische Republik <sup>a</sup> | 12. Juni | 2000 B | 10. September | 2000 |
 | Turkmenistan | 29. August | 2012 B | 27. November | 2012 |
-| Ukraine<sup>a</sup> | 8. Oktober | 1999 B | 6. Januar | 2000 |
-| Ungarn<sup>a</sup> | 2. September | 1994 | 6. Oktober | 1996 |
-| Usbekistan<sup>a</sup> | 4. September | 2007 B | 3. Dezember | 2007 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Dieser Vertragsstaat hat den Beschluss III/1 vom 28. November 2003 angenommen (Änderung der Artikel 25 und 26 des Übereinkommens).<sup>b</sup> Die Änderung gilt nicht für die Färöer und Grönland.<sup>c</sup> Für das Königreich in Europa. |  |  |  |  |
+| Ukraine <sup>a</sup> | 8. Oktober | 1999 B | 6. Januar | 2000 |
+| Ungarn <sup>a</sup> | 2. September | 1994 | 6. Oktober | 1996 |
+| Usbekistan <sup>a</sup> | 4. September | 2007 B | 3. Dezember | 2007 |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: <br>http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, <br>3003 Bern, bezogen werden.<sup>a</sup> Dieser Vertragsstaat hat den Beschluss III/1 vom 28. November 2003 angenommen <br>(Änderung der Artikel 25 und 26 des Übereinkommens).<sup>b</sup> Für das Königreich in Europa. |  |  |  |  |
 
 [^1]: AS 1997 834
 [^2]: Eingefügt durch Beschluss III/1 vom 28. Nov. 2003, in Kraft seit 6. Febr. 2013 (AS 2013 377).
