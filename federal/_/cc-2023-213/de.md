@@ -1,0 +1,48 @@
+---
+jurisdiction: "CH"
+eli: "https://fedlex.data.admin.ch/eli/cc/2023/213"
+title: "Notenaustausch vom 11. August 2021 zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Verordnung (EU) 2021/1150 zur Änderung der Verordnungen (EU) 2018/1862 und (EU) 2019/818 hinsichtlich der Festlegung der Bedingungen für den Zugang zu anderen EU-Informationssystemen für die Zwecke des Europäischen Reiseinformations- und -genehmigungssystems (Weiterentwicklung des Schengen-Besitzstands)"
+lang: "de"
+version: "2023-04-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/213/20230421/de/xml/fedlex-data-admin-ch-eli-cc-2023-213-20230421-de-xml-3.xml"
+format: "akn"
+---
+
+0.362.381.017
+
+<sup></sup>AS **2023** 213; BBl **2022** 1449
+
+Notenaustausch vom 11. August 2021<br>zwischen der Schweiz und der Europäischen Union betreffend die Übernahme der Verordnung (EU) 2021/1150 zur Änderung der Verordnungen (EU) 2018/1862 und (EU) 2019/818 hinsichtlich der Festlegung der Bedingungen für den Zugang zu anderen EU‑Informationssystemen für die Zwecke des Europäischen Reiseinformations- und -genehmigungssystems<br>(Weiterentwicklung des Schengen-Besitzstands)
+
+Von der Bundesversammlung genehmigt am 16. Dezember 2022[^1] <br>In Kraft getreten am 21. April 2023
+
+(Stand am 21. April 2023)
+
+Übersetzung
+
+| Mission der Schweiz <br>bei der Europäischen Union | Brüssel, den 11. August 2021 Generalsekretariat <br>des Rates der Europäischen Union<br>Generaldirektion <br>Justiz und Inneres Brüssel |
+|---|---|
+
+Die Mission der Schweiz bei der Europäischen Union entbietet dem Generalsekretariat des Rates der Europäischen Union ihre Empfehlung und beehrt sich, mit Bezug auf die Notifikation des Rates vom 29. Juni 2021, die erstellt worden ist gestützt auf Artikel 7 Absatz 2 Buchstabe a erster Satz des Abkommens zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands (nachfolgend: Assoziierungsabkommen), das am 26. Oktober 2004[^2] in Luxemburg unterzeichnet worden ist, den Empfang dieser Notifikation zu bestätigen. Letztere hat folgenden Inhalt:
+
+«In Übereinstimmung mit Artikel 7 Absatz 2 Buchstabe a erster Satz in Verbindung mit Artikel 14 Absatz 1 des Abkommens, welches die Schweiz an den Schengen-Besitzstand assoziiert, wird der Schweiz hiermit die Verabschiedung des folgenden Rechtsakts notifiziert:
+
+- Verordnung des Europäischen Parlaments und des Rates zur Änderung der Verordnungen (EU) 2018/1862 und (EU) 2019/818 hinsichtlich der Festlegung der Bedingungen für den Zugang zu anderen EU-Informationssystemen für die Zwecke des Europäischen Reiseinformations- und -genehmigungssystems
+- Dokument des Rates: PE-CONS 15/21
+- Datum der Annahme: 28. Juni 2021»[^3]
+
+Gemäss Artikel 7 Absatz 2 Buchstaben a und b des Assoziierungsabkommens und unter Vorbehalt der Erfüllung der verfassungsrechtlichen Voraussetzungen der Schweiz informiert die Mission der Schweiz bei der Europäischen Union das Generalsekretariat des Rates der Europäischen Union, dass die Schweiz den Inhalt des Rechtsakts, welcher der Notifikation des Rates beigelegt und Teil dieser Antwortnote ist, akzeptiert und in ihre innerstaatliche Rechtsordnung umsetzen wird.
+
+Gemäss Artikel 7 Absatz 2 Buchstabe b des Assoziierungsabkommens wird die Schweiz das Generalsekretariat des Rates der Europäischen Union unverzüglich über die Erfüllung ihrer verfassungsrechtlichen Voraussetzungen informieren.
+
+Gemäss Artikel 7 Absatz 3 des Assoziierungsabkommens begründen die Notifikation des Rates vom 29. Juni 2021 und diese Antwortnote Rechte und Pflichten zwischen der Schweiz und der Europäischen Union und bilden somit ein Abkommen zwischen der Schweiz und der Europäischen Union.
+
+Dieses Abkommen wird zum Zeitpunkt der Notifikation durch die Schweiz über die Erfüllung ihrer verfassungsrechtlichen Voraussetzungen in Kraft treten. Gekündigt werden kann das Abkommen unter den Bedingungen, die in den Artikeln 7 und 17 des Assoziierungsabkommens aufgeführt sind.
+
+Eine Kopie dieser Note wird der Europäischen Kommission, Generalsekretariat, SG.B.2, Brüssel, übermittelt.
+
+Die Mission der Schweiz bei der Europäischen Union benützt die Gelegenheit, um das Generalsekretariat des Rates der Europäischen Union ihrer ausgezeichneten Hochachtung zu versichern.
+
+[^1]: Art. 1 Abs. 1 Bst. b des BB vom 16. Dez. 2022 (AS 2025 349)
+[^2]: SR 0.362.31
+[^3]: Verordnung (EU) 2021/1150 des Europäischen Parlaments und des Rates vom 7. Juli 2021 zur Änderung der Verordnungen (EU) 2018/1862 und (EU) 2019/818 hinsichtlich der Festlegung der Bedingungen für den Zugang zu anderen EU‑Informationssystemen für die Zwecke des Europäischen Reiseinformations- und ‑genehmigungssystems, Fassung gemäss ABl. L 249 vom 14.7.2021, S. 1.
