@@ -4,8 +4,8 @@ sr: "0.631.112.514"
 eli: "https://fedlex.data.admin.ch/eli/cc/39/551_565_576"
 title: "Trattato di unione doganale conchiuso il 29 marzo 1923 tra la Confederazione Svizzera e il Principato del Liechtenstein (con Protocollo finale e allegati)"
 lang: "it"
-version: "2022-10-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/39/551_565_576/20221018/it/xml/fedlex-data-admin-ch-eli-cc-39-551_565_576-20221018-it-xml-4.xml"
+version: "2023-04-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/39/551_565_576/20230425/it/xml/fedlex-data-admin-ch-eli-cc-39-551_565_576-20230425-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Trattato di unione doganale <br>conchiuso tra la Confederazione Svizzera <br>e i
 
 Conchiuso il 29 marzo 1923<br>Approvato dall’Assemblea federale il 21 dicembre 1923[^1]<br>Istrumenti di ratificazione scambiati il 28 dicembre 1923<br>Entrato in vigore il 1° gennaio 1924
 
-(Stato 18 ottobre 2022)
+(Stato 25 aprile 2023)
 
 Il Consiglio federale svizzero<br>e<br>Sua Altezza il Principe regnante di Liechtenstein,
 
@@ -87,7 +87,7 @@ Il Principato di Liechtenstein autorizza la Confederazione Svizzera a rappresent
 
 Nel caso di trattati commerciali e doganali con l’Austria, il Governo del Principato deve essere sentito prima della conclusione di essi.
 
-###### Art. 8<sup>bis</sup> [^2]
+###### Art. 8<sup>bis</sup>[^2]
 
 Il presente Trattato non limita il diritto del Principato del Liechtenstein di diventare Parte contraente a convenzioni internazionali o membro di organizzazioni internazionali di cui la Svizzera fa parte.
 
@@ -340,7 +340,7 @@ Allegati
 
 | Allegato I | – Elenco degli atti normativi federali applicabili al Principato del Liechtenstein |
 |---|---|
-| Allegato II | – Elenco dei trattati internazionali applicabili al Principato <br>del Liechtenstein |
+| Allegato II | – Elenco dei trattati internazionali applicabili al Principato del Liechtenstein |
 
 [^1]: RU 39 575
 [^2]: Introdotto dall’art. 1 dell’Acc. del 26 nov. 1990, approvato dall’AF il 21 giu. 1991, in vigore dal 28 ago. 1991 (RU 1991 2212 2211; FF 1991 I 473).

@@ -4,8 +4,8 @@ sr: "0.631.112.514"
 eli: "https://fedlex.data.admin.ch/eli/cc/39/551_565_576"
 title: "Traité du 29 mars 1923 entre la Suisse et la Principauté de Liechtenstein concernant la réunion de la Principauté de Liechtenstein au territoire douanier suisse (avec protocole final et annexes)"
 lang: "fr"
-version: "2022-10-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/39/551_565_576/20221018/fr/xml/fedlex-data-admin-ch-eli-cc-39-551_565_576-20221018-fr-xml-4.xml"
+version: "2023-04-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/39/551_565_576/20230425/fr/xml/fedlex-data-admin-ch-eli-cc-39-551_565_576-20230425-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instruments de ratification échangés le 28 décembre 1923
 
 Entré en vigueur le 1<sup>er</sup> janvier 1924
 
-(État le 18 octobre 2022)
+(État le 25 avril 2023)
 
 Le Conseil fédéral suisse<br>et<br>Son Altesse Sérénissime le Prince régnant de Liechtenstein,
 
@@ -355,26 +355,26 @@ Annexes
 [^1]: RO 39 564
 [^2]: Introduit par l’art. 1er de l’ac. du 26 nov. 1990, approuvé par l’Ass. féd. le 21 juin 1991 et en vigueur depuis le 28 août 1991 (RO 1991 2212, 2211; FF 1991 I 573).
 [^3]: Par. introduit par l’art. 1er de l’ac. du 2 nov. 1994, approuvé par l’Ass. féd. le 12 déc. 1994 et en vigueur depuis le 1er mai 1995 (RO 1995 3825, 3813; FF 1994 V 641).
-[^4]: Actuellement : Office fédéral de la douane et de la sécurité des frontières (voir RO 2021 589).
+[^4]: Actuellement: Office fédéral de la douane et de la sécurité des frontières (voir RO 2021 589).
 [^5]: Abrogé par l’art. 1er de l’ac. du 2 nov. 1994, approuvé par l’Ass. féd. le 12 déc. 1994 (RO 1995 3825, 3813; FF 1994 V 641).
-[^6]: Actuellement : Office fédéral de la douane et de la sécurité des frontières (voir RO 2021 589).
-[^7]: Actuellement : Office fédéral de la douane et de la sécurité des frontières (voir RO 2021 589).
-[^8]: Actuellement : Office fédéral de la douane et de la sécurité des frontières (voir RO 2021 589).
-[^9]: Actuellement : Office fédéral de la douane et de la sécurité des frontières (voir RO 2021 589).
+[^6]: Actuellement: Office fédéral de la douane et de la sécurité des frontières (voir RO 2021 589).
+[^7]: Actuellement: Office fédéral de la douane et de la sécurité des frontières (voir RO 2021 589).
+[^8]: Actuellement: Office fédéral de la douane et de la sécurité des frontières (voir RO 2021 589).
+[^9]: Actuellement: Office fédéral de la douane et de la sécurité des frontières (voir RO 2021 589).
 [^10]: Rectification, d’après le texte original, de la traduction publiée au RO.
-[^11]: Actuellement : Office fédéral de la douane et de la sécurité des frontières (voir RO 2021 589).
+[^11]: Actuellement: Office fédéral de la douane et de la sécurité des frontières (voir RO 2021 589).
 [^12]: [RO I 87, 28 113 art. 227 al. 2. RS 3 295 art. 342 al. 2 ch. 1]. Actuellement «conformément au DPA» (RS 313.0).
 [^13]: Actuellement «art. 78 ss LTF» (RS 173.110).
 [^14]: Actuellement «art. 83 DPA» (RS 313.0).
 [^15]: [RO I 87, 28 113 art. 227 al. 2. RS 3 295 art. 342 al. 2 ch. 1]. Actuellement «conformément au DPA» (RS 313.0).
 [^16]: [RO 28 113, 402; 37 718; 43 459 art. 80 al. 2; 44 765; 50 529 art. 16 let. c et in fine, disp. fin. mod. 20 juin 1947, 709 art. 342 al. 2 ch. 4. RS 3 521 art. 169]. Actuellement «art. 78 ss LTF» (RS 173.110).
 [^17]: Voir aussi l’Accord-cadre du 3 déc. 2008 entre la Confédération suisse et la Principauté de Liechtenstein sur la collaboration concernant la procédure de visa, l’entrée et le séjour ainsi que sur la coopération policière dans la zone frontalière (RS 0.360.514.2).
-[^18]: Actuellement : Office fédéral de la douane et de la sécurité des frontières (voir RO 2021 589).
+[^18]: Actuellement: Office fédéral de la douane et de la sécurité des frontières (voir RO 2021 589).
 [^19]: Nouvelle teneur selon l’art. 1er de l’ac. du 24 sept. 1964, en vigueur depuis le 1er janv. 1962 (RO 1964 851).
 [^20]: Nouvelle teneur selon l’art. 1er du tr. du 22 nov. 1950, approuvé par l’Ass. féd. le 5 avril 1951 et en vigueur depuis le 21 juin 1951 (RO 1952 119, 118).
-[^21]: Actuellement : Office fédéral de la douane et de la sécurité des frontières (voir RO 2021 589).
+[^21]: Actuellement: Office fédéral de la douane et de la sécurité des frontières (voir RO 2021 589).
 [^22]: Nouvelle teneur selon l’art. 1er de l’ac. du 2 nov. 1994, approuvé par l’Ass. féd. le 12 déc. 1994 et en vigueur depuis le 1er mai 1995 (RO 1995 3825, 3813; FF 1994 V 641).
 [^23]: RS 641.10
-[^24]: Actuellement : Office fédéral de la douane et de la sécurité des frontières (voir RO 2021 589).
+[^24]: Actuellement: Office fédéral de la douane et de la sécurité des frontières (voir RO 2021 589).
 [^25]: Abrogé par l’échange de notes des 29 juin 2009/10 déc. 2010, avec effet au 10 déc. 2010 (RO 2010 6409).
 [^26]: [RS 9 270; RO 1948 711,; 1949 II 1150; 1950 II 1566; 1952 10; 1954 259; 1955 32 art. 6 al. 2; 1959 2243 art. 7 al. 2 ch. 2; 1961 409; 1964 138. RO 1967 2086 art. 62.6 al. 1]. Voir actuellement l’O du 27 juin 1995 sur les épizooties (RS 916.401).
