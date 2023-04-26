@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/151"
 title: "Verordnung vom 4. März 2022 über Massnahmen im Zusammenhang mit der Situation in der Ukraine"
 lang: "de"
-version: "2023-04-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20230420/de/xml/fedlex-data-admin-ch-eli-cc-2022-151-20230420-de-xml-3.xml"
+version: "2023-04-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20230427/de/xml/fedlex-data-admin-ch-eli-cc-2022-151-20230427-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung<br>über Massnahmen im Zusammenhang <br>mit der Situation in der Ukraine
 
-vom 4. März 2022 (Stand am 20. April 2023)
+vom 4. März 2022 (Stand am 27. April 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -910,6 +910,12 @@ Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA und des EFD
   - 1. den Betrieb, die Instandhaltung und die Sicherheit, einschliesslich der Cybersicherheit, von elektronischen Kommunikationsdiensten in der Russischen Föderation, der Ukraine, der Schweiz oder einem EWR-Mitgliedstaat, zwischen der Russischen Föderation oder der Ukraine und der Schweiz oder einem EWR-Mitgliedstaat, oder
   - 2. Rechenzentrumsdienste in der Schweiz oder einem EWR-Mitgliedstaat.
 
+###### Art. 28f[^172] Verbot betreffend die Einflussnahme in kritischen Infrastrukturen
+
+<sup>1</sup> Es ist verboten, russischen Staatsangehörigen und in der Russischen Föderation ansässigen natürlichen Personen zu ermöglichen, eine Funktion in den Leitungsgremien der Eigentümer oder Betreiber von kritischen Infrastrukturen auszuüben.
+
+<sup>2</sup> Das Verbot nach Absatz 1 gilt nicht für die Ausübung einer Funktion nach Absatz 1 durch Personen, die ausschliesslich oder auch Schweizer Staatsangehörige, Staatsangehörige eines EWR-Mitgliedstaats oder Staatsangehörige des Vereinigten Königreichs sind.
+
 # 4. Abschnitt: Weitere Beschränkungen
 
 ###### Art. 29 Ein- und Durchreiseverbot
@@ -918,20 +924,20 @@ Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA und des EFD
 
 <sup>2</sup>
 
-Das Staatssekretariat für Migration (SEM) sowie das EDA im Rahmen seiner Zuständigkeit nach Artikel 38 der Verordnung vom 15. August 2018[^172] über die Einreise und die Visumerteilung können Ausnahmen gewähren:
+Das Staatssekretariat für Migration (SEM) sowie das EDA im Rahmen seiner Zuständigkeit nach Artikel 38 der Verordnung vom 15. August 2018[^173] über die Einreise und die Visumerteilung können Ausnahmen gewähren:
 
 - a. aus erwiesenen humanitären Gründen;
 - b. für die Teilnahme an internationalen Konferenzen oder an einem politischen Dialog betreffend die Situation in der Ukraine; oder
 - c. zur Wahrung schweizerischer Interessen.
 
-###### Art. 29a[^173] Luftverkehr
+###### Art. 29a[^174] Luftverkehr
 
 <sup>1</sup>
 
 Das Starten vom und das Landen im Hoheitsgebiet der Schweiz sowie das Überfliegen des Schweizer Hoheitsgebiets ist folgenden Luftfahrzeugen verboten:
 
 - a. Luftfahrzeuge russischer Luftfahrtunternehmen mit einer Betriebsgenehmigung oder einer gleichwertigen Genehmigung der russischen Behörden, einschliesslich Luftfahrzeugen, die von diesen Unternehmen im Rahmen von Code-Sharing- oder Blocked-Space-Vereinbarungen eingesetzt werden;
-- b.[^174] Luftfahrzeuge, die in Russland registriert sind oder sich im Eigentum russischer natürlicher oder juristischer Personen, Organisationen oder Einrichtungen befinden oder von diesen gechartert werden oder anderweitig unter deren Kontrolle stehen.
+- b.[^175] Luftfahrzeuge, die in Russland registriert sind oder sich im Eigentum russischer natürlicher oder juristischer Personen, Organisationen oder Einrichtungen befinden oder von diesen gechartert werden oder anderweitig unter deren Kontrolle stehen.
 
 <sup>2</sup>
 
@@ -941,21 +947,21 @@ Vom Verbot nach Absatz 1 ausgenommen sind:
 - b. Such- und Rettungsflüge;
 - c. einmalige Rückführungsflüge von geleasten Luftfahrzeugen mit entsprechender Bewilligung des Bundesamtes für Zivilluftfahrt (BAZL);
 - d. Überflüge und Landungen in Notsituationen;
-- e. Flüge ausländischer Militär- und anderer Staatsluftfahrzeuge, die über eine Bewilligung (diplomatic clearance) gemäss Artikel 4 der Verordnung vom 23. März 2005[^175] über die Wahrung der Lufthoheit verfügen.
+- e. Flüge ausländischer Militär- und anderer Staatsluftfahrzeuge, die über eine Bewilligung (diplomatic clearance) gemäss Artikel 4 der Verordnung vom 23. März 2005[^176] über die Wahrung der Lufthoheit verfügen.
 
 <sup>3</sup> Das BAZL kann nach Rücksprache mit den zuständigen Stellen des SECO und des EDA zur Wahrung schweizerischer Interessen oder für andere mit den Zielen dieser Verordnung im Einklang stehende Zwecke weitere Ausnahmen vom Verbot nach Absatz 1 bewilligen.
 
-<sup>4</sup> Luftfahrzeugbetreiber, die zwischen der Russischen Föderation und der Schweiz Nichtlinienflüge, einschliesslich Flügen über ein Drittland, durchführen, müssen dem BAZL mindestens 48 Stunden vor dem Flug alle diesbezüglichen Informationen übermitteln.[^176]
+<sup>4</sup> Luftfahrzeugbetreiber, die zwischen der Russischen Föderation und der Schweiz Nichtlinienflüge, einschliesslich Flügen über ein Drittland, durchführen, müssen dem BAZL mindestens 48 Stunden vor dem Flug alle diesbezüglichen Informationen übermitteln.[^177]
 
-###### Art. 29b[^177] Verbote betreffend Werbung in bestimmten russischen Medien
+###### Art. 29b[^178] Verbote betreffend Werbung in bestimmten russischen Medien
 
 Es ist verboten, Werbung für Produkte oder Dienstleistungen in Auftrag zu geben oder zu vermitteln, die in Radio- oder Fernsehprogrammen oder anderen elektronischen Inhalten übertragen oder verbreitet wird, die von einer juristischen Person, Organisation oder Einrichtung nach Anhang 25 erstellt oder gesendet werden. Dies gilt unabhängig von der Art der Übertragung oder Verbreitung der Inhalte.
 
-###### Art. 29c[^178] Verbote im Zusammenhang mit der Vergabe öffentlicher Aufträge
+###### Art. 29c[^179] Verbote im Zusammenhang mit der Vergabe öffentlicher Aufträge
 
 <sup>1</sup>
 
-Auftraggeberinnen im Staatsvertragsbereich nach Artikel 4 Absätze 1 und 2 des Bundesgesetzes vom 21. Juni 2019[^179] über das öffentliche Beschaffungswesen (BöB), Artikel 8 Absatz 1 der Interkantonalen Vereinbarung vom 25. November 1994/ 15. März 2001[^180] über das öffentliche Beschaffungswesen (IVöB 2001) sowie Artikel 4 Absätze 1 und 2 der Interkantonalen Vereinbarung vom 15. November 2019[^181] über das öffentliche Beschaffungswesen (IVöB 2019) ist es verboten, öffentliche Aufträge im Sinne von Artikel 8 BöB, Artikel 6 IVöB 2001 und Artikel 8 IVöB 2019 ab den Schwellenwerten des Staatsvertragsbereichs zu vergeben an:
+Auftraggeberinnen im Staatsvertragsbereich nach Artikel 4 Absätze 1 und 2 des Bundesgesetzes vom 21. Juni 2019[^180] über das öffentliche Beschaffungswesen (BöB), Artikel 8 Absatz 1 der Interkantonalen Vereinbarung vom 25. November 1994/ 15. März 2001[^181] über das öffentliche Beschaffungswesen (IVöB 2001) sowie Artikel 4 Absätze 1 und 2 der Interkantonalen Vereinbarung vom 15. November 2019[^182] über das öffentliche Beschaffungswesen (IVöB 2019) ist es verboten, öffentliche Aufträge im Sinne von Artikel 8 BöB, Artikel 6 IVöB 2001 und Artikel 8 IVöB 2019 ab den Schwellenwerten des Staatsvertragsbereichs zu vergeben an:
 
 - a. russische Staatsangehörige oder in der Russischen Föderation ansässige natürliche Personen;
 - b. in der Russischen Föderation niedergelassene juristische Personen, Unternehmen oder Organisationen;
@@ -993,20 +999,20 @@ Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA und des EFD
 
 ###### Art. 30 Verbot der Erfüllung bestimmter Forderungen
 
-Es ist verboten, Forderungen zu erfüllen, wenn sie auf einen Vertrag oder ein Geschäft zurückzuführen sind, deren Durchführung direkt oder indirekt verhindert oder beeinträchtigt wurde durch Massnahmen nach dieser Verordnung, nach der Verordnung vom 27. August 2014[^182] über Massnahmen im Zusammenhang mit der Situation in der Ukraine oder nach der Verordnung vom 2. April 2014[^183] über Massnahmen zur Vermeidung der Umgehung internationaler Sanktionen im Zusammenhang mit der Situation in der Ukraine; dieses Verbot gilt für Forderungen von:
+Es ist verboten, Forderungen zu erfüllen, wenn sie auf einen Vertrag oder ein Geschäft zurückzuführen sind, deren Durchführung direkt oder indirekt verhindert oder beeinträchtigt wurde durch Massnahmen nach dieser Verordnung, nach der Verordnung vom 27. August 2014[^183] über Massnahmen im Zusammenhang mit der Situation in der Ukraine oder nach der Verordnung vom 2. April 2014[^184] über Massnahmen zur Vermeidung der Umgehung internationaler Sanktionen im Zusammenhang mit der Situation in der Ukraine; dieses Verbot gilt für Forderungen von:
 
-- a.[^184] juristischen Personen, Unternehmen oder Organisationen nach den Anhängen dieser Verordnung;
-- a<sup>bis</sup>.[^185] juristischen Personen, Unternehmen oder Organisationen, die ausserhalb der Schweiz und des EWR niedergelassen sind und an denen juristische Personen, Unternehmen oder Organisationen nach den Anhängen dieser Verordnung zu über fünfzig Prozent unmittelbar oder mittelbar beteiligt sind.
+- a.[^185] juristischen Personen, Unternehmen oder Organisationen nach den Anhängen dieser Verordnung;
+- a<sup>bis</sup>.[^186] juristischen Personen, Unternehmen oder Organisationen, die ausserhalb der Schweiz und des EWR niedergelassen sind und an denen juristische Personen, Unternehmen oder Organisationen nach den Anhängen dieser Verordnung zu über fünfzig Prozent unmittelbar oder mittelbar beteiligt sind.
 - b. allen anderen russischen natürlichen Personen, Unternehmen oder Organisationen;
 - c. natürlichen Personen, Unternehmen oder Organisationen, die im Namen <br> oder auf Anweisung von natürlichen Personen, Unternehmen oder Organisationen nach den Buchstaben a und b handeln.
 
-# 4a. Abschnitt:[^186] Ausnahmebewilligungen für den Abzug von Investitionen aus der Russischen Föderation
+# 4a. Abschnitt:[^187] Ausnahmebewilligungen für den Abzug von Investitionen aus der Russischen Föderation
 
 ###### Art. 30a Ausnahmen von Verboten betreffend die Einfuhr, den Verkauf, die Lieferung, die Durchfuhr und den Transport von Gütern
 
 <sup>1</sup>
 
-Das SECO kann Ausnahmen von den Verboten nach den Artikeln 4, 5, 9, 9*a*, 9*b*, 10, 11, 11*a* und 14*b* betreffend den Verkauf, die Lieferung, die Durchfuhr oder den Transport von in den entsprechenden Anhängen 1, 3, 4, 5, 16, 18, 19 und 23 aufgeführten Gütern und Technologien sowie von Gütern nach Anhang 2 GKV[^187] bis zum 30. September 2023 bewilligen, sofern:
+Das SECO kann Ausnahmen von den Verboten nach den Artikeln 4, 5, 9, 9*a*, 9*b*, 10, 11, 11*a* und 14*b* betreffend den Verkauf, die Lieferung, die Durchfuhr oder den Transport von in den entsprechenden Anhängen 1, 3, 4, 5, 16, 18, 19 und 23 aufgeführten Gütern und Technologien sowie von Gütern nach Anhang 2 GKV[^188] bis zum 30. September 2023 bewilligen, sofern:
 
 - a. die genannten Tätigkeiten für den Abzug von Investitionen aus der Russischen Föderation oder den Abschluss von Geschäftstätigkeiten in der Russischen Föderation unbedingt erforderlich sind;
 - b.
@@ -1051,21 +1057,21 @@ Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA und des EFD
 
 ###### Art. 31 Vollzug und Kontrolle
 
-<sup>1</sup> Das SECO überwacht den Vollzug der Artikel 2–6, 9–28*e*, 29*c* und 30.[^188]
+<sup>1</sup> Das SECO überwacht den Vollzug der Artikel 2–6, 9–28*e*, 29*c* und 30.[^189]
 
-<sup>1bis</sup> Das Bundesamt für Landwirtschaft überwacht den Vollzug von Artikel 14*c* Absatz 3.[^189]
+<sup>1bis</sup> Das Bundesamt für Landwirtschaft überwacht den Vollzug von Artikel 14*c* Absatz 3.[^190]
 
 <sup>2</sup> Das SEM überwacht den Vollzug des Ein- und Durchreiseverbots nach Artikel 29.
 
-<sup>2bis</sup> Das BAZL überwacht den Vollzug von Artikel 29*a*.[^190]
+<sup>2bis</sup> Das BAZL überwacht den Vollzug von Artikel 29*a*.[^191]
 
-<sup>2ter</sup> Das Bundesamt für Kommunikation überwacht den Vollzug von Artikel 29*b.*[^191]
+<sup>2ter</sup> Das Bundesamt für Kommunikation überwacht den Vollzug von Artikel 29*b.*[^192]
 
 <sup>3</sup> Die Kontrolle an der Grenze obliegt dem Bundesamt für Zoll und Grenzsicherheit.
 
-###### Art. 31a[^192] Bestimmungen zur Überführung von Gütern in ein Zollverfahren
+###### Art. 31a[^193] Bestimmungen zur Überführung von Gütern in ein Zollverfahren
 
-<sup>1</sup> Güter, die sich physisch in der Schweiz befinden und deren Gestellung gemäss Artikel 24 des Zollgesetzes vom 18. März 2005[^193] (ZG) vor dem Geltungsbeginn eines Einfuhrverbots erfolgt ist, dürfen durch das Bundesamt für Zoll und Grenzsicherheit (BAZG) in ein Zollverfahren nach den Artikeln 47 und 48 ZG überführt werden.
+<sup>1</sup> Güter, die sich physisch in der Schweiz befinden und deren Gestellung gemäss Artikel 24 des Zollgesetzes vom 18. März 2005[^194] (ZG) vor dem Geltungsbeginn eines Einfuhrverbots erfolgt ist, dürfen durch das Bundesamt für Zoll und Grenzsicherheit (BAZG) in ein Zollverfahren nach den Artikeln 47 und 48 ZG überführt werden.
 
 <sup>2</sup> Alle Verfahrensschritte, die für die Überführung von Gütern nach Absatz 1 in ein Zollverfahren erforderlich sind, sind zulässig.
 
@@ -1083,13 +1089,13 @@ Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA und des EFD
 
 # 6. Abschnitt: Veröffentlichung und Schlussbestimmungen
 
-###### Art. 33[^194] Veröffentlichung
+###### Art. 33[^195] Veröffentlichung
 
 Die Inhalte der Anhänge 1, 2, 8–15, 23 und 25 werden in der Amtlichen Sammlung und in der Systematischen Sammlung des Bundesrechts nur durch Verweis veröffentlicht.
 
 ###### Art. 34 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 27. August 2014[^195] über Massnahmen im Zusammenhang mit der Situation in der Ukraine wird aufgehoben.
+Die Verordnung vom 27. August 2014[^196] über Massnahmen im Zusammenhang mit der Situation in der Ukraine wird aufgehoben.
 
 ###### Art. 35 Übergangsbestimmungen
 
@@ -1101,15 +1107,15 @@ Die Verordnung vom 27. August 2014[^195] über Massnahmen im Zusammenhang mit de
 
 <sup>4</sup> Das SECO bewilligt in Abweichung von den Verboten nach den Artikeln 4 Absätze 1 und 2 sowie 5 Absätze 1 und 2 bis zum 8. Mai 2022 gestellte Gesuche für Tätigkeiten, die für zivile Zwecke und zivile Endempfänger bestimmt sind und auf Verträgen beruhen, die vor dem 5. März 2022 abgeschlossen wurden. Endempfänger nach Anhang 2 sind von dieser Bestimmung erfasst, sofern die beantragten Tätigkeiten ausschliesslich ziviler Natur sind.
 
-<sup>5</sup> Artikel 9 ist nicht auf Geschäfte anwendbar, die vor dem 5. März 2022 vertraglich vereinbart wurden und bis zum 28. März 2022 erfüllt sind.[^196]
+<sup>5</sup> Artikel 9 ist nicht auf Geschäfte anwendbar, die vor dem 5. März 2022 vertraglich vereinbart wurden und bis zum 28. März 2022 erfüllt sind.[^197]
 
-<sup>6</sup> Artikel 24*a* Absatz 1 ist nicht auf Geschäfte anwendbar, die vor dem 26. März 2022 vertraglich vereinbart wurden und bis zum 15. Mai 2022 erfüllt sind.[^197]
+<sup>6</sup> Artikel 24*a* Absatz 1 ist nicht auf Geschäfte anwendbar, die vor dem 26. März 2022 vertraglich vereinbart wurden und bis zum 15. Mai 2022 erfüllt sind.[^198]
 
-<sup>7</sup> Artikel 11 Absätze 1 und 2 sind nicht auf Geschäfte anwendbar, die vor dem 26. März 2022 vertraglich vereinbart wurden und bis zum 17. September 2022 erfüllt sind.[^198]
+<sup>7</sup> Artikel 11 Absätze 1 und 2 sind nicht auf Geschäfte anwendbar, die vor dem 26. März 2022 vertraglich vereinbart wurden und bis zum 17. September 2022 erfüllt sind.[^199]
 
-<sup>8</sup> Artikel 14*a*Absätze 1 und 2[^199] sind nicht auf Geschäfte anwendbar, die vor dem 26. März 2022 vertraglich vereinbart wurden und bis zum 17. Juni 2022 erfüllt sind.[^200]
+<sup>8</sup> Artikel 14*a*Absätze 1 und 2[^200] sind nicht auf Geschäfte anwendbar, die vor dem 26. März 2022 vertraglich vereinbart wurden und bis zum 17. Juni 2022 erfüllt sind.[^201]
 
-<sup>9</sup> Artikel 10 ist nicht auf Geschäfte anwendbar, die vor dem 5. März 2022 vertraglich vereinbart wurden und bis zum 3. Juni 2022 erfüllt sind.[^201]
+<sup>9</sup> Artikel 10 ist nicht auf Geschäfte anwendbar, die vor dem 5. März 2022 vertraglich vereinbart wurden und bis zum 3. Juni 2022 erfüllt sind.[^202]
 
 <sup>10</sup>
 
@@ -1118,37 +1124,37 @@ Artikel 11*a* ist nicht anwendbar auf Geschäfte über:
 - a. Güter nach Anhang 23 Ziffer 1, die vor dem 28. April 2022 vereinbart wurden und bis zum 29. Juli 2022 erfüllt sind;
 - b. Güter nach Anhang 23 Ziffer 2, die vor dem 25. Januar 2023 vereinbart wurden und bis zum 24. Februar 2023 erfüllt sind;
 - c. Güter der Zolltarifnummern 7208 25, 7208 90, 7209 25, 7209 28 und 7219 24 nach Anhang 23 Ziffer 3, die vor dem 28. April 2022 vereinbart wurden und bis zum 29. Juli 2022 erfüllt sind;
-- d. Güter nach Anhang 23 Ziffer 3, die vor dem 29. März 2023 vereinbart wurden und bis zum 27. April 2023 erfüllt sind.[^202]
+- d. Güter nach Anhang 23 Ziffer 3, die vor dem 29. März 2023 vereinbart wurden und bis zum 27. April 2023 erfüllt sind.[^203]
 
-<sup>11</sup> Artikel 12 ist nicht auf Geschäfte anwendbar, die vor dem 28. April 2022 vereinbart wurden und bis zum 29. August 2022 erfüllt sind.[^203]
+<sup>11</sup> Artikel 12 ist nicht auf Geschäfte anwendbar, die vor dem 28. April 2022 vereinbart wurden und bis zum 29. August 2022 erfüllt sind.[^204]
 
-<sup>12</sup> Artikel 14*c*ist nicht auf Geschäfte anwendbar, die vor dem 28. April 2022 vereinbart wurden und bis zum 29. Juli 2022 erfüllt sind.[^204]
+<sup>12</sup> Artikel 14*c*ist nicht auf Geschäfte anwendbar, die vor dem 28. April 2022 vereinbart wurden und bis zum 29. Juli 2022 erfüllt sind.[^205]
 
-<sup>13</sup> Artikel 24*a* Absatz 1 ist nicht auf Transaktionen zum Kauf, zur Einfuhr oder zum Transport von Kohle oder anderen festen fossilen Brennstoffen gemäss Anhang 22 in die Schweiz oder in die EWR-Mitgliedstaaten anwendbar, die bis zum 29. August 2022 durchgeführt werden.[^205]
+<sup>13</sup> Artikel 24*a* Absatz 1 ist nicht auf Transaktionen zum Kauf, zur Einfuhr oder zum Transport von Kohle oder anderen festen fossilen Brennstoffen gemäss Anhang 22 in die Schweiz oder in die EWR-Mitgliedstaaten anwendbar, die bis zum 29. August 2022 durchgeführt werden.[^206]
 
-<sup>14</sup> Artikel 28*c* Absatz 1 ist nicht auf Geschäfte anwendbar, die vor dem 28. April 2022 vertraglich vereinbart wurden und bis zum 29. Oktober 2022 erfüllt sind.[^206]
+<sup>14</sup> Artikel 28*c* Absatz 1 ist nicht auf Geschäfte anwendbar, die vor dem 28. April 2022 vertraglich vereinbart wurden und bis zum 29. Oktober 2022 erfüllt sind.[^207]
 
 <sup>15</sup>
 
 Artikel 12*a*Absätze 1 und 2 ist nicht anwendbar:
 
 - a. auf Geschäfte über den Kauf, die Einfuhr, die Durchfuhr oder den Transport von Gütern der Zolltarifnummer 2709 00, die vor dem 30. Juni 2022 vertraglich vereinbart wurden und bis zum 5. Dezember 2022 erfüllt sind, sowie auf kurzfristige einmalige Geschäfte gleichen Inhalts, die bis zum 5. Dezember 2022 erfüllt sind, sofern bestehende Verträge bis zum 21. Juli 2022 und kurzfristige einmalige Geschäfte innerhalb von 10 Tagen nach ihrer Vollendung dem SECO gemeldet werden;
-- b. auf Geschäfte über den Kauf, die Einfuhr, die Durchfuhr oder den Transport von Gütern der Zolltarifnummer 2710, die vor dem 30. Juni 2022 vertraglich vereinbart wurden und bis zum 5. Februar 2023 erfüllt sind, sowie auf kurzfristige einmalige Geschäfte gleichen Inhalts, die bis zum 5. Februar 2023 erfüllt sind, sofern bestehende Verträge bis zum 21. Juli 2022 und kurzfristige einmalige Geschäfte innerhalb von 10 Tagen nach ihrer Vollendung dem SECO gemeldet werden.[^207]
+- b. auf Geschäfte über den Kauf, die Einfuhr, die Durchfuhr oder den Transport von Gütern der Zolltarifnummer 2710, die vor dem 30. Juni 2022 vertraglich vereinbart wurden und bis zum 5. Februar 2023 erfüllt sind, sowie auf kurzfristige einmalige Geschäfte gleichen Inhalts, die bis zum 5. Februar 2023 erfüllt sind, sofern bestehende Verträge bis zum 21. Juli 2022 und kurzfristige einmalige Geschäfte innerhalb von 10 Tagen nach ihrer Vollendung dem SECO gemeldet werden.[^208]
 
-<sup>16</sup> Artikel 12*b*Absatz 1 ist nicht auf Geschäfte anwendbar, die vor dem 30. Juni 2022 vertraglich vereinbart wurden und bis zum 5. Dezember 2022 erfüllt sind.[^208]
+<sup>16</sup> Artikel 12*b*Absatz 1 ist nicht auf Geschäfte anwendbar, die vor dem 30. Juni 2022 vertraglich vereinbart wurden und bis zum 5. Dezember 2022 erfüllt sind.[^209]
 
 <sup>17</sup>
 
 Artikel 24*a* Absatz 1 ist nicht anwendbar auf:
 
 - a. die Entgegennahme von Zahlungen, die von den Banken, Unternehmen oder Organisationen nach Artikel 24*a*Absatz 1 aufgrund von Verträgen geschuldet werden, die vor dem 15. Mai 2022 ausgeführt wurden;
-- b.[^209] Transaktionen, einschliesslich Verkäufe, die erforderlich sind für den Abschluss eines Joint Ventures oder eines Vorhabens mit einer ähnlichen Rechtsform, das vor dem 26. März 2022 gegründet wurde und an dem eine Bank, ein Unternehmen oder eine Organisation nach Artikel 24*a* Absatz 1 beteiligt ist, bis zum 31. Dezember 2023.[^210]
+- b.[^210] Transaktionen, einschliesslich Verkäufe, die erforderlich sind für den Abschluss eines Joint Ventures oder eines Vorhabens mit einer ähnlichen Rechtsform, das vor dem 26. März 2022 gegründet wurde und an dem eine Bank, ein Unternehmen oder eine Organisation nach Artikel 24*a* Absatz 1 beteiligt ist, bis zum 31. Dezember 2023.[^211]
 
-<sup>18</sup> Artikel 28*d*Absatz 1 ist nicht auf Transaktionen anwendbar, die erforderlich sind, um vor dem 28. April 2022 geschlossene Verträge, die mit den Bestimmungen von Artikel 28*d* nicht vereinbar sind, bis zum 31. Juli 2022 zu beenden.[^211]
+<sup>18</sup> Artikel 28*d*Absatz 1 ist nicht auf Transaktionen anwendbar, die erforderlich sind, um vor dem 28. April 2022 geschlossene Verträge, die mit den Bestimmungen von Artikel 28*d* nicht vereinbar sind, bis zum 31. Juli 2022 zu beenden.[^212]
 
-<sup>19</sup> Artikel 28*e* Absatz 1 ist nicht auf die Erbringung von Dienstleistungen anwendbar, die erforderlich sind, um vor dem 30. Juni 2022 geschlossene Verträge, die mit den Bestimmungen von Artikel 28*e*nicht vereinbar sind, bis zum 31. Juli 2022 zu beenden.[^212]
+<sup>19</sup> Artikel 28*e* Absatz 1 ist nicht auf die Erbringung von Dienstleistungen anwendbar, die erforderlich sind, um vor dem 30. Juni 2022 geschlossene Verträge, die mit den Bestimmungen von Artikel 28*e*nicht vereinbar sind, bis zum 31. Juli 2022 zu beenden.[^213]
 
-<sup>20</sup> Artikel 9 ist nicht auf Geschäfte über den Verkauf, die Lieferung, die Ausfuhr oder die Durchfuhr von Gütern nach Anhang 3 Ziffer 2 anwendbar, die vor dem 24. November 2022 vertraglich vereinbart wurden und bis zum 23. Dezember 2022 erfüllt sind.[^213]
+<sup>20</sup> Artikel 9 ist nicht auf Geschäfte über den Verkauf, die Lieferung, die Ausfuhr oder die Durchfuhr von Gütern nach Anhang 3 Ziffer 2 anwendbar, die vor dem 24. November 2022 vertraglich vereinbart wurden und bis zum 23. Dezember 2022 erfüllt sind.[^214]
 
 <sup>20bis</sup>
 
@@ -1157,13 +1163,13 @@ Artikel 9 Absätze 1, 4 und 5 ist nicht anwendbar auf Geschäfte über:
 - a. den Verkauf, die Lieferung, die Ausfuhr und die Durchfuhr von Gütern nach Anhang 3 Ziffer 3, die vor dem 25. Januar 2023 vertraglich vereinbart wurden und bis zum 24. Februar 2023 erfüllt sind;
 - b. die Erbringung von Dienstleistungen, einschliesslich technischer Hilfe und Vermittlungsdiensten, im Zusammenhang mit Gütern nach Anhang 3 Ziffer 3, die vor dem 25. Januar 2023 vertraglich vereinbart wurden und bis zum 24. Februar 2023 erfüllt sind;
 - c. die Bereitstellung von Finanzmitteln oder Finanzhilfen im Zusammenhang mit Gütern nach Anhang 3 Ziffer 3, die vor dem 25. Januar 2023 vertraglich vereinbart wurden und bis zum 24. Februar 2023 erfüllt sind.
-- d.[^214] den Verkauf, die Lieferung, die Ausfuhr und die Durchfuhr von Gütern nach Anhang 3 Ziffer 4, die vor dem 29. März 2023 vertraglich vereinbart wurden und bis zum 27. April 2023 erfüllt sind;
-- e.[^215] die Erbringung von Dienstleistungen, einschliesslich technischer Hilfe und Vermittlungsdiensten, im Zusammenhang mit Gütern nach Anhang 3 Ziffer 4, die vor dem 29. März 2023 vertraglich vereinbart wurden und bis zum 27. April 2023 erfüllt sind;
-- f.[^216] die Bereitstellung von Finanzmitteln oder Finanzhilfen im Zusammenhang mit Gütern nach Anhang 3 Ziffer 4, die vor dem 29. März 2023 vertraglich vereinbart wurden und bis zum 27. April 2023 erfüllt sind.[^217]
+- d.[^215] den Verkauf, die Lieferung, die Ausfuhr und die Durchfuhr von Gütern nach Anhang 3 Ziffer 4, die vor dem 29. März 2023 vertraglich vereinbart wurden und bis zum 27. April 2023 erfüllt sind;
+- e.[^216] die Erbringung von Dienstleistungen, einschliesslich technischer Hilfe und Vermittlungsdiensten, im Zusammenhang mit Gütern nach Anhang 3 Ziffer 4, die vor dem 29. März 2023 vertraglich vereinbart wurden und bis zum 27. April 2023 erfüllt sind;
+- f.[^217] die Bereitstellung von Finanzmitteln oder Finanzhilfen im Zusammenhang mit Gütern nach Anhang 3 Ziffer 4, die vor dem 29. März 2023 vertraglich vereinbart wurden und bis zum 27. April 2023 erfüllt sind.[^218]
 
-<sup>21</sup> Artikel 14*a*Absätze 1 und 2[^218] ist nicht auf Geschäfte über die Einfuhr, den Transport oder den Kauf von Gütern gemäss Anhang 17 Ziffer 2 anwendbar, die nicht in Anhang 17 Ziffer 1 aufgeführt sind, die vor dem 24. November 2022 vertraglich vereinbart wurden und bis zum 4. Februar 2023 erfüllt sind.[^219]
+<sup>21</sup> Artikel 14*a*Absätze 1 und 2[^219] ist nicht auf Geschäfte über die Einfuhr, den Transport oder den Kauf von Gütern gemäss Anhang 17 Ziffer 2 anwendbar, die nicht in Anhang 17 Ziffer 1 aufgeführt sind, die vor dem 24. November 2022 vertraglich vereinbart wurden und bis zum 4. Februar 2023 erfüllt sind.[^220]
 
-<sup>22</sup> Artikel 11*a* ist nicht auf Geschäfte über den Verkauf, die Lieferung, die Ausfuhr, die Durchfuhr oder den Transport von Gütern der Zolltarifnummern 2701, 2702, 2703 und 2704 anwendbar, die vor dem 24. November 2022 vereinbart wurden und bis zum 4. Februar 2023 erfüllt sind.[^220]
+<sup>22</sup> Artikel 11*a* ist nicht auf Geschäfte über den Verkauf, die Lieferung, die Ausfuhr, die Durchfuhr oder den Transport von Gütern der Zolltarifnummern 2701, 2702, 2703 und 2704 anwendbar, die vor dem 24. November 2022 vereinbart wurden und bis zum 4. Februar 2023 erfüllt sind.[^221]
 
 <sup>23</sup>
 
@@ -1171,8 +1177,8 @@ Artikel 14*c*ist nicht anwendbar auf:
 
 - a. auf Geschäfte über den Kauf von Gütern gemäss Anhang 20 Ziffer 2 und die Einfuhr, die Durchfuhr oder den Transport dieser Güter in und durch die Schweiz, die vor dem 24. November 2022 vereinbart wurden und bis zum 4. Februar 2023 erfüllt sind;
 - b. auf Geschäfte über den Kauf von Gütern der Zolltarifnummer 2905 11 und die Einfuhr, die Durchfuhr oder den Transport dieser Güter in und durch die Schweiz, die vor dem 24. November 2022 vereinbart wurden und bis zum 18. Juni 2023 erfüllt sind.
-- c.[^221] Geschäfte über den Kauf von Gütern gemäss Anhang 20 Ziffer 3 und die Einfuhr, die Durchfuhr oder den Transport dieser Güter in und durch die Schweiz, die vor dem 29. März 2023 vereinbart wurden und bis zum 27. Juni 2023 erfüllt sind;
-- d.[^222] Geschäfte über die Erbringung von Dienstleistungen aller Art im Zusammenhang mit dem Kauf, der Einfuhr, der Durchfuhr und dem Transport in und durch die Schweiz sowie mit der Bereitstellung, der Herstellung, der Wartung oder der Verwendung von Gütern gemäss Anhang 20 Ziffer 3, die vor dem 29. März 2023 vereinbart wurden und bis zum 27. Juni 2023 erfüllt sind.[^223]
+- c.[^222] Geschäfte über den Kauf von Gütern gemäss Anhang 20 Ziffer 3 und die Einfuhr, die Durchfuhr oder den Transport dieser Güter in und durch die Schweiz, die vor dem 29. März 2023 vereinbart wurden und bis zum 27. Juni 2023 erfüllt sind;
+- d.[^223] Geschäfte über die Erbringung von Dienstleistungen aller Art im Zusammenhang mit dem Kauf, der Einfuhr, der Durchfuhr und dem Transport in und durch die Schweiz sowie mit der Bereitstellung, der Herstellung, der Wartung oder der Verwendung von Gütern gemäss Anhang 20 Ziffer 3, die vor dem 29. März 2023 vereinbart wurden und bis zum 27. Juni 2023 erfüllt sind.[^224]
 
 <sup>24</sup>
 
@@ -1181,7 +1187,7 @@ Artikel 12*b*Absatz 2 ist nicht anwendbar auf:
 - a. Geschäfte über die Erbringung von Dienstleistungen aller Art im Zusammenhang mit Rohöl der Zolltarifnummer 2709 00, die vor dem 30. Juni 2022 vertraglich vereinbart wurden und bis zum 5. Dezember 2022 erfüllt sind;
 - b. Geschäfte über die Erbringung von Dienstleistungen aller Art im Zusammenhang mit Erdölerzeugnissen der Zolltarifnummer 2710, die vor dem 30. Juni 2022 vertraglich vereinbart wurden und bis zum 5. Februar 2023 erfüllt sind;
 - c. Zahlungen von Versicherungsleistungen für Rohöl der Zolltarifnummer 2709 00, die nach dem 5. Dezember 2022 erfolgen und auf Versicherungsverträgen basieren, die vor dem 30. Juni 2022 geschlossen wurden, sofern der Versicherungsschutz zum Zeitpunkt der Zahlung nicht mehr besteht;
-- d. Zahlungen von Versicherungsleistungen für Erdölerzeugnisse der Zolltarifnummer 2710, die nach dem 5. Februar 2023 erfolgen und auf Versicherungsverträgen basieren, die vor dem 30. Juni 2022 geschlossen wurden, sofern der Versicherungsschutz zum Zeitpunkt der Zahlung nicht mehr besteht.[^224]
+- d. Zahlungen von Versicherungsleistungen für Erdölerzeugnisse der Zolltarifnummer 2710, die nach dem 5. Februar 2023 erfolgen und auf Versicherungsverträgen basieren, die vor dem 30. Juni 2022 geschlossen wurden, sofern der Versicherungsschutz zum Zeitpunkt der Zahlung nicht mehr besteht.[^225]
 
 <sup>25</sup>
 
@@ -1189,12 +1195,12 @@ Artikel 12*b* Absätze 1 und 2 ist nicht anwendbar auf:
 
 - a. den Transport von Rohöl der Zolltarifnummer 2709 00, wenn dieser bis zum 5. Dezember 2022 erfolgt;
 - b. den Transport von Erdölerzeugnissen der Zolltarifnummer 2710, wenn dieser bis zum 5. Februar 2023 erfolgt;
-- c.[^225]
+- c.[^226]
   den Transport von Rohöl und Erdölerzeugnissen während 90 Tagen nach einer Änderung von Anhang 28 und die Erbringung von technischer Hilfe, Vermittlungsdiensten und Finanzdienstleistungen sowie die Gewährung von Finanzmitteln im Zusammenhang mit einem solchen Transport, wenn:
   - 1. die genannten Tätigkeiten auf der Grundlage eines Vertrags erfolgen, der vor der Änderung von Anhang 28 geschlossen wurde, und
   - 2. der Einkaufspreis zum Zeitpunkt des Vertragsabschlusses die in Anhang 28 festgelegte Preisobergrenze nicht überstieg;
-- d.[^226] den Transport von Rohöl der Zolltarifnummer 2709 00 aus der Russischen Föderation oder mit Ursprung in der Russischen Föderation, das vor dem 16. Dezember 2022 im Verladehafen auf ein Schiff verladen und vor dem 19. Januar 2023 im Endbestimmungshafen entladen wurde und dessen Einkaufspreis die in Anhang 28 festgelegte Preisobergrenze übersteigt;
-- e.[^227] den Handel, die Vermittlung und den Transport von Erdölerzeugnissen der Zolltarifnummer 2710 aus der Russischen Föderation oder mit Ursprung in der Russischen Föderation, die vor dem 15. Februar 2023 im Verladehafen auf ein Schiff verladen und vor dem 11. April 2023 im Endbestimmungshafen entladen wurden und deren Einkaufspreis die in Anhang 28 festgelegte Preisobergrenze übersteigt.[^228]
+- d.[^227] den Transport von Rohöl der Zolltarifnummer 2709 00 aus der Russischen Föderation oder mit Ursprung in der Russischen Föderation, das vor dem 16. Dezember 2022 im Verladehafen auf ein Schiff verladen und vor dem 19. Januar 2023 im Endbestimmungshafen entladen wurde und dessen Einkaufspreis die in Anhang 28 festgelegte Preisobergrenze übersteigt;
+- e.[^228] den Handel, die Vermittlung und den Transport von Erdölerzeugnissen der Zolltarifnummer 2710 aus der Russischen Föderation oder mit Ursprung in der Russischen Föderation, die vor dem 15. Februar 2023 im Verladehafen auf ein Schiff verladen und vor dem 11. April 2023 im Endbestimmungshafen entladen wurden und deren Einkaufspreis die in Anhang 28 festgelegte Preisobergrenze übersteigt.[^229]
 
 <sup>26</sup>
 
@@ -1202,12 +1208,12 @@ Artikel 24*a* Absatz 1 ist nicht anwendbar auf:
 
 - a. die Entgegennahme von Zahlungen, die von der in Anhang 15 unter der SSID-Nummer 175-57347 genannten Organisation aufgrund eines Vertrags geschuldet werden, der bis zum 4. Februar 2023 erfüllt wurde;
 - b. Transaktionen, die vor dem 24. November 2022 mit der in Anhang 15 unter der SSID-Nummer 175-57347 genannten Organisation vertraglich vereinbart wurden und bis zum 4. Februar 2023 erfüllt sind;
-- c.[^229] die Entgegennahme von Zahlungen, die von der in Anhang 15 unter der SSID-Nummer 175-59958 genannten Organisation aufgrund eines Vertrags geschuldet werden, der bis zum 26. April 2023 erfüllt wurde;
-- d.[^230] Transaktionen, die vor dem 25. Januar 2023 mit der in Anhang 15 unter der SSID-Nummer 175-59958 genannten Organisation vertraglich vereinbart wurden und bis zum 26. April 2023 erfüllt sind.[^231]
+- c.[^230] die Entgegennahme von Zahlungen, die von der in Anhang 15 unter der SSID-Nummer 175-59958 genannten Organisation aufgrund eines Vertrags geschuldet werden, der bis zum 26. April 2023 erfüllt wurde;
+- d.[^231] Transaktionen, die vor dem 25. Januar 2023 mit der in Anhang 15 unter der SSID-Nummer 175-59958 genannten Organisation vertraglich vereinbart wurden und bis zum 26. April 2023 erfüllt sind.[^232]
 
-<sup>27</sup> Artikel 28*e* Absatz 1<sup>bis</sup> ist nicht auf die Erbringung von Dienstleistungen anwendbar, die erforderlich sind, um Verträge, die vor dem 24. November 2022 geschlossen wurden und mit den Bestimmungen von Artikel 28*e*nicht vereinbar sind, bis zum 4. Februar 2023 zu beenden.[^232]
+<sup>27</sup> Artikel 28*e* Absatz 1<sup>bis</sup> ist nicht auf die Erbringung von Dienstleistungen anwendbar, die erforderlich sind, um Verträge, die vor dem 24. November 2022 geschlossen wurden und mit den Bestimmungen von Artikel 28*e*nicht vereinbar sind, bis zum 4. Februar 2023 zu beenden.[^233]
 
-<sup>28</sup> Artikel 28*e* Absatz 1<sup>ter</sup> ist nicht auf die Erbringung von Dienstleistungen anwendbar, die erforderlich sind, um Verträge, die vor dem 25. Januar 2023 geschlossen wurden und mit den Bestimmungen von Artikel 28*e* nicht vereinbar sind, bis zum 24. Februar 2023 zu beenden.[^233]
+<sup>28</sup> Artikel 28*e* Absatz 1<sup>ter</sup> ist nicht auf die Erbringung von Dienstleistungen anwendbar, die erforderlich sind, um Verträge, die vor dem 25. Januar 2023 geschlossen wurden und mit den Bestimmungen von Artikel 28*e* nicht vereinbar sind, bis zum 24. Februar 2023 zu beenden.[^234]
 
 ###### Art. 36 Inkrafttreten
 
@@ -1217,13 +1223,13 @@ Anhang 1
 
 (Art. 5 Abs. 1 und 2)
 
-# Güter zur militärischen und technologischen Stärkung oder zur Entwicklung des Verteidigungs- und Sicherheitssektors[^234]
+# Güter zur militärischen und technologischen Stärkung oder zur Entwicklung des Verteidigungs- und Sicherheitssektors[^235]
 
 Anhang 2
 
 (Art. 6 Abs. 3 Bst. a, 35 Abs. 4)
 
-# Endempfänger nach Art. 6 Abs. 3 Bst. a, 35 Abs. 4[^235]
+# Endempfänger nach Art. 6 Abs. 3 Bst. a, 35 Abs. 4[^236]
 
 Anhang 3
 
@@ -1538,49 +1544,49 @@ Anhang 8
 
 (Art. 15 Abs. 1 und 4 sowie 29 Abs. 1)
 
-# Natürliche Personen, gegen die sich die Finanzsanktionen und das Ein- und Durchreiseverbot richten, <br>sowie Unternehmen und Organisationen, gegen die sich die Finanzsanktionen richten[^236]
+# Natürliche Personen, gegen die sich die Finanzsanktionen und das Ein- und Durchreiseverbot richten, <br>sowie Unternehmen und Organisationen, gegen die sich die Finanzsanktionen richten[^237]
 
 Anhang 9
 
 (Art. 18 Abs. 1 Bst. a und b sowie 19 Abs. 3 Bst. c)
 
-# Banken und andere Unternehmen, <br>die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen[^237]
+# Banken und andere Unternehmen, <br>die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen[^238]
 
 Anhang 10
 
 (Art. 18 Abs. 2 Bst. a und b)
 
-# Banken und andere Unternehmen, <br>die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen[^238]
+# Banken und andere Unternehmen, <br>die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen[^239]
 
 Anhang 11
 
 (Art. 18 Abs. 2 Bst. a und b)
 
-# Banken und andere Unternehmen, <br>die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen[^239]
+# Banken und andere Unternehmen, <br>die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen[^240]
 
 Anhang 12
 
 (Art. 18 Abs. 3 Bst. a)
 
-# Banken und andere Unternehmen <br>die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen[^240]
+# Banken und andere Unternehmen <br>die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen[^241]
 
 Anhang 13
 
 (Art. 18 Abs. 3 Bst. a)
 
-# Banken und andere Unternehmen, <br>die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen[^241]
+# Banken und andere Unternehmen, <br>die Restriktionen auf dem Geld- und Kapitalmarkt unterliegen[^242]
 
 Anhang 14
 
 (Art. 27)
 
-# Banken und andere Unternehmen, die dem Verbot der Bereitstellung spezialisierter Nachrichtenübermittlungsdienste für den Zahlungsverkehr unterliegen[^242]
+# Banken und andere Unternehmen, die dem Verbot der Bereitstellung spezialisierter Nachrichtenübermittlungsdienste für den Zahlungsverkehr unterliegen[^243]
 
 Anhang 15
 
 (Art. 24*a* Abs. 1 Bst. a)
 
-# Banken und andere Organisationen, <br>die Transaktionsverboten unterliegen[^243]
+# Banken und andere Organisationen, <br>die Transaktionsverboten unterliegen[^244]
 
 Anhang 16
 
@@ -2402,7 +2408,7 @@ Anhang 23
 
 (Art. 11*a* Abs. 1)
 
-# Güter für die Stärkung der Industrie[^244]
+# Güter für die Stärkung der Industrie[^245]
 
 Anhang 24
 
@@ -2419,7 +2425,7 @@ Anhang 25
 
 (Art. 29*b*)
 
-# Russische Medien[^245]
+# Russische Medien[^246]
 
 Anhang 26
 
@@ -2699,77 +2705,78 @@ Vanadium
 [^169]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
 [^170]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
 [^171]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
-[^172]: SR 142.204
-[^173]: Eingefügt durch Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
-[^174]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 31. Aug. 2022 um 18.00 Uhr (AS 2022 477).
-[^175]: SR 748.111.1
-[^176]: Eingefügt durch Ziff. I der V vom 29. März 2023, in Kraft seit 29. März 2023 um 20.00 Uhr (AS 2023 168).
-[^177]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
-[^178]: Eingefügt durch Ziff. I der V vom 31. Aug. 2022, in Kraft seit 31. Aug. 2022 um 18.00 Uhr (AS 2022 477).
-[^179]: SR 172.056.1
-[^180]: Diese Vereinbarung kann abgerufen werden unter www.lexfind.ch/fe/de/tol/33879/versions/219579/de
-[^181]: Diese Vereinbarung kann abgerufen werden unter www.lexfind.ch/fe/de/tol/33884/versions/219203/de
-[^182]: AS 2014 2803, 4059; 2015 809, 1015, 2311, 3821; 2016 995, 3435, 3881; 2017 1681, 4037, 5065, 7657; 2018 1177, 2139, 2535, 3025, 3259, 5341; 2019 613, 1085, 1953, 3089; 2020 449, 1153, 3889, 4157; 2021 175, 568, 626; 2022 8, 138, 143, 144
-[^183]: AS 2014 877, 1003, 1213, 2479
-[^184]: Fassung gemäss Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
-[^185]: Eingefügt durch Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
-[^186]: Eingefügt durch Ziff. I der V vom 29. März 2023, in Kraft seit 29. März 2023 um 20.00 Uhr (AS 2023 168).
-[^187]: SR 946.202.1
-[^188]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 31. Aug. 2022 um 18.00 Uhr (AS 2022 477).
-[^189]: Eingefügt durch Ziff. I der V vom 27. April 2022, in Kraft seit 29. Juli 2022 (AS 2022 260).
-[^190]: Eingefügt durch Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
-[^191]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
-[^192]: Eingefügt durch Ziff. I der V vom 29. März 2023, in Kraft seit 29. März 2023 um 20.00 Uhr (AS 2023 168).
-[^193]: SR 631.0
-[^194]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
-[^195]: [AS 2014 2803, 4059; 2015 809, 1015, 2311, 3821; 2016 995, 3435, 3881; 2017 1681, 4037, 5065, 7657; 2018 1177, 2139, 2535, 3025, 3259, 5341; 2019 613, 1085, 1953, 3089; 2020 449, 1153, 3889, 4157; 2021 175, 568, 626; 2022 8, 138, 143, 144]
-[^196]: Eingefügt durch Ziff. I der V vom 25. März 2022, in Kraft seit 25. März 2022 um 23.00 Uhr (AS 2022 198).
+[^172]: Eingefügt durch Ziff. I der V vom 29. März 2023, in Kraft seit 27. April 2023 (AS 2023 168).
+[^173]: SR 142.204
+[^174]: Eingefügt durch Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
+[^175]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 31. Aug. 2022 um 18.00 Uhr (AS 2022 477).
+[^176]: SR 748.111.1
+[^177]: Eingefügt durch Ziff. I der V vom 29. März 2023, in Kraft seit 29. März 2023 um 20.00 Uhr (AS 2023 168).
+[^178]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
+[^179]: Eingefügt durch Ziff. I der V vom 31. Aug. 2022, in Kraft seit 31. Aug. 2022 um 18.00 Uhr (AS 2022 477).
+[^180]: SR 172.056.1
+[^181]: Diese Vereinbarung kann abgerufen werden unter www.lexfind.ch/fe/de/tol/33879/versions/219579/de
+[^182]: Diese Vereinbarung kann abgerufen werden unter www.lexfind.ch/fe/de/tol/33884/versions/219203/de
+[^183]: AS 2014 2803, 4059; 2015 809, 1015, 2311, 3821; 2016 995, 3435, 3881; 2017 1681, 4037, 5065, 7657; 2018 1177, 2139, 2535, 3025, 3259, 5341; 2019 613, 1085, 1953, 3089; 2020 449, 1153, 3889, 4157; 2021 175, 568, 626; 2022 8, 138, 143, 144
+[^184]: AS 2014 877, 1003, 1213, 2479
+[^185]: Fassung gemäss Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
+[^186]: Eingefügt durch Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
+[^187]: Eingefügt durch Ziff. I der V vom 29. März 2023, in Kraft seit 29. März 2023 um 20.00 Uhr (AS 2023 168).
+[^188]: SR 946.202.1
+[^189]: Fassung gemäss Ziff. I der V vom 31. Aug. 2022, in Kraft seit 31. Aug. 2022 um 18.00 Uhr (AS 2022 477).
+[^190]: Eingefügt durch Ziff. I der V vom 27. April 2022, in Kraft seit 29. Juli 2022 (AS 2022 260).
+[^191]: Eingefügt durch Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
+[^192]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
+[^193]: Eingefügt durch Ziff. I der V vom 29. März 2023, in Kraft seit 29. März 2023 um 20.00 Uhr (AS 2023 168).
+[^194]: SR 631.0
+[^195]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
+[^196]: [AS 2014 2803, 4059; 2015 809, 1015, 2311, 3821; 2016 995, 3435, 3881; 2017 1681, 4037, 5065, 7657; 2018 1177, 2139, 2535, 3025, 3259, 5341; 2019 613, 1085, 1953, 3089; 2020 449, 1153, 3889, 4157; 2021 175, 568, 626; 2022 8, 138, 143, 144]
 [^197]: Eingefügt durch Ziff. I der V vom 25. März 2022, in Kraft seit 25. März 2022 um 23.00 Uhr (AS 2022 198).
 [^198]: Eingefügt durch Ziff. I der V vom 25. März 2022, in Kraft seit 25. März 2022 um 23.00 Uhr (AS 2022 198).
-[^199]: Heute: Artikel 14a Absätze 1 und 3
-[^200]: Eingefügt durch Ziff. I der V vom 25. März 2022, in Kraft seit 25. März 2022 um 23.00 Uhr (AS 2022 198).
-[^201]: Eingefügt durch Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
-[^202]: Eingefügt durch Ziff. I der V vom 27. April 2022 (AS 2022 260). Fassung gemäss Ziff. I der V vom 29. März 2023, in Kraft seit 29. März 2023 um 20.00 Uhr (AS 2023 168).
-[^203]: Eingefügt durch Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
+[^199]: Eingefügt durch Ziff. I der V vom 25. März 2022, in Kraft seit 25. März 2022 um 23.00 Uhr (AS 2022 198).
+[^200]: Heute: Artikel 14a Absätze 1 und 3
+[^201]: Eingefügt durch Ziff. I der V vom 25. März 2022, in Kraft seit 25. März 2022 um 23.00 Uhr (AS 2022 198).
+[^202]: Eingefügt durch Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
+[^203]: Eingefügt durch Ziff. I der V vom 27. April 2022 (AS 2022 260). Fassung gemäss Ziff. I der V vom 29. März 2023, in Kraft seit 29. März 2023 um 20.00 Uhr (AS 2023 168).
 [^204]: Eingefügt durch Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
 [^205]: Eingefügt durch Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
 [^206]: Eingefügt durch Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
-[^207]: Eingefügt durch Ziff. I der V vom 27. April 2022 (AS 2022 260). Fassung gemäss Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
-[^208]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
-[^209]: Fassung gemäss Ziff. I der V vom 29. März 2023, in Kraft seit 29. März 2023 um 20.00 Uhr (AS 2023 168).
-[^210]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
+[^207]: Eingefügt durch Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
+[^208]: Eingefügt durch Ziff. I der V vom 27. April 2022 (AS 2022 260). Fassung gemäss Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
+[^209]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
+[^210]: Fassung gemäss Ziff. I der V vom 29. März 2023, in Kraft seit 29. März 2023 um 20.00 Uhr (AS 2023 168).
 [^211]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
 [^212]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
-[^213]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
-[^214]: Eingefügt durch Ziff. I der V vom 29. März 2023, in Kraft seit 29. März 2023 um 20.00 Uhr (AS 2023 168).
+[^213]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
+[^214]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
 [^215]: Eingefügt durch Ziff. I der V vom 29. März 2023, in Kraft seit 29. März 2023 um 20.00 Uhr (AS 2023 168).
 [^216]: Eingefügt durch Ziff. I der V vom 29. März 2023, in Kraft seit 29. März 2023 um 20.00 Uhr (AS 2023 168).
-[^217]: Eingefügt durch Ziff. I der V vom 25. Jan. 2023, in Kraft seit 25. Jan. 2023 um 18.00 Uhr (AS 2023 31).
-[^218]: Heute: Artikel 14a Absätze 1 und 3
-[^219]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
+[^217]: Eingefügt durch Ziff. I der V vom 29. März 2023, in Kraft seit 29. März 2023 um 20.00 Uhr (AS 2023 168).
+[^218]: Eingefügt durch Ziff. I der V vom 25. Jan. 2023, in Kraft seit 25. Jan. 2023 um 18.00 Uhr (AS 2023 31).
+[^219]: Heute: Artikel 14a Absätze 1 und 3
 [^220]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
-[^221]: Eingefügt durch Ziff. I der V vom 29. März 2023, in Kraft seit 29. März 2023 um 20.00 Uhr (AS 2023 168).
+[^221]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
 [^222]: Eingefügt durch Ziff. I der V vom 29. März 2023, in Kraft seit 29. März 2023 um 20.00 Uhr (AS 2023 168).
-[^223]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022 (AS 2022 708). Fassung gemäss Ziff. I der V vom 25. Jan. 2023, in Kraft seit 25. Jan. 2023 um 18.00 Uhr (AS 2023 31).
-[^224]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
-[^225]: Fassung gemäss Ziff. I der V vom 16. Dez. 2022, in Kraft seit 16. Dez. 2022 um 18.00 Uhr (AS 2022 824).
-[^226]: Eingefügt durch Ziff. I der V vom 16. Dez. 2022 (AS 2022 824). Fassung gemäss Ziff. I der V vom 25. Jan. 2023, in Kraft seit 25. Jan. 2023 um 18.00 Uhr (AS 2023 31).
-[^227]: Eingefügt durch Ziff. I der V vom 15. Febr. 2023, in Kraft seit 15. Febr. 2023 um 18.00 Uhr (AS 2023 71).
-[^228]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
-[^229]: Eingefügt durch Ziff. I der V vom 25. Jan. 2023, in Kraft seit 25. Jan. 2023 um 18.00 Uhr (AS 2023 31).
+[^223]: Eingefügt durch Ziff. I der V vom 29. März 2023, in Kraft seit 29. März 2023 um 20.00 Uhr (AS 2023 168).
+[^224]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022 (AS 2022 708). Fassung gemäss Ziff. I der V vom 25. Jan. 2023, in Kraft seit 25. Jan. 2023 um 18.00 Uhr (AS 2023 31).
+[^225]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
+[^226]: Fassung gemäss Ziff. I der V vom 16. Dez. 2022, in Kraft seit 16. Dez. 2022 um 18.00 Uhr (AS 2022 824).
+[^227]: Eingefügt durch Ziff. I der V vom 16. Dez. 2022 (AS 2022 824). Fassung gemäss Ziff. I der V vom 25. Jan. 2023, in Kraft seit 25. Jan. 2023 um 18.00 Uhr (AS 2023 31).
+[^228]: Eingefügt durch Ziff. I der V vom 15. Febr. 2023, in Kraft seit 15. Febr. 2023 um 18.00 Uhr (AS 2023 71).
+[^229]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
 [^230]: Eingefügt durch Ziff. I der V vom 25. Jan. 2023, in Kraft seit 25. Jan. 2023 um 18.00 Uhr (AS 2023 31).
-[^231]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
+[^231]: Eingefügt durch Ziff. I der V vom 25. Jan. 2023, in Kraft seit 25. Jan. 2023 um 18.00 Uhr (AS 2023 31).
 [^232]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
-[^233]: Eingefügt durch Ziff. I der V vom 25. Jan. 2023, in Kraft seit 25. Jan. 2023 um 18.00 Uhr (AS 2023 31).
-[^234]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2023/168 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^233]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
+[^234]: Eingefügt durch Ziff. I der V vom 25. Jan. 2023, in Kraft seit 25. Jan. 2023 um 18.00 Uhr (AS 2023 31).
 [^235]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2023/168 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^236]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2023/188 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^237]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^236]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2023/168 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^237]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2023/188 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^238]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^239]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^240]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^241]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^242]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^243]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/708 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^244]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2023/168 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^245]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2023/188 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^243]: Der Anhang wird weder in der AS noch in der SR veröffentlicht. Der Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^244]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/708 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^245]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2023/168 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^246]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2023/188 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
