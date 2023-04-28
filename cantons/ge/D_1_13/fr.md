@@ -1,194 +1,244 @@
 ---
 jurisdiction: "GE"
 number: "D 1 13"
-title: "Loi concernant le traitement et la retraite des magistrats de la Cour des comptes"
+title: "Loi concernant le traitement et la retraite des magistrates et magistrats de la Cour des comptes"
 lang: "fr"
-version: "2011-08-30"
-source: "https://www.lexfind.ch/tolv/218363/fr"
+version: "2023-04-29"
+source: "https://www.lexfind.ch/tolv/247521/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31789"
 format: "pdf"
 ---
 
-rsGE D 1 13: Loi concernant le traitement et la retraite des magistrats de la Cour ...
+rsGE D 1 13: Loi concernant le traitement et la retraite des magistrates et magistrats de la Cour ...
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 30 août 2011
+Refonte
 
 Loi concernant le traitement et la
-retraite des magistrats de la Cour
-des comptes
+retraite des magistrates et
+magistrats de la Cour des
+comptes
 (LTRCC)
 
 D 1 13
 
-du 26 juin 2008
-(Entrée en vigueur : 1er janvier 2007)
+du 3 mars 2023
+(Entrée en vigueur : 29 avril 2023)
 
-Le
-GRAND
+Le GRAND CONSEIL de la République et canton de Genève,
+vu la loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité, du 25 juin 1982 (ci-après :
+la loi fédérale),
 décrète ce qui suit :
 
 Chapitre I
 
-CONSEIL
-
-de
-
-la
-
-République
-
-et
-
-canton
-
-de
-
-Genève
-
-Traitement et indemnités
+Traitement
 
 Art. 1
-Principe
-1 Le traitement des membres titulaires de la Cour des comptes est déterminé selon l'échelle prévue à l'article
-2, alinéa 1, de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de
-l'Etat, du pouvoir judiciaire et des établissements hospitaliers (2), du 21 décembre 1973.
-2 Il est adapté chaque année, conformément aux dispositions prévues à l'article 14 de la loi citée à l'alinéa 1.
-Art. 2(1)
-Membres titulaires de la Cour des comptes
-Le traitement des membres de la Cour des comptes correspond au maximum de la classe 32 de l'échelle des
-traitements.
+Traitement
+Le traitement des magistrates et magistrats titulaires de la Cour des comptes est déterminé selon l’échelle
+prévue à l’article 2, alinéa 1, de la loi concernant le traitement et les diverses prestations alloués aux membres
+du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers, du 21 décembre 1973.
+Art. 2
+Magistrates et magistrats titulaires de la Cour des comptes
+1 Le traitement des magistrates et magistrats titulaires de la Cour des comptes correspond au maximum de la
+classe 32 de l’échelle des traitements.
+2 Outre son traitement, la présidente ou le président de la Cour des comptes reçoit une indemnité égale à 5%
+de son traitement annuel pour la durée de son mandat présidentiel.
 Art. 3
-Membres suppléants de la Cour des comptes
-La Cour des comptes fixe le montant des indemnités dues aux membres suppléants, par voie réglementaire.
+Magistrates et magistrats suppléants de la Cour des comptes
+La Cour des comptes fixe le montant des indemnités dues aux magistrates et magistrats suppléants, par voie
+réglementaire.
 
 Chapitre II
 
-Pensions de retraite et d'invalidité et prestations aux conjoints
-survivants, aux partenaires enregistrés et aux orphelins
+Prévoyance professionnelle
 
-Art. 4(1)
-Traitement déterminant
-Le traitement déterminant au sens des articles 5 et suivants de la présente loi correspond à 12,26/13 du
-traitement défini à l'article 2.
+Art. 4
+Institution de prévoyance
+1 Les magistrates et magistrats titulaires de la Cour des comptes sont assurés pendant la durée de l’exercice
+de leur fonction auprès d’une institution de prévoyance qui participe à l’application du régime de l’assurance
+obligatoire prévue par la loi fédérale.
+2 Les magistrates et magistrats titulaires de la Cour des comptes sont assurés selon un plan en primauté des
+cotisations.
+3 Après concertation avec le Conseil d’Etat, la Cour des comptes choisit l’institution de prévoyance auprès de
+laquelle les magistrates et magistrats titulaires de la Cour des comptes sont assurés, dans le respect des
+exigences de la loi fédérale, à l’exclusion de la Caisse de prévoyance de l’Etat de Genève (CPEG).
 Art. 5
-Pension de retraite
-1 Le magistrat titulaire de la Cour des comptes quittant sa charge après 12 ans de magistrature a droit à une
-pension annuelle.
-2 La pension annuelle est proportionnelle à la durée de la charge, à raison de 3,6% du dernier traitement
-déterminant par année de magistrature, sans dépasser 64% du dernier traitement déterminant.(1)
-3 Lorsque le droit à la pension s'ouvre avant l'âge de 60 ans révolus, la pension est réduite de 1% de son
-montant pour chaque année ou fraction d'année de différence entre l'âge du bénéficiaire à la date de l'ouverture
-de la pension et l'âge de 60 ans révolus.
-4 Le bénéficiaire dont le droit à la pension s'ouvre avant l'âge de 60 ans peut demander que sa pension ne soit
-servie qu'à partir d'un âge ultérieur mais au plus tard à l'âge de 60 ans révolus. Dans ce cas, la réduction est
-calculée sur la différence entre l'âge du bénéficiaire au moment où la pension est servie et l'âge de 60 ans
-révolus.
-5 Lorsque le bénéficiaire occupe un emploi public (y compris une fonction élective) et que le cumul de la pension
-et du traitement dépasse 75% du traitement qu'il recevait en sa qualité de magistrat titulaire de la Cour des
-comptes, la pension est diminuée de l'excédent.
-6 Lorsque le bénéficiaire reçoit ou a reçu également une pension ou un capital d'une corporation de droit public
-ou d'une institution de prévoyance dépendant directement ou indirectement d'une corporation de droit public et
+Traitement déterminant
+Le traitement déterminant est égal au traitement défini à l’article 2, alinéa 1.
+Art. 6
+Traitement assuré
+1 Le traitement assuré sert de base pour le calcul des cotisations et des prestations des membres salariés et
+de l’employeur.
 Source SILGENEVE PUBLIC, 1
 
-rsGE D 1 13: Loi concernant le traitement et la retraite des magistrats de la Cour ...
-que le montant cumulé des pensions, capital transformé en rente compris, dépasse 75% du traitement adapté
-le plus élevé, la pension allouée en application du présent article est diminuée de l'excédent.
-Art. 6
-Pension d'invalidité
-1 Le magistrat titulaire de la Cour des comptes qui devient incapable de remplir son mandat par suite d'accident
-ou de maladie dûment constaté a droit à une pension annuelle d'invalidité calculée conformément aux
-dispositions de l'article 5; la pension ne peut toutefois être inférieure à 40% du dernier traitement déterminant.(1)
-2 Lorsque le bénéficiaire reçoit ou a reçu également une pension ou un capital d'une corporation de droit public
-ou d'une institution de prévoyance dépendant directement ou indirectement d'une corporation de droit public et
-que le montant cumulé des pensions, capital transformé en rentes compris, dépasse 75% du traitement adapté
-le plus élevé, la pension allouée en application du présent article est diminuée de l'excédent.
-Art. 7
-Indemnité
-1 Le magistrat titulaire de la Cour des comptes qui ne bénéfice pas des dispositions des articles 5 et 6 a droit,
-lorsqu'il quitte sa charge, à une indemnité égale à 3 mois de traitement déterminant par année accomplie.
-Toutefois, cette indemnité ne peut être inférieure à 9 mois de traitement déterminant. L'indemnité est payable
-dans le mois qui suit la fin de l'exercice de la magistrature.(1)
-2 En cas de réélection, le magistrat de la Cour des comptes qui a touché une indemnité doit la rembourser s'il
-veut bénéficier d'une pension calculée sur la totalité de ses années de magistrature.
-3 Lorsque le bénéficiaire reçoit ou a reçu également une pension ou un capital d'une corporation de droit public
-ou d'une institution de prévoyance dépendant directement ou indirectement d'une corporation de droit public et
-que le montant cumulé des pensions, capital transformé en rentes compris, dépasse 75% du traitement adapté
-le plus élevé, l'indemnité allouée en application du présent article est diminuée de l'excédent.
-Art. 8
-Pensions au conjoint ou au partenaire enregistré d'un magistrat titulaire décédé
-1 Le conjoint ou le partenaire enregistré d'un magistrat titulaire de la Cour des comptes décédé en charge ou
-pensionné a droit, sa vie durant et jusqu'à son remariage ou un nouveau partenariat enregistré, à une pension
-égale à 40% du dernier traitement déterminant du défunt.(1)
-2 Le conjoint ou le partenaire enregistré n'a pas droit à une pension si le mariage ou le partenariat a été contracté
-ou enregistré après la cessation des fonctions du magistrat de la Cour des comptes.
-3 Lorsque le conjoint ou le partenaire enregistré du magistrat titulaire décédé reçoit également une pension ou
-un capital d'une corporation de droit public ou d'une institution de prévoyance dépendant directement ou
-indirectement d'une corporation de droit public et que le montant cumulé des pensions, capitaux transformés
-en rente compris, dépasse 40% du traitement le plus élevé sur lequel les prestations ont été calculées, la
-pension allouée en application de l'alinéa 1 est diminuée de l'excédent.
-Art. 9
-Pensions d'orphelins
-1 Chacun des enfants d'un magistrat titulaire de la Cour des comptes décédé en charge ou pensionné a droit,
-dès le décès de son père ou mère magistrat, jusqu'à l'âge de 18 ans révolus ou de 25 ans en cas
-d'apprentissage ou d'études sérieuses et régulières, à une pension annuelle calculée à raison de 10% du
-dernier traitement déterminant.(1)
-2 Le droit aux prestations pour orphelin subsiste tant que l'orphelin, invalide à raison de 70% au moins, n'est
-pas encore capable d'exercer une activité lucrative.
-3 L'enfant issu d'un mariage postérieur à la cessation des fonctions du magistrat titulaire de la Cour des comptes
-n'a pas droit à la pension d'orphelin.
-4 L'enfant légitimé, reconnu ou adopté avant la cessation des fonctions du magistrat titulaire de la Cour des
-comptes, a droit à la pension d'orphelin.
-5 L'enfant orphelin de père et de mère a droit au double de la pension d'orphelin visée à l'alinéa 1.
-6 Les pensions de veuve et d'orphelin ne peuvent, au total, excéder 64% du dernier traitement annuel du
-magistrat de la Cour des comptes décédé.
-7 Lorsque l'orphelin reçoit également une pension ou un capital d'une corporation de droit public ou d'une
-institution de prévoyance dépendant directement ou indirectement d'une corporation de droit public et que le
-montant cumulé des pensions, capitaux transformés en rente compris, dépasse 12% du traitement adapté le
-plus élevé sur lesquels les prestations ont été calculées, la pension allouée en application de l'alinéa 1 est
-diminuée de l'excédent.
-Art. 10(3) Retenue sur le traitement
-Le traitement des magistrats titulaires de la Cour des comptes subit une retenue de 7,3% du traitement
-déterminant à titre de contribution à la constitution des pensions.
-Source SILGENEVE PUBLIC, 2
+rsGE D 1 13: Loi concernant le traitement et la retraite des magistrates et magistrats de la Cour ...
+2 Le
 
-rsGE D 1 13: Loi concernant le traitement et la retraite des magistrats de la Cour ...
-Art. 11
-Paiement des pensions ou d'un capital
-Les pensions sont payables par mensualités, la première fois à la fin du mois qui suit l'ouverture du droit à la
-rente. Le magistrat peut demander que le versement du quart de son avoir de vieillesse déterminant pour le
-calcul de la prestation de vieillesse effectivement touchée lui soit versé sous la forme d'une prestation en capital.
-Art. 12
-Calcul des années de magistrature
-1 Dans le calcul des pensions et indemnités prévues par la présente loi, les années de magistrature sont
-comptées à partir de la date de l'élection, une année entamée étant comptée pour une année entière.
-2 Toutefois, lorsqu'un magistrat titulaire de la Cour des comptes est réélu un certain temps après avoir quitté sa
-charge, les fractions d'années de magistrature s'additionnent.
-Art. 13
-Caisse
-1 La caisse de prévoyance des conseillers d'Etat et du chancelier d'Etat assure les magistrats de la Cour des
-comptes contre les risques économiques de la vieillesse, de l'invalidité et de la mort.
-2 Le magistrat de la Cour des comptes est affilié à cette caisse de prévoyance dès le début de sa magistrature.
+traitement assuré correspond au traitement déterminant, moins une déduction de coordination avec
+l’assurance fédérale vieillesse et survivants (ci-après : AVS).
+3 La détermination du traitement assuré se fait sur une base annuelle ou par période de paie.
+Art. 7
+Déduction de coordination
+1 La déduction de coordination est égale à la moitié de la rente AVS maximale complète à laquelle s’ajoutent
+les 8,5% du traitement déterminant ramené à un taux d’activité de 100%. Toutefois, la déduction de coordination
+ne dépasse pas les 87,5% de la rente AVS maximale complète.
+2 La déduction de coordination est multipliée par le taux d’activité effectif.
+Art. 8
+Cotisations annuelles
+1 Le montant des bonifications de vieillesse est fixé à 25% du traitement assuré.
+2 Les bonifications de vieillesse sont à la charge des magistrates et magistrats titulaires de la Cour des comptes
+à concurrence de ⅓ et à la charge de l’Etat de Genève à concurrence de ⅔.
+3 Les cotisations de risque et de frais sont à la charge des magistrates et magistrats titulaires de la Cour des
+comptes à concurrence de ⅓ et à la charge de l’Etat de Genève à concurrence de ⅔.
+Art. 9
+Règlement de prévoyance
+Pour le surplus, les dispositions réglementaires de l’institution de prévoyance auprès de laquelle les magistrates
+et magistrats titulaires de la Cour des comptes sont assurés s’appliquent.
 
 Chapitre III
 
+Prestations de fin de l’exercice de la fonction
+
+Art. 10
+Allocation
+1 Les magistrates et magistrats titulaires de la Cour des comptes dont l’exercice de la fonction prend fin après
+une année complète de fonction ont droit à une allocation payée par l’Etat de Genève.
+2 L’allocation est payée dès le mois suivant la fin de l’exercice de la fonction.
+3 Le montant de l’allocation correspond à 70% du dernier traitement perçu durant l’exercice de la fonction, tel
+que défini à l’article 2, alinéa 1, de la présente loi.
+4 L’allocation est versée mensuellement dès le mois suivant la fin des rapports de fonction, pendant une durée
+de 24 mois à la magistrate ou au magistrat titulaire de la Cour des comptes dont la fonction prend fin après
+2 années complètes.
+5 Lorsque la fonction a été exercée pendant moins de 2 années complètes, la durée du droit à l’allocation
+correspond au nombre de mois d’exercice de la fonction.
+En cas de décès
+6 Si la magistrate ou le magistrat titulaire de la Cour des comptes décède avant la fin de la durée de versement
+de l’allocation, sa conjointe ou son conjoint, respectivement sa ou son partenaire, pour autant qu’elle ou il
+remplisse les conditions des articles 19, respectivement 19a, et 22 de la loi fédérale, a droit à 60% de l’allocation
+jusqu’au terme de la durée de versement prévue à l’alinéa 4 du présent article.
+7 Si la magistrate ou le magistrat titulaire de la Cour des comptes décède avant la fin de la durée de versement
+de l’allocation, les orphelines ou orphelins, pour autant qu’elles ou ils remplissent les conditions prévues aux
+articles 20 et 22 de la loi fédérale, ont droit chacun à 20% de l’allocation jusqu’au terme de la durée de
+versement prévue à l’alinéa 4 du présent article.
+8 Le total des versements en faveur de la conjointe ou du conjoint, respectivement de la ou du partenaire
+enregistré, et des orphelines ou orphelins ne peut pas excéder le montant de l’allocation; le cas échéant, des
+réductions proportionnelles sont effectuées.
+Surindemnisation
+9 Lorsque le cumul de l’allocation nette, du revenu de l’activité lucrative et des rentes ou prestations provenant
+d’assurances sociales ou d’institutions de prévoyance de l’allocataire dépasse 70% du dernier traitement perçu
+selon l’article 2, alinéa 1, de la présente loi, l’allocation est diminuée de l’excédent. Cette règle s’applique
+également aux versements effectués en faveur des survivantes ou survivants.
+10 Les allocataires ou leurs survivantes ou survivants doivent transmettre à l’Etat de Genève, sur demande, les
+renseignements concernant les revenus de leur activité lucrative et de leurs rentes ou prestations provenant
+d’assurances sociales ou d’institutions de prévoyance.
+Art. 11
+Traitement en cas d’incapacité de travail
+1 La magistrate ou le magistrat titulaire de la Cour des comptes incapable d’exercer sa fonction en raison d’une
+maladie ou d’un accident perçoit son traitement, indemnité présidentielle prévue à l’article 2, alinéa 2, exclue,
+mais au maximum pendant une durée de 24 mois depuis la date du début de l’incapacité à exercer sa fonction.
+Source SILGENEVE PUBLIC, 2
+
+rsGE D 1 13: Loi concernant le traitement et la retraite des magistrates et magistrats de la Cour ...
+2 La magistrate ou le magistrat titulaire de la Cour des comptes dont le mandat prend fin en raison d’une maladie
+
+ou d’un accident perçoit mensuellement l’équivalent de son dernier traitement, indemnité présidentielle prévue
+à l’article 2, alinéa 2, exclue, mais au maximum pendant une durée de 24 mois depuis la date du début de
+l’incapacité à exercer sa fonction. Ce versement est soumis à la condition que l’incapacité à exercer la fonction
+ait débuté durant les rapports de fonction et qu’un examen médical effectué durant l’exercice de la fonction
+confirme l’incapacité de la magistrate ou du magistrat titulaire de la Cour des comptes à assumer pleinement
+sa fonction.
+3 Le versement dû en vertu des alinéas 1 et 2 cesse lorsque la magistrate ou le magistrat titulaire de la Cour
+des comptes qui en bénéficie recouvre sa pleine capacité de travail, atteint l’âge de 65 ans ou décède, mais au
+plus tard 24 mois après la date du début de l’incapacité d’exercer sa fonction.
+4 Le traitement de la magistrate ou du magistrat titulaire de la Cour des comptes subit une retenue à titre de
+participation à la perte de gain en cas de maladie. Le montant de la retenue effectuée est identique à celle
+effectuée pour les membres du personnel de l’Etat de Genève, du pouvoir judiciaire et des établissements
+hospitaliers.
+5 Le versement de l’allocation prévue à l’article 10 succède au paiement du traitement en cas d’incapacité de
+travail à la condition que les conditions d’octroi soient réalisées à la date de la fin des rapports de fonction.
+6 Lorsque le cumul du montant versé selon les alinéas 1 et 2, du revenu d’une activité lucrative et des rentes
+ou prestations provenant d’assurances sociales ou d’institutions de prévoyance dépasse 100% du dernier
+traitement perçu selon l’article 2, alinéa 1, le montant est diminué de l’excédent.
+7 Le Conseil d’Etat édicte les dispositions d’exécution nécessaires.
+
+Chapitre IV
+
 Dispositions finales et transitoires
 
-Art. 14
+Art. 12
+Clause abrogatoire
+La loi concernant le traitement et la retraite des magistrats de la Cour des comptes, du 26 juin 2008, est abrogée.
+Art. 13
 Entrée en vigueur
-La présente loi entre en vigueur avec effet au 1er janvier 2007.
-Art. 15(3)
+La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuille d’avis officielle.
+Art. 14
 
-Dispositions transitoires
-Modifications du 23 juin 2011
-1 La retenue opérée sur le traitement des magistrats titulaires de la Cour des comptes prévue par l'article 10 est
-portée progressivement de 6,5% à 7,3% selon le calendrier suivant :
-a) dès le 1er janvier 2011 : 6,8%;
-b) dès le 1er janvier 2012 : 7%;
-c) dès le 1er janvier 2013 : 7,3%.
-2 La cotisation prévue à l'article 15, alinéa 1, est prélevée pour la première fois le mois qui suit l'entrée en
-vigueur de la présente modification.
+Disposition transitoire – Traitement des magistrates et magistrats de la Cour des comptes
+qui sont déjà en fonction lors de l’entrée en vigueur de la présente loi
+1 Les magistrates et magistrats titulaires de la Cour des comptes déjà en fonction lors de l’entrée en vigueur de
+la présente loi ont droit au paiement du traitement selon l’article 11 de la présente loi, aux conditions dudit
+article. Elles ou ils ne peuvent toutefois pas cumuler le paiement du traitement en cas d’incapacité de travail et
+une pension selon les termes de la loi concernant le traitement et la retraite des magistrats de la Cour des
+comptes, du 26 juin 2008, abrogée lors de l’entrée en vigueur de la présente loi.
+2 Le traitement des magistrates et magistrats titulaires de la Cour des comptes déjà en fonction lors de l’entrée
+en vigueur de la présente loi subit une retenue de 7,3% à titre de contribution aux prestations relevant de la
+prévoyance professionnelle selon la loi fédérale et de l’indemnisation de la fin de l’exercice de la fonction. Cette
+retenue comprend la moitié des bonifications de vieillesse minimales selon la loi fédérale.
+3 Le traitement des magistrates et magistrats titulaires de la Cour des comptes déjà en fonction lors de l’entrée
+en vigueur de la présente loi subit une retenue d’un montant identique à celle effectuée pour les membres du
+personnel de l’Etat de Genève, du pouvoir judiciaire et des établissements hospitaliers à titre de participation à
+la perte de gain en cas de maladie prévue à l’article 11 de la présente loi.
+Art. 15
+
+Disposition transitoire – Prévoyance professionnelle et prestations de fin de l’exercice de la
+fonction en faveur des magistrates et magistrats de la Cour des comptes qui sont déjà en
+fonction lors de l’entrée en vigueur de la présente loi
+1 Les magistrates et magistrats titulaires de la Cour des comptes qui sont déjà en fonction lors de l’entrée en
+vigueur de la présente loi sont assurés contre les risques économiques de la vieillesse, de l’invalidité et du
+décès relevant de la prévoyance professionnelle conformément à la loi fédérale auprès de la Caisse de
+prévoyance des conseillers d’Etat et du chancelier d’Etat (ci-après : la Caisse de prévoyance) et non auprès de
+l’institution de prévoyance désignée à l’article 4 de la présente loi.
+2 Les magistrates et magistrats titulaires de la Cour des comptes qui sont déjà en fonction lors de l’entrée en
+vigueur de la présente loi ont droit, lorsqu’elles ou ils quittent leur fonction, aux prestations qui leur auraient été
+dues selon la loi concernant le traitement et la retraite des magistrats de la Cour des comptes, du 26 juin 2008,
+abrogée lors de l’entrée en vigueur de la présente loi.
+3 Les magistrates et magistrats titulaires de la Cour des comptes qui sont déjà en fonction lors de l’entrée en
+vigueur de la présente loi ont droit aux prestations minimales selon la loi fédérale et la loi fédérale sur le libre
+passage dans la prévoyance professionnelle vieillesse, survivants et invalidité, du 17 décembre 1993, calculées
+sur la base du salaire coordonné selon l’article 8 de la loi fédérale et selon le plan minimal défini dans cette
+Source SILGENEVE PUBLIC, 3
+
+rsGE D 1 13: Loi concernant le traitement et la retraite des magistrates et magistrats de la Cour ...
+dernière, lorsque la loi concernant le traitement et la retraite des magistrats de la Cour des comptes, du 26 juin
+2008, abrogée lors de l’entrée en vigueur de la présente loi, ne prévoit pas expressément ces prestations
+minimales.
+4 Les prestations qui ne relèvent pas de la prévoyance professionnelle selon la loi fédérale relèvent de
+l’indemnisation de la fin de l’exercice de la fonction. L’Etat de Genève en est le débiteur. Il en est notamment
+ainsi de l’indemnité prévue à l’article 7 de la loi concernant le traitement et la retraite des magistrats de la Cour
+des comptes, du 26 juin 2008, abrogée lors de l’entrée en vigueur de la présente loi, et des pensions payées
+avant l’âge de 58 ans.
+5 La magistrate ou le magistrat titulaire de la Cour des comptes qui perçoit des prestations de retraite après
+l’âge de 58 ans ne peut pas prétendre au versement d’une prestation de libre passage.
+6 Un versement anticipé au titre de l’encouragement à la propriété du logement ne peut porter que sur le
+minimum prévu par la loi fédérale et entraîne la diminution des expectatives de pension, selon un calcul
+actuariel. Il en est de même lorsqu’un paiement doit être effectué par la Caisse de prévoyance dans le contexte
+d’un divorce.
+7 Le versement de prestations dans le contexte d’un divorce en faveur d’une ex-conjointe ou d’un ex-conjoint
+d’un membre pensionné entraîne la diminution de la rente en cours, selon un calcul actuariel.
+8 La magistrate ou le magistrat titulaire de la Cour des comptes en faveur duquel la Caisse de prévoyance verse
+une prestation de libre passage ne peut plus prétendre au paiement de pensions prévues par la loi concernant
+le traitement et la retraite des magistrats de la Cour des comptes, du 26 juin 2008, abrogée lors de l’entrée en
+vigueur de la présente loi.
+9 Les magistrates et magistrats titulaires de la Cour des comptes déjà en fonction lors de l’entrée en vigueur de
+la présente loi ne bénéficient pas de l’allocation définie à l’article 10 de la présente loi.
+Art. 16
+Indexation des pensions
+Les pensions dont s’acquitte la Caisse de prévoyance ou l’Etat de Genève en faveur des magistrates et
+magistrats titulaires de la Cour des comptes sont indexées comme les pensions versées par la Caisse de
+prévoyance de l’Etat de Genève.
 
 RSG
 D 1 13
@@ -196,12 +246,10 @@ D 1 13
 Intitulé
 
 L concernant le traitement et la
-retraite des magistrats de la Cour
-des comptes
-Modifications :
-1. n.t. : 2, 4, 5/2, 6/1, 7/1, 8/1, 9/1, 10
-2. n.t. : rectification selon 7C/1, B 2 05 (1/1)
-3. n. : 15; n.t. : 10
+retraite des magistrates et
+magistrats de la Cour des
+comptes
+Modification : néant
 
 Date
 d'adoption
@@ -209,16 +257,8 @@ d'adoption
 Entrée en
 vigueur
 
-26.06.2008
+03.03.2023
 
-01.01.2007
+29.04.2023
 
-13.03.2009
-31.08.2010
-23.06.2011
-
-01.01.2009
-31.08.2010
-30.08.2011
-
-Source SILGENEVE PUBLIC, 3
+Source SILGENEVE PUBLIC, 4
