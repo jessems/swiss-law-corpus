@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/615"
 title: "Verordnung des BLV vom 15. Oktober 2021 über Massnahmen zur Verhinderung der Einschleppung der Aviären Influenza aus bestimmten Mitgliedstaaten der Europäischen Union sowie Nordirland"
 lang: "de"
-version: "2023-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/615/20230401/de/xml/fedlex-data-admin-ch-eli-cc-2021-615-20230401-de-xml-3.xml"
+version: "2023-04-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/615/20230429/de/xml/fedlex-data-admin-ch-eli-cc-2021-615-20230429-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des BLV <br>über Massnahmen zur Verhinderung <br>der Einschleppung der Aviären Influenza aus bestimmten <br>Mitgliedstaaten der Europäischen Union<sup>[^1]</sup>
 
-vom 15. Oktober 2021 (Stand am 1. April 2023)
+vom 15. Oktober 2021 (Stand am 29. April 2023)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 
@@ -66,13 +66,15 @@ Die betroffenen Mitgliedstaaten der EU sowie die dort festgelegten Sperrzonen we
 
 | EU-Grunderlass | Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse <br>mit Publikationsdaten |
 |---|---|
-| Durchführungsbeschluss (EU) 2021/641 | Durchführungsbeschluss (EU) 2021/641 der Kommission vom 16. April 2021 betreffend Sofortmassnahmen im Zusammenhang mit Ausbrüchen der hochpathogenen Aviären Influenza in bestimmten Mitgliedstaaten, ABl. L 134 vom 20.4.2021, S. 166; zuletzt geändert durch Durchführungsbeschluss (EU) 2023/665, ABl. L 83 vom 22.3.2023, S. 70 |
+| Durchführungsbeschluss (EU) 2021/641 | Durchführungsbeschluss (EU) 2021/641 der Kommission vom 16. April 2021 betreffend Sofortmassnahmen im Zusammenhang mit Ausbrüchen der hochpathogenen Aviären Influenza in bestimmten Mitgliedstaaten, ABl. L 134 vom 20.4.2021, S. 166; zuletzt geändert durch Durchführungsbeschluss (EU) 2023/816, ABl. L 102 vom 17.4.2023, S. 22 |
 
 ## 2 Betroffene Mitgliedstaaten der EU
 
 In folgenden Mitgliedstaaten der EU bestehen Sperrzonen:
 
-Belgien
+Bulgarien
+
+Dänemark
 
 Deutschland
 
@@ -82,13 +84,13 @@ Frankreich
 
 Italien
 
-Niederlande
+Litauen
 
 Polen
 
-Slowenien
+Schweden
 
-Spanien
+Slowakei
 
 Tschechien
 
