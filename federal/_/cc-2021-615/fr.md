@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/615"
 title: "Ordonnance de l’OSAV du 15 octobre 2021 instituant des mesures destinées à prévenir l’introduction de l’influenza aviaire présente dans certains États membres de l’Union européenne et en Irlande du Nord"
 lang: "fr"
-version: "2023-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/615/20230401/fr/xml/fedlex-data-admin-ch-eli-cc-2021-615-20230401-fr-xml-3.xml"
+version: "2023-04-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/615/20230429/fr/xml/fedlex-data-admin-ch-eli-cc-2021-615-20230429-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance de l’OSAV <br>instituant des mesures destinées à prévenir l’introduction<br>de l’influenza aviaire présente dans certains États membres <br>de l’Union européenne<sup>[^1]</sup>
 
-du 15 octobre 2021 (État le 1<sup>er</sup> avril 2023)
+du 15 octobre 2021 (État le 29 avril 2023)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 
@@ -66,7 +66,7 @@ Les États membres de l’UE concernés ainsi que leurs zones réglementées son
 
 | Acte législatif de l’UE | Titre et date de publication du texte législatif et dates de publication <br>des actes modificateurs |
 |---|---|
-| Décision d’exécution (UE) 2021/641 | Décision d’exécution (UE) 2021/641 de la Commission du 16 avril 2021 concernant des mesures d’urgence motivées par l’apparition de foyers d’influenza aviaire hautement pathogène dans certains États membres, JO L 134 du 20.4.2021, p. 166; modifiée en dernier lieu par la décision d’exécution (UE) 2023/665, JO L 83 du 22.3.2023, p. 70 |
+| Décision d’exécution (UE) 2021/641 | Décision d’exécution (UE) 2021/641 de la Commission du 16 avril 2021 concernant des mesures d’urgence motivées par l’apparition de foyers d’influenza aviaire hautement pathogène dans certains États membres, JO L 134 du 20.4.2021, p. 166; modifiée en dernier lieu par la décision d’exécution (UE) 2023/816, JO L 102 du 17.4.2023, p. 22 |
 
 ## 2 États membres de l’UE
 
@@ -74,9 +74,9 @@ Des zones réglementées ont été délimitées dans les États membres de l’U
 
 Allemagne
 
-Belgique
+Bulgarie
 
-Espagne
+Danemark
 
 Estonie
 
@@ -86,11 +86,13 @@ Hongrie
 
 Italie
 
-Pays-Bas
+Lituanie
 
 Pologne
 
-Slovénie
+Slovaquie
+
+Suède
 
 Tchéquie
 
