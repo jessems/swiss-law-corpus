@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "213.951"
 title: "Verordnung über die Anerkennung und Finanzierung von privaten Sonderschulen"
 lang: "de"
-version: "2021-10-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/213.951/versions/3226/show_as_json"
+version: "2023-05-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/213.951/versions/3482/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14710"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Anerkennung und Finanzierung von privaten Sonderschulen (Sonderschulverordnung)
 
-vom 03.02.2015 (Stand 01.10.2021)
+vom 03.02.2015 (Stand 01.05.2023)
 
 Die Regierung des Kantons St.Gallen erlässt
 
@@ -187,6 +187,20 @@ als Verordnung:[^2]
 <sup>2</sup> Die Abgeltung erfolgt durch leistungsabhängige Pauschalen.
 
 <sup>3</sup> Das Amt für Volksschule legt die Höhe der Beiträge der Unterhaltspflichtigen für Verpflegung sowie Betreuung und Pflege fest.
+
+###### Art. 20a\* Bereitstellung von zusätzlichen Sonderschulplätzen
+
+<sup>1</sup> Erfordert die Nachfrage die Bereitstellung von zusätzlichen Sonderschulplätzen, kann der Kanton der Sonderschule zusätzlich zu den Pauschalen nach Art. 22 dieses Erlasses einmalig die zur Gewährleistung eines ausreichenden Grundschulunterrichts pädagogisch und betrieblich nötigen Anschaffungen vergüten.
+
+<sup>2</sup> Ein Beitrag des Kantons an die Anschaffungen nach Abs. 1 dieser Bestimmung setzt voraus, dass der Betriebsfonds der Sonderschule in der Bilanz der letzten Jahresrechnung zehn Prozent des kumulierten Betrags aus den Pauschalen Schule, Wohnen und Transport des vorangegangenen Kalenderjahres unterschreitet.
+
+<sup>3</sup> Das Bildungsdepartement legt auf Antrag der Sonderschule den Beitrag des Kantons fest. Er beträgt höchstens 1,5 Prozent des kumulierten Betrags aus den Pauschalen Schule, Wohnen und Transport des vorangegangenen Kalenderjahres.
+
+<sup>4</sup> Der Antrag der Sonderschule enthält insbesondere folgende Angaben:
+
+- a) Grobkonzept für die Kapazitätserweiterung;
+- b) Bezeichnung der pädagogisch und betrieblich nötigen Anschaffungen;
+- c) Kostenvoranschlag für die geplanten Anschaffungen.
 
 ###### Art. 21 Ausserkantonale Schülerinnen und Schüler
 
@@ -364,6 +378,7 @@ nGS 2015-020
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2015-020 | 03.02.2015 | 01.01.2015 |
+| Art. 20a | eingefügt | 2023-023 | 28.03.2023 | 01.05.2023 |
 | Art. 35, Abs. 2 | geändert | 2021-066 | 29.06.2021 | 01.10.2021 |
 
 # \* Änderungstabelle - Nach Erlassdatum
@@ -372,6 +387,7 @@ nGS 2015-020
 |---|---|---|---|---|
 | 03.02.2015 | 01.01.2015 | Erlass | Grunderlass | 2015-020 |
 | 29.06.2021 | 01.10.2021 | Art. 35, Abs. 2 | geändert | 2021-066 |
+| 28.03.2023 | 01.05.2023 | Art. 20a | eingefügt | 2023-023 |
 
 [^1]: sGS 213.1; abgekürzt VSG.
 [^2]: Abgekürzt SOV. Im Amtsblatt veröffentlicht am 16. Februar 2015, ABl 2015, 409 ff.; in Vollzug ab 1. Januar 2015.
