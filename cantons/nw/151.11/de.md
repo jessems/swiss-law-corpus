@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "151.11"
 title: "Reglement über die Geschäftsordnung des Landrates"
 lang: "de"
-version: "2018-03-15"
-source: "https://www.lexfind.ch/tolv/229217/de"
+version: "2023-05-01"
+source: "https://www.lexfind.ch/tolv/230582/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13281"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Reglement
 über die Geschäftsordnung des Landrates *
 (Landratsreglement, LRR)
-vom 16. September 1998 (Stand 15. März 2018)
+vom 16. September 1998 (Stand 1. Mai 2023)
 
 Der Landrat von Nidwalden,
 gestützt auf Art. 60 Abs. 3 der Kantonsverfassung sowie in Ausführung
@@ -1857,14 +1857,18 @@ beziehungsweise des Urhebers oder nach Abschluss der Diskussion erledigt.
 2
 
 § 112
-1
 
 5. Weiterbehandlung
 
-Der Regierungsrat erfüllt gutgeheissene Motionen und Postulate.
+Der Regierungsrat erfüllt gutgeheissene Motionen und Postulate innert
+zwei Jahren. *
+1
 
-Er erfüllt ein Postulat, indem er in einem separaten Bericht, im Rechenschaftsbericht oder im Rahmen einer Vorlage Bericht erstattet. Separate Berichte kann das Landratsbüro einer Kommission zur Prüfung
-zuweisen oder sie selbst prüfen.
+Er erfüllt ein Postulat, indem er in einem separaten Bericht, in einem
+der zwei auf die Gutheissung folgenden Rechenschaftsberichte oder im
+Rahmen einer Vorlage Bericht erstattet. Separate Berichte kann das
+Landratsbüro einer Kommission zur Prüfung zuweisen oder sie selbst
+prüfen. *
 2
 
 Der Regierungsrat erstattet in einem besonderen Abschnitt des Rechenschaftsberichtes dem Landrat jährlich Bericht über die noch nicht
@@ -1874,6 +1878,38 @@ abgeschriebenen Motionen und Postulate.
 32
 
 151.11
+§ 112a *
+
+5a. Fristverlängerung, Fristversäumnis
+
+Der Regierungsrat kann bis sechs Monate vor Ablauf der Frist deren
+Verlängerung um längstens ein Jahr beantragen. Lehnt der Landrat den
+Antrag ab, steht dem Regierungsrat eine Behandlungsfrist von längstens sechs Monaten nach der Ablehnung zu.
+1
+
+Die Aufsichtskommission prüft die Stichhaltigkeit der Gründe für die
+Fristverlängerung oder die Gründe für das Fristversäumnis.
+2
+
+Sie stellt dem Landrat Antrag auf Fristverlängerung. Bei Motionen
+kann sie auch die Überweisung an eine Fachkommission oder die
+Abschreibung beantragen.
+3
+
+§ 112b *
+
+5b. Erfüllung durch Fachkommission
+
+Die Fachkommission kann sich zur Erfüllung einer Motion unmittelbar
+an Mitarbeiterinnen und Mitarbeiter der Verwaltung wenden und diesen
+Aufträge erteilen. Sie teilt dies der zuständigen Direktion mit. Sie kann
+auch externe Fachpersonen beauftragen.
+1
+
+Sie unterbreitet dem Landrat eine Vorlage oder stellt Antrag auf
+Abschreibung der Motion.
+2
+
 § 113
 
 6. Abschreibung
@@ -1897,11 +1933,17 @@ Der Regierungsrat oder eine landrätliche Kommission können im Rahmen einer Vor
 Rechenschaftsberichtes beantragen.
 1
 
-Für Motionen und Postulate, die vor mehr als drei Jahren gutgeheissen wurden, aber noch nicht erfüllt sind, stellt der Regierungsrat in einem besonderen Abschnitt des Rechenschaftsberichtes den begründeten Antrag auf Abschreibung oder Aufrechterhaltung.
+Für Postulate, die vor mehr als drei Jahren gutgeheissen wurden, aber
+noch nicht erfüllt sind, stellt der Regierungsrat in einem besonderen
+Abschnitt des Rechenschaftsberichtes den begründeten Antrag auf
+Abschreibung oder Aufrechterhaltung. *
 2
 
-Das Landratsbüro wacht über die beförderliche Erledigung der vor
-mehr als drei Jahren gutgeheissenen Motionen und Postulate.
+33
+
+151.11
+Die Aufsichtskommission wacht über die beförderliche Erledigung der
+vor mehr als drei Jahren gutgeheissenen Motionen und Postulate. *
 3
 
 5 Übergangs- und Schlussbestimmungen
@@ -1909,11 +1951,17 @@ mehr als drei Jahren gutgeheissenen Motionen und Postulate.
 
 …
 
+§ 115a *
+
+Übergangsbestimmung zur Änderung vom ...
+
+Für Motionen und Postulate, die zum Zeitpunkt des Inkrafttretens dieser Änderung gutgeheissen sind, gelten die bisherigen Bestimmungen.
+1
+
 § 116
+1
 
 Inkrafttreten
-
-1
 
 Dieses Reglement tritt auf den 1. Oktober 1998 in Kraft.
 
@@ -1924,7 +1972,7 @@ aufzunehmen.
 Alle mit ihm im Widerspruch stehenden Bestimmungen sind aufgehoben.
 3
 
-33
+34
 
 151.11
 Änderungstabelle - Nach Beschluss
@@ -2288,7 +2336,7 @@ geändert
 
 A 2013, 197
 
-34
+35
 
 151.11
 Beschluss
@@ -2371,7 +2419,77 @@ aufgehoben
 
 A 2018, 432
 
-35
+29.03.2023
+
+01.05.2023
+
+§ 112 Abs. 1
+
+geändert
+
+2023-017
+
+29.03.2023
+
+01.05.2023
+
+§ 112 Abs. 2
+
+geändert
+
+2023-017
+
+29.03.2023
+
+01.05.2023
+
+§ 112a
+
+eingefügt
+
+2023-017
+
+29.03.2023
+
+01.05.2023
+
+§ 112b
+
+eingefügt
+
+2023-017
+
+29.03.2023
+
+01.05.2023
+
+§ 114 Abs. 2
+
+geändert
+
+2023-017
+
+29.03.2023
+
+01.05.2023
+
+§ 114 Abs. 3
+
+geändert
+
+2023-017
+
+29.03.2023
+
+01.05.2023
+
+§ 115a
+
+eingefügt
+
+2023-017
+
+36
 
 151.11
 Änderungstabelle - Nach Artikel
@@ -2735,7 +2853,7 @@ geändert
 
 A 2003, 1475
 
-36
+37
 
 151.11
 Element
@@ -2808,6 +2926,66 @@ geändert
 
 A 2013, 197
 
+§ 112 Abs. 1
+
+29.03.2023
+
+01.05.2023
+
+geändert
+
+2023-017
+
+§ 112 Abs. 2
+
+29.03.2023
+
+01.05.2023
+
+geändert
+
+2023-017
+
+§ 112a
+
+29.03.2023
+
+01.05.2023
+
+eingefügt
+
+2023-017
+
+§ 112b
+
+29.03.2023
+
+01.05.2023
+
+eingefügt
+
+2023-017
+
+§ 114 Abs. 2
+
+29.03.2023
+
+01.05.2023
+
+geändert
+
+2023-017
+
+§ 114 Abs. 3
+
+29.03.2023
+
+01.05.2023
+
+geändert
+
+2023-017
+
 § 115
 
 30.01.2013
@@ -2818,4 +2996,14 @@ aufgehoben
 
 A 2013, 197
 
-37
+§ 115a
+
+29.03.2023
+
+01.05.2023
+
+eingefügt
+
+2023-017
+
+38
