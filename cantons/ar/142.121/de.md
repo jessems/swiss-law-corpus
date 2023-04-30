@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.121"
 title: "Verordnung zum Regierungs- und Verwaltungsorganisationsgesetz"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/212864/de"
+version: "2023-05-01"
+source: "https://www.lexfind.ch/tolv/230193/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2437"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 zum Regierungs- und
 Verwaltungsorganisationsgesetz
 (Organisationsverordnung, OrV)
-vom 31. Mai 2005 (Stand 1. Januar 2022)
+vom 31. Mai 2005 (Stand 1. Mai 2023)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf das Regierungs- und Verwaltungsorganisationsgesetz vom
@@ -32,31 +32,30 @@ Art. 1
 
 Geschäftsplanung und Geschäftskontrolle
 
-1
-
 Die Kantonskanzlei führt die Geschäftsplanung des Regierungsrates und
 eine Geschäftskontrolle, welche den Eingang und die Überweisung sämtlicher Geschäfte verzeichnet. Sie erstellt periodisch Pendenzenlisten. *
-2
+1
 
 Die Departementssekretariate, die Kanzleidienste sowie die Organisationseinheiten führen eine Geschäftskontrolle für ihre Geschäfte. *
+2
+
 Art. 2
 
 Planung und Berichterstattung *
 
-1
-
 Die Kantonskanzlei lädt die Departemente halbjährlich ein, über die seit der
 letzten Berichterstattung erledigten und über neu anstehende Geschäfte zu
 informieren. *
+1
+
 2
 
 Die Kantonskanzlei informiert den Regierungsrat.
 
-1)
-
 OrG (bGS 142.12)
 * vgl. Änderungstabelle am Schluss des Erlasses
 Lf. Nr. / Abl. 904
+1)
 
 1
 
@@ -74,18 +73,18 @@ Art. 3a *
 
 Regierungsprogramm
 
-1
-
 Das Regierungsprogramm gibt Schwerpunkte und grundlegende Ziele für
 die Regierungs- und Verwaltungstätigkeit vor. Es wird zu Beginn der Amtsdauer erlassen.
-2
+1
 
 Über den Stand der Umsetzung und der Zielerreichung orientiert jährlich
 der Rechenschaftsbericht.
-3
+2
 
 Der Schlussbericht enthält eine rückblickende Gesamtwürdigung des Regierungsprogramms. Er wird dem Kantonsrat am Ende der Amtsdauer zur
 Kenntnis gebracht.
+3
+
 II. Sitzungen
 Art. 4
 
@@ -93,9 +92,9 @@ Art. 4
 
 Sitzungsort
 
+Die Sitzungen des Regierungsrates finden in der Regel im Regierungsgebäude in Herisau statt.
 1
 
-Die Sitzungen des Regierungsrates finden in der Regel im Regierungsgebäude in Herisau statt.
 2
 
 Die Sitzungen sind nicht öffentlich.
@@ -104,14 +103,14 @@ Art. 5
 
 Sitzungstag
 
-1
-
 Der Regierungsrat tritt in der Regel am Dienstag zu seiner wöchentlichen
 Sitzung zusammen.
-2
+1
 
 Er legt jeweils für ein Kalenderjahr die Daten der ordentlichen Sitzungen
 fest.
+2
+
 Art. 6
 1
 
@@ -131,10 +130,10 @@ Art. 7
 
 Zuweisung
 
-1
-
 Eingaben an den Regierungsrat werden durch die Kantonskanzlei dem zuständigen Departement zur Berichterstattung und Antragstellung an den Regierungsrat oder zur selbständigen Erledigung überwiesen. Ausgenommen
 sind Geschäfte, die
+1
+
 a)
 b)
 
@@ -143,39 +142,39 @@ oder
 keiner weiteren Abklärung bedürfen und dem Regierungsrat direkt
 zur Behandlung unterbreitet werden können.
 
-2
-
 Befindet sich das zuständige Mitglied des Regierungsrates im Ausstand,
 wird das Geschäft der Stellvertretung überwiesen.
-3
+2
 
 Eingaben, die den Regierungsrat betreffen und bei den Departementen
 eingehen, sind der Kantonskanzlei zu überweisen.
+3
+
 Art. 7a *
 
 Rekurse und Beschwerden
-
-1
 
 Das antragstellende Departement besorgt die Instruktion von Rekursen
 und Beschwerden. Es übt sämtliche verfahrensleitenden Befugnisse aus, die
 der Regierungsrat nach dem anwendbaren Verfahrensrecht übertragen
 kann.
-2
+1
 
 Bei Rekursen oder Beschwerden gegen Departemente erfolgen Instruktion
 und Antragstellung durch die Kantonskanzlei.
+2
+
 Art. 8
 
 Anträge
 
-1
-
 Die Berichterstattung und Antragstellung an den Regierungsrat (Antrag) erfolgt in Form eines Beschlussentwurfs. Antragsberechtigt sind die Mitglieder
 des Regierungsrates sowie die Ratschreiberin oder der Ratschreiber.
-2
+1
 
 Die Anträge haben sich auf das Wesentliche zu beschränken. Sie beinhalten:
+2
+
 a)
 b)
 c) *
@@ -195,31 +194,31 @@ Ausserrhodische Gesetzessammlung
 
 den Beschluss.
 
-3
-
 Die Kantonskanzlei kann Weisungen erlassen und elektronische Vorlagen
 als verbindlich erklären.
+3
+
 Art. 9
 
 Mitberichtsverfahren
 a) Zweck
 
-1
-
 Das Mitberichtsverfahren bezweckt, die Vorbereitung von Regierungsratsgeschäften auf Stufe Departement und Kantonskanzlei zu koordinieren sowie die Meinungsbildung und Beschlussfassung durch den Regierungsrat zu
 erleichtern. *
+1
+
 Art. 10
 
 b) Vorgehen
 
-1
-
 Verantwortlich für die Durchführung des Verfahrens ist die antragstellende
 Stelle.
-2
+1
 
 Die mitinteressierten Departemente oder die Kantonskanzlei werden unter
 Ansetzung einer angemessenen Frist zur Stellungnahme eingeladen. *
+2
+
 3
 
 Als mitinteressiert gilt, wer einen fachlichen Bezug zum Geschäft hat.
@@ -231,25 +230,25 @@ c) Mitbericht
 
 Der Mitbericht ist kurz und klar zu fassen. Er hat einen Antrag zu enthalten.
 
-2
-
 Allfällige Differenzen werden so weit wie möglich in einer Konsultation bereinigt.
-3
+2
 
 Anstelle des schriftlichen Mitberichts können Arbeitsgruppen eingesetzt
 werden. Das Protokoll ersetzt den Mitbericht.
+3
+
 Art. 12
 
 d) Finanzieller Mitbericht
 
-1
-
 Für Geschäfte mit einmaligen Netto-Ausgaben über Fr. 100 000.– und solchen mit wiederkehrenden Netto-Ausgaben über Fr. 50 000.– ist ein finanzieller Mitbericht des Departements Finanzen einzuholen. Bei Geschäften des
 Departements Finanzen ist der finanzielle Mitbericht durch die Stellvertretung zu erstellen.
-2
+1
 
 Für die Beurteilung der finanziellen Auswirkungen eines Geschäftes sind
 insbesondere folgende Angaben aufzuzeigen:
+2
+
 a)
 4
 
@@ -268,25 +267,25 @@ Budgetfreigabe oder Nachtragskredit;
 die Auswirkungen auf die laufende Rechnung, den Finanzplan und
 die Investitionsrechnung.
 
-3
-
 Bei Investitionen sind zudem die wiederkehrenden Kosten wie Betriebsund Unterhaltskosten sowie die Abschreibungen darzustellen.
-4
+3
 
 Bei Geschäften, die zusätzlich organisatorische Veränderungen bedingen,
 sind die Auswirkungen auf die Ablauforganisation, die Aufgabenerfüllung
 und die Stellenbesetzung zu beschreiben.
-5
+4
 
 Der Antrag ist dem Departement Finanzen mindestens zwei Wochen vor
 dem Abgabetermin zuzustellen.
+5
+
 Art. 13
 
 e) Ergebnis
 
+Die Ergebnisse des Mitberichtsverfahrens sind in den Anträgen zu erwähnen.
 1
 
-Die Ergebnisse des Mitberichtsverfahrens sind in den Anträgen zu erwähnen.
 2
 
 Die Mitberichte oder das Protokoll sind den Unterlagen beizulegen.
@@ -295,10 +294,10 @@ Art. 14
 
 Vorprüfung von Erlassen und Änderungen von Erlassen
 
-1
-
 Neue Erlasse oder Änderungen von Erlassen sind der Kantonskanzlei mindestens zwei Wochen vor dem Abgabetermin zur formellen und materiellen
 Vorprüfung einzureichen.
+1
+
 2
 
 Differenzen werden so weit wie möglich in einer Konsultation bereinigt.
@@ -312,12 +311,11 @@ Art. 15
 Einreichung
 a) Allgemein
 
+Die unterzeichneten Anträge samt Beilagen sind der Kantonskanzlei einzureichen. *
 1
 
-Die unterzeichneten Anträge samt Beilagen sind der Kantonskanzlei einzureichen. *
-2
-
 Anträgen, die zuhanden des Kantonsrates verabschiedet werden, ist zudem der Entwurf eines Berichts und Antrags an den Kantonsrat beizulegen.
+2
 
 5
 
@@ -325,16 +323,14 @@ Anträgen, die zuhanden des Kantonsrates verabschiedet werden, ist zudem der Ent
 
 Ausserrhodische Gesetzessammlung
 
-3
-
 Die Anträge sowie jene Beilagen, die den Mitgliedern des Regierungsrates
 zugestellt werden, sind der Kantonskanzlei gleichzeitig in elektronischer
 Form zu übermitteln. *
+3
+
 Art. 16
 
 b) Abgabetermin
-
-1
 
 Anträge sind spätestens bis Donnerstagmittag vollständig einzureichen,
 damit sie an der nächsten Sitzung behandelt werden. Davon ausgenommen
@@ -342,41 +338,43 @@ sind Anträge, die neue, totalrevidierte oder wesentlich geänderte kantonale
 Erlasse oder Geschäfte von grundsätzlicher Bedeutung zum Inhalt haben
 und dem Regierungsrat erstmals unterbreitet werden; diese Anträge sind
 spätestens 7 Tage vor dem beabsichtigten Behandlungstermin einzureichen. *
-2
+1
 
 Verspätet eingereichte Anträge werden erst an der darauffolgenden Sitzung behandelt; der Landammann kann Ausnahmen zulassen.
+2
+
 Art. 17
 
 c) Tischmappe
 
-1
-
 Anträge, welche nicht von wesentlicher Bedeutung oder politischer Tragweite sind, aber eine ausgewiesene zeitliche Dringlichkeit aufweisen, können bis spätestens Montag-Mittag der Kantonskanzlei zur Behandlung an
 der nächsten Sitzung eingereicht werden. Gleiches gilt für die Bestimmung
 von Delegationen oder Terminen.
-2
+1
 
 Traktandenlisten von Fach- bzw. Direktorenkonferenzen sowie weiteren
 Vertretungen des Regierungsrates sind in der Tischmappe aufzulegen.
-3
+2
 
 Die Anträge sowie alle Beilagen sind in einfacher Ausfertigung einzureichen.
+3
+
 Art. 18
 
 Zurückweisung
 
-1
-
 Anträge, die formale Mängel aufweisen, kann die Ratschreiberin oder der
 Ratschreiber an die Antragstellerin oder den Antragsteller zurückweisen.
+1
+
 Art. 19
 
 Traktandenliste
 
-1
-
 Der Landammann legt zusammen mit der Kantonskanzlei den Ablauf der
 Sitzung (Traktandenliste) fest. Er orientiert sich an folgender Reihenfolge:
+1
+
 a) *
 
 6
@@ -436,17 +434,16 @@ Art. 20
 
 Zustellung der Anträge
 
-1
-
 Die Zustellung der Anträge, bei Blockgeschäften mit den wichtigsten Beilagen, und der Traktandenliste an die Mitglieder des Regierungsrates erfolgt
 durch die Kantonskanzlei bis Donnerstag-Abend.
+1
+
 Art. 21
 
 Weitere Unterlagen
 
-1
-
 Unterlagen von allgemeinem Interesse können der Kantonskanzlei eingereicht werden. Sie werden je nach Anfall in einer Lesemappe zusammengefasst und bei den Mitgliedern des Regierungsrates in Zirkulation gesetzt.
+1
 
 7
 
@@ -461,17 +458,17 @@ Art. 22
 
 Teilnahme
 
+Die Mitglieder des Regierungsrates und der Ratschreiber oder die Ratschreiberin sind zur Teilnahme an den Sitzungen des Regierungsrates verpflichtet. Im Verhinderungsfall ist der Landammann zu informieren.
 1
 
-Die Mitglieder des Regierungsrates und der Ratschreiber oder die Ratschreiberin sind zur Teilnahme an den Sitzungen des Regierungsrates verpflichtet. Im Verhinderungsfall ist der Landammann zu informieren.
 Art. 23
 
 Behandlung der Geschäfte
 
-1
-
 Ordnungsgemäss eingereichte Anträge werden durch den Landammann
 aufgerufen, behandelt und durch Beschluss erledigt. Dabei werden
+1
+
 a)
 b)
 
@@ -480,35 +477,36 @@ die Anträge der Blockgeschäfte nur einzeln beraten und beschlossen,
 wenn ein entsprechender Antrag gestellt wird. Ansonsten gelten sie
 als beschlossen.
 
+Anträge einer abwesenden Antragstellerin oder eines abwesenden Antragstellers werden nur behandelt, sofern sie oder er zustimmt.
 2
 
-Anträge einer abwesenden Antragstellerin oder eines abwesenden Antragstellers werden nur behandelt, sofern sie oder er zustimmt.
 Art. 24
 
 Eintreten und Detailberatung
 a) Allgemein
 
-1
-
 Eintreten gilt als beschlossen, wenn kein Antrag auf Nichteintreten gestellt
 wird. Eintreten ist in den Fällen von Art. 39 der Geschäftordnung des
 Kantonsrates1) obligatorisch.
-2
+1
 
 Ein Antrag kann artikelweise, abschnittsweise oder gesamthaft beraten
 werden.
-3
+2
 
 Das Wort erhält – soweit es zur Ergänzung des schriftlichen Antrages notwendig ist – vorab die Antragstellerin oder der Antragsteller. Anschliessend
 erteilt der Landammann das Wort nach der Reihenfolge der Anmeldungen.
+3
+
 Art. 25
-1
 
 b) Rückzug und Rückweisung
 
 Die Antragstellerin oder der Antragsteller ist berechtigt, den eingereichten
 Antrag zurückzuziehen, solange der Regierungsrat noch keinen Beschluss
 gefasst hat.
+1
+
 1)
 
 8
@@ -519,20 +517,20 @@ Ausserrhodische Gesetzessammlung
 
 142.121
 
+Der Regierungsrat kann Anträge an die antragstellende Stelle zurückweisen und allenfalls Handlungsanweisungen erteilen.
 2
 
-Der Regierungsrat kann Anträge an die antragstellende Stelle zurückweisen und allenfalls Handlungsanweisungen erteilen.
 Art. 26
 
 c) Abstimmungen
 
-1
-
 Ist ein Geschäft unbestritten, gilt der Antrag ohne Abstimmung als angenommen.
-2
+1
 
 Bestrittene Geschäfte werden zur Abstimmung gebracht. Die Abstimmungen erfolgen offen und durch Handzeichen. Die Reihenfolge richtet sich
 sinngemäss nach den entsprechenden Bestimmungen der Geschäftsordnung des Kantonsrates2).
+2
+
 Art. 27
 1
 
@@ -540,27 +538,26 @@ d) Wahlen
 
 Die Wahlen erfolgen offen und durch Handzeichen.
 
-2
-
 Soweit kein Mitglied des Regierungsrates etwas anderes verlangt, ist die
 gesamthafte Bestätigung von bisherigen Mitgliedern zulässig. Die Präsidentin oder der Präsident wird in jedem Fall einzeln gewählt.
-Art. 27a * Entbindung von der Vertretungspflicht
-1
+2
 
+Art. 27a * Entbindung von der Vertretungspflicht
 Der Regierungsrat kann auf Antrag eines Mitglieds beschliessen, dieses
 von der Vertretung eines Beschlusses zu entbinden. Die Entbindung ist im
 Sitzungsjournal zu vermerken. Das entbundene Mitglied hat sich jeder Äusserung über den Beschluss zu enthalten.
+1
+
 Art. 28
 
 Sitzungsjournal
 
-1
-
 Die Ratschreiberin oder der Ratschreiber führt während den Verhandlungen ein Sitzungsjournal, welches die Namen der Anwesenden, die Titel der
 Geschäfte, die Beschlüsse sowie allfällige Bemerkungen zu den Verhandlungen enthält. Das Sitzungsjournal ist nur den Mitgliedern des Regierungsrates zugänglich.
-2
+1
 
 Nichteintretensentscheide, der Rückzug von Geschäften und Rückweisungen einschliesslich allfälliger Handlungsanweisungen werden im Sitzungsjournal vermerkt.
+2
 
 2)
 
@@ -579,14 +576,14 @@ Art. 29
 
 Protokoll
 
-1
-
 Die Kantonskanzlei bereinigt die Beschlussentwürfe. Die Sammlung der
 bereinigten Beschlussentwürfe (Beschlüsse) gilt als Protokoll.
-2
+1
 
 Die Protokolle werden jahrgangsweise mit einer fortlaufenden Nummer versehen und registriert. Sie werden in der Kantonskanzlei einschliesslich der
 zugehörigen Akten aufbewahrt.
+2
+
 3
 
 Sie werden zudem in elektronischer Form archiviert.
@@ -595,40 +592,41 @@ Art. 30
 
 Eröffnung
 
-1
-
 Die Kantonskanzlei eröffnet die Beschlüsse spätestens eine Woche nach
 der Sitzung mittels Protokollauszug oder ausnahmsweise durch besondere
 Mitteilung.
-2
+1
 
 Eine nach Art. 15 Abs. 3 OrG zu Protokoll gegebene abweichende Meinung wird nicht eröffnet.
+2
+
 Art. 31
 
 Information und Kommunikation *
 
+Der Regierungsrat orientiert die Öffentlichkeit über Beschlüsse von allgemeinem Interesse durch Medienmitteilungen, Medienkonferenzen oder mittels elektronischer Hilfsmittel.
 1
 
-Der Regierungsrat orientiert die Öffentlichkeit über Beschlüsse von allgemeinem Interesse durch Medienmitteilungen, Medienkonferenzen oder mittels elektronischer Hilfsmittel.
 1bis
 
 Er legt die Grundsätze seiner Information und Kommunikation fest. *
 
-2
-
 Die Departemente sind befugt, aus ihrem Zuständigkeitsbereich Medienmitteilungen zu erlassen und Medienkonferenzen durchzuführen oder die
 Öffentlichkeit mittels elektronischer Hilfsmittel zu orientieren. Die Kantonskanzlei ist vorgängig zu informieren.
-3
+2
 
 Der Regierungsrat kann für die Information des Kantonsrates spezielle Anlässe durchführen. Bei Geschäften im Kompetenzbereich des Kantonsrates
 ist Rücksprache mit dem Büro des Kantonsrates zu halten.
+3
+
 Art. 32
-1
 
 Verwahrung
 
 Hat ein Mitglied des Regierungsrates die Verwahrung gegen einen Beschluss erklärt, hat es das Recht, die Verwahrung einschliesslich einer
 kurzen Begründung gegen aussen zu erklären.
+1
+
 10
 
 Ausserrhodische Gesetzessammlung
@@ -642,17 +640,17 @@ Art. 33
 
 Grundsatz
 
+Im Vernehmlassungsverfahren werden kantonale Behörden, die Gemeinden, politische Parteien und weitere interessierte Kreise zu politisch bedeutsamen Vorlagen angehört.
 1
 
-Im Vernehmlassungsverfahren werden kantonale Behörden, die Gemeinden, politische Parteien und weitere interessierte Kreise zu politisch bedeutsamen Vorlagen angehört.
 Art. 34
 
 Planung
 
-1
-
 Die Kantonskanzlei führt eine Liste der geplanten Vernehmlassungsverfahren und aktualisiert diese halbjährlich. Sie informiert die Gemeinden, die politischen Parteien und die Medien über die Aktualisierung. Die Liste wird im
 Internet veröffentlicht. *
+1
+
 Art. 35
 
 Einleitung
@@ -677,14 +675,14 @@ Art. 36
 
 Durchführung
 
-1
-
 Die Durchführung ist Sache des zuständigen Departements oder der
 Kantonskanzlei. *
-2
+1
 
 Die Einleitung eines Vernehmlassungsverfahrens ist im Amtsblatt sowie im
 Internet zu publizieren. *
+2
+
 Art. 37
 1
 
@@ -692,9 +690,8 @@ Stellungnahmen
 
 Die Stellungnahmen sind in Papierform oder elektronisch einzureichen. *
 
-2
-
 Der Regierungsrat kann anstelle des schriftlichen Verfahrens zu einer konferenziellen Anhörung einladen. Über die Anhörung wird ein Protokoll geführt.
+2
 
 11
 
@@ -705,45 +702,43 @@ Ausserrhodische Gesetzessammlung
 
 Form *
 
-1
-
 Die Vernehmlassungsunterlagen werden dem Kreis der Eingeladenen in
 elektronischer Form oder auf Verlangen in Papierform zur Verfügung gestellt
 sowie im Internet veröffentlicht. *
-2
+1
 
 Organisationen und Einzelpersonen, die nicht zum Kreis der Eingeladenen
 gehören, werden auf Verlangen mit den gewünschten Vernehmlassungsunterlagen bedient. Sie können ebenfalls eine Stellungnahme einreichen. *
-3
+2
 
 Die Einreichung einer Stellungnahme begründet keinen Anspruch auf eine
 Antwort oder zusätzliche Anhörung. *
+3
+
 Art. 39
 
 Auswertung
 
-1
-
 Die für die Durchführung zuständige Stelle wertet die rechtzeitig eingegangenen Stellungnahmen aus und erstellt zuhanden des Regierungsrates
 einen Auswertungsbericht. *
-2
+1
 
 Die Ergebnisse des Vernehmlassungsverfahrens werden in geeigneter
 Weise bekannt gegeben. *
+2
+
 Art. 40
 
 Andere Formen der Konsultation
 
+Im Vorverfahren können die Departemente und die Kantonskanzlei interessierte Kreise auch ausserhalb eines Vernehmlassungsverfahrens konsultieren. *
 1
 
-Im Vorverfahren können die Departemente und die Kantonskanzlei interessierte Kreise auch ausserhalb eines Vernehmlassungsverfahrens konsultieren. *
-2
-
 Im Antrag an den Regierungsrat ist das Ergebnis der Konsultation in geeigneter Form darzustellen.
+2
 
 3. Abschnitt: Kommissionen
 Art. 41
-1
 
 (3.)
 
@@ -751,6 +746,7 @@ Zusammensetzung *
 
 Bei der Besetzung der ständigen beratenden und der besonderen Kommissionen ist auf eine angemessene Berücksichtigung der Interessengruppen,
 Altersgruppen und Geschlechter zu achten. *
+1
 
 12
 
@@ -759,10 +755,10 @@ Ausserrhodische Gesetzessammlung
 142.121
 
 Art. 41a * Taggelder und Spesen
-1
-
 Kommissionsmitglieder haben Anspruch auf Taggelder. Davon ausgenommen sind die Mitglieder des Regierungsrates sowie Angestellte des Kantons
 und seiner selbständigen und unselbständigen Anstalten, welche im Rahmen ihrer dienstlichen Tätigkeit Einsitz in eine Kommission nehmen. *
+1
+
 2
 
 Es werden folgende Taggelder ausgerichtet: *
@@ -773,18 +769,17 @@ b) *
 ganzer Tag Fr. 250.–
 halber Tag Fr. 125.–
 
-2bis
-
 Ist der Einsitz externer Fachpersonen in einer Kommission notwendig,
 kann der Regierungsrat für diese Personen höhere Taggelder bewilligen. *
-3
+2bis
 
 Wer ein Präsidium bekleidet und Anspruch auf Taggelder hat, erhält pro
 Sitzung eine Zulage von Fr. 50.–.
-4
+3
 
 Die Entschädigung von Spesen richtet sich nach dem Reglement über die
 Entschädigung von Inkonvenienzen, Spesen, Pikettdienst und ausserordentliche Arbeitszeit1). *
+4
 
 4. Abschnitt: Kantonale Verwaltung und Konferenz der
 Departementssekretärinnen und Departementssekretäre
@@ -795,17 +790,16 @@ Art. 42 *
 …
 
 Art. 42a * Aufgaben
+Die Aufgaben der Organisationseinheiten richten sich nach der Sachgesetzgebung und dem Anhang zu dieser Verordnung. *
 1
 
-Die Aufgaben der Organisationseinheiten richten sich nach der Sachgesetzgebung und dem Anhang zu dieser Verordnung. *
 Art. 43
 
 Überprüfung der Staatsaufgaben
 
-1
-
 Der Regierungsrat überprüft die Aufgaben des Kantons und ihre Erfüllung
 sowie die Organisation der kantonalen Verwaltung regelmässig auf ihre Notwendigkeit und ihre Übereinstimmung mit den Zielen, die sich aus Verfassung und Gesetz ergeben. *
+1
 
 1)
 
@@ -818,36 +812,36 @@ REIS (bGS 142.211.1)
 Ausserrhodische Gesetzessammlung
 
 Art. 43a * Dokumentenverwaltung
-1
-
 Die Departemente und die Kantonskanzlei gewährleisten die sichere und
 systematisch geordnete Aufbewahrung von Dokumenten.
+1
+
 2
 
 Die Kantonskanzlei kann Weisungen erlassen.
 
 Art. 43b * Vertretung vor Gerichten und Rechtsmittelinstanzen
-1
-
 Die Departemente und die Kantonskanzlei bestimmen in ihren Organisationsreglementen, wer zur Vertretung vor kantonalen und eidgenössischen
 Gerichten und Rechtsmittelinstanzen befugt ist. Im Einzelfall können auch
 weitere Organisationseinheiten oder Personen zur Vertretung ermächtigt
 werden.
-2
+1
 
 Bei Departementsgeschäften bedürfen die Annahme eines Vergleichs oder
 die Erklärung des Streitabstands der Zustimmung der Departementsvorsteherin oder des Departementsvorstehers, sofern im Einzelfall nichts anderes
 bestimmt wird.
+2
+
 Art. 44 *
 
 …
 
 Art. 44a * Finanzkompetenzen
-1
-
 Die Departemente und die Kantonskanzlei haben, sofern im Voranschlag
 ein Kredit bewilligt ist und soweit keine besondere Regelung besteht, eine
 Finanzkompetenz für:
+1
+
 a)
 b)
 
@@ -855,15 +849,14 @@ neue Ausgaben einmalig bis Fr. 100'000 und wiederkehrend bis Fr.
 50'000;
 gebundene Ausgaben bis zur Höhe des Voranschlagkredits.
 
-2
-
 Die Departemente können die Finanzkompetenzen nach Abs. 1 vollständig
 oder teilweise an die unterstellten Ämter delegieren.
-Art. 44b * Gliederung der kantonalen Verwaltung
-1
+2
 
+Art. 44b * Gliederung der kantonalen Verwaltung
 Die Gliederung der Departemente und der Kantonskanzlei richtet sich nach
 dem Anhang zu dieser Verordnung.
+1
 
 14
 
@@ -872,10 +865,10 @@ Ausserrhodische Gesetzessammlung
 142.121
 
 Art. 44c * Organisationsreglemente
-1
-
 Die Departemente und die Kantonskanzlei geben sich Organisationsreglemente. Darin ordnen sie im Rahmen der Gesetzgebung und der Vorgaben
 des Regierungsrates insbesondere:
+1
+
 a)
 b)
 c)
@@ -884,39 +877,38 @@ die Detailorganisation;
 die Zuweisung der einzelnen Aufgabenbereiche;
 die Unterschriftsberechtigungen und die Ausgabenkompetenzen.
 
-2
-
 Die Organisationsreglemente sind dem Regierungsrat zur Kenntnisnahme
 vorzulegen.
+2
+
 Art. 44d * Führung der Organisationseinheiten
 1
 
 Jede Organisationseinheit hat eine verantwortliche Leitung.
 
-2
-
 Die Departementsvorsteherinnen oder Departementsvorsteher sowie die
 Ratschreiberin oder der Ratschreiber bezeichnen für jede Leitung eine Stellvertretung.
-Art. 44e * Unterschriftsberechtigungen
-a) für die Departemente und die Kantonskanzlei
-1
-
-Von den Departementen ausgehende Schreiben werden von der Departementsvorsteherin oder dem Departementsvorsteher unterzeichnet. Im Verhinderungsfall ist die Departementssekretärin oder der Departementssekretär befugt, diese Dokumente im Auftrag der Departementsvorsteherin oder
-des Departementsvorstehers zu unterzeichnen.
 2
 
+Art. 44e * Unterschriftsberechtigungen
+a) für die Departemente und die Kantonskanzlei
+Von den Departementen ausgehende Schreiben werden von der Departementsvorsteherin oder dem Departementsvorsteher unterzeichnet. Im Verhinderungsfall ist die Departementssekretärin oder der Departementssekretär befugt, diese Dokumente im Auftrag der Departementsvorsteherin oder
+des Departementsvorstehers zu unterzeichnen.
+1
+
 Von der Kantonskanzlei ausgehende Schreiben werden von der Ratschreiberin oder dem Ratschreiber unterzeichnet.
+2
+
 Art. 44f *
 
 b) für die Organisationseinheiten
 
-1
-
 Ausgehende Schreiben der Organisationseinheiten werden von der jeweiligen Leiterin oder dem jeweiligen Leiter unterzeichnet.
-2
+1
 
 Die Departementsvorsteherinnen oder Departementsvorsteher sowie die
 Ratschreiberin oder der Ratschreiber legen weitere Unterschriftsberechtigungen im Organisationsreglement fest.
+2
 
 15
 
@@ -925,14 +917,14 @@ Ratschreiberin oder der Ratschreiber legen weitere Unterschriftsberechtigungen i
 Ausserrhodische Gesetzessammlung
 
 Art. 44g * c) für die Kommissionen
-1
-
 Unterschriftsberechtigt für die ständigen beratenden und die besonderen
 Kommissionen sind der oder die Vorsitzende zusammen mit der Protokollführerin oder dem Protokollführer.
-Art. 44h * Departementssekretariate
 1
 
+Art. 44h * Departementssekretariate
 Die Departemente gewährleisten in ihren Departementssekretariaten Ansprechstellen für folgende Themen und Querschnittsaufgaben:
+1
+
 a)
 b)
 c)
@@ -955,25 +947,24 @@ Art. 44i *
 
 Departementssekretärinnen und Departementssekretäre
 
+Die Departementssekretärin oder der Departementssekretär leitet das Departementssekretariat.
 1
 
-Die Departementssekretärin oder der Departementssekretär leitet das Departementssekretariat.
-2
-
 Sie oder er vertritt die Departementsvorsteherin oder den Departementsvorsteher innerhalb des Departements nach Massgabe des Organisationsreglements und ist den Amtsleitungen gegenüber insoweit weisungsbefugt.
-3
+2
 
 Jede Departementssekretärin und jeder Departementssekretär verfügt über
 eine Stellvertretung. Diese unterstützt und entlastet sie oder ihn in allen
 Funktionen und nimmt im Verhinderungsfall die Vertretung in allen Funktionen wahr.
-Art. 44j *
+3
 
-1
+Art. 44j *
 
 Konferenz der Departementssekretärinnen und Departementssekretäre (DSK)
 a) Zusammensetzung
 
 An der DSK nehmen die Departementssekretärinnen und Departementssekretäre sowie die Leiterin oder der Leiter Kanzleidienste teil.
+1
 
 16
 
@@ -981,10 +972,10 @@ Ausserrhodische Gesetzessammlung
 
 142.121
 
-2
-
 Die Departementssekretärinnen und Departementssekretäre können sich
 an den Sitzungen der DSK ausnahmsweise durch ihre Stellvertretungen vertreten oder in Absprache mit der Ratschreiberin oder dem Ratschreiber begleiten lassen.
+2
+
 3
 
 Die Kantonskanzlei führt das Aktuariat.
@@ -997,12 +988,10 @@ b) Aufgaben *
 Die DSK erfüllt folgende Aufgaben: *
 
 a) *
-
 b) *
 c) *
 d) *
 e) *
-
 f) *
 
 Koordination der Ressourcen- und Geschäftsplanung der Departemente sowie der departementsübergreifenden Geschäfte und Aufgaben;
@@ -1014,13 +1003,13 @@ Erarbeitung von Richtlinien und Arbeitshilfen in organisatorischen
 und administrativen Belangen, soweit keine anderen Stellen dafür zuständig sind;
 Beratung von Geschäften, welche die Mitglieder einbringen.
 
-2
-
 Die Erfüllung der Aufgaben nach Absatz 1 erfolgt in Zusammenarbeit mit
 den federführenden Stellen. *
-3
+2
 
 Die DSK erfüllt weitere Aufgaben, die ihr der Regierungsrat im Rahmen gesonderter Aufträge zuweist, insbesondere: *
+3
+
 a)
 b)
 
@@ -1033,52 +1022,51 @@ Abschnitt 4a: Administrativuntersuchung *
 (4a.)
 
 Art. 45a * Zweck
-1
-
 Die Administrativuntersuchung ist ein spezielles Verfahren der Kontrolle,
 mit dem abgeklärt wird, ob ein Sachverhalt vorliegt, der im öffentlichen Interesse ein Einschreiten von Amtes wegen erfordert.
+1
+
 17
 
 142.121
 
 Ausserrhodische Gesetzessammlung
 
-2
-
 Die Administrativuntersuchung richtet sich nicht gegen bestimmte Personen. Die Disziplinaruntersuchung aufgrund des Personalgesetzes sowie
 strafrechtliche Verfahren bleiben vorbehalten.
-3
+2
 
 Eine Administrativuntersuchung darf weder Strafuntersuchungen noch Untersuchungen der parlamentarischen Aufsichtsorgane behindern.
-Art. 45b * Anordnung
-1
+3
 
+Art. 45b * Anordnung
 Administrativuntersuchungen werden vom Regierungsrat angeordnet. Er
 erteilt dem Untersuchungsorgan einen schriftlichen Untersuchungsauftrag
 und gibt den betroffenen Organisationseinheiten die Eröffnung der Administrativuntersuchung sowie deren Anlass und Zweck sowie das Untersuchungsorgan bekannt.
-2
+1
 
 Der Regierungsrat erlässt die erforderlichen Weisungen über Zutritts- und
 Einsichtsrechte der Untersuchungsorgane sowie über die Auskunftspflicht
 der betroffenen Angestellten. Die in die Administrativuntersuchung einbezogene Angestellten des Kantons sind verpflichtet, an der Feststellung des
 Sachverhaltes mitzuwirken.
-3
+2
 
 Mit der Untersuchung können Personen ausserhalb der kantonalen Verwaltung beauftragt werden.
-Art. 45c * Durchführung
-1
+3
 
+Art. 45c * Durchführung
 Zur Feststellung des Sachverhaltes bedient sich das Untersuchungsorgan
 der Beweismittel nach dem Gesetz über die Verwaltungsrechtspflege 1). Ausgenommen ist die Zeugeneinvernahme.
-2
+1
 
 Das Untersuchungsorgan weist die Personen, die befragt werden sollen,
 darauf hin, dass sie die Aussage verweigern können, wenn sie sich mit dieser im Hinblick auf ein Disziplinar- oder Strafverfahren selbst belasten würden. Es weist Personen ausserhalb der kantonalen Verwaltung, die befragt
 werden sollen, darauf hin, dass ihre Auskunftserteilung freiwillig erfolgt.
-3
+2
 
 Die in die Administrativuntersuchung einbezogenen Personen haben Gelegenheit, alle Akten, die sie betreffen, einzusehen und dazu Stellung zu nehmen. Sie haben Anspruch auf rechtliches Gehör und können sich vertreten
 und verbeiständen lassen.
+3
 
 1)
 
@@ -1090,27 +1078,26 @@ Ausserrhodische Gesetzessammlung
 
 142.121
 
-4
-
 Zeigt sich im Verlauf der Administrativuntersuchung, dass Informationen,
 die unter die Schweigepflicht fallen, aus anderen Departementen oder aus
 der Kantonskanzlei notwendig sind, so hat das Untersuchungsorgan vorgängig das Einverständnis der Vorsteherin oder des Vorstehers des Departements oder des Landammanns einzuholen. *
-Art. 45d * Ergebnisse
-1
+4
 
+Art. 45d * Ergebnisse
 Das Untersuchungsorgan liefert der anordnenden Stelle sämtliche Untersuchungsakten sowie einen Bericht ab.
-2
+1
 
 Es stellt im Bericht den Ablauf sowie die Ergebnisse der Untersuchung dar
 und präsentiert Vorschläge für das weitere Vorgehen.
-3
+2
 
 Der Regierungsrat informiert die in eine Administrativuntersuchung einbezogenen Behörden und Personen über das Ergebnis und entscheidet über
 die Folgen der Administrativuntersuchung.
-4
+3
 
 Die Ergebnisse einer Administrativuntersuchung können zum Anlass für
 die Einleitung anderer, insbesondere personalrechtlicher Verfahren genommen werden.
+4
 
 5. Abschnitt: Schlussbestimmung
 Art. 46
@@ -1119,9 +1106,8 @@ Art. 46
 
 Inkrafttreten
 
-1
-
 Diese Verordnung tritt mit dem Regierungs- und Verwaltungsorganisationsgesetzin Kraft1).
+1
 
 1)
 
@@ -1988,6 +1974,7 @@ Beschluss
 08.12.2020
 01.06.2021
 21.12.2021
+02.05.2023
 
 Inkrafttreten
 01.01.2016
@@ -2012,6 +1999,7 @@ Inkrafttreten
 01.01.2021
 01.01.2022
 01.01.2022
+01.05.2023
 
 Element
 Art. 45 Abs. 1, f)
@@ -2036,6 +2024,7 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 Änderung
 eingefügt
@@ -2053,6 +2042,7 @@ geändert
 eingefügt
 geändert
 eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -2085,6 +2075,7 @@ Lf. Nr. / Abl.
 1415 / 11.12.2020
 1431 / 04.06.2021
 1447 / 24.12.2021
+1481 / 05.05.2023
 
 23
 
@@ -2942,6 +2933,7 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 Beschluss
 15.12.2015
@@ -2966,6 +2958,7 @@ Beschluss
 08.12.2020
 01.06.2021
 21.12.2021
+02.05.2023
 
 Inkrafttreten
 01.01.2016
@@ -2990,6 +2983,7 @@ Inkrafttreten
 01.01.2021
 01.01.2022
 01.01.2022
+01.05.2023
 
 Änderung
 eingefügt
@@ -3007,6 +3001,7 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -3039,6 +3034,7 @@ Lf. Nr. / Abl.
 1415 / 11.12.2020
 1431 / 04.06.2021
 1447 / 24.12.2021
+1481 / 05.05.2023
 
 27
 
@@ -3107,37 +3103,34 @@ Grundstückschätzungen für den Kanton und für Dritte
 Führung des Finanzhaushalts; Sicherstellung der Liquidität; Kapitalbeschaffung und Kapitalanlage; Verwaltung von Finanzen und Vermögenswerten; Finanzdienstleistungen für die kantonale Verwaltung;
 finanzielle Mitberichte; Finanzausgleich Bund–Kanton
 
-2101 Abteilung Controlling und Gemeindefinanzen
+2101 Abteilung Planung und Controlling
 
-Finanz-Controlling; Aufgaben- und Finanzplan; Finanzaufsicht über die
-Gemeinden; Finanzausgleich Kanton-Gemeinden; Verwaltung von
-Sach- und Haftpflichtversicherungen; Risikomanagement
+Aufgaben- und Finanzplan; Finanz-Controlling; Risikomanagement;
+Verwaltung von Sach- und Haftpflichtversicherungen
 
-2102 Abteilung Finanzbuchhaltung
+2102 Abteilung Finanz- und Lohnbuchhaltung
 
-Staatsrechnung und Finanzbuchhaltung; Gerichtskasse
+Staatsrechnung und Finanzbuchhaltung; Betriebs- und Lohnbuchhaltung
 
-2103 Abteilung Betriebliches Rechnungswesen
-und Lohnbuchhaltung
+2103 Abteilung Gemeindefinanzen und Supportdienste
 
-Betriebs- und Lohnbuchhaltung
+Finanzaufsicht über die Gemeinden; Finanzausgleich Kanton–
+Gemeinden; Gerichtskasse
 
 2200 Kantonale Steuerverwaltung (KSTV)
-
-Vollzug des Steuerrechts von Bund und Kanton
-
 2201 Abteilung Veranlagung USE und NE
 
+Vollzug des Steuerrechts von Bund und Kanton
 Veranlagung unselbständiger und nichterwerbstätiger Personen;
 Quellensteuern; Abrechnung der Verrechnungssteuer
-
-2202 Abteilung Veranlagung SE und JP
-
-Veranlagung von Selbständigerwerbenden und juristischen Personen
 
 Anhang zur Organisationsverordnung
 
 142.121
+
+2202 Abteilung Veranlagung SE und JP
+
+Veranlagung von Selbständigerwerbenden und juristischen Personen
 
 2203 Abteilung Administration und Finanzen
 
@@ -3212,7 +3205,6 @@ höhere Berufsbildung)
 Vollzug der Stipendiengesetzgebung; Vollzug der Schulgeldvereinbarungen (Mittel- und Hochschulen)
 
 Anhang zur Organisationsverordnung
-
 3300 Amt für Kultur (AfK)
 
 142.121
@@ -3260,7 +3252,6 @@ Gesundheitsfachpersonen; Aufsicht über die Institutionen im ambulanten
 Gesundheitsbereich; Vollzug der Heilmittelgesetzgebung
 
 Anhang zur Organisationsverordnung
-
 4103 Abteilung Gesundheitsförderung (AGF)
 
 142.121
@@ -3349,7 +3340,6 @@ Forstwesen; gravitative Naturgefahren; Staatswald
 Natur- und Landschaftsschutz; Artenschutz und Biodiversität; Jagd
 
 Anhang zur Organisationsverordnung
-
 5300 Amt für Umwelt (AfU)
 5301 Abteilung Wasser und Stoffe
 
@@ -3435,7 +3425,6 @@ Einbürgerungen; Aufsicht über die Zivilstandsämter; Namensänderungen; Prüfu
 Ausländerbewilligungen; Ausländerausweise; Wegweisungen; ausländerrechtliche Zwangsmassnahmen
 
 Anhang zur Organisationsverordnung
-
 6200 Strassenverkehrsamt (STVA)
 
 Verkehrszulassungen
@@ -3492,7 +3481,6 @@ private Sicherheitsdienste; Feuerwerksverkaufsbewilligungen;
 Sprengmittelerwerbsscheine
 
 Anhang zur Organisationsverordnung
-
 6500 Staatsanwaltschaft (LeiSta)
 
 142.121
