@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "162.621"
 title: "Organisationsreglement des Verwaltungsgerichts"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/123728/de"
+version: "2023-05-01"
+source: "https://www.lexfind.ch/tolv/230135/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22255"
 format: "pdf"
 ---
@@ -14,11 +14,13 @@ format: "pdf"
 162.621
 
 Organisationsreglement des Verwaltungsgerichts (OrR VG)
-vom 22.09.2010 (Stand 01.01.2018)
+vom 22.09.2010 (Stand 01.05.2023)
 
 Das Verwaltungsgericht des Kantons Bern,
-in Ausführung von Artikel 12 und Artikel 51 Absatz 2 Buchstabe b des Gesetzes
-vom 11. Juni 2009 über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft (GSOG)1) und von Artikel 36 Absatz 3 des Gesetzes vom 2. November 1993 über die Information der Bevölkerung (Informationsgesetz, IG) 2),
+in Ausführung von Artikel 12 und Artikel 51 Absatz 2 Buchstabe b des Geset zes vom 11. Juni 2009 über die Organisation der Gerichtsbehörden und der
+Staatsanwaltschaft (GSOG)1) und von Artikel 36 Absatz 3 des Gesetzes vom 2.
+November 1993 über die Information der Bevölkerung (Informationsgesetz,
+IG)2),
 beschliesst:
 
 1 Stellung und Führung
@@ -28,20 +30,17 @@ Das Verwaltungsgericht ist in der Rechtsprechung unabhängig und nur dem
 Recht verpflichtet.
 2
 
-Im Rahmen der gesetzlichen Vorgaben und unter Vorbehalt der Aufgaben und
-Befugnisse der Justizleitung verwaltet es sich selbst. Dabei beachten seine
-Leitungsorgane sinngemäss die Grundsätze der Führungs-, Leistungs- und
+Im Rahmen der gesetzlichen Vorgaben und unter Vorbehalt der Aufgaben
+und Befugnisse der Justizleitung verwaltet es sich selbst. Dabei beachten seine Leitungsorgane sinngemäss die Grundsätze der Führungs-, Leistungs- und
 Kostenorientierung gemäss Artikel 3 Absatz 2, 4 und 5 des Gesetzes vom 26.
 März 2002 über die Steuerung von Finanzen und Leistungen (FLG) 3).
+Wo es sinnvoll erscheint, arbeiten die Leitungsorgane des Verwaltungsgerichts mit denjenigen des Obergerichts und der Generalstaatsanwaltschaft zusammen.
 3
 
-Wo es sinnvoll erscheint, arbeiten die Leitungsorgane des Verwaltungsgerichts mit denjenigen des Obergerichts und der Generalstaatsanwaltschaft zusammen.
 4
 
 Das Verwaltungsgericht bekennt sich gegen innen und aussen zum Grundsatz der Transparenz und zum Recht auf Information, unter Beachtung des
 Amtsgeheimnisses und des Datenschutzes.
-
-1)
 
 BSG 161.1
 BSG 107.1
@@ -49,6 +48,7 @@ BSG 107.1
 BSG 620.0
 * Änderungstabellen am Schluss des Erlasses
 10-79
+1)
 2)
 
 162.621
@@ -77,9 +77,9 @@ beruft die Sitzungen des Plenums und der Geschäftsleitung ein und leitet
 sie.
 2
 Sie oder er kann von den Abteilungspräsidentinnen und Abteilungspräsidenten Berichte einfordern und ihnen in betrieblichen Belangen Weisungen erteilen.
+Sie oder er erstattet dem Plenum jährlich Bericht über ihre oder seine Tätigkeit.
 3
 
-Sie oder er erstattet dem Plenum jährlich Bericht über ihre oder seine Tätigkeit.
 4
 
 Sie oder er wird im Umfang ihrer oder seiner Leitungsfunktionen von den Aufgaben in der Rechtsprechung entlastet.
@@ -88,9 +88,8 @@ Vizepräsidentin oder Vizepräsident
 1
 Die Vizepräsidentin oder der Vizepräsident des Verwaltungsgerichts vertritt
 und unterstützt die Präsidentin oder den Präsidenten bei der Aufgabenerfüllung.
-2
-
 Sie oder er wird im Umfang ihrer oder seiner Leitungsfunktionen von den Aufgaben in der Rechtsprechung entlastet.
+2
 
 2.2 Plenum
 Art. 4
@@ -100,12 +99,10 @@ Das Plenum nimmt die Aufgaben gemäss Artikel 51 Absatz 2 GSOG wahr.
 2
 
 Es legt für die Präsidentin oder den Präsidenten und die Vizepräsidentin oder
-den Vizepräsidenten des Verwaltungsgerichts die Entlastung von den Aufgaben
-in der Rechtsprechung fest.
-3
-
+den Vizepräsidenten des Verwaltungsgerichts die Entlastung von den Aufgaben in der Rechtsprechung fest.
 Es stellt der Justizkommission des Grossen Rates Antrag auf Einleitung des
 Abberufungsverfahrens für Mitglieder des Verwaltungsgerichts.
+3
 
 3
 
@@ -149,10 +146,10 @@ Das Plenum nimmt seine Wahlen nach Massgabe von Artikel 58 GSOG vor.
 
 Werden mehrere Wahlvorschläge eingereicht, erfolgt die Wahl geheim.
 
-3
-
 Stimmenthaltungen, leere oder ungültige Stimmen werden zur Bestimmung
 des absoluten Mehrs nicht gezählt.
+3
+
 4
 
 Erreicht niemand das absolute Mehr, so scheidet nach jedem Wahlgang die
@@ -169,18 +166,16 @@ Das Plenum fasst seine Beschlüsse nach Massgabe von Artikel 58 GSOG.
 
 Stimmenthaltungen, leere oder ungültige Stimmen werden zur Bestimmung
 des absoluten Mehrs nicht gezählt.
-3
-
 Über die Anwendung des Zirkulationsverfahrens entscheidet die Präsidentin
 oder der Präsident. Die Beschlussfassung auf dem Zirkulationsweg ist ausgeschlossen, wenn eine Abteilung oder mindestens sechs Mitglieder des Gesamtgerichts die Diskussion eines Geschäftes verlangen.
+3
 
 162.621
 
 4
 
-4
-
 Für die Anstellung der Generalsekretärin oder des Generalsekretärs erarbeitet die Geschäftsleitung einen Vorschlag zuhanden des Plenums. Dieses entscheidet über Annahme oder Ablehnung des Vorschlags.
+4
 
 2.3 Geschäftsleitung
 Art. 9
@@ -202,8 +197,8 @@ der Erlass von Weisungen und Kreisschreiben und die Kontrolle der Umsetzung,
 e
 die Verabschiedung der Strategie des Verwaltungsgerichts und des Konzepts über die Aufsicht und das Controlling zuhanden des Plenums,
 f
-die Festlegung der Grundsätze betreffend Registratur, Dossierführung und
-Archivierung,
+die Festlegung der Grundsätze betreffend Registratur, Dossierführung
+und Archivierung,
 g
 die Gewährleistung einer den Bedürfnissen angepassten Weiterbildung,
 h
@@ -224,18 +219,18 @@ Die Präsidentin oder der Präsident des Verwaltungsgerichts beruft die Sitzunge
 
 162.621
 
+Jedes Mitglied der Geschäftsleitung kann beim Präsidium die Einberufung einer Sitzung oder die Traktandierung eines Geschäfts verlangen.
 2
 
-Jedes Mitglied der Geschäftsleitung kann beim Präsidium die Einberufung einer Sitzung oder die Traktandierung eines Geschäfts verlangen.
 3
 
 Die Mitglieder werden zu den Sitzungen schriftlich und unter Angabe der
 Traktanden eingeladen. Allfällige Unterlagen werden der Einladung beigelegt
 oder zur Einsicht aufgelegt.
-4
-
 Zu den Sitzungen der Geschäftsleitung können bei Bedarf weitere interne
 oder externe Personen mit beratender Stimme beigezogen werden.
+4
+
 5
 
 Die Geschäftsleitung trifft ihre Entscheide, Beschlüsse und Wahlen nach
@@ -247,12 +242,12 @@ Art. 11
 Aufgaben
 1
 Die Generalsekretärin oder der Generalsekretär organisiert und leitet das Generalsekretariat.
-2
-
 Sie oder er unterstützt mit ihren oder seinen Mitarbeiterinnen und Mitarbeitern
 die übrigen Organe der Gerichtsleitung bei der Aufgabenerfüllung. Sie oder er
 bereitet die Geschäfte des Präsidiums, des Plenums und der Geschäftsleitung
 vor und setzt deren Beschlüsse um.
+2
+
 3
 
 Sie oder er ist im Rahmen der Vorgaben der Stabsstelle für Ressourcen der
@@ -323,10 +318,9 @@ Art. 13
 Unterschrift
 1
 Bei Geschäften, die in die Zuständigkeit des Gesamtgerichts oder der Geschäftsleitung fallen, unterzeichnen die Präsidentin oder der Präsident des Verwaltungsgerichts und die Generalsekretärin oder der Generalsekretär gemeinsam.
-2
-
 Im Übrigen richtet sich die Zeichnungsberechtigung nach den zugewiesenen
 Aufgaben. Eine Delegation ist möglich.
+2
 
 7
 3
@@ -389,22 +383,26 @@ beurteilen die ihnen zugewiesenen Streitigkeiten und erfüllen weitere Aufgaben.
 
 …*
 
+Die sozialversicherungsrechtliche Abteilung beurteilt neben den ihr durch das
+GSOG zugewiesenen Streitigkeiten auch jene aus dem Gebiet des Sozialhilferechts. *
+2a
+
 3
 
 Die Abteilungen organisieren sich selbst, soweit die Organisation nicht durch
 das GSOG und durch dieses Reglement vorgegeben ist. 1)
+Organe der Abteilungen sind deren Präsidentin oder Präsident, die Abteilungskonferenz und die Spruchbehörde. Die Abteilungen können sich in Kammern gliedern.2)
 4
 
-Organe der Abteilungen sind deren Präsidentin oder Präsident, die Abteilungskonferenz und die Spruchbehörde. Die Abteilungen können sich in Kammern gliedern.2)
 5
 
 Die Abteilungen sorgen für die sachgerechte Zuteilung der Eingänge auf die
 Instruktionsrichterinnen und Instruktionsrichter und Zusammensetzung des
 Spruchkörpers.3)
-6
-
 Zur Bildung des Spruchkörpers können Richterinnen und Richter aus anderen
 Abteilungen eingesetzt werden.4)
+6
+
 Art. 19
 Abteilungspräsidium
 1
@@ -414,14 +412,9 @@ einheitliche Rechtsprechung in der Abteilung.
 2
 
 Die Präsidentin oder der Präsident der sozialversicherungsrechtlichen Abteilung koordiniert die Tätigkeit und Rechtsprechung des Schiedsgerichts in sozialversicherungsrechtlichen Streitigkeiten.
+Die Abteilungspräsidentin oder der Abteilungspräsident bezeichnet die Richterinnen und Richter, die für einzelne Geschäfte in einer anderen Abteilung mitwirken.
 3
 
-Die Abteilungspräsidentin oder der Abteilungspräsident bezeichnet die Richterinnen und Richter, die für einzelne Geschäfte in einer anderen Abteilung mitwirken.
-4
-
-Sie oder er stellt der Geschäftsleitung zusammen mit der Generalsekretärin
-oder dem Generalsekretär Antrag auf Anstellung und Zuteilung des
-administrativen Personals.
 1)
 2)
 3)
@@ -436,6 +429,11 @@ Die Absätze 3 bis 6 entsprechen den bisherigen Absätzen 2 bis 5
 
 162.621
 
+Sie oder er stellt der Geschäftsleitung zusammen mit der Generalsekretärin
+oder dem Generalsekretär Antrag auf Anstellung und Zuteilung des
+administrativen Personals.
+4
+
 5
 
 Sie oder er wird durch die stellvertretende Abteilungspräsidentin oder den
@@ -448,11 +446,11 @@ Die Mitglieder der Abteilung und die von der Justizkommission des Grossen
 Rates ernannten ausserordentlichen Richterinnen und Richter bilden unter dem
 Vorsitz der Abteilungspräsidentin oder des Abteilungspräsidenten je die Abteilungskonferenz. Die Ersatzrichterinnen und Ersatzrichter sowie die Vertreterinnen oder Vertreter der Versicherer und Leistungserbringer sind nicht Mitglieder
 der Abteilungskonferenz.
-2
-
 Die Abteilungskonferenz beschliesst über gerichtsorganisatorische Belange
 der Abteilung und des Schiedsgerichts in Sozialversicherungsstreitigkeiten. Sie
 ist zuständig für
+2
+
 a
 
 den Erlass eines Reglements betreffend die Organisation der Rechtsprechung (Geschäftsverteilung und -abwicklung, Bestimmung des Spruchkörpers, abteilungsinterner Belastungsausgleich),
@@ -470,22 +468,22 @@ Sie stellt ferner der Geschäftsleitung in folgenden Fällen Antrag:
 a
 b
 c
-d
 
 Genehmigung ihres Organisationsreglements,
 Wahl der Abteilungspräsidentin oder des Abteilungspräsidenten zuhanden
 des Plenums,
 Bezeichnung der neutralen Vorsitzenden des Schiedsgerichts in Sozialversicherungsstreitigkeiten und der Vertretung des Verwaltungsgerichts in
 weiteren richterlichen Behörden zuhanden des Plenums,
-Bezeichnung der Richterinnen und Richter, die in anderen Abteilungen
-oder in Arbeitsgruppen mitwirken,
 
 162.621
 
 10
 
-e
+d
 
+Bezeichnung der Richterinnen und Richter, die in anderen Abteilungen
+oder in Arbeitsgruppen mitwirken,
+e
 Anstellung und Zuteilung der Gerichtsschreiberinnen und Gerichtsschreiber.
 4
 Die Abteilungskonferenz kann einzelfallweise oder ständige Ausschüsse bilden und diesen Aufgaben in ihrem Zuständigkeitsbereich übertragen.
@@ -498,10 +496,10 @@ Abgrenzung der Zuständigkeiten
 1
 Die Zuständigkeiten der Abteilungen richten sich nach Artikel 54 Absatz 1
 GSOG.
-2
-
 Bei Meinungsverschiedenheiten zwischen den Abteilungen entscheidet die
 Präsidentin oder der Präsident des Verwaltungsgerichts.
+2
+
 Art. 22
 Erweiterte Abteilungskonferenz
 1
@@ -526,10 +524,10 @@ Abteilungssekretariat
 1
 Jede Abteilung verfügt über ein Abteilungssekretariat. Es erledigt die auf der
 Abteilung anfallenden Sekretariatsarbeiten.
+Jedem Abteilungssekretariat steht eine Leiterin oder ein Leiter vor. Sie oder
+er ist verantwortlich für die Organisation des Sekretariats, die Führung des Personals und die ordnungsgemässe Erledigung der anfallenden Arbeiten.
 2
 
-Jedem Abteilungssekretariat steht eine Leiterin oder ein Leiter vor. Sie oder er
-ist verantwortlich für die Organisation des Sekretariats, die Führung des Personals und die ordnungsgemässe Erledigung der anfallenden Arbeiten.
 3
 
 Die Abteilungssekretariate unterstehen in administrativer Hinsicht dem Generalsekretariat. In fachlicher Hinsicht unterstehen sie dem Abteilungspräsidium.
@@ -572,9 +570,9 @@ Art. 27
 Aufgaben
 1
 Die Richterinnen und Richter sorgen für eine qualitativ hochwertige und effiziente Rechtsprechung.
+Sie erfüllen die ihnen durch die Gesetzgebung übertragenen weiteren Aufgaben, namentlich auf dem Gebiet der Gerichtsverwaltung und der Aufsicht.
 2
 
-Sie erfüllen die ihnen durch die Gesetzgebung übertragenen weiteren Aufgaben, namentlich auf dem Gebiet der Gerichtsverwaltung und der Aufsicht.
 Art. 28
 Beschäftigungsgrad
 1
@@ -598,11 +596,10 @@ Das Bewilligungsgesuch zur Ausübung einer Nebenbeschäftigung oder eines
 
 12
 
-2
-
 Das Gesuch enthält die notwendigen Angaben über Art und Gegenstand der
 Nebenbeschäftigung oder des öffentlichen Amtes sowie über den Zeitaufwand,
 der voraussichtlich damit verbunden sein wird.
+2
 
 5 Gerichtsschreiberinnen und Gerichtsschreiber
 Art. 30
@@ -611,7 +608,8 @@ Aufgaben und Stellung
 Die Gerichtsschreiberinnen und Gerichtsschreiber
 a
 
-erarbeiten Urteilsentwürfe unter der Verantwortung einer Richterin oder eines Richters,
+erarbeiten Urteilsentwürfe unter der Verantwortung einer Richterin oder
+eines Richters,
 b
 führen das Protokoll an Verhandlungen und Beratungen,
 c
@@ -630,10 +628,10 @@ erfüllen weitere Aufgaben.
 2
 Die Instruktionsrichterin oder der Instruktionsrichter kann eine Gerichtsschreiberin oder einen Gerichtsschreiber ermächtigen, eine Instruktionsverfügung in
 ihrem oder seinem Namen zu unterzeichnen.
-3
-
 Die Abteilungen regeln den Einsatz und die fachliche Unterstellung der Gerichtsschreiberinnen und Gerichtsschreiber. Diese unterstehen administrativ
 der Generalsekretärin oder dem Generalsekretär.
+3
+
 Art. 31
 
 Geschäftsleitende Gerichtsschreiberin oder geschäftsleitender
@@ -669,10 +667,10 @@ Sicherheit und Datenschutz
 Die Geschäftsleitung ist befugt, Anordnungen zum Schutz von Personen und
 Sachwerten zu erlassen, insbesondere generelle Eingangskontrollen zum Gebäude und zu den Gerichtssälen anzuordnen, Personen- und Gepäckkontrollen
 zu veranlassen sowie Personen aus dem Gebäude zu weisen.
-2
-
 Im Einzelfall können Sicherheitsmassnahmen auch durch die jeweilige Vorsitzende oder den jeweiligen Vorsitzenden angeordnet werden, soweit möglich in
 Absprache mit dem Generalsekretariat.
+2
+
 3
 
 Die Geschäftsleitung sorgt für die Umsetzung der Vorschriften der Datenschutzgesetzgebung, soweit diese anwendbar ist. Sie ist befugt, zur Sicherung
@@ -681,18 +679,17 @@ zu erlassen.
 Art. 35
 Amtsgeheimnis
 1
-Alle Mitarbeiterinnen und Mitarbeiter des Verwaltungsgerichts sind zur Verschwiegenheit verpflichtet bezüglich Tatsachen, von denen sie in der Ausübung
-ihrer dienstlichen Tätigkeit am Verwaltungsgericht Kenntnis erhalten.
-2
-
+Alle Mitarbeiterinnen und Mitarbeiter des Verwaltungsgerichts sind zur Verschwiegenheit verpflichtet bezüglich Tatsachen, von denen sie in der Ausübung ihrer dienstlichen Tätigkeit am Verwaltungsgericht Kenntnis erhalten.
 Das Amtsgeheimnis gilt auch für Sachverständige, Dolmetscherinnen und
 Dolmetscher sowie weitere Mitwirkende. Diese sind durch die Vorsitzende oder
 den Vorsitzenden auf die Schweigepflicht und die strafrechtlichen Folgen bei
 deren Verletzung aufmerksam zu machen.
+2
+
 3
 
-Die Geschäftsleitung entscheidet über die Entbindung vom Amtsgeheimnis für
-das Zeugnis vor Gericht.
+Die Geschäftsleitung entscheidet über die Entbindung vom Amtsgeheimnis
+für das Zeugnis vor Gericht.
 
 162.621
 
@@ -712,17 +709,16 @@ Vorbehalten bleiben abweichende Verfügungen der Verfahrensleitung.
 Art. 37
 1
 Konflikte zwischen Richterinnen und Richtern werden nach Möglichkeit gerichtsintern beigelegt.
-2
-
 Die Beteiligten sind verpflichtet, zunächst das Gespräch unter sich und falls
 erforderlich innerhalb der betroffenen Abteilung zu suchen.
+2
+
 3
 
-Führen diese Gespräche zu keiner Einigung, wird die Angelegenheit der Präsidentin oder dem Präsidenten des Verwaltungsgerichts unterbreitet, im Verhinderungsfall oder bei Befangenheit deren oder dessen Stellvertretung. Sie oder
-er zieht bei Bedarf die Geschäftsleitung bei. Diese trifft geeignete Massnahmen. Sie kann die Justizleitung einbeziehen.
-4
-
+Führen diese Gespräche zu keiner Einigung, wird die Angelegenheit der Präsidentin oder dem Präsidenten des Verwaltungsgerichts unterbreitet, im Verhinderungsfall oder bei Befangenheit deren oder dessen Stellvertretung. Sie
+oder er zieht bei Bedarf die Geschäftsleitung bei. Diese trifft geeignete Massnahmen. Sie kann die Justizleitung einbeziehen.
 Scheitern sämtliche internen Versuche zur Beilegung des Konflikts und handelt es sich um eine wesentliche Angelegenheit, die im Rahmen der Oberaufsicht von Bedeutung sein kann, so informiert die Geschäftsleitung die Justizleitung zuhanden der Justizkommission des Grossen Rates.
+4
 
 9 Information und Gerichtsberichterstattung
 Art. 38
@@ -742,10 +738,10 @@ Verantwortung der Abteilungspräsidentin oder des Abteilungspräsidenten.
 
 162.621
 
-3
-
 Die Generalsekretärin oder der Generalsekretär informiert die Öffentlichkeit
 über weitere Geschäfte und Tätigkeiten des Verwaltungsgerichts.
+3
+
 Art. 38a * Publikationskonzept
 1
 Das Plenum erlässt ein Publikationskonzept, das insbesondere festlegt
@@ -761,10 +757,10 @@ Art. 38b * Internet
 1
 Im Internet werden alle Entscheide gemäss dem Publikationskonzept im Sinn
 von Artikel 38a veröffentlicht.
-2
-
 Über Ausnahmen im Einzelfall entscheidet die Abteilungspräsidentin oder der
 Abteilungspräsident.
+2
+
 Art. 38c * Autorisierte Sammlung
 1
 Entscheide, die von grundsätzlicher Bedeutung oder für die Rechtsfortbildung
@@ -772,10 +768,10 @@ wichtig sind, werden in der Bernischen Verwaltungsrechtsprechung (BVR) veröffen
 2
 
 Die Geschäftsleitung schliesst mit der Trägerschaft der BVR einen Leistungsvertrag ab.
-3
-
 Über die Veröffentlichung in der BVR im Einzelfall bestimmen die erweiterten
 Abteilungskonferenzen.
+3
+
 Art. 39
 Gerichtsberichterstattung
 1
@@ -822,12 +818,11 @@ Urteilsberatungen wird in der Regel eine Sachverhaltsdarstellung abgegeben.
 
 Alle ergangenen Urteile stehen den akkreditierten Medienschaffenden vom
 ersten und fünfzehnten Tag eines jeden Monats an während dreier Arbeitstage
-auf dem Gerichtssekretariat zur Einsichtnahme offen, wenn nicht überwiegende
-Interessen entgegenstehen. Sie können anonymisiert werden.
-3
-
+auf dem Gerichtssekretariat zur Einsichtnahme offen, wenn nicht überwiegende Interessen entgegenstehen. Sie können anonymisiert werden.
 Den akkreditierten Medienschaffenden kann eine von der Abteilungspräsidentin oder dem Abteilungspräsidenten getroffene Auswahl von gefällten Urteilen
 zugestellt werden.
+3
+
 4
 
 Das Verwaltungsgericht kann für die Berichterstattung eine Sperrfrist vorsehen.
@@ -836,18 +831,17 @@ Dauer und Aufhebung der Akkreditierung, Sanktionen
 1
 Die Akkreditierung erfolgt für die Dauer einer Präsidialperiode oder während
 einer laufenden Periode für deren Rest. Die Medienschaffenden haben rechtzeitig um Erneuerung der Akkreditierung nachzusuchen.
-2
-
 Die Geschäftsleitung hebt die Akkreditierung auf, wenn die Voraussetzungen
 für deren Erteilung nicht mehr gegeben sind.
+2
 
 17
 
 162.621
 
+Akkreditierte Medienschaffende, die gegen die Vorschriften dieses Reglements verstossen, können verwarnt werden. In schweren Fällen wird die Akkreditierung vorübergehend oder dauerhaft entzogen.
 3
 
-Akkreditierte Medienschaffende, die gegen die Vorschriften dieses Reglements verstossen, können verwarnt werden. In schweren Fällen wird die Akkreditierung vorübergehend oder dauerhaft entzogen.
 4
 
 Akkreditierte Medienschaffende sind für die Einhaltung der Vorschriften dieses Reglements auch dann verantwortlich, wenn an ihrer Stelle nicht akkreditierte Drittpersonen die Urteile bearbeiten.
@@ -901,6 +895,7 @@ Beschluss
 25.10.2012
 14.11.2013
 27.10.2016
+09.03.2023
 
 Inkrafttreten
 01.01.2011
@@ -916,6 +911,7 @@ Inkrafttreten
 01.01.2013
 01.01.2014
 01.01.2018
+01.05.2023
 
 Element
 Erlass
@@ -931,6 +927,7 @@ Art. 38b
 Art. 38c
 Art. 18 Abs. 2
 Art. 18 Abs. 2
+Art. 18 Abs. 2a
 
 Änderung
 Erstfassung
@@ -946,6 +943,7 @@ eingefügt
 eingefügt
 eingefügt
 aufgehoben
+eingefügt
 
 BAG-Fundstelle
 10-79
@@ -961,6 +959,7 @@ BAG-Fundstelle
 13-22
 14-2
 17-013
+23-022
 
 19
 
@@ -971,6 +970,7 @@ Element
 Erlass
 Art. 18 Abs. 2
 Art. 18 Abs. 2
+Art. 18 Abs. 2a
 Art. 38
 Art. 38 Abs. 1
 Art. 38 Abs. 1, a
@@ -986,6 +986,7 @@ Beschluss
 22.09.2010
 14.11.2013
 27.10.2016
+09.03.2023
 25.10.2012
 25.10.2012
 25.10.2012
@@ -1001,6 +1002,7 @@ Inkrafttreten
 01.01.2011
 01.01.2014
 01.01.2018
+01.05.2023
 01.01.2013
 01.01.2013
 01.01.2013
@@ -1016,6 +1018,7 @@ Inkrafttreten
 Erstfassung
 eingefügt
 aufgehoben
+eingefügt
 Titel geändert
 geändert
 eingefügt
@@ -1031,6 +1034,7 @@ BAG-Fundstelle
 10-79
 14-2
 17-013
+23-022
 13-22
 13-22
 13-22
