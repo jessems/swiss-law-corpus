@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/227399/de"
+version: "2023-05-01"
+source: "https://www.lexfind.ch/tolv/230113/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7458"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ II A/3/3
 Verordnung über die Organisation des Regierungsrates
 und der Verwaltung
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
-Vom 21. März 2006 (Stand 1. Januar 2023)
+Vom 21. März 2006 (Stand 1. Mai 2023)
 
 Der Regierungsrat,
 gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung 1) sowie Artikel 30 Absatz 2 des Gesetzes vom 2. Mai 2004 über die Organisation des
@@ -967,24 +967,23 @@ Anlauf- und Meldestelle (administrativ zugewiesen)
 ……
 c.
 Hauptabteilung Steuern
+0.1. *
+Prämienverbilligung
 1. *
 Abteilung natürliche Personen
+1.1. *
+Quellensteuer
 2. *
 Abteilung juristische Personen
-3.
-Abteilung Verrechnungssteuer
+2.1. *
+Verrechnungssteuer und Wertschriften
+3. *
+……
 4.
 Abteilung Spezialsteuern
 5. *
-Abteilung Zentrale Dienste
-5.1.
-Quellensteuer
-5.2. *
-Prämienverbilligung
-d.
-Hauptabteilung Gesundheit
-0.1.
-Gesundheitspolizei
+Abteilung Administration und Entwicklung
+5.1.–5.2. *……
 1)
 
 16
@@ -993,10 +992,16 @@ Buchstabe: Departementssekretariat/Hauptabteilung; 1. Zahl: Abteilung (0: direkt
 Hauptabteilung unterstellte Fachstelle); 2. Zahl: Fachstelle
 
 II A/3/3
+d.
 
 e. *
 f. *
 
+5.3. *
+Projekte
+Hauptabteilung Gesundheit
+0.1.
+Gesundheitspolizei
 0.2.
 Gesundheitsversorgung
 0.3.
@@ -1019,8 +1024,6 @@ Infrastruktur und Betrieb
 Helpdesk und Support
 
 Art. A2-3 * Departement Bildung und Kultur
-1
-
 Das Departement Bildung und Kultur ist wie folgt gegliedert:
 a.
 Departementssekretariat
@@ -1068,15 +1071,17 @@ Art. 25 Abs. 2
 RVOG administrativ zugewiesen)
 3. *
 Gewerblich-industrielle Berufsfachschule mit Brückenangebot (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
-4. *
-Bildungszentrum Gesundheit und Soziales, BZGS (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
-5. *
-……
+1
+
 17
 
 II A/3/3
+4. *
 d.
 
+Bildungszentrum Gesundheit und Soziales, BZGS (gemäss Art. 25 Abs. 2 RVOG administrativ zugewiesen)
+5. *
+……
 Hauptabteilung Kultur
 0.1.
 Landesarchiv
@@ -1094,8 +1099,6 @@ Archäologie
 Abteilung Landesbibliothek
 
 Art. A2-4 * Departement Bau und Umwelt
-1
-
 Das Departement Bau und Umwelt ist wie folgt gegliedert:
 a.
 Departementssekretariat
@@ -1154,21 +1157,25 @@ Energie
 Abteilung Wald und Naturgefahren
 2.1.
 Wald
-2.2.
-Naturgefahren
-3.
-Abteilung Jagd und Fischerei (Jagd- und Fischereiverwaltung)
+1
+
 18
 
 II A/3/3
+2.2.
+3.
 3.1.
 
+Naturgefahren
+Abteilung Jagd und Fischerei (Jagd- und Fischereiverwaltung)
 Kantonale
 Jägerprüfungskommission
 (gemäss
 Art. 25 Abs. 2 RVOG administrativ zugewiesen)
 
 Art. A2-5 * Departement Volkswirtschaft und Inneres
+1
+
 Das Departement Volkswirtschaft und Inneres ist wie folgt gegliedert:
 a.
 Departementssekretariat
@@ -1236,20 +1243,18 @@ Abteilung Soziale Dienste
 2.1.
 Sozialhilfe (bildet das Grundangebot und wird in drei
 Stützpunkten Nord, Mitte, Süd angeboten)
-2.2. *
-Alimentenhilfe
-2.3.
-Opferberatungsstelle
-2.4.
-strafrechtliche Mandate
-1
-
 19
 
 II A/3/3
 
 d. *
 
+2.2. *
+Alimentenhilfe
+2.3.
+Opferberatungsstelle
+2.4.
+strafrechtliche Mandate
 2.5.
 zivilrechtliche Mandate
 2.6.
@@ -1266,6 +1271,8 @@ IV-Stelle
 Zentrale Dienste
 
 Art. A2-6 * Departement Sicherheit und Justiz
+1
+
 Das Departement Sicherheit und Justiz ist wie folgt gegliedert:
 a.
 Departementssekretariat
@@ -1312,7 +1319,7 @@ Zivilstands- und Bürgerrechtsdienst
 5.1. *
 Zivilstandsamt
 e.
-Hauptabteilung Staats- und Jugendanwaltschaft (gemäss
+Hauptabteilung Staats- und Jugendanwaltschaft
 Art. 25 Abs. 1 RVOG administrativ zugewiesen)
 1. *
 Abteilung Staats- und Jugendanwaltschaft
@@ -1322,23 +1329,25 @@ Abteilung Staats- und Jugendanwaltschaft
 Kanzlei
 0.2. *
 Fachstelle Administrativmassnahmen
+20
+
+(gemäss
+
+II A/3/3
 f.
-Kantonale Sachversicherung (gemäss Art. 25 Abs. 3 RVOG
+
+Kantonale Sachversicherung (gemäss Art. 25 Abs. 3
 administrativ zugewiesen)
 0.1.
 Gebäudeversicherung im Monopol
 0.2.
 Kulturschadenfonds
-1
-
-20
-
-II A/3/3
 0.3. *
-0.4. *
-
 Versicherung im Wettbewerb
+0.4. *
 Prävention und Intervention
+
+RVOG
 
 21
 
@@ -2724,6 +2733,86 @@ geändert
 
 SBE 2023 01
 
+28.03.2023
+
+01.05.2023
+
+Art. A2-2 Abs. 1, c., 0.1.
+
+eingefügt
+
+SBE 2023 10
+
+28.03.2023
+
+01.05.2023
+
+Art. A2-2 Abs. 1, c., 1.1.
+
+eingefügt
+
+SBE 2023 10
+
+28.03.2023
+
+01.05.2023
+
+Art. A2-2 Abs. 1, c., 2.1.
+
+eingefügt
+
+SBE 2023 10
+
+28.03.2023
+
+01.05.2023
+
+Art. A2-2 Abs. 1, c., 3.
+
+aufgehoben
+
+SBE 2023 10
+
+28.03.2023
+
+01.05.2023
+
+Art. A2-2 Abs. 1, c., 5.
+
+geändert
+
+SBE 2023 10
+
+28.03.2023
+
+01.05.2023
+
+Art. A2-2 Abs. 1, c., 5.1.
+
+aufgehoben
+
+SBE 2023 10
+
+28.03.2023
+
+01.05.2023
+
+Art. A2-2 Abs. 1, c., 5.2.
+
+aufgehoben
+
+SBE 2023 10
+
+28.03.2023
+
+01.05.2023
+
+Art. A2-2 Abs. 1, c., 5.3.
+
+eingefügt
+
+SBE 2023 10
+
 25
 
 II A/3/3
@@ -3222,6 +3311,16 @@ aufgehoben
 
 SBE 2022 66
 
+Art. A2-2 Abs. 1, c., 0.1.
+
+28.03.2023
+
+01.05.2023
+
+eingefügt
+
+SBE 2023 10
+
 Art. A2-2 Abs. 1, c., 1.
 
 22.04.2014
@@ -3231,6 +3330,16 @@ Art. A2-2 Abs. 1, c., 1.
 geändert
 
 SBE 2014 22
+
+Art. A2-2 Abs. 1, c., 1.1.
+
+28.03.2023
+
+01.05.2023
+
+eingefügt
+
+SBE 2023 10
 
 Art. A2-2 Abs. 1, c., 2.
 
@@ -3242,6 +3351,26 @@ geändert
 
 SBE 2014 22
 
+Art. A2-2 Abs. 1, c., 2.1.
+
+28.03.2023
+
+01.05.2023
+
+eingefügt
+
+SBE 2023 10
+
+Art. A2-2 Abs. 1, c., 3.
+
+28.03.2023
+
+01.05.2023
+
+aufgehoben
+
+SBE 2023 10
+
 Art. A2-2 Abs. 1, c., 5.
 
 22.04.2014
@@ -3251,6 +3380,26 @@ Art. A2-2 Abs. 1, c., 5.
 geändert
 
 SBE 2014 22
+
+Art. A2-2 Abs. 1, c., 5.
+
+28.03.2023
+
+01.05.2023
+
+geändert
+
+SBE 2023 10
+
+Art. A2-2 Abs. 1, c., 5.1.
+
+28.03.2023
+
+01.05.2023
+
+aufgehoben
+
+SBE 2023 10
 
 Art. A2-2 Abs. 1, c., 5.2.
 
@@ -3271,6 +3420,26 @@ Art. A2-2 Abs. 1, c., 5.2.
 geändert
 
 SBE 2014 22
+
+Art. A2-2 Abs. 1, c., 5.2.
+
+28.03.2023
+
+01.05.2023
+
+aufgehoben
+
+SBE 2023 10
+
+Art. A2-2 Abs. 1, c., 5.3.
+
+28.03.2023
+
+01.05.2023
+
+eingefügt
+
+SBE 2023 10
 
 Art. A2-2 Abs. 1, d., 0.4.
 
@@ -3452,6 +3621,19 @@ geändert
 
 SBE 2014 22
 
+27
+
+II A/3/3
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. A2-3 Abs. 1, c., 3.
 
 18.06.2019
@@ -3531,19 +3713,6 @@ Art. A2-4 Abs. 1, b., 0.1.
 aufgehoben
 
 SBE 2021 33
-
-27
-
-II A/3/3
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. A2-4 Abs. 1, b., 0.2.
 
@@ -3875,6 +4044,19 @@ totalrevidiert
 
 SBE 2013 01
 
+28
+
+II A/3/3
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. A2-6 Abs. 1, a., 0.2.
 
 18.12.2018
@@ -3954,19 +4136,6 @@ Art. A2-6 Abs. 1, d., 1.
 geändert
 
 SBE 2022 45
-
-28
-
-II A/3/3
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. A2-6 Abs. 1, d., 1.1.
 
