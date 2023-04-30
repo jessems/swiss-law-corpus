@@ -4,8 +4,8 @@ sr: "916.511"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/116"
 title: "Ordinanza dell'UFAG del 16 febbraio 2016 concernente gli elenchi dei Paesi in virtù dell'ordinanza sulle dichiarazioni agricole (Elenchi dei Paesi ODAgr)"
 lang: "it"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/116/20210701/it/xml/fedlex-data-admin-ch-eli-cc-2016-116-20210701-it-xml-2.xml"
+version: "2023-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/116/20230501/it/xml/fedlex-data-admin-ch-eli-cc-2016-116-20230501-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza dell’UFAG<br>concernente gli elenchi dei Paesi in virtù dell’ordi
 
 (Elenchi dei Paesi ODAgr)
 
-del 16 febbraio 2016 (Stato 1° luglio 2021)
+del 16 febbraio 2016 (Stato 1° maggio 2023)
 
 L’Ufficio federale dell’agricoltura (UFAG),
 
@@ -76,6 +76,7 @@ Allegato 1
 | [tab] | Equini, suini, pollame domestico | Sostanze ormonali |
 | 15. Zimbabwe | Bovini, equini, ovini, caprini, suini, pollame domestico, coniglio domestico, selvaggina da allevamento biungulata | Sostanze ormonali |
 | [tab]16. USA | Bovini, equini, ovini, caprini, suini, pollame domestico, coniglio domestico, selvaggina da allevamento biungulata di produzione biologica | Sostanze ormonali e non ormonali nella produzione biologica |
+| 17. Bosnia <br>e Erzegovina | Bovini, equini, ovini, caprini, suini, pollame domestico, coniglio domestico, selvaggina da allevamento biungulata | Sostanze ormonali e non ormonali |
 
 Allegato 2
 
