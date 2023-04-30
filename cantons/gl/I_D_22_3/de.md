@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "I D/22/3"
 title: "Verordnung über die politischen Rechte"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/193985/de"
+version: "2023-05-01"
+source: "https://www.lexfind.ch/tolv/243531/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7673"
 format: "pdf"
 ---
@@ -12,10 +12,10 @@ format: "pdf"
 I D/22/3
 Verordnung über die politischen Rechte
 (VPR)
-Vom 21. November 2017 (Stand 1. Januar 2018)
+Vom 21. November 2017 (Stand 1. Mai 2023)
 
 Der Regierungsrat,
-gestützt auf das Gesetz über die politischen Rechte 1),
+gestützt auf das Gesetz über die politischen Rechte1),
 erlässt:
 
 1. Stimmregister
@@ -118,8 +118,7 @@ c.
 die Identifikations- und Sicherheitselemente für die elektronische
 Stimmabgabe;
 d.
-die Angaben zur Öffnung und Schliessung der elektronischen
-Urne.
+die Angaben zur Öffnung und Schliessung der elektronischen Urne.
 3
 Er kann mit Hinweisen zur Ausübung des Stimm- und Wahlrechts sowie mit
 weiteren Sicherheitselementen versehen werden.
@@ -288,14 +287,34 @@ Art. 16
 Zeitpunkt
 
 Für erste Wahlgänge können interessierte Personen ihre Kandidatur bis
-spätestens am achten Montag vor dem Abstimmungstag melden:
+spätestens am siebten Montag vor dem Abstimmungstag melden: *
 a.
 bei der Staatskanzlei für die Wahl des Regierungsrates, des Nationalrates und der Ständeräte;
 b.
-bei der Gemeindekanzlei bei Gemeindewahlen nach Artikel 30 Absatz 1 Buchstaben b–e des Gesetzes über die politischen Rechte 1).
+bei der Gemeindekanzlei bei Gemeindewahlen nach Artikel 30 Absatz 1 Buchstaben b–e des Gesetzes über die politischen Rechte2).
 2
-Die Mitteilung hat Namen, Vornamen, Geschlecht, Geburtsdatum, Heimatort, Beruf und Wohnort zu enthalten. Das angestrebte Amt ist eindeutig
-zu bezeichnen.
+Die Mitteilung hat zu enthalten: *
+a. *
+amtliche Namen und Vornamen;
+b. *
+Namen und Vornamen, unter denen die Person politisch oder im
+Alltag bekannt ist;
+c. *
+Geschlecht;
+d. *
+Geburtsdatum;
+e. *
+Wohnadresse einschliesslich Postleitzahl;
+f. *
+Heimatorte einschliesslich Kantonszugehörigkeit;
+g. *
+Zugehörigkeit zu einer Partei bzw. einer politischen Gruppierung;
+h. *
+Beruf;
+i. *
+eindeutige Bezeichnung des angestrebten Amtes;
+j. *
+Zusatz «bisher», wenn die Person das Amt innehat.
 3
 Die Kandidatur ist durch Unterschrift zu bestätigen.
 4
@@ -310,6 +329,13 @@ Die Staatskanzlei bzw. die Gemeindekanzlei sorgt für eine angemessene
 Information der Stimmberechtigten über die innert Frist gemeldeten Kandidaturen.
 1
 
+2)
+
+GS I D/22/2
+
+5
+
+I D/22/3
 3.1.3. Wahlvorschläge und Listen bei Wahlen im Verhältniswahlverfahren
 Art. 18
 
@@ -328,30 +354,23 @@ a.
 vorgeschlagene Personen, die nicht identifizierbar sind;
 b.
 vorgeschlagene Personen, die nicht wahlfähig sind;
-1
-
-1)
-
-GS I D/22/2
-
-5
-
-I D/22/3
 c.
-d.
-e.
-f.
-Art. 19
-
 vorgeschlagene Personen, die mehr als zweimal aufgeführt sind;
+d.
 vorgeschlagene Personen, die bereits auf einem anderen Wahlvorschlag desselben Wahlkreises aufgeführt sind;
+e.
 überzählige vorgeschlagene Personen von unten nach oben und
 von rechts nach links;
+f.
 unterzeichnende Personen, die nicht im Wahlkreis wohnen oder
 nicht stimmberechtigt sind.
+1
+
+Art. 19
+
 Ergänzung der Wahlvorschläge
 
-Wahlvorschläge können nach der Bereinigung durch die für den Wahlvor schlag verantwortliche Person ergänzt werden, wenn:
+Wahlvorschläge können nach der Bereinigung durch die für den Wahlvorschlag verantwortliche Person ergänzt werden, wenn:
 a.
 vorgeschlagene Personen gestrichen werden mussten;
 b.
@@ -382,23 +401,23 @@ angemessene Information der Öffentlichkeit über Zeitpunkt und Ort der Auslosun
 Das Los wird manuell gezogen.
 1
 
+6
+
+I D/22/3
 Art. 21
 
 Listen
 
 Die Listen sind auf Papier gleicher Grösse und gleicher Farbe herzustellen.
-2
-Sie sind mit einer Listenbezeichnung, einer Listennummer und einer allfälli gen Listenverbindung zu versehen.
+Sie sind mit einer Listenbezeichnung, einer Listennummer und einer allfälligen Listenverbindung zu versehen.
 3
 Zusätze hinter den Namen der kandidierenden Personen wie «bisher» oder
 «neu» sind nicht erlaubt.
 4
 Die Gemeinden machen die Listen inklusive Listenbezeichnung, Listennummer und allfälligen Listenverbindungen der Öffentlichkeit angemessen bekannt.
 1
+2
 
-6
-
-I D/22/3
 3.1.4. Einsatz des elektronischen Stimmkanals
 Art. 22
 
@@ -438,11 +457,15 @@ für Wahlen und Abstimmungen in Gemeindeangelegenheiten auf entsprechendes Gesuc
 2
 Die kommunalen Wahlbüros erfüllen die Aufgaben der Staatskanzlei nach
 Artikel 22 Absatz 3 sinngemäss. Sie arbeiten dazu mit der Staatskanzlei zusammen und können ihr einzelne Aufgaben ganz oder teilweise übertragen.
-3
+1
+
+7
+
+I D/22/3
 Fallen Wahlen und Abstimmungen in Gemeindeangelegenheiten mit solchen in Bundes- oder Kantonsangelegenheiten zusammen, so trägt der
 Kanton die Kosten, welche im Zusammenhang mit dem Einsatz des kantonalen Systems anfallen. In den übrigen Fällen tragen die Gemeinden die
 Kosten.
-1
+3
 
 3.2. Stimmabgabe
 Art. 24
@@ -453,11 +476,7 @@ Der Gemeinderat:
 a.
 setzt die Urnenstandorte und -öffnungszeiten am Abstimmungstag
 und an den Vortagen fest;
-1
-
-7
-
-I D/22/3
+b.
 bezeichnet die Amtsstelle der Gemeindeverwaltung, bei welcher
 die Stimmberechtigten ihre Stimme durch Abgabe eines verschlossenen gesonderten Umschlags abgeben können.
 2
@@ -466,7 +485,7 @@ Fällt eine Wahl oder Abstimmung mit einer Gemeindeversammlung zusammen, so ist 
 Die Stimmberechtigten sind über die Urnenstandorte und -öffnungszeiten
 sowie über die Möglichkeiten der vorzeitigen persönlichen Stimmabgabe
 gemäss Absatz 1 Buchstabe b angemessen zu informieren.
-b.
+1
 
 Art. 25
 
@@ -478,7 +497,7 @@ Sie schliesst am letzten Vortag vor dem Abstimmungstag um 12.00 Uhr.
 3
 Massgebend ist die Schweizer Zeit, das heisst die Mitteleuropäische Zeit
 (MEZ) unter Berücksichtigung der Sommerzeit gemäss Bundesgesetz über
-das Messwesen1).
+das Messwesen3).
 1
 
 Art. 26
@@ -498,11 +517,19 @@ gleichen Sache zu enthalten.
 4
 Sie ist rechtzeitig aufzugeben, sodass sie spätestens am Abstimmungstag
 beim kommunalen Wahlbüro eingeht.
-5
+1
+
+3)
+
+8
+
+SR 941.20
+
+I D/22/3
 Das kommunale Wahlbüro sorgt dafür, dass die vom Gemeinderat bezeichneten Briefkästen der Gemeindeverwaltung im Zeitpunkt der Schliessung
 der letzten Urne in der Gemeinde am Abstimmungstag nochmals geleert und
 die darin enthaltenen Sendungen bei der Auszählung berücksichtigt werden.
-1
+5
 
 Art. 27
 
@@ -516,15 +543,7 @@ a.
 gibt die vorgesehenen Authentifizierungsmerkmale auf der Benutzerplattform ein;
 b.
 füllt den elektronischen Wahl- und Stimmzettel aus;
-1
-
-1)
-
-8
-
-SR 941.20
-
-I D/22/3
+c.
 kann die Korrektheit der Stimmabgabe anhand von Merkmalen
 überprüfen;
 d.
@@ -542,7 +561,7 @@ missbräuchlich erfolgt.
 4
 Die abgegebenen Stimmen werden durch das kantonale System der elektronischen Stimmabgabe von den personenbezogenen Daten so getrennt,
 dass sie einander nicht wieder zugeordnet werden können.
-c.
+1
 
 Art. 28
 
@@ -566,7 +585,11 @@ a.
 die unterzeichneten Stimmrechtsausweise nur von den dazu berechtigten Personen abgegeben werden;
 b.
 im Falle eines Botengangs die stellvertretende Person ihren eigenen Stimmrechtsausweis ebenfalls abgibt;
-c.
+1
+
+9
+
+I D/22/3
 die Wahl- und Stimmzettel nur von dazu berechtigten Personen in
 die Urne gelegt werden.
 6
@@ -577,7 +600,7 @@ b.
 Wahl- und Stimmzettel für Dritte auszufüllen;
 c.
 gegenüber Dritten personenbezogene Angaben über die Stimmabgabe zu machen.
-1
+c.
 
 3.3. Ermittlung der Ergebnisse
 Art. 29
@@ -586,11 +609,7 @@ Auszählung
 
 Die Auszählung erfolgt unter gegenseitiger Kontrolle der Beteiligten nach
 den Weisungen der Wahlbüros.
-1
-
-9
-
-I D/22/3
+2
 Der Einsatz von Verfahren zur automatisierten Auszählung gemäss Artikel 16 Absatz 4 GPR ist der Staatskanzlei vorgängig zu melden.
 3
 Wird am Abstimmungstag mit der Auszählung vor dem Schliessen der Urnen begonnen, so sind die daran Beteiligten zur Verschwiegenheit verpflichtet. Der Kontakt mit Stimmberechtigten und der Öffentlichkeit ist zu vermeiden. Die Bekanntgabe von Zwischen- und Endergebnissen ist ihnen untersagt.
@@ -601,7 +620,7 @@ zu trennen. Anschliessend sind die massgebenden Stimmen auf den gültigen Wahlze
 Auf den für ungültig erklärten Wahlzetteln, Stimmzetteln und Listen ist der
 Ungültigkeitsgrund zu vermerken. Die Ungültigkeit ist von einem Mitglied
 des Wahlbüros durch Unterschrift zu bestätigen.
-2
+1
 
 Art. 30
 
@@ -625,11 +644,15 @@ Namen überzähliger Personen von unten nach oben und von
 rechts nach links.
 2
 Die Streichungen und Markierungen sind als solche erkennbar vorzunehmen.
-3
+1
+
+10
+
+I D/22/3
 Zur Prüfung der Wahlfähigkeit nach Absatz 1 Buchstabe b können die
 kommunalen Wahlbüros auf die kantonale Datenplattform gemäss Artikel 14
-des Einführungsgesetzes zum Registerharmonisierungsgesetz 1) zugreifen.
-1
+des Einführungsgesetzes zum Registerharmonisierungsgesetz4) zugreifen.
+3
 
 Art. 31
 
@@ -639,19 +662,11 @@ Nach ihrer Bereinigung sind die gültigen Listen in unveränderte und verändert
 2
 Als unveränderte Listen gelten jene, die vollständig der gedruckten Liste
 entsprechen.
-1
-
-1)
-
-10
-
-GS I C/21/2
-
-I D/22/3
+3
 Die unveränderten Listen werden nach Listenbezeichnungen sortiert und
 ausgezählt. Anschliessend werden die veränderten ausgezählt, wobei die
-Zahl der Kandidaten-, Zusatz- und leeren Stimmen stets der Anzahl Manda te des Wahlkreises entsprechen muss.
-3
+Zahl der Kandidaten-, Zusatz- und leeren Stimmen stets der Anzahl Mandate des Wahlkreises entsprechen muss.
+1
 
 Art. 32
 
@@ -695,28 +710,31 @@ die zu ermittelnden Werte gemäss Artikel 20 GPR.
 Das Protokoll ist:
 a.
 im Doppel auszufertigen;
-b.
-durch die Leiterin oder den Leiter des kommunalen Wahlbüros zusammen mit einem weiteren Mitglied zu unterzeichnen;
-c.
-bei Wahlen und Abstimmungen in Bundes- und Kantonsangelegenheiten am nächsten Arbeitstag der Staatskanzlei zuzustellen.
 1
 
+4)
+
+GS I C/21/2
+
+11
+
+I D/22/3
+b.
+c.
 Art. 34
 
+durch die Leiterin oder den Leiter des kommunalen Wahlbüros zusammen mit einem weiteren Mitglied zu unterzeichnen;
+bei Wahlen und Abstimmungen in Bundes- und Kantonsangelegenheiten am nächsten Arbeitstag der Staatskanzlei zuzustellen.
 Veröffentlichung Ergebnisse
 
 Eine Information der Öffentlichkeit und der Medien über die Ergebnisse am
 Abstimmungstag darf nicht vor 12.00 Uhr erfolgen.
 2
 Die Staatskanzlei informiert die Öffentlichkeit angemessen über die Gesamtergebnisse von Wahlen und Abstimmungen in Bundes- und Kantonsangelegenheiten.
-1
-
-11
-
-I D/22/3
+3
 Die Veröffentlichung der Ergebnisse im Amtsblatt erfolgt unter Hinweis auf
 das Rechtsmittel.
-3
+1
 
 Art. 35
 
@@ -755,6 +773,9 @@ Die Bestimmungen gelten sinngemäss für die Erklärung nach Artikel 54
 GPR.
 1
 
+12
+
+I D/22/3
 Art. 37
 
 Nachrücken
@@ -774,14 +795,10 @@ Gemeindewahlen;
 b.
 die Leiterin oder den Leiter des kantonalen Wahlbüros bei Regierungsratswahlen, Ständerats- und Nationalratswahlen sowie bei
 Landratswahlen in Fällen nach Artikel 54 Absatz 2 GPR.
-1
-
-12
-
-I D/22/3
+2
 Das Los ist unter Beisein von zwei Mitgliedern des jeweiligen Wahlbüros zu
 ziehen.
-2
+1
 
 4. Wahlen und Abstimmungen an der Landsgemeinde
 Art. 39
@@ -821,11 +838,15 @@ Stimmrechtsbescheinigung
 
 Die Stimmrechtsbescheinigung wird erteilt, wenn die unterzeichnende Person am Tag, an dem die Unterschriftenliste zur Bescheinigung eingereicht
 wird, im Stimmregister eingetragen ist.
-2
+1
+
+13
+
+I D/22/3
 Wird die Stimmrechtsbescheinigung verweigert, ist dies mit einem der
 Stichworte gemäss Artikel 19 Absatz 2 der eidgenössischen Verordnung
-über die politischen Rechte1) zu begründen.
-1
+über die politischen Rechte5) zu begründen.
+2
 
 Art. 44
 
@@ -838,13 +859,6 @@ können die Unterschriftenlisten noch während der Öffnungszeiten des
 nächstfolgenden Werktages eingereicht werden.
 1
 
-1)
-
-SR 161.11
-
-13
-
-I D/22/3
 Art. 45
 
 Vernichtung Unterschriftenlisten
@@ -854,13 +868,302 @@ Zustandekommen des Volksbegehrens rechtskräftig geworden ist.
 1
 
 6. Schlussbestimmungen
-Art. 46
+Art. 46 *
 
-Anwendung freiwilliges Anmeldeverfahren
+5)
 
-Die Bestimmungen über das freiwillige Anmeldeverfahren bei Wahlen im
-Mehrheitswahlverfahren (Art. 16 und 17) kommen nur zur Anwendung, wenn
-der elektronische Stimmkanal für die entsprechende Wahl zum Einsatz gelangt.
-1
+SR 161.11
 
 14
+
+…
+
+I D/22/3
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+25.04.2023
+
+01.05.2023
+
+Art. 16 Abs. 1
+
+geändert
+
+SBE 2023 14
+
+25.04.2023
+
+01.05.2023
+
+Art. 16 Abs. 2
+
+geändert
+
+SBE 2023 14
+
+25.04.2023
+
+01.05.2023
+
+Art. 16 Abs. 2, a.
+
+eingefügt
+
+SBE 2023 14
+
+25.04.2023
+
+01.05.2023
+
+Art. 16 Abs. 2, b.
+
+eingefügt
+
+SBE 2023 14
+
+25.04.2023
+
+01.05.2023
+
+Art. 16 Abs. 2, c.
+
+eingefügt
+
+SBE 2023 14
+
+25.04.2023
+
+01.05.2023
+
+Art. 16 Abs. 2, d.
+
+eingefügt
+
+SBE 2023 14
+
+25.04.2023
+
+01.05.2023
+
+Art. 16 Abs. 2, e.
+
+eingefügt
+
+SBE 2023 14
+
+25.04.2023
+
+01.05.2023
+
+Art. 16 Abs. 2, f.
+
+eingefügt
+
+SBE 2023 14
+
+25.04.2023
+
+01.05.2023
+
+Art. 16 Abs. 2, g.
+
+eingefügt
+
+SBE 2023 14
+
+25.04.2023
+
+01.05.2023
+
+Art. 16 Abs. 2, h.
+
+eingefügt
+
+SBE 2023 14
+
+25.04.2023
+
+01.05.2023
+
+Art. 16 Abs. 2, i.
+
+eingefügt
+
+SBE 2023 14
+
+25.04.2023
+
+01.05.2023
+
+Art. 16 Abs. 2, j.
+
+eingefügt
+
+SBE 2023 14
+
+25.04.2023
+
+01.05.2023
+
+Art. 46
+
+aufgehoben
+
+SBE 2023 14
+
+15
+
+I D/22/3
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Art. 16 Abs. 1
+
+25.04.2023
+
+01.05.2023
+
+geändert
+
+SBE 2023 14
+
+Art. 16 Abs. 2
+
+25.04.2023
+
+01.05.2023
+
+geändert
+
+SBE 2023 14
+
+Art. 16 Abs. 2, a.
+
+25.04.2023
+
+01.05.2023
+
+eingefügt
+
+SBE 2023 14
+
+Art. 16 Abs. 2, b.
+
+25.04.2023
+
+01.05.2023
+
+eingefügt
+
+SBE 2023 14
+
+Art. 16 Abs. 2, c.
+
+25.04.2023
+
+01.05.2023
+
+eingefügt
+
+SBE 2023 14
+
+Art. 16 Abs. 2, d.
+
+25.04.2023
+
+01.05.2023
+
+eingefügt
+
+SBE 2023 14
+
+Art. 16 Abs. 2, e.
+
+25.04.2023
+
+01.05.2023
+
+eingefügt
+
+SBE 2023 14
+
+Art. 16 Abs. 2, f.
+
+25.04.2023
+
+01.05.2023
+
+eingefügt
+
+SBE 2023 14
+
+Art. 16 Abs. 2, g.
+
+25.04.2023
+
+01.05.2023
+
+eingefügt
+
+SBE 2023 14
+
+Art. 16 Abs. 2, h.
+
+25.04.2023
+
+01.05.2023
+
+eingefügt
+
+SBE 2023 14
+
+Art. 16 Abs. 2, i.
+
+25.04.2023
+
+01.05.2023
+
+eingefügt
+
+SBE 2023 14
+
+Art. 16 Abs. 2, j.
+
+25.04.2023
+
+01.05.2023
+
+eingefügt
+
+SBE 2023 14
+
+Art. 46
+
+25.04.2023
+
+01.05.2023
+
+aufgehoben
+
+SBE 2023 14
+
+16
