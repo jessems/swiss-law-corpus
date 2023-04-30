@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.4"
 title: "Jugendgesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/850.4/versions/2755/show_as_json"
+version: "2023-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/850.4/versions/3217/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18878"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Jugendgesetz
 
 (JG)
 
-vom 11.05.2000 (Stand 01.01.2020)
+vom 11.05.2000 (Stand 01.05.2023)
 
 Der Grosse Rat des Kantons Wallis,
 
@@ -123,6 +123,22 @@ verordnet:
 <sup>4</sup> Der Staatsrat legt auf dem Reglementsweg die Zusammensetzung, die Befugnisse und die Tätigkeit des kantonalen Jugendobservatoriums fest. \*
 
 <sup>5</sup> … \*
+
+###### Art. 9a \* Jugendparlament
+
+<sup>1</sup> Es wird ein Jugendparlament (nachfolgend: das Parlament) eingerichtet.
+
+<sup>2</sup> Das Parlament ist verwaltungstechnisch dem Departement zugeordnet, das ihm die für seine Arbeit erforderlichen Mittel zur Verfügung stellt.
+
+<sup>3</sup> Das Ziel des Parlaments ist es, die Jugend gegenüber den politischen und administrativen Behörden zu vertreten und diese für die Belange der Kinder und Jugendlichen zu sensibilisieren.
+
+<sup>4</sup> Das Parlament tauscht sich durch seine Vertreter über die Anliegen der Kinder und Jugendlichen mit der Jugendkommission, dem kantonalen Jugendobservatorium und dem Grossen Rat aus.
+
+<sup>5</sup> Das Parlament setzt sich aus jungen Mitgliedern zusammen, welche die verschiedenen Berufs-, Studierenden- und Schulkreise, die verschiedenen Regionen des Kantons und die beiden Sprachgemeinschaften repräsentieren.
+
+<sup>6</sup> Das Parlament ist parteipolitisch unabhängig.
+
+<sup>7</sup> Der Staatsrat legt auf dem Reglementsweg die Zusammensetzung, die Befugnisse und die Funktionsweise dieses Parlaments fest.
 
 # 3 Unterstützung
 
@@ -678,6 +694,7 @@ CSW BO/Abl. 25/2000, 20/2001
 | 13.06.2014 | 01.10.2014 | Art. 58 Abs. 3 | geändert | BO/Abl. 27/2014, 44/2014 |
 | 13.06.2014 | 01.10.2014 | Art. 58 Abs. 4 | geändert | BO/Abl. 27/2014, 44/2014 |
 | 12.03.2020 | 01.01.2020 | Art. 33 Abs. 1 | geändert | RO/AGS 2020-065, 2020-066 |
+| 15.12.2022 | 01.05.2023 | Art. 9a | eingefügt | RO/AGS 2023-066 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -689,6 +706,7 @@ CSW BO/Abl. 25/2000, 20/2001
 | Art. 9 Abs. 3 | 13.06.2014 | 01.10.2014 | geändert | BO/Abl. 27/2014, 44/2014 |
 | Art. 9 Abs. 4 | 13.06.2014 | 01.10.2014 | geändert | BO/Abl. 27/2014, 44/2014 |
 | Art. 9 Abs. 5 | 13.06.2014 | 01.10.2014 | aufgehoben | BO/Abl. 27/2014, 44/2014 |
+| Art. 9a | 15.12.2022 | 01.05.2023 | eingefügt | RO/AGS 2023-066 |
 | Art. 13 Abs. 1, h) | 13.06.2014 | 01.10.2014 | geändert | BO/Abl. 27/2014, 44/2014 |
 | Art. 16 Abs. 3 | 13.06.2014 | 01.10.2014 | geändert | BO/Abl. 27/2014, 44/2014 |
 | Art. 19 Abs. 1 | 13.06.2014 | 01.10.2014 | geändert | BO/Abl. 27/2014, 44/2014 |

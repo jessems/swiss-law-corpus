@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.4"
 title: "Jugendgesetz"
 lang: "fr"
-version: "2020-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/850.4/versions/2755/show_as_json"
+version: "2023-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/850.4/versions/3217/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18878"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>en faveur de la jeunesse
 
 (LJe)
 
-du 11.05.2000 (état 01.01.2020)
+du 11.05.2000 (état 01.05.2023)
 
 Le Grand Conseil du canton du Valais,
 
@@ -123,6 +123,22 @@ ordonne:
 <sup>4</sup> Le Conseil d'Etat précise par voie de règlement la composition, les attributions et le fonctionnement de cet observatoire. \*
 
 <sup>5</sup> … \*
+
+###### Art. 9a \* Parlement des jeunes
+
+<sup>1</sup> Il est institué un Parlement des jeunes (ci-après: le Parlement).
+
+<sup>2</sup> Le Parlement est rattaché administrativement au département, qui lui alloue les moyens nécessaires à son fonctionnement.
+
+<sup>3</sup> Le Parlement a pour but de représenter les jeunes auprès des autorités politiques et administratives et de les sensibiliser aux préoccupations de l’enfance et de la jeunesse.
+
+<sup>4</sup> Le Parlement échange, via ses représentants, sur les préoccupations des enfants et des jeunes avec la Commission des jeunes, l’Observatoire cantonal de la jeunesse et le Grand Conseil.
+
+<sup>5</sup> Le Parlement est composé de jeunes membres représentatifs des différents milieux professionnels, estudiantins et scolaires, des différentes régions du canton et des deux communautés linguistiques.
+
+<sup>6</sup> Le Parlement est apartisan.
+
+<sup>7</sup> Le Conseil d’Etat précise par voie de règlement la composition, les attributions et le fonctionnement de ce Parlement.
 
 # 3 Soutien
 
@@ -678,6 +694,7 @@ RCV BO/Abl. 25/2000, 20/2001
 | 13.06.2014 | 01.10.2014 | Art. 58 al. 3 | modifié | BO/Abl. 27/2014, 44/2014 |
 | 13.06.2014 | 01.10.2014 | Art. 58 al. 4 | modifié | BO/Abl. 27/2014, 44/2014 |
 | 12.03.2020 | 01.01.2020 | Art. 33 al. 1 | modifié | RO/AGS 2020-065, 2020-066 |
+| 15.12.2022 | 01.05.2023 | Art. 9a | introduit | RO/AGS 2023-066 |
 
 # Tableau des modifications par disposition
 
@@ -689,6 +706,7 @@ RCV BO/Abl. 25/2000, 20/2001
 | Art. 9 al. 3 | 13.06.2014 | 01.10.2014 | modifié | BO/Abl. 27/2014, 44/2014 |
 | Art. 9 al. 4 | 13.06.2014 | 01.10.2014 | modifié | BO/Abl. 27/2014, 44/2014 |
 | Art. 9 al. 5 | 13.06.2014 | 01.10.2014 | abrogé | BO/Abl. 27/2014, 44/2014 |
+| Art. 9a | 15.12.2022 | 01.05.2023 | introduit | RO/AGS 2023-066 |
 | Art. 13 al. 1, h) | 13.06.2014 | 01.10.2014 | modifié | BO/Abl. 27/2014, 44/2014 |
 | Art. 16 al. 3 | 13.06.2014 | 01.10.2014 | modifié | BO/Abl. 27/2014, 44/2014 |
 | Art. 19 al. 1 | 13.06.2014 | 01.10.2014 | modifié | BO/Abl. 27/2014, 44/2014 |
