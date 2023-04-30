@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "211.17"
 title: "Sprachdienstleistungsverordnung"
 lang: "de"
-version: "2019-07-01"
-source: "https://zh.odat.ch/cc/211.17-105.html"
+version: "2023-05-01"
+source: "https://zh.odat.ch/cc/211.17-121.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22390"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -300,18 +300,18 @@ Die Entschädigung für besondere Sprachdienstleistungen, insbesondere länger d
 
 # E. Übergangsbestimmung
 
-###### § 28
+###### § 28[^7]
 
 <sup>1</sup> Personen, die im Zeitpunkt des Inkrafttretens dieser Verordnung gestützt auf die Dolmetscherverordnung vom 26./27. November 2003 im Dolmetscherverzeichnis eingetragen sind, gelten im bisherigen Umfang wie folgt als akkreditiert:
 
 - a. für Dolmetschen,
 - b. für Übersetzen während längstens drei Jahren,
-- c. für Sprachmittlung während längstens vier Jahren.
+- c. für Sprachmittlung während längstens fünf Jahren.
 
 <sup>2</sup> Die Akkreditierung für Übersetzen und für Sprachmittlung richtet sich bis zum Erlass von Richtlinien für diese Akkreditierungsverfahren nach den Richtlinien für das Akkreditierungsverfahren für Dolmetschen. Die Akkreditierung besteht ab Inkrafttreten dieser Verordnung
 
 - a. für Übersetzen während längstens drei Jahren,
-- b. für Sprachmittlung während längstens vier Jahren.
+- b. für Sprachmittlung während längstens fünf Jahren.
 
 # Anhang: Entschädigungstarif
 
@@ -341,3 +341,4 @@ Die Entschädigung für besondere Sprachdienstleistungen, insbesondere länger d
 [^4]: LS 175.2.
 [^5]: SR 220.
 [^6]: SR 311.0.
+[^7]: Fassung gemäss Änderung vom 1./6. Februar 2023 (OS 78, 137; ABl 2023-02-10). In Kraft seit 1. Mai 2023.
