@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "261.11"
 title: "Reglement zur Ausführung des Gesetzes vom 20. September 1967 über das Notariat"
 lang: "de"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/214556/de"
+version: "2023-05-01"
+source: "https://www.lexfind.ch/tolv/230112/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6152"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 261.11
 Reglement zur Ausführung des Gesetzes vom 20. September
 1967 über das Notariat (NR)
-vom 07.10.1986 (Fassung in Kraft getreten am 01.02.2022)
+vom 07.10.1986 (Fassung in Kraft getreten am 01.05.2023)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 20. September 1967 über das Notariat (NG), insbesondere auf dessen Artikel 80;
@@ -45,6 +45,16 @@ Freiburgischen Notariatsverband ersucht hat.
 
 Notariat – R
 
+Art. 1a
+Handelsgesellschaft (Art. 6 Abs. 1 Bst. e und 7 NG)
+1
+Ein Notar kann sein Büro mit Bewilligung der Kommission als Handelsgesellschaft führen.
+2
+Die Kommission stellt sicher, dass die strukturelle Unabhängigkeit des Notars garantiert ist.
+3
+Die Kommission regelt das Bewilligungsverfahren nach Absatz 1 in einer
+Richtlinie und legt die Anforderungen für die Erfüllung der Bedingung nach
+Absatz 2 fest.
 Art. 2
 Eid (Art. 8 NG)
 1
@@ -72,6 +82,13 @@ Art. 5
 Siegel und Unterschrift (Art. 10 NG)
 1
 Anlässlich der Vereidigung hinterlegt der Notar einen Abdruck seines Siegels mit seiner Unterschrift beim Amt für Justiz.
+
+2
+
+261.11
+
+Notariat – R
+
 Art. 6
 Haftpflichtversicherung (Art. 11 NG)
 1
@@ -83,13 +100,6 @@ Haftpflichtversicherung und jede Verminderung der Versicherungssumme
 melden.
 3
 Die Versicherungssumme muss nach der Schliessung des betreffenden Notariatsbüros während weiterer zehn Jahre garantiert sein.
-
-2
-
-261.11
-
-Notariat – R
-
 Art. 7
 Depositen (Art. 27 NG)
 1
@@ -123,9 +133,17 @@ Art. 9
 Inspektion (Art. 36-37 NG)
 1
 Der Notar hat, sofern ihm nicht von den Inspektoren ein ausdrücklicher Dispens erteilt wurde, persönlich bei der Inspektion zugegen zu sein.
-2
+
+3
+
+261.11
+
+Notariat – R
+
 Der Notar ist verpflichtet, jede Kontrolle betreffend die Führung seines Büros und die Einhaltung der gesetzlichen und reglementarischen Vorschriften,
 denen sein Beruf untersteht, zu ermöglichen.
+2
+
 2
 
 Form der notariellen Urkunden
@@ -137,17 +155,10 @@ Kontrolle der Identität und Handlungsfähigkeit (Art. 24, 49 Abs.
 1
 Der Notar hat in der Urkunde anzugeben, wie er die Identität der Parteien
 kontrolliert hat (z.B. persönliche Kenntnis, Zeugnis einer dem Notar bekannten Drittperson, Ausweisschrift).
-3
-
-261.11
-
-Notariat – R
-
+2
 Er erwähnt ebenfalls, wie er die Gültigkeit und den Umfang der Befugnisse
 der Personen festgestellt hat, welche als Vertreter, Zustimmende oder in
 anderer Eigenschaft auftreten (z.B. Ernennungsurkunde, Handelsregisterauszug).
-2
-
 Art. 11
 Vollmachten (Art. 56 NG)
 1
@@ -171,7 +182,13 @@ Papiers erlassen.
 2
 Die Blätter derselben Urkunde sind zusammenzufügen und vom Notar und
 den Parteien zu unterzeichnen.
-3
+
+4
+
+261.11
+
+Notariat – R
+
 Die Belege (z.B. Vollmachten, Ermächtigungen, Auszüge) sind der Urschrift ebenfalls beizufügen.
 4
 Falls der Notar, statt den Inhalt eines Grundbuchauszugs in der Urschrift
@@ -179,12 +196,7 @@ abzuschreiben, auf einen beiliegenden Auszug verweist, hat er im Text der
 Urschrift selbst die Artikel des Grundstückes, ohne eingehende Bezeichnung,
 zu erwähnen und den Auszug von den Parteien unterschreiben zu lassen. Für
 andere wichtige Beilagen, wie Gesellschaftsstatuten, geht der Notar in gleicher Weise vor.
-
-4
-
-261.11
-
-Notariat – R
+3
 
 Art. 13
 Ausfertigungen (Art. 73-74 NG)
@@ -220,18 +232,18 @@ Art. 16
 Register (Art. 76 NG) – Inhalt
 1
 Der Notar trägt täglich im dafür bestimmten Register, ohne leere Zwischenräume oder Einschiebungen und fortlaufend numeriert, alle von ihm aufgenommenen Urkunden oder hinterlegten Titel ein.
-2
-Das Register B enthält die Erwähnung der vom Notar beurkundeten letztwilligen Verfügungen und Erbverträge, der bei ihm deponierten eigenhändigen Testamente (Art. 15 EGZGB) und der Urkunden betreffend ihre Eröffnung und ihren Rückzug.
-3
-Die Register sind mit einem alphabetischen Verzeichnis zu versehen.
-4
-Die Kommission kann Anweisungen betreffend den Inhalt der Register erteilen.
-
 5
 
 261.11
 
 Notariat – R
+
+Das Register B enthält die Erwähnung der vom Notar beurkundeten letztwilligen Verfügungen und Erbverträge, der bei ihm deponierten eigenhändigen Testamente (Art. 15 EGZGB) und der Urkunden betreffend ihre Eröffnung und ihren Rückzug.
+3
+Die Register sind mit einem alphabetischen Verzeichnis zu versehen.
+4
+Die Kommission kann Anweisungen betreffend den Inhalt der Register erteilen.
+2
 
 Art. 17
 Aufbewahrung der Urkunden (Art. 70, 76 NG)
@@ -267,18 +279,19 @@ Der Notar händigt den Erblassern, die bei ihm Verfügungen von Todes wegen hint
 Die hinterlegten letzwilligen Verfügungen und Erbverträge müssen beim
 zentralen Testamentregister angemeldet werden; diese Anmeldung erfolgt
 nicht, wenn der Erblasser damit nicht einverstanden ist.
-3
-Der Notar ist gehalten, sich aufgrund der von der Kantonalen Steuerverwaltung im Amtsblatt jeden Monat veröffentlichten Todesfallliste monatlich zu
-vergewissern, ob die Personen, für die er Verfügungen von Todes wegen beurkundet hat oder die solche bei ihm hinterlegt haben, noch leben.
-4
-Anlässlich der Eröffnung einer letzwilligen Verfügung und der Ausstellung
-einer Erbbescheinigung erkundigt sich der Notar beim zentralen Testamentregister, ob eingetragene Verfügungen von Todes wegen vorhanden sind.
 
 6
 
 261.11
 
 Notariat – R
+
+Der Notar ist gehalten, sich aufgrund der von der Kantonalen Steuerverwaltung im Amtsblatt jeden Monat veröffentlichten Todesfallliste monatlich zu
+vergewissern, ob die Personen, für die er Verfügungen von Todes wegen beurkundet hat oder die solche bei ihm hinterlegt haben, noch leben.
+4
+Anlässlich der Eröffnung einer letzwilligen Verfügung und der Ausstellung
+einer Erbbescheinigung erkundigt sich der Notar beim zentralen Testamentregister, ob eingetragene Verfügungen von Todes wegen vorhanden sind.
+3
 
 Art. 20
 Eigentum an Urkunden und Registern
@@ -315,22 +328,24 @@ Liquidation des Büros.
 2
 Er übergibt insbesondere Ausfertigungen und Titel den Berechtigten und
 sorgt für die Hinterlegung der Akten im Staatsarchiv, und zwar innerhalb einer Frist von sechs Monaten, es sei denn, die Kommission habe eine Verlängerung bewilligt.
-3
-Er setzt die Kommission über den Abschluss der Liquidation in Kenntnis.
-4
-Der bezeichnete Notar ist ermächtigt, später verlangte Ausfertigungen zu erstellen.
-Art. 24
-Amtseinstellung eines Notars (Art. 13b und 42 NG)
-1
-Stellt die Kommission einen Notar in seinem Amt ein, so gibt sie in ihrem
-Entscheid an, ob und gegebenenfalls in welchem Umfang die Bestimmungen
-der Artikel 21–23 anwendbar sind.
+
 7
 
 261.11
 
 Notariat – R
 
+Er setzt die Kommission über den Abschluss der Liquidation in Kenntnis.
+Der bezeichnete Notar ist ermächtigt, später verlangte Ausfertigungen zu erstellen.
+3
+4
+
+Art. 24
+Amtseinstellung eines Notars (Art. 13b und 42 NG)
+1
+Stellt die Kommission einen Notar in seinem Amt ein, so gibt sie in ihrem
+Entscheid an, ob und gegebenenfalls in welchem Umfang die Bestimmungen
+der Artikel 21–23 anwendbar sind.
 Art. 25
 Rückgabe der Akten (Art. 14 NG)
 1
@@ -363,10 +378,18 @@ Kommission bis 31. Dezember 2016 eine neue Bescheinigung ihrer Haftpflichtversic
 2
 Die geleisteten Sicherheiten eines Notars, der zum Zeitpunkt des Inkrafttretens dieser Verordnung praktiziert, werden ihm zurückerstattet, sobald er die
 Bescheinigung einer Haftpflichtversicherung vorgelegt hat, die den Bedingungen von Artikel 6 entspricht.
-3
+
+8
+
+261.11
+
+Notariat – R
+
 Die geleisteten Sicherheiten eines Notars, der sein Patent in den zehn Jahren
 vor Inkrafttreten dieser Verordnung abgegeben hat, werden nach der Schliessung des betreffenden Notariatsbüros während weiterer zehn Jahre aufrechterhalten. Sie werden ihm jedoch zurückerstattet, wenn er nachweist, dass er
 während seiner Tätigkeit als Notar über eine Haftpflichtversicherung verfügte, die den Bedingungen von Artikel 6 entspricht.
+3
+
 Art. 29
 Inkrafttreten
 1
@@ -375,7 +398,7 @@ Dieses Reglement tritt am 1. November 1986 in Kraft.
 Es ist im Amtsblatt zu veröffentlichen, in die Amtliche Gesetzessammlung
 aufzunehmen und im Sonderdruck herauszugeben.
 
-8
+9
 
 261.11
 
@@ -422,6 +445,7 @@ Beschluss
 28.06.2016
 15.06.2021
 25.02.2022
+28.02.2023
 
 Berührtes Element
 Erlass
@@ -464,6 +488,7 @@ Art. 24
 Art. 28
 Art. 1 Abs. 1, b)
 Art. 6 Abs. 1
+Art. 1a
 
 Änderungstyp
 Grunderlass
@@ -506,6 +531,7 @@ geändert
 geändert
 aufgehoben
 geändert
+eingefügt
 
 Inkrafttreten
 01.11.1986
@@ -548,6 +574,7 @@ Inkrafttreten
 01.07.2016
 01.09.2021
 01.02.2022
+01.05.2023
 
 Quelle (ASF seit 2002)
 BL/AGS 1986 f 281 / d 288
@@ -590,40 +617,36 @@ BL/AGS 1991 f 541 / d 552
 2016_091
 2021_082
 2022_024
-
-Inkrafttreten
-01.11.1986
-01.01.2003
-01.07.2016
-
-Quelle (ASF seit 2002)
-BL/AGS 1986 f 281 / d 288
-2002_132
-2016_091
+2023_028
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
 Art. 1
-Art. 1
 
 Änderungstyp
 Grunderlass
-geändert
 geändert
 
 Beschluss
 07.10.1986
 03.12.2002
-28.06.2016
 
-9
+10
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.11.1986
+BL/AGS 1986 f 281 / d 288
+01.01.2003
+2002_132
 
 261.11
 
 Notariat – R
 Berührtes Element
+Art. 1
 Art. 1 Abs. 1, b)
+Art. 1a
 Art. 3
 Art. 3
 Art. 5
@@ -662,7 +685,9 @@ Art. 28
 Art. 28
 
 Änderungstyp
+geändert
 aufgehoben
+eingefügt
 geändert
 geändert
 geändert
@@ -701,7 +726,9 @@ geändert
 geändert
 
 Beschluss
+28.06.2016
 15.06.2021
+28.02.2023
 03.12.2002
 28.06.2016
 03.12.2002
@@ -739,10 +766,12 @@ Beschluss
 14.11.2002
 28.06.2016
 
-10
+11
 
 Inkrafttreten
+01.07.2016
 01.09.2021
+01.05.2023
 01.01.2003
 01.07.2016
 01.01.2003
@@ -781,7 +810,9 @@ Inkrafttreten
 01.07.2016
 
 Quelle (ASF seit 2002)
+2016_091
 2021_082
+2023_028
 2002_132
 2016_091
 2002_132

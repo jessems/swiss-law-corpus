@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "261.11"
 title: "Reglement zur Ausführung des Gesetzes vom 20. September 1967 über das Notariat"
 lang: "fr"
-version: "2022-02-01"
-source: "https://www.lexfind.ch/tolv/214556/fr"
+version: "2023-05-01"
+source: "https://www.lexfind.ch/tolv/230112/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6152"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 261.11
 Règlement d'exécution de la loi du 20 septembre 1967 sur le
 notariat (RN)
-du 07.10.1986 (version entrée en vigueur le 01.02.2022)
+du 07.10.1986 (version entrée en vigueur le 01.05.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 20 septembre 1967 sur le notariat (LN), notamment son article
@@ -50,6 +50,17 @@ s'est assuré en responsabilité civile conformément à l'article 6 et qu'il a 
 
 Notariat – R
 
+Art. 1a
+Société commerciale (art. 6 al. 1 let. e et 7 LN)
+1
+Le notaire peut exploiter son étude sous forme de société commerciale, sur
+autorisation de la Commission.
+2
+La Commission s'assure que l'indépendance structurelle du notaire soit garantie.
+3
+La Commission règle par directives la procédure d'autorisation prévue à
+l'alinéa 1 et précise les exigences pour que la condition fixée à l'alinéa 2 soit
+remplie.
 Art. 2
 Serment (art. 8 LN)
 1
@@ -81,6 +92,13 @@ Sceau et signature (art. 10 LN)
 1
 Lors de son assermentation, le notaire dépose l'empreinte de son sceau avec
 sa signature auprès du Service de la justice.
+
+2
+
+261.11
+
+Notariat – R
+
 Art. 6
 Assurance-responsabilité civile (art. 11 LN)
 1
@@ -93,13 +111,6 @@ annoncée par la compagnie d'assurance à la Commission.
 3
 La couverture d'assurance doit être garantie pour la période de dix ans qui
 suit l'expiration de l'office du notaire concerné.
-
-2
-
-261.11
-
-Notariat – R
-
 Art. 7
 Dépôts (art. 27 LN)
 1
@@ -139,6 +150,12 @@ personnellement à l'inspection.
 Le notaire a l'obligation de permettre tout contrôle destiné à constater l'état
 de son étude et à vérifier le respect des prescriptions légales et réglementaires
 qui régissent sa profession.
+3
+
+261.11
+
+Notariat – R
+
 2
 
 Forme des actes notariés
@@ -148,17 +165,9 @@ Contrôle de l'identité et de la capacité (art. 24, 49 al. 4 LN)
 1
 Le notaire doit indiquer dans l'acte comment il a contrôlé l'identité des parties (par exemple: connaissance personnelle, témoignage d'un tiers connu du
 notaire, pièce de légitimation).
-
-3
-
-261.11
-
-Notariat – R
-
+2
 Il mentionne comment il s'est assuré de la validité et de l'étendue des pouvoirs de toute personne intervenant comme mandataire, autorisant ou à un
 autre titre (par exemple: acte de nomination, extrait du registre du commerce).
-2
-
 Art. 11
 Procurations (art. 56 LN)
 1
@@ -186,27 +195,28 @@ Les feuilles d'un même acte sont jointes et signées par le notaire et les part
 3
 Les pièces annexées (par exemple: procurations, autorisations, extraits) sont
 jointes à la minute.
-4
-Si, au lieu de recopier le contenu d'un extrait du registre foncier dans la minute, le notaire renvoie à un extrait annexé, il doit mentionner les articles des
-immeubles dans le texte de la minute, sans description détaillée, et faire signer l'extrait par les parties. Il procède de la même façon pour d'autres annexes importantes, telles que les statuts de société.
-Art. 13
-Expéditions (art. 73-74 LN)
-1
-Les expéditions sont faites sous forme de copie manuscrite, dactylographiée
-en première frappe ou imprimée. Elles peuvent aussi être délivrées en double
-ou en photocopie.
+
 4
 
 261.11
 
 Notariat – R
 
+Si, au lieu de recopier le contenu d'un extrait du registre foncier dans la minute, le notaire renvoie à un extrait annexé, il doit mentionner les articles des
+immeubles dans le texte de la minute, sans description détaillée, et faire signer l'extrait par les parties. Il procède de la même façon pour d'autres annexes importantes, telles que les statuts de société.
+4
+
+Art. 13
+Expéditions (art. 73-74 LN)
+1
+Les expéditions sont faites sous forme de copie manuscrite, dactylographiée
+en première frappe ou imprimée. Elles peuvent aussi être délivrées en double
+ou en photocopie.
+2
 Les expéditions sont établies sur papier de format A4. La Commission est
 compétente pour fixer des normes relatives à la qualité du papier.
 3
 Le notaire veille à la sauvegarde du secret professionnel lors de l'établissement des expéditions.
-2
-
 Art. 14
 Ecriture et formules
 1
@@ -235,10 +245,17 @@ Le notaire inscrit dans le registre approprié, jour par jour, sans blanc ni int
 2
 Le registre B contient la mention des testaments et pactes successoraux reçus par le notaire, des testaments olographes déposés chez lui (art. 15 LACC)
 et des actes concernant leur ouverture ou leur retrait.
-3
+5
+
+261.11
+
+Notariat – R
+
 Les registres sont munis de répertoires alphabétiques.
-4
 La Commission peut donner des instructions au sujet du contenu des registres.
+3
+4
+
 Art. 17
 Conservation des actes (art. 70, 76 LN)
 1
@@ -246,13 +263,7 @@ Les minutes et leurs annexes sont reliées ou classées selon un système agré�
 par la Commission.
 2
 Il en est de même pour les copies des actes délivrés en brevet.
-
-5
-
-261.11
-
-Notariat – R
-
+3
 La procuration concernant un cautionnement (art. 493 al. 6 CO) reste annexée à l'acte et une copie en est gardée avec la copie de l'acte de cautionnement.
 4
 Les copies des actes en brevet doivent être déclarées conformes à l'original
@@ -265,8 +276,6 @@ cause de mort rendus aux testateurs sont réunis dans un classeur spécial.
 Les actes doivent être conservés avec soin. Les testaments et pactes successoraux non encore ouverts ou dont le disposant vit encore, les minutes pour
 lesquelles il n'existe pas encore d'expédition, ainsi que les titres déposés
 doivent être conservés à l'abri du feu et du vol.
-3
-
 Art. 18
 Numérotation (art. 76 LN)
 1
@@ -287,6 +296,13 @@ des contributions, si les personnes dont il a instrumenté les dispositions pour
 cause de mort ou qui les lui ont remises en dépôt vivent encore.
 4
 A l'occasion de l'ouverture d'un testament et de l'établissement d'un certificat d'héritiers, le notaire interroge le Registre central des testaments sur l'existence de dispositions pour cause de mort enregistrées.
+
+6
+
+261.11
+
+Notariat – R
+
 Art. 20
 Propriété des actes et registres
 1
@@ -296,13 +312,6 @@ publique confiée aux soins des notaires.
 Si un acte notarié est reçu par plusieurs notaires, il doit ressortir de l'acte
 quel est le notaire qui a la garde de la minute; les autres notaires doivent
 conserver une copie.
-
-6
-
-261.11
-
-Notariat – R
-
 4
 
 Dépôt des actes et registres
@@ -342,6 +351,13 @@ Suspension d'un notaire (art. 13b et 42 LN)
 Lorsque la Commission suspend un notaire de ses fonctions, elle indique
 dans sa décision si et dans quelle mesure les dispositions des articles 21 à 23
 ci-dessus sont applicables.
+
+7
+
+261.11
+
+Notariat – R
+
 Art. 25
 Restitution des actes (art. 14 LN)
 1
@@ -352,23 +368,13 @@ pièces déposées aux Archives ou chez le notaire désigné.
 Dispositions diverses
 
 Art. 26
-
 Frais
-
-Les frais de l'inventaire de l'étude sont à la charge du notaire ou de ses héritiers.
 1
-
-7
-
-261.11
-
-Notariat – R
-
-Le notaire supporte les frais d'inspection de son étude.
-Les frais d'inventaire et d'inspection sont fixés entre 500 et 1000 francs, débours non compris.
+Les frais de l'inventaire de l'étude sont à la charge du notaire ou de ses héritiers.
 2
+Le notaire supporte les frais d'inspection de son étude.
 3
-
+Les frais d'inventaire et d'inspection sont fixés entre 500 et 1000 francs, débours non compris.
 Art. 27
 Abrogation
 1
@@ -444,6 +450,7 @@ Elément touché
 28.06.2016
 15.06.2021
 25.02.2022
+28.02.2023
 
 Acte
 Art. 11a
@@ -485,6 +492,7 @@ Art. 24
 Art. 28
 Art. 1 al. 1, b)
 Art. 6 al. 1
+Art. 1a
 
 Type de
 modification
@@ -528,6 +536,7 @@ modifié
 modifié
 abrogé
 modifié
+introduit
 
 Entrée en
 vigueur
@@ -571,15 +580,11 @@ vigueur
 01.07.2016
 01.09.2021
 01.02.2022
+01.05.2023
+
+9
 
 Source (ROF depuis 2002)
-
-Entrée en
-vigueur
-01.11.1986
-
-Source (ROF depuis 2002)
-
 BL/AGS 1986 f 281 / d 288
 BL/AGS 1991 f 541 / d 552
 2002_026
@@ -620,29 +625,18 @@ BL/AGS 1991 f 541 / d 552
 2016_091
 2021_082
 2022_024
-
-Tableau des modifications – Par article
-Elément touché
-Acte
-
-Type de
-modification
-acte de base
-
-Adoption
-07.10.1986
-
-9
-
-BL/AGS 1986 f 281 / d 288
+2023_028
 
 261.11
 
 Notariat – R
+Tableau des modifications – Par article
 Elément touché
+Acte
 Art. 1
 Art. 1
 Art. 1 al. 1, b)
+Art. 1a
 Art. 3
 Art. 3
 Art. 5
@@ -682,9 +676,11 @@ Art. 28
 
 Type de
 modification
+acte de base
 modifié
 modifié
 abrogé
+introduit
 modifié
 modifié
 modifié
@@ -723,9 +719,11 @@ modifié
 modifié
 
 Adoption
+07.10.1986
 03.12.2002
 28.06.2016
 15.06.2021
+28.02.2023
 03.12.2002
 28.06.2016
 03.12.2002
@@ -767,9 +765,11 @@ Adoption
 
 Entrée en
 vigueur
+01.11.1986
 01.01.2003
 01.07.2016
 01.09.2021
+01.05.2023
 01.01.2003
 01.07.2016
 01.01.2003
@@ -808,9 +808,11 @@ vigueur
 01.07.2016
 
 Source (ROF depuis 2002)
+BL/AGS 1986 f 281 / d 288
 2002_132
 2016_091
 2021_082
+2023_028
 2002_132
 2016_091
 2002_132
