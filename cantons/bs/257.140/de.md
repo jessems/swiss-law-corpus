@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "257.140"
 title: "Verordnung über das Informatiksystem der Staatsanwaltschaft"
 lang: "de"
-version: "2017-02-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/257.140/versions/4009/show_as_json"
+version: "2023-05-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/257.140/versions/5903/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4582"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über das Informatiksystem der Staatsanwaltschaft
 
-Vom 2. November 2010 (Stand 1. Februar 2017)
+Vom 2. November 2010 (Stand 1. Mai 2023)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -157,13 +157,22 @@ beschliesst:
 
 <sup>2</sup> Nach Ablauf der Löschfrist werden die Daten vom System automatisch gelöscht.
 
-###### § 13 Personen mit laufenden Verfahren und nach rechtskräftigem Abschluss von Verfahren \*
+###### § 13 Personen nach rechtskräftigem Abschluss von Verfahren \*
 
 <sup>1</sup> … \*
 
-<sup>2</sup> Für Personen mit laufenden Verfahren entspricht die Löschfrist der Verfolgungsverjährungsfrist des Deliktes.
+<sup>2</sup> … \*
 
-<sup>3</sup> Nach rechtskräftigem Abschluss des Verfahrens durch Nichtanhandnahme, Einstellung oder Freispruch entspricht die Löschfrist der Verfolgungsverjährungsfrist. Bei rechtskräftiger Verurteilung gilt die Vollstreckungsverjährungsfrist der ausgesprochenen Strafe als Löschfrist. \*
+<sup>3</sup> Nach rechtskräftigem Abschluss des Verfahrens gelten folgende Löschfristen: \*
+
+- a) \* Bei Nichtanhandnahmen und Einstellungen ohne Kostentragungspflicht: Die Löschfrist entspricht der Verfolgungsverjährungsfrist, beträgt mindestens aber 5 Jahre ab Datum des Entscheids.
+- b) \* Bei Nichtanhandnahmen und Einstellungen mit Kostentragungspflicht: Die Löschfrist entspricht der Verfolgungsverjährungsfrist, beträgt mindestens aber 10 Jahre ab Datum des Entscheids.
+- c) \* Bei Strafbefehlen, die in das Strafregister-Informationssystem VOSTRA eingetragen werden: 15 Jahre ab Datum des Entscheids.
+- d) \* Bei anderen Strafbefehlen: 10 Jahre ab Datum des Entscheids.
+- e) \* Bei verurteilenden Entscheiden des Gerichts mit einer Freiheitsstrafe von mindestens einem und weniger als fünf Jahren als Sanktion: 20 Jahre ab Datum des Entscheids.
+- f) \* Bei verurteilenden Entscheiden des Gerichts mit einer Freiheitsstrafe von mindestens fünf Jahren als Sanktion: 25 Jahre ab Datum des Entscheids.
+- g) \* Bei anderen verurteilenden Entscheiden des Gerichts: 15 Jahre ab Datum des Entscheids.
+- h) \* Bei vollständigen Freisprüchen des Gerichts: 5 Jahre ab Datum des Entscheids.
 
 <sup>4</sup> Bei Eröffnung eines neuen Verfahrens innerhalb der Löschfrist eines alten Verfahrens gegen dieselbe Person, verlängern sich die Löschfristen des alten Verfahrens automatisch bis zum rechtskräftigen Abschluss des neuen Verfahrens. \*
 
@@ -231,6 +240,17 @@ KB 06.11.2010
 | 28.06.2016 | 01.02.2017 | § 15 Abs. 1, lit. e), ea) | geändert | KB 02.07.2016 |
 | 13.12.2016 | 01.02.2017 | § 7 | Titel geändert | KB 17.12.2016 |
 | 13.12.2016 | 01.02.2017 | § 7 Abs. 2 | aufgehoben | KB 17.12.2016 |
+| 25.04.2023 | 01.05.2023 | § 13 | Titel geändert | KB 29.04.2023 |
+| 25.04.2023 | 01.05.2023 | § 13 Abs. 2 | aufgehoben | KB 29.04.2023 |
+| 25.04.2023 | 01.05.2023 | § 13 Abs. 3 | geändert | KB 29.04.2023 |
+| 25.04.2023 | 01.05.2023 | § 13 Abs. 3, lit. a) | eingefügt | KB 29.04.2023 |
+| 25.04.2023 | 01.05.2023 | § 13 Abs. 3, lit. b) | eingefügt | KB 29.04.2023 |
+| 25.04.2023 | 01.05.2023 | § 13 Abs. 3, lit. c) | eingefügt | KB 29.04.2023 |
+| 25.04.2023 | 01.05.2023 | § 13 Abs. 3, lit. d) | eingefügt | KB 29.04.2023 |
+| 25.04.2023 | 01.05.2023 | § 13 Abs. 3, lit. e) | eingefügt | KB 29.04.2023 |
+| 25.04.2023 | 01.05.2023 | § 13 Abs. 3, lit. f) | eingefügt | KB 29.04.2023 |
+| 25.04.2023 | 01.05.2023 | § 13 Abs. 3, lit. g) | eingefügt | KB 29.04.2023 |
+| 25.04.2023 | 01.05.2023 | § 13 Abs. 3, lit. h) | eingefügt | KB 29.04.2023 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -255,8 +275,19 @@ KB 06.11.2010
 | § 8a | 28.06.2016 | 01.02.2017 | eingefügt | KB 02.07.2016 |
 | § 9 Abs. 1 | 28.06.2016 | 01.02.2017 | geändert | KB 02.07.2016 |
 | § 13 | 28.06.2016 | 01.02.2017 | Titel geändert | KB 02.07.2016 |
+| § 13 | 25.04.2023 | 01.05.2023 | Titel geändert | KB 29.04.2023 |
 | § 13 Abs. 1 | 28.06.2016 | 01.02.2017 | aufgehoben | KB 02.07.2016 |
+| § 13 Abs. 2 | 25.04.2023 | 01.05.2023 | aufgehoben | KB 29.04.2023 |
 | § 13 Abs. 3 | 28.06.2016 | 01.02.2017 | geändert | KB 02.07.2016 |
+| § 13 Abs. 3 | 25.04.2023 | 01.05.2023 | geändert | KB 29.04.2023 |
+| § 13 Abs. 3, lit. a) | 25.04.2023 | 01.05.2023 | eingefügt | KB 29.04.2023 |
+| § 13 Abs. 3, lit. b) | 25.04.2023 | 01.05.2023 | eingefügt | KB 29.04.2023 |
+| § 13 Abs. 3, lit. c) | 25.04.2023 | 01.05.2023 | eingefügt | KB 29.04.2023 |
+| § 13 Abs. 3, lit. d) | 25.04.2023 | 01.05.2023 | eingefügt | KB 29.04.2023 |
+| § 13 Abs. 3, lit. e) | 25.04.2023 | 01.05.2023 | eingefügt | KB 29.04.2023 |
+| § 13 Abs. 3, lit. f) | 25.04.2023 | 01.05.2023 | eingefügt | KB 29.04.2023 |
+| § 13 Abs. 3, lit. g) | 25.04.2023 | 01.05.2023 | eingefügt | KB 29.04.2023 |
+| § 13 Abs. 3, lit. h) | 25.04.2023 | 01.05.2023 | eingefügt | KB 29.04.2023 |
 | § 13 Abs. 4 | 28.06.2016 | 01.02.2017 | eingefügt | KB 02.07.2016 |
 | § 14 Abs. 2 | 28.06.2016 | 01.02.2017 | geändert | KB 02.07.2016 |
 | § 15 Abs. 1 | 28.06.2016 | 01.02.2017 | geändert | KB 02.07.2016 |
