@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "840.110"
 title: "Verordnung zum Brandschutzgesetz"
 lang: "de"
-version: "2017-02-01"
-source: "https://www.lexfind.ch/tolv/52136/de"
+version: "2023-05-01"
+source: "https://www.lexfind.ch/tolv/245131/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9825"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 840.110
 
 Verordnung zum Brandschutzgesetz
-Vom 26. Oktober 2010 (Stand 1. Februar 2017)
+Vom 26. Oktober 2010 (Stand 1. Mai 2023)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1)
 von der Regierung erlassen am 26. Oktober 2010
@@ -22,8 +22,7 @@ von der Regierung erlassen am 26. Oktober 2010
 Art. 1
 Brandschutzvorschriften
 1
-Als verbindliche Vorschriften für den vorbeugenden Brandschutz gelten die Brandschutzvorschriften der Vereinigung Kantonaler Feuerversicherungen gemäss Anhang
-1 in der jeweils aktuellen Fassung. *
+Als verbindliche Vorschriften für den vorbeugenden Brandschutz gelten die Brandschutzvorschriften der Vereinigung Kantonaler Feuerversicherungen gemäss Anhang 1 in der jeweils aktuellen Fassung. *
 Art. 2
 
 Definition
@@ -39,8 +38,8 @@ Landwirtschaftliche Ökonomie- und Betriebsbauten mit einem Rauminhalt bis
 3000 m³;
 e)
 Kleingewerbebetriebe, welche nicht feuer- oder explosionsgefährlich sind;
-f) * ebenerdige Gastwirtschaftsbetriebe und Verkaufsräume mit einer Belegung bis
-maximal 100 Personen;
+f) * ebenerdige Gastwirtschaftsbetriebe und Verkaufsräume mit einer Belegung
+bis maximal 100 Personen;
 g) * Gebäude mit geringen Abmessungen;
 h) * Nebenbauten (z.B. Gartenhäuser, Velounterstände, Kleintierställe, Kleinlager);
 i) * technische Brandschutzeinrichtungen und haustechnische Anlagen für die Gebäude und Anlagen gemäss Litera a bis h.
@@ -335,7 +334,7 @@ dem Zweck entsprechend einzusetzen.
 Art. 21
 Rückerstattung
 1
-Werden die Auflagen nicht eingehalten oder die Anlagen, Einrichtungen, Fahrzeuge, Geräte und Gebäude, an deren Anschaffung oder Miete der Kanton Beiträge entrichtet hat, ihrer Zweckbestimmung entzogen, ist für jedes fehlende Jahr der übli chen Nutzungsdauer seit der Beitragsgewährung ein entsprechender Anteil des ausgerichteten Beitrages zu erstatten.
+Werden die Auflagen nicht eingehalten oder die Anlagen, Einrichtungen, Fahrzeuge, Geräte und Gebäude, an deren Anschaffung oder Miete der Kanton Beiträge entrichtet hat, ihrer Zweckbestimmung entzogen, ist für jedes fehlende Jahr der üblichen Nutzungsdauer seit der Beitragsgewährung ein entsprechender Anteil des ausgerichteten Beitrages zu erstatten.
 Art. 22
 Beitragskürzung
 1
@@ -367,7 +366,7 @@ Höhe des Beitrages
 Der Beitrag beträgt 25 Prozent der anrechenbaren Kosten für Apparate, Leitungen
 und Montage.
 2
-Erstreckt sich die freiwillig erstellte Anlage nur auf einen Teil des als Einheit ver sicherten Gebäudes, ist der Beitrag anteilmässig zu kürzen.
+Erstreckt sich die freiwillig erstellte Anlage nur auf einen Teil des als Einheit versicherten Gebäudes, ist der Beitrag anteilmässig zu kürzen.
 
 3.3. FEUERWEHREN
 Art. 25
@@ -410,7 +409,7 @@ aufgeführt sind, werden mit einer von der Gebäudeversicherung festgelegten jä
 2
 …*
 3
-Feuerwehren von fusionierten Gemeinden gelten während drei Jahren nach der Fu sion als interkommunale Feuerwehren.
+Feuerwehren von fusionierten Gemeinden gelten während drei Jahren nach der Fusion als interkommunale Feuerwehren.
 Art. 26
 2. Mietbeiträge
 1
@@ -487,7 +486,7 @@ Baugebiete, ausgenommen landwirtschaftliche Ökonomie- und Betriebsbauten mit
 mehr als 3000 m³ umbautem Raum, dürfen die Investitionsbeiträge zwei Prozent der
 Gebäudeversicherungswerte nicht übersteigen. *
 4
-Die Gebäudeversicherung prüft periodisch alle fünf Jahre, ob die Löschwasserver sorgungen die Voraussetzungen nach Artikel 41 Absatz 3 des Gesetzes erfüllen. Bei
+Die Gebäudeversicherung prüft periodisch alle fünf Jahre, ob die Löschwasserversorgungen die Voraussetzungen nach Artikel 41 Absatz 3 des Gesetzes erfüllen. Bei
 festgestellten Mängel entfällt die Beitragsberechtigung bis zur Behebung der Mängel, mindestens aber für das betreffende Beitragsjahr. *
 
 10
@@ -498,22 +497,22 @@ Art. 30
 Inkrafttreten, Aufhebung bisherigen Rechts
 1
 Diese Verordnung tritt mit dem Gesetz über den vorbeugenden Brandschutz und
-die Feuerwehr im Kanton Graubünden vom 15. Juni 20101) in Kraft2).
+die Feuerwehr im Kanton Graubünden vom 15. Juni 20102) in Kraft3).
 2
 Auf diesen Zeitpunkt werden folgende Erlasse aufgehoben:
 a)
 Ausführungsbestimmungen zur Feuerpolizeiverordnung vom 19. September
-20003);
+20004);
 b)
-Gebührenverordnung für die Feuerpolizei vom 7. März 19954);
+Gebührenverordnung für die Feuerpolizei vom 7. März 19955);
 c)
-Kaminfegertarif vom 17. Oktober 19955).
+Kaminfegertarif vom 17. Oktober 19956).
 
-1)
 2)
 3)
 4)
 5)
+6)
 
 BR 840.100
 1. Januar 2011
@@ -867,12 +866,19 @@ Anhang 1
 Anhang 2
 Anhang 3
 
+04.04.2023
+
+01.05.2023
+
+Anhang 3
+
 Änderung
 geändert
 eingefügt
 Name und Inhalt geändert
 Inhalt geändert
 Name und Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 2017-012
@@ -880,6 +886,7 @@ AGS Fundstelle
 2017-012
 2017-012
 2017-012
+2023-005
 
 13
 
@@ -1227,12 +1234,19 @@ Anhang 3
 01.02.2017
 01.02.2017
 
+Anhang 3
+
+04.04.2023
+
+01.05.2023
+
 Änderung
 eingefügt
 Inhalt geändert
 Name und Inhalt geändert
 Inhalt geändert
 Name und Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 2017-012
@@ -1240,6 +1254,7 @@ AGS Fundstelle
 2017-012
 2017-012
 2017-012
+2023-005
 
 15
 
@@ -1370,18 +1385,18 @@ Verwaltung an Dritte erhoben.
 840.110-A3
 
 Anhang 3: Art. 12 Abs. 4 Kaminfegerwesen
-(Stand 1. Februar 2017)
+(Stand 1. Mai 2023)
 
 1.
 
 Grundtaxe
 
-1
+1 Die Grundtaxe beträgt 17 Minuten. Sie darf grundsätzlich nur einmal pro Gebäude
 
-Die Grundtaxe beträgt 17 Minuten. Sie darf grundsätzlich nur einmal pro Gebäude
 beziehungsweise pro Feuerungsanlage verrechnet werden.
-2
-Bei Gebäuden, in denen einzelne Betriebe oder Wohnungen über eigene Feuerungsanlagen verfügen, die im gleichen Arbeitsgang gereinigt werden, beträgt die
+2 Bei Gebäuden, in denen einzelne Betriebe oder Wohnungen über eigene Feue-
+
+rungsanlagen verfügen, die im gleichen Arbeitsgang gereinigt werden, beträgt die
 Grundtaxe 5 Minuten pro Betrieb oder Wohnung, mindestens aber 17 Minuten pro
 Gebäude.
 
@@ -1392,6 +1407,7 @@ Zeitaufwandvorgaben
 2.1.
 ZENTRALHEIZUNGEN (INKL. KAMIN UND
 VERBINDUNGSWEGE BIS ZU 3 M LÄNGE)
+2.1.1
 
 Leistung
 30.1
@@ -1404,7 +1420,11 @@ Leistung
 100.1
 150.1
 200.1
+250.1
+300.1
 
+bis
+bis
 bis
 bis
 bis
@@ -1428,6 +1448,8 @@ bis
 150 kW
 200 kW
 250 kW
+300 kW
+350 kW
 
 Vorgabezeit
 50 Minuten
@@ -1441,12 +1463,12 @@ Vorgabezeit
 110 Minuten
 125 Minuten
 140 Minuten
+155 Minuten
+170 Minuten
 
 1
 
 840.110-A3
-250.1
-300.1
 350.1
 400.1
 450.1
@@ -1456,12 +1478,10 @@ Vorgabezeit
 800.1
 900.1
 
-1.2
+2.1.2
 
-1.3
+2.1.3
 
-bis
-bis
 bis
 bis
 bis
@@ -1472,8 +1492,6 @@ bis
 bis
 über
 
-300 kW
-350 kW
 400 kW
 450 kW
 500 kW
@@ -1484,8 +1502,6 @@ bis
 1000 kW
 1000 kW
 
-155 Minuten
-170 Minuten
 180 Minuten
 190 Minuten
 200 Minuten
@@ -1496,11 +1512,10 @@ bis
 250 Minuten
 nach Aufwand
 
-Zuschlag für Verbrennungshilfen in der Heizungsvorgabezeit
+Zuschlag für Verbrennungshilfen in der Heizungsvorgabezeit inbegriffen
 und Einbauten bis 5
-inbegriffen
-ab 6 1/10
-Heizungsvorgabezeit
+ab 6
+1/10 der Heizungsvorgabezeit
 Reinigung von Filteranlagen
 nach Aufwand
 
@@ -1541,13 +1556,14 @@ LOCHHERDE
 
 Grundansatz inkl. 3 Kochlöcher
 Zuschlag für jedes weitere (als ein Kochloch gelten auch
-Kochloch
-Bratöfen, aushebbare und eingebaute Schiffe und Kochplatten)
+Bratöfen, aushebbare und eingeKochloch
+baute Schiffe und Kochplatten)
 Zuschlag für Warmwasserund Boilereinbauten
 
 2.5.
 
 4 Minuten
+
 4 Minuten
 
 PLATTENHERDE
@@ -1581,29 +1597,27 @@ Verbrennungsluftventilator
 2.7.
 CHEMINÉES, RAUCHKAMMERN, RAUCHKÜCHEN
 UND ÄHNLICHE ANLAGEN
-nach Aufwand
+Nach Aufwand
 
 2.8.
 
 KAMINE UND VERBINDUNGSWEGE
 
-Bei Zentralheizungen (Ziff. 1) sind Kontrolle und Reinigung der Kamine und bis
-3 m lange Verbindungswege in der Vorgabezeit eingeschlossen. Längere Verbindungswege werden nach Pos. 8.4 verrechnet. Bei allen speziellen Zentralheizungen
-(Ziff. 2) und Einzelfeuerstellen (Ziff. 3–7) werden Kontrolle und Reinigung des
-Kamins und von über 1 m langen Verbindungswegen separat berechnet.
+Bei Zentralheizungen (Ziff. 2.1) sind Kontrolle und Reinigung der Kamine und bis
+3 m lange Verbindungswege in der Vorgabezeit eingeschlossen. Längere Verbindungswege werden nach Pos. 2.8.4 verrechnet. Bei allen speziellen Zentralheizungen (Ziff. 2.2) und Einzelfeuerstellen (Ziff. 2.3–2.7) werden Kontrolle und Reinigung des Kamins und von über 1 m langen Verbindungswegen separat berechnet.
 
 3
 
 840.110-A3
 
-8.1 Kamine
+2.8.1 Kamine
 bis 9,00 m Länge
 9,01–15,00 m Länge
 15,01 und mehr m Länge
-8.2 Steigbare Kamine
+2.8.2 Steigbare Kamine
 Kamine, die zur Reinigung innen bestiegen werden müssen
-8.3 Ausbrennen
-8.4 Verbindungswege
+2.8.3 Ausbrennen
+2.8.4 Verbindungswege
 1,00–5,00 m Länge
 5,01–8.00 m Länge
 8,01 und mehr m Länge (für die Berechnung gelten
@@ -1611,20 +1625,12 @@ zwei Winkel als 1 m Länge)
 
 2.9.
 
-12 Minuten
-16 Minuten
-20 Minuten
-nach Aufwand
 nach Aufwand
 6 Minuten
 10 Minuten
 nach Aufwand
 
-GASFEUERUNGEN
-
-Feuerungs- und Rauchabzugsanlagen
-
-2.10.
+nach Aufwand
 
 GEWERBLICHE FEUERUNGSANLAGEN
 
@@ -1634,11 +1640,21 @@ Nicht der Raumheizung dienend, in gewerblichen, industriellen und ähnlichen Bet
 
 nach Aufwand
 
+GASFEUERUNGEN
+
+Feuerungs- und Rauchabzugsanlagen
+
+2.10.
+
+12 Minuten
+16 Minuten
+20 Minuten
+
 nach Aufwand
 
 KONTROLLARBEITEN
 
-nach Aufwand
+Nach Aufwand
 
 2.12.
 
@@ -1655,7 +1671,7 @@ Zeitaufwand und Grundtaxe abzurechnen.
 Entschädigungsansatz
 
 Der Entschädigungsansatz für Meister und Geselle beträgt exklusiv Mehrwertsteuer
-1.33 Franken pro Minute.
+1.40 Franken pro Minute.
 
 4.
 
