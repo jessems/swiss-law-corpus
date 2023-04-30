@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BeE 730.500"
 title: "Reglement betreffend die Verwendung des Ertrages aus Mehrwertabgaben"
 lang: "de"
-version: "2006-04-25"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BeE%20730.500/versions/2515/show_as_json"
+version: "2023-05-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BeE%20730.500/versions/5875/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5123"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement betreffend die Verwendung des Ertrages aus Mehrwertabgaben
 
 (Fondsreglement Mehrwertabgabe)
 
-Vom 11. April 2006 (Stand 25. April 2006)
+Vom 11. April 2006 (Stand 1. Mai 2023)
 
 Der Gemeinderat Bettingen,
 
@@ -29,9 +29,10 @@ erlässt folgendes Reglement:
 
 <sup>1</sup> Die Mittel dieses Fonds werden für folgende Zielsetzungen verwendet:
 
-– Öffentliche Bauten im kulturellen Interesse
-
-– Gestaltung des öffentlichen Raumes
+- a) \* Öffentliche Bauten im kulturellen Interesse;
+- b) \* Gestaltung des öffentlichen Raumes;
+- c) \* Klimaschutzmassnahmen im öffentlichen Raum;
+- d) \* Förderung der Biodiversität.
 
 # B. Fondsvermögen
 
@@ -75,12 +76,20 @@ KB 11.11.2006
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 11.04.2006 | 25.04.2006 | Erlass | Erstfassung | KB 11.11.2006 |
+| 27.03.2023 | 01.05.2023 | § 1 Abs. 1, lit. a) | eingefügt | KB 29.03.2023 |
+| 27.03.2023 | 01.05.2023 | § 1 Abs. 1, lit. b) | eingefügt | KB 29.03.2023 |
+| 27.03.2023 | 01.05.2023 | § 1 Abs. 1, lit. c) | eingefügt | KB 29.03.2023 |
+| 27.03.2023 | 01.05.2023 | § 1 Abs. 1, lit. d) | eingefügt | KB 29.03.2023 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 11.04.2006 | 25.04.2006 | Erstfassung | KB 11.11.2006 |
+| § 1 Abs. 1, lit. a) | 27.03.2023 | 01.05.2023 | eingefügt | KB 29.03.2023 |
+| § 1 Abs. 1, lit. b) | 27.03.2023 | 01.05.2023 | eingefügt | KB 29.03.2023 |
+| § 1 Abs. 1, lit. c) | 27.03.2023 | 01.05.2023 | eingefügt | KB 29.03.2023 |
+| § 1 Abs. 1, lit. d) | 27.03.2023 | 01.05.2023 | eingefügt | KB 29.03.2023 |
 
 [^1]: SG 730.100.
 [^2]: SG 730.110.
