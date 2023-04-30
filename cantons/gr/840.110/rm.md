@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "840.110"
 title: "Verordnung zum Brandschutzgesetz"
 lang: "rm"
-version: "2017-02-01"
-source: "https://www.lexfind.ch/tolv/52136/rm"
+version: "2023-05-01"
+source: "https://www.lexfind.ch/tolv/245131/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9825"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinaziun tar la lescha davart la protecziun cunter
 incendis
-dals 26-10-2010 (versiun dals 01-02-2017)
+dals 26-10-2010 (versiun dals 01-05-2023)
 
 sa basond sin l'art. 45 al. 1 da la constituziun chantunala1),
 relaschada da la regenza ils 26 d'october 2010
@@ -581,24 +581,24 @@ per l'onn da contribuziun respectiv. *
 Art. 30
 Entrada en vigur, aboliziun dal dretg vertent
 1
-Questa ordinaziun entra en vigur 1) ensemen cun la lescha davart la protecziun
+Questa ordinaziun entra en vigur 2) ensemen cun la lescha davart la protecziun
 preventiva cunter incendis ed ils fatgs da pumpiers en il chantun Grischun dals 15 da
-zercladur 20102).
+zercladur 20103).
 2
 Per questa data vegnan abolids ils suandants relaschs:
 a)
 disposiziuns executivas tar l'ordinaziun davart la polizia da fieu dals 19 da
-settember 20003);
+settember 20004);
 b)
-ordinaziun da taxas per la polizia da fieu dals 7 da mars 1995 4);
+ordinaziun da taxas per la polizia da fieu dals 7 da mars 19955);
 c)
-tariffa per spazzachamins dals 17 d'october 19955).
+tariffa per spazzachamins dals 17 d'october 19956).
 
-1)
 2)
 3)
 4)
 5)
+6)
 
 1. da schaner 2011
 DG 840.100
@@ -952,6 +952,12 @@ Agiunta 1
 Agiunta 2
 Agiunta 3
 
+04-04-2023
+
+01-05-2023
+
+Agiunta 3
+
 Modificaziun
 midada
 integraziun
@@ -960,6 +966,7 @@ cuntegn
 midada dal cuntegn
 midada dal num e dal
 cuntegn
+midada dal cuntegn
 
 Publicaziun en la CUL
 2017-012
@@ -967,6 +974,7 @@ Publicaziun en la CUL
 2017-012
 2017-012
 2017-012
+2023-005
 
 13
 
@@ -1314,6 +1322,12 @@ Agiunta 3
 01-02-2017
 01-02-2017
 
+Agiunta 3
+
+04-04-2023
+
+01-05-2023
+
 Modificaziun
 integraziun
 midada dal cuntegn
@@ -1322,6 +1336,7 @@ cuntegn
 midada dal cuntegn
 midada dal num e dal
 cuntegn
+midada dal cuntegn
 
 Publicaziun en la CUL
 2017-012
@@ -1329,6 +1344,7 @@ Publicaziun en la CUL
 2017-012
 2017-012
 2017-012
+2023-005
 
 15
 
@@ -1493,30 +1509,28 @@ persunas.
 840.110-A3
 
 Agiunta 3: Art. 12 al. 4 Fatgs da spazzachamin
-(versiun dals 01-02-2017)
+(Versiun dal 1. da matg 2023)
 
 1.
 
 Taxa da basa
 
-1
+1 La taxa da basa importa 17 minutas. Ella dastga vegnir messa a quint da princip
 
-La taxa da basa importa 17 minutas. Ella dastga vegnir messa a quint da princip
 mo ina giada per edifizi respectivamain per stgaudament.
-2
-Per edifizis, en ils quals singuls manaschis u singulas abitaziuns han agens
+edifizis, en ils quals singuls manaschis u singulas abitaziuns han agens
 stgaudaments che vegnan nettegiads en il medem pass da lavur, importa la taxa da
 basa 5 minutas per manaschi u per abitaziun, almain dentant 17 minutas per edifizi.
+2 Per
 
 2.
 
 Prescripziuns dal temp impundì
 
 2.1.
-
 STGAUDAMENTS CENTRALS (INCL. CHAMIN E
-BISCHENS DA COLLIAZIUN FIN INA LUNGHEZZA
-DA 3 M)
+BISCHENS DA COLLIAZIUN FIN INA LUNGHEZZA DA 3 M)
+2.1.1
 
 Prestaziun
 30,1
@@ -1529,7 +1543,13 @@ Prestaziun
 100,1
 150,1
 200,1
+250,1
+300,1
+350,1
 
+fin
+fin
+fin
 fin
 fin
 fin
@@ -1553,6 +1573,9 @@ fin
 150 kW
 200 kW
 250 kW
+300 kW
+350 kW
+400 kW
 
 Temp previs
 50 minutas
@@ -1566,12 +1589,12 @@ Temp previs
 110 minutas
 125 minutas
 140 minutas
+155 minutas
+170 minutas
+180 minutas
 1
 
 840.110-A3
-250,1
-300,1
-350,1
 400,1
 450,1
 500,1
@@ -1580,15 +1603,10 @@ Temp previs
 800,1
 900,1
 
-1.2
+2.1.2
 
-1.3
+2.1.3
 
-2.2.
-
-fin
-fin
-fin
 fin
 fin
 fin
@@ -1598,9 +1616,11 @@ fin
 fin
 sur
 
-300 kW
-350 kW
-400 kW
+Supplement per agids da combustiun e per installaziuns fin 5
+a partir da 6
+Nettegiament dals indrizs da
+filter
+
 450 kW
 500 kW
 600 kW
@@ -1610,51 +1630,6 @@ sur
 1000 kW
 1000 kW
 
-supplement per agids da combustiun e per installaziuns fin 5
-davent da 6 1/10
-nettegiament dals indrizs da filter
-
-(2 currents pli pitschens che
-50 cm valan sco 1 current)
-
-45 minutas
-55 minutas
-4 minutas
-4 minutas
-
-PIGNAS DA STGAUDAR, PIGNAS DA SESER, PIGNAS
-MOVIBLAS, PIGNAS DA PLATTINAS, PIGNAS DA
-BOGN, FURNELS E CHAUSSAS SUMEGLIANTAS
-
-tariffa da basa
-incl. 1 current
-supplement per mintga
-ulteriur current
-supplement per mintga
-corp accessoric
-2
-
-inclus en il temp previs per il
-stgaudament
-temp previs per il stgaudament
-tenor temp impundì
-
-STGAUDAMENTS CENTRALS CUN PLATTAS DA
-CUSCHINAR, CUN PIGNAS DA PLATTINAS E CUN
-FURNELS, INCLUSIV 3 CURRENTS
-
-enfin 20 kW
-davent da 20,1 kW
-supplement per mintga
-ulteriur current
-supplement per furnels da
-brassar
-
-2.3.
-
-155 minutas
-170 minutas
-180 minutas
 190 minutas
 200 minutas
 210 minutas
@@ -1664,9 +1639,44 @@ brassar
 250 minutas
 tenor temp impundì
 
+inclus en il temp previs per il
+stgaudament
+1/10 dal temp previs per il stgaudament
+tenor temp impundì
+
+2.2.
+STGAUDAMENTS CENTRALS CUN PLATTAS DA
+CUSCHINAR, CUN PIGNAS DA PLATTINAS E CUN FURNELS,
+INCLUSIV 3 CURRENTS
+fin 20 kW
+a partir da 20,1 kW
+supplement per mintga
+ulteriur current
+supplement per furnels da
+brassar
+
+(2 currents pli pitschens che mintgamai 50 cm valan sco 1 current)
+
+45 minutas
+55 minutas
+4 minutas
+4 minutas
+
+2.3.
+PIGNAS DA STGAUDAR, PIGNAS DA SESER, PIGNAS
+MOVIBLAS, PIGNAS DA PLATTINAS, PIGNAS DA BOGN,
+FURNELS E CHAUSSAS SUMEGLIANTAS
+tariffa da basa
+incl. 1 current
+supplement per mintga
+ulteriur current
+supplement per mintga
+corp accessoric
+
+2
+
 12 minutas
-(2 currents pli pitschens che 50 cm
-valan sco 1 current)
+(2 currents pli pitschens che mintgamai 50 cm valan sco 1 current)
 
 4 minutas
 6 minutas
@@ -1693,25 +1703,11 @@ d'aua chauda e per boilers
 
 2.5.
 
-18 minutas
-4 minutas
-4 minutas
-4 minutas
-
-PIGNAS D'IELI
-
-fin 10 kW, 1 brischader
-davent da 10,1 kW, 1 brischader
-supplement per montar e per demontar envidaders electrics
-ventilatur per l'aria da combustiun
-
-2.7.
-
 4 minutas
 
 PLATTAS A PLATTAS
 
-surfatscha da la platta da fin a 30 dm2
+surfatscha da la platta da fin 30 dm2
 supplement per mintga ulteriurs 10 dm2
 supplement per indrizs d'aua chauda e per boilers
 supplement per furnels da brassar
@@ -1720,60 +1716,65 @@ supplement per furnels da brassar
 
 4 minutas
 
+18 minutas
+4 minutas
+4 minutas
+4 minutas
+
+PIGNAS D'IELI
+
+fin 10 kW, 1 brischader
+a partir da 10,1 kW, 1 brischader
+supplement per montar e per demontar envidaders electrics
+ventilatur per l'aria da combustiun
+
 20 minutas
 25 minutas
 5 minutas
 10 minutas
 
+2.7.
 CHEMINÉS, CHOMBRAS DA FIMENTAR, CUSCHINAS
 DA FIMENTAR ED INDRIZS SUMEGLIANTS
-
 tenor temp impundì
 
 2.8.
 
 CHAMINS E BISCHENS DA COLLIAZIUN
 
-Tar stgaudaments centrals (cifra 1) èn la controlla ed il nettegiament dals chamins e
-dals bischens da colliaziun fin ina lunghezza da 3 m inclus en il temp previs.
-Bischens da colliaziun pli lungs vegnan mess a quint tenor la posiziun 8.4. Tar tut ils
-stgaudaments centrals spezials (cifra 2) e tar singuls fuclars (cifras 3–7) vegnan
-mess a quint separadamain la controlla ed il nettegiament dal chamin e dals bischens
-da colliaziun d'ina lunghezza da passa 1 m.
+Tar stgaudaments centrals (cifra 2.1) èn la controlla ed il nettegiament dals chamins
+e dals bischens da colliaziun fin ina lunghezza da 3 m inclus en il temp previs.
+Bischens da colliaziun pli lungs vegnan mess a quint tenor la posiziun 2.8.4. Tar tut
+ils stgaudaments centrals spezials (cifra 2.2) e tar fuclars singuls (cifras 2.3–2.7)
+vegnan mess a quint separadamain la controlla ed il nettegiament dal chamin e dals
+bischens da colliaziun d'ina lunghezza da passa 1 m.
+
 3
 
 840.110-A3
 
-8.1 Chamins
+2.8.1 Chamins
 fin 9,00 m lunghezza
 9,01 fin 15,00 m lunghezza
-15,01 m lunghezza e passa
-8.2 Chamins d'ascender
+a partir da 15,01 m lunghezza
+2.8.2 Chamins d'ascender
 chamins che ston vegnir ascendids en l'interiur per
 als nettegiar
-8.3 Arder ora ils chamins
-8.4 Bischens da colliaziun
+2.8.3 Arder ora ils chamins
+2.8.4 Bischens da colliaziun
 1,00 fin 5,00 m lunghezza
 5,01 fin 8,00 m lunghezza
-8,01 m lunghezza e passa (per calcular valan dus
-anguls sco in bischen dad 1 m lunghezza)
+a partir dad 8,01 m lunghezza (per calcular valan
+dus anguls sco in bischen dad 1 m lunghezza)
 
 2.9.
 
-12 minutas
-16 minutas
-20 minutas
-tenor temp impundì
 tenor temp impundì
 6 minutas
 10 minutas
 tenor temp impundì
 
-STGAUDAMENTS DA GAS
-
-indrizs da stgaudar e d'allontanar fim
-
-2.10.
+tenor temp impundì
 
 STGAUDAMENTS INDUSTRIALS
 
@@ -1782,6 +1783,16 @@ indrizs en manaschis da mastergn, d'industria ed en manaschis sumegliants che na
 2.11.
 
 tenor temp impundì
+
+STGAUDAMENTS DA GAS
+
+indrizs da stgaudar e d'allontanar fim
+
+2.10.
+
+12 minutas
+16 minutas
+20 minutas
 
 tenor temp impundì
 
@@ -1793,8 +1804,7 @@ tenor temp impundì
 
 SURPASSAR IL TEMP PREVIS
 
-Sch'il temp previs vegn – pervia da l'indriz – surpassà u sutpassà per passa 20
-pertschient, però almain per 10 minutas, sto vegnir calculà tenor il temp impundì
+Sch'il temp previs vegn – pervia da l'indriz – surpassà u sutpassà per passa 20 pertschient, però almain per 10 minutas, sto vegnir calculà tenor il temp impundì
 effectiv e tenor la taxa da basa.
 
 4
@@ -1804,45 +1814,34 @@ effectiv e tenor la taxa da basa.
 
 Tariffa d'indemnisaziun
 
-La tariffa d'indemnisaziun per la maistra u per il maister e per la lavurera u per il
-lavurer importa 1.33 francs per minuta exclusiv la taglia sin la plivalur.
+La tariffa d'indemnisaziun per la maistra u il maister e per la lavurera u il lavurer
+importa 1.40 francs per minuta exclusiv la taglia sin la plivalur.
 
 4.
 
 Supplements
 
 4.1.
-
 NETTEGIAMENT EN EDIFIZIS CHE NA PON BETG
-VEGNIR CUNTANSCHIDS CUN VEHICHELS A
-MOTOR
-
-En cas da lavurs da nettegiament en abitadis perifers che na pon betg vegnir
-cuntanschids cun vehichels a motor respectivamain sin vias charrablas, po vegnir
-mess a quint il temp correspundent per ir a pe tenor il temp impundì. Ils custs dal
-temp impundì per dumagnar il traject d'ir a pe sco er per eventualas taxas per la
-permissiun da charrar e per ils custs da transport ston vegnir repartids sin ils objects
-nettegiads.
+VEGNIR CUNTANSCHIDS CUN VEHICHELS A MOTOR
+En cas da lavurs da nettegiament en abitadis perifers che na pon betg vegnir cuntanschids cun vehichels a motor respectivamain sin vias charrablas, po vegnir mess a
+quint il temp correspundent per ir a pe tenor il temp impundì. Ils custs dal temp impundì per dumagnar il traject d'ir a pe sco er per eventualas taxas per la permissiun
+da charrar e per ils custs da transport ston vegnir repartids sin ils objects nettegiads.
 
 4.2.
-
 IN NETTEGIAMENT AVISÀ NA PO BETG VEGNIR
 REALISÀ
-
-La maistra u il maister spazzachamin sto avisar il nettegiament dal stgaudament
-almain 7 dis ordavant a la proprietaria u al proprietari ubain a la locataria u al
-locatari. Sche la proprietaria u il proprietari ubain la locataria u il locatari na
-suspenda betg il termin almain 24 uras ordavant, po vegnir messa a quint la taxa da
-basa.
+La maistra u il maister spazzachamin sto avisar il nettegiament dal stgaudament almain 7 dis ordavant a la proprietaria u al proprietari ubain a la locataria u al locatari.
+Sche la proprietaria u il proprietari ubain la locataria u il locatari na suspenda betg il
+termin almain 24 uras ordavant, po vegnir messa a quint la taxa da basa.
 
 5.
 
 Nettegiament alcalic da chalderas
 
 Sche pussaivel ston stgaudaments d'ieli e da gas vegnir nettegiads en moda alcalica.
-Ils custs supplementars dal nettegiament cun meds alcalics dastgan surpassar
-maximalmain 50 pertschient dals custs dal nettegiament ordinari senza la taxa da
-basa. En ils custs èn inclus il temp supplementar ed il material. Ils custs da
-l'allontanament pon vegnir mess a quint per il pretsch custant.
+Ils custs supplementars dal nettegiament cun meds alcalics dastgan surpassar maximalmain 50 pertschient dals custs dal nettegiament ordinari senza la taxa da basa. En
+ils custs èn inclus il temp supplementar ed il material. Ils custs da l'allontanament
+pon vegnir mess a quint per il pretsch custant.
 
 5

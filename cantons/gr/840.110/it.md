@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "840.110"
 title: "Verordnung zum Brandschutzgesetz"
 lang: "it"
-version: "2017-02-01"
-source: "https://www.lexfind.ch/tolv/52136/it"
+version: "2023-05-01"
+source: "https://www.lexfind.ch/tolv/245131/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9825"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 840.110
 
 Ordinanza relativa alla legge sulla protezione antincendio
-del 26 ottobre 2010 (stato 1 febbraio 2017)
+del 26 ottobre 2010 (stato 1 maggio 2023)
 
 emanata dal Governo il 26 ottobre 2010
 visto l'art. 45 cpv. 1 della Costituzione cantonale1)
@@ -116,7 +116,7 @@ Collaudo
 1
 Il committente è tenuto ad annunciare per tempo la conclusione dei lavori di costruzione prima della messa in esercizio all'autorità d'autorizzazione.
 2
-Per il rilascio del permesso relativo al ritiro o all'esercizio l'autorità d'autorizzazio ne può richiedere certificati di laboratori riconosciuti relativi all'impiego dei prodotti
+Per il rilascio del permesso relativo al ritiro o all'esercizio l'autorità d'autorizzazione può richiedere certificati di laboratori riconosciuti relativi all'impiego dei prodotti
 antincendio prescritti.
 Art. 9
 
@@ -150,7 +150,7 @@ i)
 venga rispettata l'utilizzazione dei locali conforme alla destinazione e che non
 avvenga un'utilizzazione ad altro scopo;
 k)
-l'operatività dei dispositivi tecnici di protezione antincendio e delle installa zioni tecniche sia garantita.
+l'operatività dei dispositivi tecnici di protezione antincendio e delle installazioni tecniche sia garantita.
 2
 L'autorità d'autorizzazione tiene un elenco degli edifici e degli impianti sottoposti
 al suo controllo. L'elenco contiene le indicazioni importanti per la prevenzione antincendio, in particolare sui controlli, i difetti accertati e le misure atte a eliminarli.
@@ -207,7 +207,7 @@ necessarie.
 Art. 11
 Tasse di polizia del fuoco
 1
-Le tasse per le prestazioni della polizia del fuoco sono disciplinate nell'appendi ce 2.
+Le tasse per le prestazioni della polizia del fuoco sono disciplinate nell'appendice 2.
 
 1.5. SETTORE DEGLI SPAZZACAMINI
 Art. 12
@@ -216,14 +216,13 @@ Tariffa degli spazzacamini
 La retribuzione per i lavori dello spazzacamino si compone della tassa base e di
 una tariffa secondo dispendio di tempo.
 2
-Nella tassa base sono contenute le spese non direttamente fatturabili sul singolo og getto della pulizia.
+Nella tassa base sono contenute le spese non direttamente fatturabili sul singolo oggetto della pulizia.
 3
 Con la tariffa secondo dispendio di tempo vengono retribuiti i costi di pulizia relative all'oggetto, compresi l'uso di apparecchi, attrezzi e macchine, la consulenza,
 l'amministrazione, nonché gli eventuali costi per la notifica di lacune di protezione
 antincendio.
 4
-Il tempo massimo fatturabile e l'aliquota d'indennizzo sono disciplinati nell'appendice 3. I tempi previsti corrispondono al dispendio medio di tempo necessario in
-caso di sporcizia normale. *
+Il tempo massimo fatturabile e l'aliquota d'indennizzo sono disciplinati nell'appendice 3. I tempi previsti corrispondono al dispendio medio di tempo necessario in caso di sporcizia normale. *
 
 2. Settore dei pompieri
 2.1. ASSICURAZIONE FABBRICATI
@@ -292,7 +291,7 @@ L'offerta di corsi può essere ampliata o adeguata a seconda del bisogno.
 Art. 15
 Allarme delle squadre
 1
-I comuni devono aderire al sistema di allarme delle squadre dell'Assicurazione fab bricati e devono occuparsi dell'acquisto e della manutenzione degli apparecchi finali
+I comuni devono aderire al sistema di allarme delle squadre dell'Assicurazione fabbricati e devono occuparsi dell'acquisto e della manutenzione degli apparecchi finali
 conformemente alle direttive dell'Assicurazione fabbricati.
 Art. 16
 Pianificazione preventiva dell'intervento
@@ -304,7 +303,7 @@ Art. 17
 Organizzazione sul luogo del sinistro
 1
 Sul luogo del sinistro la direzione d'intervento dei pompieri è competente per il settore dei pompieri. In caso d'interventi che richiedono conoscenze speciali, essa può
-ricorrere a degli esperti. La direzione d'intervento dei pompieri fa parte della direzio ne generale dell'intervento. *
+ricorrere a degli esperti. La direzione d'intervento dei pompieri fa parte della direzione generale dell'intervento. *
 
 6
 
@@ -315,7 +314,7 @@ Essa delega la responsabilità del luogo del sinistro alla polizia dopo la concl
 dell'intervento dei pompieri. *
 3
 La direzione d'intervento dei pompieri può predisporre lo sgombero del luogo del
-sinistro se ciò è necessario per il completo spegnimento dell'incendio o per l'elimina zione di pericoli per persone e animali, per l'ambiente o per valori materiali. Ulteriori lavori di sgombero vanno concordati con l'Assicurazione fabbricati e la polizia. *
+sinistro se ciò è necessario per il completo spegnimento dell'incendio o per l'eliminazione di pericoli per persone e animali, per l'ambiente o per valori materiali. Ulteriori lavori di sgombero vanno concordati con l'Assicurazione fabbricati e la polizia. *
 Art. 18
 Obbligo di diligenza
 1
@@ -431,9 +430,8 @@ non è possibile realizzare in tempo utile una nuova costruzione;
 b)
 il contratto d'affitto è stato stipulato per almeno dieci anni e annotato nel registro fondiario.
 2
-Il contributo viene calcolato sul valore a nuovo dei locali presi in affitto dopo la
-loro ristrutturazione, incluse le spese per le installazioni d'esercizio necessarie e per
-la realizzazione del piazzale antistante.
+Il contributo viene calcolato sul valore a nuovo dei locali presi in affitto dopo la loro ristrutturazione, incluse le spese per le installazioni d'esercizio necessarie e per la
+realizzazione del piazzale antistante.
 Art. 27
 3. Contributi alla formazione e al perfezionamento professionale
 1
@@ -497,7 +495,7 @@ contributo supplementare: 4 franchi per ogni milione della somma di assicurazion
 2
 …*
 3
-Per zone con uno scarso sviluppo edile e per costruzioni fuori delle zone edificabi li, ad eccezione di edifici rurali e aziende agricole con oltre 3 000 m³ di spazio trasformato, i contributi agli investimenti non possono superare il due per cento del valore d'assicurazione dell'edificio. *
+Per zone con uno scarso sviluppo edile e per costruzioni fuori delle zone edificabili, ad eccezione di edifici rurali e aziende agricole con oltre 3 000 m³ di spazio trasformato, i contributi agli investimenti non possono superare il due per cento del valore d'assicurazione dell'edificio. *
 4
 L'Assicurazione fabbricati verifica periodicamente ogni cinque anni se l'approvvigionamento dell'acqua di spegnimento soddisfa i presupposti conformemente all'articolo 41 capoverso 3 della legge. In caso di difetti accertati il diritto a contributi vie ne meno fino alla loro eliminazione, tuttavia almeno per l'anno di contribuzione interessato. *
 
@@ -508,23 +506,23 @@ L'Assicurazione fabbricati verifica periodicamente ogni cinque anni se l'approvv
 Art. 30
 Entrata in vigore, abrogazione del diritto previgente
 1
-La presente ordinanza entra in vigore 1) con la legge sulla protezione antincendio
-preventiva e sui pompieri del Cantone dei Grigioni del 15 giugno 2010 2)
+La presente ordinanza entra in vigore 2) con la legge sulla protezione antincendio
+preventiva e sui pompieri del Cantone dei Grigioni del 15 giugno 20103)
 2
 A tale data sono abrogati i seguenti atti normativi:
 a)
 Disposizioni esecutive dell'ordinanza sulla polizia del fuoco del 19 settembre
-20003);
+20004);
 b)
-Tariffa della polizia del fuoco del 7 marzo 19954);
+Tariffa della polizia del fuoco del 7 marzo 19955);
 c)
-Tariffa degli spazzacamini del 17 ottobre 19955).
+Tariffa degli spazzacamini del 17 ottobre 19956).
 
-1)
 2)
 3)
 4)
 5)
+6)
 
 1° gennaio 2011
 CSC 840.100
@@ -878,12 +876,19 @@ Allegato 1
 Allegato 2
 Allegato 3
 
+04.04.2023
+
+01.05.2023
+
+Allegato 3
+
 Cambiamento
 modifica
 introduzione
 nome e contenuto modificati
 contenuto modificato
 nome e contenuto modificati
+contenuto modificato
 
 Rimando AGS
 2017-012
@@ -891,6 +896,7 @@ Rimando AGS
 2017-012
 2017-012
 2017-012
+2023-005
 
 13
 
@@ -1238,12 +1244,19 @@ Allegato 3
 01.02.2017
 01.02.2017
 
+Allegato 3
+
+04.04.2023
+
+01.05.2023
+
 Cambiamento
 introduzione
 contenuto modificato
 nome e contenuto modificati
 contenuto modificato
 nome e contenuto modificati
+contenuto modificato
 
 Rimando AGS
 2017-012
@@ -1251,6 +1264,7 @@ Rimando AGS
 2017-012
 2017-012
 2017-012
+2023-005
 
 15
 
@@ -1410,28 +1424,29 @@ compensazione per prestazioni dell'Amministrazione cantonale a favore di terzi.
 840.110-A3
 
 Allegato 3: art. 12 cpv. 4 settore degli spazzacamini
-(stato 1° febbraio 2017)
+(Stato 1° maggio 2023)
 
 1.
 
 Tassa base
 
-1
+1 La tassa base ammonta a 17 minuti. Di principio essa può essere calcolata una
 
-La tassa base ammonta a 17 minuti. Di principio essa può essere calcolata una
 volta sola per edificio o per impianto di combustione.
-2
-Per edifici nei quali singoli esercizi o appartamenti dispongono di impianti di combustione propri che possono essere puliti nello stesso ciclo di lavoro, la tassa base
+2 Per edifici nei quali singoli esercizi o appartamenti dispongono di impianti di com-
+
+bustione propri che possono essere puliti nello stesso ciclo di lavoro, la tassa base
 ammonta a 5 minuti per esercizio o appartamento, tuttavia almeno a 17 minuti per
 edificio.
 
 2.
 
-Prescrizioni relative ai tempi prestabiliti
+Prescrizioni relative ai tempi previsti
 
 2.1.
 RISCALDAMENTI CENTRALI (INCL. CAMINO E
 COLLEGAMENTI FINO A 3 M DI LUNGHEZZA)
+2.1.1
 
 Prestazione
 30.1
@@ -1444,7 +1459,11 @@ Prestazione
 100.1
 150.1
 200.1
+250.1
+300.1
 
+fino a
+fino a
 fino a
 fino a
 fino a
@@ -1468,8 +1487,10 @@ fino a
 150 kW
 200 kW
 250 kW
+300 kW
+350 kW
 
-Tempo prestabilito
+Tempo previsto
 50 minuti
 60 minuti
 65 minuti
@@ -1481,12 +1502,12 @@ Tempo prestabilito
 110 minuti
 125 minuti
 140 minuti
+155 minuti
+170 minuti
 
 1
 
 840.110-A3
-250.1
-300.1
 350.1
 400.1
 450.1
@@ -1496,12 +1517,10 @@ Tempo prestabilito
 800.1
 900.1
 
-1.2
+2.1.2
 
-1.3
+2.1.3
 
-fino a
-fino a
 fino a
 fino a
 fino a
@@ -1512,8 +1531,6 @@ fino a
 fino a
 oltre
 
-300 kW
-350 kW
 400 kW
 450 kW
 500 kW
@@ -1524,8 +1541,6 @@ oltre
 1000 kW
 1000 kW
 
-155 minuti
-170 minuti
 180 minuti
 190 minuti
 200 minuti
@@ -1536,14 +1551,11 @@ oltre
 250 minuti
 secondo dispendio
 
-Supplemento per dispositivi ausi- compresi nei tempi prestabiliti
-liari di combustione e elementi per riscaldamenti
+Supplemento per dispositivi ausi- compresi nei tempi previsti per riscalliari di combustione ed elementi damenti
 incorporati: fino a 5
-a partire da 6
-1/10 dei tempi prestabiliti per
-riscaldamenti
-Pulizia di impianti di filtrazione
-secondo dispendio
+1/10 dei tempi previsti per riscaldaa partire da 6
+menti
+Pulizia di impianti di filtrazione secondo dispendio
 
 2.2.
 RISCALDAMENTI CENTRALI CON FORNELLO, CON
@@ -1551,8 +1563,8 @@ STUFA IN MAIOLICA E CON FORNO DI COTTURA, 3
 TIRAGGI INCLUSI
 fino a 20 kW
 a partire da 20,1 kW
-supplemento per ogni ulte- (2 tiraggi inferiori a 50 cm cadauriore tiraggio
-no vengono considerati come 1
+supplemento per ogni ulte- (2 tiraggi inferiori a 50 cm cadauno vengono considerati come 1
+riore tiraggio
 tiraggio)
 supplemento per forni di
 cottura
@@ -1560,6 +1572,7 @@ cottura
 45 minuti
 55 minuti
 4 minuti
+
 4 minuti
 
 2.3.
@@ -1567,17 +1580,16 @@ STUFE, STUFE CON PANCHINA, STUFE MOBILI,
 STUFE IN MAIOLICA, SCALDABAGNI, FORNI DI COTTURA
 E IMPIANTI SIMILI
 tasso base incluso un tiraggio
-supplemento per ogni ulte- (2 tiraggi inferiori a 50 cm cadau2
+supplemento per ogni ulte- (2 tiraggi inferiori a 50 cm cadauno vengono considerati come 1
+riore tiraggio
+tiraggio)
+
+2
 
 12 minuti
 4 minuti
 
 840.110-A3
-riore tiraggio
-
-no vengono considerati come 1
-tiraggio)
-
 supplemento per ogni corpo accessorio
 
 2.4.
@@ -1586,8 +1598,8 @@ FORNELLI CON APERTURE
 
 tasso base incluse 3 aperture di cottura
 supplemento per ogni ulte- (come 1 apertura valgono anche
-riore apertura
 forni di cottura, vaschette estraibili
+riore apertura
 e incorporate e piastre di cottura)
 supplemento per scaldacqua e boiler incorporati
 
@@ -1595,6 +1607,7 @@ supplemento per scaldacqua e boiler incorporati
 
 10 minuti
 4 minuti
+
 4 minuti
 
 FORNELLI A PIASTRE
@@ -1637,45 +1650,24 @@ secondo dispendio
 
 CAMINI E COLLEGAMENTI
 
-Per i riscaldamenti centrali (cifra 1), i controlli e la pulizia dei camini e dei collegamenti fino a 3 m di lunghezza sono compresi nei tempi prestabiliti. I collegamenti
-più lunghi vengono fatturati secondo la posizione 8.4. Per tutti i riscaldamenti centrali speciali (cifra 2) e gli impianti di combustione autonomi (cifra 3-7), il controllo
-e la pulizia del camino e dei collegamenti di oltre 1 m di lunghezza vengono fatturati
+Per i riscaldamenti centrali (n. 2.1), i controlli e la pulizia dei camini e dei collegamenti fino a 3 m di lunghezza sono compresi nei tempi previsti. I collegamenti più
+lunghi vengono fatturati secondo la posizione 2.8.4. Per tutti i riscaldamenti centrali
+speciali (n. 2.2) e gli impianti di combustione autonomi (n. 2.3–2.7), il controllo e la
+pulizia del camino e dei collegamenti di oltre 1 m di lunghezza vengono fatturati
 separatamente.
-8.1 camini
+2.8.1 camini
 fino a 9,00 m di lunghezza
 9,01-15,00 m di lunghezza
 15,01 m e oltre
-8.2 camini praticabili
-camini praticabili all'interno per la pulizia
-8.3 pulizia a fuoco
-8.4 collegamenti
+2.8.2 camini praticabili
+camini la cui pulizia deve essere effettuata dall'interno
+2.8.3 pulizia a fuoco
+2.8.4 collegamenti
 1,00 m-5,00 m di lunghezza
 5,01 m-8,00 m di lunghezza
-8,01 m e oltre (per il calcolo due gomiti corrispondono a 1 m di lunghezza)
+8,01 m e oltre (per il calcolo, due gomiti corrispondono a 1 m di lunghezza)
 
 2.9.
-
-12 minuti
-16 minuti
-20 minuti
-secondo dispendio
-secondo dispendio
-6 minuti
-10 minuti
-secondo dispendio
-
-IMPIANTI DI COMBUSTIONE A GAS
-
-Impianti di combustione e di evacuazione fumi
-
-2.10.
-
-IMPIANTI AZIENDALI A GAS
-
-Non destinati al riscaldamento dell'ambiente, in aziende
-artigianali, industriali e simili
-
-2.11.
 
 LAVORI DI CONTROLLO
 
@@ -1684,22 +1676,47 @@ secondo dispendio
 4
 
 secondo dispendio
+6 minuti
+10 minuti
+secondo dispendio
+
+secondo dispendio
+
+IMPIANTI AZIENDALI A GAS
+
+Non destinati al riscaldamento dell'ambiente, in aziende
+artigianali, industriali e simili
+
+2.11.
+
+secondo dispendio
+
+IMPIANTI DI COMBUSTIONE A GAS
+
+Impianti di combustione e di evacuazione fumi
+
+2.10.
+
+12 minuti
+16 minuti
+20 minuti
 
 secondo dispendio
 
 840.110-A3
 2.12.
 
-SUPERAMENTO DEL TEMPO PRESTABILITO
+SUPERAMENTO DEL TEMPO PREVISTO
 
-Se per motivi da attribuire all'impianto risulta un impiego di tempo superiore o inferiore di oltre il 20 per cento rispetto ai tempi prestabiliti, almeno tuttavia di 10 minuti, la fatturazione deve essere calcolata secondo l'effettivo dispendio di tempo e tassa
+Se per motivi da attribuire all'impianto risulta un impiego di tempo superiore o inferiore di oltre il 20 per cento rispetto ai tempi previsti, almeno tuttavia di 10 minuti,
+la fatturazione deve essere calcolata secondo l'effettivo dispendio di tempo e tassa
 base.
 
 3.
 
 Aliquota d'indennizzo
 
-L'aliquota d'indennizzo di maestro e operaio ammonta a 1.33 franchi al minuto, IVA
+L'aliquota d'indennizzo di maestro e operaio ammonta a 1.40 franchi al minuto, IVA
 esclusa.
 
 4.
