@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.418"
 title: "Habilitationsordnung der Rechtswissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2021-04-01"
-source: "https://zh.odat.ch/cc/415.418-112.html"
+version: "2023-05-01"
+source: "https://zh.odat.ch/cc/415.418-121.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21855"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -79,11 +79,11 @@ Die Grundlagen für die Habilitation bilden eine schriftliche und eine mündlich
 
 <sup>3</sup> Weist die Fakultätsversammlung eine schriftliche Habilitationsleistung ab, wird der Habilitandin oder dem Habilitanden Gelegenheit gegeben, das Habilitationsgesuch zurückzuziehen; in diesem Fall kann die zurückgezogene schriftliche Habilitationsleistung nicht nochmals eingereicht werden.
 
-###### § 7 Mündliche Habilitationsleistung
+###### § 7 Ernennung
 
 <sup>1</sup> Vor der Abnahme der schriftlichen Habilitationsleistung fordert die Dekanin oder der Dekan die Habilitandin oder den Habilitanden auf, drei Themenvorschläge für einen wissenschaftlichen Vortrag einzureichen. Keines der Themen darf aus dem engeren Gebiet der schriftliche Habilitationsleistung stammen.
 
-<sup>2</sup> Die Fakultätsversammlung wählt aus diesen Vorschlägen ein Thema aus und lädt die Habilitandin oder den Habilitanden zu einem Vortrag ein. Der Habilitandin oder dem Habilitanden wird die Themenwahl zehn Tage vor dem Vortrag mitgeteilt. Die Fakultätsversammlung kann die eingereichten Themenvorschläge auch zurückweisen und neue Themenvorschläge einfordern.
+<sup>2</sup> Die Fakultätsversammlung wählt aus diesen Vorschlägen ein Thema aus und lädt die Habilitandin oder den Habilitanden zu einem Vortrag ein. Der Habilitandin oder dem Habilitanden wird die Themenwahl 20 Tage vor dem Vortrag mitgeteilt. Die Fakultätsversammlung kann die eingereichten Themenvorschläge auch zurückweisen und neue einfordern.[^4]
 
 <sup>3</sup> Die Habilitandin oder der Habilitand hält vor der Fakultätsversammlung einen Vortrag von 20 Minuten Dauer und beantwortet anschliessend Fragen aus dem Auditorium.
 
@@ -103,7 +103,7 @@ Gesuche um Akteneinsicht sind an die Dekanin oder den Dekan zu richten.
 
 ###### § 10 Inkrafttreten
 
-Diese Habilitationsordnung tritt unter Vorbehalt der Genehmigung[^4] durch die Erweiterte Universitätsleitung am 1. April 2021 in Kraft.
+Diese Habilitationsordnung tritt unter Vorbehalt der Genehmigung[^5] durch die Erweiterte Universitätsleitung am 1. April 2021 in Kraft.
 
 ###### § 11 Übergangsbestimmung
 
@@ -112,4 +112,5 @@ Laufende Habilitationsverfahren, die vor dem Inkrafttreten dieser Habilitationso
 [^1]: OS 76, 68; Begründung siehe ABl 2021-02-12.
 [^2]: LS 415.11.
 [^3]: LS 415.23.
-[^4]: Von der Erweiterten Universitätsleitung am 2. Februar 2021 genehmigt.
+[^4]: Fassung gemäss B vom 7. Dezember 2022 (OS 78, 131; ABl 2023-02-03). In Kraft seit 1. Mai 2023.
+[^5]: Von der Erweiterten Universitätsleitung am 2. Februar 2021 genehmigt.
