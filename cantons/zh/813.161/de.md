@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.161"
 title: "Statut über das Kantonsspital Winterthur"
 lang: "de"
-version: "2010-09-01"
-source: "https://zh.odat.ch/cc/813.161-070.html"
+version: "2023-05-01"
+source: "https://zh.odat.ch/cc/813.161-121.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23782"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -35,6 +35,19 @@ Das Kantonsspital
 - c. unterstützt die Aus-, Weiter- und Fortbildung in Berufen des Gesundheitswesens,
 - d. kann eigene Schulen im Gesundheitswesen gemäss § 2 der Verordnung über die Schulen im Gesundheitswesen vom 30. Januar 2002[^3] selber oder gemeinsam mit Dritten betreiben.
 
+###### § 2a[^4] Organisationsgrundsätze
+
+Die Organe und Organisationseinheiten des Kantonsspitals organisieren sich nach folgenden Grundsätzen:
+
+- a. Berücksichtigung der strategischen Bedürfnisse und Ausrichtung und auf die operativen Bedürfnisse des Kantonsspitals,
+- b. klare Umschreibung und Abgrenzung der Aufgaben, Kompetenzen und Verantwortlichkeiten der Organe, Bereiche und Organisationseinheiten sowie ihrer Leitungen,
+- c. Einhaltung einer angemessenen Führungsspanne der Vorgesetzen,
+- d. Ausschluss von hierarchieübergreifenden Doppelfunktionen.
+
+###### § 2b[^4] Weisungs-, Kontroll- und Sanktionsbefugnisse
+
+Die Organe und die Leitungen der Bereiche und Organisationseinheiten haben gegenüber den Mitarbeitenden dieser Einheiten umfassende Weisungs-, Kontroll- und Sanktionsbefugnisse.
+
 # B. Organe und Gremien des Spitals
 
 ###### § 3 Spitalrat – a. Allgemein
@@ -43,7 +56,7 @@ Das Kantonsspital
 
 <sup>2</sup> Die Struktur, die Arbeitsabläufe und die interne Kompetenzordnung des Spitalrates richten sich nach seinem Organisationsreglement.
 
-###### § 4 b. Aufgaben
+###### § 4[^5] b. Aufgaben
 
 <sup>1</sup> Der Spitalrat nimmt insbesondere folgende Aufgaben wahr:
 
@@ -54,39 +67,39 @@ Das Kantonsspital
   - 4. Abschluss von Verträgen von strategischer Bedeutung über die Zusammenarbeit mit Dritten,
   - 5. Schaffung und Aufhebung von eigenen Schulen im Gesundheitsbereich sowie Abschluss von Verträgen über deren gemeinsamen Betrieb mit Dritten,
   - 6. Festlegen von weiteren Leistungen gemäss § 3 Abs. 3 KSWG (§ 10 Abs. 3 Ziff. 9 KSWG),
-  - 7. Beschluss über Beteiligungen und Auslagerungen sowie Antragstellung zuhanden des Regierungsrates gemäss § 6 KSWG,
-  - 8. Verabschieden des Entwicklungs- und Finanzplans zur Kenntnisnahme an den Regierungsrat (§ 10 Abs. 3 Ziff. 4 KSWG),
+  - 7. Beschluss über Beteiligungen, Auslagerungen und Neugründungen von Gesellschaften sowie Antragstellung zuhanden des Regierungsrates gemäss § 6 KSWG,
+  - 8. Verabschieden des Entwicklungs- und Finanzplans,
   - 9. Verabschieden des Berichts über die Geschäftstätigkeit zuhanden des Regierungsrates und zur Veröffentlichung (§ 10 Abs. 3 Ziff. 5 KSWG),
-  - 10. Beschluss über die Schaffung, Zusammenfassung und Aufhebung von Leistungseinheiten des Kantonsspitals Winterthur im medizinischen Bereich;
-- b. im Bereich der Finanzen: Aufgaben gemäss dem Finanzreglement des Kantonsspitals Winterthur[^4];
-- c. im Bereich des Personalwesens: Aufgaben gemäss dem Personalreglement[^5] des Kantonsspitals Winterthur;
+  - 10. Beschluss über die Schaffung, Zusammenfassung und Aufhebung von Bereichen und Organisationseinheiten,
+  - 11. Berichterstattung über die Umsetzung der Eigentümerstrategie des Regierungsrates gegenüber der für das Gesundheitswesen zuständigen Direktion des Regierungsrates (§ 10 Abs. 3 Ziff. 3 KSWG);
+- b. im Bereich der Finanzen: Aufgaben gemäss dem Finanzreglement des Kantonsspitals Winterthur[^6];
+- c. im Bereich des Personalwesens: Aufgaben gemäss dem Personalreglement[^7] des Kantonsspitals Winterthur;
 - d. im Bereich der Rechtsetzung:
-  - 1. Erlass des Spitalstatuts, des Personalreglements und des Finanzreglements[^4] (§ 10 Abs. 3 Ziff. 7 KSWG),
+  - 1. Erlass des Spitalstatuts[^8], des Personalreglements[^7], des Finanzreglements[^6] und der Taxordnung[^9] (§ 10 Abs. 3 Ziff. 7 KSWG),
 - 2. Erlass seines Organisationsreglements (§ 10 Abs. 3 Ziff. 6 KSWG),
 - 3. weitere Rechtsetzungsaufgaben gemäss diesem Statut;
   - e. im Bereich der Rechtspflege:
-- 1. Behandlung von Rekursen gegen Anordnungen der Spitaldirektion gemäss § 19 des Verwaltungsrechtspflegegesetzes vom 24. Mai 1959[^6] (§ 28 Abs. 1 KSWG),
-- 2. Behandlung von Rekursen gegen Rekursentscheide der Spitaldirektion, wenn der Weiterzug an das Verwaltungsgericht ausgeschlossen ist (§ 28 Abs. 2 KSWG),
-- 3. Überprüfen von Poolreglementen auf Verlangen der Bewilligungsinhaberinnen und -inhaber gemäss § 5 Abs. 4 sowie § 6 Abs. 3 des Gesetzes über die ärztlichen Zusatzhonorare vom 12. Juni 2006[^7],
-- 4. Behandlung von Begehren Dritter auf Feststellung, Schadenersatz oder Genugtuung gegenüber dem Kantonsspital gemäss § 22 Abs. 2 des Haftungsgesetzes vom 14. September 1969[^8],
-- 5. Geltendmachung von Schadenersatz- und Rückgriffsansprüchen gegen Angestellte des Kantonsspitals (§ 18 lit. f des Haftungsgesetzes[^8]).
+- 1. Behandlung von Rekursen gegen Anordnungen der Geschäftsleitung gemäss § 19 des Verwaltungsrechtspflegegesetzes vom 24. Mai 1959[^10] (§ 28 Abs. 1 KSWG),
+- 2. Behandlung von Rekursen gegen Rekursentscheide der Geschäftsleitung, wenn der Weiterzug an das Verwaltungsgericht ausgeschlossen ist (§ 28 Abs. 2 KSWG),
+- 3. Behandlung von Begehren Dritter auf Feststellung, Schadenersatz oder Genugtuung gegenüber dem Kantonsspital gemäss § 22 Abs. 1 lit. c des Haftungsgesetzes vom 14. September 1969[^11],
+- 4. Geltendmachung von Schadenersatz- und Rückgriffsansprüchen gegen Angestellte des Kantonsspitals (§ 18 lit. f des Haftungsgesetzes[^11]).
 
 <sup>2</sup> Der Spitalrat kann unter Vorbehalt der ihm vom Gesetz übertragenen Aufgaben:
 
 - a. Aufgaben an Spitalratsmitglieder oder Ausschüsse des Spitalrates delegieren,
 - b. einzelne Geschäfte aus seinem Zuständigkeitsbereich an ihm nachgeordnete Stellen oder einzelne Personen delegieren.
 
-###### § 5 Spitaldirektion – a. Allgemein
+###### § 5 Geschäftsleitung – a. Allgemein
 
-<sup>1</sup> Die Spitaldirektion ist das operative Führungsorgan des Kantonsspitals (§ 11 Abs. 1 KSWG).
+<sup>1</sup> Die Geschäftsleitung ist die Spitaldirektion gemäss § 11 Abs. 1 KSWG. Sie ist das operative Führungsorgan des Kantonsspitals.[^5]
 
 <sup>2</sup> Sie wahrt die Ziele und Interessen des Gesamtspitals und ist insbesondere für die Umsetzung der übergeordneten Vorgaben sowie für die Leistungs- und Ressourcenplanung, -steuerung und -kontrolle verantwortlich.
 
 <sup>3</sup> Sie legt ihre Organisation, ihre Arbeitsabläufe und ihre interne Kompetenzordnung in einem Organisationsreglement fest.
 
-###### § 6 b. Aufgaben
+###### § 6[^5] b. Aufgaben
 
-<sup>1</sup> Die Spitaldirektion nimmt insbesondere folgende Aufgaben wahr:
+<sup>1</sup> Die Geschäftsleitung nimmt insbesondere folgende Aufgaben wahr:
 
 - a. im Bereich der operativen Führung:
   - 1. Sicherstellen einer wirtschaftlichen und qualitativen Betriebsführung (§ 11 Abs. 3 Ziff. 1 KSWG),
@@ -94,82 +107,100 @@ Das Kantonsspital
   - 3. interne und externe Kommunikation;
 - b. Vorbereitung und Antragstellung zu allen Geschäften des Spitalrates, ausgenommen:
   - 1. die Aufsicht über die mit der Geschäftsführung betrauten Personen,
-  - 2. die Ernennung des Vorsitzes sowie der weiteren Mitglieder der Spitaldirektion,
-  - 3. die Behandlung von Rekursen gegen Anordnungen und Rekursentscheide der Spitaldirektion,
-  - 4. die Überprüfung von Poolreglementen,
-  - 5. die spitalratsinternen Geschäfte;
+  - 2. die Ernennung des Vorsitzes sowie der weiteren Mitglieder der Geschäftsleitung,
+  - 3. die Behandlung von Rekursen gegen Anordnungen und Rekursentscheide der Geschäftsleitung,
+  - 4. die spitalratsinternen Geschäfte;
 - c. Vollzug der Spitalratsbeschlüsse, soweit diese keine anderen Vollzugsstellen bezeichnen;
 - d. alle weiteren Geschäfte, die keinem anderen Organ und keiner andern Organisationseinheit des Kantonsspitals übertragen sind.
 
-<sup>2</sup> Sie kann Teilaufgaben an einzelne Spitaldirektionsmitglieder sowie an ihr nachgeordnete Stellen oder einzelne Personen delegieren. Vorbehalten bleiben die ihr vom Gesetz übertragenen Aufgaben.
+<sup>2</sup> Sie kann Teilaufgaben an einzelne Geschäftsleitungsmitglieder sowie an ihr nachgeordnete Stellen oder einzelne Personen delegieren. Vorbehalten bleiben die ihr vom Gesetz übertragenen Aufgaben.
 
-###### § 7 Gremien der Spitaldirektion
+###### § 7 Gremien der Geschäftsleitung
 
-<sup>1</sup> Die Spitaldirektion kann ständige Gremien wie Kommissionen oder Ausschüsse einsetzen.
+<sup>1</sup> Die Geschäftsleitung[^5] kann ständige Gremien wie Kommissionen oder Ausschüsse einsetzen.
 
 <sup>2</sup> Sie legt deren Organisation, Aufträge und Kompetenzen fest.
 
-# C. Leistungseinheiten
+# C. Bereiche und Organisationseinheiten[^5]
 
-###### § 8 Departemente und Institute – a. Bestand
+###### § 8[^5] Gliederung
 
-<sup>1</sup> Leistungseinheiten des Kantonsspitals im medizinischen Bereich sind die im Organisationsreglement KSW bezeichneten Departemente und Institute. Diese erbringen diagnostische und therapeutische Leistungen durch verschiedene Berufsgruppen.
+<sup>1</sup> Das Kantonsspital gliedert sich in klinische und nichtklinische Bereiche.
 
-<sup>2</sup> Die Departemente und Institute gliedern sich in Kliniken, medizinische Fachbereiche und Funktionsbereiche.
+<sup>2</sup> Die klinischen und nichtklinischen Bereiche gliedern sich in Organisationseinheiten.
 
-###### § 9 b. Organisation
+<sup>3</sup> Die Organisationseinheiten der klinischen Bereiche sind Kliniken, Institute, Fachbereiche oder Zentren. Sie erbringen insbesondere diagnostische und therapeutische Leistungen für Patientinnen und Patienten.
 
-Die Grundsätze der Organisation der Departemente und Institute werden im Organisationsreglement KSW festgelegt. Gestützt darauf erlässt jedes Departement und jedes Institut ein Organisationsreglement. Diese unterstehen der Genehmigung der Spitaldirektion.
+<sup>4</sup> Die Organisationseinheiten der nichtklinischen Bereiche sind Abteilungen. Sie erbringen insbesondere spitalinterne verwaltungstechnische sowie betrieblich-technische Dienstleistungen.
 
-###### § 10 c. Führung der Departemente und Institute
+###### § 9[^5] Organisationsreglemente
 
-<sup>1</sup> Die Direktorinnen und Direktoren der Departemente und Institute sind unter Beachtung der Gesetze, Verordnungen, Reglemente und Weisungen insbesondere verantwortlich für die wirtschaftliche und qualitätsorientierte Betriebsführung des Departements bzw. des Instituts.
+<sup>1</sup> Das Organisationsreglement KSW bezeichnet die Bereiche und ordnet ihnen die Organisationseinheiten zu.
 
-<sup>2</sup> Sie führen die ihnen unterstellten Mitarbeitenden, insbesondere die Leiterinnen und Leiter der Kliniken, der medizinischen Fachbereiche und der Funktionsbereiche.
+<sup>2</sup> Jeder Bereich erlässt ein Organisationsreglement. Dieses beachtet und ergänzt das Organisationsreglements KSW.
 
-<sup>3</sup> Sie entscheiden über die Aufnahme und Entlassung der Patientinnen und Patienten.
+<sup>3</sup> Die Organisationsreglemente der Bereiche unterstehen der Genehmigung der Geschäftsleitung.
 
-<sup>4</sup> Sie können Kompetenzen an die Leiterinnen und Leiter der Kliniken und der medizinischen Fachbereiche delegieren.
+###### § 10[^5] Leitung – a. Bereiche
 
-<sup>5</sup> In besonderen Fällen bleibt die Entscheidung der Spitaldirektorin oder dem Spitaldirektor vorbehalten.
+<sup>1</sup> Die Bereiche werden von einer Leiterin oder einem Leiter geführt.
 
-###### § 11 d. Kliniken, Fachbereiche und Funktionsbereiche
+<sup>2</sup> Die Leiterin oder der Leiter eines Bereichs ist
 
-Die Leiterinnen und Leiter der Kliniken, medizinischen Fachbereiche und der Funktionsbereiche
+- a. Mitglied der Geschäftsleitung und der oder dem Vorsitzenden der Geschäftsleitung direkt unterstellt oder
+- b. einem Mitglied der Geschäftsleitung direkt unterstellt.
 
-- a. sorgen in ihrem Verantwortungsbereich für eine wirtschaftliche und qualitätsorientierte Betriebsführung,
-- b. verantworten die Untersuchung, Behandlung und Betreuung ihrer Patientinnen und Patienten,
-- c. entscheiden über die anzuwendenden diagnostischen und therapeutischen Methoden. Sie sind in fachspezifischen Belangen weisungsbefugt gegenüber dem am Behandlungsprozess beteiligten Personal.
+###### § 11[^5] b. Organisationseinheiten
 
-###### § 12 Leistungseinheiten im nicht medizinischen Bereich
+<sup>1</sup> Die Organisationseinheiten werden von einer Leiterin oder einem Leiter geführt.
 
-<sup>1</sup> Leistungseinheiten im nicht medizinischen Bereich sind die Verwaltungsdienste und die betrieblich-technischen Dienste. Sie werden durch die Spitaldirektion bestimmt.
+<sup>2</sup> Die Leiterin oder der Leiter einer Organisationseinheit ist der Leiterin oder dem Leiter des Bereichs, bei dem die Organisationseinheit angegliedert ist, direkt unterstellt.
 
-<sup>2</sup> Sie werden durch ein Mitglied der Spitaldirektion oder eine diesem direkt unterstellte Person geführt.
+###### § 12[^5] Aufgaben – a. Bereiche
 
-<sup>3</sup> Ihre Organisation, Aufgaben und Kompetenzen werden in Organisationsreglementen geregelt. Diese unterstehen der Genehmigung der Spitaldirektion.
+<sup>1</sup> Die Leiterinnen und Leiter der Bereiche führen die Leiterinnen und Leiter der Organisationseinheiten des eigenen Bereichs.
+
+<sup>2</sup> Sie sorgen für die Umsetzung der strategischen Vorgaben im eigenen Bereich unter Wahrung der Interessen des gesamten Spitals.
+
+###### § 12a[^4] b. klinische Organisationseinheiten
+
+<sup>1</sup> Die Leiterin oder der Leiter einer klinischen Organisationseinheit trägt die Budget- und Ergebnisverantwortung in der eigenen Organisationseinheit.
+
+<sup>2</sup> Sie oder er stellt eine effiziente und qualitätsorientierte sowie rechts- und weisungskonforme Betriebsführung und Aufgabenerfüllung unter Wahrung der Interessen des Gesamtspitals sicher.
+
+<sup>3</sup> Sie oder er entscheidet unter Vorbehalt von § 2 b über:
+
+- a. die Aufnahme und Entlassung von Patientinnen und Patienten,
+- b. die Untersuchung, Entlassung und Betreuung von Patientinnen und Patienten,
+- c. die anzuwendenden diagnostischen und therapeutischen Methoden.
+
+###### § 12b[^4] c. nichtklinische Organisationseinheiten
+
+Die Leiterin oder der Leiter einer nichtklinischen Organisationseinheit verantwortet eine fachliche und qualitätsorientierte Erfüllung von den der eigenen Organisationseinheit zugeteilten Aufgaben.
 
 # D. Medizinische Dienstleistungen
 
-###### § 13 Medizinische Tätigkeitsbereiche
+###### § 13[^5] Medizinisches Leistungsportfolio
 
-<sup>1</sup> Die medizinischen Tätigkeitsbereiche des Kantonsspitals bestimmen sich nach den Leistungsaufträgen des Kantons.
+<sup>1</sup> Das medizinische Leistungsportfolio des Kantonsspitals beruht auf den Leistungsaufträgen des Kantons. Es kann weitere Leistungen gemäss § 3 Abs. 3 KSWG umfassen.
 
-<sup>2</sup> Der Spitalrat kann im Rahmen von § 3 Abs. 3 KSWG weitere Tätigkeitsbereiche bestimmen.
+<sup>2</sup> Der Spitalrat bestimmt die weiteren Leistungen.
 
-<sup>3</sup> Über das Angebot einzelner diagnostischer oder therapeutischer Dienstleistungen entscheidet die Direktorin oder der Direktor eines Departements oder eines Instituts. Die Spitaldirektion kann die Erbringung von Leistungen untersagen oder verlangen.
+<sup>3</sup> Die Geschäftsleitung bestimmt das Leistungsportfolio des Kantonsspitals. Der Entscheid untersteht der Genehmigung des Spitalrates.
 
-###### § 14 Angebot und Abgeltung der Dienstleistungen
+<sup>4</sup> Die Leiterin oder der Leiter einer klinischen Organisationseinheit bestimmt das Leistungsportfolio der Organisationseinheit unter Beachtung des Leistungsportfolios des Kantonsspitals. Der Entscheid untersteht der Genehmigung der Geschäftsleitung.
+
+###### § 14 Abgeltung der Dienstleistungen
 
 <sup>1</sup> Das Kantonsspital erbringt seine medizinischen Dienstleistungen stationär und ambulant für Patientinnen und Patienten im Bereiche der obligatorischen Sozialversicherungsgesetzgebung des Bundes und der freiwilligen Zusatzversicherungen sowie für Selbstzahlerinnen und Selbstzahler.
 
-<sup>2</sup> Der Spitalrat erlässt eine Taxordnung als Rahmenordnung. Die Spitaldirektion vollzieht die Taxordnung und bestimmt insbesondere die Einzelheiten bei der Berechnung der Taxen.
+<sup>2</sup> Der Spitalrat erlässt eine Taxordnung als Rahmenordnung. Die Geschäftsleitung[^5] vollzieht die Taxordnung und bestimmt insbesondere die Einzelheiten bei der Berechnung der Taxen.
 
 # E. Angehörige und Benutzer des Kantonsspitals
 
 ###### § 15 Hausordnung
 
-<sup>1</sup> Die Spitaldirektion erlässt für das Kantonsspital eine Hausordnung. Diese untersteht der Genehmigung des Spitalrates.
+<sup>1</sup> Die Geschäftsleitung[^5] erlässt für das Kantonsspital eine Hausordnung. Diese untersteht der Genehmigung des Spitalrates.
 
 <sup>2</sup> Die Hausordnung bezweckt insbesondere:
 
@@ -183,11 +214,11 @@ Die Leiterinnen und Leiter der Kliniken, medizinischen Fachbereiche und der Funk
 
 ###### § 16 Personalausschuss
 
-<sup>1</sup> Die Spitaldirektion kann einen Personalausschuss einsetzen. Das Personal wählt die Mitglieder in geheimer Wahl auf eine Amtsdauer von vier Jahren. Der Ausschuss konstituiert sich selbst.
+<sup>1</sup> Die Geschäftsleitung[^5] kann einen Personalausschuss einsetzen. Das Personal wählt die Mitglieder in geheimer Wahl auf eine Amtsdauer von vier Jahren. Der Ausschuss konstituiert sich selbst.
 
 <sup>2</sup> Die Organe und Gremien des Kantonsspitals können den Personalausschuss in Personalangelegenheiten beratend beiziehen. Dieser erfüllt weitere Aufgaben gemäss Reglement und kantonalem Personalrecht.
 
-<sup>3</sup> Die Spitaldirektion erlässt ein Reglement mit Aufgaben, Rechten und Pflichten des Ausschusses sowie der Verteilung der Sitze auf die Personalkategorien.
+<sup>3</sup> Die Geschäftsleitung[^5] erlässt ein Reglement mit Aufgaben, Rechten und Pflichten des Ausschusses sowie der Verteilung der Sitze auf die Personalkategorien.
 
 # F. Rechtspflege
 
@@ -195,15 +226,15 @@ Die Leiterinnen und Leiter der Kliniken, medizinischen Fachbereiche und der Funk
 
 <sup>1</sup> Der Spitalrat ist Rekursinstanz für Rekurse gegen
 
-- a. Anordnungen der Spitaldirektion,
-- b. Rekursentscheide der Spitaldirektion, sofern der Weiterzug an das Verwaltungsgericht ausgeschlossen ist,
+- a. Anordnungen der Geschäftsleitung[^5],
+- b. Rekursentscheide der Geschäftsleitung[^5], sofern der Weiterzug an das Verwaltungsgericht ausgeschlossen ist,
 - c. Anordnungen, die Organe, Organisationseinheiten oder Personen gestützt auf eine Kompetenzdelegation des Spitalrates im eigenen Namen getroffen haben.
 
-<sup>2</sup> Die Spitaldirektion ist Rekursinstanz für Rekurse gegen alle übrigen Anordnungen ausser jenen des Spitalrates.
+<sup>2</sup> Die Geschäftsleitung[^5] ist Rekursinstanz für Rekurse gegen alle übrigen Anordnungen ausser jenen des Spitalrates.
 
 ###### § 18 b. Zuständigkeiten des Vorsitzes
 
-<sup>1</sup> Die Präsidentin oder der Präsident des Spitalrates bzw. die Spitaldirektorin oder der Spitaldirektor ist in Rekursverfahren vor diesen Organen abschliessend zuständig zum Entscheid über:
+<sup>1</sup> Die Präsidentin oder der Präsident des Spitalrates bzw. die oder der Vorsitzende der Geschäftsleitung[^5] ist in Rekursverfahren vor diesen Organen abschliessend zuständig zum Entscheid über:
 
 - a. vorsorgliche und superprovisorische Massnahmen,
 - b. den Entzug und die Wiederherstellung der aufschiebenden Wirkung,
@@ -211,13 +242,13 @@ Die Leiterinnen und Leiter der Kliniken, medizinischen Fachbereiche und der Funk
 - d. die Festsetzung der Entschädigung des unentgeltlichen Rechtsbeistandes,
 - e. Rekurse, wenn allein über das Gesuch um Zusprechung einer Parteientschädigung zu entscheiden ist.
 
-<sup>2</sup> Die Präsidentin oder der Präsident bzw. die Spitaldirektorin oder der Spitaldirektor vertritt den Spitalrat bzw. die Spitaldirektion in Rechtsmittelverfahren gegen Entscheide dieser Organe.
+<sup>2</sup> Die Präsidentin oder der Präsident bzw. die oder der Vorsitzende der Geschäftsleitung[^5] vertritt den Spitalrat bzw. die Geschäftsleitung[^5] in Rechtsmittelverfahren gegen Entscheide dieser Organe.
 
 # G. Schluss- und Übergangsbestimmungen
 
 ###### § 19 Inkrafttreten
 
-Dieses Statut tritt am ersten Tag des zweiten Monats nach seiner Genehmigung durch den Regierungsrat[^9] in Kraft[^10].
+Dieses Statut tritt am ersten Tag des zweiten Monats nach seiner Genehmigung durch den Regierungsrat[^12] in Kraft[^13].
 
 ###### § 20 Übergangsbestimmung
 
@@ -226,10 +257,14 @@ Bis zum Erlass neuer Regelungen gelten die bestehenden Erlasse wie Reglemente un
 [^1]: OS 65, 494; Begründung siehe ABl 2010, 1623.
 [^2]: LS 813.16.
 [^3]: LS 413.51.
-[^4]: LS 813.163.
-[^5]: LS 813.162.
-[^6]: LS 175.2.
-[^7]: LS 813.14.
-[^8]: LS 170.1.
-[^9]: Vom Regierungsrat genehmigt am 14. Juli 2010.
-[^10]: Inkrafttreten: 1. September 2010.
+[^4]: Eingefügt durch B vom 14. Juli 2022 (OS 78, 144; ABl 2023-02-10). In Kraft seit 1. Mai 2023.
+[^5]: Fassung gemäss B vom 14. Juli 2022 (OS 78, 144; ABl 2023-02-10). In Kraft seit 1. Mai 2023.
+[^6]: LS 813.163.
+[^7]: LS 813.162.
+[^8]: LS 813.161.
+[^9]: LS 813.165.
+[^10]: LS 175.2.
+[^11]: LS 170.1.
+[^12]: Vom Regierungsrat genehmigt am 14. Juli 2010.
+[^13]: Inkrafttreten: 1. September 2010.
+[^14]: LS 813.14.
