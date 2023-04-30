@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "700.11"
 title: "Verordnung zum Polizeigesetz"
 lang: "de"
-version: "2022-04-01"
-source: "https://www.lexfind.ch/tolv/227295/de"
+version: "2023-05-01"
+source: "https://www.lexfind.ch/tolv/237634/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3630"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 zum Polizeigesetz
-Vom 9. Februar 1999 (Stand 1. April 2022)
+Vom 9. Februar 1999 (Stand 1. Mai 2023)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841), *
@@ -172,7 +172,7 @@ GS 33.0605
 4
 
 Die Gebühr für die Ordnungsbussenkurse richtet sich nach der Verordnung
-über die Gebühren der Polizei Basel-Landschaft 6).
+über die Gebühren der Polizei Basel-Landschaft6).
 3
 
 § 6c *
@@ -536,14 +536,14 @@ Aufhebung bisherigen Rechts
 1
 Folgende Bestimmungen werden aufgehoben:
 a.
-Dienstordnung der Polizei Basel-Landschaft vom 18. Januar 1994 8),
+Dienstordnung der Polizei Basel-Landschaft vom 18. Januar 19948),
 b.
-Dienstreglement der Polizei Basel-Landschaft vom 1. November 1994 9),
+Dienstreglement der Polizei Basel-Landschaft vom 1. November 19949),
 c.
 Verordnung über Zuständigkeitsbereiche der Kantons- und der Ortspolizei vom 13. November 197810),
 d.
 Regierungsratsverordnung über die Übertragung von Aufgaben der
-Kantonspolizei an die Gemeinden vom 19. Dezember 1978 11),
+Kantonspolizei an die Gemeinden vom 19. Dezember 197811),
 e.
 Regierungsratsverordnung über die Entschädigung der Polizeihundeführer vom 20. Oktober 198112),
 f.
@@ -1987,14 +1987,14 @@ Verkehrs im Ordnungsbussenverfahren (§ 7 Bst. a Polizeigesetz)"
 
 01.09.2019
 
-§ 6c Abs. 4, Tabelle, "Langenbruck" / "Kontrolle des ruhenden
-Verkehrs im Ordnungsbussenverfahren (§ 7 Bst. a Polizeigesetz)"
+§ 6c Abs. 4, Tabelle, "Langenbruck" / "Kontrolle des ruhenden Verkehrs im Ordnungsbussenverfahren (§ 7 Bst. a Polizeigesetz)"
 
 10.03.2020
 
 01.04.2020
 
-§ 6c Abs. 4, Tabelle, "Brislach" / "Kontrolle des ruhenden Verkehrs im Ordnungsbussenverfahren (§ 7 Bst. a Polizeigesetz)"
+§ 6c Abs. 4, Tabelle, "Brislach" / "Kontrolle des ruhenden
+Verkehrs im Ordnungsbussenverfahren (§ 7 Bst. a Polizeigesetz)"
 
 15.03.2022
 
@@ -2135,6 +2135,16 @@ Anhang 1
 eingefügt
 
 GS 2022.036
+
+28.03.2023
+
+01.05.2023
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2023.026
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -2802,7 +2812,7 @@ aufgehoben
 
 GS 2022.036
 
-§ 6c Abs. 4, Tabelle, "Brislach" / "Kontrolle des ruhenden Ver-
+§ 6c Abs. 4, Tabelle, "Brislach" / "Kontrolle des ruhenden
 
 10.03.2020
 
@@ -2886,30 +2896,9 @@ geändert
 
 GS 2014.107
 
-§ 7 Abs. 2
-
-28.10.2014
-
-01.01.2015
-
-geändert
-
-GS 2014.107
-
-§8
-
-28.10.2014
-
-01.01.2015
-
-Titel geändert
-
-GS 2014.107
-
-kehrs im Ordnungsbussenverfahren (§ 7 Bst. a Polizeigesetz)"
-§ 6c Abs. 4, Tabelle, "Diegten" / "Kontrolle des ruhenden Verkehrs im Ordnungsbussenverfahren (§ 7 Bst. a Polizeigesetz)"
-§ 6c Abs. 4, Tabelle, "Langenbruck" / "Kontrolle des ruhenden
 Verkehrs im Ordnungsbussenverfahren (§ 7 Bst. a Polizeigesetz)"
+§ 6c Abs. 4, Tabelle, "Diegten" / "Kontrolle des ruhenden Verkehrs im Ordnungsbussenverfahren (§ 7 Bst. a Polizeigesetz)"
+§ 6c Abs. 4, Tabelle, "Langenbruck" / "Kontrolle des ruhenden Verkehrs im Ordnungsbussenverfahren (§ 7 Bst. a Polizeigesetz)"
 § 6c Abs. 4, Tabelle, "Niederdorf" / "Kontrolle des ruhenden
 Verkehrs im Ordnungsbussenverfahren (§ 7 Bst. a Polizeigesetz)"
 
@@ -2929,6 +2918,26 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 7 Abs. 2
+
+28.10.2014
+
+01.01.2015
+
+geändert
+
+GS 2014.107
+
+§8
+
+28.10.2014
+
+01.01.2015
+
+Titel geändert
+
+GS 2014.107
 
 § 8 Abs. 1
 
@@ -3310,6 +3319,25 @@ Titel geändert
 
 GS 2014.107
 
+gung
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0605
+
+700.11
+
+18
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 29 Abs. 1
 
 28.10.2014
@@ -3329,25 +3357,6 @@ GS 2014.107
 geändert
 
 GS 35.1119
-
-gung
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0605
-
-700.11
-
-18
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 29 Abs. 2
 
@@ -3709,23 +3718,24 @@ eingefügt
 
 GS 2022.036
 
+Anhang 1
+
+28.03.2023
+
+01.05.2023
+
+Inhalt geändert
+
+GS 2023.026
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0605
 
-SGS 700.11
+SGS 700.11 - 01.05.2023
 Anhang 1: Zuständigkeiten der Gemeinden gemäss § 6c
 § 7 Abs. 1 Bst. a Polizeigesetz
 § 7 Abs. 1 Bst. b Polizeigesetz
-
-Liestal
-
-Laufen
-
-Arlesheim
-
-Bezirk
-
 § 7f ff. Polizeigesetz
 
 Kontrolle des ruhenden Verkehrs im Ordnungsbussenverfahren
@@ -3734,6 +3744,14 @@ Anhaltung der Fahrzeuge im Ordnungsbussenverfahren
 Führung einer Gemeindepolizei inklusive Kontrolle des ruhenden
 und fahrenden Verkehrs (Gemeindepolizeien können Fahrzeuge
 auch anhalten) sowie Ausstellen von Cannabis-Ordnungsbussen
+
+Liestal
+
+Laufen
+
+Arlesheim
+
+Bezirk
 
 Kompetenz
 Gemeinde
@@ -3911,17 +3929,12 @@ NEIN
 NEIN
 NEIN
 
-SGS 700.11
+1/2
+
+SGS 700.11 - 01.05.2023
 Anhang 1: Zuständigkeiten der Gemeinden gemäss § 6c
 § 7 Abs. 1 Bst. a Polizeigesetz
 § 7 Abs. 1 Bst. b Polizeigesetz
-
-Waldenburg
-
-Sissach
-
-Bezirk
-
 § 7f ff. Polizeigesetz
 
 Kontrolle des ruhenden Verkehrs im Ordnungsbussenverfahren
@@ -3930,6 +3943,12 @@ Anhaltung der Fahrzeuge im Ordnungsbussenverfahren
 Führung einer Gemeindepolizei inklusive Kontrolle des ruhenden
 und fahrenden Verkehrs (Gemeindepolizeien können Fahrzeuge
 auch anhalten) sowie Ausstellen von Cannabis-Ordnungsbussen
+
+Waldenburg
+
+Sissach
+
+Bezirk
 
 Kompetenz
 Gemeinde
@@ -3984,7 +4003,7 @@ NEIN
 NEIN
 NEIN
 NEIN
-NEIN
+JA
 NEIN
 NEIN
 JA
@@ -4114,3 +4133,5 @@ NEIN
 NEIN
 NEIN
 NEIN
+
+2/2
