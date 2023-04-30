@@ -3,341 +3,214 @@ jurisdiction: "NE"
 number: "916.420.2"
 title: "Règlement concernant les équipes d'intervention en cas d'épizooties hautement contagieuses"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/226273/fr"
+version: "2023-05-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/916.420.2.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11935"
-format: "pdf"
+format: "portal-html"
 ---
 
-916.420.2
-18
-décembre
-1996
+18 décembre 1996
 
-Règlement
-concernant les équipes d'intervention
+Règlement concernant les équipes d'intervention
+
 en cas d'épizooties hautement contagieuses
 
-Etat au
-1er août 2013
+[^1]
+
+Etat au 1<sup>er</sup> mai 2023
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur les épizooties (LFE), du 1er juillet 19661);
-vu l'ordonnance sur les épizooties (OFE), du 27 juin 19952);
+
+vu la loi sur les épizooties (LFE), du 1<sup>er</sup> juillet 1966[^2];
+
+vu l'ordonnance sur les épizooties (OFE), du 27 juin 1995[^3];
+
 vu le préavis du vétérinaire cantonal;
-sur la proposition du conseiller d'Etat, chef du Département de l'économie
-publique,
+
+sur la proposition du conseiller d'Etat, chef du Département de l'économie publique,
+
 arrête:
 
-CHAPITRE PREMIER
-But
-But
+# CHAPITRE PREMIER But
 
-Article premier Le présent arrêté règle les modalités de l'organisation et de
-l'indemnisation des membres des équipes d'intervention en cas d'épizooties
-hautement contagieuse.
+###### Article premier But
 
-CHAPITRE 2
-Organisation
-Département
+Le présent arrêté règle les modalités de l'organisation et de l'indemnisation des membres des équipes d'intervention en cas d'épizooties hautement contagieuse.
 
-Art. 23) Le Département du développement territorial et de l'environnement
-(ci-après: le département) est l'autorité de surveillance des équipes
-d'intervention.
+# CHAPITRE 2 Organisation
 
-Vétérinaire
-cantonal
+###### Art. 2[^4] Département
 
-Art. 3 Les équipes d'intervention sont placées sous la direction du vétérinaire
-cantonal.
+Le Département du développement territorial et de l'environnement (ci-après: le département) est l'autorité de surveillance des équipes d'intervention.
 
-Equipes
-d'intervention
-1. Nombre
+###### Art. 3 Vétérinaire cantonal
 
-Art. 4
-pied.
+Les équipes d'intervention sont placées sous la direction du vétérinaire cantonal.
 
-1
+###### Art. 4[^5] Equipes d'intervention – 1. Nombre
 
-Pour l'ensemble du canton, deux équipes d'intervention sont mises sur
+<sup>1</sup> Pour l'ensemble du canton, une équipe d'intervention est mise sur pied.
 
-2
+<sup>2</sup> En cas de besoin, il peut être fait appel à des équipes d'autres cantons.
 
-En cas de besoin, il peut être fait appel à des équipes d'autres cantons.
+<sup>3</sup> Les membres de l’équipe cantonale sont désignés par le vétérinaire cantonal.
 
-2. Membres
+###### Art. 5[^6] 2. Membres
 
-Art. 54) 1Les membres des équipes peuvent remplir leurs fonctions dès l'âge
-de 18 ans et jusqu'à l'âge de 65 ans révolus pour autant que leur forme
-physique et leur santé le permettent.
-FO 1996 No 97
-1) RS 916.40
-2) RS 916.401
-3) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-(FO 2013 N° 31), avec effet au 1er août 2013.
-4) Teneur selon A du 17 novembre 2010 (FO 2010 N° 46) avec effet au 1 er janvier 2011
+<sup>1</sup> Les membres des équipes peuvent remplir leurs fonctions dès l'âge de 18 ans et jusqu'à l'âge de 65 ans révolus pour autant que leur forme physique et leur santé le permettent.
 
-1
+<sup>2</sup> *Abrogé*.
 
-916.420.2
-2
+<sup>3</sup> Les membres de l’équipe cantonale sont désignés par le vétérinaire cantonal.
 
-Ils doivent être domiciliés dans le canton.
+<sup>4</sup> Dans le but de maintenir l'effectif minimal requis pour le canton, le chef du département peut désigner d'office des membres parmi les catégories de métiers adéquates (bouchers, équarrisseurs, ouvriers d'abattoirs, etc.).
 
-3
+<sup>5</sup> Les membres des équipes d'intervention peuvent être libérés de leurs fonctions par le chef du département, moyennant demande écrite, dûment motivée et adressée au moins 3 mois à l'avance au service de la consommation et des affaires vétérinaires (ci-après: le service).
 
-Les membres de ces équipes sont désignés par le chef du département.
+<sup>6</sup> Tout membre d'équipe ne donnant pas satisfaction peut être démis de ses fonctions, sans préavis, par le chef du département.
 
-4
+###### Art. 6[^7] 3. Composition
 
-Dans le but de maintenir l'effectif minimal requis pour le canton, le chef du
-département peut désigner d'office des membres parmi les catégories de
-métiers adéquates (bouchers, équarrisseurs, ouvriers d'abattoirs, etc.).
-5
+<sup>1</sup> En général, l’équipe comporte au minimum 14 personnes, soit:
 
-Les membres des équipes d'intervention peuvent être libérés de leurs
-fonctions par le chef du département, moyennant demande écrite, dûment
-motivée et adressée au moins 3 mois à l'avance au service de la
-consommation et des affaires vétérinaires (ci-après: le service).
-6
+- 1 chef d'équipe;
+- 1 vétérinaire officiel;
+- 4 personnes habituées à la mise à mort d'animaux;
+- 4 aides habitués à la conduite du bétail;
+- 2 personnes chargées de la gestion du matériel d’intervention;
+- 2 spécialistes de la désinfection.
 
-Tout membre d'équipe ne donnant pas satisfaction peut être démis de ses
-fonctions, sans préavis, par le chef du département.
-3. Composition
+<sup>2</sup> Le vétérinaire cantonal désigne les chefs d'équipe et leurs suppléants parmi les membres des équipes désignés conformément à l'article 5.
 
-Art. 6
-–
-–
-–
-–
+<sup>3</sup> En cas d'intervention, le vétérinaire cantonal peut en outre faire appel à des auxiliaires. Ils sont fournis:
 
-1
+- par le détenteur des animaux et son personnel éventuel;
+- à défaut, par la collectivité publique compétente.
 
-En général, chaque équipe comporte au minimum 10 personnes, soit:
+###### Art. 7[^8] Equipement
 
-1 chef d'équipe;
-1 vétérinaire officiel;
-4 personnes habituées à la mise à mort d'animaux;
-4 aides habitués à la conduite du bétail.
+<sup>1</sup> Le service est chargé d'acquérir l'équipement d'intervention, conformément aux directives de l’Office de la sécurité alimentaire et des affaires vétérinaires.
 
-2
+<sup>2</sup> Le service peut collaborer avec d'autres cantons pour un achat groupé de l'équipement susmentionné.
 
-Le vétérinaire cantonal désigne les chefs d'équipe et leurs suppléants parmi
-les membres des équipes désignés conformément à l'article 5.
-3
+# CHAPITRE 3 Compétences
 
-En cas d'intervention, le vétérinaire cantonal peut en outre faire appel à des
-auxiliaires. Ils sont fournis:
-– par le détenteur des animaux et son personnel éventuel;
-– à défaut, par la collectivité publique compétente.
-Equipement
+###### Art. 8 Fondements
 
-Art. 7 1Le service est chargé d'acquérir l'équipement
-conformément aux directives de l'Office vétérinaire fédéral.
+En cas d'épizootie hautement contagieuse, les tâches et compétences:
 
-d'intervention,
+- du vétérinaire cantonal;
+- des vétérinaires officiels;
+- des chefs d'équipe;
+- des autres membres de l'équipe d'intervention et
+- des auxiliaires
 
-2
+sont réglées, d'une part, par l'ordonnance sur les épizooties (OFE), du 27 juin 1995, et, d'autre part, par les directives émises par le service.
 
-Le service peut collaborer avec d'autres cantons pour un achat groupé de
-l'équipement susmentionné.
+# CHAPITRE 4 Formation
 
-CHAPITRE 3
-Compétences
-Fondements
+###### Art. 9 Organisation
 
-Art. 8 En cas d'épizootie hautement contagieuse, les tâches et compétences:
-–
-–
-–
-–
-–
+<sup>1</sup> Le vétérinaire cantonal organise, en collaboration avec les chefs d'équipe, des cours d'instruction et des exercices pratiques destinés aux membres des équipes d'intervention et aux vétérinaires officiels.
 
-du vétérinaire cantonal;
-des vétérinaires officiels;
-des chefs d'équipe;
-des autres membres de l'équipe d'intervention et
-des auxiliaires
+<sup>2</sup> Il peut collaborer avec les services vétérinaires d'autres cantons.
 
-sont réglées, d'une part, par l'ordonnance sur les épizooties (OFE), du 27 juin
-1995, et, d'autre part, par les directives émises par le service.
+###### Art. 10 Participation
 
-CHAPITRE 4
-Formation
-Organisation
+<sup>1</sup> La participation aux cours et aux exercices est obligatoire.
 
-2
+<sup>2</sup> Les participants sont indemnisés conformément aux articles 15 à 19 du présent arrêté.
 
-Art. 9 1Le vétérinaire cantonal organise, en collaboration avec les chefs
-d'équipe, des cours d'instruction et des exercices pratiques destinés aux
-membres des équipes d'intervention et aux vétérinaires officiels.
+###### Art. 11 Nature
 
-916.420.2
-2
+<sup>1</sup> Sont notamment mis sur pied des démonstrations et des entraînements au maniement des différents accessoires de l'équipement d'intervention.
 
-Il peut collaborer avec les services vétérinaires d'autres cantons.
+<sup>2</sup> En outre, des instructions sont données sur l'entretien de l'équipement et sur les mesures à prendre en cas d'épizootie hautement contagieuses (intervention proprement dite dans l'exploitation contaminée).
 
-Participation
+###### Art. 12 Frais
 
-Art. 10
+Les frais occasionnés par la formation des membres de l'équipe d'intervention sont supportés par l'Etat.
 
-1
+# CHAPITRE 5 Mobilisation
 
-La participation aux cours et aux exercices est obligatoire.
+###### Art. 13 En cas d'épizootie et d'exercices pratiques
 
-2
+<sup>1</sup> En cas d'épizootie hautement contagieuse, les membres des équipes d'intervention doivent être immédiatement mobilisables, sur ordre du vétérinaire cantonal, et se tenir à la disposition de ce dernier, sauf en cas de maladie, accident ou autre empêchement majeur.
 
-Les participants sont indemnisés conformément aux articles 15 à 19 du
-présent arrêté.
-Nature
+<sup>2</sup> Les dispositions ci-dessus s'appliquent également aux exercices pratiques lors de la formation selon le chapitre 4.
 
-Art. 11 1Sont notamment mis sur pied des démonstrations et des
-entraînements au maniement des différents accessoires de l'équipement
-d'intervention.
-2
+<sup>3</sup> Les employeurs des membres des équipes d'intervention ne peuvent pas s'opposer à la mobilisation de ces derniers, sauf pour raison de force majeure.
 
-En outre, des instructions sont données sur l'entretien de l'équipement et sur
-les mesures à prendre en cas d'épizootie hautement contagieuses
-(intervention proprement dite dans l'exploitation contaminée).
-Frais
+# CHAPITRE 6 Intervention
 
-Art. 12 Les frais occasionnés par la formation des membres de l'équipe
-d'intervention sont supportés par l'Etat.
+###### Art. 14 Instructions
 
-CHAPITRE 5
-Mobilisation
-En cas d'épizootie
-et d'exercices
-pratiques
+<sup>1</sup> Le service édicte des instructions concernant l'intervention.
 
-Art. 13 1En cas d'épizootie hautement contagieuse, les membres des équipes
-d'intervention doivent être immédiatement mobilisables, sur ordre du
-vétérinaire cantonal, et se tenir à la disposition de ce dernier, sauf en cas de
-maladie, accident ou autre empêchement majeur.
-2
+<sup>2</sup> Toute personne ayant participé à une intervention contre une épizootie hautement contagieuse ne doit avoir aucun contact avec des exploitations possédant des espèces réceptives pendant les 3 jours qui suivent l'intervention.
 
-Les dispositions ci-dessus s'appliquent également aux exercices pratiques
-lors de la formation selon le chapitre 4.
-3
+# CHAPITRE 7 Indemnisation
 
-Les employeurs des membres des équipes d'intervention ne peuvent pas
-s'opposer à la mobilisation de ces derniers, sauf pour raison de force majeure.
+###### Art. 15[^9] En général
 
-CHAPITRE 6
-Intervention
-Instructions
+Les membres de l'équipe d'intervention sont indemnisés comme suit:
 
-Art. 14
+- 1. Vacations pour les travaux indemnisés en fonction du temps:
 
-1
+| – chef d'équipe ...................................................... | Fr. | 65.– / par heure |
+|---|---|---|
+| – autres membres de l'équipe ............................... | Fr. | 35.– / par heure |
+| – auxiliaires ............................................................ | Fr. | 25.– / par heure |
 
-Le service édicte des instructions concernant l'intervention.
+- 2. Cours de formation et exercices:
 
-2
+| – par journée ..................................................................... | Fr. | 150.– |
+|---|---|---|
+| – par demi-journée ............................................................ | Fr. | 100.– |
 
-Toute personne ayant participé à une intervention contre une épizootie
-hautement contagieuse ne doit avoir aucun contact avec des exploitations
-possédant des espèces réceptives pendant les 3 jours qui suivent
-l'intervention.
+  y compris frais de déplacement.
 
-CHAPITRE 7
-Indemnisation
-En général
+###### Art. 16[^10] Vétérinaire officiel
 
-Art. 155) Les membres de l'équipe d'intervention sont indemnisés comme suit:
-1. Vacations pour les travaux indemnisés en fonction du temps:
-– chef d'équipe ....................................................
-– autres membres de l'équipe ..............................
-– auxiliaires .........................................................
+Le vétérinaire officiel requis en cas d'épizootie hautement contagieuse est rémunéré conformément à l'arrêté fixant le tarif des indemnités versées aux vétérinaires officiels, du 14 décembre 2016[^11].
 
-5)
+###### Art. 17[^12] Perte de gain
 
-Fr.
-Fr.
-Fr.
+Les employeurs des membres salariés de l'équipe d'intervention ainsi que les membres indépendants peuvent adresser une demande d'indemnité compensatoire au service, qui en arrêtera le montant en appliquant par analogie la loi fédérale sur les allocations pour perte de gain en cas de service et de maternité (LAPG), du 25 septembre 1952[^13].
 
-65.– / par heure
-35.– / par heure
-25.– / par heure
+###### Art. 18[^14] Absence de rémunération
 
-Teneur selon A du 17 novembre 2010 (FO 2010 N° 46) avec effet au 1 er janvier 2011
+<sup>1</sup> Le détenteur des animaux sous séquestre, son personnel et le personnel mis à disposition par la collectivité publique concernée ne sont pas rémunérés pour leur aide.
 
-3
+<sup>2</sup> Les titulaires de fonction publique ne sont pas rémunérés spécialement pour leurs prestations dans le cadre d'une intervention ou lors des cours de formation.
 
-916.420.2
-2. Cours de formation et exercices:
-– par journée ..................................................................
-– par demi-journée .........................................................
+###### Art. 19 Indemnité de déplacement
 
-Fr.
-Fr.
+Dans le cadre d'une intervention, une indemnité de déplacement est octroyée aux membres de l'équipe d'intervention et aux auxiliaires, selon le même tarif que les titulaires de fonctions publiques.
 
-150.–
-100.–
+# CHAPITRE 8 Dispositions diverses et finales
 
-y compris frais de déplacement.
-Vétérinaire officiel
+###### Art. 20 Exécution
 
-Art. 16 Le vétérinaire officiel requis en cas d'épizootie hautement contagieuse
-est rémunéré conformément à l'arrêté fixant le tarif des indemnités versées aux
-vétérinaires requis pour la lutte contre les épizooties, du 4 mars 19916).
+Le vétérinaire cantonal est autorisé à prendre d'urgence les mesures qu'il jugera utiles, en vue de l'exécution du présent arrêté.
 
-Perte de gain
+###### Art. 21 Entrée en vigueur
 
-Art. 177) Les employeurs des membres salariés de l'équipe d'intervention
-ainsi que les membres indépendants peuvent adresser une demande
-d'indemnité compensatoire au service, qui en arrêtera le montant en appliquant
-par analogie la loi fédérale sur les allocations pour perte de gain en cas de
-service et de maternité (LAPG), du 25 septembre 19528).
+<sup>1</sup> Le présent arrêté entre en vigueur immédiatement.
 
-Absence de
-rémunération
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-Art. 189) 1Le détenteur des animaux sous séquestre, son personnel et le
-personnel mis à disposition par la collectivité publique concernée ne sont pas
-rémunérés pour leur aide.
-2
-
-Les titulaires de fonction publique ne sont pas rémunérés spécialement pour
-leurs prestations dans le cadre d'une intervention ou lors des cours de
-formation.
-Indemnité de
-déplacement
-
-Art. 19 Dans le cadre d'une intervention, une indemnité de déplacement est
-octroyée aux membres de l'équipe d'intervention et aux auxiliaires, selon le
-même tarif que les titulaires de fonctions publiques.
-
-CHAPITRE 8
-Dispositions diverses et finales
-Exécution
-
-Art. 20 Le vétérinaire cantonal est autorisé à prendre d'urgence les mesures
-qu'il jugera utiles, en vue de l'exécution du présent arrêté.
-
-Entrée en vigueur
-
-Art. 21
-
-1
-
-Le présent arrêté entre en vigueur immédiatement.
-
-2
-
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
-
-6)
-7)
-8)
-9)
-
-4
-
-RSN 916.421.32; actuellement A du 21 octobre 1998 (FO 1998 N° 82)
-Teneur selon A du 17 novembre 2010 (FO 2010 N° 46) avec effet au 1 er janvier 2011
-RS 834.1
-Teneur selon A du 17 novembre 2010 (FO 2010 N° 46) avec effet au 1 er janvier 2011
+[^1]: FO 1996 No 97
+[^2]: RS 916.40
+[^3]: RS 916.401
+[^4]: La désignation du département a été adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au 1<sup>er</sup> août 2013.
+[^5]: Teneur selon A du 27 mars 2023 (FO 2023 N° 13) avec effet au 1<sup>er</sup> mai 2023
+[^6]: Teneur selon A du 17 novembre 2010 (FO 2010 N° 46) avec effet au 1<sup>er</sup> janvier 2011 et A du 27 mars 2023 (FO 2023 N° 13) avec effet au 1<sup>er</sup> mai 2023
+[^7]: Teneur selon A du 27 mars 2023 (FO 2023 N° 13) avec effet au 1<sup>er</sup> mai 2023
+[^8]: Teneur selon A du 27 mars 2023 (FO 2023 N° 13) avec effet au 1<sup>er</sup> mai 2023
+[^9]: Teneur selon A du 17 novembre 2010 (FO 2010 N° 46) avec effet au 1<sup>er</sup> janvier 2011
+[^10]: Teneur selon A du 27 mars 2023 (FO 2023 N° 13) avec effet au 1<sup>er</sup> mai 2023
+[^11]: RSN 916.421.32
+[^12]: Teneur selon A du 17 novembre 2010 (FO 2010 N° 46) avec effet au 1<sup>er</sup> janvier 2011
+[^13]: RS 834.1
+[^14]: Teneur selon A du 17 novembre 2010 (FO 2010 N° 46) avec effet au 1<sup>er</sup> janvier 2011
