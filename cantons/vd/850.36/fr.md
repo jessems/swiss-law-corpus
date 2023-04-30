@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "850.36"
 title: "LOI sur le recouvrement et les avances sur pensions alimentaires"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/212375/fr"
+version: "2023-05-01"
+source: "https://www.lexfind.ch/tolv/230242/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18944"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2013 (Actuelle)
-Document généré le : 01.01.2022
+Entrée en vigueur dès le 01.05.2023 (Actuelle)
+Document généré le : 09.05.2023
 
 LOI
 850.36
@@ -27,65 +27,99 @@ Chapitre I
 Art. 1
 
 Dispositions générales
-But 2
+But 2, 6
 
-1 La présente loi règle l'action de l'Etat en matière d'aide au recouvrement des pensions alimentaires
+1 La présente loi règle l'action de l'Etat en matière d'aide au recouvrement des créances découlant du
 
-découlant du droit de la famille et d'avances sur celles-ci. Elle s'applique par analogie en cas de
-partenariat enregistré.
+droit de la famille et d'avances sur celles-ci. Elle s'applique par analogie en cas de partenariat
+enregistré.
 
 Art. 2
 
-Autorité compétente
+Autorité compétente 6
 
-1 Le département chargé des affaires sociales (ci-après : le département)[B], Service de prévoyance et
+1 Le département chargé des affaires sociales[B] (ci-après : le département), par son service chargé du
 
-d'aide sociales (ci-après : le service)[B] est l'autorité cantonale compétente au sens des articles 131, 290
-et 293 du Code civil suisse (ci-après : CCS) [A] .
+recouvrement et des avances sur pensions alimentaires (ci-après : le service), est l'autorité cantonale
+compétente au sens des articles 131, 290 et 293 du Code civil suisse[A] (ci-après : CCS) et de l'article 2,
+alinéa 2 de l'Ordonnance sur l'aide au recouvrement[C] (ci-après : OAiR).
 [A] Code civil suisse du 10 décembre 1907, RS 210
-[B] Voir l'organigramme de l'Etat de Vaud
+[B]
+
+Voir l'organigramme de l'Etat de Vaud
+[C] Ordonnance du 06.12.2019 sur l’aide au recouvrement des créances d’entretien du droit de la
+
+famille, RS 211.214.32
 
 Art. 3
 
-Représentation
+Représentation 6
 
-1 Le service peut agir en justice, au nom de l'Etat, dans tous les cas d'application des articles 5, 6, 8 et
+1 Le service peut agir en justice, au nom de l'Etat, dans tous les cas nécessaires à l'application de la
 
-11 de la présente loi.
+présente loi.
 
 2
+6
 
 Modifié par la loi du 19.12.2006 entrée en vigueur le 01.01.2007
+Modifié par la loi du 22.11.2022 entrée en vigueur le 01.05.2023
 
 1
 
 Art. 4
 
-Définition
+Définitions 6
 
-1 Par pensions alimentaires on entend les obligations pécuniaires d'entretien fondées sur le droit du
+1 Par créance découlant du droit de la famille, on entend les contributions d'entretien et les allocations
 
-divorce et de la filiation fixées dans des jugements civils définitifs et exécutoires, des ordonnances de
-mesures protectrices de l'union conjugale, des ordonnances de mesures provisoires et des
-conventions alimentaires ratifiées.
+familiales.
+
+2 Par contribution d'entretien, on entend les obligations pécuniaires d'entretien fondées sur le droit du
+
+mariage, du divorce et de la filiation, fixées dans des jugements civils définitifs et exécutoires, des
+ordonnances de mesures protectrices de l'union conjugale exécutoires, des ordonnances de mesures
+provisoires exécutoires, des conventions alimentaires ratifiées et des conventions alimentaires
+relatives à des enfants majeurs.
+3 Par allocations familiales, on entend des prestations en espèces légales, réglementaires et
+
+contractuelles destinées à compenser partiellement la charge financière représentée par un ou
+plusieurs enfants. Elles comprennent les allocations pour enfant et les allocations de formation
+professionnelle, ainsi que les allocations de naissance et d'adoption.
+4 Par requérant, on entend soit la personne créancière soit son représentant légal.
 
 Art. 5
 
-Bénéficiaires
+Bénéficiaires 6
 
-1 L'ayant droit à des pensions alimentaires (ci-après : créancier d'aliments) enfant ou adulte, domicilié
+1 Peut demander au service une aide appropriée, sous réserve des conditions complémentaires prévues
 
-dans le canton de Vaud, qui ne reçoit pas ou qui reçoit irrégulièrement la prestation qui lui est due, peut
-demander au service une aide appropriée.
+par la présente loi, la personne titulaire d'une créance objet de l'aide au recouvrement selon l'OAiR[C] qui
+:
+a.
+
+est domiciliée dans le canton de Vaud et dispose d'un titre de séjour valable ;
+
+b.
+
+ne reçoit pas intégralement, régulièrement ou à temps les prestations qui lui sont dues.
+
+2 La date du dépôt de la demande détermine celle du début de l'aide au recouvrement.
+
+[C] Ordonnance du 06.12.2019 sur l’aide au recouvrement des créances d’entretien du droit de la
+
+famille, RS 211.214.32
 
 Chapitre II
 Art. 6
 
 Régimes d'aide
 
-Prestations
+Prestations 6
 
 1 Le service aide les requérants selon les circonstances :
+
+6
 
 -
 
@@ -93,26 +127,52 @@ en les renseignant sur leurs droits et sur les démarches à effectuer pour les 
 
 -
 
-en leur proposant l'intervention d'un médiateur indépendant de l'administration cantonale;
+en leur proposant l'intervention d'un médiateur indépendant de l'administration cantonale ;
 
 -
 
-en se chargeant, en vertu d'un mandat, d'encaisser les pensions échues et/ou à venir;
+en se chargeant, en vertu d'un mandat, d'encaisser les contributions d'entretien échues et/ou à venir
+;
 
 -
 
-en leur accordant, moyennant cession de leurs droits, des avances sur les pensions futures et en
-recouvrant les pensions échues.
+en leur accordant, moyennant cession de leurs droits, des avances sur les contributions futures et en
+recouvrant les contributions échues ;
+
+-
+
+en les soutenant dans la préparation de la demande de versement des allocations familiales ;
+
+Modifié par la loi du 22.11.2022 entrée en vigueur le 01.05.2023
+
+2
+
+-
+
+en organisant et en finançant la traduction des titres d'entretien.
+
+Art. 6a
+
+Cessation des prestations 6
+
+1 La cessation de l'aide au recouvrement est régie par l'OAiR[C].
+2 Lorsque le droit à la contribution d'entretien est incertain, le service peut refuser ou suspendre le droit
+
+au recouvrement.
+
+[C] Ordonnance du 06.12.2019 sur l’aide au recouvrement des créances d’entretien du droit de la
+
+famille, RS 211.214.32
 
 Art. 7
 
-Médiation
+Médiation 6
 
-1 Le service peut, avant d'introduire les démarches judiciaires utiles au recouvrement des pensions
+1 Le service peut, avant d'introduire les démarches judiciaires utiles au recouvrement des contributions
 
-alimentaires à l'encontre d'un débiteur défaillant, proposer aux parties une médiation par l'intermédiaire
-d'un service de médiation indépendant reconnu par lui. Il peut leur impartir un délai pour trouver un
-arrangement.
+d'entretien à l'encontre d'un débiteur défaillant ou en cours de procédure, proposer aux parties une
+médiation par l'intermédiaire d'un service de médiation indépendant reconnu par lui. Il peut leur impartir
+un délai pour trouver un arrangement.
 2 Les parties informent le service de l'aboutissement de la médiation et des termes de l'accord trouvé
 
 ou de son échec.
@@ -121,69 +181,102 @@ ou de son échec.
 
 Art. 8
 
-Aide au recouvrement, mandat
+Aide au recouvrement, mandat 6
 
-1 Le service agit en qualité de mandataire du requérant ou de son représentant légal pour les pensions
+1 Le service entreprend les démarches amiables ou judiciaires utiles à permettre l'encaissement des
 
-à venir et pour celles échues dans les six mois antérieurs à son intervention.
+prestations dues :
+a.
 
-2 Il entreprend toutes les démarches amiables ou judiciaires utiles en vue d'aboutir à l'encaissement
+à un enfant ;
 
-et/ou au recouvrement des prestations dues :
+b.
+
+à un adulte se trouvant dans une situation économique difficile, telle que définie par un règlement du
+Conseil d'Etat.
+
+1bis Il agit en qualité de mandataire de la personne créancière.
+2 ...
+
 -
 
-à un enfant;
+...
 
 -
 
-à un adulte se trouvant dans une situation économique difficile.
+...
 
-3 Le service verse au créancier d'aliments les montants recouvrés dans leur intégralité.
-
-2
+3 Il verse à la personne créancière les montants recouvrés dans leur intégralité.
 
 Art. 9
 
-Avances sur pensions alimentaires, cession
+Avances sur contributions d'entretien, cession 6
 
-1 L'Etat peut accorder au créancier d'aliments, enfant ou adulte, qui se trouve dans une situation
+1 L'Etat peut accorder à la personne créancière, qui se trouve dans une situation économique difficile,
 
-économique difficile, des avances totales ou partielles sur les pensions courantes. Un règlement du
-Conseil d'Etat [C] fixe les limites de fortune et de revenus en deçà desquelles les avances sont
-octroyées. Cette autorité détermine aussi les limites d'avances.
-2 L'octroi d'avances au créancier d'aliments est subordonné à la cession à l'Etat de ses droits sur la
+des avances totales ou partielles sur les contributions d'entretien courantes. Un règlement du Conseil
+d'Etat fixe les limites de fortune et de revenu en deçà desquelles les avances sont octroyées, ainsi que
+les limites d'avances.
 
-pension future.
+6
 
-3 Cette cession peut porter également sur les pensions échues dans les six mois antérieurs à l'acte de
+Modifié par la loi du 22.11.2022 entrée en vigueur le 01.05.2023
+
+3
+
+2 L'octroi d'avances à la personne créancière est subordonné à la cession à l'Etat de ses droits sur la
+
+contribution d'entretien future. L'Etat est subrogé au créancier jusqu'à concurrence des avances
+accordées.
+
+3 Cette cession peut porter également sur les contributions d'entretien échues antérieures à l'acte de
 
 cession.
 
 4 Les montants versés au titre d'avances ne sont pas remboursables par le bénéficiaire.
-5 L'Etat cessionnaire versera au créancier d'aliments tout montant récupéré qui excède ses avances à
+5 L'Etat cessionnaire verse à la personne créancière tout montant récupéré qui excède ses avances, à
 
-concurrence de la pension alimentaire courante.
+concurrence de la contribution d'entretien courante.
 
 6 Les requérants d'asile à l'entretien desquels les organismes d'aide spécialisés sont tenus de pourvoir
 
 ne peuvent bénéficier des avances.
 
-[C] Règlement du 30.11.2005 d'application de la loi du 10.02.2004 sur le recouvrement et les
+7 L'avance peut être refusée ou réduite lorsque :
 
-avances sur pensions alimentaires (BLV 850.36.1)
+a.
+
+le titre d'entretien fixe une contribution d'entretien manifestement sans rapport avec les facultés
+actuelles de la personne débitrice ;
+
+b.
+
+le service ne peut pas s'assurer que la contribution d'entretien soit encore due, ou
+
+c.
+
+il apparaît qu'une convention a été conclue dans le seul but d'obtenir une avance de l'Etat.
 
 Art. 9a
 
-Revenu déterminant 4
+Revenu déterminant 4, 6
 
 1 Pour l'attribution d'avances au sens de l'article 9, la loi sur l'harmonisation et la coordination de
 
-l'octroi des prestations sociales et d'aide à la formation et au logement cantonales vaudoises[D] est
-applicable en ce qui concerne le calcul du revenu déterminant, la composition de l'unité économique de
-référence et la hiérarchisation des prestations sociales.
+l'octroi des prestations sociales et d'aide à la formation et au logement cantonales vaudoises[D] (LHPS)
+est applicable en ce qui concerne le calcul du revenu déterminant, la composition de l'unité
+économique de référence et la hiérarchisation des prestations sociales.
 [D] Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et
 
 d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
+
+Art. 9b
+
+Cas de rigueur 6
+
+1 Le Conseil d'Etat peut prévoir des dérogations aux conditions d'octroi des prestations fixées par la
+
+présente loi, afin de tenir compte de situations particulièrement pénibles et dignes d'intérêt.
 
 Art. 10
 
@@ -193,103 +286,146 @@ Dépens
 
 l'Etat.
 
+Art. 10a
+
+Frais 6
+
+1 Lorsque des tiers interviennent ou fournissent des prestations en vue de l'exécution de contributions
+
+d'entretien, les frais sont mis à la charge de la personne débitrice.
+
+4
+6
+
+Modifié par la loi du 09.11.2010 entrée en vigueur le 01.01.2013
+Modifié par la loi du 22.11.2022 entrée en vigueur le 01.05.2023
+
+4
+
 Art. 11
 
-Poursuites pénales 1
+Poursuites pénales 1, 6
 
 1 Les autorités ayant qualité pour porter plainte pour violation d'une obligation d'entretien en vertu de
 
 l'article 217 du Code pénal[E] sont :
-
-4
-1
-
 a.
 
-le service en charge de la prévoyance et de l'aide sociale ;
+le service ;
 
 b.
 
-les autorités de protection de l'adulte et de l'enfant, ainsi que le l'Office des curatelles et tutelles
-professionnelles ;
-
-Modifié par la loi du 09.11.2010 entrée en vigueur le 01.01.2013
-Modifié par la loi du 04.07.2006 entrée en vigueur le 01.01.2007
-
-3
+les autorités de protection de l'adulte et de l'enfant, ainsi que le service en charge des curatelles et
+tutelles professionnelles[B] ;
 
 c.
 
 le service en charge de la protection de la jeunesse.
+
+2 Sera puni d'une amende pouvant aller jusqu'à dix mille francs la personne qui :
+
+a.
+
+obtient pour elle-même ou pour autrui des avances indues par des déclarations fausses ou
+incomplètes, en passant des faits sous silence ou de toute autre façon ;
+
+b.
+
+bénéficiant d'avances pour elle-même ou son enfant aura intentionnellement omis d'indiquer au
+service des informations essentielles sur le débiteur permettant le recouvrement des avances.
+
+3 Toute autre contravention à la présente loi, à ses dispositions légales ou à des décisions fondées sur
+
+celles-ci, est passible d'une amende de dix mille francs au plus.
+
+4 Ces infractions sont réprimées conformément à la loi sur les contraventions[F].
+
+[B]
+
+Voir l'organigramme de l'Etat de Vaud
 [E] Code pénal suisse du 21.12.1937, RS 311.0
+[F] Loi du 19.05.2009 sur les contraventions (BLV 312.11)
 
 Art. 12
 
-Obligation de renseigner
+Obligation de collaboration de la personne créancière 6
 
-1 La personne qui sollicite une aide au sens des articles 7, 8 et 9 de la présente loi est tenue de fournir
+1 La personne qui sollicite une aide au sens de la présente loi est tenue de fournir des renseignements
 
-des renseignements complets sur sa situation personnelle et financière et d'autoriser le service à
-prendre des informations à son sujet. Elle doit signaler sans retard tout changement à sa situation
-pouvant entraîner la réduction ou la suppression des prestations.
+complets sur sa situation personnelle et financière, d'informer le service sur les circonstances
+importantes pour l'accomplissement de l'aide au recouvrement et de l'autoriser à prendre des
+informations à son sujet. Elle doit signaler sans retard tout changement à sa situation pouvant
+entraîner la réduction ou la suppression des prestations.
+
+2 Elle s'engage à n'entreprendre aucune démarche autonome pour l'encaissement des contributions
+
+d'entretien aussi longtemps que dure l'aide au recouvrement.
 
 Chapitre III
 Art. 13
 
-Remboursement et prescription
+Restitution et prescription 6
 
-Remboursement
+Restitution 6
 
-1 Le service réclame par voie de décision, au bénéficiaire ou à sa succession, le remboursement des
+1 Le service réclame par voie de décision, au bénéficiaire ou à sa succession, la restitution des
 
 prestations perçues indûment.
 
+1
+6
+
+Modifié par la loi du 04.07.2006 entrée en vigueur le 01.01.2007
+Modifié par la loi du 22.11.2022 entrée en vigueur le 01.05.2023
+
+5
+
 2 La décision entrée en force est assimilée à un jugement exécutoire au sens de l'article 80 de la loi sur
 
-la poursuite pour dettes et la faillite [F] .
+la poursuite pour dettes et la faillite [G] .
 
 3 Le bénéficiaire de bonne foi n'est tenu à restitution que dans la mesure où il n'est pas mis de ce fait
 
 dans une situation difficile.
 
-[F] Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
+4 Le service peut imputer les montants perçus indûment sur les avances futures.
+
+[G] Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
 
 Art. 14
 
-Prescription
+Prescription 6
 
-1 L'obligation de remboursement se prescrit par dix ans à compter du jour où la dernière prestation
+1 L'obligation de restitution se prescrit par dix ans à compter du jour où la dernière prestation a été
 
-d'avance a été versée. A l'égard des héritiers de la personne aidée, l'obligation de remboursement se
-prescrit une année après la dévolution de la succession.
-2 Si une personne tenue au remboursement a induit en erreur le service sur sa situation financière, le
+fournie. A l'égard des héritiers de la personne aidée, l'obligation de restitution se prescrit une année
+après la dévolution de la succession.
+2 Si une personne tenue à restitution a induit en erreur le service sur sa situation financière, le délai de
 
-délai de prescription court dès que l'erreur a été découverte. Toutefois la prescription est acquise dans
-tous les cas après vingt ans à compter du jour où la dernière prestation a été versée.
-3 Sont au surplus applicables par analogie les articles 127 à 142 du Code des obligations [G] . L'article
+prescription court dès que l'erreur a été découverte. Toutefois, la prescription est acquise dans tous les
+cas après vingt ans à compter du jour où la dernière prestation a été fournie.
+3 Sont au surplus applicables par analogie les articles 127 à 142 du Code des obligations [H] . L'article
 
 807 du CCS [A] est réservé.
 
 [A] Code civil suisse du 10 décembre 1907, RS 210
-[G] Code des obligations du 30 mars 1911, RS 220
+[H] Code des obligations du 30 mars 1911, RS 220
 
 Chapitre IV
 Art. 15
 
-Collaboration entre les autorités
+Collaboration entre les autorités et avec les tiers 6
 
-Obligation de renseigner des autorités
+Obligation de renseigner des autorités 6
 
-1 Les autorités administratives cantonales, régionales et communales fournissent gratuitement au
+1 Les autorités administratives et judiciaires fédérales, cantonales, régionales et communales
 
-service les renseignements et pièces nécessaires à l'application de la présente loi.
+fournissent gratuitement au service les renseignements et pièces nécessaires à l'application de la
+présente loi.
+2 Le service fournit aussi gratuitement aux autorités administratives et judiciaires fédérales,
 
-4
-
-2 Le service fournit aussi gratuitement aux autorités cantonales, régionales et communales des
-
-renseignements utiles à l'ouverture d'un dossier servant à octroyer une aide financière complémentaire
-à la sienne.
+cantonales, régionales et communales des renseignements nécessaires à l'ouverture d'un dossier
+servant à octroyer une aide financière complémentaire à la sienne.
 
 Art. 16
 
@@ -299,16 +435,87 @@ Collaboration intercantonale et internationale
 
 des conventions internationales, avec celles des pays étrangers.
 
+Art. 16a
+
+Collaboration avec les tiers 6
+
+1 Le service collabore avec les tiers dans l'application de la présente loi, en particulier :
+
+a.
+
+6
+
+les caisses de compensation ;
+
+Modifié par la loi du 22.11.2022 entrée en vigueur le 01.05.2023
+
+6
+
+b.
+
+les caisses d'allocations familiales ;
+
+c.
+
+les assurances sociales ou privées octroyant des prestations financières ;
+
+d.
+
+les personnes vivant dans le ménage commun avec une personne qui reçoit ou sollicite des avances
+;
+
+e.
+
+les employeurs ou autres débiteurs de prestations périodiques ;
+
+f.
+
+les établissements bancaires ou postaux.
+
+2 Sur demande écrite et motivée, ces derniers sont tenus de fournir, gratuitement, à l'office spécialisé
+
+les renseignements écrits et oraux nécessaires à l'application de la présente loi.
+
+3 La collaboration avec les institutions de prévoyance ou de libre passage s'effectue conformément aux
+
+articles 13 et 14 OAiR[C].
+
+[C] Ordonnance du 06.12.2019 sur l’aide au recouvrement des créances d’entretien du droit de la
+
+famille, RS 211.214.32
+
+Art. 16b
+
+Traitement des données 6
+
+1 Dans l'accomplissement des tâches qui lui sont attribuées par la présente loi, le service peut traiter
+
+des données sur la situation personnelle et financière de la personne débitrice, y compris des données
+sensibles et profils de la personnalité, au sens de la loi vaudoise du 11 septembre 2007 sur la
+protection des données personnelles[I] (LPrD).
+2 Le Conseil d'Etat détermine les catégories de données que le service est habilité à traiter dans le
+
+système d'information et fixe les règles, les limites d'accès et les modalités de traitement.
+3 Le Conseil d'Etat règle la conservation et la destruction des données recueillies.
+
+[I] Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
+
 Art. 17
 
 Evaluation
 
 1 Les effets de la présente loi sont évalués périodiquement.
-2 Le service cantonal de recherche et d'information statistiques (SCRIS)[B] est chargé, en collaboration
+2 Le service cantonal de recherche et d'information statistiques (SCRIS)[J] est chargé, en collaboration
 
 avec le département, de définir, rassembler, traiter et analyser les données collectées par le
 département.
-[B] Voir l'organigramme de l'Etat de Vaud
+[J] Voir l'organigramme de l'Etat de Vaud
+
+6
+
+Modifié par la loi du 22.11.2022 entrée en vigueur le 01.05.2023
+
+7
 
 Chapitre V
 Art. 18
@@ -320,8 +527,8 @@ Participation des communes
 1 La répartition des dépenses et revenus entre l'Etat et les communes, engagés en vertu de la présente
 
 loi, s'effectue selon les principes établis dans la loi sur l'organisation et le financement de la politique
-sociale [H] .
-[H] Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale (BLV 850.01)
+sociale [K] .
+[K] Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale (BLV 850.01)
 
 Chapitre VI
 Art. 19
@@ -330,16 +537,22 @@ Recours
 
 Procédure 3
 
-1 La loi sur la procédure administrative [I] est applicable aux décisions rendues en vertu de la présente
+1 La loi sur la procédure administrative [L] est applicable aux décisions rendues en vertu de la présente
 
 loi, ainsi qu'aux recours contre dites décisions.
 
-[I] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[L] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
 
 Chapitre VII
-Art. 20
+Art. 19a
 
 Dispositions transitoires et finales
+
+Disposition transitoire de la loi du 22 novembre 2022 6
+
+1 La présente loi s'applique dès son entrée en vigueur aux demandes et aux procédures d'aide en cours.
+
+Art. 20
 
 Entrée en vigueur
 
@@ -349,7 +562,9 @@ l'article 84, alinéa 1, lettre a de la Constitution cantonale et en fixera, par
 en vigueur.
 
 3
+6
 
 Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
+Modifié par la loi du 22.11.2022 entrée en vigueur le 01.05.2023
 
-5
+8
