@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "316.315.1"
 title: "ARRÊTÉ relatif aux aides individuelles allouées aux détenteurs d'animaux de rente exerçant leur activité dans les zones touchées par la présence de grands carnivores"
 lang: "fr"
-version: "2022-06-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/2116332/html"
+version: "2023-05-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/cd59d55d-2da5-4cb9-a738-74f7317aa38d/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33936"
 format: "portal-html"
 ---
@@ -36,6 +36,7 @@ arrête
 - a. la main-d'œuvre nécessaire à l'installation et à l'entretien de parcs de protection des troupeaux ;
 - b. la rémunération du personnel engagé pour la surveillance nocturne des troupeaux ;
 - c. la détention et l'utilisation de chiens de protection des troupeaux officiels.
+- d. la main-d'oeuvre nécessaire pour rentrer le bétail la nuit.
 
 ###### Art. 2 Bénéficiaires
 
@@ -53,9 +54,10 @@ arrête
 
 <sup>1</sup> Le montant annuel de l'aide, éventuel soutien financier de la Confédération compris, est au maximum de :
 
-- a. 800 francs par PN sur les surfaces d'estivage et 150 francs par UGB pour les parcs de protection des troupeaux, le total ne pouvant excéder 9'000 francs ;
+- a. 800 francs par PN sur les surfaces d'estivage et 150 francs par UGB sur les autres surfaces pour les parcs de protection des troupeaux, le total ne pouvant excéder 9'000 francs;
 - b. 150 francs par PN sur les surfaces d'estivage pour la surveillance nocturne des troupeaux, le total ne pouvant excéder 6'000 francs ;
 - c. 1'400 francs par PN sur les surfaces d'estivage et 800 francs par UGB sur les autres surfaces pour les chiens de protection des troupeaux, le total ne pouvant excéder 4'000 francs. Le nombre maximum de chiens est fixé à 3 par exploitation.
+- d. 200 francs par bovin sur les surfaces d'estivage pour rentrer le bétail la nuit, le total ne pouvant excéder 6'000 francs.
 
 <sup>2</sup> Si le plafond budgétaire est atteint, le montant de l'aide est réduit en proportion.
 
@@ -85,7 +87,7 @@ arrête
 
 [^1]: Loi fédérale du 20.06.1986 sur la chasse et la protection des mammifères et oiseaux sauvages, RS 922.0
 [^2]: Loi du 07.09.2010 sur l'agriculture vaudoise (BLV 910.03)
-[^3]: Historique: Modif. 1 du 26.04.2023 (Introduction Al. 2, d; entrée en vigueur au 01.05.2023; Introduction Art. 4, Al. 1, d; entrée en vigueur au 01.05.2023) / Modif. 2 du 01.05.2024 (Abrogation Al. 2, b; entrée en vigueur au 01.05.2024)
+[^3]: Historique: Modif. 1 du 26.04.2023 (Introduction Al. 2, d; entrée en vigueur au 01.05.2023) / Modif. 2 du 01.05.2024 (Abrogation Al. 2, b; entrée en vigueur au 01.05.2024)
 [^4]: Voir l'organigramme de l'Etat de Vaud
-[^5]: Historique: Modif. 1 du 26.04.2023 (Introduction Art. 1, Al. 2, d; entrée en vigueur au 01.05.2023; Modification Al. 1, a; entrée en vigueur au 01.05.2023; Introduction Al. 1, d; entrée en vigueur au 01.05.2023) / Modif. 2 du 01.05.2024 (Abrogation Al. 1, b; entrée en vigueur au 01.05.2024; Modification Al. 1, d; entrée en vigueur au 01.05.2024)
+[^5]: Historique: Modif. 1 du 26.04.2023 (Modification Al. 1, a; entrée en vigueur au 01.05.2023; Introduction Al. 1, d; entrée en vigueur au 01.05.2023) / Modif. 2 du 01.05.2024 (Abrogation Al. 1, b; entrée en vigueur au 01.05.2024; Modification Al. 1, d; entrée en vigueur au 01.05.2024)
 [^6]: Règlement du 15.12.2010 d'application de la loi sur l'agriculture vaudoise (BLV 910.03.1)
