@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "162.621"
 title: "Organisationsreglement des Verwaltungsgerichts"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/123728/fr"
+version: "2023-05-01"
+source: "https://www.lexfind.ch/tolv/230135/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22255"
 format: "pdf"
 ---
@@ -15,13 +15,13 @@ format: "pdf"
 
 Règlement
 d’organisation du Tribunal administratif (ROr TA)
-du 22.09.2010 (état au 01.01.2018)
+du 22.09.2010 (état au 01.05.2023)
 
 Le Tribunal administratif du canton de Berne,
 en application de l’article 12 et de l’article 51, alinéa 2, lettre b de la loi du 11
 juin 2009 sur l’organisation des autorités judiciaires et du Ministère public
 (LOJM)1), ainsi que de l’article 36, alinéa 3 de la loi du 2 novembre 1993 sur
-l’information du public (loi sur l’information, LIn)2),
+l’information du public (loi sur l’information, LIn) 2),
 arrête:
 
 1 Statut et conduite
@@ -36,16 +36,13 @@ de direction respectent par analogie les principes visant à mettre l’accent s
 direction stratégique, les prestations et les coûts selon l’article 3, alinéas 2, 4 et
 5 de la loi du 26 mars 2002 sur le pilotage des finances et des prestations
 (LFP)3).
+Lorsque cela semble opportun, les organes de direction du Tribunal administratif coopèrent avec ceux de la Cour suprême et du Parquet général.
 3
 
-Lorsque cela semble opportun, les organes de direction du Tribunal administratif coopèrent avec ceux de la Cour suprême et du Parquet général.
 4
 
-Le Tribunal administratif applique à l’interne comme à l’extérieur le principe de
-la transparence et du droit à l’information, sous respect du secret de fonction et
-de la protection des données.
-
-1)
+Le Tribunal administratif applique à l’interne comme à l’extérieur le principe
+de la transparence et du droit à l’information, sous respect du secret de fonction et de la protection des données.
 
 RSB 161.1
 RSB 107.1
@@ -53,6 +50,7 @@ RSB 107.1
 RSB 620.0
 * Tableaux des modifications à la fin du document
 10-79
+1)
 2)
 
 162.621
@@ -80,9 +78,9 @@ convoque les séances du plénum et du directoire et les préside.
 2
 Il ou elle peut exiger des rapports des présidents et des présidentes des
 cours et leur donner des directives concernant le fonctionnement interne.
+Il ou elle rédige chaque année à l’intention du plénum un rapport sur son activité.
 3
 
-Il ou elle rédige chaque année à l’intention du plénum un rapport sur son activité.
 4
 
 Il ou elle est déchargée des tâches juridictionnelles lui incombant dans la mesure où sa fonction présidentielle l’exige.
@@ -91,9 +89,8 @@ Vice-président ou vice-présidente
 1
 Le vice-président ou la vice-présidente du Tribunal administratif représente et
 assiste le président ou la présidente dans l’accomplissement de ses tâches.
-2
-
 Il ou elle est déchargée des tâches juridictionnelles lui incombant dans la mesure où sa fonction vice-présidentielle l’exige.
+2
 
 2.2 Plénum
 Art. 4
@@ -105,9 +102,8 @@ Le plénum accomplit les tâches selon l’article 51, alinéa 2 LOJM.
 Il détermine la décharge du président ou de la présidente et du vice-président
 ou de la vice-présidente du Tribunal administratif des tâches juridictionnelles
 leur incombant.
-3
-
 Il propose à la Commission de justice du Grand Conseil l’ouverture d’une procédure de révocation à l’encontre de membres du Tribunal administratif.
+3
 
 3
 
@@ -153,9 +149,9 @@ Le plénum procède à ses élections selon l’article 58 LOJM.
 
 Lorsqu’il y a plusieurs propositions pour une élection, le vote a lieu à bulletin
 secret.
+Les abstentions, les suffrages blancs ou nuls ne sont pas compris dans la détermination de la majorité absolue.
 3
 
-Les abstentions, les suffrages blancs ou nuls ne sont pas compris dans la détermination de la majorité absolue.
 4
 
 Lorsqu’aucun des candidats ou candidates n’obtient la majorité absolue, le ou
@@ -178,12 +174,12 @@ détermination de la majorité absolue.
 
 4
 
-3
-
 Le président ou la présidente prend la décision d’appliquer la procédure de
 circulation. Les décisions par voie de circulation sont exclues lorsqu’une cour
 ou au moins six membres du tribunal dans son ensemble exigent la discussion
 d’une affaire.
+3
+
 4
 
 En vue de l’engagement du secrétaire général ou de la secrétaire générale, le
@@ -238,18 +234,18 @@ du directoire et les préside.
 
 162.621
 
-2
-
 Chaque membre du directoire peut exiger de la présidence la convocation
 d’une séance ou l’inscription d’une affaire à l’ordre du jour.
+2
+
 3
 
 Les membres sont convoqués aux séances par écrit, avec mention de l’ordre
 du jour. La documentation éventuelle doit y être jointe ou mise à disposition.
-4
-
 Si nécessaire, d’autres personnes internes ou externes peuvent être invitées
 à participer aux séances du directoire avec voix consultative.
+4
+
 5
 
 Le directoire prend ses décisions et arrêtés et procède aux nominations selon
@@ -261,11 +257,11 @@ Art. 11
 Tâches
 1
 Le secrétaire général ou la secrétaire générale organise et dirige le secrétariat général.
-2
-
 Il ou elle soutient avec ses collaborateurs et collaboratrices les autres organes du directoire dans l’accomplissement de leurs tâches. Il ou elle prépare
 les affaires de la présidence, du plénum et du directoire et met en œuvre leurs
 décisions.
+2
+
 3
 
 Il ou elle est responsable, dans les limites des consignes de l’état-major des
@@ -342,9 +338,8 @@ Signature
 Pour les affaires ressortissant au tribunal dans son ensemble ou au directoire,
 le président ou la présidente du Tribunal administratif et le secrétaire général
 ou la secrétaire générale signent collectivement.
-2
-
 Au surplus, la compétence en matière de signature dépend des tâches attribuées. Une délégation est possible.
+2
 
 7
 3
@@ -388,7 +383,7 @@ Des extraits de procès-verbaux peuvent être remis au personnel.
 Art. 17
 Consultation des dossiers
 1
-Les membres du directoire ont accès à tous les dossiers du plénum et du di rectoire.
+Les membres du directoire ont accès à tous les dossiers du plénum et du directoire.
 2
 
 Les autres membres du Tribunal administratif et le personnel ont le droit de
@@ -409,17 +404,21 @@ Cour des affaires de langue française connaissent des litiges qui leur sont att
 
 …*
 
-3
+2a
 
+En plus des litiges qui lui sont attribués par la LOJM, la Cour des assurances
+sociales connaît des litiges dans le domaine du droit de l'aide sociale. *
 Dans la mesure où l’organisation n’est pas prescrite par la LOJM et par le
 présent règlement, les cours s’organisent elles-mêmes.1)
+3
+
 4
 
 Les organes des cours sont leur président ou présidente, la Conférence des
 juges et l’autorité de jugement. Les cours peuvent se diviser en chambres. 2)
+Les cours veillent à l’attribution correcte des nouvelles affaires aux juges instructeurs et à la composition correcte de l’autorité de jugement. 3)
 5
 
-Les cours veillent à l’attribution correcte des nouvelles affaires aux juges instructeurs et à la composition correcte de l’autorité de jugement. 3)
 6
 
 Pour la composition de l’autorité de jugement, il est possible d’avoir recours à
@@ -428,16 +427,16 @@ Art. 19
 Présidence de cour
 1
 Le président ou la présidente dirige la cour et veille à la bonne marche des affaires et à l’unité de la jurisprudence au sein de la cour.
-2
-
 Le président ou la présidente de la Cour des assurances sociales coordonne
 l’activité et la jurisprudence du Tribunal arbitral des assurances sociales.
+2
+
 3
 
 Le président ou la présidente de la cour désigne les juges appelés à partici per à certaines affaires dans d’autres cours.
+Il ou elle, avec le secrétaire général ou la secrétaire générale, propose au directoire l’engagement ou l’attribution du personnel administratif.
 4
 
-Il ou elle, avec le secrétaire général ou la secrétaire générale, propose au directoire l’engagement ou l’attribution du personnel administratif.
 5
 
 Il ou elle est représentée par le président ou la présidente suppléante ou par
@@ -463,10 +462,10 @@ Anciens alinéas 2 à 5
 
 162.621
 
-2
-
 La conférence des juges traite les questions d’organisation de la cour et du
 Tribunal arbitral des assurances sociales. Elle est compétente pour
+2
+
 a
 
 édicter un règlement concernant l’organisation des compétences juridictionnelles (répartition et déroulement des affaires, désignation de l’autorité
@@ -506,9 +505,9 @@ Art. 21
 Délimitation des compétences
 1
 Les compétences des cours sont définies par l’article 54, alinéa 1 LOJM.
+En cas de divergences entre les cours, le président ou la présidente du Tribunal administratif tranche.
 2
 
-En cas de divergences entre les cours, le président ou la présidente du Tribunal administratif tranche.
 Art. 22
 Conférence élargie des juges
 1
@@ -543,10 +542,10 @@ de la cour.
 Chaque secrétariat de cour a un chef ou une cheffe. Il ou elle est responsable
 de l’organisation du secrétariat, de la gestion du personnel et de l’exécution
 des travaux en bonne et due forme.
-3
-
 Les secrétariats de cour sont subordonnés d’un point de vue administratif au
 secrétariat général. Du point de vue juridique, ils sont subordonnés à la présidence de la cour.
+3
+
 4
 
 Les secrétariats de cour sont tenus de se prêter main-forte.
@@ -556,11 +555,10 @@ Consultation des dossiers
 1
 Les membres de la cour ont accès à tous les dossiers de la conférence des
 juges.
-2
-
 Les autres membres du Tribunal administratif et le personnel ont le droit de
 consulter les dossiers dans la mesure où ils sont personnellement concernés
 ou si cela est nécessaire à l’exercice de leurs tâches.
+2
 
 4 Juges
 Art. 26
@@ -589,9 +587,9 @@ Les juges veillent à une jurisprudence efficace et de haute qualité.
 
 162.621
 
+Ils ou elles accomplissent les autres tâches qui leur sont attribuées par la législation, notamment dans le domaine de l’administration judiciaire et de la surveillance.
 2
 
-Ils ou elles accomplissent les autres tâches qui leur sont attribuées par la législation, notamment dans le domaine de l’administration judiciaire et de la surveillance.
 Art. 28
 Taux d’occupation
 1
@@ -643,8 +641,8 @@ Le juge instructeur ou la juge instructrice peut autoriser un greffier ou une
 greffière à signer une ordonnance d’instruction en son nom.
 3
 
-Les cours réglent les interventions des greffiers et des greffières et leur subordination sur le plan juridique. Ceux-ci sont administrativement subordonnés au
-secrétaire général ou à la secrétaire générale.
+Les cours réglent les interventions des greffiers et des greffières et leur su bordination sur le plan juridique. Ceux-ci sont administrativement subordonnés
+au secrétaire général ou à la secrétaire générale.
 
 162.621
 
@@ -670,10 +668,9 @@ Art. 33
 Le Tribunal administratif fixe dans un règlement du personnel les compétences pour les décisions en matière de personnel, la formation continue des
 collaborateurs et des collaboratrices, ainsi que d’autres questions en matière
 de personnel.
-2
-
 Pour le traitement de questions internes liées au personnel, le directoire peut
 instituer par règlement une commission de division administrative. Elle est également instituée lorsqu’au moins la moitié de tous les collaborateurs et collaboratrices l’exige.
+2
 
 7 Fonctionnement du tribunal
 Art. 34
@@ -684,10 +681,9 @@ Le directoire est autorisé à ordonner des mesures pour protéger des personnes
 
 Dans un cas particulier, des mesures de sécurité peuvent également être ordonnées par le président ou la présidente responsable du dossier, si possible
 en accord avec le secrétariat général.
-3
-
 Le directoire veille à la mise en œuvre des dispositions de la législation sur la
 protection des données, dans la mesure où celle-ci est applicable. Afin de garantir la sécurité des données électroniques, il est autorisé à délivrer des autorisations d’accès et à édicter des directives.
+3
 
 13
 
@@ -706,10 +702,10 @@ interprètes, ainsi que d’autres intervenants ou intervenantes. Ceux-ci doiven
 être rendus attentifs par le président ou la présidente responsable du dossier à
 l’obligation de secret, ainsi qu’aux conséquences pénales en cas de violation
 de celle-ci.
-3
-
 Le directoire est compétent pour décider de lever le secret de fonction en vue
 d’un témoignage devant un tribunal.
+3
+
 Art. 36
 Habillement
 1
@@ -724,9 +720,9 @@ Les décisions divergentes des responsables du dossier sont réservées.
 Art. 37
 1
 Les conflits entre juges doivent si possible se régler à l’interne.
+Les intéressés doivent d’abord chercher le dialogue entre eux puis, si nécessaire, au sein de la cour concernée.
 2
 
-Les intéressés doivent d’abord chercher le dialogue entre eux puis, si nécessaire, au sein de la cour concernée.
 3
 
 Si ces discussions ne conduisent pas à un accord, l’affaire est soumise au
@@ -734,11 +730,10 @@ président ou à la présidente du Tribunal administratif, ou si celui-ci ou cel
 est empêchée ou prévenue, à son suppléant ou sa suppléante. Il ou elle fait au
 besoin appel au directoire. Celui-ci prend les mesures appropriées. Il peut faire
 appel à la Direction de la magistrature.
-4
-
 Si toutes les tentatives internes de règlement du conflit ont échoué et qu’il
 s’agit d’une affaire importante, qui peut avoir une incidence au niveau de la
 haute surveillance, le directoire informe la Direction de la magistrature à l’intention de la Commission de justice du Grand Conseil.
+4
 
 162.621
 
@@ -758,9 +753,9 @@ e * publication des jugements dans des revues spécialisées.
 2
 Le président ou la présidente de la cour est responsable de l’information du
 public concernant les cas pendants et liquidés.
+Le secrétaire général ou la secrétaire générale informe le public d’autres affaires et activités du Tribunal administratif.
 3
 
-Le secrétaire général ou la secrétaire générale informe le public d’autres affaires et activités du Tribunal administratif.
 Art. 38a * Concept de publication
 1
 Le plénum édicte un concept de publication qui fixe notamment
@@ -776,10 +771,10 @@ Art. 38b * Internet
 1
 Tous les jugements publiés sur internet le sont conformément au concept de
 publication prévu par l’article 38a.
-2
-
 Le président ou la présidente de cour décide des exceptions dans des cas
 particuliers.
+2
+
 Art. 38c * Recueil autorisé
 1
 Les jugements de principe ou revêtant une importance pour l’évolution de la
@@ -788,10 +783,9 @@ jurisprudence sont publiés ou communiqués dans la Jurisprudence administrative
 
 Le directoire conclut un contrat de prestations avec l’organe responsable de
 la JAB.
-3
-
 Les conférences élargies des juges décident de la publication dans la JAB
 dans chaque cas particulier.
+3
 
 15
 
@@ -832,12 +826,12 @@ Prestations de service du Tribunal administratif
 1
 Les personnes accréditées sont informées par le Tribunal administratif des
 dates des délibérations et débats publics. En vue des délibérations, ils reçoivent en général un résumé de l’état de fait.
-2
-
 Si aucun intérêt prépondérant ne s’y oppose, les jugements rendus peuvent
 être consultés auprès du secrétariat du Tribunal par les journalistes accrédités
 pendant trois jours ouvrables à partir du premier et du quinzième jour de
 chaque mois. Ces jugements peuvent avoir été rendus anonymes.
+2
+
 3
 
 Le président ou la présidente de cour peut communiquer aux journalistes accrédités une sélection de jugements.
@@ -846,9 +840,9 @@ Le président ou la présidente de cour peut communiquer aux journalistes accré
 
 16
 
+Le Tribunal administratif peut prévoir un embargo pour les comptes rendus judiciaires.
 4
 
-Le Tribunal administratif peut prévoir un embargo pour les comptes rendus judiciaires.
 Art. 42
 Durée et révocation de l’accréditation, sanctions
 1
@@ -859,10 +853,10 @@ l’accréditation en temps voulu.
 
 Le directoire révoque l’accréditation si les conditions posées à son octroi ne
 sont plus données.
-3
-
 Les personnes accréditées qui enfreignent les dispositions du présent règlement peuvent recevoir un avertissement. Dans des cas graves, l’accréditation
 sera provisoirement ou durablement retirée.
+3
+
 4
 
 Les personnes accréditées sont également responsables du respect des dispositions du présent règlement lorsque des tiers non accrédités collaborent à la
@@ -920,6 +914,7 @@ Décision
 25.10.2012
 14.11.2013
 27.10.2016
+09.03.2023
 
 Entrée en vigueur
 01.01.2011
@@ -935,6 +930,7 @@ Entrée en vigueur
 01.01.2013
 01.01.2014
 01.01.2018
+01.05.2023
 
 Elément
 
@@ -955,6 +951,7 @@ Art. 38b
 Art. 38c
 Art. 18 al. 2
 Art. 18 al. 2
+Art. 18 al. 2a
 
 première version
 titre modifié
@@ -969,6 +966,7 @@ introduit
 introduit
 introduit
 abrogé
+introduit
 
 10-79
 13-22
@@ -983,6 +981,7 @@ abrogé
 13-22
 14-2
 17-013
+23-022
 
 19
 
@@ -996,6 +995,7 @@ Décision
 Texte législatif
 Art. 18 al. 2
 Art. 18 al. 2
+Art. 18 al. 2a
 Art. 38
 Art. 38 al. 1
 Art. 38 al. 1, a
@@ -1010,6 +1010,7 @@ Art. 38c
 22.09.2010
 14.11.2013
 27.10.2016
+09.03.2023
 25.10.2012
 25.10.2012
 25.10.2012
@@ -1025,6 +1026,7 @@ Entrée en vigueur
 01.01.2011
 01.01.2014
 01.01.2018
+01.05.2023
 01.01.2013
 01.01.2013
 01.01.2013
@@ -1043,6 +1045,7 @@ Référence ROB
 première version
 introduit
 abrogé
+introduit
 titre modifié
 modifié
 introduit
@@ -1057,6 +1060,7 @@ introduit
 10-79
 14-2
 17-013
+23-022
 13-22
 13-22
 13-22
