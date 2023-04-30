@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "261.11"
 title: "Reglement zur Ausführung des Gesetzes vom 20. September 1967 über das Notariat"
 lang: "de"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/261.11/versions/7273/show_as_json"
+version: "2023-05-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/261.11/versions/7746/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6152"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement zur Ausführung des Gesetzes vom 20. September 1967 über das Notariat
 
 (NR)
 
-vom 07.10.1986 (Fassung in Kraft getreten am 01.02.2022)
+vom 07.10.1986 (Fassung in Kraft getreten am 01.05.2023)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -42,6 +42,14 @@ beschliesst:
 - e) eine Wohnsitzbestätigung.
 
 <sup>2</sup> Er muss ausserdem angeben, an welchem Ort er sein Büro zu eröffnen gedenkt; ferner hat er nachzuweisen, dass er eine Haftpflichtversicherung gemäss Artikel 6 abgeschlossen hat und dass er um seine Aufnahme in den Freiburgischen Notariatsverband ersucht hat.
+
+###### Art. 1a Handelsgesellschaft (Art. 6 Abs. 1 Bst. e und 7 NG)
+
+<sup>1</sup> Ein Notar kann sein Büro mit Bewilligung der Kommission als Handelsgesellschaft führen.
+
+<sup>2</sup> Die Kommission stellt sicher, dass die strukturelle Unabhängigkeit des Notars garantiert ist.
+
+<sup>3</sup> Die Kommission regelt das Bewilligungsverfahren nach Absatz 1 in einer Richtlinie und legt die Anforderungen für die Erfüllung der Bedingung nach Absatz 2 fest.
 
 ###### Art. 2 Eid (Art. 8 NG)
 
@@ -305,6 +313,7 @@ BL/AGS 1986 f 281 / d 288
 | 28.06.2016 | Art. 28 | geändert | 01.07.2016 | 2016_091 |
 | 15.06.2021 | Art. 1 Abs. 1, b) | aufgehoben | 01.09.2021 | 2021_082 |
 | 25.02.2022 | Art. 6 Abs. 1 | geändert | 01.02.2022 | 2022_024 |
+| 28.02.2023 | Art. 1a | eingefügt | 01.05.2023 | 2023_028 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -314,6 +323,7 @@ BL/AGS 1986 f 281 / d 288
 | Art. 1 | geändert | 03.12.2002 | 01.01.2003 | 2002_132 |
 | Art. 1 | geändert | 28.06.2016 | 01.07.2016 | 2016_091 |
 | Art. 1 Abs. 1, b) | aufgehoben | 15.06.2021 | 01.09.2021 | 2021_082 |
+| Art. 1a | eingefügt | 28.02.2023 | 01.05.2023 | 2023_028 |
 | Art. 3 | geändert | 03.12.2002 | 01.01.2003 | 2002_132 |
 | Art. 3 | geändert | 28.06.2016 | 01.07.2016 | 2016_091 |
 | Art. 5 | geändert | 03.12.2002 | 01.01.2003 | 2002_132 |

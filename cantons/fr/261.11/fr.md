@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "261.11"
 title: "Reglement zur Ausführung des Gesetzes vom 20. September 1967 über das Notariat"
 lang: "fr"
-version: "2022-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/261.11/versions/7273/show_as_json"
+version: "2023-05-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/261.11/versions/7746/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6152"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement d'exécution de la loi du 20 septembre 1967 sur le notariat
 
 (RN)
 
-du 07.10.1986 (version entrée en vigueur le 01.02.2022)
+du 07.10.1986 (version entrée en vigueur le 01.05.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -42,6 +42,14 @@ Arrête:
 - e) une attestation de domicile.
 
 <sup>2</sup> Il doit en outre indiquer le lieu où il ouvrira son étude ainsi que prouver qu'il s'est assuré en responsabilité civile conformément à l'article 6 et qu'il a demandé son admission à l'Association fribourgeoise des notaires.
+
+###### Art. 1a Société commerciale (art. 6 al. 1 let. e et 7 LN)
+
+<sup>1</sup> Le notaire peut exploiter son étude sous forme de société commerciale, sur autorisation de la Commission.
+
+<sup>2</sup> La Commission s'assure que l'indépendance structurelle du notaire soit garantie.
+
+<sup>3</sup> La Commission règle par directives la procédure d'autorisation prévue à l'alinéa 1 et précise les exigences pour que la condition fixée à l'alinéa 2 soit remplie.
 
 ###### Art. 2 Serment (art. 8 LN)
 
@@ -305,6 +313,7 @@ BL/AGS 1986 f 281 / d 288
 | 28.06.2016 | Art. 28 | modifié | 01.07.2016 | 2016_091 |
 | 15.06.2021 | Art. 1 al. 1, b) | abrogé | 01.09.2021 | 2021_082 |
 | 25.02.2022 | Art. 6 al. 1 | modifié | 01.02.2022 | 2022_024 |
+| 28.02.2023 | Art. 1a | introduit | 01.05.2023 | 2023_028 |
 
 # Tableau des modifications – Par article
 
@@ -314,6 +323,7 @@ BL/AGS 1986 f 281 / d 288
 | Art. 1 | modifié | 03.12.2002 | 01.01.2003 | 2002_132 |
 | Art. 1 | modifié | 28.06.2016 | 01.07.2016 | 2016_091 |
 | Art. 1 al. 1, b) | abrogé | 15.06.2021 | 01.09.2021 | 2021_082 |
+| Art. 1a | introduit | 28.02.2023 | 01.05.2023 | 2023_028 |
 | Art. 3 | modifié | 03.12.2002 | 01.01.2003 | 2002_132 |
 | Art. 3 | modifié | 28.06.2016 | 01.07.2016 | 2016_091 |
 | Art. 5 | modifié | 03.12.2002 | 01.01.2003 | 2002_132 |
