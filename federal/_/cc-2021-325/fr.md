@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/325"
 title: "Ordonnance du 4 juin 2021 sur les certificats attestant la vaccination contre le COVID-19, la guérison du COVID-19 ou la réalisation d’un test de dépistage du COVID-19 (Ordonnance COVID-19 certificats)"
 lang: "fr"
-version: "2023-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20230201/fr/xml/fedlex-data-admin-ch-eli-cc-2021-325-20230201-fr-xml-3.xml"
+version: "2023-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/325/20230501/fr/xml/fedlex-data-admin-ch-eli-cc-2021-325-20230501-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance<br>sur les certificats attestant la vaccination <br>contre le COVID-1
 
 (Ordonnance COVID-19 certificats)
 
-du 4 juin 2021 (État le 1<sup>er</sup> février 2023)
+du 4 juin 2021 (État le 1<sup>er</sup> mai 2023)
 
 Le Conseil fédéral suisse,
 
@@ -777,11 +777,13 @@ Annexe 5
   - – Albanie
   - – Andorre
   - – Arménie
+  - – Azerbaïdjan
   - – Bahreïn
   - – Bénin
   - – Cabo Verde
   - – El Salvador
   - – Géorgie
+  - – Hong Kong
   - – Îles Féroé
   - – Israël
   - – Kosovo
