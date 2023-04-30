@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/310"
 title: "Ordinanza del 18 maggio 2022 sulla garanzia delle capacità di fornitura di gas naturale in situazioni di grave penuria"
 lang: "it"
-version: "2022-05-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/310/20220523/it/xml/fedlex-data-admin-ch-eli-cc-2022-310-20220523-it-xml-2.xml"
+version: "2023-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/310/20230501/it/xml/fedlex-data-admin-ch-eli-cc-2022-310-20230501-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza<br>sulla garanzia delle capacità di fornitura di gas naturale <br>in situazioni di grave penuria
 
-del 18 maggio 2022 (Stato 23 maggio 2022)
+del 18 maggio 2022 (Stato 1° maggio 2023)
 
 Il Consiglio federale,
 
@@ -24,11 +24,11 @@ ordina:
 
 La presente ordinanza si prefigge di garantire nel miglior modo possibile l’approvvigionamento di gas naturale in Svizzera mediante l’adozione di misure preparatorie qualora si verifichino situazioni di grave penuria.
 
-###### Art. 2 Obbligo di garanzia
+###### Art. 2[^2] Obbligo di garanzia
 
 <sup>1</sup>
 
-I seguenti gestori regionali della rete del gas sono tenuti ad adottare misure adeguate per garantire alla Svizzera, in situazioni di grave penuria, un approvvigionamento sufficiente di gas naturale da ottobre 2022 ad aprile 2023:
+I seguenti gestori regionali della rete del gas sono tenuti ad adottare misure adeguate per garantire alla Svizzera, in situazioni di grave penuria, un approvvigionamento sufficiente di gas naturale da ottobre 2023 ad aprile 2024:
 
 - a. Aziende Industriali di Lugano SA;
 - b. Erdgas Ostschweiz AG;
@@ -36,9 +36,7 @@ I seguenti gestori regionali della rete del gas sono tenuti ad adottare misure a
 - d. Gasverbund Mittelland AG;
 - e. Gaznat SA.
 
-<sup>2</sup> Devono garantire che dal 1° novembre 2022 sia stoccato in appositi impianti un volume di gas naturale pari ad almeno il 15 per cento del consumo medio annuo svizzero nella qualità usuale commerciale e che questo volume sia disponibile.
-
-<sup>3</sup> Devono inoltre garantire di disporre dal 1° novembre 2022 di opzioni che li autorizzano ad acquistare quantitativi supplementari di gas naturale pari complessivamente al 20 per cento del consumo medio svizzero nel periodo da ottobre ad aprile.
+<sup>2</sup> Devono garantire che dal 1° novembre 2023 sia stoccato in appositi impianti un volume di gas naturale pari ad almeno il 15 per cento del consumo medio annuo svizzero nella qualità usuale commerciale e che questo volume sia disponibile.
 
 ###### Art. 3 Misure
 
@@ -68,4 +66,8 @@ I gestori regionali della rete del gas di cui all’articolo 2 capoverso 1 sono 
 
 <sup>2</sup> Ha effetto sino al 30 settembre 2023.
 
+<sup>3</sup> La durata di validità della presente ordinanza è prorogata sino al 30 settembre 2024.[^3]
+
 [^1]: RS 531
+[^2]: Nuovo testo giusta il n. I dell’O del 1° feb. 2023, in vigore dal 1° mag. 2023 (RU 2023 52).
+[^3]: Introdotto dal n. I dell’O del 1° feb. 2023, in vigore dal 1° mag. 2023 (RU 2023 52).
