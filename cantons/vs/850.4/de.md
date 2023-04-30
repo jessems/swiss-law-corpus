@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "850.4"
 title: "Jugendgesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/190956/de"
+version: "2023-05-01"
+source: "https://www.lexfind.ch/tolv/243962/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18878"
 format: "pdf"
 ---
@@ -13,19 +13,17 @@ format: "pdf"
 
 Jugendgesetz
 (JG)
-vom 11.05.2000 (Stand 01.01.2020)
+vom 11.05.2000 (Stand 01.05.2023)
 
 Der Grosse Rat des Kantons Wallis,
 eingesehen die Artikel 11 und 67 der Bundesverfassung;
 eingesehen den Artikel 18 der Kantonsverfassung;
-eingesehen das UNO-Übereinkommen über die Rechte des Kindes vom
-20. November 1989;
-eingesehen die einschlägigen Bestimmungen des Schweizerischen Zivilgesetzbuches und des Bundesgesetzes über das Jugendstrafrecht vom 20.
-Juni 2003;
+eingesehen das UNO-Übereinkommen über die Rechte des Kindes vom 20.
+November 1989;
+eingesehen die einschlägigen Bestimmungen des Schweizerischen Zivilgesetzbuches und des Bundesgesetzes über das Jugendstrafrecht vom 20. Juni 2003;
 eingesehen das Bundesgesetz über die Förderung der ausserschulischen
 Jugendarbeit vom 6. Oktober 1989;
-eingesehen die Bundesverordnung über die Aufnahme von Kindern zur
-Pflege und zur Adoption vom 19. Oktober 1977;
+eingesehen die Bundesverordnung über die Aufnahme von Kindern zur Pflege und zur Adoption vom 19. Oktober 1977;
 eingesehen die Artikel 35 und 39 des Gesetzes über die Organisation der
 Räte und die Beziehungen zwischen den Gewalten vom 28. März 1996;
 auf Antrag des Staatsrates,
@@ -56,8 +54,7 @@ Art. 2
 
 Grundsätze
 
-Pflege, Unterhalt und Erziehung des Kindes obliegen in erster Linie den
-Eltern.
+Pflege, Unterhalt und Erziehung des Kindes obliegen in erster Linie den Eltern.
 1
 
 Jede aufgrund des vorliegenden Gesetzes gefällte Entscheidung muss im
@@ -65,9 +62,8 @@ höherliegenden Interesse des Kindes unter Achtung der Grundrechte aller
 Beteiligten und unter Einhaltung des Subsidiaritätsprinzips erfolgen.
 2
 
-Das Kind hat das Recht, sich zu allen Fragen, die es betreffen, frei zu
-äussern; seine Meinung wird unter Beachtung seines Alters und seiner
-geistigen Reife berücksichtigt.
+Das Kind hat das Recht, sich zu allen Fragen, die es betreffen, frei zu äussern; seine Meinung wird unter Beachtung seines Alters und seiner geistigen
+Reife berücksichtigt.
 3
 
 Art. 3
@@ -88,8 +84,8 @@ f)
 
 die Förderung von Rahmenbedingungen, die zu einer harmonischen
 Entwicklung der Kinder und der jungen Menschen beitragen;
-die Unterstützung der für die Jugend vorteilhaften und/oder der von
-ihr erarbeiteten Projekte;
+die Unterstützung der für die Jugend vorteilhaften und/oder der von ihr
+erarbeiteten Projekte;
 die Unterstützung verschiedener Jugendorganisationen und solcher,
 die sich um die Jugend kümmern, insbesondere der sozio-kulturellen
 Vereine und Sportvereine und der Elternvereinigungen;
@@ -111,20 +107,19 @@ Art. 5
 
 Organisation
 
-Der Staatsrat beaufsichtigt die Organisation und die Funktionsweise der
-öffentlichen Einrichtungen, die mit dem Vollzug dieses Gesetzes betraut
-sind.
+Der Staatsrat beaufsichtigt die Organisation und die Funktionsweise der öffentlichen Einrichtungen, die mit dem Vollzug dieses Gesetzes betraut sind.
 1
 
 2
 
 850.4
-Er kann mittels Verordnung die verschiedenen in den Aufgabenbereich
-des öffentlichen Dienstes fallenden Aufgaben einer zuständigen Dienststelle
+Er kann mittels Verordnung die verschiedenen in den Aufgabenbereich des
+öffentlichen Dienstes fallenden Aufgaben einer zuständigen Dienststelle
 oder anderen öffentlichen oder privaten Organisationen übertragen.
 2
 
-Das gemäss Verordnung als zuständig bezeichnete Departement (nachfolgend: Departement) übt alle Aufgaben aus, die aufgrund dieses Gesetzes nicht ausdrücklich einer anderen Behörde übertragen wurden.
+Das gemäss Verordnung als zuständig bezeichnete Departement (nachfolgend: Departement) übt alle Aufgaben aus, die aufgrund dieses Gesetzes
+nicht ausdrücklich einer anderen Behörde übertragen wurden.
 3
 
 2 Förderung
@@ -132,8 +127,7 @@ Art. 6
 
 Aufgaben des Staatsrates
 
-Der Staatsrat trifft in Zusammenarbeit mit den anderen öffentlichen Körperschaften und privaten Organisationen die notwendigen Massnahmen für
-eine Jugendpolitik, die den Bedürfnissen der Jugend Rechnung trägt.
+Der Staatsrat trifft in Zusammenarbeit mit den anderen öffentlichen Körperschaften und privaten Organisationen die notwendigen Massnahmen für eine Jugendpolitik, die den Bedürfnissen der Jugend Rechnung trägt.
 1
 
 Art. 7
@@ -148,8 +142,7 @@ b)
 c)
 
 die Bezeichnung der Bedürfnisse der Jugend, die Bestimmung von
-konkreten Zielen und das Bereitstellen von geeigneten Mitteln zur
-Förderung der Jugendpolitik;
+konkreten Zielen und das Bereitstellen von geeigneten Mitteln zur Förderung der Jugendpolitik;
 das Unterstützen von ausserschulischen Aktivitäten unter Förderung
 der Verantwortung, der Sozialisierung, der Autonomie und des Wohlbefindens;
 die Förderung des Dialogs zwischen der Jugend und den öffentlichen
@@ -164,9 +157,9 @@ Jugendkommission
 
 Es wird eine Jugendkommission eingesetzt.
 
-Sie bezweckt, der Jugend die Möglichkeit zu bieten, ihre Bestrebungen
-und Anliegen darzulegen, Vorschläge zu unterbreiten und/oder sich an
-gewissen Projekten zu beteiligen.
+Sie bezweckt, der Jugend die Möglichkeit zu bieten, ihre Bestrebungen und
+Anliegen darzulegen, Vorschläge zu unterbreiten und/oder sich an gewissen
+Projekten zu beteiligen.
 2
 
 Sie setzt sich aus mindestens sieben Mitgliedern zusammen, die in diesen
@@ -210,12 +203,11 @@ den Bestrebungen, den Anliegen und den Bedürfnissen der jungen
 Menschen in unserem Kanton;
 es erstellt eine Übersicht über die Lebensbedingungen der Jugendlichen im Wallis;
 es ermöglicht die Verbesserung der transversalen Zusammenarbeit
-auf dem Gebiet der Jugendpolitik und fördert die Vernetzung der
-Fachleute;
+auf dem Gebiet der Jugendpolitik und fördert die Vernetzung der Fachleute;
 es verstärkt die Kompetenzen der lokalen Akteure;
-es prüft die allgemeinen Fragen um die Unterstützung von Kindern;
-es stellt die Verbindung zwischen den öffentlichen Diensten und den
-privaten oder halbprivaten Einrichtungen, die in diesem Aufgabenbereich tätig sind, sicher;
+es prüft die allgemeinen Fragen um die Unterstützung von Kindern; es
+stellt die Verbindung zwischen den öffentlichen Diensten und den privaten oder halbprivaten Einrichtungen, die in diesem Aufgabenbereich
+tätig sind, sicher;
 es ermöglicht die Ausarbeitung von Empfehlungen zuhanden des Departementsvorstehers und des Staatsrates;
 es schlägt Forschungsprojekte zuhanden der betroffenen Dienste vor;
 es bestimmt Themen für kantonale Präventionskampagnen;
@@ -226,24 +218,55 @@ Das kantonale Jugendobservatorium setzt sich aus allen bedeutenden Akteuren im J
 Jugendlichen zusammen. *
 3
 
-Der Staatsrat legt auf dem Reglementsweg die Zusammensetzung, die
-Befugnisse und die Tätigkeit des kantonalen Jugendobservatoriums fest. *
+Der Staatsrat legt auf dem Reglementsweg die Zusammensetzung, die Befugnisse und die Tätigkeit des kantonalen Jugendobservatoriums fest. *
 4
 
 5
 
-4
-
 …*
 
+Art. 9a *
+1
+
+Jugendparlament
+
+Es wird ein Jugendparlament (nachfolgend: das Parlament) eingerichtet.
+
+Das Parlament ist verwaltungstechnisch dem Departement zugeordnet,
+das ihm die für seine Arbeit erforderlichen Mittel zur Verfügung stellt.
+2
+
+Das Ziel des Parlaments ist es, die Jugend gegenüber den politischen und
+administrativen Behörden zu vertreten und diese für die Belange der Kinder
+und Jugendlichen zu sensibilisieren.
+3
+
+4
+
 850.4
+Das Parlament tauscht sich durch seine Vertreter über die Anliegen der
+Kinder und Jugendlichen mit der Jugendkommission, dem kantonalen Jugendobservatorium und dem Grossen Rat aus.
+4
+
+Das Parlament setzt sich aus jungen Mitgliedern zusammen, welche die
+verschiedenen Berufs-, Studierenden- und Schulkreise, die verschiedenen
+Regionen des Kantons und die beiden Sprachgemeinschaften repräsentieren.
+5
+
+6
+
+Das Parlament ist parteipolitisch unabhängig.
+
+Der Staatsrat legt auf dem Reglementsweg die Zusammensetzung, die Befugnisse und die Funktionsweise dieses Parlaments fest.
+7
+
 3 Unterstützung
 Art. 10
 
 Aufgaben des Departements
 
-Das Departement trifft die erforderlichen Massnahmen, um die Koordination der Tätigkeiten der verschiedenen Jugendorganisationen oder Organisationen, die sich um die Jugend kümmern, zu fördern und zu unterstützen.
-Zu diesem Zweck verfügt es über einen entsprechenden Budgetbetrag.
+Das Departement trifft die erforderlichen Massnahmen, um die Koordination der Tätigkeiten der verschiedenen Jugendorganisationen oder Organisationen, die sich um die Jugend kümmern, zu fördern und zu unterstützen. Zu
+diesem Zweck verfügt es über einen entsprechenden Budgetbetrag.
 1
 
 Art. 11
@@ -263,8 +286,7 @@ die Förderung der Koordination der verschiedenen Organisationen;
 eine Unterstützung, insbesondere finanzieller Art, bei gewissen
 Projekten.
 
-Der Staatsrat legt mittels Verordnung die Kriterien zur Bewilligung und
-Verwendung der gesprochenen Beträge fest.
+Der Staatsrat legt mittels Verordnung die Kriterien zur Bewilligung und Verwendung der gesprochenen Beträge fest.
 2
 
 Art. 12
@@ -275,6 +297,9 @@ Das Departement überträgt die in Artikel 10 erwähnten Aufgaben einem
 Jugenddelegierten.
 1
 
+5
+
+850.4
 Letzterem obliegt die Aufgabe die Förderung, Unterstützung und Prävention in der Jugendpolitik voranzutreiben. Die verschiedenen Jugend- und Jugendhilfsorganisationen sollen motiviert werden, bei der Verwirklichung dieser Aufgabe mitzuwirken. Im Hinblick auf dieses Ziel unterstützt der Jugenddelegierte die Zusammenarbeit und die Projekte obgenannter Organisationen.
 2
 
@@ -289,16 +314,12 @@ die sich für die Jugend einsetzen, zu gewährleisten, namentlich zwischen:
 a)
 b)
 c)
+d)
+e)
 
 den kommunalen und kantonalen Verwaltungsbehörden;
 den Schulbehörden und der Lehrerschaft;
 den Vereinen für Kinderhilfe;
-5
-
-850.4
-d)
-e)
-
 den Jugendorganisationen;
 den sozio-kulturellen Vereinen, den Sportvereinen und den Elternvereinen;
 f)
@@ -319,6 +340,9 @@ diesem Zweck kann es die Unterstützung privater Organisationen anfordern.
 Vorbehalten bleiben die bundesrechtlichen und kantonalen Sonderbestimmungen.
 3
 
+6
+
+850.4
 4 Prävention
 Art. 14
 1
@@ -333,8 +357,8 @@ b)
 
 c)
 
-Präventionsprogramme und -massnahmen, welche die Fähigkeiten
-der Kinder und der jungen Menschen stärken, schwierige Lebenssituationen zu meistern;
+Präventionsprogramme und -massnahmen, welche die Fähigkeiten der
+Kinder und der jungen Menschen stärken, schwierige Lebenssituationen zu meistern;
 Massnahmen, die geeignet sind, Risikofaktoren, welche die körperliche und seelische Entwicklung von Kindern und jungen Menschen gefährden, in ihren Anfängen zu erkennen und zu vermindern;
 Massnahmen und Programme zur Sensibilisierung und/oder Ausbildung von Personen, die sich mit Kindern und jungen Menschen beschäftigen.
 
@@ -344,15 +368,12 @@ Besonderen Hilfs- und Unterstützungsmassnahmen für Kinder.
 2
 
 Es arbeitet mit den verschiedenen Jugend- und Jugendhilfsorganisationen
-sowie mit den vom Staat bezeichneten und anerkannten Kommissionen
-und Vereinigungen auf eidgenössischer, kantonaler oder regionaler Ebene
-zusammen.
+sowie mit den vom Staat bezeichneten und anerkannten Kommissionen und
+Vereinigungen auf eidgenössischer, kantonaler oder regionaler Ebene zusammen.
 3
 
-6
-
-850.4
-Das Departement ist in den obengenannten Bereichen das Aufsichtsorgan; vorbehalten bleiben die Bestimmungen des Gesundheitsgesetzes.
+Das Departement ist in den obengenannten Bereichen das Aufsichtsorgan;
+vorbehalten bleiben die Bestimmungen des Gesundheitsgesetzes.
 4
 
 Art. 15
@@ -372,12 +393,14 @@ Wenn die Gesundheit und die körperliche, seelische oder soziale Entwicklung ein
 Frist, falls möglich in Zusammenarbeit mit den Eltern, die notwendigen Kinderschutzmassnahmen ein.
 1
 
+7
+
+850.4
 Diese Massnahmen sollen den Gefahren, die das Kindswohl bedrohen,
 vorbeugen, sie vermindern oder beseitigen.
 2
 
-Sie werden entweder im Einverständnis mit den Eltern oder im Rahmen
-einer gerichtlichen Vollstreckung oder durch die Kindes- und Erwachsenenschutzbehörde entschieden. *
+Sie werden entweder im Einverständnis mit den Eltern oder im Rahmen einer gerichtlichen Vollstreckung oder durch die Kindes- und Erwachsenenschutzbehörde entschieden. *
 3
 
 Die Durchführung dieser verschiedenen Aufgaben wird vom zuständigen
@@ -395,9 +418,6 @@ Zu diesem Zweck plant es verschiedene zu treffende Massnahmen und
 kann, falls erforderlich, Studien über besondere Fragestellungen veranlassen.
 2
 
-7
-
-850.4
 5.1 Kinder- und Jugendschutzmassnahmen
 Art. 18
 1
@@ -429,7 +449,11 @@ Das zuständige Amt arbeitet mit der Kindes- und Erwachsenenschutzbehörde zusam
 
 a)
 
+8
+
 die Lebensbedingungen eines Kindes zu überprüfen und eine Sozialabklärung vorzunehmen;
+
+850.4
 b) * den Kindes- und Erwachsenenschutzbehörden jene Fälle zu melden,
 die deren Einschreiten erfordern;
 c)
@@ -446,32 +470,27 @@ arbeitet die zuständige Amtsstelle mit den Gerichten zusammen. Sie kann
 angehalten werden:
 1
 
-a) * bei Anwendung der Strafbestimmungen des Bundesgesetzes über
-das Jugendstrafrecht mit dem Jugendgericht zusammenzuarbeiten;
+a) * bei Anwendung der Strafbestimmungen des Bundesgesetzes über das
+Jugendstrafrecht mit dem Jugendgericht zusammenzuarbeiten;
 b)
-im Rahmen von Eheschutzmassnahmen bei Trennung oder Scheidung die erzieherische Fähigkeit der Eltern abzuklären und Vorschläge über die Zuteilung der elterlichen Sorge, die Obhut und die Beibehaltung des persönlichen Verkehrs zu unterbreiten;
-
-8
-
-850.4
+im Rahmen von Eheschutzmassnahmen bei Trennung oder Scheidung
+die erzieherische Fähigkeit der Eltern abzuklären und Vorschläge über
+die Zuteilung der elterlichen Sorge, die Obhut und die Beibehaltung
+des persönlichen Verkehrs zu unterbreiten;
 c)
-
 im Rahmen eines gerichtlichen Verfahrens Befragungen von Kindern
 vorzunehmen.
-
 Art. 21
 
 Erziehungsaufsicht und Erziehungsbeistand
 
 Die Erteilung von Mandaten für Erziehungsaufsicht (Art. 307 Abs. 3 ZGB)
-und Erziehungsbeistandschaft (Art. 308 Abs. 1 und 2 ZGB) fällt in den Zuständigkeitsbereich der Kindes- und Erwachsenenschutzbehörde der
-Wohnsitzgemeinde des Kindes. *
+und Erziehungsbeistandschaft (Art. 308 Abs. 1 und 2 ZGB) fällt in den Zuständigkeitsbereich der Kindes- und Erwachsenenschutzbehörde der Wohnsitzgemeinde des Kindes. *
 1
 
 Die von der Gerichts- oder der Kindes- und Erwachsenenschutzbehörde
 angeordneten Massnahmen wie Erziehungsaufsicht (Art. 307 Abs. 3 ZGB)
-und Erziehungsbeistandschaft (Art. 308 Abs. 1 und 2 ZGB) müssen im
-Prinzip vom zuständigen Amt ausgeführt werden. *
+und Erziehungsbeistandschaft (Art. 308 Abs. 1 und 2 ZGB) müssen im Prinzip vom zuständigen Amt ausgeführt werden. *
 2
 
 3
@@ -486,25 +505,26 @@ Die Fakturierungsmodalitäten, der in Rechnung gestellte Betrag und die
 Beteiligung der Eltern werden in einer Verordnung des Staatsrates festgelegt. *
 5
 
+9
+
+850.4
 Art. 22
 
 Obhutsmandat
 
 Wenn die Gerichts- oder die Kindes- und Erwachsenenschutzbehörde die
-Obhut über ein Kind entzieht (Art. 310 ZGB), kann dem zuständigen Amt
-ein sogenanntes Obhutsmandat übertragen werden. *
+Obhut über ein Kind entzieht (Art. 310 ZGB), kann dem zuständigen Amt ein
+sogenanntes Obhutsmandat übertragen werden. *
 1
 
-Das Amt bezeichnet hierfür einen seiner Mitarbeiter und sorgt für die Unterbringung des Kindes in einer Familie oder in einer sozialpädagogischen
-Institution.
+Das Amt bezeichnet hierfür einen seiner Mitarbeiter und sorgt für die Unterbringung des Kindes in einer Familie oder in einer sozialpädagogischen Institution.
 2
 
 Art. 23
 
 Dringliche Massnahmen
 
-Wenn Gefahr droht, kann das zuständige Amt das Kind unverzüglich an
-einem anderen Ort unterbringen oder gegen seine Unterbringung einschreiten. Es sorgt sodann innert fünf Tagen für das Einschreiten der Kindes- und
+Wenn Gefahr droht, kann das zuständige Amt das Kind unverzüglich an einem anderen Ort unterbringen oder gegen seine Unterbringung einschreiten. Es sorgt sodann innert fünf Tagen für das Einschreiten der Kindes- und
 Erwachsenenschutzbehörde. *
 1
 
@@ -512,15 +532,12 @@ In diesen Fällen ist das Einverständnis der Inhaber der elterlichen Sorge
 nicht erforderlich.
 2
 
-9
-
-850.4
 Art. 24
 
 Vertretungsbeistand
 
-Die Gerichts- oder die Kindes- und Erwachsenenschutzbehörde kann in
-einer dringenden Angelegenheit oder für bestimmte Aufgaben das zuständige Amt damit beauftragen, das Kind mittels eines Vertretungsbeistandes zu
+Die Gerichts- oder die Kindes- und Erwachsenenschutzbehörde kann in einer dringenden Angelegenheit oder für bestimmte Aufgaben das zuständige
+Amt damit beauftragen, das Kind mittels eines Vertretungsbeistandes zu
 vertreten, wenn die gesetzlichen Vertreter verhindert sind oder ein Interessenkonflikt vorliegt. *
 1
 
@@ -543,9 +560,13 @@ zu erbringen, wird vom Staatsrat erteilt, der die Voraussetzungen in einer
 Verordnung festhält.
 2
 
-Das zuständige Amt arbeitet direkt mit der Dienststelle oder dem mit dieser Aufgabe betreuten privaten Leistungserbringer zusammen.
+Das zuständige Amt arbeitet direkt mit der Dienststelle oder dem mit dieser
+Aufgabe betreuten privaten Leistungserbringer zusammen.
 3
 
+10
+
+850.4
 Art. 26
 1
 
@@ -553,13 +574,13 @@ Andere Aufgaben des zuständigen Amtes
 
 Es interveniert bei Namensänderungen von Kindern.
 
-Es achtet darauf, dass bei Bestehen eines ausserehelichen Kindesverhältnisses die notwendigen Massnahmen getroffen werden; das Amt wird
-durch die zuständige Dienststelle über die Geburt eines ausserehelichen
-Kindes informiert.
+Es achtet darauf, dass bei Bestehen eines ausserehelichen Kindesverhältnisses die notwendigen Massnahmen getroffen werden; das Amt wird durch
+die zuständige Dienststelle über die Geburt eines ausserehelichen Kindes
+informiert.
 2
 
-Ihm können zusätzliche Sonderaufgaben übertragen werden, sofern es
-das Kindeswohl erfordert.
+Ihm können zusätzliche Sonderaufgaben übertragen werden, sofern es das
+Kindeswohl erfordert.
 3
 
 Art. 27
@@ -569,9 +590,6 @@ Organisation
 Das zuständige Amt besteht aus regionalen Beratungsstellen. Die Organisation wird durch den Staatsrat festgelegt.
 1
 
-10
-
-850.4
 5.2 Platzierungen
 Art. 28
 
@@ -584,8 +602,10 @@ Art. 29
 
 Ausbildung
 
-Unter Berücksichtigung der entsprechenden Bundesgesetzgebung trifft
-das Departement die notwendigen Massnahmen, um die Aus- und Weiterbildung des Personals der verschiedenen bewilligungspflichtigen Einrichtungen zu fördern und zu verbessern.
+Unter Berücksichtigung der entsprechenden Bundesgesetzgebung trifft das
+Departement die notwendigen Massnahmen, um die Aus- und Weiterbildung
+des Personals der verschiedenen bewilligungspflichtigen Einrichtungen zu
+fördern und zu verbessern.
 1
 
 Im übrigen wacht es darüber, dass die obenerwähnten Einrichtungen über
@@ -597,13 +617,17 @@ Art. 30
 
 Aufgaben des Departements
 
-Unter Berücksichtigung der entsprechenden Bundesgesetzgebung bewilligt und beaufsichtigt das Departement die Tagesbetreuungsstätten für Kinder.
+Unter Berücksichtigung der entsprechenden Bundesgesetzgebung bewilligt
+und beaufsichtigt das Departement die Tagesbetreuungsstätten für Kinder.
 1
 
 Es erbringt unterstützende und beraterische Leistungen zugunsten dieser
 Einrichtungen.
 2
 
+11
+
+850.4
 Es berät die Gemeinden und Gemeindevereinigungen bei der Schaffung
 solcher Einrichtungen.
 3
@@ -613,26 +637,19 @@ Art. 31
 Bewilligung und Aufsicht
 
 Eine Verordnung des Staatsrates regelt die Fragen in Zusammenhang mit
-der Bewilligung und mit der Aufsicht von Kindern in Tagesstätten und bei
-Tagesmüttern.
+der Bewilligung und mit der Aufsicht von Kindern in Tagesstätten und bei Tagesmüttern.
 1
 
-11
-
-850.4
 Art. 32
 
 Aufgaben der Gemeinden
 
-Gemeinden oder Gemeindevereinigungen treffen die geeigneten Massnahmen, um sicherzustellen, dass private oder öffentliche familienexterne
-Aufnahmeplätze für Kinder von der Geburt bis zum Ende der Primarschule
-der Nachfrage genügen.
+Gemeinden oder Gemeindevereinigungen treffen die geeigneten Massnahmen, um sicherzustellen, dass private oder öffentliche familienexterne Aufnahmeplätze für Kinder von der Geburt bis zum Ende der Primarschule der
+Nachfrage genügen.
 1
 
-Die Gemeinden werden damit beauftragt, die Bedürfnisse für solche
-Strukturen aufzuzeigen, die Benützer über das vorhandene Angebot und
-die Aufnahmebedingungen zu informieren und die Verwendung zur Verfügung stehender Mittel in diesem Bereich zu koordinieren. Sie können diese
-Aufgaben den sozialmedizinischen Zentren übertragen.
+Die Gemeinden werden damit beauftragt, die Bedürfnisse für solche Strukturen aufzuzeigen, die Benützer über das vorhandene Angebot und die Aufnahmebedingungen zu informieren und die Verwendung zur Verfügung stehender Mittel in diesem Bereich zu koordinieren. Sie können diese Aufgaben
+den sozialmedizinischen Zentren übertragen.
 2
 
 Die Gemeinden sind besorgt, den Benutzern ein angemessenes, differenziertes und tragbares Angebot für die Tagesplatzierung zu ermöglichen.
@@ -642,7 +659,8 @@ Art. 33
 
 Beteiligung des Kantons
 
-Der Kanton beteiligt sich an den Kosten der bewilligten Tagesbetreuungseinrichtungen mit erweiterten Öffnungszeiten auf der Grundlage eines Leistungsvertrags, welcher zwischen 30 und 35 Prozent der anerkannten Löhne und Kosten der Erziehungsmaterialien ausmacht. *
+Der Kanton beteiligt sich an den Kosten der bewilligten Tagesbetreuungseinrichtungen mit erweiterten Öffnungszeiten auf der Grundlage eines Leistungsvertrags, welcher zwischen 30 und 35 Prozent der anerkannten Löhne
+und Kosten der Erziehungsmaterialien ausmacht. *
 1
 
 Der Kanton beteiligt sich am anerkannten Erziehungsmaterial auf der
@@ -652,8 +670,8 @@ Grundlage eines Pauschalbetrags pro Kind. *
 Die Tagesmüttervereinigungen sind den Tageseinrichtungen gleichgestellt. *
 3
 
-Die Bedingungen und die Modalitäten der Unterstützung durch den
-Kanton werden mittels Verordnung des Staatsrates festgelegt. *
+Die Bedingungen und die Modalitäten der Unterstützung durch den Kanton
+werden mittels Verordnung des Staatsrates festgelegt. *
 4
 
 Eine Weisung des Departements legt die Bedingungen für die Bewilligung
@@ -661,21 +679,19 @@ zur Eröffnung von Tageseinrichtungen sowie für die Schaffung eines Netzes
 von Tagesmüttern fest. *
 5
 
+12
+
+850.4
 5.2.2 Platzierung mit Unterbringung bei Pflegeeltern
 Art. 34
 
 Bewilligung und Aufsicht
 
 Wer ein Kind bei sich aufnimmt, benötigt eine Bewilligung der zuständigen
-Behörde sowie für jedes aufzunehmende Kind eine auf den Namen des
-Kindes ausgestellte Bewilligung, wenn das Kind für mehr als einen Monat
-gegen Entgelt oder für mehr als drei Monate unentgeltlich aufgenommen
+Behörde sowie für jedes aufzunehmende Kind eine auf den Namen des Kindes ausgestellte Bewilligung, wenn das Kind für mehr als einen Monat gegen Entgelt oder für mehr als drei Monate unentgeltlich aufgenommen
 wird. *
 1
 
-12
-
-850.4
 Wer entgeltlich oder unentgeltlich regelmässig im Rahmen von Kriseninterventionen Kinder bei sich aufnimmt, benötigt ab dem ersten Aufnahmetag eine Bewilligung. Solche Bewilligungen sollen jedoch die Ausnahme bilden. *
 2
 
@@ -701,8 +717,8 @@ Art. 35
 Ausnahme von einer Bewilligung
 
 Für die Betreuung und Platzierung von Kindern im Rahmen von Schüleraustauschprogrammen, Au-pair-Einsätzen und vergleichbaren Aufenthalten
-ausserhalb des Elternhauses, die nicht behördlich angeordnet werden,
-muss keine Bewilligung eingeholt werden. *
+ausserhalb des Elternhauses, die nicht behördlich angeordnet werden, muss
+keine Bewilligung eingeholt werden. *
 1
 
 Die Platzierung kann jedoch untersagt werden, falls das Kindeswohl es erfordert.
@@ -721,6 +737,9 @@ und Sozialhilfe zuständigen Körperschaften.
 Der Staatsrat erlässt eine Verordnung über die Aufteilung der Platzierungskosten von Kindern bei Pflegeeltern.
 2
 
+13
+
+850.4
 5.2.3 Adoption
 Art. 37
 
@@ -730,16 +749,12 @@ Das Departement informiert und unterstützt die Personen, die ein Kind adoptiere
 um die zukünftigen Eltern auf die Adoption vorzubereiten. *
 1
 
-13
-
-850.4
 Es stellt Nachforschungen an und prüft, ob die zukünftigen Adoptiveltern
 geeignet sind, dem Wohl und den Bedürfnissen des Kindes, das sie aufzunehmen gedenken, zu entsprechen. *
 2
 
-Es erteilt die Zustimmung zur Aufnahme eines Kindes und stellt die entsprechende Bewilligung nur aus, wenn die im Bundesrecht aufgeführten
-Bedingungen erfüllt sind. Es übt ebenfalls die Aufsicht über die Platzierung
-von Kindern hinsichtlich ihrer Adoption aus. *
+Es erteilt die Zustimmung zur Aufnahme eines Kindes und stellt die entsprechende Bewilligung nur aus, wenn die im Bundesrecht aufgeführten Bedingungen erfüllt sind. Es übt ebenfalls die Aufsicht über die Platzierung von
+Kindern hinsichtlich ihrer Adoption aus. *
 3
 
 Art. 38
@@ -757,26 +772,27 @@ Art. 39
 Ferienkolonien und Lager
 
 Der Betrieb oder die Vermietung von Einrichtungen, die Kinder während
-den Schulferien oder für eine kurze Dauer beherbergen, bedarf der Bewilligung und untersteht der Aufsicht des Departements. Die Aufsicht und die
-Erneuerung der Bewilligung kann den Gemeinden übertragen werden.
+den Schulferien oder für eine kurze Dauer beherbergen, bedarf der Bewilligung und untersteht der Aufsicht des Departements. Die Aufsicht und die Erneuerung der Bewilligung kann den Gemeinden übertragen werden.
 1
 
 Die Aufsicht über die Organisation von Ferienlagern kann vom Departement übernommen werden.
 2
 
-Das Departement erstellt ein Register der bewilligten Einrichtungen, das
-alle erforderlichen Informationen enthält. Dieses Register wird einmal pro
-Jahr aktualisiert.
+Das Departement erstellt ein Register der bewilligten Einrichtungen, das alle erforderlichen Informationen enthält. Dieses Register wird einmal pro Jahr
+aktualisiert.
 3
 
 Art. 40
 
 Kinderheime und Internate
 
-Internate und Heime, die Kinder während kurzer oder längerer Zeit aufnehmen und keine sozialpädagogischen Leistungen erbringen, unterliegen
-der Bewilligungspflicht und der Aufsicht des Departementes.
+Internate und Heime, die Kinder während kurzer oder längerer Zeit aufnehmen und keine sozialpädagogischen Leistungen erbringen, unterliegen der
+Bewilligungspflicht und der Aufsicht des Departementes.
 1
 
+14
+
+850.4
 Art. 41
 
 Bewilligung
@@ -788,9 +804,6 @@ dieser Beherbergungsarten sowie die Organisation von Ferienlagern.
 Vorbehalten bleiben die Bestimmungen des Bau- und Feuerpolizeigesetzes.
 2
 
-14
-
-850.4
 Art. 42
 
 Ausnahme von einer Bewilligung
@@ -812,8 +825,7 @@ kantonalen Planung, entspricht.
 2
 
 Die Voraussetzungen für die Erteilung einer Betriebsbewilligung sowie die
-Kontrolle dieser Einrichtungen werden mittels staatsrätlicher Verordnung
-geregelt.
+Kontrolle dieser Einrichtungen werden mittels staatsrätlicher Verordnung geregelt.
 3
 
 Art. 44
@@ -832,19 +844,19 @@ Jede Platzierung in einer unter Artikel 42 dieses Gesetzes aufgeführten
 Einrichtung bedarf der vorherigen Bewilligung des Departements; vorbehalten bleiben Platzierungen, die durch die Gerichtsbehörden angeordnet werden.
 1
 
-Der Staatsrat regelt mittels Verordnung die Voraussetzungen der Platzierungsbewilligung sowie die Art der Aufsicht über die plazierten Kinder.
-2
-
 15
 
 850.4
+Der Staatsrat regelt mittels Verordnung die Voraussetzungen der Platzierungsbewilligung sowie die Art der Aufsicht über die plazierten Kinder.
+2
+
 Art. 46
 
 Platzierungskosten
 
 Die Platzierungskosten, die dem Pensionspreis und den persönlichen finanziellen Mitteln entsprechen, werden in erster Linie von den Eltern und
 subsidiär von den zuständigen Körperschaften gemäss der kantonalen Gesetzgebung über die Eingliederung und die Sozialhilfe getragen. Der Betrag
-entspricht dem Beitrag der Eltern und wird in einem Beschluss des Staats rates festgelegt. *
+entspricht dem Beitrag der Eltern und wird in einem Beschluss des Staatsrates festgelegt. *
 1
 
 Die entsprechenden Beiträge des Kantons und der Gemeinden an den
@@ -853,22 +865,21 @@ Gemeindeanteil an den Gehältern des Personals der obligatorischen Schulen (eins
 2
 
 Die Platzierungskosten für Kinder und Jugendliche in Strukturen ausserhalb der obligatorischen Schulzeit werden nach Abzug des Elternanteils an
-den Pensionskosten und unter Berücksichtigung von deren finanziellen
-Möglichkeiten vom Kanton übernommen. *
+den Pensionskosten und unter Berücksichtigung von deren finanziellen Möglichkeiten vom Kanton übernommen. *
 3
 
 Art. 47
 
-Planung, Betriebskosten und Investitionen der spezialiserten
-Institutionen
+Planung, Betriebskosten und Investitionen der spezialiserten Institutionen
 
 Das Departement fördert, plant, koordiniert und unterstützt finanziell den
-Betrieb der sozialpädagogischen Einrichtungen gemäss der entsprechenden Bundesgesetzgebung.
+Betrieb der sozialpädagogischen Einrichtungen gemäss der entsprechenden
+Bundesgesetzgebung.
 1
 
 Der Staat kann Subventionen für den Erwerb von Bauland und Gebäuden,
-für den Bau, die Vergrösserung und die Renovation von Gebäuden sowie
-für die Installation und Ausstattung zusprechen. *
+für den Bau, die Vergrösserung und die Renovation von Gebäuden sowie für
+die Installation und Ausstattung zusprechen. *
 2
 
 Die Bestimmungen zur Beteiligung des Kantons an den Betriebs- und Investitionskosten von sonderpädagogischen Einrichtungen werden mittels
@@ -876,24 +887,23 @@ Verordnung des Staatsrates geregelt. *
 3
 
 Art. 47a * Freiheitsbeschränkende Massnahmen für Minderjährige
-Jedem Minderjährigen, der vorsätzlich einer Vorschrift, die das Zusammenleben in der Einrichtung regelt, oder einer Anordnung der einweisenden
-Behörde oder der Heimleitung sowie des Personals der Einrichtung zuwiderhandelt, können disziplinarische Sanktionen auferlegt werden.
+Jedem Minderjährigen, der vorsätzlich einer Vorschrift, die das Zusammenleben in der Einrichtung regelt, oder einer Anordnung der einweisenden Behörde oder der Heimleitung sowie des Personals der Einrichtung zuwiderhandelt, können disziplinarische Sanktionen auferlegt werden.
 1
-
-Die geltenden Disziplinartatbestände, die disziplinarischen Sanktionen sowie die Weisungen und Sicherheitsmassnahmen werden mittels Verordnung des Staatsrates geregelt.
-2
 
 16
 
 850.4
-Die Anordnung und Ausführung von freiheitsbeschränkenden Massnahmen während der jugendstrafrechtlichen oder kindesschutzrechtlichen
-Einweisungen in sozialpädagogischen Einrichtungen im Sinne von Artikel
-43 werden mittels Verordnung des Staatsrates geregelt.
+Die geltenden Disziplinartatbestände, die disziplinarischen Sanktionen sowie die Weisungen und Sicherheitsmassnahmen werden mittels Verordnung
+des Staatsrates geregelt.
+2
+
+Die Anordnung und Ausführung von freiheitsbeschränkenden Massnahmen
+während der jugendstrafrechtlichen oder kindesschutzrechtlichen Einweisungen in sozialpädagogischen Einrichtungen im Sinne von Artikel 43 werden
+mittels Verordnung des Staatsrates geregelt.
 3
 
 Art. 47b * Geschlossene Zimmer
-Das Departement ist für die Bewilligung von geschlossenen Zimmern in
-sozialpädagogischen Einrichtungen für Minderjährige zuständig.
+Das Departement ist für die Bewilligung von geschlossenen Zimmern in sozialpädagogischen Einrichtungen für Minderjährige zuständig.
 1
 
 Die Modalitäten für die Schaffung von geschlossenen Zimmern sowie die
@@ -903,39 +913,38 @@ Verordnung des Staatsrates geregelt.
 
 Art. 47c * Beschwerde
 Gegen Verfügungen über freiheitsbeschränkende Massnahmen kann die
-betroffene Person, ihr gesetzlicher Vertreter oder eine ihr nahestehende
-volljährige Person innert drei Tagen nach Eröffnung des Entscheids beim
-Departement schriftlich Beschwerde einreichen.
+betroffene Person, ihr gesetzlicher Vertreter oder eine ihr nahestehende volljährige Person innert drei Tagen nach Eröffnung des Entscheids beim Departement schriftlich Beschwerde einreichen.
 1
 
 Die Beschwerde hat keine aufschiebende Wirkung, ausser in Fällen, bei
 denen die Untersuchungsbehörde dies aus wichtigen Gründen oder auf Antrag der betroffenen Person oder ihres gesetzlichen Vertreters vorsieht.
 2
 
-Gegen den Entscheid des Departements kann innert 30 Tagen nach seiner Eröffnung beim Staatsrat Beschwerde eingereicht werden.
+Gegen den Entscheid des Departements kann innert 30 Tagen nach seiner
+Eröffnung beim Staatsrat Beschwerde eingereicht werden.
 3
 
 Die Bestimmungen des Einführungsgesetzes zum Bundesgesetz über das
 Jugendstrafrecht bleiben vorbehalten.
 4
 
+17
+
+850.4
 6 Spezialisierte Leistungen
 Art. 48
 
 Aufgaben des Departements
 
 Wenn die psychosoziale Entwicklung eines Kindes gestört oder gefährdet
-ist, bietet das Departement ambulante spezialisierte Leistungen in Form
-von Erziehungsberatung, Schulpsychologie, Kinder- und Jugendpsychologie, Logopädie oder Psychomotorik an. Es kann im Rahmen seiner Finanzkompetenzen für gewisse Aufgaben Leistungsverträge mit privaten, halbprivaten oder öffentlichen Organisationen oder Leistungsanbietern abschliessen. *
+ist, bietet das Departement ambulante spezialisierte Leistungen in Form von
+Erziehungsberatung, Schulpsychologie, Kinder- und Jugendpsychologie, Logopädie oder Psychomotorik an. Es kann im Rahmen seiner Finanzkompetenzen für gewisse Aufgaben Leistungsverträge mit privaten, halbprivaten
+oder öffentlichen Organisationen oder Leistungsanbietern abschliessen. *
 1
 
-17
-
-850.4
 Wenn die frühkindliche Entwicklung durch eine Behinderung beeinträchtigt
 ist oder die Gefahr dazu besteht, bietet das Departement heilpädagogische
-Leistungen im Rahmen der Frühberatung an. Es kann im Rahmen seiner
-Finanzkompetenzen für gewisse Aufgaben Leistungsverträge mit privaten,
+Leistungen im Rahmen der Frühberatung an. Es kann im Rahmen seiner Finanzkompetenzen für gewisse Aufgaben Leistungsverträge mit privaten,
 halbprivaten oder öffentlichen Organisationen abschliessen. *
 2
 
@@ -971,6 +980,9 @@ Erstellen von Gutachten.
 Er kann Leistungen auch über das Mündigkeitsalter hinaus erbringen, sofern die jungen Menschen noch in Ausbildung sind.
 3
 
+18
+
+850.4
 4
 
 Er erbringt zudem Leistungen:
@@ -985,13 +997,10 @@ c)
 für die Gesundheitsfachleute;
 d) * für die Gerichts- und die Kindes- und Erwachsenenschutzbehörde;
 e)
-für private oder öffentliche spezialisierte Organisationen, Einrichtungen und Dienste.
-18
-
-850.4
+für private oder öffentliche spezialisierte Organisationen, Einrichtungen
+und Dienste.
 Das Departement schliesst einen Leistungsvertrag mit dem Spital Wallis
-ab, um die Zusammenarbeit und die Leistungen auf dem Gebiet der Kinder- und Jugendpsychiatrie nach Absprache mit dem zuständigen Amt zu
-definieren. *
+ab, um die Zusammenarbeit und die Leistungen auf dem Gebiet der Kinderund Jugendpsychiatrie nach Absprache mit dem zuständigen Amt zu definieren. *
 5
 
 Art. 50
@@ -1029,23 +1038,22 @@ Art. 52
 
 Organisation
 
-Der Staatsrat legt die Organisation der heilpädagogischen Frühberatung
-im Kanton auf dem Verordnungswege fest. *
-1
-
-7 Verschiedene Bestimmungen
-Art. 53
-
-Melderecht *
-
-Jeder hat das Recht, eine ihm bekannte Situation, die das Wohlergehen
-eines Kindes gefährdet, der Kindes- und Erwachsenenschutzbehörde oder
-dem Departement zu melden.
+Der Staatsrat legt die Organisation der heilpädagogischen Frühberatung im
+Kanton auf dem Verordnungswege fest. *
 1
 
 19
 
 850.4
+7 Verschiedene Bestimmungen
+Art. 53
+
+Melderecht *
+
+Jeder hat das Recht, eine ihm bekannte Situation, die das Wohlergehen eines Kindes gefährdet, der Kindes- und Erwachsenenschutzbehörde oder
+dem Departement zu melden.
+1
+
 Art. 54
 
 Meldepflicht
@@ -1055,9 +1063,9 @@ einer Funktion in Verbindung mit Kindern, sei es hauptberuflich, nebenberuflich 
 muss ihren Vorgesetzten oder fehlendenfalls die Kindes- und Erwachsenenschutzbehörde benachrichtigen. *
 1
 
-Falls eine Meldung beim Vorgesetzten erfolgt, ist dieser gehalten, unverzüglich zu handeln, insbesondere um die Gefahrensituation zu beenden,
-um alle notwendigen Massnahmen im Interesse des Kindes zu treffen und
-um Beweise zu sichern.
+Falls eine Meldung beim Vorgesetzten erfolgt, ist dieser gehalten, unverzüglich zu handeln, insbesondere um die Gefahrensituation zu beenden, um
+alle notwendigen Massnahmen im Interesse des Kindes zu treffen und um
+Beweise zu sichern.
 2
 
 Strafbare Handlungen, die von Amtes wegen geahndet werden, sind der
@@ -1076,12 +1084,16 @@ Art. 55
 
 Informationsrecht
 
-Wenn das Kindeswohl es rechtfertigt und nach Einholung des Einverständnisses des Inhabers der elterlichen Sorge, kann jede Person im Rahmen ihres Berufs, Auftrags oder ihrer Funktion in Zusammenhang mit Kindern, sei es auf hauptberuflicher, nebenberuflicher oder aushilfsweiser Basis, die notwendigen Informationen an die Behörden oder an andere zuständige Dienste weiterleiten.
+Wenn das Kindeswohl es rechtfertigt und nach Einholung des Einverständnisses des Inhabers der elterlichen Sorge, kann jede Person im Rahmen ihres Berufs, Auftrags oder ihrer Funktion in Zusammenhang mit Kindern, sei
+es auf hauptberuflicher, nebenberuflicher oder aushilfsweiser Basis, die notwendigen Informationen an die Behörden oder an andere zuständige Dienste weiterleiten.
 1
 
 Ist das Kindeswohl schwer bedroht, kann von der Einholung des Einverständnisses des Inhabers der elterlichen Sorge abgesehen werden.
 2
 
+20
+
+850.4
 Art. 56
 
 Mediation
@@ -1100,17 +1112,12 @@ Die Unabhängigkeit des Mediators muss gewährleistet sein.
 
 Der Staatsrat legt in einem Reglement die Rolle des Mediators fest.
 
-20
-
-850.4
 Art. 57
 
 Kommission zum Schutz der Kinder im Zusammenhang mit kinematographischen Vorstellungen und anderen Medienerzeugnissen
 
-Es wird eine Kommission zum Schutz der Kinder im Zusammenhang mit
-kinematographischen Vorstellungen und anderen Medienerzeugnissen, die
-in der Öffentlichkeit stattfinden, geschaffen. Diese hat insbesondere den
-Auftrag:
+Es wird eine Kommission zum Schutz der Kinder im Zusammenhang mit kinematographischen Vorstellungen und anderen Medienerzeugnissen, die in
+der Öffentlichkeit stattfinden, geschaffen. Diese hat insbesondere den Auftrag:
 1
 
 a)
@@ -1131,26 +1138,24 @@ Art. 58
 Mitwirkung der Behörden und Informationsaustausch
 
 Das zuständige Amt kann im Rahmen der Ausübung seiner Aufgaben, und
-wenn das Kindeswohl ernsthaft bedroht ist, die Unterstützung der Polizei
-anfordern.
+wenn das Kindeswohl ernsthaft bedroht ist, die Unterstützung der Polizei anfordern.
 1
 
-Das Gericht, die Strafverfolgungsbehörden, die kantonalen und kommunalen Verwaltungsdienste, die öffentlichen und privaten Einrichtungen, die
-im medizinischen oder sozialen Bereich tätigen Personen, die Schulbehörden sowie die Mitarbeiter der privaten und halbprivaten Institutionen, die
-sich um Kinder kümmern, sind gehalten, ihm auf Anfrage alle nötigen Daten
-und Informationen zukommen zu lassen, wenn der Kindesschutz dies erfordert. Ist das Kindeswohl gefährdet, sind diese Instanzen ebenfalls zur Mitarbeit gehalten. *
+Das Gericht, die Strafverfolgungsbehörden, die kantonalen und kommunalen Verwaltungsdienste, die öffentlichen und privaten Einrichtungen, die im
+medizinischen oder sozialen Bereich tätigen Personen, die Schulbehörden
+sowie die Mitarbeiter der privaten und halbprivaten Institutionen, die sich um
+Kinder kümmern, sind gehalten, ihm auf Anfrage alle nötigen Daten und Informationen zukommen zu lassen, wenn der Kindesschutz dies erfordert. Ist
+das Kindeswohl gefährdet, sind diese Instanzen ebenfalls zur Mitarbeit gehalten. *
 2
-
-Während der Strafverfolgung, bei der Kinder involviert sind oder das Kindeswohl gefährdet ist, können die Strafverfolgungsbehörden, wenn diese
-feststellen, dass andere Massnahmen notwendig sind, das Departement
-oder die zuständigen kantonalen und kommunalen Dienste über die Strafverfolgung und die getroffenen Massnahmen informieren. Wenn es das
-Kindeswohl erfordert, können die Verantwortlichen der Strafverfolgung zulassen, dass das Amt für Kindesschutz an der Kindsbefragung anwesend
-ist. *
-3
 
 21
 
 850.4
+Während der Strafverfolgung, bei der Kinder involviert sind oder das Kindeswohl gefährdet ist, können die Strafverfolgungsbehörden, wenn diese
+feststellen, dass andere Massnahmen notwendig sind, das Departement
+oder die zuständigen kantonalen und kommunalen Dienste über die Strafverfolgung und die getroffenen Massnahmen informieren. Wenn es das Kindeswohl erfordert, können die Verantwortlichen der Strafverfolgung zulassen, dass das Amt für Kindesschutz an der Kindsbefragung anwesend ist. *
+3
+
 Wenn es das Kindeswohl erfordert, kann die zuständige Dienststelle dem
 Gericht, der Staatsanwaltschaft, der Kindes- und Erwachsenenschutzbehörde sowie dem Kommandanten der Kantonspolizei nützliche Informationen, die in ihren Kompetenzbereich fallen, übermitteln, ohne dass sie durch
 den Staatsrat vom Amtsgeheimnis entbunden werden muss. *
@@ -1187,27 +1192,28 @@ Die im Zeitpunkt der Inkrafttretung des vorliegenden Gesetzes hängigen
 Verfahren werden nach neuem Recht weitergeführt.
 1
 
+22
+
+850.4
 Auf der Grundlage von Artikel 197 Ziffer 2 der Bundesverfassung (Übergangsbestimmungen zur NFA) übernimmt der Kanton ab Inkrafttreten des
 Bundesbeschlusses vom 3. Oktober 2003 über die NFA die bisherigen Leistungen der Invalidenversicherung an die Sonderschulung (einschliesslich
 der heilpädagogischen Früherziehung gemäss Art. 19 IVG), bis das kantonale Sonderschulkonzept genehmigt wird. *
 2
 
-22
-
-850.4
 Diese Übergangsbestimmung ist auf die konkreten Bestimmungen des
-Bundesgesetzes über die Invalidenversicherung vom 19. Juni 1959 in seiner am 31. Dezember 2007 in Kraft stehenden Fassung (Art. 19, 73 Abs. 1
-und 2 Bst. a IVG) anwendbar. Was die Modalitäten betrifft, ist der Anspruch
-auf das Grundangebot im Bereich der Sonderpädagogik in Bezug auf
-Quantität und Qualität der Leistungen analog zum Bundesrecht, das bis zur
-Einführung der vorliegenden Übergangsbestimmung galt, gewährleistet. *
+Bundesgesetzes über die Invalidenversicherung vom 19. Juni 1959 in seiner
+am 31. Dezember 2007 in Kraft stehenden Fassung (Art. 19, 73 Abs. 1 und
+2 Bst. a IVG) anwendbar. Was die Modalitäten betrifft, ist der Anspruch auf
+das Grundangebot im Bereich der Sonderpädagogik in Bezug auf Quantität
+und Qualität der Leistungen analog zum Bundesrecht, das bis zur Einführung der vorliegenden Übergangsbestimmung galt, gewährleistet. *
 3
 
 Art. 62
 
 Vollstreckungsbestimmungen
 
-Der Staatsrat erlässt alle notwendigen Bestimmungen, um eine einheitliche Anwendung des vorliegenden Gesetzes zu gewährleisten.
+Der Staatsrat erlässt alle notwendigen Bestimmungen, um eine einheitliche
+Anwendung des vorliegenden Gesetzes zu gewährleisten.
 1
 
 Art. 63
@@ -1245,64 +1251,12 @@ Der Staatsrat legt das Datum des Inkrafttretens dieses Gesetzes fest.
 Änderungstabelle - Nach Beschluss
 Beschluss
 11.05.2000
-
-Inkrafttreten
-01.06.2001
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
 14.09.2006
-
-01.01.2007
-
-Art. 20 Abs. 1, a)
-
-geändert
-
 16.06.2010
-
-01.01.2011
-
-Art. 48 Abs. 1
-
-geändert
-
 16.06.2010
-
-01.01.2011
-
-Art. 48 Abs. 2
-
-geändert
-
 16.06.2010
-
-01.01.2011
-
-Art. 52 Abs. 1
-
-geändert
-
 16.06.2010
-
-01.01.2011
-
-Art. 61 Abs. 2
-
-eingefügt
-
 16.06.2010
-
-01.01.2011
-
-Art. 61 Abs. 3
-
-eingefügt
-
 15.09.2011
 15.09.2011
 15.09.2011
@@ -1320,7 +1274,44 @@ eingefügt
 15.09.2011
 15.09.2011
 15.03.2012
+15.03.2012
+15.03.2012
+13.06.2014
+13.06.2014
+13.06.2014
+13.06.2014
+13.06.2014
+13.06.2014
+13.06.2014
+13.06.2014
+13.06.2014
+13.06.2014
+13.06.2014
+13.06.2014
+13.06.2014
+13.06.2014
+13.06.2014
+13.06.2014
+13.06.2014
+13.06.2014
+13.06.2014
+13.06.2014
+13.06.2014
+13.06.2014
+13.06.2014
+13.06.2014
+13.06.2014
 
+24
+
+Inkrafttreten
+01.06.2001
+01.01.2007
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
 01.01.2012
 01.01.2012
 01.01.2012
@@ -1338,7 +1329,42 @@ eingefügt
 01.01.2012
 01.01.2012
 01.01.2013
+01.01.2013
+01.01.2013
+01.10.2014
+01.10.2014
+01.10.2014
+01.10.2014
+01.10.2014
+01.10.2014
+01.10.2014
+01.10.2014
+01.10.2014
+01.10.2014
+01.10.2014
+01.10.2014
+01.10.2014
+01.10.2014
+01.10.2014
+01.10.2014
+01.10.2014
+01.10.2014
+01.10.2014
+01.10.2014
+01.10.2014
+01.10.2014
+01.10.2014
+01.10.2014
+01.10.2014
 
+Element
+Erlass
+Art. 20 Abs. 1, a)
+Art. 48 Abs. 1
+Art. 48 Abs. 2
+Art. 52 Abs. 1
+Art. 61 Abs. 2
+Art. 61 Abs. 3
 Art. 21 Abs. 1
 Art. 21 Abs. 2
 Art. 21 Abs. 3
@@ -1356,1088 +1382,582 @@ Art. 47 Abs. 3
 Art. 61 Abs. 2
 Art. 61 Abs. 3
 Art. 47a
-
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-
-15.03.2012
-
-01.01.2013
-
 Art. 47b
-
-eingefügt
-
-15.03.2012
-
-01.01.2013
-
 Art. 47c
-
-eingefügt
-
-13.06.2014
-
-01.10.2014
-
 Art. 9 Abs. 1
-
-geändert
-
-13.06.2014
-
-01.10.2014
-
 Art. 9 Abs. 2
-
-geändert
-
-13.06.2014
-
-01.10.2014
-
 Art. 9 Abs. 3
-
-geändert
-
-13.06.2014
-
-01.10.2014
-
 Art. 9 Abs. 4
-
-geändert
-
-13.06.2014
-
-01.10.2014
-
 Art. 9 Abs. 5
-
-aufgehoben
-
-13.06.2014
-
-01.10.2014
-
 Art. 13 Abs. 1, h)
-
-geändert
-
-13.06.2014
-
-01.10.2014
-
 Art. 16 Abs. 3
-
-geändert
-
-13.06.2014
-
-01.10.2014
-
 Art. 19 Abs. 1
-
-geändert
-
-24
-
-Quelle Publikation
-BO/Abl. 25/2000,
-20/2001
-BO/Abl. 38/2006,
-52/2006
-BO/Abl. 28/2010,
-51/2010
-BO/Abl. 28/2010,
-51/2010
-BO/Abl. 28/2010,
-51/2010
-BO/Abl. 28/2010,
-51/2010
-BO/Abl. 28/2010,
-51/2010
-BO/Abl. 38/2011
-BO/Abl. 38/2011
-BO/Abl. 38/2011
-BO/Abl. 38/2011
-BO/Abl. 38/2011
-BO/Abl. 38/2011
-BO/Abl. 38/2011
-BO/Abl. 38/2011
-BO/Abl. 38/2011
-BO/Abl. 38/2011
-BO/Abl. 38/2011
-BO/Abl. 38/2011
-BO/Abl. 38/2011
-BO/Abl. 38/2011
-BO/Abl. 38/2011
-BO/Abl. 38/2011
-BO/Abl. 14/2012,
-7/2013
-BO/Abl. 14/2012,
-7/2013
-BO/Abl. 14/2012,
-7/2013
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-
-850.4
-Beschluss
-13.06.2014
-
-Inkrafttreten
-01.10.2014
-
-Element
 Art. 19 Abs. 1, b)
-
-Änderung
-geändert
-
-13.06.2014
-
-01.10.2014
-
 Art. 21 Abs. 1
-
-geändert
-
-13.06.2014
-
-01.10.2014
-
 Art. 21 Abs. 2
-
-geändert
-
-13.06.2014
-
-01.10.2014
-
 Art. 21 Abs. 4
-
-geändert
-
-13.06.2014
-
-01.10.2014
-
 Art. 21 Abs. 5
-
-geändert
-
-13.06.2014
-
-01.10.2014
-
 Art. 22 Abs. 1
-
-geändert
-
-13.06.2014
-
-01.10.2014
-
 Art. 23 Abs. 1
-
-geändert
-
-13.06.2014
-
-01.10.2014
-
 Art. 24 Abs. 1
-
-geändert
-
-13.06.2014
-
-01.10.2014
-
 Art. 25 Abs. 1
-
-geändert
-
-13.06.2014
-
-01.10.2014
-
 Art. 34 Abs. 1
-
-geändert
-
-13.06.2014
-
-01.10.2014
-
 Art. 34 Abs. 2
-
-geändert
-
-13.06.2014
-
-01.10.2014
-
 Art. 34 Abs. 3
-
-eingefügt
-
-13.06.2014
-
-01.10.2014
-
 Art. 34 Abs. 4
-
-eingefügt
-
-13.06.2014
-
-01.10.2014
-
 Art. 35 Abs. 1
-
-geändert
-
-13.06.2014
-
-01.10.2014
-
 Art. 37 Abs. 1
-
-geändert
-
-13.06.2014
-
-01.10.2014
-
 Art. 37 Abs. 2
-
-geändert
-
-13.06.2014
-
-01.10.2014
-
 Art. 37 Abs. 3
 
+Änderung
+Erstfassung
 geändert
-
-13.06.2014
-
-01.10.2014
-
-Art. 48 Abs. 1
-
 geändert
-
-13.06.2014
-
-01.10.2014
-
-Titel 6.1
-
 geändert
-
-13.06.2014
-
-01.10.2014
-
-Art. 49 Abs. 1
-
 geändert
-
-13.06.2014
-
-01.10.2014
-
-Art. 49 Abs. 4, d)
-
+eingefügt
+eingefügt
 geändert
-
-13.06.2014
-
-01.10.2014
-
-Art. 49 Abs. 5
-
 geändert
-
-13.06.2014
-
-01.10.2014
-
-Art. 50 Abs. 1
-
+eingefügt
+eingefügt
 geändert
-
-13.06.2014
-
-01.10.2014
-
-Art. 51 Abs. 3
-
 geändert
-
-13.06.2014
-
-01.10.2014
-
-Art. 53
-
-Titel geändert
-
-13.06.2014
-
-01.10.2014
-
-Art. 54 Abs. 1
-
 geändert
-
-13.06.2014
-
-01.10.2014
-
-Art. 54 Abs. 3
-
+eingefügt
+eingefügt
 geändert
-
-13.06.2014
-
-01.10.2014
-
-Art. 58 Abs. 2
-
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
 geändert
 
 Quelle Publikation
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-
-25
+BO/Abl. 25/2000, 20/2001
+BO/Abl. 38/2006, 52/2006
+BO/Abl. 28/2010, 51/2010
+BO/Abl. 28/2010, 51/2010
+BO/Abl. 28/2010, 51/2010
+BO/Abl. 28/2010, 51/2010
+BO/Abl. 28/2010, 51/2010
+BO/Abl. 38/2011
+BO/Abl. 38/2011
+BO/Abl. 38/2011
+BO/Abl. 38/2011
+BO/Abl. 38/2011
+BO/Abl. 38/2011
+BO/Abl. 38/2011
+BO/Abl. 38/2011
+BO/Abl. 38/2011
+BO/Abl. 38/2011
+BO/Abl. 38/2011
+BO/Abl. 38/2011
+BO/Abl. 38/2011
+BO/Abl. 38/2011
+BO/Abl. 38/2011
+BO/Abl. 38/2011
+BO/Abl. 14/2012, 7/2013
+BO/Abl. 14/2012, 7/2013
+BO/Abl. 14/2012, 7/2013
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
 
 850.4
 Beschluss
 13.06.2014
+13.06.2014
+13.06.2014
+13.06.2014
+13.06.2014
+13.06.2014
+13.06.2014
+13.06.2014
+13.06.2014
+13.06.2014
+13.06.2014
+13.06.2014
+13.06.2014
+12.03.2020
+15.12.2022
 
 Inkrafttreten
 01.10.2014
+01.10.2014
+01.10.2014
+01.10.2014
+01.10.2014
+01.10.2014
+01.10.2014
+01.10.2014
+01.10.2014
+01.10.2014
+01.10.2014
+01.10.2014
+01.10.2014
+01.01.2020
+01.05.2023
 
 Element
+Art. 48 Abs. 1
+Titel 6.1
+Art. 49 Abs. 1
+Art. 49 Abs. 4, d)
+Art. 49 Abs. 5
+Art. 50 Abs. 1
+Art. 51 Abs. 3
+Art. 53
+Art. 54 Abs. 1
+Art. 54 Abs. 3
+Art. 58 Abs. 2
 Art. 58 Abs. 3
+Art. 58 Abs. 4
+Art. 33 Abs. 1
+Art. 9a
 
 Änderung
 geändert
-
-13.06.2014
-
-01.10.2014
-
-Art. 58 Abs. 4
-
 geändert
-
-12.03.2020
-
-01.01.2020
-
-Art. 33 Abs. 1
-
 geändert
-
-26
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 
 Quelle Publikation
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-RO/AGS 2020-065,
-2020-066
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+RO/AGS 2020-065, 2020-066
+RO/AGS 2023-066
+
+25
 
 850.4
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
-
-Beschluss
-11.05.2000
-
-Inkrafttreten
-01.06.2001
-
-Änderung
-Erstfassung
-
 Art. 9 Abs. 1
-
-13.06.2014
-
-01.10.2014
-
-geändert
-
 Art. 9 Abs. 2
-
-13.06.2014
-
-01.10.2014
-
-geändert
-
 Art. 9 Abs. 3
-
-13.06.2014
-
-01.10.2014
-
-geändert
-
 Art. 9 Abs. 4
-
-13.06.2014
-
-01.10.2014
-
-geändert
-
 Art. 9 Abs. 5
-
-13.06.2014
-
-01.10.2014
-
-aufgehoben
-
+Art. 9a
 Art. 13 Abs. 1, h)
-
-13.06.2014
-
-01.10.2014
-
-geändert
-
 Art. 16 Abs. 3
-
-13.06.2014
-
-01.10.2014
-
-geändert
-
 Art. 19 Abs. 1
-
-13.06.2014
-
-01.10.2014
-
-geändert
-
 Art. 19 Abs. 1, b)
-
-13.06.2014
-
-01.10.2014
-
-geändert
-
 Art. 20 Abs. 1, a)
-
-14.09.2006
-
-01.01.2007
-
-geändert
-
 Art. 21 Abs. 1
 Art. 21 Abs. 1
-
-15.09.2011
-13.06.2014
-
-01.01.2012
-01.10.2014
-
-geändert
-geändert
-
 Art. 21 Abs. 2
 Art. 21 Abs. 2
-
-15.09.2011
-13.06.2014
-
-01.01.2012
-01.10.2014
-
-geändert
-geändert
-
 Art. 21 Abs. 3
 Art. 21 Abs. 4
 Art. 21 Abs. 4
-
-15.09.2011
-15.09.2011
-13.06.2014
-
-01.01.2012
-01.01.2012
-01.10.2014
-
-eingefügt
-eingefügt
-geändert
-
 Art. 21 Abs. 5
-
-13.06.2014
-
-01.10.2014
-
-geändert
-
 Art. 22 Abs. 1
-
-13.06.2014
-
-01.10.2014
-
-geändert
-
 Art. 23 Abs. 1
-
-13.06.2014
-
-01.10.2014
-
-geändert
-
 Art. 24 Abs. 1
-
-13.06.2014
-
-01.10.2014
-
-geändert
-
 Art. 25 Abs. 1
-
-13.06.2014
-
-01.10.2014
-
-geändert
-
 Art. 33 Abs. 1
 Art. 33 Abs. 1
-
-15.09.2011
-12.03.2020
-
-01.01.2012
-01.01.2020
-
-geändert
-geändert
-
 Art. 33 Abs. 2
 Art. 33 Abs. 3
 Art. 33 Abs. 4
 Art. 33 Abs. 5
 Art. 34 Abs. 1
-
-15.09.2011
-15.09.2011
-15.09.2011
-15.09.2011
-13.06.2014
-
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.10.2014
-
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-
-Quelle Publikation
-BO/Abl. 25/2000,
-20/2001
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 38/2006,
-52/2006
-BO/Abl. 38/2011
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 38/2011
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 38/2011
-BO/Abl. 38/2011
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 38/2011
-RO/AGS 2020-065,
-2020-066
-BO/Abl. 38/2011
-BO/Abl. 38/2011
-BO/Abl. 38/2011
-BO/Abl. 38/2011
-BO/Abl. 27/2014,
-44/2014
-
-27
-
-850.4
-Element
 Art. 34 Abs. 2
-
-Beschluss
-13.06.2014
-
-Inkrafttreten
-01.10.2014
-
-Änderung
-geändert
-
 Art. 34 Abs. 3
-
-13.06.2014
-
-01.10.2014
-
-eingefügt
-
 Art. 34 Abs. 4
-
-13.06.2014
-
-01.10.2014
-
-eingefügt
-
 Art. 35 Abs. 1
-
-13.06.2014
-
-01.10.2014
-
-geändert
-
 Art. 37 Abs. 1
-
-13.06.2014
-
-01.10.2014
-
-geändert
-
 Art. 37 Abs. 2
-
-13.06.2014
-
-01.10.2014
-
-geändert
-
 Art. 37 Abs. 3
-
-13.06.2014
-
-01.10.2014
-
-geändert
-
 Art. 46 Abs. 1
 Art. 46 Abs. 2
 Art. 46 Abs. 3
 Art. 47 Abs. 2
 Art. 47 Abs. 3
 Art. 47a
-
-15.09.2011
-15.09.2011
-15.09.2011
-15.09.2011
-15.09.2011
-15.03.2012
-
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2013
-
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-
 Art. 47b
-
-15.03.2012
-
-01.01.2013
-
-eingefügt
-
 Art. 47c
-
-15.03.2012
-
-01.01.2013
-
-eingefügt
-
 Art. 48 Abs. 1
-
-16.06.2010
-
-01.01.2011
-
-geändert
-
 Art. 48 Abs. 1
-
-13.06.2014
-
-01.10.2014
-
-geändert
-
 Art. 48 Abs. 2
-
-16.06.2010
-
-01.01.2011
-
-geändert
-
 Titel 6.1
-
-13.06.2014
-
-01.10.2014
-
-geändert
-
 Art. 49 Abs. 1
 
-13.06.2014
-
-01.10.2014
-
-geändert
-
-Art. 49 Abs. 4, d)
-
-13.06.2014
-
-01.10.2014
-
-geändert
-
-Art. 49 Abs. 5
-
-13.06.2014
-
-01.10.2014
-
-geändert
-
-Art. 50 Abs. 1
-
-13.06.2014
-
-01.10.2014
-
-geändert
-
-Art. 51 Abs. 3
-
-13.06.2014
-
-01.10.2014
-
-geändert
-
-Art. 52 Abs. 1
-
-16.06.2010
-
-01.01.2011
-
-geändert
-
-Art. 53
-
-13.06.2014
-
-01.10.2014
-
-Titel geändert
-
-Art. 54 Abs. 1
-
-13.06.2014
-
-01.10.2014
-
-geändert
-
-Art. 54 Abs. 3
-
-13.06.2014
-
-01.10.2014
-
-geändert
-
-Art. 58 Abs. 2
-
-13.06.2014
-
-01.10.2014
-
-geändert
-
-Art. 58 Abs. 3
-
-13.06.2014
-
-01.10.2014
-
-geändert
-
-28
-
-Quelle Publikation
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 38/2011
-BO/Abl. 38/2011
-BO/Abl. 38/2011
-BO/Abl. 38/2011
-BO/Abl. 38/2011
-BO/Abl. 14/2012,
-7/2013
-BO/Abl. 14/2012,
-7/2013
-BO/Abl. 14/2012,
-7/2013
-BO/Abl. 28/2010,
-51/2010
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 28/2010,
-51/2010
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 28/2010,
-51/2010
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 27/2014,
-44/2014
-
-850.4
-Element
-Art. 58 Abs. 4
+26
 
 Beschluss
+11.05.2000
+13.06.2014
+13.06.2014
+13.06.2014
+13.06.2014
+13.06.2014
+15.12.2022
+13.06.2014
+13.06.2014
+13.06.2014
+13.06.2014
+14.09.2006
+15.09.2011
+13.06.2014
+15.09.2011
+13.06.2014
+15.09.2011
+15.09.2011
+13.06.2014
+13.06.2014
+13.06.2014
+13.06.2014
+13.06.2014
+13.06.2014
+15.09.2011
+12.03.2020
+15.09.2011
+15.09.2011
+15.09.2011
+15.09.2011
+13.06.2014
+13.06.2014
+13.06.2014
+13.06.2014
+13.06.2014
+13.06.2014
+13.06.2014
+13.06.2014
+15.09.2011
+15.09.2011
+15.09.2011
+15.09.2011
+15.09.2011
+15.03.2012
+15.03.2012
+15.03.2012
+16.06.2010
+13.06.2014
+16.06.2010
+13.06.2014
 13.06.2014
 
 Inkrafttreten
+01.06.2001
+01.10.2014
+01.10.2014
+01.10.2014
+01.10.2014
+01.10.2014
+01.05.2023
+01.10.2014
+01.10.2014
+01.10.2014
+01.10.2014
+01.01.2007
+01.01.2012
+01.10.2014
+01.01.2012
+01.10.2014
+01.01.2012
+01.01.2012
+01.10.2014
+01.10.2014
+01.10.2014
+01.10.2014
+01.10.2014
+01.10.2014
+01.01.2012
+01.01.2020
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.10.2014
+01.10.2014
+01.10.2014
+01.10.2014
+01.10.2014
+01.10.2014
+01.10.2014
+01.10.2014
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2011
+01.10.2014
+01.01.2011
+01.10.2014
 01.10.2014
 
 Änderung
+Erstfassung
 geändert
-
-Art. 61 Abs. 2
-
-16.06.2010
-
-01.01.2011
-
+geändert
+geändert
+geändert
+aufgehoben
 eingefügt
-
-Art. 61 Abs. 2
-Art. 61 Abs. 3
-
-15.09.2011
-16.06.2010
-
-01.01.2012
-01.01.2011
-
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 eingefügt
-
-Art. 61 Abs. 3
-
-15.09.2011
-
-01.01.2012
-
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
 geändert
 
 Quelle Publikation
-BO/Abl. 27/2014,
-44/2014
-BO/Abl. 28/2010,
-51/2010
+BO/Abl. 25/2000, 20/2001
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+RO/AGS 2023-066
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 38/2006, 52/2006
 BO/Abl. 38/2011
-BO/Abl. 28/2010,
-51/2010
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 38/2011
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 38/2011
+BO/Abl. 38/2011
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 38/2011
+RO/AGS 2020-065, 2020-066
+BO/Abl. 38/2011
+BO/Abl. 38/2011
+BO/Abl. 38/2011
+BO/Abl. 38/2011
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 38/2011
+BO/Abl. 38/2011
+BO/Abl. 38/2011
+BO/Abl. 38/2011
+BO/Abl. 38/2011
+BO/Abl. 14/2012, 7/2013
+BO/Abl. 14/2012, 7/2013
+BO/Abl. 14/2012, 7/2013
+BO/Abl. 28/2010, 51/2010
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 28/2010, 51/2010
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+
+850.4
+Element
+Art. 49 Abs. 4, d)
+Art. 49 Abs. 5
+Art. 50 Abs. 1
+Art. 51 Abs. 3
+Art. 52 Abs. 1
+Art. 53
+Art. 54 Abs. 1
+Art. 54 Abs. 3
+Art. 58 Abs. 2
+Art. 58 Abs. 3
+Art. 58 Abs. 4
+Art. 61 Abs. 2
+Art. 61 Abs. 2
+Art. 61 Abs. 3
+Art. 61 Abs. 3
+
+Beschluss
+13.06.2014
+13.06.2014
+13.06.2014
+13.06.2014
+16.06.2010
+13.06.2014
+13.06.2014
+13.06.2014
+13.06.2014
+13.06.2014
+13.06.2014
+16.06.2010
+15.09.2011
+16.06.2010
+15.09.2011
+
+Inkrafttreten
+01.10.2014
+01.10.2014
+01.10.2014
+01.10.2014
+01.01.2011
+01.10.2014
+01.10.2014
+01.10.2014
+01.10.2014
+01.10.2014
+01.10.2014
+01.01.2011
+01.01.2012
+01.01.2011
+01.01.2012
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+
+Quelle Publikation
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 28/2010, 51/2010
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 27/2014, 44/2014
+BO/Abl. 28/2010, 51/2010
+BO/Abl. 38/2011
+BO/Abl. 28/2010, 51/2010
 BO/Abl. 38/2011
 
-29
+27
