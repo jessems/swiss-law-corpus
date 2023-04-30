@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.255"
 title: "Reglement über die Festsetzung der Kosten der Kindes- und Erwachsenenschutzbehörden"
 lang: "fr"
-version: "2023-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/211.255/versions/3074/show_as_json"
+version: "2023-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/211.255/versions/3212/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34130"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement<br>fixant les frais perçus par les autorités de protection de l'enf
 
 (ReFA)
 
-du 28.09.2022 (état 01.01.2023)
+du 28.09.2022 (état 01.05.2023)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -110,7 +110,7 @@ ordonne:
 
 <sup>1</sup> Un émolument est perçu:
 
-- a) 50 francs, pour l'établissement d'un duplicata ou d'une attestation;
+- a) \* 20 francs, pour l'établissement d'un duplicata ou d'une attestation;
 - b) 50 centimes la page, pour des photocopies.
 
 RCV RO/AGS 2022-072
@@ -120,9 +120,11 @@ RCV RO/AGS 2022-072
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
 | 28.09.2022 | 01.01.2023 | Acte législatif | première version | RO/AGS 2022-072 |
+| 26.04.2023 | 01.05.2023 | Art. 5 al. 1, a) | modifié | RO/AGS 2023-049 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 28.09.2022 | 01.01.2023 | première version | RO/AGS 2022-072 |
+| Art. 5 al. 1, a) | 26.04.2023 | 01.05.2023 | modifié | RO/AGS 2023-049 |
