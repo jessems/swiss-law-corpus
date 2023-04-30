@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordonnance du DFI du 29 septembre 1995 sur les prestations dans l'assurance obligatoire des soins en cas de maladie (Ordonnance sur les prestations de l'assurance des soins, OPAS)"
 short: "OPAS"
 lang: "fr"
-version: "2023-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20230301/fr/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20230301-fr-xml-2.xml"
+version: "2023-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20230501/fr/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20230501-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI<br>sur les prestations dans l’assurance obligatoire des soin
 
 (Ordonnance sur les prestations de l’assurance des soins, OPAS)[^1]
 
-du 29 septembre 1995 (État le 1<sup>er</sup> mars 2023)
+du 29 septembre 1995 (État le 1<sup>er</sup> mai 2023)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -984,20 +984,20 @@ Lors de la comparaison avec les prix pratiqués à l’étranger, les marges sui
 
 <sup>2</sup>
 
-Lors de la comparaison avec les prix pratiqués à l’étranger, les rabais suivants imposés aux fabricants conformément à l’art. 65*b*, al. 4, sont déduits du prix de fabrique pratiqué en Allemagne:
+Lors de la comparaison avec les prix pratiqués à l’étranger, les rabais suivants imposés aux fabricants conformément à l’art. 65*b*, al. 4, OAMal sont déduits du prix de fabrique pratiqué en Allemagne:[^228]
 
-- a. pour les préparations originales: 7 %, déduction faite de la TVA;
-- b. pour les génériques et les préparations originales dont le brevet a expiré: 16 %, déduction faite de la TVA.[^228]
+- a.[^229] pour les préparations originales: 12 %, déduction faite de la TVA;
+- b. pour les génériques et les préparations originales dont le brevet a expiré: 16 %, déduction faite de la TVA.[^230]
 
 <sup>3</sup> Si le titulaire de l’autorisation peut prouver que les montants visés aux al. 1 ou 2 diffèrent du montant effectif de la marge ou du rabais, les montants effectifs sont déduits.
 
-###### Art. 34c[^229] Comparaison avec les prix pratiqués à l’étranger: calcul et communication du prix de fabrique des pays de référence
+###### Art. 34c[^231] Comparaison avec les prix pratiqués à l’étranger: calcul et communication du prix de fabrique des pays de référence
 
 <sup>1</sup> Le titulaire de l’autorisation communique à l’OFSP le prix de fabrique des pays de référence. Il le fait attester par le titulaire de l’autorisation dans le pays de référence, par une autorité compétente ou par une association compétente. L’OFSP définit dans des directives les sources d’information déterminantes s’il n’est pas possible de déterminer clairement le prix de fabrique, le prix de revient pour les pharmacies ou le prix de gros ou que le titulaire de l’autorisation refuse de lui communiquer les prix concernés.
 
 <sup>2</sup> Le prix de fabrique dans les pays de référence est converti en francs suisses au cours de change moyen sur douze mois calculé par l’OFSP.
 
-###### Art. 34d[^230] Réexamen des conditions d’admission tous les trois ans: répartition des médicaments[^231]
+###### Art. 34d[^232] Réexamen des conditions d’admission tous les trois ans: répartition des médicaments[^233]
 
 <sup>1</sup> L’OFSP procède une fois par année civile au réexamen des prix de fabrique des médicaments prévu à l’art. 65*d*, al. 1, OAMal. Il examine en un bloc les médicaments qui appartiennent au même groupe thérapeutique (groupe IT) de la liste des spécialités.
 
@@ -1011,7 +1011,7 @@ Les groupes IT sont répartis dans les blocs suivants, conformément à l’art.
   - 2. métabolisme (07),
   - 3. antidotes (15),
   - 4. échangeurs de cations (16),
-  - 5.[^232] …
+  - 5.[^234] …
   - 6. gastroenterologica (médecines complémentaires) (54),
   - 7. métabolisme (médecines complémentaires) (57);
 - b.
@@ -1034,22 +1034,22 @@ Les groupes IT sont répartis dans les blocs suivants, conformément à l’art.
   - 4. gynaecologica (09),
   - 5. ophtalmologica (11),
   - 6. oto-rhinolaryngologica (12),
-  - 6*a*.[^233] autres médicaments (médecines complémentaires) (20)
+  - 6*a*.[^235] autres médicaments (médecines complémentaires) (20)
   - 7. cœur et circulation (médecines complémentaires) (52),
   - 8. système respiratoire (médecines complémentaires) (53),
   - 9. maladies infectieuses (médecines complémentaires) (58),
   - 10. gynaecologica (médecines complémentaires) (59),
   - 11. ophtalmologica (médecines complémentaires) (61),
-  - 12. oto-rhinolaryngologica (médecines complémentaires) (62).[^234]
+  - 12. oto-rhinolaryngologica (médecines complémentaires) (62).[^236]
 
 <sup>2</sup>
 
 Le réexamen visé à l’al. 1 ne s’applique pas aux préparations originales suivantes:
 
-- a.[^235] préparations originales dont le prix a été réexaminé depuis le dernier réexamen du caractère économique en raison d’une extension des indications ou d’une modification ou suppression d’une limitation conformément à l’art. 65*f*, al. 4, OAMal; l’OFSP procède au réexamen de ces préparations originales au plus tôt au cours de la deuxième année qui suit le dernier réexamen du prix;
+- a.[^237] préparations originales dont le prix a été réexaminé depuis le dernier réexamen du caractère économique en raison d’une extension des indications ou d’une modification ou suppression d’une limitation conformément à l’art. 65*f*, al. 4, OAMal; l’OFSP procède au réexamen de ces préparations originales au plus tôt au cours de la deuxième année qui suit le dernier réexamen du prix;
 - b. préparations originales qui figurent sur la liste des spécialités depuis moins de treize mois au 1<sup>er</sup> janvier de l’année du réexamen.
 
-###### Art. 34e[^236] Réexamen des conditions d’admission tous les trois ans: comparaison avec les prix pratiqués à l’étranger
+###### Art. 34e[^238] Réexamen des conditions d’admission tous les trois ans: comparaison avec les prix pratiqués à l’étranger
 
 <sup>1</sup> Le titulaire de l’autorisation fournit à l’OFSP, au plus tard le 15 février de l’année du réexamen, les prix de fabrique pratiqués dans tous les pays de référence au 1<sup>er</sup> janvier de l’année du réexamen ainsi que des données actualisées avec indication des informations relatives au médicament qui ont changé depuis le réexamen précédent.
 
@@ -1062,9 +1062,9 @@ Sur demande de l’OFSP, le titulaire de l’autorisation lui remet les document
 
 <sup>3</sup> Pour calculer les prix visés à l’al. 1, le titulaire de l’autorisation qui distribue la préparation originale communique à l’OFSP, pour toutes les formes commercialisées de la même substance active, quel est l’emballage qui a généré le plus gros chiffre d’affaires en Suisse au cours des douze derniers mois. L’OFSP peut exiger les chiffres en question.
 
-<sup>4</sup> …[^237]
+<sup>4</sup> …[^239]
 
-###### Art. 34f[^238] Réexamen des conditions d’admission tous les trois ans: comparaison thérapeutique
+###### Art. 34f[^240] Réexamen des conditions d’admission tous les trois ans: comparaison thérapeutique
 
 <sup>1</sup> Lors de la comparaison thérapeutique au sens de l’art. 65*b*, al. 2, let. b, OAMal, les préparations originales prises en compte sont celles qui figurent sur la liste des spécialités au moment du réexamen et qui sont utilisées pour traiter la même maladie.
 
@@ -1072,7 +1072,7 @@ Sur demande de l’OFSP, le titulaire de l’autorisation lui remet les document
 
 <sup>3</sup> L’OFSP prend en compte les modifications des données nécessaires à la comparaison thérapeutique et des prix de fabrique des préparations de comparaison intervenues jusqu’au 1<sup>er</sup> juillet de l’année de réexamen.
 
-###### Art. 34g[^239] Réexamen des conditions d’admission tous les trois ans: réexamen de l’efficacité des génériques
+###### Art. 34g[^241] Réexamen des conditions d’admission tous les trois ans: réexamen de l’efficacité des génériques
 
 Dans le cadre du réexamen visé à l’art. 34*d*, al. 1, les génériques sont réputés économiques si leur prix de fabrique est inférieur aux prix de fabrique des préparations originales correspondantes au 1<sup>er</sup> décembre de l’année du réexamen, plus précisément:
 
@@ -1082,39 +1082,39 @@ Dans le cadre du réexamen visé à l’art. 34*d*, al. 1, les génériques sont
 - d. s’il leur est inférieur d’au moins 30 % et que le volume du marché suisse de la préparation originale, de son médicament en co-marketing et de son générique se situe entre 16 et 25 millions de francs par an en moyenne pour chaque forme commerciale durant les trois années précédant l’année du réexamen;
 - e. s’il leur est inférieur d’au moins 35 % et que le volume du marché suisse de la préparation originale, de son médicament en co-marketing et de son générique dépasse 25 millions de francs par an en moyenne pour chaque forme commerciale pendant les trois années précédant l’année du réexamen.
 
-###### Art. 34h[^240] Réexamen des conditions d’admission tous les trois ans: volume et moment de la baisse du prix de fabrique
+###### Art. 34h[^242] Réexamen des conditions d’admission tous les trois ans: volume et moment de la baisse du prix de fabrique
 
 <sup>1</sup> Si le réexamen des conditions d’admission tous les trois ans entraîne une baisse de prix, le pourcentage de baisse calculé s’applique aux prix de fabrique de toutes les formes commercialisées de la même substance active.
 
-<sup>2</sup> L’OFSP abaisse le prix de fabrique d’un médicament avec effet au 1<sup>er</sup> décembre de l’année du réexamen.[^241]
+<sup>2</sup> L’OFSP abaisse le prix de fabrique d’un médicament avec effet au 1<sup>er</sup> décembre de l’année du réexamen.[^243]
 
-###### Art. 35[^242] Mesure extraordinaire pour endiguer la hausse des coûts
+###### Art. 35[^244] Mesure extraordinaire pour endiguer la hausse des coûts
 
 Toute augmentation de prix fondée sur l’art. 67, al. 2, OAMal est exclue. L’OFSP peut autoriser, à titre exceptionnel, une augmentation de prix afin que la couverture des besoins en soins de la population suisse soit assurée s’il n’y a pas d’autre solution thérapeutique.
 
-###### Art. 35a[^243]
+###### Art. 35a[^245]
 
-###### Art. 35b[^244]
+###### Art. 35b[^246]
 
-###### Art. 35c[^245]
+###### Art. 35c[^247]
 
-###### Art. 36 Évaluation du caractère économique au cours des 15 premières années[^246]
+###### Art. 36 Évaluation du caractère économique au cours des 15 premières années[^248]
 
-<sup>1</sup> Les médicaments qui font l’objet d’une demande d’augmentation de prix sont soumis à un réexamen de l’OFSP destiné à vérifier que les conditions d’admission fixées à l’art. 67, al. 2, OAMal sont toujours remplies.[^247]
+<sup>1</sup> Les médicaments qui font l’objet d’une demande d’augmentation de prix sont soumis à un réexamen de l’OFSP destiné à vérifier que les conditions d’admission fixées à l’art. 67, al. 2, OAMal sont toujours remplies.[^249]
 
 <sup>2</sup> Si ce réexamen révèle que le prix requis est trop élevé, l’OFSP rejette la demande.
 
-<sup>3</sup> La CFM peut demander à l’OFSP de supprimer complètement ou en partie la prime à l’innovation si les conditions qui en avaient déterminé l’octroi ne sont plus remplies.[^248]
+<sup>3</sup> La CFM peut demander à l’OFSP de supprimer complètement ou en partie la prime à l’innovation si les conditions qui en avaient déterminé l’octroi ne sont plus remplies.[^250]
 
-###### Art. 37[^249] Réexamen des conditions d’admission à l’expiration du brevet
+###### Art. 37[^251] Réexamen des conditions d’admission à l’expiration du brevet
 
 Pour le réexamen d’une préparation originale prévu à l’art. 65*e* OAMal, le titulaire de l’autorisation doit communiquer spontanément à l’OFSP, au plus tard six mois avant l’échéance de la protection du brevet, les prix pratiqués dans tous les pays de référence et les chiffres d’affaires des trois années précédant l’échéance du brevet, conformément à l’art. 65*c*, al. 2 à 4, OAMal.
 
-###### Art. 37a[^250] Extension des indications ou modification de la limitation: documents à fournir
+###### Art. 37a[^252] Extension des indications ou modification de la limitation: documents à fournir
 
 Si le titulaire de l’autorisation demande une modification de la limitation ou qu’il communique une modification de l’indication d’une préparation originale conformément à l’art. 65*f* OAMal, il doit fournir à l’OFSP les documents visés à l’art. 30*a*.
 
-###### Art. 37b[^251] Restriction de l’indication
+###### Art. 37b[^253] Restriction de l’indication
 
 <sup>1</sup>
 
@@ -1125,17 +1125,17 @@ Pour le réexamen d’une préparation originale en raison d’une restriction d
 - c. la version définitive de la notice destinée aux professions médicales;
 - d. les documents contenant les informations et les données cliniques sur la base desquelles Swissmedic a décidé de modifier l’autorisation.
 
-<sup>2</sup> L’OFSP peut informer la CFM de la restriction d’une indication et exiger d’autres documents du titulaire de l’autorisation.[^252]
+<sup>2</sup> L’OFSP peut informer la CFM de la restriction d’une indication et exiger d’autres documents du titulaire de l’autorisation.[^254]
 
-###### Art. 37c[^253]
+###### Art. 37c[^255]
 
-###### Art. 37d[^254] Étendue et moment des réexamens
+###### Art. 37d[^256] Étendue et moment des réexamens
 
 <sup>1</sup> Les réexamens visés aux art. 37 à 37*c* concernent l’ensemble des tailles d’emballage, des dosages et des formes galéniques de la préparation originale.
 
-<sup>2</sup> …[^255]
+<sup>2</sup> …[^257]
 
-###### Art. 37e[^256] Remboursement de l’excédent de recettes
+###### Art. 37e[^258] Remboursement de l’excédent de recettes
 
 <sup>1</sup>
 
@@ -1164,11 +1164,11 @@ Le calcul de l’excédent de recettes dans le cas visé à l’al. 1, let. c, s
 
 <sup>6</sup> Si l’OFSP a des doutes fondés sur l’exactitude des indications données par le titulaire de l’autorisation, il peut exiger de celui-ci qu’il fasse confirmer ces indications, pour le médicament concerné, par l’organe de révision externe.
 
-<sup>7</sup> Si le titulaire de l’autorisation abaisse de son propre chef avant le 1<sup>er</sup> décembre de l’année du réexamen le prix de fabrique de sa préparation originale au niveau du prix de fabrique déterminé à l’art. 65*b* OAMal, il communique à l’OFSP le prix de fabrique des pays de référence au moment de la demande de baisse volontaire du prix. Si cette baisse a lieu au cours des 18 premiers mois suivant l’admission de la préparation originale dans la liste des spécialités, le titulaire de l’autorisation n’est pas tenu de rembourser l’excédent de recettes, en dérogation à l’art. 67*a*, al. 1, OAMal.[^257]
+<sup>7</sup> Si le titulaire de l’autorisation abaisse de son propre chef avant le 1<sup>er</sup> décembre de l’année du réexamen le prix de fabrique de sa préparation originale au niveau du prix de fabrique déterminé à l’art. 65*b* OAMal, il communique à l’OFSP le prix de fabrique des pays de référence au moment de la demande de baisse volontaire du prix. Si cette baisse a lieu au cours des 18 premiers mois suivant l’admission de la préparation originale dans la liste des spécialités, le titulaire de l’autorisation n’est pas tenu de rembourser l’excédent de recettes, en dérogation à l’art. 67*a*, al. 1, OAMal.[^259]
 
 <sup>8</sup> L’OFSP fixe dans sa décision de remboursement le montant de l’excédent de recettes et le délai imparti pour le verser à l’institution commune.
 
-###### Art. 38[^258] Part relative à la distribution
+###### Art. 38[^260] Part relative à la distribution
 
 <sup>1</sup>
 
@@ -1193,9 +1193,9 @@ La prime par emballage pour les médicaments qui ne sont remis que sur prescript
 
 <sup>4</sup> La part relative à la distribution est fixée pour tous les fournisseurs de prestations d’une manière uniforme. L’OFSP peut en outre tenir compte de situations de distribution particulières.
 
-### Section 4[^259] Quote-part des médicaments
+### Section 4[^261] Quote-part des médicaments
 
-###### Art. 38a[^260]
+###### Art. 38a[^262]
 
 <sup>1</sup> La quote-part s’élève à 20 % des coûts dépassant la franchise pour les médicaments dont le prix de fabrique est au moins 10 % supérieur à la moyenne des prix de fabrique du tiers le plus avantageux de tous les médicaments composés des mêmes substances actives et figurant sur la liste des spécialités.
 
@@ -1215,19 +1215,19 @@ La prime par emballage pour les médicaments qui ne sont remis que sur prescript
 
 ## Chapitre 1 …
 
-###### Art. 39[^261]
+###### Art. 39[^263]
 
 ## Chapitre 2 …
 
-###### Art. 40[^262]
+###### Art. 40[^264]
 
 ## Chapitre 3 …
 
-###### Art. 41[^263]
+###### Art. 41[^265]
 
 ## Chapitre 4 Laboratoires
 
-###### Art. 42 Formation et formation postgrade[^264]
+###### Art. 42 Formation et formation postgrade[^266]
 
 <sup>1</sup> Sont reconnues comme formation universitaire au sens de l’art. 54, al. 2 et 3, let. a, OAMal, des études universitaires complètes en médecine dentaire, médecine vétérinaire, chimie, biochimie, biologie ou microbiologie.
 
@@ -1238,20 +1238,20 @@ Sont reconnus comme formation supérieure au sens de l’art. 54, al. 2, OAMal:
 - a. le diplôme de «laborantin médical avec formation professionnelle supérieure CRS» délivré par une institution de formation reconnue par la Croix-Rouge suisse;
 - b. le diplôme de «technicien en analyses biomédicales ES avec formation professionnelle supérieure CRS» délivré par une institution de formation reconnue par la Croix-Rouge suisse;
 - c. l’attestation d’équivalence de chef laborantin délivrée par la Croix-Rouge suisse;
-- d. le diplôme fédéral d’«expert en analyses biomédicales et gestion de laboratoire» ou un diplôme reconnu équivalent.[^265]
+- d. le diplôme fédéral d’«expert en analyses biomédicales et gestion de laboratoire» ou un diplôme reconnu équivalent.[^267]
 
-<sup>3</sup> Est réputé titre de formation postgrade au sens de l’art. 54, al. 3, let. b, OAMal un titre postgrade en médecine de laboratoire dans les branches de spécialisation hématologie, chimie clinique, immunologie clinique ou microbiologie médicale.[^266]
+<sup>3</sup> Est réputé titre de formation postgrade au sens de l’art. 54, al. 3, let. b, OAMal un titre postgrade en médecine de laboratoire dans les branches de spécialisation hématologie, chimie clinique, immunologie clinique ou microbiologie médicale.[^268]
 
-<sup>4</sup> …[^267]
+<sup>4</sup> …[^269]
 
-###### Art. 43[^268] Exigences supplémentaires en matière de génétique médicale
+###### Art. 43[^270] Exigences supplémentaires en matière de génétique médicale
 
 <sup>1</sup>
 
 Les analyses répertoriées au chapitre Génétique de la liste des analyses ne peuvent être effectuées que dans des laboratoires:
 
 - a. dont le chef peut justifier d’un titre de formation postgrade en médecine de laboratoire de génétique médicale (génétique humaine axée sur la santé et la maladie) au sens de l’art. 54, al. 3, let. b, OAMal;
-- b. disposant, pour lesdites analyses, d’une autorisation au sens de l’art. 8, LAGH[^269].
+- b. disposant, pour lesdites analyses, d’une autorisation au sens de l’art. 8, LAGH[^271].
 
 <sup>2</sup>
 
@@ -1266,48 +1266,48 @@ Certaines analyses figurant dans le chapitre Génétique de la liste des analyse
 
 Sont abrogées:
 
-- a. l’ordonnance 2 du DFI du 16 février 1965[^270] sur l’assurance-maladie fixant les contributions des assureurs aux frais de diagnostic et de traitement de la tuberculose;
-- b. l’ordonnance 3 du DFI du 5 mai 1965[^271] sur l’assurance-maladie concernant l’exercice du droit aux subsides fédéraux pour soins médicaux et pharmaceutiques des invalides;
-- c. l’ordonnance 4 du DFI du 30 juillet 1965[^272] sur l’assurance-maladie concernant la reconnaissance et la surveillance des préventoriums admis à recevoir des assurés mineurs;
-- d. l’ordonnance 6 du DFI du 10 décembre 1965[^273] sur l’assurance-maladie concernant les instituts de chiropratique reconnus;
-- e. l’ordonnance 7 du DFI du 13 décembre 1965[^274] sur l’assurance-maladie concernant les traitements scientifiquement reconnus devant être pris en charge par les caisses-maladie reconnues;
-- f. l’ordonnance 8 du DFI du 20 décembre 1985[^275] sur l’assurance-maladie concernant les traitements psychothérapeutiques à la charge des caisses-maladie reconnues;
-- g. l’ordonnance 9 du DFI du 18 décembre 1990[^276] sur l’assurance-maladie concernant certaines mesures diagnostiques ou thérapeutiques à la charge des caisses-maladie reconnues;
-- h. l’ordonnance 10 du DFI du 19 novembre 1968[^277] sur l’assurance-maladie concernant l’admission des médicaments sur la liste des spécialités;
-- i. l’ordonnance du DFI du 28 décembre 1989[^278] sur les médicaments obligatoirement pris en charge par les caisses-maladie reconnues;
-- k. l’ordonnance du DFI du 23 décembre 1988[^279] sur les analyses obligatoirement prises en charge par les caisses-maladie reconnues.
+- a. l’ordonnance 2 du DFI du 16 février 1965[^272] sur l’assurance-maladie fixant les contributions des assureurs aux frais de diagnostic et de traitement de la tuberculose;
+- b. l’ordonnance 3 du DFI du 5 mai 1965[^273] sur l’assurance-maladie concernant l’exercice du droit aux subsides fédéraux pour soins médicaux et pharmaceutiques des invalides;
+- c. l’ordonnance 4 du DFI du 30 juillet 1965[^274] sur l’assurance-maladie concernant la reconnaissance et la surveillance des préventoriums admis à recevoir des assurés mineurs;
+- d. l’ordonnance 6 du DFI du 10 décembre 1965[^275] sur l’assurance-maladie concernant les instituts de chiropratique reconnus;
+- e. l’ordonnance 7 du DFI du 13 décembre 1965[^276] sur l’assurance-maladie concernant les traitements scientifiquement reconnus devant être pris en charge par les caisses-maladie reconnues;
+- f. l’ordonnance 8 du DFI du 20 décembre 1985[^277] sur l’assurance-maladie concernant les traitements psychothérapeutiques à la charge des caisses-maladie reconnues;
+- g. l’ordonnance 9 du DFI du 18 décembre 1990[^278] sur l’assurance-maladie concernant certaines mesures diagnostiques ou thérapeutiques à la charge des caisses-maladie reconnues;
+- h. l’ordonnance 10 du DFI du 19 novembre 1968[^279] sur l’assurance-maladie concernant l’admission des médicaments sur la liste des spécialités;
+- i. l’ordonnance du DFI du 28 décembre 1989[^280] sur les médicaments obligatoirement pris en charge par les caisses-maladie reconnues;
+- k. l’ordonnance du DFI du 23 décembre 1988[^281] sur les analyses obligatoirement prises en charge par les caisses-maladie reconnues.
 
-###### Art. 45[^280]
+###### Art. 45[^282]
 
-###### Art. 46 Entrée en vigueur[^281]
+###### Art. 46 Entrée en vigueur[^283]
 
 <sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1996.
 
-<sup>2</sup> …[^282]
+<sup>2</sup> …[^284]
 
-<sup>3</sup> …[^283]
+<sup>3</sup> …[^285]
 
-# Disposition finale de la modification du 17 novembre 2003[^284]
+# Disposition finale de la modification du 17 novembre 2003[^286]
 
-Les laboratoires dont le chef a achevé une formation postgraduée reconnue par la FAMH, mais ne comprenant pas la génétique médicale, et qui, avant l’entrée en vigueur de la présente modification d’ordonnance, effectuaient déjà des analyses visées à l’art. 43, al. 2, peuvent continuer à pratiquer ces analyses à condition que la FAMH ait décerné au chef de laboratoire une attestation confirmant son expérience en génétique médicale, conformément au point 8.4 des dispositions transitoires du règlement et du programme de formation postgraduée pour spécialiste FAMH en analyses de laboratoire médical dans sa version du 1<sup>er</sup> mars 2001 (complément «diagnostic ADN/ARN»)[^285].
+Les laboratoires dont le chef a achevé une formation postgraduée reconnue par la FAMH, mais ne comprenant pas la génétique médicale, et qui, avant l’entrée en vigueur de la présente modification d’ordonnance, effectuaient déjà des analyses visées à l’art. 43, al. 2, peuvent continuer à pratiquer ces analyses à condition que la FAMH ait décerné au chef de laboratoire une attestation confirmant son expérience en génétique médicale, conformément au point 8.4 des dispositions transitoires du règlement et du programme de formation postgraduée pour spécialiste FAMH en analyses de laboratoire médical dans sa version du 1<sup>er</sup> mars 2001 (complément «diagnostic ADN/ARN»)[^287].
 
-# Disposition finale de la modification du 12 décembre 2005[^286]
+# Disposition finale de la modification du 12 décembre 2005[^288]
 
 Les assureurs appliquent la réglementation prévue à l’art. 38*a*d’ici au 1<sup>er</sup> avril 2006.
 
-# Dispositions finales de la modification du 3 juillet 2006[^287]
+# Dispositions finales de la modification du 3 juillet 2006[^289]
 
-<sup>1</sup> Du 1<sup>er</sup> juillet 2006 au 30 septembre 2006, la prise en charge de la tomographie par émissions de positron (TEP) est régie par l’annexe 1, ch. 9.2 dans sa teneur du 9 novembre 2005[^288].[^289]
+<sup>1</sup> Du 1<sup>er</sup> juillet 2006 au 30 septembre 2006, la prise en charge de la tomographie par émissions de positron (TEP) est régie par l’annexe 1, ch. 9.2 dans sa teneur du 9 novembre 2005[^290].[^291]
 
-<sup>2</sup> …[^290]
+<sup>2</sup> …[^292]
 
-# Dispositions finales de la modification du 4 avril 2007[^291]
+# Dispositions finales de la modification du 4 avril 2007[^293]
 
-<sup>1</sup> Les chefs de laboratoire qui ne répondent pas aux exigences de l’art. 42, al. 3, et qui ont été autorisés en vertu du droit antérieur à effectuer certaines analyses spéciales restent autorisés à le faire après l’entrée en vigueur de la modification du 4 avril 2007[^292].
+<sup>1</sup> Les chefs de laboratoire qui ne répondent pas aux exigences de l’art. 42, al. 3, et qui ont été autorisés en vertu du droit antérieur à effectuer certaines analyses spéciales restent autorisés à le faire après l’entrée en vigueur de la modification du 4 avril 2007[^294].
 
 <sup>2</sup> Les demandes d’autorisation pendantes au moment de l’entrée en vigueur de la modification du 4 avril 2007 sont examinées conformément au droit antérieur.
 
-# Dispositions transitoires de la modification du 21 septembre 2007[^293]
+# Dispositions transitoires de la modification du 21 septembre 2007[^295]
 
 <sup>1</sup> L’OFSP réexamine les prix de fabrique des préparations originales inscrites dans la liste des spécialités entre le 1<sup>er</sup> janvier 1993 et le 31 décembre 2002 et ceux des génériques interchangeables.
 
@@ -1324,31 +1324,31 @@ Les assureurs appliquent la réglementation prévue à l’art. 38*a*d’ici au 
 
 <sup>6</sup> Si l’OFSP décide, après réexamen, d’adapter le prix d’une préparation originale, il adapte également les prix des génériques interchangeables conformément aux dispositions en vigueur.
 
-# Dispositions transitoires de la modification du 30 juin 2010[^294]
+# Dispositions transitoires de la modification du 30 juin 2010[^296]
 
-# Dispositions transitoires de la modification du 2 février 2011[^295]
+# Dispositions transitoires de la modification du 2 février 2011[^297]
 
 <sup>1</sup> En dérogation à l’art. 38*a*, al. 3, la détermination de la moyenne du tiers le plus avantageux a lieu le 1<sup>er</sup> juillet en 2011 et le 1<sup>er</sup> janvier et le 1<sup>er</sup> novembre en 2012.
 
 <sup>2</sup> À partir du 1<sup>er</sup> juillet 2011, la quote-part prévue à l’art. 38*a*, al. 1, s’applique aux préparations originales et aux médicaments en co-marketing, dont le prix de fabrique, après l’échéance du brevet, a été abaissé en une fois avant le 1<sup>er</sup> juillet 2009, au niveau du prix des génériques au moment de l’expiration du brevet.
 
-# Dispositions transitoires de la modification du 21 mars 2012[^296]
+# Dispositions transitoires de la modification du 21 mars 2012[^298]
 
-# Disposition transitoire relative à la modification du 29 avril 2015[^297]
+# Disposition transitoire relative à la modification du 29 avril 2015[^299]
 
-<sup>1</sup> Aucun réexamen des conditions d’admission au sens des art. 34*d* à 34*h* n’est réalisé en 2016.[^298]
+<sup>1</sup> Aucun réexamen des conditions d’admission au sens des art. 34*d* à 34*h* n’est réalisé en 2016.[^300]
 
 <sup>2</sup> Les dispositions de la modification du 29 avril 2015 sont également applicables aux demandes sur lesquelles l’OFSP ne s’est pas encore prononcé à l’entrée en vigueur de ladite modification.
 
 <sup>3</sup>Pour les médicaments qui ont été admis dans la liste des spécialités avant l’entrée en vigueur de la modification du 29 avril 2015 et dont le réexamen des conditions d’admission tous les trois ans au sens de l’art. 65*d*OAMal n’avait pas encore eu lieu, le remboursement de l’excédent de recettes est évalué lors du prochain réexamen des conditions d’admission au sens de l’article précité selon les conditions prévues à l’art. 35*c* de l’ancien droit.
 
-# Dispositions transitoires relatives à la modification du 21 octobre 2015[^299]
+# Dispositions transitoires relatives à la modification du 21 octobre 2015[^301]
 
-<sup>1</sup> …[^300]
+<sup>1</sup> …[^302]
 
-<sup>2</sup> Pour les médicaments qui ont été admis dans la liste des spécialités avant le 1<sup>er</sup> juin 2015, le remboursement de l’excédent de recettes est régi par l’al. 3 de la disposition transitoire relative à la modification du 29 avril 2015[^301].
+<sup>2</sup> Pour les médicaments qui ont été admis dans la liste des spécialités avant le 1<sup>er</sup> juin 2015, le remboursement de l’excédent de recettes est régi par l’al. 3 de la disposition transitoire relative à la modification du 29 avril 2015[^303].
 
-# Dispositions transitoires relatives à la modification du 1<sup>er</sup> février 2017[^302]
+# Dispositions transitoires relatives à la modification du 1<sup>er</sup> février 2017[^304]
 
 <sup>1</sup> Les dispositions de la modification du 1<sup>er</sup> février 2017 sont également applicables aux demandes sur lesquelles l’OFSP ne s’est pas encore prononcé à l’entrée en vigueur de ladite modification.
 
@@ -1358,47 +1358,51 @@ Les assureurs appliquent la réglementation prévue à l’art. 38*a*d’ici au 
 
 <sup>4</sup> Toute augmentation de prix fondée sur l’art. 67, al. 2, OAMal est exclue en 2017. L’OFSP peut, à titre exceptionnel, autoriser une augmentation de prix pour assurer l’approvisionnement de la population suisse s’il n’y a pas d’autre solution thérapeutique.
 
-# Disposition transitoire relative à la modification du 2 juillet 2019[^303]
+# Disposition transitoire relative à la modification du 2 juillet 2019[^305]
 
 <sup>1</sup> L’évaluation des soins requis dans les établissements médico-sociaux peut être effectuée selon l’ancien droit jusqu’au 31 décembre 2021.
 
-<sup>2</sup> Le délai visé à l’al. 1 est prolongé jusqu’au 31 décembre 2023.[^304]
+<sup>2</sup> Le délai visé à l’al. 1 est prolongé jusqu’au 31 décembre 2023.[^306]
 
-# Disposition transitoire relative à la modification du 19 mars 2021[^305]
+# Disposition transitoire relative à la modification du 19 mars 2021[^307]
 
-# Disposition transitoire de la modification du 23 juin 2021[^306]
+# Disposition transitoire de la modification du 23 juin 2021[^308]
 
 L’assurance prend en charge les coûts pour les prestations de psychothérapie déléguée pendant six mois au plus à compter de l’entrée en vigueur de la modification du 23 juin 2021.
+
+# Disposition transitoire relative à la modification du 19 avril 2023[^309]
+
+L’art. 34*b*, al. 2, let. a, est également applicable aux procédures pendantes auprès de l’OFSP à l’entrée en vigueur de la modification du 19 avril 2023.
 
 Annexe 1
 
 (art. 1)
 
-# Prise en charge par l’assurance obligatoire des soins de certaines prestations fournies par les médecins[^307]
+# Prise en charge par l’assurance obligatoire des soins de certaines prestations fournies par les médecins[^310]
 
 Annexe 1a
 
 (art. 3*c,* al. 4)
 
-# Restriction de prise en charge des coûts pour certaines interventions électives[^308]
+# Restriction de prise en charge des coûts pour certaines interventions électives[^311]
 
 Annexe 2
 
 (art. 20*a*)
 
-# Liste des moyens et appareils[^309]
+# Liste des moyens et appareils[^312]
 
 Annexe 3
 
 (art. 28)
 
-# Liste des analyses[^310]
+# Liste des analyses[^313]
 
 Annexe 4
 
 (art. 29)
 
-# Liste des médicaments avec tarif[^311]
+# Liste des médicaments avec tarif[^314]
 
 [^1]: Nouvelle teneur selon le ch. I de l’O du DFI du 7 oct. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3670).
 [^2]: RS 832.102
@@ -1627,87 +1631,90 @@ Annexe 4
 [^225]: Introduit par le ch. I de l’O du DFI du 21 oct. 2015 (RO 2015 4189). Nouvelle teneur selon le ch. I de l’O du DFI du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 633).
 [^226]: Anciennement art. 34a. Introduit par le ch. I de l’O du DFI du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1359).
 [^227]: Introduit par le ch. I de l’O du DFI du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1359).
-[^228]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 633).
-[^229]: Introduit par le ch. I de l’O du DFI du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1359).
-[^230]: Introduit par le ch. I de l’O du DFI du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1359). Voir disp. trans. des mod. des 29 avr. 2015, 21 oct. 2015 et 1er fév. 2017 à la fin du texte.
-[^231]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 633).
-[^232]: Abrogé par le ch. I de l’O du DFI du 1er fév. 2017, avec effet au 1er mars 2017 (RO 2017 633).
-[^233]: Introduit par le ch. I de l’O du DFI du 8 juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 392).
-[^234]: Introduit par le ch. I de l’O du DFI du 21 oct. 2015, en vigueur depuis le 15 nov. 2015 (RO 2015 4189).
-[^235]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 633).
-[^236]: Introduit par le ch. I de l’O du DFI du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1359). Voir disp. trans. des mod. du 29 avr. 2015 et du 1er fév. 2017 à la fin du texte.
-[^237]: Abrogé par le ch. I de l’O du DFI du 1er fév. 2017, avec effet au 1er mars 2017 (RO 2017 633).
-[^238]: Introduit par le ch. I de l’O du DFI du 29 avr. 2015 (RO 2015 1359). Nouvelle teneur selon le ch. I de l’O du DFI du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 633).Voir disp. trans. de cette mod. à la fin du texte.
-[^239]: Introduit par le ch. I de l’O du DFI du 29 avr. 2015 (RO 2015 1359). Nouvelle teneur selon le ch. I de l’O du DFI du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 633).Voir disp. trans. de cette mod. à la fin du texte.
-[^240]: Introduit par le ch. I de l’O du DFI du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1359). Voir disp. trans. de cette mod. à la fin du texte.
-[^241]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 633).
-[^242]: Nouvelle teneur selon le ch. I de l’O du DFI du 30 nov. 2020, en vigueur du 1er janv. 2021 au 31 déc. 2022, prolongée jusqu’au 31 déc. 2023 (RO 2020 6327; 2021 885; 2022 840 ch. III al. 3).
-[^243]: Introduit par le ch. I de l’O du DFI du 27 nov. 2000 (RO 2000 3088). Abrogé par le ch. I de l’O du DFI du 29 avr. 2015, avec effet au 1er juin 2015 (RO 2015 1359).
-[^244]: Introduit par le ch. I de l’O du DFI du 2 juil. 2002 (RO 2002 3013). Abrogé par le ch. I de l’O du DFI du 29 avr. 2015, avec effet au 1er juin 2015 (RO 2015 1359).
-[^245]: Introduit par le ch. I de l’O du DFI du 30 juin 2010 (RO 2010 3249). Abrogé par le ch. I de l’O du DFI du 29 avr. 2015, avec effet au 1er juin 2015 (RO 2015 1359).
-[^246]: Nouvelle teneur selon le ch. I de l’O du DFI du 26 avr. 2006, en vigueur depuis le 10 mai 2006 (RO 2006 1757).
-[^247]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 633).
-[^248]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 mai 2013, en vigueur depuis le 1er juin 2013 (RO 2013 1357).
-[^249]: Nouvelle teneur selon le ch. I de l’O du DFI du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1359).
-[^250]: Introduit par le ch. I de l’O du DFI du 26 avri. 2006 (RO 2006 1757). Nouvelle teneur selon le ch. I de l’O du DFI du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 633).
-[^251]: Introduit par le ch. I de l’O du DFI du 26 avr. 2006 (RO 2006 1757). Nouvelle teneur selon le ch. I de l’O du DFI du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1359).
-[^252]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 633).
-[^253]: Introduit par le ch. I de l’O du DFI du 26 avr. 2006 (RO 2006 1757). Abrogé par le ch. I de l’O du DFI du 24 sept. 2007, avec effet au 1er oct. 2007 (RO 2007 4443 4633).
-[^254]: Introduit par le ch. I de l’O du DFI du 26 avr. 2006, en vigueur depuis le 10 mai 2006 (RO 2006 1757).
-[^255]: Abrogé par le ch. I de l’O du DFI du 29 avr. 2015, avec effet au 1er juin 2015 (RO 2015 1359).
-[^256]: Introduit par le ch. I de l’O du DFI du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1359).
-[^257]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 633).
-[^258]: Anciennement art. 35a. Introduit par le ch. I de l’O du DFI du 27 nov. 2000 (RO 2000 3088). Nouvelle teneur selon le ch. I de l’O du DFI du 1er juil. 2009, en vigueur depuis le 1er oct. 2009 (RO 2009 4251).
-[^259]: Introduite par le ch. I de l’O du DFI du 9 nov. 2005, en vigueur depuis le 1er janv. 2006 (RO 2006 23).
-[^260]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 633).
-[^261]: Abrogé par le ch. I de l’O du DFI du 2 juil. 2002, avec effet au 1er juil. 2002 (RO 2002 3013).
-[^262]: Abrogé par le ch. I de l’O du DFI du 23 juin 2021, avec effet au 1er janv. 2022 (RO 2021 440).
-[^263]: Abrogé par le ch. I de l’O du DFI du 29 juin 1999, avec effet au 1er janv. 2000 (RO 1999 2517).
-[^264]: Nouvelle teneur selon le ch. I de l’O du DFI du 9 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4933).
-[^265]: Nouvelle teneur selon le ch. I de l’O du DFI du 16 mai 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 1251).
+[^228]: Nouvelle teneur selon le ch. I de l’O du DFI du 19 avr. 2023, en vigueur depuis le 1er mai 2023 (RO 2023 195).
+[^229]: Nouvelle teneur selon le ch. I de l’O du DFI du 19 avr. 2023, en vigueur depuis le 1er mai 2023 (RO 2023 195). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+[^230]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 633).
+[^231]: Introduit par le ch. I de l’O du DFI du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1359).
+[^232]: Introduit par le ch. I de l’O du DFI du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1359). Voir disp. trans. des mod. des 29 avr. 2015, 21 oct. 2015 et 1er fév. 2017 à la fin du texte.
+[^233]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 633).
+[^234]: Abrogé par le ch. I de l’O du DFI du 1er fév. 2017, avec effet au 1er mars 2017 (RO 2017 633).
+[^235]: Introduit par le ch. I de l’O du DFI du 8 juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 392).
+[^236]: Introduit par le ch. I de l’O du DFI du 21 oct. 2015, en vigueur depuis le 15 nov. 2015 (RO 2015 4189).
+[^237]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 633).
+[^238]: Introduit par le ch. I de l’O du DFI du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1359). Voir disp. trans. des mod. du 29 avr. 2015 et du 1er fév. 2017 à la fin du texte.
+[^239]: Abrogé par le ch. I de l’O du DFI du 1er fév. 2017, avec effet au 1er mars 2017 (RO 2017 633).
+[^240]: Introduit par le ch. I de l’O du DFI du 29 avr. 2015 (RO 2015 1359). Nouvelle teneur selon le ch. I de l’O du DFI du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 633).Voir disp. trans. de cette mod. à la fin du texte.
+[^241]: Introduit par le ch. I de l’O du DFI du 29 avr. 2015 (RO 2015 1359). Nouvelle teneur selon le ch. I de l’O du DFI du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 633).Voir disp. trans. de cette mod. à la fin du texte.
+[^242]: Introduit par le ch. I de l’O du DFI du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1359). Voir disp. trans. de cette mod. à la fin du texte.
+[^243]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 633).
+[^244]: Nouvelle teneur selon le ch. I de l’O du DFI du 30 nov. 2020, en vigueur du 1er janv. 2021 au 31 déc. 2022, prolongée jusqu’au 31 déc. 2023 (RO 2020 6327; 2021 885; 2022 840 ch. III al. 3).
+[^245]: Introduit par le ch. I de l’O du DFI du 27 nov. 2000 (RO 2000 3088). Abrogé par le ch. I de l’O du DFI du 29 avr. 2015, avec effet au 1er juin 2015 (RO 2015 1359).
+[^246]: Introduit par le ch. I de l’O du DFI du 2 juil. 2002 (RO 2002 3013). Abrogé par le ch. I de l’O du DFI du 29 avr. 2015, avec effet au 1er juin 2015 (RO 2015 1359).
+[^247]: Introduit par le ch. I de l’O du DFI du 30 juin 2010 (RO 2010 3249). Abrogé par le ch. I de l’O du DFI du 29 avr. 2015, avec effet au 1er juin 2015 (RO 2015 1359).
+[^248]: Nouvelle teneur selon le ch. I de l’O du DFI du 26 avr. 2006, en vigueur depuis le 10 mai 2006 (RO 2006 1757).
+[^249]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 633).
+[^250]: Nouvelle teneur selon le ch. I de l’O du DFI du 8 mai 2013, en vigueur depuis le 1er juin 2013 (RO 2013 1357).
+[^251]: Nouvelle teneur selon le ch. I de l’O du DFI du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1359).
+[^252]: Introduit par le ch. I de l’O du DFI du 26 avri. 2006 (RO 2006 1757). Nouvelle teneur selon le ch. I de l’O du DFI du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 633).
+[^253]: Introduit par le ch. I de l’O du DFI du 26 avr. 2006 (RO 2006 1757). Nouvelle teneur selon le ch. I de l’O du DFI du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1359).
+[^254]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 633).
+[^255]: Introduit par le ch. I de l’O du DFI du 26 avr. 2006 (RO 2006 1757). Abrogé par le ch. I de l’O du DFI du 24 sept. 2007, avec effet au 1er oct. 2007 (RO 2007 4443 4633).
+[^256]: Introduit par le ch. I de l’O du DFI du 26 avr. 2006, en vigueur depuis le 10 mai 2006 (RO 2006 1757).
+[^257]: Abrogé par le ch. I de l’O du DFI du 29 avr. 2015, avec effet au 1er juin 2015 (RO 2015 1359).
+[^258]: Introduit par le ch. I de l’O du DFI du 29 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1359).
+[^259]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 633).
+[^260]: Anciennement art. 35a. Introduit par le ch. I de l’O du DFI du 27 nov. 2000 (RO 2000 3088). Nouvelle teneur selon le ch. I de l’O du DFI du 1er juil. 2009, en vigueur depuis le 1er oct. 2009 (RO 2009 4251).
+[^261]: Introduite par le ch. I de l’O du DFI du 9 nov. 2005, en vigueur depuis le 1er janv. 2006 (RO 2006 23).
+[^262]: Nouvelle teneur selon le ch. I de l’O du DFI du 1er fév. 2017, en vigueur depuis le 1er mars 2017 (RO 2017 633).
+[^263]: Abrogé par le ch. I de l’O du DFI du 2 juil. 2002, avec effet au 1er juil. 2002 (RO 2002 3013).
+[^264]: Abrogé par le ch. I de l’O du DFI du 23 juin 2021, avec effet au 1er janv. 2022 (RO 2021 440).
+[^265]: Abrogé par le ch. I de l’O du DFI du 29 juin 1999, avec effet au 1er janv. 2000 (RO 1999 2517).
 [^266]: Nouvelle teneur selon le ch. I de l’O du DFI du 9 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4933).
-[^267]: Abrogé par le ch. I de l’O du DFI du 4 avr. 2007, avec effet au 1er avr. 2007 (RO 2007 1367).
+[^267]: Nouvelle teneur selon le ch. I de l’O du DFI du 16 mai 2014, en vigueur depuis le 1er juil. 2014 (RO 2014 1251).
 [^268]: Nouvelle teneur selon le ch. I de l’O du DFI du 9 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4933).
-[^269]: [RO 2007 635; 2013 3215 annexe ch. 3. RO 2022 537 annexe ch. I]. Voir actuellement la LF du 5 juin 2018 (RS 810.12).
-[^270]: [RO 1965 131; 1970 949; 1971 1719; 1986 1487 ch. II]
-[^271]: [RO 1965 429; 1968 1052; 1974 688; 1986 891]
-[^272]: [RO 1965 619; 1986 1487 ch. II]
-[^273]: [RO 1965 1211; 1986 1487 ch. II; 1988 973]
-[^274]: [RO 1965 1213; 1968 838; 1971 1258; 1986 1487 ch. II; 1988 2012; 1993 349; 1995 890]
-[^275]: [RO 1986 87]
-[^276]: [RO 1991 519; 1995 891]
-[^277]: [RO 1968 1543; 1986 1487]
-[^278]: [RO 1990 127; 1991 959; 1994 765]
-[^279]: [RO 1989 374; 1995 750, 3688]
-[^280]: Abrogé par le ch. I de l’O du DFI du 27 nov. 2000, avec effet au 1er janv. 2001 (RO 2000 3088).
-[^281]: Nouvelle teneur selon le ch. I de l’O du DFI du 26 fév. 1996, en vigueur depuis le 1er juin 1996 (RO 1996 1232).
-[^282]: Abrogé par le ch. I de l’O du DFI du 15 janv. 1996, avec effet au 1er mai 1996 (RO 1996 909).
-[^283]: Abrogé par le ch. I de l’O du DFI du 26 fév. 1996, avec effet au 1er juin 1996 (RO 1996 1232).
-[^284]: RO 2003 5283
-[^285]: Ce règlement n’est pas publié au RO. Il peut être consulté à l’Office fédéral de la santé publique, Schwarzenburgstrasse 157, 3003 Berne.
-[^286]: RO 2006 21
-[^287]: RO 2006 2957
-[^288]: RO 2006 23
-[^289]: En vigueur depuis le 1er juil. 2006.
-[^290]: Abrogé par le ch. I de l’O du DFI du 5 déc. 2011, avec effet au 1er janv. 2012 (RO 2011 6487).
-[^291]: RO 2007 1367
-[^292]: Cette mod. entre en vigueur le 1er avr. 2007.
-[^293]: RO 2007 4443
-[^294]: RO 2010 3249
-[^295]: RO 2011 657
-[^296]: Applicable du 1er mai 2012 au 31 déc. 2014 (RO 2012 1769, ch. III al. 2).
-[^297]: RO 2015 1359
-[^298]: Nouvelle teneur selon le ch. I de l’O du DFI du 21 mars 2016, en vigueur depuis le 1er mai 2016 (RO 2016 1177).
-[^299]: RO 2015 4189
-[^300]: Abrogé par le ch. I de l’O du DFI du 21 mars 2016, avec effet au 1er mai 2016 (RO 2016 1177).
-[^301]: RO 2015 1359
-[^302]: RO 2017 633
-[^303]: RO 2019 2145
-[^304]: Introduit par le ch. I de l’O du DFI du 4 juin 2021, en vigueur depuis le 1er oct. 2021 (RO 2021 347).
-[^305]: RO 2021 189
-[^306]: RO 2021 440
-[^307]: Le contenu de l’annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/840 > Informations générales > Étendue de la publication > Publication sous la forme d’un renvoi.
-[^308]: Le contenu de l’annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/840 > Informations générales > Étendue de la publication > Publication sous la forme d’un renvoi.
-[^309]: Le contenu de l’annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/840 > Informations générales > Étendue de la publication > Publication sous la forme d’un renvoi..
-[^310]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/75 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^311]: Cette annexe n’est pas publiée au RO. La liste peut être consultée sur le site de l’OFSP à l’adresse suivante: www.ofsp.admin.ch > Assurances > Assurance-maladie > Prestations et tarifs > Médicaments.
+[^269]: Abrogé par le ch. I de l’O du DFI du 4 avr. 2007, avec effet au 1er avr. 2007 (RO 2007 1367).
+[^270]: Nouvelle teneur selon le ch. I de l’O du DFI du 9 déc. 2016, en vigueur depuis le 1er janv. 2017 (RO 2016 4933).
+[^271]: [RO 2007 635; 2013 3215 annexe ch. 3. RO 2022 537 annexe ch. I]. Voir actuellement la LF du 5 juin 2018 (RS 810.12).
+[^272]: [RO 1965 131; 1970 949; 1971 1719; 1986 1487 ch. II]
+[^273]: [RO 1965 429; 1968 1052; 1974 688; 1986 891]
+[^274]: [RO 1965 619; 1986 1487 ch. II]
+[^275]: [RO 1965 1211; 1986 1487 ch. II; 1988 973]
+[^276]: [RO 1965 1213; 1968 838; 1971 1258; 1986 1487 ch. II; 1988 2012; 1993 349; 1995 890]
+[^277]: [RO 1986 87]
+[^278]: [RO 1991 519; 1995 891]
+[^279]: [RO 1968 1543; 1986 1487]
+[^280]: [RO 1990 127; 1991 959; 1994 765]
+[^281]: [RO 1989 374; 1995 750, 3688]
+[^282]: Abrogé par le ch. I de l’O du DFI du 27 nov. 2000, avec effet au 1er janv. 2001 (RO 2000 3088).
+[^283]: Nouvelle teneur selon le ch. I de l’O du DFI du 26 fév. 1996, en vigueur depuis le 1er juin 1996 (RO 1996 1232).
+[^284]: Abrogé par le ch. I de l’O du DFI du 15 janv. 1996, avec effet au 1er mai 1996 (RO 1996 909).
+[^285]: Abrogé par le ch. I de l’O du DFI du 26 fév. 1996, avec effet au 1er juin 1996 (RO 1996 1232).
+[^286]: RO 2003 5283
+[^287]: Ce règlement n’est pas publié au RO. Il peut être consulté à l’Office fédéral de la santé publique, Schwarzenburgstrasse 157, 3003 Berne.
+[^288]: RO 2006 21
+[^289]: RO 2006 2957
+[^290]: RO 2006 23
+[^291]: En vigueur depuis le 1er juil. 2006.
+[^292]: Abrogé par le ch. I de l’O du DFI du 5 déc. 2011, avec effet au 1er janv. 2012 (RO 2011 6487).
+[^293]: RO 2007 1367
+[^294]: Cette mod. entre en vigueur le 1er avr. 2007.
+[^295]: RO 2007 4443
+[^296]: RO 2010 3249
+[^297]: RO 2011 657
+[^298]: Applicable du 1er mai 2012 au 31 déc. 2014 (RO 2012 1769, ch. III al. 2).
+[^299]: RO 2015 1359
+[^300]: Nouvelle teneur selon le ch. I de l’O du DFI du 21 mars 2016, en vigueur depuis le 1er mai 2016 (RO 2016 1177).
+[^301]: RO 2015 4189
+[^302]: Abrogé par le ch. I de l’O du DFI du 21 mars 2016, avec effet au 1er mai 2016 (RO 2016 1177).
+[^303]: RO 2015 1359
+[^304]: RO 2017 633
+[^305]: RO 2019 2145
+[^306]: Introduit par le ch. I de l’O du DFI du 4 juin 2021, en vigueur depuis le 1er oct. 2021 (RO 2021 347).
+[^307]: RO 2021 189
+[^308]: RO 2021 440
+[^309]: RO 2023 195
+[^310]: Le contenu de l’annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/840 > Informations générales > Étendue de la publication > Publication sous la forme d’un renvoi.
+[^311]: Le contenu de l’annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/840 > Informations générales > Étendue de la publication > Publication sous la forme d’un renvoi.
+[^312]: Le contenu de l’annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/840 > Informations générales > Étendue de la publication > Publication sous la forme d’un renvoi..
+[^313]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/75 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^314]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/195 > Informations générales > Étendue de la publication > Publication sous la forme d’un renvoi.
