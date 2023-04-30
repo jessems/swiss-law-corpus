@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "481.11"
 title: "Verordnung zum Strassenverkehrsgesetz Basel-Landschaft"
 lang: "de"
-version: "2019-05-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/481.11/versions/2543/show_as_json"
+version: "2023-05-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/481.11/versions/3574/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3879"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>zum Strassenverkehrsgesetz Basel-Landschaft
 
-Vom 14.08.2012 (Stand 01.05.2019)
+Vom 14.08.2012 (Stand 01.05.2023)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
-gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1], \*
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1] und das Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft vom 28. September 2017[^2], \*
 
 beschliesst:
 
@@ -41,22 +41,32 @@ beschliesst:
 - k. die Erteilung der Bewilligung
   -  für Veranstaltungen, die den Verkehr auf Kantonsstrassen tangieren oder behindern;
   -  für rennsportliche Veranstaltungen, nach Anhören der Gemeinde;
-  -  für die Benützung von zwischen benachbarten Teilen eines Fabrik- oder Werkbetriebs liegenden öffentlichen Strassen ohne Kontrollschilder (werkinterner Verkehr)[^2];
-  -  für Versuchsfahrten gemäss Art. 53 SVG[^3];
+  -  für die Benützung von zwischen benachbarten Teilen eines Fabrik- oder Werkbetriebs liegenden öffentlichen Strassen ohne Kontrollschilder (werkinterner Verkehr)[^3];
+  -  für Versuchsfahrten gemäss Art. 53 SVG[^4];
 - l. die Erteilung der Ausnahmebewilligung
   -  für die Benützung von Strassen oder die Verwendung von Motorfahrzeugen;
   -  für Ausnahmefahrzeuge und Ausnahmetransporte;
   -  für Fahrten während des Sonntags- und Nachtfahrverbots;
   -  für die gewerbliche Verwendung landwirtschaftlicher Fahrzeuge sowie die Verwendung landwirtschaftlicher Fahrzeuge bei Umzügen und dergleichen;
+  -  für Fahrzeuge zum Personentransport, die ausschliesslich im regionalen fahrplanmässigen Verkehr konzessionierter Transportunternehmungen eingesetzt werden[^5];
 - m. die Meldung der Strassenverkehrsunfälle an die zuständige Bundesstelle;
 - n. die Aufsicht über die Signalisation auf Kantons- und Gemeindestrassen.
 
-<sup>2</sup> Die Polizei Basel-Landschaft ist ausserdem zuständig für:
+<sup>2</sup> Die Polizei Basel-Landschaft ist weiter zuständig für: \*
 
-- a. die Erteilung der Bewilligung zum zeitlich beschränkten Abstellen von Motorfahrzeugen und Anhängern ohne Kontrollschilder auf öffentlichen Strassen und Parkplätzen (§ 7 SVG BL[^4]);
-- b. die Erteilung der Bewilligung zum regelmässigen Parkieren von schweren Motorwagen und Anhängern über Nacht sowie an Sonn- und Feiertagen auf Kantonsstrassen ausserhalb von besonders gekennzeichneten Parkplätzen (§ 8 SVG BL);
-- c. die Entfernung von vorschriftswidrig parkierten oder den Verkehr behindernden oder gefährdenden Fahrzeugen (§ 10 SVG BL);
-- d. die Erteilung der Bewilligung betreffend Parkierungserleichterungen für Personen und Organisationen, die beruflich die medizinische Versorgung von Patientinnen und Patienten in deren Haushalt sicherstellen (§ 11 SVG BL).
+- a. die Erteilung der Bewilligung zum zeitlich beschränkten Abstellen von Motorfahrzeugen und Anhängern ohne Kontrollschilder auf öffentlichen Strassen und Parkplätzen (§ 7 SVG BL[^6]);
+- b. \* die Erteilung der Bewilligung zum regelmässigen Parkieren von schweren Motorwagen und Anhängern über Nacht sowie an Sonn- und Feiertagen auf Kantonsstrassen ausserhalb von besonders gekennzeichneten Parkplätzen (§ 8 SVG BL[^7]);
+- c. \* die Entfernung von vorschriftswidrig parkierten oder den Verkehr behindernden oder gefährdenden Fahrzeugen (§ 10 SVG BL[^8]);
+- d. \* die Erteilung der Bewilligung betreffend Parkierungserleichterungen für Personen und Organisationen, die beruflich die medizinische Versorgung von Patientinnen und Patienten in deren Haushalt sicherstellen (§ 11 SVG BL[^9]).
+
+<sup>3</sup> Die Polizei Basel-Landschaft ist, nach Zustimmung des Tiefbaumts, ausserdem zuständig für (§ 3 Abs. 1 SVG BL[^10] in Verbindung mit § 20 Abs. 4 RVOG BL[^11]): \*
+
+- a. alle Verkehrsanordnungen und Verkehrsbeschränkungen auf Kantonsstrassen, nach Anhören der Gemeinde bei Massnahmen innerhalb von Ortschaften;
+- b. abweichende Höchstgeschwindigkeiten auf Gemeindestrassen, nach Anhören der Gemeinde;
+- c. den Standort von Ortschaftstafeln, nach Anhören der Gemeinde;
+- d. die Anbringung von Markierungen und Signalen sowie Anordnungen im Zusammenhang mit Baustellen von einer Dauer bis 6 Monate, auf Kantonsstrassen, die nicht verfügt und nicht veröffentlicht werden müssen[^12], sowie den Entscheid über dagegen erhobene Einsprachen[^13].
+
+<sup>4</sup> Die Polizei Basel-Landschaft ist ferner zuständig, auf öffentlichen Verkehrsflächen in privatem Eigentum nach Anhören der Eigentümerschaft Verkehrsanordnungen und Verkehrsbeschränkungen zu verfügen[^14]. \*
 
 ###### § 3 Motorfahrzeugkontrolle
 
@@ -72,29 +82,29 @@ beschliesst:
 - h. die Erteilung der Bewilligung:
   -  zur Ausübung des Fahrlehrerberufs,
   -  zur Ausrüstung von Fahrzeugen mit Gelblicht, Blaulicht und Wechselklanghorn,
-  -  betreffend Parkierungserleichterungen für gehbehinderte Personen sowie für Personen oder Organisationen, die sie regelmässig transportieren (§ 11 SVG BL);
+  -  betreffend Parkierungserleichterungen für gehbehinderte Personen sowie für Personen oder Organisationen, die sie regelmässig transportieren (§ 11 SVG BL[^15]);
 - i. die Bewilligung von Weiterausbildungskursen für Inhaberinnen und Inhaber eines Führerausweises auf Probe sowie die Aufsicht über die Durchführung der Weiterausbildung;
 - k. die Zulassung zur Ausbildung beim Verkehrssicherheitsrat als Moderatorin oder Moderator für Weiterausbildungskurse für Inhaberinnen und Inhaber eines Führerausweises auf Probe sowie die Bewilligung der Tätigkeit als Moderatorin oder Moderator;
-- l. die Durchführung des Versicherungskündigungsverfahrens[^5];
-- m. die Überwachung der Einhaltung der periodischen Fahrzeugprüfungspflicht[^6];
+- l. die Durchführung des Versicherungskündigungsverfahrens[^16];
+- m. die Überwachung der Einhaltung der periodischen Fahrzeugprüfungspflicht[^17];
 - n. die Abgabe und den Einzug von Kontrollschildern;
-- o. die Erhebung der kantonalen Motorfahrzeugsteuer sowie der Schwerverkehrsabgabe des Bundes gemäss Schwerverkehrsabgabeverordnung[^7].
+- o. die Erhebung der kantonalen Motorfahrzeugsteuer sowie der Schwerverkehrsabgabe des Bundes gemäss Schwerverkehrsabgabeverordnung[^18].
 
 ###### § 4 Kantonales Amt für Industrie, Gewerbe und Arbeit
 
 <sup>1</sup> Das Kantonale Amt für Industrie, Gewerbe und Arbeit (KIGA) ist insbesondere zuständig für:
 
-- a. die Betriebskontrolle betreffend Arbeits-, Lenk- und Ruhezeit der berufsmässigen Motorfahrzeugführer und -führerinnen[^8];
-- b. die Betriebskontrolle betreffend Arbeits-, Lenk- und Ruhezeit der berufsmässigen Führer und Führerinnen von leichten Personentransportfahrzeugen und schweren Personenwagen[^9];
-- c. die Kontrolle der gewerbsmässigen Vermieter von Motorfahrzeugen[^10].
+- a. die Betriebskontrolle betreffend Arbeits-, Lenk- und Ruhezeit der berufsmässigen Motorfahrzeugführer und -führerinnen[^19];
+- b. die Betriebskontrolle betreffend Arbeits-, Lenk- und Ruhezeit der berufsmässigen Führer und Führerinnen von leichten Personentransportfahrzeugen und schweren Personenwagen[^20];
+- c. die Kontrolle der gewerbsmässigen Vermieter von Motorfahrzeugen[^21].
 
 ###### § 5 Amt für Umweltschutz und Energie \*
 
-<sup>1</sup> Das Amt für Umweltschutz und Energie erfüllt die dem Kanton übertragenen Aufgaben beim Vollzug der bundesrechtlichen Bestimmungen über Gefahrgutbeauftragte für die Beförderung gefährlicher Güter auf Strasse, Schiene und Gewässern.[^11] \*
+<sup>1</sup> Das Amt für Umweltschutz und Energie erfüllt die dem Kanton übertragenen Aufgaben beim Vollzug der bundesrechtlichen Bestimmungen über Gefahrgutbeauftragte für die Beförderung gefährlicher Güter auf Strasse, Schiene und Gewässern.[^22] \*
 
 ###### § 6 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Der Regierungsratsbeschluss vom 4. Dezember 1963[^12] betreffend den Transport von Raupenfahrzeugen wird aufgehoben.
+<sup>1</sup> Der Regierungsratsbeschluss vom 4. Dezember 1963[^23] betreffend den Transport von Raupenfahrzeugen wird aufgehoben.
 
 ###### § 7 Inkrafttreten
 
@@ -110,6 +120,15 @@ GS 37.1015
 | 26.03.2019 | 01.05.2019 | Ingress | geändert | GS 2019.018 |
 | 26.03.2019 | 01.05.2019 | § 5 | Titel geändert | GS 2019.018 |
 | 26.03.2019 | 01.05.2019 | § 5 Abs. 1 | geändert | GS 2019.018 |
+| 14.03.2023 | 01.05.2023 | Ingress | geändert | GS 2023.024 |
+| 14.03.2023 | 01.05.2023 | § 2 Abs. 1, Bst. l., 5. | eingefügt | GS 2023.024 |
+| 14.03.2023 | 01.05.2023 | § 2 Abs. 2 | geändert | GS 2023.024 |
+| 14.03.2023 | 01.05.2023 | § 2 Abs. 2, Bst. b. | geändert | GS 2023.024 |
+| 14.03.2023 | 01.05.2023 | § 2 Abs. 2, Bst. c. | geändert | GS 2023.024 |
+| 14.03.2023 | 01.05.2023 | § 2 Abs. 2, Bst. d. | geändert | GS 2023.024 |
+| 14.03.2023 | 01.05.2023 | § 2 Abs. 3 | eingefügt | GS 2023.024 |
+| 14.03.2023 | 01.05.2023 | § 2 Abs. 4 | eingefügt | GS 2023.024 |
+| 14.03.2023 | 01.05.2023 | § 3 Abs. 1, Bst. h., 3. | geändert | GS 2023.024 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -117,18 +136,38 @@ GS 37.1015
 |---|---|---|---|---|
 | Erlass | 14.08.2012 | 01.09.2012 | Erstfassung | GS 37.1015 |
 | Ingress | 26.03.2019 | 01.05.2019 | geändert | GS 2019.018 |
+| Ingress | 14.03.2023 | 01.05.2023 | geändert | GS 2023.024 |
+| § 2 Abs. 1, Bst. l., 5. | 14.03.2023 | 01.05.2023 | eingefügt | GS 2023.024 |
+| § 2 Abs. 2 | 14.03.2023 | 01.05.2023 | geändert | GS 2023.024 |
+| § 2 Abs. 2, Bst. b. | 14.03.2023 | 01.05.2023 | geändert | GS 2023.024 |
+| § 2 Abs. 2, Bst. c. | 14.03.2023 | 01.05.2023 | geändert | GS 2023.024 |
+| § 2 Abs. 2, Bst. d. | 14.03.2023 | 01.05.2023 | geändert | GS 2023.024 |
+| § 2 Abs. 3 | 14.03.2023 | 01.05.2023 | eingefügt | GS 2023.024 |
+| § 2 Abs. 4 | 14.03.2023 | 01.05.2023 | eingefügt | GS 2023.024 |
+| § 3 Abs. 1, Bst. h., 3. | 14.03.2023 | 01.05.2023 | geändert | GS 2023.024 |
 | § 5 | 26.03.2019 | 01.05.2019 | Titel geändert | GS 2019.018 |
 | § 5 Abs. 1 | 26.03.2019 | 01.05.2019 | geändert | GS 2019.018 |
 
-[^1]: GS 29.276, SGS 100
-[^2]: SR 741.31, Art. 33
-[^3]: SR 741.01
-[^4]: GS 37.1009, SGS 481
-[^5]: SR 741.31, Art. 7
-[^6]: SR 741.41, Art. 33
-[^7]: SR 641.811
-[^8]: SR 822.221 und SR 741.013, Art. 20–22
-[^9]: SR 822.222 und SR 741.013, Art. 20–22
-[^10]: SR 741.51, Art. 70
-[^11]: GGBV; SR 741.622
-[^12]: GS 22.552, SGS 481.14
+[^1]: SGS 100
+[^2]: SGS 140
+[^3]: SR 741.31, Art. 33
+[^4]: SR 741.01
+[^5]: SR 741.11, Art. 76
+[^6]: GS 37.1009, SGS 481
+[^7]: SGS 481
+[^8]: SGS 481
+[^9]: SGS 481
+[^10]: SGS 481
+[^11]: SGS 140
+[^12]: SR 741.21, Art. 107 Abs. 3
+[^13]: SR 741.21, Art. 106 Abs. 1 Bst. b
+[^14]: SR 741.21, Art. 113 Abs. 1 und 2
+[^15]: SGS 481
+[^16]: SR 741.31, Art. 7
+[^17]: SR 741.41, Art. 33
+[^18]: SR 641.811
+[^19]: SR 822.221 und SR 741.013, Art. 20–22
+[^20]: SR 822.222 und SR 741.013, Art. 20–22
+[^21]: SR 741.51, Art. 70
+[^22]: GGBV; SR 741.622
+[^23]: GS 22.552, SGS 481.14
