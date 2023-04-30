@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "213.951"
 title: "Verordnung über die Anerkennung und Finanzierung von privaten Sonderschulen"
 lang: "de"
-version: "2021-10-01"
-source: "https://www.lexfind.ch/tolv/209020/de"
+version: "2023-05-01"
+source: "https://www.lexfind.ch/tolv/238158/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14710"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Gesetzessammlung des Kantons St.Gallen
 Verordnung
 über die Anerkennung und Finanzierung von privaten
 Sonderschulen (Sonderschulverordnung)
-vom 3. Februar 2015 (Stand 1. Oktober 2021)
+vom 3. Februar 2015 (Stand 1. Mai 2023)
 
 Die Regierung des Kantons St.Gallen erlässt
 in Ausführung von Art. 39ter des Volksschulgesetzes vom 13. Januar 19831
@@ -79,7 +79,7 @@ Art. 3
 
 Bedarf
 
-Für das Angebot der Sonderschule besteht im Kanton nach Massgabe des Versorgungskonzepts für den Sonderschulunterricht 3 ein Bedarf.
+Für das Angebot der Sonderschule besteht im Kanton nach Massgabe des Versorgungskonzepts für den Sonderschulunterricht3 ein Bedarf.
 1
 
 Art. 4
@@ -153,7 +153,7 @@ entspricht den Bedürfnissen der Schülerinnen und Schüler und gewährleistet
 einen ordnungsgemässen Unterricht sowie eine ausreichende Betreuung.
 1
 
-Das Bildungsdepartement bezeichnet in der Leistungsvereinbarung 4 die betriebsnotwendige Infrastruktur.
+Das Bildungsdepartement bezeichnet in der Leistungsvereinbarung4 die betriebsnotwendige Infrastruktur.
 2
 
 2. Verfahren
@@ -164,7 +164,7 @@ Art. 10
 
 Zuständigkeit
 
-Das Bildungsdepartement erteilt und entzieht die Anerkennung. 5
+Das Bildungsdepartement erteilt und entzieht die Anerkennung.5
 
 Die Trägerschaft reicht das Gesuch um Anerkennung beim Amt für Volksschule
 ein.
@@ -332,12 +332,37 @@ Das Amt für Volksschule legt die Höhe der Beiträge der Unterhaltspflichtigen 
 Verpflegung sowie Betreuung und Pflege fest.
 3
 
+Art. 20a*
+
+Bereitstellung von zusätzlichen Sonderschulplätzen
+
+Erfordert die Nachfrage die Bereitstellung von zusätzlichen Sonderschulplätzen,
+kann der Kanton der Sonderschule zusätzlich zu den Pauschalen nach Art. 22 dieses Erlasses einmalig die zur Gewährleistung eines ausreichenden Grundschulunterrichts pädagogisch und betrieblich nötigen Anschaffungen vergüten.
+1
+
+Ein Beitrag des Kantons an die Anschaffungen nach Abs. 1 dieser Bestimmung
+setzt voraus, dass der Betriebsfonds der Sonderschule in der Bilanz der letzten
+Jahresrechnung zehn Prozent des kumulierten Betrags aus den Pauschalen Schule,
+Wohnen und Transport des vorangegangenen Kalenderjahres unterschreitet.
+2
+
+Das Bildungsdepartement legt auf Antrag der Sonderschule den Beitrag des
+Kantons fest. Er beträgt höchstens 1,5 Prozent des kumulierten Betrags aus den
+Pauschalen Schule, Wohnen und Transport des vorangegangenen Kalenderjahres.
+3
+
+Der Antrag der Sonderschule enthält insbesondere folgende Angaben:
+a) Grobkonzept für die Kapazitätserweiterung;
+b) Bezeichnung der pädagogisch und betrieblich nötigen Anschaffungen;
+c) Kostenvoranschlag für die geplanten Anschaffungen.
+4
+
 Art. 21
 
 Ausserkantonale Schülerinnen und Schüler
 
 Das Amt für Volksschule legt für ausserkantonale Schülerinnen und Schüler die
-für die Rechnungsstellung verbindliche Leistungsabgeltung 6 fest.
+für die Rechnungsstellung verbindliche Leistungsabgeltung6 fest.
 1
 
 Für den Transport der Schülerinnen und Schüler holt die Sonderschule eine individuelle Kostengutsprache beim zuständigen Kanton ein.
@@ -345,8 +370,15 @@ Für den Transport der Schülerinnen und Schüler holt die Sonderschule eine ind
 
 3
 
+6
+
+6
+
 Die Rechnungstellung an den zuständigen Kanton obliegt der Sonderschule.
 
+Art. 20 ff. der Interkantonalen Vereinbarung für soziale Einrichtungen IVSE, sGS 381.31.
+
+213.951
 2. Leistungsabhängige Pauschalen
 Art. 22
 
@@ -371,19 +403,10 @@ Teuerung berücksichtigt.
 Der für die Berechnung der Pauschalen massgebende Personalaufwand richtet
 sich:
 a) für Lehrpersonen und therapeutisch tätiges Personal nach den Vorschriften
-über den Lohn der Volksschul-Lehrpersonen 7;
+über den Lohn der Volksschul-Lehrpersonen7;
+b) für das übrige Personal nach dem Personalrecht für das Staatspersonal8.
 2
 
-6
-7
-
-6
-
-Art. 20 ff. der Interkantonalen Vereinbarung für soziale Einrichtungen IVSE, sGS 381.31.
-Gesetz über den Lohn der Volksschullehrer, sGS 213.51; Verordnung über das Arbeitsverhältnis der Volksschul-Lehrpersonen, sGS 213.14.
-
-213.951
-b) für das übrige Personal nach dem Personalrecht für das Staatspersonal 8.
 Art. 24
 
 b) Pauschale Infrastruktur
@@ -413,6 +436,15 @@ St.Gallen während des Semesters wird die Pauschale bis Ende Semester ausgericht
 einen anderen Schüler.
 3
 
+7
+8
+
+Gesetz über den Lohn der Volksschullehrer, sGS 213.51; Verordnung über das Arbeitsverhältnis der Volksschul-Lehrpersonen, sGS 213.14.
+Personalgesetz, sGS 143.1; Personalverordnung, sGS 143.11.
+
+7
+
+213.951
 Art. 26
 
 b) Pauschale Wohnen
@@ -432,13 +464,6 @@ St.Gallen während des Semesters wird die Pauschale bis Ende Semester ausgericht
 einen anderen Schüler.
 3
 
-8
-
-Personalgesetz, sGS 143.1; Personalverordnung, sGS 143.11.
-
-7
-
-213.951
 Art. 27
 
 c) Pauschale Transport
@@ -480,6 +505,9 @@ Verwendung
 Die Sonderschule verwendet die Pauschalen im Rahmen der Leistungsvereinbarung eigenverantwortlich, aber zweckgebunden.
 1
 
+8
+
+213.951
 Bei den Personalkosten gelten die Gehaltsansätze nach anwendbarem Personalrecht9 und Sonderpädagogik-Konzept als zweckgebunden.
 2
 
@@ -495,13 +523,6 @@ Leistungsabrechnung
 Die Sonderschule reicht dem Amt für Volksschule monatlich eine Leistungsabrechnung ein.
 1
 
-9
-
-8
-
-Art. 23 dieses Erlasses.
-
-213.951
 Das Bildungsdepartement erlässt Weisungen zur monatlichen Leistungsabrechnung und zur Rechnungslegung.
 2
 
@@ -515,7 +536,7 @@ b) Betriebstage Wohnen;
 c) Präsenztage der Schülerinnen und Schüler in Schule und Internat.
 1
 
-Sie reicht die Daten dem Amt für Volksschule mit der monatlichen Leistungsab rechnung ein.
+Sie reicht die Daten dem Amt für Volksschule mit der monatlichen Leistungsabrechnung ein.
 2
 
 3. Schwankungsfonds
@@ -546,6 +567,13 @@ Aus dem Betriebsfonds werden allfällige Unterdeckungen in den Bereichen
 Schule, Wohnen oder Transport ausgeglichen.
 2
 
+9
+
+Art. 23 dieses Erlasses.
+
+9
+
+213.951
 Erreicht der Betriebsfonds 20 Prozent des kumulierten Betrags aus den Pauschalen Schule, Wohnen und Transport des vorangehenden Kalenderjahres, werden
 allfällige Überschüsse aus den Pauschalen Schule, Wohnen und Transport dem
 Kanton zurückerstattet.
@@ -561,9 +589,6 @@ b) der Erlös aus der Veräusserung von Immobilien, die ganz oder teilweise durc
 den Kanton finanziert wurden.
 1
 
-9
-
-213.951
 Die Verwendung der Mittel aus dem Infrastrukturfonds richtet sich nach Art. 29
 und 30 dieses Erlasses.
 2
@@ -600,6 +625,9 @@ Die Darlehen werden gesichert und innerhalb einer festgelegten Laufzeit in jähr
 Das Bildungsdepartement erlässt Richtlinien über das Verfahren zur Darlehensgewährung.
 3
 
+10
+
+213.951
 Art. 37
 
 10
@@ -611,18 +639,6 @@ Art. 38
 Art. 39
 
 12
-
-10
-11
-12
-
-10
-
-Die Änderung bisherigen Rechts wird nicht aufgeführt.
-Die Änderung bisherigen Rechts wird nicht aufgeführt.
-Die Aufhebung bisherigen Rechts wird nicht aufgeführt.
-
-213.951
 
 IV. Schlussbestimmungen
 Art. 40
@@ -662,10 +678,16 @@ Die Sondersanierungspauschale entfällt oder wird gekürzt, wenn die erstellte I
 
 Art. 42
 
+10
+11
+12
 13
 
 13
 
+Die Änderung bisherigen Rechts wird nicht aufgeführt.
+Die Änderung bisherigen Rechts wird nicht aufgeführt.
+Die Aufhebung bisherigen Rechts wird nicht aufgeführt.
 Der Vollzugsbeginn wird nicht aufgeführt.
 
 11
@@ -675,37 +697,53 @@ Der Vollzugsbeginn wird nicht aufgeführt.
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 20a
 Art. 35, Abs. 2
 
 Änderungstyp
 Grunderlass
+eingefügt
 geändert
 
 nGS-Fundstelle
 2015-020
+2023-023
 2021-066
 
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 03.02.2015
-01.01.2015
+28.03.2023
 29.06.2021
+
+Vollzugsbeginn
+01.01.2015
+01.05.2023
 01.10.2021
 
+Änderungstyp
+Grunderlass
+geändert
+eingefügt
+
+nGS-Fundstelle
+2015-020
+2021-066
+2023-023
+
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn Bestimmung
+Erlassdatum
 03.02.2015
-01.01.2015
-Erlass
 29.06.2021
-01.10.2021
-Art. 35, Abs. 2
+28.03.2023
 
 12
 
-Änderungstyp
-Grunderlass
-geändert
+Vollzugsbeginn
+01.01.2015
+01.10.2021
+01.05.2023
 
-nGS-Fundstelle
-2015-020
-2021-066
+Bestimmung
+Erlass
+Art. 35, Abs. 2
+Art. 20a
