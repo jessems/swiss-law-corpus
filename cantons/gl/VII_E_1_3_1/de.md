@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII E/1/3/1"
 title: "Verordnung über den Vollzug der Verordnung über den Energiefonds"
 lang: "de"
-version: "2022-04-01"
-source: "https://www.lexfind.ch/tolv/215022/de"
+version: "2023-05-01"
+source: "https://www.lexfind.ch/tolv/243451/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7592"
 format: "pdf"
 ---
@@ -13,10 +13,10 @@ VII E/1/3/1
 Verordnung über den Vollzug der Verordnung über den
 Energiefonds
 (Energiefondsvollzugsverordnung, VV Enf)
-Vom 6. März 2018 (Stand 1. April 2022)
+Vom 6. März 2018 (Stand 1. Mai 2023)
 
 Der Regierungsrat,
-gestützt auf die Artikel 7–9 der Verordnung über den Energiefonds 1),
+gestützt auf die Artikel 7–9 der Verordnung über den Energiefonds1),
 erlässt:
 
 1. Allgemeine Bestimmungen
@@ -52,13 +52,9 @@ Zeitpunkt der vollständig eingereichten Unterlagen.
 4
 Die detaillierten Förderbedingungen sind den spezifischen Gesuchsformularen zu entnehmen. Die modulspezifischen Bestimmungen des durch die
 Konferenz der kantonalen Energiedirektoren am 21. August 2015 verabschiedeten harmonisierten Fördermodells (HFM 2015) sind verbindlich.
-1
-
-Art. 4
-
-Anrechenbare Kosten
-
-Es werden maximal 50 Prozent der ausgewiesenen Investitionskosten vergütet.
+5
+Für einzelne Förderbereiche (z.B. Fotovoltaik) kann in begründeten Fällen
+ein vereinfachtes, einstufiges Verfahren gewählt werden. *
 1
 
 1)
@@ -70,6 +66,21 @@ SBE 2018 04
 1
 
 VII E/1/3/1
+Art. 4
+
+Anrechenbare Kosten
+
+Es werden maximal 50 Prozent der ausgewiesenen Investitionskosten vergütet.
+1
+
+Art. 4a *
+
+Finanzkompetenz
+
+Über die Gewährung von Finanzhilfen entscheidet bis 50 000 Franken das
+zuständige Departement, über höhere Beiträge beschliesst der Regierungsrat.
+1
+
 Art. 5
 
 Anhänge
@@ -87,11 +98,14 @@ Sanierung von Einzelbauteilen
 
 Für Teilsanierungen von Altbauten werden pauschale Förderbeiträge pro
 Quadratmeter sanierter Fläche gewährt.
+2
+Für nach dem 1. März 2023 neu eingereichte Gesuche werden die Förderbeiträge zeitlich befristet erhöht. Die Erhöhung gilt für Massnahmen, die bis
+zum 31. Dezember 2027 vollständig umgesetzt sind. *
 1
 
 Art. 7 *
 
-……
+…
 
 Art. 8
 
@@ -114,6 +128,9 @@ werden, wird ein Förderbeitrag entsprechend dem gewählten Standard pro
 Quadratmeter Energiebezugsfläche gewährt.
 1
 
+2
+
+VII E/1/3/1
 Art. 10
 
 Neubauten nach einem Niedrigenergiestandard
@@ -126,34 +143,34 @@ Art. 11
 
 Ersatz von Heizöl-, Erdgas- oder Elektroheizungen
 
-Für den Ersatz von Heizöl-, Erdgas- oder Elektroheizungen durch Holzfeuerungen, Luft/Wasser-, Sole/Wasser- oder Wasser/Wasser-Wärmepumpen
-wird ein Förderbeitrag gewährt.
+Für den Ersatz von dezentralen Elektrospeichern durch Wärmepumpen,
+Holzfeuerungen oder Anschluss an ein Fernwärmenetz wird ein Förderbeitrag gewährt. *
 2
-Beim Ersatz von Elektro-Einzelspeicher durch Wärmepumpen, Holzzentralheizungen oder Anschluss an ein Fernwärmenetz wird an den Einbau des
-hydraulischen Systems ein Förderbeitrag gewährt.
-1
-
-2
-
-VII E/1/3/1
-Art. 12
-
-Automatische Holzfeuerungen
-
-Für automatische Holzfeuerungen ohne Wärmenetz mit über 70 Kilowatt
-Feuerungswärmeleistung wird ein Förderbeitrag gewährt.
-2
-Für automatische Holzfeuerungen mit Wärmenetz mit einer Feuerungswärmeleistung zwischen 70 und 300 Kilowatt wird ein Förderbeitrag gewährt.
+Beim Ersatz von dezentralen Elektro-Einzelspeichern durch Wärmepumpen, Holzzentralheizungen oder Anschluss an ein Fernwärmenetz wird an
+den Einbau des Wärmeverteilsystems ein Förderbeitrag gewährt. *
 3
-Für automatische Holzfeuerungen mit Wärmenetz mit über 300 Kilowatt
-Feuerungswärmeleistung wird ein Förderbeitrag gemäss Artikel 15 gewährt.
+Für den Ersatz von Heizöl-, Erdgas- oder zentralen Elektroheizungen im
+Nicht-Wohnbereich durch Wärmepumpen, Holzfeuerungen oder Anschluss
+an ein Fernwärmenetz wird ein Förderbeitrag gewährt. *
+4
+Für den Ersatz von Heizöl-, Erdgas- oder zentralen Elektroheizungen in Gebäuden mit überwiegender Wohnnutzung durch Wärmepumpen, Holzfeuerungen oder Anschluss an ein Fernwärmenetz wird ein Förderbeitrag
+gewährt. Der Fördersatz wird ab dem 1. Januar 2028 reduziert. Massgeblich
+ist der Zeitpunkt der Eingabe des Baugesuchs. *
 1
+
+Art. 12 *
+
+…
 
 Art. 13
 
 Thermische Solarnutzung
 
 Für Anlagen zur thermischen Nutzung der Sonnenenergie wird ein Förderbeitrag gewährt.
+1
+
+Art. 13a * Fotovoltaikanlagen
+Für Fotovoltaikanlagen mit einem erhöhten Winterstromanteil wird ein Förderbeitrag gewährt (Neigungswinkelbonus).
 1
 
 Art. 14
@@ -175,6 +192,9 @@ b.
 Wärmeerzeugungsanlagen.
 1
 
+3
+
+VII E/1/3/1
 Art. 16
 
 Förderung im Einzelfall
@@ -206,22 +226,17 @@ plus) und Heizungsersatz *
 
 Energie-Coaches sind durch den Kanton zertifizierte ausgewiesene und
 unabhängige Energiefachpersonen.
-1
-
-3
-
-VII E/1/3/1
+2
 Die Begleitung einer Sanierung durch einen Energie-Coach wird mit Förderbeiträgen unterstützt.
 3
-Im Rahmen der Beratung ist der Gebäudeenergieausweis der Kantone
-(GEAK plus) zu erstellen.
+Im Rahmen der Beratung ist der Gebäudeenergieausweis der Kantone (GEAK plus) zu erstellen.
 4
 Ein Förderbeitrag wird gewährt für: *
 a. *
-die Impulsberatung Heizungsersatz;
+…
 b. *
 die Beratung «makeheatsimple».
-2
+1
 
 Art. 18
 
@@ -236,7 +251,8 @@ Art. 19
 Energieeffizienz Gebäudetechnik
 
 Für Massnahmen im Bereich der Gebäudeautomatik (GA) und dem technischen Gebäudemanagement (TGM) nach der SIA-Norm 386.110 (EN 15232)
-wird ein Beitrag gewährt.
+in Industrie, Gewerbe, Bürobauten und Verkaufslokalen wird ein Beitrag
+gewährt. *
 2
 Der Beitrag wird pro Quadratmeter Energiebezugsfläche in den in der
 Norm bezeichneten sieben Gewerken festgelegt und gilt pro Gewerk.
@@ -387,6 +403,146 @@ Inhalt geändert
 
 SBE 2022 14
 
+04.04.2023
+
+01.05.2023
+
+Art. 3 Abs. 5
+
+eingefügt
+
+SBE 2023 13
+
+04.04.2023
+
+01.05.2023
+
+Art. 4a
+
+eingefügt
+
+SBE 2023 13
+
+04.04.2023
+
+01.05.2023
+
+Art. 6 Abs. 2
+
+eingefügt
+
+SBE 2023 13
+
+04.04.2023
+
+01.05.2023
+
+Art. 11 Abs. 1
+
+geändert
+
+SBE 2023 13
+
+04.04.2023
+
+01.05.2023
+
+Art. 11 Abs. 2
+
+geändert
+
+SBE 2023 13
+
+04.04.2023
+
+01.05.2023
+
+Art. 11 Abs. 3
+
+eingefügt
+
+SBE 2023 13
+
+04.04.2023
+
+01.05.2023
+
+Art. 11 Abs. 4
+
+eingefügt
+
+SBE 2023 13
+
+04.04.2023
+
+01.05.2023
+
+Art. 12
+
+aufgehoben
+
+SBE 2023 13
+
+04.04.2023
+
+01.05.2023
+
+Art. 13a
+
+eingefügt
+
+SBE 2023 13
+
+04.04.2023
+
+01.05.2023
+
+Art. 17 Abs. 4, a.
+
+aufgehoben
+
+SBE 2023 13
+
+04.04.2023
+
+01.05.2023
+
+Art. 19 Abs. 1
+
+geändert
+
+SBE 2023 13
+
+04.04.2023
+
+01.05.2023
+
+Anhang A1
+
+Inhalt geändert
+
+SBE 2023 13
+
+04.04.2023
+
+01.05.2023
+
+Anhang A2
+
+Inhalt geändert
+
+SBE 2023 13
+
+04.04.2023
+
+01.05.2023
+
+Anhang A3
+
+Inhalt geändert
+
+SBE 2023 13
+
 5
 
 VII E/1/3/1
@@ -402,6 +558,36 @@ Inkrafttreten
 
 SBE Fundstelle
 
+Art. 3 Abs. 5
+
+04.04.2023
+
+01.05.2023
+
+eingefügt
+
+SBE 2023 13
+
+Art. 4a
+
+04.04.2023
+
+01.05.2023
+
+eingefügt
+
+SBE 2023 13
+
+Art. 6 Abs. 2
+
+04.04.2023
+
+01.05.2023
+
+eingefügt
+
+SBE 2023 13
+
 Art. 7
 
 18.01.2022
@@ -411,6 +597,66 @@ Art. 7
 aufgehoben
 
 SBE 2022 02
+
+Art. 11 Abs. 1
+
+04.04.2023
+
+01.05.2023
+
+geändert
+
+SBE 2023 13
+
+Art. 11 Abs. 2
+
+04.04.2023
+
+01.05.2023
+
+geändert
+
+SBE 2023 13
+
+Art. 11 Abs. 3
+
+04.04.2023
+
+01.05.2023
+
+eingefügt
+
+SBE 2023 13
+
+Art. 11 Abs. 4
+
+04.04.2023
+
+01.05.2023
+
+eingefügt
+
+SBE 2023 13
+
+Art. 12
+
+04.04.2023
+
+01.05.2023
+
+aufgehoben
+
+SBE 2023 13
+
+Art. 13a
+
+04.04.2023
+
+01.05.2023
+
+eingefügt
+
+SBE 2023 13
 
 Art. 17
 
@@ -452,6 +698,16 @@ eingefügt
 
 SBE 2019 40
 
+Art. 17 Abs. 4, a.
+
+04.04.2023
+
+01.05.2023
+
+aufgehoben
+
+SBE 2023 13
+
 Art. 17 Abs. 4, b.
 
 17.12.2019
@@ -461,6 +717,16 @@ Art. 17 Abs. 4, b.
 eingefügt
 
 SBE 2019 40
+
+Art. 19 Abs. 1
+
+04.04.2023
+
+01.05.2023
+
+geändert
+
+SBE 2023 13
 
 Anhang A1
 
@@ -481,6 +747,16 @@ Anhang A1
 Inhalt geändert
 
 SBE 2022 02
+
+Anhang A1
+
+04.04.2023
+
+01.05.2023
+
+Inhalt geändert
+
+SBE 2023 13
 
 Anhang A2
 
@@ -502,6 +778,16 @@ Inhalt geändert
 
 SBE 2022 14
 
+Anhang A2
+
+04.04.2023
+
+01.05.2023
+
+Inhalt geändert
+
+SBE 2023 13
+
 Anhang A3
 
 11.12.2018
@@ -531,6 +817,16 @@ Anhang A3
 Inhalt geändert
 
 SBE 2022 02
+
+Anhang A3
+
+04.04.2023
+
+01.05.2023
+
+Inhalt geändert
+
+SBE 2023 13
 
 6
 
@@ -604,6 +900,9 @@ Zusatzbestimmungen
 - Bei mehr als 10 000 Franken Förderbeitrag ist ein GEAK-plus
 obligatorisch.
 - Der Maximalbeitrag pro Objekt liegt bei 100 000 Franken.
+- Für Sanierungen, die bis zum 31.12.2027 abgeschlossen sind,
+werden die Beiträge um 10 Fr/m2 bzw. 5 Fr/m2 (Decke, Wand
+und Boden gegen unbeheizt) erhöht.
 - Vorhaben in der Gemeinde Glarus Süd erhalten um 25 Prozent
 erhöhte Beiträge.
 
@@ -736,9 +1035,9 @@ Wärmeverteilsystem *
 2000 Fr. + 100 Fr./kW th
 Fenster **
 4000 Fr.
-* Einbau hydraulisches Wärmeverteilsystem
-An die Erstinstallation des hydraulischen Wärmeverteilsystems
-beim Ersatz von Elektro-Einzelspeicher durch Wärmepumpen oder
+* Einbau Wärmeverteilsystem
+An die Erstinstallation des Wärmeverteilsystems beim Ersatz von
+Elektro-Einzelspeicher durch Wärmepumpen oder
 Holzzentralheizungen sowie beim Anschluss an ein bestehendes
 oder neues Wärmenetz, wird ein Zusatzbeitrag bezahlt.
 ** Ersatz Fenster
@@ -835,8 +1134,33 @@ Zusatzbestimmungen
 - Der Einbau einer Wärmemengenzählung zur
 Effizienzüberwachung von Solaranlagen wird einmalig pauschal
 mit 500 Franken gefördert.
+Fotovoltaik mit
+erhöhter
+Winterstromproduktion
+
+Anforderungen
+Gefördert werden Anlagen mit einem erhöhten Winterstromanteil
+(Neigungswinkelbonus) und einer Mindestleistung von 2 kWp.
+Voraussetzung ist eine rechtskräftige Förderverfügung über eine
+Einmalvergütung (EIV) durch den Bund (Pronovo). Die Beiträge
+werden zusätzlich zur Förderung durch Pronovo gewährt.
+Das Fördergesuch muss nach der Inbetriebnahme der Anlage und
+nach Inkrafttreten der rechtskräftigen Verfügung des Bundes
+eingereicht werden.
+Die Inbetriebnahme der Anlage muss nach dem 28.02.2023 erfolgt
+sein.
+Der Beitrag darf zusammen mit anderen Beiträgen der öffentlichen
+Hand oder aus nationalen Förderprogrammen 50 Prozent der
+Investitionskosten für das einzelne Projekt nicht übersteigen
+Beitragsbemessung
+Beitrag
+Max. Beitrag pro Objekt
+
 Anschluss an
 Wärmenetze
+
+250 Fr/kWp
+15 000 Fr.
 
 Anforderungen
 Für den Ersatz von Heizöl-, Erdgas- oder Elektroheizungen durch
@@ -856,9 +1180,8 @@ Beitragssatz
 100 000 Fr.
 
 * Zusatz (Einbau hydraulisches Wärmeverteilsystem)
-An die Erstinstallation des hydraulischen Wärmeverteilsystems
-beim Ersatz von Elektro-Einzelspeicherheizungen, wird ein
-Zusatzbeitrag bezahlt.
+An die Erstinstallation des Wärmeverteilsystems beim Ersatz von
+Elektro-Einzelspeicherheizungen, wird ein Zusatzbeitrag bezahlt.
 Zusatzbestimmungen
 - Diese Beiträge werden auch bei Neubauten ausbezahlt.
 - Das Wärmenetz muss im Jahresmittel zu mehr als 75 Prozent mit
@@ -873,7 +1196,7 @@ Anschlusspunkt
 Beitragsbemessung (Reihenfamilienhäuser mit mehreren
 Hauseigentümern)
 Pauschale für Mehrfachanschluss
-Pro Partei
+Pro weitere Partei
 * Wärmeverteilung
 Maximalbeitrag
 
@@ -882,16 +1205,14 @@ Maximalbeitrag
 1600 Fr. + 40 Fr./kW th
 100 000 Fr.
 
-* Zusatz (Einbau hydraulisches Wärmeverteilsystem)
-An die Erstinstallation des hydraulischen Wärmeverteilsystems
-beim Ersatz von Elektro- Einzelspeicherheizungen, wird ein
-Zusatzbeitrag bezahlt.
+* Zusatz (Einbau Wärmeverteilsystem)
+An die Erstinstallation des Wärmeverteilsystems beim Ersatz von
+Elektro- Einzelspeicherheizungen wird ein Zusatzbeitrag bezahlt.
 Zusatzbestimmungen
 - Diese Beiträge werden auch bei Neubauten ausbezahlt.
 - Das Wärmenetz muss im Jahresmittel zu mehr als 75 Prozent mit
 Wärme aus erneuerbaren Energien betrieben werden (Abwärme
 aus KVA mindestens zu 50 Prozent mit erneuerbarer Energie).
-
 - Die Kapazität und die Abgänge der Übergabestation sind beim
 erstmaligen Anschluss für die gesamte Siedlung auszulegen.
 Nachträgliche Anschlüsse werden nicht gefördert.
@@ -928,6 +1249,7 @@ aus KVA mindestens zu 50 Prozent mit erneuerbarer Energie).
 Angaben zur Vermeidung von Doppelzählungen zur Verfügung.
 - Die einzureichenden Unterlagen sind im Fördergesuch
 aufgeführt.
+
 Einzelfall Förderung
 
 Anforderungen
@@ -939,7 +1261,7 @@ Weiterbildungskurse und Informationsveranstaltungen werden im
 Einzelfall beurteilt und gefördert.
 Beitragsbemessung
 Die Beiträge richten sich nach der Gesamtenergieeffizienz der
-Massnahme resp. dem Ausmass der Nutzungsgrad-verbesserung.
+Massnahme resp. dem Ausmass der Nutzungsgradverbesserung.
 Der Beitrag wird objektbezogen berechnet.
 
 A3. Anhang: Förderbereich Energiecoaching / Energieeffizienz
@@ -953,26 +1275,8 @@ Beitragsbemessung
 Energiecoaching inkl. GEAK-plus
 Nur GEAK-plus
 
-1500 Fr.
-1000 Fr.
-
-Zusatzbestimmungen
-- Die einzureichenden Unterlagen sind im Fördergesuch
-aufgeführt.
-Impulsberatung
-Heizungsersatz
-
-Anforderungen
-Unabhängige Heizungsersatzberatung durch zugelassene
-Fachspezialisten und Erstellung des Rapport
-Heizsystemwechsel:
-Beitragsbemessung
-Heizimpulsberatung
-Heizimpulsberatung grosses
-Mehrfamilienhaus (> 6 Wohnungen)
-
-300 Fr.
-1500 Fr.
+2000 Fr.
+1200 Fr.
 
 Zusatzbestimmungen
 - Die einzureichenden Unterlagen sind im Fördergesuch
