@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII D/11/6"
 title: "Verordnung über den kantonalen Lawinenwarndienst"
 lang: "de"
-version: "2014-09-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20D/11/6/versions/1711/show_as_json"
+version: "2023-05-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VII%20D/11/6/versions/2419/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7462"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ VII D/11/6
 
 Verordnung über den kantonalen Lawinenwarndienst \*
 
-Vom 29.03.2005 (Stand 01.09.2014)
+Vom 29.03.2005 (Stand 01.05.2023)
 
 (Erlassen vom Regierungsrat am 29. März 2005)
 
@@ -73,6 +73,14 @@ Vom 29.03.2005 (Stand 01.09.2014)
 <sup>3</sup> Die Lawinendienstkommission hat alljährlich vor Wintereinbruch zu einer Sitzung zusammenzutreten, um den Warndienst des kommenden Winters zu überprüfen, allfällige besondere Vorkommnisse zu besprechen und Direktiven für den Regieablauf festzulegen.
 
 <sup>4</sup> Sofern es besondere Umstände erfordern, kann der Präsident die Lawinendienstkommission zu weiteren Sitzungen einberufen.
+
+###### Art. 6a \* Entschädigung verwaltungsexterner Kommissionsmitglieder
+
+<sup>1</sup> Die zeitliche Bereitschaft und Grundlagenarbeiten werden jährlich mit einer Pauschale von 1500 Franken entschädigt.
+
+<sup>2</sup> Einsätze gemäss Aufgebot des Leiters der Lawinenzentrale werden mit 70 Franken pro Stunde entschädigt. Die Einsätze werden in geeigneter Weise rapportiert.
+
+<sup>3</sup> Ganztägige Weiterbildungen werden zeitlich mit maximal 8 Stunden 24 Minuten angerechnet.
 
 ###### Art. 7 Lawinenzentrale Schwanden
 
@@ -134,6 +142,7 @@ SBE IX/4 204
 | 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 25 |
 | 22.04.2014 | 01.09.2014 | Art. 5 Abs. 1 | geändert | SBE 2014 25 |
 | 22.04.2014 | 01.09.2014 | Art. 13 Abs. 1 | geändert | SBE 2014 25 |
+| 04.04.2023 | 01.05.2023 | Art. 6a | eingefügt | SBE 2023 12 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -142,6 +151,7 @@ SBE IX/4 204
 | Erlass | 29.03.2005 | 29.03.2005 | Erstfassung | SBE IX/4 204 |
 | Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 25 |
 | Art. 5 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 25 |
+| Art. 6a | 04.04.2023 | 01.05.2023 | eingefügt | SBE 2023 12 |
 | Art. 13 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 25 |
 
 [^1]: GS II F/2
