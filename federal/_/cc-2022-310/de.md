@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/310"
 title: "Verordnung vom 18. Mai 2022 über die Sicherstellung der Lieferkapazitäten bei einer schweren Mangellage in der Erdgasversorgung"
 lang: "de"
-version: "2022-05-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/310/20220523/de/xml/fedlex-data-admin-ch-eli-cc-2022-310-20220523-de-xml-2.xml"
+version: "2023-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/310/20230501/de/xml/fedlex-data-admin-ch-eli-cc-2022-310-20230501-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung <br>über die Sicherstellung der Lieferkapazitäten bei einer schweren Mangellage in der Erdgasversorgung
 
-vom 18. Mai 2022 (Stand am 23. Mai 2022)
+vom 18. Mai 2022 (Stand am 1. Mai 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -24,11 +24,11 @@ verordnet:
 
 Mit dieser Verordnung sollen Vorbereitungsmassnahmen für den Fall einer schweren Mangellage zur bestmöglichen Sicherstellung der Erdgasversorgung der Schweiz getroffen werden.
 
-###### Art. 2 Sicherstellungspflicht
+###### Art. 2[^2] Sicherstellungspflicht
 
 <sup>1</sup>
 
-Die folgenden regionalen Gasnetzbetreiber sind verpflichtet, durch geeignete Massnahmen sicherzustellen, dass bei einer schweren Mangellage die Schweiz von Oktober 2022 bis April 2023 hinreichend mit Erdgas versorgt wird:
+Die folgenden regionalen Gasnetzbetreiber sind verpflichtet, durch geeignete Massnahmen sicherzustellen, dass bei einer schweren Mangellage die Schweiz von Oktober 2023 bis April 2024 hinreichend mit Erdgas versorgt wird:
 
 - a. Aziende Industriali di Lugano SA;
 - b. Erdgas Ostschweiz AG;
@@ -36,9 +36,7 @@ Die folgenden regionalen Gasnetzbetreiber sind verpflichtet, durch geeignete Mas
 - d. Gasverbund Mittelland AG;
 - e. Gaznat SA.
 
-<sup>2</sup> Sie müssen gewährleisten, dass ab dem 1. November 2022 Erdgas im Umfang von mindestens 15 Prozent des durchschnittlichen schweizerischen Jahresverbrauchs in handelsüblicher Qualität in Speicheranlagen gelagert und verfügbar ist.
-
-<sup>3</sup> Sie müssen ausserdem gewährleisten, dass sie ab dem 1. November 2022 über Optionen verfügen, die zum Bezug von zusätzlichem Erdgas im Umfang von insgesamt 20 Prozent des durchschnittlichen schweizerischen Verbrauchs in den Monaten Oktober bis April berechtigen.
+<sup>2</sup> Sie müssen gewährleisten, dass ab dem 1. November 2023 Erdgas im Umfang von mindestens 15 Prozent des durchschnittlichen schweizerischen Jahresverbrauchs in handelsüblicher Qualität in Speicheranlagen gelagert und verfügbar ist.
 
 ###### Art. 3 Massnahmen
 
@@ -68,4 +66,8 @@ Die regionalen Gasnetzbetreiber nach Artikel 2 Absatz 1 sind verpflichtet, dem F
 
 <sup>2</sup> Sie gilt bis zum 30. September 2023.
 
+<sup>3</sup> Die Geltungsdauer dieser Verordnung wird bis zum 30. September 2024 verlängert.[^3]
+
 [^1]: SR 531
+[^2]: Fassung gemäss Ziff. I der V vom 1. Febr. 2023, in Kraft seit 1. Mai 2023 (AS 2023 52).
+[^3]: Eingefügt durch Ziff. I der V vom 1. Febr. 2023, in Kraft seit 1. Mai 2023 (AS 2023 52).
