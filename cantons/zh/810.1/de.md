@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "810.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2022-11-01"
-source: "https://zh.odat.ch/cc/810.1-119.html"
+version: "2023-05-01"
+source: "https://zh.odat.ch/cc/810.1-121.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22315"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -540,6 +540,14 @@ Die Direktion und die Gemeinden können gemeinnützige Institutionen bis zu 100 
 
 <sup>3</sup> Sie können hierüber Verordnungen erlassen. Erweist sich zur Bekämpfung bestimmter überregionaler Gefahren eine einheitliche Regelung für notwendig, kann der Regierungsrat sie treffen.
 
+###### § 53a[^28] Arzneimittel, Medizinprodukte und weiteres Material
+
+<sup>1</sup> Der Kanton stellt im Fall einer Epidemie oder eines anderen aussergewöhnlichen Ereignisses die Versorgung der Institutionen des Gesundheitswesens und der selbstständig tätigen Medizinalpersonen und Gesundheitsfachpersonen mit Arzneimitteln, Medizinprodukten und weiterem für die Gesundheitsversorgung erforderlichem Material sicher.
+
+<sup>2</sup> Er kann die Institutionen des Gesundheitswesens und die selbstständig tätigen Medizinalpersonen und Gesundheitsfachpersonen verpflichten, auf eigene Kosten angemessene Vorsorgeleistungen im Sinne von Abs. 1 zu erbringen. Die Direktion überwacht die Einhaltung der Vorgaben. Die Verordnung regelt die Einzelheiten.
+
+<sup>3</sup> Verpflichtet der Kanton Institutionen des Gesundheitswesens und selbstständig tätige Medizinalpersonen und Gesundheitsfachpersonen zu weitergehenden Vorsorgeleistungen, übernimmt er 100% der ungedeckten Kosten.
+
 ## 2. Abschnitt: Bekämpfung übertragbarer Krankheiten[^25]
 
 ###### § 54[^24] Allgemeines
@@ -616,7 +624,7 @@ Die Gemeinden stellen auf den Friedhöfen genügend Grabplätze für Erd- und Ur
 
 ## 1. Abschnitt: Vollzug
 
-###### § 58[^28] Ausführungsbestimmungen
+###### § 58[^29] Ausführungsbestimmungen
 
 Die Verordnung des Regierungsrates betreffend Nichtpflichtleistungen gemäss § 38 Abs. 3 ist dem Kantonsrat zur Genehmigung vorzulegen.
 
@@ -772,7 +780,7 @@ Die erste öffentliche Ausschreibung gemäss § 17 h ist so vorzunehmen, dass di
 [^12]: Fassung gemäss Spitalplanungs- und -finanzierungsgesetz vom 2. Mai 2011 (OS 66, 513; ABl 2011, 291). In Kraft seit 1. Januar 2012.
 [^13]: Fassung gemäss G vom 21. September 2020 (OS 76, 47; ABl 2018-12-21). In Kraft seit 1. März 2021.
 [^14]: Eingefügt durch G vom 21. September 2020 (OS 76, 47; ABl 2018-12-21). In Kraft seit 1. März 2021.
-[^15]: SR 811.11.
+[^15]: SR 811.11
 [^16]: SR 935.81.
 [^17]: Fassung gemäss Änderung vom 30. November 2008 (OS 66, 652; ABl 2007, 2060). In Kraft seit 1. Mai 2012 (gemäss Urteil des Verwaltungsgerichts VB.2011.00722 vom 17. Januar 2012).
 [^18]: Aufgehoben durch G vom 14. Januar 2013 (OS 69, 177; ABl 2012, 1102). In Kraft seit 1. Mai 2014.
@@ -785,5 +793,6 @@ Die erste öffentliche Ausschreibung gemäss § 17 h ist so vorzunehmen, dass di
 [^25]: Eingefügt durch G vom 29. Oktober 2018 (OS 75, 187; ABl 2017-02-03). In Kraft seit 1. März 2020.
 [^26]: Eingefügt durch G vom 27. Juni 2011 (OS 66, 850; ABl 2010, 2385). In Kraft seit 1. Januar 2012.
 [^27]: SR 818.101.
-[^28]: Fassung gemäss G vom 14. Januar 2013 (OS 69, 177; ABl 2012, 1102). In Kraft seit 1. Mai 2014.
-[^29]: Eingefügt durch G vom 14. Januar 2013 (OS 69, 177; ABl 2012, 1102). In Kraft seit 1. Mai 2014.
+[^28]: Eingefügt durch Gesetz über die Verselbstständigung der Kantonsapotheke Zürich vom 7. November 2022 (OS 78, 140; ABl 2018-07-20). In Kraft seit 1. Mai 2023.
+[^29]: Fassung gemäss G vom 14. Januar 2013 (OS 69, 177; ABl 2012, 1102). In Kraft seit 1. Mai 2014.
+[^30]: Eingefügt durch G vom 14. Januar 2013 (OS 69, 177; ABl 2012, 1102). In Kraft seit 1. Mai 2014.
