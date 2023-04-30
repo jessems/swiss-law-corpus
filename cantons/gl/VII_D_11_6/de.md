@@ -3,15 +3,15 @@ jurisdiction: "GL"
 number: "VII D/11/6"
 title: "Verordnung über den kantonalen Lawinenwarndienst"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/194166/de"
+version: "2023-05-01"
+source: "https://www.lexfind.ch/tolv/243215/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7462"
 format: "pdf"
 ---
 
 VII D/11/6
 Verordnung über den kantonalen Lawinenwarndienst *
-Vom 29. März 2005 (Stand 1. September 2014)
+Vom 29. März 2005 (Stand 1. Mai 2023)
 
 (Erlassen vom Regierungsrat am 29. März 2005)
 Art. 1
@@ -124,13 +124,12 @@ Sitzung zusammenzutreten, um den Warndienst des kommenden Winters zu
 Sofern es besondere Umstände erfordern, kann der Präsident die Lawinendienstkommission zu weiteren Sitzungen einberufen.
 1
 
-Art. 7
+Art. 6a *
 
-Lawinenzentrale Schwanden
+Entschädigung verwaltungsexterner Kommissionsmitglieder
 
-Aufgaben der Lawinenzentrale Schwanden sind:
-a.
-Betreuung des ganzen Kantons, exkl. die Strasse Linthal–Urnerboden;
+Die zeitliche Bereitschaft und Grundlagenarbeiten werden jährlich mit einer
+Pauschale von 1500 Franken entschädigt.
 1
 
 1)
@@ -140,18 +139,32 @@ Betreuung des ganzen Kantons, exkl. die Strasse Linthal–Urnerboden;
 GS II F/2
 
 VII D/11/6
+Einsätze gemäss Aufgebot des Leiters der Lawinenzentrale werden mit
+70 Franken pro Stunde entschädigt. Die Einsätze werden in geeigneter Weise rapportiert.
+3
+Ganztägige Weiterbildungen werden zeitlich mit maximal 8 Stunden 24 Minuten angerechnet.
+2
+
+Art. 7
+
+Lawinenzentrale Schwanden
+
+Aufgaben der Lawinenzentrale Schwanden sind:
+a.
+Betreuung des ganzen Kantons, exkl. die Strasse Linthal–Urnerboden;
 b.
+Weisungsgabe an die Beobachtungsposten über die Art und Weise der Datenerfassung;
 c.
+Aufnahme allenfalls nötiger Kontakte mit dem Eidgenössischen Institut für Schnee- und Lawinenforschung Weissfluhjoch/Davos;
 d.
+Entgegennahme von Meldungen der Beobachtungsposten, Auswertung der Meldungen und Bekanntgabe der Prognosen der Lawinengefahr an die Lawinendienstkommission;
 e.
+Protokollierung der Lawinenwarnungen sowie besonderer Vorkommnisse und Abgabe der Tagebücher nach Winterende an die
+Lawinendienstkommission.
+1
 
 Art. 8
 
-Weisungsgabe an die Beobachtungsposten über die Art und Weise der Datenerfassung;
-Aufnahme allenfalls nötiger Kontakte mit dem Eidgenössischen Institut für Schnee- und Lawinenforschung Weissfluhjoch/Davos;
-Entgegennahme von Meldungen der Beobachtungsposten, Auswertung der Meldungen und Bekanntgabe der Prognosen der Lawinengefahr an die Lawinendienstkommission;
-Protokollierung der Lawinenwarnungen sowie besonderer Vorkommnisse und Abgabe der Tagebücher nach Winterende an die
-Lawinendienstkommission.
 Abteilung Strassenunterhaltsdienst und Verkehrspolizei
 
 Die Abteilung Strassenunterhaltsdienst nimmt die telefonisch durchgegebenen Lawinengefahrenstufen für die besonders zu bezeichnenden Gefahrengebiete entgegen und hält sie schriftlich fest.
@@ -176,6 +189,9 @@ aufzunehmen und gemäss Zeitplan telefonisch weiterzuleiten.
 Sie haben über die Messdaten ein Tagebuch zu führen.
 1
 
+3
+
+VII D/11/6
 Art. 10
 
 Lawinengefahrenstufen
@@ -193,9 +209,6 @@ Stufe 4 = gross,
 Stufe 5 = sehr gross.
 1
 
-3
-
-VII D/11/6
 Art. 11
 
 Meldung an Dritte
@@ -268,6 +281,16 @@ geändert
 
 SBE 2014 25
 
+04.04.2023
+
+01.05.2023
+
+Art. 6a
+
+eingefügt
+
+SBE 2023 12
+
 5
 
 VII D/11/6
@@ -302,6 +325,16 @@ Art. 5 Abs. 1
 geändert
 
 SBE 2014 25
+
+Art. 6a
+
+04.04.2023
+
+01.05.2023
+
+eingefügt
+
+SBE 2023 12
 
 Art. 13 Abs. 1
 
