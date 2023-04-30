@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "715.1"
 title: "Verordnung über den Vollzug der Chemikaliengesetzgebung"
 lang: "de"
-version: "2016-11-01"
-source: "https://www.lexfind.ch/tolv/131759/de"
+version: "2023-05-01"
+source: "https://www.lexfind.ch/tolv/230089/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23446"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ gemäss den Anhängen der ChemRRV12 sind im Anhang dieser Verordnung aufgeführt
 mikalien. Die Fachstelle ist Ansprechstelle für die Bundesbehörden Chemikalien
 und sorgt für die Koordination des Vollzugs der Chemikaliengesetzgebung (Art. 31 und 32 ChemG7).17
 
-1. 1. 17 - 95
+1. 7. 23 - 121
 
 1
 
@@ -124,7 +124,7 @@ Art. 58 Abs. 2 Bst. d und e VBP9, Art. 59 Abs. 3, 61 und 63 PSMV14).
 Gruppe 1 angehören, und leitet die Meldungen weiter (Art. 67 ChemV8,
 Art. 45 VBP9, Art. 65 PSMV14).
 
-1. 1. 17 - 95
+1. 7. 23 - 121
 
 3
 
@@ -137,12 +137,13 @@ Gebühren
 § 8. 1 Die Vollzugshandlungen sind gebührenpflichtig. Die Höhe
 der Gebühr richtet sich nach der Gebührenordnung für die Verwaltungsbehörden3.
 2 Nicht gebührenpflichtig sind:
-a. Kontrollen und Untersuchungen, die zu keinen Beanstandungen
-führen,
+19
+a. Kontrollen und Untersuchungen, die zu keinen oder nur geringfügigen Beanstandungen führen,
 b. Auskünfte und Beratungen, die unter den allgemeinen Informations- und Beratungsauftrag fallen, sofern sie nicht mit einem besonderen Aufwand verbunden sind.
 3 Für Kontrollen und Untersuchungen des Kantonalen Labors finden die Tarife der Verfügung über die Gebühren des Kantonalen
 Labors analog Anwendung.17
-4 Die Gebührenordnung zum Vollzug des Umweltrechts4, das Reglement der Volkswirtschaftsdirektion vom 1. September 1992 betreffend Gebührentarif für Arbeitsinspektion und Umweltschutz in Industrie und Gewerbe sowie Art. 29 Abs. 4 und 5 DüV15 bleiben vorbehalten.
+4 Die Gebührenverordnung zum Vollzug des Umweltrechts vom
+3. November 1993 sowie Art. 29 Abs. 4 und 5 DüV15 bleiben vorbehalten.19
 
 Datenaustausch
 
@@ -190,9 +191,13 @@ SR 813.11.
 Kraft seit 1. November 2011.
 17 Fassung gemäss RRB vom 13. Juli 2016 (OS 71, 429; ABl 2016-07-22). In Kraft
 seit 1. November 2016.
+18 Eingefügt durch RRB vom 8. Februar 2023 (OS 78, 138; ABl 2023-02-17). In
+Kraft seit 1. Mai 2023.
+19 Fassung gemäss RRB vom 8. Februar 2023 (OS 78, 138; ABl 2023-02-17). In
+Kraft seit 1. Mai 2023.
 8
 
-1. 1. 17 - 95
+1. 7. 23 - 121
 
 5
 
@@ -203,51 +208,88 @@ V über den Vollzug der Chemikaliengesetzgebung (VVChem)
 Anhang17
 Zuständigkeiten für die speziellen kantonalen Aufgaben gemäss den
 Anhängen der ChemRRV12
-1. Kantonales Labor
+1.
+Kantonales Labor
 Kontrolle der Information über Batterien und Akkumulatoren an
 Verkaufsstellen (Anhang 2.15 ChemRRV12).
-2. AWEL, ALN und AWA
-2.1 Lösungsmittel (Anhang 2.3 ChemRRV12):
+2.
+2.1
+
+AWEL, ALN und AWA
+Lösungsmittel (Anhang 2.3 ChemRRV12):
 a. Kontrolle der Verwendung in Anlagen zur Oberflächenbehandlung (AWEL),
-b. Kontrolle der Einhaltung des Vermischungsverbotes mit chlorierten Mitteln (AWEL),
+b. Kontrolle der Einhaltung des Vermischungsverbotes mit
+chlorierten Mitteln (AWEL),
 c. Kontrolle der Rücknahmepflicht von halogenierten Lösungsmitteln (AWEL),
 d. Festlegung von Verwertungspflichten (AWEL),
 e. Kontrolle der Verwendung dichlormethanhaltiger Abbeizer
 (AWEL und AWA je im Rahmen ihrer anderweitigen Zuständigkeiten).
-2.2 Biozidprodukte (Anhang 2.4 ChemRRV12):
-a. Kontrolle der Verwendung von Holzschutzmitteln und Lagerung
-von behandeltem Holz in Grundwasser-Schutzzonen (AWEL),
-b. Kontrolle der Rücknahme- und Rückgabeverpflichtungen, mit
-Ausnahme der Marktkontrolle (AWEL).
-2.3 Pflanzenschutzmittel (Anhang 2.5 ChemRRV12):
-a. Festlegung von Verwendungseinschränkungen in den Zuströmbereichen Zu und Zo (AWEL),
-b. Kontrolle der Rücknahme- und Rückgabeverpflichtungen, mit
-Ausnahme der Marktkontrolle (AWEL),
-c. Ausnahmebewilligungen für die Verwendung von Pflanzenschutzmitteln im Wald (ALN).
-2.4 Dünger (Anhang 2.6 ChemRRV12):
-a. Kontrolle der Anforderungen an Kompost, Gärgut, Presswasser (AWEL),
-b. Überwachung von Kompostierungs- und Vergärungsanlagen
+
+2.2
+
+Biozidprodukte (Anhang 2.4 ChemRRV12):
+a. Kontrolle der Verwendung von Holzschutzmitteln und Lagerung von behandeltem Holz in Grundwasser-Schutzzonen
 (AWEL),
-c. Durchführung der Bestimmungen über Klärschlamm (AWEL),
+b. Kontrolle der Rücknahme- und Rückgabeverpflichtungen,
+mit Ausnahme der Marktkontrolle (AWEL).
+
+2.3
+
+Pflanzenschutzmittel (Anhang 2.5 ChemRRV12):
+a. Festlegung von Verwendungseinschränkungen in den Zuströmbereichen Zu und Zo (AWEL),
+b. Kontrolle der Rücknahme- und Rückgabeverpflichtungen,
+mit Ausnahme der Marktkontrolle (AWEL),
+c. Ausnahmebewilligungen für die Verwendung von Pflanzenschutzmitteln im Wald (ALN).
+
 6
 
 V über den Vollzug der Chemikaliengesetzgebung (VVChem)
 
 715.1
 
-d. Ausnahmebewilligungen für die Verwendung von Düngern in
-Schutzzonen (AWEL),
-e. Ausnahmebewilligungen für die Verwendung von Düngern im
-Wald (ALN).
-2.5 Auftaumittel (Anhang 2.7 ChemRRV12):
-Festlegung der Verwendung von Auftaumitteln im öffentlichen Bereich (AWEL).
-2.6 Brennstoffzusätze (Anhang 2.13 ChemRRV):
-Kontrolle der Beigabe von Brennstoffzusätzen (AWEL).
-2.7 Batterien und Akkumulatoren (Anhang 2.15 ChemRRV12):
-Kontrolle der Rücknahme- und Rückgabeverpflichtungen, mit Ausnahme der Marktkontrolle (AWEL).
-2.8 Octylphenol und Nonylphenol und deren Ethoxylate:
-Überwachung der Verwendung in geschlossenen Systemen (AWEL).
+2.4
 
-1. 1. 17 - 95
+Dünger (Anhang 2.6 ChemRRV12):
+a. Kontrolle der Anforderungen an Kompost, Gärgut, Presswasser (AWEL),
+b. Überwachung von Kompostierungs- und Vergärungsanlagen
+(AWEL),
+c. Durchführung der Bestimmungen über Klärschlamm
+(AWEL),
+d. Ausnahmebewilligungen für die Verwendung von Düngern
+in Schutzzonen (AWEL),
+e. Ausnahmebewilligungen für die Verwendung von Düngern
+im Wald (ALN).
+
+2.5
+
+Auftaumittel (Anhang 2.7 ChemRRV12):
+Festlegung der Verwendung von Auftaumitteln im öffentlichen
+Bereich (AWEL).
+
+2.6
+
+Brennstoffzusätze (Anhang 2.13 ChemRRV):
+Kontrolle der Beigabe von Brennstoffzusätzen (AWEL).
+
+2.7
+
+Batterien und Akkumulatoren (Anhang 2.15 ChemRRV12):
+Kontrolle der Rücknahme- und Rückgabeverpflichtungen, mit
+Ausnahme der Marktkontrolle (AWEL).
+
+2.8
+
+Octylphenol und Nonylphenol und deren Ethoxylate:
+Überwachung der Verwendung in geschlossenen Systemen
+(AWEL).
+
+2.918
+
+Kältemittel (Anhang 2.10 ChemRRV12):
+a. Kontrolle der Entsorgungsbetriebe (AWEL),
+b. Überwachung der Vorschriften über Dichtigkeitskontrolle,
+Meldepflichten und Wartungsheft (AWEL).
+
+1. 7. 23 - 121
 
 7
