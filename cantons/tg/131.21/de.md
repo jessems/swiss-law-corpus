@@ -1,19 +1,18 @@
 ---
 jurisdiction: "TG"
 number: "131.21"
-title: "Verordnung des Regierungsrates über das Rechnungswesen der Gemeinden"
+title: "Verordnung über das Rechnungswesen der Gemeinden"
 lang: "de"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/214123/de"
+version: "2023-05-01"
+source: "https://www.lexfind.ch/tolv/230157/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18555"
 format: "pdf"
 ---
 
 131.21
 
-Verordnung des Regierungsrates über das
-Rechnungswesen der Gemeinden
-vom 23. April 2013 (Stand 1. Juni 2013)
+Verordnung über das Rechnungswesen der Gemeinden *
+vom 23. April 2013 (Stand 1. Mai 2023)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -39,23 +38,21 @@ Finanz- und Verwaltungsvermögen
 1 Das Finanzvermögen umfasst jene Vermögenswerte, die ohne Beeinträchtigung der
 öffentlichen Aufgabenerfüllung veräussert werden können.
 2 Das Verwaltungsvermögen umfasst jene Vermögenswerte, die unmittelbar der öffentlichen Aufgabenerfüllung dienen.
+§ 4
+Einnahmen, Ausgaben und Anlagen
+1 Einnahmen sind Zahlungen Dritter, die das Vermögen vermehren.
 
 * Änderungstabelle am Schluss des Erlasses
 
 1
 
 131.21
-§ 4
 
-RRV Rechnungswesen der Gemeinden
+Rechnungswesen der Gemeinden
 
-Einnahmen, Ausgaben und Anlagen
-
-Einnahmen sind Zahlungen Dritter, die das Vermögen vermehren.
 Eine Ausgabe ist die Bindung von Finanzvermögen zur Erfüllung öffentlicher Aufgaben. Sie bedarf einer Rechtsgrundlage oder eines Kredits.
 3 Eine Anlage ist ein Finanzvorfall, dem ein frei realisierbarer Wert gegenübersteht
 und der bloss zur Umschichtung innerhalb des Finanzvermögens führt.
-1
 2
 
 § 5
@@ -76,16 +73,16 @@ aktiviert werden, sowie die damit zusammenhängenden Einnahmen.
 2 Die Investitionsrechnung bildet die Basis für die Ermittlung des Geldflusses aus Investitionen und Desinvestitionen in der Geldflussrechnung.
 3 Es gelten folgende Aktivierungsgrenzen:
 1.
-Gemeinden bis 1 000 Einwohner
+Gemeinden bis 1'000 Einwohner
 Fr. 25'000
 2.
-über 1 000 bis 5 000 Einwohner
+über 1'000 bis 5'000 Einwohner
 Fr. 50'000
 3.
-über 5 000 bis 10 000 Einwohner
+über 5'000 bis 10'000 Einwohner
 Fr. 75'000
 4.
-über 10 000 Einwohner
+über 10'000 Einwohner
 Fr. 100'000
 4 Die Aktivierungsgrenze von Fr. 100'000 ist zwingend. Die Aufteilung nach Abs. 3
 gilt als Empfehlung für die Festlegung durch die Gemeinde.
@@ -93,7 +90,7 @@ gilt als Empfehlung für die Festlegung durch die Gemeinde.
 
 2
 
-RRV Rechnungswesen der Gemeinden
+Rechnungswesen der Gemeinden
 
 § 9
 
@@ -104,17 +101,17 @@ Steuerkraft
 Die Steuerkraft entspricht dem Steuerertrag zu 100 % und wird aufgrund folgender
 Faktoren ermittelt:
 1.
-laufende Steuertabelle der natürlichen und juristischen Personen, der ergänzenden Vermögenssteuern, der Kapitalabfindungssteuern sowie der Quellensteuern;
+laufende Steuertabelle der natürlichen und juristischen Personen, der ergänzenden Vermögenssteuern, der Kapitalabfindungssteuern sowie der Quellensteuern
 2.
-Nachtragstabelle der natürlichen und juristischen Personen;
+Nachtragstabelle der natürlichen und juristischen Personen
 3.
 Abschreibungstabelle der natürlichen und juristischen Personen sowie der
-pauschalen Steueranrechnung.
+pauschalen Steueranrechnung
 2 Nicht in die Berechnung einbezogen werden:
 1.
-Ausgleichs-, Verzugs- und Rückerstattungszinsen;
+Ausgleichs-, Verzugs- und Rückerstattungszinsen
 2.
-Abschreibungen von Zinsen.
+Abschreibungen von Zinsen
 1
 
 2. Haushaltsteuerung
@@ -133,25 +130,25 @@ folgenden drei Jahre zu erstellen.
 Inhalt Finanzplan
 1 Der Finanzplan enthält mindestens:
 1.
-die Rahmenbedingungen;
+die Rahmenbedingungen
 2.
-einen Überblick über Aufwand und Ertrag der Erfolgsrechnung;
+einen Überblick über Aufwand und Ertrag der Erfolgsrechnung
 3.
-eine Übersicht über die Investitionen;
+eine Übersicht über die Investitionen
 4.
-den voraussichtlichen Finanzbedarf;
+den voraussichtlichen Finanzbedarf
 5.
-eine Übersicht über die Entwicklung des Vermögens und der Schulden;
+eine Übersicht über die Entwicklung des Vermögens und der Schulden
 6.
 die Entwicklung der Finanzkennzahlen bezüglich Verschuldung, Eigenkapital
-und Selbstfinanzierung.
+und Selbstfinanzierung
 
 3
 
 131.21
 § 13
 
-RRV Rechnungswesen der Gemeinden
+Rechnungswesen der Gemeinden
 
 Budget
 
@@ -170,9 +167,9 @@ Gemeinden.
 Budgetinhalt
 1 Das Budget enthält:
 1.
-zu bewilligende Aufwände und erwartete Erträge in der Erfolgsrechnung;
+zu bewilligende Aufwände und erwartete Erträge in der Erfolgsrechnung
 2.
-zu bewilligende Ausgaben und erwartete Einnahmen in der Investitionsrechnung.
+zu bewilligende Ausgaben und erwartete Einnahmen in der Investitionsrechnung
 2 Mit dem Budget sind die Stimmberechtigten über die Finanzierung und die wesentlichen Veränderungen gegenüber dem Budget des laufenden Jahres und der Rechnung des Vorjahres zu informieren.
 § 16
 Leistungsauftrag und Globalbudget
@@ -189,7 +186,7 @@ kann die Kompetenz in einem von ihr zu bestimmenden Ausmass übertragen.
 
 4
 
-RRV Rechnungswesen der Gemeinden
+Rechnungswesen der Gemeinden
 
 § 18
 
@@ -210,73 +207,76 @@ legt den Zinssatz fest.
 Erneuerungsfonds
 1 Der Erneuerungsfonds gilt als zweckgebundenes Eigenkapital und dient zur langfristigen Vorfinanzierung von Erneuerungs- und Sanierungskosten von Bauten und
 Anlagen, die nicht oder nur teilweise über Steuern finanziert werden.
-2 Schulgemeinden speisen diesen Fonds insbesondere aus der Differenz zwischen
-beitragsrechtlich anerkannten und verwendeten Baufolgekosten für Schulbauten. Die
-Einlagen erfolgen unabhängig vom Rechnungsergebnis.
+2 Schulgemeinden speisen diesen Fonds aus der Differenz zwischen beitragsrechtlich
+anerkannten und verwendeten Baufolgekosten für Schulbauten. Die Einlagen erfolgen unabhängig vom Rechnungsergebnis. *
 3 Erneuerungsfonds werden nicht verzinst.
 § 20
 Vorfinanzierungen
 1 Die Bildung von Reserven für noch nicht beschlossene Vorhaben (Vorfinanzierungen) kann budgetiert oder mit dem Rechnungsabschluss vorgenommen werden. Sie
 benötigen einen Beschluss der formell zuständigen Instanz. Sie werden als ausserordentlicher Aufwand ausgewiesen.
-2 Vorfinanzierungen können nur gebildet werden, wenn die vorgeschriebenen Mindestabschreibungen gedeckt sind und kein Bilanzfehlbetrag vorhanden ist oder dadurch entsteht.
+2 Vorfinanzierungen können für Investitionsausgaben gebildet werden, wenn kein
+Bilanzfehlbetrag vorhanden ist oder dadurch entsteht. *
 3 Die Bildung von Vorfinanzierungen zu Lasten des bestehenden Eigenkapitals ist
 nicht zulässig.
-4 Unter Vorbehalt anderer rechtlicher Regelung ist die Vorfinanzierung aufzulösen,
-sobald feststeht, dass das Investitionsvorhaben nicht ausgeführt wird, spätestens jedoch fünf Jahre nach ihrer erstmaligen Bildung.
+4 Eine Vorfinanzierung ist aufzulösen, sobald feststeht, dass das Investitionsvorhaben nicht ausgeführt wird. *
 5 Die aus allgemeinen Steuermitteln geäufneten Vorfinanzierungen sind nicht zu verzinsen.
+§ 21
+Landkreditkonto
+1 Der Erlass eines Reglementes über ein Landkreditkonto ist Sache der Stimmberechtigten.
 
 5
 
 131.21
-§ 21
 
-RRV Rechnungswesen der Gemeinden
+Rechnungswesen der Gemeinden
 
-Landkreditkonto
-
-Der Erlass eines Reglementes über ein Landkreditkonto ist Sache der Stimmberechtigten.
-2 Mit einem Reglement über ein Landkreditkonto kann die Exekutive in abschliessender Kompetenz Grundstücksgeschäfte, die dem Finanzvermögen zuzuordnen
+Mit einem Reglement über ein Landkreditkonto kann die Exekutive in abschliessender Kompetenz Grundstücksgeschäfte, die dem Finanzvermögen zuzuordnen
 sind, tätigen.
 3 Werden die über das Landkreditkonto erworbenen Grundstücke dem Verwaltungsvermögen zugeordnet oder veräussert, ist das Landkreditkonto mit dem seinerzeitigen Einstandspreis des Grundstücks sowie den entstandenen Kosten und Gutschriften über die Investitionsrechnung auszugleichen.
 4 Die Exekutive legt jährlich mit dem Rechnungsabschluss Rechenschaft ab über die
 getätigten Grundstückskäufe und -verkäufe beziehungsweise Überführungen ins Finanz- oder Verwaltungsvermögen.
-1
+2
 
 § 22
 Haushaltsgleichgewicht
-1 Das kumulierte Ergebnis der Erfolgsrechnung muss innert acht Jahren ausgeglichen sein.
+1 Das kumulierte Ergebnis der Erfolgsrechnung muss innert acht Jahren einen Ertragsüberschuss ausweisen oder ausgeglichen sein. Massgebend für die Bemessung
+sind die letzten fünf Jahresrechnungen sowie das budgetierte Ergebnis des aktuellen
+Jahres. Ein Aufwandüberschuss muss im folgenden Budget und dem ersten Planjahr
+ausgeglichen werden. *
 2 Weist die Bilanz einen Bilanzfehlbetrag aus, ist dieser jährlich um mindestens 20
 Prozent des Restbuchwertes abzutragen; die entsprechenden Beträge sind im Budget
 zu berücksichtigen.
+3 Gemeinden können von der Ausgleichsregelung gemäss Abs. 1 abweichen, solange
+der Nettoverschuldungsquotient unter 100 % liegt. *
 § 23
 Finanzkennzahlen
 1 Die Finanzlage wird anhand folgender Finanzkennzahlen aufgezeigt:
 1.
-Nettoverschuldungsanteil;
+Nettoverschuldungsanteil
 2.
-Selbstfinanzierungsgrad;
+Selbstfinanzierungsgrad
 3.
-Zinsbelastungsanteil;
+Zinsbelastungsanteil
 4.
-Nettoschuld in Franken je Einwohnerin oder Einwohner;
+Nettoschuld in Franken je Einwohnerin oder Einwohner
 5.
-Selbstfinanzierungsanteil;
+Selbstfinanzierungsanteil
 6.
-Kapitaldienstanteil;
+Kapitaldienstanteil
 7.
-Bruttoverschuldungsanteil;
+Bruttoverschuldungsanteil
 8.
-Investitionsanteil;
-9.
-Bilanzsituation (Eigenkapital beziehungsweise Bilanzüberschuss in Steuerprozent);
-10. Eigenkapitaldeckungsgrad;
-11. Steuerkraft pro Einwohnerin oder Einwohner.
+Investitionsanteil
+9. * Bilanzsituation (Bilanzüberschussquotient)
+10. * …
+11. Steuerkraft pro Einwohnerin oder Einwohner
 2 Die Kennzahlen können gesamtschweizerischen Entwicklungen und Empfehlungen
 angepasst werden.
+3 Körperschaftsspezifische Abweichungen werden im Handbuch geregelt. *
 
 6
 
-RRV Rechnungswesen der Gemeinden
+Rechnungswesen der Gemeinden
 
 131.21
 
@@ -291,8 +291,9 @@ Nachtragskrediten zu beantragen.
 5 Sie werden aufgrund sorgfältiger Schätzungen des voraussichtlichen Bedarfs festgelegt.
 § 25
 Verpflichtungskredit
-1 Objektkredite sind in der Form des Verpflichtungskredits besonders zu beschliessen. Sie erstrecken sich in der Regel über mehr als ein Kalenderjahr.
+1 Objektkredite und Rahmenkredite sind in der Form des Verpflichtungskredits besonders zu beschliessen. Sie erstrecken sich in der Regel über mehr als ein Kalenderjahr. *
 2 Der Objektkredit gibt die Ermächtigung, für ein Einzelvorhaben bis zum bewilligten Betrag Verpflichtungen einzugehen.
+3 Der Rahmenkredit gibt die Ermächtigung, für mehrere in einem Programm zusammengefasste Einzelvorhaben bis zum bewilligten Betrag Verpflichtungen einzugehen. *
 § 26
 Brutto- und Nettokredit
 1 Ein Verpflichtungskredit wird in der Regel als Bruttokredit beschlossen. Er kann
@@ -309,22 +310,23 @@ Verpflichtungskredite Rechenschaft abzulegen.
 § 29
 Verpflichtungskreditkontrolle
 1 Über die aktuellen Verpflichtungskredite ist laufend Kontrolle zu führen.
-§ 30
-Zusatzkredit
-1 Der Zusatzkredit ist die Ergänzung eines nicht ausreichenden Verpflichtungskredits.
 
 7
 
 131.21
+2
 
-RRV Rechnungswesen der Gemeinden
+Rechnungswesen der Gemeinden
 
-Zeigt sich vor oder während der Ausführung eines Vorhabens, dass der bewilligte,
+Die im Rahmenkredit enthaltenen Einzelvorhaben müssen benannt werden. *
+
+§ 30
+Zusatzkredit
+1 Der Zusatzkredit ist die Ergänzung eines nicht ausreichenden Verpflichtungskredits.
+2 Zeigt sich vor oder während der Ausführung eines Vorhabens, dass der bewilligte,
 teuerungsbereinigte Verpflichtungskredit um über 10 %, jedoch um mindestens den
 Betrag für die Aktivierungsgrenze gemäss § 8, überschritten wird, muss die Exekutive vor dem Eingehen neuer Verpflichtungen einen Zusatzkredit anfordern.
 3 Mehrkosten aufgrund von gebundenen Ausgaben benötigen keinen Zusatzkredit.
-2
-
 § 31
 Budgetkredit
 1 Mit dem Budgetkredit ermächtigt die Legislative die Exekutive, die Jahresrechnung für den angegebenen Zweck bis zum festgelegten Betrag zu belasten.
@@ -345,16 +347,18 @@ Exekutive zuständig ist.
 Kreditüberschreitung
 1 Erträgt die Vornahme eines Aufwandes oder einer Ausgabe, für die im Budget kein
 ausreichender Kredit bewilligt ist, ohne nachteilige Folgen für die Gemeinde beziehungsweise die Körperschaft keinen Aufschub oder handelt es sich um eine gebundene oder nicht beeinflussbare Ausgabe, kann die Exekutive eine Kreditüberschreitung beschliessen.
-2 Kreditüberschreitungen sind ferner zulässig für Aufwände und Ausgaben, denen im
-gleichen Rechnungsjahr entsprechende sachbezogene Erträge und Einnahmen gegenüberstehen.
-3 Die Exekutive hat die Stimmberechtigten über Kreditüberschreitungen mit dem
-Rechnungsabschluss unter Darlegung der Begründungen zu orientieren.
 
 8
 
-RRV Rechnungswesen der Gemeinden
+Rechnungswesen der Gemeinden
 
 131.21
+
+Kreditüberschreitungen sind ferner zulässig für Aufwände und Ausgaben, denen im
+gleichen Rechnungsjahr entsprechende sachbezogene Erträge und Einnahmen gegenüberstehen.
+3 Die Exekutive hat die Stimmberechtigten über Kreditüberschreitungen mit dem
+Rechnungsabschluss unter Darlegung der Begründungen zu orientieren.
+2
 
 4. Rechnungslegung
 § 35
@@ -375,42 +379,44 @@ vor Ablauf der Nutzungsdauer nicht mehr zur Verfügung steht.
 Inhalt Jahresrechnung
 1 Die Jahresrechnung enthält die folgenden Elemente:
 1.
-Bilanz;
+Bilanz
 2.
-Erfolgsrechnung;
+Erfolgsrechnung
 3.
-Investitionsrechnung;
+Investitionsrechnung
 4.
-Geldflussrechnung;
+Geldflussrechnung
 5.
-Anhang.
-2 Im Anhang sind insbesondere der Eigenkapital-Nachweis, der Rückstellungsspiegel, der Beteiligungs- und Gewährleistungsspiegel, der Anlagespiegel, die Grundsätze der Rechnungslegung und zusätzliche Angaben, die für die finanzielle Beurteilung von Bedeutung sind, aufzuführen.
+Anhang
+2 Im Anhang sind insbesondere der Eigenkapitalnachweis, der Rückstellungsspiegel,
+der Beteiligungs- und Gewährleistungsspiegel, der Anlagespiegel, Angaben zu Vorfinanzierungen, die Grundsätze der Rechnungslegung und zusätzliche Angaben, die
+für die finanzielle Beurteilung von Bedeutung sind, aufzuführen. *
 3 Der Kontenrahmen gemäss Handbuch ist verbindlich. Er orientiert sich am von der
 interkantonalen Koordinationsgruppe HRM2 erarbeiteten und vom Rechnungslegungsgremium gutgeheissenen Kontenrahmen. Ver- und Entsorgungsbetriebe und
 andere Organisationen des öffentlichen Rechts können im Rahmen der massgeblichen fachtechnischen Empfehlungen andere Kontenpläne verwenden.
-§ 39
-Bilanz
-1 In der Bilanz werden einander die aktiven (Vermögen) und die passiven (Verpflichtungen und Eigenkapital) Bestände gegenübergestellt.
-2 Die Aktiven werden in Finanz- und Verwaltungsvermögen gegliedert.
-3 Die Passiven werden in Fremdkapital und Eigenkapital gegliedert.
 
 9
 
 131.21
+§ 39
+
+Rechnungswesen der Gemeinden
+
+Bilanz
+
+In der Bilanz werden einander die aktiven (Vermögen) und die passiven (Verpflichtungen und Eigenkapital) Bestände gegenübergestellt.
+2 Die Aktiven werden in Finanz- und Verwaltungsvermögen gegliedert.
+3 Die Passiven werden in Fremdkapital und Eigenkapital gegliedert.
+1
+
 § 40
-
-RRV Rechnungswesen der Gemeinden
-
 Erfolgsrechnung
-
-Die Erfolgsrechnung weist auf der ersten Stufe das operative und auf der zweiten
+1 Die Erfolgsrechnung weist auf der ersten Stufe das operative und auf der zweiten
 Stufe das ausserordentliche Ergebnis je mit dem Aufwand- beziehungsweise dem
 Ertragsüberschuss aus, ferner das Gesamtergebnis, welches das Eigenkapital verändert.
 2 Aufwand und Ertrag gelten als ausserordentlich, wenn mit ihnen in keiner Art und
 Weise gerechnet werden konnte und sie sich der Einflussnahme und Kontrolle entziehen oder sie nicht zum operativen Bereich gehören. Als ausserordentlicher Aufwand respektive ausserordentlicher Ertrag gelten auch zusätzliche Abschreibungen,
 die Abtragung des Bilanzfehlbetrags sowie Einlagen in und Entnahmen aus Eigenkapital.
-1
-
 § 41
 Investitionsrechnung
 1 Die Investitionsrechnung stellt einander die Investitionsausgaben und die Investitionseinnahmen gegenüber.
@@ -428,25 +434,25 @@ auf.
 Rückstellungsspiegel
 1 Im Rückstellungsspiegel sind alle bestehenden Rückstellungen einzeln aufzuführen.
 2 Die Rückstellungen sind nach Kategorien zu gliedern.
-§ 45
-Beteiligungsspiegel
-1 Im Beteiligungsspiegel sind sowohl die kapitalmässigen Beteiligungen als auch die
-Organisationen aufzuführen, die durch das Gemeinwesen massgeblich beeinflusst
-werden.
 
 10
 
-RRV Rechnungswesen der Gemeinden
+Rechnungswesen der Gemeinden
 
-§ 46
+§ 45
 
 131.21
 
-Gewährleistungsspiegel
+Beteiligungsspiegel
 
-Im Gewährleistungsspiegel sind Tatbestände aufzuführen, aus denen sich in Zukunft eine wesentliche Verpflichtung des Gemeinwesens ergeben könnte.
+Im Beteiligungsspiegel sind sowohl die kapitalmässigen Beteiligungen als auch die
+Organisationen aufzuführen, die durch das Gemeinwesen massgeblich beeinflusst
+werden.
 1
 
+§ 46
+Gewährleistungsspiegel
+1 Im Gewährleistungsspiegel sind Tatbestände aufzuführen, aus denen sich in Zukunft eine wesentliche Verpflichtung des Gemeinwesens ergeben könnte.
 § 47
 Anlagespiegel
 1 Der Anlagespiegel enthält die Summe der Anlagebuchwerte und die kumulierten
@@ -468,21 +474,21 @@ jährlich, der übrigen Anlagen periodisch, stattfindet.
 Bewertung des Verwaltungsvermögens, Abschreibungen
 1 Anlagen im Verwaltungsvermögen werden zu Anschaffungs- beziehungsweise
 Herstellkosten bilanziert.
-2 Anlagen des Verwaltungsvermögens, die durch Nutzung einem Wertverzehr unterliegen, werden ordentlich je Anlagekategorie nach der angenommenen Nutzungsdauer abgeschrieben; es sind nur lineare Abschreibungen zulässig. Es ist eine Anlagenbuchhaltung zu führen. Das Handbuch regelt das Nähere. Die zu verwendenden
-Anlagenkategorien werden im Anhang aufgeführt.
-3 Zusätzliche Abschreibungen sind zulässig; diese sind an durch die Exekutive zu
-bestimmende Regeln zu binden. Sie müssen als ausserordentlicher Aufwand gebucht
-werden. Bei negativem Rechnungsabschluss sind keine zusätzlichen Abschreibungen möglich.
 
 11
 
 131.21
 
-RRV Rechnungswesen der Gemeinden
+Rechnungswesen der Gemeinden
 
-Ist bei einer Position des Verwaltungsvermögens eine dauerhafte Wertminderung
+Anlagen des Verwaltungsvermögens, die durch Nutzung einem Wertverzehr unterliegen, werden ordentlich je Anlagekategorie nach der angenommenen Nutzungsdauer abgeschrieben; es sind nur lineare Abschreibungen zulässig. Es ist eine Anlagenbuchhaltung zu führen. Das Handbuch regelt das Nähere. Die zu verwendenden
+Anlagenkategorien werden im Anhang aufgeführt. In sachlich begründeten Einzelfällen kann die Gemeinde eine abweichende, verkürzte Nutzungsdauer anwenden. *
+3 Zusätzliche Abschreibungen sind zulässig; diese sind an durch die Exekutive zu
+bestimmende Regeln zu binden. Sie müssen als ausserordentlicher Aufwand gebucht
+werden. Bei negativem Rechnungsabschluss sind keine zusätzlichen Abschreibungen möglich.
+4 Ist bei einer Position des Verwaltungsvermögens eine dauerhafte Wertminderung
 absehbar, wird deren bilanzierter Wert berichtigt.
-4
+2
 
 5. Finanzielle Führung auf Verwaltungsebene
 § 51
@@ -502,86 +508,87 @@ Investitionen) erfasst, die über mehrere Jahre genutzt werden.
 § 54
 Internes Kontrollsystem
 1 Das interne Kontrollsystem umfasst regulatorische, organisatorische und technische Massnahmen.
-2 Die Exekutive trifft die notwendigen Massnahmen, um das Vermögen zu schützen,
+
+12
+
+Rechnungswesen der Gemeinden
+
+131.21
+
+Die Exekutive trifft die notwendigen Massnahmen, um das Vermögen zu schützen,
 die zweckmässige Verwendung der Mittel sicherzustellen, Fehler und Unregelmässigkeiten bei der Buchführung zu verhindern oder aufzudecken sowie die Ordnungsmässigkeit der Rechnungslegung und die verlässliche Berichterstattung zu
 gewährleisten.
 3 Sie berücksichtigt dabei die Risikolage und das Kosten-Nutzen-Verhältnis sowie
 die Grösse der Gemeinde.
+2
+
 § 55
 Interne Verrechnungen
 1 Interne Verrechnungen sind Gutschriften und Belastungen zwischen Verwaltungseinheiten. Sie sind vorzunehmen, soweit sie für die Aufwand- und Ertragsermittlung
 oder für die wirtschaftliche Leistungserfüllung und die Kostentransparenz wesentlich sind.
-
-12
-
-RRV Rechnungswesen der Gemeinden
-
 § 56
-
-131.21
-
 Zusammenarbeit mit dem Kanton
-
-Die Exekutive sorgt für die ordnungsgemässe Zustellung der vom Kanton verlangten Daten.
-1
-
+1 Die Exekutive sorgt für die ordnungsgemässe Zustellung der vom Kanton verlangten Daten.
 § 57
 Gemeindebehörde
 1 Die Exekutive ist insbesondere zuständig für:
 1.
 grundsätzliche Vorgaben über die Anlage des Finanzvermögens; vorbehalten
-bleiben abweichende verfassungsmässige oder gesetzliche Bestimmungen;
+bleiben abweichende verfassungsmässige oder gesetzliche Bestimmungen
 2.
-die Beschaffung der Mittel;
+die Beschaffung der Mittel
 3.
 die Zweckänderung von Verwaltungsvermögen, sofern diese keine Ausgabe
-zur Folge hat;
+zur Folge hat
 4.
-die Umwandlung von nicht mehr benötigtem Verwaltungsvermögen in Finanzvermögen;
+die Umwandlung von nicht mehr benötigtem Verwaltungsvermögen in Finanzvermögen
 5.
-den Entwurf des Budgets, der Nachtrags- und Zusatzkredite sowie der Jahresrechnung und des Rechnungsabschlusses zuhanden der Legislative;
+den Entwurf des Budgets, der Nachtrags- und Zusatzkredite sowie der Jahresrechnung und des Rechnungsabschlusses zuhanden der Legislative
 6.
-die Erstellung des Finanzplans;
+die Erstellung des Finanzplans
 7.
-die Bewilligung von Kreditüberschreitungen gemäss § 34;
+die Bewilligung von Kreditüberschreitungen gemäss § 34
 8.
 den Erlass von Eigentümerstrategien bei den massgebenden Beteiligungen
-oder bei den von der Gemeinde beherrschten Institutionen.
+oder bei den von der Gemeinde beherrschten Institutionen
 
 6. Haushaltskontrolle
 § 58
 Aufgaben der Rechnungsprüfungskommission
 1 Die Rechnungsprüfungskommission prüft die Buchhaltung und die Jahresrechnung
 in formeller und materieller Hinsicht.
-2 Sie erstellt der Exekutive und den für die Genehmigung der Rechnung zuständigen
-Instanzen einen schriftlichen Bericht.
-3 Sie ist berechtigt, die Vorlage der Bücher und Belege, wie Rechnungen, Quittungen, Beschlüsse, Verträge und alle Auskünfte zu verlangen, die sie für die Durchführung einer einwandfreien Prüfung als notwendig erachtet.
-4 Die Exekutive kann eine Prüfgesellschaft zur Begleitung beiziehen oder eine solche ergänzend mit der Prüfung beauftragen.
-§ 59
-Umfang
-1 Zur Prüfung gehören insbesondere:
-1.
-die Einhaltung des Budgets und der Finanzkompetenzen;
-2.
-die Einhaltung des Kontenplans und der Nummerierung nach Sachgruppen
-und funktionaler Gliederung sowie der Bilanz;
-3.
-die Belegordnung;
 
 13
 
 131.21
 
-RRV Rechnungswesen der Gemeinden
+Rechnungswesen der Gemeinden
 
+Sie erstellt der Exekutive und den für die Genehmigung der Rechnung zuständigen
+Instanzen einen schriftlichen Bericht.
+3 Sie ist berechtigt, die Vorlage der Bücher und Belege, wie Rechnungen, Quittungen, Beschlüsse, Verträge und alle Auskünfte zu verlangen, die sie für die Durchführung einer einwandfreien Prüfung als notwendig erachtet.
+4 Die Exekutive kann eine Prüfgesellschaft zur Begleitung beiziehen oder eine solche ergänzend mit der Prüfung beauftragen.
+2
+
+§ 59
+Umfang
+1 Zur Prüfung gehören insbesondere:
+1.
+die Einhaltung des Budgets und der Finanzkompetenzen
+2.
+die Einhaltung des Kontenplans und der Nummerierung nach Sachgruppen
+und funktionaler Gliederung sowie der Bilanz
+3.
+die Belegordnung
 4.
-die rechnerische Richtigkeit der Belege und der Jahresrechnung;
+die rechnerische Richtigkeit der Belege und der Jahresrechnung
 5.
-der Bestand und die Vollständigkeit der Aktiven und Passiven;
+der Bestand und die Vollständigkeit der Aktiven und Passiven
 6.
-die Ordnungsmässigkeit der Bewertung;
+die Ordnungsmässigkeit der Bewertung
 7.
-die Wirtschaftlichkeit der Aufgabenerfüllung.
+die Wirtschaftlichkeit der Aufgabenerfüllung
+8. * die Existenz und Umsetzung des internen Kontrollsystems gemäss § 54
 2 Die Rechnungsprüfungskommission der Politischen Gemeinde hat zusätzlich die
 Steuerbezugsstelle hinsichtlich Aufteilung und Ablieferung der Steuern zu überprüfen. Sie hat Einsichtsrecht in den Revisionsbericht des Steuerrevisorates der kantonalen Steuerverwaltung.
 § 60
@@ -594,30 +601,34 @@ Berichterstattung
 1 Das Ergebnis der Prüfungen ist in einem von den Mitgliedern der Rechnungsprüfungskommission unterzeichneten Protokoll festzuhalten. Dieses ist dem Original
 der Jahresrechnung beizulegen. Details zur Prüfung werden in einem internen Bericht zu Handen der Exekutive festgehalten.
 2 Die Exekutive beziehungsweise die betroffenen Amtsstellen haben zu einem internen Revisionsbericht innert 60 Tagen Stellung zu nehmen.
+
+14
+
+Rechnungswesen der Gemeinden
+
 § 62
+
+131.21
+
 Termine
-1 Es gelten als letzte Termine:
+
+Es gelten als letzte Termine:
 1.
-Gemeindeabstimmungen über das Budget und die Festsetzung des Steuerfusses: Ende Dezember;
+Gemeindeabstimmungen über das Budget und die Festsetzung des Steuerfusses: Ende Dezember
 2.
 Bereitstellung der Jahresrechnung für die Rechnungsprüfungskommission:
-Ende März;
+Ende März
 3.
-Genehmigung der Jahresrechnung durch die Gemeinde: Ende Juni;
+Genehmigung der Jahresrechnung durch die Gemeinde: Ende Juni
 4.
 Bereitstellung der genehmigten Rechnung zu Handen kantonaler Stellen oder
-Bundesstellen: Ende Juli.
+Bundesstellen: Ende Juli
 2 Letzter Termin für die Gemeindeabstimmung für Gemeinden, welche nur eine
 Gemeindeversammlung zur Genehmigung der Jahresrechnung und Budget mit Festsetzung des Steuerfusses durchführen, ist Ende März. In diesem Fall dürfen bis zur
 Budgetgenehmigung nur gebundene Ausgaben getätigt werden.
 3 Gemeinden, die traditionsgemäss ihre Budgetversammlung im Januar (zum Beispiel Bechtelistag) abhalten, können diese Tradition weiterführen und die
 Gemeindeabstimmung bis spätestens Ende Januar durchführen.
-
-14
-
-RRV Rechnungswesen der Gemeinden
-
-131.21
+1
 
 7. Übergangs- und Schlussbestimmungen
 § 63
@@ -630,68 +641,216 @@ falsch bilanzierter Positionen des Finanzvermögens zur Verfügung.
 nicht verändert werden. Ausgenommen sind Entnahmen zur Deckung von Verlusten
 aus der periodischen Neubewertung oder aus der Veräusserung des Finanzvermögens.
 4 Ab dem sechsten Jahr nach Einführung von HRM2 wird die Neubewertungsreserve
-innerhalb von fünf Jahren zu Gunsten des Bilanzüberschusses aufgelöst.
-5 Das bisherige Verwaltungsvermögen wird nicht neu bewertet. Es wird in der Regel
-über zehn Jahre linear abgeschrieben. Entstehen zu hohe Belastungen aus grossen
-Investitionen der letzten Jahre, können diese aufgrund ihrer Restnutzungsdauer abgeschrieben werden. Schulbauten können generell gemäss Restnutzungsdauer abgeschrieben werden.
-6 Liegt der Restwert unter der Aktivierungsgrenze, so kann dieser direkt abgeschrieben werden.
-§ 64
-Übergangsregelung
-1 Diese Verordnung ist ab dem Umstellungsjahr auf HRM2 anwendbar.
-2 Die Bestimmungen der Verordnung des Regierungsrates über das Rechnungswesen
-der Gemeinden vom 16. Mai 2000 sind mit der Umstellung auf die Rechnungslegung nach HRM2 für die betroffene Gemeinde nicht mehr anwendbar.
-3 Die Umstellung auf die Rechnungslegung nach HRM2 erfolgt spätestens auf den
-1. Januar 2018. Mit Abschluss der Umstellung wird die Verordnung des Regierungsrates über das Rechnungswesen der Gemeinden vom 16. Mai 2000 per 31. Dezember 2017 aufgehoben.
-§ 65
-Inkraftsetzung
-1 Diese Verordnung tritt auf den 1. Juni 2013 in Kraft.
+innerhalb von fünf Jahren zu Gunsten des Bilanzüberschusses oder einer Vorfinanzierung aufgelöst. *
 
 15
 
 131.21
 
-RRV Rechnungswesen der Gemeinden
+Rechnungswesen der Gemeinden
+
+Das bisherige Verwaltungsvermögen wird nicht neu bewertet. Eine freiwillige
+Neubewertung gemäss Fachempfehlung Nr. 19 der Kantonalen Finanzdirektorinnenund Finanzdirektorenkonferenz in der Fassung vom 25. Januar 20081) ist in gebührenfinanzierten Bereichen möglich. Das nicht neu bewertete bisherige Verwaltungsvermögen wird in der Regel über zehn Jahre linear abgeschrieben. Entstehen zu
+hohe Belastungen aus grossen Investitionen der letzten Jahre, können diese aufgrund
+ihrer Restnutzungsdauer abgeschrieben werden. Schulbauten können generell gemäss Restnutzungsdauer abgeschrieben werden. *
+6 Liegt der Restwert unter der Aktivierungsgrenze, so kann dieser direkt abgeschrieben werden.
+5
+
+§ 64–65 * …
+§ 66 *
+Übergangsbestimmung
+1 Ein ausgeglichenes Ergebnis der kumulierten Erfolgsrechnung gemäss § 22 Abs. 1
+muss spätestens mit Budget 2029 sowie Finanzplan 2030 erreicht werden, sofern
+nicht die Voraussetzungen gemäss § 22 Abs. 2 erfüllt sind.
+
+1)
+
+16
+
+Abrufbar unter: https://www.srs-cspcp.ch/sites/default/files/pages/fe_19_0.pdf.
+
+131.21
+
+Rechnungswesen der Gemeinden
 
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
-
-16
+Erlasstitel
+§ 19 Abs. 2
+§ 20 Abs. 2
+§ 20 Abs. 4
+§ 22 Abs. 1
+§ 22 Abs. 3
+§ 23 Abs. 1, 9.
+§ 23 Abs. 1, 10.
+§ 23 Abs. 3
+§ 25 Abs. 1
+§ 25 Abs. 3
+§ 29 Abs. 2
+§ 38 Abs. 2
+§ 50 Abs. 2
+§ 59 Abs. 1, 8.
+§ 63 Abs. 4
+§ 63 Abs. 5
+§ 64
+§ 65
+§ 66
+Anhang 1
 
 Beschluss
 23.04.2013
+25.04.2023
+25.04.2023
+25.04.2023
+25.04.2023
+25.04.2023
+25.04.2023
+25.04.2023
+25.04.2023
+25.04.2023
+25.04.2023
+25.04.2023
+25.04.2023
+25.04.2023
+25.04.2023
+25.04.2023
+25.04.2023
+25.04.2023
+25.04.2023
+25.04.2023
+25.04.2023
+25.04.2023
 
 Inkrafttreten
 01.06.2013
+01.05.2023
+01.05.2023
+01.05.2023
+01.05.2023
+01.05.2023
+01.05.2023
+01.05.2023
+01.05.2023
+01.05.2023
+01.05.2023
+01.05.2023
+01.05.2023
+01.05.2023
+01.05.2023
+01.05.2023
+01.05.2023
+01.05.2023
+01.05.2023
+01.05.2023
+01.05.2023
+01.05.2023
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+Inhalt geändert
 
 Amtsblatt
 17/2013
+17/2023
+17/2023
+17/2023
+17/2023
+17/2023
+17/2023
+17/2023
+17/2023
+17/2023
+17/2023
+17/2023
+17/2023
+17/2023
+17/2023
+17/2023
+17/2023
+17/2023
+17/2023
+17/2023
+17/2023
+17/2023
+
+17
 
 131.21
 
-Anhang
+Rechnungswesen der Gemeinden
 
-Abschreibungssätze
-
+Anhang: Abschreibungssätze
 Kategorien
-1
-2
 
 Nutzungsdauer
-40 Jahre
-33 Jahre
 
 Abschreibungssatz
 linear
-2.5 %
-3.0 %
+
+1
+
+Grundstücke nicht überbaut
 
 40 Jahre
 
 2.5 %
+
+2
+
+Gebäude, Hochbauten
+
+33 Jahre
+
+3.0 %
+
+3
+
+Technische Gebäudeeinrichtungen
+
+15 Jahre
+
+6.6 %
+
+4
+
+Tiefbauten (Strassen, Plätze, Friedhof etc.)
+
+25 Jahre
+
+4.0 %
+
+5
+
+Übrige Tiefbauten
+
+30 Jahre
+
+3.3 %
+
+6
+
+Wald, Alpen und übrige Sachanlagen
 
 40 Jahre
 
@@ -713,13 +872,58 @@ linear
 
 6.6 %
 
+7
+8
+9
+10
+
+Kanal- und Leitungsnetze, Gewässerverbauungen
+Orts- und Regionalplanungen sowie übrige
+Planungen
+Mobilien, Ausstattungen, Maschinen und
+allgemeine Motorfahrzeuge
+Spezialfahrzeuge (Feuerwehr, Strassenreinigung etc.)
+
+11
+
+Informatik- und Kommunikationssysteme
+
 4 Jahre
 
 25.0 %
 
+12
+
+Immaterielle Anlagen
+
 5 Jahre
 
 20.0 %
+
+13
+
+Investitionsbeiträge
+
+~
+
+14
+
+Anlagen im Bau
+
+~
+
+15
+
+Darlehen
+
+~
+
+16
+
+Beteiligungen, Grundkapitalien
+
+~
+
 Nach Nutzungsdauer des finanzierten Objektes
 keine planmässige
 Abschreibung
@@ -728,71 +932,26 @@ Abschreibung
 keine planmässige
 Abschreibung
 
-10
-
-Grundstücke nicht überbaut
-Gebäude, Hochbauten
-Tiefbauten (Strassen, Plätze, Friedhof etc.)
-Wald, Alpen und übrige Sachanlagen
-Kanal- und Leitungsnetze, Gewässerverbauungen
-Orts- und Regionalplanungen sowie
-übrige Planungen
-Mobilien, Ausstattungen, Maschinen
-und allgemeine Motorfahrzeuge
-(Haustechnik)
-Spezialfahrzeuge (Feuerwehr, Strassenreinigung etc.)
-Informatik- und Kommunikationssysteme
-Immaterielle Anlagen
-
-11
-
-Investitionsbeiträge
-
-~
-
-12
-
-Anlagen im Bau
-
-~
-
-13
-
-Darlehen
-
-~
-
-14
-
-Beteiligungen, Grundkapitalien
-
-~
-
-3
-4
-5
-6
-7
-8
-9
-
 1
 
 131.21
-Bemerkungen
+
+Rechnungswesen der Gemeinden
+
+Bemerkungen zu einzelnen Abschreibungssätzen
 Spezifische Branchenregelungen gehen bei den Anlagekategorien und Nutzungsdauern vor, d.h. für Bereiche, für die Branchenregelungen bestehen, gelten die hier aufgeführten Abschreibungsregelungen nur subsidiär.
-zu Kategorie 1
+Kategorie 1
 Nicht überbaute Grundstücke werden über 40 Jahre abgeschrieben; überbaute
 Grundstücke sind der jeweiligen Anlage zuzuordnen. Es handelt sich hier um eine
-Abweichung zum Handbuch HRM2 der FDK, welches keine Abschreibung auf
-Grundstücken vorsieht.
-zu Kategorie 2
+Abweichung zum Handbuch HRM2 der Kantonalen Finanzdirektorinnen und Finanzdirektorenkonferenz, welches keine Abschreibung auf Grundstücken vorsieht.
+Kategorie 2
 Für provisorische Bauten und Anlagen reduziert sich die Nutzungsdauer auf 10 bis
 20 Jahre, längstens jedoch auf die geplante Nutzungsdauer der Provisorien.
-zu Kategorie 11
-Investitionsbeiträge haben dieselbe Nutzungsdauer wie das finanzierte Objekt. (13)
-Darlehen und (14) Beteiligungen werden nicht abgeschrieben, solange keine Wertminderung eintritt.
-zu Kategorie 14
+Kategorie 13
+Investitionsbeiträge haben dieselbe Nutzungsdauer wie das finanzierte Objekt.
+Kategorie 15
+Darlehen werden nicht abgeschrieben, solange keine Wertminderung eintritt.
+Kategorie 16
 Für Beteiligungen ist keine Nutzungsdauer zuweisbar. Die Beteiligungen sind auf
 ihre Werthaltigkeit hin zu überprüfen und im Beteiligungsspiegel aufzuführen.
 
