@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "851.211"
 title: "Sozialhilfe- und Präventionsverordnung"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/225369/de"
+version: "2023-05-01"
+source: "https://www.lexfind.ch/tolv/230103/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/49"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 851.211
 
 Sozialhilfe- und Präventionsverordnung (SPV)
-Vom 28. August 2002 (Stand 1. Januar 2023)
+Vom 28. August 2002 (Stand 1. Mai 2023)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 10, 11 Abs. 2, 17 Abs. 2, 18 Abs. 1 bis und 4, 19 Abs. 1 und 5, 19b
@@ -59,9 +59,9 @@ von 5 % zu verzinsen.
 2 Forderungen auf Rückzahlung unrechtmässig bezogener Leistungen können unter
 Beachtung der Existenzsicherung im Sinne der §§ 3 Abs. 1 und 15 Abs. 2 dieser Verordnung auch mit künftigen Leistungen verrechnet werden.
 § 2a * SKOS-Richtlinien
-1 Für die Sozialhilfe sind die von der Schweizerischen Konferenz für Sozialhilfe erlassenen Richtlinien (SKOS-Richtlinien) in der ab 1. Januar 2022 geltenden Fassung
+1 Für die Sozialhilfe sind die von der Schweizerischen Konferenz für Sozialhilfe erlassenen Richtlinien (SKOS-Richtlinien) in der ab 1. Januar 2023 geltenden Fassung
 gemäss Anhang verbindlich. Vorbehalten bleiben die in dieser Verordnung sowie im
-SPG beziehungsweise dessen Ausführungserlassen enthaltenen Ausnahmen.
+SPG beziehungsweise dessen Ausführungserlassen enthaltenen Ausnahmen. *
 
 2. Sozialhilfe
 § 3
@@ -136,10 +136,6 @@ zur Kostenübernahme bereits erbrachter Leistungen.
 5 Mit der Erteilung der Kostengutsprache kann die Sozialbehörde den Vorbehalt anbringen, dass Kosten nur in dem Umfang übernommen werden, als nicht die gesuchstellende Person oder Dritte dafür aufkommen. § 7 SPG bleibt vorbehalten. Zur Geltendmachung der Kostenübernahme hat die gesuchstellende Person oder ihre bevollmächtigte Vertretung in diesem Fall der Sozialbehörde den Nachweis zu erbringen,
 dass ihre eigenen Mittel beziehungsweise die Leistungen Dritter nicht ausreichen.
 § 10
-
-Bemessung; Ausnahmen und Präzisierungen zu den SKOS-Richtlinien
-(§ 10 SPG) *
-
 1…*
 2…*
 2bis … *
@@ -148,6 +144,13 @@ Bemessung; Ausnahmen und Präzisierungen zu den SKOS-Richtlinien
 …*
 
 4…*
+
+4
+
+Bemessung; Ausnahmen und Präzisierungen zu den SKOS-Richtlinien
+(§ 10 SPG) *
+
+851.211
 5 Es gelten folgende Ausnahmen von den SKOS-Richtlinien: *
 
 a)
@@ -156,11 +159,7 @@ Die Finanzierung der Kosten von Urlaubs- oder Erholungsaufenthalten erfolgt
 in der Regel über Fonds und Stiftungen.
 b) * Die in den SKOS-Richtlinien vorgesehene automatische Teuerungsanpassung
 kommt nicht zur Anwendung.
-4
-
-851.211
 c)
-
 Sofern die Benützung eines Motorfahrzeuges nicht beruflich oder krankheitsbedingt zwingend erforderlich ist, werden die Betriebskosten in Abzug gebracht. Liegen solche Gründe vor, entfällt der Abzug. Ein durch Dritte zur Verfügung gestelltes Motorfahrzeug gilt als Naturalleistung, die ohne Vorliegen
 der erwähnten zwingenden Gründe als eigene Mittel angerechnet wird.
 d) * …
@@ -178,22 +177,13 @@ decken sind.
 Vermögenswerte beziehungsweise Güter, auf die ein Eigentumsanspruch besteht, sowie realisierbare Versicherungs- und Vorsorgeansprüche. Leistungen aus Genugtuung und Integritätsentschädigung gelten nur soweit als Vermögen, als sie die in
 Art. 11 Abs. 1 lit. c des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG) vom 6. Oktober 2006 1) enthaltenen
 Vermögensfreigrenzen überschreiten. *
-4
-Der Vermögensfreibetrag pro Person beträgt Fr. 1'500.–, maximal aber Fr. 4'500.–
+4 Der Vermögensfreibetrag pro Person beträgt Fr. 1'500.–, maximal aber Fr. 4'500.–
 pro Unterstützungseinheit gemäss § 32 Abs. 3. *
 § 12
 
-Personen in gleicher Wohn- und Lebensgemeinschaft; eheähnliche
-Beziehung
+Personen in gleicher Wohn- und Lebensgemeinschaft; eheähnliche Beziehung
 1 Einer unterstützten Person, die in einer stabilen, eheähnlichen Beziehung lebt, werden die finanziellen Mittel der Partnerin oder des Partners ganz oder teilweise angerechnet, sofern nicht glaubhaft gemacht werden kann, dass die Beziehung keinen eheähnlichen Charakter aufweist. Beim Umfang der anzurechnenden finanziellen Mittel
 ist den konkreten Umständen, insbesondere bestehenden Verpflichtungen, angemessen Rechnung zu tragen.
-2 Eine stabile, eheähnliche Beziehung ist anzunehmen, wenn
-a) * seit mindestens 2 Jahren ein gemeinsamer Haushalt geführt wird, oder
-b)
-ein gemeinsames Kind oder gemeinsame Kinder da sind, oder
-c)
-auf Grund anderer konkreter Umstände eine enge und dauerhafte Beziehung
-anzunehmen ist, der in ihren Wirkungen eheähnlicher Charakter zukommt.
 
 1)
 
@@ -202,13 +192,22 @@ SR 831.30
 5
 
 851.211
+2 Eine stabile, eheähnliche Beziehung ist anzunehmen, wenn
+
+a) * seit mindestens 2 Jahren ein gemeinsamer Haushalt geführt wird, oder
+b)
+ein gemeinsames Kind oder gemeinsame Kinder da sind, oder
+c)
+auf Grund anderer konkreter Umstände eine enge und dauerhafte Beziehung
+anzunehmen ist, der in ihren Wirkungen eheähnlicher Charakter zukommt.
 § 13
 Entschädigung für die Haushaltsführung *
 1 Ist eine in Wohn- und Lebensgemeinschaft lebende unterstützte Person in der
 Lage, den Haushalt für eine oder mehrere Personen, die nicht unterstützt werden, zu
 führen, wird ihr ein Betrag als Haushaltsentschädigung – ungeachtet einer effektiven
 Auszahlung – als eigene Mittel angerechnet. *
-2 Die Berechnung des Betrags für die Entschädigung für die Haushaltsführung richtet
+2
+Die Berechnung des Betrags für die Entschädigung für die Haushaltsführung richtet
 sich nach den SKOS-Richtlinien. Bei der Bemessung der Entschädigung ist die finanzielle Leistungsfähigkeit der nicht unterstützten Person und die erwartete Arbeitsleistung zu berücksichtigen. *
 3 Übernimmt die unterstützte Person zusätzlich die Betreuung von einem oder mehreren Kindern der nicht unterstützten Person, ist der Betrag an die unterstützte Person
 im Rahmen der finanziellen Leistungsfähigkeit mindestens zu verdoppeln. *
@@ -229,11 +228,6 @@ die obligatorische Krankenpflegeversicherung.
 Der den Richtwert übersteigende Betrag kann mit laufenden Leistungen verrechnet
 werden.
 3 In begründeten Fällen kann vom Richtwert abgewichen werden.
-§ 15b * Wohnungsmietzins
-1 Die Gemeinden legen als Richtwert des in der Sozialhilfe maximal zu übernehmenden Wohnungsmietzinses Mietzinsrichtlinien fest. Diese berücksichtigen die Grösse
-des Haushalts und orientieren sich am ortsüblichen günstigen Mietzins.
-2 Die Richtlinien sind periodisch zu überprüfen.
-3 In begründeten Fällen kann vom Richtwert abgewichen werden.
 
 1)
 
@@ -242,6 +236,11 @@ des Haushalts und orientieren sich am ortsüblichen günstigen Mietzins.
 SAR 837.211
 
 851.211
+§ 15b * Wohnungsmietzins
+1 Die Gemeinden legen als Richtwert des in der Sozialhilfe maximal zu übernehmenden Wohnungsmietzinses Mietzinsrichtlinien fest. Diese berücksichtigen die Grösse
+des Haushalts und orientieren sich am ortsüblichen günstigen Mietzins.
+2 Die Richtlinien sind periodisch zu überprüfen.
+3 In begründeten Fällen kann vom Richtwert abgewichen werden.
 § 16
 Therapieeinrichtungen (§ 15 SPG); Kostengutspracheverfahren
 1 Das Gesuch um Kostengutsprache erfolgt schriftlich und muss sämtliche zur Beurteilung der Kostenübernahme des Aufenthalts in einer Therapieeinrichtung erforderlichen Angaben über die persönlichen und wirtschaftlichen Verhältnisse samt den
@@ -263,20 +262,17 @@ mehrere Bewilligungsvoraussetzungen gemäss § 15 Abs. 2 SPG nicht mehr erfüllt
 sind.
 3 Das Departement Gesundheit und Soziales führt eine Liste der anerkannten Therapieeinrichtungen und berät die zuständigen Behörden.
 4 Zuständig für die Anerkennung im Einzelfalls gemäss § 15 Abs. 4 SPG ist das Departement Gesundheit und Soziales.
-§ 17a * Unterbringung, Unterstützung und Betreuung; Abweichungen von den
-Zuständigkeiten gemäss § 17a SPG
+
+7
+
+851.211
+§ 17a * Unterbringung, Unterstützung und Betreuung; Abweichungen von den Zuständigkeiten gemäss § 17a SPG
 1 Von der Zuständigkeit des Kantons gemäss § 17a Abs. 1 SPG kann im Einzelfall abgewichen werden, insbesondere
 a)
 zur Zusammenführung von Familienmitgliedern mit unterschiedlichem Aufenthaltsstatus,
 b)
 wenn der Aufenthalt in der Gemeinde aus schulischen Gründen angezeigt ist.
-
-7
-
-851.211
-2 Von der Zuständigkeit der Gemeinde gemäss § 17a Abs. 2 SPG kann im Einzel-
-
-fall abgewichen werden, insbesondere
+2 Von der Zuständigkeit der Gemeinde gemäss § 17a Abs. 2 SPG kann im Einzelfall abgewichen werden, insbesondere
 a)
 wenn der Bund dem Kanton Personen zuweist, die bereits ein Aufenthaltsrecht
 haben,
@@ -298,18 +294,17 @@ eingeräumt.
 4 In Ausnahmefällen, insbesondere zur Unterbringung von Familien oder auf ausdrücklichen Wunsch der Gemeinde, können Zuweisungen auch über der Aufnahmequote erfolgen. Die Gemeinde ist vorgängig anzuhören.
 § 17d * Kostenpauschale für Ersatzvornahmen
 1 Die Kostenpauschale für Ersatzvornahmen beträgt Fr. 90.– pro Person und Tag. *
+
+8
+
+851.211
 § 17e * Asylsuchende, Schutzbedürftige ohne Aufenthaltsbewilligung und vorläufig Aufgenommene (§ 17 SPG); Bemessung
 1 Für den tatsächlichen Anwesenheitstag in der Unterkunft beträgt der Ansatz für die
 Verpflegung:
 a) * für Erwachsene sowie Jugendliche ab vollendetem 16. Altersjahr Fr. 8.–
 b) * für Kinder bis zum vollendeten 16. Altersjahr Fr. 7.50
 c) * …
-
-8
-
-851.211
 2 Erwachsene, Jugendliche und Kinder ab vollendetem 6. Altersjahr erhalten darüber
-
 hinaus ein Taschengeld von Fr. 1.– pro tatsächlichem Anwesenheitstag.
 3 Notwendige Bekleidung wird als Sachleistung gewährt oder es wird ein Kleidergeld
 von Fr. 60.– pro Quartal und Person ausgerichtet.
@@ -840,12 +835,12 @@ b)
 Rückerstattungen gemäss § 21 Abs. 4 SPG;
 c) * Streitigkeiten zwischen Gemeinden beziehungsweise einer Gemeinde und dem
 Kantonalen Sozialdienst im Bereich der kostenintensiven Sozialhilfefälle gemäss § 47 Abs. 3 SPG;
+d) * Streitigkeiten zwischen Gemeinden im Bereich des Kostenersatzes gemäss § 53
+SPG;
 
 22
 
 851.211
-d) * Streitigkeiten zwischen Gemeinden im Bereich des Kostenersatzes gemäss § 53
-SPG;
 e)
 Streitigkeiten zwischen Kanton und Gemeinde im Bereich des Kostenersatzes;
 f)
@@ -866,8 +861,7 @@ Entscheide, die gestützt auf die Bestimmungen des SPG und der SPV ergehen. *
 9. Übergangs- und Schlussbestimmungen
 § 41
 Übergangsrecht (§ 60 SPG)
-1
-Die Geltendmachung von Ansprüchen auf Rückerstattung, Unterhalt und Verwandtenunterstützung im Sinne von § 60 Absatz 4 SPG richtet sich materiell nach den §§ 7
+1 Die Geltendmachung von Ansprüchen auf Rückerstattung, Unterhalt und Verwandtenunterstützung im Sinne von § 60 Absatz 4 SPG richtet sich materiell nach den §§ 7
 beziehungsweise 20 ff. SPG. Die Zuständigkeit liegt beim Kantonalen Sozialdienst.
 Die Gemeinde, welche Zahlungen erhält, auf die der Kanton Anspruch hat, meldet
 diese dem Kanton.
@@ -876,15 +870,15 @@ die Akten der jeweils zuständigen Gemeinde. Verfahren, in denen der Kantonale S
 § 41a * Übergangsrecht der Änderung vom 4. August 2004
 1 Die §§ 19a–19e gelten auch für die Nothilfe an Personen, auf deren Asylgesuch vor
 dem Inkrafttreten dieser Bestimmungen nicht eingetreten wurde.
-
-23
-
-851.211
 § 41b * Übergangsrecht der Änderung vom 4. November 2015
 1 Die im Zeitpunkt des Inkrafttretens der Änderung vom 4. November 2015 in einer
 Gemeinde untergebrachten Personen bleiben weiterhin in deren Zuständigkeit, auch
 wenn die Gemeinde damit mehr Personen unterbringt, als sie gemäss Aufnahmequote
 verpflichtet ist. In diesem Fall werden keine neuen Zuweisungen vorgenommen.
+
+23
+
+851.211
 § 41c * Übergangsrecht der Änderung vom 26. Oktober 2016
 1 Die Gemeinden sind verpflichtet, die SKOS-Richtlinien in der Fassung vom 1. Januar 2017 ab 1. April 2017 anzuwenden.
 § 42
@@ -927,8 +921,8 @@ AGS Bd. 13 S. 514; 1995 S. 34; 1996 S. 381; 1997 S. 70; 1998 S. 147; 1999 S. 381
 70 (SAR 301.151)
 
 851.211
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
+Änderungstabelle - Nach Beschluss
+Beschluss
 26.05.2004
 26.05.2004
 26.05.2004
@@ -1261,7 +1255,7 @@ AGS Fundstelle
 25
 
 851.211
-Beschlussdatum
+Beschluss
 16.11.2011
 16.11.2011
 30.05.2012
@@ -1607,7 +1601,7 @@ AGS Fundstelle
 2017/9-08
 
 851.211
-Beschlussdatum
+Beschluss
 21.06.2017
 21.06.2017
 21.06.2017
@@ -1955,7 +1949,7 @@ AGS Fundstelle
 27
 
 851.211
-Beschlussdatum
+Beschluss
 18.05.2022
 18.05.2022
 18.05.2022
@@ -1982,8 +1976,6 @@ Beschlussdatum
 22.06.2022
 22.06.2022
 22.06.2022
-
-28
 
 Inkrafttreten
 01.01.2023
@@ -2041,6 +2033,17 @@ Element
 § 32 Abs. 3
 Anhang 1
 
+15.02.2023
+15.02.2023
+
+01.05.2023
+01.05.2023
+
+§ 2a Abs. 1
+Anhang 1
+
+28
+
 Änderung
 eingefügt
 eingefügt
@@ -2066,6 +2069,8 @@ eingefügt
 aufgehoben
 aufgehoben
 geändert
+geändert
+Name und Inhalt geändert
 geändert
 Name und Inhalt geändert
 
@@ -2096,6 +2101,8 @@ AGS Fundstelle
 2022/13-01
 2022/13-01
 2022/13-01
+2023/04-06
+2023/04-06
 
 851.211
 Änderungstabelle - Nach Paragraph
@@ -2105,6 +2112,7 @@ Ingress
 Ingress
 § 1 Abs. 4
 § 2a
+§ 2a Abs. 1
 § 4 Abs. 1
 §7
 § 7 Abs. 1
@@ -2163,14 +2171,14 @@ Ingress
 § 17f Abs. 2, lit. c), 1.
 § 17f Abs. 2, lit. c), 1.
 § 17f Abs. 2, lit. c), 2.
-§ 17f Abs. 2, lit. c), 2.
 
-Beschlussdatum
+Beschluss
 07.05.2008
 25.05.2011
 04.11.2015
 21.05.2008
 22.06.2022
+15.02.2023
 21.06.2017
 18.10.2017
 18.10.2017
@@ -2229,7 +2237,6 @@ Beschlussdatum
 08.11.2017
 12.05.2021
 08.11.2017
-12.05.2021
 
 Inkrafttreten
 01.07.2008
@@ -2237,6 +2244,7 @@ Inkrafttreten
 01.01.2016
 01.01.2009
 01.01.2023
+01.05.2023
 31.12.2017
 01.01.2018
 01.01.2018
@@ -2295,7 +2303,6 @@ Inkrafttreten
 01.01.2018
 01.07.2021
 01.01.2018
-01.07.2021
 
 Änderung
 geändert
@@ -2303,6 +2310,7 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
 geändert
 Titel geändert
 geändert
@@ -2361,7 +2369,6 @@ geändert
 eingefügt
 geändert
 eingefügt
-geändert
 
 AGS Fundstelle
 2008 S. 137
@@ -2369,6 +2376,7 @@ AGS Fundstelle
 2015/6-23
 2008 S. 470
 2022/13-01
+2023/04-06
 2017/9-08
 2017/9-19
 2017/9-19
@@ -2427,12 +2435,12 @@ AGS Fundstelle
 2017/9-26
 2021/07-09
 2017/9-26
-2021/07-09
 
 29
 
 851.211
 Element
+§ 17f Abs. 2, lit. c), 2.
 § 17f Abs. 2, lit. c), 3.
 § 17f Abs. 2, lit. c), 4.
 § 17f Abs. 2, lit. c), 4.
@@ -2499,11 +2507,11 @@ Element
 § 22 Abs. 1ter
 § 22 Abs. 2
 § 22 Abs. 2
-§ 22 Abs. 2bis
 
 30
 
-Beschlussdatum
+Beschluss
+12.05.2021
 08.11.2017
 08.11.2017
 12.05.2021
@@ -2570,9 +2578,9 @@ Beschlussdatum
 18.05.2022
 26.11.2008
 18.05.2022
-18.05.2022
 
 Inkrafttreten
+01.07.2021
 01.01.2018
 01.01.2018
 01.07.2021
@@ -2639,9 +2647,9 @@ Inkrafttreten
 01.01.2023
 01.01.2009
 01.01.2023
-01.01.2023
 
 Änderung
+geändert
 eingefügt
 eingefügt
 geändert
@@ -2708,9 +2716,9 @@ eingefügt
 eingefügt
 geändert
 geändert
-eingefügt
 
 AGS Fundstelle
+2021/07-09
 2017/9-26
 2017/9-26
 2021/07-09
@@ -2777,10 +2785,10 @@ AGS Fundstelle
 2022/12-10
 2008 S. 572
 2022/12-10
-2022/12-10
 
 851.211
 Element
+§ 22 Abs. 2bis
 § 22 Abs. 2ter
 § 26 Abs. 1
 § 26 Abs. 2
@@ -2847,9 +2855,9 @@ Element
 § 34 Abs. 1
 § 34 Abs. 2
 § 34 Abs. 3, lit. b)
-§ 35
 
-Beschlussdatum
+Beschluss
+18.05.2022
 18.05.2022
 22.11.2006
 26.11.2008
@@ -2916,9 +2924,9 @@ Beschlussdatum
 07.05.2008
 21.06.2017
 18.10.2017
-24.11.2004
 
 Inkrafttreten
+01.01.2023
 01.01.2023
 01.01.2007
 01.01.2009
@@ -2985,10 +2993,10 @@ Inkrafttreten
 01.07.2008
 31.12.2017
 08.04.2018
-01.01.2005
 
 Änderung
 eingefügt
+eingefügt
 geändert
 geändert
 aufgehoben
@@ -3054,9 +3062,9 @@ aufgehoben
 geändert
 geändert
 geändert
-Titel geändert
 
 AGS Fundstelle
+2022/12-10
 2022/12-10
 2006 S. 306
 2008 S. 572
@@ -3123,12 +3131,12 @@ AGS Fundstelle
 2008 S. 137
 2017/9-08
 2017/9-19
-2004 S. 340
 
 31
 
 851.211
 Element
+§ 35
 § 35
 § 35 Abs. 4, lit. c)
 § 35 Abs. 5bis
@@ -3154,7 +3162,8 @@ Element
 § 41c
 Anhang 1
 
-Beschlussdatum
+Beschluss
+24.11.2004
 18.05.2022
 24.11.2004
 24.11.2004
@@ -3181,6 +3190,7 @@ Beschlussdatum
 23.11.2016
 
 Inkrafttreten
+01.01.2005
 01.07.2022
 01.01.2005
 01.01.2005
@@ -3212,9 +3222,16 @@ Anhang 1
 
 01.01.2023
 
+Anhang 1
+
+15.02.2023
+
+01.05.2023
+
 32
 
 Änderung
+Titel geändert
 aufgehoben
 geändert
 eingefügt
@@ -3240,8 +3257,10 @@ eingefügt
 eingefügt
 Name und Inhalt geändert
 Name und Inhalt geändert
+Name und Inhalt geändert
 
 AGS Fundstelle
+2004 S. 340
 2022/12-10
 2004 S. 340
 2004 S. 340
@@ -3267,6 +3286,7 @@ AGS Fundstelle
 2016/7-25
 2016/7-50
 2022/13-01
+2023/04-06
 
 A.
 A.1.
@@ -3318,39 +3338,31 @@ Empfehlungen.
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 Praxishilfen
 
 SKOS-Beratungsforum
 Allgemeiner Teil: Geltungsbereich, Ziele und Prinzipien
 Sozialhilfe einfach erklärt (Erklärvideos)
-
-Grundlagen der Sozialhilfe, SKOS/Köniz 2021
+ Grundlagen der Sozialhilfe, SKOS/Köniz 2021
 Unterstützung im Migrationsbereich
-
-Unterstützung ausländischer Personen aus Drittstaaten,
+ Unterstützung ausländischer Personen aus Drittstaaten,
 Merkblatt SKOS 2019
-
-Unterstützung von Personen aus dem EU/EFTA-Raum,
+ Unterstützung von Personen aus dem EU/EFTA-Raum,
 Merkblatt SKOS 2019
-
-Unterstützung von Personen aus dem Asyl- und
-Flüchtlingsbereich, Merkblatt SKOS 2019
-
-Medizinische Nothilfe / Finanzierungsfragen bei
-Touristinnen und Touristen und Durchreisenden, Merkblatt SKOS 2014
+ Unterstützung von Personen aus dem Asyl- und Flüchtlingsbereich,
+Merkblatt SKOS 2019
+ Medizinische Nothilfe / Finanzierungsfragen bei Touristinnen und
+Touristen und Durchreisenden, Merkblatt SKOS 2014
 Anwendung der SKOS-Richtlinien in den Kantonen
-
-SKOS-Monitoring Sozialhilfe: Bericht 2018
-
-SKOS-Monitoring Sozialhilfe: Bericht 2016
-
-SKOS-Monitoring Sozialhilfe: Bericht 2014
+ SKOS-Monitoring Sozialhilfe: Bericht 2018
+ SKOS-Monitoring Sozialhilfe: Bericht 2016
+ SKOS-Monitoring Sozialhilfe: Bericht 2014
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 A.2.
 
@@ -3400,7 +3412,7 @@ Lastenausgleich zur Finanzierung der Sozialhilfe notwendig.
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 c)
 
@@ -3427,39 +3439,31 @@ Praxishilfen
 SKOS-Beratungsforum
 Allgemeiner Teil: Geltungsbereich, Ziele und Prinzipien
 Sozialhilfe einfach erklärt (Erklärvideos)
-
-Grundlagen der Sozialhilfe, SKOS/Köniz 2021
+ Grundlagen der Sozialhilfe, SKOS/Köniz 2021
 Soziale Existenzsicherung
-
-Das soziale Existenzminimum der Sozialhilfe, Grundlagen
-SKOS 2020
-
-Armut und Armutsgrenze, Grundlagen SKOS 2020
-
-Der Anspruch auf existenzsichernde Leistungen und seine
+ Das soziale Existenzminimum der Sozialhilfe, Grundlagen SKOS 2020
+ Armut und Armutsgrenze, Grundlagen SKOS 2020
+ Der Anspruch auf existenzsichernde Leistungen und seine
 verfassungsrechtlichen Grundlagen, Studie SKOS/Pascal Coullery 2019
 Herausforderungen für Sozialhilfeziele
-
-Langzeitbezug in der Sozialhilfe, Grundlagen SKOS 2021
+ Langzeitbezug in der Sozialhilfe, Grundlagen SKOS 2021
+ Corona-Epidemie Aktuelle Lage und zukünftige Herausforderungen für
+die Sozialhilfe, Analysepapier SKOS 2020
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 
+
 
-Corona-Epidemie Aktuelle Lage und zukünftige
-Herausforderungen für die Sozialhilfe, Analysepapier SKOS 2020
-
-Kostenentwicklung der Sozialhilfeleistungen,
-Grundlagen SKOS 2021
-
-Berufliche Integration von Flüchtlingen und vorläufig
-Aufgenommenen, Grundlagen SKOS 2016
+Kostenentwicklung der Sozialhilfeleistungen, Grundlagen SKOS 2021
+Berufliche Integration von Flüchtlingen und vorläufig Aufgenommenen,
+Grundlagen SKOS 2016
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 A.3.
 
@@ -3511,7 +3515,7 @@ basieren auf dem Prinzip von Leistung und Gegenleistung.
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 7
 
@@ -3561,7 +3565,7 @@ Vertrauensverhältnisses. Dies kann auch zum Ergebnis führen, dass auf
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 Auflagen zur beruflichen Integration verzichtet wird, weil keine realistische
 Aussicht auf eine nachhaltige berufliche Integration besteht.
@@ -3607,7 +3611,7 @@ werden finanziell mit einer IZU honoriert (C.6.7).
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 f)
 
@@ -3649,48 +3653,33 @@ Allgemeiner Teil: Geltungsbereich, Ziele und Prinzipien
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 Sozialhilfe einfach erklärt (Erklärvideos)
-
-Grundlagen der Sozialhilfe, SKOS/Köniz 2021
+ Grundlagen der Sozialhilfe, SKOS/Köniz 2021
 Subsidiarität
-
-
-Erbschaft während Sozialhilfebezug: Was gilt es zu
-beachten?, Praxisbeispiel ZESO 2/21
-
-Wie sind freiwillige Zuwendungen Dritter zu
-berücksichtigen? Praxisbeispiel ZESO 2/20
+ Erbschaft während Sozialhilfebezug: Was gilt es zu beachten?,
+Praxisbeispiel ZESO 2/21
+ Wie sind freiwillige Zuwendungen Dritter zu berücksichtigen?
+Praxisbeispiel ZESO 2/20
 Bedarfsdeckung
-
-Ab welchem Zeitpunkt besteht Anspruch auf
-Unterstützung?, Praxisbeispiel ZESO 2/17
-
-Können Betreuungskosten mit Schulden verrechnet
-werden?, Praxisbeispiel ZESO 2/07
+ Ab welchem Zeitpunkt besteht Anspruch auf Unterstützung?,
+Praxisbeispiel ZESO 2/17
+ Können Betreuungskosten mit Schulden verrechnet werden?,
+Praxisbeispiel ZESO 2/07
 Leistung und Gegenleistung
-
-Evaluation der Leistungen mit Anreizcharakter, Studie SKOS/
-BASS 2015
+ Evaluation der Leistungen mit Anreizcharakter, Studie SKOS/BASS 2015
 Koordination mit Dritten
-
-Webseite Nationales IIZ Steuerungsgremium, www.iiz.ch
-
-Opferhilfe und Sozialhilfe – welche Zuständigkeiten gelten?,
+ Webseite Nationales IIZ Steuerungsgremium, www.iiz.ch
+ Opferhilfe und Sozialhilfe – welche Zuständigkeiten gelten?,
 Praxisbeispiel ZESO 3/19
-
-Opferhilfe und Sozialhilfe, Merkblatt SKOS/SODK 2018
-
-Änderung bei der IV-Rentenbemessung, Merkblatt
-SKOS 2018
-
-Schnittstelle Justizvollzug – Sozialhilfe, Merkblatt
-SKOS/SODK/KKJPD 2015
+ Opferhilfe und Sozialhilfe, Merkblatt SKOS/SODK 2018
+ Änderung bei der IV-Rentenbemessung, Merkblatt SKOS 2018
+ Schnittstelle Justizvollzug – Sozialhilfe, Merkblatt SKOS/SODK/KKJPD 2015
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 A.4. Rechte, Pflichten und Verfahrensgrundsätze
 A.4.1. Unterstützte Personen
@@ -3742,7 +3731,7 @@ unverzüglich und unaufgefordert gemeldet werden.
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 7
 
@@ -3793,7 +3782,7 @@ zur Feststellung eines Anspruchs und des konkreten Umfangs auf
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 Unterstützung notwendig sind. Dazu gehören Informationen und Unterlagen
 zu eigenen Einkommens- und Vermögensverhältnissen, zu den Haushaltsund Familienverhältnissen sowie zu Verpflichtungen der materiellen
@@ -3838,7 +3827,7 @@ vorgängige Äusserung zu allen relevanten Fragen, Mitwirkung am
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 Beweisverfahren, das Recht auf Akteneinsicht sowie das Recht auf einen
 begründeten Entscheid.
@@ -3857,36 +3846,25 @@ Praxishilfen
 SKOS-Beratungsforum
 Allgemeiner Teil: Rechte, Pflichten, Verfahren
 Sozialhilfe einfach erklärt (Erklärvideos)
-
-Rechte beim Sozialhilfebezug, SKOS/Köniz 2021
-
-Pflichten beim Sozialhilfebezug, SKOS/Köniz 2021
-
-Sozialhilfe einfach erklärt, Merkblatt SKOS 2020
+ Rechte beim Sozialhilfebezug, SKOS/Köniz 2021
+ Pflichten beim Sozialhilfebezug, SKOS/Köniz 2021
+ Sozialhilfe einfach erklärt, Merkblatt SKOS 2020
 Pflicht zur Minderung der Bedürftigkeit
-
-Erbschaft während Sozialhilfebezug: Was gilt es zu
-beachten?, Praxisbeispiel ZESO 2/21
-
-Berufliche Integration von Minderjährigen – Auflagen und
+ Erbschaft während Sozialhilfebezug: Was gilt es zu beachten?,
+Praxisbeispiel ZESO 2/21
+ Berufliche Integration von Minderjährigen – Auflagen und
 SanktionenPraxisbeispiel ZESO 3/21
-
-Was gilt bei der Arbeitsintegration von Alleinerziehenden?,
+ Was gilt bei der Arbeitsintegration von Alleinerziehenden?,
 Praxisbeispiel ZESO 1/17
-
-Evaluation der Leistungen mit Anreizcharakter, Studie SKOS/
-BASS 2015
-
-Keine IV-Rente: Wie verhält sich das Sozialamt?,
-Praxisbeispiel ZESO 4/11
+ Evaluation der Leistungen mit Anreizcharakter, Studie SKOS/BASS 2015
+ Keine IV-Rente: Wie verhält sich das Sozialamt?, Praxisbeispiel ZESO 4/11
 Rechtliches Gehör und Akteneinsicht
-
-Ab welchem Zeitpunkt besteht Anspruch auf
-Unterstützung?, Praxisbeispiel ZESO 2/17
+ Ab welchem Zeitpunkt besteht Anspruch auf Unterstützung?,
+Praxisbeispiel ZESO 2/17
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 A.4.2. Sozialhilfeorgane
 Richtlinien
@@ -3937,7 +3915,7 @@ haben Anträge zu prüfen und begründete Entscheide zu erlassen.
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 Datenschutz
 8
@@ -3992,7 +3970,7 @@ Individualisierung durch Ermessensausübung zu verwirklichen (A.3).
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 d)
 
@@ -4046,7 +4024,7 @@ Frist, innert welcher eine Rückforderung ab Kenntnis der Tatsache, z.B.
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 der Erfüllung von Rückerstattungsvoraussetzungen, geltend gemacht
 werden muss.
@@ -4096,20 +4074,19 @@ Vollstreckbarkeit sicherzustellen.
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 Praxishilfen
 
 SKOS-Beratungsforum
 Allgemeiner Teil: Rechte, Pflichten, Verfahren
 Verbot der Rechtsverweigerung und Rechtsverzögerung
-
-Ab welchem Zeitpunkt besteht Anspruch auf
-Unterstützung?, Praxisbeispiel ZESO 2/17
+ Ab welchem Zeitpunkt besteht Anspruch auf Unterstützung?,
+Praxisbeispiel ZESO 2/17
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 A.5.
 
@@ -4154,7 +4131,7 @@ vorsieht.
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 b)
 
@@ -4190,47 +4167,36 @@ Praxishilfen
 SKOS-Beratungsforum
 Allgemeiner Teil: Hilfe in Notlagen
 Nothilfe als Schranke für Leistungskürzungen
-
-Der Anspruch auf existenzsichernde Leistungen und seine
+ Der Anspruch auf existenzsichernde Leistungen und seine
 verfassungsrechtlichen Grundlagen, Studie SKOS/Pascal Coullery 2019
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 Migrationsrecht
-
-Unterstützung ausländischer Personen aus Drittstaaten,
+ Unterstützung ausländischer Personen aus Drittstaaten,
 Merkblatt SKOS 2019
-
-Unterstützung von Personen aus dem EU/EFTA-Raum,
+ Unterstützung von Personen aus dem EU/EFTA-Raum,
 Merkblatt SKOS 2019
-
-Unterstützung von Personen aus dem Asyl- und
-Flüchtlingsbereich, Merkblatt SKOS 2019
-
-Medizinische Nothilfe / Finanzierungsfragen bei
-Touristinnen und Touristen und Durchreisenden, Merkblatt SKOS 2014
+ Unterstützung von Personen aus dem Asyl- und Flüchtlingsbereich,
+Merkblatt SKOS 2019
+ Medizinische Nothilfe / Finanzierungsfragen bei Touristinnen und
+Touristen und Durchreisenden, Merkblatt SKOS 2014
 Höhe der Hilfe in Notlage / Nothilfe
-
-Tabelle der Unterstützungsleistungen im Asyl- und
-Flüchtlingsbereich, Übersicht SODK 2019
-
-Nothilfe für ausreisepflichtige Personen des Asylbereichs,
-Empfehlungen SODK (Nothilfeempfehlungen) 2012
+ Tabelle der Unterstützungsleistungen im Asyl- und Flüchtlingsbereich,
+Übersicht SODK 2019
+ Nothilfe für ausreisepflichtige Personen des Asylbereichs, Empfehlungen
+SODK (Nothilfeempfehlungen) 2012
 Kantonales Sanktionsrecht
-
-Keine Einstellung der Nothilfe wegen Arbeitsverweigerung,
-BGE 142 I 1
+ Keine Einstellung der Nothilfe wegen Arbeitsverweigerung, BGE 142 I 1
 Notfallhilfe
-
-
-Medizinische Nothilfe / Finanzierungsfragen bei
-Touristinnen und Touristen und Durchreisenden, Merkblatt SKOS 2014
+ Medizinische Nothilfe / Finanzierungsfragen bei Touristinnen und
+Touristen und Durchreisenden, Merkblatt SKOS 2014
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 B.
 B.1.
@@ -4267,7 +4233,7 @@ Persönliche Hilfe
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 B.2.
 
@@ -4308,7 +4274,7 @@ Persönliche Hilfe
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 B.3.
 
@@ -4358,7 +4324,7 @@ anbieten, weil sie von der öffentlichen Hand subventioniert sind.
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 Zunehmend gehen diese Spezialstellen dazu über, insbesondere die
 zeitintensive und fachliches Know-how erfordernde Langzeitberatung
@@ -4381,16 +4347,13 @@ Praxishilfen
 SKOS-Beratungsforum
 Persönliche Hilfe
 Schulden
-
-
-Schulden und Sozialhilfe, Grundlagen SKOS 2021
-
-Werden Schulden von der Sozialhilfe übernommen?,
-Praxisbeispiel ZESO 4/19
+ Schulden und Sozialhilfe, Grundlagen SKOS 2021
+ Werden Schulden von der Sozialhilfe übernommen?, Praxisbeispiel
+ZESO 4/19
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 C.
 C.1.
@@ -4433,7 +4396,7 @@ Ergänzungen der materiellen Grundsicherung:
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 b)
 
@@ -4476,7 +4439,7 @@ Leistungen aus. Ausnahmsweise kann die Sozialhilfe Schulden
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 Praxishilfen
 
@@ -4484,30 +4447,21 @@ SKOS-Beratungsforum
 Materielle Grundsicherung: Zweck, Anspruchsvoraussetzungen und
 Auszahlung
 Sozialhilfe einfach erklärt (Erklärvideos)
-
-Bemessung der Unterstützung, SKOS/Köniz 2021
-
-Sozialhilfe einfach erklärt, Merkblatt SKOS 2020
+ Bemessung der Unterstützung, SKOS/Köniz 2021
+ Sozialhilfe einfach erklärt, Merkblatt SKOS 2020
 Schulden
-
-
-Schulden und Sozialhilfe, Grundlagen SKOS 2021
-
-Werden Schulden von der Sozialhilfe übernommen?,
-Praxisbeispiel ZESO 4/19
-
-Muss eine Schuldneranweisung akzeptiert werden?,
-Praxisbeispiel ZESO 2/08
-
-Können Betreuungskosten mit Schulden verrechnet
-werden?, Praxisbeispiel ZESO 2/07
-
-Schulden tilgen und dann auf die Sozialhilfe?, Praxisbeispiel
-ZESO 1/06
+ Schulden und Sozialhilfe, Grundlagen SKOS 2021
+ Werden Schulden von der Sozialhilfe übernommen?, Praxisbeispiel
+ZESO 4/19
+ Muss eine Schuldneranweisung akzeptiert werden?, Praxisbeispiel
+ZESO 2/08
+ Können Betreuungskosten mit Schulden verrechnet werden?,
+Praxisbeispiel ZESO 2/07
+ Schulden tilgen und dann auf die Sozialhilfe?, Praxisbeispiel ZESO 1/06
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 C.2.
 
@@ -4575,7 +4529,7 @@ SIL (C.6.1)
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 
 
@@ -4629,7 +4583,7 @@ führen, dass Schwelleneffekte beseitigt werden.
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 e)
 
@@ -4676,7 +4630,7 @@ bereits der Unterstützungswohnsitz gewechselt hat oder eine Ablösung
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 erfolgte, besteht kein Anspruch mehr auf Übernahme der Kosten durch die
 Sozialhilfe.
@@ -4716,7 +4670,7 @@ schriftlichen Vertrag festzuhalten.
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 Praxishilfen
 
@@ -4724,80 +4678,55 @@ SKOS-Beratungsforum
 Materielle Grundsicherung: Zweck, Anspruchsvoraussetzungen und
 Auszahlung
 Sozialhilfe einfach erklärt (Erklärvideos)
-
-Bemessung der Unterstützung, SKOS/Köniz 2021
+ Bemessung der Unterstützung, SKOS/Köniz 2021
 Berechnungsgrundlagen
-
-SKOS-Budget, Berechnungsblatt SKOS 2020
-
-Erweitertes SKOS-Budget, Praxishilfe SKOS 2020
-
-Anrechnung von Einnahmen bei spät eintreffenden
-Lohnbelegen Praxisbeispiel ZESO 4/21
+ SKOS-Budget, Berechnungsblatt SKOS 2020
+ Erweitertes SKOS-Budget, Praxishilfe SKOS 2020
+ Anrechnung von Einnahmen bei spät eintreffenden Lohnbelegen
+Praxisbeispiel ZESO 4/21
 Unterstützungseinheit
-
-SKOS-Weiterbildung Einführung in die öffentliche Sozialhilfe,
-Modul D: Budgetberechnung bei Familien und Wohngemeinschaften
+ SKOS-Weiterbildung Einführung in die öffentliche Sozialhilfe, Modul D:
+Budgetberechnung bei Familien und Wohngemeinschaften
 Migrationsbereich
-
-Unterstützung ausländischer Personen aus Drittstaaten,
+ Unterstützung ausländischer Personen aus Drittstaaten,
 Merkblatt SKOS 2019
-
-Unterstützung von Personen aus dem EU/EFTA-Raum,
+ Unterstützung von Personen aus dem EU/EFTA-Raum,
 Merkblatt SKOS 2019
-
-Unterstützung von Personen aus dem Asyl- und
-Flüchtlingsbereich, Merkblatt SKOS 2019
-
-Medizinische Nothilfe / Finanzierungsfragen bei
-Touristinnen und Touristen und Durchreisenden, Merkblatt SKOS 2014
+ Unterstützung von Personen aus dem Asyl- und Flüchtlingsbereich,
+Merkblatt SKOS 2019
+ Medizinische Nothilfe / Finanzierungsfragen bei Touristinnen und
+Touristen und Durchreisenden, Merkblatt SKOS 2014
 Schwelleneffekte
-
-Einheitliches massgebliches Einkommen, Grundlagen
-SKOS 2013
-
-Schwelleneffekte und negative Erwerbsanreize, Studie
-SKOS 2012
-
-Auswirkungen der Besteuerung von
-Unterstützungsleistungen auf die frei verfügbaren Einkommen, Studie
-SKOS 2012
+ Einheitliches massgebliches Einkommen, Grundlagen SKOS 2013
+ Schwelleneffekte und negative Erwerbsanreize, Studie SKOS 2012
+ Auswirkungen der Besteuerung von Unterstützungsleistungen auf die frei
+verfügbaren Einkommen, Studie SKOS 2012
+Unterstützungsbeginn
+ Ab welchem Zeitpunkt besteht Anspruch auf Unterstützung?,
+Praxisbeispiel ZESO 2/17
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
-Unterstützungsbeginn
-
-Ab welchem Zeitpunkt besteht Anspruch auf
-Unterstützung?, Praxisbeispiel ZESO 2/17
 Örtliche Zuständigkeit
-
-Örtliche Zuständigkeit in der Sozialhilfe, Merkblatt
-SKOS 2019
-
-Wie lange muss die Sozialhilfe bei einem Auslandaufenthalt
-bezahlen?, Praxisbeispiel ZESO 1/21
-
-Welche Gemeinde ist für Wochenaufenthalter zuständig?,
+ Örtliche Zuständigkeit in der Sozialhilfe, Merkblatt SKOS 2019
+ Wie lange muss die Sozialhilfe bei einem Auslandaufenthalt bezahlen?,
+Praxisbeispiel ZESO 1/21
+ Welche Gemeinde ist für Wochenaufenthalter zuständig?,
 Praxisbeispiel ZESO 2/18
-
-Negative Kompetenzkonflikte im interkantonalen Bereich,
+ Negative Kompetenzkonflikte im interkantonalen Bereich,
 Merkblatt SKOS 2012
-
-Finanziert die Sozialhilfe einen Sprachaufenthalt?,
-Praxisbeispiel ZESO 2/11
+ Finanziert die Sozialhilfe einen Sprachaufenthalt?, Praxisbeispiel
+ZESO 2/11
 Selbständigerwerbende
-
-Unterstützung für Selbständigerwerbende, Merkblatt SKOS
-2021
-
-Haben selbständig Erwerbstätige Anrecht auf Sozialhilfe?,
+ Unterstützung für Selbständigerwerbende, Merkblatt SKOS 2021
+ Haben selbständig Erwerbstätige Anrecht auf Sozialhilfe?,
 Praxisbeispiel ZESO 1/18
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 C.3. Grundbedarf für den Lebensunterhalt (GBL)
 C.3.1. Grundbedarf im Allgemeinen
@@ -4816,10 +4745,12 @@ g. Nachrichtenübermittlung, Internet, Radio/TV
 h. Bildung, Freizeit, Sport, Unterhaltung
 i. Übriges
 
-1bis Der GBL wird nach der Anzahl Personen in einem gemeinsam geführten Haushalt
-festgesetzt. Die unterschiedliche Verbrauchsstruktur von Kindern und
-Erwachsenen ist im Rahmen der Gesamtpauschale unerheblich. Es gelten
-folgende Beträge:1
+2
+
+Der GBL wird nach der Anzahl Personen in einem gemeinsam geführten
+Haushalt festgesetzt. Die unterschiedliche Verbrauchsstruktur von Kindern
+und Erwachsenen ist im Rahmen der Gesamtpauschale unerheblich. Es
+gelten folgende Beträge:1
 Haushaltsgrösse
 
 Äquivalenzskala
@@ -4835,46 +4766,46 @@ Person/Mt
 
 1.00
 
-1'006 Fr.
+1'031 Fr.
 
-1'006 Fr.
+1'031 Fr.
 
 2 Personen
 
 1.53
 
-1'539 Fr.
+1'577 Fr.
 
-770 Fr.
+789 Fr.
 
 3 Personen
 
 1.86
 
-1'871 Fr.
+1'918 Fr.
 
-624 Fr.
+639 Fr.
 
 4 Personen
 
 2.14
 
-2'153 Fr.
+2'206 Fr.
 
-538 Fr.
+552 Fr.
 
 5 Personen
 
 2.42
 
-2'435 Fr.
+2'495 Fr.
 
-487 Fr.
+499 Fr.
 
 pro weitere
 Person
 
-+ 204 Fr.
++ 209 Fr.
 
 3
 
@@ -4888,11 +4819,11 @@ erfolgt im gleichen prozentualen Umfang wie die Teuerungsanpassung der
 
 1
 
-geändert gemäss Beschluss der SODK vom 20. November 2020, Übergangsfrist bis 1. Januar 2022.
+geändert gemäss Beschluss der SODK vom 11. November 2022.
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 Ergänzungsleistungen zu AHV/IV, spätestens mit einem Jahr Verzögerung.
 Die Beträge werden auf den nächsten Franken gerundet.
@@ -4961,7 +4892,7 @@ einer auf Dauer angelegten menschenwürdigen Existenz dar.
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 Die Zusammensetzung der Ausgabenpositionen und die Höhe des GBL
 orientieren sich an einem eingeschränkten Warenkorb an Gütern und
@@ -5005,7 +4936,7 @@ von anfallenden Kosten).
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 d)
 
@@ -5028,29 +4959,20 @@ Praxishilfen
 SKOS-Beratungsforum
 Materielle Grundsicherung: Grundbedarf für den Lebensunterhalt
 Sozialhilfe einfach erklärt (Erklärvideos)
-
-Bemessung der Unterstützung, SKOS/Köniz 2021
+ Bemessung der Unterstützung, SKOS/Köniz 2021
 Berechnungsgrundlagen
-
-SKOS-Budget, Berechnungsblatt SKOS 2020
-
-Erweitertes SKOS-Budget, Praxishilfe SKOS 2020
-
-Anrechnung von Einnahmen bei spät eintreffenden
-Lohnbelegen Praxisbeispiel ZESO 4/21
+ SKOS-Budget, Berechnungsblatt SKOS 2020
+ Erweitertes SKOS-Budget, Praxishilfe SKOS 2020
+ Anrechnung von Einnahmen bei spät eintreffenden Lohnbelegen
+Praxisbeispiel ZESO 4/21
 Grundbedarf und Warenkorb
-
-Das soziale Existenzminimum der Sozialhilfe, Grundlagen
-SKOS 2020
-
-SKOS-Warenkorb, Merkblatt SKOS 2019
-
-Grundbedarf in den SKOS-Richtlinien, Studie SKOS/Büro
-Bass 2019
+ Das soziale Existenzminimum der Sozialhilfe, Grundlagen SKOS 2020
+ SKOS-Warenkorb, Merkblatt SKOS 2019
+ Grundbedarf in den SKOS-Richtlinien, Studie SKOS/Büro Bass 2019
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 C.3.2. Grundbedarf im Besonderen
 Richtlinien
@@ -5100,7 +5022,7 @@ anfallen oder Positionen des Warenkorbs eingespart werden.
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 Eltern mit Besuchsrechten
 7
@@ -5155,7 +5077,7 @@ Wohngemeinschaft keine gemeinsame Haushaltsführung besteht, fallen pro
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 Person geringere Ausgaben an für Energie, Abgaben für Radio/TV oder
 einzelne Positionen der Haushaltsführung.
@@ -5201,7 +5123,7 @@ gesenkt werden.
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 f)
 
@@ -5231,56 +5153,43 @@ Praxishilfen
 SKOS-Beratungsforum
 Materielle Grundsicherung: Grundbedarf für den Lebensunterhalt
 Sozialhilfe einfach erklärt (Erklärvideos)
-
-Bemessung der Unterstützung, SKOS/Köniz 2021
+ Bemessung der Unterstützung, SKOS/Köniz 2021
 Berechnungsgrundlagen
-
-SKOS-Budget, Berechnungsblatt SKOS 2020
-
-Erweitertes SKOS-Budget, Praxishilfe SKOS 2020
-
-Anrechnung von Einnahmen bei spät eintreffenden
-Lohnbelegen Praxisbeispiel ZESO 4/21
+ SKOS-Budget, Berechnungsblatt SKOS 2020
+ Erweitertes SKOS-Budget, Praxishilfe SKOS 2020
+ Anrechnung von Einnahmen bei spät eintreffenden Lohnbelegen
+Praxisbeispiel ZESO 4/21
 Wohngemeinschaften
-
-Leben in einer Wohngemeinschaft: Wie berechnet sich der
+ Leben in einer Wohngemeinschaft: Wie berechnet sich der
 Grundbedarf?, Praxisbeispiel ZESO 1/15
-
-Muss sich ein Rekrut an den Haushaltskosten beteiligen?,
-Praxisbeispiel ZESO 4/08
+ Muss sich ein Rekrut an den Haushaltskosten beteiligen?, Praxisbeispiel
+ZESO 4/08
 Junge Erwachsene
-
-Junge Erwachsene in der Sozialhilfe, Grundlagen SKOS 2021
+ Junge Erwachsene in der Sozialhilfe, Grundlagen SKOS 2021
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 
 
-Ermöglicht die Sozialhilfe jungen Erwachsenen eigenes
-Wohnen?, Praxisbeispiel ZESO 4/17
+Ermöglicht die Sozialhilfe jungen Erwachsenen eigenes Wohnen?,
+Praxisbeispiel ZESO 4/17
+
 Stationären Einrichtungen
-
-Schnittstelle Justizvollzug – Sozialhilfe, Merkblatt
-SKOS/SODK/KKJPD 2015
-
-Übernimmt die Sozialhilfe Spitalbeiträge?, Praxisbeispiel
-ZESO 2/12
+ Schnittstelle Justizvollzug – Sozialhilfe, Merkblatt SKOS/SODK/KKJPD 2015
+ Übernimmt die Sozialhilfe Spitalbeiträge?, Praxisbeispiel ZESO 2/12
 Eltern mit Besuchsrechten
-
-Das Kind lebt zur Hälfte beim Vater: Wie wird die Sozialhilfe
-berechnet?, Praxisbeispiel ZESO 2/14
-
-Kommt die Sozialhilfe für Gäste von Sozialhilfebeziehenden
-auf?, Praxisbeispiel ZESO 4/10
-
-Zusätzliche Leistungen, wenn die Kinder auf Besuch
-kommen? Praxisbeispiel ZESO 1/20
+ Das Kind lebt zur Hälfte beim Vater: Wie wird die Sozialhilfe berechnet?,
+Praxisbeispiel ZESO 2/14
+ Kommt die Sozialhilfe für Gäste von Sozialhilfebeziehenden auf?,
+Praxisbeispiel ZESO 4/10
+ Zusätzliche Leistungen, wenn die Kinder auf Besuch kommen?
+Praxisbeispiel ZESO 1/20
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 C.4. Wohnen
 C.4.1. Wohn- und Nebenkosten im Allgemeinen
@@ -5328,7 +5237,7 @@ Notunterbringung.
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 Erläuterungen
 
@@ -5372,7 +5281,7 @@ anzurechnen (D.1).
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 d)
 
@@ -5389,24 +5298,20 @@ Praxishilfen
 SKOS-Beratungsforum
 Materielle Grundsicherung: Wohnen
 Wohnversorgung
-
-Wohnen – Herausforderungen aus Sicht der Sozialhilfe,
-Grundlagen SKOS 2020
-
-Wohnversorgung in der Schweiz, Studie SKOS/FHNW 2016
+ Wohnen – Herausforderungen aus Sicht der Sozialhilfe, Grundlagen
+SKOS 2020
+ Wohnversorgung in der Schweiz, Studie SKOS/FHNW 2016
 Überhöhte Wohnkosten
-
-Wer muss die überhöhten Wohnkosten bezahlen?,
-Praxisbeispiel ZESO 4/18
-
-Anrechnung zu hoher Wohnkosten bei hängigem IVVerfahren, Praxisbeispiel ZESO 4/15
-
-Ist ein Gemeindewechsel bei überhöhten Wohnkosten
-zumutbar?, Praxisbeispiel ZESO 3/11
+ Wer muss die überhöhten Wohnkosten bezahlen?, Praxisbeispiel
+ZESO 4/18
+ Anrechnung zu hoher Wohnkosten bei hängigem IV-Verfahren,
+Praxisbeispiel ZESO 4/15
+ Ist ein Gemeindewechsel bei überhöhten Wohnkosten zumutbar?,
+Praxisbeispiel ZESO 3/11
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 C.4.2. Besondere Wohnkosten
 Richtlinien
@@ -5459,7 +5364,7 @@ ermöglicht. Vorausgesetzt ist, dass die Besuche tatsächlich stattfinden.
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 Wohnkosten bei Wohneigentum
 8
@@ -5492,34 +5397,29 @@ Praxishilfen
 SKOS-Beratungsforum
 Materielle Grundsicherung: Wohnen
 Wohnkosten für junge Erwachsene
-
-Junge Erwachsene in der Sozialhilfe, Grundlagen SKOS 2021
-
-Ermöglicht die Sozialhilfe jungen Erwachsenen eigenes
-Wohnen?, Praxisbeispiel ZESO 4/17
-
-Wohnkosten und Sanktionen bei jungen Erwachsenen,
+ Junge Erwachsene in der Sozialhilfe, Grundlagen SKOS 2021
+ Ermöglicht die Sozialhilfe jungen Erwachsenen eigenes Wohnen?,
+Praxisbeispiel ZESO 4/17
+ Wohnkosten und Sanktionen bei jungen Erwachsenen,
 Praxisbeispiel ZESO 4/16
 Wohnkosten und Besuche
-
-Das Kind lebt zur Hälfte beim Vater: Wie wird die Sozialhilfe
-berechnet?, Praxisbeispiel ZESO 2/14
+ Das Kind lebt zur Hälfte beim Vater: Wie wird die Sozialhilfe berechnet?,
+Praxisbeispiel ZESO 2/14
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 
 
-Kommt die Sozialhilfe für Gäste von Sozialhilfebeziehenden
-auf?, Praxisbeispiel ZESO 4/10
-
-Zusätzliche Leistungen, wenn die Kinder auf Besuch
-kommen? Praxisbeispiel ZESO 1/20
+Kommt die Sozialhilfe für Gäste von Sozialhilfebeziehenden auf?,
+Praxisbeispiel ZESO 4/10
+ Zusätzliche Leistungen, wenn die Kinder auf Besuch kommen?
+Praxisbeispiel ZESO 1/20
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 C.4.3. Beginn und Beendigung von Mietverhältnissen
 Richtlinien
@@ -5569,7 +5469,7 @@ Festlegen individueller Pflichten.
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 c)
 
@@ -5584,7 +5484,7 @@ Materielle Grundsicherung: Wohnen
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 C.5.
 
@@ -5633,7 +5533,7 @@ Diese Unterstützungsleistungen sind nicht rückerstattungspflichtig siehe
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 c)
 
@@ -5664,7 +5564,7 @@ Materielle Grundsicherung: Medizinische Grundversorgung
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 C.6. Situationsbedingte Leistungen (SIL)
 C.6.1. Grundsätze
@@ -5710,7 +5610,7 @@ Anspruch auf Sozialhilfe haben, unangemessen erscheint.
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 b)
 
@@ -5758,18 +5658,15 @@ Materielle Grundsicherung: SIL und IZU
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 Sozialhilfe einfach erklärt (Erklärvideos)
-
-Situationsbedingte Leistungen der Sozialhilfe, SKOS/Köniz
-2021
-
-Bemessung der Unterstützung, SKOS/Köniz 2021
+ Situationsbedingte Leistungen der Sozialhilfe, SKOS/Köniz 2021
+ Bemessung der Unterstützung, SKOS/Köniz 2021
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 C.6.2. Bildung
 Richtlinien
@@ -5822,7 +5719,7 @@ Rechnung gestellt werden, die sie aufgrund der Abwesenheit der Kinder
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 einsparen. In Frage kommen dabei einzig die Verpflegungskosten, da die
 Eltern die Unterkunft der Kinder auch bei deren Abwesenheit bereithalten
@@ -5871,7 +5768,7 @@ Arbeitsvermittlungszentrum usw.) beigezogen werden. Persönliche
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 Neigungen stellen keinen ausreichenden Grund für die Unterstützung einer
 Zweitausbildung oder Umschulung dar.
@@ -5889,32 +5786,23 @@ Praxishilfen
 SKOS-Beratungsforum
 Materielle Grundsicherung: SIL und IZU
 Sozialhilfe einfach erklärt (Erklärvideos)
-
-Situationsbedingte Leistungen der Sozialhilfe, SKOS/Köniz
-2021
+ Situationsbedingte Leistungen der Sozialhilfe, SKOS/Köniz 2021
 Mögliche SIL für Bildung
-
-Finanziert die Sozialhilfe einen Sprachaufenthalt?,
+ Finanziert die Sozialhilfe einen Sprachaufenthalt?,
 Praxisbeispiel ZESO 2/11
 Jugendliche und junge Erwachsene
-
-Junge Erwachsene in der Sozialhilfe, Grundlagen SKOS 2021
+ Junge Erwachsene in der Sozialhilfe, Grundlagen SKOS 2021
 Stipendien
-
-
-Wie kann man das Stipendium bei der Kalkulation
-berücksichtigen?, Praxisbeispiel ZESO 3/18
-
-Stipendien statt Sozialhilfe, Grundlagen SKOS 2011
+ Wie kann man das Stipendium bei der Kalkulation berücksichtigen?,
+Praxisbeispiel ZESO 3/18
+ Stipendien statt Sozialhilfe, Grundlagen SKOS 2011
 Förderung der Bildung
-
-Arbeit dank Bildung, Position SKOS/SVEB 2018
-
-Arbeit statt Sozialhilfe, Position SKOS 2017
+ Arbeit dank Bildung, Position SKOS/SVEB 2018
+ Arbeit statt Sozialhilfe, Position SKOS 2017
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 C.6.3. Erwerb
 Richtlinien
@@ -5948,31 +5836,25 @@ Praxishilfen
 SKOS-Beratungsforum
 Materielle Grundsicherung: SIL und IZU
 Sozialhilfe einfach erklärt (Erklärvideos)
-
-Situationsbedingte Leistungen der Sozialhilfe, SKOS/Köniz
-2021
+ Situationsbedingte Leistungen der Sozialhilfe, SKOS/Köniz 2021
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 Allgemeines
-
-
-Masken: Empfehlungen zur Sozialhilfe während EpidemieMassnahmen, Merkblatt SKOS 2021
-
-Wie werden mit dem Lohn ausbezahlte Verpflegungskosten/
-Spesen in der Sozialhilfe behandelt?, Praxisbeispiel ZESO 2/19
-
-Versicherungspflicht Unfallversicherung bei unbezahlten
+ Masken: Empfehlungen zur Sozialhilfe während Epidemie-Massnahmen,
+Merkblatt SKOS 2021
+ Wie werden mit dem Lohn ausbezahlte Verpflegungskosten/Spesen in
+der Sozialhilfe behandelt?, Praxisbeispiel ZESO 2/19
+ Versicherungspflicht Unfallversicherung bei unbezahlten
 Arbeitseinsätzen (Arbeitsversuche, Praktika), SKOS Empfehlungen 2019
-
-Übernimmt die Sozialhilfe Kosten für die Stellensuche?,
+ Übernimmt die Sozialhilfe Kosten für die Stellensuche?,
 Praxisbeispiel ZESO 3/10
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 C.6.4. Familie
 Richtlinien
@@ -6025,7 +5907,7 @@ Besuch einer Spielgruppe zur sozialen Integration bzw. Sprachförderung
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 können sinnvoll und wichtig sein. Gleiches gilt für Freizeitaktivitäten der
 Kinder. Auslagen für solche Massnahmen können als fördernde SIL
@@ -6055,35 +5937,27 @@ Praxishilfen
 SKOS-Beratungsforum
 Materielle Grundsicherung: SIL und IZU
 Sozialhilfe einfach erklärt (Erklärvideos)
-
-Situationsbedingte Leistungen der Sozialhilfe, SKOS/Köniz
-2021
+ Situationsbedingte Leistungen der Sozialhilfe, SKOS/Köniz 2021
 Kinderauslagen
-
-
-Unterstützt der Sozialdienst die Freizeitaktivitäten von
-Kindern?, Praxisbeispiel ZESO 3/12
-
-SKOS-Richtlinien
-
-Version vom 1.1.2022
-
+ Unterstützt der Sozialdienst die Freizeitaktivitäten von Kindern?,
+Praxisbeispiel ZESO 3/12
 Vereinbarkeit von Beruf und Familie
-
-Was gilt bei der Arbeitsintegration von Alleinerziehenden?,
+ Was gilt bei der Arbeitsintegration von Alleinerziehenden?,
 Praxisbeispiel ZESO 1/17
-Besuchsrecht
-
-
-Das Kind lebt zur Hälfte beim Vater: Wie wird die Sozialhilfe
-berechnet?, Praxisbeispiel ZESO 2/14
-
-Zusätzliche Leistungen, wenn die Kinder auf Besuch
-kommen? Praxisbeispiel ZESO 1/20
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
+
+Besuchsrecht
+ Das Kind lebt zur Hälfte beim Vater: Wie wird die Sozialhilfe berechnet?,
+Praxisbeispiel ZESO 2/14
+ Zusätzliche Leistungen, wenn die Kinder auf Besuch kommen?
+Praxisbeispiel ZESO 1/20
+
+SKOS-Richtlinien
+
+Version vom 1.1.2023
 
 C.6.5. Gesundheit
 Richtlinien
@@ -6125,39 +5999,31 @@ Wahl des Zahnarztes einschränken und einen Vertrauenszahnarzt beiziehen.
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 Praxishilfen
 
 SKOS-Beratungsforum
 Materielle Grundsicherung: SIL und IZU
 Sozialhilfe einfach erklärt (Erklärvideos)
-
-Situationsbedingte Leistungen der Sozialhilfe, SKOS/Köniz
-2021
+ Situationsbedingte Leistungen der Sozialhilfe, SKOS/Köniz 2021
 Zahnarztkosten
-
-
-Revidierter Zahnarzttarif: Auswirkungen auf die Sozialhilfe,
-Merkblatt SKOS 2017
+ Revidierter Zahnarzttarif: Auswirkungen auf die Sozialhilfe, Merkblatt
+SKOS 2017
 Stationäre Gesundheitskosten
-
-Übernimmt die Sozialhilfe Spitalbeiträge?, Praxisbeispiel
-ZESO 2/12
+ Übernimmt die Sozialhilfe Spitalbeiträge?, Praxisbeispiel ZESO 2/12
 Notfallhilfe
-
-
-Medizinische Nothilfe / Finanzierungsfragen bei
-Touristinnen und Touristen und Durchreisenden, Merkblatt SKOS 2014
+ Medizinische Nothilfe / Finanzierungsfragen bei Touristinnen und
+Touristen und Durchreisenden, Merkblatt SKOS 2014
 
 
 
-Wie ist die Hilflosenentschädigung zu berücksichtigen?,
-Praxisbeispiel ZESO 4/20
+Wie ist die Hilflosenentschädigung zu berücksichtigen?, Praxisbeispiel
+ZESO 4/20
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 C.6.6. Wohnen und Umzug
 Richtlinien
@@ -6184,17 +6050,13 @@ Praxishilfen
 SKOS-Beratungsforum
 Materielle Grundsicherung: SIL und IZU
 Sozialhilfe einfach erklärt (Erklärvideos)
-
-Situationsbedingte Leistungen der Sozialhilfe, SKOS/Köniz
-2021
+ Situationsbedingte Leistungen der Sozialhilfe, SKOS/Köniz 2021
 Allgemeines
-
+ Wohnversorgung in der Schweiz, Studie SKOS/FHNW 2016
 
 SKOS-Richtlinien
 
-Wohnversorgung in der Schweiz, Studie SKOS/FHNW 2016
-
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 C.6.7. Integrationszulage für Nichterwerbstätige (IZU)
 Richtlinien
@@ -6245,7 +6107,7 @@ Die Teilnahme an geeigneten Integrationsangeboten kann verfügt werden.
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 Erläuterungen
 
@@ -6294,7 +6156,7 @@ Gesundheitszustand, den persönlichen Verhältnissen und den Fähigkeiten
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 der hilfesuchenden Person Rechnung trägt, ihre berufliche und soziale
 Integration ermöglicht oder fördert und dadurch den gesellschaftlichen
@@ -6315,42 +6177,33 @@ Praxishilfen
 SKOS-Beratungsforum
 Materielle Grundsicherung: SIL und IZU
 Sozialhilfe einfach erklärt (Erklärvideos)
-
-Bemessung der Unterstützung, SKOS/Köniz 2021
+ Bemessung der Unterstützung, SKOS/Köniz 2021
 Voraussetzungen einer IZU
-
-Wie ist die Hilflosenentschädigung zu berücksichtigen?,
+ Wie ist die Hilflosenentschädigung zu berücksichtigen?,
 Praxisbeispiel ZESO 4/20
-
-Wann wird eine Integrationszulage für Nichterwerbstätige
-ausgerichtet?, Praxisbeispiel ZESO 3/17
+ Wann wird eine Integrationszulage für Nichterwerbstätige ausgerichtet?,
+Praxisbeispiel ZESO 3/17
 Jugendliche und junge Erwachsene
-
-Junge Erwachsene in der Sozialhilfe, Grundlagen SKOS 2021
-
-Berufliche Integration von Minderjährigen – Auflagen und
+ Junge Erwachsene in der Sozialhilfe, Grundlagen SKOS 2021
+ Berufliche Integration von Minderjährigen – Auflagen und
 SanktionenPraxisbeispiel ZESO 3/21
 Integrationsangebote
-
-Arbeiten unter sozialhilferechtlichen Bedingungen,
-Unibas/HSLU 2020
+ Arbeiten unter sozialhilferechtlichen Bedingungen, Unibas/HSLU 2020
+ Leistungsvereinbarungen zwischen Sozialwerken und Unternehmen der
+sozialen und beruflichen Integration (USBI), Leitfaden BSV 2018
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 
 
-Leistungsvereinbarungen zwischen Sozialwerken und
-Unternehmen der sozialen und beruflichen Integration (USBI), Leitfaden
-BSV 2018
-
-IN-Qualis Zertifizierte Qualität der Arbeitsintegration,
-Arbeitsintegration Schweiz 2019
+IN-Qualis Zertifizierte Qualität der Arbeitsintegration, Arbeitsintegration
+Schweiz 2019
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 C.6.8. Weitere SIL
 Richtlinien
@@ -6385,13 +6238,11 @@ Praxishilfen
 SKOS-Beratungsforum
 Materielle Grundsicherung: SIL und IZU
 Sozialhilfe einfach erklärt (Erklärvideos)
-
-Situationsbedingte Leistungen der Sozialhilfe, SKOS/Köniz
-2021
+ Situationsbedingte Leistungen der Sozialhilfe, SKOS/Köniz 2021
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 C.7.
 
@@ -6437,7 +6288,7 @@ der Dispositionsfreiheit entgegen (C.3.1). Sie dürfen deshalb nur in
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 Ausnahmefällen und mit besonderer Begründung an Stelle von
 Überweisungen oder Barzahlungen ausgerichtet werden.
@@ -6459,14 +6310,12 @@ SKOS-Beratungsforum
 Materielle Grundsicherung: Zweck, Anspruchsvoraussetzungen und
 Auszahlung
 Allgemeines
-
-
-Wann darf eine Klientin die Miete wieder selber
-überweisen?, Praxisbeispiel ZESO 1/16
+ Wann darf eine Klientin die Miete wieder selber überweisen?,
+Praxisbeispiel ZESO 1/16
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 D.
 D.1.
@@ -6534,7 +6383,7 @@ benötigt werden.
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 b)
 
@@ -6588,7 +6437,7 @@ ZGB).
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 In entsprechendem Umfang reduziert sich das Unterstützungsbudget der
 Eltern, denn die Eltern können gemäss Art. 323 Abs. 2 ZGB verlangen, dass
@@ -6629,84 +6478,65 @@ Leistungsbemessung: Einnahmen
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 Sozialhilfe einfach erklärt (Erklärvideos)
-
-Bemessung der Unterstützung, SKOS/Köniz 2021
+ Bemessung der Unterstützung, SKOS/Köniz 2021
 Berechnungsgrundlagen
-
-SKOS-Budget, Berechnungsblatt SKOS 2020
-
-Erweitertes SKOS-Budget, Praxishilfe SKOS 2020
-
-Anrechnung von Einnahmen bei spät eintreffenden
-Lohnbelegen Praxisbeispiel ZESO 4/21
+ SKOS-Budget, Berechnungsblatt SKOS 2020
+ Erweitertes SKOS-Budget, Praxishilfe SKOS 2020
+ Anrechnung von Einnahmen bei spät eintreffenden Lohnbelegen
+Praxisbeispiel ZESO 4/21
 
 Begriff der verfügbaren Einnahmen
-
-Wie ist die Hilflosenentschädigung zu berücksichtigen?,
+ Wie ist die Hilflosenentschädigung zu berücksichtigen?,
 Praxisbeispiel ZESO 4/20
-
-Wie werden mit dem Lohn ausbezahlte Verpflegungskosten/
-Spesen in der Sozialhilfe behandelt?, Praxisbeispiel ZESO 2/19
-
-Wie kann man das Stipendium bei der Kalkulation
-berücksichtigen?, Praxisbeispiel ZESO 3/18
-
-Ferienerwerb des Kindes: Wie viel wird der Unterstützung
-angerechnet?, Praxisbeispiel ZESO 2/13
-
-Schulden tilgen und dann auf die Sozialhilfe?, Praxisbeispiel
-ZESO 1/06
+ Wie werden mit dem Lohn ausbezahlte Verpflegungskosten/Spesen in
+der Sozialhilfe behandelt?, Praxisbeispiel ZESO 2/19
+ Wie kann man das Stipendium bei der Kalkulation berücksichtigen?,
+Praxisbeispiel ZESO 3/18
+ Ferienerwerb des Kindes: Wie viel wird der Unterstützung angerechnet?,
+Praxisbeispiel ZESO 2/13
+ Schulden tilgen und dann auf die Sozialhilfe?, Praxisbeispiel ZESO 1/06
 Einnahmen von Minderjährigen
-
-Auswirkungen des revidierten Rechts zum Kindesunterhalt
-auf die Sozialhilfe, Merkblatt SKOS 2017
-
-Anrechnung von Kindesvermögen im Sozialhilfebudget der
-Eltern, Praxisbeispiel ZESO 3/16
-
-Ferienerwerb des Kindes: Wie viel wird der Unterstützung
-angerechnet?, Praxisbeispiel ZESO 2/13
-
-Wie wird der Lehrlingslohn im Budget der Mutter
-angerechnet?, Praxisbeispiel ZESO 4/06
+ Auswirkungen des revidierten Rechts zum Kindesunterhalt auf die
+Sozialhilfe, Merkblatt SKOS 2017
+ Anrechnung von Kindesvermögen im Sozialhilfebudget der Eltern,
+Praxisbeispiel ZESO 3/16
+ Ferienerwerb des Kindes: Wie viel wird der Unterstützung angerechnet?,
+Praxisbeispiel ZESO 2/13
+ Wie wird der Lehrlingslohn im Budget der Mutter angerechnet?,
+Praxisbeispiel ZESO 4/06
 Zuwendungen Dritter
-
-Wie sind freiwillige Zuwendungen Dritter zu
-berücksichtigen?, Praxisbeispiel ZESO 2/20
-
-Müssen Zuwendungen für Ferien im Budget angerechnet
-werden?, Praxisbeispiel ZESO 2/09
+ Wie sind freiwillige Zuwendungen Dritter zu berücksichtigen?,
+Praxisbeispiel ZESO 2/20
+ Müssen Zuwendungen für Ferien im Budget angerechnet werden?,
+Praxisbeispiel ZESO 2/09
 Unregelmässige Einnahmen
-
-Haben selbständig Erwerbstätige Anrecht auf Sozialhilfe?,
+ Haben selbständig Erwerbstätige Anrecht auf Sozialhilfe?,
 Praxisbeispiel ZESO 1/18
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 
 
-Unregelmässige Einkommen: Wann ist die
-Sozialhilfeablösung möglich?, Praxisbeispiel ZESO 1/14
+Unregelmässige Einkommen: Wann ist die Sozialhilfeablösung möglich?,
+Praxisbeispiel ZESO 1/14
+
 Abgrenzung Einnahme/Vermögen
-
-Wie wird eine rückerstattete Mietkaution angerechnet?,
+ Wie wird eine rückerstattete Mietkaution angerechnet?,
 Praxisbeispiel ZESO 4/14
-
-IV-Taggelder: Hat der Klient Anspruch auf den Überschuss?,
+ IV-Taggelder: Hat der Klient Anspruch auf den Überschuss?,
 Praxisbeispiel ZESO 1/12
 Verzicht auf Einnahmen
-
-Können Betreuungskosten mit Schulden verrechnet
-werden?, Praxisbeispiel ZESO 2/07
+ Können Betreuungskosten mit Schulden verrechnet werden?,
+Praxisbeispiel ZESO 2/07
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 D.2.
 
@@ -6756,7 +6586,7 @@ Beschäftigungsprogrammen gelten nicht als Erwerbstätigkeit im Sinne der
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 Richtlinien zum EFB. Die entsprechenden Leistungen werden mit IZU
 honoriert (C.6.7).
@@ -6781,16 +6611,14 @@ Praxishilfen
 SKOS-Beratungsforum
 Leistungsbemessung: Einnahmen
 Sozialhilfe einfach erklärt (Erklärvideos)
-
-Bemessung der Unterstützung, SKOS/Köniz 2021
+ Bemessung der Unterstützung, SKOS/Köniz 2021
 Anspruchsvoraussetzungen
-
-Wie wird der Lehrlingslohn im Budget der Mutter
-angerechnet?, Praxisbeispiel ZESO 4/06
+ Wie wird der Lehrlingslohn im Budget der Mutter angerechnet?,
+Praxisbeispiel ZESO 4/06
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 D.3. Vermögen
 D.3.1. Grundsätze und Freibeträge
@@ -6840,7 +6668,7 @@ d. jedoch max. Fr. 65’000.- pro Unterstützungseinheit
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 Erläuterungen
 
@@ -6906,7 +6734,7 @@ der Berechnung von jährlichen Ergänzungsleistungen gemäss Bundesgesetz
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und
 Invalidenversicherung (Art. 11 Abs. 1 lit. c ELG) berücksichtigt werden.
@@ -6930,26 +6758,20 @@ Praxishilfen
 SKOS-Beratungsforum
 Leistungsbemessung: Vermögen
 Sozialhilfe einfach erklärt (Erklärvideos)
-
-Bemessung der Unterstützung, SKOS/Köniz 2021
+ Bemessung der Unterstützung, SKOS/Köniz 2021
 Abgrenzung Einkommen/Vermögen
-
-Erbschaft während Sozialhilfebezug: Was gilt es zu
-beachten?, Praxisbeispiel ZESO 2/21
-
-Wie wird eine rückerstattete Mietkaution angerechnet?,
-Praxisbeispiel ZESO 4/14
-
-IV-Taggelder: Hat der Klient Anspruch auf den Überschuss?,
+ Erbschaft während Sozialhilfebezug: Was gilt es zu beachten?,
+Praxisbeispiel ZESO 2/21
+ Wie wird eine rückerstattete Mietkaution angerechnet?, Praxisbeispiel
+ZESO 4/14
+ IV-Taggelder: Hat der Klient Anspruch auf den Überschuss?,
 Praxisbeispiel ZESO 1/12
 Verzicht auf Vermögen
-
-Wer bezahlt, wenn die Altersrente nicht reicht?,
-Praxisbeispiel ZESO 2/16
+ Wer bezahlt, wenn die Altersrente nicht reicht?, Praxisbeispiel ZESO 2/16
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 D.3.2. Grundeigentum
 Richtlinien
@@ -6993,22 +6815,20 @@ Grundpfands sichergestellt werden (E.2.3).
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 Praxishilfen
 
 SKOS-Beratungsforum
 Leistungsbemessung: Vermögen
 Allgemeines
-
-
-Erbschaft während Sozialhilfebezug: Was gilt es zu
-beachten?, Praxisbeispiel ZESO 2/21
+ Erbschaft während Sozialhilfebezug: Was gilt es zu beachten?,
+Praxisbeispiel ZESO 2/21
 Liegenschaften im In - und Ausland, Merkblatt SKOS 2012
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 D.3.3. Altersvorsorge
 Richtlinien
@@ -7059,7 +6879,7 @@ vorzubeziehen (A.3), (A.4.1).
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 Ein AHV-Vorbezug kann ein oder zwei Jahre vor der Erreichung des
 ordentlichen Rentenalters geltend gemacht werden. Der Antrag hat von der
@@ -7111,7 +6931,7 @@ kann sie das Altersguthaben in Form einer Rente beziehen. Diese
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 Möglichkeit fördert eine angemessene Existenzsicherung im Alter, weshalb
 die betreffenden Risikoprämien von der Sozialhilfe als SIL übernommen
@@ -7149,14 +6969,12 @@ Praxishilfen
 SKOS-Beratungsforum
 Leistungsbemessung: Vermögen
 Allgemeines
-
-
-Freizügigkeitskonto auflösen, um Sozialhilfe
-zurückzuzahlen?, Praxisbeispiel ZESO 1/09
+ Freizügigkeitskonto auflösen, um Sozialhilfe zurückzuzahlen?,
+Praxisbeispiel ZESO 1/09
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 D.3.4. Kindesvermögen
 Richtlinien
@@ -7201,7 +7019,7 @@ Erbvertrag von der Verwaltung der Eltern ausgenommen ist (Art. 322 ZGB).
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 Das geschützte Kindesvermögen wird bei der Bemessung von
 Vermögensfreibeträgen nicht berücksichtigt (D.3.1).
@@ -7236,14 +7054,12 @@ Praxishilfen
 SKOS-Beratungsforum
 Leistungsbemessung: Vermögen
 Allgemeines
-
-
-Anrechnung von Kindesvermögen im Sozialhilfebudget der
-Eltern, Praxisbeispiel ZESO 3/16
+ Anrechnung von Kindesvermögen im Sozialhilfebudget der Eltern,
+Praxisbeispiel ZESO 3/16
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 D.4. Finanzielle Ansprüche gegenüber Dritten
 D.4.1. Eheliche und partnerschaftliche Unterhaltspflichten
@@ -7294,7 +7110,7 @@ von der unterstützten Person verlangt werden, dass sie innerhalb von 30
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 Tagen eine gerichtliche Regelung des Getrenntlebens resp. eine gerichtliche
 Regelung des Unterhalts beantragt (Art. 176 ZGB). Von dieser Auflage kann
@@ -7339,7 +7155,7 @@ nicht übernommen werden. Sind die Einnahmen der Partner nicht
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 ausreichend, um zwei getrennte oder einen gemeinsamen Haushalt zu
 finanzieren, kann die Unterstützung auf jene Höhe reduziert werden, auf die
@@ -7354,14 +7170,12 @@ Praxishilfen
 SKOS-Beratungsforum
 Leistungsbemessung: Eheliche und partnerschaftliche Unterhaltspflichten
 Allgemeines
-
-
-Ehepaar mit getrennten Wohnsitzen: Wie bemisst sich die
+ Ehepaar mit getrennten Wohnsitzen: Wie bemisst sich die
 Unterstützung?, Praxisbeispiel ZESO 3/14
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 D.4.2. Elterliche Unterhaltspflichten
 Richtlinien
@@ -7411,7 +7225,7 @@ Kindesschutzmassnahmen. Der Anteil für die Betreuung
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 steht also rechtlich dem Kind zu, dient aber der Deckung des
 Lebensunterhalts des betreuenden Elternteils.
@@ -7452,7 +7266,7 @@ anderen Elternteil gerichtlich eingeklagt werden.
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 c)
 
@@ -7499,7 +7313,7 @@ Hilflosenentschädigung: Art. 71ter AHVV/Art. 82 Abs. 1 IVV,
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 Ergänzungsleistungen: analog Art. 71ter AHVV. Allgemein bei
 Zweckentfremdung: Art. 20 ATSG).
@@ -7544,7 +7358,7 @@ festgelegten Unterhaltszahlungen können angepasst werden, dabei ist das
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 ursprüngliche Verfahren zu beschreiten (Genehmigung durch KESB oder
 Anpassung durch das Gericht, Art. 286 ZGB).
@@ -7559,22 +7373,18 @@ Praxishilfen
 SKOS-Beratungsforum
 Leistungsbemessung: Elterliche Unterhaltspflichten
 Berechnungsgrundlagen
-
-Erweitertes SKOS-Budget, Praxishilfe SKOS 2020
+ Erweitertes SKOS-Budget, Praxishilfe SKOS 2020
 Umfang der elterlichen Unterhaltspflicht
-
-Auswirkungen des revidierten Rechts zum Kindesunterhalt
-auf die Sozialhilfe, Merkblatt SKOS 2017
-
-Lehrabschluss nicht bestanden: Müssen Eltern weiter
-unterstützen?, Praxisbeispiel ZESO 3/15
-
-Junge Erwachsene in Ausbildung: Wann bezahlt die
-Sozialhilfe?, Praxisbeispiel ZESO 1/08
+ Auswirkungen des revidierten Rechts zum Kindesunterhalt auf die
+Sozialhilfe, Merkblatt SKOS 2017
+ Lehrabschluss nicht bestanden: Müssen Eltern weiter unterstützen?,
+Praxisbeispiel ZESO 3/15
+ Junge Erwachsene in Ausbildung: Wann bezahlt die Sozialhilfe?,
+Praxisbeispiel ZESO 1/08
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 D.4.3. Verwandtenunterstützung
 Richtlinien
@@ -7622,7 +7432,7 @@ Einschränkung der Erwerbstätigkeit zur Betreuung eigener Kinder beruht
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 (Art. 329 Abs. 1bis ZGB). Diese Ausnahme gilt jedoch nicht zwischen den
 Eltern und dem Kind der alleinerziehenden Person. Kinder von
@@ -7667,7 +7477,7 @@ Absprachen zu erzielen, wobei stets die Auswirkungen auf die
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 Hilfesuchenden und auf den Hilfsprozess mit zu bedenken sind. Wie bei der
 Berechnung von Elternbeiträgen (D.4.2) müssen auch bei der
@@ -7703,25 +7513,20 @@ Praxishilfen
 SKOS-Beratungsforum
 Leistungsbemessung: Verwandtenunterstützung
 Berechnungsgrundlagen
-
-Berechnung der Verwandtenunterstützung, Praxishilfe SKOS
-2021
+ Berechnung der Verwandtenunterstützung, Praxishilfe SKOS 2021
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 Voraussetzungen
-
-Auswirkungen des revidierten Rechts zum Kindesunterhalt
-auf die Sozialhilfe, Merkblatt SKOS 2017
-
-Wer bezahlt, wenn die Altersrente nicht reicht?,
-Praxisbeispiel ZESO 2/16
+ Auswirkungen des revidierten Rechts zum Kindesunterhalt auf die
+Sozialhilfe, Merkblatt SKOS 2017
+ Wer bezahlt, wenn die Altersrente nicht reicht?, Praxisbeispiel ZESO 2/16
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 D.4.4. Konkubinatsbeitrag
 Richtlinien
@@ -7769,7 +7574,7 @@ wird durch die Bereitschaft der Partner gekennzeichnet, sich gegenseitig zu
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 helfen und beizustehen und sich allenfalls auch in finanzieller Hinsicht zu
 unterstützen.
@@ -7808,19 +7613,18 @@ gehen soll wie in Ehen und eingetragenen Partnerschaften.
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 Praxishilfen
 
 SKOS-Beratungsforum
 Leistungsbemessung: Konkubinat und Haushaltsführung
 Berechnungsgrundlagen
-
-Erweitertes SKOS-Budget, Praxishilfe SKOS 2020
+ Erweitertes SKOS-Budget, Praxishilfe SKOS 2020
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 D.4.5. Entschädigung für Haushaltsführung
 Richtlinien
@@ -7871,7 +7675,7 @@ Integrationsmassnahmen.
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 
 
@@ -7906,24 +7710,20 @@ Praxishilfen
 SKOS-Beratungsforum
 Leistungsbemessung: Konkubinat und Haushaltsführung
 Berechnungsgrundlagen
-
-Erweitertes SKOS-Budget, Praxishilfe SKOS 2020
+ Erweitertes SKOS-Budget, Praxishilfe SKOS 2020
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 Voraussetzungen
-
-Muss die Schwester ihre Schwester entschädigen?,
+ Muss die Schwester ihre Schwester entschädigen?,
 Praxisbeispiel ZESO 4/12
-
-Wie wird die Haushaltsführung entschädigt?, Praxisbeispiel
-ZESO 3/06
+ Wie wird die Haushaltsführung entschädigt?, Praxisbeispiel ZESO 3/06
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 E.
 E.1.
@@ -7954,15 +7754,11 @@ Praxishilfen
 SKOS-Beratungsforum
 Rückerstattung
 Allgemeines
-
-
-Kontrollen und Sanktionen in der Sozialhilfe, Grundlagen
-
-SKOS 2010
+ Kontrollen und Sanktionen in der Sozialhilfe, Grundlagen SKOS 2010
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 E.2. Rechtmässig bezogene Leistungen
 E.2.1. Günstige Verhältnisse
@@ -8008,7 +7804,7 @@ wird, ist eine Rückerstattung aus Erwerbseinkommen nur zurückhaltend zu
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 fordern. In diesen Fällen ist zur Berechnung des monatlichen
 Rückerstattungsbetrages ein Rückerstattungsbudget nach folgendem Bedarf
@@ -8064,7 +7860,7 @@ neben rückerstattungspflichtigen Sozialhilfeschulden noch Schulden bei
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 anderen Gläubigerinnen und Gläubigern bestehen, ist grundsätzlich eine
 ganzheitliche Schuldensanierung anzustreben. Dies kann unter Einbezug
@@ -8077,14 +7873,12 @@ Praxishilfen
 SKOS-Beratungsforum
 Rückerstattung
 Allgemeines
-
-
-Freizügigkeitskonto auflösen, um Sozialhilfe
-zurückzuzahlen?, Praxisbeispiel ZESO 1/09
+ Freizügigkeitskonto auflösen, um Sozialhilfe zurückzuzahlen?,
+Praxisbeispiel ZESO 1/09
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 E.2.2. Bevorschusste Leistungen
 Richtlinien
@@ -8128,7 +7922,7 @@ resp. dem Lebensunterhalt dienen, damit sie sich verrechnen lassen.
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 c)
 
@@ -8142,20 +7936,16 @@ Praxishilfen
 SKOS-Beratungsforum
 Rückerstattung
 Allgemeines
-
-
-Erbschaft während Sozialhilfebezug: Was gilt es zu
-beachten?, Praxisbeispiel ZESO 2/21
-
-Welche Zahlungseingänge darf die Sozialhilfe verrechnen?,
+ Erbschaft während Sozialhilfebezug: Was gilt es zu beachten?,
+Praxisbeispiel ZESO 2/21
+ Welche Zahlungseingänge darf die Sozialhilfe verrechnen?,
 Praxisbeispiel ZESO 3/20
-
-IV-Taggelder: Hat der Klient Anspruch auf den Überschuss?,
+ IV-Taggelder: Hat der Klient Anspruch auf den Überschuss?,
 Praxisbeispiel ZESO 1/12
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 E.2.3. Sicherungsmassnahmen
 Richtlinien
@@ -8201,7 +7991,7 @@ Sozialhilferecht abhängig ist.
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 a)
 
@@ -8250,7 +8040,7 @@ wird gegenüber dem Schuldner ohne Zustimmung der unterstützten Person
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 wirksam (Art. 166 OR). Damit der Schuldner Kenntnis erhält, sollte das
 Sozialhilfeorgan dem Schuldner die gesetzliche Abtretung umgehend zur
@@ -8309,7 +8099,7 @@ entsprechende Sicherungsmassnahme (Abtretung) ergriffen wurde, kann
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 das Sozialhilfeorgan (im Falle einer Abtretung oder bei Bestehen eines
 gesetzlichen Rückforderungsrechts) vom Schuldner eine erneute, korrekte
@@ -8324,14 +8114,12 @@ Praxishilfen
 SKOS-Beratungsforum
 Rückerstattung
 Allgemeines
-
-
-Erbschaft während Sozialhilfebezug: Was gilt es zu
-beachten?, Praxisbeispiel ZESO 2/21
+ Erbschaft während Sozialhilfebezug: Was gilt es zu beachten?,
+Praxisbeispiel ZESO 2/21
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 E.2.4. Rückerstattungspflichtige Leistungen
 Richtlinien
@@ -8390,7 +8178,7 @@ Verfahrenskosten
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 
 
@@ -8400,14 +8188,12 @@ Praxishilfen
 SKOS-Beratungsforum
 Rückerstattung
 Allgemeines
-
-
-Rückerstattungspflicht auch für Integrationsmassnahmen?,
+ Rückerstattungspflicht auch für Integrationsmassnahmen?,
 Praxisbeispiel ZESO 1/19
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 E.2.5. Rückerstattungspflichtige Personen
 Richtlinien
@@ -8454,7 +8240,7 @@ tatsächlich gilt, ist vom kantonalen Sozialhilferecht abhängig.
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 b)
 
@@ -8472,14 +8258,12 @@ Praxishilfen
 SKOS-Beratungsforum
 Rückerstattung
 Minderjährige
-
-
-Auswirkungen des revidierten Rechts zum Kindesunterhalt
-auf die Sozialhilfe, Merkblatt SKOS 2017
+ Auswirkungen des revidierten Rechts zum Kindesunterhalt auf die
+Sozialhilfe, Merkblatt SKOS 2017
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 E.3.
 
@@ -8522,7 +8306,7 @@ gegeben.
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 Praxishilfen
 
@@ -8531,7 +8315,7 @@ Rückerstattung
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 E.4.
 
@@ -8572,7 +8356,7 @@ Rückerstattung
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 E.5.
 
@@ -8601,7 +8385,7 @@ Rückerstattung
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 F.
 F.1.
@@ -8649,7 +8433,7 @@ Schutzbereiche von Grundrechten betroffen sind, müssen die Schranken von
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 Art. 36 BV berücksichtigt werden. Insbesondere ist eine ausreichende
 gesetzliche Grundlage vorausgesetzt.
@@ -8708,7 +8492,7 @@ und/oder stehen Arbeitsplätze zur Verfügung?
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 
 
@@ -8729,52 +8513,31 @@ Praxishilfen
 SKOS-Beratungsforum
 Auflagen, Sanktionen, Ablehnung und Einstellung
 Wirkung von Auflagen
-
-Evaluation der Leistungen mit Anreizcharakter, Studie SKOS/
-BASS 2015
+ Evaluation der Leistungen mit Anreizcharakter, Studie SKOS/BASS 2015
 Inhalte von Auflagen
-
-Unterstützung für Selbständigerwerbende, Merkblatt SKOS
-2021
-
-Berufliche Integration von Minderjährigen – Auflagen und
-Sanktionen Praxisbeispiel ZESO 3/21
-
-Wer muss die überhöhten Wohnkosten bezahlen?,
+ Unterstützung für Selbständigerwerbende, Merkblatt SKOS 2021
+ Berufliche Integration von Minderjährigen – Auflagen und Sanktionen
+Praxisbeispiel ZESO 3/21
+ Wer muss die überhöhten Wohnkosten bezahlen?,
 Praxisbeispiel ZESO 4/18
-
-Haben selbständig Erwerbstätige Anrecht auf Sozialhilfe?,
+ Haben selbständig Erwerbstätige Anrecht auf Sozialhilfe?,
 Praxisbeispiel ZESO 1/18
-
-Was gilt bei der Arbeitsintegration von Alleinerziehenden?,
+ Was gilt bei der Arbeitsintegration von Alleinerziehenden?,
 Praxisbeispiel ZESO 1/17
-
-Ermöglicht die Sozialhilfe jungen Erwachsenen eigenes
-Wohnen?, Praxisbeispiel ZESO 4/17
-
-Wohnkosten und Sanktionen bei jungen Erwachsenen,
+ Ermöglicht die Sozialhilfe jungen Erwachsenen eigenes Wohnen?,
+Praxisbeispiel ZESO 4/17
+ Wohnkosten und Sanktionen bei jungen Erwachsenen,
 Praxisbeispiel ZESO 4/16
-
-Anrechnung zu hoher Wohnkosten bei hängigem IVVerfahren, Praxisbeispiel ZESO 4/15
-
-Keine IV-Rente: Wie verhält sich das Sozialamt?,
-Praxisbeispiel ZESO 4/11
-
-Ist ein Gemeindewechsel bei überhöhten Wohnkosten
-zumutbar?, Praxisbeispiel ZESO 3/11
-
-SKOS-Richtlinien
-
-Version vom 1.1.2022
-
-
-
-Darf der Erziehungsstil der Eltern sanktioniert werden?,
+ Anrechnung zu hoher Wohnkosten bei hängigem IVVerfahren, Praxisbeispiel ZESO 4/15
+ Keine IV-Rente: Wie verhält sich das Sozialamt?, Praxisbeispiel ZESO 4/11
+ Ist ein Gemeindewechsel bei überhöhten Wohnkosten zumutbar?,
+Praxisbeispiel ZESO 3/11
+ Darf der Erziehungsstil der Eltern sanktioniert werden?,
 Praxisbeispiel ZESO 1/07
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 F.2.
 
@@ -8833,7 +8596,7 @@ und dass die Nichtbefolgung zu einer Kürzung führen kann;
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 
 
@@ -8887,7 +8650,7 @@ junge Erwachsene oder Personen in stationären Einrichtungen, vgl. (C.3.2)),
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 dann ist eine Sanktion von diesem bereits reduzierten Betrag aus zu
 rechnen. Weil die materielle Grundsicherung für betroffene Personen
@@ -8917,35 +8680,26 @@ Praxishilfen
 SKOS-Beratungsforum
 Auflagen, Sanktionen, Ablehnung und Einstellung
 Voraussetzungen
-
-Rückerstattung verlangen und gleichzeitig kürzen: Geht
-das?, Praxisbeispiel ZESO 1/11
-
-Kontrollen und Sanktionen in der Sozialhilfe, Grundlagen
-SKOS 2010
+ Rückerstattung verlangen und gleichzeitig kürzen: Geht das?,
+Praxisbeispiel ZESO 1/11
+ Kontrollen und Sanktionen in der Sozialhilfe, Grundlagen SKOS 2010
 Sanktionswürdige Pflichtverletzungen
-
-Wohnkosten und Sanktionen bei jungen Erwachsenen,
+ Wohnkosten und Sanktionen bei jungen Erwachsenen,
 Praxisbeispiel ZESO 4/16
-
-Darf der Erziehungsstil der Eltern sanktioniert werden?,
+ Darf der Erziehungsstil der Eltern sanktioniert werden?,
 Praxisbeispiel ZESO 1/07
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 Schnittstellen zum Strafrecht
-
-Umsetzung der Ausschaffungsinitiative, Merkblatt
-SKOS 2016
-
-Schnittstelle Justizvollzug – Sozialhilfe, Merkblatt
-SKOS/SODK/KKJPD 2015
+ Umsetzung der Ausschaffungsinitiative, Merkblatt SKOS 2016
+ Schnittstelle Justizvollzug – Sozialhilfe, Merkblatt SKOS/SODK/KKJPD 2015
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 F.3.
 
@@ -8995,7 +8749,7 @@ Unterlagen aufzufordern, die zur Bedarfsbemessung notwendig sind. Es ist
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 zu würdigen, wenn sich gewisse Unterlagen nicht oder nur erschwert
 beschaffen lassen.
@@ -9048,67 +8802,45 @@ Auflagen, Sanktionen, Ablehnung und Einstellung
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 Fehlende Bedürftigkeit, Verletzung der Subsidiarität
-
-Unterstützung für Selbständigerwerbende, Merkblatt SKOS
-2021
-
-Erbschaft während Sozialhilfebezug: Was gilt es zu
-beachten?, Praxisbeispiel ZESO 2/21
-
-Haben selbständig Erwerbstätige Anrecht auf Sozialhilfe?,
+ Unterstützung für Selbständigerwerbende, Merkblatt SKOS 2021
+ Erbschaft während Sozialhilfebezug: Was gilt es zu beachten?,
+Praxisbeispiel ZESO 2/21
+ Haben selbständig Erwerbstätige Anrecht auf Sozialhilfe?,
 Praxisbeispiel ZESO 1/18
-
-Unregelmässige Einkommen: Wann ist die
-Sozialhilfeablösung möglich?, Praxisbeispiel ZESO 1/14
-
-Liegenschaften im In - und Ausland, Merkblatt SKOS 2012
+ Unregelmässige Einkommen: Wann ist die Sozialhilfeablösung möglich?,
+Praxisbeispiel ZESO 1/14
+ Liegenschaften im In - und Ausland, Merkblatt SKOS 2012
 Fehlende sachliche Zuständigkeit
-
-Opferhilfe und Sozialhilfe – welche Zuständigkeiten gelten?,
+ Opferhilfe und Sozialhilfe – welche Zuständigkeiten gelten?,
 Praxisbeispiel ZESO 3/19
-
-Opferhilfe und Sozialhilfe, Merkblatt SKOS/SODK 2018
+ Opferhilfe und Sozialhilfe, Merkblatt SKOS/SODK 2018
 Fehlende örtliche Zuständigkeit
-
-Wie lange muss die Sozialhilfe bei einem Auslandaufenthalt
-bezahlen?, Praxisbeispiel ZESO 1/21
-
-Welche Gemeinde ist für Wochenaufenthalter zuständig?,
+ Wie lange muss die Sozialhilfe bei einem Auslandaufenthalt bezahlen?,
+Praxisbeispiel ZESO 1/21
+ Welche Gemeinde ist für Wochenaufenthalter zuständig?,
 Praxisbeispiel ZESO 2/18
-
-Negative Kompetenzkonflikte im interkantonalen Bereich,
+ Negative Kompetenzkonflikte im interkantonalen Bereich,
 Merkblatt SKOS 2012
 Verfahren
-
-
-Kontrollen und Sanktionen in der Sozialhilfe, Grundlagen
-
-SKOS 2010
-
-
-Medizinische Nothilfe / Finanzierungsfragen bei
-Touristinnen und Touristen und Durchreisenden, Merkblatt SKOS 2014
+ Kontrollen und Sanktionen in der Sozialhilfe, Grundlagen SKOS 2010
+ Medizinische Nothilfe / Finanzierungsfragen bei Touristinnen und
+Touristen und Durchreisenden, Merkblatt SKOS 2014
 Rechtsmissbrauch
-
-Wer bezahlt, wenn die Altersrente nicht reicht?,
-Praxisbeispiel ZESO 2/16
+ Wer bezahlt, wenn die Altersrente nicht reicht?, Praxisbeispiel ZESO 2/16
 Einschränkungen Migrationsbereich
-
-Unterstützung ausländischer Personen aus Drittstaaten,
+ Unterstützung ausländischer Personen aus Drittstaaten,
 Merkblatt SKOS 2019
-
-Unterstützung von Personen aus dem EU/EFTA-Raum,
+ Unterstützung von Personen aus dem EU/EFTA-Raum,
 Merkblatt SKOS 2019
-
-Unterstützung von Personen aus dem Asyl- und
-Flüchtlingsbereich, Merkblatt SKOS 2019
+ Unterstützung von Personen aus dem Asyl- und Flüchtlingsbereich,
+Merkblatt SKOS 2019
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
 
 G.
 G.1.
@@ -9124,4 +8856,4 @@ Praxishilfen
 
 SKOS-Richtlinien
 
-Version vom 1.1.2022
+Version vom 1.1.2023
