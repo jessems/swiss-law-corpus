@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "831.300"
 title: "Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung im Kanton Aargau"
 lang: "de"
-version: "2017-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/831.300/versions/2306/show_as_json"
+version: "2023-05-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/831.300/versions/3291/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1342"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invaliden
 
 (Ergänzungsleistungsgesetz Aargau, ELG-AG)
 
-Vom 26.06.2007 (Stand 01.01.2017)
+Vom 26.06.2007 (Stand 01.05.2023)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -71,6 +71,12 @@ beschliesst:
 
 <sup>2</sup> Die kantonale Ausgleichskasse entscheidet über das Gesuch.
 
+###### § 7a \* Zugriff auf Sozialversicherungs- und Steuerdaten
+
+<sup>1</sup> Soweit dies für die Berechnung und Überprüfung des Anspruchs auf Ergänzungsleistungen erforderlich ist, hat die SVA Aargau ab EL-Antragsstellung direkten Zugriff auf die notwendigen Sozialversicherungsdaten der anderen Sozialversicherungsbereiche der SVA Aargau sowie auf die Steuerdaten der EL-Versicherten und jener Personen, die aufgrund der gesetzlichen Vorgaben in die entsprechende EL-Berechnung miteinbezogen werden. Als eindeutiges Identifikationsmerkmal gilt die AHV-Versichertennummer.
+
+<sup>2</sup> Zwischen der SVA Aargau, Bereich Ergänzungsleistungen, und dem kantonalen Steueramt beziehungsweise anderen Sozialversicherungsbereichen der SVA Aargau können die für die Aufgabenerfüllung notwendigen Daten automatisiert gemeldet oder abgerufen werden.
+
 ###### § 8 Publikation und Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz ist nach unbenütztem Ablauf der Referendumsfrist beziehungsweise nach Annahme durch das Volk in der Gesetzessammlung zu publizieren. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
@@ -81,7 +87,7 @@ Präsident des Grossen Rats
 
 Schöni
 
-Protokollführer
+Protokollführerin
 
 i.V. Ommerli
 
@@ -106,6 +112,7 @@ i.V. Ommerli
 | 28.06.2011 | 01.01.2013 | § 2 Abs. 2 | geändert | 2012/7-01 |
 | 13.09.2016 | 01.01.2017 | Ingress | geändert | 2016/7-13 |
 | 13.09.2016 | 01.01.2017 | § 2a | eingefügt | 2016/7-13 |
+| 06.09.2022 | 01.05.2023 | § 7a | eingefügt | 2023/03-01 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -120,6 +127,7 @@ i.V. Ommerli
 | § 2 Abs. 1, lit. b), 2. | 28.06.2011 | 01.01.2013 | eingefügt | 2012/7-01 |
 | § 2 Abs. 2 | 28.06.2011 | 01.01.2013 | geändert | 2012/7-01 |
 | § 2a | 13.09.2016 | 01.01.2017 | eingefügt | 2016/7-13 |
+| § 7a | 06.09.2022 | 01.05.2023 | eingefügt | 2023/03-01 |
 
 [^1]: SR 831.30
 [^2]: SAR 301.200
