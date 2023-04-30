@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2023-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/3/3/versions/2401/show_as_json"
+version: "2023-05-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/3/3/versions/2415/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7458"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Organisation des Regierungsrates und der Verwaltung
 
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
 
-Vom 21.03.2006 (Stand 01.01.2023)
+Vom 21.03.2006 (Stand 01.05.2023)
 
 Der Regierungsrat,
 
@@ -525,13 +525,16 @@ Der Departementsvorsteher oder die Departementsvorsteherin bzw. der Ratsschreibe
   -  Anlauf- und Meldestelle (administrativ zugewiesen)
   -  …
 - c. Hauptabteilung Steuern
-  -  Abteilung natürliche Personen
-  -  Abteilung juristische Personen
-  -  Abteilung Verrechnungssteuer
-  -  Abteilung Spezialsteuern
-  -  Abteilung Zentrale Dienste
-  -  Quellensteuer
   -  Prämienverbilligung
+  -  Abteilung natürliche Personen
+  -  Quellensteuer
+  -  Abteilung juristische Personen
+  -  Verrechnungssteuer und Wertschriften
+  -  …
+  -  Abteilung Spezialsteuern
+  -  Abteilung Administration und Entwicklung
+  -  …
+  -  Projekte
 - d. Hauptabteilung Gesundheit
   -  Gesundheitspolizei
   -  Gesundheitsversorgung
@@ -846,6 +849,14 @@ SBE IX/6 318
 | 20.12.2022 | 01.01.2023 | Art. A2-2 Abs. 1, f. | eingefügt | SBE 2022 66 |
 | 03.01.2023 | 01.01.2023 | Art. A2-3 Abs. 1, a., 0.2. | aufgehoben | SBE 2023 01 |
 | 03.01.2023 | 01.01.2023 | Art. A2-3 Abs. 1, c., 0.2. | geändert | SBE 2023 01 |
+| 28.03.2023 | 01.05.2023 | Art. A2-2 Abs. 1, c., 0.1. | eingefügt | SBE 2023 10 |
+| 28.03.2023 | 01.05.2023 | Art. A2-2 Abs. 1, c., 1.1. | eingefügt | SBE 2023 10 |
+| 28.03.2023 | 01.05.2023 | Art. A2-2 Abs. 1, c., 2.1. | eingefügt | SBE 2023 10 |
+| 28.03.2023 | 01.05.2023 | Art. A2-2 Abs. 1, c., 3. | aufgehoben | SBE 2023 10 |
+| 28.03.2023 | 01.05.2023 | Art. A2-2 Abs. 1, c., 5. | geändert | SBE 2023 10 |
+| 28.03.2023 | 01.05.2023 | Art. A2-2 Abs. 1, c., 5.1. | aufgehoben | SBE 2023 10 |
+| 28.03.2023 | 01.05.2023 | Art. A2-2 Abs. 1, c., 5.2. | aufgehoben | SBE 2023 10 |
+| 28.03.2023 | 01.05.2023 | Art. A2-2 Abs. 1, c., 5.3. | eingefügt | SBE 2023 10 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -899,11 +910,19 @@ SBE IX/6 318
 | Art. A2-2 | 10.01.2013 | 01.01.2013 | totalrevidiert | SBE 2013 01 |
 | Art. A2-2 Abs. 1, b., 0.2. | 17.09.2013 | 01.01.2014 | eingefügt | SBE 2013 34 |
 | Art. A2-2 Abs. 1, b., 1. | 20.12.2022 | 01.01.2023 | aufgehoben | SBE 2022 66 |
+| Art. A2-2 Abs. 1, c., 0.1. | 28.03.2023 | 01.05.2023 | eingefügt | SBE 2023 10 |
 | Art. A2-2 Abs. 1, c., 1. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
+| Art. A2-2 Abs. 1, c., 1.1. | 28.03.2023 | 01.05.2023 | eingefügt | SBE 2023 10 |
 | Art. A2-2 Abs. 1, c., 2. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
+| Art. A2-2 Abs. 1, c., 2.1. | 28.03.2023 | 01.05.2023 | eingefügt | SBE 2023 10 |
+| Art. A2-2 Abs. 1, c., 3. | 28.03.2023 | 01.05.2023 | aufgehoben | SBE 2023 10 |
 | Art. A2-2 Abs. 1, c., 5. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
+| Art. A2-2 Abs. 1, c., 5. | 28.03.2023 | 01.05.2023 | geändert | SBE 2023 10 |
+| Art. A2-2 Abs. 1, c., 5.1. | 28.03.2023 | 01.05.2023 | aufgehoben | SBE 2023 10 |
 | Art. A2-2 Abs. 1, c., 5.2. | 23.12.2013 | 01.01.2014 | eingefügt | SBE 2014 01 |
 | Art. A2-2 Abs. 1, c., 5.2. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
+| Art. A2-2 Abs. 1, c., 5.2. | 28.03.2023 | 01.05.2023 | aufgehoben | SBE 2023 10 |
+| Art. A2-2 Abs. 1, c., 5.3. | 28.03.2023 | 01.05.2023 | eingefügt | SBE 2023 10 |
 | Art. A2-2 Abs. 1, d., 0.4. | 23.12.2013 | 01.01.2014 | aufgehoben | SBE 2014 01 |
 | Art. A2-2 Abs. 1, d., 0.6. | 17.09.2013 | 01.01.2014 | geändert | SBE 2013 35 |
 | Art. A2-2 Abs. 1, d., 0.7. | 29.11.2022 | 01.01.2023 | eingefügt | SBE 2022 55 |
