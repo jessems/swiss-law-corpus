@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.255"
 title: "Reglement über die Festsetzung der Kosten der Kindes- und Erwachsenenschutzbehörden"
 lang: "de"
-version: "2023-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/211.255/versions/3074/show_as_json"
+version: "2023-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/211.255/versions/3212/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34130"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>über die Festsetzung der Kosten der Kindes- und Erwachsenenschutzb
 
 (ReKK)
 
-vom 28.09.2022 (Stand 01.01.2023)
+vom 28.09.2022 (Stand 01.05.2023)
 
 Der Staatsrat des Kantons Wallis
 
@@ -110,7 +110,7 @@ verordnet:
 
 <sup>1</sup> Als Gebühr wird verrechnet:
 
-- a) 50 Franken für die Ausstellung eines Duplikats oder einer Bescheinigung;
+- a) \* 20 Franken für die Ausstellung eines Duplikats oder einer Bescheinigung;
 - b) 50 Rappen pro Seite für Fotokopien.
 
 CSW RO/AGS 2022-072
@@ -120,9 +120,11 @@ CSW RO/AGS 2022-072
 | Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | 28.09.2022 | 01.01.2023 | Erlass | Erstfassung | RO/AGS 2022-072 |
+| 26.04.2023 | 01.05.2023 | Art. 5 Abs. 1, a) | geändert | RO/AGS 2023-049 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 28.09.2022 | 01.01.2023 | Erstfassung | RO/AGS 2022-072 |
+| Art. 5 Abs. 1, a) | 26.04.2023 | 01.05.2023 | geändert | RO/AGS 2023-049 |
