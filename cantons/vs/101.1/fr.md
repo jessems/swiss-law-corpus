@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "101.1"
 title: "Verfassung des Kantons Wallis"
 lang: "fr"
-version: "2020-11-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/101.1/versions/2722/show_as_json"
+version: "2023-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/101.1/versions/3213/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19030"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Constitution<br>du canton du Valais
 
 (Cst. cant.)
 
-du 08.03.1907 (état 01.11.2020)
+du 08.03.1907 (état 01.05.2023)
 
 Au nom de Dieu tout-puissant!
 
@@ -112,6 +112,10 @@ Au nom de Dieu tout-puissant!
 ###### Art. 14
 
 <sup>1</sup> L'Etat édicte des prescriptions concernant la protection ouvrière et assurant la liberté du personnel
+
+###### Art. 14a \*
+
+<sup>1</sup> L’Etat édicte des prescriptions relatives à la protection contre les grands prédateurs ainsi qu’à la limitation et à la régulation de leur effectif. La promotion de la population des grands prédateurs est interdite. [^2]
 
 ###### Art. 15
 
@@ -1102,6 +1106,7 @@ RCV RO/AGS 1907 f 215, 249 | d 173, 206
 | 10.03.2016 | 01.11.2020 | Art. 44 al. 1, a) | modifié | RO/AGS 2019-026, 2020-084 |
 | 10.03.2016 | 01.11.2020 | Art. 52 al. 6 | modifié | RO/AGS 2019-026, 2020-084 |
 | 10.03.2016 | 01.11.2020 | Art. 85a al. 2 | modifié | RO/AGS 2019-026, 2020-084 |
+| 15.10.2020 | 01.05.2023 | Art. 14a | introduit | RO/AGS 2023-051 |
 
 # Tableau des modifications par disposition
 
@@ -1111,6 +1116,7 @@ RCV RO/AGS 1907 f 215, 249 | d 173, 206
 | Art. 2 | 17.03.1974 | 01.08.1993 | révisé totalement | RO/AGS 1974 f 4 \| d 1, 1993 f 1, 102 \| d 1, 116 |
 | Art. 2 | 10.06.1990 | 01.08.1993 | révisé totalement | RO/AGS 1993 f 1, 102 \| d 1, 116 |
 | Art. 13a | 13.06.2001 | 01.01.2001 | introduit | BO/Abl. 20/1999, 40/2000 |
+| Art. 14a | 15.10.2020 | 01.05.2023 | introduit | RO/AGS 2023-051 |
 | Art. 21 | 26.09.1976 | 01.01.1977 | révisé totalement | RO/AGS 1976 f 51, 52 \| d 105, 106 |
 | Art. 24 al. 1 | 11.11.1920 | 07.01.1921 | modifié | RO/AGS 1920-1923 f 119 \| d 110 |
 | Art. 25 | 16.11.2001 | 01.01.2005 | révisé totalement | BO/Abl. 31/2002, 51/2004 |
@@ -1260,3 +1266,4 @@ RCV RO/AGS 1907 f 215, 249 | d 173, 206
 | Art. 109 | 24.10.1993 | 01.07.1998 | révisé totalement | RO/AGS 1994 f 1, 81 \| d 1, 96, 1998 f 1, 337 \| d 1, 365 |
 
 [^1]: Dans la Constitution, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.
+[^2]: La garantie fédérale a été accordée par arrêté fédéral du 6 mars 2023 (FF 2023 724). https://www.fedlex.admin.ch/eli/fga/2023/724/fr https://www.parlament.ch/FR/ratsbetrieb/suche-curia-vista/geschaeft?AffairId=20220079
