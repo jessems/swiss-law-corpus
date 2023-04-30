@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "414.28"
 title: "Geschäftsreglement der Pädagogischen Hochschule Thurgau"
 lang: "de"
-version: "2020-03-14"
-source: "https://www.lexfind.ch/tolv/201919/de"
+version: "2023-05-01"
+source: "https://www.lexfind.ch/tolv/230128/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17409"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Geschäftsreglement der Pädagogischen Hochschule
 Thurgau
-vom 16. August 2004 (Stand 14. März 2020)
+vom 16. August 2004 (Stand 1. Mai 2023)
 
 Erlassen vom Hochschulrat der Pädagogischen Hochschule Thurgau gestützt auf
 § 13 Abs. 1 Ziff. 2 des Gesetzes über die tertiäre Bildung (Tertiärbildungsgesetz)1).
@@ -29,23 +29,19 @@ Prorektorinnen und einem Verwaltungsdirektor oder einer Verwaltungsdirektorin. *
 § 3
 Führungsbereiche
 1 Die Pädagogische Hochschule gliedert sich in folgende Führungsbereiche:
-1.
-Rektorat als umspannender Bereich;
-2.
-Prorektorat Lehre;
-3.
-Prorektorat Weiterbildung und Dienstleistungen;
-4.
-Prorektorat Forschung und Wissensmanagement;
-5. * Prorektorat Akademisches Personal;
-6. * Verwaltungsdirektion.
+1. * Rektorat als umspannender Bereich
+2. * Prorektorat Ausbildung
+3. * Prorektorat Weiterbildung und Dienstleistungen
+4. * Prorektorat Forschung und Wissensmanagement
+5. * Prorektorat Fachbereiche
+6. * Verwaltungsdirektion
 2 Jedes Mitglied der Hochschulleitung steht einem Führungsbereich vor. Die Führungsbereiche sind hinsichtlich Inhalt und Verfahren zu koordinieren. *
 3 Der Rektor oder die Rektorin kann die Führungsbereiche untergliedern.
 § 4
 Rektor oder Rektorin
 1 Der Rektor oder die Rektorin führt die PHTG und ist namentlich verantwortlich
 für: *
-1. * die Weiterentwicklung der Hochschule;
+1. * die Weiterentwicklung der Hochschule
 1)
 
 RB 414.2
@@ -58,33 +54,24 @@ RB 414.2
 
 Geschäftsreglement PHTG
 
-2. * die Zusammenarbeit mit dem Hochschulrat;
-3.
-die Personalpolitik;
-4.
-die finanzielle Führung;
-5.
-das Qualitätsentwicklungskonzept;
-6.
-die Koordination der Führungsbereiche;
-7.
-die Information und Kommunikation nach innen und aussen;
-8.
-die Vertretung der Pädagogischen Hochschule.
+2. * die Zusammenarbeit mit dem Hochschulrat
+3. * die Personalpolitik
+4. * die finanzielle Führung
+5. * das Qualitätsentwicklungskonzept
+6. * die Koordination der Führungsbereiche
+7. * die Information und Kommunikation nach innen und aussen
+8. * die Vertretung der Pädagogischen Hochschule
 2 Der Rektor oder die Rektorin bestimmt aus dem Kreis der Hochschulleitung eine
 Stellvertretung. Eine Stellvertretung kann auch für einzelne Geschäfte bestimmt
 werden. *
 § 5
 Mitglieder der Hochschulleitung *
-1 Die Mitglieder der Hochschulleitung leiten ihren Führungsbereich; sie sind namentlich verantwortlich für *
+1 Die Mitglieder der Hochschulleitung leiten ihren Führungsbereich und sind namentlich verantwortlich für: *
 1. * die konzeptionelle Ausrichtung, Entwicklung und Umsetzung der Angebote
-und Leistungen;
-2.
-die Personalplanung und -entwicklung;
-3.
-das Qualitätsmanagement;
-4.
-die Planung und den Einsatz der Mittel.
+und Leistungen
+2. * die Personalplanung und -entwicklung
+3. * das Qualitätsmanagement
+4. * die Planung und den Einsatz der Mittel
 2 Die Hochschulleitung bestimmt die Stellvertretungen. *
 § 6
 Visum und Unterschrift *
@@ -116,7 +103,8 @@ Die Hochschulleitung informiert alle Mitarbeitenden soweit zulässig angemessen
 
 § 8
 Mitwirkungsorganisation *
-1 Die Gesamtheit der Mitarbeitenden kann sich in einer Mitwirkungsorganisation organisieren. *
+1 Die Gesamtheit der Mitarbeitenden kann sich in einer Mitwirkungsorganisation
+organisieren. *
 2 Die Mitwirkungsorganisation gibt sich eine von der Hochschulleitung zu genehmigende Geschäftsordnung. Stimmberechtigt sind sämtliche Mitarbeitenden der PHTG
 mit Ausnahme der Hochschulleitung. *
 3 Der Vorsitzende oder die Vorsitzende und der Vorstand der Mitwirkungsorganisation vertreten die Gesamtheit der Mitarbeitenden gegenüber Hochschulleitung und
@@ -187,16 +175,35 @@ Erlass
 §2
 § 2 Abs. 1
 § 2 Abs. 2
+§ 3 Abs. 1, 1.
+§ 3 Abs. 1, 2.
+§ 3 Abs. 1, 3.
+§ 3 Abs. 1, 4.
 § 3 Abs. 1, 5.
+§ 3 Abs. 1, 5.
+§ 3 Abs. 1, 6.
 § 3 Abs. 1, 6.
 § 3 Abs. 2
 § 4 Abs. 1
 § 4 Abs. 1, 1.
+§ 4 Abs. 1, 1.
 § 4 Abs. 1, 2.
+§ 4 Abs. 1, 2.
+§ 4 Abs. 1, 3.
+§ 4 Abs. 1, 4.
+§ 4 Abs. 1, 5.
+§ 4 Abs. 1, 6.
+§ 4 Abs. 1, 7.
+§ 4 Abs. 1, 8.
 § 4 Abs. 2
 §5
 § 5 Abs. 1
+§ 5 Abs. 1
 § 5 Abs. 1, 1.
+§ 5 Abs. 1, 1.
+§ 5 Abs. 1, 2.
+§ 5 Abs. 1, 3.
+§ 5 Abs. 1, 4.
 § 5 Abs. 2
 §6
 § 6 Abs. 1
@@ -207,6 +214,195 @@ Erlass
 §7
 § 7 Abs. 1
 § 7 Abs. 2
+
+Beschluss
+16.08.2004
+24.02.2020
+24.02.2020
+24.02.2020
+24.02.2020
+27.03.2023
+27.03.2023
+27.03.2023
+27.03.2023
+24.02.2020
+27.03.2023
+24.02.2020
+27.03.2023
+24.02.2020
+24.02.2020
+24.02.2020
+27.03.2023
+24.02.2020
+27.03.2023
+27.03.2023
+27.03.2023
+27.03.2023
+27.03.2023
+27.03.2023
+27.03.2023
+24.02.2020
+24.02.2020
+24.02.2020
+27.03.2023
+24.02.2020
+27.03.2023
+27.03.2023
+27.03.2023
+27.03.2023
+24.02.2020
+24.02.2020
+24.02.2020
+24.02.2020
+24.02.2020
+24.02.2020
+24.02.2020
+24.02.2020
+24.02.2020
+24.02.2020
+
+Inkrafttreten
+25.09.2004
+14.03.2020
+14.03.2020
+14.03.2020
+14.03.2020
+01.05.2023
+01.05.2023
+01.05.2023
+01.05.2023
+14.03.2020
+01.05.2023
+14.03.2020
+01.05.2023
+14.03.2020
+14.03.2020
+14.03.2020
+01.05.2023
+14.03.2020
+01.05.2023
+01.05.2023
+01.05.2023
+01.05.2023
+01.05.2023
+01.05.2023
+01.05.2023
+14.03.2020
+14.03.2020
+14.03.2020
+01.05.2023
+14.03.2020
+01.05.2023
+01.05.2023
+01.05.2023
+01.05.2023
+14.03.2020
+14.03.2020
+14.03.2020
+14.03.2020
+14.03.2020
+14.03.2020
+14.03.2020
+14.03.2020
+14.03.2020
+14.03.2020
+
+Änderung
+Erstfassung
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+
+Amtsblatt
+ABl. 38/2004
+11/2020
+11/2020
+11/2020
+11/2020
+16/2023
+16/2023
+16/2023
+16/2023
+11/2020
+16/2023
+11/2020
+16/2023
+11/2020
+11/2020
+11/2020
+16/2023
+11/2020
+16/2023
+16/2023
+16/2023
+16/2023
+16/2023
+16/2023
+16/2023
+11/2020
+11/2020
+11/2020
+16/2023
+11/2020
+16/2023
+16/2023
+16/2023
+16/2023
+11/2020
+11/2020
+11/2020
+11/2020
+11/2020
+11/2020
+11/2020
+11/2020
+11/2020
+11/2020
+
+5
+
+414.28
+Element
 § 7 Abs. 3
 § 7 Abs. 4
 §8
@@ -226,195 +422,6 @@ Erlass
 § 10 Abs. 3
 § 10 Abs. 4
 § 11
-
-Beschluss
-16.08.2004
-24.02.2020
-24.02.2020
-24.02.2020
-24.02.2020
-24.02.2020
-24.02.2020
-24.02.2020
-24.02.2020
-24.02.2020
-24.02.2020
-24.02.2020
-24.02.2020
-24.02.2020
-24.02.2020
-24.02.2020
-24.02.2020
-24.02.2020
-24.02.2020
-24.02.2020
-24.02.2020
-24.02.2020
-24.02.2020
-24.02.2020
-24.02.2020
-24.02.2020
-24.02.2020
-24.02.2020
-24.02.2020
-24.02.2020
-24.02.2020
-24.02.2020
-24.02.2020
-24.02.2020
-24.02.2020
-24.02.2020
-24.02.2020
-24.02.2020
-24.02.2020
-24.02.2020
-24.02.2020
-24.02.2020
-24.02.2020
-24.02.2020
-
-Inkrafttreten
-25.09.2004
-14.03.2020
-14.03.2020
-14.03.2020
-14.03.2020
-14.03.2020
-14.03.2020
-14.03.2020
-14.03.2020
-14.03.2020
-14.03.2020
-14.03.2020
-14.03.2020
-14.03.2020
-14.03.2020
-14.03.2020
-14.03.2020
-14.03.2020
-14.03.2020
-14.03.2020
-14.03.2020
-14.03.2020
-14.03.2020
-14.03.2020
-14.03.2020
-14.03.2020
-14.03.2020
-14.03.2020
-14.03.2020
-14.03.2020
-14.03.2020
-14.03.2020
-14.03.2020
-14.03.2020
-14.03.2020
-14.03.2020
-14.03.2020
-14.03.2020
-14.03.2020
-14.03.2020
-14.03.2020
-14.03.2020
-14.03.2020
-14.03.2020
-
-Änderung
-Erstfassung
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-Titel geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-eingefügt
-eingefügt
-Titel geändert
-
-Amtsblatt
-ABl. 38/2004
-11/2020
-11/2020
-11/2020
-11/2020
-11/2020
-11/2020
-11/2020
-11/2020
-11/2020
-11/2020
-11/2020
-11/2020
-11/2020
-11/2020
-11/2020
-11/2020
-11/2020
-11/2020
-11/2020
-11/2020
-11/2020
-11/2020
-11/2020
-11/2020
-11/2020
-11/2020
-11/2020
-11/2020
-11/2020
-11/2020
-11/2020
-11/2020
-11/2020
-11/2020
-11/2020
-11/2020
-11/2020
-11/2020
-11/2020
-11/2020
-11/2020
-11/2020
-11/2020
-
-5
-
-414.28
-Element
 § 11 Abs. 1
 § 11 Abs. 2
 § 11 Abs. 3
@@ -435,6 +442,25 @@ Beschluss
 24.02.2020
 24.02.2020
 24.02.2020
+24.02.2020
+24.02.2020
+24.02.2020
+24.02.2020
+24.02.2020
+24.02.2020
+24.02.2020
+24.02.2020
+24.02.2020
+24.02.2020
+24.02.2020
+24.02.2020
+24.02.2020
+24.02.2020
+24.02.2020
+24.02.2020
+24.02.2020
+24.02.2020
+24.02.2020
 
 Inkrafttreten
 14.03.2020
@@ -444,8 +470,46 @@ Inkrafttreten
 14.03.2020
 14.03.2020
 14.03.2020
+14.03.2020
+14.03.2020
+14.03.2020
+14.03.2020
+14.03.2020
+14.03.2020
+14.03.2020
+14.03.2020
+14.03.2020
+14.03.2020
+14.03.2020
+14.03.2020
+14.03.2020
+14.03.2020
+14.03.2020
+14.03.2020
+14.03.2020
+14.03.2020
+14.03.2020
 
 Änderung
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
 eingefügt
 eingefügt
 eingefügt
@@ -455,6 +519,25 @@ eingefügt
 aufgehoben
 
 Amtsblatt
+11/2020
+11/2020
+11/2020
+11/2020
+11/2020
+11/2020
+11/2020
+11/2020
+11/2020
+11/2020
+11/2020
+11/2020
+11/2020
+11/2020
+11/2020
+11/2020
+11/2020
+11/2020
+11/2020
 11/2020
 11/2020
 11/2020
