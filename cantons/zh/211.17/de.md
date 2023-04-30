@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "211.17"
 title: "Sprachdienstleistungsverordnung"
 lang: "de"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/124761/de"
+version: "2023-05-01"
+source: "https://www.lexfind.ch/tolv/230088/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22390"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ Innern,
 d. zwei Vertreterinnen oder Vertretern der Sicherheitsdirektion,
 e. einer Vertreterin oder einem Vertreter der Finanzdirektion.
 
-1. 7. 19 - 105
+1. 7. 23 - 121
 
 1
 
@@ -128,7 +128,7 @@ a. die Amtssprache und die Arbeitssprache in Wort und Schrift beherr- Voraussetz
 schen,
 b. über einen fundierten juristischen Grundwortschatz in der Amtssprache und der Arbeitssprache sowie eine umfassende Allgemeinbildung verfügen,
 
-1. 7. 19 - 105
+1. 7. 23 - 121
 
 3
 
@@ -227,7 +227,7 @@ f. besondere Hinweise zu den Einsatzmöglichkeiten.
 b. Einsicht
 a. kantonale Gerichts- und Verwaltungsbehörden sowie die kommunalen Polizeien und Zivilstandsämter,
 b. die akkreditierte Person in Bezug auf ihren Eintrag.
-1. 7. 19 - 105
+1. 7. 23 - 121
 
 5
 
@@ -309,7 +309,7 @@ Wegpauschale ist nicht geschuldet.
 7 Die Entschädigung für Dolmetschen in Gebärdensprache richtet
 sich nach Vereinbarung.
 
-1. 7. 19 - 105
+1. 7. 23 - 121
 
 7
 
@@ -366,16 +366,18 @@ Sprachdienstleistungsverordnung (SDV)
 211.17
 
 E. Übergangsbestimmung
-§ 28. 1 Personen, die im Zeitpunkt des Inkrafttretens dieser Verordnung gestützt auf die Dolmetscherverordnung vom 26./27. November 2003 im Dolmetscherverzeichnis eingetragen sind, gelten im bisherigen Umfang wie folgt als akkreditiert:
+§ 28.7 1 Personen, die im Zeitpunkt des Inkrafttretens dieser Verordnung gestützt auf die Dolmetscherverordnung vom 26./27. November
+2003 im Dolmetscherverzeichnis eingetragen sind, gelten im bisherigen
+Umfang wie folgt als akkreditiert:
 a. für Dolmetschen,
 b. für Übersetzen während längstens drei Jahren,
-c. für Sprachmittlung während längstens vier Jahren.
+c. für Sprachmittlung während längstens fünf Jahren.
 2 Die Akkreditierung für Übersetzen und für Sprachmittlung richtet
 sich bis zum Erlass von Richtlinien für diese Akkreditierungsverfahren
 nach den Richtlinien für das Akkreditierungsverfahren für Dolmetschen.
 Die Akkreditierung besteht ab Inkrafttreten dieser Verordnung
 a. für Übersetzen während längstens drei Jahren,
-b. für Sprachmittlung während längstens vier Jahren.
+b. für Sprachmittlung während längstens fünf Jahren.
 
 1
 
@@ -385,9 +387,10 @@ Inkrafttreten: 1. Juli 2019.
 4 LS 211.1.
 5 SR 220.
 6 SR 311.0.
+7 Fassung gemäss Änderung vom 1./6. Februar 2023 (OS 78, 137; ABl 2023-0210). In Kraft seit 1. Mai 2023.
 2
 
-1. 7. 19 - 105
+1. 7. 23 - 121
 
 9
 
