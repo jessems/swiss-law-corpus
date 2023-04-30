@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/352"
 title: "Ordonnance du 3 juin 2016 sur le contrôle des biens utilisables à des fins civiles et militaires, des biens militaires spécifiques et des biens stratégiques (Ordonnance sur le contrôle des biens, OCB)"
 short: "OCB"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2016-352-20220101-fr-xml-2.xml"
+version: "2023-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20230501/fr/xml/fedlex-data-admin-ch-eli-cc-2016-352-20230501-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur le contrôle des biens utilisables à des fins civiles et mili
 
 (Ordonnance sur le contrôle des biens, OCB)
 
-du 3 juin 2016 (Etat le 1<sup>er</sup> janvier 2022)
+du 3 juin 2016 (État le 1<sup>er</sup> mai 2023)
 
 Le Conseil fédéral suisse,
 
@@ -312,6 +312,8 @@ Annexes 1 et 2
 
 (art. 2, al. 2, et 3, al. 1 et 2)
 
+# Liste des biens à double usage[^17]
+
 Annexe 3
 
 (art. 3, al. 1)
@@ -330,8 +332,8 @@ Annexe 5
 
 # Biens soumis au régime national de contrôle à l’exportation
 
-- 1. Les armes, les éléments essentiels d’armes, les accessoires d’armes, les munitions et les éléments de munitions au sens de la LArm qui ne sont pas soumis à la législation sur le matériel de guerre ni visés à l’annexe 3. Sont exemptés du trafic à titre non professionnel les couteaux et les poignards selon l’art. 7 de l’ordonnance du 2 juillet 2008 sur les armes[^17].
-- 2. Les matières explosives et la poudre de guerre au sens de la loi du 25 mars 1977 sur les explosifs[^18] qui ne sont pas soumises à la législation sur le matériel de guerre ni visées aux annexes 2 et 3.
+- 1. Les armes, les éléments essentiels d’armes, les accessoires d’armes, les munitions et les éléments de munitions au sens de la LArm qui ne sont pas soumis à la législation sur le matériel de guerre ni visés à l’annexe 3. Sont exemptés du trafic à titre non professionnel les couteaux et les poignards selon l’art. 7 de l’ordonnance du 2 juillet 2008 sur les armes[^18].
+- 2. Les matières explosives et la poudre de guerre au sens de la loi du 25 mars 1977 sur les explosifs[^19] qui ne sont pas soumises à la législation sur le matériel de guerre ni visées aux annexes 2 et 3.
 
 Annexe 6
 
@@ -481,7 +483,7 @@ Annexe 8
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-...[^19]
+…[^20]
 
 [^1]: RS 946.202
 [^2]: RS 514.54
@@ -499,6 +501,7 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^14]: Erratum du 23 août 2016, ne concerne que le texte italien (RO 2016 2969).
 [^15]: RS 311.0
 [^16]: [RO 1997 1704, 1999 2471, 2000 187 art. 21 ch. 11, 2002 349 ch. II, 2005 601 annexe 7 ch. 4 3537, 2007 1469 annexe 4 ch. 63, 2008 5525 annexe 4 ch. II 3, 2009 6937 annexe 4 ch. II 22, 2011 3981, 2012 1703 annexe 6 ch. II 1 1773 6781 app. 2 ch. 4, 2014 2507 4553, 2016 493]
-[^17]: RS 514.541
-[^18]: RS 941.41
-[^19]: Les mod. peuvent être consultées au RO 2016 2195.
+[^17]: Le contenu des présentes annexes est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/139 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^18]: RS 514.541
+[^19]: RS 941.41
+[^20]: Les mod. peuvent être consultées au RO 2016 2195.

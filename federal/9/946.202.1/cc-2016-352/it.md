@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/352"
 title: "Ordinanza del 3 giugno 2016 sul controllo dei beni utilizzabili a fini civili e militari, dei beni militari speciali e dei beni strategici (Ordinanza sul controllo dei beni a duplice impiego, OBDI)"
 short: "OBDI"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2016-352-20220101-it-xml-2.xml"
+version: "2023-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/352/20230501/it/xml/fedlex-data-admin-ch-eli-cc-2016-352-20230501-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul controllo dei beni utilizzabili a fini civili e militari, <br>d
 
 (Ordinanza sul controllo dei beni a duplice impiego, OBDI)
 
-del 3 giugno 2016 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
+del 3 giugno 2016 (Stato 1° maggio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -312,6 +312,8 @@ Allegati 1 e 2
 
 (art. 2 cpv. 2 e 3 cpv. 1 e 2)
 
+# Elenco dei prodotti a duplice uso[^17]
+
 Allegato 3
 
 (art. 3 cpv. 1)
@@ -330,8 +332,8 @@ Allegato 5
 
 # Beni soggetti a controlli nazionali delle esportazioni
 
-- 1. Armi, parti essenziali di armi, accessori di armi, munizioni ed elementi di munizioni conformemente alla LArm che non sono soggetti alla legislazione sul materiale bellico e neppure all’allegato 3 della presente ordinanza. Fanno eccezione, nel commercio non professionale, coltelli e pugnali conformemente all’articolo 7 dell’ordinanza del 2 luglio 2008[^17] sulle armi.
-- 2. Esplosivi e polvere esplosiva conformemente alla legge federale del 25 marzo 1977[^18] sugli esplosivi che non sono soggetti alla legislazione sul materiale bellico e agli allegati 2 e 3 della presente ordinanza.
+- 1. Armi, parti essenziali di armi, accessori di armi, munizioni ed elementi di munizioni conformemente alla LArm che non sono soggetti alla legislazione sul materiale bellico e neppure all’allegato 3 della presente ordinanza. Fanno eccezione, nel commercio non professionale, coltelli e pugnali conformemente all’articolo 7 dell’ordinanza del 2 luglio 2008[^18] sulle armi.
+- 2. Esplosivi e polvere esplosiva conformemente alla legge federale del 25 marzo 1977[^19] sugli esplosivi che non sono soggetti alla legislazione sul materiale bellico e agli allegati 2 e 3 della presente ordinanza.
 
 Allegato 6
 
@@ -481,7 +483,7 @@ Allegato 8
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^19]
+...[^20]
 
 [^1]: RS 946.202
 [^2]: RS 514.54
@@ -499,6 +501,7 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^14]: Correzione del 23 ago. 2016 (RU 2016 2969).
 [^15]: RS 311.0
 [^16]: [RU 1997 1704, 1999 2471, 2000 187 art. 21 n. 11, 2002 349 n. II, 2005 601 all. 7 n. 43537, 2007 1469 all. 4 n. 63, 2008 5525 all. 4 n. II 3, 2009 6937 all. 4 n. II 22, 2011 3981, 2012 1703 all. 6 n. II 1 1773 6781 appendice 2 n. 4, 2014 2507 4553 e 2016 493]
-[^17]: RS 514.541
-[^18]: RS 941.41
-[^19]: Le mod. possono essere consultate alla RU 2016 2195.
+[^17]: Il contenuto di presenti allegati è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/139 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando
+[^18]: RS 514.541
+[^19]: RS 941.41
+[^20]: Le mod. possono essere consultate alla RU 2016 2195.
