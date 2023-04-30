@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "131.1"
 title: "Gemeindegesetz"
 lang: "de"
-version: "2023-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/131.1/versions/5261/show_as_json"
+version: "2023-05-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/131.1/versions/5317/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15770"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gemeindegesetz
 
 (GG)
 
-Vom 16.02.1992 (Stand 01.01.2023)
+Vom 16.02.1992 (Stand 01.05.2023)
 
 Der Kantonsrat von Solothurn
 
@@ -1570,9 +1570,13 @@ beschliesst:
 
 ###### § 190<sup>bis</sup>\* I<sup>bis</sup> Staatsbeitrag
 
-<sup>1</sup> An Gemeindezusammenschlüsse unter Einwohnergemeinden können vom Kanton Beiträge von 100 Franken pro Einwohner und Einwohnerin, jedoch mindestens 50'000 Franken und höchstens 500'000 Franken ausgerichtet werden.\*
+<sup>1</sup> An Gemeindezusammenschlüsse unter Einwohnergemeinden entrichtet der Kanton pro beteiligte Einwohnergemeinde folgende Beiträge:\*
 
-<sup>2</sup> Auf dem gleichen Gemeindegebiet ist die Ausrichtung des Beitrags nur einmalig möglich.
+- a)\* für die ersten 10'000 Einwohner und Einwohnerinnen 100 Franken pro Kopf;
+- b)\* für weitere Einwohner und Einwohnerinnen 50 Franken pro Kopf;
+- c)\* mindestens jedoch 100'000 Franken.
+
+<sup>2</sup> Wird ein gleiches Gemeindegebiet innerhalb von 5 Jahren ein weiteres Mal fusioniert, so kann für dieses der in Absatz 1 genannte Beitrag gekürzt werden.\*
 
 <sup>3</sup> Strukturell schwache Einwohnergemeinden, im Sinne der Gesetzgebung über den Finanz- und Lastenausgleich der Einwohnergemeinden[^7], erhalten bei Gemeindezusammenschlüssen mit Einwohnergemeinden einen zusätzlichen Förderbeitrag. Der Förderbeitrag setzt sich aus zusätzlichen 100 Franken pro Einwohner multipliziert mit dem Betrag des negativen Strukturstärkeindexes zusammen.\*
 
@@ -2103,6 +2107,11 @@ GS 92, 325
 | 28.06.2022 | 01.01.2023 | § 205 | Sachüberschrift geändert | GS 2022, 22 |
 | 28.06.2022 | 01.01.2023 | Titel 12.3.<sup>bis</sup> | eingefügt | GS 2022, 22 |
 | 28.06.2022 | 01.01.2023 | § 217<sup>octies</sup> | eingefügt | GS 2022, 22 |
+| 12.03.2023 | 01.05.2023 | § 190<sup>bis</sup> Abs. 1 | geändert | GS 2023, 8 |
+| 12.03.2023 | 01.05.2023 | § 190<sup>bis</sup> Abs. 1, a) | eingefügt | GS 2023, 8 |
+| 12.03.2023 | 01.05.2023 | § 190<sup>bis</sup> Abs. 1, b) | eingefügt | GS 2023, 8 |
+| 12.03.2023 | 01.05.2023 | § 190<sup>bis</sup> Abs. 1, c) | eingefügt | GS 2023, 8 |
+| 12.03.2023 | 01.05.2023 | § 190<sup>bis</sup> Abs. 2 | geändert | GS 2023, 8 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -2277,6 +2286,11 @@ GS 92, 325
 | § 185 Abs. 2 | 28.06.2022 | 01.01.2023 | geändert | GS 2022, 22 |
 | § 190<sup>bis</sup> | 26.01.2005 | 01.06.2005 | eingefügt | - |
 | § 190<sup>bis</sup> Abs. 1 | 05.11.2014 | 01.01.2015 | geändert | GS 2014, 62 |
+| § 190<sup>bis</sup> Abs. 1 | 12.03.2023 | 01.05.2023 | geändert | GS 2023, 8 |
+| § 190<sup>bis</sup> Abs. 1, a) | 12.03.2023 | 01.05.2023 | eingefügt | GS 2023, 8 |
+| § 190<sup>bis</sup> Abs. 1, b) | 12.03.2023 | 01.05.2023 | eingefügt | GS 2023, 8 |
+| § 190<sup>bis</sup> Abs. 1, c) | 12.03.2023 | 01.05.2023 | eingefügt | GS 2023, 8 |
+| § 190<sup>bis</sup> Abs. 2 | 12.03.2023 | 01.05.2023 | geändert | GS 2023, 8 |
 | § 190<sup>bis</sup> Abs. 3 | 09.03.2010 | 01.01.2010 | eingefügt | - |
 | § 190<sup>bis</sup> Abs. 3 | 05.11.2014 | 01.01.2015 | geändert | GS 2014, 62 |
 | § 190<sup>bis</sup> Abs. 3 | 30.11.2014 | 01.01.2016 | geändert | GS 2014, 67 |
