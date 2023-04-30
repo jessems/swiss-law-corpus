@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/308"
 title: "Legge federale del 17 giugno 2016 sull'approvvigionamento economico del Paese (Legge sull'approvvigionamento del Paese, LAP)"
 short: "LAP"
 lang: "it"
-version: "2023-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/308/20230401/it/xml/fedlex-data-admin-ch-eli-cc-2017-308-20230401-it-xml-6.xml"
+version: "2023-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/308/20230501/it/xml/fedlex-data-admin-ch-eli-cc-2017-308-20230501-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sull’approvvigionamento economico del Paese
 
 (Legge sull’approvvigionamento del Paese, LAP)
 
-del 17 giugno 2016 (Stato 1° aprile 2023)
+del 17 giugno 2016 (Stato 1° maggio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -634,7 +634,7 @@ Il Consiglio federale può dichiarare temporaneamente inapplicabili le seguenti 
 - 1. l’articolo 2 capoverso 2 della legge federale del 19 dicembre 1958[^16] sulla circolazione stradale;
 - 2.[^17] gli articoli 2, 8 capoverso 2 e 22 della legge del 22 giugno 1979[^18] sulla pianificazione del territorio;
 - 3.[^19] l’articolo 10*a* della legge del 7 ottobre 1983[^20] sulla protezione dell’ambiente;
-- 3<sup>bis</sup>.[^21] l’articolo 15e della legge del 24 giugno 19022 sugli impianti elettrici;
+- 3<sup>bis</sup>.[^21] ...
 - 4.[^22] l’articolo 16 capoverso 1 della legge del 24 giugno 1902[^23] sugli impianti elettrici;
 - 5.[^24] gli articoli 7 e 8 della legge del 13 marzo 1964[^25] sul lavoro;
 - 6.[^26] l’articolo 2 capoverso 1 della legge del 4 ottobre 1963[^27] sugli impianti di trasporto in condotta;
