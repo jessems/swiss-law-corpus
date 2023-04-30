@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "414.28"
 title: "Geschäftsreglement der Pädagogischen Hochschule Thurgau"
 lang: "de"
-version: "2020-03-14"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/414.28/versions/2135/show_as_json"
+version: "2023-05-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/414.28/versions/2650/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17409"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Geschäftsreglement der Pädagogischen Hochschule Thurgau
 
-vom 16.08.2004 (Stand 14.03.2020)
+vom 16.08.2004 (Stand 01.05.2023)
 
 Erlassen vom Hochschulrat der Pädagogischen Hochschule Thurgau gestützt auf § 13 Abs. 1 Ziff. 2 des Gesetzes über die tertiäre Bildung (Tertiärbildungsgesetz)[^1].
 
@@ -31,12 +31,12 @@ Erlassen vom Hochschulrat der Pädagogischen Hochschule Thurgau gestützt auf §
 
 <sup>1</sup> Die Pädagogische Hochschule gliedert sich in folgende Führungsbereiche:
 
-- 1. Rektorat als umspannender Bereich;
-- 2. Prorektorat Lehre;
-- 3. Prorektorat Weiterbildung und Dienstleistungen;
-- 4. Prorektorat Forschung und Wissensmanagement;
-- 5. \* Prorektorat Akademisches Personal;
-- 6. \* Verwaltungsdirektion.
+- 1. \* Rektorat als umspannender Bereich
+- 2. \* Prorektorat Ausbildung
+- 3. \* Prorektorat Weiterbildung und Dienstleistungen
+- 4. \* Prorektorat Forschung und Wissensmanagement
+- 5. \* Prorektorat Fachbereiche
+- 6. \* Verwaltungsdirektion
 
 <sup>2</sup> Jedes Mitglied der Hochschulleitung steht einem Führungsbereich vor. Die Führungsbereiche sind hinsichtlich Inhalt und Verfahren zu koordinieren. \*
 
@@ -46,25 +46,25 @@ Erlassen vom Hochschulrat der Pädagogischen Hochschule Thurgau gestützt auf §
 
 <sup>1</sup> Der Rektor oder die Rektorin führt die PHTG und ist namentlich verantwortlich für: \*
 
-- 1. \* die Weiterentwicklung der Hochschule;
-- 2. \* die Zusammenarbeit mit dem Hochschulrat;
-- 3. die Personalpolitik;
-- 4. die finanzielle Führung;
-- 5. das Qualitätsentwicklungskonzept;
-- 6. die Koordination der Führungsbereiche;
-- 7. die Information und Kommunikation nach innen und aussen;
-- 8. die Vertretung der Pädagogischen Hochschule.
+- 1. \* die Weiterentwicklung der Hochschule
+- 2. \* die Zusammenarbeit mit dem Hochschulrat
+- 3. \* die Personalpolitik
+- 4. \* die finanzielle Führung
+- 5. \* das Qualitätsentwicklungskonzept
+- 6. \* die Koordination der Führungsbereiche
+- 7. \* die Information und Kommunikation nach innen und aussen
+- 8. \* die Vertretung der Pädagogischen Hochschule
 
 <sup>2</sup> Der Rektor oder die Rektorin bestimmt aus dem Kreis der Hochschulleitung eine Stellvertretung. Eine Stellvertretung kann auch für einzelne Geschäfte bestimmt werden. \*
 
 ###### § 5 Mitglieder der Hochschulleitung \*
 
-<sup>1</sup> Die Mitglieder der Hochschulleitung leiten ihren Führungsbereich; sie sind namentlich verantwortlich für \*
+<sup>1</sup> Die Mitglieder der Hochschulleitung leiten ihren Führungsbereich und sind namentlich verantwortlich für: \*
 
-- 1. \* die konzeptionelle Ausrichtung, Entwicklung und Umsetzung der Angebote und Leistungen;
-- 2. die Personalplanung und -entwicklung;
-- 3. das Qualitätsmanagement;
-- 4. die Planung und den Einsatz der Mittel.
+- 1. \* die konzeptionelle Ausrichtung, Entwicklung und Umsetzung der Angebote und Leistungen
+- 2. \* die Personalplanung und -entwicklung
+- 3. \* das Qualitätsmanagement
+- 4. \* die Planung und den Einsatz der Mittel
 
 <sup>2</sup> Die Hochschulleitung bestimmt die Stellvertretungen. \*
 
@@ -147,16 +147,35 @@ ABl. 38/2004
 | § 2 | 24.02.2020 | 14.03.2020 | Titel geändert | 11/2020 |
 | § 2 Abs. 1 | 24.02.2020 | 14.03.2020 | geändert | 11/2020 |
 | § 2 Abs. 2 | 24.02.2020 | 14.03.2020 | geändert | 11/2020 |
+| § 3 Abs. 1, 1. | 27.03.2023 | 01.05.2023 | geändert | 16/2023 |
+| § 3 Abs. 1, 2. | 27.03.2023 | 01.05.2023 | geändert | 16/2023 |
+| § 3 Abs. 1, 3. | 27.03.2023 | 01.05.2023 | geändert | 16/2023 |
+| § 3 Abs. 1, 4. | 27.03.2023 | 01.05.2023 | geändert | 16/2023 |
 | § 3 Abs. 1, 5. | 24.02.2020 | 14.03.2020 | geändert | 11/2020 |
+| § 3 Abs. 1, 5. | 27.03.2023 | 01.05.2023 | geändert | 16/2023 |
 | § 3 Abs. 1, 6. | 24.02.2020 | 14.03.2020 | eingefügt | 11/2020 |
+| § 3 Abs. 1, 6. | 27.03.2023 | 01.05.2023 | geändert | 16/2023 |
 | § 3 Abs. 2 | 24.02.2020 | 14.03.2020 | geändert | 11/2020 |
 | § 4 Abs. 1 | 24.02.2020 | 14.03.2020 | geändert | 11/2020 |
 | § 4 Abs. 1, 1. | 24.02.2020 | 14.03.2020 | geändert | 11/2020 |
+| § 4 Abs. 1, 1. | 27.03.2023 | 01.05.2023 | geändert | 16/2023 |
 | § 4 Abs. 1, 2. | 24.02.2020 | 14.03.2020 | geändert | 11/2020 |
+| § 4 Abs. 1, 2. | 27.03.2023 | 01.05.2023 | geändert | 16/2023 |
+| § 4 Abs. 1, 3. | 27.03.2023 | 01.05.2023 | geändert | 16/2023 |
+| § 4 Abs. 1, 4. | 27.03.2023 | 01.05.2023 | geändert | 16/2023 |
+| § 4 Abs. 1, 5. | 27.03.2023 | 01.05.2023 | geändert | 16/2023 |
+| § 4 Abs. 1, 6. | 27.03.2023 | 01.05.2023 | geändert | 16/2023 |
+| § 4 Abs. 1, 7. | 27.03.2023 | 01.05.2023 | geändert | 16/2023 |
+| § 4 Abs. 1, 8. | 27.03.2023 | 01.05.2023 | geändert | 16/2023 |
 | § 4 Abs. 2 | 24.02.2020 | 14.03.2020 | geändert | 11/2020 |
 | § 5 | 24.02.2020 | 14.03.2020 | Titel geändert | 11/2020 |
 | § 5 Abs. 1 | 24.02.2020 | 14.03.2020 | geändert | 11/2020 |
+| § 5 Abs. 1 | 27.03.2023 | 01.05.2023 | geändert | 16/2023 |
 | § 5 Abs. 1, 1. | 24.02.2020 | 14.03.2020 | geändert | 11/2020 |
+| § 5 Abs. 1, 1. | 27.03.2023 | 01.05.2023 | geändert | 16/2023 |
+| § 5 Abs. 1, 2. | 27.03.2023 | 01.05.2023 | geändert | 16/2023 |
+| § 5 Abs. 1, 3. | 27.03.2023 | 01.05.2023 | geändert | 16/2023 |
+| § 5 Abs. 1, 4. | 27.03.2023 | 01.05.2023 | geändert | 16/2023 |
 | § 5 Abs. 2 | 24.02.2020 | 14.03.2020 | geändert | 11/2020 |
 | § 6 | 24.02.2020 | 14.03.2020 | Titel geändert | 11/2020 |
 | § 6 Abs. 1 | 24.02.2020 | 14.03.2020 | geändert | 11/2020 |
