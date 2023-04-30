@@ -4,8 +4,8 @@ sr: "916.511"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/116"
 title: "Verordnung des BLW vom 16. Februar 2016 über die Länderlisten nach der Landwirtschaftlichen Deklarationsverordnung (LDV-Länderlisten)"
 lang: "de"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/116/20210701/de/xml/fedlex-data-admin-ch-eli-cc-2016-116-20210701-de-xml-2.xml"
+version: "2023-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/116/20230501/de/xml/fedlex-data-admin-ch-eli-cc-2016-116-20230501-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des BLW<br>über die Länderlisten nach der Landwirtschaftlichen Dekl
 
 (LDV-Länderlisten)
 
-vom 16. Februar 2016 (Stand am 1. Juli 2021)
+vom 16. Februar 2016 (Stand am 1. Mai 2023)
 
 Das Bundesamt für Landwirtschaft (BLW),
 
@@ -76,6 +76,7 @@ Anhang 1
 | 15. Uruguay | Rind, Schaf, Ziege | Hormonelle und nichthormonelle Stoffe |
 | [tab] | Pferd, Schwein, Hausgeflügel | Hormonelle Stoffe |
 | [tab]16. USA | Rind, Pferd, Schaf, Ziege, Schwein, Hausgeflügel, Hauskaninchen, Zucht-Schalenwild aus<br>biologischer Produktion | Hormonelle und nicht-<br>hormonelle Stoffe in der biologischen Produktion |
+| 17. Bosnien <br>und Herzegowina | Rind, Pferd, Schaf, Ziege, Schwein, Hausgeflügel, Hauskaninchen, Zucht‑Schalenwild | Hormonelle und nichthormonelle Stoffe |
 
 Anhang 2
 
