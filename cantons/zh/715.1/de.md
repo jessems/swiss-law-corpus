@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "715.1"
 title: "Verordnung über den Vollzug der Chemikaliengesetzgebung"
 lang: "de"
-version: "2016-11-01"
-source: "https://zh.odat.ch/cc/715.1-095.html"
+version: "2023-05-01"
+source: "https://zh.odat.ch/cc/715.1-121.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23446"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -101,12 +101,12 @@ Die Kantonspolizei nimmt Meldungen über Diebstahl und Verlust von Chemikalien e
 
 <sup>2</sup> Nicht gebührenpflichtig sind:
 
-- a. Kontrollen und Untersuchungen, die zu keinen Beanstandungen führen,
+- a. [^15] Kontrollen und Untersuchungen, die zu keinen oder nur geringfügigen Beanstandungen führen,
 - b. Auskünfte und Beratungen, die unter den allgemeinen Informations- und Beratungsauftrag fallen, sofern sie nicht mit einem besonderen Aufwand verbunden sind.
 
 <sup>3</sup> Für Kontrollen und Untersuchungen des Kantonalen Labors finden die Tarife der Verfügung über die Gebühren des Kantonalen Labors analog Anwendung.[^1]
 
-<sup>4</sup> Die Gebührenordnung zum Vollzug des Umweltrechts[^15], das Reglement der Volkswirtschaftsdirektion vom 1. September 1992 betreffend Gebührentarif für Arbeitsinspektion und Umweltschutz in Industrie und Gewerbe sowie Art. 29 Abs. 4 und 5 DüV[^13] bleiben vorbehalten.
+<sup>4</sup> Die Gebührenverordnung zum Vollzug des Umweltrechts vom 3. November 1993 sowie Art. 29 Abs. 4 und 5 DüV[^13] bleiben vorbehalten.[^15]
 
 ###### § 9 Datenaustausch
 
@@ -132,20 +132,20 @@ Kontrolle der Information über Batterien und Akkumulatoren an Verkaufsstellen (
 
 # 2. AWEL, ALN und AWA
 
-- 2.1 Lösungsmittel (Anhang 2.3 ChemRRV12):
+- 2.1 Lösungsmittel (Anhang 2.3 ChemRRV[^9]):
   - a. Kontrolle der Verwendung in Anlagen zur Oberflächenbehandlung (AWEL),
   - b. Kontrolle der Einhaltung des Vermischungsverbotes mit chlorierten Mitteln (AWEL),
   - c. Kontrolle der Rücknahmepflicht von halogenierten Lösungsmitteln (AWEL),
   - d. Festlegung von Verwertungspflichten (AWEL),
   - e. Kontrolle der Verwendung dichlormethanhaltiger Abbeizer (AWEL und AWA je im Rahmen ihrer anderweitigen Zuständigkeiten).
-- 2.2 Biozidprodukte (Anhang 2.4 ChemRRV12):
+- 2.2 Biozidprodukte (Anhang 2.4 ChemRRV[^9]):
   - a. Kontrolle der Verwendung von Holzschutzmitteln und Lagerung von behandeltem Holz in Grundwasser-Schutzzonen (AWEL),
   - b. Kontrolle der Rücknahme- und Rückgabeverpflichtungen, mit Ausnahme der Marktkontrolle (AWEL).
-- 2.3 Pflanzenschutzmittel (Anhang 2.5 ChemRRV12):
+- 2.3 Pflanzenschutzmittel (Anhang 2.5 ChemRRV[^9]):
   - a. Festlegung von Verwendungseinschränkungen in den Zuströmbereichen Z u und Z o (AWEL),
 - b. Kontrolle der Rücknahme- und Rückgabeverpflichtungen, mit Ausnahme der Marktkontrolle (AWEL),
 - c. Ausnahmebewilligungen für die Verwendung von Pflanzenschutzmitteln im Wald (ALN).
-  - 2.4 Dünger (Anhang 2.6 ChemRRV12):
+  - 2.4 Dünger (Anhang 2.6 ChemRRV[^9]):
 - a. Kontrolle der Anforderungen an Kompost, Gärgut, Presswasser (AWEL),
 - b. Überwachung von Kompostierungs- und Vergärungsanlagen (AWEL),
 - c. Durchführung der Bestimmungen über Klärschlamm (AWEL),
@@ -155,6 +155,9 @@ Kontrolle der Information über Batterien und Akkumulatoren an Verkaufsstellen (
 - 2.6 Brennstoffzusätze (Anhang 2.13 ChemRRV): Kontrolle der Beigabe von Brennstoffzusätzen (AWEL).
 - 2.7 Batterien und Akkumulatoren (Anhang 2.15 ChemRRV[^9]): Kontrolle der Rücknahme- und Rückgabeverpflichtungen, mit Ausnahme der Marktkontrolle (AWEL).
 - 2.8 Octylphenol und Nonylphenol und deren Ethoxylate: Überwachung der Verwendung in geschlossenen Systemen (AWEL).
+- 2.9 [^16] Kältemittel (Anhang 2.10 ChemRRV[^9]):
+  - a. Kontrolle der Entsorgungsbetriebe (AWEL),
+  - b. Überwachung der Vorschriften über Dichtigkeitskontrolle, Meldepflichten und Wartungsheft (AWEL).
 
 [^1]: Fassung gemäss RRB vom 13. Juli 2016 (OS 71, 429; ABl 2016-07-22). In Kraft seit 1. November 2016.
 [^2]: OS 62, 169. Begründung siehe ABl 2007, 1022.
@@ -170,6 +173,8 @@ Kontrolle der Information über Batterien und Akkumulatoren an Verkaufsstellen (
 [^12]: SR 916.161.
 [^13]: SR 916.171.
 [^14]: LS 682.
-[^15]: LS 710.2.
-[^16]: LS 817.11.
-[^17]: SR 814.01.
+[^15]: Fassung gemäss RRB vom 8. Februar 2023 (OS 78, 138; ABl 2023-02-17). In Kraft seit 1. Mai 2023.
+[^16]: Eingefügt durch RRB vom 8. Februar 2023 (OS 78, 138; ABl 2023-02-17). In Kraft seit 1. Mai 2023.
+[^17]: LS 710.2.
+[^18]: LS 817.11.
+[^19]: SR 814.01.
