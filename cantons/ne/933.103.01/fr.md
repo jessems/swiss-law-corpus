@@ -1,99 +1,66 @@
 ---
 jurisdiction: "NE"
 number: "933.103.01"
-title: "Arrêté concernant l'attribution à la Ville de Neuchâtel de compétences en matière de protection contre les nuisances sonores et les rayons laser, lors de manifestations"
+title: "Arrêté concernant délégation à la commune de Neuchâtel de compétences en matière de protection contre le bruit et contre les dangers liés au rayonnement non ionisant et au son"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/226294/fr"
+version: "2023-05-03"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/933.103.01.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11680"
-format: "pdf"
+format: "portal-html"
 ---
 
-933.103.01
-9
-décembre
-2009
+3 mai 2023
 
-Arrêté
-concernant l'attribution à la Ville de Neuchâtel de
-compétences en matière de protection contre les
-nuisances sonores et les rayons laser, lors de
-manifestations
+Arrêté concernant délégation à la commune de Neuchâtel de compétences en matière de protection contre le bruit et contre les dangers liés au rayonnement non ionisant et au son
 
-Etat au
-1er août 2013
+[^1]
 
-Le Conseil d’Etat de la République et Canton de Neuchâtel,
-vu la loi fédérale sur la protection de l'environnement (LPE), du 7 octobre
-19831);
-vu l'ordonnance sur la protection contre les nuisances sonores et les rayons
-laser lors de manifestations (ordonnance son et laser, OSLa), du 28 février
-20072);
-vu l'arrêté d'exécution de l'ordonnance fédérale sur la protection contre les
-nuisances sonores et les rayons laser lors de manifestations, OSLa (AOSLa),
-du 9 décembre 20093);
-vu la demande de la Ville de Neuchâtel, du 14 mai 1997;
-sur la proposition du conseiller d'Etat, chef du Département de la gestion du
-territoire,
-arrête:
+État au 3 mai 2023
 
-Principes
+Le Conseil d’État de la République et Canton de Neuchâtel,
 
-Article premier4) 1Sous réserve de l'article 2 du présent arrêté, les
-compétences attribuées au service de l'énergie et de l'environnement (SENE)
-par l'AOSLa sont déléguées à la commune de Neuchâtel (ci-après: la
-commune) qui dispose du personnel et du matériel spécialisés à cet effet.
-2
+vu la loi fédérale sur la protection contre les dangers liés au rayonnement non ionisant et au son (LRNIS), du 16 juin 2017[^2] ;
 
-Toutefois, la haute surveillance du SENE demeure réservée.
+vu l’ordonnance relative à la loi fédérale sur la protection contre les dangers liés au rayonnement non ionisant et au son (O-LRNIS), du 27 février 2019[^3] ;
 
-Manifestations
-(art. 7 OSLa)
+vu l’arrêté d’exécution de l’ordonnance fédérale relative à la loi fédérale sur la protection contre les dangers liés au rayonnement non ionisant et au son (AO-LRNIS), du 3 mai 2023[^4] ;
 
-Art. 25) En cas de manifestations, au sens de l'article 7 OSLa, la commune
-soumet son préavis au SENE qui, après observations éventuelles, le transmet
-au service de la consommation et des affaires vétérinaires6) pour décision.
+vu l’ordonnance fédérale sur la protection contre le bruit (OPB), du 15 décembre 1986[^5] ;
 
-Abrogation
+vu l’arrêté d’exécution de l’ordonnance fédérale sur la protection contre le bruit (OPB) du 10 mai 1989[^6] ;
 
-Art. 3 L'arrêté concernant l'attribution à la ville de Neuchâtel de compétences
-en matière de protection contre les nuisances sonores et les rayons laser, lors
-de manifestations, du 24 novembre 19997), est abrogé.
+vu la demande de la Ville de Neuchâtel, du 14 mai 1997 ;
 
-Exécution
+sur la proposition du conseiller d'État, chef du Département du développement territorial et de l’environnement,
 
-Art. 48) Le Département du développement territorial et de l'environnement
-est chargé de l'exécution du présent arrêté.
-FO 2009 No 49
-1) RS 814.01
-2) RS 814.49
-3) RSN 933.103
-4) Teneur selon A du 22 février 2010 (FO 2010 N° 8)
-5) Teneur selon A du 22 février 2010 (FO 2010 N° 8)
-6) Anciennement office du commerce
-7) FO 1999 N° 93
+arrête :
 
-1
+###### Article premier Rayonnement non ionisant et son
 
-933.103.01
-Entrée en vigueur
-et publication
+En application de l’article 4 de l’arrêté d’exécution de l’ordonnance fédérale relative à la loi fédérale sur la protection contre les dangers liés au rayonnement non ionisant et au son (AO-LRNIS), du 3 mai 2023, les tâches de contrôle attribuées au service de l’énergie et de l’environnement (ci-après : le SENE) sont déléguées à la commune de Neuchâtel (ci-après : la commune) en ce qui concerne les manifestations qui se déroulent sur son territoire.
 
-Art. 5
+###### Art. 2 Immissions sonores
 
-1
+En application de l’article 7a de l’arrêté d’exécution de l’ordonnance fédérale sur la protection contre le bruit (OPB), du 10 mai 1989, les tâches de contrôle attribuées au SENE, sont déléguées à la commune de Neuchâtel, sur son territoire.
 
-Le présent arrêté entre en vigueur le 1er janvier 2010.
+###### Art. 3 Abrogation
 
-2
+L’arrêté concernant l’attribution à la Ville de Neuchâtel de compétences en matière de protection contre les nuisances sonores et les rayons laser, lors de manifestations, du 9 décembre 2009[^7], est abrogé.
 
-Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au
-Recueil de la législation neuchâteloise.
+###### Art. 4 Exécution
 
-8)
+Le Département du développement territorial et de l’environnement est chargé de l’exécution du présent arrêté.
 
-2
+###### Art. 5 Entrée en vigueur et publication
 
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-(FO 2013 N° 31), avec effet au 1er août 2013.
+<sup>1</sup> Le présent arrêté entre immédiatement en vigueur.
+
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
+
+[^1]: FO 2023 No 18
+[^2]: RS 814.71
+[^3]: RS 814.71
+[^4]: RSN 933.103
+[^5]: RS 814.41
+[^6]: RSN 805.23
+[^7]: FO 2009 N° 49
