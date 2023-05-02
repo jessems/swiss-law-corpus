@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "805.23"
 title: "Arrêté d'exécution de l'ordonnance fédérale sur la protection contre le bruit (OPB)"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/226207/fr"
+version: "2023-05-03"
+source: "https://www.lexfind.ch/tolv/231072/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11324"
 format: "pdf"
 ---
@@ -19,18 +19,17 @@ de l'ordonnance fédérale sur la protection
 contre le bruit (OPB)
 
 Etat au
-1er août 2013
+3 mai 2023
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la protection de l'environnement, du 7 octobre 19831);
-vu l'ordonnance fédérale sur la protection contre le bruit (OPB), du 15
-décembre 19862);
+vu l'ordonnance fédérale sur la protection contre le bruit (OPB), du 15 décembre
+19862);
 vu la loi concernant la création d'un service cantonal de la protection de
 l'environnement, du 22 octobre 19803);
 vu la loi sur le service des ponts et chaussées, du 21 février 19274);
 vu la loi cantonale sur l'aménagement du territoire (LCAT), du 24 juin 19865);
-sur la proposition du conseiller d'Etat, chef du département des Travaux
-publics,
+sur la proposition du conseiller d'Etat, chef du département des Travaux publics,
 arrête:
 
 Principe
@@ -59,10 +58,10 @@ spécialistes.
 
 a) attribuer de cas en cas les degrés de sensibilité, après consultation du SPC
 et du service de l'aménagement du territoire (SAT);
-b) fixer, pour ce qui concerne la protection contre le bruit, les exigences
-relatives aux installations nouvelles ou modifiées ainsi qu'aux installations
-existantes;
-
+b) fixer, pour ce qui concerne la protection contre le bruit, les exigences relatives
+aux installations nouvelles ou modifiées ainsi qu'aux installations existantes;
+c) évaluer les projets de construction de bâtiments destinés au séjour prolongé
+des personnes;
 RLN XIV 227
 1) RS 814.01
 2) RS 814.331
@@ -79,8 +78,6 @@ l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 201
 1
 
 805.23
-c) évaluer les projets de construction de bâtiments destinés au séjour prolongé
-des personnes;
 d) contrôler le respect des exigences fixées en application de l'OPB.
 2
 
@@ -97,20 +94,20 @@ Art. 49) 1Les plans communaux des degrés de sensibilité au bruit sont
 assujettis à la procédure des articles 51 et suivants de la LCAT.
 2
 
-Ils sont soumis aux préavis du SPC, du SAT et du SENE; en cas de
-désaccord, le préavis du SENE est déterminant.
+Ils sont soumis aux préavis du SPC, du SAT et du SENE; en cas de désaccord,
+le préavis du SENE est déterminant.
 d) Approbation
 
 Art. 510) Les programmes d'assainissement des routes élaborés selon l'article
-6, lettre b, ci-après sont soumis à l'approbation du SENE, après consultation
-du SAT.
+6, lettre b, ci-après sont soumis à l'approbation du SENE, après consultation du
+SAT.
 
 Tâches du SPC
 
 Art. 611) Le SPC est chargé de:
 a) établir et tenir à jour le cadastre du bruit routier, sur la base du plan des
-immissions sonores, des plans d'aménagement communaux et des
-décisions du SENE attribuant de cas en cas les degrés de sensibilité;
+immissions sonores, des plans d'aménagement communaux et des décisions
+du SENE attribuant de cas en cas les degrés de sensibilité;
 b) faire élaborer, sur la base du cadastre du bruit routier, par les propriétaires
 des routes, les programmes d'assainissement nécessaires;
 c) contrôler la conformité des mesures d'assainissement aux dispositions du
@@ -123,6 +120,17 @@ communes
 Art. 7 Les communes fournissent aux autorités cantonales compétentes les
 données nécessaires à l'accomplissement de leurs tâches, notamment sous
 forme de cartes, de plans, de comptages manuels des charges de trafic.
+
+Délégation aux
+communes
+
+Art. 7a12) 1A leur demande, le Conseil d’Etat peut déléguer aux communes qui
+disposent du personnel et du matériel spécialisé à cet effet tout ou partie des
+tâches de contrôle du respect des exigences fixées en application de l’OPB, sur
+leur territoire, et qui incombent normalement au SENE.
+2
+
+La surveillance du SENE est réservée en cas de délégation de compétence.
 
 Arbitrage
 
@@ -137,12 +145,12 @@ immédiatement en vigueur.
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
-
 9)
 
 Teneur selon A du 22 février 2010 (FO 2010 N° 8)
 Teneur selon A du 22 février 2010 (FO 2010 N° 8)
 11) Teneur selon A du 22 février 2010 (FO 2010 N° 8)
+12) Introduit par A du 3 mai 2023 (FO 2023 N° 18) avec effet immédiat
 10)
 
 2
