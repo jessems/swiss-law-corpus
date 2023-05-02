@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "D 3 80.04"
 title: "Règlement d’application de diverses dispositions fiscales fédérales"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/218413/fr"
+version: "2023-05-03"
+source: "https://www.lexfind.ch/tolv/230171/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31175"
 format: "pdf"
 ---
 
-rsGE D 3 80.04: Règlement d’application de diverses dispositions fiscales fédérales ...
+rsGE D 3 80.04: Règlement d’application de diverses dispositions fiscales fédérales (RDDFF)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2021
+Dernières modifications au 3 mai 2023
 
 Règlement d’application de
 diverses dispositions fiscales
@@ -68,7 +68,7 @@ d'impôt fédéral direct.(27)
 
 Source SILGENEVE PUBLIC, 1
 
-rsGE D 3 80.04: Règlement d’application de diverses dispositions fiscales fédérales ...
+rsGE D 3 80.04: Règlement d’application de diverses dispositions fiscales fédérales (RDDFF)
 2 La procédure est réglée par les articles 140 à 144 de la loi fédérale. Le montant des frais de la procédure
 
 devant le Tribunal administratif de première instance(29) (art. 144, al. 5, de la loi fédérale) est fixé en application
@@ -78,22 +78,15 @@ Art. 6(36) Impôt à la source, voies de droit
 de réclamation et celle de recours sont régies par l'article 38K de la loi de procédure fiscale, du 4 octobre 2001.
 2 L'administration fiscale cantonale est responsable de l'établissement d'un compte de répartition annuel de
 l'impôt fédéral direct perçu à la source (art. 196, al. 3, de la loi fédérale).
-Art. 7(21) Remises d’impôt
-1 L'administration fiscale cantonale statue sur les demandes de remises d'impôt, d'intérêt ou d'amende qui
-n'excèdent pas, au total, le montant fixé par le Département fédéral des finances (art. 167 de la loi fédérale).
-L'article 37, alinéa 7, de la loi relative à la perception et aux garanties des impôts des personnes physiques et
-des personnes morales, du 26 juin 2008, est applicable.(26)
-Commission fédérale de remise
-2 Lorsque le montant en cause excède la somme fixée par le Département fédéral des finances, la décision sur
-la demande de remise est du ressort de la commission fédérale de remise (art. 102, al. 4, et art. 167, al. 3, de
-la loi fédérale).
-3 Le conseiller d’Etat chargé du département des finances et des ressources humaines (35) désigne, sur
-proposition de l’administration fiscale cantonale, le représentant cantonal à la commission fédérale de remise
-de l’impôt fédéral direct (art. 102, al. 4, de la loi fédérale).
+Art. 7(37) Remises d’impôt
+L'administration fiscale cantonale est l'autorité cantonale compétente pour statuer sur les demandes de remises
+en impôt fédéral direct (art. 167b, al. 1, de la loi fédérale). L'article 37, alinéa 8, de la loi relative à la perception
+et aux garanties des impôts des personnes physiques et des personnes morales, du 26 juin 2008, est
+applicable.
 Art. 8(21) Inventaire au décès
 L’autorité fiscale compétente au sens de l’article 159 de la loi fédérale est l’administration fiscale cantonale.
 L’apposition des scellés (art. 156, al. 2, de la loi fédérale) est du ressort de la Justice de paix (art. 94 à 105 de
-la loi d’application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012(32)).
+la loi d’application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012 (32)).
 Art. 9(21) Soustractions d’impôt, violation des règles de procédure
 1 L’administration fiscale cantonale est chargée de la poursuite des soustractions d’impôt et des violations des
 règles de procédure (art. 182, al. 4, de la loi fédérale).
@@ -114,7 +107,7 @@ Impôt anticipé
 Art. 11(34) Office cantonal de l’impôt anticipé
 Les fonctions de l'office cantonal de l'impôt anticipé, visées à l’article 35, alinéa 3, de la loi fédérale sur l’impôt
 anticipé, du 13 octobre 1965 (ci-après : LIA), sont assumées, sous la direction du conseiller d'Etat chargé du
-département des finances et des ressources humaines(35), par l'administration fiscale cantonale.
+département des finances et des ressources humaines (35), par l'administration fiscale cantonale.
 Art. 12(4) Compétences
 1 L’office cantonal de l’impôt anticipé a les compétences qui lui sont conférées par la LIA et par l’ordonnance
 d’exécution de ladite loi (ci-après : OIA). A cet effet l’office cantonal de l’impôt anticipé :
@@ -128,23 +121,24 @@ l’appui des demandes d’imputation et de remboursement en espèces, conformé
 e) dénonce à l’administration fédérale des contributions les infractions prévues aux articles 61 et suivants
 LIA;
 f) est l’autorité compétente pour infliger l’amende prévue à l’article 67, alinéa 3, LIA.
-Source SILGENEVE PUBLIC, 2
-
-rsGE D 3 80.04: Règlement d’application de diverses dispositions fiscales fédérales ...
 Contestation d’une décision de remboursement liée à une décision de taxation
 2 Conformément à l'article 55 LIA, lorsque la décision de remboursement a été liée à une décision de taxation,
-
 la procédure de réclamation et la procédure de recours au Tribunal administratif de première instance (y compris
 les délais) sont réglées par les dispositions du titre IV et du chapitre I du titre V de la loi de procédure fiscale,
 du 4 octobre 2001.(34)
-Art. 13(4) Règlement de comptes avec la Confédération
+Art. 13(4)
+
+Règlement de comptes avec la Confédération
+Source SILGENEVE PUBLIC, 2
+
+rsGE D 3 80.04: Règlement d’application de diverses dispositions fiscales fédérales (RDDFF)
 En application de l’article 57, alinéa 1, LIA, le département des finances et des ressources humaines (35) adresse
 à la Confédération le relevé des montants d’impôt anticipé qui ont été remboursés par l’office cantonal de l’impôt
 anticipé.
 Art. 14(4) Paiement aux contribuables
 La caisse de l’Etat effectue les remboursements en espèces sur l’ordre de l’office cantonal de l’impôt anticipé.
 Art. 15(4) Commission de recours
-1 Le Tribunal administratif de première instance (29), régi par la loi sur l'organisation judiciaire, du 26 septembre
+1 Le Tribunal administratif de première instance(29), régi par la loi sur l'organisation judiciaire, du 26 septembre
 2010(29), et par la loi de procédure fiscale, du 4 octobre 2001, fonctionne comme commission cantonale de
 recours, au sens de l'article 35, alinéa 2, LIA.(27)
 2 La procédure et les voies de recours sont régies par les articles 54 à 56 LIA et, à titre complémentaire, par la
@@ -162,12 +156,14 @@ Art. 17(4) Remboursements
 L’impôt anticipé excédant les impôts sur lesquels se fait l’imputation est remboursé en espèces.
 
 Chapitre IIA
-Section 1(23)
-
-(23)
 
 Ordonnances fédérales sur les redevances dans le trafic routier
+
+Section 1(23)
+
 Redevance pour le trafic des poids lourds
+
+(23)
 
 (Loi fédérale concernant une redevance sur le trafic des poids lourds liée aux prestations, du 19 décembre 1997
 (ci-après : LRPL), et ordonnance fédérale concernant une redevance sur le trafic des poids lourds liée aux
@@ -188,22 +184,19 @@ application des articles 17A et 17B du présent règlement.
 2 La réclamation est adressée au département, par écrit, sur papier libre, avec indication des motifs et, s’il y a
 lieu, dépôt des pièces justificatives, dans un délai de 30 jours à compter de la remise du bordereau ou de la
 communication de la décision.
-
-Source SILGENEVE PUBLIC, 3
-
-rsGE D 3 80.04: Règlement d’application de diverses dispositions fiscales fédérales ...
 3 Conformément à l’article 23, alinéa 1, LRPL, la décision sur réclamation peut faire l’objet d’un recours auprès
-
 de la Direction générale des douanes dans un délai de 30 jours.
 Art. 17D(30) Poursuite pénale
 Dans les cas où la poursuite et le jugement des infractions visées aux articles 20 et 21, LRPL, incombent au
 canton, le code de procédure pénale suisse, du 5 octobre 2007, et la loi sur l’organisation judiciaire, du
 26 septembre 2010, sont applicables.
 
-Ordonnance fédérale pour l’utilisation des routes nationales
-
 Section 2(23)
 
+Ordonnance fédérale pour l’utilisation des routes nationales
+Source SILGENEVE PUBLIC, 3
+
+rsGE D 3 80.04: Règlement d’application de diverses dispositions fiscales fédérales (RDDFF)
 (Ordonnance fédérale relative à une redevance pour l’utilisation des routes nationales, du 26 octobre 1994, ciaprès : ordonnance fédérale pour l’utilisation des routes nationales)
 Art. 17E(23) Réclamation et recours
 1 Tout contribuable peut formuler une réclamation auprès du département contre les décisions cantonales
@@ -251,8 +244,18 @@ la défense nationale, du 28 février 1941;
 b) arrêté d’application de l’arrêté du Conseil fédéral instituant un impôt anticipé, du 14 janvier 1944;
 c) arrêté concernant l’imputation de la « retenue supplémentaire d’impôt USA », du 17 juin 1952;
 d) arrêté relatif à l’amortissement de stocks obligatoires, du 10 août 1949.
+RSG
 
 Intitulé
+
+D 3 80.04 R d’application de diverses
+dispositions fiscales fédérales
+a. approuvé par le Département fédéral des
+finances et des douanes le 24.09.1959
+Modifications :
+1. n.t. : 5/1-2, 5/4, 6 phr.1, 10/a
+2. a. : chap. III, 23 (ACE)
+3. n.t. : 1, 3
 
 Date
 d'adoption
@@ -260,24 +263,21 @@ d'adoption
 Entrée en
 vigueur
 
-D 3 80.04 R d’application de diverses
-dispositions fiscales fédérales
-
 30.12.1958
 
 01.04.1959
 
-RSG
+30.12.1958
+11.09.1959
+12.01.1960
+
+01.04.1959
+27.09.1959
+27.01.1960
 
 Source SILGENEVE PUBLIC, 4
 
-rsGE D 3 80.04: Règlement d’application de diverses dispositions fiscales fédérales ...
-a. approuvé par le Département fédéral des
-finances et des douanes le 24.09.1959
-Modifications :
-1. n.t. : 5/1-2, 5/4, 6 phr.1, 10/a
-2. a. : chap. III, 23 (ACE)
-3. n.t. : 1, 3
+rsGE D 3 80.04: Règlement d’application de diverses dispositions fiscales fédérales (RDDFF)
 4. n. : chap. III;
 n.t. : chap. II (11-17), 18;
 a. : 19-22
@@ -322,15 +322,10 @@ n.t. : chap. IIA, 17A-17D
 35. n.t. : rectification selon 7C/1, B 2 05 (7/3,
 11, 13, 17A)
 36. n.t. : 6
+37. n.t. : 7
 
-30.12.1958
-11.09.1959
-12.01.1960
 06.12.1966
 
-01.04.1959
-27.09.1959
-27.01.1960
 01.01.1967
 
 29.12.1966
@@ -414,7 +409,9 @@ n.t. : chap. IIA, 17A-17D
 04.09.2018
 
 30.09.2020
+26.04.2023
 
 01.01.2021
+03.05.2023
 
 Source SILGENEVE PUBLIC, 5
