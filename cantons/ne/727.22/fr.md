@@ -1,25 +1,25 @@
 ---
 jurisdiction: "NE"
 number: "727.22"
-title: "Arrêté portant sur la mise à disposition d'un site provisoire pour le séjour des convois nomades suisses"
+title: "Arrêté portant sur la mise à disposition d’un site provisoire pour le séjour des convois nomades suisses"
 lang: "fr"
-version: "2022-05-13"
-source: "https://www.lexfind.ch/tolv/219724/fr"
+version: "2023-05-05"
+source: "https://www.lexfind.ch/tolv/231059/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12528"
 format: "pdf"
 ---
 
 727.22
-2
+3
 mai
-2022
+2023
 
 Arrêté
-portant sur la mise à disposition d'un site provisoire pour
+portant sur la mise à disposition d’un site provisoire pour
 le séjour des convois nomades suisses
 
 État au
-13 mai 2022
+5 mai 2023
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi fédérale sur le commerce itinérant, du 23 mars 20011) ;
@@ -34,7 +34,7 @@ arrête :
 
 But et objet
 
-Article premier 1Le présent arrêté a pour but de mettre à disposition à titre
+Article premier 1Le présent arrêté a pour but de mettre à disposition, à titre
 temporaire, un site provisoire pour le séjour des convois des communautés
 nomades suisses au sens de la LSCN sur une partie du bien-fonds n° 4511 du
 cadastre de Boudry, propriété de l’État de Neuchâtel.
@@ -45,7 +45,7 @@ précité.
 Période
 d’ouverture
 
-Art. 2 1Le site provisoire est ouvert du 13 mai 2022 au 30 septembre 2022. Des
+Art. 2 1Le site provisoire est ouvert du 5 mai 2023 au 30 septembre 2023. Des
 fermetures temporaires peuvent intervenir pour des manifestations particulières.
 2
 
@@ -71,7 +71,7 @@ Art. 5 1Les utilisateurs ou les utilisatrices du site provisoire annoncent au mo
 neuchâteloise, au numéro de téléphone +41 32 889 90 00, les jours ouvrables
 du lundi au vendredi de 09h00 à 12h00 et de 14h00 à 17h00.
 
-FO 2022 No 18
+FO 2023 No 18
 1) RS 943.1
 2) RSN 727.2
 
@@ -182,8 +182,8 @@ Les dispositions du code pénal demeurent par ailleurs réservées.
 Entrée en vigueur
 et publication
 
-Art. 15 1Le présent arrêté entre en vigueur au 13 mai 2022 et a effet jusqu’au
-30 septembre 2022.
+Art. 15 1Le présent arrêté entre en vigueur au 5 mai 2023 et a effet jusqu’au
+30 septembre 2023.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
