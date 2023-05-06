@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IX C/1/1"
 title: "Gesetz zur Entwicklung des Tourismus"
 lang: "de"
-version: "2023-02-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20C/1/1/versions/2404/show_as_json"
+version: "2023-05-07"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20C/1/1/versions/2424/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6820"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz zur Entwicklung des Tourismus \*
 
 (Tourismusentwicklungsgesetz, TEG)
 
-Vom 06.05.2007 (Stand 01.02.2023)
+Vom 06.05.2007 (Stand 07.05.2023)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2007)
 
@@ -54,6 +54,45 @@ Vom 06.05.2007 (Stand 01.02.2023)
 - f. die Aus- und Weiterbildung,
 - g. die Förderung der Zusammenarbeit,
 - h. Institutionen.
+
+# 1a. Förderung einer Tourismusorganisation \*
+
+###### Art. 2a \* Beitrag
+
+<sup>1</sup> Zur Erreichung der Wirkungsziele kann der Kanton an eine Tourismusorganisation im Kanton Glarus einen jährlichen Beitrag ausrichten.
+
+<sup>2</sup> Der Beitrag setzt sich zusammen aus Beiträgen des Kantons und der Gemeinden.
+
+###### Art. 2b \* Voraussetzungen
+
+<sup>1</sup> Der Regierungsrat kann auf Gesuch hin Beiträge ausrichten, sofern die Tourismusorganisation:
+
+- a. ein auf mindestens vier Jahre ausgerichtetes Konzept zur Erreichung der Wirkungsziele dieses Gesetzes einreicht;
+- b. die erforderlichen professionellen Strukturen und fachlichen Fähigkeiten für die effiziente Umsetzung des Konzepts aufweist;
+- c. sich mit eigenerwirtschafteten Mitteln angemessen an der Umsetzung des Konzepts beteiligen kann; und
+- d. einen wesentlichen Anteil der touristischen Leistungsträger vertritt.
+
+<sup>2</sup> Es besteht kein Rechtsanspruch auf die Ausrichtung eines Beitrages.
+
+###### Art. 2c \* Leistungsvereinbarungen
+
+<sup>1</sup> Der Regierungsrat schliesst mit der Tourismusorganisation eine jeweils auf längstens vier Jahre befristete Leistungsvereinbarung ab.
+
+<sup>2</sup> Die Leistungsvereinbarung stellt die effiziente Umsetzung des Konzepts zur Erreichung der Wirkungsziele sowie die zweckbestimmte Mittelverwendung sicher.
+
+<sup>3</sup> Die Leistungsvereinbarung regelt insbesondere:
+
+- a. die Modalitäten der Ausrichtung der Beiträge;
+- b. das Berichtswesen;
+- c. das Controlling.
+
+<sup>4</sup> Die Leistungsvereinbarung ist in geeigneter Weise zu publizieren.
+
+###### Art. 2d \* Zuständigkeit und Verfahren
+
+<sup>1</sup> Die Gelegenheit zur Einreichung von Beitragsgesuchen ist in geeigneter Weise zu publizieren.
+
+<sup>2</sup> Der Regierungsrat regelt das weitere Verfahren und die Zuständigkeiten.
 
 # 2. Allgemeine Bestimmungen zu Finanzhilfen
 
@@ -130,25 +169,21 @@ Vom 06.05.2007 (Stand 01.02.2023)
 
 # 3. Tourismusfonds
 
-###### Art. 10
+###### Art. 10 Zweck und Einlagen \*
 
-<sup>1</sup> Die Beiträge werden aus dem Tourismusfonds erbracht.
+<sup>1</sup> Der Tourismusfonds dient der Finanzierung der Finanzhilfen nach diesem Gesetz. \*
 
-<sup>2</sup> Der Tourismusfonds wird als Spezialfinanzierung gemäss der Gesetzgebung über den Finanzhaushalt[^1] geführt und von der Staatskasse verwaltet.
+<sup>2</sup> Er wird als Spezialfinanzierung gemäss der Gesetzgebung über den Finanzhaushalt geführt und von der Staatskasse verwaltet. \*
 
 <sup>3</sup> Der Landrat kann jeweils bis zu vier Millionen Franken für vier Jahre in den Tourismusfonds einlegen. \*
 
 # 4. Marktbearbeitung
 
-###### Art. 11
+###### Art. 11 Finanzierung \*
 
-<sup>1</sup> Die Gemeinden finanzieren die Marktbearbeitung selber.
+<sup>1</sup> Die Gemeinden und der Kanton finanzieren die Marktbearbeitung. \*
 
-<sup>2</sup> Der Kanton kann die Marktbearbeitung mit Projektbeiträgen unterstützen, wenn
-
-- a. für den ganzen Kanton innovative neue Angebote geschaffen werden,
-- b. eine Tourismusregion vollständig neu positioniert wird,
-- c. gesamtkantonale oder kantonsübergreifende Kooperationen im Marketing realisiert werden.
+<sup>2</sup> … \*
 
 # 5. Kurtaxe und Tourismusförderungsabgabe
 
@@ -211,7 +246,7 @@ Vom 06.05.2007 (Stand 01.02.2023)
 
 <sup>3</sup> Gegen Entscheide über Finanzhilfen ist die Beschwerde an das Verwaltungsgericht ausgeschlossen; vorbehalten bleiben in einem koordinierten Verfahren zu erlassende Verfügungen des Regierungsrates mit unmittelbarem Einfluss auf die raumwirksame Ausgestaltung des Vorhabens sowie Verfügungen betreffend die Rückforderung gewährter Finanzhilfen. \*
 
-<sup>4</sup> Im Übrigen richtet sich der Rechtsschutz wie die Vollstreckung nach dem Gesetz über die Verwaltungsrechtspflege[^2]. \*
+<sup>4</sup> Im Übrigen richtet sich der Rechtsschutz wie die Vollstreckung nach dem Gesetz über die Verwaltungsrechtspflege[^1]. \*
 
 ###### Art. 18 Strafbestimmung
 
@@ -256,6 +291,17 @@ SBE X/4 207
 | 06.05.2018 | 01.07.2018 | Art. 15 Abs. 1 | geändert | SBE 2018 29 |
 | 06.05.2018 | 01.07.2018 | Art. 16 Abs. 1 | geändert | SBE 2018 29 |
 | 01.05.2022 | 01.02.2023 | Art. 13 Abs. 1, a., 1. | geändert | SBE 2023 03 |
+| 07.05.2023 | 07.05.2023 | Titel 1a. | eingefügt | SBE 2023 17 |
+| 07.05.2023 | 07.05.2023 | Art. 2a | eingefügt | SBE 2023 17 |
+| 07.05.2023 | 07.05.2023 | Art. 2b | eingefügt | SBE 2023 17 |
+| 07.05.2023 | 07.05.2023 | Art. 2c | eingefügt | SBE 2023 17 |
+| 07.05.2023 | 07.05.2023 | Art. 2d | eingefügt | SBE 2023 17 |
+| 07.05.2023 | 07.05.2023 | Art. 10 | Sachüberschrift geänd. | SBE 2023 17 |
+| 07.05.2023 | 07.05.2023 | Art. 10 Abs. 1 | geändert | SBE 2023 17 |
+| 07.05.2023 | 07.05.2023 | Art. 10 Abs. 2 | geändert | SBE 2023 17 |
+| 07.05.2023 | 07.05.2023 | Art. 11 | Sachüberschrift geänd. | SBE 2023 17 |
+| 07.05.2023 | 07.05.2023 | Art. 11 Abs. 1 | geändert | SBE 2023 17 |
+| 07.05.2023 | 07.05.2023 | Art. 11 Abs. 2 | aufgehoben | SBE 2023 17 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -270,9 +316,20 @@ SBE X/4 207
 | Art. 2 Abs. 1, d. | 06.05.2018 | 01.07.2018 | geändert | SBE 2018 29 |
 | Art. 2 Abs. 1, e. | 06.05.2018 | 01.07.2018 | geändert | SBE 2018 29 |
 | Art. 2 Abs. 2 | 06.05.2018 | 01.07.2018 | geändert | SBE 2018 29 |
+| Titel 1a. | 07.05.2023 | 07.05.2023 | eingefügt | SBE 2023 17 |
+| Art. 2a | 07.05.2023 | 07.05.2023 | eingefügt | SBE 2023 17 |
+| Art. 2b | 07.05.2023 | 07.05.2023 | eingefügt | SBE 2023 17 |
+| Art. 2c | 07.05.2023 | 07.05.2023 | eingefügt | SBE 2023 17 |
+| Art. 2d | 07.05.2023 | 07.05.2023 | eingefügt | SBE 2023 17 |
 | Art. 5 | 06.05.2018 | 01.07.2018 | Sachüberschrift geänd. | SBE 2018 29 |
 | Art. 5 Abs. 2 | 06.05.2018 | 01.07.2018 | eingefügt | SBE 2018 29 |
+| Art. 10 | 07.05.2023 | 07.05.2023 | Sachüberschrift geänd. | SBE 2023 17 |
+| Art. 10 Abs. 1 | 07.05.2023 | 07.05.2023 | geändert | SBE 2023 17 |
+| Art. 10 Abs. 2 | 07.05.2023 | 07.05.2023 | geändert | SBE 2023 17 |
 | Art. 10 Abs. 3 | 06.05.2018 | 01.07.2018 | geändert | SBE 2018 29 |
+| Art. 11 | 07.05.2023 | 07.05.2023 | Sachüberschrift geänd. | SBE 2023 17 |
+| Art. 11 Abs. 1 | 07.05.2023 | 07.05.2023 | geändert | SBE 2023 17 |
+| Art. 11 Abs. 2 | 07.05.2023 | 07.05.2023 | aufgehoben | SBE 2023 17 |
 | Art. 12 Abs. 1 | 06.05.2018 | 01.07.2018 | geändert | SBE 2018 29 |
 | Art. 12 Abs. 2 | 06.05.2018 | 01.07.2018 | geändert | SBE 2018 29 |
 | Art. 13 Abs. 1, a., 1. | 01.05.2022 | 01.02.2023 | geändert | SBE 2023 03 |
@@ -283,5 +340,4 @@ SBE X/4 207
 | Art. 17 Abs. 3 | 02.05.2010 | 01.07.2011 | geändert | SBE XI/5 382 |
 | Art. 17 Abs. 4 | 04.05.2008 | 01.01.2009 | eingefügt | SBE X/7 520 |
 
-[^1]: GS VI A
-[^2]: GS III G/1
+[^1]: GS III G/1
