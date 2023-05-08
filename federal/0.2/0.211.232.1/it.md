@@ -4,8 +4,8 @@ sr: "0.211.232.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/381"
 title: "Convenzione del 13 gennaio 2000 sulla protezione internazionale degli adulti"
 lang: "it"
-version: "2020-09-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/381/20200904/it/xml/fedlex-data-admin-ch-eli-cc-2009-381-20200904-it-xml-2.xml"
+version: "2023-05-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/381/20230509/it/xml/fedlex-data-admin-ch-eli-cc-2009-381-20230509-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Convenzione<br>sulla protezione internazionale degli adulti
 
-Conclusa all’Aia il 13 gennaio 2000
+Conclusa all’Aia il 13 gennaio 2000<br>Approvata dall’Assemblea federale il 21 dicembre 2007[^1]<br>Ratificata dalla Svizzera con strumento depositato il 27 marzo 2009<br>Entrata in vigore per la Svizzera il 1° luglio 2009
 
-Approvata dall’Assemblea federale il 21 dicembre 2007[^1]
-
-Ratificata dalla Svizzera con strumento depositato il 27 marzo 2009
-
-Entrata in vigore per la Svizzera il 1° luglio 2009
-
-(Stato 4 settembre 2020)
+(Stato 9 maggio 2023)
 
 Gli Stati firmatari della presente Convenzione,
 
@@ -493,22 +487,25 @@ Email: kindesschutz@bj.admin.ch
 
 www.bj.admin.ch > Società > Protezione internazionale degli adulti > Per <br>informazione e domande in materia di protezione internazionale degli adulti siete pregati di rivolgervi alle autorità centrali cantonali
 
-Campo d’applicazione il 4 settembre 2020
+Campo d’applicazione il 9 maggio 2023
 
 | Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Austria* | 9 ottobre | 2013 | 1° febbraio | 2014 |
+| Belgio* | 30 settembre | 2020 | 1° gennaio | 2021 |
 | Ceca, Repubblica* | 18 aprile | 2012 | 1° agosto | 2012 |
 | Cipro | 4 luglio | 2018 | 1° novembre | 2018 |
 | Estonia* | 13 dicembre | 2010 A | 1° novembre | 2011 |
 | Finlandia | 19 novembre | 2010 | 1° marzo | 2011 |
 | Francia* | 18 settembre | 2008 | 1° gennaio | 2009 |
 | Germania* | 3 aprile | 2007 | 1° gennaio | 2009 |
-| Lettonia<sup>*</sup> | 24 novembre | 2017 | 1° marzo | 2018 |
+| Grecia* | 28 luglio | 2022 | 1° novembre | 2022 |
+| Lettonia | 24 novembre | 2017 | 1° marzo | 2018 |
+| Malta* | 8 marzo | 2023 | 1° luglio | 2023 |
 | Monaco | 4 marzo | 2016 | 1° luglio | 2016 |
 | Portogallo | 14 marzo | 2018 | 1° luglio | 2018 |
 | Regno Unito* | 5 novembre | 2003 | 1° gennaio | 2009 |
 | Svizzera | 27 marzo | 2009 | 1° gennaio | 2009 |
-| * Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet della Conferenza dell’Aja: www.hcch.net/ > Français > Instruments > Conventions, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi in inglese possono essere consultati sul sito Internet del Governo Paesi Bassi: www.overheid.nl > English > Treaty Database, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 [^1]: Art. 1 cpv. 1 lett. b del DF del 21 dic. 2007 (RU 2009 3077).

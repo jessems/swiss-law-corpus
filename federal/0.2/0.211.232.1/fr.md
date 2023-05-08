@@ -4,8 +4,8 @@ sr: "0.211.232.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/381"
 title: "Convention du 13 janvier 2000 sur la protection internationale des adultes"
 lang: "fr"
-version: "2020-09-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/381/20200904/fr/xml/fedlex-data-admin-ch-eli-cc-2009-381-20200904-fr-xml-2.xml"
+version: "2023-05-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/381/20230509/fr/xml/fedlex-data-admin-ch-eli-cc-2009-381-20230509-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 27 mars 2009
 
 Entrée en vigueur pour la Suisse le 1<sup>er</sup> juillet 2009
 
-(Etat le 4 septembre 2020)
+(État le 9 mai 2023)
 
 Les États signataires de la présente Convention,
 
@@ -493,22 +493,25 @@ Courriel: kindesschutz@bj.admin.ch
 
 www.bj.admin.ch > Société > Protection internationale des adultes > Cotnact > Pour toutes questions et informations sur la protection des adultes, veuillez contacter les autorités cantonales
 
-Champ d’application le 4 septembre 2020
+Champ d’application le 9 mai 2023
 
 | États parties | Ratification | Ratification Adhésion (A) | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Allemagne* | 3 avril | 2007 | 1<sup>er</sup> janvier | 2009 |
 | Autriche<sup>*</sup> | 9 octobre | 2013 | 1<sup>er</sup> février | 2014 |
+| Belgique* | 30 septembre | 2020 | 1<sup>er</sup> janvier | 2021 |
 | Chypre | 4 juillet | 2018 | 1<sup>er</sup> novembre | 2018 |
 | Estonie<sup>*</sup> | 13 décembre | 2010 A | 1<sup>er</sup> novembre | 2011 |
 | Finlande | 19 novembre | 2010 | 1<sup>er</sup> mars | 2011 |
 | France* | 18 septembre | 2008 | 1<sup>er</sup> janvier | 2009 |
-| Lettonie* | 24 novembre | 2017 | 1<sup>er</sup> mars | 2018 |
+| Grèce* | 28 juillet | 2022 | 1<sup>er</sup> novembre | 2022 |
+| Lettonie | 24 novembre | 2017 | 1<sup>er</sup> mars | 2018 |
+| Malte* | 8 mars | 2023 | 1<sup>er</sup> juillet | 2023 |
 | Monaco | 4 mars | 2016 | 1<sup>er</sup> juillet | 2016 |
 | Portugal | 14 mars | 2018 | 1<sup>er</sup> juillet | 2018 |
 | République tchèque<sup>*</sup> | 18 avril | 2012 | 1<sup>er</sup> août | 2012 |
 | Royaume-Uni* | 5 novembre | 2003 | 1<sup>er</sup> janvier | 2009 |
 | Suisse | 27 mars | 2009 | 1<sup>er</sup> juillet | 2009 |
-| * Réserves et déclarations. Les réserves et déclarations ne sont pas publiées au RO Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de la Conférence de La Haye: www.hcch.net/ > Français > Instruments > Conventions, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| * Réserves et déclarations. Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en anglais peuvent être consultés à l’adresse du site Internet du Gouvernement des Pays-Bas: www.overheid.nl > English > Treaty Database, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 [^1]: Art. 1 al. 1 let. b de l'AF du 21 déc. 2007 (RO 2009 3077).
