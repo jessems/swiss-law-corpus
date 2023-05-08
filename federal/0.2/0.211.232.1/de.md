@@ -4,8 +4,8 @@ sr: "0.211.232.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/381"
 title: "Übereinkommen vom 13. Januar 2000 über den internationalen Schutz von Erwachsenen"
 lang: "de"
-version: "2020-09-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/381/20200904/de/xml/fedlex-data-admin-ch-eli-cc-2009-381-20200904-de-xml-2.xml"
+version: "2023-05-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/381/20230509/de/xml/fedlex-data-admin-ch-eli-cc-2009-381-20230509-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 27. März 2009
 
 In Kraft getreten für die Schweiz am 1. Juli 2009
 
-(Stand am 4. September 2020)
+(Stand am 9. Mai 2023)
 
 Die Unterzeichnerstaaten dieses Übereinkommens,
 
@@ -493,15 +493,18 @@ Email: kindesschutz@bj.admin.ch
 
 www.bj.admin.ch/ > Gesellschaft > Internationaler Erwachsenenschutz > Kontakt > Ansprechpartner für Fragen und Auskünfte im internationalen Erwachsenenschutz sind die kantonalen Zentralbehörden
 
-Geltungsbereich am 4. September 2020
+Geltungsbereich am 9. Mai 2023
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
+| Belgien* | 30. September | 2020 | 1. Januar | 2021 |
 | Deutschland* | 3. April | 2007 | 1. Januar | 2009 |
 | Estland<sup>*</sup> | 13. Dezember | 2010 B | 1. November | 2011 |
 | Finnland | 19. November | 2010 | 1. März | 2011 |
 | Frankreich* | 18. September | 2008 | 1. Januar | 2009 |
-| Lettland* | 24. November | 2017 | 1. März | 2018 |
+| Griechenland* | 28. Juli | 2022 | 1. November | 2022 |
+| Lettland | 24. November | 2017 | 1. März | 2018 |
+| Malta* | 8. März | 2023 | 1. Juli | 2023 |
 | Monaco | 4. März | 2016 | 1. Juli | 2016 |
 | Österreich<sup>*</sup> | 9. Oktober | 2013 | 1. Februar | 2014 |
 | Portugal | 14. März | 2018 | 1. Juli | 2018 |
@@ -509,7 +512,7 @@ Geltungsbereich am 4. September 2020
 | Tschechische Republik<sup>*</sup> | 18. April | 2012 | 1. August | 2012 |
 | Vereinigtes Königreich* | 5. November | 2003 | 1. Januar | 2009 |
 | Zypern | 4. Juli | 2018 | 1. November | 2018 |
-| * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Haager Konferenz: www.hcch.net/ > Français > Instruments > Conventions eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Niederländischen Regierung: www.overheid.nl > English > Treaty Database > Convention on the international protection of adults <br>eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 [^1]: Art. 1 Abs. 1 Bst. b des BB vom 21. Dez. 2007 (AS 2009 3077).
 [^2]: Deutschland (DE), Österreich (AT): Pflegschaft
