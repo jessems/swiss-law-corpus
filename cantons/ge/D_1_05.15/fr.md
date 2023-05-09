@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 05.15"
 title: "Règlement sur l'établissement des états financiers"
 lang: "fr"
-version: "2023-03-08"
-source: "https://www.lexfind.ch/tolv/226947/fr"
+version: "2023-05-10"
+source: "https://www.lexfind.ch/tolv/230255/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31874"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE D 1 05.15: Règlement sur l'établissement des états financiers (REEF)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 8 mars 2023
+Dernières modifications au 10 mai 2023
 
 Règlement sur l'établissement
 des états financiers
@@ -540,6 +540,7 @@ financiers
 39
 40
 41
+42
 
 Dépréciation d'actifs générateurs de trésorerie
 Agriculture
@@ -559,6 +560,7 @@ entités
 Avantages du personnel
 Regroupements d'entreprises dans le secteur public
 Instruments financiers(17)
+Prestations sociales(19)
 
 Annexe III
 N°
@@ -889,6 +891,7 @@ annexe II (ch. 41);
 n.t. : 4/6, 6, 7/c, 14/2 phr. 1, 14/4, 15/1;
 a. : annexe II (ch. 29, 3e colonne)
 18. n. : annexe IV (ch. 12)
+19. n. : annexe II (ch. 42)
 
 11.01.2017
 
@@ -939,6 +942,12 @@ a. : annexe II (ch. 29, 3e colonne)
 15.02.2023
 
 01.03.2023
+03.05.2023
 
 08.03.2023
+10.05.2023
 Source SILGENEVE PUBLIC, 10
+
+rsGE D 1 05.15: Règlement sur l'établissement des états financiers (REEF)
+
+Source SILGENEVE PUBLIC, 11
