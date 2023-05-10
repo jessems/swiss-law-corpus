@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/15"
 title: "Verordnung vom 11. November 2015 über Massnahmen gegenüber der Islamischen Republik Iran"
 lang: "de"
-version: "2022-08-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20220803/de/xml/fedlex-data-admin-ch-eli-cc-2016-15-20220803-de-xml-4.xml"
+version: "2023-05-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20230511/de/xml/fedlex-data-admin-ch-eli-cc-2016-15-20230511-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung <br>über Massnahmen gegenüber der <br>Islamischen Republik Iran
 
-vom 11. November 2015 (Stand am 3. August 2022)
+vom 11. November 2015 (Stand am 11. Mai 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -525,5 +525,5 @@ Anhang 7
 [^29]: SR 946.202.1. Anhang 3 GKV ist auf folgender Internetseite zu finden: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter > Rechtliche Grundlagen und Güterlisten.
 [^30]: Dieser Anhang wird weder in der AS noch in der SR veröffentlicht. Sein Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/435 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^31]: Die Liste ist im Internet unter folgender Adresse abrufbar: www.un.org/en/sc/ > 2231 (2015) > 2231 list.
-[^32]: Dieser Anhang wird weder in der AS noch in der SR veröffentlicht. Sein Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/435 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^32]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2023/227 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^33]: Dieser Anhang wird weder in der AS noch in der SR veröffentlicht. Sein Inhalt kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2022/435 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
