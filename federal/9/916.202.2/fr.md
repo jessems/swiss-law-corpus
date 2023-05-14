@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/825"
 title: "Ordonnance de l'OFEV sur les mesures phytosanitaires au profit de la forêt (OMP-OFEV)"
 short: "OMP-OFEV"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/825/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-825-20220101-fr-xml-3.xml"
+version: "2023-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/825/20230515/fr/xml/fedlex-data-admin-ch-eli-cc-2017-825-20230515-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance de l’OFEV <br>sur les mesures phytosanitaires au profit de la forê
 
 (OMP-OFEV)
 
-du 29 novembre 2017 (Etat le 1<sup>er</sup> janvier 2022)
+du 29 novembre 2017 (État le 15 mai 2023)
 
 L’Office fédéral de l’environnement (OFEV),
 
@@ -62,7 +62,7 @@ Sauf indication contraire dans les annexes 2 à 4 de la présente ordonnance, le
 
 | Union européenne | Suisse |
 |---|---|
-| a. Expressions en français | [tab] |
+| a. Expressions en français |  |
 | [tab]Union européenne / Union | Suisse |
 | [tab]Commission européenne / <br>Commission | Service phytosanitaire fédéral (SPF) |
 | [tab]États membres | Cantons |
@@ -110,6 +110,12 @@ Lorsque la présente ordonnance renvoie à des actes juridiques de l’UE qui eu
 | Annexe V | Annexe 4 OSaVé-DEFR-DETEC |
 | Annexe VI | [tab]Annexe 5 OSaVé-DEFR-DETEC |
 | Annexe VII | [tab]Annexes 6 et 7 OSaVé-DEFR-DETEC |
+| Règlement d’exécution (UE) 2022/2095 de la Commission du 28 octobre 2022 instituant des mesures destinées à prévenir l’introduction, l’établissement et la dissémination d’Anoplophora chinensis (Forster) sur le territoire de l’Union et abrogeant la décision 2012/138/UE, JO L 281 du 31.10.2022, p. 53 |  |
+| Art. 4, al. 1 | Art. 20 OSaVé |
+| Art. 5, al. 5 | Art. 13 et 15 OSaVé |
+| Art. 10, al. 1 | Art. 39, 40, 60 à 64 et 75 à 88 OSaVé |
+| Annexe I, partie A | Art. 8, al. 4, OSaVé |
+| Annexe I, partie B | Art. 8, al. 4, OSaVé |
 
 Annexe 2
 
@@ -118,18 +124,6 @@ Annexe 2
 # Marchandises faisant l’objet d’une dérogation temporaire à l’interdiction d’importation, conditions d’importation et durée de la levée de ladite interdiction
 
 ## 1 …
-
-### 1.2 Annonce d’un envoi d’importation
-
-La date prévue de l’arrivée d’un envoi d’importation des végétaux visés au ch. 1.1, la quantité ainsi que le lieu de débarquement de la marchandise dans l’UE doivent être annoncés au Service phytosanitaire fédéral (SPF) au moins une semaine à l’avance.
-
-### 1.3 Durée de la levée d’interdiction d’importation
-
-La dérogation à l’interdiction d’importation est valable pendant la durée fixée à l’art. 4 de la décision 2002/499/CE.
-
-### 1.4 Disposition particulière
-
-Lorsque les États membressont compétentsen vertu de la décision 2002/499/CE, c’est le SPF qui exerce cette fonction en Suisse.
 
 ## 2. Végétaux de Chamaecyparis Spach, Juniperus L. et Pinus L. originaires du Japon et dont la croissance est inhibée naturellement ou artificiellement
 
@@ -209,11 +203,9 @@ Afin de prévenir l’introduction et la propagation de *Phytophthora ramorum* W
 
 ### 1.2 Dispositions particulières
 
-1.2.1 Les végétaux, les bois et les écorces sensibles conformes dans l’UE aux exigences en matière d’importation au sein de l’UE fixées par la décision 2002/757/CE peuvent également être importés en Suisse.
-
-1.2.2 Le délai fixé à l’art. 6, al. 2, de la décision 2002/757/CE est remplacé par celui fixé par le Service phytosanitaire fédéral (SPF). Ce dernier communique le délai aux cantons de manière appropriée.
-
-1.2.3 Lorsque les États membressont compétentsen vertu des art. 5, 6, al. 2 et 3, 6*a* et 7 de la décision 2002/757/CE, c’est le SPF qui exerce cette fonction en Suisse.
+- 1.2.1 Les végétaux, les bois et les écorces sensibles conformes dans l’UE aux exigences en matière d’importation au sein de l’UE fixées par la décision 2002/757/CE peuvent également être importés en Suisse.
+- 1.2.2 Le délai fixé à l’art. 6, al. 2, de la décision 2002/757/CE est remplacé par celui fixé par le Service phytosanitaire fédéral (SPF). Ce dernier communique le délai aux cantons de manière appropriée.
+- 1.2.3 Lorsque les États membressont compétentsen vertu des art. 5, 6, al. 2 et 3, 6*a* et 7 de la décision 2002/757/CE, c’est le SPF qui exerce cette fonction en Suisse
 
 ## 2 ...
 
@@ -306,13 +298,13 @@ Afin de prévenir l’introduction et la propagation d’organismes de quarantai
 
 ### 2.1 Mesures contre l’introduction et la propagation
 
-Afin de prévenir l’introduction et la propagation d’*Anoplophora chinensis*(Forster), les art. 1 à 8 de la décision d’exécution 2012/138/UE[^17] et les annexes I et II qui y sont mentionnées, ainsi que la norme internationale pour les mesures phytosanitaires (NIMP) n<sup>o</sup> 5[^18] de l’Organisation des Nations Unies pour l’alimentation et l’agriculture (FAO) qui y est mentionnée, s’appliquent en cas de risque phytosanitaire accru.
+Afin de prévenir l’introduction et la propagation d’*Anoplophora chinensis* (Forster), les art. 1 à 14 du règlement d’exécution (UE) 2022/2095[^17] et les annexes I et II qui y sont mentionnées, ainsi que les normes internationales pour les mesures phytosanitaires (NIMP) n<sup>o</sup> 5, 9, 14 et 31 de l’Organisation des Nations Unies pour l’alimentation et l’agriculture (FAO) qui y sont mentionnées, s’appliquent en cas de risque phytosanitaire accru[^18].
 
 ### 2.2 Dispositions particulières
 
-- 2.2.1 Les végétaux spécifiés qui répondent dans l’UE aux exigences en matière d’importation au sein de l’UE fixées par la décision d’exécution 2012/138/UE peuvent également être importés en Suisse.
-- 2.2.2 Les délais fixés par les art. 5 à 7 de la décision d’exécution 2012/138/UE sont remplacés par ceux fixés par le Service phytosanitaire fédéral (SPF). Ce dernier communique les délais aux cantons de manière appropriée.
-- 2.2.3 Lorsque les états membres sont compétents en vertu des art. 3, 5, al. 2, 6, al. 2, 7, al. 1 et 8 de la décision d’exécution 2012/138/UE, c’est le SPF qui exerce cette fonction en Suisse.
+- 2.2.1 Les végétaux spécifiés qui répondent dans l’UE aux exigences en matière d’importation au sein de l’UE fixées par l’art. 10 du règlement d’exécution (UE) 2022/2095 peuvent également être importés en Suisse.
+- 2.2.2 Les délais fixés par les art. 4 et 13 du règlement d’exécution (UE) 2022/2095 sont remplacés par ceux fixés par le Service phytosanitaire fédéral (SPF). Ce dernier communique les délais aux cantons de manière appropriée.
+- 2.2.3 Lorsque les États membres sont compétents en vertu des art. 4, 9, al. 2, et 14 du règlement d’exécution (UE) 2022/2095, c’est le SPF qui exerce cette fonction en Suisse.
 
 ## 3 Bursaphelenchus xylophilus (Steiner et Buhrer) Nickle et al.
 
@@ -330,7 +322,7 @@ Afin de prévenir l’introduction et la propagation de *Bursaphelenchus xylophi
 
 ### 4.1 Mesures contre l’introduction et la propagation
 
-- Afin de prévenir l’introduction et la propagation d’*Anoplophora glabripennis*(Motschulsky), les art. 1 à 9 de la décision d’exécution (UE) 2015/893[^20] et les annexes I à III qui y sont mentionnées s’appliquent en cas de risque phytosanitaire accru.
+Afin de prévenir l’introduction et la propagation d’*Anoplophora glabripennis*(Motschulsky), les art. 1 à 9 de la décision d’exécution (UE) 2015/893[^20] et les annexes I à III qui y sont mentionnées s’appliquent en cas de risque phytosanitaire accru.
 
 ### 4.2 Dispositions particulières
 
@@ -342,27 +334,27 @@ Afin de prévenir l’introduction et la propagation de *Bursaphelenchus xylophi
   - a. il s’agit de bois, y compris le bois qui n’a pas conservé sa surface ronde naturelle, à l’exclusion du matériel d’emballage en bois, et
   - b. ce bois figure dans les désignations des marchandises suivantes:
 
-| Code SH/numéro de tarif douanier | Désignation des marchandises |
+| Code SH/numéro <br>de tarif douanier | Désignation des marchandises |
 |---|---|
 | 4401.1200 | Bois de chauffage, autres que de conifères, en rondins, bûches, ramilles, fagots ou sous formes similaires |
 | 4401.2200 | Bois, autres que de conifères, en plaquettes ou en particules |
-| ex 4401.4000 | Sciures, déchets et débris de bois, non agglomérés sous forme de bûches, briquettes, granulés ou sous formes similaires |
-| ex 4403.1290 | Bois bruts, traités avec une peinture, de la créosote ou d’autres agents de conservation, même écorcés, désaubiérés ou équarris |
-| 4403.9300 | Bois de hêtre (*Fagus* spp.), dont la plus grande dimension de la coupe transversale est égale ou supérieure à 15 cm, même écorcés, désaubiérés ou équarris |
-| 4403.9400 | Autres bois de hêtre (*Fagus* spp.), même écorcés, désaubiérés ou équarris |
-| 4403.9500 | Bois de bouleau (*Betula* spp.), dont la plus grande dimension de la coupe transversale est égale ou supérieure à 15 cm, même écorcés, désaubiérés ou équarris |
-| 4403.9600 | Autres bois de bouleau (*Betula* spp.), même écorcés, désaubiérés ou équarris |
-| 4403.9700 | Bois de peuplier (*Populus* spp.), même écorcés, désaubiérés ou équarris |
-| ex 4403.9900 | Bois bruts autres que de conifères ou bois tropicaux (à l’exception des bois de hêtre [*Fagus* spp.], de peuplier [*Populus* spp.] ou de bouleau [*Betula* spp.]), même écorcés, désaubiérés ou équarris |
-| ex 4404.2000 | Échalas fendus autres que de conifères; pieux et piquets en bois, appointés, non sciés longitudinalement |
+| ex 4401.4900 | Déchets et débris de bois, non agglomérés |
+| ex 4403.12 | Bois bruts, autres que de conifères ou bois tropicaux, traités avec une peinture, de la créosote ou d’autres agents de conservation, même écorcés, désaubiérés ou équarris, |
+| 4403.9300 | Bois de hêtre (*Fagus* spp.) bruts, dont la plus petite dimension de la coupe transversale est égale ou supérieure à 15 cm, même écorcés, désaubiérés ou équarris |
+| 4403.9400 | Autres bois de hêtre (*Fagus* spp.) bruts, même écorcés, désaubiérés ou équarris |
+| 4403.9500 | Bois de bouleau (*Betula* spp.) bruts, dont la plus petite dimension de la coupe transversale est égale ou supérieure à 15 cm, même écorcés, désaubiérés ou équarris |
+| 4403.9600 | Autres bois de bouleau (*Betula* spp.) bruts, même écorcés, désaubiérés ou équarris |
+| 4403.9700 | Bois de peuplier (*Populus* spp.) bruts, même écorcés, désaubiérés ou équarris |
+| ex 4403.9900 | Bois bruts, autres que de conifères ou bois tropicaux (à l’exception des bois de hêtre [*Fagus* spp.], de peuplier [*Populus* spp.] ou de bouleau [*Betula* spp.]), même écorcés, désaubiérés ou équarris |
+| ex 4404.2000 | Échalas fendus, autres que de conifères; pieux et piquets en bois, appointés, non sciés longitudinalement |
 | 4406 | Traverses en bois pour voies ferrées |
-| 4407.9200 | Bois de hêtre (*Fagus* spp.) scié ou désossé longitudinalement, tranché ou déroulé, même raboté, poncé ou collé par assemblage en bout, d’une épaisseur excédant 6 mm |
+| 4407.92 | Bois de hêtre (*Fagus* spp.) scié ou désossé longitudinalement, tranché ou déroulé, même raboté, poncé ou collé par assemblage en bout, d’une épaisseur excédant 6 mm |
 | 4407.93 | Bois d’érable (*Acer* spp.) scié ou désossé longitudinalement, tranché ou déroulé, même raboté, poncé ou collé par assemblage en bout, d’une épaisseur excédant 6 mm |
 | 4407.95 | Bois de frêne (*Fraxinus* spp.) scié ou désossé longitudinalement, tranché ou déroulé, même raboté, poncé ou collé par assemblage en bout, d’une épaisseur excédant 6 mm |
 | 4407.96 | Bois de bouleau (*Betula spp.*) scié ou désossé longitudinalement, tranché ou déroulé, même raboté, poncé ou collé par assemblage en bout, d’une épaisseur excédant 6 mm |
 | 4407.97 | Bois de peuplier (*Populus spp.*) scié ou désossé longitudinalement, tranché ou déroulé, même raboté, poncé ou collé par assemblage en bout, d’une épaisseur excédant 6 mm |
-| ex 4407.99 | Bois, autres que de conifères (à l’exception des bois de hêtre [*Fagus* spp.], d’érable [*Acer*spp*.*], de frêne [*Fraxinus*spp*.*], de bouleau [*Betula* spp.] ou de peuplier [*Populus*spp.]), scié ou désossé longitudinalement, tranché ou déroulé, même raboté, poncé ou collé par assemblage en bout, d’une épaisseur excédant 6 mm |
-| 9406.1000 | Contructions préfabriquées en bois |
+| ex 4407.99 | Bois, autres que de conifères (à l’exception des bois de hêtre [*Fagus* spp.], d’érable [*Acer*spp*.*], de frêne [*Fraxinus*spp*.*], de bouleau [*Betula* spp.] ou de peuplier [*Populus*spp.]), sciés ou désossés longitudinalement, tranchés ou déroulés, même rabotés, poncés ou collés par assemblage en bout, d’une épaisseur excédant 6 mm |
+| 9406.1000 | Constructions préfabriquées en bois |
 
 ## 5 Fusarium circinatum Nirenberg & O’Donnell
 
@@ -401,8 +393,8 @@ La dérogation aux conditions spécifiques d’importation est valable pendant l
 [^14]: Décision 2002/757/CE de la Commission du 19 septembre 2002 relative à des mesures provisoires d’urgence en matière phytosanitaire visant à empêcher l’introduction et la propagation dans la Communauté de Phytophthora ramorum Werres, De Cock & Man in ’t Veld sp. nov., JO L 252 du 20.9.2002, p. 37; modifiée en dernier lieu par la décision d’exécution 2016/1967/UE, JO L 303 du 10.11.2016, p. 21.
 [^15]: RS 916.201
 [^16]: Règlement d’exécution (UE) 2021/127 de la Commission du 3 février 2021 fixant les exigences relatives à l’introduction sur le territoire de l’Union de matériaux d’emballage en bois destinés au transport de certaines marchandises originaires de certains pays tiers et aux contrôles phytosanitaires sur ces matériaux, et abrogeant la décision d’exécution (UE) 2018/1137, version du JO L 40 du 4.2.2021, p. 3.
-[^17]: Décision d’exécution 2012/138/UE de la Commission du 1er mars 2012 relative à des mesures d’urgence destinées à éviter l’introduction et la propagation d’Anoplophora chinensis (Forster) dans l’Union, JO L 64 du 3.3.2012, p. 38; modifiée en dernier lieu par la décision d’exécution 2014/356/UE, JO L 175 du 14.6.2014, p. 38.
-[^18]: La norme NIMP no 5 «Glossaire des termes phytosanitaires» (version du 29.5.2017) peut être consultée gratuitement sous www.ippc.int > Activités de base > Normes et mise en œuvre > Standard Setting > Adopted Standards > ISPM 05 Glossaire des termes phytosanitaires > Fr.
+[^17]: Règlement d’exécution (UE) 2022/2095 de la Commission du 28 octobre 2022 instituant des mesures destinées à prévenir l’introduction, l’établissement et la dissémination d’Anoplophora chinensis (Forster) sur le territoire de l’Union et abrogeant la décision 2012/138/UE, JO L 281 du 31.10.2022, p. 53
+[^18]: Les NIMP no 5 « Glossaire des termes phytosanitaires » (version du 6.2.2023), no 9 « Directives pour les programmes d’éradication des organismes nuisibles » (version du 13.7.2021), no 14 « L’utilisation de mesures intégrées dans une approche systémique de gestion du risque phytosanitaire » (version du 13.7.2021) et no 31 «Méthodes d’échantillonnage des envois» (version du 13.7.2021) peuvent être consultées gratuitement sous www.ippc.int/fr > Normes.
 [^19]: Décision d’exécution 2012/535/UE du 26 septembre 2012 relative aux mesures d’urgence destinées à prévenir la propagation, dans l’Union, de Bursaphelenchus xylophilus (Steiner et Buhrer) Nickle et al. (nématode du pin), JO L 266 du 2.10.2012, p. 42; modifiée en dernier lieu par la décision d’exécution (UE) 2018/618, JO L 102 du 23.4.2018, p. 17.
 [^20]: Décision d’exécution (UE) 2015/893 de la Commission du 9 juin 2015 relative à des mesures destinées à éviter l’introduction et la propagation d’Anoplophora glabripennis (Motschulsky) dans l’Union, version du JO L 146 du 11.6.2015, p. 16.
 [^21]: Décision d’exécution (UE) 2019/2032 de la Commission du 26 novembre 2019 établissant des mesures destinées à prévenir l’introduction et la propagation dans l’Union de Fusarium circinatum Nirenberg & O’Donnell (anciennement Gibberella circinata) et abrogeant la décision 2007/433/CE, version du JO L 313 du 4.12.2019, p. 94.

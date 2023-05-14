@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/825"
 title: "Ordinanza dell'UFAM concernente le misure fitosanitarie per le foreste (OMF-UFAM)"
 short: "OMF-UFAM"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/825/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2017-825-20220101-it-xml-3.xml"
+version: "2023-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/825/20230515/it/xml/fedlex-data-admin-ch-eli-cc-2017-825-20230515-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza dell’UFAM <br>concernente le misure fitosanitarie per le foreste
 
 (OMF-UFAM)
 
-del 29 novembre 2017 (Stato 1° gennaio 2022)
+del 29 novembre 2017 (Stato 15 maggio 2023)
 
 L’Ufficio federale dell’ambiente (UFAM),
 
@@ -70,14 +70,12 @@ Salvo disposizioni contrarie negli allegati 2–4, le espressioni qui appresso d
 | Stati terzi | Stati terzi secondo l’art. 2 lett. k OSalV |
 | Introduzione nel territorio della Comunità | Importazione in Svizzera da uno Stato terzo |
 | Zona infestata | Focolaio d’infestazione |
-| b. Espressioni in francese | [tab] |
+| b. Espressioni in francese |  |
 | [tab]Union européenne / Union | Suisse |
 | [tab]Commission européenne / <br>Commission | Service phytosanitaire fédéral (SPF) |
 | [tab]États membres | Cantons |
 | [tab]Importation dans l’Union / <br>la Communauté | Importation en provenance d’un État tiers |
 | [tab]Zone contaminée | Foyer d’infestation |
-| [tab] |  |
-| [tab] |  |
 | c. Espressioni in francese |  |
 | Union européenne / Union | Suisse |
 | Commission européenne / Commission | Service phytosanitaire fédéral (SPF) |
@@ -109,6 +107,12 @@ Se la presente ordinanza rimanda ad atti normativi dell’UE che, a loro volta, 
 | All. V | All. 4 OSalV-DEFR-DATEC |
 | All. VI | [tab]All. 5 OSalV-DEFR-DATEC |
 | All. VII | [tab]All. 6 e 7 OSalV-DEFR-DATEC |
+| Regolamento di esecuzione (UE) 2022/2095 della Commissione, del 28 ottobre 2022, che stabilisce misure per prevenire l’introduzione, l’insediamento e la diffusione nel territorio dell’Unione di *Anoplophora chinensis* (Forster) e che abroga la decisione 2012/138/UE, GU L 281 del 31.10.2022, pag. 53. |  |
+| Art. 4 par. 1 | Art. 20 OSalV |
+| Art. 5 par. 5 | Art. 13 e 15 OSalV |
+| Art. 10 par. 1 | Art. 39, 40, 60–64 e 75–88 OSalV |
+| All. I parte A | Art. 8 cpv. 4 OSalV |
+| All. I parte B | Art. 8 cpv. 4 OSalV |
 
 Allegato 2
 
@@ -293,13 +297,13 @@ Per prevenire l’introduzione e la diffusione di organismi da quarantena di cui
 
 ### 2.1 Misure volte a impedire l’introduzione e la diffusione
 
-Per prevenire l’introduzione e la diffusione di *Anoplophora chinensis* (Forster), in caso di rischio fitosanitario elevato si applicano gli articoli 1–8 della decisione di esecuzione 2012/138/UE[^17] e gli allegati I e II ivi menzionati nonché la norma internazionale per le misure fitosanitarie (ISPM) n. 5[^18] dell’Organizzazione delle Nazioni Unite per l’alimentazione e l’agricoltura (FAO) ivi menzionata.
+Per prevenire l’introduzione e la diffusione di *Anoplophora chinensis* (Forster), in caso di rischio fitosanitario elevato si applicano gli articoli 1–14 del regolamento di esecuzione (UE) 2022/2095[^17] e gli allegati I e II ivi menzionati nonché le norme internazionali per le misure fitosanitarie (ISPM) numero 5, 9, 14 e 31 dell’Organizzazione delle Nazioni Unite per l’alimentazione e l’agricoltura (FAO) ivi menzionate[^18].
 
 ### 2.2 Disposizioni speciali
 
-- 2.2.1 I vegetali specificati che soddisfano i requisiti per il trasporto all’interno dell’UE stabiliti dalla decisione di esecuzione 2012/138/UE possono essere introdotte anche in Svizzera.
-- 2.2.2 Invece dei termini stabiliti agli articoli 5–7 della decisione di esecuzione 2012/138/UE, si applicano i termini stabiliti dal SFF. Il SFF comunica i termini ai Cantoni in forma adeguata.
-- 2.2.3 Laddove, conformemente agli articoli 3, 5 capoverso 2, 6 capoverso 2, 7 capoverso 1 e 8 della decisione di esecuzione 2012/138/UE, la competenza spetta agli Stati membri, in Svizzera è competente il SFF.
+- 2.2.1 I vegetali specificati che soddisfano i requisiti per il trasporto all’interno dell’UE stabiliti dall’articolo 10 del regolamento di esecuzione (UE) 2022/2095 possono essere introdotti anche in Svizzera.
+- 2.2.2 Invece dei termini stabiliti agli articoli 4 e 13 del regolamento di esecuzione (UE) 2022/2095, si applicano i termini stabiliti dal SFF. Il SFF comunica i termini ai Cantoni in forma adeguata.
+- 2.2.3 Laddove, conformemente agli articoli 4, 9 capoverso 2 e 14 del regolamento di esecuzione (UE) 2022/2095, la competenza spetta agli Stati membri, in Svizzera è competente il SFF.
 
 ## 3 Bursaphelenchus xylophilus (Steiner et Buhrer) Nickle et al.
 
@@ -333,22 +337,22 @@ Per prevenire l’introduzione e la diffusione di *Anoplophora glabripennis* (Mo
 |---|---|
 | 4401.1200 | Legna da ardere, diversa da quella di conifere, in tondelli, ceppi, ramaglie, fascine o in forme simili |
 | 4401.2200 | Legno, diverso da quello di conifere, in piccole placche o in particelle |
-| ex 4401.4000 | Avanzi e cascami di legno (diversi dalla segatura), non agglomerati in forma di ceppi, mattonelle, palline o in forme simili |
-| ex 4403.1290 | Legno grezzo trattato con tinte, creosoto o altri agenti di conservazione, anche scortecciato, privato dell’alburno o squadrato |
-| 4403.9300 | Legno di faggio (*Fagus* spp.), la cui dimensione massima della sezione trasversale è uguale o superiore a 15 cm, anche scortecciato, privato dell’alburno o squadrato |
-| 4403.9400 | Legno di faggio (*Fagus* spp.), altri, anche scortecciato, privato dell’alburno o squadrato |
-| 4403.9500 | Legno di betulla (*Betula* spp.), la cui dimensione massima della sezione trasversale è uguale o superiore a 15 cm, anche scortecciato, privato dell’alburno o squadrato |
-| 4403.9600 | Legno di betulla (*Betula* spp.), altri, anche scortecciato, privato dell’alburno o squadrato |
-| 4403.9700 | Legno di pioppo (*Populus* spp.), anche scortecciato, privato dell’alburno o squadrato |
-| ex 4403.9900 | Legno diverso da quello di conifere o tropicale (diverso dal faggio (*Fagus* spp.), dal pioppo (*Populus* spp.) o dalla betulla (*Betula* spp.), grezzo, anche scortecciato, privato dell’alburno o squadrato |
+| ex 4401.4900 | Avanzi e cascami di legno, non agglomerati |
+| ex 4403.12 | Legno grezzo trattato con una tinta, con creosoto o altri agenti di conservazione, anche scortecciato, privato dell’alburno o squadrato, diverso da quello di conifere o di legni tropicali |
+| 4403.9300 | Legno di faggio (*Fagus* spp.) grezzo, la cui dimensione minima della sezione trasversale è uguale o superiore a 15 cm, anche scortecciato, privato dell’alburno o squadrato |
+| 4403.9400 | Legno di faggio (*Fagus* spp.) grezzo, altri, anche scortecciato, privato dell’alburno o squadrato |
+| 4403.9500 | Legno di betulla (*Betula* spp.) grezzo, la cui dimensione minima della sezione trasversale è uguale o superiore a 15 cm, anche scortecciato, privato dell’alburno o squadrato |
+| 4403.9600 | Legno di betulla (*Betula* spp.) grezzo, altri, anche scortecciato, privato dell’alburno o squadrato |
+| 4403.9700 | Legno di pioppo (*Populus* spp.) grezzo, anche scortecciato, privato dell’alburno o squadrato |
+| ex 4403.9900 | Legno diverso da quello di conifere o di legni tropicali (escluso quello di faggio [*Fagus* spp.], pioppo [*Populus* spp.] o betulla [*Betula* spp.]), grezzo, anche scortecciato, privato dell’alburno o squadrato |
 | ex 4404.2000 | Pali spaccati; pioli e picchetti di legno diverso da quello di conifere, appuntiti, non segati per il lungo |
 | 4406 | Traverse di legno per strade ferrate |
-| 4407.9200 | Legno di faggio (*Fagus* spp.) segato per il lungo o privo di sciaveri, tranciato o sfogliato, anche piallato, levigato o incollato con giunture di testa, di spessore eccedente 6 mm |
+| 4407.92 | Legno di faggio (*Fagus* spp.) segato per il lungo o privo di sciaveri, tranciato o sfogliato, anche piallato, levigato o incollato con giunture di testa, di spessore eccedente 6 mm |
 | 4407.93 | Legno di acero (*Acer* spp.) segato per il lungo o privo di sciaveri, tranciato o sfogliato, anche piallato, levigato o incollato con giunture di testa, di spessore eccedente 6 mm |
 | 4407.95 | Legno di frassino (*Fraxinus* spp.) segato per il lungo o privo di sciaveri, tranciato o sfogliato, anche piallato, levigato o incollato con giunture di testa, di spessore eccedente 6 mm |
 | 4407.96 | Legno di betulla (*Betula* spp.) segato per il lungo o privo di sciaveri, tranciato o sfogliato, anche piallato, levigato o incollato con giunture di testa, di spessore eccedente 6 mm |
 | 4407.97 | Legno di pioppo (*Populus* spp.) segato per il lungo o privo di sciaveri, tranciato o sfogliato, anche piallato, levigato o incollato con giunture di testa, di spessore eccedente 6 mm |
-| ex 4407 99 | Legno diverso da quello di conifere (diverso dal faggio (*Fagus* spp.), dall’acero (*Acer* spp.), dal frassino (*Fraxinus* spp.), dalla betulla (*Betula* spp.) o dal pioppo (*Populus* spp.), segato per il lungo o privo di sciaveri, tranciato o sfogliato, anche piallato, levigato o incollato con giunture di testa, di spessore eccedente 6 mm |
+| ex 4407.99 | Legno diverso da quello di conifere (escluso quello di faggio [*Fagus* spp.], acero [*Acer* spp.], frassino [*Fraxinus* spp.], betulla [*Betula* spp.] o pioppo [*Populus* spp.]), segato per il lungo o privo di sciaveri, tranciato o sfogliato, anche piallato, levigato o incollato con giunture di testa, di spessore eccedente 6 mm |
 | 9406.1000 | Costruzioni prefabbricate di legno |
 
 ## 5 Fusarium circinatum Nirenberg & O’Donnell
@@ -388,8 +392,8 @@ La deroga alle condizioni specifiche per l’importazione si applica durante il 
 [^14]: Decisione 2002/757/CE della Commissione, del 19 settembre 2002, relativa a misure fitosanitarie provvisorie di emergenza volte ad impedire l’introduzione e la propagazione nella Comunità di Phytophthora ramorum Werres, De Cock & Man in ’t Veld sp. nov., GU L 252, del 20.9.2002, modificata da ultimo dalla decisione 2016/1967/UE, GU L 303, del 10.11.2016, pag. 21.
 [^15]: RS 916.201
 [^16]: Regolamento di esecuzione (UE) 2021/127 della Commissione, del 3 febbraio 2021, che stabilisce le prescrizioni per l’introduzione nel territorio dell’Unione di materiale da imballaggio in legno per il trasporto di determinati prodotti originari di alcuni paesi terzi e per i controlli fitosanitari effettuati su tale materiale, e che abroga la decisione di esecuzione (UE) 2018/1137, versione secondo GU L 40 del 4.2.2021, pag. 3.
-[^17]: Decisione di esecuzione 2012/138/UE della Commissione, del 1° marzo 2012, relativa alle misure d’emergenza per impedire l’introduzione e la diffusione nell’Unione di Anoplophora chinensis (Forster), GU L 64 del 3.3.2012, modificata da ultimo dalla decisione 2014/356/UE, GU L 175 del 14.6.2014, pag. 38.
-[^18]: L’ISPM n. 5 «Glossary of Phytosanitary Terms» (edizione del 29.05.2017) può essere scaricato gratuitamente dal sito www.ippc.int > Core Activities > Standard & Implementation > Standard Setting > Adopted Standards.
+[^17]: Regolamento di esecuzione (UE) 2022/2095 della Commissione, del 28 ottobre 2022, che stabilisce misure per prevenire l’introduzione, l’insediamento e la diffusione nel territorio dell’Unione di Anoplophora chinensis (Forster) e che abroga la decisione 2012/138/UE, versione della GU L 281 del 31.10.2022, pag. 53.
+[^18]: Le norme ISPM n. 5 «Glossary of phytosanitary terms» (versione del 6.2.2023), n. 9 «Guidelines for pest eradication programmes» (versione del 13.7.2021), n. 14 «The use of integrated measures in a systems approach for pest risk management» (versione del 13.7.2021) e n. 31 «Methodologies for sampling of consignments» (versione del 13.7.2021) possono essere consultate gratuitamente sul sito www.ippc.int > Standards.
 [^19]: Decisione di esecuzione 2012/535/UE della Commissione, del 26 settembre 2012, relativa a misure urgenti di prevenzione della propagazione nell’Unione di Bursaphelenchus xylophilus (Steiner e Buhrer) Nickle et al. (nematode del pino), GU L 266, del 2.10.2012, pag. 42, modificata da ultimo dalla decisione di esecuzione (UE) 2018/618, GU L 102 del 23.4.2018, pag. 17.
 [^20]: Decisione di esecuzione (UE) 2015/893 della Commissione, del 9 giugno 2015, relativa alle misure atte a impedire l’introduzione e la diffusione nell’Unione di Anoplophora glabripennis (Motschulsky); versione secondo la GU L 146 dell’11.6.2015, pag. 16.
 [^21]: Decisione di esecuzione (UE) 2019/2032 della Commissione, del 26 novembre 2019, che stabilisce misure per impedire l’introduzione e la diffusione nell’Unione del Fusarium circinatum Nirenberg & O’Donnell (precedentemente Gibberella circinata) e che abroga la decisione 2007/433/CE, versione secondo GU L 313 del 4.12.2019, pag. 94.
