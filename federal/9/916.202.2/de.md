@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/825"
 title: "Verordnung des BAFU vom 29. November 2017 über phytosanitäre Massnahmen für den Wald (VpM-BAFU)"
 short: "VpM-BAFU"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/825/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2017-825-20220101-de-xml-3.xml"
+version: "2023-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/825/20230515/de/xml/fedlex-data-admin-ch-eli-cc-2017-825-20230515-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des BAFU <br>über phytosanitäre Massnahmen für den Wald
 
 (VpM-BAFU)
 
-vom 29. November 2017 (Stand am 1. Januar 2022)
+vom 29. November 2017 (Stand am 15. Mai 2023)
 
 Das Bundesamt für Umwelt (BAFU),
 
@@ -71,7 +71,7 @@ Soweit die Anhänge 2–4 nichts anderes bestimmen, entsprechen sich die nachste
 | Befallszone | Befallsherd |
 | Ausrottung | Tilgung |
 | Kahlschlagzone | Fokuszone |
-| b. Französische Ausdrücke | [tab] |
+| b. Französische Ausdrücke |  |
 | [tab]Union européenne / Union | Suisse |
 | [tab]Commission européenne / <br>Commission | Service phytosanitaire fédéral (SPF) |
 | [tab]États membres | Cantons |
@@ -110,6 +110,12 @@ Wird in dieser Verordnung auf EU-Rechtsakte verwiesen, die ihrerseits auf andere
 | Anh. V | Anh. 4 PGesV-WBF-UVEK |
 | Anh. VI | [tab]Anh. 5 PGesV-WBF-UVEK |
 | Anh. VII | [tab]Anh. 6 und 7 PGesV-WBF-UVEK |
+| Durchführungsverordnung (EU) 2022/2095 der Kommission vom 28. Oktober 2022 zur Einführung von Maßnahmen zum Schutz der Union gegen die Einschleppung, Etablierung und Ausbreitung von *Anoplophora chinensis* (Forster) und zur Aufhebung des Beschlusses 2012/138/EU, ABl. L 281 vom 31.10.2022, S. 53. |  |
+| Art. 4 Abs. 1 | Art. 20 PGesV |
+| Art. 5 Abs. 5 | Art. 13 und 15 PGesV |
+| Art. 10 Abs. 1 | Art. 39, 40, 60–64 und 75–88 PGesV |
+| Anh. I Teil A | Art. 8 Abs. 4 PGesV |
+| Anh. I Teil B | Art. 8 Abs. 4 PGesV |
 
 Anhang 2
 
@@ -292,13 +298,13 @@ Zum Schutz gegen die Einschleppung und Ausbreitung von Quarantäneorganismen nac
 
 ### 2.1 Massnahmen gegen die Einschleppung und Ausbreitung
 
-Zum Schutz gegen die Einschleppung und Ausbreitung von *Anoplophora chinensis* (Forster) gelten bei erhöhtem phytosanitärem Risiko die Artikel 1–8 des Durchführungsbeschlusses 2012/138/EU[^17] und die darin genannten Anhänge I und II sowie der darin genannte Internationale Standard für Pflanzenschutzmassnahmen Nr. 5 der Ernährungs- und Landwirtschaftsorganisation der UNO (FAO) (ISPM Nr. 5)[^18].
+Zum Schutz gegen die Einschleppung und Ausbreitung von *Anoplophora chinensis* (Forster) gelten bei erhöhtem phytosanitärem Risiko die Artikel 1–14 der Durchführungsverordnung (EU) 2022/2095[^17] sowie die darin genannten Anhänge I und II und die darin genannten Internationalen Standards für Pflanzenschutzmassnahmen (ISPM) Nrn. 5, 9, 14 und 31 der Ernährungs- und Landwirtschaftsorganisation der UNO (FAO)[^18].
 
 ### 2.2 Besondere Bestimmungen
 
-- 2.2.1 Spezifizierte Pflanzen, die in der EU die Anforderungen an die Verbringung innerhalb der EU gemäss dem Durchführungsbeschluss 2012/138/EU erfüllen, dürfen auch in die Schweiz eingeführt werden.
-- 2.2.2 Anstelle der Fristen nach den Artikeln 5–7 des Durchführungsbeschlusses 2012/138/EU gelten die vom EPSD festgelegten Fristen. Dieser gibt die Fristen den Kantonen in geeigneter Form bekannt.
-- 2.2.3 Wo gemäss den Artikeln 3, 5 Absatz 2, 6 Absatz 2, 7 Absatz 1 und 8 des Durchführungsbeschlusses 2012/138/EU die Zuständigkeit bei den Mitgliedstaaten liegt, ist in der Schweiz der EPSD zuständig.
+- 2.2.1 Spezifizierte Pflanzen, die in der EU die Anforderungen an die Verbringung innerhalb der EU gemäss Artikel 10 der Durchführungsverordnung (EU) 2022/2095 erfüllen, dürfen auch in die Schweiz eingeführt werden.
+- 2.2.2 Anstelle der Fristen nach den Artikeln 4 und 13 der Durchführungsverordnung (EU) 2022/2095 gelten die vom EPSD festgelegten Fristen. Dieser gibt die Fristen den Kantonen in geeigneter Form bekannt.
+- 2.2.3 Wo gemäss den Artikeln 4, 9 Absatz 2 und 14 der Durchführungsverordnung (EU) 2022/2095 die Zuständigkeit bei den Mitgliedstaaten liegt, ist in der Schweiz der EPSD zuständig.
 
 ## 3 Bursaphelenchus xylophilus (Steiner et Buhrer) Nickle et al.
 
@@ -330,24 +336,24 @@ Zum Schutz gegen die Einschleppung und Ausbreitung von *Anoplophora glabripennis
 
 | HS-Code/Zolltarifnummer | Warenbezeichnung |
 |---|---|
-| 4401.1200 | Brennholz aus anderem als Nadelholz, in Form von Rundlingen, Scheiten, Zweigen, Reisigbündeln oder ähnlichen Formen |
-| 4401.2200 | Holz von anderen als Nadelbäumen, in Form von Plättchen oder Schnitzeln |
-| ex 4401.4000 | Holzabfälle und Holzausschuss (ausser Sägespänen), nicht zu Pellets, Briketts, Scheiten oder ähnlichen Formen zusammengepresst |
-| ex 4403.1290 | Rohholz, mit Farbe, Beize, Kreosot oder anderen Konservierungsmitteln behandelt, auch entrindet, entsplintet oder zwei- oder vierseitig behauen |
-| 4403.9300 | Buchenholz (*Fagus* spp.), mit einer grössten Querschnittdimension von 15 cm oder mehr, auch entrindet, entsplintet oder zwei- oder vierseitig behauen |
-| 4403.9400 | Anderes Buchenholz (*Fagus* spp.), auch entrindet, entsplintet oder zwei- oder vierseitig behauen |
-| 4403.9500 | Birkenholz (*Betula* spp.), mit einer grössten Querschnittdimension von 15 cm oder mehr, auch entrindet, entsplintet oder zwei- oder vierseitig behauen |
-| 4403.9600 | Anderes Birkenholz (*Betula* spp.), auch entrindet, entsplintet oder zwei- oder vierseitig behauen |
-| 4403.9700 | Pappelholz (*Populus* spp.), auch entrindet, entsplintet oder zwei- oder vierseitig behauen |
-| ex 4403.9900 | Anderes Rohholz als Nadelholz oder tropische Hölzer, (ausgenommen Buche (*Fagus* spp.), Pappel (*Populus* spp.) oder Birke (*Betula* spp.)) auch entrindet, vom Splint befreit oder zwei- oder vierseitig grob zugerichtet |
-| ex 4404.2000 | Von anderen als Nadelbäumen stammende Holzpfähle, gespalten; Pfähle und Pflöcke aus Holz, gespitzt, nicht in der Längsrichtung gesägt |
+| 4401.1200 | Brennholz, in Form von Rundlingen, Scheiten, Zweigen, Reisigbündeln oder ähnlichen Formen, aus anderem als Nadelholz |
+| 4401.2200 | Holz, in Form von Plättchen oder Schnitzeln, aus anderem als Nadelholz |
+| ex 4401.4900 | Holzabfälle und Holzausschuss, nicht agglomeriert |
+| ex 4403.12 | Rohholz, mit Farbe, Beize, Kreosot oder anderen Konservierungsmitteln behandelt, auch entrindet, entsplintet oder zwei- oder vierseitig behauen, anderes als Nadelholz oder als tropische Hölzer |
+| 4403.9300 | Buchenholz (*Fagus* spp.), roh, mit einer kleinsten Querschnittdimension von 15 cm oder mehr, auch entrindet, entsplintet oder zwei- oder vierseitig behauen |
+| 4403.9400 | Anderes Buchenholz (*Fagus* spp.), roh, auch entrindet, entsplintet oder zwei- oder vierseitig behauen |
+| 4403.9500 | Birkenholz (*Betula* spp.), roh, mit einer kleinsten Querschnittdimension von 15 cm oder mehr, auch entrindet, entsplintet oder zwei- oder vierseitig behauen |
+| 4403.9600 | Anderes Birkenholz (*Betula* spp.), roh, auch entrindet, entsplintet oder zwei- oder vierseitig behauen |
+| 4403.9700 | Pappelholz (*Populus* spp.), roh, auch entrindet, entsplintet oder zwei- oder vierseitig behauen |
+| ex 4403.9900 | Rohholz, auch entrindet, entsplintet oder zwei- oder vierseitig behauen, anderes als Nadelholz oder als tropische Hölzer (ausgenommen Buche [*Fagus* spp.], Pappel [*Populus* spp.] oder Birke [*Betula* spp.]) |
+| ex 4404.2000 | Holzpfähle, gespalten, Pfähle und Pflöcke, gespitzt, nicht in der Längsrichtung gesägt, aus anderem als Nadelholz |
 | 4406 | Bahnschwellen aus Holz |
-| 4407.9200 | Buchenholz (*Fagus* spp.) in der Längsrichtung gesägt oder gesäumt, gemessert oder geschält, auch gehobelt, geschliffen oder durch verleimen zusammengesetzt, mit einer Dicke von mehr als 6 mm |
-| 4407.93 | Ahornholz (*Acer* spp.), in der Längsrichtung gesägt oder gesäumt, gemessert oder geschält, auch gehobelt, geschliffen oder durch verleimen zusammengesetzt, mit einer Dicke von mehr als 6 mm |
-| 4407.95 | Eschenholz (*Fraxinus* spp.), in der Längsrichtung gesägt oder gesäumt, gemessert oder geschält, auch gehobelt, geschliffen oder durch verleimen zusammengesetzt, mit einer Dicke von mehr als 6 mm |
-| 4407.96 | Birkenholz (*Betula* spp.), in der Längsrichtung gesägt oder gesäumt, gemessert oder geschält, auch gehobelt, geschliffen oder durch verleimen zusammengesetzt, mit einer Dicke von mehr als 6 mm |
-| 4407.97 | Pappelholz (*Populus* spp.), in der Längsrichtung gesägt oder gesäumt, gemessert oder geschält, auch gehobelt, geschliffen oder durch verleimen zusammengesetzt, mit einer Dicke von mehr als 6 mm |
-| ex 4407 99 | Holz, anderes als Nadelholz, (ausgenommen Buche (*Fagus* spp.), Ahorn (*Acer* spp.), Esche (*Fraxinus* spp.), Birke (*Betula* spp.) oder Pappelholz (*Populus* spp.)), in der Längsrichtung gesägt oder gesäumt, gemessert oder geschält, auch gehobelt, geschliffen oder durch verleimen zusammengesetzt, mit einer Dicke von mehr als 6 mm |
+| 4407.92 | Buchenholz (*Fagus* spp.), in der Längsrichtung gesägt oder gesäumt, gemessert oder geschält, auch gehobelt, geschliffen oder durch Verleimen zusammengesetzt, mit einer Dicke von mehr als 6 mm |
+| 4407.93 | Ahornholz (*Acer* spp.), in der Längsrichtung gesägt oder gesäumt, gemessert oder geschält, auch gehobelt, geschliffen oder durch Verleimen zusammengesetzt, mit einer Dicke von mehr als 6 mm |
+| 4407.95 | Eschenholz (*Fraxinus* spp.), in der Längsrichtung gesägt oder gesäumt, gemessert oder geschält, auch gehobelt, geschliffen oder durch Verleimen zusammengesetzt, mit einer Dicke von mehr als 6 mm |
+| 4407.96 | Birkenholz (*Betula* spp.), in der Längsrichtung gesägt oder gesäumt, gemessert oder geschält, auch gehobelt, geschliffen oder durch Verleimen zusammengesetzt, mit einer Dicke von mehr als 6 mm |
+| 4407.97 | Pappelholz (*Populus* spp.), in der Längsrichtung gesägt oder gesäumt, gemessert oder geschält, auch gehobelt, geschliffen oder durch Verleimen zusammengesetzt, mit einer Dicke von mehr als 6 mm |
+| ex 4407.99 | Holz, in der Längsrichtung gesägt oder gesäumt, gemessert oder geschält, auch gehobelt, geschliffen oder durch Verleimen zusammengesetzt, mit einer Dicke von mehr als 6 mm, anderes als Nadelholz (ausgenommen Buche [*Fagus* spp.], Ahorn [*Acer* spp.], Esche [*Fraxinus* spp.], Birke [*Betula* spp.] oder Pappel [*Populus* spp.]) |
 | 9406.1000 | Vorgefertigte Gebäude aus Holz |
 
 ## 5 Fusarium circinatum Nirenberg & O’Donnell
@@ -387,8 +393,8 @@ Die Abweichung von den spezifischen Voraussetzungen für die Einfuhr gilt währe
 [^14]: Entscheidung 2002/757/EG der Kommission vom 19. September 2002 über vorläufige Sofortmassnahmen zur Verhinderung der Einschleppung und Ausbreitung von Phytophthora ramorum Werres, De Cock & Man in 't Veld sp. nov. in die bzw. in der Gemeinschaft, ABl. L 252, vom 20.9.2002; zuletzt geändert durch Beschluss 2016/1967/EU, ABl. L 303 vom 10.11.2016, S. 21.
 [^15]: SR 916.201
 [^16]: Durchführungsverordnung (EU) 2021/127 der Kommission vom 3. Februar 2021 zur Festlegung der Anforderungen an das Einführen von Verpackungsmaterial aus Holz für die Beförderung bestimmter Waren mit Ursprung in bestimmten Drittländern in das Gebiet der Union und für Pflanzengesundheitskontrollen bei diesem Material sowie zur Aufhebung des Durchführungsbeschlusses (EU) 2018/1137, Fassung gemäss ABl. L 40 vom 4.2.2021, S. 3.
-[^17]: Durchführungsbeschluss 2012/138/EU der Kommission vom 1. März 2012 über Dringlichkeitsmassnahmen zum Schutz der Union gegen die Einschleppung und Ausbreitung von Anoplophora chinensis (Forster), ABl. L 64 vom 3.3.2012; zuletzt geändert durch Durchführungsbeschluss 2014/356/EU, ABl. L 175 vom 14.6.2014, S. 38.
-[^18]: Der ISPM Nr. 5 «Glossary of Phytosanitary Terms» (Ausgabe vom 29.05.2017) kann kostenlos abgerufen werden unter www.ippc.int > Core Activities > Standards & Implementation > Standard Setting > Adopted Standards.
+[^17]: Durchführungsverordnung (EU) 2022/2095 der Kommission vom 28. Oktober 2022 zur Einführung von Massnahmen zum Schutz der Union gegen die Einschleppung, Etablierung und Ausbreitung von Anoplophora chinensis (Forster) und zur Aufhebung des Beschlusses 2012/138/EU, Fassung gemäss ABl. L 281 vom 31.10.2022, S. 53.
+[^18]: Die ISPM Nr. 5 «Glossary of phytosanitary terms» (Ausgabe vom 6.2.2023), Nr. 9 «Guidelines for pest eradication programmes» (Ausgabe vom 13.7.2021), Nr. 14 «The use of integrated measures in a systems approach for pest risk management» (Ausgabe vom 13.7.2021) und Nr. 31 «Methodologies for sampling of consignmenets» (Ausgabe vom 13.7.2021) können kostenlos abgerufen werden unter www.ippc.int > Standards.
 [^19]: Durchführungsbeschluss 2012/535/EU der Kommission vom 26. September 2012 über Sofortmassnahmen gegen die Ausbreitung von Bursaphelenchus xylophilus (Steiner et Buhrer) Nickle et al. (Kiefernfadenwurm) in der Union, ABl. L 266, vom 2.10.2012, S. 42; zuletzt geändert durch Durchführungsbeschluss (EU) 2018/618, ABl. L 102 vom 23.4.2018, S. 17.
 [^20]: Durchführungsbeschluss (EU) 2015/893 der Kommission vom 9. Juni 2015 über Massnahmen zum Schutz der Union gegen die Einschleppung und Ausbreitung von Anoplophora glabripennis (Motschulsky); Fassung gemäss ABl. L 146 vom 11.6.2015, S. 16.
 [^21]: Durchführungsbeschluss (EU) 2019/2032 der Kommission vom 26. November 2019 über Massnahmen zum Schutz der Union gegen die Einschleppung und Ausbreitung von Fusarium circinatum Nirenberg & O’Donnell (vormals Gibberella circinata) und zur Aufhebung der Entscheidung 2007/433/EG, Fassung gemäss ABl. L 313 vom 4.12.2019, S. 94.
