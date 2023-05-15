@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/514"
 title: "Ordinanza del 7 settembre 2022 sulla costituzione di una riserva di energia idroelettrica (OREI)"
 short: "OREI"
 lang: "it"
-version: "2022-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/514/20221001/it/xml/fedlex-data-admin-ch-eli-cc-2022-514-20221001-it-xml-3.xml"
+version: "2023-05-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/514/20230516/it/xml/fedlex-data-admin-ch-eli-cc-2022-514-20230516-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>sulla costituzione di una riserva di energia idroelettrica
 
 (OREI)
 
-del 7 settembre 2022 (Stato 1° ottobre 2022)
+del 7 settembre 2022 (Stato 16 maggio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -72,11 +72,7 @@ La ElCom può disporre l’organizzazione di ulteriori bandi pubblici per:
 
 <sup>5</sup> Può escludere compensi eccessivamente elevati.
 
-###### Art. 4 Obbligo di partecipazione
-
-<sup>1</sup> Se si prevede che un altro bando pubblico non permetta di costituire la riserva con la quantità di energia necessaria mediante un compenso adeguato, il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC) può, segnatamente su richiesta della ElCom, d’intesa con il Dipartimento federale dell’economia, della formazione e della ricerca, obbligare i gestori delle centrali idonee a partecipare alla riserva con una determinata quantità di energia.
-
-<sup>2</sup> Su raccomandazione della ElCom, il DATEC stabilisce il compenso corrisposto al gestore in questione per il mantenimento della riserva.
+###### Art. 4[^3]
 
 ###### Art. 5 Accordo
 
@@ -164,7 +160,7 @@ La società di rete impiega le entrate derivanti dal corrispettivo per l’utili
 
 ###### Art. 12 Modifica di un altro atto normativo
 
-…[^3]
+…[^4]
 
 ###### Art. 13 Entrata in vigore e durata di validità
 
@@ -174,4 +170,5 @@ La società di rete impiega le entrate derivanti dal corrispettivo per l’utili
 
 [^1]: RS 734.7
 [^2]: RS 531
-[^3]: Le mod. possono essere consultate alla RU 2022 514.
+[^3]: In vigore sino al 15 mag. 2023 (vedi art.13 cpv. 2).
+[^4]: Le mod. possono essere consultate alla RU 2022 514.

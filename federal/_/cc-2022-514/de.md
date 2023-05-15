@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/514"
 title: "Verordnung vom 7. September 2022 über die Errichtung einer Wasserkraftreserve (WResV)"
 short: "WResV"
 lang: "de"
-version: "2022-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/514/20221001/de/xml/fedlex-data-admin-ch-eli-cc-2022-514-20221001-de-xml-3.xml"
+version: "2023-05-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/514/20230516/de/xml/fedlex-data-admin-ch-eli-cc-2022-514-20230516-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über die Errichtung einer Wasserkraftreserve
 
 (WResV)
 
-vom 7. September 2022 (Stand am 1. Oktober 2022)
+vom 7. September 2022 (Stand am 16. Mai 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -73,11 +73,7 @@ Die ElCom kann weitere Ausschreibungen anordnen zur:
 
 <sup>5</sup> Sie kann unangemessen hohe Entgelte ausschliessen.
 
-###### Art. 4 Verpflichtung zur Teilnahme
-
-<sup>1</sup> Wenn zu erwarten ist, dass es mit einer weiteren Ausschreibung nicht gelingt, die Reserve mit der erforderlichen Energiemenge und zu angemessenen Entgelten zu bilden, so kann das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK), insbesondere auf Antrag der ElCom, in Absprache mit dem Eidgenössischen Departement für Wirtschaft, Bildung und Forschung die Betreiber geeigneter Kraftwerke verpflichten, mit einer bestimmten Energiemenge an der Reserve teilzunehmen.
-
-<sup>2</sup> Das UVEK legt auf Empfehlung der ElCom das Vorhalteentgelt für den betreffenden Betreiber fest.
+###### Art. 4[^3]
 
 ###### Art. 5 Vereinbarung
 
@@ -165,7 +161,7 @@ Mit Busse bis 100 000 Franken wird bestraft, wer vorsätzlich:
 
 ###### Art. 12 Änderung eines anderen Erlasses
 
-…[^3]
+…[^4]
 
 ###### Art. 13 Inkrafttreten und Geltungsdauer
 
@@ -175,4 +171,5 @@ Mit Busse bis 100 000 Franken wird bestraft, wer vorsätzlich:
 
 [^1]: SR 734.7
 [^2]: SR 531
-[^3]: Die Änderungen können unter AS 2022 514 konsultiert werden.
+[^3]: In Kraft bis 15. Mai 2023 (siehe Art. 13 Abs. 2).
+[^4]: Die Änderungen können unter AS 2022 514 konsultiert werden.
