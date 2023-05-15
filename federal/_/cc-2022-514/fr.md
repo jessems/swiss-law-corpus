@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/514"
 title: "Ordonnance du 7 septembre 2022 sur l’instauration d’une réserve hydroélectrique (OIRH)"
 short: "OIRH"
 lang: "fr"
-version: "2022-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/514/20221001/fr/xml/fedlex-data-admin-ch-eli-cc-2022-514-20221001-fr-xml-3.xml"
+version: "2023-05-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/514/20230516/fr/xml/fedlex-data-admin-ch-eli-cc-2022-514-20230516-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance <br>sur l’instauration d’une réserve hydroélectrique
 
 (OIRH)
 
-du 7 septembre 2022 (État le 1<sup>er</sup> octobre 2022)
+du 7 septembre 2022 (État le 16 mai 2023)
 
 Le Conseil fédéral suisse,
 
@@ -73,11 +73,7 @@ L’ElCom peut ordonner des appels d’offres supplémentaires pour:
 
 <sup>5</sup> Elle peut exclure des rémunérations inappropriées.
 
-###### Art. 4 Obligation de participation
-
-<sup>1</sup> S’il est à prévoir qu’un appel d’offres supplémentaire ne permettra pas de constituer la réserve avec la quantité d’énergie requise moyennant des rémunérations appropriées, le Département fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC) peut, notamment à la demande de l’ElCom, et en concertation avec le Département fédéral de l’économie, de la formation et de la recherche, contraindre les exploitants de centrales qui s’y prêtent à participer à la réserve avec une certaine quantité d’énergie.
-
-<sup>2</sup> Le DETEC fixe, sur recommandation de l’ElCom, la rémunération que l’exploitant reçoit pour la conservation.
+###### Art. 4[^3]
 
 ###### Art. 5 Contrat
 
@@ -165,7 +161,7 @@ Est puni d’une amende de 100 000 francs au plus quiconque, intentionnellement:
 
 ###### Art. 12 Modification d’un autre acte
 
-…[^3]
+…[^4]
 
 ###### Art. 13 Entrée en vigueur et durée de validité
 
@@ -175,4 +171,5 @@ Est puni d’une amende de 100 000 francs au plus quiconque, intentionnellement:
 
 [^1]: RS 734.7
 [^2]: RS 531
-[^3]: Les mod. peuvent être consultées au RO 2022 514.
+[^3]: En vigueur jusqu’au 15 mai 2023 (voir art. 13 al. 2 ci-après).
+[^4]: Les mod. peuvent être consultées au RO 2022 514.
