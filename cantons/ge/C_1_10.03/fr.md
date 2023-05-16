@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.03"
 title: "Règlement d’application de certaines dispositions de la loi sur l’instruction publique"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224669/fr"
+version: "2023-05-17"
+source: "https://www.lexfind.ch/tolv/230285/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31018"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 1 10.03: Règlement d’application de certaines dispositions de la loi s
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2023
+Dernières modifications au 17 mai 2023
 
 Règlement d’application de
 certaines dispositions de la loi
@@ -221,7 +221,7 @@ e) à des enseignants, des élèves ou anciens élèves, ou à des associations 
 lorsque ceux-ci sollicitent la communication des noms et prénoms ou adresses d’anciens élèves à des fins
 commémoratives ou récréatives en lien avec la scolarité de ceux-ci.
 3 La communication de données relatives aux élèves est en outre régie par la loi sur l’information du public,
-l’accès aux documents et la protection des données personnelles, du 5 octobre 2001.(10)
+l’accès aux documents et la protection des données personnelles, du 5 octobre 2001. (10)
 
 Section 2(1)
 
@@ -286,7 +286,8 @@ Source SILGENEVE PUBLIC, 4
 
 rsGE C 1 10.03: Règlement d’application de certaines dispositions de la loi sur l’instruction ...
 b) la direction générale de l'enseignement secondaire II;
-c) le service de l'enseignement privé.(7)
+c) le service d'autorisation et de surveillance de l'enseignement privé;
+d) l'unité des Hautes écoles.(14)
 2 Demeurent réservées les dispositions relatives à la discipline scolaire des élèves et le régime disciplinaire des
 membres du personnel.
 Art. 16(12) Abus de certificats et de diplômes et obtention indue de prestations financières de
@@ -343,8 +344,6 @@ chap. I-III), 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11,
 7. n.t. : 1°cons., 6/1, 7/1
 8. n. : (d. : chap. I-III >> chap. II-IV) chap. I,
 (d. : 1-9 >> 5-13) 1, 2, 3, 4;
-n.t. : 1°cons.;
-a. : 11/2 (d. : 11/3 >> 11/2)
 
 Date
 d'adoption
@@ -383,6 +382,8 @@ vigueur
 Source SILGENEVE PUBLIC, 5
 
 rsGE C 1 10.03: Règlement d’application de certaines dispositions de la loi sur l’instruction ...
+n.t. : 1°cons.;
+a. : 11/2 (d. : 11/3 >> 11/2)
 9. n. : 3/7
 10. n. : (d. : chap. II-IV >> chap. III-V)
 chap. II, (d. : 5-13 >> 8-16) 5, 6, 7;
@@ -393,6 +394,7 @@ n.t. : 1°cons., section 1 du chap. III, 8,
 12. n. : (d. : chap. III-V >> chap. IV-VI)
 chap. III, (d. : 8-16 >> 10-18) 8, 9
 13. n. : 19
+14. n.t. : 15/1
 
 21.12.2016
 26.04.2017
@@ -409,7 +411,9 @@ chap. III, (d. : 8-16 >> 10-18) 8, 9
 01.01.2020
 
 30.11.2022
+10.05.2023
 
 01.01.2023
+17.05.2023
 
 Source SILGENEVE PUBLIC, 6
