@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05.13"
 title: "Règlement sur le télétravail dans l'administration cantonale"
 lang: "fr"
-version: "2022-07-06"
-source: "https://www.lexfind.ch/tolv/219570/fr"
+version: "2023-05-17"
+source: "https://www.lexfind.ch/tolv/230287/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31859"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE B 5 05.13: Règlement sur le télétravail dans l'administration cantonale 
 
 Source SILGENEVE PUBLIC
 
-Refonte
+Dernières modifications au 17 mai 2023
 
 Règlement sur le télétravail dans
 l'administration cantonale
@@ -222,8 +222,9 @@ protection des données adéquat. L'alinéa 4 est réservé.
 2 Le membre du personnel de nationalité suisse peut télétravailler en France métropolitaine, sous réserve de
 l'alinéa 4.
 3 Le membre du personnel, qui ne possède pas la nationalité suisse, peut télétravailler en France métropolitaine,
-aussi longtemps que l'accord amiable du 13 mai 2020 conclu en application du paragraphe 3 de l'article 27 de
-la Convention entre la France et la Suisse du 9 septembre 1966 est en vigueur, sous réserve de l'alinéa 4.
+aussi longtemps que l'accord amiable du 22 décembre 2022 conclu en application du paragraphe 3 de l'article
+27 de la Convention entre la France et la Suisse du 9 septembre 1966 est en vigueur, sous réserve de l'alinéa
+4.(1)
 4 Le membre du personnel de l'administration fiscale cantonale n'a pas le droit de traiter des données fiscales
 à l'étranger.
 
@@ -241,6 +242,12 @@ Le règlement sur le télétravail, du 30 juin 2010, est abrogé.
 Art. 21
 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
+Art. 22(1)
+
+Disposition transitoire
+Modification du 10 mai 2023
+L’article 18, alinéa 3, dans sa teneur résultant de la modification du 10 mai 2023 est applicable avec effet au
+1er janvier 2023.
 
 RSG
 
@@ -248,7 +255,8 @@ Intitulé
 
 B 5 05.13 R sur le télétravail dans
 l'administration cantonale
-Modification : néant
+Modifications :
+1. n. : 22; n.t. : 18/3
 
 Date
 d'adoption
@@ -259,5 +267,9 @@ vigueur
 29.06.2022
 
 06.07.2022
+
+10.05.2023
+
+17.05.2023
 
 Source SILGENEVE PUBLIC, 4
