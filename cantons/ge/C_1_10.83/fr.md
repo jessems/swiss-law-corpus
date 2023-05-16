@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.83"
 title: "Règlement relatif à l’enseignement privé"
 lang: "fr"
-version: "2019-02-18"
-source: "https://www.lexfind.ch/tolv/218301/fr"
+version: "2023-05-17"
+source: "https://www.lexfind.ch/tolv/230286/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31429"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 1 10.83: Règlement relatif à l’enseignement privé (REPriv)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 18 février 2019
+Refonte
 
 Règlement relatif à
 l’enseignement privé
@@ -21,15 +21,49 @@ l’enseignement privé
 
 C 1 10.83
 
-du 27 août 2008
-(Entrée en vigueur : 1er septembre 2008)
+du 10 mai 2023
+(Entrée en vigueur : 17 mai 2023)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu les articles 11, 19, 20 et 62 de la Constitution fédérale, du 18 avril 1999;
-vu les articles 37 à 45 de la loi sur l’instruction publique, du 17 septembre 2015, (7)
+vu la Constitution fédérale, du 18 avril 1999, en particulier ses articles 11, 19, 20 et 62;
+vu la loi sur l’instruction publique, du 17 septembre 2015, en particulier ses articles 1 ainsi que 37 à 45,
 arrête :
 
 Titre I
+
+Dispositions générales
+
+Art. 1
+Champ d’application
+1 Le présent règlement s’applique à l'enseignement privé relevant de la scolarité et de la formation obligatoires
+par analogie avec la loi sur l’instruction publique, du 17 septembre 2015 (ci-après : la loi).
+2 Sont concernés :
+a) les écoles privées visées à l’article 41, alinéa 1, de la loi, déployant leur activité dans :
+1° la scolarité obligatoire :
+– degré primaire,
+– degré secondaire I,
+2° la formation obligatoire, générale et professionnelle;
+b) l'enseignement à domicile dispensé aux enfants qui sont soumis à la scolarité obligatoire au sens de la loi
+et qui sont domiciliés dans le canton.
+3 Pour les élèves à besoins éducatifs particuliers ou handicapés au bénéfice d'une mesure d'enseignement
+spécialisé, l'enseignement à domicile est régi par l'article 9, alinéas 5 et 6, du règlement sur la pédagogie
+spécialisée, du 23 juin 2021.
+4 Les établissements de formation suivants :
+a) les écoles spécialisées privées subventionnées, accréditées par l'office de l'enfance et de la jeunesse;
+b) les écoles privées d'enseignement artistique, sous la responsabilité du service écoles et sport, art,
+citoyenneté;
+c) les institutions privées de formation continue des adultes, sous la responsabilité de l'office pour l'orientation,
+la formation professionnelle et continue;
+d) les établissements privés de degré tertiaire relevant des hautes écoles (tertiaire A), sous la responsabilité
+de l'unité des Hautes écoles,
+ne font pas partie du champ d'application du présent règlement, mais font l'objet d'une réglementation
+particulière.
+Art. 2
+Terminologie
+Par élève, on entend indistinctement les élèves, les étudiantes et étudiants, les apprenties et apprentis, ainsi
+que les apprenantes et apprenants.
+
+Titre II
 
 Enseignement en école privée
 
@@ -37,289 +71,558 @@ Chapitre I
 
 Dispositions générales
 
-Art. 1(8)
-Champ d’application et définitions
-1 Le présent règlement s’applique aux écoles privées visées à l’article 41, alinéa 1, de la loi sur l’instruction
-publique, du 17 septembre 2015 (ci-après : la loi).
-2 Ne font pas partie du champ d'application du présent règlement :
-a) les écoles spécialisées privées subventionnées accréditées par l'office de l'enfance et de la jeunesse;
-b) les écoles privées d'enseignement artistique de base accréditées par le département de l’instruction
-publique, de la formation et de la jeunesse(11), au sens de l'article 106 de la loi.
+Art. 3
+
+Définitions
 Ecole
-3 Est considérée comme une école privée au sens du présent titre la structure qui répond aux conditions
-cumulatives suivantes :
-a) située dans le canton, elle comprend des locaux, une direction et un corps enseignant (au minimum 2
-personnes) ainsi qu’un ou plusieurs programmes d'enseignement;
-b) l’enseignement dispensé constitue le but principal de la structure et la part prépondérante de son activité
-dans le canton;
-c) l’enseignement ne s’adresse pas à un cercle fermé de personnes;
-d) l'enseignement est collectif et dispensé à un groupe d'au moins 6 élèves.
-Enseignement
-4 Est considérée comme un enseignement au sens du présent règlement la transmission de connaissances
-organisée de manière systématique et selon un programme, sanctionné par un système d'évaluation des
-connaissances acquises.
-5 Ne constitue pas un enseignement au sens du présent règlement :
-a) un enseignement relevant du loisir, du développement personnel ou de la pratique d’une discipline sportive;
-b) une formation dispensée dans le cadre d’une entreprise prestataire de services;
-c) un enseignement par correspondance ou par Internet.
-Art. 2(8)
-Principes généraux
-1 L’enseignement ne doit rien comporter de contraire à l’ordre public, en particulier à la bonne foi dans les
-affaires, à la sécurité, à la santé et à la morale publiques. Les mineurs ont droit à une protection particulière de
-leur intégrité et à l’encouragement de leur développement.
-2 Les écoles privées doivent se conformer aux finalités définies à l'article 10 de la loi. Elles sont libres dans la
-mise en place de ces finalités.
-3 Les écoles privées doivent tenir compte des situations et des besoins particuliers de chaque élève, qui, pour
-des motifs avérés, n’est pas en mesure, momentanément ou durablement, de suivre l’enseignement régulier,
-en préférant les solutions intégratives aux solutions séparatives.
+
 Source SILGENEVE PUBLIC, 1
 
 rsGE C 1 10.83: Règlement relatif à l’enseignement privé (REPriv)
-4 Le projet pédagogique de l’établissement, la composition de sa direction et du personnel d’encadrement des
+1 Est considérée comme une école privée au sens du présent règlement la structure qui répond aux conditions
 
-élèves, les locaux et équipements, permettent d’enseigner dans les conditions conformes à l’offre annoncée.
-5 Les écoles privées doivent veiller à n’inscrire que des candidats pouvant raisonnablement suivre
-l’enseignement souscrit.
-6 La signature d’un contrat d'écolage, la perception d’un écolage ou tout autre engagement ferme auprès du
-public sont interdits avant l’obtention de l’autorisation d’exploiter l’école privée.
-7 L'enseignement en milieu privé est complémentaire à celui dispensé en école publique. Les directions
-respectives d'établissements scolaires privés et publics, en particulier lorsque ceux-ci sont à proximité et
-relèvent de l’enseignement de base, favorisent l’échange et les rencontres entre elles.
-8 La surveillance peut être adaptée en conséquence pour les écoles privées d'enseignement régulier au
-bénéfice du certificat suisse de qualité (ou d'une autre certification jugée équivalente) et s'exerce selon le
-principe de la gestion des risques.
-Art. 3
-Démarches publicitaires
-1 La publicité orale ou écrite ne doit rien contenir de trompeur, ni recourir à des procédés contraires à la bonne
-foi.
-2 Toute publicité trompeuse peut entraîner le retrait de l’autorisation.
-3 Dans la règle, aucune publicité ne peut être faite avant l’obtention de l’autorisation d’exploiter une école privée
-ou de dispenser un enseignement dans un nouveau domaine.(8)
-4 Une publicité prospective avant l’obtention de l’autorisation est cependant admise aux conditions suivantes :
-a) une demande d’autorisation est déposée au service de l’enseignement privé (ci-après : service);
-b) le projet publicitaire est admis comme étant conforme à l’alinéa 1 par le service.
+cumulatives suivantes :
+a) située dans le canton, elle comprend des locaux, une direction et un corps enseignant ainsi qu’un ou
+plusieurs programmes d'enseignement;
+b) l’enseignement ne s’adresse pas à un cercle fermé de personnes;
+c) l'enseignement est collectif et dispensé à un groupe d'au moins 6 élèves.
+Enseignement
+2 Est considérée comme un enseignement au sens du présent règlement la transmission de connaissances
+organisée de manière systématique et selon un programme, sanctionné par un système d'évaluation des
+connaissances acquises.
 Art. 4
-Garanties personnelles et professionnelles du personnel d’encadrement
-1 L’école privée garantit que le corps enseignant et les autres personnes en contact direct avec les élèves
-disposent des qualifications personnelles et professionnelles adéquates.
-2 A cet effet, elle s’assure en tout temps que le personnel d’encadrement des élèves :
-a) présente des antécédents et une moralité compatibles avec la mission qui lui est confiée, justifiée par un
-extrait du casier judiciaire ou tout autre document officiel attestant de la bonne réputation;
-b) est digne de confiance et atteste des qualifications professionnelles et personnelles adéquates par la
-production de diplômes, reconnaissance d’acquis, attestation de formation et d'expériences
-professionnelles, curriculum vitae.
-3 Elle tient constamment à jour la liste des membres de son personnel.
-4 Le service peut en tout temps demander la production de cette liste et procéder à des contrôles.
+Autorité d'application et d'exécution
+1 Le département de l'instruction publique, de la formation et de la jeunesse (ci-après : département), soit pour
+lui le service d'autorisation et de surveillance de l'enseignement privé (ci-après : service), agit en tant qu'autorité
+de surveillance des écoles privées. Il est chargé de l'exécution des dispositions les concernant dans la loi et le
+présent règlement.
+2 Le service est notamment chargé :
+a) de délivrer l'autorisation provisoire d’exploiter une école privée;
+b) de délivrer la confirmation de l’autorisation d’exploiter une école privée, en principe au terme de 3 ans
+d’activité;
+c) de délivrer une autorisation complémentaire de dispenser un enseignement dans un nouveau cycle au
+sein du degré primaire ou un enseignement dans le cadre d'une extension dudit cycle à la totalité de ce
+dernier ou, enfin, un enseignement dans un nouveau degré d'enseignement ou dans une nouvelle filière;
+d) de retirer l’autorisation d’exploiter une école privée ou l'autorisation complémentaire de dispenser un
+nouveau programme d’enseignement;
+e) de prendre tout ou partie des mesures et décisions prévues au chapitre V du titre II du présent règlement;
+f) d'assurer la surveillance des écoles privées prévue au chapitre IV du titre II du présent règlement;
+g) d'assurer la coordination entre les écoles privées et les autres services du département concernés par
+l’enseignement privé;
+h) d'assurer le flux de communications et d'informations utiles aux écoles privées;
+i) de prononcer une amende conformément à l’article 45 de la loi.
 Art. 5
+Projet d'école privée et obligations
+1 Le projet pédagogique de l’établissement, la composition de sa direction et du personnel d’encadrement des
+élèves, les locaux et équipements doivent permettre d’enseigner dans les conditions conformes à l’offre
+annoncée.
+2 Les écoles privées doivent veiller à n’accepter l'inscription que des candidates et candidats pouvant
+raisonnablement suivre l’enseignement souscrit.
+3 La signature d’un contrat d'écolage, la perception d’un écolage ou tout autre engagement ferme auprès du
+public sont interdits avant l’obtention de l’autorisation d’exploiter l’école privée.
+4 Les écoles privées accueillant des élèves mineurs sont tenues d'annoncer leurs effectifs au département au
+plus tard 1 mois après la rentrée des classes de l'école publique genevoise. Les arrivées et les départs en cours
+d'année doivent également être annoncés sans délai.
+5 Un enseignement dispensé exclusivement à distance n'est pas autorisé.
+Scolarité obligatoire
+6 Lorsqu'elle applique un programme différent du programme général établi par le département conformément
+à l’accord intercantonal sur l’harmonisation de la scolarité obligatoire, du 14 juin 2007, et à la convention scolaire
+romande, du 21 juin 2007, l'école privée doit apporter la démonstration que son programme permet d'atteindre
+des objectifs au moins équivalents à celui-là.
+7 Lorsque la langue principale de l'enseignement n'est pas le français, le programme doit comporter un nombre
+suffisant de cours en français, permettant aux élèves d’être intégrés dans la société locale. Les modalités sont
+fixées par une directive départementale.
+Formation obligatoire
+8 L'école privée qui souhaite offrir une prestation relative au degré secondaire II doit se conformer aux objectifs
+énoncés à l'article 16, alinéa 1, de la loi.
+9 L'école privée qui souhaite offrir une prestation visant l'obtention d'un titre reconnu sur le plan national doit
+attester d'une certification qualité dans le domaine de l'enseignement ou pouvoir démontrer l'atteinte des
+exigences selon les normes en vigueur.
+Art. 6
+
 Locaux
+Source SILGENEVE PUBLIC, 2
+
+rsGE C 1 10.83: Règlement relatif à l’enseignement privé (REPriv)
 1 Les locaux dans lesquels l’enseignement est donné doivent remplir toutes les conditions exigées, relativement
-à la sécurité et à la salubrité publiques.
-2 Ils sont soumis à la loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers, du
-25 janvier 1990, ainsi qu'à son règlement d'application et aux directives y relatives. (8)
-3 Les écoles privées organisent périodiquement un exercice d'évacuation des locaux d'enseignement, sur la
-base d’une procédure interne à l’école et/ou en faisant appel à un professionnel externe. (8)
-Art. 6(8)
-Mesures médicales
+
+à la sécurité et à la salubrité publiques, et être adaptés à la mission d'enseignement ainsi qu'à l'âge des élèves
+accueillis.
+2 Ils doivent répondre aux normes prévues par la loi sur la prévention des sinistres, l’organisation et l’intervention
+des sapeurs-pompiers, du 30 octobre 2020, ainsi qu'au règlement d'application de la loi sur la prévention des
+sinistres, l’organisation et l’intervention des sapeurs-pompiers, du 25 juillet 1990, et aux directives y relatives.
+3 Les écoles privées organisent au moins une fois par année à la rentrée scolaire un exercice d'évacuation des
+locaux, sur la base d’une procédure interne à l’école, en l'annonçant au préalable au service de l'Etat compétent.
+Art. 7
+Mesures de santé
 1 Les écoles privées sont soumises à la loi fédérale sur la lutte contre les maladies transmissibles de l'homme,
 du 28 septembre 2012.
 2 Les membres du personnel en contact avec les élèves doivent jouir d'un état de santé leur permettant de
 remplir les devoirs de leur fonction.
-3 Les élèves doivent être soumis aux prescriptions médicales que le service de santé de l'enfance et de la
-jeunesse communique à la direction de l’école privée et au médecin-répondant engagé par celle-ci.
+3 Le service de santé de l'enfance et de la jeunesse met à disposition des écoles privées les documents de
+référence édictés par ses soins relatifs aux mesures de santé.
+4 Conformément à l'article 21B de la loi sur la santé, du 7 avril 2006, l'école privée désigne son médecin
+répondant, dont la mission est décrite dans un cahier des charges réalisé par le service de santé de l’enfance
+et de la jeunesse.
+5 La direction de l'école privée signale les situations de mineurs en danger, conformément à la directive
+départementale, et doit de surcroît disposer d'un protocole d'intervention interne dans les situations de
+maltraitance, dans le respect des lignes directrices du département.
 
 Chapitre II
 
-Autorisation d’exploiter une école privée
+Procédure d’autorisation des écoles privées
 
-Art. 7
+Art. 8
 Demande d’autorisation d’exploiter une école privée
-La demande d’autorisation d’exploiter adressée au service doit notamment comporter les éléments suivants :
-a) le nom du directeur, qui doit présenter un extrait de casier judiciaire et offrir des garanties suffisantes quant
-à ses compétences;(8)
-b) la raison de commerce et la forme juridique de l’établissement ainsi que, le cas échéant, conformément à
-l’article 954a, alinéa 2, du Code des obligations, des précisions sur l’utilisation complémentaire
-d’abréviations, de logos, de noms commerciaux, d’enseignes ou d’indications analogues;
-Source SILGENEVE PUBLIC, 2
-
-rsGE C 1 10.83: Règlement relatif à l’enseignement privé (REPriv)
-c) l’âge d’admission des élèves;
-d) le programme prévu, la répartition des heures d’enseignement, la langue dans laquelle cet enseignement
-est donné;
-e) la description et les plans des locaux destinés à recevoir les élèves; (8)
-f) la liste des enseignants prévus avec un curriculum vitae pour chacun d'eux; (8)
-g) la formule d’inscription des élèves;
-h) les dispositions relatives à l’écolage qui doivent indiquer : la dénomination, la nature et l’objet du cours, les
-services et obligations auxquels s’engage l’école privée, les droits et obligations des élèves, dont les
-conditions de résiliation en cas de force majeure;(8)
-i) un exemplaire des certificats, diplômes et attestations délivrés par l’école privée. (8)
-Art. 8(8)
-Portée de l’autorisation et retrait
-1 L’autorisation ne constitue pas une reconnaissance du département de l’instruction publique, de la formation
-et de la jeunesse(10) (ci-après : département) quant à la valeur de l’enseignement. Elle peut toutefois être
-mentionnée par l'école privée sur son papier à lettres, sous la forme suivante : « Autorisation d’exploiter obtenue
-le (date exacte) ».
-2 La portée de l’autorisation est limitée au domaine d’enseignement présenté dans la requête. Tout
-enseignement dans un nouveau domaine doit faire l’objet d’une demande d’autorisation complémentaire.
-3 L’autorisation d’exploiter une école privée est initialement délivrée à titre provisoire. Elle est suivie d’un bilan
-annuel d’activité transmis au service jusqu’à sa confirmation qui intervient en principe au terme de 3 ans
-d’activité de l’école privée.
-4 L’autorisation d’exploiter est confirmée si la mise en œuvre des activités de l’école privée répond à toutes les
-conditions légales et réglementaires. Durant la scolarité et la formation obligatoires, cette confirmation
-n’intervient qu’après inspection par le département.
-5 Dans tous les cas, l’autorisation peut être retirée si les dispositions légales et réglementaires ne sont pas ou
-plus respectées, sans préjudice de la sanction pénale prévue à l’article 45 de la loi.
-6 L’autorisation d’exploiter est personnelle et non transmissible, quelle que soit la forme juridique de
-l’établissement. Elle est délivrée au directeur de l’école privée ou, lorsque plusieurs personnes en assument la
-direction, au membre de la direction désigné par l’école privée.
-7 En cas de départ du titulaire de l’autorisation, l’école privée est tenue de le signaler sans délai au service et
-de proposer une candidate ou un candidat en vue de l’obtention d’une nouvelle autorisation.
+1 Les personnes physiques ou morales qui souhaitent ouvrir et exploiter une école privée doivent déposer une
+demande préalable d'autorisation écrite auprès de l'autorité de surveillance pour obtenir une autorisation
+d’exploiter une école privée.
+2 Par voie de directive, l'autorité de surveillance dresse la liste des documents constituant le dossier à présenter
+en vue de la délivrance d’une autorisation d’exploiter une école privée et établit les formulaires nécessaires.
+3 Elle peut exiger toute pièce justificative et demander des renseignements complémentaires.
+4 Les écoles privées qui délivrent des prestations d’enseignement relevant du degré primaire et équivalant au
+cycle élémentaire peuvent accueillir des enfants dès l’âge de 3 ans révolus au 31 décembre de l’année scolaire
+en cours.
 Art. 9
-Caducité de l’autorisation
-1 L’autorisation d’exploiter est caduque lorsque son titulaire y renonce ou que l'école privée n'a plus d'activité
-d'enseignement durant 12 mois consécutifs.(8)
-2 Le service constate, par décision, la caducité de l’autorisation.
-Art. 10(8)
-
-Chapitre III
-
-(8)
-
-Mesures administratives
-
+Instruction de la demande
+1 L'autorité de surveillance instruit les demandes prévues par la loi. Elle requiert tout préavis émanant des
+subdivisions compétentes du département ainsi que d’autres départements et de leurs subdivisions
+concernées.
+2 L'instruction de la demande d’autorisation d’exploiter une école privée donne lieu au prélèvement d'un
+émolument de 400 francs auprès de la requérante ou du requérant.
+Art. 10
+Démarches publicitaires
+1 La publicité orale ou écrite ne doit rien contenir de trompeur, ni recourir à des procédés contraires à la bonne
+foi.
+2 Toute publicité trompeuse peut entraîner le retrait de l’autorisation d’exploiter.
+3 Dans la règle, aucune publicité ne peut être faite avant l’obtention de l’autorisation d’exploiter une école privée
+ou de dispenser un enseignement dans un nouveau degré ou un nouveau domaine.
+4 Une publicité prospective avant l’obtention de l’autorisation d’exploiter une école privée est cependant admise
+aux conditions suivantes :
+a) une demande d’autorisation d’exploiter une école privée est déposée au service;
+b) le projet publicitaire est admis par le service comme étant conforme à l’alinéa 1.
 Art. 11
-Principes
-Si nécessaire, le département peut :
-a) intimer l’ordre de cesser immédiatement toute publicité ou tout enseignement non autorisés;
-b) suspendre et, dans les cas graves, retirer l’autorisation provisoire ou l’autorisation confirmée de dispenser
-un programme d’enseignement non conforme aux dispositions légales et réglementaires, si la conformité
-dudit programme n’est pas rétablie dans les délais impartis;
-c) suspendre et, dans les cas graves, retirer l’autorisation provisoire d’exploiter ou l’autorisation d’exploiter
-confirmée si la direction refuse dans les délais fixés de se conformer aux exigences nécessaires au
-maintien de l’autorisation provisoire ou confirmée;
-d) interdire de diriger une école privée, de participer à la direction, d’enseigner ou d’encadrer des élèves à
-toute personne ne répondant pas ou plus aux exigences de moralité et de capacité; (8)
-e) dans les cas graves d’infractions répétées à la loi et au présent règlement et après mise en demeure :
-1° ordonner la fermeture d’une école privée, si nécessaire en ayant recours à la force publique, (8)
-2° informer les parents ou le répondant légal des élèves mineurs, voire le public, des mesures décidées,
-par les moyens qu’il juge adéquats;
-f) ordonner et mettre à la charge de l'école privée des mesures d'accompagnement nécessaires à sa remise
-en conformité.(8)
-
-Chapitre IV
-
-(8)
-
-Organe d’exécution
+Délivrance et affichage de l’autorisation d’exploiter une école privée
+1 L’autorisation d’exploiter une école privée délivrée par l'autorité de surveillance mentionne la personne
+occupant la fonction de direction dans l'école privée (titulaire de l’autorisation d’exploiter une école privée) ainsi
+que, le cas échéant, la personne assurant la fonction de responsable pédagogique.
+2 L’autorisation d’exploiter une école privée peut être assortie de charges et conditions.
 Source SILGENEVE PUBLIC, 3
 
 rsGE C 1 10.83: Règlement relatif à l’enseignement privé (REPriv)
+3 L’autorité de surveillance édicte une attestation d’autorisation d’exploiter une école privée qui doit être affichée
+
+en évidence dans les locaux de l'école privée.
 Art. 12
-Service de l’enseignement privé
-Le service est notamment chargé, au nom du département :(8)
-a) d’assurer la coordination entre les écoles privées et les autres services du département concernés par
-l’enseignement privé;
-b) de délivrer l’autorisation préalable d’exploiter une école privée;
-c) de délivrer une autorisation complémentaire de dispenser un nouveau programme d’enseignement;
-d) de délivrer la confirmation de l’autorisation d’exploiter l’école privée en principe au terme de 3 ans d’activité
-d’une école privée;(8)
-e) de prendre tout ou partie des mesures et décisions prévues à l’article 11, lettres a à e, du présent
-règlement;(8)
-f) de délivrer à d’autres services du département et de l’Etat des préavis en rapport avec des prestations de
-formation en s’assurant de la sécurité des locaux, en application de l’article 5, alinéa 2, du présent
-règlement;(8)
-g) de vérifier qu'aucune école privée au sens de l'article 1 du présent règlement n’usurpe le droit à l’appellation
-d’université, de haute école spécialisée ou de haute école pédagogique, y compris dans ses formes
-composées ou dérivées, telles que institut universitaire ou institut de niveau haute école spécialisée définie
-à l'article 42 de la loi;(8)
-h) de prononcer une amende conformément à l’article 45 de la loi.(8)
-Art. 13(6)
-
-Titre II
-
-Instruction obligatoire
-
+Réactualisation de l’autorisation d’exploiter une école privée
+1 En cas de départ de la personne titulaire de l’autorisation d’exploiter une école privée, l’entité exploitant l’école
+privée est tenue de le signaler sans délai au service et de proposer une candidate ou un candidat en vue de
+l’obtention d’une nouvelle autorisation d’exploiter une école privée.
+2 Tout changement concernant la gouvernance, le lieu de l'exercice, un enseignement au sens de l'article 4,
+alinéa 2, lettre c, du présent règlement, la raison de commerce ou le statut juridique doit être annoncé sans
+délai à l’autorité de surveillance.
+Art. 13
+Portée de l’autorisation d’exploiter une école privée et retrait
+1 L’autorisation d’exploiter une école privée ne constitue pas une reconnaissance du département quant à la
+valeur de l’enseignement. En aucun cas elle ne peut être utilisée à des fins publicitaires. Demeurent réservées
+les écoles privées dispensant des formations débouchant sur des titres reconnus.
+2 La portée de l’autorisation d’exploiter une école privée est limitée au degré ou au domaine d’enseignement
+présenté dans la demande. Tout enseignement dans un nouveau degré ou un nouveau domaine doit faire l’objet
+d’une demande d’autorisation d’exploiter une école privée complémentaire.
+3 L’autorisation d’exploiter une école privée est initialement délivrée à titre provisoire. Elle est suivie d’un bilan
+annuel d’activités transmis au service, jusqu’à sa confirmation qui intervient en principe au terme de 3 ans
+d’activité de l’école privée.
+4 L’autorisation d’exploiter une école privée est confirmée si la mise en œuvre des activités de l’école privée
+répond à toutes les conditions légales et réglementaires et a fait l'objet d'une inspection par le département.
+5 L’autorisation d’exploiter une école privée peut être retirée si les dispositions légales et réglementaires ne sont
+pas respectées, sans préjudice de la sanction pénale prévue à l’article 45 de la loi.
 Art. 14
-Enseignement de base suffisant
-1 Les enfants en âge de scolarité obligatoire ont droit à un enseignement de base suffisant au sens de l’article
-62 de la Constitution fédérale, du 18 avril 1999. Le département peut vérifier en tout temps le respect de ce
-droit, soit auprès des écoles privées, soit à domicile lorsque l'enseignement est dispensé au domicile de
-l'enfant.(8)
-2 Lorsque l’enseignement de base semble insuffisant, le département peut soumettre les élèves à des tests
-organisés sous sa responsabilité.
-3 En cas d’enseignement de base insuffisant, le département met en demeure la direction de l’école privée,
-respectivement les parents ou le répondant légal, d’y remédier dans un délai déterminé.
-4 En cas d’insuffisance persistante, il peut ordonner la scolarisation des élèves ou de l’enfant en école publique.
-Art. 15(8)
+Caducité de l’autorisation d’exploiter une école privée
+1 L’autorisation d’exploiter une école privée est caduque lorsque sa ou son titulaire y renonce ou que l'école
+privée n'a plus d'activité d'enseignement durant 12 mois consécutifs.
+2 Le service constate, par décision, la caducité de l’autorisation d’exploiter une école privée.
 
-Enseignement obligatoire en milieu privé
-Enseignement en école privée
-1 Les écoles privées au sens de l’article 1, recevant des élèves en âge de scolarité et de formation obligatoires,
-sont tenues d’annoncer sans délai au département l’arrivée et le départ d’un élève.
-Enseignement à domicile
-2 L’enseignement dispensé à domicile est assuré sous la responsabilité des parents ou du répondant légal de
-l’enfant.
-3 Les parents ou le répondant légal ont l’obligation d’aviser par écrit et sans délai le département en indiquant :
-a) la personne ou les personnes chargées de l’enseignement;
-b) les mesures prises pour assurer un enseignement correspondant au plan d'études romand.
-4 Cet avis doit être renouvelé chaque année et lors de chaque changement de résidence habituelle de l’enfant.
-Art. 16(9) Formation obligatoire – Principes
-1 L’élève a une obligation de se former jusqu’au jour où il a atteint l’âge de 18 ans.
-2 Est dispensé de cette obligation l’élève qui a obtenu pendant sa minorité un titre du degré secondaire II.
-Art. 17(9) Formation obligatoire – Définitions
-1 Une formation est qualifiante si elle débouche sur la délivrance d'un certificat de formation générale ou
-professionnelle reconnu par la Confédération ou le canton.
-2 Une formation est pré-qualifiante si elle constitue un prologue à une formation qualifiante au sens où elle
-permet à l’élève :
-a) d’expérimenter savoir-être et savoir-faire professionnels;
-b) de renforcer le savoir dans les disciplines principales;
-c) de construire un projet de formation solide et de développer la confiance en soi afin de suivre
-l’enseignement de l’année suivante avec succès (en voie de formation professionnelle ou générale).
+Chapitre III
+
+Responsabilités et compétences du personnel de l'école privée
+
+Art. 15
+Responsabilité de la personne titulaire de l'autorisation d’exploiter une école privée
+1 L’autorisation d’exploiter une école privée est personnelle et non transmissible, quelle que soit la forme
+juridique de l’établissement.
+2 Elle est délivrée à la personne physique occupant la fonction de directrice ou de directeur dans l'école privée
+ou, lorsque plusieurs personnes en assument la direction, à la personne membre de la direction désignée par
+l’école privée.
+3 Cette personne doit présenter des antécédents et une moralité compatibles avec sa fonction, justifiés par un
+extrait des casiers judiciaires ordinaire et spécial.
+4 Elle doit être en mesure d'accomplir correctement sa mission, soit :
+a) assurer la direction pédagogique de la structure;
+b) assurer la gestion administrative et financière;
+c) assurer la gestion des ressources humaines;
+d) assurer le suivi et la sécurité des élèves;
+e) garantir l'octroi des prestations d'enseignement et mettre en œuvre le projet pédagogique conformément
+à l'offre annoncée;
+f) veiller au respect des conditions émises dans l’autorisation d’exploiter une école privée et au respect des
+directives départementales.
+5 Lorsqu'elle n'est pas au bénéfice de l'ensemble des compétences visées à l'alinéa 4, elle doit les déléguer à
+un ou des membres de la direction ou à une collaboratrice ou à un collaborateur présentant les qualités
+requises. Hormis la mission pédagogique, ces compétences peuvent être confiées à un organisme externe
+expert dans le domaine.
+6 La personne titulaire de l’autorisation d'exploiter une école privée doit annoncer à l'autorité de surveillance
+tout fait grave ayant lieu au sein de l'établissement.
+7 La personne assurant la fonction de responsable pédagogique par délégation est garante de l'élaboration et
+du respect des programmes pédagogiques, du suivi, de l'évaluation et de l'élaboration du plan de formation
+continue du corps enseignant, du suivi de l'élève ainsi que de toutes les tâches inhérentes à la pédagogie.
 Source SILGENEVE PUBLIC, 4
 
 rsGE C 1 10.83: Règlement relatif à l’enseignement privé (REPriv)
-Art. 18(9) Infraction aux dispositions sur l’instruction obligatoire
-En cas d'infraction aux dispositions sur l'instruction obligatoire, le service est compétent pour prononcer
-l'amende, conformément à l'article 45 de la loi.
+8 En cas d'absence ou d'empêchement lié à un cas de force majeure, une personne en mesure de remplacer
+
+la personne titulaire de l’autorisation d’exploiter une école privée est désignée et doit être autorisée par l'autorité
+de surveillance.
+Art. 16
+Garanties personnelles et professionnelles du personnel
+1 En tant qu'employeur, l’école privée garantit que les membres du personnel enseignant et les autres membres
+de son personnel en contact direct avec les élèves disposent des qualifications personnelles et professionnelles
+adéquates.
+2 A cet effet, elle s’assure en tout temps que les membres de son personnel :
+a) présentent des antécédents et une moralité compatibles avec la mission qui leur est confiée, justifiés par
+un extrait des casiers judiciaires ordinaire et spécial;
+b) sont dignes de confiance et attestent des qualifications professionnelles adéquates par la production de
+diplômes, reconnaissance d’acquis, attestation de formation et d'expériences professionnelles, curriculum
+vitae.
+3 Les membres du personnel enseignant doivent être au bénéfice de titres pédagogiques ou d'une expérience
+jugée équivalente, leur permettant d'assurer leur charge en conformité avec les programmes d'enseignement
+de l'école privée.
+4 L'école privée tient constamment à jour la liste des membres de son personnel.
+
+Chapitre IV
+
+Surveillance des écoles privées
+
+Art. 17
+Suivi administratif
+L’autorité de surveillance vérifie régulièrement que les conditions liées à l’autorisation d’exploiter une école
+privée sont respectées, en exigeant de la part de l'école privée :
+a) la remise d'un bilan d’activité annuel durant les 3 premières années d'existence de l'école, en vue de la
+confirmation de l’autorisation d’exploiter une école privée;
+b) la réponse à un recensement régulier de l'ensemble des écoles privées;
+c) la production, en tout temps selon la nécessité, de la liste à jour des membres du personnel.
+Art. 18
+Inspection pédagogique dans les écoles privées relevant de la scolarité obligatoire
+1 Des inspections régulières sont menées par l'autorité de surveillance dans les écoles privées relevant de la
+scolarité obligatoire. Une procédure en fixe les modalités.
+2 Ces contrôles ont lieu aussi souvent que nécessaire, mais au moins une fois tous les 4 ans. Ils sont annoncés
+ou, si une situation exceptionnelle l’exige, peuvent être non annoncés.
+3 La personne titulaire de l’autorisation d’exploiter une école privée collabore avec l'autorité de surveillance en
+lui fournissant tous les documents demandés, en lui donnant accès à l'ensemble des locaux et en respectant
+les éventuelles exigences émises.
+4 L’autorité de surveillance évalue les conditions d’exploitation en lien avec l'aspect pédagogique, notamment
+à l'occasion d'entretiens ou d'observations directes dans les classes.
+5 Elle communique par écrit son évaluation et ses éventuelles injonctions ou recommandations à la personne
+titulaire de l’autorisation d’exploiter une école privée.
+Art. 19
+Surveillance des écoles privées relevant de la formation obligatoire
+1 L’autorité de surveillance adapte les modalités de surveillance des écoles privées relevant de la formation
+obligatoire, en fonction des degrés d'enseignement, du type de cursus proposé ou du type de diplômes préparés
+et/ou délivrés par l'école privée. Une directive départementale en fixe les modalités.
+2 A cette fin, elle collabore avec les services compétents du département.
+
+Chapitre V
+
+Procédure d'interdiction et de fermeture d’une école privée
+
+Art. 20
+Mesures pédagogiques
+1 Lorsque l’enseignement de base semble insuffisant, le département peut soumettre les élèves à des tests
+organisés sous sa responsabilité.
+2 En cas d’enseignement de base insuffisant avéré, le département met en demeure la direction de l’école
+privée d’y remédier dans un délai déterminé.
+3 En cas d’insuffisance persistante, il peut ordonner la scolarisation des élèves en école publique.
+Art. 21
+
+Investigations
+
+Source SILGENEVE PUBLIC, 5
+
+rsGE C 1 10.83: Règlement relatif à l’enseignement privé (REPriv)
+1 Lorsque
+
+l’autorité de surveillance est informée ou constate que les conditions d’exploitation sont
+insatisfaisantes, elle peut mener des investigations pour établir les circonstances, le déroulement et les causes
+de cette situation.
+2 La personne titulaire de l’autorisation d’exploiter une école privée doit collaborer avec l’autorité de surveillance.
+Art. 22
+Mesures administratives et information au public
+1 A l'issue de ses investigations, en fonction de la gravité ou de la répétition des manquements aux dispositions
+légales, réglementaires ou fixées par voie de directives, l’autorité de surveillance prononce une mise en
+demeure visant au rétablissement d'une situation conforme dans un délai déterminé.
+2 Sans réaction satisfaisante de la part de l’école privée, l’autorité de surveillance peut :
+a) intimer l’ordre de cesser immédiatement toute publicité ou tout enseignement non autorisés;
+b) suspendre et, dans les cas graves, retirer l’autorisation provisoire d’exploiter une école privée ou
+l’autorisation confirmée d’exploiter une école privée de dispenser un programme d’enseignement non
+conforme aux dispositions légales et réglementaires, si la conformité dudit programme n’est pas rétablie
+dans les délais impartis;
+c) suspendre et, dans les cas graves, retirer l’autorisation provisoire d’exploiter une école privée ou
+l’autorisation confirmée d’exploiter une école privée si la direction refuse dans les délais fixés de se
+conformer aux exigences nécessaires au maintien de l’autorisation provisoire ou confirmée d’exploiter une
+école privée;
+d) interdire de diriger une école privée, de participer à la direction, d’enseigner ou d’encadrer des élèves à
+toute personne ne répondant pas ou plus aux exigences de moralité et de capacité;
+e) dans les cas graves d’infractions répétées à la loi et au présent règlement et après mise en demeure :
+1° ordonner la fermeture d’une école privée, si nécessaire en ayant recours aux forces de l'ordre,
+2° informer les parents ou la répondante ou le répondant légal des élèves mineurs, voire le public, des
+mesures décidées, par les moyens qu’elle juge adéquats et collaborer avec eux afin de trouver une
+solution pour la poursuite de la scolarité des élèves;
+f) ordonner et mettre à la charge de l’école privée les mesures d'accompagnement nécessaires à sa remise
+en conformité.
 
 Titre III
 
+Enseignement à domicile
+
+Chapitre I
+
+Dispositions générales
+
+Art. 23
+Définition
+1 L’enseignement à domicile doit permettre à l'enfant d'acquérir les connaissances et compétences prévues
+dans le plan d'études romand.
+2 Un enseignement dispensé exclusivement à distance n’est pas autorisé.
+Art. 24
+Autorités compétentes
+1 La direction générale de l'enseignement obligatoire (ci-après : la direction générale) est l'autorité compétente
+chargée d'appliquer le présent titre du règlement.
+2 La compétence de la direction générale de l'office médico-pédagogique (ci-après : l’office) est réservée
+s'agissant de l'enseignement à domicile des élèves dont un besoin de pédagogie spécialisée a été reconnu au
+terme d'une procédure d'évaluation standardisée.
+Art. 25
+Coût
+Tous les frais inhérents à l'enseignement à domicile sont à la charge des parents, à l'exception de ceux afférents
+aux contrôles de fin d'année.
+
+Chapitre II
+
+Conditions d'octroi
+
+Art. 26
+Conditions d'enseignement et socialisation
+1 Le programme d'enseignement doit inclure les domaines disciplinaires, les capacités transversales et la
+formation générale tels que découlant du plan d'études romand.
+2 Lorsque la langue principale de l'enseignement n'est pas le français, le programme doit comporter un nombre
+suffisant de cours en français, permettant aux élèves d’être intégrés dans la société locale. Les modalités sont
+fixées par une directive départementale.
+3 L'élève doit bénéficier d'activités régulières exercées dans un cadre collectif permettant sa socialisation en
+dehors du cercle familial.
+
+Source SILGENEVE PUBLIC, 6
+
+rsGE C 1 10.83: Règlement relatif à l’enseignement privé (REPriv)
+4 L'enseignement et l'éducation respectent les droits fondamentaux de l'enfant et doivent répondre à l'intérêt de
+
+l'enfant.
+Art. 27
+Durée de l’enseignement à domicile
+1 L’enseignement à domicile se déroule en principe sur l'entier de l'année scolaire.
+2 L’entrée en enseignement à domicile n'est pas autorisée en cours d'année scolaire, sauf pour les élèves qui
+s’établissent en cours d'année scolaire dans le canton ou qui font l'objet d'un octroi d'une mesure
+d’enseignement spécialisé en cours d’année scolaire.
+Art. 28
+Compétences requises de la ou des personnes chargées de l’enseignement à domicile
+1 La ou les personnes chargées de l’enseignement à domicile doivent démontrer qu’elles sont en possession
+d'un titre permettant l'accès à une filière bachelor au sein des hautes écoles suisses telles que définies à
+l'article 2, alinéa 2, de la loi fédérale sur l’encouragement des hautes écoles et la coordination dans le domaine
+suisse des hautes écoles, du 30 septembre 2011.
+2 Elles doivent démontrer qu’elles ont suffisamment de disponibilité pour assurer la mise en œuvre effective du
+programme d’enseignement présenté.
+3 Les parents fournissent les informations et attestations nécessaires à cet effet.
+Art. 29
+Enseignement à domicile pour plusieurs élèves
+1 L'enseignement à domicile peut être dispensé à 5 enfants au maximum, lesquels doivent toutefois faire partie
+de la même fratrie ou demi-fratrie.
+2 Une autorisation d'enseignement à domicile doit être obtenue pour chaque enfant.
+
+Chapitre III
+
+Procédure d’autorisation d’enseignement à domicile
+
+Art. 30
+Dépôt de la demande d’autorisation d’enseignement à domicile
+1 Les parents qui entendent donner eux-mêmes ou faire donner un enseignement à domicile à leur enfant, en
+sollicitent l'autorisation auprès de la direction générale, respectivement de l'office pour les enfants à besoins
+éducatifs particuliers ou handicapés.
+2 En cas d'autorité parentale conjointe, la demande d’autorisation d’enseignement à domicile doit émaner des
+deux parents.
+3 Les parents doivent préciser quelles sont la ou les personnes chargées de l’enseignement ainsi que les
+mesures prises pour assurer à l’enfant tant un enseignement correspondant aux objectifs du plan d'études
+romand que des activités de socialisation hors du cadre familial.
+4 La demande d’autorisation d’enseignement à domicile doit être déposée au plus tard le 30 avril de l'année en
+cours, sauf pour les élèves concernés par l'article 27, alinéa 2.
+5 Les modalités de dépôt de la demande d’autorisation d’enseignement à domicile et les pièces et informations
+à fournir sont fixées par une directive départementale.
+Art. 31
+Examen de la demande d’autorisation d’enseignement à domicile
+1 Dans le cadre de l'examen de la demande d’autorisation d’enseignement à domicile, la direction générale,
+respectivement l’office, vérifie que l'enseignement proposé répond aux objectifs du plan d'études romand, ainsi
+qu'aux besoins de l’enfant tant au niveau de sa scolarité que de sa socialisation.
+2 A cet effet, la direction générale, respectivement l’office, peut solliciter auprès des parents tout renseignement
+ou document utile à l'appréciation de la situation.
+3 La direction générale, respectivement l’office, peut requérir le préavis de la direction de l'établissement scolaire
+dans lequel l'élève est scolarisé au moment du dépôt de la demande d’autorisation d’enseignement à domicile.
+4 La direction générale, respectivement l'office, peut solliciter l'appui d'autres directions ou services du
+département dans l'analyse de la demande d’autorisation d’enseignement à domicile.
+5 La direction générale, respectivement l'office, statue par décision sujette à recours.
+Art. 32
+Octroi de l'autorisation d’enseignement à domicile
+1 L'enseignement à domicile est en principe autorisé pour la durée d'une année scolaire.
+2 L'autorisation d’enseignement à domicile peut en tout temps être assortie de conditions ou retirée, si l'une des
+conditions d'octroi n'est pas ou plus remplie.
+3 Tout changement de la ou des personnes chargées de l'enseignement ou tout changement dans le
+programme d'enseignement ou de socialisation doit être immédiatement annoncé à la direction générale,
+respectivement à l'office.
+Source SILGENEVE PUBLIC, 7
+
+rsGE C 1 10.83: Règlement relatif à l’enseignement privé (REPriv)
+4 Les parents peuvent renoncer en tout temps à l'enseignement à domicile, par l'inscription de leur enfant en
+
+école privée ou dans l'enseignement public. Ils en informent sans délai la direction générale, respectivement
+l'office.
+Art. 33
+Demande d'aménagement scolaire
+Toute demande d'aménagement scolaire au sens de l'article 24, alinéa 1, lettre a, de la loi doit être déposée
+auprès de la direction générale, respectivement l'office, au plus tard le 31 octobre de l'année scolaire en cours.
+
+Chapitre IV
+
+Surveillance de l'enseignement à domicile
+
+Art. 34
+Principe
+1 La direction générale, respectivement l’office, s’assure, au moins une fois par année, que l’enseignement
+dispensé à domicile est suffisant.
+2 A cette fin, la direction générale, respectivement l’office, peut exiger en tout temps des parents les
+renseignements et les documents nécessaires et exceptionnellement charger une personne la représentant
+d'assister à l'enseignement.
+3 Les élèves sont soumis en fin d'année scolaire à des évaluations, qui peuvent avoir lieu sous la forme
+d'examens ou de travaux de recherche organisées par la direction générale, respectivement l'office. Les
+modalités de ces évaluations sont définies dans une directive départementale.
+4 En cas de doute, l'élève peut être soumis en tout temps à des évaluations intermédiaires.
+5 Si l’enseignement apparaît insuffisant, la direction générale, respectivement l'office, met en demeure les
+parents de prendre les mesures appropriées.
+6 Si l’enseignement reste insuffisant après la mise en demeure, la direction générale, respectivement l'office,
+peut retirer l’autorisation d’enseignement à domicile. Elle octroie alors un court délai aux parents pour justifier
+de l'inscription de leur enfant en école privée ou dans l'enseignement public.
+7 A défaut, elle procède à un signalement au service de protection des mineurs.
+Art. 35
+Elèves à besoins éducatifs particuliers ou handicapés
+Lorsque la direction générale pressent chez un élève un besoin susceptible de faire l’objet d’une mesure
+individuelle en pédagogie spécialisée, elle le signale aux parents et leur propose sa collaboration pour le dépôt
+d'une demande auprès du service de la pédagogie spécialisée.
+Art. 36
+Devoir de collaboration des parents
+1 Les parents sont tenus de collaborer en tout temps avec la direction générale, respectivement l'office.
+2 Si l'obligation de renseigner ou de communiquer n'est pas respectée, la direction générale, respectivement
+l'office, peut limiter, assortir de conditions ou retirer l’autorisation d’enseignement à domicile.
+3 Dans ce dernier cas, la direction générale, respectivement l’office, octroie un court délai aux parents pour
+justifier de l'inscription de leur enfant en école privée ou dans l'enseignement public.
+4 A défaut, la direction générale, respectivement l’office, procède à un signalement au service de protection des
+mineurs.
+
+Chapitre V
+
+Evaluation
+
+Art. 37
+Evaluation du niveau scolaire
+1 Les évaluations effectuées en fin d'année scolaire permettent d'évaluer l'atteinte des objectifs de l'année de
+scolarité considérée.
+2 Les modalités d'évaluation sont définies par une directive départementale.
+3 La direction générale, respectivement l'office, informe les parents du résultat des évaluations ainsi que de la
+validation, la non-validation ou la validation par dérogation de l'année scolaire.
+4 Aucun bulletin scolaire n'est délivré. Sur demande écrite des parents, la direction générale, respectivement
+l'office, peut fournir une attestation de parcours scolaire.
+5 Les élèves instruits à domicile ne peuvent en principe pas doubler leur année scolaire.
+
+Chapitre VI
+
+Dispositions diverses
+
+Art. 38
+Renouvellement de l’autorisation d’enseignement à domicile
+1 L’autorisation d’enseignement à domicile pour l'enseignement régulier peut être renouvelée pour chaque
+année scolaire, par demande déposée avant le 30 avril de l'année en cours. Le délai est fixé au 1 er février de
+l'année en cours pour les élèves dont la scolarité à domicile est suivie par l'office.
+2 La direction générale, respectivement l'office, s'assure que les conditions d'octroi sont toujours réunies.
+Source SILGENEVE PUBLIC, 8
+
+rsGE C 1 10.83: Règlement relatif à l’enseignement privé (REPriv)
+
+Art. 39
+Intégration dans l'enseignement public en cours de scolarité
+1 L'élève scolarisé à domicile qui intègre l'enseignement public obligatoire régulier en cours de scolarité est
+placé en principe dans l'année de scolarité et le type de classe qui correspond à son âge et à son niveau de
+formation antérieur.
+2 Les articles 21A, alinéas 2 à 5, du règlement de l'enseignement primaire, du 7 juillet 1993, et 25, alinéas 1 et
+4, du règlement du cycle d'orientation, du 9 juin 2010, ainsi que le règlement relatif aux dispenses d'âge, du
+21 décembre 2011, demeurent réservés.
+Art. 40
+Admission au degré secondaire II
+Les élèves ayant terminé en enseignement à domicile leur 11e année d'enseignement obligatoire sont admis
+au sein du degré secondaire II sous réserve de la réussite des tests ou concours d'admission décrits dans le
+règlement relatif à l'admission dans l'enseignement secondaire II, du 14 avril 2021.
+
+Titre IV
+
+Voies de recours
+
+Art. 41
+Recours à la chambre administrative de la Cour de justice
+1 Les décisions du service d'autorisation et de surveillance de l'enseignement privé, ainsi que celles de la
+direction générale de l'enseignement obligatoire, respectivement de la direction générale de l'office médicopédagogique, prises en application du présent règlement peuvent faire l'objet d'un recours à la chambre
+administrative de la Cour de justice.
+2 Le délai de recours est de 30 jours pour les décisions finales et de 10 jours pour les décisions incidentes.
+3 Le résultat d'une évaluation scolaire ou d'aptitude, exprimé ou non sous forme de note, en cas d'enseignement
+à domicile, ne peut être revu par l’autorité de recours.
+4 Le résultat d'une évaluation scolaire ou d'aptitude ne peut pas faire l’objet d’un recours, sauf pour motif
+d’illégalité ou d’arbitraire et uniquement lorsqu'il constitue le fondement direct d'un retrait de l’autorisation
+d’enseignement à domicile.
+
+Titre V
+
 Dispositions finales et transitoires
 
-Art. 19(9) Clause abrogatoire
-Le règlement relatif à l’enseignement privé, du 28 juillet 1971, est abrogé.
-Art. 20(9) Entrée en vigueur
-Le présent règlement entre en vigueur le 1er septembre 2008.
+Art. 42
+Clause abrogatoire
+Le règlement relatif à l’enseignement privé, du 27 août 2008, est abrogé.
+Art. 43
+Entrée en vigueur
+Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
+Art. 44
+
+Dispositions transitoires
+Ecoles privées
+1 Les demandes d’autorisation d’exploiter une école privée, déposées avant l'entrée en vigueur du présent
+règlement et en cours d'examen, sont régies par le règlement relatif à l'enseignement privé, du 27 août 2008.
+2 Il en va de même pour les écoles privées ayant déjà reçu une autorisation provisoire d’exploiter une école
+privée.
+Accueil adapté à l’âge des enfants (art. 8, al. 4)
+3 Les conditions d'accueil adaptées à l'âge des enfants doivent être définies le 31 décembre 2023 au plus tard
+en concertation avec les écoles privées et sont définies dans le présent règlement en vue de la rentrée scolaire
+2024.
+Enseignement à domicile
+4 La ou les personnes qui dispensent un enseignement à un élève scolarisé à domicile depuis au moins 3 ans,
+au moment de l'entrée en vigueur du présent règlement, sont réputées remplir les conditions de l'article 28,
+alinéas 1 et 2, jusqu'au terme du degré d'enseignement concerné, pour autant qu’il n’y ait pas de lacunes dans
+l’instruction constatées lors des contrôles.
+5 Toute demande déposée pour un autre élève est soumise aux conditions de l'article 28, alinéas 1 et 2.
 
 RSG
 
 Intitulé
 
 C 1 10.83 R relatif à l’enseignement privé
-Modifications :
-1. n. : 13/3
-2. n.t. : rectification selon 7C/1, B 2 05 (1/5,
-13/1a)
-3. n.t. : 15/1b
-4. n. : 10/3; n.t. : 10/1, 11/d, 12/1e
-5. n.t. : Remplacement de « office de la
-jeunesse » et « service de santé de la
-jeunesse » par « office de l’enfance et de
-la jeunesse » et « service de santé de
-l'enfance et de la jeunesse » : 1/5, 6
-6. a. : 13
-7. n.t. : 2°cons., 8/5
-8. n. : 5/3, 11/f, 12/1h;
-n.t. : 1, 2, 3/3, 5/2, 6, 7/1a, 7/1e, 7/1f,
-7/1h, 7/1i, 8, 9/1, 11/d, 11/e 1°, chap. IV
-du titre I, 12/1 phr. 1, 12/1d, 12/1e, 12/1f,
-12/1g, 14/1, 15;
-a. : 7/2, chap. III du titre I (d. : chap. IV-V
-du titre I >> chap. III-IV du titre I), 10,
-12/2
-9. n. : (d. : 16-17 >> 19-20) 16, 17, 18
-10. n.t. : rectification selon 7C/1, B 2 05 (8/1)
-11. n.t. : rectification selon 7C/1, B 2 05
-(1/2b)
+Modification : néant
 
 Date
 d'adoption
@@ -327,38 +630,12 @@ d'adoption
 Entrée en
 vigueur
 
-27.08.2008
+10.05.2023
 
-01.09.2008
+17.05.2023
 
-10.03.2010
-18.05.2010
+Source SILGENEVE PUBLIC, 9
 
-01.06.2010
-18.05.2010
+rsGE C 1 10.83: Règlement relatif à l’enseignement privé (REPriv)
 
-09.06.2010
-03.11.2010
-24.04.2013
-
-30.08.2010
-11.11.2010
-01.05.2013
-
-16.12.2015
-20.01.2016
-11.01.2017
-
-19.12.2015
-27.01.2016
-18.01.2017
-
-06.06.2018
-04.09.2018
-18.02.2019
-
-27.08.2018
-04.09.2018
-18.02.2019
-
-Source SILGENEVE PUBLIC, 5
+Source SILGENEVE PUBLIC, 10
