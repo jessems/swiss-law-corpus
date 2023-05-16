@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.10"
 title: "Règlement sur l’organisation de l’administration cantonale"
 lang: "fr"
-version: "2022-11-01"
-source: "https://www.lexfind.ch/tolv/222669/fr"
+version: "2023-05-17"
+source: "https://www.lexfind.ch/tolv/230284/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30883"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE B 4 05.10: Règlement sur l'organisation de l'administration cantonale (ROA
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er novembre 2022
+Dernières modifications au 17 mai 2023
 
 Règlement sur l'organisation de
 l'administration cantonale
@@ -136,7 +136,7 @@ Source SILGENEVE PUBLIC, 2
 rsGE B 4 05.10: Règlement sur l'organisation de l'administration cantonale (ROAC)
 7° la direction des affaires juridiques;
 b) le service de médiation scolaire;
-c) le service de l’enseignement privé;
+c) le service d'autorisation et de surveillance de l'enseignement privé;(19)
 d) le service de la recherche en éducation;
 e) le service écoles-médias;
 f) le service écoles et sport, art, citoyenneté;
@@ -171,7 +171,7 @@ i) la direction générale de l'enseignement obligatoire, qui comprend :
 2° les 19 établissements scolaires du cycle d’orientation;
 j) la direction générale de l'enseignement secondaire II, qui comprend :
 1° les 11 établissements du collège de Genève y compris le collège pour adultes,
-2° les 5 établissements de l'école de culture générale y compris l'école de culture générale pour adultes,(13)
+2° les 5 établissements de l'école de culture générale y compris l'école de culture générale pour adultes, (13)
 3° le service de l'accueil de l’enseignement secondaire II,
 4° le centre de formation pré-professionnelle,(12)
 5° les 7 centres de formation professionnelle;
@@ -514,6 +514,7 @@ a. : 5/1f, 5/1g (d. : 5/1h >> 5/1f), 5/2c
 17. n.t. : 4/1g 3°, 4/1h
 18. n.t. : 3/1g, 5/1d, 9/1c;
 a. : 3/1h (d. : 3/1i >> 3/1h)
+19. n.t. : 4/1c
 
 19.12.2018
 
@@ -556,5 +557,9 @@ a. : 3/1h (d. : 3/1i >> 3/1h)
 
 30.06.2021
 01.11.2022
+
+10.05.2023
+
+17.05.2023
 
 Source SILGENEVE PUBLIC, 8
