@@ -4,8 +4,8 @@ sr: "0.201"
 eli: "https://fedlex.data.admin.ch/eli/cc/1957/477_476_495"
 title: "Statut du 31 octobre 1951 de la Conférence de La Haye de droit international privé"
 lang: "fr"
-version: "2020-05-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/477_476_495/20200505/fr/xml/fedlex-data-admin-ch-eli-cc-1957-477_476_495-20200505-fr-xml-2.xml"
+version: "2023-05-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/477_476_495/20230517/fr/xml/fedlex-data-admin-ch-eli-cc-1957-477_476_495-20230517-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -33,7 +33,7 @@ Instrument d’acceptation déposé par la Suisse le 29 mars 2006
 
 Entré en vigueur le 1<sup>er</sup> janvier 2007
 
-(Etat le 5 mai 2020)
+(État le 17 mai 2023)
 
 Les Gouvernements des Pays ci-après énumérés:<br>la République Fédérale d’Allemagne, l’Autriche, la Belgique, le Danemark, l’Espagne, la Finlande, la France, l’Italie, le Japon, le Luxembourg, la Norvège,<br>les Pays-Bas, le Portugal, le Royaume-Uni de Grande-Bretagne et<br>d’Irlande du Nord, la Suède et la Suisse,
 
@@ -177,25 +177,15 @@ Les dispositions du présent Statut seront complétées par des Règlements, en 
 
 Les textes français et anglais du Statut, tel qu’amendé le premier janvier 2007, font également foi.
 
-# Suisse – Organe national[^5]
+Suisse – Organe national
 
-Office fédéral de la Justice (OFJ)
+Office fédéral de la Justice (OFJ)<br>Bundesrain 20<br>3003 Berne<br>Suisse<br>Tel.: +41 (58) 463 8864
 
-Bundesrain 20
+fax: +41 (58) 462 7864<br>e-mail: ipr@bj.admin.ch
 
-3003 Berne
+Champ d’application le 17 mai 2023
 
-Suisse
-
-Tel.: +41 (58) 463 8864
-
-fax: +41 (58) 462 7864
-
-e-mail: ipr@bj.admin.ch
-
-Champ d’application le 5 mai 2020
-
-| États parties | Ratification Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud | 14 février | 2002 | 14 février | 2002 |
 | Albanie | 4 juin | 2002 | 4 juin | 2002 |
@@ -223,6 +213,7 @@ Champ d’application le 5 mai 2020
 | Croatie | 1<sup>er</sup> octobre | 1995 S | 12 juin | 1995 |
 | Danemark | 26 février | 1954 | 15 juillet | 1955 |
 | Égypte | 24 avril | 1961 | 24 avril | 1961 |
+| El Salvador | 2 mars | 2022 | 2 mars | 2022 |
 | Équateur | 2 novembre | 2007 | 2 novembre | 2007 |
 | Espagne | 8 décembre | 1953 | 15 juillet | 1955 |
 | Estonie | 13 mai | 1998 | 13 mai | 1998 |
@@ -231,6 +222,7 @@ Champ d’application le 5 mai 2020
 | France | 20 avril | 1964 | 20 avril | 1964 |
 | Géorgie | 28 mai | 2001 | 28 mai | 2001 |
 | Grèce | 26 août | 1955 | 26 août | 1955 |
+| Honduras | 9 septembre | 2021 | 9 septembre | 2021 |
 | Hongrie | 6 janvier | 1987 | 6 janvier | 1987 |
 | Inde | 13 mars | 2008 | 13 mars | 2008 |
 | Irlande | 26 août | 1955 | 26 août | 1955 |
@@ -251,7 +243,10 @@ Champ d’application le 5 mai 2020
 | Mexique | 18 mars | 1986 | 18 mars | 1986 |
 | Moldova | 16 mars | 2016 | 16 mars | 2016 |
 | Monaco | 8 août | 1996 | 8 août | 1996 |
+| Mongolie | 1<sup>er</sup> juillet | 2021 | 1<sup>er</sup> juillet | 2021 |
 | Monténégro | 1<sup>er</sup> mars | 2007 S | 3 juin | 2006 |
+| Namibie | 19 janvier | 2021 | 19 janvier | 2021 |
+| Nicaragua | 21 octobre | 2020 | 21 octobre | 2020 |
 | Norvège | 15 juillet | 1955 | 15 juillet | 1955 |
 | Nouvelle-Zélande <sup>a</sup> | 5 février | 2002 | 5 février | 2002 |
 | Ouzbékistan | 4 mars | 2020 | 4 mars | 2020 |
@@ -270,7 +265,7 @@ Champ d’application le 5 mai 2020
 | République tchèque | 1<sup>er</sup> avril | 1993 S | 28 janvier | 1993 |
 | Roumanie | 10 avril | 1991 | 10 avril | 1991 |
 | Royaume-Uni | 3 janvier | 1955 | 15 juillet | 1955 |
-| Russie | 6 décembre | 2001 A | 6 décembre | 2001 |
+| Russie | 6 décembre | 2001 | 6 décembre | 2001 |
 | Serbie | 1<sup>er</sup> juin | 2001 S | 26 avril | 2001 |
 | Singapour | 9 avril | 2014 | 9 avril | 2014 |
 | Slovaquie | 1<sup>er</sup> juin | 1993 S | 26 avril | 1993 |
@@ -279,6 +274,7 @@ Champ d’application le 5 mai 2020
 | Suède | 9 décembre | 1953 | 15 juillet | 1955 |
 | Suisse | 6 mai | 1957 | 6 mai | 1957 |
 | Suriname | 7 octobre | 1977 | 7 octobre | 1977 |
+| Thaïlande | 3 mars | 2021 | 3 mars | 2021 |
 | Tunisie | 4 novembre | 2014 | 4 novembre | 2014 |
 | Turquie | 26 août | 1955 | 26 août | 1955 |
 | Ukraine | 3 décembre | 2003 | 3 décembre | 2003 |
@@ -287,10 +283,9 @@ Champ d’application le 5 mai 2020
 | Venezuela | 25 juillet | 1979 | 25 juillet | 1979 |
 | Vietnam | 10 avril | 2013 | 10 avril | 2013 |
 | Zambie | 17 mai | 2013 | 17 mai | 2013 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de la Conférence de La Haye: www.hcch.net/ > Français > Instruments > Conventions, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup>Le statut ne s’applique pas au Tokélaou. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet du Gouvernement des Pays-Bas: www.overheid.nl > English > Treaty Database, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Le statut ne s’applique pas au Tokélaou. |  |  |  |  |
 
 [^1]: La date du 1er mars 1954 indiquée au RO est erronée.
 [^2]: Art. 2 al. 1 de l’AF du 5 mars 1957 (RO 1957 465)
 [^3]: RO 2007 425
 [^4]: Non publiés au RO.
-[^5]: RO 2014 479
