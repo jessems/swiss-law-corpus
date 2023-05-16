@@ -4,8 +4,8 @@ sr: "0.211.221.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/99"
 title: "Übereinkommen vom 29. Mai 1993 über den Schutz von Kindern und die Zusammenarbeit auf dem Gebiet der Internationalen Adoption (mit Verzeichnis)"
 lang: "de"
-version: "2020-09-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/99/20200903/de/xml/fedlex-data-admin-ch-eli-cc-2003-99-20200903-de-xml-2.xml"
+version: "2023-05-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/99/20230517/de/xml/fedlex-data-admin-ch-eli-cc-2003-99-20230517-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 24. September 2002
 
 In Kraft getreten für die Schweiz am 1. Januar 2003
 
-(Stand am 3. September 2020)
+(Stand am 17. Mai 2023)
 
 Die Unterzeichnerstaaten dieses Übereinkommens,
 
@@ -390,9 +390,9 @@ Zentrale eidgenössische Behörde
 
 Bundesamt für Justiz <br>Fachbereich Internationales Privatrecht <br>Bundesrain 20 <br>3003 Bern <br>Schweiz<br>Telefon +41 (58) 463 8864 <br>Telefax +41 (58) 462 7864 <br>E-Mail: kindesschutz@bj.admin.ch
 
-Zuständige kantonale Behörden*[^4]*
+Zuständige kantonale Behörden[^4]
 
-Geltungsbereich am 3. September 2020
+Geltungsbereich am 17. Mai 2023
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -406,12 +406,15 @@ Geltungsbereich am 3. September 2020
 | Belize | 20. Dezember | 2005 B | 1. April | 2006 |
 | Benin | 28. Juni | 2018 | 1. Oktober | 2018 |
 | Bolivien* | 12. März | 2002 | 1. Juli | 2002 |
+| Botsuana | 14. November | 2022 B | 1. März | 2023 |
 | Brasilien* | 10. März | 1999 | 1. Juli | 1999 |
 | Bulgarien* | 15. Mai | 2002 | 1. September | 2002 |
 | Burkina Faso* | 11. Januar | 1996 | 1. Mai | 1996 |
 | Burundi | 15. Oktober | 1998 B | 1. Februar | 1999 |
 | Chile | 13. Juli | 1999 | 1. November | 1999 |
 | China* | 16. September | 2005 | 1. Januar | 2006 |
+| Hongkong | 1. Januar | 2006 | 1. Januar | 2006 |
+| Macau | 1. Januar | 2006 | 1. Januar | 2006 |
 | Costa Rica | 30. Oktober | 1995 | 1. Februar | 1996 |
 | Côte d’Ivoire | 11. Juni | 2015 B | 1. Oktober | 2015 |
 | Dänemark* | 2. Juli | 1997 | 1. November | 1997 |
@@ -467,16 +470,17 @@ Geltungsbereich am 3. September 2020
 | Neuseeland | 18. September | 1998 B | 1. Januar | 1999 |
 | Niederlande | 26. Juni | 1998 | 1. Oktober | 1998 |
 | Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 18. Oktober | 2010 | 1. Februar | 2011 |
+| Niger <sup>f</sup> | 24. Mai | 2021 B | 1. September | 2021 |
 | Nordmazedonien | 23. Dezember | 2008 B | 1. April | 2009 |
 | Norwegen* | 25. September | 1997 | 1. Januar | 1998 |
 | Österreich* | 19. Mai | 1999 | 1. September | 1999 |
 | Panama* | 29. September | 1999 | 1. Januar | 2000 |
 | Paraguay | 13. Mai | 1998 B | 1. September | 1998 |
-| Peru* | 14. September | 1995 | 1. Januar | 1996 |
+| Peru | 14. September | 1995 | 1. Januar | 1996 |
 | Philippinen | 2. Juli | 1996 | 1. November | 1996 |
 | Polen* | 12. Juni | 1995 | 1. Oktober | 1995 |
 | Portugal* | 19. März | 2004 | 1. Juli | 2004 |
-| Ruanda <sup>f</sup> | 28. März | 2012 B | 1. Juli | 2012 |
+| Ruanda <sup>g</sup> | 28. März | 2012 B | 1. Juli | 2012 |
 | Rumänien | 28. Dezember | 1994 | 1. Mai | 1995 |
 | Sambia | 11. Juni | 2015 B | 1. Oktober | 2015 |
 | San Marino | 6. Oktober | 2004 B | 1. Februar | 2005 |
@@ -488,7 +492,8 @@ Geltungsbereich am 3. September 2020
 | Slowakei | 6. Juni | 2001 | 1. Oktober | 2001 |
 | Slowenien | 24. Januar | 2002 | 1. Mai | 2002 |
 | Spanien* | 11. Juli | 1995 | 1. November | 1995 |
-| Sri Lanka* | 23. Januar | 1995 | 1. Mai | 1995 |
+| Sri Lanka | 23. Januar | 1995 | 1. Mai | 1995 |
+| St. Kitts und Nevis | 26. Oktober | 2020 B | 1. Februar | 2021 |
 | Südafrika | 21. August | 2003 B | 1. Dezember | 2003 |
 | Thailand | 29. April | 2004 | 1. August | 2004 |
 | Togo | 12. Oktober | 2009 B | 1. Februar | 2010 |
@@ -501,14 +506,15 @@ Geltungsbereich am 3. September 2020
 | Vereinigtes Königreich* | 27. Februar | 2003 | 1. Juni | 2003 |
 | Insel Man | 1. Juli | 2003 | 1. November | 2003 |
 | Vietnam | 1. November | 2011 | 1. Februar | 2012 |
-| Zypern* | 20. Februar | 1995 | 1. Juni | 1995 |
-| * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Haager Konferenz: www.hcch.net/ > Français > Instruments > Conventions eingesehen <br>oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
-| <sup>a</sup>Der Beitritt Ghanas wurde durch Zypern und Spanien nicht angenommen. |  |  |  |  |
-| <sup>b</sup>Der Beitritt Guatemalas wurde durch Kanada, Deutschland, die Niederlande, Spanien und das Vereinigte Königreich nicht angenommen. |  |  |  |  |
-| <sup>c</sup>Der Beitritt Guineas wurde durch Deutschland nicht angenommen. |  |  |  |  |
-| <sup>d</sup>Der Beitritt Kambodschas wurde durch Deutschland, die Niederlande und das Vereinigte Königreich nicht angenommen. |  |  |  |  |
-| <sup>e</sup>Der Beitritt Lesothos wurde durch Deutschland nicht angenommen. |  |  |  |  |
-| <sup>f</sup>Der Beitritt Ruandas wurde durch Deutschland nicht angenommen. |  |  |  |  |
+| Zypern | 20. Februar | 1995 | 1. Juni | 1995 |
+| * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die englischen Texte können auf der Internetseite der Niederländischen Regierung: www.overheid.nl > English > Treaty Database > 005234 eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| <sup>a</sup> Der Beitritt Ghanas wurde durch Zypern und Spanien nicht angenommen. |  |  |  |  |
+| <sup>b</sup> Der Beitritt Guatemalas wurde durch Kanada, Deutschland, die Niederlande, Spanien und das Vereinigte Königreich nicht angenommen. |  |  |  |  |
+| <sup>c</sup> Der Beitritt Guineas wurde durch Deutschland nicht angenommen. |  |  |  |  |
+| <sup>d</sup> Der Beitritt Kambodschas wurde durch Deutschland, die Niederlande und das Vereinigte Königreich nicht angenommen. |  |  |  |  |
+| <sup>e</sup> Der Beitritt Lesothos wurde durch Deutschland nicht angenommen. |  |  |  |  |
+| <sup>f</sup> Der Beitritt Nigers wurde von Deutschland, Griechenland und den Niederlanden nicht angenommen. |  |  |  |  |
+| <sup>g</sup> Der Beitritt Ruandas wurde durch Deutschland nicht angenommen. |  |  |  |  |
 
 # Erklärungen
 
@@ -525,4 +531,4 @@ Nach Artikel 25 erklärt die Schweiz, dass sie nicht verpflichtet ist, aufgrund 
 [^1]: AS 2003 414
 [^2]: SR 0.107
 [^3]: AS 2008 5909
-[^4]: Die Übersicht über die Zuständige kantonale Behörde kann auf der Internetseite des Bundesamt für Justiz: https://www.bj.admin.ch/dam/data/bj/gesellschaft/adoption/zentralbehoerden.pdf eingesehen.
+[^4]: Die Übersicht über die Zuständige kantonale Behörde kann eingesehen werden auf der Internetseite des Bundesamt für Justiz: www.bj.admin.ch/ > Gesellschaft > Internationale Adoptionen.

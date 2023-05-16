@@ -4,28 +4,22 @@ sr: "0.211.221.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/99"
 title: "Convention du 29 mai 1993 sur la protection des enfants et la coopération en matière d'adoption internationale (avec liste)"
 lang: "fr"
-version: "2020-09-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/99/20200903/fr/xml/fedlex-data-admin-ch-eli-cc-2003-99-20200903-fr-xml-2.xml"
+version: "2023-05-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/99/20230517/fr/xml/fedlex-data-admin-ch-eli-cc-2003-99-20230517-fr-xml-2.xml"
 format: "akn"
 ---
 
 0.211.221.311
 
-RO **2003** 415
+<sup></sup>RO **2003** 415; FF **1999** 5129
 
 Texte original
 
 Convention<br>sur la protection des enfants et la coopération en matière d’adoption internationale
 
-Conclue à La Haye le 29 mai 1993
+Conclue à La Haye le 29 mai 1993<br>Approuvée par l’Assemblée fédérale le 22 juin 2001[^1]<br>Instrument de ratification déposé par la Suisse le 24 septembre 2002<br>Entrée en vigueur pour la Suisse le 1<sup>er</sup> janvier 2003
 
-Approuvée par l’Assemblée fédérale le 22 juin 2001[^1]
-
-Instrument de ratification déposé par la Suisse le 24 septembre 2002
-
-Entrée en vigueur pour la Suisse le 1<sup>er</sup> janvier 2003
-
-(Etat le 3 septembre 2020)
+(État le 17 mai 2023)
 
 Les États signataires de la présente Convention,
 
@@ -39,7 +33,7 @@ convaincus de la nécessité de prévoir des mesures pour garantir que les adopt
 
 désirant établir à cet effet des dispositions communes qui tiennent compte des principes reconnus par les instruments internationaux, notamment par la Convention des Nations Unies sur les droits de l’enfant[^2], du 20 novembre 1989, et par la Déclaration des Nations Unies sur les principes sociaux et juridiques applicables à la protection et au bien-être des enfants, envisagés surtout sous l’angle des pratiques en matière d’adoption et de placement familial sur les plans national et international (Résolution de l’Assemblée générale 41/85, du 3 décembre 1986),
 
-*sont convenus des dispositions suivantes:*
+sont convenus des dispositions suivantes:
 
 # Chapitre I Champ d’application de la Convention
 
@@ -410,11 +404,11 @@ Téléfax +41 (58) 462 7864
 
 e-mail: kindesschutz@bj.admin.ch
 
-Autorités centrales cantonales*[^3]*
+Autorités centrales cantonales[^3]
 
-Champ d’application le 3 septembre 2020
+Champ d’application le 17 mai 2023
 
-| États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud | 21 août | 2003 A | 1<sup>er</sup> décembre | 2003 |
 | Albanie | 12 septembre | 2000 | 1<sup>er</sup> janvier | 2001 |
@@ -429,6 +423,7 @@ Champ d’application le 3 septembre 2020
 | Belize | 20 décembre | 2005 A | 1<sup>er</sup> avril | 2006 |
 | Bénin | 28 juin | 2018 | 1<sup>er</sup> octobre | 2018 |
 | Bolivie* | 12 mars | 2002 | 1<sup>er</sup> juillet | 2002 |
+| Botswana | 14 novembre | 2022 A | 1<sup>er</sup> mars | 2023 |
 | Brésil* | 10 mars | 1999 | 1<sup>er</sup> juillet | 1999 |
 | Bulgarie* | 15 mai | 2002 | 1<sup>er</sup> septembre | 2002 |
 | Burkina Faso* | 11 janvier | 1996 | 1<sup>er</sup> mai | 1996 |
@@ -438,12 +433,14 @@ Champ d’application le 3 septembre 2020
 | Cap-Vert | 4 septembre | 2009 A | 1<sup>er</sup> janvier | 2010 |
 | Chili | 13 juillet | 1999 | 1<sup>er</sup> novembre | 1999 |
 | Chine* | 16 septembre | 2005 | 1<sup>er</sup> janvier | 2006 |
-| Chypre* | 20 février | 1995 | 1<sup>er</sup> juin | 1995 |
+| Hong Kong | 1<sup>er</sup> janvier | 2006 | 1<sup>er</sup> janvier | 2006 |
+| Macao | 1<sup>er</sup> janvier | 2006 | 1<sup>er</sup> janvier | 2006 |
+| Chypre | 20 février | 1995 | 1<sup>er</sup> juin | 1995 |
 | Colombie* | 13 juillet | 1998 | 1<sup>er</sup> novembre | 1998 |
 | Congo (Kinshasa) | 11 décembre | 2019 A | 1<sup>er</sup> avril | 2020 |
 | Costa Rica | 30 octobre | 1995 | 1<sup>er</sup> février | 1996 |
 | Côte d’Ivoire | 11 juin | 2015 A | 1<sup>er</sup> octobre | 2015 |
-| Croatie<sup>*</sup> | 5 décembre | 2013 A | 1<sup>er</sup> avril | 2014 |
+| Croatie* | 5 décembre | 2013 A | 1<sup>er</sup> avril | 2014 |
 | Cuba | 20 février | 2007 A | 1<sup>er</sup> juin | 2007 |
 | Danemark* | 2 juillet | 1997 | 1<sup>er</sup> novembre | 1997 |
 | [tab] Groenland | 4 septembre | 2009 | 1<sup>er</sup> janvier | 2010 |
@@ -476,7 +473,7 @@ Champ d’application le 3 septembre 2020
 | Kirghizistan | 12 août | 2016 A | 1<sup>er</sup> novembre | 2016 |
 | Lesotho <sup>e</sup> | 24 août | 2012 A | 1<sup>er</sup> décembre | 2012 |
 | Lettonie* | 9 août | 2002 | 1<sup>er</sup> décembre | 2002 |
-| Liechtenstein<sup>*</sup> | 26 janvier | 2009 A | 1<sup>er</sup> mai | 2009 |
+| Liechtenstein* | 26 janvier | 2009 A | 1<sup>er</sup> mai | 2009 |
 | Lituanie | 29 avril | 1998 A | 1<sup>er</sup> août | 1998 |
 | Luxembourg* | 5 juillet | 2002 | 1<sup>er</sup> novembre | 2002 |
 | Macédoine du Nord | 23 décembre | 2008 A | 1<sup>er</sup> avril | 2009 |
@@ -488,15 +485,16 @@ Champ d’application le 3 septembre 2020
 | Moldova | 10 avril | 1998 A | 1<sup>er</sup> août | 1998 |
 | Monaco | 29 juin | 1999 A | 1<sup>er</sup> octobre | 1999 |
 | Mongolie | 25 avril | 2000 A | 1<sup>er</sup> août | 2000 |
-| Monténégro<sup>*</sup> | 9 mars | 2012 A | 1<sup>er</sup> juillet | 2012 |
+| Monténégro* | 9 mars | 2012 A | 1<sup>er</sup> juillet | 2012 |
 | Namibie* | 21 septembre | 2015 A | 1<sup>er</sup> janvier | 2016 |
+| Niger <sup>f</sup> | 24 mai | 2021 A | 1<sup>er</sup> septembre | 2021 |
 | Norvège* | 25 septembre | 1997 | 1<sup>er</sup> janvier | 1998 |
 | Nouvelle-Zélande | 18 septembre | 1998 A | 1<sup>er</sup> janvier | 1999 |
 | Panama* | 29 septembre | 1999 | 1<sup>er</sup> janvier | 2000 |
 | Paraguay | 13 mai | 1998 A | 1<sup>er</sup> septembre | 1998 |
 | Pays-Bas | 26 juin | 1998 | 1<sup>er</sup> octobre | 1998 |
 | Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 18 octobre | 2010 | 1<sup>er</sup> février | 2011 |
-| Pérou* | 14 septembre | 1995 | 1<sup>er</sup> janvier | 1996 |
+| Pérou | 14 septembre | 1995 | 1<sup>er</sup> janvier | 1996 |
 | Philippines | 2 juillet | 1996 | 1<sup>er</sup> novembre | 1996 |
 | Pologne* | 12 juin | 1995 | 1<sup>er</sup> octobre | 1995 |
 | Portugal* | 19 mars | 2004 | 1<sup>er</sup> juillet | 2004 |
@@ -505,14 +503,15 @@ Champ d’application le 3 septembre 2020
 | Roumanie | 28 décembre | 1994 | 1<sup>er</sup> mai | 1995 |
 | Royaume-Uni* | 27 février | 2003 | 1<sup>er</sup> juin | 2003 |
 | [tab] Île de Man | 1<sup>er</sup> juillet | 2003 | 1<sup>er</sup> novembre | 2003 |
-| Rwanda <sup>f</sup> | 28 mars | 2012 A | 1<sup>er</sup> juillet | 2012 |
+| Rwanda <sup>g</sup> | 28 mars | 2012 A | 1<sup>er</sup> juillet | 2012 |
+| Saint-Kitts-et-Nevis | 26 octobre | 2020 A | 1<sup>er</sup> février | 2021 |
 | Saint-Marin | 6 octobre | 2004 A | 1<sup>er</sup> février | 2005 |
 | Sénégal | 24 août | 2011 A | 1<sup>er</sup> décembre | 2011 |
 | Serbie | 18 décembre | 2013 A | 1<sup>er</sup> avril | 2014 |
 | Seychelles | 26 juin | 2008 A | 1<sup>er</sup> octobre | 2008 |
 | Slovaquie | 6 juin | 2001 | 1<sup>er</sup> octobre | 2001 |
 | Slovénie | 24 janvier | 2002 | 1<sup>er</sup> mai | 2002 |
-| Sri Lanka* | 23 janvier | 1995 | 1<sup>er</sup> mai | 1995 |
+| Sri Lanka | 23 janvier | 1995 | 1<sup>er</sup> mai | 1995 |
 | Suède* | 28 mai | 1997 | 1<sup>er</sup> septembre | 1997 |
 | Suisse* | 24 septembre | 2002 | 1<sup>er</sup> janvier | 2003 |
 | Thaïlande | 29 avril | 2004 | 1<sup>er</sup> août | 2004 |
@@ -522,7 +521,7 @@ Champ d’application le 3 septembre 2020
 | Venezuela* | 10 janvier | 1997 | 1<sup>er</sup> mai | 1997 |
 | Vietnam | 1<sup>er</sup> novembre | 2011 | 1<sup>er</sup> février | 2012 |
 | Zambie | 11 juin | 2015 A | 1<sup>er</sup> octobre | 2015 |
-| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de la Conférence de La Haye: www.hcch.net/ > Français > Instruments > Conventions, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup>L’adhésion du Cambodge n’a pas été accéptée par l’Allemagne, les Pay-Bas et<br>le Royaume-Uni.<sup>b</sup>L’adhésion du Ghana n’a pas été accéptée par Chypre et l’Espagne.<sup>c</sup>L’adhésion du Guatemala n’a pas été acceptée par l’Allemagne, le Canada, l’Espagne, les Pays-Bas et le Royaume-Uni.<sup>d</sup>L’adhésion de la Guinée n’a pas été acceptée par l’Allemagne.<sup>e</sup>L’adhésion du Lesotho n’a pas été accéptée par l’Allemagne.<sup>f</sup>L’adhésion du Rwanda n’a pas été accéptée par l’Allemagne. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet du Gouvernement des Pays-Bas: www.overheid.nl > English > Treaty Database, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> L’adhésion du Cambodge n’a pas été accéptée par l’Allemagne, les Pay-Bas et<br>le Royaume-Uni.<sup>b</sup> L’adhésion du Ghana n’a pas été accéptée par Chypre et l’Espagne.<sup>c</sup> L’adhésion du Guatemala n’a pas été acceptée par l’Allemagne, le Canada, l’Espagne, les Pays-Bas et le Royaume-Uni.<sup>d</sup> L’adhésion de la Guinée n’a pas été acceptée par l’Allemagne.<sup>e</sup> L’adhésion du Lesotho n’a pas été accéptée par l’Allemagne.<sup>f</sup> L’adhésion du Niger n’est pas acceptée par l’Allemagne, la Grèce et les Pays-Bas.<sup>g</sup> L’adhésion du Rwanda n’a pas été accéptée par l’Allemagne. |  |  |  |  |
 
 Déclarations
 
@@ -534,8 +533,8 @@ La Suisse déclare que les adoptions d’enfants dont la résidence habituelle e
 
 Art. 25
 
-La Suisse déclare qu’elle ne sera pas tenue de reconnaître en vertu de la Convention les adoptions faites conformément à un accord conclu en application de l’art. 39 par. 2 , de celle -ci.
+La Suisse déclare qu’elle ne sera pas tenue de reconnaître en vertu de la Convention les adoptions faites conformément à un accord conclu en application de l’art. 39 par. 2, de celle -ci.
 
 [^1]: RO 2003 414
 [^2]: RS 0.107
-[^3]: La liste des autorités centrales cantonales peut être consultée à l’adresse du site Internet de l’Office fédérale de la justice: https://www.bj.admin.ch/dam/data/bj/gesellschaft/adoption/zentralbehoerden.pdf
+[^3]: La liste des autorités centrales cantonales peut être consultée à l’adresse du site Internet de l’Office fédérale de la justice: www.bj.admin.ch > Société > Adoption internationale

@@ -4,8 +4,8 @@ sr: "0.211.221.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/99"
 title: "Convenzione del 29 maggio 1993 sulla protezione dei minori e sulla cooperazione in materia di adozione internazionale (Elenco)"
 lang: "it"
-version: "2020-09-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/99/20200903/it/xml/fedlex-data-admin-ch-eli-cc-2003-99-20200903-it-xml-2.xml"
+version: "2023-05-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/99/20230517/it/xml/fedlex-data-admin-ch-eli-cc-2003-99-20230517-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Convenzione<br>sulla protezione dei minori e sulla cooperazione<br>in materia di adozione internazionale
 
-Conclusa all’Aia il 29 maggio 1993
+Conclusa all’Aia il 29 maggio 1993<br>Approvata dall’Assemblea federale il 22 giugno 2001[^1]<br>Ratificata dalla Svizzera con strumento depositato il 24 settembre 2002<br>Entrata in vigore per la Svizzera il 1° gennaio 2003
 
-Approvata dall’Assemblea federale il 22 giugno 2001[^1]
-
-Ratificata dalla Svizzera con strumento depositato il 24 settembre 2002
-
-Entrata in vigore per la Svizzera il 1° gennaio 2003
-
-(Stato 3 settembre 2020)
+(Stato 17 maggio 2023)
 
 Gli Stati firmatari della presente Convenzione,
 
@@ -415,9 +409,9 @@ Telefax +41 (58) 462 7864
 
 e-mail: kindesschutz@bj.admin.ch
 
-Autorità centrali cantonali*[^3]*
+Autorità centrali cantonali[^3]
 
-Campo d’applicazione il 3 settembre 2020
+Campo d’applicazione il 17 maggio 2023
 
 | Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -432,6 +426,7 @@ Campo d’applicazione il 3 settembre 2020
 | Belize | 20 dicembre | 2005 A | 1° aprile | 2006 |
 | Benin | 28 giugno | 2018 | 1° ottobre | 2018 |
 | Bolivia<sup>*</sup> | 12 marzo | 2002 | 1° luglio | 2002 |
+| Botswana | 14 novembre | 2022 A | 1° marzo | 2023 |
 | Brasile<sup>*</sup> | 10 marzo | 1999 | 1° luglio | 1999 |
 | Bulgaria<sup>*</sup> | 15 maggio | 2002 | 1° settembre | 2002 |
 | Burkina Faso<sup>*</sup> | 11 gennaio | 1996 | 1° maggio | 1996 |
@@ -442,7 +437,9 @@ Campo d’applicazione il 3 settembre 2020
 | Ceca, Repubblica | 11 febbraio | 2000 | 1° giugno | 2000 |
 | Cile | 13 luglio | 1999 | 1° novembre | 1999 |
 | Cina<sup>*</sup> | 16 settembre | 2005 | 1° gennaio | 2006 |
-| Cipro<sup>*</sup> | 20 febbraio | 1995 | 1° giugno | 1995 |
+| Hong Kong | 1° gennaio | 2006 | 1° gennaio | 2006 |
+| Macao | 1° gennaio | 2006 | 1° gennaio | 2006 |
+| Cipro | 20 febbraio | 1995 | 1° giugno | 1995 |
 | Colombia<sup>*</sup> | 13 luglio | 1998 | 1° novembre | 1998 |
 | Congo (Kinshasa) | 11 dicembre | 2019 A | 1° aprile | 2020 |
 | Costa d’Avorio | 11 giugno | 2015 A | 1° ottobre | 2015 |
@@ -494,19 +491,21 @@ Campo d’applicazione il 3 settembre 2020
 | Mongolia | 25 aprile | 2000 A | 1° agosto | 2000 |
 | Montenegro<sup>*</sup> | 9 marzo | 2012 A | 1° luglio | 2012 |
 | Namibia<sup>*</sup> | 21 settembre | 2015 A | 1° gennaio | 2016 |
+| Niger <sup>f</sup> | 24 maggio | 2021 A | 1° settembre | 2021 |
 | Norvegia<sup>*</sup> | 25 settembre | 1997 | 1° gennaio | 1998 |
 | Nuova Zelanda | 18 settembre | 1998 A | 1° gennaio | 1999 |
 | Paesi Bassi | 26 giugno | 1998 | 1° ottobre | 1998 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 18 ottobre | 2010 | 1° febbraio | 2011 |
+| Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 18 ottobre | 2010 | 1° febbraio | 2011 |
 | Panama<sup>*</sup> | 29 settembre | 1999 | 1° gennaio | 2000 |
 | Paraguay | 13 maggio | 1998 A | 1° settembre | 1998 |
-| Perù<sup>*</sup> | 14 settembre | 1995 | 1° gennaio | 1996 |
+| Perù | 14 settembre | 1995 | 1° gennaio | 1996 |
 | Polonia<sup>*</sup> | 12 giugno | 1995 | 1° ottobre | 1995 |
 | Portogallo<sup>*</sup> | 19 marzo | 2004 | 1° luglio | 2004 |
 | Regno Unito<sup>*</sup> | 27 febbraio | 2003 | 1° giugno | 2003 |
 | Man, Isola di | 1° luglio | 2003 | 1° novembre | 2003 |
 | Romania | 28 dicembre | 1994 | 1° maggio | 1995 |
-| Ruanda <sup>f</sup> | 28 marzo | 2012 A | 1° luglio | 2012 |
+| Ruanda <sup>g</sup> | 28 marzo | 2012 A | 1° luglio | 2012 |
+| Saint Kitts e Nevis | 26 ottobre | 2020 A | 1° febbraio | 2021 |
 | San Marino | 6 ottobre | 2004 A | 1° febbraio | 2005 |
 | Seicelle | 26 giugno | 2008 A | 1° ottobre | 2008 |
 | Senegal | 24 agosto | 2011 A | 1° dicembre | 2011 |
@@ -514,7 +513,7 @@ Campo d’applicazione il 3 settembre 2020
 | Slovacchia | 6 giugno | 2001 | 1° ottobre | 2001 |
 | Slovenia | 24 gennaio | 2002 | 1° maggio | 2002 |
 | Spagna<sup>*</sup> | 11 luglio | 1995 | 1° novembre | 1995 |
-| Sri Lanka<sup>*</sup> | 23 gennaio | 1995 | 1° maggio | 1995 |
+| Sri Lanka | 23 gennaio | 1995 | 1° maggio | 1995 |
 | Stati Uniti<sup>*</sup> | 12 dicembre | 2007 | 1° aprile | 2008 |
 | Sudafrica | 21 agosto | 2003 A | 1° dicembre | 2003 |
 | Svezia<sup>*</sup> | 28 maggio | 1997 | 1° settembre | 1997 |
@@ -527,17 +526,18 @@ Campo d’applicazione il 3 settembre 2020
 | Venezuela<sup>*</sup> | 10 gennaio | 1997 | 1° maggio | 1997 |
 | Vietnam | 1° novembre | 2011 | 1° febbraio | 2012 |
 | Zambia | 11 giugno | 2015 A | 1° ottobre | 2015 |
-| * Riserve e dichiarazioni.Le riserve e dichiarazione non sono pubblicate nella RU, eccetto quelle della Svizzera. I testi, francese ed inglese, possono essere consultati sul sito Internet del Consiglio d’Europa: www.coe.int > Explorer > Bureau des Traités > Liste complète, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| a L’adesione della Cambogia non è stata accettata dalla Germania, dai Paesi Bassi e dal Regno Unito. |  |  |  |  |
-| b L’adesione del Ghana non è stata accettata da Cipro e dalla Spagna. |  |  |  |  |
-| c L’adesione del Guatemala non è stata accettata dal Canada, dalla Germania, dai Paesi Bassi, dal Regno Unito e dalla Spagna. |  |  |  |  |
-| d L’adesione della Guinea non è stata accettata dalla Germania. |  |  |  |  |
-| e L’adesione della Lesotho non è stata accettata dalla Germania. |  |  |  |  |
-| <sup>f</sup>L’adesione della Ruanda non è stata accettata dalla Germania. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e dichiarazione non sono pubblicate nella RU, eccetto quelle della Svizzera. I testi in inglese possono essere consultati sul sito Internet del Governo Paesi Bassi: www.overheid.nl > English > Treaty Database, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>a</sup> L’adesione della Cambogia non è stata accettata dalla Germania, dai Paesi Bassi e dal Regno Unito. |  |  |  |  |
+| <sup>b</sup> L’adesione del Ghana non è stata accettata da Cipro e dalla Spagna. |  |  |  |  |
+| <sup>c</sup> L’adesione del Guatemala non è stata accettata dal Canada, dalla Germania, dai Paesi Bassi, dal Regno Unito e dalla Spagna. |  |  |  |  |
+| <sup>d</sup> L’adesione della Guinea non è stata accettata dalla Germania. |  |  |  |  |
+| <sup>e</sup> L’adesione della Lesotho non è stata accettata dalla Germania. |  |  |  |  |
+| <sup>f</sup> L’adesione del Niger non è accettata da Germania, Grecia e Paesi Bassi. |  |  |  |  |
+| <sup>g</sup> L’adesione della Ruanda non è stata accettata dalla Germania. |  |  |  |  |
 
 Dichiarazioni
 
-Svizzera
+**Svizzera**
 
 Articolo 22
 
@@ -549,4 +549,4 @@ La Svizzera dichiara che in virtù della Convenzione essa non sarà tenuta a ric
 
 [^1]: RU 2003 414
 [^2]: RS 0.107
-[^3]: L’elenco delle Autorità centrali cantonali puo essere consultato sul sito Internet dell’Ufficio federale di giustizia: https://www.bj.admin.ch/dam/data/bj/gesellschaft/adoption/zentralbehoerden.pdf
+[^3]: L’elenco delle Autorità centrali cantonali puo essere consultato sul sito Internet dell’Ufficio federale di giustizia: www.bj.admin.ch > Società > Adozione internazionale
