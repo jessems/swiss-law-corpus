@@ -4,8 +4,8 @@ sr: "0.201"
 eli: "https://fedlex.data.admin.ch/eli/cc/1957/477_476_495"
 title: "Statuto del 31 ottobre 1951 della Conferenza dell'Aia di diritto internazionale privato"
 lang: "it"
-version: "2020-05-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/477_476_495/20200505/it/xml/fedlex-data-admin-ch-eli-cc-1957-477_476_495-20200505-it-xml-2.xml"
+version: "2023-05-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/477_476_495/20230517/it/xml/fedlex-data-admin-ch-eli-cc-1957-477_476_495-20230517-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -17,23 +17,11 @@ Traduzione
 
 Statuto<br>della Conferenza dell’Aia<br>di Diritto Internazionale Privato
 
-Conchiuso all’Aia il 31 ottobre 1951[^1]
+Conchiuso all’Aia il 31 ottobre 1951[^1]<br>Approvato dall’Assemblea federale il 5 marzo 1957[^2]<br>Istrumento d’approvazione depositato dalla Svizzera il 6 maggio 1957<br>Entrato in vigore per la Svizzera il 6 maggio 1957
 
-Approvato dall’Assemblea federale il 5 marzo 1957[^2]
+Emendato della Ventesima sessione della Conferenza all’Aia il 30 giugno 2005[^3]<br>Approvato dagli Stati membri secondo l’articolo 12 il 30 settembre 2006<br>Strumenti depositati dalla Svizzera il 29 marzo 2006<br>Entrato in vigore 1° gennaio 2007
 
-Istrumento d’approvazione depositato dalla Svizzera il 6 maggio 1957
-
-Entrato in vigore per la Svizzera il 6 maggio 1957
-
-Emendato della Ventesima sessione della Conferenza all’Aia il 30 giugno 2005[^3]
-
-Approvato dagli Stati membri secondo l’articolo 12 il 30 settembre 2006
-
-Strumenti depositati dalla Svizzera il 29 marzo 2006
-
-Entrato in vigore 1° gennaio 2007
-
-(Stato 5 maggio 2020)
+(Stato 17 maggio 2023)
 
 I Governi dei Paesi di seguito specificati:<br>Repubblica federale di Germania, Austria, Belgio, Danimarca, Spagna, Finlandia, Francia, Italia, Giappone, Lussemburgo, Norvegia, Paesi Bassi, Portogallo,<br>Regno Unito di Gran Bretagna e Irlanda del Nord, Svezia e Svizzera,
 
@@ -181,9 +169,9 @@ Svizzera – Organo nazionale
 
 Ufficio federale di giustizia (UFG)<br>Bundesrain 20<br>3003 Berna<br>Svizzera<br>Tel.: +41 (58) 463 8864<br>fax: +41 (58) 462 7864<br>e-mail: ipr@bj.admin.ch
 
-Campo d’applicazione il 5 maggio 2020
+Campo d’applicazione il 17 maggio 2023
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica Adesione Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 4 giugno | 2002 | 4 giugno | 2002 |
 | Andorra | 11 giugno | 2015 | 11 giugno | 2015 |
@@ -212,6 +200,7 @@ Campo d’applicazione il 5 maggio 2020
 | Dominicana, Repubblica | 4 marzo | 2020 | 4 marzo | 2020 |
 | Ecuador | 2 novembre | 2007 | 2 novembre | 2007 |
 | Egitto | 24 aprile | 1961 | 24 aprile | 1961 |
+| El Salvador | 2 marzo | 2022 | 2 marzo | 2022 |
 | Estonia | 13 maggio | 1998 | 13 maggio | 1998 |
 | Filippine | 14 luglio | 2010 | 14 luglio | 2010 |
 | Finlandia | 2 dicembre | 1955 | 2 dicembre | 1955 |
@@ -221,6 +210,7 @@ Campo d’applicazione il 5 maggio 2020
 | Giappone | 27 giugno | 1957 | 27 giugno | 1957 |
 | Giordania | 13 giugno | 2001 | 13 giugno | 2001 |
 | Grecia | 26 agosto | 1955 | 26 agosto | 1955 |
+| Honduras | 9 settembre | 2021 | 9 settembre | 2021 |
 | India | 13 marzo | 2008 | 13 marzo | 2008 |
 | Irlanda | 26 agosto | 1955 | 26 agosto | 1955 |
 | Islanda | 14 novembre | 2003 | 14 novembre | 2003 |
@@ -244,7 +234,7 @@ Campo d’applicazione il 5 maggio 2020
 | Paesi Bassi | 25 settembre | 1954 | 15 luglio | 1955 |
 | Aruba | 25 settembre | 1954 | 15 luglio | 1955 |
 | Curaçao | 25 settembre | 1954 | 15 luglio | 1955 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 25 settembre | 1954 | 15 luglio | 1955 |
+| Parte caraibica (Bonaire,<br> Sant’Eustachio e Saba) | 25 settembre | 1954 | 15 luglio | 1955 |
 | Sint Marteen | 25 settembre | 1954 | 15 luglio | 1955 |
 | Panama | 29 maggio | 2002 | 29 maggio | 2002 |
 | Paraguay | 28 giugno | 2005 | 28 giugno | 2005 |
@@ -253,11 +243,14 @@ Campo d’applicazione il 5 maggio 2020
 | Portogallo | 8 dicembre | 1953 | 15 luglio | 1955 |
 | Regno Unito | 3 gennaio | 1955 | 15 luglio | 1955 |
 | Romania | 10 aprile | 1991 | 10 aprile | 1991 |
-| Russia | 6 dicembre | 2001 A | 6 dicembre | 2001 |
+| Russia | 6 dicembre | 2001 | 6 dicembre | 2001 |
 | Serbia | 1° giugno | 2001 S | 26 aprile | 2001 |
 | Singapore | 9 aprile | 2014 | 9 aprile | 2014 |
 | Slovacchia | 1° giugno | 1993 S | 26 aprile | 1993 |
 | Slovenia | 15 novembre | 1992 S | 18 giugno | 1992 |
+| Mongolia | 1° luglio | 2021 | 1° luglio | 2021 |
+| Namibia | 19 gennaio | 2021 | 19 gennaio | 2021 |
+| Nicaragua | 21 ottobre | 2020 | 21 ottobre | 2020 |
 | Spagna | 8 dicembre | 1953 | 15 luglio | 1955 |
 | Sri Lanka | 27 settembre | 2001 | 27 settembre | 2001 |
 | Stati Uniti | 15 ottobre | 1964 | 15 ottobre | 1964 |
@@ -265,6 +258,7 @@ Campo d’applicazione il 5 maggio 2020
 | Suriname | 7 ottobre | 1977 | 7 ottobre | 1977 |
 | Svezia | 9 dicembre | 1953 | 15 luglio | 1955 |
 | Svizzera | 6 maggio | 1957 | 6 maggio | 1957 |
+| Thailandia | 3 marzo | 2021 | 3 marzo | 2021 |
 | Tunisia | 4 novembre | 2014 | 4 novembre | 2014 |
 | Turchia | 26 agosto | 1955 | 26 agosto | 1955 |
 | Ucraina | 3 dicembre | 2003 | 3 dicembre | 2003 |
@@ -275,7 +269,7 @@ Campo d’applicazione il 5 maggio 2020
 | Venezuela | 25 luglio | 1979 | 25 luglio | 1979 |
 | Vietnam | 10 aprile | 2013 | 10 aprile | 2013 |
 | Zambia | 17 maggio | 2013 | 17 maggio | 2013 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet della Conferenza dell’Aja: www.hcch.net/ > Français > Instruments > Conventions, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.I testi in inglese possono essere consultati sul sito Internet del Governo Paesi Bassi: www.overheid.nl > English > Treaty Database, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 | <sup>a</sup> Lo statuto non vale per Tokelau. |  |  |  |  |
 
 [^1]: Nella RU: erroneamente, 1° mar. 1954.

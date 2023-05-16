@@ -4,8 +4,8 @@ sr: "0.201"
 eli: "https://fedlex.data.admin.ch/eli/cc/1957/477_476_495"
 title: "Statut vom 31. Oktober 1951 der Haager Konferenz für internationales Privatrecht"
 lang: "de"
-version: "2020-05-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/477_476_495/20200505/de/xml/fedlex-data-admin-ch-eli-cc-1957-477_476_495-20200505-de-xml-2.xml"
+version: "2023-05-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/477_476_495/20230517/de/xml/fedlex-data-admin-ch-eli-cc-1957-477_476_495-20230517-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Abgeschlossen in Den Haag am 31. Oktober 1951[^1] <br>Von der Bundesversammlung 
 
 Bereinigt in Den Haag durch die Zwanzigste Tagung der Haager Konferenz am 30. Juni 2005[^3] <br>Gemäss Art. 12 von den Vertragstaaten angenommen am 30. September 2006 <br>Schweizerische Annahmeurkunde hinterlegt am 29. März 2006 <br>In Kraft getreten am 1. Januar 2007
 
-(Stand am 5. Mai 2020)
+(Stand am 17. Mai 2023)
 
 Die Regierungen der nachstehend genannten Staaten: <br>Bundesrepublik Deutschland, Österreich, Belgien, Dänemark, Spanien, Finnland, Frankreich, Italien, Japan, Luxemburg, Norwegen, Niederlande, Portugal, <br>Vereinigtes Königreich Grossbritannien und Nordirland, Schweden und Schweiz,
 
@@ -167,11 +167,11 @@ Der französische und der englische Wortlaut dieser Satzung in der am 1. Januar 
 
 Schweiz – innerstaatliches Organ
 
-Bundesamt für Justiz (BJ)<br>Bundesrain 20<br>3003 Bern<br>Schweiz<br>Tel.: +41 (58) 463 8864<br>fax: +41 (58) 462 7864<br>e-mail: ipr@bj.admin.ch
+Bundesamt für Justiz (BJ) <br>Bundesrain 20 <br>3003 Bern <br>Schweiz <br>Tel.: +41 (58) 463 8864 <br>fax: +41 (58) 462 7864 <br>e-mail: ipr@bj.admin.ch
 
-Geltungsbereich am 5. Mai 2020
+Geltungsbereich am 17. Mai 2023
 
-| Vertragsstaaten | Ratifikation <br>Beitritt (B) <br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation <br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Ägypten | 24. April | 1961 | 24. April | 1961 |
 | Albanien | 4. Juni | 2002 | 4. Juni | 2002 |
@@ -194,12 +194,14 @@ Geltungsbereich am 5. Mai 2020
 | Deutschland | 14. Dezember | 1955 | 14. Dezember | 1955 |
 | Dominikanische Republik | 4. März | 2020 | 4. März | 2020 |
 | Ecuador | 2. November | 2007 | 2. November | 2007 |
+| El Salvador | 2. März | 2022 | 2. März | 2022 |
 | Estland | 13. Mai | 1998 | 13. Mai | 1998 |
 | Europäische Union* | 3. April | 2007 | 3. April | 2007 |
 | Finnland | 2. Dezember | 1955 | 2. Dezember | 1955 |
 | Frankreich | 20. April | 1964 | 20. April | 1964 |
 | Georgien | 28. Mai | 2001 | 28. Mai | 2001 |
 | Griechenland | 26. August | 1955 | 26. August | 1955 |
+| Honduras | 9. September | 2021 | 9. September | 2021 |
 | Indien | 13. März | 2008 | 13. März | 2008 |
 | Irland | 26. August | 1955 | 26. August | 1955 |
 | Island | 14. November | 2003 | 14. November | 2003 |
@@ -221,8 +223,11 @@ Geltungsbereich am 5. Mai 2020
 | Mexiko | 18. März | 1986 | 18. März | 1986 |
 | Moldau | 16. März | 2016 | 16. März | 2016 |
 | Monaco | 8. August | 1996 | 8. August | 1996 |
+| Mongolei | 1. Juli | 2021 | 1. Juli | 2021 |
 | Montenegro | 1. März | 2007 N | 3. Juni | 2006 |
+| Namibia | 19. Januar | 2021 | 19. Januar | 2021 |
 | Neuseeland <sup>a</sup> | 5. Februar | 2002 | 5. Februar | 2002 |
+| Nicaragua | 21. Oktober | 2020 | 21. Oktober | 2020 |
 | Niederlande | 25. September | 1954 | 15. Juli | 1955 |
 | Aruba | 25. September | 1954 | 15. Juli | 1955 |
 | Curaçao | 25. September | 1954 | 15. Juli | 1955 |
@@ -238,7 +243,7 @@ Geltungsbereich am 5. Mai 2020
 | Polen | 29. Mai | 1984 | 29. Mai | 1984 |
 | Portugal | 8. Dezember | 1953 | 15. Juli | 1955 |
 | Rumänien | 10. April | 1991 | 10. April | 1991 |
-| Russland | 6. Dezember | 2001 B | 6. Dezember | 2001 |
+| Russland | 6. Dezember | 2001 | 6. Dezember | 2001 |
 | Sambia | 17. Mai | 2013 | 17. Mai | 2013 |
 | Saudi-Arabien | 19. Oktober | 2016 | 19. Oktober | 2016 |
 | Schweden | 9. Dezember | 1953 | 15. Juli | 1955 |
@@ -251,6 +256,7 @@ Geltungsbereich am 5. Mai 2020
 | Sri Lanka | 27. September | 2001 | 27. September | 2001 |
 | Südafrika | 14. Februar | 2002 | 14. Februar | 2002 |
 | Suriname | 7. Oktober | 1977 | 7. Oktober | 1977 |
+| Thailand | 3. März | 2021 | 3. März | 2021 |
 | Tschechische Republik | 1. April | 1993 N | 28. Januar | 1993 |
 | Tunesien | 4. November | 2014 | 4. November | 2014 |
 | Türkei | 26. August | 1955 | 26. August | 1955 |
@@ -263,7 +269,7 @@ Geltungsbereich am 5. Mai 2020
 | Vereinigtes Königreich | 3. Januar | 1955 | 15. Juli | 1955 |
 | Vietnam | 10. April | 2013 | 10. April | 2013 |
 | Zypern | 8. Oktober | 1984 | 8. Oktober | 1984 |
-| * [tab]Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Haager Konferenz: www.hcch.net/ > Français > Instruments > Conventions eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| * [tab]Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Niederländischen Regierung: www.overheid.nl > English > Treaty Database > 007234 eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 | <sup>a</sup> Das Statut gilt nicht für Tokelau. |  |  |  |  |
 
 [^1]: Das in der AS angegebene Datum des 1. März 1954 ist nicht richtig.
