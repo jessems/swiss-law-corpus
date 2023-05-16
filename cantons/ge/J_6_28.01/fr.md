@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 6 28.01"
 title: "Règlement d'application de la loi sur l'accueil préscolaire"
 lang: "fr"
-version: "2022-07-06"
-source: "https://www.lexfind.ch/tolv/219610/fr"
+version: "2023-05-17"
+source: "https://www.lexfind.ch/tolv/230288/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33973"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 6 28.01: Règlement d'application de la loi sur l'accueil préscolaire (R
 
 Source SILGENEVE PUBLIC
 
-Nouveau règlement
+Dernières modifications au 17 mai 2023
 
 Règlement d'application de la loi
 sur l'accueil préscolaire
@@ -293,10 +293,6 @@ rsGE J 6 28.01: Règlement d'application de la loi sur l'accueil préscolaire (R
 
 en vue de la délivrance d'une autorisation et établit les formulaires nécessaires.
 3 Elle peut exiger toute pièce justificative et demander des renseignements complémentaires.
-4 Les écoles privées qui délivrent des prestations d'enseignement relevant du degré primaire et équivalent au
-cycle élémentaire à des enfants dont l'âge d'admission est de 3 ans révolus au 31 juillet de l'année scolaire en
-cours sont soumises à la loi sur l'instruction publique, du 17 septembre 2015, et au règlement relatif à
-l'enseignement privé, du 27 août 2008.
 Art. 25
 Instruction de la requête
 1 L'autorité de surveillance instruit les requêtes prévues par la loi. Elle requiert tout préavis émanant d’autres
@@ -349,14 +345,15 @@ d’accueil autorisées garantit et promeut des prestations éducatives de quali
 des enfants accueillis.
 2 Ce contrôle a lieu aussi souvent que cela est nécessaire, mais au moins une fois tous les 2 ans. Il peut être
 annoncé, ou non annoncé.
+3 La personne titulaire de l'autorisation doit collaborer avec l'autorité de surveillance en lui donnant accès à
+l'ensemble des locaux, en lui fournissant tous les documents qui lui seraient demandés et en respectant les
+éventuelles exigences émises.
 Source SILGENEVE PUBLIC, 5
 
 rsGE J 6 28.01: Règlement d'application de la loi sur l'accueil préscolaire (RAPr)
-3 La personne titulaire de l'autorisation doit collaborer avec l'autorité de surveillance en lui donnant accès à
+4 L’autorité
 
-l'ensemble des locaux, en lui fournissant tous les documents qui lui seraient demandés et en respectant les
-éventuelles exigences émises.
-4 L’autorité de surveillance évalue les conditions d'accueil, notamment à l'occasion d'entretiens ou
+de surveillance évalue les conditions d'accueil, notamment à l'occasion d'entretiens ou
 d'observations directes. Elle veille à ce que les conditions dont dépend l'autorisation soient remplies et que les
 charges et conditions s'y rapportant soient exécutées.
 5 L’autorité de surveillance communique par écrit son évaluation et ses éventuelles injonctions ou
@@ -414,18 +411,16 @@ de niveau secondaire II achevée, avec une expérience dans le domaine de l'enfa
 une voie de qualification dans le domaine.
 4 La personne employée en qualité d’aide doit être au bénéfice d’une formation de niveau secondaire II achevée.
 5 Le personnel éducatif qualifié et auxiliaire suit une formation continue régulière.
-
-Source SILGENEVE PUBLIC, 6
-
-rsGE J 6 28.01: Règlement d'application de la loi sur l'accueil préscolaire (RAPr)
 6 L'employeur s'assure que le personnel n'a pas fait l'objet d'une condamnation à raison d'infractions contre
-
 l'intégrité corporelle ou sexuelle ou autres infractions pouvant mettre en danger un mineur. A cet effet, il requiert
 des membres du personnel la production des extraits des casiers judiciaires.
 
 Chapitre X
 
 Procédure d’autorisation et surveillance de l'accueil familial de jour
+Source SILGENEVE PUBLIC, 6
+
+rsGE J 6 28.01: Règlement d'application de la loi sur l'accueil préscolaire (RAPr)
 
 Art. 34
 Autorisation d'accueillir des enfants
@@ -480,19 +475,18 @@ moins une fois par année.
 Art. 39
 Renouvellement de l'autorisation
 1 Le renouvellement de l'autorisation définitive fait l'objet d'une évaluation par l'autorité de surveillance.
-
-Source SILGENEVE PUBLIC, 7
-
-rsGE J 6 28.01: Règlement d'application de la loi sur l'accueil préscolaire (RAPr)
 2 Un rapport incluant d'éventuelles recommandations ou injonctions est communiqué à la personne titulaire de
-
 l'autorisation avec, cas échéant, copie à la structure de coordination reconnue employant la personne pratiquant
 l'accueil familial de jour.
 Art. 40
 Surveillance des personnes pratiquant l'accueil familial de jour
 1 L'autorité de surveillance fait, au domicile des personnes pratiquant l'accueil familial de jour, des visites aussi
 fréquentes que nécessaire, mais au moins une visite par an. Elles peuvent être annoncée ou non annoncées.
+Source SILGENEVE PUBLIC, 7
+
+rsGE J 6 28.01: Règlement d'application de la loi sur l'accueil préscolaire (RAPr)
 2 La personne pratiquant l'accueil familial de jour doit collaborer avec l'autorité de surveillance, en lui donnant
+
 accès à l'ensemble de son domicile, en lui fournissant tous les documents qui lui seraient demandés et en
 respectant les éventuelles exigences émises.
 3 La convention d'accueil conclue avec les parents doit mentionner que la personne pratiquant l'accueil familial
@@ -548,19 +542,16 @@ subventionnée ou chez une personne pratiquant l'accueil familial de jour employ
 coordination reconnue, au sens de l'article 42, sont définies au regard de ses propres besoins, de
 l'environnement et de l'organisation de l'accueil.
 Art. 44
-
 Mesures de soutien et d'aménagement
-Source SILGENEVE PUBLIC, 8
-
-rsGE J 6 28.01: Règlement d'application de la loi sur l'accueil préscolaire (RAPr)
-1 Les
-
-prestations individuelles de pédagogie spécialisée sont définies dans le règlement sur la pédagogie
+1 Les prestations individuelles de pédagogie spécialisée sont définies dans le règlement sur la pédagogie
 spécialisée, du 23 juin 2021.
 2 Conformément à l'article 35 de la loi, des mesures de soutien et d'aménagement hors du champ de la
 pédagogie spécialisée peuvent être mises en œuvre au sein des structures d'accueil préscolaire
 subventionnées et dans les structures de coordination afin de faciliter l'inclusion et la prise en charge d'un enfant
 à besoins spécifiques par l'équipe.
+Source SILGENEVE PUBLIC, 8
+
+rsGE J 6 28.01: Règlement d'application de la loi sur l'accueil préscolaire (RAPr)
 Art. 45
 
 Modalités de financement par la fondation des mesures de soutien et d'aménagement hors
@@ -620,13 +611,14 @@ Art. 49
 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
 ANNEXE
-Source SILGENEVE PUBLIC, 9
-
-rsGE J 6 28.01: Règlement d'application de la loi sur l'accueil préscolaire (RAPr)
 
 Contrat régissant le statut des personnes pratiquant l'accueil familial de jour
 Le Conseil d'Etat,
 vu l'article 32, alinéa 3, de la loi sur l'accueil préscolaire, du 12 septembre 2019 (ci-après : la loi),
+
+Source SILGENEVE PUBLIC, 9
+
+rsGE J 6 28.01: Règlement d'application de la loi sur l'accueil préscolaire (RAPr)
 édicte le présent modèle de contrat définissant les conditions minimales applicables aux personnes pratiquant
 l'accueil familial de jour à titre dépendant :
 
@@ -691,13 +683,13 @@ rapports de travail sur les faits relatifs à la sphère privée de l’enfant a
 dont elle a pu avoir connaissance dans le cadre de sa mission. Elle ne doit, notamment, révéler aucune
 information concernant les enfants accueillis et leur famille à des tiers, à l’exception de son employeur.
 Demeurent réservés l'article 34, alinéa 2, et l’article 78, alinéa 2, de la loi d’application du code civil suisse et
-Source SILGENEVE PUBLIC, 10
-
-rsGE J 6 28.01: Règlement d'application de la loi sur l'accueil préscolaire (RAPr)
 d’autres lois fédérales en matière civile, du 11 octobre 2012, concernant le signalement au service de protection
 des mineurs et au Tribunal de protection de l’adulte et de l’enfant et les dispositions du droit pénal.
 2 La violation de l’obligation de garder la confidentialité peut constituer un juste motif de résiliation, au sens de
 l'article 4 du présent contrat.
+Source SILGENEVE PUBLIC, 10
+
+rsGE J 6 28.01: Règlement d'application de la loi sur l'accueil préscolaire (RAPr)
 Art. 9
 Horaire d'accueil
 1 L'activité d'accueil se déroule, en principe, entre 7 h 00 et 19 h 00 du lundi au vendredi.
@@ -756,19 +748,18 @@ c) goûter de l'après-midi : 2 francs.
 3 Les frais de repas et de collation sont dus à la personne pratiquant l’accueil familial de jour au moins pour le
 premier jour d'absence d'un enfant si cette absence a été annoncée moins de 3 jours à l'avance.
 Art. 17
-
 Assurance-accidents
-Source SILGENEVE PUBLIC, 11
-
-rsGE J 6 28.01: Règlement d'application de la loi sur l'accueil préscolaire (RAPr)
-1 La
-
-personne pratiquant l’accueil familial de jour est assurée contre les accidents professionnels et non
+1 La personne pratiquant l’accueil familial de jour est assurée contre les accidents professionnels et non
 professionnels.
 2 La répartition des primes entre l'employeur et l'employée ou l’employé est fixée contractuellement.
 Art. 18
+
 Maladie
+Source SILGENEVE PUBLIC, 11
+
+rsGE J 6 28.01: Règlement d'application de la loi sur l'accueil préscolaire (RAPr)
 1 L'employeur conclut une assurance d'indemnités journalières en cas d'incapacité de travail pour cause de
+
 maladie en faveur de la personne pratiquant l’accueil familial de jour. Cette assurance doit couvrir la perte de
 gain en cas de maladie à 80% pendant 730 jours dans une période de 900 jours.
 2 La répartition des primes entre l'employeur et l'employée ou l’employé est fixée contractuellement.
@@ -824,13 +815,13 @@ g) décès d’une personne ascendante ou descendante au premier degré de la co
 ou du partenaire enregistré ou de la ou du partenaire en vie de couple depuis 5 ans : 2 jours;
 h) décès d’une personne ascendante ou descendante au deuxième degré de la conjointe ou du conjoint, de
 la ou du partenaire enregistré ou de la ou du partenaire en vie de couple depuis 5 ans : 1 jour;
-Source SILGENEVE PUBLIC, 12
-
-rsGE J 6 28.01: Règlement d'application de la loi sur l'accueil préscolaire (RAPr)
 i) décès d’un frère ou d’une sœur : 2 jours;
 j) décès d’un beau-frère ou d’une belle-sœur : 1 jour;
 k) décès d’une bru ou d’un gendre : 2 jours;
 l) déménagement (une seule fois par année sur une période de 12 mois) : 2 jours;
+Source SILGENEVE PUBLIC, 12
+
+rsGE J 6 28.01: Règlement d'application de la loi sur l'accueil préscolaire (RAPr)
 m) prise en charge d'un enfant jusqu'à l'âge de 10 ans ou d'un membre de la famille en ligne directe ou d'un
 conjoint, atteints dans leur santé : 15 jours par année civile.
 2 Si l’un des événements énoncés se produit en cours d’absence pour cause de vacances, de maladie ou
@@ -861,7 +852,8 @@ Intitulé
 
 J 6 28.01 R d'application de la loi sur
 l'accueil préscolaire
-Modification : néant
+Modification :
+1. a. : 24/4
 
 Date
 d'adoption
@@ -872,5 +864,9 @@ vigueur
 29.06.2022
 
 06.07.2022
+
+10.05.2023
+
+17.05.2023
 
 Source SILGENEVE PUBLIC, 13
