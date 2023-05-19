@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10"
 title: "Loi sur l’instruction publique"
 lang: "fr"
-version: "2022-04-30"
-source: "https://www.lexfind.ch/tolv/220725/fr"
+version: "2023-05-20"
+source: "https://www.lexfind.ch/tolv/230318/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31331"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 1 10: Loi sur l’instruction publique (LIP)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 30 avril 2022
+Dernières modifications au 20 mai 2023
 
 Loi sur l’instruction publique
 (LIP)
@@ -537,15 +537,21 @@ conforme aux dispositions légales et réglementaires.
 Source SILGENEVE PUBLIC, 8
 
 rsGE C 1 10: Loi sur l’instruction publique (LIP)
-2 Les écoles privées proposant un enseignement à des élèves en âge de scolarité obligatoire doivent dispenser
+2 Les écoles privées qui délivrent des prestations d’enseignement relevant du degré primaire et équivalent au
 
-un nombre suffisant de cours en français, permettant aux élèves d’être intégrés dans la société locale.
-3 Le département peut exiger de la direction de l’école privée, respectivement des parents en cas de
+cycle élémentaire peuvent accueillir des enfants dès l’âge de 3 ans révolus au 31 décembre de l’année scolaire
+en cours.(16)
+3 Le règlement détermine les conditions d'accueil adaptées à l'âge des enfants, en concertation avec les écoles
+privées.(16)
+4 Les écoles privées proposant un enseignement à des élèves en âge de scolarité obligatoire doivent dispenser
+un nombre suffisant de cours en français, permettant aux élèves d’être intégrés dans la société locale.(16)
+5 Le département peut exiger de la direction de l’école privée, respectivement des parents en cas de
 scolarisation à domicile, les renseignements et les documents nécessaires et charger un de ses représentants
-de visiter les locaux, d’assister à l’enseignement et de procéder à l’évaluation des élèves.
-4 Si le département constate que l’enseignement donné dans une école privée ou à domicile est insuffisant, il
+de visiter les locaux, d’assister à l’enseignement et de procéder à l’évaluation des élèves. (16)
+6 Si le département constate que l’enseignement donné dans une école privée ou à domicile est insuffisant, il
 prend les mesures destinées à garantir le droit à l’éducation de l’élève; il met notamment en demeure les parents
-de les envoyer dans une autre école, de les confier à d’autres professeurs ou de les scolariser à l’école publique.
+de les envoyer dans une autre école, de les confier à d’autres professeurs ou de les scolariser à l’école
+publique.(16)
 Art. 44
 Formation obligatoire
 Les écoles privées délivrant une formation qualifiante ou pré-qualifiante du degré secondaire II débouchant sur
@@ -593,17 +599,16 @@ Effectifs des classes et des cours
 dans les classes, eu égard à l’encadrement que nécessite leur présence.
 4 Dans le degré secondaire II, un établissement scolaire peut accueillir, pour des raisons d’organisation, des
 élèves de différents degrés ainsi que des formations de nature différente, générale et/ou professionnelle.
+Source SILGENEVE PUBLIC, 9
+
+rsGE C 1 10: Loi sur l’instruction publique (LIP)
 Art. 51
 Frais d’écolage
 1 Dans les établissements des degrés primaire et secondaire I, il n’y a pas de frais d’écolage, sauf exceptions
 prévues dans une convention intercantonale.
 2 Dans les établissements des degrés secondaire II et tertiaire B, il n’y a pas de frais d’écolage, sous réserve
 de l’alinéa 3.
-Source SILGENEVE PUBLIC, 9
-
-rsGE C 1 10: Loi sur l’instruction publique (LIP)
 3 Des frais d’écolage correspondant au montant maximum prévu à titre de participation financière des cantons
-
 signataires d’une convention intercantonale pour la filière considérée, ou, à défaut, d’un montant ne dépassant
 pas le 80% du coût moyen annuel de la formation, peuvent être perçus auprès de l’élève majeur ou des parents
 de l’élève mineur par le département pour admettre, dans les limites des places disponibles, des élèves
@@ -660,16 +665,16 @@ de vue scolaire, psychologique et médical à fréquenter une classe destinée n
 Art. 56
 Durée de la scolarisation
 1 La scolarité obligatoire comprend 11 années scolaires complètes.
+Source SILGENEVE PUBLIC, 10
+
+rsGE C 1 10: Loi sur l’instruction publique (LIP)
 2 En règle générale, les enfants achèvent leur scolarité obligatoire à la fin de l’année scolaire au cours de
+
 laquelle ils ont atteint l’âge de 15 ans révolus.
 3 Le temps nécessaire, à titre individuel, pour parcourir les différents degrés de la scolarité obligatoire dépend
 du développement personnel de chaque élève.
 4 L’autorité scolaire peut accorder à un élève, au cours de sa scolarité, l’autorisation d’être admis dans l’année
 de scolarité immédiatement supérieure à celle qu’il devrait suivre.
-Source SILGENEVE PUBLIC, 10
-
-rsGE C 1 10: Loi sur l’instruction publique (LIP)
-
 Art. 57
 Conditions d’admission
 1 Tout enfant, dès l’âge de 4 ans révolus au 31 juillet, doit être inscrit à l’école dans les 3 jours qui suivent son
@@ -730,19 +735,20 @@ Durée individuelle du degré primaire et évaluation
 évaluation continue, chiffrée de 6 (maximum) à 1 (minimum), et certificative. Le seuil de suffisance est fixé à 4.
 3 Les connaissances et compétences scolaires de chaque élève font l’objet d’une évaluation.
 Art. 63
+
 Epreuves communes
-1 Des épreuves communes cantonales ou intercantonales sont organisées par le département.(12)
-2 Les modalités sont fixées par voie réglementaire.
-
-Section 4
-Art. 64
-
-Soutien
-
-Soutien pédagogique et études surveillées
 Source SILGENEVE PUBLIC, 11
 
 rsGE C 1 10: Loi sur l’instruction publique (LIP)
+1 Des épreuves communes cantonales ou intercantonales sont organisées par le département. (12)
+2 Les modalités sont fixées par voie réglementaire.
+
+Section 4
+
+Soutien
+
+Art. 64
+Soutien pédagogique et études surveillées
 En fonction des besoins des élèves, les établissements organisent des mesures adaptées de soutien
 pédagogique et des études surveillées. Elles constituent des prestations complémentaires visant la réussite et
 le maintien de l’élève dans sa classe.
@@ -807,18 +813,20 @@ gymnasiale; maturité professionnelle intégrée; certificat de culture généra
 certificat de formation commerciale à plein temps; certificats fédéraux de capacité et maturité
 professionnelle après obtention du certificat fédéral de capacité.
 Art. 70
+
 Enseignements
-1 L’enseignement dispensé dans les établissements du cycle d’orientation doit préparer les élèves à leur
+Source SILGENEVE PUBLIC, 12
+
+rsGE C 1 10: Loi sur l’instruction publique (LIP)
+1 L’enseignement
+
+dispensé dans les établissements du cycle d’orientation doit préparer les élèves à leur
 formation scolaire et professionnelle subséquente.
 2 Au cours de la première année, les mêmes disciplines sont enseignées dans les 3 regroupements.
 3 L’enseignement dispensé dans les 3 sections des deuxième et troisième années du cycle d’orientation se
 répartit entre disciplines communes aux 3 sections et disciplines spécifiques à chacune d’entre elles.
 4 Les disciplines principales de chacun des regroupements et de chacune des sections sont celles dont le total
 des moyennes annuelles entre dans les conditions de promotion.
-Source SILGENEVE PUBLIC, 12
-
-rsGE C 1 10: Loi sur l’instruction publique (LIP)
-
 Art. 71
 Effectifs
 En sus des dispositions prévues à l’article 50, les effectifs des classes doivent permettre les réorientations.
@@ -877,7 +885,11 @@ suite d’une réorientation ou d’un redoublement promotionnel.
 choix des sections « LC » ou « CT » et ayant un intérêt et des capacités certifiées pour les mathématiques ou
 pour les langues vivantes, de suivre des cours d’un niveau supérieur en fonction d’un projet de formation établi
 à partir d’un bilan de compétences.
+Source SILGENEVE PUBLIC, 13
+
+rsGE C 1 10: Loi sur l’instruction publique (LIP)
 4 Des dispositifs ciblés de suivi pédagogique différencié (notamment relais ou tutorat individuel) sont organisés
+
 de manière temporaire, en collaboration avec l’équipe médico-psycho-sociale de l’établissement, pour les
 élèves en grandes difficultés qui ne parviennent pas à se maintenir dans les classes ordinaires, cela afin de les
 remobiliser et d’éviter une rupture scolaire.
@@ -885,11 +897,7 @@ remobiliser et d’éviter une rupture scolaire.
 des dispositifs de soutien pédagogique et de passerelles sont clairement identifiées. Dans le respect des
 objectifs figurant à l’article 10, l’allocation de ces ressources par la direction générale tient compte de la situation
 sociale particulière des établissements.
-Source SILGENEVE PUBLIC, 13
-
-rsGE C 1 10: Loi sur l’instruction publique (LIP)
 6 Les dispositifs mis en place font l’objet d’une régulation et d’une évaluation par la direction générale.
-
 Art. 78
 Aide psychologique et socio-éducative
 1 Afin de favoriser la scolarisation de tous les élèves, l’orientation continue est complétée notamment par des
@@ -907,7 +915,7 @@ conseillers en orientation en nombre suffisant, des permanences à destination d
 questions relatives à leur projet d’études ou de formation.
 2 Il participe à la délivrance des prestations de préparation au choix scolaire et professionnel, telles que définies
 à l’article 11 de la loi sur l’information et l’orientation scolaires et professionnelles, du 15 juin 2007, en
-collaboration avec le maître d’information et orientation scolaires et professionnelles (IOSP). (4)
+collaboration avec le maître d’information et orientation scolaires et professionnelles (IOSP).(4)
 3 Il sollicite également la collaboration et la participation des associations professionnelles, notamment pour la
 présentation aux élèves des professions et des débouchés.(4)
 4 Le bureau du conseil interprofessionnel pour la formation garantit la mise en œuvre de cette prestation. Il rend
@@ -947,7 +955,11 @@ b) au dispositif de transition du degré secondaire II conduisant aux filières 
 fédérales ou cantonales de formation professionnelle en 2 ans.
 3 Les élèves promus de la section « CT » ont par ailleurs accès, par un dispositif de transition, aux filières du
 degré secondaire II conduisant au certificat de culture générale.
+Source SILGENEVE PUBLIC, 14
+
+rsGE C 1 10: Loi sur l’instruction publique (LIP)
 4 Les élèves promus de la section « LC » ont accès directement aux filières du degré secondaire II conduisant :
+
 a) au certificat de culture générale ou du centre de formation professionnelle commerciale plein temps profil
 B (CFCi-B);
 b) au certificat du centre de formation professionnelle commerciale plein temps profil E (CFCi-E) sous
@@ -955,9 +967,6 @@ conditions;
 c) aux certificats fédéraux de capacité, sous réserve de la réussite du concours d’entrée aux écoles de métiers
 et des places disponibles.
 5 Les élèves promus de la section « LS » ont accès directement aux filières du degré secondaire II conduisant :
-Source SILGENEVE PUBLIC, 14
-
-rsGE C 1 10: Loi sur l’instruction publique (LIP)
 a) à la maturité gymnasiale ou à la maturité professionnelle intégrée;
 b) au certificat de culture générale;
 c) aux certificats fédéraux de capacité, sous réserve de la réussite du concours d’entrée aux écoles de métiers
@@ -1017,6 +1026,9 @@ compléter leur formation initiale en vue d’accéder à une formation tertiair
 4 Le centre de formation pré-professionnelle(13) et le service de l’accueil du degré secondaire II dispensent les
 compléments d’enseignement nécessaires à l’admission des jeunes gens soumis à l’obligation d’instruction et
 de formation, selon l’article 37, dans une filière ou une voie de formation menant à une première certification
+Source SILGENEVE PUBLIC, 15
+
+rsGE C 1 10: Loi sur l’instruction publique (LIP)
 reconnue. Ces compléments d’enseignement peuvent également être dispensés dans des centres de formation
 professionnelle et des établissements scolaires de l’enseignement général.
 5 Les centres de formation professionnelle, les établissements scolaires, le service de l’accueil du degré
@@ -1024,14 +1036,9 @@ secondaire II et le centre de formation pré-professionnelle(13) peuvent accueil
 l’obligation de formation et ayant entre 18 et 20 ans.
 6 La formation professionnelle duale ne connaît pas de limite d’âge.
 Art. 85
-
 Condition d’admission, de promotion et d’obtention des titres
-Source SILGENEVE PUBLIC, 15
-
-rsGE C 1 10: Loi sur l’instruction publique (LIP)
 1 Les conditions d’admission, de promotion et d’obtention des titres sont fixées par voie réglementaire.
 2 La répétition d’une année scolaire ne constitue pas un droit. Les conditions de son autorisation sont fixées par
-
 voie réglementaire.
 Art. 86
 Dispositifs de suivi et d’encadrement des élèves en difficulté
@@ -1085,6 +1092,10 @@ certificats délivrés par les écoles de culture générale, du 12 juin 2003.
 articles 17 et 18 du règlement de la Conférence suisse des directeurs cantonaux de l’instruction publique
 concernant la reconnaissance des certificats délivrés par les écoles de culture générale, du 12 juin 2003,
 reconnue sur le plan fédéral.
+Source SILGENEVE PUBLIC, 16
+
+rsGE C 1 10: Loi sur l’instruction publique (LIP)
+
 Art. 92
 Coordination
 La coordination de l’école de culture générale est confiée à la conférence des directeurs d’établissement. Ceuxci désignent, pour une année, un président qui est rééligible et qui reçoit une indemnité. La conférence des
@@ -1093,9 +1104,7 @@ directeurs d’établissement veille en particulier à garantir l’égalité de
 Section 2
 
 Voies de formation professionnelle
-Source SILGENEVE PUBLIC, 16
 
-rsGE C 1 10: Loi sur l’instruction publique (LIP)
 Art. 93
 Objectif
 1 Les centres de formation professionnelle offrent :
@@ -1148,21 +1157,23 @@ Commissions de formation professionnelle
 Une commission de formation professionnelle est instituée par centre conformément à l’article 78 de la loi sur
 la formation professionnelle, du 15 juin 2007.
 Art. 98
+
 Internat du centre de formation professionnelle nature et environnement
+Source SILGENEVE PUBLIC, 17
+
+rsGE C 1 10: Loi sur l’instruction publique (LIP)
 1 Dans les limites des places disponibles, les personnes en formation du centre de formation professionnelle
+
 nature et environnement ont la possibilité de prendre leurs repas au centre et d’être logées à l’internat de ce
 dernier.
 2 Les critères d’admission à l’internat, les prix de la nourriture et du logement sont fixés par voie réglementaire.
 
 Section 3
-Art. 99
 
 Classes d’accueil et centres de transition scolaire et professionnelle
 
+Art. 99
 Principe
-Source SILGENEVE PUBLIC, 17
-
-rsGE C 1 10: Loi sur l’instruction publique (LIP)
 Les classes d’accueil et les centres de transition scolaire et professionnelle sont destinés aux jeunes gens de
 15 à 20 ans qui poursuivent leur formation. Elles dépendent de la direction générale du degré secondaire II.
 Art. 100 Classes d’accueil
@@ -1195,7 +1206,7 @@ Formation continue des adultes
 
 Art. 104 Rôle du département et d’autres départements
 1 Le département est chargé de l’application de la loi sur la formation continue des adultes, du 18 mai 2000.
-2 Demeurent réservées les compétences dévolues au département de l’économie et de l’emploi(14), en
+2 Demeurent réservées les compétences dévolues au département de l’économie et de l’emploi (14), en
 application de la loi sur la formation professionnelle, du 15 juin 2007.
 Art. 105 Financement
 Les dépenses affectées à la formation continue figurent au budget de l’Etat. Des émoluments peuvent être
@@ -1219,6 +1230,9 @@ Confédération des écoles genevoises de musique (CEGM)
 4 Les écoles de musique accréditées s’associent pour constituer la Confédération des écoles genevoises de
 musique. Cette dernière a pour mission de piloter et de coordonner la réalisation d’une palette d’enseignements
 de base répondant aux exigences de qualité, de diversité, de complémentarité, d’équité et de continuité. Dans
+Source SILGENEVE PUBLIC, 18
+
+rsGE C 1 10: Loi sur l’instruction publique (LIP)
 ce cadre, elle veille à corriger les inégalités de chance de réussite dans les 4 domaines considérés. En outre,
 elle garantit l’articulation des enseignements de base avec la formation professionnelle subséquente en hautes
 écoles. De plus, elle veille à l’organisation et à la gestion optimales des services et ressources mis en commun
@@ -1227,11 +1241,7 @@ articulation optimale des enseignements de base dispensés dans les écoles accr
 les établissements scolaires publics, d’autre part. A cet effet, elle est mise au bénéfice d’une convention
 d’objectifs pluriannuelle.
 Enseignement professionnel en hautes écoles
-Source SILGENEVE PUBLIC, 18
-
-rsGE C 1 10: Loi sur l’instruction publique (LIP)
 5 Demeurent réservées :
-
 a) les dispositions de la loi sur la Haute école spécialisée de Suisse occidentale – Genève, du 29 août 2013,
 relatives à la formation professionnelle en Haute école de musique;
 b) les dispositions de la convention intercantonale relative à la Haute école de théâtre de Suisse romande,
@@ -1281,8 +1291,15 @@ commis par des élèves à l’encontre de leurs camarades.
 5 Ils portent une tenue vestimentaire correcte et adaptée au cadre scolaire.
 6 Ils prennent soin des locaux et du matériel mis à leur disposition.
 7 Sous réserve de l’autorisation formelle de l’enseignant, l’usage de tout support électronique privé est interdit.
-Art. 116 Données personnelles des élèves
-1 Le département recueille les données personnelles des élèves nécessaires à l’accomplissement de ses
+Art. 116
+
+Données personnelles des élèves
+Source SILGENEVE PUBLIC, 19
+
+rsGE C 1 10: Loi sur l’instruction publique (LIP)
+1 Le
+
+département recueille les données personnelles des élèves nécessaires à l’accomplissement de ses
 tâches légales, notamment au contrôle de l’obligation scolaire, au suivi de la scolarité de l’élève, au pilotage du
 système scolaire, à l’établissement de statistiques ou à des fins de recherches scientifiques.
 2 Le département peut en particulier traiter les données personnelles suivantes :
@@ -1291,9 +1308,6 @@ b) moyens de contacter les parents de l’élève;
 c) attribution de l’élève à un degré et à une classe;
 d) évaluation du travail de l’élève et mesures de soutien pédagogique;
 e) mesures liées au comportement de l’élève, en particulier les absences et les arrivées tardives;
-Source SILGENEVE PUBLIC, 19
-
-rsGE C 1 10: Loi sur l’instruction publique (LIP)
 f) sanctions disciplinaires;
 g) besoins particuliers de l’élève, notamment en matière d’enseignement spécialisé;
 h) données relatives à la santé de l’élève.
@@ -1341,7 +1355,12 @@ Art. 119 Conseil de discipline de l’école publique
 degré secondaire I et 30 jours scolaires d’affilée dans le degré secondaire II et le degré tertiaire B.
 2 Le conseil de discipline comprend un président au bénéfice d’une formation juridique complète, soit avocat ou
 juge.
-3 Lorsqu’il statue à l’encontre d’un élève mineur, il est en outre composé, pour le niveau d’enseignement
+Source SILGENEVE PUBLIC, 20
+
+rsGE C 1 10: Loi sur l’instruction publique (LIP)
+3 Lorsqu’il
+
+statue à l’encontre d’un élève mineur, il est en outre composé, pour le niveau d’enseignement
 concerné de :
 a) deux représentants de l’autorité scolaire dont un représentant de la direction générale;
 b) un membre représentant le corps enseignant;
@@ -1350,11 +1369,7 @@ c) un membre représentant les parents d’élèves.
 a) deux représentants de l’autorité scolaire dont un représentant de la direction générale;
 b) un membre représentant le corps enseignant;
 c) un membre représentant les élèves majeurs.
-Source SILGENEVE PUBLIC, 20
-
-rsGE C 1 10: Loi sur l’instruction publique (LIP)
 5 Lorsqu’une situation identique concerne au moins un élève mineur et un ou plusieurs élèves majeurs, un
-
 membre représentant les parents d’élèves fait partie du conseil.
 6 Les membres du conseil de discipline ainsi qu’un suppléant au moins pour chacun d’eux sont désignés par le
 Conseil d’Etat pour 3 ans. La désignation des représentantes ou représentants du corps enseignant, des
@@ -1397,8 +1412,14 @@ communiquer à autrui.
 2009, est réservé.
 5 L’autorité supérieure habilitée à lever le secret de fonction au sens de l’article 320, chiffre 2, du code pénal
 suisse, du 21 décembre 1937, est le Conseil d’Etat, soit pour lui le conseiller d’Etat chargé du département.
-Art. 125 Protection de la personnalité
+Art. 125
+
+Protection de la personnalité
+Source SILGENEVE PUBLIC, 21
+
+rsGE C 1 10: Loi sur l’instruction publique (LIP)
 1 Il est veillé à la protection de la personnalité des membres du personnel enseignant, notamment en matière
+
 de harcèlement psychologique et de harcèlement sexuel.
 2 Des mesures sont prises pour prévenir, constater et faire cesser toute atteinte à la personnalité.
 3 Les modalités sont fixées par règlement.
@@ -1406,12 +1427,7 @@ Art. 126 Domicile
 1 Le Conseil d’Etat peut exiger des membres du personnel enseignant occupant une fonction permanente
 l’obligation de résidence dans le canton de Genève si l’intérêt public le commande, notamment quand
 l’éloignement de leur domicile porte préjudice à l’accomplissement de leurs devoirs de service ou de fonction.
-Source SILGENEVE PUBLIC, 21
-
-rsGE C 1 10: Loi sur l’instruction publique (LIP)
-2 Le
-
-Conseil d’Etat peut déléguer cette compétence au département agissant d’entente avec l’office du
+2 Le Conseil d’Etat peut déléguer cette compétence au département agissant d’entente avec l’office du
 personnel de l’Etat.
 Art. 127
 
@@ -1462,7 +1478,11 @@ niveaux d’exigence à la maîtrise des langues, en référence au portfolio eu
 des langues fixée par l’accord HarmoS.
 5 Il fixe, en outre, dans un règlement, les critères de validation des acquis en langues et en expérience.
 Secondaire
+Source SILGENEVE PUBLIC, 22
+
+rsGE C 1 10: Loi sur l’instruction publique (LIP)
 6 Dans l’enseignement secondaire I et II général, la nomination est subordonnée, pour les enseignants formés
+
 à Genève, à l’obtention d’une maîtrise universitaire (master) ainsi qu’à l’obtention d’un titre d’enseignement
 reconnu par la Conférence suisse des directeurs cantonaux de l’instruction publique. La nomination des
 enseignants n’ayant pas été formés à Genève est subordonnée à l’obtention d’un titre d’enseignement reconnu
@@ -1471,11 +1491,8 @@ par la Conférence suisse des directeurs cantonaux de l’instruction publique.
 d’enseignement conforme à la loi fédérale sur la formation professionnelle, du 13 décembre 2002. Une
 commission, dont la composition est fixée par voie réglementaire, préavise la nomination. Le département peut,
 même après le préavis, instituer un concours entre les candidats ou certains d’entre eux.
-Source SILGENEVE PUBLIC, 22
-
-rsGE C 1 10: Loi sur l’instruction publique (LIP)
 Enseignement spécialisé
-l’enseignement spécialisé, la nomination est subordonnée à l’obtention d’un master en pédagogie
+8 Dans l’enseignement spécialisé, la nomination est subordonnée à l’obtention d’un master en pédagogie
 spécialisée, orientation enseignement spécialisé, d’un brevet ou d’un titre d’une haute école pédagogique, d’un
 brevet genevois d’aptitude à l’enseignement primaire décerné jusqu’en 1995 ou d’un titre d’enseignement
 spécialisé reconnu par la Conférence suisse des directeurs cantonaux de l’instruction publique.
@@ -1483,8 +1500,6 @@ HES-SO Genève
 9 Les enseignantes et les enseignants ainsi que les collaboratrices et les collaborateurs de l’enseignement et
 de la recherche de la Haute école spécialisée de Suisse occidentale – Genève sont engagés suivant les
 catégories et pour les périodes définies par règlement.
-8 Dans
-
 Art. 130 Missions complémentaires
 1 Les membres du corps enseignant peuvent se voir confier, avec leur accord, par le directeur général ou par
 le directeur d’établissement, des missions complémentaires pour une période dont la durée maximale est
@@ -1523,6 +1538,10 @@ Art. 133 Stages en responsabilité dans l’enseignement secondaire et tertiaire
 public et répondre aux exigences de formation fixées par l’institution du degré tertiaire A chargée de la formation
 des enseignants et le département. La formation des étudiants doit permettre une forte articulation entre
 connaissances théoriques et expériences pratiques.
+Source SILGENEVE PUBLIC, 23
+
+rsGE C 1 10: Loi sur l’instruction publique (LIP)
+
 Art. 134 Affectation
 1 La nomination d’un membre du personnel enseignant s’effectue dans l’ensemble de l’enseignement primaire
 ou de l’enseignement secondaire ou de l’enseignement spécialisé. La nomination ne limite toutefois pas le droit
@@ -1531,11 +1550,7 @@ domaine d’enseignement que celui pour lequel il a été nommé.
 2 L’affectation d’un membre du personnel enseignant dans les différents établissements dépend des besoins
 du département.
 3 Un changement d’affectation ne peut entraîner de diminution de traitement.
-Source SILGENEVE PUBLIC, 23
-
-rsGE C 1 10: Loi sur l’instruction publique (LIP)
 4 Sont réservés les cas individuels de changement d’affectation intervenant comme alternative à la résiliation
-
 des rapports de service au sens de l’article 141.
 Art. 135 Qualité des prestations
 Chaque membre du personnel enseignant fait l’objet d’une appréciation, sous la forme d’un entretien
@@ -1579,6 +1594,9 @@ enseignant un autre poste correspondant à ses capacités.
 4 En cas de résiliation, le membre du personnel enseignant reçoit une indemnité égale à 6 fois son dernier
 traitement mensuel de base, plus 0,2 fois son dernier traitement mensuel de base par année passée au service
 de l’Etat ou de l’établissement, une année entamée comptant comme une année entière. Le nombre de mois
+Source SILGENEVE PUBLIC, 24
+
+rsGE C 1 10: Loi sur l’instruction publique (LIP)
 d’indemnités versées ne peut excéder le nombre de mois restant à courir jusqu’à l’âge légal de retraite de
 l’intéressé.
 5 Le délai de résiliation est de 4 mois pour la fin d’un mois.
@@ -1586,14 +1604,8 @@ l’intéressé.
 établissement public genevois, une fondation de droit public genevoise ou toute autre entité qui se réfère, pour
 son personnel, à la présente loi ou à la loi générale relative au personnel de l’administration cantonale, du
 pouvoir judiciaire et des établissements publics médicaux, du 4 décembre 1997.
-Art. 141
-
-Résiliation des rapports de service pour motif fondé – Corps enseignant nommé
-Source SILGENEVE PUBLIC, 24
-
-rsGE C 1 10: Loi sur l’instruction publique (LIP)
+Art. 141 Résiliation des rapports de service pour motif fondé – Corps enseignant nommé
 1 Le Conseil d’Etat peut, pour motif fondé, résilier les rapports de service d’un membre du corps enseignant. Il
-
 peut déléguer cette compétence au conseiller d’Etat chargé du département agissant d’entente avec l’office du
 personnel de l’Etat. La décision est motivée.
 2 L’autorité compétente est tenue, préalablement à la résiliation, de proposer des mesures de développement
@@ -1641,6 +1653,9 @@ du rapport.
 7 La responsabilité disciplinaire se prescrit par 1 an après la découverte de la violation des devoirs de service
 ou de fonction et en tout cas par 5 ans après la dernière violation. La prescription est suspendue, le cas échéant,
 pendant la durée de l’enquête administrative.
+Source SILGENEVE PUBLIC, 25
+
+rsGE C 1 10: Loi sur l’instruction publique (LIP)
 Art. 144 Suspension provisoire pour enquête
 1 Dans l’attente du résultat d’une enquête administrative ou d’une information pénale, le Conseil d’Etat peut, de
 son propre chef ou à la demande de l’intéressé, suspendre provisoirement le membre du personnel auquel une
@@ -1650,10 +1665,6 @@ faute, de nature à compromettre la confiance ou l’autorité qu’implique l�
 4 A l’issue de l’enquête administrative, il est veillé à ce que l’intéressé ne subisse aucun préjudice réel autre
 que celui qui découle de la décision finale. La révocation pour violation des devoirs de service ou de fonction
 peut cependant agir rétroactivement au jour d’ouverture de l’enquête administrative.
-Source SILGENEVE PUBLIC, 25
-
-rsGE C 1 10: Loi sur l’instruction publique (LIP)
-
 Art. 145 Coordination avec d’autres procédures administrative, civile et pénale
 1 Lorsque les faits reprochés à un membre du personnel relèvent également d’une autre autorité disciplinaire
 administrative, celle-ci est saisie préalablement.
@@ -1702,13 +1713,6 @@ Intitulé
 
 C 1 10 L sur l’instruction publique
 Modifications :
-1. n.t. : 147
-2. n. : 111/4; n.t. : 111/1, 113
-3. n.t. : 112/4
-4. n. : (d. : 79/2 >> 79/3) 79/2, 79/4
-5. n.t. : rectification selon 7C/1, B 2 05
-(131/1)
-6. n. : 33/4; n.t. : 8/2
 
 Date
 d'adoption
@@ -1719,26 +1723,16 @@ vigueur
 17.09.2015
 
 01.01.2016
-
-16.10.2015
-18.03.2016
-03.06.2016
-24.02.2017
-15.11.2017
-
-19.12.2015
-01.01.2017
-01.01.2018
-01.08.2018
-15.11.2017
-
-01.03.2018
-
-19.05.2018
-
 Source SILGENEVE PUBLIC, 26
 
 rsGE C 1 10: Loi sur l’instruction publique (LIP)
+1. n.t. : 147
+2. n. : 111/4; n.t. : 111/1, 113
+3. n.t. : 112/4
+4. n. : (d. : 79/2 >> 79/3) 79/2, 79/4
+5. n.t. : rectification selon 7C/1, B 2 05
+(131/1)
+6. n. : 33/4; n.t. : 8/2
 7. n.t. : rectification selon 7C/1, B 2 05 (5,
 104/2, 116/3)
 8. n. : 8/10;
@@ -1755,9 +1749,24 @@ a. : chap. XVI, 108, 109, 110, 111, 112,
 14. n.t. : rectification selon 7C/1, B 2 05
 (104/2)
 15. n.t. : 53/3
+16. n. : (d. : 43/2-4 >> 43/4-6) 43/2, 43/3
 
+16.10.2015
+18.03.2016
+03.06.2016
+24.02.2017
+15.11.2017
+
+19.12.2015
+01.01.2017
+01.01.2018
+01.08.2018
+15.11.2017
+
+01.03.2018
 18.02.2019
 
+19.05.2018
 18.02.2019
 
 22.03.2019
@@ -1783,7 +1792,9 @@ a. : chap. XVI, 108, 109, 110, 111, 112,
 31.08.2021
 
 25.02.2022
+24.03.2023
 
 30.04.2022
+20.05.2023
 
 Source SILGENEVE PUBLIC, 27
