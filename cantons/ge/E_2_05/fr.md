@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 lang: "fr"
-version: "2023-02-01"
-source: "https://www.lexfind.ch/tolv/225487/fr"
+version: "2023-05-20"
+source: "https://www.lexfind.ch/tolv/230320/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31050"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er février 2023
+Dernières modifications au 20 mai 2023
 
 Loi sur l’organisation judiciaire
 (LOJ)
@@ -122,7 +122,7 @@ g) ne fait pas l’objet d’un acte de défaut de biens et n’est pas en état
 conciliateurs-assesseurs du Tribunal des prud’hommes.(28)
 4 Les exigences posées à l’alinéa 1, lettres a à c, ne s’appliquent pas aux juges conciliateurs du Tribunal des
 prud’hommes.(28)
-5 Les exigences posées à l’alinéa 1, lettres b à e, ne s’appliquent pas aux procureurs extraordinaires.(38)
+5 Les exigences posées à l’alinéa 1, lettres b à g, ne s’appliquent pas aux procureurs extraordinaires. (42)
 6 Demeurent réservées les dispositions légales imposant d'autres qualités particulières aux magistrats. (38)
 Art. 6
 Incompatibilités à raison de la fonction
@@ -272,8 +272,8 @@ Composition du conseil
 1 Le conseil est composé :
 a) du procureur général;
 b) du président de la Cour de justice;
-c) de 2 magistrats titulaires élus par les magistrats titulaires en fonction;(27)
-d) de 3 membres désignés par le Conseil d’Etat, qui ne peuvent être magistrats ou avocats; (11)
+c) de 2 magistrats titulaires élus par les magistrats titulaires en fonction; (27)
+d) de 3 membres désignés par le Conseil d’Etat, qui ne peuvent être magistrats ou avocats;(11)
 e) de 2 avocats au barreau, élus par les avocats inscrits au registre cantonal.
 2 Le mandat des membres visés à l’alinéa 1, lettres c à e, est de 3 ans, renouvelable une seule fois.(27)
 3 Un magistrat ou un avocat ayant fait l’objet d’une sanction disciplinaire ne peut siéger au conseil pendant une
@@ -304,7 +304,7 @@ publiée dans la Feuille d’avis officielle.
 Art. 18
 Organisation du conseil
 1 Le président de la Cour de justice préside le conseil.
-2 Le conseil délibère valablement lorsque 7 de ses membres au moins sont présents ou suppléés. (27)
+2 Le conseil délibère valablement lorsque 7 de ses membres au moins sont présents ou suppléés.(27)
 3 Il statue à la majorité simple. En cas d’égalité, la voix du président est prépondérante.
 4 Le président de juridiction à laquelle appartient le magistrat mis en cause participe à la délibération avec voix
 consultative, même lorsqu’il est par ailleurs membre du conseil.
@@ -387,7 +387,7 @@ Chaque année civile, les juridictions adressent à la commission de gestion du 
 de leurs activités.
 Art. 27
 Dotation
-Le nombre de postes de magistrat titulaire alloué à chaque juridiction aux termes de la 2 e partie de la présente
+Le nombre de postes de magistrat titulaire alloué à chaque juridiction aux termes de la 2e partie de la présente
 loi s’entend en autant de pleines charges.
 Art. 28
 Pleines charges et demi-charges
@@ -547,7 +547,7 @@ k) convient, sur demande des juridictions, d’une activité et d’une rémuné
 des juges suppléants et des juges assesseurs.(14)
 2 En outre, la commission de gestion :
 a) exerce les autres attributions que la loi lui confère;
-b) remplit toutes les tâches de gestion qui ne relèvent pas de la compétence d’un autre organe.(11)
+b) remplit toutes les tâches de gestion qui ne relèvent pas de la compétence d’un autre organe. (11)
 Art. 42
 Fonctionnement
 1 Les délibérations et les opérations de la commission de gestion sont soumises au secret de fonction.
@@ -682,7 +682,7 @@ Source SILGENEVE PUBLIC, 10
 rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
 2 Cette inscription est votée par le Grand Conseil dans le cadre et selon la procédure de l’approbation du budget
 
-de l’Etat, conformément à la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013(29).
+de l’Etat, conformément à la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013 (29).
 Art. 56
 Procédure
 1 La proposition de la commission de gestion du pouvoir judiciaire relativement à son budget est soumise à
@@ -763,7 +763,7 @@ c) les commissaires au sursis;
 d) les curateurs à l’ajournement de la faillite.
 3 Les articles 58 et 58A sont réservés.(11)
 Art. 58
-Compétence du Tribunal de protection de l’adulte et de l’enfant (12)
+Compétence du Tribunal de protection de l’adulte et de l’enfant(12)
 Le Tribunal de protection de l’adulte et de l’enfant est compétent pour statuer sur la levée du secret de fonction
 auquel sont tenus :(12)
 a) les curateurs et tuteurs;(12)
@@ -851,7 +851,7 @@ probité et à l’honneur.
 Art. 68
 Commission de préavis
 1 Le Conseil d’Etat instaure une commission de préavis (ci-après : la commission) composée :
-a) d’un représentant du département de la sécurité, de la population et de la santé (36), désigné par le Conseil
+a) d’un représentant du département de la sécurité, de la population et de la santé(36), désigné par le Conseil
 d’Etat;
 b) de 2 magistrats ou anciens magistrats du pouvoir judiciaire, désignés par la commission de gestion du
 pouvoir judiciaire;
@@ -1407,7 +1407,7 @@ juge, qui la préside, de 2 juges prud’hommes employeurs et de 2 juges prud’
 Art. 124 Compétence
 La chambre des prud’hommes connaît :
 a) des appels et des recours dirigés contre les jugements du Tribunal des prud’hommes;
-b) des recours dirigés contre les décisions au fond du juge conciliateur du Tribunal des prud’hommes.(28)
+b) des recours dirigés contre les décisions au fond du juge conciliateur du Tribunal des prud’hommes. (28)
 
 Section 4(11)
 
@@ -1586,12 +1586,12 @@ a) des contestations prévues à l’article 56 de la loi fédérale sur la part
 sociales, du 6 octobre 2000, et qui sont relatives à :
 1° la loi fédérale sur l’assurance-vieillesse et survivants, du 20 décembre 1946,
 2° la loi fédérale sur l’assurance-invalidité, du 19 juin 1959,
-3° la loi fédérale sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité, du
-6 octobre 2006,
+3° la loi fédérale sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité, du 6
+octobre 2006,
 4° la loi fédérale sur l’assurance-maladie, du 18 mars 1994,
 5° la loi fédérale sur l’assurance-accidents, du 20 mars 1981,
 6° la loi fédérale sur l’assurance militaire, du 19 juin 1992,
-7° la loi fédérale sur les allocations pour perte de gain, du 25 septembre 1952,(41)
+7° la loi fédérale sur les allocations pour perte de gain, du 25 septembre 1952, (41)
 8° la loi fédérale sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité, du 25 juin 1982,
 9° la loi fédérale sur les allocations familiales dans l’agriculture, du 20 juin 1952,
 10° la loi fédérale sur les allocations familiales et les aides financières allouées aux organisations familiales,
@@ -1695,14 +1695,14 @@ présente loi sont reprises par la Cour d’appel du pouvoir judiciaire.
 9 La Cour de justice dispose d’un délai au 1 er janvier 2013 pour respecter les articles 35, 36 et 61.
 Modification du 29 juin 2012
 10 Les dispositions des articles 14, 14a, 52, alinéas 3 et 4, du titre final du code civil suisse sont applicables aux
-affaires qui relèvent du Tribunal de protection de l’adulte et de l’enfant. (12)
+affaires qui relèvent du Tribunal de protection de l’adulte et de l’enfant.(12)
 Modification du 11 avril 2014
 Source SILGENEVE PUBLIC, 25
 
 rsGE E 2 05: Loi sur l’organisation judiciaire (LOJ)
 11 La chambre administrative est compétente pour connaître des recours en matière de votations et élections
 
-dont elle est saisie lors de l’entrée en vigueur de la modification du 11 avril 2014.(21)
+dont elle est saisie lors de l’entrée en vigueur de la modification du 11 avril 2014. (21)
 12 Dès l’entrée en vigueur de la modification du 11 avril 2014, les procédures de recours contre les lois
 constitutionnelles, les lois et les règlements du Conseil d’Etat, ainsi que les procédures de recours en matière
 de validité des initiatives populaires sont reprises par la chambre constitutionnelle de la Cour de justice. (21)
@@ -2038,6 +2038,7 @@ n.t. : 124/b
 39. n.t. : 91/1, 111/1, 117/1
 40. n. : 144/11, 144/12, 144/13
 41. n.t. : 134/1a 7°
+42. n.t. : 5/5
 
 24.11.2016
 
@@ -2083,9 +2084,11 @@ n.t. : 124/b
 20.05.2022
 03.11.2022
 24.11.2022
+24.03.2023
 
 20.08.2022
 14.01.2023
 01.02.2023
+20.05.2023
 
 Source SILGENEVE PUBLIC, 29
