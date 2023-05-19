@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 11"
 title: "Loi sur les indemnités et les aides financières"
 lang: "fr"
-version: "2017-05-17"
-source: "https://www.lexfind.ch/tolv/220718/fr"
+version: "2023-05-20"
+source: "https://www.lexfind.ch/tolv/230315/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31715"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE D 1 11: Loi sur les indemnités et les aides financières (LIAF)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 17 mai 2017
+Dernières modifications au 20 mai 2023
 
 Loi sur les indemnités et les
 aides financières
@@ -48,8 +48,8 @@ Définitions
 l’allocataire s’est librement décidé d’assumer.
 2 Sont des indemnités les prestations accordées à des tiers étrangers à l’administration cantonale pour atténuer
 ou compenser des charges financières découlant de tâches prescrites ou déléguées par le droit cantonal.
-3 Les aides financières sont toujours octroyées pour une durée limitée sans toutefois dépasser quatre ans. Elles
-peuvent être renouvelées.
+3 Les aides financières sont toujours octroyées pour une durée limitée sans toutefois dépasser 5 ans. Elles
+peuvent être renouvelées.(8)
 4 Le Conseil d’Etat tient l’inventaire exhaustif des indemnités et des aides financières cantonales allouées en
 distinguant entre les aides financières et les indemnités.
 Art. 3(6)
@@ -96,9 +96,9 @@ Art. 6
 Légalité
 1 La base légale mentionne les conditions de l'octroi, notamment le but, la nature, la durée et le montant des
 indemnités et des aides financières cantonales.
-2 En dérogation à l'alinéa 1, les aides financières uniques, égales ou inférieures à 200 000 francs ou annuelles,
-du même montant, et dont la durée d’octroi ne dépasse pas 4 ans peuvent être accordées par le Conseil d'Etat
-par voie d'arrêté.(5)
+2 En dérogation à l’alinéa 1, les aides financières uniques, égales ou inférieures à 800 000 francs ou annuelles,
+du même montant, et dont la durée d’octroi ne dépasse pas 5 ans peuvent être accordées par le Conseil d’Etat
+par voie d’arrêté.(8)
 3 En dérogation à l'alinéa 2, les aides financières uniques, égales ou inférieures à 20 000 francs peuvent être
 accordées par le département concerné par voie de décision.(5)
 Art. 7
@@ -155,11 +155,11 @@ département concerné.
 3 Le requérant, au moment du dépôt de la demande, puis, pour chaque exercice annuel écoulé, doit présenter
 ou tenir à disposition, notamment :(1)
 a) son dernier budget et les comptes révisés, établis conformément aux dispositions de la loi sur la gestion
-administrative et financière de l'Etat, du 4 octobre 2013. Les entités dont le volume des comptes ne justifie
-pas la soumission aux normes IPSAS, mais dont la subvention annuelle est supérieure à 200 000 francs,
+administrative et financière de l’Etat du 4 octobre 2013. Les entités dont le volume des comptes ne justifie
+pas la soumission aux normes IPSAS, mais dont la subvention annuelle est supérieure à 800 000 francs,
 présentent leurs comptes conformément aux normes Swiss GAAP RPC. Dans les autres cas, le Conseil
-d'Etat peut fixer le référentiel comptable applicable, en application de la loi sur la gestion administrative et
-financière de l'Etat, du 4 octobre 2013, et de ses dispositions d'application;(6)
+d’Etat peut fixer le référentiel comptable applicable, en application de la loi sur la gestion administrative et
+financière de l’Etat, du 4 octobre 2013, et de ses dispositions d’application;(8)
 b) un document énumérant toutes les indemnités et les aides financières qu’il perçoit;
 c) son organigramme, son système salarial et ses conditions de travail;
 d) tous autres renseignements requis par l’autorité compétente.
@@ -192,24 +192,28 @@ Restitution des montants non dépensés
 normes visées à l’article 12, alinéa 3, lettre a, ne peuvent pas être thésaurisés par l’entité. Ils sont restituables
 à l’Etat selon des modalités à définir. Le Conseil d’Etat fixe, en particulier, un délai à l’entité pour la restitution
 des montants non dépensés. Au surplus, les articles 28, alinéa 2, et 29 sont applicables.
-2 Restent réservées des dispositions du droit cantonal ou un accord spécifique (contrat de prestations ou
-analogue) visant notamment à encourager la recherche de fonds privés, une répartition du résultat entre l’entité
-et l’Etat, la constitution d’une réserve pour déficits futurs.
+2 En dérogation à l’alinéa 1, les dispositions du droit cantonal ou un accord spécifique (contrat de prestations
+ou analogue) restent réservés. En particulier, l’Etat encourage la recherche de fonds privés en autorisant la
+thésaurisation de montants non dépensés aux conditions suivantes :
+a) cette thésaurisation résulte d’une augmentation de revenus propres ou de recettes provenant de dons
+privés; ou
+b) le requérant démontre qu’elle est nécessaire pour des besoins futurs, de nouvelles prestations ou pour
+constituer des réserves afin d’entretenir et/ou développer des infrastructures utiles à la délivrance des
+prestations.(8)
 
 Chapitre IV
+Art. 18(8)
 
 Modalités d’octroi
 
-Art. 18
 Limitation de la durée d’octroi
-Les aides financières sont octroyées pour une durée limitée qui ne peut excéder quatre ans. Elles peuvent être
-renouvelées.
-Art. 19
-
-Indexation et intérêts
 Source SILGENEVE PUBLIC, 3
 
 rsGE D 1 11: Loi sur les indemnités et les aides financières (LIAF)
+Les aides financières sont octroyées pour une durée limitée qui ne peut excéder 5 ans. Elles peuvent être
+renouvelées.
+Art. 19
+Indexation et intérêts
 Sauf disposition légale expresse prévoyant le contraire, les indemnités et les aides financières ne sont pas
 indexées, ni ne donnent lieu au paiement d’intérêts moratoires.
 Art. 20
@@ -217,7 +221,7 @@ Contrats
 La validité des contrats de droit public est subordonnée au respect de la forme écrite.
 Art. 21
 Contenu minimum du contrat de droit public et de la décision
-Outre les mentions prévues par la présente loi, l'autorité compétente indique notamment, dans le contrat de
+1 Outre les mentions prévues par la présente loi, l'autorité compétente indique notamment, dans le contrat de
 droit public ou la décision :
 a) la base légale, le but et les objectifs visés, le bénéficiaire, la catégorie, la forme, la durée et le montant de
 l'indemnité ou de l'aide financière;
@@ -228,6 +232,8 @@ présente loi;
 d) le nombre et l'échéance des versements;
 e) le moment à partir duquel l'acte déploie ses effets, les conditions de sa révocation ou de sa résiliation et
 les voies de droit.
+2 Durant la période de 5 ans visée à l’article 18, les parties peuvent négocier des avenants au contrat pour
+répondre aux évolutions des besoins de la population et du requérant. (8)
 
 Chapitre V
 
@@ -237,9 +243,9 @@ Art. 22
 Contrôle périodique de l’accomplissement des tâches
 1 Le département concerné s’assure que le bénéficiaire exécute la tâche conformément aux conditions légales,
 aux objectifs fixés et au contrat de droit public ou à la décision.
-2 Périodiquement, mais au moins une fois tous les quatre ans, les aides financières et les indemnités sont
-examinées par les départements concernés sous l’angle notamment de leur nécessité, leur utilité, leur efficacité,
-leur efficience et de leur opportunité.
+2 Périodiquement, mais au moins une fois tous les 5 ans, les aides financières et les indemnités sont examinées
+par les départements concernés sous l’angle notamment de leur nécessité, leur utilité, leur efficacité, leur
+efficience et de leur opportunité.(8)
 3 Le Conseil d’Etat soumet sans délai au Grand Conseil les résultats des contrôles périodiques effectués par
 les départements; ce dernier propose, le cas échéant, l’adaptation ou la suppression des indemnités et des
 aides financières dans le cadre de la loi budgétaire annuelle.
@@ -265,23 +271,23 @@ Le cas échéant, le Grand Conseil, dans les cas visés aux alinéas 1 et 2 de l
 fondant l’indemnité ou l’aide financière.
 
 Chapitre VI
+Art. 25
 
 Relation avec le vote du budget, naissance et exigibilité de la créance
 et absence de droits acquis
 
-Art. 25
 Relation avec le vote du budget
+Source SILGENEVE PUBLIC, 4
+
+rsGE D 1 11: Loi sur les indemnités et les aides financières (LIAF)
 1 Les indemnités et les aides financières octroyées par des lois, des décisions et des contrats de droit public ne
+
 sont valables qu’à la condition et dans la mesure de l’autorisation de dépense octroyée par le Grand Conseil
 au Conseil d’Etat, dans le cadre du vote du budget annuel.
 2 A moins que la loi fondant l’indemnité ou l’aide financière ne dispose expressément le contraire (loi spécifique),
 le montant de toute indemnité ou aide financière, inscrit au budget, peut être augmenté, diminué ou supprimé,
 à l’occasion du vote du budget annuel.
-Source SILGENEVE PUBLIC, 4
-
-rsGE D 1 11: Loi sur les indemnités et les aides financières (LIAF)
 3 La loi, la décision ou le contrat de droit public précisent, dans l’une de leurs dispositions, que l’indemnité ou
-
 l’aide financière n’est accordée qu’à titre conditionnel, au sens de l’alinéa 1.
 4 En dérogation à la loi sur la gestion administrative et financière de l’Etat, du 4 octobre 2013(7), et à toute autre
 loi, notamment la loi annuelle ouvrant au Conseil d’Etat divers crédits supplémentaires et complémentaires,
@@ -345,15 +351,15 @@ Autorités compétentes
 
 (3)
 
+Source SILGENEVE PUBLIC, 5
+
+rsGE D 1 11: Loi sur les indemnités et les aides financières (LIAF)
 Art. 32
 Autorités compétentes
 1 Le Conseil d'Etat est compétent pour résilier les contrats de droit public par voie d'arrêté. La révocation des
 décisions appartient aux départements. Chacune de ces autorités ordonnera la restitution des indemnités et
 des aides financières.
 2 Les départements sont compétents pour prononcer les sanctions relevant du droit pénal administratif.
-Source SILGENEVE PUBLIC, 5
-
-rsGE D 1 11: Loi sur les indemnités et les aides financières (LIAF)
 Art. 33(3)
 
 Chapitre X
@@ -394,6 +400,8 @@ Modifications :
 6. n.t. : 12/3a; a. : 3
 7. n.t. : rectification selon 7C/1, B 2 05
 (25/4)
+8. n. : 21/2;
+n.t. : 2/3, 6/2, 12/3a, 17/2, 18, 22/2
 
 Date
 d'adoption
@@ -420,5 +428,9 @@ vigueur
 31.08.2010
 01.01.2014
 17.05.2017
+
+24.03.2023
+
+20.05.2023
 
 Source SILGENEVE PUBLIC, 6
