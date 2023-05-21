@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "577.311"
 title: "Geschäftsreglement «RhySearch»"
 lang: "de"
-version: "2016-03-22"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/577.311/versions/2741/show_as_json"
+version: "2023-05-22"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/577.311/versions/3521/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17333"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Geschäftsreglement «RhySearch»
 
-vom 15.02.2016 (Stand 22.03.2016)
+vom 15.02.2016 (Stand 22.05.2023)
 
 [^1]
 
@@ -194,6 +194,24 @@ Gewinn, der nach Bildung der Rücklagen übrig bleibt, wird im Verhältnis nach 
 
 <sup>1</sup> Die Entschädigung der Geschäftsleitung wird vom Verwaltungsrat festgelegt. Die Vereinbarung einer Erfolgsbeteiligung ist im Rahmen der budgetierten Gesamtlohnsumme zulässig. Es dürfen keine Abgangsentschädigungen vereinbart werden.
 
+# (4a.) 4a. Beiräte\*
+
+###### Ziff. 4a.1\* Industriebeirat
+
+<sup>1</sup> Der Industriebeirat[^2] setzt sich aus Vertreterinnen und Vertretern von Industrieverbänden zusammen und ist als Verein nach Art. 60 ff. des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907[^3] organisiert.
+
+###### Ziff. 4a.2\* Wissenschaftlicher Beirat
+
+<sup>1</sup> Der Verwaltungsrat von «RhySearch» kann einen wissenschaftlichen Beirat einsetzen. Darin sind mehrere Fachgebiete von «RhySearch» vertreten. Je Fachgebiet gehören höchstens drei ausgewiesene Fachleute dem wissenschaftlichen Beirat an.
+
+<sup>2</sup> Der wissenschaftliche Beirat stellt die Früherkennung von wissenschaftlich-technologischen Trends sicher und dient der Geschäftsleitung und dem Verwaltungsrat als Sounding Board in wissenschaftlich-technologischen Fragestellungen.
+
+<sup>3</sup> Die Mitglieder des wissenschaftlichen Beirats sind Ansprechpersonen für spezielle technologische Fragestellungen und können Doktorierende betreuen, die bei «RhySearch» ihre Dissertation erarbeiten. Die Vermittlung von Forschungsprojekten, insbesondere solche, die eine Mitarbeit von «RhySearch» in grösseren Projektverbunden ermöglichen, ist ausdrücklich erwünscht.
+
+<sup>4</sup> Der wissenschaftliche Beirat tagt wenigstens einmal jährlich. Die Mitglieder des wissenschaftlichen Beirats stehen für bilaterale Besprechungen mit den Fachgebietsvertreterinnen und -vertretern zur Verfügung.
+
+<sup>5</sup> Die Mitglieder des wissenschaftlichen Beirats werden für ihre Spesen entschädigt. Ein Honorar wird ausnahmsweise nach vorheriger Vereinbarung bezahlt. Der Verwaltungsrat regelt die Einzelheiten.
+
 # (5.) 5. Kooperationspartner
 
 ###### Ziff. 5 Kooperationspartner
@@ -230,7 +248,7 @@ Gewinn, der nach Bildung der Rücklagen übrig bleibt, wird im Verhältnis nach 
 
 ###### Ziff. 6.4 Ausstand
 
-<sup>1</sup> Alle Organe von «RhySearch» und deren Mitglieder legen allfällige Interessenkonflikte umgehend dem Verwaltungsrat offen. Insbesondere sind Geschäfte, die sie selbst oder nahestehende natürliche oder juristische Personen betreffen, zu melden. Der Verwaltungsrat entscheidet, ob ein Ausstandsgrund nach Art. 7 des Gesetzes über die Verwaltungsrechtspflege (sGS 951.1) gegeben ist.
+<sup>1</sup> Alle Organe und Beiräte von «RhySearch» sowie deren Mitglieder legen allfällige Interessenkonflikte umgehend dem Verwaltungsrat offen. Insbesondere sind Geschäfte, die sie selbst oder nahestehende natürliche oder juristische Personen betreffen, zu melden. Der Verwaltungsrat entscheidet, ob ein Ausstandsgrund nach Art. 7 des Gesetzes über die Verwaltungsrechtspflege (sGS 951.1) gegeben ist.\*
 
 <sup>2</sup> Im Falle eines Ausstandgrundes darf der oder die Betroffene weder bei der Beschlussfassung anwesend sein, noch sich vorgängig zum Geschäft äussern können.
 
@@ -240,7 +258,7 @@ Gewinn, der nach Bildung der Rücklagen übrig bleibt, wird im Verhältnis nach 
 
 <sup>1</sup> Dieses Reglement tritt mit der Genehmigung durch die Träger in Kraft und ersetzt das Geschäftsreglement vom 23. Januar 2014.
 
-<sup>2</sup> Die beiliegenden Anhänge I–II[^2] bilden integrierenden Bestandteil dieses Geschäftsreglements:
+<sup>2</sup> Die beiliegenden Anhänge I–II[^4] bilden integrierenden Bestandteil dieses Geschäftsreglements:
 
 - a) I: Rechnungswesen, Finanzkontrolle und Finanzplanung;
 - b) II: Kompetenzregelung.
@@ -252,12 +270,22 @@ nGS -
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | - | 15.02.2016 | 22.03.2016 |
+| Gliederungstitel 4a. | eingefügt | 2023-042 | 22.05.2023 | 22.05.2023 |
+| Ziff. 4a.1 | eingefügt | 2023-042 | 22.05.2023 | 22.05.2023 |
+| Ziff. 4a.2 | eingefügt | 2023-042 | 22.05.2023 | 22.05.2023 |
+| Ziff. 6.4, Abs. 1 | geändert | 2023-042 | 22.05.2023 | 22.05.2023 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 15.02.2016 | 22.03.2016 | Erlass | Grunderlass | - |
+| 22.05.2023 | 22.05.2023 | Gliederungstitel 4a. | eingefügt | 2023-042 |
+| 22.05.2023 | 22.05.2023 | Ziff. 4a.1 | eingefügt | 2023-042 |
+| 22.05.2023 | 22.05.2023 | Ziff. 4a.2 | eingefügt | 2023-042 |
+| 22.05.2023 | 22.05.2023 | Ziff. 6.4, Abs. 1 | geändert | 2023-042 |
 
 [^1]: In Vollzug ab 22. März 2016.
-[^2]: In der Gesetzessammlung nicht veröffentlicht.
+[^2]: Art. 11 Abs. 1 Bst. k Vereinbarung über das Forschungs- und Innovationszentrum Rheintal, sGS 577.31.
+[^3]: SR 210.
+[^4]: In der Gesetzessammlung nicht veröffentlicht.
