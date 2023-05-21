@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "601.0"
 title: "Règlement général d'exécution de la loi sur les finances de l'Etat et des Communes"
 lang: "fr"
-version: "2020-07-06"
-source: "https://www.lexfind.ch/tolv/227035/fr"
+version: "2023-05-22"
+source: "https://www.lexfind.ch/tolv/231061/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12408"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ général d'exécution de la loi sur les finances de l'Etat et
 des Communes (RLFinEC)
 
 Etat au
-6 juillet 2020
+22 mai 2023
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les finances de l'Etat et des communes (LFinEC), du 24 juin 20141);
@@ -1737,6 +1737,57 @@ techniques ou organisationnelles.
 
 Conformément à l'article 82 LFinEC, il demande préalablement le préavis de la
 commission des finances.
+Réserve en faveur
+du développement
+durable
+
+Art. 64a20) 1Pour faire l’objet d’un prélèvement à la réserve en faveur du
+développement durable, au sens de l’article 82b LFinEC, les charges et
+dépenses doivent relever de la stratégie cantonale pour le développement
+durable, en portant notamment sur l’un des objets suivants:
+a) mesures des différentes étapes de mise en œuvre de la stratégie cantonale
+pour la protection du climat (plan climat cantonal);
+b) subventions incitatives dans le domaine des énergies renouvelables;
+c) soutien à la reconversion socio-professionnelle et à la formation dans les
+métiers de la transition énergétique;
+d) recherche et innovation dans les cleantech, en particulier dans le domaine
+des énergies renouvelables et du stockage d’énergie;
+e) mobilité douce;
+f) investissements dans le domaine des transports publics;
+g) véhicules électriques;
+h) projets d’agglomération;
+i) Programme Bâtiments;
+j) rénovation énergétique du parc immobilier cantonal;
+k) soutiens aux parcs d’importance nationale;
+l) promotion et amélioration de la biodiversité.
+Dans une logique d’impulsion, de nouvelles mesures favorisant la cohésion
+sociale, le développement économique ou le domaine de la santé peuvent être
+éligibles pour une période maximum de trois années consécutives.
+2
+
+Les projets bénéficiant d’un financement par une autre réserve que celle en
+faveur du développement durable ne sont pas éligibles.
+3
+
+Le Conseil d’Etat se prononce sur l’éligibilité des charges et dépenses, sur
+préavis du ou de la délégué-e cantonal-e au développement durable et du
+service financier.
+4
+
+18)
+
+Teneur selon A du 1er février 2017 (FO 2017 N° 5) avec effet immédiat et A du 6 juillet 2020
+(FO 2020 N° 28) avec effet immédiat
+19) Teneur selon A du 1er février 2017 (FO 2017 N° 5) avec effet immédiat
+20) Introduit par A du 22 mai 2023 (FO 2023 N° 21) avec effet immédiat
+
+26
+
+601.0
+5
+
+Le service financier tient une liste des charges et dépenses retenues par le
+Conseil d’Etat.
 
 TITRE IX
 Dispositions finales
@@ -1746,11 +1797,11 @@ en vigueur
 Les actes juridiques suivants sont abrogés:
 
 a) règlement sur les finances et la comptabilité des communes (RFC), du 18
-mai 199220);
+mai 199221);
 b) arrêté fixant provisoirement des conditions pour le calcul des subsides
-d'exploitation accordés par l'Etat, du 7 janvier 199421);
+d'exploitation accordés par l'Etat, du 7 janvier 199422);
 c) arrêté concernant le placement des disponibilités des fonds qui appartiennent
-à l'Etat ou qui sont gérés par l'Etat, du 13 janvier 200422);
+à l'Etat ou qui sont gérés par l'Etat, du 13 janvier 200423);
 d) arrêté du Conseil d'Etat autorisant la cheffe du DFAS à octroyer annuellement
 une garantie de l'Etat envers les banques concernées pour l'ouverture de
 comptes courants au nom des établissements spécialisés, du 12 décembre
@@ -1759,7 +1810,7 @@ Modification du
 droit en vigueur
 
 Art. 66 Le règlement d'exécution de la loi sur les subventions (RELSub), du 5
-février 200323), est modifié comme suit:
+février 200324), est modifié comme suit:
 Article 6 (conditions et charges)
 Alinéa 1
 d) d'autres conditions en termes de gestion.
@@ -1768,33 +1819,29 @@ Pour les cautionnements s’appliquent par ailleurs les dispositions de
 l'article 8 du règlement général d’exécution de la loi sur les finances de
 l’Etat et des Communes (RLFinEC), du 20 août 2014.
 
-18)
-
-Teneur selon A du 1er février 2017 (FO 2017 N° 5) avec effet immédiat et A du 6 juillet 2020
-(FO 2020 N° 28) avec effet immédiat
-19) Teneur selon A du 1er février 2017 (FO 2017 N° 5) avec effet immédiat
-20) RLN XVI37
-21) FO 1994 N° 3
-22) FO 2004 N° 5
-23) RSN 601.80
-
-26
-
-601.0
 Entrée en vigueur
 
 Art. 67
-2
 
 1
 
 Le présent règlement entre en vigueur le 1er janvier 2015.
 
+2
+
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
+21)
+
+RLN XVI37
+FO 1994 N° 3
+23) FO 2004 N° 5
+24) RSN 601.80
+22)
+
 601.0
-Annexe 124)
+Annexe 125)
 (art. 8 RLFinEC)
 A. Institutions de droit public relevant exclusivement de l'Etat ou d'une
 commune
@@ -1833,7 +1880,7 @@ Indicateur: le critère de résultat est évalué sur la base du cash-flow réal
 des 3 derniers exercices.
 Seuil: Cash-flow > 0
 
-24)
+25)
 
 Teneur selon A du 1er février 2017 (FO 2017 N° 5) avec effet immédiat
 
@@ -2142,7 +2189,7 @@ Les subventions à l'investissement octroyées sont amorties sur une durée de 2
 
 601.0
 Valeurs approximatives des durées techniques (en années), sans le terrain
-(pas amorti)25)
+(pas amorti)26)
 
 BÂTIMENT (sans équipements et
 aménagements extérieurs)
@@ -2282,7 +2329,7 @@ d'investissement;
 aménagements intérieurs, équipements d'exploitation, aménagements extérieurs);
 - les différents taux indiqués pour les éléments de détail.
 
-25)
+26)
 
 Teneur selon A du 29 août 2016 (FO 2016 N° 35) avec effet immédiat
 
@@ -3135,7 +3182,7 @@ Annexe 4
 (art. 45, 46, 61 et 62 RLFinEC)
 
 Méthodes applicables pour la réévaluation des biens des patrimoines
-administratifs et financiers26)
+administratifs et financiers27)
 Postes du bilan
 
 Valeur de reprise MCH2
@@ -3180,7 +3227,7 @@ créances (ajustée au cours de change pour les monnaies
 – autres
 étrangères)
 
-26)
+27)
 
 Teneur selon A du 29 août 2016 (FO 2016 N° 35) avec effet immédiat
 
@@ -3225,7 +3272,7 @@ Valeur nominale (ajustée au cours de change pour les
 monnaies étrangères)
 
 601.0
-Annexe 527)
+Annexe 528)
 FILTRE STATISTIQUE HODRICK-PRESCOTT
 Le filtre statistique au sens de l'article 6a, alinéa 1 est défini comme la solution pour τt du
 problème de minimisation suivant:
@@ -3234,6 +3281,6 @@ où τt correspond aux recettes tendancielles, yt correspond aux recettes effect
 au paramètre de lissage. (yt τt) correspond à l'élément cyclique de la série (recettes effectivesrecettes tendancielles). Le second terme de l'équation formalise la dynamique des recettes
 tendancielles.
 
-27)
+28)
 
 Introduite par A du 4 novembre 2019 (FO 2019 N° 45) avec effet immédiat
