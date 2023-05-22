@@ -4,8 +4,8 @@ sr: "0.274.133"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2835_2835_2835"
 title: "Convenzione del 25 ottobre 1980 volta a facilitare l'accesso internazionale alla giustizia (con all.)"
 lang: "it"
-version: "2019-07-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2835_2835_2835/20190702/it/xml/fedlex-data-admin-ch-eli-cc-1994-2835_2835_2835-20190702-it-xml-2.xml"
+version: "2023-05-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2835_2835_2835/20230523/it/xml/fedlex-data-admin-ch-eli-cc-1994-2835_2835_2835-20230523-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione<br>volta a facilitare l’accesso internazionale<br>alla giustizia
 
 Conclusa all’Aja il 25 ottobre 1980<br>Approvata dall’Assemblea federale il 9 giugno 1994[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il 28 ottobre 1994<br>Entrata in vigore per la Svizzera il 1° gennaio 1995
 
-(Stato 2 luglio 2019)
+(Stato 23 maggio 2023)
 
 Gli Stati firmatari della presente Convenzione,
 
@@ -392,7 +392,7 @@ II. Situazione finanziaria
 | [tab] |  |
 | [tab]30. | Firma del richiedente |
 
-Campo d’applicazione il 2 luglio 2019
+Campo d’applicazione il 23 maggio 2023
 
 | Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -408,23 +408,23 @@ Campo d’applicazione il 2 luglio 2019
 | Estonia<sup>*</sup> | 2 febbraio | 1996 A | 1° maggio | 1996 |
 | Finlandia<sup>*</sup> | 13 giugno | 1988 | 1° settembre | 1988 |
 | Francia<sup>*</sup> | 22 dicembre | 1982 | 1° maggio | 1988 |
-| Kazakistan | 29 gennaio | 2014 A | 1° aprile | 2015 |
+| Kazakistan | 29 gennaio | 2015 A | 1° aprile | 2015 |
 | Lettonia<sup>*</sup> | 20 dicembre | 1999 A | 1° marzo | 2000 |
 | Lituania<sup>*</sup> | 4 agosto | 2000 A | 1° novembre | 2000 |
 | Lussemburgo<sup>*</sup> | 6 febbraio | 2003 | 1° maggio | 2003 |
-| Macedonia del Nord<sup>*</sup> | 23 settembre | 1993 S | 8 settembre | 1991 |
+| Macedonia del Nord<sup>*</sup> | 20 settembre | 1993 S | 17 novembre | 1991 |
 | Malta<sup>*</sup> | 24 febbraio | 2011 A | 1° maggio | 2011 |
 | Montenegro<sup>*</sup> | 1° marzo | 2007 S | 3 giugno | 2006 |
 | Paesi Bassi<sup>*</sup> | 2 marzo | 1992 | 1° giugno | 1992 |
 | Polonia<sup>*</sup> | 10 agosto | 1992 A | 1° dicembre | 1992 |
 | Romania<sup>*</sup> | 21 agosto | 2003 A | 1° novembre | 2003 |
-| Serbia<sup>*</sup> | 26 aprile | 2001 S | 1° ottobre | 1988 |
+| Serbia<sup>*</sup> | 19 aprile | 2001 S | 27 aprile | 1992 |
 | Slovacchia<sup>*</sup> | 11 marzo | 2003 | 1° giugno | 2003 |
 | Slovenia<sup>*</sup> | 8 giugno | 1992 S | 25 giugno | 1991 |
 | Spagna<sup>*</sup> | 8 febbraio | 1988 | 1° maggio | 1988 |
 | Svezia<sup>*</sup> | 15 gennaio | 1987 | 1° maggio | 1988 |
 | Svizzera<sup>*</sup> | 28 ottobre | 1994 | 1° gennaio | 1995 |
-| <sup>*</sup> Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. I testi, francese ed inglese, possono essere consultati sul sito Internet della Conferenza dell’Aja: www.hcch.net/ > Français > Instruments > Conventions, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>*</sup> Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. I testi in inglese possono essere consultati sul sito Internet del Ministero degli Affari Esteri del Regno dei Paesi Bassi: www.overheid.nl > English > Treaty Database > 000691 oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati <br>internazionali, 3003 Berna.internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 Riserve e dichiarazioni
 
