@@ -4,8 +4,8 @@ sr: "0.274.133"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2835_2835_2835"
 title: "Convention du 25 octobre 1980 tendant à faciliter l'accès international à la justice (avec annexe)"
 lang: "fr"
-version: "2019-07-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2835_2835_2835/20190702/fr/xml/fedlex-data-admin-ch-eli-cc-1994-2835_2835_2835-20190702-fr-xml-2.xml"
+version: "2023-05-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2835_2835_2835/20230523/fr/xml/fedlex-data-admin-ch-eli-cc-1994-2835_2835_2835-20230523-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 28 octobre 1994
 
 Entrée en vigueur pour la Suisse le 1<sup>er</sup> janvier 1995
 
-(Etat le 2 juillet 2019)
+(État le 23 mai 2023)
 
 Les États signataires de la présente Convention,
 
@@ -141,7 +141,7 @@ Les États fédéraux et les États dans lesquels plusieurs systèmes de droit s
 
 Les demandes sont transmises sans intervention d’aucune autre autorité. Cependant, chaque État contractant à la faculté d’utiliser aux mêmes fins la voie diplomatique.
 
-A moins que l’État requis n’ait déclaré s’y opposer, les dispositions qui précèdent ne font pas obstacle à ce que la demande d’exequatur soit présentée directement par le créancier.
+À moins que l’État requis n’ait déclaré s’y opposer, les dispositions qui précèdent ne font pas obstacle à ce que la demande d’exequatur soit présentée directement par le créancier.
 
 ###### Art. 17
 
@@ -151,7 +151,7 @@ Les demandes d’exequatur doivent être accompagnées:
 - b. de tout document de nature à prouver que la décision ne peut plus faire l’objet d’un recours ordinaire dans l’État d’origine et qu’elle y est exécutoire;
 - c. d’une traduction certifiée conforme de ces documents dans la langue de l’État requis, lorsqu’ils ne sont pas rédigés dans cette langue.
 
-L’autorité compétente de l’État requis statue sur les demandes d’exequatur sans entendre les parties. Elle se borne à vérifier que les pièces ont été produites. A la requête du demandeur, elle évalue le montant des frais d’attestation, de traduction et de certification, qui sont assimilés aux frais et dépens du procès. Aucune légalisation ou formalité analogue ne peut être imposée.
+L’autorité compétente de l’État requis statue sur les demandes d’exequatur sans entendre les parties. Elle se borne à vérifier que les pièces ont été produites. À la requête du demandeur, elle évalue le montant des frais d’attestation, de traduction et de certification, qui sont assimilés aux frais et dépens du procès. Aucune légalisation ou formalité analogue ne peut être imposée.
 
 Les parties n’ont d’autres recours contre la décision rendue par l’autorité compétente que ceux qui leur sont ouverts par la législation de l’État requis.
 
@@ -399,7 +399,7 @@ II. Situation financière
 | [tab] |  |
 | [tab]30 | (signature de l’intéressé(e)) |
 
-Champ d’application de la convention le 2 juillet 2019
+Champ d’application de la convention le 23 mai 2023
 
 | États parties | Ratification Adhésion (A) Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -431,7 +431,7 @@ Champ d’application de la convention le 2 juillet 2019
 | Slovénie* | 8 juin | 1992 S | 25 juin | 1991 |
 | Suède* | 15 janvier | 1987 | 1<sup>er</sup> mai | 1988 |
 | Suisse* | 28 octobre | 1994 | 1<sup>er</sup> janvier | 1995 |
-| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de la Conférence de La Haye: www.hcch.net/ > Français > Instruments > Conventions, ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet du Gouvernement des Pays-Bas: www.overheid.nl > English > Treaty Database, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 Réserves et déclarations
 
