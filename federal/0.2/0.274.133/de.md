@@ -4,8 +4,8 @@ sr: "0.274.133"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2835_2835_2835"
 title: "Übereinkommen vom 25. Oktober 1980 über den internationalen Zugang zur Rechtspflege (mit Anhang)"
 lang: "de"
-version: "2019-07-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2835_2835_2835/20190702/de/xml/fedlex-data-admin-ch-eli-cc-1994-2835_2835_2835-20190702-de-xml-2.xml"
+version: "2023-05-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2835_2835_2835/20230523/de/xml/fedlex-data-admin-ch-eli-cc-1994-2835_2835_2835-20230523-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS **1994** 2835, **1995** 962; BBl **1993** III 1261
 
 Abgeschlossen in Den Haag am 25. Oktober 1980 <br>Von der Bundesversammlung genehmigt am 9. Juni 1994[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 28. Oktober 1994 <br>Inkrafttreten für die Schweiz am 1. Januar 1995
 
-(Stand am 2. Juli 2019)
+(Stand am 23. Mai 2023)
 
 Die Unterzeichnerstaaten dieses Übereinkommens,
 
@@ -313,7 +313,7 @@ Allfällige Bemerkungen, die sich auf den Antrag und die Erklärung beziehen:
 
 Sonstige Bemerkungen
 
-|  | Ausgefertigt in ..................................... , am................... |
+|  | Ausgefertigt in ………………………………. , am………………. |
 |---|---|
 |  | Unterschrift und/oder Stempel |
 
@@ -326,14 +326,17 @@ Formular zu dem Übereinkommen
 - 1. Name und Adresse des Antragstellers
 - 2. Gericht, bei dem das Verfahren anhängig ist oder anhängig gemacht werden soll (falls bekannt)
 - 3. a) Gegenstand (Gegenstände) des Rechtsstreits; gegebenenfalls Höhe des Streitwertes
-  - b) Aufzählung allfälliger Beweisurkunden für das bereits eingeleitete oder in Aussicht genommene Verfahren[^4]
-  - c) Name und Adresse der Gegenpartei<sup>5</sup>
-- 4. Alle das Verfahren betreffenden Fristen oder Termine, die für den Antragsteller rechtliche Folgen haben und eine besonders dringliche Bearbeitung des Antrags geboten erscheinen lassen<sup>5</sup>
-- 5. Jede weitere zweckdienliche Auskunft<sup>5</sup>
+  - b) Aufzählung allfälliger Beweisurkunden für das bereits eingeleitete oder in Aussicht genommene Verfahren<sup>1</sup>
+  - c) Name und Adresse der Gegenpartei<sup>1</sup>
+- 4. Alle das Verfahren betreffenden Fristen oder Termine, die für den Antragsteller rechtliche Folgen haben und eine besonders dringliche Bearbeitung des Antrags geboten erscheinen lassen<sup>1</sup>
+- 5. Jede weitere zweckdienliche Auskunft<sup>1</sup>
 
-| [tab]6. | Ausgefüllt in ....................................................................... , am ................... |
+| [tab]6. | Ausgefüllt in …………………………………………………………….. , am ………………. |
 |---|---|
 | [tab]7. | Unterschrift des Antragstellers |
+
+| <sup>1</sup> | Unzutreffendes streichen |
+|---|---|
 
 Anhang zu dem Antrag
 
@@ -392,7 +395,7 @@ II. Finanzielle Lage
 | [tab] |  |
 | [tab]30. | Unterschrift des Antragstellers |
 
-Geltungsbereich am 2. Juli 2019
+Geltungsbereich am 23. Mai 2023
 
 | Vertragsstaaten | Ratifikation <br>Beitritt (B) <br>Nachfolgeerklärung (N) | Inkrafttreten |  |  |
 |---|---|---|---|---|
@@ -405,7 +408,7 @@ Geltungsbereich am 2. Juli 2019
 | Estland* | 2. Februar | 1996 B | 1. Mai | 1996 |
 | Finnland* | 13. Juni | 1988 | 1. September | 1988 |
 | Frankreich* | 22. Dezember | 1982 | 1. Mai | 1988 |
-| Kasachstan | 29. Januar | 2014 B | 1. April | 2015 |
+| Kasachstan | 29. Januar | 2015 B | 1. April | 2015 |
 | Kroatien* | 23. April | 1993 N | 8. Oktober | 1991 |
 | Lettland* | 20. Dezember | 1999 B | 1. März | 2000 |
 | Litauen* | 4. August | 2000 B | 1. November | 2000 |
@@ -413,22 +416,22 @@ Geltungsbereich am 2. Juli 2019
 | Malta* | 24. Februar | 2011 B | 1. Mai | 2011 |
 | Montenegro* | 1. März | 2007 N | 3. Juni | 2006 |
 | Niederlande* | 2. März | 1992 | 1. Juni | 1992 |
-| Nordmazedonien* | 23. September | 1993 N | 8. September | 1991 |
+| Nordmazedonien* | 20. September | 1993 N | 17. November | 1991 |
 | Polen* | 10. August | 1992 B | 1. November | 1992 |
 | Rumänien* | 21. August | 2003 B | 1. November | 2003 |
 | Schweden* | 15. Januar | 1987 | 1. Mai | 1988 |
 | Schweiz* | 28. Oktober | 1994 | 1. Januar | 1995 |
-| Serbien* | 26. April | 2001 N | 27. April | 1992 |
+| Serbien* | 19. April | 2001 N | 27. April | 1992 |
 | Slowakei* | 11. März | 2003 | 1. Juni | 2003 |
 | Slowenien* | 8. Juni | 1992 N | 25. Juni | 1991 |
 | Spanien* | 8. Februar | 1988 | 1. Mai | 1988 |
 | Tschechische Republik* | 3. April | 2001 | 1. Juli | 2001 |
 | Zypern* | 27. Juli | 2000 B | 1. Oktober | 2000 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme derjenigen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Haager Konferenz: www.hcch.net/ > Français > Instruments > Conventions eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme derjenigen der Schweiz. Die englischen Texte können auf der Internetseite der Niederländischen Regierung: www.overheid.nl > English > Treaty Database > 000691 eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 Vorbehalte und Erklärungen
 
-# Schweiz[^5]
+# Schweiz[^4]
 
 1. Zu den Artikeln 3 und 16
 
@@ -452,7 +455,7 @@ Gemäss Artikel 28 und 29 erklärt die Schweiz zu den Artikeln 7, 24 und 25, das
 
 Gemäss Artikel 29 erklärt die Schweiz zu den Artikeln 17 Absatz 1, 24 und 25, dass Gesuche um Vollstreckbarerklärung von Kostenentscheiden und deren Beilagen in der Sprache der ersuchten Behörde, d. h. auf deutsch, französisch oder italienisch abgefasst oder mit einer Übersetzung in eine dieser Sprachen versehen sein müssen, je nachdem in welchem Teil der Schweiz das Gesuch zu erledigen ist (s. nachstehende Liste der schweizerischen Behörden).
 
-# Liste der schweizerischen Behörden[^6]
+# Liste der schweizerischen Behörden[^5]
 
 a) kantonale Zentralbehörden
 
@@ -467,6 +470,5 @@ Eidgenössisches Justiz- und Polizeidepartement (EJPD), Bundesamt für Justiz, <
 [^1]: Art. 3 Abs. 1 des BB vom 9. Juni 1994 (AS 1994 2807).
 [^2]: [BS 12 277. AS 2009 7101]
 [^3]: SR 0.274.12
-[^4]: Unzutreffendes streichen
-[^5]: Art. 3 Abs. 3 des BB vom 9. Juni 1994 (AS 1994 2807)
-[^6]: Die Liste wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) angepasst.
+[^4]: Art. 3 Abs. 3 des BB vom 9. Juni 1994 (AS 1994 2807)
+[^5]: Die Liste wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) angepasst.
