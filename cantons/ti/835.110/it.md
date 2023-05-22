@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "835.110"
 title: "Regolamento sull’organizzazione della lotta contro gli incendi, gli inquinamenti ed i danni della natura"
 lang: "it"
-version: "2023-01-13"
-source: "https://www.lexfind.ch/tolv/225095/it"
+version: "2023-05-23"
+source: "https://www.lexfind.ch/tolv/230335/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19857"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Regolamento
 sull’organizzazione della lotta contro gli incendi, gli inquinamenti ed i danni
 della natura
-del 7 aprile 1998 (stato 13 gennaio 2023)
+del 7 aprile 1998 (stato 23 maggio 2023)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 vista la legge sull’organizzazione della lotta contro gli incendi, gli inquinamenti e i danni della natura
@@ -302,6 +302,14 @@ Art. 12
 I Dipartimenti competenti assicurano ai singoli corpi pompieri la collaborazione di
 specialisti per l’istruzione e gli interventi che richiedono conoscenze particolari (idrocarburi,
 inquinamenti, incendi di bosco, impiego di elicotteri, sostanze chimiche o tossiche).
+Unità intervento tecnico
+Art. 12a13 1Possono essere istituite all’interno dei corpi pompieri urbani delle unità di intervento
+specialistiche per il soccorso tecnico (UIT). Le stesse sono chiamate a far fronte alle richieste di
+salvataggio dovute a sinistri che minacciano la vita delle persone.
+2I militi incorporati nell’UIT seguono una formazione specifica elaborata dalla Federazione Pompieri
+Ticino.
+3I costi in ambito UIT per la formazione, l’equipaggiamento e il relativo materiale specialistico sono
+a carico del Fondo incendi.
 Ispezioni
 Art. 13
 I Dipartimenti competenti possono ispezionare i corpi pompieri per il tramite di loro
@@ -322,15 +330,26 @@ a) Piano di formazione
 1La Divisione delle risorse approva:
 Art. 15
 il programma annuale di formazione elaborato sulla base del concetto di istruzione della
-Federazione Pompieri Ticino13;
+Federazione Pompieri Ticino14;
 il programma annuale delle esercitazioni dei singoli corpi pompieri, allestito dai singoli
 comandanti tenuto conto delle direttive emanate dall’Ufficio della difesa contro gli incendi.
 2I Dipartimenti competenti organizzano, con il concorso degli ufficiali dei centri di soccorso e di
 specialisti, i corsi di formazione e di istruzione.
 3I pompieri sono istruiti conformemente ai regolamenti ed alle prescrizioni della Federazione
-svizzera dei pompieri, della Federazione Pompieri Ticino14 e a quelle del Dipartimento del territorio
+svizzera dei pompieri, della Federazione Pompieri Ticino15 e a quelle del Dipartimento del territorio
 in materia di idrocarburi, sostanze chimiche e tossiche.
+Art. modificato dal R 17.5.2017; in vigore dal 19.5.2017 - BU 2017, 136.
+Art. introdotto dal R 17.5.2023; in vigore dal 23.5.2023 - BU 2023, 176.
+14 Cpv. modificato dal R 17.3.2021; in vigore dal 23.3.2021 - BU 2021, 97.
+15 Cpv. modificato dal R 17.3.2021; in vigore dal 23.3.2021 - BU 2021, 97.
+12
+13
+
+5
+
+835.110
 4Al milite riconosciuto quale istruttore federale dalla Federazione Svizzera dei Pompieri può essere
+
 attribuito il grado di ufficiale quando esplica la funzione di istruttore in corsi regionali e cantonali e
 quale partecipante ai corsi federali.
 5I pompieri attivi in corpi di supporto locale con specializzazione aziendale sono istruiti con il
@@ -339,19 +358,8 @@ b) Esercitazioni
 1I Comandanti organizzano le esercitazioni teoriche e pratiche necessarie a mantenere
 Art. 16
 efficiente il corpo.
-
-Art. modificato dal R 17.5.2017; in vigore dal 19.5.2017 - BU 2017, 136.
-Cpv. modificato dal R 17.3.2021; in vigore dal 23.3.2021 - BU 2021, 97.
-14 Cpv. modificato dal R 17.3.2021; in vigore dal 23.3.2021 - BU 2021, 97.
-12
-13
-
-5
-
-835.110
 2I Comandanti dei centri di soccorso cantonali prevedono e organizzano esercitazioni combinate
 con gli altri corpi pompieri e con le altre organizzazioni di soccorso attive nel rispettivo comprensorio.
-
 Capitolo V
 Equipaggiamento e infrastrutture
 Equipaggiamento e materiale
@@ -395,18 +403,10 @@ quando le esigenze lo giustificano.
 e il risarcimento di eventuali danni sono a carico dei Dipartimenti competenti e vengono conteggiati
 nelle spese di intervento.
 e) Equipaggiamento, materiale, attrezzature e veicoli comunali
-Art. 2115 1Il Comune, con l’accordo dei Dipartimenti competenti e sentita la Federazione Pompieri
-Ticino16, può dotare il corpo pompieri di equipaggiamento, materiale e veicoli supplementari. La
-proprietà resta del Comune che si assume ogni onere e responsabilità derivanti dalla manutenzione
-e dall’uso.
-2I corpi pompieri non possono derogare alle competenze e ai compiti definiti per la rispettiva
-categoria tramite l’acquisizione in forma privata, comunale o regionale di materiale,
-equipaggiamento e di mezzi non contemplati nella propria dotazione standard per l’esecuzione dei
-compiti di legge.
-f) Elicotteri
-
-15
+Art. 2116 1Il Comune, con l’accordo dei Dipartimenti competenti e sentita la Federazione Pompieri
+Ticino17, può dotare il corpo pompieri di equipaggiamento, materiale e veicoli supplementari. La
 16
+17
 
 6
 
@@ -414,6 +414,13 @@ Art. modificato dal R 14.4.2015; in vigore dal 17.4.2015 - BU 2015, 145.
 Cpv. modificato dal R 17.3.2021; in vigore dal 23.3.2021 - BU 2021, 97.
 
 835.110
+proprietà resta del Comune che si assume ogni onere e responsabilità derivanti dalla manutenzione
+e dall’uso.
+2I corpi pompieri non possono derogare alle competenze e ai compiti definiti per la rispettiva
+categoria tramite l’acquisizione in forma privata, comunale o regionale di materiale,
+equipaggiamento e di mezzi non contemplati nella propria dotazione standard per l’esecuzione dei
+compiti di legge.
+f) Elicotteri
 Art. 22
 Il Dipartimento del territorio stipula le convenzioni necessarie con l’esercito e con le
 compagnie private di elicotteri ed emana le necessarie direttive tecniche per disciplinare l’uso di
@@ -430,11 +437,12 @@ a) Principio
 Art. 24
 dello Stato.
 2Lo Stato garantisce inoltre gli oneri relativi agli interventi richiesti nell’ambito degli interventi retti
-dalla legge sullo stato di necessità17, riservata la facoltà di recupero delle spese.
+dalla legge sulla protezione della popolazione del 26 febbraio 2007, riservata la facoltà di recupero
+delle spese.18
 3Lo Stato rimborsa integralmente ai singoli corpi pompieri i costi relativi agli interventi di lotta contro
 gli incendi di bosco e in caso di inquinamenti e incidenti chimici.
 b) Recupero
-Art. 2518 1I Dipartimenti competenti procedono, nei limiti stabiliti dalla legge, all’allestimento della
+Art. 2519 1I Dipartimenti competenti procedono, nei limiti stabiliti dalla legge, all’allestimento della
 casistica per la quale è previsto il recupero delle spese. Per le spese derivanti da interventi in caso
 di inquinamenti da idrocarburi e da sostanze chimiche o tossiche valgono inoltre le disposizioni delle
 legislazioni speciali.
@@ -460,9 +468,19 @@ Indennità
 1Le indennità di intervento e di istruzione per pompieri, specialisti e personale ausiliario
 Art. 29
 sono fissate con speciale decreto esecutivo.
+
+18
+19
+
+Cpv. modificato dal R 17.5.2023; in vigore dal 23.5.2023 - BU 2023, 176.
+Art. modificato dal R 5.8.1998; in vigore dal 11.8.1998 - BU 1998, 268.
+7
+
+835.110
 2Le indennità di intervento e quelle di istruzione per i corsi previsti dalla pianificazione stabilita o
 approvata dai Dipartimenti competenti sono a carico dello Stato. Le altre indennità sono a carico dei
 Comuni.
+
 Copertura assicurativa
 1Il Dipartimento delle finanze e dell’economia stipula adeguate coperture assicurative
 Art. 30
@@ -470,15 +488,6 @@ contro gli infortuni e le malattie contratte in servizio, di protezione e di ass
 autisti, di responsabilità civile per i corpi e per i veicoli. Resta riservato ai Dipartimenti competenti
 ogni diritto di regresso in caso di colpa grave.
 2I premi sono a carico dei Dipartimenti competenti.
-
-17
-18
-
-Adesso legge sulla protezione della popolazione del 26 febbraio 2007.
-Art. modificato dal R 5.8.1998; in vigore dal 11.8.1998 - BU 1998, 268.
-7
-
-835.110
 Capitolo VII
 Norme finali
 Norma abrogativa
@@ -490,7 +499,7 @@ Art. 32
 restare in servizio fino alla fine dell’anno in cui compiono il 62esimo anno di età, riservate le
 disposizioni dell’articolo 10 e 11 del presente regolamento.
 2La nuova organizzazione dei corpi pompieri, come prevista dagli art. 6, 7 e 8 del presente
-regolamento è subordinata al preavviso degli Ispettori di zona, della Federazione Pompieri Ticino19
+regolamento è subordinata al preavviso degli Ispettori di zona, della Federazione Pompieri Ticino20
 e della Commissione consultiva del Fondo Incendi e dev’essere attuata entro due anni dall’entrata
 in vigore del presente regolamento.
 Entrata in vigore
@@ -499,7 +508,7 @@ Il presente regolamento è pubblicato sul Bollettino ufficiale delle leggi e deg
 del Cantone Ticino ed entra in vigore retroattivamente al 1° gennaio 1998.
 Pubblicato nel BU 1998, 103.
 
-19
+20
 
 8
 
