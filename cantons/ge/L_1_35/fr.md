@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 35"
 title: "Loi générale sur les zones de développement"
 lang: "fr"
-version: "2022-08-20"
-source: "https://www.lexfind.ch/tolv/220635/fr"
+version: "2023-05-24"
+source: "https://www.lexfind.ch/tolv/230411/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31521"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE L 1 35: Loi générale sur les zones de développement(8) (LGZD)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 20 août 2022
+Dernières modifications au 24 mai 2023
 
 Loi générale sur les zones de
 développement
@@ -149,9 +149,9 @@ espaces libres jouxtant l’implantation des bâtiments et compris à l’intér
 7 Est réputée de peu d’importance et constitutive d'un motif d'intérêt général ou technique au sens de l'alinéa 5,
 justifiant que le projet de construction s'écarte d'un plan localisé de quartier, la diminution du nombre de places
 de parcage pour tenir compte d’écarts des projets de construction par rapport au plan ou d’éventuelles
-modifications du règlement relatif aux places de stationnement sur fonds privés, du 16 décembre 2015 (42), en
-particulier des ratios de stationnement en matière de logements d’utilité publique, survenues postérieurement
-à l’adoption de ce plan.(40)
+modifications du règlement relatif aux places de stationnement sur fonds privés, du 17 mai 2023 (53), en particulier
+des ratios de stationnement en matière de logements d’utilité publique, survenues postérieurement à l’adoption
+de ce plan.(40)
 Déclaration d’utilité publique
 8 L’aliénation des droits et immeubles nécessaires à la réalisation des éléments de base du programme
 d’équipement visés à l’alinéa 3 est déclarée d’utilité publique au sens de l’article 3, alinéa 1, lettre b, de la loi
@@ -325,7 +325,7 @@ intervient en cours de construction doit être signalée et faire, le cas éché
 une durée de 10 ans dès la date d’entrée moyenne dans les logements ou locaux, selon les modalités prévues
 au chapitre VI (art. 42 à 48) de la loi générale sur le logement et la protection des locataires, du 4 décembre
 1977.
-Art. 5A(14) Elaboration du projet de plan localisé de quartier par le département(49)
+Art. 5A(14) Elaboration du projet de plan localisé de quartier par le département (49)
 1 Le projet de plan localisé de quartier est élaboré par le département (49) de sa propre initiative ou sur demande
 du Conseil d’Etat ou d’une commune; il est mis au point par le département (49), en collaboration avec la
 commune, et la commission d’urbanisme et les particuliers intéressés à développer le périmètre, sur la base
@@ -428,7 +428,7 @@ réservé.(45)
 Effets généraux
 15 Le plan localisé de quartier ne comporte pour l’Etat et les communes aucune obligation d’exécuter les travaux
 prévus.(45)
-16 Le plan fait règle tant qu’il n’a pas été abrogé ou modifié par une décision subséquente du Conseil d’Etat.(45)
+16 Le plan fait règle tant qu’il n’a pas été abrogé ou modifié par une décision subséquente du Conseil d’Etat. (45)
 Art. 6A(14) Déclaration d’utilité publique
 Afin d’éviter les effets de servitudes de restriction à bâtir, le Grand Conseil peut déclarer d’utilité publique la
 réalisation d’un plan localisé de quartier pour autant qu’au moins 60% des surfaces de plancher, réalisables
@@ -698,6 +698,7 @@ n.t. : 6/4, 6/5, 6/6, 6/11
 50. n. : 12/8; n.t. : 4A
 51. n. : 12/9; n.t. : 2/1b
 52. n.t. : 4A/2
+53. n.t. : rectification selon 7C/1, B 2 05 (3/7)
 
 11.11.2013
 
@@ -750,9 +751,11 @@ n.t. : 6/4, 6/5, 6/6, 6/11
 28.08.2020
 01.10.2020
 20.05.2022
+24.05.2023
 
 01.01.2021
 28.11.2020
 20.08.2022
+24.05.2023
 
 Source SILGENEVE PUBLIC, 10
