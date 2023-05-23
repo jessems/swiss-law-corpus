@@ -4,8 +4,8 @@ sr: "0.741.619.136"
 eli: "https://fedlex.data.admin.ch/eli/cc/1954/434_449_333"
 title: "Accordo del 17 dicembre 1953 tra il Dipartimento federale delle poste e delle ferrovie e il Ministro dei trasporti della Repubblica federale di Germania concernente il trasporto professionale di persone e di cose con autoveicoli (con All.)"
 lang: "it"
-version: "1954-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/434_449_333/19540201/it/xml/fedlex-data-admin-ch-eli-cc-1954-434_449_333-19540201-it-xml-2.xml"
+version: "2023-05-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/434_449_333/20230524/it/xml/fedlex-data-admin-ch-eli-cc-1954-434_449_333-20230524-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,13 +13,15 @@ format: "akn"
 
 RU **1954** 333
 
-Traduzione*[^1]*
+Traduzione
 
-Accordo<br>tra il Dipartimento federale delle poste e delle ferrovie<br>e il Ministro dei trasporti della Repubblica federale di Germania<br>concernente il trasporto professionale di persone e di cose con<br>autoveicoli
+Accordo<br>tra il Dipartimento federale delle poste e delle ferrovie[^1]<br>e il Ministro dei trasporti della Repubblica federale di Germania<br>concernente il trasporto professionale di persone e di cose con<br>autoveicoli
 
-Conchiuso il 17 dicembre 1953<br>Data dell’entrata in vigore: 1° febbraio 1954
+Conchiuso il 17 dicembre 1953<br>Data dell’entrata in vigore 1° febbraio 1954
 
-Il Dipartimento federale delle poste e delle ferrovie da una parte,<br>e<br>il Ministro dei trasporti della Repubblica federale di Germania dall’altra,
+(Stato 24 maggio 2023)
+
+Il Dipartimento federale delle poste e delle ferrovie[^2] da una parte,<br>e<br>il Ministro dei trasporti della Repubblica federale di Germania dall’altra,
 
 hanno convenuto quanto segue circa i trasporti professionali di persone e di cose con autoveicoli:
 
@@ -46,9 +48,9 @@ Le imprese che si occupano del trasporto occasionale con torpedoni e che hanno l
 
 <sup>(2)</sup> Il vettore deve presentare la domanda d’autorizzazione, in due esemplari (secondo il modulo previsto nell’Allegato 1), all’autorità competente del suo Paese. L’autorizzazione potrà essere concessa solo con il consenso del Paese di residenza.
 
-###### § 3 Trasporti occasionali eseguiti con vetture da turismo<br>(tassì e vetture da rimessa)
+###### § 3 Trasporti occasionali con vetture da turismo[^3]
 
-<sup>(1)</sup> Le limitazioni previste nel § 1, primo capoverso, lettere a e b, non sono applicabili ai trasporti eseguiti con vetture da turismo (tassì e vetture da rimessa). 1 trasporti con tassì e con vetture da rimessa sono tuttavia autorizzati solo se il vettore è in possesso del permesso del suo Paese di residenza, previsto nel § 1, secondo capoverso, e se egli si astiene dal caricare nuovi viaggiatori nell’altro Stato contraente.
+<sup>(1)</sup> Le limitazioni previste nel § 1, primo capoverso, lettere a e b, non sono applicabili ai trasporti eseguiti con veicoli atti e destinati, per costruzione e attrezzatura, a trasportare fino a nove persone, conducente compreso. I trasporti occasionali con vetture da turismo sono tuttavia autorizzati solo se il vettore è in possesso di un permesso a norma delle leggi e prescrizioni nazionali del suo Paese di residenza e se si astiene dal caricare nuovi viaggiatori nell’altro Stato contraente.[^4]
 
 <sup>(2)</sup> Il divieto di caricare nuovi viaggiatori nell’altro Stato contraente non si applica ai vettori residenti in una zona di 10 km dalle due parti del confine, sempreché si tratti di trasporti ordinati e da eseguire entro un raggio massimo di 5 km dall’una o dall’altra parte del confine, e i viaggiatori non siano depositati nell’altro Stato contraente.
 
@@ -60,15 +62,26 @@ Le imprese che si occupano del trasporto occasionale con torpedoni e che hanno l
 
 <sup>(3)</sup> Le domande concernenti l’istituzione di un servizio internazionale di linea devono essere presentate, per il percorso situato nell’altro Stato, all’autorità competente del Paese di residenza del richiedente; esse sono trasmesse immediatamente all’altro Stato contraente, con il parere dell’autorità superiore in materia di trasporti del Paese di residenza.
 
+###### § 4a[^5] Trasporti interni nei servizi internazionali di linea con torpedoni
+
+<sup>(1)</sup> Nei servizi internazionali di linea con torpedoni (veicoli destinati, per costruzione e attrezzatura, a trasportare oltre nove persone, conducente compreso), un trasporto fra due punti situati nel territorio di una stessa Parte contraente, effettuato da un vettore stabilito nella Confederazione Svizzera o nell’Unione europea, è autorizzato solo a norma del secondo capoverso nelle zone di frontiera ivi designate.
+
+<sup>(2)</sup>
+
+Il trasporto nei servizi internazionali di linea con torpedoni secondo il primo capoverso è autorizzato solo nelle zone di frontiera:
+
+- a) nella Confederazione Svizzera: nei Cantoni di Argovia, Basilea Città, Basilea Campagna, Sciaffusa, Turgovia e Zurigo;
+- b) nella Repubblica federale di Germania: nei circondari Bodenseekreis, Costanza, Lindau, Lörrach, Ravensburg, Schwarzwald-Baar-Kreis e Waldshut.
+
+<sup>(3)</sup> Le autorità competenti delle Parti contraenti fissano di comune accordo i perimetri, nella rispettiva zona di frontiera di cui al secondo capoverso, all’interno dei quali è autorizzato il trasporto nei servizi internazionali di linea con torpedoni. Esse assicurano il rispetto dei principi di reciprocità e di parità di trattamento dei trasportatori stabiliti nella Confederazione Svizzera e nell’Unione europea per l’accesso al mercato, al fine di evitare distorsioni della concorrenza.
+
 ###### § 5 Servizi di linea in transito
 
 <sup>(1)</sup> Sono considerati servizi di linea in transito, nel senso del presente Accordo, i trasporti che partono da uno dei due Paesi per attraversare l’altro, a destinazione di un terzo Stato, senza che passeggeri siano caricati o depositati sul territorio del Paese attraversato.
 
 <sup>(2)</sup> Al rilascio di autorizzazioni valevoli per questi servizi di linea in transito è applicabile la legislazione nazionale del Paese attraversato. Le domande devono essere presentate all’autorità competente del Paese di residenza del richiedente; esse sono trasmesse immediatamente all’altro Stato contraente, con il parere dell’autorità superiore in materia di trasporti del Paese di residenza.
 
-###### § 6 Applicazione alle ferrovie e alla posta
-
-Le disposizioni del presente Accordo sono parimente applicabili agli autoveicoli delle amministrazioni ferroviarie e postali di ambedue gli Stati contraenti; sono riservate le speciali disposizioni legali in vigore nei due Stati.
+###### § 6[^6]
 
 # II. Trasporti di merci
 
@@ -102,9 +115,7 @@ Il permesso non è necessario nei seguenti casi:
 - b. per i trasporti di merci destinate a fiere o a esposizioni e che sono ricondotte nel Paese di provenienza;
 - c. per i trasporti di cavalli da corsa o di automobili da corsa, che partecipano a manifestazioni sportive.
 
-###### § 11 Autorità competenti
-
-I permessi sono rilasciati, nella Svizzera, dal Dipartimento federale delle poste e delle ferrovie1) e, nella Repubblica federale di Germania, dalle autorità superiori in materia di trasporti nei diversi Stati (Länder). Il testo dei permessi dei due Paesi corrisponderà, per quanto possibile, a quello del modulo previsto nell’Allegato 2.
+###### § 11[^7]
 
 ###### § 12 Tariffe per il trasporto di merci
 
@@ -124,13 +135,23 @@ Il presente Accordo non è applicabile ai trasporti eseguiti con autocarri autor
 
 I vettori sono tenuti a osservare le prescrizioni in materia di polizia, di circolazione stradale e di dogana in vigore nello Stato contraente.
 
-###### § 16 Ritiro del permesso
+###### § 15a[^8] Autorità competenti
 
-Il permesso può essere ritirato in ogni tempo, segnatamente in seguito a infrazioni agli obblighi del presente Accordo o alle prescrizioni del § 15.
+Le autorità competenti designate per l’esecuzione del presente Accordo sono:
 
-###### § 17 Applicazione al territorio di Berlino
+*nella Confederazione Svizzera*:
 
-Il presente Accordo è parimente applicabile per il territorio di Berlino se, entro il termine di 3 mesi dalla sua entrata in vigore, il Ministro dei trasporti della Repubblica federale di Germania non trasmette comunicazione contraria al Dipartimento federale delle poste e delle ferrovie[^2].
+il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni;
+
+nella Repubblica federale di Germania:
+
+le autorità superiori in materia di trasporti nei diversi Stati (Länder) per il settore del trasporto di persone con autoveicoli e il Ministero federale per il digitale e i trasporti per il settore del trasporto di merci con autoveicoli.
+
+###### § 16[^9] Vigilanza
+
+Le autorità competenti delle Parti contraenti vigilano nel rispettivo territorio affinché i trasportatori rispettino le disposizioni del presente Accordo.
+
+###### § 17[^10]
 
 ###### § 18 Durata dell’Accordo
 
@@ -138,9 +159,8 @@ Il presente Accordo entra in vigore il I’ febbraio 1954 e sarà applicabile fi
 
 Bonn, 17 dicembre 1953
 
-| Per il<br>Dipartimento federale<br>delle poste e delle ferrovie,<br>riservata l’approvazione<br>del Capo del Dipartimento | Per il<br>Ministro dei trasporti della<br>Repubblica federale di Germania,<br>riservata la sua approvazione |
+| Per il<br>Dipartimento federale<br>delle poste e delle ferrovie,<br>riservata l’approvazione<br>del Capo del Dipartimento Joseph Haenni | Per il<br>Ministro dei trasporti della<br>Repubblica federale di Germania,<br>riservata la sua approvazione<br> Arthur Pukall |
 |---|---|
-| Joseph Haenni | Arthur Pukall |
 
 Allegato 1
 
@@ -194,5 +214,13 @@ Valevole dal 195 al 195
 - 4. Per i trasporti in transito, possono essere utilizzate solo le strade internazionali riservate a tale scopo.
 - 5. Il permesso può essere ritirato in ogni tempo.
 
-[^1]: Il testo originale è pubblicato sotto lo stesso numero nell’ediz. ted. della presente Raccolta.
-[^2]: Ora: Dipartimento federale dei trasporti delle comunicazioni e delle energie.
+[^1]: Ora: Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni.
+[^2]: Ora: Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni.
+[^3]: Nuovo testo giusta l’art. 1 n. 1 dell’Acc. del 24 mag. 2023, in vigore dal 24 mag. 2023 (RU 2023 272).
+[^4]: Nuovo testo giusta l’art. 1 n. 2 dell’Acc. del 24 mag. 2023, in vigore dal 24 mag. 2023 (RU 2023 272).
+[^5]: Introdotto dall’art. 2 dell’Acc. del 24 mag. 2023, in vigore dal 24 mag. 2023 (RU 2023 272).
+[^6]: Abrogato dall’art. 3 dell’Acc. del 24 mag. 2023, con effetto dal 24 mag. 2023 (RU 2023 272).
+[^7]: Abrogato dall’art. 3 dell’Acc. del 24 mag. 2023, con effetto dal 24 mag. 2023 (RU 2023 272).
+[^8]: Introdotto dall’art. 3 dell’Acc. del 24 mag. 2023, in vigore dal 24 mag. 2023 (RU 2023 272).
+[^9]: Nuovo testo giusta l’art. 5 dell’Acc. del 24 mag. 2023, in vigore dal 24 mag. 2023 (RU 2023 272).
+[^10]: Abrogato dall’art. 3 dell’Acc. del 24 mag. 2023, con effetto dal 24 mag. 2023 (RU 2023 272).

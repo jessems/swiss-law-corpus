@@ -4,8 +4,8 @@ sr: "0.741.619.136"
 eli: "https://fedlex.data.admin.ch/eli/cc/1954/434_449_333"
 title: "Vereinbarung vom 17. Dezember 1953 zwischen dem Eidgenössischen Post- und Eisenbahndepartement und dem Bundesminister für Verkehr der Bundesrepublik Deutschland über den gewerblichen Strassenpersonen- und -güterverkehr (mit Anlagen)"
 lang: "de"
-version: "1954-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/434_449_333/19540201/de/xml/fedlex-data-admin-ch-eli-cc-1954-434_449_333-19540201-de-xml-2.xml"
+version: "2023-05-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/434_449_333/20230524/de/xml/fedlex-data-admin-ch-eli-cc-1954-434_449_333-20230524-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,13 +15,15 @@ AS **1954** 434
 
 Originaltext
 
-Vereinbarung<br>zwischen dem Eidgenössischen Post‑ und Eisenbahndepartement <br>und dem Bundesminister für Verkehr der Bundesrepublik Deutschland über den gewerblichen Strassenpersonen‑ und ‑güterverkehr
+Vereinbarung<br>zwischen dem Eidgenössischen Post‑ und Eisenbahndepartement[^1] <br>und dem Bundesminister für Verkehr der Bundesrepublik Deutschland über den gewerblichen Strassenpersonen‑ und ‑güterverkehr
 
 Abgeschlossen am 17. Dezember 1953
 
 In Kraft getreten am 1. Februar 1954
 
-Zwischen<br>dem Eidgenössischen Post‑ und Eisenbahndepartement einerseits<br>und<br>dem Bundesminister für Verkehr der Bundesrepublik Deutschland<br>anderseits
+(Stand am 24. Mai 2023)
+
+Zwischen <br>dem Eidgenössischen Post‑ und Eisenbahndepartement[^2] einerseits <br>und <br>dem Bundesminister für Verkehr der Bundesrepublik Deutschland <br>anderseits
 
 wird über die Durchführung des gewerblichen Strassenpersonen‑ und ‑güterverkehrs folgendes vereinbart:
 
@@ -48,13 +50,13 @@ Unternehmer des Gelegenheitsverkehrs (Ausflugswagen‑ und Mietwagenverkehr), di
 
 <sup>(2)</sup> Der Antrag ist vom Unternehmer nach Muster der Anlage 1 in zweifacher Ausfertigung an die zuständige Behörde seines Heimatstaates zu richten. Die Genehmigung kann nur erteilt werden, wenn das Einverständnis des Heimatstaates hierzu vorliegt.
 
-###### § 3 Gelegenheitsverkehr mit Personenkraftwagen (Droschken und Mietwagen)
+###### § 3 Gelegenheitsverkehr mit Personenkraftwagen[^3]
 
-<sup>(1)</sup> Auf die Beförderungen mit Personenkraftwagen (Droschken und Mietwagen) finden die Beschränkungen des § 1 Absatz 1 Buchstaben a) und b) keine Anwendung. Jedoch ist die Beförderung mit Droschken und Mietwagen nur gestattet, wenn der Unternehmer im Besitze eines Ausweises nach § 1 Absatz 2 seines Heimatstaates ist und eine Aufnahme von neuen Fahrgästen im anderen Vertragsstaat unterbleibt.
+<sup>(1)</sup> Auf die Beförderungen mit Kraftfahrzeugen, die nach ihrer Bauart und Ausstattung geeignet und dazu bestimmt sind, bis zu neun Personen einschliesslich des Fahrers zu befördern, finden die Beschränkungen des § 1 Absatz 1 Buchstaben a) und b) keine Anwendung. Jedoch ist die Beförderung mit Personenkraftwagen im Gelegenheitsverkehr nur gestattet, wenn der Unternehmer im Besitz eines Ausweises nach innerstaatlichen Gesetzen und Vorschriften seines Heimatstaates ist und eine Aufnahme von neuen Fahrgästen im anderen Vertragsstaat unterbleibt.[^4]
 
 <sup>(2)</sup> Das Verbot der Aufnahme von neuen Fahrgästen im anderen Vertragsstaat gilt nicht für Unternehmer, die ihren Betriebssitz innerhalb einer Zone von 10 Kilometern beiderseits der Grenze haben, wenn die Fahrten auf Bestellung und nur in einem Bereich von nicht mehr als 5 Kilometern diesseits und jenseits der Grenze durchgeführt und die Fahrgäste nicht im anderen Vertragsstaat abgesetzt werden.
 
-###### § 4 Grenzüberschreitender Linienverkehr<br>(Zwischenstaatlicher Nicht‑Transit‑Verkehr)
+###### § 4 Grenzüberschreitender Linienverkehr <br>(Zwischenstaatlicher Nicht‑Transit‑Verkehr)
 
 <sup>(1)</sup> Im grenzüberschreitenden Linienverkehr bedürfen Unternehmer der nach den gesetzlichen Bestimmungen jedes der beiden Staaten erforderlichen Genehmigung durch die zuständigen Genehmigungsbehörden.
 
@@ -62,15 +64,26 @@ Unternehmer des Gelegenheitsverkehrs (Ausflugswagen‑ und Mietwagenverkehr), di
 
 <sup>(3)</sup> Anträge auf Einrichtung eines Linienverkehrs für die Teilstrecke in dem anderen Staate sind bei der zuständigen Behörde des Heimatstaates einzureichen; die Anträge sind alsdann mit einer Stellungnahme der obersten Verkehrsbehörde des Heimatstaates dem anderen Vertragsschliessenden unmittelbar zu übersenden.
 
+###### § 4a[^5] Binnenverkehr im grenzüberschreitenden Linienverkehr mit Kraftomnibussen
+
+<sup>(1)</sup> Im grenzüberschreitenden Linienverkehr mit Kraftomnibussen (Kraftfahrzeuge, die nach ihrer Bauart und Ausstattung dazu bestimmt sind, mehr als neun Personen, einschliesslich des Fahrers, zu befördern) ist eine Beförderung zwischen zwei Orten, die im Staatsgebiet einer Vertragspartei liegen und von einem in der Schweizerischen Eidgenossenschaft oder in der Europäischen Union niedergelassenen Unternehmer durchgeführt wird, nur nach Massgabe von Absatz 2 in den dort bezeichneten Grenzgebieten zulässig.
+
+<sup>(2)</sup>
+
+Die Beförderung im grenzüberschreitenden Linienverkehr mit Kraftomnibussen gemäss Absatz 1 ist nur zulässig im Grenzgebiet:
+
+- a) in der Schweizerischen Eidgenossenschaft in den Kantonen Aargau, Basel-Stadt, Basel-Landschaft, Schaffhausen, Thurgau und Zürich;
+- b) in der Bundesrepublik Deutschland in den Landkreisen Bodenseekreis, Konstanz, Lindau, Lörrach, Ravensburg, Schwarzwald-Baar-Kreis und Waldshut.
+
+<sup>(3)</sup> Die zuständigen Behörden der Vertragsparteien legen im gegenseitigen Einvernehmen die Gebiete fest, innerhalb derer die Beförderung im grenzüberschreitenden Linienverkehr mit Kraftomnibussen im jeweiligen Grenzgebiet gemäss Absatz 2 zulässig sind. Sie stellen die Einhaltung des Grundsatzes der Gegenseitigkeit und der Gleichbehandlung der in der Schweizerischen Eidgenossenschaft und in der Europäischen Union niedergelassenen Verkehrsunternehmer beim Marktzugang sicher, so dass keine Wettbewerbsverzerrungen entstehen.
+
 ###### § 5 Transitlinienverkehr
 
 <sup>(1)</sup> Als Transitlinienverkehr im Sinne dieser Vereinbarung gilt der Verkehr von einem der beiden Staaten durch den anderen Staat in einen dritten Staat, ohne dass in dem durchfahrenen Staat eine Unterwegsbedienung (Aufnahme oder Absetzen von Fahrgästen) stattfindet.
 
 <sup>(2)</sup> Für die Erteilung der Genehmigung eines solchen Transitlinienverkehrs gelten die nationalen Gesetze des durchfahrenen Staates. Anträge sind bei der zuständigen Behörde des Heimatstaates einzureichen; die Anträge sind alsdann mit einer Stellungnahme der obersten Verkehrsbehörde des Heimatstaates dem anderen Vertragsschliessenden unmittelbar zu übersenden.
 
-###### § 6 Anwendung auf Bahn und Post
-
-Die vorstehenden Bestimmungen gelten unbeschadet der in den Vertragsstaaten geltenden besonderen gesetzlichen Bestimmungen auch für die beiderseitigen Bahn‑ und Postverwaltungen.
+###### § 6[^6]
 
 # II. G Güterverkehr
 
@@ -102,9 +115,7 @@ Eines Ausweises bedürfen nicht:
 - b) Transporte vom Messe‑ und Ausstellungsgut, das wieder zurückgeführt wird;
 - c) Transporte von Rennpferden und Rennkraftfahrzeugen, die für sportliche Veranstaltungen vorgesehen sind.
 
-###### § 11 Zuständige Behörden
-
-Die Ausweise werden in der Schweiz durch das Eidgenössische Post‑ und Eisenbahndepartement[^1] und in der Bundesrepublik Deutschland durch die obersten Verkehrsbehörden der Länder ausgestellt. Die Ausweise sollen von der Schweiz und der Bundesrepublik Deutschland möglichst mit dem gleichen Wortlaut nach dem Muster der Anlage 2 ausgestellt werden.
+###### § 11[^7]
 
 ###### § 12 Gütertarife
 
@@ -124,13 +135,23 @@ Unberührt von der Vereinbarung bleiben die Fahrten mit Lastkraftfahrzeugen, die
 
 Die Unternehmer sind verpflichtet, die Bestimmungen des im Vertragsstaat geltenden Verkehrs‑, Kraftfahrzeug‑ und Zollrechts einzuhalten.
 
-###### § 16 Entzug der Ausweise
+###### § 15a[^8] Zuständige Behörden
 
-Der Ausweis kann jederzeit, insbesondere bei Verstössen gegen die Pflichten aus dieser Vereinbarung sowie gegen die in § 15 genannten Bestimmungen, entzogen werden.
+Zuständige Behörden für die Durchführung dieser Vereinbarung sind:
 
-###### § 17 Anwendung auf Berlin
+in der Schweizerischen Eidgenossenschaft:
 
-Die Vereinbarung gilt auch für das Land Berlin, sofern nicht der Bundesminister für Verkehr gegenüber dem Eidgenössischen Post‑ und Eisenbahndepartement innerhalb von drei Monaten nach Inkrafttreten der Vereinbarung eine gegenteilige Erklärung abgibt.
+das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation
+
+in der Bundesrepublik Deutschland:
+
+die obersten Verkehrsbehörden der Länder für den Bereich Strassenpersonenverkehr sowie das Bundesministerium für Digitales und Verkehr für den Bereich Strassengüterverkehr.
+
+###### § 16[^9] Überwachung
+
+Die zuständigen Behörden der Vertragsparteien wachen im jeweiligen Staatsgebiet darüber, dass die Bestimmungen dieser Vereinbarung von den Verkehrsunternehmern eingehalten werden.
+
+###### § 17[^10]
 
 ###### § 18 Dauer der Vereinbarung
 
@@ -138,9 +159,8 @@ Die Vereinbarung tritt am 1. Februar 1954 in Kraft. Sie gilt bis zum 31. Dezembe
 
 Bonn, den 17. Dezember 1953.
 
-| Für die<br>schweizerische Delegation<br>unter Vorbehalt der Zustimmung<br>des Vorstehers des Eidgenössischen<br>Post‑ und Eisenbahndepartements: | Für die<br>deutsche Delegation<br>unter Vorbehalt der Zustimmung<br>des Bundesministers für Verkehr: |
+| Für die <br>schweizerische Delegation <br>unter Vorbehalt der Zustimmung <br>des Vorstehers des Eidgenössischen <br>Post‑ und Eisenbahndepartements: Joseph Haenni | Für die <br>deutsche Delegation <br>unter Vorbehalt der Zustimmung <br>des Bundesministers für Verkehr: <br>Arthur Pukall |
 |---|---|
-| Joseph Haenni | Arthur Pukall |
 
 Anlage 1
 
@@ -160,7 +180,7 @@ am (Datum) <sup>____________________ __________</sup>
 
 eine Ausflugs‑/Mietwagenfahrt nach
 
-ausführen zu können, die den Bedingungen des § 1 der vorgenannten Vereinbarung, nämlich dass
+ausführen zu können, die den Bedingungen des § 1 der vorgenannten Vereinbarung, nämlich dass:
 
 - a) die gleichen Personen im gleichen Kraftfahrzeug während der ganzen Reise, die in dem Lande, in welchem das Fahrzeug immatrikuliert (amtlich zugelassen) ist, beginnen und endigen muss, befördert werden, oder
 - b) die gleichen Personen im gleichen Kraftfahrzeug befördert werden und die Reise in einem See‑ oder Lufthafen des Landes, in dem das Fahrzeug immatrikuliert (amtlich zugelassen) ist, beginnt und in einem anderen derartigen Hafen in dem anderen Lande endigt und das Kraftfahrzeug leer zum Abfahrtsort zurückkehrt,
@@ -175,8 +195,8 @@ weil
 
 Genehmigungsvermerk
 
-- a) bei Anträgen schweizerischer Unternehmer<br> durch die deutsche Behörde:
-- b) bei Anträgen deutscher Unternehmer<br> durch die schweizerische Behörde:
+- a) bei Anträgen schweizerischer Unternehmer <br> durch die deutsche Behörde:
+- b) bei Anträgen deutscher Unternehmer <br> durch die schweizerische Behörde:
 
 Anlage 2
 
@@ -196,4 +216,13 @@ Fahrzeughalter: in Lastkraftfahrzeug: (Art des Kraftfahrzeuges, Fabrikat, amtlic
 
 <sup>_________________________</sup>
 
-[^1]: Heute: Eidgenössisches Verkehrs‑ und Energiewirtschaftsdepartement
+[^1]: Heute: Eidgenössisches Departement für Umwelt, Verkehr, Energie und Kommunikation.
+[^2]: Heute: Eidgenössisches Departement für Umwelt, Verkehr, Energie und Kommunikation.
+[^3]: Fassung gemäss Art. 1 Ziff. 1 der Vereinb. vom 24. Mai 2023, in Kraft seit 24. Mai 2023 (AS 2023 272).
+[^4]: Fassung gemäss Art. 1 Ziff. 2 der Vereinb. vom 24. Mai 2023, in Kraft seit 24. Mai 2023 (AS 2023 272).
+[^5]: Eingefügt durch Art. 2 der Vereinb. vom 24. Mai 2023, in Kraft seit 24. Mai 2023 (AS 2023 272).
+[^6]: Aufgehoben durch Art. 3 der Vereinb. vom 24. Mai 2023, in Kraft seit 24. Mai 2023 (AS 2023 272).
+[^7]: Aufgehoben durch Art. 3 der Vereinb. vom 24. Mai 2023, in Kraft seit 24. Mai 2023 (AS 2023 272).
+[^8]: Eingefügt durch Art. 4 der Vereinb. vom 24. Mai 2023, in Kraft seit 24. Mai 2023 (AS 2023 272).
+[^9]: Fassung gemäss Art. 5 der Vereinb. vom 24. Mai 2023, in Kraft seit 24. Mai 2023 (AS 2023 272).
+[^10]: Aufgehoben durch Art. 3 der Vereinb. vom 24. Mai 2023, in Kraft seit 24. Mai 2023 (AS 2023 272).
