@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "L 1 40.01"
 title: "Règlement d’application de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/218844/fr"
+version: "2023-05-24"
+source: "https://www.lexfind.ch/tolv/247586/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31052"
 format: "pdf"
 ---
 
-rsGE L 1 40.01: Règlement d’application de la loi sur l’extension des voies de communication ...
+rsGE L 1 40.01: Règlement d’application de la loi sur l’extension des voies de communication et ...
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 4 septembre 2018
+Dernières modifications au 24 mai 2023
 
 Règlement d’application
 de la loi sur l’extension des
@@ -45,16 +45,18 @@ Conseil d’Etat peut prolonger ce délai si les études présentent une importa
 Art. 2
 Publication
 L’enquête publique prend date à partir du jour de l’envoi aux propriétaires, par le département, des lettres
-recommandées. La publication dans la Feuille d’avis officielle se fait par les soins du département. (16)
+recommandées. La publication dans la Feuille d’avis officielle se fait par les soins du département.(16)
 Art. 3
 Avis aux propriétaires
-1 L’avis aux propriétaires domiciliés dans le canton est envoyé valablement :
+1
+L’avis aux propriétaires domiciliés dans le canton est envoyé valablement :
 a) pour les personnes physiques, à l’adresse indiquée par l’office cantonal de la population et des
 migrations(22);
 b) pour les sociétés et personnes morales, à l’adresse du siège social;
 c) pour les propriétaires collectifs, à l’adresse de l’un d’entre eux, ou de leur représentant, ou encore du
 régisseur.
-2 Les propriétaires domiciliés à l’étranger, les propriétaires dont l’adresse est inconnue, ainsi que les
+2
+Les propriétaires domiciliés à l’étranger, les propriétaires dont l’adresse est inconnue, ainsi que les
 destinataires non atteints par l’avis, sont réputés prévenus valablement par une insertion faite dans la Feuille
 d’avis officielle au cours de l’enquête.
 Art. 4
@@ -70,13 +72,13 @@ a) de l’enquête;
 b) de la parcelle;
 c) de la feuille cadastrale.
 Art. 6
-
 Modifications
-Source SILGENEVE PUBLIC, 1
-
-rsGE L 1 40.01: Règlement d’application de la loi sur l’extension des voies de communication ...
 Lorsque, postérieurement à une enquête publique sur un plan d’aménagement, des modifications n’ayant pas
 un caractère essentiel sont apportées à celui-ci, une nouvelle enquête publique n’est pas nécessaire.
+Source SILGENEVE PUBLIC, 1
+
+rsGE L 1 40.01: Règlement d’application de la loi sur l’extension des voies de communication et ...
+
 Art. 7
 Refus d’autorisation
 Toute demande d’autorisation de construire peut être refusée aussi longtemps que le plan d’aménagement
@@ -89,9 +91,11 @@ Art. 9
 Catégories d’artères
 Le Conseil d’Etat détermine, sur le préavis du département(16) et des communes, la catégorie des artères.
 Art. 10(10) Aménagement de voies publiques
-1 La création ou la modification, notamment, des chaussées, trottoirs et plantations sur le domaine public est
+1
+La création ou la modification, notamment, des chaussées, trottoirs et plantations sur le domaine public est
 soumise à l’approbation du département(16).
-2 La réalisation d’ouvrages importants sur/sous les voies publiques situées à l’intérieur du territoire de la ville
+2
+La réalisation d’ouvrages importants sur/sous les voies publiques situées à l’intérieur du territoire de la ville
 de Genève est soumise au préavis de cette commune.
 Art. 11
 Espaces libres
@@ -106,9 +110,9 @@ passages doivent avoir au moins 3 m de largeur et 3,25 m de hauteur.
 Art. 13
 Bâtiments publics
 L’emplacement de tout bâtiment public doit faire l’objet d’une étude de quartier approuvée par le département(16).
-Art. 13A(18) Garages et stationnement
+Art. 13A(25) Garages et stationnement
 En matière de garage et de stationnement, les dispositions du règlement relatif aux places de stationnement
-sur fonds privés, du 16 décembre 2015(23), sont applicables.
+sur fonds privés, du 17 mai 2023, sont applicables.
 
 Section 2(4)
 
@@ -116,11 +120,13 @@ Exécution des travaux
 
 Art. 14
 Plan de zone et tableau de contribution
-1 Les limites de la zone qui bénéficie de l’exécution projetée d’un nouveau travail sont déterminées par le
+1
+Les limites de la zone qui bénéficie de l’exécution projetée d’un nouveau travail sont déterminées par le
 département(16). Celui-ci en dresse un plan, accompagné d’un tableau, dénommé tableau de contribution,
 indiquant les noms des propriétaires des parcelles de terrain intéressées, ainsi que les surfaces des terrains
 compris dans la zone.
-2 Le plan et le tableau de contribution sont déposés au secrétariat du département(16), ainsi que dans les mairies
+2
+Le plan et le tableau de contribution sont déposés au secrétariat du département(16), ainsi que dans les mairies
 des communes.
 Art. 15
 Avis aux propriétaires
@@ -132,19 +138,22 @@ et contre l’importance de la surface comprise dans la zone.
 Art. 17
 Détermination des contributions
 Après l’exécution des travaux, la détermination de la plus-value due par chaque propriétaire est confiée à un
-ou plusieurs experts pris en dehors de l’administration et désignés par le département (16). Ce dernier remet à
+ou plusieurs experts pris en dehors de l’administration et désignés par le département(16). Ce dernier remet à
 l’expert la justification du coût du travail, ainsi que tous les documents nécessaires.
 Art. 18
 
 Avis aux propriétaires
+
 Source SILGENEVE PUBLIC, 2
 
-rsGE L 1 40.01: Règlement d’application de la loi sur l’extension des voies de communication ...
-1 Les conclusions du rapport de l’expert sont communiquées par les services du département (16) et par lettre
+rsGE L 1 40.01: Règlement d’application de la loi sur l’extension des voies de communication et ...
+1
 
+Les conclusions du rapport de l’expert sont communiquées par les services du département(16) et par lettre
 recommandée à chaque propriétaire intéressé. Ces documents sont accompagnés d’un bordereau indiquant la
 contribution de plus-value demandée.
-2 Pour l’envoi de l’extrait du rapport d’expertise et du bordereau de contribution, il est procédé conformément
+2
+Pour l’envoi de l’extrait du rapport d’expertise et du bordereau de contribution, il est procédé conformément
 aux prescriptions du présent règlement en matière d’enquête publique.
 Art. 19(13) Recours
 En cas de contestation, les propriétaires ont les droits de recours prévus aux articles 145, 146 et 149 de la loi
@@ -163,10 +172,12 @@ Chemins privés et plans de quartier
 
 Art. 21
 Demande de renseignements
-1 Dans les territoires pour lesquels un plan d’aménagement n’a pas encore été approuvé, toute requête en
+1
+Dans les territoires pour lesquels un plan d’aménagement n’a pas encore été approuvé, toute requête en
 autorisation de construire doit être précédée d’une demande de renseignements adressée par l’intéressé au
 département(16).
-2 Le département(16) peut exiger que cette demande soit faite par écrit et accompagnée d’une copie du plan
+2
+Le département(16) peut exiger que cette demande soit faite par écrit et accompagnée d’une copie du plan
 cadastral en double exemplaire.
 Art. 22
 Durée de validité
@@ -176,9 +187,11 @@ fournis et celle de la présentation d’une demande d’autorisation de constru
 renseignements fournis antérieurement et un plan d’aménagement, ce dernier seul est valable.
 Art. 23
 Chemins privés et droits de passage
-1 L’immatriculation au registre foncier d’une parcelle distincte ayant le caractère d’un chemin ou d’une desserte,
+1
+L’immatriculation au registre foncier d’une parcelle distincte ayant le caractère d’un chemin ou d’une desserte,
 ainsi que l’inscription de droits de passage, doivent être autorisées par le département(16).
-2 Cette requête en autorisation doit être accompagnée d’une note explicative et d’une copie du plan cadastral
+2
+Cette requête en autorisation doit être accompagnée d’une note explicative et d’une copie du plan cadastral
 exécutée soit par la direction de l'information du territoire(24) soit par un géomètre officiel. La demande doit être
 présentée en double exemplaire.
 Art. 24
@@ -192,11 +205,14 @@ sur la base de plans cadastraux avec courbes de niveau équidistantes de 1 m et 
 artères.
 Art. 27
 Plans de zone des bourgs et villages
-1 L’étendue exacte de la IVe zone, prévue pour les agglomérations rurales dans le plan à l’échelle de 1:25000
+1
+L’étendue exacte de la IVe zone, prévue pour les agglomérations rurales dans le plan à l’échelle de 1:25000
 adopté par le Grand Conseil, fait l’objet d’études plus détaillées (à l’échelle de 1:2500 au moins), au fur et à
 mesure des besoins.
-2 Les plans de zones des bourgs et villages peuvent prévoir des zones industrielles et des zones mixtes.
-3 Ils doivent être soumis à l’enquête publique conformément à l’article 4 de la loi. Toutefois, l’avis aux
+2
+Les plans de zones des bourgs et villages peuvent prévoir des zones industrielles et des zones mixtes.
+3
+Ils doivent être soumis à l’enquête publique conformément à l’article 4 de la loi. Toutefois, l’avis aux
 propriétaires par lettre recommandée n’est pas obligatoire.
 
 Section 4(4)
@@ -206,16 +222,18 @@ Dispositions finales
 [Art. 28, 29, 30, 31, 32](5)
 Source SILGENEVE PUBLIC, 3
 
-rsGE L 1 40.01: Règlement d’application de la loi sur l’extension des voies de communication ...
+rsGE L 1 40.01: Règlement d’application de la loi sur l’extension des voies de communication et ...
 
 Section 5(4)
 
 Dispositions spéciales
 
 Art. 33(4) Etablissement des requêtes et dossiers
-1 Les requêtes, demandes de renseignements ou plans cadastraux qui sont présentés au département (16)
+1
+Les requêtes, demandes de renseignements ou plans cadastraux qui sont présentés au département(16)
 doivent être coupés ou pliés au format fédéral A4 (210 × 297).
-2 Les copies de plans doivent être faites sur fond blanc. Elles portent sur la feuille extérieure le nom de la
+2
+Les copies de plans doivent être faites sur fond blanc. Elles portent sur la feuille extérieure le nom de la
 commune ou de la section de commune dans laquelle se trouve l’immeuble et les indications complémentaires.
 Art. 34
 Entrée en vigueur
@@ -265,7 +283,7 @@ n.t. : intitulé du règlement, 3/1a, 19 phr.
 1, (d. : 28/1-5 >> 28-32),
 (d. : 30 >> 33)
 Création du rs/GE
-5. a. : 28-32
+5. a. : 28, 29, 30, 31, 32
 6. n.t. : 19 phr. 1
 7. a. : 25
 
@@ -310,16 +328,16 @@ vigueur
 24.06.1967
 Source SILGENEVE PUBLIC, 4
 
-rsGE L 1 40.01: Règlement d’application de la loi sur l’extension des voies de communication ...
+rsGE L 1 40.01: Règlement d’application de la loi sur l’extension des voies de communication et ...
 8. n.t. : 16, 19
 9. n.t. : annexe
 10. n.t. : 10
 11. n.t. : 19 phr. 1
 12. n.t. : intitulé du règlement, annexe
 13. n.t. : 19
-14. n.t. : dénomination du département (1-2,
-5 phr. 1, 9, 10/1, 13, 14/1-2, 17, 18/1, 20,
-21/1-2, 23/1, 33/1)
+14. n.t. : dénomination du département (1, 2,
+5 phr. 1, 9, 10/1, 13, 14/1, 14/2, 17, 18/1,
+20, 21/1, 21/2, 23/1, 33/1)
 15. n.t. : annexe
 16. n.t. : rectification selon 7C/1, B 2 05 (1,
 2, 5, 9, 10, 13, 14, 17, 18, 20, 21, 23, 33)
@@ -335,6 +353,7 @@ rsGE L 1 40.01: Règlement d’application de la loi sur l’extension des voies
 (13A)
 24. n.t. : rectification selon 7C/1, B 2 05 (1,
 23/2)
+25. n.t. : 13A
 
 22.04.1969
 13.06.1969
@@ -381,5 +400,9 @@ rsGE L 1 40.01: Règlement d’application de la loi sur l’extension des voies
 04.09.2018
 
 04.09.2018
+
+17.05.2023
+
+24.05.2023
 
 Source SILGENEVE PUBLIC, 5
