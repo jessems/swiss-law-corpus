@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "L 1 35.04"
 title: "Annexe au règlement d’application de la loi générale sur les zones de développement (RGZD2) Règlement de quartier Projet type"
 lang: "fr"
-version: "2018-09-04"
-source: "https://www.lexfind.ch/tolv/218841/fr"
+version: "2023-05-24"
+source: "https://www.lexfind.ch/tolv/230316/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31536"
 format: "pdf"
 ---
 
-rsGE L 1 35.04: Annexe au règlement d’application de la loi générale sur les zones ...
+rsGE L 1 35.04: Annexe au règlement d’application de la loi générale sur les zones de développement ...
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 4 septembre 2018
+Dernières modifications au 24 mai 2023
 
 Annexe au règlement
 d’application de la loi générale
@@ -41,7 +41,7 @@ Indice d’utilisation
 ce dernier, chaque parcelle ou partie de parcelle comprise à l’intérieur du périmètre du plan bénéficie d’un droit
 à bâtir équivalent à cet indice.
 2 L’implantation, la largeur, le gabarit ainsi que la destination des constructions sont fixés par le plan. Dans le
-cadre du périmètre d’implantation des bâtiments figurant au plan, le département du territoire(11) détermine la
+cadre du périmètre d’implantation des bâtiments figurant au plan, le département du territoire (11) détermine la
 longueur et la largeur des bâtiments projetés, notamment en fonction de la typologie des logements.
 3 Si l’implantation des constructions projetées ne permet pas à chaque parcelle prise isolément, de bénéficier
 de son droit à bâtir ou si la réalisation d’opérations ultérieures l’exige, la délivrance des autorisations de
@@ -58,8 +58,8 @@ Garages et stationnement(5)
 1 Des places de stationnement et des garages pour véhicules à moteur seront prévus en nombre suffisant, ainsi
 que des garages pour les cycles et les chars d’enfant.
 2 Les garages doivent être construits en sous-sol.
-3 Les dispositions du règlement relatif aux places de stationnement sur fonds privés, du 16 décembre 2015 (9),
-sont applicables.(5)
+3 Les dispositions du règlement relatif aux places de stationnement sur fonds privés, du 17 mai 2023, sont
+applicables.(12)
 Art. 4
 Espaces libres
 1 Les espaces libres entre les constructions, y compris les toitures des garages en sous-sol, doivent être
@@ -69,9 +69,10 @@ engazonnés et plantés.
 Art. 5
 
 Voies privées et publiques
+
 Source SILGENEVE PUBLIC, 1
 
-rsGE L 1 35.04: Annexe au règlement d’application de la loi générale sur les zones ...
+rsGE L 1 35.04: Annexe au règlement d’application de la loi générale sur les zones de développement ...
 Le Conseil d’Etat peut, selon les besoins, modifier ou déterminer la destination, la nature, le tracé et les
 dimensions des voies de communication figurant au plan n°......
 Art. 6
@@ -136,7 +137,7 @@ Art. 16
 Autres conditions
 Source SILGENEVE PUBLIC, 2
 
-rsGE L 1 35.04: Annexe au règlement d’application de la loi générale sur les zones ...
+rsGE L 1 35.04: Annexe au règlement d’application de la loi générale sur les zones de développement ...
 Il peut être demandé d’autres prestations, telles que cession de terrain, constitution de servitudes, afin de
 garantir le respect des plans et des règlements, et la suite des opérations d’aménagement.
 
@@ -164,6 +165,7 @@ Modifications :
 10. n.t. : 9/1, 14
 11. n.t. : rectification selon 7C/1, B 2 05 (1/2,
 6)
+12. n.t. : 3/3
 
 Date
 d'adoption
@@ -206,5 +208,9 @@ vigueur
 23.12.2015
 01.02.2017
 04.09.2018
+
+17.05.2023
+
+24.05.2023
 
 Source SILGENEVE PUBLIC, 3
