@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "H 1 05.01"
 title: "Règlement d’exécution de la loi d’application de la législation fédérale sur la circulation routière"
 lang: "fr"
-version: "2020-12-23"
-source: "https://www.lexfind.ch/tolv/218574/fr"
+version: "2023-05-24"
+source: "https://www.lexfind.ch/tolv/239365/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30991"
 format: "pdf"
 ---
 
-rsGE H 1 05.01: Règlement d’exécution de la loi d’application de la législation fédérale ...
+rsGE H 1 05.01: Règlement d’exécution de la loi d’application de la législation fédérale sur la ...
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 23 décembre 2020
+Dernières modifications au 24 mai 2023
 
 Règlement d’exécution de la loi
 d’application de la législation
@@ -73,7 +73,7 @@ Chapitre II
 Réglementation locale du trafic
 Source SILGENEVE PUBLIC, 1
 
-rsGE H 1 05.01: Règlement d’exécution de la loi d’application de la législation fédérale ...
+rsGE H 1 05.01: Règlement d’exécution de la loi d’application de la législation fédérale sur la ...
 
 Art. 2
 Enquête publique
@@ -137,7 +137,7 @@ Zones de parcage
 Art. 7A(12) Secteurs
 Source SILGENEVE PUBLIC, 2
 
-rsGE H 1 05.01: Règlement d’exécution de la loi d’application de la législation fédérale ...
+rsGE H 1 05.01: Règlement d’exécution de la loi d’application de la législation fédérale sur la ...
 1 Dans les secteurs délimités par le plan annexé, la réglementation locale du trafic limite la durée du parcage
 
 des véhicules automobiles sur la voie publique, au moins du lundi au vendredi et de 9 h à 17 h, à l'exception
@@ -148,18 +148,21 @@ automobiles sur la voie publique, à l'exception de celles des résidents ou ide
 multizones.
 Art. 7B(9) Ayants droit
 Sont considérées comme voitures automobiles des résidents :
-a) les voitures automobiles immatriculées à Genève dont le titulaire du permis de circulation a son domicile
-à l'intérieur du secteur et y réside effectivement (habitants) et ne dispose pas déjà d'une place de parking
-en tant que propriétaire ou locataire dans la zone de domicile (excepté les zones B et BB) et les zones
-adjacentes;(33)
-b) les voitures automobiles utilisées professionnellement pour l'exercice d'une activité établie dans le secteur,
-jusqu'à deux véhicules par exploitation. Le département, sur préavis du département chargé de la
-sécurité(34), peut, dans des cas dûment justifiés, admettre un nombre supplémentaire de voitures
-automobiles par exploitation.(12)
+a) les voitures de tourisme légères de catégorie M1 dont le poids est inférieur à 3,5 t et la hauteur maximale
+de 2 m, immatriculées à Genève dont la personne titulaire du permis de circulation a son domicile à
+l'intérieur du secteur et y réside effectivement (habitants) et ne dispose pas déjà d'une place de parking en
+tant que propriétaire ou locataire dans la zone de domicile (excepté les zones B et BB) et les zones
+adjacentes;(37)
+b) les voitures automobiles immatriculées au nom de l'entité disposant de locaux à l'intérieur du secteur, qui
+sont indispensables de façon fréquente et régulière à l'exercice de l'activité professionnelle et
+principalement utilisées à cette fin. Ces voitures automobiles ne doivent pas être utilisées pour des
+déplacements entre le domicile et le travail. Si l'entité concernée dispose de places de stationnement, elle
+ne peut prétendre à un macaron que si les places sont toutes occupées par des voitures automobiles
+immatriculées au nom de l'entité également indispensables à l'exercice de l'activité professionnelle. (37)
 Art. 7C(9) Macarons
-1 L'autorisation pour les voitures automobiles des résidents peut être délivrée soit sous forme électronique, soit
-sous forme papier. Elle est liée à un numéro d'immatriculation, comporte la désignation du secteur et une date
-de fin de validité.(33)
+1 L'autorisation pour les voitures automobiles des résidents (macaron « habitant » et macaron « activité ») peut
+être délivrée soit sous forme électronique, soit sous forme papier. Elle est liée à un numéro d'immatriculation,
+comporte la désignation du secteur et une date de fin de validité. (37)
 2 L'autorisation pour les voitures en libre-service peut être délivrée soit sous forme électronique, soit sous forme
 papier. Elle est liée à un numéro d'immatriculation et comporte une date de fin de validité. (33)
 3 L'autorisation consistant en des macarons multizones « tout public » et « plus » peut être délivrée soit sous
@@ -167,13 +170,21 @@ forme électronique, soit sous forme papier.(33)
 4 Les autorisations délivrées sous forme papier doivent être placées bien en vue sous le pare-brise.(33)
 5 La réglementation locale du trafic peut étendre la validité du macaron des résidents d’un secteur à un secteur
 adjacent.(33)
-6 Un macaron interchangeable peut être établi pour deux voitures automobiles du même ayant droit.(33)
+6 Un macaron interchangeable peut être établi pour deux voitures automobiles du même ayant droit. (33)
 7 Le macaron ne donne aucun droit à une place de parc; l’application de l’article 8 du présent règlement est
 réservée.(33)
-Art. 7D(6) Procédure
-1 La gestion des macarons est effectuée par la Fondation des parkings. (9)
-2 Le département exerce une tâche de surveillance. Il rend au besoin une décision motivée et comportant
-l’indication de la voie de recours sur la qualité d’ayant droit; un émolument de 100 francs est perçu.
+Art. 7D(37) Procédure
+1 La gestion des macarons est effectuée par la Fondation des parkings, laquelle octroie les macarons ou en
+refuse la délivrance. Pour les macarons « activité » visés à l'article 7B, lettre b, le nombre maximum de
+macarons octroyé par la Fondation des parkings est de deux par entité visée à l'article 7B, lettre b.
+2 Pour les macarons « activité » visés à l'article 7B, lettre b, le département, sur préavis du département chargé
+de l'économie, peut, dans les cas dûment justifiés, prendre une décision admettant un nombre supplémentaire
+de macarons par entité, en se basant sur les critères de délivrance fixés à l'article 7B, lettre b.
+3 Les macarons octroyés sont valables pour une durée d'une année; leur renouvellement est régulièrement
+subordonné à un nouvel examen des conditions d'octroi effectué par la Fondation des parkings.
+4 Le département exerce une tâche de surveillance. Un refus de délivrance de macarons par la Fondation des
+parkings peut être contesté par la personne requérante auprès du département, lequel rend alors une décision
+motivée et comportant l'indication de la voie de recours.
 Art. 7E(21) Tarif
 1 Les ayants droit peuvent obtenir un macaron valable 12 mois contre paiement d'une taxe de 200 francs pour
 les habitants et de 400 francs pour les exploitations.
@@ -182,27 +193,30 @@ remboursée. Des frais administratifs d’un montant de 20 francs sont facturés
 Art. 7F(6) Disposition pénale
 La contrefaçon, la falsification, l’obtention d’un macaron non conforme aux conditions du présent règlement ou
 sa non-restitution lorsque les conditions de sa délivrance ne sont plus remplies sont punissables.
-Art. 7G(18) Macarons multizones
-1 Des macarons à la demi-journée (jusqu'à 13 h 30 ou dès 11 h 30) et à la journée (de 9 h 00 à 19 h 00)
-multizones « tout public » sont disponibles pour toute personne en faisant la demande.
-2 Des macarons à la demi-journée (jusqu'à 13 h 30 ou dès 11 h 30) et à la journée (de 8 h 00 à 19 h 00)
-multizones « plus » sont disponibles pour les personnes usant de camionnettes-outil, de véhicules
-approvisionnant les chantiers, ainsi que de véhicules pour des interventions d'urgence, dans le cadre de leur
-activité professionnelle. Ce type de macaron permet aux bénéficiaires de stationner leur véhicule utilitaire et
-sérigraphié, dans les secteurs délimités par le plan annexé, tant en zone bleue qu'aux endroits où la durée de
-parcage des voitures automobiles est contrôlée au moyen de parcomètres ou d'horodateurs.
-3 Si les informations indiquées au moment du stationnement sur le macaron sont ambiguës, les macarons ne
-donnent droit à aucune dérogation aux règles générales de stationnement en zone bleue et aux endroits où la
 Source SILGENEVE PUBLIC, 3
 
-rsGE H 1 05.01: Règlement d’exécution de la loi d’application de la législation fédérale ...
+rsGE H 1 05.01: Règlement d’exécution de la loi d’application de la législation fédérale sur la ...
+Art. 7G(18) Macarons multizones
+1 Des macarons pour une durée d'utilisation de 5 heures et à la journée (de 8 h 00 à 19 h 00) multizones « tout
+public » sont disponibles pour toute personne en faisant la demande. Ce type de macaron permet aux
+bénéficiaires de stationner leur véhicule sur l'ensemble des places en zones bleues du canton. (37)
+2 Des macarons pour une durée d'utilisation de 5 heures et à la journée (de 8 h 00 à 19 h 00) multizones « plus »
+sont disponibles pour les personnes usant de camionnettes-outil, de véhicules approvisionnant les chantiers,
+ainsi que de véhicules pour des interventions d'urgence, dans le cadre de leur activité professionnelle. Ce type
+de macaron permet aux bénéficiaires de stationner leur véhicule utilitaire et sérigraphié, sur l'ensemble des
+places en zones bleues du canton, ainsi qu'aux endroits où la durée de parcage des voitures automobiles est
+contrôlée au moyen de parcomètres ou d'horodateurs. (37)
+3 Si les informations indiquées au moment du stationnement sur le macaron sont ambiguës, les macarons ne
+donnent droit à aucune dérogation aux règles générales de stationnement en zone bleue et aux endroits où la
 durée de parcage est contrôlée au moyen de parcomètres ou d’horodateurs, pour les véhicules cités à l'alinéa
 2.
 4 Les macarons multizones « tout public » et « plus » peuvent être obtenus contre paiement d'une taxe de
-10 francs à la demi-journée, et de 20 francs à la journée.
+10 francs pour une utilisation de 5 heures, et de 20 francs pour une utilisation à la journée.(37)
 5 Des macarons multizones annuels « voitures en libre-service » peuvent, sur préavis du département, être
 délivrés aux entreprises proposant une offre de voitures automobiles en libre-service contre paiement d’une
-taxe de 480 francs. Ces véhicules doivent être sérigraphiés.(30)
+taxe de 480 francs. Ces véhicules doivent être sérigraphiés. Ce type de macaron permet aux bénéficiaires de
+stationner leur véhicule sur l'ensemble des places en zones bleues du canton, dans un périmètre minimum
+défini avec le département.(37)
 6 Les articles 7C, alinéas 2, 3, 4 et 7, 7D et 7F sont réservés. (33)
 
 Chapitre IIB
@@ -244,6 +258,9 @@ urbains à l'essai n'entre pas dans le 1,5% autorisé chaque année.(36)
 sécurité des différents modes de déplacement sont régies par l'article 7, alinéas 3, lettre e, et 4, lettre e, de la
 loi pour une mobilité cohérente et équilibrée, du 5 juin 2016. Selon la carte représentant les zones dans le plan
 d'actions du réseau routier 2015-2018, le nombre de places pour lesquelles il est possible de déroger au
+Source SILGENEVE PUBLIC, 4
+
+rsGE H 1 05.01: Règlement d’exécution de la loi d’application de la législation fédérale sur la ...
 principe de compensation s'élève à 460 dans la zone I et à 1 850 dans la zone II réduite au strict périmètre de
 ses zones denses.(36)
 Art. 7J(32) Modalités de prise en compte de places de stationnement disponibles dans des parkings en
@@ -255,10 +272,6 @@ Art. 7K(23) Zones denses
 Les zones denses sont représentées par le plan figurant en annexe 2. Le Conseil d'Etat adapte son périmètre
 en fonction de l'évolution du nombre de logements et d’emplois.
 Art. 7L(23) Offre de référence
-
-Source SILGENEVE PUBLIC, 4
-
-rsGE H 1 05.01: Règlement d’exécution de la loi d’application de la législation fédérale ...
 L'offre de référence 2011 est constituée de 22 289 places de stationnement existantes en surface sur domaine
 public et situées dans la zone dense. Elle comprend les places en zones bleues et les places blanches munies
 ou non de parcomètres.
@@ -305,7 +318,11 @@ Enlèvement de véhicules
 durée de parcage n’est pas limitée, peuvent être enlevés sur ordre de la police et mis à disposition de leur
 détenteur dans un garage, à l’échéance du délai imparti par la signalisation provisoire placée à cet effet. Ce
 délai est d’au moins 3 jours, dimanches et jours fériés non compris.
+Source SILGENEVE PUBLIC, 5
+
+rsGE H 1 05.01: Règlement d’exécution de la loi d’application de la législation fédérale sur la ...
 2 Les frais d’enlèvement et de garde des véhicules enlevés sur ordre de la police, ainsi que les émoluments
+
 d’intervention de police et de mise en fourrière et les droits de garde sont à la charge de leur détenteur. (1)
 3 Toutefois, les véhicules parqués avant le placement de la signalisation mentionnée à l’alinéa 1 sont enlevés
 aux frais du maître de l’ouvrage ou de l’organisateur de la manifestation. Les émoluments rappelés à l’alinéa 2
@@ -314,7 +331,7 @@ Art. 9(8)
 Caravanes et autres remorques
 1 Le parcage des caravanes, autres véhicules de camping et remorques sur les places de parc et voies
 publiques des communes de Genève, Avully, Bellevue, Bernex, Carouge, Chêne-Bourg, Genthod, GrandSaconnex, Lancy, Meyrin, Onex, Pregny-Chambésy, Thônex, Satigny et Vernier n’est autorisé que pour une
-durée ne dépassant pas 24 heures, dimanches et jours fériés non compris. (28)
+durée ne dépassant pas 24 heures, dimanches et jours fériés non compris.(28)
 2 Demeure réservée toute durée inférieure de parcage prescrite en application de la législation fédérale sur la
 circulation routière et dûment signalée.
 
@@ -323,9 +340,6 @@ Chapitre IIIA
 (3)
 
 Conducteurs et véhicules
-Source SILGENEVE PUBLIC, 5
-
-rsGE H 1 05.01: Règlement d’exécution de la loi d’application de la législation fédérale ...
 
 Art. 9A(3) Tarifs des leçons de conduite obligatoires
 1 Le prix perçu par un moniteur ou une école de conduite pour les leçons de conduite obligatoires ne peut
@@ -375,7 +389,9 @@ Art. 12(20)
 Chapitre VI
 
 Disposition pénale
+Source SILGENEVE PUBLIC, 6
 
+rsGE H 1 05.01: Règlement d’exécution de la loi d’application de la législation fédérale sur la ...
 Art. 13
 Disposition pénale
 1 Les contrevenants aux dispositions du présent règlement sont passibles des peines de police.
@@ -392,19 +408,14 @@ Art. 15
 Entrée en vigueur
 Le présent règlement entre en vigueur le 15 février 1989.
 Art. 16
-
 Dispositions transitoires
-Source SILGENEVE PUBLIC, 6
-
-rsGE H 1 05.01: Règlement d’exécution de la loi d’application de la législation fédérale ...
 1 Les nouvelles taxes de parcage (parcomètres) mentionnées à l’article 5 entrent en vigueur au fur et à mesure
-
 de la pose de nouveaux parcomètres ou de la transformation de ceux déjà en service.
 2 Dans l’intervalle, les taxes de parcage (parcomètres) sont, dans tout le canton, de :
 a) 0,60 franc pour 1 heure;
 b) 0,30 franc pour 30 minutes.
 Modification du 18 décembre 2002
-3 Les recours interjetés avant le 1er janvier 2003 contre les décisions prises sur requête pendants devant le
+3 Les recours interjetés avant le 1 er janvier 2003 contre les décisions prises sur requête pendants devant le
 Conseil d'Etat sont transmis d'office au Tribunal administratif. Toutefois, le Conseil d'Etat reste saisi si toutes
 les parties en font la demande et que la cause est en état d'être jugée; l'arrêté par lequel il tranche le recours
 est alors sujet à recours au Tribunal administratif.(9)
@@ -419,9 +430,13 @@ Modification du 30 janvier 2008
 intervient dès le 2e jour de chaque mois. Les principales associations de défense des intérêts des personnes
 handicapées sont dûment informées de la date de mise à disposition de la vignette, au plus tard deux semaines
 avant cette date.(15)
-Annexe 1 (33)
-
-Annexe 2 (23)
+Modification du 17 mai 2023
+6 Pour tout macaron « activité » dont la date d'échéance intervient avant le 1 er janvier 2024, la modification du
+17 mai 2023 n'est pas applicable.(37)
+7 Les macarons multizones « tout public » et « plus » pour une utilisation de 5 heures sont délivrés par la
+Fondation des parkings à compter du 1er janvier 2024. Les macarons multizones « tout public » et « plus » à la
+demi-journée délivrés avant cette date restent utilisables même après le 1 er janvier 2024 aux nouvelles
+conditions prévues par la modification du 17 mai 2023.(37)
 
 RSG
 
@@ -432,27 +447,12 @@ d’application de la législation
 fédérale sur la circulation
 routière
 Modifications :
-1. n.t. : 8/2-3
-2. n. : 11/1r-u
+1. n.t. : 8/2, 8/3
+2. n. : 11/1r, 11/1s, 11/1t, 11/1u
 3. n. : chap. IIIA, 9A
 4. n.t. : dénomination du département (1/1,
 10/1)
-5. n.t. : 9A/1a-b
-6. n. : chap. IIA (7A-7F), annexe;
-n.t. : 5, 9/1
-7. n.t. : 5, 7A, annexe
-8. n.t. : 9
-9. n. : 16/3;
-n.t. : 1, 7A-7C, 7D/1, 7E/1, 10-11,
-chap. V, 12
-10. n. : 11A-11C, 16/4; n.t. : 11
-11. n.t. : 5b, 9/1, annexe
-12. n. : 7G;
-n.t. : 1/5, 1/5, 3, 5/b, 7A, 7B/b, annexe 1
-13. n.t. : rectification selon 7C/1, B 2 05 (1,
-3, 7B)
-14. n.t. : 7
-15. n. : 5A, 16/5
+5. n.t. : 9A/1a, 9A/1b
 
 Date
 d'adoption
@@ -475,39 +475,28 @@ vigueur
 01.01.1994
 
 26.01.1994
-03.06.1998
 
 03.02.1994
-11.06.1998
 
-28.03.2001
-26.09.2001
-18.12.2002
-
-05.04.2001
-04.10.2001
-01.01.2003
-
-17.12.2003
-28.04.2004
-29.03.2006
-
-30.12.2003
-06.05.2004
-06.04.2006
-
-30.05.2006
-
-30.05.2006
-
-13.12.2006
-30.01.2008
-
-21.12.2006
-07.02.2008
 Source SILGENEVE PUBLIC, 7
 
-rsGE H 1 05.01: Règlement d’exécution de la loi d’application de la législation fédérale ...
+rsGE H 1 05.01: Règlement d’exécution de la loi d’application de la législation fédérale sur la ...
+6. n. : chap. IIA, 7A, 7B, 7C, 7D, 7E, 7F,
+annexe;
+n.t. : 5, 9/1
+7. n.t. : 5, 7A, annexe
+8. n.t. : 9
+9. n. : 16/3;
+n.t. : 1, 7A, 7B, 7C, 7D/1, 7E/1, 10, 11,
+chap. V, 12
+10. n. : 11A, 11B, 11C, 16/4; n.t. : 11
+11. n.t. : 5/b, 9/1, annexe
+12. n. : 7G;
+n.t. : 1/1, 1/5, 3, 5/b, 7A, 7B/b, annexe 1
+13. n.t. : rectification selon 7C/1, B 2 05 (1,
+3, 7B)
+14. n.t. : 7
+15. n. : 5A, 16/5
 16. a. : 11A/2, 11A/3
 17. n.t. : rectification selon 7C/1, B 2 05 (1/1,
 1/5, 3 (note), 3, 7B/b)
@@ -536,10 +525,41 @@ n.t. : 7B/a, 7C/1, 7E/2, 7G/6, annexe 1
 1/5, 3 (note), 3, 7B/b)
 35. n. : 1A/3, 2/3, 4A; n.t. : 1/4, 1A/1, 4/1
 36. n.t. : 7I/1d, 7I/5, 7I/7, 7N
+37. n. : 16/6, 16/7;
+n.t. : 7B/a, 7B/b, 7C/1, 7D, 7G/1, 7G/2,
+7G/4, 7G/5
 
+03.06.1998
+
+11.06.1998
+
+28.03.2001
+26.09.2001
+18.12.2002
+
+05.04.2001
+04.10.2001
+01.01.2003
+
+17.12.2003
+28.04.2004
+29.03.2006
+
+30.12.2003
+06.05.2004
+06.04.2006
+
+30.05.2006
+
+30.05.2006
+
+13.12.2006
+30.01.2008
 10.03.2010
 18.05.2010
 
+21.12.2006
+07.02.2008
 01.06.2010
 18.05.2010
 
@@ -589,8 +609,10 @@ n.t. : 7B/a, 7C/1, 7E/2, 7G/6, annexe 1
 
 29.01.2020
 16.12.2020
+17.05.2023
 
 01.01.2020
 23.12.2020
+24.05.2023
 
 Source SILGENEVE PUBLIC, 8
