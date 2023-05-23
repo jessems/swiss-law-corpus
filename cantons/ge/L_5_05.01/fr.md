@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05.01"
 title: "Règlement d’application de la loi sur les constructions et les installations diverses"
 lang: "fr"
-version: "2023-03-08"
-source: "https://www.lexfind.ch/tolv/226949/fr"
+version: "2023-05-24"
+source: "https://www.lexfind.ch/tolv/230317/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31498"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et le
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 8 mars 2023
+Dernières modifications au 24 mai 2023
 
 Règlement d’application de la loi
 sur les constructions et les
@@ -185,7 +185,7 @@ j) pour les constructions et installations faisant l'objet d'un concept énergé
 du 18 septembre 1986, le cahier des charges de ce concept et ses annexes; (103)
 k) les éléments du calcul du ratio des places de parcs et au besoin les pièces nécessaires à l’octroi d’une
 éventuelle dérogation à ce calcul, selon les dispositions du règlement relatif aux places de stationnement
-sur fonds privés, du 16 décembre 2015(122) (2 ex.);(98)
+sur fonds privés, du 17 mai 2023 (2 ex.);(135)
 l) pour les constructions et les installations visées par l'article 15A, alinéa 3, de la loi d'application de la loi
 fédérale sur la protection de l'environnement, du 2 octobre 1997, une attestation substances dangereuses,
 en 2 exemplaires;(108)
@@ -204,7 +204,7 @@ Art. 9
 Demande définitive(21)
 1 La demande définitive doit être adressée au département sur formule officielle, en 10 exemplaires. Dans le
 but d'accélérer l'instruction d'une demande impliquant le recueil de nombreux préavis ou en fonction de
-l'importance de l'objet, le département peut solliciter un nombre inférieur ou supérieur d'exemplaires. (119)
+l'importance de l'objet, le département peut solliciter un nombre inférieur ou supérieur d'exemplaires.(119)
 2 Il y a lieu de joindre notamment les plans et documents suivants :(119)
 Source SILGENEVE PUBLIC, 3
 
@@ -397,12 +397,12 @@ protection envisagées; les emplacements réservés pour de nouvelles plantation
 mentionnés;(66)
 f) plan des canalisations d’évacuation des eaux usées et pluviales existantes et à construire, jusqu’aux points
 de déversement aux collecteurs en indiquant les diamètres et niveaux (5 ex.);(123)
-g) feuille de calcul de la taxe unique de raccordement si agrandissement de la construction; (118)
+g) feuille de calcul de la taxe unique de raccordement si agrandissement de la construction;(118)
 Source SILGENEVE PUBLIC, 6
 
 rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et les installations ...
 h) plans, coupes et façades nécessaires à la compréhension du projet (5 ex.); sur ces plans, les parties à
-démolir sont en jaune et les parties à construire ou à transformer sont en rouge; (123)
+démolir sont en jaune et les parties à construire ou à transformer sont en rouge;(123)
 i) relevé des niveaux du terrain naturel existant établi par un ingénieur-géomètre officiel (5 ex.);(123)
 j) (119)
 k) plan au 1/100 indiquant l’occupation du domaine public et privé par les installations de chantier; y doivent
@@ -514,7 +514,7 @@ Art. 18(19) Consultation
 les demandes d’autorisation et les plans au département et lui adresser par écrit ses observations.
 2 A la demande du requérant, le département lui communique les observations éventuelles formulées par des
 tiers.
-3 La consultation des demandes d’autorisation et des plans est soumise au dépôt d’une pièce d’identité. Celleci est rendue à la personne concernée après restitution du dossier complet.(119)
+3 La consultation des demandes d’autorisation et des plans est soumise au dépôt d’une pièce d’identité. Celleci est rendue à la personne concernée après restitution du dossier complet. (119)
 Art. 19(19) Décision
 1 Si l’autorisation est refusée, le département notifie au requérant une décision motivée.
 2 Les personnes qui ont fait des observations sont informées, par simple avis, de la décision prise.
@@ -645,7 +645,7 @@ Plaque de contrôle
 contrôle portant le numéro de l’autorisation.
 2 La plaque de contrôle doit être apposée sur le chantier dès son ouverture et jusqu’à l’achèvement des travaux,
 de manière à être nettement visible de la voie publique ou de l’accès principal au chantier.
-3 La plaque de contrôle doit être restituée à l'achèvement des travaux. (104)
+3 La plaque de contrôle doit être restituée à l'achèvement des travaux.(104)
 4 Si les travaux n’ont pas été entrepris, la plaque de contrôle doit être restituée au plus tard à l’échéance du
 délai de validité de l’autorisation.
 Source SILGENEVE PUBLIC, 10
@@ -849,7 +849,7 @@ rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et le
 3 Les installations en toiture qui présentent un danger d’accès, telles que notamment les souches de cheminées,
 
 les antennes, les luminaires et les échangeurs de chaleur, doivent être pourvues d’échelles, de passerelles et
-des barres d’appui nécessaires pour assurer la sécurité des personnes qui les entretiennent.(56)
+des barres d’appui nécessaires pour assurer la sécurité des personnes qui les entretiennent. (56)
 Art. 50(88) Garde-corps
 Les dispositions sur les gardes-corps sont régies par la norme 358, édition 1996, de la Société Suisse des
 Ingénieurs et Architectes (SIA).
@@ -870,7 +870,7 @@ Escaliers
 et de 1,2 m pour les autres bâtiments. Des dérogations peuvent être accordées par le département s'il s'agit
 d'équiper une construction ancienne, au sens de l'article 12 de la loi, d'un ascenseur ou d'un monte-charge.(88)
 2 Toute porte parallèle au nez de la première marche d’un escalier doit être distante de 1 m au moins de celleci.(123)
-3 La pente d’un escalier ne peut excéder 35°. (74)
+3 La pente d’un escalier ne peut excéder 35°.(74)
 4 Les escaliers doivent être munis d’une main courante. Les escaliers de plus de 2 m de large doivent être
 munis de 2 mains courantes. Ceux de plus de 3 m de large doivent en outre être pourvus, sur demande du
 département, d’une main courante en leur milieu.(74)
@@ -879,7 +879,7 @@ département, d’une main courante en leur milieu.(74)
 
 courantes.(74)
 7 Les escaliers d'une largeur de 70 cm et avec une pente de 45° maximum peuvent être exceptionnellement
-admis pour l'accès à des locaux considérés comme secondaires, tels que grenier ou mezzanine. (88)
+admis pour l'accès à des locaux considérés comme secondaires, tels que grenier ou mezzanine.(88)
 Art. 53
 Toitures vitrées sur cour
 Les toitures vitrées sur cour doivent être supprimées en cas de transformation de la construction.
@@ -910,7 +910,7 @@ exigences de la norme SIA 181.
 Constructions existantes
 2 Les embrasures en façade (vitrages, cadres de fenêtres, caissons de stores, etc.) donnant sur des locaux
 chauffés des constructions existantes doivent être mises en conformité lorsque leur coefficient de transmission
-thermique U est égal ou dépasse 3,0 W/(m 2 K), afin de respecter :
+thermique U est égal ou dépasse 3,0 W/(m2 K), afin de respecter :
 a) les prescriptions énergétiques en matière de rénovation des bâtiments au sens de la loi sur l'énergie, du
 18 septembre 1986, soit les normes SIA 180 et 380/1; et
 b) un indice d'affaiblissement acoustique correspondant aux exigences de la norme SIA 181.
@@ -1296,7 +1296,7 @@ Eclairage
 Art. 125 Eclairage des locaux d’habitation
 1 Toute pièce pouvant servir à l’habitation doit être pourvue de jours ouvrant directement sur l’extérieur. La
 surface déterminée sur le plan de la façade par la projection de ces jours ne peut être inférieure au dixième de
-la surface de la pièce ni, au minimum, à 1 m2. Sur préavis de la commission d’architecture ou, pour les objets
+la surface de la pièce ni, au minimum, à 1 m 2. Sur préavis de la commission d’architecture ou, pour les objets
 qui sont de son ressort, de la commission des monuments, de la nature et des sites, le département peut
 déroger à la présente disposition afin de permettre la construction de bow-windows ou de vérandas.(56)
 2 En outre, dans les 4 premières zones, ces pièces doivent pouvoir être éclairées artificiellement d’une manière
@@ -1408,7 +1408,7 @@ Art. 168 Eclairage
 1 L’éclairage général d’une salle de spectacle doit pouvoir être commandé de 2 points différents, dont l’un au
 moins doit se trouver dans la salle ou dans ses abords immédiats mais en dehors de la cage de scène.
 2 L’éclairage général d’une salle de cinéma doit être indépendant de la ligne d’alimentation des appareils de
-projection et pouvoir être commandé de la cabine de projection et de la salle ou de ses abords immédiats.(74)
+projection et pouvoir être commandé de la cabine de projection et de la salle ou de ses abords immédiats. (74)
 Art. 169(123) Lampes de sûreté
 Dans les cinémas, théâtres, dancings, salles de spectacles et de conférences, notamment, il est installé un
 éclairage dit de « sûreté » destiné au repérage des obstacles tels qu’escaliers, portes, etc.; cet éclairage
@@ -2667,6 +2667,7 @@ rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et le
 132. n.t. : 70; a. : 33/4
 133. n.t. : 204/3
 134. n.t. : 9/2w, 10B/2m
+135. n.t. : 7/2k
 
 25.04.2018
 03.09.2019
@@ -2678,10 +2679,12 @@ rsGE L 5 05.01: Règlement d’application de la loi sur les constructions et le
 13.04.2022
 02.11.2022
 01.03.2023
+17.05.2023
 
 19.01.2022
 20.04.2022
 09.11.2022
 08.03.2023
+24.05.2023
 
 Source SILGENEVE PUBLIC, 38
