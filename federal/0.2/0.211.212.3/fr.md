@@ -4,8 +4,8 @@ sr: "0.211.212.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/1546_1546_1546"
 title: "Convention du 1<sup>er</sup> juin 1970 sur la reconnaissance des divorces et des séparations de corps"
 lang: "fr"
-version: "2013-10-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1546_1546_1546/20131018/fr/xml/fedlex-data-admin-ch-eli-cc-1976-1546_1546_1546-20131018-fr-xml-2.xml"
+version: "2023-05-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1546_1546_1546/20230525/fr/xml/fedlex-data-admin-ch-eli-cc-1976-1546_1546_1546-20230525-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,9 +25,9 @@ Instrument de ratification déposé par la Suisse le 18 mai 1976
 
 Entrée en vigueur pour la Suisse le 17 juillet 1976
 
-(Etat le 18 octobre 2013)
+(État le 25 mai 2023)
 
-Les Etats signataires de la présente Convention,
+Les États signataires de la présente Convention,
 
 désirant faciliter la reconnaissance des divorces et des séparations de corps acquis sur leurs territoires respectifs,
 
@@ -35,33 +35,33 @@ ont résolu de conclure une Convention à cet effet et sont convenus des disposi
 
 ###### Art. 1
 
-La présente Convention s’applique à la reconnaissance, dans un Etat contractant, des divorces et des séparations de corps qui sont acquis dans un autre Etat contractant à la suite d’une procédure judiciaire ou autre officiellement reconnue dans ce dernier, et qui y ont légalement effet.
+La présente Convention s’applique à la reconnaissance, dans un État contractant, des divorces et des séparations de corps qui sont acquis dans un autre État contractant à la suite d’une procédure judiciaire ou autre officiellement reconnue dans ce dernier, et qui y ont légalement effet.
 
 La Convention ne vise pas les dispositions relatives aux torts, ni les mesures ou condamnations accessoires prononcées par la décision de divorce ou de séparation de corps, notamment les condamnations d’ordre pécuniaire ou les dispositions relatives à la garde des enfants.
 
 ###### Art. 2
 
-Ces divorces et séparations de corps sont reconnus dans tout autre Etat contractant, sous réserve des autres dispositions de la présente Convention, si, à la date de la demande dans l’Etat du divorce ou de la séparation de corps (ci-après dénommé «l’Etat d’origine»):
+Ces divorces et séparations de corps sont reconnus dans tout autre État contractant, sous réserve des autres dispositions de la présente Convention, si, à la date de la demande dans l’État du divorce ou de la séparation de corps (ci-après dénommé «l’État d’origine»):
 
-- 1. le défendeur y avait sa résidence habituelle; ou
+- 1. le défendeur y avait sa résidence habituelle, ou
 - 2.
   le demandeur y avait sa résidence habituelle et l’une des conditions suivantes était en outre remplie:
   - a) cette résidence habituelle avait duré au moins une année immédiatement avant la date de la demande;
   - b) les époux y avaient en dernier lieu habituellement résidé ensemble;
   - [tab] ou
-- 3. les deux époux étaient ressortissants de cet Etat; ou
+- 3. les deux époux étaient ressortissants de cet État, ou
 - 4.
-  le demandeur était un ressortissant de cet Etat et l’une des conditions suivantes était en outre remplie:
-  - a) le demandeur y avait sa résidence habituelle; ou
-  - b) il y avait résidé habituellement pendant une période continue d’une année comprise au moins partiellement dans les deux années précédant la date de la demande; ou
+  le demandeur était un ressortissant de cet État et l’une des conditions suivantes était en outre remplie:
+  - a) le demandeur y avait sa résidence habituelle, ou
+  - b) il y avait résidé habituellement pendant une période continue d’une année comprise au moins partiellement dans les deux années précédant la date de la demande, ou
 - 5.
-  le demandeur en divorce était un ressortissant de cet Etat et les deux conditions suivantes étaient en outre remplies:
-  - a) le demandeur était présent dans cet Etat à la date de la demande et
-  - b) les époux avaient, en dernier lieu, habituellement résidé ensemble dans un Etat dont la loi ne connaissait pas le divorce à la date de la demande.
+  le demandeur en divorce était un ressortissant de cet État et les deux conditions suivantes étaient en outre remplies:
+  - a) le demandeur était présent dans cet État à la date de la demande et
+  - b) les époux avaient, en dernier lieu, habituellement résidé ensemble dans un État dont la loi ne connaissait pas le divorce à la date de la demande.
 
 ###### Art. 3
 
-Lorsque la compétence, en matière de divorce ou de séparation de corps, peut être fondée dans l’Etat d’origine sur le domicile, l’expression «résidence habituelle» dans l’art. 2 est censée comprendre le domicile au sens où ce terme est admis dans cet Etat.
+Lorsque la compétence, en matière de divorce ou de séparation de corps, peut être fondée dans l’État d’origine sur le domicile, l’expression «résidence habituelle» dans l’art. 2 est censée comprendre le domicile au sens où ce terme est admis dans cet État.
 
 Toutefois, l’alinéa précédent ne vise pas le domicile de l’épouse lorsque celui-ci est légalement rattaché au domicile de son époux.
 
@@ -71,21 +71,21 @@ S’il y a eu une demande reconventionnelle, le divorce ou la séparation de cor
 
 ###### Art. 5
 
-Lorsqu’une séparation de corps, répondant aux dispositions de la présente Convention, a été convertie en divorce dans l’Etat d’origine, la reconnaissance du divorce ne peut pas être refusée pour le motif que les conditions prévues aux art. 2 ou 3 n’étaient plus remplies lors de la demande en divorce.
+Lorsqu’une séparation de corps, répondant aux dispositions de la présente Convention, a été convertie en divorce dans l’État d’origine, la reconnaissance du divorce ne peut pas être refusée pour le motif que les conditions prévues aux art. 2 ou 3 n’étaient plus remplies lors de la demande en divorce.
 
 ###### Art. 6
 
-Lorsque le défendeur a comparu dans la procédure, les autorités de l’Etat où la reconnaissance d’un divorce ou d’une séparation de corps est invoquée seront liées par les constatations de fait sur lesquelles a été fondée la compétence.
+Lorsque le défendeur a comparu dans la procédure, les autorités de l’État où la reconnaissance d’un divorce ou d’une séparation de corps est invoquée seront liées par les constatations de fait sur lesquelles a été fondée la compétence.
 
 La reconnaissance du divorce ou de la séparation de corps ne peut pas être refusée au motif:
 
-- a) soit que la loi interne de l’Etat où cette reconnaissance est invoquée ne permettrait pas, selon les cas, le divorce ou la séparation de corps pour les mêmes faits; ou
-- b) soit qu’il a été fait application d’une loi autre que celle qui aurait été applicable d’après les règles de droit international privé de cet Etat.
-- Sous réserve de ce qui serait nécessaire pour l’application d’autres dispositions de la présente Convention, les autorités de l’Etat où la reconnaissance d’un divorce ou d’une séparation de corps est invoquée ne peuvent procéder à aucun examen de la décision quant au fond.
+- a) soit que la loi interne de l’État où cette reconnaissance est invoquée ne permettrait pas, selon les cas, le divorce ou la séparation de corps pour les mêmes faits, ou
+- b) soit qu’il a été fait application d’une loi autre que celle qui aurait été applicable d’après les règles de droit international privé de cet État.
+- Sous réserve de ce qui serait nécessaire pour l’application d’autres dispositions de la présente Convention, les autorités de l’État où la reconnaissance d’un divorce ou d’une séparation de corps est invoquée ne peuvent procéder à aucun examen de la décision quant au fond.
 
 ###### Art. 7
 
-Tout Etat contractant peut refuser la reconnaissance d’un divorce entre deux époux qui, au moment où il a été acquis, étaient exclusivement ressortissants d’Etats dont la loi ne connaît pas le divorce.
+Tout État contractant peut refuser la reconnaissance d’un divorce entre deux époux qui, au moment où il a été acquis, étaient exclusivement ressortissants d’États dont la loi ne connaît pas le divorce.
 
 ###### Art. 8
 
@@ -93,147 +93,147 @@ Si, eu égard à l’ensemble des circonstances, les démarches appropriées n�
 
 ###### Art. 9
 
-Tout Etat contractant peut refuser la reconnaissance d’un divorce ou d’une séparation de corps s’ils sont incompatibles avec une décision antérieure ayant pour objet principal l’état matrimonial des époux, soit rendue dans l’Etat où la reconnaissance est invoquée, soit reconnue ou remplissant les conditions de la reconnaissance dans cet Etat.
+Tout État contractant peut refuser la reconnaissance d’un divorce ou d’une séparation de corps s’ils sont incompatibles avec une décision antérieure ayant pour objet principal l’état matrimonial des époux, soit rendue dans l’État où la reconnaissance est invoquée, soit reconnue ou remplissant les conditions de la reconnaissance dans cet État.
 
 ###### Art. 10
 
-Tout Etat contractant peut refuser la reconnaissance d’un divorce ou d’une séparation de corps, si elle est manifestement incompatible avec son ordre public.
+Tout État contractant peut refuser la reconnaissance d’un divorce ou d’une séparation de corps, si elle est manifestement incompatible avec son ordre public.
 
 ###### Art. 11
 
-Un Etat, tenu de reconnaître un divorce par application de la présente Convention, ne peut pas interdire le remariage à l’un ou l’autre des époux au motif que la loi d’un autre Etat ne reconnaît pas ce divorce.
+Un État, tenu de reconnaître un divorce par application de la présente Convention, ne peut pas interdire le remariage à l’un ou l’autre des époux au motif que la loi d’un autre État ne reconnaît pas ce divorce.
 
 ###### Art. 12
 
-Dans tout Etat contractant, il peut être sursis à statuer sur toute demande en divorce ou en séparation de corps, si l’état matrimonial de l’un ou de l’autre des époux fait l’objet d’une instance dans un autre Etat contractant.
+Dans tout État contractant, il peut être sursis à statuer sur toute demande en divorce ou en séparation de corps, si l’état matrimonial de l’un ou de l’autre des époux fait l’objet d’une instance dans un autre État contractant.
 
 ###### Art. 13
 
-A l’égard des divorces ou des séparations de corps acquis ou invoqués dans des Etats contractants qui connaissent en ces matières deux ou plusieurs systèmes de droit applicables dans des unités territoriales différentes:
+À l’égard des divorces ou des séparations de corps acquis ou invoqués dans des États contractants qui connaissent en ces matières deux ou plusieurs systèmes de droit applicables dans des unités territoriales différentes:
 
-- 1. toute référence à la loi de l’Etat d’origine vise la loi du territoire dans lequel le divorce ou la séparation de corps a été acquis;
-- 2. toute référence à la loi de l’Etat de reconnaissance vise la loi du for; et
-- 3. toute référence au domicile ou à la résidence dans l’Etat d’origine vise le domicile ou la résidence dans le territoire dans lequel le divorce ou la séparation de corps a été acquis.
+- 1. toute référence à la loi de l’État d’origine vise la loi du territoire dans lequel le divorce ou la séparation de corps a été acquis;
+- 2. toute référence à la loi de l’État de reconnaissance vise la loi du for, et
+- 3. toute référence au domicile ou à la résidence dans l’État d’origine vise le domicile ou la résidence dans le territoire dans lequel le divorce ou la séparation de corps a été acquis.
 
 ###### Art. 14
 
-Pour l’application des art. 2 et 3, lorsque l’Etat d’origine connaît en matière de divorce ou de séparation de corps deux ou plusieurs systèmes de droit applicables dans des unités territoriales différentes:
+Pour l’application des art. 2 et 3, lorsque l’État d’origine connaît en matière de divorce ou de séparation de corps deux ou plusieurs systèmes de droit applicables dans des unités territoriales différentes:
 
-- 1. l’art. 2, ch. 3, s’applique lorsque les deux époux étaient ressortissants de l’Etat dont l’unité territoriale où le divorce ou la séparation de corps a été acquis forme une partie, sans égard à la résidence habituelle des époux;
-- 2. l’art. 2, ch. 4 et 5, s’applique lorsque le demandeur était ressortissant de l’Etat dont l’unité territoriale où le divorce ou la séparation de corps a été acquis forme une partie.
+- 1. l’art. 2, ch. 3, s’applique lorsque les deux époux étaient ressortissants de l’État dont l’unité territoriale où le divorce ou la séparation de corps a été acquis forme une partie, sans égard à la résidence habituelle des époux;
+- 2. l’art. 2, ch. 4 et 5, s’applique lorsque le demandeur était ressortissant de l’État dont l’unité territoriale où le divorce ou la séparation de corps a été acquis forme une partie.
 
 ###### Art. 15
 
-Au regard d’un Etat contractant qui connaît en matière de divorce ou de séparation de corps deux ou plusieurs systèmes de droit applicables à des catégories différentes de personnes, toute référence à la loi de cet Etat vise le système de droit désigné par le droit de celui-ci.
+Au regard d’un État contractant qui connaît en matière de divorce ou de séparation de corps deux ou plusieurs systèmes de droit applicables à des catégories différentes de personnes, toute référence à la loi de cet État vise le système de droit désigné par le droit de celui-ci.
 
 ###### Art. 16
 
-Si, pour l’application de la présente Convention, on doit prendre en considération la loi d’un Etat, contractant ou non, autre que l’Etat d’origine ou de reconnaissance, qui connaît en matière de divorce ou de séparation de corps deux ou plusieurs systèmes de droit d’application territoriale ou personnelle, il y a lieu de se référer au système désigné par le droit dudit Etat.
+Si, pour l’application de la présente Convention, on doit prendre en considération la loi d’un État, contractant ou non, autre que l’État d’origine ou de reconnaissance, qui connaît en matière de divorce ou de séparation de corps deux ou plusieurs systèmes de droit d’application territoriale ou personnelle, il y a lieu de se référer au système désigné par le droit dudit État.
 
 ###### Art. 17
 
-La présente Convention ne met pas obstacle dans un Etat contractant à l’application de règles de droit plus favorables à la reconnaissance des divorces et des séparations de corps acquis à l’étranger.
+La présente Convention ne met pas obstacle dans un État contractant à l’application de règles de droit plus favorables à la reconnaissance des divorces et des séparations de corps acquis à l’étranger.
 
 ###### Art. 18
 
-La présente Convention ne porte pas atteinte à l’application d’autres conventions auxquelles un ou plusieurs Etats contractants sont ou seront Parties et qui contiennent des dispositions sur les matières réglées par la présente Convention.
+La présente Convention ne porte pas atteinte à l’application d’autres conventions auxquelles un ou plusieurs États contractants sont ou seront Parties et qui contiennent des dispositions sur les matières réglées par la présente Convention.
 
-Les Etats contractants veilleront cependant à ne pas conclure d’autres conventions en la matière, incompatibles avec les termes de la présente Convention, à moins de raisons particulières tirées de liens régionaux ou autres; quelles que soient les dispositions de telles conventions, les Etats contractants s’engagent à reconnaître, en vertu de la présente Convention, les divorces et les séparations de corps acquis dans des Etats contractants qui ne sont pas Parties à ces conventions.
+Les États contractants veilleront cependant à ne pas conclure d’autres conventions en la matière, incompatibles avec les termes de la présente Convention, à moins de raisons particulières tirées de liens régionaux ou autres; quelles que soient les dispositions de telles conventions, les États contractants s’engagent à reconnaître, en vertu de la présente Convention, les divorces et les séparations de corps acquis dans des États contractants qui ne sont pas Parties à ces conventions.
 
 ###### Art. 19
 
-Tout Etat contractant pourra, au plus tard au moment de la ratification ou de l’adhésion, se réserver le droit:
+Tout État contractant pourra, au plus tard au moment de la ratification ou de l’adhésion, se réserver le droit:
 
 - 1. de ne pas reconnaître un divorce ou une séparation de corps entre deux époux qui, au moment où il a été acquis, étaient exclusivement ses ressortissants, lorsqu’une loi autre que celle désignée par son droit international privé a été appliquée, à moins que cette application n’ait abouti au même résultat que si l’on avait observé cette dernière loi;
-- 2. de ne pas reconnaître un divorce entre deux époux qui, au moment où il a été acquis, avaient l’un et l’autre leur résidence habituelle dans des Etats qui ne connaissaient pas le divorce. Un Etat qui fait usage de la réserve prévue au présent paragraphe ne pourra refuser la reconnaissance par application de l’art. 7.
+- 2. de ne pas reconnaître un divorce entre deux époux qui, au moment où il a été acquis, avaient l’un et l’autre leur résidence habituelle dans des États qui ne connaissaient pas le divorce. Un État qui fait usage de la réserve prévue au présent paragraphe ne pourra refuser la reconnaissance par application de l’art. 7.
 
 ###### Art. 20
 
-Tout Etat contractant dont la loi ne connaît pas le divorce pourra, au plus tard au moment de la ratification ou de l’adhésion, se réserver le droit de ne pas reconnaître un divorce si, au moment où celui-ci a été acquis, l’un des époux était ressortissant d’un Etat dont la loi ne connaissait pas le divorce.
+Tout État contractant dont la loi ne connaît pas le divorce pourra, au plus tard au moment de la ratification ou de l’adhésion, se réserver le droit de ne pas reconnaître un divorce si, au moment où celui-ci a été acquis, l’un des époux était ressortissant d’un État dont la loi ne connaissait pas le divorce.
 
-Cette réserve n’aura d’effet qu’aussi longtemps que la loi de l’Etat qui en a fait usage ne connaîtra pas le divorce.
+Cette réserve n’aura d’effet qu’aussi longtemps que la loi de l’État qui en a fait usage ne connaîtra pas le divorce.
 
 ###### Art. 21
 
-Tout Etat contractant dont la loi ne connaît pas la séparation de corps pourra, au plus tard au moment de la ratification ou de l’adhésion, se réserver le droit de ne pas reconnaître une séparation de corps si, au moment où celle-ci a été acquise, l’un des époux était ressortissant d’un Etat contractant dont la loi ne connaissait pas la séparation de corps.
+Tout État contractant dont la loi ne connaît pas la séparation de corps pourra, au plus tard au moment de la ratification ou de l’adhésion, se réserver le droit de ne pas reconnaître une séparation de corps si, au moment où celle-ci a été acquise, l’un des époux était ressortissant d’un État contractant dont la loi ne connaissait pas la séparation de corps.
 
 ###### Art. 22
 
-Tout Etat contractant pourra déclarer à tout moment que certaines catégories de personnes qui ont sa nationalité pourront ne pas être considérées comme ses ressortissants pour l’application de la présente Convention.
+Tout État contractant pourra déclarer à tout moment que certaines catégories de personnes qui ont sa nationalité pourront ne pas être considérées comme ses ressortissants pour l’application de la présente Convention.
 
 ###### Art. 23
 
-Tout Etat contractant qui comprend, en matière de divorce ou de séparation de corps, deux ou plusieurs systèmes de droit, pourra au moment de la signature, de la ratification ou de l’adhésion, déclarer que la présente Convention s’étendra à tous ces systèmes de droit ou seulement à un ou plusieurs d’entre eux, et pourra à tout moment modifier cette déclaration en faisant une nouvelle déclaration.
+Tout État contractant qui comprend, en matière de divorce ou de séparation de corps, deux ou plusieurs systèmes de droit, pourra au moment de la signature, de la ratification ou de l’adhésion, déclarer que la présente Convention s’étendra à tous ces systèmes de droit ou seulement à un ou plusieurs d’entre eux, et pourra à tout moment modifier cette déclaration en faisant une nouvelle déclaration.
 
-Ces déclarations seront notifiées au Ministère des Affaires Etrangères des Pays-Bas et indiqueront expressément les systèmes de droit auxquels la Convention s’applique.
+Ces déclarations seront notifiées au Ministère des Affaires Étrangères des Pays-Bas et indiqueront expressément les systèmes de droit auxquels la Convention s’applique.
 
-Tout Etat contractant peut refuser de reconnaître un divorce ou une séparation de corps si, à la date où la reconnaissance est invoquée, la Convention n’est pas applicable au système de droit d’après lequel ils ont été acquis.
+Tout État contractant peut refuser de reconnaître un divorce ou une séparation de corps si, à la date où la reconnaissance est invoquée, la Convention n’est pas applicable au système de droit d’après lequel ils ont été acquis.
 
 ###### Art. 24
 
 La présente Convention est applicable quelle que soit la date à laquelle le divorce ou la séparation de corps a été acquis.
 
-Toutefois, tout Etat contractant pourra, au plus tard au moment de la ratification ou de l’adhésion, se réserver le droit de ne pas appliquer la présente Convention à un divorce ou à une séparation de corps acquis avant la date de son entrée en vigueur pour cet Etat.
+Toutefois, tout État contractant pourra, au plus tard au moment de la ratification ou de l’adhésion, se réserver le droit de ne pas appliquer la présente Convention à un divorce ou à une séparation de corps acquis avant la date de son entrée en vigueur pour cet État.
 
 ###### Art. 25
 
-Tout Etat pourra, au plus tard au moment de la ratification ou de l’adhésion, faire une ou plusieurs des réserves prévues aux art. 19, 20, 21 et 24 de la présente Convention. Aucune autre réserve ne sera admise.
+Tout État pourra, au plus tard au moment de la ratification ou de l’adhésion, faire une ou plusieurs des réserves prévues aux art. 19, 20, 21 et 24 de la présente Convention. Aucune autre réserve ne sera admise.
 
-Tout Etat contractant pourra également, en notifiant une extension de la Convention conformément à l’art. 29, faire une ou plusieurs de ces réserves avec effet limité aux territoires ou à certains des territoires visés par l’extension.
+Tout État contractant pourra également, en notifiant une extension de la Convention conformément à l’art. 29, faire une ou plusieurs de ces réserves avec effet limité aux territoires ou à certains des territoires visés par l’extension.
 
-Tout Etat contractant pourra, à tout moment, retirer une réserve qu’il aura faite. Ce retrait sera notifié au Ministère des Affaires Etrangères des Pays-Bas.
+Tout État contractant pourra, à tout moment, retirer une réserve qu’il aura faite. Ce retrait sera notifié au Ministère des Affaires Étrangères des Pays-Bas.
 
 L’effet de la réserve cessera le soixantième jour après la notification mentionnée à l’alinéa précédent.
 
 ###### Art. 26
 
-La présente Convention est ouverte à la signature des Etats représentés à la Onzième session de la Conférence de La Haye de droit international privé.
+La présente Convention est ouverte à la signature des États représentés à la Onzième session de la Conférence de La Haye de droit international privé.
 
-Elle sera ratifiée et les instruments de ratification seront déposés auprès du Ministère des Affaires Etrangères des Pays-Bas.
+Elle sera ratifiée et les instruments de ratification seront déposés auprès du Ministère des Affaires Étrangères des Pays-Bas.
 
 ###### Art. 27
 
 La présente Convention entrera en vigueur le soixantième jour après le dépôt du troisième instrument de ratification prévu par l’art. 26, al. 2.
 
-La Convention entrera en vigueur, pour chaque Etat signataire ratifiant postérieurement, le soixantième jour après le dépôt de son instrument de ratification.
+La Convention entrera en vigueur, pour chaque État signataire ratifiant postérieurement, le soixantième jour après le dépôt de son instrument de ratification.
 
 ###### Art. 28
 
-Tout Etat non représenté à la Onzième session de la Conférence de La Haye de droit international privé qui est Membre de cette Conférence ou de l’Organisation des Nations Unies ou d’une institution spécialisée de celle-ci ou Partie au Statut de la Cour internationale de Justice[^2] pourra adhérer à la présente Convention après son entrée en vigueur en vertu de l’art. 27, al. 1.
+Tout État non représenté à la Onzième session de la Conférence de La Haye de droit international privé qui est Membre de cette Conférence ou de l’Organisation des Nations Unies ou d’une institution spécialisée de celle-ci ou Partie au Statut de la Cour internationale de Justice[^2] pourra adhérer à la présente Convention après son entrée en vigueur en vertu de l’art. 27, al. 1.
 
-L’instrument d’adhésion sera déposé auprès du Ministère des Affaires Etrangères des Pays-Bas.
+L’instrument d’adhésion sera déposé auprès du Ministère des Affaires Étrangères des Pays-Bas.
 
-La Convention entrera en vigueur, pour l’Etat adhérant, le soixantième jour après le dépôt de son instrument d’adhésion.
+La Convention entrera en vigueur, pour l’État adhérant, le soixantième jour après le dépôt de son instrument d’adhésion.
 
-L’adhésion n’aura d’effet que dans les rapports entre l’Etat adhérant et les Etats contractants qui auront déclaré accepter cette adhésion. Cette déclaration sera déposée auprès du Ministère des Affaires Etrangères des Pays-Bas; celui-ci en enverra, par la voie diplomatique, une copie certifiée conforme, à chacun des Etats contractants.
+L’adhésion n’aura d’effet que dans les rapports entre l’État adhérant et les États contractants qui auront déclaré accepter cette adhésion. Cette déclaration sera déposée auprès du Ministère des Affaires Étrangères des Pays-Bas; celui-ci en enverra, par la voie diplomatique, une copie certifiée conforme, à chacun des États contractants.
 
-La Convention entrera en vigueur entre l’Etat adhérant et l’Etat ayant déclaré accepter cette adhésion soixante jours après le dépôt de la déclaration d’acceptation.
+La Convention entrera en vigueur entre l’État adhérant et l’État ayant déclaré accepter cette adhésion soixante jours après le dépôt de la déclaration d’acceptation.
 
 ###### Art. 29
 
-Tout Etat, au moment de la signature, de la ratification ou de l’adhésion, pourra déclarer que la présente Convention s’étendra à l’ensemble des territoires qu’il représente sur le plan international, ou à l’un ou plusieurs d’entre eux. Cette déclaration aura effet au moment de l’entrée en vigueur de la Convention pour ledit Etat.
+Tout État, au moment de la signature, de la ratification ou de l’adhésion, pourra déclarer que la présente Convention s’étendra à l’ensemble des territoires qu’il représente sur le plan international, ou à l’un ou plusieurs d’entre eux. Cette déclaration aura effet au moment de l’entrée en vigueur de la Convention pour ledit État.
 
-Par la suite, toute extension de cette nature sera notifiée au Ministère des Affaires Etrangères des Pays-Bas.
+Par la suite, toute extension de cette nature sera notifiée au Ministère des Affaires Étrangères des Pays-Bas.
 
-L’extension n’aura d’effet que dans les rapports avec les Etats contractants qui auront déclaré accepter cette extension. Cette déclaration sera déposée auprès du Ministère des Affaires Etrangères des Pays-Bas; celui-ci en enverra, par la voie diplomatique, une copie certifiée conforme, à chacun des Etats contractants.
+L’extension n’aura d’effet que dans les rapports avec les États contractants qui auront déclaré accepter cette extension. Cette déclaration sera déposée auprès du Ministère des Affaires Étrangères des Pays-Bas; celui-ci en enverra, par la voie diplomatique, une copie certifiée conforme, à chacun des États contractants.
 
 L’extension produira ses effets dans chaque cas soixante jours après le dépôt de la déclaration d’acceptation.
 
 ###### Art. 30
 
-La présente Convention aura une durée de cinq ans à partir de la date de son entrée en vigueur conformément à l’art 27, al 1, même pour les Etats qui l’auront ratifiée ou y auront adhéré postérieurement.
+La présente Convention aura une durée de cinq ans à partir de la date de son entrée en vigueur conformément à l’art 27, al 1, même pour les États qui l’auront ratifiée ou y auront adhéré postérieurement.
 
 La Convention sera renouvelée tacitement de cinq en cinq ans, sauf dénonciation.
 
-La dénonciation sera, au moins six mois avant l’expiration du délai de cinq ans, notifiée au Ministère des Affaires Etrangères des Pays-Bas.
+La dénonciation sera, au moins six mois avant l’expiration du délai de cinq ans, notifiée au Ministère des Affaires Étrangères des Pays-Bas.
 
 Elle pourra se limiter à certains territoires auxquels s’applique la Convention.
 
-La dénonciation n’aura d’effet qu’à l’égard de l’Etat qui l’aura notifiée. La Convention restera en vigueur pour les autres Etats contractants.
+La dénonciation n’aura d’effet qu’à l’égard de l’État qui l’aura notifiée. La Convention restera en vigueur pour les autres États contractants.
 
 ###### Art. 31
 
-Le Ministère des Affaires Etrangères des Pays-Bas notifiera aux Etats visés à l’art. 26, ainsi qu’aux Etats qui auront adhéré conformément aux dispositions de l’art. 28:
+Le Ministère des Affaires Étrangères des Pays-Bas notifiera aux États visés à l’art. 26, ainsi qu’aux États qui auront adhéré conformément aux dispositions de l’art. 28:
 
 - a) les signatures et ratifications visées à l’art. 26;
 - b) la date à laquelle la présente Convention entrera en vigueur conformément aux dispositions de l’art. 27, al. 1;
@@ -245,21 +245,21 @@ Le Ministère des Affaires Etrangères des Pays-Bas notifiera aux Etats visés �
 
 *En foi de quoi,* les soussignés, dûment autorisés, ont signé la présente Convention.
 
-Fait à La Haye, le premier juin 1970, en français et en anglais, les deux textes faisant également foi, en un seul exemplaire, qui sera déposé dans les archives du Gouvernement des Pays-Bas et dont une copie certifiée conforme sera remise, par la voie diplomatique, à chacun des Etats représentés à la Onzième session de la Conférence de La Haye de droit international privé.
+Fait à La Haye, le premier juin 1970, en français et en anglais, les deux textes faisant également foi, en un seul exemplaire, qui sera déposé dans les archives du Gouvernement des Pays-Bas et dont une copie certifiée conforme sera remise, par la voie diplomatique, à chacun des États représentés à la Onzième session de la Conférence de La Haye de droit international privé.
 
 (Suivent les signatures)
 
-Champ d’application le 18 octobre 2013
+Champ d’application le 25 mai 2023
 
-| Etats parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
-| Albanie<sup>*</sup> <sup>a</sup> | 7 mars | 2013 A | 12 octobre | 2013 |
+| Albanie* <sup>a</sup> | 7 mars | 2013 A | 12 octobre | 2013 |
 | Australie* <sup>a</sup> | 24 septembre | 1985 A | 13 avril | 1986 |
 | [tab]Chine |  |  |  |  |
 | [tab] Hong Kong <sup>b</sup> | 16 juin | 1997 | 1<sup>er</sup> juillet | 1997 |
-| Chypre* <sup>a</sup> | 13 janvier | 1983 A | 14 novembre | 1983 |
-| Danemark<sup>*</sup> | 25 juin | 1975 | 24 août | 1975 |
-| Egypte | 21 avril | 1980 | 20 juin | 1980 |
+| Chypre*<sup>a</sup> | 13 janvier | 1983 A | 14 novembre | 1983 |
+| Danemark* | 25 juin | 1975 | 24 août | 1975 |
+| Égypte | 21 avril | 1980 | 20 juin | 1980 |
 | Estonie <sup>a</sup> | 7 novembre | 2002 A | 29 mars | 2008 |
 | Finlande | 16 juin | 1977 | 15 août | 1977 |
 | Italie* | 19 février | 1986 | 20 avril | 1986 |
@@ -272,22 +272,19 @@ Champ d’application le 18 octobre 2013
 | Portugal | 10 mai | 1985 | 9 juillet | 1985 |
 | République tchèque* | 28 janvier | 1993 S | 1<sup>er</sup> janvier | 1993 |
 | Royaume-Uni* | 21 mai | 1974 | 24 août | 1975 |
-| [tab] Bermudes* <sup>a</sup> | 20 août | 1982 A | 11 février | 1983 |
+| Bermudes* <sup>a</sup> | 13 décembre | 1982 A | 11 février | 1983 |
 | [tab] Gibraltar* <sup>a</sup> | 5 avril | 1977 A | 4 juin | 1977 |
 | [tab] Guernesey* <sup>a</sup> | 3 mars | 1978 A | 2 mai | 1978 |
-| [tab] Ile de Man* <sup>a</sup> | 3 mars | 1978 A | 2 mai | 1978 |
+| [tab] Île de Man* <sup>a</sup> | 3 mars | 1978 A | 2 mai | 1978 |
 | [tab] Jersey* <sup>a</sup> | 3 mars | 1978 A | 2 mai | 1978 |
 | Slovaquie* | 26 avril | 1993 S | 1<sup>er</sup> janvier | 1993 |
 | Suède | 25 juin | 1975 | 24 août | 1975 |
 | Suisse* | 18 mai | 1976 | 17 juillet | 1976 |
-| * | Réserves et déclarations. |  |  |  |
-|  | Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées <br>au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de la Conférence de La Haye: http://hcch.e-vision.nl/index_fr.php ou obtenus <br>à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |
-| <sup>a</sup> | L’adhésion est soumise à la procédure d’acceptation. La date d’entrée en vigueur est celle entre la Suisse et cet Etat partie ou ce territoire. |  |  |  |
-| <sup>b</sup> | Du 4 juin 1977 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 3 juin 1997, la Convention est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997. |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en anglais peuvent être consultés à l’adresse du site Internet du Gouvernement des Pays-Bas: www.overheid.nl > English > Treaty Database, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> L’adhésion est soumise à la procédure d’acceptation. La date d’entrée en vigueur est celle entre la Suisse et cet État partie ou ce territoire.<sup>b</sup> Du 4 juin 1977 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 3 juin 1997, la Convention est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997. |  |  |  |  |
 
 Réserves et déclarations
 
-Suisse**[^3]**
+Suisse[^3]
 
 Conformément à l’art. 24, al. 2, de la convention, la Suisse se réserve le droit de ne pas appliquer la convention à un divorce ou à une séparation de corps acquis avant la date de son entrée en vigueur pour la Suisse.
 

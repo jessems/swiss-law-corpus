@@ -4,8 +4,8 @@ sr: "0.211.212.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/1546_1546_1546"
 title: "Übereinkommen vom 1. Juni 1970 über die Anerkennung von Ehescheidungen und Ehetrennungen"
 lang: "de"
-version: "2013-10-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1546_1546_1546/20131018/de/xml/fedlex-data-admin-ch-eli-cc-1976-1546_1546_1546-20131018-de-xml-2.xml"
+version: "2023-05-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1546_1546_1546/20230525/de/xml/fedlex-data-admin-ch-eli-cc-1976-1546_1546_1546-20230525-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 AS **1976** 1546; BBl **1975** II 1369
 
-Übersetzung*[^1]*
+Übersetzung[^1]
 
 Übereinkommen über die Anerkennung von <br>Ehescheidungen und Ehetrennungen
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 18. Mai 1976
 
 In Kraft getreten für die Schweiz am 17. Juli 1976
 
-(Stand am 18. Oktober 2013)
+(Stand am 25. Mai 2023)
 
 Die Unterzeichnerstaaten dieses Übereinkommens,
 
@@ -249,7 +249,7 @@ Geschehen in Den Haag, am 1. Juni 1970 in englischer und französischer Sprache[
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 18. Oktober 2013
+Geltungsbereich am 25. Mai 2023
 
 | Vertragsstaaten | Ratifikation <br>Beitritt (B) <br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -257,7 +257,7 @@ Geltungsbereich am 18. Oktober 2013
 | Albanien<sup>*</sup> <sup>a</sup> | 7. März | 2013 B | 12. Oktober | 2013 |
 | Australien* <sup>a</sup> | 24. September | 1985 B | 13. April | 1986 |
 | China |  |  |  |  |
-| Hongkong<sup>b</sup> | 16. Juni | 1997 | 1. Juli | 1997 |
+| Hongkong <sup>b</sup> | 16. Juni | 1997 | 1. Juli | 1997 |
 | Dänemark* | 25. Juni | 1975 | 24. August | 1975 |
 | Estland<sup>a</sup> | 7. November | 2002 B | 29. März | 2008 |
 | Finnland | 16. Juni | 1977 | 15. August | 1977 |
@@ -265,7 +265,7 @@ Geltungsbereich am 18. Oktober 2013
 | Luxemburg* | 13. Februar | 1991 | 14. April | 1991 |
 | Moldau* <sup>a</sup> | 10. Oktober | 2011 B | 9. September | 2013 |
 | Niederlande* | 23. Juni | 1981 | 22. August | 1981 |
-| Aruba<sup>a</sup> | 28. Mai | 1986 B | 29. März | 2008 |
+| Aruba <sup>a</sup> | 28. Mai | 1986 B | 29. März | 2008 |
 | Norwegen | 15. August | 1978 | 14. Oktober | 1978 |
 | Polen* <sup>a</sup> | 25. April | 1996 B | 29. März | 2008 |
 | Portugal | 10. Mai | 1985 | 9. Juli | 1985 |
@@ -274,24 +274,24 @@ Geltungsbereich am 18. Oktober 2013
 | Slowakei* | 26. April | 1993 N | 1. Januar | 1993 |
 | Tschechische Republik* | 28. Januar | 1993 N | 1. Januar | 1993 |
 | Vereinigtes Königreich* | 21. Mai | 1974 | 24. August | 1975 |
-| Bermudas* <sup>a</sup> | 20. August | 1982 B | 11. Februar | 1983 |
+| Bermudas* <sup>a</sup> | 13. Dezember | 1982 B | 11. Februar | 1983 |
 | Gibraltar* <sup>a</sup> | 5. April | 1977 B | 4. Juni | 1977 |
 | Guernsey* <sup>a</sup> | 3. März | 1978 B | 2. Mai | 1978 |
 | Insel Man* <sup>a</sup> | 3. März | 1978 B | 2. Mai | 1978 |
 | Jersey* <sup>a</sup> | 3. März | 1978 B | 2. Mai | 1978 |
 | Zypern* <sup>a</sup> | 13. Januar | 1983 B | 14. November | 1983 |
-| * | Vorbehalte und Erklärungen. |  |  |  |
-|  | Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Haager Konferenz: http://hcch.e-vision.nl/index_fr.php eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |
-| <sup>a</sup> | Der Beitritt unterliegt dem Annahmeverfahren. Das Datum des Inkrafttretens ist jenes zwischen der Schweiz und diesem Vertragsstaat, bzw. Hoheitsgebiet. |  |  |  |
-| <sup>b</sup> | Vom 4. Juni 1977 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit <br>dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der <br>Volksrepublik China. Auf Grund der chinesischen Erklärung vom 3. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |
+| * Vorbehalte und Erklärungen. |  |  |  |  |
+| Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die englischen Texte können auf der Internetseite der Niederländischen Regierung: www.overheid.nl > English > Treaty Database > 002929 eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| <sup>a</sup> Der Beitritt unterliegt dem Annahmeverfahren. Das Datum des Inkrafttretens ist jenes zwischen der Schweiz und diesem Vertragsstaat, bzw. Hoheitsgebiet. |  |  |  |  |
+| <sup>b</sup> Vom 4. Juni 1977 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit <br>dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der <br>Volksrepublik China. Auf Grund der chinesischen Erklärung vom 3. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |  |
 
 Vorbehalte und Erklärungen
 
-Schweiz**[^7]**
+Schweiz[^7]
 
 Die Schweiz macht von der in Artikel 24 Absatz 2 des Übereinkommens vorgesehenen Vorbehaltsmöglichkeit Gebrauch und behält sich das Recht vor, das Übereinkommen nicht auf eine Ehescheidung oder Ehetrennung anzuwenden, die vor dem Inkrafttreten des Übereinkommens für die Schweiz erwirkt worden ist.
 
-[^1]: Mit Deutschland und Österreich im Jahre 1994 neue abgestimmte Übersetzung, welche von der Publikation in der AS 1976 1546 abweicht. Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe dieser Sammlung.
+[^1]: Mit Deutschland und Österreich im Jahre 1994 neue abgestimmte Übersetzung, welche von der Publikation in der AS 1976 1546 abweicht.
 [^2]: AS 1976 1544
 [^3]: Für die Republik Österreich: «Zahl».
 [^4]: Für die Republik Österreich: «Spezialorganisationen».
