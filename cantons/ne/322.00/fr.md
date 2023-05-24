@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "322.00"
 title: "Directive du procureur général sur les dénonciations simplifiées au service cantonal de la population"
 lang: "fr"
-version: "2022-02-16"
-source: "https://www.lexfind.ch/tolv/214821/fr"
+version: "2023-05-25"
+source: "https://www.lexfind.ch/tolv/231066/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11755"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ du procureur général sur les dénonciations simplifiées au
 service cantonal de la population1)
 
 État au
-16 février 2022
+25 mai 2023
 
 Le procureur général de la République et Canton de Neuchâtel,
 vu les articles 4 et 5 de la loi d’introduction du code de procédure pénale suisse
@@ -161,8 +161,8 @@ FO 2012 N°4
 
 322.00
 Annexe 1
-1. Vol, dommages à la propriété et recel d'importance mineure (si
-valeur inférieure à CHF 300.00)
+1. Vol, dommages à la propriété et recel d'importance mineure
+(si valeur inférieure à CHF 300.00)5)
 
 Bases
 légales
@@ -170,13 +170,44 @@ légales
 Tarif
 
 Pénalité art. 139/172ter CPS, 144/172 ter CPS ou 160/172 ter CPS
-1.1 Vol, dommages à la propriété et recel d’importance mineure :
+1.1 Vol, dommages à la propriété et recel d’importance mineure : 139/172ter
+CPS,
  valeur inférieure à CHF 50.00
+144/172ter
  valeur de CHF 50.00 à CHF 300.00
-2. Exercice illicite de la prostitution
+CPS
+160/172ter
+CPS
+1.2 Filouterie d’auberge et obtention
+prestation
+- valeur inférieure à CHF 50.00
+- valeur de CHF 50.00 à CHF 300.00
+
+frauduleuse
 
 150.00
 300.00
+
+d’une 149/172ter
+CPS
+150/172ter
+CPS
+
+80.00
+200.00
+
+292 CPS
+57a LPol
+57b LPol
+
+500.00
+300.00
+
+1.3 Insoumission à une décision de l’autorité
+- Non-respect d’une expulsion de logement
+- Violation d’une interdiction de périmètre
+2. Exercice illicite de la prostitution
+
 Bases
 légales
 
@@ -187,9 +218,23 @@ légales
 
 Tarif
 
-29 et 88
-al. 2
+Pénalité art. 199 CPS
+Abrogé et remplacé par le chapitre 10
+3. Loi fédérale sur la protection de la population et la
+protection civile (88 al. 2 LPPCi)6)
+3.1 Seulement si infractions commises par négligence à savoir :
+ ne pas donner suite à une convocation
+ ne pas rejoindre son lieu de service au terme d’une
+absence autorisée valeur inférieure à CHF 50.00
+ ne pas respecter les conditions liées à l’octroi d’un
+congé
+
+29 et 88 al. 2
 LPPCi
+
+4. Loi fédérale sur le transport de voyageurs (LTV) et loi fédérale sur
+les chemins de fer (LCdF) et loi fédérale sur la protection contre le
+tabagisme passif (LFPTP)7)
 
 300.00
 
@@ -203,19 +248,6 @@ LTV
 
 100.00
 
-Pénalité art. 199 CPS
-Abrogé et remplacé par le chapitre 10
-
-3. Loi fédérale sur la protection de la population et la protection
-civile (88 al. 2 LPPCi)5)
-3.1 Seulement si infractions commises par négligence à savoir :
- ne pas donner suite à une convocation
- ne pas rejoindre son lieu de service au terme d’une
-absence autorisée valeur inférieure à CHF 50.00
- ne pas respecter les conditions liées à l’octroi d’un congé
-4. Loi fédérale sur le transport de voyageurs (LTV) et loi fédérale sur
-les chemins de fer (LCdF) et loi fédérale sur la protection contre le
-tabagisme passif (LFPTP)6)
 Pénalité art. 57 LTV
 4.1 Faire usage d'un moyen de transport sans détenir de titre de
 transport valable ou sans y être autrement autorisé (si plainte
@@ -223,7 +255,9 @@ déposée en temps utile)
 
 5)
 6)
+7)
 
+Teneur selon directive du 25 mai 2023 (FO 2023 N° 22) avec effet immédiat
 Teneur selon directive du 16 février 2022 (FO 2022 N° 8) avec effet immédiat
 Teneur selon directive du 16 février 2022 (FO 2022 N° 8) avec effet immédiat
 
@@ -258,7 +292,7 @@ de gare
 86 LCdF
 
 5. Loi fédérale sur
-psychotropes (LStup)7)
+psychotropes (LStup)8)
 
 les
 
@@ -331,20 +365,7 @@ comme stupéfiant
 Bases
 légales
 
-5a. Loi sur les produits thérapeutiques (LPTh)8)
-5a.1 Consommation sans droit d’un médicament dont le principe
-actif n’est pas classé comme stupéfiant
-
-7)
-8)
-
-Teneur selon A du 19 février 2021 (FO 2021 N° 21) avec effet immédiat
-Introduit par A du 19 février 2021 (FO 2021 N° 21) avec effet immédiat
-
--4-
-
-87 al. 1 let f
-LPTh
+5a. Loi sur les produits thérapeutiques (LPTh)9)
 
 150.00
 300.00
@@ -353,11 +374,21 @@ LPTh
 300.00
 
 Tarif
-100.00
+
+5a.1 Abrogé
+
+8)
+9)
+
+Teneur selon A du 19 février 2021 (FO 2021 N° 21) avec effet immédiat
+Introduit par A du 19 février 2021 (FO 2021 N° 21) avec effet immédiat et abrogé par directive du 25 mai 2023 (FO
+2023 N° 22) avec effet immédiat
+
+-4-
 
 322.00
 6. Ordonnance relative à la loi fédérale sur la protection contre
-les dangers liés au rayonnement non ionisant et au son (OLRNIS)9)
+les dangers liés au rayonnement non ionisant et au son (OLRNIS)10)
 6.1 Ne pas respecter les prescriptions légales en matière de
 nuisances sonores et/ou de rayon laser
 
@@ -504,7 +535,7 @@ LDP
 
 200.00
 
-7. Code pénal neuchâtelois10)
+7. Code pénal neuchâtelois11)
 
 120.00
 50.00
@@ -521,8 +552,8 @@ LDP
 
 100.00
 
-9)
 10)
+11)
 
 Teneur selon directive du 16 février 2022 (FO 2022 N° 8) avec effet immédiat
 Teneur selon A du 19 février 2021 (FO 2021 N° 21) avec effet immédiat et directive du 16 février 2022 (FO 2022 N° 8)
@@ -536,7 +567,7 @@ avec effet immédiat
 65 CPN
 
 8. Loi concernant l'harmonisation des registres officiels de
-personnes et le contrôle des habitants (LHRCH)11)
+personnes et le contrôle des habitants (LHRCH)12)
 Pénalité art. 56 LHRCH
 8.1 Ne pas déclarer son arrivée dans la commune ou séjourner
 plus de 3 mois dans une commune sans s'annoncer
@@ -604,7 +635,7 @@ légales
 Tarif
 
 9. Loi cantonale sur les chiens (LChiens) et autres règlements
-(sauf en cas de blessures causées par un chien)12)
+(sauf en cas de blessures causées par un chien)13)
 9.1 Chien errant ou chien non maîtrisé par son détenteur (par la
 voix ou le geste, en cas d’absence de laisse)
 
@@ -630,7 +661,7 @@ OFE
 
 9.4 Chien souillant le domaine public
 
-12)
+13)
 
 Tarif
 
@@ -640,7 +671,7 @@ Tarif
 plus de 3 mois dans une commune sans s'annoncer, après
 sommation
 
-11)
+12)
 
 Bases
 légales
@@ -678,7 +709,7 @@ Teneur selon directive du 16 février 2022 (FO 2022 N° 8) avec effet immédiat
 322.00
 9.7 Chien non tenu en laisse sur la voie publique
 
-10. Loi cantonale sur la prostitution et la pornographie (LProst)13)
+10. Loi cantonale sur la prostitution et la pornographie (LProst)14)
 
 R police
 (préciser les
@@ -721,7 +752,7 @@ légales
 Tarif
 
 11. Arrêté concernant les mesures temporaires à prendre en cas
-de sécheresse pour prévenir les incendies14)
+de sécheresse pour prévenir les incendies15)
 11.1 Violation d’un arrêté du Conseil d’Etat prenant les mesures
 temporaires nécessaires pour prévenir tout risque d’incendie
 en période de sécheresse
@@ -774,8 +805,8 @@ Au-delà de 35 ares
 Dénonciat
 ion au MP
 
-13)
 14)
+15)
 
 Teneur selon directive du 16 février 2022 (FO 2022 N° 8) avec effet immédiat
 Teneur selon directive du 16 février 2022 (FO 2022 N° 8) avec effet immédiat
@@ -791,7 +822,8 @@ sur la chasse et la protection des mammifères et oiseaux sauvages (LChP), ordon
 sur la pêche (OLFP), concordat sur la pêche dans le lac de Neuchâtel (C-NE-Pêche),
 règlement cantonal sur la chasse (RC-NE-chasse), règlement cantonal sur la pêche sur le
 lac de Neuchâtel (RC-NE-Pêche), arrêté cantonal concernant la pêche dans les eaux de
-l’État (AC-NE pêche)15)
+l’État (AC-NE pêche), loi sur la faune aquatique (LFaq), arrêté cantonal concernant la
+chasse pendant la saison 2022-2023 (AC-NE Chasse)16)
 Chasse
 
 Bases
@@ -844,17 +876,14 @@ AO
 
 Pénalité art. 72 LFS, 18 LChP
 
-13.8 Arme non recouverte d'une housse fermée dans un véhicule
+13.8 Transporter une arme dans un véhicule sans respecter les
+prescriptions
 13.9 Parcage à plus de 200 m d'une maison d'habitation
-13.10 Poursuite de gibier avec un véhicule
+13.10 Chasser depuis un véhicule à moteur, en marche ou non
 13.11 Refus d'obtempérer aux ordres des agents de la police de la
 faune (ne pas présenter le carnet de contrôle ou autre refus
 d'obtempérer)
 13.12 Tirer un animal non identifié
-13.13 Tirer un gibier à une distance supérieure à 40 m (grenaille),
-respectivement 200 m (tir à balle)
-13.14 Tirer à moins de 100 m d'une maison d'habitation
-Pêche amateur sur le lac
 
 21 RC-NEChasse
 21 RC-NEChasse
@@ -872,33 +901,45 @@ Pêche amateur sur le lac
 
 500.00
 
+13.13 Tirer un gibier à une distance supérieure à 40 m (grenaille),
+respectivement 200 m (tir à balle)
+13.14 Chasser à moins de 100 m de bâtiments d'habitation
+
 27 RC-NEChasse
 43 let. b LFS
 
 200.00
 
+13.14a Oubli de retourner la formule de contrôle ou envoi après le
+délai fixé
+13.14b Oubli d’informer un garde-faune professionnel le jour même
+du tir d’un animal dans les cas prescrits
+Pêche amateur sur le lac
+
+4, 7/3 AC-NE
+Chasse
+13 AC-NE
+Chasse
 Concordat
 
-Tarif
-
-5, 6C-NEPêche et 8
-RC-NEPêche
-
-100.00
+50.00
 
 200.00
 
+200.00
+Tarif
+
 Pénalité art. 53 C-NE-Pêche et 17 LFSP
-13.15 Pêcher sans permis
+16)
 
-15)
-
-Teneur selon A du 19 février 2021 (FO 2021 N° 21) avec effet immédiat et directive du 16 février 2022 (FO 2022 N° 8)
-avec effet immédiat
+Teneur selon A du 19 février 2021 (FO 2021 N° 21) avec effet immédiat, directive du 16 février 2022 (FO 2022 N° 8)
+avec effet immédiat et directive du 25 mai 2023 (FO 2023 N° 22) avec effet immédiat
 
 -8-
 
 322.00
+13.15 Pêcher sans permis
+
 13.16 Oublier son permis
 
 13.17 Pêcher avec un engin supplémentaire
@@ -914,12 +955,16 @@ silure)
 silure)
 13.20 Non-respect des conditions pour pêcher à la gambe
 
+5, 6C-NEPêche et 8
+RC-NEPêche
 43 C-NEPêche et 13
 RC-NEPêche
 16ss RC-NEPêche
 17/1 let. a,
 17/3 LFSP
 et 4 RC-NEPêche
+
+100.00
 
 50.00
 
@@ -953,7 +998,8 @@ AO
 - par dizaine de perches manquantes
 - par poisson manquant (corégone, brochet, truite, omble, silure)
 13.24 Pêcher dans une zone interdite
-13.25 Pêcher au lancer à l’entrée et à l’intérieur d’un port
+13.25 Lancer des lignes ou pêcher au moyen d’une ligne au lancer à
+l’entrée ou à l’intérieur d’un port
 13.26 Pêcher à moins de 30 m des zones de baignades balisées
 13.27 Pêcher en dehors des heures ou pendant les périodes de
 protection
@@ -993,32 +1039,36 @@ AO
 
 13.29 Mise à mort du poisson non conforme aux exigences de l’OPAn
 
-29 RC-NEPêche
+29/6 RC-NEPêche
 
 100.00
+
+13.30 Titulaire d’un permis additionnel « hôte »
+a) accompagné de plus d’un hôte
+b) tolérant l’exercice de la pêche par un hôte depuis une
+autre embarcation
+
+a) 9/1/c RCPêche-NE
+b) 10/3 RCPêche-NE
+
+100.00
+
+-9-
+
+50.00
+
+322.00
+Pêche professionnelle sur le lac
 
 Concordat
 
 Tarif
 
-36, 46 RCNE-Pêche
-45ss RC-NEPêche
-
-100.00
-+ 500.00
-200.00
-+ 300.00
-
-13.30 Abrogé
-Pêche professionnelle sur le lac
 Pénalité art. 53 C-NE-Pêche et 17 LFSP
 13.31 Pêcher avec un engin supplémentaire
 - par engin supplémentaire
 13.32 Pêcher avec des filets à mailles supérieures ou inférieures
 - en plus par filet
--9-
-
-322.00
 13.33 Pêcher en profondeur
 - en plus par 10 m et par filet
 13.34 Pêcher en dehors des heures ou pendant les périodes de
@@ -1033,8 +1083,16 @@ protection
 13.38 Pêcher avec des filets de fond non ancrés
 13.39 Pêcher avec des filets sur lesquels le nom n'est pas indiqué
 13.40 Pêcher sans relever l'ancrage
+13.40a Oublier de renvoyer la feuille de statistique au service dans
+les cinq jours suivants la fin de chaque mois
 Pêche en rivière
 
+36, 46 RC100.00
+NE-Pêche
++ 500.00
+45ss RC-NE200.00
+Pêche
++ 300.00
 46ss RC-NE400.00
 Pêche
 + 200.00
@@ -1059,20 +1117,22 @@ NE-Pêche
 NE-Pêche
 59 RC-NE100.00
 Pêche
+62 RC NE50.00
+Pêche
 Bases
 Tarif
 légales
 
-Pénalité art. 53 AC-NE-Pêche et 17 LFSP
+Pénalité art. 44 LFAq et 17 LFSP
 13.41 Pêcher sans permis
-+ par poisson supplémentaire
++ par poisson
 13.42 Oublier son permis
 13.43 Pêcher dans une réserve
 + par poisson
 13.44 Pêcher des poissons n'ayant pas la mesure
 + par poisson
 
-6 AC-NEPêche
+1 AC-NEPêche
 10 AC-NEPêche
 26, 39, 49, 57
 AC-NEPêche
@@ -1087,29 +1147,12 @@ et 2 OLFP
 4, 17 LFSP
 1 OLFP
 
-13.46 Pêcher plus de 6 poissons, 4 dans le Doubs
-+ par poisson supplémentaire
-13.47 Ne pas inscrire les poissons dans le carnet de contrôle
-+ par poisson manquant
-13.48 Ne pas remplir la statistique en fin de saison
+13.46 Pêcher plus de 6 salmonidés par jour, 4 dans le Doubs
++ par salmonidé supplémentaire
 
 11 AC-NE
 pêche
-7 AC-NE
-pêche
-7 AC-NE
-pêche
-20, 28, 42,
-50, 58, 66
-AC-NE pêche
-24, 31, 46,
-54, 62, 69
-AC-NE pêche
 
-13.49 Pêcher avant et après la fermeture de la pêche
-+ par poisson
-13.50 Pêcher avec des modes, appâts ou engins interdits
-+ par poisson
 -10-
 
 250.00
@@ -1127,15 +1170,15 @@ AO
 100.00
 100.00
 + 20.00
-100.00
-+ 20.00
-50.00
-100.00
-+ 20.00
-100.00
-+ 20.00
 
 322.00
+13.47 Ne pas inscrire les poissons dans le carnet de contrôle
++ par poisson manquant
+13.48 Ne pas remplir la statistique en fin de saison
+13.49 Pêcher avant et après la fermeture de la pêche
++ par poisson
+13.50 Pêcher avec des modes, appâts ou engins interdits
++ par poisson
 13.51 Pêcher en dehors des heures
 
 13.52 Pêcher avec plus de lignes que le nombre autorisé
@@ -1151,6 +1194,16 @@ AO
 biotope
 13.59 Laisser divaguer des animaux domestiques dans les rivières
 
+7 AC-NE
+pêche
+7 AC-NE
+pêche
+20, 28, 42,
+50, 58, 66
+AC-NE pêche
+24, 31, 46,
+54, 62, 69
+AC-NE pêche
 21, 29, 51,
 59, 67 ACNE pêche
 24, 32, 33, 46,
@@ -1176,6 +1229,13 @@ tabagisme passif (LFPTP)
 légales
 Pénalité art. 122 LS, art. 5 LFPTP
 
+100.00
++ 20.00
+50.00
+100.00
++ 20.00
+100.00
++ 20.00
 100.00
 
 100.00
@@ -1213,10 +1273,13 @@ passive
 Bases
 légales
 
+-11-
+
 20.00
 
 Tarif
 
+322.00
 15.1 Non transmission des fiches de salaire pour les travailleurs
 détachés
 
@@ -1243,9 +1306,6 @@ compétente
 
 300.00
 
--11-
-
-322.00
 16. Loi sur l'organisation scolaire (LOS)
 
 Bases
@@ -1263,7 +1323,7 @@ légales
 
 300.00
 
-17. Règlements communaux de police16)
+17. Règlements communaux de police17)
 17.1 Bruit excessif:
 a) entre 0600 et 2200
 b) entre 2200 et 0600
@@ -1287,12 +1347,7 @@ Loi sur le dimanche et jours fériés
 cours, allées ou jardins à moins de 10 m d'un bâtiment en
 pierre, à moins de 30 m d'un bâtiment en bois
 
-17.9 Non-respect de l'obligation de taille des plantations et arbres
-en bordure de la voie publique
-
-17.10 Camping effectué en un endroit non autorisé
-
-16)
+17)
 
 Tarif
 
@@ -1337,14 +1392,6 @@ articles
 visés) ou art.
 48 LPF et 9
 RALPF
-R. pol
-(préciser les
-articles
-visés)
-R. pol
-(préciser les
-articles
-visés)
 
 Tarif
 
@@ -1366,11 +1413,12 @@ Tarif
 
 200.00
 
-100.00
-
-100.00
-
 322.00
+17.9 Non-respect de l'obligation de taille des plantations et arbres
+en bordure de la voie publique
+
+17.10 Camping effectué en un endroit non autorisé
+
 17.11 Violation d'une interdiction locale de faire des grillades ou des
 feux en plein air
 
@@ -1401,10 +1449,16 @@ annoncée
 
 18.3 Ne pas être porteur du permis de stationnement
 
-18.4 Plaque portant le numéro d'ordre non apposée et/ou non visible à
-l'arrière du véhicule
-18.5 Carte de conducteur non visible pour le client
+-13-
 
+R. pol
+(préciser les
+articles
+visés)
+R. pol
+(préciser les
+articles
+visés)
 R. pol
 (préciser les
 articles
@@ -1452,14 +1506,10 @@ articles visés)
 R comm
 (préciser les
 articles visés)
-R comm
-(préciser les
-articles visés)
-R comm
-(préciser les
-articles visés)
 
--13-
+100.00
+
+100.00
 
 100.00
 
@@ -1482,12 +1532,12 @@ Tarif
 
 80.00
 
-100.00
-
-80.00
-
 322.00
 18. Règlement communal concernant le service des taxis
+18.4 Plaque portant le numéro d'ordre non apposée et/ou non visible à
+l'arrière du véhicule
+18.5 Carte de conducteur non visible pour le client
+
 18.6 Liste des tarifs non visible pour le client
 
 18.7 Nombre de places maximum non visibles pour le client
@@ -1511,8 +1561,18 @@ articles visés)
 R comm
 (préciser les
 articles visés)
+R comm
+(préciser les
+articles visés)
+R comm
+(préciser les
+articles visés)
 
 Tarif
+100.00
+
+80.00
+
 100.00
 
 20.00
@@ -1521,15 +1581,15 @@ Tarif
 
 200.00
 
-19. Loi concernant le traitement des déchets (LTD) et autres
-dispositions17)
+19. Loi sur les déchets et les sites pollués (LDSP) et autres
+dispositions18)
 Sacs officiels
 
 Bases
 légales
 22a/1, 24/1 e,
-35 LTD; 20/2
-RLTD
+35 LDSP;
+20/2 RLDSP
 
 19.1 Utilisation d'un sac non officiel
 
@@ -1540,35 +1600,49 @@ légales
 
 19.2 Fraude à la pesée
 
-22a/2, 35 LTD
+22a/2, 35
+LDSP
 
 Dépôt et abandon de déchets
 
 Bases
 légales
-2, 14, 35 LTD
+
+18)
+
+Tarif
+100.00
+
+Tarif
+100.00
+Tarif
 
 19.3 Dépôt en dehors des lieux prévus à cet effet
 
-100.00
+2a, 35 LDSP
 
-Tarif
-100.00
-Tarif
 300.00
+
+19.4 Dépôt d'objets à la déchetterie ou éco point en dehors des
+heures autorisées
 
 12/1 let. c,
 61/1 let. a
 LPE
-2, 35 LTD
 
 AO 9001
+
+19.5 Dépôt sur la voie publique en dehors des jours de ramassage
+
+2a, 35 LDSP
+
+200.00
 
 19.6 Dépôt de déchets encombrant devant les portes de la déchèterie
 en dehors des heures d'ouverture
 19.7 Abandon de petits déchets sur sol d’autrui
 
-2, 35 LTD
+2a, 35 LDSP
 
 300.00
 
@@ -1578,53 +1652,35 @@ en dehors des heures d'ouverture
 
 19.8 Abandon de petits déchets sur la voie publique
 
-2, 35 LTD
+2a, 35 LDSP
 
 100.00
 
 19.9 Abandon de petits déchets dans la nature
 
-2, 35 LTD,
+2a, 35 LDSP
 
 100.00
 
-19.10 Abandon de petits déchets dans la forêt
-
-27, 81 LCFo
-
-100.00
-
-19.11 Dépôt et abandon de déchets en quantité importante
-
-2, 35 LTD
-
-dénonciation
-au MP
-
-19.12 Déclarations fausses ou incomplètes sur la gestion des déchets
-de chantier
-
-46/1, 61
-LPE; 3 ADC
-
-300.00
-
-19.4 Dépôt d'objets à la déchetterie ou éco point en dehors des
-heures autorisées
-19.5 Dépôt sur la voie publique en dehors des jours de ramassage
-
-17)
-
-Tarif
-
-200.00
-
-Teneur selon A du 19 février 2021 (FO 2021 N° 21) avec effet immédiat et directive du 16 février 2022 (FO 2022 N° 8)
-avec effet immédiat
+Teneur selon A du 19 février 2021 (FO 2021 N° 21) avec effet immédiat, directive du 16 février 2022 (FO 2022 N° 8)
+avec effet immédiat et directive du 25 mai 2023 (FO 2023 N° 22) avec effet immédiat
 
 -14-
 
 322.00
+19.10 Abandon de petits déchets dans la forêt
+
+27, 81 LCFo
+
+19.11 Dépôt et abandon de déchets en quantité importante
+
+2a, 35 LDSP dénonciation
+
+100.00
+au MP
+
+19.12 Déclarations fausses ou incomplètes sur la gestion des déchets
+de chantier
 19.12.1 Dépôt de déchets hors de sa commune de domicile
 Incinération
 19.13 Incinération ou décomposition thermique de déchets
@@ -1632,9 +1688,23 @@ Incinération
 de forêt, provoquant une fumée dérangeante pour le
 voisinage
 
-20. Dispositions concernant la protection de l'air18)
+20. Dispositions concernant la protection de l'air19)
 20.1 Ne pas faire exécuter le contrôle "anti-pollution" de son chauffage,
 après 2 rappels
+
+35 LDSP, 2
+RLDSP
+
+100.00
+
+Bases
+légales
+26a OPair,
+30c, 61 LPE
+30c/2, 61
+LPE et
+26a/26b
+Opair
 
 Bases
 légales
@@ -1679,22 +1749,13 @@ OPair
 20.7 Ne pas faire régler son installation rejetant des polluants dans l'air
 (gros chauffages, industries et artisanats) dans le délai imparti
 après avoir reçu un premier rappel
-21. Dispositions concernant la protection des eaux19)
+21. Dispositions concernant la protection des eaux20)
 21.1 Défaut d'autorisation pour un rejet d'eau usée industrielle et
 artisanale aux égouts, sans pollution particulière
 
-19)
+20)
 
-Bases
-légales
-26a OPair,
-30c, 61 LPE
-30c/2, 61
-LPE et
-26a/26b
-Opair
-
-100.00
+300.00
 
 45 et 61
 LPE, 13
@@ -1707,10 +1768,10 @@ Arrêté (RSN
 20.5 Ne pas assainir son chauffage après le délai imparti, lors d’une
 mise en demeure
 
-18)
+19)
 
-35 LTD, 2
-RLTD
+46/1, 61
+LPE; 3 ADC
 
 Teneur selon directive du 16 février 2022 (FO 2022 N° 8) avec effet immédiat
 Teneur selon directive du 16 février 2022 (FO 2022 N° 8) avec effet immédiat
@@ -1924,7 +1985,7 @@ traitement des eaux usées industrielles ou artisanales aux égouts
 22.1 Désobéissance aux ordres donnés par une personne visiblement
 chargée de tâches de sécurité
 
-23. Loi sur les armes20)
+23. Loi sur les armes21)
 
 Bases
 légales
@@ -1989,7 +2050,7 @@ des éléments essentiels d'armes, des composants d'armes
 spécialement conçus, des accessoires d'armes, des munitions ou
 des éléments de munition
 
-20)
+21)
 
 Teneur selon directive du 16 février 2022 (FO 2022 N° 8) avec effet immédiat
 
@@ -2084,10 +2145,10 @@ Tarif
 6a, 8 al. 2bis, 11 al. 4 LArm
 
 24. Loi sur la prévention de la violence à l'occasion de
-manifestations sportives (LViSpo)21)
+manifestations sportives (LViSpo)22)
 24.1 Interdiction de dissimuler son visage
 
-21)
+22)
 
 150.00
 
@@ -2259,7 +2320,7 @@ CES
 
 300.00
 
-26. Loi fédérale sur les étrangers et l’intégration (LEI)22)
+26. Loi fédérale sur les étrangers et l’intégration (LEI)23)
 
 Bases
 légales
@@ -2272,7 +2333,7 @@ Pénalités : art. 120 LEI
 Pénalités : art. 120 LEI
 26.1 Contrevenir à l'obligation de déclarer une arrivée ou un départ
 
-22)
+23)
 
 Teneur selon A du 19 février 2021 (FO 2021 N° 21) avec effet immédiat
 
@@ -2432,6 +2493,7 @@ ation au
 MP
 
 322.00
+
 Loi fédérale sur la circulation routière (LCR)
 100. Excès de vitesse
 Pénalité : 90 al. 1 ou 90 al. 2*, 3* ou 4*
@@ -2445,11 +2507,7 @@ Motocycles <50 cm3
 2)
 cyclos et 3)cycles
 
-Véhicules lourds
-(> 3,5t)
-
 Voitures (< 3,5 t)
-2)
 motos (>125 cm3)
 3)
 vhc agricoles
@@ -2513,18 +2571,17 @@ dénonciation
 --.--
 
 AO 303
-400.00
-600.00
-dénonciation
 
 AO 303
-400.00
-600.00
-dénonciation
 
 --.--
 
 Bases légales
+
+Véhicules lourds
+(> 3,5t)
+
+2)
 
 Pénalité: art. 90 ch. 1 ou 90 ch. 2* LCR
 100.1 A l’intérieur des localités (zones de rencontre 20 et zone 30)
@@ -2558,54 +2615,65 @@ dénonciation
 
 100.4 Sur autoroute et sur semi-autoroute avec chaussées séparées (> 80 km/h)
 Jusqu’à 25 km/h
-de 26 à 30 km/h
-de 31 à 34 km/h
-dès 35 km/h*
 
 27, 32 LCR
 
 AO 303
-400.00
-600.00
-dénonciation
 
 22
 
 322.00
+
 100. Excès de vitesse
+Pénalité : 90 al. 1 ou 90 al. 2*, 3* ou 4*
+LCR
+de 26 à 30 km/h
+de 31 à 34 km/h
+dès 35 km/h*
 
 1)
 
-Pénalité : 90 al. 1 ou 90 al. 2*, 3* ou 4*
-LCR
-
-Voitures (< 3,5 t)
-motos (>125 cm3)
-3)
-vhc agricoles
-
 Bases légales
+
+1)
 
 Véhicules lourds
 (> 3,5t)
 
+Voitures (< 3,5 t)
 2)
+motos (>125 cm3)
+3)
+vhc agricoles
 
-Bases légales
+Motocycles
+(50 – 125 cm3)
 
-Véhicules lourds (>
-3,5t)
+400.00
+600.00
+dénonciation
 
-2)
+400.00
+600.00
+dénonciation
 
-1)
+400.00
+600.00
+dénonciation
 
 1)
 
 Faute légère de circulation sans accident
+
+Bases légales
+
 101. Signalisation – marques
 
+Véhicules lourds (>
+3,5t)
+
 Voitures (< 3,5 t)
+2)
 motos (>125 cm3)
 3)
 vhc agricoles
@@ -2614,8 +2682,6 @@ Motocycles <50 cm3
 2)
 cyclos et 3)cycles
 
-Motocycles
-(50 – 125 cm3)
 1)
 
 Motocycles
@@ -2647,13 +2713,11 @@ sécurité sans mise en danger
 surface interdite
 (A)
 
+(B)
+
 en localité - hors localité
 
-101.3 Inobservation
-d’un
-d’interdiction de dépasser
-
-signal
+AO 341 (A)
 
 AO 341 (A)
 
@@ -2671,13 +2735,7 @@ AO 341 (A)
 
 150.00
 
-AO 342 (A)
-
-AO 342 (A)
-
-(B)
-
-(B)
+AO 341 (A)
 
 2 - 3)
 
@@ -2692,28 +2750,29 @@ AO 618 (A)
 27/1 LCR
 78 OSR
 
-(B)
+AO 342
 
-AO 341 (A)
+(A)
 
-AO 341 (A)
-
-27/1 LCR
-26/1 OSR
-
-101.4 Inobservation d’un signal de 27/1 LCR
-prescription ne figurant pas dans
-18ss OSR
-l’OAO (chiffre 304)
-
-AO 342 (A)
 180.00
 
 (B)
 
+-23-
+
+AO 342
+
+(A)
+
+(A)
+
+AO 342
+
 120.00
 
-90.00
+(B)
+
+90.00 (B)
 
 AO 342 (A)
 
@@ -2725,39 +2784,17 @@ AO 342 (A)
 
 60.00
 
-300.00
-
-200.00
-
-150.00
-
-100.00
-
-150.00
-
-100.00
-
-80.00
-
-50.00
-
--23-
-
 322.00
+
 100. Excès de vitesse
-Pénalité : 90 al. 1 ou 90 al. 2*, 3* ou 4*
-LCR
-101.5 Inobservation
-d’un
-signal
-« STOP » (autre qu’un STOP
-coulé)
 
 1)
 
-Bases légales
-
 1)
+
+Motocycles <50 cm3
+2)
+cyclos et 3)cycles
 
 Voitures (< 3,5 t)
 2)
@@ -2767,6 +2804,33 @@ vhc agricoles
 
 Motocycles
 (50 – 125 cm3)
+
+300.00
+
+200.00
+
+150.00
+
+100.00
+
+101.4 Inobservation d’un signal de 27/1 LCR
+prescription ne figurant pas dans
+18ss OSR
+l’OAO (chiffre 304)
+
+150.00
+
+100.00
+
+80.00
+
+50.00
+
+101.5 Inobservation
+d’un
+signal
+« STOP » (autre qu’un STOP
+coulé)
 
 230.00
 
@@ -2780,14 +2844,18 @@ Motocycles
 
 150.00
 
-Véhicules lourds
-(> 3,5t)
+Pénalité : 90 al. 1 ou 90 al. 2*, 3* ou 4*
+LCR
+101.3 Inobservation
+d’un
+d’interdiction de dépasser
 
-Motocycles <50 cm3
-2)
-cyclos et 3)cycles
+signal
 
-1)
+Bases légales
+
+27/1 LCR
+26/1 OSR
 
 27/1 LCR
 36/1 OSR
@@ -2800,7 +2868,12 @@ scolaires, les employés d'entreprise, 66, 67 OSR
 les cadets, les ouvriers de chantier,
 etc.
 
+Véhicules lourds
+(> 3,5t)
+
 1)
+
+-24-
 
 80.00
 
@@ -2809,6 +2882,10 @@ etc.
 AO 614
 
 100.00
+
+322.00
+
+1)
 
 1)
 
@@ -2875,24 +2952,20 @@ AO 314.1
 
 Faute légère de circulation sans
 accident
-102. Règles de circulation23)
+102. Règles de circulation24)
 Pénalité art. 90 al. 1 LCR
 
-23)
-
 1)
-
-Teneur selon directive du 16 février 2022 (FO 2022 N° 8) avec effet immédiat
-
--24-
 
 AO 314.1
 30.00
 
 2 - 3)
 
-322.00
 102.4 Non-respect de la priorité en faveur d'un autre usager:
+
+24)
+
 a) à une priorité de droite
 
 36/2 LCR
@@ -2932,6 +3005,12 @@ OSR)
 150.00
 
 40.00
+
+Teneur selon directive du 16 février 2022 (FO 2022 N° 8) avec effet immédiat
+
+-25-
+
+322.00
 
 d) à une priorité de gauche à un
 giratoire (2.41.1 - 24/4 OSR)
@@ -3007,6 +3086,12 @@ cyclos et 3)cycles
 
 40.00
 
+AO 314.2
+
+AO 314.2
+
+AO 314.2
+
 f)
 
 en obliquant à gauche alors
@@ -3014,9 +3099,7 @@ qu'un véhicule vient en sens
 inverse
 
 Faute légère de circulation sans accident
-102. Règles de circulation24)
-
-24)
+102. Règles de circulation25)
 
 Bases légales
 
@@ -3036,27 +3119,31 @@ véhicules)
 
 1)
 
-Teneur selon A du 19 février 2021 (FO 2021 N° 21) avec effet immédiat et directive du 16 février 2022 (FO 2022 N° 8) avec effet immédiat
-
--25-
-
 1)
 
-322.00
 102.5 Dépassement ou contournement par la
 droite sans mise en danger concrète
 a) sur routes en localité
 
-1)
+25)
 
 35 LCR
 8/3 OCR
 
-AO 314.2
+1)
+
+Teneur selon A du 19 février 2021 (FO 2021 N° 21) avec effet immédiat et directive du 16 février 2022 (FO 2022 N° 8) avec effet immédiat
+
+-26-
 
 AO 314.2
+70.00
 
-AO 314.2
+2 - 3)
+
+322.00
+
+b) sur routes hors localité
 
 35 LCR
 10 et 11 OCR
@@ -3160,14 +3247,7 @@ f)
 
 100.00
 
-b) sur routes hors localité
 c) sur AR et semi-AR
-
-AO 314.2
-70.00
-
-2 - 3)
-
 102.6 Dépassement – sans mise en danger concrète
 
 dans un tournant sans visibilité
@@ -3201,9 +3281,10 @@ non prioritaire
 
 150.00
 
--26-
+-27-
 
 322.00
+
 i)
 
 par la gauche d'un véhicule dont le
@@ -3359,11 +3440,19 @@ circulant de front ou en suivant
 
 60.00
 
+-28-
+
+322.00
+
+102.10 Inobservation de l’interdiction de circuler de nuit, le
+dimanche ou un jour férié
+
+2/2 LCR
+91/2/3 OCR
+
 a) au-delà de 2 heures, jusqu'à 4 heures
 
 300.00
-
---.--
 
 --.--
 
@@ -3377,25 +3466,15 @@ b) plus de 4 heures
 
 --.--
 
---.--
-
-102.10 Inobservation de l’interdiction de circuler de nuit, le
-dimanche ou un jour férié
-
-2/2 LCR
-91/2/3 OCR
-
-1)
-
 102.11 Circuler sur un chemin de forêt
-
-AO 304
-
--27-
-
-322.00
 - signaux OSR
 - avec ou sans panneaux en bois
+
+--.---.-1)
+
+AO 304
+AO 611
+idem AO
 
 2 - 3)
 
@@ -3486,6 +3565,14 @@ a) AO 311
 
 a) AO 311
 
+b) dénonciation MP*
+
+b) dénonciation
+MP*
+
+b) dénonciation
+MP*
+
 102.15 Passager(s) se trouvant sur une remorque
 
 102.16 Transporteur d'un passager dans un compartiment ne
@@ -3495,26 +3582,23 @@ pouvant être ouvert de l’intérieur
 b) Tout autre usage du téléphone ou toute occupation
 détournant son attention du trafic (90/2 LCR)
 
-60.00
-
-AO 611
-idem AO
-
-60.00
-
-60.00
+b) dénonciation MP*
 
 3/1 OCR
 
-b) dénonciation MP*
+-29-
 
-b) dénonciation MP*
+60.00
 
-b) dénonciation
-MP*
+60.00
 
-b) dénonciation
-MP*
+60.00
+
+322.00
+
+102.18 Panne d'essence avec entrave de la circulation dans un
+tunnel ou sur une AR ou semi-AR sans bande d'arrêt
+d'urgence
 
 26/1, 37/2 LCR
 36/3 OCR
@@ -3545,14 +3629,6 @@ AO 327.2
 
 --.--
 
-250.00
-
-250.00
-
-102.18 Panne d'essence avec entrave de la circulation dans un
-tunnel ou sur une AR ou semi-AR sans bande d'arrêt
-d'urgence
-
 1)
 
 102.19 Circuler ou s'engager sur une autoroute ou une semiAR
@@ -3571,16 +3647,12 @@ sans avoir une formation suffisante
 
 250.00
 
--28-
+250.00
 
-AO 327.1
-50.00
-
-2 - 3)
+250.00
 
 --.--
 
-322.00
 102.21 Accompagnateur prenant place ailleurs qu’à côté de
 l’élève
 
@@ -3635,15 +3707,16 @@ crissement de pneus, etc.)
 110.00
 230.00
 
-80.00
-150.00
---.--
-
 a) de 0600 à 2200
 b) de 2200 à 0600
 102.24 Signaux acoustiques – usage abusif
 a) de 0600 à 2200
 b) de 2200 à 0600
+
+AO 327.1
+50.00
+
+2 - 3)
 
 1 - 2)
 
@@ -3654,6 +3727,13 @@ b) de 2200 à 0600
 
 42 LCR
 29/3 OCR
+
+-30-
+
+80.00
+150.00
+
+322.00
 
 102.25 Signaux optiques – usage abusif (radar)
 
@@ -3734,15 +3814,6 @@ précautions nécessaires
 
 100.00
 
--29-
-
-1 - 2)
-
-30.00
-
-100.00
-
-322.00
 102.31 Véhicule non équipé de pneus adéquats sur route
 enneigée et entravant la circulation
 
@@ -3787,6 +3858,17 @@ AO 312.2
 AO 313.2
 
 AO 313.2
+
+-31-
+
+--.-1 - 2)
+
+30.00
+
+100.00
+
+322.00
+
 1)
 
 102.34 Lâcher l’appareil de direction
@@ -3803,16 +3885,20 @@ Dénonciation MP
 
 250.00
 
+Voitures (< 3,5 t)
+motos (>125 cm3)
+3)
+vhc agricoles
+
+Motocycles
+(50 – 125 cm3)
+
+2)
+
 Bases légales
 
 Véhicules lourds
 (> 3,5t)
-
-Voitures (< 3,5 t)
-2)
-motos (>125 cm3)
-3)
-vhc agricoles
 
 103.1 Stationner de manière inappropriée et/ou entravant le
 départ des autres véhicules
@@ -3849,10 +3935,6 @@ Pénalité: art. 90 al. 1 LCR
 3)
 AO 600.10
 20.00
-
-Motocycles
-(50 – 125 cm3)
-
 1)
 
 Motocycles
@@ -3911,8 +3993,6 @@ c) de 10h. à 24 heures
 
 1)
 
-100.00
-
 d) plus de 24 heures
 
 500.00
@@ -3925,24 +4005,25 @@ d) plus de 24 heures
 
 150.00
 
--30-
+100.00
 
-322.00
+80.00
+
 103.4 Stationner un véhicule démuni de plaques de contrôle
 prescrites, sur une place de parc ou voie publique
+
+100.00
+150.00
 
 37/2 LCR
 20/1 OCR
 
 a) de 1 à 15 jours
-
-150.00
-
-100.00
-
-80.00
+-32-
 
 50.00
+
+322.00
 
 b) de 16 à 30 jours
 
@@ -4056,9 +4137,10 @@ ex. pour exercer une profession ambulante)
 Par piéton
 100.00
 
--31-
+-33-
 
 322.00
+
 104. Règles de circulation avec accident
 Faute légère de circulation (dégâts matériels, uniquement,
 pas de blessé)
@@ -4071,13 +4153,15 @@ Véhicules lourds
 (> 3,5t)
 
 Voitures (< 3,5 t)
+2)
 motos (>125 cm3)
 3)
 vhc agricoles
 
-2)
-
 1)
+
+Motocycles
+(50 – 125 cm3)
 
 Motocycles
 (<50 cm3)
@@ -4085,9 +4169,6 @@ Motocycles
 cyclos et
 3)
 cycles
-
-Motocycles
-(50 – 125 cm3)
 
 Chapitre abrogé
 105. Ivresse non qualifiée (si taux accepté et
@@ -4097,7 +4178,7 @@ l'alcool pour chauffeurs professionnels,
 accompagnants,
 Bases légales
 moniteurs de conduite et titulaires du permis
-de conduire à l'essai 25)
+de conduire à l'essai 26)
 Pénalité: art. 91 al 1 LCR*
 Conducteur non professionnel, sauf
 personnes figurant sous ch. 105.5 à
@@ -4106,6 +4187,10 @@ personnes figurant sous ch. 105.5 à
 31/2 LCR
 g/kg (‰)
 2/1 OCR
+
+26)
+
+1)
 
 Véhicules lourds
 (> 3,5t)
@@ -4162,11 +4247,50 @@ g/kg (o/oo)
 
 1) et 2)
 
+Teneur selon A du 19 février 2021 (FO 2021 N° 21) avec effet immédiat
+
+-34-
+
+250.00
+300.00
+
+322.00
+
+105. Ivresse non qualifiée (si taux accepté et
+reconnu) – interdiction de consommer de
+l'alcool pour chauffeurs professionnels,
+élèves-conducteur,
+accompagnants,
+moniteurs de conduite et titulaires du permis
+de conduire à l'essai 26)
+Pénalité: art. 91 al 1 LCR*
 105.4 Conducteur de véhicule sans moteur
 (pénalité 91 al. 1 let. c LCR)
+Ivresse inférieure à 0,55 mg/l et/ou 1,10 g/kg
+(‰)
+Ivresse dès 0,55 mg/l et/ou 1,10 g/kg (‰)
+(traitée que par OPA avec ajout des frais)
+Élève conducteur, accompagnant lors
+d'une course d'apprentissage et
+titulaire du permis de conduire à l'essai
+ne respectant pas l'interdiction de
+consommer de l'alcool
 
-31/2 LCR
-2/1 OCR
+1)
+
+Bases légales
+
+1)
+
+Voitures (< 3,5 t)
+2)
+motos (>125 cm3)
+3)
+vhc agricoles
+
+Motocycles
+(50 – 125 cm3)
+
 --.--
 
 --.--
@@ -4187,51 +4311,24 @@ g/kg (o/oo)
 
 250.00
 
-Ivresse inférieure à 0,55 mg/l et/ou 1,10 g/kg
-(‰)
-Ivresse dès 0,55 mg/l et/ou 1,10 g/kg (‰)
-(traitée que par OPA avec ajout des frais)
-25)
+200.00
 
-1)
+150.00
 
-31/2 LCR
-2/1 OCR
-
-Teneur selon A du 19 février 2021 (FO 2021 N° 21) avec effet immédiat
-
--32-
-
-250.00
-300.00
-
-322.00
-105. Ivresse non qualifiée (si taux accepté et
-reconnu) – interdiction de consommer de
-l'alcool pour chauffeurs professionnels,
-élèves-conducteur,
-accompagnants,
-Bases légales
-moniteurs de conduite et titulaires du permis
-de conduire à l'essai 25)
-Pénalité: art. 91 al 1 LCR*
-Élève conducteur, accompagnant lors
-d'une course d'apprentissage et
-titulaire du permis de conduire à l'essai
-ne respectant pas l'interdiction de
-consommer de l'alcool
-
-1)
-
-Voitures (< 3,5 t)
-motos (>125 cm3)
-3)
-vhc agricoles
-
-2)
+1) et 2)
 
 Véhicules lourds
 (> 3,5t)
+
+Motocycles
+(<50 cm3)
+2)
+cyclos et 3)cycles
+
+31/2 LCR
+2/1 OCR
+31/2 LCR
+2/1 OCR
 
 105.5 Alcoolémie de 0,05 à 0,24 mg/l et/ou de 0,10 à
 0,49 g/kg (o/oo)
@@ -4249,36 +4346,17 @@ g/kg (o/oo)
 
 600.00
 
-105.7 Ivresse de 0,30 à 0,34 mg/l et/ou de 0,60 à 0,69
-g/kg (o/oo)
-
-31/2 LCR
-2/1 OCR
-
-105.8 Ivresse de 0,35 à 0,39 mg/l et/ou de 0,70 à 0,79
-g/kg (o/oo)
-
-(1 - 2)
-
-Motocycles
-(50 – 125 cm3)
-
-1)
-
-Motocycles
-(<50 cm3)
-2)
-cyclos et 3)cycles
-
-150.00
-
-1) et 2)
-
 400.00
 
 300.00
 
 1) et 2)
+
+105.7 Ivresse de 0,30 à 0,34 mg/l et/ou de 0,60 à 0,69
+g/kg (o/oo)
+
+31/2 LCR
+2/1 OCR
 
 750.00
 
@@ -4287,6 +4365,9 @@ cyclos et 3)cycles
 380.00
 
 (1) et 2)
+
+105.8 Ivresse de 0,35 à 0,39 mg/l et/ou de 0,70 à 0,79
+g/kg (o/oo)
 
 31/2 LCR
 2/1 OCR
@@ -4298,6 +4379,51 @@ cyclos et 3)cycles
 450.00
 
 1) et 2)
+
+-35-
+
+(1 - 2)
+
+150.00
+200.00
+250.00
+
+250.00
+
+322.00
+
+105. Ivresse non qualifiée (si taux accepté et
+reconnu) – interdiction de consommer de
+l'alcool pour chauffeurs professionnels,
+élèves-conducteur,
+accompagnants,
+Bases légales
+moniteurs de conduite et titulaires du permis
+de conduire à l'essai 26)
+Pénalité: art. 91 al 1 LCR*
+Moniteur de conduite ne respectant pas
+l'interdiction de consommer de l'alcool
+
+1)
+
+Véhicules lourds
+(> 3,5t)
+
+Voitures (< 3,5 t)
+2)
+motos (>125 cm3)
+3)
+vhc agricoles
+
+1)
+
+Motocycles
+(50 – 125 cm3)
+
+Motocycles
+(<50 cm3)
+2)
+cyclos et 3)cycles
 
 105.9 Alcoolémie de 0,05 à 0,24 mg/l et/ou de 0,10 à
 0,49 g/kg (o/oo)
@@ -4349,6 +4475,10 @@ g/kg (o/oo)
 
 105.12 Ivresse de 0,35 à 0,39 mg/l et/ou de 0,70 à 0,79
 g/kg (o/oo)
+Conducteur professionnel de transport
+de marchandises ne respectant pas
+l'interdiction de consommer de l'alcool,
+sauf SDR/ADR
 
 31/2 LCR
 2/1 OCR
@@ -4362,55 +4492,6 @@ g/kg (o/oo)
 500.00
 
 --.--
-
-200.00
-
-150.00
-200.00
-250.00
-
-250.00
-
-Moniteur de conduite ne respectant pas
-l'interdiction de consommer de l'alcool
-
--33-
-
-322.00
-105. Ivresse non qualifiée (si taux accepté et
-reconnu) – interdiction de consommer de
-l'alcool pour chauffeurs professionnels,
-élèves-conducteur,
-accompagnants,
-Bases légales
-moniteurs de conduite et titulaires du permis
-de conduire à l'essai 25)
-Pénalité: art. 91 al 1 LCR*
-Conducteur professionnel de transport
-de marchandises ne respectant pas
-l'interdiction de consommer de l'alcool,
-sauf SDR/ADR
-
-1)
-
-Véhicules lourds
-(> 3,5t)
-
-1)
-
-Voitures (< 3,5 t)
-2)
-motos (>125 cm3)
-3)
-vhc agricoles
-
-Motocycles
-(50 – 125 cm3)
-
-Motocycles
-(<50 cm3)
-2)
-cyclos et 3)cycles
 
 105.13 Alcoolémie de 0,05 à 0,24 mg/l et/ou de 0,10 à
 0,49 g/kg (o/oo)
@@ -4439,8 +4520,41 @@ g/kg (o/oo)
 
 --.--
 
-105.15 Ivresse de 0,30 à 0,34 mg/l et/ou de 0,60 à 0,69
-g/kg (o/oo)
+-36-
+
+322.00
+
+105. Ivresse non qualifiée (si taux accepté et
+reconnu) – interdiction de consommer de
+l'alcool pour chauffeurs professionnels,
+élèves-conducteur,
+accompagnants,
+moniteurs de conduite et titulaires du permis
+de conduire à l'essai 26)
+Pénalité: art. 91 al 1 LCR*
+
+1)
+
+1)
+
+Voitures (< 3,5 t)
+2)
+motos (>125 cm3)
+3)
+vhc agricoles
+
+Motocycles
+(50 – 125 cm3)
+
+Motocycles
+(<50 cm3)
+2)
+cyclos et 3)cycles
+
+Bases légales
+
+Véhicules lourds
+(> 3,5t)
 
 2/1 OCR
 
@@ -4523,6 +4637,8 @@ g/kg (o/oo)
 
 --.--
 
+105.15 Ivresse de 0,30 à 0,34 mg/l et/ou de 0,60 à 0,69
+g/kg (o/oo)
 105.16 Ivresse de 0,35 à 0,39 mg/l et/ou de 0,70 à 0,79
 g/kg (o/oo)
 Conducteur professionnel de transport
@@ -4533,9 +4649,10 @@ respectant
 pas
 l'interdiction de consommer de l'alcool
 
--34-
+-37-
 
 322.00
+
 1)
 
 106. Violation des devoirs en cas d’accident
@@ -4543,24 +4660,20 @@ l'interdiction de consommer de l'alcool
 d’absence de lésions corporelles)
 Chapitre abrogé
 
-107. Équipement défectueux du véhicule26)
+107. Équipement défectueux du véhicule27)
 
 Bases légales
 
 Bases légales
-
-Véhicules lourds
-(> 3,5t)
 
 Véhicules lourds
 (> 3,5t)
 
 Voitures (< 3,5 t)
+2)
 motos (>125 cm3)
 3)
 vhc agricoles
-
-2)
 
 1)
 
@@ -4569,7 +4682,11 @@ vhc agricoles
 Motocycles
 (50 – 125 cm3)
 
+Véhicules lourds
+(> 3,5t)
+
 Voitures (< 3,5 t)
+2
 motos (>125 cm3)
 3)
 vhc agricoles
@@ -4588,8 +4705,6 @@ AO 402.1
 200.00
 
 150.00
-
-2
 
 Motocycles
 (<50 cm3)
@@ -4627,7 +4742,7 @@ AO 704
 
 2 - 3)
 
-26)
+27)
 
 c) 3 pneus
 
@@ -4663,6 +4778,10 @@ e) par pneu supplémentaire
 
 --.--
 
+300.00
+
+250.00
+
 107.2 Véhicule dont toutes les roues ne sont pas
 équipées de pneus à clous
 
@@ -4679,11 +4798,15 @@ quadricycles, tricycles, etc.
 
 --.--
 
-300.00
+Teneur selon A du 19 février 2021 (FO 2021 N° 8) avec effet immédiat
 
-250.00
+-38-
+
+1 - 2)
 
 150.00
+
+322.00
 
 107.4 Pneu-s de motocycles, quadricycles légers et
 tricycles, de conceptions différentes (carcasse
@@ -4698,17 +4821,6 @@ constructeur
 
 110.00
 
-1)
-
-Teneur selon A du 19 février 2021 (FO 2021 N° 8) avec effet immédiat
-
--35-
-
-1 - 2)
-
-80.00
-
-322.00
 107.5 Pneu-s de véhicule automobile de conceptions
 différentes (radiaux/diagonaux)
 
@@ -4720,7 +4832,13 @@ différentes (radiaux/diagonaux)
 
 --.--
 
+107.6 Pneu-s dont la toile est abîmée ou apparente
+pour véhicules non soumis au 1,6 mm
+(*)
+Motocycles légers à 3 roues
+
 58/4, 119/1d
+(*)
 138/2 OETV
 
 300.00
@@ -4730,6 +4848,14 @@ différentes (radiaux/diagonaux)
 200.00
 
 --.--
+
+AO 402.1 (*)
+2 - 3)
+AO 704
+
+107.7 Carrosserie ou pare-boue ne recouvrant pas la
+partie supérieure de la roue sur toute la largeur
+de la bande de roulement des pneus
 
 104/1 OETV
 
@@ -4770,13 +4896,6 @@ c) frein à pied + main
 
 --.--
 
-107.6 Pneu-s dont la toile est abîmée ou apparente
-pour véhicules non soumis au 1,6 mm
-(*)
-Motocycles légers à 3 roues
-107.7 Carrosserie ou pare-boue ne recouvrant pas la
-partie supérieure de la roue sur toute la largeur
-de la bande de roulement des pneus
 107.8 Freins défectueux
 a) frein à pied / roue avant pour moto,
 moto. légers, cyclomoteurs et cycles
@@ -4786,17 +4905,20 @@ le numéro d’immatriculation reste identifiable),
 b) Plaques « pas bien lisibles »
 c) Plaques- rendues illisibles
 
-(*)
-
 1)
+
+80.00
+
+--.-1)
+
+65 ou 145
+OETV
 
 45/2 et 3 OETV
 83 OAC
 
-a) 150.00
-b) AO 330
-(60.00)
-c) 97 LCR
+107.10 Équipement et accessoires manquants,
+défectueux ou non conformes:
 
 OETV
 
@@ -4804,38 +4926,26 @@ OETV
 
 109, 110, 180
 
+a) 150.00
+b) AO 330
+(60.00)
+c) 97 LCR
+
 230.00
-
-73/3
-
-150.00
+-39-
 
 a) 150.00
 b) AO 330 (60.00)
 c) 97 LCR
 
-2)
-
-- ampoules / verres des feux peints
-
-AO 402.1 (*)
-AO 704
-
-2 - 3)
-
-65 ou 145
-OETV
-
-107.10 Équipement et accessoires manquants,
-défectueux ou non conformes:
-- catadioptres
-
---.--
+150.00
 
 a) 150.00
 b) AO 330
 (60.00)
 c) 97 LCR
+
+110.00
 
 a)
 b)
@@ -4852,11 +4962,18 @@ AO 330
 97 LCR
 1)
 
-150.00
-
-110.00
-
 80.00
+
+322.00
+
+- catadioptres
+
+73/3
+
+150.00
+2)
+
+- ampoules / verres des feux peints
 
 100.00
 AO 407 ou 507
@@ -4911,13 +5028,8 @@ AO 407 ou 507
 80.00
 
 1) 50.00
-
-- rétroviseur(s)
-
--36-
-
-322.00
 2 ) AO 703.4 – 20.00
+
 - essuie-glace / lave-glace / dégivrage
 
 81, 113
@@ -5031,6 +5143,12 @@ sécurité, appuie-dos et repose-pieds
 
 2) 50.00
 
+- rétroviseur(s)
+
+-40-
+
+322.00
+
 - marchepied - repose-pieds (cond + passager)
 
 146/2, 150/1
@@ -5142,12 +5260,8 @@ chaussée
 
 50.00
 
--37-
-
-322.00
-107.11 Bruit excessif d'un véhicule à moteur selon les
-données de la fiche d'homologation - mesuré au
-moyen d'un sonomètre de précision
+29, 42/1 LCR
+53 OETV
 
 Véhicule
 homologué endessus de 111 dB
@@ -5205,6 +5319,31 @@ e) dès 20 db
 
 300.00
 
+107.11 Bruit excessif d'un véhicule à moteur selon les
+données de la fiche d'homologation - mesuré au
+moyen d'un sonomètre de précision
+
+-41-
+
+Véhicule homologué Véhicule homologué
+entre 71 et 90 dB
+en-dessous de 70 dB
+
+322.00
+
+107.12 Contrôle antipollution (détenteur)
+a) véhicule circulant dont le contrôle n'a
+jamais été effectué
+b) fiche d’entretien échue depuis
+jusqu’à 6 mois
+plus de 6 mois, pas plus de 12 mois
+plus de 12 mois
+Fiche d’entretien – concessionnaire ne
+remettant pas au détenteur la fiche d’entretien
+antipollution
+
+59b OCR
+
 600.00
 
 600.00
@@ -5242,25 +5381,6 @@ AO 501-100.00
 
 --.--
 
-29, 42/1 LCR
-53 OETV
-
-Véhicule homologué Véhicule homologué
-entre 71 et 90 dB
-en-dessous de 70 dB
-
-107.12 Contrôle antipollution (détenteur)
-a) véhicule circulant dont le contrôle n'a
-jamais été effectué
-b) fiche d’entretien échue depuis
-jusqu’à 6 mois
-plus de 6 mois, pas plus de 12 mois
-plus de 12 mois
-Fiche d’entretien – concessionnaire ne
-remettant pas au détenteur la fiche d’entretien
-antipollution
-
-59b OCR
 59b OCR
 
 35/4 OETV
@@ -5326,9 +5446,6 @@ pour de l'éclairage (orange, bleu, etc.)
 
 --.--
 
--38-
-
-322.00
 107.18 Dispositif d’attelage amovible non retiré
 (décision de l’autorité)
 
@@ -5343,18 +5460,16 @@ LCR
 
 --.--
 
+-42-
+
+322.00
+
 107.19 Véhicule présentant des saillies, des arêtes
 vives ou des pointes
 
 67/1
 
 150.00
-
-100.00
-
-80.00
-
---.--
 
 107.20 Ne pas s'assurer que la remorque/semiremorque ne se heurte au véhicule tracteur,
 notamment dans les tournants
@@ -5375,18 +5490,22 @@ véhicule)
 
 300.00
 
-200.00
-
-150.00
-
---.--
-
 107.22 Détenteur - ne pas solliciter un contrôle
 subséquent suite à une modification du
 véhicule
 
 34/2
 219/2 litt. f
+
+80.00
+
+--.--
+
+200.00
+
+150.00
+
+--.--
 
 300.00
 
@@ -5441,6 +5560,7 @@ s’écoulant sur la chaussée
 29, 30/2 LCR
 57/1 OCR
 
+100.00
 200.00
 
 c) chargement de foin ou de paille non bâché
@@ -5459,6 +5579,36 @@ d) chargement de foin ou de paille mal bâché
 
 100.00
 
+-43-
+
+322.00
+
+107.25 Chargement non réglementaire (longueur,
+largeur, hauteur et porte-à-faux, aucune
+tolérance car mesures avec ruban
+métrique)
+a) jusqu'à 50 cm
+
+9, 30/2 LCR
+64, 65, 65a, 66
+et 73/2-3 OCR
+
+b) plus de 50 cm
+107.26 Longueur d’un train routier non réglementaire
+107.27 Longueur d’un
+réglementaire
+
+véhicule
+
+articulé
+
+non
+
+9/1 LCR
+65/1f OCR
+9/1 LCR
+65/1e OCR
+
 300.00
 
 200.00
@@ -5474,35 +5624,6 @@ d) chargement de foin ou de paille mal bâché
 250.00
 
 150.00
-
-107.25 Chargement non réglementaire (longueur,
-largeur, hauteur et porte-à-faux, aucune
-tolérance car mesures avec ruban
-métrique)
-a) jusqu'à 50 cm
-b) plus de 50 cm
-
-9, 30/2 LCR
-64, 65, 65a, 66
-et 73/2-3 OCR
-
--39-
-
-322.00
-107.26 Longueur d’un train routier non réglementaire
-107.27 Longueur d’un
-réglementaire
-
-véhicule
-
-articulé
-
-non
-
-9/1 LCR
-65/1f OCR
-9/1 LCR
-65/1e OCR
 
 300.00
 
@@ -5610,6 +5731,10 @@ avant (buée, givre, neige, boue,…)
 
 --.--
 
+-44-
+
+322.00
+
 107.33 Détenteur incitant à modifier et détenteur ou tiers 177/2-4, 219/1
 modifiant un motocycle léger <50 cm3 (14 litt. b
 OETV
@@ -5641,27 +5766,25 @@ c) de 46 à 60 km/h
 250.00
 
 d) dès 61 km/h
+
+93 al. 1 LCR
+
+dénonciation
+
 107.34 Mise à disposition d'un cyclomoteur alors qu’il
 ne répond pas aux prescriptions, notamment
 au niveau de la vitesse
 
-93 al. 1 LCR
 29, 93/2 LCR
 5/4 OCR
 18b OETV
 
-dénonciation
---.--40-
-
 --.--
 
 --.--
 
-2)
+--.--
 
-80.00
-
-322.00
 107.35 Plaques professionnelles - détenteur et/ou
 conducteur ne veillant pas à ce que le véhicule
 réponde aux prescriptions
@@ -5728,15 +5851,16 @@ OCR
 
 --.--
 
---.--
-
---.--
-
---.--
-
-200.00
-
 b) plus de 1 mètre
+
+-45-
+
+2)
+
+80.00
+
+322.00
+
 107.39 Circuler avec un engin électrique non
 homologué (trottinette, planche à roulettes,
 etc.)
@@ -5744,17 +5868,17 @@ etc.)
 29 LCR, OETV
 et OAC
 
-1)
+--.--
 
-108. Conduite sans être titulaire du permis de Bases légales
-conduire nécessaire
+--.--
+
+--.--
 
 Véhicules lourds
 (> 3,5t)
 
-1)
-
 Voitures (< 3,5 t)
+2)
 motos (>125 cm3)
 3)
 vhc agricoles
@@ -5766,7 +5890,14 @@ Dénonciation
 
 Dénonciation
 
-2)
+1)
+
+108. Conduite sans être titulaire du permis de Bases légales
+conduire nécessaire
+
+200.00
+
+1)
 
 Motocycles
 (<50 cm3)
@@ -5801,15 +5932,23 @@ de mention dans le permis d’élève
 
 108.4 Élève conducteur - non accompagné pour les
 catégories B, C, C1, D et D1, respectivement
+BE, CE, C1E, DE et D1E ou mal accompagné
+(accompagnant n'ayant pas 23 ans révolus –
+permis à l'essai)
 
 15/1 LCR
 (17/2-3 OAC)
 
+108.5 Abrogé par arrêté du 30 décembre 2011
+entré en vigueur le 1er janvier 2012 et se
+référer au chiffre 108.4
+108.6 Accompagnant - ne répondant pas aux
+exigences (23 ans - 3 ans permis – permis
+définitif)
+
+15/1 LCR
+
 3)
-
-Dénonciation
-
--41-
 
 1 et 2)
 
@@ -5831,13 +5970,7 @@ Dénonciation
 
 --.--
 
-322.00
-BE, CE, C1E, DE et D1E ou mal accompagné
-(accompagnant n'ayant pas 23 ans révolus –
-permis à l'essai)
-108.5 Abrogé par arrêté du 30 décembre 2011
-entré en vigueur le 1er janvier 2012 et se
-référer au chiffre 108.4
+Dénonciation
 
 --.--
 
@@ -5854,6 +5987,10 @@ référer au chiffre 108.4
 --.--
 
 --.--
+
+-46-
+
+322.00
 
 108.7 Mettre à disposition un véhicule à un conducteur
 non-titulaire d'un permis de conduire, sous le 95 ch. 1 let. e
@@ -5885,12 +6022,6 @@ Dénonciation
 1-2)
 
 Dénonciation
-
-108.6 Accompagnant - ne répondant pas aux
-exigences (23 ans - 3 ans permis – permis
-définitif)
-
-15/1 LCR
 
 10/2 LCR
 6/1 OAC
@@ -5944,7 +6075,9 @@ les verres de contact prescrits, etc.)
 24d OAC, 31/2
 LCR
 
-200.00
+108.15 Violation d'une interdiction de conduire un cycle
+108.16 Violation d'une interdiction de conduire un
+véhicule à traction animale
 
 2)
 
@@ -5978,22 +6111,11 @@ Dénonciation
 
 200.00
 
-50.00
+200.00
 
 50.00
 
-3)
-
-1)
-
-100.00
-
-108.12 Abrogé
-
--42-
-
-322.00
-108.15 Violation d'une interdiction de conduire un cycle
+50.00
 
 95 ch. 4 LCR
 
@@ -6004,9 +6126,6 @@ Dénonciation
 --.--
 
 3)
-
-108.16 Violation d'une interdiction de conduire un
-véhicule à traction animale
 
 21/2 et
 95 ch. 4 LCR
@@ -6019,6 +6138,20 @@ véhicule à traction animale
 
 200.00
 
+3)
+
+1)
+
+100.00
+
+108.12 Abrogé
+
+-47-
+
+200.00
+
+322.00
+
 108.17 Absence de l’inscription, transports
 professionnels de personnes, autorisation de
 conduire un trolleybus, d’utiliser le signe
@@ -6027,24 +6160,23 @@ distinctif « Médecin/urgence »
 24c et 143, ch.
 3 OAC
 
-80.00
-
-80.00
-
---.--
-
---.--
-
 1)
+
+80.00
+
+80.00
+
+--.--
 
 1)
 
 Voitures (< 3,5 t)
+2)
 motos (>125 cm3)
 3)
 vhc agricoles
 
-200.00
+--.--
 
 1)
 
@@ -6055,7 +6187,7 @@ cyclos et 3)cycles
 
 109. Conduite sans immatriculation ou en violation
 des conditions ou restrictions prévues par le permis
-de circulation27)
+de circulation28)
 Pénalité art. 96 LCR
 
 Bases légales
@@ -6117,9 +6249,7 @@ OCR
 
 --.--
 
-27)
-
-2)
+28)
 
 Véhicules lourds
 (> 3,5t)
@@ -6138,7 +6268,7 @@ AO 700.ss
 
 Teneur selon A du 19 février 2021 (FO 2021 N° 8) avec effet immédiat et directive du 16 février 2022 (FO 2022 N° 8) avec effet immédiat
 
--43-
+-48-
 
 100.00
 AO 701.ss
@@ -6146,6 +6276,7 @@ AO 701.ss
 2 - 3)
 
 322.00
+
 1)
 
 Voitures (< 3,5 t)
@@ -6163,7 +6294,7 @@ cyclos et 3)cycles
 
 109. Conduite sans immatriculation ou en violation
 des conditions ou restrictions prévues par le permis
-de circulation27)
+de circulation28)
 Pénalité art. 96 LCR
 
 Bases légales
@@ -6274,6 +6405,45 @@ plus de 15 % - jusqu'à 25 %
 
 --.--
 
+-49-
+
+Motocycles
+(50 – 125 cm3)
+
+20.00
+
+20.00
+
+322.00
+
+1)
+
+109. Conduite sans immatriculation ou en violation
+des conditions ou restrictions prévues par le permis
+de circulation28)
+Pénalité art. 96 LCR
+
+Bases légales
+
+Véhicules lourds
+(> 3,5t)
+
+Voitures (< 3,5 t)
+2)
+motos (>125 cm3)
+3)
+vhc agricoles
+
+1)
+
+Motocycles
+(50 – 125 cm3)
+
+Motocycles
+(<50 cm3)
+2)
+cyclos et 3)cycles
+
 plus de 25 % - jusqu'à 35 %
 
 --.--
@@ -6294,74 +6464,34 @@ dénonciation
 
 --.--
 
--44-
-
-Motocycles
-(50 – 125 cm3)
-
-20.00
-
-20.00
-
-322.00
-1)
-
-109. Conduite sans immatriculation ou en violation
-des conditions ou restrictions prévues par le permis
-de circulation27)
-Pénalité art. 96 LCR
-
-109.10 Surcharges des véhicules et ensembles de
-véhicules dont le poids total excède 3,5 t (après
-déduction marge de sécurité de 3 %)
-
-Voitures (< 3,5 t)
-motos (>125 cm3)
-3)
-vhc agricoles
-
-1)
-
-2)
-
-Bases légales
-
-Véhicules lourds
-(> 3,5t)
-
-Motocycles
-(50 – 125 cm3)
-
-Motocycles
-(<50 cm3)
-2)
-cyclos et 3)cycles
-
-9, 30/2 LCR
-67/1-3 OCR
-
 Jusqu’à 100 kg
 
 AO 300.1a
+
+--.--
+
+--.--
+
+--.--
 
 plus de 100 kg, jusqu'à 5 %, mais pas plus
 
 AO 300.1c
 
+--.--
+
+--.--
+
+--.--
+
+109.10 Surcharges des véhicules et ensembles de
+véhicules dont le poids total excède 3,5 t (après
+déduction marge de sécurité de 3 %)
+
+9, 30/2 LCR
+67/1-3 OCR
+
 de 1000 kg
-
---.--
-
---.--
-
---.--
-
---.--
-
---.--
-
---.--
-
 plus de 1000 kg mais moins de 5 %
 
 300.00
@@ -6400,22 +6530,6 @@ dénonciation
 
 --.--
 
-AO 300.2a
-
-AO 300.2a
-
---.--
-
---.--
-
---.--
-
---.--
-
---.--
-
---.--
-
 plus de 25 %
 109.11 Surcharges par essieu lorsque le poids
 autorisé du véhicule ou de l''ensemble n'est
@@ -6425,7 +6539,26 @@ sécurité de 3 %)
 9, 30/2 LCR
 67/2-3 OCR
 
+-50-
+
+322.00
+
+1)
+
+109. Conduite sans immatriculation ou en violation
+des conditions ou restrictions prévues par le permis
+de circulation28)
+Pénalité art. 96 LCR
+
+Bases légales
+
 Jusqu’à 100 kg
+
+Véhicules lourds
+(> 3,5t)
+
+AO 300.2a
+
 Plus de 100 kg, mais max.200 kg (véhicule dont le poids total
 n'excède pas 3500 kg)
 
@@ -6436,30 +6569,13 @@ n'excède pas 3500 kg)
 
 --.--
 
--45-
-
-200.00
-400.00
-
-322.00
-1)
-
-109. Conduite sans immatriculation ou en violation
-des conditions ou restrictions prévues par le permis
-de circulation27)
-Pénalité art. 96 LCR
-
-Bases légales
-
 Plus de 300 kg (véhicule dont le poids total n'excède pas 3500
 kg)
-Plus de 100 kg, mais max. 2 % (véhicules dont le poids total
-excède 3500 kg)
-
-Véhicules lourds
-(> 3,5t)
 
 --.--
+
+Plus de 100 kg, mais max. 2 % (véhicules dont le poids total
+excède 3500 kg)
 
 Voitures (< 3,5 t)
 2)
@@ -6467,6 +6583,9 @@ motos (>125 cm3)
 3)
 vhc agricoles
 
+AO 300.2a
+200.00
+400.00
 dénonciation
 
 1)
@@ -6478,6 +6597,18 @@ Motocycles
 (<50 cm3)
 2)
 cyclos et 3)cycles
+
+--.--
+
+--.--
+
+--.--
+
+--.--
+
+--.--
+
+--.--
 
 --.--
 
@@ -6519,6 +6650,48 @@ dénonciation
 
 --.--
 
+Plus de 6 %
+
+-51-
+
+322.00
+
+1)
+
+109. Conduite sans immatriculation ou en violation
+des conditions ou restrictions prévues par le permis
+de circulation28)
+Pénalité art. 96 LCR
+
+109.12 Surcharges par essieu lorsque le poids
+autorisé du véhicule et de l'ensemble est
+respecté (après déduction de la marge de
+sécurité de 3 %)
+
+Bases légales
+
+Véhicules lourds
+(> 3,5t)
+
+Voitures (< 3,5 t)
+2)
+motos (>125 cm3)
+3)
+vhc agricoles
+
+1)
+
+Motocycles
+(50 – 125 cm3)
+
+Motocycles
+(<50 cm3)
+2)
+cyclos et 3)cycles
+
+9, 30/2 LCR
+67/2-3 OCR
+
 de plus de 2 %, mais de 5 % au maximum
 
 AO 300.3a
@@ -6539,20 +6712,11 @@ AO 300.3b
 
 --.--
 
-Plus de 6 %
-109.12 Surcharges par essieu lorsque le poids
-autorisé du véhicule et de l'ensemble est
-respecté (après déduction de la marge de
-sécurité de 3 %)
-
 109.13 Surcharge – poids effectif sur le timon ou le
 dispositif d’attelage dépassant la charge
 inscrite dans le permis de circulation (sans
 accident) (après déduction de la marge de
 sécurité de 3 %)
-
-9, 30/2 LCR
-67/2-3 OCR
 
 30/2 LCR
 91/6 OETV
@@ -6593,38 +6757,6 @@ Plus de 15% - jusqu’à 25%
 
 --.--
 
--46-
-
-322.00
-1)
-
-109. Conduite sans immatriculation ou en violation
-des conditions ou restrictions prévues par le permis
-de circulation27)
-Pénalité art. 96 LCR
-
-Voitures (< 3,5 t)
-motos (>125 cm3)
-3)
-vhc agricoles
-
-1)
-
-2)
-
-Bases légales
-
-Véhicules lourds
-(> 3,5t)
-
-Motocycles
-(50 – 125 cm3)
-
-Motocycles
-(<50 cm3)
-2)
-cyclos et 3)cycles
-
 Plus de 25% - jusqu’à 35%
 
 800.00
@@ -6649,13 +6781,9 @@ plus de 35 %
 
 --.--
 
-Voitures (< 3,5 t)
-motos (>125 cm3)
-3)
-vhc agricoles
+-52-
 
-Motocycles
-(50 – 125 cm3)
+322.00
 
 1)
 
@@ -6666,6 +6794,15 @@ légales
 
 Véhicules lourds
 (> 3,5t)
+
+Voitures (< 3,5 t)
+2)
+motos (>125 cm3)
+3)
+vhc agricoles
+
+Motocycles
+(50 – 125 cm3)
 
 110.1 Ne pas restituer à temps à l’autorité les plaques de
 contrôle correspondant à un permis à court terme
@@ -6721,8 +6858,6 @@ documents exigés
 
 110. Usage abusif de permis et de plaques
 
-2)
-
 Motocycles
 (<50 cm3)
 2)
@@ -6762,31 +6897,6 @@ OAV
 
 1)
 
--47-
-
-130.00
-100.00
-
-322.00
-1)
-
-1)
-
-Bases
-légales
-
-Véhicules lourds
-(> 3,5t)
-
-Voitures (< 3,5 t)
-2)
-motos (>125 cm3)
-3)
-vhc agricoles
-
-Motocycles
-(50 – 125 cm3)
-
 24/3-4
 OAV
 
@@ -6823,12 +6933,6 @@ non autorisée et/ou détenteur tolérant un tel usage
 
 1)
 
-111. Signaux et marques
-
-Bases
-légales
-
-110. Usage abusif de permis et de plaques
 110.7 Courses non autorisées
 professionnelles
 
@@ -6838,10 +6942,21 @@ des
 
 plaques
 
-Motocycles
-(<50 cm3)
-2)
-cyclos et 3) cycles
+-53-
+
+130.00
+100.00
+80.00
+40.00
+
+100.00
+
+322.00
+
+111. Signaux et marques
+
+Bases
+légales
 
 Pénalité: art. 98 LCR
 111.1 Signalisation déplacée, enlevée, rendue illisible ou
@@ -6871,9 +6986,10 @@ légales
 Pénalité: art. 114/1 litt. a OSR
 112.1 Réclame routière placée contrairement
 prescriptions et sans autorisation
-112a Autres infractions
 
 aux
+
+112a Autres infractions
 
 6/1 LCR
 95ss, 100
@@ -6884,29 +7000,21 @@ OSR
 Bases
 légales
 
--48-
-
-80.00
-40.00
-
-100.00
-
-322.00
-111. Signaux et marques
-
-Bases
-légales
-
 Pénalité: art. 96 OCR
 112a. Personne exécutant des travaux sur la chaussée ou
 1 aux abords de celle-ci sans porter de vêtements
 fluorescents et rétroréfléchissants
-113. Autres infractions
-Pénalité art. 99 LCR
 
 48/3 OCR
 
 200.00
+
+-54-
+
+322.00
+
+113. Autres infractions
+Pénalité art. 99 LCR
 
 Bases légales
 
@@ -7025,9 +7133,10 @@ des cas graves)
 
 113a.5
 
--49-
+-55-
 
 322.00
+
 Bases légales
 
 Véhicules lourds
@@ -7145,6 +7254,13 @@ conduire
 
 600.00
 
+Circuler depuis plus d'un an avec des
+plaques étrangères, le véhicule devant
+alors être immatriculé en Suisse
+
+115/1 litt. a, 147
+OAC
+
 113. Autres infractions
 Pénalité art. 99 LCR
 113a.6
@@ -7170,10 +7286,6 @@ Refus de présenter les permis ou
 autorisations nécessaires, dans la circulation
 publique ou hors de la circulation publique
 
-Circuler depuis plus d'un an avec des
-plaques étrangères, le véhicule devant
-alors être immatriculé en Suisse
-
 1)
 
 Motocycles
@@ -7183,6 +7295,18 @@ cyclos et 3) cycles
 
 1)
 
+1)
+
+450.00
+
+-56-
+
+300.00
+
+230.00
+
+2)
+
 150.00
 50.00
 
@@ -7190,36 +7314,11 @@ cyclos et 3) cycles
 
 400.00
 
-1)
-
-115/1 litt. a, 147
-OAC
-
-2)
-
-450.00
-
-300.00
-
-113c. Ordonnance réglant l'admission des conducteurs au transport de personnes et de marchandises par route
-(OACP)
-Pénalités art. 25 OACP
-113c.1 Conducteur et/ou employeur : transport de personnes sans être titulaire du certificat de capacité (véhicules
-cat. D ou D1)
--50-
-
-230.00
-
-Bases légales
-2/1 OACP
-
 100.00
 AO 700.4
 
-Tarif
-500.00
-
 322.00
+
 113. Autres infractions
 Pénalité art. 99 LCR
 
@@ -7231,25 +7330,39 @@ Véhicules lourds
 1)
 
 Voitures (< 3,5 t)
+2)
 motos (>125 cm3)
 3)
 vhc agricoles
 
-2)
+113c. Ordonnance réglant l'admission des conducteurs au transport de personnes et de marchandises par route
+(OACP)
+Pénalités art. 25 OACP
+113c.1 Conducteur et/ou employeur : transport de personnes sans être titulaire du certificat de capacité (véhicules
+cat. D ou D1)
+113c.2 Conducteur et/ou employeur : certificat de capacité pour le transport de personnes échu (véhicules cat. D ou
+D1)
+
+1)
 
 Motocycles
 (50 – 125 cm3)
-
-1)
 
 Motocycles
 (<50 cm3)
 2)
 cyclos et 3)cycles
 
-113c.2 Conducteur et/ou employeur : certificat de capacité pour le transport de personnes échu (véhicules cat. D ou
+Bases légales
+
+Tarif
+
 2/1 OACP
-D1)
+
+500.00
+
+2/1 OACP
+
 a) moins d’une année
 b) plus d'une année
 113c.3 Conducteur et/ou employeur : transport de marchandises sans être titulaire du certificat de capacité (véhicules
@@ -7273,63 +7386,83 @@ entreprise établie en Suisse
 
 Ordonnances sur la durée du travail et du repos des conducteurs professionnels de véhicules automobiles OTR 1 et de véhicules légers affectés au
 transport de personnes et de voitures de tourisme lourdes OTR 2
-114. Infractions28)
-Pénalités: 21 OTR 1 - 28 OTR 2
-114.1 Manipulation incorrecte du tachygraphe - contrôle de l’activité rendu difficile
-- infraction unique
-- infractions répétées
+
+-57-
+
+322.00
+
+114. Infractions29)
+Pénalités: 21 OTR 1 - 28 OTR 2 – 96 OCR
 
 Bases légales
 
 Tarifs
 
-13 litt. a, 14/1-2 OTR 1
+13, 14/1-2 OTR 1
 14a, 15/1 OTR 2
-3/4 et 96 OCR
+3/4 OCR
 
 150.00
 300.00
+
+114.3 Tachygraphe analogique - défaut du diagramme d’activité sur le disque
+d’enregistrement ou sur une feuille ad hoc, en cas de panne ou d’éloignement
 
 13, litt. a, 14a/2-3 OTR 1
 14, 18/4-5 OTR 2
 
 150.00
 
-114.2 Abrogé
-114.3 Tachygraphe analogique - défaut du diagramme d’activité sur le disque
-d’enregistrement ou sur une feuille ad hoc, en cas de panne ou d’éloignement
-
-28)
-
-Teneur selon A du 19 février 2021 (FO 2021 N° 8) avec effet immédiat et directive du 16 février 2022 (FO 2022 N° 8) avec effet immédiat
-
--51-
-
-322.00
 114.4 Tachygraphe numérique - défaut de diagramme d’activité, au verso de la bande
 imprimante ou sur la feuille ad hoc, en cas de panne ou d’éloignement
 
-13, litt. a, 14b/3-4 OTR 1
+13, litt. b, 14b/3- 4 OTR 1
 14, 18/4-5 OTR 2
+
+114.1 Manipulation incorrecte du tachygraphe - contrôle de l’activité rendu difficile
+- infraction unique
+- infractions répétées
+114.2 Abrogé
 
 150.00
 
 114.5 Tachygraphe analogique - défaut de disque dans l’appareil
 
-13, litt. a, 14/1 OTR 1
+13, litt. a, 14/1-2 OTR 1
 15/1 OTR 2
-3/4 litt. a et 96 OCR
-
-300.00
-
-114.6 Abrogé
+3/4 litt. a OCR
+3, 14, 14b/2, 14c/2 OTR 1
+114.6 Tachygraphe numérique – conduire sans avoir introduit la carte de
+conducteur dans le tachygraphe
+3/4b OCR
+114.6a Tachygraphe numérique – conduire sans être détenteur d’une carte de 3, 13a/1, 2, 13b, 14 OTR 1
+conducteur
+3/4b OCR
 114.7 Durée journalière de conduite dépassée - infraction unique
 - jusqu'à 1 heure
 - plus d'une heure mais pas plus de 2 heures
 - plus de 2 heures
 
+29)
+
 5/1 OTR 1
 7/1 OTR 2
+
+300.00
+
+800.00
+1’000.00
+
+150.00
+250.00
+500.00
+
+Teneur selon A du 19 février 2021 (FO 2021 N° 8) avec effet immédiat, directive du 16 février 2022 (FO 2022 N° 8) avec effet immédiat et directive du 25 mai 2023 (FO 2023 N°
+22) avec effet immédiat
+
+-58-
+
+322.00
 
 114.8 Durée journalière de conduite dépassée à plusieurs reprises
 - jusqu'à 1 heure
@@ -7362,9 +7495,6 @@ imprimante ou sur la feuille ad hoc, en cas de panne ou d’éloignement
 
 - infractions répétées
 
-150.00
-250.00
-500.00
 300.00
 500.00
 1000.00
@@ -7383,27 +7513,35 @@ infractions répétées
 
 11b/1 OTR 1
 
--52-
+114.14 Repos journalier normal - non-respect de la durée - infraction unique
+- jusqu'à 1 heure
+- plus d'une heure mais pas plus de 2 heures
+- plus de 2 heures
+
+9/1-2 OTR 1
+9/1-2 OTR 2
+
+114.15 Repos journalier normal - non-respect de la durée - infractions répétées
+- jusqu'à 1 heure
+- plus d'une heure mais pas plus de 2 heures
+- plus de 2 heures
+
+9/1-2 OTR 1
+9/1-2 OTR 2
+
+-59-
 
 150.00
 300.00
 
+150.00
+250.00
+500.00
+300.00
+500.00
+1000.00
+
 322.00
-114.14 Repos journalier - non-respect de la durée - infraction unique
-- jusqu'à 1 heure
-- plus d'une heure mais pas plus de 2 heures
-- plus de 2 heures
-
-9/1-2 OTR 1
-9/1-2 OTR 2
-
-114.15 Repos journalier - non-respect de la durée - infractions répétées
-- jusqu'à 1 heure
-- plus d'une heure mais pas plus de 2 heures
-- plus de 2 heures
-
-9/1-2 OTR 1
-9/1-2 OTR 2
 
 114.16 Repos journalier - non-respect de la durée - équipage - infraction unique - par
 chauffeur
@@ -7427,7 +7565,7 @@ chauffeur
 - plus de 2 heures
 
 9/3 OTR 1
-9/1-2 OTR 2
+9/1 OTR 2
 
 114.19 Repos journalier diminué, insuffisant - infractions répétées
 - jusqu'à 1 heure
@@ -7435,13 +7573,21 @@ chauffeur
 - plus de 2 heures
 
 9/3 OTR 1
-9/1-2 OTR 2
+9/1 OTR 2
 
-114.20 Repos hebdomadaire – non-respect de la durée
+114.20 Repos hebdomadaire normal – non-respect de la durée
 – infraction unique
 
-11/1-3-5 OTR 1
+11/1-5 OTR 1
 11/1 OTR 2
+
+150.00
+250.00
+500.00
+
+300.00
+500.00
+1'000.00
 
 – infractions répétées
 
@@ -7450,36 +7596,21 @@ chauffeur
 500.00
 300.00
 500.00
-1000.00
-
-150.00
-250.00
-500.00
-
-300.00
-500.00
-1'000.00
-150.00
-250.00
-500.00
-300.00
-500.00
 1'000.00
 150.00
 300.00
 
--53-
-
-322.00
-114.21 Repos hebdomadaire – non-respect du repos après six périodes de 24 heures
+114.21 Repos hebdomadaire normal – non-respect du repos après six périodes de 24 heures
 - infraction unique
+- infractions répétées
 
 11/3 OTR 1
 300.00
-
-- infractions répétées
-
 600.00
+
+-60-
+
+322.00
 
 114.22 Repos journalier réduit – non-respect du nombre de repos réduits autorisés
 - infraction unique
@@ -7518,50 +7649,33 @@ de 24h consécutifs au moins, en l’espace de 2 semaines
 150.00
 300.00
 
+114.24 Non-respect de la durée de la pause relative au travail:
+- infraction unique
+- infractions répétées
+
 150.00
 300.00
 150.00
 300.00
 8/1-2 OTR 1
 8/1 OTR 2
-
-114.24 Non-respect de la durée de la pause relative au travail:
-- infraction unique
-- infractions répétées
-
 8/3 OTR 1
-8/2-4 OTR"
+8/2-4 OTR 2
 
-114.25 Non-respect des pauses lorsque la durée du travail quotidien est égale ou inférieure à 7
-heures
-- infraction unique
-- infractions répétées
+114.25 Abrogé
 
-8/3a OTR2
+114.26 Abrogé
 
--54-
+-61-
 
 200.00
 300.00
 150.00
 300.00
-150.00
-300.00
 
 322.00
-114.26 Non-respect des pauses lorsque la durée du travail quotidien est supérieure à 7 heures
-mais n'excède pas 9 heures
-- infraction unique
-- infractions répétées
 
-8/3b OTR2
-
-114.27 Non-respect des pauses lorsque la durée du travail quotidien est supérieure à 9 heures
-- infraction unique
-- infractions répétées
-
-8/3c OTR2
-
+114.27 Abrogé
 114.28 Non-respect de la répartition des pauses de travail, dépassement de 5 h 30 de travail
 - infraction unique
 - infractions répétées
@@ -7604,11 +7718,6 @@ conducteur
 14a/4 OTR 1
 16/2 OTR 2
 
-200.00
-350.00
-
-350.00
-400.00
 350.00
 500.00
 
@@ -7632,17 +7741,21 @@ protégé de manière adéquate
 
 14b/7 OTR 1
 
--55-
-
-100.00
-100.00
-
-322.00
 114.37 Tachygraphe numérique - saisie de données mensongères ou incomplètes
 - infraction volontaire unique
 - infractions volontaires répétées
 
 14b/5 OTR 1
+
+-62-
+
+100.00
+100.00
+
+300.00
+500.00
+
+322.00
 
 114.38 Tachygraphe numérique – non-respect de la procédure lorsque la carte est
 endommagée, défectueuse, a été volée ou pas en possession du conducteur
@@ -7679,12 +7792,10 @@ conducteur
 14b/8 OTR 1
 
 114.43 Employeur et/ou conducteur - refusant de présenter les moyens de contrôle
-114.44 Employeur - tolérant qu'un apprenti ne respecte pas la durée du travail, de la conduite
-ou du repos
+114.44 Employeur - ne permettant pas à un apprenti (moins de 18 ans révolus) de respecter
+l’horaire, la durée du travail, de la conduite et du repos hors dérogations
 - infraction unique
 
-300.00
-500.00
 150.00
 
 100.00
@@ -7702,10 +7813,7 @@ ou du repos
 
 600.00
 
-114.45 Employeur - faisant travailler son apprenti entre 22h00 et 05h00
-
-19/1 OTR 1
-
+114.45 Abrogé
 114.46 Employeur - ne pas avoir demandé à temps au chauffeur salarié les moyens de
 contrôle
 
@@ -7717,34 +7825,35 @@ numérique
 
 16a OTR 1
 
-114.48 Employeur ne tenant pas le registre patronal
+-63-
 
-16 OTR 1
-21 OTR 2
--56-
-
-200.00
 150.00
 
 500.00
 
+322.00
+
+114.48 Employeur ne tenant pas le registre patronal
+
+114.49 Employeur/conducteur - Utiliser ou mettre à disposition une carte tachygraphe
+qui ne lui est pas destinée
+
+16 OTR 1
+21 OTR 2
+
 500.00
 
-322.00
-114.49 Employeur/conducteur - Utiliser une carte tachygraphe conducteur qui ne lui est
-pas destinée
-
 13b/4 OTR 1
 
-114.50 Employeur/conducteur - Mise à disposition d’une carte tachygraphe conducteur
-à un tiers
-
-13b/4 OTR 1
-
-114.51 Employeur incitant son employé à enfreindre les dispositions de l'OTR1
+500.00
 
 17/2 OTR 1
 22/2 OTR 2
+
+500.00
+
+114.50 Abrogé
+114.51 Employeur incitant son employé à enfreindre les dispositions de l'OTR1
 
 115. Libellé de l’infraction - SDR / ADR
 115.1 Ne pas être au bénéfice du certificat ADR/SDR
@@ -7758,18 +7867,6 @@ pas destinée
 chauffeur
 115.8 Consignes écrites pas conformes
 a) pas dans la langue du chauffeur
-b)
-
-périmées ou incomplètes
-
-115.9 Consignes écrites ne se trouvant pas à portée
-de main
-
-500.00
-
-500.00
-
-500.00
 
 Bases légales
 
@@ -7804,33 +7901,15 @@ expéditeur 3
 
 140.00
 
-140.00
-
-140.00
-
-140.00
-
-140.00
-
---.--
-
---.--
-
 2. 4/1, 9, 21b SDR
 1. 4/1, 10/1, 21c SDR
 2. 4/1, 9, 21b SDR
 3. 4/1, 7/1, 19c SDR
-1. 4/1, 10/1, 21c SDR
-2. 4/1, 9, 21b SDR
-3. 4/1, 7/1, 19c SDR
-1. 4/1, 21c SDR
-
--57-
+-64-
 
 322.00
-115. Libellé de l’infraction - SDR / ADR
 
-Bases légales
+115. Libellé de l’infraction - SDR / ADR
 
 Chauffeur
 manipulateur 1
@@ -7840,6 +7919,18 @@ transporteur 2
 
 Fabricant
 expéditeur 3
+
+140.00
+
+140.00
+
+140.00
+
+140.00
+
+--.--
+
+--.--
 
 1. 4/1, 10/1, 21c SDR
 2. 4/1, 9, 21b SDR
@@ -7898,6 +7989,61 @@ AO 408
 1. 4/1, 21a SDR
 2. 4/1, 21a SDR
 3. 4/1, 7/1, 19b SDR
+
+AO 408
+
+40.00
+
+40.00
+
+AO 408
+
+40.00
+
+40.00
+
+b)
+
+périmées ou incomplètes
+
+115.9 Consignes écrites ne se trouvant pas à portée
+de main
+115.10 Ne pas avoir pris connaissance des consignes
+écrites avant le départ (chauffeur et membre
+d'équipage)
+
+Bases légales
+1. 4/1, 10/1, 21c SDR
+2. 4/1, 9, 21b SDR
+3. 4/1, 7/1, 19c SDR
+1. 4/1, 21c SDR
+
+115.11 Abrogé
+
+115.16 Absence d'une paire de gants de protection par
+membre d'équipage
+
+-65-
+
+322.00
+
+115. Libellé de l’infraction - SDR / ADR
+115.17 Absence de l'équipement des yeux (lunettes de
+protection) par membre d'équipage
+115.18 Absence d'une pelle
+
+115.19 Absence d'une protection de plaque d'égouts
+
+115.20 Absence d'un réservoir collecteur
+
+115.21 Ne pas être porteur de certificat ADR/SDR
+115.22 Ne pas être porteur du document de transport
+115.23 Ne pas être porteur des consignes écrites
+115.24 Ne pas enlever ou masquer les panneaux de
+danger du véhicule
+115.25 Abrogé
+
+Bases légales
 1. 4/1, 21a SDR
 2. 4/1, 21a SDR
 3. 4/1, 7/1, 19b SDR
@@ -7909,76 +8055,17 @@ AO 408
 3. 4/1, 7/1, 19b, SDR
 1. 4/1, 21a SDR
 2. 4/1, 21a SDR
-
-AO 408
-
-40.00
-
-40.00
-
-AO 408
-
-40.00
-
-40.00
-
-AO 408
-
-40.00
-
-40.00
-
-AO 408
-
-40.00
-
-40.00
-
-AO 408
-
-40.00
-
-40.00
-
-AO 408
-
-40.00
-
-40.00
-
-115.10 Ne pas avoir pris connaissance des consignes
-écrites avant le départ (chauffeur et membre
-d'équipage)
-115.11 Abrogé
-
-115.16 Absence d'une paire de gants de protection par
-membre d'équipage
-115.17 Absence de l'équipement des yeux (lunettes de
-protection) par membre d'équipage
-115.18 Absence d'une pelle
-
-115.19 Absence d'une protection de plaque d'égouts
-
-115.20 Absence d'un réservoir collecteur
-
--58-
-
-322.00
-115. Libellé de l’infraction - SDR / ADR
-
-115.21 Ne pas être porteur de certificat ADR/SDR
-115.22 Ne pas être porteur du document de transport
-115.23 Ne pas être porteur des consignes écrites
-115.24 Ne pas enlever ou masquer les panneaux de
-danger du véhicule
-115.25 Abrogé
-
-Bases légales
 3. 4/1, 7/1, 19b SDR
 1. 21 c SDR
 1. 21 c SDR
 1. 4/1, 21 c SDR
 1. 21 d SDR
+
+115.26 Abrogé
+115.27 Abrogé
+115.28 Abrogé
+
+-66-
 
 Chauffeur
 manipulateur 1
@@ -7989,6 +8076,30 @@ transporteur 2
 Fabricant
 expéditeur 3
 
+AO 408
+
+40.00
+
+40.00
+
+AO 408
+
+40.00
+
+40.00
+
+AO 408
+
+40.00
+
+40.00
+
+AO 408
+
+40.00
+
+40.00
+
 AO 104.1 – 20.00
 AO 104.2 – 140.00
 AO 104.3 – 40.00
@@ -7997,6 +8108,19 @@ AO 105 – 60.00
 --.---.---.---.--
 
 --.---.---.---.--
+
+322.00
+
+115. Libellé de l’infraction - SDR / ADR
+
+Chauffeur
+manipulateur 1
+
+Détenteur
+transporteur 2
+
+Fabricant
+expéditeur 3
 
 250.00
 
@@ -8016,15 +8140,44 @@ AO 105 – 60.00
 
 --.--
 
+1. 4/1, 11, 20b SDR
+
 300.00
 
 --.--
 
 --.--
 
-115.26 Abrogé
-115.27 Abrogé
-115.28 Abrogé
+115.38 Abrogé
+115.39 Mise à terre pas effectuée lors de la
+manutention de marchandises ayant un point
+éclair inférieur à 61 C°
+
+1. 4/1, 11, 20a SDR
+2. 4/1, 11, 20a SDR
+3. 4/1, 11, 20a SDR
+
+300.00
+
+300.00
+
+300.00
+
+115.40 Abrogé
+115.41 Ne pas respecter l’interdiction de fumer lors de
+la manutention (chauffeur et membre
+d'équipage) et personne l’ayant toléré
+
+1. 4/1, 11, 21c SDR
+2. 4/1, 11, 20a SDR
+3. 4/1, 11, 20a SDR
+
+500.00
+
+500.00
+
+500.00
+
 115.29 Abrogé
 115.30 Panneau
 orange
@@ -8044,6 +8197,7 @@ véhicule ou des colis
 chargement
 115.37 Bac de rétention de la citerne sale
 
+Bases légales
 1. 4/1, 21d SDR
 2. 4/1, 21d SDR
 3. 4/1, 7/1 SDR
@@ -8052,20 +8206,11 @@ chargement
 
 1. 11, 20a SDR
 
-1. 4/1, 11, 20b SDR
-
--59-
+-67-
 
 322.00
+
 115. Libellé de l’infraction - SDR / ADR
-115.38 Abrogé
-115.39 Mise à terre pas effectuée lors de la
-manutention de marchandises ayant un point
-éclair inférieur à 61 C°
-115.40 Abrogé
-115.41 Ne pas respecter l’interdiction de fumer lors de
-la manutention (chauffeur et membre
-d'équipage) et personne l’ayant toléré
 115.42 Ne pas respecter l’interdiction de transport de
 passager-s
 115.43 Circuler sur la voie de gauche dans un tunnel
@@ -8088,6 +8233,29 @@ inscription,
 marquage, etc.
 
 Bases légales
+1. 4/1, 21c SDR
+2. 4/1, 21b SDR
+3. 4/1, 7/1, 19b, SDR
+1. 4/1, 13/3, 21c SDR
+1. 27/1, 90, ch. 1 LCR, 19/1g
+(signal 2.10.1) OSR, 13/2,
+21c SDR
+2. 13/2, 21b SDR
+3. 13/2, 19b SDR
+1. 27/1, 90/1 LCR, 19/1h
+(signal 2.11) OSR, 13/2,
+21c SDR
+2. 13/2, 21b SDR
+3. 13/2, 19b, SDR
+
+1. 4/1, 21a SDR
+2. 4/1, 19b, 21a SDR
+3. 4/1, 7/1, 19b, 21a SDR
+1. 4/1, 21a SDR
+2. 4/1, 21a SDR
+3. 4/1, 7/1, 19b SDR
+
+-68-
 
 Chauffeur
 manipulateur 1
@@ -8097,22 +8265,6 @@ transporteur 2
 
 Fabricant
 expéditeur 3
-
-1. 4/1, 11, 20a SDR
-2. 4/1, 11, 20a SDR
-3. 4/1, 11, 20a SDR
-
-300.00
-
-300.00
-
-300.00
-
-500.00
-
-500.00
-
-500.00
 
 200.00
 
@@ -8150,32 +8302,8 @@ expéditeur 3
 
 150.00
 
-1. 4/1, 11, 21c SDR
-2. 4/1, 11, 20a SDR
-3. 4/1, 11, 20a SDR
-1. 4/1, 21c SDR
-2. 4/1, 21b SDR
-3. 4/1, 7/1, 19b, SDR
-1. 4/1, 13/3, 21c SDR
-1. 27/1, 90, ch. 1 LCR, 19/1g
-(signal 2.10.1) OSR, 13/2,
-21c SDR
-2. 13/2, 21b SDR
-3. 13/2, 19b SDR
-1. 27/1, 90/1 LCR, 19/1h
-(signal 2.11) OSR, 13/2,
-21c SDR
-2. 13/2, 21b SDR
-3. 13/2, 19b, SDR
-
-1. 4/1, 21a SDR
-2. 4/1, 19b, 21a SDR
-3. 4/1, 7/1, 19b, 21a SDR
-1. 4/1, 21a SDR
-2. 4/1, 21a SDR
--60-
-
 322.00
+
 115. Libellé de l’infraction - SDR / ADR
 
 Bases légales
@@ -8213,7 +8341,6 @@ AO 408
 
 40.00
 
-3. 4/1, 7/1, 19b SDR
 115.49 Abrogé
 115.50 Abrogé
 115.51 Absence de 2 signaux d'avertissement
@@ -8239,10 +8366,6 @@ pour chaque membre de l'équipage
 2. 4/1, 21a SDR
 3. 4/1, 7/1, 19b SDR
 
--61-
-
-322.00
-
 Ordonnance sur les conseillers à la sécurité pour le transport des marchandises Bases légales
 dangereuses
 
@@ -8267,17 +8390,40 @@ conseiller à la sécurité
 
 --.--
 
+-69-
+
+322.00
+
+116. Loi cantonale concernant l'élimination des véhicules automobiles (LEVRB)30)
+
 Bases légales
 
-Tarif
-
-116. Loi cantonale concernant l'élimination des véhicules automobiles (LEVRB)29)
 116.1 Abandonner un véhicule automobile, une remorque ou un bateau à un endroit autre que celui désigné ou
 autorisé par l'État
-117. Loi sur la navigation intérieure (LNI)30)
+117. Loi sur la navigation intérieure (LNI)31)
+117.1 Violation des règles de route (navigation parallèle à la
+rive sans respect de la distance, non-respect de la
+vitesse prescrite dans les zones riveraines, intérieures,
+extérieures et limitées)
+117.1.1 Violation des règles de route (ne pas observer les
+distances de sécurité, navigation parallèle à la rive
+sans respect de la distance, non-respect de la vitesse
+prescrite dans les zones riveraines, intérieures,
+extérieures et limitées)
+117.1.2 Naviguer à plus de 10 km/h au-dessus de la vitesse
+maximale autorisée
+a) Dans la zone riveraine intérieure (0 à 150m de la
+rive)
+b) Dans la zone riveraine extérieure (151 à 300m
+de la rive)
+117.2 Navigation dans une zone interdite
+
+30)
+31)
 
 1 et 9 LEVRB
 
+Tarif
 500.00
 
 Bases légales
@@ -8289,11 +8435,6 @@ Bateau à voile
 Embarcation à rames et
 autres
 
-117.1 Violation des règles de route (navigation parallèle à la
-rive sans respect de la distance, non-respect de la
-vitesse prescrite dans les zones riveraines, intérieures,
-extérieures et limitées)
-
 40 LNI
 
 AO 7402.1, 3 et 4
@@ -8301,14 +8442,6 @@ AO 7402.1, 3 et 4
 AO 7402.1, 3 et 4
 
 AO 7402.1, 3 et 4
-
-117.1.1 Violation des règles de route (ne pas observer les
-distances de sécurité, navigation parallèle à la rive
-sans respect de la distance, non-respect de la vitesse
-prescrite dans les zones riveraines, intérieures,
-extérieures et limitées)
-
-40 LNI
 
 AO 7401
 AO 7402.1 à 5
@@ -8317,49 +8450,37 @@ AO 7401 – 50.00
 
 AO 7401 – 50.00
 
-29)
-30)
+53 ONI
+40 LNI
+a) 300.00
+
+/
+
+/
+
+b) 200.00
+53 ONI
+40 LNI
+
+AO 7402, 7403, 7404
+
+AO 7402, 7403, 7404
+
+AO 7402, 7403, 7404
 
 Teneur selon directive du 16 février 2022 (FO 2022 N° 8) avec effet immédiat
-Teneur selon A du 19 février 2021 (FO 2021 N° 8) avec effet immédiat et directive du 16 février 2022 (FO 2022 N° 8) avec effet immédiat
+Teneur selon A du 19 février 2021 (FO 2021 N° 8) avec effet immédiat et directive du 16 février 2022 (FO 2022 N° 8) avec effet immédiat et directive du 25 mai 2023 (FO 2023 N°
+22) avec effet immédiat
 
-62
+-70-
 
 322.00
-
-117.1.2 Naviguer à plus de 15 km/h au-dessus de la vitesse
-maximale autorisée
-a) Dans la zone riveraine intérieure (0 à 150m de la
-rive)
-b) Dans la zone riveraine extérieure (151 à 300m
-de la rive)
-
-40 LNI
-
-117.2 Navigation dans une zone interdite
-
-40 LNI
 
 117.3 a) Navigation dans ou à moins de 25 m des champs
 de végétation aquatiques, roseaux, joncs, etc.
 
+53 ONI
 40 LNI
-
-a) 300.00
-
-a) 300.00
-
-b) 200.00
-
-b) 200.00
-
-médaille
-
-AO 7402, 7403, 7404
-
-AO 7402, 7403, 7404
-
-AO 7402, 7403, 7404
 
 a) AO 7402.7
 b) AO 7200.1
@@ -8377,6 +8498,7 @@ végétation aquatiques, roseaux, joncs, etc.
 117.4 Violation des devoirs en cas d'accident (uniquement en
 cas de dégâts matériels)
 
+12 ONI
 42 LNI
 
 300.00
@@ -8385,6 +8507,7 @@ cas de dégâts matériels)
 
 117.5 Conduite d'un bateau sans permis de conduire
 
+78 ONI
 45 LNI
 
 400.00
@@ -8394,6 +8517,7 @@ cas de dégâts matériels)
 117.6 Mise à disposition d'un bateau à une personne sans
 permis de conduire
 
+157 ONI
 45 LNI
 
 400.00
@@ -8403,7 +8527,8 @@ permis de conduire
 117.7 Conduite d'un bateau sans permis de navigation, mais
 avec assurance RC
 
-46 LNI
+153 ONI
+13, 31, 46 LNI
 
 200.00
 
@@ -8412,7 +8537,8 @@ avec assurance RC
 117.8 Conduite d'un bateau sans permis de navigation et
 sans assurance RC
 
-46 LNI
+153 ONI
+13, 31, 46 LNI
 
 1'000.00
 
@@ -8420,21 +8546,7 @@ sans assurance RC
 
 117.9 Refus de priorité, entrave aux manœuvres
 
-40 LNI
-
-150.00
-
-150.00
-
--63-
-
-100.00
-
-322.00
-
-117.10 Non-respect d’un signal autre que mentionné dans
-l’OAO, de balises et injonctions de la police
-
+44, 48 ONI
 40 LNI
 
 150.00
@@ -8443,7 +8555,16 @@ l’OAO, de balises et injonctions de la police
 
 100.00
 
-a) 47 LNI
+36 ONI
+40 LNI
+
+150.00
+
+150.00
+
+100.00
+
+a) 9 ONI, 47 LNI
 
 a) 120.00
 
@@ -8451,19 +8572,31 @@ a) 120.00
 
 a) 80.00
 
-b) 40 LNI
+b) 9 ONI, 40LNI
 
 b) AO 7201
 
 b) AO 7201
 
 b) AO 7201
+
+117.10 Non-respect d’un signal autre que mentionné dans
+l’OAO, de balises et injonctions de la police
+117.11 Signalisation de la voie navigable :
+a) Déplacer, endommager, enlever ou modifier un
+signal/balise
+b) Amarrer son embarcation à un signal/balise
+
+-71-
+
+322.00
 
 117.12 Non-respect de la distance à observer par rapport aux
 plongeurs ayant hissé le « A » ou arboré le pavillon
 « A » dans des conditions autres que durant la pratique
 de la plongée
 
+32, 49 ONI
 40 LNI
 
 60.00
@@ -8474,6 +8607,7 @@ de la plongée
 
 117.13 Navigation sans les feux prescrits
 
+18 ONI
 40 LNI
 
 AO 7300
@@ -8484,6 +8618,7 @@ AO 7300
 
 117.14 Omission d'annoncer une modification (permis)
 
+85 ONI
 48 LNI
 
 AO 7101
@@ -8492,8 +8627,7 @@ AO 7101
 
 AO 7101
 
-117.15 Absence ou abus de signes distinctifs
-
+16, 92, 105 ONI
 46, 48 LNI
 
 AO 7102, 7103 et
@@ -8507,6 +8641,7 @@ AO 7102, 7103 et
 
 117.16 Oubli des permis
 
+92ss ONI
 45, 46 LNI
 
 AO 7100
@@ -8519,6 +8654,7 @@ AO 7100
 navigation, bateau s’enfonçant au-delà de la limite
 inférieure des marques d’enfoncement
 
+7 ONI
 46, 48 LNI
 
 150.00
@@ -8532,26 +8668,13 @@ bord
 a) jusqu’à un passager supplémentaire
 b) dès le deuxième passager supplémentaire
 
+7 ONI
 46 LNI
-
-117.11 Signalisation de la voie navigable :
-a) Déplacer, endommager, enlever ou modifier un
-signal/balise
-b) Amarrer son embarcation à un signal/balise
-
-a) AO 7408
-a) AO 7408
-a) AO 7408
-b) 80.00 / personne suppl b) 80.00 / personne b) 60.00 / personne suppl
-suppl
-
--64-
-
-322.00
 
 117.19 Défaut d'équipement (montant par objet manquant)
 
-43, 48 LNI
+131, 134, 134a ONI
+48 LNI
 
 AO 7407.1
 
@@ -8561,35 +8684,57 @@ AO 7407.1
 
 117.20 Gilet de sauvetage faisant défaut
 
-43 LNI
+131, 134, 134a ONI
+48 LNI
 
 AO 7407.2
 
 AO 7407.2
 
 AO 7407.2
+
+117.15 Absence ou abus de signes distinctifs
+
+a) AO 7408
+a) AO 7408
+a) AO 7408
+b) 80.00 / personne suppl b) 80.00 / personne b) 60.00 / personne suppl
+suppl
+
+-72-
+
+322.00
 
 117.21 Ski nautique ou engin analogue :
 a) Dans la zone riveraine extérieure
 b) Dans les zones riveraines intérieures
 
+54 ONI
 40 LNI
 
-117.22 Ski nautique sans personne accompagnante
+a) AO 7406.2
+b) 150.00
 
+117.22 Ski nautique ou engin analogue sans personne
+accompagnante
+
+54 ONI
 40 LNI
 
 120.00
 
-117.23 Ski nautique à moins de 50 mètres d'une autre
-embarcation ou de baigneurs
+117.23 Ski nautique, engin tracté ou bateau remorqueur à
+moins de 50 mètres d'une autre embarcation ou de
+baigneurs
 
+54 ONI
 40 LNI
 
 150.00
 
 117.24 Traction de la corde à vide
 
+54 ONI
 40 LNI
 
 AO 7406.5
@@ -8597,7 +8742,8 @@ AO 7406.5
 117.25 Ivresse de 0,25 à 0,29 mg/l et/ou de 0,50 à 0,59 g/kg
 (o/oo)
 
-24a LNI
+40a ONI
+24a, 41 LNI
 
 300.00
 
@@ -8606,7 +8752,8 @@ AO 7406.5
 117.26 Ivresse de 0,30 à 0,34 mg/l et/ou de 0,60 à 0,69 g/kg
 (o/oo)
 
-24a LNI
+40a ONI
+24a, 41 LNI
 
 380.00
 
@@ -8615,48 +8762,48 @@ AO 7406.5
 117.27 Ivresse de 0,35 à 0,39 mg/l et/ou de 0,70 à 0,79 g/kg
 (o/oo)
 
-24a LNI
+40a ONI
+24a, 41 LNI
 
 450.00
 
 450.00
+
+a) AO 7106
+b) 300.00
+
+a) AO 7106
+b) 300.00
+
+AO 7100.3
+
+AO 7100.3
 
 117.28 Test anti-pollution échu
 a) moins de six mois
 b) plus de six mois
 
-48 LNI et 17/2
-OMBat, 8/2 DEOMBat
-
-a) AO 7106
-b) 300.00
-
-a) AO 7106
-b) 300.00
+17/2 OMBat, 8/2
+DE-OMBat
+48 LNI
 
 117.29 Défaut de présentation de la fiche d’entretien du
 système antipollution
 
-48 LNI, 14/3 DEOMBat
-
-AO 7100.3
-
-AO 7100.3
-
-a) AO 7406.2
-b) 150.00
-
--65-
-
-322.00
+14/3 DE-OMBat
+48 LNI
+19/2 OMBat
+48 LNI
 
 117.30 Moteur non conforme
 
-150.00
-
-48 LNI
+-73-
 
 150.00
+
+150.00
+
+322.00
 
 117.31 Bateau d’une longueur inférieure à 2,50 m, engins de
 plage ou autre bateau semblable, bateau à pagaie,
@@ -8664,6 +8811,7 @@ bateau de compétition à l’aviron, planche à voile ou
 kitesurfs dont le nom et l’adresse du propriétaire ou du
 détenteur font défaut
 
+16, 163 ONI
 48 LNI
 
 AO 7104
@@ -8673,6 +8821,7 @@ AO 7104
 117.32 Bateau d’une longueur inférieure à 2,50 m équipé d’un
 moteur
 
+121/5 ONI
 48 LNI
 
 100.00
@@ -8682,6 +8831,7 @@ moteur
 117.33 Obligations et/ou restrictions dans le permis de
 conduire non-respectées (port des lunettes, etc.)
 
+80 ONI
 45 LNI
 
 150.00
@@ -8695,7 +8845,9 @@ b) 0,25 à 0,29 mg/l
 c) 0,30 à 0,34 mg/l
 d) 0,35 à 0,39 mg/l
 
-41 LNI
+40abis ONI
+24a, 41 LNI
+
 a)
 b)
 c)
@@ -8709,6 +8861,7 @@ d)
 117.35 Conducteur ne se trouvant pas à bord d’un bateau
 naviguant isolément
 
+3 ONI
 40 LNI
 
 117.36 Navigation au moyen d’un kitesurf à moins de 200
@@ -8722,7 +8875,8 @@ moyen de planches
 à voile tirées par des
 cerfs-volants du 21
 mai 2003
--66-
+
+-74-
 
 300.00
 400.00
@@ -8753,88 +8907,138 @@ AO 7104
 200.00
 
 322.00
+
+117.37 Loueur de bateaux n’ayant pas rendu ses clients
+attentifs aux particularités locales, aux conditions de
+navigation, aux prescriptions ou toutes autres
+circonstances dans la mesure où elles sont
+importantes pour eux
+
+159 ONI
+48 LNI
+
+150.00
+
+150.00
+
+50.00
+
+117.38 Loueur de bateaux n’ayant pas pourvu un bateau de
+location des feux prescrits ou de l’équipement
+nécessaire
+
+159 ONI
+48 LNI
+
+150.00
+
+150.00
+
+50.00
+
+-75-
+
+322.00
 Annexe 2
 LISTE DES SERVICES DE L'ADMINISTRATION CHARGÉS DE LA
 POURSUITE DES CONTRAVENTIONS, AVEC L'INDICATION DE
 CELLES QU'ILS PEUVENT DÉNONCER PAR UN RAPPORT
-SIMPLIFIÉ31)
+SIMPLIFIÉ32)
 I. Services de l'administration cantonale
 1. Police neuchâteloise (avec possibilité de délégation à d’autres organismes
 officiels tels que la police ferroviaire ou le corps des gardes-frontière)
 a) Liste complète des contraventions
 2. Service de l'emploi
-a) Chiffre 10
-b) Chiffre 15
-c) Chiffre 26
+a) Abrogée
+b) Chiffre 10
+c) Chiffre 15
+d) Chiffre 26
 3. Service de la sécurité civile et militaire
-a) Chiffre 3
+a) Abrogée
+b) Chiffre 3
 4. Service de la consommation et des affaires vétérinaires
-a) Chiffre 6
-b) Chiffre 9
-c) Chiffre 14
+a) Abrogée
+b) Chiffre 6
+c) Chiffre 9
+d) Chiffre 14
 5. Service de l'énergie et de l'environnement
-a) Chiffre 6
-b) Chiffre14
-c) Chiffre 19
-d) Chiffre 20
-e) Chiffre 21
-f) Chiffre 116
+a) Abrogée
+b) Chiffre 6
+c) Chiffre14
+d) Chiffre 19
+e) Chiffre 20
+f) Chiffre 21
+g) Chiffre 116
 6. Service de la faune, des forêts et de la nature
-a) Chiffre 11
-b) Chiffre 12
-c) Chiffre 12bis
-d) Chiffre 13
-e) Chiffres 17.10 – 17.12
-f) Chiffres 19.3 – 19.14
-g) Chiffre 27
-7. Service de la santé publique
-a) Chiffre 14
-31)
+a) Abrogée
+b) Chiffre 11
+c) Chiffre 12
+d) Chiffre 12bis
+e) Chiffre 13
+f) Chiffres 17.10 – 17.12
+32)
 
-Teneur selon A du 19 février 2021 (FO 2021 N° 8) avec effet immédiat
+Teneur selon A du 19 février 2021 (FO 2021 N° 8) avec effet immédiat et directive du 25 mai
+2023 (FO 2023 N° 22) avec effet immédiat et rectificatif du 15 juin (FO 2023 N° 24) avec effet
+rétroactif au 25 mai 2023
 
-67
+76
 
 322.00
+g) Chiffres 19.3 – 19.14
+h) Chiffre 27
+7. Service de la santé publique
+a) Abrogée
+b) Chiffre 14
 8. Service cantonal des automobiles et de la navigation (établissement de droit
 public)
-a) Chiffre 116
-b) Chiffre 117
+a) Abrogée
+b) Chiffre 116
+c) Chiffre 117
 
 II. Services des administrations communales
 1. Services communaux du contrôle des habitants
-a) Chiffre 8
-b) Chiffre 9
+a) Abrogée
+b) Chiffre 8
+c) Chiffre 9
 2. Services communaux de la salubrité et de la prévention contre l'incendie
-a) Chiffre 6
-b) Chiffre 11
+a) Abrogée
+b) Chiffre 6
+c) Chiffre 11
 3. Conseils communaux ou services communaux délégués
-a) Chiffre 8
-b) Chiffre 16
-c) Chiffre 19
-d) Chiffre 26
+a) Abrogée
+b) Chiffre 8
+c) Chiffre 16
+d) Chiffre 19
+e) Chiffre 26
 4. Agents communaux de sécurité publique
-a) Chiffre 4
-b) Chiffre 5
-c) Chiffre 6
-d) Chiffre 7
-e) Chiffre 8
-f) Chiffre 9
-g) Chiffre 11
-h) Chiffre 12
-i) Chiffre 14
-j) Chiffre 17
-k) Chiffre 18
-l) Chiffre 19
-m) Chiffre 27
-n) Chiffres 101 à 115
-o) Chiffre 116
+a) Abrogée
+b) Chiffre 4
+c) Chiffre 5
+d) Chiffre 6
+e) Chiffre 7
+f) Chiffre 8
+g) Chiffre 9
+h) Chiffre 11
+i) Chiffre 12
+j) Chiffre 14
+k) Chiffre 17
+l) Chiffre 18
+m) Chiffre 19
+n) Chiffre 27
+o) Chiffres 101 à 115
+-77-
+
+322.00
+p) Chiffre 116
 
 III. Autres entités
-1. Polices du lac des Cantons de Vaud et Fribourg
-a) Chiffre 13
-b) Chiffre 117
+1. Polices du lac des cantons de Vaud et Fribourg
+a) Abrogée
+b) Chiffre 13
+c) Chiffre 117
 2. Personnel des entreprises de transport public concessionnées
-a) Chiffre 4
+a) Abrogée
+b) Chiffre 4
 
--68-
+-78-
