@@ -4,28 +4,22 @@ sr: "0.211.212.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/1546_1546_1546"
 title: "Convenzione del 1<sup>o</sup> giugno 1970 sul riconoscimento dei divorzi e delle separazioni"
 lang: "it"
-version: "2013-10-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1546_1546_1546/20131018/it/xml/fedlex-data-admin-ch-eli-cc-1976-1546_1546_1546-20131018-it-xml-2.xml"
+version: "2023-05-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1546_1546_1546/20230525/it/xml/fedlex-data-admin-ch-eli-cc-1976-1546_1546_1546-20230525-it-xml-2.xml"
 format: "akn"
 ---
 
 0.211.212.3
 
-RU **1976** 1546; FF **1975** II 1341
+<sup></sup>RU **1976** 1546; FF **1975** II 1341
 
-Traduzione*[^1]*
+Traduzione
 
 Convenzione <br>sul riconoscimento dei divorzi e delle separazioni
 
-Conchiusa all’Aia il 1° giugno 1970
+Conchiusa all’Aia il 1° giugno 1970<br>Approvata dall’Assemblea federale il 4 marzo 1976[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il 18 maggio 1976<br>Entrata in vigore per la Svizzera il 17 luglio 1976
 
-Approvata dall’Assemblea federale il 4 marzo 1976[^2]
-
-Istrumento di ratificazione depositato dalla Svizzera il 18 maggio 1976
-
-Entrata in vigore per la Svizzera il 17 luglio 1976
-
-(Stato 18 ottobre 2013)
+(Stato 25 maggio 2023)
 
 Gli Stati firmatari della presente Convenzione,
 
@@ -199,7 +193,7 @@ La Convenzione entra in vigore, per ogni Stato firmatario che la ratifichi succe
 
 ###### Art. 28
 
-Qualsiasi Stato non rappresentato nell’Undicesima sessione della Conferenza dell’Aia di diritto internazionale privato, se Membro di questa Conferenza o dell’Organizzazione delle Nazioni Unite o di un’istituzione specializzata di quest’ultima o partecipe dello Statuto della Corte internazionale di Giustizia[^3], potrà aderire alla presente Convenzione dopo ch’essa sarà entrata in vigore in virtù dell’articolo 27 alinea 1.
+Qualsiasi Stato non rappresentato nell’Undicesima sessione della Conferenza dell’Aia di diritto internazionale privato, se Membro di questa Conferenza o dell’Organizzazione delle Nazioni Unite o di un’istituzione specializzata di quest’ultima o partecipe dello Statuto della Corte internazionale di Giustizia[^2], potrà aderire alla presente Convenzione dopo ch’essa sarà entrata in vigore in virtù dell’articolo 27 alinea 1.
 
 Lo strumento d’adesione sarà depositato presso il Ministero degli Affari Esteri dei Paesi Bassi.
 
@@ -249,7 +243,7 @@ Fatto all’Aia, il primo giugno 1970, in francese e in inglese, i due testi fac
 
 (Seguono le firme)
 
-Campo d’applicazione il 18 ottobre 2013
+Campo d’applicazione il 25 maggio 2023
 
 | Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -257,22 +251,22 @@ Campo d’applicazione il 18 ottobre 2013
 | Australia<sup>*</sup> <sup>a</sup> | 24 settembre | 1985 A | 13 aprile | 1986 |
 | Ceca, Repubblica<sup>*</sup> | 28 gennaio | 1993 S | 1° gennaio | 1993 |
 | Cina |  |  |  |  |
-| Hong Kong<sup>b</sup> | 16 giugno | 1997 | 1° luglio | 1997 |
+| Hong Kong <sup>b</sup> | 16 giugno | 1997 | 1° luglio | 1997 |
 | Cipro<sup>*</sup> <sup>a</sup> | 13 gennaio | 1983 A | 14 novembre | 1983 |
-| Danimarc<sup>a*</sup> | 25 giugno | 1975 | 24 agosto | 1975 |
+| Danimarca<sup>*</sup> <sup>a</sup> | 25 giugno | 1975 | 24 agosto | 1975 |
 | Egitto | 21 aprile | 1980 | 20 giugno | 1980 |
-| Estonia<sup>a</sup> | 7 novembre | 2002 A | 29 marzo | 2008 |
+| Estonia <sup>a</sup> | 7 novembre | 2002 A | 29 marzo | 2008 |
 | Finlandia | 16 giugno | 1977 | 15 agosto | 1977 |
 | Italia<sup>*</sup> | 19 febbraio | 1986 | 20 aprile | 1986 |
 | Lussemburgo<sup>*</sup> | 13 febbraio | 1991 | 14 aprile | 1991 |
 | Moldova<sup>*</sup> <sup>a</sup> | 10 ottobre | 2011 A | 9 settembre | 2013 |
 | Norvegia | 15 agosto | 1978 | 14 ottobre | 1978 |
 | Paesi Bassi<sup>*</sup> | 23 giugno | 1981 | 22 agosto | 1981 |
-| Aruba<sup>a</sup> | 28 maggio | 1986 A | 29 marzo | 2008 |
+| Aruba <sup>a</sup> | 28 maggio | 1986 A | 29 marzo | 2008 |
 | Polonia<sup>*</sup> <sup>a</sup> | 25 aprile | 1996 A | 29 marzo | 2008 |
 | Portogallo | 10 maggio | 1985 | 9 luglio | 1985 |
 | Regno Unito<sup>*</sup> | 21 maggio | 1974 | 24 agosto | 1975 |
-| Bermuda<sup>*</sup> <sup>a</sup> | 20 agosto | 1982 A | 11 febbraio | 1983 |
+| Bermuda<sup>*</sup> <sup>a</sup> | 13 dicembre | 1982 A | 11 febbraio | 1983 |
 | Gibilterra<sup>*</sup> <sup>a</sup> | 5 aprile | 1977 A | 4 giugno | 1977 |
 | Guernesey<sup>*</sup> <sup>a</sup> | 3 marzo | 1978 A | 2 maggio | 1978 |
 | Isola di Man<sup>*</sup> <sup>a</sup> | 3 marzo | 1978 A | 2 maggio | 1978 |
@@ -280,17 +274,14 @@ Campo d’applicazione il 18 ottobre 2013
 | Slovacchia<sup>*</sup> | 26 aprile | 1993 S | 1° gennaio | 1993 |
 | Svezia | 25 giugno | 1975 | 24 agosto | 1975 |
 | Svizzera<sup>*</sup> | 18 maggio | 1976 | 17 luglio | 1976 |
-| * | Riserve e dichiarazioni. |  |  |  |
-|  | Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet della Conferenza dell’Aja: http://hcch.e-vision.nl/index_fr.php oppure ottenuto presso la Direzione <br>del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |
-| <sup>a</sup> | L’adesione è soggetta alla procedura di accettazione. La data dell’entrata in vigore è quella tra la Svizzera e questo Stato partecipante o territorio. |  |  |  |
-| <sup>b</sup> | Dal 4 giu. 1977 al 30 giu. 1997 la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Il 1° lug. 1997 Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 3 giu. 1997 la Conv. è applicabile dal 1° lug. 1997 anche alla RAS Hong Kong. |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Sviz-zera. I testi, in inglese, possono essere consultati sul sito Internet del Ministero degli Affari Esteri del Regno dei Paesi Bassi: https://treatydatabase.overheid.nl/en/Treaty/Details/002929 oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazio-nali, 3003 Berna.<sup>a</sup> L’adesione è soggetta alla procedura di accettazione. La data dell’entrata in vigore è quella tra la Svizzera e questo Stato partecipante o territorio.<sup>b</sup> Dal 4 giu. 1977 al 30 giu. 1997 la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Il 1° lug. 1997 Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 3 giu. 1997 la Conv. è applicabile dal 1° lug. 1997 anche alla RAS Hong Kong. |  |  |  |  |
 
 Riserva
 
-Svizzera
+Svizzera[^3]
 
 Conformemente all’articolo 24 capoverso 2 della Convenzione, la Svizzera si riserva il diritto di non applicare la Convenzione a un divorzio o a una separazione acquisiti prima che la Convenzione sia entrata in vigore per la Svizzera.
 
-[^1]: Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
-[^2]: RU 1976 1544
-[^3]: RS 0.193.501
+[^1]: RU 1976 1544
+[^2]: RS 0.193.501
+[^3]: Art. 1 cpv. 1 del DF del 4 mar. 1976 (RU 1976 1544).
