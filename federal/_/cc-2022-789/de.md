@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/789"
 title: "Rahmenabkommen vom 18. Oktober 2022 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Kroatien über die Umsetzung des zweiten Schweizer Beitrags an ausgewählte Mitgliedstaaten der Europäischen Union zur Verringerung der wirtschaftlichen und sozialen Ungleichheiten in der Europäischen Union"
 lang: "de"
-version: "2022-10-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/789/20221018/de/xml/fedlex-data-admin-ch-eli-cc-2022-789-20221018-de-xml-3.xml"
+version: "2023-05-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/789/20230525/de/xml/fedlex-data-admin-ch-eli-cc-2022-789-20230525-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,9 +16,9 @@ AS **2022** 789
 
 Rahmenabkommen<br>zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Kroatien über die Umsetzung des zweiten Schweizer Beitrags an ausgewählte Mitgliedstaaten der Europäischen Union zur Verringerung der wirtschaftlichen und sozialen Ungleichheiten in der Europäischen Union
 
-Abgeschlossen am 18. Oktober 2022 <br>Vorläufig angewendet ab dem 18. Oktober 2022
+Abgeschlossen am 18. Oktober 2022 <br>Vorläufig angewendet ab dem 18. Oktober 2022 <br>In Kraft getreten am 25. Mai 2023[^1]
 
-(Stand am 18. Oktober 2022)
+(Stand am 25. Mai 2023)
 
 Der Schweizerische Bundesrat <br>(nachfolgend als «Schweiz» bezeichnet) <br>und <br>Die Regierung der Republik Kroatien <br>(nachfolgend als «Kroatien» bezeichnet),
 
@@ -54,7 +54,7 @@ Für die Zwecke dieses Rahmenabkommens bezeichnet der Ausdruck:
 
 «Beitrag» den von der Schweiz im Rahmen dieses Rahmenabkommens gewährten, nicht rückzahlbaren finanziellen Beitrag an Kroatien;
 
-«länderspezifische Vereinbarung» (Anhang[^1]) die vereinbarte thematische und geografische Aufteilung des Beitrags und die spezifischen Regeln zwischen der Schweiz und Kroatien sowie die Zuweisung von Zuständigkeiten und Aufgaben an Einrichtungen, die an der Umsetzung des schweizerisch-kroatischen Zusammenarbeitsprogramms bzw. an Unterstützungsmassnahmen beteiligt sind;
+«länderspezifische Vereinbarung» (Anhang[^2]) die vereinbarte thematische und geografische Aufteilung des Beitrags und die spezifischen Regeln zwischen der Schweiz und Kroatien sowie die Zuweisung von Zuständigkeiten und Aufgaben an Einrichtungen, die an der Umsetzung des schweizerisch-kroatischen Zusammenarbeitsprogramms bzw. an Unterstützungsmassnahmen beteiligt sind;
 
 «Vereinbarung» die am 30. Juni 2022 unterzeichnete Vereinbarung zwischen der Europäischen Union und der Schweiz über einen Beitrag der Schweiz zur Verringerung der wirtschaftlichen und sozialen Ungleichheiten und zur Zusammenarbeit im Bereich Migration in der Europäischen Union über einen Gesamtbetrag von 1 302 000 000 Schweizer Franken (eine Milliarde dreihundertzwei Millionen Schweizer Franken) an ausgewählte EU-Mitgliedstaaten für die Zusammenarbeit in den Bereichen Kohäsion und Migration;
 
@@ -192,4 +192,5 @@ Unterzeichnet in Zagreb am 18. Oktober 2022 in zwei Ausfertigungen in englischer
 | Für den <br>Schweizerischen Bundesrat: Urs Hammer | Für die <br>Regierung der Republik Kroatien: Nataša Tramišak |
 |---|---|
 
-[^1]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2022/789 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^1]: Notenaustausch vom 7. Dez. 2022 und 25. Mai 2023 (AS 2023 270).
+[^2]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2022/789 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.

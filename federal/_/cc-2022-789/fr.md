@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/789"
 title: "Accord-cadre du 18 octobre 2022 entre le Conseil fédéral suisse et le Gouvernement de la République de Croatie sur la mise en œuvre de la deuxième contribution de la Suisse en faveur de certains États membres de l’Union européenne visant à réduire les disparités économiques et sociales au sein de l’Union européenne"
 lang: "fr"
-version: "2022-10-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/789/20221018/fr/xml/fedlex-data-admin-ch-eli-cc-2022-789-20221018-fr-xml-3.xml"
+version: "2023-05-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/789/20230525/fr/xml/fedlex-data-admin-ch-eli-cc-2022-789-20230525-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,9 +16,9 @@ Traduction
 
 Accord-cadre<br>entre le Conseil fédéral suisse et le Gouvernement de la République de Croatie sur la mise en œuvre de la deuxième contribution de la Suisse en faveur de certains États membres de l’Union européenne visant à réduire les disparités économiques et sociales au sein de l’Union européenne
 
-Conclu le 18 octobre 2022 <br>Appliqué provisoirement dès le 18 octobre 2022
+Conclu le 18 octobre 2022 <br>Appliqué provisoirement dès le 18 octobre 2022<br>Entré en vigueur le 25 mai 2023[^1]
 
-(État le 18 octobre 2022)
+(État le 25 mai 2023)
 
 Le Conseil fédéral suisse<br>(ci-après dénommé la «Suisse»)<br>et<br>le Gouvernement de la République de Croatie<br>(ci-après dénommé «la Croatie»),
 
@@ -54,7 +54,7 @@ Aux fins du présent Accord-cadre, on entend par:
 
 «contribution»: le montant maximum de la contribution financière non remboursable accordée à la Croatie par la Suisse dans le cadre du présent Accord-cadre;
 
-«convention spécifique au pays» (annexe[^1]): la répartition thématique et géographique de la contribution et les règles spécifiques convenues entre la Suisse et la Croatie ainsi que l’attribution des responsabilités et des tâches aux entités participant à la mise en œuvre du programme de coopération Suisse – Croatie ou aux mesures de soutien;
+«convention spécifique au pays» (annexe[^2]): la répartition thématique et géographique de la contribution et les règles spécifiques convenues entre la Suisse et la Croatie ainsi que l’attribution des responsabilités et des tâches aux entités participant à la mise en œuvre du programme de coopération Suisse – Croatie ou aux mesures de soutien;
 
 «Mémorandum d’entente»: le Mémorandum d’entente entre l’Union européenne et la Suisse relatif à une contribution de la Suisse destinée à réduire les disparités économiques et sociales et à favoriser la coopération dans le domaine de la migration au sein de l’Union européenne signé le 30 juin 2022 pour un montant total de 1 302 000 000 CHF (un milliard trois cent deux millions de francs suisses) en faveur de certains États membres de l’UE pour la coopération dans les domaines de la cohésion et de la migration;
 
@@ -192,4 +192,5 @@ Fait à Zagreb le 18 octobre 2022, en deux exemplaires originaux, rédigés en a
 | Pour le <br>Conseil fédéral suisse: Urs Hammer | Pour le <br>Gouvernement de la République de Croatie: Nataša Tramišak |
 |---|---|
 
-[^1]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/789 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^1]: Échange de notes des 7 déc. 2022 et 25 mai 2023 (RO 2023 270).
+[^2]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/789 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.

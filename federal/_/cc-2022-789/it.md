@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/789"
 title: "Accordo quadro del 18 ottobre 2022 tra il Consiglio federale svizzero e il Governo della Repubblica di Croazia concernente l’attuazione del secondo contributo svizzero ad alcuni Stati membri dell’Unione europea per la riduzione delle disparità economiche e sociali nell’Unione europea"
 lang: "it"
-version: "2022-10-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/789/20221018/it/xml/fedlex-data-admin-ch-eli-cc-2022-789-20221018-it-xml-3.xml"
+version: "2023-05-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/789/20230525/it/xml/fedlex-data-admin-ch-eli-cc-2022-789-20230525-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,9 +16,9 @@ Traduzione
 
 Accordo quadro<br>tra il Consiglio federale svizzero e il <br>Governo della Repubblica di Croazia <br>concernente l’attuazione del secondo contributo svizzero <br>ad alcuni Stati membri dell’Unione europea per la riduzione <br>delle disparità economiche e sociali nell’Unione europea
 
-Concluso il 18 ottobre 2022<br>Applicato provvisoriamente dal 18 ottobre 2022
+Concluso il 18 ottobre 2022<br>Applicato provvisoriamente dal 18 ottobre 2022<br>Entrata in vigore il 25 maggio 2023[^1]
 
-(Stato 18 ottobre 2022)
+(Stato 25 maggio 2023)
 
 Il Consiglio federale svizzero<br>(in seguito denominato «Svizzera»)<br>e<br>il Governo della Repubblica di Croazia<br>(in seguito denominato «Croazia»),
 
@@ -54,7 +54,7 @@ Ai fini del presente Accordo valgono le seguenti definizioni:
 
 «contributo»: contributo finanziario massimo non rimborsabile concesso dalla Svizzera alla Croazia in virtù del presente Accordo quadro;
 
-«accordo specifico per il Paese» (allegato[^1]): assegnazione tematica e geografica del contributo e regole specifiche concordate tra la Svizzera e la Croazia nonché attribuzione delle responsabilità e dei compiti agli organismi coinvolti nell’attuazione del programma di cooperazione tra la Svizzera e la Croazia e nelle misure di sostegno;
+«accordo specifico per il Paese» (allegato[^2]): assegnazione tematica e geografica del contributo e regole specifiche concordate tra la Svizzera e la Croazia nonché attribuzione delle responsabilità e dei compiti agli organismi coinvolti nell’attuazione del programma di cooperazione tra la Svizzera e la Croazia e nelle misure di sostegno;
 
 «memorandum d’intesa»: memorandum d’intesa tra l’Unione europea e la Svizzera relativo a un contributo svizzero per la riduzione delle disparità economiche e sociali nell’UE nonché a sostegno della cooperazione in ambito migratorio sottoscritto il 30 giugno 2022 e pari a un importo complessivo di 1 302 000 000 franchi (un miliardo trecentodue milioni di franchi svizzeri) destinato ad alcuni Stati membri dell’UE per cooperare negli ambiti della coesione e della migrazione;
 
@@ -192,4 +192,5 @@ Fatto a Zagabria, il 18 ottobre 2022, in due esemplari originali in lingua ingle
 | Per il <br>Consiglio federale svizzero: Urs Hammer | Per il <br>Governo della Repubblica di Croazia: Nataša Tramišak |
 |---|---|
 
-[^1]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/789 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^1]: Mediante scambio di note dei 7 dicembre 2022 / 25 maggio 2023 (RU 2023 270).
+[^2]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/789 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
