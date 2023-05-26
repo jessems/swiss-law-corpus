@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "700.1"
 title: "Verordnung zum Planungs- und Baugesetz und zur Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe"
 lang: "de"
-version: "2022-10-08"
-source: "https://www.lexfind.ch/tolv/227486/de"
+version: "2023-05-27"
+source: "https://www.lexfind.ch/tolv/230416/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18438"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung zum Planungs- und Baugesetz und zur
 Interkantonalen Vereinbarung über die Harmonisierung
 der Baubegriffe * (PBV)
-vom 18. September 2012 (Stand 8. Oktober 2022)
+vom 18. September 2012 (Stand 27. Mai 2023)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -658,8 +658,8 @@ farbig darzustellen (rot = neu, gelb = Abbruch, blau = zu ersetzende Bauteile).
 § 52
 Koordination
 1 Bedarf die Realisierung einer Baute oder einer Anlage neben der Baubewilligung
-weiterer Bewilligungen oder Stellungnahmen kantonaler Behörden, hat die Gemeindebehörde das Baugesuch spätestens mit Beginn der öffentlichen Auflage dem Amt
-für Raumplanung (Baugesuchszentrale) einzureichen. Einsprachen sind den massgeblichen kantonalen Fachstellen zur Stellungnahme zu unterbreiten.
+weiterer Bewilligungen oder Stellungnahmen kantonaler Behörden, hat die Gemeindebehörde das Baugesuch spätestens mit Beginn der öffentlichen Auflage dem Generalsekretariat des Departements für Bau und Umwelt einzureichen. *
+
 1)
 2)
 
@@ -672,19 +672,25 @@ RB 731.11
 
 PBV
 
-Das Amt für Raumplanung koordiniert die kantonalen Stellungnahmen oder Entscheide und übermittelt diese der Gemeinde.
-3 Die Gemeindebehörde entscheidet über das Baugesuch nach Vorliegen aller erforderlichen Stellungnahmen oder Entscheide.
-4 Sie eröffnet dem Gesuchsteller den Entscheid über die Baubewilligung zusammen
-mit den weiteren erforderlichen Entscheiden und Stellungnahmen.
-2
+Gehen Einsprachen ein und betreffen die Rügen Bereiche, die durch die kantona len Fachstellen zu beurteilen sind, sind diese den massgeblichen Fachstellen zur
+Stellungnahme zu unterbreiten. Die Gemeindebehörde reicht die Einsprachen nach
+Ablauf der öffentlichen Auflage dem Generalsekretariat des Departements für Bau
+und Umwelt ein. *
+2 Das Generalsekretariat des Departements für Bau und Umwelt koordiniert die
+kantonalen Stellungnahmen oder Entscheide und übermittelt diese der Gemeindebehörde. *
+3 Die Gemeindebehörde entscheidet über das Baugesuch und die Einsprachen nach
+Vorliegen aller erforderlichen Stellungnahmen oder Entscheide. *
+4 Sie eröffnet den Parteien den Entscheid über die Baubewilligung und die Einspracheentscheide zusammen mit den weiteren erforderlichen Entscheiden und Stellungnahmen. *
+1bis
 
 § 53
 Bauvorhaben ausserhalb der Bauzone
 1 Die Auflage von Gesuchen für Bauvorhaben ausserhalb der Bauzone, mit Ausnahme geringfügiger Um- oder Anbauten ohne Auswirkungen auf die Umgebung und
 die Nutzungsordnung, ist rechtzeitig im kantonalen Amtsblatt zu publizieren.
-2 Allfällige Einsprachen gegen solche Vorhaben sind dem Amt für Raumplanung sowie den weiteren betroffenen kantonalen Stellen zur Kenntnis zu bringen.
-3 Das Amt für Raumplanung entscheidet bei allen Bauvorhaben ausserhalb der Bauzone, ob sie zonenkonform sind oder ob eine Ausnahmebewilligung nach Art. 24 ff.
-RPG erteilt werden kann.
+2 … *
+3 Das Amt für Raumentwicklung entscheidet bei allen Bauvorhaben ausserhalb der
+Bauzone, ob sie zonenkonform sind oder ob eine Ausnahmebewilligung nach
+Art. 24 ff. RPG erteilt werden kann. *
 § 53a * Zustimmung
 1 Das Amt für Raumentwicklung entscheidet über Zustimmungen zu Bewilligungen
 gemäss § 21 Abs. 3 PBG.
@@ -708,22 +714,21 @@ die Ausführung von Arbeiten, für die besondere gesetzliche Kontrollpflichten
 bestehen
 7.
 die Fertigstellung des Bauvorhabens
-2 Die Gemeindebehörde führt die Kontrollen beförderlich durch, teilt der Bauherrschaft Beanstandungen unverzüglich mit und bestätigt diese schriftlich. Sie fordert
-die Bauherrschaft auf, die beanstandeten Mängel innert angesetzter Frist nachzubessern. Die Behebung der gerügten Mängel ist zur Nachkontrolle zu melden.
 
 16
 
-700.1
-
 PBV
 
+700.1
+
+Die Gemeindebehörde führt die Kontrollen beförderlich durch, teilt der Bauherrschaft Beanstandungen unverzüglich mit und bestätigt diese schriftlich. Sie fordert
+die Bauherrschaft auf, die beanstandeten Mängel innert angesetzter Frist nachzubessern. Die Behebung der gerügten Mängel ist zur Nachkontrolle zu melden.
+2
+
 § 55
-
 Vorprüfung
-
-Als ausserordentlicher Aufwand im Sinne von § 120 PBG gelten Geschäfte, die zusätzlicher Besprechungen, Abklärungen oder Korrespondenz bedürfen oder besondere Schwierigkeiten aufweisen.
+1 Als ausserordentlicher Aufwand im Sinne von § 120 PBG gelten Geschäfte, die zusätzlicher Besprechungen, Abklärungen oder Korrespondenz bedürfen oder besondere Schwierigkeiten aufweisen.
 2 Bemessung und Ansätze richten sich nach § 5 und § 9 Abs. 1 Ziff. 2 der Verordnung des Grossen Rates über die Gebühren der kantonalen Verwaltungsbehörden 1).
-1
 
 6. Übergangs- und Schlussbestimmungen
 § 56
@@ -747,12 +752,6 @@ angepasste Kommunalplanung noch nicht in Kraft gesetzt ist.
 Dorfzonen und Weilerzonen umfassen Gebiete, die der gemischten baulichen
 Nutzung dienen. Sie bezwecken die Erhaltung, Erneuerung und Pflege der
 vorhandenen Bausubstanz und der Freiräume.
-2.
-Neu-, An- und Umbauten sind sorgfältig in das Ortsbild einzuordnen.
-3.
-Zulässig sind Wohnbauten, mässig störende Gewerbe- und Dienstleistungsbetriebe, Mischbauten und landwirtschaftliche Betriebe.
-4.
-In Weilerzonen können die gemäss Ziff. 3 zulässigen Nutzungen eingeschränkt werden.
 1)
 2)
 3)
@@ -764,18 +763,22 @@ RB 700.3
 17
 
 700.1
-§ 57
+2.
+3.
+4.
 
 PBV
 
-Umrechnungswerte
+Neu-, An- und Umbauten sind sorgfältig in das Ortsbild einzuordnen.
+Zulässig sind Wohnbauten, mässig störende Gewerbe- und Dienstleistungsbetriebe, Mischbauten und landwirtschaftliche Betriebe.
+In Weilerzonen können die gemäss Ziff. 3 zulässigen Nutzungen eingeschränkt werden.
 
-Die Umrechnungswerte gemäss § 122 Abs. 4 PBG sind für die Nutzungsziffern im
+§ 57
+Umrechnungswerte
+1 Die Umrechnungswerte gemäss § 122 Abs. 4 PBG sind für die Nutzungsziffern im
 Anhang festgelegt.
 2 Als Umrechnungswert gemäss § 122 Abs. 4 PBG gilt für das Höhenmass der Gebäudehöhe die auf der Talseite gemessene traufseitige Fassadenhöhe.
 3 Für den Erlass von Sondernutzungsplänen gemäss § 122 Abs. 3 PBG gelten als Basis die Umrechnungswerte gemäss § 122 Abs. 4 PBG.
-1
-
 § 58–59 * …
 
 18
@@ -823,13 +826,13 @@ Titel 2.2.4.2.
 § 45a
 § 50a
 § 50b
-§ 53a
-§ 56 Abs. 1
-§ 56 Abs. 1
-§ 56 Abs. 2
-§ 56a
-§ 58
-§ 59
+§ 52 Abs. 1
+§ 52 Abs. 1bis
+§ 52 Abs. 2
+§ 52 Abs. 3
+§ 52 Abs. 4
+§ 53 Abs. 2
+§ 53 Abs. 3
 
 Beschluss
 18.09.2012
@@ -869,13 +872,13 @@ Beschluss
 22.04.2014
 22.04.2014
 22.04.2014
-22.04.2014
-22.04.2014
-22.12.2020
-06.03.2018
-04.10.2022
-04.10.2022
-04.10.2022
+16.05.2023
+16.05.2023
+16.05.2023
+16.05.2023
+16.05.2023
+16.05.2023
+16.05.2023
 
 Inkrafttreten
 01.01.2013
@@ -915,13 +918,13 @@ Inkrafttreten
 01.05.2014
 01.05.2014
 01.05.2014
-01.05.2014
-01.05.2014
-01.01.2021
-10.03.2018
-08.10.2022
-08.10.2022
-08.10.2022
+27.05.2023
+27.05.2023
+27.05.2023
+27.05.2023
+27.05.2023
+27.05.2023
+27.05.2023
 
 Änderung
 Erstfassung
@@ -961,13 +964,13 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 eingefügt
 geändert
 geändert
-eingefügt
-eingefügt
+geändert
 aufgehoben
-aufgehoben
+geändert
 
 Amtsblatt
 38/2012
@@ -1007,18 +1010,25 @@ Amtsblatt
 17/2014
 17/2014
 17/2014
-17/2014
-17/2014
-53/2020
-10/2018
-40/2022
-40/2022
-40/2022
+21/2023
+21/2023
+21/2023
+21/2023
+21/2023
+21/2023
+21/2023
 
 19
 
 700.1
 Element
+§ 53a
+§ 56 Abs. 1
+§ 56 Abs. 1
+§ 56 Abs. 2
+§ 56a
+§ 58
+§ 59
 Anhang 1
 Anhang 2
 
@@ -1028,17 +1038,45 @@ PBV
 
 Beschluss
 22.04.2014
+22.04.2014
+22.12.2020
+06.03.2018
+04.10.2022
+04.10.2022
+04.10.2022
+22.04.2014
 22.12.2020
 
 Inkrafttreten
 01.05.2014
+01.05.2014
+01.01.2021
+10.03.2018
+08.10.2022
+08.10.2022
+08.10.2022
+01.05.2014
 01.01.2021
 
 Änderung
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
 Inhalt geändert
 eingefügt
 
 Amtsblatt
+17/2014
+17/2014
+53/2020
+10/2018
+40/2022
+40/2022
+40/2022
 17/2014
 53/2020
 
