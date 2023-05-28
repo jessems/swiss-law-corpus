@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "724.115"
 title: "Ausführungsbestimmungen zur Verordnung zum Gesetz über die Nutzung des öffentlichen Raumes"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/223359/de"
+version: "2023-05-29"
+source: "https://www.lexfind.ch/tolv/232908/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5263"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Nutzung öffentlicher Raum: Ausführungsbestimmungen
 Ausführungsbestimmungen zur Verordnung zum Gesetz über die Nutzung
 des öffentlichen Raumes
 (ANöRV)
-Vom 4. Dezember 2018 (Stand 1. Januar 2021)
+Vom 4. Dezember 2018 (Stand 29. Mai 2023)
 Das Bau- und Verkehrsdepartement des Kantons Basel-Stadt,
 gestützt auf § 65 der Verordnung zum Gesetz über die Nutzung des öffentlichen Raumes (NöRV)
 vom 14. Februar 2017 1) sowie § 34 Abs. 2 und Abs. 6 in Verbindung mit § 67 der Bau- und Planungsverordnung (BPV) vom 19. Dezember 2000 2),
@@ -320,9 +320,16 @@ liegende Dachflächenfenster (max. 10% der entsprechenden Dachfläche);
 d)
 Solaranlagen auf Dächern im öffentlichen Raum, auch von im Denkmalverzeichnis inventarisierten Objekten, wenn sie die Dachfläche im rechten Winkel um höchstens 20 cm
 überragen, von vorne und von oben gesehen nicht über die Dachfläche hinausragen, reflexionsarm ausgeführt werden und als kompakte Fläche zusammenhängen;
+3)
 e)
-kleine Bauinstallationen bis 10 m² und bis maximal 10 Tage Installationszeit;
+kleine Bauinstallationen bis 10 m² und bis maximal 20 Tage Installationszeit; 4)
 1
+
+3)
+4)
+
+Fassung vom 19. Mai 2023, in Kraft seit 29. Mai 2023 (KB 24.05.2023)
+unter Verweis auf die Erläuterungen des Tiefbauamtes
 
 4
 
@@ -481,7 +488,7 @@ IV. Gesuchseinreichung
 
 Formulare
 
-Für Gesuche sowie Meldungen sind die vom Tiefbauamt entsprechend zur Verfügung gestellten Formulare zu verwenden. Die Formulare können im Internet 3) eingesehen und elektronisch eingereicht
+Für Gesuche sowie Meldungen sind die vom Tiefbauamt entsprechend zur Verfügung gestellten Formulare zu verwenden. Die Formulare können im Internet 5) eingesehen und elektronisch eingereicht
 werden.
 1
 
@@ -547,9 +554,9 @@ Das Tiefbauamt kann im Bauentscheid für ein Bauvorhaben die Eingabe von Ausfüh
 2
 3
 
-3)
+5)
 
-www.tiefbauamt.bs.ch
+Formulare des Tiefbauamtes
 
 7
 
@@ -615,13 +622,13 @@ VI. Einspracheverfahren und Publikation
 Einspracheverfahren
 
 Im ordentlichen Bewilligungsverfahren wird mit dem Prüfverfahren ein Einspracheverfahren durchgeführt. Das Einspracheverfahren wird durch die Publikation von Bau- und Nutzungsgesuchen im
-Kantonsblatt sowie im Internet 4) eingeleitet. Massgeblich für den Inhalt des Gesuches und den Fristenlauf ist die Publikation im Kantonsblatt.
+Kantonsblatt sowie im Internet 6) eingeleitet. Massgeblich für den Inhalt des Gesuches und den Fristenlauf ist die Publikation im Kantonsblatt.
 1
 
 § 23
 1
 
-4)
+6)
 
 Besondere Hinweise bei der Publikation
 
@@ -635,7 +642,7 @@ Ausnahmebegehren für Bauvorhaben ausserhalb der Bauzonen;
 d)
 wesentliche Änderungen des ursprünglich publizierten Bauprojektes bzw. der Nutzung.
 
-www.tiefbauamt.bs.ch
+Internetportal Kantonsblatt des Kantons Basel Stadt
 
 8
 
@@ -829,7 +836,8 @@ XII. Konkretisierung der einzelnen Nutzungsarten
 Emissionen
 
 Grundsätzlich ist jegliche Art von Beschallung untersagt. Dies gilt auch für die indirekte Beschallung
-aus offenen Fenstern oder Türen. § 32 des Übertretungsstrafgesetzes vom 15. Juni 1978 ist anwendbar.
+aus offenen Fenstern oder Türen. Für Beschallungen an Ruhetagen oder von 22.00 Uhr bis 07.00 Uhr
+ist § 5 Abs. 1 lit. b des Übertretungsstrafgesetzes vom 13. Dezember 2019 anwendbar. 7) 8)
 2
 Das Tiefbauamt kann Ausnahmen vorsehen, insbesondere bei Geschäftseröffnung oder Jubiläen.
 3
@@ -848,6 +856,9 @@ Feststoffe und Abfälle sind trocken zusammenzukehren und mit dem betrieblichen 
 § 41
 1
 
+7)
+8)
+
 Möblierung
 
 Ergänzend zu § 37 Abs. 2 NöRV gilt Folgendes:
@@ -855,17 +866,19 @@ a)
 die Möblierung hat einheitlich zu sein;
 b)
 Einrichtungsgegenstände dürfen nicht fest mit dem Bodenbelag verankert werden;
-c)
-ausserhalb der Betriebszeiten ist das Mobiliar geordnet zusammenzustellen und zu si chern;
+unter Verweis auf die Erläuterungen des Tiefbauamtes
+Fassung vom 19. Mai 2023, in Kraft seit 29. Mai 2023 (KB 24.05.2023)
 
 11
 
 Nutzung öffentlicher Raum: Ausführungsbestimmungen
 
+c)
 d)
 
 724.115
 
+ausserhalb der Betriebszeiten ist das Mobiliar geordnet zusammenzustellen und zu si chern;
 Pflanzen sind dezent, mit einer maximalen Höhe von einem Meter, einzusetzen und dür fen im öffentlichen Raum nicht als Trennelement erscheinen.
 
 (2) Mobile Gastronomie (ausserhalb von Märkten; § 39 NöRV)
@@ -899,7 +912,7 @@ Pro Standort wird ein Verkaufsstand zugelassen. Es ist nicht möglich, dass eine
 Betreiber an einem Tag mehrere Standorte bespielt.
 2
 Die Fläche darf, an der Aussenkante des Wetterschutzes gemessen, in der Regel 10 m² betragen. Die
-effektiven Masse richten sich nach den örtlichen Begebenheiten und werden mit der Bewilligung verfügt. Der Stand funktioniert autark und ohne Anschlüsse.
+effektiven Masse richten sich nach den örtlichen Begebenheiten und werden mit der Bewilligung verfügt. Der Stand funktioniert grundsätzlich autark und ohne Anschlüsse. 9) 10)
 3
 Dazugehöriges Mobiliar im Sinne von § 39 Abs. 2 NöRV sind insbesondere Menütafeln und Sonnenschirme.
 1
@@ -927,7 +940,19 @@ Trottoirauslagen (§ 42 NöRV)
 Die Verwendung von Schaufensterpuppen ist nicht gestattet.
 Preisschilder dürfen das Format von DIN A4 nicht überschreiten.
 
+9)
+10)
+
+unter Verweis auf die Erläuterungen des Tiefbauamtes
+Fassung vom 19. Mai 2023, in Kraft seit 29. Mai 2023 (KB 24.05.2023)
+
+12
+
+Nutzung öffentlicher Raum: Ausführungsbestimmungen
+
 § 47
+
+724.115
 
 Reklamereiter (§ 43 NöRV)
 
@@ -935,12 +960,6 @@ Reklamereiter sind gestattet bis zu einer Maximalgrösse von 60 cm auf 85 cm in 
 2
 Reklamereiter dürfen nicht mit Dekorationen versehen werden, welche über das zulässige Mass hinausgehen.
 1
-
-12
-
-Nutzung öffentlicher Raum: Ausführungsbestimmungen
-
-724.115
 
 (4) Zeitungsboxen
 § 48
@@ -962,7 +981,7 @@ Die Herstellung, das Aufstellen, der Betrieb und der Unterhalt der Racks ist Sac
 Veranstaltungen (§ 47 NöRV)
 
 Die Bewilligungsbehörde kann die Einreichung von Konzepten, insbesondere betreffend Sicherheit,
-Abfall, Verkehr und barrierefreie Nutzung, verlangen. 5)
+Abfall, Verkehr und barrierefreie Nutzung, verlangen. 11)
 1
 
 (6) Informieren im öffentlichen Raum
@@ -996,15 +1015,9 @@ Verkaufstätigkeit jeglicher Art und gewinnorientierte Produktewerbung sind nich
 Spenden und die Entgegennahme von Mitgliedschaftsanträgen für Organisationen sind erlaubt.
 5
 Die Benutzung von Lautsprecher- oder Verstärkeranlagen ist untersagt.
-6
-Bei Reklamationen aufgrund der am Stand tätigen Personen oder rechtswidrigen Verhaltens kann das
-Tiefbauamt gegenüber der betreffenden Institution eine Räumung der Aufbauten und/oder ein reduziertes Kontingent verfügen.
-7
-Nach Beendigung der Nutzung ist der Stand umgehend aus dem öffentlichen Raum zu entfernen und
-die beanspruchte Fläche in sauberem Zustand zu hinterlassen. Alle Abfälle sind mitzunehmen und dürfen nicht in öffentlichen Kehrichteimern entsorgt werden.
 1
 
-5)
+11)
 
 Fassung vom 23. Juni 2020, in Kraft seit 1. Januar 2021 (KB 27.06.2020)
 
@@ -1014,9 +1027,15 @@ Nutzung öffentlicher Raum: Ausführungsbestimmungen
 
 724.115
 
+Bei Reklamationen aufgrund der am Stand tätigen Personen oder rechtswidrigen Verhaltens kann das
+Tiefbauamt gegenüber der betreffenden Institution eine Räumung der Aufbauten und/oder ein reduziertes Kontingent verfügen.
+7
+Nach Beendigung der Nutzung ist der Stand umgehend aus dem öffentlichen Raum zu entfernen und
+die beanspruchte Fläche in sauberem Zustand zu hinterlassen. Alle Abfälle sind mitzunehmen und dürfen nicht in öffentlichen Kehrichteimern entsorgt werden.
+8
 Die Verschmutzung des öffentlichen Raumes, wie insbesondere Littering, kann gemäss § 54b Abs. 8
 des kantonalen Übertretungsstrafgesetzes bestraft werden. Werden wiederholt Verschmutzungen festgestellt, kann die Nutzung durch die betreffende Institution eingeschränkt werden.
-8
+6
 
 (7) Private Anlässe
 § 52
@@ -1075,7 +1094,13 @@ Verkehrsteilnehmende durch sie nicht abgelenkt werden. Der Fuss- und Fahrverkehr
 Dekorationen nicht behindert werden.
 1
 
+14
+
+Nutzung öffentlicher Raum: Ausführungsbestimmungen
+
 § 55
+
+724.115
 
 Montage
 
@@ -1083,17 +1108,10 @@ Die Fassadendekorationen sind wind- und sturmsicher an den Liegenschaften zu bef
 2
 Sollten Kandelaber oder Stehleuchten der öffentlichen Beleuchtung (IWB) oder Fahrleitungsmasten
 der BVB zur Montage benützt werden, ist deren Einverständnis erforderlich.
-1
-
-14
-
-Nutzung öffentlicher Raum: Ausführungsbestimmungen
-
-724.115
-
+3
 Der Auf- und Abbau hat in der Innenstadt innerhalb der Güterumschlagszeiten zu erfolgen. Während
 der Arbeiten dürfen der Fuss- und Fahrverkehr nicht behindert oder gefährdet werden.
-3
+1
 
 (9) Fischergalgen (§§ 58 und 59 NöRV)
 § 56
@@ -1136,13 +1154,30 @@ a) Baueinrichtungen
 Begriffe
 
 Als kleine Bauinstallationen gelten mobile Einrichtungen mit einer genutzten Fläche bis zu 10 m²
-und einer Installationszeit von weniger als 10 Tagen. Sie können insbesondere Schuttmulden, Bautoiletten, Gerüste und einzelne Container beinhalten.
+und einer Installationszeit von weniger als 20 Tagen. Sie können insbesondere Schuttmulden, Bautoiletten, Gerüste und einzelne Container beinhalten. 12) 13)
 2
 Als Bauinstallationen gelten mobile Einrichtungen mit einer genutzten Fläche von mehr als 10 m²
-und/oder einer Installationszeit von mehr als 10 Tagen, soweit diese keine Kranböcke oder doppelstö ckige Container beinhalten oder werkhofähnlich sind.
-3
-Als Bauplatzinstallationen gelten feste oder werkhofähnliche Einrichtungen mit einer genutzten Fläche von mehr als 10 m² und einer Installationszeit von mehr als 10 Tagen, die insbesondere Kranbö cke, Fundamente, doppelstöckige Container oder grosse Materiallager beinhalten können. Bauplatzinstallationen können gleichzeitig mehrere Bauinstallationen umfassen.
+und/oder einer Installationszeit von mehr als 20 Tagen, soweit diese keine Kranböcke oder doppelstö ckige Container beinhalten oder werkhofähnlich sind. 14) 15)
 1
+
+12)
+13)
+14)
+15)
+
+unter Verweis auf die Erläuterungen des Tiefbauamtes
+Fassung vom 19. Mai 2023, in Kraft seit 29. Mai 2023 (KB 24.05.2023)
+unter Verweis auf die Erläuterungen des Tiefbauamtes
+Fassung vom 19. Mai 2023, in Kraft seit 29. Mai 2023 (KB 24.05.2023)
+
+15
+
+Nutzung öffentlicher Raum: Ausführungsbestimmungen
+
+724.115
+
+Als Bauplatzinstallationen gelten feste oder werkhofähnliche Einrichtungen mit einer genutzten Fläche von mehr als 10 m² und einer Installationszeit von mehr als 20 Tagen, die insbesondere Kranbö cke, Fundamente, doppelstöckige Container oder grosse Materiallager beinhalten können. Bauplatzinstallationen können gleichzeitig mehrere Bauinstallationen umfassen. 16) 17)
+3
 
 § 59
 
@@ -1152,14 +1187,7 @@ Grundsätzlich haben private Bauinstallationen und Bauplatzinstallationen auf Pr
 der öffentliche Raum in Anspruch genommen werden.
 2
 Es ist untersagt, die bewilligte Fläche zum Parkieren von Autos zu verwenden.
-1
-
-15
-
-Nutzung öffentlicher Raum: Ausführungsbestimmungen
-
-724.115
-
+3
 Eisen und dergleichen dürfen nicht in die Strassen- und Trottoirbeläge eingeschlagen werden. Falls
 Beläge aufgebrochen werden müssen, ist vorgängig ein Aufgrabungsgesuch einzureichen.
 4
@@ -1168,7 +1196,7 @@ In die Strassenentwässerung darf nur unverschmutztes Wasser eingeleitet werden.
 Verschmutzungen sind umgehend zu entfernen.
 6
 Nicht benötigte Flächen sind sofort zu räumen.
-3
+1
 
 § 60
 
@@ -1208,11 +1236,24 @@ die neue Strassenhöhe zu entfernen. Der Abbruch der Fundamente ist der Strassen
 Strassenmeister zur Kontrolle zu melden. Das Auffüllen von Aufgrabungen mit Kiesmaterial darf erst
 nach erfolgter Abnahme durch die zuständige Strassenmeisterin oder den zuständigen Strassenmeister
 erfolgen.
-3
+1
+
+16)
+17)
+
+unter Verweis auf die Erläuterungen des Tiefbauamtes
+Fassung vom 19. Mai 2023, in Kraft seit 29. Mai 2023 (KB 24.05.2023)
+
+16
+
+Nutzung öffentlicher Raum: Ausführungsbestimmungen
+
+724.115
+
 Alle Änderungen, Anpassungen oder Wiederinstandstellungen von öffentlichen oder privaten Einrichtungen wie beispielsweise von Strassen, Trottoirs, Leitungen und ähnlichem, welche durch den
 Einbau, den Bestand sowie durch die Entfernung der in Allmend eingelassenen Bauteile verursacht
 werden, gehen zu Lasten der jeweiligen Verursacherin beziehungsweise des jeweiligen Verursachers.
-1
+3
 
 b) Informationen an Baueinrichtungen
 § 63
@@ -1226,14 +1267,8 @@ Diese Firmenanschriften bestehen aus dem Firmennamen, dem Branchenhinweis und ge
 aus einem Firmensignet.
 1
 
-16
-
-Nutzung öffentlicher Raum: Ausführungsbestimmungen
-
 § 64
 1
-
-724.115
 
 Gerüstwerbung
 
