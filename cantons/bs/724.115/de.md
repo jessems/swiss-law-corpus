@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "724.115"
 title: "Ausführungsbestimmungen zur Verordnung zum Gesetz über die Nutzung des öffentlichen Raumes"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/724.115/versions/5063/show_as_json"
+version: "2023-05-29"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/724.115/versions/6065/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5263"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsbestimmungen zur Verordnung zum Gesetz über die Nutzung des öffent
 
 (ANöRV)
 
-Vom 4. Dezember 2018 (Stand 1. Januar 2021)
+Vom 4. Dezember 2018 (Stand 29. Mai 2023)
 
 Das Bau- und Verkehrsdepartement des Kantons Basel-Stadt,
 
@@ -159,7 +159,7 @@ beschliesst:
 - b) Unterhaltsarbeiten an Fassaden, Fenstern, Türen und Dächern sowie wärmetechnische Dachsanierungen an im Denkmalverzeichnis eingetragenen Bauten;
 - c) liegende Dachflächenfenster (max. 10% der entsprechenden Dachfläche);
 - d) Solaranlagen auf Dächern im öffentlichen Raum, auch von im Denkmalverzeichnis inventarisierten Objekten, wenn sie die Dachfläche im rechten Winkel um höchstens 20 cm überragen, von vorne und von oben gesehen nicht über die Dachfläche hinausragen, reflexionsarm ausgeführt werden und als kompakte Fläche zusammenhängen;
-- e) kleine Bauinstallationen bis 10 m² und bis maximal 10 Tage Installationszeit;
+- e) \* kleine Bauinstallationen bis 10 m² und bis maximal 20 Tage Installationszeit;[^3]
 - f) Weihnachtsbeleuchtungen mittels Überspannung einer Strasse, Weihnachtsbäume in baubewilligten bestehenden Bodenhülsen und an öffentlichen Beleuchtungseinrichtungen;
 - g) private Apéros;
 - h) Informationsstände nach § 49 Abs. 1 NöRV;
@@ -241,7 +241,7 @@ beschliesst:
 
 ###### § 16 Formulare
 
-<sup>1</sup> Für Gesuche sowie Meldungen sind die vom Tiefbauamt entsprechend zur Verfügung gestellten Formulare zu verwenden. Die Formulare können im Internet[^3] eingesehen und elektronisch eingereicht werden.
+<sup>1</sup> Für Gesuche sowie Meldungen sind die vom Tiefbauamt entsprechend zur Verfügung gestellten Formulare zu verwenden. Die Formulare können im Internet[^4] eingesehen und elektronisch eingereicht werden.
 
 ###### § 17 Anzahl Gesuchsunterlagen
 
@@ -315,7 +315,7 @@ beschliesst:
 
 ###### § 22 Einspracheverfahren
 
-<sup>1</sup> Im ordentlichen Bewilligungsverfahren wird mit dem Prüfverfahren ein Einspracheverfahren durchgeführt. Das Einspracheverfahren wird durch die Publikation von Bau- und Nutzungsgesuchen im Kantonsblatt sowie im Internet[^4] eingeleitet. Massgeblich für den Inhalt des Gesuches und den Fristenlauf ist die Publikation im Kantonsblatt.
+<sup>1</sup> Im ordentlichen Bewilligungsverfahren wird mit dem Prüfverfahren ein Einspracheverfahren durchgeführt. Das Einspracheverfahren wird durch die Publikation von Bau- und Nutzungsgesuchen im Kantonsblatt sowie im Internet[^5] eingeleitet. Massgeblich für den Inhalt des Gesuches und den Fristenlauf ist die Publikation im Kantonsblatt.
 
 ###### § 23 Besondere Hinweise bei der Publikation
 
@@ -436,7 +436,7 @@ beschliesst:
 
 ###### § 39 Emissionen
 
-<sup>1</sup> Grundsätzlich ist jegliche Art von Beschallung untersagt. Dies gilt auch für die indirekte Beschallung aus offenen Fenstern oder Türen. § 32 des Übertretungsstrafgesetzes vom 15. Juni 1978 ist anwendbar.
+<sup>1</sup> Grundsätzlich ist jegliche Art von Beschallung untersagt. Dies gilt auch für die indirekte Beschallung aus offenen Fenstern oder Türen. Für Beschallungen an Ruhetagen oder von 22.00 Uhr bis 07.00 Uhr ist § 5 Abs. 1 lit. b des Übertretungsstrafgesetzes vom 13. Dezember 2019 anwendbar.[^6] \*
 
 <sup>2</sup> Das Tiefbauamt kann Ausnahmen vorsehen, insbesondere bei Geschäftseröffnung oder Jubiläen.
 
@@ -475,7 +475,7 @@ beschliesst:
 
 <sup>1</sup> Pro Standort wird ein Verkaufsstand zugelassen. Es ist nicht möglich, dass eine Betreiberin oder ein Betreiber an einem Tag mehrere Standorte bespielt.
 
-<sup>2</sup> Die Fläche darf, an der Aussenkante des Wetterschutzes gemessen, in der Regel 10 m² betragen. Die effektiven Masse richten sich nach den örtlichen Begebenheiten und werden mit der Bewilligung verfügt. Der Stand funktioniert autark und ohne Anschlüsse.
+<sup>2</sup> Die Fläche darf, an der Aussenkante des Wetterschutzes gemessen, in der Regel 10 m² betragen. Die effektiven Masse richten sich nach den örtlichen Begebenheiten und werden mit der Bewilligung verfügt. Der Stand funktioniert grundsätzlich autark und ohne Anschlüsse.[^7] \*
 
 <sup>3</sup> Dazugehöriges Mobiliar im Sinne von § 39 Abs. 2 NöRV sind insbesondere Menütafeln und Sonnenschirme.
 
@@ -627,11 +627,11 @@ beschliesst:
 
 ###### § 58 Begriffe
 
-<sup>1</sup> Als kleine Bauinstallationen gelten mobile Einrichtungen mit einer genutzten Fläche bis zu 10 m² und einer Installationszeit von weniger als 10 Tagen. Sie können insbesondere Schuttmulden, Bautoiletten, Gerüste und einzelne Container beinhalten.
+<sup>1</sup> Als kleine Bauinstallationen gelten mobile Einrichtungen mit einer genutzten Fläche bis zu 10 m² und einer Installationszeit von weniger als 20 Tagen. Sie können insbesondere Schuttmulden, Bautoiletten, Gerüste und einzelne Container beinhalten.[^8] \*
 
-<sup>2</sup> Als Bauinstallationen gelten mobile Einrichtungen mit einer genutzten Fläche von mehr als 10 m² und/oder einer Installationszeit von mehr als 10 Tagen, soweit diese keine Kranböcke oder doppelstöckige Container beinhalten oder werkhofähnlich sind.
+<sup>2</sup> Als Bauinstallationen gelten mobile Einrichtungen mit einer genutzten Fläche von mehr als 10 m² und/oder einer Installationszeit von mehr als 20 Tagen, soweit diese keine Kranböcke oder doppelstöckige Container beinhalten oder werkhofähnlich sind.[^9] \*
 
-<sup>3</sup> Als Bauplatzinstallationen gelten feste oder werkhofähnliche Einrichtungen mit einer genutzten Fläche von mehr als 10 m² und einer Installationszeit von mehr als 10 Tagen, die insbesondere Kranböcke, Fundamente, doppelstöckige Container oder grosse Materiallager beinhalten können. Bauplatzinstallationen können gleichzeitig mehrere Bauinstallationen umfassen.
+<sup>3</sup> Als Bauplatzinstallationen gelten feste oder werkhofähnliche Einrichtungen mit einer genutzten Fläche von mehr als 10 m² und einer Installationszeit von mehr als 20 Tagen, die insbesondere Kranböcke, Fundamente, doppelstöckige Container oder grosse Materiallager beinhalten können. Bauplatzinstallationen können gleichzeitig mehrere Bauinstallationen umfassen.[^10] \*
 
 ###### § 59 Generelles
 
@@ -713,15 +713,33 @@ KB 15.12.2018
 |---|---|---|---|---|
 | 04.12.2018 | 20.12.2018 | Erlass | Erstfassung | KB 15.12.2018 |
 | 23.06.2020 | 01.01.2021 | § 49 Abs. 1 | geändert | KB 27.06.2020 |
+| 19.05.2023 | 29.05.2023 | § 7 Abs. 1, lit. e) | geändert | KB 24.05.2023 |
+| 19.05.2023 | 29.05.2023 | § 39 Abs. 1 | geändert | KB 24.05.2023 |
+| 19.05.2023 | 29.05.2023 | § 44 Abs. 2 | geändert | KB 24.05.2023 |
+| 19.05.2023 | 29.05.2023 | § 58 Abs. 1 | geändert | KB 24.05.2023 |
+| 19.05.2023 | 29.05.2023 | § 58 Abs. 2 | geändert | KB 24.05.2023 |
+| 19.05.2023 | 29.05.2023 | § 58 Abs. 3 | geändert | KB 24.05.2023 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 04.12.2018 | 20.12.2018 | Erstfassung | KB 15.12.2018 |
+| § 7 Abs. 1, lit. e) | 19.05.2023 | 29.05.2023 | geändert | KB 24.05.2023 |
+| § 39 Abs. 1 | 19.05.2023 | 29.05.2023 | geändert | KB 24.05.2023 |
+| § 44 Abs. 2 | 19.05.2023 | 29.05.2023 | geändert | KB 24.05.2023 |
 | § 49 Abs. 1 | 23.06.2020 | 01.01.2021 | geändert | KB 27.06.2020 |
+| § 58 Abs. 1 | 19.05.2023 | 29.05.2023 | geändert | KB 24.05.2023 |
+| § 58 Abs. 2 | 19.05.2023 | 29.05.2023 | geändert | KB 24.05.2023 |
+| § 58 Abs. 3 | 19.05.2023 | 29.05.2023 | geändert | KB 24.05.2023 |
 
 [^1]: SG 724.110
 [^2]: SG 730.110
-[^3]: www.tiefbauamt.bs.ch
-[^4]: www.tiefbauamt.bs.ch
+[^3]: unter Verweis auf die Erläuterungen des Tiefbauamtes
+[^4]: Formulare des Tiefbauamtes
+[^5]: Internetportal Kantonsblatt des Kantons Basel Stadt
+[^6]: unter Verweis auf die Erläuterungen des Tiefbauamtes
+[^7]: unter Verweis auf die Erläuterungen des Tiefbauamtes
+[^8]: unter Verweis auf die Erläuterungen des Tiefbauamtes
+[^9]: unter Verweis auf die Erläuterungen des Tiefbauamtes
+[^10]: unter Verweis auf die Erläuterungen des Tiefbauamtes
