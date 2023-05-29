@@ -4,8 +4,8 @@ sr: "0.211.231.011"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/380"
 title: "Convenzione del 19 ottobre 1996 concernente la competenza, la legge applicabile, il riconoscimento, l'esecuzione e la cooperazione in materia di responsabilità genitoriale e di misure di protezione dei minori (Convenzione dell'Aia sulla protezione dei minori)"
 lang: "it"
-version: "2020-09-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/380/20200903/it/xml/fedlex-data-admin-ch-eli-cc-2009-380-20200903-it-xml-2.xml"
+version: "2023-05-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/380/20230530/it/xml/fedlex-data-admin-ch-eli-cc-2009-380-20230530-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -27,7 +27,7 @@ Ratificata dalla Svizzera con strumento depositato il 27 marzo 2009
 
 Entrata in vigore per la Svizzera il 1° luglio 2009
 
-(Stato 3 settembre 2020)
+(Stato 30 maggio 2023)
 
 Gli Stati firmatari della presente Convenzione,
 
@@ -556,7 +556,7 @@ Email: kindesschutz@bj.admin.ch
 
 www.bj.admin.ch > Società > Protezione internazionale dei minori > Info <br>complementari > Documenti > Lista di indirizzi delle Autorità centrali della <br>Svizzera
 
-Campo d’applicazione il 3 settembre 2020
+Campo d’applicazione il 30 maggio 2023
 
 | Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -564,12 +564,15 @@ Campo d’applicazione il 3 settembre 2020
 | Armenia* | 1° marzo | 2007 A | 1° maggio | 2008 |
 | Australia | 29 aprile | 2003 | 1° agosto | 2003 |
 | Austria* | 22 dicembre | 2010 | 1° aprile | 2011 |
+| Barbados | 11 luglio | 2019 A | 1° maggio | 2020 |
 | Belgio<sup>*</sup> | 28 maggio | 2014 | 1° settembre | 2014 |
 | Bulgaria* | 8 marzo | 2006 A | 1° febbraio | 2007 |
+| Capo Verde | 4 ottobre | 2022 A | 1° agosto | 2023 |
 | Ceca, Repubblica* | 13 marzo | 2000 | 1° gennaio | 2002 |
 | Cipro* | 21 luglio | 2010 | 1° novembre | 2010 |
+| Costa Rica | 29 ottobre | 2020 A | 1° agosto | 2021 |
 | Croazia* | 4 settembre | 2009 | 1° gennaio | 2010 |
-| Cuba<sup>*</sup> | 2 febbraio | 2017 A | 1° dicembre | 2017 |
+| Cuba* | 20 febbraio | 2017 A | 1° dicembre | 2017 |
 | Danimarca<sup>*</sup> | 30 giugno | 2011 | 1° ottobre | 2011 |
 | Groenlandia | 22 aprile | 2016 | 1° luglio | 2016 |
 | Dominicana, Repubblica | 14 dicembre | 2009 A | 1° ottobre | 2010 |
@@ -593,11 +596,11 @@ Campo d’applicazione il 3 settembre 2020
 | Marocco | 22 agosto | 2002 | 1° dicembre | 2002 |
 | Monaco | 14 maggio | 1997 | 1° gennaio | 2002 |
 | Montenegro | 14 febbraio | 2012 A | 1° gennaio | 2013 |
-| Nicaragua | 5 febbraio | 2019 A | 1° dicembre | 2019 |
+| Nicaragua* | 27 febbraio | 2019 A | 1° dicembre | 2019 |
 | Norvegia<sup>*</sup> | 30 marzo | 2016 | 1° luglio | 2016 |
 | Paesi Bassi* | 31 gennaio | 2011 | 1° maggio | 2011 |
 | Curaçao | 31 gennaio | 2011 | 1° maggio | 2011 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 31 gennaio | 2011 | 1° maggio | 2011 |
+| Parte caraibica <br> (Bonaire, Sant’Eustachio e Saba) | 31 gennaio | 2011 | 1° maggio | 2011 |
 | Paraguay | 12 settembre | 2018 A | 1° luglio | 2019 |
 | Polonia* | 27 luglio | 2010 | 1° novembre | 2010 |
 | Portogallo<sup>*</sup> | 14 aprile | 2011 | 1° agosto | 2011 |
@@ -615,7 +618,7 @@ Campo d’applicazione il 3 settembre 2020
 | Ucraina* | 3 aprile | 2007 A | 1° febbraio | 2008 |
 | Ungheria* | 13 gennaio | 2006 | 1° maggio | 2006 |
 | Uruguay | 17 novembre | 2009 | 1° marzo | 2010 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. <br>I testi, francese ed inglese, possono essere consultati sul sito Internet del Consiglio d’Europa: www.coe.int > Explorer > Bureau des Traités > Liste complète, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. I testi in inglese possono essere consultati sul sito Internet del Ministero degli Affari Esteri del Regno dei Paesi Bassi: https://treatydatabase.overheid.nl > English > Treaty Database oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.. |  |  |  |  |
 
 Riserve e dichiarazioni
 
