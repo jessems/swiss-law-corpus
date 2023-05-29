@@ -4,8 +4,8 @@ sr: "0.747.363.321"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084"
 title: "Übereinkommen vom 20. Oktober 1972 über die internationalen Regeln zur Verhütung von Zusammenstössen auf See von 1972 (mit Seestrassenordnung und Anhängen)"
 lang: "de"
-version: "2020-08-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084/20200818/de/xml/fedlex-data-admin-ch-eli-cc-1977-1084_1084_1084-20200818-de-xml-3.xml"
+version: "2023-05-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084/20230530/de/xml/fedlex-data-admin-ch-eli-cc-1977-1084_1084_1084-20230530-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS**1977** 1084; BBl**1975** I 929
 
 Abgeschlossen in London am 20. Oktober 1972 <br>Von der Bundesversammlung genehmigt am 24. September 1975[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 30. Dezember 1975 <br>In Kraft getreten für die Schweiz am 15. Juli 1977
 
-(Stand am 18. August 2020)
+(Stand am 30. Mai 2023)
 
 Die vertragsschliessenden Parteien dieses Übereinkommens
 
@@ -663,7 +663,7 @@ c) Ein manövrierunfähiges Fahrzeug, ein manövrierbehindertes Fahrzeug, ein du
 
 d)[^50] Ein fischendes Fahrzeug vor Anker und ein manövrierbehindertes Fahrzeug, das bei der Ausführung seiner Arbeiten vor Anker liegt, müssen an Stelle der unter Buchstabe g) vorgeschriebenen Signale das unter Buchstabe c) vorgeschriebene Signal geben.
 
-e)[^51] Ein geschlepptes Fahrzeug oder das letzte bemannte Fahrzeug eines Schleppzugs muss mindestens alle 2 Minuten vier aufeinanderfolgende Töne – lang, kurz, kurz, kurz – geben. Dieses Signal muss möglichst unmittelbar nach dem Signal des schleppenden Fahrzeugs gegeben werden.
+e)[^51] Ein geschlepptes Fahrzeug oder, wenn mehr als ein Fahrzeug geschleppt wird, das letzte Fahrzeug des Schleppzugs muss, sofern es bemannt ist, mindestens alle zwei Minuten vier aufeinanderfolgende Töne – lang, kurz, kurz, kurz – geben. Dieses Signal muss möglichst unmittelbar nach dem Signal des schleppenden Fahrzeugs gegeben werden.
 
 f)[^52] Wenn ein schiebendes und ein davor geschobenes Fahrzeug starr miteinander zu einer zusammengesetzten Einheit verbunden sind, gelten sie als ein Maschinenfahrzeug und müssen die in den Buchstaben a) oder b) dieser Regel vorgeschriebenen Signale geben.
 
@@ -1282,7 +1282,7 @@ Geltungsbereich am 18. August 2020
 [^48]: Fassung gemäss Beschluss der Generalversammlung der IMO vom 29. Nov. 2001, in Kraft für die Schweiz seit 29. Nov. 2003 (AS 2025 322).
 [^49]: Fassung gemäss Beschluss der Generalversammlung der IMO vom 29. Nov. 2001, in Kraft für die Schweiz seit 29. Nov. 2003 (AS 2025 322).
 [^50]: Eingefügt am 19. Nov. 1981, in Kraft für die Schweiz seit 1. Juni 1983 (AS 1983 876).
-[^51]: Ursprünglich Bst. d.
+[^51]: Ursprünglich Bst. d. Berichtigung vom 30. Mai 2023 (AS 2023 257).
 [^52]: Ursprünglich Bst. e.
 [^53]: Ursprünglich Bst. f.
 [^54]: Ursprünglich Bst. g.
