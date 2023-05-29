@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/380"
 title: "Convention du 19 octobre 1996 concernant la compétence, la loi applicable, la reconnaissance, l'exécution et la coopération en matière de responsabilité parentale et de mesures de protection des enfants (Convention HCCH Protection des enfants de 1996, CLaH 96)"
 short: "CLaH 96"
 lang: "fr"
-version: "2020-09-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/380/20200903/fr/xml/fedlex-data-admin-ch-eli-cc-2009-380-20200903-fr-xml-2.xml"
+version: "2023-05-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/380/20230530/fr/xml/fedlex-data-admin-ch-eli-cc-2009-380-20230530-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Texte original
 
 Convention<br>concernant la compétence, la loi applicable, la reconnaissance, l’exécution et la coopération en matière de responsabilité parentale et de mesures de protection des enfants
 
-(CLaH96)
+(Convention HCCH Protection des enfants de 1996, CLaH96)
 
 Conclue à La Haye le 19 octobre 1996
 
@@ -28,7 +28,7 @@ Instrument de ratification déposé par la Suisse le 27 mars 2009
 
 Entrée en vigueur pour la Suisse le 1<sup>er</sup> juillet 2009
 
-(Etat le 3 septembre 2020)
+(État le 30 mai 2023)
 
 Les États signataires de la présente Convention,
 
@@ -557,7 +557,7 @@ Courriel: kindesschutz@bj.admin.ch
 
 www.bj.admin.ch > Société > Protection internationale des enfants > Infos complémentaires > Documents > Liste d’adresses des Autorités centrales en Suisse
 
-Champ d’application le 3 septembre 2020
+Champ d’application le 30 mai 2023
 
 | États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -566,11 +566,14 @@ Champ d’application le 3 septembre 2020
 | Arménie* | 1<sup>er</sup> mars | 2007 A | 1<sup>er</sup> mai | 2008 |
 | Australie | 29 avril | 2003 | 1<sup>er</sup> août | 2003 |
 | Autriche* | 22 décembre | 2010 | 1<sup>er</sup> avril | 2011 |
+| Barbade | 11 juillet | 2019 A | 1<sup>er</sup> mai | 2020 |
 | Belgique<sup>*</sup> | 28 mai | 2014 | 1<sup>er</sup> septembre | 2014 |
 | Bulgarie* | 8 mars | 2006 A | 1<sup>er</sup> février | 2007 |
+| Cap-Vert | 4 octobre | 2022 A | 1<sup>er</sup> août | 2023 |
 | Chypre* | 21 juillet | 2010 | 1<sup>er</sup> novembre | 2010 |
+| Costa Rica | 29 octobre | 2020 A | 1<sup>er</sup> août | 2021 |
 | Croatie* | 4 septembre | 2009 | 1<sup>er</sup> janvier | 2010 |
-| Cuba<sup>*</sup> | 2 février | 2017 A | 1<sup>er</sup> décembre | 2017 |
+| Cuba* | 20 février | 2017 A | 1<sup>er</sup> décembre | 2017 |
 | Danemark<sup>*</sup> | 30 juin | 2011 | 1<sup>er</sup> octobre | 2011 |
 | Groenland | 22 avril | 2016 | 1<sup>er</sup> juillet | 2016 |
 | Équateur | 5 novembre | 2002 A | 1<sup>er</sup> septembre | 2003 |
@@ -594,7 +597,7 @@ Champ d’application le 3 septembre 2020
 | Maroc | 22 août | 2002 | 1<sup>er</sup> décembre | 2002 |
 | Monaco | 14 mai | 1997 | 1<sup>er</sup> janvier | 2002 |
 | Monténégro | 14 février | 2012 A | 1<sup>er</sup> janvier | 2013 |
-| Nicaragua | 5 février | 2019 A | 1<sup>er</sup> décembre | 2019 |
+| Nicaragua* | 27 février | 2019 A | 1<sup>er</sup> décembre | 2019 |
 | Norvège<sup>*</sup> | 30 mars | 2016 | 1<sup>er</sup> juillet | 2016 |
 | Paraguay | 12 septembre | 2018 A | 1<sup>er</sup> juillet | 2019 |
 | Pays-Bas* | 31 janvier | 2011 | 1<sup>er</sup> mai | 2011 |
@@ -616,7 +619,7 @@ Champ d’application le 3 septembre 2020
 | Turquie<sup>*</sup> | 7 octobre | 2016 | 1<sup>er</sup> février | 2017 |
 | Ukraine* | 3 avril | 2007 A | 1<sup>er</sup> février | 2008 |
 | Uruguay | 17 novembre | 2009 | 1<sup>er</sup> mars | 2010 |
-| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de la Conférence de La Haye: www.hcch.net/ > Français > Instruments > Conventions, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet du Gouvernement des Pays-Bas: www.overheid.nl > English > Treaty Database, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 Réserves et déclarations
 
@@ -624,9 +627,9 @@ Suisse
 
 Réserve prévue à l’art. 55 par. 1 let. b, conformément à l’art. 60:
 
-la Suisse se réserve le droit de ne pas reconnaître une responsabilité parentale ou une mesure qui serait incompatible avec une mesure prise par ses autorités par rapport aux biens d'un enfant situés sur son territoire.
+la Suisse se réserve le droit de ne pas reconnaître une responsabilité parentale ou une mesure qui serait incompatible avec une mesure prise par ses autorités par rapport aux biens d’un enfant situés sur son territoire.
 
-[^1]: Art. 1 al. 1 let. a de l'AF du 21 déc. 2007 (RO 2009 3077).
+[^1]: Art. 1 al. 1 let. a de l’AF du 21 déc. 2007 (RO 2009 3077).
 [^2]: RS 0.211.231.01
 [^3]: RS 0.107
 [^4]: RS 0.211.230.02
