@@ -4,8 +4,8 @@ sr: "0.747.363.321"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084"
 title: "Convenzione del 20 ottobre 1972 sul regolamento internazionale del 1972 per prevenire gli abbordi in mare (con R e All.)"
 lang: "it"
-version: "2020-08-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084/20200818/it/xml/fedlex-data-admin-ch-eli-cc-1977-1084_1084_1084-20200818-it-xml-3.xml"
+version: "2023-05-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084/20230530/it/xml/fedlex-data-admin-ch-eli-cc-1977-1084_1084_1084-20230530-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione<br>sul regolamento internazionale del 1972<br>per prevenire gli abbo
 
 Conchiusa a Londra il 20 ottobre 1972<br>Approvata dall’Assemblea federale il 24 settembre 1975[^1]<br>Ratificata dalla Svizzera con strumento depositato il 30 dicembre 1975<br>Entrata in vigore per la Svizzera il 15 luglio 1977
 
-(Stato 18 agosto 2020)
+(Stato 30 maggio 2023)
 
 Le Parti della presente Convenzione,
 
@@ -1282,7 +1282,7 @@ Campo d’applicazione il 18 agosto 2020
 [^46]: Nuovo testo giusta la Dec. dell’OMI del 29 nov. 2001, in vigore per la Svizzera dal 29 nov. 2003 (RU 2025 322).
 [^47]: Nuovo testo giusta la Dec. dell’OMI del 29 nov. 2001, in vigore per la Svizzera dal 29 nov. 2003 (RU 2025 322).
 [^48]: Introdotto dall’emendamento del 19 nov. 1981, in vigore per la Svizzera dal 1° giu. 1983 (RU 1983 876).
-[^49]: Originaria lett. d.
+[^49]: Originaria lett. d. La correzione del 30 mag. 2023 concerne soltanto il testo tedesco (RU 2023 257).
 [^50]: Originaria lett. e.
 [^51]: Originaria lett. f.
 [^52]: Originaria lett. g.

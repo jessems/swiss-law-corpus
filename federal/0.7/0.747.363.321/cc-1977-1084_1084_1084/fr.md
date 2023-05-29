@@ -4,8 +4,8 @@ sr: "0.747.363.321"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084"
 title: "Convention du 20 octobre 1972 sur le règlement international de 1972 pour prévenir les abordages en mer (avec règlement et annexes)"
 lang: "fr"
-version: "2020-08-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084/20200818/fr/xml/fedlex-data-admin-ch-eli-cc-1977-1084_1084_1084-20200818-fr-xml-3.xml"
+version: "2023-05-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1084_1084_1084/20230530/fr/xml/fedlex-data-admin-ch-eli-cc-1977-1084_1084_1084-20230530-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convention<br>sur le règlement international de 1972<br>pour prévenir les abor
 
 Conclue à Londres le 20 octobre 1972<br>Approuvée par l’Assemblée fédérale le 24 septembre 1975[^1]<br>Instrument de ratification déposé par la Suisse le 30 décembre 1975<br>Entrée en vigueur pour la Suisse le 15 juillet 1977
 
-(État le 18 août 2020)
+(État le 30 mai 2023)
 
 Les parties à la présente Convention,
 
@@ -1277,7 +1277,7 @@ Champ d’application le 18 août 2020
 [^47]: Nouvelle teneur selon la D de l’OMI du 29 nov. 2001, en vigueur pour la Suisse depuis le 29 nov. 2003 (RO 2025 322).
 [^48]: Introduit par les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
 [^49]: Introduit par les Am. du 19 nov. 1981, en vigueur depuis le 1er juin 1983 (RO 1983 876).
-[^50]: Anciennement lettre d).
+[^50]: Anciennement lettre d). Erratum du 30 mai 2023, ne concerne que le texte allemand (RO 2023 257).
 [^51]: Anciennement lettre e).
 [^52]: Anciennement lettre f).
 [^53]: Anciennement lettre g).
