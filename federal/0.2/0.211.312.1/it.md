@@ -4,8 +4,8 @@ sr: "0.211.312.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/1370_1366_1366"
 title: "Convenzione del 5 ottobre 1961 sui conflitti di leggi relativi alla forma delle disposizioni testamentarie"
 lang: "it"
-version: "2017-10-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1370_1366_1366/20171003/it/xml/fedlex-data-admin-ch-eli-cc-1971-1370_1366_1366-20171003-it-xml-2.xml"
+version: "2023-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1370_1366_1366/20230531/it/xml/fedlex-data-admin-ch-eli-cc-1971-1370_1366_1366-20230531-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Convenzione <br>sui conflitti di legge relativi <br>alla forma delle disposizioni testamentarie
 
-Conchiusa all’Aia il 5 ottobre 1961
+Conchiusa all’Aia il 5 ottobre 1961<br>Approvata dall’Assemblea federale l’8 giugno 1971[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il 18 agosto 1971<br>Entrata in vigore per la Svizzera il 17 ottobre 1971
 
-Approvata dall’Assemblea federale l’8 giugno 1971[^1]
-
-Istrumento di ratificazione depositato dalla Svizzera il 18 agosto 1971
-
-Entrata in vigore per la Svizzera il 17 ottobre 1971
-
-(Stato 3 ottobre 2017) (Stato 3 ottobre 2017)
+(Stato 31 maggio 2023)
 
 Gli Stati firmatari della presente Convenzione,
 
@@ -169,9 +163,9 @@ Fatto all’Aia, il 5 ottobre 1961, nelle lingue francese e inglese, il testo fr
 
 (Seguono le firme)
 
-Campo d’applicazione il 3 ottobre 2017
+Campo d’applicazione il 31 maggio 2023
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania<sup>*</sup> | 25 ottobre | 2013 A | 24 dicembre | 2013 |
 | Antigua e Barbuda | 17 maggio | 1985 S | 1° novembre | 1981 |
@@ -179,8 +173,8 @@ Campo d’applicazione il 3 ottobre 2017
 | Australia<sup>*</sup> | 22 settembre | 1986 A | 21 novembre | 1986 |
 | Stati australiani e territori <br> continentali australiani | 22 settembre | 1986 A | 21 novembre | 1986 |
 | Territorio australiano <br> dell'Antartico | 22 settembre | 1986 A | 21 novembre | 1986 |
-| Territorio delle Isole del mare di Corallo | 22 settembre | 1986 A | 21 novembre | 1986 |
-| Territorio dell’Isola di Heard e delle Isole McDonald | 22 settembre | 1986 A | 21 novembre | 1986 |
+| Territorio delle Isole del mare<br> di Corallo | 22 settembre | 1986 A | 21 novembre | 1986 |
+| Territorio dell’Isola di Heard e<br> delle Isole McDonald | 22 settembre | 1986 A | 21 novembre | 1986 |
 | Austria<sup>*</sup> | 28 ottobre | 1963 | 5 gennaio | 1964 |
 | Belgio<sup>*</sup> | 20 ottobre | 1971 | 19 dicembre | 1971 |
 | Bosnia e Erzegovina | 1° ottobre | 1993 S | 6 marzo | 1992 |
@@ -191,10 +185,11 @@ Campo d’applicazione il 3 ottobre 2017
 | Croazia | 23 aprile | 1993 S | 8 ottobre | 1991 |
 | Danimarca | 21 luglio | 1976 | 19 settembre | 1976 |
 | Estonia<sup>*</sup> | 13 maggio | 1998 A | 12 luglio | 1998 |
+| Eswatini<sup>*</sup> | 23 novembre | 1970 A | 22 gennaio | 1971 |
 | Figi<sup>*</sup> | 19 luglio | 1971 S | 10 ottobre | 1970 |
 | Finlandia | 24 giugno | 1976 | 23 agosto | 1976 |
 | Francia<sup>*</sup> | 20 settembre | 1967 | 19 novembre | 1967 |
-| Dipartimenti europei e <br> d’oltremare e territori d’oltremare | 20 settembre | 1967 A | 19 novembre | 1967 |
+| Dipartimenti europei e <br> d’oltremare e territori <br> d’oltremare | 20 settembre | 1967 A | 19 novembre | 1967 |
 | Germania | 2 novembre | 1965 | 1° gennaio | 1966 |
 | Giappone | 3 giugno | 1964 | 2 agosto | 1964 |
 | Grecia | 3 giugno | 1983 | 2 agosto | 1983 |
@@ -203,7 +198,7 @@ Campo d’applicazione il 3 ottobre 2017
 | Israele | 11 novembre | 1977 A | 10 gennaio | 1978 |
 | Lesotho | 1° giugno | 1977 S | 4 ottobre | 1966 |
 | Lussemburgo<sup>*</sup> | 7 dicembre | 1978 | 5 febbraio | 1979 |
-| Macedonia | 23 settembre | 1993 S | 8 settembre | 1991 |
+| Macedonia del Nord | 23 settembre | 1993 S | 8 settembre | 1991 |
 | Maurizio | 24 agosto | 1970 S | 12 marzo | 1968 |
 | Moldova<sup>*</sup> | 11 agosto | 2011 A | 10 ottobre | 2011 |
 | Montenegro | 1° marzo | 2007 S | 3 giugno | 2006 |
@@ -229,15 +224,14 @@ Campo d’applicazione il 3 ottobre 2017
 | Svezia | 9 luglio | 1976 | 7 settembre | 1976 |
 | Ucraina<sup>*</sup> | 15 marzo | 2011 A | 14 maggio | 2011 |
 | Svizzera<sup>*</sup> | 18 agosto | 1971 | 10 ottobre | 1971 |
-| Swaziland<sup>*</sup> | 23 novembre | 1970 A | 22 gennaio | 1971 |
-| Tonga<sup>*</sup> | 10 agosto | 1978 S | 14 febbraio | 1965 |
+| Tonga<sup>*</sup> | 10 agosto | 1978 S | 4 giugno | 1970 |
 | Turchia<sup>*</sup> | 23 agosto | 1983 A | 22 ottobre | 1983 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet della Conferenza dell’Aja www.hcch.net/fr/instruments/conventions oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup>Dal 23 ago. 1968 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 16 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in inglese, può essere consultato sul sito Internet del Ministero degli Affari Esteri del Regno dei Paesi Bassi: www.overheid.nl > English > Treaty Database > 009050 oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione dei Trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>a</sup> Dal 23 ago. 1968 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 16 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997. |  |  |  |  |
 
 Riserve e dichiarazioni
 
-Svizzera**[^2]**
+Svizzera[^2]
 
 Al momento della ratificazione, la Svizzera ha fatto uso della riserva prevista nell’articolo 10. Pertanto, essa non riconoscerà le disposizioni testamentarie fatte, salvo in circostanze straordinarie, nella forma orale da un suo cittadino non avente alcuna altra cittadinanza.
 

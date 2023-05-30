@@ -4,8 +4,8 @@ sr: "0.211.312.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/1370_1366_1366"
 title: "Übereinkommen vom 5. Oktober 1961 über das auf die Form letztwilliger Verfügungen anzuwendende Recht"
 lang: "de"
-version: "2017-10-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1370_1366_1366/20171003/de/xml/fedlex-data-admin-ch-eli-cc-1971-1370_1366_1366-20171003-de-xml-2.xml"
+version: "2023-05-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1370_1366_1366/20230531/de/xml/fedlex-data-admin-ch-eli-cc-1971-1370_1366_1366-20230531-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 18. August 1971
 
 In Kraft getreten für die Schweiz am 17. Oktober 1971
 
-(Stand am 3. Oktober 2017)
+(Stand am 31. Mai 2023)
 
 Die Unterzeichnerstaaten dieses Übereinkommens,
 
@@ -169,7 +169,7 @@ Geschehen in Den Haag, am 5. Oktober 1961, in englischer und französischer Spra
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 3. Oktober 2017
+Geltungsbereich am 31. Mai 2023
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -177,16 +177,16 @@ Geltungsbereich am 3. Oktober 2017
 | Antigua und Barbuda | 17. Mai | 1985 N | 1. November | 1981 |
 | Armenien* | 1. März | 2007 B | 30. April | 2007 |
 | Australien* | 22. September | 1986 B | 21. November | 1986 |
-| Australisches Antarktis- Territorium | 22. September | 1986 B | 21. November | 1986 |
-| Bundesstaaten Australiens und Territorien Australiens auf dem Kontinent | 22. September | 1986 B | 21. November | 1986 |
+| Australisches Antarktis-<br> Territorium | 22. September | 1986 B | 21. November | 1986 |
+| Bundesstaaten Australiens und <br> Territorien Australiens auf dem <br> Kontinent | 22. September | 1986 B | 21. November | 1986 |
 | Korallensee-Territorium | 22. September | 1986 B | 21. November | 1986 |
-| Territorium der Insel Heard und der Mc Donald-Inseln | 22. September | 1986 B | 21. November | 1986 |
+| Territorium der Insel Heard und <br> der Mc Donald-Inseln | 22. September | 1986 B | 21. November | 1986 |
 | Belgien* | 20. Oktober | 1971 | 19. Dezember | 1971 |
 | Bosnien und Herzegowina | 1. Oktober | 1993 N | 6. März | 1992 |
 | Botsuana* | 18. November | 1968 B | 17. Januar | 1969 |
 | Brunei | 10. Mai | 1988 B | 9. Juli | 1988 |
 | China |  |  |  |  |
-| Hongkong<sup>a</sup> | 16. Juni | 1997 | 1. Juli | 1997 |
+| Hongkong <sup>a</sup> | 16. Juni | 1997 | 1. Juli | 1997 |
 | Dänemark | 21. Juli | 1976 | 19. September | 1976 |
 | Deutschland | 2. November | 1965 | 1. Januar | 1966 |
 | Estland* | 13. Mai | 1998 B | 12. Juli | 1998 |
@@ -194,7 +194,7 @@ Geltungsbereich am 3. Oktober 2017
 | Fidschi* | 19. Juli | 1971 N | 10. Oktober | 1970 |
 | Finnland | 24. Juni | 1976 | 23. August | 1976 |
 | Frankreich* | 20. September | 1967 | 19. November | 1967 |
-| Europäische Departemente, <br> Überseeische Departemente und Gebiete | 20. September | 1967 B | 19. November | 1967 |
+| Europäische Departemente, <br> Überseeische Departemente und <br> Gebiete | 20. September | 1967 B | 19. November | 1967 |
 | Grenada | 3. Juni | 1985 N | 7. Februar | 1974 |
 | Griechenland | 3. Juni | 1983 | 2. August | 1983 |
 | Irland | 3. August | 1967 B | 2. Oktober | 1967 |
@@ -208,7 +208,7 @@ Geltungsbereich am 3. Oktober 2017
 | Montenegro | 1. März | 2007 N | 3. Juni | 2006 |
 | Niederlande* | 2. Juni | 1982 | 1. August | 1982 |
 | Aruba | 1. Januar | 1986 | 2. März | 1986 |
-| Mazedonien | 23. September | 1993 N | 8. September | 1991 |
+| Nordmazedonien | 23. September | 1993 N | 8. September | 1991 |
 | Norwegen | 2. November | 1972 | 1. Januar | 1973 |
 | Österreich* | 28. Oktober | 1963 | 5. Januar | 1964 |
 | Polen* | 3. September | 1969 B | 2. November | 1969 |
@@ -218,26 +218,26 @@ Geltungsbereich am 3. Oktober 2017
 | Slowenien | 8. Juni | 1992 N | 25. Juni | 1991 |
 | Spanien | 11. April | 1988 | 10. Juni | 1988 |
 | Südafrika* | 5. Oktober | 1970 B | 4. Dezember | 1970 |
-| Tonga* | 10. August | 1978 N | 14. Februar | 1965 |
+| Tonga* | 10. August | 1978 N | 4. Juni | 1970 |
 | Türkei* | 23. August | 1983 B | 22. Oktober | 1983 |
 | Ukraine* | 15. März | 2011 B | 14. Mai | 2011 |
 | Vereinigtes Königreich* | 6. November | 1963 | 5. Januar | 1964 |
-| Anguilla<sup>*</sup> | 16. Dezember | 1964 | 14. Februar | 1965 |
-| Bermudas<sup>*</sup> | 16. Dezember | 1964 | 14. Februar | 1965 |
-| Britische Jungferninseln<sup>*</sup> | 16. Dezember | 1964 | 14. Februar | 1965 |
-| Falklandinseln<sup>*</sup> | 16. Dezember | 1964 | 14. Februar | 1965 |
-| Gibraltar<sup>*</sup> | 16. Dezember | 1964 | 14. Februar | 1965 |
-| Insel Man<sup>*</sup> | 16. Dezember | 1964 | 14. Februar | 1965 |
-| Kaimaninseln<sup>*</sup> | 16. Dezember | 1964 | 14. Februar | 1965 |
-| Montserrat<sup>*</sup> | 16. Dezember | 1964 | 14. Februar | 1965 |
-| St. Helena<sup>*</sup> | 16. Dezember | 1964 | 14. Februar | 1965 |
-| Turks- und Caicosinseln<sup>*</sup> | 16. Dezember | 1964 | 14. Februar | 1965 |
-| * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Haager Konferenz: http://hcch.e-vision.nl/index_fr.php eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden |  |  |  |  |
-| <sup>a</sup>Vom 23. August 1968 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer Ausdehnungserklärung des VereinigtenKönigreichs in Hongkong anwendbar. Seit dem 1. Juli 1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 16. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |  |
+| Anguilla* | 16. Dezember | 1964 | 14. Februar | 1965 |
+| Bermudas* | 16. Dezember | 1964 | 14. Februar | 1965 |
+| Britische Jungferninseln* | 16. Dezember | 1964 | 14. Februar | 1965 |
+| Falklandinseln* | 16. Dezember | 1964 | 14. Februar | 1965 |
+| Gibraltar* | 16. Dezember | 1964 | 14. Februar | 1965 |
+| Insel Man* | 16. Dezember | 1964 | 14. Februar | 1965 |
+| Kaimaninseln* | 16. Dezember | 1964 | 14. Februar | 1965 |
+| Montserrat* | 16. Dezember | 1964 | 14. Februar | 1965 |
+| St. Helena* | 16. Dezember | 1964 | 14. Februar | 1965 |
+| Turks- und Caicosinseln* | 16. Dezember | 1964 | 14. Februar | 1965 |
+| * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die englischen Texte können auf der Internetseite der Niederländischen Regierung: www.overheid.nl > English > Treaty Database > 009050 eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| <sup>a</sup> Vom 23. August 1968 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer Ausdehnungserklärung des VereinigtenKönigreichs in Hongkong anwendbar. Seit dem <br>1. Juli 1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 16. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |  |
 
 # Vorbehalte und Erklärungen
 
-Schweiz**[^2]**
+Schweiz[^2]
 
 Anlässlich der Ratifikation des Übereinkommens hat die Schweiz den Vorbehalt gemäss Artikel 10 geltend gemacht. Sie wird infolge dessen letztwillige Verfügungen nicht anerkennen, die einer ihrer Staatsangehörigen, der keine andere Staatsangehörigkeit besass, ausgenommen den Fall aussergewöhnlicher Umstände, in mündlicher Form errichtet hat.
 
