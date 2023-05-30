@@ -1,35 +1,28 @@
 ---
 jurisdiction: "GE"
 number: "F 2 10.02"
-title: "Règlement d'application de l'ordonnance fédérale sur l'introduction progressive de la libre circulation des personnes entre, d'une part, la Confédération suisse et, d'autre part, l’Union européenne et ses Etats membres, ainsi qu'entre les Etats membres de l'Association européenne de libre-échange"
+title: "Règlement d'application de l'ordonnance fédérale sur la libre circulation des personnes"
 lang: "fr"
-version: "2019-05-14"
-source: "https://www.lexfind.ch/tolv/218534/fr"
+version: "2023-05-31"
+source: "https://www.lexfind.ch/tolv/230447/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31829"
 format: "pdf"
 ---
 
-rsGE F 2 10.02: Règlement d'application de l'ordonnance fédérale sur l'introduction ...
+rsGE F 2 10.02: Règlement d'application de l'ordonnance fédérale sur la libre circulation des ...
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 14 mai 2019
+Dernières modifications au 31 mai 2023
 
 Règlement d'application de
-l'ordonnance fédérale sur
-l'introduction progressive de la
-libre circulation des personnes
-entre, d'une part, la Confédération
-suisse et, d'autre part, l’Union
-européenne et ses Etats membres,
-ainsi qu'entre les Etats membres
-de l'Association européenne de
-libre-échange
+l'ordonnance fédérale sur la libre
+circulation des personnes
 (RaOLCP)
 
 F 2 10.02
 
-(9)
+(14)
 
 du 28 juin 2006
 (Entrée en vigueur : 6 juillet 2006)
@@ -39,13 +32,11 @@ vu l'accord entre la Confédération suisse, d'une part, et la Communauté europ
 d'autre part, sur la libre circulation des personnes, du 21 juin 1999 (ci-après : ALCP);
 vu l'accord amendant la convention du 4 janvier 1960 instituant l'Association européenne de libre-échange, du
 21 juin 2001 (ci-après : AELE);
-vu la loi fédérale sur les conditions minimales de travail et de salaire applicables aux travailleurs détachés en
-Suisse et sur les mesures d'accompagnement, du 8 octobre 1999 (ci-après : la loi sur les travailleurs détachés),
-et son ordonnance d'application, du 21 mai 2003;
+vu la loi fédérale sur les mesures d’accompagnement applicables aux travailleurs détachés et aux contrôles
+des salaires minimaux prévus par les contrats-types de travail, du 8 octobre 1999 (ci-après : la loi sur les
+travailleurs détachés), et l’ordonnance fédérale sur les travailleurs détachés en Suisse, du 21 mai 2003; (14)
 vu la loi fédérale sur les étrangers, du 16 décembre 2005 (ci-après : la loi fédérale sur les étrangers);
-vu l'ordonnance fédérale sur l'introduction progressive de la libre circulation des personnes entre, d'une part, la
-Confédération suisse et, d'autre part, l’Union européenne et ses Etats membres, ainsi qu'entre les Etats
-membres de l'Association européenne de libre-échange, du 22 mai 2002;(9)
+vu l’ordonnance fédérale sur la libre circulation des personnes, du 22 mai 2002; (14)
 vu l'ordonnance fédérale relative à l'admission, au séjour et à l'exercice d'une activité lucrative, du 24 octobre
 2007;
 vu la loi d'application de la loi fédérale sur les étrangers, du 16 juin 1988;
@@ -58,22 +49,14 @@ Titre I
 
 Dispositions générales
 
-Art. 1(9)
-But
-Le présent règlement met en œuvre l'ordonnance fédérale sur l'introduction progressive de la libre circulation
-des personnes entre, d'une part, la Confédération suisse et, d'autre part, l’Union européenne et ses Etats
-membres, ainsi qu'entre les Etats membres de l'Association européenne de libre-échange, du 22 mai 2002 (ciaprès : OLCP).
+Art. 1(14) But
+Le présent règlement met en œuvre l'ordonnance fédérale sur la libre circulation des personnes, du 22 mai
+2002 (ci-après : OLCP).
 Art. 2(9)
 Autorités compétentes
-1 Le département de la sécurité, de l’emploi et de la santé(13) (ci-après : département) est chargé de l'application
-de l'OLCP.
-
-Source SILGENEVE PUBLIC, 1
-
-rsGE F 2 10.02: Règlement d'application de l'ordonnance fédérale sur l'introduction ...
-2 Le département prend
-
-l'avis du conseil de surveillance du marché de l'emploi pour toutes les questions
+1 Le département chargé de la sécurité (ci-après : département), ainsi que le département chargé de la
+régulation du marché du travail, sont les autorités cantonales d'application de l'OLCP.(14)
+2 Le département prend l'avis du conseil de surveillance du marché de l'emploi pour toutes les questions
 relatives à l'application du présent règlement.
 3 Le département, soit pour lui l'office cantonal de la population et des migrations, reçoit les demandes
 d'autorisation de séjour et détermine sous quel statut elles doivent être examinées.
@@ -81,13 +64,13 @@ d'autorisation de séjour et détermine sous quel statut elles doivent être exa
 du travail les demandes qui relèvent de sa compétence au sens du présent règlement.
 5 L'office cantonal de la population et des migrations et l'office cantonal de l’inspection et des relations du travail
 instruisent les demandes, conformément aux titres II, IIA et III du présent règlement. (12)
-6 Le département, soit pour lui l'office cantonal de l'inspection et des relations du travail, prononce l'amende
-prévue à l'article 32a OLCP.(12)
-Art. 3(11)
-Compétence de la commission tripartite pour l'économie
+Art. 3(11) Compétence de la commission tripartite pour l'économie
 La commission tripartite pour l'économie, dépendant du conseil de surveillance du marché de l'emploi, instituée
 par l'article 16, alinéa 2, de la loi sur le service de l'emploi et la location de services (13), du 18 septembre 1992,
 est chargée de rendre un préavis concernant les demandes d'autorisation de travail qui relèvent de l'office
+Source SILGENEVE PUBLIC, 1
+
+rsGE F 2 10.02: Règlement d'application de l'ordonnance fédérale sur la libre circulation des ...
 cantonal de l'inspection et des relations du travail. La commission tripartite pour l'économie peut toutefois
 renoncer à examiner certaines catégories de demandes.
 Art. 4(9)
@@ -142,14 +125,10 @@ Chapitre II
 
 (3)
 
-Art. 9
-
 Prestations de services inférieures à 90 jours ou à 3 mois consécutifs
 
+Art. 9
 Travailleurs détachés
-Source SILGENEVE PUBLIC, 2
-
-rsGE F 2 10.02: Règlement d'application de l'ordonnance fédérale sur l'introduction ...
 Les prestations de services exécutées par des travailleurs détachés, dont la durée n’excède pas 90 jours par
 année civile ou 3 mois consécutifs, sont régies par la loi sur les travailleurs détachés et son ordonnance
 d'application, ainsi que par la loi sur l'inspection et les relations du travail, du 12 mars 2004.
@@ -164,7 +143,11 @@ Art. 11(4) Prestations de services soumises à autorisation
 1 La procédure d’annonce ne s’applique ni aux activités des agences de placement et de location de services
 établies à l'étranger, ni aux services financiers dont l’exercice exige une autorisation préalable sur le territoire
 suisse et dont le prestataire est soumis à un contrôle des autorités publiques.
+Source SILGENEVE PUBLIC, 2
+
+rsGE F 2 10.02: Règlement d'application de l'ordonnance fédérale sur la libre circulation des ...
 2 Dans ces domaines, le prestataire doit déposer une demande d'autorisation à l'office cantonal de la population
+
 et des migrations au moyen du formulaire officiel. La demande est transmise à l'office cantonal de l'inspection
 et des relations du travail pour décision et est régie notamment par la loi fédérale sur les étrangers et
 l'ordonnance fédérale relative à l'admission, au séjour et à l'exercice d'une activité lucrative, du 24 octobre
@@ -228,11 +211,7 @@ cantonal de l’inspection et des relations du travail pour décision.
 2 L’office cantonal de l’inspection et des relations du travail prend sa décision après consultation de la
 commission tripartite pour l’économie, sous la forme d’un préavis.
 Art. 16A(12) Autorisations de séjour de courte durée L UE/AELE (pour une durée supérieure à 4 mois)
-Source SILGENEVE PUBLIC, 3
-
-rsGE F 2 10.02: Règlement d'application de l'ordonnance fédérale sur l'introduction ...
 1 L’office cantonal de la population et des migrations transmet les demandes d’octroi d’unités nouvelles à l’office
-
 cantonal de l’inspection et des relations du travail pour décision.
 2 L’office cantonal de l’inspection et des relations du travail prend sa décision après consultation de la
 commission tripartite pour l’économie, sous la forme d’un préavis.
@@ -246,7 +225,11 @@ cantonal de l’inspection et des relations du travail pour décision.
 conditions de qualification au sens de l’article 23 de la loi fédérale sur les étrangers ne sont pas remplies.
 3 L’office cantonal de l’inspection et des relations du travail décide si les conditions de qualification sont
 remplies.
+Source SILGENEVE PUBLIC, 3
+
+rsGE F 2 10.02: Règlement d'application de l'ordonnance fédérale sur la libre circulation des ...
 4 Sont soumises au préavis de la commission tripartite pour l’économie les demandes concernant les travailleurs
+
 prenant emploi pour la première fois.
 
 Chapitre III
@@ -300,9 +283,7 @@ Chapitre V
 (12)
 
 Prestations de service inférieures à 90 jours ou à 3 mois consécutifs
-Source SILGENEVE PUBLIC, 4
 
-rsGE F 2 10.02: Règlement d'application de l'ordonnance fédérale sur l'introduction ...
 Art. 16G(12) Principe
 Les dispositions du chapitre II du titre II s’appliquent aux prestations de services dont la durée n’excède pas 90
 jours par année civile ou 3 mois consécutifs.
@@ -322,6 +303,9 @@ Chapitre VI
 (12)
 
 Prestations de service supérieures à 90 jours ou à 3 mois consécutifs
+Source SILGENEVE PUBLIC, 4
+
+rsGE F 2 10.02: Règlement d'application de l'ordonnance fédérale sur la libre circulation des ...
 
 Art. 16I(12) Autorisation
 Les dispositions du chapitre III du titre II s’appliquent aux prestations de services dont la durée excède 90 jours
@@ -364,21 +348,17 @@ cantonal de l'inspection et des relations du travail.(7)
 3 Le barème suivant est applicable :
 a) demande d’autorisation pour frontalier, séjour de
 courte durée et exercice d’une première activité
-dans le cadre du regroupement familial
 250 francs
+dans le cadre du regroupement familial
 b) demande d’autorisation de séjour de longue
-350 francs(10)
 durée
+350 francs(10)
 c) examen de l'exercice d'une activité
 indépendante
 150 francs(12)
 4 Les demandes en reconsidération sont soumises aux mêmes émoluments que ceux applicables aux
 demandes initiales.(1)
-Source SILGENEVE PUBLIC, 5
-
-rsGE F 2 10.02: Règlement d'application de l'ordonnance fédérale sur l'introduction ...
 5 L'émolument est dû pour chaque demande soumise à l'office cantonal de l'inspection et des relations du travail,
-
 quelle que soit son issue.(10)
 6 Les dispositions générales figurant à l’article 66 du règlement d’application de la loi sur l’inspection et les
 relations du travail, du 23 février 2005, sont applicables pour le surplus. (10)
@@ -389,15 +369,17 @@ Titre IV
 
 Recours et sanctions
 
-Recours contre les décisions de l'office cantonal de l’inspection et des relations du travail
-et de l'office cantonal de la population et des migrations
+Art. 19(11) Recours contre les décisions de l'office cantonal de l’inspection et des relations du travail et
+de l'office cantonal de la population et des migrations
 Les décisions de l'office cantonal de l'inspection et des relations du travail et de l'office cantonal de la population
 et des migrations, dans leurs domaines de compétences respectifs, peuvent faire l'objet d'un recours dans un
 délai de 30 jours dès la notification de la décision, conformément à la loi d'application de la loi fédérale sur les
 étrangers, du 16 juin 1988.
-Art. 19(11)
-
 Art. 20(11) Autorisations provisoires
+
+Source SILGENEVE PUBLIC, 5
+
+rsGE F 2 10.02: Règlement d'application de l'ordonnance fédérale sur la libre circulation des ...
 Durant la procédure de recours, l'office cantonal de la population et des migrations ne peut délivrer d'autorisation
 provisoire en faveur du ressortissant étranger faisant l'objet de la décision contre laquelle le recours est interjeté.
 Art. 21(11) Sanctions
@@ -423,15 +405,8 @@ RSG
 Intitulé
 
 F 2 10.02 R d’application de l’ordonnance
-fédérale sur l’introduction
-progressive de la libre
-circulation des personnes entre,
-d’une part, la Confédération
-suisse et, d’autre part, l’Union
-européenne et ses Etats
-membres, ainsi qu’entre les
-Etats membres de l’Association
-européenne de libre-échange
+fédérale sur la libre circulation
+des personnes
 Modifications et commentaire :
 1. n. : 31/5;
 n.t. : 31/3a, 31/3b, 31/4
@@ -446,6 +421,26 @@ a. : 2°cons., chap. I du titre II (d. : chap.
 II-V >> chap. I-IV), 15, 16, 19, 31/3c
 4. n.t. : cons., 7, 10, 11, 12/2, 13/2, 21/2,
 23/2, 24, 26/2, 29, 31/5, 32, 34
+5. n. : chap. IIIA du titre III, 24A, 31/3c;
+n.t. : 7, titre III, 31/1;
+a. : 23A
+a. changement de la référence du
+règlement (anc. J 2 09.02)
+6. n.t. : rectification selon 7C/1, B 2 05 (2/1,
+2/3, 2/4)
+7. n.t. : titre II, titre III, 31/1;
+a. : 24A/2, 24A/3, 24A/4, 31/3c
+8. n.t. : rectification selon 7C/1, B 2 05 (2/1,
+2/3, 2/4)
+9. n.t. : intitulé du règlement, 5°cons., 1, 2,
+4, 7, 8/2, 11/2, 12/2, 13/2, 14, 18 (note),
+18/1, 20 (note), 20/1, 21 (note), 21/1, 22
+(note), 22/1, 23 (note), 23/1, 24A, 26/2,
+30, 32, 33
+10. n. : 31/6; n.t. : 31/3, 31/5
+11. n.t. : 3, titre II, 10, 12 (note), 12/1;
+a. : 13, titre III (d. : titres IV-VI >> titres IIIV), 17, 18, 20, 21, 22, 23, 24, 24A, 25,
+26, 27, 28, 29 (d. : 30-36 >> 17-23)
 
 Date
 d'adoption
@@ -472,39 +467,6 @@ vigueur
 09.03.2009
 
 17.03.2009
-Source SILGENEVE PUBLIC, 6
-
-rsGE F 2 10.02: Règlement d'application de l'ordonnance fédérale sur l'introduction ...
-5. n. : chap. IIIA du titre III, 24A, 31/3c;
-n.t. : 7, titre III, 31/1;
-a. : 23A
-a. changement de la référence du
-règlement (anc. J 2 09.02)
-6. n.t. : rectification selon 7C/1, B 2 05 (2/1,
-2/3, 2/4)
-7. n.t. : titre II, titre III, 31/1;
-a. : 24A/2, 24A/3, 24A/4, 31/3c
-8. n.t. : rectification selon 7C/1, B 2 05 (2/1,
-2/3, 2/4)
-9. n.t. : intitulé du règlement, 5°cons., 1, 2,
-4, 7, 8/2, 11/2, 12/2, 13/2, 14, 18 (note),
-18/1, 20 (note), 20/1, 21 (note), 21/1, 22
-(note), 22/1, 23 (note), 23/1, 24A, 26/2,
-30, 32, 33
-10. n. : 31/6; n.t. : 31/3, 31/5
-11. n.t. : 3, titre II, 10, 12 (note), 12/1;
-a. : 13, titre III (d. : titres IV-VI >> titres IIIV), 17, 18, 20, 21, 22, 23, 24, 24A, 25,
-26, 27, 28, 29 (d. : 30-36 >> 17-23)
-12. n. : 2/6, titre IIA, chapitre I du titre IIA, 15,
-chapitre II du titre IIA, 16, 16A, 16B,
-chapitre III du titre IIA, 16C, 16D, 16E,
-chapitre IV du titre IIA, 16F, chapitre V du
-titre IIA, 16G, 16H, chapitre VI du
-titre IIA, 16I, chapitre VII du titre IIA, 16J,
-16K, 18/3c;
-n.t. : 2/5
-13. n.t. : rectification selon 7C/1, B 2 05 (2/1,
-3)
 
 26.08.2009
 
@@ -536,12 +498,27 @@ n.t. : 2/5
 01.07.2015
 06.07.2016
 
-12.04.2017
+Source SILGENEVE PUBLIC, 6
+
+rsGE F 2 10.02: Règlement d'application de l'ordonnance fédérale sur la libre circulation des ...
+12. n. : 2/6, titre IIA, chapitre I du titre IIA, 15, 12.04.2017
+chapitre II du titre IIA, 16, 16A, 16B,
+chapitre III du titre IIA, 16C, 16D, 16E,
+chapitre IV du titre IIA, 16F, chapitre V du
+titre IIA, 16G, 16H, chapitre VI du
+titre IIA, 16I, chapitre VII du titre IIA, 16J,
+16K, 18/3c;
+n.t. : 2/5
+13. n.t. : rectification selon 7C/1, B 2 05 (2/1, 14.05.2019
+3)
+14. n.t. : intitulé du règlement, 3°cons.,
+24.05.2023
+5°cons., 1, 2/1;
+a. : 2/6
 
 22.04.2017
 
 14.05.2019
-
-14.05.2019
+31.05.2023
 
 Source SILGENEVE PUBLIC, 7
