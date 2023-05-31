@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "221.605"
 title: "Beschluss über den Erlass eines Normalarbeitsvertrags mit zwingenden Mindestlöhnen für das Personal von Seilbahnen, Sesselliften, Skiliften und ähnlichen Betrieben"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224297/fr"
+version: "2023-06-01"
+source: "https://www.lexfind.ch/tolv/244921/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34131"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ des salaires minimaux impératifs pour le
 personnel des téléphériques, télésièges,
 téléskis et tous autres moyens de transports
 analogues
-du 23.11.2022 (état 01.01.2023)
+du 23.11.2022 (état 01.06.2023)
 
 Le Conseil d'Etat du canton du Valais
 vu les articles 360a à 360f du Code des obligations (CO);
@@ -101,6 +101,26 @@ Un 13e salaire est payé en sus des salaires minimaux prévus aux alinéas 1
 et 2 du présent article.
 3
 
+Art. 3 *
+
+Salaires du 1er juin 2023 au 31 mai 2027
+
+Les travailleurs sont rémunérés selon les classes de salaires définies dans
+l'annexe 1 au présent contrat-type de travail.
+1
+
+Les salaires minimaux font l’objet de l'annexe 2 au présent contrat-type de
+travail.
+2
+
+3
+
+Un 13e salaire est payé en sus des salaires minimaux prévus à l'annexe 2.
+
+Est considérée comme année d'expérience dans la branche, une année
+complète d'activité ou 2 saisons (hiver ou été), chacune d'une durée d'activité de 3 mois au minimum.
+4
+
 Art. 4
 
 Effets
@@ -115,25 +135,24 @@ des travailleurs.
 221.605
 
 Tableau des modifications par date de décision
-Date
-d'adoption
+Adoption
+23.11.2022
 23.11.2022
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2023
+01.06.2023
 
 Elément
+Acte législatif
+Art. 3
 
 Modification
+première version
+introduit
 
 Source publication
-
-Acte législatif
-
-première
-version
-
+RO/AGS 2022-083
 RO/AGS 2022-083
 
 3
@@ -143,24 +162,24 @@ RO/AGS 2022-083
 Tableau des modifications par disposition
 Elément
 Acte législatif
+Art. 3
 
 4
 
-Date
-d'adoption
+Adoption
+23.11.2022
 23.11.2022
 
-Entrée en
-vigueur
+Entrée en vigueur
 01.01.2023
+01.06.2023
 
 Modification
+première version
+introduit
 
 Source publication
-
-première
-version
-
+RO/AGS 2022-083
 RO/AGS 2022-083
 
 221.605-A1
