@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "115.5"
 title: "Gesetz über die Politikfinanzierung"
 lang: "de"
-version: "2021-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/115.5/versions/6748/show_as_json"
+version: "2023-06-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/115.5/versions/8160/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33328"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Politikfinanzierung
 
 (PolFiG)
 
-vom 16.12.2020 (Fassung in Kraft getreten am 01.01.2021)
+vom 16.12.2020 (Fassung in Kraft getreten am 01.06.2023)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -31,7 +31,7 @@ beschliesst:
 
 ###### Art. 1 Zweck des Gesetzes
 
-<sup>1</sup> Dieses Gesetz hat den Zweck, Artikel 139a KV umzusetzen.
+<sup>1</sup> Dieses Gesetz hat den Zweck, Artikel 139a KV[^1] umzusetzen.
 
 <sup>2</sup> In diesem Rahmen regelt es:
 
@@ -53,7 +53,7 @@ beschliesst:
 
 <sup>3</sup> Anonym oder unter einem Pseudonym eingegangene Spenden müssen unverzüglich der Staatskanzlei überwiesen werden. Andernfalls werden sie beschlagnahmt.
 
-<sup>4</sup> Dem Staat geschuldete Spenden oder andere Zuwendungen werden zu dem vom Grossen Rat gewährten fixen Betrag für die allgemeinen Wahlkampfkosten der nächsten Gesamterneuerungswahlen im Sinne von Artikel 1a Abs. 1 Bst. a des Gesetzes vom 22. Juni 2001 über die finanzielle Beteiligung des Staates an Wahlkampfkosten hinzugefügt.
+<sup>4</sup> Dem Staat geschuldete Spenden oder andere Zuwendungen werden zu dem vom Grossen Rat gewährten fixen Betrag für die allgemeinen Wahlkampfkosten der nächsten Gesamterneuerungswahlen im Sinne von Artikel 1a Abs. 1 Bst. a des Gesetzes vom 22. Juni 2001 über die finanzielle Beteiligung des Staates an Wahlkampfkosten[^2] hinzugefügt.
 
 # 2 Transparenz bei der Finanzierung von Kampagnen und politischen Organisationen
 
@@ -65,7 +65,7 @@ beschliesst:
 
 ###### Art. 5 Vorgängige Information der angefragten Spenderinnen und Spender
 
-<sup>1</sup> Die politischen Organisationen weisen die Spenderinnen und Spender, die sie anfragen, vorgängig klar und unmissverständlich darauf hin, dass ihre Identität oder ihr Firmenname unter den Voraussetzungen nach Artikel 139a KV und nach diesem Gesetz offengelegt werden kann.
+<sup>1</sup> Die politischen Organisationen weisen die Spenderinnen und Spender, die sie anfragen, vorgängig klar und unmissverständlich darauf hin, dass ihre Identität oder ihr Firmenname unter den Voraussetzungen nach Artikel 139a KV[^3] und nach diesem Gesetz offengelegt werden kann.
 
 ###### Art. 6 Betroffene Kampagnen und politische Organisationen
 
@@ -101,7 +101,7 @@ beschliesst:
 - b) die Schlussabrechnung spätestens sechs Monate nach dem Wahl- oder Abstimmungstag;
 - c) die Jahresrechnung bis Ende Juni des Folgejahres.
 
-<sup>2</sup> Sie bestätigen die Vollständigkeit und Richtigkeit der Angaben auf den eingereichten Unterlagen. Die Staatskanzlei überprüft die Budgets und Schlussabrechnungen stichprobenweise; sie kann die Erfüllung dieser Aufgaben nach Artikel 54 KV Dritten übertragen. Die Jahresrechnungen werden nicht überprüft.
+<sup>2</sup> Sie bestätigen die Vollständigkeit und Richtigkeit der Angaben auf den eingereichten Unterlagen. Die Staatskanzlei überprüft die Budgets und Schlussabrechnungen stichprobenweise; sie kann die Erfüllung dieser Aufgaben nach Artikel 54 KV[^4] Dritten übertragen. Die Jahresrechnungen werden nicht überprüft.
 
 <sup>3</sup> Werden die Unterlagen nicht fristgerecht eingereicht, fordert die Staatskanzlei die Verantwortlichen auf, diese einzureichen, und gewährt ihnen eine zusätzliche Frist. Gegebenenfalls weist sie die betroffenen Personen darauf hin, dass sie angezeigt werden, wenn die Einreichung nicht innert dieser Frist erfolgt.
 
@@ -115,7 +115,7 @@ beschliesst:
 
 <sup>1</sup> Für die folgenden gewählten Behördenmitglieder gilt die Offenlegungspflicht für die Einkommen, die sie mit ihrem Mandat und im Zusammenhang mit diesem erzielen:
 
-- a) die Ständerätinnen und Ständeräte und die Nationalrätinnen und Nationalräte;
+- a) …
 - b) die Grossrätinnen und Grossräte;
 - c) die Staatsrätinnen und Staatsräte;
 - d) die Oberamtfrauen und Oberamtmänner.
@@ -124,9 +124,9 @@ beschliesst:
 
 <sup>1</sup> Mit dem Mandat erzielte Einkommen sind:
 
-- a) für Ständerätinnen und Ständeräte und Nationalrätinnen und Nationalräte, sämtliche Entschädigungen im Sinne der Parlamentsressourcengesetzgebung des Bundes;
+- a) …
 - b) für Grossrätinnen und Grossräte, sämtliche Entschädigungen, die sie in Anwendung der Gesetzgebung über den Grossen Rat erhalten;
-- c) für Staatsrätinnen und Staatsräte, Oberamtfrauen und Oberamtmänner, das Gehalt im Sinne der Gesetzgebung über die Gehälter und die berufliche Vorsorge der Staatsräte, der Oberamtmänner und der Kantonsrichter.
+- c) für Staatsrätinnen und Staatsräte, Oberamtfrauen und Oberamtmänner, das Gehalt im Sinne der Gesetzgebung über die Gehälter und die berufliche Vorsorge der Staatsräte, der Oberamtmänner und Oberamtfrauen und der Kantonsrichter.
 
 <sup>2</sup> Aus anderen Tätigkeiten in Zusammenhang mit dem Mandat erzielte Einkommen bestehen, mit Ausnahme des Einkommens aus der hauptberuflich ausgeübten Tätigkeit, aus allen Gehältern, die von den in Absatz 1 erwähnten Personen bezogen werden für:
 
@@ -135,17 +135,17 @@ beschliesst:
 - c) weitere politische Ämter;
 - d) dauernde Leitungs- oder Beratungstätigkeiten für Interessengruppen, einschliesslich bei Verbänden und Stiftungen.
 
-<sup>3</sup> Die Herkunft eines Einkommens muss nicht offengelegt werden, wenn damit das Berufsgeheimnis im Sinne des Schweizerischen Strafgesetzbuchs verletzt würde.
+<sup>3</sup> Die Herkunft eines Einkommens muss nicht offengelegt werden, wenn damit das Berufsgeheimnis im Sinne des Schweizerischen Strafgesetzbuchs[^5] verletzt würde.
 
 ###### Art. 12 Einreichung und Überprüfung der Einkommen
 
-<sup>1</sup> Die betroffenen Personen reichen mit einem Formular bis Ende August jedes Kalenderjahres die vollständige Liste der im Sinne von Artikel 11 erzielten Einkommen des Vorjahres bei der Staatskanzlei ein. Das Formular macht die betroffenen Personen auf Artikel 194 des Gesetzes über die direkten Kantonssteuern aufmerksam.
+<sup>1</sup> Die betroffenen Personen reichen mit einem Formular bis Ende August jedes Kalenderjahres die vollständige Liste der im Sinne von Artikel 11 erzielten Einkommen des Vorjahres bei der Staatskanzlei ein. Das Formular macht die betroffenen Personen auf Artikel 194 des Gesetzes über die direkten Kantonssteuern[^6] aufmerksam.
 
 <sup>2</sup> Wird die Liste nicht fristgerecht eingereicht, fordert die Staatskanzlei die betroffenen Personen auf, diese einzureichen, und gewährt ihnen eine zusätzliche Frist. Gegebenenfalls weist sie die betroffene Person darauf hin, dass sie angezeigt wird, wenn die Einreichung nicht innert dieser Frist erfolgt.
 
-<sup>3</sup> Die Staatskanzlei und das für die Steuern zuständige Amt[^1] arbeiten zusammen, um die Vollständigkeit der im Sinne von Artikel 11 erworbenen Einkommen stichprobenweise zu überprüfen.
+<sup>3</sup> Die Staatskanzlei und das für die Steuern zuständige Amt[^7] arbeiten zusammen, um die Vollständigkeit der im Sinne von Artikel 11 erworbenen Einkommen stichprobenweise zu überprüfen.
 
-<sup>4</sup> Das für die Steuern zuständige Amt überprüft, ob die nach Absatz 1 erwähnten Einkommen offengelegt wurden, informiert die Staatskanzlei darüber und teilt ihr zudem die Einkommen mit, die der Definition nach Artikel 11 entsprechen und nicht gemeldet worden sind. Es kann die Erfüllung dieser Aufgaben nach Artikel 54 KV Dritten übertragen.
+<sup>4</sup> Das für die Steuern zuständige Amt überprüft, ob die nach Absatz 1 erwähnten Einkommen offengelegt wurden, informiert die Staatskanzlei darüber und teilt ihr zudem die Einkommen mit, die der Definition nach Artikel 11 entsprechen und nicht gemeldet worden sind. Es kann die Erfüllung dieser Aufgaben nach Artikel 54 KV[^8] Dritten übertragen.
 
 <sup>5</sup> Wurde die Liste nicht innerhalb der zusätzlichen Frist eingereicht oder erweist sie sich als unvollständig, muss die Staatskanzlei den Fall bei der zuständigen Strafverfolgungsbehörde anzeigen.
 
@@ -193,7 +193,7 @@ beschliesst:
 
 <sup>1</sup> Widerhandlungen werden nach dem Justizgesetz verfolgt und beurteilt.
 
-<sup>2</sup> Die Beschlagnahmung zugunsten des Staates von anonym oder unter Pseudonym eingegangenen Spenden oder anderen Zuwendungen, die der Staatskanzlei nicht gemeldet oder unverzüglich überwiesen wurden, richtet sich nach der Schweizerischen Strafprozessordnung.
+<sup>2</sup> Die Beschlagnahmung zugunsten des Staates von anonym oder unter Pseudonym eingegangenen Spenden oder anderen Zuwendungen, die der Staatskanzlei nicht gemeldet oder unverzüglich überwiesen wurden, richtet sich nach der Schweizerischen Strafprozessordnung[^9].
 
 2020_193
 
@@ -202,11 +202,23 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 16.12.2020 | Erlass | Grunderlass | 01.01.2021 | 2020_193 |
+| 24.03.2023 | Art. 10 Abs. 1, a) | aufgehoben | 01.06.2023 | 2023_038 |
+| 24.03.2023 | Art. 11 Abs. 1, a) | aufgehoben | 01.06.2023 | 2023_038 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 16.12.2020 | 01.01.2021 | 2020_193 |
+| Art. 10 Abs. 1, a) | aufgehoben | 24.03.2023 | 01.06.2023 | 2023_038 |
+| Art. 11 Abs. 1, a) | aufgehoben | 24.03.2023 | 01.06.2023 | 2023_038 |
 
-[^1]: Heute: Kantonale Steuerverwaltung.
+[^1]: SGF 10.1
+[^2]: SGF 115.6
+[^3]: SGF 10.1
+[^4]: SGF 10.1
+[^5]: SR 311.0
+[^6]: SGF 631.1
+[^7]: Heute: Kantonale Steuerverwaltung.
+[^8]: SGF 10.1
+[^9]: SR 312.0
