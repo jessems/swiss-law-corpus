@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "221.605"
 title: "Beschluss über den Erlass eines Normalarbeitsvertrags mit zwingenden Mindestlöhnen für das Personal von Seilbahnen, Sesselliften, Skiliften und ähnlichen Betrieben"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224297/de"
+version: "2023-06-01"
+source: "https://www.lexfind.ch/tolv/244921/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34131"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Beschluss
 mit zwingenden Mindestlöhnen für das
 Personal von Seilbahnen, Sesselliften,
 Skiliften und ähnlichen Betrieben
-vom 23.11.2022 (Stand 01.01.2023)
+vom 23.11.2022 (Stand 01.06.2023)
 
 Der Staatsrat des Kanton Wallis
 eingesehen die Artikel 360a bis 360f des Obligationenrechts (OR);
@@ -98,6 +98,23 @@ Fr. 17.50
 Zusätzlich zu den Mindestlöhnen nach den Absätzen 1 und 2 dieses Artikels wird ein 13. Monatslohn gezahlt.
 3
 
+Art. 3 *
+
+Löhne vom 1. Juni 2023 bis zum 31. Mai 2027
+
+Die Arbeitnehmer werden nach den im Anhang 1 zu diesem Normalarbeitsvertag festgelegten Lohnklassen entlöhnt.
+1
+
+Die Mindestlöhne sind im Anhang 2 zu diesem Normalarbeitsvertag ausgeführt.
+2
+
+Zusätzlich zu den Mindestlöhnen gemäss Anhang 2 wird ein 13. Monatslohn gezahlt.
+3
+
+Als Erfahrungsjahr in der Branche gilt eine Beschäftigungsdauer von einem
+Jahr oder 2 Saisons (Winter oder Sommer) mit jeweils einer Beschäftigungsdauer von mindestens 3 Monaten.
+4
+
 Art. 4
 
 Wirkungen
@@ -109,22 +126,25 @@ Dieser Normalarbeitsvertrag gilt direkt für die Arbeitverhältnisse, die er reg
 
 221.605
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdat Inkrafttreten
-um
+Änderungstabelle - Nach Beschluss
+Beschluss
 23.11.2022
+23.11.2022
+
+Inkrafttreten
 01.01.2023
+01.06.2023
 
 Element
+Erlass
+Art. 3
 
 Änderung
+Erstfassung
+eingefügt
 
 Quelle Publikation
-
-Erlass
-
-Erstfassung
-
+RO/AGS 2022-083
 RO/AGS 2022-083
 
 3
@@ -134,20 +154,24 @@ RO/AGS 2022-083
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 3
 
 4
 
-Beschlussdat Inkrafttreten
-um
+Beschluss
 23.11.2022
+23.11.2022
+
+Inkrafttreten
 01.01.2023
+01.06.2023
 
 Änderung
+Erstfassung
+eingefügt
 
 Quelle Publikation
-
-Erstfassung
-
+RO/AGS 2022-083
 RO/AGS 2022-083
 
 221.605-A1
