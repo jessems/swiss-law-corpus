@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/588"
 title: "Ordinanza del 21 settembre 2018 sui medicamenti (OM)"
 short: "OM"
 lang: "it"
-version: "2023-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/588/20230401/it/xml/fedlex-data-admin-ch-eli-cc-2018-588-20230401-it-xml-2.xml"
+version: "2023-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/588/20230601/it/xml/fedlex-data-admin-ch-eli-cc-2018-588-20230601-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sui medicamenti
 
 (OM)
 
-del 21 settembre 2018 (Stato 1° aprile 2023) (Stato 1° aprile 2023)
+del 21 settembre 2018 (Stato 1° giugno 2023)
 
 Il Consiglio federale svizzero,
 
@@ -1186,7 +1186,7 @@ I seguenti atti normativi sono modificati come segue:
 [^39]: Rif. EMEA/CHMP/SWP/4447/00, 1° giugno 2006. Il testo può essere richiesto presso l’EMA: www.ema.europa.eu.
 [^40]: RS 814.911
 [^41]: Nel tenore della RU 2004 4037.
-[^42]: Il testo non è pubblicato nella RU (art. 5 della L del 18 giu. 2004 sulle pubblicazioni ufficiali; RS 170.512). Può essere consultato sul sito Internet dell’UFSP all’indirizzo: www.bag.admin.ch > Medicina & ricerca > Medicamenti e dispositivi medici > Dispensazione di medicamenti semplificata.
+[^42]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/230 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^43]: Il testo della linea guida può essere consultato gratuitamente presso l’Istituto svizzero per gli agenti terapeutici, 3003 Berna. Le altre possibilità per ottenerlo sono indicate all’indirizzo www.swissmedic.ch.
 [^44]: Regolamento di esecuzione (UE) 2021/1281 della Commissione del 2 agosto 2021 recante modalità di applicazione del regolamento (UE) 2019/6 del Parlamento europeo e del Consiglio per quanto riguarda la buona pratica di farmacovigilanza e il formato, il contenuto e la sintesi del fascicolo di riferimento del sistema di farmacovigilanza per i medicinali veterinari, versione della GU L 279 del 3.8.2021, pag. 15.
 [^45]: Il testo della linea guida può essere consultato gratuitamente presso l’Istituto svizzero per gli agenti terapeutici, 3003 Berna. Le altre possibilità per ottenerlo sono indicate all’indirizzo www.swissmedic.ch.
