@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "740.10"
 title: "Règlement d’exécution de la loi cantonale sur l’énergie"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/225172/fr"
+version: "2023-06-01"
+source: "https://www.lexfind.ch/tolv/231073/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11290"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 d’exécution de la loi cantonale sur l’énergie (RELCEn)
 
 État au
-1er janvier 2023
+1er juin 2023
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l’énergie (LEne), du 30 septembre 20161), et son
@@ -523,7 +523,7 @@ b) de panneaux photovoltaïques d’une puissance supérieure ou égale à 5 W/m
 de la surface de référence énergétique.
 5
 
-Dans tous les cas, la surface minimum à installer est de 4 m2 de surface nette
+Dans tous les cas, la surface minimum à installer est de 4 m 2 de surface nette
 pour une installation solaire thermique et une puissance de 1 kW pour une
 installation photovoltaïque.
 Les installations exigées par l’alinéa 2 peuvent être prises en compte dans le
@@ -752,10 +752,53 @@ l’ensemble des coûts des mesures liées au respect de l’exigence du présen
 article.
 7
 
+Dérogations en
+cas de
+remplacement de
+l’installation de
+production de
+chaleur
+
+Art. 37a6) 1Lors du remplacement de l’installation de production de chaleur d’un
+bâtiment soumis aux exigences de l’article 37, le service peut accorder une
+dérogation aux propriétaires dans les cas suivants :
+a) le bâtiment sera raccordé à un réseau de chauffage à distance existant dont
+la part d’énergies renouvelables ou de rejets thermiques n’atteint pas, au jour
+du raccordement, la valeur fixée à l’annexe 7 et qu’il est démontré que le
+fournisseur de chaleur entend égaler ou dépasser ladite valeur dans un délai
+maximal de cinq ans ou ;
+b) le bâtiment sera raccordé à un nouveau réseau de chaleur à distance ou à
+une extension qui respecte la valeur de l’annexe 7 dans un délai maximal de
+cinq ans.
+Dans les cas prévus à l’alinéa 1, les projets de développement, de construction
+ou d’extension d’un réseau de chauffage à distance devront être annoncés
+préalablement au service par le fournisseur de chaleur.
+2
+
+3
+
+Le délai pour démontrer la conformité du réseau de chauffage à distance à
+l’annexe 7, respectivement le raccordement, ne peut excéder cinq ans.
+S’il existe de justes motifs, le service peut accorder exceptionnellement la
+prolongation du délai de l’alinéa 3. La demande de prolongation motivée doit
+être transmise au service six mois avant l’échéance du délai. La prolongation ne
+peut excéder douze mois.
+4
+
+Le département édicte une directive sur l’annonce par le fournisseur de chaleur
+et les pièces justificatives à fournir.
+5
+
 Chauffage des
 résidences
 secondaires
+6)
 
+Introduit par A du 10 mai 2023 (FO 2023 N° 19) avec effet au 1 er juin 2023
+
+11
+
+740.10
 Art. 38 1Dans les habitations individuelles à construire qui seront occupées de
 manière intermittente, au moins deux niveaux de température ambiante doivent
 pouvoir être réglés à distance.
@@ -792,9 +835,6 @@ exclusivement électriquement doivent être remplacés ou complétés par d’au
 installations selon l’alinéa 2 ci-dessus d’ici au 1er janvier 2030.
 3
 
-11
-
-740.10
 Distribution et
 émission de
 chaleur
@@ -826,13 +866,16 @@ permet.
 
 On peut admettre une moindre épaisseur de l’isolation thermique dans les cas
 où cela se justifie, comme en cas d’intersection ou de traversées de murs et de
+4
+
+12
+
+740.10
 dalles, ou lorsque les températures de départ n’excèdent pas 30°C, ainsi que
 pour la robinetterie, les pompes, etc. Les épaisseurs indiquées sont valables
 pour des températures d’exploitation allant jusqu’à 90°C. En cas de
 températures d’exploitation plus élevées, l’isolation thermique sera augmentée
 proportionnellement.
-4
-
 5
 
 Les conduites enterrées doivent être isolées de façon à ce que les valeurs Uc
@@ -862,18 +905,14 @@ thermostat de commande.
 Utilisation des
 rejets thermiques
 
-12
+Installation de
+ventilation
 
 Art. 41 Les rejets thermiques apparaissant dans le bâtiment, en particulier
 ceux provenant de la production de froid ainsi que de processus artisanaux ou
 industriels, doivent être utilisés dans la mesure où les possibilités techniques
-
-740.10
 ainsi que les conditions d’exploitation le permettent et où cela ne requiert pas
 d’investissement disproportionné.
-Installation de
-ventilation
-
 Art. 42 1Les installations de ventilation avec air neuf et air rejeté doivent être
 munies de récupérateurs de chaleur. L’indice de récupération de chaleur doit
 correspondre à l’état de la technique dans la mesure où il n’existe pas
@@ -900,6 +939,9 @@ les appareils et ne pas dépasser la vitesse ci-dessous dans le tronçon
 caractérisé par la perte de pression la plus élevée :
 4
 
+13
+
+740.10
 jusqu’à
 
 1’000 m3/h : 3 m/s
@@ -946,9 +988,6 @@ doit être annoncé au service suffisamment tôt, afin que la conformité puisse
 vérifiée avant le début des travaux.
 7
 
-13
-
-740.10
 Rafraîchissement,
 humidification et
 déshumidification
@@ -982,6 +1021,10 @@ l’imposent.
 L’électricité produite par une installation photovoltaïque est pondérée d’un
 facteur 2.
 5
+
+14
+
+740.10
 
 Chauffage
 de plein air
@@ -1018,9 +1061,6 @@ radiateurs mobiles, pour autant qu'ils soient équipés d'un thermostat d'ambian
 et d'une horloge.
 2
 
-14
-
-740.10
 3
 
 Les chauffages à résistance de secours ne sont admis que dans une mesure
@@ -1057,6 +1097,9 @@ concernant la puissance spécifique pL, calculée à partir des valeurs limites,
 cibles de la norme SIA 387/4, sont respectées.
 2
 
+15
+
+740.10
 Caractéristique de
 l’éclairage public
 
@@ -1096,10 +1139,6 @@ privé
 Art. 51 Les communes peuvent introduire, dans leurs règlements des
 constructions les exigences à respecter en matière d'illumination de façades, de
 vitrines et de terrains de sport, d'enseignes et de réclames lumineuses, ainsi
-
-15
-
-740.10
 que pour tout autre éclairage extérieur privé visible au loin et, en particulier, fixer
 les conditions en matière d'efficacité énergétique et de pollution lumineuse.
 
@@ -1132,12 +1171,15 @@ appareils requis pour l’établissement du décompte individuel des frais de
 chauffage par bâtiment doivent être installés lorsque plus de 75% de l'enveloppe
 d’un ou de plusieurs bâtiments est rénovée.
 Isolation thermique Art. 54 Dans le cas de surfaces chauffantes, l'élément de construction
-en cas de surface séparant le système d'émission de chaleur de l'unité d'occupation adjacente doit
+en cas de surface
+séparant le système d'émission de chaleur de l'unité d'occupation adjacente doit
 chauffante
 
+16
+
+740.10
 présenter un coefficient de transmission thermique (valeur U) inférieur ou égal
 à 0,7 W/m2K.
-
 Décompte
 
 Art. 55 1Dans les bâtiments ou groupes de bâtiments soumis à l'obligation
@@ -1163,15 +1205,12 @@ Dispense pour les
 rénovations
 d’envergure
 
-16
-
 Art. 56 Sont dispensés de l'obligation d'équipement et de l’obligation
 d'effectuer un décompte individuel des frais de chauffage les bâtiments et
 groupes de bâtiments dont la puissance installée pour la production de chaleur
 (eau chaude sanitaire comprise) est inférieure à 20 W/m² de surface de
 référence énergétique.
 
-740.10
 CHAPITRE 8
 Certificat énergétique des bâtiments
 Principe
@@ -1206,8 +1245,10 @@ propriétaire une liste de recommandations visant à ce que le bâtiment soit
 assaini de manière à gagner au moins une classe d'efficacité.
 Communication
 
-Art. 60 Pour les bâtiments fréquentés par du public soumis à l'article 58 cidessus, le CECB® ou Display® doit être affiché de manière visible pour le public.
+17
 
+740.10
+Art. 60 Pour les bâtiments fréquentés par du public soumis à l'article 58 cidessus, le CECB® ou Display® doit être affiché de manière visible pour le public.
 Frais
 
 Art. 61 Les frais de détermination des performances énergétiques des
@@ -1238,9 +1279,6 @@ immobilier pour autant que la démarche ait été validée par le service.
 Agents
 énergétiques
 
-17
-
-740.10
 Art. 64 1Le choix des agents énergétiques s’intègre dans le cadre de la
 politique énergétique cantonale, de la conception directrice, du plan cantonal de
 l'énergie et des éventuels plans communaux de l'énergie.
@@ -1277,6 +1315,9 @@ Les exceptions font l’objet d’une décision du département.
 
 4
 
+18
+
+740.10
 Assainissement de Art. 66 1L’assainissment des bâtiments et installations propriétés du canton
 bâtiments
 doit satisfaire au standard MINERGIE®.
@@ -1305,20 +1346,20 @@ Les exceptions font l'objet d'une décision du département.
 Exigences
 subsidiaire
 
-18
-
 Art. 67 Lorsque les exigences de l’article précédent ne peuvent pas être
 respectées, l’assainissement des bâtiments et installations propriétés de l’État,
 des communes, des syndicats intercommunaux ou des établissements doit
 satisfaire aux exigences des articles 37 et 63 ci-dessus.
 
-740.10
 CHAPITRE 10
 Exemplarité de la mobilité
-Objectif d’émission Art. 68 1La valeur moyenne des émissions de CO2 des véhicules de moins de
+Objectif d’émission Art. 68
 des véhicules
-3,5 tonnes achetés durant l’année par l’État ayant pour but de transporter du
 
+1
+
+La valeur moyenne des émissions de CO2 des véhicules de moins de
+3,5 tonnes achetés durant l’année par l’État ayant pour but de transporter du
 matériel et des personnes respecte la valeur cible des prescriptions de la
 Confédération sur les émissions de CO2 des voitures de tourisme neuves.
 Pour les communes le respect de l’exigence de l’alinéa 1 ne s’applique qu’aux
@@ -1338,7 +1379,7 @@ propriétés de l’État et des établissements de droit public du 3ème cercle
 fréquentés par du public (annexe 12, let. a à g), doivent d’ici au 1er mai 2026 être
 équipées de bornes de recharge électrique.
 Cette exigence s’applique aussi lorsque le bâtiment est loué à un tiers, à
-condition qu’il soit fréquenté par du public. Dans ce cas, le délai est fixé au 1er
+condition qu’il soit fréquenté par du public. Dans ce cas, le délai est fixé au 1 er
 janvier 2030.
 2
 
@@ -1353,6 +1394,9 @@ Est considéré comme spa au sens de l’alinéa 1, tout bassin d’une contenan
 de moins de 8 m3.
 2
 
+19
+
+740.10
 Est considérée comme piscine au sens de l’alinéa 1, tout bassin d’une
 contenance de 8 m3 et plus.
 3
@@ -1384,9 +1428,6 @@ d'une surface supérieure ou égale à 200 m2, à la condition que le bassin soi
 équipé d’une couverture contre les déperditions thermiques.
 2
 
-19
-
-740.10
 d. piscines en
 halles fermées
 
@@ -1427,6 +1468,10 @@ cumulativement :
 a) par un spécialiste externe à l’entreprise du gros consommateur, issu d’un
 bureau d’ingénieurs actif dans le domaine de l’énergie et indépendant de
 l’entreprise;
+
+20
+
+740.10
 b) en se conformant à l’édition en vigueur du « Guide pour l’analyse de la
 consommation énergétique » édité par l’EnDK;
 c) en utilisant les outils informatiques mis à disposition par l’EnDK.
@@ -1453,10 +1498,6 @@ sujets suivants :
 a) obligation de consommation (art. 24 LCEn);
 b) installations de production d’électricité alimentées avec des combustibles
 fossiles et couplages chaleur-force (art. 34 et 38 LCEn) ;
-
-20
-
-740.10
 c) stations d'épuration (art. 39 LCEn) ;
 d) compostage (art. 40 LCEn) ;
 e) performance énergétique des bâtiments existants (art. 45 LCEn) ;
@@ -1485,6 +1526,10 @@ Art. 77 1Lorsqu’il apparaît, dans le cadre d’une demande de permis de
 construire pour un bâtiment neuf, que l’occupant du site concerné deviendra un
 futur gros consommateur, le requérant peut être mis au bénéfice de l’article 76
 ci-dessus pour autant :
+
+21
+
+740.10
 a) qu’il s’engage à réaliser une convention d’objectifs et
 b) que les installations projetées soient validées par le modérateur de l’agence
 en charge de l’établissement de la convention d’objectifs.
@@ -1515,9 +1560,6 @@ demeure un gros consommateur, elle reste soumise au principe de l’article 75
 ci-dessus. La même exigence s’impose 10 ans après avoir réalisé une analyse
 de la consommation énergétique (ACE).
 
-21
-
-740.10
 CHAPITRE 13
 Optimisation de l’exploitation
 Consommateurs
@@ -1557,9 +1599,12 @@ La méthode utilisée par le spécialiste externe doit être validée par le ser
 Continuité de la
 démarche
 
+22
+
 Art. 82 Une mise à jour de l’analyse de l’exploitation doit être réalisée tous les
 5 ans.
 
+740.10
 Conservation et
 présentation
 
@@ -1596,10 +1641,6 @@ constructions, le dossier énergétique du projet fait partie intégrante de la
 de construire
 
 demande de permis de construire.
-
-22
-
-740.10
 2
 
 Le dossier est alors traité conformément aux dispositions du règlement
@@ -1650,6 +1691,10 @@ conformité
 Art. 89 1Le service peut en tout temps effectuer des contrôles, afin de vérifier
 la conformité des constructions et des installations auxquelles s'applique le
 présent règlement.
+
+23
+
+740.10
 2
 
 Si des manquements ou des défauts sont constatés, le service ordonne que
@@ -1691,9 +1736,6 @@ Le service confie des mandats de prestations aux privés chargés de l’exécut
 et supervise régulièrement leur activité.
 2
 
-23
-
-740.10
 3
 
 Le service procède à la publication officielle périodique des noms et adresses
@@ -1724,8 +1766,15 @@ Dispositions finales
 Abrogation
 
 Art. 95 Le règlement d'exécution de la loi cantonale sur l'énergie (RELCEn),
-du 19 novembre 20026), est abrogé.
+du 19 novembre 20027), est abrogé.
 
+7)
+
+24
+
+FO 2002 N° 88
+
+740.10
 Dispositions
 transitoires
 
@@ -1761,11 +1810,7 @@ Le présent règlement entre en vigueur le 1er mai 2021.
 Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au Recueil
 de la législation neuchâteloise.
 
-6)
-
-24
-
-FO 2002 N° 88
+25
 
 740.10
 ANNEXES
@@ -1788,9 +1833,9 @@ interdit
 él
 33%
 
-55%
+26
 
-25
+55%
 
 740.10
 Annexe 2
@@ -1832,8 +1877,6 @@ Type 5 : appui de fenêtre contre mur
 Coefficient ponctuel de transmission thermique 
 Élément ponctuel traversant l’isolation thermique
 
-26
-
 0,25
 1,3
 1,5
@@ -1848,6 +1891,8 @@ W/m·K
 Valeur limite
 W/K
 0,30
+
+27
 
 740.10
 Annexe 3
@@ -1878,7 +1923,7 @@ Caissons de stores
 0,50
 0,50
 
-27
+28
 
 740.10
 Annexe 4
@@ -1912,8 +1957,6 @@ IX industrie
 X dépôt
 XI installation sportive
 XII piscine couverte
-
-28
 
 Valeur limite pour bâtiments à
 construire
@@ -1975,6 +2018,8 @@ kWh/m2
 
 1,5 * QH,li
 
+29
+
 740.10
 Annexe 5
 (art. 27, al. 1)
@@ -1995,6 +2040,8 @@ IX
 X
 XI
 XII
+
+30
 
 habitat collectif
 habitat individuel
@@ -2024,8 +2071,6 @@ EHWLK en kWh/m²
 20
 25
 Pas d’exigence pour EHWLK
-
-29
 
 740.10
 Annexe 6
@@ -2169,7 +2214,7 @@ Conditions supplémentaires :
 ou d’énergies renouvelables, pour autant que la part d’énergie fossile soit
 inférieure ou égale à 50%.
 
-30
+31
 
 740.10
 Annexe 7
@@ -2187,7 +2232,7 @@ Raccordement à un réseau avec chaleur provenant d’une usine d’incinératio
 d’ordures, d’une STEP, d’énergies renouvelables ou de rejets thermiques pour
 autant que la part d’énergie fossile soit inférieure ou égale à 50%
 
-31
+32
 
 740.10
 Annexe 8
@@ -2231,7 +2276,7 @@ complétée par une chaudière d’appoint bivalente, alimentée par des énergi
 fossiles et utilisée toute l'année pour le chauffage et la production d'eau chaude
 sanitaire
 
-32
+33
 
 740.10
 Annexe 9
@@ -2253,7 +2298,7 @@ complétée par une chaudière d’appoint bivalente, alimentée par des énergi
 fossiles et utilisée toute l'année pour le chauffage et la production d'eau chaude
 sanitaire
 
-33
+34
 
 740.10
 Annexe 10
@@ -2268,8 +2313,6 @@ Diamètre nominal
 65 - 80
 100 - 150
 175 - 200
-
-34
 
 Pouces
 3
@@ -2302,12 +2345,16 @@ W/m.K
 
 0,03
 
+35
+
 740.10
 
 Annexe 11
 (art. 40, al. 5)
 Valeurs UC maximales pour des conduites enterrées
 DN
+
+36
 
 20
 3
@@ -2383,8 +2430,6 @@ Conduites souples et tubes jumelés [W/m.K]
 
 0,40
 
-35
-
 740.10
 Annexe 12
 (art. 62 et 69)
@@ -2406,4 +2451,4 @@ m) Caisse de Compensation pour Allocations Familiales (CCAF)
 n) Caisse cantonale d’assurance populaire (CCAP)
 o) Caisse cantonale neuchâteloise de compensation (CCNC)
 
-36
+37
