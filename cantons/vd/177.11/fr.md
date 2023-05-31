@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "177.11"
 title: "LOI sur la profession d'avocat"
 lang: "fr"
-version: "2016-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/150638eb-7a4a-460a-92b3-f335678b1379/html"
+version: "2023-06-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/177.11?id=c376d796-48c5-499e-bb81-549558afdb63"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22025"
 format: "portal-html"
 ---
@@ -55,9 +55,11 @@ décrète
 
 ###### Art. 6 Représentation professionnelle[^2]
 
-<sup>1</sup> La législation fédérale règle la représentation professionnelle en matière de procédure civile et de procédure pénale.
+<sup>1</sup> La législation fédérale règle la représentation professionnelle en procédure civile.
 
 <sup>2</sup> En matière administrative, le mandat exclusif de l'avocat est limité à la juridiction exercée par les tribunaux civils ou pénaux et aux causes qui appellent l'application de la loi cantonale sur l'expropriation[^3] .
+
+<sup>3</sup> En procédure pénale, la représentation professionnelle du prévenu et de la partie plaignante est réservée aux avocats, sous réserve d'exceptions prévues par une loi.
 
 ###### Art. 7 Protection du public
 
