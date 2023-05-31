@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "20.3421"
 title: "GESETZ über die öffentliche Sozialhilfe"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/89177/de"
+version: "2023-06-01"
+source: "https://www.lexfind.ch/tolv/230532/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18018"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 GESETZ
 über die öffentliche Sozialhilfe
 (Sozialhilfegesetz)
-(vom 28. September 19971; Stand am 1. Januar 2013)
+(vom 28. September 19971; Stand am 1. Juni 2023)
 
 Das Volk des Kantons Uri,
 gestützt auf Artikel 44 und 90 Absatz 1 der Kantonsverfassung2,
@@ -81,7 +81,9 @@ soweit dieses Gesetz nichts anderes bestimmt.4
 2 Vorbeugende Massnahmen und Förderungsmassnahmen treffen sowohl
 
 der Kanton als auch die Einwohnergemeinden nach Massgabe dieses
-Gesetzes, der besonderen Gesetzgebung oder der Gemeindesatzung.
+Gesetzes, der besonderen Gesetzgebung oder der Gemeindesatzung. Sie
+können zu diesem Zweck ohne Ausschreibung Leistungsaufträge erteilen.
+Ein diskriminierungsfreies und transparentes Verfahren ist sicherzustellen. 5
 Artikel 5
 
 Örtliche Zuständigkeit
@@ -91,7 +93,7 @@ a) Unterstützungsgemeinde
 
 in der die hilfesuchende Person ihren Unterstützungswohnsitz hat. Dieser
 und die Kostenersatzpflicht bestimmen sich sinngemäss nach den Regeln
-des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger5, soweit dieses Gesetz nichts anderes bestimmt.
+des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger6, soweit dieses Gesetz nichts anderes bestimmt.
 2 Der Unterstützungswohnsitz ändert sich unmittelbar mit dem Wohnsitz-
 
 wechsel. Eine Kostenersatzpflicht besteht nur im Rahmen des Absatzes 3
@@ -100,30 +102,29 @@ und gegenüber der Aufenthaltsgemeinde.
 
 ersatzpflichtig, wenn eine hilfesuchende Person ihren Wohnsitz nach dem
 60. Altersjahr wechselt. In diesem Fall hat sie der neuen Unterstützungsgemeinde die Kosten für die wirtschaftliche Sozialhilfe zurückzuerstatten.
-Artikel 5a6
 
-b) interkantonale Unterstützungsfälle
-
-Bei interkantonalen Unterstützungsfällen nach dem Bundesgesetz über die
-Zuständigkeit für die Unterstützung Bedürftiger 7 übernimmt der Kanton die
-Kosten der wirtschaftlichen Sozialhilfe.
 Fassung gemäss VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
 (AB vom 19. Oktober 2007).
 5
-SR 851.1
+Fassung gemäss VA vom 12. März 2023, in Kraft gesetzt auf den 1. Juni 2023 (AB vom
+24. Juni 2022).
 6
-Eingefügt durch VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 19. Oktober 2007).
-7
 SR 851.1
 4
 
 2
 
 20.3421
+Artikel 5a7
+
+b) interkantonale Unterstützungsfälle
+
+Bei interkantonalen Unterstützungsfällen nach dem Bundesgesetz über die
+Zuständigkeit für die Unterstützung Bedürftiger 8 übernimmt der Kanton die
+Kosten der wirtschaftlichen Sozialhilfe.
 Artikel 6
 
-c) Aufenthaltsgemeinde8
+c) Aufenthaltsgemeinde9
 
 Ist eine hilfesuchende Person ausserhalb ihres Unterstützungswohnsitzes
 auf sofortige Hilfe angewiesen oder hat sie keinen sofort feststellbaren
@@ -157,12 +158,25 @@ Sozialhilfebehörde
 
 Der Sozialrat ist die Sozialhilfebehörde der Gemeinde. Besteht kein Sozialrat und bestimmt die Gemeindesatzung nichts anderes, übernimmt der
 Einwohnergemeinderat diese Aufgabe.
+
+Eingefügt durch VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
+(AB vom 19. Oktober 2007).
+8
+SR 851.1
+9
+Fassung gemäss VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
+(AB vom 19. Oktober 2007).
+7
+
+3
+
+20.3421
 Artikel 9
 
 Aufgaben
 a) im allgemeinen
 
-1 Die Sozialhilfebehörde erfüllt die Aufgaben, die die Kantonsverfassung 9
+1 Die Sozialhilfebehörde erfüllt die Aufgaben, die die Kantonsverfassung 10
 
 dem Sozialrat überträgt.
 
@@ -172,19 +186,9 @@ Sozialhilfe nach diesem Gesetz gewährt wird. Für diesen Bereich ist sie
 namentlich Anlauf-, Koordinations- und Beratungsstelle. Sie führt, allein
 oder zusammen mit anderen Gemeinden, einen eigenen, professionellen
 Sozialdienst oder überträgt diese Aufgaben einem privaten Sozialdienst.
-
-Fassung gemäss VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 19. Oktober 2007).
-9
-Art. 113 KV (RB 1.1101)
-8
-
-3
-
-20.3421
 Wenn nötig, weist sie die Hilfe suchende Person an einen geeigneten
-spezialisierten Sozialdienst. 10
-Übergangsbestimmung11
+spezialisierten Sozialdienst. 11
+Übergangsbestimmung12
 Die Gemeinden haben den professionellen Sozialdienst nach Absatz 2 bis zum 1. Januar 2009 einzurichten.
 3 Die Sozialhilfebehörde arbeitet mit anderen Sozialhilfebehörden
 
@@ -193,7 +197,7 @@ Artikel 10
 
 b) im besonderen
 
-1 Die Sozialhilfebehörde hat insbesondere 12:
+1 Die Sozialhilfebehörde hat insbesondere 13:
 
 a) die Einwohnergemeinde im Sozialbereich nach aussen zu vertreten;
 b) das Sozialwesen der Gemeinde zu leiten;
@@ -205,29 +209,29 @@ vorgegeben sind;
 f) den Sozialdienst zu beaufsichtigen und ihn in seiner Arbeit zu unterstützen;
 g) aufgrund der Sozialberichterstattung des Sozialdienstes Bedürfnisse für
 soziale Angebote in der Gemeinde zu ermitteln und über deren Umsetzung zu entscheiden;
-h) im Rahmen der bewilligten Kredite vorbeugende und Förderungsmassnahmen zu treffen;
-i) weitere Aufgaben zu erfüllen, die die besondere Gesetzgebung der Sozialhilfebehörde überträgt.
-2 Die Zuständigkeiten der Kindes- und Erwachsenenschutzbehörde bleiben
 
-vorbehalten.13
-
+Art. 113 KV (RB 1.1101)
 Fassung gemäss VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 19. Oktober 2007).
-11
-Eingefügt durch VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
 (AB vom 19. Oktober 2007).
 12
-Fassung gemäss VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
+Eingefügt durch VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
 (AB vom 19. Oktober 2007).
 13
-Fassung gemäss VA vom 23. Oktober 2011, in Kraft gesetzt auf den 1. Januar 2013 (AB
-vom 9. September 2011).
+Fassung gemäss VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
+(AB vom 19. Oktober 2007).
 10
+11
 
 4
 
 20.3421
-Artikel 10a14 Sozialdienst
+h) im Rahmen der bewilligten Kredite vorbeugende und Förderungsmassnahmen zu treffen;
+i) weitere Aufgaben zu erfüllen, die die besondere Gesetzgebung der Sozialhilfebehörde überträgt.
+2 Die Zuständigkeiten der Kindes- und Erwachsenenschutzbehörde bleiben
+
+vorbehalten.14
+
+Artikel 10a15 Sozialdienst
 Der Sozialdienst vollzieht die Sozialhilfe im Einzellfall. Dazu gehören insbesondere:
 a) die Abklärung der persönlichen und wirtschaftlichen Sozialhilfe;
 b) die Erarbeitung von individuellen Zielvereinbarungen mit den Hilfe
@@ -257,34 +261,34 @@ alhilfe.
 2 Er entscheidet Streitigkeiten unter den Trägern der Sozialhilfe über die
 
 Zuständigkeiten und die Kostenersatzpflicht.
-Artikel 12
 
-Zuständige Direktion15
-
-1 Die zuständige Direktion16 übt die Aufsicht über die öffentliche Sozialhilfe
-
-aus.
-
+Fassung gemäss VA vom 23. Oktober 2011, in Kraft gesetzt auf den 1. Januar 2013 (AB
+vom 9. September 2011).
+15
 Eingefügt durch VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
 (AB vom 19. Oktober 2007).
-15
-Gesundheits-, Sozial und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
-16
-Gesundheits-, Sozial und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
 14
 
 5
 
 20.3421
+Artikel 12
+
+Zuständige Direktion16
+
+1 Die zuständige Direktion17 übt die Aufsicht über die öffentliche Sozialhilfe
+
+aus.
+
 2 Sie erfüllt alle Aufgaben, die ihr dieses Gesetz ausdrücklich überträgt.
 
-Zudem hat sie insbesondere17:
+Zudem hat sie insbesondere18:
 a) unter Wahrung der Gemeindeautonomie die öffentliche Sozialhilfe zu
 koordinieren;
 b) im Rahmen der bewilligten Kredite vorbeugende und Förderungsmassnahmen zu treffen und mit jenen der Sozialhilfebehörden abzustimmen;
 c) Asylsuchende sowie Flüchtlinge ohne Niederlassungsbewilligung im
 Rahmen des Bundesrechts zu unterstützen;
-d) das Bundesgesetz über die Zuständigkeit für die Unterstützung Bedürftiger18 und interkantonale Vereinbarungen im Bereich der Sozialhilfe zu
+d) das Bundesgesetz über die Zuständigkeit für die Unterstützung Bedürftiger19 und interkantonale Vereinbarungen im Bereich der Sozialhilfe zu
 vollziehen;
 e) die fachliche Aus- und Weiterbildung im Bereich der öffentlichen Sozialhilfe zu fördern;
 f) die Sozialhilfebehörden der Gemeinden, die gemeindlichen Sozialdienste sowie die Organe des Kantons zu beraten und zu unterstützen;
@@ -292,12 +296,26 @@ g) die Öffentlichkeit über das Angebot und die Entwicklung im Bereich der
 öffentlichen Sozialhilfe zu informieren;
 h) weitere Aufgaben zu erfüllen, die dieses Gesetz dem Kanton überträgt,
 ohne hierfür eine besondere Zuständigkeit zu begründen.
-Artikel 1319
+
+Gesundheits-, Sozial und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
+Gesundheits-, Sozial und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
+18
+Fassung gemäss VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
+(AB vom 19. Oktober 2007).
+19
+SR 851.1
+16
+17
+
+6
+
+20.3421
+Artikel 1320
 3. Abschnitt:
 
 Private Sozialdienste
 
-Artikel 1420
+Artikel 1421
 
 Begriff
 
@@ -306,23 +324,7 @@ ausserkantonalen nichtstaatlichen Organisationen, die:
 a) fachgerechte Dienstleistungen für besondere Personengruppen oder
 besondere Sozialprobleme anbieten, und
 b) mit dem Kanton eine entsprechende Programmvereinbarung abgeschlossen haben.
-
-Fassung gemäss VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 19. Oktober 2007).
-18
-SR 851.1
-19
-Aufgehoben durch VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 19. Oktober 2007).
-20
-Fassung gemäss VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 19. Oktober 2007).
-17
-
-6
-
-20.3421
-Artikel 1521
+Artikel 1522
 
 Sozialplan
 
@@ -335,11 +337,29 @@ Gemeinden angehört hat.
 sind, um ein umfassendes und fachgerechtes Sozialhilfeangebot bereitzustellen.
 3 Der Regierungsrat beschliesst den Sozialplan in der Regel für vier Jahre.
 
-Artikel 1622
+Artikel 1623
 
 Programmvereinbarungen
 
-Gestützt auf den Sozialplan schliesst der Kanton mit den privaten Sozialdiensten Programmvereinbarungen ab.
+Gestützt auf den Sozialplan schliesst der Kanton mit den privaten Sozialdiensten Programmvereinbarungen und Leistungsaufträge ab. Es ist keine
+Ausschreibung erforderlich. Der Kanton gewährleistet ein diskriminierungsfreies und transparentes Verfahren.
+
+Aufgehoben durch VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
+(AB vom 19. Oktober 2007).
+21
+Fassung gemäss VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
+(AB vom 19. Oktober 2007).
+22
+Fassung gemäss VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
+(AB vom 19. Oktober 2007).
+23
+Fassung gemäss VA vom 12. März 2023, in Kraft gesetzt auf den 1. Juni 2023 (AB vom
+24. Juni 2022).
+20
+
+7
+
+20.3421
 4. Abschnitt:
 
 Sozialkonferenz
@@ -349,7 +369,7 @@ Artikel 17
 
 und die privaten Sozialdienste vertreten.
 
-2 Die Vorsteherin oder der Vorsteher der zuständigen Direktion 23 leitet die
+2 Die Vorsteherin oder der Vorsteher der zuständigen Direktion 24 leitet die
 
 Sozialkonferenz.
 
@@ -373,18 +393,6 @@ Arten der Sozialhilfe
 a) vorbeugenden Massnahmen;
 b) persönlicher Hilfe;
 c) wirtschaftlicher Hilfe;
-Fassung gemäss VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 19. Oktober 2007).
-22
-Fassung gemäss VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 19. Oktober 2007).
-23
-Gesundheits-, Sozial und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
-21
-
-7
-
-20.3421
 d) Förderungsmassnahmen.
 Artikel 19
 
@@ -400,6 +408,14 @@ Die öffentliche Sozialhilfe:
 a) richtet sich nach den Besonderheiten und Bedürfnissen der hilfesuchenden Person;
 b) achtet die persönliche Integrität und die Menschenwürde der hilfesuchenden Person;
 c) gewährt der hilfesuchenden Person soweit als möglich Mitsprache;
+
+24
+
+8
+
+Gesundheits-, Sozial und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
+
+20.3421
 d) ergründet die Ursachen der Notlage und versucht, sie nach Möglichkeit
 zu beseitigen oder zu vermindern;
 e) erstrebt für die hilfesuchende Person eine in sozialer und wirtschaftlicher
@@ -415,7 +431,7 @@ hat über die Verhältnisse der hilfesuchenden Person, über deren Akten und
 über die Verhandlungen in den Behörden Stillschweigen zu bewahren.
 2 Auskünfte und Akteneinsicht dürfen anderen Behörden und Dritten nur
 
-gewährt werden, wenn hiefür die Voraussetzungen des Datenschutzgesetzes24 erfüllt sind.
+gewährt werden, wenn hiefür die Voraussetzungen des Datenschutzgesetzes25 erfüllt sind.
 Artikel 22
 
 Hinweispflicht
@@ -423,14 +439,6 @@ Hinweispflicht
 Jede kantonale und gemeindliche Behörde oder Amtsstelle, die im Rahmen
 ihrer Tätigkeit von der Hilfsbedürftigkeit einer Person Kenntnis erhält, soll
 diese auf die Möglichkeit hinweisen, die Sozialhilfebehörde ihres Wohnoder Aufenthaltsortes um Hilfe zu ersuchen.
-
-24
-
-8
-
-RB 2.2511
-
-20.3421
 2. Abschnitt:
 
 Vorbeugende Massnahmen
@@ -457,6 +465,14 @@ Grundsatz
 
 Die persönliche Hilfe bezweckt, Menschen in sozialer Not zu beraten, zu
 betreuen und ihnen zu helfen, ihre Notlage zu überwinden.
+
+25
+
+RB 2.2511
+
+9
+
+20.3421
 Artikel 25
 
 Inhalt und Vorgehen
@@ -484,10 +500,6 @@ Anordnungen und Massnahmen
 Gegen den Willen der hilfesuchenden Person dürfen Anordnungen oder
 Massnahmen nur getroffen werden, wenn hiefür eine besondere gesetzliche
 Grundlage besteht.
-
-9
-
-20.3421
 4. Abschnitt:
 
 Wirtschaftliche Hilfe
@@ -514,6 +526,9 @@ ermöglichen.
 
 rechtfertigen, auch auf andere Weise erbracht werden. Die Unterstützungsart muss zweckmässig sein.
 
+10
+
+20.3421
 4 Die wirtschaftliche Hilfe kann mit Auflagen, Bedingungen und Weisungen
 
 verbunden werden. Sie darf weder gepfändet noch abgetreten werden.
@@ -530,17 +545,9 @@ werte, deren Realisierung nicht möglich oder zumutbar ist, wird die Gewährung 
 Person, Leistungen ganz oder teilweise zurückzuerstatten, wenn die Vermögenswerte realisierbar werden.
 2 Die Forderung, die dieser Rückerstattungsverpflichtung zugrundeliegt,
 
-kann grundpfandrechtlich sichergestellt werden (Art. 836 ZGB25). Das
+kann grundpfandrechtlich sichergestellt werden (Art. 836 ZGB26). Das
 Pfandrecht entsteht mit der Eintragung im Grundbuch und folgt den bereits
 eingetragenen Pfandrechten im Rang nach.
-
-25
-
-SR 210
-
-10
-
-20.3421
 Artikel 30
 
 Auskunfts- und Mitwirkungspflicht
@@ -567,6 +574,14 @@ Artikel 32
 1 Bestehen Ansprüche der hilfesuchenden Person gegenüber Dritten, so
 
 kann die Gewährung wirtschaftlicher Hilfe davon abhängig gemacht werden,
+
+26
+
+SR 210
+
+11
+
+20.3421
 dass sie im Umfang der Unterstützungsleistungen an die Sozialhilfebehörde
 abgetreten werden.
 2 Der Forderungsübergang ist den Dritten mit Hinweis auf diese Bestim-
@@ -576,29 +591,18 @@ Artikel 33
 
 Verwandtenunterstützung
 
-1 Die im Schweizerischen Zivilgesetzbuch26 vorgesehene Unterstützungs-
+1 Die im Schweizerischen Zivilgesetzbuch27 vorgesehene Unterstützungs-
 
 pflicht der Verwandten der hilfesuchenden Person ist bei der Gewährung
 wirtschaftlicher Hilfe angemessen zu berücksichtigen.
 2 Ein allfälliger Unterstützungsbeitrag ist nach den Bestimmungen des
 
-Schweizerischen Zivilgesetzbuches27 und der Zivilprozessordnung28 geltend
+Schweizerischen Zivilgesetzbuches28 und der Zivilprozessordnung29 geltend
 zu machen.
 3 Der Sozialhilfebehörde steht das Klagerecht zu. Beim Entscheid, ob Klage
 
 zu erheben sei, berücksichtigt sie die möglichen Auswirkungen auf die
 persönlichen Verhältnisse der hilfesuchenden Person.
-
-SR 210, Art. 328 und 329
-SR 210, Art. 328 und 329
-28
-RB 9.2211
-26
-27
-
-11
-
-20.3421
 Artikel 34
 
 Rückerstattung
@@ -627,6 +631,16 @@ Verfügung geltend zu machen.
 
 bei unrechtmässigem Bezug.
 
+SR 210, Art. 328 und 329
+SR 210, Art. 328 und 329
+29
+RB 9.2211
+27
+28
+
+12
+
+20.3421
 3 Der Rückerstattungsanspruch erlischt gegenüber der unterstützten Person
 
 innert fünfzehn Jahren, gegenüber den Erben innert zwanzig Jahren seit
@@ -661,15 +675,11 @@ Persönliche und wirtschaftliche Hilfe
 1 Soweit dieses Gesetz nichts anderes bestimmt, tragen die Einwohnerge-
 
 meinden die Kosten der persönlichen und der wirtschaftlichen Hilfe.
+2 …30
+3 …31
 
-12
-
-20.3421
-2 …29
-3 …30
-
-Artikel 3831
-Artikel 3932
+Artikel 3832
+Artikel 3933
 
 Private Sozialdienste
 
@@ -681,16 +691,32 @@ gemäss Sozialplan entstehen.
 
 Sozialdiensten weitere Beiträge zu leisten oder sozial tätige Institutionen
 ausserhalb des Sozialplanes zu unterstützen. Solche Beiträge richten sich
+Fassung gemäss VA vom 23. Oktober 2011, in Kraft gesetzt auf den 1. Januar 2013 (AB
+vom 9. September 2011).
+31
+Aufgehoben durch VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
+(AB vom 19. Oktober 2007).
+32
+Aufgehoben durch VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
+(AB vom 19. Oktober 2007).
+33
+Fassung gemäss VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
+(AB vom 19. Oktober 2007).
+30
+
+13
+
+20.3421
 nach den ordentlichen Finanzkompetenzen beziehungsweise nach der
 Gemeindesatzung.
-Artikel 4033
+Artikel 4034
 
 Institutionen der Behindertenhilfe
 
 1 Der Kanton gewährt Betriebs- und Investitionsbeiträge an Institutionen der
 
 Behindertenhilfe im Sinne des Bundesgesetzes über die Institutionen zur
-Förderung der Eingliederung von invaliden Personen 34 auf der Grundlage
+Förderung der Eingliederung von invaliden Personen 35 auf der Grundlage
 von mehrjährigen Programmvereinbarungen. Der Landrat erlässt dazu eine
 Verordnung.
 2 Der Regierungsrat kann mit ausserkantonalen Institutionen Leistungsver-
@@ -699,29 +725,7 @@ einbarungen abschliessen oder sich an interkantonalen Vereinbarungen
 beteiligen, um den Zugang zu ausserkantonalen Sozialeinrichtungen
 sicherzustellen. Er ist abschliessend zuständig, die damit verbundenen
 Ausgaben zu beschliessen.
-
-Fassung gemäss VA vom 23. Oktober 2011, in Kraft gesetzt auf den 1. Januar 2013 (AB
-vom 9. September 2011).
-30
-Aufgehoben durch VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 19. Oktober 2007).
-31
-Aufgehoben durch VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 19. Oktober 2007).
-32
-Fassung gemäss VA vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
-(AB vom 19. Oktober 2007).
-33
-Fassung gemäss VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
-(AB vom 2. Juli 2010).
-34
-SR 831.26
-29
-
-13
-
-20.3421
-Artikel 4135
+Artikel 4136
 Artikel 42
 
 Vorbeugende und Förderungsmassnahmen
@@ -747,6 +751,18 @@ Asylbewerberinnen und Asylbewerber
 
 des Bundesrechts. Vorläufig Aufgenommene sind diesen gleichgestellt.
 
+Fassung gemäss VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 2. Juli 2010).
+35
+SR 831.26
+36
+Aufgehoben durch VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 2. Juli 2010).
+34
+
+14
+
+20.3421
 2 Er kann die Aufgabe Hilfswerken oder, wenn die Umstände es erfordern,
 
 ganz oder teilweise den Sozialhilfebehörden übertragen.
@@ -767,13 +783,6 @@ ganz oder teilweise den Sozialhilfebehörden übertragen.
 
 3 Er trägt die Kosten, soweit sie nicht vom Bund übernommen werden.
 
-Aufgehoben durch VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
-(AB vom 2. Juli 2010).
-35
-
-14
-
-20.3421
 7. Kapitel:
 
 SCHLUSSBESTIMMUNGEN
@@ -788,7 +797,7 @@ beim Regierungsrat angefochten werden. Die Gemeindesatzung kann
 vorsehen, dass zuerst ein gemeindeinternes Rechtsmittel zu ergreifen ist.
 2 Das Verfahren richtet sich nach der Verordnung über die Verwaltungs-
 
-rechtspflege36.
+rechtspflege37.
 Artikel 47
 
 Vollzug
@@ -798,7 +807,7 @@ Artikel 48
 
 Aufhebung bisherigen Rechts
 
-Das Gesetz vom 26. Oktober 1975 betreffend die Sozialhilfe im Kanton Uri37
+Das Gesetz vom 26. Oktober 1975 betreffend die Sozialhilfe im Kanton Uri38
 wird aufgehoben.
 Artikel 49
 
@@ -807,10 +816,20 @@ Volksabstimmung
 1 Dieses Gesetz wird dem Volk gleichzeitig mit der Vorlage zur Änderung
 
 der Artikel 108, 110, 113 und 111 der Kantonsverfassung unterbreitet.
+
+37
+38
+
+RB 2.2345
+RB 20.3421
+
+15
+
+20.3421
 2 Wird die Änderung der Kantonsverfassung angenommen, wird der
 
 Ausdruck «Fürsorgerat» in Artikel 8 und 9 des Gesetzes durch «Sozialrat»
-ersetzt.38
+ersetzt.39
 Artikel 50
 
 Inkrafttreten
@@ -821,11 +840,8 @@ Im Namen des Volkes
 Der Landammann: Dr. Hansruedi Stadler
 Der Kanzleidirektor: Dr. Peter Huber
 
-RB 2.2345
-RB 20.3421
-38
-Diese Änderung wurde im Erlass eingefügt.
-36
-37
+39
 
-15
+Diese Änderung wurde im Erlass eingefügt.
+
+16
