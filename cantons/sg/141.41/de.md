@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.41"
 title: "Ermächtigungsverordnung"
 lang: "de"
-version: "2023-03-01"
-source: "https://www.lexfind.ch/tolv/226421/de"
+version: "2023-06-01"
+source: "https://www.lexfind.ch/tolv/230515/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15975"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 141.41
 
 Ermächtigungsverordnung
-vom 4. Januar 2011 (Stand 1. März 2023)
+vom 4. Januar 2011 (Stand 1. Juni 2023)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -118,8 +118,8 @@ d) besondere Ermächtigungen
 
 Soweit nach dem Anhang zu diesem Erlass nicht andere Mitarbeiterinnen oder
 Mitarbeiter dazu ermächtigt sind, erlässt die Amtsleiterin oder der Amtsleiter für
-das Departement Verfügungen nach der Verordnung über das öffentliche Beschaffungswesen vom 21. April 19989 über:
-a) Verzeichnisse über geeignete Anbieter;
+das Departement Verfügungen nach der Gesetzgebung über das öffentliche Beschaffungswesen über:*
+a)* Verzeichnisse über geeignete Anbieterinnen und Anbieter;
 b)* die Ausschreibung sowie die Auswahl und den Ausschluss von Anbieterinnen
 und Anbietern;
 c) den Abbruch des Verfahrens.
@@ -140,7 +140,7 @@ Art. 6
 3. Vermittlungsvorstand*
 
 Die Sachbearbeiterin oder der Sachbearbeiter vertritt das Departement oder die
-Staatskanzlei am Vermittlungsvorstand in Verfahren nach dem Verantwortlichkeitsgesetz vom 7. Dezember 1959.10*
+Staatskanzlei am Vermittlungsvorstand in Verfahren nach dem Verantwortlichkeitsgesetz vom 7. Dezember 1959.9*
 1
 
 Art. 6a*
@@ -149,13 +149,13 @@ Art. 6a*
 
 Die Generalsekretärin oder der Generalsekretär des Departementes oder die
 Staatssekretärin oder der Staatssekretär gibt die Erklärung des Verzichts auf Erhebung der Verjährungseinrede nach Art. 4 Abs. 2 des Verantwortlichkeitsgesetzes
-vom 7. Dezember 195911 ab.
+vom 7. Dezember 195910 ab.
 1
 
 Art. 7
 1
 
-Die Ermächtigungsverordnung vom 22. Juni 200412 wird aufgehoben.
+Die Ermächtigungsverordnung vom 22. Juni 200411 wird aufgehoben.
 
 Art. 8
 1
@@ -169,9 +169,7 @@ Dieser Erlass wird ab 1. Februar 2011 angewendet.
 9
 10
 11
-12
 
-sGS 841.11.
 sGS 161.1.
 sGS 161.1.
 nGS 45–2 (sGS 141.41).
@@ -187,6 +185,8 @@ Art. 1, Abs. 3
 Art. 2, Abs. 1
 Art. 2, Abs. 1, a)
 Art. 5
+Art. 5, Abs. 1
+Art. 5, Abs. 1, a)
 Art. 5, Abs. 1, b)
 Art. 5a
 Art. 6
@@ -218,8 +218,6 @@ Anhang 3
 Anhang 3
 Anhang 3
 Anhang 3
-Anhang 3
-Anhang 3
 
 4
 
@@ -230,12 +228,12 @@ geändert
 geändert
 Artikeltitel geändert
 geändert
+geändert
+geändert
 eingefügt
 Artikeltitel geändert
 geändert
 eingefügt
-Inhalt geändert
-Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -284,14 +282,20 @@ Vollzugsbeginn
 01.01.2018
 01.01.2018
 
+2023-031
+2023-031
 2018-001
 2018-001
 2018-001
 
+25.04.2023
+25.04.2023
 05.12.2017
 05.12.2017
 05.12.2017
 
+01.06.2023
+01.06.2023
 01.01.2018
 01.01.2018
 01.01.2018
@@ -324,8 +328,6 @@ Vollzugsbeginn
 2019-048
 2019-047
 2020-017
-2020-028
-2020-054
 
 05.12.2017
 05.12.2017
@@ -355,8 +357,6 @@ Vollzugsbeginn
 18.06.2019
 18.06.2019
 24.03.2020
-05.05.2020
-23.06.2020
 
 01.01.2018
 01.01.2018
@@ -386,11 +386,11 @@ Vollzugsbeginn
 01.08.2019
 01.08.2019
 01.06.2020
-16.03.2020
-17.03.2020
 
 141.41
 Bestimmung
+Anhang 3
+Anhang 3
 Anhang 3
 Anhang 3
 Anhang 3
@@ -450,6 +450,8 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Name und Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -471,6 +473,8 @@ Inhalt geändert
 Inhalt geändert
 
 nGS-Fundstelle
+2020-028
+2020-054
 2020-084
 2020-100
 2021-049
@@ -493,6 +497,8 @@ nGS-Fundstelle
 2021-066
 
 Erlassdatum
+05.05.2020
+23.06.2020
 13.10.2020
 08.12.2020
 15.06.2021
@@ -515,6 +521,8 @@ Erlassdatum
 29.06.2021
 
 Vollzugsbeginn
+16.03.2020
+17.03.2020
 01.01.2021
 01.01.2021
 21.06.2021
@@ -778,8 +786,8 @@ nGS-Fundstelle
 2013-001
 2013-016
 2014-020
-2015-042
 2015-041
+2015-042
 2015-019
 2015-020
 2016-001
@@ -912,6 +920,8 @@ Anhang 6
 22.11.2022
 13.12.2022
 20.12.2022
+25.04.2023
+25.04.2023
 
 01.08.2021
 01.10.2021
@@ -922,6 +932,8 @@ Anhang 6
 01.12.2022
 01.03.2023
 01.01.2023
+01.06.2023
+01.06.2023
 
 Anhang 5
 Anhang 8
@@ -932,6 +944,8 @@ Anhang 2
 Anhang 3
 Anhang 3
 Anhang 8
+Art. 5, Abs. 1
+Art. 5, Abs. 1, a)
 
 Änderungstyp
 Inhalt geändert
@@ -970,6 +984,8 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+geändert
+geändert
 
 nGS-Fundstelle
 2019-020
@@ -1008,6 +1024,8 @@ nGS-Fundstelle
 2022-059
 2022-075
 2022-081
+2023-031
+2023-031
 
 7
 
