@@ -4,8 +4,8 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Ordinanza del 30 marzo 2011 che istituisce provvedimenti nei confronti della Libia"
 lang: "it"
-version: "2023-01-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20230124/it/xml/fedlex-data-admin-ch-eli-cc-2011-203-20230124-it-xml-2.xml"
+version: "2023-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20230601/it/xml/fedlex-data-admin-ch-eli-cc-2011-203-20230601-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>che istituisce provvedimenti nei confronti della Libia
 
-del 30 marzo 2011 (Stato 24 gennaio 2023)
+del 30 marzo 2011 (Stato 1° giugno 2023)
 
 Il Consiglio federale svizzero,
 
@@ -35,7 +35,7 @@ ordina:
 
 <sup>5</sup>
 
-La Segreteria di Stato dell’economia (SECO) può, d’intesa con i competenti uffici del Dipartimento federale degli affari esteri (DFAE) e, se applicabili, in conformità delle decisioni del competente Comitato del Consiglio di sicurezza dell’ONU, autorizzare deroghe ai divieti di cui ai capoversi 1–4 per:
+La Segreteria di Stato dell’economia (SECO) può, d’intesa con i competenti uffici del Dipartimento federale degli affari esteri (DFAE) e, se applicabili, in conformità delle decisioni del competente Comitato del Consiglio di sicurezza delle Nazioni Unite[^2] autorizzare deroghe ai divieti di cui ai capoversi 1–4 per:
 
 - a. equipaggiamento militare non letale, destinato esclusivamente a scopi umanitari o di protezione;
 - b. altro materiale d’armamento e l’assistenza ad esso connessa, compreso il personale;
@@ -43,7 +43,7 @@ La Segreteria di Stato dell’economia (SECO) può, d’intesa con i competenti 
 
 <sup>6</sup> L’esportazione temporanea di indumenti di protezione, inclusi i giubbotti antiproiettile e i caschi, destinati ad un uso individuale da parte del personale delle Nazioni Unite, dell’Unione europea o della Confederazione, dei rappresentanti dei media e del personale umanitario è esclusa dai divieti di cui ai capoversi 1–3.
 
-###### Art. 2[^2] Blocco degli averi e delle risorse economiche
+###### Art. 2[^3] Blocco degli averi e delle risorse economiche
 
 <sup>1</sup>
 
@@ -57,20 +57,33 @@ Sono bloccati gli averi e le risorse economiche di proprietà o sotto il control
 
 <sup>3</sup>
 
-D’intesa con gli uffici competenti del DFAE e del Dipartimento federale delle finanze (DFF), nonché, se del caso, previa notificazione al competente Comitato del Consiglio di sicurezza dell’ONU e, se applicabili, in conformità delle decisioni di tale Comitato, la SECO può eccezionalmente autorizzare prelievi da conti bloccati, trasferimenti di valori patrimoniali bloccati e la liberazione delle risorse economiche bloccate per:
+Il divieto di cui al capoverso 2 non si applica alla fornitura di aiuti umanitari e al sostegno di altre attività volte a soddisfare i bisogni umani fondamentali da parte di:
+
+- a. Organizzazione delle Nazioni Unite, anche per il tramite dei suoi programmi, fondi e altri enti e organismi, nonché sue agenzie specializzate e organizzazioni collegate;
+- b. organizzazioni internazionali;
+- c. organizzazioni umanitarie aventi status di osservatore presso l’Assemblea generale delle Nazioni Unite e membri di tali organizzazioni;
+- d. organizzazioni non governative finanziate a livello bilaterale o multilaterale che partecipano ai piani di risposta umanitaria delle Nazioni Unite, ai piani di risposta per i rifugiati, ad altri appelli delle Nazioni Unite o a strutture umanitarie coordinate dall’Ufficio delle Nazioni Unite per il coordinamento degli affari umanitari (OCHA);
+- e. membri del personale, beneficiari di sovvenzioni, organismi affiliati o partner esecutivi delle organizzazioni di cui alle lettere a−d nella misura in cui agiscono in tale veste;
+- f. ogni altro soggetto designato dal comitato competente del Consiglio di sicurezza delle Nazioni Unite.[^4]
+
+<sup>4</sup>
+
+La SECO può eccezionalmente autorizzare prelievi da conti bloccati, trasferimenti di valori patrimoniali bloccati e la liberazione di risorse economiche bloccate se servono a:
 
 - a. prevenire casi di rigore;
 - b. rispettare contratti esistenti;
-- c. rispettare crediti ogetto di una sentenza giudiziaria, amministrativa o arbitrale;
+- c. onorare crediti oggetto di una sentenza giudiziaria, amministrativa o arbitrale;
 - d. soddisfare bisogni umanitari;
-- e. finanziare misure di sostegno alla ricostruzione economica; oppure
-- f. tutelare interessi svizzeri.
+- e. finanziare misure di sostegno alla ricostruzione economica; o
+- f tutelare interessi svizzeri.[^5]
+
+<sup>5</sup> La SECO autorizza le deroghe di cui al capoverso 4 d’intesa con gli uffici competenti del DFAE e del Dipartimento federale delle finanze e, se del caso, previa notifica al comitato competente del Consiglio di sicurezza delle Nazioni Unite e in conformità delle decisioni di tale comitato.[^6]
 
 ###### Art. 3 Definizioni
 
 Nella presente ordinanza s’intende per:
 
-- a.[^3] *averi*: valori patrimoniali, compresi denaro contante, assegni, crediti monetari, cambiali, ordini o altri strumenti di pagamento, depositi, debiti e riconoscimenti di debito, cartevalori e titoli di debito, certificati azionari, obbligazioni, titoli di credito, opzioni, obbligazioni fondiarie, derivati; interessi, dividendi o altri redditi o plusvalori generati da valori patrimoniali; crediti, diritti a compensazione, garanzie, fideiussioni o altri impegni finanziari; accrediti, polizze di carico, trasferimenti della proprietà a titolo di garanzia, documenti di titolarizzazione di quote di fondi o altre risorse finanziarie e qualsiasi altro strumento di finanziamento delle esportazioni;
+- a.[^7] *averi*: valori patrimoniali, compresi denaro contante, assegni, crediti monetari, cambiali, ordini o altri strumenti di pagamento, depositi, debiti e riconoscimenti di debito, cartevalori e titoli di debito, certificati azionari, obbligazioni, titoli di credito, opzioni, obbligazioni fondiarie, derivati; interessi, dividendi o altri redditi o plusvalori generati da valori patrimoniali; crediti, diritti a compensazione, garanzie, fideiussioni o altri impegni finanziari; accrediti, polizze di carico, trasferimenti della proprietà a titolo di garanzia, documenti di titolarizzazione di quote di fondi o altre risorse finanziarie e qualsiasi altro strumento di finanziamento delle esportazioni;
 - b. *blocco degli averi*: l’impedimento di ogni atto che permetta la gestione o l’utilizzazione degli averi, fatte salve le normali operazioni effettuate dagli istituti finanziari;
 - c. *risorse economiche:* i valori patrimoniali di ogni genere, indipendentemente dal fatto che siano materiali o immateriali, mobili o immobili, in particolare gli immobili e i beni di lusso, fatti salvi gli averi di cui alla lettera a;
 - d. *blocco delle risorse economiche:* l’impedimento dell’impiego di tali risorse per acquisire averi, merci o servizi, comprese la vendita, la locazione o la costituzione in pegno delle risorse medesime.
@@ -79,7 +92,7 @@ Nella presente ordinanza s’intende per:
 
 <sup>1</sup> L’entrata in Svizzera o il transito attraverso la Svizzera sono vietati alle persone fisiche elencate negli allegati 4 e 5.
 
-<sup>2</sup> La Segreteria di Stato della migrazione (SEM)[^4] può concedere deroghe alle persone fisiche di cui all’allegato 4 in conformità delle decisioni del competente Comitato del Consiglio di sicurezza dell’ONU.
+<sup>2</sup> La Segreteria di Stato della migrazione (SEM)[^8] può concedere deroghe alle persone fisiche di cui all’allegato 4 in conformità delle decisioni del competente Comitato del Consiglio di sicurezza delle Nazioni Unite.
 
 <sup>3</sup>
 
@@ -89,11 +102,11 @@ La SEM può concedere deroghe alle persone fisiche di cui all’allegato 5:
 - b. se la persona in questione si sposta per partecipare a conferenze internazionali o a un dialogo politico riguardanti la Libia; oppure
 - c. se la tutela di interessi svizzeri lo esige.
 
-###### Art. 5[^5]
+###### Art. 5[^9]
 
 ###### Art. 6 Divieto di soddisfare determinati crediti
 
-È vietato soddisfare crediti delle seguenti persone fisiche, imprese e organizzazioni se vi è correlazione tra tali crediti e un contratto o un’attività la cui esecuzione viene direttamente o indirettamente impedita od ostacolata da misure previste dalla presente ordinanza o dall’ordinanza del 21 febbraio 2011[^6] che istituisce provvedimenti nei confronti di talune persone originarie della Libia:
+È vietato soddisfare crediti delle seguenti persone fisiche, imprese e organizzazioni se vi è correlazione tra tali crediti e un contratto o un’attività la cui esecuzione viene direttamente o indirettamente impedita od ostacolata da misure previste dalla presente ordinanza o dall’ordinanza del 21 febbraio 2011[^10] che istituisce provvedimenti nei confronti di talune persone originarie della Libia:
 
 - a. il Governo della Libia;
 - b. persone fisiche, imprese e organizzazioni in Libia;
@@ -107,9 +120,9 @@ La SEM può concedere deroghe alle persone fisiche di cui all’allegato 5:
 
 <sup>2</sup> La SEM sorveglia l’esecuzione del divieto di entrata e di transito di cui all’articolo 4.
 
-<sup>3</sup> …[^7]
+<sup>3</sup> …[^11]
 
-<sup>4</sup> Il controllo al confine è di competenza dell’Ufficio federale della dogana e della sicurezza dei confini[^8].
+<sup>4</sup> Il controllo al confine è di competenza dell’Ufficio federale della dogana e della sicurezza dei confini[^12].
 
 <sup>5</sup> Su indicazione della SECO, le autorità competenti adottano i provvedimenti necessari al blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di un divieto di disporre dei beni, oppure il pignoramento o il suggellamento di beni di lusso.
 
@@ -121,29 +134,29 @@ La SEM può concedere deroghe alle persone fisiche di cui all’allegato 5:
 
 ###### Art. 9 Disposizioni penali
 
-<sup>1</sup> Chiunque viola gli articoli 1, 2, 4 o 6 della presente ordinanza è punito conformemente all’articolo 9 LEmb.[^9]
+<sup>1</sup> Chiunque viola gli articoli 1, 2, 4 o 6 della presente ordinanza è punito conformemente all’articolo 9 LEmb.[^13]
 
 <sup>2</sup> Chiunque viola l’articolo 8 della presente ordinanza è punito conformemente all’articolo 10 LEmb.
 
 <sup>3</sup> Le infrazioni di cui agli articoli 9 e 10 LEmb sono perseguite e giudicate dalla SECO; essa può ordinare sequestri o confische.
 
-# Sezione 3: Recepimento automatico di liste, pubblicazione e disposizioni finali[^10]
+# Sezione 3: Recepimento automatico di liste, pubblicazione e disposizioni finali[^14]
 
-###### Art. 9a[^11] Recepimento automatico di liste delle persone fisiche, imprese e organizzazioni soggette alle sanzioni
+###### Art. 9a[^15] Recepimento automatico di liste delle persone fisiche, imprese e organizzazioni soggette alle sanzioni
 
 Le liste delle persone fisiche, imprese e organizzazioni, emanate o aggiornate dal Consiglio di sicurezza delle Nazioni Unite ovvero dal comitato competente del Consiglio di sicurezza delle Nazioni Unite (allegati 2 e 4), sono recepite automaticamente.
 
-###### Art. 9b[^12] Pubblicazione
+###### Art. 9b[^16] Pubblicazione
 
 Le voci secondo gli allegati 2–5 non sono pubblicate né nella Raccolta ufficiale delle leggi federali (RU) né nella Raccolta sistematica del diritto federale (RS).
 
 ###### Art. 10 Diritto previgente: abrogazione
 
-L’ordinanza del 21 febbraio 2011[^13] che istituisce provvedimenti nei confronti di talune persone originarie della Libia è abrogata.
+L’ordinanza del 21 febbraio 2011[^17] che istituisce provvedimenti nei confronti di talune persone originarie della Libia è abrogata.
 
 ###### Art. 11 Disposizione transitoria
 
-Chiunque, in osservanza dell’articolo 4 dell’ordinanza del 21 febbraio 2011[^14] che istituisce provvedimenti nei confronti di talune persone originarie della Libia ha inviato una dichiarazione alla Direzione del diritto internazionale pubblico del DFAE, non deve dichiarare alla SECO gli stessi averi o le stesse risorse economiche conformemente all’articolo 8 della presente ordinanza.
+Chiunque, in osservanza dell’articolo 4 dell’ordinanza del 21 febbraio 2011[^18] che istituisce provvedimenti nei confronti di talune persone originarie della Libia ha inviato una dichiarazione alla Direzione del diritto internazionale pubblico del DFAE, non deve dichiarare alla SECO gli stessi averi o le stesse risorse economiche conformemente all’articolo 8 della presente ordinanza.
 
 ###### Art. 12 Entrata in vigore
 
@@ -155,7 +168,7 @@ Allegato 1
 
 # Beni che possono essere utilizzati per la repressione interna
 
-- 1 Bombe e bombe a mano non menzionate nell’allegato 1 dell’ordinanza del 25 febbraio 1998[^15] sul materiale bellico (OMB) e nell’allegato 3 dell’ordinanza del 3 giugno 2016[^16] sul controllo dei beni a duplice impiego (OBDI)[^17].
+- 1 Bombe e bombe a mano non menzionate nell’allegato 1 dell’ordinanza del 25 febbraio 1998[^19] sul materiale bellico (OMB) e nell’allegato 3 dell’ordinanza del 3 giugno 2016[^20] sul controllo dei beni a duplice impiego (OBDI)[^21].
 - 2
   I seguenti veicoli, fatta eccezione per i veicoli appositamente progettati per la lotta antincendio:
   - 2.1 veicoli dotati di cannone ad acqua appositamente progettati o modificati a fini antisommossa;
@@ -211,19 +224,19 @@ Allegato 2
 
 (art. 2 cpv. 1 lett.a e b, 9*a* e 9*b*)
 
-# Persone fisiche, imprese e organizzazioni soggette alle sanzioni finanziarie[^18]
+# Persone fisiche, imprese e organizzazioni soggette alle sanzioni finanziarie[^22]
 
 **Nota bene**
 
-1. Il presente allegato corrisponde alle liste delle persone fisiche, imprese e organizzazioni indicate dal Consiglio di sicurezza delle Nazioni Unite o dal comitato competente del Consiglio di sicurezza delle Nazioni Unite[^19].
+1. Il presente allegato corrisponde alle liste delle persone fisiche, imprese e organizzazioni indicate dal Consiglio di sicurezza delle Nazioni Unite o dal comitato competente del Consiglio di sicurezza delle Nazioni Unite[^23].
 
-2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions Management) il giorno feriale successivo al comunicato delle Nazioni Unite[^20].
+2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions Management) il giorno feriale successivo al comunicato delle Nazioni Unite[^24].
 
 Allegato 3
 
 (art. 2 cpv. 1)
 
-# Persone fisiche, imprese e organizzazioni interessate dalle sanzioni finanziarie[^21]
+# Persone fisiche, imprese e organizzazioni interessate dalle sanzioni finanziarie[^25]
 
 Allegato 4
 
@@ -233,37 +246,41 @@ Allegato 4
 
 **Nota bene**
 
-1. Il presente allegato corrisponde alle liste delle persone fisiche indicate dal Consiglio di sicurezza delle Nazioni Unite o dal comitato competente del Consiglio di sicurezza delle Nazioni Unite[^22].
+1. Il presente allegato corrisponde alle liste delle persone fisiche indicate dal Consiglio di sicurezza delle Nazioni Unite o dal comitato competente del Consiglio di sicurezza delle Nazioni Unite[^26].
 
-2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions Management) il giorno feriale successivo al comunicato delle Nazioni Unite[^23].
+2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions Management) il giorno feriale successivo al comunicato delle Nazioni Unite[^27].
 
 Allegato 5
 
 (art. 4)
 
-# Persone fisiche interessante dal divieto di entrata e di transito[^24]
+# Persone fisiche interessante dal divieto di entrata e di transito[^28]
 
 [^1]: RS 946.231
-[^2]: Nuovo testo giusta il n. I dell’O del 26 ott. 2011, in vigore dal 27 ott. 2011 (RU 2011 4857).
-[^3]: Correzione del 25 ago. 2020 (RU 2020 3607).
-[^4]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015. Di detta mod. è tenuto conto in tutto il presente testo.
-[^5]: Abrogato dal n. I dell’O del 26 ott. 2011, con effetto dal 27 ott. 2011 (RU 2011 4857).
-[^6]: [RU 2011 869, 961, 1195]
-[^7]: Abrogato dal n. I dell’O del 26 ott. 2011, con effetto dal 27 ott. 2011 (RU 2011 4857).
-[^8]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
-[^9]: Nuovo testo giusta il n. I dell’O del 26 ott. 2011, in vigore dal 27 ott. 2011 (RU 2011 4857).
-[^10]: Nuovo testo giusta il n. I 13 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
-[^11]: Introdotto dal n. I 16 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi (RU 2013 255). Nuovo testo giusta il n. I 13 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
-[^12]: Introdotto dal n. I 13 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
-[^13]: [RU 2011 869, 961, 1195]
-[^14]: RU 2011 869
-[^15]: RS 514.511
-[^16]: RS 946.202.1.L’all. 3 può essere consultato sul sito Internet seguente (SECO): www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
-[^17]: Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° lug. 2016.
-[^18]: Non pubblicato nella RU. È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarli al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni / Embarghi.
-[^19]: La lista è consultabile ai seguenti indirizzi Internet: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > Libya Sanctions Committee > Sanctions List Materials.
-[^20]: La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi. È possibile ordinare la lista in formato cartaceo a: SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.
-[^21]: Il contenuto dei presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/24 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^22]: La lista è consultabile ai seguenti indirizzi Internet: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > Libya Sanctions Committee > Sanctions List Materials.
-[^23]: La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi. È possibile ordinare la lista in formato cartaceo a: SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.
-[^24]: Il contenuto dei presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/24 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^2]: Nuova espressione giusta il n. I 10 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236). Di detta mod. é tenuto conto in tutto il presente testo.
+[^3]: Nuovo testo giusta il n. I dell’O del 26 ott. 2011, in vigore dal 27 ott. 2011 (RU 2011 4857).
+[^4]: Nuovo testo giusta il n. I 10 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
+[^5]: Introdotto dal n. I 10 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
+[^6]: Introdotto dal n. I 10 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
+[^7]: Correzione del 25 ago. 2020 (RU 2020 3607).
+[^8]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015. Di detta mod. è tenuto conto in tutto il presente testo.
+[^9]: Abrogato dal n. I dell’O del 26 ott. 2011, con effetto dal 27 ott. 2011 (RU 2011 4857).
+[^10]: [RU 2011 869, 961, 1195]
+[^11]: Abrogato dal n. I dell’O del 26 ott. 2011, con effetto dal 27 ott. 2011 (RU 2011 4857).
+[^12]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
+[^13]: Nuovo testo giusta il n. I dell’O del 26 ott. 2011, in vigore dal 27 ott. 2011 (RU 2011 4857).
+[^14]: Nuovo testo giusta il n. I 13 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
+[^15]: Introdotto dal n. I 16 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi (RU 2013 255). Nuovo testo giusta il n. I 13 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
+[^16]: Introdotto dal n. I 13 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
+[^17]: [RU 2011 869, 961, 1195]
+[^18]: RU 2011 869
+[^19]: RS 514.511
+[^20]: RS 946.202.1.L’all. 3 può essere consultato sul sito Internet seguente (SECO): www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
+[^21]: Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° lug. 2016.
+[^22]: Non pubblicato nella RU. È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarli al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni / Embarghi.
+[^23]: La lista è consultabile ai seguenti indirizzi Internet: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > Libya Sanctions Committee > Sanctions List Materials.
+[^24]: La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi. È possibile ordinare la lista in formato cartaceo a: SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.
+[^25]: Il contenuto dei presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/24 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^26]: La lista è consultabile ai seguenti indirizzi Internet: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > Libya Sanctions Committee > Sanctions List Materials.
+[^27]: La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi. È possibile ordinare la lista in formato cartaceo a: SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.
+[^28]: Il contenuto dei presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/24 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
