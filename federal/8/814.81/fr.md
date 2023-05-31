@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordonnance du 18 mai 2005 sur la réduction des risques liés à l'utilisation de substances, de préparations et d'objets particulièrement dangereux (Ordonnance sur la réduction des risques liés aux produits chimiques, ORRChim)"
 short: "ORRChim"
 lang: "fr"
-version: "2022-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20221201/fr/xml/fedlex-data-admin-ch-eli-cc-2005-478-20221201-fr-xml-5.xml"
+version: "2023-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20230601/fr/xml/fedlex-data-admin-ch-eli-cc-2005-478-20230601-fr-xml-16.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la réduction des risques liés à l’utilisation <br>de subs
 
 (Ordonnance sur la réduction des risques liés aux produits chimiques, ORRChim)
 
-du 18 mai 2005 (État le 1<sup>er</sup> décembre 2022)
+du 18 mai 2005 (État le 1<sup>er</sup> juin 2023)
 
 Le Conseil fédéral suisse,
 
@@ -2081,8 +2081,15 @@ La mise sur le marché à des fins d’emploi des substances énumérées au ch.
 - i. dans les matériaux et les objets destinés à entrer en contact avec des denrées alimentaires, lorsque la substance a été incluse dans la liste au ch. 5 uniquement pour une ou plusieurs des propriétés intrinsèques suivantes: «cancérogène», «mutagène», «toxique pour la reproduction» ou «ayant d’autres effets graves sur la santé humaine»;
 - j. en recherche et développement scientifiques;
 - k. de substances dans des préparations, dont la concentration est inférieure à 0,1 % masse et qui ont été incluses dans la liste au ch. 5 au titre de l’art. 57, let. d, e ou f, du règlement (CE) n<sup>o</sup> 1907/2006[^92];
-- l. de substances dans des préparations, dont la concentration est inférieure aux valeurs déterminantes selon l’annexe I, section 1.1.2.2, du règlement (CE) n<sup>o</sup> 1272/2008[^93], qui entraînent la classification du mélange comme dangereux, et qui n’ont pas été incluses dans la liste au ch. 5 au titre de l’art. 57, let. d, e ou f, du règlement (CE) n<sup>o</sup> 1907/2006.
-- [tab] <sup>2</sup> Une interdiction au sens du ch. 1 ne s’applique pas non plus:
+- l. de substances dans des préparations, dont la concentration est inférieure aux valeurs déterminantes selon l’annexe I, section 1.1.2.2, du règlement (CE) n<sup>o</sup> 1272/2008[^93], qui entraînent la classification du mélange comme dangereux, et qui n’ont pas été incluses dans la liste au ch. 5 au titre de l’art. 57, let. d, e ou f, du règlement (CE) n<sup>o</sup> 1907/2006;
+- m. pour la maintenance des systèmes aéronautiques des Forces aériennes suisses;
+- n.
+  pour la fabrication de produits chimiques, de médicaments ou de dispositifs médicaux en système fermé, pour autant que le fabricant apporte la preuve que les conditions suivantes sont remplies pendant une durée de dix ans à compter de l’expiration du délai transitoire applicable à la substance énumérée au ch. 5, al. 1:
+  - 1. aucune émission ne parvient dans l’environnement, et
+  - 2. l’homme ne subit aucune exposition.
+
+<sup>2</sup> Une interdiction au sens du ch. 1 ne s’applique pas non plus:
+
 - a. si la Commission européenne a accordé des autorisations en vertu de l’art. 60, al. 1, du règlement (CE) n<sup>o</sup> 1907/2006 et que la substance est mise sur le marché et employée conformément à l’autorisation de l’UE, ou
 - b. aux emplois de la substance pour lesquels une demande d’autorisation au sens de l’art. 62 du règlement (CE) n<sup>o</sup> 1907/2006 a été déposée dans les délais, mais n’a pas encore fait l’objet d’une décision.
 
@@ -2127,9 +2134,24 @@ La mise sur le marché à des fins d’emploi des substances énumérées au ch.
 - d. l’emplacement de l’emploi;
 - e. des indications concernant le procédé dans le lequel le composé du chrome(VI) est employé.
 
+<sup>1ter</sup> À compter de l’expiration du délai transitoire applicable, toute personne qui emploie une des substances énumérées au ch. 5, al. 1, ou une préparation contenant une de ces substances dans un procédé de fabrication au sens du ch. 2, al. 1, let. n, doit communiquer à l’organe de réception des notifications, dans un délai de trois mois en cas d’emploi préexistant ou dans les trois mois suivant le premier emploi:
+
+- a.
+  les informations suivantes:
+  - 1. le nom et l’adresse de l’utilisateur,
+  - 2. le lieu où la substance est employée,
+  - 3. le nom et le numéro CAS de la substance ou le nom de la préparation qui contient la substance et le titre massique de celle-ci,
+  - 4. l’usage prévu du produit fabriqué,
+  - 5. l’emploi prévu de la substance et des données sur la retenue de celle-ci dans le procédé de fabrication;
+- b. la preuve, en vertu du ch. 2, al. 1, let. n , que l’emploi de la substance n’engendre ni émissions dans l’environnement ni exposition de l’homme.
+
 <sup>2</sup> L’organe de réception des notifications tient un registre des communications au sens des al. 1 et 1<sup>bis</sup>.
 
-## 4 …
+## 4 Procédé de fabrication en système fermé
+
+<sup>1</sup> L’organe de réception des notifications contrôle, d’entente avec l’OFEV, l’OFSP et le SECO, dans les six mois suivant la réception de la communication visée au ch. 3, al. 1<sup>ter</sup>, que l’emploi de la substance dans un procédé en système fermé est conforme aux exigences du ch. 2, al. 1, let. n, et le constate dans une décision.
+
+<sup>2</sup> Si les exigences ne sont pas respectées, une demande complète au sens du ch. 2, al. 4, doit être présentée dans un délai de six mois. Si elle n’est pas présentée dans ce délai, l’organe de réception des notifications ordonne l’arrêt du procédé de fabrication.
 
 ## 5 Liste des substances au sens du ch. 1 et dispositions transitoires
 
@@ -2152,13 +2174,13 @@ La mise sur le marché à des fins d’emploi des substances énumérées au ch.
 | 13. | Phosphate de tris (2‑chloroéthyle) (TCEP) N<sup>o</sup> CE: 204-118-5 N<sup>o</sup> CAS: 115-96-8 | Toxique pour la reproduction (de catégorie 1B) | 21 août 2015 |  |  |
 | 14. | 2,4-dinitrotoluène (2,4‑DNT) N<sup>o</sup> CE: 204-450-0 N<sup>o</sup> CAS: 121-14-2 | Cancérogène (de catégorie 1B) | 21 août 2015 |  |  |
 | 15. | Trichloroéthylène N<sup>o</sup> CE: 201-167-4 N<sup>o</sup> CAS: 79-01-6 | Cancérogène (de catégorie 1B) | 1<sup>er</sup> décembre 2019 | – | – |
-| 16. | Trioxyde de chrome N<sup>o</sup>CE: 215-607-8 N<sup>o</sup>CAS: 1333-82-0 | Cancérogène (de catégorie 1A) Mutagène (de catégorie 1B) | 1<sup>er</sup><sup>juin</sup>2021 | Emploi dans des procédés, dans la mesure où le chrome présent dans les produits finaux ne l’est pas sous forme hexavalente | – |
-| 17. | Acides générés à partir du trioxyde de chrome et leurs oligomères Groupe comprenant: Acide chromique N<sup>o</sup>CE: 231-801-5 N<sup>o</sup>CAS: 7738-94-5 Acide dichromique N<sup>o</sup>CE: 236-881-5 N<sup>o</sup>CAS: 13530-68-2 Oligomères de l’acide chromique et de l’acide dichromique N<sup>o</sup>CE: non encore attribué N<sup>o</sup>CAS: non encore attribué | Cancérogène (de catégorie 1B) | 1<sup>er</sup><sup>juin</sup>2021 | Emploi dans des procédés, dans la mesure où le chrome présent dans les produits finaux ne l’est pas sous forme hexavalente | – |
-| 18. | Dichromate de sodium N<sup>o</sup> CE: 234-190-3 N<sup>os</sup>CAS: 7789-12-0 10588-01-9 | Cancérogène (de catégorie 1B) Mutagène (de catégorie 1B) Toxique pour la reproduction (de catégorie 1B) | 1<sup>er</sup><sup>juin</sup>2021 | Emploi dans des procédés, dans la mesure où le chrome présent dans les produits finaux ne l’est pas sous forme hexavalente | – |
-| 19. | Dichromate de potassium N<sup>o</sup>CE: 231‑906-6 N<sup>o</sup>CAS: 7778-50-9 | Cancérogène (de catégorie 1B) Mutagène (de catégorie 1B) Toxique pour la reproduction (de catégorie 1B) | 1<sup>er</sup><sup>juin</sup>2021 | – | – |
-| 20. | Dichromate d’ammonium N<sup>o</sup>CE: 232-143-1 N<sup>o</sup>CAS: 7789-09-5 | Cancérogène (de catégorie 1B) Mutagène (de catégorie 1B) Toxique pour la reproduction (de catégorie 1B) | 1<sup>er</sup><sup>juin</sup>2021 | – | – |
-| 21. | Chromate de potassium N<sup>o</sup> CE: 232-140-5 N<sup>o</sup> CAS: 7789-00-6 | Cancérogène (de catégorie 1B) Mutagène (de catégorie 1B) | 1<sup>er</sup><sup>juin</sup>2021 | – | – |
-| 22. | Chromate de sodium N<sup>o</sup> CE: 231-889-5 N<sup>o</sup> CAS: 7775-11-3 | Cancérogène (de catégorie 1B) Mutagène (de catégorie 1B) Toxique pour la reproduction (de catégorie 1B) | 1<sup>er</sup><sup>juin</sup>2021 | – | – |
+| 16. | Trioxyde de chrome N<sup>o</sup>CE: 215-607-8 N<sup>o</sup>CAS: 1333-82-0 | Cancérogène (de catégorie 1A) Mutagène (de catégorie 1B) | 1<sup>er juin</sup>2021 | Emploi dans des procédés, dans la mesure où le chrome présent dans les produits finaux ne l’est pas sous forme hexavalente | – |
+| 17. | Acides générés à partir du trioxyde de chrome et leurs oligomères Groupe comprenant: Acide chromique N<sup>o</sup>CE: 231-801-5 N<sup>o</sup>CAS: 7738-94-5 Acide dichromique N<sup>o</sup>CE: 236-881-5 N<sup>o</sup>CAS: 13530-68-2 Oligomères de l’acide chromique et de l’acide dichromique N<sup>o</sup>CE: non encore attribué N<sup>o</sup>CAS: non encore attribué | Cancérogène (de catégorie 1B) | 1<sup>er juin</sup>2021 | Emploi dans des procédés, dans la mesure où le chrome présent dans les produits finaux ne l’est pas sous forme hexavalente | – |
+| 18. | Dichromate de sodium N<sup>o</sup> CE: 234-190-3 N<sup>os</sup>CAS: 7789-12-0 10588-01-9 | Cancérogène (de catégorie 1B) Mutagène (de catégorie 1B) Toxique pour la reproduction (de catégorie 1B) | 1<sup>er juin</sup>2021 | Emploi dans des procédés, dans la mesure où le chrome présent dans les produits finaux ne l’est pas sous forme hexavalente | – |
+| 19. | Dichromate de potassium N<sup>o</sup>CE: 231‑906-6 N<sup>o</sup>CAS: 7778-50-9 | Cancérogène (de catégorie 1B) Mutagène (de catégorie 1B) Toxique pour la reproduction (de catégorie 1B) | 1<sup>er juin</sup>2021 | – | – |
+| 20. | Dichromate d’ammonium N<sup>o</sup>CE: 232-143-1 N<sup>o</sup>CAS: 7789-09-5 | Cancérogène (de catégorie 1B) Mutagène (de catégorie 1B) Toxique pour la reproduction (de catégorie 1B) | 1<sup>er juin</sup>2021 | – | – |
+| 21. | Chromate de potassium N<sup>o</sup> CE: 232-140-5 N<sup>o</sup> CAS: 7789-00-6 | Cancérogène (de catégorie 1B) Mutagène (de catégorie 1B) | 1<sup>er juin</sup>2021 | – | – |
+| 22. | Chromate de sodium N<sup>o</sup> CE: 231-889-5 N<sup>o</sup> CAS: 7775-11-3 | Cancérogène (de catégorie 1B) Mutagène (de catégorie 1B) Toxique pour la reproduction (de catégorie 1B) | 1<sup>er juin</sup>2021 | – | – |
 | 23. | Formaldéhyde, produits de réaction oligomères avec l’aniline (MDA technique) N<sup>o</sup> CE: 500-036-1 N<sup>o</sup> CAS: 25214-70-4 | Cancérogène (de catégorie 1B) | 1<sup>er</sup> novembre 2021 | – | – |
 | 24. | Acide arsénique N<sup>o</sup> CE: 231-901-9 N<sup>o</sup> CAS: 7778-39-4 | Cancérogène (de catégorie 1A) | 1<sup>er</sup> novembre 2021 | – | – |
 | 25. | Éther de bis(2-méthoxyéthyle) (diglyme) N<sup>o</sup> CE: 203‑924-4 N<sup>o</sup> CAS: 111-96-6 | Toxique pour la reproduction (de catégorie 1B) | 1<sup>er</sup> novembre 2021 | – | – |
@@ -2898,7 +2920,7 @@ Annexe 2.5
 - c. dans les haies et les bosquets, ainsi que sur une bande de 3 m de large le long de ceux-ci;
 - d. en forêt et sur une bande de 3 m de large le long de la zone boisée;
 - e. dans les eaux superficielles et sur une bande de 3 m de large le long de celles-ci, sachant que la bande concernant les cours d’eau pour lesquels un espace réservé au cours d’eau au sens de l’art. 41*a* OEaux[^129] a été fixé ou pour lesquels un espace réservé au cours d’eau n’a expressément pas été fixé, conformément à l’art. 41*a*, al. 5, OEaux, se mesure à partir de la ligne du rivage et pour les autres cours d’eaux et les plans d’eau à partir de la limite supérieure de la berge conformément à la brochure «Bordures tampon, Comment les mesurer, comment les exploiter?», KIP/PIOCH 2009[^130];
-- f. dans la zone S1 de protection des eaux souterraines ;
+- f. dans la zone S1 de protection des eaux souterraines;
 - g. sur les voies ferrées et le long de celles-ci dans les zones S2 et S<sub>h</sub> de protection des eaux souterraines.
 
 <sup>2</sup> Il est en outre interdit d’employer des produits phytosanitaires destinés à éliminer des plantes ou des parties de plantes indésirables ou à influencer une croissance indésirable:
@@ -3724,7 +3746,7 @@ Il est interdit de remplir des appareils ou des installations de fluides frigori
 - a. des raisons techniques, économiques ou liées à l’exploitation empêchent de respecter l’interdiction dans les délais, et que
 - b. le requérant a acquis avant le 1<sup>er</sup> janvier 2015 la quantité de fluides frigorigènes contenant des chlorofluorocarbures partiellement halogénés régénérés nécessaire au remplissage.
 
-### 3.3 Remplissage d’installations avec des fluides frigorigènes <br>stables dans l’air
+### 3.3 Remplissage d’installations avec des fluides frigorigènes stables dans l’air
 
 #### 3.3.1 Interdiction
 
