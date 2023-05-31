@@ -3,297 +3,233 @@ jurisdiction: "BS"
 number: "132.150"
 title: "Verordnung über den Testbetrieb für die elektronische Stimmabgabe"
 lang: "de"
-version: "2019-01-03"
-source: "https://www.lexfind.ch/tolv/222825/de"
+version: "2023-06-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/132.150/versions/5928/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4697"
-format: "pdf"
+format: "lexwork"
 ---
 
-Testbetrieb für die elektronische Stimmabgabe: Verordnung
-
 132.150
 
-Verordnung über den Testbetrieb für die elektronische Stimmabgabe
+Verordnung über den Testbetrieb für die elektronische Stimmabgabe [^1] \*
 
-1) 2)
+Vom 26. Mai 2009 (Stand 1. Juni 2023)
 
-Vom 26. Mai 2009 (Stand 3. Januar 2019)
 Der Regierungsrat des Kantons Basel-Stadt,
-gestützt auf die §§ 6 und 8 des Gesetzes über Wahlen und Abstimmungen vom 21. April 1994 3),
+
+gestützt auf die §§ 6 und 8 des Gesetzes über Wahlen und Abstimmungen vom 21. April 1994[^2],
+
 beschliesst:
 
-I. Anwendungsbereich und Organisation
-§ 1
-
-Testbetrieb
-
-Der Regierungsrat bestimmt im Rahmen eines unbefristeten Testbetriebs für jede Abstimmung oder
-Wahl, die für eine elektronische Stimmabgabe in Frage kommt, ob die Möglichkeit der elektronischen
-Stimmabgabe eingeräumt werden soll, und unterbreitet den zuständigen Bundesbehörden ein entsprechendes Gesuch. 4)
-2
-… 5)
-3
-Es besteht kein Anspruch auf Unterstellung einer Abstimmung oder einer Wahl unter die elektronische Stimmabgabe. 6)
-1
-
-§ 2
-
-Zur elektronischen Stimmabgabe zugelassene Stimmberechtigte 7)
-
-Zur elektronischen Stimmabgabe zugelassen sind Auslandschweizer Stimmberechtigte mit politischem Wohnsitz im Kanton Basel-Stadt, welche bis zum 55. Tag vor dem jeweiligen Urnengang im
-kantonalen basel-städtischen Stimmregister aufgenommen sind. 8)
-2
-Zugelassen sind zudem Stimmberechtigte mit einer Behinderung, die sich bei der zuständigen Wahlbehörde bis zum 55. Tag vor dem jeweiligen Urnengang anmelden und belegen, dass sie eine Rente
-der Invalidenversicherung (IV) beziehen oder ein ärztliches Attest vorweisen, welches bestätigt, dass
-sie die Stimme auf konventionellem Weg nicht ohne fremde Hilfe abgeben können. 9)
-3
-Der Regierungsrat kann die elektronische Stimmabgabe auf weitere Stimmberechtigte ausdehnen. 10)
-1
-
-§ 3
-
-Organisierende Behörde
-
-Die Abteilung Wahlen und Abstimmungen des Präsidialdepartements organisiert die elektronische
-Stimmabgabe.
-1
-
-§ 4
-
-Vote électronique-System 11)
-
-Zwecks Durchführung der elektronischen Stimmabgabe schliesst der Kanton Basel-Stadt einen
-Dienstleistungsvertrag mit einer Anbieterin oder einem Anbieter ab, die beziehungsweise der über ein
-nach bundesrechtlichen Vorschriften zertifiziertes Vote électronique-System verfügt. 12)
-2
-… 13)
-1
-
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-8)
-9)
-10)
-11)
-12)
-13)
-
-Von der Bundeskanzlei genehmigt am 9. 6. 2009.
-Fassung vom 23. Februar 2016, wirksam seit 1. März 2016 (KB 27.02.2016)
-SG 132.100.
-§ 1 Abs. 1 in der Fassung des RRB vom 26. 11. 2013 (wirksam seit 1. 1. 2014).
-Aufgehoben am 23. Februar 2016, wirksam seit 1. März 2016 (KB 27.02.2016)
-Eingefügt am 23. Februar 2016, wirksam seit 1. März 2016 (KB 27.02.2016)
-Fassung vom 23. Februar 2016, wirksam seit 1. März 2016 (KB 27.02.2016)
-Fassung vom 23. Februar 2016, wirksam seit 1. März 2016 (KB 27.02.2016)
-Fassung vom 23. Februar 2016, wirksam seit 1. März 2016 (KB 27.02.2016)
-Eingefügt am 23. Februar 2016, wirksam seit 1. März 2016 (KB 27.02.2016)
-Fassung vom 4. Dezember 2018, in Kraft seit 3. Januar 2019 (KB 29.12.2018)
-Fassung vom 4. Dezember 2018, in Kraft seit 3. Januar 2019 (KB 29.12.2018)
-Aufgehoben am 4. Dezember 2018, in Kraft seit 3. Januar 2019 (KB 29.12.2018)
-
-1
-
-Testbetrieb für die elektronische Stimmabgabe: Verordnung
-3
-
-132.150
-
-… 14)
-
-§ 5 15)
-
-…
-
-II. Abstimmungs- und Wahlunterlagen 16)
-§ 6
-
-Zustellung
-
-Die gemäss § 2 zur elektronischen Stimmabgabe zugelassenen Stimmberechtigten erhalten von der
-organisierenden Behörde die Abstimmungs- oder Wahlunterlagen, den Stimmrechtsausweis sowie die
-Informationen zum elektronischen Abstimmungs- oder Wahlverfahren in einer einzigen Sendung. 17)
-2
-Der Versand erfolgt mittels eines Zweiwegkuverts. Der darin enthaltene Stimmrechtsausweis enthält
-die Zugangsdaten für die elektronische Stimmabgabe.
-1
-
-III. Stimmabgabe
-§ 7
+# I. Anwendungsbereich und Organisation
 
-Bestimmung der Art der Stimmabgabe
+###### § 1 Testbetrieb
 
-Die gemäss § 2 zur elektronischen Stimmabgabe zugelassenen Stimmberechtigten können bei jedem
-Urnengang frei wählen zwischen brieflicher, elektronischer oder persönlicher Stimmabgabe. 18)
-2
-Die Stimmberechtigten dürfen ihre Stimme nur einmal abgeben.
-1
+<sup>1</sup> Der Regierungsrat bestimmt im Rahmen eines unbefristeten Testbetriebs für jede Abstimmung oder Wahl, die für eine elektronische Stimmabgabe in Frage kommt, ob die Möglichkeit der elektronischen Stimmabgabe eingeräumt werden soll, und unterbreitet den zuständigen Bundesbehörden ein entsprechendes Gesuch. \*
 
-§ 8
+<sup>2</sup> … \*
 
-Elektronische Stimmabgabe
+<sup>3</sup> Es besteht kein Anspruch auf Unterstellung einer Abstimmung oder einer Wahl unter die elektronische Stimmabgabe. \*
 
-Bei der elektronischen Stimmabgabe üben die Stimmberechtigten ihr Stimmrecht auf einer Internetseite zur Stimmabgabe aus. 19)
-2
-Die Kontrolle der Stimmberechtigung im Vote électronique-System wird sichergestellt, indem sich
-die Stimmberechtigten mittels persönlicher Geheimcodes authentifizieren. 20)
-3
-Der Stimmrechtsausweis kann zusätzliche Sicherheitselemente beinhalten.
-1
+###### § 2 Zur elektronischen Stimmabgabe zugelassene Stimmberechtigte \*
 
-§ 8a 21)
+<sup>1</sup> Zur elektronischen Stimmabgabe zugelassen sind Auslandschweizer Stimmberechtigte mit politischem Wohnsitz im Kanton Basel-Stadt, welche bis zum 55. Tag vor dem jeweiligen Urnengang im kantonalen basel-städtischen Stimmregister aufgenommen sind. \*
 
-Wahlkomitee
+<sup>2</sup> Zugelassen sind zudem Stimmberechtigte mit einer Behinderung, die sich bei der zuständigen Wahlbehörde bis zum 55. Tag vor dem jeweiligen Urnengang anmelden und belegen, dass sie eine Rente der Invalidenversicherung (IV) beziehen oder ein ärztliches Attest vorweisen, welches bestätigt, dass sie die Stimme auf konventionellem Weg nicht ohne fremde Hilfe abgeben können. \*
 
-Das Wahlkomitee besteht aus den Beauftragten des Regierungsrates für Wahlen und Abstimmungen
-und aus Mitarbeitenden der Staatskanzlei. Es hat folgende Aufgaben:
-a)
-Verschlüsselung und Bereitstellung der elektronischen Urne
-b)
-Abgabe der Kontrollstimmen
-c)
-Entschlüsselung der Urne und Überprüfung der Kontrollstimmen am Abstimmungssonntag.
-1
+<sup>3</sup> Der Regierungsrat kann die elektronische Stimmabgabe auf weitere Stimmberechtigte ausdehnen. \*
 
-§ 9
+###### § 3 Organisierende Behörde
 
-Öffnung und Schliessung der elektronischen Urne
+<sup>1</sup> Die Abteilung Wahlen und Abstimmungen des Präsidialdepartements organisiert die elektronische Stimmabgabe.
 
-Die elektronische Urne wird am viertletzten Montag, 12.00 Uhr, vor dem Abstimmungs- oder Wahlsonntag geöffnet und am Samstag vor dem Abstimmungs- oder Wahlsonntag um 12.00 Uhr geschlossen. 22)
-2
-Massgebend für alle Zeitangaben im Zusammenhang mit der elektronischen Stimmabgabe ist
-Schweizer Zeit, d.h. Mitteleuropäische Zeit (MEZ) unter Berücksichtigung der Sommerzeit gemäss
-den Art. 1 und 2 des Zeitgesetzes des Bundes vom 21. März 1980.
-1
+###### § 4 System zur elektronischen Stimmabgabe \*
 
-14)
-15)
-16)
-17)
-18)
-19)
-20)
-21)
-22)
+<sup>1</sup> Zwecks Durchführung der elektronischen Stimmabgabe schliesst der Kanton Basel-Stadt einen Dienstleistungsvertrag mit einer Anbieterin oder einem Anbieter ab, die bzw. der über ein nach bundesrechtlichen Vorschriften geprüftes System verfügt. \*
 
-Aufgehoben am 4. Dezember 2018, in Kraft seit 3. Januar 2019 (KB 29.12.2018)
-Aufgehoben am 4. Dezember 2018, in Kraft seit 3. Januar 2019 (KB 29.12.2018)
-Titel in der Fassung des RRB vom 1. 3. 2011 (wirksam seit 15. 3. 2011).
-Fassung vom 23. Februar 2016, wirksam seit 1. März 2016 (KB 27.02.2016)
-Fassung vom 23. Februar 2016, wirksam seit 1. März 2016 (KB 27.02.2016)
-Fassung vom 23. Februar 2016, wirksam seit 1. März 2016 (KB 27.02.2016)
-Fassung vom 23. Februar 2016, wirksam seit 1. März 2016 (KB 27.02.2016)
-Eingefügt am 4. Dezember 2018, in Kraft seit 3. Januar 2019 (KB 29.12.2018)
-§ 9 Abs. 1 in der Fassung des RRB vom 26. 11. 2013 (wirksam seit 1. 1. 2014).
+<sup>2</sup> … \*
 
-2
+<sup>3</sup> … \*
 
-Testbetrieb für die elektronische Stimmabgabe: Verordnung
+###### § 5 \* …
 
-§ 10
+# II. Abstimmungs- und Wahlunterlagen \*
 
-132.150
+###### § 6 Zustellung
 
-Helpdesk
+<sup>1</sup> Die gemäss § 2 zur elektronischen Stimmabgabe zugelassenen Stimmberechtigten erhalten von der organisierenden Behörde die Abstimmungs- oder Wahlunterlagen, den Stimmrechtsausweis sowie die Informationen zum elektronischen Abstimmungs- oder Wahlverfahren in einer einzigen Sendung. \*
 
-Die organisierende Behörde betreibt ein Helpdesk. Während der basel-städtischen Bürozeiten werden
-telephonisch oder via E-Mail die Fragen der Stimmberechtigten zu den politischen Rechten, zur elek tronischen Stimmabgabe, zu Verfahrensfragen oder zu technischen Problemen beantwortet. 23)
-1
+<sup>2</sup> Der Versand erfolgt mittels eines Zweiwegkuverts. Der darin enthaltene Stimmrechtsausweis enthält die Zugangsdaten für die elektronische Stimmabgabe.
 
-IV. Sicherheit und Datenschutz
-§ 11
+# III. Stimmabgabe
 
-Wahrung des Stimmgeheimnisses
+###### § 7 Bestimmung der Art der Stimmabgabe
 
-Die abgegebenen Stimmen werden zum Zeitpunkt der Stimmabgabe durch das Vote électroniqueSystem von den personenbezogenen Daten so getrennt, dass sie nicht wieder zusammengeführt werden können.
-1
+<sup>1</sup> Die gemäss § 2 zur elektronischen Stimmabgabe zugelassenen Stimmberechtigten können bei jedem Urnengang frei wählen zwischen brieflicher, elektronischer oder persönlicher Stimmabgabe. \*
 
-§ 12
+<sup>2</sup> Die Stimmberechtigten dürfen ihre Stimme nur einmal abgeben.
 
-Kontrolle des Doppelstimmverbots
+###### § 8 Elektronische Stimmabgabe
 
-Jede elektronische, briefliche oder persönliche Stimmabgabe wird im Vote électronique-System registriert.
-2
-Die Registrierung der elektronischen Stimmabgabe erfolgt automatisiert, diejenige der brieflichen
-oder persönlichen Stimmabgabe manuell.
-3
-Die im Vote électronique-System zuerst registrierte Stimmabgabe wird für gültig erklärt. Alle später
-registrierten Stimmabgaben der gleichen Person bleiben unberücksichtigt.
-1
+<sup>1</sup> Bei der elektronischen Stimmabgabe üben die Stimmberechtigten ihr Stimmrecht auf einer Internetseite zur Stimmabgabe aus. \*
 
-§ 13 24)
+<sup>2</sup> Die Kontrolle der Stimmberechtigung im System wird sichergestellt, indem sich die Stimmberechtigten mittels persönlicher Codes authentifizieren. \*
 
-…
+<sup>3</sup> Der Stimmrechtsausweis kann zusätzliche Sicherheitselemente beinhalten.
 
-§ 14 25)
+###### § 8a \* Wahlkomitee
 
-…
+<sup>1</sup> Das Wahlkomitee besteht aus den Beauftragten des Regierungsrates für Wahlen und Abstimmungen und aus Mitarbeitenden der Staatskanzlei. Es hat insbesondere folgende Aufgaben: \*
 
-§ 15
+- a) \* Prüfung der Korrektheit der Version der Verifikationssoftware;
+- b) \* Überprüfung des Urnengangs anhand der Verifikationssoftware;
+- c) \* Definition und Eingabe eines komplexen Passwortes für die Ver- und Entschlüsselung der Stimmen;
+- d) \* Abgabe mindestens einer Kontrollstimme und Überprüfung ihrer Korrektheit am Abstimmungswochenende;
+- e) \* bei Bedarf Beauftragung einer Untersuchung;
+- f) \* Bestätigung mit Unterschrift, dass die Abläufe korrekt durchgeführt wurden.
 
-Schlussprotokoll
+###### § 9 Öffnung und Schliessung der elektronischen Urne
 
-Die elektronisch abgegebenen Stimmen werden im Schlussprotokoll separat ausgewiesen, sofern da durch das Stimmgeheimnis nicht verletzt wird und keine Rückschlüsse auf das Stimmverhalten einer
-bestimmten Gruppe von Stimmberechtigten möglich sind. 26)
-1
+<sup>1</sup> Die elektronische Urne wird am viertletzten Montag, 12.00 Uhr, vor dem Abstimmungs- oder Wahlsonntag geöffnet und am Samstag vor dem Abstimmungs- oder Wahlsonntag um 12.00 Uhr geschlossen. \*
 
-§ 16
+<sup>2</sup> Massgebend für alle Zeitangaben im Zusammenhang mit der elektronischen Stimmabgabe ist Schweizer Zeit, d.h. Mitteleuropäische Zeit (MEZ) unter Berücksichtigung der Sommerzeit gemäss den Art. 1 und 2 des Zeitgesetzes des Bundes vom 21. März 1980.
 
-Löschung der Daten
+###### § 10 Helpdesk
 
-Nach der Erwahrung der Abstimmungs- oder Wahlergebnisse durch den Bund werden alle Datenbanken und die elektronische Urne gelöscht. 27)
-2
-Vorbehalten bleibt Art. 27o (Wissenschaftliche Begleitung) der Verordnung des Bundes über die politischen Rechte vom 24. Mai 1978.
-1
+<sup>1</sup> Die organisierende Behörde betreibt ein Helpdesk. Während der basel-städtischen Bürozeiten werden telephonisch oder via E-Mail die Fragen der Stimmberechtigten zu den politischen Rechten, zur elektronischen Stimmabgabe, zu Verfahrensfragen oder zu technischen Problemen beantwortet. \*
 
-§ 17
+# IV. Sicherheit und Datenschutz
 
-Subsidiär anwendbares Recht
+###### § 11 Wahrung des Stimmgeheimnisses
 
-Wird ein Sachverhalt von dieser Verordnung nicht geregelt, so findet subsidiär die Verordnung zum
-Gesetz über Wahlen und Abstimmungen vom 3. Januar 1995 Anwendung.
-1
+<sup>1</sup> Die abgegebenen Stimmen werden zum Zeitpunkt der Stimmabgabe durch das System von den personenbezogenen Daten so getrennt, dass sie nicht wieder zusammengeführt werden können. \*
 
-§ 18
-1
+###### § 12 Kontrolle des Doppelstimmverbots
 
-Weisungen
+<sup>1</sup> Jede elektronische, briefliche oder persönliche Stimmabgabe wird im System registriert. \*
 
-Die organisierende Behörde erlässt konkretisierende Weisungen zu dieser Verordnung.
+<sup>2</sup> Die Registrierung der elektronischen Stimmabgabe erfolgt automatisiert, diejenige der brieflichen oder persönlichen Stimmabgabe manuell.
 
-23)
-24)
-25)
-26)
-27)
+<sup>3</sup> Die im System zuerst registrierte Stimmabgabe wird für gültig erklärt. Alle später registrierten Stimmabgaben der gleichen Person bleiben unberücksichtigt. \*
 
-Fassung vom 23. Februar 2016, wirksam seit 1. März 2016 (KB 27.02.2016)
-Aufgehoben am 4. Dezember 2018, in Kraft seit 3. Januar 2019 (KB 29.12.2018)
-Aufgehoben am 4. Dezember 2018, in Kraft seit 3. Januar 2019 (KB 29.12.2018)
-Fassung vom 23. Februar 2016, wirksam seit 1. März 2016 (KB 27.02.2016)
-§ 16 Abs. 1 in der Fassung des RRB vom 1. 3. 2011 (wirksam seit 15. 3. 2011).
+###### § 13 \* …
 
-3
+###### § 14 \* …
 
-Testbetrieb für die elektronische Stimmabgabe: Verordnung
+###### § 15 Schlussprotokoll
 
-132.150
+<sup>1</sup> Die elektronisch abgegebenen Stimmen werden im Schlussprotokoll separat ausgewiesen, sofern dadurch das Stimmgeheimnis nicht verletzt wird und keine Rückschlüsse auf das Stimmverhalten einer bestimmten Gruppe von Stimmberechtigten möglich sind. \*
 
-V. Schlussbestimmung
-§ 19
-1
+###### § 16 Löschung der Daten
 
-Publikation und Wirksamkeit
-
-Die Verordnung ist zu publizieren. Sie wird sofort wirksam. 28)
-
-28)
-
-Wirksam seit 21. 6. 2009.
-
-4
+<sup>1</sup> Nach der Erwahrung der Abstimmungs- oder Wahlergebnisse durch den Bund werden alle Datenbanken und die elektronische Urne gelöscht. \*
+
+<sup>2</sup> Vorbehalten bleibt Art. 27o (Wissenschaftliche Begleitung) der Verordnung des Bundes über die politischen Rechte vom 24. Mai 1978.
+
+###### § 17 Subsidiär anwendbares Recht
+
+<sup>1</sup> Wird ein Sachverhalt von dieser Verordnung nicht geregelt, so findet subsidiär die Verordnung zum Gesetz über Wahlen und Abstimmungen vom 3. Januar 1995 Anwendung.
+
+###### § 18 Weisungen
+
+<sup>1</sup> Die organisierende Behörde erlässt konkretisierende Weisungen zu dieser Verordnung.
+
+# V. Schlussbestimmung
+
+###### § 19 Publikation und Wirksamkeit
+
+<sup>1</sup> Die Verordnung ist zu publizieren. Sie wird sofort wirksam.[^3]
+
+KB 20.06.2009
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 26.05.2009 | 21.06.2009 | Erlass | Erstfassung | KB 20.06.2009 |
+| 01.03.2011 | 15.03.2011 | Titel II. | geändert | - |
+| 01.03.2011 | 15.03.2011 | § 16 Abs. 1 | geändert | - |
+| 26.11.2013 | 01.01.2014 | § 1 Abs. 1 | geändert | - |
+| 26.11.2013 | 01.01.2014 | § 9 Abs. 1 | geändert | - |
+| 23.02.2016 | 01.03.2016 | Erlasstitel | geändert | KB 27.02.2016 |
+| 23.02.2016 | 01.03.2016 | § 1 Abs. 2 | aufgehoben | KB 27.02.2016 |
+| 23.02.2016 | 01.03.2016 | § 1 Abs. 3 | eingefügt | KB 27.02.2016 |
+| 23.02.2016 | 01.03.2016 | § 2 | Titel geändert | KB 27.02.2016 |
+| 23.02.2016 | 01.03.2016 | § 2 Abs. 1 | geändert | KB 27.02.2016 |
+| 23.02.2016 | 01.03.2016 | § 2 Abs. 2 | geändert | KB 27.02.2016 |
+| 23.02.2016 | 01.03.2016 | § 2 Abs. 3 | eingefügt | KB 27.02.2016 |
+| 23.02.2016 | 01.03.2016 | § 6 Abs. 1 | geändert | KB 27.02.2016 |
+| 23.02.2016 | 01.03.2016 | § 7 Abs. 1 | geändert | KB 27.02.2016 |
+| 23.02.2016 | 01.03.2016 | § 8 Abs. 1 | geändert | KB 27.02.2016 |
+| 23.02.2016 | 01.03.2016 | § 8 Abs. 2 | geändert | KB 27.02.2016 |
+| 23.02.2016 | 01.03.2016 | § 10 Abs. 1 | geändert | KB 27.02.2016 |
+| 23.02.2016 | 01.03.2016 | § 15 Abs. 1 | geändert | KB 27.02.2016 |
+| 04.12.2018 | 03.01.2019 | § 4 | Titel geändert | KB 29.12.2018 |
+| 04.12.2018 | 03.01.2019 | § 4 Abs. 1 | geändert | KB 29.12.2018 |
+| 04.12.2018 | 03.01.2019 | § 4 Abs. 2 | aufgehoben | KB 29.12.2018 |
+| 04.12.2018 | 03.01.2019 | § 4 Abs. 3 | aufgehoben | KB 29.12.2018 |
+| 04.12.2018 | 03.01.2019 | § 5 | aufgehoben | KB 29.12.2018 |
+| 04.12.2018 | 03.01.2019 | § 8a | eingefügt | KB 29.12.2018 |
+| 04.12.2018 | 03.01.2019 | § 13 | aufgehoben | KB 29.12.2018 |
+| 04.12.2018 | 03.01.2019 | § 14 | aufgehoben | KB 29.12.2018 |
+| 30.05.2023 | 01.06.2023 | § 4 | Titel geändert | KB 10.06.2023 |
+| 30.05.2023 | 01.06.2023 | § 4 Abs. 1 | geändert | KB 10.06.2023 |
+| 30.05.2023 | 01.06.2023 | § 8 Abs. 2 | geändert | KB 10.06.2023 |
+| 30.05.2023 | 01.06.2023 | § 8a Abs. 1 | geändert | KB 10.06.2023 |
+| 30.05.2023 | 01.06.2023 | § 8a Abs. 1, lit. a) | geändert | KB 10.06.2023 |
+| 30.05.2023 | 01.06.2023 | § 8a Abs. 1, lit. b) | geändert | KB 10.06.2023 |
+| 30.05.2023 | 01.06.2023 | § 8a Abs. 1, lit. c) | geändert | KB 10.06.2023 |
+| 30.05.2023 | 01.06.2023 | § 8a Abs. 1, lit. d) | eingefügt | KB 10.06.2023 |
+| 30.05.2023 | 01.06.2023 | § 8a Abs. 1, lit. e) | eingefügt | KB 10.06.2023 |
+| 30.05.2023 | 01.06.2023 | § 8a Abs. 1, lit. f) | eingefügt | KB 10.06.2023 |
+| 30.05.2023 | 01.06.2023 | § 11 Abs. 1 | geändert | KB 10.06.2023 |
+| 30.05.2023 | 01.06.2023 | § 12 Abs. 1 | geändert | KB 10.06.2023 |
+| 30.05.2023 | 01.06.2023 | § 12 Abs. 3 | geändert | KB 10.06.2023 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 26.05.2009 | 21.06.2009 | Erstfassung | KB 20.06.2009 |
+| Erlasstitel | 23.02.2016 | 01.03.2016 | geändert | KB 27.02.2016 |
+| § 1 Abs. 1 | 26.11.2013 | 01.01.2014 | geändert | - |
+| § 1 Abs. 2 | 23.02.2016 | 01.03.2016 | aufgehoben | KB 27.02.2016 |
+| § 1 Abs. 3 | 23.02.2016 | 01.03.2016 | eingefügt | KB 27.02.2016 |
+| § 2 | 23.02.2016 | 01.03.2016 | Titel geändert | KB 27.02.2016 |
+| § 2 Abs. 1 | 23.02.2016 | 01.03.2016 | geändert | KB 27.02.2016 |
+| § 2 Abs. 2 | 23.02.2016 | 01.03.2016 | geändert | KB 27.02.2016 |
+| § 2 Abs. 3 | 23.02.2016 | 01.03.2016 | eingefügt | KB 27.02.2016 |
+| § 4 | 04.12.2018 | 03.01.2019 | Titel geändert | KB 29.12.2018 |
+| § 4 | 30.05.2023 | 01.06.2023 | Titel geändert | KB 10.06.2023 |
+| § 4 Abs. 1 | 04.12.2018 | 03.01.2019 | geändert | KB 29.12.2018 |
+| § 4 Abs. 1 | 30.05.2023 | 01.06.2023 | geändert | KB 10.06.2023 |
+| § 4 Abs. 2 | 04.12.2018 | 03.01.2019 | aufgehoben | KB 29.12.2018 |
+| § 4 Abs. 3 | 04.12.2018 | 03.01.2019 | aufgehoben | KB 29.12.2018 |
+| § 5 | 04.12.2018 | 03.01.2019 | aufgehoben | KB 29.12.2018 |
+| Titel II. | 01.03.2011 | 15.03.2011 | geändert | - |
+| § 6 Abs. 1 | 23.02.2016 | 01.03.2016 | geändert | KB 27.02.2016 |
+| § 7 Abs. 1 | 23.02.2016 | 01.03.2016 | geändert | KB 27.02.2016 |
+| § 8 Abs. 1 | 23.02.2016 | 01.03.2016 | geändert | KB 27.02.2016 |
+| § 8 Abs. 2 | 23.02.2016 | 01.03.2016 | geändert | KB 27.02.2016 |
+| § 8 Abs. 2 | 30.05.2023 | 01.06.2023 | geändert | KB 10.06.2023 |
+| § 8a | 04.12.2018 | 03.01.2019 | eingefügt | KB 29.12.2018 |
+| § 8a Abs. 1 | 30.05.2023 | 01.06.2023 | geändert | KB 10.06.2023 |
+| § 8a Abs. 1, lit. a) | 30.05.2023 | 01.06.2023 | geändert | KB 10.06.2023 |
+| § 8a Abs. 1, lit. b) | 30.05.2023 | 01.06.2023 | geändert | KB 10.06.2023 |
+| § 8a Abs. 1, lit. c) | 30.05.2023 | 01.06.2023 | geändert | KB 10.06.2023 |
+| § 8a Abs. 1, lit. d) | 30.05.2023 | 01.06.2023 | eingefügt | KB 10.06.2023 |
+| § 8a Abs. 1, lit. e) | 30.05.2023 | 01.06.2023 | eingefügt | KB 10.06.2023 |
+| § 8a Abs. 1, lit. f) | 30.05.2023 | 01.06.2023 | eingefügt | KB 10.06.2023 |
+| § 9 Abs. 1 | 26.11.2013 | 01.01.2014 | geändert | - |
+| § 10 Abs. 1 | 23.02.2016 | 01.03.2016 | geändert | KB 27.02.2016 |
+| § 11 Abs. 1 | 30.05.2023 | 01.06.2023 | geändert | KB 10.06.2023 |
+| § 12 Abs. 1 | 30.05.2023 | 01.06.2023 | geändert | KB 10.06.2023 |
+| § 12 Abs. 3 | 30.05.2023 | 01.06.2023 | geändert | KB 10.06.2023 |
+| § 13 | 04.12.2018 | 03.01.2019 | aufgehoben | KB 29.12.2018 |
+| § 14 | 04.12.2018 | 03.01.2019 | aufgehoben | KB 29.12.2018 |
+| § 15 Abs. 1 | 23.02.2016 | 01.03.2016 | geändert | KB 27.02.2016 |
+| § 16 Abs. 1 | 01.03.2011 | 15.03.2011 | geändert | - |
+
+[^1]: Von der Bundeskanzlei genehmigt am 9. 6. 2009.
+[^2]: SG 132.100.
+[^3]: Wirksam seit 21. 6. 2009.
