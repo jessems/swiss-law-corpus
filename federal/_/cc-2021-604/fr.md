@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/604"
 title: "Ordonnance du 1er octobre 2021 sur la Commission de recours interne des EPF (OCREPF)"
 short: "OCREPF"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/604/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-604-20220101-fr-xml-2.xml"
+version: "2023-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/604/20230601/fr/xml/fedlex-data-admin-ch-eli-cc-2021-604-20230601-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur la Commission de recours interne des EPF
 
 (OCREPF)
 
-Du 1<sup>er</sup> octobre 2021 (Etat le 1<sup>er</sup> janvier 2022)
+du 1<sup>er</sup> octobre 2021 (Etat le 1<sup>er</sup> juin 2023)
 
 Le Conseil fédéral suisse,
 
@@ -41,9 +41,9 @@ La commission comprend:
 - b. un vice-président;
 - c. cinq autres membres.
 
-<sup>2</sup> ...[^2]
+<sup>2</sup> Le président, le vice-président et un des cinq autres membres ne peuvent faire partie du domaine des EPF.
 
-<sup>3</sup> Le Conseil fédéral veille à ce que la commission soit composée de manière équilibrée. Les art. 8*c* et 8*c*<sup>bis</sup> de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration (OLOGA)[^3] sont applicables par analogie.
+<sup>3</sup> Le Conseil fédéral veille à ce que la commission soit composée de manière équilibrée. Les art. 8*c* et 8*c*<sup>bis</sup> de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration (OLOGA)[^2] sont applicables par analogie.
 
 <sup>4</sup> Le Conseil des EPF publie sur son site Internet la liste des membres de la commission.
 
@@ -59,7 +59,7 @@ La commission comprend:
 
 ###### Art. 4 Éligibilité
 
-<sup>1</sup> ...[^4]
+<sup>1</sup> Peut être nommé membre de la commission quiconque n’est pas âgé de plus de 65 ans.
 
 <sup>2</sup> Le président, le vice-président et au moins un autre membre de la commission doivent avoir des connaissances juridiques étendues.
 
@@ -76,7 +76,7 @@ Les membres de la commission ne peuvent faire partie des services suivants ni de
 
 <sup>2</sup> Ils ne peuvent exercer aucune activité susceptible de nuire à l’exercice de leur fonction, à l’indépendance de la commission ou à sa réputation.
 
-<sup>3</sup> Les motifs d’incompatibilité à raison de la personne visés à l’art 8 de la loi du 17 juin 2005 sur le Tribunal administratif fédéral[^5] s’appliquent en outre par analogie.
+<sup>3</sup> Les motifs d’incompatibilité à raison de la personne visés à l’art 8 de la loi du 17 juin 2005 sur le Tribunal administratif fédéral[^3] s’appliquent en outre par analogie.
 
 ###### Art. 6 Durée de fonction et reconduction
 
@@ -106,7 +106,7 @@ Les membres de la commission ne peuvent faire partie des services suivants ni de
 
 <sup>1</sup> Les membres de la commission et le personnel du secrétariat sont tenus au secret de fonction.
 
-<sup>2</sup> La commission est l’autorité supérieure habilitée à délier du secret de fonction au sens de l’art. 320, ch. 2, du code pénal[^6].
+<sup>2</sup> La commission est l’autorité supérieure habilitée à délier du secret de fonction au sens de l’art. 320, ch. 2, du code pénal[^4].
 
 ###### Art. 9 Information et rapport d’activité
 
@@ -136,7 +136,7 @@ Les membres de la commission ne peuvent faire partie des services suivants ni de
 
 <sup>5</sup> Le directeur du secrétariat est compétent pour les autres décisions de l’employeur qui concernent les membres du secrétariat.
 
-<sup>6</sup> Les rapports de travail des membres du secrétariat sont régis par la loi du 24 mars 2000 sur le personnel de la Confédération[^7] et par l’ordonnance du 15 mars 2001 sur le personnel du domaine des EPF[^8].
+<sup>6</sup> Les rapports de travail des membres du secrétariat sont régis par la loi du 24 mars 2000 sur le personnel de la Confédération[^5] et par l’ordonnance du 15 mars 2001 sur le personnel du domaine des EPF[^6].
 
 <sup>7</sup> En cas de surcharge de travail momentanée, il est exceptionnellement possible de mandater des adjoints juridiques. Ces juristes n’ont pas de voix consultative et ne peuvent pas signer de décisions.
 
@@ -159,7 +159,7 @@ Le secrétariat exécute les tâches techniques et administratives liées à l�
 
 ###### Art. 13 Récusation
 
-<sup>1</sup> Les personnes appelées à prendre une décision ou à la préparer sont soumises aux règles de récusation prévues à l’art. 10 de la loi fédérale du 20 décembre 1968 sur la procédure administrative (PA)[^9].
+<sup>1</sup> Les personnes appelées à prendre une décision ou à la préparer sont soumises aux règles de récusation prévues à l’art. 10 de la loi fédérale du 20 décembre 1968 sur la procédure administrative (PA)[^7].
 
 <sup>2</sup> Les personnes concernées par un motif de récusation sont tenues d’en informer le président en temps utile.
 
@@ -232,13 +232,13 @@ Il est notamment compétent pour édicter des décisions incidentes:
 
 ###### Art. 22 Frais de procédure et dépens alloués à la partie adverse
 
-Les frais de procédure et les dépens sont fixés conformément aux art. 63 et 64 PA[^10] et à l’ordonnance du 10 septembre 1969 sur les frais et indemnités en procédure administrative[^11].
+Les frais de procédure et les dépens sont fixés conformément aux art. 63 et 64 PA[^8] et à l’ordonnance du 10 septembre 1969 sur les frais et indemnités en procédure administrative[^9].
 
 # Section 5 Dispositions finales
 
 ###### Art. 23 Abrogation d’un autre acte
 
-Le règlement de la Commission de recours interne des EPF du 18 septembre 2003[^12] est abrogé.
+Le règlement de la Commission de recours interne des EPF du 18 septembre 2003[^10] est abrogé.
 
 ###### Art. 24 Dispositions transitoires
 
@@ -253,14 +253,12 @@ Le règlement de la Commission de recours interne des EPF du 18 septembre 2003[^
 <sup>2</sup> L’art. 2, al. 2, et l’art. 4, al. 1, entrent en vigueur le 1<sup>er</sup> juin 2023.
 
 [^1]: RS 414.110
-[^2]: En vigueur depuis le 1er juin 2023 (voir art. 25 al. 2)
-[^3]: RS 172.010.1
-[^4]: En vigueur depuis le 1er juin 2023 (voir art. 25 al. 2)
-[^5]: RS 173.32
-[^6]: RS 311.0
-[^7]: RS 172.220.1
-[^8]: RS 172.220.113
-[^9]: RS 172.021
-[^10]: RS 172.021
-[^11]: RS 172.041.0
-[^12]: [RO 2003 5079; 2010 4537; 2011 3563]
+[^2]: RS 172.010.1
+[^3]: RS 173.32
+[^4]: RS 311.0
+[^5]: RS 172.220.1
+[^6]: RS 172.220.113
+[^7]: RS 172.021
+[^8]: RS 172.021
+[^9]: RS 172.041.0
+[^10]: [RO 2003 5079; 2010 4537; 2011 3563]
