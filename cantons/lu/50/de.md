@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "50"
 title: "Gesetz über die Rechtsstellung der obersten Verwaltungs- und Gerichtsbehörden"
 lang: "de"
-version: "2015-06-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/50/versions/2253/show_as_json"
+version: "2023-06-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/50/versions/4088/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10054"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Rechtsstellung der obersten Verwaltungs- und Gerichtsbehörd
 
 (Behördengesetz, BehG)
 
-vom 17.11.1970 (Stand 01.06.2015)
+vom 17.11.1970 (Stand 01.06.2023)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -87,6 +87,8 @@ beschliesst:
 
 <sup>3</sup> Über Gegenstände seines Amtsgeheimnisses darf ein Behördenmitglied in Strafuntersuchungen, gerichtlichen Verfahren und Verwaltungsverfahren nur mit Zustimmung seiner Behörde als Zeuge, Partei oder Auskunftsperson aussagen oder Akten herausgeben.
 
+<sup>4</sup> Gegenüber der Aufsichts- und Kontrollkommission des Kantonsrates hat ein Behördenmitglied gemäss § 27c des Gesetzes über die Organisation und Geschäftsführung des Kantonsrates vom 28. Juni 1976[^8] ohne Zustimmung seiner Behörde Auskunft zu erteilen und Akten herauszugeben. \*
+
 ###### § 10 \* …
 
 ###### § 11 \* …
@@ -119,17 +121,17 @@ beschliesst:
 
 <sup>5</sup> Alles Weitere ordnet der Kantonsrat durch Kantonsratsbeschluss. \*
 
-###### § 15 Aufhebung und Änderung von Erlassen[^8]
+###### § 15 Aufhebung und Änderung von Erlassen[^9]
 
 <sup>1</sup> Durch dieses Gesetz werden aufgehoben:
 
-- a. § 60 Absatz 2 und § 61 des Organisationsgesetzes vom 8. März 1899[^9],
-- b. Gesetz betreffend die Unvereinbarkeit vom 15. Februar 1911[^10],
-- c. Dekret über die Inkompatibilität und Ausstand bei anonymen oder Aktiengesellschaften vom 10. September 1857[^11].
+- a. § 60 Absatz 2 und § 61 des Organisationsgesetzes vom 8. März 1899[^10],
+- b. Gesetz betreffend die Unvereinbarkeit vom 15. Februar 1911[^11],
+- c. Dekret über die Inkompatibilität und Ausstand bei anonymen oder Aktiengesellschaften vom 10. September 1857[^12].
 
 ###### § 16 Inkrafttreten
 
-<sup>1</sup> Das Gesetz tritt unter Vorbehalt einer Volksabstimmung am 1. Januar 1971 in Kraft. Es ist zu veröffentlichen[^12].
+<sup>1</sup> Das Gesetz tritt unter Vorbehalt einer Volksabstimmung am 1. Januar 1971 in Kraft. Es ist zu veröffentlichen[^13].
 
 G XVII 711
 
@@ -149,6 +151,7 @@ G XVII 711
 | § 6 Abs. 2 | 14.05.2012 | 01.06.2013 | geändert | G 2012 189 |
 | § 7 | 10.05.2010 | 01.01.2011 | geändert | G 2010 129 |
 | § 8 Abs. 4 | 16.03.2015 | 01.06.2015 | eingefügt | G 2015 161 |
+| § 9 Abs. 4 | 20.03.2023 | 01.06.2023 | eingefügt | G 2023-051 |
 | § 10 | 13.09.1988 | 01.01.1990 | aufgehoben | G 1988 157 |
 | § 11 | 13.09.1988 | 01.01.1990 | aufgehoben | G 1988 157 |
 | § 12 | 03.07.1972 | 01.06.1973 | geändert | G XVIII 193 |
@@ -190,6 +193,7 @@ G XVII 711
 | 14.05.2012 | 01.06.2013 | § 12 Abs. 1 | geändert | G 2012 189 |
 | 14.05.2012 | 01.06.2013 | § 12 Abs. 2 | geändert | G 2012 189 |
 | 16.03.2015 | 01.06.2015 | § 8 Abs. 4 | eingefügt | G 2015 161 |
+| 20.03.2023 | 01.06.2023 | § 9 Abs. 4 | eingefügt | G 2023-051 |
 
 [^1]: GR 1970 326
 [^2]: SRL Nr. 51
@@ -198,8 +202,9 @@ G XVII 711
 [^5]: Gemäss Änderung des Organisationsgesetzes vom 26. März 2001, in Kraft seit dem 1. Januar 2002 (G 2001 125), wurde die Bezeichnung «Geschäftsprüfungskommission» durch «Aufsichts- und Kontrollkommission» ersetzt.
 [^6]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 4, 6 und 7 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
 [^7]: SRL Nr. 10. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
-[^8]: Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde die Bestimmung betreffend Fremdänderungen aus dem Erlass entfernt.
-[^9]: SRL Nr. 20
-[^10]: G IX 175
-[^11]: G III 147 und Z I 261
-[^12]: Dieses Gesetz wurde am 21. November 1970 veröffentlicht (K 1970 1638). Die Referendumsfrist lief am 20. Januar 1971 unbenützt ab (K 1971 169).
+[^8]: SRL Nr. 30
+[^9]: Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde die Bestimmung betreffend Fremdänderungen aus dem Erlass entfernt.
+[^10]: SRL Nr. 20
+[^11]: G IX 175
+[^12]: G III 147 und Z I 261
+[^13]: Dieses Gesetz wurde am 21. November 1970 veröffentlicht (K 1970 1638). Die Referendumsfrist lief am 20. Januar 1971 unbenützt ab (K 1971 169).
