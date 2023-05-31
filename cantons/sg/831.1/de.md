@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "831.1"
 title: "Finanzhaushaltsverordnung"
 lang: "de"
-version: "2021-10-01"
-source: "https://www.lexfind.ch/tolv/209024/de"
+version: "2023-06-01"
+source: "https://www.lexfind.ch/tolv/230517/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15512"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 831.1
 
 Finanzhaushaltsverordnung
-vom 17. Dezember 1996 (Stand 1. Oktober 2021)
+vom 17. Dezember 1996 (Stand 1. Juni 2023)
 
 Landammann und Regierung des Kantons St.Gallen
 erlassen
@@ -693,7 +693,7 @@ Art. 42
 Vergabe von Bau-, Liefer- und Dienstleistungsaufträgen
 
 Departemente und Staatskanzlei sowie Gerichte und andere Justizbehörden vergeben Bau-, Liefer- und Dienstleistungsaufträge nach der Gesetzgebung über das
-Submissionswesen bis zum Betrag von Fr. 500 000.– je Teilauftrag.
+öffentliche Beschaffungswesen bis zum Betrag von Fr. 500 000.– je Teilauftrag.*
 1
 
 11
@@ -832,6 +832,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 
 Art. 26
@@ -843,6 +844,7 @@ Art. 32
 Art. 34
 Art. 35
 Art. 39
+Art. 42, Abs. 1
 Art. 43, Abs. 1
 Art. 43a
 
@@ -882,6 +884,7 @@ Vollzugsbeginn
 42–101
 42–101
 42–101
+2023-031
 2021-066
 2021-068
 
@@ -891,6 +894,7 @@ Vollzugsbeginn
 30.10.2007
 30.10.2007
 30.10.2007
+25.04.2023
 29.06.2021
 06.07.2021
 
@@ -900,6 +904,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.06.2023
 01.10.2021
 01.08.2021
 
@@ -918,6 +923,7 @@ Artikeltitel geändert
 eingefügt
 geändert
 eingefügt
+geändert
 
 nGS-Fundstelle
 32–25
@@ -977,14 +983,17 @@ Art. 26a
 13.10.2020
 29.06.2021
 06.07.2021
+25.04.2023
 
 01.01.2021
 01.10.2021
 01.08.2021
+01.06.2023
 
 Art. 26b
 Art. 43, Abs. 1
 Art. 43a
+Art. 42, Abs. 1
 
 14
 
@@ -995,3 +1004,8 @@ Art. 43a
 2020-086
 2021-066
 2021-068
+2023-031
+
+831.1
+
+15
