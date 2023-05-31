@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "831.1"
 title: "Finanzhaushaltsverordnung"
 lang: "de"
-version: "2021-10-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/831.1/versions/3254/show_as_json"
+version: "2023-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/831.1/versions/3502/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15512"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Finanzhaushaltsverordnung
 
 (FHV)
 
-vom 17.12.1996 (Stand 01.10.2021)
+vom 17.12.1996 (Stand 01.06.2023)
 
 Landammann und Regierung des Kantons St.Gallen
 
@@ -376,7 +376,7 @@ als Verordnung:[^2]
 
 ###### Art. 42 Vergabe von Bau-, Liefer- und Dienstleistungsaufträgen
 
-<sup>1</sup> Departemente und Staatskanzlei sowie Gerichte und andere Justizbehörden vergeben Bau-, Liefer- und Dienstleistungsaufträge nach der Gesetzgebung über das Submissionswesen bis zum Betrag von Fr. 500 000.– je Teilauftrag.
+<sup>1</sup> Departemente und Staatskanzlei sowie Gerichte und andere Justizbehörden vergeben Bau-, Liefer- und Dienstleistungsaufträge nach der Gesetzgebung über das öffentliche Beschaffungswesen bis zum Betrag von Fr. 500 000.– je Teilauftrag.\*
 
 <sup>2</sup> Sie vollziehen die Vergabe von Bau-, Liefer- und Dienstleistungsaufträgen.
 
@@ -444,6 +444,7 @@ nGS 32–25
 | Art. 34 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
 | Art. 35 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
 | Art. 39 | geändert | 42–101 | 30.10.2007 | *keine Angabe* |
+| Art. 42, Abs. 1 | geändert | 2023-031 | 25.04.2023 | 01.06.2023 |
 | Art. 43, Abs. 1 | geändert | 2021-066 | 29.06.2021 | 01.10.2021 |
 | Art. 43a | eingefügt | 2021-068 | 06.07.2021 | 01.08.2021 |
 
@@ -465,6 +466,7 @@ nGS 32–25
 | 13.10.2020 | 01.01.2021 | Art. 26b | eingefügt | 2020-086 |
 | 29.06.2021 | 01.10.2021 | Art. 43, Abs. 1 | geändert | 2021-066 |
 | 06.07.2021 | 01.08.2021 | Art. 43a | eingefügt | 2021-068 |
+| 25.04.2023 | 01.06.2023 | Art. 42, Abs. 1 | geändert | 2023-031 |
 
 [^1]: sGS 140.1.
 [^2]: Abgekürzt FHV. In Vollzug ab 1 Januar 1997.
