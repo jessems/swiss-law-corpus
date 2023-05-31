@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/495"
 title: "Ordonnance du SEFRI du 16 août 2021 sur la formation professionnelle initiale d’employée de commerce / employé de commerce avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/495/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-495-20230101-fr-xml-3.xml"
+version: "2023-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/495/20230601/fr/xml/fedlex-data-admin-ch-eli-cc-2021-495-20230601-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance du SEFRI<br>sur la formation professionnelle initiale<br>d’employée de commerce / employé de commerce<br>avec certificat fédéral de capacité (CFC)
 
-du 16 août 2021 (État le 1<sup>er</sup> janvier 2023)
+du 16 août 2021 (État le 1<sup>er</sup> juin 2023)
 
 | 68800 | Employée de commerce CFC / Employé de commerce CFC Kauffrau EFZ / Kaufmann EFZ Impiegata di commercio AFC / Impiegato di commercio AFC |
 |---|---|
@@ -433,8 +433,8 @@ Annexe
 | 68809 | Logistique et transports internationaux (LTI) |  | 8 | 4 | 4 | 16 |
 | 68810 | Assurance-maladie et assurances sociales |  | 9 | 5 | 2 | 16 |
 | 68811 | Communication & Marketing |  | 6 | 5 | 5 | 16 |
-| 68812 | Industrie des machines, <br>des équipements électriques et des métaux (MEM) |  | 6 | 6 | 4 | 16 |
-| 68813 | Industrie alimentaire |  |  |  |  | 16 |
+| 68812 | Industrie des machines, <br>des équipements électriques et des métaux (MEM) |  | 6 | 7 | 3 | 16 |
+| 68813 | Industrie alimentaire |  | 5 | 4 | 5 | 14 |
 | 68814 | Notariats de Suisse |  | 8 | 4 | 4 | 16 |
 | 68815 | Administration publique |  | 9 | 5 | 2 | 16 |
 | 68816 | Assurance privée |  | 5 | 8 | 3 | 16 |
@@ -450,10 +450,10 @@ Annexe
 
 # Nombre de jours de cours interentreprises <br>dans la formation initiale en école
 
-| Numéro | Branche de formation et d’examens | Nombre de jours (Total) |
+| Numéro | Branche de formation et d’examens | Nombre de jours (total) |
 |---|---|---|
-| 68802 | Banque | 16 |
 | 68805 | Services et administration (SA) | 10 |
+| 68807 | Commerce | 12 |
 | 68808 | Hôtellerie-Gastronomie-Tourisme | 16 |
 | 68809 | Logistique et transports <br>internationaux (LTI) | 16 |
 | 68815 | Administration publique | 16 |
