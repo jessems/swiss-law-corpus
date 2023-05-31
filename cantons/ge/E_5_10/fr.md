@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 5 10"
 title: "Loi sur la procédure administrative"
 lang: "fr"
-version: "2019-09-07"
-source: "https://www.lexfind.ch/tolv/220692/fr"
+version: "2023-06-01"
+source: "https://www.lexfind.ch/tolv/230554/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31296"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE E 5 10: Loi sur la procédure administrative (LPA)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 7 septembre 2019
+Dernières modifications au 1er juin 2023
 
 Loi sur la procédure
 administrative
@@ -171,7 +171,7 @@ départements agissent sur délégation et prennent leurs décisions en tant qu�
 du département auquel ils sont rattachés.
 2 Il en va de même pour les décisions émanant des services de la chancellerie d’Etat et celles des institutions,
 établissements et corporations publics. Dans les cas des communes, les décisions prises par les services de
-l’administration communale sont assimilées à des décisions du conseil administratif ou du maire.(29)
+l’administration communale sont assimilées à des décisions du conseil administratif ou du maire. (29)
 3 L’autorité administrative hiérarchiquement supérieure ne peut évoquer une affaire traitée par une autorité
 subordonnée si cela a pour effet de priver les parties d’une possibilité de recours à une juridiction administrative.
 Art. 12A(7) Coordination
@@ -206,14 +206,13 @@ Source SILGENEVE PUBLIC, 3
 
 rsGE E 5 10: Loi sur la procédure administrative (LPA)
 d) s’il existe des circonstances de nature à faire suspecter leur partialité.
-communal n’ont pas à se récuser dans les affaires non
+2 Les membres du Conseil d’Etat ou d’un exécutif communal n’ont pas à se récuser dans les affaires non
+
 contentieuses concernant des personnes morales, organes ou autorités à l’administration desquels ils
 appartiennent en qualité officielle.
 3 La demande de récusation doit être présentée sans délai à l’autorité.
 4 La décision sur la récusation d’un membre d’une autorité collégiale est prise par cette autorité, en l’absence
 de ce membre.
-2 Les membres du Conseil d’Etat ou d’un exécutif
-
 Art. 15A(19) Récusation des juges, des membres des juridictions et des membres du personnel des
 juridictions
 1 Les juges, les membres des juridictions et les membres du personnel des juridictions se récusent :
@@ -387,7 +386,7 @@ Comparution et témoignage des membres d’autorités et agents publics
 1 Les membres d’autorités administratives ainsi que les agents publics sont tenus de déposer devant les
 juridictions administratives lorsqu’ils en sont requis.
 2 L’autorité compétente dont ils dépendent peut toutefois les libérer de cette obligation et refuser de les délier
-du secret de fonction dans les cas où, à teneur de l’article 25, alinéa 4 (24), elle est en droit de refuser son
+du secret de fonction dans les cas où, à teneur de l’article 25, alinéa 4(24), elle est en droit de refuser son
 assistance.
 
 Section 4
@@ -418,7 +417,7 @@ b) les autorités administratives qui sont chargées d’instruire des procédur
 c) les juridictions administratives.
 2 L’autorité cite les témoins par écrit.(6)
 3 La citation mentionne le droit du témoin à être indemnisé, les conséquences du défaut ainsi que, le cas
-échéant, les droits mentionnés à l’article 28A de la présente loi.(30)
+échéant, les droits mentionnés à l’article 28A de la présente loi. (30)
 Art. 28A(30) Droit d’être accompagné et autres droits
 1 Les personnes alléguant avoir été atteintes dans leur intégrité physique, psychique ou sexuelle et appelées à
 être entendues à titre de témoin ou à titre de renseignement peuvent être accompagnées d’une personne de
@@ -796,7 +795,9 @@ b) les procédures en matière de marchés publics;
 c) les procédures de mises en détention, d’assignations territoriales, d’interdictions territoriales et de mises
 en rétention prévues par la loi d’application de la loi fédérale sur les étrangers, du 16 juin 1988;
 d) les procédures en matière de violences domestiques;
-e) les procédures soumises aux règles de la loi de procédure fiscale, du 4 octobre 2001.
+e) les procédures soumises aux règles de la loi de procédure fiscale, du 4 octobre 2001;
+f) les procédures en matière de destitution d’un membre du Conseil d’Etat pour incapacité durable d’exercer
+la fonction.(31)
 Art. 64
 Acte de recours
 1 Le recours est formé par écrit et adressé à la juridiction administrative appelée à en connaître.
@@ -814,15 +815,15 @@ contient un exposé détaillé des griefs du recourant.(26)
 4 Sur demande motivée du recourant dont le recours répond aux exigences des alinéas 1 à 3, la juridiction
 saisie peut l’autoriser à compléter l’acte de recours et lui impartir à cet effet un délai supplémentaire
 convenable.(26)
+Source SILGENEVE PUBLIC, 12
+
+rsGE E 5 10: Loi sur la procédure administrative (LPA)
 
 Chapitre IA
 
 (22)
 
 Conciliation
-Source SILGENEVE PUBLIC, 12
-
-rsGE E 5 10: Loi sur la procédure administrative (LPA)
 
 Art. 65A(22) En général
 1 Les juridictions administratives peuvent en tout temps procéder à une tentative de conciliation.
@@ -880,12 +881,13 @@ recours.
 3 L’autorité de recours continue à traiter le recours dans la mesure où la nouvelle décision ne l’a pas rendu sans
 objet.
 Art. 68
+
 Nouveaux moyens
-Sauf exception prévue par la loi, le recourant peut invoquer des motifs, des faits et des moyens de preuves
-nouveaux qui ne l’ont pas été dans les précédentes procédures.
 Source SILGENEVE PUBLIC, 13
 
 rsGE E 5 10: Loi sur la procédure administrative (LPA)
+Sauf exception prévue par la loi, le recourant peut invoquer des motifs, des faits et des moyens de preuves
+nouveaux qui ne l’ont pas été dans les précédentes procédures.
 Art. 69
 Pouvoir de décision
 1 La juridiction administrative chargée de statuer est liée par les conclusions des parties. Elle n’est en revanche
@@ -942,11 +944,10 @@ parties doivent toutefois être informées par écrit de cet ajournement et de s
 premier délai.
 3 Lorsque le recourant se plaint d’un déni de justice ou d’un retard injustifié, la juridiction doit statuer dans le
 délai de deux mois dès le dépôt du recours.(10)
-Art. 77A(19) Secret des délibérations
-
 Source SILGENEVE PUBLIC, 14
 
 rsGE E 5 10: Loi sur la procédure administrative (LPA)
+Art. 77A(19) Secret des délibérations
 Les juridictions administratives délibèrent en secret. Les juges opinent à leur tour en commençant par le dernier
 en rang et en finissant par le président. Dans les affaires où il a été nommé un rapporteur, celui-ci opine le
 premier.
@@ -1009,14 +1010,13 @@ Art. 84
 Interprétation
 1 A la demande d’une partie, la juridiction qui a statué interprète sa décision, lorsqu’elle contient des obscurités
 ou des contradictions dans le dispositif ou entre le dispositif et les considérants.
-2 La demande d’interprétation doit être présentée dans les délais prévus à l’article 62 pour les recours. (22)
+2 La demande d’interprétation doit être présentée dans les délais prévus à l’article 62 pour les recours.(22)
 3 Un nouveau délai de recours commence à courir dès l’interprétation.
-Art. 85
-
-Rectification
 Source SILGENEVE PUBLIC, 15
 
 rsGE E 5 10: Loi sur la procédure administrative (LPA)
+Art. 85
+Rectification
 La juridiction qui a statué peut rectifier, en tout temps, les fautes de rédaction et les erreurs de calcul.
 
 Chapitre V
@@ -1079,10 +1079,10 @@ demande ou le recours est écarté.
 la partie défenderesse ou intimée et lui fixe un délai pour sa réponse.
 Art. 89C(9) Suspension des délais
 Les délais en jours ou en mois fixés par la loi ou par l'autorité ne courent pas :
-a) du 7e jour avant Pâques au 7e jour après Pâques inclusivement;
 Source SILGENEVE PUBLIC, 16
 
 rsGE E 5 10: Loi sur la procédure administrative (LPA)
+a) du 7e jour avant Pâques au 7e jour après Pâques inclusivement;
 b) du 15 juillet au 15 août inclusivement;
 c) du 18 décembre au 2 janvier inclusivement.(15)
 Art. 89D(9) Huis clos
@@ -1093,11 +1093,11 @@ La chambre des assurances sociales de la Cour de justice(19) peut réformer au d
 attaquée ou accorder plus que le recourant n'avait demandé. Elle doit préalablement donner aux parties
 l'occasion de se prononcer ou de retirer le recours.
 Art. 89F(9) Délai pour statuer
-La décision de la chambre des assurances sociales de la Cour de justice(19) doit intervenir dans un délai de 4
+La décision de la chambre des assurances sociales de la Cour de justice (19) doit intervenir dans un délai de 4
 mois dès la clôture de l'instruction.
 Art. 89G(9)
 Communication des arrêts
-1 Les arrêts rendus par la chambre des assurances sociales de la Cour de justice(19) sont communiqués à l'Office
+1 Les arrêts rendus par la chambre des assurances sociales de la Cour de justice (19) sont communiqués à l'Office
 fédéral des assurances sociales dans les causes relevant de la loi fédérale sur l'assurance-vieillesse et
 survivants, du 20 décembre 1946, de la loi fédérale sur l'assurance-invalidité, du 19 juin 1959, de la loi fédérale
 sur les prestations complémentaires à l'assurance-vieillesse, survivants et invalidité, du 6 octobre 2006, de la
@@ -1107,7 +1107,7 @@ mars 1994.(13)
 2 Dans les causes relevant de la loi fédérale sur l'assurance-chômage obligatoire et l'indemnité en cas
 d'insolvabilité, du 25 juin 1982, les jugements sont communiqués au Secrétariat d'Etat à l'économie.
 Art. 89H(9) Frais et indemnité de procédure
-1 Sous réserve de l'alinéa 4, la procédure est gratuite. (12) Toutefois, les débours et un émolument peuvent être
+1 Sous réserve de l'alinéa 4, la procédure est gratuite.(12) Toutefois, les débours et un émolument peuvent être
 mis à la charge de la partie qui agit de manière téméraire ou témoigne de légèreté. La chambre des assurances
 sociales de la Cour de justice(19) statue dans les limites établies par règlement du Conseil d'Etat.
 2 Les débours sont avancés par le greffe. Toutefois, l'avance des frais d'expertise peut être requise de la part
@@ -1140,14 +1140,13 @@ Dispositions transitoires
 de son entrée en vigueur, ni aux recours, réclamations ou actions pendants devant les juridictions
 administratives au moment de son entrée en vigueur. Dans ces procédures, les anciennes règles sont
 applicables.
-Modification du 23 février 2007
 Source SILGENEVE PUBLIC, 17
 
 rsGE E 5 10: Loi sur la procédure administrative (LPA)
-2 L'ancien
-
+Modification du 23 février 2007
 droit s'applique aux recours pendants devant le Tribunal cantonal des assurances sociales au
 moment de l'entrée en vigueur de l'article 89H, alinéa 4.(12)
+2 L'ancien
 
 RSG
 E 5 10
@@ -1293,6 +1292,7 @@ n.t. : 60/1b, 62/3, 65/3
 28. n.t. : 65B/4
 29. n.t. : 5/e, 9/3, 12/2
 30. n. : 20A, 28A; n.t. : 28/3
+31. n. : 63/2f
 
 11.04.2014
 
@@ -1302,10 +1302,12 @@ n.t. : 60/1b, 62/3, 65/3
 25.11.2016
 22.09.2017
 06.06.2019
+28.01.2022
 
 03.07.2019
 01.01.2018
 01.05.2018
 07.09.2019
+01.06.2023
 
 Source SILGENEVE PUBLIC, 19
