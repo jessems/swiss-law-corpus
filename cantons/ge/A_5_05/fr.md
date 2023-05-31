@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 5 05"
 title: "Loi sur l’exercice des droits politiques"
 lang: "fr"
-version: "2022-12-10"
-source: "https://www.lexfind.ch/tolv/223498/fr"
+version: "2023-06-01"
+source: "https://www.lexfind.ch/tolv/230555/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30888"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 10 décembre 2022
+Dernières modifications au 1er juin 2023
 
 Loi sur l’exercice des droits
 politiques
@@ -138,7 +138,7 @@ Art. 18(9) Arrondissements
 1 Le Conseil d’Etat, en accord avec l’autorité communale, fixe la subdivision des communes en arrondissements
 électoraux.
 Locaux
-2 Le service des votations et élections(34), sur proposition de l’autorité communale, désigne un local de vote dans
+2 Le service des votations et élections (34), sur proposition de l’autorité communale, désigne un local de vote dans
 chaque arrondissement électoral.
 
 Chapitre IV
@@ -195,7 +195,7 @@ Source SILGENEVE PUBLIC, 3
 rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
 2 Les listes de candidats doivent porter, sous réserve de l’article 149, le nom d’un candidat au moins et être
 
-accompagnées de l’acceptation écrite de chaque candidat.(87)
+accompagnées de l’acceptation écrite de chaque candidat.(88)
 3 Le règlement fixe l’ordre des dépôts des listes. (9)
 4 Pour les élections du Grand Conseil, du Conseil d’Etat, du pouvoir judiciaire, de la Cour des comptes, du
 Conseil des Etats et des conseils administratifs communaux, chaque candidat doit indiquer par écrit, outre son
@@ -225,11 +225,11 @@ chancellerie d’Etat, où elles peuvent être consultées par toute personne ma
 disposant des droits politiques cantonaux.(55)
 7 Le candidat doit signer une déclaration autorisant la chancellerie à vérifier auprès des services de l’Etat
 concernés les renseignements qu’il a communiqués. Lorsque la chancellerie constate que des renseignements
-sont erronés, elle complète s’il y a lieu le dossier, après audition du candidat. (23)
+sont erronés, elle complète s’il y a lieu le dossier, après audition du candidat.(23)
 8 Pour toutes les élections à l’exception d’un second tour, le candidat qui ne veut pas être maintenu sur une
 liste doit en informer, par écrit, le service des votations et élections, avant midi au plus tard, 2 jours après le
 dépôt des listes de candidats. Le mandataire est aussitôt avisé et peut présenter un remplaçant éventuel, avant
-midi au plus tard, 3 jours après le dépôt des listes de candidats. (64)
+midi au plus tard, 3 jours après le dépôt des listes de candidats.(64)
 9 Pour le second tour d’une élection, les candidatures sont réputées définitives à l’échéance du délai de dépôt
 fixée à l’alinéa 1, lettre b.(64)
 Art. 25(9)
@@ -248,7 +248,7 @@ a) 10 électeurs ou électrices pour les communes jusqu’à 800 habitants;
 b) 15 électeurs ou électrices pour les communes de 801 à 3 000 habitants;
 c) 25 électeurs ou électrices pour les communes de 3 001 à 50 000 habitants;
 d) 50 électeurs ou électrices pour les communes de 50 001 habitants et plus.(64)
-5 Pour le second tour d’une élection, les listes doivent être signées par les candidats. (64)
+5 Pour le second tour d’une élection, les listes doivent être signées par les candidats.(64)
 6 Pour les élections cantonales et communales, si un bulletin contient un nombre de noms supérieur à celui des
 sièges à pourvoir, les noms en surnombre sont radiés, en partant de la fin de l’énumération. (64)
 7 Pour les deux tours des élections au système majoritaire, un candidat ne peut figurer que sur une seule liste
@@ -267,7 +267,7 @@ sur la première liste déposée est valable; les autres sont nulles. (46)
 Art. 27(9) Mandataire
 Les signataires de chaque liste de candidats ou chaque prise de position désignent parmi eux un mandataire
 ainsi qu’un remplaçant, seuls interlocuteurs reconnus par les autorités.
-Art. 28(86) Publicité
+Art. 28(87) Publicité
 1 Les indications concernant les noms, prénoms, année de naissance et commune de domicile des signataires
 d’une liste de candidatures ou d’une prise de position peuvent être consultées au service des votations et
 élections par toute personne domiciliée ou exerçant ses droits politiques dans le canton.
@@ -278,7 +278,7 @@ votation.
 et sont détruits après la validation du scrutin.
 Art. 29(9) Vérification
 La chancellerie d'Etat vérifie si les prises de position et les listes de candidats remplissent les conditions légales.
-Art. 29A(86) Transparence – Dépôt de listes de candidatures pour les élections
+Art. 29A(87) Transparence – Dépôt de listes de candidatures pour les élections
 1 Tout parti politique représenté au Grand Conseil soumet chaque année à l’autorité compétente, le 30 juin au
 plus tard, ses comptes annuels, l’attestation de conformité prévue à l’article 29E, alinéa 2, la liste complète de
 ses donateurs et, pour tous les dons de 5 000 francs ou plus, le montant des dons associés à chaque donateur.
@@ -290,13 +290,13 @@ chaque donateur.
 3 L’alinéa 2 s’applique à tout parti politique, association ou groupement qui dépose une liste de candidatures
 lors des élections communales, dans les communes dépassant 10 000 habitants.
 4 Les alinéas 2 et 3 ne s’appliquent pas en cas d’élection tacite.
-Art. 29B(86) Transparence – Prise de position pour les votations
+Art. 29B(87) Transparence – Prise de position pour les votations
 Pour autant qu’il ne soit pas soumis aux obligations de l’article 29A, tout parti politique, association ou
 groupement qui dépose une prise de position lors d’une votation fédérale, cantonale ou communale soumet
 dans les 60 jours à l’autorité compétente les comptes relatifs à l’opération de vote concernée, l’attestation de
 conformité prévue à l’article 29E, alinéa 2, la liste complète de ses donateurs et, pour tous les dons de
 5 000 francs ou plus, le montant des dons associés à chaque donateur.
-Art. 29C(86) Transparence – Dons anonymes et sous pseudonyme ou provenant de l’étranger
+Art. 29C(87) Transparence – Dons anonymes et sous pseudonyme ou provenant de l’étranger
 1 Les partis politiques, associations ou groupements visés aux articles 29A et 29B ne peuvent pas accepter :
 a) les dons anonymes ou sous pseudonymes;
 b) les dons provenant de l’étranger.
@@ -306,7 +306,7 @@ comme provenant de l’étranger.
 qui reçoivent un don anonyme ou sous pseudonyme, ou un don provenant de l’étranger doivent si possible le
 restituer à son auteur; si une restitution n’est pas possible ou ne peut pas être raisonnablement exigée, le don
 doit être versé à une association ou à une fondation d’utilité publique poursuivant un but caritatif.
-Art. 29D(86) Transparence – Modalité
+Art. 29D(87) Transparence – Modalité
 1 L’autorité compétente transmet un modèle de comptes qui est adressé aux partis politiques, associations ou
 groupements concernés en leur rappelant leurs obligations et les délais à respecter. Elle leur transmet
 également des instructions relatives à la transparence.
@@ -317,7 +317,7 @@ Source SILGENEVE PUBLIC, 5
 
 rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
 
-Art. 29E(86) Vérification des comptes
+Art. 29E(87) Vérification des comptes
 1 Les comptes et les listes des donateurs sont vérifiés systématiquement par un organe de contrôle indépendant
 choisi par le parti, l’association ou le groupement parmi les fiduciaires reconnues par l’autorité compétente.
 L’organe de contrôle au sens de la présente loi peut également fonctionner comme organe de contrôle ordinaire
@@ -328,7 +328,7 @@ l’autorité compétente.
 dispense de la vérification au sens des alinéas 1 et 2.
 4 En matière de votation, des dépenses totales inférieures à 10 000 francs pour toutes les opérations électorales
 d’une même date entraînent une dispense de la vérification au sens des alinéas 1 et 2.
-Art. 29F(86) Consultation
+Art. 29F(87) Consultation
 Les comptes et les listes de donateurs peuvent être consultés auprès de l’autorité compétente par toute
 personne domiciliée ou exerçant ses droits politiques dans le canton.
 
@@ -357,7 +357,7 @@ prises de position. Il n’y a pas de droit à l’affichage à un emplacement d
 6 L’autorité compétente fixe les modalités de dépôt des affiches.
 7 L’autorité compétente peut mandater un tiers pour procéder à la répartition, au collage et à l’entretien de
 l’affichage. Elle prend en charge les frais y relatifs.
-8 La commune prend en charge les frais relatifs à l'affichage des votations communales. (66)
+8 La commune prend en charge les frais relatifs à l'affichage des votations communales.(66)
 Art. 30A(52) Emplacements d’affichage en élection
 1 Les communes mettent gratuitement à la disposition de chaque parti politique, autre association ou
 groupement ayant déposé une liste de candidats, un nombre égal d’emplacements d’affichage de mêmes
@@ -365,7 +365,7 @@ formes et surfaces, à partir du :
 a) 28e jour précédant le dernier jour du scrutin pour les élections du Conseil national, du Grand Conseil et
 des conseils municipaux, du premier tour du Conseil des Etats, du Conseil d’Etat et des exécutifs
 communaux;
-b) 14e jour précédant le dernier jour du scrutin pour les autres élections cantonales et communales.(53)
+b) 14e jour précédant le dernier jour du scrutin pour les autres élections cantonales et communales. (53)
 2 Le Conseil d’Etat fixe, par voie réglementaire, le format et le nombre minimal d’emplacements pour chaque
 commune.
 3 L’autorité compétente peut fixer les emplacements d’affichage, après consultation de la commune.
@@ -374,7 +374,7 @@ listes de candidats. Il n’y a pas de droit à l’affichage à un emplacement 
 5 L’autorité compétente fixe les modalités de dépôt des affiches.
 6 L’autorité compétente peut mandater un tiers pour procéder à la répartition, au collage et à l’entretien de
 l’affichage. Elle prend en charge les frais y relatifs.
-7 La commune prend en charge les frais relatifs à l'affichage des élections communales.(66)
+7 La commune prend en charge les frais relatifs à l'affichage des élections communales. (66)
 Source SILGENEVE PUBLIC, 6
 
 rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
@@ -431,9 +431,7 @@ vice-président.(46)
 2 En cas de nécessité, le service des votations et élections (34) est autorisé à désigner et à convoquer directement
 les jurés.
 3 Les jurés électoraux doivent collaborer au bon déroulement du scrutin.
-Art. 38(46)
-
-Inscription volontaire
+Art. 38(46) Inscription volontaire
 
 Source SILGENEVE PUBLIC, 7
 
@@ -511,7 +509,7 @@ Présentation des bulletins électoraux
 aux candidats, les dénominations de listes et leur numéro d'ordre ainsi que le nom de la commune en matière
 communale.(66)
 5 Pour les élections cantonales, les indications relatives aux candidats comprennent obligatoirement le nom, le
-prénom et la commune de domicile tels que figurant dans le rôle des électeurs.(66)
+prénom et la commune de domicile tels que figurant dans le rôle des électeurs. (66)
 6 Pour les élections communales, les indications relatives aux candidats comprennent obligatoirement le nom
 et le prénom tels que figurant dans le rôle des électeurs.(66)
 7 Pour les élections cantonales et communales sans dépouillement par lecture électronique, des indications
@@ -526,9 +524,9 @@ b) par les communes pour les votations communales.
 Bulletins électoraux
 2 Les bulletins électoraux sont imprimés :
 a) par le service des votations et élections(34) pour les élections fédérales et cantonales;
-b) par les communes pour les élections communales, selon les instructions du service. (21)
+b) par les communes pour les élections communales, selon les instructions du service.(21)
 Armoiries publiques
-3 L’utilisation des armoiries publiques est interdite sauf pour le bulletin officiel.(46)
+3 L’utilisation des armoiries publiques est interdite sauf pour le bulletin officiel. (46)
 
 Section 2
 
@@ -554,17 +552,21 @@ brève et neutre de chaque objet soumis à votation, défend de façon objective
 et indique le résultat du vote en mentionnant, le cas échéant, l’avis du Conseil d’Etat et d’importantes
 minorités.(48) Le Conseil d'Etat soumet son projet de commentaire au bureau du Grand Conseil, dont il recueille
 les observations.(70)
-4 En matière communale, le commentaire des autorités est rédigé par l'exécutif. Il comprend une synthèse brève
-et neutre de chaque objet soumis à votation, défend de façon objective le point de vue du Conseil municipal et
-indique le résultat du vote en mentionnant, le cas échéant, l’avis de l’exécutif et d’importantes minorités. (48)
+4 Lorsque la votation porte sur une résolution de destitution d’un membre du Conseil d’Etat pour perte de
+confiance, le commentaire des autorités est rédigé par le Grand Conseil, qui délègue cette tâche à son bureau.
+Le membre du Conseil d’Etat concerné peut également rédiger un commentaire. (85)
 Source SILGENEVE PUBLIC, 9
 
 rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
+5 En matière communale, le commentaire des autorités est rédigé par l'exécutif. Il comprend une synthèse brève
+
+et neutre de chaque objet soumis à votation, défend de façon objective le point de vue du Conseil municipal et
+indique le résultat du vote en mentionnant, le cas échéant, l’avis de l’exécutif et d’importantes minorités. (48)
 L'exécutif soumet son projet de commentaire au bureau du Conseil municipal, dont il recueille les
-observations.(70)
-5 Les électeurs inscrits sur le rôle électoral des Suisses de l’étranger reçoivent de l’Etat pour les votations
+observations.(85)
+6 Les électeurs inscrits sur le rôle électoral des Suisses de l’étranger reçoivent de l’Etat pour les votations
 cantonales, au plus tôt 4 semaines avant le jour de la votation, les bulletins de vote, les textes soumis à la
-votation et les explications y relatives.(35)
+votation et les explications y relatives.(85)
 Art. 54(72) Elections cantonales et communales
 1 Les électeurs reçoivent de l’Etat, respectivement des communes pour les élections communales, au plus tard
 10 jours avant le jour des élections cantonales et communales, les bulletins électoraux et une notice explicative.
@@ -617,12 +619,13 @@ République et canton de Genève, du 14 octobre 2012, les titulaires des droits 
 en cochant, sur le bulletin ou le bulletin électronique, la case « variante 1 » ou la case « variante 2 » pour
 répondre à la question posée.
 Vote blanc
-5 Les titulaires des droits politiques peuvent également voter blanc, en cochant soit les deux cases soit aucune
-des cases, tel que prévu aux alinéas 1 à 4.
-6 Les règles de l’article 65A, alinéas 3 à 5, de la présente loi s’appliquent aux cas visés à l’alinéa 5.
 Source SILGENEVE PUBLIC, 10
 
 rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
+5 Les titulaires des droits politiques peuvent également voter blanc, en cochant soit les deux cases soit aucune
+
+des cases, tel que prévu aux alinéas 1 à 4.
+6 Les règles de l’article 65A, alinéas 3 à 5, de la présente loi s’appliquent aux cas visés à l’alinéa 5.
 Art. 58
 Choix des personnes candidates(84)
 1 Les titulaires des droits politiques ne peuvent porter leur choix que sur les personnes candidates dont les
@@ -671,17 +674,18 @@ conditions de sécurité ne sont pas garanties.
 3 Il fait fréquemment tester la sécurité du système de vote électronique et le fait en outre auditer au moins une
 fois tous les 3 ans. Les résultats de l'audit sont rendus publics.
 Art. 60D(72) Vote électronique : prescriptions de mise en œuvre
+
+Source SILGENEVE PUBLIC, 11
+
+rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
 1 Le Conseil d'Etat édicte les prescriptions relatives à la mise en œuvre du vote électronique, notamment pour
+
 les aspects techniques, de contrôle et de sécurité, ainsi que pour déterminer le cercle des électeurs qui pourront
 voter par voie électronique.
 2 Le système de vote électronique utilisé par le canton doit être, dans sa conception, sa gestion et son
 exploitation, entièrement contrôlé par des collectivités publiques. Les applications permettant de faire
-fonctionner le vote électronique peuvent toutefois être des logiciels libres.(78)
-Source SILGENEVE PUBLIC, 11
-
-rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
+fonctionner le vote électronique peuvent toutefois être des logiciels libres. (78)
 3 Les électrices et électeurs doivent être inclus dans le processus de vote électronique, grâce à des mesures
-
 techniques, mais également de formation et de sensibilisation. Les étapes essentielles du vote électronique, y
 compris la détermination des résultats, doivent pouvoir être vérifiées de manière fiable par les électrices et
 électeurs.(78)
@@ -730,16 +734,17 @@ Cumul
 2 A l’exception de l’élection au Conseil national, les suffrages cumulés pour un candidat ne comptent que pour
 un seul.(9)
 Art. 65A(38) Bulletins et votes blancs
+Source SILGENEVE PUBLIC, 12
+
+rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
 1 Lors d'une élection majoritaire, est comptabilisé comme bulletin blanc celui qui n'indique pas au moins le nom
+
 d'un candidat ou, en cas de bulletin officiel spécifique aux élections avec dépouillement par lecture électronique,
 lorsqu'aucune case n'est cochée.(66)
 2 Lors d'une élection proportionnelle autre que l'élection au Conseil national, est comptabilisé comme bulletin
 blanc celui qui n'indique pas au moins le nom d'un candidat ou d'une liste.
 3 Lors d'une votation, le vote d'un électeur est comptabilisé, pour chaque question posée, comme vote blanc :
 a) lorsqu’aucune case n'est cochée sur le bulletin ou le bulletin électronique relativement à la question posée;
-Source SILGENEVE PUBLIC, 12
-
-rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
 b) lorsque la case « oui » et la case « non » sont cochées;
 c) lorsque les deux cases concernant la question subsidiaire sont cochées; (46)
 d) lorsque les deux cases concernant le choix de la variante en matière d’assainissement financier sont
@@ -792,6 +797,9 @@ protection des données personnelles(42), du 5 octobre 2001.
 Chapitre XI
 
 Récapitulation
+Source SILGENEVE PUBLIC, 13
+
+rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
 
 Art. 73
 Récapitulation générale
@@ -799,9 +807,6 @@ Récapitulation générale
 chancellerie d'Etat et sous le contrôle de la commission électorale centrale. (38)
 2 Cette récapitulation fait l’objet d’un procès-verbal qui mentionne les résultats définitifs de l’opération et, le cas
 échéant, les irrégularités constatées.
-Source SILGENEVE PUBLIC, 13
-
-rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
 Art. 74(38) Nouveau décompte des bulletins
 1 La chancellerie d'Etat procède à un nouveau décompte des bulletins et, le cas échéant, des bulletins
 électroniques avant la validation de l'opération électorale lorsque les besoins de la récapitulation l'exigent.
@@ -857,7 +862,9 @@ par les soins de la commune.
 Chapitre XIII
 
 Validation des opérations électorales
+Source SILGENEVE PUBLIC, 14
 
+rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
 Art. 77
 Validation
 1 Le Conseil d’Etat valide par voie d’arrêté les opérations électorales à l’expiration du délai de recours et, le cas
@@ -866,10 +873,6 @@ Validation
 de la République et canton de Genève, du 13 septembre 1985, et celle du Conseil national, conformément aux
 dispositions de la loi fédérale sur les droits politiques, du 17 décembre 1976.
 3 L’arrêté de validation est immédiatement publié dans la Feuille d’avis officielle.
-Source SILGENEVE PUBLIC, 14
-
-rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
-
 Art. 78
 Statistiques
 Le Conseil d’Etat peut procéder aux études statistiques qu’il juge utiles, sur la base des documents de
@@ -882,7 +885,7 @@ service :
 a) à l'expiration d'un délai de 50 jours à compter de la validation d'une opération électorale;
 b) le cas échéant :
 1° après le prononcé des autorités de recours,
-2° après l'achèvement des contrôles et des travaux de statistique qui peuvent être ordonnés.(46)
+2° après l'achèvement des contrôles et des travaux de statistique qui peuvent être ordonnés. (46)
 2 Cette destruction fait l’objet d’un procès-verbal.
 
 Chapitre XIV
@@ -901,7 +904,7 @@ Votations(66)
 2 Pour les votations communales, ces frais sont à la charge des communes.
 Elections
 3 Pour l’élection du Conseil national et les élections avec dépouillement par lecture électronique, les frais
-d’impression et d’expédition des bulletins sont à la charge de l’Etat.(66)
+d’impression et d’expédition des bulletins sont à la charge de l’Etat. (66)
 4 Pour toutes les autres élections, les frais d’impression des bulletins sont à la charge des partis politiques,
 autres associations ou groupements.(46)
 Art. 82(9) Participation aux frais électoraux
@@ -919,8 +922,11 @@ des partis politiques, autres associations ou groupements.
 Art. 83A(46) Participation aux frais
 1 Lorsque le service des votations et élections ou l’office cantonal de la population et des migrations (61) effectue
 des prestations en faveur d’autres entités, ces prestations peuvent être facturées.
-2 Les frais du dépouillement centralisé relatif aux élections communales sont facturés aux communes.(66)
+2 Les frais du dépouillement centralisé relatif aux élections communales sont facturés aux communes. (66)
 3 Le Conseil d’Etat fixe par voie réglementaire le tarif de ces prestations. (66)
+Source SILGENEVE PUBLIC, 15
+
+rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
 
 Chapitre XV
 
@@ -932,12 +938,8 @@ Art. 83B(46) Principes
 Les partis politiques sont reconnus d’utilité publique.
 Art. 83C(46) Obligations
 1 Les partis politiques représentés au Grand Conseil sont tenus de se conformer aux exigences de transparence
-des articles 29A, 29C et 29E.(86)
-Source SILGENEVE PUBLIC, 15
-
-rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
+des articles 29A, 29C et 29E.(87)
 2 A défaut, les montants prévus à l’alinéa 5 de l’article 47 de la loi portant règlement du Grand Conseil de la
-
 République et canton de Genève, du 13 septembre 1985,ne sont pas versés ou doivent être remboursés.
 
 Titre II
@@ -995,8 +997,14 @@ Votation subséquente au référendum
 5 Un référendum peut devenir sans objet si la loi soumise à référendum est abrogée avant la fixation de
 l’opération électorale. Le Conseil d’Etat le constate alors par arrêté séparé.(71)
 Art. 86
+
 Procédure
-1 Les auteurs d’une demande de référendum ou d’initiative doivent, avant de procéder à la quête des
+Source SILGENEVE PUBLIC, 16
+
+rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
+1 Les
+
+auteurs d’une demande de référendum ou d’initiative doivent, avant de procéder à la quête des
 signatures :
 a) informer par écrit le Conseil d’Etat de leur décision ou, en matière communale, le maire de leur commune;
 b) désigner un mandataire chargé d’agir en leur nom et auquel les communications officielles sont adressées
@@ -1005,12 +1013,8 @@ c) soumettre à l’approbation préalable du service des votations et élection
 à recevoir les signatures;(16)
 d) pour une initiative, mentionner sur chaque liste de signatures les noms et adresses d’au moins :
 1° 9 électeurs autorisés à la retirer lors d’une initiative cantonale,
-2° 5 électeurs autorisés à la retirer lors d’une initiative municipale. (7)
-Source SILGENEVE PUBLIC, 16
-
-rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
+2° 5 électeurs autorisés à la retirer lors d’une initiative municipale.(7)
 2 Dans le cas d’une initiative, la liste peut contenir un bref exposé des motifs.
-
 Art. 86A(53) Nombre de signatures
 1 Pour déterminer le nombre de signatures nécessaires à l’aboutissement d’une initiative ou d’un référendum,
 il est tenu compte du nombre d’électeurs et d’électrices tel que déterminé en application de l’article 5.
@@ -1057,6 +1061,9 @@ officielle.(74)
 8 Pour un référendum communal, le délai court dès l’affichage de la délibération dans la commune, selon l’article
 28 de la loi sur l’administration des communes, du 13 avril 1984. (74)
 9 Si le délai expire un samedi, un dimanche ou un jour férié, l’échéance est reportée au prochain jour ouvrable. (74)
+Source SILGENEVE PUBLIC, 17
+
+rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
 Art. 89A(81) Prolongation des délais
 1 Lorsque la situation du canton ou des mesures temporaires exceptionnelles de droit fédéral ou cantonal
 entravent notablement la récolte de signatures, le Conseil d’Etat peut prolonger ou suspendre les délais de
@@ -1066,17 +1073,13 @@ annoncés contre elles au sens de l’article 86, alinéa 1, lettre a, de la pr�
 3 La prolongation ou la suspension des délais ne peut dépasser une durée de deux mois; au-delà de ce délai
 une nouvelle décision doit le cas échéant être prise.
 Art. 90
-
 Nullité
-Source SILGENEVE PUBLIC, 17
-
-rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
 L’inobservation de l’une des formalités prévues aux articles 86, 87 et 89 entraîne la nullité du référendum ou de
 l’initiative.
 Art. 91
 Contrôle des signatures
 1 Après le dépôt au service des votations et élections des référendums et initiatives, celui-ci fait vérifier sans
-frais la qualité d’électeur des signataires, dans le plus bref délai.(16)
+frais la qualité d’électeur des signataires, dans le plus bref délai. (16)
 2 Le service des votations et élections certifie que les listes ont été déposées dans les délais légaux. (16)
 3 Les inscriptions sur les listes sont annulées lorsque :
 a) elles proviennent d’électeurs non inscrits dans le canton ou la commune;
@@ -1118,8 +1121,12 @@ Clause de retrait
 1 L’initiative peut être retirée en tout temps, mais au plus tard 30 jours après la publication ou l’affichage de la
 décision définitive du Grand Conseil ou du Conseil municipal sur sa prise en considération et l’adoption
 éventuellement d’un contreprojet.(12)
+Source SILGENEVE PUBLIC, 18
+
+rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
 2 La décision de retrait doit être prise à la majorité des électeurs autorisés à retirer l’initiative.
-3 La décision de retrait doit être communiquée au service des votations et élections.(53)
+3 La décision de retrait doit être communiquée au service des votations et élections. (53)
+
 Art. 94
 
 Acceptation
@@ -1128,9 +1135,6 @@ Référendum
 soit le nombre des voix immédiatement supérieur à la moitié du total des votes valables.(38)
 2 Dans le cas d’une votation où deux lois de contenu incompatible modifiant la même loi au sens de l’article 57,
 alinéa 2, obtiennent la majorité absolue des suffrages, la loi qui a obtenu le plus grand nombre de suffrages à
-Source SILGENEVE PUBLIC, 18
-
-rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
 la question subsidiaire est acceptée. En cas d’égalité à la question subsidiaire, la loi qui a obtenu le plus grand
 nombre de suffrages est acceptée.(76)
 Initiative
@@ -1181,20 +1185,17 @@ et canton de Genève, du 14 octobre 2012, le même jour que l’élection au Con
 
 § 2 Conseil d’Etat
 Art. 102(53) Mode et date
+Source SILGENEVE PUBLIC, 19
+
+rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
 1 L’élection du Conseil d’Etat a lieu conformément aux articles 52, 55, 102, 103 et 104 de la constitution de la
+
 République et canton de Genève, du 14 octobre 2012.
 2 Le Conseil d’Etat entre en fonction le 1 er juin. La prestation de serment a lieu entre le 15 mai et le 1 er juin.
 
 § 3 Conseillers administratifs, maires et adjoints
-Art. 103
-
-Mode et date
-
-Source SILGENEVE PUBLIC, 19
-
-rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
+Art. 103 Mode et date
 1 L’élection des conseillers administratifs, des maires et des adjoints a lieu conformément aux articles 53, 55 et
-
 141 de la constitution de la République et canton de Genève, du 14 octobre 2012. Les conseillers administratifs,
 maires et adjoints entrent en fonction le 1er juin. La prestation de serment a lieu entre le 15 mai et le 1er juin.(53)
 2 Les candidats doivent être choisis parmi les titulaires des droits politiques au sens de l’article 48, alinéa 2, de
@@ -1240,15 +1241,16 @@ Art. 116A(57) Préavis
 1 Les candidats doivent joindre à leur candidature le préavis du conseil supérieur de la magistrature,
 conformément à l’article 22 de la loi sur l’organisation judiciaire, du 26 septembre 2010. Le préavis doit avoir
 été délivré au cours des 12 mois précédant le dépôt de la candidature.
-2 Lorsque le préavis est négatif, il en est fait mention dans la notice explicative.
-3 Le Conseil d’Etat, lorsqu’il publie les délais prévus à l’article 24, alinéa 1, de la présente loi, indique également
-dans quel délai les candidats qui ne sont pas encore au bénéfice d’un préavis valable doivent en requérir un. Il
-fixe ce délai après consultation du conseil supérieur de la magistrature. (73)
-4 La présente disposition ne s’applique pas aux procureurs extraordinaires au sens de l’article 82A de la loi sur
-l’organisation judiciaire, du 26 septembre 2010.(85)
 Source SILGENEVE PUBLIC, 20
 
 rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
+2 Lorsque le préavis est négatif, il en est fait mention dans la notice explicative.
+3 Le Conseil d’Etat, lorsqu’il publie les délais prévus à l’article 24, alinéa 1, de la présente loi, indique également
+
+dans quel délai les candidats qui ne sont pas encore au bénéfice d’un préavis valable doivent en requérir un. Il
+fixe ce délai après consultation du conseil supérieur de la magistrature. (73)
+4 La présente disposition ne s’applique pas aux procureurs extraordinaires au sens de l’article 82A de la loi sur
+l’organisation judiciaire, du 26 septembre 2010.(86)
 Art. 117 Bulletin
 1 Le bulletin doit porter la liste détaillée et distincte des fonctions à pourvoir en conformité de la loi sur
 l’organisation judiciaire, du 26 septembre 2010(44). Les candidats sont regroupés par taux d’activité et leur nom
@@ -1296,18 +1298,19 @@ rapport de travail, n’ont pas d’incidence sur l’éligibilité.
 Art. 122(73) Mode d’élection
 1 Les groupes professionnels sont composés chacun de 15 à 45 juges prud’hommes employeurs et d’un nombre
 égal de juges prud’hommes salariés.
-2 Neuf mois avant les élections générales des juges prud’hommes, la commission de gestion du pouvoir
+Source SILGENEVE PUBLIC, 21
+
+rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
+2 Neuf
+
+mois avant les élections générales des juges prud’hommes, la commission de gestion du pouvoir
 judiciaire fixe le nombre de juges à élire dans chaque groupe professionnel, après consultation des partenaires
 sociaux. Elle en informe le Grand Conseil et le Conseil d’Etat.
 3 Au premier tour de scrutin, sont élus les candidats qui ont obtenu la majorité absolue des bulletins valables, y
 compris les bulletins blancs.
 4 Les postes non pourvus au premier tour font l’objet d’un second tour de scrutin à la majorité relative lors de la
 prochaine session ordinaire du Grand Conseil, mais au plus tard 6 semaines après le premier tour.
-Source SILGENEVE PUBLIC, 21
-
-rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
 5 En cas de second tour, les candidatures doivent être déposées au service des votations et élections au plus
-
 tard 28 jours avant la date du scrutin.
 Art. 123(17) Liste de candidats
 1 Les organisations professionnelles qui désirent participer à l’élection, déposent au service des votations et
@@ -1352,14 +1355,14 @@ judiciaire fixe le nombre des juges conciliateurs et des juges conciliateurs-ass
 prud’hommes à élire, après consultation de la présidence du Tribunal des prud’hommes et des partenaires
 sociaux. Elle en informe le Grand Conseil et le Conseil d’Etat.
 Art. 128(17) Dépouillement
+Source SILGENEVE PUBLIC, 22
+
+rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
 Le dépouillement s’opère par les scrutateurs désignés conformément à la loi portant règlement du Grand
 Conseil de la République et canton de Genève, du 13 septembre 1985.
 Art. 129(17) Publication des résultats
 Le Conseil d’Etat publie dans la Feuille d’avis officielle les résultats de l’élection.
 [Art. 130, 131, 132, 133, 134, 135, 136, 137, 138](73)
-Source SILGENEVE PUBLIC, 22
-
-rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
 Art. 139(73) Election complémentaire
 1 Lorsque, dans un groupe professionnel, le nombre de juges s’avère insuffisant, en raison soit de nombreux
 sièges vacants, soit d’une augmentation importante du nombre de litiges, le Tribunal des prud’hommes en
@@ -1386,7 +1389,7 @@ de la République et canton de Genève, du 14 octobre 2012, au cours de la péri
 2 La Cour des comptes entre en fonction le 1er janvier.
 Art. 142(31) Conditions
 1 Les candidats qui se présentent pour la première fois à l’une des fonctions proposées doivent justifier qu’ils
-remplissent les conditions prévues par la loi sur la surveillance de l’Etat, du 13 mars 2014.(62) L’article 24, alinéas
+remplissent les conditions prévues par la loi sur la surveillance de l’Etat, du 13 mars 2014. (62) L’article 24, alinéas
 5, 6 et 7, leur est en outre applicable à chaque élection générale, ou à une élection partielle pour les candidats
 qui se présentent pour la première fois à une fonction de magistrat à la Cour des comptes.
 2 Si un candidat est élu bien que ne remplissant pas ces conditions, le Conseil d’Etat prononce la nullité de son
@@ -1405,12 +1408,16 @@ Système proportionnel applicable aux élections cantonales et municipales
 Art. 149 Listes
 Les listes doivent porter les noms de :
 a) 15 candidats au moins pour l’élection du Grand Conseil;
-b) 2 candidats au moins pour l’élection des conseillers municipaux. (9)
+b) 2 candidats au moins pour l’élection des conseillers municipaux.(9)
 Art. 150 Option
 1 Si un candidat est proposé sur plusieurs listes, il doit opter pour l’une d’elles. Il est alors attribué à la liste qu’il
 a choisie et son nom est éliminé de toutes les autres listes.
 2 L’option du candidat doit intervenir au plus tard 24 heures après l’expiration du délai de dépôt des listes. A
 défaut d’option, la chancellerie d’Etat tire au sort la liste sur laquelle le candidat doit figurer.
+Source SILGENEVE PUBLIC, 23
+
+rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
+
 Art. 151 Apparentement
 1 Des listes peuvent être apparentées par une déclaration écrite des signataires ou de leurs mandataires. La
 déclaration d’apparentement doit être faite au service des votations et élections 3 jours au plus tard après
@@ -1418,10 +1425,6 @@ l’expiration du délai de dépôt des listes.
 Groupe de listes
 2 Un groupe de listes apparentées est considéré à l’égard des autres listes, pour le calcul de la répartition
 proportionnelle des sièges, comme une seule liste.
-Source SILGENEVE PUBLIC, 23
-
-rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
-
 Art. 152 Suffrages
 L’électeur dispose d’autant de suffrages qu’il y a de sièges à pourvoir.
 Art. 153 Suffrages nominatifs et de liste
@@ -1462,21 +1465,20 @@ sont ensuite répartis entre les listes qui le composent, conformément aux arti
 Art. 163 Elus
 1 Lorsque le nombre de sièges auquel chaque liste a droit est connu, les candidats de cette liste qui ont réuni
 le plus grand nombre de suffrages sont proclamés élus.
+Source SILGENEVE PUBLIC, 24
+
+rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
 2 En cas d’égalité de suffrages entre candidats d’une même liste, il est procédé à un tirage au sort public par
+
 les soins de la chancellerie d’Etat.(64)
 Art. 164(9) Sièges non pourvus lors d’élections générales
 1 Si une liste obtient plus de sièges qu’elle n’a présenté de candidats, les signataires de celle-ci sont seuls
 admis à déposer une nouvelle liste. Celle-ci doit comprendre un nombre de candidats égal à celui des sièges
 restant à pourvoir et être approuvée par la majorité des signataires de la liste initiale.
 Election tacite
-Source SILGENEVE PUBLIC, 24
-
-rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
 2 Les candidats sont déclarés élus sans scrutin.
-
 Election complémentaire
 3 Si les signataires de la liste initiale ne font pas usage de leur droit de dépôt dans les 3 mois qui suivent la
-
 demande de remplacement, ils perdent leur droit prioritaire et un scrutin a lieu. (66)
 4 Lorsque plusieurs sièges sont vacants, les dispositions réglant l’élection selon le système de la représentation
 proportionnelle sont applicables; si un seul siège est vacant, l’élection a lieu selon le système majoritaire. (66)
@@ -1502,7 +1504,7 @@ du 17 décembre 1976.
 § 2 Grand Conseil
 Art. 168(53) Mode et date
 L’élection des députés au Grand Conseil a lieu, conformément aux articles 54 et 81 de la constitution de la
-République et canton de Genève, du 14 octobre 2012, au cours de la période allant du 1er mars au 30 avril.
+République et canton de Genève, du 14 octobre 2012, au cours de la période allant du 1 er mars au 30 avril.
 Art. 169(2)
 Art. 170 Inéligibilité
 Le Grand Conseil prononce d’office la démission d’un député qui se trouve dans un cas d’inéligibilité et qui ne
@@ -1520,21 +1522,19 @@ alinéa 2, de la constitution de la République et canton de Genève, du 14 octo
 3 Les conseillers municipaux sont considérés comme démissionnaires lorsqu’ils cessent d’être électeurs dans
 la commune où ils ont été élus ou lorsqu’ils ont accepté les fonctions de conseiller administratif ou de maire.
 Art. 173(53)
+Source SILGENEVE PUBLIC, 25
+
+rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
+
 Art. 174(9)
 Art. 175(9) Incompatibilité pour cause de parenté
 Ne peuvent être élus simultanément dans un même Conseil municipal, plus de 2 personnes unies entre elles
 par des liens de parenté en ligne directe ascendante ou descendante, ni plus de 2 frères et soeurs.
-Art. 176
-
-Détermination du candidat élu en cas d’incompatibilité
-Source SILGENEVE PUBLIC, 25
-
-rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
+Art. 176 Détermination du candidat élu en cas d’incompatibilité
 1 Si des candidats se trouvent dans un cas d’incompatibilité prévu à l’article 175, est élu celui qui obtient le plus
-
 grand nombre de suffrages nominatifs.
-2 En cas d’égalité des suffrages, il est procédé à un tirage au sort public par les soins de la chancellerie d’Etat.(64)
-3 Les candidats non élus prennent rang parmi les remplaçants éventuels. (64)
+2 En cas d’égalité des suffrages, il est procédé à un tirage au sort public par les soins de la chancellerie d’Etat. (64)
+3 Les candidats non élus prennent rang parmi les remplaçants éventuels.(64)
 4 Si un cas d’incompatibilité se présente en dehors d’une élection générale entre membres du Conseil municipal
 et un remplaçant éventuel, ce dernier ne peut pas être élu.(64)
 Art. 177 Démission en cas d’inéligibilité ou d’incompatibilité
@@ -1592,6 +1592,9 @@ registres par la production de pièces ou par l’allégation de faits dont il c
 5° signe pour un tiers une demande de vote par correspondance, sauf si ce tiers est incapable de la faire
 lui-même pour cause d’infirmité,
 6° vote plus d’une fois dans une même opération électorale;
+Source SILGENEVE PUBLIC, 26
+
+rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
 b) (9)
 c) concernant le bulletin :
 1° reproduit sans droit ou contrefait un bulletin,
@@ -1600,9 +1603,6 @@ c) concernant le bulletin :
 4° distribue des bulletins de vote dans les locaux de vote,
 5° modifie des bulletins mis à la disposition des électeurs dans les isoloirs;
 d) concernant diverses opérations :
-Source SILGENEVE PUBLIC, 26
-
-rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
 1° renverse ou détruit intentionnellement une urne, ou détruit ou endommage le matériel informatique
 contenant des données relatives au vote électronique, (38)
 2° détruit ou tente de détruire, altère ou tente d'altérer tout ou partie des bulletins, bulletins électroniques,
@@ -1611,7 +1611,7 @@ registres ou pièces destinés à établir le résultat du vote,(38)
 d’initiative,
 4° participe à une manifestation de caractère politique à l’intérieur du local de vote ainsi qu’à ses abords,
 5° falsifie, altère, contrefait ou reproduit la signature ou une autre mention appuyant le dépôt d’une prise
-de position, d’une liste de candidats, d’un référendum ou d’une initiative.(9)
+de position, d’une liste de candidats, d’un référendum ou d’une initiative. (9)
 Art. 184 Jurés électoraux
 1 Les présidents, les vice-présidents et les jurés qui, sans justification, ne se présentent pas ou arrivent en
 retard et ceux qui, pendant le cours des opérations, s’éloignent sans autorisation de la présidence sont
@@ -1637,7 +1637,7 @@ maximum 60 000 francs.
 4 Les décisions définitives infligeant une amende administrative en application de la présente loi sont assimilées
 à des jugements exécutoires au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite,
 du 11 avril 1889.
-Art. 187A(86) Dossier non conforme
+Art. 187A(87) Dossier non conforme
 1 Tout contrevenant aux articles 29A, 29B, 29C et 29E est passible d’une amende administrative d’au maximum
 60 000 francs.
 2 En cas de récidive, l’amende est au minimum de 5 000 francs.
@@ -1657,16 +1657,16 @@ Art. 188 Dérogation
 déroger de manière limitée et à titre exceptionnel aux dispositions de la présente loi fixant les méthodes
 d’exercice des droits politiques et de dépouillement, afin de procéder à des tests en vue d’adapter l’exercice de
 ces droits aux possibilités offertes par la technique.
+Source SILGENEVE PUBLIC, 27
+
+rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
 2 Les opérations électorales conduites en application de la présente disposition sont soumises au contrôle de
+
 la commission électorale centrale, en application des articles 75A à 75C.(72)
 Art. 189 Règlement
 Le Conseil d’Etat est chargé d’édicter les dispositions d’exécution de la présente loi.
 Art. 189A(38) Evaluation
-Source SILGENEVE PUBLIC, 27
-
-rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
 1 Les effets de l'introduction du vote électronique sont évalués, dès l'écoulement de 3 ans à partir de l'entrée en
-
 vigueur de la loi, par une instance extérieure désignée par le Conseil d'Etat.
 2 Le Conseil d'Etat présente au Grand Conseil un rapport communiquant les résultats de cette évaluation.
 Art. 190 Clause abrogatoire
@@ -1707,10 +1707,14 @@ prud’hommes apportées par la loi précitée ne sont pas applicables aux conci
 Modifications du 14 octobre 2022
 9 Les modifications découlant de la loi n° 12215 du 14 octobre 2022 s’appliquent aux partis politiques,
 associations ou groupements visés à l’article 29A dès l’année comptable suivant celle de l’entrée en vigueur de
-la loi précitée.(86)
+la loi précitée.(87)
 10 Les modifications découlant de la loi n° 12215 du 14 octobre 2022 s’appliquent aux partis politiques,
 associations ou groupements visés à l’article 29B dès la votation dont la date a été fixée après l’entrée en
-vigueur de la loi précitée.(86)
+vigueur de la loi précitée.(87)
+
+Source SILGENEVE PUBLIC, 28
+
+rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
 
 RSG
 A 5 05
@@ -1722,20 +1726,6 @@ politiques
 a. approuvée par le Conseil fédéral
 le 17.03.1993
 Modifications :
-
-Date
-d'adoption
-
-Entrée en
-vigueur
-
-15.10.1982
-
-01.07.1983
-
-Source SILGENEVE PUBLIC, 28
-
-rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
 1. n.t. : 2/d
 2. a. : 169
 3. n.t. : 180/2
@@ -1783,15 +1773,16 @@ n.t. : 24/4, 54/4, 116
 n.t. : 30/1
 27. n.t. : 117/1
 28. n.t. : 103/2
-29. n.t. : 4°cons., 119/1;
-a. : chap. IV du titre II, 178
-30. n. : (d. : 119/3 >> 119/4) 119/3
-31. n. : § 7, 141, 142, 143
-32. n.t. : 3
-33. n.t. : 183 phr. 1, 184/1, 185/1, 186;
-a. : 187
-34. n.t. : rectification selon 7C/1, B 2 05
-(14/2, 18/2, 20, 31/2c, 32, 34 (note),
+
+Date
+d'adoption
+
+Entrée en
+vigueur
+
+15.10.1982
+
+01.07.1983
 
 16.09.1983
 17.01.1985
@@ -1861,28 +1852,21 @@ a. : 187
 
 25.01.2002
 26.04.2002
-20.09.2002
 
 23.03.2002
 22.06.2002
-16.11.2002
-
-14.11.2003
-10.06.2005
-27.01.2006
-17.11.2006
-
-30.12.2003
-26.01.2006
-25.03.2006
-27.01.2007
-
-20.02.2007
-
-20.02.2007
 Source SILGENEVE PUBLIC, 29
 
 rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
+29. n.t. : 4°cons., 119/1;
+a. : chap. IV du titre II, 178
+30. n. : (d. : 119/3 >> 119/4) 119/3
+31. n. : § 7, 141, 142, 143
+32. n.t. : 3
+33. n.t. : 183 phr. 1, 184/1, 185/1, 186;
+a. : 187
+34. n.t. : rectification selon 7C/1, B 2 05
+(14/2, 18/2, 20, 31/2c, 32, 34 (note),
 34/1, 36, 37/1-2, 48, 51/1a, 51/2a, 66/3,
 79/1, 123/1, 123/5, 124/b, 126/1, 134/a,
 134/e)
@@ -1932,16 +1916,24 @@ n.t. : 5°cons., chap. I du titre I, 1, 3, 5,
 24/1, 24/2, 24/4 phr. 1, 24/5 phr. 1, 25/1,
 25/2, 30A/1, 53/1 phr. 1, 54/1, 54/3, 54/4,
 65A/4, 86A, 89, 92/1, 95, 96, 101, 102,
-103/1, 115, 120/1, 121/1, 121/2, 141,
-168, § 3 de la section 2 du chap. III du
-titre II, 171;
-a. : 53/4, 98, 103/5, 103/6, 105, § 4 de la
-section 2 du chap. II du titre II, 107, 108,
-109, 110, 111, 112, 113, 114, 118, 143,
-173
-54. n.t. : 119/2
-55. n.t. : 24/6
-56. n.t. : 66/3
+
+20.09.2002
+
+16.11.2002
+
+14.11.2003
+10.06.2005
+27.01.2006
+17.11.2006
+
+30.12.2003
+26.01.2006
+25.03.2006
+27.01.2007
+
+20.02.2007
+
+20.02.2007
 
 14.06.2007
 
@@ -1999,16 +1991,19 @@ section 2 du chap. II du titre II, 107, 108,
 23.03.2013
 01.06.2013
 
-21.03.2013
-21.03.2013
-28.06.2013
-
-18.05.2013
-01.06.2013
-28.09.2013
 Source SILGENEVE PUBLIC, 30
 
 rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
+103/1, 115, 120/1, 121/1, 121/2, 141,
+168, § 3 de la section 2 du chap. III du
+titre II, 171;
+a. : 53/4, 98, 103/5, 103/6, 105, § 4 de la
+section 2 du chap. II du titre II, 107, 108,
+109, 110, 111, 112, 113, 114, 118, 143,
+173
+54. n.t. : 119/2
+55. n.t. : 24/6
+56. n.t. : 66/3
 57. n. : 116A, 193
 58. n.t. : 29A/5
 59. n. : 117/5
@@ -2058,23 +2053,19 @@ du chap. II du titre II, 120, 121, 122,
 a. : sous-notes du paragraphe 6 de la
 section 2 du chap. II du titre II, 130, 131,
 132, 133, 134, 135, 136, 137, 138
-74. n. : (d. : 89/2-6 >> 89/5-9) 89/2, 89/3,
-89/4;
-n.t. : 89/1
-75. n.t. : rectification selon 7C/1, B 2 05
-(45/3)
-76. n. : (d. : 57/2-3 >> 57/3-4) 57/2, (d. :
-94/2-3 >> 94/3-4) 94/2
-77. n.t. : rectification selon 7C/1, B 2 05
-(45/3)
-78. n. : 60D/3, 60D/4; n.t. : 60D/2
 
+21.03.2013
+21.03.2013
+28.06.2013
 04.10.2013
 29.11.2013
 23.01.2014
 24.01.2014
 15.02.2014
 
+18.05.2013
+01.06.2013
+28.09.2013
 30.11.2013
 01.02.2014
 22.03.2014
@@ -2117,6 +2108,35 @@ n.t. : 89/1
 
 28.01.2017
 
+Source SILGENEVE PUBLIC, 31
+
+rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
+74. n. : (d. : 89/2-6 >> 89/5-9) 89/2, 89/3,
+89/4;
+n.t. : 89/1
+75. n.t. : rectification selon 7C/1, B 2 05
+(45/3)
+76. n. : (d. : 57/2-3 >> 57/3-4) 57/2, (d. :
+94/2-3 >> 94/3-4) 94/2
+77. n.t. : rectification selon 7C/1, B 2 05
+(45/3)
+78. n. : 60D/3, 60D/4; n.t. : 60D/2
+79. n.t. : rectification selon 7C/1, B 2 05
+(29A/2)
+80. n.t. : 2, 3; a. : 9
+81. n. : 89A
+82. n.t. : rectification selon 7C/1, B 2 05
+(45/3)
+83. n.t. : 100/1 phr. 2
+84. n. : 58/5, 58/6;
+n.t. : 57, 58 (note), 58/1, 58/2
+85. n. : (d. : 53/4-5 >> 53/5-6) 53/4
+86. n. : 116A/4
+87. n. : 29B, 29C, 29D, 29E, 29F, 187A,
+193/9, 193/10;
+n.t. : 28, 29A, 83C/1
+88. n.t. : 24/2; a. : 149/2
+
 01.03.2018
 
 28.04.2018
@@ -2134,28 +2154,9 @@ n.t. : 89/1
 14.05.2019
 
 14.05.2019
-
-20.07.2019
-Source SILGENEVE PUBLIC, 31
-
-rsGE A 5 05: Loi sur l’exercice des droits politiques (LEDP)
-79. n.t. : rectification selon 7C/1, B 2 05
-(29A/2)
-80. n.t. : 2, 3; a. : 9
-81. n. : 89A
-82. n.t. : rectification selon 7C/1, B 2 05
-(45/3)
-83. n.t. : 100/1 phr. 2
-84. n. : 58/5, 58/6;
-n.t. : 57, 58 (note), 58/1, 58/2
-85. n. : 116A/4
-86. n. : 29B, 29C, 29D, 29E, 29F, 187A,
-193/9, 193/10;
-n.t. : 28, 29A, 83C/1
-87. n.t. : 24/2; a. : 149/2
-
 19.11.2019
 
+20.07.2019
 19.11.2019
 
 27.02.2020
@@ -2172,9 +2173,11 @@ n.t. : 28, 29A, 83C/1
 12.02.2022
 02.04.2022
 
+28.01.2022
 20.05.2022
 14.10.2022
 
+01.06.2023
 20.08.2022
 10.12.2022
 
