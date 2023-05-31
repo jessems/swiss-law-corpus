@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/825"
 title: "Règlement du 31 août 2010 sur l'organisation du Tribunal pénal fédéral (Règlement sur l'organisation du TPF, ROTPF)"
 short: "ROTPF"
 lang: "fr"
-version: "2019-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/825/20190701/fr/xml/fedlex-data-admin-ch-eli-cc-2010-825-20190701-fr-xml-2.xml"
+version: "2023-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/825/20230601/fr/xml/fedlex-data-admin-ch-eli-cc-2010-825-20230601-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Règlement<br>sur l’organisation du Tribunal pénal fédéral
 
 (Règlement sur l’organisation du TPF, ROTPF)
 
-du 31 août 2010 (Etat le 1<sup>er</sup> juillet 2019)
+du 31 août 2010 (État le 1<sup>er</sup> juin 2023)
 
 Le Tribunal pénal fédéral (TPF),
 
@@ -208,15 +208,21 @@ Conformément à l’art. 33 LOAP, le Tribunal pénal fédéral se compose:
 
 <sup>1</sup> Les présidents des cours répartissent les affaires et constituent les cours appelées à statuer.
 
-<sup>2</sup> Lors de la répartition des affaires et de la constitution des cours appelées à statuer, les présidents des cours tiennent compte notamment des critères suivants: langue de l’affaire, taux d’occupation des juges et charge de travail occasionnée par leur participation à des organes du tribunal, aptitude professionnelle, participation à de précédentes décisions dans le même domaine, connexité avec d’autres cas, absences.
+<sup>2</sup> Lors de la répartition des affaires et de la constitution des cours appelées à statuer, les présidents des cours tiennent compte notamment des critères suivants: langue de l’affaire, taux d’occupation des juges et charge de travail, aptitude professionnelle, participation à de précédentes décisions dans le même domaine, connexité avec d’autres cas, absences.[^16]
 
-<sup>3</sup> Le président de la cour peut désigner un juge unique, ainsi que le président d’une composition à trois juges, et lui confier l’instruction de la procédure et les fonctions présidentielles.
+<sup>3</sup> Le président de la cour peut désigner un juge unique, ainsi que le président ou le juge rapporteur d’une composition à trois juges, et lui confier l’instruction de la procédure et les fonctions présidentielles.[^17]
 
 <sup>4</sup> Les présidents des cours sont compétents pour accorder l’entraide administrative ou judiciaire à d’autres autorités, en tant que cette dernière a trait à une procédure pendante par devant eux.
 
+###### Art. 15a[^18] Modification de la composition des cours appelées à statuer
+
+<sup>1</sup> Lorsqu’un juge appelé à statuer est empêché et que cet empêchement met la procédure en péril ou nuit à sa célérité, ce juge est remplacé.
+
+<sup>2</sup> Pour choisir le juge remplaçant, les présidents des cours tiennent compte des critères prévus à l’art. 15, al. 2.
+
 ###### Art. 16 Greffiers
 
-<sup>1</sup> Les greffiers accomplissent les tâches qui leur incombent en vertu des l’art. 59, al. 1 et 2, LOAP et des art. 335, al. 1, et 348, al. 2, CPP[^16].
+<sup>1</sup> Les greffiers accomplissent les tâches qui leur incombent en vertu des l’art. 59, al. 1 et 2, LOAP et des art. 335, al. 1, et 348, al. 2, CPP[^19].
 
 <sup>2</sup> Ils remplissent les autres tâches qui leur sont confiées par le président de la cour à laquelle ils sont rattachés ou par la Commission administrative (art. 59, al. 3, LOAP), laquelle aura en règle générale consulté ce dernier au préalable.
 
@@ -224,31 +230,31 @@ Conformément à l’art. 33 LOAP, le Tribunal pénal fédéral se compose:
 
 <sup>1</sup> Les membres de la composition décident si la version finale d’un arrêt est approuvée.
 
-<sup>2</sup> Les arrêts rendus par les cours sont signés par le président de la composition et par le greffier. Si l’un ou l’autre est empêché, l’arrêt est signé par un autre membre du tribunal , respectivement un autre greffier.[^17]
+<sup>2</sup> Les arrêts rendus par les cours sont signés par le président de la composition et par le greffier. Si l’un ou l’autre est empêché, l’arrêt est signé par un autre membre du tribunal , respectivement un autre greffier.[^20]
 
 <sup>3</sup> Les autres prononcés sont signés par le juge responsable et, le cas échéant, par le greffier qui a participé à la décision. En cas d’empêchement, le prononcé est signé par le président de la cour ou par un membre du tribunal qui le remplace; dans les causes soumises à un juge unique, le greffier en charge peut être remplacé par un autre greffier.
 
-### Section 2 Cour des affaires pénales[^18]
+### Section 2 Cour des affaires pénales[^21]
 
-###### Art. 18 …[^19]
+###### Art. 18 …[^22]
 
-<sup>1</sup> La Cour des affaires pénales accomplit les tâches qui lui incombent en vertu de l’art. 35 LOAP ou d’autres lois fédérales.[^20]
+<sup>1</sup> La Cour des affaires pénales accomplit les tâches qui lui incombent en vertu de l’art. 35 LOAP ou d’autres lois fédérales.[^23]
 
 <sup>2</sup> La Cour des affaires pénales statue à un juge unique ou à trois juges conformément à l’art. 36 LOAP.
 
 <sup>3</sup> Une décision rendue hors débats ou en l’absence de débats, peut être prononcée par voie de circulation lorsqu’elle est prise à l’unanimité et que ni un juge, ni le greffier de la composition n’a requis de délibération.
 
-### Section 3 Tâches de la Cour des plaintes [^21]
+### Section 3 Tâches de la Cour des plaintes [^24]
 
-###### Art. 19 …[^22]
+###### Art. 19 …[^25]
 
-<sup>1</sup> La Cour des plaintes accomplit les tâches qui lui incombent en vertu des art. 37 et 65, al. 3, LOAP ou d’autres lois fédérales.[^23]
+<sup>1</sup> La Cour des plaintes accomplit les tâches qui lui incombent en vertu des art. 37 et 65, al. 3, LOAP ou d’autres lois fédérales.[^26]
 
-<sup>2</sup> ...[^24]
+<sup>2</sup> ...[^27]
 
-<sup>3</sup> La Cour des plaintes statue à trois juges sauf si la direction de la procédure est compétente (art. 395 CPP[^25] et 38 LOAP). Elle peut statuer par voie de circulation s’il y a unanimité et que ni un juge, ni le greffier de la composition n’a requis de délibération.
+<sup>3</sup> La Cour des plaintes statue à trois juges sauf si la direction de la procédure est compétente (art. 395 CPP[^28] et 38 LOAP). Elle peut statuer par voie de circulation s’il y a unanimité et que ni un juge, ni le greffier de la composition n’a requis de délibération.
 
-### Section 4[^26] Tâches de la Cour d’appel
+### Section 4[^29] Tâches de la Cour d’appel
 
 ###### Art. 19a
 
@@ -272,24 +278,24 @@ Les membres du tribunal, les greffiers et les représentants des parties portent
 
 ###### Art. 22 Publicité de l’administration de la justice
 
-<sup>1</sup> L’ordonnance du 24 mai 2006 sur la transparence[^27] est applicable par analogie conformément à l’art. 64 LOAP.
+<sup>1</sup> L’ordonnance du 24 mai 2006 sur la transparence[^30] est applicable par analogie conformément à l’art. 64 LOAP.
 
-<sup>2</sup> Le secrétaire général peut autoriser l’accès à des documents relatifs à l’administration de la justice, conformément à la loi du 17 décembre 2004 sur la transparence[^28]. Les requêtes doivent en principe être formées par écrit. L’accès autorisé fait l’objet d’une note qui doit être signée par le requérant.
+<sup>2</sup> Le secrétaire général peut autoriser l’accès à des documents relatifs à l’administration de la justice, conformément à la loi du 17 décembre 2004 sur la transparence[^31]. Les requêtes doivent en principe être formées par écrit. L’accès autorisé fait l’objet d’une note qui doit être signée par le requérant.
 
-<sup>3</sup> S’il entend limiter, différer ou refuser l’accès, le secrétaire général notifie au requérant une décision sujette à recours au sens de l’art. 5 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^29]. Il n’y a pas de procédure de conciliation. La possibilité de recourir s’apprécie selon les art. 82 à 89 de la loi du 17 juin 2005 sur le Tribunal fédéral[^30].
+<sup>3</sup> S’il entend limiter, différer ou refuser l’accès, le secrétaire général notifie au requérant une décision sujette à recours au sens de l’art. 5 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^32]. Il n’y a pas de procédure de conciliation. La possibilité de recourir s’apprécie selon les art. 82 à 89 de la loi du 17 juin 2005 sur le Tribunal fédéral[^33].
 
-<sup>4</sup> Les dispositions du règlement du 31 mars 2006 sur les émoluments administratifs du Tribunal fédéral[^31] sont applicables. Pour les situations non prévues par ce règlement, les émoluments sont calculés selon le tarif annexé à l’ordonnance du 24 mai 2006 sur la transparence.
+<sup>4</sup> Les dispositions du règlement du 31 mars 2006 sur les émoluments administratifs du Tribunal fédéral[^34] sont applicables. Pour les situations non prévues par ce règlement, les émoluments sont calculés selon le tarif annexé à l’ordonnance du 24 mai 2006 sur la transparence.
 
 ###### Art. 23 Abrogation du droit en vigueur
 
-Le règlement du 20 juin 2006 du Tribunal pénal fédéral[^32] est abrogé.
+Le règlement du 20 juin 2006 du Tribunal pénal fédéral[^35] est abrogé.
 
 ###### Art. 24 Entrée en vigueur
 
 Le présent règlement entre en vigueur le 1<sup>er</sup> janvier 2011.
 
 [^1]: RS 173.71
-[^2]: Abrogée par le ch. I de l’O du TPF du 3 juin 2019, avec effet au 1er juil. 2019 (RO 2019 1807; FF ).
+[^2]: Abrogée par le ch. I de l’O du TPF du 3 juin 2019, avec effet au 1er juil. 2019 (RO 2019 1807).
 [^3]: Nouvelle teneur selon le ch. I de l’O du TPF du 21 avr. 2015, en vigueur depuis le 30 avr. 2015 (RO 2015 1245).
 [^4]: Introduit par le ch. I de l’O du TPF du 21 avr. 2015, en vigueur depuis le 30 avr. 2015 (RO 2015 1245).
 [^5]: Nouvelle teneur selon le ch. I de l’O du TPF du 21 août 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4575).
@@ -303,20 +309,23 @@ Le présent règlement entre en vigueur le 1<sup>er</sup> janvier 2011.
 [^13]: RS 312.0
 [^14]: Nouvelle teneur selon le ch. I de l’O du TPF du 21 août 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4575).
 [^15]: RS 312.0
-[^16]: RS 312.0
-[^17]: Erratum du 18 oct. 2016 (RO 2016 3535).
-[^18]: Nouvelle teneur selon le ch. I de l’O du 23 août 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4495).
-[^19]: Abrogé par le ch. I de l’O du TPF du 21 août 2018, avec effet au 1er janv. 2019 (RO 2018 4575).
-[^20]: Nouvelle teneur selon le ch. I de l’O du 23 août 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4495).
-[^21]: Nouvelle teneur selon le ch. I de l’O du TPF du 21 août 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4575).
+[^16]: Nouvelle teneur selon le ch. I de l’O du TPF du 9 mars 2023, en vigueur depuis le 1er juin 2023 (RO 2023 210).
+[^17]: Nouvelle teneur selon le ch. I de l’O du TPF du 9 mars 2023, en vigueur depuis le 1er juin 2023 (RO 2023 210).
+[^18]: Introduit par le ch. I de l’O du TPF du 9 mars 2023, en vigueur depuis le 1er juin 2023 (RO 2023 210).
+[^19]: RS 312.0
+[^20]: Erratum du 18 oct. 2016 (RO 2016 3535).
+[^21]: Nouvelle teneur selon le ch. I de l’O du 23 août 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4495).
 [^22]: Abrogé par le ch. I de l’O du TPF du 21 août 2018, avec effet au 1er janv. 2019 (RO 2018 4575).
 [^23]: Nouvelle teneur selon le ch. I de l’O du 23 août 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4495).
-[^24]: Abrogé par le ch. I de l’O du 23 août 2011, avec effet au 1er janv. 2012 (RO 2011 4495).
-[^25]: RS 312.0
-[^26]: Introduite par le ch. I de l’O du TPF du 21 août 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4575).
-[^27]: RS 152.31
-[^28]: RS 152.3
-[^29]: RS 172.021
-[^30]: RS 173.110
-[^31]: RS 173.110.210.2
-[^32]: [RO 2006 4459, 2008 2115]
+[^24]: Nouvelle teneur selon le ch. I de l’O du TPF du 21 août 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4575).
+[^25]: Abrogé par le ch. I de l’O du TPF du 21 août 2018, avec effet au 1er janv. 2019 (RO 2018 4575).
+[^26]: Nouvelle teneur selon le ch. I de l’O du 23 août 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 4495).
+[^27]: Abrogé par le ch. I de l’O du 23 août 2011, avec effet au 1er janv. 2012 (RO 2011 4495).
+[^28]: RS 312.0
+[^29]: Introduite par le ch. I de l’O du TPF du 21 août 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4575).
+[^30]: RS 152.31
+[^31]: RS 152.3
+[^32]: RS 172.021
+[^33]: RS 173.110
+[^34]: RS 173.110.210.2
+[^35]: [RO 2006 4459, 2008 2115]

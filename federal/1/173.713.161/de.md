@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/825"
 title: "Organisationsreglement vom 31. August 2010 für das Bundesstrafgericht (Organisationsreglement BStGer, BStGerOR)"
 short: "BStGerOR"
 lang: "de"
-version: "2019-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/825/20190701/de/xml/fedlex-data-admin-ch-eli-cc-2010-825-20190701-de-xml-2.xml"
+version: "2023-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/825/20230601/de/xml/fedlex-data-admin-ch-eli-cc-2010-825-20230601-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Organisationsreglement<br>für das Bundesstrafgericht
 
-(Organisationsreglement BStGer, BStGerOR)**[^1]**
+(Organisationsreglement BStGer, BStGerOR)[^1]
 
-vom 31. August 2010 (Stand am 1. Juli 2019)
+vom 31. August 2010 (Stand am 1. Juni 2023)
 
 Das Bundesstrafgericht (BStGer),
 
@@ -208,15 +208,21 @@ Das Bundesstrafgericht besteht gemäss Artikel 33 StBOG aus:
 
 <sup>1</sup> Die Kammerpräsidenten und -präsidentinnen verteilen die Geschäfte und bestimmen die Zusammensetzung des Spruchkörpers und dessen Vorsitz.
 
-<sup>2</sup> Bei der Zuteilung der Geschäfte und der Bildung der Spruchkörper berücksichtigen sie namentlich die folgenden Kriterien: Sprache des Geschäfts, Beschäftigungsgrad der Richter und Richterinnen, Belastung durch die Mitarbeit in Gerichtsgremien, fachliche Eignung, Mitwirkung an früheren Entscheiden im gleichen Sachgebiet, Bezug zu anderen Fällen und Abwesenheiten.
+<sup>2</sup> Bei der Zuteilung der Geschäfte und der Bildung der Spruchkörper berücksichtigen sie namentlich die folgenden Kriterien: Sprache des Geschäfts, Beschäftigungsgrad der Richter und Richterinnen, Belastung, fachliche Eignung, Mitwirkung an früheren Entscheiden im gleichen Sachgebiet, Bezug zu anderen Fällen und Abwesenheiten.[^17]
 
-<sup>3</sup> Der Kammerpräsident oder die Kammerpräsidentin kann einen Einzelrichter oder eine Einzelrichterin sowie einen Vorsitzenden oder eine Vorsitzende eines aus drei Richtern oder Richterinnen bestehenden Spruchkörpers bestimmen und ihm oder ihr die Instruktion des Verfahrens und die Präsidialfunktionen übertragen.
+<sup>3</sup> Der Kammerpräsident oder die Kammerpräsidentin kann einen Einzelrichter oder eine Einzelrichterin sowie einen Vorsitzenden oder eine Vorsitzende oder einen Instruktionsrichter oder eine Instruktionsrichterin eines aus drei Richtern oder Richterinnen bestehenden Spruchkörpers bestimmen und ihm oder ihr die Instruktion des Verfahrens und die Präsidialfunktionen übertragen.[^18]
 
 <sup>4</sup> Die Kammerpräsidenten oder -präsidentinnen sind zuständig für die Gewährung von Amts- oder Rechtshilfe gegenüber anderen Behörden bezüglich der bei ihnen hängigen Verfahren.
 
+###### Art. 15a[^19] Änderung der Zusammensetzung des Spruchkörpers
+
+<sup>1</sup> Ist ein Richter oder eine Richterin des Spruchkörpers verhindert und gefährdet dies das Verfahren oder beeinträchtigt es seinen raschen Fortgang, so wird dieser Richter oder diese Richterin ersetzt.
+
+<sup>2</sup> Bei der Wahl des neu einzusetzenden Richters oder der neu einzusetzenden Richterin tragen die Kammerpräsidenten und -präsidentinnen den Kriterien nach Artikel 15 Absatz 2 Rechnung.
+
 ###### Art. 16 Gerichtsschreiber und Gerichtsschreiberinnen
 
-<sup>1</sup> Die Gerichtsschreiber und -schreiberinnen versehen die Aufgaben nach Artikel 59 Absätze 1 und 2 StBOG und den Artikeln 335 Absatz 1 und 348 Absatz 2 StPO[^17].
+<sup>1</sup> Die Gerichtsschreiber und -schreiberinnen versehen die Aufgaben nach Artikel 59 Absätze 1 und 2 StBOG und den Artikeln 335 Absatz 1 und 348 Absatz 2 StPO[^20].
 
 <sup>2</sup> Sie erfüllen weitere Aufgaben, die ihnen die Kammerpräsidenten und ‑präsidentinnen oder, im Regelfall nach Rücksprache mit diesen, die Verwaltungskommission übertragen (Art. 59 Abs. 3 StBOG).
 
@@ -224,31 +230,31 @@ Das Bundesstrafgericht besteht gemäss Artikel 33 StBOG aus:
 
 <sup>1</sup> Die Mitglieder des Spruchkörpers legen fest, ob die endgültige Ausfertigung eines Entscheides genehmigt werden muss.
 
-<sup>2</sup> Der oder die Vorsitzende des Spruchkörpers und der Gerichtsschreiber oder die Gerichtsschreiberin unterzeichnen die Entscheide der Kammern. Im Verhinderungsfalle unterzeichnet ein anderes Gerichtsmitglied bzw. ein anderer Gerichtsschreiber oder eine andere Gerichtsschreiberin.[^18]
+<sup>2</sup> Der oder die Vorsitzende des Spruchkörpers und der Gerichtsschreiber oder die Gerichtsschreiberin unterzeichnen die Entscheide der Kammern. Im Verhinderungsfalle unterzeichnet ein anderes Gerichtsmitglied bzw. ein anderer Gerichtsschreiber oder eine andere Gerichtsschreiberin.[^21]
 
 <sup>3</sup> Die übrigen Entscheide unterzeichnen das verantwortliche Gerichtsmitglied und ein allenfalls mitwirkender Gerichtsschreiber oder eine allenfalls mitwirkende Gerichtsschreiberin. Im Verhinderungsfalle unterzeichnen der Kammerpräsident oder die Kammerpräsidentin respektive ein stellvertretendes Gerichtsmitglied; im Einzelrichterverfahren kann der Gerichtsschreiber oder die Gerichtsschreiberin durch einen andern Gerichtsschreiber oder eine andere Gerichtsschreiberin vertreten werden.
 
-### 2. Abschnitt: Aufgaben der Strafkammer[^19]
+### 2. Abschnitt: Aufgaben der Strafkammer[^22]
 
-###### Art. 18 …[^20]
+###### Art. 18 …[^23]
 
-<sup>1</sup> Der Strafkammer obliegen die Aufgaben, die ihr nach Artikel 35 StBOG oder nach anderen Bundesgesetzen zugewiesen sind.[^21]
+<sup>1</sup> Der Strafkammer obliegen die Aufgaben, die ihr nach Artikel 35 StBOG oder nach anderen Bundesgesetzen zugewiesen sind.[^24]
 
 <sup>2</sup> Die Strafkammer urteilt in der Einzelrichterbesetzung oder in der Besetzung mit drei Richtern oder Richterinnen im Sinne von Artikel 36 StBOG.
 
 <sup>3</sup> Ein Entscheid, der nicht während der Hauptverhandlung gefällt wird oder dem keine Hauptverhandlung vorangehen muss, kann auf dem Zirkulationsweg gefällt werden, wenn sich Einstimmigkeit ergibt und weder ein Mitglied noch der Gerichtsschreiber oder die Gerichtsschreiberin des Spruchkörpers die Beratung verlangt.
 
-### 3. Abschnitt: Aufgaben der Beschwerdekammer[^22]
+### 3. Abschnitt: Aufgaben der Beschwerdekammer[^25]
 
-###### Art. 19 …[^23]
+###### Art. 19 …[^26]
 
-<sup>1</sup> Der Beschwerdekammer obliegen die Aufgaben, die ihr nach den Artikeln 37 und 65 Absatz 3 StBOG sowie weiteren Bundesgesetzen zugewiesen sind.[^24]
+<sup>1</sup> Der Beschwerdekammer obliegen die Aufgaben, die ihr nach den Artikeln 37 und 65 Absatz 3 StBOG sowie weiteren Bundesgesetzen zugewiesen sind.[^27]
 
-<sup>2</sup> …[^25]
+<sup>2</sup> …[^28]
 
-<sup>3</sup> Die Beschwerdekammer entscheidet in der Besetzung mit drei Richtern oder Richterinnen, soweit nicht die Verfahrensleitung zuständig ist (Art. 395 StPO[^26] bzw. Art. 38 StBOG). Sie kann auf dem Zirkulationsweg entscheiden, wenn sich Einstimmigkeit ergibt und weder ein Mitglied noch der Gerichtsschreiber oder die Gerichtsschreiberin des Spruchkörpers die Beratung verlangt.
+<sup>3</sup> Die Beschwerdekammer entscheidet in der Besetzung mit drei Richtern oder Richterinnen, soweit nicht die Verfahrensleitung zuständig ist (Art. 395 StPO[^29] bzw. Art. 38 StBOG). Sie kann auf dem Zirkulationsweg entscheiden, wenn sich Einstimmigkeit ergibt und weder ein Mitglied noch der Gerichtsschreiber oder die Gerichtsschreiberin des Spruchkörpers die Beratung verlangt.
 
-### 4. Abschnitt:[^27] Aufgaben der Berufungskammer
+### 4. Abschnitt:[^30] Aufgaben der Berufungskammer
 
 ###### Art. 19a
 
@@ -272,17 +278,17 @@ Zu den öffentlichen Sitzungen des Gerichts erscheinen die Gerichtsmitglieder, d
 
 ###### Art. 22 Öffentlichkeitsprinzip in Bezug auf die Justizverwaltung
 
-<sup>1</sup> Die Öffentlichkeitsverordnung vom 24. Mai 2006[^28] wird gemäss Artikel 64 StBOG sinngemäss angewendet.
+<sup>1</sup> Die Öffentlichkeitsverordnung vom 24. Mai 2006[^31] wird gemäss Artikel 64 StBOG sinngemäss angewendet.
 
-<sup>2</sup> Der Generalsekretär oder die Generalsekretärin kann für ein Dokument aus dem Bereich der Justizverwaltung den Zugang nach dem Öffentlichkeitsgesetz vom 17. Dezember 2004[^29] gewähren. Gesuche sind in der Regel schriftlich zu stellen. Über den gewährten Zugang ist eine Aktennotiz zu erstellen, die von der ersuchenden Person zu unterzeichnen ist.
+<sup>2</sup> Der Generalsekretär oder die Generalsekretärin kann für ein Dokument aus dem Bereich der Justizverwaltung den Zugang nach dem Öffentlichkeitsgesetz vom 17. Dezember 2004[^32] gewähren. Gesuche sind in der Regel schriftlich zu stellen. Über den gewährten Zugang ist eine Aktennotiz zu erstellen, die von der ersuchenden Person zu unterzeichnen ist.
 
-<sup>3</sup> Wird der Zugang beschränkt, aufgeschoben oder verweigert, so teilt der Generalsekretär oder die Generalsekretärin dies der ersuchenden Person in Form einer beschwerdefähigen Verfügung nach Artikel 5 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^30] mit. Es wird kein Schlichtungsverfahren durchgeführt. Die Beschwerdemöglichkeit richtet sich nach den Artikeln 82–89 des Bundesgerichtsgesetzes vom 17. Juni 2005[^31].
+<sup>3</sup> Wird der Zugang beschränkt, aufgeschoben oder verweigert, so teilt der Generalsekretär oder die Generalsekretärin dies der ersuchenden Person in Form einer beschwerdefähigen Verfügung nach Artikel 5 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^33] mit. Es wird kein Schlichtungsverfahren durchgeführt. Die Beschwerdemöglichkeit richtet sich nach den Artikeln 82–89 des Bundesgerichtsgesetzes vom 17. Juni 2005[^34].
 
-<sup>4</sup> Für die Gebührenerhebung gilt das Reglement vom 31. März 2006[^32] über die Verwaltungsgebühren des Bundesgerichts. Soweit dieses keine Bestimmung enthält, richten sich die Gebühren nach dem Tarif im Anhang zur Öffentlichkeitsverordnung vom 24. Mai 2006.
+<sup>4</sup> Für die Gebührenerhebung gilt das Reglement vom 31. März 2006[^35] über die Verwaltungsgebühren des Bundesgerichts. Soweit dieses keine Bestimmung enthält, richten sich die Gebühren nach dem Tarif im Anhang zur Öffentlichkeitsverordnung vom 24. Mai 2006.
 
 ###### Art. 23 Aufhebung bisherigen Rechts
 
-Das Reglement für das Bundesstrafgericht vom 20. Juni 2006[^33] wird aufgehoben.
+Das Reglement für das Bundesstrafgericht vom 20. Juni 2006[^36] wird aufgehoben.
 
 ###### Art. 24 Inkrafttreten
 
@@ -304,20 +310,23 @@ Dieses Reglement tritt am 1. Januar 2011 in Kraft.
 [^14]: SR 312.0
 [^15]: Fassung gemäss Ziff. I der V des BStGer vom 21. Aug. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4575).
 [^16]: SR 312.0
-[^17]: SR 312.0
-[^18]: Die Berichtigung vom 18. Okt. 2016 betrifft nur den französichen Text (AS 2016 3535).
-[^19]: Fassung gemäss Ziff. I der V vom 23. Aug. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4495).
-[^20]: Aufgehoben durch Ziff. I der V des BStGer vom 21. Aug. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 4575).
-[^21]: Fassung gemäss Ziff. I der V vom 23. Aug. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4495).
-[^22]: Fassung gemäss Ziff. I der V des BStGer vom 21. Aug. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4575).
+[^17]: Fassung gemäss Ziff. I der V des BStGer vom 9. März 2023, in Kraft seit 1. Juni 2023 (AS 2023 210).
+[^18]: Fassung gemäss Ziff. I der V des BStGer vom 9. März 2023, in Kraft seit 1. Juni 2023 (AS 2023 210).
+[^19]: Eingefügt durch Ziff. I der V des BStGer vom 9. März 2023, in Kraft seit 1. Juni 2023 (AS 2023 210).
+[^20]: SR 312.0
+[^21]: Die Berichtigung vom 18. Okt. 2016 betrifft nur den französichen Text (AS 2016 3535).
+[^22]: Fassung gemäss Ziff. I der V vom 23. Aug. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4495).
 [^23]: Aufgehoben durch Ziff. I der V des BStGer vom 21. Aug. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 4575).
 [^24]: Fassung gemäss Ziff. I der V vom 23. Aug. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4495).
-[^25]: Aufgehoben durch Ziff. I der V vom 23. Aug. 2011, mit Wirkung seit 1. Jan. 2012 (AS 2011 4495).
-[^26]: SR 312.0
-[^27]: Eingefügt durch Ziff. I der V des BStGer vom 21. Aug. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4575).
-[^28]: SR 152.31
-[^29]: SR 152.3
-[^30]: SR 172.021
-[^31]: SR 173.110
-[^32]: SR 173.110.210.2
-[^33]: [AS 2006 4459, 2008 2115]
+[^25]: Fassung gemäss Ziff. I der V des BStGer vom 21. Aug. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4575).
+[^26]: Aufgehoben durch Ziff. I der V des BStGer vom 21. Aug. 2018, mit Wirkung seit 1. Jan. 2019 (AS 2018 4575).
+[^27]: Fassung gemäss Ziff. I der V vom 23. Aug. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4495).
+[^28]: Aufgehoben durch Ziff. I der V vom 23. Aug. 2011, mit Wirkung seit 1. Jan. 2012 (AS 2011 4495).
+[^29]: SR 312.0
+[^30]: Eingefügt durch Ziff. I der V des BStGer vom 21. Aug. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4575).
+[^31]: SR 152.31
+[^32]: SR 152.3
+[^33]: SR 172.021
+[^34]: SR 173.110
+[^35]: SR 173.110.210.2
+[^36]: [AS 2006 4459; 2008 2115]
