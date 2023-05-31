@@ -4,8 +4,8 @@ sr: "946.231.127.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/280"
 title: "Ordinanza del 18 maggio 2016 che istituisce provvedimenti nei confronti della Repubblica popolare democratica di Corea"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/280/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2016-280-20220101-it-xml-3.xml"
+version: "2023-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/280/20230601/it/xml/fedlex-data-admin-ch-eli-cc-2016-280-20230601-it-xml-8.xml"
 format: "akn"
 ---
 
@@ -13,11 +13,11 @@ format: "akn"
 
 Ordinanza <br>che istituisce provvedimenti nei confronti della<br>Repubblica popolare democratica di Corea
 
-del 18 maggio 2016 (Stato 1° gennaio 2022)
+del 18 maggio 2016 (Stato 1° giugno 2023)
 
 Il Consiglio federale svizzero,
 
-visto l’articolo 2 della legge del 22 marzo 2002[^1] sugli embarghi (LEmb); <br>in esecuzione delle risoluzioni 1718 (2006), 1874 (2009), 2087 (2013), 2094 (2013), 2270 (2016), 2321 (2016), 2371 (2017), 2375 (2017) e 2397 (2017)[^2] del Consiglio di sicurezza delle Nazioni Unite (Consiglio di sicurezza dell’ONU),[^3]
+visto l’articolo 2 della legge del 22 marzo 2002[^1] sugli embarghi (LEmb); <br>in esecuzione delle risoluzioni 1718 (2006), 1874 (2009), 2087 (2013), 2094 (2013), 2270 (2016), 2321 (2016), 2371 (2017), 2375 (2017), 2397 (2017) e 2664 (2022)[^2] del Consiglio di sicurezza delle Nazioni Unite,[^3]
 
 ordina:
 
@@ -42,9 +42,9 @@ L’entrata o il transito in Svizzera sono vietati alle seguenti persone:
 
 - a. persone fisiche di cui all’allegato 1;
 - b. persone che agiscono in nome o per conto delle persone fisiche, delle imprese e delle organizzazioni di cui all’allegato 1;
-- c. persone che violano la presente ordinanza o le risoluzioni pertinenti del Consiglio di sicurezza dell’ONU[^5] o che forniscono aiuti per eluderle.
+- c. persone che violano la presente ordinanza o le risoluzioni pertinenti del Consiglio di sicurezza delle Nazioni Unite[^5] o che forniscono aiuti per eluderle.
 
-<sup>2</sup> La Segreteria di Stato della migrazione (SEM) può concedere deroghe al divieto di cui al capoverso 1, in conformità alle decisioni del comitato competente del Consiglio di sicurezza dell’ONU oppure per tutelare interessi svizzeri.
+<sup>2</sup> La Segreteria di Stato della migrazione (SEM) può concedere deroghe al divieto di cui al capoverso 1, in conformità alle decisioni del comitato competente del Consiglio di sicurezza delle Nazioni Unite oppure per tutelare interessi svizzeri.
 
 ###### Art. 2a[^6] Divieto di rilascio di permessi di lavoro
 
@@ -52,11 +52,11 @@ L’entrata o il transito in Svizzera sono vietati alle seguenti persone:
 
 <sup>2</sup>
 
-Previa autorizzazione del comitato competente del Consiglio di sicurezza dell’ONU, la SEM può concedere deroghe al divieto di cui al capoverso 1 se esse sono necessarie per:
+Previa autorizzazione del comitato competente del Consiglio di sicurezza delle Nazioni Unite, la SEM può concedere deroghe al divieto di cui al capoverso 1 se esse sono necessarie per:
 
 - a. fornire aiuti umanitari;
 - b. contribuire alla denuclearizzazione; oppure
-- c. ulteriori scopi compatibili con le pertinenti risoluzioni del Consiglio di sicurezza dell’ONU.
+- c. ulteriori scopi compatibili con le pertinenti risoluzioni del Consiglio di sicurezza delle Nazioni Unite.
 
 ###### Art. 2b[^7] Revoca dei permessi rilasciati sulla base del diritto in materia di stranieri
 
@@ -70,7 +70,7 @@ Previa autorizzazione del comitato competente del Consiglio di sicurezza dell’
 
 <sup>2</sup> È sospesa qualsiasi cooperazione tecnica e scientifica con persone o gruppi sostenuti ufficialmente dalla Repubblica popolare democratica di Corea o che rappresentano la Repubblica popolare democratica di Corea, ad eccezione della cooperazione in ambito medico.
 
-<sup>3</sup> D’intesa con i competenti uffici del DFAE e conformemente alle decisioni del comitato competente del Consiglio di sicurezza dell’ONU, la SECO può autorizzare deroghe alle sospensioni di cui al capoverso 2 se la cooperazione non favorisce i programmi nucleari o missilistici della Repubblica popolare democratica di Corea.[^9]
+<sup>3</sup> D’intesa con i competenti uffici del DFAE e conformemente alle decisioni del comitato competente del Consiglio di sicurezza delle Nazioni Unite, la SECO può autorizzare deroghe alle sospensioni di cui al capoverso 2 se la cooperazione non favorisce i programmi nucleari o missilistici della Repubblica popolare democratica di Corea.[^9]
 
 ###### Art. 4 Divieto concernente determinati servizi di formazione
 
@@ -83,7 +83,7 @@ Previa autorizzazione del comitato competente del Consiglio di sicurezza dell’
 Sono vietati la vendita, la fornitura, l’esportazione, il transito e il trasporto a destinazione della Repubblica popolare democratica di Corea dei seguenti beni:
 
 - a. beni di cui all’allegato 2, inclusi tecnologie e software;
-- b. beni finalizzati a rafforzare direttamente le capacità operative delle forze armate della Repubblica popolare democratica di Corea, esclusi medicamenti, derrate alimentari e beni impiegabili esclusivamente per scopi umanitari o di sussistenza, purché il comitato competente del Consiglio di sicurezza dell’ONU sia stato informato in precedenza.[^10]
+- b. beni finalizzati a rafforzare direttamente le capacità operative delle forze armate della Repubblica popolare democratica di Corea, esclusi medicamenti, derrate alimentari e beni impiegabili esclusivamente per scopi umanitari o di sussistenza, purché il comitato competente del Consiglio di sicurezza delle Nazioni Unite sia stato informato in precedenza.[^10]
 
 <sup>2</sup> Sono vietati l’acquisizione, l’acquisto, l’importazione, il transito e il trasporto dei beni di cui al capoverso 1 provenienti dalla Repubblica popolare democratica di Corea.
 
@@ -97,7 +97,7 @@ Sono vietati la vendita, la fornitura, l’esportazione, il transito e il traspo
 
 <sup>2</sup> Il divieto di cui al capoverso 1 non si applica alla fornitura di pezzi di ricambio per aerei civili commerciali della Repubblica popolare democratica di Corea destinati al trasporto di passeggeri.
 
-<sup>3</sup> Previa autorizzazione del comitato competente del Consiglio di sicurezza dell’ONU, la SECO può concedere deroghe al divieto di cui al capoverso 1.[^15]
+<sup>3</sup> Previa autorizzazione del comitato competente del Consiglio di sicurezza delle Nazioni Unite, la SECO può concedere deroghe al divieto di cui al capoverso 1.[^15]
 
 ###### Art. 6 Divieti concernenti il carburante per aeromobili
 
@@ -110,7 +110,7 @@ Sono esclusi dal divieto di cui al capoverso 1:
 - a. le forniture per scopi umanitari comprovati;
 - b. la vendita e la fornitura per aerei civili destinati al trasporto di passeggeri al di fuori della Repubblica popolare democratica di Corea per l’utilizzo esclusivo durante il volo verso la Repubblica popolare democratica di Corea e durante il volo di ritorno.
 
-<sup>3</sup> Previa autorizzazione del comitato competente del Consiglio di sicurezza dell’ONU, la SECO può concedere deroghe per le forniture per scopi umanitari comprovati.[^16]
+<sup>3</sup> Previa autorizzazione del comitato competente del Consiglio di sicurezza delle Nazioni Unite, la SECO può concedere deroghe per le forniture per scopi umanitari comprovati.[^16]
 
 ###### Art. 7 Divieti concernenti le materie prime
 
@@ -123,11 +123,9 @@ Il carbone che ha origine al di fuori della Repubblica popolare democratica di C
 - a. il prodotto è stato trasportato attraverso la Repubblica popolare democratica di Corea esclusivamente per l’esportazione dal porto di Rason; e
 - b. la transazione non è legata al conseguimento di entrate per i programmi nucleari o missilistici della Repubblica popolare democratica di Corea o ad altre attività vietate secondo la presente ordinanza.[^17]
 
-<sup>2bis</sup> ...[^18]
+<sup>2bis</sup> e <sup>2ter</sup> ...[^18]
 
-<sup>2ter</sup> ...[^19]
-
-<sup>3</sup> ...[^20]
+<sup>3</sup> ...[^19]
 
 <sup>4</sup>
 
@@ -135,44 +133,44 @@ Sono vietati la vendita, la fornitura, l’esportazione, il transito e il traspo
 
 - a. condensati e condensati del gas naturale di cui all’allegato 4 numero 13;
 - b. prodotti derivati dal petrolio di cui all’allegato 4 numero 14;
-- c.[^21] petrolio greggio di cui all’allegato 4 numero 15.[^22]
+- c.[^20] petrolio greggio di cui all’allegato 4 numero 15.[^21]
 
 <sup>5</sup>
 
 Il divieto di cui al capoverso 4 lettera b non si applica se:
 
-- a.[^23] le importazioni della Repubblica popolare democratica di Corea non superano i 500 000 barili per anno civile;
+- a.[^22] le importazioni della Repubblica popolare democratica di Corea non superano i 500 000 barili per anno civile;
 - b. nella transazione non sono coinvolte persone fisiche, imprese e organizzazioni legate ai programmi nucleari e missilistici della Repubblica popolare democratica di Corea o ad altre attività vietate secondo la presente ordinanza, comprese le persone, le imprese e le organizzazioni di cui all’articolo 9 capoverso 1; e
-- c. la transazione è finalizzata esclusivamente a scopi di sussistenza e non è legata al conseguimento di entrate per i programmi nucleari o missilistici della Repubblica popolare democratica di Corea o ad altre attività vietate secondo la presente ordinanza.[^24]
+- c. la transazione è finalizzata esclusivamente a scopi di sussistenza e non è legata al conseguimento di entrate per i programmi nucleari o missilistici della Repubblica popolare democratica di Corea o ad altre attività vietate secondo la presente ordinanza.[^23]
 
 <sup>6</sup>
 
 Il divieto di cui al capoverso 4 lettera c non si applica se:
 
 - a. le importazioni della Repubblica popolare democratica di Corea non superano i 4 milioni di barili o le 525 000 tonnellate in un periodo di 12 mesi, che inizia il 23 dicembre; e
-- b. la transazione è finalizzata esclusivamente a scopi di sussistenza e non è legata ai programmi nucleari o missilistici della Repubblica popolare democratica di Corea o ad altre attività vietate secondo la presente ordinanza.[^25]
+- b. la transazione è finalizzata esclusivamente a scopi di sussistenza e non è legata ai programmi nucleari o missilistici della Repubblica popolare democratica di Corea o ad altre attività vietate secondo la presente ordinanza.[^24]
 
-<sup>7</sup> Le transazioni previste di cui ai capoversi 2 e 5 devono essere preventivamente notificate alla SECO, che informa il comitato competente del Consiglio di sicurezza dell’ONU.[^26]
+<sup>7</sup> Le transazioni previste di cui ai capoversi 2 e 5 devono essere preventivamente notificate alla SECO, che informa il comitato competente del Consiglio di sicurezza delle Nazioni Unite.[^25]
 
-<sup>8</sup> Previa autorizzazione del comitato competente del Consiglio di sicurezza dell’ONU, la SECO può autorizzare le transazioni previste di cui al capoverso 6.[^27]
+<sup>8</sup> Previa autorizzazione del comitato competente del Consiglio di sicurezza delle Nazioni Unite, la SECO può autorizzare le transazioni previste di cui al capoverso 6.[^26]
 
-###### Art. 7a[^28] Divieti concernenti statue e tessuti[^29]
+###### Art. 7a[^27] Divieti concernenti statue e tessuti[^28]
 
 <sup>1</sup> Sono vietati l’acquisizione, l’acquisto, l’importazione, il transito e il trasporto di statue provenienti dalla Repubblica popolare democratica di Corea.
 
-<sup>2</sup> ...[^30]
+<sup>2</sup> ...[^29]
 
-<sup>2bis</sup> Sono vietati l’acquisizione, l’acquisto, l’importazione, il transito e il trasporto di tessuti, comprese stoffe, capi d’abbigliamento semilavorati o finiti, provenienti dalla Repubblica popolare democratica di Corea.[^31]
+<sup>2bis</sup> Sono vietati l’acquisizione, l’acquisto, l’importazione, il transito e il trasporto di tessuti, comprese stoffe, capi d’abbigliamento semilavorati o finiti, provenienti dalla Repubblica popolare democratica di Corea.[^30]
 
-<sup>3</sup> D’intesa con gli uffici competenti del DFAE e previa autorizzazione del comitato competente del Consiglio di sicurezza dell’ONU, la SECO può autorizzare deroghe ai divieti di cui ai capoversi 1 e 2<sup>bis</sup>.[^32]
+<sup>3</sup> D’intesa con gli uffici competenti del DFAE e previa autorizzazione del comitato competente del Consiglio di sicurezza delle Nazioni Unite, la SECO può autorizzare deroghe ai divieti di cui ai capoversi 1 e 2<sup>bis</sup>.[^31]
 
-###### Art. 7b[^33] Divieti concernenti pesce, frutti di mare, derrate alimentari di origine vegetale e prodotti agricoli
+###### Art. 7b[^32] Divieti concernenti pesce, frutti di mare, derrate alimentari di origine vegetale e prodotti agricoli
 
 <sup>1</sup> Sono vietati l’acquisizione, l’acquisto, l’importazione, il transito e il trasporto di pesce e frutti di mare, compresi crostacei, molluschi e altri invertebrati marini di ogni tipo nonché derrate alimentari di origine vegetale e prodotti agricoli di cui all’allegato 7 provenienti dalla Repubblica popolare democratica di Corea.
 
 <sup>2</sup> Sono vietati l’acquisto o l’accettazione di diritti di pesca della Repubblica popolare democratica di Corea.
 
-###### Art. 7c[^34] Divieti concernenti macchinari, apparecchi elettrici e imbarcazioni
+###### Art. 7c[^33] Divieti concernenti macchinari, apparecchi elettrici e imbarcazioni
 
 Sono vietati l’acquisizione, l’acquisto, l’importazione, il transito e il trasporto di macchinari, apparecchi elettrici e imbarcazioni di cui all’allegato 8 provenienti dalla Repubblica popolare democratica di Corea.
 
@@ -180,11 +178,11 @@ Sono vietati l’acquisizione, l’acquisto, l’importazione, il transito e il 
 
 Sono vietati la vendita, la fornitura, l’esportazione e il transito a destinazione della Repubblica popolare democratica di Corea dei beni di lusso di cui all’allegato 5.
 
-###### Art. 8a[^35] Divieti concernenti joint venture e cooperative
+###### Art. 8a[^34] Divieti concernenti joint venture e cooperative
 
 <sup>1</sup> Sono vietati il mantenimento e la gestione di joint venture esistenti nonché la costituzione di nuove joint venture o cooperative con persone fisiche, imprese o organizzazioni della Repubblica popolare democratica di Corea.
 
-<sup>2</sup> Previa autorizzazione del comitato competente del Consiglio di sicurezza dell’ONU, la SECO può concedere deroghe, in particolare per progetti infrastrutturali non commerciali
+<sup>2</sup> Previa autorizzazione del comitato competente del Consiglio di sicurezza delle Nazioni Unite, la SECO può concedere deroghe, in particolare per progetti infrastrutturali non commerciali
 
 ###### Art. 9 Blocco degli averi e delle risorse economiche
 
@@ -209,25 +207,36 @@ Sono bloccati gli averi e le risorse economiche, incluse le navi di cui all’al
 
 ###### Art. 10 Divieti concernenti servizi finanziari e trasferimenti di averi
 
-<sup>1</sup> È vietato fornire servizi finanziari, compreso il clearing, o mettere a disposizione averi e risorse economiche, inclusi denaro contante e oro, in relazione con i programmi nucleari o missilistici della Repubblica popolare democratica di Corea o con altre attività vietate secondo la presente ordinanza.[^36]
+<sup>1</sup> È vietato fornire servizi finanziari, compreso il clearing, o mettere a disposizione averi e risorse economiche, inclusi denaro contante e oro, in relazione con i programmi nucleari o missilistici della Repubblica popolare democratica di Corea o con altre attività vietate secondo la presente ordinanza.[^35]
 
 <sup>2</sup> È vietato trasferire averi alle persone fisiche, alle imprese e alle organizzazioni che sottostanno al blocco di cui all’articolo 9 oppure mettere altrimenti a loro disposizione, direttamente o indirettamente, averi e risorse economiche.
 
-<sup>3</sup>
+<sup>3</sup> I divieti di cui ai capoversi 1 e 2 non si applicano alle transazioni finanziarie con la banca per il commercio estero o la compagnia d’assicurazioni nazionale della Repubblica popolare democratica di Corea necessarie per la gestione delle rappresentanze diplomatiche o consolari nella Repubblica popolare democratica di Corea o che d’intesa con le Nazioni Unite servono a scopi umanitari.[^36]
 
-La SECO può, in via eccezionale, autorizzare prelievi da conti bloccati, trasferimenti di valori patrimoniali bloccati, nonché la liberazione delle risorse economiche bloccate per:
+<sup>4</sup>
+
+Il divieto di cui al capoverso 2 non si applica alla fornitura di aiuti umanitari e al sostegno di altre attività volte a soddisfare i bisogni umani fondamentali da parte di:
+
+- a. Organizzazione delle Nazioni Unite, anche per il tramite dei suoi programmi, fondi e altri enti e organismi, nonché sue agenzie specializzate e organizzazioni collegate;
+- b. organizzazioni internazionali;
+- c. organizzazioni umanitarie aventi status di osservatore presso l’Assemblea generale delle Nazioni Unite e membri di tali organizzazioni;
+- d. organizzazioni non governative finanziate a livello bilaterale o multilaterale che partecipano ai piani di risposta umanitaria delle Nazioni Unite, ai piani di risposta per i rifugiati, ad altri appelli delle Nazioni Unite o a strutture umanitarie coordinate dall’Ufficio delle Nazioni Unite per il coordinamento degli affari umanitari (OCHA);
+- e. membri del personale, beneficiari di sovvenzioni, organismi affiliati o partner esecutivi delle organizzazioni di cui alle lettere a−d nella misura in cui agiscono in tale veste;
+- f. ogni altro soggetto designato dal comitato competente del Consiglio di sicurezza delle Nazioni Unite.[^37]
+
+<sup>5</sup>
+
+La SECO può eccezionalmente autorizzare prelievi da conti bloccati, trasferimenti di valori patrimoniali bloccati e la liberazione di risorse economiche bloccate se servono a:
 
 - a. prevenire casi di rigore;
 - b. rispettare contratti esistenti;
 - c. onorare crediti oggetto di una sentenza giudiziaria, amministrativa o arbitrale;
 - d. fornire aiuti umanitari;
-- e. contribuire alla denuclearizzazione.
+- e. contribuire alla denuclearizzazione.[^38]
 
-<sup>4</sup> La SECO autorizza le deroghe di cui al capoverso 3 d’intesa con gli uffici competenti del DFAE e del Dipartimento federale delle finanze, conformemente alle risoluzioni pertinenti del Consiglio di sicurezza dell’ONU e, qualora applicabile, previa autorizzazione del comitato competente del Consiglio di sicurezza dell’ONU.[^37]
+<sup>6</sup> La SECO autorizza le deroghe di cui al capoverso 5 d’intesa con gli uffici competenti del DFAE e del Dipartimento federale delle finanze, in conformità alle pertinenti risoluzioni del Consiglio di sicurezza delle Nazioni Unite e, se del caso, previa autorizzazione del comitato competente del Consiglio di sicurezza delle Nazioni Unite.[^39]
 
-<sup>5</sup> Sono escluse dai divieti le transazioni finanziarie con la banca per il commercio estero o la compagnia d’assicurazioni nazionale della Repubblica popolare democratica di Corea necessarie per la gestione delle rappresentanze diplomatiche o consolari nella Repubblica popolare democratica di Corea o che d’intesa con le Nazioni Unite servono a scopi umanitari.[^38]
-
-###### Art. 10a[^39] Divieti in materia di rappresentanze diplomatiche e consolari in Svizzera e nella Repubblica popolare democratica di Corea
+###### Art. 10a[^40] Divieti in materia di rappresentanze diplomatiche e consolari in Svizzera e nella Repubblica popolare democratica di Corea
 
 <sup>1</sup> Alle rappresentanze diplomatiche e consolari della Repubblica popolare democratica di Corea è vietato essere titolari di più di un conto bancario per singola rappresentanza.
 
@@ -247,26 +256,26 @@ Agli istituti finanziari operanti in Svizzera è vietato:
 - b. acquisire partecipazioni di banche della Repubblica popolare democratica di Corea; oppure
 - c. instaurare e intrattenere relazioni di corrispondenza con banche della Repubblica popolare democratica di Corea.
 
-<sup>3</sup> Previa autorizzazione del comitato competente del Consiglio di sicurezza dell’ONU, la SECO può concedere deroghe al divieto di cui al capoverso 2.
+<sup>3</sup> Previa autorizzazione del comitato competente del Consiglio di sicurezza delle Nazioni Unite, la SECO può concedere deroghe al divieto di cui al capoverso 2.
 
-###### Art. 12[^40] Succursali di banche svizzere nella Repubblica popolare democratica di Corea
+###### Art. 12[^41] Succursali di banche svizzere nella Repubblica popolare democratica di Corea
 
 <sup>1</sup> Sono vietate l’apertura e la gestione di succursali, filiali e rappresentanze nonché di conti bancari da parte di banche svizzere nella Repubblica popolare democratica di Corea.
 
 <sup>2</sup>
 
-D’intesa con gli uffici competenti del DFAE e previa autorizzazione del comitato competente del Consiglio di sicurezza dell’ONU, la SECO può autorizzare deroghe ai divieti di cui al capoverso 1 per:
+D’intesa con gli uffici competenti del DFAE e previa autorizzazione del comitato competente del Consiglio di sicurezza delle Nazioni Unite, la SECO può autorizzare deroghe ai divieti di cui al capoverso 1 per:
 
 - a. fornire aiuti umanitari;
 - b. garantire l’attività delle missioni diplomatiche;
 - c. garantire l’attività delle Nazioni Unite, delle sue agenzie specializzate e delle sue organizzazioni correlate;
-- d. ulteriori scopi compatibili con le pertinenti risoluzioni del Consiglio di sicurezza dell’ONU.
+- d. ulteriori scopi compatibili con le pertinenti risoluzioni del Consiglio di sicurezza delle Nazioni Unite.
 
-###### Art. 13[^41] Divieto concernente il sostegno finanziario del commercio
+###### Art. 13[^42] Divieto concernente il sostegno finanziario del commercio
 
 <sup>1</sup> È vietato qualunque tipo di sostegno finanziario pubblico o privato del commercio con la Repubblica popolare democratica di Corea, inclusa la concessione di crediti, garanzie e assicurazioni alle esportazioni.
 
-<sup>2</sup> D’intesa con gli uffici competenti del DFAE e previa autorizzazione del comitato competente del Consiglio di sicurezza dell’ONU, la SECO può autorizzare deroghe al divieto di cui al capoverso 1.
+<sup>2</sup> D’intesa con gli uffici competenti del DFAE e previa autorizzazione del comitato competente del Consiglio di sicurezza delle Nazioni Unite, la SECO può autorizzare deroghe al divieto di cui al capoverso 1.
 
 ###### Art. 14 Divieto di onorare determinati crediti
 
@@ -277,19 +286,19 @@ D’intesa con gli uffici competenti del DFAE e previa autorizzazione del comita
 - c. persone fisiche, imprese e organizzazioni di cui all’allegato 1;
 - d. persone fisiche, imprese e organizzazioni che operano in nome o per conto del Governo oppure persone, imprese e organizzazioni di cui alle lettere b e c.
 
-###### Art. 15[^42] Divieti concernenti il traffico marittimo[^43]
+###### Art. 15[^43] Divieti concernenti il traffico marittimo[^44]
 
-<sup>1</sup> È vietato stipulare con la Repubblica popolare democratica di Corea contratti di noleggio o di leasing per navi iscritte nel registro svizzero.[^44]
+<sup>1</sup> È vietato stipulare con la Repubblica popolare democratica di Corea contratti di noleggio o di leasing per navi iscritte nel registro svizzero.[^45]
 
-<sup>2</sup> È vietato fornire servizi di assistenza agli equipaggi di navi della Repubblica popolare democratica di Corea o fornire tali servizi nella Repubblica popolare democratica di Corea.[^45]
+<sup>2</sup> È vietato fornire servizi di assistenza agli equipaggi di navi della Repubblica popolare democratica di Corea o fornire tali servizi nella Repubblica popolare democratica di Corea.[^46]
 
 <sup>3</sup> I divieti di cui ai capoversi 1 e 2 valgono anche per le persone fisiche, le imprese e le organizzazioni di cui all’allegato 1, nonché per tutte le altre persone fisiche, imprese e organizzazioni che hanno violato le misure della presente ordinanza o che agiscono in nome o per conto delle suddette persone fisiche, imprese o organizzazioni.
 
-<sup>4</sup> D’intesa con gli uffici competenti del DFAE e in conformità alle decisioni del comitato competente del Consiglio di sicurezza dell’ONU, la SECO può autorizzare deroghe ai divieti di cui ai capoversi 1 e 3.
+<sup>4</sup> D’intesa con gli uffici competenti del DFAE e in conformità alle decisioni del comitato competente del Consiglio di sicurezza delle Nazioni Unite, la SECO può autorizzare deroghe ai divieti di cui ai capoversi 1 e 3.
 
-<sup>5</sup> È vietato registrare navi nella Repubblica popolare democratica di Corea, ottenere l’autorizzazione affinché una nave batta la bandiera della Repubblica popolare democratica di Corea o essere proprietario, assuntore di leasing o gestore di una nave battente bandiera della Repubblica popolare democratica di Corea, noleggiare una simile nave oppure fornire servizi correlati, inclusi servizi assicurativi.[^46]
+<sup>5</sup> È vietato registrare navi nella Repubblica popolare democratica di Corea, ottenere l’autorizzazione affinché una nave batta la bandiera della Repubblica popolare democratica di Corea o essere proprietario, assuntore di leasing o gestore di una nave battente bandiera della Repubblica popolare democratica di Corea, noleggiare una simile nave oppure fornire servizi correlati, inclusi servizi assicurativi.[^47]
 
-<sup>5bis</sup> È vietata qualsiasi attività di trasbordo da una nave a un’altra con navi che battono la bandiera della Repubblica popolare democratica di Corea di beni provenienti dalla Repubblica popolare democratica di Corea o ad essa destinati nonché fornire qualsiasi forma di assistenza a tali attività trasbordo.[^47]
+<sup>5bis</sup> È vietata qualsiasi attività di trasbordo da una nave a un’altra con navi che battono la bandiera della Repubblica popolare democratica di Corea di beni provenienti dalla Repubblica popolare democratica di Corea o ad essa destinati nonché fornire qualsiasi forma di assistenza a tali attività trasbordo.[^48]
 
 <sup>6</sup> è vietato fornire servizi di assicurazione o riassicurazione per navi appartenenti alla Repubblica popolare democratica di Corea o da essa controllate o gestite.
 
@@ -298,11 +307,11 @@ D’intesa con gli uffici competenti del DFAE e previa autorizzazione del comita
 È vietato fornire servizi di assicurazione o riassicurazione per navi se c’è motivo di ritenere che:
 
 - a. a bordo di queste navi ci siano stati beni la cui vendita, fornitura, esportazione o transito viola la presente ordinanza; o
-- b. con queste navi siano state svolte attività vietate secondo la presente ordinanza.[^48]
+- b. con queste navi siano state svolte attività vietate secondo la presente ordinanza.[^49]
 
 <sup>7</sup>
 
-D’intesa con gli uffici competenti del DFAE e in conformità alle decisioni del comitato competente del Consiglio di sicurezza dell’ONU, la SECO può autorizzare deroghe ai divieti di cui ai capoversi 6 e 6<sup>bis</sup> se le attività delle navi servono esclusivamente:[^49]
+D’intesa con gli uffici competenti del DFAE e in conformità alle decisioni del comitato competente del Consiglio di sicurezza delle Nazioni Unite, la SECO può autorizzare deroghe ai divieti di cui ai capoversi 6 e 6<sup>bis</sup> se le attività delle navi servono esclusivamente:[^50]
 
 - a. a soddisfare il fabbisogno vitale e non sono esercitate da persone e imprese della Repubblica popolare democratica di Corea per conseguire entrate; o
 - b. a scopi umanitari.
@@ -312,7 +321,7 @@ D’intesa con gli uffici competenti del DFAE e in conformità alle decisioni de
 Il Consiglio federale può decidere la cancellazione delle navi iscritte nel registro svizzero se c’è motivo di ritenere che:
 
 - a. a bordo di queste navi ci siano stati beni la cui vendita, fornitura, esportazione o transito viola la presente ordinanza; o
-- b. con queste navi siano state svolte attività vietate secondo la presente ordinanza.[^50]
+- b. con queste navi siano state svolte attività vietate secondo la presente ordinanza.[^51]
 
 <sup>9</sup>
 
@@ -322,11 +331,11 @@ Il Consiglio federale può decidere la cancellazione delle navi iscritte nel reg
 - b.
   iscrivere nel registro svizzero navi che sono state cancellate dal registro di un altro Paese perché c’è motivo di ritenere che:
   - 1. a bordo di queste navi ci siano stati beni la cui vendita, fornitura, esportazione o transito violano la presente ordinanza; o
-  - 2. con queste navi siano state svolte attività vietate secondo la presente ordinanza.[^51]
+  - 2. con queste navi siano state svolte attività vietate secondo la presente ordinanza.[^52]
 
-<sup>10</sup> Previa autorizzazione del comitato competente del Consiglio di sicurezza dell’ONU, la SECO può autorizzare deroghe al divieto di cui al capoverso 9.[^52]
+<sup>10</sup> Previa autorizzazione del comitato competente del Consiglio di sicurezza delle Nazioni Unite, la SECO può autorizzare deroghe al divieto di cui al capoverso 9.[^53]
 
-###### Art. 15a[^53] Divieti concernenti il traffico aereo
+###### Art. 15a[^54] Divieti concernenti il traffico aereo
 
 <sup>1</sup> È vietato stipulare con la Repubblica popolare democratica di Corea contratti di noleggio o di leasing per aerei iscritti in registri svizzeri.
 
@@ -334,7 +343,7 @@ Il Consiglio federale può decidere la cancellazione delle navi iscritte nel reg
 
 <sup>3</sup> I divieti di cui ai capoversi 1 e 2 valgono anche per le persone fisiche, le imprese e le organizzazioni di cui all’allegato 1, nonché per tutte le altre persone fisiche, imprese e organizzazioni che hanno violato le misure della presente ordinanza o che agiscono in nome o per conto delle suddette persone fisiche, imprese o organizzazioni.
 
-<sup>4</sup> D’intesa con gli uffici competenti del DFAE e in conformità alle decisioni del comitato competente del Consiglio di sicurezza dell’ONU, la SECO può autorizzare deroghe ai divieti di cui ai capoversi 1 e 3.
+<sup>4</sup> D’intesa con gli uffici competenti del DFAE e in conformità alle decisioni del comitato competente del Consiglio di sicurezza delle Nazioni Unite, la SECO può autorizzare deroghe ai divieti di cui ai capoversi 1 e 3.
 
 <sup>5</sup> I diritti di decollo, atterraggio e sorvolo non vengono concessi se c’è motivo di ritenere che a bordo ci siano beni la cui vendita, fornitura, esportazione o transito violano la presente ordinanza.
 
@@ -344,23 +353,23 @@ Il Consiglio federale può decidere la cancellazione delle navi iscritte nel reg
 
 ###### Art. 16 Controllo ed esecuzione
 
-<sup>1</sup> La SECO sorveglia l’esecuzione dei provvedimenti di cui agli articoli 3–14, 15 capoversi 4, 6 e 7 e 18.[^54]
+<sup>1</sup> La SECO sorveglia l’esecuzione dei provvedimenti di cui agli articoli 3–14, 15 capoversi 4, 6 e 7 e 18.[^55]
 
-<sup>1bis</sup> L’Ufficio federale dell’aviazione civile sorveglia l’esecuzione dei provvedimenti di cui all’articolo 15*a*.[^55]
+<sup>1bis</sup> L’Ufficio federale dell’aviazione civile sorveglia l’esecuzione dei provvedimenti di cui all’articolo 15*a*.[^56]
 
-<sup>1ter</sup> L’Ufficio svizzero della navigazione marittima sorveglia l’esecuzione dei provvedimenti di cui all’articolo 15, per quanto concerne le navi battenti la bandiera della Svizzera.[^56]
+<sup>1ter</sup> L’Ufficio svizzero della navigazione marittima sorveglia l’esecuzione dei provvedimenti di cui all’articolo 15, per quanto concerne le navi battenti la bandiera della Svizzera.[^57]
 
-<sup>2</sup> La SEM sorveglia l’esecuzione dei provvedimenti di cui agli articoli 2, 2*a*e 2*b*.[^57]
+<sup>2</sup> La SEM sorveglia l’esecuzione dei provvedimenti di cui agli articoli 2, 2*a*e 2*b*.[^58]
 
-<sup>3</sup> Il controllo al confine è di competenza dell’Ufficio federale della dogana e della sicurezza dei confini (UDSC)[^58].
+<sup>3</sup> Il controllo al confine è di competenza dell’Ufficio federale della dogana e della sicurezza dei confini (UDSC)[^59].
 
 <sup>4</sup> Su ordine della SECO, le autorità competenti adottano i provvedimenti necessari al blocco delle risorse economiche, quali la menzione nel registro fondiario di un divieto di disporre dei beni oppure il pignoramento o il suggellamento di beni di lusso.
 
 ###### Art. 17 Controlli dell’importazione, dell’esportazione e del transito
 
-<sup>1</sup> L’UDSC controlla materialmente l’importazione, l’esportazione e il transito di beni da e verso la Repubblica popolare democratica di Corea. In caso di dubbi l’UDSC blocca la spedizione e informa la SECO che decide l’iter da seguire. La SECO può ritirare o confiscare i beni.[^59]
+<sup>1</sup> L’UDSC controlla materialmente l’importazione, l’esportazione e il transito di beni da e verso la Repubblica popolare democratica di Corea. In caso di dubbi l’UDSC blocca la spedizione e informa la SECO che decide l’iter da seguire. La SECO può ritirare o confiscare i beni.[^60]
 
-<sup>2</sup> La persona soggetta all’obbligo di dichiarazione ai sensi dell’articolo 26 della legge del 18 marzo 2005[^60] sulle dogane notifica per iscritto alla SECO i beni da esportare verso la Repubblica popolare democratica di Corea almeno cinque giorni lavorativi prima dell’esportazione prevista. Conformemente alle istruzioni della SECO trasmette la spedizione a un ufficio doganale ai fini di una verifica.
+<sup>2</sup> La persona soggetta all’obbligo di dichiarazione ai sensi dell’articolo 26 della legge del 18 marzo 2005[^61] sulle dogane notifica per iscritto alla SECO i beni da esportare verso la Repubblica popolare democratica di Corea almeno cinque giorni lavorativi prima dell’esportazione prevista. Conformemente alle istruzioni della SECO trasmette la spedizione a un ufficio doganale ai fini di una verifica.
 
 <sup>3</sup> Le partite in transito da o verso la Repubblica popolare democratica di Corea devono essere notificate in anticipo analogamente al capoverso 2.
 
@@ -368,15 +377,15 @@ Il Consiglio federale può decidere la cancellazione delle navi iscritte nel reg
 
 <sup>1</sup> Le persone fisiche, le imprese e le organizzazioni che detengono o amministrano averi oppure sono a conoscenza di risorse economiche presumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 9 capoversi 1 e 2 li dichiarano senza indugio alla SECO.
 
-<sup>1bis</sup> Le banche devono segnalare immediatamente alla SECO tutti i conti che amministrano per le rappresentanze diplomatiche e consolari della Repubblica popolare democratica di Corea e per i loro collaboratori.[^61]
+<sup>1bis</sup> Le banche devono segnalare immediatamente alla SECO tutti i conti che amministrano per le rappresentanze diplomatiche e consolari della Repubblica popolare democratica di Corea e per i loro collaboratori.[^62]
 
 <sup>2</sup> Le dichiarazioni devono indicare i nomi dei beneficiari, nonché l’oggetto e il valore degli averi e delle risorse economiche bloccati.
 
 ###### Art. 19 Disposizioni penali
 
-<sup>1</sup> Chiunque viola gli articoli 2–15*a*o 22 capoversi 1–5 è punito conformemente all’articolo 9 LEmb.[^62]
+<sup>1</sup> Chiunque viola gli articoli 2–15*a*o 22 capoversi 1–5 è punito conformemente all’articolo 9 LEmb.[^63]
 
-<sup>2</sup> Chiunque viola gli articoli 17 capoverso 2 o 3, 18 o 22 capoverso 6 è punito conformemente all’articolo 10 LEmb.[^63]
+<sup>2</sup> Chiunque viola gli articoli 17 capoverso 2 o 3, 18 o 22 capoverso 6 è punito conformemente all’articolo 10 LEmb.[^64]
 
 <sup>3</sup> Le violazioni di cui agli articoli 9 e 10 LEmb sono perseguite e giudicate dalla SECO; essa può ordinare sequestri e confische.
 
@@ -384,7 +393,7 @@ Il Consiglio federale può decidere la cancellazione delle navi iscritte nel reg
 
 ###### Art. 20
 
-<sup>1</sup> Le liste delle persone fisiche, imprese e organizzazioni o risorse economiche (allegati 1 e 6) emanate o aggiornate dal Consiglio di sicurezza dell’ONU o dal comitato competente del Consiglio di sicurezza dell’ONU vengono recepite automaticamente.
+<sup>1</sup> Le liste delle persone fisiche, imprese e organizzazioni o risorse economiche (allegati 1 e 6) emanate o aggiornate dal Consiglio di sicurezza delle Nazioni Unite o dal comitato competente del Consiglio di sicurezza delle Nazioni Unite vengono recepite automaticamente.
 
 <sup>2</sup> Le voci secondo gli allegati 1 e 6 non sono pubblicate né nella Raccolta ufficiale delle leggi federali (RU) né nella Raccolta sistematica del diritto federale (RS).
 
@@ -392,7 +401,7 @@ Il Consiglio federale può decidere la cancellazione delle navi iscritte nel reg
 
 ###### Art. 21 Abrogazione di un altro atto normativo
 
-L’ordinanza del 25 ottobre 2006[^64] che istituisce provvedimenti nei confronti della Repubblica popolare democratica di Corea è abrogata.
+L’ordinanza del 25 ottobre 2006[^65] che istituisce provvedimenti nei confronti della Repubblica popolare democratica di Corea è abrogata.
 
 ###### Art. 22 Disposizioni transitorie
 
@@ -400,15 +409,15 @@ L’ordinanza del 25 ottobre 2006[^64] che istituisce provvedimenti nei confront
 
 <sup>2</sup> Le partecipazioni e le relazioni esistenti secondo l’articolo 11 capoverso 2 devono essere interrotte definitivamente entro il 2 giugno 2016.
 
-<sup>3</sup> ...[^65]
+<sup>3</sup> ...[^66]
 
-<sup>4</sup> Le succursali, le filiali e le rappresentanze nonché i conti bancari delle banche svizzere esistenti nella Repubblica popolare democratica di Corea devono essere chiusi entro il 31 marzo 2017.[^66]
+<sup>4</sup> Le succursali, le filiali e le rappresentanze nonché i conti bancari delle banche svizzere esistenti nella Repubblica popolare democratica di Corea devono essere chiusi entro il 31 marzo 2017.[^67]
 
-<sup>5</sup> I conti bancari in soprannumero secondo l’articolo 10*a* capoversi 1 e 2 devono essere chiusi entro il 31 marzo 2017.[^67]
+<sup>5</sup> I conti bancari in soprannumero secondo l’articolo 10*a* capoversi 1 e 2 devono essere chiusi entro il 31 marzo 2017.[^68]
 
-<sup>6</sup> La cessazione delle relazioni commerciali di cui ai capoversi 1–5 deve essere comunicata immediatamente alla SECO.[^68]
+<sup>6</sup> La cessazione delle relazioni commerciali di cui ai capoversi 1–5 deve essere comunicata immediatamente alla SECO.[^69]
 
-###### Art. 22a[^69] Disposizioni transitorie della modifica del 18 ottobre 2017
+###### Art. 22a[^70] Disposizioni transitorie della modifica del 18 ottobre 2017
 
 <sup>1</sup>
 
@@ -421,7 +430,7 @@ Il divieto di cui all’articolo 2*a* capoverso 1 non si applica al rilascio di 
 
 <sup>3</sup> Il divieto di cui all’articolo 7*a*capoverso 2<sup>bis</sup> non si applica ai contratti scritti riguardanti l’importazione di tessuti stipulati prima dell’11 settembre 2017. Tali importazioni possono essere effettuate al più tardi il 10 dicembre 2017.
 
-<sup>4</sup> Le transazioni di cui al capoverso 3 devono essere segnalate immediatamente alla SECO affinché il comitato competente del Consiglio di sicurezza dell’ONU possa essere informato al più tardi il 24 gennaio 2018.
+<sup>4</sup> Le transazioni di cui al capoverso 3 devono essere segnalate immediatamente alla SECO affinché il comitato competente del Consiglio di sicurezza delle Nazioni Unite possa essere informato al più tardi il 24 gennaio 2018.
 
 <sup>5</sup> Le joint venture e le cooperative esistenti di cui all’articolo 8*a* devono essere sciolte entro il 9 gennaio 2018.
 
@@ -437,9 +446,9 @@ Allegato 1
 
 **Nota**
 
-1. Il presente allegato corrisponde alle liste delle persone fisiche, imprese e organizzazioni indicate dal Consiglio di sicurezza dell’ONU o dal comitato competente del Consiglio di sicurezza dell’ONU[^70].
+1. Il presente allegato corrisponde alle liste delle persone fisiche, imprese e organizzazioni indicate dal Consiglio di sicurezza delle Nazioni Unite o dal comitato competente del Consiglio di sicurezza delle Nazioni Unite[^71].
 
-2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions Management) il giorno feriale successivo al comunicato delle Nazioni Unite[^71].
+2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions Management) il giorno feriale successivo al comunicato delle Nazioni Unite[^72].
 
 Allegato 2
 
@@ -447,8 +456,8 @@ Allegato 2
 
 # Materiale d’armamento e beni in relazione con armi di distruzione di massa
 
-- 1. Beni di cui all’allegato 1 dell’ordinanza del 25 febbraio 1998[^72] sul materiale bellico;
-- 2. beni di cui all’allegato 2 parte 1 dell’ordinanza del 3 giugno 2016[^73] sul controllo dei beni a duplice impiego (OBDI);
+- 1. Beni di cui all’allegato 1 dell’ordinanza del 25 febbraio 1998[^73] sul materiale bellico;
+- 2. beni di cui all’allegato 2 parte 1 dell’ordinanza del 3 giugno 2016[^74] sul controllo dei beni a duplice impiego (OBDI);
 - 3. beni di cui all’allegato 2 parte 2 OBDI;
 - 4. beni di cui all’allegato 3 OBDI;
 - 5. tutti i beni rimanenti non compresi nei numeri 1 e 4 che possono essere impiegati nell’ambito di attività militari, come materiale bellico o beni militari speciali;
@@ -480,8 +489,6 @@ Allegato 2a
 | 16. 88 | Navigazione aerea o spaziale |
 | 17. 89 | Navigazione marittima o fluviale |
 
-- [tab]
-
 Allegato 3
 
 (art. 6 cpv. 1)
@@ -493,8 +500,6 @@ Allegato 3
 | 1. 2710.1211 | Carburante per aeromobili, compresa la benzina avio |
 | 2. 2710.1911 | Petrolio per aeromobili (cherosene) destinato a essere utilizzato come carburante:– Jet A– Jet A-1– Jet B |
 | 3. 2825.1000 | Idrazina come carburante per missili |
-
-- [tab]
 
 Allegato 4
 
@@ -564,9 +569,9 @@ Allegato 6
 
 ## Nota
 
-1. Il presente allegato corrisponde alla lista delle navi designate dal Consiglio di sicurezza dell’ONU o dal comitato competente del Consiglio di sicurezza dell’ONU[^74].
+1. Il presente allegato corrisponde alla lista delle navi designate Consiglio di sicurezza delle Nazioni Unite o dal comitato competente del Consiglio di sicurezza delle Nazioni Unite[^75].
 
-2. In generale, la SECO inserisce la lista nella banca dati SESAM (SECO Sanctions Management) il giorno feriale successivo al comunicato delle Nazioni Unite[^75].
+2. In generale, la SECO inserisce la lista nella banca dati SESAM (SECO Sanctions Management) il giorno feriale successivo al comunicato delle Nazioni Unite[^76].
 
 Allegato 7
 
@@ -596,10 +601,10 @@ Allegato 8
 | 3. 89 | Navigazione marittima o fluviale |
 
 [^1]: RS 946.231
-[^2]: I testi delle risoluzioni del Consiglio di sicurezza dell’ONU possono essere consultati sul sito www.un.org/fr/sc/ > Organes subsidiaires > Sanctions > Comité des sanctions 1718 > Résolutions.
-[^3]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
+[^2]: Le risoluzioni sono consultabili in francese e inglese all’indirizzo www.un.org/securitycouncil/fr > Sanctions > Comité des sanctions > Résolutions.
+[^3]: Nuovo testo giusta il n. I 6 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
 [^4]: Correzione del 25 ago. 2020 (RU 2020 3607).
-[^5]: Nuova espr. giusta il n. I dell’O del 18 ott. 2017, in vigore dalle ore 18.00 dal 18 ott. 2017 (RU 2017 5249). Di detta mod. é tenuto conto in tutto il presente testo.
+[^5]: Nova espr. giusta il n. I 6 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236). Di detta mod. é tenuto conto in tutto il presente testo.
 [^6]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dalle ore 18.00 dal 18 ott. 2017 (RU 2017 5249).
 [^7]: Introdotto dal n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
 [^8]: Nuovo testo giusta il n. I dell’O del 22 feb. 2017, in vigore dalle ore 18.00 del 22 feb. 2017 (RU 2017 653).
@@ -613,60 +618,61 @@ Allegato 8
 [^16]: Nuovo testo giusta il n. I dell’O del 22 feb. 2017, in vigore dal 22 feb. 2017 (RU 2017 653).
 [^17]: Nuovo testo giusta il n. I dell’O del 22 feb. 2017, in vigore dalle ore 18.00 del 22 feb. 2017 (RU 2017 653).
 [^18]: Introdotto dal n. I dell’O del 22 feb. 2017 (RU 2017 653). Abrogato dal n. I dell’O del 18 ott. 2017, con effetto dalle ore 18.00 dal 18 ott. 2017 (RU 2017 5249).
-[^19]: Introdotto dal n. I dell’O del 22 feb. 2017 (RU 2017 653). Abrogato dal n. I dell’O del 18 ott. 2017, con effetto dalle ore 18.00 dal 18 ott. 2017 (RU 2017 5249).
-[^20]: Abrogato dal n. I dell’O del 18 ott. 2017, con effetto dalle ore 18.00 dal 18 ott. 2017 (RU 2017 5249).
-[^21]: Introdotta dal n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
-[^22]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dalle ore 18.00 dal 18 ott. 2017 (RU 2017 5249).
-[^23]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
-[^24]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dalle ore 18.00 dal 18 ott. 2017 (RU 2017 5249).
+[^19]: Abrogato dal n. I dell’O del 18 ott. 2017, con effetto dalle ore 18.00 dal 18 ott. 2017 (RU 2017 5249).
+[^20]: Introdotta dal n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
+[^21]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dalle ore 18.00 dal 18 ott. 2017 (RU 2017 5249).
+[^22]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
+[^23]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dalle ore 18.00 dal 18 ott. 2017 (RU 2017 5249).
+[^24]: Introdotto dal n. I dell’O del 18 ott. 2017 (RU 2017 5249). Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
 [^25]: Introdotto dal n. I dell’O del 18 ott. 2017 (RU 2017 5249). Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
-[^26]: Introdotto dal n. I dell’O del 18 ott. 2017 (RU 2017 5249). Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
-[^27]: Introdotto dal n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
-[^28]: Introdotto dal n. I dell’O del 22 feb. 2017, in vigore dalle ore 18.00 del 22 feb. 2017 (RU 2017 653).
-[^29]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
-[^30]: Abrogato dal n. I dell’O del 25 apr. 2018, con effetto dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
-[^31]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dalle ore 18.00 dal 18 ott. 2017 (RU 2017 5249).
-[^32]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017 (RU 2017 5249). Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
-[^33]: Introdotto dal n. I dell’O del 18 ott. 2017 (RU 2017 5249). Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
-[^34]: Introdotto dal n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
-[^35]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dalle ore 18.00 dal 18 ott. 2017 (RU 2017 5249).
-[^36]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dalle ore 18.00 dal 18 ott. 2017 (RU 2017 5249).
-[^37]: Nuovo testo giusta il n. I dell’O del 22 feb. 2017, in vigore dalle ore 18.00 del 22 feb. 2017 (RU 2017 653).
-[^38]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dalle ore 18.00 dal 18 ott. 2017 (RU 2017 5249).
-[^39]: Introdotto dal n. I dell’O del 22 feb. 2017, in vigore dalle ore 18.00 del 22 feb. 2017 (RU 2017 653).
-[^40]: Nuovo testo giusta il n. I dell’O del 22 feb. 2017, in vigore dalle ore 18.00 del 22 feb. 2017 (RU 2017 653).
+[^26]: Introdotto dal n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
+[^27]: Introdotto dal n. I dell’O del 22 feb. 2017, in vigore dalle ore 18.00 del 22 feb. 2017 (RU 2017 653).
+[^28]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
+[^29]: Abrogato dal n. I dell’O del 25 apr. 2018, con effetto dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
+[^30]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dalle ore 18.00 dal 18 ott. 2017 (RU 2017 5249).
+[^31]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017 (RU 2017 5249). Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
+[^32]: Introdotto dal n. I dell’O del 18 ott. 2017 (RU 2017 5249). Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
+[^33]: Introdotto dal n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
+[^34]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dalle ore 18.00 dal 18 ott. 2017 (RU 2017 5249).
+[^35]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dalle ore 18.00 dal 18 ott. 2017 (RU 2017 5249).
+[^36]: Nuovo testo giusta il n. I 6 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
+[^37]: Nuovo testo giusta il n. I 6 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
+[^38]: Introdotto dal n. I dell’O del 18 ott. 2017 (RU 2017 5249). Nuovo testo giusta il n. I 6 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
+[^39]: Introdotto dal n. I 6 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
+[^40]: Introdotto dal n. I dell’O del 22 feb. 2017, in vigore dalle ore 18.00 del 22 feb. 2017 (RU 2017 653).
 [^41]: Nuovo testo giusta il n. I dell’O del 22 feb. 2017, in vigore dalle ore 18.00 del 22 feb. 2017 (RU 2017 653).
 [^42]: Nuovo testo giusta il n. I dell’O del 22 feb. 2017, in vigore dalle ore 18.00 del 22 feb. 2017 (RU 2017 653).
-[^43]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
+[^43]: Nuovo testo giusta il n. I dell’O del 22 feb. 2017, in vigore dalle ore 18.00 del 22 feb. 2017 (RU 2017 653).
 [^44]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
 [^45]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
-[^46]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dalle ore 18.00 dal 18 ott. 2017 (RU 2017 5249).
-[^47]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dalle ore 18.00 dal 18 ott. 2017 (RU 2017 5249).
-[^48]: Introdotto dal n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
-[^49]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
+[^46]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
+[^47]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dalle ore 18.00 dal 18 ott. 2017 (RU 2017 5249).
+[^48]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dalle ore 18.00 dal 18 ott. 2017 (RU 2017 5249).
+[^49]: Introdotto dal n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
 [^50]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
 [^51]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
-[^52]: Introdotto dal n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
+[^52]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
 [^53]: Introdotto dal n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
-[^54]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dalle ore 18.00 dal 18 ott. 2017 (RU 2017 5249).
-[^55]: Introdotto dal n. I dell’O del 22 feb. 2017 (RU 2017 653). Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
+[^54]: Introdotto dal n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
+[^55]: Nuovo testo giusta il n. I dell’O del 18 ott. 2017, in vigore dalle ore 18.00 dal 18 ott. 2017 (RU 2017 5249).
 [^56]: Introdotto dal n. I dell’O del 22 feb. 2017 (RU 2017 653). Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
-[^57]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
-[^58]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
-[^59]: Nuovo testo giusta il n. I dell’O del 22 feb. 2017, in vigore dalle ore 18.00 del 22 feb. 2017 (RU 2017 653).
-[^60]: RS 631.0
-[^61]: Introdotto dal n. I dell’O del 22 feb. 2017, in vigore dalle ore 18.00 del 22 feb. 2017 (RU 2017 653).
-[^62]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
-[^63]: Nuovo testo giusta il n. I dell’O del 22 feb. 2017, in vigore dalle ore 18.00 del 22 feb. 2017 (RU 2017 653).
-[^64]: [RU 2006 4237; 2009 3179; 2013 255 n. I 11, 2357; 2015 3119; 2016 671 n. I 9]
-[^65]: Abrogato dal n. I dell’O del 22 feb. 2017, con effetto dalle ore 18.00 del 22 feb. 2017 (RU 2017 653).
-[^66]: Nuovo testo giusta il n. I dell’O del 22 feb. 2017, in vigore dalle ore 18.00 del 22 feb. 2017 (RU 2017 653).
-[^67]: Introdotto dal n. I dell’O del 22 feb. 2017, in vigore dalle ore 18.00 del 22 feb. 2017 (RU 2017 653).
+[^57]: Introdotto dal n. I dell’O del 22 feb. 2017 (RU 2017 653). Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
+[^58]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
+[^59]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589). Di detta mod. è tenuto conto in tutto il presente testo.
+[^60]: Nuovo testo giusta il n. I dell’O del 22 feb. 2017, in vigore dalle ore 18.00 del 22 feb. 2017 (RU 2017 653).
+[^61]: RS 631.0
+[^62]: Introdotto dal n. I dell’O del 22 feb. 2017, in vigore dalle ore 18.00 del 22 feb. 2017 (RU 2017 653).
+[^63]: Nuovo testo giusta il n. I dell’O del 25 apr. 2018, in vigore dalle ore 18.00 del 25 apr. 2018 (RU 2018 1661).
+[^64]: Nuovo testo giusta il n. I dell’O del 22 feb. 2017, in vigore dalle ore 18.00 del 22 feb. 2017 (RU 2017 653).
+[^65]: [RU 2006 4237; 2009 3179; 2013 255 n. I 11, 2357; 2015 3119; 2016 671 n. I 9]
+[^66]: Abrogato dal n. I dell’O del 22 feb. 2017, con effetto dalle ore 18.00 del 22 feb. 2017 (RU 2017 653).
+[^67]: Nuovo testo giusta il n. I dell’O del 22 feb. 2017, in vigore dalle ore 18.00 del 22 feb. 2017 (RU 2017 653).
 [^68]: Introdotto dal n. I dell’O del 22 feb. 2017, in vigore dalle ore 18.00 del 22 feb. 2017 (RU 2017 653).
-[^69]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dalle ore 18.00 dal 18 ott. 2017 (RU 2017 5249).
-[^70]: La lista è consultabile sul sito www.un.org/en/sc/ > Subsidiary Organs > Sanctions > 1718 Sanctions Committee (DPRK) > Sanctions List Materials.
-[^71]: La banca dati SESAM è liberamente accessibile sul sito www.seco.admin.ch > Politica esterna & Cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi. La versione cartacea della lista può essere ordinata presso la SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.
-[^72]: RS 514.511
-[^73]: RS 946.202.1
-[^74]: La lista delle navi designate può essere consultata sul sito: www.un.org/fr/sc/ > Organes subsidiaires > Sanctions > Comités des sanctions 1718 > Matériaux relatifs à la liste de sanctions.
-[^75]: La banca dati SESAM è liberamente accessibile sul sito www.seco.admin.ch > Politica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi. È possibile ordinare la lista in formato cartaceo rivolgendosi a: SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.
+[^69]: Introdotto dal n. I dell’O del 22 feb. 2017, in vigore dalle ore 18.00 del 22 feb. 2017 (RU 2017 653).
+[^70]: Introdotto dal n. I dell’O del 18 ott. 2017, in vigore dalle ore 18.00 dal 18 ott. 2017 (RU 2017 5249).
+[^71]: La lista è consultabile sul sito www.un.org/en/sc/ > Subsidiary Organs > Sanctions > 1718 Sanctions Committee (DPRK) > Sanctions List Materials.
+[^72]: La banca dati SESAM è liberamente accessibile sul sito www.seco.admin.ch > Politica esterna & Cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi. La versione cartacea della lista può essere ordinata presso la SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.
+[^73]: RS 514.511
+[^74]: RS 946.202.1
+[^75]: La lista delle navi designate può essere consultata sul sito: www.un.org/fr/sc/ > Organes subsidiaires > Sanctions > Comités des sanctions 1718 > Matériaux relatifs à la liste de sanctions.
+[^76]: La banca dati SESAM è liberamente accessibile sul sito www.seco.admin.ch > Politica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi. È possibile ordinare la lista in formato cartaceo rivolgendosi a: SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.

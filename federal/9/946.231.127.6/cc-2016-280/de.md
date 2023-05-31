@@ -4,8 +4,8 @@ sr: "946.231.127.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/280"
 title: "Verordnung vom 18. Mai 2016 über Massnahmen gegenüber der Demokratischen Volksrepublik Korea"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/280/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2016-280-20220101-de-xml-3.xml"
+version: "2023-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/280/20230601/de/xml/fedlex-data-admin-ch-eli-cc-2016-280-20230601-de-xml-8.xml"
 format: "akn"
 ---
 
@@ -13,11 +13,11 @@ format: "akn"
 
 Verordnung <br>über Massnahmen gegenüber der Demokratischen Volksrepublik Korea
 
-vom 18. Mai 2016 (Stand am 1. Januar 2022)
+vom 18. Mai 2016 (Stand am 1. Juni 2023)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf Artikel 2 des Embargogesetzes vom 22. März 2002[^1] (EmbG), <br>in Ausführung der Resolutionen 1718 (2006), 1874 (2009), 2087 (2013), 2094 (2013), 2270 (2016), 2321 (2016), 2371 (2017), 2375 (2017) und 2397 (2017)[^2] <br>des Sicherheitsrats der Vereinten Nationen (UNO-Sicherheitsrat),[^3]
+gestützt auf Artikel 2 des Embargogesetzes vom 22. März 2002[^1] (EmbG), <br>in Ausführung der Resolutionen 1718 (2006), 1874 (2009), 2087 (2013), 2094 (2013), 2270 (2016), 2321 (2016), 2371 (2017), 2375 (2017), 2397 (2017) und 2664 (2022)[^2] des Sicherheitsrats der Vereinten Nationen,[^3]
 
 verordnet:
 
@@ -42,35 +42,35 @@ Die Einreise in und die Durchreise durch die Schweiz ist folgenden Personen verb
 
 - a. natürlichen Personen nach Anhang 1;
 - b. Personen, die im Namen oder auf Anweisung von natürlichen Personen, Unternehmen oder Organisationen nach Anhang 1 handeln;
-- c. Personen, die gegen diese Verordnung oder die massgeblichen Resolutionen des UNO-Sicherheitsrats verstossen oder Beihilfe zur Umgehung leisten.
+- c. Personen, die gegen diese Verordnung oder die massgeblichen Resolutionen des Sicherheitsrats der Vereinten Nationen[^5] verstossen oder Beihilfe zur Umgehung leisten.
 
-<sup>2</sup> Das Staatssekretariat für Migration (SEM) kann in Übereinstimmung mit den Beschlüssen des zuständigen Komitees des UNO-Sicherheitsrats oder zur Wahrung schweizerischer Interessen Ausnahmen vom Verbot nach Absatz 1 bewilligen.
+<sup>2</sup> Das Staatssekretariat für Migration (SEM) kann in Übereinstimmung mit den Beschlüssen des zuständigen Komitees des Sicherheitsrats der Vereinten Nationen oder zur Wahrung schweizerischer Interessen Ausnahmen vom Verbot nach Absatz 1 bewilligen.
 
-###### Art. 2a[^5] Verbot der Erteilung von Arbeitsbewilligungen
+###### Art. 2a[^6] Verbot der Erteilung von Arbeitsbewilligungen
 
 <sup>1</sup> Die Erteilung von Arbeitsbewilligungen an Staatsangehörige der Demokratischen Volksrepublik Korea ist verboten.
 
 <sup>2</sup>
 
-Das SEM kann nach vorhergehender Genehmigung durch das zuständige Komitee des UNO-Sicherheitsrats Ausnahmen vom Verbot nach Absatz 1 bewilligen, wenn diese erforderlich sind für:
+Das SEM kann nach vorhergehender Genehmigung durch das zuständige Komitee des Sicherheitsrats der Vereinten Nationen Ausnahmen vom Verbot nach Absatz 1 bewilligen, wenn diese erforderlich sind für:
 
 - a. die Erbringung humanitärer Hilfe;
 - b. die Entnuklearisierung; oder
-- c. andere mit dieser Verordnung oder mit den massgeblichen Resolutionen des UNO-Sicherheitsrats vereinbare Zwecke.
+- c. andere mit dieser Verordnung oder mit den massgeblichen Resolutionen des Sicherheitsrats der Vereinten Nationen vereinbare Zwecke.
 
-###### Art. 2b[^6] Widerruf ausländerrechtlicher Bewilligungen
+###### Art. 2b[^7] Widerruf ausländerrechtlicher Bewilligungen
 
 <sup>1</sup> Die zuständigen Behörden widerrufen unverzüglich die ausländerrechtlichen Bewilligungen erwerbstätiger Staatsangehöriger der Demokratischen Volksrepublik Korea.
 
-- [tab] <sup>2</sup> Das SEM kann nach Rücksprache mit den zuständigen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten (EDA) und des Staatssekretariats für Wirtschaft (SECO) Ausnahmen von der Pflicht nach Absatz 1 bewilligen, wenn der Entzug der ausländerrechtlichen Bewilligung mit nationalem Recht oder Völkerrecht unvereinbar ist.
+<sup>2</sup> Das SEM kann nach Rücksprache mit den zuständigen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten (EDA) und des Staatssekretariats für Wirtschaft (SECO) Ausnahmen von der Pflicht nach Absatz 1 bewilligen, wenn der Entzug der ausländerrechtlichen Bewilligung mit nationalem Recht oder Völkerrecht unvereinbar ist.
 
-###### Art. 3[^7] Verbot betreffend bestimmte Studiengänge
+###### Art. 3[^8] Verbot betreffend bestimmte Studiengänge
 
 <sup>1</sup> Staatsangehörigen der Demokratischen Volksrepublik Korea ist es verboten, Studiengänge in höherer Physik, fortgeschrittener Computersimulation, damit zusammenhängenden Computerwissenschaften, raumbezogener Navigation, Kerntechnik, Luft- und Raumfahrttechnik und damit zusammenhängenden Disziplinen, höherer Materialwissenschaft, Chemietechnik, Maschinenbau, Elektrotechnik und Industrietechnik an universitären Hochschulen und Fachhochschulen in der Schweiz zu besuchen. Das Verbot gilt nicht für Studien bis und mit Bachelorabschluss.
 
 <sup>2</sup> Jede wissenschaftliche und technische Zusammenarbeit mit Personen oder Gruppen, die von der Demokratischen Volksrepublik Korea offiziell gefördert werden oder die die Demokratische Volksrepublik Korea vertreten, wird suspendiert; ausgenommen ist die Zusammenarbeit im medizinischen Bereich.
 
-- [tab] <sup>3</sup> Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA und in Übereinstimmung mit den Beschlüssen des zuständigen Komitees des UNO-Sicherheitsrats Ausnahmen von der Suspendierung nach Absatz 2 bewilligen, wenn die Zusammenarbeit nicht zu den Nuklear- oder Raketenprogrammen der Demokratischen Volksrepublik Korea beiträgt.[^8]
+<sup>3</sup> Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA und in Übereinstimmung mit den Beschlüssen des zuständigen Komitees des Sicherheitsrats der Vereinten Nationen Ausnahmen von der Suspendierung nach Absatz 2 bewilligen, wenn die Zusammenarbeit nicht zu den Nuklear- oder Raketenprogrammen der Demokratischen Volksrepublik Korea beiträgt.[^9]
 
 ###### Art. 4 Verbot betreffend Bildungsdienstleistungen
 
@@ -83,21 +83,21 @@ Die militärische, paramilitärische und polizeiliche Ausbildung von Ausbilderin
 Der Verkauf, die Lieferung, die Ausfuhr, die Durchfuhr und der Transport folgender Güter nach der Demokratischen Volksrepublik Korea sind verboten:
 
 - a. Güter nach Anhang 2, einschliesslich Technologie und Software;
-- b. Güter, die unmittelbar zur Stärkung der operativen Fähigkeiten der Streitkräfte der Demokratischen Volksrepublik Korea dienen, ausgenommen Medikamente, Nahrungsmittel und Güter, die ausschliesslich humanitären Zwecken oder der Existenzsicherung dienen, sofern das zuständige Komitee des UNO-Sicherheitsrats vorgängig informiert wurde.[^9]
+- b. Güter, die unmittelbar zur Stärkung der operativen Fähigkeiten der Streitkräfte der Demokratischen Volksrepublik Korea dienen, ausgenommen Medikamente, Nahrungsmittel und Güter, die ausschliesslich humanitären Zwecken oder der Existenzsicherung dienen, sofern das zuständige Komitee des Sicherheitsrats der Vereinten Nationen vorgängig informiert wurde.[^10]
 
 <sup>2</sup> Die Beschaffung, der Kauf, die Einfuhr, die Durchfuhr und der Transport von Gütern nach Absatz 1 aus der Demokratischen Volksrepublik Korea sind verboten.
 
 <sup>3</sup> Das Erbringen und Inanspruchnehmen von Dienstleistungen aller Art, einschliesslich Finanzdienstleistungen, Vermittlungsdiensten, technischer Ausbildung und Beratung, sowie die Zurverfügungstellung und Entgegennahme von Geldern im Zusammenhang mit dem Verkauf, der Lieferung, der Ein-, Aus- und Durchfuhr, dem Transport, der Beschaffung, dem Kauf, der Herstellung, dem Unterhalt und der Verwendung von Gütern nach Absatz 1 sind verboten.
 
-<sup>4</sup> Vorbehalten bleiben die Bestimmungen des Güterkontrollgesetzes vom 13. Dezember 1996[^10] und des Kriegsmaterialgesetzes vom 13. Dezember 1996[^11].
+<sup>4</sup> Vorbehalten bleiben die Bestimmungen des Güterkontrollgesetzes vom 13. Dezember 1996[^11] und des Kriegsmaterialgesetzes vom 13. Dezember 1996[^12].
 
-###### Art. 5a[^12] Verbote betreffend Industriemaschinen, Metalle und Beförderungsmittel
+###### Art. 5a[^13] Verbote betreffend Industriemaschinen, Metalle und Beförderungsmittel
 
-<sup>1</sup> Der Verkauf, die Lieferung, die Ausfuhr, die Durchfuhr und der Transport von Industriemaschinen, Metallen und Beförderungsmitteln nach Anhang 2*a* nach der Demokratischen Volksrepublik Korea sind verboten.[^13]
+<sup>1</sup> Der Verkauf, die Lieferung, die Ausfuhr, die Durchfuhr und der Transport von Industriemaschinen, Metallen und Beförderungsmitteln nach Anhang 2*a* nach der Demokratischen Volksrepublik Korea sind verboten.[^14]
 
 <sup>2</sup> Das Verbot nach Absatz 1 gilt nicht für die Lieferung von Ersatzteilen für kommerzielle zivile Passagierflugzeuge der Demokratischen Volksrepublik Korea.
 
-<sup>3</sup> Das SECO kann nach vorhergehender Genehmigung durch das zuständige Komitee des UNO-Sicherheitsrats Ausnahmen vom Verbot nach Absatz 1 bewilligen.[^14]
+<sup>3</sup> Das SECO kann nach vorhergehender Genehmigung durch das zuständige Komitee des Sicherheitsrats der Vereinten Nationen Ausnahmen vom Verbot nach Absatz 1 bewilligen.[^15]
 
 ###### Art. 6 Verbote betreffend Flugkraftstoffe
 
@@ -110,7 +110,7 @@ Das Verbot nach Absatz 1 gilt nicht für:
 - a. Lieferungen zu nachgewiesenen humanitären Zwecken;
 - b. den Verkauf und die Lieferung für zivile Passagierflugzeuge ausserhalb der Demokratischen Volksrepublik Korea zum ausschliesslichen Verbrauch während des Flugs in die Demokratische Volksrepublik Korea und des Rückflugs.
 
-<sup>3</sup> Das SECO kann für Lieferungen zu nachgewiesenen humanitären Zwecken nach vorhergehender Genehmigung durch das zuständige Komitee des UNO-Sicherheitsrats Ausnahmen bewilligen.[^15]
+<sup>3</sup> Das SECO kann für Lieferungen zu nachgewiesenen humanitären Zwecken nach vorhergehender Genehmigung durch das zuständige Komitee des Sicherheitsrats der Vereinten Nationen Ausnahmen bewilligen.[^16]
 
 ###### Art. 7 Verbote betreffend Rohstoffe
 
@@ -121,11 +121,11 @@ Das Verbot nach Absatz 1 gilt nicht für:
 Das Verbot nach Absatz 1 gilt nicht für Kohle mit Ursprung ausserhalb der Demokratischen Volksrepublik Korea, wenn:
 
 - a. die Ware ausschliesslich zur Ausfuhr aus dem Hafen von Rason durch die Demokratische Volksrepublik Korea befördert wurde; und
-- b. die Transaktion nicht mit der Erzielung von Einnahmen für die Nuklear- oder Raketenprogramme der Demokratischen Volksrepublik Korea oder mit anderen nach dieser Verordnung verbotenen Aktivitäten verbunden ist.[^16]
+- b. die Transaktion nicht mit der Erzielung von Einnahmen für die Nuklear- oder Raketenprogramme der Demokratischen Volksrepublik Korea oder mit anderen nach dieser Verordnung verbotenen Aktivitäten verbunden ist.[^17]
 
-<sup>2bis</sup> und <sup>2ter</sup> …[^17]
+<sup>2bis</sup> und <sup>2ter</sup> …[^18]
 
-<sup>3</sup> …[^18]
+<sup>3</sup> …[^19]
 
 <sup>4</sup>
 
@@ -133,40 +133,44 @@ Verboten sind der Verkauf, die Lieferung, die Ausfuhr, die Durchfuhr und der Tra
 
 - a. Kondensate und Erdgaskondensate nach Anhang 4 Ziffer 13;
 - b. Erdölfertigprodukte nach Anhang 4 Ziffer 14;
-- c.[^19] Rohöl nach Anhang 4 Ziffer 15.[^20]
-- [tab] <sup>5</sup> Das Verbot nach Absatz 4 Buchstabe b gilt nicht, wenn:
-- a.[^21] die von der Demokratischen Volksrepublik Korea getätigten Einfuhren den Umfang von 500 000 Fässern pro Kalenderjahr nicht überschreiten;
+- c.[^20] Rohöl nach Anhang 4 Ziffer 15.[^21]
+
+<sup>5</sup>
+
+Das Verbot nach Absatz 4 Buchstabe b gilt nicht, wenn:
+
+- a.[^22] die von der Demokratischen Volksrepublik Korea getätigten Einfuhren den Umfang von 500 000 Fässern pro Kalenderjahr nicht überschreiten;
 - b. an der Transaktion keine natürlichen Personen, Unternehmen und Organisationen mit einem Bezug zu den Nuklear- oder Raketenprogrammen der Demokratischen Volksrepublik Korea oder zu anderen nach dieser Verordnung verbotenen Aktivitäten beteiligt sind, einschliesslich der Personen, Unternehmen und Organisationen nach Artikel 9 Absatz 1; und
-- c. die Transaktion ausschliesslich der Existenzsicherung dient und nicht mit der Erzielung von Einnahmen für die Nuklear- oder Raketenprogramme der Demokratischen Volksrepublik Korea oder für andere nach dieser Verordnung verbotene Aktivitäten verbunden ist.[^22]
+- c. die Transaktion ausschliesslich der Existenzsicherung dient und nicht mit der Erzielung von Einnahmen für die Nuklear- oder Raketenprogramme der Demokratischen Volksrepublik Korea oder für andere nach dieser Verordnung verbotene Aktivitäten verbunden ist.[^23]
 
 <sup>6</sup>
 
 Das Verbot nach Absatz 4 Buchstabe c gilt nicht, wenn:
 
 - a. die von der Demokratischen Volksrepublik Korea getätigten Einfuhren den Umfang von 4 Millionen Fässern oder 525 000 Tonnen in einem Zeitraum von 12 Monaten, jeweils beginnend am 23. Dezember, nicht überschreiten; und
-- b. die Transaktion ausschliesslich der Existenzsicherung dient und nicht mit den Nuklear- oder Raketenprogrammen der Demokratischen Volksrepublik Korea oder mit anderen nach dieser Verordnung verbotenen Aktivitäten verbunden ist.[^23]
+- b. die Transaktion ausschliesslich der Existenzsicherung dient und nicht mit den Nuklear- oder Raketenprogrammen der Demokratischen Volksrepublik Korea oder mit anderen nach dieser Verordnung verbotenen Aktivitäten verbunden ist.[^24]
 
-<sup>7</sup> Geplante Transaktionen nach den Absätzen 2 und 5 müssen dem SECO vorgängig gemeldet werden. Das SECO informiert das zuständige Komitee des UNO-Sicherheitsrats.[^24]
+<sup>7</sup> Geplante Transaktionen nach den Absätzen 2 und 5 müssen dem SECO vorgängig gemeldet werden. Das SECO informiert das zuständige Komitee des Sicherheitsrats der Vereinten Nationen.[^25]
 
-<sup>8</sup> Das SECO kann nach vorhergehender Genehmigung durch das zuständige Komitee des UNO-Sicherheitsrats geplante Transaktionen nach Absatz 6 bewilligen.[^25]
+<sup>8</sup> Das SECO kann nach vorhergehender Genehmigung durch das zuständige Komitee des Sicherheitsrats der Vereinten Nationen geplante Transaktionen nach Absatz 6 bewilligen.[^26]
 
-###### Art. 7a[^26] Verbote betreffend Statuen und Textilien[^27]
+###### Art. 7a[^27] Verbote betreffend Statuen und Textilien[^28]
 
 <sup>1</sup> Die Beschaffung, der Kauf, die Einfuhr, die Durchfuhr und der Transport von Statuen aus der Demokratischen Volksrepublik Korea sind verboten.
 
-<sup>2</sup> …[^28]
+<sup>2</sup> …[^29]
 
-<sup>2bis</sup> Die Beschaffung, der Kauf, die Einfuhr, die Durchfuhr und der Transport von Textilien, einschliesslich Stoffe, halbfertige oder fertige Bekleidungsartikel, aus der Demokratischen Volksrepublik Korea sind verboten.[^29]
+<sup>2bis</sup> Die Beschaffung, der Kauf, die Einfuhr, die Durchfuhr und der Transport von Textilien, einschliesslich Stoffe, halbfertige oder fertige Bekleidungsartikel, aus der Demokratischen Volksrepublik Korea sind verboten.[^30]
 
-<sup>3</sup> Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA und nach vorhergehender Genehmigung durch das zuständige Komitee des UNO-Sicherheitsrats Ausnahmen von den Verboten nach den Absätzen 1 und 2<sup>bis</sup> bewilligen.[^30]
+<sup>3</sup> Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA und nach vorhergehender Genehmigung durch das zuständige Komitee des Sicherheitsrats der Vereinten Nationen Ausnahmen von den Verboten nach den Absätzen 1 und 2<sup>bis</sup> bewilligen.[^31]
 
-###### Art. 7b[^31] Verbote betreffend Fisch, Meeresfrüchte, Lebensmittel pflanzlichen Ursprungs und Agrarprodukte
+###### Art. 7b[^32] Verbote betreffend Fisch, Meeresfrüchte, Lebensmittel pflanzlichen Ursprungs und Agrarprodukte
 
 <sup>1</sup> Die Beschaffung, der Kauf, die Einfuhr, die Durchfuhr und der Transport von Fischen und Meeresfrüchten, einschliesslich Schalen- und Weichtieren und anderer wirbelloser Meerestiere jeder Art sowie Lebensmitteln pflanzlichen Ursprungs und Agrarprodukten nach Anhang 7, aus der Demokratischen Volksrepublik Korea sind verboten.
 
 <sup>2</sup> Der Kauf oder die Annahme von Fischereirechten der Demokratischen Volksrepublik Korea sind verboten.
 
-###### Art. 7c[^32] Verbote betreffend Maschinen, elektrische Ausrüstung und Wasserfahrzeuge
+###### Art. 7c[^33] Verbote betreffend Maschinen, elektrische Ausrüstung und Wasserfahrzeuge
 
 Die Beschaffung, der Kauf, die Einfuhr, die Durchfuhr und der Transport von Maschinen, elektrischer Ausrüstung und Wasserfahrzeugen nach Anhang 8 aus der Demokratischen Volksrepublik Korea sind verboten.
 
@@ -174,11 +178,11 @@ Die Beschaffung, der Kauf, die Einfuhr, die Durchfuhr und der Transport von Masc
 
 Der Verkauf, die Lieferung, die Ausfuhr und die Durchfuhr von Luxusgütern nach Anhang 5 nach der Demokratischen Volksrepublik Korea sind verboten.
 
-###### Art. 8a[^33] Verbote betreffend Joint Ventures und Genossenschaften
+###### Art. 8a[^34] Verbote betreffend Joint Ventures und Genossenschaften
 
 <sup>1</sup> Die Aufrechterhaltung, der Betrieb bestehender sowie die Gründung neuer Joint Ventures oder Genossenschaften mit natürlichen Personen, Unternehmen oder Organisationen aus der Demokratischen Volksrepublik Korea sind verboten.
 
-<sup>2</sup> Das SECO kann nach vorhergehender Genehmigung durch das zuständige Komitee des UNO-Sicherheitsrats insbesondere für nichtkommerzielle Infrastrukturprojekte Ausnahmen bewilligen.
+<sup>2</sup> Das SECO kann nach vorhergehender Genehmigung durch das zuständige Komitee des Sicherheitsrats der Vereinten Nationen insbesondere für nichtkommerzielle Infrastrukturprojekte Ausnahmen bewilligen.
 
 ###### Art. 9 Sperrung von Geldern und wirtschaftlichen Ressourcen
 
@@ -203,25 +207,36 @@ Gesperrt sind Gelder und wirtschaftliche Ressourcen, einschliesslich Schiffen na
 
 ###### Art. 10 Verbote betreffend Finanzdienstleistungen und Geldtransfers
 
-<sup>1</sup> Es ist verboten, Finanzdienstleistungen, einschliesslich des Clearings, zu erbringen oder Gelder und wirtschaftliche Ressourcen, einschliesslich Bargeld und Gold, zur Verfügung zu stellen, die einen Bezug haben zu den Nuklear- oder Raketenprogrammen der Demokratischen Volksrepublik Korea oder zu anderen nach dieser Verordnung verbotenen Aktivitäten.[^34]
+<sup>1</sup> Es ist verboten, Finanzdienstleistungen, einschliesslich des Clearings, zu erbringen oder Gelder und wirtschaftliche Ressourcen, einschliesslich Bargeld und Gold, zur Verfügung zu stellen, die einen Bezug haben zu den Nuklear- oder Raketenprogrammen der Demokratischen Volksrepublik Korea oder zu anderen nach dieser Verordnung verbotenen Aktivitäten.[^35]
 
 <sup>2</sup> Es ist verboten, den von der Sperrung nach Artikel 9 betroffenen natürlichen Personen, Unternehmen und Organisationen Gelder zu überweisen oder Gelder und wirtschaftliche Ressourcen sonst wie direkt oder indirekt zur Verfügung zu stellen.
 
-<sup>3</sup>
+<sup>3</sup> Die Verbote nach den Absätzen 1 und 2 gelten nicht für Finanztransaktionen mit der Aussenhandelsbank oder der Nationalen Versicherungsgesellschaft der Demokratischen Volksrepublik Korea, die für den Betrieb diplomatischer oder konsularischer Vertretungen in der Demokratischen Volksrepublik Korea notwendig sind oder in Abstimmung mit den Vereinten Nationen humanitären Zwecken dienen.[^36]
 
-Das SECO kann Zahlungen aus gesperrten Konten, Übertragungen gesperrter Vermögenswerte sowie die Freigabe gesperrter wirtschaftlicher Ressourcen ausnahmsweise bewilligen zur:
+<sup>4</sup>
+
+Das Verbot nach Absatz 2 gilt nicht für die Erbringung humanitärer Hilfe und für die Unterstützung anderer Tätigkeiten zur Deckung menschlicher Grundbedürfnisse durch:
+
+- a. die Vereinten Nationen, einschliesslich ihrer Programme, Fonds und sonstiger Einrichtungen und Stellen, sowie ihre Sonderorganisationen und verwandte Organisationen;
+- b. internationale Organisationen;
+- c. humanitäre Organisationen mit Beobachterstatus in der Generalversammlung der Vereinten Nationen und Mitglieder dieser Organisationen;
+- d. bilateral oder multilateral finanzierte nichtstaatliche Organisationen, die sich an den Plänen der Vereinten Nationen für humanitäre Hilfe, an den Plänen für Flüchtlingshilfemassnahmen, an anderen Appellen der Vereinten Nationen oder an vom Amt der Vereinten Nationen für die Koordinierung humanitärer Angelegenheiten (OCHA) koordinierten humanitären Strukturen beteiligen;
+- e. die Beschäftigten, Beitragsempfängerinnen und -empfänger, Tochtergesellschaften oder Durchführungspartner der in den Buchstaben a−d genannten Organisationen, soweit sie in dieser Eigenschaft handeln;
+- f. alle weiteren vom zuständigen Komitee des Sicherheitsrats der Vereinten Nationen bestimmten Akteure.[^37]
+
+<sup>5</sup>
+
+Das SECO kann Zahlungen aus gesperrten Konten, Übertragungen gesperrter Vermögenswerte und die Freigabe gesperrter wirtschaftlicher Ressourcen ausnahmsweise bewilligen zur:
 
 - a. Vermeidung von Härtefällen;
 - b. Erfüllung bestehender Verträge;
 - c. Erfüllung von Forderungen, die Gegenstand einer bestehenden Entscheidung eines Gerichts, einer Verwaltungsstelle oder eines Schiedsgerichts sind;
 - d. Bereitstellung humanitärer Hilfe;
-- e. Entnuklearisierung.
+- e. Entnuklearisierung.[^38]
 
-<sup>4</sup> Es bewilligt Ausnahmen nach Absatz 3 nach Rücksprache mit den zuständigen Stellen des EDA und des Eidgenössischen Finanzdepartements in Übereinstimmung mit den massgeblichen Resolutionen des UNO-Sicherheitsrats und, falls anwendbar, nach vorhergehender Genehmigung durch das zuständige Komitee des UNO-Sicherheitsrats.[^35]
+<sup>6</sup> Es bewilligt Ausnahmen nach Absatz 5 nach Rücksprache mit den zuständigen Stellen des EDA und des Eidgenössischen Finanzdepartements in Übereinstimmung mit den massgeblichen Resolutionen des Sicherheitsrats der Vereinten Nationen und, falls anwendbar, nach vorhergehender Genehmigung durch das zuständige Komitee des Sicherheitsrats der Vereinten Nationen.[^39]
 
-<sup>5</sup> Von den Verboten ausgenommen sind Finanztransaktionen mit der Aussenhandelsbank oder der Nationalen Versicherungsgesellschaft der Demokratischen Volksrepublik Korea, die für den Betrieb diplomatischer oder konsularischer Vertretungen in der Demokratischen Volksrepublik Korea notwendig sind oder in Abstimmung mit den Vereinten Nationen humanitären Zwecken dienen.[^36]
-
-###### Art. 10a[^37] Verbote betreffend diplomatische und konsularische Vertretungen in der Schweiz und in der Demokratischen Volksrepublik Korea
+###### Art. 10a[^40] Verbote betreffend diplomatische und konsularische Vertretungen in der Schweiz und in der Demokratischen Volksrepublik Korea
 
 <sup>1</sup> Es ist diplomatischen und konsularischen Vertretungen der Demokratischen Volksrepublik Korea verboten, pro Vertretung mehr als ein Bankkonto in der Schweiz zu führen.
 
@@ -241,26 +256,26 @@ Es ist Finanzinstituten in der Schweiz verboten:
 - b. Beteiligungen an Banken der Demokratischen Volksrepublik Korea zu erwerben; oder
 - c. Korrespondenzbankbeziehungen zu Banken der Demokratischen Volksrepublik Korea herzustellen oder zu unterhalten.
 
-<sup>3</sup> Das SECO kann nach vorhergehender Genehmigung durch das zuständige Komitee des UNO-Sicherheitsrats Ausnahmen vom Verbot nach Absatz 2 bewilligen.
+<sup>3</sup> Das SECO kann nach vorhergehender Genehmigung durch das zuständige Komitee des Sicherheitsrats der Vereinten Nationen Ausnahmen vom Verbot nach Absatz 2 bewilligen.
 
-###### Art. 12[^38] Niederlassungen von Schweizer Banken in der Demokratischen Volksrepublik Korea
+###### Art. 12[^41] Niederlassungen von Schweizer Banken in der Demokratischen Volksrepublik Korea
 
 <sup>1</sup> Die Eröffnung und der Betrieb von Niederlassungen, Tochtergesellschaften und Vertretungen sowie von Bankkonten durch Schweizer Banken in der Demokratischen Volksrepublik Korea sind verboten.
 
 <sup>2</sup>
 
-Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA und nach vorhergehender Genehmigung durch das zuständige Komitee des UNO-Sicherheitsrats Ausnahmen von den Verboten nach Absatz 1 bewilligen für:
+Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA und nach vorhergehender Genehmigung durch das zuständige Komitee des Sicherheitsrats der Vereinten Nationen Ausnahmen von den Verboten nach Absatz 1 bewilligen für:
 
 - a. die Bereitstellung humanitärer Hilfe;
 - b. die Ausübung der Tätigkeiten diplomatischer Missionen;
 - c. die Ausübung der Tätigkeiten der UNO, ihrer Sonderorganisationen oder verwandter Organisationen;
-- d. sonstige mit den massgeblichen Resolutionen des UNO-Sicherheitsrats vereinbare Zwecke.
+- d. sonstige mit den massgeblichen Resolutionen des Sicherheitsrats der Vereinten Nationen vereinbare Zwecke.
 
-###### Art. 13[^39] Verbot betreffend die finanzielle Unterstützung des Handels
+###### Art. 13[^42] Verbot betreffend die finanzielle Unterstützung des Handels
 
 <sup>1</sup> Jede öffentliche und private finanzielle Unterstützung des Handels mit der Demokratischen Volksrepublik Korea, einschliesslich der Gewährung von Exportkrediten, -garantien oder ‑versicherungen, ist verboten.
 
-<sup>2</sup> Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA und nach vorhergehender Genehmigung durch das zuständige Komitee des UNO-Sicherheitsrats Ausnahmen vom Verbot nach Absatz 1 bewilligen.
+<sup>2</sup> Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA und nach vorhergehender Genehmigung durch das zuständige Komitee des Sicherheitsrats der Vereinten Nationen Ausnahmen vom Verbot nach Absatz 1 bewilligen.
 
 ###### Art. 14 Verbot betreffend die Erfüllung bestimmter Forderungen
 
@@ -271,19 +286,19 @@ Es ist verboten, Forderungen der folgenden natürlichen Personen, Unternehmen un
 - c. von natürlichen Personen, Unternehmen und Organisationen nach Anhang 1;
 - d. von natürlichen Personen, Unternehmen und Organisationen, die im Namen oder auf Anweisung der Regierung oder von Personen, Unternehmen oder Organisationen nach den Buchstaben b und c handeln.
 
-###### Art. 15[^40] Verbote betreffend den Schiffsverkehr[^41]
+###### Art. 15[^43] Verbote betreffend den Schiffsverkehr[^44]
 
-<sup>1</sup> Es ist verboten, mit der Demokratischen Volksrepublik Korea Charter- oder Leasingverträge für Schiffe, die in Schweizer Registern eingetragen sind, abzuschliessen.[^42]
+<sup>1</sup> Es ist verboten, mit der Demokratischen Volksrepublik Korea Charter- oder Leasingverträge für Schiffe, die in Schweizer Registern eingetragen sind, abzuschliessen.[^45]
 
-<sup>2</sup> Es ist verboten, der Demokratischen Volksrepublik Korea Besatzungsdienste für Schiffe zur Verfügung zu stellen oder solche Besatzungsdienste in der Demokratischen Volksrepublik Korea zu beschaffen.[^43]
+<sup>2</sup> Es ist verboten, der Demokratischen Volksrepublik Korea Besatzungsdienste für Schiffe zur Verfügung zu stellen oder solche Besatzungsdienste in der Demokratischen Volksrepublik Korea zu beschaffen.[^46]
 
 <sup>3</sup> Die Verbote nach den Absätzen 1 und 2 gelten auch gegenüber natürlichen Personen, Unternehmen und Organisationen nach Anhang 1 sowie gegenüber allen anderen natürlichen Personen, Unternehmen und Organisationen, die gegen die Massnahmen dieser Verordnung verstossen oder im Namen oder auf Anweisung der genannten natürlichen Personen, Unternehmen oder Organisationen handeln.
 
-<sup>4</sup> Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA und in Übereinstimmung mit den Beschlüssen des zuständigen Komitees des UNO-Sicherheitsrats Ausnahmen von den Verboten nach den Absätzen 1 und 3 genehmigen.
+<sup>4</sup> Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA und in Übereinstimmung mit den Beschlüssen des zuständigen Komitees des Sicherheitsrats der Vereinten Nationen Ausnahmen von den Verboten nach den Absätzen 1 und 3 genehmigen.
 
-<sup>5</sup> Es ist verboten, in der Demokratischen Volksrepublik Korea Schiffe zu registrieren, für ein Schiff die Genehmigung zur Führung der Flagge der Demokratischen Volksrepublik Korea einzuholen oder Eignerin oder Eigner, Leasingnehmerin oder Leasingnehmer oder Betreiberin oder Betreiber eines Schiffs unter der Flagge der Demokratischen Volksrepublik Korea zu sein, ein solches Schiff zu chartern oder damit verbundene Dienstleistungen zu erbringen, einschliesslich Versicherungsdienstleistungen.[^44]
+<sup>5</sup> Es ist verboten, in der Demokratischen Volksrepublik Korea Schiffe zu registrieren, für ein Schiff die Genehmigung zur Führung der Flagge der Demokratischen Volksrepublik Korea einzuholen oder Eignerin oder Eigner, Leasingnehmerin oder Leasingnehmer oder Betreiberin oder Betreiber eines Schiffs unter der Flagge der Demokratischen Volksrepublik Korea zu sein, ein solches Schiff zu chartern oder damit verbundene Dienstleistungen zu erbringen, einschliesslich Versicherungsdienstleistungen.[^47]
 
-<sup>5bis</sup> Jede Umschlagstätigkeit von Schiff zu Schiff mit Schiffen, die die Flagge der Demokratischen Volksrepublik Korea führen, und bei der Güter umgeladen werden, die aus der Demokratischen Volksrepublik Korea stammen oder dorthin geliefert werden, sowie jede Hilfeleistung zu solcher Umschlagetätigkeit sind verboten.[^45]
+<sup>5bis</sup> Jede Umschlagstätigkeit von Schiff zu Schiff mit Schiffen, die die Flagge der Demokratischen Volksrepublik Korea führen, und bei der Güter umgeladen werden, die aus der Demokratischen Volksrepublik Korea stammen oder dorthin geliefert werden, sowie jede Hilfeleistung zu solcher Umschlagetätigkeit sind verboten.[^48]
 
 <sup>6</sup> Es ist verboten, Versicherungs- oder Rückversicherungsdienstleistungen für Schiffe zu erbringen, die im Eigentum oder unter der Kontrolle der Demokratischen Volksrepublik Korea stehen oder von ihr betrieben werden.
 
@@ -292,11 +307,11 @@ Es ist verboten, Forderungen der folgenden natürlichen Personen, Unternehmen un
 Es ist verboten, Versicherungs- oder Rückversicherungsdienstleistungen für Schiffe zu erbringen, wenn Grund zur Annahme besteht, dass:
 
 - a. sich an Bord dieser Schiffe Güter befanden, deren Verkauf, Lieferung, Ausfuhr oder Durchfuhr gegen diese Verordnung verstösst; oder
-- b. mit diesen Schiffen nach dieser Verordnung verbotene Aktivitäten durchgeführt wurden.[^46]
+- b. mit diesen Schiffen nach dieser Verordnung verbotene Aktivitäten durchgeführt wurden.[^49]
 
 <sup>7</sup>
 
-Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA und in Übereinstimmung mit den Beschlüssen des zuständigen Komitees des UNO-Sicherheitsrats Ausnahmen von den Verboten nach den Absätzen 6 und 6<sup>bis</sup> genehmigen, sofern die Aktivitäten des Schiffs ausschliesslich:[^47]
+Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA und in Übereinstimmung mit den Beschlüssen des zuständigen Komitees des Sicherheitsrats der Vereinten Nationen Ausnahmen von den Verboten nach den Absätzen 6 und 6<sup>bis</sup> genehmigen, sofern die Aktivitäten des Schiffs ausschliesslich:[^50]
 
 - a. der Existenzsicherung dienen und nicht von Personen und Unternehmen in der Demokratischen Volksrepublik Korea zur Erzielung von Einnahmen genutzt werden; oder
 - b. humanitären Zwecken dienen.
@@ -306,7 +321,7 @@ Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA und in Übe
 Der Bundesrat kann die Löschung von im Schweizer Register eingetragenen Schiffe beschliessen, wenn Grund zur Annahme besteht, dass:
 
 - a. sich an Bord dieser Schiffe Güter befanden, deren Verkauf, Lieferung, Ausfuhr oder Durchfuhr gegen diese Verordnung verstösst; oder
-- b. mit diesen Schiffen nach dieser Verordnung verbotene Aktivitäten durchgeführt wurden.[^48]
+- b. mit diesen Schiffen nach dieser Verordnung verbotene Aktivitäten durchgeführt wurden.[^51]
 
 <sup>9</sup>
 
@@ -316,11 +331,11 @@ Es ist verboten:
 - b.
   Schiffe im Schweizer Register einzutragen, die aus dem Register eines anderen Staates gelöscht wurden, weil Grund zur Annahme besteht, dass:
   - 1. sich an Bord dieser Schiffe Güter befanden, deren Verkauf, Lieferung, Ausfuhr oder Durchfuhr gegen diese Verordnung verstösst, oder
-  - 2. mit diesen Schiffen nach dieser Verordnung verbotene Aktivitäten durchgeführt wurden.[^49]
+  - 2. mit diesen Schiffen nach dieser Verordnung verbotene Aktivitäten durchgeführt wurden.[^52]
 
-<sup>10</sup> Das SECO kann nach vorhergehender Genehmigung durch das zuständige Komitee des UNO-Sicherheitsrats Ausnahmen vom Verbot nach Absatz 9 bewilligen.[^50]
+<sup>10</sup> Das SECO kann nach vorhergehender Genehmigung durch das zuständige Komitee des Sicherheitsrats der Vereinten Nationen Ausnahmen vom Verbot nach Absatz 9 bewilligen.[^53]
 
-###### Art. 15a[^51] Verbote betreffend den Flugverkehr
+###### Art. 15a[^54] Verbote betreffend den Flugverkehr
 
 <sup>1</sup> Es ist verboten, mit der Demokratischen Volksrepublik Korea Charter- oder Lea-singverträge für Flugzeuge, die in Schweizer Registern eingetragen sind, abzuschliessen.
 
@@ -328,7 +343,7 @@ Es ist verboten:
 
 <sup>3</sup> Die Verbote nach den Absätzen 1 und 2 gelten auch gegenüber natürlichen Personen, Unternehmen und Organisationen nach Anhang 1 sowie gegenüber allen anderen natürlichen Personen, Unternehmen und Organisationen, die gegen die Massnahmen dieser Verordnung verstossen oder im Namen oder auf Anweisung der genannten natürlichen Personen, Unternehmen oder Organisationen handeln.
 
-<sup>4</sup> Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA und in Übereinstimmung mit den Beschlüssen des zuständigen Komitees des UNO-Sicherheitsrats Ausnahmen von den Verboten nach den Absätzen 1 und 3 genehmigen.
+<sup>4</sup> Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA und in Übereinstimmung mit den Beschlüssen des zuständigen Komitees des Sicherheitsrats der Vereinten Nationen Ausnahmen von den Verboten nach den Absätzen 1 und 3 genehmigen.
 
 <sup>5</sup> Es ist verboten, Start-, Lande- und Überflugrechte für Luftfahrzeuge zu erteilen, wenn Grund zur Annahme besteht, dass sich an Bord Güter befinden, deren Verkauf, Lieferung, Ausfuhr oder Durchfuhr gegen diese Verordnung verstösst.
 
@@ -338,23 +353,23 @@ Es ist verboten:
 
 ###### Art. 16 Kontrolle und Vollzug
 
-<sup>1</sup> Das SECO überwacht den Vollzug der Massnahmen nach den Artikeln 3–14, nach Artikel 15 Absätze 4, 6 und 7 und nach Artikel 18.[^52]
+<sup>1</sup> Das SECO überwacht den Vollzug der Massnahmen nach den Artikeln 3–14, nach Artikel 15 Absätze 4, 6 und 7 und nach Artikel 18.[^55]
 
-<sup>1bis</sup> Das Bundesamt für Zivilluftfahrt überwacht den Vollzug der Massnahmen nach Artikel 15*a*.[^53]
+<sup>1bis</sup> Das Bundesamt für Zivilluftfahrt überwacht den Vollzug der Massnahmen nach Artikel 15*a*.[^56]
 
-<sup>1ter</sup> Das Schweizerische Seeschifffahrtsamt überwacht den Vollzug der Massnahmen nach Artikel 15, soweit Schiffe unter Schweizer Flagge betroffen sind.[^54]
+<sup>1ter</sup> Das Schweizerische Seeschifffahrtsamt überwacht den Vollzug der Massnahmen nach Artikel 15, soweit Schiffe unter Schweizer Flagge betroffen sind.[^57]
 
-<sup>2</sup> Das SEM überwacht den Vollzug der Massnahmen nach den Artikeln 2–2*b*.[^55]
+<sup>2</sup> Das SEM überwacht den Vollzug der Massnahmen nach den Artikeln 2–2*b*.[^58]
 
-<sup>3</sup> Die Kontrolle an der Grenze obliegt dem Bundesamt für Zoll und Grenzsicherheit (BAZG)[^56].
+<sup>3</sup> Die Kontrolle an der Grenze obliegt dem Bundesamt für Zoll und Grenzsicherheit (BAZG)[^59].
 
 <sup>4</sup> Die zuständigen Behörden ergreifen auf Anweisung des SECO die für die Sperrung wirtschaftlicher Ressourcen notwendigen Massnahmen wie die Anmerkung einer Verfügungssperre im Grundbuch oder die Pfändung oder Versiegelung von Luxusgütern.
 
 ###### Art. 17 Kontrolle der Ein-, Aus- und Durchfuhr
 
-<sup>1</sup> Das BAZG kontrolliert physisch die Einfuhr und die Durchfuhr von Gütern aus der Demokratischen Volksrepublik Korea sowie die Ausfuhr und die Durchfuhr von Gütern nach der Demokratischen Volksrepublik Korea. Bei Unklarheiten blockiert es die Sendung und informiert das SECO. Das SECO entscheidet über das weitere Vorgehen. Es kann Güter beschlagnahmen oder einziehen.[^57]
+<sup>1</sup> Das BAZG kontrolliert physisch die Einfuhr und die Durchfuhr von Gütern aus der Demokratischen Volksrepublik Korea sowie die Ausfuhr und die Durchfuhr von Gütern nach der Demokratischen Volksrepublik Korea. Bei Unklarheiten blockiert es die Sendung und informiert das SECO. Das SECO entscheidet über das weitere Vorgehen. Es kann Güter beschlagnahmen oder einziehen.[^60]
 
-<sup>2</sup> Anmeldepflichtige Personen nach Artikel 26 des Zollgesetzes vom 18. März 2005[^58] melden dem SECO Güter, die nach der Demokratischen Volksrepublik Korea ausgeführt werden sollen, mindestens fünf Arbeitstage vor der geplanten Ausfuhr schriftlich an. Sie führen die Sendung nach den Weisungen des SECO zur Überprüfung einer Zollstelle zu.
+<sup>2</sup> Anmeldepflichtige Personen nach Artikel 26 des Zollgesetzes vom 18. März 2005[^61] melden dem SECO Güter, die nach der Demokratischen Volksrepublik Korea ausgeführt werden sollen, mindestens fünf Arbeitstage vor der geplanten Ausfuhr schriftlich an. Sie führen die Sendung nach den Weisungen des SECO zur Überprüfung einer Zollstelle zu.
 
 <sup>3</sup> Durchfuhrsendungen von oder nach der Demokratischen Volksrepublik Korea sind analog Absatz 2 voranzumelden.
 
@@ -362,15 +377,15 @@ Es ist verboten:
 
 <sup>1</sup> Natürliche Personen, Unternehmen und Organisationen, die Gelder halten oder verwalten oder von wirtschaftlichen Ressourcen wissen, von denen anzunehmen ist, dass sie unter die Sperrung nach Artikel 9 Absätze 1 und 2 fallen, müssen dies dem SECO unverzüglich melden.
 
-<sup>1bis</sup> Banken müssen dem SECO unverzüglich sämtliche Konten melden, die sie für die diplomatischen und konsularischen Vertretungen der Demokratischen Volksre-publik Korea sowie deren Mitarbeitende führen.[^59]
+<sup>1bis</sup> Banken müssen dem SECO unverzüglich sämtliche Konten melden, die sie für die diplomatischen und konsularischen Vertretungen der Demokratischen Volksre-publik Korea sowie deren Mitarbeitende führen.[^62]
 
 <sup>2</sup> Die Meldungen müssen die Namen der Begünstigten sowie den Gegenstand und den Wert der gesperrten Gelder und wirtschaftlichen Ressourcen enthalten.
 
 ###### Art. 19 Strafbestimmungen
 
-<sup>1</sup> Wer gegen die Artikel 2–15*a* oder 22 Absätze 1–5 verstösst, wird nach Artikel 9 EmbG bestraft.[^60]
+<sup>1</sup> Wer gegen die Artikel 2–15*a* oder 22 Absätze 1–5 verstösst, wird nach Artikel 9 EmbG bestraft.[^63]
 
-<sup>2</sup> Wer gegen Artikel 17 Absatz 2 oder 3, Artikel 18 oder Artikel 22 Absatz 6 verstösst, wird nach Artikel 10 EmbG bestraft.[^61]
+<sup>2</sup> Wer gegen Artikel 17 Absatz 2 oder 3, Artikel 18 oder Artikel 22 Absatz 6 verstösst, wird nach Artikel 10 EmbG bestraft.[^64]
 
 <sup>3</sup> Verstösse nach den Artikeln 9 und 10 EmbG werden vom SECO verfolgt und beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
@@ -378,7 +393,7 @@ Es ist verboten:
 
 ###### Art. 20
 
-<sup>1</sup> Die Listen, die der UNO-Sicherheitsrat bzw. das zuständige Komitee des UNO-Sicherheitsrats betreffend natürliche Personen, Unternehmen und Organisationen oder wirtschaftliche Ressourcen erlassen oder aktualisiert hat (Anhänge 1 und 6), werden automatisch übernommen.
+<sup>1</sup> Die Listen, die der Sicherheitsrat der Vereinten Nationen bzw. das zuständige Komitee des Sicherheitsrats der Vereinten Nationen betreffend natürliche Personen, Unternehmen und Organisationen oder wirtschaftliche Ressourcen erlassen oder aktualisiert hat (Anhänge 1 und 6), werden automatisch übernommen.
 
 <sup>2</sup> Die Einträge nach den Anhängen 1 und 6 werden weder in der Amtlichen Sammlung des Bundesrechts (AS) noch in der Systematischen Sammlung des Bundesrechts (SR) veröffentlicht.
 
@@ -386,7 +401,7 @@ Es ist verboten:
 
 ###### Art. 21 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 25. Oktober 2006[^62] über Massnahmen gegenüber der Demokratischen Volksrepublik Korea wird aufgehoben.
+Die Verordnung vom 25. Oktober 2006[^65] über Massnahmen gegenüber der Demokratischen Volksrepublik Korea wird aufgehoben.
 
 ###### Art. 22 Übergangsbestimmungen
 
@@ -394,15 +409,15 @@ Die Verordnung vom 25. Oktober 2006[^62] über Massnahmen gegenüber der Demokra
 
 <sup>2</sup> Bestehende Beteiligungen und Beziehungen nach Artikel 11 Absatz 2 müssen bis am 2. Juni 2016 beendet werden.
 
-<sup>3</sup> …[^63]
+<sup>3</sup> …[^66]
 
-<sup>4</sup> Bestehende Niederlassungen, Tochtergesellschaften und Vertretungen sowie Bankkonten von Schweizer Banken in der Demokratischen Volksrepublik Korea müssen bis am 31. März 2017 geschlossen werden.[^64]
+<sup>4</sup> Bestehende Niederlassungen, Tochtergesellschaften und Vertretungen sowie Bankkonten von Schweizer Banken in der Demokratischen Volksrepublik Korea müssen bis am 31. März 2017 geschlossen werden.[^67]
 
-<sup>5</sup> Überzählige Bankkonten nach Artikel 10*a* Absätze 1 und 2 müssen bis am 31. März 2017 aufgelöst werden.[^65]
+<sup>5</sup> Überzählige Bankkonten nach Artikel 10*a* Absätze 1 und 2 müssen bis am 31. März 2017 aufgelöst werden.[^68]
 
-<sup>6</sup> Die Schliessung von Geschäftsbeziehungen nach den Absätzen 1–5 muss dem SECO umgehend gemeldet werden.[^66]
+<sup>6</sup> Die Schliessung von Geschäftsbeziehungen nach den Absätzen 1–5 muss dem SECO umgehend gemeldet werden.[^69]
 
-###### Art. 22a[^67] Übergangsbestimmungen zur Änderung vom 18. Oktober 2017
+###### Art. 22a[^70] Übergangsbestimmungen zur Änderung vom 18. Oktober 2017
 
 <sup>1</sup>
 
@@ -415,7 +430,7 @@ Das Verbot nach Artikel 2*a* Absatz 1 gilt nicht für die Erteilung von Arbeitsb
 
 <sup>3</sup> Das Verbot nach Artikel 7*a*Absatz 2<sup>bis</sup> gilt nicht für schriftliche Verträge über den Import von Textilien, die vor dem 11. September 2017 abgeschlossen wurden. Derartige Importe können bis spätestens am 10. Dezember 2017 erfolgen.
 
-<sup>4</sup> Transaktionen nach Absatz 3 müssen dem SECO unverzüglich gemeldet werden, damit das zuständige Komitee des UNO-Sicherheitsrats spätestens am 24. Januar 2018 informiert werden kann.
+<sup>4</sup> Transaktionen nach Absatz 3 müssen dem SECO unverzüglich gemeldet werden, damit das zuständige Komitee des Sicherheitsrats der Vereinten Nationen spätestens am 24. Januar 2018 informiert werden kann.
 
 <sup>5</sup> Bestehende Joint Ventures und Genossenschaften nach Artikel 8*a* müssen bis am 9. Januar 2018 geschlossen werden.
 
@@ -431,9 +446,9 @@ Anhang 1
 
 **Anmerkung**
 
-1. Dieser Anhang entspricht den Listen der vom UNO-Sicherheitsrat bzw. der vom zuständigen Komitee des UNO-Sicherheitsrats bezeichneten natürlichen Personen, Unternehmen und Organisationen[^68].
+1. Dieser Anhang entspricht den Listen der vom Sicherheitsrat der Vereinten Nationen bzw. der vom zuständigen Komitee des Sicherheitsrats der Vereinten Nationen bezeichneten natürlichen Personen, Unternehmen und Organisationen[^71].
 
-2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen[^69].
+2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen[^72].
 
 Anhang 2
 
@@ -441,8 +456,8 @@ Anhang 2
 
 # Rüstungsgüter und Güter mit Bezug zu Massenvernichtungswaffen
 
-- 1. Güter nach Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 1998[^70];
-- 2. Güter nach Anhang 2 Teil 1 der Güterkontrollverordnung vom 3. Juni 2016[^71] (GKV);
+- 1. Güter nach Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 1998[^73];
+- 2. Güter nach Anhang 2 Teil 1 der Güterkontrollverordnung vom 3. Juni 2016[^74] (GKV);
 - 3. Güter nach Anhang 2 Teil 2 GKV;
 - 4. Güter nach Anhang 3 GKV;
 - 5. alle übrigen Güter, die nicht von den Ziffern 1 und 4 erfasst sind und im Zusammenhang mit militärischen Aktivitäten, Kriegsmaterial oder besonderen militärischen Gütern verwendet werden können;
@@ -554,9 +569,9 @@ Anhang 6
 
 ## Anmerkung
 
-1. Dieser Anhang entspricht der Liste der vom UNO-Sicherheitsrat bzw. der vom zuständigen Komitee des UNO-Sicherheitsrats bezeichneten Schiffe[^72].
+1. Dieser Anhang entspricht der Liste der vom UNO-Sicherheitsrat bzw. der vom zuständigen Komitee des UNO-Sicherheitsrats bezeichneten Schiffe[^75].
 
-2. Die Liste wird vom SECO in der Regel einen Werktag nach der Mitteilung durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen[^73].
+2. Die Liste wird vom SECO in der Regel einen Werktag nach der Mitteilung durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen[^76].
 
 Anhang 7
 
@@ -586,75 +601,78 @@ Anhang 8
 | 3. 89 | Wasserfahrzeuge |
 
 [^1]: SR 946.231
-[^2]: Die Texte der Resolutionen des UNO-Sicherheitsrats können im Internet unter folgender Adresse abgerufen werden: www.un.org/fr/sc/ > Organes subsidiaires > Sanctions > Comité des sanctions 1718 > Résolutions.
-[^3]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 25. April 2018 um 18.00 Uhr (AS 2018 1661).
+[^2]: Die Resolutionen sind auf Französisch und Englisch abrufbar unter www.un.org/securitycouncil/fr >Sanctions > Comité des sanctions > Résolutions.
+[^3]: Fassung gemäss Ziff. I 6 der V vom 26. April 2023 über die Ausnahme von bestimmten Zwangsmassnahmen für die Erbringung humanitärer Hilfe und für die Unterstützung anderer Tätigkeiten zur Deckung menschlicher Grundbedürfnisse, in Kraft seit 1. Juni 2023 (AS 2023 236).
 [^4]: Die Berichtigung vom 25. Aug. 2020 betrifft nur den französischen und italienischen Text (AS 2020 3607).
-[^5]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 18. Okt. 2017 um 18 Uhr (AS 2017 5249).
-[^6]: Eingefügt durch Ziff. I der V vom 25. April 2018, in Kraft seit 25. April 2018 um 18.00 Uhr (AS 2018 1661).
-[^7]: Fassung gemäss Ziff. I der V vom 22. Febr. 2017, in Kraft seit 22. Febr. 2017 um 18.00 Uhr (AS 2017 653).
-[^8]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 25. April 2018 um 18.00 Uhr (AS 2018 1661).
-[^9]: Fassung gemäss Ziff. I der V vom 22. Febr. 2017, in Kraft seit 22. Febr. 2017 um 18.00 Uhr (AS 2017 653).
-[^10]: SR 946.202
-[^11]: SR 514.51
-[^12]: Eingefügt durch Ziff. I der V vom 25. April 2018, in Kraft seit 25. April 2018 um 18.00 Uhr (AS 2018 1661).
-[^13]: Die Berichtigung vom 23. Mai 2018 betrifft nur den französischen und italienischen Text (AS 2018 2137).
-[^14]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3509).
-[^15]: Fassung gemäss Ziff. I der V vom 22. Febr. 2017, in Kraft seit 22. Febr. 2017 um 18.00 Uhr (AS 2017 653).
+[^5]: Ausdruck gemäss Ziff. I 6 der V vom 26. April 2023 über die Ausnahme von bestimmten Zwangsmassnahmen für die Erbringung humanitärer Hilfe und für die Unterstützung anderer Tätigkeiten zur Deckung menschlicher Grundbedürfnisse, in Kraft seit 1. Juni 2023 (AS 2023 236). Diese Änd. wurde im ganzen Text vorgenommen.
+[^6]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 18. Okt. 2017 um 18 Uhr (AS 2017 5249).
+[^7]: Eingefügt durch Ziff. I der V vom 25. April 2018, in Kraft seit 25. April 2018 um 18.00 Uhr (AS 2018 1661).
+[^8]: Fassung gemäss Ziff. I der V vom 22. Febr. 2017, in Kraft seit 22. Febr. 2017 um 18.00 Uhr (AS 2017 653).
+[^9]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 25. April 2018 um 18.00 Uhr (AS 2018 1661).
+[^10]: Fassung gemäss Ziff. I der V vom 22. Febr. 2017, in Kraft seit 22. Febr. 2017 um 18.00 Uhr (AS 2017 653).
+[^11]: SR 946.202
+[^12]: SR 514.51
+[^13]: Eingefügt durch Ziff. I der V vom 25. April 2018, in Kraft seit 25. April 2018 um 18.00 Uhr (AS 2018 1661).
+[^14]: Die Berichtigung vom 23. Mai 2018 betrifft nur den französischen und italienischen Text (AS 2018 2137).
+[^15]: Fassung gemäss Ziff. I der V vom 6. Nov. 2019, in Kraft seit 1. Dez. 2019 (AS 2019 3509).
 [^16]: Fassung gemäss Ziff. I der V vom 22. Febr. 2017, in Kraft seit 22. Febr. 2017 um 18.00 Uhr (AS 2017 653).
-[^17]: Eingefügt durch Ziff. I der V vom 22. Febr. 2017 (AS 2017 653). Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 18. Okt. 2017 um 18 Uhr (AS 2017 5249).
-[^18]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 18. Okt. 2017 um 18 Uhr (AS 2017 5249).
-[^19]: Eingefügt durch Ziff. I der V vom 25. April 2018, in Kraft seit 25. April 2018 um 18.00 Uhr (AS 2018 1661).
-[^20]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 18. Okt. 2017 um 18 Uhr (AS 2017 5249).
-[^21]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 25. April 2018 um 18.00 Uhr (AS 2018 1661).
-[^22]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 18. Okt. 2017 um 18 Uhr (AS 2017 5249).
-[^23]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017 (AS 2017 5249). Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 25. April 2018 um 18.00 Uhr (AS 2018 1661).
+[^17]: Fassung gemäss Ziff. I der V vom 22. Febr. 2017, in Kraft seit 22. Febr. 2017 um 18.00 Uhr (AS 2017 653).
+[^18]: Eingefügt durch Ziff. I der V vom 22. Febr. 2017 (AS 2017 653). Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 18. Okt. 2017 um 18 Uhr (AS 2017 5249).
+[^19]: Aufgehoben durch Ziff. I der V vom 18. Okt. 2017, mit Wirkung seit 18. Okt. 2017 um 18 Uhr (AS 2017 5249).
+[^20]: Eingefügt durch Ziff. I der V vom 25. April 2018, in Kraft seit 25. April 2018 um 18.00 Uhr (AS 2018 1661).
+[^21]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 18. Okt. 2017 um 18 Uhr (AS 2017 5249).
+[^22]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 25. April 2018 um 18.00 Uhr (AS 2018 1661).
+[^23]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 18. Okt. 2017 um 18 Uhr (AS 2017 5249).
 [^24]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017 (AS 2017 5249). Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 25. April 2018 um 18.00 Uhr (AS 2018 1661).
-[^25]: Eingefügt durch Ziff. I der V vom 25. April 2018, in Kraft seit 25. April 2018 um 18.00 Uhr (AS 2018 1661).
-[^26]: Eingefügt durch Ziff. I der V vom 22. Febr. 2017, in Kraft seit 22. Febr. 2017 um 18.00 Uhr (AS 2017 653).
-[^27]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 25. April 2018 um 18.00 Uhr (AS 2018 1661).
-[^28]: Aufgehoben durch Ziff. I der V vom 25. April 2018, mit Wirkung seit 25. April 2018 um 18.00 Uhr (AS 2018 1661).
-[^29]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 18. Okt. 2017 um 18 Uhr (AS 2017 5249).
-[^30]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 25. April 2018 um 18.00 Uhr (AS 2018 1661).
-[^31]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017 (AS 2017 5249). Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 25. April 2018 um 18.00 Uhr (AS 2018 1661).
-[^32]: Eingefügt durch Ziff. I der V vom 25. April 2018, in Kraft seit 25. April 2018 um 18.00 Uhr (AS 2018 1661).
-[^33]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 18. Okt. 2017 um 18 Uhr (AS 2017 5249).
-[^34]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 18. Okt. 2017 um 18 Uhr (AS 2017 5249).
-[^35]: Fassung gemäss Ziff. I der V vom 22. Febr. 2017, in Kraft seit 22. Febr. 2017 um 18.00 Uhr (AS 2017 653).
-[^36]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 18. Okt. 2017 um 18 Uhr (AS 2017 5249).
-[^37]: Eingefügt durch Ziff. I der V vom 22. Febr. 2017, in Kraft seit 22. Febr. 2017 um 18.00 Uhr (AS 2017 653).
-[^38]: Fassung gemäss Ziff. I der V vom 22. Febr. 2017, in Kraft seit 22. Febr. 2017 um 18.00 Uhr (AS 2017 653).
-[^39]: Fassung gemäss Ziff. I der V vom 22. Febr. 2017, in Kraft seit 22. Febr. 2017 um 18.00 Uhr (AS 2017 653).
-[^40]: Fassung gemäss Ziff. I der V vom 22. Febr. 2017, in Kraft seit 22. Febr. 2017 um 18.00 Uhr (AS 2017 653).
-[^41]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 25. April 2018 um 18.00 Uhr (AS 2018 1661).
-[^42]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 25. April 2018 um 18.00 Uhr (AS 2018 1661).
-[^43]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 25. April 2018 um 18.00 Uhr (AS 2018 1661).
-[^44]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 18. Okt. 2017 um 18 Uhr (AS 2017 5249).
-[^45]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 18. Okt. 2017 um 18 Uhr (AS 2017 5249).
-[^46]: Eingefügt durch Ziff. I der V vom 25. April 2018, in Kraft seit 25. April 2018 um 18.00 Uhr (AS 2018 1661).
-[^47]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 25. April 2018 um 18.00 Uhr (AS 2018 1661).
-[^48]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 25. April 2018 um 18.00 Uhr (AS 2018 1661).
-[^49]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 25. April 2018 um 18.00 Uhr (AS 2018 1661).
-[^50]: Eingefügt durch Ziff. I der V vom 25. April 2018, in Kraft seit 25. April 2018 um 18.00 Uhr (AS 2018 1661).
-[^51]: Eingefügt durch Ziff. I der V vom 25. April 2018, in Kraft seit 25. April 2018 um 18.00 Uhr (AS 2018 1661).
-[^52]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 18. Okt. 2017 um 18 Uhr (AS 2017 5249).
-[^53]: Eingefügt durch Ziff. I der V vom 22. Febr. 2017 (AS 2017 653). Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 25. April 2018 um 18.00 Uhr (AS 2018 1661).
-[^54]: Eingefügt durch Ziff. I der V vom 22. Febr. 2017 (AS 2017 653). Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 25. April 2018 um 18.00 Uhr (AS 2018 1661).
-[^55]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 25. April 2018 um 18.00 Uhr (AS 2018 1661).
-[^56]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
-[^57]: Fassung gemäss Ziff. I der V vom 22. Febr. 2017, in Kraft seit 22. Febr. 2017 um 18.00 Uhr (AS 2017 653).
-[^58]: SR 631.0
-[^59]: Eingefügt durch Ziff. I der V vom 22. Febr. 2017, in Kraft seit 22. Febr. 2017 um 18.00 Uhr (AS 2017 653).
-[^60]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 25. April 2018 um 18.00 Uhr (AS 2018 1661).
-[^61]: Fassung gemäss Ziff. I der V vom 22. Febr. 2017, in Kraft seit 22. Febr. 2017 um 18.00 Uhr (AS 2017 653).
-[^62]: [AS 2006 4237, 2009 3179, 2013 255 Ziff. I 11 2357, 2015 3119, 2016 671 Ziff. I 9]
-[^63]: Aufgehoben durch Ziff. I der V vom 22. Febr. 2017, mit Wirkung seit 22. Febr. 2017 um 18.00 Uhr (AS 2017 653).
+[^25]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017 (AS 2017 5249). Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 25. April 2018 um 18.00 Uhr (AS 2018 1661).
+[^26]: Eingefügt durch Ziff. I der V vom 25. April 2018, in Kraft seit 25. April 2018 um 18.00 Uhr (AS 2018 1661).
+[^27]: Eingefügt durch Ziff. I der V vom 22. Febr. 2017, in Kraft seit 22. Febr. 2017 um 18.00 Uhr (AS 2017 653).
+[^28]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 25. April 2018 um 18.00 Uhr (AS 2018 1661).
+[^29]: Aufgehoben durch Ziff. I der V vom 25. April 2018, mit Wirkung seit 25. April 2018 um 18.00 Uhr (AS 2018 1661).
+[^30]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 18. Okt. 2017 um 18 Uhr (AS 2017 5249).
+[^31]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 25. April 2018 um 18.00 Uhr (AS 2018 1661).
+[^32]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017 (AS 2017 5249). Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 25. April 2018 um 18.00 Uhr (AS 2018 1661).
+[^33]: Eingefügt durch Ziff. I der V vom 25. April 2018, in Kraft seit 25. April 2018 um 18.00 Uhr (AS 2018 1661).
+[^34]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 18. Okt. 2017 um 18 Uhr (AS 2017 5249).
+[^35]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 18. Okt. 2017 um 18 Uhr (AS 2017 5249).
+[^36]: Fassung gemäss Ziff. I 6 der V vom 26. April 2023 über die Ausnahme von bestimmten Zwangsmassnahmen für die Erbringung humanitärer Hilfe und für die Unterstützung anderer Tätigkeiten zur Deckung menschlicher Grundbedürfnisse, in Kraft seit 1. Juni 2023 (AS 2023 236).
+[^37]: Fassung gemäss Ziff. I 6 der V vom 26. April 2023 über die Ausnahme von bestimmten Zwangsmassnahmen für die Erbringung humanitärer Hilfe und für die Unterstützung anderer Tätigkeiten zur Deckung menschlicher Grundbedürfnisse, in Kraft seit 1. Juni 2023 (AS 2023 236).
+[^38]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017 (AS 2017 5249). Fassung gemäss Ziff. I 6 der V vom 26. April 2023 über die Ausnahme von bestimmten Zwangsmassnahmen für die Erbringung humanitärer Hilfe und für die Unterstützung anderer Tätigkeiten zur Deckung menschlicher Grundbedürfnisse, in Kraft seit 1. Juni 2023 (AS 2023 236).
+[^39]: Eingefügt durch Ziff. I 6 der V vom 26. April 2023 über die Ausnahme von bestimmten Zwangsmassnahmen für die Erbringung humanitärer Hilfe und für die Unterstützung anderer Tätigkeiten zur Deckung menschlicher Grundbedürfnisse, in Kraft seit 1. Juni 2023 (AS 2023 236).
+[^40]: Eingefügt durch Ziff. I der V vom 22. Febr. 2017, in Kraft seit 22. Febr. 2017 um 18.00 Uhr (AS 2017 653).
+[^41]: Fassung gemäss Ziff. I der V vom 22. Febr. 2017, in Kraft seit 22. Febr. 2017 um 18.00 Uhr (AS 2017 653).
+[^42]: Fassung gemäss Ziff. I der V vom 22. Febr. 2017, in Kraft seit 22. Febr. 2017 um 18.00 Uhr (AS 2017 653).
+[^43]: Fassung gemäss Ziff. I der V vom 22. Febr. 2017, in Kraft seit 22. Febr. 2017 um 18.00 Uhr (AS 2017 653).
+[^44]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 25. April 2018 um 18.00 Uhr (AS 2018 1661).
+[^45]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 25. April 2018 um 18.00 Uhr (AS 2018 1661).
+[^46]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 25. April 2018 um 18.00 Uhr (AS 2018 1661).
+[^47]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 18. Okt. 2017 um 18 Uhr (AS 2017 5249).
+[^48]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 18. Okt. 2017 um 18 Uhr (AS 2017 5249).
+[^49]: Eingefügt durch Ziff. I der V vom 25. April 2018, in Kraft seit 25. April 2018 um 18.00 Uhr (AS 2018 1661).
+[^50]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 25. April 2018 um 18.00 Uhr (AS 2018 1661).
+[^51]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 25. April 2018 um 18.00 Uhr (AS 2018 1661).
+[^52]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 25. April 2018 um 18.00 Uhr (AS 2018 1661).
+[^53]: Eingefügt durch Ziff. I der V vom 25. April 2018, in Kraft seit 25. April 2018 um 18.00 Uhr (AS 2018 1661).
+[^54]: Eingefügt durch Ziff. I der V vom 25. April 2018, in Kraft seit 25. April 2018 um 18.00 Uhr (AS 2018 1661).
+[^55]: Fassung gemäss Ziff. I der V vom 18. Okt. 2017, in Kraft seit 18. Okt. 2017 um 18 Uhr (AS 2017 5249).
+[^56]: Eingefügt durch Ziff. I der V vom 22. Febr. 2017 (AS 2017 653). Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 25. April 2018 um 18.00 Uhr (AS 2018 1661).
+[^57]: Eingefügt durch Ziff. I der V vom 22. Febr. 2017 (AS 2017 653). Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 25. April 2018 um 18.00 Uhr (AS 2018 1661).
+[^58]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 25. April 2018 um 18.00 Uhr (AS 2018 1661).
+[^59]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589). Diese Anpassung wurde im ganzen Text vorgenommen.
+[^60]: Fassung gemäss Ziff. I der V vom 22. Febr. 2017, in Kraft seit 22. Febr. 2017 um 18.00 Uhr (AS 2017 653).
+[^61]: SR 631.0
+[^62]: Eingefügt durch Ziff. I der V vom 22. Febr. 2017, in Kraft seit 22. Febr. 2017 um 18.00 Uhr (AS 2017 653).
+[^63]: Fassung gemäss Ziff. I der V vom 25. April 2018, in Kraft seit 25. April 2018 um 18.00 Uhr (AS 2018 1661).
 [^64]: Fassung gemäss Ziff. I der V vom 22. Febr. 2017, in Kraft seit 22. Febr. 2017 um 18.00 Uhr (AS 2017 653).
-[^65]: Eingefügt durch Ziff. I der V vom 22. Febr. 2017, in Kraft seit 22. Febr. 2017 um 18.00 Uhr (AS 2017 653).
-[^66]: Eingefügt durch Ziff. I der V vom 22. Febr. 2017, in Kraft seit 22. Febr. 2017 um 18.00 Uhr (AS 2017 653).
-[^67]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 18. Okt. 2017 um 18 Uhr (AS 2017 5249).
-[^68]: Die Liste ist im Internet unter folgender Adresse abrufbar: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > 1718 Sanctions Committee (DPRK) > Sanctions List Materials.
-[^69]: Die Datenbank SESAM ist im Internet frei zugänglich unter: www.seco.admin.ch >Aussenwirtschaft &Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt werden.
-[^70]: SR 514.511
-[^71]: SR 946.202.1
-[^72]: Die Liste ist im Internet unter folgender Adresse abrufbar: www.un.org/fr/sc/ > Organes subsidiaires > Sanctions > Comité des sanctions 1718 > Matériaux relatifs à la liste de sanctions.
-[^73]: Die Datenbank SESAM ist im Internet frei zugänglich unter: www.seco.admin.ch >Aussenwirtschaft &Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt werden.
+[^65]: [AS 2006 4237, 2009 3179, 2013 255 Ziff. I 11 2357, 2015 3119, 2016 671 Ziff. I 9]
+[^66]: Aufgehoben durch Ziff. I der V vom 22. Febr. 2017, mit Wirkung seit 22. Febr. 2017 um 18.00 Uhr (AS 2017 653).
+[^67]: Fassung gemäss Ziff. I der V vom 22. Febr. 2017, in Kraft seit 22. Febr. 2017 um 18.00 Uhr (AS 2017 653).
+[^68]: Eingefügt durch Ziff. I der V vom 22. Febr. 2017, in Kraft seit 22. Febr. 2017 um 18.00 Uhr (AS 2017 653).
+[^69]: Eingefügt durch Ziff. I der V vom 22. Febr. 2017, in Kraft seit 22. Febr. 2017 um 18.00 Uhr (AS 2017 653).
+[^70]: Eingefügt durch Ziff. I der V vom 18. Okt. 2017, in Kraft seit 18. Okt. 2017 um 18 Uhr (AS 2017 5249).
+[^71]: Die Liste ist im Internet unter folgender Adresse abrufbar: https://www.un.org/securitycouncil/ > Subsidiary Organs > Sanctions > 1718 Sanctions Committee (DPRK) > Sanctions List Materials.
+[^72]: Die Datenbank SESAM ist im Internet frei zugänglich unter: https://www.seco.admin.ch/seco/de/home.html >Aussenwirtschaft &Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt werden.
+[^73]: SR 514.511
+[^74]: SR 946.202.1
+[^75]: Die Liste ist im Internet unter folgender Adresse abrufbar: https://www.un.org/securitycouncil/fr > Organes subsidiaires > Sanctions > Comité des sanctions 1718 > Matériaux relatifs à la liste de sanctions.
+[^76]: Die Datenbank SESAM ist im Internet frei zugänglich unter: www.seco.admin.ch >Aussenwirtschaft &Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt werden.
