@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "814.0"
 title: "Gesetz über die Einführung der Bundesgesetze über den Umweltschutz und über den Schutz der Gewässer"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/191412/de"
+version: "2023-06-01"
+source: "https://www.lexfind.ch/tolv/244453/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2454"
 format: "pdf"
 ---
@@ -16,11 +16,11 @@ Gesetz
 den Umweltschutz und über den Schutz der
 Gewässer
 (Umwelt- und Gewässerschutzgesetz; UGsG)
-vom 16. Februar 2004 (Stand 1. Januar 2018)
+vom 16. Februar 2004 (Stand 1. Juni 2023)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
-gestützt auf Art. 36 und 65 Abs. 1 des Bundesgesetzes vom 7. Oktober 1983
-über den Umweltschutz1) und Art. 45 des Bundesgesetzes vom 24. Januar 1991 über den Schutz der Gewässer2),
+gestützt auf Art. 36 und 65 Abs. 1 des Bundesgesetzes vom 7. Oktober 1983 über den Umweltschutz1) und Art. 45 des Bundesgesetzes vom
+24. Januar 1991 über den Schutz der Gewässer2),
 beschliesst:
 
 1. Abschnitt: Grundsätze und allgemeine Bestimmungen
@@ -136,7 +136,7 @@ Er kann Richtlinien erlassen.
 4
 
 Er kann im Rahmen seiner Finanzkompetenzen den Entscheid über die
-Gewährung von Kantonsbeiträgen nach diesem Gesetz1) an das Departement Bau und Volkswirtschaft delegieren. *
+Gewährung von Kantonsbeiträgen nach diesem Gesetz 3) an das Departement Bau und Volkswirtschaft delegieren. *
 5
 
 Der Regierungsrat vereinbart mit dem Bund mehrjährige Programmvereinbarungen im Bereich von Lärm- und Schallschutzmassnahmen bei Sanierungen von Strassen. Beträgt der Kantonsanteil an den Programmkosten
@@ -163,7 +163,7 @@ Der Regierungsrat bestellt ein Amt für Umwelt.
 2
 
 Es ist die kantonale Fachstelle im Sinne von Art. 42 Umweltschutzgesetz,
-Art. 49 Gewässerschutzgesetz sowie Art. 12 der Verordnung über die Umweltverträglichkeitsprüfung vom 19. Oktober 19882). Das Amt ist ferner
+Art. 49 Gewässerschutzgesetz sowie Art. 12 der Verordnung über die Umweltverträglichkeitsprüfung vom 19. Oktober 19884). Das Amt ist ferner
 zentrale Anlauf- und Koordinationsstelle für Fragen im Zusammenhang mit
 der Nutzung und dem Schutz der Ressource Wasser.
 3
@@ -174,8 +174,8 @@ Das Amt vollzieht das Gesetz und die darauf gestützten Verordnungen sowie die v
 Es berät Behörden, Betriebe sowie Private und empfiehlt Massnahmen zur
 Verminderung der Umweltbelastung.
 
-1)
-2)
+3)
+4)
 
 Art. 13 und 14 sowie 18 und 19
 UVPV (SR 814.011)
@@ -213,7 +213,7 @@ Art. 9
 Für den Vollzug können die zuständigen Behörden öffentlichrechtliche Körperschaften, Private oder private Organisationen beiziehen. Diesen können
 namentlich Prüf-, Kontroll- und Überwachungsaufgaben übertragen werden
 sowie die Kompetenz, die Behebung festgestellter Mängel zu verfügen. Die
-gängigen Ausstandsregeln finden Anwendung1). Die zuständige Behörde erteilt den zum Vollzug beigezogenen Dritten Leistungsaufträge und überprüft
+gängigen Ausstandsregeln finden Anwendung5). Die zuständige Behörde erteilt den zum Vollzug beigezogenen Dritten Leistungsaufträge und überprüft
 periodisch deren Tätigkeit.
 Art. 10
 
@@ -224,8 +224,7 @@ System der privaten Kontrolle
 Der Regierungsrat kann ein System der privaten Kontrolle einrichten, durch
 welches Dritte befugt werden, mit ihrer Unterschrift zu bestätigen, dass die
 massgebenden Bestimmungen des Umwelt- und Gewässerschutzrechtes
-bei Projektierung, Ausführung oder Betrieb einer Anlage eingehalten werden.
-Die Verordnung regelt die Einzelheiten.
+bei Projektierung, Ausführung oder Betrieb einer Anlage eingehalten werden. Die Verordnung regelt die Einzelheiten.
 Art. 11
 
 Kooperationsverträge
@@ -235,7 +234,7 @@ Kooperationsverträge
 Das Departement Bau und Volkswirtschaft kann mit Unternehmen oder
 Branchenverbänden Kooperationsverträge abschliessen. *
 
-1)
+5)
 
 4
 
@@ -257,7 +256,7 @@ Auskunftspflicht
 1
 
 Grundeigentümerinnen und Grundeigentümer sowie Inhaberinnen und Inhaber von Anlagen sind verpflichtet, den Behörden die für den Vollzug erforderlichen Auskünfte zu erteilen und nötigenfalls Abklärungen durchzuführen
-oder zu dulden.1)
+oder zu dulden.6)
 III. Förderung und Beiträge
 Art. 13
 
@@ -293,7 +292,7 @@ Förderbeiträge des Kantons betragen höchstens 40 % der anrechenbaren
 Kosten. Sie werden abgestuft nach dem Gewicht, welches die zu unterstützende Massnahme für das Erreichen der Ziele dieses Gesetzes hat. Der
 Beitragssatz kann auf höchstens 60 % erhöht werden, wenn Gemeinden bei
 beitragsberechtigten Planungen, Massnahmen oder Projekten zusammenarbeiten.
-1)
+6)
 
 Art. 46 Abs. 1 USG (SR 814.01)
 
@@ -317,8 +316,7 @@ Beiträge an Abfallbehandlungs- und Gewässerschutzanlagen
 
 1
 
-Der Kanton kann an Massnahmen und Anlagen zur Abfallbehandlung und
--verwertung sowie zum Schutz der Gewässer Beiträge bis zu 40 % der anrechenbaren Kosten entrichten sowie Darlehen und Bürgschaften gewähren,
+Der Kanton kann an Massnahmen und Anlagen zur Abfallbehandlung und verwertung sowie zum Schutz der Gewässer Beiträge bis zu 40 % der anrechenbaren Kosten entrichten sowie Darlehen und Bürgschaften gewähren,
 soweit diese nicht durch Beiträge und Gebühren der Verursacherinnen oder
 Verursacher finanziert werden können und an ihnen ein öffentliches Interesse besteht. Die Beiträge werden nach dem öffentlichen Interesse an der Anlage oder Massnahme abgestuft. Näheres regelt die Verordnung.
 2
@@ -367,7 +365,7 @@ Spezialfinanzierungen
 
 Die Gemeinden führen für die öffentliche Abfallbewirtschaftung und für die
 Siedlungsentwässerung je eine separate Rechnung nach den Grundsätzen
-der Spezialfinanzierung1). Die Rechnungen sind mittelfristig ausgeglichen zu
+der Spezialfinanzierung7). Die Rechnungen sind mittelfristig ausgeglichen zu
 führen. Für die Einführung dieser Rechnungen gilt eine Übergangsfrist von
 fünf Jahren ab Inkrafttreten dieses Gesetzes.
 2
@@ -408,7 +406,7 @@ pro Tonne Siedlungsabfall. Die Abgabe wird bei den Gemeinden erhoben.
 3
 
 Der Kantonsrat legt mit dem Budget die Höhe der Abgabe fest und berücksichtigt dabei die bestehenden und zu erwartenden Verpflichtungen.
-1)
+7)
 
 Art. 17 Finanzhaushaltsgesetz (bGS 612.0)
 
@@ -510,7 +508,7 @@ Bewilligungs- und Meldepflicht
 
 1
 
-Die Erstellung oder Änderung von Bauten und Anlagen, die Änderung bestehender Nutzungen sowie Eingriffe ins gewachsene Terrain sind bewilligungspflichtig, wenn sie Einwirkungen1) auf die Umwelt zur Folge haben.
+Die Erstellung oder Änderung von Bauten und Anlagen, die Änderung bestehender Nutzungen sowie Eingriffe ins gewachsene Terrain sind bewilligungspflichtig, wenn sie Einwirkungen8) auf die Umwelt zur Folge haben.
 2
 
 Soweit die kantonale oder eidgenössische Gesetzgebung nichts anderes
@@ -525,10 +523,10 @@ Koordinationspflicht
 
 1
 
-Sind für Vorhaben, die nach diesem Gesetz bewilligungspflichtig sind, weitere Bewilligungen erforderlich, so richtet sich die Koordination der Bewilligungsverfahren nach dem Gesetz über die Raumplanung und das Baurecht2).
+Sind für Vorhaben, die nach diesem Gesetz bewilligungspflichtig sind, weitere Bewilligungen erforderlich, so richtet sich die Koordination der Bewilligungsverfahren nach dem Gesetz über die Raumplanung und das Baurecht9).
 
-1)
-2)
+8)
+9)
 
 Vgl. Art. 7 Abs. 1 USG (SR 814.01)
 Art. 99 f. Gesetz über die Raumplanung und das Baurecht (Baugesetz; bGS 721.1)
@@ -577,7 +575,7 @@ Ereignisdienste
 
 1
 
-Die Koordination der Ereignisdienste im Sinne der Störfallverordnung1) fällt
+Die Koordination der Ereignisdienste im Sinne der Störfallverordnung 10) fällt
 in die Zuständigkeit der Assekuranz von Appenzell A.Rh.
 II. Immissionsschutz
 Art. 26
@@ -590,10 +588,10 @@ a) Stationäre Anlagen
 1
 
 Das Amt für Umwelt vollzieht unter Vorbehalt von Abs. 2 die Vorschriften
-der Luftreinhalte-Verordnung2) über stationäre Anlagen.
+der Luftreinhalte-Verordnung11) über stationäre Anlagen.
 
-1)
-2)
+10)
+11)
 
 Art. 14 StFV (SR 814.012)
 LRV (SR 814.318.142.1)
@@ -606,8 +604,8 @@ Ausserrhodische Gesetzessammlung
 
 2
 
-Die Gemeinden vollziehen die Vorschriften der Luftreinhalte-Verordnung für
-folgende Anlagen:
+Die Gemeinden vollziehen die Vorschriften der Luftreinhalte-Verordnung
+für folgende Anlagen:
 a)
 
 b)
@@ -633,7 +631,7 @@ b) Massnahmenpläne
 1
 
 Steht fest oder ist zu erwarten, dass übermässige lmmissionen auftreten,
-so erstellt der Regierungsrat einen Plan der Massnahmen, die zu ihrer Verhinderung oder Beseitigung nötig sind.1)
+so erstellt der Regierungsrat einen Plan der Massnahmen, die zu ihrer Verhinderung oder Beseitigung nötig sind.12)
 2
 
 Die betroffenen Gemeinden wirken bei der Ausarbeitung und Durchführung
@@ -661,7 +659,7 @@ a) Lärmempfindlichkeitsstufen
 
 Die Zuordnung der Empfindlichkeitsstufen erfolgt im Rahmen der Nutzungsplanung durch die Gemeinden.
 
-1)
+12)
 
 Art. 31 LRV
 
@@ -676,7 +674,8 @@ b) Emissionskontrolle bei Fahrzeugen
 
 1
 
-Für die Kontrolle der Emissionsbegrenzungen bei Fahrzeugen1) ist das Departement Inneres und Sicherheit zuständig. *
+Für die Kontrolle der Emissionsbegrenzungen bei Fahrzeugen 13) ist das
+Departement Inneres und Sicherheit zuständig. *
 Art. 31
 
 c) Vollzug Lärmschutz durch die Gemeinden
@@ -684,26 +683,26 @@ c) Vollzug Lärmschutz durch die Gemeinden
 1
 
 Müssen bei beweglichen Geräten und Maschinen betriebliche oder bauliche Massnahmen oder Massnahmen für einen sachgerechten Unterhalt
-angeordnet werden2), sind dafür die Gemeinden zuständig.
+angeordnet werden14), sind dafür die Gemeinden zuständig.
 2
 
 Sie prüfen im Rahmen des Baubewilligungsverfahrens, ob die Vorschriften
-betreffend Emissionsbegrenzungen für neue und geänderte ortsfeste Anlagen eingehalten werden.3)
+betreffend Emissionsbegrenzungen für neue und geänderte ortsfeste Anlagen eingehalten werden.15)
 3
 
-Bei bestehenden ortsfesten Anlagen ordnen sie die erforderlichen Sanierungen und Schallschutzmassnahmen an und kontrollieren deren Vollzug.4)
+Bei bestehenden ortsfesten Anlagen ordnen sie die erforderlichen Sanierungen und Schallschutzmassnahmen an und kontrollieren deren Vollzug. 16)
 Die Zuständigkeit nach Art. 32 bleibt vorbehalten.
 4
 
 Wenn bei Gemeindestrassen Grund zur Annahme besteht, dass die
 massgebenden Belastungsgrenzwerte für Aussenlärm überschritten sind
 oder ihre Überschreitung zu erwarten ist, erstellen die Gemeinden den
-Lärmbelastungskataster und die Sanierungsprojekte gemäss LärmschutzVerordnung.5)
+Lärmbelastungskataster und die Sanierungsprojekte gemäss LärmschutzVerordnung.17)
 5
 
 Die Gemeinden vollziehen die Bestimmungen der Lärmschutz-Verordnung
-für die Ausscheidung und Erschliessung von Bauzonen 6) und die Erteilung
-von Baubewilligungen in lärmbelasteten Gebieten7) sowie für den Schallschutz an neuen Gebäuden8).
+für die Ausscheidung und Erschliessung von Bauzonen 18) und die Erteilung
+von Baubewilligungen in lärmbelasteten Gebieten 19) sowie für den Schallschutz an neuen Gebäuden20).
 Art. 32
 
 d) Lärmschutz an Staatsstrassen
@@ -713,23 +712,23 @@ d) Lärmschutz an Staatsstrassen
 Bei Staatsstrassen erstellt das Tiefbauamt den Lärmbelastungskataster
 und die Mehrjahrespläne sowie die Sanierungsprojekte gemäss Lärmschutzverordnung. Das Departement Bau und Volkswirtschaft orientiert die
 Gemeinden über beabsichtigte Massnahmen. *
-1)
+13)
 
 Art. 3 Lärmschutzverordnung (LSV; SR 814.41)
 Art. 4 Abs. 2 LSV (SR 814.41)
-3)
+15)
 Art. 7 ff. LSV
-4)
+16)
 Art. 13 ff. LSV
-5)
+17)
 Art. 24 ff. LSV
-6)
+18)
 Art. 29 f. LSV
-7)
+19)
 Art. 31 LSV
-8)
+20)
 Art. 32 ff. LSV
-2)
+14)
 
 12
 
@@ -743,7 +742,7 @@ e) Schall und Laser
 
 1
 
-Die Gemeinden vollziehen die Schall- und Laserverordnung9) in Bezug auf
+Die Gemeinden vollziehen die Schall- und Laserverordnung 21) in Bezug auf
 die Schalleinwirkungen.
 2
 
@@ -773,9 +772,9 @@ b) Überwachung der Abfallentsorgung
 
 1
 
-Die Gemeinden sorgen dafür, dass Siedlungsabfälle und Sonderabfälle aus
-Haushaltungen und Kleingewerbe vorschriftsgemäss beseitigt werden. Sie
-kontrollieren die korrekte Entsorgung der Abfälle auf Baustellen.
+Die Gemeinden sorgen dafür, dass Siedlungsabfälle und Sonderabfälle
+aus Haushaltungen und Kleingewerbe vorschriftsgemäss beseitigt werden.
+Sie kontrollieren die korrekte Entsorgung der Abfälle auf Baustellen.
 2
 
 Das Amt für Umwelt ist zuständig für die Überwachung der korrekten Entsorgung resp. Verwertung der übrigen Abfälle.
@@ -797,7 +796,7 @@ Abfälle dürfen nur in dafür zugelassenen Anlagen verbrannt werden.
 
 Trockene, natürliche Wald-, Feld- und Gartenabfälle dürfen im Freien verbrannt werden, sofern keine übermässigen Immissionen entstehen.
 
-9)
+21)
 
 Verordnung über den Schutz des Publikums von Veranstaltungen vor gesundheitsgefährdenden Schalleinwirkungen und Laserstrahlen (SR 814.49)
 
@@ -937,14 +936,13 @@ a) Festlegung von Einzugsgebieten
 
 Das Departement Bau und Volkswirtschaft legt für Siedlungsabfälle sowie
 für Abfälle aus dem öffentlichen Strassenunterhalt und aus der öffentlichen
-Abwasserreinigung nach Anhörung der Gemeinden Einzugsgebiete fest.1)
+Abwasserreinigung nach Anhörung der Gemeinden Einzugsgebiete fest. 22)
 Sie kann bestimmen, mit welchen Transportmitteln die Abfälle den Anlagen
 zugeführt werden dürfen und bei überkommunalen Anlagen nach Anhörung
 der Gemeinden den Kostenteiler festlegen. *
 2
 
-Bei Bedarf kann das Departement Bau und Volkswirtschaft auch für weitere
-Abfallarten Einzugsgebiete festlegen. *
+Bei Bedarf kann das Departement Bau und Volkswirtschaft auch für weitere Abfallarten Einzugsgebiete festlegen. *
 Art. 47
 
 b) Abgabepflicht
@@ -956,8 +954,8 @@ Siedlungsabfällen verpflichtet, diese an die vorgesehenen Sammlungen,
 Sammelstellen oder Abfallanlagen zu übergeben.
 2
 
-Das Departement Bau und Volkswirtschaft kann bestimmen, dass einer Abfallanlage auch Abfälle aus einem anderen Einzugsgebiet zugeführt werden,
-namentlich wenn: *
+Das Departement Bau und Volkswirtschaft kann bestimmen, dass einer
+Abfallanlage auch Abfälle aus einem anderen Einzugsgebiet zugeführt werden, namentlich wenn: *
 a)
 b)
 c)
@@ -981,7 +979,7 @@ Als Sicherstellung sind Fr. 30 000.– je Hektare maximal offener Deponiefläche
 Regierungsrat eine höhere Sicherstellung festlegen. Die Verordnung regelt
 die Einzelheiten.
 
-1)
+22)
 
 Art. 31b USG
 
@@ -1017,19 +1015,20 @@ a) Sanierung von belasteten Standorten
 Die Sanierung von Standorten, welche durch Abfälle belastet sind, ist Aufgabe der Verursacherinnen oder Verursacher und richtet sich nach der Bundesgesetzgebung.
 2
 
-Aus dem Abfallfonds werden finanziert1): *
+Aus dem Abfallfonds werden finanziert23): *
 
 a)
 
 b)
 
-der Kostenanteil der Verursacherinnen oder Verursacher, die nicht ermittelt werden können oder zahlungsunfähig sind
-(Art. 32d Abs. 3 USG2));
+der Kostenanteil der Verursacherinnen oder Verursacher, die nicht
+ermittelt werden können oder zahlungsunfähig sind
+(Art. 32d Abs. 3 USG24));
 die Kosten für die notwendigen Untersuchungsmassnahmen für im
 Kataster der belasteten Standorte eingetragene oder dafür vorgesehene Standorte, wenn die Untersuchung ergibt, dass keine Belastung
 vorliegt (Art. 32d Abs. 5 USG)
 
-Art. 50a * Sanierung von Schiessanlagen3)
+Art. 50a * Sanierung von Schiessanlagen25)
 1
 
 Die Kosten der Sanierung des Kugelfangs tragen die Verursacherinnen
@@ -1042,9 +1041,9 @@ beabsichtigte standortübliche Bewirtschaftungsart ohne Gefährdung von
 Menschen, Tieren und Pflanzen möglich ist (Art. 34 Abs. 3 USG), werden
 aus dem Abfallfonds finanziert.
 
-1)
-2)
-3)
+23)
+24)
+25)
 
 Art. 18 Abs. 4 lit. g
 SR 814.01
@@ -1093,7 +1092,7 @@ Art. 54
 1
 
 Für die Kontrolle und die Fachberatung betreffend der Verwendung von
-Pflanzenschutzmitteln in der Landwirtschaft im Sinne der Chemikalien-Risikoreduktions-Verordnung1) ist das Departement Bau und Volkswirtschaft zuständig. *
+Pflanzenschutzmitteln in der Landwirtschaft im Sinne der Chemikalien-Risikoreduktions-Verordnung26) ist das Departement Bau und Volkswirtschaft zuständig. *
 VI. Gefährliche Güter: Beförderung
 
 (2.6.)
@@ -1101,10 +1100,10 @@ VI. Gefährliche Güter: Beförderung
 Art. 55
 1
 
-Für den Vollzug der Verordnung über Gefahrengutbeauftragte für die Beförderung gefährlicher Güter auf Strasse, Schiene und Gewässern2) ist das Amt
-für Umwelt zuständig.
-1)
-2)
+Für den Vollzug der Verordnung über Gefahrengutbeauftragte für die Beförderung gefährlicher Güter auf Strasse, Schiene und Gewässern 27) ist das
+Amt für Umwelt zuständig.
+26)
+27)
 
 Anhang 2.5 Chemikalien-Risikoreduktions-Verordnung (ChemRRV; SR 814.81)
 Gefahrengutbeauftragtenverordnung (GGBV; SR 741.622)
@@ -1122,7 +1121,7 @@ Art. 56
 1
 
 Soweit das Bundesrecht keine Vorschriften enthält, bezeichnet der Regierungsrat das Verfahren und die Prüfbehörde. Er legt auf dem Verordnungsweg Fristen für die Behandlung fest. *
-VIII. Umgang mit Organismen1)
+VIII. Umgang mit Organismen28)
 
 (2.8.)
 
@@ -1143,7 +1142,7 @@ Art. 57
 
 (3.1.)
 
-Begriffe2)
+Begriffe29)
 
 1
 
@@ -1156,8 +1155,8 @@ von bebauten oder befestigten Flächen abfliessende Niederschlagswasser
 Als verschmutztes Abwasser gilt Abwasser, das ein Gewässer, in das es
 gelangt, verunreinigen kann.
 
-1)
-2)
+28)
+29)
 
 Art. 29 ff. USG
 Vgl. Art. 4 GSchG
@@ -1230,8 +1229,8 @@ a)
 b)
 c) *
 
-den Vollzug der Bestimmungen über die Düngerberatung1);
-die Überprüfung der Düngerbilanz2):
+den Vollzug der Bestimmungen über die Düngerberatung30);
+die Überprüfung der Düngerbilanz31):
 die Ausnahmebewilligung der Anwendung von Düngern im Wald.
 
 Art. 63
@@ -1249,12 +1248,12 @@ d)
 e)
 
 Die Verbauung, die Korrektion, das Überdecken und das Eindolen
-von Fliessgewässern;3)
+von Fliessgewässern;32)
 das Spülen und Entleeren von Stauräumen sowie die Rückgabe von
-Treibgut ins Gewässer;4)
-das Ausbeuten von Kies, Sand und anderem Material in Fliessgewässern;5)
-die Sicherung angemessener Restwassermengen;6)
-die Entnahme und Einleitung von Wasser oder Abwasser.7)
+Treibgut ins Gewässer;33)
+das Ausbeuten von Kies, Sand und anderem Material in Fliessgewässern;34)
+die Sicherung angemessener Restwassermengen;35)
+die Entnahme und Einleitung von Wasser oder Abwasser.36)
 
 II. Finanzierung
 Art. 64
@@ -1271,21 +1270,21 @@ Die Gemeinden oder Korporationen regeln Bau, Betrieb und Finanzierung
 
 Das Reglement bedarf der Genehmigung des Regierungsrates.
 
-1)
+30)
 
 Art. 51 GSchG
 Art. 14 Abs. 1 GSchG
-3)
+32)
 Art. 37 f. GSchG
-4)
+33)
 Art. 40 f. GSchG
-5)
+34)
 Art. 44 GSchG
-6)
+35)
 Art. 29 ff. GSchG
-7)
+36)
 Art. 42 GSchG
-2)
+31)
 
 21
 
@@ -1349,11 +1348,10 @@ Die Aufwendungen des Kantons und der Gemeinden für die Sanierung öffentlicher 
 
 Ausserrhodische Gesetzessammlung
 
-814.0
-
 III. Planerischer Schutz
 Art. 69
 
+814.0
 (3.3.)
 
 Gewässerschutzbereiche
@@ -1446,15 +1444,14 @@ Provisorische Grundwasserschutzzonen
 
 Liegt ein Vorhaben, das nach Art. 79 ff. bewilligungspflichtig ist, in einem
 Gebiet, für welches die Grundwasserschutzzonen und -areale erst provisorisch ausgeschieden sind und kann nicht ausgeschlossen werden, dass das
-Vorhaben dem Grundwasserschutz widerspricht, erlässt der Gemeinderat
-eine Planungszone gemäss Baugesetz1).
+Vorhaben dem Grundwasserschutz widerspricht, erlässt der Gemeinderat eine Planungszone gemäss Baugesetz37).
 2
 
 Die zuständigen Stellen, in deren Interesse die provisorische Schutzzone
 ausgeschieden worden ist, prüfen, ob das Gebiet aus dem Schutz entlassen
 werden kann. Ist dies nicht möglich, so ist unverzüglich das für einen definitiven Schutz erforderliche Verfahren nach Art. 71 einzuleiten.
 
-1)
+37)
 
 Art. 54 f. (bGS 721.1)
 
@@ -1488,15 +1485,14 @@ Grundsatz
 1
 
 Für den Neu- und Umbau von Bauten und Anlagen ist eine Bewilligung im
-Sinne des Gewässerschutzgesetzes1) erforderlich. Eine solche ist auch erforderlich für bauliche Änderungen und für Nutzungsänderungen sowie für
+Sinne des Gewässerschutzgesetzes38) erforderlich. Eine solche ist auch erforderlich für bauliche Änderungen und für Nutzungsänderungen sowie für
 Änderungen im Maschinenpark oder bei betrieblichen Abläufen in Industrie-,
-Gewerbe- und Dienstleistungsbetrieben, sofern sie Auswirkungen auf Menge
-oder Zusammensetzung des Abwassers haben. Reine Unterhaltsmassnahmen an bestehenden Bauten und Anlagen bedürfen keiner gewässerschutzrechtlichen Bewilligung.
+Gewerbe- und Dienstleistungsbetrieben, sofern sie Auswirkungen auf Menge oder Zusammensetzung des Abwassers haben. Reine Unterhaltsmassnahmen an bestehenden Bauten und Anlagen bedürfen keiner gewässerschutzrechtlichen Bewilligung.
 2
 
-Die Gesuche werden unter Vorbehalt von Art. 80 und 81 durch die Gemeinden behandelt. Baubewilligungen dürfen nur erteilt werden, wenn die Liegenschaft abwassertechnisch saniert ist. Die abwassertechnische Sanierung
-einer Liegenschaft mittels Einzelreinigungsanlage oder Stapelung/Abfuhr
-des Abwassers bedarf der Zustimmung des Amtes für Umwelt.
+Die Gesuche werden unter Vorbehalt von Art. 80 und 81 durch die
+Gemeinden behandelt. Baubewilligungen dürfen nur erteilt werden, wenn die
+Liegenschaft abwassertechnisch saniert ist. Die abwassertechnische Sanierung einer Liegenschaft mittels Einzelreinigungsanlage oder Stapelung/Abfuhr des Abwassers bedarf der Zustimmung des Amtes für Umwelt.
 3
 
 Werden mit einer Bewilligung nach Abs. 1 und 2 Bedingungen und Auflagen verknüpft, kontrolliert deren Einhaltung, wer sie verfügt hat.
@@ -1511,7 +1507,7 @@ Umwelt zuständig:
 a)
 b)
 c)
-1)
+38)
 
 öffentliche Abwasserreinigungsanlagen;
 Industrie-, Gewerbe- und Dienstleistungsbetriebe mit abwasserproduzierenden Anlagen;
@@ -1553,7 +1549,7 @@ Versickerung von nicht verschmutztem Abwasser
 
 1
 
-Die Gemeinde bewilligt die Versickerung von nicht verschmutztem Abwasser1).
+Die Gemeinde bewilligt die Versickerung von nicht verschmutztem Abwasser39).
 2
 
 In folgenden Fällen ist das Amt für Umwelt zuständig:
@@ -1564,13 +1560,14 @@ c)
 
 wenn nach Art. 80 eine kantonale Bewilligung erforderlich ist;
 bei der Ausbeutung von Kies, Sand und anderen Materialien;
-wenn es sich um die Versickerung einer erheblichen Menge nicht verschmutzten Abwassers handelt.
+wenn es sich um die Versickerung einer erheblichen Menge nicht
+verschmutzten Abwassers handelt.
 
 3
 
-Wenn die Versickerung des Meteorwassers über die Strassenschulter erfolgt, ist bei Staatsstrassen das Tiefbauamt zuständig. Liegt die Strasse bzw.
-ein Strassenstück in einem Gebiet gemäss Art. 80 Abs. 2, ist das Amt für
-Umwelt zuständig.
+Wenn die Versickerung des Meteorwassers über die Strassenschulter erfolgt, ist bei Staatsstrassen das Tiefbauamt zuständig. Liegt die Strasse
+bzw. ein Strassenstück in einem Gebiet gemäss Art. 80 Abs. 2, ist das Amt
+für Umwelt zuständig.
 
 4. Abschnitt: Schluss- und Übergangsbestimmungen
 Art. 82
@@ -1581,13 +1578,13 @@ Rechtsschutz
 
 1
 
-Der Rechtsschutz richtet sich unter Vorbehalt der bundesrechtlichen Bestimmungen nach dem Gesetz über die Verwaltungsrechtspflege.2)
-1)
-
-2)
+Der Rechtsschutz richtet sich unter Vorbehalt der bundesrechtlichen Bestimmungen nach dem Gesetz über die Verwaltungsrechtspflege.40)
+39)
 
 Vgl. die Definition des Begriffs «verschmutztes Abwasser» in Art. 56 dieses Gesetzes
 VRPG (bGS 143.1)
+
+40)
 
 26
 
@@ -1601,7 +1598,7 @@ Gegen Beschlüsse der Gemeinderäte kann beim Departement Bau
 und Volkswirtschaft Rekurs erhoben werden. *
 3
 
-Die Koordination im Rechtsmittelverfahren richtet sich nach dem Baugesetz.1)
+Die Koordination im Rechtsmittelverfahren richtet sich nach dem Baugesetz.41)
 Art. 83
 
 Ersatzvornahme
@@ -1622,8 +1619,7 @@ Wenn nicht Gefahr im Verzug liegt, muss die Ersatzvornahme unter Ansetzung einer
 Kosten angedroht werden.
 4
 
-Vernachlässigt eine Gemeinde ihre Vollzugspflichten, verfügt an ihrer Stelle
-das sachlich zuständige Departement des Regierungsrates die erforderlichen Massnahmen.
+Vernachlässigt eine Gemeinde ihre Vollzugspflichten, verfügt an ihrer Stelle das sachlich zuständige Departement des Regierungsrates die erforderlichen Massnahmen.
 Art. 84
 
 Anmerkung im Grundbuch
@@ -1637,7 +1633,7 @@ des Gesuchstellers im Grundbuch anmerken lassen.
 Auf Kosten des Kantons werden im Grundbuch ferner angemerkt die im
 Kataster der belasteten Standorte aufgeführten sowie die in einer rechtskräftigen Grundwasserschutzzone S liegenden Grundstücke.
 
-1)
+41)
 
 Art. 98 f. (bGS 721.1)
 
@@ -1652,7 +1648,7 @@ Strafbestimmungen
 
 1
 
-Wer den bundesrechtlichen Vorschriften über den Umwelt- und Gewässerschutz1)2), diesem Gesetz oder den darauf gestützen Verordnungen oder
+Wer den bundesrechtlichen Vorschriften über den Umwelt- und Gewässerschutz42)43), diesem Gesetz oder den darauf gestützen Verordnungen oder
 Verfügungen zuwiderhandelt, wird, soweit keine anderen Strafbestimmungen zur Anwendung kommen, mit Busse bis zu Fr. 100 000.– bestraft. *
 2
 
@@ -1660,7 +1656,7 @@ Versuch und Gehilfenschaft sind strafbar.
 
 3
 
-Art. 6 und 7 des Bundesgesetzes über das Verwaltungsstrafrecht3) sind
+Art. 6 und 7 des Bundesgesetzes über das Verwaltungsstrafrecht 44) sind
 sinngemäss anwendbar. *
 4
 
@@ -1674,25 +1670,9 @@ Vollzugsvorschriften
 
 Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes notwendigen
 Bestimmungen.
-2
+2–4
 
-Er bestellt eine Umwelt- und Gewässerschutzkommission. *
-
-3
-
-Die Umwelt- und Gewässerschutzkommission wird von Amtes wegen von
-der Direktorin oder dem Direktor des Departements Bau und Volkswirtschaft
-präsidiert. *
-4
-
-Die Kommission hat namentlich folgende Aufgaben und Befugnisse:
-
-a)
-b)
-
-Behandlung wichtiger umweltpolitischer Fragen sowie von Fragen
-des Vollzugs dieses Gesetzes;
-Mitwirkung bei der Erarbeitung rechtlicher Grundlagen.
+…*
 
 Art. 87
 
@@ -1700,27 +1680,9 @@ Anpassung an das neue Recht
 
 1
 
-Mit dem Inkrafttreten dieses Gesetzes sind widersprechende Bestimmungen in kantonalen oder kommunalen Erlassen4) aufgehoben; an ihrer Stelle
+Mit dem Inkrafttreten dieses Gesetzes sind widersprechende Bestimmungen in kantonalen oder kommunalen Erlassen45) aufgehoben; an ihrer Stelle
 gelten die entsprechenden Bestimmungen dieses Gesetzes. Abs. 2 bleibt
 vorbehalten.
-
-1)
-
-SR 814.01
-SR 814.20
-3)
-SR 313.0
-4)
-Insbesondere: Gesetz vom 24. April 1994 über die Einführung des Bundesgesetzes
-über den Umweltschutz und über den Schutz der Gewässer (lf. Nr. 499)
-2)
-
-28
-
-Ausserrhodische Gesetzessammlung
-
-814.0
-
 2
 
 Grundwasserschutzzonen-Reglemente, die vor Inkrafttreten dieses Gesetzes genehmigt worden sind, bleiben bis zu ihrer Anpassung an die Bestimmungen dieses Gesetzes in Kraft. Die öffentliche Auflage der angepassten
@@ -1733,6 +1695,23 @@ Art. 88
 
 Mit dem Inkrafttreten dieses Gesetzes sind alle bewilligungspflichtigen Vorhaben, über welche noch nicht rechtskräftig entschieden ist, materiell nach
 den neuen Vorschriften zu beurteilen.
+42)
+
+SR 814.01
+SR 814.20
+44)
+SR 313.0
+45)
+Insbesondere: Gesetz vom 24. April 1994 über die Einführung des Bundesgesetzes
+über den Umweltschutz und über den Schutz der Gewässer (lf. Nr. 499)
+43)
+
+28
+
+Ausserrhodische Gesetzessammlung
+
+814.0
+
 2
 
 Behörden, die nach neuem Recht nicht mehr zuständig sind, haben die bei
@@ -1743,15 +1722,15 @@ Art. 89
 
 Referendum und Inkrafttreten
 
-Das Gesetz untersteht dem fakultativen Referendum.1)
+Das Gesetz untersteht dem fakultativen Referendum.46)
 
 2
 
 Der Regierungsrat bestimmt, unter Vorbehalt der Genehmigung von Art. 84
-durch den Bundesrat, das Inkrafttreten dieses Gesetzes.2)
+durch den Bundesrat, das Inkrafttreten dieses Gesetzes.47)
 
-1)
-2)
+46)
+47)
 
 Die Referendumsfrist ist am 20. April 2004 unbenutzt abgelaufen.
 1. Oktober 2005 (ausgenommen Art. 77 und 78; vgl. RRB vom 16. August 2005).
@@ -2026,27 +2005,42 @@ Beschluss
 11.05.2015
 11.05.2015
 20.03.2017
+31.10.2022
+31.10.2022
+31.10.2022
 
 Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2018
+01.06.2023
+01.06.2023
+01.06.2023
 
 Element
 Art. 86 Abs. 2
 Art. 86 Abs. 3
 Art. 83 Abs. 2
+Art. 86 Abs. 2
+Art. 86 Abs. 3
+Art. 86 Abs. 4
 
 Änderung
 geändert
 geändert
 geändert
+aufgehoben
+aufgehoben
+aufgehoben
 
 814.0
 Lf. Nr. / Abl.
 1287 / 2015, S. 588
 1287 / 2015, S. 588
 1334 / 2017, S. 325
+1473 / 04.11.2022
+1473 / 04.11.2022
+1473 / 04.11.2022
 
 31
 
@@ -2317,27 +2311,42 @@ Ausserrhodische Gesetzessammlung
 Element
 Art. 85 Abs. 4
 Art. 86 Abs. 2
+Art. 86 Abs. 2
 Art. 86 Abs. 3
+Art. 86 Abs. 3
+Art. 86 Abs. 4
 
 Beschluss
 26.06.2006
 11.05.2015
+31.10.2022
 11.05.2015
+31.10.2022
+31.10.2022
 
 Inkrafttreten
 01.01.2007
 01.01.2016
+01.06.2023
 01.01.2016
+01.06.2023
+01.06.2023
 
 Änderung
 aufgehoben
 geändert
+aufgehoben
 geändert
+aufgehoben
+aufgehoben
 
 814.0
 Lf. Nr. / Abl.
 950 / 2006, S. 541
 1287 / 2015, S. 588
+1473 / 04.11.2022
 1287 / 2015, S. 588
+1473 / 04.11.2022
+1473 / 04.11.2022
 
 33
