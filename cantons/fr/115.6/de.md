@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "115.6"
 title: "Gesetz über die finanzielle Beteiligung des Staates an den Wahlkampfkosten"
 lang: "de"
-version: "2015-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/115.6/versions/4985/show_as_json"
+version: "2023-06-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/115.6/versions/7771/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6053"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die finanzielle Beteiligung des Staates an den Wahlkampfkosten
 
 (BWKG)
 
-vom 22.06.2001 (Fassung in Kraft getreten am 01.07.2015)
+vom 22.06.2001 (Fassung in Kraft getreten am 01.06.2023)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -35,23 +35,36 @@ beschliesst:
 
 <sup>3</sup> Die Entschädigungen der Fraktionen des Grossen Rates werden in der Gesetzgebung über den Grossen Rat geregelt.
 
-###### Art. 1a Für jede Gesamterneuerungs- oder Ersatzwahl gewährter Kredit
+###### Art. 1a Für jede Gesamterneuerungs- oder Ergänzungswahl gewährter Kredit – Zusammensetzung des Betrags
 
-<sup>1</sup> Für jede Gesamterneuerungswahl wird der Betrag der Beiträge an die Wahlkampfkosten der politischen Parteien und Wählergruppen vom Grossen Rat im Voranschlag festgelegt. Dieser Kredit umfasst:
+<sup>1</sup> Für jede Gesamterneuerungswahl umfassen die Beiträge an die Wahlkampfkosten der politischen Parteien und Wählergruppen:
 
 - a) einen fixen Betrag für die allgemeinen Wahlkampfkosten;
-- b) einen geschätzten Betrag, der die Übernahme aller Kosten der gemeinsamen Arbeiten für das Verpacken und den Versand des Wahlpropagandamaterials ermöglicht.
+- b) einen Betrag, der die Übernahme aller Kosten der gemeinsamen Arbeiten für das Verpacken und den Versand des Wahlpropagandamaterials ermöglicht.
 
-<sup>2</sup> Für jede Ersatzwahl umfasst der Betrag der Beiträge an die Wahlkampfkosten der politischen Parteien und Wählergruppen:
+<sup>2</sup> Für die Ergänzungswahlen, mit Ausnahme derjenigen in den Grossen Rat, umfassen die Beiträge an die Wahlkampfkosten der politischen Parteien und Wählergruppen:
 
 - a) einen fixen Betrag für die allgemeinen Wahlkampfkosten, der der Hälfte des letzten für die betreffende Wahl in Anwendung von Absatz 1 Bst. a festgelegten Betrags entspricht;
 - b) einen Betrag, der die Übernahme aller Kosten der gemeinsamen Arbeiten für das Verpacken und den Versand des Wahlpropagandamaterials ermöglicht.
 
-<sup>3</sup> Bei den Grossratswahlen werden die Beträge nach Absatz 1 oder 2 im Verhältnis zur Zahl der am Wahltag im Stimmregister eingetragenen Wählerinnen und Wähler auf die Wahlkreise verteilt.
+<sup>3</sup> …
+
+###### Art. 1b Für jede Gesamterneuerungs- oder Ergänzungswahl gewährter Kredit – fixer Betrag für die allgemeinen Kosten
+
+<sup>1</sup> Der fixe Betrag nach Artikel 1a Abs. 1 Bst. a wird proportional zur Summe der letzten Schlussabrechnungen der Wahlkampfkosten, die nach der Gesetzgebung über die Politikfinanzierung für die kantonalen Gesamterneuerungswahlen veröffentlicht wurden, auf die nächsten Tausend abgerundet.
+
+<sup>2</sup> Er entspricht:
+
+- a) für die kantonalen Wahlen 20 % der Summe dieser Schlussabrechnungen, wobei 45 % des Betrags für die Wahl in den Grossen Rat und 55 % für die Wahl in den Staatsrat bestimmt sind;
+- b) für die nationalen Wahlen 15 % der Summe dieser Schlussabrechnungen, wobei 25 % des Betrags für die Wahl in den Ständerat und 75 % für die Wahl in den Nationalrat bestimmt sind.
+
+<sup>3</sup> Nach der Veröffentlichung der Schlussabrechnungen der Wahlkampfkosten für die kantonalen Gesamterneuerungswahlen erlässt der Staatsrat eine Verordnung, in der die Gesamtergebnisse dieser Abrechnungen und die fixen Beträge, die für die nächsten Gesamterneuerungswahlen in den Voranschlag des Staats aufgenommen werden müssen, ausdrücklich erwähnt sind.
+
+<sup>4</sup> Der Anteil der fixen Beträge für die allgemeinen Wahlkampfkosten, die für die Wahl in den Grossen Rat gewährt werden, wird im Verhältnis zur Zahl der am Wahltag im Stimmregister eingetragenen Wählerinnen und Wähler auf die Wahlkreise verteilt.
 
 ###### Art. 2 Beitrag an die allgemeinen Wahlkampfkosten – Im Allgemeinen
 
-<sup>1</sup> Bei den Gesamterneuerungs- und Ersatzwahlen wird den politischen Parteien und Wählergruppen ein Beitrag an die allgemeinen Wahlkampfkosten im Sinne von Artikel 1a Abs. 1 Bst. a und Abs. 2 Bst. a gezahlt, wenn ihre Listen oder ihre Kandidatinnen und Kandidaten mindestens den folgenden Stimmenanteil erhalten haben:
+<sup>1</sup> Bei den Gesamterneuerungs- und Ergänzungswahlen wird den politischen Parteien und Wählergruppen ein Beitrag an die allgemeinen Wahlkampfkosten im Sinne von Artikel 1a Abs. 1 Bst. a und Abs. 2 Bst. a gezahlt, wenn ihre Listen oder ihre Kandidatinnen und Kandidaten mindestens den folgenden Stimmenanteil erhalten haben:
 
 - a) 1% der gültig abgegebenen Listenstimmen bei den Nationalratswahlen;
 - b) 1% der gültig abgegebenen Kandidatenstimmen bei den Ständeratswahlen;
@@ -60,7 +73,7 @@ beschliesst:
 
 ###### Art. 3 Beitrag an die allgemeinen Wahlkampfkosten – Beschränkte Kandidatenzahl
 
-<sup>1</sup> Der Beitrag wird gemäss den ordentlichen Bestimmungen ebenfalls bei einer Wahl ausgerichtet, die infolge einer beschränkten Kandidatenzahl nach den Bestimmungen über die Wahlen ohne Einreichung von Listen durchgeführt wird.
+<sup>1</sup> Der Beitrag wird gemäss den ordentlichen Bestimmungen ebenfalls bei einer Wahl ausgerichtet, die infolge einer beschränkten Kandidatenzahl nach den Bestimmungen über die offenen Wahlen durchgeführt wird.
 
 <sup>2</sup> Es können jedoch nur die politischen Parteien und Wählergruppen, die eine Liste eingereicht haben, in den Genuss eines Beitrags kommen.
 
@@ -114,6 +127,10 @@ beschliesst:
 
 <sup>2</sup> Ihre Entscheide können mit Beschwerde gemäss dem Gesetz über die Verwaltungsrechtspflege angefochten werden.
 
+###### Art. 8a Übergangsrecht zur Änderung vom 24. März 2023
+
+<sup>1</sup> Für die nationalen Wahlen 2023 muss für die Aufteilung nach Artikel 1b Abs. 2 Bst. b der Betrag berücksichtigt werden, der vom Grossen Rat bei der Verabschiedung des Voranschlags 2023 festgelegt wurde.
+
 ###### Art. 9 Änderung bisherigen Rechts
 
 <sup>1</sup> Ist das Gesetz vom 18. Februar 1976 über die Ausübung der bürgerlichen Rechte (SGF 115.1) bei den kantonalen Wahlen 2001 noch anwendbar, so wird es wie folgt geändert:
@@ -143,6 +160,15 @@ BL/AGS 2001 f 290 / d 293
 | 07.10.2014 | Art. 4c | eingefügt | 01.07.2015 | 2014_077 |
 | 07.10.2014 | Abschnitt 2 | aufgehoben | 01.07.2015 | 2014_077 |
 | 07.10.2014 | Abschnitt 3 | aufgehoben | 01.07.2015 | 2014_077 |
+| 24.03.2023 | Art. 1a | Titel geändert | 01.06.2023 | 2023_038 |
+| 24.03.2023 | Art. 1a Abs. 1 | geändert | 01.06.2023 | 2023_038 |
+| 24.03.2023 | Art. 1a Abs. 1, b) | geändert | 01.06.2023 | 2023_038 |
+| 24.03.2023 | Art. 1a Abs. 2 | geändert | 01.06.2023 | 2023_038 |
+| 24.03.2023 | Art. 1a Abs. 3 | aufgehoben | 01.06.2023 | 2023_038 |
+| 24.03.2023 | Art. 1b | eingefügt | 01.06.2023 | 2023_038 |
+| 24.03.2023 | Art. 2 Abs. 1 | geändert | 01.06.2023 | 2023_038 |
+| 24.03.2023 | Art. 3 Abs. 1 | geändert | 01.06.2023 | 2023_038 |
+| 24.03.2023 | Art. 8a | eingefügt | 01.06.2023 | 2023_038 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -152,7 +178,15 @@ BL/AGS 2001 f 290 / d 293
 | Abschnitt 1 | aufgehoben | 07.10.2014 | 01.07.2015 | 2014_077 |
 | Art. 1 | geändert | 06.09.2006 | 01.01.2007 | 2006_099 |
 | Art. 1a | eingefügt | 07.10.2014 | 01.07.2015 | 2014_077 |
+| Art. 1a | Titel geändert | 24.03.2023 | 01.06.2023 | 2023_038 |
+| Art. 1a Abs. 1 | geändert | 24.03.2023 | 01.06.2023 | 2023_038 |
+| Art. 1a Abs. 1, b) | geändert | 24.03.2023 | 01.06.2023 | 2023_038 |
+| Art. 1a Abs. 2 | geändert | 24.03.2023 | 01.06.2023 | 2023_038 |
+| Art. 1a Abs. 3 | aufgehoben | 24.03.2023 | 01.06.2023 | 2023_038 |
+| Art. 1b | eingefügt | 24.03.2023 | 01.06.2023 | 2023_038 |
 | Art. 2 | geändert | 07.10.2014 | 01.07.2015 | 2014_077 |
+| Art. 2 Abs. 1 | geändert | 24.03.2023 | 01.06.2023 | 2023_038 |
+| Art. 3 Abs. 1 | geändert | 24.03.2023 | 01.06.2023 | 2023_038 |
 | Art. 4 | geändert | 07.09.2011 | 01.09.2011 | 2011_083 |
 | Art. 4 | aufgehoben | 07.10.2014 | 01.07.2015 | 2014_077 |
 | Art. 4a | eingefügt | 07.09.2011 | 01.09.2011 | 2011_083 |
@@ -163,5 +197,6 @@ BL/AGS 2001 f 290 / d 293
 | Abschnitt 2 | aufgehoben | 07.10.2014 | 01.07.2015 | 2014_077 |
 | Abschnitt 3 | aufgehoben | 07.10.2014 | 01.07.2015 | 2014_077 |
 | Art. 8 | geändert | 07.09.2011 | 01.09.2011 | 2011_083 |
+| Art. 8a | eingefügt | 24.03.2023 | 01.06.2023 | 2023_038 |
 
 [^1]: Datum des Inkrafttretens: 1. November 2001 (StRB 09.10.2001).
