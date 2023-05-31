@@ -4,8 +4,8 @@ sr: "946.231.123.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/150"
 title: "Verordnung vom 14. März 2014 über Massnahmen gegenüber der Zentralafrikanischen Republik"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/150/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2014-150-20220101-de-xml-2.xml"
+version: "2023-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/150/20230601/de/xml/fedlex-data-admin-ch-eli-cc-2014-150-20230601-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,11 +13,11 @@ format: "akn"
 
 Verordnung<br>über Massnahmen gegenüber der <br>Zentralafrikanischen Republik
 
-vom 14. März 2014 (Stand am 1. Januar 2022)
+vom 14. März 2014 (Stand am 1. Juni 2023)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf Artikel 2 des Embargogesetzes vom 22. März 2002[^1] (EmbG), <br>in Ausführung der Resolutionen 2127 (2013), 2134 (2014), 2196 (2015), 2262 (2016), 2339 (2017) und 2399 (2018)[^2] des Sicherheitsrats der Vereinten Nationen,[^3]
+gestützt auf Artikel 2 des Embargogesetzes vom 22. März 2002[^1] (EmbG),<br>in Ausführung der Resolutionen 2127 (2013), 2134 (2014), 2196 (2015), 2262 (2016), 2339 (2017), 2399 (2018) und 2664 (2022)[^2] des Sicherheitsrats der Vereinten Nationen,[^3]
 
 verordnet:
 
@@ -38,25 +38,25 @@ Ausgenommen von den Verboten nach den Absätzen 1 und 2 ist der Verkauf, die Lie
   - 1. der Mission der Organisation der Vereinten Nationen (Minusca),
   - 2. den französischen Truppen, welche die Minusca unterstützen,
   - 3. den Ausbildungsmissionen der Europäischen Union in der Zentralafrikanischen Republik,
-  - 4. den Truppen anderer Mitgliedstaaten der Vereinten Nationen, sofern die Bereitstellung der Hilfe nach Absatz 4 Buchstabe a dem zuständigen Komitee des Sicherheitsrats der Vereinten Nationen (UNO-Sicherheitsrat) im Voraus gemeldet wurde;
-- b. von Schutzkleidung, einschliesslich kugelsicherer Westen und Helmen, die zur persönlichen Verwendung durch Personal der Vereinten Nationen oder des Bundes, Medienvertreterinnen und -vertreter oder humanitäres Personal vorübergehend nach der Zentralafrikanischen Republik exportiert wird.[^4]
+  - 4.[^4] den Truppen anderer Mitgliedstaaten der Vereinten Nationen, sofern die Bereitstellung der Hilfe nach Absatz 4 Buchstabe a dem zuständigen Komitee des Sicherheitsrats der Vereinten Nationen im Voraus gemeldet wurde;
+- b. von Schutzkleidung, einschliesslich kugelsicherer Westen und Helmen, die zur persönlichen Verwendung durch Personal der Vereinten Nationen oder des Bundes, Medienvertreterinnen und -vertreter oder humanitäres Personal vorübergehend nach der Zentralafrikanischen Republik exportiert wird.[^5]
 
 <sup>4</sup>
 
-Das Staatssekretariat für Wirtschaft (SECO) kann nach Rücksprache mit den zuständigen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten (EDA) und nach Mitteilung an das zuständige Komitee des UNO-Sicherheitsrats Ausnahmen von den Verboten nach den Absätzen 1 und 2 bewilligen für den Verkauf, die Lieferung, die Ausfuhr oder die Durchfuhr:
+Das Staatssekretariat für Wirtschaft (SECO) kann nach Rücksprache mit den zuständigen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten (EDA) und nach Mitteilung an das zuständige Komitee des Sicherheitsrats der Vereinten Nationen[^6] Ausnahmen von den Verboten nach den Absätzen 1 und 2 bewilligen für den Verkauf, die Lieferung, die Ausfuhr oder die Durchfuhr:
 
 - a. von nichtletalem Gerät und die Bereitstellung von Hilfe, einschliesslich operativer und nichtoperativer Ausbildung der Sicherheitskräfte der Zentralafrikanischen Republik und der zivilen Strafverfolgungsbehörden des Staates, zu dem ausschliesslichen Zweck, in Zusammenarbeit mit der Minusca, die Reform des Sicherheitssektors zu unterstützen oder dazu verwendet zu werden;
-- b. von Kleinwaffen und anderer damit zusammenhängender Ausrüstung, die ausschliesslich zur Verwendung durch internationale Patrouillen bestimmt sind, die im trinationalen Schutzgebiet am Sangha-Fluss für Sicherheit sorgen, indem sie Wilderei, Elfenbein- und Waffenschmuggel und andere Aktivitäten bekämpfen, die gegen das innerstaatliche Recht der Zentralafrikanischen Republik oder gegen ihre völkerrechtlichen Verpflichtungen verstossen.[^5]
+- b. von Kleinwaffen und anderer damit zusammenhängender Ausrüstung, die ausschliesslich zur Verwendung durch internationale Patrouillen bestimmt sind, die im trinationalen Schutzgebiet am Sangha-Fluss für Sicherheit sorgen, indem sie Wilderei, Elfenbein- und Waffenschmuggel und andere Aktivitäten bekämpfen, die gegen das innerstaatliche Recht der Zentralafrikanischen Republik oder gegen ihre völkerrechtlichen Verpflichtungen verstossen.[^7]
 
 <sup>4bis</sup>
 
-Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA und in Übereinstimmung mit den Beschlüssen des zuständigen Komitees des UNO-Sicherheitsrats Ausnahmen von den Verboten nach den Absätzen 1 und 2 bewilligen für:
+Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA und in Übereinstimmung mit den Beschlüssen des zuständigen Komitees des Sicherheitsrats der Vereinten Nationen Ausnahmen von den Verboten nach den Absätzen 1 und 2 bewilligen für:
 
 - a. den Verkauf, die Lieferung, die Ausfuhr oder die Durchfuhr von nichtletalem militärischem Gerät, das ausschliesslich für humanitäre Zwecke oder Schutzzwecke bestimmt ist, sowie damit zusammenhängende technische Hilfe und Ausbildung;
 - b. den Verkauf, die Lieferung, die Ausfuhr oder die Durchfuhr von Rüstungsgütern und sonstigem damit zusammenhängendem letalem Gerät an die Sicherheitskräfte der Zentralafrikanischen Republik, einschliesslich der zivilen Strafverfolgungsbehörden des Landes, zu dem ausschliesslichen Zweck, die Reform des Sicherheitssektors in der Zentralafrikanischen Republik zu unterstützen oder dazu verwendet zu werden;
-- c. sonstige Verkäufe oder Lieferungen von Rüstungsgütern und anderer damit zusammenhängender Ausrüstung oder die Bereitstellung von Hilfe und Personal.[^6]
+- c. sonstige Verkäufe oder Lieferungen von Rüstungsgütern und anderer damit zusammenhängender Ausrüstung oder die Bereitstellung von Hilfe und Personal.[^8]
 
-<sup>5</sup> Vorbehalten bleiben die Bestimmungen des Güterkontrollgesetzes vom 13. Dezember 1996[^7] und des Kriegsmaterialgesetzes vom 13. Dezember 1996[^8].
+<sup>5</sup> Vorbehalten bleiben die Bestimmungen des Güterkontrollgesetzes vom 13. Dezember 1996[^9] und des Kriegsmaterialgesetzes vom 13. Dezember 1996[^10].
 
 ###### Art. 2 Sperrung von Geldern und wirtschaftlichen Ressourcen
 
@@ -72,20 +72,31 @@ Gesperrt sind Gelder und wirtschaftliche Ressourcen im Eigentum oder unter direk
 
 <sup>3</sup>
 
-Das SECO kann Zahlungen aus gesperrten Konten, Übertragungen gesperrter Vermögenswerte sowie die Freigabe gesperrter wirtschaftlicher Ressourcen ausnahmsweise bewilligen zur:
+Das Verbot nach Absatz 2 gilt nicht für die Erbringung humanitärer Hilfe und für die Unterstützung anderer Tätigkeiten zur Deckung menschlicher Grundbedürfnisse durch:
+
+- a. die Vereinten Nationen, einschliesslich ihrer Programme, Fonds und sonstiger Einrichtungen und Stellen, sowie ihre Sonderorganisationen und verwandte Organisationen;
+- b. internationale Organisationen;
+- c. humanitäre Organisationen mit Beobachterstatus in der Generalversammlung der Vereinten Nationen und Mitglieder dieser Organisationen;
+- d. bilateral oder multilateral finanzierte nichtstaatliche Organisationen, die sich an den Plänen der Vereinten Nationen für humanitäre Hilfe, an den Plänen für Flüchtlingshilfemassnahmen, an anderen Appellen der Vereinten Nationen oder an vom Amt der Vereinten Nationen für die Koordinierung humanitärer Angelegenheiten (OCHA) koordinierten humanitären Strukturen beteiligen;
+- e. die Beschäftigten, Beitragsempfängerinnen und -empfänger, Tochtergesellschaften oder Durchführungspartner der in den Buchstaben a−d genannten Organisationen, soweit sie in dieser Eigenschaft handeln;
+- f. alle weiteren vom zuständigen Komitee des Sicherheitsrats der Vereinten Nationen bestimmten Akteure.[^11]
+
+<sup>4</sup>
+
+Das SECO kann Zahlungen aus gesperrten Konten, Übertragungen gesperrter Vermögenswerte und die Freigabe gesperrter wirtschaftlicher Ressourcen ausnahmsweise bewilligen zur:
 
 - a. Vermeidung von Härtefällen;
 - b. Erfüllung bestehender Verträge;
 - c. Erfüllung von Forderungen, die Gegenstand einer bestehenden Entscheidung eines Gerichts, einer Verwaltungsstelle oder eines Schiedsgerichts sind;
-- d. Wahrung schweizerischer Interessen.
+- d. Wahrung schweizerischer Interessen.[^12]
 
-<sup>4</sup> Das SECO bewilligt Ausnahmen nach Absatz 3 nach Rücksprache mit den zuständigen Stellen des EDA und des Eidgenössischen Finanzdepartements sowie gemäss den massgeblichen Resolutionen des Sicherheitsrats der Vereinten Nationen.
+<sup>5</sup> Es bewilligt Ausnahmen nach Absatz 4 nach Rücksprache mit den zuständigen Stellen des EDA und des Eidgenössischen Finanzdepartements und in Übereinstimmung mit den massgeblichen Resolutionen des Sicherheitsrats der Vereinten Nationen.[^13]
 
 ###### Art. 3 Begriffsbestimmungen
 
 In dieser Verordnung bedeuten:
 
-- a.[^9] *Gelder:* finanzielle Vermögenswerte, einschliesslich Bargeld, Schecks, Geldforderungen, Wechsel, Geldanweisungen oder andere Zahlungsmittel, Guthaben, Schulden und Schuldenverpflichtungen, Wertpapiere und Schuldtitel, Wertpapierzertifikate, Obligationen, Schuldscheine, Optionsscheine, Pfandbriefe, Derivate; Zinserträge, Dividenden oder andere Einkünfte oder Wertzuwächse aus Vermögenswerten; Kredite, Rechte auf Verrechnung, Bürgschaften, Vertragserfüllungsgarantien oder andere finanzielle Zusagen; Akkreditive, Konnossemente, Sicherungsübereignungen, Dokumente zur Verbriefung von Anteilen an Fondsvermögen oder anderen Finanzressourcen und jedes andere Finanzierungsinstrument für Exporte;
+- a.[^14] *Gelder:* finanzielle Vermögenswerte, einschliesslich Bargeld, Schecks, Geldforderungen, Wechsel, Geldanweisungen oder andere Zahlungsmittel, Guthaben, Schulden und Schuldenverpflichtungen, Wertpapiere und Schuldtitel, Wertpapierzertifikate, Obligationen, Schuldscheine, Optionsscheine, Pfandbriefe, Derivate; Zinserträge, Dividenden oder andere Einkünfte oder Wertzuwächse aus Vermögenswerten; Kredite, Rechte auf Verrechnung, Bürgschaften, Vertragserfüllungsgarantien oder andere finanzielle Zusagen; Akkreditive, Konnossemente, Sicherungsübereignungen, Dokumente zur Verbriefung von Anteilen an Fondsvermögen oder anderen Finanzressourcen und jedes andere Finanzierungsinstrument für Exporte;
 - b. *Sperrung von Geldern:* die Verhinderung jeder Handlung, welche die Verwaltung oder die Nutzung der Gelder ermöglicht, mit Ausnahme von normalen Verwaltungshandlungen von Finanzinstituten;
 - c. *wirtschaftliche Ressourcen:* Vermögenswerte jeder Art, unabhängig davon, ob sie materiell oder immateriell, beweglich oder unbeweglich sind, insbesondere Immobilien und Luxusgüter, mit Ausnahme von Geldern nach Buchstabe a;
 - d. *Sperrung wirtschaftlicher Ressourcen:* die Verhinderung ihrer Verwendung zum Erwerb von Geldern, Waren oder Dienstleistungen, einschliesslich des Verkaufs, des Vermietens oder des Verpfändens solcher Ressourcen.
@@ -94,7 +105,7 @@ In dieser Verordnung bedeuten:
 
 <sup>1</sup> Die Einreise in die Schweiz und die Durchreise durch die Schweiz ist den im Anhang aufgeführten natürlichen Personen verboten.
 
-<sup>2</sup> Das Staatssekretariat für Migration (SEM)[^10] kann Ausnahmen gewähren, wenn die Ein- oder Durchreise zur Durchführung eines Gerichtsverfahrens erforderlich ist oder in Übereinstimmung mit den Beschlüssen des zuständigen Komitees des Sicherheitsrats der Vereinten Nationen.
+<sup>2</sup> Das Staatssekretariat für Migration (SEM)[^15] kann Ausnahmen gewähren, wenn die Ein- oder Durchreise zur Durchführung eines Gerichtsverfahrens erforderlich ist oder in Übereinstimmung mit den Beschlüssen des zuständigen Komitees des Sicherheitsrats der Vereinten Nationen.
 
 # 2. Abschnitt: Vollzug und Strafbestimmungen
 
@@ -104,7 +115,7 @@ In dieser Verordnung bedeuten:
 
 <sup>2</sup> Das SEM überwacht den Vollzug des Ein- und Durchreiseverbots nach Artikel 4.
 
-<sup>3</sup> Die Kontrolle an der Grenze obliegt dem Bundesamt für Zoll und Grenzsicherheit[^11].
+<sup>3</sup> Die Kontrolle an der Grenze obliegt dem Bundesamt für Zoll und Grenzsicherheit[^16].
 
 <sup>4</sup> Die zuständigen Behörden ergreifen auf Anweisung des SECO die für die Sperrung wirtschaftlicher Ressourcen notwendigen Massnahmen, zum Beispiel die Anmerkung einer Verfügungssperre im Grundbuch oder die Pfändung oder Versiegelung von Luxusgütern.
 
@@ -122,9 +133,9 @@ In dieser Verordnung bedeuten:
 
 <sup>3</sup> Verstösse nach den Artikeln 9 und 10 EmbG werden vom SECO verfolgt und beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
-# 3. Abschnitt: Automatische Übernahme von Listen und Inkrafttreten[^12]
+# 3. Abschnitt: Automatische Übernahme von Listen und Inkrafttreten[^17]
 
-###### Art. 8[^13] Automatische Übernahme von Listen der natürlichen Personen, Unternehmen und Organisationen, die Gegenstand von Sanktionen sind
+###### Art. 8[^18] Automatische Übernahme von Listen der natürlichen Personen, Unternehmen und Organisationen, die Gegenstand von Sanktionen sind
 
 Die Listen, die der Sicherheitsrat der Vereinten Nationen bzw. das zuständige Komitee des Sicherheitsrats der Vereinten Nationen betreffend natürliche Personen, Unternehmen und Organisationen erlassen oder aktualisiert hat (Anhang), werden automatisch übernommen. Die Einträge nach dem Anhang werden weder in der Amtlichen Sammlung des Bundesrechts (AS) noch in der Systematischen Sammlung des Bundesrechts (SR) veröffentlicht.
 
@@ -140,22 +151,27 @@ Anhang
 
 **Anmerkung**
 
-1. Dieser Anhang entspricht den Listen der vom Sicherheitsrat der Vereinten Nationen bzw. der vom zuständigen Komitee des Sicherheitsrats der Vereinten Nationen bezeichneten natürlichen Personen, Unternehmen und Organisationen.[^14]
+1. Dieser Anhang entspricht den Listen der vom Sicherheitsrat der Vereinten Nationen bzw. der vom zuständigen Komitee des Sicherheitsrats der Vereinten Nationen bezeichneten natürlichen Personen, Unternehmen und Organisationen.[^19]
 
-2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.[^15]
+2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.[^20]
 
 [^1]: SR 946.231
-[^2]: Die Texte der Resolutionen des UNO-Sicherheitsrats können im Internet unter folgender Adresse abgerufen werden: www.un.org/fr/sc/ > Organes subsidiaires > Sanctions > Comité des sanctions concernant la République centrafricaine > Résolutions.
-[^3]: Fassung gemäss Ziff. I der V vom 30. Nov. 2018, in Kraft seit 14. Dez. 2018 (AS 2018 4553).
-[^4]: Fassung gemäss Ziff. I der V vom 30. Nov. 2018, in Kraft seit 14. Dez. 2018 (AS 2018 4553).
+[^2]: Die Resolutionen sind auf Französisch und Englisch abrufbar unter www.un.org/securitycouncil/fr >Sanctions > Comité des sanctions > Résolutions.
+[^3]: Fassung gemäss Ziff. I 5 der V vom 26. April 2023 über die Ausnahme von bestimmten Zwangsmassnahmen für die Erbringung humanitärer Hilfe und für die Unterstützung anderer Tätigkeiten zur Deckung menschlicher Grundbedürfnisse, in Kraft seit 1. Juni 2023 (AS 2023 236).
+[^4]: Fassung gemäss Ziff. I 5 der V vom 26. April 2023 über die Ausnahme von bestimmten Zwangsmassnahmen für die Erbringung humanitärer Hilfe und für die Unterstützung anderer Tätigkeiten zur Deckung menschlicher Grundbedürfnisse, in Kraft seit 1. Juni 2023 (AS 2023 236).
 [^5]: Fassung gemäss Ziff. I der V vom 30. Nov. 2018, in Kraft seit 14. Dez. 2018 (AS 2018 4553).
-[^6]: Eingefügt durch Ziff. I der V vom 30. Nov. 2018, in Kraft seit 14. Dez. 2018 (AS 2018 4553).
-[^7]: SR 946.202
-[^8]: SR 514.51
-[^9]: Die Berichtigung vom 25. Aug. 2020 betrifft nur den französischen und italienischen Text (AS 2020 3607).
-[^10]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
-[^11]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
-[^12]: Fassung gemäss Ziff. I 8 der V vom 4. März 2016 über die automatische Übernahme von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016 (AS 2016 671).
-[^13]: Fassung gemäss Ziff. I 8 der V vom 4. März 2016 über die automatische Übernahme von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016 (AS 2016 671).
-[^14]: Die Liste ist im Internet unter folgender Adresse abrufbar: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > The Central African Republic Sanctions Committee > Sanctions List Materials.
-[^15]: Die Datenbank SESAM ist im Internet frei zugänglich unter: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt werden.
+[^6]: Ausdruck gemäss Ziff. I 5 der V vom 26. April 2023 über die Ausnahme von bestimmten Zwangsmassnahmen für die Erbringung humanitärer Hilfe und für die Unterstützung anderer Tätigkeiten zur Deckung menschlicher Grundbedürfnisse, in Kraft seit 1. Juni 2023 (AS 2023 236). Diese Änd. wurde im ganzen Erlass vorgenommen.
+[^7]: Fassung gemäss Ziff. I der V vom 30. Nov. 2018, in Kraft seit 14. Dez. 2018 (AS 2018 4553).
+[^8]: Eingefügt durch Ziff. I der V vom 30. Nov. 2018, in Kraft seit 14. Dez. 2018 (AS 2018 4553).
+[^9]: SR 946.202
+[^10]: SR 514.51
+[^11]: Fassung gemäss Ziff. I 5 der V vom 26. April 2023 über die Ausnahme von bestimmten Zwangsmassnahmen für die Erbringung humanitärer Hilfe und für die Unterstützung anderer Tätigkeiten zur Deckung menschlicher Grundbedürfnisse, in Kraft seit 1. Juni 2023 (AS 2023 236).
+[^12]: Fassung gemäss Ziff. I 5 der V vom 26. April 2023 über die Ausnahme von bestimmten Zwangsmassnahmen für die Erbringung humanitärer Hilfe und für die Unterstützung anderer Tätigkeiten zur Deckung menschlicher Grundbedürfnisse, in Kraft seit 1. Juni 2023 (AS 2023 236).
+[^13]: Eingefügt durch Ziff. I 5 der V vom 26. April 2023 über die Ausnahme von bestimmten Zwangsmassnahmen für die Erbringung humanitärer Hilfe und für die Unterstützung anderer Tätigkeiten zur Deckung menschlicher Grundbedürfnisse, in Kraft seit 1. Juni 2023 (AS 2023 236).
+[^14]: Die Berichtigung vom 25. Aug. 2020 betrifft nur den französischen und italienischen Text (AS 2020 3607).
+[^15]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
+[^16]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
+[^17]: Fassung gemäss Ziff. I 8 der V vom 4. März 2016 über die automatische Übernahme von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016 (AS 2016 671).
+[^18]: Fassung gemäss Ziff. I 8 der V vom 4. März 2016 über die automatische Übernahme von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016 (AS 2016 671).
+[^19]: Die Liste ist im Internet unter folgender Adresse abrufbar: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > The Central African Republic Sanctions Committee > Sanctions List Materials.
+[^20]: Die Datenbank SESAM ist im Internet frei zugänglich unter: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt werden.
