@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "115.6"
 title: "Gesetz über die finanzielle Beteiligung des Staates an den Wahlkampfkosten"
 lang: "fr"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/220125/fr"
+version: "2023-06-01"
+source: "https://www.lexfind.ch/tolv/230558/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6053"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 115.6
 Loi sur la participation de l'Etat aux frais de campagne
 électorale (LPFC)
-du 22.06.2001 (version entrée en vigueur le 01.07.2015)
+du 22.06.2001 (version entrée en vigueur le 01.06.2023)
 
 Le Grand Conseil du canton de Fribourg
 Vu le message du Conseil d'Etat du 1er mai 2001;
@@ -33,15 +33,16 @@ La prise en charge des frais d'impression et de la distribution des listes élec
 Les indemnités octroyées aux groupes parlementaires du Grand Conseil sont
 réglées par la législation sur le Grand Conseil.
 Art. 1a
-Crédit alloué pour chaque élection générale ou complémentaire
+
+Crédit alloué pour chaque élection générale ou complémentaire –
+Composition du montant
 1
 Pour chaque élection générale, le montant des contributions aux frais de
-campagne allouées aux partis politiques et groupes d'électeurs et électrices est
-déterminé par le Grand Conseil, par la voie budgétaire. Ce crédit comprend:
+campagne allouées aux partis politiques et groupes d'électeurs et électrices
+comprend:
 a) un montant fixe pour les frais généraux relatifs à la campagne électorale;
-b) un montant estimatif permettant la prise en charge de l'ensemble des
-coûts des opérations en commun de mise sous pli et d'envoi du matériel
-de propagande électorale.
+b) un montant permettant la prise en charge de l'ensemble des coûts des
+opérations en commun de mise sous pli et d'envoi du matériel de propagande électorale.
 
 1
 
@@ -49,18 +50,48 @@ Frais de campagne électorale, participation de l'Etat – L
 
 115.6
 
-Pour chaque élection complémentaire, le montant des contributions aux
-frais de campagne allouées aux partis politiques et groupes d'électeurs et
-électrices comprend:
+Pour les élections complémentaires, à l'exception de celles qui concernent le
+Grand Conseil, le montant des contributions aux frais de campagne allouées
+aux partis politiques et groupes d'électeurs et électrices comprend:
 a) un montant fixe pour les frais généraux relatifs à la campagne électorale, qui correspond à la moitié du dernier montant fixé pour l'élection
 concernée en application de l'alinéa 1 let. a;
 b) un montant permettant la prise en charge de l'ensemble des coûts des
 opérations en commun de mise sous pli et d'envoi du matériel de propagande électorale.
 3
-Pour l'élection du Grand Conseil, les montants déterminés aux alinéas 1 ou
-2 sont répartis entre les cercles électoraux, au prorata du nombre d'électeurs
-et électrices inscrits le jour du scrutin.
+…
 2
+
+Art. 1b
+
+Crédit alloué pour chaque élection générale ou complémentaire –
+Montant fixe pour les frais généraux
+1
+Le montant fixe mentionné à l'article 1a al. 1 let. a est proportionnel au total
+des derniers décomptes finals des frais de campagne publiés en application de
+la législation sur le financement de la politique pour les élections cantonales
+générales, arrondi au millier inférieur.
+2
+Il équivaut:
+a) pour les élections cantonales, à 20 % du total de ces décomptes, répartis
+à raison de 45 % pour l'élection au Grand Conseil et 55 % pour l'élection au Conseil d'Etat;
+b) pour les élections nationales, à 15 % du total de ces décomptes, répartis
+à raison de 25 % pour l'élection au Conseil des Etats et 75 % pour
+l'élection au Conseil national.
+3
+Après la publication des décomptes finals des frais de campagne relatifs aux
+élections cantonales générales, le Conseil d'Etat prend une ordonnance qui
+mentionne explicitement les résultats globaux de ces décomptes ainsi que les
+montants fixes à inscrire au budget de l'Etat pour les prochaines élections générales.
+4
+La part des montants fixes pour les frais généraux qui est allouée à l'élection
+du Grand Conseil est répartie entre les cercles électoraux, au prorata du
+nombre d'électeurs et électrices inscrits le jour du scrutin.
+
+2
+
+Frais de campagne électorale, participation de l'Etat – L
+
+115.6
 
 Art. 2
 
@@ -85,19 +116,13 @@ Contribution aux frais généraux relatifs à la campagne électorale
 1
 La contribution est également allouée, selon les règles ordinaires, lors d'une
 élection qui, en raison d'un nombre réduit de candidatures, se déroule selon
-les règles relatives aux élections sans dépôt de listes.
+les règles relatives aux élections ouvertes.
 2
 Toutefois, seuls les partis politiques et les groupes d'électeurs et électrices
 ayant déposé une liste peuvent bénéficier d'une contribution.
 Art. 4
 
 …
-
-2
-
-Frais de campagne électorale, participation de l'Etat – L
-
-115.6
 
 Art. 4a
 
@@ -112,6 +137,13 @@ commun.
 3
 Les élections cantonales ne peuvent faire l'objet que d'une seule opération
 en commun par cercle électoral.
+
+3
+
+Frais de campagne électorale, participation de l'Etat – L
+
+115.6
+
 Art. 4b
 
 Mise sous pli et envoi du matériel de propagande électorale –
@@ -144,14 +176,7 @@ Si un ou des partis politiques ou groupes d'électeurs et électrices sont exclu
 des opérations en commun par la majorité des autres partis politiques ou
 groupes d'électeurs et électrices, aucune prise en charge n'est versée. Les cas
 d'exclusion pour de justes motifs sont réservés.
-
-3
-
-Frais de campagne électorale, participation de l'Etat – L
-
 2
-
-115.6
 
 ...
 
@@ -170,6 +195,13 @@ est réparti à raison des deux tiers pour le premier tour de scrutin et d'un ti
 pour le second.
 2
 S'il n'y a qu'un tour de scrutin, l'entier du montant est alloué.
+
+4
+
+Frais de campagne électorale, participation de l'Etat – L
+
+115.6
+
 Art. 7
 
 Election selon le mode de scrutin majoritaire – Répartition de la
@@ -191,13 +223,12 @@ dans la présente loi.
 2
 Ses décisions sont sujettes à recours conformément au code de procédure et
 de juridiction administrative.
-
-4
-
-Frais de campagne électorale, participation de l'Etat – L
-
-115.6
-
+Art. 8a
+Droit transitoire relatif à la modification du 24 mars 2023
+1
+Pour l'élection nationale de 2023, le montant à prendre en compte pour la
+répartition prévue à l'article 1b al. 2 let. b est celui fixé par le Grand Conseil
+lors de l'adoption du budget 2023.
 Art. 9
 Modifications
 1
@@ -240,6 +271,15 @@ Elément touché
 07.10.2014
 07.10.2014
 07.10.2014
+24.03.2023
+24.03.2023
+24.03.2023
+24.03.2023
+24.03.2023
+24.03.2023
+24.03.2023
+24.03.2023
+24.03.2023
 
 Acte
 Art. 1
@@ -256,6 +296,15 @@ Art. 4b
 Art. 4c
 Section 2
 Section 3
+Art. 1a
+Art. 1a al. 1
+Art. 1a al. 1, b)
+Art. 1a al. 2
+Art. 1a al. 3
+Art. 1b
+Art. 2 al. 1
+Art. 3 al. 1
+Art. 8a
 
 Type de
 modification
@@ -274,6 +323,15 @@ modifié
 introduit
 abrogé
 abrogé
+titre modifié
+modifié
+modifié
+modifié
+abrogé
+introduit
+modifié
+modifié
+introduit
 
 Entrée en
 vigueur
@@ -292,6 +350,15 @@ vigueur
 01.07.2015
 01.07.2015
 01.07.2015
+01.06.2023
+01.06.2023
+01.06.2023
+01.06.2023
+01.06.2023
+01.06.2023
+01.06.2023
+01.06.2023
+01.06.2023
 
 Source (ROF depuis 2002)
 
@@ -301,17 +368,19 @@ vigueur
 01.07.2015
 01.01.2007
 01.07.2015
+01.06.2023
+01.06.2023
+01.06.2023
+01.06.2023
+01.06.2023
+01.06.2023
 01.07.2015
+01.06.2023
+01.06.2023
 01.09.2011
 01.07.2015
 01.09.2011
 01.07.2015
-01.09.2011
-01.07.2015
-01.07.2015
-01.07.2015
-01.07.2015
-01.09.2011
 
 Source (ROF depuis 2002)
 
@@ -330,6 +399,15 @@ BL/AGS 2001 f 290 / d 293
 2014_077
 2014_077
 2014_077
+2023_038
+2023_038
+2023_038
+2023_038
+2023_038
+2023_038
+2023_038
+2023_038
+2023_038
 
 Tableau des modifications – Par article
 Elément touché
@@ -337,17 +415,19 @@ Acte
 Section 1
 Art. 1
 Art. 1a
+Art. 1a
+Art. 1a al. 1
+Art. 1a al. 1, b)
+Art. 1a al. 2
+Art. 1a al. 3
+Art. 1b
 Art. 2
+Art. 2 al. 1
+Art. 3 al. 1
 Art. 4
 Art. 4
 Art. 4a
 Art. 4a
-Art. 4b
-Art. 4b
-Art. 4c
-Section 2
-Section 3
-Art. 8
 
 Type de
 modification
@@ -355,16 +435,18 @@ acte de base
 abrogé
 modifié
 introduit
+titre modifié
+modifié
 modifié
 modifié
 abrogé
 introduit
 modifié
-introduit
 modifié
+modifié
+modifié
+abrogé
 introduit
-abrogé
-abrogé
 modifié
 
 Adoption
@@ -372,17 +454,19 @@ Adoption
 07.10.2014
 06.09.2006
 07.10.2014
+24.03.2023
+24.03.2023
+24.03.2023
+24.03.2023
+24.03.2023
+24.03.2023
 07.10.2014
+24.03.2023
+24.03.2023
 07.09.2011
 07.10.2014
 07.09.2011
 07.10.2014
-07.09.2011
-07.10.2014
-07.10.2014
-07.10.2014
-07.10.2014
-07.09.2011
 
 6
 
@@ -390,14 +474,68 @@ BL/AGS 2001 f 290 / d 293
 2014_077
 2006_099
 2014_077
+2023_038
+2023_038
+2023_038
+2023_038
+2023_038
+2023_038
 2014_077
+2023_038
+2023_038
 2011_083
 2014_077
 2011_083
 2014_077
+
+115.6
+
+Frais de campagne électorale, participation de l'Etat – L
+Elément touché
+Art. 4b
+Art. 4b
+Art. 4c
+Section 2
+Section 3
+Art. 8
+Art. 8a
+
+Type de
+modification
+introduit
+modifié
+introduit
+abrogé
+abrogé
+modifié
+introduit
+
+Adoption
+07.09.2011
+07.10.2014
+07.10.2014
+07.10.2014
+07.10.2014
+07.09.2011
+24.03.2023
+
+7
+
+Entrée en
+vigueur
+01.09.2011
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.09.2011
+01.06.2023
+
+Source (ROF depuis 2002)
 2011_083
 2014_077
 2014_077
 2014_077
 2014_077
 2011_083
+2023_038
