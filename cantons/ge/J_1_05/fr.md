@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 05"
 title: "Loi sur l'inspection et les relations du travail"
 lang: "fr"
-version: "2020-10-31"
-source: "https://www.lexfind.ch/tolv/220690/fr"
+version: "2023-06-01"
+source: "https://www.lexfind.ch/tolv/230551/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31408"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 1 05: Loi sur l'inspection et les relations du travail (LIRT)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 31 octobre 2020
+Dernières modifications au 1er juin 2023
 
 Loi sur l'inspection
 et les relations du travail
@@ -92,7 +92,7 @@ présente loi ou son règlement d'application.
 4 L’office produit et publie chaque année un rapport d’activité. (16)
 5 L'office est suffisamment doté en personnel. Pour les tâches prévues aux chapitres II, IV, IVB et VI, il bénéficie
 d'au moins 1 poste d'inspecteur pour 10 000 salariés en se basant sur le répertoire des entreprises du canton
-de Genève visé à l'article 40, sous déduction des emplois publics. (21)
+de Genève visé à l'article 40, sous déduction des emplois publics.(21)
 Art. 2A(16) Inspection paritaire des entreprises
 1 L’inspection paritaire est constituée sous la forme d’une commission officielle. Elle est rattachée
 administrativement au département. Sauf disposition contraire de la présente loi, la loi sur les commissions
@@ -406,11 +406,11 @@ Source SILGENEVE PUBLIC, 6
 
 rsGE J 1 05: Loi sur l'inspection et les relations du travail (LIRT)
 2 Le règlement d’application de la présente loi précise les compétences du conseil de surveillance. (12)
-3 Le conseil de surveillance produit et publie chaque année un rapport d’activité.(16)
+3 Le conseil de surveillance produit et publie chaque année un rapport d’activité. (16)
 4 La
 
 commission des mesures d’accompagnement dépend du conseil de surveillance; elle est chargée
-d’instruire pour lui les plaintes ou questions qui lui sont transmises.(16)
+d’instruire pour lui les plaintes ou questions qui lui sont transmises. (16)
 5 L'autorité compétente au sens de l'article 360b, alinéa 5, du code des obligations est la Chambre des relations
 collectives de travail.(16)
 Art. 19
@@ -494,23 +494,25 @@ Les entreprises d'une branche économique ou d'une profession dans lesquelles un
 les usages est menée sont tenues de fournir à l'office toutes les données utiles, sous peine des sanctions
 prévues par l'article 46 de la présente loi. Il en va de même des partenaires sociaux signataires d'une convention
 collective.
-Art. 25(12) Entreprises soumises au respect des usages
-1 Toute entreprise soumise au respect des usages, en vertu d'une disposition légale, réglementaire ou
-conventionnelle, doit en principe signer auprès de l'office un engagement de respecter les usages. L'office
-délivre à l'entreprise l'attestation correspondante, d'une durée limitée.
-2 L'engagement vaut pour l'ensemble du personnel concerné. Il prend effet au jour de sa signature, sous réserve
-de l’alinéa 3.
-3 L’entreprise est réputée liée par un engagement dès l’instant où son personnel est appelé à travailler sur un
-marché public.
+Art. 25(22) Entreprises soumises au respect des usages
+1 Sont soumises au respect des usages les entreprises pour lesquelles une disposition légale, réglementaire
+ou conventionnelle spéciale le prévoit.
+2 Sont également tenues au respect des usages de leur secteur d’activité les entreprises participant à
+l’exécution de travaux soumis à un avis d’ouverture de chantier au sens de la loi sur les constructions et les
+installations diverses, du 14 avril 1988, et de son règlement d’application.
+3 Les entreprises soumises au respect des usages peuvent être amenées à signer auprès de l’office un
+engagement à respecter les usages lorsque cela est prévu par le dispositif ou lorsque l’entité concernée le
+demande. L’office délivre à l’entreprise l’attestation correspondante, d’une durée limitée.
 Art. 26
-Contrôle du respect des usages
+Organes de contrôle du respect des usages(22)
 1 Le département est compétent pour contrôler le respect des usages au sein des entreprises concernées. Cette
 compétence est exercée par l’office, sous réserve de l’alinéa 2. L’inspection paritaire a également la faculté
 d’effectuer de tels contrôles.(16)
 2 Dans les secteurs couverts par une convention collective de travail étendue, le département peut déléguer
 aux associations contractantes le contrôle du respect des usages, par le biais d'un contrat de prestations.
 Art. 26A(12) Non-respect et contestation des usages
-1 Les entreprises en infraction aux usages font l’objet des sanctions prévues à l’article 45.
+1 Les entreprises en infraction aux usages font l’objet des mesures et sanctions prévues aux articles 44A et
+45.(22)
 2 L’article 45, alinéa 1, lettre a, est applicable lorsqu’une entreprise conteste les usages que l’office entend lui
 appliquer.
 
@@ -531,7 +533,6 @@ effectue une enquête statistique sur les conditions de travail dans le secteur 
 Art. 28
 
 Extension des conventions collectives
-
 Source SILGENEVE PUBLIC, 8
 
 rsGE J 1 05: Loi sur l'inspection et les relations du travail (LIRT)
@@ -629,7 +630,7 @@ surveillance et de l’inspection paritaire.(16)
 Art. 37
 Contrôle
 1 Les différentes compétences de contrôle sont déterminées par l'article 7 de la loi sur les travailleurs détachés.
-2 Les compétences dévolues à l'autorité cantonale sont exercées par l'office.(12)
+2 Les compétences dévolues à l'autorité cantonale sont exercées par l'office. (12)
 Art. 38
 Devoir de renseigner
 1 L’employeur est tenu de fournir à l’office et à l’inspection paritaire tous les renseignements et documents
@@ -848,6 +849,28 @@ informe les intéressés dans les délais les plus courts. L’article 2B, alin�
 6 L’office est habilité à requérir l’intervention de la police cantonale pour la mise en œuvre d’un moyen de
 contrainte. Dans les cas de force majeure, l’office et l’inspection paritaire peuvent requérir l’intervention de la
 police cantonale.(16)
+Art. 44A(22) Suspension des travaux
+1 L’organe de contrôle chargé du respect des conditions de travail en usage peut procéder à la suspension
+immédiate des travaux d’une entreprise visée à l’article 25, alinéa 2, pour une durée maximale de 3 jours,
+lorsque l’entreprise concernée :
+a) refuse de renseigner;
+b) s’oppose au contrôle;
+c) viole gravement les conditions minimales de travail ou de prestations sociales en usage; ou
+d) viole gravement le salaire minimum prévu à l’article 39K.
+2 En cas de refus de collaborer, l’organe de contrôle peut requérir l’assistance de la police cantonale.
+3 Le constat d’infraction établi par l’organe de contrôle est communiqué sans délai à l’office avec copie à
+l’entreprise en cause ainsi qu’au maître d’ouvrage et à son mandataire.
+4 L’office peut prolonger la suspension des travaux s’il s’avère que l’entreprise n’a pas rétabli une situation
+conforme au droit dans le délai imparti. Il transmet une copie de la décision à l’organe de contrôle ainsi qu’au
+maître d’ouvrage et à son mandataire.
+5 Un recours contre la décision de l’office n’a pas d’effet suspensif.
+6 La suspension des travaux dure jusqu’au rétablissement d’une situation conforme au droit. L’application des
+autres mesures ou sanctions prévues par la présente loi ou d’autres lois est réservée.
+7 Le Conseil d’Etat définit les violations graves visées à l’alinéa 1, lettres c et d.
+Source SILGENEVE PUBLIC, 13
+
+rsGE J 1 05: Loi sur l'inspection et les relations du travail (LIRT)
+
 Art. 45(12) Mesures et sanctions pour non-respect des usages
 1 Lorsqu'une entreprise visée par l'article 25 ne respecte pas les conditions minimales de travail et de
 prestations sociales en usage ou le salaire minimum prévu à l'article 39K, l'office peut prononcer :
@@ -864,13 +887,8 @@ Art. 46(2) Amendes d’ordre(12)
 administrative de 100 francs à 5 000 francs.(12)
 2 L'office prononce l'amende.
 Art. 47
-
 Recours
-Source SILGENEVE PUBLIC, 13
-
-rsGE J 1 05: Loi sur l'inspection et les relations du travail (LIRT)
 1 Les décisions de l'office ou du département peuvent faire l'objet d'un recours à la chambre administrative de
-
 la Cour de justice(8) dans les 30 jours dès leur notification.
 2 La procédure est régie par la loi sur la procédure administrative, du 12 septembre 1985.
 
@@ -882,14 +900,14 @@ Art. 48(2) Contraventions au droit fédéral
 1 Le département prononce les amendes prévues par :
 a) l'article 61, alinéa 2, de la loi fédérale sur le travail;
 b) l’article 17 de la loi fédérale sur la sécurité des produits, du 12 juin 2009;(12)
-c) l'article 12, alinéa 1, de la loi fédérale sur les travailleurs détachés;(6)
+c) l'article 12, alinéa 1, de la loi fédérale sur les travailleurs détachés; (6)
 d) l'article 120 de la loi fédérale sur les étrangers, dans son domaine de compétences; (6)
 e) l'article 18 de la loi fédérale sur le travail au noir;(6)
 f) l'article 292 du code pénal suisse, du 21 décembre 1937, pour les décisions que le département a assorties
 de la menace des peines prévues par cet article;(6)
-g) l’article 5 de la loi fédérale sur la protection contre le tabagisme passif, du 3 octobre 2008. (12)
+g) l’article 5 de la loi fédérale sur la protection contre le tabagisme passif, du 3 octobre 2008.(12)
 2 Le département peut déléguer ces compétences à l’office.
-3 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique.(5)
+3 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (5)
 
 Chapitre VII
 
@@ -916,6 +934,10 @@ d) articles 34 à 38;
 e) article 48, alinéa 1, lettre d;
 f) article 1, alinéa 1, lettre c de l'article 52, alinéa 1 souligné;(a)
 g) article 12, alinéa 2, lettre b de l'article 52, alinéa 2 souligné.(b)
+Source SILGENEVE PUBLIC, 14
+
+rsGE J 1 05: Loi sur l'inspection et les relations du travail (LIRT)
+
 RSG
 J 1 05
 
@@ -937,31 +959,6 @@ Modifications :
 chap. IIIA, 17A, section 5A du chap. IV,
 38A, 38B, chap. IVA, section 1 du
 chap. IVA, 39A, 39B, 39C, 39D, 39E,
-
-Date
-d'adoption
-
-Entrée en
-vigueur
-
-12.03.2004
-
-15.05.2004
-01.06.2004
-
-30.05.2006
-17.11.2006
-15.06.2007
-25.01.2008
-
-30.05.2006
-27.01.2007
-01.01.2008
-08.04.2008
-
-Source SILGENEVE PUBLIC, 14
-
-rsGE J 1 05: Loi sur l'inspection et les relations du travail (LIRT)
 section 2 du chap. IVA, 39F, 39G, 39H,
 (d. : 48/1e >> 48/1g) 48/1e, 48/1f;
 n.t. : 12°cons.
@@ -1001,11 +998,27 @@ n.t. : 1/1, 1/3, 2/1, 3/1, 3/3, 9/1, 23/2,
 (19/1c, 21/1b)
 18. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 19. n.t. : 1/1 phr. 1
-20. n.t. : rectification selon 7C/1, B 2 05 (1/1
-phr. 1)
-21. n. : 1/4, 23/2bis, chap. IVB, 39I, 39J,
-39K, 39L, 39M, 39N;
-n.t. : 2/1, 2/5, 23/3, 45/1
+
+Date
+d'adoption
+
+Entrée en
+vigueur
+
+12.03.2004
+
+15.05.2004
+01.06.2004
+
+30.05.2006
+17.11.2006
+15.06.2007
+25.01.2008
+
+30.05.2006
+27.01.2007
+01.01.2008
+08.04.2008
 
 27.08.2009
 28.05.2010
@@ -1053,14 +1066,29 @@ n.t. : 2/1, 2/5, 23/3, 45/1
 
 04.09.2018
 22.03.2019
-14.05.2019
 
 04.09.2018
 18.05.2019
+Source SILGENEVE PUBLIC, 15
+
+rsGE J 1 05: Loi sur l'inspection et les relations du travail (LIRT)
+20. n.t. : rectification selon 7C/1, B 2 05 (1/1
+phr. 1)
+21. n. : 1/4, 23/2bis, chap. IVB, 39I, 39J,
+39K, 39L, 39M, 39N;
+n.t. : 2/1, 2/5, 23/3, 45/1
+22. n. : 44A; n.t. : 25, 26 (note), 26A/1
+
+14.05.2019
+
 14.05.2019
 
 27.09.2020
 
 31.10.2020
 
-Source SILGENEVE PUBLIC, 15
+03.03.2023
+
+01.06.2023
+
+Source SILGENEVE PUBLIC, 16
