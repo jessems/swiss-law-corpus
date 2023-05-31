@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/588"
 title: "Ordonnance du 21 septembre 2018 sur les médicaments (OMéd)"
 short: "OMéd"
 lang: "fr"
-version: "2023-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/588/20230401/fr/xml/fedlex-data-admin-ch-eli-cc-2018-588-20230401-fr-xml-2.xml"
+version: "2023-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/588/20230601/fr/xml/fedlex-data-admin-ch-eli-cc-2018-588-20230601-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les médicaments
 
 (OMéd)
 
-du 21 septembre 2018 (État le 1<sup>er</sup> avril 2023)
+du 21 septembre 2018 (État le 1<sup>er</sup> juin 2023)
 
 Le Conseil fédéral suisse,
 
@@ -1188,7 +1188,7 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^39]: EMEA/CHMP/SWP/4447/00 du 1er juin 2006. Ce document peut être obtenu auprès de l’EMA à l’adresse: www.ema.europa.eu.
 [^40]: RS 814.911
 [^41]: Dans la teneur du RO 2004 4037.
-[^42]: Ce texte n’est publié ni au RO ni au RS (art. 5 LPubl; RS 170.512). ll peut être consulté sur le site Internet de l’OFSP sous: www.bag.admin.ch. La version du 1er avril 2020 est applicable.
+[^42]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/230 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^43]: Le texte de la ligne directrice peut être consulté gratuitement auprès de l’Institut suisse des produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document sont proposées à l’adresse: www.swissmedic.ch.
 [^44]: Le texte de la ligne directrice peut être consulté gratuitement auprès de l’Institut suisse des produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document sont proposées à l’adresse: www.swissmedic.ch.
 [^45]: Le texte de la ligne directrice peut être consulté gratuitement auprès de l’Institut suisse des produits thérapeutiques, 3003 Berne. D’autres possibilités d’obtention de ce document sont proposées à l’adresse: www.swissmedic.ch.
