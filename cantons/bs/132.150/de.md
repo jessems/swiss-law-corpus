@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "132.150"
 title: "Verordnung über den Testbetrieb für die elektronische Stimmabgabe"
 lang: "de"
-version: "2019-01-03"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/132.150/versions/4588/show_as_json"
+version: "2023-06-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/132.150/versions/5928/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4697"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über den Testbetrieb für die elektronische Stimmabgabe [^1] \*
 
-Vom 26. Mai 2009 (Stand 3. Januar 2019)
+Vom 26. Mai 2009 (Stand 1. Juni 2023)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -43,9 +43,9 @@ beschliesst:
 
 <sup>1</sup> Die Abteilung Wahlen und Abstimmungen des Präsidialdepartements organisiert die elektronische Stimmabgabe.
 
-###### § 4 Vote électronique-System \*
+###### § 4 System zur elektronischen Stimmabgabe \*
 
-<sup>1</sup> Zwecks Durchführung der elektronischen Stimmabgabe schliesst der Kanton Basel-Stadt einen Dienstleistungsvertrag mit einer Anbieterin oder einem Anbieter ab, die beziehungsweise der über ein nach bundesrechtlichen Vorschriften zertifiziertes Vote électronique-System verfügt. \*
+<sup>1</sup> Zwecks Durchführung der elektronischen Stimmabgabe schliesst der Kanton Basel-Stadt einen Dienstleistungsvertrag mit einer Anbieterin oder einem Anbieter ab, die bzw. der über ein nach bundesrechtlichen Vorschriften geprüftes System verfügt. \*
 
 <sup>2</sup> … \*
 
@@ -73,17 +73,20 @@ beschliesst:
 
 <sup>1</sup> Bei der elektronischen Stimmabgabe üben die Stimmberechtigten ihr Stimmrecht auf einer Internetseite zur Stimmabgabe aus. \*
 
-<sup>2</sup> Die Kontrolle der Stimmberechtigung im Vote électronique-System wird sichergestellt, indem sich die Stimmberechtigten mittels persönlicher Geheimcodes authentifizieren. \*
+<sup>2</sup> Die Kontrolle der Stimmberechtigung im System wird sichergestellt, indem sich die Stimmberechtigten mittels persönlicher Codes authentifizieren. \*
 
 <sup>3</sup> Der Stimmrechtsausweis kann zusätzliche Sicherheitselemente beinhalten.
 
 ###### § 8a \* Wahlkomitee
 
-<sup>1</sup> Das Wahlkomitee besteht aus den Beauftragten des Regierungsrates für Wahlen und Abstimmungen und aus Mitarbeitenden der Staatskanzlei. Es hat folgende Aufgaben:
+<sup>1</sup> Das Wahlkomitee besteht aus den Beauftragten des Regierungsrates für Wahlen und Abstimmungen und aus Mitarbeitenden der Staatskanzlei. Es hat insbesondere folgende Aufgaben: \*
 
-- a) Verschlüsselung und Bereitstellung der elektronischen Urne
-- b) Abgabe der Kontrollstimmen
-- c) Entschlüsselung der Urne und Überprüfung der Kontrollstimmen am Abstimmungssonntag.
+- a) \* Prüfung der Korrektheit der Version der Verifikationssoftware;
+- b) \* Überprüfung des Urnengangs anhand der Verifikationssoftware;
+- c) \* Definition und Eingabe eines komplexen Passwortes für die Ver- und Entschlüsselung der Stimmen;
+- d) \* Abgabe mindestens einer Kontrollstimme und Überprüfung ihrer Korrektheit am Abstimmungswochenende;
+- e) \* bei Bedarf Beauftragung einer Untersuchung;
+- f) \* Bestätigung mit Unterschrift, dass die Abläufe korrekt durchgeführt wurden.
 
 ###### § 9 Öffnung und Schliessung der elektronischen Urne
 
@@ -99,15 +102,15 @@ beschliesst:
 
 ###### § 11 Wahrung des Stimmgeheimnisses
 
-<sup>1</sup> Die abgegebenen Stimmen werden zum Zeitpunkt der Stimmabgabe durch das Vote électronique-System von den personenbezogenen Daten so getrennt, dass sie nicht wieder zusammengeführt werden können.
+<sup>1</sup> Die abgegebenen Stimmen werden zum Zeitpunkt der Stimmabgabe durch das System von den personenbezogenen Daten so getrennt, dass sie nicht wieder zusammengeführt werden können. \*
 
 ###### § 12 Kontrolle des Doppelstimmverbots
 
-<sup>1</sup> Jede elektronische, briefliche oder persönliche Stimmabgabe wird im Vote électronique-System registriert.
+<sup>1</sup> Jede elektronische, briefliche oder persönliche Stimmabgabe wird im System registriert. \*
 
 <sup>2</sup> Die Registrierung der elektronischen Stimmabgabe erfolgt automatisiert, diejenige der brieflichen oder persönlichen Stimmabgabe manuell.
 
-<sup>3</sup> Die im Vote électronique-System zuerst registrierte Stimmabgabe wird für gültig erklärt. Alle später registrierten Stimmabgaben der gleichen Person bleiben unberücksichtigt.
+<sup>3</sup> Die im System zuerst registrierte Stimmabgabe wird für gültig erklärt. Alle später registrierten Stimmabgaben der gleichen Person bleiben unberücksichtigt. \*
 
 ###### § 13 \* …
 
@@ -169,6 +172,19 @@ KB 20.06.2009
 | 04.12.2018 | 03.01.2019 | § 8a | eingefügt | KB 29.12.2018 |
 | 04.12.2018 | 03.01.2019 | § 13 | aufgehoben | KB 29.12.2018 |
 | 04.12.2018 | 03.01.2019 | § 14 | aufgehoben | KB 29.12.2018 |
+| 30.05.2023 | 01.06.2023 | § 4 | Titel geändert | KB 10.06.2023 |
+| 30.05.2023 | 01.06.2023 | § 4 Abs. 1 | geändert | KB 10.06.2023 |
+| 30.05.2023 | 01.06.2023 | § 8 Abs. 2 | geändert | KB 10.06.2023 |
+| 30.05.2023 | 01.06.2023 | § 8a Abs. 1 | geändert | KB 10.06.2023 |
+| 30.05.2023 | 01.06.2023 | § 8a Abs. 1, lit. a) | geändert | KB 10.06.2023 |
+| 30.05.2023 | 01.06.2023 | § 8a Abs. 1, lit. b) | geändert | KB 10.06.2023 |
+| 30.05.2023 | 01.06.2023 | § 8a Abs. 1, lit. c) | geändert | KB 10.06.2023 |
+| 30.05.2023 | 01.06.2023 | § 8a Abs. 1, lit. d) | eingefügt | KB 10.06.2023 |
+| 30.05.2023 | 01.06.2023 | § 8a Abs. 1, lit. e) | eingefügt | KB 10.06.2023 |
+| 30.05.2023 | 01.06.2023 | § 8a Abs. 1, lit. f) | eingefügt | KB 10.06.2023 |
+| 30.05.2023 | 01.06.2023 | § 11 Abs. 1 | geändert | KB 10.06.2023 |
+| 30.05.2023 | 01.06.2023 | § 12 Abs. 1 | geändert | KB 10.06.2023 |
+| 30.05.2023 | 01.06.2023 | § 12 Abs. 3 | geändert | KB 10.06.2023 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -184,7 +200,9 @@ KB 20.06.2009
 | § 2 Abs. 2 | 23.02.2016 | 01.03.2016 | geändert | KB 27.02.2016 |
 | § 2 Abs. 3 | 23.02.2016 | 01.03.2016 | eingefügt | KB 27.02.2016 |
 | § 4 | 04.12.2018 | 03.01.2019 | Titel geändert | KB 29.12.2018 |
+| § 4 | 30.05.2023 | 01.06.2023 | Titel geändert | KB 10.06.2023 |
 | § 4 Abs. 1 | 04.12.2018 | 03.01.2019 | geändert | KB 29.12.2018 |
+| § 4 Abs. 1 | 30.05.2023 | 01.06.2023 | geändert | KB 10.06.2023 |
 | § 4 Abs. 2 | 04.12.2018 | 03.01.2019 | aufgehoben | KB 29.12.2018 |
 | § 4 Abs. 3 | 04.12.2018 | 03.01.2019 | aufgehoben | KB 29.12.2018 |
 | § 5 | 04.12.2018 | 03.01.2019 | aufgehoben | KB 29.12.2018 |
@@ -193,9 +211,20 @@ KB 20.06.2009
 | § 7 Abs. 1 | 23.02.2016 | 01.03.2016 | geändert | KB 27.02.2016 |
 | § 8 Abs. 1 | 23.02.2016 | 01.03.2016 | geändert | KB 27.02.2016 |
 | § 8 Abs. 2 | 23.02.2016 | 01.03.2016 | geändert | KB 27.02.2016 |
+| § 8 Abs. 2 | 30.05.2023 | 01.06.2023 | geändert | KB 10.06.2023 |
 | § 8a | 04.12.2018 | 03.01.2019 | eingefügt | KB 29.12.2018 |
+| § 8a Abs. 1 | 30.05.2023 | 01.06.2023 | geändert | KB 10.06.2023 |
+| § 8a Abs. 1, lit. a) | 30.05.2023 | 01.06.2023 | geändert | KB 10.06.2023 |
+| § 8a Abs. 1, lit. b) | 30.05.2023 | 01.06.2023 | geändert | KB 10.06.2023 |
+| § 8a Abs. 1, lit. c) | 30.05.2023 | 01.06.2023 | geändert | KB 10.06.2023 |
+| § 8a Abs. 1, lit. d) | 30.05.2023 | 01.06.2023 | eingefügt | KB 10.06.2023 |
+| § 8a Abs. 1, lit. e) | 30.05.2023 | 01.06.2023 | eingefügt | KB 10.06.2023 |
+| § 8a Abs. 1, lit. f) | 30.05.2023 | 01.06.2023 | eingefügt | KB 10.06.2023 |
 | § 9 Abs. 1 | 26.11.2013 | 01.01.2014 | geändert | - |
 | § 10 Abs. 1 | 23.02.2016 | 01.03.2016 | geändert | KB 27.02.2016 |
+| § 11 Abs. 1 | 30.05.2023 | 01.06.2023 | geändert | KB 10.06.2023 |
+| § 12 Abs. 1 | 30.05.2023 | 01.06.2023 | geändert | KB 10.06.2023 |
+| § 12 Abs. 3 | 30.05.2023 | 01.06.2023 | geändert | KB 10.06.2023 |
 | § 13 | 04.12.2018 | 03.01.2019 | aufgehoben | KB 29.12.2018 |
 | § 14 | 04.12.2018 | 03.01.2019 | aufgehoben | KB 29.12.2018 |
 | § 15 Abs. 1 | 23.02.2016 | 01.03.2016 | geändert | KB 27.02.2016 |
