@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "923.100"
 title: "Verordnung über die Fischerei"
 lang: "fr"
-version: "2021-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/923.100/versions/2741/show_as_json"
+version: "2023-06-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/923.100/versions/3223/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19070"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance<br>sur l'exercice de la pêche \*
 
 (OcPê)
 
-du 19.11.2008 (état 01.01.2021)
+du 19.11.2008 (état 01.06.2023)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -152,17 +152,17 @@ ordonne:
 
 <sup>6</sup> Le service fixe les modalités d'exécution requises et en informe les intéressé-e-s. \*
 
-###### Art. 12 Carnet de contrôle
+###### Art. 12 Légitimation et contrôle des prises \*
 
-<sup>1</sup> Les titulaires du permis annuel et mi-mensuel ne peuvent pêcher sans être porteuses ou porteurs du carnet de contrôle. \*
+<sup>1</sup> Les titulaires d'un permis de pêche, quelle qu'en soit la durée, doivent être porteuses ou porteurs du document de légitimation et de contrôle des prises relatif au permis concerné. \*
 
 <sup>2</sup> Toutes les prises doivent y être inscrites immédiatement, correctement, lisiblement, avec tous les détails demandés et de manière indélébile. Une seule prise doit être notée par ligne.
 
-<sup>3</sup> Le document de contrôle doit être présenté en tout temps et à sa requête à la surveillance de la faune aquatique. \*
+<sup>3</sup> Le document de légitimation et de contrôle des prises doit être présenté en tout temps et à sa requête à la surveillance de la faune aquatique. \*
 
-<sup>4</sup> Les titulaires d'un permis journalier ou de deux jours inscrivent immédiatement leur prise sur le permis, à l'endroit prévu à cet effet et avec toutes les indications requises, au moyen d'un stylo indélébile. \*
+<sup>4</sup> … \*
 
-<sup>5</sup> A la fin de la saison, la pêcheuse ou le pêcheur remplit la page de récapitulation des prises qui est nécessaire pour l'élaboration de la statistique. \*
+<sup>5</sup> A la fin de la saison, les titulaires du permis annuel et mi-mensuel remplissent la page de récapitulation des prises du carnet de contrôle qui est nécessaire pour l'élaboration de la statistique. \*
 
 ###### Art. 13 Restitution
 
@@ -215,7 +215,9 @@ ordonne:
   -  les gouilles;
 - b) \* …
 - c) \* le troisième dimanche d'avril pour les eaux affermées, pour autant que cette spécification soit inscrite au contrat d'affermage individuel;
+- c<sup>bis</sup>) \* le troisième dimanche d'avril pour les eaux affermées, pour autant que cette spécification soit inscrite au contrat d'affermage individuel;
 - d) \* le premier dimanche de juin pour les autres eaux soumises à la régale.
+- d<sup>bis</sup>) \* le premier dimanche de juin pour les autres eaux soumises à la régale.
 
 <sup>2</sup> La capture des appâts est autorisée une semaine avant les dates d'ouverture mentionnées au premier alinéa.
 
@@ -224,7 +226,7 @@ ordonne:
 <sup>1</sup> La fermeture de la pêche intervient comme il suit:
 
 - a) le premier dimanche d'octobre pour: toutes les rivières, y compris le haut Rhône et ses affluents en amont du pont de Massaboden;
-- b) \* le dernier dimanche de novembre: les lacs de montagne selon article 4 de l'arrêté quinquennal et les gouilles de la plaine du Rhône;
+- b) \* le dernier dimanche de novembre pour: les lacs de montagne selon article 4 de l'arrêté quinquennal et, les gouilles de la plaine du Rhône, ainsi que pour les gouilles et lacs affermés;
 - c) le dernier dimanche d'octobre pour toutes les autres eaux soumises à la régale.
 
 ###### Art. 21 Jours de trêve
@@ -320,6 +322,14 @@ RCV RO/GS 2008 f 284 | d 294
 | 18.11.2020 | 01.01.2021 | Art. 19 al. 1, c) | introduit | RO/AGS 2020-098 |
 | 18.11.2020 | 01.01.2021 | Art. 19 al. 1, d) | introduit | RO/AGS 2020-098 |
 | 18.11.2020 | 01.01.2021 | Art. 20 al. 1, b) | modifié | RO/AGS 2020-098 |
+| 21.06.2023 | 01.06.2023 | Art. 12 | titre modifié | RO/AGS 2023-075 |
+| 21.06.2023 | 01.06.2023 | Art. 12 al. 1 | modifié | RO/AGS 2023-075 |
+| 21.06.2023 | 01.06.2023 | Art. 12 al. 3 | modifié | RO/AGS 2023-075 |
+| 21.06.2023 | 01.06.2023 | Art. 12 al. 4 | abrogé | RO/AGS 2023-075 |
+| 21.06.2023 | 01.06.2023 | Art. 12 al. 5 | modifié | RO/AGS 2023-075 |
+| 21.06.2023 | 01.06.2023 | Art. 19 al. 1, c<sup>bis</sup>) | introduit | RO/AGS 2023-075 |
+| 21.06.2023 | 01.06.2023 | Art. 19 al. 1, d<sup>bis</sup>) | introduit | RO/AGS 2023-075 |
+| 21.06.2023 | 01.06.2023 | Art. 20 al. 1, b) | modifié | RO/AGS 2023-075 |
 
 # Tableau des modifications par disposition
 
@@ -360,11 +370,16 @@ RCV RO/GS 2008 f 284 | d 294
 | Art. 11 al. 2 | 27.11.2013 | 01.01.2014 | modifié | BO/Abl. 49/2013 |
 | Art. 11 al. 3 | 28.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-074 |
 | Art. 11 al. 6 | 28.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-074 |
+| Art. 12 | 21.06.2023 | 01.06.2023 | titre modifié | RO/AGS 2023-075 |
 | Art. 12 al. 1 | 28.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-074 |
+| Art. 12 al. 1 | 21.06.2023 | 01.06.2023 | modifié | RO/AGS 2023-075 |
 | Art. 12 al. 3 | 28.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-074 |
+| Art. 12 al. 3 | 21.06.2023 | 01.06.2023 | modifié | RO/AGS 2023-075 |
 | Art. 12 al. 4 | 27.11.2013 | 01.01.2014 | modifié | BO/Abl. 49/2013 |
 | Art. 12 al. 4 | 28.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-074 |
+| Art. 12 al. 4 | 21.06.2023 | 01.06.2023 | abrogé | RO/AGS 2023-075 |
 | Art. 12 al. 5 | 28.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-074 |
+| Art. 12 al. 5 | 21.06.2023 | 01.06.2023 | modifié | RO/AGS 2023-075 |
 | Art. 13 al. 2 | 27.11.2013 | 01.01.2014 | modifié | BO/Abl. 49/2013 |
 | Art. 13 al. 3 | 27.11.2013 | 01.01.2014 | modifié | BO/Abl. 49/2013 |
 | Art. 16 | 28.11.2018 | 01.01.2019 | abrogé | RO/AGS 2018-074 |
@@ -377,8 +392,11 @@ RCV RO/GS 2008 f 284 | d 294
 | Art. 19 al. 1, b) | 28.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-074 |
 | Art. 19 al. 1, b) | 18.11.2020 | 01.01.2021 | abrogé | RO/AGS 2020-098 |
 | Art. 19 al. 1, c) | 18.11.2020 | 01.01.2021 | introduit | RO/AGS 2020-098 |
+| Art. 19 al. 1, c<sup>bis</sup>) | 21.06.2023 | 01.06.2023 | introduit | RO/AGS 2023-075 |
 | Art. 19 al. 1, d) | 18.11.2020 | 01.01.2021 | introduit | RO/AGS 2020-098 |
+| Art. 19 al. 1, d<sup>bis</sup>) | 21.06.2023 | 01.06.2023 | introduit | RO/AGS 2023-075 |
 | Art. 20 al. 1, b) | 18.11.2020 | 01.01.2021 | modifié | RO/AGS 2020-098 |
+| Art. 20 al. 1, b) | 21.06.2023 | 01.06.2023 | modifié | RO/AGS 2023-075 |
 | Art. 21 al. 1 | 28.11.2018 | 01.01.2019 | modifié | RO/AGS 2018-074 |
 | Art. 23 al. 1, d) | 27.11.2013 | 01.01.2014 | modifié | BO/Abl. 49/2013 |
 | Art. 23 al. 1, e) | 27.11.2013 | 01.01.2014 | introduit | BO/Abl. 49/2013 |
