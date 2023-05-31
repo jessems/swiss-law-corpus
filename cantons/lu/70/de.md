@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "70"
 title: "Kantonsratsbeschluss über die Entschädigung der Mitglieder und der Fraktionen des Kantonsrates"
 lang: "de"
-version: "2009-07-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/70/versions/2261/show_as_json"
+version: "2023-06-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/70/versions/4083/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11570"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Kantonsratsbeschluss<br>über die Entschädigung der Mitglieder und der Fraktionen des Kantonsrates
 
-vom 25.05.2009 (Stand 01.07.2009)
+vom 25.05.2009 (Stand 01.06.2023)
 
 Der Kantonsrat des Kantons Luzern,
 
@@ -49,6 +49,10 @@ beschliesst:
 
 <sup>1</sup> Jede Fraktion erhält jährlich einen Grundbeitrag von 15 000 Franken sowie einen Zusatzbeitrag von 1000 Franken pro Mitglied. Ratsmitglieder, die keiner Fraktion angehören, erhalten einen jährlichen Beitrag von 1000 Franken.
 
+###### § 4a \* Betreuungsbeiträge
+
+<sup>1</sup> Den Mitgliedern des Kantonsrates kann auf Antrag entsprechend den Voraussetzungen für die Angestellten des Kantons ein Beitrag an die Kosten der Kinderbetreuung ihrer vorschulpflichtigen Kinder zugesprochen werden. Dabei entspricht das Kantonsratsmandat einem Pensum von 20 Prozent.
+
 ###### § 5 Aufhebung eines Erlasses
 
 <sup>1</sup> Der Grossratsbeschluss über die Entschädigung der Mitglieder und der Fraktionen des Grossen Rates vom 19. Januar 2004[^3] wird aufgehoben.
@@ -64,12 +68,14 @@ K 2009 1475 | G 2009 175
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 25.05.2009 | 01.07.2009 | Erstfassung | K 2009 1475 \| G 2009 175 |
+| § 4a | 20.03.2023 | 01.06.2023 | eingefügt | G 2023-052 |
 
 # Änderungstabelle - nach Beschlussdatum
 
 | Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | 25.05.2009 | 01.07.2009 | Erlass | Erstfassung | K 2009 1475 \| G 2009 175 |
+| 20.03.2023 | 01.06.2023 | § 4a | eingefügt | G 2023-052 |
 
 [^1]: SRL Nr. 30
 [^2]: KR 2009 882
