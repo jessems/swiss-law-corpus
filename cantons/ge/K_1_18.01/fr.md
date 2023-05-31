@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "K 1 18.01"
 title: "Règlement d'application relatif à la loi sur l'interdiction de fumer dans les lieux publics"
 lang: "fr"
-version: "2022-04-09"
-source: "https://www.lexfind.ch/tolv/215255/fr"
+version: "2023-06-01"
+source: "https://www.lexfind.ch/tolv/230546/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31795"
 format: "pdf"
 ---
 
-rsGE K 1 18.01: Règlement d'application relatif à la loi sur l'interdiction de fumer ...
+rsGE K 1 18.01: Règlement d'application relatif à la loi sur l'interdiction de fumer dans les lieux ...
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 9 avril 2022
+Dernières modifications au 1er juin 2023
 
 Règlement d'application relatif à
 la loi sur l'interdiction de fumer
@@ -26,7 +26,7 @@ du 7 octobre 2009
 (Entrée en vigueur : 31 octobre 2009)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu l'article 178B de la constitution de la République et canton de Genève, du 24 mai 1847;
+vu l’article 176 de la constitution de la République et canton de Genève, du 14 octobre 2012; (8)
 vu la loi sur l'interdiction de fumer dans les lieux publics, du 22 janvier 2009, (ci-après : la loi),
 arrête :
 Art. 1(7)
@@ -69,9 +69,49 @@ compétente une attestation émanant d'un spécialiste en dispositifs de ventila
 conforme aux dispositions du présent article.
 Source SILGENEVE PUBLIC, 1
 
-rsGE K 1 18.01: Règlement d'application relatif à la loi sur l'interdiction de fumer ...
+rsGE K 1 18.01: Règlement d'application relatif à la loi sur l'interdiction de fumer dans les lieux ...
 3 Les locaux fumeurs doivent être signalés, de manière visible, notamment à leur entrée.
 
+Art. 3A(8)
+
+Interdiction de fumer dans certains lieux extérieurs ou ouverts
+Espaces non fermés des structures d'accueil préscolaire, des établissements
+d'enseignement primaire, secondaire I, secondaire II, tertiaire A et tertiaire B
+1 L'interdiction de fumer s'applique en tout temps sur tout le périmètre extérieur et jusqu'aux limites du terrain.
+2 Dans les espaces où les limites du terrain ne sont pas précises, l’interdiction de fumer est prévue dans un
+rayon de 9 mètres de toute porte, de toute prise d’air ou de toute fenêtre qui peut s’ouvrir et qui communique
+avec ces lieux.
+3 Lorsque les limites du terrain se retrouvent à une distance moindre que le rayon de 9 mètres énoncé à l'alinéa
+2, l'interdiction de fumer s'applique uniquement jusqu'à ces limites.
+Aires de jeux destinées aux enfants et pataugeoires
+4 On entend, par « aires de jeux destinées aux enfants », tout lieu public extérieur destiné aux enfants, tel qu'un
+bac à sable, un jeu modulaire ou une balançoire pour enfants.
+5 L'interdiction de fumer s'applique dans les aires de jeu destinées aux enfants et les pataugeoires qui
+accueillent du public.
+6 Elle s'applique également dans un périmètre de 9 mètres de ces aires extérieures. Le point de départ de ce
+périmètre entourant la zone où il est interdit de fumer se situe à la délimitation physique de l'aire considérée
+(clôture, bordure du sol), si elle existe, ou à partir de la périphérie du jeu ou de la pataugeoire.
+7 Lorsque la distance de 9 mètres est située au-delà de la limite du terrain sur lequel ce lieu est situé,
+l’interdiction de fumer s’applique uniquement jusqu’à cette limite.
+Terrains sportifs et patinoires, y compris aires réservées aux spectatrices et spectateurs
+8 L'interdiction de fumer s'applique sur tout espace aménagé d'un terrain de sport, d'un terrain de jeu ou d'une
+patinoire, dont la destination principale est de servir soit à pratiquer un sport, soit à jouer, soit à patiner.
+9 Elle s'applique également sur les aires réservées aux spectatrices et spectateurs, comme les espaces, même
+sans siège, utilisés pour assister aux jeux, tels que des gradins ou un parterre.
+Piscines extérieures
+10 L'interdiction de fumer s'applique dans toute l'enceinte de l'établissement considéré, sous réserve des
+exceptions énoncées aux alinéas 11 et 12.
+11 Une surface clairement délimitée et restreinte de 10 mètres carrés au maximum peut être dédiée aux
+personnes qui fument. Elle doit respecter une distance d'au moins 9 mètres avec le bord des bassins.
+12 Les terrasses non couvertes des restaurants et bars exploités par les piscines ne sont pas soumises à
+l'interdiction de fumer, si elles observent une distance d'au moins 9 mètres avec le bord des bassins.
+Terrains des camps de jour et des camps de vacances
+13 L'interdiction de fumer s'applique sur l'ensemble des terrains des camps de jour et des camps de vacances
+qui sont fréquentés par des personnes mineures.
+Arrêts des transports publics
+14 L'interdiction de fumer s'applique sur l'aire délimitée par des zigzags jaunes ou, en l'absence de marque
+visible, celle occupée par le transport public concerné lorsqu'il s'immobilise pour prendre des passagères ou
+passagers, ainsi que le secteur d'attente des passagères ou passagers qui la borde, y compris les abribus.
 Art. 4
 Voies de droit
 Les décisions administratives prises dans le cadre de la loi et du présent règlement peuvent faire l'objet d'un
@@ -90,7 +130,12 @@ Annonce préalable
 aménager un lieu à caractère privatif fumeur, au sens de l'article 4, alinéa 1, de la loi doit s'annoncer au préalable
 auprès de la direction générale des affaires économiques (ci-après : la direction générale).(4)
 Exploitation provisoire des fumoirs
+
+Source SILGENEVE PUBLIC, 2
+
+rsGE K 1 18.01: Règlement d'application relatif à la loi sur l'interdiction de fumer dans les lieux ...
 2 Dès l'annonce préalable prévue à l'alinéa 1, les locaux fumeurs au sens de l'article 4, alinéa 1, lettre a, de la
+
 loi peuvent être exploités à titre provisoire, dans l'attente de leur approbation définitive, pour autant,
 cumulativement :
 a) qu'ils respectent les conditions prévues par cette disposition légale et par l'article 3, lettre a, du présent
@@ -108,6 +153,9 @@ le délai de 12 mois prévu à l'article 11 de la loi.
 Fin de l'exploitation provisoire
 4 A défaut du respect des conditions posées aux alinéas 2 et 3, ou en cas de refus de l'approbation définitive,
 la tolérance quant à une exploitation provisoire s'éteint de plein droit.
+Signalement de l'interdiction de fumer
+5 La personne exploitant les lieux extérieurs ou ouverts visés à l'article 3A ou celle qui en a la responsabilité a
+jusqu'au 1er janvier 2024 pour signaler de manière adaptée l'interdiction de fumer.(8)
 
 RSG
 
@@ -127,6 +175,7 @@ ionisants » : 1/2
 5. n.t. : rectification selon 7C/1, B 2 05 (1/2)
 6. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 7. n.t. : 1
+8. n. : 3A, 6/5; n.t. : 1°cons.
 
 Date
 d'adoption
@@ -150,10 +199,12 @@ vigueur
 01.01.2017
 03.09.2019
 06.04.2022
+03.05.2023
 
 02.07.2014
 01.01.2017
 03.09.2019
 09.04.2022
+01.06.2023
 
-Source SILGENEVE PUBLIC, 2
+Source SILGENEVE PUBLIC, 3
