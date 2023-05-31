@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "770.1"
 title: "Energiegesetz"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/213959/fr"
+version: "2023-06-01"
+source: "https://www.lexfind.ch/tolv/230444/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5912"
 format: "pdf"
 ---
 
 770.1
 Loi sur l'énergie (LEn)
-du 09.06.2000 (version entrée en vigueur le 01.01.2020)
+du 09.06.2000 (version entrée en vigueur le 01.06.2023)
 
 Le Grand Conseil du canton de Fribourg
 Vu la loi fédérale du 26 juin 1998 sur l'énergie;
@@ -126,10 +126,11 @@ bâtiments existants.
 Pour leurs propres besoins en électricité, les bâtiments de l'Etat et des communes sont progressivement alimentés par les entreprises d'approvisionnement en électricité au moyen de courant vert labellisé «Naturemade star», ou
 équivalent, produit dans le canton.
 7
-L'Etat et les communes s'engagent, d'ici au 31 décembre 2018, à assainir
-l'éclairage public dont ils ont la charge, afin de le rendre conforme à l'état de
-la technique et de l'exploiter de manière efficace au sens de l'article 15a de la
-présente loi.
+L'Etat et les communes doivent disposer d'un éclairage conforme à l'état de
+la technique, notamment en termes de consommation d'énergie et de pollution lumineuse, et l'exploiter de manière efficace en pratiquant l'extinction
+nocturne complète ou dynamique dans les zones et durant les horaires qui s'y
+prêtent. Le Conseil d'Etat édicte les prescriptions d'exécution ainsi qu'un délai
+de mise en œuvre.
 2
 
 Politique et planification énergétiques
@@ -370,7 +371,8 @@ des installations de secours et des cas particuliers.
 Art. 15a Eclairage
 1
 Sont considérées comme éclairages les installations mobiles ou stationnaires
-telles que les éclairages intérieurs, les éclairages de rue, les éclairages d'objets et les éclairages d'installations de loisirs et de terrains de sport.
+telles que les éclairages intérieurs, les éclairages de rue, les éclairages d'objets, les enseignes lumineuses, les éclairages de panneaux à usage publicitaire, les vitrines et les éclairages d'installations de loisirs et de terrains de
+sport.
 2
 L'exploitation des éclairages doit être efficace énergétiquement, respectueuse de l'environnement et adaptée à l'usage prévu.
 3
@@ -379,8 +381,9 @@ m², le Conseil d'Etat fixe une valeur limite de consommation nécessaire à
 l'éclairage.
 4
 Les éclairages qui diffusent de la lumière vers le ciel ou qui illuminent le
-paysage sont interdits. Pour des motifs importants, la commune peut autoriser
-des exceptions limitées dans le temps.
+paysage sont interdits. Pour des motifs importants et en dehors des périodes
+migratoires des oiseaux, la commune peut autoriser des exceptions limitées
+dans le temps.
 5
 Les communes peuvent fixer par voie de règlement des exigences particulières relatives à l'efficacité énergétique, la luminosité et les heures de fonctionnement destinées aux éclairages.
 
@@ -389,6 +392,9 @@ Les communes peuvent fixer par voie de règlement des exigences particulières r
 770.1
 
 Energie – L
+
+Les enseignes publicitaires et l'éclairage dans les commerces, sur les expositions et les chantiers sont éteints entre minuit et 5 heures. Une éventuelle réglementation communale plus restrictive en la matière est réservée.
+6
 
 Art. 16
 Ventilation et climatisation
@@ -662,6 +668,10 @@ Elément touché
 27.06.2019
 27.06.2019
 27.06.2019
+10.02.2023
+10.02.2023
+10.02.2023
+10.02.2023
 
 Acte
 Art. 8
@@ -705,6 +715,10 @@ Art. 15 al. 2, b)
 Art. 15 al. 2, c)
 Art. 15 al. 3
 Art. 15 al. 4
+Art. 5 al. 7
+Art. 15a al. 1
+Art. 15a al. 4
+Art. 15a al. 6
 
 Type de
 modification
@@ -749,6 +763,10 @@ introduit
 introduit
 introduit
 introduit
+introduit
+modifié
+modifié
+modifié
 introduit
 
 14
@@ -797,6 +815,10 @@ vigueur
 01.01.2020
 01.01.2020
 01.01.2020
+01.06.2023
+01.06.2023
+01.06.2023
+01.06.2023
 
 Source (ROF depuis 2002)
 BL/AGS 2000 f 400 / d 373
@@ -841,6 +863,10 @@ AGS 2000 d 674
 2019_059
 2019_059
 2019_059
+2023_015
+2023_015
+2023_015
+2023_015
 
 770.1
 
@@ -851,6 +877,7 @@ Acte
 Art. 3a
 Art. 5
 Art. 5
+Art. 5 al. 7
 Art. 6
 Art. 7
 Art. 7
@@ -873,6 +900,9 @@ Art. 15 al. 2, c)
 Art. 15 al. 3
 Art. 15 al. 4
 Art. 15a
+Art. 15a al. 1
+Art. 15a al. 4
+Art. 15a al. 6
 Art. 16
 Art. 16
 Art. 17
@@ -904,6 +934,7 @@ modifié
 modifié
 modifié
 modifié
+modifié
 introduit
 introduit
 modifié
@@ -917,6 +948,9 @@ introduit
 introduit
 introduit
 introduit
+introduit
+modifié
+modifié
 introduit
 modifié
 modifié
@@ -940,6 +974,7 @@ Adoption
 27.06.2019
 13.11.2009
 15.05.2013
+10.02.2023
 15.05.2013
 14.11.2002
 15.05.2013
@@ -962,6 +997,9 @@ Adoption
 27.06.2019
 27.06.2019
 15.05.2013
+10.02.2023
+10.02.2023
+10.02.2023
 15.11.2000
 15.05.2013
 15.11.2000
@@ -987,6 +1025,7 @@ vigueur
 01.01.2020
 01.02.2010
 01.08.2013
+01.06.2023
 01.08.2013
 01.01.2003
 01.08.2013
@@ -1009,6 +1048,9 @@ vigueur
 01.01.2020
 01.01.2020
 01.08.2013
+01.06.2023
+01.06.2023
+01.06.2023
 01.07.2001
 01.08.2013
 01.07.2001
@@ -1031,6 +1073,7 @@ BL/AGS 2000 f 400 / d 373
 2019_059
 2009_119
 2013_033
+2023_015
 2013_033
 2002_120
 2013_033
@@ -1053,6 +1096,9 @@ AGS 2000 d 674
 2019_059
 2019_059
 2013_033
+2023_015
+2023_015
+2023_015
 AGS 2000 d 674
 2013_033
 AGS 2000 d 674

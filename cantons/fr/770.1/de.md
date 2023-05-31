@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "770.1"
 title: "Energiegesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/213959/de"
+version: "2023-06-01"
+source: "https://www.lexfind.ch/tolv/230444/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5912"
 format: "pdf"
 ---
 
 770.1
 Energiegesetz (EnGe)
-vom 09.06.2000 (Fassung in Kraft getreten am 01.01.2020)
+vom 09.06.2000 (Fassung in Kraft getreten am 01.06.2023)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf das Energiegesetz des Bundes vom 26. Juni 1998;
@@ -124,8 +124,11 @@ der Gemeinden von den Elektrizitätsversorgungsunternehmen schrittweise
 mit grünem Strom versorgt, der im Kanton produziert wird und das Label
 Naturemade Star oder ein gleichwertiges Label trägt.
 7
-Der Staat und die Gemeinden verpflichten sich, bis 31. Dezember 2018 die
-öffentliche Beleuchtung, für die sie zuständig sind, mit Sanierungsmassnahmen auf den neusten Stand der Technik zu bringen und die Beleuchtung energiesparend im Sinne von Artikel 15a dieses Gesetzes zu betreiben.
+Der Staat und die Gemeinden verfügen über eine Beleuchtung, die dem
+Stand der Technik entspricht, insbesondere beim Energieverbrauch und bei
+der Lichtverschmutzung, und betreiben sie auf effiziente Weise, indem sie
+eine vollständige oder dynamische Nachtabschaltung in Zonen und zu Zeiten
+praktizieren, die sich dafür eignen. Der Staatsrat erlässt die Ausführungsvorschriften und legt eine Umsetzungsfrist fest.
 2 Energiepolitik und Energieplanung
 Art. 6
 Kantonale Energiepolitik
@@ -348,8 +351,8 @@ Fälle gewährt werden.
 
 Art. 15a Beleuchtung
 1
-Als Beleuchtung gelten mobile und stationäre Anlagen wie Raumbeleuchtungen, Strassenbeleuchtungen, Objektbeleuchtungen und Beleuchtungen
-von Freizeit- und Sportanlagen.
+Als Beleuchtung gelten mobile und stationäre Anlagen wie Raumbeleuchtungen, Strassenbeleuchtungen, Objektbeleuchtungen, Leuchtreklamen, Beleuchtungen von Schildern zu Werbezwecken sowie Beleuchtungen von
+Schaufenstern und von Freizeit- und Sportanlagen.
 2
 Beleuchtungen müssen energieeffizient, umweltschonend und bestimmungsgerecht betrieben werden.
 3
@@ -357,11 +360,15 @@ Für Gebäude mit einer Energiebezugsfläche von mehr als 1000 m² legt der
 Staatsrat den Grenzwert für den Elektrizitätsbedarf der Beleuchtung fest.
 4
 Beleuchtungen, die himmelwärts strahlen oder die Landschaft beleuchten,
-sind verboten. Die Gemeinde kann aus wichtigen Gründen befristete Ausnahmen bewilligen.
+sind verboten. Die Gemeinde kann ausserhalb der Zeiten des Vogelzugs aus
+wichtigen Gründen befristete Ausnahmen bewilligen.
 5
 Die Gemeinden können in einem Reglement besondere Anforderungen an
 die Energieeffizienz, die Leuchtstärke und die Beleuchtungsdauer stellen.
-
+6
+Leuchtreklamen und Beleuchtungen in Geschäften und Ausstellungen sowie
+auf Baustellen werden von Mitternacht bis 5 Uhr ausgeschaltet. Allfällige
+einschränkendere Regelungen auf Gemeindeebene sind vorbehalten.
 8
 
 770.1
@@ -627,6 +634,10 @@ Beschluss
 27.06.2019
 27.06.2019
 27.06.2019
+10.02.2023
+10.02.2023
+10.02.2023
+10.02.2023
 
 Berührtes Element
 Erlass
@@ -671,6 +682,10 @@ Art. 15 Abs. 2, b)
 Art. 15 Abs. 2, c)
 Art. 15 Abs. 3
 Art. 15 Abs. 4
+Art. 5 Abs. 7
+Art. 15a Abs. 1
+Art. 15a Abs. 4
+Art. 15a Abs. 6
 
 Änderungstyp
 Grunderlass
@@ -715,6 +730,12 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+eingefügt
+
+14
 
 Inkrafttreten
 01.10.2000
@@ -759,6 +780,10 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.01.2020
+01.06.2023
+01.06.2023
+01.06.2023
+01.06.2023
 
 Quelle (ASF seit 2002)
 BL/AGS 2000 f 400 / d 373
@@ -803,30 +828,21 @@ AGS 2000 d 674
 2019_059
 2019_059
 2019_059
-
-Änderungstabelle – Nach Artikel
-Berührtes Element
-Erlass
-
-Änderungstyp
-Grunderlass
-
-Beschluss
-09.06.2000
-
-14
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.10.2000
-BL/AGS 2000 f 400 / d 373
+2023_015
+2023_015
+2023_015
+2023_015
 
 770.1
 
 Energiegesetz
+Änderungstabelle – Nach Artikel
 Berührtes Element
+Erlass
 Art. 3a
 Art. 5
 Art. 5
+Art. 5 Abs. 7
 Art. 6
 Art. 7
 Art. 7
@@ -849,6 +865,9 @@ Art. 15 Abs. 2, c)
 Art. 15 Abs. 3
 Art. 15 Abs. 4
 Art. 15a
+Art. 15a Abs. 1
+Art. 15a Abs. 4
+Art. 15a Abs. 6
 Art. 16
 Art. 16
 Art. 17
@@ -867,7 +886,9 @@ Art. 28
 Art. 29
 
 Änderungstyp
+Grunderlass
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -894,6 +915,9 @@ eingefügt
 eingefügt
 geändert
 geändert
+eingefügt
+geändert
+geändert
 geändert
 geändert
 eingefügt
@@ -910,9 +934,11 @@ geändert
 geändert
 
 Beschluss
+09.06.2000
 27.06.2019
 13.11.2009
 15.05.2013
+10.02.2023
 15.05.2013
 14.11.2002
 15.05.2013
@@ -935,6 +961,9 @@ Beschluss
 27.06.2019
 27.06.2019
 15.05.2013
+10.02.2023
+10.02.2023
+10.02.2023
 15.11.2000
 15.05.2013
 15.11.2000
@@ -955,9 +984,11 @@ Beschluss
 15
 
 Inkrafttreten
+01.10.2000
 01.01.2020
 01.02.2010
 01.08.2013
+01.06.2023
 01.08.2013
 01.01.2003
 01.08.2013
@@ -980,6 +1011,9 @@ Inkrafttreten
 01.01.2020
 01.01.2020
 01.08.2013
+01.06.2023
+01.06.2023
+01.06.2023
 01.07.2001
 01.08.2013
 01.07.2001
@@ -998,9 +1032,11 @@ Inkrafttreten
 01.01.2011
 
 Quelle (ASF seit 2002)
+BL/AGS 2000 f 400 / d 373
 2019_059
 2009_119
 2013_033
+2023_015
 2013_033
 2002_120
 2013_033
@@ -1023,6 +1059,9 @@ AGS 2000 d 674
 2019_059
 2019_059
 2013_033
+2023_015
+2023_015
+2023_015
 AGS 2000 d 674
 2013_033
 AGS 2000 d 674
