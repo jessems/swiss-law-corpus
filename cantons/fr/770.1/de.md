@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "770.1"
 title: "Energiegesetz"
 lang: "de"
-version: "2020-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/770.1/versions/7180/show_as_json"
+version: "2023-06-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/770.1/versions/7755/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5912"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Energiegesetz
 
 (EnGe)
 
-vom 09.06.2000 (Fassung in Kraft getreten am 01.01.2020)
+vom 09.06.2000 (Fassung in Kraft getreten am 01.06.2023)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -90,7 +90,7 @@ beschliesst:
 
 <sup>6</sup> Für ihren eigenen Elektrizitätsverbrauch werden die Gebäude des Staats und der Gemeinden von den Elektrizitätsversorgungsunternehmen schrittweise mit grünem Strom versorgt, der im Kanton produziert wird und das Label Naturemade Star oder ein gleichwertiges Label trägt.
 
-<sup>7</sup> Der Staat und die Gemeinden verpflichten sich, bis 31. Dezember 2018 die öffentliche Beleuchtung, für die sie zuständig sind, mit Sanierungsmassnahmen auf den neusten Stand der Technik zu bringen und die Beleuchtung energiesparend im Sinne von Artikel 15a dieses Gesetzes zu betreiben.
+<sup>7</sup> Der Staat und die Gemeinden verfügen über eine Beleuchtung, die dem Stand der Technik entspricht, insbesondere beim Energieverbrauch und bei der Lichtverschmutzung, und betreiben sie auf effiziente Weise, indem sie eine vollständige oder dynamische Nachtabschaltung in Zonen und zu Zeiten praktizieren, die sich dafür eignen. Der Staatsrat erlässt die Ausführungsvorschriften und legt eine Umsetzungsfrist fest.
 
 # 2 Energiepolitik und Energieplanung
 
@@ -224,15 +224,17 @@ beschliesst:
 
 ###### Art. 15a Beleuchtung
 
-<sup>1</sup> Als Beleuchtung gelten mobile und stationäre Anlagen wie Raumbeleuchtungen, Strassenbeleuchtungen, Objektbeleuchtungen und Beleuchtungen von Freizeit- und Sportanlagen.
+<sup>1</sup> Als Beleuchtung gelten mobile und stationäre Anlagen wie Raumbeleuchtungen, Strassenbeleuchtungen, Objektbeleuchtungen, Leuchtreklamen, Beleuchtungen von Schildern zu Werbezwecken sowie Beleuchtungen von Schaufenstern und von Freizeit- und Sportanlagen.
 
 <sup>2</sup> Beleuchtungen müssen energieeffizient, umweltschonend und bestimmungsgerecht betrieben werden.
 
 <sup>3</sup> Für Gebäude mit einer Energiebezugsfläche von mehr als 1000 m² legt der Staatsrat den Grenzwert für den Elektrizitätsbedarf der Beleuchtung fest.
 
-<sup>4</sup> Beleuchtungen, die himmelwärts strahlen oder die Landschaft beleuchten, sind verboten. Die Gemeinde kann aus wichtigen Gründen befristete Ausnahmen bewilligen.
+<sup>4</sup> Beleuchtungen, die himmelwärts strahlen oder die Landschaft beleuchten, sind verboten. Die Gemeinde kann ausserhalb der Zeiten des Vogelzugs aus wichtigen Gründen befristete Ausnahmen bewilligen.
 
 <sup>5</sup> Die Gemeinden können in einem Reglement besondere Anforderungen an die Energieeffizienz, die Leuchtstärke und die Beleuchtungsdauer stellen.
+
+<sup>6</sup> Leuchtreklamen und Beleuchtungen in Geschäften und Ausstellungen sowie auf Baustellen werden von Mitternacht bis 5 Uhr ausgeschaltet. Allfällige einschränkendere Regelungen auf Gemeindeebene sind vorbehalten.
 
 ###### Art. 16 Lüftungs- und Klimaanlagen
 
@@ -424,6 +426,10 @@ BL/AGS 2000 f 400 / d 373
 | 27.06.2019 | Art. 15 Abs. 2, c) | eingefügt | 01.01.2020 | 2019_059 |
 | 27.06.2019 | Art. 15 Abs. 3 | eingefügt | 01.01.2020 | 2019_059 |
 | 27.06.2019 | Art. 15 Abs. 4 | eingefügt | 01.01.2020 | 2019_059 |
+| 10.02.2023 | Art. 5 Abs. 7 | geändert | 01.06.2023 | 2023_015 |
+| 10.02.2023 | Art. 15a Abs. 1 | geändert | 01.06.2023 | 2023_015 |
+| 10.02.2023 | Art. 15a Abs. 4 | geändert | 01.06.2023 | 2023_015 |
+| 10.02.2023 | Art. 15a Abs. 6 | eingefügt | 01.06.2023 | 2023_015 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -433,6 +439,7 @@ BL/AGS 2000 f 400 / d 373
 | Art. 3a | eingefügt | 27.06.2019 | 01.01.2020 | 2019_059 |
 | Art. 5 | geändert | 13.11.2009 | 01.02.2010 | 2009_119 |
 | Art. 5 | geändert | 15.05.2013 | 01.08.2013 | 2013_033 |
+| Art. 5 Abs. 7 | geändert | 10.02.2023 | 01.06.2023 | 2023_015 |
 | Art. 6 | geändert | 15.05.2013 | 01.08.2013 | 2013_033 |
 | Art. 7 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 7 | geändert | 15.05.2013 | 01.08.2013 | 2013_033 |
@@ -455,6 +462,9 @@ BL/AGS 2000 f 400 / d 373
 | Art. 15 Abs. 3 | eingefügt | 27.06.2019 | 01.01.2020 | 2019_059 |
 | Art. 15 Abs. 4 | eingefügt | 27.06.2019 | 01.01.2020 | 2019_059 |
 | Art. 15a | eingefügt | 15.05.2013 | 01.08.2013 | 2013_033 |
+| Art. 15a Abs. 1 | geändert | 10.02.2023 | 01.06.2023 | 2023_015 |
+| Art. 15a Abs. 4 | geändert | 10.02.2023 | 01.06.2023 | 2023_015 |
+| Art. 15a Abs. 6 | eingefügt | 10.02.2023 | 01.06.2023 | 2023_015 |
 | Art. 16 | geändert | 15.11.2000 | 01.07.2001 | AGS 2000 d 674 |
 | Art. 16 | geändert | 15.05.2013 | 01.08.2013 | 2013_033 |
 | Art. 17 | geändert | 15.11.2000 | 01.07.2001 | AGS 2000 d 674 |
