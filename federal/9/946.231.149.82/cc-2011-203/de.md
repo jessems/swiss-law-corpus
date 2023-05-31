@@ -4,8 +4,8 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Verordnung vom 30. März 2011 über Massnahmen gegenüber Libyen"
 lang: "de"
-version: "2023-01-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20230124/de/xml/fedlex-data-admin-ch-eli-cc-2011-203-20230124-de-xml-2.xml"
+version: "2023-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20230601/de/xml/fedlex-data-admin-ch-eli-cc-2011-203-20230601-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über Massnahmen gegenüber Libyen
 
-vom 30. März 2011 (Stand am 24. Januar 2023)
+vom 30. März 2011 (Stand am 1. Juni 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -35,7 +35,7 @@ verordnet:
 
 <sup>5</sup>
 
-Das Staatssekretariat für Wirtschaft (SECO) kann nach Rücksprache mit den zuständigen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten (EDA) und, soweit anwendbar, in Übereinstimmung mit den Beschlüssen des zuständigen Komitees des UNO-Sicherheitsrates Ausnahmen von den Verboten der Absätze 1–4 bewilligen für:
+Das Staatssekretariat für Wirtschaft (SECO) kann nach Rücksprache mit den zuständigen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten (EDA) und, soweit anwendbar, in Übereinstimmung mit den Beschlüssen des zuständigen Komitees des Sicherheitsrats der Vereinten Nationen[^2] Ausnahmen von den Verboten der Absätze 1–4 bewilligen für:
 
 - a. nicht letales militärisches Gerät, das ausschliesslich für humanitäre Zwecke oder Schutzzwecke bestimmt ist;
 - b. sonstige Rüstungsgüter und damit zusammenhängende Unterstützung, einschliesslich Personal;
@@ -43,7 +43,7 @@ Das Staatssekretariat für Wirtschaft (SECO) kann nach Rücksprache mit den zust
 
 <sup>6</sup> Die vorübergehende Ausfuhr von Schutzkleidung, einschliesslich kugelsicherer Westen und Helme, zur persönlichen Verwendung durch das Personal der Vereinten Nationen, der Europäischen Union oder des Bundes, durch Medienvertreter sowie durch humanitäres Personal ist von den Verboten der Absätze 1–3 ausgenommen.
 
-###### Art. 2[^2] Sperrung von Geldern und wirtschaftlichen Ressourcen
+###### Art. 2[^3] Sperrung von Geldern und wirtschaftlichen Ressourcen
 
 <sup>1</sup>
 
@@ -57,20 +57,33 @@ Gesperrt sind Gelder und wirtschaftliche Ressourcen im Eigentum oder unter der K
 
 <sup>3</sup>
 
-In Ausnahmefällen kann das SECO nach Rücksprache mit den zuständigen Stellen des EDA und des Eidgenössischen Finanzdepartements (EFD) sowie, soweit anwendbar, nach Meldung an das zuständige Komitee des UNO-Sicherheitsrates und in Übereinstimmung mit den Beschlüssen dieses Komitees, Zahlungen aus gesperrten Konten, Übertragungen gesperrter Vermögenswerte sowie die Freigabe gesperrter wirtschaftlicher Ressourcen bewilligen zur:
+Das Verbot nach Absatz 2 gilt nicht für die Erbringung humanitärer Hilfe und für die Unterstützung anderer Tätigkeiten zur Deckung menschlicher Grundbedürfnisse durch:
+
+- a. die Vereinten Nationen, einschliesslich ihrer Programme, Fonds und sonstiger Einrichtungen und Stellen, sowie ihre Sonderorganisationen und verwandte Organisationen;
+- b. internationale Organisationen;
+- c. humanitäre Organisationen mit Beobachterstatus in der Generalversammlung der Vereinten Nationen und Mitglieder dieser Organisationen;
+- d. bilateral oder multilateral finanzierte nichtstaatliche Organisationen, die sich an den Plänen der Vereinten Nationen für humanitäre Hilfe, an den Plänen für Flüchtlingshilfemassnahmen, an anderen Appellen der Vereinten Nationen oder an vom Amt der Vereinten Nationen für die Koordinierung humanitärer Angelegenheiten (OCHA) koordinierten humanitären Strukturen beteiligen;
+- e. die Beschäftigten, Beitragsempfängerinnen und -empfänger, Tochtergesellschaften oder Durchführungspartner der in den Buchstaben a−d genannten Organisationen, soweit sie in dieser Eigenschaft handeln;
+- f. alle weiteren vom zuständigen Komitee des Sicherheitsrats der Vereinten Nationen bestimmten Akteure.[^4]
+
+<sup>4</sup>
+
+Das SECO kann Zahlungen aus gesperrten Konten, Übertragungen gesperrter Vermögenswerte und die Freigabe gesperrter wirtschaftlicher Ressourcen ausnahmsweise bewilligen zur:
 
 - a. Vermeidung von Härtefällen;
 - b. Erfüllung bestehender Verträge;
 - c. Erfüllung von Forderungen, die Gegenstand einer bestehenden Entscheidung eines Gerichts, einer Verwaltungsstelle oder eines Schiedsgerichts sind;
 - d. Deckung humanitärer Bedürfnisse;
 - e. Finanzierung von Massnahmen zur Unterstützung des wirtschaftlichen Wiederaufbaus; oder
-- f Wahrung schweizerischer Interessen.
+- f. Wahrung schweizerischer Interessen.[^5]
+
+<sup>5</sup> Es bewilligt Ausnahmen nach Absatz 4 nach Rücksprache mit den zuständigen Stellen des EDA und des Eidgenössischen Finanzdepartements sowie, falls anwendbar, nach Meldung an das zuständige Komitee des Sicherheitsrats der Vereinten Nationen und in Übereinstimmung mit den Beschlüssen dieses Komitees.[^6]
 
 ###### Art. 3 Begriffsbestimmungen
 
 In dieser Verordnung bedeuten:
 
-- a.[^3] *Gelder:* finanzielle Vermögenswerte, einschliesslich Bargeld, Schecks, Geldforderungen, Wechsel, Geldanweisungen oder anderer Zahlungsmittel, Guthaben, Schulden und Schuldenverpflichtungen, Wertpapieren und Schuldtiteln, Wertpapierzertifikaten, Obligationen, Schuldscheinen, Optionsscheinen, Pfandbriefen, Derivaten; Zinserträge, Dividenden oder andere Einkünfte oder Wertzuwächse aus Vermögenswerten; Kredite, Rechte auf Verrechnung, Bürgschaften, Vertragserfüllungsgarantien oder andere finanzielle Zusagen; Akkreditive, Konnossemente, Sicherungsübereignungen, Dokumente zur Verbriefung von Anteilen an Fondsvermögen oder anderen Finanzressourcen und jedes andere Finanzierungsinstrument für Exporte;
+- a.[^7] *Gelder:* finanzielle Vermögenswerte, einschliesslich Bargeld, Schecks, Geldforderungen, Wechsel, Geldanweisungen oder anderer Zahlungsmittel, Guthaben, Schulden und Schuldenverpflichtungen, Wertpapieren und Schuldtiteln, Wertpapierzertifikaten, Obligationen, Schuldscheinen, Optionsscheinen, Pfandbriefen, Derivaten; Zinserträge, Dividenden oder andere Einkünfte oder Wertzuwächse aus Vermögenswerten; Kredite, Rechte auf Verrechnung, Bürgschaften, Vertragserfüllungsgarantien oder andere finanzielle Zusagen; Akkreditive, Konnossemente, Sicherungsübereignungen, Dokumente zur Verbriefung von Anteilen an Fondsvermögen oder anderen Finanzressourcen und jedes andere Finanzierungsinstrument für Exporte;
 - b. *Sperrung von Geldern:* die Verhinderung jeder Handlung, welche die Verwaltung oder die Nutzung der Gelder ermöglicht, mit Ausnahme von normalen Verwaltungshandlungen von Finanzinstituten;
 - c. *wirtschaftliche Ressourcen:* Vermögenswerte jeder Art, unabhängig davon, ob sie materiell oder immateriell, beweglich oder unbeweglich sind, insbesondere Immobilien und Luxusgüter, mit Ausnahme von Geldern nach Buchstabe a;
 - d. *Sperrung wirtschaftlicher Ressourcen:* die Verhinderung der Verwendung von wirtschaftlichen Ressourcen zum Erwerb von Geldern, Waren oder Dienstleistungen, einschliesslich des Verkaufs, des Vermietens oder des Verpfändens solcher Ressourcen.
@@ -79,7 +92,7 @@ In dieser Verordnung bedeuten:
 
 <sup>1</sup> Die Einreise in die Schweiz oder die Durchreise durch die Schweiz ist den in den Anhängen 4 und 5 aufgeführten natürlichen Personen verboten.
 
-<sup>2</sup> Das Staatssekretariat für Migration (SEM)[^4] kann in Übereinstimmung mit den Beschlüssen des zuständigen Komitees des UNO-Sicherheitsrates Ausnahmen für natürliche Personen nach Anhang 4 gewähren.
+<sup>2</sup> Das Staatssekretariat für Migration (SEM)[^8] kann in Übereinstimmung mit den Beschlüssen des zuständigen Komitees des Sicherheitsrats der Vereinten Nationen Ausnahmen für natürliche Personen nach Anhang 4 gewähren.
 
 <sup>3</sup>
 
@@ -89,11 +102,11 @@ Das SEM kann für natürliche Personen nach Anhang 5 Ausnahmen gewähren:
 - b. zwecks Teilnahme an internationalen Konferenzen oder an einem politischen Dialog betreffend Libyen; oder
 - c. zur Wahrung schweizerischer Interessen.
 
-###### Art. 5[^5]
+###### Art. 5[^9]
 
 ###### Art. 6 Verbot der Erfüllung bestimmter Forderungen
 
-Es ist verboten, Forderungen der folgenden natürlichen Personen, Unternehmen und Organisationen zu erfüllen, wenn sie auf einen Vertrag oder ein Geschäft zurückzuführen sind, dessen Durchführung durch Massnahmen nach dieser Verordnung oder nach der Verordnung vom 21. Februar 2011[^6] über Massnahmen gegen gewisse Personen aus Libyen direkt oder indirekt verhindert oder beeinträchtigt wurde:
+Es ist verboten, Forderungen der folgenden natürlichen Personen, Unternehmen und Organisationen zu erfüllen, wenn sie auf einen Vertrag oder ein Geschäft zurückzuführen sind, dessen Durchführung durch Massnahmen nach dieser Verordnung oder nach der Verordnung vom 21. Februar 2011[^10] über Massnahmen gegen gewisse Personen aus Libyen direkt oder indirekt verhindert oder beeinträchtigt wurde:
 
 - a. der Regierung Libyens;
 - b. natürlicher Personen, Unternehmen und Organisationen in Libyen;
@@ -107,9 +120,9 @@ Es ist verboten, Forderungen der folgenden natürlichen Personen, Unternehmen un
 
 <sup>2</sup> Das SEM überwacht den Vollzug des Ein- und Durchreiseverbots nach Artikel 4.
 
-<sup>3</sup> …[^7]
+<sup>3</sup> …[^11]
 
-<sup>4</sup> Die Kontrolle an der Grenze obliegt dem Bundesamt für Zoll und Grenzsicherheit[^8].
+<sup>4</sup> Die Kontrolle an der Grenze obliegt dem Bundesamt für Zoll und Grenzsicherheit[^12].
 
 <sup>5</sup> Die zuständigen Behörden ergreifen auf Anweisung des SECO die für die Sperrung wirtschaftlicher Ressourcen notwendigen Massnahmen, zum Beispiel die Anmerkung einer Verfügungssperre im Grundbuch oder die Pfändung oder Versiegelung von Luxusgütern.
 
@@ -121,29 +134,29 @@ Es ist verboten, Forderungen der folgenden natürlichen Personen, Unternehmen un
 
 ###### Art. 9 Strafbestimmungen
 
-<sup>1</sup> Wer gegen Artikel 1, 2, 4 oder 6 verstösst, wird nach Artikel 9 EmbG bestraft.[^9]
+<sup>1</sup> Wer gegen Artikel 1, 2, 4 oder 6 verstösst, wird nach Artikel 9 EmbG bestraft.[^13]
 
 <sup>2</sup> Wer gegen Artikel 8 verstösst, wird nach Artikel 10 EmbG bestraft.
 
 <sup>3</sup> Verstösse nach den Artikeln 9 und 10 EmbG werden vom SECO verfolgt und beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
-# 3. Abschnitt: Automatische Übernahme von Listen, Veröffentlichung und Schlussbestimmungen[^10]
+# 3. Abschnitt: Automatische Übernahme von Listen, Veröffentlichung und Schlussbestimmungen[^14]
 
-###### Art. 9a[^11] Automatische Übernahme von Listen der natürlichen Personen, Unternehmen und Organisationen, die Gegenstand von Sanktionen sind
+###### Art. 9a[^15] Automatische Übernahme von Listen der natürlichen Personen, Unternehmen und Organisationen, die Gegenstand von Sanktionen sind
 
 Die Listen, die der Sicherheitsrat der Vereinten Nationen bzw. das zuständige Komitee des Sicherheitsrats der Vereinten Nationen betreffend natürliche Personen, Unternehmen und Organisationen erlassen oder aktualisiert hat (Anhänge 2 und 4), werden automatisch übernommen.
 
-###### Art. 9b[^12] Veröffentlichung
+###### Art. 9b[^16] Veröffentlichung
 
 Die Einträge nach den Anhängen 2–5 werden weder in der Amtlichen Sammlung des Bundesrechts (AS) noch in der Systematischen Sammlung des Bundesrechts (SR) veröffentlicht.
 
 ###### Art. 10 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 21. Februar 2011[^13] über Massnahmen gegen gewisse Personen aus Libyen wird aufgehoben.
+Die Verordnung vom 21. Februar 2011[^17] über Massnahmen gegen gewisse Personen aus Libyen wird aufgehoben.
 
 ###### Art. 11 Übergangsbestimmung
 
-Wer in Befolgung von Artikel 4 der Verordnung vom 21. Februar 2011[^14] über Massnahmen gegen gewisse Personen aus Libyen der Direktion für Völkerrecht des EDA eine Meldung erstattet hat, muss dem SECO dieselben Gelder oder wirtschaftlichen Ressourcen nicht nach Artikel 8 dieser Verordnung melden.
+Wer in Befolgung von Artikel 4 der Verordnung vom 21. Februar 2011[^18] über Massnahmen gegen gewisse Personen aus Libyen der Direktion für Völkerrecht des EDA eine Meldung erstattet hat, muss dem SECO dieselben Gelder oder wirtschaftlichen Ressourcen nicht nach Artikel 8 dieser Verordnung melden.
 
 ###### Art. 12 Inkrafttreten
 
@@ -155,7 +168,7 @@ Anhang 1
 
 # Güter, die zur internen Repression verwendet werden können
 
-- 1 Bomben und Granaten, die nicht von Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 1998[^15] (KMV) und nicht von Anhang 3 der Güterkontrollverordnung vom 3. Juni 2016[^16] (GKV)[^17] erfasst werden.
+- 1 Bomben und Granaten, die nicht von Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 1998[^19] (KMV) und nicht von Anhang 3 der Güterkontrollverordnung vom 3. Juni 2016[^20] (GKV)[^21] erfasst werden.
 - 2
   Fahrzeuge, ausgenommen für die Brandbekämpfung besonders konstruierte Fahrzeuge, wie folgt:
   - 2.1 mit einem Wasserwerfer ausgerüstete Fahrzeuge, besonders konstruiert oder geändert für die Bekämpfung von Ausschreitungen und Unruhen;
@@ -167,13 +180,14 @@ Anhang 1
 - 3
   Explosivstoffe und dazugehörige Ausrüstung, die nicht von Anhang 1 KMV und nicht von Anhang 3 GKV erfasst werden, wie folgt:
   - 3.1 Geräte und Ausrüstung, besonders konstruiert zum Auslösen von Explosionen durch elektrische oder nicht elektrische Mittel, einschliesslich Zündvorrichtungen, Sprengkapseln, Zündern, Zündverstärkern, Sprengschnüren, sowie besonders konstruierte Bestandteile hierfür.<br> Ausgenommen sind Geräte und Ausrüstung, die in industriellen Produkten zur Anwendung kommen, zum Beispiel Anzünder für Airbags.
-  - 3.2 Andere Explosivstoffe und dazugehörige Stoffe, wie folgt:
-  - a. Amatol;
-  - b. Nitrocellulose (mit mehr als 12,5 % Stickstoff)
-  - c. Nitroglykol;
-  - d. Pentaerythrittetranitrat (PETN);
-  - e. Pikrylchlorid;
-  - f. 2,4,6-Trinitrotoluol (TNT).
+  - 3.2
+    Andere Explosivstoffe und dazugehörige Stoffe, wie folgt:
+    - a. Amatol;
+    - b. Nitrocellulose (mit mehr als 12,5 % Stickstoff)
+    - c. Nitroglykol;
+    - d. Pentaerythrittetranitrat (PETN);
+    - e. Pikrylchlorid;
+    - f. 2,4,6-Trinitrotoluol (TNT).
 - 4 Schutzausrüstung, die weder von Nummer ML 13 Anhang 3 GKV erfasst noch besonders konstruiert ist für den Sport oder als Arbeitsschutz, <br>
   wie folgt:
   - 4.1 Körperpanzer mit ballistischem Schutz und/oder Stichschutz;
@@ -211,15 +225,15 @@ Anhang 2
 
 **Anmerkung**
 
-1. Dieser Anhang entspricht den Listen der vom Sicherheitsrat der Vereinten Nationen bzw. der vom zuständigen Komitee des Sicherheitsrats der Vereinten Nationen bezeichneten natürlichen Personen, Unternehmen und Organisationen.[^18]
+1. Dieser Anhang entspricht den Listen der vom Sicherheitsrat der Vereinten Nationen bzw. der vom zuständigen Komitee des Sicherheitsrats der Vereinten Nationen bezeichneten natürlichen Personen, Unternehmen und Organisationen.[^22]
 
-2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.[^19]
+2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.[^23]
 
 Anhang 3
 
 (Art. 2 Abs. 1)
 
-# Natürliche Personen, Unternehmen und Organisationen, <br>gegen die sich die Finanzsanktionen richten[^20]
+# Natürliche Personen, Unternehmen und Organisationen, <br>gegen die sich die Finanzsanktionen richten[^24]
 
 Anhang 4
 
@@ -229,36 +243,40 @@ Anhang 4
 
 **Anmerkung**
 
-1. Dieser Anhang entspricht den Listen der vom Sicherheitsrat der Vereinten Nationen bzw. der vom zuständigen Komitee des Sicherheitsrats der Vereinten Nationen bezeichneten natürlichen Personen.[^21]
+1. Dieser Anhang entspricht den Listen der vom Sicherheitsrat der Vereinten Nationen bzw. der vom zuständigen Komitee des Sicherheitsrats der Vereinten Nationen bezeichneten natürlichen Personen.[^25]
 
-2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.[^22]
+2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.[^26]
 
 Anhang 5
 
 (Art. 4)
 
-# Natürliche Personen, gegen die sich das Ein- und <br>Durchreiseverbot richtet[^23]
+# Natürliche Personen, gegen die sich das Ein- und <br>Durchreiseverbot richtet[^27]
 
 [^1]: SR 946.231
-[^2]: Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft seit 27. Okt. 2011 (AS 2011 4857).
-[^3]: Die Berichtigung vom 25. Aug. 2020 betrifft nur den französischen und italienischen Text (AS 2020 3607).
-[^4]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
-[^5]: Aufgehoben durch Ziff. I der V vom 26. Okt. 2011, mit Wirkung seit 27. Okt. 2011 (AS 2011 4857).
-[^6]: [AS 2011 869, 961, 1195]
-[^7]: Aufgehoben durch Ziff. I der V vom 26. Okt. 2011, mit Wirkung seit 27. Okt. 2011 (AS 2011 4857).
-[^8]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
-[^9]: Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft seit 27. Okt. 2011 (AS 2011 4857).
-[^10]: Fassung gemäss Ziff. I 13 der V vom 4. März 2016 über die automatische Übernahme von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016 (AS 2016 671).
-[^11]: Eingefügt durch Ziff. I 16 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der Anhänge von Embargoverordnungen (AS 2013 255). Fassung gemäss Ziff. I 13 der V vom 4. März 2016, in Kraft seit 4. März 2016 (AS 2016 671).
-[^12]: Eingefügt durch Ziff. I 13 der V vom 4. März 2016 über die automatische Übernahme von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016 (AS 2016 671).
-[^13]: [AS 2011 869, 961, 1195]
-[^14]: AS 2011 869
-[^15]: SR 514.511
-[^16]: SR 946.202.1. Anhang 3 GKV ist abrufbar unter folgender Internetadresse: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter > Rechtliche Grundlagen und Güterlisten.
-[^17]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Juli 2016 angepasst.
-[^18]: Die Liste ist im Internet unter folgender Adresse abrufbar: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > Libya Sanctions Committee > Sanctions List Materials.
-[^19]: Die Datenbank SESAM ist im Internet frei zugänglich unter: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden.
-[^20]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2023/24 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^21]: Die Liste ist im Internet unter folgender Adresse abrufbar: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > Libya Sanctions Committee > Sanctions List Materials.
-[^22]: Die Datenbank SESAM ist im Internet frei zugänglich unter: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden.
-[^23]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2023/24 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^2]: Ausdruck gemäss Ziff. I 10 der V vom 26. April 2023 über die Ausnahme von bestimmten Zwangsmassnahmen für die Erbringung humanitärer Hilfe und für die Unterstützung anderer Tätigkeiten zur Deckung menschlicher Grundbedürfnisse, in Kraft seit 1. Juni 2023 (AS 2023 236). Diese Änderung wurde im ganzen Text vorgenommen.
+[^3]: Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft seit 27. Okt. 2011 (AS 2011 4857).
+[^4]: Fassung gemäss Ziff. I 10 der V vom 26. April 2023 über die Ausnahme von bestimmten Zwangsmassnahmen für die Erbringung humanitärer Hilfe und für die Unterstützung anderer Tätigkeiten zur Deckung menschlicher Grundbedürfnisse, in Kraft seit 1. Juni 2023 (AS 2023 236).
+[^5]: Eingefügt durch Ziff. I 10 der V vom 26. April 2023 über die Ausnahme von bestimmten Zwangsmassnahmen für die Erbringung humanitärer Hilfe und für die Unterstützung anderer Tätigkeiten zur Deckung menschlicher Grundbedürfnisse, in Kraft seit 1. Juni 2023 (AS 2023 236).
+[^6]: Eingefügt durch Ziff. I 10 der V vom 26. April 2023 über die Ausnahme von bestimmten Zwangsmassnahmen für die Erbringung humanitärer Hilfe und für die Unterstützung anderer Tätigkeiten zur Deckung menschlicher Grundbedürfnisse, in Kraft seit 1. Juni 2023 (AS 2023 236).
+[^7]: Die Berichtigung vom 25. Aug. 2020 betrifft nur den französischen und italienischen Text (AS 2020 3607).
+[^8]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
+[^9]: Aufgehoben durch Ziff. I der V vom 26. Okt. 2011, mit Wirkung seit 27. Okt. 2011 (AS 2011 4857).
+[^10]: [AS 2011 869, 961, 1195]
+[^11]: Aufgehoben durch Ziff. I der V vom 26. Okt. 2011, mit Wirkung seit 27. Okt. 2011 (AS 2011 4857).
+[^12]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
+[^13]: Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft seit 27. Okt. 2011 (AS 2011 4857).
+[^14]: Fassung gemäss Ziff. I 13 der V vom 4. März 2016 über die automatische Übernahme von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016 (AS 2016 671).
+[^15]: Eingefügt durch Ziff. I 16 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der Anhänge von Embargoverordnungen (AS 2013 255). Fassung gemäss Ziff. I 13 der V vom 4. März 2016, in Kraft seit 4. März 2016 (AS 2016 671).
+[^16]: Eingefügt durch Ziff. I 13 der V vom 4. März 2016 über die automatische Übernahme von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016 (AS 2016 671).
+[^17]: [AS 2011 869, 961, 1195]
+[^18]: AS 2011 869
+[^19]: SR 514.511
+[^20]: SR 946.202.1. Anhang 3 GKV ist abrufbar unter folgender Internetadresse: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte (Dual-Use) und besondere militärische Güter (Licensing) > Rechtliche Grundlagen und Güterlisten (Anhänge).
+[^21]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Juli 2016 angepasst.
+[^22]: Die Liste ist im Internet unter folgender Adresse abrufbar: https://www.un.org/securitycouncil/ > Sanctions > Libya Sanctions Committee > Sanctions List Materials.
+[^23]: Die Datenbank SESAM ist im Internet frei zugänglich unter: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden.
+[^24]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2023/24 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^25]: Die Liste ist im Internet unter folgender Adresse abrufbar: https://www.un.org/securitycouncil/ > Sanctions > Libya Sanctions Committee > Sanctions List Materials.
+[^26]: Die Datenbank SESAM ist im Internet frei zugänglich unter: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden.
+[^27]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2023/24 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
