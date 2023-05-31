@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "526.2"
 title: "Gesetz über Jagd, Wild- und Vogelschutz"
 lang: "de"
-version: "2016-09-30"
-source: "https://ar.clex.ch/api/de/texts_of_law/526.2/versions/1125/show_as_json"
+version: "2023-06-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/526.2/versions/1455/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2078"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über Jagd, Wild- und Vogelschutz
 
 (Jagdgesetz)
 
-vom 17.02.2003 (Stand 30.09.2016)
+vom 17.02.2003 (Stand 01.06.2023)
 
 Der Kantonsrat des Kantons Appenzell A.Rh.,
 
@@ -55,13 +55,13 @@ beschliesst:
 
 ###### Art. 5 Jagdkommission
 
-<sup>1</sup> Der Regierungsrat setzt eine Jagdkommission ein, die unter der Leitung der Vorsteherin oder des Vorstehers des zuständigen Departements steht. Die Kommission hat höchstens neun Mitglieder, darunter von Amtes wegen die Vorsteherin oder den Vorsteher der Jagdverwaltung. Die Bestellung der übrigen Mitglieder erfolgt unter angemessener Berücksichtigung der betroffenen Interessenkreise, insbesondere von Jagd, Wild, Wald, Landwirtschaft und Naturschutz. \*
+<sup>1</sup> Der Regierungsrat bestellt eine Jagdkommission und bestimmt deren Vorsitz. Die Vorsteherin oder der Vorsteher der Jagdverwaltung hat von Amtes wegen Einsitz. Die Bestellung der übrigen Mitglieder erfolgt unter angemessener Berücksichtigung der betroffenen Interessenkreise, insbesondere von Jagd, Wild, Wald, Landwirtschaft und Naturschutz. \*
 
 <sup>2</sup> Die Jagdkommission berät die amtlichen Stellen in jagdlichen Belangen. Sie erarbeitet namentlich die jährlichen Jagdvorschriften zuhanden des Regierungsrates und nimmt zu geplanten Änderungen von Gesetz und Verordnungen Stellung. Sie stützt sich dabei auch auf ökologische und wildbiologische Erkenntnisse.
 
 ###### Art. 6 Jagdprüfungskommission
 
-<sup>1</sup> Der Regierungsrat wählt eine Jagdprüfungskommission von fünf Mitgliedern und bestimmt deren Vorsitz. Die Vorsteherin oder der Vorsteher der Jagdverwaltung ist von Amtes wegen Mitglied der Kommission.
+<sup>1</sup> Der Regierungsrat bestellt eine Jagdprüfungskommission und bestimmt deren Vorsitz. \*
 
 <sup>2</sup> Die Jagdprüfungskommission führt die Jagdprüfung zur Erlangung des kantonalen Fähigkeitsausweises durch.
 
@@ -69,7 +69,7 @@ beschliesst:
 
 ###### Art. 7 Wildschadenkommission
 
-<sup>1</sup> Der Regierungsrat wählt eine Wildschadenkommission von drei Mitgliedern. Die Leiterin oder der Leiter des Amtes für Raum und Wald führt von Amtes wegen den Vorsitz der Kommission. Bei der Bestellung der übrigen Mitglieder ist den Interessen der Landwirtschaft und den Interessen der Jägerinnen und Jäger Rechnung zu tragen. \*
+<sup>1</sup> Der Regierungsrat bestellt eine Wildschadenkommission von drei Mitgliedern und bestimmt deren Vorsitz. Bei der Wahl der Mitglieder ist den Interessen des Waldschutzes, der Landwirtschaft und der Jagd Rechnung zu tragen. \*
 
 <sup>2</sup> Die Kommission befindet über die Entschädigung für Wildschaden. Bis zu einem Streitwert von Fr. 1000.– entscheidet die Kommission abschliessend.
 
@@ -258,6 +258,9 @@ Lf. Nr. / Abl. 833
 | 11.05.2015 | 01.01.2016 | Art. 10 Abs. 1 | geändert | 1287 / 2015, S. 588 |
 | 11.05.2015 | 01.01.2016 | Art. 19 Abs. 2 | geändert | 1287 / 2015, S. 588 |
 | 27.09.2016 | 30.09.2016 | Art. 7 Abs. 1 | geändert | 1321 / 2016, S. 1332 |
+| 31.10.2022 | 01.06.2023 | Art. 5 Abs. 1 | geändert | 1473 / 04.11.2022 |
+| 31.10.2022 | 01.06.2023 | Art. 6 Abs. 1 | geändert | 1473 / 04.11.2022 |
+| 31.10.2022 | 01.06.2023 | Art. 7 Abs. 1 | geändert | 1473 / 04.11.2022 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -268,7 +271,10 @@ Lf. Nr. / Abl. 833
 | Art. 4 | 11.05.2015 | 01.01.2016 | Titel geändert | 1287 / 2015, S. 588 |
 | Art. 4 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 5 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 5 Abs. 1 | 31.10.2022 | 01.06.2023 | geändert | 1473 / 04.11.2022 |
+| Art. 6 Abs. 1 | 31.10.2022 | 01.06.2023 | geändert | 1473 / 04.11.2022 |
 | Art. 7 Abs. 1 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
+| Art. 7 Abs. 1 | 31.10.2022 | 01.06.2023 | geändert | 1473 / 04.11.2022 |
 | Art. 10 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 19 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 23 Abs. 1 | 26.06.2006 | 01.01.2007 | geändert | 946 / 2006, S. 541 |
