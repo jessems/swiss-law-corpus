@@ -4,8 +4,8 @@ sr: "946.231.169.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/295"
 title: "Ordinanza del 13 maggio 2009 che istituisce provvedimenti nei confronti della Somalia"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/295/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2009-295-20220101-it-xml-2.xml"
+version: "2023-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/295/20230601/it/xml/fedlex-data-admin-ch-eli-cc-2009-295-20230601-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,11 +13,11 @@ format: "akn"
 
 Ordinanza <br>che istituisce provvedimenti nei confronti <br>della Somalia
 
-del 13 maggio 2009 (Stato 1° gennaio 2022)
+del 13 maggio 2009 (Stato 1° giugno 2023)
 
 Il Consiglio federale svizzero,
 
-visto l’articolo 2 della legge del 22 marzo 2002[^1] sugli embarghi (LEmb); <br>in esecuzione delle risoluzioni 733 (1992), 1356 (2001), 1425 (2002), 1744 (2007), 1772 (2007), 1844 (2008), 1846 (2008), 1851 (2008), 1863 (2009), 2036 (2012), 2060 (2012) e 2093 (2013)[^2] del Consiglio di sicurezza delle Nazioni Unite,[^3]
+visto l’articolo 2 della legge del 22 marzo 2002[^1] sugli embarghi (LEmb);<br>in esecuzione delle risoluzioni 733 (1992), 1356 (2001), 1425 (2002), 1744 (2007), 1772 (2007), 1844 (2008), 1846 (2008), 1851 (2008), 1863 (2009), 2036 (2012), 2060 (2012), 2093 (2013) e 2664 (2022)[^2] del Consiglio di sicurezza delle Nazioni Unite,[^3]
 
 ordina:
 
@@ -43,15 +43,15 @@ Sono esclusi dai divieti elencati nei capoversi 1 e 2:
 
 <sup>5</sup>
 
-La Segreteria di Stato dell’economia (SECO) può, d’intesa con i competenti uffici del Dipartimento federale degli affari esteri (DFAE) e in conformità alle decisioni del competente Comitato del Consiglio di sicurezza dell’ONU, autorizzare deroghe ai divieti di cui ai capoversi 1 e 2 per:
+La Segreteria di Stato dell’economia (SECO) può, d’intesa con i competenti uffici del Dipartimento federale degli affari esteri (DFAE) e in conformità alle decisioni del competente Comitato del Consiglio di sicurezza delle Nazioni Unite[^8], autorizzare deroghe ai divieti di cui ai capoversi 1 e 2 per:
 
 - a. equipaggiamento militare non letale destinato esclusivamente a scopi umanitari o di protezione;
 - b. beni e assistenza tecnica messi a disposizione da Stati e destinati esclusivamente a contribuire allo sviluppo di istituzioni nel settore della sicurezza, conformemente al processo politico menzionato nei paragrafi 1–5 della risoluzione 1772 (2007);
 - c. assistenza tecnica messa a disposizione da Stati e organizzazioni interessate, tra cui l’Organizzazione Marittima Internazionale (IMO), per migliorare la sicurezza delle coste e della navigazione marittima al largo della Somalia e degli Stati confinanti, conformemente al paragrafo 5 della risoluzione 1846 (2008).
 
-<sup>6</sup> Sono fatte salve le disposizioni della legge del 13 dicembre 1996[^8] sul controllo dei beni a duplice impiego e della legge del 13 dicembre 1996[^9] sul materiale bellico.
+<sup>6</sup> Sono fatte salve le disposizioni della legge del 13 dicembre 1996[^9] sul controllo dei beni a duplice impiego e della legge del 13 dicembre 1996[^10] sul materiale bellico.
 
-###### Art. 1a[^10] Divieti concernenti il carbone di legna
+###### Art. 1a[^11] Divieti concernenti il carbone di legna
 
 <sup>1</sup>
 
@@ -64,36 +64,47 @@ Per quanto concerne il carbone di legna di cui all’allegato 3, sono vietati:
 
 ###### Art. 2 Blocco degli averi e delle risorse economiche
 
-<sup>1</sup> Sono bloccati gli averi e le risorse economiche di proprietà o sotto il controllo delle persone fisiche, delle imprese e delle organizzazioni menzionate nell’allegato 1.[^11]
+<sup>1</sup> Sono bloccati gli averi e le risorse economiche di proprietà o sotto il controllo delle persone fisiche, delle imprese e delle organizzazioni menzionate nell’allegato 1.[^12]
 
 <sup>2</sup> È vietato trasferire averi alle persone fisiche, alle imprese e alle organizzazioni che sottostanno al blocco, oppure mettere a loro disposizione in altro modo, direttamente o indirettamente, averi e risorse economiche.
 
-<sup>3</sup> D’intesa con gli uffici competenti del DFAE e del Dipartimento federale delle finanze, nonché previa notificazione al competente Comitato del Consiglio di sicurezza dell’ONU o conformemente alle decisioni di questo Comitato, la SECO può eccezionalmente autorizzare prelievi da conti bloccati, trasferimenti di valori patrimoniali bloccati, nonché la liberazione delle risorse economiche bloccate.
+<sup>3</sup>
+
+Il divieto di cui al capoverso 2 non si applica alla fornitura di aiuti umanitari e al sostegno di altre attività volte a soddisfare i bisogni umani fondamentali da parte di:
+
+- a. Organizzazione delle Nazioni Unite, anche per il tramite dei suoi programmi, fondi e altri enti e organismi, nonché sue agenzie specializzate e organizzazioni collegate;
+- b. organizzazioni internazionali;
+- c. organizzazioni umanitarie aventi status di osservatore presso l’Assemblea generale delle Nazioni Unite e membri di tali organizzazioni;
+- d. organizzazioni non governative finanziate a livello bilaterale o multilaterale che partecipano ai piani di risposta umanitaria delle Nazioni Unite, ai piani di risposta per i rifugiati, ad altri appelli delle Nazioni Unite o a strutture umanitarie coordinate dall’Ufficio delle Nazioni Unite per il coordinamento degli affari umanitari (OCHA);
+- e. membri del personale, beneficiari di sovvenzioni, organismi affiliati o partner esecutivi delle organizzazioni di cui alle lettere a–d nella misura in cui agiscono in tale veste;
+- f. ogni altro soggetto designato dal comitato competente del Consiglio di sicurezza delle Nazioni Unite.[^13]
+
+<sup>4</sup> D’intesa con gli uffici competenti del DFAE e del Dipartimento federale delle finanze, nonché previa notifica al comitato competente del Consiglio di sicurezza delle Nazioni Unite e in conformità alle decisioni di tale comitato, la SECO può eccezionalmente autorizzare prelievi da conti bloccati, trasferimenti di valori patrimoniali bloccati e la liberazione di risorse economiche bloccate.[^14]
 
 ###### Art. 3 Definizioni
 
 Nella presente ordinanza s’intende per:
 
-- a.[^12] *averi*: valori patrimoniali, compresi denaro contante, assegni, crediti monetari, cambiali, ordini o altri strumenti di pagamento, depositi, debiti e riconoscimenti di debito, cartevalori e titoli di debito, certificati azionari, obbligazioni, titoli di credito, opzioni, obbligazioni fondiarie, derivati; interessi, dividendi o altri redditi o plusvalori generati da valori patrimoniali; crediti, diritti a compensazione, garanzie, fideiussioni o altri impegni finanziari; accrediti, polizze di carico, trasferimenti della proprietà a titolo di garanzia, documenti di titolarizzazione di quote di fondi o altre risorse finanziarie e qualsiasi altro strumento di finanziamento delle esportazioni;
+- a.[^15] *averi*: valori patrimoniali, compresi denaro contante, assegni, crediti monetari, cambiali, ordini o altri strumenti di pagamento, depositi, debiti e riconoscimenti di debito, cartevalori e titoli di debito, certificati azionari, obbligazioni, titoli di credito, opzioni, obbligazioni fondiarie, derivati; interessi, dividendi o altri redditi o plusvalori generati da valori patrimoniali; crediti, diritti a compensazione, garanzie, fideiussioni o altri impegni finanziari; accrediti, polizze di carico, trasferimenti della proprietà a titolo di garanzia, documenti di titolarizzazione di quote di fondi o altre risorse finanziarie e qualsiasi altro strumento di finanziamento delle esportazioni;
 - b. *blocco degli averi*: l’impedimento di ogni atto che permetta la gestione o l’utilizzazione degli averi, fatte salve le normali operazioni effettuate dagli istituti finanziari;
 - c. *risorse economiche:* i valori patrimoniali di ogni genere, indipendentemente dal fatto che siano materiali o immateriali, mobili o immobili, in particolare gli immobili e i beni di lusso, fatti salvi gli averi di cui alla lettera a;
 - d. *blocco delle risorse economiche:* l’impedimento del loro impiego per acquisire averi, merci o servizi, ivi comprese la vendita, la locazione o la costituzione in pegno di tali risorse.
 
 ###### Art. 4 Divieto di entrata e di transito
 
-<sup>1</sup> L’entrata o il transito in Svizzera sono vietati alle persone fisiche elencate nell’allegato 1.[^13]
+<sup>1</sup> L’entrata o il transito in Svizzera sono vietati alle persone fisiche elencate nell’allegato 1.[^16]
 
-<sup>2</sup> La Segreteria di Stato della migrazione (SEM)[^14] può concedere deroghe in conformità alle decisioni del competente comitato del Consiglio di sicurezza delle Nazioni Unite.
+<sup>2</sup> La Segreteria di Stato della migrazione (SEM)[^17] può concedere deroghe in conformità alle decisioni del competente comitato del Consiglio di sicurezza delle Nazioni Unite.
 
 # Sezione 2: Esecuzione e disposizioni penali
 
 ###### Art. 5 Controllo ed esecuzione
 
-<sup>1</sup> La SECO sorveglia l’esecuzione delle misure coercitive di cui agli articoli 1, 1*a*e 2.[^15]
+<sup>1</sup> La SECO sorveglia l’esecuzione delle misure coercitive di cui agli articoli 1, 1*a*e 2.[^18]
 
 <sup>2</sup> La SEM sorveglia l’esecuzione del divieto di entrata e di transito di cui all’articolo 4.
 
-<sup>3</sup> Il controllo al confine è di competenza dell’Ufficio federale della dogana e della sicurezza dei confini[^16].
+<sup>3</sup> Il controllo al confine è di competenza dell’Ufficio federale della dogana e della sicurezza dei confini[^19].
 
 <sup>4</sup> Su indicazione della SECO, le autorità competenti adottano i provvedimenti necessari al blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di un divieto di disporre dei beni, oppure il pignoramento o il suggellamento di beni di lusso.
 
@@ -105,19 +116,19 @@ Nella presente ordinanza s’intende per:
 
 ###### Art. 7 Disposizioni penali
 
-<sup>1</sup> Chiunque viola gli articoli 1, 1*a*, 2 o 4 è punito conformemente all’articolo 9 LEmb.[^17]
+<sup>1</sup> Chiunque viola gli articoli 1, 1*a*, 2 o 4 è punito conformemente all’articolo 9 LEmb.[^20]
 
 <sup>2</sup> Chiunque viola l’articolo 6 della presente ordinanza è punito conformemente all’articolo 10 LEmb.
 
 <sup>3</sup> Le infrazioni di cui agli articoli 9 e 10 LEmb sono perseguite e giudicate dalla SECO; essa può ordinare sequestri o confische.
 
-# Sezione 3: Recepimento automatico di liste ed entrata in vigore[^18]
+# Sezione 3: Recepimento automatico di liste ed entrata in vigore[^21]
 
-###### Art. 7a[^19] Recepimento automatico di liste delle persone fisiche, imprese e organizzazioni soggette alle sanzioni
+###### Art. 7a[^22] Recepimento automatico di liste delle persone fisiche, imprese e organizzazioni soggette alle sanzioni
 
 Le liste delle persone fisiche, imprese e organizzazioni, emanate o aggiornate dal Consiglio di sicurezza delle Nazioni Unite ovvero dal comitato competente del Consiglio di sicurezza delle Nazioni Unite (allegato 1), sono recepite automaticamente. La pubblicazione delle voci secondo l’Allegato 1 non è prevista né nella Raccolta ufficiale delle leggi federali (RU) né nella Raccolta sistematica del diritto federale (RS).
 
-###### Art. 8 Entrata in vigore[^20]
+###### Art. 8 Entrata in vigore[^23]
 
 La presente ordinanza entra in vigore il 25 maggio 2009.
 
@@ -129,9 +140,9 @@ Allegato 1
 
 **Nota bene**
 
-1. Il presente allegato corrisponde alle liste delle persone fisiche, imprese e organizzazioni indicate dal Consiglio di sicurezza delle Nazioni Unite o dal comitato competente del Consiglio di sicurezza delle Nazioni Unite[^21].
+1. Il presente allegato corrisponde alle liste delle persone fisiche, imprese e organizzazioni indicate dal Consiglio di sicurezza delle Nazioni Unite o dal comitato competente del Consiglio di sicurezza delle Nazioni Unite[^24].
 
-2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions Management) il giorno feriale successivo al comunicato delle Nazioni Unite[^22].
+2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions Management) il giorno feriale successivo al comunicato delle Nazioni Unite[^25].
 
 Allegato 2
 
@@ -157,24 +168,27 @@ Allegato 3
 | 4402 | Carbone di legna, incluso il carbone di gusci o di noci, anche agglomerato, escluso il carbone di legna come prodotto medicinale, mescolato con incenso, attivato e carboncino |
 
 [^1]: RS 946.231
-[^2]: I testi delle risoluzioni del Consiglio di sicurezza delle Nazioni Unite sono consultabili al seguente indirizzo Internet: www.un.org > Security Council > Documents > Resolutions.
-[^3]: Nuovo testo giusta il n. I dell’O del 22 mag. 2013, in vigore dal 23 mag. 2013 (RU 2013 1545).
+[^2]: Le risoluzioni sono consultabili in francese e inglese all’indirizzo www.un.org/securitycouncil/fr > Sanctions > Comité des sanctions > Résolutions.
+[^3]: Nuovo testo giusta il n. I 12 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
 [^4]: Nuovo testo giusta il n. I dell’O del 22 mag. 2013, in vigore dal 23 mag. 2013 (RU 2013 1545).
 [^5]: Nuovo testo giusta il n. I dell’O del 22 mag. 2013, in vigore dal 23 mag. 2013 (RU 2013 1545).
 [^6]: Introdotta dal n. I dell’O del 22 mag. 2013, in vigore dal 23 mag. 2013 (RU 2013 1545).
 [^7]: Introdotta dal n. I dell’O del 22 mag. 2013, in vigore dal 23 mag. 2013 (RU 2013 1545).
-[^8]: RS 946.202
-[^9]: RS 514.51
-[^10]: Introdotto dal n. I dell’O del 22 mag. 2013, in vigore dal 23 mag. 2013 (RU 2013 1545).
-[^11]: Nuovo testo giusta il n. I dell’O del 22 mag. 2013, in vigore dal 23 mag. 2013 (RU 2013 1545).
-[^12]: Correzione del 25 ago. 2020 (RU 2020 3607).
-[^13]: Nuovo testo giusta il n. I dell’O del 22 mag. 2013, in vigore dal 23 mag. 2013 (RU 2013 1545).
-[^14]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015. Di detta mod. è tenuto conto in tutto il presente testo.
-[^15]: Nuovo testo giusta il n. I dell’O del 22 mag. 2013, in vigore dal 23 mag. 2013 (RU 2013 1545).
-[^16]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
-[^17]: Nuovo testo giusta il n. I dell’O del 22 mag. 2013, in vigore dal 23 mag. 2013 (RU 2013 1545).
-[^18]: Nuovo testo giusta il n. I 14 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
-[^19]: Introdotto dal n. I 17 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi (RU 2013 255). Nuovo testo giusta il n. I 14 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
-[^20]: Introdotta dal n. I 17 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
-[^21]: La lista è consultabile ai seguenti indirizzi Internet: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > Somalia and Eritrea Sanctions Committee > Sanctions List Materials.
-[^22]: La banca dati SESAM è liberamente accessibile su Internet:
+[^8]: Nuova espressione giusta il n. I 12 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
+[^9]: RS 946.202
+[^10]: RS 514.51
+[^11]: Introdotto dal n. I dell’O del 22 mag. 2013, in vigore dal 23 mag. 2013 (RU 2013 1545).
+[^12]: Nuovo testo giusta il n. I dell’O del 22 mag. 2013, in vigore dal 23 mag. 2013 (RU 2013 1545).
+[^13]: Nuovo testo giusta il n. I 12 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
+[^14]: Introdotto dal n. I 12 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
+[^15]: Correzione del 25 ago. 2020 (RU 2020 3607).
+[^16]: Nuovo testo giusta il n. I dell’O del 22 mag. 2013, in vigore dal 23 mag. 2013 (RU 2013 1545).
+[^17]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015. Di detta mod. è tenuto conto in tutto il presente testo.
+[^18]: Nuovo testo giusta il n. I dell’O del 22 mag. 2013, in vigore dal 23 mag. 2013 (RU 2013 1545).
+[^19]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
+[^20]: Nuovo testo giusta il n. I dell’O del 22 mag. 2013, in vigore dal 23 mag. 2013 (RU 2013 1545).
+[^21]: Nuovo testo giusta il n. I 14 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
+[^22]: Introdotto dal n. I 17 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi (RU 2013 255). Nuovo testo giusta il n. I 14 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
+[^23]: Introdotta dal n. I 17 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
+[^24]: La lista è consultabile ai seguenti indirizzi Internet: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > Somalia and Eritrea Sanctions Committee > Sanctions List Materials.
+[^25]: La banca dati SESAM è liberamente accessibile su Internet:
