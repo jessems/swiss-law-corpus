@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "814.0"
 title: "Gesetz über die Einführung der Bundesgesetze über den Umweltschutz und über den Schutz der Gewässer"
 lang: "de"
-version: "2018-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/814.0/versions/1247/show_as_json"
+version: "2023-06-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/814.0/versions/1589/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2454"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Einführung der Bundesgesetze über den Umweltschutz und üb
 
 (Umwelt- und Gewässerschutzgesetz; UGsG)
 
-vom 16.02.2004 (Stand 01.01.2018)
+vom 16.02.2004 (Stand 01.06.2023)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 
@@ -691,14 +691,7 @@ bemessen. Für wirksame Retentionsmassnahmen werden Reduktionen der Gebühren ge
 
 <sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes notwendigen Bestimmungen.
 
-<sup>2</sup> Er bestellt eine Umwelt- und Gewässerschutzkommission. \*
-
-<sup>3</sup> Die Umwelt- und Gewässerschutzkommission wird von Amtes wegen von der Direktorin oder dem Direktor des Departements Bau und Volkswirtschaft präsidiert. \*
-
-<sup>4</sup> Die Kommission hat namentlich folgende Aufgaben und Befugnisse:
-
-- a) Behandlung wichtiger umweltpolitischer Fragen sowie von Fragen des Vollzugs dieses Gesetzes;
-- b) Mitwirkung bei der Erarbeitung rechtlicher Grundlagen.
+<sup>2–4</sup> … \*
 
 ###### Art. 87 Anpassung an das neue Recht
 
@@ -764,6 +757,9 @@ Lf. Nr. / Abl. 913
 | 11.05.2015 | 01.01.2016 | Art. 86 Abs. 2 | geändert | 1287 / 2015, S. 588 |
 | 11.05.2015 | 01.01.2016 | Art. 86 Abs. 3 | geändert | 1287 / 2015, S. 588 |
 | 20.03.2017 | 01.01.2018 | Art. 83 Abs. 2 | geändert | 1334 / 2017, S. 325 |
+| 31.10.2022 | 01.06.2023 | Art. 86 Abs. 2 | aufgehoben | 1473 / 04.11.2022 |
+| 31.10.2022 | 01.06.2023 | Art. 86 Abs. 3 | aufgehoben | 1473 / 04.11.2022 |
+| 31.10.2022 | 01.06.2023 | Art. 86 Abs. 4 | aufgehoben | 1473 / 04.11.2022 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -808,7 +804,10 @@ Lf. Nr. / Abl. 913
 | Art. 85 Abs. 3 | 26.06.2006 | 01.01.2007 | geändert | 950 / 2006, S. 541 |
 | Art. 85 Abs. 4 | 26.06.2006 | 01.01.2007 | aufgehoben | 950 / 2006, S. 541 |
 | Art. 86 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 86 Abs. 2 | 31.10.2022 | 01.06.2023 | aufgehoben | 1473 / 04.11.2022 |
 | Art. 86 Abs. 3 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 86 Abs. 3 | 31.10.2022 | 01.06.2023 | aufgehoben | 1473 / 04.11.2022 |
+| Art. 86 Abs. 4 | 31.10.2022 | 01.06.2023 | aufgehoben | 1473 / 04.11.2022 |
 
 [^1]: Umweltschutzgesetz (USG; SR 814.01)
 [^2]: Gewässerschutzgesetz (GSchG; SR 814.20)
