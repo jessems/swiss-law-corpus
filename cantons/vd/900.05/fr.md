@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "900.05"
 title: "LOI sur l'appui au développement économique"
 lang: "fr"
-version: "2017-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/611fc3bb-4af1-41f4-bd1f-fe16893cff76/html"
+version: "2023-06-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/900.05?id=933da471-4e8b-4f69-b509-c7769f3baeb4"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21738"
 format: "portal-html"
 ---
@@ -251,7 +251,11 @@ Valeur ajoutée : valeur de la production diminuée de la valeur des produits co
 
 ###### Art. 24a Abaissement du prix de vente ou de location des terrains en zones industrielles[^12]
 
-<sup>1</sup> Exceptionnellement, compte-tenu des possibilités financières des communes ou des entités constituées par elles et de l'importance du projet pour l'économie régionale, des aides à fonds perdu à hauteur de 10 pour cent maximum du coût engendré par l'accomplissement efficace et économe du projet peuvent leur être octroyées pour la vente ou la location de terrains destinés à des entreprises industrielles, pour autant qu'elles fournissent un effort financier équivalent.
+<sup>1</sup> Exceptionnellement, compte-tenu de l'importance du projet pour l'économie régionale et pour autant que les bénéficiaires fournissent un effort financier équivalent, des aides à fonds perdu à hauteur de 10 pour cent maximum du coût engendré par l'accomplissement efficace et économe du projet peuvent être octroyées pour la vente ou la location de terrains destinés à des entreprises industrielles. L'effort financier équivalent du bénéficiaire se réalise par un abattement du prix de vente ou de location.
+
+<sup>2</sup> L'effort financier équivalent peut également constituer en un autre apport, le cas échéant en nature, jugé utile au projet industriel. Le bénéficiaire fournira une évaluation montrant que son apport est équivalent aux aides ou qu'il apporte un avantage important au projet.
+
+<sup>3</sup> Les bénéficiaires visés au présent article sont les communes, les entités constituées par elles, ainsi que toute entité ayant signé avec la commune territoriale une convention de droit public régissant les conditions de disponibilité foncière des parcelles concernées. La convention identifie au minimum le nom de l'acquéreur visé (entreprise industrielle), les conditions financières de la vente ou de la location, l'effort financier proposé par le bénéficiaire ainsi que les conditions de restitution convenues en cas de non-réalisation du projet industriel ou de revente du terrain.
 
 ###### Art. 25 Modalité de calcul
 
