@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "923.100"
 title: "Verordnung über die Fischerei"
 lang: "de"
-version: "2021-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/923.100/versions/2741/show_as_json"
+version: "2023-06-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/923.100/versions/3223/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19070"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Fischerei \*
 
 (kVGF)
 
-vom 19.11.2008 (Stand 01.01.2021)
+vom 19.11.2008 (Stand 01.06.2023)
 
 Der Staatsrat des Kantons Wallis
 
@@ -152,17 +152,17 @@ verordnet:
 
 <sup>6</sup> Die Dienststelle erlässt die jeweils notwendigen Ausführungsmodalitäten und informiert die Interessierten. \*
 
-###### Art. 12 Kontrollbüchlein
+###### Art. 12 Legitimation und Kontrolle von Fängen \*
 
-<sup>1</sup> Inhaberinnen und Inhaber eines Jahres- oder Halbmonatspatentes müssen während der Fischereiausübung das Kontrollbüchlein auf sich tragen. \*
+<sup>1</sup> Inhaberinnen und Inhaber eines Fischereipatents, unabhängig von dessen Dauer, müssen das Dokument zur Legitimation und Kontrolle der Fänge in Bezug auf das betreffende Patent mit sich tragen. \*
 
 <sup>2</sup> Jeder Fang ist unverzüglich, mit allen verlangten Angaben und unauslöschlich einzutragen. Pro Linie darf nur ein Fang eingetragen werden.
 
-<sup>3</sup> Das Kontrollbüchlein ist der Fischereiaufsicht auf Verlangen jederzeit vorzuweisen. \*
+<sup>3</sup> Das Dokument zur Legitimation und Kontrolle der Fänge ist der Fischereiaufsicht auf Verlangen jederzeit vorzuweisen. \*
 
-<sup>4</sup> Inhaberinnen und Inhaber eines Tages- oder Zweitagespatentes tragen die Fänge unverzüglich mit allen verlangten Angaben und unauslöschlich direkt auf dem Patent in den hierfür vorgesehenen Rubriken ein. \*
+<sup>4</sup> … \*
 
-<sup>5</sup> Am Ende der Fischereisaison füllen die Fischerinnen und Fischer die Zusammenfassung der Fänge auf der für die Errichtung der Fangstatistik vorgesehenen Seite aus. \*
+<sup>5</sup> Am Ende der Fischereisaison füllen die Inhaberinnen und Inhaber eines Jahres- oder Halbmonatspatentes die Zusammenfassung der Fänge auf der für die Errichtung der Fangstatistik vorgesehenen Seite im Kontrollbüchlein aus. \*
 
 ###### Art. 13 Rückgaben
 
@@ -215,7 +215,9 @@ verordnet:
   -  die Teiche;
 - b) \* …
 - c) \* am dritten Sonntag im April für gepachtete Gewässer, sofern dies im Pachtvertrag speziell erwähnt ist;
+- c<sup>bis</sup>) \* am dritten Sonntag im April für gepachtete Gewässer, sofern dies im Pachtvertrag speziell erwähnt ist;
 - d) \* am ersten Sonntag im Juni alle anderen dem Regal unterstellten Gewässer.
+- d<sup>bis</sup>) \* am ersten Sonntag im Juni alle anderen dem Regal unterstellten Gewässer.
 
 <sup>2</sup> Das Fangen von Ködern ist eine Woche vor den in Absatz 1 aufgeführten Eröffnungsdaten gestattet.
 
@@ -224,7 +226,7 @@ verordnet:
 <sup>1</sup> Die Schliessung der Fischerei ist wie folgt geregelt:
 
 - a) am ersten Sonntag im Oktober: alle Bäche, inbegriffen die obere Rhone und ihre Zuflüsse von der Massabrücke aufwärts;
-- b) \* am letzten Sonntag im November: die Bergseen gemäss Artikel 4 des 5-Jahresbeschlusses und die Teiche der Rhoneebene;
+- b) \* am letzten Sonntag im November: die Bergseen gemäss Artikel 4 des 5-Jahresbeschlusses und, die Teiche der Rhoneebene, sowie die verpachteten Bergseen und Teiche;
 - c) am letzten Sonntag im Oktober: alle anderen dem Regal unterstellen Gewässer.
 
 ###### Art. 21 Schontage
@@ -320,6 +322,14 @@ CSW RO/GS 2008 f 284 | d 294
 | 18.11.2020 | 01.01.2021 | Art. 19 Abs. 1, c) | eingefügt | RO/AGS 2020-098 |
 | 18.11.2020 | 01.01.2021 | Art. 19 Abs. 1, d) | eingefügt | RO/AGS 2020-098 |
 | 18.11.2020 | 01.01.2021 | Art. 20 Abs. 1, b) | geändert | RO/AGS 2020-098 |
+| 21.06.2023 | 01.06.2023 | Art. 12 | Titel geändert | RO/AGS 2023-075 |
+| 21.06.2023 | 01.06.2023 | Art. 12 Abs. 1 | geändert | RO/AGS 2023-075 |
+| 21.06.2023 | 01.06.2023 | Art. 12 Abs. 3 | geändert | RO/AGS 2023-075 |
+| 21.06.2023 | 01.06.2023 | Art. 12 Abs. 4 | aufgehoben | RO/AGS 2023-075 |
+| 21.06.2023 | 01.06.2023 | Art. 12 Abs. 5 | geändert | RO/AGS 2023-075 |
+| 21.06.2023 | 01.06.2023 | Art. 19 Abs. 1, c<sup>bis</sup>) | eingefügt | RO/AGS 2023-075 |
+| 21.06.2023 | 01.06.2023 | Art. 19 Abs. 1, d<sup>bis</sup>) | eingefügt | RO/AGS 2023-075 |
+| 21.06.2023 | 01.06.2023 | Art. 20 Abs. 1, b) | geändert | RO/AGS 2023-075 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -360,11 +370,16 @@ CSW RO/GS 2008 f 284 | d 294
 | Art. 11 Abs. 2 | 27.11.2013 | 01.01.2014 | geändert | BO/Abl. 49/2013 |
 | Art. 11 Abs. 3 | 28.11.2018 | 01.01.2019 | geändert | RO/AGS 2018-074 |
 | Art. 11 Abs. 6 | 28.11.2018 | 01.01.2019 | geändert | RO/AGS 2018-074 |
+| Art. 12 | 21.06.2023 | 01.06.2023 | Titel geändert | RO/AGS 2023-075 |
 | Art. 12 Abs. 1 | 28.11.2018 | 01.01.2019 | geändert | RO/AGS 2018-074 |
+| Art. 12 Abs. 1 | 21.06.2023 | 01.06.2023 | geändert | RO/AGS 2023-075 |
 | Art. 12 Abs. 3 | 28.11.2018 | 01.01.2019 | geändert | RO/AGS 2018-074 |
+| Art. 12 Abs. 3 | 21.06.2023 | 01.06.2023 | geändert | RO/AGS 2023-075 |
 | Art. 12 Abs. 4 | 27.11.2013 | 01.01.2014 | geändert | BO/Abl. 49/2013 |
 | Art. 12 Abs. 4 | 28.11.2018 | 01.01.2019 | geändert | RO/AGS 2018-074 |
+| Art. 12 Abs. 4 | 21.06.2023 | 01.06.2023 | aufgehoben | RO/AGS 2023-075 |
 | Art. 12 Abs. 5 | 28.11.2018 | 01.01.2019 | geändert | RO/AGS 2018-074 |
+| Art. 12 Abs. 5 | 21.06.2023 | 01.06.2023 | geändert | RO/AGS 2023-075 |
 | Art. 13 Abs. 2 | 27.11.2013 | 01.01.2014 | geändert | BO/Abl. 49/2013 |
 | Art. 13 Abs. 3 | 27.11.2013 | 01.01.2014 | geändert | BO/Abl. 49/2013 |
 | Art. 16 | 28.11.2018 | 01.01.2019 | aufgehoben | RO/AGS 2018-074 |
@@ -377,8 +392,11 @@ CSW RO/GS 2008 f 284 | d 294
 | Art. 19 Abs. 1, b) | 28.11.2018 | 01.01.2019 | geändert | RO/AGS 2018-074 |
 | Art. 19 Abs. 1, b) | 18.11.2020 | 01.01.2021 | aufgehoben | RO/AGS 2020-098 |
 | Art. 19 Abs. 1, c) | 18.11.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-098 |
+| Art. 19 Abs. 1, c<sup>bis</sup>) | 21.06.2023 | 01.06.2023 | eingefügt | RO/AGS 2023-075 |
 | Art. 19 Abs. 1, d) | 18.11.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-098 |
+| Art. 19 Abs. 1, d<sup>bis</sup>) | 21.06.2023 | 01.06.2023 | eingefügt | RO/AGS 2023-075 |
 | Art. 20 Abs. 1, b) | 18.11.2020 | 01.01.2021 | geändert | RO/AGS 2020-098 |
+| Art. 20 Abs. 1, b) | 21.06.2023 | 01.06.2023 | geändert | RO/AGS 2023-075 |
 | Art. 21 Abs. 1 | 28.11.2018 | 01.01.2019 | geändert | RO/AGS 2018-074 |
 | Art. 23 Abs. 1, d) | 27.11.2013 | 01.01.2014 | geändert | BO/Abl. 49/2013 |
 | Art. 23 Abs. 1, e) | 27.11.2013 | 01.01.2014 | eingefügt | BO/Abl. 49/2013 |
