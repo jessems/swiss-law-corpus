@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "770.1"
 title: "Energiegesetz"
 lang: "fr"
-version: "2020-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/770.1/versions/7180/show_as_json"
+version: "2023-06-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/770.1/versions/7755/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5912"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur l'énergie
 
 (LEn)
 
-du 09.06.2000 (version entrée en vigueur le 01.01.2020)
+du 09.06.2000 (version entrée en vigueur le 01.06.2023)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -90,7 +90,7 @@ Décrète:
 
 <sup>6</sup> Pour leurs propres besoins en électricité, les bâtiments de l'Etat et des communes sont progressivement alimentés par les entreprises d'approvisionnement en électricité au moyen de courant vert labellisé «Naturemade star», ou équivalent, produit dans le canton.
 
-<sup>7</sup> L'Etat et les communes s'engagent, d'ici au 31 décembre 2018, à assainir l'éclairage public dont ils ont la charge, afin de le rendre conforme à l'état de la technique et de l'exploiter de manière efficace au sens de l'article 15a de la présente loi.
+<sup>7</sup> L'Etat et les communes doivent disposer d'un éclairage conforme à l'état de la technique, notamment en termes de consommation d'énergie et de pollution lumineuse, et l'exploiter de manière efficace en pratiquant l'extinction nocturne complète ou dynamique dans les zones et durant les horaires qui s'y prêtent. Le Conseil d'Etat édicte les prescriptions d'exécution ainsi qu'un délai de mise en œuvre.
 
 # 2 Politique et planification énergétiques
 
@@ -224,15 +224,17 @@ Décrète:
 
 ###### Art. 15a Eclairage
 
-<sup>1</sup> Sont considérées comme éclairages les installations mobiles ou stationnaires telles que les éclairages intérieurs, les éclairages de rue, les éclairages d'objets et les éclairages d'installations de loisirs et de terrains de sport.
+<sup>1</sup> Sont considérées comme éclairages les installations mobiles ou stationnaires telles que les éclairages intérieurs, les éclairages de rue, les éclairages d'objets, les enseignes lumineuses, les éclairages de panneaux à usage publicitaire, les vitrines et les éclairages d'installations de loisirs et de terrains de sport.
 
 <sup>2</sup> L'exploitation des éclairages doit être efficace énergétiquement, respectueuse de l'environnement et adaptée à l'usage prévu.
 
 <sup>3</sup> Pour les bâtiments d'une surface de référence énergétique supérieure à 1000 m², le Conseil d'Etat fixe une valeur limite de consommation nécessaire à l'éclairage.
 
-<sup>4</sup> Les éclairages qui diffusent de la lumière vers le ciel ou qui illuminent le paysage sont interdits. Pour des motifs importants, la commune peut autoriser des exceptions limitées dans le temps.
+<sup>4</sup> Les éclairages qui diffusent de la lumière vers le ciel ou qui illuminent le paysage sont interdits. Pour des motifs importants et en dehors des périodes migratoires des oiseaux, la commune peut autoriser des exceptions limitées dans le temps.
 
 <sup>5</sup> Les communes peuvent fixer par voie de règlement des exigences particulières relatives à l'efficacité énergétique, la luminosité et les heures de fonctionnement destinées aux éclairages.
+
+<sup>6</sup> Les enseignes publicitaires et l'éclairage dans les commerces, sur les expositions et les chantiers sont éteints entre minuit et 5 heures. Une éventuelle réglementation communale plus restrictive en la matière est réservée.
 
 ###### Art. 16 Ventilation et climatisation
 
@@ -424,6 +426,10 @@ BL/AGS 2000 f 400 / d 373
 | 27.06.2019 | Art. 15 al. 2, c) | introduit | 01.01.2020 | 2019_059 |
 | 27.06.2019 | Art. 15 al. 3 | introduit | 01.01.2020 | 2019_059 |
 | 27.06.2019 | Art. 15 al. 4 | introduit | 01.01.2020 | 2019_059 |
+| 10.02.2023 | Art. 5 al. 7 | modifié | 01.06.2023 | 2023_015 |
+| 10.02.2023 | Art. 15a al. 1 | modifié | 01.06.2023 | 2023_015 |
+| 10.02.2023 | Art. 15a al. 4 | modifié | 01.06.2023 | 2023_015 |
+| 10.02.2023 | Art. 15a al. 6 | introduit | 01.06.2023 | 2023_015 |
 
 # Tableau des modifications – Par article
 
@@ -433,6 +439,7 @@ BL/AGS 2000 f 400 / d 373
 | Art. 3a | introduit | 27.06.2019 | 01.01.2020 | 2019_059 |
 | Art. 5 | modifié | 13.11.2009 | 01.02.2010 | 2009_119 |
 | Art. 5 | modifié | 15.05.2013 | 01.08.2013 | 2013_033 |
+| Art. 5 al. 7 | modifié | 10.02.2023 | 01.06.2023 | 2023_015 |
 | Art. 6 | modifié | 15.05.2013 | 01.08.2013 | 2013_033 |
 | Art. 7 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
 | Art. 7 | modifié | 15.05.2013 | 01.08.2013 | 2013_033 |
@@ -455,6 +462,9 @@ BL/AGS 2000 f 400 / d 373
 | Art. 15 al. 3 | introduit | 27.06.2019 | 01.01.2020 | 2019_059 |
 | Art. 15 al. 4 | introduit | 27.06.2019 | 01.01.2020 | 2019_059 |
 | Art. 15a | introduit | 15.05.2013 | 01.08.2013 | 2013_033 |
+| Art. 15a al. 1 | modifié | 10.02.2023 | 01.06.2023 | 2023_015 |
+| Art. 15a al. 4 | modifié | 10.02.2023 | 01.06.2023 | 2023_015 |
+| Art. 15a al. 6 | introduit | 10.02.2023 | 01.06.2023 | 2023_015 |
 | Art. 16 | modifié | 15.11.2000 | 01.07.2001 | AGS 2000 d 674 |
 | Art. 16 | modifié | 15.05.2013 | 01.08.2013 | 2013_033 |
 | Art. 17 | modifié | 15.11.2000 | 01.07.2001 | AGS 2000 d 674 |
