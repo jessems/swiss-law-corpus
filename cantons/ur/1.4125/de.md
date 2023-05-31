@@ -1,119 +1,80 @@
 ---
 jurisdiction: "UR"
 number: "1.4125"
-title: "REGLEMENT zum Ausweisgesetz"
+title: "Reglement zum Ausweisgesetz"
 lang: "de"
-version: "2010-03-01"
-source: "https://www.lexfind.ch/tolv/88363/de"
+version: "2023-06-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/1.4125/versions/627/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17892"
-format: "pdf"
+format: "lexwork"
 ---
 
 1.4125
-REGLEMENT
-zum Ausweisgesetz (AuR)
-(vom 29. September 20091; Stand am 1. März 2010)
+
+Reglement<br>zum Ausweisgesetz
+
+(AuR)
+
+Vom 29.09.2009 (Stand 01.06.2023)
 
 Der Regierungsrat des Kantons Uri,
-gestützt auf das Bundesgesetz vom 22. Juni 2001 über die Ausweise für
-Schweizer Staatsangehörige (Ausweisgesetz, AwG) 2, die Verordnung vom
-20. September 2002 über die Ausweise für Schweizer Staatsangehörige
-(Ausweisverordnung, VAwG)3, das Bundesgesetz vom 16. Dezember 2005
-über die Ausländerinnen und Ausländer (AuG)4 und Artikel 94 Absatz 1 der
-Kantonsverfassung5,
+
+gestützt auf das Bundesgesetz vom 22. Juni 2001 über die Ausweise für Schweizer Staatsangehörige (Ausweisgesetz, AwG, SR 143.1), die Verordnung vom 20. September 2002 über die Ausweise für Schweizer Staatsangehörige (Ausweisverordnung, VAwG, SR 143.11), das Bundesgesetz vom 16. Dezember 2005 über die Ausländerinnen und Ausländer (AuG, SR 142.20) und Artikel 94 Absatz 1 der Kantonsverfassung (RB 1.1101),
+
 beschliesst:
-Artikel 1
 
-Ausstellende Behörde
+###### Artikel 1 Ausstellende Behörde
 
-1 Die Standeskanzlei ist die ausstellende Behörde nach Artikel 4 Absatz 1
+<sup>1</sup> Die Standeskanzlei ist die ausstellende Behörde nach Artikel 4 Absatz 1 AwG.
 
-AwG.
+<sup>2</sup> Sie stellt alle Ausweise im Sinne des Ausweisgesetzes aus.
 
-2 Sie stellt alle Ausweise im Sinne des Ausweisgesetzes aus.
+###### Artikel 2 Antrag auf Ausstellung
 
-Artikel 2
+<sup>1</sup> Wer einen Ausweis erhalten will, muss den Antrag dazu persönlich bei der Standeskanzlei einreichen.
 
-Antrag auf Ausstellung
+<sup>2</sup> Die beantragende Person kann der Standeskanzlei die Daten zu ihrer Person vorgängig per Internet oder Telefon oder anlässlich der persönlichen Vorsprache mitteilen.
 
-1 Wer einen Ausweis erhalten will, muss den Antrag dazu persönlich bei der
+###### Artikel 3 Digitales Gesichtsbild
 
-Standeskanzlei einreichen.
+<sup>1</sup> Das digitale Gesichtsbild der Antrag stellenden Person wird unmittelbar bei der Standeskanzlei angefertigt. Von Privaten oder andern Dritten erstellte digitale Fotos werden nicht angenommen.
 
-2 Die beantragende Person kann der Standeskanzlei die Daten zu ihrer
+###### Artikel 4 Gebühren
 
-Person vorgängig per Internet oder Telefon oder anlässlich der persönlichen
-Vorsprache mitteilen.
-Artikel 3
+<sup>1</sup> Die Gebühren für die Ausweise richten sich nach dem Ausweisgesetz und der Ausweisverordnung.
 
-Digitales Gesichtsbild
+###### Artikel 5 Datenbearbeitung und Datenbekanntgabe
 
-Das digitale Gesichtsbild der Antrag stellenden Person wird unmittelbar bei
-der Standeskanzlei angefertigt. Von Privaten oder andern Dritten erstellte
-digitale Fotos werden nicht angenommen.
-AB vom 16. Oktober 2009
-SR 143.1
-3
-SR 143.11
-4
-SR 142.20
-5
-RB 1.1101
-1
-2
+<sup>1</sup> Neben den in Artikel 12 AwG erwähnten Behörden sind das Polizeikommando Uri und dessen Aussenstellen in den Werkhöfen Flüelen und Göschenen berechtigt, zur Identitätsabklärung und zur Aufnahme von Verlustmeldungen Daten im Abrufverfahren abzufragen.
 
-1
+###### Artikel 6 \* Ausweise für Ausländerinnen und Ausländer
 
-1.4125
-Artikel 4
+<sup>1</sup> Für Ausländerinnen und Ausländer mit Wohnsitz im Kanton Uri erfasst die Standeskanzlei, im Auftrag des Amts für Arbeit und Migration, die biometrischen Daten für alle Ausweisarten, für das Visum von ausländischen Staatsangehörigen und für das schweizerische Reisedokument von ausländischen Personen. Der Aufwand wird intern nicht verrechnet.
 
-Gebühren
+###### Artikel 7 Rechtsschutz
 
-Die Gebühren für die Ausweise richten sich nach dem Ausweisgesetz und
-der Ausweisverordnung.
-Artikel 5
+<sup>1</sup> Der Rechtsschutz richtet sich nach dem Bundesrecht und der Verordnung über die Verwaltungsrechtspflege (RB 2.2345).
 
-Datenbearbeitung und Datenbekanntgabe
+###### Artikel 8 Aufhebung bisherigen Rechts
 
-Neben den in Artikel 12 AwG erwähnten Behörden sind das Polizeikommando Uri und dessen Aussenstellen in den Werkhöfen Flüelen und
-Göschenen berechtigt, zur Identitätsabklärung und zur Aufnahme von
-Verlustmeldungen Daten im Abrufverfahren abzufragen.
-Artikel 6
+<sup>1</sup> Das Reglement vom 26. November 2002 zum Ausweisgesetz (AuR) wird aufgehoben.
 
-Ausweise für Ausländerinnen und Ausländer
+###### Artikel 9 Inkrafttreten
 
-1 Für Ausländerinnen und Ausländer mit Wohnsitz im Kanton Uri erfasst die
+<sup>1</sup> Dieses Reglement tritt am 1. März 2010 in Kraft.
 
-Standeskanzlei, im Auftrag des Amts für Arbeit und Migration, die biometrischen Daten für die Ausweisarten L, B, C, für das Visum von ausländischen
-Staatsangehörigen und für das schweizerische Reisedokument von ausländischen Personen. Der Aufwand wird intern nicht verrechnet.
-2 Die Standeskanzlei übermittelt dem Amt für Arbeit und Migration die
+AB 16.10.2009
 
-erfassten biometrischen Daten, damit dieses den Ausweis ausstellen kann.
-Artikel 7
+# Änderungstabelle - Nach Beschluss
 
-Rechtsschutz
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 29.09.2009 | 01.03.2010 | Erlass | Erstfassung | AB 16.10.2009 |
+| 09.05.2023 | 01.06.2023 | Artikel 6 | totalrevidiert | AB 19.05.2023 |
 
-Der Rechtsschutz richtet sich nach dem Bundesrecht und der Verordnung
-über die Verwaltungsrechtspflege6.
-Artikel 8
+# Änderungstabelle - Nach Artikel
 
-Aufhebung bisherigen Rechts
-
-Das Reglement vom 26. November 2002 zum Ausweisgesetz (AuR)7 wird
-aufgehoben.
-Artikel 9
-
-Inkrafttreten
-
-Dieses Reglement tritt am 1. März 2010 in Kraft.
-Im Namen des Regierungsrats
-Der Landammann: Isidor Baumann
-Der Kanzleidirektor: Dr. Peter Huber
-
-6
-7
-
-RB 2.2345
-RB 1.4125
-
-2
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 29.09.2009 | 01.03.2010 | Erstfassung | AB 16.10.2009 |
+| Artikel 6 | 09.05.2023 | 01.06.2023 | totalrevidiert | AB 19.05.2023 |
