@@ -1,144 +1,131 @@
 ---
 jurisdiction: "UR"
 number: "9.3104"
-title: "VERORDNUNG über die Stiftungsaufsicht"
+title: "Verordnung über die Stiftungsaufsicht"
 lang: "de"
-version: "2005-04-01"
-source: "https://www.lexfind.ch/tolv/86702/de"
+version: "2023-06-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/9.3104/versions/716/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17620"
-format: "pdf"
+format: "lexwork"
 ---
 
 9.3104
-VERORDNUNG
-über die Stiftungsaufsicht1
-(vom 15. Dezember 20052; Stand am 1. April 2005)
+
+Verordnung<br>über die Stiftungsaufsicht \*
+
+Vom 23.10.1940 (Stand 01.06.2023)
 
 Der Landrat des Kantons Uri,
-gestützt auf Artikel 84 ZGB, Artikel 52 des Schlusstitels zum ZGB sowie auf
-Artikel 18 Ziffer 4 und Artikel 19 des Einführungsgesetzes zum ZGB vom
-7. Mai 1911,
+
+gestützt auf Artikel 84 ZGB, Artikel 52 des Schlusstitels zum ZGB sowie auf Artikel 18 Ziffer 4 und Artikel 19 des Einführungsgesetzes zum ZGB vom 7. Mai 1911,
+
 beschliesst:
-Artikel 1
-1 Jede Stiftung, die ihrer Bestimmung nach einer Gemeinde, dem Kanton
 
-oder mehreren Gemeinden angehört, steht unter der Aufsicht des Regierungsrates. Stiftungen von privaten Unternehmungen zum Zwecke der
-Fürsorge für ihr Personal fallen ebenfalls unter die Aufsicht des Regierungsrates.
-2 Vorbehalten bleiben die Bestimmungen des Konkordats über die Zentral-
+###### Artikel 1
 
-schweizer BVG- und Stiftungsaufsicht3.4
+<sup>1</sup> Jede Stiftung, die ihrer Bestimmung nach einer Gemeinde, dem Kanton oder mehreren Gemeinden angehört, steht unter der Aufsicht des Regierungsrates. Stiftungen von privaten Unternehmungen zum Zwecke der Fürsorge für ihr Personal fallen ebenfalls unter die Aufsicht des Regierungsrates.
 
-Fassung gemäss VA vom 4. Juni 1989, in Kraft gesetzt auf den 1. Januar 1990 (AB vom
-3. März 1989).
-2
-Vom Bundesrat genehmigt am 19.Juli 1940, in Kraft getreten mit Publikation im AB vom
-4. November 1940.
-3
-RB 9.3102
-4
-Eingefügt durch LRB vom 15. Dezember 2004, in Kraft gesetzt auf den 1. April 2005 (AB
-vom 24. Dezember 2004).
-1
+<sup>2</sup> Vorbehalten bleiben die Bestimmungen des Konkordats über die Zentralschweizer BVG- und Stiftungsaufsicht (RB 9.3102). \*
 
-1
+###### Artikel 2 \* …
 
-9.3104
-Artikel 25
-Artikel 36
-Familienstiftungen und kirchliche Stiftungen fallen nicht unter diese Verordnung. Die Organe der Familienstiftungen haben jedoch dem Regierungsrat
-als oberste Aufsichtsbehörde alljährlich Bericht abzulegen.
-Artikel 4
-1 Der Handelsregisterführer hat der Aufsichtsbehörde vom Eintrag einer Stif-
+###### Artikel 3 \*
 
-tung ins Handelsregister Kenntnis zu geben und von deren Beschluss über
-die Übernahme der Stiftungsaufsicht im Handelsregister Vormerk zu
-nehmen.
-2 Der Notar, der die Stiftungsurkunde errichtet, hat eine Ausfertigung der
+<sup>1</sup> Familienstiftungen und kirchliche Stiftungen fallen nicht unter diese Verordnung. Die Organe der Familienstiftungen haben jedoch dem Regierungsrat als oberste Aufsichtsbehörde alljährlich Bericht abzulegen.
 
-Aufsichtsbehörde zu übermitteln.
-Artikel 5
+###### Artikel 4
 
-Wenn die Errichtung einer Stiftung in einer letztwilligen Verfügung erfolgte,
-so ist die Behörde, welche die Verfügung eröffnet, bzw. sind die Erben,
-anzeigepflichtig.
-Artikel 67
-1 Der Regierungsrat erfüllt jene Aufgaben, die das Zivilgesetzbuch 8 der
+<sup>1</sup> Der Handelsregisterführer hat der Aufsichtsbehörde vom Eintrag einer Stiftung ins Handelsregister Kenntnis zu geben und von deren Beschluss über die Übernahme der Stiftungsaufsicht im Handelsregister Vormerk zu nehmen.
 
-Aufsichtsbehörde oder der zuständigen kantonalen Behörde überträgt
-(Artikel 83 bis 86 ZGB).
-2 Bei der Umwandlung einer Stiftung gilt die zuständige Direktion 9 als
+<sup>2</sup> Der Notar, der die Stiftungsurkunde errichtet, hat eine Ausfertigung der Aufsichtsbehörde zu übermitteln.
 
-antragstellende Aufsichtsbehörde (Artikel 85 und 86 ZGB).
+###### Artikel 5
 
-Aufgehoben durch VA vom 4. Juni 1989, in Kraft gesetzt auf den 1. Januar 1990 (AB
-vom 3. März 1989).
-6
-Fassung gemäss VA vom 4. Juni 1989, in Kraft gesetzt auf den 1. Januar 1990 (AB vom
-3. März 1989).
-7
-Fassung gemäss VA vom 4. Juni 1989, in Kraft gesetzt auf den 1. Januar 1990 (AB vom
-3. März 1989).
-8
-SR 210
-9
-Justizdirektion; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322).
-5
+<sup>1</sup> Wenn die Errichtung einer Stiftung in einer letztwilligen Verfügung erfolgte, so ist die Behörde, welche die Verfügung eröffnet, bzw. sind die Erben, anzeigepflichtig.
 
-2
+###### Artikel 6 \*
 
-9.3104
-Artikel 7
-Die Aufsichtsbehörde ist berechtigt, Einsicht in die Bücher und Belege der
-Stiftungsverwaltungen zu nehmen und von diesen alle zweckdienlichen
-Aufschlüsse zu verlangen.
-Artikel 8
-1 Die Organe der Stiftung haben der Aufsichtsbehörde alljährlich innert 3
+<sup>1</sup> Der Regierungsrat erfüllt jene Aufgaben, die das Zivilgesetzbuch (SR 210) der Aufsichtsbehörde oder der zuständigen kantonalen Behörde überträgt (Artikel 83 bis 86 ZGB).
 
-Monaten nach Rechnungsabschluss Bericht und Rechnung vorzulegen.
+<sup>2</sup> Bei der Umwandlung einer Stiftung gilt die zuständige Direktion[^1] als antragstellende Aufsichtsbehörde (Artikel 85 und 86 ZGB).
 
-2 Die Rechnung hat eine genaue Übersicht über den Vermögensbestand zu
+###### Artikel 7
 
-enthalten.
+<sup>1</sup> Die Aufsichtsbehörde ist berechtigt, Einsicht in die Bücher und Belege der Stiftungsverwaltungen zu nehmen und von diesen alle zweckdienlichen Aufschlüsse zu verlangen.
 
-3 Die Rechnungsablage hat nicht den Zweck einer Entlastung der Stiftungs-
+###### Artikel 8
 
-organe, sondern lediglich einer Information der Aufsichtsbehörde. Die Rechnung soll im Doppel eingereicht werden. Das eine Exemplar bleibt bei der
-Aufsichtsbehörde; das andere wird den Stiftungsorganen mit dem Ergebnis
-der Prüfung zurückgeschickt.
-Artikel 910
-Für die Personalfürsorgestiftungen gelten die bundesrechtlichen Bestimmungen und das Konkordat über die Zentralschweizer BVG- und Stiftungsaufsicht11.
-Artikel 1012
-Artikel 11
-Die Aufsichtsbehörde führt ein Verzeichnis aller Stiftungen, die ihr unterstellt
-sind und nicht am Handelsregister angemeldet werden müssen. Sie
-vermerkt darin den Zeitpunkt, auf den die Rechnung abzulegen ist.
+<sup>1</sup> Die Organe der Stiftung haben der Aufsichtsbehörde alljährlich innert 3 Monaten nach Rechnungsabschluss Bericht und Rechnung vorzulegen.
 
-Fassung gemäss LRB vom 15. Dezember 2004, in Kraft gesetzt auf den 1. April 2005
-(AB vom 24. Dezember 2004).
-11
-RB 9.3102
-12
-Aufgehoben durch VA vom 4. Mai 1941.
-10
+<sup>2</sup> Die Rechnung hat eine genaue Übersicht über den Vermögensbestand zu enthalten.
 
-3
+<sup>3</sup> Die Rechnungsablage hat nicht den Zweck einer Entlastung der Stiftungsorgane, sondern lediglich einer Information der Aufsichtsbehörde. Die Rechnung soll im Doppel eingereicht werden. Das eine Exemplar bleibt bei der Aufsichtsbehörde; das andere wird den Stiftungsorganen mit dem Ergebnis der Prüfung zurückgeschickt.
 
-9.3104
-Artikel 1213
-Die Aufsichtsbehörde bezieht für die Prüfung der jährlichen Stiftungsrechnungen sowie für andere Beschlüsse, die die Stiftung veranlasst, eine
-Gebühr.
-Artikel 13
-Für die Aufhebung einer Stiftung wegen eingetretener Widerrechtlichkeit
-oder Unsittlichkeit des Zweckes sind die Landgerichte in erster Instanz
-zuständig.
-Artikel 14
-Die Aufsichtsbehörde kann Stiftungsorgane, die ihren Pflichten nicht nachkommen oder die sich ihren Anordnungen widersetzen, mit Verwaltungsbussen bis zu 500 Franken bestrafen und sie nötigenfalls abberufen.
-Artikel 15
-Die Bestimmungen über die Stiftungsaufsicht gelten sinngemäss auch für
-die öffentlich-rechtlichen Stiftungen des kantonalen Rechts.
+###### Artikel 9 \*
 
-Fassung gemäss LRB vom 30. Juni 1982, in Kraft gesetzt auf den 1. Januar 1983 (AB
-vom 6. August 1982).
-13
+<sup>1</sup> Für die Personalfürsorgestiftungen gelten die bundesrechtlichen Bestimmungen und das Konkordat über die Zentralschweizer BVG- und Stiftungsaufsicht (RB 9.3102).
 
-4
+###### Artikel 10 \* …
+
+###### Artikel 11
+
+<sup>1</sup> Die Aufsichtsbehörde führt ein Verzeichnis aller Stiftungen, die ihr unterstellt sind und nicht am Handelsregister angemeldet werden müssen. Sie vermerkt darin den Zeitpunkt, auf den die Rechnung abzulegen ist.
+
+###### Artikel 12 \*
+
+<sup>1</sup> Die Aufsichtsbehörde bezieht für die Prüfung der jährlichen Stiftungsrechnungen sowie für andere Beschlüsse, die die Stiftung veranlasst, eine Gebühr.
+
+###### Artikel 13
+
+<sup>1</sup> Für die Aufhebung einer Stiftung wegen eingetretener Widerrechtlichkeit oder Unsittlichkeit des Zweckes ist das Landgericht in erster Instanz zuständig. \*
+
+###### Artikel 14 \*
+
+<sup>1</sup> Die Aufsichtsbehörde kann Stiftungsorgane, die ihren Pflichten nicht nachkommen oder die sich ihren Anordnungen widersetzen, mit Verwaltungsbussen bis zu 500 Franken bestrafen und sie nötigenfalls abberufen.
+
+###### Artikel 15 \*
+
+<sup>1</sup> Die Bestimmungen über die Stiftungsaufsicht gelten sinngemäss auch für die öffentlich-rechtlichen Stiftungen des kantonalen Rechts.
+
+###### Artikel 16
+
+<sup>1</sup> Diese Verordnung tritt nach Genehmigung sofort in Kraft. Sie ist im Amtsblatt zu veröffentlichen[^2].
+
+AB 14.11.1940
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 23.10.1940 | 14.11.1940 | Erlass | Erstfassung | AB 14.11.1940 |
+| 04.05.1941 | 04.05.1941 | Artikel 10 | aufgehoben | AB 10.04.1941 |
+| 30.06.1982 | 01.01.1983 | Artikel 12 | totalrevidiert | AB 06.08.1982 |
+| 04.06.1989 | 01.01.1990 | Erlasstitel | geändert | AB 03.03.1989 |
+| 04.06.1989 | 01.01.1990 | Artikel 2 | aufgehoben | AB 03.03.1989 |
+| 04.06.1989 | 01.01.1990 | Artikel 3 | totalrevidiert | AB 03.03.1989 |
+| 04.06.1989 | 01.01.1990 | Artikel 6 | totalrevidiert | AB 03.03.1989 |
+| 04.06.1989 | 01.01.1990 | Artikel 14 | eingefügt | AB 03.03.1989 |
+| 04.06.1989 | 01.01.1990 | Artikel 15 | eingefügt | AB 03.03.1989 |
+| 15.12.2004 | 01.04.2005 | Artikel 1 Abs. 2 | eingefügt | AB 24.12.2004 |
+| 15.12.2004 | 01.04.2005 | Artikel 9 | totalrevidiert | AB 24.12.2004 |
+| 05.09.2018 | 01.06.2023 | Artikel 13 Abs. 1 | geändert | AB 14.09.2018 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 23.10.1940 | 14.11.1940 | Erstfassung | AB 14.11.1940 |
+| Erlasstitel | 04.06.1989 | 01.01.1990 | geändert | AB 03.03.1989 |
+| Artikel 1 Abs. 2 | 15.12.2004 | 01.04.2005 | eingefügt | AB 24.12.2004 |
+| Artikel 2 | 04.06.1989 | 01.01.1990 | aufgehoben | AB 03.03.1989 |
+| Artikel 3 | 04.06.1989 | 01.01.1990 | totalrevidiert | AB 03.03.1989 |
+| Artikel 6 | 04.06.1989 | 01.01.1990 | totalrevidiert | AB 03.03.1989 |
+| Artikel 9 | 15.12.2004 | 01.04.2005 | totalrevidiert | AB 24.12.2004 |
+| Artikel 10 | 04.05.1941 | 04.05.1941 | aufgehoben | AB 10.04.1941 |
+| Artikel 12 | 30.06.1982 | 01.01.1983 | totalrevidiert | AB 06.08.1982 |
+| Artikel 13 Abs. 1 | 05.09.2018 | 01.06.2023 | geändert | AB 14.09.2018 |
+| Artikel 14 | 04.06.1989 | 01.01.1990 | eingefügt | AB 03.03.1989 |
+| Artikel 15 | 04.06.1989 | 01.01.1990 | eingefügt | AB 03.03.1989 |
+
+[^1]: Justizdirektion; vgl. Art. 1 und 6 Organisationsreglement (RB 2.3322).
+[^2]: Vom Bundesrat genehmigt am 19. Juli 1940, in Kraft getreten mit Publikation im AB vom 14. November 1940.
