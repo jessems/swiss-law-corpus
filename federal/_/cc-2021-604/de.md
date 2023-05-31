@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/604"
 title: "Verordnung vom 1. Oktober 2021 über die ETH-Beschwerdekommission (VETHBK)"
 short: "VETHBK"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/604/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2021-604-20220101-de-xml-2.xml"
+version: "2023-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/604/20230601/de/xml/fedlex-data-admin-ch-eli-cc-2021-604-20230601-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über die ETH-Beschwerdekommission
 
 (VETHBK)
 
-vom 1. Oktober 2021 (Stand am 1. Januar 2022)
+vom 1. Oktober 2021 (Stand am 1. Juni 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -41,9 +41,9 @@ Die Kommission setzt sich zusammen aus:
 - b. der Vizepräsidentin oder dem Vizepräsidenten;
 - c. fünf weiteren Mitgliedern.
 
-<sup>2</sup> ...[^2]
+<sup>2</sup> Die Präsidentin oder der Präsident, die Vizepräsidentin oder der Vizepräsident sowie eines der fünf weiteren Mitglieder dürfen nicht dem ETH-Bereich angehören.
 
-<sup>3</sup> Der Bundesrat sorgt für eine ausgewogene personelle Zusammensetzung. Artikel 8*c* und 8*c*<sup>bis</sup> der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^3] sind sinngemäss anwendbar.
+<sup>3</sup> Der Bundesrat sorgt für eine ausgewogene personelle Zusammensetzung. Artikel 8*c* und 8*c*<sup>bis</sup> der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^2] sind sinngemäss anwendbar.
 
 <sup>4</sup> Der ETH-Rat publiziert eine Liste der gewählten Mitglieder auf seiner Internetseite.
 
@@ -59,7 +59,7 @@ Die Kommission setzt sich zusammen aus:
 
 ###### Art. 4 Wählbarkeit
 
-<sup>1</sup> ...[^4]
+<sup>1</sup> Als Mitglied der Kommission wählbar ist, wer nicht älter ist als 65.
 
 <sup>2</sup> Die Präsidentin oder der Präsident, die Vizepräsidentin oder der Vizepräsident sowie mindestens ein weiteres Mitglied der Kommission müssen rechtskundig sein.
 
@@ -76,7 +76,7 @@ Die Mitglieder der Kommission dürfen den folgenden Stellen einschliesslich dere
 
 <sup>2</sup> Sie dürfen keine Beschäftigung ausüben, welche die Erfüllung der Amtspflichten, die Unabhängigkeit oder das Ansehen der Kommission beeinträchtigen könnte.
 
-<sup>3</sup> Im Weiteren gelten die Unvereinbarkeitsgründe nach Artikel 8 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005[^5] sinngemäss.
+<sup>3</sup> Im Weiteren gelten die Unvereinbarkeitsgründe nach Artikel 8 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005[^3] sinngemäss.
 
 ###### Art. 6 Amtsdauer und Wiederwahl
 
@@ -106,7 +106,7 @@ Die Mitglieder der Kommission dürfen den folgenden Stellen einschliesslich dere
 
 <sup>1</sup> Die Kommissionsmitglieder und die Mitarbeiterinnen und Mitarbeiter des Sekretariats sind verpflichtet, das Amtsgeheimnis zu wahren.
 
-<sup>2</sup> Für die Entbindung vom Amtsgeheimnis ist die Kommission vorgesetzte Behörde im Sinne von Artikel 320 Ziffer 2 des Strafgesetzbuchs[^6].
+<sup>2</sup> Für die Entbindung vom Amtsgeheimnis ist die Kommission vorgesetzte Behörde im Sinne von Artikel 320 Ziffer 2 des Strafgesetzbuchs[^4].
 
 ###### Art. 9 Information und Berichterstattung
 
@@ -136,7 +136,7 @@ Die Mitglieder der Kommission dürfen den folgenden Stellen einschliesslich dere
 
 <sup>5</sup> Die Geschäftsführerin oder der Geschäftsführer ist zuständig für die weiteren Arbeitgeberentscheide betreffend die Mitarbeiterinnen und Mitarbeiter des Sekretariats.
 
-<sup>6</sup> Das Arbeitsverhältnis der Mitarbeiterinnen und Mitarbeiter des Sekretariats richtet sich nach dem Bundespersonalgesetz vom 24. März 2000[^7] und der Personalverordnung ETH-Bereich vom 15. März 2001[^8].
+<sup>6</sup> Das Arbeitsverhältnis der Mitarbeiterinnen und Mitarbeiter des Sekretariats richtet sich nach dem Bundespersonalgesetz vom 24. März 2000[^5] und der Personalverordnung ETH-Bereich vom 15. März 2001[^6].
 
 <sup>7</sup> Zur vorübergehenden Deckung personeller Engpässe können ausnahmsweise juristische Hilfskräfte im Auftragsverhältnis beigezogen werden. Die beigezogenen Juristen oder Juristinnen haben keine beratende Stimme und dürfen keine Entscheide unterzeichnen.
 
@@ -159,7 +159,7 @@ Das Sekretariat erledigt die mit der Kommissionstätigkeit verbundenen fachliche
 
 ###### Art. 13 Ausstand
 
-<sup>1</sup> Für Personen, die einen Entscheid vorzubereiten oder zu treffen haben, gelten die Ausstandsgründe nach Artikel 10 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^9] (VwVG).
+<sup>1</sup> Für Personen, die einen Entscheid vorzubereiten oder zu treffen haben, gelten die Ausstandsgründe nach Artikel 10 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^7] (VwVG).
 
 <sup>2</sup> Wer von einem Ausstandsgrund betroffen ist, hat dies der Präsidentin oder dem Präsidenten rechtzeitig mitzuteilen.
 
@@ -232,13 +232,13 @@ Sie oder er ist insbesondere zuständig für den Erlass von Zwischenverfügungen
 
 ###### Art. 22 Verfahrenskosten und Parteientschädigung
 
-Die Verfahrenskosten und die Parteientschädigungen richten sich nach den Artikeln 63 und 64 VwVG[^10] und nach der Verordnung vom 10. September 1969[^11] über Kosten und Entschädigungen im Verwaltungsverfahren.
+Die Verfahrenskosten und die Parteientschädigungen richten sich nach den Artikeln 63 und 64 VwVG[^8] und nach der Verordnung vom 10. September 1969[^9] über Kosten und Entschädigungen im Verwaltungsverfahren.
 
 # 5. Abschnitt: Schlussbestimmungen
 
 ###### Art. 23 Aufhebung eines anderen Erlasses
 
-Die Geschäftsordnung vom 18. September 2003[^12] der ETH-Beschwerdekommission wird aufgehoben.
+Die Geschäftsordnung vom 18. September 2003[^10] der ETH-Beschwerdekommission wird aufgehoben.
 
 ###### Art. 24 Übergangsbestimmungen
 
@@ -253,14 +253,12 @@ Die Geschäftsordnung vom 18. September 2003[^12] der ETH-Beschwerdekommission w
 <sup>2</sup> Artikel 2 Absatz 2 und Artikel 4 Absatz 1 treten am 1. Juni 2023 in Kraft.
 
 [^1]: SR 414.110
-[^2]: In Kraft seit 1. Juni 2023 (Art. 25 Abs. 2).
-[^3]: SR 172.010.1
-[^4]: In Kraft seit 1. Juni 2023 (Art. 25 Abs. 2).
-[^5]: SR 173.32
-[^6]: SR 311.0
-[^7]: SR 172.220.1
-[^8]: SR 172.220.113
-[^9]: SR 172.021
-[^10]: SR 172.021
-[^11]: SR 172.041.0
-[^12]: [AS 2003 5079; 2011 3563]
+[^2]: SR 172.010.1
+[^3]: SR 173.32
+[^4]: SR 311.0
+[^5]: SR 172.220.1
+[^6]: SR 172.220.113
+[^7]: SR 172.021
+[^8]: SR 172.021
+[^9]: SR 172.041.0
+[^10]: [AS 2003 5079; 2011 3563]
