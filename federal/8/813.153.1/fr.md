@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/469"
 title: "Ordonnance du 18 mai 2005 sur les émoluments perçus en application de la législation sur les produits chimiques (Ordonnance sur les émoluments relatifs aux produits chimiques, OEChim)"
 short: "OEChim"
 lang: "fr"
-version: "2018-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/469/20180301/fr/xml/fedlex-data-admin-ch-eli-cc-2005-469-20180301-fr-xml-2.xml"
+version: "2023-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/469/20230601/fr/xml/fedlex-data-admin-ch-eli-cc-2005-469-20230601-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les émoluments perçus en application<br>de la législation s
 
 (Ordonnance sur les émoluments relatifs aux produits chimiques, OEChim)
 
-du 18 mai 2005 (Etat le 1<sup>er</sup> mars 2018)
+du 18 mai 2005 (État le 1<sup>er</sup> juin 2023)
 
 Le Conseil fédéral suisse,
 
@@ -65,7 +65,7 @@ Le service qui exécute un acte administratif en fixe l’émolument:
 
 Sont réputés débours, outre les frais visés à l’art. 6 OGEmol[^5], notamment les frais occasionnés par l’administration de la preuve, les expertises scientifiques, les analyses de laboratoire ou les examens spéciaux.
 
-###### Art. 6 Emoluments facturés par les organes d’exécution tiers
+###### Art. 6 Émoluments facturés par les organes d’exécution tiers
 
 <sup>1</sup> Lorsqu’une autorité fédérale d’exécution délègue une tâche à un organe d’exécution tiers, elle peut prévoir que l’organe tiers facture lui-même les émoluments correspondants, fixe ces émoluments par voie de décision en cas de litige et veille à leur encaissement.
 
@@ -83,23 +83,23 @@ Annexe
 
 (art. 4, al. 1)
 
-# I. Emoluments perçus en application de l’ordonnance du 18 mai 2005 sur les produits chimiques (OChim)[^6]
+# I. Émoluments perçus en application de l’ordonnance du 18 mai 2005 sur les produits chimiques (OChim)[^6]
 
 |  | Francs |
 |---|---|
-| 1 Examen des notifications ayant trait à de nouvelles substances |  |
+| *1* *Examen des notifications ayant trait à de nouvelles substances* |  |
 | 1.1 Contenu d’une notification selon art. 27, al. 2, OChim pour une quantité inférieure à 10 tonnes par an | <br>500– 8 000 |
 | 1.2 Contenu d’une notification selon art. 27, al. 2, OChim pour une quantité égale ou supérieure à 10 tonnes par an et inférieure à 100 tonnes par an | <br><br>1 000–13 000 |
 | 1.3 Contenu d’une notification selon art. 27, al. 2, OChim pour une quantité égale ou supérieure à 100 tonnes par an | <br>2 000–25 000 |
 | 1.4 Examen d’une notification selon art. 29 OChim | 500 |
-| 2 Traitement des données d’essais complémentaires ayant trait à des substances notifiées |  |
+| *2* *Traitement des données d’essais complémentaires ayant trait à des substances notifiées* |  |
 | 2.1 Informations selon art. 47, al. 1, let. a, OChim | 1 000–12 000 |
 | 2.2 Informations selon art. 47, al. 1, let. b ou c, OChim | 1 000–23 000 |
-| 3 Traitement d’une déclaration (art. 34 OChim) | 500 |
-| 4 Traitement d’une demande d’utilisation d’un nom chimique de remplacement (art. 14, al. 3, OChim) | <br>400 |
-| 4a Traitement d’une demande de dérogation aux conditions d’étiquetage et d’emballage (art. 12 OChim) | <br>200– 1 000 |
+| *3* *Traitement d’une déclaration (art. 34 OChim)* | 500 |
+| *4* *Traitement d’une demande d’utilisation d’un nom chimique de remplacement (art. 14, al. 3, OChim)* | <br>400 |
+| *4a* *Traitement d’une demande de dérogation aux conditions d’étiquetage et d’emballage (art. 12 OChim)* | <br>200– 1 000 |
 
-# II. Emoluments perçus en application de l’ordonnance du 18 mai 2005 sur les produits biocides (OPBio)[^7]
+# II. Émoluments perçus en application de l’ordonnance du 18 mai 2005 sur les produits biocides (OPBio)[^7]
 
 <sup>1</sup> Les émoluments figurant aux ch. 1 à 5 et 8.1 s’appliquent aux produits biocides uniques. Pour une famille de produits biocides, les émoluments sont facturés selon le temps consacré, conformément à l’art. 4, al. 2. L’émolument minimum correspond à l’émolument du type d’autorisation concernée.
 
@@ -111,41 +111,41 @@ Annexe
 
 |  | Francs |
 |---|---|
-| 1 Traitement des demandes d’autorisation |  |
+| *1* *Traitement des demandes d’autorisation* |  |
 | 1.1 Autorisation A<sub>L</sub> conformément à l’art. 7, al. 1, let. a, | 15 000–60 000 |
 | 1.2 Autorisation A<sub>nL</sub> conformément à l’art. 7, al. 1, let. b,: | 30 000–120 000 |
-| 1.2.1 avec la recommandation d’une autorité d’un Etat membre de l’UE ou de l’AELE (art. 17, al. 2) | <br>15 000–60 000 |
-| 1.2.2 sans la recommandation d’une autorité d’un Etat membre de l’UE ou de l’AELE (examen complet) | <br>30 000–120 000 |
+| 1.2.1 avec la recommandation d’une autorité d’un État membre de l’UE ou de l’AELE (art. 17, al. 2) | <br>15 000–60 000 |
+| 1.2.2 sans la recommandation d’une autorité d’un État membre de l’UE ou de l’AELE (examen complet) | <br>30 000–120 000 |
 | 1.3 Autorisation A<sub>N</sub> conformément à l’art. 7, al. 1, let. c: | 600–2300 |
 | 1.3.1 en plus, pour l’évaluation des documents conformément à l’annexe 8, ch. 1.2, al. 1, let. b | <br>5000–20 000 |
 | 1.4 Autorisation pour situations exceptionnelles conformément à l’art. 7, al. 1, let. e | <br>1300–32 000 |
 | 1.5 Autorisation simplifiée conformément à l’art. 7, al. 1, let. f | 2300–4800 |
 | 1.6 Reconnaissance conformément à l’art. 7, al. 1, let. g | 5000–10 000 |
 | 1.7 Autorisation pour un produit biocide identique conformément à l’art. 7, al. 1, let. i | <br>500 |
-| *2**Autorisation d’importation parallèle* |  |
+| *2* *Autorisation d’importation parallèle* |  |
 | 2.1 Autorisation de commerce parallèle conformément à l’art. 7, al. 1, let. j, ch. 1 | 2 500 |
 | 2.2 Autorisation de commerce parallèle conformément à l’art. 7, al. 1, let. j, ch. 2 | 600–2 300 |
-| 3 Traitement des demandes relatives à des produits biocides non soumis à autorisation conformément à l’art. 3, al. 3, à savoir pour: |  |
+| *3* *Traitement des demandes relatives à des produits biocides non soumis à autorisation conformément à l’art. 3, al. 3, à savoir pour:* |  |
 | 3.1 un produit biocide d’une famille de produits biocides (art. 19, al. 2, let. b) | <br>500 |
 | 3.2 la dissémination de produits biocides pour la recherche et le développement (art. 19, al. 2, let. c) | <br>1300–32 000 |
 | 3.3 la communication selon l’art. 3, al. 3, let. a | 500 |
-| 4 Demande de confidentialité conformément à l’art. 33, al. 1; par substance | <br>500 |
-| 5 Traitement de demandes de prolongation conformément à l’art. 26 OPBio |  |
+| *4* *Demande de confidentialité conformément à l’art. 33, al. 1; par substance* | <br>500 |
+| *5* *Traitement de demandes de prolongation conformément à l’art. 26 OPBio* |  |
 | 5.1 Autorisation A<sub>L</sub>, A<sub>nL</sub>: |  |
 | 5.1.1 sans évaluation complète | 500–10 000 |
 | 5.1.2 avec une évaluation complète (art. 26, let. 5) | 11 000–45 000 |
 | 5.2 Autorisation simplifiée | 500–5000 |
 | 5.3 Reconnaissance | 500–1300 |
 | 5.4 Autorisation pour situations exceptionnelles | 500–10 000 |
-| 6 Modification |  |
+| *6* *Modification* |  |
 | 6.1 en raison de nouvelles informations conformément à l’art. 24: |  |
 | 6.1.1 modification administrative | 500 |
 | 6.1.2 modification mineure | 1 000–3600 |
 | 6.1.3 modification majeure | 4000–10 000 |
-| 7 Réglementation transitoire |  |
+| *7* *Réglementation transitoire* |  |
 | 7.1 Traitement d’une demande de modification conformément à l’art. 62*a*, al. 3 | <br>250 |
 | 7.2 examen d’un nouveau dossier conformément à l’art. 62*d*, al. 1, let. c | <br>5000–20 000 |
-| 8 Évaluation d’autorisations de l’Union sur la base d’un accord international conformément à l’art. 17, al. 1, let. b |  |
+| *8* *Évaluation d’autorisations de l’Union sur la base d’un accord international conformément à l’art. 17, al. 1, let. b* |  |
 | 8.1 Évaluation d’une autorisation de l’Union | 15 000–60 000 |
 | 8.2 Évaluation d’une modification d’une autorisation de l’Union: |  |
 | 8.2.1 modification administrative | 500 |
@@ -154,21 +154,22 @@ Annexe
 | 8.3 Prolongation d’une autorisation de l’Union: |  |
 | 8.3.1 sans évaluation complète | 500–10 000 |
 | 8.3.2 avec une évaluation complète | 11 000–45 000 |
-| 9 Évaluation de substances actives sur la base d’un accord international conformément à l’art. 17, al. 1, let. c |  |
+| *9* *Évaluation de substances actives sur la base d’un accord international conformément à l’art. 17, al. 1, let. c* |  |
 | 9.1 Émolument de base pour une substance active et un type de produit | 150 000–250 000 |
 | 9.2 Par type de produit supplémentaire | 30 000–60 000 |
 
-# III. Emoluments perçus en application de l’ordonnance du 18 mai 2005 sur la réduction des risques liés aux produits chimiques (ORRChim)[^8]
+# III. Émoluments perçus en application de l’ordonnance du 18 mai 2005 sur la réduction des risques liés aux produits chimiques (ORRChim)[^8]
 
 |  | Francs |
 |---|---|
-| 1 *Autorisation des opérations de pulvérisation aérienne selon art. 4, let. b, ORRChim* | <br>500 |
-| 2 *Examen d’une demande de dérogation selon l’annexe 1.17, ch. 2, al. 4* |  |
-| 2.1 Emolument de base pour une substance et un emploi | 10 000–40 000 |
-| 2.2 Emolument supplémentaire pour une substance supplémentaire d’un groupe de substances selon l’annexe XI, section 1.5, du règlement (CE) n<sup>o</sup> 1907/2006[^9] | <br><br>1 000–10 000 |
-| 2.3 Emolument supplémentaire pour un emploi supplémentaire | 1 000–10 000 |
+| *1* *Autorisation des opérations de pulvérisation aérienne selon art. 4, let. b, ORRChim* | <br>500 |
+| *2* *Examen**d’une demande de dérogation selon l’annexe 1.17, ch. 2, al. 4* |  |
+| 2.1 Émolument de base pour une substance et un emploi | 10 000–40 000 |
+| 2.2 Émolument supplémentaire pour une substance supplémentaire d’un groupe de substances selon l’annexe XI, section 1.5, du règlement (CE) n<sup>o</sup> 1907/2006[^9] | <br><br>1 000–10 000 |
+| 2.3 Émolument supplémentaire pour un emploi supplémentaire | 1 000–10 000 |
+| *3* *Traitement d’une communication sur le procédé de fabrication en système fermé au sens de l’annexe 1.17, ch. 4* | <br>500–3 000 |
 
-# IV. Emoluments perçus en application de l’ordonnance du 18 mai 2005 sur les bonnes pratiques de laboratoire (OBPL)[^10]
+# IV. Émoluments perçus en application de l’ordonnance du 18 mai 2005 sur les bonnes pratiques de laboratoire (OBPL)[^10]
 
 |  | Francs |
 |---|---|
