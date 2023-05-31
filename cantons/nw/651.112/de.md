@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "651.112"
 title: "Reglement betreffend das Parkieren von Motorfahrzeugen auf kantonseigenen oder vom Kanton gemieteten Liegenschaften"
 lang: "de"
-version: "2023-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/651.112/versions/1062/show_as_json"
+version: "2023-06-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/651.112/versions/1136/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12518"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Reglement<br>betreffend das Parkieren von Motorfahrzeugen auf kantonseigenen ode
 
 (Parkplatzreglement)
 
-vom 21.07.1997 (Stand 01.01.2023)
+vom 21.07.1997 (Stand 01.06.2023)
 
 Der Regierungsrat von Nidwalden,
 
-gestützt auf Art. 65 Abs. 2 Ziff. 10 der Kantonsverfassung, Art. 65 Abs. 3 des Strassengesetzes[^1] und § 1 der Vollziehungsverordnung zum Einführungsgesetz zur Bundesgesetzgebung über den Strassenverkehr[^2],
+gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung von Art. 15 Abs. 3 des Einführungsgesetzes vom 22. Oktober 2008 zur Bundesgesetzgebung über den Strassenverkehr (Kantonales Strassenverkehrsgesetz, kSVG)[^1], \*
 
 beschliesst:
 
@@ -39,8 +39,7 @@ beschliesst:
 
 <sup>2</sup> Parkplätze A:
 
-- 1. \* Buochserstrasse 9a, Stans (Heilpädagogische Schule und Werkstätte)
-- 2.–3. \* …
+- 1.–3. \* …
 - 4. Sportplatz Winkelriedhostatt, Stans
 - 5. Mittelschule, Stans (Kollegium St. Fidelis)
 - 6. \* …
@@ -50,12 +49,11 @@ beschliesst:
 - 10. Kreuzstrasse 6, Stans (Strasseninspektorat)
 - 11. Zeughaus Wil, Oberdorf
 - 12. Landsgemeindeplatz Wil, Oberdorf
-- 13.–15. \* …
-- 16. \* Wiler Allmend, Oberdorf (ausserhalb der Nutzung durch die Waffenplatzverwaltung)
+- 13.–16. \* …
 
 <sup>3</sup> Parkplätze B:
 
-- 1. Bahnhofstrasse, Stansstad (Bahnhofparkplatz)
+- 1. \* …
 - 2. \* Bootshafen Feld, Beckenried
 - 3. \* Neuseeland, Beckenried (bergseits Kantonsstrasse)
 
@@ -77,11 +75,15 @@ beschliesst:
 
 - 1. Tiefgarage Logistikgebäude, Kantonsstrasse 5, Oberdorf (ausserhalb der Nutzung durch die Waffenplatzverwaltung)
 
+<sup>8</sup> Parkplätze G: \*
+
+- 1. Wiler Allmend, Oberdorf (ausserhalb der Nutzung durch die Waffenplatzverwaltung)
+
 ###### § 3a \* 2. Ausnahmen
 
 <sup>1</sup> Das Amt kann einzelne Parkplätze durch gelbe Markierung von der Nutzung durch die Öffentlichkeit ausnehmen.
 
-<sup>2</sup> Das Parkieren auf den Parkplätzen F ist von Montag bis Freitag von 07.00 Uhr bis 18.00 Uhr nicht gestattet. Das Parkieren ist ausserhalb dieser Zeiten ebenfalls nicht gestattet, wenn die Parkierungsfläche durch die Waffenplatzverwaltung beansprucht und entsprechend gekennzeichnet wird.
+<sup>2</sup> Das Parkieren auf den Parkplätzen F und G ist von Montag bis Freitag von 07.00 Uhr bis 18.00 Uhr nicht gestattet. Das Parkieren ist ausserhalb dieser Zeiten ebenfalls nicht gestattet, wenn die Parkierungsfläche durch die Waffenplatzverwaltung beansprucht und entsprechend gekennzeichnet wird. \*
 
 <sup>3</sup> Bei folgenden Parkierungsflächen überträgt der Kanton die Bewirtschaftung und die Regelung des Parkierens mittels Vereinbarung an Dritte:
 
@@ -97,7 +99,7 @@ beschliesst:
 
 ###### § 4 Personal des Kantons
 
-<sup>1</sup> Für das Personal des Kantons gilt die Parkplatzbenützungsverordnung[^3]. \*
+<sup>1</sup> Für das Personal des Kantons gilt die Parkplatzbenützungsverordnung[^2]. \*
 
 ###### § 5 Parkordnung und Parkuhren
 
@@ -157,6 +159,18 @@ beschliesst:
   -  jede weitere Stunde: Fr. 0.50
 - 3. Pauschale für 24 Stunden: Fr. 12.-
 - 4. bei Ticketverlust: Fr. 30.-
+
+<sup>5</sup> Die Gebühren betragen für die Parkplätze G: \*
+
+- 1. Personenwagen (Tarif täglich 24 Stunden):
+  -  bis 30 Minuten: gratis
+  -  bis 60 Minuten: Fr. 0.50
+  -  bis 90 Minuten: Fr. 1.-
+  -  bis 120 Minuten: Fr. 1.50
+  -  jede weitere Stunde: Fr. 0.50
+  -  Pauschale für 24 Stunden: Fr. 5.-
+  -  Gebühr bei Ticketverlust: Fr. 30.-
+- 2. Busse und Lastwagen: Pauschale für 24 Stunden gemäss Preisliste der armasuisse
 
 ###### § 8 Dauerparkieren \*
 
@@ -238,17 +252,26 @@ A 1997, 1177
 | 18.10.2022 | 01.01.2023 | § 9 | aufgehoben | 2022-028 |
 | 18.10.2022 | 01.01.2023 | § 10a Abs. 1 | geändert | 2022-028 |
 | 18.10.2022 | 01.01.2023 | § 10a Abs. 2 | aufgehoben | 2022-028 |
+| 09.05.2023 | 01.06.2023 | Ingress | geändert | 2023-016 |
+| 09.05.2023 | 01.06.2023 | § 3 Abs. 2, 1. | aufgehoben | 2023-016 |
+| 09.05.2023 | 01.06.2023 | § 3 Abs. 2, 16. | aufgehoben | 2023-016 |
+| 09.05.2023 | 01.06.2023 | § 3 Abs. 3, 1. | aufgehoben | 2023-016 |
+| 09.05.2023 | 01.06.2023 | § 3 Abs. 8 | eingefügt | 2023-016 |
+| 09.05.2023 | 01.06.2023 | § 3a Abs. 2 | geändert | 2023-016 |
+| 09.05.2023 | 01.06.2023 | § 7 Abs. 5 | eingefügt | 2023-016 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.07.1997 | 01.11.1997 | Erstfassung | A 1997, 1177 |
+| Ingress | 09.05.2023 | 01.06.2023 | geändert | 2023-016 |
 | § 2 Abs. 2 | 18.10.2022 | 01.01.2023 | geändert | 2022-028 |
 | § 3 | 07.04.1998 | 15.04.1998 | totalrevidiert | A 1998, 660 |
 | § 3 | 18.10.2022 | 01.01.2023 | Titel geändert | 2022-028 |
 | § 3 Abs. 1 | 18.10.2022 | 01.01.2023 | geändert | 2022-028 |
 | § 3 Abs. 2, 1. | 18.10.2022 | 01.01.2023 | geändert | 2022-028 |
+| § 3 Abs. 2, 1. | 09.05.2023 | 01.06.2023 | aufgehoben | 2023-016 |
 | § 3 Abs. 2, 2. | 18.10.2022 | 01.01.2023 | aufgehoben | 2022-028 |
 | § 3 Abs. 2, 3. | 22.12.2009 | 01.01.2010 | aufgehoben | A 2010, 14 |
 | § 3 Abs. 2, 6. | 23.03.1999 | 01.07.1999 | aufgehoben | A 1999, 413 |
@@ -256,6 +279,8 @@ A 1997, 1177
 | § 3 Abs. 2, 14. | 23.03.1999 | 01.07.1999 | aufgehoben | A 1999, 413 |
 | § 3 Abs. 2, 15. | 23.03.1999 | 01.07.1999 | aufgehoben | A 1999, 413 |
 | § 3 Abs. 2, 16. | 18.10.2022 | 01.01.2023 | eingefügt | 2022-028 |
+| § 3 Abs. 2, 16. | 09.05.2023 | 01.06.2023 | aufgehoben | 2023-016 |
+| § 3 Abs. 3, 1. | 09.05.2023 | 01.06.2023 | aufgehoben | 2023-016 |
 | § 3 Abs. 3, 2. | 23.03.1999 | 01.07.1999 | geändert | A 1999, 413 |
 | § 3 Abs. 3, 3. | 23.03.1999 | 01.07.1999 | geändert | A 1999, 413 |
 | § 3 Abs. 4 | 18.10.2022 | 01.01.2023 | aufgehoben | 2022-028 |
@@ -267,7 +292,9 @@ A 1997, 1177
 | § 3 Abs. 6, 4. | 18.10.2022 | 01.01.2023 | eingefügt | 2022-028 |
 | § 3 Abs. 6, 5. | 18.10.2022 | 01.01.2023 | eingefügt | 2022-028 |
 | § 3 Abs. 7 | 18.10.2022 | 01.01.2023 | eingefügt | 2022-028 |
+| § 3 Abs. 8 | 09.05.2023 | 01.06.2023 | eingefügt | 2023-016 |
 | § 3a | 18.10.2022 | 01.01.2023 | eingefügt | 2022-028 |
+| § 3a Abs. 2 | 09.05.2023 | 01.06.2023 | geändert | 2023-016 |
 | § 4 Abs. 1 | 18.10.2022 | 01.01.2023 | geändert | 2022-028 |
 | § 6 Abs. 1 | 18.10.2022 | 01.01.2023 | geändert | 2022-028 |
 | § 7 | 07.04.1998 | 15.04.1998 | totalrevidiert | A 1998, 660 |
@@ -283,6 +310,7 @@ A 1997, 1177
 | § 7 Abs. 2 | 23.03.1999 | 01.07.1999 | geändert | A 1999, 413 |
 | § 7 Abs. 3 | 28.04.1998 | 01.05.1998 | geändert | A 1998, 749 |
 | § 7 Abs. 4 | 18.10.2022 | 01.01.2023 | eingefügt | 2022-028 |
+| § 7 Abs. 5 | 09.05.2023 | 01.06.2023 | eingefügt | 2023-016 |
 | § 8 | 18.10.2022 | 01.01.2023 | Titel geändert | 2022-028 |
 | § 8 Abs. 1 | 18.10.2022 | 01.01.2023 | geändert | 2022-028 |
 | § 8 Abs. 2 | 18.10.2022 | 01.01.2023 | geändert | 2022-028 |
@@ -292,6 +320,5 @@ A 1997, 1177
 | § 10a Abs. 1 | 18.10.2022 | 01.01.2023 | geändert | 2022-028 |
 | § 10a Abs. 2 | 18.10.2022 | 01.01.2023 | aufgehoben | 2022-028 |
 
-[^1]: NG 622.1
-[^2]: NG 651.11 (heute Art. 15 Abs. 3 Kantonales Strassenverkehrsgesetz; NG 651.1)
-[^3]: NG 165.115
+[^1]: NG 651.1)
+[^2]: NG 165.115
