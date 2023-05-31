@@ -1,20 +1,19 @@
 ---
 jurisdiction: "TI"
 number: "651.150"
-title: "Regolamento per l’esecuzione della legge federale sulla tassa d’esenzione dall’obbligo militare"
+title: "Regolamento per l’esecuzione della legge federale sulla tassa d'esenzione dall’obbligo militare"
 lang: "it"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211301/it"
+version: "2023-06-01"
+source: "https://www.lexfind.ch/tolv/230507/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20823"
 format: "pdf"
 ---
 
 651.150
-
 Regolamento
 per l’esecuzione della legge federale sulla tassa d’esenzione dall’obbligo
 militare
-(del 25 giugno 2013)
+del 25 giugno 2013 (stato 1° giugno 2023)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 visti l’articolo 22 capoverso 4 della legge federale sulla tassa d’esenzione dall’obbligo militare del
@@ -27,17 +26,17 @@ Art. 1
 La Divisione delle contribuzioni è designata quale autorità cantonale della tassa
 d’esenzione dall’obbligo militare.
 Autorità di accertamento e tassazione ordinaria
-Art. 2
-L’Ispettorato fiscale, per il tramite del Servizio della tassa militare, è l’autorità competente
-per tutte le decisioni di accertamento e di tassazione ordinaria in materia di tassa d’esenzione
-dall’obbligo militare, come pure per le decisioni di rimborso della tassa a seguito di ricupero del
-servizio obbligatorio.
+Art. 22
+L’Ufficio esazione e condoni, per il tramite del Servizio della tassa militare, è l’autorità
+competente per tutte le decisioni di accertamento e di tassazione ordinaria in materia di tassa
+d’esenzione dall’obbligo militare, come pure per le decisioni di rimborso della tassa a seguito di
+ricupero del servizio obbligatorio.
 Autorità di riscossione e garanzia
 1L’Ufficio esazione e condoni è l’autorità competente per la riscossione e la garanzia
 Art. 3
 della tassa d’esenzione dall’obbligo militare e per l’esazione delle relative multe. Esso è inoltre
 competente per decidere in merito alla restituzione delle tasse pagate per errore.
-2…2
+2…3
 Autorità di condono
 1L’Ufficio esazione e condoni è l’autorità competente per statuire sulle istanze di condono
 Art. 4
@@ -65,11 +64,12 @@ Autorità per l’esazione complementare della tassa sottratta
 Art. 6
 L’Ufficio delle procedure speciali è l’autorità competente per le decisioni di tassazione
 relative all’esazione complementare della tassa non riscossa, rimborsata o condonata a torto.
+Ingresso modificato dal R 10.11.2021; in vigore dal 1.1.2022 - BU 2021, 331.
+Art. modificato dal R 24.5.2023; in vigore dal 1.6.2023 - BU 2023, 189.
+3 Cpv. abrogato dal R 10.11.2021; in vigore dal 1.1.2022 - BU 2021, 331.
 1
 2
 
-Ingresso modificato dal R 10.11.2021; in vigore dal 1.1.2022 - BU 2021, 331.
-Cpv. abrogato dal R 10.11.2021; in vigore dal 1.1.2022 - BU 2021, 331.
 1
 
 651.150
