@@ -1,1824 +1,1100 @@
 ---
 jurisdiction: "UR"
 number: "1.1101"
-title: "VERFASSUNG des Kantons Uri"
+title: "Verfassung des Kantons Uri"
 lang: "de"
-version: "2020-12-15"
-source: "https://www.lexfind.ch/tolv/225535/de"
+version: "2023-06-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/1.1101/versions/943/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17919"
-format: "pdf"
+format: "lexwork"
 ---
 
 1.1101
-VERFASSUNG
-des Kantons Uri
-(vom 28. Oktober 19841; Stand am 15. Dezember 2020)
+
+Verfassung<br>des Kantons Uri
+
+Vom 28.10.1984 (Stand 01.06.2023)
 
 Im Namen Gottes!
-Das Volk von Uri, das sich in seiner grossen Mehrheit zum christlichen
-Glauben bekennt, gibt sich,
-in der Absicht, Freiheit und Recht auf den Grundlagen einer demokratischen
-Staatsordnung zu schützen, die Wohlfahrt aller zu fördern, Uri in seiner
-hergebrachten Selbständigkeit als Stand der Eidgenossenschaft zu stärken,
+
+Das Volk von Uri, das sich in seiner grossen Mehrheit zum christlichen Glauben bekennt, gibt sich,
+
+in der Absicht, Freiheit und Recht auf den Grundlagen einer demokratischen Staatsordnung zu schützen, die Wohlfahrt aller zu fördern, Uri in seiner hergebrachten Selbständigkeit als Stand der Eidgenossenschaft zu stärken,
+
 die folgende Verfassung:
 
-1. Kapitel:
+# 1 Grundsätze
 
-GRUNDSÄTZE
+###### Artikel 1 Souveränität
 
-Artikel 1
+<sup>1</sup> Der Kanton Uri ist ein souveräner Stand der Schweizerischen Eidgenossenschaft.
 
-Souveränität
+<sup>2</sup> Als Glied des Bundesstaates arbeitet er unter Wahrung seiner besonderen Interessen mit Bund und Kantonen in der Erfüllung der Staatsaufgaben zusammen.
 
-1 Der Kanton Uri ist ein souveräner Stand der Schweizerischen Eidgenos-
+###### Artikel 2 Staatsziele
 
-senschaft.
+<sup>1</sup> Der Kanton und die Gemeinden streben insbesondere an:
 
-2 Als Glied des Bundesstaates arbeitet er unter Wahrung seiner besonderen
+- a) eine gerechte Ordnung für das friedliche Zusammenleben der Menschen zu schaffen
+- b) Rechte und Freiheiten des Einzelnen und der Familie zu schützen und Grundlagen für deren Verwirklichung bereitzustellen
+- c) die Voraussetzungen für ein menschengerechtes Dasein herzustellen
 
-Interessen mit Bund und Kantonen in der Erfüllung der Staatsaufgaben
-zusammen.
-Artikel 2
+###### Artikel 3 Bürgerrecht
 
-Staatsziele
+<sup>1</sup> Kantons- und Gemeindebürgerrecht sind untrennbar miteinander verbunden.
 
-Der Kanton und die Gemeinden streben insbesondere an:
-a) eine gerechte Ordnung für das friedliche Zusammenleben der Menschen
-zu schaffen;
-b) Rechte und Freiheiten des Einzelnen und der Familie zu schützen und
-Grundlagen für deren Verwirklichung bereitzustellen;
-c) die Voraussetzungen für ein menschengerechtes Dasein herzustellen.
+<sup>2</sup> Die Gesetzgebung regelt die Erteilung des Gemeinde- und Kantonsbürgerrechts.
 
-1
+###### Artikel 4 Staatshaftung
 
-AB vom 13. Juli 1984
+<sup>1</sup> Der Kanton, die Gemeinden und die übrigen öffentlichrechtlichen Körperschaften und Anstalten haften für den Schaden, den ihre Organe in der Ausübung ihrer amtlichen Tätigkeit Dritten widerrechtlich verursacht haben.
 
-1
+<sup>2</sup> Wer in seiner persönlichen Freiheit widerrechtlich schwer eingeschränkt oder wer schuldlos verhaftet wird, hat Anspruch auf Schadenersatz und Genugtuung.
 
-1.1101
-Artikel 3
+<sup>3</sup> Die Gesetzgebung kann die Haftung des Staates auf weitere Fälle ausdehnen.
 
-Bürgerrecht
+###### Artikel 5 Verantwortlichkeit der Organe
 
-1 Kantons- und Gemeindebürgerrecht sind untrennbar miteinander
+<sup>1</sup> Der Kanton, die Gemeinden und die übrigen öffentlichrechtlichen Körperschaften und Anstalten können auf ihre Organe zurückgreifen, wenn diese den Schaden durch vorsätzliche oder grobfahrlässige Verletzung der Amtspflicht verschuldet haben.
 
-verbunden.
+###### Artikel 6 Entschädigung bei Enteignung
 
-2 Die Gesetzgebung regelt die Erteilung des Gemeinde- und Kantons-
+<sup>1</sup> Enteignungen und Eigentumsbeschränkungen, die einer Enteignung gleichkommen, sind voll zu entschädigen.
 
-bürgerrechts.
-Artikel 4
+# 2 Staat und Kirche
 
-Staatshaftung
+###### Artikel 7 Landeskirchen
 
-1 Der Kanton, die Gemeinden und die übrigen öffentlichrechtlichen Körper-
+<sup>1</sup> Die römisch-katholische und die evangelisch-reformierte Kirche werden als Landeskirchen anerkannt.
 
-schaften und Anstalten haften für den Schaden, den ihre Organe in der
-Ausübung ihrer amtlichen Tätigkeit Dritten widerrechtlich verursacht haben.
-2 Wer in seiner persönlichen Freiheit widerrechtlich schwer eingeschränkt
+<sup>2</sup> Die Landeskirchen sind selbständige Körperschaften des öffentlichen Rechts.
 
-oder wer schuldlos verhaftet wird, hat Anspruch auf Schadenersatz und
-Genugtuung.
-3 Die Gesetzgebung kann die Haftung des Staates auf weitere Fälle
+###### Artikel 8 Selbständigkeit
 
-ausdehnen.
-Artikel 5
+<sup>1</sup> Die Landeskirchen ordnen ihre Angelegenheiten im Rahmen der Verfassung und der Gesetzgebung selbständig. Sie organisieren sich nach demokratischen Grundsätzen.
 
-Verantwortlichkeit der Organe
+<sup>2</sup> Sie können sich in Kirchgemeinden gliedern.
 
-Der Kanton, die Gemeinden und die übrigen öffentlichrechtlichen Körperschaften und Anstalten können auf ihre Organe zurückgreifen, wenn diese
-den Schaden durch vorsätzliche oder grobfahrlässige Verletzung der Amtspflicht verschuldet haben.
-Artikel 6
+<sup>3</sup> Jede Landeskirche erlässt für sich ein Organisationsstatut, das vom Regierungsrat zu genehmigen ist.
 
-Entschädigung bei Enteignung
+<sup>4</sup> Das Handeln der Landeskirchen untersteht der Rechtskontrolle des Kantons.
 
-Enteignungen und Eigentumsbeschränkungen, die einer Enteignung gleichkommen, sind voll zu entschädigen.
-2. Kapitel:
+<sup>5</sup> Übergangsbestimmung: Jede Landeskirche hat innert fünf Jahren dem Regierungsrat ein Organisationsstatut zur Genehmigung zu unterbreiten. Bis dahin werden die bisher genehmigten Ausscheidungsdekrete und der Landratsbeschluss vom 28. Dezember 1916 über die Anerkennung der protestantischen Kirchgemeinde als Organisationsstatut anerkannt. Nach Ablauf dieser Frist kann der Regierungsrat die Organisationsstatute ersatzweise verfügen.
 
-STAAT UND KIRCHE
+###### Artikel 9 Steuerhoheit
 
-Artikel 7
+<sup>1</sup> Die Landeskirchen oder ihre Kirchgemeinden sind befugt, im Rahmen der kantonalen Gesetzgebung Steuern zu erheben.
 
-Landeskirchen
+# 3 Grundrechte und Pflichten
 
-1 Die römisch-katholische und die evangelisch-reformierte Kirche werden
+###### Artikel 10 Menschenwürde
 
-als Landeskirchen anerkannt.
+<sup>1</sup> Die Würde des Menschen ist unantastbar.
 
-2 Die Landeskirchen sind selbständige Körperschaften des öffentlichen
+###### Artikel 11 Rechtsgleichheit
 
-Rechts.
+<sup>1</sup> Alle Menschen sind vor dem Gesetze gleich.
 
-2
+<sup>2</sup> Niemand darf wegen seiner Herkunft, seines Geschlechts, seiner Rasse, seiner Sprache, seiner sozialen Stellung oder seiner Weltanschauung oder Religion benachteiligt oder bevorzugt werden.
 
-1.1101
-Artikel 8
+###### Artikel 12 Freiheitsrechte
 
-Selbständigkeit
+<sup>1</sup> Gewährleistet sind:
 
-1 Die Landeskirchen ordnen ihre Angelegenheiten im Rahmen der Verfas-
+- a) das Recht auf Leben, körperliche und geistige Unversehrtheit und Bewegungsfreiheit
+- b) das Recht auf Ehe und Familie
+- c) der Schutz der Privatsphäre, der Wohnung und des Brief- und Fernmeldegeheimnisses
+- d) die Glaubens- und Gewissensfreiheit
+- e) die Informations-, Meinungs- und Pressefreiheit
+- f) das Petitionsrecht
+- g) die Vereinigungs- und Versammlungsfreiheit
+- h) die Niederlassungsfreiheit
+- i) die Freiheit der Lehre und Forschung sowie die Kunstfreiheit
+- k) die Wirtschaftsfreiheit und das Recht der freien Berufswahl
+- l) die Eigentumsfreiheit
 
-sung und der Gesetzgebung selbständig. Sie organisieren sich nach demokratischen Grundsätzen.
-2 Sie können sich in Kirchgemeinden gliedern.
-3 Jede Landeskirche erlässt für sich ein Organisationsstatut, das vom
+###### Artikel 13 Rechtsschutz
 
-Regierungsrat zu genehmigen ist.
+<sup>1</sup> Jeder hat Anspruch auf Rechtsschutz.
 
-4 Das Handeln der Landeskirchen untersteht der Rechtskontrolle des
+<sup>2</sup> Die Parteien haben in allen Verfahren Anspruch auf rechtliches Gehör und auf einen Entscheid innert angemessener Frist.
 
-Kantons.
+###### Artikel 14 Schranken der Grundrechte
 
-Übergangsbestimmung
-Jede Landeskirche hat innert fünf Jahren dem Regierungsrat ein Organisationsstatut
-zur Genehmigung zu unterbreiten. Bis dahin werden die bisher genehmigten Ausscheidungsdekrete und der Landratsbeschluss vom 28. Dezember 1916 über die Anerkennung der protestantischen Kirchgemeinde als Organisationsstatut anerkannt.
-Nach Ablauf dieser Frist kann der Regierungsrat die Organisationsstatute ersatzweise
-verfügen.
+<sup>1</sup> Einschränkungen der Grundrechte bedürfen einer gesetzlichen Grundlage. Vorbehalten bleiben Fälle ernster, unmittelbarer und offensichtlicher Gefahr.
 
-Artikel 9
+<sup>2</sup> Die Grundrechte dürfen nur eingeschränkt werden, wenn ein überwiegendes öffentliches Interesse es rechtfertigt.
 
-Steuerhoheit
+<sup>3</sup> Die Grundrechte von Personen, die in einem besonderen Abhängigkeitsverhältnis zum Staate stehen, dürfen zusätzlich soweit eingeschränkt werden, als es das besondere öffentliche Interesse erfordert.
 
-Die Landeskirchen oder ihre Kirchgemeinden sind befugt, im Rahmen der
-kantonalen Gesetzgebung Steuern zu erheben.
-3. Kapitel:
+<sup>4</sup> Der Kern der Grundrechte ist unantastbar.
 
-GRUNDRECHTE UND PFLICHTEN
+###### Artikel 15 Verwirklichung der Grundrechte
 
-Artikel 10
+<sup>1</sup> Grundrechte verpflichten alle Organe des Kantons, der Gemeinden und der übrigen öffentlichrechtlichen Körperschaften und Anstalten.
 
-Menschenwürde
+###### Artikel 16 Pflichten
 
-Die Würde des Menschen ist unantastbar.
-Artikel 11
+<sup>1</sup> Jeder hat seine gesetzlichen Pflichten dem Staat und der Allgemeinheit gegenüber zu erfüllen.
 
-Rechtsgleichheit
+# 4 Politische Rechte und Pflichten
 
-1 Alle Menschen sind vor dem Gesetze gleich.
-2 Niemand darf wegen seiner Herkunft, seines Geschlechts, seiner Rasse,
+## 4.1 Stimmrecht
 
-seiner Sprache, seiner sozialen Stellung oder seiner Weltanschauung oder
-Religion benachteiligt oder bevorzugt werden.
-Artikel 12
+###### Artikel 17 Stimm- und Wahlrecht: allgemein
 
-Freiheitsrechte
+<sup>1</sup> Stimmberechtigt sind alle Schweizerinnen und Schweizer, die das 18. Altersjahr zurückgelegt haben, im Kanton Uri wohnen und nicht wegen Geisteskrankheit oder Geistesschwäche entmündigt sind. \*
 
-Gewährleistet sind:
-a) das Recht auf Leben, körperliche und geistige Unversehrtheit und Bewegungsfreiheit;
-b) das Recht auf Ehe und Familie;
-3
+<sup>2</sup> In kirchlichen Angelegenheiten sind nur die Kirchenangehörigen und in Angelegenheiten der Ortsbürgergemeinde nur die Ortsbürger stimmberechtigt.
 
-1.1101
-c) der Schutz der Privatsphäre, der Wohnung und des Brief- und Fernmeldegeheimnisses;
-d) die Glaubens- und Gewissensfreiheit;
-e) die Informations-, Meinungs- und Pressefreiheit;
-f) das Petitionsrecht;
-g) die Vereinigungs- und Versammlungsfreiheit;
-h) die Niederlassungsfreiheit;
-i) die Freiheit der Lehre und Forschung sowie die Kunstfreiheit;
-k) die Wirtschaftsfreiheit und das Recht der freien Berufswahl;
-l) die Eigentumsfreiheit.
-Artikel 13
+<sup>3</sup> Das Stimmrecht berechtigt, an Volkswahlen und an Volksabstimmungen teilzunehmen sowie Volksreferenden und Volksinitiativen zu unterzeichnen.
 
-Rechtsschutz
+<sup>4</sup> Wer stimmberechtigt ist, ist wahlfähig.
 
-1 Jeder hat Anspruch auf Rechtsschutz.
-2 Die Parteien haben in allen Verfahren Anspruch auf rechtliches Gehör und
+###### Artikel 18 Stimm- und Wahlrecht: Ausdehnung
 
-auf einen Entscheid innert angemessener Frist.
-Artikel 14
+<sup>1</sup> Die Landeskirchen können in ihrem Organisationsstatut den Kreis der in kirchlichen Angelegenheiten Stimmberechtigten ausdehnen.
 
-Schranken der Grundrechte
+<sup>2</sup> Die Landeskirchen können diese Befugnis den Kirchgemeinden übertragen.
 
-1 Einschränkungen der Grundrechte bedürfen einer gesetzlichen Grundlage.
+###### Artikel 19 Stimm- und Wahlrecht: Korporationen
 
-Vorbehalten bleiben Fälle ernster, unmittelbarer und offensichtlicher Gefahr.
-2 Die Grundrechte dürfen nur eingeschränkt werden, wenn ein überwie-
+<sup>1</sup> Das Stimmrecht in Angelegenheiten der Korporationen und der Korporationsbürgergemeinden bestimmt sich nach dem Recht der Korporationen.
 
-gendes öffentliches Interesse es rechtfertigt.
+###### Artikel 20 Ausübung des Stimmrechts
 
-3 Die Grundrechte von Personen, die in einem besonderen Abhängigkeits-
+<sup>1</sup> Die Teilnahme an den Abstimmungen und Wahlen und an den Gemeindeversammlungen ist Bürgerpflicht.
 
-verhältnis zum Staate stehen, dürfen zusätzlich soweit eingeschränkt
-werden, als es das besondere öffentliche Interesse erfordert.
-4 Der Kern der Grundrechte ist unantastbar.
+## 4.2 Volkswahlen
 
-Artikel 15
+###### Artikel 21 Obligatorische Volkswahl: kantonale
 
-Verwirklichung der Grundrechte
+<sup>1</sup> Die Stimmberechtigten wählen:
 
-Grundrechte verpflichten alle Organe des Kantons, der Gemeinden und der
-übrigen öffentlichrechtlichen Körperschaften und Anstalten.
-Artikel 16
+- a) die Ständeräte
+- b) den Regierungsrat
+- c) den Landammann und den Landesstatthalter
+- d) \* das Landgericht
+- e) \* das Obergericht
 
-Pflichten
+###### Artikel 22 \* …
 
-Jeder hat seine gesetzlichen Pflichten dem Staat und der Allgemeinheit
-gegenüber zu erfüllen.
+###### Artikel 23 \* Obligatorische Volkswahl: in der Gemeinde
 
-4
+<sup>1</sup> Die Stimmberechtigten der Gemeinde wählen die Landräte, ihre verfassungsmässigen Organe sowie die in der Gemeindeordnung vorgesehenen Behörden und Angestellten. \*
 
-1.1101
-4. Kapitel:
+## 4.3 Volksabstimmungen
 
-POLITISCHE RECHTE UND PFLICHTEN
+###### Artikel 24 Obligatorische Volksabstimmung des Kantons
 
-1. Abschnitt:
+<sup>1</sup> Der kantonalen Volksabstimmung unterliegen:
 
-Stimmrecht
+- a) die Verfassungsänderungen
+- b) die kantonalen Gesetze
+- c) \* neue Ausgaben des Kantons von mehr als einer Million Franken
+- d) \* neue Ausgaben des Kantons von mehr als hunderttausend Franken, wenn sie während mindestens zehn Jahren wiederkehrend sind
+- e) kantonale Volksinitiativen in der Form des ausgearbeiteten Entwurfs
+- f) kantonale Volksinitiativen in der Form der allgemeinen Anregung, wenn der Landrat diesen nicht zustimmt. Volksinitiativen, welche die Totalrevision der Kantonsverfassung anregen, unterliegen immer der Volksabstimmung
+- g) kantonale Volksinitiativen, welche die Abberufung einer Behörde verlangen
 
-Artikel 17
+###### Artikel 25 Fakultative Volksabstimmung des Kantons
 
-Stimm- und Wahlrecht
-a) allgemein
+<sup>1</sup> Volksreferenden unterliegen der kantonalen Volksabstimmung, wenn sie von mindestens vierhundertfünfzig Stimmberechtigten unterzeichnet sind, deren Stimmberechtigung amtlich beglaubigt ist. \*
 
-1 Stimmberechtigt sind alle Schweizerinnen und Schweizer, die das 18.
+<sup>2</sup> Volksreferenden sind zulässig gegen:
 
-Altersjahr zurückgelegt haben, im Kanton Uri wohnen und nicht wegen
-Geisteskrankheit oder Geistesschwäche entmündigt sind.2
+- a) Verordnungen
+- b) Konkordate des Landrates
+- c) \* neue Ausgaben des Kantons von mehr als fünfhunderttausend Franken
+- d) \* neue Ausgaben des Kantons von mehr als fünfzigtausend Franken, wenn sie während mindestens zehn Jahren wiederkehrend sind
+- e) grössere Wasserrechtsverleihungen des Kantons
 
-2 In kirchlichen Angelegenheiten sind nur die Kirchenangehörigen und in
+<sup>3</sup> Volksreferenden sind innert neunzig Tagen seit der Bekanntmachung der Referendumsvorlage einzureichen.
 
-Angelegenheiten der Ortsbürgergemeinde nur die Ortsbürger stimmberechtigt.
-3 Das Stimmrecht berechtigt, an Volkswahlen und an Volksabstimmungen
+<sup>4</sup> Der Landrat kann von sich aus weitere Beschlüsse der Volksabstimmung unterstellen.
 
-teilzunehmen sowie Volksreferenden und Volksinitiativen zu unterzeichnen.
-4 Wer stimmberechtigt ist, ist wahlfähig.
+<sup>5</sup> Übergangsbestimmung zu Artikel 24 Buchstabe c und d und Artikel 25 Absatz 2 Buchstabe c und d: Für Ausgaben, die im Zeitpunkt der Volksabstimmung vom Landrat bereits beschlossen sind, gilt die bisherige Regelung. \*
 
-Artikel 18
+###### Artikel 26 \* …
 
-b) Ausdehnung
+###### Artikel 27 Kantonale Volksinitiative: Gegenstand
 
-1 Die Landeskirchen können in ihrem Organisationsstatut den Kreis der in
+<sup>1</sup> Mit einer kantonalen Volksinitiative kann der Erlass, die Änderung oder die Aufhebung von Verfassungs-, Gesetzes- oder Verordnungsbestimmungen verlangt werden.
 
-kirchlichen Angelegenheiten Stimmberechtigten ausdehnen.
+<sup>2</sup> Die kantonale Volksinitiative kann auch die Abberufung einer Behörde oder die Einreichung einer Standesinitiative beim Bund verlangen.
 
-2 Die Landeskirchen können diese Befugnis den Kirchgemeinden über-
+###### Artikel 28 Kantonale Volksinitiative: Form und Verfahren
 
-tragen.
+<sup>1</sup> Kantonale Volksinitiativen sind als ausgearbeiteter Entwurf oder als allgemeine Anregung einzureichen. Begehren auf Totalrevision der Kantonsverfassung sind nur in der Form der allgemeinen Anregung zulässig.
 
-Artikel 19
+<sup>2</sup> Kantonale Volksinitiativen müssen sich auf einen einheitlichen Regelungsbereich beschränken und dürfen weder übergeordnetem Recht widersprechen noch aus tatsächlichen Gründen unmöglich oder inhaltlich unbestimmt sein. Sie müssen von mindestens sechshundert Stimmberechtigten unterzeichnet sein, deren Stimmberechtigung amtlich beglaubigt ist. \*
 
-c) Korporationen
+<sup>3</sup> Kantonale Volksinitiativen sind spätestens anderthalb Jahre nach ihrer Einreichung dem Volk zur Abstimmung vorzulegen. Der Landrat kann der Volksinitiative einen Gegenvorschlag gegenüberstellen.
 
-Das Stimmrecht in Angelegenheiten der Korporationen und der Korporationsbürgergemeinden bestimmt sich nach dem Recht der Korporationen.
-Artikel 20
+###### Artikel 29 Gemeindliche Volksinitiative
 
-Ausübung des Stimmrechts
+<sup>1</sup> Mit einer gemeindlichen Volksinitiative kann die Abberufung einer Gemeindebehörde oder der Erlass, die Änderung oder die Aufhebung von Rechtsvorschriften verlangt werden, die im Zuständigkeitsbereich der Gemeinden liegen.
 
-Die Teilnahme an den Abstimmungen und Wahlen und an den Gemeindeversammlungen ist Bürgerpflicht.
+<sup>2</sup> Gemeindliche Volksinitiativen müssen die amtlich beglaubigten Unterschriften von mindestens einem Zehntel der in der Gemeinde Stimmberechtigten aufweisen. Sie sind spätestens zwölf Monate, nachdem sie eingereicht worden sind, dem Volk zur Abstimmung vorzulegen.
 
-Fassung gemäss VA vom 5. März 1989, in Kraft gesetzt auf den 5. März 1989 (AB vom
-23. Dezember 1988).
-2
+<sup>3</sup> Im Übrigen gelten die Bestimmungen für kantonale Volksinitiativen.
 
-5
+## 4.4 Abstimmungsordnung
 
-1.1101
-2. Abschnitt:
+###### Artikel 30 Wahlen und Abstimmungen
 
-Volkswahlen
+<sup>1</sup> Wahlen und Abstimmungen des Kantons werden an der Urne getroffen. \*
 
-Artikel 21
+<sup>2</sup> Landratswahlen nach dem Verhältniswahlsystem erfolgen an der Urne. \*
 
-Obligatorische Volkswahl
-a) kantonale
+<sup>3</sup> Das Gemeindegesetz regelt die Abstimmungen und Wahlen der Gemeinden. \*
 
-Die Stimmberechtigten wählen:
-a) die Ständeräte;
-b) den Regierungsrat;
-c) den Landammann und den Landesstatthalter;
-d) das Obergericht.
-Artikel 22
+# 5 Öffentliche Aufgaben
 
-b) bezirksweise
+## 5.1 Grundsätze
 
-Die Stimmberechtigten des Gerichtsbezirks Uri wählen das Landgericht Uri,
-jene des Gerichtsbezirks Ursern das Landgericht Ursern.
-Artikel 233
+###### Artikel 31 Zusammenarbeit
 
-c) in der Gemeinde
+<sup>1</sup> Der Kanton, die Gemeinden und die übrigen öffentlichrechtlichen Körperschaften und Anstalten arbeiten bei der Erfüllung der öffentlichen Aufgaben zusammen.
 
-Die Stimmberechtigten der Gemeinde wählen die Landräte, ihre verfassungsmässigen Organe sowie die in der Gemeindeordnung 4 vorgesehenen
-Behörden und Angestellten.
-3. Abschnitt:
+###### Artikel 32 Enteignung
 
-Volksabstimmungen
+<sup>1</sup> Soweit es zur Erfüllung der öffentlichen Aufgaben notwendig ist, ist die Enteignung zulässig.
 
-Artikel 24
+<sup>2</sup> Das Enteignungsrecht steht dem Kanton, den Gemeinden, den Gemeindeverbänden und den Korporationen zu.
 
-Obligatorische Volksabstimmung des Kantons
+## 5.2 Bildungswesen und Kulturpflege
 
-Der kantonalen Volksabstimmung unterliegen:
-a) die Verfassungsänderungen;
-b) die kantonalen Gesetze;
-c) neue Ausgaben des Kantons von mehr als einer Million Franken; 5
-d) neue Ausgaben des Kantons von mehr als hunderttausend Franken,
-wenn sie während mindestens zehn Jahren wiederkehrend sind; 6
-e) kantonale Volksinitiativen in der Form des ausgearbeiteten Entwurfs;
+###### Artikel 33 Öffentliche Schulen
 
-Fassung gemäss VA vom 21. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001 (AB vom
-14. April 2000).
-4
-Ersatz des Begriffs «Gemeindesatzung» durch «Gemeindeordnung» gemäss VA vom
-21. Mai 2017, in Kraft gesetzt auf den 1. Juni 2017 (AB vom 7. Oktober 2016).
-5
-Fassung gemäss VA vom 28. November 1993, in Kraft gesetzt auf den 1. Januar 1994
-(AB vom 29. Oktober 1993).
-6
-Fassung gemäss VA vom 28. November 1993, in Kraft gesetzt auf den 1. Januar 1994
-(AB vom 29. Oktober 1993).
-3
+<sup>1</sup> Der Kanton und die Gemeinden schaffen geeignete Voraussetzungen, damit alle Kinder und Jugendlichen ihren Anlagen entsprechend an öffentlichen Volks-, Mittel- und Berufsschulen unterrichtet werden können.
 
-6
+###### Artikel 34 \* Volksschulen: Schulbesuch
 
-1.1101
-f) kantonale Volksinitiativen in der Form der allgemeinen Anregung, wenn
-der Landrat diesen nicht zustimmt. Volksinitiativen, welche die Totalrevision der Kantonsverfassung anregen, unterliegen immer der Volksabstimmung;
-g) kantonale Volksinitiativen, welche die Abberufung einer Behörde
-verlangen.
-Artikel 25
+<sup>1</sup> Der Besuch der Volksschule ist unentgeltlich und, soweit die Gesetzgebung nichts anderes bestimmt, obligatorisch.
 
-Fakultative Volksabstimmung des Kantons
+###### Artikel 35 Volksschulen: Trägerschaft und Aufsicht
 
-1 Volksreferenden unterliegen der kantonalen Volksabstimmung, wenn sie
+<sup>1</sup> Träger der Volksschulen sind die Gemeinden oder Gemeindeverbände.
 
-von mindestens vierhundertfünfzig Stimmberechtigten unterzeichnet sind,
-deren Stimmberechtigung amtlich beglaubigt ist.7
-2 Volksreferenden sind zulässig gegen:
+<sup>2</sup> Der Kanton unterstützt und beaufsichtigt die Gemeinden und die Gemeindeverbände.
 
-a) Verordnungen;
-b) Konkordate des Landrates;
-c) neue Ausgaben des Kantons von mehr als fünfhunderttausend Franken; 8
-d) neue Ausgaben des Kantons von mehr als fünfzigtausend Franken,
-wenn sie während mindestens zehn Jahren wiederkehrend sind; 9
-e) grössere Wasserrechtsverleihungen des Kantons.
-3 Volksreferenden sind innert neunzig Tagen seit der Bekanntmachung der
+###### Artikel 36 Volksschulen: Sonderschulen
 
-Referendumsvorlage einzureichen.
+<sup>1</sup> Der Kanton führt oder unterstützt Sonderschulen und Heime. Er kann die Gemeinden zu angemessenen Leistungen beiziehen.
 
-4 Der Landrat kann von sich aus weitere Beschlüsse der Volksabstimmung
+###### Artikel 37 \* Kindergärten
 
-unterstellen.
+<sup>1</sup> Die Gemeinden führen Kindergärten.
 
-Übergangsbestimmung10 zu Artikel 24 Buchstabe c und d und Artikel 25
-Absatz 2 Buchstabe c und d
-Für Ausgaben, die im Zeitpunkt der Volksabstimmung vom Landrat bereits beschlossen sind, gilt die bisherige Regelung.
+###### Artikel 38 Berufsschule und höhere Schulen
 
-Fassung gemäss VA vom 8. Juni 1997, in Kraft gesetzt auf den 1. Oktober 1997 (AB vom
-2. Mai 1997).
-8
-Fassung gemäss VA vom 28. November 1993, in Kraft gesetzt auf den 1. Januar 1994
-(AB vom 29. Oktober 1993).
-9
-Fassung gemäss VA vom 28. November 1993, in Kraft gesetzt auf den 1. Januar 1994
-(AB vom 29. Oktober 1993).
-10
-Fassung gemäss VA vom 28. November 1993, in Kraft gesetzt auf den 1. Januar 1994
-(AB vom 29. Oktober 1993).
-7
+<sup>1</sup> Der Kanton fördert die Berufs- und Fachausbildung und die höhere Schulbildung.
 
-7
+<sup>2</sup> Er kann entsprechende Bildungsanstalten selber betreiben oder sich an solchen beteiligen.
 
-1.1101
-Artikel 2611
-Artikel 27
+###### Artikel 39 Privatschulen
 
-Kantonale Volksinitiative
-a) Gegenstand
+<sup>1</sup> Das Recht des Privatschulunterrichts ist gewährleistet. Privatschulen sind bewilligungspflichtig und unterstehen der Aufsicht des Kantons.
 
-1 Mit einer kantonalen Volksinitiative kann der Erlass, die Änderung oder die
+###### Artikel 40 Ausbildungshilfen
 
-Aufhebung von Verfassungs-, Gesetzes- oder Verordnungsbestimmungen
-verlangt werden.
-2 Die kantonale Volksinitiative kann auch die Abberufung einer Behörde
+<sup>1</sup> Der Kanton richtet Ausbildungshilfen in Form von Stipendien und Darlehen aus.
 
-oder die Einreichung einer Standesinitiative beim Bund verlangen.
-Artikel 28
+###### Artikel 41 Erwachsenenbildung und Freizeitbeschäftigung
 
-b) Form und Verfahren
+<sup>1</sup> Der Kanton und die Gemeinden können die Erwachsenenbildung und Bestrebungen für eine sinnvolle Freizeitgestaltung unterstützen.
 
-1 Kantonale Volksinitiativen sind als ausgearbeiteter Entwurf oder als allge-
+###### Artikel 42 Kulturpflege
 
-meine Anregung einzureichen. Begehren auf Totalrevision der Kantonsverfassung sind nur in der Form der allgemeinen Anregung zulässig.
+<sup>1</sup> Der Kanton und die Gemeinden pflegen das heimatliche Kulturgut und fördern künstlerische und kulturelle Bestrebungen und Tätigkeiten.
 
-2 Kantonale Volksinitiativen müssen sich auf einen einheitlichen Regelungs-
+###### Artikel 43 Gesetzgebung
 
-bereich beschränken und dürfen weder übergeordnetem Recht widersprechen noch aus tatsächlichen Gründen unmöglich oder inhaltlich unbestimmt
-sein. Sie müssen von mindestens sechshundert Stimmberechtigten unterzeichnet sein, deren Stimmberechtigung amtlich beglaubigt ist.12
-3 Kantonale Volksinitiativen sind spätestens anderthalb Jahre nach ihrer
+<sup>1</sup> Die Gesetzgebung führt die Grundsätze über das Bildungswesen und insbesondere über die Dauer der obligatorischen Schulpflicht sowie über die Kulturpflege näher aus.
 
-Einreichung dem Volk zur Abstimmung vorzulegen. Der Landrat kann der
-Volksinitiative einen Gegenvorschlag gegenüberstellen.
-Artikel 29
+## 5.3 Sozialhilfe
 
-Gemeindliche Volksinitiative
+###### Artikel 44 Aufgabenteilung
 
-1 Mit einer gemeindlichen Volksinitiative kann die Abberufung einer Gemein-
+<sup>1</sup> Die öffentliche Fürsorge und das Vormundschaftswesen obliegen den Gemeinden, soweit die Gesetzgebung nichts anderes bestimmt.
 
-debehörde oder der Erlass, die Änderung oder die Aufhebung von Rechtsvorschriften verlangt werden, die im Zuständigkeitsbereich der Gemeinden
-liegen.
-2 Gemeindliche Volksinitiativen müssen die amtlich beglaubigten Unter-
+<sup>2</sup> Der Kanton unterstützt und beaufsichtigt die Gemeinden. Er kann besondere Sozialhilfeeinrichtungen schaffen und unterstützen.
 
-schriften von mindestens einem Zehntel der in der Gemeinde Stimmberechtigten aufweisen. Sie sind spätestens zwölf Monate, nachdem sie
-eingereicht worden sind, dem Volk zur Abstimmung vorzulegen.
-3 Im übrigen gelten die Bestimmungen für kantonale Volksinitiativen.
+<sup>3</sup> Der Kanton kann eigene Sozialversicherungseinrichtungen schaffen.
 
-Aufgehoben durch VA vom 21. Mai 2017, in Kraft gesetzt auf den 1. Juni 2017 (AB vom
-7. Oktober 2016); von der Bundesversammlung gewährleistet am 6. Juni 2018.
-12
-Fassung gemäss VA vom 8. Juni 1997, in Kraft gesetzt auf den 1. Oktober 1997 (AB
-vom 2. Mai 1997).
-11
+## 5.4 Gesundheitswesen
 
-8
+###### Artikel 45 Grundsatz
 
-1.1101
-4. Abschnitt:
+<sup>1</sup> Der Kanton und die Gemeinden fördern die Volksgesundheit, die Gesundheitsvorsorge und die Krankenpflege. Sie schaffen die Voraussetzungen für die medizinische Versorgung der Bevölkerung.
 
-Abstimmungsordnung
+<sup>2</sup> Der Kanton und die Gemeinden fördern die Bekämpfung von Suchtgefahren.
 
-Artikel 30
+###### Artikel 46 Besondere Aufgaben des Kantons
 
-Wahlen und Abstimmungen
+<sup>1</sup> Der Kanton überwacht und koordiniert das Gesundheitswesen. Er ordnet das Medizinalwesen und die Gesundheitspolizei.
 
-1 Wahlen und Abstimmungen des Kantons und der Gerichtsbezirke werden
+<sup>2</sup> Der Kanton gewährleistet den Betrieb des Kantonsspitals. Er kann weitere Kranken- und Pflegeheime unterstützen.
 
-an der Urne getroffen.
+## 5.5 Lebensraum
 
-2 Landratswahlen nach dem Verhältniswahlsystem erfolgen an der Urne. 13
-3 Das Gemeindegesetz regelt die Abstimmungen und Wahlen der
+###### Artikel 47 Raumplanung
 
-Gemeinden.14
-5. Kapitel:
+<sup>1</sup> Der Kanton und die Gemeinden stellen die geordnete Besiedlung des Landes und die zweckmässige Nutzung des Bodens sicher. Sie berücksichtigen bei ihren Tätigkeiten die Ziele und Erfordernisse der Raumplanung.
 
-ÖFFENTLICHE AUFGABEN
+<sup>2</sup> Der Kanton ist für die Richtplanung verantwortlich. Die Gemeinden sind im Rahmen der Gesetzgebung für die Nutzungsplanung zuständig.
 
-1. Abschnitt:
+###### Artikel 48 Bauwesen
 
-Grundsätze
+<sup>1</sup> Der Kanton und die Gemeinden erlassen Bauvorschriften.
 
-Artikel 31
+<sup>2</sup> Der Kanton regelt den Bau und den Unterhalt der Verkehrswege und der Einrichtungen zum Schutze vor Naturgewalten.
 
-Zusammenarbeit
+###### Artikel 49 Schutz der Umwelt und des Lebensraumes
 
-Der Kanton, die Gemeinden und die übrigen öffentlichrechtlichen Körperschaften und Anstalten arbeiten bei der Erfüllung der öffentlichen Aufgaben
-zusammen.
-Artikel 32
+<sup>1</sup> Der Kanton und die Gemeinden sorgen bei ihrer Tätigkeit für den Schutz des Menschen, seiner Umwelt und seines Lebensraumes.
 
-Enteignung
+<sup>2</sup> Der Kanton erlässt Vorschriften zum Schutz vor Grossraubtieren und zur Beschränkung und Regulierung des Bestands. Die Förderung des Grossraubtierbestands ist verboten. \*
 
-1 Soweit es zur Erfüllung der öffentlichen Aufgaben notwendig ist, ist die
+###### Artikel 50 Öffentliche Sachen
 
-Enteignung zulässig.
+<sup>1</sup> Seen und Flüsse gehören dem Kanton. Privatrechte bleiben vorbehalten.
 
-2 Das Enteignungsrecht steht dem Kanton, den Gemeinden, den Gemeinde-
+<sup>2</sup> Der Kanton stellt weitere Vorschriften auf über die öffentlichen Sachen und über deren Gebrauch und Nutzung.
 
-verbänden und den Korporationen zu.
-2. Abschnitt:
+<sup>3</sup> Er regelt die Nutzung des Grundwassers.
 
-Bildungswesen und Kulturpflege
+<sup>4</sup> Wasserkräfte, die dem Kanton gehören, dürfen nur zur Nutzung verliehen werden, wenn sich der Kanton am Unternehmen des Beliehenen erheblich beteiligen kann.
 
-Artikel 33
+## 5.6 Wirtschaft
 
-Öffentliche Schulen
+###### Artikel 51 Wirtschaftspolitik
 
-Der Kanton und die Gemeinden schaffen geeignete Voraussetzungen,
-damit alle Kinder und Jugendlichen ihren Anlagen entsprechend an öffentlichen Volks-, Mittel- und Berufsschulen unterrichtet werden können.
+<sup>1</sup> Der Kanton und die Gemeinden fördern eine ausgewogene Entwicklung aller Bereiche der urnerischen Volkswirtschaft.
 
-Fassung gemäss VA vom 21. Mai 2017, in Kraft gesetzt auf den 1. Juni 2017 (AB vom
-7. Oktober 2016); von der Bundesversammlung gewährleistet am 6. Juni 2018.
-14
-Fassung gemäss VA vom 21. Mai 2017, in Kraft gesetzt auf den 1. Juni 2017 (AB vom
-7. Oktober 2016); von der Bundesversammlung gewährleistet am 6. Juni 2018.
-13
+<sup>2</sup> Der Kanton strebt dabei eine ausgeglichene Entwicklung aller Landesteile an.
 
-9
+###### Artikel 52 Rahmenbedingungen
 
-1.1101
-Artikel 3415
+<sup>1</sup> Der Kanton und die Gemeinden schaffen günstige Rahmenbedingungen für die Land- und Forstwirtschaft, die Industrie, das Gewerbe und den Dienstleistungssektor.
 
-Volksschulen
-a) Schulbesuch
+###### Artikel 53 Gesetzgebung
 
-Der Besuch der Volksschule ist unentgeltlich und, soweit die Gesetzgebung
-nichts anderes bestimmt, obligatorisch.
-Artikel 35
+<sup>1</sup> Der Kanton erlässt Vorschriften für eine geordnete Ausübung der wirtschaftlichen Tätigkeiten.
 
-b) Trägerschaft und Aufsicht
+###### Artikel 54 \* Kantonalbank
 
-1 Träger der Volksschulen sind die Gemeinden oder Gemeindeverbände.
-2 Der Kanton unterstützt und beaufsichtigt die Gemeinden und die Gemein-
+<sup>1</sup> Der Kanton kann eine Kantonalbank betreiben. Er garantiert deren Verbindlichkeiten.
 
-deverbände.
-Artikel 36
+<sup>2</sup> Die Kantonalbank hat einen angemessenen Ertrag zu erwirtschaften. Sie dient vorwiegend der gesamtwirtschaftlichen Entwicklung des Kantons.
 
-c) Sonderschulen
+###### Artikel 55 Regalrechte: Begriff
 
-Der Kanton führt oder unterstützt Sonderschulen und Heime. Er kann die
-Gemeinden zu angemessenen Leistungen beiziehen.
-Artikel 3716
+<sup>1</sup> Die Regalien vermitteln die ausschliessliche Befugnis zur Betätigung und wirtschaftlichen Nutzung.
 
-Kindergärten
+###### Artikel 56 Regalrechte: Salz-, Jagd- und Fischereiregal
 
-Die Gemeinden führen Kindergärten.
-Artikel 38
+<sup>1</sup> Dem Kanton stehen das Salzregal, das Jagdregal und das Fischereiregal zu.
 
-Berufsschule und höhere Schulen
+###### Artikel 57 Regalrechte: Bergregal
 
-1 Der Kanton fördert die Berufs- und Fachausbildung und die höhere Schul-
+<sup>1</sup> Das Bergregal steht grundsätzlich dem Kanton zu.
 
-bildung.
+<sup>2</sup> Vorbehalten bleiben das Recht der Korporationen, Strahlerrechte zu erteilen sowie auf ihrem Allmendgebiet Konzessionen zu verleihen zur Ausbeutung von Erzgruben und zur Ausbeutung von Gesteinen im Tagbau (Steinbrüche).
 
-2 Er kann entsprechende Bildungsanstalten selber betreiben oder sich an
+<sup>3</sup> Die Gesetzgebungshoheit über das Bergregal verbleibt dem Kanton.
 
-solchen beteiligen.
-Artikel 39
+## 5.7 Finanzordnung
 
-Privatschulen
+###### Artikel 58 Finanzhaushalt
 
-Das Recht des Privatschulunterrichts ist gewährleistet. Privatschulen sind
-bewilligungspflichtig und unterstehen der Aufsicht des Kantons.
-Artikel 40
+<sup>1</sup> Der Finanzhaushalt des Kantons und der Gemeinden ist nach den Grundsätzen der Gesetzmässigkeit, der Sparsamkeit und der Wirtschaftlichkeit zu führen. Er soll auf die Dauer ausgeglichen sein.
 
-Ausbildungshilfen
+<sup>2</sup> Der Kanton und die Gemeinden erstellen Finanzplanungen und gewährleisten die Finanzkontrolle.
 
-Der Kanton richtet Ausbildungshilfen in Form von Stipendien und Darlehen
-aus.
+<sup>3</sup> Die Finanzplanungen sind mit den Aufgabenplanungen abzustimmen.
 
-Fassung gemäss VA vom 23. September 2012, in Kraft gesetzt auf den 1. August 2016
-(AB vom 13. April 2012).
-16
-Fassung gemäss VA vom 2. März 1997, in Kraft gesetzt auf den 1. August 1998 (AB
-vom 24. Januar 1997).
-15
+###### Artikel 59 Mittelbeschaffung
 
-10
+<sup>1</sup> Der Kanton und die Gemeinden beschaffen sich die notwendigen Mittel durch:
 
-1.1101
-Artikel 41
+- a) die Erhebung von Steuern, Gebühren und Beiträgen
+- b) die Erträgnisse des Vermögens und der Regalrechte
+- c) Beiträge und Anteile an Einnahmen des Bundes und anderer öffentlich-rechtlicher Körperschaften, Unternehmungen und Einrichtungen
+- d) allfällige weitere Erträgnisse
+- e) Aufnahme von Anleihen und Darlehen
 
-Erwachsenenbildung und Freizeitbeschäftigung
+<sup>2</sup> Gemeindeverbände erheben keine Steuern.
 
-Der Kanton und die Gemeinden können die Erwachsenenbildung und
-Bestrebungen für eine sinnvolle Freizeitgestaltung unterstützen.
-Artikel 42
+<sup>3</sup> Das kantonale Recht bestimmt den Gegenstand der Steuer, den Kreis der Steuerpflichtigen und die Bemessungsgrundlagen. Im Rahmen der Gesetzgebung bestimmen die Gemeinden ihren Steuerfuss.
 
-Kulturpflege
+###### Artikel 60 Grundsätze der Steuererhebung
 
-Der Kanton und die Gemeinden pflegen das heimatliche Kulturgut und
-fördern künstlerische und kulturelle Bestrebungen und Tätigkeiten.
-Artikel 43
+<sup>1</sup> Die Steuern sind nach den Grundsätzen der Solidarität und der Leistungsfähigkeit der Steuerpflichtigen auszurichten.
 
-Gesetzgebung
+<sup>2</sup> Sie sind so zu bemessen, dass die gesamte Belastung der Steuerpflichtigen mit Abgaben nach sozialen Grundsätzen tragbar ist, die Leistungsfähigkeit der Wirtschaft nicht überfordert, der Wille zur Einkommens- und Vermögenserzielung nicht geschwächt und die Selbstvorsorge gefördert werden.
 
-Die Gesetzgebung führt die Grundsätze über das Bildungswesen und insbesondere über die Dauer der obligatorischen Schulpflicht sowie über die
-Kulturpflege näher aus.
-3. Abschnitt:
+<sup>3</sup> Steuerhinterziehungen und Widerstände gegen die Steuererhebung sind mit wirksamen Sanktionen zu verfolgen.
 
-Sozialhilfe
+###### Artikel 61 Finanzausgleich
 
-Artikel 44
+<sup>1</sup> Der Kanton stellt den Finanzausgleich zwischen den Einwohnergemeinden sicher. Diese können verpflichtet werden, Finanzausgleichsbeiträge zu leisten.
 
-Aufgabenteilung
+# 6 Gliederung des Staates
 
-1 Die öffentliche Fürsorge und das Vormundschaftswesen obliegen den
+## 6.1 Kanton
 
-Gemeinden, soweit die Gesetzgebung nichts anderes bestimmt.
+###### Artikel 62 Gebiet
 
-2 Der Kanton unterstützt und beaufsichtigt die Gemeinden. Er kann beson-
+<sup>1</sup> Zum Kanton Uri gehört das Gebiet, das ihm durch die historischen Grenzen zugeschieden und durch die Schweizerische Eidgenossenschaft gewährleistet ist.
 
-dere Sozialhilfeeinrichtungen schaffen und unterstützen.
+<sup>2</sup> Grenzbereinigungen sind vom Landrat zu genehmigen.
 
-3 Der Kanton kann eigene Sozialversicherungseinrichtungen schaffen.
+###### Artikel 63 Hauptort
 
-4. Abschnitt:
+<sup>1</sup> Hauptort des Kantons Uri ist Altdorf.
 
-Gesundheitswesen
+<sup>2</sup> Der Landrat, der Regierungsrat und die obersten kantonalen Gerichte haben ihren Sitz in Altdorf.
 
-Artikel 45
+## 6.2 Gemeinden
 
-Grundsatz
+###### Artikel 64 Gemeindearten
 
-1 Der Kanton und die Gemeinden fördern die Volksgesundheit, die Gesund-
+<sup>1</sup> Im Rahmen der Verfassung sind folgende Gemeindearten anerkannt:
 
-heitsvorsorge und die Krankenpflege. Sie schaffen die Voraussetzungen für
-die medizinische Versorgung der Bevölkerung.
-2 Der Kanton und die Gemeinden fördern die Bekämpfung von Suchtge-
+- a) die Einwohnergemeinde, die alle in einer Gemeinde ansässigen Personen umfasst
+- b) die Kirchgemeinde, die alle in einer Gemeinde ansässigen Angehörigen einer Landeskirche umfasst
+- c) die Ortsbürgergemeinde, die alle in einer Gemeinde ansässigen Ortsbürger umfasst
+- d) die Korporationsbürgergemeinde (Allmendbürgergemeinde), die alle in einer Gemeinde ansässigen Korporationsbürger umfasst
 
-fahren.
+<sup>2</sup> Die Landeskirchen und die Korporationen können das Hoheitsgebiet ihrer Gemeinden abweichend vom Gebiet der Einwohnergemeinden festlegen.
 
-Artikel 46
+###### Artikel 65 Rechtsnatur
 
-Besondere Aufgaben des Kantons
+<sup>1</sup> Die Gemeinden sind selbständige Körperschaften des öffentlichen Rechts.
 
-1 Der Kanton überwacht und koordiniert das Gesundheitswesen. Er ordnet
+###### Artikel 66 Gebietsveränderungen und Grenzbereinigungen \*
 
-das Medizinalwesen und die Gesundheitspolizei.
+<sup>1</sup> Gebietsveränderungen und Grenzbereinigungen richten sich nach dem Gemeindegesetz. \*
 
-2 Der Kanton gewährleistet den Betrieb des Kantonsspitals. Er kann weitere
+<sup>2</sup> Für die Kirchgemeinden gilt das Organisationsstatut der Landeskirche, für die Korporationsbürgergemeinden das Recht der Korporationen.
 
-Kranken- und Pflegeheime unterstützen.
+###### Artikel 67 \* Einwohnergemeinden
 
-11
+<sup>1</sup> Der Kanton Uri gliedert sich in Einwohnergemeinden, deren Bestand im Rahmen der Verfassung und der Gesetzgebung gewährleistet ist.
 
-1.1101
-5. Abschnitt:
+<sup>2</sup> Einwohnergemeinden können sich zusammenschliessen. Das Nähere regelt das Gesetz.
 
-Lebensraum
+###### Artikel 68 Kirchgemeinde
 
-Artikel 47
+<sup>1</sup> Im Rahmen der Verfassung begründen und organisieren sich die Kirchgemeinden nach dem Organisationsstatut der betreffenden Landeskirche.
 
-Raumplanung
+###### Artikel 69 Ortsbürgergemeinde
 
-1 Der Kanton und die Gemeinden stellen die geordnete Besiedlung des
+<sup>1</sup> Die Einwohnergemeinden können Ortsbürgergemeinden ausscheiden.
 
-Landes und die zweckmässige Nutzung des Bodens sicher. Sie berücksichtigen bei ihren Tätigkeiten die Ziele und Erfordernisse der Raumplanung.
-2 Der Kanton ist für die Richtplanung verantwortlich. Die Gemeinden sind im
+<sup>2</sup> Die Ausscheidungsdekrete, die vom Regierungsrat zu genehmigen sind, müssen die Grundzüge der Organisation und die Aufgaben der Ortsbürgergemeinde umschreiben.
 
-Rahmen der Gesetzgebung für die Nutzungsplanung zuständig.
-Artikel 48
+<sup>2.1</sup> Übergangsbestimmung: Die bisherigen Ausscheidungsdekrete werden als solche nach Absatz 2 anerkannt. Sie sind innert fünf Jahren seit dem Inkrafttreten der Kantonsverfassung anzupassen. Nach Ablauf dieser Frist kann der Regierungsrat die Ausscheidungsdekrete ersatzweise anpassen.
 
-Bauwesen
+<sup>3</sup> Wird eine Einwohnergemeinde aufgehoben oder schliesst sie sich mit einer anderen zusammen, gilt das auch für die Ortsbürgergemeinde. \*
 
-1 Der Kanton und die Gemeinden erlassen Bauvorschriften.
-2 Der Kanton regelt den Bau und den Unterhalt der Verkehrswege und der
+###### Artikel 70 Korporationsbürgergemeinde
 
-Einrichtungen zum Schutze vor Naturgewalten.
-Artikel 49
+<sup>1</sup> Die Korporationsbürgergemeinden begründen und organisieren sich nach dem Recht der Korporationen.
 
-Schutz der Umwelt und des Lebensraumes
+###### Artikel 71 \* Zweckverbände
 
-1 Der Kanton und die Gemeinden sorgen bei ihrer Tätigkeit für den Schutz
+<sup>1</sup> Das Gemeindegesetz und die besondere Gesetzgebung regeln die Zweckverbände.
 
-des Menschen, seiner Umwelt und seines Lebensraumes.
+<sup>2</sup> Übergangsbestimmung: Bestehende Zweckverbände gelten als genehmigt und anerkannt.
 
-2 Der Kanton erlässt Vorschriften zum Schutz vor Grossraubtieren und zur
+## 6.3 Korporationen
 
-Beschränkung und Regulierung des Bestands. Die Förderung des Grossraubtierbestands ist verboten.17
-Artikel 50
+###### Artikel 72 Rechtsnatur
 
-Öffentliche Sachen
+<sup>1</sup> Die Korporationen Uri und Ursern sind selbständige Körperschaften des öffentlichen Rechts.
 
-1 Seen und Flüsse gehören dem Kanton. Privatrechte bleiben vorbehalten.
-2 Der Kanton stellt weitere Vorschriften auf über die öffentlichen Sachen und
+<sup>2</sup> Die Korporationen können Korporationsbürgergemeinden schaffen. Solche Beschlüsse sind dem Regierungsrat mitzuteilen.
 
-über deren Gebrauch und Nutzung.
+<sup>3</sup> Übergangsbestimmung: Die bestehenden Korporationsbürgergemeinden werden anerkannt. Die entsprechenden Ausscheidungsdekrete sind innert fünf Jahren seit dem Inkrafttreten der Verfassung anzupassen.
 
-3 Er regelt die Nutzung des Grundwassers.
-4 Wasserkräfte, die dem Kanton gehören, dürfen nur zur Nutzung verliehen
+###### Artikel 73 Korporationsvermögen
 
-werden, wenn sich der Kanton am Unternehmen des Beliehenen erheblich
-beteiligen kann.
+<sup>1</sup> Das Korporationsvermögen bleibt gewährleistet.
 
-VA vom 10. Februar 2019; in Kraft gesetzt auf den 11. Februar 2019; von der Bundesversammlung gewährleistet am 11. März 2020.
-17
+###### Artikel 74 Zusammenarbeit
 
-12
+<sup>1</sup> Die Korporationen unterstützen den Kanton und die Gemeinden in deren Aufgabenerfüllung und helfen mit, die Staatsziele zu erreichen.
 
-1.1101
-6. Abschnitt:
+# 7 Organisation und Zuständigkeiten des Staates
 
-Wirtschaft
+## 7.1 Grundsätze
 
-Artikel 51
+###### Artikel 75 Gewaltenteilung
 
-Wirtschaftspolitik
+<sup>1</sup> Rechtsetzende, vollziehende und rechtsprechende Gewalten sind getrennt.
 
-1 Der Kanton und die Gemeinden fördern eine ausgewogene Entwicklung
+###### Artikel 76 Unvereinbarkeiten
 
-aller Bereiche der urnerischen Volkswirtschaft.
+<sup>1</sup> Niemand darf gleichzeitig Mitglied des Landrates und des Regierungsrates sein. Landräte und Regierungsräte dürfen keinem Gericht angehören. Kein Richter darf gleichzeitig Mitglied zweier ordentlicher Gerichte sein.
 
-2 Der Kanton strebt dabei eine ausgeglichene Entwicklung aller Landesteile
+<sup>2</sup> Den Mitgliedern des Regierungsrates ist es untersagt:
 
-an.
+- a) Mitglied einer Gemeindebehörde zu sein
+- b) dem Engeren Rat einer Korporation anzugehören
+- c) \* vollamtlicher Angestellter des Kantons oder einer Gemeinde zu sein
+- d) als Rechtsanwalt vor einem urnerischen Gericht aufzutreten
 
-Artikel 52
+<sup>3</sup> Vollamtlichen Angestellten des Kantons ist es untersagt, dem Landrat als Mitglied anzugehören. \*
 
-Rahmenbedingungen
+###### Artikel 77 Verwandtenausschluss
 
-Der Kanton und die Gemeinden schaffen günstige Rahmenbedingungen für
-die Land- und Forstwirtschaft, die Industrie, das Gewerbe und den Dienstleistungssektor.
-Artikel 53
+<sup>1</sup> Es dürfen nicht der gleichen Kantons- oder Gemeindebehörde angehören: \*
 
-Gesetzgebung
+- a) Ehegatten, eingetragene Partnerinnen oder Partner und Personen, die zusammen in dauernder Lebensgemeinschaft leben
+- b) Verwandte im ersten und zweiten Grad
+- c) Ehegatten von Verwandten im ersten und zweiten Grad, eingetragene Partnerinnen und Partner von Verwandten im ersten und zweiten Grad sowie Personen, die mit Verwandten im ersten und zweiten Grad in dauernder Lebensgemeinschaft leben
 
-Der Kanton erlässt Vorschriften für eine geordnete Ausübung der wirtschaftlichen Tätigkeiten.
-Artikel 5418
+<sup>2</sup> Die Bestimmung gilt nicht für den Landrat.
 
-Kantonalbank
+###### Artikel 78 \* Ausstand
 
-1 Der Kanton kann eine Kantonalbank betreiben. Er garantiert deren
+<sup>1</sup> Mitglieder von Behörden und Angestellte haben sich bei Geschäften, die sie unmittelbar betreffen, in den Ausstand zu begeben.
 
-Verbindlichkeiten.
+###### Artikel 79 Öffentlichkeit
 
-2 Die Kantonalbank hat einen angemessenen Ertrag zu erwirtschaften. Sie
+<sup>1</sup> Die Verhandlungen des Landrates und der Gerichte sind öffentlich. Die Gesetzgebung bezeichnet die im öffentlichen und privaten Interesse gebotenen Ausnahmen.
 
-dient vorwiegend der gesamtwirtschaftlichen Entwicklung des Kantons.
-Artikel 55
+<sup>2</sup> Bei den Gerichten erstreckt sich die Öffentlichkeit nicht auf die Urteilsberatung.
 
-Regalrechte
-a) Begriff
+###### Artikel 80 Beschlussfähigkeit
 
-Die Regalien vermitteln die ausschliessliche Befugnis zur Betätigung und
-wirtschaftlichen Nutzung.
-Artikel 56
+<sup>1</sup> Eine Behörde ist beschlussfähig, wenn mehr als die Hälfte, mindestens aber drei Mitglieder anwesend sind.
 
-b) Salz-, Jagd- und Fischereiregal
+<sup>2</sup> Vorbehalten bleiben die Bestimmungen des Gerichtsorganisationsgesetzes und die Fälle des gesetzlichen Ausstandes. \*
 
-Dem Kanton stehen das Salzregal, das Jagdregal und das Fischereiregal
-zu.
+###### Artikel 81 Beschlussfassung
 
-Fassung gemäss VA vom 2. Dezember 2001, in Kraft gesetzt auf den 1. September
-2003 (AB vom 26. Oktober 2001).
-18
+<sup>1</sup> Sofern die Gesetzgebung nichts anderes bestimmt, bedürfen Beschlüsse zu ihrer Gültigkeit der absoluten Mehrheit der Stimmenden.
 
-13
+<sup>2</sup> Die Präsidenten stimmen nicht, ausser bei Wahlen. Sie geben den Stichentscheid. Bei Wahlen entscheidet das Los.
 
-1.1101
-Artikel 57
+###### Artikel 82 \* Vereidigung
 
-c) Bergregal
+<sup>1</sup> Behörden und Angestellte des Kantons sind in der Regel zu vereidigen.
 
-1 Das Bergregal steht grundsätzlich dem Kanton zu.
-2 Vorbehalten bleiben das Recht der Korporationen, Strahlerrechte zu
+###### Artikel 83 \* Amtsdauer
 
-erteilen sowie auf ihrem Allmendgebiet Konzessionen zu verleihen zur
-Ausbeutung von Erzgruben und zur Ausbeutung von Gesteinen im Tagbau
-(Steinbrüche).
-3 Die Gesetzgebungshoheit über das Bergregal verbleibt dem Kanton.
+<sup>1</sup> Die Amtsdauer für kantonale Behörden beträgt vier Jahre, jene für den Landammann und den Landesstatthalter zwei Jahre. Für Angestellte des Kantons, die vom Volk gewählt werden, gilt ebenfalls die vierjährige Amtsdauer, soweit der Landrat nicht abweichende Bestimmungen dazu erlässt.
 
-7. Abschnitt:
+<sup>2</sup> Für Behörden und Angestellte der Gemeinden gilt die zweijährige Amtsdauer, wenn die Gemeindeordnung nichts anderes bestimmt. Diese kann für bestimmte Angestelltengruppen insbesondere auf die periodische Wiederwahl verzichten. \*
 
-Finanzordnung
+<sup>3</sup> Disziplinarmassnahmen bleiben vorbehalten.
 
-Artikel 58
+###### Artikel 84 Amtsantritt
 
-Finanzhaushalt
+<sup>1</sup> Die Mitglieder des Landrates, des Regierungsrates und der Gerichte treten ihr Amt am 1. Juni an, die Ständeräte mit Beginn der auf die Wahl folgenden Sitzung der Bundesversammlung.
 
-1 Der Finanzhaushalt des Kantons und der Gemeinden ist nach den Grund-
+<sup>2</sup> Die Gemeindebehörden treten ihr Amt am 1. Januar an, wenn die Gemeindeordnung nichts anderes bestimmt. \*
 
-sätzen der Gesetzmässigkeit, der Sparsamkeit und der Wirtschaftlichkeit zu
-führen. Er soll auf die Dauer ausgeglichen sein.
-2 Der Kanton und die Gemeinden erstellen Finanzplanungen und gewähr-
+<sup>3</sup> Wahlen für den Rest der Amtsdauer werden sofort wirksam.
 
-leisten die Finanzkontrolle.
+<sup>4</sup> Die Wahlen sind so anzusetzen, dass der rechtzeitige Amtsantritt gewährleistet ist.
 
-3 Die Finanzplanungen sind mit den Aufgabenplanungen abzustimmen.
+###### Artikel 85 Amtszwang
 
-Artikel 59
+<sup>1</sup> Die Gesetzgebung regelt den Amtszwang.
 
-Mittelbeschaffung
+###### Artikel 86 Information der Öffentlichkeit
 
-1 Der Kanton und die Gemeinden beschaffen sich die notwendigen Mittel
+<sup>1</sup> Die Behörden unterrichten die Öffentlichkeit über wichtige Probleme, Vorhaben und Beschlüsse, sofern nicht entgegenstehende Interessen überwiegen.
 
-durch:
-a) die Erhebung von Steuern, Gebühren und Beiträgen;
-b) die Erträgnisse des Vermögens und der Regalrechte;
-c) Beiträge und Anteile an Einnahmen des Bundes und anderer öffentlichrechtlicher Körperschaften, Unternehmungen und Einrichtungen;
-d) allfällige weitere Erträgnisse;
-e) Aufnahme von Anleihen und Darlehen.
-2 Gemeindeverbände erheben keine Steuern.
-3 Das kantonale Recht bestimmt den Gegenstand der Steuer, den Kreis der
+## 7.2 Der Kanton
 
-Steuerpflichtigen und die Bemessungsgrundlagen. Im Rahmen der Gesetzgebung bestimmen die Gemeinden ihren Steuerfuss.
-Artikel 60
+### 7.2.1 Der Landrat
 
-Grundsätze der Steuererhebung
+###### Artikel 87 Stellung und Zusammensetzung
 
-1 Die Steuern sind nach den Grundsätzen der Solidarität und der Leistungs-
+<sup>1</sup> Der Landrat ist die stellvertretend gesetzgebende Behörde des Kantons. Er übt die Oberaufsicht über alle Behörden aus, die kantonale Aufgaben wahrnehmen.
 
-fähigkeit der Steuerpflichtigen auszurichten.
+<sup>2</sup> Der Landrat besteht aus 64 Mitgliedern.
 
-14
+###### Artikel 88 Wahl
 
-1.1101
-2 Sie sind so zu bemessen, dass die gesamte Belastung der Steuer-
+<sup>1</sup> Jede Einwohnergemeinde wählt so viele Landräte, als ihr zustehen. Für Gemeinden, denen fünf oder mehr Landräte zustehen, gilt das System der Verhältniswahl, für die übrigen das System der Mehrheitswahl. Das Nähere regelt das Gesetz. \*
 
-pflichtigen mit Abgaben nach sozialen Grundsätzen tragbar ist, die Leistungsfähigkeit der Wirtschaft nicht überfordert, der Wille zur Einkommensund Vermögenserzielung nicht geschwächt und die Selbstvorsorge gefördert werden.
-3 Steuerhinterziehungen und Widerstände gegen die Steuererhebung sind
+<sup>2</sup> Die 64 Sitze verteilen sich auf die Einwohnergemeinden nach ihrer schweizerischen Wohnbevölkerung gemäss jeweils neuester eidgenössischer Volkszählung. Es gelten folgende Regeln:
 
-mit wirksamen Sanktionen zu verfolgen.
-Artikel 61
+- a) Die schweizerische Bevölkerungszahl des Kantons wird durch 64 geteilt. Gemeinden, deren schweizerische Bevölkerungszahl die so ermittelte, auf die nächste ganze Zahl aufgerundete Ziffer nicht überschreitet, erhalten einen Sitz zugeteilt und scheiden für die weitere Zuteilung aus
+- b) Die restlichen Landratssitze werden auf die verbleibenden Gemeinden verteilt, indem die schweizerische Bevölkerungszahl dieser Gemeinden durch die Zahl der verbleibenden Landratssitze geteilt wird. Jede dieser Gemeinden erhält soviel Sitze, als die sich ergebende Ziffer in ihrer Bevölkerungszahl aufgeht
+- c) Die übrigbleibenden Sitze fallen der Reihe nach an die Gemeinden mit den grössten Restzahlen
 
-Finanzausgleich
+<sup>3</sup> Übergangsbestimmung zu Artikel 88 Absatz 1: Das Gesetz ist dem Volk innert zwei Jahren seit der Annahme dieser Verfassungsänderung zur Abstimmung vorzulegen. Bis zum Inkrafttreten dieses Gesetzes wird der Landrat nach dem System der Mehrheitswahl gewählt. \*
 
-Der Kanton stellt den Finanzausgleich zwischen den Einwohnergemeinden
-sicher. Diese können verpflichtet werden, Finanzausgleichsbeiträge zu
-leisten.
-6. Kapitel:
+###### Artikel 89 Verfahrensordnung
 
-GLIEDERUNG DES STAATES
+<sup>1</sup> Der Landrat konstituiert sich selbst und wählt jährlich seinen Präsidenten und den Vizepräsidenten.
 
-1. Abschnitt:
+<sup>2</sup> Er erlässt eine Geschäftsordnung, die nicht dem Volksreferendum unterliegt.
 
-Kanton
+<sup>3</sup> Der Regierungsrat nimmt an den Sitzungen des Landrates mit beratender Stimme teil.
 
-Artikel 62
+###### Artikel 90 Zuständigkeiten: Gesetzgebung
 
-Gebiet
+<sup>1</sup> Der Landrat unterbreitet dem Volk in Form des Gesetzes alle wichtigen Bestimmungen, insbesondere diejenigen, welche die Rechte und Pflichten aller oder der meisten Bürger festlegen.
 
-1 Zum Kanton Uri gehört das Gebiet, das ihm durch die historischen
+<sup>2</sup> Für andere Vorschriften erlässt der Landrat Verordnungen, soweit die Gesetzgebung in der Sache nicht einer anderen Behörde zusteht.
 
-Grenzen zugeschieden und durch die Schweizerische Eidgenossenschaft
-gewährleistet ist.
-2 Grenzbereinigungen sind vom Landrat zu genehmigen.
+<sup>3</sup> Der Regierungsrat erlässt zeitlich befristete Noterlasse; diese sind sobald als möglich dem Landrat zu unterbreiten, der über ihre weitere Geltung und Befristung entscheidet. \*
 
-Artikel 63
+###### Artikel 91 Zuständigkeiten: Finanzbeschlüsse
 
-Hauptort
+<sup>1</sup> Der Landrat:
 
-1 Hauptort des Kantons Uri ist Altdorf.
-2 Der Landrat, der Regierungsrat und die obersten kantonalen Gerichte
+- a) beschliesst unter Vorbehalt der Zuständigkeit des Volkes über neue Ausgaben
+- b) beschliesst den jährlichen Voranschlag
+- c) nimmt die Staatsrechnung, die Rechnung der Urner Kantonalbank und jene des Kantonsspitals ab
 
-haben ihren Sitz in Altdorf.
-2. Abschnitt:
+###### Artikel 92 Zuständigkeiten: Wahlen
 
-Gemeinden
+<sup>1</sup> Der Landrat wählt:
 
-Artikel 64
+- a) die Vorsteher und Stellvertreter der regierungsrätlichen Direktionen, auf Vorschlag des Regierungsrates
+- b) den Erziehungsrat, ausser dem Präsidenten
+- c) \* …
+- d) den Kommandanten des Urner Bataillons nach den Bundesvorschriften
+- e) \* die Angestellten des Kantons, soweit deren Wahl nicht dem Regierungsrat vorbehalten ist
+- f) \* den Bankrat
 
-Gemeindearten
+###### Artikel 93 Zuständigkeiten: weitere Zuständigkeiten
 
-1 Im Rahmen der Verfassung sind folgende Gemeindearten anerkannt:
+<sup>1</sup> Der Landrat:
 
-a) die Einwohnergemeinde, die alle in einer Gemeinde ansässigen
-Personen umfasst;
-b) die Kirchgemeinde, die alle in einer Gemeinde ansässigen Angehörigen
-einer Landeskirche umfasst;
+- a) genehmigt rechtsetzende Konkordate
+- b) genehmigt die Rechenschaftsberichte des Regierungsrates und des Obergerichtes
+- c) übt die den Kantonen in der Bundesverfassung eingeräumten bundesstaatlichen Mitwirkungsrechte aus (Art. 86, 89, 89<sup>bis</sup> und 93 Bundesverfassung, SR 101)
+- d) \* …
+- e) übt das Begnadigungsrecht aus
+- f) entscheidet Kompetenzkonflikte, soweit dafür nicht das Obergericht zuständig ist
+- g) nimmt von regierungsrätlichen Planungen Kenntnis
+- h) bewilligt Anleihen
+- i) erfüllt weitere Aufgaben, die ihm die Gesetzgebung überträgt
 
-15
+### 7.2.2 Der Regierungsrat und die Verwaltung
 
-1.1101
-c) die Ortsbürgergemeinde, die alle in einer Gemeinde ansässigen Ortsbürger umfasst;
-d) die Korporationsbürgergemeinde (Allmendbürgergemeinde), die alle in
-einer Gemeinde ansässigen Korporationsbürger umfasst.
-2 Die Landeskirchen und die Korporationen können das Hoheitsgebiet ihrer
+###### Artikel 94 Regierungsrat: Stellung und Zusammensetzung
 
-Gemeinden abweichend vom Gebiet der Einwohnergemeinden festlegen.
-Artikel 65
+<sup>1</sup> Der Regierungsrat ist die leitende und die oberste vollziehende Behörde des Kantons.
 
-Rechtsnatur
+<sup>2</sup> Er besteht aus dem Landammann, dem Landesstatthalter und fünf Mitgliedern.
 
-Die Gemeinden sind selbständige Körperschaften des öffentlichen Rechts.
-Artikel 66
+###### Artikel 95 Regierungsrat: Wahl
 
-Gebietsveränderungen und Grenzbereinigungen 19
+<sup>1</sup> Der Regierungsrat wird vom Volk nach dem System der Mehrheitswahl bestellt.
 
-1 Gebietsveränderungen und Grenzbereinigungen richten sich nach dem
+<sup>2</sup> Bei der Wahl ist auf die verschiedenen Landesteile billige Rücksicht zu nehmen. Aus einer Gemeinde dürfen höchstens drei Mitglieder gewählt werden.
 
-Gemeindegesetz20.
+###### Artikel 96 Regierungsrat: Organisation
 
-2 Für die Kirchgemeinden gilt das Organisationsstatut der Landeskirche, für
+<sup>1</sup> Der Regierungsrat erfüllt seine Aufgaben als Kollegialbehörde.
 
-die Korporationsbürgergemeinden das Recht der Korporationen.
-Artikel 6721
+<sup>2</sup> Zur Vorbereitung der Regierungsaufgaben und für den Vollzug der Gesetzgebung des Bundes und des Kantons werden Direktionen geschaffen, die im Rahmen ihrer Zuständigkeit selbständig entscheiden.
 
-Einwohnergemeinden
+###### Artikel 97 Regierungstätigkeiten
 
-1 Der Kanton Uri gliedert sich in Einwohnergemeinden, deren Bestand im
+<sup>1</sup> Der Regierungsrat bestimmt die wichtigen Ziele und Mittel des staatlichen Handelns. Er plant und koordiniert die staatlichen Tätigkeiten.
 
-Rahmen der Verfassung und der Gesetzgebung gewährleistet ist.
+<sup>2</sup> Der Regierungsrat hat im Weitern:
 
-2 Einwohnergemeinden können sich zusammenschliessen. Das Nähere
+- a) den Kanton nach innen und aussen zu vertreten
+- b) die öffentliche Ruhe, Ordnung und Sicherheit zu wahren
+- c) die Beziehungen mit den Behörden des Bundes und anderer Kantone zu pflegen
+- d) im Rahmen seiner Zuständigkeit rechtsgeschäftliche und vollziehende Konkordate abzuschliessen
+- e) Wahlen zu treffen, soweit diese Befugnisse nicht andern Organen übertragen sind
+- f) \* im Rahmen der Gesetzgebung das Kantonsbürgerrecht zu erteilen
+- g) dem Landrat regelmässig den Voranschlag, die Staatsrechnung und den Rechenschaftsbericht über die Regierungs- und Verwaltungstätigkeit vorzulegen
+- h) alle Staatsgeschäfte zu erledigen und alle Verfügungen zu treffen, die zu den Aufgaben einer Regierung gehören und nicht ausdrücklich einer anderen Behörde zugewiesen sind
 
-regelt das Gesetz.
-Artikel 68
+###### Artikel 98 Vorbereitung der Rechtsetzung
 
-Kirchgemeinde
+<sup>1</sup> Der Regierungsrat legt dem Landrat Entwürfe zu Verfassungsänderungen, Gesetzen und Verordnungen vor.
 
-Im Rahmen der Verfassung begründen und organisieren sich die Kirchgemeinden nach dem Organisationsstatut der betreffenden Landeskirche.
-Artikel 69
+###### Artikel 99 Leitung der Verwaltung
 
-Ortsbürgergemeinde
+<sup>1</sup> Der Regierungsrat ist die oberste Verwaltungsbehörde. Er steht der kantonalen Verwaltung vor und beaufsichtigt die anderen Träger von öffentlichen Aufgaben.
 
-1 Die Einwohnergemeinden können Ortsbürgergemeinden ausscheiden.
+<sup>2</sup> Der Regierungsrat sorgt für die rechtmässige und wirksame Tätigkeit der Verwaltung.
 
-Fassung gemäss VA vom 21. Mai 2017, in Kraft gesetzt auf den 1. Juni 2017 (AB vom
-7. Oktober 2016); von der Bundesversammlung gewährleistet am 6. Juni 2018.
-20
-Fassung gemäss VA vom 21. Mai 2017, in Kraft gesetzt auf den 1. Juni 2017 (AB vom
-7. Oktober 2016); von der Bundesversammlung gewährleistet am 6. Juni 2018.
-21
-Fassung gemäss VA vom 22. September 2013, in Kraft gesetzt auf den 23. September 2013 (AB vom 3. Mai 2013); von der Bundesversammlung gewährleistet am 11. März
-2015.
-19
+<sup>3</sup> Er entscheidet nach Massgabe der Gesetzgebung über Verwaltungsbeschwerden.
 
-16
+###### Artikel 100 Der Erziehungsrat
 
-1.1101
-2 Die Ausscheidungsdekrete, die vom Regierungsrat zu genehmigen sind,
+<sup>1</sup> Der Erziehungsrat übt im Rahmen der Gesetzgebung die unmittelbare Aufsicht über das gesamte Schul- und Erziehungswesen aus.
 
-müssen die Grundzüge der Organisation und die Aufgaben der Ortsbürgergemeinde umschreiben.
-Übergangsbestimmung
-Die bisherigen Ausscheidungsdekrete werden als solche nach Absatz 2 anerkannt.
-Sie sind innert fünf Jahren seit dem Inkrafttreten der Kantonsverfassung anzupassen.
-Nach Ablauf dieser Frist kann der Regierungsrat die Ausscheidungsdekrete ersatzweise anpassen.
-3 Wird eine Einwohnergemeinde aufgehoben oder schliesst sie sich mit
+<sup>2</sup> Der Erziehungsrat besteht aus dem Präsidenten, dem Vizepräsidenten und fünf bis sieben Mitgliedern. Der Erziehungsdirektor amtet als Präsident.
 
-einer anderen zusammen, gilt das auch für die Ortsbürgergemeinde. 22
-Artikel 70
+###### Artikel 101 Kantonale Verwaltung
 
-Korporationsbürgergemeinde
+<sup>1</sup> Die kantonale Verwaltung wird in Direktionen gegliedert. Diese werden durch die Mitglieder des Regierungsrates geleitet.
 
-Die Korporationsbürgergemeinden begründen und organisieren sich nach
-dem Recht der Korporationen.
-Artikel 7123
+<sup>2</sup> Verwaltungsaufgaben des Kantons können selbständigen Anstalten, Gemeinden, Zweckverbänden, interkantonalen Organisationen oder gemischtwirtschaftlichen Unternehmungen übertragen werden.
 
-Zweckverbände
+<sup>3</sup> Ausnahmsweise können privatrechtliche Organisationen mit der Erfüllung öffentlicher Aufgaben betraut werden, sofern die Mitwirkungsrechte und der Rechtsschutz der Bürger sowie die Aufsicht durch den Regierungsrat sichergestellt sind.
 
-Das Gemeindegesetz und die besondere Gesetzgebung regeln die Zweckverbände.
-Übergangsbestimmung
-Bestehende Zweckverbände gelten als genehmigt und anerkannt.
+### 7.2.3 Die richterlichen Behörden
 
-3. Abschnitt:
+###### Artikel 102 \* Grundsatz
 
-Korporationen
+<sup>1</sup> Die richterlichen Behörden sind unabhängig und dem Gesetz und Recht verpflichtet.
 
-Artikel 72
+<sup>2</sup> Sie unterstehen der Oberaufsicht des Landrates. Das Obergericht erstattet dem Landrat regelmässig einen Rechenschaftsbericht über die Rechtspflege im Kanton Uri.
 
-Rechtsnatur
+<sup>3</sup> Die Verwaltungsbehörden erfüllen Aufgaben der Rechtsprechung, soweit die Gesetzgebung ihnen solche überträgt.
 
-1 Die Korporationen Uri und Ursern sind selbständige Körperschaften des
+###### Artikel 103 \* Organisation, Aufgaben und Verfahren
 
-öffentlichen Rechts.
+<sup>1</sup> Das Gesetz regelt die Organisation und die Zusammensetzung der richterlichen Behörden. Es kann für einzelne Gerichte Abteilungen und Kommissionen vorsehen.
 
-2 Die Korporationen können Korporationsbürgergemeinden schaffen. Solche
+<sup>2</sup> Soweit die Gesetzgebung nichts anderes vorsieht, sind die Zuständigkeiten und Verfahren in einer Verordnung zu regeln. \*
 
-Beschlüsse sind dem Regierungsrat mitzuteilen.
+###### Artikel 104 \* Zivilgerichtsbarkeit
 
-Übergangsbestimmung
-Die bestehenden Korporationsbürgergemeinden werden anerkannt. Die entsprechenden Ausscheidungsdekrete sind innert fünf Jahren seit dem Inkrafttreten der Verfassung anzupassen.
+<sup>1</sup> Die Zivilgerichtsbarkeit wird ausgeübt durch:
 
-Fassung gemäss VA vom 22. September 2013, in Kraft gesetzt auf den 23. September 2013 (AB vom 3. Mai 2013); von der Bundesversammlung gewährleistet am 11. März
-2015.
-23
-Fassung gemäss VA vom 21. Mai 2017, in Kraft gesetzt auf den 1. Juni 2017 (AB vom
-7. Oktober 2016); von der Bundesversammlung gewährleistet am 6. Juni 2018.
-22
+- a) die Schlichtungsbehörde
+- b) \* die Landgerichtspräsidien
+- c) \* das Landgericht
+- d) das Obergericht
 
-17
+<sup>2</sup> Das Gesetz kann bestimmte Zivilstreitigkeiten besonderen Organen zuweisen.
 
-1.1101
-Artikel 73
+###### Artikel 105 \* Strafgerichtsbarkeit
 
-Korporationsvermögen
+<sup>1</sup> Die Strafgerichtsbarkeit wird ausgeübt durch: \*
 
-Das Korporationsvermögen bleibt gewährleistet.
-Artikel 74
+- a) die Staatsanwaltschaft im Strafbefehlsverfahren
+- b) \* Landgerichtspräsidium
+- c) \* …
+- d) \* das Landgericht
+- e) das Obergericht
 
-Zusammenarbeit
+<sup>2</sup> Organe der Jugendstrafrechtspflege sind:
 
-Die Korporationen unterstützen den Kanton und die Gemeinden in deren
-Aufgabenerfüllung und helfen mit, die Staatsziele zu erreichen.
-7. Kapitel:
+- a) der Jugendanwalt
+- b) das Jugendgericht
+- c) die Jugendgerichtskommission des Obergerichts
 
-ORGANISATION UND ZUSTÄNDIGKEITEN DES
-STAATES
+<sup>3</sup> Die Gesetzgebung kann kantonale und gemeindliche Behörden und Verwaltungsstellen ermächtigen, geringfügige Bussen auszufällen. Der Weiterzug an ein Gericht bleibt gewährleistet.
 
-1. Abschnitt:
+###### Artikel 105a \* Verwaltungsgerichtsbarkeit
 
-Grundsätze
+<sup>1</sup> Die Verwaltungsgerichtsbarkeit wird ausgeübt durch:
 
-Artikel 75
+- a) das Obergericht
+- b) weitere Behörden und Organe, denen die Gesetzgebung Aufgaben der Verwaltungsrechtsprechung überträgt
 
-Gewaltenteilung
+## 7.3 Die Gemeinden
 
-Rechtsetzende, vollziehende und rechtsprechende Gewalten sind getrennt.
-Artikel 76
+### 7.3.1 Allgemeine Bestimmungen
 
-Unvereinbarkeiten
+###### Artikel 106 Selbständigkeit
 
-1 Niemand darf gleichzeitig Mitglied des Landrates und des Regierungsrates
+<sup>1</sup> Im Rahmen der Verfassung und der Gesetzgebung sind die Gemeinden befugt, sich selbst zu organisieren, ihre Behörden und Angestellten zu wählen, ihre Aufgaben nach eigenem Ermessen zu erfüllen und ihre öffentlichen Sachen selbständig zu verwalten. \*
 
-sein. Landräte und Regierungsräte dürfen keinem Gericht angehören. Kein
-Richter darf gleichzeitig Mitglied zweier ordentlicher Gerichte sein.
-2 Den Mitgliedern des Regierungsrates ist es untersagt:
+<sup>2</sup> Der Regierungsrat übt die Aufsicht über die Gemeinden aus.
 
-a) Mitglied einer Gemeindebehörde zu sein;
-b) dem Engeren Rat einer Korporation anzugehören;
-c) vollamtlicher Angestellter des Kantons oder einer Gemeinde zu sein; 24
-d) als Rechtsanwalt vor einem urnerischen Gericht aufzutreten.
-3 Vollamtlichen Angestellten des Kantons ist es untersagt, dem Landrat als
+###### Artikel 107 Aufgaben
 
-Mitglied anzugehören.25
+<sup>1</sup> Die Aufgaben der Einwohnergemeinden richten sich nach dem Gemeindegesetz. \*
 
-Fassung gemäss VA vom 21. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001 (AB
-vom 14. April 2000).
-25
-Fassung gemäss VA vom 21. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001 (AB
-vom 14. April 2000).
-24
+<sup>2</sup> Die Kirchgemeinden erfüllen die kirchlichen Aufgaben einer Gemeinde, wie sie sich aus der Verfassung und dem Organisationsstatut ergeben.
 
-18
+<sup>3</sup> Die Ortsbürgergemeinden erfüllen die Aufgaben, die ihnen im Ausscheidungsdekret übertragen sind.
 
-1.1101
-Artikel 77
+<sup>4</sup> Die Aufgaben der Korporationsbürgergemeinden richten sich nach dem Recht der Korporationen.
 
-Verwandtenausschluss
+<sup>5</sup> Im Rahmen der Verfassung können die verschiedenen Gemeinden vertragliche Vereinbarungen über die Aufgabenteilung treffen. Solche Verträge bedürfen der Genehmigung des Regierungsrats, sofern es sich nicht um gleichartige Gemeinden handelt. \*
 
-1 Es dürfen nicht der gleichen Kantons- oder Gemeindebehörde ange-
+###### Artikel 108 Organisation
 
-hören26
-a) Ehegatten, eingetragene Partnerinnen oder Partner und Personen, die
-zusammen in dauernder Lebensgemeinschaft leben;;
-b) Verwandte im ersten und zweiten Grad;;
-c) Ehegatten von Verwandten im ersten und zweiten Grad, eingetragene
-Partnerinnen und Partner von Verwandten im ersten und zweiten Grad
-sowie Personen, die mit Verwandten im ersten und zweiten Grad in
-dauernder Lebensgemeinschaft leben..
-2 Die Bestimmung gilt nicht für den Landrat.
+<sup>1</sup> Oberstes Organ der Gemeinde sind die Stimmberechtigten. \*
 
-Artikel 7827
+<sup>2</sup> Jede Einwohnergemeinde hat einen Gemeinderat, jede Kirchgemeinde einen Kirchenrat und jede Ortsbürgergemeinde einen Ortsbürgerrat zu wählen. Für besondere Aufgaben können weitere Behörden, insbesondere ein Schulrat und ein Sozialrat, gewählt werden. \*
 
-Ausstand
+<sup>3</sup> Die Organisation der Korporationsbürgergemeinden richtet sich nach dem Recht der Korporationen.
 
-Mitglieder von Behörden und Angestellte haben sich bei Geschäften, die sie
-unmittelbar betreffen, in den Ausstand zu begeben.
-Artikel 79
+###### Artikel 109 Zuständigkeit
 
-Öffentlichkeit
+<sup>1</sup> Soweit weder die Verfassung noch die Gesetzgebung etwas anderes bestimmt, ist der Gemeinderat beziehungsweise der Kirchenrat oder der Ortsbürgerrat zuständig, für die Gemeinde zu handeln.
 
-1 Die Verhandlungen des Landrates und der Gerichte sind öffentlich. Die
+###### Artikel 109a \* Ausführungsrecht
 
-Gesetzgebung bezeichnet die im öffentlichen und privaten Interesse gebotenen Ausnahmen.
-2 Bei den Gerichten erstreckt sich die Öffentlichkeit nicht auf die Urteilsbera-
+<sup>1</sup> Das Nähere bestimmt das Gemeindegesetz.
 
-tung.
+### 7.3.2 Die Einwohnergemeinde
 
-Artikel 80
+###### Artikel 110 Zuständigkeit der Stimmberechtigten
 
-Beschlussfähigkeit
+<sup>1</sup> Die Stimmberechtigten sind zuständig: \*
 
-1 Eine Behörde ist beschlussfähig, wenn mehr als die Hälfte, mindestens
+- a) Rechtsvorschriften zu beschliessen
+- b) den Voranschlag und die Rechnung der Gemeinde zu verabschieden
+- c) die Abgaben der Gemeinde festzulegen
+- d) \* …
+- e) \* die Landräte, den Gemeinderat, den Schulrat und den Sozialrat und, sofern keine Kirchgemeinde besteht, den Ortspfarrer zu wählen
+- f) Ausscheidungsdekrete zu beschliessen
+- g) Verträge über die Aufgabenteilung und die Vermögensausscheidung nach Artikel 107 zu beschliessen
 
-aber drei Mitglieder anwesend sind.
+<sup>2</sup> Die Befugnisse nach Absatz 1 sind nicht übertragbar, soweit die besondere Gesetzgebung nichts anderes bestimmt.
 
-2 Vorbehalten bleiben die Bestimmungen des Gerichtsorganisationsge-
+###### Artikel 111 \* Gemeinderat
 
-setzes und die Fälle des gesetzlichen Ausstandes.28
+<sup>1</sup> Der Gemeinderat besteht aus dem Präsidium und mindestens vier weiteren Mitgliedern. Die Gemeindeordnung bestimmt die Zahl der Mitglieder.
 
-Fassung gemäss VA vom 26. November 2006, in Kraft gesetzt auf den 1. Januar 2007
-(AB vom 20. Oktober 2007).
-27
-Fassung gemäss VA vom 21. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001 (AB
-vom 14. April 2000).
-28
-Fassung gemäss VA vom 17. Mai 1992, in Kraft gesetzt auf den 1. Juni 1995 (AB vom
-16. April 1992).
-26
+<sup>2</sup> Das Nähere regeln das Gemeindegesetz und die besondere Gesetzgebung.
 
-19
+###### Artikel 112 \* Schulrat
 
-1.1101
-Artikel 81
+<sup>1</sup> Sofern die Gemeinde einen Schulrat einsetzt, besteht er aus dem Präsidium und mindestens vier weiteren Mitgliedern. Die Gemeindeordnung bestimmt die Zahl der Mitglieder.
 
-Beschlussfassung
+<sup>2</sup> Das Nähere regeln das Gemeindegesetz und die besondere Gesetzgebung.
 
-1 Sofern die Gesetzgebung nichts anderes bestimmt, bedürfen Beschlüsse
+###### Artikel 113 \* Sozialrat
 
-zu ihrer Gültigkeit der absoluten Mehrheit der Stimmenden.
+<sup>1</sup> Sofern die Gemeinde einen Sozialrat einsetzt, besteht er aus dem Präsidium und mindestens vier weiteren Mitgliedern. Die Gemeindeordnung bestimmt die Zahl der Mitglieder.
 
-2 Die Präsidenten stimmen nicht, ausser bei Wahlen. Sie geben den
+<sup>2</sup> Das Nähere regeln das Gemeindegesetz und die besondere Gesetzgebung.
 
-Stichentscheid. Bei Wahlen entscheidet das Los.
-Artikel 8229
+### 7.3.3 Die Kirchgemeinde
 
-Vereidigung
+###### Artikel 114 \* Zuständigkeit der Stimmberechtigten
 
-Behörden und Angestellte des Kantons sind in der Regel zu vereidigen.
-Artikel 8330
+<sup>1</sup> Die Stimmberechtigten haben die gleichen Befugnisse wie jene der Einwohnergemeinde, jedoch beschränkt auf kirchliche Angelegenheiten.
 
-Amtsdauer
+<sup>2</sup> Sie wählen den Kirchenrat und den Ortspfarrer.
 
-1 Die Amtsdauer für kantonale Behörden beträgt vier Jahre, jene für den
+###### Artikel 115 Kirchenrat
 
-Landammann und den Landesstatthalter zwei Jahre. Für Angestellte des
-Kantons, die vom Volk gewählt werden, gilt ebenfalls die vierjährige Amtsdauer, soweit der Landrat nicht abweichende Bestimmungen dazu erlässt.
-2 Für Behörden und Angestellte der Gemeinden gilt die zweijährige Amts-
+<sup>1</sup> Der Kirchenrat besteht aus dem Präsidenten, dem Vizepräsidenten, dem Verwalter und mindestens zwei Mitgliedern.
 
-dauer, wenn die Gemeindeordnung31 nichts anderes bestimmt. Diese kann
-für bestimmte Angestelltengruppen insbesondere auf die periodische
-Wiederwahl verzichten.
-3 Disziplinarmassnahmen bleiben vorbehalten.
+<sup>2</sup> Er erfüllt die ihm durch das Organisationsstatut zugewiesenen Aufgaben.
 
-Artikel 84
+### 7.3.4 Die Ortsbürgergemeinde
 
-Amtsantritt
+###### Artikel 116 \* Zuständigkeiten der Stimmberechtigten
 
-1 Die Mitglieder des Landrates, des Regierungsrates und der Gerichte treten
+<sup>1</sup> Die Stimmberechtigten haben die gleichen Befugnisse wie jene der Einwohnergemeinde, jedoch beschränkt auf die Angelegenheiten der Ortsbürgergemeinde.
 
-ihr Amt am 1. Juni an, die Ständeräte mit Beginn der auf die Wahl folgenden
-Sitzung der Bundesversammlung.
+<sup>2</sup> Sie wählen den Ortsbürgerrat.
 
-2 Die Gemeindebehörden treten ihr Amt am 1. Januar an, wenn die Gemein-
+###### Artikel 117 Ortsbürgerrat
 
-deordnung32 nichts anderes bestimmt.
+<sup>1</sup> Der Ortsbürgerrat besteht aus dem Präsidenten, dem Vizepräsidenten, dem Verwalter und zwei bis vier Mitgliedern.
 
-3 Wahlen für den Rest der Amtsdauer werden sofort wirksam.
-4 Die Wahlen sind so anzusetzen, dass der rechtzeitige Amtsantritt gewähr-
+<sup>2</sup> Er erfüllt die ihm durch das Ausscheidungsdekret zugewiesenen Aufgaben.
 
-leistet ist.
+## 7.4 Die Korporationen
 
-Fassung gemäss VA vom 21. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001 (AB
-vom 14. April 2000).
-30
-Fassung gemäss VA vom 21. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001 (AB
-vom 14. April 2000).
-31
-Ersatz des Begriffs «Gemeindesatzung» durch «Gemeindeordnung» gemäss VA vom
-21. Mai 2017, in Kraft gesetzt auf den 1. Juni 2017 (AB vom 7. Oktober 2016).
-32
-Ersatz des Begriffs «Gemeindesatzung» durch «Gemeindeordnung» gemäss VA vom
-21. Mai 2017, in Kraft gesetzt auf den 1. Juni 2017 (AB vom 7. Oktober 2016).
-29
+###### Artikel 118 Selbständigkeit
 
-20
+<sup>1</sup> Die Korporationen organisieren und verwalten sich nach demokratischen Grundsätzen selbst.
 
-1.1101
-Artikel 85
+<sup>2</sup> Das Handeln der Korporationen untersteht der Rechtskontrolle des Kantons.
 
-Amtszwang
+# 8 Verfassungsrevision
 
-Die Gesetzgebung regelt den Amtszwang.
-Artikel 86
+###### Artikel 119 Grundsatz
 
-Information der Öffentlichkeit
+<sup>1</sup> Die Verfassung kann jederzeit ganz oder teilweise revidiert werden.
 
-Die Behörden unterrichten die Öffentlichkeit über wichtige Probleme,
-Vorhaben und Beschlüsse, sofern nicht entgegenstehende Interessen überwiegen.
-2. Abschnitt:
+###### Artikel 120 Teilrevision
 
-Der Kanton
+<sup>1</sup> Vorlagen auf Teilrevision der Kantonsverfassung werden vom Landrat oder durch Volksinitiative der obligatorischen Volksabstimmung unterbreitet.
 
-1. Unterabschnitt:
-Artikel 87
+<sup>2</sup> Übergangsbestimmung: Der Regierungsrat kann Volksinitiativen, die zur Zeit des Inkrafttretens dieser Verfassung hängig sind, redaktionell dem Text der neuen Verfassung anpassen.
 
-Der Landrat
+###### Artikel 121 Totalrevision
 
-Stellung und Zusammensetzung
+<sup>1</sup> Der Landrat oder auf Volksinitiative hin das Volk können die Totalrevision der Kantonsverfassung beschliessen.
 
-1 Der Landrat ist die stellvertretend gesetzgebende Behörde des Kantons.
+<sup>2</sup> Die Totalrevision wird von einem Verfassungsrat vorgenommen, der vom Volk nach den Bestimmungen über die Landratswahlen gewählt wird. Mitglieder des Landrates und des Regierungsrates sind wählbar.
 
-Er übt die Oberaufsicht über alle Behörden aus, die kantonale Aufgaben
-wahrnehmen.
-2 Der Landrat besteht aus 64 Mitgliedern.
+<sup>3</sup> Die Vorschriften über die Unvereinbarkeit und die Amtsdauer finden keine Anwendung.
 
-Artikel 88
+# 9 Schluss- und Übergangsbestimmungen
 
-Wahl
+###### Artikel 122 Aufhebung bisherigen Rechts
 
-1 Jede Einwohnergemeinde wählt so viele Landräte, als ihr zustehen. Für
+<sup>1</sup> Die Verfassung des Kantons Uri vom 6. Mai 1888 wird aufgehoben.
 
-Gemeinden, denen fünf oder mehr Landräte zustehen, gilt das System der
-Verhältniswahl, für die übrigen das System der Mehrheitswahl. Das Nähere
-regelt das Gesetz33
-2 Die 64 Sitze verteilen sich auf die Einwohnergemeinden nach ihrer
+###### Artikel 123 Inkrafttreten
 
-schweizerischen Wohnbevölkerung gemäss jeweils neuester eidgenössischer Volkszählung. Es gelten folgende Regeln:
-a) Die schweizerische Bevölkerungszahl des Kantons wird durch 64 geteilt.
-Gemeinden, deren schweizerische Bevölkerungszahl die so ermittelte,
-auf die nächste ganze Zahl aufgerundete Ziffer nicht überschreitet,
-erhalten einen Sitz zugeteilt und scheiden für die weitere Zuteilung aus.
-b) Die restlichen Landratssitze werden auf die verbleibenden Gemeinden
-verteilt, indem die schweizerische Bevölkerungszahl dieser Gemeinden
-durch die Zahl der verbleibenden Landratssitze geteilt wird. Jede dieser
-Gemeinden erhält soviel Sitze, als die sich ergebende Ziffer in ihrer
-Bevölkerungszahl aufgeht.
+<sup>1</sup> Diese Verfassung tritt am 1. Januar 1985 in Kraft. Sie unterliegt der Gewährleistung durch die Bundesversammlung[^1].
 
-Fassung gemäss VA vom 19. Mai 2019, in Kraft gesetzt auf den 1. Oktober 2019 (AB
-vom 22. Februar 2019); von der Bundesversammlung gewährleistet am 13. Mai 2020.
-33
+###### Artikel 124 Weitergeltung bisherigen Rechts
 
-21
+<sup>1</sup> Bestimmungen des bisherigen Rechts, die dieser Verfassung widersprechen, sind aufgehoben.
 
-1.1101
-Übergangsbestimmung zu Artikel 88 Absatz 134
-Das Gesetz ist dem Volk innert zwei Jahren seit der Annahme dieser Verfassungsänderung zur Abstimmung vorzulegen. Bis zum Inkrafttreten dieses Gesetzes wird der
-Landrat nach dem System der Mehrheitswahl gewählt.
+<sup>2</sup> Erlasse, die von einer nach dieser Verfassung nicht mehr zuständigen Behörde geschaffen worden sind, bleiben weiterhin in Kraft. Die Änderung solcher Erlasse richtet sich nach dieser Verfassung.
 
-c) Die übrigbleibenden Sitze fallen der Reihe nach an die Gemeinden mit
-den grössten Restzahlen.
-Artikel 89
+###### Artikel 125 Wahlen
 
-Verfahrensordnung
+<sup>1</sup> Die Mitglieder der Behörden und die Beamten bleiben bis zum Ende der laufenden Amtsdauer, längstens bis zum 31. Dezember 1988, im Amt.
 
-1 Der Landrat konstituiert sich selbst und wählt jährlich seinen Präsidenten
+<sup>2</sup> Bestehende Behörden, die sich nicht mehr auf eine Verfassungsgrundlage stützen können, werden auf das Ende der laufenden Amtsdauer aufgelöst.
 
-und den Vizepräsidenten.
+AB 13.07.1984
 
-2 Er erlässt eine Geschäftsordnung, die nicht dem Volksreferendum unter-
+# Änderungstabelle - Nach Beschluss
 
-liegt.
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 28.10.1984 | 01.01.1985 | Erlass | Erstfassung | AB 13.07.1984 |
+| 05.03.1989 | 05.03.1989 | Artikel 17 Abs. 1 | geändert | AB 23.12.1988 |
+| 24.09.1989 | 24.09.1989 | Artikel 88 Abs. 3 | geändert | AB 21.04.1989 |
+| 17.05.1992 | 01.06.1995 | Artikel 80 Abs. 2 | geändert | AB 16.04.1992 |
+| 17.05.1992 | 01.06.1995 | Artikel 102 | totalrevidiert | AB 16.04.1992 |
+| 17.05.1992 | 01.06.1995 | Artikel 103 | totalrevidiert | AB 16.04.1992 |
+| 17.05.1992 | 01.06.1995 | Artikel 105 | totalrevidiert | AB 16.04.1992 |
+| 17.05.1992 | 01.06.1995 | Artikel 105a | eingefügt | AB 16.04.1992 |
+| 28.11.1993 | 01.01.1994 | Artikel 24 Abs. 1, c) | geändert | AB 29.10.1993 |
+| 28.11.1993 | 01.01.1994 | Artikel 24 Abs. 1, d) | geändert | AB 29.10.1993 |
+| 28.11.1993 | 01.01.1994 | Artikel 25 Abs. 2, c) | geändert | AB 29.10.1993 |
+| 28.11.1993 | 01.01.1994 | Artikel 25 Abs. 2, d) | geändert | AB 29.10.1993 |
+| 28.11.1993 | 01.01.1994 | Artikel 25 Abs. 5 | eingefügt | AB 29.10.1993 |
+| 02.03.1997 | 01.08.1998 | Artikel 37 | totalrevidiert | AB 24.01.1997 |
+| 08.06.1997 | 01.10.1997 | Artikel 25 Abs. 1 | geändert | AB 02.05.1997 |
+| 08.06.1997 | 01.10.1997 | Artikel 28 Abs. 2 | geändert | AB 02.05.1997 |
+| 28.09.1997 | 01.01.1998 | Artikel 108 Abs. 2 | geändert | AB 22.08.1997 |
+| 28.09.1997 | 01.01.1998 | Artikel 110 Abs. 1, e) | geändert | AB 22.08.1997 |
+| 21.05.2000 | 01.01.2001 | Artikel 23 | totalrevidiert | AB 14.04.2000 |
+| 21.05.2000 | 01.01.2001 | Artikel 76 Abs. 2, c) | geändert | AB 14.04.2000 |
+| 21.05.2000 | 01.01.2001 | Artikel 76 Abs. 3 | geändert | AB 14.04.2000 |
+| 21.05.2000 | 01.01.2001 | Artikel 78 | totalrevidiert | AB 14.04.2000 |
+| 21.05.2000 | 01.01.2001 | Artikel 82 | totalrevidiert | AB 14.04.2000 |
+| 21.05.2000 | 01.01.2001 | Artikel 83 | totalrevidiert | AB 14.04.2000 |
+| 21.05.2000 | 01.01.2001 | Artikel 92 Abs. 1, c) | aufgehoben | AB 14.04.2000 |
+| 21.05.2000 | 01.01.2001 | Artikel 92 Abs. 1, e) | geändert | AB 14.04.2000 |
+| 21.05.2000 | 01.01.2001 | Artikel 106 Abs. 1 | geändert | AB 14.04.2000 |
+| 02.12.2001 | 01.09.2003 | Artikel 54 | totalrevidiert | AB 26.10.2001 |
+| 02.12.2001 | 01.09.2003 | Artikel 92 Abs. 1, f) | geändert | AB 26.10.2001 |
+| 26.11.2006 | 01.01.2007 | Artikel 77 Abs. 1 | geändert | AB 20.10.2007 |
+| 26.09.2010 | 01.01.2011 | Artikel 103 Abs. 2 | geändert | AB 16.07.2010 |
+| 26.09.2010 | 01.01.2011 | Artikel 104 | totalrevidiert | AB 16.07.2010 |
+| 26.09.2010 | 01.01.2011 | Artikel 105 Abs. 1 | geändert | AB 16.07.2010 |
+| 28.11.2010 | 01.01.2011 | Artikel 93 Abs. 1, d) | aufgehoben | AB 10.09.2010 |
+| 28.11.2010 | 01.01.2011 | Artikel 97 Abs. 2, f) | geändert | AB 10.09.2010 |
+| 28.11.2010 | 01.01.2011 | Artikel 110 Abs. 1, d) | aufgehoben | AB 10.09.2010 |
+| 23.09.2012 | 01.08.2016 | Artikel 34 | totalrevidiert | AB 13.04.2012 |
+| 22.09.2013 | 23.09.2013 | Artikel 67 | totalrevidiert | AB 03.05.2013 |
+| 22.09.2013 | 22.09.2013 | Artikel 69 Abs. 3 | geändert | AB 03.05.2013 |
+| 21.05.2017 | 01.06.2017 | Artikel 23 Abs. 1 | geändert | AB 07.10.2016 |
+| 21.05.2017 | 01.06.2017 | Artikel 26 | aufgehoben | AB 07.10.2016 |
+| 21.05.2017 | 01.06.2017 | Artikel 30 Abs. 2 | geändert | AB 07.10.2016 |
+| 21.05.2017 | 01.06.2017 | Artikel 30 Abs. 3 | geändert | AB 07.10.2016 |
+| 21.05.2017 | 01.06.2017 | Artikel 66 | Titel geändert | AB 07.10.2016 |
+| 21.05.2017 | 01.06.2017 | Artikel 66 Abs. 1 | geändert | AB 07.10.2016 |
+| 21.05.2017 | 01.06.2017 | Artikel 71 | totalrevidiert | AB 07.10.2016 |
+| 21.05.2017 | 01.06.2017 | Artikel 83 Abs. 2 | geändert | AB 07.10.2016 |
+| 21.05.2017 | 01.06.2017 | Artikel 84 Abs. 2 | geändert | AB 07.10.2016 |
+| 21.05.2017 | 01.06.2017 | Artikel 107 Abs. 1 | geändert | AB 07.10.2016 |
+| 21.05.2017 | 01.06.2017 | Artikel 107 Abs. 5 | geändert | AB 07.10.2016 |
+| 21.05.2017 | 01.06.2017 | Artikel 108 Abs. 1 | geändert | AB 07.10.2016 |
+| 21.05.2017 | 01.06.2017 | Artikel 109a | eingefügt | AB 07.10.2016 |
+| 21.05.2017 | 01.06.2017 | Artikel 110 Abs. 1 | geändert | AB 07.10.2016 |
+| 21.05.2017 | 01.06.2017 | Artikel 111 | totalrevidiert | AB 07.10.2016 |
+| 21.05.2017 | 01.06.2017 | Artikel 112 | totalrevidiert | AB 07.10.2016 |
+| 21.05.2017 | 01.06.2017 | Artikel 113 | totalrevidiert | AB 07.10.2016 |
+| 21.05.2017 | 01.06.2017 | Artikel 114 | totalrevidiert | AB 07.10.2016 |
+| 21.05.2017 | 01.06.2017 | Artikel 116 | totalrevidiert | AB 07.10.2016 |
+| 25.11.2018 | 01.06.2023 | Artikel 21 Abs. 1, d) | geändert | AB 14.09.2018 |
+| 25.11.2018 | 01.06.2023 | Artikel 21 Abs. 1, e) | geändert | AB 14.09.2018 |
+| 25.11.2018 | 01.06.2023 | Artikel 22 | aufgehoben | AB 14.09.2018 |
+| 25.11.2018 | 01.06.2023 | Artikel 30 Abs. 1 | geändert | AB 14.09.2018 |
+| 25.11.2018 | 01.06.2023 | Artikel 104 Abs. 1, b) | geändert | AB 14.09.2018 |
+| 25.11.2018 | 01.06.2023 | Artikel 104 Abs. 1, c) | geändert | AB 14.09.2018 |
+| 25.11.2018 | 01.06.2023 | Artikel 105 Abs. 1, b) | geändert | AB 14.09.2018 |
+| 25.11.2018 | 01.06.2023 | Artikel 105 Abs. 1, c) | aufgehoben | AB 14.09.2018 |
+| 25.11.2018 | 01.06.2023 | Artikel 105 Abs. 1, d) | geändert | AB 14.09.2018 |
+| 10.02.2019 | 11.02.2019 | Artikel 49 Abs. 2 | eingefügt | AB 23.11.2018 |
+| 19.05.2019 | 01.10.2019 | Artikel 88 Abs. 1 | geändert | AB 22.02.2019 |
+| 29.11.2020 | 15.12.2020 | Artikel 90 Abs. 3 | eingefügt | AB 09.10.2020 |
 
-3 Der Regierungsrat nimmt an den Sitzungen des Landrates mit beratender
+# Änderungstabelle - Nach Artikel
 
-Stimme teil.
-Artikel 90
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 28.10.1984 | 01.01.1985 | Erstfassung | AB 13.07.1984 |
+| Artikel 17 Abs. 1 | 05.03.1989 | 05.03.1989 | geändert | AB 23.12.1988 |
+| Artikel 21 Abs. 1, d) | 25.11.2018 | 01.06.2023 | geändert | AB 14.09.2018 |
+| Artikel 21 Abs. 1, e) | 25.11.2018 | 01.06.2023 | geändert | AB 14.09.2018 |
+| Artikel 22 | 25.11.2018 | 01.06.2023 | aufgehoben | AB 14.09.2018 |
+| Artikel 23 | 21.05.2000 | 01.01.2001 | totalrevidiert | AB 14.04.2000 |
+| Artikel 23 Abs. 1 | 21.05.2017 | 01.06.2017 | geändert | AB 07.10.2016 |
+| Artikel 24 Abs. 1, c) | 28.11.1993 | 01.01.1994 | geändert | AB 29.10.1993 |
+| Artikel 24 Abs. 1, d) | 28.11.1993 | 01.01.1994 | geändert | AB 29.10.1993 |
+| Artikel 25 Abs. 1 | 08.06.1997 | 01.10.1997 | geändert | AB 02.05.1997 |
+| Artikel 25 Abs. 2, c) | 28.11.1993 | 01.01.1994 | geändert | AB 29.10.1993 |
+| Artikel 25 Abs. 2, d) | 28.11.1993 | 01.01.1994 | geändert | AB 29.10.1993 |
+| Artikel 25 Abs. 5 | 28.11.1993 | 01.01.1994 | eingefügt | AB 29.10.1993 |
+| Artikel 26 | 21.05.2017 | 01.06.2017 | aufgehoben | AB 07.10.2016 |
+| Artikel 28 Abs. 2 | 08.06.1997 | 01.10.1997 | geändert | AB 02.05.1997 |
+| Artikel 30 Abs. 1 | 25.11.2018 | 01.06.2023 | geändert | AB 14.09.2018 |
+| Artikel 30 Abs. 2 | 21.05.2017 | 01.06.2017 | geändert | AB 07.10.2016 |
+| Artikel 30 Abs. 3 | 21.05.2017 | 01.06.2017 | geändert | AB 07.10.2016 |
+| Artikel 34 | 23.09.2012 | 01.08.2016 | totalrevidiert | AB 13.04.2012 |
+| Artikel 37 | 02.03.1997 | 01.08.1998 | totalrevidiert | AB 24.01.1997 |
+| Artikel 49 Abs. 2 | 10.02.2019 | 11.02.2019 | eingefügt | AB 23.11.2018 |
+| Artikel 54 | 02.12.2001 | 01.09.2003 | totalrevidiert | AB 26.10.2001 |
+| Artikel 66 | 21.05.2017 | 01.06.2017 | Titel geändert | AB 07.10.2016 |
+| Artikel 66 Abs. 1 | 21.05.2017 | 01.06.2017 | geändert | AB 07.10.2016 |
+| Artikel 67 | 22.09.2013 | 23.09.2013 | totalrevidiert | AB 03.05.2013 |
+| Artikel 69 Abs. 3 | 22.09.2013 | 22.09.2013 | geändert | AB 03.05.2013 |
+| Artikel 71 | 21.05.2017 | 01.06.2017 | totalrevidiert | AB 07.10.2016 |
+| Artikel 76 Abs. 2, c) | 21.05.2000 | 01.01.2001 | geändert | AB 14.04.2000 |
+| Artikel 76 Abs. 3 | 21.05.2000 | 01.01.2001 | geändert | AB 14.04.2000 |
+| Artikel 77 Abs. 1 | 26.11.2006 | 01.01.2007 | geändert | AB 20.10.2007 |
+| Artikel 78 | 21.05.2000 | 01.01.2001 | totalrevidiert | AB 14.04.2000 |
+| Artikel 80 Abs. 2 | 17.05.1992 | 01.06.1995 | geändert | AB 16.04.1992 |
+| Artikel 82 | 21.05.2000 | 01.01.2001 | totalrevidiert | AB 14.04.2000 |
+| Artikel 83 | 21.05.2000 | 01.01.2001 | totalrevidiert | AB 14.04.2000 |
+| Artikel 83 Abs. 2 | 21.05.2017 | 01.06.2017 | geändert | AB 07.10.2016 |
+| Artikel 84 Abs. 2 | 21.05.2017 | 01.06.2017 | geändert | AB 07.10.2016 |
+| Artikel 88 Abs. 1 | 19.05.2019 | 01.10.2019 | geändert | AB 22.02.2019 |
+| Artikel 88 Abs. 3 | 24.09.1989 | 24.09.1989 | geändert | AB 21.04.1989 |
+| Artikel 90 Abs. 3 | 29.11.2020 | 15.12.2020 | eingefügt | AB 09.10.2020 |
+| Artikel 92 Abs. 1, c) | 21.05.2000 | 01.01.2001 | aufgehoben | AB 14.04.2000 |
+| Artikel 92 Abs. 1, e) | 21.05.2000 | 01.01.2001 | geändert | AB 14.04.2000 |
+| Artikel 92 Abs. 1, f) | 02.12.2001 | 01.09.2003 | geändert | AB 26.10.2001 |
+| Artikel 93 Abs. 1, d) | 28.11.2010 | 01.01.2011 | aufgehoben | AB 10.09.2010 |
+| Artikel 97 Abs. 2, f) | 28.11.2010 | 01.01.2011 | geändert | AB 10.09.2010 |
+| Artikel 102 | 17.05.1992 | 01.06.1995 | totalrevidiert | AB 16.04.1992 |
+| Artikel 103 | 17.05.1992 | 01.06.1995 | totalrevidiert | AB 16.04.1992 |
+| Artikel 103 Abs. 2 | 26.09.2010 | 01.01.2011 | geändert | AB 16.07.2010 |
+| Artikel 104 | 26.09.2010 | 01.01.2011 | totalrevidiert | AB 16.07.2010 |
+| Artikel 104 Abs. 1, b) | 25.11.2018 | 01.06.2023 | geändert | AB 14.09.2018 |
+| Artikel 104 Abs. 1, c) | 25.11.2018 | 01.06.2023 | geändert | AB 14.09.2018 |
+| Artikel 105 | 17.05.1992 | 01.06.1995 | totalrevidiert | AB 16.04.1992 |
+| Artikel 105 Abs. 1 | 26.09.2010 | 01.01.2011 | geändert | AB 16.07.2010 |
+| Artikel 105 Abs. 1, b) | 25.11.2018 | 01.06.2023 | geändert | AB 14.09.2018 |
+| Artikel 105 Abs. 1, c) | 25.11.2018 | 01.06.2023 | aufgehoben | AB 14.09.2018 |
+| Artikel 105 Abs. 1, d) | 25.11.2018 | 01.06.2023 | geändert | AB 14.09.2018 |
+| Artikel 105a | 17.05.1992 | 01.06.1995 | eingefügt | AB 16.04.1992 |
+| Artikel 106 Abs. 1 | 21.05.2000 | 01.01.2001 | geändert | AB 14.04.2000 |
+| Artikel 107 Abs. 1 | 21.05.2017 | 01.06.2017 | geändert | AB 07.10.2016 |
+| Artikel 107 Abs. 5 | 21.05.2017 | 01.06.2017 | geändert | AB 07.10.2016 |
+| Artikel 108 Abs. 1 | 21.05.2017 | 01.06.2017 | geändert | AB 07.10.2016 |
+| Artikel 108 Abs. 2 | 28.09.1997 | 01.01.1998 | geändert | AB 22.08.1997 |
+| Artikel 109a | 21.05.2017 | 01.06.2017 | eingefügt | AB 07.10.2016 |
+| Artikel 110 Abs. 1 | 21.05.2017 | 01.06.2017 | geändert | AB 07.10.2016 |
+| Artikel 110 Abs. 1, d) | 28.11.2010 | 01.01.2011 | aufgehoben | AB 10.09.2010 |
+| Artikel 110 Abs. 1, e) | 28.09.1997 | 01.01.1998 | geändert | AB 22.08.1997 |
+| Artikel 111 | 21.05.2017 | 01.06.2017 | totalrevidiert | AB 07.10.2016 |
+| Artikel 112 | 21.05.2017 | 01.06.2017 | totalrevidiert | AB 07.10.2016 |
+| Artikel 113 | 21.05.2017 | 01.06.2017 | totalrevidiert | AB 07.10.2016 |
+| Artikel 114 | 21.05.2017 | 01.06.2017 | totalrevidiert | AB 07.10.2016 |
+| Artikel 116 | 21.05.2017 | 01.06.2017 | totalrevidiert | AB 07.10.2016 |
 
-Zuständigkeiten
-a) Gesetzgebung
-
-1 Der Landrat unterbreitet dem Volk in Form des Gesetzes alle wichtigen
-
-Bestimmungen, insbesondere diejenigen, welche die Rechte und Pflichten
-aller oder der meisten Bürger festlegen.
-2 Für andere Vorschriften erlässt der Landrat Verordnungen, soweit die
-
-Gesetzgebung in der Sache nicht einer anderen Behörde zusteht.
-
-3 Der Regierungsrat erlässt zeitlich befristete Noterlasse; diese sind sobald
-
-als möglich dem Landrat zu unterbreiten, der über ihre weitere Geltung und
-Befristung entscheidet.35
-Artikel 91
-
-b) Finanzbeschlüsse
-
-Der Landrat:
-a) beschliesst unter Vorbehalt der Zuständigkeit des Volkes über neue
-Ausgaben;
-b) beschliesst den jährlichen Voranschlag;
-c) nimmt die Staatsrechnung, die Rechnung der Urner Kantonalbank und
-jene des Kantonsspitals ab.
-
-Fassung gemäss VA vom 24. September 1989, in Kraft gesetzt auf den 24. September
-1989 (AB vom 21. April 1989).
-35
-Eingefügt durch VA vom 29. November 2020, in Kraft gesetzt auf den 15. Dezember 2020 (AB vom 9. Oktober 2020).
-34
-
-22
-
-1.1101
-Artikel 92
-
-c) Wahlen
-
-Der Landrat wählt:
-a) die Vorsteher und Stellvertreter der regierungsrätlichen Direktionen, auf
-Vorschlag des Regierungsrates;
-b) den Erziehungsrat, ausser dem Präsidenten;
-c) ...36
-d) den Kommandanten des Urner Bataillons nach den Bundesvorschriften;
-e) die Angestellten des Kantons, soweit deren Wahl nicht dem Regierungsrat vorbehalten ist;37
-f) den Bankrat.38
-Artikel 93
-
-d) weitere Zuständigkeiten
-
-Der Landrat:
-a) genehmigt rechtsetzende Konkordate;
-b) genehmigt die Rechenschaftsberichte des Regierungsrates und des
-Obergerichtes;
-c) übt die den Kantonen in der Bundesverfassung eingeräumten bundesstaatlichen Mitwirkungsrechte aus (Art. 86, 89, 89bis und 93 Bundesverfassung39);
-d) 40
-e) übt das Begnadigungsrecht aus;
-f) entscheidet Kompetenzkonflikte, soweit dafür nicht das Obergericht
-zuständig ist;
-g) nimmt von regierungsrätlichen Planungen Kenntnis;
-h) bewilligt Anleihen;
-i) erfüllt weitere Aufgaben, die ihm die Gesetzgebung überträgt.
-
-Aufgehoben durch VA vom 21. Mai 2000, in Kraft gesetzt auf den 1. Juni 2000 (AB vom
-14. April 2000).
-37
-Fassung gemäss VA vom 21. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001 (AB
-vom 14. April 2000).
-38
-Fassung gemäss VA vom 2. Dezember 2001, in Kraft gesetzt auf den 1. September
-2003 (AB vom 26. Oktober 2001).
-39
-SR 101
-40
-Aufgehoben durch VA vom 28. November 2010, in Kraft gesetzt auf den 1. Januar 2011
-(AB vom 10. September 2010).
-36
-
-23
-
-1.1101
-2. Unterabschnitt:
-
-Artikel 94
-
-Der Regierungsrat
-und die Verwaltung
-
-Regierungsrat
-a) Stellung und Zusammensetzung
-
-1 Der Regierungsrat ist die leitende und die oberste vollziehende Behörde
-
-des Kantons.
-
-2 Er besteht aus dem Landammann, dem Landesstatthalter und fünf Mitglie-
-
-dern.
-
-Artikel 95
-
-b) Wahl
-
-1 Der Regierungsrat wird vom Volk nach dem System der Mehrheitswahl
-
-bestellt.
-
-2 Bei der Wahl ist auf die verschiedenen Landesteile billige Rücksicht zu
-
-nehmen. Aus einer Gemeinde dürfen höchstens drei Mitglieder gewählt
-werden.
-Artikel 96
-
-c) Organisation
-
-1 Der Regierungsrat erfüllt seine Aufgaben als Kollegialbehörde.
-2 Zur Vorbereitung der Regierungsaufgaben und für den Vollzug der
-
-Gesetzgebung des Bundes und des Kantons werden Direktionen
-geschaffen, die im Rahmen ihrer Zuständigkeit selbständig entscheiden.
-Artikel 97
-
-Regierungstätigkeiten
-
-1 Der Regierungsrat bestimmt die wichtigen Ziele und Mittel des staatlichen
-
-Handelns. Er plant und koordiniert die staatlichen Tätigkeiten.
-2 Der Regierungsrat hat im weitern:
-
-a) den Kanton nach innen und aussen zu vertreten;
-b) die öffentliche Ruhe, Ordnung und Sicherheit zu wahren;
-c) die Beziehungen mit den Behörden des Bundes und anderer Kantone zu
-pflegen;
-d) im Rahmen seiner Zuständigkeit rechtsgeschäftliche und vollziehende
-Konkordate abzuschliessen;
-e) Wahlen zu treffen, soweit diese Befugnisse nicht andern Organen übertragen sind;
-
-24
-
-1.1101
-f) im Rahmen der Gesetzgebung das Kantonsbürgerrecht zu erteilen; 41
-g) dem Landrat regelmässig den Voranschlag, die Staatsrechnung und den
-Rechenschaftsbericht über die Regierungs- und Verwaltungstätigkeit
-vorzulegen;
-h) alle Staatsgeschäfte zu erledigen und alle Verfügungen zu treffen, die zu
-den Aufgaben einer Regierung gehören und nicht ausdrücklich einer
-anderen Behörde zugewiesen sind.
-Artikel 98
-
-Vorbereitung der Rechtsetzung
-
-Der Regierungsrat legt dem Landrat Entwürfe zu Verfassungsänderungen,
-Gesetzen und Verordnungen vor.
-Artikel 99
-
-Leitung der Verwaltung
-
-1 Der Regierungsrat ist die oberste Verwaltungsbehörde. Er steht der kanto-
-
-nalen Verwaltung vor und beaufsichtigt die anderen Träger von öffentlichen
-Aufgaben.
-2 Der Regierungsrat sorgt für die rechtmässige und wirksame Tätigkeit der
-
-Verwaltung.
-
-3 Er entscheidet nach Massgabe der Gesetzgebung über Verwaltungsbe-
-
-schwerden.
-Artikel 100
-
-Der Erziehungsrat
-
-1 Der Erziehungsrat übt im Rahmen der Gesetzgebung die unmittelbare
-
-Aufsicht über das gesamte Schul- und Erziehungswesen aus.
-
-2 Der Erziehungsrat besteht aus dem Präsidenten, dem Vizepräsidenten
-
-und fünf bis sieben Mitgliedern. Der Erziehungsdirektor amtet als Präsident.
-Artikel 101
-
-Kantonale Verwaltung
-
-1 Die kantonale Verwaltung wird in Direktionen gegliedert. Diese werden
-
-durch die Mitglieder des Regierungsrates geleitet.
-
-2 Verwaltungsaufgaben des Kantons können selbständigen Anstalten,
-
-Gemeinden, Zweckverbänden, interkantonalen Organisationen oder
-gemischtwirtschaftlichen Unternehmungen übertragen werden.
-
-Fassung gemäss VA vom 28. November 2010, in Kraft gesetzt auf den 1. Januar 2011
-(AB vom 10. September 2010).
-41
-
-25
-
-1.1101
-3 Ausnahmsweise können privatrechtliche Organisationen mit der Erfüllung
-
-öffentlicher Aufgaben betraut werden, sofern die Mitwirkungsrechte und der
-Rechtsschutz der Bürger sowie die Aufsicht durch den Regierungsrat
-sichergestellt sind.
-3. Unterabschnitt:
-
-Die richterlichen Behörden
-
-Artikel 10242 Grundsatz
-1 Die richterlichen Behörden sind unabhängig und dem Gesetz und Recht
-
-verpflichtet.
-
-2 Sie unterstehen der Oberaufsicht des Landrates. Das Obergericht erstattet
-
-dem Landrat regelmässig einen Rechenschaftsbericht über die Rechtspflege im Kanton Uri.
-
-3 Die Verwaltungsbehörden erfüllen Aufgaben der Rechtsprechung, soweit
-
-die Gesetzgebung ihnen solche überträgt.
-
-Artikel 10343 Organisation, Aufgaben und Verfahren
-1 Das Gesetz regelt die Organisation und die Zusammensetzung der richter-
-
-lichen Behörden. Es kann für einzelne Gerichte Abteilungen und
-Kommissionen vorsehen.
-
-2 Soweit die Gesetzgebung nichts anderes vorsieht, sind die Zuständig-
-
-keiten und Verfahren in einer Verordnung zu regeln.44
-Artikel 10445 Zivilgerichtsbarkeit
-1 Die Zivilgerichtsbarkeit wird ausgeübt durch:
-
-a) die Schlichtungsbehörde;
-b) die Landgerichtspräsidien Uri und Ursern;
-c) die Landgerichte Uri und Ursern;
-d) das Obergericht.
-
-Fassung gemäss VA vom 17. Mai 1992, in Kraft gesetzt auf den 1. Juni 1995 (AB vom
-16. April 1992).
-43
-Fassung gemäss VA vom 17. Mai 1992, in Kraft gesetzt auf den 1. Juni 1995 (AB vom
-16. April 1992).
-44
-Fassung gemäss VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
-(AB vom 16. Juli 2010).
-45
-Fassung gemäss VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
-(AB vom 16. Juli 2010).
-42
-
-26
-
-1.1101
-2 Das Gesetz kann bestimmte Zivilstreitigkeiten besonderen Organen
-
-zuweisen.
-
-Artikel 10546 Strafgerichtsbarkeit
-1 Die Strafgerichtsbarkeit wird ausgeübt durch: 47
-
-a) die Staatsanwaltschaft im Strafbefehlsverfahren;;
-b) das Landgerichtsvizepräsidium Uri;;
-c) das Landgerichtspräsidium Ursern;;
-d) die Landgerichte Uri und Ursern;;
-e) das Obergericht..
-2 Organe der Jugendstrafrechtspflege sind:
-
-a) der Jugendanwalt;
-b) das Jugendgericht;
-c) die Jugendgerichtskommission des Obergerichts.
-3 Die Gesetzgebung kann kantonale und gemeindliche Behörden und
-
-Verwaltungsstellen ermächtigen, geringfügige Bussen auszufällen. Der
-Weiterzug an ein Gericht bleibt gewährleistet.
-Artikel 105a48 Verwaltungsgerichtsbarkeit
-Die Verwaltungsgerichtsbarkeit wird ausgeübt durch:
-a) das Obergericht;
-b) weitere Behörden und Organe, denen die Gesetzgebung Aufgaben der
-Verwaltungsrechtsprechung überträgt.
-3. Abschnitt:
-
-Die Gemeinden
-
-1. Unterabschnitt:
-Artikel 106
-
-Allgemeine Bestimmungen
-
-Selbständigkeit
-
-1 Im Rahmen der Verfassung und der Gesetzgebung sind die Gemeinden
-
-befugt, sich selbst zu organisieren, ihre Behörden und Angestellten zu
-
-Fassung gemäss VA vom 17. Mai 1992, in Kraft gesetzt auf den 1. Juni 1995 (AB vom
-16. April 1992).
-47
-Fassung gemäss VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
-(AB vom 16. Juli 2010).
-48
-Eingefügt durch VA vom 17. Mai 1992, in Kraft gesetzt auf den 1. Juni 1995 (AB vom
-16. April 1992).
-46
-
-27
-
-1.1101
-wählen, ihre Aufgaben nach eigenem Ermessen zu erfüllen und ihre öffentlichen Sachen selbständig zu verwalten.49
-2 Der Regierungsrat übt die Aufsicht über die Gemeinden aus.
-
-Artikel 107
-
-Aufgaben
-
-1 Die Aufgaben der Einwohnergemeinden richten sich nach dem Gemeinde-
-
-gesetz.50
-
-2 Die Kirchgemeinden erfüllen die kirchlichen Aufgaben einer Gemeinde,
-
-wie sie sich aus der Verfassung und dem Organisationsstatut ergeben.
-
-3 Die Ortsbürgergemeinden erfüllen die Aufgaben, die ihnen im Ausschei-
-
-dungsdekret übertragen sind.
-
-4 Die Aufgaben der Korporationsbürgergemeinden richten sich nach dem
-
-Recht der Korporationen.
-
-5 Im Rahmen der Verfassung können die verschiedenen Gemeinden
-
-vertragliche Vereinbarungen über die Aufgabenteilung treffen. Solche
-Verträge bedürfen der Genehmigung des Regierungsrats, sofern es sich
-nicht um gleichartige Gemeinden handelt.51
-Artikel 108
-
-Organisation
-
-1 Oberstes Organ der Gemeinde sind die Stimmberechtigten. 52
-2 Jede Einwohnergemeinde hat einen Gemeinderat, jede Kirchgemeinde
-
-einen Kirchenrat und jede Ortsbürgergemeinde einen Ortsbürgerrat zu
-wählen. Für besondere Aufgaben können weitere Behörden, insbesondere
-ein Schulrat und ein Sozialrat53, gewählt werden.
-3 Die Organisation der Korporationsbürgergemeinden richtet sich nach dem
-
-Recht der Korporationen.
-
-Fassung gemäss VA vom 21. Mai 2000, in Kraft gesetzt auf den 1. Januar 2001 (AB
-vom 14. April 2000).
-50
-Fassung gemäss VA vom 21. Mai 2017, in Kraft gesetzt auf den 1. Juni 2017 (AB vom
-7. Oktober 2016); von der Bundesversammlung gewährleistet am 6. Juni 2018.
-51
-Fassung gemäss VA vom 21. Mai 2017, in Kraft gesetzt auf den 1. Juni 2017 (AB vom
-7. Oktober 2016); von der Bundesversammlung gewährleistet am 6. Juni 2018.
-52
-Fassung gemäss VA vom 21. Mai 2017, in Kraft gesetzt auf den 1. Juni 2017 (AB vom
-7. Oktober 2016); von der Bundesversammlung gewährleistet am 6. Juni 2018.
-53
-Fassung gemäss VA vom 28. September 1997, in Kraft gesetzt auf den 1. Januar 1998
-(AB vom 22. August 1997).
-49
-
-28
-
-1.1101
-Artikel 109
-
-Zuständigkeit
-
-Soweit weder die Verfassung noch die Gesetzgebung etwas anderes
-bestimmt, ist der Gemeinderat beziehungsweise der Kirchenrat oder der
-Ortsbürgerrat zuständig, für die Gemeinde zu handeln.
-Artikel 109a54 Ausführungsrecht
-Das Nähere bestimmt das Gemeindegesetz.
-2. Unterabschnitt:
-Artikel 110
-
-Die Einwohnergemeinde
-
-Zuständigkeit der Stimmberechtigten
-
-1 Die Stimmberechtigten sind zuständig55:
-
-a) Rechtsvorschriften zu beschliessen;
-b) den Voranschlag und die Rechnung der Gemeinde zu verabschieden;
-c) die Abgaben der Gemeinde festzulegen;
-d) 56
-e) die Landräte, den Gemeinderat, den Schulrat und den Sozialrat 57 und,
-sofern keine Kirchgemeinde besteht, den Ortspfarrer zu wählen;
-f) Ausscheidungsdekrete zu beschliessen;
-g) Verträge über die Aufgabenteilung und die Vermögensausscheidung
-nach Artikel 107 zu beschliessen.
-2 Die Befugnisse nach Absatz 1 sind nicht übertragbar, soweit die beson-
-
-dere Gesetzgebung nichts anderes bestimmt.
-Artikel 11158 Gemeinderat
-
-1 Der Gemeinderat besteht aus dem Präsidium und mindestens vierweiteren
-
-Mitgliedern. Die Gemeindeordnung bestimmt die Zahl der Mitglieder.
-
-Eingefügt durch VA vom 21. Mai 2017, in Kraft gesetzt auf den 1. Juni 2017 (AB vom
-7. Oktober 2016); von der Bundesversammlung gewährleistet am 6. Juni 2018.
-55
-Fassung gemäss VA vom 21. Mai 2017, in Kraft gesetzt auf den 1. Juni 2017 (AB vom
-7. Oktober 2016); von der Bundesversammlung gewährleistet am 6. Juni 2018.
-56
-Aufgehoben durch VA vom 28. November 2010, in Kraft gesetzt auf den 1. Januar 2011
-(AB vom 10. September 2010).
-57
-Fassung gemäss VA vom 28. September 1997, in Kraft gesetzt auf den 1. Januar 1998
-(AB vom 22. August 1997).
-58
-Fassung gemäss VA vom 21. Mai 2017, in Kraft gesetzt auf den 1. Juni 2017 (AB vom
-7. Oktober 2016); von der Bundesversammlung gewährleistet am 6. Juni 2018.
-54
-
-29
-
-1.1101
-2 Das Nähere regeln das Gemeindegesetz und die besondere Gesetzge-
-
-bung.
-
-Artikel 11259 Schulrat
-1 Sofern die Gemeinde einen Schulrat einsetzt, besteht er aus dem Präsi-
-
-dium und mindestens vier weiteren Mitgliedern. Die Gemeindeordnung
-bestimmt die Zahl der Mitglieder.
-
-2 Das Nähere regeln das Gemeindegesetz und die besondere Gesetzge-
-
-bung.
-
-Artikel 11360 Sozialrat
-1 Sofern die Gemeinde einen Sozialrat einsetzt, besteht er aus dem Präsi-
-
-dium und mindestens vier weiteren Mitgliedern. Die Gemeindeordnung
-bestimmt die Zahl der Mitglieder.
-
-2 Das Nähere regeln das Gemeindegesetz und die besondere Gesetzge-
-
-bung.
-
-3. Unterabschnitt:
-
-Die Kirchgemeinde
-
-Artikel 11461 Zuständigkeit der Stimmberechtigten
-1 Die Stimmberechtigten haben die gleichen Befugnisse wie jene der
-
-Einwohnergemeinde, jedoch beschränkt auf kirchliche Angelegenheiten.
-2 Sie wählen den Kirchenrat und den Ortspfarrer.
-
-Artikel 115
-
-Kirchenrat
-
-1 Der Kirchenrat besteht aus dem Präsidenten, dem Vizepräsidenten, dem
-
-Verwalter und mindestens zwei Mitgliedern.
-
-2 Er erfüllt die ihm durch das Organisationsstatut zugewiesenen Aufgaben.
-
-Fassung gemäss VA vom 21. Mai 2017, in Kraft gesetzt auf den 1. Juni 2017 (AB vom
-7. Oktober 2016); von der Bundesversammlung gewährleistet am 6. Juni 2018.
-60
-Fassung gemäss VA vom 21. Mai 2017, in Kraft gesetzt auf den 1. Juni 2017 (AB vom
-7. Oktober 2016); von der Bundesversammlung gewährleistet am 6. Juni 2018.
-61
-Fassung gemäss VA vom 21. Mai 2017, in Kraft gesetzt auf den 1. Juni 2017 (AB vom
-7. Oktober 2016); von der Bundesversammlung gewährleistet am 6. Juni 2018.
-59
-
-30
-
-1.1101
-4. Unterabschnitt:
-
-Die Ortsbürgergemeinde
-
-Artikel 11662 Zuständigkeiten der Stimmberechtigten
-1 Die Stimmberechtigten haben die gleichen Befugnisse wie jene der
-
-Einwohnergemeinde, jedoch beschränkt auf die Angelegenheiten der Ortsbürgergemeinde.
-2 Sie wählen den Ortsbürgerrat.
-
-Artikel 117
-
-Ortsbürgerrat
-
-1 Der Ortsbürgerrat besteht aus dem Präsidenten, dem Vizepräsidenten,
-
-dem Verwalter und zwei bis vier Mitgliedern.
-
-2 Er erfüllt die ihm durch das Ausscheidungsdekret zugewiesenen
-
-Aufgaben.
-
-4. Abschnitt:
-
-Die Korporationen
-
-Artikel 118
-
-Selbständigkeit
-
-1 Die Korporationen organisieren und verwalten sich nach demokratischen
-
-Grundsätzen selbst.
-
-2 Das Handeln der Korporationen untersteht der Rechtskontrolle des
-
-Kantons.
-
-8. Kapitel:
-
-VERFASSUNGSREVISION
-
-Artikel 119
-
-Grundsatz
-
-Die Verfassung kann jederzeit ganz oder teilweise revidiert werden.
-Artikel 120
-
-Teilrevision
-
-Vorlagen auf Teilrevision der Kantonsverfassung werden vom Landrat oder
-durch Volksinitiative der obligatorischen Volksabstimmung unterbreitet.
-Übergangsbestimmung
-Der Regierungsrat kann Volksinitiativen, die zur Zeit des Inkrafttretens dieser Verfassung hängig sind, redaktionell dem Text der neuen Verfassung anpassen.
-
-Fassung gemäss VA vom 21. Mai 2017, in Kraft gesetzt auf den 1. Juni 2017 (AB vom
-7. Oktober 2016); von der Bundesversammlung gewährleistet am 6. Juni 2018.
-62
-
-31
-
-1.1101
-Artikel 121
-
-Totalrevision
-
-1 Der Landrat oder auf Volksinitiative hin das Volk können die Totalrevision
-
-der Kantonsverfassung beschliessen.
-
-2 Die Totalrevision wird von einem Verfassungsrat vorgenommen, der vom
-
-Volk nach den Bestimmungen über die Landratswahlen gewählt wird.
-Mitglieder des Landrates und des Regierungsrates sind wählbar.
-
-3 Die Vorschriften über die Unvereinbarkeit und die Amtsdauer finden keine
-
-Anwendung.
-9. Kapitel:
-
-SCHLUSS- UND ÜBERGANGSBESTIMMUNGEN
-
-Artikel 122
-
-Aufhebung bisherigen Rechts
-
-Die Verfassung des Kantons Uri vom 6. Mai 188863 wird aufgehoben.
-Artikel 123
-
-Inkrafttreten
-
-Diese Verfassung tritt am 1. Januar 1985 in Kraft. Sie unterliegt der
-Gewährleistung durch die Bundesversammlung64.
-Artikel 124
-
-Weitergeltung bisherigen Rechts
-
-1 Bestimmungen des bisherigen Rechts, die dieser Verfassung widerspre-
-
-chen, sind aufgehoben.
-
-2 Erlasse, die von einer nach dieser Verfassung nicht mehr zuständigen
-
-Behörde geschaffen worden sind, bleiben weiterhin in Kraft. Die Änderung
-solcher Erlasse richtet sich nach dieser Verfassung.
-Artikel 125
-
-Wahlen
-
-1 Die Mitglieder der Behörden und die Beamten bleiben bis zum Ende der
-
-laufenden Amtsdauer, längstens bis zum 31. Dezember 1988, im Amt.
-
-2 Bestehende Behörden, die sich nicht mehr auf eine Verfassungsgrundlage
-
-stützen können, werden auf das Ende der laufenden Amtsdauer aufgelöst.
-
-63
-64
-
-RB 1.1101
-Von der Bundesversammlung gewährleistet am 3. Oktober 1985.
-
-32
+[^1]: Von der Bundesversammlung gewährleistet am 3. Oktober 1985.
