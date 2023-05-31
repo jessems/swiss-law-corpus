@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2023-03-08"
-source: "https://www.lexfind.ch/tolv/230019/fr"
+version: "2023-06-01"
+source: "https://www.lexfind.ch/tolv/230545/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE A 2 20.01: Règlement sur les commissions officielles (RCOf)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 8 mars 2023
+Dernières modifications au 1er juin 2023
 
 Règlement sur les commissions
 officielles
@@ -85,7 +85,7 @@ g) la commission pour la protection des biens culturels en cas de conflit armé;
 h) la commission consultative sur le ramonage et les contrôles spécifiques des émanations de fumée;
 i) la commission consultative sur la prévention des sinistres, l'organisation et l'intervention des sapeurspompiers;
 j) la commission de l'équipement et du matériel des sapeurs-pompiers;
-k) la commission de préavis en matière de médiation civile et pénale;
+k) la commission de médiation;(69)
 l) la commission en matière d’honoraires d’avocat;
 m) la commission d'examens des notaires;
 n) la commission de surveillance des notaires;
@@ -98,9 +98,9 @@ t) la commission de coordination du réseau de soins;(65)
 u) la commission consultative en matière d'addictions;(65)
 v) la commission quadripartite consultative en matière de limitation de l'admission des fournisseurs de
 prestations à pratiquer à la charge de l'assurance-maladie obligatoire;(65)
-w) la commission consultative chargée d’évaluer les formations des psychologues;(65)
+w) la commission consultative chargée d’évaluer les formations des psychologues; (65)
 x) la commission de surveillance des professions de la santé et des droits des patients; (65)
-y) la commission chargée de statuer sur les demandes de levée du secret professionnel;(65)
+y) la commission chargée de statuer sur les demandes de levée du secret professionnel; (65)
 z) la commission de surveillance en matière d’assistance au suicide;(65)
 aa) la commission cantonale d’éthique de la recherche;(65)
 bb) la commission de contrôle du fonds des épizooties;(65)
@@ -346,7 +346,7 @@ sur la base d'un mandat.(21)
 9 En dérogation aux alinéas 1 et 2, les psychiatres membres de la commission d'évaluation de la dangerosité
 sont rémunérés à raison de 200 francs par heure.(25)
 10 En dérogation à l’alinéa 2, les membres de l’inspection paritaire des entreprises sont rémunérés à raison de
-65 francs par heure, quel que soit leur statut, pour les tâches qui leur incombent. (37)
+65 francs par heure, quel que soit leur statut, pour les tâches qui leur incombent.(37)
 11 En dérogation à l’alinéa 2, la présidence de l’organe genevois de répartition des bénéfices de la Loterie
 romande peut être rémunérée sur la base d’un mandat.(45)
 12 En dérogation aux alinéas 1 et 2, le membre de la commission pluridisciplinaire de recommandation sur les
@@ -355,7 +355,7 @@ droits des personnes à besoin éducatif particulier ou handicapées, en applica
 f, du règlement sur la pédagogie spécialisée, du 23 juin 2021, est rémunéré à raison de 80 francs pour chaque
 heure d'étude de dossiers et de séance.(67)
 13 La demande de paiement est présentée, datée et signée, avec le visa d’approbation de la présidence de la
-commission au secrétariat général du département auquel la commission est rattachée. (67)
+commission au secrétariat général du département auquel la commission est rattachée.(67)
 Art. 25
 Tâches extraordinaires
 1 La présidence ou le membre d’une commission qui doit fournir, en dehors des séances, des travaux de
@@ -681,6 +681,7 @@ a. : 4/u, 4/v, 4/w, 4/x, 4/y, 4/z, 4/aa, 4/bb,
 67. n. : (d. : 24/12 >> 24/13) 24/12;
 n.t. : 25/4, 28/3
 68. n. : 7/m
+69. n.t. : 4/k
 
 09.06.2021
 23.06.2021
@@ -703,7 +704,9 @@ n.t. : 25/4, 28/3
 25.01.2023
 
 01.03.2023
+10.05.2023
 
 08.03.2023
+01.06.2023
 
 Source SILGENEVE PUBLIC, 9
