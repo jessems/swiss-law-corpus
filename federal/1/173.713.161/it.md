@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/825"
 title: "Regolamento del 31 agosto 2010 sull'organizzazione del Tribunale penale federale (Regolamento sull'organizzazione del TPF, ROTPF)"
 short: "ROTPF"
 lang: "it"
-version: "2019-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/825/20190701/it/xml/fedlex-data-admin-ch-eli-cc-2010-825-20190701-it-xml-2.xml"
+version: "2023-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/825/20230601/it/xml/fedlex-data-admin-ch-eli-cc-2010-825-20230601-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Regolamento<br>sull’organizzazione del Tribunale penale federale
 
 (Regolamento sull’organizzazione del TPF, ROTPF)
 
-del 31 agosto 2010 (Stato 1° luglio 2019) (Stato 1° luglio 2019)
+del 31 agosto 2010 (Stato 1° giugno 2023)
 
 Il Tribunale penale federale (TPF),
 
@@ -208,15 +208,21 @@ Secondo l’articolo 33 LOAP, il Tribunale penale federale si compone di:
 
 <sup>1</sup> I presidenti delle corti ripartiscono le cause e stabiliscono la composizione dei collegi giudicanti e i loro presidenti.
 
-<sup>2</sup> Per la ripartizione delle cause e la composizione dei collegi giudicanti i presidenti delle corti tengono conto segnatamente dei seguenti criteri: lingua della causa, grado d’occupazione dei giudici, mole di lavoro loro occasionata da compiti che sono chiamati a svolgere in seno ad organi del Tribunale, conoscenze specifiche, collaborazione in precedenti decisioni concernenti il medesimo ambito specifico, connessione con altri casi nonché assenze.
+<sup>2</sup> Per la ripartizione delle cause e la composizione dei collegi giudicanti i presidenti delle corti tengono conto segnatamente dei seguenti criteri: lingua della causa, grado d’occupazione dei giudici, mole di lavoro, conoscenze specifiche, collaborazione in precedenti decisioni concernenti il medesimo ambito specifico, connessione con altri casi nonché assenze.[^16]
 
-<sup>3</sup> Il presidente della corte può delegare al giudice unico così come al presidente di un collegio giudicante composto da tre giudici l’istruzione della procedura e le funzioni presidenziali.
+<sup>3</sup> Il presidente della corte può delegare al giudice unico così come al presidente oppure al giudice relatore di un collegio giudicante composto da tre giudici, l’istruzione della procedura e le funzioni presidenziali.[^17]
 
 <sup>4</sup> I presidenti delle corti sono competenti per la concessione dell’assistenza amministrativa o giudiziaria nei confronti di altre autorità relativamente alle procedure pendenti presso di loro.
 
+###### Art. 15a[^18] Modifica della composizione dei collegi giudicanti
+
+<sup>1</sup> In caso di impedimento di un giudice di un collegio giudicante si provvede alla sua sostituzione se l’impedimento mette in pericolo la procedura o nuoce alla sua celerità.
+
+<sup>2</sup> Nella scelta del sostituto i presidenti delle corti tengono conto dei criteri di cui all’articolo 15 capoverso 2.
+
 ###### Art. 16 Cancellieri
 
-<sup>1</sup> I cancellieri adempiono i compiti secondo l’articolo 59 capoversi 1 e 2 LOAP così come gli articoli 335 capoverso 1 e 348 capoverso 2 CPP[^16].
+<sup>1</sup> I cancellieri adempiono i compiti secondo l’articolo 59 capoversi 1 e 2 LOAP così come gli articoli 335 capoverso 1 e 348 capoverso 2 CPP[^19].
 
 <sup>2</sup> Adempiono altri compiti che i presidenti delle corti o la Commissione amministrativa, di regola d’intesa con il presidente della corte, affidano loro (art. 59 cpv. 3 LOAP).
 
@@ -224,31 +230,31 @@ Secondo l’articolo 33 LOAP, il Tribunale penale federale si compone di:
 
 <sup>1</sup> I membri del collegio giudicante decidono le modalità d’approvazione della versione definitiva di una sentenza.
 
-<sup>2</sup> Il giudice che ha presieduto il collegio giudicante ed il cancelliere firmano le sentenze delle corti. In caso d’impedimento, firma un altro membro del Tribunale, rispettivamente un altro cancelliere.[^17]
+<sup>2</sup> Il giudice che ha presieduto il collegio giudicante ed il cancelliere firmano le sentenze delle corti. In caso d’impedimento, firma un altro membro del Tribunale, rispettivamente un altro cancelliere.[^20]
 
 <sup>3</sup> Le altre sentenze sono firmate dal membro responsabile del Tribunale e da un cancelliere eventualmente coadiuvante. In caso di impedimento, firma il presidente della corte o un altro membro del Tribunale; nelle procedure dinanzi ad un’autorità giudicante monocratica, la supplenza del cancelliere è effettuata da un altro cancelliere.
 
-### Sezione 2: Corte penale[^18]
+### Sezione 2: Corte penale[^21]
 
-###### Art. 18 ...[^19]
+###### Art. 18 ...[^22]
 
-<sup>1</sup> Alla Corte penale competono i compiti assegnatile dall’articolo 35 LOAP o da altre leggi federali.[^20]
+<sup>1</sup> Alla Corte penale competono i compiti assegnatile dall’articolo 35 LOAP o da altre leggi federali.[^23]
 
 <sup>2</sup> La Corte penale giudica in composizione monocratica o quale collegio di tre giudici conformemente all’articolo 36 LOAP.
 
 <sup>3</sup> Una decisione che non è stata presa durante il dibattimento o che non deve essere preceduta da un dibattimento può essere presa mediante circolazione degli atti in caso d’unanimità e se nessun membro né il cancelliere del collegio giudicante chiede la seduta di discussione.
 
-### Sezione 3: Compiti della Corte dei reclami penali[^21]
+### Sezione 3: Compiti della Corte dei reclami penali[^24]
 
-###### Art. 19 ...[^22]
+###### Art. 19 ...[^25]
 
-<sup>1</sup> Alla Corte dei reclami penali competono i compiti assegnatile dagli articoli 37 e 65 capoverso 3 LOAP o da altre leggi federali.[^23]
+<sup>1</sup> Alla Corte dei reclami penali competono i compiti assegnatile dagli articoli 37 e 65 capoverso 3 LOAP o da altre leggi federali.[^26]
 
-<sup>2</sup> ...[^24]
+<sup>2</sup> ...[^27]
 
-<sup>3</sup> La Corte dei reclami penali giudica nella composizione di tre giudici, nella misura in cui non è competente la direzione della procedura (art. 395 CPP[^25] e 38 LOAP). Essa può prendere decisioni mediante circolazione degli atti in caso d’unanimità e se nessun membro né il cancelliere del collegio giudicante chiede la seduta di discussione.
+<sup>3</sup> La Corte dei reclami penali giudica nella composizione di tre giudici, nella misura in cui non è competente la direzione della procedura (art. 395 CPP[^28] e 38 LOAP). Essa può prendere decisioni mediante circolazione degli atti in caso d’unanimità e se nessun membro né il cancelliere del collegio giudicante chiede la seduta di discussione.
 
-### Sezione 4:[^26] Compiti della Corte d’appello
+### Sezione 4:[^29] Compiti della Corte d’appello
 
 ###### Art. 19a
 
@@ -272,17 +278,17 @@ I membri del Tribunale, i cancellieri e i rappresentanti delle parti partecipano
 
 ###### Art. 22 Principio di pubblicità in relazione all’amministrazione della giustizia
 
-<sup>1</sup> Secondo l’articolo 64 LOAP e le eccezioni ivi elencate si applica per analogia l’ordinanza del 24 maggio 2006[^27] sulla trasparenza.
+<sup>1</sup> Secondo l’articolo 64 LOAP e le eccezioni ivi elencate si applica per analogia l’ordinanza del 24 maggio 2006[^30] sulla trasparenza.
 
-<sup>2</sup> Il segretario generale può permettere l’accesso a un documento relativo all’amministrazione della giustizia conformemente alla legge del 17 dicembre 2004[^28] sulla trasparenza. Di regola, le richieste devono essere presentate per iscritto. Il richiedente deve firmare una nota che attesta la concessione del permesso d’accesso.
+<sup>2</sup> Il segretario generale può permettere l’accesso a un documento relativo all’amministrazione della giustizia conformemente alla legge del 17 dicembre 2004[^31] sulla trasparenza. Di regola, le richieste devono essere presentate per iscritto. Il richiedente deve firmare una nota che attesta la concessione del permesso d’accesso.
 
-<sup>3</sup> Se l’accesso è limitato, rinviato o rifiutato, il segretario generale ne informa il richiedente mediante decisione soggetta a ricorso ai sensi dell’articolo 5 della legge federale del 20 dicembre 1968[^29] sulla procedura amministrativa. Non vi è nessuna procedura di conciliazione. La possibilità d’interporre ricorso è disciplinata dagli articoli 82–89 della legge del 17 giugno 2005[^30] sul Tribunale federale.
+<sup>3</sup> Se l’accesso è limitato, rinviato o rifiutato, il segretario generale ne informa il richiedente mediante decisione soggetta a ricorso ai sensi dell’articolo 5 della legge federale del 20 dicembre 1968[^32] sulla procedura amministrativa. Non vi è nessuna procedura di conciliazione. La possibilità d’interporre ricorso è disciplinata dagli articoli 82–89 della legge del 17 giugno 2005[^33] sul Tribunale federale.
 
-<sup>4</sup> Per la riscossione degli emolumenti sono applicabili le disposizioni del regolamento del 31 marzo 2006[^31] sulle tasse amministrative del Tribunale federale. Se quest’ultima non contiene nessuna disposizione, gli emolumenti sono stabiliti secondo il tariffario allegato all’ordinanza del 24 maggio 2006 sulla trasparenza.
+<sup>4</sup> Per la riscossione degli emolumenti sono applicabili le disposizioni del regolamento del 31 marzo 2006[^34] sulle tasse amministrative del Tribunale federale. Se quest’ultima non contiene nessuna disposizione, gli emolumenti sono stabiliti secondo il tariffario allegato all’ordinanza del 24 maggio 2006 sulla trasparenza.
 
 ###### Art. 23 Diritto previgente: abrogazione
 
-Il regolamento del Tribunale penale federale del 20 giugno 2006[^32] è abrogato.
+Il regolamento del Tribunale penale federale del 20 giugno 2006[^35] è abrogato.
 
 ###### Art. 24 Entrata in vigore
 
@@ -303,20 +309,23 @@ Il presente regolamento entra in vigore il 1° gennaio 2011.
 [^13]: RS 312.0
 [^14]: Nuovo testo giusta il n. I dell’O del TPF del 21 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 4575).
 [^15]: RS 312.0
-[^16]: RS 312.0
-[^17]: La correzione del 18 ott. 2016 concerne soltanto il testo francese (RU 2016 3535).
-[^18]: Nuovo testo giusta il n. I dell’O del 23 ago. 2011, in vigore dal 1° gen. 2012 (RU 2011 4495).
-[^19]: Abrogato dal n. I dell’O del TPF del 21 ago. 2018, con effetto dal 1° gen. 2019 (RU 2018 4575).
-[^20]: Nuovo testo giusta il n. I dell’O del 23 ago. 2011, in vigore dal 1° gen. 2012 (RU 2011 4495).
-[^21]: Nuovo testo giusta il n. I dell’O del TPF del 21 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 4575).
+[^16]: Nuovo testo giusta il n. I dell’O del TPF del 9 mar. 2023, in vigore dal 1° giu. 2023 (RU 2023 210).
+[^17]: Nuovo testo giusta il n. I dell’O del TPF del 9 mar. 2023, in vigore dal 1° giu. 2023 (RU 2023 210).
+[^18]: Introdotto dal n. I dell’O del TPF del 9 mar. 2023, in vigore dal 1° giu. 2023 (RU 2023 210).
+[^19]: RS 312.0
+[^20]: La correzione del 18 ott. 2016 concerne soltanto il testo francese (RU 2016 3535).
+[^21]: Nuovo testo giusta il n. I dell’O del 23 ago. 2011, in vigore dal 1° gen. 2012 (RU 2011 4495).
 [^22]: Abrogato dal n. I dell’O del TPF del 21 ago. 2018, con effetto dal 1° gen. 2019 (RU 2018 4575).
 [^23]: Nuovo testo giusta il n. I dell’O del 23 ago. 2011, in vigore dal 1° gen. 2012 (RU 2011 4495).
-[^24]: Abrogato dal n. I dell’O del 23 ago. 2011, con effetto dal 1° gen. 2012 (RU 2011 4495).
-[^25]: RS 312.0
-[^26]: Introdotta dal n. I dell’O del TPF del 21 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 4575).
-[^27]: RS 152.31
-[^28]: RS 152.3
-[^29]: RS 172.021
-[^30]: RS 173.110
-[^31]: RS 173.110.210.2
-[^32]: [RU 2006 4459, 2008 2115]
+[^24]: Nuovo testo giusta il n. I dell’O del TPF del 21 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 4575).
+[^25]: Abrogato dal n. I dell’O del TPF del 21 ago. 2018, con effetto dal 1° gen. 2019 (RU 2018 4575).
+[^26]: Nuovo testo giusta il n. I dell’O del 23 ago. 2011, in vigore dal 1° gen. 2012 (RU 2011 4495).
+[^27]: Abrogato dal n. I dell’O del 23 ago. 2011, con effetto dal 1° gen. 2012 (RU 2011 4495).
+[^28]: RS 312.0
+[^29]: Introdotta dal n. I dell’O del TPF del 21 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 4575).
+[^30]: RS 152.31
+[^31]: RS 152.3
+[^32]: RS 172.021
+[^33]: RS 173.110
+[^34]: RS 173.110.210.2
+[^35]: [RU 2006 4459; 2008 2115]
