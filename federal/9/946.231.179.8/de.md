@@ -4,8 +4,8 @@ sr: "946.231.179.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/761"
 title: "Verordnung vom 5. Dezember 2014 über Massnahmen gegenüber Jemen"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/761/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2014-761-20220101-de-xml-2.xml"
+version: "2023-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/761/20230601/de/xml/fedlex-data-admin-ch-eli-cc-2014-761-20230601-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,11 +13,11 @@ format: "akn"
 
 Verordnung<br>über Massnahmen gegenüber Jemen
 
-vom 5. Dezember 2014 (Stand am 1. Januar 2022)
+vom 5. Dezember 2014 (Stand am 1. Juni 2023)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf Artikel 2 des Embargogesetzes vom 22. März 2002[^1] (EmbG), <br>in Ausführung der Resolutionen 2140 (2014), 2216 (2015) und 2511 (2020)[^2] <br>des Sicherheitsrats der Vereinten Nationen,[^3]
+gestützt auf Artikel 2 des Embargogesetzes vom 22. März 2002[^1] (EmbG), <br>in Ausführung der Resolutionen 2140 (2014), 2216 (2015), 2511 (2020) und 2664 (2022)[^2] des Sicherheitsrats der Vereinten Nationen,[^3]
 
 verordnet:
 
@@ -50,16 +50,27 @@ Gesperrt sind Gelder und wirtschaftliche Ressourcen im Eigentum oder unter Kontr
 
 <sup>3</sup>
 
-Das Staatssekretariat für Wirtschaft (SECO) kann Zahlungen aus gesperrten Konten, Übertragungen gesperrter Vermögenswerte sowie die Freigabe gesperrter wirtschaftlicher Ressourcen ausnahmsweise bewilligen zur:
+Das Verbot nach Absatz 2 gilt nicht für die Erbringung humanitärer Hilfe und für die Unterstützung anderer Tätigkeiten zur Deckung menschlicher Grundbedürfnisse durch:
+
+- a. die Vereinten Nationen, einschliesslich ihrer Programme, Fonds und sonstiger Einrichtungen und Stellen, sowie ihre Sonderorganisationen und verwandte Organisationen;
+- b. internationale Organisationen;
+- c. humanitäre Organisationen mit Beobachterstatus in der Generalversammlung der Vereinten Nationen und Mitglieder dieser Organisationen;
+- d. bilateral oder multilateral finanzierte nichtstaatliche Organisationen, die sich an den Plänen der Vereinten Nationen für humanitäre Hilfe, an den Plänen für Flüchtlingshilfemassnahmen, an anderen Appellen der Vereinten Nationen oder an vom Amt der Vereinten Nationen für die Koordinierung humanitärer Angelegenheiten (OCHA) koordinierten humanitären Strukturen beteiligen;
+- e. die Beschäftigten, Beitragsempfängerinnen und -empfänger, Tochtergesellschaften oder Durchführungspartner der in den Buchstaben a−d genannten Organisationen, soweit sie in dieser Eigenschaft handeln;
+- f. alle weiteren vom zuständigen Komitee des Sicherheitsrats der Vereinten Nationen bestimmten Akteure.[^8]
+
+<sup>4</sup>
+
+Das Staatssekretariat für Wirtschaft (SECO) kann Zahlungen aus gesperrten Konten, Übertragungen gesperrter Vermögenswerte und die Freigabe gesperrter wirtschaftlicher Ressourcen ausnahmsweise bewilligen zur:
 
 - a. Vermeidung von Härtefällen;
 - b. Erfüllung bestehender Verträge;
 - c. Erfüllung von Forderungen, die Gegenstand einer bestehenden gerichtlichen, administrativen oder schiedsgerichtlichen Massnahme oder Entscheidung sind; oder
-- d. Wahrung schweizerischer Interessen.
+- d. Wahrung schweizerischer Interessen.[^9]
 
-<sup>4</sup> Das SECO erteilt Bewilligungen nach Absatz 3 nach Rücksprache mit den zuständigen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten (EDA) und des Eidgenössischen Finanzdepartements (EFD) sowie, soweit anwendbar, nach Meldung an das zuständige Komitee des Sicherheitsrats der Vereinten Nationen und in Übereinstimmung mit den Beschlüssen dieses Komitees.[^8]
+<sup>5</sup> Es bewilligt Ausnahmen nach Absatz 4 nach Rücksprache mit den zuständigen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten (EDA) und des Eidgenössischen Finanzdepartements (EFD) sowie, falls anwendbar, nach Meldung an das zuständige Komitee des Sicherheitsrats der Vereinten Nationen und in Übereinstimmung mit den Beschlüssen dieses Komitees.[^10]
 
-###### Art. 1b[^9] Ausnahmen zu humanitären Zwecken
+###### Art. 1b[^11] Ausnahmen zu humanitären Zwecken
 
 Das SECO kann, nach Rücksprache mit den zuständigen Stellen des EDA und des EFD sowie in Übereinstimmung mit den Beschlüssen des zuständigen Komitees des Sicherheitsrats der Vereinten Nationen, Ausnahmen von den Verboten nach den Artikeln 1 und 1*a* bewilligen:
 
@@ -70,7 +81,7 @@ Das SECO kann, nach Rücksprache mit den zuständigen Stellen des EDA und des EF
 
 In dieser Verordnung bedeuten:
 
-- a.[^10] *Gelder:* finanzielle Vermögenswerte, einschliesslich Bargeld, Schecks, Geldforderungen, Wechsel, Geldanweisungen oder andere Zahlungsmittel, Guthaben, Schulden und Schuldenverpflichtungen, Wertpapiere und Schuldtitel, Wertpapierzertifikate, Obligationen, Schuldscheine, Optionsscheine, Pfandbriefe, Derivate; Zinserträge, Dividenden oder andere Einkünfte oder Wertzuwächse aus Vermögenswerten; Kredite, Rechte auf Verrechnung, Bürgschaften, Vertragserfüllungsgarantien oder andere finanzielle Zusagen; Akkreditive, Konnossemente, Sicherungsübereignungen, Dokumente zur Verbriefung von Anteilen an Fondsvermögen oder anderen Finanzressourcen und jedes andere Finanzierungsinstrument für Exporte;
+- a.[^12] *Gelder:* finanzielle Vermögenswerte, einschliesslich Bargeld, Schecks, Geldforderungen, Wechsel, Geldanweisungen oder andere Zahlungsmittel, Guthaben, Schulden und Schuldenverpflichtungen, Wertpapiere und Schuldtitel, Wertpapierzertifikate, Obligationen, Schuldscheine, Optionsscheine, Pfandbriefe, Derivate; Zinserträge, Dividenden oder andere Einkünfte oder Wertzuwächse aus Vermögenswerten; Kredite, Rechte auf Verrechnung, Bürgschaften, Vertragserfüllungsgarantien oder andere finanzielle Zusagen; Akkreditive, Konnossemente, Sicherungsübereignungen, Dokumente zur Verbriefung von Anteilen an Fondsvermögen oder anderen Finanzressourcen und jedes andere Finanzierungsinstrument für Exporte;
 - b. *Sperrung von Geldern:* die Verhinderung jeder Handlung, welche die Verwaltung oder die Nutzung der Gelder ermöglicht, mit Ausnahme von normalen Verwaltungshandlungen von Finanzinstituten;
 - c. *wirtschaftliche Ressourcen:* Vermögenswerte jeder Art, unabhängig davon, ob sie materiell oder immateriell, beweglich oder unbeweglich sind, insbesondere Immobilien und Luxusgüter, mit Ausnahme von Geldern nach Buchstabe a;
 - d. *Sperrung wirtschaftlicher Ressourcen:* die Verhinderung ihrer Verwendung zum Erwerb von Geldern, Waren oder Dienstleistungen, einschliesslich des Verkaufs, des Vermietens oder des Verpfändens solcher Ressourcen.
@@ -81,40 +92,40 @@ In dieser Verordnung bedeuten:
 
 <sup>2</sup>
 
-Das Staatssekretariat für Migration (SEM)[^11] kann Ausnahmen gewähren:
+Das Staatssekretariat für Migration (SEM)[^13] kann Ausnahmen gewähren:
 
 - a. wenn die Ein- oder Durchreise zur Durchführung eines Gerichtsverfahrens erforderlich ist;
-- b.[^12] in Übereinstimmung mit den Paragraphen 16 der Resolution 2140 (2014) und 3 der Resolution 2511 (2020) sowie den entsprechenden Beschlüssen des zuständigen Komitees des Sicherheitsrats der Vereinten Nationen.
+- b.[^14] in Übereinstimmung mit den Paragraphen 16 der Resolution 2140 (2014) und 3 der Resolution 2511 (2020) sowie den entsprechenden Beschlüssen des zuständigen Komitees des Sicherheitsrats der Vereinten Nationen.
 
 # 2. Abschnitt: Vollzug und Strafbestimmungen
 
 ###### Art. 4 Kontrolle und Vollzug
 
-<sup>1</sup> Das SECO überwacht den Vollzug der Massnahmen nach den Artikeln 1–1*b*.[^13]
+<sup>1</sup> Das SECO überwacht den Vollzug der Massnahmen nach den Artikeln 1–1*b*.[^15]
 
 <sup>2</sup> Das SEM überwacht den Vollzug des Ein- und Durchreiseverbots nach Artikel 3.
 
-<sup>3</sup> Die Kontrolle an der Grenze obliegt dem Bundesamt für Zoll und Grenzsicherheit[^14].
+<sup>3</sup> Die Kontrolle an der Grenze obliegt dem Bundesamt für Zoll und Grenzsicherheit[^16].
 
 <sup>4</sup> Die zuständigen Behörden ergreifen auf Anweisung des SECO die für die Sperrung wirtschaftlicher Ressourcen notwendigen Massnahmen, zum Beispiel die Anmerkung einer Verfügungssperre im Grundbuch oder die Pfändung oder Versiegelung von Luxusgütern.
 
 ###### Art. 5 Meldepflichten
 
-<sup>1</sup> Personen und Institutionen, die Gelder halten oder verwalten oder von wirtschaftlichen Ressourcen wissen, von denen anzunehmen ist, dass sie unter die Sperrung nach Artikel 1*a* Absatz 1 fallen, müssen diese dem SECO unverzüglich melden.[^15]
+<sup>1</sup> Personen und Institutionen, die Gelder halten oder verwalten oder von wirtschaftlichen Ressourcen wissen, von denen anzunehmen ist, dass sie unter die Sperrung nach Artikel 1*a* Absatz 1 fallen, müssen diese dem SECO unverzüglich melden.[^17]
 
 <sup>2</sup> Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Wert der gesperrten Gelder und wirtschaftlichen Ressourcen enthalten.
 
 ###### Art. 6 Strafbestimmungen
 
-<sup>1</sup> Wer gegen Artikel 1, 1*a* oder 3 verstösst, wird nach Artikel 9 EmbG bestraft.[^16]
+<sup>1</sup> Wer gegen Artikel 1, 1*a* oder 3 verstösst, wird nach Artikel 9 EmbG bestraft.[^18]
 
 <sup>2</sup> Wer gegen Artikel 5 verstösst, wird nach Artikel 10 EmbG bestraft.
 
 <sup>3</sup> Verstösse nach den Artikeln 9 und 10 EmbG werden vom SECO verfolgt und beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
-# 3. Abschnitt: Automatische Übernahme von Listen und Inkrafttreten[^17]
+# 3. Abschnitt: Automatische Übernahme von Listen und Inkrafttreten[^19]
 
-###### Art. 7[^18] Automatische Übernahme von Listen der natürlichen und juristischen Personen, Gruppen und Organisationen, die Gegenstand von Sanktionen sind
+###### Art. 7[^20] Automatische Übernahme von Listen der natürlichen und juristischen Personen, Gruppen und Organisationen, die Gegenstand von Sanktionen sind
 
 Die Listen, die der Sicherheitsrat der Vereinten Nationen bzw. das zuständige Komitee des Sicherheitsrats der Vereinten Nationen betreffend natürliche und juristische Personen, Gruppen und Organisationen erlassen oder aktualisiert hat (Anhang), werden automatisch übernommen. Die Einträge nach dem Anhang werden weder in der Amtlichen Sammlung des Bundesrechts (AS) noch in der Systematischen Sammlung des Bundesrechts (SR) veröffentlicht.
 
@@ -130,27 +141,29 @@ Anhang
 
 **Anmerkung**
 
-1. Dieser Anhang entspricht den Listen der vom Sicherheitsrat der Vereinten Nationen bzw. der vom zuständigen Komitee des Sicherheitsrats der Vereinten Nationen bezeichneten natürlichen und juristischen Personen, Gruppen und Organisationen.[^19]
+1. Dieser Anhang entspricht den Listen der vom Sicherheitsrat der Vereinten Nationen bzw. der vom zuständigen Komitee des Sicherheitsrats der Vereinten Nationen bezeichneten natürlichen und juristischen Personen, Gruppen und Organisationen.[^21]
 
-2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.[^20]
+2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.[^22]
 
 [^1]: SR 946.231
-[^2]: Die Texte der Resolutionen des Sicherheitsrats der Vereinten Nationen können im Internet unter folgender Adresse abgerufen werden: www.un.org > Peace and Security > Security Council > Documents > Resolutions.
-[^3]: Fassung gemäss Ziff. I der V vom 27. Mai 2020, in Kraft seit 15. Juni 2020 (AS 2020 2071).
+[^2]: Die Resolutionen sind auf Französisch und Englisch abrufbar unter www.un.org/securitycouncil/fr >Sanctions > Comité des sanctions > Résolutions.
+[^3]: Fassung gemäss Ziff. I 14 der V vom 26. April 2023 über die Ausnahme von bestimmten Zwangsmassnahmen für die Erbringung humanitärer Hilfe und für die Unterstützung anderer Tätigkeiten zur Deckung menschlicher Grundbedürfnisse, in Kraft seit 1. Juni 2023 (AS 2023 236).
 [^4]: Eingefügt durch Ziff. I der V vom 12. Juni 2015, in Kraft seit 12. Juni 2015 (AS 2015 2031).
 [^5]: SR 946.202
 [^6]: SR 514.51
 [^7]: Ursprünglich: Art. 1.
-[^8]: Fassung gemäss Ziff. I der V vom 27. Mai 2020, in Kraft seit 15. Juni 2020 (AS 2020 2071).
-[^9]: Eingefügt durch Ziff. I der V vom 27. Mai 2020, in Kraft seit 15. Juni 2020 (AS 2020 2071).
-[^10]: Die Berichtigung vom 25. Aug. 2020 betrifft nur den französischen und italienischen Text (AS 2020 3607).
-[^11]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
-[^12]: Fassung gemäss Ziff. I der V vom 27. Mai 2020, in Kraft seit 15. Juni 2020 (AS 2020 2071).
-[^13]: Fassung gemäss Ziff. I der V vom 27. Mai 2020, in Kraft seit 15. Juni 2020 (AS 2020 2071).
-[^14]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
-[^15]: Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 12. Juni 2015 (AS 2015 2031).
-[^16]: Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 12. Juni 2015 (AS 2015 2031).
-[^17]: Fassung gemäss Ziff. I 16 der V vom 4. März 2016 über die automatische Übernahme von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016 (AS 2016 671).
-[^18]: Fassung gemäss Ziff. I 16 der V vom 4. März 2016 über die automatische Übernahme von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016 (AS 2016 671).
-[^19]: Die Liste ist im Internet unter folgender Adresse abrufbar: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > 2140 Sanctions Committee (Yemen) > Sanctions List Materials.
-[^20]: Die Datenbank SESAM ist im Internet frei zugänglich unter: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt werden.
+[^8]: Fassung gemäss Ziff. I 14 der V vom 26. April 2023 über die Ausnahme von bestimmten Zwangsmassnahmen für die Erbringung humanitärer Hilfe und für die Unterstützung anderer Tätigkeiten zur Deckung menschlicher Grundbedürfnisse, in Kraft seit 1. Juni 2023 (AS 2023 236).
+[^9]: Fassung gemäss Ziff. I 14 der V vom 26. April 2023 über die Ausnahme von bestimmten Zwangsmassnahmen für die Erbringung humanitärer Hilfe und für die Unterstützung anderer Tätigkeiten zur Deckung menschlicher Grundbedürfnisse, in Kraft seit 1. Juni 2023 (AS 2023 236).
+[^10]: Eingefügt durch Ziff. I 14 der V vom 26. April 2023 über die Ausnahme von bestimmten Zwangsmassnahmen für die Erbringung humanitärer Hilfe und für die Unterstützung anderer Tätigkeiten zur Deckung menschlicher Grundbedürfnisse, in Kraft seit 1. Juni 2023 (AS 2023 236).
+[^11]: Eingefügt durch Ziff. I der V vom 27. Mai 2020, in Kraft seit 15. Juni 2020 (AS 2020 2071).
+[^12]: Die Berichtigung vom 25. Aug. 2020 betrifft nur den französischen und italienischen Text (AS 2020 3607).
+[^13]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
+[^14]: Fassung gemäss Ziff. I der V vom 27. Mai 2020, in Kraft seit 15. Juni 2020 (AS 2020 2071).
+[^15]: Fassung gemäss Ziff. I der V vom 27. Mai 2020, in Kraft seit 15. Juni 2020 (AS 2020 2071).
+[^16]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
+[^17]: Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 12. Juni 2015 (AS 2015 2031).
+[^18]: Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 12. Juni 2015 (AS 2015 2031).
+[^19]: Fassung gemäss Ziff. I 16 der V vom 4. März 2016 über die automatische Übernahme von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016 (AS 2016 671).
+[^20]: Fassung gemäss Ziff. I 16 der V vom 4. März 2016 über die automatische Übernahme von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016 (AS 2016 671).
+[^21]: Die Liste ist im Internet unter folgender Adresse abrufbar: www.un.org/securitycouncil/fr > Sanctions > Comité des sanctions 2140 (Yémen) > Matériaux relatifs à la liste de sanctions.
+[^22]: Die Datenbank SESAM ist im Internet frei zugänglich unter: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt werden.
