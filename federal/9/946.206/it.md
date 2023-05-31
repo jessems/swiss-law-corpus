@@ -4,8 +4,8 @@ sr: "946.206"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1316_1316_1316"
 title: "Ordinanza del 7 agosto 1990 che istituisce misure economiche nei confronti della Repubblica dell'Iraq"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1316_1316_1316/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1990-1316_1316_1316-20220101-it-xml-2.xml"
+version: "2023-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1316_1316_1316/20230601/it/xml/fedlex-data-admin-ch-eli-cc-1990-1316_1316_1316-20230601-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>che istituisce misure economiche nei confronti<br>della Repubblica dell’Iraq<sup>[^1]</sup>
 
-del 7 agosto 1990 (Stato 1° gennaio 2022)
+del 7 agosto 1990 (Stato 1° giugno 2023)
 
 Il Consiglio federale svizzero,
 
@@ -23,17 +23,17 @@ ordina:
 
 ###### Art. 1[^4] Beni d’armamento
 
-<sup>1</sup> Sono vietate la fornitura, la vendita e l’attività di mediazione di beni d’armamento a destinatari nella Repubblica dell’Iraq, fatti salvi il Governo iracheno e la forza multinazionale ai sensi della Risoluzione 1546 (2004) del Consiglio di sicurezza.[^5]
+<sup>1</sup> Sono vietate la fornitura, la vendita e l’attività di mediazione di beni d’armamento a destinatari nella Repubblica dell’Iraq, fatti salvi il Governo iracheno e la forza multinazionale ai sensi della risoluzione 1546 (2004)[^5] del Consiglio di sicurezza delle Nazioni Unite.[^6]
 
-<sup>2</sup> Il capoverso 1 si applica in quanto non siano applicabili la legge del 13 dicembre 1996[^6] sul materiale bellico e la legge del 13 dicembre 1996[^7] sul controllo dei beni a duplice impiego come pure le relative ordinanze d’esecuzione.
+<sup>2</sup> Il capoverso 1 si applica in quanto non siano applicabili la legge del 13 dicembre 1996[^7] sul materiale bellico e la legge del 13 dicembre 1996[^8] sul controllo dei beni a duplice impiego come pure le relative ordinanze d’esecuzione.
 
-###### Art. 1a[^8] Beni culturali
+###### Art. 1a[^9] Beni culturali
 
 <sup>1</sup> Sono vietati l’importazione, il transito e l’esportazione come pure la vendita, la distribuzione, l’attività di mediazione, l’acquisto e qualsiasi altra forma di trasferimento di beni culturali iracheni rubati nella Repubblica dell’Iraq, sottratti ai loro proprietari contro la loro volontà o esportati illegalmente dalla Repubblica dell’Iraq dopo il 2 agosto 1990.
 
 <sup>2</sup> L’esportazione illegale di un bene culturale iracheno è presunta allorché sia provato che esso si trovava nella Repubblica dell’Iraq dopo il 2 agosto 1990.
 
-###### Art. 2[^9] Blocco degli averi e delle risorse economiche[^10]
+###### Art. 2[^10] Blocco degli averi e delle risorse economiche[^11]
 
 <sup>1</sup>
 
@@ -41,36 +41,36 @@ Sono bloccati gli averi e risorse economiche:
 
 - a. di proprietà o sotto il controllo del precedente Governo iracheno oppure sotto il controllo di imprese o enti controllati dal precedente Governo iracheno. Il blocco non riguarda gli averi e le risorse economiche delle rappresentanze irachene in Svizzera nonché gli averi e le risorse economiche investiti in Svizzera da imprese o enti pubblici iracheni dopo il 22 maggio 2003 o che sono stati versati in loro favore o trasferiti loro dopo tale data;
 - b. di proprietà o sotto il controllo di alti pubblici ufficiali del precedente Governo iracheno e dei loro famigliari diretti;
-- c. di proprietà o sotto il controllo di imprese o enti controllati a loro volta da persone di cui alla lettera b o gestiti da persone che agiscono in nome o secondo le istruzioni delle suddette persone.[^11]
+- c. di proprietà o sotto il controllo di imprese o enti controllati a loro volta da persone di cui alla lettera b o gestiti da persone che agiscono in nome o secondo le istruzioni delle suddette persone.[^12]
 
-<sup>2</sup> Le persone fisiche, imprese o enti interessati dalle misure menzionate nel capoverso 1 sono elencati nell’allegato.[^12]
+<sup>2</sup> Le persone fisiche, imprese o enti interessati dalle misure menzionate nel capoverso 1 sono elencati nell’allegato.[^13]
 
-<sup>3</sup> D’intesa con gli uffici competenti del Dipartimento federale degli affari esteri e del Dipartimento delle finanze, il Segretariato di Stato dell’economia (SECO) può eccezionalmente autorizzare prelievi da conti bloccati, trasferimenti di valori patrimoniali bloccati nonché la liberazione delle risorse economiche bloccate se servono a tutelare interessi svizzeri o a prevenire casi di rigore.[^13]
+<sup>3</sup> D’intesa con gli uffici competenti del Dipartimento federale degli affari esteri e del Dipartimento delle finanze, il Segretariato di Stato dell’economia (SECO) può eccezionalmente autorizzare prelievi da conti bloccati, trasferimenti di valori patrimoniali bloccati nonché la liberazione delle risorse economiche bloccate se servono a tutelare interessi svizzeri o a prevenire casi di rigore.[^14]
 
-###### Art. 2a[^14] Dichiarazioni obbligatorie[^15]
+###### Art. 2a[^15] Dichiarazioni obbligatorie[^16]
 
-<sup>1</sup> Le persone e le istituzioni che detengono o amministrano averi presumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 2 capoverso 1 devono dichiararli senza indugio al SECO.[^16]
+<sup>1</sup> Le persone e le istituzioni che detengono o amministrano averi presumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 2 capoverso 1 devono dichiararli senza indugio al SECO.[^17]
 
-<sup>1bis</sup> Le persone e le istituzioni che sono a conoscenza di risorse economiche presumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 2 capoverso 1 devono dichiararli senza indugio al SECO.[^17]
+<sup>1bis</sup> Le persone e le istituzioni che sono a conoscenza di risorse economiche presumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 2 capoverso 1 devono dichiararli senza indugio al SECO.[^18]
 
-<sup>2</sup> La dichiarazione deve indicare il nome del beneficiario, l’oggetto e l’importo degli averi e delle risorse economiche bloccati.[^18]
+<sup>2</sup> La dichiarazione deve indicare il nome del beneficiario, l’oggetto e l’importo degli averi e delle risorse economiche bloccati.[^19]
 
-<sup>3</sup> Le persone e le istituzioni in possesso di beni culturali secondo l’articolo 1*a* devono dichiararli senza indugio all’Ufficio federale della cultura.[^19]
+<sup>3</sup> Le persone e le istituzioni in possesso di beni culturali secondo l’articolo 1*a* devono dichiararli senza indugio all’Ufficio federale della cultura.[^20]
 
-###### Art. 2b[^20] Definizioni
+###### Art. 2b[^21] Definizioni
 
 Ai sensi della presente ordinanza valgono le seguenti definizioni:
 
-- a.[^21] *averi*: valori patrimoniali, compresi denaro contante, assegni, crediti monetari, cambiali, ordini o altri strumenti di pagamento, depositi, debiti e ricognizioni di debito, cartevalori e titoli di debito, certificati azionari, obbligazioni, titoli di credito, opzioni, obbligazioni fondiarie, derivati; interessi, dividendi o altri redditi o plusvalori generati da valori patrimoniali; crediti, diritti a compensazione, garanzie, fideiussioni o altri impegni finanziari; accrediti, polizze di carico, trasferimenti della proprietà a titolo di garanzia, documenti che attestino la detenzione di quote di fondi o altre risorse finanziarie e qualsiasi altro strumento di finanziamento delle esportazioni;
+- a.[^22] *averi*: valori patrimoniali, compresi denaro contante, assegni, crediti monetari, cambiali, ordini o altri strumenti di pagamento, depositi, debiti e ricognizioni di debito, cartevalori e titoli di debito, certificati azionari, obbligazioni, titoli di credito, opzioni, obbligazioni fondiarie, derivati; interessi, dividendi o altri redditi o plusvalori generati da valori patrimoniali; crediti, diritti a compensazione, garanzie, fideiussioni o altri impegni finanziari; accrediti, polizze di carico, trasferimenti della proprietà a titolo di garanzia, documenti che attestino la detenzione di quote di fondi o altre risorse finanziarie e qualsiasi altro strumento di finanziamento delle esportazioni;
 - b. *blocco degli averi*: impedimento di ogni atto che permetta la gestione o l’utilizzazione degli averi, fatte salve le normali operazioni effettuate dagli istituti finanziari;
-- c.[^22] *risorse economiche:* i valori patrimoniali di ogni genere, indipendentemente dal fatto che siano, materiali o immateriali, mobili o immobili, in particolare gli immobili e i beni di lusso, fatti salvi gli averi di cui alla lettera a;
-- d.[^23] *blocco delle risorse economiche**:* l’impedimento del loro impiego per acquisire averi, merci o servizi, ivi comprese la vendita, la locazione o la costituzione in pegno di tali risorse.
+- c.[^23] *risorse economiche:* i valori patrimoniali di ogni genere, indipendentemente dal fatto che siano, materiali o immateriali, mobili o immobili, in particolare gli immobili e i beni di lusso, fatti salvi gli averi di cui alla lettera a;
+- d.[^24] *blocco delle risorse economiche**:* l’impedimento del loro impiego per acquisire averi, merci o servizi, ivi comprese la vendita, la locazione o la costituzione in pegno di tali risorse.
 
-###### Art. 2c[^24] Esecuzione del blocco delle risorse economiche
+###### Art. 2c[^25] Esecuzione del blocco delle risorse economiche
 
 Su indicazione del SECO, le autorità competenti adottano i provvedimenti necessari al blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di un divieto di disporre dei beni oppure il pignoramento o il suggellamento di beni di lusso.
 
-###### Art. 3[^25] Prestazioni di garanzia
+###### Art. 3[^26] Prestazioni di garanzia
 
 È vietato soddisfare prestazioni di garanzia nei confronti delle persone menzionate qui di seguito, se riconducibili a un contratto o a un affare la cui esecuzione è stata pregiudicata direttamente o indirettamente da misure decise dal Consiglio di sicurezza delle Nazioni Unite nell’ambito della risoluzione 661 (1990) e delle risoluzioni ad essa correlate:
 
@@ -78,9 +78,9 @@ Su indicazione del SECO, le autorità competenti adottano i provvedimenti necess
 - b. persone fisiche o giuridiche nella Repubblica dell’Iraq;
 - c. persone fisiche o giuridiche che agiscono direttamente o indirettamente per conto o a favore di una delle persone menzionate nelle lettere a e b.
 
-###### Art. 4[^26]
+###### Art. 4[^27]
 
-###### Art. 4a[^27] Immunità
+###### Art. 4a[^28] Immunità
 
 Non possono essere sequestrati o pignorati:
 
@@ -88,31 +88,31 @@ Non possono essere sequestrati o pignorati:
 - b. le polizze di carico e altri documenti come pure i pagamenti in relazione a esportazioni secondo la lettera a;
 - c. il ricavato della vendita di petrolio e di prodotti petroliferi secondo la lettera a.
 
-###### Art. 4b[^28]
+###### Art. 4b[^29]
 
-###### Art. 4c[^29] Controllo
+###### Art. 4c[^30] Controllo
 
 <sup>1</sup> Il SECO effettua i controlli.
 
-<sup>2</sup> Il controllo al confine compete all’Ufficio federale della dogana e della sicurezza dei confini[^30].
+<sup>2</sup> Il controllo al confine compete all’Ufficio federale della dogana e della sicurezza dei confini[^31].
 
-<sup>3</sup> Il controllo delle misure in materia di beni culturali spetta all’Ufficio federale della cultura.[^31]
+<sup>3</sup> Il controllo delle misure in materia di beni culturali spetta all’Ufficio federale della cultura.[^32]
 
-###### Art. 5[^32] Disposizioni penali
+###### Art. 5[^33] Disposizioni penali
 
-<sup>1</sup> Chiunque viola gli articoli 1, 1*a*, 2 o 3 della presente ordinanza è punito conformemente all’articolo 9 LEmb.[^33]
+<sup>1</sup> Chiunque viola gli articoli 1, 1*a*, 2 o 3 della presente ordinanza è punito conformemente all’articolo 9 LEmb.[^34]
 
-<sup>1bis</sup> Chiunque viola l’articolo 2*a* della presente ordinanza è punito conformemente all’articolo 10 LEmb.[^34]
+<sup>1bis</sup> Chiunque viola l’articolo 2*a* della presente ordinanza è punito conformemente all’articolo 10 LEmb.[^35]
 
 <sup>2</sup> Le infrazioni punibili conformemente agli articoli 9 e 10 LEmb sono perseguite e giudicate dal SECO; esso può ordinare sequestri o confische.
 
 <sup>3</sup> Sono fatti salvi gli articoli 11 e 14 capoverso 2 LEmb.
 
-###### Art. 5a[^35] Recepimento automatico di liste di persone, imprese o enti soggetti alle sanzioni
+###### Art. 5a[^36] Recepimento automatico di liste di persone, imprese o enti soggetti alle sanzioni
 
 Le liste delle persone fisiche, imprese o enti, emanate o aggiornate dal Consiglio di sicurezza delle Nazioni Unite ovvero dal comitato competente del Consiglio di sicurezza delle Nazioni Unite (allegato), sono recepite automaticamente. La pubblicazione delle voci secondo l’Allegato non è prevista né nella Raccolta ufficiale delle leggi federali (RU) né nella Raccolta sistematica del diritto federale (RS).
 
-###### Art. 6[^36]
+###### Art. 6[^37]
 
 ###### Art. 7 Disposizioni transitorie e entrata in vigore
 
@@ -128,45 +128,46 @@ Allegato
 
 **Nota bene**
 
-1. Il presente allegato corrisponde alle liste delle persone fisiche, imprese ed enti indicati dal Consiglio di sicurezza delle Nazioni Unite o dal comitato competente del Consiglio di sicurezza delle Nazioni Unite[^37].
+1. Il presente allegato corrisponde alle liste delle persone fisiche, imprese ed enti indicati dal Consiglio di sicurezza delle Nazioni Unite o dal comitato competente del Consiglio di sicurezza delle Nazioni Unite[^38].
 
-2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions Management) il giorno feriale successivo al comunicato delle Nazioni Unite[^38].
+2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions Management) il giorno feriale successivo al comunicato delle Nazioni Unite[^39].
 
 [^1]: Nuovo testo giusta il n. I dell’O dell’11 mar. 1991, in vigore dal 12 mar. 2091 (RU 1991 784).
 [^2]: RS 946.231
 [^3]: Nuovo testo giusta il n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 3955).
 [^4]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 25 giu. 2003 (RU 2003 1887).
-[^5]: Nuovo testo giusta il n. I dell’O del 3 nov. 2004, in vigore dal 10 nov. 2004 (RU 2004 4553).
-[^6]: RS 514.51
-[^7]: RS 946.202
-[^8]: Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 25 giu. 2003 (RU 2003 1887).
-[^9]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 25 giu. 2003 (RU 2003 1887).
-[^10]: Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 20 mag. 2004 (RU 2004 2581).
+[^5]: La risoluzione è consultabile in francese e inglese all’indirizzo www.un.org/securitycouncil/fr > Sanctions > Comité des sanctions > Résolutions.
+[^6]: Nuovo testo giusta il n. I 2 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
+[^7]: RS 514.51
+[^8]: RS 946.202
+[^9]: Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 25 giu. 2003 (RU 2003 1887).
+[^10]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 25 giu. 2003 (RU 2003 1887).
 [^11]: Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 20 mag. 2004 (RU 2004 2581).
-[^12]: Nuovo testo giusta il n. I 2 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
-[^13]: Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 20 mag. 2004 (RU 2004 2581).
-[^14]: Introdotto dal n. I dell’O del 9 apr. 2003, in vigore dal 10 apr. 2003 (RU 2003 864).
-[^15]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 25 giu. 2003 (RU 2003 1887).
+[^12]: Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 20 mag. 2004 (RU 2004 2581).
+[^13]: Nuovo testo giusta il n. I 2 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
+[^14]: Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 20 mag. 2004 (RU 2004 2581).
+[^15]: Introdotto dal n. I dell’O del 9 apr. 2003, in vigore dal 10 apr. 2003 (RU 2003 864).
 [^16]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 25 giu. 2003 (RU 2003 1887).
-[^17]: Introdotto dal n. I dell’O del 18 mag. 2004, in vigore dal 20 mag. 2004 (RU 2004 2581).
-[^18]: Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 20 mag. 2004 (RU 2004 2581).
-[^19]: Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 25 giu. 2003 (RU 2003 1887).
-[^20]: Introdotto dal n. I dell’O del 9 apr. 2003, in vigore dal 10 apr. 2003 (RU 2003 864).
-[^21]: Correzione del 25 ago. 2020 (RU 2020 3607).
-[^22]: Introdotta dal n. I dell’O del 18 mag. 2004, in vigore dal 20 mag. 2004 (RU 2004 2581).
+[^17]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 25 giu. 2003 (RU 2003 1887).
+[^18]: Introdotto dal n. I dell’O del 18 mag. 2004, in vigore dal 20 mag. 2004 (RU 2004 2581).
+[^19]: Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 20 mag. 2004 (RU 2004 2581).
+[^20]: Introdotto dal n. I dell’O del 28 mag. 2003, in vigore dal 25 giu. 2003 (RU 2003 1887).
+[^21]: Introdotto dal n. I dell’O del 9 apr. 2003, in vigore dal 10 apr. 2003 (RU 2003 864).
+[^22]: Correzione del 25 ago. 2020 (RU 2020 3607).
 [^23]: Introdotta dal n. I dell’O del 18 mag. 2004, in vigore dal 20 mag. 2004 (RU 2004 2581).
-[^24]: Introdotto dal n. I dell’O del 18 mag. 2004, in vigore dal 20 mag. 2004 (RU 2004 2581).
-[^25]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 25 giu. 2003 (RU 2003 1887).
-[^26]: Abrogato dal n. I dell’O del 28 mag. 2003, con effetto dal 25 giu. 2003 (RU 2003 1887).
-[^27]: Introdotto dal n. I dell’O del 26 giu. 1996 (RU 1996 1995). Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 25 giu. 2003 (RU 2003 1887).
-[^28]: Introdotto dal n. I dell’O del 26 giu. 1996 (RU 1996 1995). Abrogato dal n. I dell’O del 30 ott. 2002, con effetto dal 1° gen. 2003 (RU 2002 3959).
-[^29]: Introdotto dal n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 3959).
-[^30]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
-[^31]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 25 giu. 2003 (RU 2003 1887).
-[^32]: Nuovo testo giusta il n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 3959).
-[^33]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 25 giu. 2003 (RU 2003 1887).
-[^34]: Introdotto dal n. I dell’O del 9 apr. 2003, in vigore dal 10 apr. 2003 (RU 2003 864).
-[^35]: Introdotto dal n. I dell’O del 26 giu. 1996 (RU 1996 1995). Nuovo testo giusta il n. I 2 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
-[^36]: Abrogato dal n. I dell’O del 28 mag. 2003, con effetto dal 25 giu. 2003 (RU 2003 1887).
-[^37]: La lista è consultabile ai seguenti indirizzi Internet: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > 1518 Sanctions Committee (Iraq) > Sanctions List Materials.
-[^38]: La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni. È possibile ordinare la lista in formato cartaceo a: SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.
+[^24]: Introdotta dal n. I dell’O del 18 mag. 2004, in vigore dal 20 mag. 2004 (RU 2004 2581).
+[^25]: Introdotto dal n. I dell’O del 18 mag. 2004, in vigore dal 20 mag. 2004 (RU 2004 2581).
+[^26]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 25 giu. 2003 (RU 2003 1887).
+[^27]: Abrogato dal n. I dell’O del 28 mag. 2003, con effetto dal 25 giu. 2003 (RU 2003 1887).
+[^28]: Introdotto dal n. I dell’O del 26 giu. 1996 (RU 1996 1995). Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 25 giu. 2003 (RU 2003 1887).
+[^29]: Introdotto dal n. I dell’O del 26 giu. 1996 (RU 1996 1995). Abrogato dal n. I dell’O del 30 ott. 2002, con effetto dal 1° gen. 2003 (RU 2002 3959).
+[^30]: Introdotto dal n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 3959).
+[^31]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
+[^32]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 25 giu. 2003 (RU 2003 1887).
+[^33]: Nuovo testo giusta il n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 3959).
+[^34]: Nuovo testo giusta il n. I dell’O del 28 mag. 2003, in vigore dal 25 giu. 2003 (RU 2003 1887).
+[^35]: Introdotto dal n. I dell’O del 9 apr. 2003, in vigore dal 10 apr. 2003 (RU 2003 864).
+[^36]: Introdotto dal n. I dell’O del 26 giu. 1996 (RU 1996 1995). Nuovo testo giusta il n. I 2 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
+[^37]: Abrogato dal n. I dell’O del 28 mag. 2003, con effetto dal 25 giu. 2003 (RU 2003 1887).
+[^38]: La lista è consultabile ai seguenti indirizzi Internet: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > 1518 Sanctions Committee (Iraq) > Sanctions List Materials.
+[^39]: La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni. È possibile ordinare la lista in formato cartaceo a: SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.

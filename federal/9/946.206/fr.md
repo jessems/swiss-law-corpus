@@ -4,8 +4,8 @@ sr: "946.206"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1316_1316_1316"
 title: "Ordonnance du 7 août 1990 instituant des mesures économiques envers la République d'Irak"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1316_1316_1316/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1990-1316_1316_1316-20220101-fr-xml-2.xml"
+version: "2023-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1316_1316_1316/20230601/fr/xml/fedlex-data-admin-ch-eli-cc-1990-1316_1316_1316-20230601-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance <br>instituant des mesures économiques envers <br>la République d’Irak[^1]
 
-du 7 août 1990 (État le 1<sup>er</sup> janvier 2022)
+du 7 août 1990 (État le 1<sup>er</sup> juin 2023)
 
 Le Conseil fédéral suisse,
 
@@ -23,17 +23,17 @@ arrête:
 
 ###### Art. 1[^4] Interdiction de fournir des biens d’équipement militaires
 
-<sup>1</sup> Sont interdits la fourniture, la vente et le courtage de biens d’armement à tous les destinataires en Irak à l’exception du gouvernement de l’Irak ou de la force multinationale au sens de la résolution 1546 (2004) du Conseil de sécurité.[^5]
+<sup>1</sup> Sont interdits la fourniture, la vente et le courtage de biens d’armement à tous les destinataires en Irak à l’exception du gouvernement de l’Irak ou de la force multinationale au sens de la résolution 1546 (2004)[^5] du Conseil de sécurité des Nations Unies.[^6]
 
-<sup>2</sup> L’al. 1 ne s’applique que dans la mesure où la loi fédérale du 13 décembre 1996 sur le matériel de guerre[^6] et la loi du 13 décembre 1996 sur le contrôle des biens[^7] ainsi que leurs ordonnances d’application ne sont pas applicables.
+<sup>2</sup> L’al. 1 ne s’applique que dans la mesure où la loi fédérale du 13 décembre 1996 sur le matériel de guerre[^7] et la loi du 13 décembre 1996 sur le contrôle des biens[^8] ainsi que leurs ordonnances d’application ne sont pas applicables.
 
-###### Art. 1a[^8] Biens culturels
+###### Art. 1a[^9] Biens culturels
 
 <sup>1</sup> Sont interdits l’importation, le transit, l’exportation, le commerce, le courtage, l’acquisition et toute autre forme de transfert de biens culturels irakiens qui ont été volés en République d’Irak, soustraits de la maîtrise de leurs ayants droits en Irak et contre la volonté de ces derniers ou exportés illégalement hors de la République d’Irak depuis le 2 août 1990.
 
 <sup>2</sup> L’exportation illégale d’un bien culturel irakien est présumée lorsqu’il est établi que celui-ci se trouvait en République d’Irak après le 2 août 1990.
 
-###### Art. 2[^9] Gel des avoirs et des ressources économiques[^10]
+###### Art. 2[^10] Gel des avoirs et des ressources économiques[^11]
 
 <sup>1</sup>
 
@@ -41,78 +41,78 @@ Sont gelés les avoirs et les ressources économiques:
 
 - a. appartenant à ou sous contrôle de l’ancien gouvernement irakien ou d’entreprises ou de corporations sous le contrôle de celui-ci. Ne tombent pas sous le coup de ce gel les avoirs et les ressources économiques des représentations irakiennes en Suisse ainsi que les avoirs et les ressources économiques qui ont été déposés en Suisse par des entreprises ou des corporations publiques irakiennes ou qui leur ont été versés ou transférés après le 22 mai 2003;
 - b. appartenant à ou sous contrôle de hauts responsables de l’ancien gouvernement irakien ou des membres de leurs proches familles;
-- c. appartenant à ou sous contrôle d’entreprises ou de corporations elles-mêmes contrôlées par des personnes visées par la let. b ou gérées par des personnes agissant au nom ou selon les instructions de personnes visées par la let. b.[^11]
+- c. appartenant à ou sous contrôle d’entreprises ou de corporations elles-mêmes contrôlées par des personnes visées par la let. b ou gérées par des personnes agissant au nom ou selon les instructions de personnes visées par la let. b.[^12]
 
-<sup>2</sup> Les personnes physiques, entreprises et corporations visées par les mesures prévues à l’al. 1 sont mentionnées en annexe.[^12]
+<sup>2</sup> Les personnes physiques, entreprises et corporations visées par les mesures prévues à l’al. 1 sont mentionnées en annexe.[^13]
 
-<sup>3</sup> Le Secrétariat d’État à l’économie (SECO) peut, après avoir consulté les offices compétents du Département fédéral des affaires étrangères et du Département fédéral des finances, autoriser des versements prélevés sur des comptes bloqués, des transferts de biens en capital gelés et le déblocage de ressources économiques gelées afin de protéger des intérêts suisses ou de prévenir des cas de rigueur.[^13]
+<sup>3</sup> Le Secrétariat d’État à l’économie (SECO) peut, après avoir consulté les offices compétents du Département fédéral des affaires étrangères et du Département fédéral des finances, autoriser des versements prélevés sur des comptes bloqués, des transferts de biens en capital gelés et le déblocage de ressources économiques gelées afin de protéger des intérêts suisses ou de prévenir des cas de rigueur.[^14]
 
-###### Art. 2a[^14] Déclarations obligatoires[^15]
+###### Art. 2a[^15] Déclarations obligatoires[^16]
 
-<sup>1</sup> Les personnes ou les institutions qui détiennent ou gèrent des avoirs dont il faut admettre qu’ils tombent sous le coup du gel des avoirs défini à l’art. 2, al. 1, doivent les déclarer sans délai au SECO.[^16]
+<sup>1</sup> Les personnes ou les institutions qui détiennent ou gèrent des avoirs dont il faut admettre qu’ils tombent sous le coup du gel des avoirs défini à l’art. 2, al. 1, doivent les déclarer sans délai au SECO.[^17]
 
-<sup>1bis</sup> Les personnes ou les institutions qui ont connaissance de ressources économiques dont il faut admettre qu’elles tombent sous le coup du gel des ressources économiques défini à l’art. 2, al. 1, doivent les déclarer sans délai au SECO.[^17]
+<sup>1bis</sup> Les personnes ou les institutions qui ont connaissance de ressources économiques dont il faut admettre qu’elles tombent sous le coup du gel des ressources économiques défini à l’art. 2, al. 1, doivent les déclarer sans délai au SECO.[^18]
 
-<sup>2</sup> Sur la déclaration doivent figurer le nom du bénéficiaire, l’objet et la valeur des avoirs et des ressources économiques gelés.[^18]
+<sup>2</sup> Sur la déclaration doivent figurer le nom du bénéficiaire, l’objet et la valeur des avoirs et des ressources économiques gelés.[^19]
 
-<sup>3</sup> Les personnes ou les institutions en possession de biens culturels au sens de l’art. 1*a* doivent les déclarer sans délai à l’Office fédéral de la culture.[^19]
+<sup>3</sup> Les personnes ou les institutions en possession de biens culturels au sens de l’art. 1*a* doivent les déclarer sans délai à l’Office fédéral de la culture.[^20]
 
-###### Art. 2b[^20] Définitions
+###### Art. 2b[^21] Définitions
 
 Au sens de la présente ordonnance, on entend par:
 
-- a*.*[^21] *avoirs*: tous les actifs financiers, y compris le numéraire, les chèques, les créances monétaires, les lettres de change, les mandats ou autres moyens de paiement, les dépôts, les créances et reconnaissances de dette, les titres et titres de dette, les certificats de titres, les obligations, les titres de créances, les options, les lettres de gage, les dérivés; les recettes d’intérêts, les dividendes ou autres revenus ou plus-values engendrés par des biens en capital; les crédits, les droits à des compensations, les cautions, les garanties d’exécution de contrats ou autres engagements financiers; les accréditifs, les connaissements, les transferts de propriété à fin de garantie, les documents de titrisation de parts à des fonds ou à d’autres ressources financières et tout autre instrument de financement des exportations;
+- a*.*[^22] *avoirs*: tous les actifs financiers, y compris le numéraire, les chèques, les créances monétaires, les lettres de change, les mandats ou autres moyens de paiement, les dépôts, les créances et reconnaissances de dette, les titres et titres de dette, les certificats de titres, les obligations, les titres de créances, les options, les lettres de gage, les dérivés; les recettes d’intérêts, les dividendes ou autres revenus ou plus-values engendrés par des biens en capital; les crédits, les droits à des compensations, les cautions, les garanties d’exécution de contrats ou autres engagements financiers; les accréditifs, les connaissements, les transferts de propriété à fin de garantie, les documents de titrisation de parts à des fonds ou à d’autres ressources financières et tout autre instrument de financement des exportations;
 - b. *gel des avoirs:*le fait d’empêcher toute action permettant la gestion ou l’utilisation des avoirs, à l’exception des actions administratives normales effectuées par des instituts financiers;
-- c.[^22] *ressources économiques:*les valeurs de quelque nature que ce soit, corporelles ou incorporelles, mobilières ou immobilières, en particulier les immeubles et les biens de luxe, à l’exception des avoirs au sens de la let. a;
-- d.[^23] *gel des ressources économiques**:* toute action visant à empêcher leur utilisation afin d’obtenir des avoirs, des biens ou des services de quelque manière que ce soit, y compris par leur vente, leur location ou leur hypothèque.
+- c.[^23] *ressources économiques:*les valeurs de quelque nature que ce soit, corporelles ou incorporelles, mobilières ou immobilières, en particulier les immeubles et les biens de luxe, à l’exception des avoirs au sens de la let. a;
+- d.[^24] *gel des ressources économiques**:* toute action visant à empêcher leur utilisation afin d’obtenir des avoirs, des biens ou des services de quelque manière que ce soit, y compris par leur vente, leur location ou leur hypothèque.
 
-###### Art. 2c[^24] Mise en œuvre du gel des ressources économiques
+###### Art. 2c[^25] Mise en œuvre du gel des ressources économiques
 
 Sur instruction du SECO, les autorités compétentes prennent les mesures nécessaires pour le gel des ressources économiques, p. ex. la mention d’un blocage du registre foncier ou la saisie ou la mise sous scellé des biens de luxe.
 
-###### Art. 3[^25] Prétentions en garantie
+###### Art. 3[^26] Prétentions en garantie
 
-Il est interdit de satisfaire des prétentions en garantie à l’égard des personnes visées par les let. a à c lorsque ces prétentions se fondent sur un contrat ou une affaire dont l’exécution a été rendue directement ou indirectement impossible en raison des mesures décrétées par le Conseil de sécurité des Nations Unies dans le cadre de la Résolution 661 (1990) et des résolutions consécutives y relatives :
+Il est interdit de satisfaire des prétentions en garantie à l’égard des personnes visées par les let. a à c lorsque ces prétentions se fondent sur un contrat ou une affaire dont l’exécution a été rendue directement ou indirectement impossible en raison des mesures décrétées par le Conseil de sécurité des Nations Unies dans le cadre de la Résolution 661 (1990) et des résolutions consécutives y relatives:
 
 - a. le gouvernement irakien;
 - b. les personnes physiques ou morales en Irak;
 - c. les personnes physiques ou morales agissant directement ou indirectement selon les instructions ou au profit de personnes visées par les let. a et b.
 
-###### Art. 4[^26]
+###### Art. 4[^27]
 
-###### Art. 4a[^27] Immunité
+###### Art. 4a[^28] Immunité
 
-Ne peuvent faire l’objet d’un séquestre ou d’une saisie :
+Ne peuvent faire l’objet d’un séquestre ou d’une saisie:
 
 - a. le pétrole et les produits pétroliers irakiens exportés hors d’Irak aussi longtemps qu’ils sont en propriété irakienne;
 - b. les connaissements et autres documents ainsi que les paiements en rapport avec des exportations au sens de la let. a;
 - c. Le produit de la vente de pétrole et de produits pétroliers au sens de la let. a.
 
-###### Art. 4b[^28]
+###### Art. 4b[^29]
 
-###### Art. 4c[^29] Contrôles
+###### Art. 4c[^30] Contrôles
 
 <sup>1</sup> Le SECO procède aux contrôles.
 
-<sup>2</sup> Le contrôle à la frontière incombe à l’Office fédéral de la douane et de la sécurité des frontières[^30].
+<sup>2</sup> Le contrôle à la frontière incombe à l’Office fédéral de la douane et de la sécurité des frontières[^31].
 
-<sup>3</sup> Le contrôle des mesures en matière de biens culturels incombe à l’Office fédéral de la culture.[^31]
+<sup>3</sup> Le contrôle des mesures en matière de biens culturels incombe à l’Office fédéral de la culture.[^32]
 
-###### Art. 5[^32] Dispositions pénales
+###### Art. 5[^33] Dispositions pénales
 
-<sup>1</sup> Quiconque aura violé les dispositions des art. 1, 1*a*, 2 ou 3 sera puni conformément à l’art. 9 de la loi sur les embargos.[^33]
+<sup>1</sup> Quiconque aura violé les dispositions des art. 1, 1*a*, 2 ou 3 sera puni conformément à l’art. 9 de la loi sur les embargos.[^34]
 
-<sup>1bis</sup> Quiconque aura violé les dispositions de l’art. 2*a* sera puni conformément à l’art. 10 de la loi sur les embargos.[^34]
+<sup>1bis</sup> Quiconque aura violé les dispositions de l’art. 2*a* sera puni conformément à l’art. 10 de la loi sur les embargos.[^35]
 
 <sup>2</sup> Le SECO est chargé de la poursuite et du jugement des infractions au sens des art. 9 et 10 de la loi sur les embargos; il peut ordonner des saisies ou des confiscations.
 
 <sup>3</sup> Les art. 11 et 14, al. 2, de la loi sur les embargos sont réservés.
 
-###### Art. 5a[^35] Reprise automatique des listes des personnes physiques, entreprises et corporations visées par des sanctions
+###### Art. 5a[^36] Reprise automatique des listes des personnes physiques, entreprises et corporations visées par des sanctions
 
 Les listes relatives à des personnes physiques, entreprises et corporations que le Conseil de sécurité des Nations Unies ou son comité compétent a établies ou actualisées (annexe) sont reprises automatiquement. Les inscriptions figurant en annexe ne sont publiées ni au Recueil officiel du droit fédéral (RO), ni au Recueil systématique du droit fédéral (RS).
 
-###### Art. 6[^36]
+###### Art. 6[^37]
 
 ###### Art. 7 Dispositions transitoires et entrée en vigueur
 
@@ -128,45 +128,46 @@ Annexe
 
 **Remarque**
 
-1. La présente annexe correspond aux listes des personnes physiques, entreprises et corporations désignées par le Conseil de sécurité des Nations Unies ou par son comité compétent[^37].
+1. La présente annexe correspond aux listes des personnes physiques, entreprises et corporations désignées par le Conseil de sécurité des Nations Unies ou par son comité compétent[^38].
 
-2. En règle générale, les listes sont saisies par le SECO dans la banque de données SESAM (SECO Sanctions Management) le jour ouvré qui suit leur communication par les Nations Unies[^38].
+2. En règle générale, les listes sont saisies par le SECO dans la banque de données SESAM (SECO Sanctions Management) le jour ouvré qui suit leur communication par les Nations Unies[^39].
 
 [^1]: Nouvelle teneur selon le ch. I de l’O du 11 mars 1991, en vigueur depuis le 12 mars 1991 (RO 1991 784).
 [^2]: RS 946.231
 [^3]: Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3959).
 [^4]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 25 juin 2003 (RO 2003 1887).
-[^5]: Nouvelle teneur selon le ch. I de l’O du 3 nov. 2004, en vigueur depuis le 10 nov. 2004 (RO 2004 4553).
-[^6]: RS 514.51
-[^7]: RS 946.202
-[^8]: Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 25 juin 2003 (RO 2003 1887).
-[^9]: Nouvelle teneur selon le le ch. I de l’O du 28 mai 2003, en vigueur depuis le 25 juin 2003 (RO 2003 1887).
-[^10]: Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 20 mai 2004 (RO 2004 2581).
+[^5]: La résolution peut être consultée à l’adresse suivante: www.un.org/securitycouncil/fr > Sanctions > Comité des sanctions > Résolutions.
+[^6]: Nouvelle teneur selon le ch. I 2 de l’O du 26 avr. 2023 sur les exceptions à certaines mesures de coercition pour l’acheminement de l’aide humanitaire ou pour l’appui à d’autres activités visant à répondre aux besoins essentiels des personnes, en vigueur depuis le 1er juin 2023 (RO 2023 236).
+[^7]: RS 514.51
+[^8]: RS 946.202
+[^9]: Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 25 juin 2003 (RO 2003 1887).
+[^10]: Nouvelle teneur selon le le ch. I de l’O du 28 mai 2003, en vigueur depuis le 25 juin 2003 (RO 2003 1887).
 [^11]: Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 20 mai 2004 (RO 2004 2581).
-[^12]: Nouvelle teneur selon le ch. I 2 de l’O du 4 mars 2016 sur la reprise automatique des listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le 4 mars 2016 (RO 2016 671).
-[^13]: Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 20 mai 2004 (RO 2004 2581).
-[^14]: Introduit par le ch. I de l’O du 9 avril 2003, en vigueur depuis le 10 avril 2003 (RO 2003 864).
-[^15]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 25 juin 2003 (RO 2003 1887).
+[^12]: Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 20 mai 2004 (RO 2004 2581).
+[^13]: Nouvelle teneur selon le ch. I 2 de l’O du 4 mars 2016 sur la reprise automatique des listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le 4 mars 2016 (RO 2016 671).
+[^14]: Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 20 mai 2004 (RO 2004 2581).
+[^15]: Introduit par le ch. I de l’O du 9 avril 2003, en vigueur depuis le 10 avril 2003 (RO 2003 864).
 [^16]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 25 juin 2003 (RO 2003 1887).
-[^17]: Introduit par le ch. I de l’O du 18 mai 2004, en vigueur depuis le 20 mai 2004 (RO 2004 2581).
-[^18]: Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 20 mai 2004 (RO 2004 2581).
-[^19]: Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 25 juin 2003 (RO 2003 1887).
-[^20]: Introduit par le ch. I de l’O du 9 avril 2003, en vigueur depuis le 10 avril 2003 (RO 2003 864).
-[^21]: Erratum du 25 août 2020 (RO 2020 3607).
-[^22]: Introduite par le ch. I de l’O du 18 mai 2004, en vigueur depuis le 20 mai 2004 (RO 2004 2581).
+[^17]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 25 juin 2003 (RO 2003 1887).
+[^18]: Introduit par le ch. I de l’O du 18 mai 2004, en vigueur depuis le 20 mai 2004 (RO 2004 2581).
+[^19]: Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 20 mai 2004 (RO 2004 2581).
+[^20]: Introduit par le ch. I de l’O du 28 mai 2003, en vigueur depuis le 25 juin 2003 (RO 2003 1887).
+[^21]: Introduit par le ch. I de l’O du 9 avril 2003, en vigueur depuis le 10 avril 2003 (RO 2003 864).
+[^22]: Erratum du 25 août 2020 (RO 2020 3607).
 [^23]: Introduite par le ch. I de l’O du 18 mai 2004, en vigueur depuis le 20 mai 2004 (RO 2004 2581).
-[^24]: Introduit par le ch. I de l’O du 18 mai 2004, en vigueur depuis le 20 mai 2004 (RO 2004 2581).
-[^25]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 25 juin 2003 (RO 2003 1887).
-[^26]: Abrogé par le ch. I de l’O du 28 mai 2003, avec effet au 25 juin 2003 (RO 2003 1887).
-[^27]: Introduit par le ch. I de l’O du 26 juin 1996 (RO 1996 1995). Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 25 juin 2003 (RO 2003 1887).
-[^28]: Introduit par le ch. I de l’O du 26 juin 1996 (RO 1996 1995). Abrogé par le ch. I de l’O du 30 oct. 2002, avec effet au 1er janv. 2003 (RO 2002 3959).
-[^29]: Introduit par le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3959).
-[^30]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
-[^31]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 25 juin 2003 (RO 2003 1887).
-[^32]: Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3959).
-[^33]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 25 juin 2003 (RO 2003 1887).
-[^34]: Introduit par le ch. I de l’O du 9 avril 2003, en vigueur depuis le 10 avril 2003 (RO 2003 864).
-[^35]: Introduit par le ch. I de l’O du 26 juin 1996 (RO 1996 1995). Nouvelle teneur selon le ch. I 2 de l’O du 4 mars 2016 sur la reprise automatique des listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le 4 mars 2016 (RO 2016 671).
-[^36]: Abrogé par le ch. I de l’O du 28 mai 2003, avec effet au 25 juin 2003 (RO 2003 1887).
-[^37]: La liste peut être consultée Internet, à l’adresse suivante: www.un.org/fr/sc > Organes subsidiaires > Sanctions > Comité des sanctions 1518 (Iraq) > Matériaux relatifs à la liste de sanctions.
-[^38]: La banque de données SESAM est librement accessible Internet: www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos. Une version imprimée de la liste peut être commandée auprès du SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
+[^24]: Introduite par le ch. I de l’O du 18 mai 2004, en vigueur depuis le 20 mai 2004 (RO 2004 2581).
+[^25]: Introduit par le ch. I de l’O du 18 mai 2004, en vigueur depuis le 20 mai 2004 (RO 2004 2581).
+[^26]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 25 juin 2003 (RO 2003 1887).
+[^27]: Abrogé par le ch. I de l’O du 28 mai 2003, avec effet au 25 juin 2003 (RO 2003 1887).
+[^28]: Introduit par le ch. I de l’O du 26 juin 1996 (RO 1996 1995). Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 25 juin 2003 (RO 2003 1887).
+[^29]: Introduit par le ch. I de l’O du 26 juin 1996 (RO 1996 1995). Abrogé par le ch. I de l’O du 30 oct. 2002, avec effet au 1er janv. 2003 (RO 2002 3959).
+[^30]: Introduit par le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3959).
+[^31]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
+[^32]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 25 juin 2003 (RO 2003 1887).
+[^33]: Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003 (RO 2002 3959).
+[^34]: Nouvelle teneur selon le ch. I de l’O du 28 mai 2003, en vigueur depuis le 25 juin 2003 (RO 2003 1887).
+[^35]: Introduit par le ch. I de l’O du 9 avril 2003, en vigueur depuis le 10 avril 2003 (RO 2003 864).
+[^36]: Introduit par le ch. I de l’O du 26 juin 1996 (RO 1996 1995). Nouvelle teneur selon le ch. I 2 de l’O du 4 mars 2016 sur la reprise automatique des listes de sanctions du Conseil de sécurité des Nations Unies, en vigueur depuis le 4 mars 2016 (RO 2016 671).
+[^37]: Abrogé par le ch. I de l’O du 28 mai 2003, avec effet au 25 juin 2003 (RO 2003 1887).
+[^38]: La liste peut être consultée Internet, à l’adresse suivante: www.un.org/fr/sc > Organes subsidiaires > Sanctions > Comité des sanctions 1518 (Iraq) > Matériaux relatifs à la liste de sanctions.
+[^39]: La banque de données SESAM est librement accessible Internet: www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos. Une version imprimée de la liste peut être commandée auprès du SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
