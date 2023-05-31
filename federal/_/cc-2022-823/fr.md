@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/823"
 title: "Ordonnance du 16 décembre 2022 instituant des mesures concernant Haïti"
 lang: "fr"
-version: "2022-12-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/823/20221216/fr/xml/fedlex-data-admin-ch-eli-cc-2022-823-20221216-fr-xml-3.xml"
+version: "2023-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/823/20230601/fr/xml/fedlex-data-admin-ch-eli-cc-2022-823-20230601-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,11 +12,11 @@ format: "akn"
 
 Ordonnance<br>instituant des mesures concernant Haïti
 
-du 16 décembre 2022 (État le 16 décembre 2022)
+du 16 décembre 2022 (État le 1<sup>er</sup> juin 2023)
 
 Le Conseil fédéral suisse,
 
-vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)[^1],<br>en exécution de la résolution 2653 (2022)[^2] du Conseil de sécurité des Nations Unies (Conseil de sécurité de l’ONU),
+vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)[^1],<br>en exécution des résolutions 2653 (2022) et 2664 (2022)[^2] du Conseil de sécurité des Nations Unies,[^3]
 
 arrête:
 
@@ -53,15 +53,24 @@ Sont gelés les avoirs et les ressources économiques qui sont la propriété ou
 
 <sup>3</sup>
 
-Le Secrétariat d’État à l’économie (SECO) peut, exceptionnellement, autoriser des versements prélevés sur des comptes bloqués, des transferts de biens en capital gelés et le déblocage de ressources économiques gelées, afin:
+L’interdiction prévue à l’al. 2 ne s’applique pas à l’acheminement de l’aide humanitaire ou à l’appui d’autres activités visant à répondre aux besoins essentiels des personnes par:
+
+- a. l’Organisation des Nations Unies, y compris ses programmes, fonds et autres entités et organes, ainsi que ses institutions spécialisées et organisations apparentées;
+- b. des organisations internationales;
+- c. les organisations humanitaires dotées du statut d’observateur auprès de l’Assemblée générale des Nations Unies et les membres de ces organisations;
+- d. les organisations non gouvernementales bénéficiant d’un financement bilatéral ou multilatéral qui participent aux plans d’aide humanitaire des Nations Unies, aux plans d’aide aux réfugiés, à d’autres appels à contributions des Nations Unies ou aux structures humanitaires coordonnées par le Bureau de la coordination des affaires humanitaires des Nations Unies (OCHA);
+- e. les employés, bénéficiaires, organes subsidiaires ou partenaires de réalisation des entités mentionnées aux let. a à d, lorsqu’ils agissent en cette qualité;
+- f. tous les autres acteurs tels que déterminés par le comité compétent du Conseil de sécurité des Nations Unies.[^4]
+
+<sup>4</sup>
+
+Le Secrétariat d’État à l’économie (SECO) peut, exceptionnellement, autoriser des versements prélevés sur des comptes bloqués, des transferts de biens en capital gelés et le déblocage de ressources économiques gelées afin:
 
 - a. de prévenir des cas de rigueur;
 - b. d’honorer des contrats existants, ou
-- c. d’honorer des créances en application d’une mesure ou décision judiciaire, administrative ou arbitrale existante.
+- c. d’honorer des créances en application d’une mesure ou décision judiciaire, administrative ou arbitrale existante.[^5]
 
-<sup>4</sup> Le SECO délivre les autorisations au sens de l’al. 3, après avoir consulté les services compétents du Département fédéral des affaires étrangères et du Département fédéral des finances, et, le cas échéant, après notification au comité compétent du Conseil de sécurité de l’ONU et en conformité avec les décisions dudit comité.
-
-<sup>5</sup> Les interdictions prévues aux al. 1 et 2 ne s’appliquent pas à la réalisation d’activités humanitaires ou à l’appui d’autres activités visant à répondre aux besoins essentiels des personnes en Haïti, par les personnes physiques et morales désignées au par. 10 de la résolution 2653 (2022) du Conseil de sécurité de l’ONU.
+<sup>5</sup> Il accorde les dérogations prévues à l’al. 4 après consultation des services compétents du Département fédéral des affaires étrangères et du Département fédéral des finances, et, le cas échéant, après notification au comité compétent du Conseil de sécurité des Nations Unies et en conformité avec les décisions dudit comité.[^6]
 
 ###### Art. 4 Interdiction d’entrée en Suisse et de transit par la Suisse
 
@@ -72,7 +81,7 @@ Le Secrétariat d’État à l’économie (SECO) peut, exceptionnellement, auto
 Le Secrétariat d’État aux migrations (SEM) peut accorder des dérogations:
 
 - a. si l’entrée ou le transit sont nécessaires aux fins d’une procédure judiciaire;
-- b. en conformité avec le par. 5 de la résolution 2653 (2022) et les décisions du comité compétent du Conseil de sécurité de l’ONU.
+- b. en conformité avec le par. 5 de la résolution 2653 (2022) et les décisions du comité compétent du Conseil de sécurité des Nations Unies[^7].
 
 # Section 3 Exécution et dispositions pénales
 
@@ -104,7 +113,7 @@ Le Secrétariat d’État aux migrations (SEM) peut accorder des dérogations:
 
 ###### Art. 8
 
-<sup>1</sup> Les listes relatives à des personnes physiques, entreprises et entités que le Conseil de sécurité de l’ONU ou son comité compétent a établies ou actualisées sont reprises automatiquement.
+<sup>1</sup> Les listes relatives à des personnes physiques, entreprises et entités que le Conseil de sécurité des Nations Unies ou son comité compétent a établies ou actualisées sont reprises automatiquement.
 
 <sup>2</sup> Les inscriptions figurant en annexe ne sont publiées ni au Recueil officiel du droit fédéral (RO), ni au Recueil systématique du droit fédéral (RS).
 
@@ -122,10 +131,15 @@ Annexe
 
 Remarque
 
-- 1. La présente annexe correspond aux listes des personnes physiques, entreprises et entités désignées par le Conseil de sécurité de l’ONU ou par son comité compétent.[^3]
-- 2. En règle générale, les listes sont saisies par le SECO dans la banque de données SESAM (SECO Sanctions Management) le jour ouvré qui suit leur communication par les Nations Unies.[^4]
+- 1. La présente annexe correspond aux listes des personnes physiques, entreprises et entités désignées par le Conseil de sécurité des Nations Unies ou par son comité compétent.[^8]
+- 2. En règle générale, les listes sont saisies par le SECO dans la banque de données SESAM (SECO Sanctions Management) le jour ouvré qui suit leur communication par les Nations Unies.[^9]
 
 [^1]: RS 946.231
-[^2]: Les textes des résolutions du Conseil de sécurité de l’ONU sont accessibles en ligne à l’adresse: www.un.org/fr > Paix et sécurité > Conseil de sécurité > Documents > Résolutions
-[^3]: La liste peut être consultée sur Internet, à l’adresse suivante: www.un.org/fr/sc > Organes subsidiaires > Sanctions > Comité de sanctions 2653 (Haïti) > Matériaux relatifs à la liste de sanctions.
-[^4]: La banque de données SESAM est librement accessible sur Internet: www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos. Une version imprimée de la liste peut être commandée auprès du SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
+[^2]: Les textes des résolutions du Conseil de sécurité des Nations Unies peuvent être consultés à l’adresse suivante: www.un.org/securitycouncil/fr > Sanctions > Comité des sanctions > Résolutions.
+[^3]: Nouvelle teneur selon le ch. I 8 de l’O du 26 avr. 2023 sur les exceptions à certaines mesures de coercition pour l’acheminement de l’aide humanitaire ou pour l’appui à d’autres activités visant à répondre aux besoins essentiels des personnes, en vigueur depuis le 1er juin 2023 (RO 2023 236).
+[^4]: Nouvelle teneur selon le ch. I 8 de l’O du 26 avr. 2023 sur les exceptions à certaines mesures de coercition pour l’acheminement de l’aide humanitaire ou pour l’appui à d’autres activités visant à répondre aux besoins essentiels des personnes, en vigueur depuis le 1er juin 2023 (RO 2023 236).
+[^5]: Nouvelle teneur selon le ch. I 8 de l’O du 26 avr. 2023 sur les exceptions à certaines mesures de coercition pour l’acheminement de l’aide humanitaire ou pour l’appui à d’autres activités visant à répondre aux besoins essentiels des personnes, en vigueur depuis le 1er juin 2023 (RO 2023 236).
+[^6]: Nouvelle teneur selon le ch. I 8 de l’O du 26 avr. 2023 sur les exceptions à certaines mesures de coercition pour l’acheminement de l’aide humanitaire ou pour l’appui à d’autres activités visant à répondre aux besoins essentiels des personnes, en vigueur depuis le 1er juin 2023 (RO 2023 236).
+[^7]: Nouvelle expression selon le ch. I 8 de l’O du 26 avr. 2023 sur les exceptions à certaines mesures de coercition pour l’acheminement de l’aide humanitaire ou pour l’appui à d’autres activités visant à répondre aux besoins essentiels des personnes, en vigueur depuis le 1er juin 2023 (RO 2023 236). Il a été tenu compte de cette mod. dans tout le texte.
+[^8]: La liste peut être consultée sur Internet, à l’adresse suivante: www.un.org/fr/sc > Organes subsidiaires > Sanctions > Comité de sanctions 2653 (Haïti) > Matériaux relatifs à la liste de sanctions.
+[^9]: La banque de données SESAM est librement accessible sur Internet: www.seco.admin.ch > Economie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Sanctions / Embargos. Une version imprimée de la liste peut être commandée auprès du SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne.
