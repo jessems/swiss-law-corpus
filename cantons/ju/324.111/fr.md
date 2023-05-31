@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "324.111"
 title: "Ordonnance d’exécution de la loi portant introduction de la loi fédérale sur les amendes d’ordre"
 lang: "fr"
-version: "2020-10-01"
-source: "https://www.lexfind.ch/tolv/206544/fr"
+version: "2023-06-01"
+source: "https://www.lexfind.ch/tolv/230541/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9550"
 format: "pdf"
 ---
@@ -111,13 +111,15 @@ La chancelière : Gladys Winkler Docourt
 324.111
 
 Annexe 1
-(Liste des autres organes compétents; art. 4 LiLAO 1))
+(Liste des autres organes compétents; art. 4 LiLAO1))
+
 3001.
 
 Violer l’obligation d’indiquer les prix ou le prix unitaire
 
-- Contrôleur officiel en
-d’indication des prix
+- Collaborateur de l’Office de
+l’environnement chargé de la
+surveillance environnementale21)
 
 4001.
 
@@ -126,167 +128,135 @@ mettre en vente, vendre, acheter ou détruire au maximum
 5 plantes sauvages des espèces désignées à l’annexe 2
 OPN2)
 
-- Collaborateur
-de
-la
-cellule
-« surveillance environnementale »
+- Collaborateur de l’Office de
+l’environnement chargé de la
+surveillance environnementale
 
 7403.1. Naviguer sur des plans d’eau interdits à toute navigation en
 bateau à voile ou à moteur, planche à voile ou kitesurf
 
-- Collaborateur
-de
-la
-cellule
-« surveillance environnementale »
+- Collaborateur de l’Office de
+l’environnement chargé de la
+surveillance environnementale
 
 7403.2. Naviguer sur des plans d’eau interdits à toute navigation en
 bateaux à rames, bateau pneumatique, bateau à pagaie ou
 engin de plage
 
-- Collaborateur
-de
-la
-cellule
-« surveillance environnementale »
+- Collaborateur de l’Office de
+l’environnement chargé de la
+surveillance environnementale
 
 7404.1. Naviguer sur des plans d’eau interdits à certaines
 catégories de bateaux seulement en bateau à voile ou à
 moteur, planche à voile ou kitesurf
 
-- Collaborateur
-de
-la
-cellule
-« surveillance environnementale »
+- Collaborateur de l’Office de
+l’environnement chargé de la
+surveillance environnementale
 
 7404.2. Naviguer sur des plans d’eau interdits à certaines
 catégories de bateaux seulement en bateaux à rames,
 bateau pneumatique, bateau à pagaie ou engin de plage
 
-- Collaborateur
-de
-la
-cellule
-« surveillance environnementale »
+- Collaborateur de l’Office de
+l’environnement chargé de la
+surveillance environnementale
 
 7501.1. Se baigner en dehors des plans d’eau autorisés par les
 autorités et signalés comme tels ou en dehors des bains
 publics, dans un rayon de 100 m autour des entrées des
 ports et des débarcadères des bateaux à passagers
 
-- Collaborateur
-de
-la
-cellule
-« surveillance environnementale »
+- Collaborateur de l’Office de
+l’environnement chargé de la
+surveillance environnementale
 
 9001.
 
 Utiliser un point de collecte des déchets public en dehors
 des horaires prescrits
 
-- Collaborateur
-de
-la
-cellule
-« surveillance environnementale »
+- Collaborateur de l’Office de
+l’environnement chargé de la
+surveillance environnementale
 
 9002.
 
 Ne pas être muni du document de suivi lors du transport de
 déchets
 
-- Collaborateur
-de
-la
-cellule
-« surveillance environnementale »
+- Collaborateur de l’Office de
+l’environnement chargé de la
+surveillance environnementale
 
 11001.
 
 Ne pas observer les limitations d’accès dans certaines
 zones forestières
 
-- Collaborateur
-de
-la
-cellule
-« surveillance environnementale »
-
-matière
-
+- Collaborateur de l’Office de
+l’environnement chargé de la
+surveillance environnementale
 - Garde forestier de triage
+
 11002.
 
 Circuler sans droit en forêt et sur des routes forestières avec
 des véhicules à moteur
 
-- Collaborateur
-de
-la
-cellule
-« surveillance environnementale »
+- Collaborateur de l’Office de
+l’environnement chargé de la
+surveillance environnementale
 - Garde forestier de triage
 
+3
+
+324.111
 12001.
 
 Pénétrer sans motif suffisant sur le territoire de chasse muni
 d’une arme de tir
 
-- Collaborateur
-de
-la
-cellule
-« surveillance environnementale »
+- Collaborateur de l’Office de
+l’environnement chargé de la
+surveillance environnementale
 
 12002.
 
 Laisser chasser des chiens
 
-- Collaborateur
-de
-la
-cellule
-« surveillance environnementale »
+- Collaborateur de l’Office de
+l’environnement chargé de la
+surveillance environnementale
 
-3
-
-324.111
 12003.
 
 Pénétrer ou circuler dans les zones de tranquillité pour la
 faune sauvage en dehors des chemins et itinéraires qu’il est
 autorisé d’y emprunter
 
-- Collaborateur
-de
-la
-cellule
-« surveillance environnementale »
+- Collaborateur de l’Office de
+l’environnement chargé de la
+surveillance environnementale
 
 12011.
 
 Se livrer à la chasse sans avoir sur soi les pièces de
 légitimation prescrites
 
-- Collaborateur
-de
-la
-cellule
-« surveillance environnementale »
+- Collaborateur de l’Office de
+l’environnement chargé de la
+surveillance environnementale
 
 13001.
 
 Pêcher des poissons ou des écrevisses pendant les
 périodes de protection
 
-- Collaborateur
-de
-la
-cellule
-« surveillance environnementale »
+- Collaborateur de l’Office de
+l’environnement chargé de la
+surveillance environnementale
 - Garde-pêche auxiliaire
 
 13002.
@@ -294,22 +264,18 @@ cellule
 Ne pas respecter la longueur minimale des poissons ou des
 écrevisses pêchés
 
-- Collaborateur
-de
-la
-cellule
-« surveillance environnementale »
+- Collaborateur de l’Office de
+l’environnement chargé de la
+surveillance environnementale
 - Garde-pêche auxiliaire
 
 13003.
 
 Ne pas respecter les interdictions de capture
 
-- Collaborateur
-de
-la
-cellule
-« surveillance environnementale »
+- Collaborateur de l’Office de
+l’environnement chargé de la
+surveillance environnementale
 - Garde-pêche auxiliaire
 
 4
@@ -366,6 +332,22 @@ du Code pénal suisse3))
 
 200.--
 
+1.6.18) Camper, dresser des tentes ou autres abris, faire
+stationner des roulottes ou des caravanes, garer et laver
+des automobiles ou autres véhicules dans la réserve
+naturelle du Doubs (art. 5 de la loi sur l’introduction du
+Code pénal suisse3); art. 3, lettre c, et 10 de l’arrêté du
+5 février 1980 mettant le Doubs et ses environs
+immédiats situés en territoire jurassien sous la protection
+de l’Etat19))
+
+100.--
+
+– Collaborateur de l’Office
+de l’environnement
+chargé de la surveillance
+environnementale
+
 2.
 
 Loi du 16 juin 2010 sur la protection de la nature et
@@ -387,9 +369,10 @@ décembre 1978 sur la protection de la nature5))
 
 100.--
 
-- Collaborateur de la cellule
-« surveillance
-environnementale »
+- Collaborateur de l’Office
+de l’environnement
+chargé de la surveillance
+environnementale
 
 2.2.
 
@@ -401,10 +384,14 @@ la nature5))
 
 100.--
 
-- Collaborateur de la cellule
-« surveillance
-environnementale »
+- Collaborateur de l’Office
+de l’environnement
+chargé de la surveillance
+environnementale
 
+5
+
+324.111
 2.3.
 
 Violer l’interdiction de déraciner ou arracher au
@@ -413,16 +400,6 @@ aquatiques désignées à l’article 21, alinéa 3, de
 l’ordonnance sur la protection de la nature5) (art. 70,
 al. 1, LPNP4); art. 21, al. 3, de l’ordonnance sur la
 protection de la nature5))
-
-100.--
-
-- Collaborateur de la cellule
-« surveillance
-environnementale »
-
-5
-
-324.111
 
 3.
 
@@ -470,21 +447,29 @@ peuplements (art. 18 et 74, al. 1, de la loi sur les forêts10))
 
 100.--
 
+- Collaborateur de l’Office
+de l’environnement
+chargé de la surveillance
+environnementale
+
+100.--
+
 250.--
 
 150.--
 
 100.--
 
-- Collaborateur de la cellule
-« surveillance
-environnementale »
+- Collaborateur de l’Office
+de l’environnement
+chargé de la surveillance
+environnementale
 - Garde forestier de triage
 
 7.
 
 Loi du 11 décembre 2002 sur la chasse et la
-protection de la faune sauvage (Loi sur la chasse) 11)
+protection de la faune sauvage (Loi sur la chasse)11)
 
 7.1.
 
@@ -493,9 +478,10 @@ Participer à une aide à la chasse sans autorisation
 
 250.--
 
-- Collaborateur de la cellule
-« surveillance
-environnementale »
+- Collaborateur de l’Office
+de l’environnement
+chargé de la surveillance
+environnementale
 
 7.2.
 
@@ -504,11 +490,15 @@ et 71, al. 1, lettre e, de la loi sur la chasse11))
 
 150.--
 
-- Collaborateur de la cellule
-« surveillance
-environnementale »
+- Collaborateur de l’Office
+de l’environnement
+chargé de la surveillance
+environnementale
 - Garde-chasse auxiliaire
 
+6
+
+324.111
 7.3.
 
 Inscription incomplète, inexacte ou au crayon dans le
@@ -517,9 +507,10 @@ la loi sur la chasse11))
 
 100.--
 
-- Collaborateur de la cellule
-« surveillance
-environnementale »
+- Collaborateur de l’Office
+de l’environnement
+chargé de la surveillance
+environnementale
 - Garde-chasse auxiliaire
 
 7.4.
@@ -531,13 +522,10 @@ et la protection de la faune sauvage12))
 
 100.--
 
-- Collaborateur de la cellule
-« surveillance
-environnementale »
-
-6
-
-324.111
+- Collaborateur de l’Office
+de l’environnement
+chargé de la surveillance
+environnementale
 
 7.5.
 
@@ -548,9 +536,10 @@ protection de la faune sauvage12))
 
 100.--
 
-- Collaborateur de la cellule
-« surveillance
-environnementale »
+- Collaborateur de l’Office
+de l’environnement
+chargé de la surveillance
+environnementale
 
 7.6.
 
@@ -561,9 +550,10 @@ protection de la faune sauvage12))
 
 200.--
 
-- Collaborateur de la cellule
-« surveillance
-environnementale »
+- Collaborateur de l’Office
+de l’environnement
+chargé de la surveillance
+environnementale
 
 7.7.
 
@@ -573,9 +563,10 @@ règlement sur l’exercice de la chasse13))
 
 100.--
 
-- Collaborateur de la cellule
-« surveillance
-environnementale »
+- Collaborateur de l’Office
+de l’environnement
+chargé de la surveillance
+environnementale
 - Garde-chasse auxiliaire
 
 7.8.
@@ -586,16 +577,13 @@ art. 25 du règlement sur l’exercice de la chasse13))
 
 100.--
 
-- Collaborateur de la cellule
-« surveillance
-environnementale »
+- Collaborateur de l’Office
+de l’environnement
+chargé de la surveillance
+environnementale
 - Garde-chasse auxiliaire
 
 7.9.
-
-7.10.
-
-7.11.
 
 Transport d’une arme non déchargée dans un véhicule
 et/ou non placée dans une housse fermée (art. 44, al. 2,
@@ -603,6 +591,16 @@ et 71, al. 1, lettre h, de la loi sur la chasse11); art. 28,
 al. 2, du règlement sur l’exercice de la chasse13))
 
 200.--
+
+- Collaborateur de l’Office
+de l’environnement
+chargé de la surveillance
+environnementale
+- Garde-chasse auxiliaire
+
+7.10.
+
+7.11.
 
 Ne pas respecter l’interdiction du port ou de l’usage
 d’une arme à feu dans les champs de maïs non récoltés
@@ -614,23 +612,24 @@ règlement sur l’exercice de la chasse13))
 
 Absence de pose de brisées (sauf sanglier en traque)
 (art. 71, al. 1, lettre h, de la loi sur la chasse11);
-art. 35 du règlement sur l’exercice de la chasse13))
+art. 34 du règlement sur l’exercice de la chasse13))
 
 100.--
 
-- Collaborateur de la cellule
-« surveillance
-environnementale »
+- Collaborateur de l’Office
+de l’environnement
+chargé de la surveillance
+environnementale
 - Garde-chasse auxiliaire
-- Collaborateur de la cellule
-« surveillance
-environnementale »
-- Garde-chasse auxiliaire
-- Collaborateur de la cellule
-« surveillance
-environnementale »
+- Collaborateur de l’Office
+de l’environnement
+chargé de la surveillance
+environnementale
 - Garde-chasse auxiliaire
 
+7
+
+324.111
 7.12.
 
 Ne pas respecter les prescriptions en matière d’essais
@@ -640,26 +639,24 @@ la chasse13))
 
 100.--
 
-- Collaborateur de la cellule
-« surveillance
-environnementale »
+- Collaborateur de l’Office
+de l’environnement
+chargé de la surveillance
+environnementale
 
 7.13.
 
 Ne pas respecter les restrictions de circulation (art. 71,
-al. 1, lettre h, de la loi sur la chasse11); art. 64 du
+al. 1, lettre h, de la loi sur la chasse11); art. 66 du
 règlement sur l’exercice de la chasse13))
 
 100.--
 
-- Collaborateur de la cellule
-« surveillance
-environnementale »
+- Collaborateur de l’Office
+de l’environnement
+chargé de la surveillance
+environnementale
 - Garde-chasse auxiliaire
-
-7
-
-324.111
 
 8.
 
@@ -673,19 +670,21 @@ règlement sur l’exercice de la pêche15))
 poisson
 supplémentaire)
 
-- Collaborateur de la cellule
-« surveillance
-environnementale »
+- Collaborateur de l’Office
+de l’environnement
+chargé de la surveillance
+environnementale
 
 Capturer un poisson au-delà du nombre de prises
 100.-autorisé (art. 12 et 57, al. 1, de la loi sur la pêche14); (+ 50.-- par
-poisson
 art. 20 à 22 du règlement sur l’exercice de la pêche15))
+poisson
 supplémentaire)
 
-- Collaborateur de la cellule
-« surveillance
-environnementale »
+- Collaborateur de l’Office
+de l’environnement
+chargé de la surveillance
+environnementale
 
 Capturer et conserver un poisson n’atteignant pas les
 50.-limites de longueur (art. 12 et 57, al. 1, de la loi sur la (+ 50.-- par
@@ -694,9 +693,10 @@ poisson
 pêche15))
 supplémentaire)
 
-- Collaborateur de la cellule
-« surveillance
-environnementale »
+- Collaborateur de l’Office
+de l’environnement
+chargé de la surveillance
+environnementale
 
 8.4.
 
@@ -705,30 +705,33 @@ régime et leurs cours, ou encore sur les rives ou le fond
 des eaux sans autorisation (art. 14 et 57, al. 1, de la loi
 sur la pêche14))
 
-- Collaborateur de la cellule
-« surveillance
-environnementale »
+- Collaborateur de l’Office
+de l’environnement
+chargé de la surveillance
+environnementale
 
 8.5.
 
 Ne pas inscrire le poisson pêché dans le carnet de
 50.-contrôle (art. 39, al. 2, lettre a, et 57, al. 1, de la loi sur la (+50.-- par
-poisson
 pêche14))
+poisson
 manquant
 supplémentaire)
 
-- Collaborateur de la cellule
-« surveillance
-environnementale »
+- Collaborateur de l’Office
+de l’environnement
+chargé de la surveillance
+environnementale
 
 Utilisation de plus d’une ligne par pêcheur (art. 40 et 57,
 al. 1, de la loi sur la pêche14); art. 27, al. 1, du règlement
 sur l’exercice de la pêche15))
 
-- Collaborateur de la cellule
-« surveillance
-environnementale »
+- Collaborateur de l’Office
+de l’environnement
+chargé de la surveillance
+environnementale
 
 8.2.
 
@@ -749,6 +752,10 @@ environnementale »
 - Garde-pêche auxiliaire
 
 - Garde-pêche auxiliaire
+
+8
+
+324.111
 8.7.
 
 Utilisation d’une ligne non autorisée (art. 40 et 57, al. 1,
@@ -757,9 +764,10 @@ l’exercice de la pêche15))
 
 50.--
 
-- Collaborateur de la cellule
-« surveillance
-environnementale »
+- Collaborateur de l’Office
+de l’environnement
+chargé de la surveillance
+environnementale
 - Garde-pêche auxiliaire
 
 8.8.
@@ -770,9 +778,10 @@ l’exercice de la pêche15))
 
 50.--
 
-- Collaborateur de la cellule
-« surveillance
-environnementale »
+- Collaborateur de l’Office
+de l’environnement
+chargé de la surveillance
+environnementale
 - Garde-pêche auxiliaire
 
 8.9.
@@ -783,19 +792,13 @@ règlement sur l’exercice de la pêche15))
 
 50.--
 
-- Collaborateur de la cellule
-« surveillance
-environnementale »
+- Collaborateur de l’Office
+de l’environnement
+chargé de la surveillance
+environnementale»
 - Garde-pêche auxiliaire
 
-8
-
-324.111
 8.10.
-
-8.11.
-
-8.12.
 
 Nourrir des poissons dans le but de les capturer
 (amorçage) (art. 40 et 57, al. 1, de la loi sur la pêche 14);
@@ -804,6 +807,14 @@ pêche15))
 
 50.--
 
+- Collaborateur de l’Office
+de l’environnement
+chargé de la surveillance
+environnementale
+- Garde-pêche auxiliaire
+
+8.11.
+
 Ne pas respecter les heures pendant lesquelles la pêche
 est autorisée (art. 41, lettre b, et 57, al. 1, de la loi sur la
 pêche14); art. 12 du règlement sur l’exercice de la
@@ -811,30 +822,29 @@ pêche15))
 
 50.--
 
+- Collaborateur de l’Office
+de l’environnement
+chargé de la surveillance
+environnementale
+- Garde-pêche auxiliaire
+
+8.12.
+
 Ne pas respecter les restrictions de pêche depuis le lit
 du cours d’eau (art. 57, al. 1, de la loi sur la pêche14);
 art. 14 du règlement sur l’exercice de la pêche15))
 
 50.--
 
-- Collaborateur de la cellule
-« surveillance
-environnementale »
-- Garde-pêche auxiliaire
-- Collaborateur de la cellule
-« surveillance
-environnementale »
-- Garde-pêche auxiliaire
-- Collaborateur de la cellule
-« surveillance
-environnementale »
+- Collaborateur de l’Office
+de l’environnement
+chargé de la surveillance
+environnementale
 - Garde-pêche auxiliaire
 
 8.13.
 
 8.14.
-
-8.15.
 
 Transporter un poisson capturé dans un autre cours
 50.-d’eau (art. 57, al. 1, de la loi sur la pêche14); art. 15, (+ 20.-- par
@@ -842,9 +852,10 @@ Transporter un poisson capturé dans un autre cours
 poisson
 supplémentaire)
 
-- Collaborateur de la cellule
-« surveillance
-environnementale »
+- Collaborateur de l’Office
+de l’environnement
+chargé de la surveillance
+environnementale
 
 Méthodes de mise à mort du poisson non respectées
 100.-(art. 57, al. 1, de la loi sur la pêche14); art. 17 du (+ 20.-- par
@@ -852,36 +863,44 @@ règlement sur l’exercice de la pêche15))
 poisson
 supplémentaire)
 
-- Collaborateur de la cellule
-« surveillance
-environnementale »
+- Collaborateur de l’Office
+de l’environnement
+chargé de la surveillance
+environnementale
+
+- Garde-pêche auxiliaire
+
+- Garde-pêche auxiliaire
+
+9
+
+324.111
+8.15.
 
 Pêcher depuis un lieu interdit (art. 57, al. 1, de la loi sur
 la pêche14); art. 30 du règlement sur l’exercice de la
 pêche15))
 
-- Collaborateur de la cellule
-« surveillance
-environnementale »
-
 200.--
 
+- Collaborateur de l’Office
+de l’environnement
+chargé de la surveillance
+environnementale
 - Garde-pêche auxiliaire
 
-- Garde-pêche auxiliaire
-
-- Garde-pêche auxiliaire
 8.16.
 
 Ne pas respecter les prescriptions liées aux parcours
-différenciés (art. 57, al. 1, de la loi sur la pêche 14);
+différenciés (art. 57, al. 1, de la loi sur la pêche14);
 art. 31 du règlement sur l’exercice de la pêche15))
 
 100.--
 
-- Collaborateur de la cellule
-« surveillance
-environnementale »
+- Collaborateur de l’Office
+de l’environnement
+chargé de la surveillance
+environnementale
 - Garde-pêche auxiliaire
 
 9.
@@ -906,17 +925,12 @@ Utilisation de véhicules non autorisés à la navigation, par
 embarcation (art. 4 et 10 de l’ordonnance sur la
 navigation17))
 
-300.--
-
 200.--
 
-- Collaborateur de la cellule
-« surveillance
-environnementale »
-
-9
-
-324.111
+- Collaborateur de l’Office
+de l’environnement
+chargé de la surveillance
+environnementale".
 
 10.2.
 
@@ -926,9 +940,10 @@ de l’ordonnance sur la navigation17))
 
 200.--
 
-- Collaborateur de la cellule
-« surveillance
-environnementale »
+- Collaborateur de l’Office
+de l’environnement
+chargé de la surveillance
+environnementale.
 
 10.3.
 
@@ -939,9 +954,10 @@ est inférieur à 6m3/s, par embarcation (art. 5, lettre b, et
 
 200.--
 
-- Collaborateur de la cellule
-« surveillance
-environnementale »
+- Collaborateur de l’Office
+de l’environnement
+chargé de la surveillance
+environnementale.»
 
 10.4.
 
@@ -952,9 +968,74 @@ la navigation17))
 
 200.--
 
-- Collaborateur de la cellule
-« surveillance
-environnementale »
+- Collaborateur de l’Office
+de l’environnement
+chargé de la surveillance
+environnementale.
+
+11.18)
+
+Loi du 9 décembre 2020 sur les déchets et les sites
+pollués (Loi sur les déchets, LDSP)20)
+
+11.1
+
+Dépôt de déchets urbains d’un volume inférieur à 200
+litres en dehors des emplacements prévus à cet effet
+(art. 51, al. 1, lettre a, LDSP20)
+
+200.--
+
+- Collaborateur de l’Office
+de l’environnement
+chargé de la surveillance
+environnementale.
+
+300.--
+
+10
+
+324.111
+11.2.
+
+Jet ou abandon de petites quantités de déchets tels que
+des emballages, y compris les bouteilles, les canettes et
+les sachets en plastique, des restes de repas, des
+chewing-gums, des papiers ou des mégots de cigarettes
+(art. 51, al. 1, lettre b, LDSP20))
+
+100.--
+
+– Collaborateur de l’Office
+de l’environnement
+chargé de la surveillance
+environnementale
+
+11.3.
+
+Incinération de déchets naturels en zones bâties et à
+proximité immédiate de celles-ci (art. 6, al. 4, et 51, al. 1,
+lettre i, LDSP20))
+
+100.--
+
+– Collaborateur de l’Office
+de l’environnement
+chargé de la surveillance
+environnementale
+
+11.4.
+
+Incinération de déchets urbains, à l’exception de déchets
+naturels, hors d’une installation autorisée (art. 20 et 51,
+al 1, lettre i, LDSP20))
+
+300.--
+
+– Collaborateur de l’Office
+de l’environnement
+chargé de la surveillance
+environnementale
 
 1)
 
@@ -970,13 +1051,22 @@ RS 451.1
 10) RSJU 921.11
 11) RSJU 922.11
 12) RSJU 922.111
-13) Le règlement sur l’exercice de la chasse actuellement en vigueur est celui du 13 avril 2021,
-publié dans le Journal officiel n°15 du 29 avril 2021
+13) Le règlement sur l’exercice de la chasse actuellement en vigueur est celui du 25 avril 2023,
+publié dans le Journal officiel n° 17 du 11 mai 2023
 14) RSJU 923.11
-15) Le règlement sur l’exercice de la pêche actuellement en vigueur est celui du 5 février 2019,
-publié dans le Journal officiel n°7 du 20 février 2019
+15) Le règlement sur l’exercice de la pêche actuellement en vigueur est celui du 17 janvier
+2023, publié dans le Journal officiel n° 4 du 2 février 2023
 16) RSJU 935.11
 17) RSJU 747.201
+18) Introduit par le ch. I de l'ordonnance du 4 avril 2023, en vigueur depuis le 1 er juin 2023
+19) RSJU 451.311
+20) RSJU 814.015
+21) Nouvelle dénomination selon le ch. II de l'ordonnance du 4 avril 2023, en vigueur depuis le
+1er juin 2023. Il a été tenu compte de cette modification dans toute l'ordonnance.
 2)
 
-10
+11
+
+324.111
+
+12
