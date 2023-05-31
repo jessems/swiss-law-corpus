@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/320"
 title: "Geschäftsreglement vom 17. April 2008 für das Bundesverwaltungsgericht (VGR)"
 short: "VGR"
 lang: "de"
-version: "2023-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/320/20230123/de/xml/fedlex-data-admin-ch-eli-cc-2008-320-20230123-de-xml-4.xml"
+version: "2023-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/320/20230601/de/xml/fedlex-data-admin-ch-eli-cc-2008-320-20230601-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Geschäftsreglement<br>für das Bundesverwaltungsgericht
 
 (VGR)
 
-Vom 17. April 2008 (Stand am 23. Januar 2023)
+Vom 17. April 2008 (Stand am 1. Juni 2023)
 
 Das Bundesverwaltungsgericht (BVGer),
 
@@ -84,7 +84,7 @@ Wählbar sind nur Kandidaten und Kandidatinnen, deren Kandidatur den Mitgliedern
 
 <sup>3</sup> Die Verwaltungskommission prüft den Wahlvorschlag der Abteilung und stellt ihren Antrag (Art. 16 Abs. 1 Bst. e VGG) spätestens fünf Tage vor der Wahl den Mitgliedern des Gesamtgerichts zu.
 
-<sup>4</sup> und <sup>5</sup> *Aufgehoben*
+<sup>4 und <sup>5</sup></sup> *Aufgehoben*
 
 ###### Art. 7[^5]
 
@@ -363,11 +363,21 @@ Die Kammerpräsidenten und Kammerpräsidentinnen sind zuständig für:
 - e. die Anordnung einer öffentlichen Beratung;
 - f. die Übertragung von Aufgaben an die Gerichtsschreiber und Gerichtsschreiberinnen.
 
-###### Art. 26 Geschäftsverteilung
+###### Art. 25a[^27] Fachgebiete
 
-<sup>1</sup> Die Abteilungen erlassen Richtlinien über die Verteilung der Geschäfte auf die Kammern.
+<sup>1</sup> Die Abteilungen und Kammern können sich in Fachgebiete gliedern. Die Rechtsgebiete nach dem Anhang werden den Fachgebieten organisatorisch zugewiesen.
 
-<sup>2</sup> Die Richtlinien sind der Verwaltungskommission zur Genehmigung vorzulegen.
+<sup>2</sup> Der Abteilungspräsident oder die Abteilungspräsidentin und dessen oder deren Stellvertreter oder Stellvertreterin sind für die Leitung der Fachgebiete zuständig (Fachgebietsverantwortliche).
+
+<sup>3</sup> Richter und Richterinnen können als Fachgebietskoordinatoren und Fachgebietskoordinatorinnen den Abteilungspräsidenten oder die Abteilungspräsidentin bei der Koordination der Rechtsprechung nach Artikel 14*a* Absatz 2 Buchstabe a unterstützen.
+
+###### Art. 26[^28] Geschäftsverteilung
+
+<sup>1</sup> Die Abteilungen regeln die Verteilung der Geschäfte auf die Kammern oder Fachgebiete.
+
+<sup>2</sup> Die Regelungen sind der Verwaltungskommission zur Genehmigung vorzulegen.
+
+<sup>3</sup> Die Abteilungspräsidenten und Abteilungspräsidentinnen verteilen die Geschäfte auf die Kammern oder Fachgebiete.
 
 ## 3. Abschnitt: Richter und Richterinnen
 
@@ -387,7 +397,7 @@ Die Kammerpräsidenten und Kammerpräsidentinnen sind zuständig für:
 
 <sup>3</sup> Die Bewilligung kann nur erteilt werden, wenn der Richter oder die Richterin in zeitlicher Hinsicht nicht an der uneingeschränkten Erfüllung der Amtspflicht gehindert wird. Die Regeln über die Unvereinbarkeit (Art. 6 VGG) sind in jedem Fall zu beachten.
 
-<sup>4</sup> Erhält ein Richter oder eine Richterin mit einem Vollpensum für Beschäftigungen ausserhalb des Gerichts Entschädigungen und übersteigt die Gesamtheit dieser Entschädigungen, den Ersatz von Auslagen eingeschlossen, 10 000 Franken pro Kalenderjahr, so ist er oder sie verpflichtet, den überschiessenden Betrag der Gerichtskasse abzuliefern.[^27]
+<sup>4</sup> Erhält ein Richter oder eine Richterin mit einem Vollpensum für Beschäftigungen ausserhalb des Gerichts Entschädigungen und übersteigt die Gesamtheit dieser Entschädigungen, den Ersatz von Auslagen eingeschlossen, 10 000 Franken pro Kalenderjahr, so ist er oder sie verpflichtet, den überschiessenden Betrag der Gerichtskasse abzuliefern.[^29]
 
 ## 4. Abschnitt: Gerichtsschreiber und Gerichtsschreiberinnen
 
@@ -413,17 +423,46 @@ Die Abteilungen regeln die Zuteilung und Unterstellung der Gerichtsschreiber und
 
 # 3. Kapitel: Geschäftsabwicklung und Verfahren
 
-###### Art. 31 Geschäftsverteilung
+###### Art. 31[^30] Geschäftszuteilung
 
-<sup>1</sup> Die Abteilungspräsidenten und Abteilungspräsidentinnen verteilen die Geschäfte auf die Kammern nach Artikel 26.
+<sup>1</sup> Die Geschäfte werden einem Richter oder einer Richterin zur Prozessinstruktion und Erledigung zugeteilt. Vorbehalten bleiben Geschäfte, die in die Zuständigkeit des Abteilungs- oder Kammerpräsidiums fallen.
 
-<sup>2</sup> Übernehmen die Kammerpräsidenten und Kammerpräsidentinnen nicht selbst die Verfahrensleitung, so teilen sie die Geschäfte einem Richter oder einer Richterin zur Prozessinstruktion und Fallerledigung zu.
+<sup>2</sup>
 
-<sup>3</sup> Die Zuteilung der Geschäfte nach Absatz 2 erfolgt nach einem von den Abteilungen im Voraus festgelegten Schlüssel. Dieser ist der Verwaltungskommission zur Genehmigung vorzulegen. Massgebend für den Schlüssel ist die Reihenfolge der Geschäftseingänge. Angemessen zu berücksichtigen sind ferner die Amtssprachen und der Beschäftigungsgrad der Richter und Richterinnen, deren Belastung durch die Mitarbeit in Gerichtsgremien und allfällige weitere Kriterien wie spezifische Kammerzuständigkeiten oder die Vorbefassung von Richtern oder Richterinnen.
+Die Zuteilung der Geschäfte erfolgt unter Zuhilfenahme einer Software nach der Reihenfolge der Geschäftseingänge. Massgebend sind ferner:
+
+- a. Kammer- oder Fachgebietszuständigkeiten;
+- b. die Arbeitssprachen;
+- c. der Beschäftigungsgrad und die Belastung durch die Mitarbeit in Gerichtsgremien;
+- d. Ausstandsgründe;
+- e. die Geschäftslast.
+
+<sup>3</sup>
+
+Bei der Zuteilung der Geschäfte können zudem berücksichtigt werden:
+
+- a. eine angemessene Einarbeitungszeit;
+- b. ein angemessener Zeitraum vor und nach einem Abteilungs-, Kammer- oder Fachgebietswechsel;
+- c. ein angemessener Zeitraum vor einem Austritt;
+- d. Abwesenheiten;
+- e. die Dringlichkeit eines Verfahrens, insbesondere bei Behandlungsfristen oder der Notwendigkeit vorsorglicher Massnahmen;
+- f. das Fallgewicht;
+- g. spezifische Fachkenntnisse;
+- h.
+  die Konnexität und ein enger Sachzusammenhang von Verfahren; in der Regel wird das Geschäft dem gleichen Mitglied zugeteilt:
+  - 1. bei einer Rückweisung durch das Bundesgericht,
+  - 2. bei einer Rückweisung an die Vorinstanz und nachfolgender erneuter Beschwerde an das Bundesverwaltungsgericht,
+  - 3. wenn dieselbe Verfügung von mehreren Beschwerdeführenden angefochten wird,
+  - 4. wenn dieselben Beschwerdeführenden aufeinanderfolgende Verfügungen in derselben Sache mit denselben Behörden und Parteien anfechten;
+- i. die Analogie von Verfahren, insbesondere Verfahren, die dieselbe Rechtsfrage betreffen, sodass das Geschäft dem gleichen Mitglied zugeteilt werden kann.
+
+<sup>4</sup> Bei Revisionen wird das Geschäft keinem Mitglied zugeteilt, das bereits im ursprünglichen Verfahren mitgewirkt hat. Davon kann abgewichen werden, wenn die Zusammensetzung der Richter und Richterinnen der Abteilung keine Neubesetzung erlaubt. Wird bei einer Gutheissung des Revisionsgesuchs die Streitsache des ursprünglichen Verfahrens erst im Anschluss materiell beurteilt, wird das Geschäft demselben Mitglied wie im Revisionsverfahren zugeteilt.
+
+<sup>5</sup> Zusätzlich zu den in Absatz 2 und Absatz 3 genannten Kriterien können ausnahmsweise allfällige weitere Kriterien berücksichtigt werden.
 
 ###### Art. 32 Bildung der Spruchkörper
 
-<sup>1</sup> Steht fest, dass das Geschäft nicht in die Kompetenz eines Einzelrichters oder einer Einzelrichterin fällt, so bezeichnet der Kammerpräsident oder die Kammerpräsidentin das zweite und dritte Mitglied des Spruchkörpers. Artikel 31 Absatz 3 ist sinngemäss anwendbar.
+<sup>1</sup> Das zweite und das dritte Mitglied des Spruchkörpers werden sinngemäss nach Artikel 31 Absätze 2–5 bestimmt.[^31]
 
 <sup>2</sup> Solange das Urteil noch nicht zustande gekommen ist, kann jedes Mitglied des Spruchkörpers beantragen, dass das Urteil in Fünferbesetzung zu fällen sei. Sofern der Kammerpräsident oder die Kammerpräsidentin nicht gleichzeitig Abteilungspräsident oder Abteilungspräsidentin ist, leitet er oder sie den Antrag nach Anhörung des Instruktionsrichters oder der Instruktionsrichterin mit der eigenen Empfehlung an den Abteilungspräsidenten oder die Abteilungspräsidentin zur Entscheidung gemäss Artikel 21 Absatz 2 VGG.
 
@@ -432,12 +471,44 @@ Die Abteilungen regeln die Zuteilung und Unterstellung der Gerichtsschreiber und
 Die Fünferbesetzung besteht aus:
 
 - a. den drei Mitgliedern des ordentlichen Spruchkörpers;
-- b. dem Präsidenten oder der Präsidentin der zuständigen Kammer, falls er oder sie nicht bereits zum ordentlichen Spruchkörper gehört;
-- c. soweit notwendig einem oder zwei weiteren Mitgliedern der Abteilung. Diese sind gemäss Artikel 31 Absatz 3 zu bestimmen, sofern nicht der Abteilungspräsident oder die Abteilungspräsidentin gemäss Abteilungsreglement als weiteres Mitglied mitwirkt.
+- b.[^32] dem Präsidenten oder der Präsidentin der zuständigen Kammer oder dem oder der zuständigen Fachgebietsverantwortlichen, falls er oder sie nicht bereits zum ordentlichen Spruchkörper gehört;
+- c.[^33] dem Abteilungspräsidenten oder der Abteilungspräsidentin und allenfalls dem Fachgebietskoordinator oder der Fachgebietskoordinatorin, sofern er oder sie nicht bereits zum ordentlichen Spruchkörper gehört und sofern dies gemäss Abteilungspraxis vorgesehen ist; das weitere Mitglied oder die zwei weiteren Mitglieder des Spruchkörpers werden sinngemäss nach Artikel 31 Absätze 2–5 bestimmt.
 
-<sup>3bis</sup> Die Abteilungen können abteilungsübergreifende Spruchkörper bilden, insbesondere soweit die Rechtsfrage die jeweils gemeinsamen Rechtsgebiete betrifft.[^28]
+<sup>3bis</sup>
 
-<sup>4</sup> Die Abteilungen regeln, ob und in welcher Form den Parteien die Zusammensetzung des Spruchkörpers bekannt gegeben wird.
+Die Abteilungen können abteilungsübergreifende Spruchkörper bilden, insbesondere:
+
+- a. soweit die Rechtsfrage die jeweils gemeinsamen Rechtsgebiete betrifft;
+- b. wenn für die Rechtsfrage das Fachwissen einer anderen Abteilung notwendig ist;
+- c. bei einer Aushilfe von Richtern und Richterinnen in anderen Abteilungen zur Ausgleichung der Geschäftslast.[^34]
+
+<sup>4</sup> …[^35]
+
+<sup>5</sup> Erfordert es das Rechtsgebiet, kann die Abteilung bestimmen, dass die Dreierbesetzung aus mindestens zwei Mitgliedern besteht, deren Muttersprache der Verfahrenssprache entspricht.[^36]
+
+###### Art. 32a[^37] Anpassung der Spruchkörper
+
+<sup>1</sup> Eine Anpassung eines gebildeten Spruchkörpers kann aus wichtigen sachlichen Gründen erfolgen. Artikel 31 Absätze 2–5 ist sinngemäss anwendbar.
+
+<sup>2</sup> Die Sprache des Verfahrens kann unter Einhaltung von Artikel 33*a* des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968<sup>[^38]</sup> insbesondere aufgrund der Geschäftslast gewechselt werden.
+
+<sup>3</sup> Ist ein Mitglied des Spruchkörpers zum Zeitpunkt, in dem sich das Urteil in Zirkulation befindet, abwesend, so wird die Position im Spruchkörper neu besetzt, sofern dies aufgrund der voraussichtlichen Abwesenheitsdauer angezeigt ist.
+
+<sup>4</sup> Hat sich das abwesende Mitglied im Rahmen der laufenden oder einer früheren Zirkulation bereits zum Urteilsentwurf geäussert, so erfolgt keine Anpassung des Spruchkörpers. In Abweichung davon kann bei Abwesenheiten, die länger dauern oder bei denen die Rückkehr nicht absehbar ist, die Position im Spruchkörper neu besetzt werden.
+
+###### Art. 32b[^39] Zuständigkeiten für die Geschäftszuteilung und die Bildung der Spruchkörper
+
+<sup>1</sup> Die Abteilungspräsidenten und Abteilungspräsidentinnen, die Kammerpräsidenten und Kammerpräsidentinnen und ihre Stellvertreter und Stellvertreterinnen sind für die Geschäftszuteilung und die Bildung der Spruchkörper zuständig.
+
+<sup>2</sup> Die Geschäftszuteilung und die Bildung der Spruchkörper können in begründeten Fällen, insbesondere im Falle von Abwesenheiten, an Richter und Richterinnen der Abteilung übertragen werden.
+
+<sup>3</sup> Sie können ferner an den Präsidialsekretär oder die Präsidialsekretärin oder an Mitarbeiter und Mitarbeiterinnen der Abteilungskanzlei übertragen werden. Diese handeln auf Weisung und unter Kontrolle der nach den Absätzen 1 und 2 zuständigen Mitglieder. Besteht bei der Geschäftszuteilung und Spruchkörperbildung ein Ermessensspielraum, ist dieser zwingend von den dafür zuständigen Richtern und Richterinnen wahrzunehmen.
+
+<sup>4</sup> Der Abteilungspräsident oder die Abteilungspräsidentin oder der Kammerpräsident oder die Kammerpräsidentin ist für die korrekte Geschäftszuteilung und Bildung der Spruchkörper verantwortlich. Er oder sie stellt sicher, dass die reglementarischen Vorschriften korrekt umgesetzt werden.
+
+###### Art. 32c[^40] Bekanntgabe der Spruchkörper
+
+Die Zusammensetzung des Spruchkörpers wird den Parteien auf Anfrage bekannt gegeben.
 
 ###### Art. 33 Entscheidfindung
 
@@ -477,13 +548,13 @@ Zu den öffentlichen Sitzungen des Gerichts erscheinen die Richter und Richterin
 
 ###### Art. 38 Aufhebung und Änderung bisherigen Rechts
 
-<sup>1</sup> Das Geschäftsreglement vom 11. Dezember 2006[^29] für das Bundesverwaltungsgericht wird aufgehoben.
+<sup>1</sup> Das Geschäftsreglement vom 11. Dezember 2006[^41] für das Bundesverwaltungsgericht wird aufgehoben.
 
-<sup>2</sup> …[^30]
+<sup>2</sup> …[^42]
 
 ###### Art. 39 Übergangsbestimmung zu Artikel 19
 
-Die Zuteilung der Richter und Richterinnen an die Abteilungen durch die Gerichtskommission gemäss Artikel 173 Ziffer 5 des Parlamentsgesetzes vom 13. Dezember 2002[^31] (Übergangsbestimmung zu Art. 40*a*) ist bis 31. Dezember 2008 verbindlich. Vorbehalten bleiben Umteilungen nach Artikel 19 Absatz 3.
+Die Zuteilung der Richter und Richterinnen an die Abteilungen durch die Gerichtskommission gemäss Artikel 173 Ziffer 5 des Parlamentsgesetzes vom 13. Dezember 2002[^43] (Übergangsbestimmung zu Art. 40*a*) ist bis 31. Dezember 2008 verbindlich. Vorbehalten bleiben Umteilungen nach Artikel 19 Absatz 3.
 
 ###### Art. 40 Übergangsbestimmung zu Artikel 31
 
@@ -493,7 +564,11 @@ Bei der Zuteilung der Geschäfte, die das Bundesverwaltungsgericht gemäss Artik
 
 <sup>1</sup> Auf hängige Verfahren ist das neue Recht anwendbar.
 
-<sup>2</sup> Spruchkörper, die vor Inkrafttreten dieses Reglements nach Artikel 25 Absätze 1−3 des Geschäftsreglements vom 11. Dezember 2006[^32] für das Bundesverwaltungsgericht bestimmt wurden, bleiben bestehen.
+<sup>2</sup> Spruchkörper, die vor Inkrafttreten dieses Reglements nach Artikel 25 Absätze 1−3 des Geschäftsreglements vom 11. Dezember 2006[^44] für das Bundesverwaltungsgericht bestimmt wurden, bleiben bestehen.
+
+###### Art. 41a[^45] Übergangsbestimmungen zu den Artikeln 25a, 26 und 31–32c
+
+Das neue Recht ist auf alle Geschäftszuteilungen sowie Spruchkörperbildungen und -anpassungen anwendbar, die nach dem Inkrafttreten der Änderungen dieses Reglements vom 13. Dezember 2022 erfolgen.
 
 ###### Art. 42 Inkrafttreten
 
@@ -622,9 +697,9 @@ Der dritten Abteilung werden Geschäfte der folgenden Rechtsgebiete zugeteilt:
 - – Adoptionsvermittlung;
 - – Leistungen des Bundes für den Straf- und Massnahmenvollzug;
 - – finanzielle Hilfe an vorübergehend im Ausland weilende Schweizer Staatsangehörige;
-- – Sozialhilfe gemäss Auslandschweizergesetz vom 26. September 2014[^33];
+- – Sozialhilfe gemäss Auslandschweizergesetz vom 26. September 2014[^46];
 - – vorläufige Verweigerung der Einreise und Zuweisung eines Aufenthaltsortes am Flughafen (Ausländerrecht);
-- – Ausreisebeschränkung gemäss Bundesgesetz vom 21. März 1997[^34] über Massnahmen zur Wahrung der inneren Sicherheit;
+- – Ausreisebeschränkung gemäss Bundesgesetz vom 21. März 1997[^47] über Massnahmen zur Wahrung der inneren Sicherheit;
 - – Teilung eingezogener Vermögenswerte;
 - – Waffenrecht;
 - – Amts- oder Rechtshilfe, soweit sie Geschäfte der sechsten Abteilung betrifft;
@@ -659,11 +734,24 @@ Der dritten Abteilung werden Geschäfte der folgenden Rechtsgebiete zugeteilt:
 [^24]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 17. Nov. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1373).
 [^25]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 17. Nov. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1373).
 [^26]: Eingefügt durch Ziff. I des Beschlusses des BVGer vom 17. Nov. 2015, in Kraft seit 1. Juli 2016 (AS 2016 1373).
-[^27]: Eingefügt durch Ziff. I des Beschlusses des BVGer vom 30. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 501).
-[^28]: Eingefügt durch Ziff. I des Beschlusses des BVGer vom 19. Sept. 2017, in Kraft seit 1. Dez. 2017 (AS 2017 5767).
-[^29]: [AS 2006 5287]
-[^30]: Die Änderung kann unter AS 2008 2189 konsultiert werden.
-[^31]: SR 171.10
-[^32]: [AS 2006 5287]
-[^33]: SR 195.1
-[^34]: SR 120
+[^27]: Eingefügt durch Ziff. I des Beschlusses des BVGer vom 13. Dez. 2022, in Kraft seit 1. Juni 2023 (AS 2023 238).
+[^28]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 13. Dez. 2022, in Kraft seit 1. Juni 2023 (AS 2023 238).
+[^29]: Eingefügt durch Ziff. I des Beschlusses des BVGer vom 30. Aug. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 501).
+[^30]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 13. Dez. 2022, in Kraft seit 1. Juni 2023 (AS 2023 238).
+[^31]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 13. Dez. 2022, in Kraft seit 1. Juni 2023 (AS 2023 238).
+[^32]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 13. Dez. 2022, in Kraft seit 1. Juni 2023 (AS 2023 238).
+[^33]: Fassung gemäss Ziff. I des Beschlusses des BVGer vom 13. Dez. 2022, in Kraft seit 1. Juni 2023 (AS 2023 238).
+[^34]: Eingefügt durch Ziff. I des Beschlusses des BVGer vom 19. Sept. 2017 (AS 2017 5767). Fassung gemäss Ziff. I des Beschlusses des BVGer vom 13. Dez. 2022, in Kraft seit 1. Juni 2023 (AS 2023 238).
+[^35]: Aufgehoben durch Ziff. I des Beschlusses des BVGer vom 13. Dez. 2022, mit Wirkung seit 1. Juni 2023 (AS 2023 238).
+[^36]: Eingefügt durch Ziff. I des Beschlusses des BVGer vom 13. Dez. 2022, in Kraft seit 1. Juni 2023 (AS 2023 238).
+[^37]: Eingefügt durch Ziff. I des Beschlusses des BVGer vom 13. Dez. 2022, in Kraft seit 1. Juni 2023 (AS 2023 238).
+[^38]: SR 172.021
+[^39]: Eingefügt durch Ziff. I des Beschlusses des BVGer vom 13. Dez. 2022, in Kraft seit 1. Juni 2023 (AS 2023 238).
+[^40]: Eingefügt durch Ziff. I des Beschlusses des BVGer vom 13. Dez. 2022, in Kraft seit 1. Juni 2023 (AS 2023 238).
+[^41]: [AS 2006 5287]
+[^42]: Die Änderung kann unter AS 2008 2189 konsultiert werden.
+[^43]: SR 171.10
+[^44]: [AS 2006 5287]
+[^45]: Eingefügt durch Ziff. I des Beschlusses des BVGer vom 13. Dez. 2022, in Kraft seit 1. Juni 2023 (AS 2023 238).
+[^46]: SR 195.1
+[^47]: SR 120
