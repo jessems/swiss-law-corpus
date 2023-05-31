@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/205"
 title: "Ordonnance du DFI du 22 mars 2017 sur le dossier électronique du patient (ODEP-DFI)"
 short: "ODEP-DFI"
 lang: "fr"
-version: "2022-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/205/20221201/fr/xml/fedlex-data-admin-ch-eli-cc-2017-205-20221201-fr-xml-5.xml"
+version: "2023-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/205/20230601/fr/xml/fedlex-data-admin-ch-eli-cc-2017-205-20230601-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI <br>sur le dossier électronique du patient
 
 (ODEP-DFI)
 
-du 22 mars 2017 (État le 1<sup>er</sup> décembre 2022)
+du 22 mars 2017 (État le 1<sup>er</sup> juin 2023)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -90,6 +90,10 @@ L’annexe 5 définit, en application de l’art. 10, al. 3, let. c et d, ODEP:
 
 Les communautés et communautés de référence doivent mettre en œuvre la modification du 28 octobre 2022 le 31 décembre 2023 au plus tard.
 
+###### Art. 8c[^10] Disposition transitoire relative à la modification du 4 mai 2023
+
+Les communautés et communautés de référence ne sont pas tenues de mettre en œuvre la modification du 4 mai 2023 avant le 31 mai 2024.
+
 ###### Art. 9 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 15 avril 2017.
@@ -144,19 +148,19 @@ Annexe 2
 
 (art. 2)
 
-# Critères techniques et organisationnels de certification applicables aux communautés et aux communautés de référence<sup>[^10]</sup>
+# Critères techniques et organisationnels de certification applicables aux communautés et aux communautés de référence<sup>[^11]</sup>
 
 Annexe 3
 
 (art. 3)
 
-# Métadonnées<sup>[^11]</sup>
+# Métadonnées<sup>[^12]</sup>
 
 Annexe 4
 
 (art. 4)
 
-# Formats d’échange<sup>[^12]</sup>
+# Formats d’échange<sup>[^13]</sup>
 
 Annexe 5
 
@@ -164,36 +168,36 @@ Annexe 5
 
 # Profils d’intégration
 
-## 1 Profils d’intégration IHE[^13]
+## 1 Profils d’intégration IHE[^14]
 
-| Profil d’intégration | Document technique | Transactions | Adaptations nationales |
-|---|---|---|---|
-| ATNA | IHE IT Infrastructure Technical Framework, Volume 2a (ITI TF-2a), Revision 15.0,<br>July 24, 2018 | Authenticate Node <br>[ITI-19] Record Audit Event <br>[ITI-20] | Complément 1[^14] à l’annexe 5 de l’ODEP-DFI, édition 5 |
-| CT | IHE IT Infrastructure Technical Framework, Volume 2a (ITI TF-2a), Revision 15.0,<br>July 24, 2018 | Maintain Time [ITI-1] | Non |
-| HPD | IHE IT Infrastructure Technical Framework, Supplement <br>Healthcare Provider Directory (HPD), <br>Revision 1.7,<br>July 24, 2018 | Provider Information <br>Query [ITI-58] Provider Information Feed [ITI-59] Provider Information Delta Download (CH:PIDD) | Complément 1 à l’annexe 5 de l’ODEP‑DFI, édition 5 |
-| PDQv3 | IHE IT Infrastructure Technical Framework, Volume 2b (ITI TF-2b), Revision 15.0,<br>July 24, 2018 | Patient Demographics Query HL7 V3 [ITI-47] | Complément 1 à l’annexe 5 de l’ODEP‑DFI, édition 5 |
-| PIXv3 | IHE IT Infrastructure Technical Framework, Volume 2b (ITI TF-2b), Revision 15.0,<br>July 24, 2018 | Patient Identity Feed HL7 V3 [ITI-44] PIXV3 Query [ITI-45] PIXV3 Update Notification [ITI-46] | Complément 1 à l’annexe 5 de l’ODEP‑DFI, édition 5 |
-| RMU | IHE IT Infrastructure Technical Framework, Supplement Restricted Metadata Update, Revision 1.0,<br>May 23, 2018 | Restricted Update Document Set [ITI‑92] | Complément 1 à l’annexe 5 de l’ODEP‑DFI, édition 5 |
-| SVS | IHE IT Infrastructure Technical Framework, Volume 2b (ITI TF-2b), Revision 15.0,<br>July 24, 2018 | Retrieve Value Set <br>[ITI-48] | Non |
-| XCA | IHE IT Infrastructure Technical Framework, Volume 2b (ITI TF-2b), Revision 15.0,<br>July 24, 2018 | Cross Gateway Query <br>[ITI-38] Cross Gateway Retrieve [ITI-39] | Complément 1 à l’annexe 5 de l’ODEP‑DFI, édition 5 |
-| XCA-I | IHE Radiology Technical Framework, <br>Volume 3 (RAD-TF-3), Revision 17.0,<br>July 27, 2018 | Cross Gateway Retrieve Image Document Set [RAD-75] | Non |
-| XCPD | IHE IT Infrastructure Technical Framework, Volume 2b (ITI TF-2b), Revision 15.0,<br>July 24, 2018 | Cross Gateway Patient Discovery [ITI-55] | Complément 1 à l’annexe 5 de l’ODEP‑DFI, édition 5 |
-| XDM | IHE IT Infrastructure Technical Framework, Volume 2b (ITI TF-2b), Revision 15.0,<br>July 24, 2018 | Distribute Document Set on Media [ITI-32] | Non |
-| XDS | IHE IT Infrastructure Technical Framework, Volume 2a (ITI TF-2a), Revision 15.0,<br>July 24, 2018 | Registry Stored Query <br>[ITI-18] | Complément 1 à l’annexe 5 de l’ODEP‑DFI, édition 5 |
-|  | IHE IT Infrastructure Technical Framework, Volume 2b (ITI TF-2b), Revision 15.0, <br>July 24, 2018 | Provide and Register Document Set-b [ITI-41] Register Document Set-b [ITI-42] Retrieve Document Set [ITI-43] Patient Identity Feed HL7v3 [ITI-44] |  |
-| XDS-I.b | IHE Radiology Technical Framework, Volume 3 (RAD-TF-3), Revision 17.0, <br>July 27, 2018 | Provide & Register Imaging Document <br>Set – MTOM/XOP <br>[RAD-68] Retrieve Imaging Document Set [RAD-69] | Complément 1 à l’annexe 5 de l’ODEP‑DFI, édition 5 |
-| XDS Metadata Update | IHE IT Infrastructure Technical Framework, Supplement XDS Metadata Update, Revision 1.10,<br>July 24, 2018 | Update Document Set <br>[ITI-57] | Complément 1 à l’annexe 5 de l’ODEP‑DFI, édition 5 |
-| XUA | IHE IT Infrastructure Technical Framework, Volume 2b (ITI TF-2b), Revision 15.0, <br>July 24, 2018 | Authenticate User Get X-User Assertion Provide X-User Assertion [ITI-40] | Complément 1 à l’annexe 5 de l’ODEP‑DFI, édition 5 |
+| Profil d’intégration | Document technique | Acteurs | Transactions | Adaptations nationales |
+|---|---|---|---|---|
+| ATNA | IHE IT Infrastructure Technical Framework, Volume 2a (ITI TF-2a), Revision 15.0, July 24, 2018 | Secure Application Secure Node Audit Record Repository | Authenticate Node [ITI-19] Record Audit Event [ITI-20] | Complément 1[^15] à l’annexe 5 de l’ODEP-DFI, édition 6 |
+|  | IHE IT Infrastructure Technical Framework Supplement, Add RESTful ATNA (Query and Feed), Revision 3.3, July 2, 2021 | Audit Consumer Audit Record Repository | Retrieve ATNA Audit Event [ITI-81] | Complément 2.2[^16] à l’annexe 5 de l’ODEP-DFI, profil d’intégration de l’Audit Trail Consumption (CH:ATC), édition 4 |
+| CT | IHE IT Infrastructure Technical Framework, Volume 2, Revision 19.0, June 17, 2022 | Time Client Time Server | Maintain Time [ITI‑1] | Non |
+| HPD | IHE IT Infrastructure Technical Framework, Supplement Healthcare Provider Directory (HPD), Revision 1.8, August 28, 2020 | Provider Information Source Provider Information Consumer Provider Information Directory | Provider Information Query [ITI‑58] Provider Information Feed [ITI‑59] Provider Information Delta Download (CH:PIDD) | Complément 1 à l’annexe 5 de l’ODEP-DFI, édition 6 |
+| IUA | IHE IT Infrastructure Technical Framework, Supplement Internet User Authorization (IUA), Revision 2.2, June 17, 2022 | Authorization Client Resource Server | Incorporate Authorization Token [ITI-72] | Non |
+| PDQV3 | IHE IT Infrastructure Technical Framework, Volume 2, Revision 19.0, June 17, 2022 | Patient Demographics Consumer Patient Demographics Supplier | Patient Demographics Query HL7 V3 [ITI-47] | Complément 1 à l’annexe 5 de l’ODEP-DFI, édition 6 |
+| PIXV3 | IHE IT Infrastructure Technical Framework, Volume 2, Revision 19.0, June 17, 2022 | Patient Identity Source Patient Identifier Cross- reference Consumer Patient Identifier Cross-reference Manager | Patient Identity Feed HL7 V3 [ITI‑44] PIXV3 Query [ITI‑45] PIXV3 Update Notification [ITI-46] | Complément 1 à l’annexe 5 de l’ODEP-DFI, édition 6 |
+| RMU | IHE IT Infrastructure Technical Framework, Supplement Restricted Metadata Update (RMU), Revision 1.3, July 2, 2021 | Update Initiator Update Responder | Restricted Update Document Set [ITI‑92] | Complément 1 à l’annexe 5 de l’ODEP-DFI, édition 6 |
+| SVS | IHE IT Infrastructure Technical Framework, Volume 2, Revision 19.0, June 17, 2022 | Value Set Consumer Value Set Repository | Retrieve Value Set [ITI-48] | Non |
+| XCA | IHE IT Infrastructure Technical Framework, Volume 2, Revision 19.0, June 17, 2022 | Initiating Gateway Responding Gateway | Cross Gateway Query [ITI-38] Cross Gateway Retrieve [ITI-39] | Complément 1 à l’annexe 5 de l’ODEP-DFI, édition 6 |
+| XCA-I | IHE Radiology Technical Framework, Volume 3 (RAD-TF-3), Cross-Transaction Specifications and Content Specifications, Revision 20.0, March 10, 2022 | Initiating Imaging Gateway Responding Imaging Gateway | Cross Gateway Retrieve Image Document Set [RAD-75] | Non |
+| XCPD | IHE IT Infrastructure Technical Framework, Volume 2, Revision 19.0, June 17, 2022 | Initiating Gateway Responding Gateway | Cross Gateway Patient Discovery [ITI-55] | Complément 1 à l’annexe 5 de l’ODEP-DFI, édition 6 |
+| XDM | IHE IT Infrastructure Technical Framework, Volume 2, Revision 19.0, June 17, 2022 | Portable Media Creator Portable Media Importer | Distribute Document Set on Media [ITI-32] | Non |
+| XDS | IHE IT Infrastructure Technical Framework, Volume 2, Revision 19.0, June 17, 2022 | Document Consumer Document Source Document Repository Document Registry Patient Identity Source | Registry Stored Query [ITI-18] Provide and Register Document Set-b [ITI-41] Register Document Set-b [ITI-42] Retrieve Document Set [ITI-43] Patient Identity Feed HL7v3 [ITI-44] | Complément 1 à l’annexe 5 de l’ODEP-DFI, édition 6 |
+| XDS-I.b | IHE Radiology Technical Framework, Volume 3 (RAD-TF-3), Cross-Transaction Specifications and Content Specifications, Revision 20.0, March 10, 2022 | Imaging Document Source Imaging Document Consumer | Provide & Register Imaging Document Set – MTOM/XOP [RAD-68] Retrieve Imaging Document Set [RAD-69] | Complément 1 à l’annexe 5 de l’ODEP-DFI, édition 6 |
+| XDS Metadata Update | IHE IT Infrastructure Technical Framework, Supplement XDS Metadata Update, Revision 1.13, June 17, 2022 | Document Administrator Document Registry | Update Document Set [ITI-57] | Complément 1 à l’annexe 5 de l’ODEP-DFI, édition 6 |
+| XUA | IHE IT Infrastructure Technical Framework, Volume 2, Revision 19.0, June 17, 2022 | X-Service User X-Service Provider X-Assertion Provider User Authentication Provider | Authenticate User Get X-User Assertion Provide X-User Assertion [ITI-40] | Complément 1 à l’annexe 5 de l’ODEP-DFI, édition 6 |
 
 ## 2 Profils d’intégration nationaux
 
-| Profil d’intégration | Document technique | Transactions |
-|---|---|---|
-| CH:ADR | Complément 2.1[^15] à l’annexe 5 de l’ODEP-DFI, profil d’intégration de l’Authorization Decision Request (CH:ADR), édition 4 | Authorization Decision Request (CH:ADR) |
-| CH:ATC | Complément 2.2[^16] à l’annexe 5 de l’ODEP-DFI, profil d’intégration de l’Audit Trail Consumption (CH:ATC), édition 4 | Retrieve ATNA Audit Event <br>[ITI-81] |
-|  | IHE IT Infrastructure Technical Framework, Supplement <br>Internet User Authorization (IUA), August 31, 2015 | Incorporate Authorization Token [ITI-72] |
-| CH:CPI | Complément 2.3[^17] à l’annexe 5 de l’ODEP-DFI, profil d’intégration du Community Portal Index (CH:CPI), édition 4 | Community Information Query (CH:CIQ) Community Information Delta Download (CH:CIDD) |
-| CH:PPQ | Complément 2.1 à l’annexe 5 de l’ODEP-DFI, profil d’intégration du Privacy Policy Query (CH:PPQ), édition 4 | Privacy Policy Feed (CH:PPQ-1) Privacy Policy Retrieve <br>(CH:PPQ-2) |
+| Profil d’intégration | Document technique | Acteurs | Transactions |
+|---|---|---|---|
+| CH:ADR | Complément 2.1[^17] à l’annexe 5 de l’ODEP‑DFI, profil d’intégration de l’Authorization Decision Request (CH:ADR), édition 5 | Authorization Decision Provider Authorization Decision Consumer | Authorization Decision Request (CH:ADR) |
+| CH:ATC | Complément 2.2 à l’annexe 5 de l’ODEP‑DFI, profil d’intégration de l’Audit Trail Consumption (CH:ATC), édition 4 | Patient Audit Consumer Patient Audit Record Repository | Retrieve ATNA Audit Event [ITI‑81] |
+| CH:CPI | Complément 2.3[^18] à l’annexe 5 de l’ODEP‑DFI, profil d’intégration du Community Portal Index (CH:CPI), édition 5 | CH:CPI Consumer CH:CPI Provider | Community Information Query (CH:CIQ) Community Information Delta Download (CH:CIDD) |
+| CH:PPQ | Complément 2.1 à l’annexe 5 de l’ODEP‑DFI, profil d’intégration du Privacy Policy Query (CH:PPQ), édition 5 | Policy Source Policy Repository Policy Consumer | Privacy Policy Feed (CH:PPQ-1) Privacy Policy Retrieve (CH:PPQ‑2) |
 
 Annexe 6
 
@@ -268,8 +272,8 @@ Annexe 7
   - 1.1.1 connaissance de l’informatique médicale: une activité pratique d’au moins deux ans dans le domaine de l’informatique médicale doit être attestée ou un diplôme d’une haute école ou d’une haute école spécialisée sanctionnant des études d’une année au moins, avec comme matière principale l’informatique médicale, doit être fourni;
   - 1.1.2 connaissance du droit de la protection des données: une activité pratique d’au moins deux ans dans le domaine de la protection des données doit être attestée ou un diplôme d’une haute école ou d’une haute école spécialisée sanctionnant des études d’une année au moins, avec comme matière principale le droit de la protection des données, doit être fourni;
   - 1.1.3 connaissances dans le domaine de la sécurité informatique: une activité pratique d’au moins deux ans dans le domaine de la sécurité informatique doit être attestée ou un diplôme d’une haute école ou d’une haute école spécialisée sanctionnant des études d’une année au moins, avec comme matière principale la sécurité informatique, doit être fourni;
-  - 1.1.4 formation d’auditeur selon la norme ISO/IEC 17021:2015[^18];
-  - 1.1.5 formation d’auditeur selon la norme ISO/IEC 27006:2015[^19].
+  - 1.1.4 formation d’auditeur selon la norme ISO/IEC 17021:2015[^19];
+  - 1.1.5 formation d’auditeur selon la norme ISO/IEC 27006:2015[^20].
 - 1.2 L’organisme de certification doit prouver qu’il dispose de personnel qualifié pour chacun des domaines qu’il couvre. L’évaluation peut être menée par une équipe interdisciplinaire.
 
 ## 2 Certification des éditeurs de moyens d’identification
@@ -279,21 +283,21 @@ Annexe 7
   - 2.1.1 connaissances dans le domaine de l’identification et de l’authentification: une activité pratique d’au moins deux ans dans le domaine de l’identification et de l’authentification doit être attestée ou un diplôme d’une haute école ou d’une haute école spécialisée sanctionnant des études d’une année au moins, avec comme matière principale l’identification et l’authentification, doit être fourni;
   - 2.1.2 connaissance du droit de la protection des données: une activité pratique d’au moins deux ans dans le domaine de la protection des données doit être attestée ou un diplôme d’une haute école ou d’une haute école spécialisée sanctionnant des études d’une année au moins, avec comme matière principale le droit de la protection des données, doit être fourni;
   - 2.1.3 connaissances dans le domaine de la sécurité informatique: une activité pratique d’au moins deux ans dans le domaine de la sécurité informatique doit être attestée ou un diplôme d’une haute école ou d’une haute école spécialisée sanctionnant des études d’une année au moins, avec comme matière principale la sécurité informatique, doit être fourni;
-  - 2.1.4 formation d’auditeur selon la norme ISO/IEC 17021:2015[^20];
-  - 2.1.5 formation d’auditeur selon la norme ISO/IEC 27006:2015[^21].
+  - 2.1.4 formation d’auditeur selon la norme ISO/IEC 17021:2015[^21];
+  - 2.1.5 formation d’auditeur selon la norme ISO/IEC 27006:2015[^22].
 - 2.2 L’organisme de certification doit prouver qu’il dispose de personnel qualifié pour chacun des domaines qu’il couvre. L’évaluation peut être menée par une équipe interdisciplinaire.
 
 Annexe 8
 
 (art. 8)
 
-# Critères techniques et organisationnels de certification applicables aux éditeurs de moyens d’identification<sup>[^22]</sup>
+# Critères techniques et organisationnels de certification applicables aux éditeurs de moyens d’identification<sup>[^23]</sup>
 
 Annexe 9
 
 (art. 8*a*)
 
-# Métadonnées utilisées pour le service de recherche<br>des institutions de santé et des professionnels de la santé<sup>[^23]</sup>
+# Métadonnées utilisées pour le service de recherche<br>des institutions de santé et des professionnels de la santé<sup>[^24]</sup>
 
 [^1]: RS 816.11
 [^2]: Nouvelle teneur selon le ch. I de l’O du DFI du 24 juin 2019, en vigueur depuis le 15 juil. 2019 (RO 2019 2075).
@@ -304,17 +308,18 @@ Annexe 9
 [^7]: Introduit par le ch. I de l’O du DFI du 24 juin 2019, en vigueur depuis le 15 juil. 2019 (RO 2019 2075).
 [^8]: RS 431.903
 [^9]: Introduit par le ch. I de l’O du DFI du 28 oct. 2022, en vigueur depuis le 1er déc. 2022 (RO 2022 657).
-[^10]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/657 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^11]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/657 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^12]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/657 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^13]: Integrating the Healthcare Enterprise
-[^14]: Le contenu du complément 1 à l’annexe 5 peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/657 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^15]: Le contenu du complément 2.1 à l’annexe 5 peut être obtenu auprès de l’OFSP, Schwarzenburgstrasse 157, 3003 Berne ou consulté à l’adresse suivante: www.ehealth.admin.ch .
-[^16]: Le contenu du complément 2.2 à l’annexe 5 peut être obtenu auprès de l’OFSP, Schwarzenburgstrasse 157, 3003 Berne ou consulté à l’adresse suivante: www.ehealth.admin.ch .
-[^17]: Le contenu du complément 2.3 à l’annexe 5 peut être obtenu auprès de l’OFSP, Schwarzenburgstrasse 157, 3003 Berne ou consulté à l’adresse suivante: www.ehealth.admin.ch .
-[^18]: La norme peut être obtenue contre paiement auprès de l’Association suisse de normalisation, Sulzerallee 70, 8400 Winterthour, www.snv.ch ou être consultée gratuitement auprès de l’OFSP, Schwarzenburgstrasse 157, 3003 Berne.
+[^10]: Introduit par le ch. I de l’O du DFI du 4 mai 2023, en vigueur depuis le 1er juin 2023 (RO 2023 221).
+[^11]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/221 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^12]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/221 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^13]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/221 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^14]: Integrating the Healthcare Enterprise
+[^15]: Le contenu du complément 1 à l’annexe 5 peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/221 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^16]: Le contenu du complément 2.2 à l’annexe 5 peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/221 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^17]: Le contenu du complément 2.1 à l’annexe 5 peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/221 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^18]: Le contenu du complément 2.3 à l’annexe 5 peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/221 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^19]: La norme peut être obtenue contre paiement auprès de l’Association suisse de normalisation, Sulzerallee 70, 8400 Winterthour, www.snv.ch ou être consultée gratuitement auprès de l’OFSP, Schwarzenburgstrasse 157, 3003 Berne.
 [^20]: La norme peut être obtenue contre paiement auprès de l’Association suisse de normalisation, Sulzerallee 70, 8400 Winterthour, www.snv.ch ou être consultée gratuitement auprès de l’OFSP, Schwarzenburgstrasse 157, 3003 Berne.
 [^21]: La norme peut être obtenue contre paiement auprès de l’Association suisse de normalisation, Sulzerallee 70, 8400 Winterthour, www.snv.ch ou être consultée gratuitement auprès de l’OFSP, Schwarzenburgstrasse 157, 3003 Berne.
-[^22]: Cette annexe n’est pas publiée au RO. Elle peut être obtenue auprès de l’OFSP, Schwarzenburgstrasse 157, 3003 Berne ou consultée à l’adresse suivante: www.ehealth.admin.ch. Elle n’est pas traduite dans les langues officielles.
-[^23]: Cette annexe n’est pas publiée au RO. Elle peut être obtenue auprès de l’OFSP, Schwarzenburgstrasse 157, 3003 Berne ou consultée à l’adresse suivante: www.ehealth.admin.ch. Elle n’est pas traduite dans les langues officielles.
+[^22]: La norme peut être obtenue contre paiement auprès de l’Association suisse de normalisation, Sulzerallee 70, 8400 Winterthour, www.snv.ch ou être consultée gratuitement auprès de l’OFSP, Schwarzenburgstrasse 157, 3003 Berne.
+[^23]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/221 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^24]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/221 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
