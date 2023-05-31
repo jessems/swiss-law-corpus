@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "731.11"
 title: "Strassengesetz"
 lang: "de"
-version: "2016-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/731.11/versions/1021/show_as_json"
+version: "2023-06-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/731.11/versions/1456/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2018"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Strassengesetz
 
 (StrG)
 
-vom 26.10.2009 (Stand 01.01.2016)
+vom 26.10.2009 (Stand 01.06.2023)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 
@@ -79,17 +79,7 @@ beschliesst:
 
 <sup>5</sup> Vorbehalten bleiben die verkehrspolizeilichen Zuständigkeiten.
 
-###### Art. 5 b) Im Besonderen
-
-<sup>1</sup> Der Regierungsrat bestellt eine Kantonale Tiefbaukommission (KTK). Sie besteht aus der Baudirektorin als Präsidentin resp. dem Baudirektor als Präsidenten und mindestens vier Mitgliedern.
-
-<sup>2</sup> Die KTK hat namentlich folgende Aufgaben und Befugnisse:
-
-- a) Behandlung wichtiger Fragen des kantonalen Tiefbaus;
-- b) Behandlung von Fragen des Vollzugs dieses Gesetzes;
-- c) Mitwirkung bei der Erarbeitung rechtlicher Grundlagen;
-- d) Begutachtung und Verabschiedung von Projekten zuhanden des Regierungsrates;
-- e) Vergabe der Projektierungs- und Bauarbeiten im Rahmen der Vergabekompetenzen.[^10]
+###### Art. 5 \* …
 
 ###### Art. 6 Strassenklassen a) Kantonsstrassennetz
 
@@ -100,7 +90,7 @@ beschliesst:
 - c) Regionalverbindungsstrassen (RVS);
 - d) Lokalverbindungsstrassen (LVS).
 
-<sup>2</sup> Hochleistungs- und Hauptverkehrsstrassen sind Hauptstrassen nach der Strassenverkehrsgesetzgebung.[^11]
+<sup>2</sup> Hochleistungs- und Hauptverkehrsstrassen sind Hauptstrassen nach der Strassenverkehrsgesetzgebung.[^10]
 
 ###### Art. 7 b) Strassen- und Wegnetz der Gemeinde
 
@@ -155,7 +145,7 @@ beschliesst:
 
 <sup>1</sup> Kantonsstrassen stehen unter der Hoheit und im Eigentum des Kantons.
 
-<sup>2</sup> Gemeindestrassen sind im Eigentum der Gemeinde, die öffentlichen Strassen im privaten Eigentum von Strassenkorporationen[^12], Flurgenossenschaften[^13] oder Privaten. Sie stehen unter der Hoheit der Gemeinde.
+<sup>2</sup> Gemeindestrassen sind im Eigentum der Gemeinde, die öffentlichen Strassen im privaten Eigentum von Strassenkorporationen[^11], Flurgenossenschaften[^12] oder Privaten. Sie stehen unter der Hoheit der Gemeinde.
 
 <sup>3</sup> Trottoirs, Geh- und Radwege sowie innerorts gelegene öffentliche Park- und Haltebuchten entlang von Kantonsstrassen gehen nach ihrer Erstellung durch den Kanton einschliesslich der dazugehörigen Kunstbauten und Böschungen ins Eigentum der Gemeinde über.
 
@@ -184,13 +174,13 @@ beschliesst:
 
 <sup>1</sup> Wer eine Strasse übermässig verschmutzt, hat die Verkehrsteilnehmenden zu warnen und die Strasse auf eigene Kosten unverzüglich zu reinigen.
 
-<sup>2</sup> Kommt der Verursacher trotz Aufforderung der Pflicht zur Reinigung der Strasse nicht nach, so ist die Strasseneigentümerin oder der Strasseneigentümer zur Ersatzvornahme auf Kosten des Verursachers berechtigt.[^14]
+<sup>2</sup> Kommt der Verursacher trotz Aufforderung der Pflicht zur Reinigung der Strasse nicht nach, so ist die Strasseneigentümerin oder der Strasseneigentümer zur Ersatzvornahme auf Kosten des Verursachers berechtigt.[^13]
 
 <sup>3</sup> Wer eine Strasse beschädigt oder übermässig beansprucht, hat den Schaden in Absprache mit der Strasseneigentümerin oder dem Strasseneigentümer zu beheben oder eine entsprechende Entschädigung zu leisten.
 
 ###### Art. 15 Verkehrsbeschränkungen und -anordnungen
 
-<sup>1</sup> Dauernde Verkehrsbeschränkungen und -anordnungen[^15] verfügt auf Kantonsstrassen das Departement Bau und Volkswirtschaft, auf Gemeindestrassen sowie auf öffentlichen Verkehrsflächen privater Eigentümer[^16] die zuständige Gemeindebehörde, mit Zustimmung der Kantonspolizei. \*
+<sup>1</sup> Dauernde Verkehrsbeschränkungen und -anordnungen[^14] verfügt auf Kantonsstrassen das Departement Bau und Volkswirtschaft, auf Gemeindestrassen sowie auf öffentlichen Verkehrsflächen privater Eigentümer[^15] die zuständige Gemeindebehörde, mit Zustimmung der Kantonspolizei. \*
 
 <sup>2</sup> Vorübergehende Verkehrsbeschränkungen und -anordnungen erlässt wegen Verkehrsunfällen, Naturereignissen sowie Veranstaltungen die Kantonspolizei, wegen Bau- und Unterhaltsarbeiten auf Kantonsstrassen das kantonale Tiefbauamt, auf Gemeindestrassen und öffentlichen Strassen privater Eigentümer die zuständige Gemeindebehörde.
 
@@ -204,7 +194,7 @@ beschliesst:
 
 <sup>3</sup> Die zuständige Gemeindebehörde kann mit Zustimmung des Departements Bau und Volkswirtschaft entlang von Kantonsstrassen Parkierbeschränkungen im Sinne von Art. 15 anordnen. \*
 
-<sup>4</sup> Der Regierungsrat erlässt eine Verordnung über das Parkieren auf kantonalen Parkplätzen.[^17]
+<sup>4</sup> Der Regierungsrat erlässt eine Verordnung über das Parkieren auf kantonalen Parkplätzen.[^16]
 
 ###### Art. 17 Gesteigerter Gemeingebrauch
 
@@ -215,7 +205,7 @@ beschliesst:
 - c) vorübergehendes Ablagern von Material und Aufstellen von Verkaufs- und Informationsständen;
 - d) vorübergehende Bauinstallationen, Baugerüste und Baumulden.
 
-<sup>2</sup> Die Bewilligung erteilt bei Kantonsstrassen das Departement Bau und Volkswirtschaft, bei den übrigen Strassen die zuständige Gemeindebehörde. Die Bewilligungskompetenz kann an eine untergeordnete Stelle oder die Kantonspolizei delegiert werden. Abweichende Zuständigkeiten nach kantonalem Recht bleiben vorbehalten.[^18] \*
+<sup>2</sup> Die Bewilligung erteilt bei Kantonsstrassen das Departement Bau und Volkswirtschaft, bei den übrigen Strassen die zuständige Gemeindebehörde. Die Bewilligungskompetenz kann an eine untergeordnete Stelle oder die Kantonspolizei delegiert werden. Abweichende Zuständigkeiten nach kantonalem Recht bleiben vorbehalten.[^17] \*
 
 <sup>3</sup> Die Bewilligung wird erteilt, wenn die Verkehrssicherheit gewährleistet ist und keine anderen überwiegenden öffentlichen oder privaten Interessen entgegenstehen. Steht die Strasse in privatem Eigentum, ist zusätzlich die Zustimmung der jeweiligen Eigentümerin oder des Eigentümers resp. bei Strassen von Flurgenossenschaften und Strassenkorporationen die Zustimmung des Vorstandes erforderlich. Diese Zustimmung ist von der Gesuchstellerin oder dem Gesuchsteller beizubringen.
 
@@ -294,7 +284,7 @@ beschliesst:
 
 <sup>2</sup> Der Strassenbau umfasst Planung, Projektierung und Ausführung, einschliesslich damit verbundene Verkehrskonzepte und das Mobilitätsmanagement.
 
-<sup>3</sup> Wo das Gesetz zwischen Strassen innerorts und ausserorts unterscheidet, gilt als Begrenzung das Signal «Ortsbeginn» und «Ortsende».[^19]
+<sup>3</sup> Wo das Gesetz zwischen Strassen innerorts und ausserorts unterscheidet, gilt als Begrenzung das Signal «Ortsbeginn» und «Ortsende».[^18]
 
 ###### Art. 24 Zuständigkeiten
 
@@ -314,7 +304,7 @@ beschliesst:
 
 <sup>1</sup> Der Kanton plant die Radrouten von nationalem und regionalem Interesse und koordiniert diese mit den Gemeinden und Nachbarkantonen. Er übernimmt die Kosten für das Signalisationsmaterial.
 
-<sup>2</sup> Die Gemeinden sind zuständig für die Signalisation und Befahrbarkeit der Radrouten von nationalem und regionalem Interesse. Insbesondere signalisieren sie die Radrouten und sorgen im Rahmen ihrer Hoheit dafür, dass die Anlagen möglichst gefahrlos benützt werden können und der öffentliche Zugang rechtlich gesichert ist. Die Vorschriften von Art. 14-17 der Verordnung über die Einführung des Bundesgesetzes vom 4. Oktober 1985 über Fuss- und Wanderwege[^20] sind sinngemäss anwendbar.
+<sup>2</sup> Die Gemeinden sind zuständig für die Signalisation und Befahrbarkeit der Radrouten von nationalem und regionalem Interesse. Insbesondere signalisieren sie die Radrouten und sorgen im Rahmen ihrer Hoheit dafür, dass die Anlagen möglichst gefahrlos benützt werden können und der öffentliche Zugang rechtlich gesichert ist. Die Vorschriften von Art. 14-17 der Verordnung über die Einführung des Bundesgesetzes vom 4. Oktober 1985 über Fuss- und Wanderwege[^19] sind sinngemäss anwendbar.
 
 ## (3.2.) II. Planung
 
@@ -344,9 +334,9 @@ beschliesst:
 
 ###### Art. 30 Vorsorglicher Landerwerb
 
-<sup>1</sup> Für den zukünftigen Bau von Strassen können Kanton und Gemeinden vorsorglich Land erwerben.[^21]
+<sup>1</sup> Für den zukünftigen Bau von Strassen können Kanton und Gemeinden vorsorglich Land erwerben.[^20]
 
-<sup>2</sup> Abschliessend zuständig ist bei Kantonsstrassen der Regierungsrat[^22], bei Gemeindestrassen der Gemeinderat.
+<sup>2</sup> Abschliessend zuständig ist bei Kantonsstrassen der Regierungsrat[^21], bei Gemeindestrassen der Gemeinderat.
 
 ## (3.3.) III. Projektierung
 
@@ -354,7 +344,7 @@ beschliesst:
 
 <sup>1</sup> Strassenbauprojekte werden bei Kantonsstrassen durch das Departement Bau und Volkswirtschaft, bei Gemeindestrassen durch die zuständige Gemeindebehörde erstellt. \*
 
-<sup>2</sup> Vorbehalten bleibt die Projekterstellung durch Dritte nach den Bestimmungen der Baugesetzgebung betreffend Erschliessungsstrassen.[^23]
+<sup>2</sup> Vorbehalten bleibt die Projekterstellung durch Dritte nach den Bestimmungen der Baugesetzgebung betreffend Erschliessungsstrassen.[^22]
 
 ###### Art. 32 Inhalt
 
@@ -374,13 +364,13 @@ beschliesst:
 
 ###### Art. 34 Beschluss a) Kantonsstrassen
 
-<sup>1</sup> Strassenbauprojekte des Kantons beschliesst der Regierungsrat. Der Projektbeschluss ergeht unter Vorbehalt des Kreditbeschlusses des nach kantonalem Recht zuständigen Organs.[^24]
+<sup>1</sup> Strassenbauprojekte des Kantons beschliesst der Regierungsrat. Der Projektbeschluss ergeht unter Vorbehalt des Kreditbeschlusses des nach kantonalem Recht zuständigen Organs.[^23]
 
-<sup>2</sup> Bei Strassenbauprojekten von untergeordneter Bedeutung[^25] liegt diese Zuständigkeit beim Departement Bau und Volkswirtschaft. \*
+<sup>2</sup> Bei Strassenbauprojekten von untergeordneter Bedeutung[^24] liegt diese Zuständigkeit beim Departement Bau und Volkswirtschaft. \*
 
 <sup>3</sup> Mit dem Projektbeschluss wird die Freigabe zur öffentlichen Auflage erteilt.
 
-<sup>4</sup> Bei Projekten, die der Umweltverträglichkeitsprüfung nach Art. 9 des Umweltschutzgesetzes[^26] unterliegen, prüft die zuständige Behörde mit dem Projektbeschluss gleichzeitig die Umweltverträglichkeit.
+<sup>4</sup> Bei Projekten, die der Umweltverträglichkeitsprüfung nach Art. 9 des Umweltschutzgesetzes[^25] unterliegen, prüft die zuständige Behörde mit dem Projektbeschluss gleichzeitig die Umweltverträglichkeit.
 
 ###### Art. 35 b) Gemeindestrassen
 
@@ -394,7 +384,7 @@ beschliesst:
 
 <sup>1</sup> Für Strassenbauprojekte wird das Planauflageverfahren durchgeführt.
 
-<sup>2</sup> Bei öffentlichen Strassen im privaten Eigentum kann anstelle des Planauflageverfahrens das Baubewilligungsverfahren nach dem Baugesetz[^27] durchgeführt werden, wenn alle Grundeigentümerinnen und Grundeigentümer, auf deren Land die Strasse gebaut werden soll, dem Projekt zustimmen.
+<sup>2</sup> Bei öffentlichen Strassen im privaten Eigentum kann anstelle des Planauflageverfahrens das Baubewilligungsverfahren nach dem Baugesetz[^26] durchgeführt werden, wenn alle Grundeigentümerinnen und Grundeigentümer, auf deren Land die Strasse gebaut werden soll, dem Projekt zustimmen.
 
 <sup>3</sup> Die Projektgenehmigung durch die Gemeinde setzt die Zustimmung aller betroffenen kantonalen Amtsstellen voraus. Die besonderen Zuständigkeiten bestimmen sich nach diesem Gesetz sowie der Spezialgesetzgebung, insbesondere jener über die Raumplanung und das Baurecht, die Fuss- und Wanderwege, den Gewässerschutz, den Umweltschutz, den Wasserbau oder das Forstwesen.
 
@@ -422,7 +412,7 @@ beschliesst:
 
 <sup>1</sup> Innerhalb der Auflagefrist kann bei der zuständigen Behörde schriftlich Einsprache erhoben werden. Die Einsprache ist mit einem bestimmten und begründeten Begehren zu versehen.
 
-<sup>2</sup> Die Legitimation zur Einsprache richtet sich nach Art. 111 des Baugesetzes[^28].
+<sup>2</sup> Die Legitimation zur Einsprache richtet sich nach Art. 111 des Baugesetzes[^27].
 
 <sup>3</sup> Einsprache kann erhoben werden gegen:
 
@@ -430,7 +420,7 @@ beschliesst:
 - b) die Zulässigkeit der Enteignung und deren Umfang;
 - c) die Einteilung der Strasse durch die Gemeinde.
 
-<sup>4</sup> Einsprache gegen den Perimeterbeitragsplan ist gesondert zu erheben. Sie richtet sich nach den Vorschriften über das Perimeterverfahren.[^29]
+<sup>4</sup> Einsprache gegen den Perimeterbeitragsplan ist gesondert zu erheben. Sie richtet sich nach den Vorschriften über das Perimeterverfahren.[^28]
 
 ###### Art. 40 Einspracheverfahren
 
@@ -438,7 +428,7 @@ beschliesst:
 
 <sup>2</sup> Kann die Einsprache nicht gütlich erledigt werden, entscheidet die zuständige Behörde nach Art. 34 und 35 über die Einsprache gleichzeitig mit allfälligen Projektänderungen.
 
-<sup>3</sup> Die Bereinigung von allfälligen Entschädigungsbegehren, namentlich Forderungen für die beanspruchten privaten Rechte, die sich aus dem kantonalen Enteignungsrecht ergeben, erfolgt im Schätzungsverfahren nach dem Enteignungsgesetz.[^30]
+<sup>3</sup> Die Bereinigung von allfälligen Entschädigungsbegehren, namentlich Forderungen für die beanspruchten privaten Rechte, die sich aus dem kantonalen Enteignungsrecht ergeben, erfolgt im Schätzungsverfahren nach dem Enteignungsgesetz.[^29]
 
 ###### Art. 41 Änderung oder Aufhebung des Projektes
 
@@ -450,7 +440,7 @@ beschliesst:
 
 ###### Art. 42 Koordinationspflicht
 
-<sup>1</sup> Das Planauflageverfahren ist mit allfälligen weiteren Verfahren entsprechend den einschlägigen Bestimmungen des kantonalen Rechts, insbesondere des Baugesetzes[^31], sowie der Bundesgesetzgebung, insbesondere der Gesetzgebung über die Umweltverträglichkeitsprüfung[^32], formell und materiell zu koordinieren.
+<sup>1</sup> Das Planauflageverfahren ist mit allfälligen weiteren Verfahren entsprechend den einschlägigen Bestimmungen des kantonalen Rechts, insbesondere des Baugesetzes[^30], sowie der Bundesgesetzgebung, insbesondere der Gesetzgebung über die Umweltverträglichkeitsprüfung[^31], formell und materiell zu koordinieren.
 
 <sup>2</sup> Verlangen es die Grundsätze der Verfahrenskoordination, eröffnet die zuständige Behörde nach Art. 34 und 35 zugleich alle weiteren in der gleichen Sache erforderlichen Bewilligungen und Verfügungen anderer kantonaler oder kommunaler Behörden und trifft die notwendigen, inhaltlich aufeinander abgestimmten Auflagen und Bedingungen.
 
@@ -458,7 +448,7 @@ beschliesst:
 
 ###### Art. 43 Enteignungsrecht, Übernahmepflicht
 
-<sup>1</sup> Mit der rechtskräftigen Erledigung des Planauflageverfahrens wird dem Gemeinwesen das Enteignungsrecht für das benötigte Land sowie die übrigen Rechte erteilt. Das Enteignungsgesetz[^33] wird angewendet, soweit dieses Gesetz nichts anderes bestimmt.
+<sup>1</sup> Mit der rechtskräftigen Erledigung des Planauflageverfahrens wird dem Gemeinwesen das Enteignungsrecht für das benötigte Land sowie die übrigen Rechte erteilt. Das Enteignungsgesetz[^32] wird angewendet, soweit dieses Gesetz nichts anderes bestimmt.
 
 <sup>2</sup> Das Enteignungsrecht steht bei Kantonsstrassen dem Kanton, bei Gemeindestrassen der Gemeinde zu. Der Gemeinderat kann dieses Recht auch privaten Erstellern öffentlicher Strassen einräumen.
 
@@ -470,9 +460,9 @@ beschliesst:
 
 <sup>1</sup> Das für den Strassenbau benötigte Land sowie die übrigen Rechte sind in erster Linie freihändig, ansonsten durch Landumlegung oder durch Enteignung zu erwerben.
 
-<sup>2</sup> Können sich die Beteiligten über die Entschädigung nicht einigen, ist das Schätzungsverfahren nach dem Enteignungsgesetz durchzuführen.[^34]
+<sup>2</sup> Können sich die Beteiligten über die Entschädigung nicht einigen, ist das Schätzungsverfahren nach dem Enteignungsgesetz durchzuführen.[^33]
 
-<sup>3</sup> Die Landumlegung kann bei Kantonsstrassen vom Departement Bau und Volkswirtschaft, bei Gemeindestrassen vom Gemeinderat angeordnet werden. Für das Landumlegungsverfahren sind die Bestimmungen des Baugesetzes sinngemäss anwendbar.[^35] \*
+<sup>3</sup> Die Landumlegung kann bei Kantonsstrassen vom Departement Bau und Volkswirtschaft, bei Gemeindestrassen vom Gemeinderat angeordnet werden. Für das Landumlegungsverfahren sind die Bestimmungen des Baugesetzes sinngemäss anwendbar.[^34] \*
 
 ###### Art. 45 Baubeginn
 
@@ -564,7 +554,7 @@ beschliesst:
 
 <sup>3</sup> Grundeigentum ist schonend zu beanspruchen. Die Anstösser sind vorgängig zu benachrichtigen, sofern dies zweckmässig und zeitlich möglich ist. Die Interessen der Anstösser sind angemessen zu berücksichtigen.
 
-<sup>4</sup> Schäden und wesentliche Beeinträchtigungen sind vom Verursacher zu entschädigen. Können sich die Beteiligten über die Entschädigungshöhe nicht einigen, werden die Bestimmungen des Enteignungsgesetzes[^36] sinngemäss angewandt.
+<sup>4</sup> Schäden und wesentliche Beeinträchtigungen sind vom Verursacher zu entschädigen. Können sich die Beteiligten über die Entschädigungshöhe nicht einigen, werden die Bestimmungen des Enteignungsgesetzes[^35] sinngemäss angewandt.
 
 <sup>5</sup> Abweichende Vereinbarungen bleiben vorbehalten.
 
@@ -598,7 +588,7 @@ beschliesst:
 
 ###### Art. 56 Beeinträchtigungen durch Strassenbau und -unterhalt
 
-<sup>1</sup> Die Gemeinwesen haften für Schäden, die beim Strassenbau und Strassenunterhalt an den anstossenden Grundstücken entstehen.[^37]
+<sup>1</sup> Die Gemeinwesen haften für Schäden, die beim Strassenbau und Strassenunterhalt an den anstossenden Grundstücken entstehen.[^36]
 
 <sup>2</sup> Beeinträchtigungen wie Wohn- und Geschäftserschwernisse infolge Lärms, Erschütterung, Staubeinwirkung, erschwerter Zugangsverhältnisse, Verkehrsumleitungen, Strassensperrungen und dergleichen sind von den Anstössern grundsätzlich entschädigungslos zu dulden.
 
@@ -665,15 +655,15 @@ beschliesst:
 <sup>1</sup> Ausnahmen von der Beachtung der Strassenabstandsvorschriften können bei Kantonsstrassen vom Departement Bau und Volkswirtschaft, bei den übrigen öffentlichen Strassen von der zuständigen Gemeindebehörde bewilligt werden, wenn: \*
 
 - a) weder die Verkehrssicherheit noch der künftige Strassenbau beeinträchtigt wird;
-- b) Schutzgegenstände nach dem Baugesetz[^38] zu erhalten sind.
+- b) Schutzgegenstände nach dem Baugesetz[^37] zu erhalten sind.
 
-<sup>2</sup> In jedem Fall dürfen Ausnahmen nur bewilligt werden, wenn besondere Umstände[^39] vorliegen und keine weiteren öffentlichen Interessen entgegenstehen.
+<sup>2</sup> In jedem Fall dürfen Ausnahmen nur bewilligt werden, wenn besondere Umstände[^38] vorliegen und keine weiteren öffentlichen Interessen entgegenstehen.
 
 <sup>3</sup> Ausnahmebewilligungen für Bauten und Anlagen innerhalb des Strassenabstandes können mit einem Mehrwert- oder Beseitigungsrevers verbunden werden. Die Ausnahmebewilligung ist in diesem Fall auf Kosten der Grundeigentümerin oder des Grundeigentümers als öffentlich-rechtliche Eigentumsbeschränkung im Grundbuch anzumerken.
 
 ###### Art. 62 Bestandes- und Erweiterungsgarantie
 
-<sup>1</sup> Für bestehende Bauten und Anlagen, die den gesetzlichen Strassenabstand nicht einhalten, gelten die Bestimmungen des Baugesetzes[^40] über die Bestandesgarantie sinngemäss.
+<sup>1</sup> Für bestehende Bauten und Anlagen, die den gesetzlichen Strassenabstand nicht einhalten, gelten die Bestimmungen des Baugesetzes[^39] über die Bestandesgarantie sinngemäss.
 
 <sup>2</sup> Werden Bauten und Anlagen nach Abs. 1 freiwillig abgebrochen oder durch Elementargewalt, Feuer oder Explosion zerstört, kann die zuständige Behörde verlangen, dass ein Neubau den Strassenabstand einzuhalten hat.
 
@@ -681,27 +671,27 @@ beschliesst:
 
 ###### Art. 63 Erlass
 
-<sup>1</sup> In Strassenbauprojektplänen[^41] oder in Sondernutzungsplänen (Baulinien-, Quartier- oder Gestaltungspläne) können von den gesetzlichen Strassenabständen abweichende Baulinien festgelegt werden.
+<sup>1</sup> In Strassenbauprojektplänen[^40] oder in Sondernutzungsplänen (Baulinien-, Quartier- oder Gestaltungspläne) können von den gesetzlichen Strassenabständen abweichende Baulinien festgelegt werden.
 
-<sup>2</sup> Der Erlass und die Änderung von Sondernutzungsplänen durch die Gemeinde richtet sich nach dem Baugesetz.[^42]
+<sup>2</sup> Der Erlass und die Änderung von Sondernutzungsplänen durch die Gemeinde richtet sich nach dem Baugesetz.[^41]
 
 <sup>3</sup> Das Departement Bau und Volkswirtschaft erlässt oder ändert Baulinienpläne entlang von Kantonsstrassen. Die Bestimmungen nach Art. 37 ff. gelten sinngemäss. \*
 
 ###### Art. 64 Rechtswirkungen
 
-<sup>1</sup> An bestehenden Bauten und Anlagen im Bereich einer Baulinie dürfen nur die zum Unterhalt und zu einer zeitgemässen Erneuerung erforderlichen Arbeiten vorgenommen werden.[^43] Weitergehende bauliche Änderungen[^44] können nur bewilligt werden, wenn sie mit einem Mehrwert- oder Beseitigungsrevers verbunden werden. Die Auflage ist in diesem Fall auf Kosten der Grundeigentümerin oder des Grundeigentümers als öffentlich-rechtliche Eigentumsbeschränkung im Grundbuch anzumerken.
+<sup>1</sup> An bestehenden Bauten und Anlagen im Bereich einer Baulinie dürfen nur die zum Unterhalt und zu einer zeitgemässen Erneuerung erforderlichen Arbeiten vorgenommen werden.[^42] Weitergehende bauliche Änderungen[^43] können nur bewilligt werden, wenn sie mit einem Mehrwert- oder Beseitigungsrevers verbunden werden. Die Auflage ist in diesem Fall auf Kosten der Grundeigentümerin oder des Grundeigentümers als öffentlich-rechtliche Eigentumsbeschränkung im Grundbuch anzumerken.
 
 <sup>2</sup> Werden Bauten und Anlagen nach Abs. 1 freiwillig abgebrochen oder durch Elementargewalt, Feuer oder Explosion zerstört, hat ein Neubau den Baulinienabstand einzuhalten.
 
 <sup>3</sup> Ausnahmen von der Einhaltung der Baulinien richten sich sinngemäss nach Art. 61.
 
-<sup>4</sup> Wird ein Grundstück durch Baulinien so zerschnitten, dass die Überbauung der verbleibenden Grundstücksflächen verunmöglicht oder unverhältnismässig erschwert wird, kann die Grundeigentümerin oder der Grundeigentümer verlangen, dass das gesamte Grundstück gegen Entschädigung übernommen wird. Übernahmepflichtig ist der Kanton bei den Kantonsstrassen und die Gemeinde bei den Gemeindestrassen. Vorbehalten bleibt die Entschädigung aus materieller Enteignung gemäss Enteignungsgesetz[^45], sofern die Grundeigentümerin oder der Grundeigentümer die Übernahme nicht verlangt.
+<sup>4</sup> Wird ein Grundstück durch Baulinien so zerschnitten, dass die Überbauung der verbleibenden Grundstücksflächen verunmöglicht oder unverhältnismässig erschwert wird, kann die Grundeigentümerin oder der Grundeigentümer verlangen, dass das gesamte Grundstück gegen Entschädigung übernommen wird. Übernahmepflichtig ist der Kanton bei den Kantonsstrassen und die Gemeinde bei den Gemeindestrassen. Vorbehalten bleibt die Entschädigung aus materieller Enteignung gemäss Enteignungsgesetz[^44], sofern die Grundeigentümerin oder der Grundeigentümer die Übernahme nicht verlangt.
 
 ## (5.4.) IV. Sichtfeld und Lichtraumprofil
 
 ###### Art. 65 Sichtfeld
 
-<sup>1</sup> Das Sichtfeld umfasst den Bereich, in dem die freie Sicht der Verkehrsteilnehmer aus Gründen der Verkehrssicherheit zu gewährleisten ist. Massgebend sind die Normen des Schweizerischen Verbandes der Strassenfachleute und die Strassenverkehrsgesetzgebung.[^46]
+<sup>1</sup> Das Sichtfeld umfasst den Bereich, in dem die freie Sicht der Verkehrsteilnehmer aus Gründen der Verkehrssicherheit zu gewährleisten ist. Massgebend sind die Normen des Schweizerischen Verbandes der Strassenfachleute und die Strassenverkehrsgesetzgebung.[^45]
 
 <sup>2</sup> Ungeachtet der gesetzlichen Strassenabstandsvorschriften oder Baulinien dürfen Bauten und Anlagen weder erstellt noch geändert werden, sofern dadurch die erforderlichen Sichtverhältnisse der Strassenbenützer beeinträchtigt werden. Für Pflanzen gilt diese Bestimmung sinngemäss.
 
@@ -750,7 +740,7 @@ beschliesst:
 
 <sup>2</sup> Private Zufahrten und Zugänge sowie Strasseneinmündungen können nachträglich beschränkt oder aufgehoben werden, sofern es die Verkehrssicherheit erfordert oder eine andere Erschliessung sicherer ist. Die Aufhebung bestehender Zugänge, Zufahrten und Strasseneinmündungen ohne Ersatzmöglichkeit darf nur aus wichtigen Gründen und gegen angemessene Entschädigung erfolgen.
 
-<sup>3</sup> Können sich die Beteiligten über die Entschädigung nicht einigen, so ist das Schätzungsverfahren nach dem Enteignungsgesetz durchzuführen.[^47]
+<sup>3</sup> Können sich die Beteiligten über die Entschädigung nicht einigen, so ist das Schätzungsverfahren nach dem Enteignungsgesetz durchzuführen.[^46]
 
 ## (5.6.) VI. Entwässerung
 
@@ -764,7 +754,7 @@ beschliesst:
 
 <sup>1</sup> Für die Einleitung von Meteorwasser von anstossenden Grundstücken in die Strassenentwässerungsanlagen des Kantons sind Anschluss- und Benützungsgebühren zu bezahlen.
 
-<sup>2</sup> Die Gemeinden erheben für den Kanton die Anschluss- und Benützungsgebühren nach den Vorschriften des Umwelt- und Gewässerschutzgesetzes[^48] und den kommunalen Abwasserreglementen. Die Gemeinde erstattet dem Kanton die Gebühren gegen angemessene Aufwandsentschädigung.
+<sup>2</sup> Die Gemeinden erheben für den Kanton die Anschluss- und Benützungsgebühren nach den Vorschriften des Umwelt- und Gewässerschutzgesetzes[^47] und den kommunalen Abwasserreglementen. Die Gemeinde erstattet dem Kanton die Gebühren gegen angemessene Aufwandsentschädigung.
 
 <sup>3</sup> Für die Einleitung von Meteorwasser von öffentlichen Strassen des Kantons oder der Gemeinden in die Abwasseranlagen eines anderen Gemeinwesens werden keine Gebühren erhoben.
 
@@ -772,11 +762,11 @@ beschliesst:
 
 ###### Art. 72
 
-<sup>1</sup> Das Anbringen und die Änderung von Strassenreklamen im Sinne von Art. 6 des Strassenverkehrsgesetzes[^49], von Betriebswegweisern[^50], Hotelwegweisern und touristischen Signalisationen[^51] sowie von Verkehrsspiegeln bedarf einer Bewilligung. Das Verfahren richtet sich nach der Baugesetzgebung.
+<sup>1</sup> Das Anbringen und die Änderung von Strassenreklamen im Sinne von Art. 6 des Strassenverkehrsgesetzes[^48], von Betriebswegweisern[^49], Hotelwegweisern und touristischen Signalisationen[^50] sowie von Verkehrsspiegeln bedarf einer Bewilligung. Das Verfahren richtet sich nach der Baugesetzgebung.
 
 <sup>2</sup> Bei Strassenreklamen im Sichtbereich von Kantonsstrassen ist zusätzlich die Bewilligung des Tiefbauamtes erforderlich.
 
-<sup>3</sup> Für die Anwendung der Bestimmungen über Strassenreklamen nach der eidgenössischen Signalisationsverordnung[^52] erlässt das Departement Bau und Volkswirtschaft in Zusammenarbeit mit der Kantonspolizei Richtlinien über Strassenreklamen für das ganze Kantonsgebiet. \*
+<sup>3</sup> Für die Anwendung der Bestimmungen über Strassenreklamen nach der eidgenössischen Signalisationsverordnung[^51] erlässt das Departement Bau und Volkswirtschaft in Zusammenarbeit mit der Kantonspolizei Richtlinien über Strassenreklamen für das ganze Kantonsgebiet. \*
 
 <sup>4</sup> In Ortsbildschutzzonen und an Schutzobjekten können Strassenreklamen beschränkt oder untersagt werden, wenn diese dem Schutzzweck entgegenstehen.
 
@@ -841,7 +831,7 @@ Geh- und Radwege sowie kombinierte Rad-/Gehwege gelten als Trottoirs. Bei Streck
 
 ###### Art. 78 Beiträge des Kantons
 
-<sup>1</sup> Die Beiträge des Kantons an die Gemeinden für den Bau und Unterhalt der öffentlichen Strassen richten sich nach Art. 5 Abs. 2 des Gesetzes über die Staatsstrassenrechnung und die leistungsabhängige Schwerverkehrsabgabe[^53].
+<sup>1</sup> Die Beiträge des Kantons an die Gemeinden für den Bau und Unterhalt der öffentlichen Strassen richten sich nach Art. 5 Abs. 2 des Gesetzes über die Staatsstrassenrechnung und die leistungsabhängige Schwerverkehrsabgabe[^52].
 
 ###### Art. 79 Beiträge der Grundeigentümerinnen und Grundeigentümer (Perimeterbeiträge)
 
@@ -877,11 +867,11 @@ Geh- und Radwege sowie kombinierte Rad-/Gehwege gelten als Trottoirs. Bei Streck
 
 <sup>1</sup> Im Perimeterverfahren werden die Beiträge der Grundeigentümerinnen und Grundeigentümer an die Baukosten für den Neu- und Ausbau der Gemeindestrassen nach Art. 79 durch Errichtung eines Perimeters aufgeteilt.
 
-<sup>2</sup> Das Perimeterverfahren wird sinngemäss durchgeführt für Beiträge der Grundeigentümerinnen und Grundeigentümer an die Bau- und Unterhaltskosten von Kantonsstrassen bei Bauten und Anlagen, die ein hohes Verkehrsaufkommen nach sich ziehen.[^54]
+<sup>2</sup> Das Perimeterverfahren wird sinngemäss durchgeführt für Beiträge der Grundeigentümerinnen und Grundeigentümer an die Bau- und Unterhaltskosten von Kantonsstrassen bei Bauten und Anlagen, die ein hohes Verkehrsaufkommen nach sich ziehen.[^53]
 
 ###### Art. 83 Beitragspflicht
 
-<sup>1</sup> Eigentümerinnen und Eigentümer von Grundstücken, denen ein Sondervorteil entsteht, haben angemessene Beiträge zu entrichten.[^55]
+<sup>1</sup> Eigentümerinnen und Eigentümer von Grundstücken, denen ein Sondervorteil entsteht, haben angemessene Beiträge zu entrichten.[^54]
 
 <sup>2</sup> Beiträge können von Dritten erhoben werden, soweit diesen ein Sondervorteil entsteht.
 
@@ -889,7 +879,7 @@ Geh- und Radwege sowie kombinierte Rad-/Gehwege gelten als Trottoirs. Bei Streck
 
 <sup>1</sup> In den Perimeter sind sämtliche Grundstücke einzubeziehen, denen durch ein Strassenbauprojekt Sondervorteile zukommen.
 
-<sup>2</sup> Die Perimeterbeiträge sind im Verhältnis zu den wirtschaftlichen Vorteilen zu bemessen, die den beitragspflichtigen Grundstücken erwachsen. Sie dürfen in ihrem Gesamtbetrag die Höhe der Baukosten nicht übersteigen.[^56]
+<sup>2</sup> Die Perimeterbeiträge sind im Verhältnis zu den wirtschaftlichen Vorteilen zu bemessen, die den beitragspflichtigen Grundstücken erwachsen. Sie dürfen in ihrem Gesamtbetrag die Höhe der Baukosten nicht übersteigen.[^55]
 
 <sup>3</sup> Die Verteilung der Kosten auf die einzelnen Grundstücke erfolgt nach Massgabe des Flächen- und Vorteilprinzips.
 
@@ -899,7 +889,7 @@ Geh- und Radwege sowie kombinierte Rad-/Gehwege gelten als Trottoirs. Bei Streck
 
 ###### Art. 85 Kostentragung bei Bahnübergängen
 
-<sup>1</sup> Die Kosten für die Anpassung oder Aufhebung von Bahnübergängen haben Bahnunternehmung und Strasseneigentümer in dem Verhältnis zu tragen, als die Entwicklung des Verkehrs auf ihre Anlagen sie bedingt.[^57]
+<sup>1</sup> Die Kosten für die Anpassung oder Aufhebung von Bahnübergängen haben Bahnunternehmung und Strasseneigentümer in dem Verhältnis zu tragen, als die Entwicklung des Verkehrs auf ihre Anlagen sie bedingt.[^56]
 
 <sup>2</sup> Lässt sich die Entwicklung nicht feststellen, leisten Kanton und Gemeinden Beiträge nach Art. 86.
 
@@ -909,7 +899,7 @@ Geh- und Radwege sowie kombinierte Rad-/Gehwege gelten als Trottoirs. Bei Streck
 
 <sup>2</sup> Die Standortgemeinde leistet Beiträge an die anrechenbaren Kosten der Anpassung oder Aufhebung bestehender Bahnübergänge auf Korporations- und Privatstrassen in der Höhe eines Drittels. Diese Beiträge gelten als gebunden, wenn der Kanton Beiträge leistet.
 
-<sup>3</sup> Der Regierungsrat erlässt die erforderlichen Vollzugsvorschriften, insbesondere zu den anrechenbaren Kosten und zum Verfahren.[^58]
+<sup>3</sup> Der Regierungsrat erlässt die erforderlichen Vollzugsvorschriften, insbesondere zu den anrechenbaren Kosten und zum Verfahren.[^57]
 
 ## (6.7.) VII. Gebühren
 
@@ -925,19 +915,19 @@ Geh- und Radwege sowie kombinierte Rad-/Gehwege gelten als Trottoirs. Bei Streck
 
 <sup>1</sup> Gegen Verfügungen und Beschlüsse des Gemeinderates, die in Anwendung dieses Gesetzes und der Ausführungserlasse ergehen, kann innert 20 Tagen beim Departement Bau und Volkswirtschaft Rekurs erhoben werden. \*
 
-<sup>2</sup> Im Übrigen richtet sich der Rechtsschutz unter Vorbehalt der bundesrechtlichen Bestimmungen nach dem Gesetz über die Verwaltungsrechtspflege[^59].
+<sup>2</sup> Im Übrigen richtet sich der Rechtsschutz unter Vorbehalt der bundesrechtlichen Bestimmungen nach dem Gesetz über die Verwaltungsrechtspflege[^58].
 
 ###### Art. 89 Ersatzvornahme
 
 <sup>1</sup> Wird eine gestützt auf dieses Gesetz erlassene Verfügung nicht befolgt, kann die zuständige Behörde die erforderlichen Massnahmen auf Kosten der Pflichtigen ergreifen oder von Dritten durchführen lassen.
 
-<sup>2</sup> Ausser in dringenden Fällen ist die Ersatzvornahme unter Ansetzung einer angemessenen Frist und unter Angabe der zu erwartenden Kosten anzudrohen. Im Übrigen richtet sich das Verfahren nach Art. 60 ff. des Gesetzes über die Verwaltungsrechtspflege[^60].
+<sup>2</sup> Ausser in dringenden Fällen ist die Ersatzvornahme unter Ansetzung einer angemessenen Frist und unter Angabe der zu erwartenden Kosten anzudrohen. Im Übrigen richtet sich das Verfahren nach Art. 60 ff. des Gesetzes über die Verwaltungsrechtspflege[^59].
 
 ###### Art. 90 Strafbestimmungen
 
 <sup>1</sup> Wer vorsätzlich oder fahrlässig gegen dieses Gesetz oder darauf beruhende Erlasse und Verfügungen verstösst, wird mit Busse von 300–40 000 Franken bestraft. Strafbar sind insbesondere auch die Benutzung von Strassen über den Gemeingebrauch hinaus ohne Bewilligung oder Konzession, die übermässige Beeinträchtigung oder Beschädigung von Strassen sowie die Erstellung oder Änderung von Zufahrten und Zugängen zu Strassen ohne Bewilligung.
 
-<sup>2</sup> Zuständigkeit und Verfahren richten sich nach der Strafprozessordnung[^61].
+<sup>2</sup> Zuständigkeit und Verfahren richten sich nach der Strafprozessordnung[^60].
 
 ###### Art. 91 Vollzugsvorschriften
 
@@ -953,17 +943,17 @@ Geh- und Radwege sowie kombinierte Rad-/Gehwege gelten als Trottoirs. Bei Streck
 
 ###### Art. 94 Aufhebung und Änderung bisherigen Rechts
 
-<sup>1</sup> Das Gesetz vom 30. April 1972 über die Staatsstrassen[^62] wird aufgehoben.
+<sup>1</sup> Das Gesetz vom 30. April 1972 über die Staatsstrassen[^61] wird aufgehoben.
 
-<sup>2</sup> Die Verordnung vom 26. Februar 1973 zum Gesetz über die Staatsstrassen[^63] wird aufgehoben.
+<sup>2</sup> Die Verordnung vom 26. Februar 1973 zum Gesetz über die Staatsstrassen[^62] wird aufgehoben.
 
-<sup>3</sup> Die Verordnung vom 29. Mai 1973 über die Beitragsleistung des Kantons an die Auslagen der Gemeinden für das Strassenwesen[^64] wird aufgehoben.
+<sup>3</sup> Die Verordnung vom 29. Mai 1973 über die Beitragsleistung des Kantons an die Auslagen der Gemeinden für das Strassenwesen[^63] wird aufgehoben.
 
-<sup>4</sup> Der Gebührentarif vom 13. Januar 1997 zum Gesetz über die Staatsstrassen[^65] wird aufgehoben.
+<sup>4</sup> Der Gebührentarif vom 13. Januar 1997 zum Gesetz über die Staatsstrassen[^64] wird aufgehoben.
 
-<sup>5</sup> Die Art. 156–160 des Gesetzes vom 27. April 1969 über die Einführung des Schweizerischen Zivilgesetzbuches[^66] werden aufgehoben.
+<sup>5</sup> Die Art. 156–160 des Gesetzes vom 27. April 1969 über die Einführung des Schweizerischen Zivilgesetzbuches[^65] werden aufgehoben.
 
-<sup>6</sup> Das Baugesetz vom 12. Mai 2003[^67] wird wie folgt geändert:[^68]
+<sup>6</sup> Das Baugesetz vom 12. Mai 2003[^66] wird wie folgt geändert:[^67]
 
 ###### Art. 95 Übergangsbestimmungen a) Strasseneinteilung
 
@@ -987,9 +977,9 @@ Geh- und Radwege sowie kombinierte Rad-/Gehwege gelten als Trottoirs. Bei Streck
 
 ###### Art. 99 Referendum und Inkrafttreten
 
-<sup>1</sup> Das Gesetz untersteht dem fakultativen Referendum.[^69]
+<sup>1</sup> Das Gesetz untersteht dem fakultativen Referendum.[^68]
 
-<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^70]
+<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^69]
 
 Lf. Nr. / Abl. 1130
 
@@ -1016,6 +1006,7 @@ Lf. Nr. / Abl. 1130
 | 11.05.2015 | 01.01.2016 | Art. 72 Abs. 3 | geändert | 1287 / 2015, S. 588 |
 | 11.05.2015 | 01.01.2016 | Art. 88 Abs. 1 | geändert | 1287 / 2015, S. 588 |
 | 11.05.2015 | 01.01.2016 | Art. 96 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 31.10.2022 | 01.06.2023 | Art. 5 | aufgehoben | 1473 / 04.11.2022 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1023,6 +1014,7 @@ Lf. Nr. / Abl. 1130
 |---|---|---|---|---|
 | Erlass | 26.10.2009 | 01.02.2010 | Erstfassung | 1130 |
 | Art. 4 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 5 | 31.10.2022 | 01.06.2023 | aufgehoben | 1473 / 04.11.2022 |
 | Art. 8 Abs. 4 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 12 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
 | Art. 15 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
@@ -1050,64 +1042,63 @@ Lf. Nr. / Abl. 1130
 [^7]: EG zum ZGB (bGS 211.1)
 [^8]: Art. 170 Abs. 2 und Art. 25 Abs. 1 EG zum ZGB
 [^9]: Art. 962 ZGB, Art. 80 Grundbuchverordnung (GBV; SR 211.432.1)
-[^10]: Art. 42 Abs. 1 lit. b V über das öffentliche Beschaffungswesen (bGS 712.11)
-[^11]: Art. 37 Signalisationsverordnung (SSV; SR 741.21)
-[^12]: Art. 25 ff. G über die Einführung des Schweizerischen Zivilgesetzbuches (EG zum ZGB; bGS 211.1)
-[^13]: Art. 167 ff. EG zum ZGB
-[^14]: vgl. Art. 63 G über die Verwaltungsrechtspflege (VRPG; bGS 143.1)
-[^15]: Art. 3 Abs. 2 und 4 Strassenverkehrsgesetz (SVG; SR 741.01)
-[^16]: Art. 113 Abs. 1 Signalisationsverordnung (SSV; SR 741.21)
-[^17]: V über das Parkieren auf Staatsarealen (bGS 731.113)
-[^18]: Art. 2 lit. b V zum Einführungsgesetz vom 24. April 1983 zum Bundesgesetz vom 19. Dezember 1958 über den Strassenverkehr (EG SVG) (bGS 761.111)
-[^19]: Art. 1 Abs. 4 Signalisationsverordnung (SSV; SR 741.21)
-[^20]: bGS 731.31
-[^21]: Art. 15 Abs. 3 Finanzhaushaltsgesetz (bGS 612.0)
-[^22]: Art. 4 Abs. 2 G über die Staatsstrassenrechnung und die leistungsabhängige Schwerverkehrsabgabe (bGS 612.2)
-[^23]: Art. 57 Abs. 3 Baugesetz (bGS 721.1)
-[^24]: Art. 4 G über die Staatsstrassenrechnung und die leistungsabhängige Schwerverkehrsabgabe (bGS 612.2), Art. 88 KV
-[^25]: Art. 4 Abs. 3 G über die Staatsstrassenrechnung und die leistungsabhängige Schwerverkehrsabgabe (bGS 612.2)
-[^26]: USG (SR 814.01)
+[^10]: Art. 37 Signalisationsverordnung (SSV; SR 741.21)
+[^11]: Art. 25 ff. G über die Einführung des Schweizerischen Zivilgesetzbuches (EG zum ZGB; bGS 211.1)
+[^12]: Art. 167 ff. EG zum ZGB
+[^13]: vgl. Art. 63 G über die Verwaltungsrechtspflege (VRPG; bGS 143.1)
+[^14]: Art. 3 Abs. 2 und 4 Strassenverkehrsgesetz (SVG; SR 741.01)
+[^15]: Art. 113 Abs. 1 Signalisationsverordnung (SSV; SR 741.21)
+[^16]: V über das Parkieren auf Staatsarealen (bGS 731.113)
+[^17]: Art. 2 lit. b V zum Einführungsgesetz vom 24. April 1983 zum Bundesgesetz vom 19. Dezember 1958 über den Strassenverkehr (EG SVG) (bGS 761.111)
+[^18]: Art. 1 Abs. 4 Signalisationsverordnung (SSV; SR 741.21)
+[^19]: bGS 731.31
+[^20]: Art. 15 Abs. 3 Finanzhaushaltsgesetz (bGS 612.0)
+[^21]: Art. 4 Abs. 2 G über die Staatsstrassenrechnung und die leistungsabhängige Schwerverkehrsabgabe (bGS 612.2)
+[^22]: Art. 57 Abs. 3 Baugesetz (bGS 721.1)
+[^23]: Art. 4 G über die Staatsstrassenrechnung und die leistungsabhängige Schwerverkehrsabgabe (bGS 612.2), Art. 88 KV
+[^24]: Art. 4 Abs. 3 G über die Staatsstrassenrechnung und die leistungsabhängige Schwerverkehrsabgabe (bGS 612.2)
+[^25]: USG (SR 814.01)
+[^26]: bGS 721.1
 [^27]: bGS 721.1
-[^28]: bGS 721.1
-[^29]: Art. 82 ff.
-[^30]: Art. 20 ff. Enteignungsgesetz (bGS 711.1)
-[^31]: bGS 721.1
-[^32]: V über die Umweltverträglichkeitsprüfung (UVPV; SR 814.011)
-[^33]: bGS 711.1
-[^34]: Art. 20 ff. Enteignungsgesetz (bGS 711.1)
-[^35]: Art. 68 ff. Baugesetz (bGS 721.1)
-[^36]: bGS 711.1
-[^37]: Art. 262 G über die Einführung des Schweizerischen Zivilgesetzbuches (EG zum ZGB; bGS 211.1)
-[^38]: bGS 721.1
-[^39]: Art. 118 Abs. 1 Baugesetz (bGS 721.1)
-[^40]: bGS 721.1
-[^41]: Art. 32
-[^42]: Art. 37 ff. und 45 ff. Baugesetz (bGS 721.1)
-[^43]: Art. 94 Abs. 1 Baugesetz (bGS 721.1)
-[^44]: Art. 94 Abs. 2 Baugesetz (bGS 721.1)
-[^45]: bGS 711.1
-[^46]: Art. 6 Strassenverkehrsgesetz (SVG; SR 741.01) und Art. 95 ff. Signalisationsverordnung (SSV; SR 741.21)
-[^47]: Art. 20 ff. Enteignungsgesetz (bGS 711.1)
-[^48]: Art. 64 ff. Umwelt- und Gewässerschutzgesetz (UGsG; bGS 814.0)
-[^49]: SVG (SR 741.01)
-[^50]: Art. 54 Abs. 4 Signalisationsverordnung (SSV; SR 741.21)
-[^51]: Art. 54 Abs. 9 SSV
-[^52]: Art. 96–100 SSV
-[^53]: bGS 612.2
-[^54]: Art. 76
-[^55]: Art. 62 Abs. 1 Baugesetz (bGS 721.1)
-[^56]: Art. 62 Abs. 2 Baugesetz (bGS 721.1)
-[^57]: Art. 26 Abs. 2 Eisenbahngesetz (EBG; SR 742.101)
-[^58]: V über die Beitragsleistung an die Anpassung oder Aufhebung von Bahnübergängen (bGS 731.114)
+[^28]: Art. 82 ff.
+[^29]: Art. 20 ff. Enteignungsgesetz (bGS 711.1)
+[^30]: bGS 721.1
+[^31]: V über die Umweltverträglichkeitsprüfung (UVPV; SR 814.011)
+[^32]: bGS 711.1
+[^33]: Art. 20 ff. Enteignungsgesetz (bGS 711.1)
+[^34]: Art. 68 ff. Baugesetz (bGS 721.1)
+[^35]: bGS 711.1
+[^36]: Art. 262 G über die Einführung des Schweizerischen Zivilgesetzbuches (EG zum ZGB; bGS 211.1)
+[^37]: bGS 721.1
+[^38]: Art. 118 Abs. 1 Baugesetz (bGS 721.1)
+[^39]: bGS 721.1
+[^40]: Art. 32
+[^41]: Art. 37 ff. und 45 ff. Baugesetz (bGS 721.1)
+[^42]: Art. 94 Abs. 1 Baugesetz (bGS 721.1)
+[^43]: Art. 94 Abs. 2 Baugesetz (bGS 721.1)
+[^44]: bGS 711.1
+[^45]: Art. 6 Strassenverkehrsgesetz (SVG; SR 741.01) und Art. 95 ff. Signalisationsverordnung (SSV; SR 741.21)
+[^46]: Art. 20 ff. Enteignungsgesetz (bGS 711.1)
+[^47]: Art. 64 ff. Umwelt- und Gewässerschutzgesetz (UGsG; bGS 814.0)
+[^48]: SVG (SR 741.01)
+[^49]: Art. 54 Abs. 4 Signalisationsverordnung (SSV; SR 741.21)
+[^50]: Art. 54 Abs. 9 SSV
+[^51]: Art. 96–100 SSV
+[^52]: bGS 612.2
+[^53]: Art. 76
+[^54]: Art. 62 Abs. 1 Baugesetz (bGS 721.1)
+[^55]: Art. 62 Abs. 2 Baugesetz (bGS 721.1)
+[^56]: Art. 26 Abs. 2 Eisenbahngesetz (EBG; SR 742.101)
+[^57]: V über die Beitragsleistung an die Anpassung oder Aufhebung von Bahnübergängen (bGS 731.114)
+[^58]: VRPG (bGS 143.1)
 [^59]: VRPG (bGS 143.1)
-[^60]: VRPG (bGS 143.1)
-[^61]: bGS 321.1
-[^62]: bGS 731.11 (lf. Nr. 178, 442, 546, 737, 948, 988, 1017)
-[^63]: bGS 731.111 (aGS IV/622, lf. Nr. 889)
-[^64]: bGS 731.111.1 (aGS IV/633)
-[^65]: bGS 731.112 (lf. Nr. 630)
-[^66]: EG zum ZGB (bGS 211.1)
-[^67]: bGS 721.1
-[^68]: Die Änderungen wurden im betreffenden Erlass eingefügt.
-[^69]: Die Referendumsfrist ist am 29. Dezember 2009 unbenützt abgelaufen (Abl. 2010, S. 59).
-[^70]: 1. Februar 2010 (RRB vom 19. Januar 2010; Abl. 2010, S. 59).
+[^60]: bGS 321.1
+[^61]: bGS 731.11 (lf. Nr. 178, 442, 546, 737, 948, 988, 1017)
+[^62]: bGS 731.111 (aGS IV/622, lf. Nr. 889)
+[^63]: bGS 731.111.1 (aGS IV/633)
+[^64]: bGS 731.112 (lf. Nr. 630)
+[^65]: EG zum ZGB (bGS 211.1)
+[^66]: bGS 721.1
+[^67]: Die Änderungen wurden im betreffenden Erlass eingefügt.
+[^68]: Die Referendumsfrist ist am 29. Dezember 2009 unbenützt abgelaufen (Abl. 2010, S. 59).
+[^69]: 1. Februar 2010 (RRB vom 19. Januar 2010; Abl. 2010, S. 59).
