@@ -3,653 +3,286 @@ jurisdiction: "AR"
 number: "526.2"
 title: "Gesetz über Jagd, Wild- und Vogelschutz"
 lang: "de"
-version: "2016-09-30"
-source: "https://www.lexfind.ch/tolv/7564/de"
+version: "2023-06-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/526.2/versions/1455/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2078"
-format: "pdf"
+format: "lexwork"
 ---
 
 526.2
 
-Gesetz
-über Jagd, Wild- und Vogelschutz
+Gesetz<br>über Jagd, Wild- und Vogelschutz
+
 (Jagdgesetz)
-vom 17. Februar 2003 (Stand 30. September 2016)
+
+vom 17.02.2003 (Stand 01.06.2023)
 
 Der Kantonsrat des Kantons Appenzell A.Rh.,
-gestützt auf Art. 25 des Bundesgesetzes vom 20. Juni 1986 über die Jagd
-und den Schutz wild lebender Säugetiere und Vögel1) und auf Art. 15 der
-eidgenössischen Verordnung vom 29. Februar 1988 über die Jagd und den
-Schutz wild lebender Säugetiere und Vögel2),
+
+gestützt auf Art. 25 des Bundesgesetzes vom 20. Juni 1986 über die Jagd und den Schutz wild lebender Säugetiere und Vögel[^1] und auf Art. 15 der eidgenössischen Verordnung vom 29. Februar 1988 über die Jagd und den Schutz wild lebender Säugetiere und Vögel[^2],
+
 beschliesst:
 
-I. Grundsätze
-Art. 1
+# (1.) I. Grundsätze
 
-(1.)
+###### Art. 1 Zweck
 
-Zweck
+<sup>1</sup> Dieses Gesetz regelt die Jagd und den Schutz wild lebender Säugetiere und Vögel und ihrer Lebensräume. Es bezweckt insbesondere die Förderung eines gesunden Wildbestandes und die Erhaltung der heimischen Tierwelt in ihrer Vielfalt.
 
-1
+###### Art. 2 Jagdregal
 
-Dieses Gesetz regelt die Jagd und den Schutz wild lebender Säugetiere
-und Vögel und ihrer Lebensräume. Es bezweckt insbesondere die Förderung eines gesunden Wildbestandes und die Erhaltung der heimischen Tierwelt in ihrer Vielfalt.
-Art. 2
+<sup>1</sup> Dem Kanton steht im Rahmen des Bundesrechts das Jagdregal und das Verfügungsrecht über wild lebende Säugetiere und Vögel zu.
 
-Jagdregal
+<sup>2</sup> Der Kanton regelt und plant die Jagd. Er sorgt für eine angemessene Nutzung der Wildbestände unter Berücksichtigung der Interessen des Waldes, des Natur- und Tierschutzes sowie der Landwirtschaft.
 
-1
+<sup>3</sup> Der Kanton sorgt für eine wirkungsvolle Jagdaufsicht.
 
-Dem Kanton steht im Rahmen des Bundesrechts das Jagdregal und das
-Verfügungsrecht über wild lebende Säugetiere und Vögel zu.
-2
+# (2.) II. Vollzugsorgane
 
-Der Kanton regelt und plant die Jagd. Er sorgt für eine angemessene Nutzung der Wildbestände unter Berücksichtigung der Interessen des Waldes,
-des Natur- und Tierschutzes sowie der Landwirtschaft.
-3
+###### Art. 3 Regierungsrat
 
-Der Kanton sorgt für eine wirkungsvolle Jagdaufsicht.
+<sup>1</sup> Der Regierungsrat ist Aufsichtsbehörde über das gesamte Jagdwesen sowie über den Wild- und Vogelschutz. Er entscheidet über Rekurse gegen Verfügungen des zuständigen Departements, der Jagdprüfungskommission und der Wildschadenkommission. \*
 
-1)
+<sup>2</sup> Er bestimmt die jagdbaren Wild- und Vogelarten und erlässt aufgrund der Jagdplanung die jährlichen Jagdvorschriften.
 
-Jagdgesetz (JSG; SR 922.0)
-Jagdverordnung (JSV; SR 922.01)
-* vgl. Änderungstabelle am Schluss des Erlasses
+<sup>3</sup> Er sorgt für die Ausscheidung kantonaler Jagdbanngebiete und Vogelreservate.
+
+###### Art. 4 Zuständiges Departement \*
+
+<sup>1</sup> Das Departement Bau und Volkswirtschaft vollzieht das Gesetz und die darauf gestützten Verordnungen, soweit keine andere Zuständigkeit besteht. \*
+
+<sup>2</sup> Es führt die unmittelbare Aufsicht über die Jagdverwaltung und entscheidet über Rekurse gegen deren Verfügungen.
+
+###### Art. 5 Jagdkommission
+
+<sup>1</sup> Der Regierungsrat bestellt eine Jagdkommission und bestimmt deren Vorsitz. Die Vorsteherin oder der Vorsteher der Jagdverwaltung hat von Amtes wegen Einsitz. Die Bestellung der übrigen Mitglieder erfolgt unter angemessener Berücksichtigung der betroffenen Interessenkreise, insbesondere von Jagd, Wild, Wald, Landwirtschaft und Naturschutz. \*
+
+<sup>2</sup> Die Jagdkommission berät die amtlichen Stellen in jagdlichen Belangen. Sie erarbeitet namentlich die jährlichen Jagdvorschriften zuhanden des Regierungsrates und nimmt zu geplanten Änderungen von Gesetz und Verordnungen Stellung. Sie stützt sich dabei auch auf ökologische und wildbiologische Erkenntnisse.
+
+###### Art. 6 Jagdprüfungskommission
+
+<sup>1</sup> Der Regierungsrat bestellt eine Jagdprüfungskommission und bestimmt deren Vorsitz. \*
+
+<sup>2</sup> Die Jagdprüfungskommission führt die Jagdprüfung zur Erlangung des kantonalen Fähigkeitsausweises durch.
+
+<sup>3</sup> Im Rekursverfahren gegen Prüfungsentscheide können nur Rechtsfehler gerügt werden. Die Rüge der Unangemessenheit ist unzulässig.
+
+###### Art. 7 Wildschadenkommission
+
+<sup>1</sup> Der Regierungsrat bestellt eine Wildschadenkommission von drei Mitgliedern und bestimmt deren Vorsitz. Bei der Wahl der Mitglieder ist den Interessen des Waldschutzes, der Landwirtschaft und der Jagd Rechnung zu tragen. \*
+
+<sup>2</sup> Die Kommission befindet über die Entschädigung für Wildschaden. Bis zu einem Streitwert von Fr. 1000.– entscheidet die Kommission abschliessend.
+
+###### Art. 8 Jagdverwaltung
+
+<sup>1</sup> Die Jagdverwaltung bearbeitet in administrativer Hinsicht alle jagdlichen Belange und koordiniert die Tätigkeiten der verschiedenen Vollzugsorgane. Sie sorgt zusammen mit den ihr unterstellten Wildhüterinnen und Wildhütern und den nebenamtlichen Jagdaufseherinnen und Jagdaufsehern für eine wirkungsvolle Jagdaufsicht.
+
+<sup>2</sup> Sie gewährleistet die Information der Jagdvollzugsorgane und der Öffentlichkeit. Zu diesem Zweck erstellt sie jährlich einen Bericht über jagdliche Belange.
+
+<sup>3</sup> Sie unterstützt die Erhaltung und Förderung naturnaher Lebensräume in Zusammenarbeit mit den interessierten Organisationen und Amtsstellen.
+
+###### Art. 9 Wildhüterinnen und Wildhüter
+
+<sup>1</sup> Die Wildhüterinnen und Wildhüter überwachen das Wild und seine Lebensräume und haben jagdpolizeiliche Befugnisse. Sie sind im Kanton nicht jagdberechtigt.
+
+<sup>2</sup> Wählbar ist, wer den ausserrhodischen oder einen anderen kantonalen Fähigkeitsausweis für Jägerinnen und Jäger erworben hat.
+
+###### Art. 10 Nebenamtliche Jagdaufsicht
+
+<sup>1</sup> Das zuständige Departement ernennt nach Bedarf nebenamtliche Jagdaufseherinnen und Jagdaufseher, welche die Wildhüterinnen und Wildhüter unterstützen und Aufträge der Jagdverwaltung erledigen. \*
+
+###### Art. 11 Jagdorganisationen a) Anerkennung
+
+<sup>1</sup> Der Regierungsrat anerkennt Jagdorganisationen durch Genehmigung ihrer Statuten.
+
+<sup>2</sup> Statuten werden genehmigt, wenn sie
+
+- a) das Gebiet umschreiben, in dem die Organisation tätig ist,
+- b) die Jagdart bezeichnen, der sich die Organisation widmen will,
+- c) mit dem eidgenössischen und kantonalen Jagdrecht übereinstimmen und
+- d) die Erfüllung der öffentlichen Aufgaben gemäss Art. 12 gewährleisten.
+
+<sup>3</sup> Je Jagdgebiet und Jagdart wird nur eine Jagdorganisation anerkannt.
+
+###### Art. 12 b) Aufgaben
+
+<sup>1</sup> Die anerkannten Jagdorganisationen sorgen in Zusammenarbeit mit der Jagdverwaltung und den Wildhüterinnen und Wildhütern für die Hege.
+
+<sup>2</sup> Sie widmen sich der Aus- und Weiterbildung der Jägerinnen und Jäger.
+
+<sup>3</sup> Sie führen jährlich obligatorische Schiessübungen durch und organisieren das Schweisshundewesen.
+
+###### Art. 13 c) Mitgliedschaft
+
+<sup>1</sup> Die Mitgliedschaft in einer anerkannten Jagdorganisation darf nur davon abhängig gemacht werden, dass die oder der Bewerbende die Voraussetzungen zum Bezug eines Jagdpatentes erfüllt und den statutarischen Pflichten nachkommt.
+
+# (3.) III. Jagdberechtigung
+
+###### Art. 14 Patentjagd
+
+<sup>1</sup> Wer die Jagd ausübt, bedarf eines von der Jagdverwaltung erteilten Jagdpatentes.
+
+<sup>2</sup> Es werden folgende Arten von Patenten erteilt:
+
+- a) Hochjagdpatente;
+- b) Niederjagdpatente;
+- c) Bewilligungen für Jagdgäste;
+- d) Sonderbewilligungen.
+
+<sup>3</sup> Die Hoch- und Niederjagdpatente sind während einer einjährigen Jagdperiode gültig und nicht übertragbar.
+
+<sup>4</sup> Das Jagdpatent berechtigt zur Jagd innerhalb der vom Regierungsrat bestimmten räumlichen und zeitlichen Grenzen.
+
+###### Art. 15 Erteilung von Patenten
+
+<sup>1</sup> Jagdpatente werden Personen erteilt, die folgende Voraussetzungen erfüllen:
+
+- a) Handlungsfähigkeit;
+- b) Schweizer Bürgerrecht oder Niederlassungsbewilligung;
+- c) Wohnsitz in der Schweiz;
+- d) anerkannter Fähigkeitsausweis;
+- e) aktive Mitgliedschaft in einer anerkannten appenzell-ausserrhodischen Jagdorganisation;
+- f) Jagdhaftpflichtversicherung im bundesrechtlich vorgeschriebenen Deckungsumfang;
+- g) Gewähr für weidgerechtes Verhalten.
+
+<sup>2</sup> Für Jagdgäste entfallen die unter lit. b, c und e genannten Voraussetzungen.
+
+<sup>3</sup> Die Zulassung von Personen mit Wohnsitz ausserhalb des Kantons kann aufgrund der Jagdplanung beschränkt oder mit besonderen Auflagen betreffend Ort und Zeit der Jagdausübung und der jagdbaren Wildarten verbunden werden.
+
+###### Art. 16 Verweigerung und Entzug von Patenten
+
+<sup>1</sup> Die Jagdverwaltung verweigert oder entzieht Patente, wenn einer Person die Jagdberechtigung durch das Gericht entzogen wurde oder wenn sie innerhalb der letzten fünf Jahre vor Beginn der Jagdperiode:
+
+- a) eine Freiheitsstrafe von mehr als dreissig Tagen verbüsst hat;
+- b) wegen vorsätzlicher Übertretung jagdrechtlicher Vorschriften verurteilt wurde;
+- c) wegen vorsätzlicher Tierquälerei bestraft wurde.
+
+<sup>2</sup> Patente können auch verweigert oder entzogen werden, wenn eine Person innerhalb der letzten fünf Jahre vor Beginn der Jagdperiode wegen fahrlässiger Widerhandlungen gegen jagdrechtliche Vorschriften oder wegen fahrlässiger Tierquälerei verurteilt wurde. An die Stelle der Verweigerung oder des Entzugs kann eine Verwarnung treten.
+
+<sup>3</sup> Ist gegen eine Person ein Verfahren hängig, welches zur Verweigerung des Patentes führen könnte, kann ihr das Patent bis zur rechtskräftigen Erledigung des Verfahrens verweigert oder entzogen werden.
+
+###### Art. 17 Patentgebühren
+
+<sup>1</sup> Der Regierungsrat setzt alljährlich die Gebühren für die Erteilung der Jagdpatente fest. Er berücksichtigt dabei die jeweilige Abschussberechtigung und die staatlichen Aufwendungen für das Jagdwesen.
+
+<sup>2</sup> Für die Erteilung von Jagdpatenten an Personen mit Wohnsitz im Kanton beträgt der Gebührenrahmen:
+
+- a) Fr. 200.– bis 800.– für Hochjagdpatente;
+- b) Fr. 300.– bis 2000.– für Niederjagdpatente;
+- c) Fr. 30.– bis 300.– für Gästebewilligungen;
+- d) Fr. 150.– bis 500.– für Sonderbewilligungen.
+
+<sup>3</sup> Personen mit Wohnsitz ausserhalb des Kantons haben für das jeweilige Jagdpatent einen Zuschlag von 50 % bis 250 % zu entrichten. Auf Gästebewilligungen wird kein Zuschlag erhoben.
+
+###### Art. 18 Verwendung des Ertrages
+
+<sup>1</sup> Der Ertrag aus den Patentgebühren wird in erster Linie wie folgt verwendet:
+
+- a) zur Durchführung der Wildhut;
+- b) für die Förderung der weidgerechten Jagd;
+- c) für Schutzmassnahmen zur Erhaltung und Förderung des Lebensraumes wild lebender Tiere;
+- d) für notwendige Erhebungen und Untersuchungen an jagdbaren Wildbeständen.
+
+# (4.) IV. Schutzmassnahmen
+
+###### Art. 19 Schutz vor Störungen
+
+<sup>1</sup> Schädliche oder störende Einwirkungen auf die wild lebenden Tiere und ihren Lebensraum sind verboten.
+
+<sup>2</sup> Das zuständige Departement kann Ausnahmen bewilligen, wenn ein gewichtiges öffentliches Interesse nachgewiesen wird, das gegenüber dem Bedürfnis an einer ungestörten Wildfauna überwiegt. \*
+
+<sup>3</sup> Bei der Planung und Ausführung von Bauten und Anlagen ausserhalb der Bauzonen ist dem Schutz der wild lebenden Tiere und ihrer Lebensräume Rechnung zu tragen.
+
+<sup>4</sup> Zum Schutz des Wildes und der Vögel können Wildruhezonen ausgeschieden werden.
+
+###### Art. 20 Schutz der Lebensräume
+
+<sup>1</sup> Der Kanton und die Gemeinden sorgen für die Erhaltung der Lebensräume der wild lebenden Tiere und unterstützen Massnahmen zu ihrer Verbesserung und Vernetzung.
+
+<sup>2</sup> Die Wildbestände sind zum Schutz ihres eigenen Lebensraumes, des Waldes und der landwirtschaftlichen Kulturen durch jagdliche Massnahmen zu regulieren.
+
+<sup>3</sup> Die Jagdorganisationen können zur Betreuung der Lebensräume herangezogen werden.
+
+###### Art. 21 Gefährdete Tierarten
+
+<sup>1</sup> Der Kanton kann Massnahmen zugunsten gefährdeter Tierarten treffen.
+
+###### Art. 22 Wildschaden
+
+<sup>1</sup> Der Kanton trifft und unterstützt Massnahmen zur Verhütung von Wildschaden. Er erlässt Vorschriften über die erlaubten Selbsthilfemassnahmen zum Schutze des privaten Besitzes.
+
+<sup>2</sup> Wildschaden wird nach Massgabe des Bundesrechts durch den Kanton entschädigt. Bei Schaden, der durch Tiere geschützter Arten verursacht wird, übernimmt der Kanton die vom Bund nicht getragenen Restkosten.
+
+# (5.) V. Strafbestimmung
+
+###### Art. 23 Übertretungen kantonalen Rechts
+
+<sup>1</sup> Wer vorsätzlich diesem Gesetz, den gestützt darauf erlassenen Verordnungen oder Verfügungen zuwiderhandelt, wird, soweit keine anderen Strafbestimmungen zur Anwendung kommen, mit Busse bis zu Fr. 20 000.– bestraft. \*
+
+<sup>2</sup> … \*
+
+# (6.) VI. Schluss- und Übergangsbestimmungen
+
+###### Art. 24 Regierungsrat
+
+<sup>1</sup> Der Regierungsrat erlässt ergänzende Ausführungsbestimmungen. Er regelt insbesondere den Jagdbetrieb und die Hege sowie das Verfahren zur Erlangung des kantonalen Fähigkeitsausweises für Jägerinnen und Jäger.
+
+<sup>2</sup> Er kann Vereinbarungen mit anderen Kantonen abschliessen, namentlich über die Zusammenarbeit in jagdpolizeilichen Belangen, die Durchführung von Eignungsprüfungen für Jägerinnen und Jäger und die gegenseitige Anerkennung von Fähigkeitsausweisen.
+
+###### Art. 25 Besitzstand
+
+<sup>1</sup> Der Patentgebührenzuschlag für Personen mit Wohnsitz ausserhalb des Kantons entfällt, wenn die oder der Bewerbende schon vor dem Inkrafttreten dieses Gesetzes mindestens einmal ein ausserrhodisches Hoch- oder Niederjagdpatent erworben hat.
+
+###### Art. 26 Referendum, Inkrafttreten, Aufhebung bisherigen Rechts
+
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum[^3]. Der Regierungsrat bestimmt das Inkrafttreten.[^4]
+
+<sup>2</sup> Mit seinem Inkrafttreten werden aufgehoben:
+
+- a) das Gesetz vom 29. April 1990 über Jagd, Wild- und Vogelschutz [^5];
+- b) die Verordnung vom 18. Februar 1991 zum Gesetz vom 29. April 1990 über Jagd, Wild- und Vogelschutz (Jagdverordnung)[^6].
+
 Lf. Nr. / Abl. 833
-2)
 
-1
-
-526.2
-
-Ausserrhodische Gesetzessammlung
-
-II. Vollzugsorgane
-Art. 3
-
-(2.)
-
-Regierungsrat
-
-1
-
-Der Regierungsrat ist Aufsichtsbehörde über das gesamte Jagdwesen sowie über den Wild- und Vogelschutz. Er entscheidet über Rekurse gegen
-Verfügungen des zuständigen Departements, der Jagdprüfungskommission
-und der Wildschadenkommission. *
-2
-
-Er bestimmt die jagdbaren Wild- und Vogelarten und erlässt aufgrund der
-Jagdplanung die jährlichen Jagdvorschriften.
-3
-
-Er sorgt für die Ausscheidung kantonaler Jagdbanngebiete und Vogelreservate.
-Art. 4
-
-Zuständiges Departement *
-
-1
-
-Das Departement Bau und Volkswirtschaft vollzieht das Gesetz und die
-darauf gestützten Verordnungen, soweit keine andere Zuständigkeit besteht. *
-2
-
-Es führt die unmittelbare Aufsicht über die Jagdverwaltung und entscheidet
-über Rekurse gegen deren Verfügungen.
-Art. 5
-
-Jagdkommission
-
-1
-
-Der Regierungsrat setzt eine Jagdkommission ein, die unter der Leitung
-der Vorsteherin oder des Vorstehers des zuständigen Departements steht.
-Die Kommission hat höchstens neun Mitglieder, darunter von Amtes wegen
-die Vorsteherin oder den Vorsteher der Jagdverwaltung. Die Bestellung der
-übrigen Mitglieder erfolgt unter angemessener Berücksichtigung der betroffenen Interessenkreise, insbesondere von Jagd, Wild, Wald, Landwirtschaft
-und Naturschutz. *
-2
-
-Die Jagdkommission berät die amtlichen Stellen in jagdlichen Belangen.
-Sie erarbeitet namentlich die jährlichen Jagdvorschriften zuhanden des Regierungsrates und nimmt zu geplanten Änderungen von Gesetz und Verordnungen Stellung. Sie stützt sich dabei auch auf ökologische und wildbiologische Erkenntnisse.
-
-2
-
-Ausserrhodische Gesetzessammlung
-
-Art. 6
-
-526.2
-
-Jagdprüfungskommission
-
-1
-
-Der Regierungsrat wählt eine Jagdprüfungskommission von fünf Mitgliedern und bestimmt deren Vorsitz. Die Vorsteherin oder der Vorsteher der
-Jagdverwaltung ist von Amtes wegen Mitglied der Kommission.
-2
-
-Die Jagdprüfungskommission führt die Jagdprüfung zur Erlangung des
-kantonalen Fähigkeitsausweises durch.
-3
-
-Im Rekursverfahren gegen Prüfungsentscheide können nur Rechtsfehler
-gerügt werden. Die Rüge der Unangemessenheit ist unzulässig.
-Art. 7
-
-Wildschadenkommission
-
-1
-
-Der Regierungsrat wählt eine Wildschadenkommission von drei Mitgliedern. Die Leiterin oder der Leiter des Amtes für Raum und Wald führt von
-Amtes wegen den Vorsitz der Kommission. Bei der Bestellung der übrigen
-Mitglieder ist den Interessen der Landwirtschaft und den Interessen der Jägerinnen und Jäger Rechnung zu tragen. *
-2
-
-Die Kommission befindet über die Entschädigung für Wildschaden. Bis zu
-einem Streitwert von Fr. 1000.– entscheidet die Kommission abschliessend.
-Art. 8
-
-Jagdverwaltung
-
-1
-
-Die Jagdverwaltung bearbeitet in administrativer Hinsicht alle jagdlichen
-Belange und koordiniert die Tätigkeiten der verschiedenen Vollzugsorgane.
-Sie sorgt zusammen mit den ihr unterstellten Wildhüterinnen und Wildhütern
-und den nebenamtlichen Jagdaufseherinnen und Jagdaufsehern für eine
-wirkungsvolle Jagdaufsicht.
-2
-
-Sie gewährleistet die Information der Jagdvollzugsorgane und der Öffentlichkeit. Zu diesem Zweck erstellt sie jährlich einen Bericht über jagdliche
-Belange.
-3
-
-Sie unterstützt die Erhaltung und Förderung naturnaher Lebensräume in
-Zusammenarbeit mit den interessierten Organisationen und Amtsstellen.
-Art. 9
-
-Wildhüterinnen und Wildhüter
-
-1
-
-Die Wildhüterinnen und Wildhüter überwachen das Wild und seine Lebensräume und haben jagdpolizeiliche Befugnisse. Sie sind im Kanton nicht jagdberechtigt.
-
-3
-
-526.2
-
-Ausserrhodische Gesetzessammlung
-
-2
-
-Wählbar ist, wer den ausserrhodischen oder einen anderen kantonalen Fähigkeitsausweis für Jägerinnen und Jäger erworben hat.
-Art. 10
-
-Nebenamtliche Jagdaufsicht
-
-1
-
-Das zuständige Departement ernennt nach Bedarf nebenamtliche Jagdaufseherinnen und Jagdaufseher, welche die Wildhüterinnen und Wildhüter unterstützen und Aufträge der Jagdverwaltung erledigen. *
-Art. 11
-
-Jagdorganisationen
-a) Anerkennung
-
-1
-
-Der Regierungsrat anerkennt Jagdorganisationen durch Genehmigung ihrer Statuten.
-2
-
-Statuten werden genehmigt, wenn sie
-
-a)
-b)
-c)
-d)
-3
-
-das Gebiet umschreiben, in dem die Organisation tätig ist,
-die Jagdart bezeichnen, der sich die Organisation widmen will,
-mit dem eidgenössischen und kantonalen Jagdrecht übereinstimmen
-und
-die Erfüllung der öffentlichen Aufgaben gemäss Art. 12 gewährleisten.
-
-Je Jagdgebiet und Jagdart wird nur eine Jagdorganisation anerkannt.
-
-Art. 12
-
-b) Aufgaben
-
-1
-
-Die anerkannten Jagdorganisationen sorgen in Zusammenarbeit mit der
-Jagdverwaltung und den Wildhüterinnen und Wildhütern für die Hege.
-2
-
-Sie widmen sich der Aus- und Weiterbildung der Jägerinnen und Jäger.
-
-3
-
-Sie führen jährlich obligatorische Schiessübungen durch und organisieren
-das Schweisshundewesen.
-Art. 13
-1
-
-c) Mitgliedschaft
-
-Die Mitgliedschaft in einer anerkannten Jagdorganisation darf nur davon
-abhängig gemacht werden, dass die oder der Bewerbende die Voraussetzungen zum Bezug eines Jagdpatentes erfüllt und den statutarischen Pflichten nachkommt.
-
-4
-
-Ausserrhodische Gesetzessammlung
-
-III. Jagdberechtigung
-Art. 14
-
-526.2
-(3.)
-
-Patentjagd
-
-1
-
-Wer die Jagd ausübt, bedarf eines von der Jagdverwaltung erteilten Jagdpatentes.
-2
-
-Es werden folgende Arten von Patenten erteilt:
-
-a)
-b)
-c)
-d)
-
-Hochjagdpatente;
-Niederjagdpatente;
-Bewilligungen für Jagdgäste;
-Sonderbewilligungen.
-
-3
-
-Die Hoch- und Niederjagdpatente sind während einer einjährigen Jagdperiode gültig und nicht übertragbar.
-4
-
-Das Jagdpatent berechtigt zur Jagd innerhalb der vom Regierungsrat bestimmten räumlichen und zeitlichen Grenzen.
-Art. 15
-
-Erteilung von Patenten
-
-1
-
-Jagdpatente werden Personen erteilt, die folgende Voraussetzungen erfüllen:
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-
-Handlungsfähigkeit;
-Schweizer Bürgerrecht oder Niederlassungsbewilligung;
-Wohnsitz in der Schweiz;
-anerkannter Fähigkeitsausweis;
-aktive Mitgliedschaft in einer anerkannten appenzell-ausserrhodischen
-Jagdorganisation;
-Jagdhaftpflichtversicherung im bundesrechtlich vorgeschriebenen Deckungsumfang;
-Gewähr für weidgerechtes Verhalten.
-
-2
-
-Für Jagdgäste entfallen die unter lit. b, c und e genannten Voraussetzungen.
-3
-
-Die Zulassung von Personen mit Wohnsitz ausserhalb des Kantons kann
-aufgrund der Jagdplanung beschränkt oder mit besonderen Auflagen betreffend Ort und Zeit der Jagdausübung und der jagdbaren Wildarten verbunden
-werden.
-
-5
-
-526.2
-Art. 16
-
-Ausserrhodische Gesetzessammlung
-
-Verweigerung und Entzug von Patenten
-
-1
-
-Die Jagdverwaltung verweigert oder entzieht Patente, wenn einer Person
-die Jagdberechtigung durch das Gericht entzogen wurde oder wenn sie innerhalb der letzten fünf Jahre vor Beginn der Jagdperiode:
-a)
-b)
-c)
-
-eine Freiheitsstrafe von mehr als dreissig Tagen verbüsst hat;
-wegen vorsätzlicher Übertretung jagdrechtlicher Vorschriften verurteilt
-wurde;
-wegen vorsätzlicher Tierquälerei bestraft wurde.
-
-2
-
-Patente können auch verweigert oder entzogen werden, wenn eine Person
-innerhalb der letzten fünf Jahre vor Beginn der Jagdperiode wegen fahrlässiger Widerhandlungen gegen jagdrechtliche Vorschriften oder wegen fahrlässiger Tierquälerei verurteilt wurde. An die Stelle der Verweigerung oder des
-Entzugs kann eine Verwarnung treten.
-3
-
-Ist gegen eine Person ein Verfahren hängig, welches zur Verweigerung des
-Patentes führen könnte, kann ihr das Patent bis zur rechtskräftigen Erledigung des Verfahrens verweigert oder entzogen werden.
-Art. 17
-
-Patentgebühren
-
-1
-
-Der Regierungsrat setzt alljährlich die Gebühren für die Erteilung der Jagdpatente fest. Er berücksichtigt dabei die jeweilige Abschussberechtigung und
-die staatlichen Aufwendungen für das Jagdwesen.
-2
-
-Für die Erteilung von Jagdpatenten an Personen mit Wohnsitz im Kanton
-beträgt der Gebührenrahmen:
-a)
-b)
-c)
-d)
-
-Fr. 200.– bis 800.– für Hochjagdpatente;
-Fr. 300.– bis 2000.– für Niederjagdpatente;
-Fr. 30.– bis 300.– für Gästebewilligungen;
-Fr. 150.– bis 500.– für Sonderbewilligungen.
-
-3
-
-Personen mit Wohnsitz ausserhalb des Kantons haben für das jeweilige
-Jagdpatent einen Zuschlag von 50 % bis 250 % zu entrichten. Auf Gästebewilligungen wird kein Zuschlag erhoben.
-Art. 18
-1
-
-Der Ertrag aus den Patentgebühren wird in erster Linie wie folgt verwendet:
-
-a)
-
-6
-
-Verwendung des Ertrages
-
-zur Durchführung der Wildhut;
-
-Ausserrhodische Gesetzessammlung
-
-b)
-c)
-d)
-
-526.2
-
-für die Förderung der weidgerechten Jagd;
-für Schutzmassnahmen zur Erhaltung und Förderung des Lebensraumes wild lebender Tiere;
-für notwendige Erhebungen und Untersuchungen an jagdbaren Wildbeständen.
-
-IV. Schutzmassnahmen
-Art. 19
-
-(4.)
-
-Schutz vor Störungen
-
-1
-
-Schädliche oder störende Einwirkungen auf die wild lebenden Tiere und ihren Lebensraum sind verboten.
-2
-
-Das zuständige Departement kann Ausnahmen bewilligen, wenn ein
-gewichtiges öffentliches Interesse nachgewiesen wird, das gegenüber dem
-Bedürfnis an einer ungestörten Wildfauna überwiegt. *
-3
-
-Bei der Planung und Ausführung von Bauten und Anlagen ausserhalb der
-Bauzonen ist dem Schutz der wild lebenden Tiere und ihrer Lebensräume
-Rechnung zu tragen.
-4
-
-Zum Schutz des Wildes und der Vögel können Wildruhezonen ausgeschieden werden.
-Art. 20
-
-Schutz der Lebensräume
-
-1
-
-Der Kanton und die Gemeinden sorgen für die Erhaltung der Lebensräume
-der wild lebenden Tiere und unterstützen Massnahmen zu ihrer Verbesserung und Vernetzung.
-2
-
-Die Wildbestände sind zum Schutz ihres eigenen Lebensraumes, des
-Waldes und der landwirtschaftlichen Kulturen durch jagdliche Massnahmen
-zu regulieren.
-3
-
-Die Jagdorganisationen können zur Betreuung der Lebensräume herangezogen werden.
-Art. 21
-1
-
-Gefährdete Tierarten
-
-Der Kanton kann Massnahmen zugunsten gefährdeter Tierarten treffen.
-
-7
-
-526.2
-Art. 22
-
-Ausserrhodische Gesetzessammlung
-
-Wildschaden
-
-1
-
-Der Kanton trifft und unterstützt Massnahmen zur Verhütung von Wildschaden. Er erlässt Vorschriften über die erlaubten Selbsthilfemassnahmen zum
-Schutze des privaten Besitzes.
-2
-
-Wildschaden wird nach Massgabe des Bundesrechts durch den Kanton
-entschädigt. Bei Schaden, der durch Tiere geschützter Arten verursacht
-wird, übernimmt der Kanton die vom Bund nicht getragenen Restkosten.
-
-V. Strafbestimmung
-Art. 23
-
-(5.)
-
-Übertretungen kantonalen Rechts
-
-1
-
-Wer vorsätzlich diesem Gesetz, den gestützt darauf erlassenen Verordnungen oder Verfügungen zuwiderhandelt, wird, soweit keine anderen Strafbestimmungen zur Anwendung kommen, mit Busse bis zu Fr. 20 000.– bestraft. *
-2
-
-…*
-
-VI. Schluss- und Übergangsbestimmungen
-Art. 24
-
-(6.)
-
-Regierungsrat
-
-1
-
-Der Regierungsrat erlässt ergänzende Ausführungsbestimmungen. Er regelt insbesondere den Jagdbetrieb und die Hege sowie das Verfahren zur
-Erlangung des kantonalen Fähigkeitsausweises für Jägerinnen und Jäger.
-2
-
-Er kann Vereinbarungen mit anderen Kantonen abschliessen, namentlich
-über die Zusammenarbeit in jagdpolizeilichen Belangen, die Durchführung
-von Eignungsprüfungen für Jägerinnen und Jäger und die gegenseitige Anerkennung von Fähigkeitsausweisen.
-Art. 25
-1
-
-Besitzstand
-
-Der Patentgebührenzuschlag für Personen mit Wohnsitz ausserhalb des
-Kantons entfällt, wenn die oder der Bewerbende schon vor dem Inkrafttreten
-dieses Gesetzes mindestens einmal ein ausserrhodisches Hoch- oder Niederjagdpatent erworben hat.
-
-8
-
-Ausserrhodische Gesetzessammlung
-
-Art. 26
-
-526.2
-
-Referendum, Inkrafttreten, Aufhebung bisherigen Rechts
-
-1
-
-Dieses Gesetz untersteht dem fakultativen Referendum1). Der Regierungsrat bestimmt das Inkrafttreten.2)
-2
-
-Mit seinem Inkrafttreten werden aufgehoben:
-
-a)
-b)
-
-das Gesetz vom 29. April 1990 über Jagd, Wild- und Vogelschutz 3);
-die Verordnung vom 18. Februar 1991 zum Gesetz vom 29. April 1990
-über Jagd, Wild- und Vogelschutz (Jagdverordnung)4).
-
-1)
-
-Die Referendumsfrist ist unbenutzt abgelaufen (vgl. RRB vom 29. April 2003)
-1. Mai 2003 (vgl. RRB vom 29. April 2003)
-3)
-Jagdgesetz (bGS 526.2; If. Nr. 335)
-4)
-Jagdverordnung (bGS 526.21; If. Nr. 357)
-2)
-
-9
-
-526.2
-
-Ausserrhodische Gesetzessammlung
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-26.06.2006
-26.06.2006
-11.05.2015
-11.05.2015
-11.05.2015
-11.05.2015
-11.05.2015
-11.05.2015
-27.09.2016
-
-10
-
-Inkrafttreten
-01.01.2007
-01.01.2007
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-30.09.2016
-
-Element
-Art. 23 Abs. 1
-Art. 23 Abs. 2
-Art. 3 Abs. 1
-Art. 4
-Art. 4 Abs. 1
-Art. 5 Abs. 1
-Art. 10 Abs. 1
-Art. 19 Abs. 2
-Art. 7 Abs. 1
-
-Änderung
-geändert
-aufgehoben
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-Lf. Nr. / Abl.
-946 / 2006, S. 541
-946 / 2006, S. 541
-1287 / 2015, S. 588
-1287 / 2015, S. 588
-1287 / 2015, S. 588
-1287 / 2015, S. 588
-1287 / 2015, S. 588
-1287 / 2015, S. 588
-1321 / 2016, S. 1332
-
-Ausserrhodische Gesetzessammlung
-
-526.2
-
-Änderungstabelle - Nach Artikel
-Element
-Art. 3 Abs. 1
-Art. 4
-Art. 4 Abs. 1
-Art. 5 Abs. 1
-Art. 7 Abs. 1
-Art. 10 Abs. 1
-Art. 19 Abs. 2
-Art. 23 Abs. 1
-Art. 23 Abs. 2
-
-Beschluss
-11.05.2015
-11.05.2015
-11.05.2015
-11.05.2015
-27.09.2016
-11.05.2015
-11.05.2015
-26.06.2006
-26.06.2006
-
-Inkrafttreten
-01.01.2016
-01.01.2016
-01.01.2016
-01.01.2016
-30.09.2016
-01.01.2016
-01.01.2016
-01.01.2007
-01.01.2007
-
-Änderung
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-
-Lf. Nr. / Abl.
-1287 / 2015, S. 588
-1287 / 2015, S. 588
-1287 / 2015, S. 588
-1287 / 2015, S. 588
-1321 / 2016, S. 1332
-1287 / 2015, S. 588
-1287 / 2015, S. 588
-946 / 2006, S. 541
-946 / 2006, S. 541
-
-11
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| 17.02.2003 | 01.05.2003 | Erlass | Erstfassung | 833 |
+| 26.06.2006 | 01.01.2007 | Art. 23 Abs. 1 | geändert | 946 / 2006, S. 541 |
+| 26.06.2006 | 01.01.2007 | Art. 23 Abs. 2 | aufgehoben | 946 / 2006, S. 541 |
+| 11.05.2015 | 01.01.2016 | Art. 3 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 4 | Titel geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 4 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 5 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 10 Abs. 1 | geändert | 1287 / 2015, S. 588 |
+| 11.05.2015 | 01.01.2016 | Art. 19 Abs. 2 | geändert | 1287 / 2015, S. 588 |
+| 27.09.2016 | 30.09.2016 | Art. 7 Abs. 1 | geändert | 1321 / 2016, S. 1332 |
+| 31.10.2022 | 01.06.2023 | Art. 5 Abs. 1 | geändert | 1473 / 04.11.2022 |
+| 31.10.2022 | 01.06.2023 | Art. 6 Abs. 1 | geändert | 1473 / 04.11.2022 |
+| 31.10.2022 | 01.06.2023 | Art. 7 Abs. 1 | geändert | 1473 / 04.11.2022 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| Erlass | 17.02.2003 | 01.05.2003 | Erstfassung | 833 |
+| Art. 3 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 4 | 11.05.2015 | 01.01.2016 | Titel geändert | 1287 / 2015, S. 588 |
+| Art. 4 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 5 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 5 Abs. 1 | 31.10.2022 | 01.06.2023 | geändert | 1473 / 04.11.2022 |
+| Art. 6 Abs. 1 | 31.10.2022 | 01.06.2023 | geändert | 1473 / 04.11.2022 |
+| Art. 7 Abs. 1 | 27.09.2016 | 30.09.2016 | geändert | 1321 / 2016, S. 1332 |
+| Art. 7 Abs. 1 | 31.10.2022 | 01.06.2023 | geändert | 1473 / 04.11.2022 |
+| Art. 10 Abs. 1 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 19 Abs. 2 | 11.05.2015 | 01.01.2016 | geändert | 1287 / 2015, S. 588 |
+| Art. 23 Abs. 1 | 26.06.2006 | 01.01.2007 | geändert | 946 / 2006, S. 541 |
+| Art. 23 Abs. 2 | 26.06.2006 | 01.01.2007 | aufgehoben | 946 / 2006, S. 541 |
+
+[^1]: Jagdgesetz (JSG; SR 922.0)
+[^2]: Jagdverordnung (JSV; SR 922.01)
+[^3]: Die Referendumsfrist ist unbenutzt abgelaufen (vgl. RRB vom 29. April 2003)
+[^4]: 1. Mai 2003 (vgl. RRB vom 29. April 2003)
+[^5]: Jagdgesetz (bGS 526.2; If. Nr. 335)
+[^6]: Jagdverordnung (bGS 526.21; If. Nr. 357)
