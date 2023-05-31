@@ -4,8 +4,8 @@ sr: "946.231.169.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/532"
 title: "Ordinanza del 12 agosto 2015 che istituisce provvedimenti nei confronti della Repubblica del Sudan del Sud"
 lang: "it"
-version: "2023-01-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/532/20230124/it/xml/fedlex-data-admin-ch-eli-cc-2015-532-20230124-it-xml-2.xml"
+version: "2023-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/532/20230601/it/xml/fedlex-data-admin-ch-eli-cc-2015-532-20230601-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>che istituisce provvedimenti nei confronti <br>della Repubblica del Sudan del Sud
 
-del 12 agosto 2015 (Stato 24 gennaio 2023)
+del 12 agosto 2015 (Stato 1° giugno 2023)
 
 Il Consiglio federale svizzero,
 
@@ -67,34 +67,45 @@ Sono bloccati gli averi e le risorse economiche di proprietà o sotto il control
 
 <sup>3</sup>
 
-La SECO può, in via eccezionale, autorizzare prelievi da conti bloccati, trasferimenti di valori patrimoniali bloccati, nonché la liberazione delle risorse economiche bloccate per:
+Il divieto di cui al capoverso 2 non si applica alla fornitura di aiuti umanitari e al sostegno di altre attività volte a soddisfare i bisogni umani fondamentali da parte di:
+
+- a. Organizzazione delle Nazioni Unite, anche per il tramite dei suoi programmi, fondi e altri enti e organismi, nonché sue agenzie specializzate e organizzazioni collegate;
+- b. organizzazioni internazionali;
+- c. organizzazioni umanitarie aventi status di osservatore presso l’Assemblea generale delle Nazioni Unite e membri di tali organizzazioni;
+- d. organizzazioni non governative finanziate a livello bilaterale o multilaterale che partecipano ai piani di risposta umanitaria delle Nazioni Unite, ai piani di risposta per i rifugiati, ad altri appelli delle Nazioni Unite o a strutture umanitarie coordinate dall’Ufficio delle Nazioni Unite per il coordinamento degli affari umanitari (OCHA);
+- e. membri del personale, beneficiari di sovvenzioni, organismi affiliati o partner esecutivi delle organizzazioni di cui alle lettere a–d nella misura in cui agiscono in tale veste;
+- f. ogni altro soggetto designato dal comitato competente del Consiglio di sicurezza delle Nazioni Unite.[^9]
+
+<sup>4</sup>
+
+La SECO può eccezionalmente autorizzare prelievi da conti bloccati, trasferimenti di valori patrimoniali bloccati e la liberazione di risorse economiche bloccate se servono a:
 
 - a. prevenire casi di rigore;
 - b. rispettare contratti esistenti;
-- c. rispettare crediti oggetto di una misura o di una sentenza giudiziaria, amministrativa o arbitrale esistente;
-- d. tutelare interessi svizzeri.
+- c. onorare crediti oggetto di una misura o di una sentenza giudiziaria, amministrativa o arbitrale;
+- d. tutelare interessi svizzeri.[^10]
 
-<sup>4</sup> La SECO rilascia le autorizzazioni di cui al capoverso 3 d'intesa con i servizi competenti del DFAE e del Dipartimento federale delle finanze nonché, se del caso, previa notificazione al competente Comitato del Consiglio di sicurezza delle Nazioni Unite e in conformità delle decisioni di tale Comitato e delle pertinenti risoluzioni dell’ONU.[^9]
+<sup>5</sup> La SECO autorizza le deroghe di cui al capoverso 4 d’intesa con i servizi competenti del DFAE e del Dipartimento federale delle finanze nonché, se del caso, previa notifica al comitato competente del Consiglio di sicurezza delle Nazioni Unite e in conformità alle decisioni di tale comitato e alle pertinenti risoluzioni del Consiglio di sicurezza delle Nazioni Unite. [^11]
 
 ###### Art. 3 Definizioni
 
 Ai sensi della presente ordinanza si intende per:
 
-- a.[^10] *averi*: valori patrimoniali, compresi denaro contante, assegni, crediti monetari, cambiali, ordini o altri strumenti di pagamento, depositi, debiti e riconoscimenti di debito, cartevalori e titoli di debito, certificati azionari, obbligazioni, titoli di credito, opzioni, obbligazioni fondiarie, derivati; interessi, dividendi o altri redditi o plusvalori generati da valori patrimoniali; crediti, diritti a compensazione, garanzie, fideiussioni o altri impegni finanziari; accrediti, polizze di carico, trasferimenti della proprietà a titolo di garanzia, documenti di titolarizzazione di quote di fondi o altre risorse finanziarie e qualsiasi altro strumento di finanziamento delle esportazioni;
+- a.[^12] *averi*: valori patrimoniali, compresi denaro contante, assegni, crediti monetari, cambiali, ordini o altri strumenti di pagamento, depositi, debiti e riconoscimenti di debito, cartevalori e titoli di debito, certificati azionari, obbligazioni, titoli di credito, opzioni, obbligazioni fondiarie, derivati; interessi, dividendi o altri redditi o plusvalori generati da valori patrimoniali; crediti, diritti a compensazione, garanzie, fideiussioni o altri impegni finanziari; accrediti, polizze di carico, trasferimenti della proprietà a titolo di garanzia, documenti di titolarizzazione di quote di fondi o altre risorse finanziarie e qualsiasi altro strumento di finanziamento delle esportazioni;
 - b. *blocco degli averi:*l’impedimento di ogni atto che permetta la gestione o l’utilizzazione degli averi, fatte salve le normali operazioni amministrative effettuate dagli istituti finanziari;
 - c. *risorse economiche:*i valori patrimoniali di ogni genere, indipendentemente dal fatto che siano materiali o immateriali, mobili o immobili, in particolare gli immobili e i beni di lusso, fatti salvi gli averi di cui alla lettera a;
 - d. *blocco delle risorse economiche:* l’impedimento dell’impiego di tali risorse per acquisire averi, merci o servizi, compresa la vendita, la locazione o la costituzione in pegno delle risorse medesime.
 
 ###### Art. 4 Divieto di entrata e di transito
 
-<sup>1</sup> L’entrata in Svizzera o il transito attraverso la Svizzera sono vietati alle persone fisiche elencate negli allegati 1 e 2.[^11]
+<sup>1</sup> L’entrata in Svizzera o il transito attraverso la Svizzera sono vietati alle persone fisiche elencate negli allegati 1 e 2.[^13]
 
 <sup>2</sup>
 
-La Segreteria di Stato della migrazione (SEM) può concedere deroghe alle persone di cui all’allegato 1:[^12]
+La Segreteria di Stato della migrazione (SEM) può concedere deroghe alle persone di cui all’allegato 1:[^14]
 
 - a. se l’entrata o il transito sono necessari ai fini di una procedura giudiziaria;
-- b. in conformità con il paragrafo 11 della risoluzione 2206 (2015)[^13] e le decisioni del comitato competente del Consiglio di sicurezza delle Nazioni Unite.
+- b. in conformità con il paragrafo 11 della risoluzione 2206 (2015)[^15] e le decisioni del comitato competente del Consiglio di sicurezza delle Nazioni Unite.
 
 <sup>3</sup>
 
@@ -102,7 +113,7 @@ Essa può concedere deroghe alle persone fisiche di cui all’allegato 2:
 
 - a. per motivi umanitari documentati;
 - b. se la persona in questione si sposta per partecipare a conferenze internazionali o a un dialogo politico riguardanti la Repubblica del Sudan del Sud; oppure
-- c. se la tutela di interessi svizzeri lo esige.[^14]
+- c. se la tutela di interessi svizzeri lo esige.[^16]
 
 # Sezione 2: Esecuzione e disposizioni penali
 
@@ -112,7 +123,7 @@ Essa può concedere deroghe alle persone fisiche di cui all’allegato 2:
 
 <sup>2</sup> La SEM sorveglia l’esecuzione del divieto di entrata e di transito di cui all’articolo 4.
 
-<sup>3</sup> Il controllo al confine è di competenza dell’Ufficio federale della dogana e della sicurezza dei confini[^15].
+<sup>3</sup> Il controllo al confine è di competenza dell’Ufficio federale della dogana e della sicurezza dei confini[^17].
 
 <sup>4</sup> Su indicazione della SECO, le autorità competenti adottano i provvedimenti necessari al blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di un divieto di disporre dei beni, oppure il pignoramento o il suggellamento di beni di lusso.
 
@@ -130,13 +141,13 @@ Essa può concedere deroghe alle persone fisiche di cui all’allegato 2:
 
 <sup>3</sup> Le infrazioni di cui agli articoli 9 e 10 LEmb sono perseguite e giudicate dalla SECO; essa può ordinare sequestri e confische.
 
-# Sezione 3: Recepimento automatico di liste, pubblicazione ed entrata in vigore[^16]
+# Sezione 3: Recepimento automatico di liste, pubblicazione ed entrata in vigore[^18]
 
-###### Art. 8[^17] Recepimento automatico di liste delle persone fisiche, imprese e organizzazioni soggette alle sanzioni
+###### Art. 8[^19] Recepimento automatico di liste delle persone fisiche, imprese e organizzazioni soggette alle sanzioni
 
 Le liste delle persone fisiche, imprese e organizzazioni, emanate o aggiornate dal Consiglio di sicurezza delle Nazioni Unite o dal Comitato competente del Consiglio di sicurezza delle Nazioni Unite (allegato 1), sono recepite automaticamente.
 
-###### Art. 8a[^18] Pubblicazione
+###### Art. 8a[^20] Pubblicazione
 
 Il contenuto degli allegati 1 e 2 non è pubblicato né nella Raccolta ufficiale delle leggi federali (RU) né nella Raccolta sistematica del diritto federale (RS).
 
@@ -148,15 +159,15 @@ Allegato 1
 
 (art. 2 cpv. 1 lett. a, 4 cpv. 1 e 2, 8 e 8*a*)
 
-# Persone fisiche soggette alle sanzioni finanziarie e al divieto di entrata e di transito; imprese e organizzazioni soggette alle sanzioni finanziarie[^19]
+# Persone fisiche soggette alle sanzioni finanziarie e al divieto di entrata e di transito; imprese e organizzazioni soggette alle sanzioni finanziarie[^21]
 
-Nota bene1. Il presente allegato corrisponde alle liste delle persone fisiche, imprese e organizzazioni indicate dal Consiglio di sicurezza delle Nazioni Unite o dal Comitato competente del Consiglio di sicurezza delle Nazioni Unite[^20].2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions Management) il giorno feriale successivo alla loro comunicazione da parte delle Nazioni Unite[^21].
+Nota bene1. Il presente allegato corrisponde alle liste delle persone fisiche, imprese e organizzazioni indicate dal Consiglio di sicurezza delle Nazioni Unite o dal Comitato competente del Consiglio di sicurezza delle Nazioni Unite[^22].2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions Management) il giorno feriale successivo alla loro comunicazione da parte delle Nazioni Unite[^23].
 
 Allegato 2
 
 (art. 2 cpv. 1 lett. a, 4 cpv. 1 e 3, e 8*a*)
 
-# Persone fisiche soggette alle sanzioni finanziarie e al divieto di entrata e di transito; imprese e organizzazioni soggette alle sanzioni finanziarie[^22]
+# Persone fisiche soggette alle sanzioni finanziarie e al divieto di entrata e di transito; imprese e organizzazioni soggette alle sanzioni finanziarie[^24]
 
 [^1]: RS 946.231
 [^2]: Nuovo testo giusta il n. I dell’O del 30 nov. 2018, in vigore dal 14 dic. 2018 (RU 2018 4557).
@@ -166,17 +177,19 @@ Allegato 2
 [^6]: RS 946.202
 [^7]: RS 514.51
 [^8]: Nuovo testo giusta il n. I dell’O del 28 mar. 2018, in vigore dalle ore 18.00 del 28 mar. 2018 (RU 2018 1213).
-[^9]: Nuovo testo giusta il n. I dell’O del 28 mar. 2018, in vigore dalle ore 18.00 del 28 mar. 2018 (RU 2018 1213).
-[^10]: Correzione del 25 ago. 2020 (RU 2020 3607).
-[^11]: Nuovo testo giusta il n. I dell’O del 28 mar. 2018, in vigore dalle ore 18.00 del 28 mar. 2018 (RU 2018 1213).
-[^12]: Nuovo testo giusta il n. I dell’O del 28 mar. 2018, in vigore dalle ore 18.00 del 28 mar. 2018 (RU 2018 1213).
-[^13]: I testi delle risoluzioni del Consiglio di sicurezza delle Nazioni Unite sono disponibili all’indirizzo: www.un.org/fr > Etat de droit > Paix et sécurité > Conseil de sécurité > Documents > Résolutions.
-[^14]: Introdotto dal n. I dell’O del 28 mar. 2018, in vigore dalle ore 18.00 del 28 mar. 2018 (RU 2018 1213).
-[^15]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
-[^16]: Nuovo testo giusta il n. I dell’O del 28 mar. 2018, in vigore dalle ore 18.00 del 28 mar. 2018 (RU 2018 1213).
-[^17]: Nuovo testo giusta il n. I dell’O del 28 mar. 2018, in vigore dalle ore 18.00 del 28 mar. 2018 (RU 2018 1213).
-[^18]: Introdotto dal n. I dell’O del 28 mar. 2018, in vigore dalle ore 18.00 del 28 mar. 2018 (RU 2018 1213).
-[^19]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/26 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^20]: Le liste sono consultabili al seguente indirizzo Internet: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > South Sudan Sanctions Committee > Sanctions List Materials.
-[^21]: La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi. È possibile ordinare la lista in formato cartaceo a: SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.
-[^22]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/26 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^9]: Nuovo testo giusta il n. I 13 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
+[^10]: Nuovo testo giusta il n. I 13 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
+[^11]: Introdotto dal n. I 13 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
+[^12]: Correzione del 25 ago. 2020 (RU 2020 3607).
+[^13]: Nuovo testo giusta il n. I dell’O del 28 mar. 2018, in vigore dalle ore 18.00 del 28 mar. 2018 (RU 2018 1213).
+[^14]: Nuovo testo giusta il n. I dell’O del 28 mar. 2018, in vigore dalle ore 18.00 del 28 mar. 2018 (RU 2018 1213).
+[^15]: I testi delle risoluzioni del Consiglio di sicurezza delle Nazioni Unite sono disponibili all’indirizzo: www.un.org/fr > Etat de droit > Paix et sécurité > Conseil de sécurité > Documents > Résolutions.
+[^16]: Introdotto dal n. I dell’O del 28 mar. 2018, in vigore dalle ore 18.00 del 28 mar. 2018 (RU 2018 1213).
+[^17]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
+[^18]: Nuovo testo giusta il n. I dell’O del 28 mar. 2018, in vigore dalle ore 18.00 del 28 mar. 2018 (RU 2018 1213).
+[^19]: Nuovo testo giusta il n. I dell’O del 28 mar. 2018, in vigore dalle ore 18.00 del 28 mar. 2018 (RU 2018 1213).
+[^20]: Introdotto dal n. I dell’O del 28 mar. 2018, in vigore dalle ore 18.00 del 28 mar. 2018 (RU 2018 1213).
+[^21]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/26 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^22]: Le liste sono consultabili al seguente indirizzo Internet: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > South Sudan Sanctions Committee > Sanctions List Materials.
+[^23]: La banca dati SESAM è liberamente accessibile su Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi. È possibile ordinare la lista in formato cartaceo a: SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.
+[^24]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/26 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
