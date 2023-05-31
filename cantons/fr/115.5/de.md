@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "115.5"
 title: "Gesetz über die Politikfinanzierung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/220584/de"
+version: "2023-06-01"
+source: "https://www.lexfind.ch/tolv/251192/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33328"
 format: "pdf"
 ---
 
 115.5
 Gesetz über die Politikfinanzierung (PolFiG)
-vom 16.12.2020 (Fassung in Kraft getreten am 01.01.2021)
+vom 16.12.2020 (Fassung in Kraft getreten am 01.06.2023)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf Artikel 139a der Verfassung des Kantons Freiburg vom 16. Mai
@@ -27,7 +27,7 @@ Allgemeine Bestimmungen
 Art. 1
 Zweck des Gesetzes
 1
-Dieses Gesetz hat den Zweck, Artikel 139a KV umzusetzen.
+Dieses Gesetz hat den Zweck, Artikel 139a KV 1) umzusetzen.
 2
 In diesem Rahmen regelt es:
 a) die Pflichten der politischen Organisationen nach Artikel 4;
@@ -42,6 +42,10 @@ Rahmen dieser Wahlen gewählten Personen.
 2
 Es gilt nicht für politische Organisationen, die sich an Wahl- oder Abstimmungskampagnen in Gemeindeangelegenheiten beteiligen, und auch nicht für
 die im Rahmen dieser Wahlen gewählten Personen.
+
+1)
+
+SGF 10.1
 
 1
 
@@ -66,9 +70,12 @@ Anonym oder unter einem Pseudonym eingegangene Spenden müssen unverzüglich der
 Dem Staat geschuldete Spenden oder andere Zuwendungen werden zu dem
 vom Grossen Rat gewährten fixen Betrag für die allgemeinen Wahlkampfkosten der nächsten Gesamterneuerungswahlen im Sinne von Artikel 1a Abs.
 1 Bst. a des Gesetzes vom 22. Juni 2001 über die finanzielle Beteiligung des
-Staates an Wahlkampfkosten hinzugefügt.
-2 Transparenz bei der Finanzierung von Kampagnen und politischen
+Staates an Wahlkampfkosten 2) hinzugefügt.
+2
+
+Transparenz bei der Finanzierung von Kampagnen und politischen
 Organisationen
+
 Art. 4
 
 Begriff der politischen Organisation, die an Kampagnen teilnimmt
@@ -81,6 +88,16 @@ intensiven Aufwand betreiben, mit dem Ziel, den Ausgang des Urnengangs
 zu beeinflussen, und zu diesem Zweck Finanzmittel Dritter sammeln.
 1
 
+2)
+
+SGF 115.6
+
+2
+
+115.5
+
+Politikfinanzierung – G
+
 Art. 5
 
 Vorgängige Information der angefragten Spenderinnen und
@@ -89,14 +106,7 @@ Spender
 Die politischen Organisationen weisen die Spenderinnen und Spender, die
 sie anfragen, vorgängig klar und unmissverständlich darauf hin, dass ihre
 Identität oder ihr Firmenname unter den Voraussetzungen nach Artikel 139a
-KV und nach diesem Gesetz offengelegt werden kann.
-
-2
-
-115.5
-
-Politikfinanzierung – G
-
+KV 3) und nach diesem Gesetz offengelegt werden kann.
 Art. 6
 Betroffene Kampagnen und politische Organisationen
 1
@@ -128,11 +138,9 @@ muss den Namen und den Wohnsitz der natürlichen Personen, die zur Finanzierung 
 Franken beigetragen haben, und den Firmennamen und den Geschäftssitz der
 juristischen Personen, die dazu mehr als 1000 Franken beigetragen haben,
 enthalten.
-Art. 8
+3)
 
-Jahresrechnungen der im Register eingetragenen politischen Organisationen
-1
-Die Rechnungen der im Register der politischen Organisationen eingetragenen Organisationen werden jedes Jahr veröffentlicht.
+SGF 10.1
 
 3
 
@@ -140,12 +148,16 @@ Die Rechnungen der im Register der politischen Organisationen eingetragenen Orga
 
 Politikfinanzierung – G
 
+Art. 8
+
+Jahresrechnungen der im Register eingetragenen politischen Organisationen
+1
+Die Rechnungen der im Register der politischen Organisationen eingetragenen Organisationen werden jedes Jahr veröffentlicht.
+2
 Der Name und der Wohnsitz der natürlichen Personen, die im betreffenden
 Jahr mehr als 5000 Franken zur Finanzierung der politischen Organisation
 beigetragen haben, und der Firmenname und der Geschäftssitz der juristischen Personen, die dazu mehr als 1000 Franken beigetragen haben, müssen
 veröffentlicht werden.
-2
-
 Art. 9
 Einreichung und Überprüfung der Finanzierungserklärungen
 1
@@ -157,7 +169,8 @@ Abstimmungstag;
 c) die Jahresrechnung bis Ende Juni des Folgejahres.
 2
 Sie bestätigen die Vollständigkeit und Richtigkeit der Angaben auf den eingereichten Unterlagen. Die Staatskanzlei überprüft die Budgets und Schlussabrechnungen stichprobenweise; sie kann die Erfüllung dieser Aufgaben nach
-Artikel 54 KV Dritten übertragen. Die Jahresrechnungen werden nicht überprüft.
+Artikel 54 KV 4) Dritten übertragen. Die Jahresrechnungen werden nicht
+überprüft.
 3
 Werden die Unterlagen nicht fristgerecht eingereicht, fordert die Staatskanzlei die Verantwortlichen auf, diese einzureichen, und gewährt ihnen eine zusätzliche Frist. Gegebenenfalls weist sie die betroffenen Personen darauf hin,
 dass sie angezeigt werden, wenn die Einreichung nicht innert dieser Frist erfolgt.
@@ -168,6 +181,17 @@ muss die Staatskanzlei den Fall bei der zuständigen Strafverfolgungsbehörde
 anzeigen.
 5
 Die Einreichung bei der Staatskanzlei gilt als Offenlegung durch die betroffenen Personen.
+
+4)
+
+SGF 10.1
+
+4
+
+115.5
+
+Politikfinanzierung – G
+
 3
 
 Offenlegung der Einkommen der gewählten Personen
@@ -177,31 +201,21 @@ Betroffene Behördenmitglieder
 1
 Für die folgenden gewählten Behördenmitglieder gilt die Offenlegungspflicht für die Einkommen, die sie mit ihrem Mandat und im Zusammenhang
 mit diesem erzielen:
-a) die Ständerätinnen und Ständeräte und die Nationalrätinnen und Nationalräte;
-4
-
-115.5
-
-Politikfinanzierung – G
-
-b)
-c)
-d)
-
-die Grossrätinnen und Grossräte;
-die Staatsrätinnen und Staatsräte;
-die Oberamtfrauen und Oberamtmänner.
-
+a) …
+b) die Grossrätinnen und Grossräte;
+c) die Staatsrätinnen und Staatsräte;
+d) die Oberamtfrauen und Oberamtmänner.
 Art. 11
 
 Der Offenlegungs- und Veröffentlichungspflicht unterstellte Einkommen
 1
 Mit dem Mandat erzielte Einkommen sind:
-a) für Ständerätinnen und Ständeräte und Nationalrätinnen und Nationalräte, sämtliche Entschädigungen im Sinne der Parlamentsressourcengesetzgebung des Bundes;
+a) …
 b) für Grossrätinnen und Grossräte, sämtliche Entschädigungen, die sie in
 Anwendung der Gesetzgebung über den Grossen Rat erhalten;
 c) für Staatsrätinnen und Staatsräte, Oberamtfrauen und Oberamtmänner,
-das Gehalt im Sinne der Gesetzgebung über die Gehälter und die berufliche Vorsorge der Staatsräte, der Oberamtmänner und der Kantonsrichter.
+das Gehalt im Sinne der Gesetzgebung über die Gehälter und die berufliche Vorsorge der Staatsräte, der Oberamtmänner und Oberamtfrauen
+und der Kantonsrichter.
 2
 Aus anderen Tätigkeiten in Zusammenhang mit dem Mandat erzielte Einkommen bestehen, mit Ausnahme des Einkommens aus der hauptberuflich
 ausgeübten Tätigkeit, aus allen Gehältern, die von den in Absatz 1 erwähnten
@@ -214,14 +228,11 @@ c) weitere politische Ämter;
 d) dauernde Leitungs- oder Beratungstätigkeiten für Interessengruppen,
 einschliesslich bei Verbänden und Stiftungen.
 3
-Die Herkunft eines Einkommens muss nicht offengelegt werden, wenn damit das Berufsgeheimnis im Sinne des Schweizerischen Strafgesetzbuchs
+Die Herkunft eines Einkommens muss nicht offengelegt werden, wenn damit das Berufsgeheimnis im Sinne des Schweizerischen Strafgesetzbuchs 5)
 verletzt würde.
-Art. 12
-Einreichung und Überprüfung der Einkommen
-1
-Die betroffenen Personen reichen mit einem Formular bis Ende August jedes Kalenderjahres die vollständige Liste der im Sinne von Artikel 11 erzielten Einkommen des Vorjahres bei der Staatskanzlei ein. Das Formular macht
-die betroffenen Personen auf Artikel 194 des Gesetzes über die direkten
-Kantonssteuern aufmerksam.
+5)
+
+SR 311.0
 
 5
 
@@ -229,21 +240,26 @@ Kantonssteuern aufmerksam.
 
 Politikfinanzierung – G
 
+Art. 12
+Einreichung und Überprüfung der Einkommen
+1
+Die betroffenen Personen reichen mit einem Formular bis Ende August jedes Kalenderjahres die vollständige Liste der im Sinne von Artikel 11 erzielten Einkommen des Vorjahres bei der Staatskanzlei ein. Das Formular macht
+die betroffenen Personen auf Artikel 194 des Gesetzes über die direkten
+Kantonssteuern 6) aufmerksam.
+2
 Wird die Liste nicht fristgerecht eingereicht, fordert die Staatskanzlei die
 betroffenen Personen auf, diese einzureichen, und gewährt ihnen eine zusätzliche Frist. Gegebenenfalls weist sie die betroffene Person darauf hin, dass
 sie angezeigt wird, wenn die Einreichung nicht innert dieser Frist erfolgt.
 3
-Die Staatskanzlei und das für die Steuern zuständige Amt 1) arbeiten zusammen, um die Vollständigkeit der im Sinne von Artikel 11 erworbenen Einkommen stichprobenweise zu überprüfen.
+Die Staatskanzlei und das für die Steuern zuständige Amt 7) arbeiten zusammen, um die Vollständigkeit der im Sinne von Artikel 11 erworbenen Einkommen stichprobenweise zu überprüfen.
 4
 Das für die Steuern zuständige Amt überprüft, ob die nach Absatz 1 erwähnten Einkommen offengelegt wurden, informiert die Staatskanzlei darüber und teilt ihr zudem die Einkommen mit, die der Definition nach Artikel
 11 entsprechen und nicht gemeldet worden sind. Es kann die Erfüllung dieser
-Aufgaben nach Artikel 54 KV Dritten übertragen.
+Aufgaben nach Artikel 54 KV 8) Dritten übertragen.
 5
 Wurde die Liste nicht innerhalb der zusätzlichen Frist eingereicht oder erweist sie sich als unvollständig, muss die Staatskanzlei den Fall bei der zuständigen Strafverfolgungsbehörde anzeigen.
 6
 Die Einreichung bei der Staatskanzlei gilt als Offenlegung durch die betroffenen Personen.
-2
-
 4
 
 Veröffentlichung und Datenschutz
@@ -257,21 +273,26 @@ ihrer Website veröffentlicht oder in Papierform zur Verfügung gestellt.
 2
 Die Budgets der Wahl- und Abstimmungskampagnen werden spätestens
 zum Zeitpunkt des Versands des Stimm- und Wahlmaterials an die Stimmberechtigten veröffentlicht oder zur Verfügung gestellt. Die Schlussabrechnungen werden spätestens zwei Monate nach ihrer Einreichung bei der Staatskanzlei veröffentlicht.
-3
-Die Rechnungen der politischen Organisationen werden spätestens im Laufe
-des Folgejahres publiziert oder in Papierform zur Verfügung gestellt.
-4
-Die Einkommen der gewählten Mandatsträgerinnen und Mandatsträger werden veröffentlicht oder in Papierform zur Verfügung gestellt, sobald sie überprüft wurden.
 
-1)
+6)
+7)
+8)
 
+SGF 631.1
 Heute: Kantonale Steuerverwaltung.
+SGF 10.1
 
 6
 
 115.5
 
 Politikfinanzierung – G
+
+Die Rechnungen der politischen Organisationen werden spätestens im Laufe
+des Folgejahres publiziert oder in Papierform zur Verfügung gestellt.
+4
+Die Einkommen der gewählten Mandatsträgerinnen und Mandatsträger werden veröffentlicht oder in Papierform zur Verfügung gestellt, sobald sie überprüft wurden.
+3
 
 Art. 14
 
@@ -289,7 +310,10 @@ nach einem Jahr nicht mehr zur Verfügung gestellt werden und müssen vernichtet
 3
 Im Übrigen gelten die Gesetzgebungen über den Datenschutz und über die
 Information und den Zugang zu Dokumenten.
-5 Sanktionen bei Verletzung der Offenlegungspflicht
+5
+
+Sanktionen bei Verletzung der Offenlegungspflicht
+
 Art. 15
 Verwaltungssanktion
 1
@@ -307,18 +331,20 @@ Mit einer Busse von höchstens 10'000 Franken wird bestraft, wer absichtlich ein
 2
 Wer diese Pflichten fahrlässig verletzt, wird mit einer Busse von höchstens
 5000 Franken bestraft.
-3
+
+7
+
+115.5
+
+Politikfinanzierung – G
+
 Werden die in den Artikeln 3 Abs. 3 und 6–12 vorgesehenen Offenlegungspflichten verletzt und kann die dafür verantwortliche natürliche Person nicht
 bestimmt werden, so wird die Widerhandlung der betreffenden politischen
 Organisation zur Last gelegt, die mit der in Absatz 2 vorgesehenen Busse bestraft wird. Die politische Organisation kann jedoch nur gebüsst werden,
 wenn sie über die Rechtspersönlichkeit verfügt und nicht nachgewiesen hat,
 dass sie alle erforderlichen und zumutbaren organisatorischen Vorkehrungen
 getroffen hat, um eine solche Widerhandlung zu verhindern.
-7
-
-115.5
-
-Politikfinanzierung – G
+3
 
 Art. 17
 Strafverfolgung – Strafverfolgung, Urteil und Beschlagnahmung
@@ -326,7 +352,11 @@ Strafverfolgung – Strafverfolgung, Urteil und Beschlagnahmung
 Widerhandlungen werden nach dem Justizgesetz verfolgt und beurteilt.
 2
 Die Beschlagnahmung zugunsten des Staates von anonym oder unter Pseudonym eingegangenen Spenden oder anderen Zuwendungen, die der Staatskanzlei nicht gemeldet oder unverzüglich überwiesen wurden, richtet sich
-nach der Schweizerischen Strafprozessordnung.
+nach der Schweizerischen Strafprozessordnung 9).
+
+9)
+
+SR 312.0
 
 8
 
@@ -336,29 +366,53 @@ Politikfinanzierung – G
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
 16.12.2020
+24.03.2023
+24.03.2023
 
 Berührtes Element
 Erlass
+Art. 10 Abs. 1, a)
+Art. 11 Abs. 1, a)
 
 Änderungstyp
 Grunderlass
+aufgehoben
+aufgehoben
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 01.01.2021
+01.06.2023
+01.06.2023
+
+Quelle (ASF seit 2002)
 2020_193
+2023_038
+2023_038
+
+Inkrafttreten
+01.01.2021
+01.06.2023
+01.06.2023
+
+Quelle (ASF seit 2002)
+2020_193
+2023_038
+2023_038
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 10 Abs. 1, a)
+Art. 11 Abs. 1, a)
 
 Änderungstyp
 Grunderlass
+aufgehoben
+aufgehoben
 
 Beschluss
 16.12.2020
+24.03.2023
+24.03.2023
 
 9
-
-Inkrafttreten Quelle (ASF seit 2002)
-01.01.2021
-2020_193

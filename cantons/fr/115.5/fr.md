@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "115.5"
 title: "Gesetz über die Politikfinanzierung"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/220584/fr"
+version: "2023-06-01"
+source: "https://www.lexfind.ch/tolv/251192/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33328"
 format: "pdf"
 ---
 
 115.5
 Loi sur le financement de la politique (LFiPol)
-du 16.12.2020 (version entrée en vigueur le 01.01.2021)
+du 16.12.2020 (version entrée en vigueur le 01.06.2023)
 
 Le Grand Conseil du canton de Fribourg
 Vu l'article 139a de la Constitution du canton de Fribourg du 16 mai 2004
@@ -27,7 +27,7 @@ Dispositions générales
 Art. 1
 But de la loi
 1
-La présente loi a pour but de mettre en œuvre l'article 139a Cst.
+La présente loi a pour but de mettre en œuvre l'article 139a Cst. 1)
 2
 Dans ce cadre, elle règle:
 a) les obligations des organisations politiques au sens de l'article 4;
@@ -42,6 +42,10 @@ campagnes électorales ou de votations citées à l'article 6 ainsi qu'aux perso
 2
 Elle ne s'applique pas aux organisations politiques prenant part à des campagnes électorales ou de votations en matière communale, ni aux personnes
 élues dans le cadre de ces élections.
+
+1)
+
+RSF 10.1
 
 1
 
@@ -66,9 +70,12 @@ Les dons ou autres libéralités qui sont reçus anonymement ou sous un pseudony
 ils sont confisqués.
 4
 Les dons ou autres libéralités acquis à l'Etat sont ajoutés au montant fixe alloué par le Grand Conseil pour les frais généraux relatifs à la campagne électorale de la prochaine élection générale, au sens de l'article 1a al. 1 let. a de la
-loi du 22 juin 2001 sur la participation de l'Etat aux frais de campagne électorale.
-2 Transparence du financement des campagnes et des organisations
+loi du 22 juin 2001 sur la participation de l'Etat aux frais de campagne électorale 2).
+2
+
+Transparence du financement des campagnes et des organisations
 politiques
+
 Art. 4
 Notion d'organisation politique prenant part à des campagnes
 1
@@ -82,7 +89,13 @@ Information préalable aux donateurs et donatrices sollicités
 Les organisations politiques informent préalablement, de manière claire et
 univoque, les donateurs et donatrices qu'elles sollicitent sur le fait que leur
 identité ou raison sociale est susceptible d'être révélée publiquement aux
-conditions posées par l'article 139a Cst. et par la présente loi.
+conditions posées par l'article 139a Cst. 3) et par la présente loi.
+
+2)
+3)
+
+RSF 115.6
+RSF 10.1
 
 2
 
@@ -98,7 +111,7 @@ campagnes en vue des élections et votations s'applique à toutes les organisati
 a) élections au Conseil des Etats et au Conseil national;
 b) élections au Grand Conseil;
 c) élections au Conseil d'Etat;
-d) élections à la fonction de préfet;
+d) élections à la fonction de préfet ou préfète;
 e) votations cantonales.
 2
 Ces obligations s'appliquent également aux comités d'initiative ou référendaires au niveau cantonal.
@@ -148,8 +161,8 @@ c) les comptes annuels jusqu'à la fin du mois de juin de l'année suivante.
 2
 Elles confirment l'exhaustivité et l'exactitude des informations figurant sur
 les documents présentés. La Chancellerie d'Etat procède à la vérification par
-sondage des budgets et des décomptes finals; elle peut déléguer l'accomplissement de ces tâches à des tiers, conformément à l'article 54 Cst. Les comptes
-annuels ne font pas l'objet d'une vérification.
+sondage des budgets et des décomptes finals; elle peut déléguer l'accomplissement de ces tâches à des tiers, conformément à l'article 54 Cst. 4) Les
+comptes annuels ne font pas l'objet d'une vérification.
 3
 Si les documents ne sont pas communiqués dans les délais, la Chancellerie
 d'Etat somme les personnes responsables de les livrer en leur impartissant un
@@ -161,18 +174,24 @@ compétente.
 5
 Le dépôt auprès de la Chancellerie d'Etat vaut publication par les personnes
 concernées.
-3 Transparence des revenus des personnes élues
+3
+
+Transparence des revenus des personnes élues
+
 Art. 10
 Membres d'autorités concernés
 1
 Les membres élus des autorités auxquels s'applique l'obligation de publier
 les revenus qu'ils tirent de leur mandat ainsi que les revenus des activités en
 lien avec celui-ci sont:
-a) les conseillers et conseillères aux Etats et les conseillers et conseillères
-nationaux;
+a) …
 b) les député-e-s au Grand Conseil;
 c) les conseillers et conseillères d'Etat;
-d) les préfets.
+d) les préfets et préfètes.
+
+4)
+
+RSF 10.1
 
 4
 
@@ -184,13 +203,12 @@ Art. 11
 Revenus soumis à l'obligation de déclaration et de publication
 1
 Les revenus tirés du mandat sont:
-a) pour les conseillers et conseillères aux Etats et les conseillers et
-conseillères nationaux, toutes les indemnités au sens de la législation fédérale sur les moyens alloués aux parlementaires;
+a) …
 b) pour les député-e-s au Grand Conseil, toutes les indemnités reçues en
 application de la législation sur le Grand Conseil;
-c) pour les conseillers et conseillères d'Etat et les préfets, le traitement au
-sens de la législation sur le traitement et la prévoyance professionnelle
-des conseillers d'Etat, des préfets et des juges cantonaux.
+c) pour les conseillers et conseillères d'Etat et les préfets et préfètes, le
+traitement au sens de la législation sur le traitement et la prévoyance
+professionnelle des conseillers et conseillères d'Etat, des préfets et préfètes et des juges cantonaux.
 2
 Les revenus tirés des autres activités en lien avec le mandat consistent, à
 l'exclusion du revenu provenant de l'activité professionnelle exercée à titre
@@ -205,19 +223,24 @@ d) les fonctions permanentes de direction ou de conseil qu'elles assument
 pour le compte de groupes d'intérêts, y compris au sein d'associations
 ou de fondations.
 3
-La déclaration de la provenance d'un revenu n'est pas exigée lorsque sa révélation violerait le secret professionnel au sens du code pénal suisse.
+La déclaration de la provenance d'un revenu n'est pas exigée lorsque sa révélation violerait le secret professionnel au sens du code pénal suisse 5).
 Art. 12
 Dépôt et vérification des revenus
 1
 Au moyen d'un formulaire, les personnes concernées déposent auprès de la
 Chancellerie d'Etat, jusqu'à la fin du mois d'août de chaque année civile, la
 liste complète des revenus acquis au sens de l'article 11, cela pour l'année
-précédente. Le formulaire attire l'attention des personnes concernées sur l'article 194 de la loi du 6 juin 2000 sur les impôts cantonaux directs.
+précédente. Le formulaire attire l'attention des personnes concernées sur l'article 194 de la loi du 6 juin 2000 sur les impôts cantonaux directs 6).
 2
 Si la liste n'est pas communiquée dans le délai imparti, la Chancellerie
 d'Etat somme les personnes concernées de la livrer en leur impartissant un
 délai supplémentaire. Le cas échéant, elle avertit la personne concernée que,
 à défaut de livraison dans ce délai, elle sera dénoncée.
+5)
+6)
+
+RS 311.0
+RSF 631.1
 
 5
 
@@ -225,14 +248,14 @@ délai supplémentaire. Le cas échéant, elle avertit la personne concernée qu
 
 Financement de la politique – L
 
-La Chancellerie d'Etat et le service en charge des contributions 1) collaborent
+La Chancellerie d'Etat et le service en charge des contributions 7) collaborent
 pour vérifier, par sondage, l'exhaustivité des revenus acquis au sens de l'article 11.
 4
 Le service en charge des contributions vérifie si les revenus mentionnés au
 sens de l'alinéa 1 ont bien été déclarés, en informe la Chancellerie d'Etat et lui
 communique en outre les revenus répondant à la définition de l'article 11 qui
 n'auraient pas été annoncés. Il peut déléguer l'accomplissement de ces tâches
-à des tiers, conformément à l'article 54 Cst.
+à des tiers, conformément à l'article 54 Cst. 8)
 5
 Si la liste n'est pas communiquée dans le délai supplémentaire imparti ou si
 elle n'est pas complète, la Chancellerie d'Etat est tenue de dénoncer le cas à
@@ -269,10 +292,12 @@ Mode, durée de publication ou de mise à disposition et destruction
 1
 Tous les documents électroniques relatifs au financement des organisations
 politiques et des campagnes pour les élections et votations, de même que
-ceux qui sont relatifs aux revenus tirés du mandat et aux revenus tirés des activités en lien avec le mandat, sont retirés du site Internet un an après leur publication et aussitôt détruits.
-1)
+ceux qui sont relatifs aux revenus tirés du mandat et aux revenus tirés des activités en lien avec le mandat, sont retirés du site Internet un an après leur pu blication et aussitôt détruits.
+7)
+8)
 
 Actuellement: Service cantonal des contributions.
+RSF 10.1
 
 6
 
@@ -289,7 +314,10 @@ Les législations sur la protection des données et sur l'information et l'accè
 aux documents sont applicables pour le surplus.
 2
 
-5 Sanction de la violation des obligations de transparence
+5
+
+Sanction de la violation des obligations de transparence
+
 Art. 15
 Sanction administrative
 1
@@ -320,7 +348,10 @@ sur la justice.
 2
 La confiscation au profit de l'Etat des dons anonymes, sous pseudonyme ou
 autres libéralités qui n'auraient pas été annoncés ou immédiatement versés à
-la Chancellerie d'Etat est régie par le code de procédure pénale suisse.
+la Chancellerie d'Etat est régie par le code de procédure pénale suisse 9).
+9)
+
+RS 312.0
 
 7
 
@@ -333,38 +364,58 @@ Adoption
 Elément touché
 
 16.12.2020
+24.03.2023
+24.03.2023
 
 Acte
+Art. 10 al. 1, a)
+Art. 11 al. 1, a)
 
 Type de
 modification
 acte de base
+abrogé
+abrogé
 
 Entrée en
 vigueur
 01.01.2021
+01.06.2023
+01.06.2023
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.01.2021
+01.06.2023
+01.06.2023
 
 Source (ROF depuis 2002)
 
 2020_193
+2023_038
+2023_038
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 10 al. 1, a)
+Art. 11 al. 1, a)
 
 Type de
 modification
 acte de base
+abrogé
+abrogé
 
 Adoption
 16.12.2020
+24.03.2023
+24.03.2023
 
 8
 
 2020_193
+2023_038
+2023_038
