@@ -4,8 +4,8 @@ sr: "946.206"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1316_1316_1316"
 title: "Verordnung vom 7. August 1990 über Wirtschaftsmassnahmen gegenüber der Republik Irak"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1316_1316_1316/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1990-1316_1316_1316-20220101-de-xml-2.xml"
+version: "2023-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1316_1316_1316/20230601/de/xml/fedlex-data-admin-ch-eli-cc-1990-1316_1316_1316-20230601-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung<br>über Wirtschaftsmassnahmen gegenüber <br>der Republik Irak<sup>[^1]</sup>
 
-vom 7. August 1990 (Stand am 1. Januar 2022)
+vom 7. August 1990 (Stand am 1. Juni 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -23,16 +23,16 @@ verordnet:
 
 ###### Art. 1[^4] Rüstungsgüter
 
-<sup>1</sup> Die Lieferung, der Verkauf und die Vermittlung von Rüstungsgütern an Empfänger in der Republik Irak, ausgenommen die irakische Regierung und die multilateralen Truppen, im Sinne von Res. 1546 (2004) des UNO-Sicherheitsrates, sind verboten.[^5]
+<sup>1</sup> Die Lieferung, der Verkauf und die Vermittlung von Rüstungsgütern an Empfänger in der Republik Irak, ausgenommen die irakische Regierung und die multilateralen Truppen, im Sinne der Resolution 1546 (2004)[^5] des Sicherheitsrats der Vereinten Nationen, sind verboten.[^6]
 
-<sup>2</sup> Absatz 1 gilt, soweit nicht das Kriegsmaterialgesetz vom 13. Dezember 1996[^6] und das Güterkontrollgesetz vom 13. Dezember 1996[^7] sowie deren Ausführungsverordnungen anwendbar sind.
+<sup>2</sup> Absatz 1 gilt, soweit nicht das Kriegsmaterialgesetz vom 13. Dezember 1996[^7] und das Güterkontrollgesetz vom 13. Dezember 1996[^8] sowie deren Ausführungsverordnungen anwendbar sind.
 
-###### Art. 1a[^8] Kulturgüter
+###### Art. 1a[^9] Kulturgüter
 
 - [tab] <sup>1</sup> Verboten sind die Ein-, Durch- und Ausfuhr sowie der Verkauf, der Vertrieb, die Vermittlung, der Erwerb und die anderweitige Übertragung von irakischen Kulturgütern, die seit dem 2. August 1990 in der Republik Irak gestohlen wurden, gegen den Willen des Eigentümers abhanden gekommen sind oder rechtswidrig aus der Republik Irak ausgeführt wurden.
 - [tab] <sup>2</sup> Die rechtswidrige Ausfuhr eines Kulturguts wird vermutet, wenn dieses sich nach dem 2. August 1990 nachweislich in der Republik Irak befunden hat.
 
-###### Art. 2[^9] Sperrung von Geldern und wirtschaftlichen Ressourcen[^10]
+###### Art. 2[^10] Sperrung von Geldern und wirtschaftlichen Ressourcen[^11]
 
 <sup>1</sup>
 
@@ -40,36 +40,36 @@ Gesperrt sind Gelder und wirtschaftliche Ressourcen:
 
 - a. die sich im Eigentum oder unter der Kontrolle der früheren irakischen Regierung oder von Unternehmen oder Körperschaften unter ihrer Kontrolle befinden. Nicht von dieser Sperrung erfasst werden Gelder und wirtschaftliche Ressourcen der irakischen Vertretungen in der Schweiz sowie Gelder und wirtschaftliche Ressourcen, die nach dem 22. Mai 2003 von öffentlichen irakischen Unternehmen oder Körperschaften in der Schweiz angelegt, zu deren Gunsten überwiesen oder diesen übertragen worden sind;
 - b. die sich im Eigentum oder unter der Kontrolle von hohen Amtsträgern der früheren irakischen Regierung und deren nächsten Familienmitgliedern befinden;
-- c. die sich im Eigentum oder unter der Kontrolle von Unternehmen oder Körperschaften befinden, die unter der Kontrolle von Personen nach Buchstabe b stehen oder von Personen geführt werden, die in deren Namen oder nach deren Weisungen handeln.[^11]
+- c. die sich im Eigentum oder unter der Kontrolle von Unternehmen oder Körperschaften befinden, die unter der Kontrolle von Personen nach Buchstabe b stehen oder von Personen geführt werden, die in deren Namen oder nach deren Weisungen handeln.[^12]
 
-<sup>2</sup> Die von den Massnahmen nach Absatz 1 betroffenen natürlichen Personen, Unternehmen und Körperschaften werden im Anhang aufgeführt.[^12]
+<sup>2</sup> Die von den Massnahmen nach Absatz 1 betroffenen natürlichen Personen, Unternehmen und Körperschaften werden im Anhang aufgeführt.[^13]
 
-<sup>3</sup> Das Staatssekretariat für Wirtschaft (SECO) kann nach Rücksprache mit den zuständigen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten und des Eidgenössischen Finanzdepartements Zahlungen aus gesperrten Konten, Übertragungen gesperrter Vermögenswerte sowie die Freigabe gesperrter wirtschaftlicher Ressourcen zum Schutze schweizerischer Interessen oder zur Vermeidung von Härtefällen ausnahmsweise bewilligen.[^13]
+<sup>3</sup> Das Staatssekretariat für Wirtschaft (SECO) kann nach Rücksprache mit den zuständigen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten und des Eidgenössischen Finanzdepartements Zahlungen aus gesperrten Konten, Übertragungen gesperrter Vermögenswerte sowie die Freigabe gesperrter wirtschaftlicher Ressourcen zum Schutze schweizerischer Interessen oder zur Vermeidung von Härtefällen ausnahmsweise bewilligen.[^14]
 
-###### Art. 2a[^14] Meldepflichten[^15]
+###### Art. 2a[^15] Meldepflichten[^16]
 
-<sup>1</sup> Personen und Institutionen, die Gelder halten oder verwalten, von denen anzunehmen ist, dass sie unter die Sperrung nach Artikel 2 Absatz 1 fallen, müssen diese dem SECO unverzüglich melden.[^16]
+<sup>1</sup> Personen und Institutionen, die Gelder halten oder verwalten, von denen anzunehmen ist, dass sie unter die Sperrung nach Artikel 2 Absatz 1 fallen, müssen diese dem SECO unverzüglich melden.[^17]
 
-<sup>1bis</sup> Personen und Institutionen, die Kenntnisse über wirtschaftliche Ressourcen haben, von denen anzunehmen ist, dass sie unter die Sperrung nach Artikel 2 Absatz 1 fallen, müssen diese dem SECO unverzüglich melden.[^17]
+<sup>1bis</sup> Personen und Institutionen, die Kenntnisse über wirtschaftliche Ressourcen haben, von denen anzunehmen ist, dass sie unter die Sperrung nach Artikel 2 Absatz 1 fallen, müssen diese dem SECO unverzüglich melden.[^18]
 
-<sup>2</sup> Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Wert der gesperrten Gelder und wirtschaftlichen Ressourcen enthalten.[^18]
+<sup>2</sup> Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Wert der gesperrten Gelder und wirtschaftlichen Ressourcen enthalten.[^19]
 
-<sup>3</sup> Personen und Institutionen, die im Besitz von Kulturgütern nach Artikel 1*a* sind, müssen diese dem Bundesamt für Kultur unverzüglich melden.[^19]
+<sup>3</sup> Personen und Institutionen, die im Besitz von Kulturgütern nach Artikel 1*a* sind, müssen diese dem Bundesamt für Kultur unverzüglich melden.[^20]
 
-###### Art. 2b[^20] Begriffsbestimmungen
+###### Art. 2b[^21] Begriffsbestimmungen
 
 In dieser Verordnung bedeuten:
 
-- a*.*[^21] *Gelder*: finanzielle Vermögenswerte, einschliesslich Bargeld, Schecks, Geldforderungen, Wechsel, Geldanweisungen oder andere Zahlungsmittel, Guthaben, Schulden und Schuldenverpflichtungen, Wertpapiere und Schuldtitel, Wertpapierzertifikate, Obligationen, Schuldscheine, Optionsscheine, Pfandbriefe, Derivate; Zinserträge, Dividenden oder andere Einkünfte oder Wertzuwächse aus Vermögenswerten; Kredite, Rechte auf Verrechnung, Bürgschaften, Vertragserfüllungsgarantien oder andere finanzielle Zusagen; Akkreditive, Konnossemente, Sicherungsübereignungen, Dokumente zur Verbriefung von Anteilen an Fondsvermögen oder anderen Finanzressourcen und jedes andere Finanzierungsinstrument für Exporte;
+- a*.*[^22] *Gelder*: finanzielle Vermögenswerte, einschliesslich Bargeld, Schecks, Geldforderungen, Wechsel, Geldanweisungen oder andere Zahlungsmittel, Guthaben, Schulden und Schuldenverpflichtungen, Wertpapiere und Schuldtitel, Wertpapierzertifikate, Obligationen, Schuldscheine, Optionsscheine, Pfandbriefe, Derivate; Zinserträge, Dividenden oder andere Einkünfte oder Wertzuwächse aus Vermögenswerten; Kredite, Rechte auf Verrechnung, Bürgschaften, Vertragserfüllungsgarantien oder andere finanzielle Zusagen; Akkreditive, Konnossemente, Sicherungsübereignungen, Dokumente zur Verbriefung von Anteilen an Fondsvermögen oder anderen Finanzressourcen und jedes andere Finanzierungsinstrument für Exporte;
 - b. *Sperrung von Geldern*: die Verhinderung jeder Handlung, welche die Verwaltung oder die Nutzung der Gelder ermöglicht; ausgenommen sind normale Verwaltungshandlungen von Finanzinstituten;
-- c.[^22] *wirtschaftliche Ressourcen*: Vermögenswerte jeder Art, unabhängig davon, ob sie materiell oder immateriell, beweglich oder unbeweglich sind, insbesondere Immobilien und Luxusgüter, mit Ausnahme von Geldern nach Buchstabe a;
-- d.[^23] *Sperrung wirtschaftlicher Ressourcen*: die Verhinderung ihrer Verwendung zum Erwerb von Geldern, Waren oder Dienstleistungen, einschliesslich des Verkaufs, des Vermietens oder des Verpfändens solcher Ressourcen.
+- c.[^23] *wirtschaftliche Ressourcen*: Vermögenswerte jeder Art, unabhängig davon, ob sie materiell oder immateriell, beweglich oder unbeweglich sind, insbesondere Immobilien und Luxusgüter, mit Ausnahme von Geldern nach Buchstabe a;
+- d.[^24] *Sperrung wirtschaftlicher Ressourcen*: die Verhinderung ihrer Verwendung zum Erwerb von Geldern, Waren oder Dienstleistungen, einschliesslich des Verkaufs, des Vermietens oder des Verpfändens solcher Ressourcen.
 
-###### Art. 2c[^24] Vollzug der Sperrung wirtschaftlicher Ressourcen
+###### Art. 2c[^25] Vollzug der Sperrung wirtschaftlicher Ressourcen
 
 Die zuständigen Behörden ergreifen auf Anweisung des SECO die für die Sperrung wirtschaftlicher Ressourcen notwendigen Massnahmen, z.B. die Anmerkung einer Verfügungssperre im Grundbuch oder die Pfändung oder Versiegelung von Luxusgütern.
 
-###### Art. 3[^25] Garantieleistungen
+###### Art. 3[^26] Garantieleistungen
 
 Es ist verboten, Garantieleistungen gegenüber folgenden Personen zu erbringen, wenn diese Garantieleistungen auf einen Vertrag oder ein Geschäft zurückzuführen sind, dessen Durchführung direkt oder indirekt durch Massnahmen beeinträchtigt wurde, die vom Sicherheitsrat der Vereinten Nationen im Rahmen der Resolution 661 (1990) und damit in Verbindung stehender Resolutionen beschlossen wurden:
 
@@ -77,9 +77,9 @@ Es ist verboten, Garantieleistungen gegenüber folgenden Personen zu erbringen, 
 - b. natürliche oder juristische Personen in der Republik Irak;
 - c. natürliche oder juristische Personen, die direkt oder indirekt im Auftrag oder zu Gunsten einer der unter den Buchstaben a und b erwähnten Personen handeln.
 
-###### Art. 4[^26]
+###### Art. 4[^27]
 
-###### Art. 4a[^27] Immunität
+###### Art. 4a[^28] Immunität
 
 Nicht mit Arrest belegt oder gepfändet werden können:
 
@@ -87,31 +87,31 @@ Nicht mit Arrest belegt oder gepfändet werden können:
 - b. Konnossemente und andere Dokumente sowie Zahlungen im Zusammenhang mit Ausfuhren nach Buchstabe a;
 - c. der Erlös aus dem Verkauf von Erdöl und Erdölprodukten nach Buchstabe a.
 
-###### Art. 4b[^28]
+###### Art. 4b[^29]
 
-###### Art. 4c[^29] Kontrolle
+###### Art. 4c[^30] Kontrolle
 
 <sup>1</sup> Das SECO führt die Kontrollen durch.
 
-<sup>2</sup> Die Kontrolle an der Grenze obliegt dem Bundesamt für Zoll und Grenzsicherheit[^30].
+<sup>2</sup> Die Kontrolle an der Grenze obliegt dem Bundesamt für Zoll und Grenzsicherheit[^31].
 
-<sup>3</sup> Die Kontrolle der Massnahmen im Bereich der Kulturgüter obliegt dem Bundesamt für Kultur.[^31]
+<sup>3</sup> Die Kontrolle der Massnahmen im Bereich der Kulturgüter obliegt dem Bundesamt für Kultur.[^32]
 
-###### Art. 5[^32] Strafbestimmungen
+###### Art. 5[^33] Strafbestimmungen
 
-<sup>1</sup> Wer gegen Artikel 1, 1a, 2 oder 3 dieser Verordnung verstösst, wird nach <br>Artikel 9 des Embargogesetzes bestraft.[^33]
+<sup>1</sup> Wer gegen Artikel 1, 1a, 2 oder 3 dieser Verordnung verstösst, wird nach <br>Artikel 9 des Embargogesetzes bestraft.[^34]
 
-<sup>1bis</sup> Wer gegen Artikel 2*a* dieser Verordnung verstösst, wird nach Artikel 10 des Embargogesetzes bestraft.[^34]
+<sup>1bis</sup> Wer gegen Artikel 2*a* dieser Verordnung verstösst, wird nach Artikel 10 des Embargogesetzes bestraft.[^35]
 
 <sup>2</sup> Verstösse nach den Artikeln 9 und 10 des Embargogesetzes werden vom SECO verfolgt und beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
 <sup>3</sup> Vorbehalten bleiben die Artikel 11 und 14 Absatz 2 des Embargogesetzes.
 
-###### Art. 5a[^35] Automatische Übernahme von Listen der Personen, Unternehmen und Körperschaften, die Gegenstand von Sanktionen sind
+###### Art. 5a[^36] Automatische Übernahme von Listen der Personen, Unternehmen und Körperschaften, die Gegenstand von Sanktionen sind
 
 Die Listen, die der Sicherheitsrat der Vereinten Nationen bzw. das zuständige Komitee des Sicherheitsrats der Vereinten Nationen betreffend natürliche Personen, Unternehmen und Körperschaften erlassen oder aktualisiert hat (Anhang), werden automatisch übernommen. Die Einträge nach dem Anhang werden weder in der Amtlichen Sammlung des Bundesrechts (AS) noch in der Systematischen Sammlung des Bundesrechts (SR) veröffentlicht.
 
-###### Art. 6[^36]
+###### Art. 6[^37]
 
 ###### Art. 7 Übergangsbestimmungen, Inkrafttreten
 
@@ -127,45 +127,46 @@ Anhang
 
 **Anmerkung**
 
-1. Dieser Anhang entspricht den Listen der vom Sicherheitsrat der Vereinten Nationen bzw. der vom zuständigen Komitee des Sicherheitsrats der Vereinten Nationen bezeichneten natürlichen Personen, Unternehmen und Körperschaften.[^37]
+1. Dieser Anhang entspricht den Listen der vom Sicherheitsrat der Vereinten Nationen bzw. der vom zuständigen Komitee des Sicherheitsrats der Vereinten Nationen bezeichneten natürlichen Personen, Unternehmen und Körperschaften.[^38]
 
-2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.[^38]
+2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.[^39]
 
 [^1]: Fassung gemäss Ziff. I der V vom 11. März 1991, in Kraft seit 12. März 1991 (AS 1991 784).
 [^2]: SR 946.231
 [^3]: Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3959).
 [^4]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 25. Juni 2003 (AS 2003 1887).
-[^5]: Fassung gemäss Ziff. I der V vom 3. Nov. 2004, in Kraft seit 10. Nov. 2004 (AS 2004 4553).
-[^6]: SR 514.51
-[^7]: SR 946.202
-[^8]: Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 25. Juni 2003 (AS 2003 1887).
-[^9]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 25. Juni 2003 (AS 2003 1887).
-[^10]: Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 20. Mai 2004 (AS 2004 2581).
+[^5]: Die Resolution ist auf Französisch und Englisch abrufbar unter https://www.un.org/securitycouncil/fr >Sanctions > Comité des sanctions > Résolutions.
+[^6]: Fassung gemäss Ziff. I 2 der V vom 26. April 2023 über die Ausnahme von bestimmten Zwangsmassnahmen für die Erbringung humanitärer Hilfe und für die Unterstützung anderer Tätigkeiten zur Deckung menschlicher Grundbedürfnisse, in Kraft seit 1. Juni 2023 (AS 2023 236).
+[^7]: SR 514.51
+[^8]: SR 946.202
+[^9]: Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 25. Juni 2003 (AS 2003 1887).
+[^10]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 25. Juni 2003 (AS 2003 1887).
 [^11]: Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 20. Mai 2004 (AS 2004 2581).
-[^12]: Fassung gemäss Ziff. I 2 der V vom 4. März 2016 über die automatische Übernahme von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016 (AS 2016 671).
-[^13]: Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 20. Mai 2004 (AS 2004 2581).
-[^14]: Eingefügt durch Ziff. I der V vom 9. April 2003, in Kraft seit 10. April 2003 (AS 2003 864).
-[^15]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 25. Juni 2003 (AS 2003 1887).
+[^12]: Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 20. Mai 2004 (AS 2004 2581).
+[^13]: Fassung gemäss Ziff. I 2 der V vom 4. März 2016 über die automatische Übernahme von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016 (AS 2016 671).
+[^14]: Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 20. Mai 2004 (AS 2004 2581).
+[^15]: Eingefügt durch Ziff. I der V vom 9. April 2003, in Kraft seit 10. April 2003 (AS 2003 864).
 [^16]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 25. Juni 2003 (AS 2003 1887).
-[^17]: Eingefügt durch Ziff. I der V vom 18. Mai 2004, in Kraft seit 20. Mai 2004 (AS 2004 2581).
-[^18]: Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 20. Mai 2004 (AS 2004 2581).
-[^19]: Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 25. Juni 2003 (AS 2003 1887).
-[^20]: Eingefügt durch Ziff. I der V vom 9. April 2003, in Kraft seit 10. April 2003 (AS 2003 864).
-[^21]: Die Berichtigung vom 25. Aug. 2020 betrifft nur den französischen und italienischen Text (AS 2020 3607).
-[^22]: Eingefügt durch Ziff. I der V vom 18. Mai 2004, in Kraft seit 20. Mai 2004 (AS 2004 2581).
+[^17]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 25. Juni 2003 (AS 2003 1887).
+[^18]: Eingefügt durch Ziff. I der V vom 18. Mai 2004, in Kraft seit 20. Mai 2004 (AS 2004 2581).
+[^19]: Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 20. Mai 2004 (AS 2004 2581).
+[^20]: Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 25. Juni 2003 (AS 2003 1887).
+[^21]: Eingefügt durch Ziff. I der V vom 9. April 2003, in Kraft seit 10. April 2003 (AS 2003 864).
+[^22]: Die Berichtigung vom 25. Aug. 2020 betrifft nur den französischen und italienischen Text (AS 2020 3607).
 [^23]: Eingefügt durch Ziff. I der V vom 18. Mai 2004, in Kraft seit 20. Mai 2004 (AS 2004 2581).
 [^24]: Eingefügt durch Ziff. I der V vom 18. Mai 2004, in Kraft seit 20. Mai 2004 (AS 2004 2581).
-[^25]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 25. Juni 2003 (AS 2003 1887).
-[^26]: Aufgehoben durch Ziff. I der V vom 28. Mai 2003, mit Wirkung seit 25. Juni 2003 (AS 2003 1887).
-[^27]: Eingefügt durch Ziff. I der V vom 26. Juni 1996 (AS 1996 1995). Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 25. Juni 2003 (AS 2003 1887).
-[^28]: Eingefügt durch Ziff. I der V vom 26. Juni 1996 (AS 1996 1995). Aufgehoben durch Ziff. I der V vom 30. Okt. 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 3959).
-[^29]: Eingefügt durch Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3959).
-[^30]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
-[^31]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 25. Juni 2003 (AS 2003 1887).
-[^32]: Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3959).
-[^33]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 25. Juni 2003 (AS 2003 1887).
-[^34]: Eingefügt durch Ziff. I der V vom 9. April 2003, in Kraft seit 10. April 2003 (AS 2003 864).
-[^35]: Eingefügt durch Ziff. I der V vom 26. Juni 1996 (AS 1996 1995). Fassung gemäss Ziff. I 2 der V vom 4. März 2016 über die automatische Übernahme von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016 (AS 2016 671).
-[^36]: Aufgehoben durch Ziff. I der V vom 28. Mai 2003, mit Wirkung seit 25. Juni 2003 (AS 2003 1887).
-[^37]: Die Liste ist im Internet unter folgender Adresse abrufbar: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > 1518 Sanctions Committee (Iraq) > Sanctions List Materials.
-[^38]: Die Datenbank SESAM ist im Internet frei zugänglich unter: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden.
+[^25]: Eingefügt durch Ziff. I der V vom 18. Mai 2004, in Kraft seit 20. Mai 2004 (AS 2004 2581).
+[^26]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 25. Juni 2003 (AS 2003 1887).
+[^27]: Aufgehoben durch Ziff. I der V vom 28. Mai 2003, mit Wirkung seit 25. Juni 2003 (AS 2003 1887).
+[^28]: Eingefügt durch Ziff. I der V vom 26. Juni 1996 (AS 1996 1995). Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 25. Juni 2003 (AS 2003 1887).
+[^29]: Eingefügt durch Ziff. I der V vom 26. Juni 1996 (AS 1996 1995). Aufgehoben durch Ziff. I der V vom 30. Okt. 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 3959).
+[^30]: Eingefügt durch Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3959).
+[^31]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
+[^32]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 25. Juni 2003 (AS 2003 1887).
+[^33]: Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3959).
+[^34]: Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 25. Juni 2003 (AS 2003 1887).
+[^35]: Eingefügt durch Ziff. I der V vom 9. April 2003, in Kraft seit 10. April 2003 (AS 2003 864).
+[^36]: Eingefügt durch Ziff. I der V vom 26. Juni 1996 (AS 1996 1995). Fassung gemäss Ziff. I 2 der V vom 4. März 2016 über die automatische Übernahme von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016 (AS 2016 671).
+[^37]: Aufgehoben durch Ziff. I der V vom 28. Mai 2003, mit Wirkung seit 25. Juni 2003 (AS 2003 1887).
+[^38]: Die Liste ist im Internet unter folgender Adresse abrufbar: https://www.un.org/securitycouncil/> Subsidiary Organs > Sanctions > 1518 Sanctions Committee (Iraq) > Sanctions List Materials.
+[^39]: Die Datenbank SESAM ist im Internet frei zugänglich unter: https://www.seco.admin.ch/seco/de/home.html > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden.
