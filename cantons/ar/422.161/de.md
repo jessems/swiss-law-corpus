@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "422.161"
 title: "Verordnung über die Verwaltung der Stiftung Pro Appenzell"
 lang: "de"
-version: "2015-06-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/422.161/versions/908/show_as_json"
+version: "2023-06-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/422.161/versions/1467/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2107"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Verwaltung der Stiftung Pro Appenzell
 
-vom 01.06.1963 (Stand 01.06.2015)
+vom 01.06.1963 (Stand 01.06.2023)
 
 Der Regierungsrat des Kantons Appenzell A.Rh.,
 
@@ -23,13 +23,13 @@ verordnet:
 
 ###### Art. 1
 
-<sup>1</sup> Der Präsident des Stiftungsrates wird vom Regierungsrat ernannt. Im Übrigen konstituiert sich der Stiftungsrat selbst, indem er den Vizepräsidenten und den Aktuar bezeichnet.
+<sup>1</sup> Die Präsidentin oder der Präsident des Stiftungsrates wird vom Regierungsrat ernannt. Im Übrigen konstituiert sich der Stiftungsrat selbst, indem er die Vizepräsidentin oder den Vizepräsidenten und die Aktuarin oder den Aktuar bezeichnet. \*
 
 ###### Art. 2
 
 <sup>1</sup> Der Stiftungsrat ist beschlussfähig, wenn mindestens die Hälfte seiner Mitglieder anwesend ist.
 
-<sup>2</sup> Er fasst seine Beschlüsse mit dem absoluten Mehr der abgegebenen Stimmen. Der Präsident stimmt mit; bei Stimmengleichheit zählt seine Stimme doppelt.
+<sup>2</sup> Er fasst seine Beschlüsse mit dem absoluten Mehr der abgegebenen Stimmen. Die Präsidentin oder der Präsident stimmt mit; bei Stimmengleichheit zählt die Stimme der Präsidentin oder des Präsidenten doppelt. \*
 
 <sup>3</sup> Für das Zustandekommen von Zirkulationsbeschlüssen ist die Zustimmung aller Stiftungsräte erforderlich.
 
@@ -47,13 +47,15 @@ verordnet:
 
 ###### Art. 5
 
-<sup>1</sup> Der Präsident des Stiftungsrates führt die rechtsverbindliche Unterschrift für die Stiftung kollektiv zu zweit mit einem andern Mitglied des Stiftungsrates oder dem Aktuar.
+<sup>1</sup> Die Präsidentin oder der Präsident des Stiftungsrates führt die rechtsverbindliche Unterschrift für die Stiftung kollektiv zu zweit mit einem anderen Mitglied des Stiftungsrates oder der Aktuarin resp. dem Aktuar. \*
 
 ###### Art. 6
 
-<sup>1</sup> Die Landesbuchhaltung verwaltet unentgeltlich das bewegliche Vermögen der Stiftung und führt die Stiftungsrechnung.
+<sup>1</sup> Das Amt für Finanzen verwaltet das bewegliche Vermögen der Stiftung und führt die Stiftungsrechnung. \*
 
 <sup>2</sup> Für die Anlage des beweglichen Vermögens ist das Departement Finanzen zuständig.
+
+<sup>3</sup> Der Verwaltungsaufwand ist angemessen zu entschädigen. \*
 
 ###### Art. 7
 
@@ -65,11 +67,11 @@ verordnet:
 
 ###### Art. 9
 
-<sup>1</sup> Den Mitgliedern des Stiftungsrates wird ein Taggeld von Fr. 250.- für eine ganztägige Sitzung oder von Fr. 125.- für eine halbtägige Sitzung ausgerichtet. Die Spesen richten sich nach dem Reglement über die Entschädigung von Inkonvenienzen, Spesen, Pikettdienst und ausserordentliche Arbeitszeit.[^2] \*
+<sup>1</sup> Den Mitgliedern des Stiftungsrates wird ein Taggeld von Fr. 300.- für eine ganztägige Sitzung oder von Fr. 150.- für eine halbtägige Sitzung ausgerichtet. Die Präsidentin oder der Präsident und die Aktuarin oder der Aktuar sind berechtigt zum Bezug des doppelten Sitzungsgeldes. \*
 
 <sup>2</sup> … \*
 
-<sup>3</sup> Die Präsidentin oder der Präsident und die Aktuarin oder der Aktuar des Stiftungsrates erhalten neben den Taggeldern und den Spesen im Sinne einer Grundentschädigung eine Zulage von Fr. 500.- pro Jahr. \*
+<sup>3</sup> Die Spesen richten sich nach dem Reglement über die Entschädigung von Inkonvenienzen, Spesen, Pikettdienst und ausserordentliche Arbeitszeit.[^2] \*
 
 ###### Art. 10
 
@@ -89,19 +91,33 @@ Lf. Nr. / Abl. aGS III/388
 | 17.06.2003 | 01.07.2003 | Art. 9 Abs. 2 | aufgehoben | 839 / 2003, S. 750 |
 | 19.05.2015 | 01.06.2015 | Art. 9 Abs. 1 | geändert | 1288 / 2015, S. 653 |
 | 19.05.2015 | 01.06.2015 | Art. 9 Abs. 3 | eingefügt | 1288 / 2015, S. 653 |
+| 09.05.2023 | 01.06.2023 | Art. 1 Abs. 1 | geändert | 19 / 12.05.2023 |
+| 09.05.2023 | 01.06.2023 | Art. 2 Abs. 2 | geändert | 19 / 12.05.2023 |
+| 09.05.2023 | 01.06.2023 | Art. 5 Abs. 1 | geändert | 19 / 12.05.2023 |
+| 09.05.2023 | 01.06.2023 | Art. 6 Abs. 1 | geändert | 19 / 12.05.2023 |
+| 09.05.2023 | 01.06.2023 | Art. 6 Abs. 3 | eingefügt | 19 / 12.05.2023 |
+| 09.05.2023 | 01.06.2023 | Art. 9 Abs. 1 | geändert | 19 / 12.05.2023 |
+| 09.05.2023 | 01.06.2023 | Art. 9 Abs. 3 | geändert | 19 / 12.05.2023 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 01.06.1963 | 05.06.1963 | Erstfassung | aGS III/388 |
+| Art. 1 Abs. 1 | 09.05.2023 | 01.06.2023 | geändert | 19 / 12.05.2023 |
+| Art. 2 Abs. 2 | 09.05.2023 | 01.06.2023 | geändert | 19 / 12.05.2023 |
 | Art. 3 Abs. 1 | 17.06.2003 | 01.07.2003 | geändert | 839 / 2003, S. 750 |
 | Art. 4 Abs. 1 | 09.09.2002 | 01.01.2003 | geändert | 791 / 2002, S. 825 |
+| Art. 5 Abs. 1 | 09.05.2023 | 01.06.2023 | geändert | 19 / 12.05.2023 |
+| Art. 6 Abs. 1 | 09.05.2023 | 01.06.2023 | geändert | 19 / 12.05.2023 |
+| Art. 6 Abs. 3 | 09.05.2023 | 01.06.2023 | eingefügt | 19 / 12.05.2023 |
 | Art. 8 Abs. 1 | 17.06.2003 | 01.07.2003 | geändert | 839 / 2003, S. 750 |
 | Art. 9 Abs. 1 | 17.06.2003 | 01.07.2003 | geändert | 839 / 2003, S. 750 |
 | Art. 9 Abs. 1 | 19.05.2015 | 01.06.2015 | geändert | 1288 / 2015, S. 653 |
+| Art. 9 Abs. 1 | 09.05.2023 | 01.06.2023 | geändert | 19 / 12.05.2023 |
 | Art. 9 Abs. 2 | 17.06.2003 | 01.07.2003 | aufgehoben | 839 / 2003, S. 750 |
 | Art. 9 Abs. 3 | 19.05.2015 | 01.06.2015 | eingefügt | 1288 / 2015, S. 653 |
+| Art. 9 Abs. 3 | 09.05.2023 | 01.06.2023 | geändert | 19 / 12.05.2023 |
 
 [^1]: bGS 422.16
 [^2]: bGS 142.211.1
