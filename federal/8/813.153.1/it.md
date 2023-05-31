@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/469"
 title: "Ordinanza del 18 maggio 2005 sugli emolumenti per l'esecuzione della legislazione in materia di prodotti chimici da parte delle autorità federali (Ordinanza sugli emolumenti in materia di prodotti chimici, OEPChim)"
 short: "OEPChim"
 lang: "it"
-version: "2018-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/469/20180301/it/xml/fedlex-data-admin-ch-eli-cc-2005-469-20180301-it-xml-2.xml"
+version: "2023-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/469/20230601/it/xml/fedlex-data-admin-ch-eli-cc-2005-469-20230601-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sugli emolumenti per l’esecuzione della legislazione<br>in materi
 
 (Ordinanza sugli emolumenti in materia di prodotti chimici, <br>OEPChim)
 
-del 18 maggio 2005 (Stato 1° marzo 2018)
+del 18 maggio 2005 (Stato 1° giugno 2023)
 
 Il Consiglio federale svizzero,
 
@@ -156,7 +156,7 @@ Allegato
 | 9.1 Emolumento di base per un principio attivo e un tipo di prodotto | 150 000–250 000 |
 | 9.2 Emolumento suppletivo per un ulteriore tipo di prodotto | 30 000–60 000 |
 
-# III. Emolumenti secondo l’ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici del 18 maggio 2005[^8] (ORRPChim)
+# III. Emolumenti secondo l’ordinanza del 18 maggio 2005<sup>[^8]</sup> sulla riduzione dei rischi inerenti ai prodotti chimici (ORRPChim)
 
 |  | Fr. |
 |---|---|
@@ -165,6 +165,7 @@ Allegato
 | 2.1 Emolumento di base per una sostanza e un impiego | 10 000 – 40 000 |
 | 2.2 Emolumento suppletivo per un’ulteriore sostanza di un gruppo di sostanze secondo l’allegato XI sezione 1.5 del regolamento (CE) n. 1907/2006[^9] | <br><br>1 000 – 10 000 |
 | 2.3 Emolumento suppletivo per un impiego supplementare | 1 000 – 10 000 |
+| 3 *Elaborazione di una notifica concernente il processo**di fabbricazione all’interno di un sistema chiuso secondo l’al**legato 1.17 numero 4* | [tab]500 – 3 000 |
 
 # IV. Emolumenti secondo l’ordinanza del 18 maggio 2005[^10] sulla buona prassi di laboratorio (OBPL)
 
