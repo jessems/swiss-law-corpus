@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/823"
 title: "Verordnung vom 16. Dezember 2022 über Massnahmen betreffend Haiti"
 lang: "de"
-version: "2022-12-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/823/20221216/de/xml/fedlex-data-admin-ch-eli-cc-2022-823-20221216-de-xml-3.xml"
+version: "2023-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/823/20230601/de/xml/fedlex-data-admin-ch-eli-cc-2022-823-20230601-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,11 +12,11 @@ format: "akn"
 
 Verordnung<br>über Massnahmen betreffend Haiti
 
-vom 16. Dezember 2022 (Stand am 16. Dezember 2022)
+vom 16. Dezember 2022 (Stand am 1. Juni 2023)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf Artikel 2 des Embargogesetzes vom 22. März 2002[^1] (EmbG), <br>in Ausführung der Resolution 2653 (2022)[^2] des Sicherheitsrats der Vereinten Nationen (UNO-Sicherheitsrat),
+gestützt auf Artikel 2 des Embargogesetzes vom 22. März 2002[^1] (EmbG), <br>in Ausführung der Resolutionen 2653 (2022) und 2664 (2022)[^2] des Sicherheitsrats der Vereinten Nationen,[^3]
 
 verordnet:
 
@@ -53,15 +53,24 @@ Gesperrt sind Gelder und wirtschaftliche Ressourcen, die sich im Eigentum oder u
 
 <sup>3</sup>
 
-Das Staatssekretariat für Wirtschaft (SECO) kann Zahlungen aus gesperrten Konten, Übertragungen gesperrter Vermögenswerte sowie die Freigabe gesperrter wirtschaftlicher Ressourcen ausnahmsweise bewilligen zur:
+Das Verbot nach Absatz 2 gilt nicht für die Erbringung humanitärer Hilfe und für die Unterstützung anderer Tätigkeiten zur Deckung menschlicher Grundbedürfnisse durch:
+
+- a. die Vereinten Nationen, einschliesslich ihrer Programme, Fonds und sonstiger Einrichtungen und Stellen, sowie ihre Sonderorganisationen und verwandte Organisationen;
+- b. internationale Organisationen;
+- c. humanitäre Organisationen mit Beobachterstatus in der Generalversammlung der Vereinten Nationen und Mitglieder dieser Organisationen;
+- d. bilateral oder multilateral finanzierte nichtstaatliche Organisationen, die sich an den Plänen der Vereinten Nationen für humanitäre Hilfe, an den Plänen für Flüchtlingshilfemassnahmen, an anderen Appellen der Vereinten Nationen oder an vom Amt der Vereinten Nationen für die Koordinierung humanitärer Angelegenheiten (OCHA) koordinierten humanitären Strukturen beteiligen;
+- e. die Beschäftigten, Beitragsempfängerinnen und -empfänger, Tochtergesellschaften oder Durchführungspartner der in den Buchstaben a−d genannten Organisationen, soweit sie in dieser Eigenschaft handeln;
+- f. alle weiteren vom zuständigen Komitee des Sicherheitsrats der Vereinten Nationen bestimmten Akteure.[^4]
+
+<sup>4</sup>
+
+Das Staatssekretariat für Wirtschaft (SECO) kann Zahlungen aus gesperrten Konten, Übertragungen gesperrter Vermögenswerte und die Freigabe gesperrter wirtschaftlicher Ressourcen ausnahmsweise bewilligen zur:
 
 - a. Vermeidung von Härtefällen;
-- b. Erfüllung bestehender Verträge, oder
-- c. Erfüllung von Forderungen, die Gegenstand einer bestehenden gerichtlichen, administrativen oder schiedsgerichtlichen Massnahme oder Entscheidung sind.
+- b. Erfüllung bestehender Verträge; oder
+- c. Erfüllung von Forderungen, die Gegenstand einer bestehenden gerichtlichen, administrativen oder schiedsgerichtlichen Massnahme oder Entscheidung sind.[^5]
 
-<sup>4</sup> Das SECO erteilt Bewilligungen nach Absatz 3 nach Rücksprache mit den zuständigen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten und des Eidgenössischen Finanzdepartements sowie, soweit anwendbar, nach Meldung an das zuständige Komitee des UNO-Sicherheitsrats und in Übereinstimmung mit den Beschlüssen dieses Komitees.
-
-<sup>5</sup> Die Verbote nach den Absätzen 1 und 2 gelten nicht für die Durchführung humanitärer Aktivitäten oder die Unterstützung anderer Tätigkeiten zur Deckung der Grundbedürfnisse der Menschen in Haiti durch die in Paragraph 10 der Resolution 2653 (2022) des UNO-Sicherheitsrats bezeichneten natürlichen und juristischen Personen.
+<sup>5</sup> Es bewilligt Ausnahmen nach Absatz 4 nach Rücksprache mit den zuständigen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten und des Eidgenössischen Finanzdepartements sowie, falls anwendbar, nach Meldung an das zuständige Komitee des Sicherheitsrats der Vereinten Nationen und in Übereinstimmung mit den Beschlüssen dieses Komitees.[^6]
 
 ###### Art. 4 Ein- und Durchreiseverbot
 
@@ -72,7 +81,7 @@ Das Staatssekretariat für Wirtschaft (SECO) kann Zahlungen aus gesperrten Konte
 Das Staatssekretariat für Migration (SEM) kann Ausnahmen gewähren:
 
 - a. wenn die Ein- oder Durchreise zur Durchführung eines Gerichtsverfahrens erforderlich ist;
-- b. in Übereinstimmung mit Paragraph 5 der Resolution 2653 (2022) und den Beschlüssen des zuständigen Komitees des UNO-Sicherheitsrats.
+- b. in Übereinstimmung mit Paragraph 5 der Resolution 2653 (2022) und den Beschlüssen des zuständigen Komitees des Sicherheitsrats der Vereinten Nationen[^7].
 
 # 3. Abschnitt: Vollzug und Strafbestimmungen
 
@@ -104,7 +113,7 @@ Das Staatssekretariat für Migration (SEM) kann Ausnahmen gewähren:
 
 ###### Art. 8
 
-<sup>1</sup> Die Listen, die der UNO-Sicherheitsrat oder das zuständige Komitee des UNO-Sicherheitsrats betreffend natürliche Personen, Unternehmen und Organisationen erlassen oder aktualisiert hat, werden automatisch übernommen.
+<sup>1</sup> Die Listen, die der Sicherheitsrat der Vereinten Nationen oder das zuständige Komitee des Sicherheitsrats der Vereinten Nationen betreffend natürliche Personen, Unternehmen und Organisationen erlassen oder aktualisiert hat, werden automatisch übernommen.
 
 <sup>2</sup> Die Einträge nach dem Anhang werden weder in der Amtlichen Sammlung des Bundesrechts (AS) noch in der Systematischen Sammlung des Bundesrechts (SR) veröffentlicht.
 
@@ -122,10 +131,15 @@ Anhang
 
 Anmerkung
 
-- 1. Dieser Anhang entspricht den Listen der natürlichen Personen, Unternehmen und Organisationen, die vom UNO-Sicherheitsrat oder vom zuständigen Komitee des UNO-Sicherheitsrats bezeichnet worden sind.[^3]
-- 2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung durch die UNO in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.[^4]
+- 1. Dieser Anhang entspricht den Listen der natürlichen Personen, Unternehmen und Organisationen, die vom Sicherheitsrat der Vereinten Nationen oder vom zuständigen Komitee des Sicherheitsrats der Vereinten Nationen bezeichnet worden sind.[^8]
+- 2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung durch die UNO in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.[^9]
 
 [^1]: SR 946.231
-[^2]: Die Texte der Resolutionen des UNO-Sicherheitsrats können im Internet unter folgender Adresse abgerufen werden: www.un.org/fr > Paix et sécurité > Conseil de sécurité > Documents > Résolutions.
-[^3]: Die Liste ist im Internet unter folgender Adresse abrufbar: www.un.org/fr/sc/ > Organes subsidiaires > Sanctions > Comité de sanctions 2653 (Haïti)> Matériaux relatifs à la liste de sanctions.
-[^4]: Die Datenbank SESAM ist im Internet frei zugänglich unter: www.seco.admin.ch > Themen > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden.
+[^2]: Die Resolutionen sind auf Französisch und Englisch abrufbar unter www.un.org/securitycouncil/fr >Sanctions > Comité des sanctions > Résolutions.
+[^3]: Fassung gemäss Ziff. I 8 der V vom 26. April 2023 über die Ausnahme von bestimmten Zwangsmassnahmen für die Erbringung humanitärer Hilfe und für die Unterstützung anderer Tätigkeiten zur Deckung menschlicher Grundbedürfnisse, in Kraft seit 1. Juni 2023 (AS 2023 236).
+[^4]: Fassung gemäss Ziff. I 8 der V vom 26. April 2023 über die Ausnahme von bestimmten Zwangsmassnahmen für die Erbringung humanitärer Hilfe und für die Unterstützung anderer Tätigkeiten zur Deckung menschlicher Grundbedürfnisse, in Kraft seit 1. Juni 2023 (AS 2023 236).
+[^5]: Fassung gemäss Ziff. I 8 der V vom 26. April 2023 über die Ausnahme von bestimmten Zwangsmassnahmen für die Erbringung humanitärer Hilfe und für die Unterstützung anderer Tätigkeiten zur Deckung menschlicher Grundbedürfnisse, in Kraft seit 1. Juni 2023 (AS 2023 236).
+[^6]: Fassung gemäss Ziff. I 8 der V vom 26. April 2023 über die Ausnahme von bestimmten Zwangsmassnahmen für die Erbringung humanitärer Hilfe und für die Unterstützung anderer Tätigkeiten zur Deckung menschlicher Grundbedürfnisse, in Kraft seit 1. Juni 2023 (AS 2023 236).
+[^7]: Ausdruck gemäss Ziff. I 8 der V vom 26. April 2023 über die Ausnahme von bestimmten Zwangsmassnahmen für die Erbringung humanitärer Hilfe und für die Unterstützung anderer Tätigkeiten zur Deckung menschlicher Grundbedürfnisse, in Kraft seit 1. Juni 2023 (AS 2023 236). Diese Änd. wurde im ganzen Text vorgenommen.
+[^8]: Die Liste ist im Internet unter folgender Adresse abrufbar: https://www.un.org/securitycouncil/fr > Organes subsidiaires > Sanctions > Comité de sanctions 2653 (Haïti)> Matériaux relatifs à la liste de sanctions.
+[^9]: Die Datenbank SESAM ist im Internet frei zugänglich unter: https://www.seco.admin.ch/seco/de/home.html > Themen > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden.
