@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "161"
 title: "Verordnung zum Gesetz über den Finanzhaushalt der Gemeinden"
 lang: "de"
-version: "2022-04-01"
-source: "https://www.lexfind.ch/tolv/215025/de"
+version: "2023-06-01"
+source: "https://www.lexfind.ch/tolv/230455/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10721"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung
 zum Gesetz über den Finanzhaushalt der
 Gemeinden
 (FHGV)
-vom 10. Januar 2017 (Stand 1. April 2022)
+vom 10. Januar 2017 (Stand 1. Juni 2023)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 7, 23 Absatz 2, 24 Absatz 2, 54 Absatz 2 und 70 des Gesetzes über
@@ -28,19 +28,18 @@ beschliesst:
 
 Die Verordnung gilt für den Finanzhaushalt der Einwohnergemeinden.
 
-2
-
 Für Anstalten, Gemeinde- und Zweckverbände kommt die Verordnung sinngemäss zur
 Anwendung, soweit Gesetzgebung oder Statuten keine eigenen Regelungen enthalten.
-3
+2
 
 Sieht eine Gemeinde eine Konsolidierung gemäss § 55 des Gesetzes über den Finanzhaushalt der Gemeinden (FHGG) vom 20. Juni 20162 (im Folgenden: Gesetz) vor, so
 gelten für die konsolidierten Einheiten die Bestimmungen zur Rechnungslegung dieser
 Verordnung, soweit dies für die Erstellung der konsolidierten Rechnung erforderlich ist.
-4
+3
 
 Für die Kirchgemeinden der anerkannten Landeskirchen kommt die Verordnung sinngemäss zur Anwendung, soweit ihr landeskirchliches Recht keine eigenen Regelungen
 enthält.
+4
 
 1
 2
@@ -117,10 +116,9 @@ Nr. 161
 
 3
 
-2
-
 Wenn die Bandbreiten der Finanzkennzahlen gemäss § 3 nicht eingehalten werden, hat
 der Gemeinderat die Abweichungen zu begründen und nötigenfalls Korrekturmassnahmen umzusetzen beziehungsweise aufzuzeigen.
+2
 
 2.2 Aufgaben- und Finanzplan
 § 5
@@ -186,14 +184,13 @@ Kreditübertragung
 Nachtragskredit
 Der Nachtragskredit erhöht den Budgetkredit.
 
-2
-
 Ist für ein Vorhaben, für das ein Nachtragskredit beantragt wird, ein Sonder- oder Zusatzkredit notwendig, wird dieser den Stimmberechtigten oder dem Gemeindeparlament
 spätestens mit dem Nachtragskredit beantragt.
-3
+2
 
 Über Ausgaben, die in die Zuständigkeit des Gemeinderates fallen, beschliesst dieser
 spätestens im Zeitpunkt des Nachtragskreditantrags.
+3
 
 § 10
 1
@@ -201,13 +198,12 @@ spätestens im Zeitpunkt des Nachtragskreditantrags.
 Bewilligte Kreditüberschreitung
 Die bewilligte Kreditüberschreitung erhöht den Budgetkredit nicht.
 
-2
-
 Die Bewilligung einer Kreditüberschreitung ist vor der Tätigung der entsprechenden
 Ausgabe beim Gemeinderat einzuholen.
-3
+2
 
 Zusammen mit der Kreditüberschreitung ist über die Ausgabenbewilligung zu beschliessen.
+3
 
 § 11
 
@@ -217,9 +213,8 @@ wie sie den Budgetkredit des laufenden Jahres reduziert. Sie ist höchstens im U
 des nicht ausgeschöpften Budgetkredits möglich.
 1
 
-2
-
 Für die Übertragung nicht beanspruchter Mittel auf die neue Rechnung ist der Gemeinderat zuständig. Er kann diese Aufgabe einer untergeordneten Organisationseinheit übertragen.
+2
 
 2.4 Berichterstattung
 § 12
@@ -232,9 +227,8 @@ Nr. 161
 
 5
 
-2
-
 Die Jahresrechnung stellt die Rechnungswerte pro Aufgabenbereich den Budgetkrediten, ergänzt um Nachtragskredite und Kreditübertragungen, gegenüber.
+2
 
 § 13
 
@@ -244,9 +238,8 @@ genehmigt, legt der Gemeinderat einen bereinigten und vom Rechnungsprüfungsorga
 erneut geprüften Jahresbericht vor.
 1
 
-2
-
 Wird die Genehmigung wiederum verweigert, unterbreitet der Gemeinderat den Jahresbericht dem Regierungsrat zur Genehmigung.
+2
 
 2.5 Controlling
 § 14
@@ -275,10 +268,9 @@ Risikomanagement
 Unter Risiken werden Ereignisse und Entwicklungen verstanden, die mit einer gewissen Wahrscheinlichkeit eintreten und wesentliche negative Auswirkungen auf die Zielerreichung oder die Aufgabenerfüllung der Gemeinde haben.
 1
 
-2
-
 Die Gemeinden identifizieren und überprüfen periodisch ihre Risiken, bewerten sie
 hinsichtlich ihrer Eintretenswahrscheinlichkeit sowie ihres Schadensausmasses und ergreifen geeignete Massnahmen zu ihrer Bewältigung.
+2
 
 6
 
@@ -345,11 +337,8 @@ Nr. 161
 
 Bestimmung der Ausgabenhöhe
 In die Ausgabe werden eingerechnet:
-a.
-alle nach der Beschlussfassung zum geplanten Vorhaben anfallenden Aufwendungen, wie Landerwerb, Baukosten einschliesslich Kosten für Provisorien, Rückbauten von Mietobjekten, die für den sachgemässen Gebrauch erforderlichen Ausstattungen sowie Steuern, Abgaben und Reserven für Unvorhergesehenes,
-b.
-vor der Beschlussfassung angefallene Aufwendungen, wenn sie aufgrund dieser
-Verordnung aktiviert werden müssen.
+a. * alle nach der Beschlussfassung zum geplanten Vorhaben anfallenden Aufwendungen, wie Landerwerb, Baukosten einschliesslich Kosten für Provisorien, Rückbauten von Mietobjekten, die für den sachgemässen Gebrauch erforderlichen Ausstattungen sowie Steuern, Abgaben und Reserven für Unvorhergesehenes.
+b. * …
 2
 Der interne Aufwand für ein Vorhaben wird nicht in die Ausgabe eingerechnet, ausgenommen der aktivierbare Arbeitsaufwand von kommunalen Angestellten.
 1
@@ -360,8 +349,6 @@ Gebundene Ausgaben
 Eine Ausgabe ist gebunden, wenn sie durch einen Rechtssatz prinzipiell und dem Umfange nach vorgeschrieben oder wenn sie zur Erfüllung der gesetzlich geordneten Verwaltungsaufgaben unbedingt erforderlich ist.
 1
 
-2
-
 Eine Ausgabe ist ferner gebunden, wenn anzunehmen ist, dass die Stimmberechtigten
 oder das Gemeindeparlament mit einem vorausgehenden Grunderlass auch die aus ihm
 folgenden Aufwendungen gebilligt hätten, falls ein entsprechendes Bedürfnis voraussehbar war oder falls es gleichgültig ist, welche Sachmittel zur Erfüllung der mit dem
@@ -369,6 +356,7 @@ Grunderlass übernommenen Ausgaben gewählt werden. Besteht jedoch in Bezug auf
 den Umfang der Ausgabe, den Zeitpunkt ihrer Vornahme oder anderer Modalitäten eine
 verhältnismässig grosse Handlungsfreiheit, so ist auch beim Vorliegen eines solchen
 Grunderlasses von einer freibestimmbaren Ausgabe auszugehen.
+2
 
 3.2 Ausgabenbewilligung
 § 23
@@ -378,10 +366,9 @@ Die Erteilung von Ausgabenbewilligungen durch den Gemeinderat und ihm unterstell
 Organisationseinheiten hat in schriftlicher Form zu erfolgen.
 1
 
-2
-
 Die Gemeinden können weitere Formvorschriften vorsehen. Insbesondere können sie
 vorsehen, dass für geringe Ausgaben und für bestimmte Fälle von allgemeinen Verwaltungsaufwänden die Unterzeichnung des Rechnungsbelegs genügt.
+2
 
 § 24
 
@@ -410,10 +397,9 @@ Der Antrag an die Stimmberechtigten oder an das Gemeindeparlament für einen
 Sonderkredit muss mindestens die genaue Umschreibung des Gegenstands, die Kreditsumme, die Rechtsgrundlage sowie Erläuterungen über die Nutzungsdauer und die Folgeaufwendungen und -erträge enthalten.
 1
 
-2
-
 Bei Sonderkrediten für Bauvorhaben ist zusätzlich die Preisbasis für die Kreditsumme
 festzulegen.
+2
 
 § 27
 
@@ -424,9 +410,8 @@ Schweizerischen Baupreisindexes (Grossregion Zentralschweiz) des Bundesamtes fü
 Statistik berechnet.
 1
 
-2
-
 Für die Zeitspanne zwischen Vertragsabschluss und Abrechnung sind jene teuerungsbedingten Mehrausgaben massgebend, zu deren Übernahme sich die Gemeinde vertraglich verpflichtet hat.
+2
 
 4 Rechnungslegung
 4.1 Jahresrechnung
@@ -451,10 +436,9 @@ Verkehrswertanpassungen im Finanzvermögen
 Verkehrswertanpassungen von Anlagen im Finanzvermögen sind in der Erfolgsrechnung zu verbuchen.
 1
 
-2
-
 Sachanlagen des Finanzvermögens werden mindestens alle vier Jahre neu bewertet.
 Gleichartige Immobilien sind gleichzeitig neu zu bewerten.
+2
 
 § 30
 
@@ -476,9 +460,8 @@ Einwohnern.
 Eine abweichende Aktivierung ist nur zulässig, wenn übergeordnetes Recht dies verlangt.
 1
 
-3
-
 Die Aktivierungsgrenze bezieht sich auf ein Anlagegut in Form einer funktionalen Einheit. Massgebend ist der Bruttobetrag.
+3
 
 § 31
 
@@ -486,9 +469,8 @@ Aktivierung von Anlagebestandteilen und Eigenleistungen
 Bestandteile von Anlagen werden soweit sinnvoll separat aktiviert, wenn sie unterschiedliche Nutzungsdauern aufweisen.
 1
 
-2
-
 Werthaltige Eigenleistungen können aktiviert werden. Die Gemeinde definiert die Voraussetzungen dafür.
+2
 
 § 32
 
@@ -524,12 +506,11 @@ eine Rückforderung rechtlich durchsetzbar ist.
 Ist eine Zweckentfremdung des Investitionsgutes ausgeschlossen, wird der Beitrag aktiviert, wenn die Voraussetzungen von § 56 Absatz 1 des Gesetzes erfüllt sind.
 1
 
+Aktivierte Investitionsbeiträge werden über die Nutzungsdauer des finanzierten Investitionsgutes abgeschrieben.
 3
 
-Aktivierte Investitionsbeiträge werden über die Nutzungsdauer des finanzierten Investitionsgutes abgeschrieben.
-4
-
 Investitionsbeiträge von Dritten werden bei den entsprechenden Aktiven in Abzug gebracht.
+4
 
 § 35
 
@@ -546,13 +527,12 @@ Die Übertragung einer Anlage aus dem Verwaltungsvermögen in das Finanzvermöge
 erfolgt zum Buchwert.
 1
 
-2
-
 Wird die Anlage bis zum nächsten Bilanzstichtag nicht verkauft, wird sie am nächsten
 Bilanzstichtag zum Verkehrswert neu bewertet.
-3
+2
 
 Buchgewinne und Bewertungsdifferenzen in Spezialfinanzierungen sind dem Kostenträger der Anlage gutzuschreiben oder zu belasten.
+3
 
 § 37
 
@@ -571,17 +551,15 @@ Die Nutzungsdauer für das Verwaltungsvermögen richtet sich grundsätzlich nach
 Anlagekategorien gemäss Anhang 1 dieser Verordnung.
 1
 
-2
-
 Eine abweichende Nutzungsdauer ist zulässig, wenn übergeordnetes Recht dies verlangt oder die effektive Lebensdauer einer Anlage kürzer ist als im Anhang 1 vorgesehen. Solche Abweichungen sind im Anhang zur Jahresrechnung zu kommentieren.
+2
 
 Nr. 161
 
 11
 
-3
-
 Abschreibungen sind erstmals im Jahr nach der Inbetriebnahme einer Anlage vorzunehmen.
+3
 
 § 39
 
@@ -596,13 +574,12 @@ die Höhe der Verpflichtung zuverlässig geschätzt werden kann.
 Rückstellungen werden pro Ereignis gebildet.
 1
 
-3
-
 Rückstellungen dürfen nur für das Vorhaben verwendet werden, für das sie gebildet
 wurden.
-4
+3
 
 Rückstellungen sind aufzulösen, wenn sie die Passivierungskriterien gemäss § 56 Absatz 2 des Gesetzes nicht mehr erfüllen.
+4
 
 § 40
 
@@ -611,13 +588,12 @@ Massgebend für die Bilanzierung von Vorsorgeverpflichtungen ist die Wahrscheinl
 wirtschaftlichen Nutzens.
 1
 
-2
-
 Bei einer Unterdeckung besteht eine wirtschaftliche Verpflichtung, wenn die Bedingungen für die Bildung einer Rückstellung erfüllt sind.
-3
+2
 
 Bei einer Überdeckung besteht ein wirtschaftlicher Nutzen, wenn es zulässig und beabsichtigt ist, diese zur Senkung der Arbeitgeberbeiträge einzusetzen oder ausserhalb von
 reglementarischen Leistungen für einen anderen wirtschaftlichen Nutzen des Arbeitgebers zu verwenden.
+3
 
 § 41
 
@@ -636,11 +612,13 @@ der Nachträge aus früheren Jahren, der Quellensteuern sowie der Nachsteuern un
 1
 
 12
-2
 
 Nr. 161
 
-Alle Steuererträge sind nach dem Soll-Prinzip zu verbuchen.
+Die Steuererträge mit Ausnahme jener der Quellensteuer sind nach dem Soll-Prinzip zu
+verbuchen. Für die Quellensteuer sind die im Rechnungsjahr vereinnahmten Erträge zu
+verbuchen. *
+2
 
 § 43
 
@@ -656,13 +634,12 @@ dem Gesetz über den Finanzausgleich vom 5. März 20023 ergibt.
 
 Der Geldfluss aus betrieblicher Tätigkeit wird nach der indirekten Methode ermittelt.
 
-2
-
 Beim Geldfluss aus Investitionstätigkeit werden im Finanzvermögen und im Verwaltungsvermögen die Investitionseinnahmen den Investitionsausgaben gegenübergestellt.
-3
+2
 
 Mit dem Geldfluss aus Finanzierungstätigkeit wird die Bildung und Rückzahlung von
 kurz- und langfristigen Finanzverbindlichkeiten ohne die passivierten Investitionsbeiträge aufgezeigt.
+3
 
 4.2 Kostenrechnung
 § 45
@@ -672,10 +649,8 @@ Die Kostenrechnung hat zum Ziel, die Kosten und die Erlöse der Leistungserstell
 durch die öffentliche Hand (Brutto- und Nettokosten) möglichst vollständig und systematisch geordnet abzubilden. Sie dient der Ermittlung der Kosten und Erlöse der Aufgabenbereiche und bildet die funktionale Gliederung ab. Weiter dient sie als internes Führungsinstrument.
 1
 
-2
-
 Die Kostenrechnung umfasst Primärkosten und Primärerlöse sowie Umlagen und Verrechnungen nach dem Verursacherprinzip.
-3
+2
 
 Sie besteht aus folgenden Teilrechnungen:
 a.
@@ -684,9 +659,8 @@ b.
 Kostenstellenrechnung,
 c.
 Kostenträgerrechnung.
-4
-Die Leistungen sind in Kostenträgern abzubilden und weisen die Vollkosten aus. Das
-Endergebnis der Kostenrechnung entspricht jenem der Finanzbuchhaltung.
+3
+
 3
 
 SRL Nr. 610
@@ -694,6 +668,10 @@ SRL Nr. 610
 Nr. 161
 
 13
+
+Die Leistungen sind in Kostenträgern abzubilden und weisen die Vollkosten aus. Das
+Endergebnis der Kostenrechnung entspricht jenem der Finanzbuchhaltung.
+4
 
 § 46
 
@@ -713,10 +691,9 @@ Kostenträgerrechnung indirekte Kosten und Erlöse darstellen. Die indirekten Ko
 Erlöse sind vollständig auf die Kostenträger zu übertragen.
 1
 
-2
-
 In der Kostenträgerrechnung werden den Leistungen die durch sie verursachten Kosten
 und Erlöse zugerechnet.
+2
 
 § 48
 
@@ -726,18 +703,16 @@ Die Finanzaufsicht gemäss § 99 des Gemeindegesetzes vom 4. Mai 2004 4 definier
 alle Gemeinden die Kostenstellen und Kostenträger entsprechend der funktionalen Gliederung, wobei die Gemeinden weitere Unterteilungen vornehmen können.
 1
 
-2
-
 Die Gemeinden können eine davon abweichende Kostenstellen- und Kostenträgerstruktur festlegen. In diesem Fall haben sie sicherzustellen, dass deren Strukturelemente
 den vorgegebenen Kostenstellen und Kostenträgern für die statistische Erhebung zugeordnet werden können.
+2
 
 4.3 Gemeindefinanzstatistik
 § 49
-1
-
 Die Gemeinden stellen der Lustat Statistik Luzern die notwendigen Daten gemäss den
 Vorgaben der Verordnung über die Gemeindefinanzstatistik vom 3. März 20095 zur
 Verfügung.
+1
 
 4
 5
@@ -763,6 +738,11 @@ sind berechtigt, ab dem Jahr 2019 die Aufwertungsreserven mit einem jährlichen
 Betrag linear oder degressiv zu reduzieren. Die Höhe der jährlichen Reduktionen
 ist im Bilanzanpassungsbericht gemäss § 68 Absatz 8 des Gesetzes festzulegen
 und ist für die Folgejahre verbindlich. Der Betrag ist jeweils den Aufwertungsreserven zu belasten und dem ausserordentlichen Ertrag gutzuschreiben.
+abis. * In Abweichung von den im Bilanzanpassungsbericht gemäss § 68 Absatz 8 des
+Gesetzes festgelegten jährlichen Reduktionen der Aufwertungsreserven kann die
+Gemeinde nachträglich die einmalige vollständige Auflösung und Überführung
+der Aufwertungsreserven ins Eigenkapital vorsehen. Dieser Beschluss ist den
+Stimmberechtigten oder dem Gemeindeparlament zur Genehmigung vorzulegen.
 b.
 Eine negative Aufwertungsreserve ist im Sinn von § 68 Absatz 4 des Gesetzes erfolgsneutral in den Bilanzüberschuss oder Bilanzfehlbetrag überzuführen.
 c.
@@ -793,6 +773,10 @@ Erlass
 § 3 Abs. 1, d.
 § 3 Abs. 1, e.
 § 3 Abs. 1, f.
+§ 21 Abs. 1, a.
+§ 21 Abs. 1, b.
+§ 42 Abs. 2
+§ 50 Abs. 1, abis.
 
 Beschlussdatum
 10.01.2017
@@ -800,6 +784,10 @@ Beschlussdatum
 08.03.2022
 08.03.2022
 08.03.2022
+02.05.2023
+02.05.2023
+02.05.2023
+02.05.2023
 
 Inkrafttreten
 01.01.2018
@@ -807,6 +795,10 @@ Inkrafttreten
 01.04.2022
 01.04.2022
 01.04.2022
+01.06.2023
+01.06.2023
+01.06.2023
+01.06.2023
 
 Änderung
 Erstfassung
@@ -814,6 +806,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
+aufgehoben
+geändert
+eingefügt
 
 Fundstelle G
 G 2017-006
@@ -821,6 +817,10 @@ G 2022-013
 G 2022-013
 G 2022-013
 G 2022-013
+G 2023-041
+G 2023-041
+G 2023-041
+G 2023-041
 
 16
 
@@ -833,6 +833,10 @@ Beschlussdatum
 08.03.2022
 08.03.2022
 08.03.2022
+02.05.2023
+02.05.2023
+02.05.2023
+02.05.2023
 
 Inkrafttreten
 01.01.2018
@@ -840,6 +844,10 @@ Inkrafttreten
 01.04.2022
 01.04.2022
 01.04.2022
+01.06.2023
+01.06.2023
+01.06.2023
+01.06.2023
 
 Element
 Erlass
@@ -847,6 +855,10 @@ Erlass
 § 3 Abs. 1, d.
 § 3 Abs. 1, e.
 § 3 Abs. 1, f.
+§ 21 Abs. 1, a.
+§ 21 Abs. 1, b.
+§ 42 Abs. 2
+§ 50 Abs. 1, abis.
 
 Änderung
 Erstfassung
@@ -854,6 +866,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
+aufgehoben
+geändert
+eingefügt
 
 Fundstelle G
 G 2017-006
@@ -861,6 +877,10 @@ G 2022-013
 G 2022-013
 G 2022-013
 G 2022-013
+G 2023-041
+G 2023-041
+G 2023-041
+G 2023-041
 
 Nr. 161-A1
 
