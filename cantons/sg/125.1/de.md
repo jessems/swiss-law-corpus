@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "125.1"
 title: "Gesetz über Referendum und Initiative"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/125.1/versions/2463/show_as_json"
+version: "2023-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/125.1/versions/3471/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16639"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über Referendum und Initiative
 
 (RIG)
 
-vom 27.11.1967 (Stand 01.01.2019)
+vom 27.11.1967 (Stand 01.06.2023)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -36,39 +36,47 @@ als Gesetz:[^5]
 - a) in kantonalen Angelegenheiten;
 - b) in eidgenössischen Angelegenheiten, soweit das Bundesrecht kantonales Recht vorbehält.[^6]
 
-<sup>2</sup> Referendum und Initiative in den Gemeinden und in den öffentlich-rechtlichen Korporationen richten sich nach dem Gemeindegesetz.[^7]
+<sup>2</sup> …\*
 
-<sup>3</sup> Für die als öffentlich-rechtliche Körperschaft anerkannten Religionsgemeinschaften gelten die von ihnen erlassenen Vorschriften.[^8]\*
+<sup>3</sup> …\*
 
 ###### Art. 1<sup>bis</sup>\* Erläuternder Bericht zu Abstimmungsvorlagen a) Grundsatz
 
-<sup>1</sup> Der Kantonsrat gibt Verfassungsvorlagen, Gesetzen, Kantonsratsbeschlüssen und Stellungnahmen zu Initiativbegehren für die Volksabstimmung in der Regel einen erläuternden Bericht bei.
+<sup>1</sup> Der Kantonsrat gibt Verfassungsvorlagen, Gesetzen, Kantonsratsbeschlüssen und Stellungnahmen zu Initiativbegehren für die Volksabstimmung in der Regel einen erläuternden Bericht bei. Er beachtet dabei die Grundsätze der Vollständigkeit, der Sachlichkeit, der Transparenz und der Verhältnismässigkeit.\*
 
 <sup>2</sup> Der erläuternde Bericht enthält:
 
 - a) eine Zusammenfassung des Inhalts der Vorlage und deren wesentliche Folgen;
-- b) eine Stellungnahme des Kantonsrates;
-- c) eine kurze Wiedergabe der Gegenargumente:
-  -  von wesentlichen Minderheiten aus der Mitte des Kantonsrates;
-  -  in der Begründung von Referendumsbegehren, soweit sie auf den Bogen oder Karten aufgedruckt ist.
+- a<sup>bis</sup>)\* eine Darlegung der wichtigsten im parlamentarischen Entscheidungsprozess vertretenen Positionen;
+- b)\* eine Abstimmungsempfehlung des Kantonsrates;
+- c)\* eine kurze und sachliche Stellungnahme zum Initiativ- oder Referendumsbegehren nach Art. 1<sup>ter</sup> dieses Gesetzes;
+  -  …
+  -  …
+- d)\* eine Kurzfassung des erläuternden Berichts in einfacher Sprache.
 
-<sup>3</sup> Der Kantonsrat kann den Erlass des erläuternden Berichtes dem Präsidium[^9] oder einer Kommission aus seiner Mitte[^10] übertragen.
+<sup>3</sup> Der Kantonsrat kann den Erlass des erläuternden Berichts dem Präsidium oder einer Kommission aus seiner Mitte übertragen.\*
+
+<sup>4</sup> Die Staatskanzlei kann die Inhalte des erläuternden Berichts zusätzlich in anderer geeigneter Form veröffentlichen.\*
 
 ###### Art. 1<sup>ter</sup>\* b) Initiativ- und Referendumsbegehren
 
 <sup>1</sup> Das Initiativ- oder das Referendumskomitee kann für den erläuternden Bericht eine kurze und sachliche Stellungnahme verfassen. Besteht kein Referendumskomitee, treten die das Referendumsbegehren einreichenden Personen an seine Stelle.
 
-<sup>2</sup> Die Staatskanzlei setzt dem Initiativ- oder dem Referendumskomitee eine nicht erstreckbare Frist zur Einreichung der Stellungnahme an. Verstreicht die Frist ungenützt, wird im erläuternden Bericht die auf den Unterschriftenbogen und -karten enthaltene Begründung berücksichtigt. Fehlt diese, entfällt eine Stellungnahme des Komitees.
+<sup>2</sup> Die Staatskanzlei setzt dem Initiativ- oder dem Referendumskomitee eine nicht erstreckbare Frist zur Einreichung der Stellungnahme an. Verstreicht die Frist ungenützt, wird im erläuternden Bericht die auf den Unterschriftenlisten enthaltene Begründung berücksichtigt. Fehlt diese, entfällt eine Stellungnahme des Komitees.\*
 
-<sup>3</sup> Das für den Erlass des erläuternden Berichtes zuständige Organ kann Vorschriften über den Umfang erlassen und unsachliche Ausführungen bereinigen.
+<sup>3</sup> Das für den Erlass des erläuternden Berichts zuständige Organ kann Vorschriften über den Umfang der Stellungnahme erlassen und ehrverletzende, wahrheitswidrige oder zu lange Äusserungen ändern, zurückweisen oder durch eine eigene Stellungnahme ergänzen. Übernimmt das zuständige Organ die Stellungnahme nicht oder nur teilweise, teilt es dies dem Initiativ- oder dem Referendumskomitee unter Angabe der Gründe schriftlich mit.\*
 
 ###### Art. 2\* Fristen
 
-<sup>1</sup> Für die Fristen gelten sachgemäss Art. 142 und 143 der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008[^11].\*
+<sup>1</sup> Für die Fristen gelten sachgemäss Art. 142 und 143 der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008[^7].\*
 
 ###### Art. 3 Unentgeltlichkeit
 
 <sup>1</sup> Für Amtshandlungen aufgrund dieses Gesetzes dürfen keine Kosten erhoben werden.
+
+###### Art. 3<sup>bis</sup>\* Staatskanzlei
+
+<sup>1</sup> Die Staatskanzlei vollzieht dieses Gesetz, soweit der Kanton zuständig ist und dieses Gesetz nichts anderes bestimmt.
 
 # (2.) ZWEITER TEIL: REFERENDUM IN KANTONALEN ANGELEGENHEITEN
 
@@ -86,7 +94,7 @@ als Gesetz:[^5]
 
 <sup>1</sup> Dem fakultativen Gesetzesreferendum unterstehen die Gesetze und die Beschlüsse des Kantonsrates über die Genehmigung zwischenstaatlicher Vereinbarungen mit Gesetzesrang.
 
-###### Art. 6\* Finanzreferendum a) obligatorisches Finanzreferendum[^12]
+###### Art. 6\* Finanzreferendum a) obligatorisches Finanzreferendum[^8]
 
 <sup>1</sup> Dem obligatorischen Finanzreferendum unterstehen die Gesetze und Beschlüsse des Kantonsrates, die zulasten des Staates für den gleichen Gegenstand eine einmalige neue Ausgabe von mehr als Fr. 15 000 000.– oder eine während mindestens zehn Jahren wiederkehrende neue Jahresausgabe von mehr als Fr. 1 500 000.– zur Folge haben.
 
@@ -127,15 +135,24 @@ als Gesetz:[^5]
 
 ###### Art. 12\* Referendumsklausel
 
-<sup>1</sup> Die Unterstellung unter das Referendum oder der Beschluss, dass ein Erlass wegen Dringlichkeit nach Art. 68 der Kantonsverfassung vom 10. Juni 2001[^13] dem Referendum später untersteht, ist im Erlass festzuhalten.
+<sup>1</sup> Die Unterstellung unter das Referendum ist im Erlass festzuhalten.\*
 
-<sup>2</sup> In Verfassungsvorlagen muss die Unterstellung unter das Referendum nicht festgehalten werden, in Gesetzen nur, wenn das obligatorische Finanzreferendum Anwendung findet.
+<sup>2</sup> …\*
+
+###### Art. 12<sup>bis</sup>\* Anordnung der Volksabstimmung
+
+<sup>1</sup> Die Regierung ordnet die Volksabstimmung auf den nächstmöglichen Abstimmungstermin an nach:
+
+- a) der Verabschiedung von Gesetzen oder Beschlüssen des Kantonsrates, die dem obligatorischen Referendum unterstehen;
+- b) der Veröffentlichung im Amtsblatt des Zustandekommens von Referendumsbegehren nach Art. 27 dieses Gesetzes.
+
+<sup>2</sup> Sie kann die Volksabstimmung im Einzelfall im Einvernehmen mit dem Präsidium des Kantonsrates auf den übernächstmöglichen Abstimmungstermin anordnen.
 
 ## (2.2.) B. Obligatorisches Referendum
 
 ###### Art. 13\* Verfassungsvorlagen
 
-<sup>1</sup> Das obligatorische Referendum über Verfassungsvorlagen richtet sich nach Art. 48 sowie 114 und 116 der Kantonsverfassung vom 10. Juni 2001.[^14]
+<sup>1</sup> Das obligatorische Referendum über Verfassungsvorlagen richtet sich nach Art. 48 sowie 114 und 116 der Kantonsverfassung vom 10. Juni 2001.[^9]
 
 ## (2.3.) C. Fakultatives Referendum
 
@@ -143,7 +160,7 @@ als Gesetz:[^5]
 
 ###### Art. 14\* Grundsatz
 
-<sup>1</sup> Ein Drittel sämtlicher Mitglieder des Kantonsrates kann verlangen, dass ein dem fakultativen Referendum unterstehender Erlass der Volksabstimmung zu unterstellen ist.[^15]
+<sup>1</sup> Ein Drittel sämtlicher Mitglieder des Kantonsrates kann verlangen, dass ein dem fakultativen Referendum unterstehender Erlass der Volksabstimmung zu unterstellen ist.[^10]
 
 ###### Art. 15\* Verfahren
 
@@ -153,11 +170,11 @@ als Gesetz:[^5]
 
 ###### Art. 16 Grundsatz
 
-<sup>1</sup> Viertausend in kantonalen Angelegenheiten Stimmberechtigte können verlangen, dass ein dem fakultativen Referendum unterstehender Erlass der Volksabstimmung unterstellt wird.[^16]
+<sup>1</sup> Viertausend in kantonalen Angelegenheiten Stimmberechtigte können verlangen, dass ein dem fakultativen Referendum unterstehender Erlass der Volksabstimmung unterstellt wird.[^11]
 
 ###### Art. 17\* Veröffentlichung der Referendumsvorlage
 
-<sup>1</sup> Die Regierung hat den Erlass als Referendumsvorlage im kantonalen Amtsblatt zu veröffentlichen, wenn nicht bereits das Referendum aus der Mitte des Kantonsrates ergriffen worden ist.
+<sup>1</sup> Die Parlamentsdienste haben den Erlass als Referendumsvorlage in der Regel innert 14 Tagen nach der Verabschiedung durch den Kantonsrat im kantonalen Amtsblatt zu veröffentlichen, wenn nicht bereits das Referendum aus der Mitte des Kantonsrates ergriffen worden ist.\*
 
 ###### Art. 18\* Referendumsfrist
 
@@ -175,20 +192,20 @@ als Gesetz:[^5]
 
 <sup>3</sup> Entspricht das Begehren diesen Anforderungen nicht, so ist es nicht zustandegekommen.
 
-###### Art. 20\* Unterschriftenbogen und -karten
+###### Art. 20\* Unterschriftenlisten\*
 
-<sup>1</sup> Das Referendumsbegehren ist auf Bogen oder Karten zu stellen, die folgende Angaben enthalten:
+<sup>1</sup> Das Referendumsbegehren ist auf Unterschriftenlisten zu stellen, die folgende Angaben enthalten:\*
 
-- a) den Namen der politischen Gemeinde, in der die Unterzeichner stimmberechtigt[^17] sind;
+- a) den Namen der politischen Gemeinde, in der die Unterzeichner stimmberechtigt[^12] sind;
 - b) das Begehren auf Volksabstimmung; der Erlass, gegen den sich das Begehren richtet, ist mit der Überschrift und dem Datum der Schlussabstimmung im Kantonsrat zu nennen;
-- c) den Hinweis, dass sich strafbar macht, wer das Ergebnis einer Unterschriftensammlung für ein Referendum fälscht (Art. 282 des Strafgesetzbuches[^18]) oder wer bei der Unterschriftensammlung besticht oder sich bestechen lässt (Art. 281 des Strafgesetzbuches);[^19]
+- c) den Hinweis, dass sich strafbar macht, wer das Ergebnis einer Unterschriftensammlung für ein Referendum fälscht (Art. 282 des Strafgesetzbuches[^13]) oder wer bei der Unterschriftensammlung besticht oder sich bestechen lässt (Art. 281 des Strafgesetzbuches);[^14]
 - d) eine allfällige Begründung.
 
 ###### Art. 21\* Unterschriften a) Anforderungen
 
-<sup>1</sup> Die Stimmberechtigten, die ein Referendumsbegehren stellen, müssen ihre Namen selber, handschriftlich und leserlich auf den Bogen oder die Karte setzen sowie zusätzlich ihre eigenhändige Unterschrift beifügen.
+<sup>1</sup> Die Stimmberechtigten, die ein Referendumsbegehren stellen, müssen ihre Namen und Vornamen selber, handschriftlich und leserlich auf die Unterschriftenliste setzen sowie zusätzlich ihre eigenhändige Unterschrift beifügen.\*
 
-<sup>2</sup> Der Unterzeichner muss alle Angaben machen, die nötig sind, um erkennen zu lassen, wer unterschrieben hat.
+<sup>2</sup> Der Unterzeichner muss alle Angaben machen, die nötig sind, um erkennen zu lassen, wer unterschrieben hat, wie Geburtsdatum und Adresse.\*
 
 <sup>3</sup> Für Namen und Vornamen dürfen keine Wiederholungszeichen verwendet werden.
 
@@ -196,63 +213,67 @@ als Gesetz:[^5]
 
 ###### Art. 22 b) Einschränkungen
 
-<sup>1</sup> Vor Beginn der Referendumsfrist dürfen keine Bogen und Karten unterschrieben werden.
+<sup>1</sup> Vor Beginn der Referendumsfrist dürfen keine Unterschriftenlisten unterschrieben werden.\*
 
 <sup>2</sup> Die Stimmberechtigten dürfen das gleiche Referendumsbegehren nur einmal unterschreiben.
 
-<sup>3</sup> Sie dürfen nur auf Bogen oder Karten unterzeichnen, die den Namen ihrer Gemeinde tragen.
+<sup>3</sup> Sie dürfen nur auf Unterschriftenlisten unterzeichnen, die den Namen ihrer Gemeinde tragen.\*
 
 ###### Art. 23\* Stimmrechtsbescheinigung a) im allgemeinen
 
-<sup>1</sup> Die Bogen und Karten sind während der Referendumsfrist dem Stimmregisterführer[^20] der auf dem Bogen oder der Karte bezeichneten politischen Gemeinde einzureichen.
+<sup>1</sup> Die Unterschriftenlisten sind während der Referendumsfrist dem Stimmregisterführer der auf der Unterschriftenliste bezeichneten politischen Gemeinde laufend einzureichen.\*
 
-<sup>2</sup> Der Stimmregisterführer bescheinigt auf dem Bogen oder auf der Karte das Stimmrecht der Unterzeichner, die am Tag, an dem der Bogen oder die Karte zur Bescheinigung eingereicht wurden, im Stimmregister eingetragen sind, und gibt Bogen und Karten so rasch als möglich zurück.
+<sup>2</sup> Der Stimmregisterführer bescheinigt auf der Unterschriftenliste das Stimmrecht der Unterzeichner, die am Tag, an dem die Unterschriftenliste zur Bescheinigung eingereicht wurde, im Stimmregister eingetragen sind, und gibt die Unterschriftenlisten so rasch als möglich zurück.\*
 
 <sup>3</sup> Die Stimmrechtsbescheinigung muss die Zahl der Unterzeichner, deren Stimmrecht bescheinigt wird, angeben, das Datum und die eigenhändige Unterschrift des Stimmregisterführers aufweisen und dessen amtliche Eigenschaft kennzeichnen.
 
 ###### Art. 24\* b) Verweigerung
 
-<sup>1</sup> Das Stimmrecht darf nur bescheinigt werden, wenn der Bogen oder die Karte und die Unterschriften die Voraussetzungen von Art. 20 bis 22 dieses Gesetzes erfüllen.
+<sup>1</sup> Das Stimmrecht darf nur bescheinigt werden, wenn die Unterschriftenliste und die Unterschriften die Voraussetzungen von Art. 20 bis 22 dieses Gesetzes erfüllen.\*
 
-<sup>2</sup> Der Stimmregisterführer hat die Verweigerung von Stimmrechtsbescheinigungen auf dem Bogen oder auf der Karte in Stichworten zu begründen.
+<sup>2</sup> Der Stimmregisterführer hat die Verweigerung von Stimmrechtsbescheinigungen auf der Unterschriftenliste in Stichworten zu begründen.\*
 
 <sup>3</sup> Wenn Stimmrechtsbescheinigungen verweigert worden sind, hat der Stimmregisterführer bei der Rückgabe darauf aufmerksam zu machen.
 
 ###### Art. 25\* Einreichung des Begehrens
 
-<sup>1</sup> Die Bogen und Karten mit dem Referendumsbegehren sind innert der Referendumsfrist dem zuständigen Departement[^21], einzureichen.[^22]
+<sup>1</sup> Die Unterschriftenlisten mit dem Referendumsbegehren sind innert der Referendumsfrist der Staatskanzlei einzureichen.\*
 
-<sup>2</sup> Das zuständige Departement[^23] vermerkt den Zeitpunkt der Einreichung sowie die Namen der Personen, welche die Bogen und Karten übergeben. Es bestätigt schriftlich die Einreichung des Begehrens.
+<sup>2</sup> Die Staatskanzlei vermerkt den Zeitpunkt der Einreichung sowie die Namen der Personen, welche die Unterschriftenlisten übergeben. Sie bestätigt schriftlich die Einreichung des Begehrens.\*
+
+<sup>3</sup> Ein eingereichtes Referendumsbegehren kann nicht zurückgezogen werden.\*
 
 ###### Art. 26\* Behebung von Mängeln
 
-<sup>1</sup> Das zuständige Departement[^24] lässt Mängel, die im Zusammenhang mit der Stimmrechtsbescheinigung stehen und nicht den Unterzeichnern zur Last gelegt werden können, vom Stimmregisterführer der Gemeinde beheben.
+<sup>1</sup> Die Staatskanzlei überprüft die Stimmrechtsbescheinigungen auf den eingereichten Unterschriftenlisten mittels Stichproben.\*
+
+<sup>1<sup>bis</sup></sup> Die Staatskanzlei lässt Mängel, die im Zusammenhang mit der Stimmrechtsbescheinigung stehen und nicht den Unterzeichnern zur Last gelegt werden können, vom Stimmregisterführer der Gemeinde beheben.\*
 
 <sup>2</sup> Die Mängel können auch nach Ablauf der Referendumsfrist behoben werden.
 
 ###### Art. 27\* Feststellung des Zustandekommens
 
-<sup>1</sup> Nach Ablauf der Referendumsfrist stellt das zuständige Departement fest, ob das Referendumsbegehren zustande gekommen ist.
+<sup>1</sup> Nach Ablauf der Referendumsfrist stellt die Staatskanzlei fest, ob das Referendumsbegehren zustande gekommen ist.\*
 
 <sup>2</sup> Als ungültig werden ausgeschieden:
 
 - a) die Unterschriften von Unterzeichnern, deren Stimmrecht nicht oder zu Unrecht bescheinigt worden ist;
-- b) die Unterschriften auf Bogen und Karten, die nach Ablauf der Referendumsfrist eingereicht worden sind.
+- b)\* die Unterschriften auf Unterschriftenlisten, die nach Ablauf der Referendumsfrist eingereicht worden sind.
 
-<sup>3</sup> Das zuständige Departement veröffentlicht im kantonalen Amtsblatt das Ergebnis der Prüfung und die Zahl der gültigen und der ungültigen Unterschriften, aufgeteilt nach politischen Gemeinden und Wahlkreisen.
+<sup>3</sup> Die Staatskanzlei veröffentlicht im kantonalen Amtsblatt innert eines Monats seit der Einreichung das Ergebnis der Prüfung und die Zahl der gültigen Unterschriften, aufgeteilt nach politischen Gemeinden und Wahlkreisen.\*
 
-###### Art. 27<sup>bis</sup>\* Löschung von Kontrollzeichen sowie Vernichtung von Unterschriftenbogen und -karten
+###### Art. 27<sup>bis</sup>\* Löschung von Kontrollzeichen sowie Vernichtung von Unterschriftenlisten\*
 
 <sup>1</sup> Innert eines Monats nach Rechtsgültigkeit des Beschlusses über das Zustandekommen des Referendumsbegehrens:
 
 - a) löscht der Stimmregisterführer Kontrollzeichen, die im Stimmregister angebracht oder auf andere Weise vermerkt worden sind;
-- b) vernichtet das zuständige Departement[^25] die Unterschriftenbogen und -karten.
+- b)\* vernichtet die Staatskanzlei die Unterschriftenlisten.
 
 ## (2.4.) D. Rechtsgültigkeit referendumspflichtiger Erlasse
 
 ###### Art. 28\* Beginn
 
-<sup>1</sup> Erlasse, die dem Referendum unterstanden haben[^26], werden am Tage der Annahme durch das Volk oder am Tage nach dem unbenützten Ablauf der Referendumsfrist rechtsgültig.[^27]
+<sup>1</sup> Erlasse, die dem Referendum unterstanden haben[^15], werden am Tage der Annahme durch das Volk oder am Tage nach dem unbenützten Ablauf der Referendumsfrist rechtsgültig.[^16]
 
 <sup>2</sup> Die Erteilung einer zur Rechtsgültigkeit des Erlasses erforderlichen eidgenössischen Genehmigung bleibt vorbehalten. Diese ist von der Regierung einzuholen.
 
@@ -262,7 +283,7 @@ als Gesetz:[^5]
 
 <sup>1</sup> Die Regierung stellt fest, ob der Erlass nach kantonalem und gegebenenfalls auch nach eidgenössischem Recht rechtsgültig geworden ist.
 
-<sup>2</sup> Sie veröffentlicht die Feststellung im kantonalen Amtsblatt.[^28]
+<sup>2</sup> Sie veröffentlicht die Feststellung im kantonalen Amtsblatt.[^17]
 
 ## (2.5.) E. Konsultative Volksabstimmung
 
@@ -305,60 +326,60 @@ als Gesetz:[^5]
 
 <sup>1</sup> Das Initiativkomitee legt der Regierung den Wortlaut des Initiativbegehrens samt allfälliger Begründung und die Mitgliederliste schriftlich vor.
 
-<sup>2</sup> Die Regierung entscheidet innert vier Monaten über die Zulässigkeit des Initiativbegehrens. Sie kann diese von Bedingungen abhängig machen.
+<sup>2</sup> Die Regierung entscheidet innert drei Monaten über die Zulässigkeit des Initiativbegehrens. Sie kann diese von Bedingungen abhängig machen.\*
 
 <sup>3</sup> Das Initiativbegehren ist zulässig, wenn:
 
 - a) es rechtmässig ist;
-- b) die Voraussetzungen nach Art. 34 und 35 dieses Gesetzes erfüllt sind;
+- b)\* die Voraussetzungen nach Art. 34 und 35 dieses Gesetzes erfüllt sind.
 
 ### (3.1.3.) 3. Unterschriftensammlung
 
 ###### Art. 37\* Anmeldung
 
-<sup>1</sup> Das Initiativkomitee meldet das zulässige Initiativbegehren schriftlich beim zuständigen Departement an.
+<sup>1</sup> Das Initiativkomitee meldet das zulässige Initiativbegehren schriftlich bei der Staatskanzlei an.\*
 
 <sup>2</sup> Die Anmeldung erfolgt innert eines Monats seit Rechtskraft des Entscheides über die Zulässigkeit.
 
 ###### Art. 38\* Veröffentlichung
 
-<sup>1</sup> Das zuständige Departement[^29] veröffentlicht unverzüglich den Wortlaut des Initiativbegehrens samt Rückzugsermächtigung im kantonalen Amtsblatt. Es bezeichnet den Tag, an dem die Frist zur Einreichung abläuft.
+<sup>1</sup> Die Staatskanzlei veröffentlicht in der Regel innert 14 Tagen nach der Anmeldung den Wortlaut des Initiativbegehrens samt Rückzugsermächtigung im kantonalen Amtsblatt. Sie bezeichnet den Tag, an dem die Frist zur Einreichung abläuft.\*
 
 <sup>2</sup> Die Veröffentlichung unterbleibt, wenn:
 
 - a) vom zugelassenen Wortlaut abgewichen wird. Vorbehalten bleiben Änderungen aufgrund des Entscheides über die Zulässigkeit;
 - b) die im Entscheid über die Zulässigkeit festgelegten Bedingungen nicht erfüllt sind.
 
-###### Art. 39\* Unterschriftenbogen und -karten
+###### Art. 39\* Unterschriftenlisten\*
 
-<sup>1</sup> Das Initiativbegehren ist auf Bogen oder Karten zu stellen, die folgende Angaben enthalten:
+<sup>1</sup> Das Initiativbegehren ist auf Unterschriftenlisten zu stellen, die folgende Angaben enthalten:\*
 
 - a) den Namen der politischen Gemeinde, in der die Unterzeichner stimmberechtigt sind;
 - b) den Wortlaut des Begehrens;
 - c) Namen und Adressen der Mitglieder des Initiativkomitees;
 - d) den Hinweis, dass das Initiativkomitee ermächtigt ist, das Initiativbegehren vorbehaltlos und gesamthaft mit einfacher Mehrheit seiner Mitglieder, die zum Zeitpunkt des Rückzugs in kantonalen Angelegenheiten stimmberechtigt sind, zurückzuziehen;
-- e) den Hinweis, dass sich strafbar macht, wer das Ergebnis einer Unterschriftensammlung für ein Initiativbegehren fälscht (Art. 282 des Strafgesetzbuches[^30]) oder wer bei der Unterschriftensammlung besticht oder sich bestechen lässt (Art. 281 des Strafgesetzbuches)[^31]
+- e) den Hinweis, dass sich strafbar macht, wer das Ergebnis einer Unterschriftensammlung für ein Initiativbegehren fälscht (Art. 282 des Strafgesetzbuches[^18]) oder wer bei der Unterschriftensammlung besticht oder sich bestechen lässt (Art. 281 des Strafgesetzbuches[^19]);
 - f) eine allfällige Begründung.
 
 ###### Art. 40\* Verfahren
 
 <sup>1</sup> Die Unterschriftensammlung richtet sich nach Art. 21 und 22 dieses Gesetzes.
 
-<sup>2</sup> Das Initiativkomitee sorgt dafür, dass Unterschriftenbogen und -karten vor Einreichung des Initiativbegehrens dem Stimmregisterführer der auf dem Bogen oder der Karte verzeichneten politischen Gemeinde übergeben werden.
+<sup>2</sup> Das Initiativkomitee sorgt dafür, dass die Unterschriftenlisten vor Einreichung des Initiativbegehrens dem Stimmregisterführer der auf der Unterschriftenliste verzeichneten politischen Gemeinde laufend übergeben werden.\*
 
-<sup>3</sup> Der Stimmregisterführer nimmt die Stimmrechtsbescheinigung in sachgemässer Anwendung von Art. 23 und 24 dieses Gesetzes vor. Er verweigert sie, wenn der Bogen oder die Karte das Initiativbegehren abweichend von dem im kantonalen Amtsblatt veröffentlichten Wortlaut wiedergibt oder die Rückzugsermächtigung nicht oder unvollständig enthält.
+<sup>3</sup> Der Stimmregisterführer nimmt die Stimmrechtsbescheinigung in sachgemässer Anwendung von Art. 23 und 24 dieses Gesetzes vor. Er verweigert sie, wenn die Unterschriftenliste das Initiativbegehren abweichend von dem im kantonalen Amtsblatt veröffentlichten Wortlaut wiedergibt oder die Rückzugsermächtigung nicht oder unvollständig enthält.\*
 
 ###### Art. 41\* Einreichung
 
-<sup>1</sup> Das Initiativkomitee reicht das Initiativbegehren innert fünf Monaten seit Veröffentlichung dem zuständigen Departement ein.
+<sup>1</sup> Das Initiativkomitee reicht das Initiativbegehren innert fünf Monaten seit Veröffentlichung der Staatskanzlei ein.\*
 
-<sup>2</sup> Das zuständige Departement vermerkt den Zeitpunkt der Einreichung und die Namen der Personen, welche die Unterschriftenbogen und -karten übergeben. Es bestätigt schriftlich die Einreichung des Initiativbegehrens.
+<sup>2</sup> Die Staatskanzlei vermerkt den Zeitpunkt der Einreichung und die Namen der Personen, welche die Unterschriftenlisten übergeben. Sie bestätigt schriftlich die Einreichung des Initiativbegehrens.\*
 
 ### (3.1.4.) 4. Zustandekommen\*
 
 ###### Art. 42\* Entscheid
 
-<sup>1</sup> Das zuständige Departement[^32] entscheidet innert eines Monats seit Ablauf der Einreichungsfrist über das Zustandekommen des Initiativbegehrens.
+<sup>1</sup> Die Staatskanzlei entscheidet innert eines Monats seit der Einreichung über das Zustandekommen des Initiativbegehrens.\*
 
 <sup>2</sup> Das Initiativbegehren ist zustande gekommen, wenn es mit der erforderlichen Anzahl gültiger Unterschriften fristgerecht eingereicht wurde. Die Bestimmungen von Art. 26 und 27 dieses Gesetzes werden sachgemäss angewendet.
 
@@ -366,22 +387,24 @@ als Gesetz:[^5]
 
 ###### Art. 43\* Überweisung
 
-<sup>1</sup> Die Regierung unterbreitet dem Kantonsrat innert sechs Monaten seit Rechtsgültigkeit des Beschlusses über das Zustandekommen Bericht und Antrag zum Inhalt des Initiativbegehrens.
+<sup>1</sup> Die Regierung unterbreitet dem Kantonsrat innert vier Monaten seit Rechtsgültigkeit des Beschlusses über das Zustandekommen Bericht und Antrag zum Inhalt des Initiativbegehrens.\*
 
 ###### Art. 44\* Stellungnahme zum Begehren
 
-<sup>1</sup> Der Kantonsrat beschliesst, ob er dem Begehren zustimmt, ob er es ablehnt oder ob er auf eine Stellungnahme verzichten will.
+<sup>1</sup> Der Kantonsrat beschliesst innert sechs Monaten nach der Überweisung durch die Regierung, ob er dem Begehren zustimmt, ob er es ablehnt oder ob er auf eine Stellungnahme verzichten will.\*
 
-<sup>2</sup> Beschliesst der Kantonsrat, zu einem Initiativbegehren nicht Stellung zu nehmen, ordnet die Regierung ohne weiteres die Volksabstimmung an.
+<sup>2</sup> Beschliesst der Kantonsrat, zu einem Initiativbegehren nicht Stellung zu nehmen, ordnet die Regierung die Volksabstimmung auf den nächstmöglichen Abstimmungstermin an.\*
 
-<sup>3</sup> Die Regierung ordnet auch dann ohne weiteres die Volksabstimmung an, wenn der Kantonsrat innert elf Monaten nach Rechtsgültigkeit des Beschlusses über das Zustandekommen keinen Beschluss über seine Stellungnahme zum Begehren gefasst hat.
+<sup>3</sup> Die Regierung ordnet auch dann die Volksabstimmung auf den nächstmöglichen Abstimmungstermin an, wenn der Kantonsrat innert sechs Monaten nach der Überweisung durch die Regierung keinen Beschluss über seine Stellungnahme zum Begehren gefasst hat.\*
 
-###### Art. 45\* Löschung von Kontrollzeichen sowie Vernichtung von Unterschriftenbogen und -karten
+<sup>4</sup> Die Regierung kann die Volksabstimmung nach Abs. 2 und 3 dieser Bestimmung im Einzelfall im Einvernehmen mit dem Präsidium des Kantonsrates auf den übernächstmöglichen Abstimmungstermin anordnen.\*
+
+###### Art. 45\* Löschung von Kontrollzeichen sowie Vernichtung von Unterschriftenlisten\*
 
 <sup>1</sup> Innert eines Monats nach Beschluss des Kantonsrates über seine Stellungnahme zum Initiativbegehren:
 
 - a) löscht der Stimmregisterführer Kontrollzeichen, die im Stimmregister angebracht oder auf andere Weise vermerkt wurden;
-- b) vernichtet das zuständige Departement[^33] die Unterschriftenbogen und -karten.
+- b)\* vernichtet die Staatskanzlei die Unterschriftenlisten.
 
 <sup>2</sup> …\*
 
@@ -393,11 +416,13 @@ als Gesetz:[^5]
 
 ###### Art. 48\* Ablehnung a) im allgemeinen
 
-<sup>1</sup> Lehnt der Kantonsrat ein Initiativbegehren ab, so hat er gleichzeitig zu beschliessen, ob er dem Volk einen Gegenvorschlag[^34] unterbreiten will.
+<sup>1</sup> Lehnt der Kantonsrat ein Initiativbegehren ab, hat er gleichzeitig zu beschliessen, ob er dem Volk einen Gegenvorschlag[^20] unterbreiten will.\*
 
-<sup>2</sup> Lehnt der Kantonsrat das Initiativbegehren ohne Gegenvorschlag ab, so hat die Regierung ohne weiteres die Volksabstimmung anzuordnen.
+<sup>2</sup> Lehnt der Kantonsrat das Initiativbegehren ohne Gegenvorschlag ab, hat die Regierung die Volksabstimmung auf den nächstmöglichen Abstimmungstermin anzuordnen.\*
 
-<sup>3</sup> Die Regierung hat auch dann ohne weiteres die Volksabstimmung über das Initiativbegehren anzuordnen, wenn der Kantonsrat innert einem Jahr nach seiner Stellungnahme einen in Aussicht genommenen Gegenvorschlag nicht ausgearbeitet hat. Der Kantonsrat kann diese Frist um höchstens ein Jahr verlängern, wenn es sich als unmöglich erweist, den Gegenvorschlag fristgemäss aufzustellen.
+<sup>3</sup> Die Regierung hat auch dann die Volksabstimmung über das Initiativbegehren auf den nächstmöglichen Abstimmungstermin anzuordnen, wenn der Kantonsrat innert einem Jahr nach seiner Stellungnahme einen in Aussicht genommenen Gegenvorschlag nicht ausgearbeitet hat. Der Kantonsrat kann die Frist von einem Jahr zur Beschlussfassung über den Gegenvorschlag um höchstens ein Jahr verlängern, wenn es sich als unmöglich erweist, den Gegenvorschlag fristgemäss aufzustellen.\*
+
+<sup>4</sup> Die Regierung kann die Volksabstimmung nach Abs. 2 und 3 dieser Bestimmung im Einzelfall im Einvernehmen mit dem Präsidium des Kantonsrates auf den übernächstmöglichen Abstimmungstermin anordnen.\*
 
 ###### Art. 49\* b) Form und Inhalt des Gegenvorschlags
 
@@ -415,7 +440,7 @@ als Gesetz:[^5]
 - b) mit Ja oder Nein die Frage, ob sie den Gegenvorschlag dem geltenden Recht vorziehen;
 - c) durch Ankreuzen die Stichfrage, ob sie das Initiativbegehren oder den Gegenvorschlag vorziehen, wenn beide Vorlagen eine Ja-Mehrheit erhalten.
 
-<sup>2</sup> Das zuständige Departement[^35] weist auf den Stimmzetteln darauf hin, wie gültig gestimmt wird.
+<sup>2</sup> Die Staatskanzlei weist auf den Stimmzetteln darauf hin, wie gültig gestimmt wird.\*
 
 ###### Art. 51\* b) Ermittlung des Abstimmungsresultats
 
@@ -440,6 +465,8 @@ als Gesetz:[^5]
 
 <sup>2</sup> Der Kantonsrat kann diese Frist angemessen verlängern, wenn es sich als unmöglich erweist, die Vorlage innert eines Jahres abschliessend zu behandeln.
 
+<sup>3</sup> Lehnt der Kantonsrat den Erlass in der Schlussabstimmung ab, ordnet die Regierung die Volksabstimmung über den Entwurf, welcher der Schlussabstimmung zugrunde lag, auf den nächstmöglichen Abstimmungstermin an. Sie kann die Volksabstimmung im Einzelfall im Einvernehmen mit dem Präsidium des Kantonsrates auf den übernächstmöglichen Abstimmungstermin anordnen.\*
+
 ###### Art. 53<sup>ter</sup>\* b) Ablehnung
 
 <sup>1</sup> Lehnt der Kantonsrat eine Einheitsinitiative ab, beschliesst er gleichzeitig, ob er dem Volk einen Gegenvorschlag unterbreiten will.
@@ -448,19 +475,21 @@ als Gesetz:[^5]
 
 <sup>1</sup> Der Kantonsrat kann den Gegenvorschlag in Form einer allgemeinen Anregung oder eines ausformulierten Entwurfs beschliessen.
 
-<sup>2</sup> Beschliesst der Kantonsrat innert eines Jahres den Gegenvorschlag nicht, ordnet die Regierung ohne weiteres die Volksabstimmung über die Einheitsinitiative an.
+<sup>2</sup> Beschliesst der Kantonsrat innert eines Jahres den Gegenvorschlag nicht, ordnet die Regierung die Volksabstimmung über die Einheitsinitiative auf den nächstmöglichen Abstimmungstermin an.\*
 
-<sup>3</sup> Der Kantonsrat kann diese Frist um höchstens ein Jahr verlängern, wenn es sich als unmöglich erweist, den Gegenvorschlag fristgemäss zu beschliessen.
+<sup>3</sup> Der Kantonsrat kann die Frist von einem Jahr zur Beschlussfassung über den Gegenvorschlag um höchstens ein Jahr verlängern, wenn es sich als unmöglich erweist, den Gegenvorschlag fristgemäss zu beschliessen. Die Regierung kann die Volksabstimmung im Einzelfall im Einvernehmen mit dem Präsidium des Kantonsrates auf den übernächstmöglichen Abstimmungstermin anordnen.\*
 
 ###### Art. 53<sup>quinquies</sup>\* 2. ohne Gegenvorschlag
 
-<sup>1</sup> Lehnt der Kantonsrat die Einheitsinitiative ohne Gegenvorschlag ab, ordnet die Regierung ohne weiteres die Volksabstimmung an.
+<sup>1</sup> Lehnt der Kantonsrat die Einheitsinitiative ohne Gegenvorschlag ab, ordnet die Regierung die Volksabstimmung auf den nächstmöglichen Abstimmungstermin an. Sie kann die Volksabstimmung im Einzelfall im Einvernehmen mit dem Präsidium des Kantonsrates auf den übernächstmöglichen Abstimmungstermin anordnen.\*
 
 ###### Art. 53<sup>sexies</sup>\* Allgemeine Anregung
 
 <sup>1</sup> Stimmt das Volk einer Einheitsinitiative oder einem Gegenvorschlag in Form der allgemeinen Anregung zu, verabschiedet der Kantonsrat innert eines Jahres nach der Volksabstimmung einen dem Begehren entsprechenden Erlass.
 
 <sup>2</sup> Der Kantonsrat kann diese Frist angemessen verlängern, wenn es sich als unmöglich erweist, die Vorlage innert eines Jahres abschliessend zu behandeln.
+
+<sup>3</sup> Lehnt der Kantonsrat den Erlass in der Schlussabstimmung ab, ordnet die Regierung die Volksabstimmung über den Entwurf, welcher der Schlussabstimmung zugrunde lag, auf den nächstmöglichen Abstimmungstermin an. Sie kann die Volksabstimmung im Einzelfall im Einvernehmen mit dem Präsidium des Kantonsrates auf den übernächstmöglichen Abstimmungstermin anordnen.\*
 
 ###### Art. 53<sup>septies</sup>\* Massgebliche Vorschriften
 
@@ -482,7 +511,7 @@ als Gesetz:[^5]
 
 <sup>2</sup> Ein teilweiser oder bedingter Rückzug oder eine Änderung des Wortlautes des Begehrens ist unzulässig.
 
-<sup>3</sup> Die eingereichten Bogen und Karten werden nicht zurückgegeben.
+<sup>3</sup> Die eingereichten Unterschriftenlisten werden nicht zurückgegeben.\*
 
 ###### Art. 56\* b) Frist
 
@@ -494,7 +523,7 @@ als Gesetz:[^5]
 
 ###### Art. 57\* c) Verfahren
 
-<sup>1</sup> Die Erklärung des Rückzugs eines Initiativbegehrens ist dem zuständigen Departement schriftlich einzureichen. Dieses stellt fest, ob das Initiativbegehren gültig zurückgezogen worden ist.
+<sup>1</sup> Die Erklärung des Rückzugs eines Initiativbegehrens ist der Staatskanzlei schriftlich einzureichen. Diese stellt fest, ob das Initiativbegehren gültig zurückgezogen worden ist.\*
 
 ###### Art. 58\* d) Erlasse des Kantonsrates
 
@@ -517,25 +546,25 @@ als Gesetz:[^5]
 
 ###### Art. 60\* Zuständigkeit des Stimmregisterführers
 
-<sup>1</sup> Der Stimmregisterführer der politischen Gemeinde[^36] ist die zuständige kantonale Amtsstelle für die Stimmrechtsbescheinigungen im Sinn von Art. 62 und 65 des Bundesgesetzes über die politischen Rechte.[^37]
+<sup>1</sup> Der Stimmregisterführer der politischen Gemeinde[^21] ist die zuständige kantonale Amtsstelle für die Stimmrechtsbescheinigungen im Sinn von Art. 62 und 65 des Bundesgesetzes über die politischen Rechte.[^22]
 
-###### Art. 61\* Vorschriften der Regierung[^38]
+###### Art. 61\* Vorschriften der Regierung[^23]
 
 <sup>1</sup> Erfordern neue Bundesvorschriften über Referendum und Initiative in eidgenössischen Angelegenheiten kantonale Ausführungsbestimmungen und treffen dieses Gesetz und andere kantonale Gesetze keine Regelung, so erlässt die Regierung die nötigen Vorschriften, wenn die gesetzlichen Bestimmungen nicht rechtzeitig ergänzt werden können.
 
-<sup>2</sup> Die Regierung hat in diesem Fall dem Kantonsrat beförderlich Antrag auf Revision dieses Gesetzes zu stellen.[^39]
+<sup>2</sup> Die Regierung hat in diesem Fall dem Kantonsrat beförderlich Antrag auf Revision dieses Gesetzes zu stellen.[^24]
 
 # (5.) FÜNFTER TEIL: SCHLUSSBESTIMMUNGEN
 
-###### Art. 62 [^40]
+###### Art. 62 [^25]
 
 ###### Art. 63 Aufhebung bisherigen Rechtes
 
 <sup>1</sup> Es werden aufgehoben:
 
-- a) das Gesetz betreffend das Verfahren bei Ausübung des kantonalen Referendums und der Initiative vom 9. Januar 1893[^41];
-- b) [^42]
-- c) [^43]
+- a) das Gesetz betreffend das Verfahren bei Ausübung des kantonalen Referendums und der Initiative vom 9. Januar 1893[^26];
+- b) [^27]
+- c) [^28]
 
 ###### Art. 64 Vollzugsbeginn
 
@@ -549,11 +578,25 @@ nGS 5, 247
 |---|---|---|---|---|
 | Erlass | Grunderlass | 5, 247 | 27.11.1967 | 01.01.1968 |
 | Art. 1 | geändert | 18-61 | 16.06.1983 | *keine Angabe* |
+| Art. 1, Abs. 2 | aufgehoben | 2023-009 | 15.11.2022 | 01.06.2023 |
 | Art. 1, Abs. 3 | geändert | 2018-062 | 14.08.2018 | 01.01.2019 |
+| Art. 1, Abs. 3 | aufgehoben | 2023-009 | 15.11.2022 | 01.06.2023 |
 | Art. 1<sup>bis</sup> | geändert | 41-44 | 30.05.2006 | *keine Angabe* |
+| Art. 1<sup>bis</sup>, Abs. 1 | geändert | 2023-008 | 15.11.2022 | 01.06.2023 |
+| Art. 1<sup>bis</sup>, Abs. 2, a<sup>bis</sup>) | eingefügt | 2023-008 | 15.11.2022 | 01.06.2023 |
+| Art. 1<sup>bis</sup>, Abs. 2, b) | geändert | 2023-008 | 15.11.2022 | 01.06.2023 |
+| Art. 1<sup>bis</sup>, Abs. 2, c) | geändert | 2023-008 | 15.11.2022 | 01.06.2023 |
+| Art. 1<sup>bis</sup>, Abs. 2, c), 1. | aufgehoben | 2023-008 | 15.11.2022 | 01.06.2023 |
+| Art. 1<sup>bis</sup>, Abs. 2, c), 2. | aufgehoben | 2023-008 | 15.11.2022 | 01.06.2023 |
+| Art. 1<sup>bis</sup>, Abs. 2, d) | eingefügt | 2023-008 | 15.11.2022 | 01.06.2023 |
+| Art. 1<sup>bis</sup>, Abs. 3 | geändert | 2023-008 | 15.11.2022 | 01.06.2023 |
+| Art. 1<sup>bis</sup>, Abs. 4 | eingefügt | 2023-008 | 15.11.2022 | 01.06.2023 |
 | Art. 1<sup>ter</sup> | geändert | 41-44 | 30.05.2006 | *keine Angabe* |
+| Art. 1<sup>ter</sup>, Abs. 2 | geändert | 2023-009 | 15.11.2022 | 01.06.2023 |
+| Art. 1<sup>ter</sup>, Abs. 3 | geändert | 2023-008 | 15.11.2022 | 01.06.2023 |
 | Art. 2 | geändert | 26-39 | 20.12.1990 | *keine Angabe* |
 | Art. 2, Abs. 1 | geändert | 2014-057 | 05.08.2014 | 01.01.2015 |
+| Art. 3<sup>bis</sup> | eingefügt | 2023-009 | 15.11.2022 | 01.06.2023 |
 | Art. 4 | geändert | 41-44 | 30.05.2006 | *keine Angabe* |
 | Art. 5 | geändert | 41-44 | 30.05.2006 | *keine Angabe* |
 | Art. 6 | geändert | 18-61 | 16.06.1983 | *keine Angabe* |
@@ -572,25 +615,49 @@ nGS 5, 247
 | Art. 10 | aufgehoben | 41-44 | 30.05.2006 | *keine Angabe* |
 | Art. 11 | aufgehoben | 41-44 | 30.05.2006 | *keine Angabe* |
 | Art. 12 | geändert | 41-44 | 30.05.2006 | *keine Angabe* |
+| Art. 12, Abs. 1 | geändert | 2023-009 | 15.11.2022 | 01.06.2023 |
+| Art. 12, Abs. 2 | aufgehoben | 2023-009 | 15.11.2022 | 01.06.2023 |
+| Art. 12<sup>bis</sup> | eingefügt | 2023-009 | 15.11.2022 | 01.06.2023 |
 | Art. 13 | geändert | 41-44 | 30.05.2006 | *keine Angabe* |
 | Gliederungstitel 2.3.1. | geändert | 41-44 | 30.05.2006 | *keine Angabe* |
 | Art. 14 | geändert | 41-44 | 30.05.2006 | *keine Angabe* |
 | Art. 15 | geändert | 41-44 | 30.05.2006 | *keine Angabe* |
 | Art. 17 | geändert | 32-3 | 11.04.1996 | *keine Angabe* |
 | Art. 17 | geändert | 41-44 | 30.05.2006 | *keine Angabe* |
+| Art. 17, Abs. 1 | geändert | 2023-009 | 15.11.2022 | 01.06.2023 |
 | Art. 18 | geändert | 41-44 | 30.05.2006 | *keine Angabe* |
 | Art. 20 | geändert | 32-3 | 11.04.1996 | *keine Angabe* |
 | Art. 20 | geändert | 34-42 | 01.04.1999 | *keine Angabe* |
 | Art. 20 | geändert | 41-44 | 30.05.2006 | *keine Angabe* |
+| Art. 20 | Artikeltitel geändert | 2023-009 | 15.11.2022 | 01.06.2023 |
+| Art. 20, Abs. 1 | geändert | 2023-009 | 15.11.2022 | 01.06.2023 |
 | Art. 21 | geändert | 34–42 | 01.04.1999 | *keine Angabe* |
 | Art. 21 | geändert | 47–139 | 07.08.2012 | 01.01.2013 |
+| Art. 21, Abs. 1 | geändert | 2023-009 | 15.11.2022 | 01.06.2023 |
+| Art. 21, Abs. 2 | geändert | 2023-009 | 15.11.2022 | 01.06.2023 |
+| Art. 22, Abs. 1 | geändert | 2023-009 | 15.11.2022 | 01.06.2023 |
+| Art. 22, Abs. 3 | geändert | 2023-009 | 15.11.2022 | 01.06.2023 |
 | Art. 23 | geändert | 18-61 | 16.06.1983 | *keine Angabe* |
 | Art. 23 | geändert | 32-3 | 11.04.1996 | *keine Angabe* |
+| Art. 23, Abs. 1 | geändert | 2023-009 | 15.11.2022 | 01.06.2023 |
+| Art. 23, Abs. 2 | geändert | 2023-009 | 15.11.2022 | 01.06.2023 |
 | Art. 24 | geändert | 18-61 | 16.06.1983 | *keine Angabe* |
+| Art. 24, Abs. 1 | geändert | 2023-009 | 15.11.2022 | 01.06.2023 |
+| Art. 24, Abs. 2 | geändert | 2023-009 | 15.11.2022 | 01.06.2023 |
 | Art. 25 | geändert | 14-9 | 11.01.1979 | *keine Angabe* |
+| Art. 25, Abs. 1 | geändert | 2023-009 | 15.11.2022 | 01.06.2023 |
+| Art. 25, Abs. 2 | geändert | 2023-009 | 15.11.2022 | 01.06.2023 |
+| Art. 25, Abs. 3 | eingefügt | 2023-009 | 15.11.2022 | 01.06.2023 |
 | Art. 26 | geändert | 18-61 | 16.06.1983 | *keine Angabe* |
+| Art. 26, Abs. 1 | geändert | 2023-009 | 15.11.2022 | 01.06.2023 |
+| Art. 26, Abs. 1<sup>bis</sup> | eingefügt | 2023-009 | 15.11.2022 | 01.06.2023 |
 | Art. 27 | geändert | 41-44 | 30.05.2006 | *keine Angabe* |
+| Art. 27, Abs. 1 | geändert | 2023-009 | 15.11.2022 | 01.06.2023 |
+| Art. 27, Abs. 2, b) | geändert | 2023-009 | 15.11.2022 | 01.06.2023 |
+| Art. 27, Abs. 3 | geändert | 2023-009 | 15.11.2022 | 01.06.2023 |
 | Art. 27<sup>bis</sup> | eingefügt | 32-3 | 11.04.1996 | *keine Angabe* |
+| Art. 27<sup>bis</sup> | Artikeltitel geändert | 2023-009 | 15.11.2022 | 01.06.2023 |
+| Art. 27<sup>bis</sup>, Abs. 1, b) | geändert | 2023-009 | 15.11.2022 | 01.06.2023 |
 | Art. 28 | geändert | 32-3 | 11.04.1996 | *keine Angabe* |
 | Art. 29 | geändert | 32-3 | 11.04.1996 | *keine Angabe* |
 | Art. 30 | aufgehoben | 41-44 | 30.05.2006 | *keine Angabe* |
@@ -600,42 +667,72 @@ nGS 5, 247
 | Art. 34 | geändert | 41-44 | 30.05.2006 | *keine Angabe* |
 | Art. 35 | geändert | 32-3 | 11.04.1996 | *keine Angabe* |
 | Art. 36 | geändert | 41-44 | 30.05.2006 | *keine Angabe* |
+| Art. 36, Abs. 2 | geändert | 2023-009 | 15.11.2022 | 01.06.2023 |
+| Art. 36, Abs. 3, b) | geändert | 2023-009 | 15.11.2022 | 01.06.2023 |
 | Art. 37 | geändert | 41-44 | 30.05.2006 | *keine Angabe* |
+| Art. 37, Abs. 1 | geändert | 2023-009 | 15.11.2022 | 01.06.2023 |
 | Art. 38 | geändert | 32-3 | 11.04.1996 | *keine Angabe* |
+| Art. 38, Abs. 1 | geändert | 2023-009 | 15.11.2022 | 01.06.2023 |
 | Art. 39 | geändert | 32-3 | 11.04.1996 | *keine Angabe* |
 | Art. 39 | geändert | 34-42 | 01.04.1999 | *keine Angabe* |
+| Art. 39 | Artikeltitel geändert | 2023-009 | 15.11.2022 | 01.06.2023 |
+| Art. 39, Abs. 1 | geändert | 2023-009 | 15.11.2022 | 01.06.2023 |
 | Art. 40 | geändert | 32-3 | 11.04.1996 | *keine Angabe* |
+| Art. 40, Abs. 2 | geändert | 2023-009 | 15.11.2022 | 01.06.2023 |
+| Art. 40, Abs. 3 | geändert | 2023-009 | 15.11.2022 | 01.06.2023 |
 | Art. 41 | geändert | 41-44 | 30.05.2006 | *keine Angabe* |
+| Art. 41, Abs. 1 | geändert | 2023-009 | 15.11.2022 | 01.06.2023 |
+| Art. 41, Abs. 2 | geändert | 2023-009 | 15.11.2022 | 01.06.2023 |
 | Gliederungstitel 3.1.4. | aufgehoben | 32-3 | 11.04.1996 | *keine Angabe* |
 | Art. 42 | geändert | 32-3 | 11.04.1996 | *keine Angabe* |
+| Art. 42, Abs. 1 | geändert | 2023-009 | 15.11.2022 | 01.06.2023 |
 | Gliederungstitel 3.1.5. | eingefügt | 32-3 | 11.04.1996 | *keine Angabe* |
 | Gliederungstitel 3.1.5. | geändert | 41-44 | 30.05.2006 | *keine Angabe* |
 | Art. 43 | geändert | 41-44 | 30.05.2006 | *keine Angabe* |
+| Art. 43, Abs. 1 | geändert | 2023-009 | 15.11.2022 | 01.06.2023 |
 | Art. 44 | geändert | 41-44 | 30.05.2006 | *keine Angabe* |
+| Art. 44, Abs. 1 | geändert | 2023-009 | 15.11.2022 | 01.06.2023 |
+| Art. 44, Abs. 2 | geändert | 2023-009 | 15.11.2022 | 01.06.2023 |
+| Art. 44, Abs. 3 | geändert | 2023-009 | 15.11.2022 | 01.06.2023 |
+| Art. 44, Abs. 4 | eingefügt | 2023-009 | 15.11.2022 | 01.06.2023 |
 | Art. 45 | geändert | 41-44 | 30.05.2006 | *keine Angabe* |
+| Art. 45 | Artikeltitel geändert | 2023-009 | 15.11.2022 | 01.06.2023 |
+| Art. 45, Abs. 1, b) | geändert | 2023-009 | 15.11.2022 | 01.06.2023 |
 | Art. 45, Abs. 2 | aufgehoben | 32-3 | 11.04.1996 | *keine Angabe* |
 | Art. 46 | aufgehoben | 41-44 | 30.05.2006 | *keine Angabe* |
 | Art. 47 | geändert | 41-44 | 30.05.2006 | *keine Angabe* |
 | Art. 48 | geändert | 32-3 | 11.04.1996 | *keine Angabe* |
 | Art. 48 | geändert | 41-44 | 30.05.2006 | *keine Angabe* |
+| Art. 48, Abs. 1 | geändert | 2023-009 | 15.11.2022 | 01.06.2023 |
+| Art. 48, Abs. 2 | geändert | 2023-009 | 15.11.2022 | 01.06.2023 |
+| Art. 48, Abs. 3 | geändert | 2023-009 | 15.11.2022 | 01.06.2023 |
+| Art. 48, Abs. 4 | eingefügt | 2023-009 | 15.11.2022 | 01.06.2023 |
 | Art. 49 | geändert | 41-44 | 30.05.2006 | *keine Angabe* |
 | Art. 50 | geändert | 41-44 | 30.05.2006 | *keine Angabe* |
+| Art. 50, Abs. 2 | geändert | 2023-009 | 15.11.2022 | 01.06.2023 |
 | Art. 51 | geändert | 32-3 | 11.04.1996 | *keine Angabe* |
 | Art. 52 | aufgehoben | 11-22 | 21.05.1976 | *keine Angabe* |
 | Art. 53 | aufgehoben | 41-44 | 30.05.2006 | *keine Angabe* |
 | Gliederungstitel 3.1.<sup>bis</sup> | eingefügt | 41-44 | 30.05.2006 | *keine Angabe* |
 | Art. 53<sup>bis</sup> | eingefügt | 41-44 | 30.05.2006 | *keine Angabe* |
+| Art. 53<sup>bis</sup>, Abs. 3 | eingefügt | 2023-009 | 15.11.2022 | 01.06.2023 |
 | Art. 53<sup>ter</sup> | eingefügt | 41-44 | 30.05.2006 | *keine Angabe* |
 | Art. 53<sup>quater</sup> | eingefügt | 41-44 | 30.05.2006 | *keine Angabe* |
+| Art. 53<sup>quater</sup>, Abs. 2 | geändert | 2023-009 | 15.11.2022 | 01.06.2023 |
+| Art. 53<sup>quater</sup>, Abs. 3 | geändert | 2023-009 | 15.11.2022 | 01.06.2023 |
 | Art. 53<sup>quinquies</sup> | eingefügt | 41-44 | 30.05.2006 | *keine Angabe* |
+| Art. 53<sup>quinquies</sup>, Abs. 1 | geändert | 2023-009 | 15.11.2022 | 01.06.2023 |
 | Art. 53<sup>sexies</sup> | eingefügt | 41-44 | 30.05.2006 | *keine Angabe* |
+| Art. 53<sup>sexies</sup>, Abs. 3 | eingefügt | 2023-009 | 15.11.2022 | 01.06.2023 |
 | Art. 53<sup>septies</sup> | eingefügt | 41-44 | 30.05.2006 | *keine Angabe* |
 | Gliederungstitel 3.1.<sup>ter</sup> | eingefügt | 41-44 | 30.05.2006 | *keine Angabe* |
 | Art. 54 | geändert | 32-3 | 11.04.1996 | *keine Angabe* |
 | Art. 54 | geändert | 41-44 | 30.05.2006 | *keine Angabe* |
 | Art. 55 | geändert | 41-44 | 30.05.2006 | *keine Angabe* |
+| Art. 55, Abs. 3 | geändert | 2023-009 | 15.11.2022 | 01.06.2023 |
 | Art. 56 | geändert | 41-44 | 30.05.2006 | *keine Angabe* |
 | Art. 57 | geändert | 41-44 | 30.05.2006 | *keine Angabe* |
+| Art. 57, Abs. 1 | geändert | 2023-009 | 15.11.2022 | 01.06.2023 |
 | Art. 58 | geändert | 41-44 | 30.05.2006 | *keine Angabe* |
 | Art. 59 | geändert | 41-44 | 30.05.2006 | *keine Angabe* |
 | Art. 60 | geändert | 14-9 | 11.01.1979 | *keine Angabe* |
@@ -740,6 +837,74 @@ nGS 5, 247
 | 17.11.2015 | 01.01.2016 | Art. 7<sup>bis</sup>, Abs. 1, b) | geändert | 2016-015 |
 | 17.11.2015 | 01.01.2016 | Art. 7<sup>bis</sup>, Abs. 1, c) | aufgehoben | 2016-015 |
 | 14.08.2018 | 01.01.2019 | Art. 1, Abs. 3 | geändert | 2018-062 |
+| 15.11.2022 | 01.06.2023 | Art. 1, Abs. 2 | aufgehoben | 2023-009 |
+| 15.11.2022 | 01.06.2023 | Art. 1, Abs. 3 | aufgehoben | 2023-009 |
+| 15.11.2022 | 01.06.2023 | Art. 1<sup>bis</sup>, Abs. 1 | geändert | 2023-008 |
+| 15.11.2022 | 01.06.2023 | Art. 1<sup>bis</sup>, Abs. 2, a<sup>bis</sup>) | eingefügt | 2023-008 |
+| 15.11.2022 | 01.06.2023 | Art. 1<sup>bis</sup>, Abs. 2, b) | geändert | 2023-008 |
+| 15.11.2022 | 01.06.2023 | Art. 1<sup>bis</sup>, Abs. 2, c) | geändert | 2023-008 |
+| 15.11.2022 | 01.06.2023 | Art. 1<sup>bis</sup>, Abs. 2, c), 1. | aufgehoben | 2023-008 |
+| 15.11.2022 | 01.06.2023 | Art. 1<sup>bis</sup>, Abs. 2, c), 2. | aufgehoben | 2023-008 |
+| 15.11.2022 | 01.06.2023 | Art. 1<sup>bis</sup>, Abs. 2, d) | eingefügt | 2023-008 |
+| 15.11.2022 | 01.06.2023 | Art. 1<sup>bis</sup>, Abs. 3 | geändert | 2023-008 |
+| 15.11.2022 | 01.06.2023 | Art. 1<sup>bis</sup>, Abs. 4 | eingefügt | 2023-008 |
+| 15.11.2022 | 01.06.2023 | Art. 1<sup>ter</sup>, Abs. 2 | geändert | 2023-009 |
+| 15.11.2022 | 01.06.2023 | Art. 1<sup>ter</sup>, Abs. 3 | geändert | 2023-008 |
+| 15.11.2022 | 01.06.2023 | Art. 3<sup>bis</sup> | eingefügt | 2023-009 |
+| 15.11.2022 | 01.06.2023 | Art. 12, Abs. 1 | geändert | 2023-009 |
+| 15.11.2022 | 01.06.2023 | Art. 12, Abs. 2 | aufgehoben | 2023-009 |
+| 15.11.2022 | 01.06.2023 | Art. 12<sup>bis</sup> | eingefügt | 2023-009 |
+| 15.11.2022 | 01.06.2023 | Art. 17, Abs. 1 | geändert | 2023-009 |
+| 15.11.2022 | 01.06.2023 | Art. 20 | Artikeltitel geändert | 2023-009 |
+| 15.11.2022 | 01.06.2023 | Art. 20, Abs. 1 | geändert | 2023-009 |
+| 15.11.2022 | 01.06.2023 | Art. 21, Abs. 1 | geändert | 2023-009 |
+| 15.11.2022 | 01.06.2023 | Art. 21, Abs. 2 | geändert | 2023-009 |
+| 15.11.2022 | 01.06.2023 | Art. 22, Abs. 1 | geändert | 2023-009 |
+| 15.11.2022 | 01.06.2023 | Art. 22, Abs. 3 | geändert | 2023-009 |
+| 15.11.2022 | 01.06.2023 | Art. 23, Abs. 1 | geändert | 2023-009 |
+| 15.11.2022 | 01.06.2023 | Art. 23, Abs. 2 | geändert | 2023-009 |
+| 15.11.2022 | 01.06.2023 | Art. 24, Abs. 1 | geändert | 2023-009 |
+| 15.11.2022 | 01.06.2023 | Art. 24, Abs. 2 | geändert | 2023-009 |
+| 15.11.2022 | 01.06.2023 | Art. 25, Abs. 1 | geändert | 2023-009 |
+| 15.11.2022 | 01.06.2023 | Art. 25, Abs. 2 | geändert | 2023-009 |
+| 15.11.2022 | 01.06.2023 | Art. 25, Abs. 3 | eingefügt | 2023-009 |
+| 15.11.2022 | 01.06.2023 | Art. 26, Abs. 1 | geändert | 2023-009 |
+| 15.11.2022 | 01.06.2023 | Art. 26, Abs. 1<sup>bis</sup> | eingefügt | 2023-009 |
+| 15.11.2022 | 01.06.2023 | Art. 27, Abs. 1 | geändert | 2023-009 |
+| 15.11.2022 | 01.06.2023 | Art. 27, Abs. 2, b) | geändert | 2023-009 |
+| 15.11.2022 | 01.06.2023 | Art. 27, Abs. 3 | geändert | 2023-009 |
+| 15.11.2022 | 01.06.2023 | Art. 27<sup>bis</sup> | Artikeltitel geändert | 2023-009 |
+| 15.11.2022 | 01.06.2023 | Art. 27<sup>bis</sup>, Abs. 1, b) | geändert | 2023-009 |
+| 15.11.2022 | 01.06.2023 | Art. 36, Abs. 2 | geändert | 2023-009 |
+| 15.11.2022 | 01.06.2023 | Art. 36, Abs. 3, b) | geändert | 2023-009 |
+| 15.11.2022 | 01.06.2023 | Art. 37, Abs. 1 | geändert | 2023-009 |
+| 15.11.2022 | 01.06.2023 | Art. 38, Abs. 1 | geändert | 2023-009 |
+| 15.11.2022 | 01.06.2023 | Art. 39 | Artikeltitel geändert | 2023-009 |
+| 15.11.2022 | 01.06.2023 | Art. 39, Abs. 1 | geändert | 2023-009 |
+| 15.11.2022 | 01.06.2023 | Art. 40, Abs. 2 | geändert | 2023-009 |
+| 15.11.2022 | 01.06.2023 | Art. 40, Abs. 3 | geändert | 2023-009 |
+| 15.11.2022 | 01.06.2023 | Art. 41, Abs. 1 | geändert | 2023-009 |
+| 15.11.2022 | 01.06.2023 | Art. 41, Abs. 2 | geändert | 2023-009 |
+| 15.11.2022 | 01.06.2023 | Art. 42, Abs. 1 | geändert | 2023-009 |
+| 15.11.2022 | 01.06.2023 | Art. 43, Abs. 1 | geändert | 2023-009 |
+| 15.11.2022 | 01.06.2023 | Art. 44, Abs. 1 | geändert | 2023-009 |
+| 15.11.2022 | 01.06.2023 | Art. 44, Abs. 2 | geändert | 2023-009 |
+| 15.11.2022 | 01.06.2023 | Art. 44, Abs. 3 | geändert | 2023-009 |
+| 15.11.2022 | 01.06.2023 | Art. 44, Abs. 4 | eingefügt | 2023-009 |
+| 15.11.2022 | 01.06.2023 | Art. 45 | Artikeltitel geändert | 2023-009 |
+| 15.11.2022 | 01.06.2023 | Art. 45, Abs. 1, b) | geändert | 2023-009 |
+| 15.11.2022 | 01.06.2023 | Art. 48, Abs. 1 | geändert | 2023-009 |
+| 15.11.2022 | 01.06.2023 | Art. 48, Abs. 2 | geändert | 2023-009 |
+| 15.11.2022 | 01.06.2023 | Art. 48, Abs. 3 | geändert | 2023-009 |
+| 15.11.2022 | 01.06.2023 | Art. 48, Abs. 4 | eingefügt | 2023-009 |
+| 15.11.2022 | 01.06.2023 | Art. 50, Abs. 2 | geändert | 2023-009 |
+| 15.11.2022 | 01.06.2023 | Art. 53<sup>bis</sup>, Abs. 3 | eingefügt | 2023-009 |
+| 15.11.2022 | 01.06.2023 | Art. 53<sup>quater</sup>, Abs. 2 | geändert | 2023-009 |
+| 15.11.2022 | 01.06.2023 | Art. 53<sup>quater</sup>, Abs. 3 | geändert | 2023-009 |
+| 15.11.2022 | 01.06.2023 | Art. 53<sup>quinquies</sup>, Abs. 1 | geändert | 2023-009 |
+| 15.11.2022 | 01.06.2023 | Art. 53<sup>sexies</sup>, Abs. 3 | eingefügt | 2023-009 |
+| 15.11.2022 | 01.06.2023 | Art. 55, Abs. 3 | geändert | 2023-009 |
+| 15.11.2022 | 01.06.2023 | Art. 57, Abs. 1 | geändert | 2023-009 |
 
 [^1]: ABl 1966, 157.
 [^2]: sGS 111.1.
@@ -747,40 +912,25 @@ nGS 5, 247
 [^4]: Art. 83 des BG über die politischen Rechte vom 17. Dezember 1976, SR 161.1; eidgV über die politischen Rechte vom 24. Mai 1978, SR 161.11.
 [^5]: Abgekürzt RIG. nGS 5, 247; nGS 10–49; nGS 19–1; nGS 27–35; nGS 34–41. Vom Grossen Rat erlassen am 25. Oktober 1967; nach unbenützter Referendumsfrist rechtsgültig geworden am 27. November 1967; in Vollzug ab 1. Januar 1968.
 [^6]: Art. 83 BG über die politischen Rechte vom 17. Dezember 1976, SR 161.1; eidgV über die politischen Rechte vom 24. Mai 1978, SR 161.11.
-[^7]: Art. 36 ff., 90, 109 ff. und 121 ff. GG, sGS 151.2.
-[^8]: Art. 12 ff. VKK, sGS 173.5; Art. 42 ff. VERK, sGS 175.1.
-[^9]: Art. 3 ff. GRR, sGS 131.11.
-[^10]: Art. 12 ff. GRR, sGS 131.11.
-[^11]: SR 272.
-[^12]: GRB betreffend teilweise Änderung der Kantonsverfassung zwecks Ermöglichung des Finanzreferendums (Nachtrag), sGS 111.12.
-[^13]: sGS 111.1.
-[^14]: sGS 111.1.
-[^15]: Art. 47 Abs. 1 KV, sGS 111.1.
-[^16]: Art. 47 Abs. 1 KV, sGS 111.1.
-[^17]: Art. 39 KV, sGS 111.1.
+[^7]: SR 272.
+[^8]: GRB betreffend teilweise Änderung der Kantonsverfassung zwecks Ermöglichung des Finanzreferendums (Nachtrag), sGS 111.12.
+[^9]: sGS 111.1.
+[^10]: Art. 47 Abs. 1 KV, sGS 111.1.
+[^11]: Art. 47 Abs. 1 KV, sGS 111.1.
+[^12]: Art. 39 KV, sGS 111.1.
+[^13]: Schweizerisches Strafgesetzbuch vom 21. Dezember 1937, SR 311.0.
+[^14]: Schweizerisches Strafgesetzbuch vom 21. Dezember 1937, SR 311.0.
+[^15]: Art. 47 und 117 KV, sGS 111.1; Art. 4 bis 8 dieses G.
+[^16]: Zum Vollzugsbeginn Art. 6 Ziff. 1 GGA, sGS 0.1.
+[^17]: Art. 7 GGA, sGS 0.1.
 [^18]: Schweizerisches Strafgesetzbuch vom 21. Dezember 1937, SR 311.0.
 [^19]: Schweizerisches Strafgesetzbuch vom 21. Dezember 1937, SR 311.0.
-[^20]: Art. 5 UAG, sGS 125.3; Art. 118 GG, sGS 151.2.
-[^21]: Departement für Inneres und Militär; Art. 22 lit. a GeschR, sGS 141.3.
-[^22]: Art. 47 Abs. 1 KV, sGS 111.1; Art. 18 dieses G.
-[^23]: Departement für Inneres und Militär; Art. 22 lit. a GeschR, sGS 141.3.
-[^24]: Departement für Inneres und Militär; Art. 22 lit. a GeschR, sGS 141.3.
-[^25]: Departement für Inneres und Militär; Art. 22 lit. a GeschR, sGS 141.3.
-[^26]: Art. 47 und 117 KV, sGS 111.1; Art. 4 bis 8 dieses G.
-[^27]: Zum Vollzugsbeginn Art. 6 Ziff. 1 GGA, sGS 0.1.
-[^28]: Art. 7 GGA, sGS 0.1.
-[^29]: Departement für Inneres und Militär; Art. 22 lit. a GeschR, sGS 141.3.
-[^30]: Schweizerisches Strafgesetzbuch vom 21. Dezember 1937, SR 311.0.
-[^31]: Schweizerisches Strafgesetzbuch vom 21. Dezember 1937, SR 311.0.
-[^32]: Departement für Inneres und Militär; Art. 22 lit. a GeschR, sGS 141.3.
-[^33]: Departement für Inneres und Militär; Art. 22 lit. a GeschR, sGS 141.3.
-[^34]: Art. 46KV, sGS 111.1.
-[^35]: Departement für Inneres und Militär; Art. 22 lit. a GeschR, sGS 141.3.
-[^36]: Art. 5 UAG, sGS 125.3; Art. 118 GG, sGS 151.2.
-[^37]: BG über die politischen Rechte vom 17. Dezember 1976, SR 161.1.
-[^38]: BG über die politischen Rechte vom 17. Dezember 1976, SR 161.1.
-[^39]: Art. 62 KV, sGS 111.1.
-[^40]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^41]: bGS 1, 61.
-[^42]: Überholt durch Art. 68 UAG, sGS 125.3.
-[^43]: Überholt durch Art. 139 Bst. a VSG, sGS 213.1.
+[^20]: Art. 46 KV, sGS 111.1.
+[^21]: Art. 5 UAG, sGS 125.3; Art. 118 GG, sGS 151.2.
+[^22]: BG über die politischen Rechte vom 17. Dezember 1976, SR 161.1.
+[^23]: BG über die politischen Rechte vom 17. Dezember 1976, SR 161.1.
+[^24]: Art. 62 KV, sGS 111.1.
+[^25]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^26]: bGS 1, 61.
+[^27]: Überholt durch Art. 68 UAG, sGS 125.3.
+[^28]: Überholt durch Art. 139 Bst. a VSG, sGS 213.1.
