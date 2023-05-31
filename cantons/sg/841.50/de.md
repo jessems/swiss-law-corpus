@@ -1,0 +1,46 @@
+---
+jurisdiction: "SG"
+number: "841.50"
+title: "Regierungsbeschluss über den Beitritt zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen aus dem Jahr 2019"
+lang: "de"
+version: "2023-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/841.50/versions/3496/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/34283"
+format: "lexwork"
+---
+
+841.50
+
+Regierungsbeschluss<br>über den Beitritt zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen aus dem Jahr 2019
+
+vom 08.03.2022 (Stand 01.06.2023)
+
+Die Regierung des Kantons St.Gallen
+
+erlässt
+
+gestützt auf Art. 74 Abs. 2 Bst. a der Kantonsverfassung vom 10. Juni 2001[^1]
+
+als Beschluss:[^2]
+
+###### Ziff. 1
+
+<sup>1</sup> Der Kanton St.Gallen tritt der Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen aus dem Jahr 2019 vom 15. November 2019[^3] bei.
+
+nGS 2023-028
+
+# \* Änderungstabelle - Nach Bestimmung
+
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 2023-028 | 08.03.2022 | 01.06.2023 |
+
+# \* Änderungstabelle - Nach Erlassdatum
+
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 08.03.2022 | 01.06.2023 | Erlass | Grunderlass | 2023-028 |
+
+[^1]: sGS 111.1; abgekürzt KV.
+[^2]: In Vollzug ab 1. Juni 2023.
+[^3]: sGS 841.51.
