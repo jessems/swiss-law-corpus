@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/308"
 title: "Loi fédérale du 17 juin 2016 sur l'approvisionnement économique du pays (Loi sur l'approvisionnement du pays, LAP)"
 short: "LAP"
 lang: "fr"
-version: "2023-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/308/20230501/fr/xml/fedlex-data-admin-ch-eli-cc-2017-308-20230501-fr-xml-4.xml"
+version: "2023-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/308/20230601/fr/xml/fedlex-data-admin-ch-eli-cc-2017-308-20230601-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur l’approvisionnement économique du pays
 
 (Loi sur l’approvisionnement du pays, LAP)
 
-du 17 juin 2016 (État le 1<sup>er</sup> mai 2023)
+du 17 juin 2016 (État le 1<sup>er</sup> juin 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -632,14 +632,14 @@ Annexe 1
 Le Conseil fédéral peut suspendre les dispositions suivantes:
 
 - 1. l’art. 2, al. 2, de la loi du 19 décembre 1958 sur la circulation routière[^16];
-- 2.[^17] les art. 2, 8, al. 2, et 22 de la loi du 22 juin 1979 sur l’aménagement du territoire[^18];
-- 3.[^19] l’art. 10*a* de la loi du 7 octobre 1983 sur la protection de l’environnement[^20];
-- 3<sup>bis</sup>.[^21] ...
-- 4.[^22] l’art. 16, al. 1, de la loi du 24 juin 1902 sur les installations électriques[^23];
-- 5.[^24] les art. 7 et 8 de la loi du 13 mars 1964 sur le travail[^25];
-- 6.[^26] l’art. 2, al. 1, de la loi du 4 octobre 1963 sur les installations de transport par conduites[^27].
-- 7.[^28] …
-- 8.[^29] …
+- 2.[^17] …
+- 3.[^18] …
+- 3<sup>bis</sup>.[^19] …
+- 4.[^20] …
+- 5.[^21] …
+- 6.[^22] …
+- 7.[^23] …
+- 8.[^24] …
 
 Annexe 2
 
@@ -649,13 +649,13 @@ Annexe 2
 
 I
 
-La loi du 8 octobre 1982 sur l’approvisionnement du pays[^30] est abrogée.
+La loi du 8 octobre 1982 sur l’approvisionnement du pays[^25] est abrogée.
 
 II
 
 Les actes ci-après sont modifiés comme suit:
 
-...[^31]
+…[^26]
 
 [^1]: RS 101
 [^2]: FF 2014 6859
@@ -674,17 +674,12 @@ Les actes ci-après sont modifiés comme suit:
 [^15]: ACF du 10 mai 2017
 [^16]: RS 741.01
 [^17]: Introduit par le ch. I de l’O du 23 sept. 2022, en vigueur du 24 sept. 2022 au 31 mai 2023 (RO 2022 528).
-[^18]: RS 700
-[^19]: Introduit par le ch. I de l’O du 23 sept. 2022, en vigueur du 24 sept. 2022 au 31 mai 2023 (RO 2022 528).
-[^20]: RS 814.01
-[^21]: Introduit par le ch. I de l’O du 30 sept. 2022, en vigueur du 1er oct. 2022 au 30 avr. 2023 (RO 2022 545).
+[^18]: Introduit par le ch. I de l’O du 23 sept. 2022, en vigueur du 24 sept. 2022 au 31 mai 2023 (RO 2022 528).
+[^19]: Introduit par le ch. I de l’O du 30 sept. 2022, en vigueur du 1er oct. 2022 au 30 avr. 2023 (RO 2022 545).
+[^20]: Introduit par le ch. I de l’O du 23 sept. 2022, en vigueur du 24 sept. 2022 au 31 mai 2023 (RO 2022 528).
+[^21]: Introduit par le ch. I de l’O du 23 sept. 2022, en vigueur du 24 sept. 2022 au 31 mai 2023 (RO 2022 528).
 [^22]: Introduit par le ch. I de l’O du 23 sept. 2022, en vigueur du 24 sept. 2022 au 31 mai 2023 (RO 2022 528).
-[^23]: RS 734.0
-[^24]: Introduit par le ch. I de l’O du 23 sept. 2022, en vigueur du 24 sept. 2022 au 31 mai 2023 (RO 2022 528).
-[^25]: RS 822.11
-[^26]: Introduit par le ch. I de l’O du 23 sept. 2022, en vigueur du 24 sept. 2022 au 31 mai 2023 (RO 2022 528).
-[^27]: RS 746.1
-[^28]: Introduit par le ch. I de l’O du 30 sept. 2022 (RO 2022 546). Abrogé par le ch. I de l’O du 17 mars 2023, avec effet au 1er avr. 2023 (RO 2023 151).
-[^29]: Introduit par le ch. I de l’O du 30 sept. 2022 (RO 2022 546). Abrogé par le ch. I de l’O du 17 mars 2023, avec effet au 1er avr. 2023 (RO 2023 151).
-[^30]: [RO 1983 931, 1992 288 annexe ch. 24, 1995 1018 1794, 1996 3371 annexe 2 ch. 1, 2001 1439, 2006 2197 annexe ch. 48, 2010 1881 annexe 1 ch. II 18, 2012 3655 ch. I 15]
-[^31]: Les mod. peuvent être consultées au RO 2017 3097.
+[^23]: Introduit par le ch. I de l’O du 30 sept. 2022 (RO 2022 546). Abrogé par le ch. I de l’O du 17 mars 2023, avec effet au 1er avr. 2023 (RO 2023 151).
+[^24]: Introduit par le ch. I de l’O du 30 sept. 2022 (RO 2022 546). Abrogé par le ch. I de l’O du 17 mars 2023, avec effet au 1er avr. 2023 (RO 2023 151).
+[^25]: [RO 1983 931, 1992 288 annexe ch. 24, 1995 1018 1794, 1996 3371 annexe 2 ch. 1, 2001 1439, 2006 2197 annexe ch. 48, 2010 1881 annexe 1 ch. II 18, 2012 3655 ch. I 15]
+[^26]: Les mod. peuvent être consultées au RO 2017 3097.
