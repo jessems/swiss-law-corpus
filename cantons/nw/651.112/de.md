@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "651.112"
 title: "Reglement betreffend das Parkieren von Motorfahrzeugen auf kantonseigenen oder vom Kanton gemieteten Liegenschaften"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/229421/de"
+version: "2023-06-01"
+source: "https://www.lexfind.ch/tolv/230461/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12518"
 format: "pdf"
 ---
@@ -15,11 +15,12 @@ betreffend das Parkieren von Motorfahrzeugen auf
 kantonseigenen oder vom Kanton gemieteten
 Liegenschaften
 (Parkplatzreglement)
-vom 21. Juli 1997 (Stand 1. Januar 2023)
+vom 21. Juli 1997 (Stand 1. Juni 2023)
 
 Der Regierungsrat von Nidwalden,
-gestützt auf Art. 65 Abs. 2 Ziff. 10 der Kantonsverfassung, Art. 65 Abs. 3
-des Strassengesetzes1) und § 1 der Vollziehungsverordnung zum Einführungsgesetz zur Bundesgesetzgebung über den Strassenverkehr 2),
+gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung
+von Art. 15 Abs. 3 des Einführungsgesetzes vom 22. Oktober 2008 zur
+Bundesgesetzgebung über den Strassenverkehr (Kantonales Strassenverkehrsgesetz, kSVG)1), *
 beschliesst:
 § 1
 
@@ -52,10 +53,7 @@ Dieses Reglement gilt für folgende Parkierungsflächen: *
 
 1)
 
-NG 622.1
-NG 651.11 (heute Art. 15 Abs. 3 Kantonales Strassenverkehrsgesetz; NG 651.1)
-
-2)
+NG 651.1)
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -63,8 +61,7 @@ NG 651.11 (heute Art. 15 Abs. 3 Kantonales Strassenverkehrsgesetz; NG 651.1)
 
 651.112
 Parkplätze A:
-1. * Buochserstrasse 9a, Stans (Heilpädagogische Schule und Werkstätte)
-2.–3. * …
+1.–3. * …
 4.
 Sportplatz Winkelriedhostatt, Stans
 5.
@@ -79,13 +76,11 @@ Kreuzstrasse 4, Oberdorf (Gefängnis)
 10. Kreuzstrasse 6, Stans (Strasseninspektorat)
 11. Zeughaus Wil, Oberdorf
 12. Landsgemeindeplatz Wil, Oberdorf
-13.–15. * …
-16. * Wiler Allmend, Oberdorf (ausserhalb der Nutzung durch die Waffenplatzverwaltung)
+13.–16. * …
 2
 
 Parkplätze B:
-1.
-Bahnhofstrasse, Stansstad (Bahnhofparkplatz)
+1. * …
 2. * Bootshafen Feld, Beckenried
 3. * Neuseeland, Beckenried (bergseits Kantonsstrasse)
 3
@@ -112,6 +107,11 @@ Parkplätze F: *
 Tiefgarage Logistikgebäude, Kantonsstrasse 5, Oberdorf (ausserhalb der Nutzung durch die Waffenplatzverwaltung)
 7
 
+Parkplätze G: *
+1.
+Wiler Allmend, Oberdorf (ausserhalb der Nutzung durch die Waffenplatzverwaltung)
+8
+
 § 3a *
 
 2. Ausnahmen
@@ -123,10 +123,9 @@ Nutzung durch die Öffentlichkeit ausnehmen.
 2
 
 651.112
-Das Parkieren auf den Parkplätzen F ist von Montag bis Freitag von
-07.00 Uhr bis 18.00 Uhr nicht gestattet. Das Parkieren ist ausserhalb
-dieser Zeiten ebenfalls nicht gestattet, wenn die Parkierungsfläche
-durch die Waffenplatzverwaltung beansprucht und entsprechend gekennzeichnet wird.
+Das Parkieren auf den Parkplätzen F und G ist von Montag bis Freitag
+von 07.00 Uhr bis 18.00 Uhr nicht gestattet. Das Parkieren ist ausserhalb dieser Zeiten ebenfalls nicht gestattet, wenn die Parkierungsfläche
+durch die Waffenplatzverwaltung beansprucht und entsprechend gekennzeichnet wird. *
 2
 
 Bei folgenden Parkierungsflächen überträgt der Kanton die Bewirtschaftung und die Regelung des Parkierens mittels Vereinbarung an
@@ -155,7 +154,7 @@ General-Guisan-Quai, Stansstad
 
 Personal des Kantons
 
-Für das Personal des Kantons gilt die Parkplatzbenützungsverordnung3). *
+Für das Personal des Kantons gilt die Parkplatzbenützungsverordnung2). *
 1
 
 § 5
@@ -183,7 +182,7 @@ Es besteht kein Anspruch auf Rückerstattung von Gebühren für nicht
 ausgenützte Parkzeit.
 2
 
-3)
+2)
 
 NG 165.115
 
@@ -292,6 +291,24 @@ d)
 jede weitere Stunde: Fr. 0.50
 Pauschale für 24 Stunden: Fr. 12.bei Ticketverlust: Fr. 30.-
 
+Die Gebühren betragen für die Parkplätze G: *
+1.
+Personenwagen (Tarif täglich 24 Stunden):
+a)
+bis 30 Minuten: gratis
+b)
+bis 60 Minuten: Fr. 0.50
+c)
+bis 90 Minuten: Fr. 1.d)
+bis 120 Minuten: Fr. 1.50
+e)
+jede weitere Stunde: Fr. 0.50
+f)
+Pauschale für 24 Stunden: Fr. 5.g)
+Gebühr bei Ticketverlust: Fr. 30.2.
+Busse und Lastwagen: Pauschale für 24 Stunden gemäss Preisliste der armasuisse
+5
+
 § 8
 
 Dauerparkieren *
@@ -337,11 +354,14 @@ Rechtskraft
 
 Dieses Reglement tritt auf den 1. November 1997 in Kraft.
 
+5
+
+651.112
 Es ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung
 aufzunehmen.
 2
 
-5
+6
 
 651.112
 Änderungstabelle - Nach Beschluss
@@ -705,7 +725,7 @@ geändert
 
 2022-028
 
-6
+7
 
 651.112
 Beschluss
@@ -848,7 +868,77 @@ aufgehoben
 
 2022-028
 
-7
+09.05.2023
+
+01.06.2023
+
+Ingress
+
+geändert
+
+2023-016
+
+09.05.2023
+
+01.06.2023
+
+§ 3 Abs. 2, 1.
+
+aufgehoben
+
+2023-016
+
+09.05.2023
+
+01.06.2023
+
+§ 3 Abs. 2, 16.
+
+aufgehoben
+
+2023-016
+
+09.05.2023
+
+01.06.2023
+
+§ 3 Abs. 3, 1.
+
+aufgehoben
+
+2023-016
+
+09.05.2023
+
+01.06.2023
+
+§ 3 Abs. 8
+
+eingefügt
+
+2023-016
+
+09.05.2023
+
+01.06.2023
+
+§ 3a Abs. 2
+
+geändert
+
+2023-016
+
+09.05.2023
+
+01.06.2023
+
+§ 7 Abs. 5
+
+eingefügt
+
+2023-016
+
+8
 
 651.112
 Änderungstabelle - Nach Artikel
@@ -871,6 +961,16 @@ Erlass
 Erstfassung
 
 A 1997, 1177
+
+Ingress
+
+09.05.2023
+
+01.06.2023
+
+geändert
+
+2023-016
 
 § 2 Abs. 2
 
@@ -921,6 +1021,16 @@ geändert
 geändert
 
 2022-028
+
+§ 3 Abs. 2, 1.
+
+09.05.2023
+
+01.06.2023
+
+aufgehoben
+
+2023-016
 
 § 3 Abs. 2, 2.
 
@@ -991,6 +1101,26 @@ A 1999, 413
 eingefügt
 
 2022-028
+
+§ 3 Abs. 2, 16.
+
+09.05.2023
+
+01.06.2023
+
+aufgehoben
+
+2023-016
+
+§ 3 Abs. 3, 1.
+
+09.05.2023
+
+01.06.2023
+
+aufgehoben
+
+2023-016
 
 § 3 Abs. 3, 2.
 
@@ -1102,6 +1232,16 @@ eingefügt
 
 2022-028
 
+§ 3 Abs. 8
+
+09.05.2023
+
+01.06.2023
+
+eingefügt
+
+2023-016
+
 § 3a
 
 18.10.2022
@@ -1111,6 +1251,16 @@ eingefügt
 eingefügt
 
 2022-028
+
+§ 3a Abs. 2
+
+09.05.2023
+
+01.06.2023
+
+geändert
+
+2023-016
 
 § 4 Abs. 1
 
@@ -1151,6 +1301,19 @@ A 1998, 660
 geändert
 
 2022-028
+
+9
+
+651.112
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
 
 § 7 Abs. 1, 1.
 
@@ -1212,19 +1375,6 @@ geändert
 
 2022-028
 
-8
-
-651.112
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
 § 7 Abs. 1, 5.
 
 22.12.2009
@@ -1274,6 +1424,16 @@ A 1998, 749
 eingefügt
 
 2022-028
+
+§ 7 Abs. 5
+
+09.05.2023
+
+01.06.2023
+
+eingefügt
+
+2023-016
 
 §8
 
@@ -1355,4 +1515,4 @@ aufgehoben
 
 2022-028
 
-9
+10
