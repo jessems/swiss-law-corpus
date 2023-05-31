@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "172.30.160322.1"
 title: "ARRÊTÉ relatif aux modalités applicables à titre transitoire à la procédure d'investigation en matière de harcèlement au travail"
 lang: "fr"
-version: "2022-12-01"
-source: "https://www.lexfind.ch/tolv/223483/fr"
+version: "2023-06-01"
+source: "https://www.lexfind.ch/tolv/232788/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34071"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.12.2022 (Actuelle)
-Document généré le : 06.12.2022
+Entrée en vigueur dès le 01.06.2023 jusqu'au 31.12.2023 (Actuelle)
+Document généré le : 07.11.2023
 
 ARRÊTÉ
 172.30.160322.1
@@ -213,19 +213,22 @@ l'ensemble du dossier relatif à la procédure d'investigation et il n'en conser
 
 Art. 15
 
-Durée de validité 1
+Durée de validité 1, 2
 
-1 Le présent arrêté entre en vigueur le 1er avril 2022 et échoit le 30 juin 2023, sous réserve de l'alinéa 2.
+1 Le présent arrêté entre en vigueur le 1er avril 2022 et échoit le 31 décembre 2023, sous réserve de
 
+l'alinéa 2.
 1
+2
 
 Modifié par le arrêté du 30.11.2022 entré en vigueur le 01.12.2022
+Modifié par le arrêté du 31.05.2023 entré en vigueur le 01.06.2023
 
 3
 
-2 Les investigations basées sur le présent arrêté qui sont pendantes au 30 juin 2023 restent soumises
+2 Les investigations basées sur le présent arrêté qui sont pendantes au 31 décembre 2023 restent
 
-aux dispositions du présent arrêté jusqu'à l'issue de la procédure.
+soumises aux dispositions du présent arrêté jusqu'à l'issue de la procédure.
 
 Art. 16
 
