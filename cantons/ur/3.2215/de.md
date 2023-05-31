@@ -3,17 +3,16 @@ jurisdiction: "UR"
 number: "3.2215"
 title: "VERORDNUNG über die steueramtliche Schätzung der Grundstücke"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/88268/de"
+version: "2023-06-01"
+source: "https://www.lexfind.ch/tolv/251166/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17875"
 format: "pdf"
 ---
 
 3.2215
 VERORDNUNG
-über die steueramtliche Schätzung der Grundstücke
-(Schätzungsverordnung; SchäV)
-(vom 9. April 20031; Stand am 1. Januar 2018)
+über die steueramtliche Schätzung der Grundstücke (Schätzungsverordnung, SchäV)
+(vom 9. April 20031; Stand am 1. Juni 2023)
 
 Der Landrat des Kantons Uri,
 gestützt auf Artikel 64 Absatz 2 des Gesetzes vom 26. September 2010
@@ -51,6 +50,7 @@ c) bei wesentlicher Änderung der Beschaffenheit des Grundstücks.
 
 nommen, wenn der Grundeigentümer oder die Grundeigentümerin das
 verlangt.
+
 AB vom 25. April 2003
 RB 3.2211
 Fassung gemäss VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
@@ -144,10 +144,10 @@ Artikel 9
 
 Zuständiges Amt
 
-1 Das zuständige Amt7 führt die Schätzungen durch und erlässt die Schät-
+1 Das zuständige Amt führt die Schätzungen durch und erlässt die Schät-
 
-zungsverfügungen.
-
+zungsverfügungen. Vorbehalten bleiben die Befugnisse der Sachverständigen, die das Landgerichtspräsidium bestellt, um den Anrechnungswert
+von Grundstücken nach Artikel 618 ZGB festzustellen.7
 2 Das für den Forst zuständige Amt8 führt die Schätzungen bei Privat-
 
 waldungen durch. Es übergibt die Schätzungsresultate dem zuständigen
@@ -159,13 +159,13 @@ Artikel 10
 
 Vertretung der Gemeinden
 
-Der Gemeinderat am Ort der gelegenen Sache wählt einen Gemeindevertreter oder eine Gemeindevertreterin und einen Ersatz. Sie sind die Kontaktpersonen zum Grundeigentümer oder zur Grundeigentümerin und dienen
-den Schätzern und Schätzerinnen als Auskunftsperson.
+Der Gemeinderat am Ort der gelegenen Sache wählt einen Gemeindevertreter oder eine Gemeindevertreterin und einen Ersatz. Sie sind die Kontakt-
 
 Aufgehoben durch VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
 (AB vom 16. Juli 2010).
 7
-Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
+Fassung gemäss LRB vom 5. September 2018, in Kraft gesetzt auf den 1. Juni 2023 (AB
+vom 14. September 2018).
 8
 Amt für Forst und Jagd; siehe Organisationsreglement (RB 2.3322).
 9
@@ -177,6 +177,8 @@ Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
 3
 
 3.2215
+personen zum Grundeigentümer oder zur Grundeigentümerin und dienen
+den Schätzern und Schätzerinnen als Auskunftsperson.
 Artikel 11
 
 Aufsicht
@@ -219,10 +221,10 @@ Verkehrswert
 
 Der Wert von Grundstücken und Gebäulichkeiten, die sich in gleicher oder
 ähnlicher Lage befinden und gleich oder ähnlich beschaffen sind, richtet
-sich nach dem durchschnittlichen Verkaufspreis. Artikel 66 des Bundesgesetzes über das bäuerliche Bodenrecht 16 ist zu beachten.
 
 Finanzdirektion; siehe Organisationsreglement (RB 2.3322).
 RB 2.2321
+13
 Fassung gemäss VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
 (AB vom 16. Juli 2010).
 14
@@ -230,15 +232,13 @@ Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
 15
 Fassung gemäss VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
 (AB vom 16. Juli 2010).
-16
-SR 211.412.11
 11
 12
-13
 
 4
 
 3.2215
+sich nach dem durchschnittlichen Verkaufspreis. Artikel 66 des Bundesgesetzes über das bäuerliche Bodenrecht 16 ist zu beachten.
 2. Unterabschnitt:
 
 Artikel 16
@@ -278,6 +278,16 @@ c) Zeitwert
 Der Zeitwert der Gebäude ist nach dem Kubikinhalt zu ermitteln, wobei alle
 wertbeeinflussenden Faktoren, wie Baukosten, Alter und Zustand des zu
 schätzenden Objektes zu berücksichtigen sind.
+
+16
+17
+
+SR 211.412.11
+SR 211.412.11
+
+5
+
+3.2215
 Artikel 20
 
 d) Landwert
@@ -285,14 +295,6 @@ d) Landwert
 1 Der Landwert innerhalb der Bauzone wird nach dem absoluten Landwert
 
 ermittelt. Ausserhalb der Bauzone ist er nach dem relativen Landwert (Lageklassenmethode) zu schätzen.
-
-17
-
-SR 211.412.11
-
-5
-
-3.2215
 2 Der absolute Landwert richtet sich nach den Landwerten für erschlossene
 
 Grundstücke an ähnlichen Lagen, unter Berücksichtigung der möglichen
@@ -341,20 +343,18 @@ im Zeitpunkt der Schätzung marktmässig erzielbar ist.
 
 Vergleiche vorliegen, aufgrund des ortsüblichen Mietzinsniveaus berechnet,
 das der Regierungsrat gestützt auf eine repräsentative Erhebung feststellt.
+18
+
+6
+
+Finanzdirektion; siehe Organisationsreglement (RB 2.3322).
+
+3.2215
 Artikel 24
 
 Weisungen
 
 Die zuständige Direktion19 erlässt dazu die erforderlichen Weisungen.
-18
-19
-
-6
-
-Finanzdirektion; siehe Organisationsreglement (RB 2.3322).
-Finanzdirektion; siehe Organisationsreglement (RB 2.3322).
-
-3.2215
 4. Abschnitt:
 
 Verfahren
@@ -400,6 +400,19 @@ Eröffnung
 Das zuständige Amt22 erlässt die Schätzungsverfügung. Es eröffnet sie den
 betroffenen Grundeigentümern und Grundeigentümerinnen mit einer
 Rechtsmittelbelehrung.
+
+Finanzdirektion; siehe Organisationsreglement (RB 2.3322).
+Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
+Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
+22
+Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
+19
+20
+21
+
+7
+
+3.2215
 Artikel 2923
 
 Einsprache
@@ -408,20 +421,6 @@ Einsprache
 
 bei der kantonalen Steuerkommission schriftlich Einsprache erhoben
 werden.
-
-Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
-Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
-22
-Amt für Steuern; siehe Organisationsreglement (RB 2.3322).
-23
-Fassung gemäss VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
-(AB vom 16. Juli 2010).
-20
-21
-
-7
-
-3.2215
 2 Das Verfahren richtet sich nach Artikel 199 StG.
 
 5. Abschnitt:
@@ -454,15 +453,10 @@ Artikel 32
 
 Für Zwischenschätzungen nach Artikel 2 gilt bis zur nächsten allgemeinen
 Neuschätzung die Verordnung vom 15. Dezember 197627.
-Artikel 33
 
-Inkrafttreten
-
-1 Diese Verordnung unterliegt dem fakultativen Referendum.
-2 Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt 28.
-
-Im Namen des Landrates
-
+Fassung gemäss VA vom 26. September 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 16. Juli 2010).
+24
 Fassung gemäss VA vom 25. November 2018, in Kraft gesetzt auf den 1. Januar 2018
 (AB vom 1. Juni 2018).
 25
@@ -471,14 +465,23 @@ Finanzdirektion; siehe Organisationsreglement (RB 2.3322).
 RB 3.2215
 27
 RB 3.2215
-28
-Vom Regierungsrat in Kraft gesetzt auf den 1. September 2003 (AB vom 29. August 2003).
-24
+23
 
 8
 
 3.2215
+Artikel 33
+
+Inkrafttreten
+
+1 Diese Verordnung unterliegt dem fakultativen Referendum.
+2 Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt 28.
+
+Im Namen des Landrates
 Der Präsident: Felix Muheim
 Der Kanzleidirektor: Dr. Peter Huber
+
+Vom Regierungsrat in Kraft gesetzt auf den 1. September 2003 (AB vom 29. August 2003).
+28
 
 9
