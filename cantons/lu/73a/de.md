@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "73a"
 title: "Besoldungsverordnung für das Staatspersonal"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224109/de"
+version: "2023-06-01"
+source: "https://www.lexfind.ch/tolv/237002/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11355"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 73a
 Besoldungsverordnung
 für das Staatspersonal
 (BVO)
-vom 24. September 2002 (Stand 1. Januar 2023)
+vom 24. September 2002 (Stand 1. Juni 2023)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 25 Absätze 4 und 6, 27, 32, 35, 37 Absatz 2, 38, 41, 42 Absatz 2 und
@@ -30,9 +30,10 @@ Gemeinwesen, soweit das Personalgesetz angewendet wird. Sie gilt nicht für die 
 Kantons und der Gemeinden. *
 1
 
+2
+
 Besondere rechtsetzende Bestimmungen des Kantons und der übrigen Gemeinwesen
 bleiben vorbehalten.
-2
 
 § 2*
 
@@ -57,9 +58,10 @@ G 2002 379
 
 Nr. 73a
 
+2
+
 Werden der Lohn, die Vergütungen oder die Spesen aufgrund der tatsächlich entstandenen Aufwendungen berechnet, hat die oder der Angestellte die entsprechenden Abrechnungen und Belege nach den Weisungen der zuständigen Behörde spätestens ein
 Jahr nach der Aufwendung einzureichen.
-2
 
 § 4*
 
@@ -92,29 +94,31 @@ Die beruflichen Tätigkeiten der Funktionsgruppen II und III werden durch die zu
 
 Jede Funktion ist einer der 18 Lohnklassen zugeordnet.
 
+3
+
 Die Funktionen der Funktionsgruppen II und III sind nach den folgenden fünf Hauptkriterien bewertet: Fachkompetenz, Selbstkompetenz, Sozialkompetenz, Führungs- und
 Beratungskompetenz, Beanspruchungen und Arbeitsbedingungen.
-3
+4
 
 Anhang 2 zu dieser Verordnung nennt die beruflichen Tätigkeiten der Funktionsgruppen Ia und Ib und enthält die Kriterien für die Einreihung im Einzelfall. Berufliche Tätigkeiten der Funktionsgruppen Ia und Ib, die Gruppen von Angestellten betreffen, deren
 Wahl durch ein gesetzgebendes Organ oder durch die Gerichte erfolgt, sind einer bestimmten Lohnklasse zugeordnet. *
-4
 
 Nr. 73a
 
 3
 
+5
+
 Anhang 3 zu dieser Verordnung enthält die Stundenlöhne von Angestellten, deren
 berufliche Tätigkeit gemäss § 3 der Besoldungsordnung2 nicht einer Lohnklasse zugeordnet ist.
-5
+5bis
 
 Anhang 2a zu dieser Verordnung nennt die beruflichen Tätigkeiten der obersten Führungskader von öffentlich-rechtlichen rechtsfähigen Anstalten und Körperschaften des
 Kantons. *
-5bis
+6
 
 Besoldungen für berufliche Tätigkeiten, die weder einer Lohnklasse zugeordnet noch
 in den Anhängen zu dieser Verordnung geregelt sind, werden in sinngemässer Anwendung von Absatz 3 festgelegt. Die Dienststelle Personal3 erlässt Weisungen dazu.
-6
 
 § 7*
 
@@ -163,14 +167,15 @@ SRL Nr. 52. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 
 Nr. 73a
 
-Interne Quervergleiche und die Lage auf dem Arbeitsmarkt können ergänzend berücksichtigt werden.
 2
+
+Interne Quervergleiche und die Lage auf dem Arbeitsmarkt können ergänzend berücksichtigt werden.
+3
 
 Angestellte, die mit einer Lohnfestlegung nicht einverstanden sind, können innert 20
 Tagen seit der Mitteilung schriftlich ein Gespräch mit der zuständigen Behörde verlangen. Die zuständige Behörde begründet die Lohnfestlegung in der Regel mündlich.
 Führt das Gespräch zu keiner Einigung, kann die oder der Angestellte die schriftliche
 Ausfertigung des Entscheides verlangen.
-3
 
 § 8*
 
@@ -178,6 +183,8 @@ Erstmalige Einreihung in das Lohnsystem
 Die zuständige Behörde legt den Lohn zu Beginn des Arbeitsverhältnisses aufgrund
 der Kriterien gemäss § 7a fest, wobei an die Stelle der gemessenen Leistung die Leistungserwartung tritt.
 1
+
+2
 
 Die berufliche und die ausserberufliche Erfahrung werden berücksichtigt, soweit sie
 für die Funktion nutzbar sind. Berücksichtigt werden insbesondere
@@ -190,7 +197,6 @@ ausserberufliche Erfahrung wie namentlich aus Familienarbeit oder Freiwilligenar
 3
 Angestellte, die neben der für die Funktion geforderten beruflichen Aus- und Weiterbildung keine oder wenig nutzbare Erfahrung ausweisen, können für höchstens drei Jahre in Lohnklassen unterhalb der für die Funktion vorgesehenen Lohnklasse eingereiht
 werden.
-2
 
 § 9*
 
@@ -224,10 +230,11 @@ Nr. 73a
 
 5
 
+2
+
 Strukturelle Lohnanpassungen können vorgenommen werden, wenn es sich aufgrund
 der Arbeitsmarktlage, interner Quervergleiche oder wegen veränderter beruflicher Anforderungen zeigt, dass die Löhne für eine bestimmte Gruppe von Angestellten nicht
 mehr angemessen sind.
-2
 
 § 12 *
 
@@ -237,13 +244,14 @@ für die Lohnfestlegung massgebenden Kriterien nach den jährlichen Vorgaben des
 mit.
 1
 
+2
+
 Die individuellen Lohnanpassungen von Angestellten, die von einem gesetzgebenden
 Organ gewählt werden, richten sich nach der Entwicklung der nutzbaren Erfahrung.
-2
+3
 
 Eine individuelle Lohnanpassung nach der Kündigung des Arbeitsverhältnisses ist
 grundsätzlich ausgeschlossen.
-3
 
 § 12a *
 
@@ -252,9 +260,10 @@ Bei einer Änderung der Funktion erfolgt eine Neueinreihung in die der neuen Fun
 entsprechende Lohnklasse. Die §§ 8 und 9 gelten sinngemäss.
 1
 
+2
+
 Eine Funktionsänderung setzt einen Stellenwechsel oder eine wesentliche Änderung
 des Aufgaben- und Verantwortungsbereichs voraus.
-2
 
 § 13 *
 
@@ -262,19 +271,20 @@ Funktionszulage
 Den Angestellten kann eine Funktionszulage von bis zu 10 Prozent des Lohnes zugesprochen werden, wenn ihnen befristet umfangreiche und besonders qualifizierte Arbeiten übertragen werden, die nicht mit ihrer Stelle verbunden sind.
 1
 
+2
+
 Die Höhe der Funktionszulage wird insbesondere durch die entstehende Mehrbelastung
 sowie den Wert der zusätzlichen Arbeit bestimmt.
-2
+3
 
 Die Funktionszulage wird auf die Dauer der zusätzlichen Arbeiten, höchstens aber auf
 ein Jahr befristet. Funktionszulagen, welche darüber hinaus verlängert werden, sind vom
 zuständigen Departement, von der Staatskanzlei beziehungsweise vom Kantonsgericht
 zu bewilligen.
-3
+4
 
 Anhang 5 zu dieser Verordnung regelt die Funktionszulagen, die unabhängig von der
 Person und vom eigentlichen Aufgabenbereich der Angestellten für die Ausübung besonderer Funktionen zugesprochen werden.
-4
 
 § 13a *
 
@@ -287,9 +297,10 @@ zu 10 Prozent des Lohnes zugesprochen werden.
 
 Nr. 73a
 
+2
+
 Die Zulage ist auf maximal ein Jahr, bei erstmaliger Zusprechung auf maximal zwei
 Jahre befristet. Sie endet auf den Zeitpunkt der individuellen Lohnanpassung. Eine erneute Zusprechung bis maximal zur bisherigen Höhe ist möglich.
-2
 
 § 14 *
 
@@ -298,9 +309,10 @@ Den Angestellten kann eine Leistungszulage von bis zu 5 Prozent des Lohnes für 
 abgegolten sind, ausgerichtet werden.
 1
 
+2
+
 Die Zulage wird jährlich zum Zeitpunkt der individuellen Lohnanpassung ausgerichtet.
 Sie ist Bestandteil der vom Regierungsrat dafür vorgesehenen Mittel.
-2
 
 § 14a *
 
@@ -308,9 +320,10 @@ Anerkennung in Form von Naturalleistungen
 Den Angestellten kann bei ausserordentlichem Engagement oder Erfolg eine Anerkennung in Form von Naturalleistungen im Wert von maximal 500 Franken gewährt werden.
 1
 
+2
+
 Die Anerkennung ist ereignisgebunden und kann zu einem beliebigen Zeitpunkt
 gewährt werden.
-2
 
 3 Sozialzulagen
 § 15 *
@@ -323,13 +336,14 @@ Ausbildungszulage nach dem Bundesgesetz über die Familienzulagen vom
 wenn die oder der Angestellte das minimale jährliche Erwerbseinkommen gemäss Artikel 13 Absatz 3 FamZG nicht erzielt.
 1
 
+2
+
 Für Angestellte mit im Ausland wohnhaften Kindern gilt die bundesrechtliche Lösung
 für die Ausrichtung von Familienzulagen sinngemäss.
-2
+3
 
 Die besondere Sozialzulage wird anteilsmässig zum festgelegten Arbeitspensum ausgerichtet, wenn die Angestellten Teilzeitarbeit leisten oder wenn sie teilweise besoldet beurlaubt sind. Entspricht die Teilzeitarbeit mindestens einer hauptamtlichen Tätigkeit,
 kann die zuständige Behörde auf Antrag der oder des Angestellten in begründeten Ausnahmefällen die volle Zulage ausrichten. Ist die oder der Angestellte unbesoldet beurlaubt, wird keine Zulage ausgerichtet.
-3
 
 5
 
@@ -339,14 +353,15 @@ Nr. 73a
 
 7
 
+4
+
 Haben zwei Angestellte des Kantons für das gleiche oder die gleichen Kinder Anspruch auf die besondere Sozialzulage, werden ihre Ansprüche so weit gekürzt, als diese
 zusammen den Betrag von 250 Franken pro Monat übersteigen. Die Kürzung der beiden
 Ansprüche erfolgt im Verhältnis der Beschäftigungsgrade der beiden Angestellten.
-4
+5
 
 Die Angestellten haben der zuständigen Behörde alle Tatsachen zu melden, die ihren
 Anspruch auf die besondere Sozialzulage beeinflussen.
-5
 
 4 Vergütungen
 § 16
@@ -355,12 +370,13 @@ Allgemeines
 Die Vergütungen für Überstunden, Nacht- und Sonntagsarbeit sowie Pikettdienst werden grundsätzlich aufgrund der erbrachten, abgerechneten Leistung ausgerichtet.
 1
 
-Die zuständige Behörde kann den Angestellten durch Entscheid Vergütungen zusprechen.
 2
+
+Die zuständige Behörde kann den Angestellten durch Entscheid Vergütungen zusprechen.
+3
 
 Die Departemente, die Staatskanzlei und die Gerichte können Vergütungen für gleichartige Tätigkeiten von Gruppen von Angestellten durch Weisung festlegen. Zuvor ist die
 Stellungnahme der Dienststelle Personal einzuholen.
-3
 
 § 17
 
@@ -369,9 +385,10 @@ Die Vergütung für eine Überstunde gemäss § 17 der Personalverordnung errech
 aus der auf eine Stunde umgerechneten Besoldung und einem Zuschlag von 25 Prozent.
 1
 
+2
+
 Vergütungen für Überstunden sind nicht kumulierbar mit den Zeitgutschriften für
 Nachtarbeit.
-2
 
 § 18
 
@@ -381,10 +398,10 @@ Sonntagsarbeit ist die Arbeit, welche an Sonntagen und den arbeitsfreien Tagen g
 § 18 Absatz 1b der Personalverordnung geleistet wird.
 1
 
-Die Vergütung für eine Stunde Nachtarbeit beträgt 6 Franken. Zusätzlich wird eine
-Zeitgutschrift von 10 Minuten pro Nachtstunde gewährt.
 2
 
+Die Vergütung für eine Stunde Nachtarbeit beträgt 6 Franken. Zusätzlich wird eine
+Zeitgutschrift von 10 Minuten pro Nachtstunde gewährt.
 3
 
 Die Vergütung für eine Stunde Sonntagsarbeit beträgt 8 Franken.
@@ -393,8 +410,9 @@ Die Vergütung für eine Stunde Sonntagsarbeit beträgt 8 Franken.
 
 Vergütungen für Nacht- und Sonntagsstunden sind kumulierbar.
 
-Zur Sicherstellung des Dienstbetriebs können Zeitgutschriften mit 16,667 Prozent Zuschlag auf die auf eine Stunde umgerechnete Besoldung vergütet werden.
 5
+
+Zur Sicherstellung des Dienstbetriebs können Zeitgutschriften mit 16,667 Prozent Zuschlag auf die auf eine Stunde umgerechnete Besoldung vergütet werden.
 
 8
 
@@ -407,18 +425,19 @@ Pikettdienst im Sinn von Erreichbarkeit, welche nur gelegentlich zu einem effekt
 Arbeitseinsatz führt, wird pro Stunde mit 3 Franken vergütet.
 1
 
+2
+
 Pikettdienst, welcher einen Einsatz am Arbeitsplatz innert 30 Minuten gewährleistet,
 wird pro Stunde mit 6 Franken vergütet.
-2
+3
 
 Pikettdienst am Arbeitsplatz, welcher einen sofortigen Einsatz ermöglicht, wird pro
 Stunde mit 10 Franken vergütet.
-3
+4
 
 Erfolgt ein Arbeitseinsatz, werden während der entsprechenden Zeit anstelle der Vergütung für den Pikettdienst die Vergütungen für Nacht- und Sonntagsarbeit sowie allenfalls für Überstunden ausgerichtet. Für Arbeitseinsätze wird die effektive Arbeitszeit,
 mindestens aber 30 Minuten pro Einsatz vergütet. Die Zeit für den Arbeitsweg zählt in
 diesen Fällen als Arbeitszeit. Kurze Auskünfte gelten nicht als Arbeitseinsatz.
-4
 
 § 20
 
@@ -427,10 +446,11 @@ Einzelne oder mehrere Angestellte gemeinsam können Vorschläge zur Verbesserung
 der Organisation oder von Arbeitsabläufen an die zuständige Behörde einreichen.
 1
 
+2
+
 Die zuständige Behörde kann einzelnen oder einer Gruppe von Angestellten eine Vergütung von maximal 1000 Franken zusprechen. Auf Antrag der zuständigen Behörde
 kann das zuständige Departement, die Staatskanzlei oder das zuständige oberste Gericht
 den Angestellten eine Vergütung von maximal 2000 Franken zusprechen.
-2
 
 § 21 *
 
@@ -446,21 +466,23 @@ müssen. Die Spesen werden grundsätzlich aufgrund der tatsächlichen, abgerechn
 Auslagen vergütet.
 1
 
+2
+
 Die Departemente, die Staatskanzlei und die Gerichte können unabhängig von der Person der Stelleninhaberin oder des Stelleninhabers für eine berufliche Tätigkeit durch
 Weisung einen pauschalen Spesenersatz festlegen. Zuvor ist die Stellungnahme der
 Dienststelle Personal einzuholen.
-2
+3
 
 Die zuständige Behörde kann einer oder einem Angestellten durch Entscheid Spesenersatz zusprechen.
-3
 
 Nr. 73a
 
 9
 
+4
+
 Weitere Auslagen, die nicht in dieser Verordnung geregelt sind, werden nur in besonderen Fällen ersetzt. Die oberste Verwaltungsbehörde des Gemeinwesens regelt die Zuständigkeiten für den Erlass von diesbezüglichen Weisungen. Vor Erlass einer Weisung
 ist die Stellungnahme der Dienststelle Personal einzuholen. *
-4
 
 § 23
 
@@ -469,14 +491,15 @@ Müssen Angestellte eine Dienstreise unternehmen, werden ihnen in der Regel die
 Kosten für die Reise mit dem öffentlichen Verkehrsmittel ersetzt.
 1
 
+2
+
 Die Kosten der ersten Klasse werden ersetzt, wenn die Fahrt mit dem öffentlichen Verkehrsmittel länger als 30 Minuten dauert. Andernfalls werden die Kosten der zweiten
 Klasse ersetzt. Angestellte, die aufgrund eines speziellen Weiterbildungsvertrages an
 einen Ausbildungsort reisen, sowie Auszubildende und Praktikantinnen und Praktikanten erhalten die Kosten der zweiten Klasse ersetzt.
-2
+3
 
 Angestellten, die regelmässig Dienstreisen unternehmen, werden die Kosten für ein
 Halbtaxabonnement und die verbilligten Fahrkarten ersetzt.
-3
 
 § 24
 
@@ -484,6 +507,8 @@ Ersatz der Kosten für ein Privatfahrzeug
 Ist die Benützung der öffentlichen Verkehrsmittel oder eines Fahrzeugs einer Carsharing-Firma nicht möglich oder wirtschaftlich nicht vertretbar, werden den Angestellten
 die Kosten für die Benützung eines Privatfahrzeuges ersetzt.
 1
+
+2
 
 Die Kosten für die Benützung eines Autos sowie anderer Privatfahrzeuge werden wie
 folgt ersetzt:
@@ -507,12 +532,11 @@ Kosten für den Arbeitsweg und Parkgebühren am Arbeitsort werden nicht vergüte
 einer Dienstreise ist nur die kürzestmögliche Wegstrecke anrechenbar. Parkkosten, die
 auf einer Dienstreise anfallen, werden vergütet. Für die Privatfahrzeuge auf Dienstreisen
 besteht eine vom Kanton abgeschlossene Vollkaskoversicherung.
-2
+4
 
 Muss das Privatfahrzeug regelmässig für Dienstreisen mitgebracht werden, kann die
 zuständige Behörde in begründeten Fällen für die Kosten des Arbeitsweges und die
 Parkkosten eine pauschale Entschädigung zusprechen.
-4
 
 § 25
 
@@ -525,10 +549,11 @@ Wohnortes werden mit je maximal 24 Franken ersetzt.
 
 Nr. 73a
 
+2
+
 Die zuständige Behörde verfügt den Ersatz der belegten höheren Auslagen, wenn die
 Angestellten glaubhaft machen, dass sie sich am Ort, wo sie sich aufhalten mussten, zum
 Ansatz gemäss Absatz 1 nicht verpflegen konnten.
-2
 
 § 26
 
@@ -562,11 +587,12 @@ zur Ausübung ihrer beruflichen Tätigkeit spezielle Zivilkleider tragen müssen
 § 30
 
 Kanzleientschädigung
-
 Die Angestellten haben Anspruch auf eine Kanzleientschädigung, wenn ihnen notwendigerweise Kosten dadurch entstehen, dass ihnen das Gemeinwesen keinen Arbeitsraum
 und die dazugehörende Infrastruktur zur Verfügung stellt. Anspruch hat, wer im Hauptberuf selbständigerwerbend ein eigenes Geschäft führt und Räumlichkeiten benützt, die
 nicht zu seiner Wohnung gehören. *
 1
+
+2
 
 Bei der Festsetzung der Höhe der Kanzleientschädigung ist der auf die Erfüllung der
 Dienstpflichten entfallende Teil der allgemeinen Geschäftsunkosten der Angestellten zu
@@ -582,15 +608,15 @@ Die Departemente, die Staatskanzlei und die Gerichte können stundenweise entlö
 berufliche Tätigkeiten bezeichnen, für die eine pauschale Kanzleientschädigung von 60
 Franken pro Stunde ausgerichtet wird. Vorausgesetzt wird, dass für die Ausübung dieser
 Tätigkeiten kein Arbeitsraum zur Verfügung steht.
-2
 
 Nr. 73a
 
 11
 
+4
+
 Die den Angestellten auszurichtende Kanzleientschädigung darf nicht höher sein als
 deren tatsächliche, anteilmässige Geschäftsunkosten. Die zuständige Behörde kann Einsicht in die Unterlagen über die Geschäftsunkosten verlangen und die in Absatz 3 vorgesehenen Pauschalspesen im Einzelfall kürzen.
-4
 
 6 Bewertung und Verrechnung von
 Naturalleistungen
@@ -618,9 +644,10 @@ gemäss § 22 Absatz 1 des Personalgesetzes noch gedauert hätte.
 In Ausnahmefällen kann die oberste Verwaltungsbehörde des Gemeinwesens vor Erreichen des 51. Altersjahres eine Abfindung von bis zu 13 Monatslöhnen zusprechen. *
 1
 
+3
+
 Die Ausrichtung einer Abfindung ist ausgeschlossen, wenn der oder dem wegen dauernder Arbeitsunfähigkeit entlassenen Angestellten keine Entschädigung gemäss § 24
 der Personalverordnung ausgerichtet wird. *
-3
 
 6
 
@@ -639,8 +666,9 @@ Wird während der Abfindungsdauer ein neues Erwerbseinkommen beim Kanton oder
 bei den öffentlichen Schulen des Kantons und der Gemeinden erzielt, wird die Abfindung um dieses gekürzt. Davon ausgenommen sind Anstellungen, die maximal vier Wochen dauern.
 1
 
-Die Angestellten sind verpflichtet, das neue Erwerbseinkommen umgehend der Dienststelle Personal oder gegebenenfalls der zuständigen Stelle gemäss § 61 der Personalverordnung zu melden. Diese fordern bereits ausbezahlte Abfindungen gemäss Absatz 1 zurück.
 2
+
+Die Angestellten sind verpflichtet, das neue Erwerbseinkommen umgehend der Dienststelle Personal oder gegebenenfalls der zuständigen Stelle gemäss § 61 der Personalverordnung zu melden. Diese fordern bereits ausbezahlte Abfindungen gemäss Absatz 1 zurück.
 
 § 33 *
 
@@ -648,9 +676,10 @@ Dienstaltersgeschenk
 Bei Teilzeitbeschäftigung besteht ein anteilmässiger Anspruch auf das Dienstaltersgeschenk.
 1
 
+2
+
 Der besoldete Urlaub ist innerhalb eines Jahres zu beziehen, § 36 Absatz 3 der Personalverordnung findet sinngemäss Anwendung. In Ausnahmefällen kann der Bezug des
 Urlaubs zu einem späteren Zeitpunkt gewährt oder können die Urlaubstage im gegenseitigen Einvernehmen ganz oder teilweise in Form von Geld abgegolten werden. *
-2
 
 § 34 *
 
@@ -658,9 +687,10 @@ Dienstjahre
 Die Dienstjahre werden längstens bis zum Zeitpunkt der Beendigung des Arbeitsverhältnisses aus Altersgründen gemäss § 22 Absatz 1 des Personalgesetzes berücksichtigt. Wurde das Arbeitsverhältnis unterbrochen, werden die Dienstjahre vor dem Unterbruch mitgezählt. *
 1
 
+2
+
 Die bis zum 31. Dezember 1989 anrechenbaren Dienstjahre werden nach dem bis zu
 diesem Zeitpunkt gültigen Recht berechnet.
-2
 
 § 35
 
@@ -670,10 +700,11 @@ für den Sterbemonat, mindestens aber 5000 Franken ausgerichtet. Bei Angestellte
 Teilpensum bemisst sich diese Leistung nach dem Beschäftigungsgrad.
 1
 
+2
+
 Hinterlässt die oder der Angestellte eine Ehegattin oder einen Ehegatten, eine eingetragene Partnerin oder einen eingetragenen Partner, minderjährige Kinder oder bei Fehlen
 dieser Erben andere Personen, denen gegenüber eine Unterstützungspflicht bestand, ist
 die Besoldung mit den Sozialzulagen für einen weiteren Monat zu entrichten. *
-2
 
 Nr. 73a
 
@@ -703,9 +734,10 @@ Wohnsitz des oder der Angestellten den nach Artikel 93 des Bundesgesetzes über
 Schuldbetreibung und Konkurs vom 11. April 18897 unpfändbaren Betrag fest.
 1
 
+2
+
 Die Abtretung und die Verpfändung künftiger Besoldungsforderungen zur Sicherung
 anderer Verbindlichkeiten sind nichtig.
-2
 
 8 Schlussbestimmungen
 § 39
@@ -714,9 +746,10 @@ Festsetzung der Besoldung per 1. Januar 2003
 Der nach bisherigem Recht per 1. Januar 2003 festgelegte Lohn ist der Lohn nach neuem Recht.
 1
 
+2
+
 Die Zuordnung der beruflichen Tätigkeit zu einer Funktion und einer Lohnklasse gemäss dieser Verordnung und der Besoldungsordnung wird den Angestellten bis 30. Juni
 2003 schriftlich mitgeteilt.
-2
 
 § 40
 1
@@ -797,6 +830,7 @@ Anhang 3
 Anhang 3
 Anhang 3
 Anhang 3
+Anhang 3
 Anhang 4
 Anhang 5
 Anhang 5
@@ -854,6 +888,7 @@ Beschlussdatum
 11.06.2019
 05.01.2021
 03.05.2022
+28.03.2023
 22.11.2011
 22.11.2011
 07.04.2014
@@ -911,6 +946,7 @@ Inkrafttreten
 01.07.2019
 01.01.2021
 01.01.2023
+01.06.2023
 01.01.2012
 01.01.2012
 01.07.2014
@@ -959,6 +995,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -1025,6 +1062,7 @@ G 2015 367
 G 2019-020
 G 2021-005
 G 2022-025
+G 2023-031
 G 2011 319
 G 2011 319
 G 2014 181
@@ -1092,6 +1130,7 @@ Beschlussdatum
 05.01.2021
 03.05.2022
 03.05.2022
+28.03.2023
 
 Inkrafttreten
 01.01.2003
@@ -1149,6 +1188,7 @@ Inkrafttreten
 01.01.2021
 01.01.2023
 01.01.2023
+01.06.2023
 
 Element
 Erlass
@@ -1206,6 +1246,7 @@ Anhang 3
 Anhang 3
 Anhang 2
 Anhang 3
+Anhang 3
 
 Änderung
 Erstfassung
@@ -1260,6 +1301,7 @@ eingefügt
 geändert
 Inhalt geändert
 geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -1320,6 +1362,7 @@ G 2020-011
 G 2021-005
 G 2022-025
 G 2022-025
+G 2023-031
 
 Nr. 73a-A1
 
@@ -6052,7 +6095,7 @@ relevanten politischen Prozesse und Abläufe
 
 Nr. 73a-A3
 Anhang 3
-(Stand 01.01.2023)
+(Stand 01.06.2023)
 
 Entschädigungen für Kommissionsmitglieder
 und für Angestellte im Nebenamt gemäss § 5
@@ -6161,8 +6204,12 @@ Gerichte
 – Fachrichterinnen und -richter des Kantonsgerichtes
 – Mitglieder und Ersatzmitglieder der Aufsichtsbehörde
 über die Anwältinnen und Anwälte
+– Mitglieder und Ersatzmitglieder der Prüfungskommission
+für Anwältinnen und Anwälte
 – Mitglieder und Ersatzmitglieder der Aufsichtsbehörde
 über die Urkundspersonen
+– Mitglieder und Ersatzmitglieder der Prüfungskommission
+für Notarinnen und Notare
 – ...
 – nichtparitätische Mitglieder der Schlichtungsbehörde
 Miete und Pacht
@@ -6180,6 +6227,8 @@ Nr. 73a-A3
 Fr. 63.–/Std.
 Fr. 58.–/Std.
 Fr. 58.–/Std.
+Fr. 105.–/Std.
+Fr. 105.–/Std.
 Fr. 105.–/Std.
 Fr. 105.–/Std.
 Fr. 105.–/Std.
