@@ -3,16 +3,16 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/495"
 title: "Verordnung des SBFI vom 16. August 2021 über die berufliche Grundbildung Kauffrau/Kaufmann mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/495/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2021-495-20230101-de-xml-3.xml"
+version: "2023-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/495/20230601/de/xml/fedlex-data-admin-ch-eli-cc-2021-495-20230601-de-xml-2.xml"
 format: "akn"
 ---
 
 412.101.221.73
 
-Verordnung des SBFI <br>über die berufliche Grundbildung<br>Kauffrau/Kaufmann<br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
+Verordnung des SBFI <br>über die berufliche Grundbildung <br>Kauffrau/Kaufmann <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 16. August 2021 (Stand am 1. Januar 2023)
+vom 16. August 2021 (Stand am 1. Juni 2023)
 
 | 68800 | Kauffrau EFZ / Kaufmann EFZ Employée de commerce CFC / Employé de commerce CFC Impiegata di commercio AFC / Impiegato di commercio AFC |
 |---|---|
@@ -431,8 +431,8 @@ Anhang 2
 | 68809 | Internationale Speditionslogistik (ISL) |  | 8 | 4 | 4 | 16 |
 | 68810 | Kranken- und Sozialversicherungen |  | 9 | 5 | 2 | 16 |
 | 68811 | Marketing & Kommunikation |  | 6 | 5 | 5 | 16 |
-| 68812 | Maschinen-, Elektro- und Metall-Industrie (MEM) |  | 6 | 6 | 4 | 16 |
-| 68813 | Nahrungsmittel-<br>Industrie |  | 6 | 4 | 6 | 16 |
+| 68812 | Maschinen-, Elektro- und Metall-Industrie (MEM) |  | 6 | 7 | 3 | 16 |
+| 68813 | Nahrungsmittel-<br>Industrie |  | 5 | 4 | 5 | 14 |
 | 68814 | Notariate Schweiz |  | 8 | 4 | 4 | 16 |
 | 68815 | Öffentliche Verwaltung |  | 9 | 5 | 2 | 16 |
 | 68816 | Privatversicherung |  | 5 | 8 | 3 | 16 |
@@ -448,8 +448,8 @@ Anhang 3
 
 | Nummer | Ausbildungs- und Prüfungsbranche | Anzahl Tage (Total) |
 |---|---|---|
-| 68802 | Bank | 16 |
 | 68805 | Dienstleistung und Administration (DA) | 10 |
+| 68807 | Handel | 12 |
 | 68808 | Hotel-Gastro-Tourismus | 16 |
 | 68809 | Internationale Speditionslogistik (ISL) | 16 |
 | 68815 | Öffentliche Verwaltung | 16 |
