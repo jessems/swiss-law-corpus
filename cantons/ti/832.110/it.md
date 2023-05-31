@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "832.110"
 title: "Regolamento di applicazione dell’ordinanza sulla prevenzione e lo smaltimento dei rifiuti"
 lang: "it"
-version: "2021-08-06"
-source: "https://www.lexfind.ch/tolv/207985/it"
+version: "2023-06-01"
+source: "https://www.lexfind.ch/tolv/230465/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21628"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Regolamento
 di applicazione dell’ordinanza sulla prevenzione e lo smaltimento dei rifiuti
 (ROPSR)
-(del 30 giugno 2021)
+del 30 giugno 2021 (stato 1° giugno 2023)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 viste
@@ -97,9 +97,9 @@ Art. 5
 2I Municipi ordinano la rimozione immediata, a spese dei responsabili, dei depositi di ogni genere di
 rifiuti e materiali non autorizzati, il loro trattamento in impianti idonei e il ripristino del terreno.
 Raccolta separata dei rifiuti urbani e dei rifiuti speciali
-1I Comuni sono tenuti ad organizzare la raccolta separata dei seguenti rifiuti urbani (art.
-Art. 6
-13 OPSR):
+1I Comuni sono tenuti ad organizzare la raccolta separata dei seguenti rifiuti provenienti
+Art. 61
+dalle economie domestiche (art. 13 OPSR):
 –
 ingombranti combustibili non riciclabili;
 –
@@ -114,15 +114,15 @@ ferro minuto, latta ed alluminio;
 ingombranti metallici;
 –
 rifiuti speciali e rifiuti soggetti a controllo come ad esempio pile e batterie, vernici, colle, solventi
-e altri prodotti chimici, oli esausti (minerali e vegetali).
+e altri prodotti chimici, oli esausti (minerali e vegetali);
+–
+le plastiche maggiormente riciclabili (PP e PE).
 2I Comuni possono organizzare, conformemente all’art. 12 OPSR, la raccolta separata dei seguenti
-rifiuti urbani (elenco non esaustivo):
+rifiuti provenienti dalle economie domestiche (elenco non esaustivo):
 –
 tessili e scarpe;
 –
 bottiglie per bevande in PET;
-–
-le plastiche maggiormente riciclabili (PP e PE);
 –
 rifiuti speciali e rifiuti soggetti a controllo come ad esempio tubi fluorescenti, apparecchi elettrici
 ed elettronici e pneumatici fuori uso;
@@ -130,6 +130,16 @@ ed elettronici e pneumatici fuori uso;
 scarti organici di cucina;
 –
 rifiuti edili minerali e materiali inerti.
+3I Comuni disciplinano il servizio di raccolta nel loro apposito regolamento (art. 17 cpv. 3 LALPAmb).
+Il servizio di raccolta può essere affidato a terzi (art. 17 cpv. 2 LALPAmb), purché dispongano di un
+regolamento operativo approvato dalla SPAAS (art. 27 cpv. 2 OPSR).
+Rifiuti prodotti nell’ambito di manifestazioni
+Art. 6a2 1Gli organizzatori di manifestazioni ed eventi pubblici adottano i provvedimenti necessari
+a garantire uno smaltimento (raccolta, riutilizzo, riciclaggio o smaltimento definitivo) efficace e
+razionale dei rifiuti prodotti.
+2I Municipi, nell’ambito del rilascio delle autorizzazioni per le manifestazioni e gli eventi pubblici,
+stabiliscono le condizioni affinché sia promosso e applicato un corretto smaltimento dei rifiuti
+prodotti, tenendo conto delle direttive di gestione dei rifiuti emanate dalla SPAAS.
 Obbligo di consegna all’Azienda Cantonale dei Rifiuti
 Art. 7
 Riservate le disposizioni del diritto federale, tutti i rifiuti urbani non riciclabili di cui all’art.
@@ -141,6 +151,15 @@ I Comuni sono tenuti ad organizzare la raccolta separata ed il compostaggio degl
 vegetali non compostati dai privati (art. 14 OPSR). Essi possono provvedervi in proprio, con altri
 Comuni o affidarne l’esecuzione a terzi, anche privati. Essi regolano il servizio nel loro regolamento
 (art. 17 cpv. 3 LALPAmb).
+1
+2
+
+2
+
+Art. modificato dal R 9.11.2022; in vigore dal 1.6.2023 - BU 2022, 262.
+Art. introdotto dal R 9.11.2022; in vigore dal 1.6.2023 - BU 2022, 262.
+
+832.110
 Rifiuti edili
 a) norme applicabili
 Art. 9
@@ -155,9 +174,6 @@ materia prima per la fabbricazione di materiali da costruzione riciclati (art. 2
 dai Comuni, da altri enti pubblici o enti che ricevono aiuti finanziari dal Cantone (art. 12 cpv. 3
 LALPAmb), devono essere impiegati materiali da costruzione riciclati.
 3Il Dipartimento emana direttive e prescrizioni per l’impiego dei materiali da costruzione riciclati.
-2
-
-832.110
 c) discariche di tipo A e di tipo B
 1L’autorizzazione di realizzazione di discariche di tipo A e di tipo B può essere rilasciata
 Art. 11
@@ -205,14 +221,18 @@ Art. 16
 Il regolamento di applicazione dell’ordinanza tecnica sui rifiuti del 17 maggio 2005
 (ROTR) è abrogato.
 Entrata in vigore
+3
+
+832.110
 Art. 17
-Ottenuta l’approvazione federale1, il presente regolamento è pubblicato nel Bollettino
-ufficiale delle leggi ed entra in vigore immediatamente2.
+Ottenuta l’approvazione federale3, il presente regolamento è pubblicato nel Bollettino
+ufficiale delle leggi ed entra in vigore immediatamente4.
 Pubblicato nel BU 2021, 246.
 
-1
-2
+3
+4
+
+4
 
 Approvazione federale: 28 luglio 2021 - BU 2021, 246.
 Entrata in vigore: 6 agosto 2021 - BU 2021, 246.
-3
