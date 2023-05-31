@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "B 2 05"
 title: "Loi sur la forme, la publication et la promulgation des actes officiels"
 lang: "fr"
-version: "2021-05-22"
-source: "https://www.lexfind.ch/tolv/218202/fr"
+version: "2023-06-01"
+source: "https://www.lexfind.ch/tolv/232820/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31612"
 format: "pdf"
 ---
 
-rsGE B 2 05: Loi sur la forme, la publication et la promulgation des actes officiels ...
+rsGE B 2 05: Loi sur la forme, la publication et la promulgation des actes officiels (LFPP)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 22 mai 2021
+Dernières modifications au 1er juin 2023
 
 Loi sur la forme, la publication et
 la promulgation des actes
@@ -48,7 +48,7 @@ Décrète ce qui suit :
 Le Conseil d’Etat est chargé de promulguer les présentes dans la forme et le terme prescrits.
 Fait et donné à Genève, le ………… sous le sceau de la République et les signatures du président ou de la présidente et
 du ou de la membre du bureau du Grand Conseil.
-(Loi constitutionnelle acceptée par le corps électoral le ……………) (16)
+(Loi constitutionnelle acceptée par le corps électoral le ……………)(16)
 2 Les lois constitutionnelles adoptées par le corps électoral en tant qu’initiatives ou contreprojets comportent
 
 uniquement :(16)
@@ -69,7 +69,7 @@ Décrète ce qui suit :
 
 Source SILGENEVE PUBLIC, 1
 
-rsGE B 2 05: Loi sur la forme, la publication et la promulgation des actes officiels ...
+rsGE B 2 05: Loi sur la forme, la publication et la promulgation des actes officiels (LFPP)
 Le Conseil d’Etat est chargé de promulguer les présentes dans la forme et le terme prescrits.
 Fait et donné à Genève, le ………… sous le sceau de la République et les signatures du président ou de la présidente et
 du ou de la membre du bureau du Grand Conseil.(16)
@@ -132,7 +132,7 @@ voter « non ».(16)
 précisions ci-après :
 Source SILGENEVE PUBLIC, 2
 
-rsGE B 2 05: Loi sur la forme, la publication et la promulgation des actes officiels ...
+rsGE B 2 05: Loi sur la forme, la publication et la promulgation des actes officiels (LFPP)
 a) le Grand Conseil, dans sa séance du ..., a refusé d’entrer en matière sur cette initiative et, dans sa séance
 du ..., a adopté un contreprojet;
 b) l’initiative et le contreprojet doivent être soumis au vote du corps électoral;
@@ -141,6 +141,13 @@ ceux qui le rejettent doivent voter « non »; les titulaires des droits politiq
 préférence en répondant à une question subsidiaire.(16)
 3 Si l’initiative est retirée dans le délai imparti par l’article 93, alinéa 1, de la loi sur l’exercice des droits politiques,
 du 15 octobre 1982, le contreprojet est à nouveau publié muni de la clause référendaire.
+Art. 6C(17) Résolution de destitution d’un membre du Conseil d’Etat pour perte de confiance
+Si le Grand Conseil adopte une résolution de destitution d’un membre du Conseil d’Etat pour perte de confiance,
+le texte en est publié suivi des précisions ci-après :
+a) le Grand Conseil, dans sa séance du…, a adopté cette résolution;
+b) cette résolution doit être soumise au vote du corps électoral;
+c) les titulaires des droits politiques qui l’acceptent doivent voter « oui », celles et ceux qui la rejettent doivent
+voter « non ».
 Art. 7
 Dispositions générales
 Les textes nouveaux doivent comporter :
@@ -183,23 +190,24 @@ Publication(14)
 En général
 1 Les initiatives populaires, les contreprojets, les lois constitutionnelles et les lois sont transmis par la présidence
 du Grand Conseil au Conseil d’Etat pour être publiés.(16)
+Source SILGENEVE PUBLIC, 3
+
+rsGE B 2 05: Loi sur la forme, la publication et la promulgation des actes officiels (LFPP)
 2 La publication a lieu sans retard dans la Feuille d’avis officielle. Le texte entier doit être publié. (5)
 3 Lors de la publication de la loi, le Conseil d'Etat détermine le type de référendum applicable au sens de l'article
+
 67 de la constitution de la République et canton de Genève, du 14 octobre 2012, en se fondant cas échéant
 sur les critères figurant à l'article 85A, alinéas 2 et 3, de la loi sur l'exercice des droits politiques, du 15 octobre
 1982.(15)
 4 S’il scinde une loi lors de sa publication en application de l’article 85A, alinéa 3, de la loi sur l'exercice des
 droits politiques, du 15 octobre 1982, le Conseil d’Etat soumet chacune des parties scindées au type de
-Source SILGENEVE PUBLIC, 3
-
-rsGE B 2 05: Loi sur la forme, la publication et la promulgation des actes officiels ...
 référendum correspondant, prévu soit par l’article 67, alinéa 1, soit par l'article 67, alinéa 2, de la constitution
 de la République et canton de Genève, du 14 octobre 2012.(15)
 5 Une affiche indique les lois adoptées par le Grand Conseil, en mentionnant simplement leur date, leur intitulé
 et la date de leur publication dans la Feuille d’avis officielle, ainsi que l’expiration du délai de référendum. (15)
 6 Les lois constitutionnelles et les lois que le Grand Conseil décide de soumettre au corps électoral en
 application de l’article 67, alinéa 3, de la constitution de la République et canton de Genève, du 14 octobre
-2012, font l’objet, sur décision du Conseil d’Etat, d’une publication particulière. (15)
+2012, font l’objet, sur décision du Conseil d’Etat, d’une publication particulière.(15)
 7 Sous réserve de l’article 9, ces actes ne peuvent être promulgués qu’après avoir été publiés. (15)
 Art. 9
 Clause d’urgence
@@ -223,7 +231,7 @@ Grand Conseil. L’article 109, alinéa 5, de la constitution de la République 
 2012, est réservé.
 Art. 13
 Publication de l’arrêté de promulgation(14)
-1 L’arrêté de promulgation est publié sans retard dans la Feuille d’avis officielle. (3)
+1 L’arrêté de promulgation est publié sans retard dans la Feuille d’avis officielle.(3)
 2 Si des circonstances particulières le justifient, il peut être porté à la connaissance du public par tout autre
 moyen.
 3 La publication est limitée au seul arrêté de promulgation, sauf :
@@ -243,6 +251,10 @@ fixée par arrêté du Conseil d’Etat, cette date est celle où l’acte devie
 Art. 15
 Publication des règlements
 Les règlements édictés par le Conseil d’Etat doivent être publiés dans la Feuille d’avis officielle.
+Source SILGENEVE PUBLIC, 4
+
+rsGE B 2 05: Loi sur la forme, la publication et la promulgation des actes officiels (LFPP)
+
 Art. 16
 Recueil des lois
 Il est publié annuellement un Recueil authentique des lois et des actes du gouvernement de la République et
@@ -250,9 +262,6 @@ canton de Genève.
 Art. 17
 Contenu
 Le recueil contient :
-Source SILGENEVE PUBLIC, 4
-
-rsGE B 2 05: Loi sur la forme, la publication et la promulgation des actes officiels ...
 a) les lois constitutionnelles et les lois;(2)
 b) les règlements édictés par le Conseil d’Etat;
 c) les autres actes dont le Conseil d’Etat ordonne l’insertion en raison de l’intérêt qu’ils présentent.
@@ -302,6 +311,9 @@ Art. 23(16) Dispositions transitoires
 Modifications du 26 mars 2021
 Les règles de l’article 20A s’appliquent aux textes adoptés après l’entrée en vigueur de la modification du 26
 mars 2021, sous réserve des compétences de rectification de la chancellerie d’Etat.
+Source SILGENEVE PUBLIC, 5
+
+rsGE B 2 05: Loi sur la forme, la publication et la promulgation des actes officiels (LFPP)
 
 RSG
 B 2 05
@@ -312,31 +324,17 @@ L sur la forme, la publication et
 la promulgation des actes
 officiels
 Modifications :
-
-Date
-d'adoption
-
-Entrée en
-vigueur
-
-08.12.1956
-
-20.01.1957
-
-Source SILGENEVE PUBLIC, 5
-
-rsGE B 2 05: Loi sur la forme, la publication et la promulgation des actes officiels ...
 1. n.t. : 4/1 préambule
 Création du rs/GE
-2. n.t. : 3/1 préambule, 4/1, 11, 12/1-3,
-14/1, 17/a
+2. n.t. : 3/1 préambule, 4/1, 11, 12/1, 12/2,
+12/3, 14/1, 17/a
 3. n. : (d. : 8/3 >> 8/4) 8/3; n.t. : 13/1
-4. n.t. : 5-6, 8/1
+4. n.t. : 5, 6, 8/1
 5. n. : 14A; n.t. : 8/2; a. : 2
 6. n. : 20A
-7. n. : 6A-6B; n.t. : 1, 3/2, 4/2, 5-6
-8. n. : 7A-7D, (d. : 8/4 >> 8/5) 8/4
-9. n.t. : 7A phr.1, 7B/1 phr. 1, 7B/2 phr. 1
+7. n. : 6A, 6B; n.t. : 1, 3/2, 4/2, 5, 6
+8. n. : 7A, 7B, 7C, 7D, (d. : 8/4 >> 8/5) 8/4
+9. n.t. : 7A phr. 1, 7B/1 phr. 1, 7B/2 phr. 1
 10. n.t. : 19/1 phr. 1
 11. n.t. : Remplacement de « en Conseil
 général » par « par le corps électoral » :
@@ -353,6 +351,17 @@ n.t. : 5, 8/4, 11, 12
 n.t. : 1/1, 3/1, 3/2 phr. 1, 4/1, 4/2 phr. 1,
 6/1c, 6/2c, 6A/1c, 6A/2c, 6B/1c, 6B/2c,
 8/1, 20A
+17. n. : 6C
+
+Date
+d'adoption
+
+Entrée en
+vigueur
+
+08.12.1956
+
+20.01.1957
 
 15.11.1958
 
@@ -399,5 +408,9 @@ n.t. : 1/1, 3/1, 3/2 phr. 1, 4/1, 4/2 phr. 1,
 
 05.11.2016
 22.05.2021
+
+28.01.2022
+
+01.06.2023
 
 Source SILGENEVE PUBLIC, 6
