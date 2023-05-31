@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "30"
 title: "Gesetz über die Organisation und Geschäftsführung des Kantonsrates"
 lang: "de"
-version: "2022-04-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/30/versions/3908/show_as_json"
+version: "2023-06-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/30/versions/4089/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10317"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation und Geschäftsführung des Kantonsrates \*
 
 (Kantonsratsgesetz, KRG)
 
-vom 28.06.1976 (Stand 01.04.2022)
+vom 28.06.1976 (Stand 01.06.2023)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -36,6 +36,8 @@ beschliesst:
 ###### § 2 Provisorisches Büro
 
 <sup>1</sup> Das älteste Mitglied des neugewählten Kantonsrates oder bei dessen Verhinderung das nächstälteste besorgt als Alterspräsident oder als Alterspräsidentin die mit der Konstituierung zusammenhängenden Präsidialaufgaben.
+
+<sup>1 <sup>bis</sup></sup> Sofern das älteste Mitglied diese Aufgabe bereits einmal innehatte, besorgt das nächstälteste Mitglied oder bei dessen Verhinderung das drittälteste Mitglied des Kantonsrates als Alterspräsident oder als Alterspräsidentin die Präsidialaufgaben. \*
 
 <sup>2</sup> Der Alterspräsident oder die Alterspräsidentin ernennt vor der konstituierenden Sitzung aus den neugewählten Mitgliedern, die schon bisher dem Kantonsrat angehörten, vier Stimmenzählerinnen und -zähler, die mit ihm oder ihr zusammen das provisorische Büro bilden.
 
@@ -166,7 +168,7 @@ beschliesst:
 
 <sup>1</sup> Die Bildung einer Fraktion erfordert mindestens fünf Mitglieder.
 
-<sup>2</sup> Die Fraktionsmitglieder wählen aus ihrer Mitte einen Fraktionspräsidenten oder eine Fraktionspräsidentin und deren Stellvertretungen.
+<sup>2</sup> Die Fraktionsmitglieder wählen aus ihrer Mitte ein Fraktionspräsidium. Das Fraktionspräsidium konstituiert sich selbst und delegiert eines seiner Mitglieder für eine Legislatur in die Geschäftsleitung. \*
 
 ###### § 20 \* Organisation und Aufgaben der Geschäftsleitung
 
@@ -219,7 +221,7 @@ beschliesst:
 
 ###### § 22 Vertretung der Fraktionen
 
-<sup>1</sup> Die Fraktionen sollen in der Regel in den Kommissionen im Verhältnis ihrer Mitgliederzahl vertreten sein.
+<sup>1</sup> Die Fraktionen sind in den Kommissionen im Verhältnis ihrer Mitgliederzahl vertreten. \*
 
 <sup>2</sup> Der Kantonsrat kann die Kommissionen in besondern Fällen durch fraktionslose Mitglieder erweitern.
 
@@ -316,9 +318,23 @@ Die Ausschüsse verfügen über diese Befugnis nur nach Entscheid der Kommission
 
 <sup>4</sup> Eine Berichterstattung ist unter Wahrung des Amtsgeheimnisses auch an andere Kommissionen möglich.
 
-###### § 28 Amtsgeheimnis
+###### § 27c \* Amtsgeheimnis bei der Aufsichts- und Kontrollkommission
 
-<sup>1</sup> Die Befugnis, Mitglieder des Regierungsrates und Mitarbeiterinnen und Mitarbeiter der kantonalen Verwaltung gegenüber Kommissionen und Kommissionsausschüssen für Befragungen und für die Herausgabe von Akten gemäss den §§ 25–27a vom Amtsgeheimnis zu entbinden, steht dem Regierungsrat zu. \*
+<sup>1</sup> Die Mitglieder des Regierungsrates und die Mitarbeiterinnen und Mitarbeiter der kantonalen Verwaltung gewähren der Aufsichts- und Kontrollkommission die im Rahmen der Prüftätigkeit gemäss § 27a für die Wahrnehmung der Oberaufsicht notwendige Auskunft über dienstliche Angelegenheiten und Einsicht in die Akten. Es bedarf keiner Entbindung vom Amtsgeheimnis.
+
+<sup>2</sup> Der Regierungsrat kann beim Präsidium der Aufsichts- und Kontrollkommission die Beschränkung dieser Informationsrechte auf einen Ausschuss beantragen, sofern dies zur Wahrung überwiegender öffentlicher Interessen, zum Schutze der Persönlichkeit oder aus Rücksicht auf ein hängiges Verfahren geboten ist.
+
+<sup>3</sup> Das Präsidium der Aufsichts- und Kontrollkommission entscheidet abschliessend über den Antrag des Regierungsrates. Dafür stehen ihm die vollumfänglichen Informationsrechte zu. Bei Stimmengleichheit steht dem Präsidenten oder der Präsidentin der Stichentscheid zu.
+
+<sup>4</sup> Soweit in einer Angelegenheit die Informationsrechte beschränkt sind, steht die Prüftätigkeit gemäss § 27a, insbesondere die Befugnis zu Befragungen und zur Einsicht in Akten, in dieser Angelegenheit nur dem Ausschuss zu.
+
+<sup>5</sup> Die Mitglieder der Aufsichts- und Kontrollkommission und beigezogene aussenstehende Sachverständige sind ihrerseits in Bezug auf vorgelegte Verwaltungsakten und Äusserungen von Behördenmitgliedern und Mitarbeiterinnen und Mitarbeitern der kantonalen Verwaltung an das Amtsgeheimnis gebunden. Der Regierungsrat oder der zuständige Departementsvorsteher oder die zuständige Departementsvorsteherin bestimmt im Einzelfall, was Gegenstand des Amtsgeheimnisses bildet.
+
+<sup>6</sup> Bei der Wahrnehmung der Oberaufsicht hinsichtlich der Geschäftsführung der Gerichte und der Tätigkeit der ihnen unterstellten Behörden gelten für die Befragungen und die Aktenherausgabe die Bestimmungen der Absätze 1–5 sinngemäss. Zuständig für den Antrag auf Beschränkung der Informationsrechte ist der Präsident oder die Präsidentin des Kantonsgerichtes.
+
+###### § 28 Amtsgeheimnis bei den übrigen Kommissionen \*
+
+<sup>1</sup> Die Befugnis, Mitglieder des Regierungsrates und Mitarbeiterinnen und Mitarbeiter der kantonalen Verwaltung gegenüber den übrigen Kommissionen und Kommissionsausschüssen für Befragungen und für die Herausgabe von Akten gemäss den §§ 25–27a vom Amtsgeheimnis zu entbinden, steht dem Regierungsrat zu. \*
 
 <sup>2</sup> Der Regierungsrat darf am Amtsgeheimnis nur festhalten, soweit die Geheimhaltung zur Wahrung überwiegender öffentlicher Interessen, zum Schutze der Persönlichkeit oder aus Rücksicht auf ein hängiges Verfahren geboten ist.
 
@@ -334,7 +350,7 @@ Die Ausschüsse verfügen über diese Befugnis nur nach Entscheid der Kommission
 
 <sup>2</sup> Bei der Information der Öffentlichkeit werden nur die Beschlüsse der Kommission, deren wesentliche Begründung und die Stimmenverhältnisse der Abstimmungen bekannt gegeben. Die übrige Kommissionstätigkeit unterliegt dem Amts- und dem Sitzungsgeheimnis.
 
-<sup>3</sup> Die Kommissionsmitglieder dürfen unter Wahrung des Amtsgeheimnisses (§ 28) ihre Fraktionen über die Kommissionsverhandlungen informieren. Nicht informieren dürfen sie über persönliche Äusserungen anderer Kommissionsmitglieder, die mit dem Beratungsgegenstand in keinem Zusammenhang stehen.
+<sup>3</sup> Die Kommissionsmitglieder dürfen unter Wahrung des Amtsgeheimnisses (§§ 27c und 28) ihre Fraktionen über die Kommissionsverhandlungen informieren. Nicht informieren dürfen sie über persönliche Äusserungen anderer Kommissionsmitglieder, die mit dem Beratungsgegenstand in keinem Zusammenhang stehen. \*
 
 <sup>4</sup> Mitglieder der Fraktionen und andere Sitzungsteilnehmerinnen und -teilnehmer dürfen Dritten keine Informationen bekannt geben, welche über die Angaben gemäss Absatz 2 hinausgehen.
 
@@ -620,6 +636,8 @@ Er oder sie hat Antragsrecht und beratende Stimme.
 
 <sup>4</sup> Vorbehalten bleiben die Bestimmungen des Strafgesetzbuches zur Wahrung des Berufsgeheimnisses.
 
+<sup>5</sup> Ehemalige Interessenbindungen sind ebenfalls offenzulegen, sofern diese in den Zeitraum der vier Jahre vor Eintritt in den Kantonsrat fallen. \*
+
 ###### § 50 \* Rückweisung von Sachgeschäften sowie Erledigung von Sachgeschäften und Anträgen
 
 <sup>1</sup> Der Kantonsrat erledigt seine Sachgeschäfte durch Nichteintreten, Annahme oder Ablehnung. Vorbehalten bleiben besondere Vorschriften.
@@ -751,7 +769,7 @@ Lassen sich die Fristen nicht einhalten, entscheidet die Geschäftsleitung über
 
 <sup>2</sup> Der Regierungsrat gibt auf der Traktandenliste seine Anträge zu Einzelinitiativen, Motionen und Postulaten bekannt. Die Begründung der Anträge wird den Ratsmitgliedern zugänglich gemacht. Sie enthält soweit möglich auch Angaben über die absehbaren Kostenfolgen, die Finanzierbarkeit und den Personalbedarf.
 
-<sup>3</sup> Sind bei einem Vorstoss die wesentlichen Forderungen bereits erfüllt, stellt der Regierungsrat mit dieser Begründung Antrag auf dessen Ablehnung.
+<sup>3</sup> Sind bei einem Vorstoss die wesentlichen Forderungen im Zeitpunkt der Einreichung bereits erfüllt, stellt der Regierungsrat mit dieser Begründung Antrag auf dessen Ablehnung. Er hat in seiner Stellungnahme die Erfüllung der Forderungen darzulegen. \*
 
 ###### § 64 Dringliche Behandlung
 
@@ -865,7 +883,7 @@ Lassen sich die Fristen nicht einhalten, entscheidet die Geschäftsleitung über
 
 <sup>1</sup> Zu den Planungsberichten im Sinn dieses Gesetzes gehören:
 
-- a. \* das Legislaturprogramm (§ 78),
+- a. \* die Kantonsstrategie und das Legislaturprogramm (§ 78),
 - b. \* der Aufgaben- und Finanzplan (§ 78a),
 - c. \* die besonderen Planungsberichte des Regierungsrates über die Vorbereitung wichtiger Sachgeschäfte des Kantonsrates.
 
@@ -874,16 +892,22 @@ Lassen sich die Fristen nicht einhalten, entscheidet die Geschäftsleitung über
 - a. die periodischen Rechenschaftsberichte des Regierungsrates und des Kantonsgerichtes (§ 80),
 - b. \* die besonderen Rechenschaftsberichte des Regierungsrates und des Kantonsgerichtes.
 
-###### § 78 \* Legislaturprogramm
+###### § 78 \* Kantonsstrategie und Legislaturprogramm \*
 
-<sup>1</sup> Der Regierungsrat unterbreitet dem Kantonsrat innert sechs Monaten nach Beginn der Amtsdauer sein Legislaturprogramm.
+<sup>1</sup> Der Regierungsrat unterbreitet dem Kantonsrat innert sechs Monaten nach Beginn der Amtsdauer die Kantonsstrategie zusammen mit dem Legislaturprogramm. \*
+
+<sup>1<sup>bis</sup></sup> Die Kantonsstrategie soll namentlich Aufschluss geben über \*
+
+- a. die grundsätzlichen und langfristigen Ziele des Kantons,
+- b. die für den Kanton bedeutenden übergeordneten Entwicklungen,
+- c. den aus den Zielen und Entwicklungen abgeleiteten Handlungsbedarf und die damit zusammenhängenden Handlungsschwerpunkte.
 
 <sup>2</sup> Das Legislaturprogramm soll namentlich Aufschluss geben über
 
-- a. wesentliche neue Aufgaben des Kantons und die dafür benötigten zusätzlichen Ressourcen,
-- b. die grundsätzlichen Absichten und Erwägungen, von denen sich der Regierungsrat als Gesamtbehörde während der Amtsdauer leiten lässt,
-- c. die geplanten Massnahmen zur Umsetzung der Absichten und Erwägungen und
-- d. die Dringlichkeitsordnung, nach welcher der Regierungsrat dem Kantonsrat wichtige Vorlagen zu unterbreiten gedenkt.
+- a. \* die geplanten Massnahmen zur Umsetzung der Kantonsstrategie,
+- b. \* weitere wesentliche neue Entwicklungen im Kanton,
+- c. \* die Aufgaben und Zielsetzungen während der Amtsdauer.
+- d. \* …
 
 <sup>3</sup> Der Aufbau des Legislaturprogramms orientiert sich an den Hauptaufgaben gemäss § 9 Absatz 1 des Gesetzes über die Steuerung der Finanzen und Leistungen. \*
 
@@ -923,9 +947,9 @@ Lassen sich die Fristen nicht einhalten, entscheidet die Geschäftsleitung über
 
 <sup>4</sup> Im Beschluss, mit dem der Kantonsrat zu einem Planungsbericht Stellung nimmt, kann er dem Regierungsrat für die weiteren Planungsarbeiten und die plangemässe Vorbereitung der Vorlagen Aufträge erteilen. \*
 
-###### § 79a \* Bemerkungen zum Legislaturprogramm und zum Aufgaben- und Finanzplan
+###### § 79a \* Bemerkungen zur Kantonsstrategie, zum Legislaturprogramm und zum Aufgaben- und Finanzplan \*
 
-<sup>1</sup> Die vom Kantonsrat beschlossenen Bemerkungen werden dem Legislaturprogramm und dem Aufgaben- und Finanzplan als Anhang beigefügt.
+<sup>1</sup> Die vom Kantonsrat beschlossenen Bemerkungen werden der Kantonsstrategie, dem Legislaturprogramm und dem Aufgaben- und Finanzplan als Anhang beigefügt. \*
 
 <sup>2</sup> Der Regierungsrat informiert den Kantonsrat mit dem nächsten Aufgaben- und Finanzplan über die Behandlung der Bemerkungen.
 
@@ -987,7 +1011,7 @@ Lassen sich die Fristen nicht einhalten, entscheidet die Geschäftsleitung über
 
 ###### § 82b \* Aufgabe des Regierungsrates
 
-<sup>1</sup> Innert einem Jahr, seit das Zustandekommen einer Verfassungsinitiative (Teilrevision der Staatsverfassung) oder einer Gesetzesinitiative veröffentlicht wurde (§ 135 des Stimmrechtsgesetzes), unterbreitet der Regierungsrat dem Kantonsrat Botschaft und Entwurf für dessen Stellungnahme.
+<sup>1</sup> Innert einem Jahr, seit das Zustandekommen einer Verfassungsinitiative (Teilrevision der Kantonsverfassung) oder einer Gesetzesinitiative veröffentlicht wurde (§ 141 des Stimmrechtsgesetzes), unterbreitet der Regierungsrat dem Kantonsrat Botschaft und Entwurf für dessen Stellungnahme. \*
 
 <sup>2</sup> Beantragt der Regierungsrat die Ablehnung einer Initiative, kann er dem Kantonsrat einen Gegenentwurf unterbreiten.
 
@@ -1124,6 +1148,8 @@ Lassen sich die Fristen nicht einhalten, entscheidet die Geschäftsleitung über
 
 <sup>1</sup> Der Kantonsrat ordnet durch Kantonsratsbeschluss den Betrag, die nähern Voraussetzungen und die Auszahlung der Entschädigungen.
 
+<sup>2</sup> Er kann überdies Massnahmen vorsehen, die es den Ratsmitgliedern erlauben, die Mandatsausübung mit der Betreuung ihrer vorschulpflichtigen Kinder zu vereinbaren. \*
+
 ###### § 88 \* Streitige Entschädigungsansprüche
 
 <sup>1</sup> Bei streitigen Entschädigungsansprüchen ist die verwaltungsgerichtliche Klage zulässig. Die Geschäftsleitung des Kantonsrates versucht vorgängig zu vermitteln.
@@ -1168,6 +1194,7 @@ G 1976 111
 | Titel 1 | 22.11.1993 | 01.01.1995 | geändert | G 1994 131 |
 | § 1 | 22.11.1993 | 01.01.1995 | geändert | G 1994 131 |
 | § 1 Abs. 2 | 28.04.2008 | 01.08.2008 | eingefügt | G 2008 256 |
+| § 2 Abs. 1 <sup>bis</sup> | 20.03.2023 | 01.06.2023 | eingefügt | G 2023-051 |
 | § 3 Abs. 1 | 11.05.1998 | 01.06.1999 | geändert | G 1998 359 |
 | § 3 Abs. 2 | 16.03.2015 | 01.06.2015 | geändert | G 2015 121 |
 | § 4 Abs. 1 | 27.05.2002 | 01.10.2002 | geändert | G 2002 193 |
@@ -1187,12 +1214,14 @@ G 1976 111
 | § 14 | 16.03.2015 | 01.06.2015 | geändert | G 2015 121 |
 | § 17 | 16.03.2015 | 01.06.2015 | geändert | G 2015 121 |
 | Titel 2.2 | 01.02.1999 | 01.06.1999 | geändert | G 1999 76 |
+| § 19 Abs. 2 | 20.03.2023 | 01.06.2023 | geändert | G 2023-051 |
 | § 20 | 16.03.2015 | 01.06.2015 | geändert | G 2015 121 |
 | § 20a | 11.05.1998 | 01.06.1999 | eingefügt | G 1998 359 |
 | § 20a Abs. 3 | 16.03.2015 | 01.06.2015 | eingefügt | G 2015 121 |
 | § 21 | 13.03.1995 | 01.07.1995 | geändert | G 1995 263 |
 | § 21 Abs. 3 | 28.04.2008 | 01.08.2008 | geändert | G 2008 256 |
 | § 21a | 10.09.2012 | 01.01.2013 | eingefügt | G 2012 247 |
+| § 22 Abs. 1 | 20.03.2023 | 01.06.2023 | geändert | G 2023-051 |
 | § 24 | 10.09.2012 | 01.01.2013 | Titel geändert | G 2012 247 |
 | § 24 Abs. 2 | 10.09.2012 | 01.01.2013 | geändert | G 2012 247 |
 | § 24 Abs. 3 | 14.05.2012 | 01.06.2013 | geändert | G 2012 189 |
@@ -1212,11 +1241,15 @@ G 1976 111
 | § 27a Abs. 4 | 14.05.2012 | 01.06.2013 | eingefügt | G 2012 189 |
 | § 27b | 10.09.2012 | 01.01.2013 | eingefügt | G 2012 247 |
 | § 27b Abs. 2 | 16.03.2015 | 01.06.2015 | geändert | G 2015 121 |
+| § 27c | 20.03.2023 | 01.06.2023 | eingefügt | G 2023-051 |
+| § 28 | 20.03.2023 | 01.06.2023 | Titel geändert | G 2023-051 |
 | § 28 Abs. 1 | 10.09.2012 | 01.01.2013 | geändert | G 2012 247 |
+| § 28 Abs. 1 | 20.03.2023 | 01.06.2023 | geändert | G 2023-051 |
 | § 28 Abs. 3 | 16.03.2015 | 01.06.2015 | geändert | G 2015 121 |
 | § 28 Abs. 4 | 10.09.2012 | 01.01.2013 | geändert | G 2012 247 |
 | § 28 Abs. 5 | 14.05.2012 | 01.06.2013 | eingefügt | G 2012 189 |
 | § 29 | 16.03.2015 | 01.06.2015 | geändert | G 2015 121 |
+| § 29 Abs. 3 | 20.03.2023 | 01.06.2023 | geändert | G 2023-051 |
 | § 30 | 16.03.2015 | 01.06.2015 | aufgehoben | G 2015 121 |
 | § 31 Abs. 1 | 16.03.2015 | 01.06.2015 | geändert | G 2015 121 |
 | § 31 Abs. 2 | 16.03.2015 | 01.06.2015 | geändert | G 2015 121 |
@@ -1271,6 +1304,7 @@ G 1976 111
 | § 49a Abs. 1 | 16.03.2015 | 01.06.2015 | geändert | G 2015 121 |
 | § 49a Abs. 2 | 16.03.2015 | 01.06.2015 | geändert | G 2015 121 |
 | § 49a Abs. 3 | 16.03.2015 | 01.06.2015 | geändert | G 2015 121 |
+| § 49a Abs. 5 | 20.03.2023 | 01.06.2023 | eingefügt | G 2023-051 |
 | § 50 | 16.03.2015 | 01.06.2015 | geändert | G 2015 121 |
 | § 51 | 16.03.2015 | 01.06.2015 | geändert | G 2015 121 |
 | § 52 | 16.03.2015 | 01.06.2015 | geändert | G 2015 121 |
@@ -1287,6 +1321,7 @@ G 1976 111
 | § 62 | 26.03.2001 | 01.01.2002 | geändert | G 2001 125 |
 | § 63 | 16.03.2015 | 01.06.2015 | geändert | G 2015 121 |
 | § 63a | 16.03.2015 | 01.06.2015 | geändert | G 2015 121 |
+| § 63a Abs. 3 | 20.03.2023 | 01.06.2023 | geändert | G 2023-051 |
 | § 64 Abs. 1 | 16.03.2015 | 01.06.2015 | geändert | G 2015 121 |
 | § 64 Abs. 2 | 07.03.1983 | 01.06.1983 | geändert | G 1983 85 |
 | § 65 | 16.03.2015 | 01.06.2015 | geändert | G 2015 121 |
@@ -1308,10 +1343,18 @@ G 1976 111
 | § 75 | 16.03.2015 | 01.06.2015 | geändert | G 2015 121 |
 | § 76 | 16.03.2015 | 01.06.2015 | geändert | G 2015 121 |
 | § 77 Abs. 1, a. | 26.03.2001 | 01.01.2002 | geändert | G 2001 125 |
+| § 77 Abs. 1, a. | 20.03.2023 | 01.06.2023 | geändert | G 2023-051 |
 | § 77 Abs. 1, b. | 13.09.2010 | 01.01.2011 | geändert | G 2010 252 |
 | § 77 Abs. 1, c. | 28.04.2008 | 01.08.2008 | geändert | G 2008 256 |
 | § 77 Abs. 2, b. | 28.04.2008 | 01.08.2008 | geändert | G 2008 256 |
 | § 78 | 26.03.2001 | 01.01.2002 | geändert | G 2001 125 |
+| § 78 | 20.03.2023 | 01.06.2023 | Titel geändert | G 2023-051 |
+| § 78 Abs. 1 | 20.03.2023 | 01.06.2023 | geändert | G 2023-051 |
+| § 78 Abs. 1<sup>bis</sup> | 20.03.2023 | 01.06.2023 | eingefügt | G 2023-051 |
+| § 78 Abs. 2, a. | 20.03.2023 | 01.06.2023 | geändert | G 2023-051 |
+| § 78 Abs. 2, b. | 20.03.2023 | 01.06.2023 | geändert | G 2023-051 |
+| § 78 Abs. 2, c. | 20.03.2023 | 01.06.2023 | geändert | G 2023-051 |
+| § 78 Abs. 2, d. | 20.03.2023 | 01.06.2023 | aufgehoben | G 2023-051 |
 | § 78 Abs. 3 | 16.03.2015 | 01.06.2015 | geändert | G 2015 121 |
 | § 78 Abs. 4 | 16.03.2015 | 01.06.2015 | aufgehoben | G 2015 121 |
 | § 78a | 13.09.2010 | 01.01.2011 | geändert | G 2010 252 |
@@ -1320,6 +1363,8 @@ G 1976 111
 | § 79 Abs. 3 | 26.03.2001 | 01.01.2002 | geändert | G 2001 125 |
 | § 79 Abs. 4 | 26.03.2001 | 01.01.2002 | geändert | G 2001 125 |
 | § 79a | 13.09.2010 | 01.01.2011 | geändert | G 2010 252 |
+| § 79a | 20.03.2023 | 01.06.2023 | Titel geändert | G 2023-051 |
+| § 79a Abs. 1 | 20.03.2023 | 01.06.2023 | geändert | G 2023-051 |
 | § 80 | 14.05.2012 | 01.06.2013 | geändert | G 2012 189 |
 | § 80a | 07.03.1983 | 01.06.1983 | eingefügt | G 1983 85 |
 | Titel 4.4 | 26.03.2001 | 01.01.2002 | geändert | G 2001 125 |
@@ -1331,6 +1376,7 @@ G 1976 111
 | § 82a | 28.04.2008 | 01.08.2008 | eingefügt | G 2008 256 |
 | Titel 4.7 | 28.04.2008 | 01.08.2008 | geändert | G 2008 256 |
 | § 82b | 28.04.2008 | 01.08.2008 | geändert | G 2008 256 |
+| § 82b Abs. 1 | 20.03.2023 | 01.06.2023 | geändert | G 2023-051 |
 | § 82c | 28.04.2008 | 01.08.2008 | geändert | G 2008 256 |
 | § 82d | 28.04.2008 | 01.08.2008 | geändert | G 2008 256 |
 | § 82e | 28.04.2008 | 01.08.2008 | geändert | G 2008 256 |
@@ -1352,6 +1398,7 @@ G 1976 111
 | § 86 Abs. 1 | 14.06.1999 | 01.09.1999 | geändert | G 1999 250 |
 | § 86 Abs. 2 | 16.03.2015 | 01.06.2015 | geändert | G 2015 121 |
 | § 86a | 26.06.1989 | 01.09.1989 | eingefügt | G 1989 276 |
+| § 87 Abs. 2 | 20.03.2023 | 01.06.2023 | eingefügt | G 2023-051 |
 | § 88 | 16.03.2015 | 01.06.2015 | geändert | G 2015 121 |
 | Titel 6 | 28.04.2008 | 01.08.2008 | eingefügt | G 2008 256 |
 | § 88a | 28.04.2008 | 01.08.2008 | eingefügt | G 2008 256 |
@@ -1561,6 +1608,27 @@ G 1976 111
 | 16.03.2015 | 01.06.2015 | § 88 | geändert | G 2015 121 |
 | 16.03.2015 | 01.06.2015 | § 89a | eingefügt | G 2015 121 |
 | 24.01.2022 | 01.04.2022 | § 40a | eingefügt | G 2022-023 |
+| 20.03.2023 | 01.06.2023 | § 2 Abs. 1 <sup>bis</sup> | eingefügt | G 2023-051 |
+| 20.03.2023 | 01.06.2023 | § 19 Abs. 2 | geändert | G 2023-051 |
+| 20.03.2023 | 01.06.2023 | § 22 Abs. 1 | geändert | G 2023-051 |
+| 20.03.2023 | 01.06.2023 | § 27c | eingefügt | G 2023-051 |
+| 20.03.2023 | 01.06.2023 | § 28 | Titel geändert | G 2023-051 |
+| 20.03.2023 | 01.06.2023 | § 28 Abs. 1 | geändert | G 2023-051 |
+| 20.03.2023 | 01.06.2023 | § 29 Abs. 3 | geändert | G 2023-051 |
+| 20.03.2023 | 01.06.2023 | § 49a Abs. 5 | eingefügt | G 2023-051 |
+| 20.03.2023 | 01.06.2023 | § 63a Abs. 3 | geändert | G 2023-051 |
+| 20.03.2023 | 01.06.2023 | § 77 Abs. 1, a. | geändert | G 2023-051 |
+| 20.03.2023 | 01.06.2023 | § 78 | Titel geändert | G 2023-051 |
+| 20.03.2023 | 01.06.2023 | § 78 Abs. 1 | geändert | G 2023-051 |
+| 20.03.2023 | 01.06.2023 | § 78 Abs. 1<sup>bis</sup> | eingefügt | G 2023-051 |
+| 20.03.2023 | 01.06.2023 | § 78 Abs. 2, a. | geändert | G 2023-051 |
+| 20.03.2023 | 01.06.2023 | § 78 Abs. 2, b. | geändert | G 2023-051 |
+| 20.03.2023 | 01.06.2023 | § 78 Abs. 2, c. | geändert | G 2023-051 |
+| 20.03.2023 | 01.06.2023 | § 78 Abs. 2, d. | aufgehoben | G 2023-051 |
+| 20.03.2023 | 01.06.2023 | § 79a | Titel geändert | G 2023-051 |
+| 20.03.2023 | 01.06.2023 | § 79a Abs. 1 | geändert | G 2023-051 |
+| 20.03.2023 | 01.06.2023 | § 82b Abs. 1 | geändert | G 2023-051 |
+| 20.03.2023 | 01.06.2023 | § 87 Abs. 2 | eingefügt | G 2023-051 |
 
 [^1]: GR 1975 323
 [^2]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde in den §§ 1–6, 8–13, 15, 18, 20–23, 31, 31a, 31c–h, 32, 33–39a, 41, 43–46, 48, 50, 51, 57–59, 64, 66–68, 69, 70, 72, 74, 76, 78, 78a, 79–80b, 82, 82b, 82c, 82e, 82f, 82h, 82k, 84, 86 und 87 die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
