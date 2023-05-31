@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/278"
 title: "Verordnung vom 4. Mai 2022 über die Organisation zur Sicherstellung der wirtschaftlichen Landesversorgung im Bereich der Gaswirtschaft (VOGW)"
 short: "VOGW"
 lang: "de"
-version: "2022-05-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/278/20220509/de/xml/fedlex-data-admin-ch-eli-cc-2022-278-20220509-de-xml-2.xml"
+version: "2023-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/278/20230601/de/xml/fedlex-data-admin-ch-eli-cc-2022-278-20230601-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über die Organisation zur Sicherstellung der wirtschaftlichen La
 
 (VOGW)
 
-vom 4. Mai 2022 (Stand am 9. Mai 2022)
+vom 4. Mai 2022 (Stand am 1. Juni 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -27,17 +27,29 @@ verordnet:
 
 <sup>1</sup> Der Verband der schweizerischen Gasindustrie (VSG) trifft für den Fall einer schweren Mangellage in den Bereichen Beschaffung, Speicherung, Transport, Verteilung und Verbrauch von Erdgas und von gasförmigen Energieträgern aus erneuerbaren Quellen die notwendigen Vorbereitungsmassnahmen.
 
-<sup>2</sup>
+<sup>2</sup> …[^2]
 
-Er erstellt zuhanden des Fachbereichs Energie ein Konzept über die Art und den Umfang der Daten, die erforderlich sind zur:
+<sup>3</sup> Er wahrt bei der Erfüllung seiner Aufgaben die Interessen der Verbraucher von Erdgas und von gasförmigen Energieträgern aus erneuerbaren Quellen.
 
-- a. Beobachtung der Versorgungslage;
-- b. Vorbereitung und Umsetzung von Massnahmen zur Sicherstellung der Versorgung des Landes mit Erdgas und gasförmigen Energieträgern aus erneuerbaren Quellen.
-- [tab] <sup>3</sup> Er wahrt bei der Erfüllung seiner Aufgaben die Interessen der Verbraucher von Erdgas und von gasförmigen Energieträgern aus erneuerbaren Quellen.
+###### Art. 1a[^3] Monitoringsystem: Betrieb
+
+Der Fachbereich Energie betreibt ein Monitoringsystem zur Beobachtung der Versorgungslage und von deren Entwicklung im Bereich der Gaswirtschaft.
+
+###### Art. 1b[^4] Monitoringsystem: Datenbearbeitung
+
+<sup>1</sup> Das Monitoringsystem enthält insbesondere Daten über die Import- und Exportkapazitäten, die Beschaffung, die Produktion und den Verbrauch von Erdgas und von gasförmigen Energieträgern aus erneuerbaren Quellen.
+
+<sup>2</sup> Der Fachbereich Energie stellt mit organisatorischen und technischen Massnahmen sicher, dass die Datenbearbeitung automatisch protokolliert und unbefugte Datenbearbeitung verhindert wird. Er hält die Massnahmen in einem Datenbearbeitungsreglement fest.
+
+<sup>3</sup> Die Weitergabe von Daten ist nicht zulässig. Ausgenommen ist die Weitergabe durch den Fachbereich Energie an das Bundesamt für Energie (BFE), an weitere Behörden des Bundes oder eines Kantons sowie an den VSG oder an seine Kriseninterventionsorganisation zur Sicherstellung der Versorgung des Landes mit Erdgas, wenn diese Stellen die Daten zur Erfüllung eines gesetzlichen Auftrags benötigen.
+
+<sup>4</sup> Die Empfänger der Daten stellen mit organisatorischen und technischen Massnahmen sicher, dass die Daten ausschliesslich für den angegebenen Zweck verwendet werden.
+
+<sup>5</sup> Der Fachbereich Energie und der VSG sowie seine Kriseninterventionsorganisation unterstehen hinsichtlich der Beobachtung der Versorgungslage sowie der damit zusammenhängenden Informationen der Verschwiegenheitspflicht (Art. 63 LVG). Sie dürfen die Daten aus dem Monitoringsystem ausschliesslich für die Zwecke der wirtschaftlichen Landesversorgung verwenden.
 
 ###### Art. 2 Kriseninterventionsorganisation
 
-<sup>1</sup> Der VSG schafft zur Sicherstellung der Versorgung des Landes mit Erdgas und gasförmigen Energieträgern aus erneuerbaren Quellen und zum Vollzug der vorbereiteten Massnahmen eine Kriseninterventionsorganisation.
+<sup>1</sup> Der VSG betreibt zur Sicherstellung der Versorgung des Landes mit Erdgas und gasförmigen Energieträgern aus erneuerbaren Quellen und zum Vollzug der vorbereiteten Massnahmen eine Kriseninterventionsorganisation.[^5]
 
 <sup>2</sup> Er zieht Verbraucher von Erdgas und von gasförmigen Energieträgern aus erneuerbaren Quellen, die nicht Mitglieder des VSG sind, namentlich bestehende Interessensgemeinschaften, zur Mitwirkung in der Kriseninterventionsorganisation bei.
 
@@ -49,9 +61,9 @@ Er erstellt zuhanden des Fachbereichs Energie ein Konzept über die Art und den 
 
 <sup>2</sup> Er überwacht die Arbeiten des VSG und von dessen Kriseninterventionsorganisation und erteilt ihnen Weisungen.
 
-###### Art. 4 Zusammenarbeit
+###### Art. 4[^6] Zusammenarbeit
 
-Der Fachbereich Energie und der VSG arbeiten im Fall einer schweren Mangellage mit dem Bundesamt für Energie, dem Bundesamt für Bevölkerungsschutz, der Armee und weiteren relevanten Stellen von Bund und Kantonen zusammen.
+Der Fachbereich Energie und der VSG arbeiten im Fall einer schweren Mangellage mit dem BFE, dem Bundesamt für Bevölkerungsschutz, der Armee und weiteren relevanten Stellen von Bund und Kantonen zusammen.
 
 ###### Art. 5 Entschädigung
 
@@ -67,4 +79,12 @@ Der Fachbereich Energie vollzieht diese Verordnung.
 
 <sup>2</sup> Sie gilt bis zum 31. Mai 2023.
 
+<sup>3</sup> Die Geltungsdauer dieser Verordnung wird bis zum 31. Dezember 2025 verlängert.[^7]
+
 [^1]: SR 531
+[^2]: Aufgehoben durch Ziff. I der V vom 10. Mai 2023, mit Wirkung seit 1. Juni 2023 (AS 2023 233).
+[^3]: Eingefügt durch Ziff. I der V vom 10. Mai 2023, in Kraft seit 1. Juni 2023 (AS 2023 233).
+[^4]: Eingefügt durch Ziff. I der V vom 10. Mai 2023, in Kraft seit 1. Juni 2023 (AS 2023 233).
+[^5]: Fassung gemäss Ziff. I der V vom 10. Mai 2023, in Kraft seit 1. Juni 2023 (AS 2023 233).
+[^6]: Fassung gemäss Ziff. I der V vom 10. Mai 2023, in Kraft seit 1. Juni 2023 (AS 2023 233).
+[^7]: Eingefügt durch Ziff. I der V vom 10. Mai 2023, in Kraft seit 1. Juni 2023 (AS 2023 233).
