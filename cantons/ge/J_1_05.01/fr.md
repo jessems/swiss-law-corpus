@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "J 1 05.01"
 title: "Règlement d’application de la loi sur l'inspection et les relations du travail"
 lang: "fr"
-version: "2022-03-26"
-source: "https://www.lexfind.ch/tolv/218666/fr"
+version: "2023-06-01"
+source: "https://www.lexfind.ch/tolv/230553/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31332"
 format: "pdf"
 ---
 
-rsGE J 1 05.01: Règlement d’application de la loi sur l'inspection et les relations ...
+rsGE J 1 05.01: Règlement d’application de la loi sur l'inspection et les relations du travail ...
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 26 mars 2022
+Dernières modifications au 1er juin 2023
 
 Règlement d’application de la loi
 sur l'inspection et les relations
@@ -53,7 +53,7 @@ Nombre des inspecteurs paritaires
 Prestation de serment
 3 Avant d’entrer en fonction, les inspecteurs paritaires prêtent, devant le conseiller d’Etat responsable du
 département chargé de la surveillance du marché du travail (ci-après : département), le serment prévu à l’article
-4, alinéa 1, de la loi sur la prestation des serments, du 24 septembre 1965, applicable par analogie.(25)
+4, alinéa 1, de la loi sur la prestation des serments, du 24 septembre 1965, applicable par analogie. (25)
 Rémunération et financement
 4 Les membres de l’inspection paritaire des entreprises sont rémunérés, conformément aux honoraires prévus
 à l’article 24, alinéa 10, du règlement sur les commissions officielles, du 10 mars 2010, pour les tâches
@@ -70,11 +70,11 @@ paritaire UAPG-CGAS pour les mesures d’accompagnement (ci-après : l’associa
 
 Source SILGENEVE PUBLIC, 1
 
-rsGE J 1 05.01: Règlement d’application de la loi sur l'inspection et les relations ...
+rsGE J 1 05.01: Règlement d’application de la loi sur l'inspection et les relations du travail ...
 7 L'association paritaire facture aux commissions paritaires les frais engagés pour les contrôles visés à l'article
 
 2C, alinéa 3, dernière phrase, de la loi. Elle peut y renoncer, lorsque la demande de contrôle est occasionnelle
-et supplée à une insuffisance provisoire de la commission paritaire. (27)
+et supplée à une insuffisance provisoire de la commission paritaire.(27)
 Art. 2
 Moyens
 1 Les représentants de l'office, les membres de l'inspection paritaire des entreprises et les commissions
@@ -85,8 +85,8 @@ c) consulter et se faire remettre tous les documents et informations nécessaire
 mission;
 d) prélever des échantillons;
 e) requérir auprès d'autorités, institutions de droit public, partenaires sociaux ou personnes privées les
-documents et informations nécessaires à l'accomplissement de leurs tâches. (19)
-2 Toute entrave à l'une de ces actions est passible des sanctions prévues par le droit fédéral et par la loi.(27)
+documents et informations nécessaires à l'accomplissement de leurs tâches.(19)
+2 Toute entrave à l'une de ces actions est passible des sanctions prévues par le droit fédéral et par la loi. (27)
 Art. 3
 Promotion des activités de l'office
 1 En sus de ses tâches d'exécution des lois, l'office peut :
@@ -137,10 +137,9 @@ l'évacuation d'un blessé, doit être immédiatement annoncé à l'office.
 Art. 8
 
 Autorités fédérales
-
 Source SILGENEVE PUBLIC, 2
 
-rsGE J 1 05.01: Règlement d’application de la loi sur l'inspection et les relations ...
+rsGE J 1 05.01: Règlement d’application de la loi sur l'inspection et les relations du travail ...
 La commission de coordination, au sens de l'article 5, alinéa 2, de la loi, est la Commission fédérale de
 coordination pour la sécurité au travail (CFST).
 
@@ -186,7 +185,7 @@ Prévention incendie
 dispositions de l'ordonnance 4 et des articles 20, 36 et 40 de l’ordonnance sur la prévention des accidents
 (voies d’évacuation, mesures de protection des travailleurs contre les dangers d'explosion et d'incendie,
 accessibilité des dispositifs d'alarme et du matériel de lutte contre le feu, information des travailleurs).
-8 L'office peut en outre requérir l'avis technique de la direction de l’inspectorat de la construction.(22)
+8 L'office peut en outre requérir l'avis technique de la direction de l’inspectorat de la construction. (22)
 9 Les compétences du département chargé des autorisations de construire sont réservées pour le surplus.(25)
 Art. 13(19) Entreprises non industrielles
 Procédure de préavis
@@ -201,7 +200,7 @@ compétences de la Caisse nationale suisse d’assurance en cas d’accidents (c
 pour le surplus.
 Source SILGENEVE PUBLIC, 3
 
-rsGE J 1 05.01: Règlement d’application de la loi sur l'inspection et les relations ...
+rsGE J 1 05.01: Règlement d’application de la loi sur l'inspection et les relations du travail ...
 4 Après examen des plans, l’office y appose son visa de préavis et le communique au requérant.
 5 Le préavis de l’office peut être négatif ou positif; il peut être assorti de réserves ou de recommandations.
 6 Si le projet de construction nécessite une autorisation de construire au sens de l'article 1 de la loi sur les
@@ -264,7 +263,7 @@ horaires ou aux autorisations de travail, conformément aux articles 47 de la lo
 l’ordonnance 1.(19)
 Source SILGENEVE PUBLIC, 4
 
-rsGE J 1 05.01: Règlement d’application de la loi sur l'inspection et les relations ...
+rsGE J 1 05.01: Règlement d’application de la loi sur l'inspection et les relations du travail ...
 2 Toute modification apportée à l'horaire doit être annoncée suffisamment tôt aux travailleurs, en principe au
 
 minimum deux semaines avant le changement.
@@ -330,7 +329,7 @@ d'autres lois fédérales ou cantonales.(19)
 6 L'employeur doit fournir à l'office :
 Source SILGENEVE PUBLIC, 5
 
-rsGE J 1 05.01: Règlement d’application de la loi sur l'inspection et les relations ...
+rsGE J 1 05.01: Règlement d’application de la loi sur l'inspection et les relations du travail ...
 a) le règlement contresigné par un représentant de la délégation élue, ou
 b) le règlement établi unilatéralement, accompagné des commentaires des travailleurs. Dans ce dernier cas,
 l'employeur doit démontrer que le règlement a été communiqué aux travailleurs et qu'un délai de quatre
@@ -401,7 +400,7 @@ agit sur délégation de ce dernier, ont le droit d'obtenir des renseignements e
 nécessaire à l'exécution de l'enquête.(19)
 Source SILGENEVE PUBLIC, 6
 
-rsGE J 1 05.01: Règlement d’application de la loi sur l'inspection et les relations ...
+rsGE J 1 05.01: Règlement d’application de la loi sur l'inspection et les relations du travail ...
 
 Art. 39(1) Compétences de la commission des mesures d'accompagnement
 1 La commission des mesures d'accompagnement instituée par l'article 23B du règlement d'exécution de la loi
@@ -417,59 +416,68 @@ Section 2
 
 Conditions de travail et prestations sociales en usage
 
-Art. 40(25) Attestation du respect des usages
-1 L'office délivre l'attestation sur demande de l'entreprise.
-2 Il peut surseoir à la délivrance de l'attestation, si, au moment où l'attestation est demandée, l'office dispose
-d'indices laissant présumer que l'entreprise ne respecte pas les usages. Dans ce cas, l'attestation n'est délivrée
-qu'au terme du contrôle permettant à l'office de constater que l'entreprise respecte les usages applicables à
+Art. 40(29) Entreprises soumises au respect des usages
+1 L'article 25 de la loi détermine les entreprises tenues au respect des usages de leur secteur d'activité.
+2 Sur demande de l'entreprise, l'office prononce une décision constatatoire relative aux usages applicables à
 son secteur d'activité.
-3 La durée de validité de l'attestation délivrée par l'office est de 3 mois, sous réserve de dispositions légales,
-réglementaires ou conventionnelles prévoyant une durée inférieure.
-Art. 40A(25) Exonération de la signature d'un engagement
-1 L'office peut exonérer certaines entreprises de l'obligation de signer un engagement à respecter les usages,
-notamment lorsque, à la connaissance de l'office, elles sont liées par une convention collective de travail en
-vigueur à Genève et en respectent les conditions.
-2 Ces entreprises peuvent néanmoins faire l'objet de contrôles en tout temps par les organes compétents.
-3 En cas de doute quant au respect des conditions d'exonération prévues à l'alinéa 1, la commission paritaire
-instituée par la convention collective de travail concernée est tenue de fournir sur demande de l'office tous les
-renseignements utiles, sous peine des sanctions prévues par l'article 46 de la loi. L’article 2, alinéa 1, lettre e,
-du présent règlement est réservé pour le surplus.
-Art. 41(25) Contrôle du respect des usages
-1 L'office effectue un premier contrôle au moment de la signature de l'engagement à respecter les usages. Par
-la suite, il effectue ou fait effectuer des contrôles réguliers.
-2 En cas de délégation des compétences de contrôle au sens de l'article 26, alinéa 2, de la loi, le contrat de
-prestations précise notamment l'étendue de la délégation, ses objectifs, les modalités de contrôle et de
-coordination ainsi que l'indemnisation.
-Art. 42
+3 Est une disposition conventionnelle au sens de l'article 25, alinéa 1, de la loi une disposition figurant dans la
+convention d'une autorité ou d'une institution de droit public au sens de la loi sur l'organisation des institutions
+de droit public, du 22 septembre 2017.
+4 Est une entreprise participant à l'exécution de travaux au sens de l'article 25, alinéa 2, de la loi toute entreprise
+participant aux travaux, notamment en qualité de contractant (entrepreneur total, général ou principal), de soustraitant ou d'entreprise pratiquant une forme de location de services au sens de l'article 27 de l'ordonnance
+fédérale sur le service de l'emploi et la location de services, du 16 janvier 1991.
+Art. 40A(29) Contrôle du respect des usages
+Principe
+1 Les entreprises soumises au respect des usages au sens de l'article 25 de la loi peuvent, en tout temps, faire
+l'objet d'un contrôle d'office ou d'un contrôle sur requête d'une autorité ou d'une institution de droit public
+chargée de la mise en œuvre du dispositif légal, réglementaire ou conventionnel stipulant l'obligation de
+respecter les usages.
+Organes de contrôle
+2 Le contrôle du respect des usages est effectué par les organes visés à l'article 26 de la loi.
+3 Le contrat de prestations prévu à l'article 26, alinéa 2, de la loi précise notamment l'étendue des pouvoirs
+délégués, les modalités de contrôle, les règles de coordination ainsi que l'indemnisation.
 Etendue du contrôle
-1 Dans le cadre du contrôle du respect des usages, l'employeur est tenu de donner accès à ses locaux à l'office
-ou à la commission paritaire chargée du contrôle par délégation. (19)
-2 Il tient à leur disposition ou fournit à leur demande toutes pièces utiles à l'établissement du respect des usages.
-3 Par pièces utiles, il faut entendre notamment :
+4 L'entreprise est tenue de collaborer au sens de l'article 76 du présent règlement. Elle tient à la disposition des
+organes de contrôle et fournit à leur demande toutes pièces utiles à l'établissement du respect des usages, soit
+notamment :
 a) le règlement d'entreprise;
 b) l'organigramme de l'entreprise;
 c) les contrats de travail;
 d) les horaires effectifs détaillés (durée du travail, début et fin du travail, pauses, jours de congé, vacances);
 e) les attestations de salaire détaillées;
 f) les décomptes de cotisations sociales.
-4 L'office refuse de délivrer l'attestation à l'employeur qui enfreint son obligation de collaborer et ne fournit pas
-les renseignements ou pièces dans le délai imparti; il procède conformément à l’article 42A. (19)
-5 L'office, agissant dans le cadre des contrôles qui relèvent de sa compétence, ou sur requête motivée de la
-commission paritaire compétente, peut au surplus consulter ou se faire remettre toute autre pièce utile,
-notamment :
+5 L'office peut au surplus consulter ou se faire remettre toute autre pièce utile, notamment :
 a) les documents comptables, tels que le grand livre, les livres annexes, le rapport de l'organe de révision,
 les bilans signés ainsi que toute pièce probante permettant d'en vérifier l'exactitude;
 b) les contrats d'assurance;
-c) les déclarations de sinistre.(8)
+c) les déclarations de sinistre.
+Art. 41(29) Exonération de la signature de l'engagement
+1 Les entreprises tenues de signer auprès de l'office un engagement à respecter les usages au sens de l'article
+25, alinéa 3, de la loi peuvent en être exonérées par l'office, notamment lorsque, à la connaissance de l'office,
+elles sont liées par une convention collective de travail en vigueur à Genève et en respectent les conditions.
+2 En cas de doute quant au respect des conditions d'exonération prévues à l'alinéa 1, la commission paritaire
+instituée par la convention collective de travail concernée est tenue de fournir à l'office tous les renseignements
+utiles.
+Art. 42(29) Attestation du respect des usages
 Source SILGENEVE PUBLIC, 7
 
-rsGE J 1 05.01: Règlement d’application de la loi sur l'inspection et les relations ...
+rsGE J 1 05.01: Règlement d’application de la loi sur l'inspection et les relations du travail ...
+1 L'office délivre, sur demande, l'attestation visée à l'article 25, alinéa 3, de la loi dans un délai de 5 jours
+
+ouvrables à compter de la réception d'un dossier complet. Les alinéas 2 et 3 sont réservés.
+2 L'office sursoit à la délivrance de l'attestation, s'il dispose d'indices nécessitant un contrôle approfondi. Dans
+ce cas, l'attestation n'est délivrée qu'au terme du contrôle.
+3 L'office ne délivre pas l'attestation si l'entreprise ne respecte pas les usages, les conteste ou enfreint son
+obligation de collaborer au sens de l'article 76 du présent règlement.
+4 La durée de validité de l'attestation délivrée par l'office est de 3 mois. Sont réservées les dispositions spéciales
+dotant l'attestation d'une durée de validité inférieure.
 Art. 42A(19) Avertissement
-1 En cas d'infractions aux usages ou de refus de renseigner au sens de l’article 42, alinéa 4, l'office notifie à
-l'entreprise un avertissement et lui accorde un délai pour se mettre en conformité.
+1 En cas d'infractions aux usages ou de violation de l'obligation de collaborer au sens de l'article 76 du présent
+règlement, l'organe de contrôle accorde à l'entreprise un délai pour se mettre en conformité. (29)
 2 Si le contrevenant ne donne pas suite dans les délais, l’office prononce les sanctions prévues à l'article 45,
 alinéa 1, de la loi. L'article 16, alinéas 2 et 3, de la loi sur la procédure administrative, du 12 septembre 1985,
 est applicable pour le surplus.
+3 Les autres mesures et sanctions prévues par la loi sont réservées. (29)
 
 Section 2A(19)
 
@@ -512,8 +520,14 @@ d'étendre le champ d'application de la convention collective de travail, du 28 
 Compétences du Conseil d'Etat
 2 Le Conseil d'Etat prononce les décisions d'extension de caractère cantonal.
 Art. 45
+
 Compétences de l'office
+
+Source SILGENEVE PUBLIC, 8
+
+rsGE J 1 05.01: Règlement d’application de la loi sur l'inspection et les relations du travail ...
 1 L'office se tient à la disposition des organisations professionnelles pour la conclusion ou le renouvellement de
+
 conventions collectives. Il conseille les associations d'employeurs et de salariés dans l'application de la
 procédure d'extension.
 2 Il procède pour le compte du Conseil d'Etat à l'instruction des requêtes d'extension ordinaires ou facilitées,
@@ -525,16 +539,12 @@ sont atteints.
 4 Il prépare le texte des décisions de caractère cantonal. L'office peut facturer des frais aux organisations
 professionnelles concernées conformément à l'article 15, alinéa 1, de la loi fédérale permettant d'étendre le
 champ d'application de la convention collective de travail, du 28 septembre 1956. (19)
-Source SILGENEVE PUBLIC, 8
-
-rsGE J 1 05.01: Règlement d’application de la loi sur l'inspection et les relations ...
-
 Art. 46
 Requête d'extension ordinaire
 1 L'extension doit être demandée par toutes les parties signataires et adressée au Conseil d'Etat avec copie
 pour l'office.
 2 Le Conseil d'Etat nomme, le cas échéant, les experts indépendants, au sens de l'article 11 de la loi fédérale
-permettant d'étendre le champ d'application de la convention collective de travail, du 28 septembre 1956. (19)
+permettant d'étendre le champ d'application de la convention collective de travail, du 28 septembre 1956.(19)
 3 Le Conseil d'Etat statue relativement aux frais engendrés par la procédure d'extension. Cette décision est
 assimilée à un jugement exécutoire, conformément à l'article 15 de la loi fédérale permettant d'étendre le champ
 d'application de la convention collective de travail, du 28 septembre 1956. (19)
@@ -553,7 +563,7 @@ refuse de se soumettre à un contrôle de l'organe paritaire.
 d'application, du 7 juillet 1999, précisent la procédure applicable à la nomination de l'organe spécial.
 3 Les frais de contrôle sont supportés par l'employeur ou le travailleur qui a demandé la désignation de l'organe
 spécial de contrôle. Toutefois, lorsque des circonstances particulières le justifient, la chambre des relations
-collectives de travail peut mettre les frais entièrement ou partiellement à la charge des parties. (19)
+collectives de travail peut mettre les frais entièrement ou partiellement à la charge des parties.(19)
 Art. 49
 Documentation
 Afin d'être en mesure de mettre à la disposition des intéressés (organismes officiels et associations
@@ -581,6 +591,10 @@ Art. 50
 Procédure
 La procédure d'adoption des contrats-types de travail est régie par le règlement d'application de la loi
 concernant la chambre des relations collectives de travail, du 7 juillet 1999.
+Source SILGENEVE PUBLIC, 9
+
+rsGE J 1 05.01: Règlement d’application de la loi sur l'inspection et les relations du travail ...
+
 Art. 51
 Commission tripartite
 Le fonctionnement du conseil de surveillance, en qualité de commission tripartite, est régi par les articles 36 à
@@ -595,9 +609,6 @@ Art. 52(25) Organes compétents
 Les différents organes compétents, au sens de l'article 35 de la loi, sont :
 a) l'office;
 b) l'office cantonal de la population et des migrations;
-Source SILGENEVE PUBLIC, 9
-
-rsGE J 1 05.01: Règlement d’application de la loi sur l'inspection et les relations ...
 c) le conseil de surveillance;
 d) les commissions paritaires instituées par les conventions collectives de travail étendues.
 Art. 53
@@ -622,12 +633,11 @@ interviennent en sus de ceux entrepris dans l'exécution habituelle de la conven
 2 Le contrat de prestation précise notamment le type, la fréquence et les modalités des contrôles à effectuer.
 3 Pour l'établissement initial du contrat de prestation, le département peut exiger de la commission paritaire la
 liste et l'étendue des contrôles effectués durant l'année écoulée.
-Art. 56
-Etendue du devoir de renseigner
+Art. 56(29) Etendue du devoir de renseigner
 1 Dans le cadre d'un contrôle, l'employeur est tenu de fournir aux organes compétents tout document utile à
 l'établissement du respect des conditions de travail et de salaire des travailleurs détachés ainsi que toute pièce
-probante permettant d'en vérifier l'exactitude, au sens de l'article 42 du présent règlement.
-2 Les compétences respectives des organes de contrôle sont réglées par l'article 42, alinéas 3 et 4.
+probante permettant d'en vérifier l'exactitude.
+2 L'article 40A, alinéas 4 et 5, est applicable par analogie.
 
 Chapitre IVA
 
@@ -648,6 +658,9 @@ d) les décomptes individuels de salaire visés à l'article 323b du code des ob
 versement de salaire;
 e) les décomptes relatifs aux cotisations et primes d'assurances sociales.
 Art. 56B(8) Collaboration entre autorités et communication des résultats des contrôles
+Source SILGENEVE PUBLIC, 10
+
+rsGE J 1 05.01: Règlement d’application de la loi sur l'inspection et les relations du travail ...
 En application des articles 39C et 39H de la loi, l'office décide des modalités concrètes relatives à la
 collaboration entre les autorités et organisations compétentes, notamment en ce qui concerne la transmission
 des résultats des contrôles effectués.
@@ -660,9 +673,6 @@ mandater des tiers.
 Chapitre IVB Salaire minimum cantonal
 (27)
 
-Source SILGENEVE PUBLIC, 10
-
-rsGE J 1 05.01: Règlement d’application de la loi sur l'inspection et les relations ...
 Art. 56D(27) Travailleurs concernés
 Sont des travailleurs accomplissant habituellement leur travail dans le canton au sens de l'article 39I de la loi
 les travailleurs dont l'activité est accomplie dans le canton soit de manière exclusive, prépondérante ou
@@ -709,22 +719,22 @@ Le répertoire des entreprises du canton de Genève (ci-après : répertoire) es
 sur l'activité exercée par le secteur privé, public et international dans le canton de Genève. Il contient des
 informations relatives aux entreprises, entités, collectivités et établissements qui en dépendent (ci-après :
 entreprises), quelle que soit leur forme juridique.
+Source SILGENEVE PUBLIC, 11
+
+rsGE J 1 05.01: Règlement d’application de la loi sur l'inspection et les relations du travail ...
 Art. 58
 But
 Le répertoire vise en particulier à :
 a) rationaliser la gestion des services de l'administration;
 b) fournir des informations à l'administration et aux particuliers, dans les limites des articles 61 et 62; (19)
 c) mettre à jour le registre fédéral des entreprises et établissements;
-d) servir de base à des travaux de planification, de statistique et d'étude.(19)
+d) servir de base à des travaux de planification, de statistique et d'étude. (19)
 Art. 59
 Contenu
 1 Chaque entreprise ou entité fait l'objet d'un enregistrement contenant les données suivantes :
 a) numéro d'identification;
 b) nom, raison sociale ou enseigne;
 c) adresse topographique;
-Source SILGENEVE PUBLIC, 11
-
-rsGE J 1 05.01: Règlement d’application de la loi sur l'inspection et les relations ...
 d) case postale;
 e) nature juridique;
 f) activité économique;
@@ -736,7 +746,7 @@ k) numéro de téléphone;(19)
 l) numéro de télécopieur;(19)
 m) site Internet et adresse de messagerie électronique;(19)
 n) données indiquant si l'entreprise ou l'entité est liée par une convention collective de travail, respectivement
-un engagement de respecter les usages au sens de l'article 25 de la loi;(26)
+un engagement de respecter les usages au sens de l'article 25 de la loi; (26)
 o) données indiquant le nombre de personnes occupées au sein de l'entreprise ou de l'entité. (26)
 2 L'office met régulièrement à jour les données contenues dans le répertoire. Pour actualiser les données, il
 s'appuie sur l'obligation de renseigner visée à l'article 60 du présent règlement et procède à des enquêtes par
@@ -769,6 +779,9 @@ Art. 63(19) Données non publiques
 communales, cantonales ou fédérales, ainsi qu'à d'autres institutions ou délégataires de tâches publiques.
 3 Sur demande, l’office peut également transmettre ces données aux organisations professionnelles
 concernées par une procédure d'extension de convention collective de travail ou à d'autres personnes privées
+Source SILGENEVE PUBLIC, 12
+
+rsGE J 1 05.01: Règlement d’application de la loi sur l'inspection et les relations du travail ...
 (physiques ou morales), notamment à des fins de recherche. Sauf exception dûment motivée, les données sont
 anonymisées.
 Art. 64(19) Protection des données
@@ -780,16 +793,13 @@ responsabilité pour celles qui ne seraient pas conformes à la réalité.
 
 Chapitre VI
 
-(19)
-
 Emoluments, mesures et sanctions
-Source SILGENEVE PUBLIC, 12
-
-rsGE J 1 05.01: Règlement d’application de la loi sur l'inspection et les relations ...
 
 Section 1
 
 Emoluments et indemnisations
+
+(19)
 
 Art. 66(19) Dispositions générales
 1 L'office peut percevoir des émoluments et indemnités pour les décisions, prestations, mesures et sanctions
@@ -830,6 +840,12 @@ construction, la transformation ou l'aménagement de locaux de travail, locaux s
 entreprises industrielles et non industrielles.
 2 L’émolument est calculé en fonction de la surface des locaux soumis, sur la base du calcul effectué par le
 requérant et joint à la requête, selon le barème suivant :
+m2
+
+fr.
+Source SILGENEVE PUBLIC, 13
+
+rsGE J 1 05.01: Règlement d’application de la loi sur l'inspection et les relations du travail ...
 0
 201
 401
@@ -843,53 +859,6 @@ requérant et joint à la requête, selon le barème suivant :
 3 601
 4 001
 4 501
-
-m2
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-à
-
-200
-400
-800
-1 200
-1 600
-2 000
-2 400
-2 800
-3 200
-3 600
-4 000
-4 500
-5 200
-
-fr.
-100
-110
-120
-140
-160
-180
-200
-220
-240
-260
-280
-330
-370
-Source SILGENEVE PUBLIC, 13
-
-rsGE J 1 05.01: Règlement d’application de la loi sur l'inspection et les relations ...
 5 201
 6 001
 6 801
@@ -926,7 +895,33 @@ dès 32 001
 à
 à
 à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
+à
 
+200
+400
+800
+1 200
+1 600
+2 000
+2 400
+2 800
+3 200
+3 600
+4 000
+4 500
+5 200
 6 000
 6 800
 7 600
@@ -945,6 +940,19 @@ dès 32 001
 27 000
 32 000
 
+100
+110
+120
+140
+160
+180
+200
+220
+240
+260
+280
+330
+370
 420
 460
 500
@@ -1014,6 +1022,9 @@ Art. 69(23) Emolument pour la délivrance de l’attestation relative à l’emp
 à l'article 25, alinéa 1, de la loi.
 2 L'émolument relatif au traitement de la demande reste acquis ou dû, même en cas de rejet ou de retrait de
 cette dernière.
+Source SILGENEVE PUBLIC, 14
+
+rsGE J 1 05.01: Règlement d’application de la loi sur l'inspection et les relations du travail ...
 Art. 69A(19) Emoluments perçus par le service de la main-d’œuvre étrangère
 En matière de main-d'œuvre étrangère, l'office perçoit les émoluments prévus par les dispositions cantonales
 d'exécution de la loi fédérale sur les étrangers, du 16 décembre 2005, et de ses ordonnances. L’article 66 du
@@ -1024,11 +1035,7 @@ noir(21)
 respecté leurs obligations en matière d'annonce et d'autorisation visées à l'article 6 de la loi fédérale concernant
 des mesures en matière de lutte contre le travail au noir, du 17 juin 2005.
 2 Un tarif horaire de 150 francs est appliqué.
-Source SILGENEVE PUBLIC, 14
-
-rsGE J 1 05.01: Règlement d’application de la loi sur l'inspection et les relations ...
 3 En cas de condamnation pénale, le montant facturé des frais de contrôle ne peut sauf exception dépasser le
-
 quintuple de l’amende prononcée. A défaut d’amende, le maximum est égal à la valeur de la sanction sous
 forme de jours-amende.(19)
 Art. 70(13)
@@ -1057,15 +1064,29 @@ Exécution forcée et recours à des tiers(19)
 1 Les frais résultant de l'exécution forcée ou du recours à des tiers, au sens de l'article 44 de la loi, sont mis à
 la charge des intéressés par la notification d'un bordereau.
 2 Ce bordereau peut être frappé d'un recours, conformément à l'article 47 de la loi.
-3 L’article 66, alinéa 9, du présent règlement est applicable pour le surplus.(19)
+3 L’article 66, alinéa 9, du présent règlement est applicable pour le surplus. (19)
+Art. 73A(29) Suspension des travaux
+1 Constituent des violations graves au sens de l'article 44A, alinéa 1, lettre c, de la loi les infractions manifestes
+ou répétées en matière de :
+a) salaire et charges sociales;
+b) durée du travail et du repos;
+c) contributions obligatoires;
+d) protection de la santé et sécurité.
+2 Constituent des violations graves au sens de l'article 44A, alinéa 1, lettre d, de la loi les infractions manifestes
+ou répétées au salaire minimum cantonal.
 Art. 74(19) Liste des entreprises en infraction
 La mise à jour de la liste des entreprises visées à l'article 45, alinéa 3, de la loi est hebdomadaire.
 Art. 75
 Amendes administratives
 1 L'amende prévue par l'article 46 de la loi peut être infligée à toute personne qui, de quelque manière que ce
-soit, entrave ou tente d'entraver la mission de l'autorité compétente.
+soit, entrave ou tente d'entraver la mission de l'autorité compétente ou viole l'obligation de collaborer au sens
+de l'article 76 du présent règlement.(29)
 2 L'employeur répond solidairement des comportements adoptés par ses travailleurs ou ses auxiliaires.
+Source SILGENEVE PUBLIC, 15
+
+rsGE J 1 05.01: Règlement d’application de la loi sur l'inspection et les relations du travail ...
 3 Lorsque l'enquête rendrait nécessaire à l'égard des personnes punissables selon l'alinéa 1 des mesures
+
 d'instruction hors de proportion avec la peine encourue, il est loisible de renoncer à poursuivre ces personnes
 et de condamner à leur place au paiement de l'amende la personne morale, la société en nom collectif ou en
 commandite ou l'entreprise individuelle.
@@ -1074,27 +1095,32 @@ commandite ou l'entreprise individuelle.
 compte du degré de gravité de l'infraction. Le dessein de lucre et les cas de récidive constituent notamment
 des circonstances aggravantes.
 6 L’article 66, alinéa 9, du présent règlement est applicable pour le surplus. (19)
-Art. 76
+Art. 76(29) Violation de l'obligation de collaborer
 Violation du devoir de renseigner
-Constituent des violations du devoir de renseigner :
-a) le refus de fournir des renseignements;
-b) la transmission de renseignements de nature à induire en erreur;
-c) tout procédé manifestement dilatoire.
+1 Constitue une violation du devoir de renseigner :
+a) le refus de fournir les renseignements ou les documents requis;
+b) la transmission de renseignements ou de documents de nature à induire en erreur;
+c) tout procédé dilatoire, dont le non-respect des délais impartis, la production de renseignements incomplets
+ou perlés.
+Opposition au contrôle
+2 Constitue une opposition au contrôle :
+a) l'entrave à l'accès du lieu d'exécution ou d'exploitation;
+b) la fuite ou le déplacement de personnel;
+c) tout autre procédé rendant le contrôle impossible.
 
 Section 3
 
 Sanctions pénales
 
-Art. 77
-Contraventions
-L'office est compétent pour infliger les amendes pénales prévues à l'article 48 de la loi.
+Art. 77(29) Compétence
+L'office est compétent pour :
+a) prononcer les mesures administratives prévues à l'article 39D de la loi;
+b) infliger les contraventions pénales prévues à l'article 48 de la loi.
 
 Chapitre VII
 
 Dispositions finales et transitoires
-Source SILGENEVE PUBLIC, 15
 
-rsGE J 1 05.01: Règlement d’application de la loi sur l'inspection et les relations ...
 Art. 78
 Clause abrogatoire
 Sont abrogés :
@@ -1125,6 +1151,31 @@ Modifications :
 12, 14, 32, 33, 52, 62)
 3. n.t. : 31/a
 4. n.t. : 14/1a
+
+Date
+d'adoption
+
+Entrée en
+vigueur
+
+23.02.2005
+
+03.03.2005
+
+15.02.2006
+30.05.2006
+
+23.02.2006
+30.05.2006
+
+22.08.2006
+13.12.2006
+
+01.09.2006
+01.01.2007
+Source SILGENEVE PUBLIC, 16
+
+rsGE J 1 05.01: Règlement d’application de la loi sur l'inspection et les relations du travail ...
 5. a. : 52/c
 6. n.t. : 66/3
 7. n.t. : 40/1, 69
@@ -1156,32 +1207,38 @@ chap. III), 29, 30, 31, 32, 33, 34, 35, 70
 40/4, 42A, section 2A du chap. IV, 42B,
 42C, 42D, 59/2, 69B/3;
 n.t. : 4, section 2 du chap. II, 10, 11, 12,
+13, 15/2, 15/3, 16, 17, 19/1, 19/3, 19/4,
+20, 21, 22, 26/1, 26/2, 26/3, 26/4, 27/2
+phr. 1, 27/2a, 36, 38/2, 39/2, 42/1, 42/4,
+43, 44, 45/2, 45/4, 46/2, 46/3, 48 (note),
+48/3, 57, 58/b, 58/d, 59/1h, 59/1i, 59/1j,
+59/1m, 60, 61, 62, 63, 64, 65, chap. VI,
+66, 66A, 67, 68 (note), 68/2, 69, 69A,
+69B (note), 71, 72, section 2 du chap. VI,
+73 (note), 73/3, 74, 75/6;
+a. : 9, 14, 38/3, 59/1j, 59/1q (d. : 59/1k-p
+>> 59/1j-o)
+20. n. : 1A; n.t. : 1 (note)
+21. n.t. : rectification selon 7C/1, B 2 05
+(69B (note))
+22. n.t. : 12/8, 13/8
+23. n.t. : 69
+24. n. : 14
+25. n. : 40A;
+n.t. : 1A/2, 1A/3, 2/1 phr. 1, 6/c, 10/4,
+12/9, 13/9, 40, 41, 49/a, 49/b, 52
+26. n. : (d. : 62/3 >> 62/4) 62/3;
+n.t. : 59/1n, 59/1o, 59/2, 60, 62/2
+27. n. : 1A/7, chap. IVB, 56D, 56E, 56F, 56G,
+56H;
+n.t. : 1A/1, 1A/4c, 1A/6, 2/2
+28. n. : 66B/2
 
-Date
-d'adoption
-
-Entrée en
-vigueur
-
-23.02.2005
-
-03.03.2005
-
-15.02.2006
-30.05.2006
-
-23.02.2006
-30.05.2006
-
-22.08.2006
-13.12.2006
 20.02.2007
 23.05.2007
 17.12.2007
 02.04.2008
 
-01.09.2006
-01.01.2007
 20.02.2007
 31.05.2007
 01.01.2008
@@ -1225,36 +1282,6 @@ vigueur
 
 01.07.2015
 
-Source SILGENEVE PUBLIC, 16
-
-rsGE J 1 05.01: Règlement d’application de la loi sur l'inspection et les relations ...
-13, 15/2, 15/3, 16, 17, 19/1, 19/3, 19/4,
-20, 21, 22, 26/1, 26/2, 26/3, 26/4, 27/2
-phr. 1, 27/2a, 36, 38/2, 39/2, 42/1, 42/4,
-43, 44, 45/2, 45/4, 46/2, 46/3, 48 (note),
-48/3, 57, 58/b, 58/d, 59/1h, 59/1i, 59/1j,
-59/1m, 60, 61, 62, 63, 64, 65, chap. VI,
-66, 66A, 67, 68 (note), 68/2, 69, 69A,
-69B (note), 71, 72, section 2 du chap. VI,
-73 (note), 73/3, 74, 75/6;
-a. : 9, 14, 38/3, 59/1j, 59/1q (d. : 59/1k-p
->> 59/1j-o)
-20. n. : 1A; n.t. : 1 (note)
-21. n.t. : rectification selon 7C/1, B 2 05
-(69B (note))
-22. n.t. : 12/8, 13/8
-23. n.t. : 69
-24. n. : 14
-25. n. : 40A;
-n.t. : 1A/2, 1A/3, 2/1 phr. 1, 6/c, 10/4,
-12/9, 13/9, 40, 41, 49/a, 49/b, 52
-26. n. : (d. : 62/3 >> 62/4) 62/3;
-n.t. : 59/1n, 59/1o, 59/2, 60, 62/2
-27. n. : 1A/7, chap. IVB, 56D, 56E, 56F, 56G,
-56H;
-n.t. : 1A/1, 1A/4c, 1A/6, 2/2
-28. n. : 66B/2
-
 27.07.2016
 01.01.2017
 
@@ -1284,3 +1311,13 @@ n.t. : 1A/1, 1A/4c, 1A/6, 2/2
 26.03.2022
 
 Source SILGENEVE PUBLIC, 17
+
+rsGE J 1 05.01: Règlement d’application de la loi sur l'inspection et les relations du travail ...
+29. n. : 42A/3, 73A;
+26.04.2023
+n.t. : 40, 40A, 41, 42, 42A/1, 56, 75/1, 76,
+77
+
+01.06.2023
+
+Source SILGENEVE PUBLIC, 18
