@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/495"
 title: "Ordinanza della SEFRI del 16 agosto 2021 sulla formazione professionale di base Impiegata di commercio / Impiegato di commercio con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/495/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2021-495-20230101-it-xml-3.xml"
+version: "2023-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/495/20230601/it/xml/fedlex-data-admin-ch-eli-cc-2021-495-20230601-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base<br>Impiegata di commercio / Impiegato di commercio<br>con attestato federale di capacità (AFC)
 
-del 16 agosto 2021 (Stato 1° gennaio 2023)
+del 16 agosto 2021 (Stato 1° giugno 2023)
 
 | 68800 | Impiegata di commercio AFC / Impiegato di commercio AFC Kauffrau EFZ/Kaufmann EFZ Employée de commerce CFC / Employé de commerce CFC |
 |---|---|
@@ -431,8 +431,8 @@ Allegato 2
 | 68809 | Logistica e spedizione internazionale (LSI) |  | 8 | 4 | 4 | 16 |
 | 68810 | Assicurazione malattie e assicurazioni sociali |  | 9 | 5 | 2 | 16 |
 | 68811 | Marketing & <br>Comunicazione |  | 6 | 5 | 5 | 16 |
-| 68812 | Industria metalmeccanica ed elettrica (MEM) |  | 6 | 6 | 4 | 16 |
-| 68813 | Industria alimentare |  | 6 | 4 | 6 | 16 |
+| 68812 | Industria metalmeccanica ed elettrica (MEM) |  | 6 | 7 | 3 | 16 |
+| 68813 | Industria alimentare |  | 5 | 4 | 5 | 14 |
 | 68814 | Notariato svizzero |  | 8 | 4 | 4 | 16 |
 | 68815 | Amministrazione pubblica |  | 9 | 5 | 2 | 16 |
 | 68816 | Assicurazione privata |  | 5 | 8 | 3 | 16 |
@@ -448,8 +448,8 @@ Allegato 3
 
 | Numero | Ramo di formazione e d’esame | Numero di giorni (totale) |
 |---|---|---|
-| 68802 | Banca | 16 |
 | 68805 | Servizi e amministrazione (SA) | 10 |
+| 68807 | Commercio | 12 |
 | 68808 | Alberghiero-Gastronomico-Turistico | 16 |
 | 68809 | Logistica e spedizione internazionale (LSI) | 16 |
 | 68815 | Amministrazione pubblica | 16 |
