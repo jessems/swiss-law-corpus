@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "510.62.1"
 title: "RÈGLEMENT d'application de la loi du 8 mai 2012 sur la géoinformation"
 lang: "fr"
-version: "2023-03-01"
-source: "https://www.lexfind.ch/tolv/230280/fr"
+version: "2023-06-01"
+source: "https://www.lexfind.ch/tolv/239115/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24297"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.03.2023 jusqu'au 31.05.2023 (Actuelle)
-Document généré le : 16.05.2023
+Entrée en vigueur dès le 01.06.2023 jusqu'au 30.04.2024 (Actuelle)
+Document généré le : 23.04.2024
 
 RÈGLEMENT
 510.62.1
@@ -44,11 +44,12 @@ compétent(s)).
 
 Art. 2
 
-Coordination (art. 4 LGéo-VD) 4
+Coordination (art. 4 LGéo-VD) 4, 8
 
 1 Le service en charge de la géoinformation[A] a notamment les compétences suivantes :
 
 4
+8
 
 a.
 
@@ -69,12 +70,13 @@ d.
 il est responsable de la mise à jour des catalogues des géodonnées de base (annexes 1 et 2) ;
 
 Modifié par le règlement du 27.11.2019 entré en vigueur le 01.01.2020
+Modifié par le règlement du 10.05.2023 entré en vigueur le 01.06.2023
 
 1
 
 e.
 
-il définit les principes d'élaboration des modèles minimaux de géodonnées ;
+il édicte les principes d'élaboration des modèles minimaux de géodonnées ;
 
 f.
 
@@ -83,8 +85,41 @@ produites par des tiers lorsqu'elles sont utiles à la réalisation de leurs tâ
 
 g.
 
-il édicte les référentiels terminologique, normatif et sémantique des géodonnées de l'administration
-cantonale.
+il édicte les référentiels terminologique, normatif et sémantique, le catalogue et la cartographie des
+géodonnées de l'administration cantonale ;
+
+h.
+
+il réalise des audits de conformité et de qualité des géodonnées et émet dans ce cadre des
+recommandations aux services ;
+
+i.
+
+il édicte les processus transversaux nécessaire à l'intégration des géodonnées dans les
+infrastructures communes de l'ICDG ;
+
+j.
+
+il préavise toute exposition des géodonnées dans l'ICDG et en dehors.
+
+2 Les services spécialisés du canton en charge des géodonnées ont notamment les obligations
+
+suivantes :
+a.
+
+ils soumettent au service en charge de la géoinformation pour validation et enregistrement toute
+création d'une nouvelle géodonnée pérenne ou évolution de son modèle ;
+
+b.
+
+ils respectent le plan global d'assurance qualité émis par le service en charge de la géoinformation et
+établissent un plan de maintenance de chaque géodonnée sous gestion afin d'en garantir la qualité
+dans le temps ;
+
+c.
+
+ils annoncent au service en charge de la géoinformation toute exposition de géodonnées dans l'ICDG
+et en dehors.
 [A] Voir l'organigramme de l'Etat de Vaud
 
 Chapitre II
@@ -115,6 +150,8 @@ registre. Ils sont relevés selon les sources prévues par cette ordonnance.
 [A] Voir l'organigramme de l'Etat de Vaud
 [C] Ordonnance du 31.05.2000 sur le Registre fédéral des bâtiments et des logements (RS 431.841)
 
+2
+
 Art. 4
 
 Délégation de la tenue du Registre des bâtiments
@@ -124,9 +161,10 @@ Délégation de la tenue du Registre des bâtiments
 cumulatives suivantes sont réunies :
 a.
 
+la commune :
+
 b.
 
-la commune :
 -
 
 dispose d'un service technique à même de gérer l'attribution des identificateurs fédéraux de
@@ -146,8 +184,6 @@ le registre communal :
 
 comprend tous les caractères de bâtiment et de logement enregistrés dans le registre des
 bâtiments ; et
-
-2
 
 -
 
@@ -193,6 +229,8 @@ service en charge de la géoinformation[A] doit être garantie.
 minimaux des géodonnées dont elles assument la saisie, la mise à jour et la gestion.
 [A] Voir l'organigramme de l'Etat de Vaud
 
+3
+
 Chapitre IV
 Art. 7
 
@@ -212,8 +250,6 @@ des formats appropriés et conserve les données ainsi transférées en toute s�
 
 minimale de conservation des géodonnées de base.
 [A] Voir l'organigramme de l'Etat de Vaud
-
-3
 
 Art. 8
 
@@ -272,6 +308,8 @@ Niveaux d'autorisation d'accès
 
 1 Les niveaux d'autorisation d'accès suivants sont attribués aux géodonnées de base :
 
+4
+
 a.
 
 niveau A : géodonnées de base accessibles au public ;
@@ -299,8 +337,6 @@ risque de perturber sensiblement le processus de décision ou le fonctionnement 
 b.
 
 risque de compromettre la sécurité ou l'ordre publics ;
-
-4
 
 c.
 
@@ -360,6 +396,8 @@ l'émolument prévu à cet effet est fixé par une décision ou un contrat.
 
 fixe la durée et les conditions d'utilisation.
 
+5
+
 4 Le service compétent peut dispenser d'autorisation l'utilisation de tout ou partie de ses géodonnées
 
 de base.
@@ -380,8 +418,6 @@ Autorisation a posteriori
 1 Lorsque des géodonnées de base sont utilisées de manière illicite, une procédure d'octroi de
 
 l'autorisation est ouverte d'office a posteriori par le service compétent.
-
-5
 
 Art. 17
 
@@ -443,6 +479,8 @@ géodonnées de base sont transmises.
 
 de base.
 
+6
+
 Art. 22
 
 Destruction de données et confiscation des supports
@@ -466,8 +504,6 @@ Services pour les géodonnées de base et les géométadonnées
 1 Les géodonnées de base de niveau d'autorisation d'accès A sont rendues accessibles et utilisables au
 
 moyen de services de consultation.
-
-6
 
 2 Les annexes 1 et 2 désignent les géodonnées de base qui sont rendues disponibles et utilisables au
 
@@ -518,6 +554,8 @@ b.
 
 l'accès risque de compromettre la sécurité ou l'ordre publics.
 
+7
+
 Art. 26
 
 Protection des données, maintien du secret
@@ -542,8 +580,6 @@ elle applique les mêmes prescriptions en matière d'accès et d'utilisation que
 b.
 
 elle indique l'actualité des géodonnées ; et
-
-7
 
 c.
 
@@ -579,6 +615,8 @@ l'article 15, alinéa 2 LGéo-VD[B].
 
 2 Il est notamment compétent pour :
 
+4
+
 a.
 
 administrer le cadastre RDPPF ;
@@ -597,6 +635,10 @@ d.
 établir les plans cantonaux de mise en œuvre du cadastre RDPPF et participer à la préparation des
 conventions-programmes au sens de l'article 21 OCRDP ;
 
+Modifié par le règlement du 27.11.2019 entré en vigueur le 01.01.2020
+
+8
+
 e.
 
 établir le rapport annuel sur l'utilisation des contributions au sens de l'article 22 OCRDP.
@@ -613,9 +655,6 @@ Procédure d'inscription des données 4
 1 Le service responsable du cadastre RDPPF règle par voie de directive la procédure d'inscription des
 
 données au cadastre RDPPF, en particulier les éléments relatifs à :
-
-4
-
 a.
 
 la mise à disposition des données par les services spécialisés compétents du canton ;
@@ -623,10 +662,6 @@ la mise à disposition des données par les services spécialisés compétents d
 b.
 
 l'examen par le service responsable du cadastre RDPPF ;
-
-Modifié par le règlement du 27.11.2019 entré en vigueur le 01.01.2020
-
-8
 
 c.
 
@@ -669,6 +704,12 @@ Extraits du cadastre RDPPF 4
 
 1 Les extraits du cadastre RDPPF ne sont pas certifiés conformes.
 
+4
+
+Modifié par le règlement du 27.11.2019 entré en vigueur le 01.01.2020
+
+9
+
 Chapitre VIII
 
 Mensuration officielle
@@ -695,12 +736,6 @@ prolongée pour une durée maximale de 2 ans à la requête de son auteur.
 mensuration officielle[A] .
 
 [A] Voir l'organigramme de l'Etat de Vaud
-
-4
-
-Modifié par le règlement du 27.11.2019 entré en vigueur le 01.01.2020
-
-9
 
 Art. 29
 
@@ -748,6 +783,7 @@ de grandes périodes.
 3 Lorsque des régions d'estivage ou improductives sont touchées par des mouvements de terrain
 
 permanents, il peut être renoncé à la désignation de ces territoires et à l'établissement d'un périmètre.
+10
 
 Art. 31
 
@@ -776,9 +812,6 @@ En règle générale, pas de délimitation
 
 b. le mouvement est encore actif et ne s'est pas entièrement immobilisé.
 2 La zone d'écrasement doit être intégrée dans le périmètre.
-
-10
-
 3 Lorsque certaines parties d'un immeuble sont seules concernées par le mouvement, tout ou partie de
 
 l'immeuble peut être englobé dans le périmètre.
@@ -830,16 +863,16 @@ d.
 le porteur du titre décerné par l'un des établissements mentionnés ci-après :
 -
 
--
-
--
-
--
-
 Ecole polytechnique fédérale de Zürich (EPFZ) :
 -
 
 Vermessungsingenieur
+
+11
+
+-
+
+-
 
 -
 
@@ -872,9 +905,6 @@ Dipl. Vermessungsingenieur HTL
 Dipl. Ingenieur FH, Fachrichtung Geomatik
 
 Haute Ecole d'Ingénierie et de Gestion du Canton de Vaud, Yverdon-les-Bains (HEIG-VD) :
-
-11
-
 -
 
 Géomètre-technicien ETS
@@ -932,6 +962,8 @@ a.
 
 l'émolument de base ;
 
+12
+
 b.
 
 les frais fixes de traitement ;
@@ -963,8 +995,6 @@ tend à promouvoir ses intérêts ou à soutenir son action ; ou
 d.
 
 est exclusivement destinée à des fins de test.
-
-12
 
 Art. 36
 
@@ -1001,6 +1031,8 @@ Frais fixes de traitement
 
 1 Les émoluments suivants sont perçus au titre de frais fixes de traitement :
 
+2
+
 a.
 
 traitement sous forme analogique ou numérique, non connecté à un réseau (hors ligne) : 50 francs
@@ -1010,6 +1042,10 @@ b.
 
 traitement sous forme numérique, connectée à un réseau (en ligne) : 25 francs pour chaque
 commande enregistrée.
+
+Modifié par le règlement du 08.06.2016 entré en vigueur le 01.09.2016
+
+13
 
 Art. 38
 
@@ -1040,12 +1076,6 @@ Frais de transport
 
 souhait exprimé par l'auteur de la commande, le transport est pris en charge par d'autres prestataires
 de services de transport.
-
-2
-
-Modifié par le règlement du 08.06.2016 entré en vigueur le 01.09.2016
-
-13
 
 Art. 40
 
@@ -1098,7 +1128,13 @@ les entreprises de transports publics selon la législation sur les transports p
 l'alinéa 1 si les demandes d'accès et d'utilisation :
 a.
 
+4
+
 sont manifestement absurdes, abusives ou quérulantes ;
+
+Modifié par le règlement du 27.11.2019 entré en vigueur le 01.01.2020
+
+14
 
 b.
 
@@ -1130,11 +1166,6 @@ nouveaux plans.
 4 Le montant de la participation d'un propriétaire aux frais de mensuration et/ou aux frais de
 
 matérialisation est arrondi, pour chaque immeuble, au franc supérieur.
-4
-
-Modifié par le règlement du 27.11.2019 entré en vigueur le 01.01.2020
-
-14
 
 Art. 43
 
@@ -1174,6 +1205,8 @@ f. Vérification de la mutation :
 national des prix à la consommation du mois d'octobre de l'année écoulée (base
 décembre 2010 = 100).
 
+15
+
 Section III
 Art. 43a
 
@@ -1208,12 +1241,6 @@ Modèles de géodonnées et de représentation
 services spécialisés compétents du canton pour l'établissement des modèles minimaux de
 géodonnées et des modèles de représentation.
 
-4
-
-Modifié par le règlement du 27.11.2019 entré en vigueur le 01.01.2020
-
-15
-
 Art. 46
 
 Abrogation
@@ -1235,16 +1262,16 @@ Annexes 1, 3, 4, 5, 6, 7
 1. Annexe 1
 2. Annexe 2
 
+4
 1
 3
-4
 5
 6
 7
 
+Modifié par le règlement du 27.11.2019 entré en vigueur le 01.01.2020
 Modifié par le règlement du 25.03.2015 entré en vigueur le 01.03.2015
 Modifié par le règlement du 28.03.2018 entré en vigueur le 01.03.2018
-Modifié par le règlement du 27.11.2019 entré en vigueur le 01.01.2020
 Modifié par le règlement du 07.07.2021 entré en vigueur le 01.01.2021
 Modifié par le règlement du 22.06.2022 entré en vigueur le 01.07.2022
 Modifié par le règlement du 01.03.2023 entré en vigueur le 01.03.2023
