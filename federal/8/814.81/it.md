@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordinanza del 18 maggio 2005 concernente la riduzione dei rischi nell'utilizzazione di determinate sostanze, preparati e oggetti particolarmente pericolosi (Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici, ORRPChim)"
 short: "ORRPChim"
 lang: "it"
-version: "2022-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20221201/it/xml/fedlex-data-admin-ch-eli-cc-2005-478-20221201-it-xml-5.xml"
+version: "2023-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20230601/it/xml/fedlex-data-admin-ch-eli-cc-2005-478-20230601-it-xml-16.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente la riduzione dei rischi nell'utilizzazione di determina
 
 (Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici, ORRPChim)
 
-del 18 maggio 2005 (Stato 1° dicembre 2022)
+del 18 maggio 2005 (Stato 1° giugno 2023)
 
 Il Consiglio federale svizzero,
 
@@ -2084,7 +2084,12 @@ L’immissione sul mercato per l’impiego delle sostanze elencate al numero 5 e
 - i. in materiali e oggetti destinati a entrare in contatto con derrate alimentari, se la sostanza è stata inclusa nell’elenco di cui al numero 5 esclusivamente per le seguenti proprietà intrinseche: «cancerogena», «mutagena», «pericolosa per la riproduzione» o «avente altri effetti gravi sulla salute umana»;
 - j. nell’ambito della ricerca e dello sviluppo scientifici;
 - k. di sostanze presenti in preparati la cui concentrazione è inferiore allo 0,1 per cento in massa e incluse nell’elenco di cui al numero 5 sulla base dell’articolo 57 lettere d, e o f del regolamento (CE) n. 1907/2006[^93];
-- l. di sostanze presenti in preparati la cui concentrazione è inferiore ai valori soglia di cui all’allegato I punto 1.1.2.2 del regolamento (CE) n. 1272/2008[^94] che determinano la classificazione del preparato come pericoloso e incluse nell’elenco di cui al numero 5 non sulla base dell’articolo 57 lettere d, e o f del regolamento (CE) n. 1907/2006.
+- l. di sostanze presenti in preparati la cui concentrazione è inferiore ai valori soglia di cui all’allegato I punto 1.1.2.2 del regolamento (CE) n. 1272/2008[^94] che determinano la classificazione del preparato come pericoloso e incluse nell’elenco di cui al numero 5 non sulla base dell’articolo 57 lettere d, e o f del regolamento (CE) n. 1907/2006;
+- m. finalizzato alla manutenzione dei sistemi di trasporto aereo delle Forze aeree svizzere;
+- n.
+  finalizzato alla fabbricazione di prodotti chimici, farmaci o dispositivi medici all’interno di un sistema chiuso, se il fabbricante prova che per un periodo di dieci anni dopo il termine del periodo di transizione per la sostanza elencata al numero 5 capoverso 1 non si verifica:
+  - 1. alcuna emissione nell’ambiente, e
+  - 2. alcuna esposizione delle persone.
 
 <sup>2</sup> Un divieto ai sensi del numero 1 non si applica inoltre:
 
@@ -2132,9 +2137,24 @@ L’immissione sul mercato per l’impiego delle sostanze elencate al numero 5 e
 - d. il luogo di utilizzo;
 - e. il processo in cui viene utilizzato il composto di cromo(VI).
 
+<sup>1ter</sup> Chi impiega una sostanza elencata al numero 5 capoverso 1 o un preparato contenente una di queste sostanze in un processo di fabbricazione secondo il numero 2 capoverso 1 lettera n deve, al termine del periodo di transizione per tale sostanza, fornire all’organo di notifica in caso di altro o primo impiego entro tre mesi:
+
+- a.
+  le seguenti informazioni:
+  - 1. il nome e l’indirizzo dell’utilizzatore,
+  - 2. il luogo di utilizzo,
+  - 3. il nome e il numero CAS della sostanza o il nome del preparato contenente la sostanza e il suo contenuto in massa,
+  - 4. il tipo d’impiego del prodotto fabbricato,
+  - 5. il tipo d’impiego della sostanza e indicazioni in merito alla permanenza della sostanza nel processo di fabbricazione;
+- b. la prova secondo il numero 2 capoverso 1 lettera n che l’impiego della sostanza non comporta alcuna emissione nell’ambiente né alcuna esposizione delle persone.
+
 <sup>2</sup> L’organo di notifica tiene un registro delle notifiche di cui ai capoversi 1 e 1<sup>bis</sup>.
 
-## 4 ...
+## 4 Processo di fabbricazione all’interno di un sistema chiuso
+
+<sup>1</sup> Entro sei mesi dalla ricezione della notifica secondo il numero 3 capoverso 1<sup>ter</sup>, l’organo di notifica, d’intesa con l’UFAM, l’UFSP e la SECO, verifica se l’impiego della sostanza in un processo di fabbricazione all’interno di un sistema chiuso è conforme ai requisiti di cui al numero 2 capoverso 1 lettera n ed emana una decisione di accertamento.
+
+<sup>2</sup> Se i requisiti non sono rispettati occorre presentare, entro sei mesi, una domanda completa secondo il numero 2 capoverso 4. In caso contrario, l’organo di notifica ordina la cessazione del processo di fabbricazione.
 
 ## 5 Elenco delle sostanze di cui al numero 1 e disposizioni transitorie
 
@@ -3733,9 +3753,9 @@ Chi manipola o utilizza prodotti refrigeranti o apparecchi o impianti che conten
 
 #### 3.3.1 Divieto
 
-## È vietata la ricarica con prodotti refrigeranti stabili nell’aria con un potenziale di effetto serra pari o superiore a 2500 in impianti con una capacità pari o superiore a 40 tonnellate di CO<sub>2</sub> equivalenti.
+È vietata la ricarica con prodotti refrigeranti stabili nell’aria con un potenziale di effetto serra pari o superiore a 2500 in impianti con una capacità pari o superiore a 40 tonnellate di CO<sub>2</sub> equivalenti.
 
-### 3.3.2[^151] Deroghe
+#### 3.3.2[^151] Deroghe
 
 Il divieto di cui al numero 3.3.1 non si applica alla ricarica:
 
