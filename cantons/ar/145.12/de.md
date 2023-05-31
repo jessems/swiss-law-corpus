@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "145.12"
 title: "Besoldungsverordnung für die gerichtlichen Organe"
 lang: "de"
-version: "2020-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/145.12/versions/1334/show_as_json"
+version: "2023-06-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/145.12/versions/1507/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2416"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Besoldungsverordnung<br>für die gerichtlichen Organe
 
-vom 13.09.2010 (Stand 01.01.2020)
+vom 13.09.2010 (Stand 01.06.2023)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 
@@ -35,13 +35,17 @@ beschliesst:
 
 ###### Art. 3 Vermittler und Vermittlerinnen
 
-<sup>1</sup> Die jährliche Grundentschädigung für den Vermittler oder die Vermittlerin beträgt Fr. 18 000.–. Diese deckt die ersten 50 erledigten Vermittlungen eines Kalenderjahres. Für jede weitere Vermittlung wird eine Fallpauschale von Fr. 250.– ausgerichtet. \*
+<sup>1</sup> Dem Vermittler oder der Vermittlerin wird eine jährliche Grundentschädigung für eine bestimmte Anzahl Vermittlungen ausgerichtet. Für jede weitere Vermittlung wird eine Fallpauschale von Fr. 250.– ausgerichtet. \*
 
-<sup>1<sup>bis</sup></sup> \*
+<sup>1<sup>bis</sup></sup> Die jährliche Grundentschädigung beträgt je nach Kreis: \*
 
-Für Stellvertreterarbeiten ohne Verfahrensabschluss steht dem Vermittler oder der Vermittlerin eine Entschädigung von Fr. 45.– pro Stunde zu.
+- a) \* Kreis 1 (inkl. 70 Vermittlungen)
+- b) \* Kreis 2 (inkl. 40 Vermittlungen)
+- c) \* Kreis 3 (inkl. 40 Vermittlungen)
 
-<sup>2</sup> Die Grundentschädigung wird am Ende eines Quartals, die Fallpauschalen werden am Jahresende ausbezahlt.
+<sup>2</sup> Für Stellvertreterarbeiten ohne Verfahrensabschluss steht dem Vermittler oder der Vermittlerin eine Entschädigung von Fr. 45.– pro Stunde zu. \*
+
+<sup>3</sup> Die Grundentschädigung wird am Ende eines Quartals, die Fallpauschalen werden am Jahresende ausbezahlt. \*
 
 ###### Art. 3a \* Präsidium Schlichtungsstelle für Miete und nichtlandwirtschaftliche Pacht
 
@@ -159,6 +163,13 @@ Lf. Nr. / Abl. 1174
 | 02.11.2020 | 01.01.2020 | Art. 3a | eingefügt | 1408 / 06.11.2020 |
 | 02.11.2020 | 01.01.2020 | Art. 10 | Titel geändert | 1408 / 06.11.2020 |
 | 02.11.2020 | 01.01.2020 | Art. 10 Abs. 1 | geändert | 1408 / 06.11.2020 |
+| 08.05.2023 | 01.06.2023 | Art. 3 Abs. 1 | geändert | 1482/12.05.2023 |
+| 08.05.2023 | 01.06.2023 | Art. 3 Abs. 1<sup>bis</sup> | geändert | 1482/12.05.2023 |
+| 08.05.2023 | 01.06.2023 | Art. 3 Abs. 1<sup>bis</sup>, a) | eingefügt | 1482/12.05.2023 |
+| 08.05.2023 | 01.06.2023 | Art. 3 Abs. 1<sup>bis</sup>, b) | eingefügt | 1482/12.05.2023 |
+| 08.05.2023 | 01.06.2023 | Art. 3 Abs. 1<sup>bis</sup>, c) | eingefügt | 1482/12.05.2023 |
+| 08.05.2023 | 01.06.2023 | Art. 3 Abs. 2 | geändert | 1482/12.05.2023 |
+| 08.05.2023 | 01.06.2023 | Art. 3 Abs. 3 | eingefügt | 1482/12.05.2023 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -166,10 +177,17 @@ Lf. Nr. / Abl. 1174
 |---|---|---|---|---|
 | Erlass | 13.09.2010 | 01.01.2011 | Erstfassung | 1174 |
 | Art. 3 Abs. 1 | 04.06.2012 | 01.07.2012 | geändert | 1222 / 2012, S. 703 |
+| Art. 3 Abs. 1 | 08.05.2023 | 01.06.2023 | geändert | 1482/12.05.2023 |
 | Art. 3 Abs. 1, a) | 04.06.2012 | 01.07.2012 | aufgehoben | 1222 / 2012, S. 703 |
 | Art. 3 Abs. 1, b) | 04.06.2012 | 01.07.2012 | aufgehoben | 1222 / 2012, S. 703 |
 | Art. 3 Abs. 1, c) | 04.06.2012 | 01.07.2012 | aufgehoben | 1222 / 2012, S. 703 |
 | Art. 3 Abs. 1<sup>bis</sup> | 04.06.2012 | 01.07.2012 | eingefügt | 1222 / 2012, S. 703 |
+| Art. 3 Abs. 1<sup>bis</sup> | 08.05.2023 | 01.06.2023 | geändert | 1482/12.05.2023 |
+| Art. 3 Abs. 1<sup>bis</sup>, a) | 08.05.2023 | 01.06.2023 | eingefügt | 1482/12.05.2023 |
+| Art. 3 Abs. 1<sup>bis</sup>, b) | 08.05.2023 | 01.06.2023 | eingefügt | 1482/12.05.2023 |
+| Art. 3 Abs. 1<sup>bis</sup>, c) | 08.05.2023 | 01.06.2023 | eingefügt | 1482/12.05.2023 |
+| Art. 3 Abs. 2 | 08.05.2023 | 01.06.2023 | geändert | 1482/12.05.2023 |
+| Art. 3 Abs. 3 | 08.05.2023 | 01.06.2023 | eingefügt | 1482/12.05.2023 |
 | Art. 3a | 02.11.2020 | 01.01.2020 | eingefügt | 1408 / 06.11.2020 |
 | Art. 6 Abs. 2 | 24.09.2018 | 01.06.2019 | geändert | 1368 / 2018, S. 1357 |
 | Art. 10 | 02.11.2020 | 01.01.2020 | Titel geändert | 1408 / 06.11.2020 |
