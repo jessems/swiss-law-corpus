@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/469"
 title: "Verordnung vom 18. Mai 2005 über Gebühren für den Bundesvollzug der Chemikaliengesetzgebung (Chemikaliengebührenverordnung, ChemGebV)"
 short: "ChemGebV"
 lang: "de"
-version: "2018-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/469/20180301/de/xml/fedlex-data-admin-ch-eli-cc-2005-469-20180301-de-xml-2.xml"
+version: "2023-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/469/20230601/de/xml/fedlex-data-admin-ch-eli-cc-2005-469-20230601-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über Gebühren für den Bundesvollzug <br>der Chemikaliengesetzge
 
 (Chemikaliengebührenverordnung, ChemGebV)
 
-vom 18. Mai 2005 (Stand am 1. März 2018)
+vom 18. Mai 2005 (Stand am 1. Juni 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -167,6 +167,7 @@ Anhang
 | 2.1 Grundgebühr für einen Stoff und eine Verwendung | 10 000 – 40 000 |
 | 2.2 Zusatzgebühr für einen weiteren Stoff einer Stoffgruppe gemäss Anhang XI Abschnitt 1.5 der Verordnung (EG) Nr. 1907/2006[^9] | <br><br>1 000 – 10 000 |
 | 2.3 Zusatzgebühr für eine zusätzliche Verwendung | 1 000 – 10 000 |
+| 3 Bearbeitung einer Meldung über den Herstellungsprozess in einem geschlossenen System gemäss Anhang 1.17 Ziffer 4 | <br>500–3 000 |
 
 # IV. Gebühren nach der Verordnung über die Gute Laborpraxis <br>vom 18. Mai 2005<sup>[^10]</sup> (GLPV)
 
