@@ -3,15 +3,15 @@ jurisdiction: "UR"
 number: "40.4105"
 title: "GEWÄSSERNUTZUNGSVERORDNUNG"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/89778/de"
+version: "2023-06-01"
+source: "https://www.lexfind.ch/tolv/247872/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18107"
 format: "pdf"
 ---
 
 40.4105
 GEWÄSSERNUTZUNGSVERORDNUNG (GNV)
-(vom 11. November 1992; Stand am 1. Januar 2018)
+(vom 11. November 1992; Stand am 1. Juni 2023)
 
 Der Landrat des Kantons Uri,
 gestützt auf Artikel 47 des Gewässernutzungsgesetzes1,
@@ -47,7 +47,10 @@ b) den Zweck der beantragten Konzession;
 c) die Beschreibung und die Pläne der geplanten Anlagen, Bauten und
 Einrichtungen;
 d) den Betrieb der Anlage.
+3 Konzessionsgesuche zur Nutzung der Wasserkraft oder zur Pumpspeiche-
 
+rung müssen zudem Angaben enthalten über:
+a) den künftigen Werkeigentümer und Betreiber der Wasserkraftanlagen;
 1
 
 RB 40.4101
@@ -55,16 +58,11 @@ RB 40.4101
 1
 
 40.4105
-3 Konzessionsgesuche zur Nutzung der Wasserkraft oder zur Pumpspeiche-
-
-rung müssen zudem Angaben enthalten über:
-a) den künftigen Werkeigentümer und Betreiber der Wasserkraftanlagen;
 b) die Bezeichnung der zu nutzenden Gewässerstrecke mit Angaben über
 das Gefälle, die Wassermenge, die zu gewinnende Kraft, die Restwassermenge, die Art der Ausnützung und die Zweckbestimmung der
 erzeugten Energie;
 c) den Ausweis über die Finanzierung der Anlage;
 d) den Abschluss einer genügenden Haftpflichtversicherung.
-
 4 Konzessionsgesuche zur Wasser- oder Wärmeentnahme aus dem Grund-
 
 wasser oder aus einem Oberflächengewässer müssen zudem Angaben
@@ -96,7 +94,11 @@ Vorentscheid
 1 Der Regierungsrat kann zu wichtigen konzessionsrechtlichen Fragen
 
 einen Vorentscheid treffen, wenn er für die Erteilung der Konzession
+zuständig ist. Andernfalls unterbreitet er die Fragen mit seinem Bericht und
+Antrag dem Landrat.
+2 Ein Vorentscheid ist für die darin behandelten Fragen verbindlich. Vorbe-
 
+halten bleibt in jedem Fall die Einhaltung der gesetzlichen und insbesondere
 Eingefügt durch LRB vom 19. November 2014; in Kraft gesetzt auf den 1. Januar 2015
 (AB vom 28. November 2014).
 3
@@ -107,11 +109,6 @@ Eingefügt durch LRB vom 19. November 2014; in Kraft gesetzt auf den 1. Januar 2
 2
 
 40.4105
-zuständig ist. Andernfalls unterbreitet er die Fragen mit seinem Bericht und
-Antrag dem Landrat.
-2 Ein Vorentscheid ist für die darin behandelten Fragen verbindlich. Vorbe-
-
-halten bleibt in jedem Fall die Einhaltung der gesetzlichen und insbesondere
 der umweltrechtlichen und energiewirtschaftlichen Rahmenbedingungen,
 die im ordentlichen Verfahren zu klären sind.
 Artikel 2c4
@@ -148,6 +145,8 @@ die Verfahren vereinigt.
 
 Bewerber einen anteilsmässigen Kostenvorschuss in der Höhe der für den
 Konkurrenzentscheid zu erwartenden Gebühren und Barauslagen. Bei
+Konzessionserteilung wird er nicht an die Konzessionsgebühren
+angerechnet.
 
 Eingefügt durch LRB vom 19. November 2014; in Kraft gesetzt auf den 1. Januar 2015
 (AB vom 28. November 2014).
@@ -163,8 +162,6 @@ Baudirektion; siehe Organisationsreglement (RB 2.3322).
 3
 
 40.4105
-Konzessionserteilung wird er nicht an die Konzessionsgebühren
-angerechnet.
 3 Wird der Kostenvorschuss nicht innert der gesetzten Frist geleistet,
 
 verwirkt die Bewerberin oder der Bewerber jeden Anspruch auf weitere
@@ -208,6 +205,13 @@ erteilt.
 7 Die Argumente für den Konkurrenzentscheid sind im Konzessionsantrag
 
 an den Landrat umfassend darzulegen.
+Artikel 3
+
+Auflage- und Einspracheverfahren
+
+1 Der Regierungsrat legt das Konzessionsgesuch samt den Unterlagen in
+
+der betroffenen Gemeinde auf und veröffentlicht die Auflage im Amtsblatt
 
 Eingefügt durch LRB vom 19. November 2014; in Kraft gesetzt auf den 1. Januar 2015
 (AB vom 28. November 2014).
@@ -216,23 +220,15 @@ Eingefügt durch LRB vom 19. November 2014; in Kraft gesetzt auf den 1. Januar 2
 4
 
 40.4105
-Artikel 3
-
-Auflage- und Einspracheverfahren
-
-1 Der Regierungsrat legt das Konzessionsgesuch samt den Unterlagen in
-
-der betroffenen Gemeinde auf und veröffentlicht die Auflage im Amtsblatt
 mit dem Hinweis, dass dagegen innert dreissig Tagen bei der entscheidenden Behörde Einsprache erhoben werden kann.
+2 Privatrechtliche Einsprachen entscheidet das Landgerichtspräsidium. Es
 
-2 Privatrechtliche Einsprachen entscheidet der zuständige Landgerichtsprä-
-
-sident. Er kann den Einsprecher auf den ordentlichen Klageweg verweisen,
-wenn dessen Ansprüche nicht klar ausgewiesen sind.
+kann den Einsprecher auf den ordentlichen Klageweg verweisen, wenn
+dessen Ansprüche nicht klar ausgewiesen sind.9
 
 3 Öffentlich-rechtliche Einsprachen entscheidet der Regierungsrat nach den
 
-Bestimmungen der Organisationsverordnung9.
+Bestimmungen der Organisationsverordnung10.
 Artikel 4
 
 Entscheid und Konzessionsurkunde
@@ -265,9 +261,11 @@ Bewilligungsverfahren
 Artikel 6
 Die Bestimmungen über das Konzessionsverfahren sind auf das Bewilligungsverfahren sinngemäss anzuwenden.
 
-9
-
+Fassung gemäss LRB vom 5. September 2018, in Kraft gesetzt auf den 1. Juni 2023 (AB
+vom 14. September 2018).
+10
 RB 2.3321
+9
 
 5
 
@@ -283,7 +281,7 @@ Bauausführung
 1 Die Bauten, Anlagen und weiteren Einrichtungen sind nach den geneh-
 
 migten Plänen und nach den in der Konzessionsurkunde enthaltenen Bedingungen und Auflagen zu erstellen. Die bereinigten Ausführungspläne sind
-ein Jahr nach der Inbetriebnahme des Werkes der zuständigen Direktion 10
+ein Jahr nach der Inbetriebnahme des Werkes der zuständigen Direktion 11
 abzugeben.
 2 Jede Änderung der konzessionierten Bauten, Anlagen und Einrichtungen
 
@@ -296,7 +294,7 @@ Artikel 8
 
 Aufsicht
 
-1 Die zuständige Direktion11 beaufsichtigt den Bau der Anlagen, soweit die
+1 Die zuständige Direktion12 beaufsichtigt den Bau der Anlagen, soweit die
 
 Konzession betroffen ist.
 
@@ -304,30 +302,30 @@ Konzession betroffen ist.
 
 Dauer des Betriebes aufrechterhalten wird. Die Anlagen müssen dauernd
 den Vorschriften des Bundes und des Kantons entsprechen.
-3 Der Konzessionär hat der zuständigen Direktion 12 die zur Kontrolle
+3 Der Konzessionär hat der zuständigen Direktion 13 die zur Kontrolle
 
 notwendigen Angaben, wie Messergebnisse und dergleichen, zu liefern.
 Artikel 9
 
 Besondere Massnahmen
 
-Die zuständige Direktion13 kann jederzeit die erforderlichen Massnahmen
+Die zuständige Direktion14 kann jederzeit die erforderlichen Massnahmen
 anordnen, um erhebliche Schäden oder Gefährdungen zu verhüten oder zu
 beseitigen, die mit dem Betrieb der Anlagen zusammenhängen.
 
 Baudirektion, siehe Organisationsreglement (RB 2.3322).
 Baudirektion, siehe Organisationsreglement (RB 2.3322).
 Baudirektion, siehe Organisationsreglement (RB 2.3322).
-13
+14
 Baudirektion, siehe Organisationsreglement (RB 2.3322).
-10
 11
 12
+13
 
 6
 
 40.4105
-4a. Abschnitt:14 Verfahren der Restwertanerkennung
+4a. Abschnitt:15 Verfahren der Restwertanerkennung
 Artikel 9a
 
 Gesuch
@@ -335,7 +333,7 @@ Gesuch
 1 Der Konzessionär, der im Hinblick auf den Heimfall für eine Modernisie-
 
 rungs- oder Erweiterungsinvestition eine Restwertanerkennung erreichen
-will, hat der zuständigen Direktion15 ein schriftliches Gesuch um Restwertanerkennung mit allen erforderlichen Angaben einzureichen.
+will, hat der zuständigen Direktion16 ein schriftliches Gesuch um Restwertanerkennung mit allen erforderlichen Angaben einzureichen.
 2 Das Gesuch muss insbesondere enthalten:
 
 a) ausführliche Projektunterlagen der geplanten Modernisierungs- oder
@@ -374,9 +372,9 @@ vorzulegen.
 
 Eingefügt durch LRB vom 6. September 2017, in Kraft gesetzt auf den 1. Januar 2018
 (AB vom 15. September 2017).
-15
+16
 Baudirektion, siehe Organisationsreglement (RB 2.3322).
-14
+15
 
 7
 
@@ -392,7 +390,7 @@ Vollzug
 1 Der Regierungsrat vollzieht diese Verordnung.
 2 Im Rahmen des Organisationsrechts kann der Regierungsrat Befugnisse,
 
-die ihm diese Verordnung überträgt, im Einzelfall oder allgemein der zuständigen Direktion16 übertragen.
+die ihm diese Verordnung überträgt, im Einzelfall oder allgemein der zuständigen Direktion17 übertragen.
 Artikel 11
 
 Aufhebung bisherigen Rechts
@@ -404,22 +402,23 @@ Artikel 12
 
 ...
 
-17
+18
 
 Artikel 13
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt 18.
+Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt 19.
+
 Im Namen des Landrates
 Der Präsident: Dr. Hansheiri Inderkum
 Der Kanzleidirektor: Dr. Peter Huber
 
 Baudirektion, siehe Organisationsreglement (RB 2.3322).
 Die Änderung wurde in den betreffenden Erlass eingefügt.
-18
+19
 Vom Regierungsrat in Kraft gesetzt auf den 1. April 1993.
-16
 17
+18
 
 8
