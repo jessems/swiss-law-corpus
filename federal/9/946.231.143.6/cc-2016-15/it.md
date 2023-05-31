@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/15"
 title: "Ordinanza dell' 11 novembre 2015 che istituisce provvedimenti nei confronti della Repubblica Islamica dell'Iran"
 lang: "it"
-version: "2023-05-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20230511/it/xml/fedlex-data-admin-ch-eli-cc-2016-15-20230511-it-xml-2.xml"
+version: "2023-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/15/20230601/it/xml/fedlex-data-admin-ch-eli-cc-2016-15-20230601-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>che istituisce provvedimenti nei confronti della<br>Repubblica Islamica dell’Iran
 
-dell’11 novembre 2015 (Stato 11 maggio 2023)
+dell’11 novembre 2015 (Stato 1° giugno 2023)
 
 Il Consiglio federale svizzero,
 
@@ -60,23 +60,23 @@ Sono soggetti ad autorizzazione:
 - b. i servizi di ogni genere, compresi i servizi finanziari, i servizi di mediazione e la consulenza tecnica, la concessione di mezzi finanziari, nonché investimenti, partecipazioni e joint venture in relazione con la vendita, la fornitura, l’esportazione, il transito, la messa a disposizione, la manutenzione, la fabbricazione o l’impiego di beni, tecnologie e software di cui all’allegato 2.
 - c. l’acquisizione, l’importazione, il transito, il trasporto e la mediazione di beni nucleari, di beni a duplice impiego, di tecnologie e software di cui all’allegato 2 provenienti dall’Iran.
 
-<sup>2</sup> Il capoverso 1 si applica anche ad altri beni che potrebbero essere destinati, totalmente o in parte, alle attività dell’Iran nel campo dell’arricchimento di uranio, del ritrattamento di combustibili nucleari e dell’acqua pesante che non sarebbero conciliabili con il piano d’azione congiunto globale del 14 luglio 2015[^3] sulla questione nucleare iraniana e sulla revoca delle sanzioni internazionali nei confronti dell’Iran (*Joint Comprehensive Plan of Action, JCPOA)*.
+<sup>2</sup> Il capoverso 1 si applica anche ad altri beni che potrebbero essere destinati, totalmente o in parte, alle attività dell’Iran nel campo dell’arricchimento di uranio, del ritrattamento di combustibili nucleari e dell’acqua pesante che non sarebbero conciliabili con il piano d’azione congiunto globale del 14 luglio 2015[^3] sulla questione nucleare iraniana e sulla revoca delle sanzioni internazionali nei confronti dell’Iran (*Joint Comprehensive Plan of Action*, JCPOA).[^4]
 
 <sup>3</sup>
 
-La Segreteria di Stato dell’economia (SECO) rilascia l’autorizzazione per i beni di cui al capoverso 2 e all’allegato 2 parte 1 e per i servizi connessi procedendo secondo l’articolo 16 dell’ordinanza del 3 giugno 2016[^4] sul controllo dei beni a duplice impiego (OBDI)[^5], se:
+La Segreteria di Stato dell’economia (SECO) rilascia l’autorizzazione per i beni di cui al capoverso 2 e all’allegato 2 parte 1 e per i servizi connessi procedendo secondo l’articolo 16 dell’ordinanza del 3 giugno 2016[^5] sul controllo dei beni a duplice impiego (OBDI)[^6], se:
 
-- a. sono soddisfatti i requisiti previsti dalle direttive del 13 novembre 2013, rispettivamente di giugno 2013 del Gruppo dei fornitori nucleari (NSG)[^6];
+- a. sono soddisfatti i requisiti previsti dalle direttive del 13 novembre 2013, rispettivamente di giugno 2013 del Gruppo dei fornitori nucleari (NSG)[^7];
 - b. l’Iran ha concesso per ogni bene fornito i diritti per la verifica dell’impiego finale e del luogo dell’impiego finale e tali diritti possono essere esercitati in modo efficace;
-- c. le attività sono conciliabili con il JCPOA.[^7]
+- c. le attività sono conciliabili con il JCPOA.[^8]
 
-<sup>3bis</sup> La SECO rilascia l’autorizzazione per i beni di cui all’allegato 2 parte 2 e per i servizi connessi se non vi è motivo di ritenere che l’attività possa contribuire totalmente o in parte alle attività dell’Iran nel campo dell’arricchimento di uranio, del ritrattamento di combustibili nucleari e dell’acqua pesante o ad altre attività in ambito nucleare non conciliabili con il JCPOA.[^8]
+<sup>3bis</sup> La SECO rilascia l’autorizzazione per i beni di cui all’allegato 2 parte 2 e per i servizi connessi se non vi è motivo di ritenere che l’attività possa contribuire totalmente o in parte alle attività dell’Iran nel campo dell’arricchimento di uranio, del ritrattamento di combustibili nucleari e dell’acqua pesante o ad altre attività in ambito nucleare non conciliabili con il JCPOA.[^9]
 
-<sup>3ter</sup> L’obbligo di autorizzazione di cui al capoverso 1 lettera b non si applica ai servizi relativi a beni per i quali la SECO ha rilasciato un’autorizzazione secondo il capoverso 3<sup>bis</sup>.[^9]
+<sup>3ter</sup> L’obbligo di autorizzazione di cui al capoverso 1 lettera b non si applica ai servizi relativi a beni per i quali la SECO ha rilasciato un’autorizzazione secondo il capoverso 3<sup>bis</sup>.[^10]
 
-<sup>4</sup> Se previsto dalla risoluzione 2231 (2015) del Consiglio di sicurezza dell’ONU del 20 luglio 2015[^10], la SECO chiede il parere di quest’ultimo o della Commissione congiunta del JCPOA.
+<sup>4</sup> Se previsto dalla risoluzione 2231 (2015)[^11] del Consiglio di sicurezza delle Nazioni Unite, la SECO chiede il parere di quest’ultimo o della Commissione congiunta del JCPOA.[^12]
 
-<sup>5</sup> L’esercizio di un’attività di cui al capoverso 1 deve essere notificato alla SECO entro cinque giorni lavorativi. La SECO comunica l’esercizio dell’attività al Consiglio di sicurezza dell’ONU e dell’Agenzia internazionale per l’energia atomica conformemente alla risoluzione 2231 (2015) del Consiglio di sicurezza dell’ONU.
+<sup>5</sup> L’esercizio di un’attività di cui al capoverso 1 deve essere notificato alla SECO entro cinque giorni lavorativi. La SECO comunica l’esercizio dell’attività al Consiglio di sicurezza delle Nazioni Unite e all’Agenzia internazionale per l’energia atomica conformemente alla risoluzione 2231 (2015).[^13]
 
 ###### Art. 4 Divieto concernente il materiale d’armamento e i beni che potrebbero essere utilizzati per la repressione interna
 
@@ -105,7 +105,7 @@ La SECO può, d’intesa con i competenti uffici del Dipartimento federale degli
 
 <sup>3</sup> È vietato fornire qualsiasi tipo di servizio di controllo o intercettazione di telecomunicazioni o di comunicazioni Internet al governo dell’Iran, ai suoi enti, imprese e agenzie pubblici nonché a qualsiasi persona od organizzazione che agisca per loro conto o sotto la loro direzione.
 
-<sup>4</sup> La SECO autorizza deroghe ai divieti di cui ai capoversi 1 e 2 procedendo secondo l’articolo 27[^11] OBDI[^12], purché i beni e i servizi interessati non siano utilizzati per il controllo e l’intercettazione di Internet e del traffico telefonico.
+<sup>4</sup> La SECO autorizza deroghe ai divieti di cui ai capoversi 1 e 2 procedendo secondo l’articolo 27[^14] OBDI[^15], purché i beni e i servizi interessati non siano utilizzati per il controllo e l’intercettazione di Internet e del traffico telefonico.
 
 # Sezione 3: Restrizioni al finanziamento e alle partecipazioni
 
@@ -118,17 +118,17 @@ Le imprese che intendono concludere accordi con persone od organizzazioni irania
 - a. operano nell’estrazione dell’uranio; o
 - b.
   sviluppano o fabbricano i seguenti beni, tecnologie o software:
-  - 1. materiali nucleari di cui all’articolo 1 dell’ordinanza del 10 dicembre 2004[^13] sull’energia nucleare,
-  - 2. beni, tecnologie e software di cui all’allegato 2 parte 1 OBDI[^14],
+  - 1. materiali nucleari di cui all’articolo 1 dell’ordinanza del 10 dicembre 2004[^16] sull’energia nucleare,
+  - 2. beni, tecnologie e software di cui all’allegato 2 parte 1 OBDI[^17],
   - 3. beni, tecnologie e software di cui all’allegato 2 n.2.
 
 <sup>2</sup> Le imprese di cui al capoverso 1 devono richiedere un’autorizzazione prima di accettare prestiti o crediti da parte di persone od organizzazioni iraniane.
 
-<sup>3</sup> La SECO rilascia un’autorizzazione se le attività sono conciliabili con il JCPOA[^15].
+<sup>3</sup> La SECO rilascia un’autorizzazione se le attività sono conciliabili con il JCPOA[^18].[^19]
 
-<sup>4</sup> Se la risoluzione 2231 (2015) del Consiglio di sicurezza dell’ONU del 20 luglio 2015[^16] lo prevede, la SECO chiede il parere del Consiglio di sicurezza dell’ONU o della Commissione congiunta del JCPOA.
+<sup>4</sup> Se la risoluzione 2231 (2015)[^20] del Consiglio di sicurezza delle Nazioni Unite lo prevede, la SECO chiede il parere del Consiglio di sicurezza delle Nazioni Unite o della Commissione congiunta del JCPOA.[^21]
 
-# Sezione 4: Blocco di valori patrimoniali e divieto di metterli a disposizione
+# Sezione 4: Restrizioni finanziarie[^22]
 
 ###### Art. 7 Blocco degli averi e delle risorse economiche
 
@@ -143,16 +143,27 @@ Le imprese che intendono concludere accordi con persone od organizzazioni irania
 
 <sup>3</sup>
 
-La SECO può in via eccezionale autorizzare prelievi da conti bloccati, trasferimenti di valori patrimoniali bloccati e la liberazione di risorse economiche bloccate per:
+Il divieto di cui al capoverso 2 non si applica alla fornitura di aiuti umanitari e al sostegno di altre attività volte a soddisfare i bisogni umani fondamentali da parte di:
+
+- a. Organizzazione delle Nazioni Unite, anche per il tramite dei suoi programmi, fondi e altri enti e organismi, nonché sue agenzie specializzate e organizzazioni collegate;
+- b. organizzazioni internazionali;
+- c. organizzazioni umanitarie aventi status di osservatore presso l’Assemblea generale delle Nazioni Unite e membri di tali organizzazioni;
+- d. organizzazioni non governative finanziate a livello bilaterale o multilaterale che partecipano ai piani di risposta umanitaria delle Nazioni Unite, ai piani di risposta per i rifugiati, ad altri appelli delle Nazioni Unite o a strutture umanitarie coordinate dall’Ufficio delle Nazioni Unite per il coordinamento degli affari umanitari (OCHA);
+- e. membri del personale, beneficiari di sovvenzioni, organismi affiliati o partner esecutivi delle organizzazioni di cui alle lettere a−d nella misura in cui agiscono in tale veste;
+- f. ogni altro soggetto designato dal comitato competente del Consiglio di sicurezza delle Nazioni Unite.[^23]
+
+<sup>4</sup>
+
+La SECO può eccezionalmente autorizzare prelievi da conti bloccati, trasferimenti di valori patrimoniali bloccati e la liberazione di risorse economiche bloccate se servono a:
 
 - a. prevenire casi di rigore;
 - b. rispettare contratti esistenti;
-- c. rispettare crediti oggetto di una sentenza giudiziaria, amministrativa o arbitrale;
-- d. adempiere agli scopi ufficiali di missioni diplomatiche o consolari iraniane; oppure
-- e. attuare il JCPOA[^17];
-- f. tutelare interessi svizzeri.
+- c. onorare crediti oggetto di una sentenza giudiziaria, amministrativa o arbitrale;
+- d. adempiere agli scopi ufficiali di missioni diplomatiche o consolari iraniane;
+- e. attuare il JCPOA[^24]; o
+- f. tutelare interessi svizzeri.[^25]
 
-<sup>4</sup> La SECO autorizza le deroghe di cui al capoverso 3 d’intesa con gli uffici competenti del DFAE e del Dipartimento federale delle finanze (DFF) e, se del caso, conformemente alle pertinenti risoluzioni del Consiglio di sicurezza dell’ONU.
+<sup>5</sup> La SECO autorizza le deroghe di cui al capoverso 4 d’intesa con gli uffici competenti del DFAE e del Dipartimento federale delle finanze e, se del caso, in conformità alle pertinenti risoluzioni del Consiglio di sicurezza delle Nazioni Unite.[^26]
 
 ###### Art. 8 Obbligo di dichiarazione per i valori patrimoniali bloccati
 
@@ -176,7 +187,7 @@ La SECO può in via eccezionale autorizzare prelievi da conti bloccati, trasferi
 
 <sup>1</sup> L’ingresso in Svizzera o il transito attraverso la Svizzera sono vietati alle persone fisiche di cui agli allegati 5 e 6.
 
-<sup>2</sup> La Segreteria di Stato della migrazione (SEM) può concedere deroghe alle persone fisiche di cui all’allegato 5 in conformità alle decisioni del competente comitato del Consiglio di sicurezza dell’ONU.
+<sup>2</sup> La Segreteria di Stato della migrazione (SEM) può concedere deroghe alle persone fisiche di cui all’allegato 5 in conformità alle decisioni del comitato competente del Consiglio di sicurezza delle Nazioni Unite.[^27]
 
 <sup>3</sup>
 
@@ -188,7 +199,7 @@ La SEM può concedere deroghe alle persone fisiche di cui all’allegato 6:
 
 ###### Art. 11 Divieto di soddisfare determinati crediti
 
-È vietato soddisfare crediti delle seguenti persone fisiche, imprese e organizzazioni se vi è correlazione tra tali crediti e un contratto o un’attività la cui esecuzione viene direttamente o indirettamente impedita od ostacolata da misure previste dalla presente ordinanza, dall’ordinanza del 19 gennaio 2011[^18] che istituisce provvedimenti nei confronti della Repubblica Islamica dell’Iran o dall’ordinanza del 14 febbraio 2007[^19] che istituisce provvedimenti nei confronti della Repubblica Islamica dell’Iran:
+È vietato soddisfare crediti delle seguenti persone fisiche, imprese e organizzazioni se vi è correlazione tra tali crediti e un contratto o un’attività la cui esecuzione viene direttamente o indirettamente impedita od ostacolata da misure previste dalla presente ordinanza, dall’ordinanza del 19 gennaio 2011[^28] che istituisce provvedimenti nei confronti della Repubblica Islamica dell’Iran o dall’ordinanza del 14 febbraio 2007[^29] che istituisce provvedimenti nei confronti della Repubblica Islamica dell’Iran:
 
 - a. persone od organizzazioni iraniane;
 - b. persone fisiche, imprese e organizzazioni di cui agli allegati 5, 6 e 7;
@@ -200,7 +211,7 @@ La SEM può concedere deroghe alle persone fisiche di cui all’allegato 6:
 
 <sup>1</sup> La SECO è responsabile dell’esecuzione degli articoli 2−9 e 11.
 
-<sup>2</sup> Il controllo al confine è di competenza dell’Ufficio federale della dogana e della sicurezza dei confini[^20].
+<sup>2</sup> Il controllo al confine è di competenza dell’Ufficio federale della dogana e della sicurezza dei confini[^30].
 
 <sup>3</sup> La SEM è responsabile dell’esecuzione dell’articolo 10.
 
@@ -214,19 +225,19 @@ La SEM può concedere deroghe alle persone fisiche di cui all’allegato 6:
 
 <sup>3</sup> Le infrazioni agli articoli 9 e 10 LEmb sono perseguite e giudicate dalla SECO; essa può disporre sequestri o confische.
 
-# Sezione 7: Recepimento automatico di liste, pubblicazione e disposizioni finali[^21]
+# Sezione 7: Recepimento automatico di liste, pubblicazione e disposizioni finali[^31]
 
-###### Art. 14[^22] Recepimento automatico di liste delle persone fisiche, imprese e organizzazioni soggette alle sanzioni
+###### Art. 14[^32] Recepimento automatico di liste delle persone fisiche, imprese e organizzazioni soggette alle sanzioni
 
 Le liste delle persone fisiche, imprese e organizzazioni, emanate o aggiornate dal Consiglio di sicurezza delle Nazioni Unite (allegato 5), sono recepite automaticamente.
 
-###### Art. 14a[^23] Pubblicazione
+###### Art. 14a[^33] Pubblicazione
 
 Le voci secondo gli allegati 5–7 non sono pubblicate né nella Raccolta ufficiale delle leggi federali (RU) né nella Raccolta sistematica del diritto federale (RS).
 
 ###### Art. 15 Diritto previgente: abrogazione
 
-L’ordinanza del 19 gennaio 2011[^24] che istituisce provvedimenti nei confronti della Repubblica Islamica dell’Iran è abrogata.
+L’ordinanza del 19 gennaio 2011[^34] che istituisce provvedimenti nei confronti della Repubblica Islamica dell’Iran è abrogata.
 
 ###### Art. 16 Entrata in vigore
 
@@ -241,8 +252,8 @@ Allegato 1
 ## Beni, tecnologie e software
 
 - 1. Sistemi completi di razzi e aeromobili senza pilota, compresi sottosistemi completi.
-- 2. Beni giusta l’allegato 2, 2a parte OBDI[^25] dal numero di controllo delle esportazioni codice 101–199.
-- 3. Tutti i beni rimanenti che possono essere impiegati in relazione con sistemi di razzi e con aeromobili senza pilota, giusta il punto 3, e quelli contemplati dall’allegato 2, 2*a* parte OBDI, dall’allegato 3 OBDI e dall’allegato 1 dell’ordinanza del 25 febbraio 1998[^26] concernente il materiale bellico (OMB).
+- 2. Beni giusta l’allegato 2, 2a parte OBDI[^35] dal numero di controllo delle esportazioni codice 101–199.
+- 3. Tutti i beni rimanenti che possono essere impiegati in relazione con sistemi di razzi e con aeromobili senza pilota, giusta il punto 3, e quelli contemplati dall’allegato 2, 2*a* parte OBDI, dall’allegato 3 OBDI e dall’allegato 1 dell’ordinanza del 25 febbraio 1998[^36] concernente il materiale bellico (OMB).
 - [tab]
 
 Allegato 2
@@ -253,8 +264,8 @@ Allegato 2
 
 ## A. Beni, tecnologie e software
 
-- 1. Materiali nucleari di cui all’articolo 1 dell’ordinanza del 10 dicembre 2004[^27] sull’energia nucleare.
-- 2. Beni, tecnologie e software di cui all’allegato 2 parte 1 OBDI<sup>[^28]</sup>.
+- 1. Materiali nucleari di cui all’articolo 1 dell’ordinanza del 10 dicembre 2004[^37] sull’energia nucleare.
+- 2. Beni, tecnologie e software di cui all’allegato 2 parte 1 OBDI<sup>[^38]</sup>.
 - 3. Beni, tecnologie e software di cui all’allegato 2 OBDI dal numero di controllo delle esportazioni codice 201-299.
 
 ## B. Altri beni
@@ -374,7 +385,7 @@ Allegato 3
 
 # Beni che possono essere utilizzati per la repressione interna
 
-- 1 Bombe e bombe a mano non menzionate nell’allegato 1 OMB[^29] e nell’allegato 3 OBDI[^30].
+- 1 Bombe e bombe a mano non menzionate nell’allegato 1 OMB[^39] e nell’allegato 3 OBDI[^40].
 - 2
   I seguenti veicoli, fatta eccezione per i veicoli appositamente progettati per la lotta antincendio:
   - 2.1 veicoli dotati di cannone ad acqua appositamente progettati o modificati a fini antisommossa;
@@ -477,11 +488,11 @@ Allegato 5
 
 (art. 7 cpv. 1, 10 cpv. 1 e 2, 11 lett. b, 14 e 14*a*)
 
-# Persone fisiche soggette alle sanzioni finanziarie e al divieto di entrata e di transito; imprese e organizzazioni soggette alle sanzioni finanziarie[^31]
+# Persone fisiche soggette alle sanzioni finanziarie e al divieto di entrata e di transito; imprese e organizzazioni soggette alle sanzioni finanziarie[^41]
 
 **Nota bene**
 
-1. Il presente allegato corrisponde alle liste delle persone fisiche, imprese e organizzazioni indicate dal Consiglio di sicurezza delle Nazioni Unite[^32].
+1. Il presente allegato corrisponde alle liste delle persone fisiche, imprese e organizzazioni indicate dal Consiglio di sicurezza delle Nazioni Unite[^42].
 
 2. In generale, la SECO inserisce le liste nella banca dati SESAM (SECO Sanctions Management) il giorno feriale successivo al comunicato delle Nazioni Unite.
 
@@ -489,45 +500,55 @@ Allegato 6
 
 (art. 7 cpv. 1, 10 cpv. 1 e 3, 11 lett. b)
 
-# Persone fisiche interessate dalle sanzioni finanziarie e dal divieto di ingresso e di transito nonché imprese e organizzazioni interessate dalle sanzioni finanziarie[^33]
+# Persone fisiche interessate dalle sanzioni finanziarie e dal divieto di ingresso e di transito nonché imprese e organizzazioni interessate dalle sanzioni finanziarie[^43]
 
 Allegato 7
 
 (art. 7 cpv. 1 e 11 lett. b)
 
-# Persone fisiche interessate dalle sanzioni finanziarie[^34]
+# Persone fisiche interessate dalle sanzioni finanziarie[^44]
 
 [^1]: RS 946.231
 [^2]: Correzione del 25 ago. 2020 (RU 2020 3607).
-[^3]: Il testo del piano d’azione congiunto globale è contenuto nell’all. A della risoluzone dell’ONU 2231 (2015). I testi delle risoluzioni del Consiglio di sicurezza delle Nazioni Unite sono consultabili in francese e in inglese al seguente indirizzo Internet: www.un.org > Peace and Security > Security Council > Documents > Resolutions.
-[^4]: RS 946.202.1.
-[^5]: Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° lug. 2016.
-[^6]: Le direttive del Gruppo dei fornitori nucleari sono consultabili in francese e in inglese al seguente indirizzo Internet: www.nuclearsuppliersgroup.org > Directives.
-[^7]: Nuovo testo giusta il n. I dell’O del 18 mag. 2016, in vigore dal 18 mag. 2016 (RU 2016 1479).
-[^8]: Introdotto dal n. I dell’O del 18 mag. 2016, in vigore dal 18 mag. 2016 (RU 2016 1479).
+[^3]: Il testo del piano d’azione congiunto globale è contenuto nell’allegato A della risoluzione 2231 (2015) del Consiglio di sicurezza delle Nazioni Unite. La risoluzione è consultabile in francese e inglese all’indirizzo www.un.org/securitycouncil/fr > Sanctions > Comité des sanctions > Résolutions.
+[^4]: Nuovo testo giusta il n. I 9 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
+[^5]: RS 946.202.1
+[^6]: Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° lug. 2016.
+[^7]: Le direttive del Gruppo dei fornitori nucleari sono consultabili in francese e in inglese al seguente indirizzo Internet: www.nuclearsuppliersgroup.org > Directives.
+[^8]: Nuovo testo giusta il n. I dell’O del 18 mag. 2016, in vigore dal 18 mag. 2016 (RU 2016 1479).
 [^9]: Introdotto dal n. I dell’O del 18 mag. 2016, in vigore dal 18 mag. 2016 (RU 2016 1479).
-[^10]: I testi delle risoluzioni del Consiglio di sicurezza delle Nazioni Unite sono consultabili in francese e in inglese al seguente indirizzo Internet: www.un.org > Peace and Security > Security Council > Documents > Resolutions.
-[^11]: Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° lug. 2016.
-[^12]: RS 946.202.1
-[^13]: RS 732.11
-[^14]: RS 946.202.1. Il contenuto dell’all. 2 OBDI è disponibile al seguente indirizzo Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
-[^15]: Il testo del piano d’azione congiunto globale è contenuto nell’allegato A della risoluzione dell’ONU 2231 (2015). I testi delle risoluzioni del Consiglio di sicurezza delle Nazioni Unite sono consultabili in francese e in inglese al seguente indirizzo Internet: www.un.org > Peace and Security > Security Council > Documents > Resolutions.
-[^16]: I testi delle risoluzioni del Consiglio di sicurezza delle Nazioni Unite sono consultabili in francese e in inglese al seguente indirizzo Internet: www.un.org > Peace and Security > Security Council > Documents > Resolutions.
-[^17]: Il testo del piano d’azione congiunto globale è contenuto nell’allegato A della risoluzione dell’ONU 2231 (2015). I testi delle risoluzioni del Consiglio di sicurezza delle Nazioni Unite sono consultabili in francese e in inglese al seguente indirizzo Internet: www.un.org > Peace and Security > Security Council > Documents > Resolutions.
-[^18]: [RU 2011 383; 2012 3869; 2013 255 n. I 1, 955, 2155, 3285, 5499;2014 3055,3365, 4697;2015 1369, 2727, 2843]
-[^19]: [RU 2007 403; 2008 1821, 4101; 2010 2879, 3569]
-[^20]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
-[^21]: Nuovo testo giusta il n. I 12 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
-[^22]: Nuovo testo giusta il n. I 12 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
-[^23]: Introdotto dal n. I 12 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
-[^24]: [RU 2011 383; 2012 3869; 2013 255 n. I 1, 955, 2155, 3285, 5499;2014 3055,3365, 4697;2015 1369, 2727, 2843]
-[^25]: RS 946.202.1
-[^26]: RS 514.511
-[^27]: RS 732.11
-[^28]: RS 946.202.1
-[^29]: RS 514.511
-[^30]: RS 946.202.1. L’all. 3 OBDI può essere consultato sul seguente indirizzo Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
-[^31]: Non pubblicato nella RU. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/435 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^32]: La lista è consultabile ai seguenti indirizzi Internet: www.un.org/en/sc/ > 2231 (2015) > 2231 list.
-[^33]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/227 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^34]: Non pubblicato nella RU. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/435 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^10]: Introdotto dal n. I dell’O del 18 mag. 2016, in vigore dal 18 mag. 2016 (RU 2016 1479).
+[^11]: La risoluzione è consultabile in francese e inglese all’indirizzo www.un.org/securitycouncil/fr > Sanctions > Comité des sanctions > Résolutions.
+[^12]: Nuovo testo giusta il n. I 9 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
+[^13]: Nuovo testo giusta il n. I 9 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
+[^14]: Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° lug. 2016.
+[^15]: RS 946.202.1
+[^16]: RS 732.11
+[^17]: RS 946.202.1. Il contenuto dell’all. 2 OBDI è disponibile al seguente indirizzo Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
+[^18]: Il testo del piano d’azione congiunto globale è contenuto nell’allegato A della risoluzione 2231 (2015) del Consiglio di sicurezza delle Nazioni Unite. La risoluzione è consultabile in francese e inglese all’indirizzo www.un.org/securitycouncil/fr > Sanctions > Comité des sanctions > Résolutions.
+[^19]: Nuovo testo giusta il n. I 9 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
+[^20]: La risoluzione è consultabile in francese e inglese all’indirizzo www.un.org/securitycouncil/fr > Sanctions > Comité des sanctions > Résolutions.
+[^21]: Nuovo testo giusta il n. I 9 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
+[^22]: Nuovo testo giusta il n. I 9 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
+[^23]: Nuovo testo giusta il n. I 9 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
+[^24]: Il testo del piano d’azione congiunto globale è contenuto nell’allegato A della risoluzione 2231 (2015) del Consiglio di sicurezza delle Nazioni Unite. La risoluzione è consultabile in francese e inglese all’indirizzo www.un.org/securitycouncil/fr > Sanctions > Comité des sanctions > Résolutions.
+[^25]: Nuovo testo giusta il n. I 9 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
+[^26]: Introdotto dal n. I 9 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
+[^27]: Nuovo testo giusta il n. I 9 dell’O del 26 apr. 2023 concernente la deroga a determinate misure coercitive ai fini della fornitura di aiuti umanitari e del sostegno di altre attività volte a soddisfare i bisogni umani fondamentali, in vigore dal 1° giu. 2023 (RU 2023 236).
+[^28]: [RU 2011 383; 2012 3869; 2013 255 n. I 1, 955, 2155, 3285, 5499;2014 3055,3365, 4697;2015 1369, 2727, 2843]
+[^29]: [RU 2007 403; 2008 1821, 4101; 2010 2879, 3569]
+[^30]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
+[^31]: Nuovo testo giusta il n. I 12 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
+[^32]: Nuovo testo giusta il n. I 12 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
+[^33]: Introdotto dal n. I 12 dell’O del 4 mar. 2016 sul recepimento automatico delle liste di sanzioni del Consiglio di sicurezza delle Nazioni Unite, in vigore dal 4 mar. 2016 (RU 2016 671).
+[^34]: [RU 2011 383; 2012 3869; 2013 255 n. I 1, 955, 2155, 3285, 5499;2014 3055,3365, 4697;2015 1369, 2727, 2843]
+[^35]: RS 946.202.1
+[^36]: RS 514.511
+[^37]: RS 732.11
+[^38]: RS 946.202.1
+[^39]: RS 514.511
+[^40]: RS 946.202.1. L’all. 3 OBDI può essere consultato sul seguente indirizzo Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
+[^41]: Non pubblicato nella RU. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/435 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^42]: La lista è consultabile ai seguenti indirizzi Internet: www.un.org/en/sc/ > 2231 (2015) > 2231 list.
+[^43]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/227 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^44]: Non pubblicato nella RU. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/435 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
