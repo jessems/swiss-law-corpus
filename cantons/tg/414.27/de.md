@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "414.27"
 title: "Personalreglement der Pädagogischen Hochschule Thurgau"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/214085/de"
+version: "2023-06-01"
+source: "https://www.lexfind.ch/tolv/237304/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32127"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 414.27
 
 Personalreglement der Pädagogischen Hochschule Thurgau
-vom 3. September 2018 (Stand 1. Januar 2022)
+vom 3. September 2018 (Stand 1. Juni 2023)
 
 Erlassen vom Hochschulrat der Pädagogischen Hochschule Thurgau gestützt auf
 § 13 Abs. 1 Ziff. 3 des Gesetzes über die tertiäre Bildung (Tertiärbildungsgesetz)1).
@@ -143,9 +143,8 @@ Rechtsnatur, Form
 Zuständigkeit
 1 Die Mitglieder der Hochschulleitung werden vom Hochschulrat angestellt.
 2 Dozenten und Dozentinnen, Lehrbeauftragte, Wissenschaftliche Mitarbeiter und
-Mitarbeiterinnen und Wissenschaftliche Assistenten und Assistentinnen werden auf
-Antrag des verantwortlichen Mitgliedes der Hochschulleitung vom Rektor oder der
-Rektorin angestellt. *
+Mitarbeiterinnen und Wissenschaftliche Assistenten und Assistentinnen sowie Fachpersonal mit Führungsfunktion werden auf Antrag des verantwortlichen Mitgliedes
+der Hochschulleitung vom Rektor oder der Rektorin angestellt. *
 3 Das übrige Personal wird auf Antrag des oder der Personalverantwortlichen vom
 zuständigen Mitglied der Hochschulleitung angestellt.
 4 Die Anstellungskompetenz beinhaltet auch die Zuständigkeit zur Beendigung des
@@ -158,18 +157,15 @@ RB 170.1
 3
 
 414.27
-§ 11
 
 Personalreglement PHTG
 
+§ 11
 Voraussetzungen für Dozenten und Dozentinnen
-
-Dozenten und Dozentinnen verfügen über einen Hochschulabschluss im zu unterrichtenden Fachgebiet, über hochschuldidaktische Qualifikationen sowie in der Regel über ein Lehrdiplom und Unterrichtserfahrung.
+1 Dozenten und Dozentinnen verfügen über einen Hochschulabschluss im zu unterrichtenden Fachgebiet, über hochschuldidaktische Qualifikationen sowie in der Regel über ein Lehrdiplom und Unterrichtserfahrung.
 2 Die Hochschulleitung kann ergänzende Regelungen erlassen. Sie entscheidet über
 die Gleichwertigkeit von Abschlüssen. Im Übrigen entscheidet der Rektor oder die
 Rektorin.
-1
-
 § 12
 Voraussetzungen für Lehrbeauftragte
 1 Für Lehrbeauftragte gelten bei der Anstellung in der Regel die gleichen Voraussetzungen wie für Dozenten und Dozentinnen.
@@ -237,23 +233,21 @@ von Dozenten und Dozentinnen sowie Lehrbeauftragten beidseitig nur auf Ende Janu
 5
 
 414.27
-§ 20
-1
 
 Personalreglement PHTG
 
+§ 20
 Kündigungsfrist für Mitglieder der Hochschulleitung
-
-Die Kündigungsfrist für Mitglieder der Hochschulleitung beträgt sechs Monate. *
-
+1 Die Kündigungsfrist für Mitglieder der Hochschulleitung beträgt sechs Monate. *
 § 21
 Kündigungsadressaten
 1 Kündigungen sind an folgende Stellen zu richten:
 1.
 Kündigungen von Mitgliedern der Hochschulleitung: an den Präsidenten oder
 die Präsidentin des Hochschulrates
-2. * Kündigungen von Dozenten und Dozentinnen, Lehrbeauftragten, Wissenschaftlichen Mitarbeitern und Mitarbeiterinnen sowie Wissenschaftlichen
-Assistenten und Assistentinnen: an den Rektor oder die Rektorin
+2. * Kündigungen von Dozenten und Dozentinnen, Lehrbeauftragten, Wissenschaftlichen Mitarbeitern und Mitarbeiterinnen und Wissenschaftlichen
+Assistenten und Assistentinnen sowie Fachpersonal mit Führungsfunktion: an
+den Rektor oder die Rektorin
 3.
 Kündigungen des übrigen Personals: an das jeweilige Mitglied der Hochschulleitung
 
@@ -276,7 +270,6 @@ für unbezahlten Urlaub eingereicht werden.
 1 Für Personen mit Lehrverpflichtung gelten für den Bezug eines Vaterschaftsurlaubes gemäss § 22a BesVO oder eines Betreuungsurlaubes gemäss § 22b BesVO die
 Bestimmungen von § 33b und § 33c RSV BM sinngemäss.
 2 Für das übrige Personal gelten § 50a und § 50b RSV sinngemäss.
-
 1)
 
 6
@@ -285,21 +278,16 @@ RB 413.141
 
 Personalreglement PHTG
 
-§ 24
-
 414.27
 
+§ 24
 Personalförderung
-
-Mit Mitarbeitern und Mitarbeiterinnen findet regelmässig ein Mitarbeitendengespräch statt.
+1 Mit Mitarbeitern und Mitarbeiterinnen findet regelmässig ein Mitarbeitendengespräch statt.
 2 Der Hochschulrat erlässt ergänzende Richtlinien.
-1
-
 § 25
 Weiterbildungssemester
 1 Der Hochschulrat kann unbefristet angestellten Personen, die an der Pädagogischen
-Hochschule während mindestens zehn Dienstjahren, davon die letzten fünf Jahre
-ohne Unterbruch, für durchschnittlich mindestens 50 % als Dozent oder Dozentin,
+Hochschule während mindestens zehn Dienstjahren, davon die letzten fünf Jahre ohne Unterbruch, für durchschnittlich mindestens 50 % als Dozent oder Dozentin,
 Rektor oder Rektorin, Prorektor oder Prorektorin angestellt waren, alle zehn Jahre
 ein bezahltes Weiterbildungssemester gewähren. *
 2 Ein Weiterbildungssemester kann nur bewilligt werden, wenn
@@ -329,15 +317,12 @@ Schulen oder aus Thurgauer Schulgemeinden, der hierbei zu beachtenden Pensengren
 7
 
 414.27
-§ 26
 
 Personalreglement PHTG
 
+§ 26
 Dienstaltersgeschenk
-
-Für Dienstaltersgeschenke werden die vor dem Übertritt ununterbrochen geleisteten Dienstjahre beim Kanton oder in Thurgauer Schulgemeinden angerechnet.
-1
-
+1 Für Dienstaltersgeschenke werden die vor dem Übertritt ununterbrochen geleisteten Dienstjahre beim Kanton oder in Thurgauer Schulgemeinden angerechnet.
 § 27
 Erfindungen, Urheberrechte
 1 Der Pädagogischen Hochschule stehen in Bezug auf immaterielle Güter, die in
@@ -477,16 +462,13 @@ vom Hochschulrat erlassenen Richtlinien Entschädigungen ausgerichtet.
 
 Personalreglement PHTG
 
-§ 38
-
 414.27
 
+§ 38
 Inkonvenienzzulagen
-
-Für angeordnete Arbeit an Samstagen und an Ruhetagen oder zwischen 20 Uhr und
+1 Für angeordnete Arbeit an Samstagen und an Ruhetagen oder zwischen 20 Uhr und
 6 Uhr kann die Hochschulleitung für bestimmte Funktionen des Fachpersonals eine
 Zulage von Fr. 6.94 pro Stunde1) oder eine Zeitgutschrift von 16⅔ % vorsehen, sofern diese nicht bereits mit der Grundbesoldung abgegolten wird. Sie kann stattdessen pauschale Entschädigungen festlegen.
-1
 
 5. Pflichten der Mitarbeiter und Mitarbeiterinnen
 § 39
@@ -504,8 +486,7 @@ Festlegung der Pensen für Dozenten und Dozentinnen sowie Lehrbeauftragte
 oder eine Pensenbandbreite festgelegt werden.
 2 Liegt der obere Wert des Beschäftigungsgrads unter 50 %, so ist eine Pensenbandbreite festzulegen, zwischen deren oberem und unterem Wert nicht mehr als 20 %
 einer vollen Anstellung liegen darf.
-3 Liegt der obere Wert des Beschäftigungsgrads zwischen 50 % und 100 %, so ist
-eine Pensenbandbreite festzulegen, zwischen deren oberem und unterem Wert nicht
+3 Liegt der obere Wert des Beschäftigungsgrads zwischen 50 % und 100 %, so ist eine Pensenbandbreite festzulegen, zwischen deren oberem und unterem Wert nicht
 mehr als 30 % einer vollen Anstellung liegen darf.
 § 41
 Weiterbildung
@@ -584,10 +565,12 @@ Erlass
 § 7 Abs. 1
 § 9 Abs. 3
 § 10 Abs. 2
+§ 10 Abs. 2
 § 15 Abs. 1
 § 17 Abs. 4
 § 19 Abs. 1
 § 20 Abs. 1
+§ 21 Abs. 1, 2.
 § 21 Abs. 1, 2.
 § 22 Abs. 2
 § 23 Abs. 2
@@ -626,11 +609,13 @@ Beschluss
 25.11.2021
 25.11.2021
 25.11.2021
+08.05.2023
 25.11.2021
 25.11.2021
 25.11.2021
 25.11.2021
 25.11.2021
+08.05.2023
 25.11.2021
 25.11.2021
 25.11.2021
@@ -666,11 +651,13 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.01.2022
+01.06.2023
 01.01.2022
 01.01.2022
 01.01.2022
 01.01.2022
 01.01.2022
+01.06.2023
 01.01.2022
 01.01.2022
 01.01.2022
@@ -697,6 +684,8 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -746,11 +735,13 @@ Amtsblatt
 49/2021
 49/2021
 49/2021
+22/2023
 49/2021
 49/2021
 49/2021
 49/2021
 49/2021
+22/2023
 49/2021
 49/2021
 49/2021
