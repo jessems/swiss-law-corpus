@@ -4,8 +4,8 @@ sr: "946.231.169.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/295"
 title: "Verordnung vom 13. Mai 2009 über Massnahmen gegenüber Somalia"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/295/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2009-295-20220101-de-xml-2.xml"
+version: "2023-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/295/20230601/de/xml/fedlex-data-admin-ch-eli-cc-2009-295-20230601-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,11 +13,11 @@ format: "akn"
 
 Verordnung <br>über Massnahmen gegenüber Somalia
 
-vom 13. Mai 2009 (Stand am 1. Januar 2022)
+vom 13. Mai 2009 (Stand am 1. Juni 2023)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf Artikel 2 des Embargogesetzes vom 22. März 2002[^1] (EmbG), <br>in Ausführung der Resolutionen 733 (1992), 1356 (2001), 1425 (2002), 1744 (2007), 1772 (2007), 1844 (2008), 1846 (2008), 1851 (2008), 1863 (2009), 2036 (2012), 2060 (2012) und 2093 (2013)[^2] des Sicherheitsrats der Vereinten Nationen,[^3]
+gestützt auf Artikel 2 des Embargogesetzes vom 22. März 2002[^1] (EmbG), <br>in Ausführung der Resolutionen 733 (1992), 1356 (2001), 1425 (2002), 1744 (2007), 1772 (2007), 1844 (2008), 1846 (2008), 1851 (2008), 1863 (2009), 2036 (2012), 2060 (2012), 2093 (2013) und 2664 (2022)[^2] des Sicherheitsrats der Vereinten Nationen,[^3]
 
 verordnet:
 
@@ -43,15 +43,15 @@ Von den Verboten der Absätze 1 und 2 sind ausgenommen:
 
 <sup>5</sup>
 
-Das Staatssekretariat für Wirtschaft (SECO) kann nach Rücksprache mit den zuständigen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten (EDA) und in Übereinstimmung mit den Beschlüssen des zuständigen Komitees des UNO-Sicherheitsrates Ausnahmen von den Verboten der Absätze 1 und 2 bewilligen:
+Das Staatssekretariat für Wirtschaft (SECO) kann nach Rücksprache mit den zuständigen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten (EDA) und in Übereinstimmung mit den Beschlüssen des zuständigen Komitees des Sicherheitsrats der Vereinten Nationen[^8] Ausnahmen von den Verboten der Absätze 1 und 2 bewilligen:
 
 - a. für nichtletales militärisches Gerät, das ausschliesslich für humanitäre oder Schutzzwecke bestimmt ist;
 - b. für Güter und technische Hilfe, die von Staaten bereitgestellt werden und die ausschliesslich als Beitrag zum Aufbau der Institutionen des Sicherheitssektors bestimmt sind, in Übereinstimmung mit dem in den Paragrafen 1–5 der Resolution 1772 (2007) genannten politischen Prozess;
 - c. für von Staaten und interessierten Organisationen wie der Internationalen Seeschifffahrtsorganisation (IMO) bereitgestellte technische Hilfe zur Verbesserung der Sicherheit der Küste und der Seeschifffahrt vor Somalia und seinen Nachbarstaaten gemäss Paragraf 5 der Resolution 1846 (2008).
 
-<sup>6</sup> Vorbehalten bleiben die Bestimmungen des Güterkontrollgesetzes vom 13. Dezember 1996[^8] und des Kriegsmaterialgesetzes vom 13. Dezember 1996[^9].
+<sup>6</sup> Vorbehalten bleiben die Bestimmungen des Güterkontrollgesetzes vom 13. Dezember 1996[^9] und des Kriegsmaterialgesetzes vom 13. Dezember 1996[^10].
 
-###### Art. 1a[^10] Verbote betreffend Holzkohle
+###### Art. 1a[^11] Verbote betreffend Holzkohle
 
 <sup>1</sup>
 
@@ -64,36 +64,47 @@ Es ist verboten, Holzkohle nach Anhang 3:
 
 ###### Art. 2 Sperrung von Geldern und wirtschaftlichen Ressourcen
 
-<sup>1</sup> Gelder und wirtschaftliche Ressourcen, die sich im Eigentum oder unter der Kontrolle der natürlichen Personen, Unternehmen und Organisationen nach Anhang 1 befinden, sind gesperrt.[^11]
+<sup>1</sup> Gelder und wirtschaftliche Ressourcen, die sich im Eigentum oder unter der Kontrolle der natürlichen Personen, Unternehmen und Organisationen nach Anhang 1 befinden, sind gesperrt.[^12]
 
 <sup>2</sup> Es ist verboten, den von der Sperrung betroffenen natürlichen Personen, Unternehmen und Organisationen Gelder zu überweisen oder Gelder und wirtschaftliche Ressourcen sonstwie direkt oder indirekt zur Verfügung zu stellen.
 
-<sup>3</sup> Ausnahmsweise kann das SECO nach Rücksprache mit den zuständigen Stellen des EDA und des Eidgenössischen Finanzdepartements sowie nach Meldung an das zuständige Komitee des UNO-Sicherheitsrates oder in Übereinstimmung mit den Beschlüssen dieses Komitees Zahlungen aus gesperrten Konten, Übertragungen gesperrter Vermögenswerte sowie die Freigabe gesperrter wirtschaftlicher Ressourcen bewilligen.
+<sup>3</sup>
+
+Das Verbot nach Absatz 2 gilt nicht für die Erbringung humanitärer Hilfe und für die Unterstützung anderer Tätigkeiten zur Deckung menschlicher Grundbedürfnisse durch:
+
+- a. die Vereinten Nationen, einschliesslich ihrer Programme, Fonds und sonstiger Einrichtungen und Stellen, sowie ihre Sonderorganisationen und verwandte Organisationen;
+- b. internationale Organisationen;
+- c. humanitäre Organisationen mit Beobachterstatus in der Generalversammlung der Vereinten Nationen und Mitglieder dieser Organisationen;
+- d. bilateral oder multilateral finanzierte nichtstaatliche Organisationen, die sich an den Plänen der Vereinten Nationen für humanitäre Hilfe, an den Plänen für Flüchtlingshilfemassnahmen, an anderen Appellen der Vereinten Nationen oder an vom Amt der Vereinten Nationen für die Koordinierung humanitärer Angelegenheiten (OCHA) koordinierten humanitären Strukturen beteiligen;
+- e. die Beschäftigten, Beitragsempfängerinnen und -empfänger, Tochtergesellschaften oder Durchführungspartner der in den Buchstaben a−d genannten Organisationen, soweit sie in dieser Eigenschaft handeln;
+- f. alle weiteren vom zuständigen Komitee des Sicherheitsrats der Vereinten Nationen bestimmten Akteure.[^13]
+
+<sup>4</sup> Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA und des Eidgenössischen Finanzdepartements sowie nach Meldung an das zuständige Komitee des Sicherheitsrats der Vereinten Nationen und in Übereinstimmung mit den Beschlüssen dieses Komitees Zahlungen aus gesperrten Konten, Übertragungen gesperrter Vermögenswerte und die Freigabe gesperrter wirtschaftlicher Ressourcen ausnahmsweise bewilligen.[^14]
 
 ###### Art. 3 Begriffsbestimmungen
 
 In dieser Verordnung bedeuten:
 
-- a.[^12] *Gelder:* finanzielle Vermögenswerte, einschliesslich Bargeld, Schecks, Geldforderungen, Wechsel, Geldanweisungen oder andere Zahlungsmittel, Guthaben, Schulden und Schuldenverpflichtungen, Wertpapiere und Schuldtitel, Wertpapierzertifikate, Obligationen, Schuldscheine, Optionsscheine, Pfandbriefe, Derivate; Zinserträge, Dividenden oder andere Einkünfte oder Wertzuwächse aus Vermögenswerten; Kredite, Rechte auf Verrechnung, Bürgschaften, Vertragserfüllungsgarantien oder andere finanzielle Zusagen; Akkreditive, Konnossemente, Sicherungsübereignungen, Dokumente zur Verbriefung von Anteilen an Fondsvermögen oder anderen Finanzressourcen und jedes andere Finanzierungsinstrument für Exporte;
+- a.[^15] *Gelder:* finanzielle Vermögenswerte, einschliesslich Bargeld, Schecks, Geldforderungen, Wechsel, Geldanweisungen oder andere Zahlungsmittel, Guthaben, Schulden und Schuldenverpflichtungen, Wertpapiere und Schuldtitel, Wertpapierzertifikate, Obligationen, Schuldscheine, Optionsscheine, Pfandbriefe, Derivate; Zinserträge, Dividenden oder andere Einkünfte oder Wertzuwächse aus Vermögenswerten; Kredite, Rechte auf Verrechnung, Bürgschaften, Vertragserfüllungsgarantien oder andere finanzielle Zusagen; Akkreditive, Konnossemente, Sicherungsübereignungen, Dokumente zur Verbriefung von Anteilen an Fondsvermögen oder anderen Finanzressourcen und jedes andere Finanzierungsinstrument für Exporte;
 - b. *Sperrung von Geldern:* die Verhinderung jeder Handlung, welche die Verwaltung oder die Nutzung der Gelder ermöglicht, mit Ausnahme von normalen Verwaltungshandlungen von Finanzinstituten;
 - c. *wirtschaftliche Ressourcen:* Vermögenswerte jeder Art, unabhängig davon, ob sie materiell oder immateriell, beweglich oder unbeweglich sind, insbesondere Immobilien und Luxusgüter, mit Ausnahme von Geldern nach Buchstabe a;
 - d. *Sperrung wirtschaftlicher Ressourcen:* die Verhinderung ihrer Verwendung zum Erwerb von Geldern, Waren oder Dienstleistungen, einschliesslich des Verkaufs, des Vermietens oder des Verpfändens solcher Ressourcen.
 
 ###### Art. 4 Ein- und Durchreiseverbot
 
-<sup>1</sup> Die Einreise in die Schweiz oder die Durchreise durch die Schweiz ist den in Anhang 1 aufgeführten natürlichen Personen verboten.[^13]
+<sup>1</sup> Die Einreise in die Schweiz oder die Durchreise durch die Schweiz ist den in Anhang 1 aufgeführten natürlichen Personen verboten.[^16]
 
-<sup>2</sup> Das Staatssekretariat für Migration (SEM)[^14] kann in Übereinstimmung mit den Beschlüssen des zuständigen Komitees des UNO-Sicherheitsrates Ausnahmen gewähren.
+<sup>2</sup> Das Staatssekretariat für Migration (SEM)[^17] kann in Übereinstimmung mit den Beschlüssen des zuständigen Komitees des Sicherheitsrats der Vereinten Nationen Ausnahmen gewähren.
 
 # 2. Abschnitt: Vollzug und Strafbestimmungen
 
 ###### Art. 5 Kontrolle und Vollzug
 
-<sup>1</sup> Das SECO überwacht den Vollzug der Zwangsmassnahmen nach den Artikeln 1, 1*a* und 2.[^15]
+<sup>1</sup> Das SECO überwacht den Vollzug der Zwangsmassnahmen nach den Artikeln 1, 1*a* und 2.[^18]
 
 <sup>2</sup> Das SEM überwacht den Vollzug des Ein- und Durchreiseverbots nach Artikel 4.
 
-<sup>3</sup> Die Kontrolle an der Grenze obliegt dem Bundesamt für Zoll und Grenzsicherheit[^16].
+<sup>3</sup> Die Kontrolle an der Grenze obliegt dem Bundesamt für Zoll und Grenzsicherheit[^19].
 
 <sup>4</sup> Die zuständigen Behörden ergreifen auf Anweisung des SECO die für die Sperrung wirtschaftlicher Ressourcen notwendigen Massnahmen, zum Beispiel die Anmerkung einer Verfügungssperre im Grundbuch oder die Pfändung oder Versiegelung von Luxusgütern.
 
@@ -105,19 +116,19 @@ In dieser Verordnung bedeuten:
 
 ###### Art. 7 Strafbestimmungen
 
-<sup>1</sup> Wer gegen Artikel 1, 1*a*, 2 oder 4 verstösst, wird nach Artikel 9 EmbG bestraft.[^17]
+<sup>1</sup> Wer gegen Artikel 1, 1*a*, 2 oder 4 verstösst, wird nach Artikel 9 EmbG bestraft.[^20]
 
 <sup>2</sup> Wer gegen Artikel 6 verstösst, wird nach Artikel 10 EmbG bestraft.
 
 <sup>3</sup> Verstösse nach den Artikeln 9 und 10 EmbG werden vom SECO verfolgt und beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
-# 3. Abschnitt: Automatische Übernahme von Listen und Inkrafttreten[^18]
+# 3. Abschnitt: Automatische Übernahme von Listen und Inkrafttreten[^21]
 
-###### Art. 7a[^19] Automatische Übernahme von Listen der natürlichen Personen, Unternehmen und Organisationen, die Gegenstand von Sanktionen sind
+###### Art. 7a[^22] Automatische Übernahme von Listen der natürlichen Personen, Unternehmen und Organisationen, die Gegenstand von Sanktionen sind
 
 Die Listen, die der Sicherheitsrat der Vereinten Nationen bzw. das zuständige Komitee des Sicherheitsrats der Vereinten Nationen betreffend natürliche Personen, Unternehmen und Organisationen erlassen oder aktualisiert hat (Anhang 1), werden automatisch übernommen. Die Einträge nach Anhang 1 werden weder in der Amtlichen Sammlung des Bundesrechts (AS) noch in der Systematischen Sammlung des Bundesrechts (SR) veröffentlicht.
 
-###### Art. 8 Inkrafttreten[^20]
+###### Art. 8 Inkrafttreten[^23]
 
 Diese Verordnung tritt am 25. Mai 2009 in Kraft.
 
@@ -129,9 +140,9 @@ Anhang 1
 
 **Anmerkung**
 
-1. Dieser Anhang entspricht den Listen der vom Sicherheitsrat der Vereinten Nationen bzw. der vom zuständigen Komitee des Sicherheitsrats der Vereinten Nationen bezeichneten natürlichen Personen, Unternehmen und Organisationen.[^21]
+1. Dieser Anhang entspricht den Listen der vom Sicherheitsrat der Vereinten Nationen bzw. der vom zuständigen Komitee des Sicherheitsrats der Vereinten Nationen bezeichneten natürlichen Personen, Unternehmen und Organisationen.[^24]
 
-2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.[^22]
+2. Die Listen werden vom SECO in der Regel einen Werktag nach der Mitteilung durch die Vereinten Nationen in die Datenbank SESAM (SECO Sanctions Management) aufgenommen.[^25]
 
 Anhang 2
 
@@ -157,24 +168,27 @@ Anhang 3
 | 4402 | Holzkohle, einschliesslich Kohle aus Schalen oder Nüssen, auch zusammengepresst; davon ausgenommen ist Holzkohle als Arzneiware, mit Weihrauch gemischte Holzkohle, aktivierte Holzkohle und Zeichenkohle |
 
 [^1]: SR 946.231
-[^2]: Die Texte der Resolutionen des Sicherheitsrats der Vereinten Nationen können im Internet unter folgender Adresse abgerufen werden: www.un.org > Security Council > Documents > Resolutions
-[^3]: Fassung gemäss Ziff. I der V vom 22. Mai 2013, in Kraft seit vom 23. Mai 2013 (AS 2013 1545).
+[^2]: Die Resolutionen sind auf Französisch und Englisch abrufbar unter www.un.org/securitycouncil/fr >Sanctions > Comité des sanctions > Résolutions.
+[^3]: Fassung gemäss Ziff. I 12 der V vom 26. April 2023 über die Ausnahme von bestimmten Zwangsmassnahmen für die Erbringung humanitärer Hilfe und für die Unterstützung anderer Tätigkeiten zur Deckung menschlicher Grundbedürfnisse, in Kraft seit 1. Juni 2023 (AS 2023 236).
 [^4]: Fassung gemäss Ziff. I der V vom 22. Mai 2013, in Kraft seit vom 23. Mai 2013 (AS 2013 1545).
 [^5]: Fassung gemäss Ziff. I der V vom 22. Mai 2013, in Kraft seit vom 23. Mai 2013 (AS 2013 1545).
 [^6]: Eingefügt durch Ziff. I der V vom 22. Mai 2013, in Kraft seit vom 23. Mai 2013 (AS 2013 1545).
 [^7]: Eingefügt durch Ziff. I der V vom 22. Mai 2013, in Kraft seit vom 23. Mai 2013 (AS 2013 1545).
-[^8]: SR 946.202
-[^9]: SR 514.51
-[^10]: Eingefügt durch Ziff. I der V vom 22. Mai 2013, in Kraft seit vom 23. Mai 2013 (AS 2013 1545).
-[^11]: Fassung gemäss Ziff. I der V vom 22. Mai 2013, in Kraft seit vom 23. Mai 2013 (AS 2013 1545).
-[^12]: Die Berichtigung vom 25. Aug. 2020 betrifft nur den französischen und italienischen Text (AS 2020 3607).
-[^13]: Fassung gemäss Ziff. I der V vom 22. Mai 2013, in Kraft seit vom 23. Mai 2013 (AS 2013 1545).
-[^14]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 anepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
-[^15]: Fassung gemäss Ziff. I der V vom 22. Mai 2013, in Kraft seit vom 23. Mai 2013 (AS 2013 1545).
-[^16]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
-[^17]: Fassung gemäss Ziff. I der V vom 22. Mai 2013, in Kraft seit vom 23. Mai 2013 (AS 2013 1545).
-[^18]: Fassung gemäss Ziff. I 14 der V vom 4. März 2016 über die automatische Übernahme von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016 (AS 2016 671).
-[^19]: Eingefügt durch Ziff. I 17 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der Anhänge von Embargoverordnungen (AS 2013 255). Fassung gemäss Ziff. I 14 der V vom 4. März 2016 über die automatische Übernahme von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016 (AS 2016 671).
-[^20]: Eingefügt durch Ziff. I 17 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
-[^21]: Die Liste ist im Internet unter folgender Adresse abrufbar: www.un.org/en/sc/ > Subsidiary Organs > Sanctions > Somalia and Eritrea Sanctions Committee > Sanctions List Materials.
-[^22]: Die Datenbank SESAM ist im Internet frei zugänglich unter: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden.
+[^8]: Ausdruck gemäss Ziff. I 12 der V vom 26. April 2023 über die Ausnahme von bestimmten Zwangsmassnahmen für die Erbringung humanitärer Hilfe und für die Unterstützung anderer Tätigkeiten zur Deckung menschlicher Grundbedürfnisse, in Kraft seit 1. Juni 2023 (AS 2023 236). Diese Änderung wurde im ganzen Text vorgenommen.
+[^9]: SR 946.202
+[^10]: SR 514.51
+[^11]: Eingefügt durch Ziff. I der V vom 22. Mai 2013, in Kraft seit vom 23. Mai 2013 (AS 2013 1545).
+[^12]: Fassung gemäss Ziff. I der V vom 22. Mai 2013, in Kraft seit vom 23. Mai 2013 (AS 2013 1545).
+[^13]: Fassung gemäss Ziff. I 12 der V vom 26. April 2023 über die Ausnahme von bestimmten Zwangsmassnahmen für die Erbringung humanitärer Hilfe und für die Unterstützung anderer Tätigkeiten zur Deckung menschlicher Grundbedürfnisse, in Kraft seit 1. Juni 2023 (AS 2023 236).
+[^14]: Eingefügt durch Ziff. I 12 der V vom 26. April 2023 über die Ausnahme von bestimmten Zwangsmassnahmen für die Erbringung humanitärer Hilfe und für die Unterstützung anderer Tätigkeiten zur Deckung menschlicher Grundbedürfnisse, in Kraft seit 1. Juni 2023 (AS 2023 236).
+[^15]: Die Berichtigung vom 25. Aug. 2020 betrifft nur den französischen und italienischen Text (AS 2020 3607).
+[^16]: Fassung gemäss Ziff. I der V vom 22. Mai 2013, in Kraft seit vom 23. Mai 2013 (AS 2013 1545).
+[^17]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 anepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
+[^18]: Fassung gemäss Ziff. I der V vom 22. Mai 2013, in Kraft seit vom 23. Mai 2013 (AS 2013 1545).
+[^19]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
+[^20]: Fassung gemäss Ziff. I der V vom 22. Mai 2013, in Kraft seit vom 23. Mai 2013 (AS 2013 1545).
+[^21]: Fassung gemäss Ziff. I 14 der V vom 4. März 2016 über die automatische Übernahme von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016 (AS 2016 671).
+[^22]: Eingefügt durch Ziff. I 17 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der Anhänge von Embargoverordnungen (AS 2013 255). Fassung gemäss Ziff. I 14 der V vom 4. März 2016 über die automatische Übernahme von Sanktionslisten des Sicherheitsrats der Vereinten Nationen, in Kraft seit 4. März 2016 (AS 2016 671).
+[^23]: Eingefügt durch Ziff. I 17 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
+[^24]: Die Liste ist im Internet unter folgender Adresse abrufbar: www.un.org/securitycouncil/fr > Sanctions > Comité des sanctions 751 ( Al-Shabaab) > Sanctions List Materials.
+[^25]: Die Datenbank SESAM ist im Internet frei zugänglich unter: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Sanktionen/Embargos. Ein Ausdruck der Liste kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden.
