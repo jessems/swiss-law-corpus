@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/308"
 title: "Federal Act of 8 October 1982 on the National Economic Supply (National Economic Supply Act, NESA)"
 short: "NESA"
 lang: "en"
-version: "2023-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/308/20230501/en/xml/fedlex-data-admin-ch-eli-cc-2017-308-20230501-en-xml-3.xml"
+version: "2023-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/308/20230601/en/xml/fedlex-data-admin-ch-eli-cc-2017-308-20230601-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act <br>on National Economic Supply
 
 (National Economic Supply Act, NESA)
 
-of 17 June 2016 (Status as of 1 May 2023)
+of 17 June 2016 (Status as of 1 June 2023)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -635,14 +635,14 @@ Annex 1
 The Federal Council may declare the following provisions to be temporarily inapplicable:
 
 - 1. Article 2 paragraph 2 of the Road Traffic Act of 19 December 1958[^16];
-- 2.[^17] Articles 2, 8 paragraph 2 and 22 of the Spatial Planning Act of 22 June 1979[^18];
-- 3.[^19] Article 10*a* of the Environmental Protection Act of 7 October 1983[^20];
-- 3<sup>bis</sup>*.*[^21] …
-- 4.[^22] Article 16 paragraph 1 of the Electricity Act of 24 June 1902[^23];
-- 5.[^24] Articles 7 and 8 of the Employment Act of 13 March 1964[^25];
-- 6.[^26] Article 2 paragraph 1 of the Pipelines Act of 4 October 1963[^27];
-- 7.[^28] …
-- 8.[^29] …
+- 2.[^17] ...
+- 3.[^18] ...
+- 3<sup>bis</sup>*.*[^19] ...
+- 4.[^20] ...
+- 5.[^21] ...
+- 6.[^22] ...
+- 7.[^23] …
+- 8.[^24] …
 
 Annex 2
 
@@ -652,13 +652,13 @@ Annex 2
 
 I
 
-The National Economic Supply Act of 8 October 1982[^30] is repealed.
+The National Economic Supply Act of 8 October 1982[^25] is repealed.
 
 II
 
 The following legislation is amended as follows:
 
-…[^31]
+…[^26]
 
 [^1]: SR 101
 [^2]: BBl 2014 7119
@@ -677,17 +677,12 @@ The following legislation is amended as follows:
 [^15]: FCD of 10 May 2017.
 [^16]: SR 741.01
 [^17]: Inserted by No I of the O of 23 Sept. 2022, in force from 24 Sept. 2022 to 31 May 2023 (AS 2022 528).
-[^18]: SR 700
-[^19]: Inserted by No I of the O of 23 Sept. 2022, in force from 24 Sept. 2022 to 31 May 2023 (AS 2022 528).
-[^20]: SR 814.01
-[^21]: Inserted by No I of the O of 30 Sept. 2022, in force from 1 Oct. 2022 to 30 April 2023 (AS 2022 545).
+[^18]: Inserted by No I of the O of 23 Sept. 2022, in force from 24 Sept. 2022 to 31 May 2023 (AS 2022 528).
+[^19]: Inserted by No I of the O of 30 Sept. 2022, in force from 1 Oct. 2022 to 30 April 2023 (AS 2022 545).
+[^20]: Inserted by No I of the O of 23 Sept. 2022, in force from 24 Sept. 2022 to 31 May 2023 (AS 2022 528).
+[^21]: Inserted by No I of the O of 23 Sept. 2022, in force from 24 Sept. 2022 to 31 May 2023 (AS 2022 528).
 [^22]: Inserted by No I of the O of 23 Sept. 2022, in force from 24 Sept. 2022 to 31 May 2023 (AS 2022 528).
-[^23]: SR 734.0
-[^24]: Inserted by No I of the O of 23 Sept. 2022, in force from 24 Sept. 2022 to 31 May 2023 (AS 2022 528).
-[^25]: SR 822.11
-[^26]: Inserted by No I of the O of 23 Sept. 2022, in force from 24 Sept. 2022 to 31 May 2023 (AS 2022 528).
-[^27]: SR 746.1
-[^28]: Inserted by No I of the O of 30 Sept. 2022 (AS 2022 546). Repealed by No I of the O of 17 March 2023, with effect from 1 April 2023 (AS 2023 151).
-[^29]: Inserted by No I of the O of 30 Sept. 2022 (AS 2022 546). Repealed by No I of the O of 17 March 2023, with effect from 1 April 2023 (AS 2023 151).
-[^30]: [AS 1983 931; 1992 288 Annex No 24; 1995 1018 1794; 1996 3371 Annex 2 No 1; 2001 1439; 2006 2197 Annex No 48; 2010 1881 Annex 1 No II 18; 2012 3655 No I 15]
-[^31]: The amendment may be consulted under AS 2017 3097.
+[^23]: Inserted by No I of the O of 30 Sept. 2022 (AS 2022 546). Repealed by No I of the O of 17 March 2023, with effect from 1 April 2023 (AS 2023 151).
+[^24]: Inserted by No I of the O of 30 Sept. 2022 (AS 2022 546). Repealed by No I of the O of 17 March 2023, with effect from 1 April 2023 (AS 2023 151).
+[^25]: [AS 1983 931; 1992 288 Annex No 24; 1995 1018 1794; 1996 3371 Annex 2 No 1; 2001 1439; 2006 2197 Annex No 48; 2010 1881 Annex 1 No II 18; 2012 3655 No I 15]
+[^26]: The amendment may be consulted under AS 2017 3097.
