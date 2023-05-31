@@ -4,8 +4,8 @@ sr: "0.632.312.811"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/571"
 title: "Freihandelsabkommen vom 15. Dezember 2005 zwischen den EFTA-Staaten und der Republik Korea (mit Anhängen und Verständigungsprotokoll)"
 lang: "de"
-version: "2017-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/571/20171201/de/xml/fedlex-data-admin-ch-eli-cc-2006-571-20171201-de-xml-2.xml"
+version: "2023-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/571/20230601/de/xml/fedlex-data-admin-ch-eli-cc-2006-571-20230601-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Freihandelsabkommen <br>zwischen den EFTA-Staaten und der Republik Korea
 
 Abgeschlossen in Hongkong am 15. Dezember 2005 <br>Von der Bundesversammlung genehmigt am 19. Juni 2006[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 30. Juni 2006 <br>In Kraft getreten für die Schweiz am 1. September 2006
 
-(Stand am 1. Dezember 2017)
+(Stand am 1. Juni 2023)
 
 *Präambel*
 
@@ -445,7 +445,7 @@ Verpflichtungen über den Marktzugang richten sich nach Artikel XVI GATS, der hi
 
 <sup>1.</sup> Verpflichtungen zur Inländerbehandlung richten sich nach Artikel XVII GATS, der hiermit zum Bestandteil dieses Kapitels erklärt wird.
 
-<sup>2.</sup> Darüber hinaus gewährt unter Bedingungen der Inländerbehandlung jede Vertragspartei den in ihrem Hoheitsgebiet niedergelassenen Erbringern von Finanzdienstleistungen Zugang zu den von staatlichen Stellen betriebenen Zahlungs- und Verrechnungssystemen sowie zu offiziellen Finanzierungs- und Refinanzierungsmöglichkeiten, die für die normale Durchführung der üblichen Geschäfte zur Verfügung stehen. Mit diesem Absatz ist nicht beabsichtigt, Zugang zu den für Notlagen vorgesehenen letzten Finanzierungsmöglichkeiten der Vertragspartei zu gewähren.
+<sup>2.</sup> Darüber hinaus gewährt unter Bedingungen der Inländerbehandlung jede <br>Vertragspartei den in ihrem Hoheitsgebiet niedergelassenen Erbringern von Finanzdienstleistungen Zugang zu den von staatlichen Stellen betriebenen Zahlungs- und Verrechnungssystemen sowie zu offiziellen Finanzierungs- und Refinanzierungsmöglichkeiten, die für die normale Durchführung der üblichen Geschäfte zur Verfügung stehen. Mit diesem Absatz ist nicht beabsichtigt, Zugang zu den für Notlagen vorgesehenen letzten Finanzierungsmöglichkeiten der Vertragspartei zu gewähren.
 
 <sup>3.</sup> Verlangt eine Vertragspartei, dass die Erbringer von Finanzdienstleistungen einer anderen Vertragspartei Mitglied einer Selbstverwaltungskörperschaft, einer Wertpapierbörse oder eines Terminkontraktmarkts, einer Verrechnungsstelle oder einer anderen Organisation oder Vereinigung sein oder daran beteiligt sein oder Zugang dazu haben müssen, um auf der gleichen Grundlage wie die Erbringer von Finanzdienstleistungen der betreffenden Vertragspartei Finanzdienstleistungen erbringen zu können, oder wenn die Vertragspartei unmittelbar oder mittelbar solche Einhaltungen, Vorrechte oder Vorteile für die Erbringung von Finanzdienstleistungen bereitstellt, so stellt die Vertragspartei sicher, dass solche Einrichtungen den im Hoheitsgebiet der Vertragspartei niedergelassenen Erbringern von Finanzdienstleistungen einer anderen Vertragspartei Inländerbehandlung gewähren.
 
@@ -859,7 +859,7 @@ Die Anhänge und Anlagen dieses Abkommens sind Bestandteil desselben.
 
 <sup>1.</sup> Dieses Abkommen unterliegt der Ratifikation, Annahme oder Genehmigung. Die Ratifikations-, Annahme- oder Genehmigungsurkunden werden beim Depositar hinterlegt.
 
-<sup>2.</sup> Dieses Abkommen tritt am 1. Juli 2006 für die Unterzeichnerstaaten in Kraft, die bis dahin das Abkommen ratifiziert haben, vorausgesetzt, sie haben ihre Ratifikations-, Annahme- oder Genehmigungsurkunden bis spätestens einen Monat vor Inkrafttreten beim Depositar hinterlegt und vorausgesetzt, dass Korea zu den Staaten gehört, die ihre Urkunden hinterlegt haben.
+<sup>2.</sup> Dieses Abkommen tritt am 1. Juli 2006 für die Unterzeichnerstaaten in Kraft, die bis dahin das Abkommen ratifiziert haben, vorausgesetzt, sie haben ihre Ratifikations‑, Annahme- oder Genehmigungsurkunden bis spätestens einen Monat vor Inkrafttreten beim Depositar hinterlegt und vorausgesetzt, dass Korea zu den Staaten gehört, die ihre Urkunden hinterlegt haben.
 
 <sup>3.</sup> Erfolgt das Inkrafttreten dieses Abkommens nicht am 1. Juli 2006, so tritt es am ersten Tag des zweiten Monats nach der Hinterlegung der Ratifikations-, Annahme- oder Genehmigungsurkunden durch Korea und mindestens einen EFTA-Staat in Kraft, wobei das spätere Hinterlegungsdatum das massgebende ist.
 
@@ -879,11 +879,73 @@ Geschehen zu Hongkong, am 15. Dezember 2005, in einer Originalausfertigung in en
 
 Verständigungsprotokoll
 
-Kapitel III (Dienstleistungshandel) und <br>Kapitel IV (Finanzdienstleistungen)Es besteht Einvernehmen darüber, dass in Bezug auf Subventionen der Geltungsbereich der Kapitel III und IV derselbe ist wie der Geltungsbereich des GATS[^20].Des Weiteren wird anerkannt, dass unter gewissen Umständen Subventionen einen verzerrenden Einfluss auf den Dienstleistungshandel haben können, und die Vertragsparteien nehmen Kenntnis von den GATS-Verhandlungen.Es besteht insbesondere Einvernehmen darüber, dass eine Vertragspartei, die der Auffassung ist, durch eine Subvention einer anderen Vertragspartei negativ betroffen zu sein, Konsultationen beantragen kann.
+Kapitel III (Dienstleistungshandel) und <br>Kapitel IV (Finanzdienstleistungen)
 
-Art. 3.6 InländerbehandlungEs ist das Verständnis, dass im Bezug auf eine Behandlung, die von einer lokalen Regierung oder Behörde einer Vertragspartei gewährt wird, der Begriff «seine eigenen gleichen Dienstleistungen oder Dienstleistungserbringer» gleichbedeutend ist mit eigenen gleichen Dienstleistungen oder Dienstleistungserbringer dieser Vertragspartei, einschliesslich ihrer selbst.
+Es besteht Einvernehmen darüber, dass in Bezug auf Subventionen der Geltungsbereich der Kapitel III und IV derselbe ist wie der Geltungsbereich des GATS[^20].
 
-Art. 3.14 Beschränkungen aus ZahlungsbilanzgründenEs besteht Einvernehmen darüber, dass Absatz 2 Buchstabe a von Artikel XII GATS keine Anwendung findet auf Beschränkungen bezüglich besonderer Verpflichtungen in Sektoren, die über die im GATS verpflichteten Sektoren hinausgehen, sofern solche Beschränkungen bezüglich Dienstleistungen oder Dienstleistungserbringer derjenigen Länder, die in diesen Sektoren den gleichen Marktzugang besitzen, auf einer nicht-diskriminierenden Basis angewendet werden.*Zu Urkund dessen* haben die hierzu gebührend bevollmächtigten Unterzeichner das vorliegende Verständigungsprotokoll unterzeichnet.Geschehen zu Hongkong, am 15. Dezember 2005, in einer Originalausfertigung in englischer Sprache, die bei der Regierung Norwegens hinterlegt wird. Der Depositar lässt allen Unterzeichnerstaaten beglaubigte Kopien zukommen. (Es folgen die Unterschriften)InhaltsverzeichnisListe der Anhänge**[^21]****Annex I**Referred to in Article 2.2 – Rules of origin and customs proceduresAppendix 1 to Annex I – Introductory notes to the list in Appendix 2Appendix 2 to Annex I – List of working or processing required to be carried out on non-originating materials in order that the product manufactured can obtain originating statusAppendix 3 to Annex I – Text of the origin declaration referred to in Article 15Appendix 4 to Annex I – Exemptions from the principle of territoriality**Annex II**Referred to in Paragraph 2 of Article 1.2 – Territorial application**Annex III**Products referred to in Paragraph 1(a) of Article 2.1 – Excluded products**Annex IV**Products referred to in Paragraph 1(b) of Article 2.1 – Processed agricultural productsTable 1 of Annex IVTable 2 of Annex IV**Annex V**Products referred to in Paragraph 1(c) of Article 2.1 – Fish and other marine products**Annex VI**Referred to in Paragraph 1 of Article 2.3 – Customs dutiesAppendix to Annex VI**Annex VII**Schedule of specific commitments referred to in Article 3.16Appendix 1 to Annex VII – KoreaAppendix 2 to Annex VII – IcelandAppendix 3 to Annex VII – LiechtensteinAppendix 4 to Annex VII – NorwayAppendix 5 to Annex VII – Switzerland**Annex VIII**Referred to in Paragraph 1 of Article 3.4 – List of MFN-exemptions of Iceland, Liechtenstein, Norway, Switzerland**Annex IX**Referred to in Paragraph 3 of Article 3.9 – Mutual recognition**Annex X**Referred to in Paragraph 4 of Article 3.16 – Telecommunications services**Annex XI**Referred to in Paragraph 4 of Article 3.16 – Co-production of broadcasting programmes**Annex XII**Referred to in Article 6.2 – Contact points regarding government procurement**Annex XIII**Referred to in Paragraph 1 of Article 7.1 – Intellectual property rights**Declaration**by Korea and Switzerland on medical devices**Final Act**to the Free Trade Agreement between the EFTA States and the Republic of Korea**Joint <br>Declarat****i****on****Record of U****n****derstanding**Verständigungsprotokoll betreffend das Freihandelsabkommen zwischen den EFTA-Staaten und Korea**Joint Committee Decisions**No 2-15Amendment to Annex I to the Agreement on Rules of Origin and Customs ProceduresNo 1-15Amendment to Annex I to the Agreement on Rules of Origin and Customs ProceduresNo 1-12Amendment to Annex I to the Agreement on Rules of Origin and Customs ProceduresNo 1-10Amendment to Annex I to the Agreement on Rules of Origin and Customs ProceduresNo 6-09Amendment to Annex VI to the Agreement – Customs dutiesNo 5-09Amendment to Annex V to the Agreement – Fish and other marine productsNo 4-09Amendments to Annex IV to the Agreement – Processed agricultural productsNo 3-09Amendment to Annex III to the Agreement – Products referred to in Paragraph 1(a) of Article 2.1No 2-09Amendment to Annex I to the Agreement – Rules of origin and customs proceduresNo 1-09Model rules of procedure for arbitrationNo 1-08Rules of procedure for the Joint Committee
+Des Weiteren wird anerkannt, dass unter gewissen Umständen Subventionen einen verzerrenden Einfluss auf den Dienstleistungshandel haben können, und die Vertragsparteien nehmen Kenntnis von den GATS-Verhandlungen.
+
+Es besteht insbesondere Einvernehmen darüber, dass eine Vertragspartei, die der Auffassung ist, durch eine Subvention einer anderen Vertragspartei negativ betroffen zu sein, Konsultationen beantragen kann.
+
+Art. 3.6 Inländerbehandlung
+
+Es ist das Verständnis, dass im Bezug auf eine Behandlung, die von einer lokalen Regierung oder Behörde einer Vertragspartei gewährt wird, der Begriff «seine eigenen gleichen Dienstleistungen oder Dienstleistungserbringer» gleichbedeutend ist mit eigenen gleichen Dienstleistungen oder Dienstleistungserbringer dieser Vertragspartei, einschliesslich ihrer selbst.
+
+Art. 3.14 Beschränkungen aus Zahlungsbilanzgründen
+
+Es besteht Einvernehmen darüber, dass Absatz 2 Buchstabe a von Artikel XII GATS keine Anwendung findet auf Beschränkungen bezüglich besonderer Verpflichtungen in Sektoren, die über die im GATS verpflichteten Sektoren hinausgehen, sofern solche Beschränkungen bezüglich Dienstleistungen oder Dienstleistungserbringer derjenigen Länder, die in diesen Sektoren den gleichen Marktzugang besitzen, auf einer nicht-diskriminierenden Basis angewendet werden.
+
+*Zu Urkund dessen* haben die hierzu gebührend bevollmächtigten Unterzeichner das vorliegende Verständigungsprotokoll unterzeichnet.
+
+Geschehen zu Hongkong, am 15. Dezember 2005, in einer Originalausfertigung in englischer Sprache, die bei der Regierung Norwegens hinterlegt wird. Der Depositar lässt allen Unterzeichnerstaaten beglaubigte Kopien zukommen.
+
+(Es folgen die Unterschriften)
+
+# Liste der Anhänge[^21]
+
+| **Annex I** | Referred to in Article 2.2 – Rules of origin and customs procedures |
+|---|---|
+|  | Appendix 1 to Annex I – Introductory notes to the list in Appendix 2 |
+|  | Appendix 2 to Annex I – List of working or processing required to be carried out on non-originating materials in order that the product manufactured can obtain originating status |
+|  | Appendix 3 to Annex I – Text of the origin declaration referred to in Article 15 |
+|  | Appendix 4 to Annex I – Exemptions from the principle of territoriality |
+| **Annex II** | Referred to in Paragraph 2 of Article 1.2 – Territorial application |
+| **Annex III** | Products referred to in Paragraph 1(a) of Article 2.1 – Excluded products |
+| **Annex IV** | Products referred to in Paragraph 1(b) of Article 2.1 – Processed agricultural products |
+|  | Table 1 of Annex IV |
+|  | Table 2 of Annex IV |
+| **Annex V** | Products referred to in Paragraph 1(c) of Article 2.1 – Fish and other marine products |
+| **Annex VI** | Referred to in Paragraph 1 of Article 2.3 – Customs duties |
+|  | Appendix to Annex VI |
+| **Annex VII** | Schedule of specific commitments referred to in Article 3.16 |
+|  | Appendix 1 to Annex VII – Korea |
+|  | Appendix 2 to Annex VII – Iceland |
+|  | Appendix 3 to Annex VII – Liechtenstein |
+|  | Appendix 4 to Annex VII – Norway |
+|  | Appendix 5 to Annex VII – Switzerland |
+| **Annex VIII** | Referred to in Paragraph 1 of Article 3.4 – List of MFN-exemptions of Iceland, Liechtenstein, Norway, Switzerland |
+| **Annex IX** | Referred to in Paragraph 3 of Article 3.9 – Mutual recognition |
+| **Annex X** | Referred to in Paragraph 4 of Article 3.16 – Telecommunications services |
+| **Annex XI** | Referred to in Paragraph 4 of Article 3.16 – Co-production of broadcasting programmes |
+| **Annex XII** | Referred to in Article 6.2 – Contact points regarding government procurement |
+| **Annex XIII** | Referred to in Paragraph 1 of Article 7.1 – Intellectual property rights |
+| **Declaration** | by Korea and Switzerland on medical devices |
+| **Final Act** | to the Free Trade Agreement between the EFTA States and the Republic of Korea |
+| **Joint****<br>Declaration** |  |
+| **Record of Understanding** | Verständigungsprotokoll betreffend das Freihandelsabkommen zwischen den EFTA-Staaten und Korea |
+| **Joint Committee Decisions** |  |
+| No 1-20 | Amendment to Annex I to the Agreement on Rules of Origin and Customs Procedures |
+| No 2-15 | Amendment to Annex I to the Agreement on Rules of Origin and Customs Procedures |
+| No 1-15 | Amendment to Annex I to the Agreement on Rules of Origin and Customs Procedures |
+| No 1-12 | Amendment to Annex I to the Agreement on Rules of Origin and Customs Procedures |
+| No 1-10 | Amendment to Annex I to the Agreement on Rules of Origin and Customs Procedures |
+| No 6-09 | Amendment to Annex VI to the Agreement – Customs duties |
+| No 5-09 | Amendment to Annex V to the Agreement – Fish and other marine products |
+| No 4-09 | Amendments to Annex IV to the Agreement – Processed agricultural products |
+| No 3-09 | Amendment to Annex III to the Agreement – Products referred to in Paragraph 1(a) of Article 2.1 |
+| No 2-09 | Amendment to Annex I to the Agreement – Rules of origin and customs procedures |
+| No 1-09 | Model rules of procedure for arbitration |
+| No 1-08 | Rules of procedure for the Joint Committee |
 
 Geltungsbereich am 1. September 2006
 
@@ -915,4 +977,4 @@ Geltungsbereich am 1. September 2006
 [^18]: SR 0.632.20 Anhang 2
 [^19]: Nachfolgend werden die Bezeichnungen «Streitpartei», «Beschwerdeführerin», «Vertragspartei, gegen die sich die Beschwerde richtet» unabhängig davon verwendet, ob zwei oder mehr Vertragsparteien in eine Streitigkeit involviert sind.
 [^20]: SR 0.632.20 Anhang 1B
-[^21]: Diese Dokumente (mit Ausnahme des Verständigungsprotokolls) werden in der AS nicht veröffentlicht (AS 2010 5373 5437 6361 6363 6365, 2012 475, 2015 1371, 2017 119 5731). Sie können in englischer Originalsprache beim Bundesamt für Bauten und Logistik, Bundespublikationen, 3003 Bern, bezogen werden und sind auf der Internetseite der EFTA unter folgender Adresse verfügbar: www.efta.int/free-trade/free-trade-agreements/korea/
+[^21]: Diese Dokumente (mit Ausnahme des Verständigungsprotokolls) werden in der AS nicht veröffentlicht (AS 2010 5373 5437 6361 6363 6365, 2012 475, 2015 1371, 2017 119 5731; 2023 208). Sie können in englischer Originalsprache beim Bundesamt für Bauten und Logistik, Bundespublikationen, 3003 Bern, bezogen werden und sind auf der Internetseite der EFTA unter folgender Adresse verfügbar: www.efta.int/free-trade/free-trade-agreements/korea/
