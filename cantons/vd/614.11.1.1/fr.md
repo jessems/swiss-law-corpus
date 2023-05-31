@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "614.11.1.1"
 title: "ARRÊTÉ sur la communication publique des rapports du Contrôle cantonal des finances"
 lang: "fr"
-version: "2017-12-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/ac29e222-5cc5-433c-9f2e-2e5639515187/html"
+version: "2023-06-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/614.11.1.1?id=8ec35673-9ae7-4e43-9d8a-fd31c2739074"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23651"
 format: "portal-html"
 ---
@@ -39,11 +39,13 @@ arrête
 
 ###### Art. 3[^8]
 
-<sup>1</sup> Dans le cas où il s'agit d'un rapport du CCF établi à la suite d'un mandat spécial conféré par la Commission des finances, la Commission de gestion ou la Commission de haute surveillance du Tribunal cantonal, la décision de le diffuser auprès des médias et du public en tout ou partie, respectivement de ne pas le diffuser, temporairement ou à titre définitif, relève de la compétence de la commission mandante et du Conseil d'Etat, qui coordonnent leurs décisions et déterminent conjointement les modalités de la communication.
+<sup>1</sup> Dans le cas où il s'agit d'un rapport du CCF établi à la suite d'un mandat spécial conféré par la Commission des finances, la Commission de gestion ou la Commission chargée de la haute surveillance sur la justice, la décision de le diffuser auprès des médias et du public en tout ou partie, respectivement de ne pas le diffuser, temporairement ou à titre définitif, relève de la compétence de la commission mandante et du Conseil d'Etat, qui coordonnent leurs décisions et déterminent conjointement les modalités de la communication.
 
 ###### Art. 4[^9]
 
 <sup>1</sup> Les rapports ou parties de rapports touchant l'Ordre judiciaire ne donnent pas lieu à diffusion auprès des médias et du public sans l'accord du président du Tribunal cantonal.
+
+<sup>2</sup> Les rapports ou parties de rapports touchant le Ministère public ne donnent pas lieu à diffusion auprès des médias et du public sans l'accord du Procureur général.
 
 ###### Art. 5
 
@@ -93,7 +95,7 @@ arrête
 [^5]: Règlement du 02.06.1999 sur le Contrôle cantonal des finances (BLV 614.11)
 [^6]: Loi du 24.09.2002 sur l'information (BLV 170.21)
 [^7]: Loi du 08.05.2007 sur le Grand Conseil ( BLV 171.01)
-[^8]: Historique: Modif. 1 du 08.11.2017 (Modification Al. 1; entrée en vigueur au 01.12.2017) / Modif. 2 du 24.05.2023 (Modification Al. 1; entrée en vigueur au 01.06.2023; Introduction Art. 4, Al. 2; entrée en vigueur au 01.06.2023)
+[^8]: Historique: Modif. 1 du 08.11.2017 (Modification Al. 1; entrée en vigueur au 01.12.2017) / Modif. 2 du 24.05.2023 (Modification Al. 1; entrée en vigueur au 01.06.2023)
 [^9]: Historique: Modif. 1 du 08.11.2017 (Modification Al. 1; entrée en vigueur au 01.12.2017) / Modif. 2 du 24.05.2023 (Introduction Al. 2; entrée en vigueur au 01.06.2023)
 [^10]: Historique: Modif. 1 du 08.11.2017 (Modification Al. 1; entrée en vigueur au 01.12.2017)
 [^11]: Loi du 20.09.2005 sur les finances (BLV 610.11)
