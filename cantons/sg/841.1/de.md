@@ -1,216 +1,90 @@
 ---
 jurisdiction: "SG"
 number: "841.1"
-title: "Einführungsgesetz zur Gesetzgebung über das öffentliche Beschaffungswesen"
+title: "Einführungsgesetz zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen aus dem Jahr 2019"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/185031/de"
+version: "2023-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/841.1/versions/3499/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14485"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung des Kantons St.Gallen
-
 841.1
 
-Einführungsgesetz
-zur Gesetzgebung über das öffentliche Beschaffungswesen
-vom 2. April 1998 (Stand 21. Juni 2002)
+Einführungsgesetz<br>zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen aus dem Jahr 2019
 
-Der Grosse Rat des Kantons St.Gallen
-hat von der Botschaft der Regierung vom 12. August 19971 Kenntnis genommen
-und
+(EGöB)
+
+vom 15.11.2022 (Stand 01.06.2023)
+
+Der Kantonsrat des Kantons St.Gallen
+
+hat von der Botschaft der Regierung vom 8. März 2022[^1] Kenntnis genommen und
+
 erlässt
-als Gesetz:2
-Art. 1
 
-Geltungsbereich
-a) öffentliches Beschaffungswesen
+in Ausführung der Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen aus dem Jahr 2019[^2]
 
-Dieses Gesetz regelt den Vollzug:
-a) des eidgenössischen Binnenmarktgesetzes vom 6. Oktober 19953 im Bereich
-des öffentlichen Beschaffungswesens;
-b) der internationalen und interkantonalen Vereinbarungen über das öffentliche
-Beschaffungswesen.
-1
+als Gesetz:[^3]
 
-Art. 2*
+###### Art. 1 Gegenstand
 
-b) Adressaten
+<sup>1</sup> Dieses Gesetz regelt die Einführung der Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen aus dem Jahr 2019[^4] im Kanton St.Gallen.
 
-Dieses Gesetz wird angewendet auf:
-a) die Staatsverwaltung;4
-b) Gemeinden5 und andere Träger von Gemeindeaufgaben;
-c) Unternehmen und Organisationen, die in Wasser-, Energie- und Verkehrsversorgung sowie in Telekommunikation tätig sind, soweit diese internationalen und interkantonalen Vereinbarungen unterstehen.
-1
+###### Art. 2 Grundsätze
 
-Auf andere Personen, Körperschaften und Organisationen wird dieses Gesetz
-angewendet, wenn die öffentliche Hand:
-1. erhebliche Beiträge ausrichtet und die Anwendung in der Beitragszusicherung
-verfügt wird;
-2
+<sup>1</sup> Die Auftraggeberin oder der Auftraggeber trägt im Beschaffungsverfahren auf geeignete Weise Rechnung:
 
-1
-2
-3
-4
-5
+- a) den Bedürfnissen und der Leistungsfähigkeit kleiner und mittlerer Unternehmungen unter Beachtung der Vorgaben des Völkerrechts und des schweizerischen Verfassungsrechts sowie des Bundesgesetzes über den Binnenmarkt vom 6. Oktober 1995[^5];
+- b) der Nachhaltigkeit.
 
-ABl 1997, 1892.
-Abgekürzt EGöB. Vom Grossen Rat erlassen am 18. Februar 1998; nach unbenützter Referendumsfrist rechtsgültig geworden am 2. April 1998; in Vollzug ab 1. Juli 1998.
-SR 943.02.
-Art. 1 Abs. 2 und 3 StVG, sGS 140.1.
-Art. 1GG, sGS 151.2.
+###### Art. 3 Veröffentlichung (Art. 48 Abs. 1 IVöB)
 
-nGS 33–49
+<sup>1</sup> Die Auftraggeberin oder der Auftraggeber veröffentlicht Zuschläge, die ausserhalb des Staatsvertragsbereichs freihändig nach Art. 21 Abs. 2 IVöB erteilt wurden.
 
-841.1
-2.
+###### Art. 4 Rechtsschutz (Art. 52 Abs. 1 IVöB)
 
-Beiträge ausrichtet, die zusammen mehr als die Hälfte der anrechenbaren
-Kosten betragen.
+<sup>1</sup> Die Beschwerde gegen Verfügungen der Auftraggeberin oder des Auftraggebers an das Verwaltungsgericht ist ab dem für das Einladungsverfahren massgebenden Auftragswert zulässig.
 
-Art. 3*
+<sup>2</sup> Soweit die IVöB keine Regelung enthält, finden die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 1965[^6] ergänzend Anwendung.
 
-…
+###### Art. 5 Vollzug
 
-Art. 4
+<sup>1</sup> Die Regierung regelt die Einzelheiten des Vollzugs, des Verfahrens und der Organisation, insbesondere:
 
-Haftung
+- a) die Kontrolle der Einhaltung der Anforderungen nach Art. 12 Abs. 1 bis 3 IVöB;
+- b) die Bezeichnung der für die Teilnahme an Vergabeverfahren erforderlichen Nachweise nach Art. 26 IVöB;
+- c) die Bezeichnung der für den einheitlichen Vollzug, die Kontrolle, Aufsicht, Auskunft sowie Aus- und Weiterbildung verantwortlichen Stellen nach Art. 28 Abs. 1, Art. 45 Abs. 1 bis 5, Art. 50 Abs. 1 und Art. 62 Abs. 1 und 2 IVöB;
+- d) die Delegation der Mitteilungsbefugnis der Auftraggeberin oder des Auftraggebers zur Eröffnung von Verfügungen nach Art. 51 Abs. 1 IVöB;
+- e) die Umsetzung der Grundsätze nach Art. 2 dieses Erlasses.
 
-Der Auftraggeber haftet dem Anbieter für Schaden, den er durch eine rechtswidrige Verfügung verursacht hat. Die Haftung ist auf die Aufwendungen beschränkt,
-die dem Anbieter im Zusammenhang mit dem Vergabe- und Rechtsmittelverfahren erwachsen sind.
-1
+<sup>2</sup> Die Regierung wird zudem ermächtigt:
 
-Der Anbieter reicht dem Verwaltungsgericht das Schadenersatzbegehren mit der
-Beschwerde ein.
-2
+- a) den Geltungsbereich nach Art. 10 IVöB auf weitere Auftraggeberinnen oder Auftraggeber oder Aufträge auszuweiten;
+- b) das für die Kontrollen zuständige Organ nach Art. 12 Abs. 5 IVöB zu bezeichnen;
+- c) ergänzende Vorschriften über den Rechtsschutz zu erlassen;
+- d) Änderungen der Vereinbarung nach Art. 61 Abs. 2 IVöB zu genehmigen;
+- e) Vereinbarungen mit Grenzregionen und Nachbarstaaten nach Art. 6 Abs. 4 IVöB abzuschliessen;
+- f) den Grossratsbeschluss vom 7. Mai 2002 über den Beitritt zur Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen vom 15. März 2001[^7] aufzuheben, wenn sämtliche Kantone der neuen Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen vom 15. November 2019 beigetreten sind.
 
-Im übrigen richten sich Haftung und Verfahren nach dem Verantwortlichkeitsgesetz vom 7. Dezember 1959.6
-3
+nGS 2023-030
 
-Art. 5*
+# \* Änderungstabelle - Nach Bestimmung
 
-Rechtsschutz
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 2023-030 | 15.11.2022 | 01.06.2023 |
 
-Der Rechtsschutz richtet sich nach der Interkantonalen Vereinbarung über das
-öffentliche Beschaffungswesen vom 15. März 2001.7
-1
+# \* Änderungstabelle - Nach Erlassdatum
 
-2
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 15.11.2022 | 01.06.2023 | Erlass | Grunderlass | 2023-030 |
 
-Beschwerdeinstanz ist das Verwaltungsgericht.
-
-Art. 6*
-
-Ausführung
-a) Verordnung
-
-Die Regierung regelt Grundsätze und Verfahren des öffentlichen Beschaffungswesens durch Verordnung.8
-1
-
-2
-
-Sie erlässt ergänzende Vorschriften über den Rechtsschutz.
-
-Art. 7
-
-b) Vereinbarung
-
-Die Regierung kann mit Kantonen und Staaten Gegenrechtsvereinbarungen über
-die Vergabe von Bauaufträgen, Lieferungen und Dienstleistungen an Anbieter mit
-Wohnsitz oder Sitz im Gebiet der Vereinbarungspartner abschliessen.
-1
-
-Art. 8
-1
-
-6
-7
-8
-
-2
-
-Vollzugsbeginn
-
-Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.
-
-sGS 161.1.
-ABl 2001, 2354 ff.
-sGS 841.11.
-
-841.1
-
-* Änderungstabelle - Nach Bestimmung
-Bestimmung
-Erlass
-Art. 2
-Art. 3
-Art. 5
-Art. 6
-
-Änderungstyp
-Grunderlass
-geändert
-aufgehoben
-geändert
-geändert
-
-nGS-Fundstelle
-33–49
-37–98
-37–98
-37–98
-37–98
-
-Erlassdatum
-02.04.1998
-21.06.2002
-21.06.2002
-21.06.2002
-21.06.2002
-
-Vollzugsbeginn
-01.07.1998
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-
-Änderungstyp
-Grunderlass
-geändert
-aufgehoben
-geändert
-geändert
-
-nGS-Fundstelle
-33–49
-37–98
-37–98
-37–98
-37–98
-
-* Änderungstabelle - Nach Erlassdatum
-Erlassdatum
-02.04.1998
-21.06.2002
-21.06.2002
-21.06.2002
-21.06.2002
-
-Vollzugsbeginn
-01.07.1998
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-
-Bestimmung
-Erlass
-Art. 2
-Art. 3
-Art. 5
-Art. 6
-
-3
+[^1]: ABl 2022-00.066.690.
+[^2]: sGS 841.51; abgekürzt IVöB.
+[^3]: Abgekürzt EGöB. Vom Kantonsrat erlassen am 21. September 2022; nach unbenützter Referendumsfrist rechtsgültig geworden am 15. November 2022; in Vollzug ab 1. Juni 2023.
+[^4]: sGS 841.51; abgekürzt IVöB.
+[^5]: SR 943.02.
+[^6]: sGS 951.1.
+[^7]: sGS 841.4.
