@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "612.21"
 title: "Verordnung über die massgebenden Beträge gemäss der letzten Staatsrechnung"
 lang: "de"
-version: "2022-06-01"
-source: "https://www.lexfind.ch/tolv/220440/de"
+version: "2023-06-06"
+source: "https://www.lexfind.ch/tolv/230629/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6218"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 612.21
 Verordnung über die massgebenden Beträge
 gemäss der letzten Staatsrechnung
-vom 07.06.2022 (Fassung in Kraft getreten am 01.06.2022)
+vom 06.06.2023 (Fassung in Kraft getreten am 06.06.2023)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 45 und 46 der Verfassung des Kantons Freiburg vom
@@ -23,8 +23,8 @@ gestützt auf Artikel 134b des Gesetzes vom 6. April 2001 über die Ausübung
 der politischen Rechte (PRG);
 gestützt auf die Artikel 30, 43 und 44 des Gesetzes vom 25. November 1994
 über den Finanzhaushalt des Staates (FHG);
-gestützt auf das Dekret vom 18. Mai 2022 zur Staatsrechnung des Kantons
-Freiburg für das Jahr 2021;
+gestützt auf das Dekret vom 24. Mai 2023 zur Staatsrechnung des Kantons
+Freiburg für das Jahr 2022;
 in Erwägung:
 Die Gesamtausgaben oder der Gesamtaufwand der Staatsrechnung dienen
 laut der Kantonsverfassung und den oben genannten Gesetzen als Berechnungsgrundlage für die Beträge, ab denen ein Erlass dem Finanzreferendum
@@ -49,8 +49,8 @@ Für die Berechnung der Beträge nach Artikel 2 ist die Staatsrechnung
 massgebend, die vom Grossen Rat vor der Annahme des Gesetzes- oder Dekretsentwurfs durch den Staatsrat oder vor dem Entscheid des Staatsrats genehmigt worden ist.
 Art. 2
 1
-Auf der Grundlage der Staatsrechnung 2021 des Kantons Freiburg, die vom
-Grossen Rat am 18. Mai 2022 genehmigt worden ist, gelten die folgenden
+Auf der Grundlage der Staatsrechnung 2022 des Kantons Freiburg, die vom
+Grossen Rat am 24. Mai 2023 genehmigt worden ist, gelten die folgenden
 massgebenden Beträge:
 Verfassungs- und Rechtsgrundlagen
 
@@ -64,37 +64,37 @@ Beträge
 
 >1%
 
-Gesamtausgaben * > Fr. 42'049'741
+Gesamtausgaben * > Fr. 47'455'818
 
 – fakultatives Finanzreferendum
 
 >¼%
 
-Gesamtausgaben * > Fr. 10'512'435
+Gesamtausgaben * > Fr. 11'863'954
 
 – einmalige Ausgaben
 
 >⅛%
 
-Gesamtausgaben * > Fr. 5'256'218
+Gesamtausgaben * > Fr. 5'931'977
 
 – wiederkehrende Ausgaben
 
-> 1/40 % Gesamtausgaben * > Fr. 1'051'244
+> 1/40 % Gesamtausgaben * > Fr. 1'186'395
 
 – Einnahmenreduktionen
 
 >⅛%
 
-Gesamtausgaben * > Fr. 5'256'218
+Gesamtausgaben * > Fr. 5'931'977
 
 >½‰
 
-Gesamtausgaben * > Fr. 2'102'487
+Gesamtausgaben * > Fr. 2'372'791
 
 >⅛%
 
-Gesamtausgaben * > Fr. 5'256'218
+Gesamtausgaben * > Fr. 5'931'977
 
 ♦ Verfassung des Kantons Freiburg vom 16. Mai 2004 (Art. 45
 und 46)
@@ -130,11 +130,11 @@ Rates
 >½%
 Vermögenswerten des Finanzvermögens
 
-Gesamtaufwand ** > Fr. 20'357'847
+Gesamtaufwand ** > Fr. 22'584'217
 
 • weitere finanzielle Befugnisse
 
-Gesamtaufwand ** > Fr. 814'314
+Gesamtaufwand ** > Fr. 903'369
 
 > 0,2 ‰
 
@@ -143,18 +143,18 @@ Gesamtaufwand ** > Fr. 814'314
 ≤½%
 Vermögenswerten des Finanzvermögens
 
-Gesamtaufwand ** ≤ Fr. 20'357'847
+Gesamtaufwand ** ≤ Fr. 22'584'217
 
 • weitere finanzielle Befugnisse
 
-Gesamtaufwand ** ≤ Fr. 814'314
+Gesamtaufwand ** ≤ Fr. 903'369
 
 ≤ 0,2 ‰
 
-* Gesamtaufwand und -ausgaben 2021: Seite 3 der Sonderpublikation zur
-Staatsrechnung 2021 des Kantons Freiburg.
-** Gesamtaufwand der Erfolgsrechnung 2021: Seite 3 der Sonderpublikation
-zur Staatsrechnung 2021 des Kantons Freiburg.
+* Gesamtaufwand und -ausgaben 2022: Seite 3 der Sonderpublikation zur
+Staatsrechnung 2022 des Kantons Freiburg.
+** Gesamtaufwand der Erfolgsrechnung 2022: Seite 3 der Sonderpublikation
+zur Staatsrechnung 2022 des Kantons Freiburg.
 
 3
 
@@ -163,7 +163,7 @@ zur Staatsrechnung 2021 des Kantons Freiburg.
 Beträge gemäss der letzten Staatsrechnung – V
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
-07.06.2022
+06.06.2023
 
 Berührtes Element
 Erlass
@@ -172,8 +172,8 @@ Erlass
 Grunderlass
 
 Inkrafttreten Quelle (ASF seit 2002)
-01.06.2022
-2022_065
+06.06.2023
+2023_050
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -183,10 +183,10 @@ Erlass
 Grunderlass
 
 Beschluss
-07.06.2022
+06.06.2023
 
 4
 
 Inkrafttreten Quelle (ASF seit 2002)
-01.06.2022
-2022_065
+06.06.2023
+2023_050
