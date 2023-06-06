@@ -4,8 +4,8 @@ sr: "0.311.542"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/864"
 title: "Protocole additionnel du 15 novembre 2000 à la Convention des Nations Unies contre la criminalité transnationale organisée visant à prévenir, réprimer et punir la traite des personnes, en particulier des femmes et des enfants"
 lang: "fr"
-version: "2020-06-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/864/20200630/fr/xml/fedlex-data-admin-ch-eli-cc-2006-864-20200630-fr-xml-2.xml"
+version: "2023-06-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/864/20230607/fr/xml/fedlex-data-admin-ch-eli-cc-2006-864-20230607-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification suisse déposé le 27 octobre 2006
 
 Entré en vigueur pour la Suisse le 26 novembre 2006
 
-(Etat le 30 juin 2020)
+(État le 7 juin 2023)
 
 *Préambule*
 
@@ -244,7 +244,7 @@ Chaque État partie prend les mesures nécessaires, selon les moyens disponibles
 
 (Suivent les signatures)
 
-Champ d’application le 30 juin 2020
+Champ d’application le 7 juin 2023
 
 | États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -253,6 +253,7 @@ Champ d’application le 30 juin 2020
 | Albanie | 21 août | 2002 | 25 décembre | 2003 |
 | Algérie* | 9 mars | 2004 | 8 avril | 2004 |
 | Allemagne | 14 juin | 2006 | 14 juillet | 2006 |
+| Andorre* | 21 septembre | 2022 A | 21 octobre | 2022 |
 | Angola | 19 septembre | 2014 A | 19 octobre | 2014 |
 | Antigua-et-Barbuda | 17 février | 2010 | 19 mars | 2010 |
 | Arabie Saoudite* | 20 juillet | 2007 | 19 août | 2007 |
@@ -269,11 +270,12 @@ Champ d’application le 30 juin 2020
 | Belgique* | 11 août | 2004 | 10 septembre | 2004 |
 | Belize | 26 septembre | 2003 A | 25 décembre | 2003 |
 | Bénin | 30 août | 2004 | 29 septembre | 2004 |
+| Bhoutan* | 20 février | 2023 A | 22 mars | 2023 |
 | Bolivie* | 18 mai | 2006 | 17 juin | 2006 |
 | Bosnie et Herzégovine | 24 avril | 2002 | 25 décembre | 2003 |
 | Botswana | 29 août | 2002 | 25 décembre | 2003 |
 | Brésil | 29 janvier | 2004 | 28 février | 2004 |
-| Brunéi | 30 mars | 2020 A | 29 avril | 2020 |
+| Brunéi* | 30 mars | 2020 A | 29 avril | 2020 |
 | Bulgarie | 5 décembre | 2001 | 25 décembre | 2003 |
 | Burkina Faso | 15 mai | 2002 | 25 décembre | 2003 |
 | Burundi | 24 mai | 2012 | 23 juin | 2012 |
@@ -286,6 +288,7 @@ Champ d’application le 30 juin 2020
 | Macao | 8 février | 2010 | 10 mars | 2010 |
 | Chypre | 6 août | 2003 | 25 décembre | 2003 |
 | Colombie* | 4 août | 2004 | 3 septembre | 2004 |
+| Comores | 23 juin | 2020 A | 23 juillet | 2020 |
 | Congo (Kinshasa) | 28 octobre | 2005 A | 27 novembre | 2005 |
 | Corée (Sud) | 5 novembre | 2015 | 5 décembre | 2015 |
 | Costa Rica | 9 septembre | 2003 | 25 décembre | 2003 |
@@ -293,13 +296,13 @@ Champ d’application le 30 juin 2020
 | Croatie | 24 janvier | 2003 | 25 décembre | 2003 |
 | Cuba* | 20 juin | 2013 A | 20 juillet | 2013 |
 | Danemark <sup>a</sup> | 30 septembre | 2003 | 25 décembre | 2003 |
-| Dominique | 17 mai | 2013 A | 16 juin | 2013 |
 | Djibouti | 20 avril | 2005 A | 20 mai | 2005 |
+| Dominique | 17 mai | 2013 A | 16 juin | 2013 |
 | Égypte | 5 mars | 2004 | 4 avril | 2004 |
 | El Salvador* | 18 mars | 2004 | 17 avril | 2004 |
 | Émirats arabes unis* | 21 janvier | 2009 A | 20 février | 2009 |
 | Équateur* | 17 septembre | 2002 | 25 décembre | 2003 |
-| Érythrée<sup>*</sup> | 25 septembre | 2014 A | 25 octobre | 2014 |
+| Érythrée* | 25 septembre | 2014 A | 25 octobre | 2014 |
 | Espagne | 1<sup>er</sup> mars | 2002 | 25 décembre | 2003 |
 | Estonie | 12 mai | 2004 | 11 juin | 2004 |
 | Eswatini | 24 septembre | 2012 | 24 octobre | 2012 |
@@ -374,6 +377,7 @@ Champ d’application le 30 juin 2020
 | Nouvelle-Zélande <sup>b</sup> | 19 juillet | 2002 | 25 décembre | 2003 |
 | Oman | 13 mai | 2005 A | 12 juin | 2005 |
 | Ouzbékistan* | 12 août | 2008 | 11 septembre | 2008 |
+| Pakistan* | 4 novembre | 2022 A | 4 décembre | 2022 |
 | Palaos | 27 mai | 2019 A | 26 juin | 2019 |
 | Palestine | 29 décembre | 2017 A | 28 janvier | 2018 |
 | Panama | 18 août | 2004 | 17 septembre | 2004 |
@@ -402,11 +406,11 @@ Champ d’application le 30 juin 2020
 | Serbie | 6 septembre | 2001 | 25 décembre | 2003 |
 | Seychelles | 22 juin | 2004 | 22 juillet | 2004 |
 | Sierra Leone | 12 août | 2014 | 11 septembre | 2014 |
-| Singapour<sup>*</sup> | 28 septembre | 2015 A | 28 octobre | 2015 |
+| Singapour* | 28 septembre | 2015 A | 28 octobre | 2015 |
 | Slovaquie | 21 septembre | 2004 | 21 octobre | 2004 |
 | Slovénie | 21 mai | 2004 | 20 juin | 2004 |
 | Soudan | 2 décembre | 2014 A | 1<sup>er</sup> janvier | 2015 |
-| Sri Lanka<sup>*</sup> | 15 juin | 2015 | 15 juillet | 2015 |
+| Sri Lanka* | 15 juin | 2015 | 15 juillet | 2015 |
 | Suède | 1<sup>er</sup> juillet | 2004 | 31 juillet | 2004 |
 | Suisse | 27 octobre | 2006 | 26 novembre | 2006 |
 | Suriname | 25 mai | 2007 A | 24 juin | 2007 |
@@ -414,24 +418,21 @@ Champ d’application le 30 juin 2020
 | Tadjikistan | 8 juillet | 2002 A | 25 décembre | 2003 |
 | Tanzanie | 24 mai | 2006 | 23 juin | 2006 |
 | Tchad | 18 août | 2009 A | 17 septembre | 2009 |
-| Thaïlande<sup>*</sup> | 17 octobre | 2013 | 16 novembre | 2013 |
+| Thaïlande* | 17 octobre | 2013 | 16 novembre | 2013 |
 | Timor-Leste | 9 novembre | 2009 A | 9 décembre | 2009 |
 | Togo | 8 mai | 2009 | 7 juin | 2009 |
 | Trinité-et-Tobago | 6 novembre | 2007 | 6 décembre | 2007 |
 | Tunisie* | 14 juillet | 2003 | 25 décembre | 2003 |
 | Turkménistan | 28 mars | 2005 A | 27 avril | 2005 |
 | Turquie | 25 mars | 2003 | 25 décembre | 2003 |
-| Ukraine<sup>*</sup> | 21 mai | 2004 | 20 juin | 2004 |
+| Ukraine* | 21 mai | 2004 | 20 juin | 2004 |
 | Union européenne* | 6 septembre | 2006 | 6 octobre | 2006 |
 | Uruguay | 4 mars | 2005 | 3 avril | 2005 |
 | Venezuela | 13 mai | 2002 | 25 décembre | 2003 |
 | Vietnam* | 8 juin | 2012 A | 8 juillet | 2012 |
 | Zambie | 24 avril | 2005 A | 24 mai | 2005 |
-| Zimbabwe<sup>*</sup> | 13 décembre | 2013 A | 12 janvier | 2014 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l'adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
-| <sup>a</sup>Le Prot. ne s’applique pas aux Îles Féroé et au Groenland. |  |  |  |  |
-| <sup>b</sup>Le Prot. ne s’applique pas à Tokélaou. |  |  |  |  |
-| <sup>c</sup>Pour le Royaume en Europe. |  |  |  |  |
+| Zimbabwe* | 13 décembre | 2013 A | 12 janvier | 2014 |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: https://treaties.un.org > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Le Prot. ne s’applique pas aux Îles Féroé et au Groenland.<sup>b</sup> Le Prot. ne s’applique pas à Tokélaou.<sup>c</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 [^1]: Art. 1 al. 1 let. b de l’AF du 23 juin 2006 (RO 2006 5859)
 [^2]: RS 0.311.54
