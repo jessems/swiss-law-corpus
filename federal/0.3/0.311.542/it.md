@@ -4,8 +4,8 @@ sr: "0.311.542"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/864"
 title: "Protocollo addizionale del 15 novembre 2000 della Convenzione delle Nazioni Unite contro la criminalità organizzata transnazionale per prevenire, reprimere e punire la tratta di persone, in particolare di donne e bambini"
 lang: "it"
-version: "2020-06-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/864/20200630/it/xml/fedlex-data-admin-ch-eli-cc-2006-864-20200630-it-xml-2.xml"
+version: "2023-06-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/864/20230607/it/xml/fedlex-data-admin-ch-eli-cc-2006-864-20230607-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,11 @@ Traduzione
 
 Protocollo addizionale<br>della Convenzione delle Nazioni Unite contro la criminalità <br>organizzata transnazionale per prevenire, reprimere e punire la<br>tratta di persone, in particolare di donne e bambini
 
-Concluso a New York il 15 novembre 2000
+Concluso a New York il 15 novembre 2000<br>Approvato dall’Assemblea federale il 23 giugno 2006[^1]
 
-Approvato dall’Assemblea federale il 23 giugno 2006[^1]
+Ratificato con strumenti depositati dalla Svizzera il 27 ottobre 2006<br>Entrato in vigore per la Svizzera il 26 novembre 2006
 
-Ratificato con strumenti depositati dalla Svizzera il 27 ottobre 2006
-
-Entrato in vigore per la Svizzera il 26 novembre 2006
-
-(Stato 30 giugno 2020)
+(Stato 7 giugno 2023)
 
 *Preambolo*
 
@@ -254,13 +250,14 @@ Su richiesta di un altro Stato Parte, uno Stato Parte, in conformità con il pro
 
 (Seguono le firme)
 
-Campo d’applicazione il 30 giugno 2020
+Campo d’applicazione il 7 giugno 2023
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 15 agosto | 2014 A | 14 settembre | 2014 |
 | Albania | 21 agosto | 2002 | 25 dicembre | 2003 |
 | Algeria<sup>*</sup> | 9 marzo | 2004 | 8 aprile | 2004 |
+| Andorra<sup>*</sup> | 21 settembre | 2022 A | 21 ottobre | 2022 |
 | Angola | 19 settembre | 2014 A | 19 ottobre | 2014 |
 | Antigua e Barbuda | 17 febbraio | 2010 | 19 marzo | 2010 |
 | Arabia Saudita<sup>*</sup> | 20 luglio | 2007 | 19 agosto | 2007 |
@@ -277,11 +274,12 @@ Campo d’applicazione il 30 giugno 2020
 | Belgio<sup>*</sup> | 11 agosto | 2004 | 10 settembre | 2004 |
 | Belize | 26 settembre | 2003 A | 25 dicembre | 2003 |
 | Benin | 30 agosto | 2004 | 29 settembre | 2004 |
+| Bhutan<sup>*</sup> | 20 febbraio | 2023 A | 22 marzo | 2023 |
 | Bolivia<sup>*</sup> | 18 maggio | 2006 | 17 giugno | 2006 |
 | Bosnia e Erzegovina | 24 aprile | 2002 | 25 dicembre | 2003 |
 | Botswana | 29 agosto | 2002 | 25 dicembre | 2003 |
 | Brasile | 29 gennaio | 2004 | 28 febbraio | 2004 |
-| Brunei | 30 marzo | 2020 A | 29 aprile | 2020 |
+| Brunei<sup>*</sup> | 30 marzo | 2020 A | 29 aprile | 2020 |
 | Bulgaria | 5 dicembre | 2001 | 25 dicembre | 2003 |
 | Burkina Faso | 15 maggio | 2002 | 25 dicembre | 2003 |
 | Burundi | 24 maggio | 2012 | 23 giugno | 2012 |
@@ -296,6 +294,7 @@ Campo d’applicazione il 30 giugno 2020
 | Macao | 8 febbraio | 2010 | 10 marzo | 2010 |
 | Cipro | 6 agosto | 2003 | 25 dicembre | 2003 |
 | Colombia<sup>*</sup> | 4 agosto | 2004 | 3 settembre | 2004 |
+| Comore | 23 giugno | 2020 A | 23 luglio | 2020 |
 | Congo (Kinshasa) | 28 ottobre | 2005 A | 27 novembre | 2005 |
 | Corea del Sud | 5 novembre | 2015 | 5 dicembre | 2015 |
 | Costa d’Avorio | 25 ottobre | 2012 A | 24 novembre | 2012 |
@@ -385,7 +384,8 @@ Campo d’applicazione il 30 giugno 2020
 | Oman | 13 maggio | 2005 A | 12 giugno | 2005 |
 | Paesi Bassi <sup>c</sup> | 27 luglio | 2005 | 26 agosto | 2005 |
 | Aruba | 18 gennaio | 2007 | 18 gennaio | 2007 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 10 ottobre | 2010 | 10 ottobre | 2010 |
+| Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 10 ottobre | 2010 | 10 ottobre | 2010 |
+| Pakistan<sup>*</sup> | 4 novembre | 2022 A | 4 dicembre | 2022 |
 | Palau | 27 maggio | 2019 A | 26 giugno | 2019 |
 | Palestina | 29 dicembre | 2017 A | 28 gennaio | 2018 |
 | Panama | 18 agosto | 2004 | 17 settembre | 2004 |
@@ -438,10 +438,7 @@ Campo d’applicazione il 30 giugno 2020
 | Vietnam<sup>*</sup> | 8 giugno | 2012 A | 8 luglio | 2012 |
 | Zambia | 24 aprile | 2005 A | 24 maggio | 2005 |
 | Zimbabwe<sup>*</sup> | 13 dicembre | 2013 A | 12 gennaio | 2014 |
-| <sup>*</sup> Riserve e dichiarazioni. Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup> Il Prot. non vale per la Groenlandia né per le Isole Faeröer. |  |  |  |  |
-| <sup>b</sup> Il Prot. non vale per Tokelau. |  |  |  |  |
-| <sup>c</sup> Per il Regno in Europa. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. I testi, in francese e inglese, possono essere consultati sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): https://treaties.un.org > Enregistrement et Publication > Recueil des Traités des Nations Unies oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. <sup>a</sup> Il Prot. non vale per la Groenlandia né per le Isole Faeröer. <sup>b</sup> Il Prot. non vale per Tokelau.<sup>c</sup> Per il Regno in Europa. |  |  |  |  |
 
 [^1]: Art.1 cpv. 1 lett. b del DF del 23 giu. 2006 (RU 2006 5859).
 [^2]: RS 0.311.54
