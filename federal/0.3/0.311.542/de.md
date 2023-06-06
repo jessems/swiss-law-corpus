@@ -4,8 +4,8 @@ sr: "0.311.542"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/864"
 title: "Zusatzprotokoll vom 15. November 2000 zur Verhütung, Bekämpfung und Bestrafung des Menschenhandels, insbesondere des Frauen- und Kinderhandels zum Übereinkommen der Vereinten Nationen gegen die grenzüberschreitende organisierte Kriminalität"
 lang: "de"
-version: "2020-06-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/864/20200630/de/xml/fedlex-data-admin-ch-eli-cc-2006-864-20200630-de-xml-2.xml"
+version: "2023-06-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/864/20230607/de/xml/fedlex-data-admin-ch-eli-cc-2006-864-20230607-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 27. Oktober 2006
 
 In Kraft getreten für die Schweiz am 26. November 2006
 
-(Stand am 30. Juni 2020)
+(Stand am 7. Juni 2023)
 
 *Präambel*
 
@@ -254,7 +254,7 @@ Auf Ersuchen eines anderen Vertragsstaats überprüft ein Vertragsstaat in Über
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 30. Juni 2020
+Geltungsbereich am 7. Juni 2023
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -262,6 +262,7 @@ Geltungsbereich am 30. Juni 2020
 | Ägypten | 5. März | 2004 | 4. April | 2004 |
 | Albanien | 21. August | 2002 | 25. Dezember | 2003 |
 | Algerien* | 9. März | 2004 | 8. April | 2004 |
+| Andorra* | 21. September | 2022 B | 21. Oktober | 2022 |
 | Angola | 19. September | 2014 B | 19. Oktober | 2014 |
 | Antigua und Barbuda | 17. Februar | 2010 | 19. März | 2010 |
 | Äquatorialguinea | 7. Februar | 2003 | 25. Dezember | 2003 |
@@ -278,11 +279,12 @@ Geltungsbereich am 30. Juni 2020
 | Belgien* | 11. August | 2004 | 10. September | 2004 |
 | Belize | 26. September | 2003 B | 25. Dezember | 2003 |
 | Benin | 30. August | 2004 | 29. September | 2004 |
+| Bhutan* | 20. Februar | 2023 B | 22. März | 2023 |
 | Bolivien* | 18. Mai | 2006 | 17. Juni | 2006 |
 | Bosnien und Herzegowina | 24. April | 2002 | 25. Dezember | 2003 |
 | Botsuana | 29. August | 2002 | 25. Dezember | 2003 |
 | Brasilien | 29. Januar | 2004 | 28. Februar | 2004 |
-| Brunei | 30. März | 2020 B | 29. April | 2020 |
+| Brunei* | 30. März | 2020 B | 29. April | 2020 |
 | Bulgarien | 5. Dezember | 2001 | 25. Dezember | 2003 |
 | Burkina Faso | 15. Mai | 2002 | 25. Dezember | 2003 |
 | Burundi | 24. Mai | 2012 | 23. Juni | 2012 |
@@ -337,6 +339,7 @@ Geltungsbereich am 30. Juni 2020
 | Kirgisistan | 2. Oktober | 2003 | 25. Dezember | 2003 |
 | Kiribati | 15. September | 2005 B | 15. Oktober | 2005 |
 | Kolumbien* | 4. August | 2004 | 3. September | 2004 |
+| Komoren | 23. Juni | 2020 B | 23. Juli | 2020 |
 | Kongo (Kinshasa) | 28. Oktober | 2005 B | 27. November | 2005 |
 | Korea (Süd-) | 5. November | 2015 | 5. Dezember | 2015 |
 | Kroatien | 24. Januar | 2003 | 25. Dezember | 2003 |
@@ -382,6 +385,7 @@ Geltungsbereich am 30. Juni 2020
 | Norwegen | 23. September | 2003 | 25. Dezember | 2003 |
 | Oman | 13. Mai | 2005 B | 12. Juni | 2005 |
 | Österreich | 15. September | 2005 | 15. Oktober | 2005 |
+| Pakistan* | 4. November | 2022 B | 4. Dezember | 2022 |
 | Palästina | 29. Dezember | 2017 B | 28. Januar | 2018 |
 | Palau | 27. Mai | 2019 B | 26. Juni | 2019 |
 | Panama | 18. August | 2004 | 17. September | 2004 |
@@ -438,7 +442,7 @@ Geltungsbereich am 30. Juni 2020
 | Vietnam* | 8. Juni | 2012 B | 8. Juli | 2012 |
 | Zentralafrikanische Republik | 6. Oktober | 2006 B | 5. November | 2006 |
 | Zypern | 6. August | 2003 | 25. Dezember | 2003 |
-| * Vorbehalte und Erklärungen.<br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Protokoll gilt nicht für die Färöer und für Grönland.<sup>b</sup> Das Protokoll gilt nicht für Tokelau.<sup>c</sup> Für das Königreich in Europa. |  |  |  |  |
+| * Vorbehalte und Erklärungen.<br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: <br>http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des <br>Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Protokoll gilt nicht für die Färöer und für Grönland.<sup>b</sup> Das Protokoll gilt nicht für Tokelau.<sup>c</sup> Für das Königreich in Europa. |  |  |  |  |
 
 [^1]: Art. 1 Abs. 1 Bst. b des BB vom 23. Juni 2006 (AS 2006 5859)
 [^2]: SR 0.311.54
