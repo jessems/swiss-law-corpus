@@ -4,8 +4,8 @@ sr: "0.741.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468"
 title: "Übereinkommen vom 20. März 1958 der Vereinten Nationen über die Annahme harmonisierter technischer Regelungen für Radfahrzeuge, Ausrüstungsgegenstände und Teile, die in Radfahrzeuge eingebaut oder dafür verwendet werden können, und die Bedingungen für die gegenseitige Anerkennung von Genehmigungen, die nach diesen Regelungen erteilt wurden (mit R und Anhängen)"
 lang: "de"
-version: "2021-09-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20210930/de/xml/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20210930-de-xml-2.xml"
+version: "2023-06-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20230608/de/xml/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20230608-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS **1996** 2158
 
 Abgeschlossen in Genf am 20. März 1958 <br>Geändert am 10. November 1967 <br>Von der Bundesversammlung genehmigt um 15. März 1973[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 29. Juni 1973 <br>In Kraft getreten für die Schweiz am 28. August 1973 <br>Änderungen angenommen am 18. August 1994 <br>In Kraft getreten am 16. Oktober 1995 <br>Änderungen angenommen am 25. September 2015 <br>In Kraft getreten am 14. September 2017
 
-(Stand am 30. September 2021)
+(Stand am 8. Juni 2023)
 
 *Präambel*
 
@@ -918,11 +918,11 @@ Angewendet durch die Schweiz seit dem 2. Februar 1996
 
 Einheitliche Vorschriften für:
 
-**I. Die Genehmigung der Motoren mit Selbstzündung (Dieselmotoren)**<br>**hinsich****t****lich der Emission sichtbarer luftverunreinigender Stoffe;**
+**I. Die Genehmigung der Motoren mit Selbstzündung (Dieselmotoren)**<br>**hinsichtlich der Emission sichtbarer luftverunreinigender Stoffe;**
 
 **II. die Genehmigung der Motorfahrzeuge hinsichtlich des Einbaus eines Motors mit Selbstzündung (Dieselmotors) eines genehmigten Typs;**
 
-**III. die Genehmigung der mit einem Motor mit Selbstzündung (Dieselmotor)**<br>**ausgerüsteten Motorfahrzeuge hinsichtlich der Emission sichtbarer**<br>**luftveru****n****reinigender Stoffe aus dem Motor;**
+**III. die Genehmigung der mit einem Motor mit Selbstzündung (Dieselmotor)**<br>**ausgerüsteten Motorfahrzeuge hinsichtlich der Emission sichtbarer**<br>**luftverunreinigender Stoffe aus dem Motor;**
 
 **IV. die Messung der Leistung von Motoren mit Selbstzündung (Dieselmotoren)**
 
@@ -1180,7 +1180,7 @@ Einheitliche Vorschriften für die Genehmigung:
 
 **I. einer Kurzkupplungseinrichtung;**
 
-**II. von Fahrzeugen hinsichtlich des Anbaus eines genehmigten Typs einer Kurzkup****p****lungseinrichtung**
+**II. von Fahrzeugen hinsichtlich des Anbaus eines genehmigten Typs einer Kurzkupplungseinrichtung**
 
 Angewendet durch die Schweiz seit dem 13. Dezember 1996
 
@@ -1230,9 +1230,9 @@ Angewendet durch die Schweiz seit dem 23. Juni 1998
 
 Einheitliche Vorschriften für die Genehmigung der:
 
-**I. speziellen Bauteile von Motorfahrzeugen, in deren Antriebssystem <br>kompr****i****miertes Erdgas (CNG) verwendet wird;**
+**I. speziellen Bauteile von Motorfahrzeugen, in deren Antriebssystem****<br>komprimiertes Erdgas (CNG) verwendet wird;**
 
-**II. Fahrzeuge hinsichtlich des Einbaus spezieller Bauteile eines genehmigten Typs für die Verwendung von komprimiertem Erdgas (CNG) in ihrem <br>A****n****triebssystem**
+**II. Fahrzeuge hinsichtlich des Einbaus spezieller Bauteile eines genehmigten Typs für die Verwendung von komprimiertem Erdgas (CNG) in ihrem****<br>Antriebssystem**
 
 Angewendet durch die Schweiz seit dem 28. Dezember 2000
 
@@ -1262,7 +1262,7 @@ Einheitliche Vorschriften für die Genehmigung:
 
 **II. eines Ersatz-Lenkrades, ausgestattet mit einem genehmigten Typ eines Airbag-Moduls;**
 
-**III. eines Ersatz-Airbag-Systems, welches nicht in einem Ersatz-Lenkrad <br>eing****e****baut ist**
+**III. eines Ersatz-Airbag-Systems, welches nicht in einem Ersatz-Lenkrad****<br>eingebaut ist**
 
 Angewendet durch die Schweiz seit dem 1. Februar 2003
 
@@ -1270,9 +1270,9 @@ Angewendet durch die Schweiz seit dem 1. Februar 2003
 
 Einheitliche Vorschriften für die Genehmigung der:
 
-**I. speziellen Nachrüstsysteme für Flüssiggas (LPG) zum Einbau in Motorfah****r****zeuge zur Verwendung von Flüssiggas in ihrem Antriebssystem;**
+**I. speziellen Nachrüstsysteme für Flüssiggas (LPG) zum Einbau in Motorfahrzeuge zur Verwendung von Flüssiggas in ihrem Antriebssystem;**
 
-**II. speziellen Nachrüstsysteme für komprimiertes Erdgas (CNG) zum Einbau in Motorfahrzeuge zur Verwendung von komprimiertem Erdgas in ihrem A****n****triebssy****s****tem**
+**II. speziellen Nachrüstsysteme für komprimiertes Erdgas (CNG) zum Einbau in Motorfahrzeuge zur Verwendung von komprimiertem Erdgas in ihrem Antriebssystem**
 
 Angewendet durch die Schweiz seit dem 30. Oktober 2003
 
@@ -1563,6 +1563,30 @@ Angewendet durch die Schweiz seit dem 30. September 2021
 Einheitliche Vorschriften für die Genehmigung von Fahrzeugalarmanlagen und die Genehmigung eines Fahrzeugs hinsichtlich seiner Alarmanlage
 
 Angewendet durch die Schweiz seit dem 30. September 2021
+
+# Reglement Nr. 164 zum Übereinkommen
+
+Einheitliche Vorschriften für die Genehmigung von Spikereifen hinsichtlich ihrer Leistung auf Schnee
+
+Angewendet durch die Schweiz seit dem 14. Oktober 2022
+
+# Reglement Nr. 165 zum Übereinkommen
+
+Einheitliche Vorschriften für die Genehmigung von akustischen Warnvorrichtungen beim Rückwärtsfahren und der Motorfahrzeuge hinsichtlich ihrer akustischen Warnsignale beim Rückwärtsfahren
+
+Angewendet durch die Schweiz seit dem 19. Januar 2023
+
+# Reglement Nr. 166 zum Übereinkommen
+
+Einheitliche Vorschriften für die Genehmigung von Einrichtungen und Motorfahrzeugen hinsichtlich der Wahrnehmung ungeschützter Verkehrsteilnehmer/-innen unmittelbar vor dem Fahrzeug oder seitlich des Fahrzeugs durch die Fahrerin oder den Fahrer
+
+Angewendet durch die Schweiz seit dem 8. Juni 2023
+
+# Reglement Nr. 167 zum Übereinkommen
+
+Einheitliche Vorschriften für die Genehmigung von Motorfahrzeugen hinsichtlich der direkten Sicht
+
+Angewendet durch die Schweiz seit dem 8. Juni 2023
 
 [^1]: AS 1973 1465
 [^2]: AS 1973 1468, 1978 518; BBl 1972 II 315

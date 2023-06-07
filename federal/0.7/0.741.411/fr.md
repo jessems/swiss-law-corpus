@@ -4,8 +4,8 @@ sr: "0.741.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468"
 title: "Accord du 20 mars 1958 concernant l'adoption de règlements techniques harmonisé de l'ONU applicables aux véhicules à roues, aux équipements et pièces susceptibles d'être montés ou utilisés sur les véhicules à roues et les conditions de reconnaissance réciproque des homologations délivrées conformément à ces règlements (avec règlements et annexes)"
 lang: "fr"
-version: "2021-09-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20210930/fr/xml/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20210930-fr-xml-2.xml"
+version: "2023-06-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20230608/fr/xml/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20230608-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -35,7 +35,7 @@ Amendements adoptés le 25 septembre 2015
 
 Entrés en vigueur le 14 septembre 2017
 
-(Etat le 30 septembre 2021)
+(État le 8 juin 2023)
 
 *Préambule*
 
@@ -782,7 +782,8 @@ Champ d’application de l’accord le 23 janvier 2020
 | Monténégro | 23 octobre | 2006 S | 3 juin | 2006 |
 | Nigéria | 18 octobre | 2018 A | 17 décembre | 2018 |
 | Norvège | 3 février | 1975 A | 4 avril | 1975 |
-| Nouvelle-Zélande* Pakistan | 27 novembre 24 février | 2001 A 2020 A | 26 janvier 24 avril | 2002 2020 |
+| Nouvelle-Zélande* | 27 novembre | 2001 A | 26 janvier | 2002 |
+| Pakistan | 24 février | 2020 A | 24 avril | 2020 |
 | Pays-Bas | 30 juin | 1960 | 29 août | 1960 |
 | Pologne* | 12 janvier | 1979 A | 13 mars | 1979 |
 | Portugal | 29 janvier | 1980 A | 29 mars | 1980 |
@@ -801,7 +802,7 @@ Champ d’application de l’accord le 23 janvier 2020
 | Turquie* | 29 décembre | 1995 A | 27 février | 1996 |
 | Ukraine* | 1<sup>er</sup> mai | 2000 A | 30 juin | 2000 |
 | Union européenne (UE)* | 23 janvier | 1998 A | 24 mars | 1998 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: https://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 Règlements
 
@@ -1053,7 +1054,7 @@ Prescriptions uniformes relatives à l’homologation:
 
 **I. des dispositifs arrière de protection anti-encastrement;**
 
-**II. des véhicules en ce qui concerne le montagne d’un dispositif arrière de pr****o****tection anti-encastrement d’un type homologué;**
+**II. des véhicules en ce qui concerne le montagne d’un dispositif arrière de protection anti-encastrement d’un type homologué;**
 
 **III. des véhicules en ce qui concerne leur protection contre l’encastrement à l’arrière.**
 
@@ -1574,6 +1575,30 @@ Mis en application par la Suisse le 30 septembre 2021
 Prescriptions uniformes concernant un régime d’homologation des systèmes d’alarme pour véhicules et à l’homologation d’un véhicule en ce qui concerne son système d’alarme
 
 Mis en application par la Suisse le 30 septembre 2021
+
+# Règlement n<sup>o</sup> 164 annexé à l’Accord
+
+Prescriptions uniformes relatives à l’homologation des pneumatiques à crampons en ce qui concerne leur performance sur la neige
+
+Mis en application par la Suisse le 14 octobre 2022
+
+# Règlement n<sup>o</sup> 165 annexé à l’Accord
+
+Prescriptions uniformes relatives à l’homologation des avertisseurs sonores de marche arrière et des véhicules à moteur en ce qui concerne leurs signaux sonores d’avertissement de marche arrière
+
+Mis en application par la Suisse le 19 janvier 2023
+
+# Règlement n<sup>o</sup> 166 annexé à l’Accord
+
+Prescriptions uniformes relatives à l’homologation des dispositifs et des véhicules à moteur en ce qui concerne la perception par le conducteur de la présence d’usagers de la route vulnérables à proximité immédiate de l’avant et des côtés du véhicule
+
+Mis en application par la Suisse le 8 juin 2023
+
+# Règlement n<sup>o</sup> 167 annexé à l’Accord
+
+Prescriptions uniformes relatives à l’homologation des véhicules à moteur en ce qui concerne la vision directe
+
+Mis en application par la Suisse le 8 juin 2023
 
 [^1]: RO 1973 1468
 [^2]: RO 1973 1468, 1978 518; FF 1972 II 305

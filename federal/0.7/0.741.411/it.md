@@ -4,8 +4,8 @@ sr: "0.741.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468"
 title: "Accordo del 20 marzo 1958 concernente l'adozione di regolamenti tecnici armonizzati delle Nazioni Unite per i veicoli a ruote, gli equipaggiamenti e i pezzi che possono essere installati o usati in veicoli a ruote, nonché le condizioni per il riconoscimento reciproco di omologazioni concesse sulla base di tali regolamenti delle Nazioni Unite (con R e All.)"
 lang: "it"
-version: "2021-09-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20210930/it/xml/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20210930-it-xml-2.xml"
+version: "2023-06-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20230608/it/xml/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20230608-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,25 +15,9 @@ Traduzione
 
 Accordo<br>concernente l’adozione di regolamenti tecnici armonizzati delle Nazioni Unite per i veicoli a ruote, gli equipaggiamenti e i pezzi che possono essere installati o usati in veicoli a ruote, nonché le condizioni per il riconoscimento reciproco di omologazioni concesse sulla base di tali regolamenti delle Nazioni Unite
 
-Conchiuso a Ginevra il 20 marzo 1958
+Conchiuso a Ginevra il 20 marzo 1958<br>Emendato il 10 novembre 1967<br>Approvato dall’Assemblea federale il 15 marzo 1973[^1]<br>Istrumento d’adesione depositato dalla Svizzera il 29 giugno 1973<br>Entrato in vigore per la Svizzera il 28 agosto 1973<br>Emendamenti adottati il 18 agosto 1994<br>Entrata in vigore il 16 ottobre 1995<br>Emendamenti adottati il 25 settembre 2015<br>Entrata in vigore il 14 settembre 2017
 
-Emendato il 10 novembre 1967
-
-Approvato dall’Assemblea federale il 15 marzo 1973[^1]
-
-Istrumento d’adesione depositato dalla Svizzera il 29 giugno 1973
-
-Entrato in vigore per la Svizzera il 28 agosto 1973
-
-Emendamenti adottati il 18 agosto 1994
-
-Entrata in vigore il 16 ottobre 1995
-
-Emendamenti adottati il 25 settembre 2015
-
-Entrata in vigore il 14 settembre 2017
-
-(Stato 30 settembre 2021)
+(Stato 8 giugno 2023)
 
 *Preambolo*
 
@@ -279,7 +263,7 @@ Conformemente alle disposizioni del presente Accordo e dei relativi allegati con
 
 Il presente Accordo è stato fatto a Ginevra, in un solo esemplare, nelle lingue francese, inglese e russa, i cui testi fanno ugualmente fede.
 
-*(Seguono le firme)*
+(Seguono le firme)
 
 Appendice
 
@@ -743,9 +727,9 @@ Allegato 8
 - Il costruttore fornisce inoltre un’assistenza appropriata all’autorità di omologazione o al servizio tecnico.
 - L’accesso e l’assistenza offerti al servizio tecnico non esimono quest’ultimo dagli obblighi che gli incombono in materia di competenze del personale, pagamento dei diritti di licenza e rispetto della riservatezza.
 
-Campo d’applicazione dell’Accordo del 22 gennaio 2021
+Campo d’applicazione il 22 gennaio 2021
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S)<br>Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 6 settembre | 2011 A | 5 novembre | 2011 |
 | Armenia | 1° marzo | 2018 A | 30 aprile | 2018 |
@@ -781,7 +765,6 @@ Campo d’applicazione dell’Accordo del 22 gennaio 2021
 | Norvegia | 3 febbraio | 1975 A | 4 aprile | 1975 |
 | Nuova Zelanda<sup>*</sup> | 27 novembre | 2001 A | 26 gennaio | 2002 |
 | Paesi Bassi | 30 giugno | 1960 | 29 agosto | 1960 |
-| Pakistan | 24 febbraio | 2020 A | 24 aprile | 2020 |
 | Polonia<sup>*</sup> | 12 gennaio | 1979 A | 13 marzo | 1979 |
 | Portogallo | 29 gennaio | 1980 A | 29 marzo | 1980 |
 | Regno Unito | 15 gennaio | 1963 A | 16 marzo | 1963 |
@@ -801,7 +784,7 @@ Campo d’applicazione dell’Accordo del 22 gennaio 2021
 | Ucraina<sup>*</sup> | 1° maggio | 2000 A | 30 giugno | 2000 |
 | Ungheria<sup>*</sup> | 3 maggio | 1960 | 2 luglio | 1960 |
 | Unione europea<sup>*</sup> | 23 gennaio | 1998 A | 24 marzo | 1998 |
-| <sup>*</sup> Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell'Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>*</sup> Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): https://treaties.un.org > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 Regolamenti
 
@@ -855,7 +838,7 @@ Applicato dalla Svizzera dal 2 febbraio 1996
 
 # Regolamento n. 10 allegato all’accordo
 
-Prescrizioni uniformi sulle condizioni uniformi per l’omologazione dei veicoli per quanto concerne la compatibilità elettromagnetica
+Prescrizioni uniformi relative all’omologazione dei veicoli per quanto concerne la compatibilità elettromagnetica
 
 Applicato dalla Svizzera dal 12 febbraio 2011
 
@@ -1568,6 +1551,30 @@ Applicato dalla Svizzera dal 30 settembre 2021
 Condizioni uniformi riguardanti un sistema di omologazione per i sistemi <br>di allarme dei veicoli e l’omologazione di un veicolo per quanto riguarda <br>il suo sistema di allarme
 
 Applicato dalla Svizzera dal 30 settembre 2021
+
+# Regolamento n. 164 allegato all’Accordo
+
+Prescrizioni uniformi relative all’omologazione degli pneumatici chiodati per quanto riguarda le prestazioni sulla neve
+
+Applicato dalla Svizzera dal 14 ottobre 2022
+
+# Regolamento n. 165 allegato all’Accordo
+
+Prescrizioni uniformi relative all’omologazione di sistemi di avviso in retromarcia e dei veicoli a motore per quanto riguarda i loro sistemi di avviso in retromarcia
+
+Applicato dalla Svizzera dal 19 gennaio 2023
+
+# Regolamento n. 166 allegato all’Accordo
+
+Prescrizioni uniformi relative all’omologazione dei dispositivi e dei veicoli a motore per quanto riguarda la percezione del conducente di utenti della strada vulnerabili in prossimità della parte anteriore o laterale del veicolo
+
+Applicato dalla Svizzera dall’8 giugno 2023
+
+# Regolamento n. 167 allegato all’Accordo
+
+Prescrizioni uniformi relative all’omologazione dei veicoli a motore per quanto riguarda la visione diretta
+
+Applicato dalla Svizzera dall’8 giugno 2023
 
 [^1]: RU 2017 5085 RU 1973 1465
 [^2]: RU 1973 1468, 1978 518; FF 1972 II 205
