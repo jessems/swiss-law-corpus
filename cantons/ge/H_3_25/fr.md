@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 3 25"
 title: "Loi sur l’Aéroport international de Genève"
 lang: "fr"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/220618/fr"
+version: "2023-06-09"
+source: "https://www.lexfind.ch/tolv/230603/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31358"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE H 3 25: Loi sur l’Aéroport international de Genève (LAIG)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er juillet 2022
+Dernières modifications au 9 juin 2023
 
 Loi sur l’Aéroport international
 de Genève
@@ -325,9 +325,19 @@ public, ainsi qu’aux dispositions spécifiques de la concession fédérale.
 Source SILGENEVE PUBLIC, 5
 
 rsGE H 3 25: Loi sur l’Aéroport international de Genève (LAIG)
-Art. 31(6) Locations
-L'établissement peut donner en location ou en concession les locaux techniques, administratifs et commerciaux
-dont il est propriétaire et dont il n'a pas lui-même l'usage.
+Art. 31(18) Locations et concessions
+1 L’établissement peut octroyer des concessions pour toutes les activités aéroportuaires dont l’accomplissement
+n’est pas réalisé par lui-même.
+2 L’établissement peut donner en location ou en concession les locaux techniques, administratifs et
+commerciaux dont il est propriétaire et dont il n’a pas lui-même l’usage.
+3 Les locataires doivent garantir à leur personnel au moins les conditions de travail et de salaire prescrites par
+les lois fédérales et cantonales, ordonnances du Conseil fédéral, règlements du Conseil d'Etat, conventions
+collectives de travail déclarées de force obligatoire et contrats-types de travail au sens de l’article 360a CO.
+4 Les concessionnaires sont en outre tenus de respecter les conditions de travail et de prestations sociales en
+usage applicables à leur secteur d'activité.
+5 En cas de violation de l'obligation visée à l'alinéa 4, l'établissement peut révoquer le contrat de concession.
+6 Les mesures et sanctions pour non-respect des usages prévues par la loi sur l'inspection et les relations du
+travail, du 12 mars 2004, sont applicables pour le surplus.
 Art. 32(6) Entretien
 L'établissement assure l'entretien et l'adaptation des biens et équipements dont il est propriétaire, de sorte à
 garantir l'exécution de sa mission telle que définie à l'article 2.
@@ -381,14 +391,26 @@ Liquidation des biens
 1 La dissolution, le mode de liquidation de l’établissement et la désignation des liquidateurs ne peuvent être
 décidés que par le Grand Conseil.
 2 Le produit net de la liquidation revient à l’Etat de Genève.
+Source SILGENEVE PUBLIC, 6
+
+rsGE H 3 25: Loi sur l’Aéroport international de Genève (LAIG)
 
 Chapitre VII
 
-(15)
+(18)
+
+Personnels de l’Aéroport international de Genève – conditions-cadres
+
+Art. 40(18) Personnels et engagements
+Le personnel travaillant pour l’Aéroport international de Genève doit être au bénéfice d’une convention collective
+de travail.
+
+Chapitre VIII
+
+(18)
 
 Dispositions finales et transitoires
 
-Art. 40(6)
 Art. 41
 
 Transfert du personnel
@@ -396,12 +418,8 @@ Droits acquis du personnel
 1 Le personnel travaillant à l’aéroport de Cointrin au sein du département de l’économie, de l’emploi et des
 affaires extérieures au moment de l’entrée en vigueur de la présente loi est transféré de plein droit à
 l’établissement, avec les droits économiques et les conditions de travail acquis au moment du transfert.
-Source SILGENEVE PUBLIC, 6
-
-rsGE H 3 25: Loi sur l’Aéroport international de Genève (LAIG)
 Opposition au transfert
 2 Si un membre du personnel s’oppose expressément à son transfert, pour un motif reconnu valable, l’office du
-
 personnel de l’Etat s’efforce de le replacer aux meilleures conditions possibles, notamment au sein de
 l’administration cantonale ou d’autres établissements publics du canton.
 Art. 42
@@ -443,14 +461,7 @@ Modifications :
 n.t. : 8/1, 26, 27;
 a. : 7/1g (d. : 7/1h >> 7/1g)
 15. n.t. : 6, 7/1e, 9, 12, 13, 16/5, 20/1, 35;
-a. : chap. II (d. : chap. III-VIII >> chap. IIVII), 5, 7/2, 7/3, 7/4, 7/5, 8, 10, 10A, 10B,
-11, 14, 18, 19, 37
-16. n.t. : rectification selon 7C/1, B 2 05
-(25/1b, 25/1c)
-17. n. : 5, 5A, 7/h, 18, 24A, 43;
-n.t. : 1/1, 2, chap. II, 7/f, chap. III, 22, 23,
-24, 25;
-a. : 13/f (d. : 13/g-j >> 13/f-i)
+a. : chap. II (d. : chap. III-VIII >> chap. II-
 
 Date
 d'adoption
@@ -506,6 +517,21 @@ vigueur
 
 01.05.2018
 
+Source SILGENEVE PUBLIC, 7
+
+rsGE H 3 25: Loi sur l’Aéroport international de Genève (LAIG)
+VII), 5, 7/2, 7/3, 7/4, 7/5, 8, 10, 10A, 10B,
+11, 14, 18, 19, 37
+16. n.t. : rectification selon 7C/1, B 2 05
+(25/1b, 25/1c)
+17. n. : 5, 5A, 7/h, 18, 24A, 43;
+n.t. : 1/1, 2, chap. II, 7/f, chap. III, 22, 23,
+24, 25;
+a. : 13/f (d. : 13/g-j >> 13/f-i)
+18. n. : (d. : chap. VII >> chap. VIII)
+chap. VII, 40;
+n.t. : 31
+
 18.02.2019
 
 18.02.2019
@@ -514,4 +540,8 @@ vigueur
 
 01.07.2022
 
-Source SILGENEVE PUBLIC, 7
+13.10.2022
+
+09.06.2023
+
+Source SILGENEVE PUBLIC, 8
