@@ -4,8 +4,8 @@ sr: "0.142.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150"
 title: "Übereinkommen vom 28. September 1954 über die Rechtsstellung der Staatenlosen (mit Anhang und Muster)"
 lang: "de"
-version: "2020-05-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20200506/de/xml/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20200506-de-xml-2.xml"
+version: "2023-06-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20230609/de/xml/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20230609-de-xml-9.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS **1972** 2320; BBl **1971** II 424
 
 Abgeschlossen in New York am 28. September 1954 <br>Von der Bundesversammlung genehmigt am 27. April 1972[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 3. Juli 1972 <br>In Kraft getreten für die Schweiz am 1. Oktober 1972
 
-(Stand am 6. Mai 2020)
+(Stand am 9. Juni 2023)
 
 *Präambel*
 
@@ -411,7 +411,7 @@ Reiseausweis
 
 (Übereinkommen vom 28. September 1954)
 
-Nr. ......................
+Nr. ………………….
 
 (1)
 
@@ -419,17 +419,17 @@ Reiseausweis
 
 (Übereinkommen vom 28. September 1954)
 
-Dieser Ausweis wird am .................. ungültig, sofern er nicht verlängert wird.
+Dieser Ausweis wird am ……………… ungültig, sofern er nicht verlängert wird.
 
 Name
 
 Vorname(n)
 
-Begleitet von ........ Kind (Kindern).
+Begleitet von …….. Kind (Kindern).
 
 - 1. Dieser Ausweis wird dem Inhaber lediglich als Reiseausweis an Stelle eines nationalen Passes abgegeben. Er greift der Frage der Staatsangehörigkeit des Inhabers nicht vor und hat auf diese keinen Einfluss.
-- 2. Der Inhaber ist berechtigt, bis zum ................... , wenn nachstehend kein späteres Datum angegeben ist, nach ................. zurückzukehren. (Hier ist das Land anzugeben, dessen Behörden den Ausweis ausstellen. Der Zeitraum, während dessen es dem Inhaber erlaubt ist, zurückzukehren, darf nicht weniger als drei Monate betragen, ausser wenn das Land, in welches der Inhaber reisen will, keine Rückkehrgarantie im Ausweis verlangt.
-- 3. Lässt sich der Inhaber in einem anderen Lande nieder als dem, in dem der Ausweis ausgestellt wurde, so hat er, falls er sich wiederum ins Ausland begeben will, bei den zuständigen Behörden seines Aufenthaltslandes um einen neuen Ausweis nachzusuchen. (Der frühere Ausweis ist von der Behörde, die den neuen Ausweis ausstellt, einzuziehen und an die Behörde, die ihn ausgestellt hat, zurückzuschicken.[^4]
+- 2. Der Inhaber ist berechtigt, bis zum ………………. , wenn nachstehend kein späteres Datum angegeben ist, nach …………….. zurückzukehren. (Hier ist das Land anzugeben, dessen Behörden den Ausweis ausstellen. Der Zeitraum, während dessen es dem Inhaber erlaubt ist, zurückzukehren, darf nicht weniger als drei Monate betragen, ausser wenn das Land, in welches der Inhaber reisen will, keine Rückkehrgarantie im Ausweis verlangt.
+- 3. Lässt sich der Inhaber in einem anderen Lande nieder als dem, in dem der Ausweis ausgestellt wurde, so hat er, falls er sich wiederum ins Ausland begeben will, bei den zuständigen Behörden seines Aufenthaltslandes um einen neuen Ausweis nachzusuchen. (Der frühere Ausweis ist von der Behörde, die den neuen Ausweis ausstellt, einzuziehen und an die Behörde, die ihn ausgestellt hat, zurückzuschicken.[^4])
 
 (Dieser Ausweis enthält ohne Umschlag 32 Seiten.)
 
@@ -546,7 +546,7 @@ Der Name des Ausweisinhabers ist in jedem Visum zu wiederholen.
 
 (Dieser Ausweis enthält ohne Umschlag 32 Seiten.)
 
-Geltungsbereich am 6. Mai 2020
+Geltungsbereich am 9. Juni 2023
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -570,7 +570,7 @@ Geltungsbereich am 6. Mai 2020
 | Burkina Faso | 1. Mai | 2012 B | 30. Juli | 2012 |
 | Chile | 11. April | 2018 B | 10. Juli | 2018 |
 | China |  |  |  |  |
-| Hongkong<sup>a</sup> | 10. Juni | 1997 | 1. Juli | 1997 |
+| Hongkong <sup>a</sup> | 10. Juni | 1997 | 1. Juli | 1997 |
 | Costa Rica | 2. November | 1977 | 31. Januar | 1978 |
 | Côte d’Ivoire | 3. Oktober | 2013 B | 1. Januar | 2014 |
 | Dänemark* | 17. Januar | 1956 | 16. April | 1956 |
@@ -590,6 +590,7 @@ Geltungsbereich am 6. Mai 2020
 | Haiti | 27. September | 2018 B | 26. Dezember | 2018 |
 | Honduras | 1. Oktober | 2012 | 30. Dezember | 2012 |
 | Irland* | 17. Dezember | 1962 B | 17. März | 1963 |
+| Island | 26. Januar | 2021 B | 26. April | 2021 |
 | Israel | 23. Dezember | 1958 | 23. März | 1959 |
 | Italien* | 3. Dezember | 1962 | 3. März | 1963 |
 | Kiribati* | 29. November | 1983 N | 12. Juli | 1979 |
@@ -635,6 +636,7 @@ Geltungsbereich am 6. Mai 2020
 | Slowenien | 6. Juli | 1992 N | 25. Juni | 1991 |
 | Spanien* | 12. Mai | 1997 B | 10. August | 1997 |
 | St. Vincent und die Grenadinen* | 27. April | 1999 N | 27. Oktober | 1979 |
+| Togo | 14. Juli | 2021 B | 12. Oktober | 2021 |
 | Trinidad und Tobago | 11. April | 1966 | 31. August | 1962 |
 | Tschad | 12. August | 1999 B | 10. November | 1999 |
 | Tschechische Republik* | 19. Juli | 2004 B | 17. Oktober | 2004 |
@@ -646,11 +648,9 @@ Geltungsbereich am 6. Mai 2020
 | Ungarn* | 21. November | 2001 B | 19. Februar | 2002 |
 | Uruguay | 2. April | 2004 B | 1. Juli | 2004 |
 | Vereinigtes Königreich* | 16. April | 1959 | 15. Juli | 1959 |
-| * Vorbehalte und Erklärungen. |  |  |  |  |
-| Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
-| <sup>a</sup> Vom 19. März 1963 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit <br>dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 10. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: <br> https://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Vom 19. März 1963 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit <br>dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 10. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |  |
 
-[^1]: Abs. 1 des BB vom 27. April 1972 (AS 1972 2317)
+[^1]: Abs. 1 des BB vom 27. April 1972 (AS 1972 2317).
 [^2]: SR 0.120
 [^3]: SR 0.142.30
 [^4]: Dieser in Klammern gesetzte Satz kann von Regierungen, die dies wünschen, eingesetzt werden.
