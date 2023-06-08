@@ -4,14 +4,14 @@ sr: "0.311.544"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/14"
 title: "Protocole additionnel du 31 mai 2001 à la Convention des Nations Unies contre la criminalité transnationale organisée, contre la fabrication et le trafic illicites d'armes à feu, de leurs pièces, éléments et munitions"
 lang: "fr"
-version: "2020-03-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/14/20200327/fr/xml/fedlex-data-admin-ch-eli-cc-2013-14-20200327-fr-xml-2.xml"
+version: "2023-06-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/14/20230609/fr/xml/fedlex-data-admin-ch-eli-cc-2013-14-20230609-fr-xml-2.xml"
 format: "akn"
 ---
 
 0.311.544
 
-RO **2013** 65; FF **2011** 4217
+<sup></sup>RO **2013** 65; FF **2011** 4217
 
 Texte original
 
@@ -25,7 +25,7 @@ Instrument d’adhésion déposé par la Suisse le 27 novembre 2012
 
 Entré en vigueur pour la Suisse le 27 décembre 2012
 
-(État le 27 mars 2020)
+(État le 9 juin 2023)
 
 *Préambule*
 
@@ -256,13 +256,14 @@ En vue de prévenir et de combattre la fabrication et le trafic illicites d’ar
 
 (Suivent les signatures)
 
-Champ d’application le 27 mars 2020
+Champ d’application le 9 juin 2023
 
 | États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud<sup>*</sup> | 20 février | 2004 | 3 juillet | 2005 |
 | Albanie | 8 février | 2008 A | 9 mars | 2008 |
 | Algérie<sup>*</sup> | 25 août | 2004 A | 3 juillet | 2005 |
+| Allemagne | 14 octobre | 2021 | 13 novembre | 2021 |
 | Angola | 19 septembre | 2014 A | 19 octobre | 2014 |
 | Antigua-et-Barbuda | 27 avril | 2010 A | 27 mai | 2010 |
 | Arabie Saoudite<sup>*</sup> | 11 mars | 2008 A | 10 avril | 2008 |
@@ -273,6 +274,7 @@ Champ d’application le 27 mars 2020
 | Bahamas<sup>*</sup> | 26 septembre | 2008 | 26 octobre | 2008 |
 | Barbade | 11 novembre | 2014 | 11 décembre | 2014 |
 | Belgique<sup>*</sup> | 24 septembre | 2004 | 3 juillet | 2005 |
+| Bolivie<sup>*</sup> | 1<sup>er</sup> septembre | 2020 A | 1<sup>er</sup> octobre | 2020 |
 | Bosnie et Herzégovine | 1<sup>er</sup> avril | 2008 A | 1<sup>er</sup> mai | 2008 |
 | Brésil | 31 mars | 2006 | 30 avril | 2006 |
 | Bulgarie | 6 août | 2002 | 3 juillet | 2005 |
@@ -284,6 +286,7 @@ Champ d’application le 27 mars 2020
 | Cap-Vert | 15 juillet | 2004 A | 3 juillet | 2005 |
 | Chili | 17 juin | 2010 A | 17 juillet | 2010 |
 | Chypre | 6 août | 2003 | 3 juillet | 2005 |
+| Comores | 4 juin | 2021 A | 4 juillet | 2021 |
 | Congo (Kinshasa) | 28 octobre | 2005 A | 27 novembre | 2005 |
 | Corée (Sud) | 5 novembre | 2015 | 5 décembre | 2015 |
 | Costa Rica | 9 septembre | 2003 | 3 juillet | 2005 |
@@ -326,6 +329,7 @@ Champ d’application le 27 mars 2020
 | Libéria | 22 septembre | 2004 A | 3 juillet | 2005 |
 | Liechtenstein<sup>*</sup> | 10 décembre | 2013 A | 9 janvier | 2014 |
 | Lituanie<sup>*</sup> | 24 février | 2005 | 3 juillet | 2005 |
+| Luxembourg | 9 mai | 2022 | 8 juin | 2022 |
 | Macédoine du Nord | 14 septembre | 2007 A | 14 octobre | 2007 |
 | Madagascar | 15 septembre | 2005 | 15 octobre | 2005 |
 | Malawi<sup>*</sup> | 17 mars | 2005 A | 3 juillet | 2005 |
@@ -378,7 +382,7 @@ Champ d’application le 27 mars 2020
 | Uruguay | 3 avril | 2008 A | 3 mai | 2008 |
 | Venezuela<sup>*</sup> | 10 juin | 2013 A | 10 juillet | 2013 |
 | Zambie | 24 avril | 2005 A | 3 juillet | 2005 |
-| * Réserves et déclarations (les * du champ d’application ci-dessus ne comprennent pas les déclarations de tous les États parties concernant les autorités centrales, selon l’art. 13, par. 2).[tab]** ObjectionsLes réserves, déclarations et objections ne sont pas publiées au RO, à l’exception des réserves et déclarations de la Suisse,. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup>Le Prot. ne s’applique pas au Groenland et aux Îles Féroé.<sup>b</sup>Pour le Royaume en Europe. |  |  |  |  |
+| * Réserves et déclarations (les * du champ d’application ci-dessus ne comprennent pas les déclarations de tous les États parties concernant les autorités centrales, selon l’art. 13, par. 2).[tab]** ObjectionsLes réserves, déclarations et objections ne sont pas publiées au RO, à l’exception des réserves et déclarations de la Suisse,. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: https://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Le Prot. ne s’applique pas au Groenland et aux Îles Féroé.<sup>b</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 Réserves et déclarations
 

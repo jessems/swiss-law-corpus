@@ -4,28 +4,22 @@ sr: "0.311.544"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/14"
 title: "Protocollo addizionale del 31 maggio 2001 della Convenzione delle Nazioni Unite contro la criminalità organizzata transnazionale per prevenire, reprimere e punire la fabbricazione e il traffico illeciti di armi da fuoco, loro parti, elementi e munizioni"
 lang: "it"
-version: "2020-03-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/14/20200327/it/xml/fedlex-data-admin-ch-eli-cc-2013-14-20200327-it-xml-2.xml"
+version: "2023-06-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/14/20230609/it/xml/fedlex-data-admin-ch-eli-cc-2013-14-20230609-it-xml-2.xml"
 format: "akn"
 ---
 
 0.311.544
 
-RU **2013** 65; FF **2011**4077
+<sup></sup>RU **2013** 65; FF **2011**4077
 
 Traduzione
 
 Protocollo addizionale<br>della Convenzione delle Nazioni Unite contro la criminalità<br>organizzata transnazionale per prevenire, reprimere e punire<br>la fabbricazione e il traffico illeciti di armi da fuoco, loro parti,<br>elementi e munizioni
 
-Concluso a New York il 31 maggio 2001
+Concluso a New York il 31 maggio 2001<br>Approvato dall’Assemblea federale il 23 dicembre 2011[^1]<br>Strumento d’adesione depositato dalla Svizzera il 27 novembre 2012<br>Entrato in vigore per la Svizzera il 27 dicembre 2012
 
-Approvato dall’Assemblea federale il 23 dicembre 2011[^1]
-
-Strumento d’adesione depositato dalla Svizzera il 27 novembre 2012
-
-Entrato in vigore per la Svizzera il 27 dicembre 2012
-
-(Stato 27 marzo 2020)
+(Stato 9 giugno 2023)
 
 *Preambolo*
 
@@ -256,9 +250,9 @@ Per prevenire e combattere la fabbricazione e il traffico illeciti di armi da fu
 
 (Seguono le firme)
 
-Campo d’applicazione il 27 marzo 2020
+Campo d’applicazione il 9 giugno 2023
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 8 febbraio | 2008 A | 9 marzo | 2008 |
 | Algeria<sup>*</sup> | 25 agosto | 2004 A | 3 luglio | 2005 |
@@ -274,6 +268,7 @@ Campo d’applicazione il 27 marzo 2020
 | Belarus | 6 ottobre | 2004 A | 3 luglio | 2005 |
 | Belgio<sup>*</sup> | 24 settembre | 2004 | 3 luglio | 2005 |
 | Benin | 30 agosto | 2004 | 3 luglio | 2005 |
+| Bolivia<sup>*</sup> | 1° settembre | 2020 A | 1° ottobre | 2020 |
 | Bosnia ed Erzegovina | 1° aprile | 2008 A | 1° maggio | 2008 |
 | Brasile | 31 marzo | 2006 | 30 aprile | 2006 |
 | Bulgaria | 6 agosto | 2002 | 3 luglio | 2005 |
@@ -285,6 +280,7 @@ Campo d’applicazione il 27 marzo 2020
 | Centrafricana, Repubblica | 6 ottobre | 2006 A | 5 novembre | 2006 |
 | Cile | 17 giugno | 2010 A | 17 luglio | 2010 |
 | Cipro | 6 agosto | 2003 | 3 luglio | 2005 |
+| Comore | 4 giugno | 2021 A | 4 luglio | 2021 |
 | Congo (Kinshasa) | 28 ottobre | 2005 A | 27 novembre | 2005 |
 | Corea del Sud | 5 novembre | 2015 | 5 dicembre | 2015 |
 | Costa d’Avorio | 25 ottobre | 2012 A | 24 novembre | 2012 |
@@ -303,6 +299,7 @@ Campo d’applicazione il 27 marzo 2020
 | Finlandia<sup>*</sup> | 17 maggio | 2011 | 16 giugno | 2011 |
 | Francia<sup>*</sup> | 28 febbraio | 2019 A | 30 marzo | 2019 |
 | Gabon | 22 settembre | 2010 A | 22 ottobre | 2010 |
+| Germania | 14 ottobre | 2021 | 13 novembre | 2021 |
 | Ghana | 14 gennaio | 2014 A | 13 febbraio | 2014 |
 | Giamaica | 29 settembre | 2003 | 3 luglio | 2005 |
 | Grecia | 11 gennaio | 2011 | 10 febbraio | 2011 |
@@ -326,6 +323,7 @@ Campo d’applicazione il 27 marzo 2020
 | Libia | 18 giugno | 2004 | 3 luglio | 2005 |
 | Liechtenstein<sup>*</sup> | 10 dicembre | 2013 A | 9 gennaio | 2014 |
 | Lituania<sup>*</sup> | 24 febbraio | 2005 | 3 luglio | 2005 |
+| Lussemburgo | 9 maggio | 2022 | 8 giugno | 2022 |
 | Macedonia del Nord | 14 settembre | 2007 A | 14 ottobre | 2007 |
 | Madagascar | 15 settembre | 2005 | 15 ottobre | 2005 |
 | Malawi<sup>*</sup> | 17 marzo | 2005 A | 3 luglio | 2005 |
@@ -378,9 +376,9 @@ Campo d’applicazione il 27 marzo 2020
 | Uruguay | 3 aprile | 2008 A | 3 maggio | 2008 |
 | Venezuela<sup>*</sup> | 10 giugno | 2013 A | 10 luglio | 2013 |
 | Zambia | 24 aprile | 2005 A | 3 luglio | 2005 |
-| * Riserve e dichiarazioni (le * del campo d’applicazione non comprendono le dichiarazioni di tutti gli Stati Partecipanti relative alle autorità centrali secondo l’art. 13 par. 2).** ObbiezioniLe riserve, dichiarazioni e obbiezioni non sono pubblicate nella RU, eccetto le riserve e dichiarazioni della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup> Il Protocollo non si applica alla Groenlandia e alle Isole Faeröer. |  |  |  |  |
-| <sup>b</sup>Per il Regno in Europa. |  |  |  |  |
+| * Riserve e dichiarazioni. Le dichiarazioni degli Stati partecipanti sulle autorità centrali secondo l’art. 13 para. 2 del Prot. addizionale non sono elencate nel presente campo <br>d’applicazione.** ObbiezioniLe riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. I testi, in francese ed in inglese, possono essere consultati sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): https://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>a</sup> Il Prot. non si applica alla Groenlandia e alle Isole Faeröer. |  |  |  |  |
+| <sup>b</sup> Per il Regno in Europa. |  |  |  |  |
 
 Riserve e dichiarazioni
 
