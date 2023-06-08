@@ -1,177 +1,70 @@
 ---
 jurisdiction: "ZG"
 number: "751.12"
-title: "Kantonsratsbeschluss über das Strassenbauprogramm 2014–2022 (erstreckt bis 2026)"
+title: "Kantonsratsbeschluss über das Strassenbauprogramm 2023–2030"
 lang: "de"
-version: "2019-03-23"
-source: "https://www.lexfind.ch/tolv/101579/de"
+version: "2023-06-09"
+source: "https://bgs.zg.ch/api/de/texts_of_law/751.12/versions/2890/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19781"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Zug
-
 751.12
 
-Kantonsratsbeschluss über das Strassenbauprogramm
-2014–2022 (erstreckt bis 2026) *
-Vom 28. August 2014 (Stand 23. März 2019)
+Kantonsratsbeschluss über das Strassenbauprogramm 2023–2030
+
+Vom 30. März 2023 (Stand 9. Juni 2023)
 
 Der Kantonsrat des Kantons Zug,
-gestützt auf § 41 Abs. 1 Bst. b der Kantonsverfassung1) und auf § 12 des
-Gesetzes über Strassen und Wege (GSW) vom 30. Mai 19962),
+
+gestützt auf § 41 Abs. 1 Bst. b der Verfassung des Kantons Zug (Kantonsverfassung, KV) vom 31. Januar 1894[^1] und auf § 12 des Gesetzes über Strassen und Wege vom 30. Mai 1996[^2],
+
 beschliesst:
-§ 1
-Strassenbauprogramm
-1
-Das Strassenbauprogramm für die Jahre 2014–2022 wird genehmigt.
-2
-Der Regierungsrat kann das Strassenbauprogramm zeitlich erstrecken 3). *
-§ 2
-Rahmenkredite
-1
-Zur Durchführung des Strassenbauprogramms werden folgende Rahmen­
-kredite bewilligt:
-a) für Kantonsstrassen (Ausbauten inklusive lokale Korrektionen, Lärm­
-schutz, Kunstbauten, technische Einrichtungen, allgemeine Projektie­
-rungen und generelle Planungen von Neubauprojekten): 151,0 Millio­
-nen Franken (inkl. 8 % MWST);
-b) für den öffentlichen Verkehr, Radstrecken und Sonderbauwerke:
-65,0 Millionen Franken (inkl. 8 % MWST).
-2
-Die Kredite sind Nettobeträge. Leistungen des Bundes und Dritter sind
-nicht enthalten.
 
-1)
-2)
-3)
+###### § 1 Strassenbauprogramm
 
-BGS 111.1
-BGS 751.14
-Der Regierungsrat hat das Strassenbauprogramm mit Beschluss vom 7. Juni 2016 bis 2026
-verlängert.
+<sup>1</sup> Das Strassenbauprogramm für die Jahre 2023–2030 wird genehmigt.
 
-GS 2014/059
+<sup>2</sup> Der Regierungsrat kann das Strassenbauprogramm zeitlich erstrecken.
 
-1
+###### § 2 Rahmenkredit
 
-751.12
-3
+<sup>1</sup> Zur Durchführung des Strassenbauprogramms wird ein Rahmenkredit in der Höhe von 250,1 Millionen Franken für Kantonsstrassen, öffentlichen Verkehr und Radstrecken bewilligt.
 
-Der Rahmenkredit gemäss Abs. 1 Bst. a geht zulasten der Spezialfinanzie­
-rung gemäss § 35 des Gesetzes über Strassen und Wege vom
-30. Mai 19961), derjenige gemäss Abs. 1 Bst. b geht zulasten der Verwal­
-tungsrechnung.
-§ 3
-Kreditfreigabe
-1
-Der Kantonsrat gibt durch einfachen Beschluss aus den Rahmenkrediten
-die über 1,5 Millionen Franken (inkl. 8 % MWST) liegenden Kredite frei,
-mit Ausnahme der allgemeinen Projektierungen.
-2
-Allgemeine Projektierungen werden mit jährlichem Budgetkredit freigege­
-ben.
-3
-Der Regierungsrat gibt die übrigen Kredite frei. Er kann diese Befugnis
-der Baudirektion übertragen.2) *
+<sup>2</sup> Die Kredite sind Bruttobeträge. Leistungen des Bundes und Dritter sind nicht enthalten.
 
-1)
-2)
+###### § 3 Finanzierung
 
-2
+<sup>1</sup> Der Rahmenkredit geht gemäss § 35 Abs. 1 des Gesetzes über Strassen und Wege vom 30. Mai 1996[^3] zulasten der Spezialfinanzierung.
 
-BGS 751.14
-Delegation an die Baudirektion für die Kreditfreigabe und Zeichnungsberechtigung für Ver­
-träge bis 1,5 Millionen Franken (inkl. 8 % MWST), mit Ausnahme der allgemeinen
-Projektierungen (§ 7 Abs. 1 Ziff. 11 der Delegationsverordnung (DelV) vom 28. November
-2017, BGS 153.3).
+<sup>2</sup> Die anteiligen Kosten für regionale Buslinien und Radstrecken gehen gemäss § 35 Abs. 3 und § 38 des Gesetzes über Strassen und Wege vom 30. Mai 1996[^4] zulasten der Verwaltungsrechnung.
 
-751.12
+<sup>3</sup> Die Belastung der in Abs. 2 erwähnten Kosten erfolgt mit Fixbeträgen gemäss Anhang 1[^5] durch den Regierungsrat.
 
-Änderungstabelle ­ Nach Beschluss
-Beschluss
-28.08.2014
-07.06.2016
-07.06.2016
-06.07.2017
-28.11.2017
-12.03.2019
+<sup>4</sup> Der Regierungsrat kann die Fixbeträge des Anhangs 1 anpassen.
 
-Inkrafttreten
-08.11.2014
-18.06.2016
-18.06.2016
-01.01.2018
-01.01.2018
-23.03.2019
+###### § 4 Kreditfreigabe
 
-Element
-Erlass
-Erlasstitel
-§ 1 Abs. 2
-§ 3 Abs. 3
-§ 3 Abs. 3
-§ 3 Abs. 3
+<sup>1</sup> Der Kantonsrat gibt durch einfachen Beschluss aus dem Rahmenkredit die über 3,0 Millionen Franken (inkl. MWST) liegenden Kredite frei.
 
-Änderung
-Erstfassung
-geändert
-geändert
-eingefügt
-geändert
-geändert
+<sup>2</sup> Der Regierungsrat gibt die übrigen Kredite frei. Er kann diese Befugnis der Baudirektion übertragen.
 
-GS Fundstelle
-GS 2014/059
-GS 2016/019
-GS 2016/019
-GS 2017/036
-GS 2017/075
-GS 2019/020
+GS 2023/026
 
-3
+# Änderungstabelle - Nach Beschluss
 
-751.12
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 30.03.2023 | 09.06.2023 | Erlass | Erstfassung | GS 2023/026 |
 
-Änderungstabelle ­ Nach Artikel
-Element
-Erlass
-Erlasstitel
-§ 1 Abs. 2
-§ 3 Abs. 3
-§ 3 Abs. 3
-§ 3 Abs. 3
+# Änderungstabelle - Nach Artikel
 
-4
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 30.03.2023 | 09.06.2023 | Erstfassung | GS 2023/026 |
 
-Beschluss
-28.08.2014
-07.06.2016
-07.06.2016
-06.07.2017
-28.11.2017
-12.03.2019
-
-Inkrafttreten
-08.11.2014
-18.06.2016
-18.06.2016
-01.01.2018
-01.01.2018
-23.03.2019
-
-Änderung
-Erstfassung
-geändert
-geändert
-eingefügt
-geändert
-geändert
-
-GS Fundstelle
-GS 2014/059
-GS 2016/019
-GS 2016/019
-GS 2017/036
-GS 2017/075
-GS 2019/020
+[^1]: BGS 111.1
+[^2]: BGS 751.14
+[^3]: BGS 751.14
+[^4]: BGS 751.14
+[^5]: BGS 751.12-A1
