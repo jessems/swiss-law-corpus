@@ -4,8 +4,8 @@ sr: "0.311.544"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/14"
 title: "Zusatzprotokoll vom 31. Mai 2001 gegen die unerlaubte Herstellung von Schusswaffen, dazugehörigen Teilen und Komponenten und Munition und gegen den unerlaubten Handel damit zum Übereinkommen der Vereinten Nationen gegen die grenzüberschreitende organisierte Kriminalität"
 lang: "de"
-version: "2020-03-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/14/20200327/de/xml/fedlex-data-admin-ch-eli-cc-2013-14-20200327-de-xml-2.xml"
+version: "2023-06-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/14/20230609/de/xml/fedlex-data-admin-ch-eli-cc-2013-14-20230609-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Beitrittsurkunde hinterlegt am 27. November 2012
 
 In Kraft getreten für die Schweiz am 27. Dezember 2012
 
-(Stand am 27. März 2020)
+(Stand am 9. Juni 2023)
 
 *Präambel*
 
@@ -256,7 +256,7 @@ Mit dem Ziel, die unerlaubte Herstellung von Schusswaffen, dazugehörigen Teilen
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 27. März 2020
+Geltungsbereich am 9. Juni 2023
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -273,6 +273,7 @@ Geltungsbereich am 27. März 2020
 | Belarus | 6. Oktober | 2004 B | 3. Juli | 2005 |
 | Belgien* | 24. September | 2004 | 3. Juli | 2005 |
 | Benin | 30. August | 2004 | 3. Juli | 2005 |
+| Bolivien<sup>*</sup> | 1. September | 2020 B | 1. Oktober | 2020 |
 | Bosnien und Herzegowina | 1. April | 2008 B | 1. Mai | 2008 |
 | Brasilien | 31. März | 2006 | 30. April | 2006 |
 | Bulgarien | 6. August | 2002 | 3. Juli | 2005 |
@@ -282,6 +283,7 @@ Geltungsbereich am 27. März 2020
 | Costa Rica | 9. September | 2003 | 3. Juli | 2005 |
 | Côte d’Ivoire | 25. Oktober | 2012 B | 24. November | 2012 |
 | Dänemark <sup>a</sup> | 4. Februar | 2015 | 6. März | 2015 |
+| Deutschland | 14. Oktober | 2021 | 13. November | 2021 |
 | Dominica | 17. Mai | 2013 B | 16. Juni | 2013 |
 | Dominikanische Republik | 7. April | 2009 | 7. Mai | 2009 |
 | Ecuador | 25. September | 2013 | 25. Oktober | 2013 |
@@ -309,6 +311,7 @@ Geltungsbereich am 27. März 2020
 | Kap Verde | 15. Juli | 2004 B | 3. Juli | 2005 |
 | Kasachstan | 31. Juli | 2008 B | 30. August | 2008 |
 | Kenia | 5. Januar | 2005 B | 3. Juli | 2005 |
+| Komoren | 4. Juni | 2021 B | 4. Juli | 2021 |
 | Kongo (Kinshasa) | 28. Oktober | 2005 B | 27. November | 2005 |
 | Korea (Süd-) | 5. November | 2015 | 5. Dezember | 2015 |
 | Kroatien | 7. Februar | 2005 B | 3. Juli | 2005 |
@@ -322,6 +325,7 @@ Geltungsbereich am 27. März 2020
 | Libyen | 18. Juni | 2004 | 3. Juli | 2005 |
 | Liechtenstein<sup>*</sup> | 10. Dezember | 2013 B | 9. Januar | 2014 |
 | Litauen* | 24. Februar | 2005 | 3. Juli | 2005 |
+| Luxemburg | 9. Mai | 2022 | 8. Juni | 2022 |
 | Madagaskar | 15. September | 2005 | 15. Oktober | 2005 |
 | Malawi* | 17. März | 2005 B | 3. Juli | 2005 |
 | Mali | 3. Mai | 2002 | 3. Juli | 2005 |
@@ -378,7 +382,7 @@ Geltungsbereich am 27. März 2020
 | Venezuela<sup>*</sup> | 10. Juni | 2013 B | 10. Juli | 2013 |
 | Zentralafrikanische Republik | 6. Oktober | 2006 B | 5. November | 2006 |
 | Zypern | 6. August | 2003 | 3. Juli | 2005 |
-| * Vorbehalte und Erklärungen (die Erklärungen aller Vertragsstaaten über die zentralen Behörden, gemäss Art. 13 Abs. 2 sind im oben erwähnten Geltungsbereich nicht mit * aufgeführt).** EinwendungenDie Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, <br>mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Protokoll gilt nicht für Grönland und die Färöer.<sup>b</sup> Für das Königreich in Europa. |  |  |  |  |
+| * Vorbehalte und Erklärungen. Die Erklärungen der Vertragsstaaten über die zentralen Behörden, gemäss Artikel 13 Absatz 2 des Zusatzprotokolls, sind im vorliegenden Geltungsbereich nicht aufgeführt.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, <br>mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: <br>http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des <br>Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Protokoll gilt nicht für Grönland und die Färöer.<sup>b</sup> Für das Königreich in Europa. |  |  |  |  |
 
 Vorbehalte und Erklärungen
 
@@ -394,7 +398,7 @@ Die Angaben über die Durchfuhrländer werden gemäss der schweizerischen Gesetz
 
 Art. 13 Abs. 2:
 
-Die von der Schweiz bezeichnete Behörde ist das Bundesamt für Polizei, Zentralstelle Waffen, Nussbaumstrasse 29, CH-3003 Bern, Tel. +41 31 324 54 00, Telefax: +41 31 324 79 48, E-Mail: zsw@fedpol.admin.ch
+Die von der Schweiz bezeichnete Behörde ist das Bundesamt für Polizei, Zentralstelle Waffen, Nussbaumstrasse 29, CH-3003 Bern, Tel. +41 31 324 54 00, <br>Telefax: +41 31 324 79 48, E-Mail: zsw@fedpol.admin.ch
 
 [^1]: Art. 1 Abs. 1 des BB vom 23. Dez. 2011 (AS 2012 6777)
 [^2]: SR 0.120
