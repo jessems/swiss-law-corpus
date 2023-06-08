@@ -4,8 +4,8 @@ sr: "0.142.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150"
 title: "Convenzione del 28 settembre 1954 sullo statuto degli apolidi (con. All. e Modello)"
 lang: "it"
-version: "2020-05-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20200506/it/xml/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20200506-it-xml-2.xml"
+version: "2023-06-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20230609/it/xml/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20230609-it-xml-9.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Convenzione sullo statuto degli apolidi
 
-Conchiusa a Nuova York il 28 settembre 1954
+Conchiusa a Nuova York il 28 settembre 1954<br>Approvata dall’Assemblea federale il 27 aprile 1972[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il 3 luglio 1972<br>Entrata in vigore per la Svizzera il 1° ottobre 1972
 
-Approvata dall’Assemblea federale il 27 aprile 1972[^1]
-
-Istrumento di ratificazione depositato dalla Svizzera il 3 luglio 1972
-
-Entrata in vigore per la Svizzera il 1° ottobre 1972
-
-(Stato 6 maggio 2020)
+(Stato 9 giugno 2023)
 
 *Preambolo*
 
@@ -133,7 +127,7 @@ Per quanto concerne le associazioni a scopo apolitico e non lucrativo e i sindac
 
 <sup>1.</sup> Ciascun apolide può adire liberamente i tribunali sul territorio degli Stati contraenti.
 
-<sup>2.</sup> Nello Stato contraente in cui ha la sua residenza abituale, l’apolide fruisce dello stesso trattamento concesso ai cittadini di detto Stato, per ciò che concerne il diritto di adire i tribunali, comprese l’assistenza giudiziaria e l’esenzione dalla *cautio jud**i**catum solvi*.
+<sup>2.</sup> Nello Stato contraente in cui ha la sua residenza abituale, l’apolide fruisce dello stesso trattamento concesso ai cittadini di detto Stato, per ciò che concerne il diritto di adire i tribunali, comprese l’assistenza giudiziaria e l’esenzione dalla *cautio judicatum solvi*.
 
 <sup>3.</sup> Negli Stati contraenti in cui non ha la sua residenza abituale, l’apolide fruisce, per quanto concerne i diritti previsti nel paragrafo 2, dello stesso trattamento concesso ai cittadini del paese in cui ha la sua residenza abituale.
 
@@ -432,8 +426,7 @@ Accompagnato da ........... figli(o)
 
 - 1. Il presente titolo è rilasciato unicamente per fornire al titolare un documento di viaggio, in sostituzione dei passaporto nazionale. Esso non pregiudica la cittadinanza del titolare e non ha effetto alcuno sulla stessa.
 - 2. Il titolare è autorizzato a ritornare in ................... (indicazione del paese le cui autorità rilasciano il titolo) fino al ................. salvo indicazione qui appresso di una data posteriore. (Il periodo durante il quale il titolare è autorizzato a ritornare non deve essere inferiore a tre mesi, salvo il caso in cui il paese nel quale il titolare desidera recarsi non esige che tale documento implichi il diritto di rientro).
-- 3. In caso di trasferimento del domicilio in un paese diverso da quello in cui il presente titolo è stato rilasciato, il titolare deve, se intende trasferirsi nuovamente, richiedere un nuovo titolo alle autorità competenti dei paese di residenza.
-- (Il vecchio titolo di viaggio sarà rimesso all’autorità che rilascia quello nuovo, al fine di rinviarlo all’autorità che l’ha rilasciato[^4]).
+- 3. In caso di trasferimento del domicilio in un paese diverso da quello in cui il presente titolo è stato rilasciato, il titolare deve, se intende trasferirsi nuovamente, richiedere un nuovo titolo alle autorità competenti dei paese di residenza. (Il vecchio titolo di viaggio sarà rimesso all’autorità che rilascia quello nuovo, al fine di rinviarlo all’autorità che l’ha rilasciato[^4]).
 
 (Il presente titolo consta di 32 pagine, copertina esclusa).
 
@@ -550,9 +543,9 @@ Iscrivere in ogni visto il nome del titolare.
 
 (Il presente titolo consta di 32 pagine, copertina esclusa)
 
-Campo d’applicazione il 6 maggio 2020
+Campo d’applicazione il 9 giugno 2023
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 23 giugno | 2003 A | 22 settembre | 2003 |
 | Algeria | 15 luglio | 1964 A | 13 ottobre | 1964 |
@@ -601,6 +594,7 @@ Campo d’applicazione il 6 maggio 2020
 | Haiti | 27 settembre | 2018 A | 26 dicembre | 2018 |
 | Honduras | 1° ottobre | 2012 | 30 dicembre | 2012 |
 | Irlanda<sup>*</sup> | 17 dicembre | 1962 A | 17 marzo | 1963 |
+| Islanda | 26 gennaio | 2021 A | 26 aprile | 2021 |
 | Israele | 23 dicembre | 1958 | 23 marzo | 1959 |
 | Italia<sup>*</sup> | 3 dicembre | 1962 | 3 marzo | 1963 |
 | Kiribati<sup>*</sup> | 29 novembre | 1983 S | 12 luglio | 1979 |
@@ -640,6 +634,7 @@ Campo d’applicazione il 6 maggio 2020
 | Spagna<sup>*</sup> | 12 maggio | 1997 A | 10 agosto | 1997 |
 | Svezia<sup>*</sup> | 2 aprile | 1965 | 1° luglio | 1965 |
 | Svizzera | 3 luglio | 1972 | 1° ottobre | 1972 |
+| Togo | 14 luglio | 2021 A | 12 ottobre | 2021 |
 | Trinidad e Tobago | 11 aprile | 1966 | 31 agosto | 1962 |
 | Tunisia | 29 luglio | 1969 A | 27 ottobre | 1969 |
 | Turchia | 26 marzo | 2015 A | 24 giugno | 2015 |
@@ -650,7 +645,7 @@ Campo d’applicazione il 6 maggio 2020
 | Uruguay | 2 aprile | 2004 A | 1° luglio | 2004 |
 | Zambia<sup>*</sup> | 1° novembre | 1974 | 24 ottobre | 1964 |
 | Zimbabwe | 1° dicembre | 1998 S | 18 aprile | 1980 |
-| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet del Consiglio d’Europa: www.coe.int > Explorer > Bureau des Traités > Liste complète, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Dal 19 mar. 1963 al 30 giu. 1997 la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è <br>diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 10 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: https://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Dal 19 mar. 1963 al 30 giu. 1997 la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è <br>diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 10 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997. |  |  |  |  |
 
 [^1]: Cpv. 1 del DF del 27 apr. 1972 (RU 1992 2317).
 [^2]: RS 0.120
