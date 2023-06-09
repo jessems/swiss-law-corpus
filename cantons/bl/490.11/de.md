@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "490.11"
 title: "Energieverordnung"
 lang: "de"
-version: "2022-03-01"
-source: "https://www.lexfind.ch/tolv/227212/de"
+version: "2023-06-10"
+source: "https://www.lexfind.ch/tolv/248304/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2339"
 format: "pdf"
 ---
@@ -14,12 +14,13 @@ format: "pdf"
 490.11
 
 Energieverordnung (EnV BL)
-Vom 20. Dezember 2016 (Stand 1. März 2022)
+Vom 20. Dezember 2016 (Stand 10. Juni 2023)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841) und in Anwendung des kantonalen Energiegesetzes vom
 16. Juni 20162),
 beschliesst:
+
 1 Allgemeine Bestimmungen
 § 1
 Anwendungsbereich
@@ -144,6 +145,35 @@ aus einem Energiefachbüro beaufsichtigt. Den Vorsitz des Aufsichtsgremiums
 hat eine Gemeindevertretung inne.
 3
 Für die Energieberatung wird durch das Aufsichtsgremium ein Leistungsauftrag an die regionalen Energieversorger erteilt.
+§ 9a *
+
+Anforderungen an öffentliche Bauten und Anlagen von Kanton
+und Gemeinden
+1
+Neubauten sind nach dem Minergie-P-Eco, Minergie-A-Eco-Gebäudestandard, mindestens jedoch nach dem Minergie-Eco oder nach dem SNBSGebäudestandard zu realisieren. Wird auf eine Zertifizierung verzichtet, sind
+die Zielwerte des SIA-Effizienzpfads Energie (SIA-Merkblatt 2040) einzuhalten.
+2
+Für Umbauten und Erweiterungen gelten die Anforderungen für Neubauten
+gemäss Anhang 1 und Anhang 2.
+3
+Beim Ersatz der Wärmeerzeugung ist ein auf erneuerbaren Energien oder
+Abwärme basierendes System einzusetzen.
+4
+Neue Bauten erzeugen einen Teil der von ihnen benötigten Elektrizität selber.
+Die Leistung der in, auf oder an dem Gebäude installierten Elektrizitätserzeugungsanlage bei Neubauten muss mindestens 20 Watt pro Quadratmeter
+Energiebezugsfläche betragen.
+5
+Sind die Anforderungen nach Abs. 1–4 nicht mit den Vorschriften über den
+Denkmal- und Ortsbildschutz vereinbar, technisch nicht möglich oder mit unverhältnismässig hohen Kosten verbunden, erteilt das Amt für Umweltschutz
+und Energie auf begründetes Gesuch hin eine Ausnahmebewilligung.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.085
+
+4
+
+490.11
 
 4 Energiesparen und dezentrale Energiegewinnungsanlagen
 § 10
@@ -171,18 +201,9 @@ Einzelanforderungen an den Wärmeschutz
 1
 Die flächenbezogenen Wärmedurchgangskoeffizienten (U-Werte) dürfen die
 Grenzwerte gemäss Anhang 1 nicht überschreiten.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2016.085
-
-4
-
-490.11
-
+2
 Werden Bauteile der thermischen Gebäudehülle neu aufgebaut, gelten die
 Einzelanforderungen für Neubauten.
-2
-
 § 12
 Systemanforderungen an den Wärmeschutz
 1
@@ -203,6 +224,14 @@ betroffenen Räume ebenfalls in den Systemnachweis einbeziehen.
 Sommerlicher Wärmeschutz
 1
 Der sommerliche Wärmeschutz von Gebäuden ist nach dem Stand der Technik nachzuweisen.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.085
+
+5
+
+490.11
+
 § 14
 
 Erleichterungen an den winterlichen/sommerlichen Wärmeschutz
@@ -215,28 +244,24 @@ Aussensaunas, die wegen ihrer Funktion nur sporadisch beheizt werden;
 diese müssen mit einer Steuerung/Regelung ausgerüstet und betrieben
 werden, welche eine dem Verwendungszweck eingeschränkte Beheizung
 ermöglicht;
+*
 c.
 Gebäude oder Räume, in denen längerfristig beträchtliche, anderweitig
 nicht nutzbare Fremd- oder Abwärmemengen anfallen und bei denen
-deshalb das Einhalten der Anforderungen zu einem sinnwidrigen Ergebnis führen würde.
+deshalb das Einhalten der Anforderungen zu einem sinnwidrigen Ergebnis führen würde;
+d. * Gebäude, die auf weniger als 10 °C aktiv beheizt werden;
+e. * schützenswerte Kulturdenkmäler, falls Vorschriften über den Denkmaloder Ortsbildschutz verletzt würden;
+f. * Umbauten, wenn die Einhaltung der Anforderungen mit unverhältnismässigem Aufwand verbunden wäre oder zu bauphysikalisch begründeten
+Schäden führen würde.
 2
 Auf Gesuch hin können Erleichterungen von den Anforderungen an den sommerlichen Wärmeschutz gewährt werden für:
 a.
 Gebäude, deren Nutzung auf maximal 3 Jahre befristet ist;
 b.
 Vorhaben, für die mit einem anerkannten Rechenverfahren nachgewiesen wird, dass kein erhöhter Energieverbrauch auftreten wird und die Behaglichkeit gemäss Norm SIA 180 gewährleistet ist;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2016.085
-
-5
-
-490.11
-
-c.
-
-transparente Bauteile, die aus betrieblichen Gründen nicht ausgerüstet
-werden können.
+c. * transparente Bauteile, die aus betrieblichen Gründen nicht ausgerüstet
+werden können;
+d. * schützenswerte Kulturdenkmäler, falls Vorschriften über den Denkmaloder Ortsbildschutz verletzt würden.
 3
 Gesuche für Erleichterungen müssen eine nachvollziehbare Energiebilanz,
 Vorschläge für angemessene Wärmeschutzmassnahmen sowie Vorschläge für
@@ -249,6 +274,14 @@ Bei Kühl- und Tiefkühlräumen darf der mittlere Wärmezufluss durch die umschl
 Für die Berechnung ist von der Auslegungstemperatur des gekühlten Raumes einerseits und den folgenden Umgebungstemperaturen andererseits auszugehen:
 a.
 in beheizten Räumen: Auslegungstemperatur für die Beheizung;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.085
+
+6
+
+490.11
+
 b.
 gegen Aussenklima: 20° C;
 c.
@@ -270,9 +303,7 @@ c.
 es müssen Rahmenprofile mit Gummiabdeckungen auf der Kaltseite verwendet werden.
 2
 Für beheizte Traglufthallen gelten die folgenden Mindestanforderungen:
-a.
-Es ist eine 2x2-schichtige Membrane (U-Wert ca. 1,1 Watt/m²xKelvin) einzusetzen. Wird die Halle auf weniger als 10° C beheizt, ist mindestens
-eine 3-fach-Membrane einzusetzen.
+a. * Es ist eine 2x2-schichtige Membrane (U-Wert ca. 1,1 Watt/m²xKelvin) einzusetzen.
 b.
 Zwischen den Verankerungen der Membranen ist eine Perimeterdämmung einzubauen.
 c.
@@ -280,15 +311,6 @@ Beim Eingang ist eine 4-flüglige Drehtüre mit effizientem Dichtungssystem einz
 d.
 Die Wärmeerzeugung muss, sofern technisch und betrieblich machbar,
 mit überwiegend erneuerbarer Wärmeenergie oder nicht anders nutzbarer Abwärme erfolgen.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2016.085
-
-6
-
-490.11
-
 § 17
 Dimensionierung von haustechnischen Anlagen
 1
@@ -306,6 +328,14 @@ Warmwasser *
 1
 Wassererwärmer müssen für eine Betriebstemperatur von höchstens 60° C
 ausgelegt werden. Ausgenommen sind solche, deren Temperatur aus betrieblichen oder aus hygienischen Gründen höher sein muss. *
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.085
+
+7
+
+490.11
+
 § 20
 Wärmekraftkopplungsanlagen bei grossen Heizungsanlagen
 1
@@ -330,15 +360,6 @@ Ausgenommen sind Hallenheizungen mittels Bandstrahler sowie Heizungssysteme für
 3
 Für Räume oder Raumgruppen mit unterschiedlichen Nutzungen oder verschiedenen Betriebszeiten muss die Wärmeverteilung so ausgelegt werden,
 dass ein individueller Betrieb möglich ist.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2016.085
-
-7
-
-490.11
-
 § 22
 Wärmedämmung von haustechnischen Installationen
 1
@@ -354,7 +375,15 @@ Bei höheren Betriebstemperaturen als 90° C sind die minimal vorgeschriebenen D
 4
 Bei maximalen Vorlauftemperaturen unter 30° C kann die Dämmstärke von
 Wärmeverteilleitungen gemäss Anhang 4 halbiert werden.
-5
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.085
+
+8
+
+490.11
+
 Bei Aussenaufstellungen von Wassererwärmern, Warmwasser- und Wärmespeichern sowie Wärmetauschern müssen die Dämmstärken um 20 % erhöht
 werden.
 6
@@ -367,6 +396,8 @@ Bei neuen erdverlegten Wärmeverteilleitungen darf der Wärmedurchgangskoeffizie
 Beim Ersatz des Wärmeerzeugers müssen frei zugängliche, bestehende
 Wärmeverteilleitungen an die Bestimmungen dieser Verordnung angepasst
 werden, soweit es von den bauphysikalischen Gegebenheiten und den örtlichen Platzverhältnissen her möglich ist.
+5
+
 § 23
 Kälteerzeugungs- und Verteilanlagen
 1
@@ -377,15 +408,6 @@ Kälteverteilleitungen und die dazugehörenden Armaturen und Pumpen müssen dem 
 3
 Die Abwärme von Kälteanlagen muss genutzt werden, sofern eine Nutzung
 technisch und betrieblich möglich ist.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2016.085
-
-8
-
-490.11
-
 § 24
 Klimaanlagen (Kühlen, Befeuchten und Entfeuchten)
 1
@@ -402,7 +424,15 @@ Lüftungstechnische Anlagen
 1
 Lüftungstechnische Anlagen mit Aussenluft und Fortluft sind mit einer Wärmerückgewinnung auszurüsten, welche einen Temperatur-Änderungsgrad
 nach dem Stand der Technik aufweist.
-2
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.085
+
+9
+
+490.11
+
 Einfache Abluftanlagen von beheizten Räumen sind nur bis zu einem Abluftvolumenstrom von bis 1'000 m³/Stunde und einer Betriebsdauer bis 500 Stunden/Jahr erlaubt. Lüftungsanlagen mit höherem Volumenstrom und längerer
 Betriebsdauer müssen mit einer Wärmerückgewinnungs- oder Abwärme-Nutzungsanlage ausgestattet sein. *
 3
@@ -435,24 +465,17 @@ mit einer Energiebedarfsberechnung nachgewiesen wird, dass kein erhöhter Energi
 5
 Ventilatoren und Motoren sind derart auszuwählen, dass sie beim häufigsten
 Betriebszustand den optimalen Wirkungsgrad aufweisen.
+2
+
 § 26
 Wärmedämmung von Lüftungs- und Klimaanlagen
 1
 Luftkanäle, Rohre und Geräte von Lüftungs- und Klimaanlagen müssen je
 nach Temperaturdifferenz im Auslegungsfall und λ-Wert des Dämmmaterials
 gemäss Anhang 6 gegen Wärmeübertragung (Wärmeverlust und Wärmeaufnahme) geschützt werden.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2016.085
-
-9
-
-490.11
-
+2
 In begründeten Fällen wie z.B. bei Kreuzungen, Wand- und Deckendurchbrüchen, wenig benutzten Leitungen mit Klappen im Bereich der thermischen Hülle sowie bei Platzproblemen bei Erneuerungen und Sanierungen können die
 Dämmstärken reduziert werden.
-2
-
 § 27
 Messung, Steuerung und Regelung
 1
@@ -464,7 +487,14 @@ Beheizen und Kühlen eines Raumes verhindert werden.
 3
 In beheizten und gekühlten Räumen müssen Einrichtungen installiert werden,
 die es ermöglichen, die Raumlufttemperatur einzeln einzustellen und selbsttätig zu regeln. Ausgenommen sind Wärmeabgabesysteme, die bei der Auslegungstemperatur mit Vorlauftemperaturen von höchstens 30° C arbeiten.
-4
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.085
+
+10
+
+490.11
+
 Begleitheizungen und Zirkulationspumpen müssen bedarfsabhängig gesteuert werden.
 5
 Für mechanisch belüftete oder klimatisierte Räume oder Raumgruppen mit
@@ -472,7 +502,9 @@ unterschiedlichen Nutzungen oder verschiedenen Betriebszeiten müssen Einrichtun
 6
 Mechanische Abluftanlagen müssen bedarfsabhängig gesteuert werden.
 7
-Insbesondere bei bedeutenden Energieverbrauchern kann eine Erfolgskontrolle angeordnet werden. Dazu sind ein Messkonzept vorzulegen und die not wendigen Messgeräte zu installieren.
+Insbesondere bei bedeutenden Energieverbrauchern kann eine Erfolgskontrolle angeordnet werden. Dazu sind ein Messkonzept vorzulegen und die notwendigen Messgeräte zu installieren.
+4
+
 § 28
 Betrieb und Unterhalt
 1
@@ -484,22 +516,13 @@ Bei der Neuinstallation oder dem Ersatz einer Wärmeerzeugung mit Gasoder Ölbre
 Elektrizität bei Beleuchtungsanlagen in Hochbauten
 1
 Für Neubauten, Umbauten und Umnutzungen mit einer Energiebezugsfläche
-(EBF) von mehr als 1000 m² muss die Einhaltung der Grenzwerte für den jährlichen spezifischen Elektrizitätsbedarf (E'Li) und die spezifische Leistung (pLi)
-nach Norm SIA 387/4 nachgewiesen werden. *
+(EBF) von mehr als 1000 m² muss die Einhaltung der Grenzwerte für den jährlichen spezifischen Elektrizitätsbedarf (EL) nach Norm SIA 387/4 nachgewiesen
+werden. *
 2
 Die Pflicht, den jährlichen Elektrizitätsbedarf nachzuweisen, besteht nicht bei:
 a.
 der Wohnnutzung;
-b.
-Beleuchtungsanlagen, wenn der Nachweis erbracht wird, dass der Zielwert der spezifischen Leistung für die Beleuchtung (pLi) eingehalten wird.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2016.085
-
-10
-
-490.11
-
+b. * Beleuchtungsanlagen, wenn der Nachweis erbracht wird, dass der Zielwert der spezifischen Leistung für die Beleuchtung (pL) eingehalten wird.
 § 30
 Elektroheizungen
 1
@@ -517,16 +540,25 @@ Auf begründetes Gesuch hin kann eine Bewilligung für eine Elektroheizung
 erteilt werden für:
 a.
 Gebäude, deren Nutzung befristet ist (Provisorien);
-b.
-Gebäude mit tiefem Heizwärmebedarf unter 20 Kilowattstunden pro Quadratmeter Energiebezugsfläche und Jahr;
+b. * Gebäude mit tiefem Heizwärmebedarf unter 15 Kilowattstunden pro Quadratmeter Energiebezugsfläche und Jahr;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.085
+
+11
+
+490.11
+
 c.
+
 Gebäude und Einrichtungen die wegen ihrer Funktion nicht durchgehend
 beheizt werden wie z.B. Kirchen und Aussensaunas. Diese müssen mit
-einer Steuerung/Regelung ausgerüstet und betrieben werden, welche
-eine dem Verwendungszweck eingeschränkte Beheizung ermöglicht;
-d.
+einer Steuerung/Regelung ausgerüstet und betrieben werden, welche eine dem Verwendungszweck eingeschränkte Beheizung ermöglicht;
 solche, die zur Sicherheit von Sachen oder zum Schutze von technischen
 Einrichtungen notwendig sind.
+
+d.
+
 § 31
 Verbrauchsabhängige Wärmekostenabrechnung
 1
@@ -551,20 +583,20 @@ Elektrisch betriebene Heizstrahler sind für Betriebe der Gastro- und EventBranc
 Heizbare Freiluftbäder
 1
 Als Freiluftbäder gelten Wasserbecken mit einem Inhalt von mehr als 8 m³.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2016.085
-
-11
-
-490.11
-
+2
 Elektrische Wärmepumpen dürfen zur Beheizung von Freiluftbädern eingesetzt werden, wenn eine Abdeckung der Wasserfläche gegen Wärmeverluste
 vorhanden ist.
 3
 Bei Bädern, die auch im Winter beheizt werden, darf der mittlere U-Wert des
 Beckens inkl. Abdeckung höchstens 0,6 Watt/m²xK betragen.
-2
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2016.085
+
+12
+
+490.11
 
 5 Verteilung von Elektrizität
 § 34
@@ -601,25 +633,27 @@ Die Einhaltung der energierechtlichen Bestimmungen ist im Bewilligungsverfahren 
 2
 Die zuständige Behörde kann weitere Nachweise oder Gutachten verlangen,
 wenn solche für die Beurteilung der Sachlage und die Erteilung einer Bewilligung erforderlich sind.
+§ 37
+Auskunfts- und Mitwirkungspflicht
+1
+Jede natürliche und juristische Person ist verpflichtet, die für den Vollzug der
+kantonalen Energiegesetzgebung notwendigen Auskünfte zu erteilen.
+
 4) SGS 490
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2016.085
 
-12
+13
 
 490.11
 
-§ 37
-Auskunfts- und Mitwirkungspflicht
-1
-Jede natürliche und juristische Person ist verpflichtet, die für den Vollzug der
-kantonalen Energiegesetzgebung notwendigen Auskünfte zu erteilen.
-2
 Für die Führung der kantonalen Energiestatistik ist der zuständigen Behörde
 auf Verlangen Auskunft über Energiedaten von Bauten und Anlagen zu erteilen, insbesondere Angaben zum Energieträger, zum Energieverbrauch und
 zum Verwendungszweck.
+2
+
 § 38
 Gebühren
 1
@@ -659,7 +693,7 @@ GS 2016.085
 
 490.11
 
-13
+14
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -812,13 +846,123 @@ Inhalt geändert
 
 GS 2022.018
 
+30.05.2023
+
+10.06.2023
+
+§ 9a
+
+eingefügt
+
+GS 2023.040
+
+30.05.2023
+
+10.06.2023
+
+§ 14 Abs. 1, Bst. c.
+
+geändert
+
+GS 2023.040
+
+30.05.2023
+
+10.06.2023
+
+§ 14 Abs. 1, Bst. d.
+
+eingefügt
+
+GS 2023.040
+
+30.05.2023
+
+10.06.2023
+
+§ 14 Abs. 1, Bst. e.
+
+eingefügt
+
+GS 2023.040
+
+30.05.2023
+
+10.06.2023
+
+§ 14 Abs. 1, Bst. f.
+
+eingefügt
+
+GS 2023.040
+
+30.05.2023
+
+10.06.2023
+
+§ 14 Abs. 2, Bst. c.
+
+geändert
+
+GS 2023.040
+
+30.05.2023
+
+10.06.2023
+
+§ 14 Abs. 2, Bst. d.
+
+eingefügt
+
+GS 2023.040
+
+30.05.2023
+
+10.06.2023
+
+§ 16 Abs. 2, Bst. a.
+
+geändert
+
+GS 2023.040
+
+30.05.2023
+
+10.06.2023
+
+§ 29 Abs. 1
+
+geändert
+
+GS 2023.040
+
+30.05.2023
+
+10.06.2023
+
+§ 29 Abs. 2, Bst. b.
+
+geändert
+
+GS 2023.040
+
+30.05.2023
+
+10.06.2023
+
+§ 30 Abs. 2, Bst. b.
+
+geändert
+
+GS 2023.040
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2016.085
 
 490.11
 
-14
+15
 
 Änderungstabelle - Nach Artikel
 Element
@@ -851,6 +995,16 @@ geändert
 
 GS 2022.018
 
+§ 9a
+
+30.05.2023
+
+10.06.2023
+
+eingefügt
+
+GS 2023.040
+
 § 10 Abs. 2
 
 25.01.2022
@@ -880,6 +1034,76 @@ GS 2022.018
 geändert
 
 GS 2022.018
+
+§ 14 Abs. 1, Bst. c.
+
+30.05.2023
+
+10.06.2023
+
+geändert
+
+GS 2023.040
+
+§ 14 Abs. 1, Bst. d.
+
+30.05.2023
+
+10.06.2023
+
+eingefügt
+
+GS 2023.040
+
+§ 14 Abs. 1, Bst. e.
+
+30.05.2023
+
+10.06.2023
+
+eingefügt
+
+GS 2023.040
+
+§ 14 Abs. 1, Bst. f.
+
+30.05.2023
+
+10.06.2023
+
+eingefügt
+
+GS 2023.040
+
+§ 14 Abs. 2, Bst. c.
+
+30.05.2023
+
+10.06.2023
+
+geändert
+
+GS 2023.040
+
+§ 14 Abs. 2, Bst. d.
+
+30.05.2023
+
+10.06.2023
+
+eingefügt
+
+GS 2023.040
+
+§ 16 Abs. 2, Bst. a.
+
+30.05.2023
+
+10.06.2023
+
+geändert
+
+GS 2023.040
 
 § 19
 
@@ -920,6 +1144,36 @@ GS 2022.018
 geändert
 
 GS 2022.018
+
+§ 29 Abs. 1
+
+30.05.2023
+
+10.06.2023
+
+geändert
+
+GS 2023.040
+
+§ 29 Abs. 2, Bst. b.
+
+30.05.2023
+
+10.06.2023
+
+geändert
+
+GS 2023.040
+
+§ 30 Abs. 2, Bst. b.
+
+30.05.2023
+
+10.06.2023
+
+geändert
+
+GS 2023.040
 
 § 32 Abs. 2
 
