@@ -4,8 +4,8 @@ sr: "0.274.131"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2809_2809_2809"
 title: "Convenzione del 15 novembre 1965 relativa alla notificazione e alla comunicazione all'estero degli atti giudiziari e extragiudiziari in materia civile o commerciale"
 lang: "it"
-version: "2020-07-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2809_2809_2809/20200713/it/xml/fedlex-data-admin-ch-eli-cc-1994-2809_2809_2809-20200713-it-xml-2.xml"
+version: "2023-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2809_2809_2809/20230612/it/xml/fedlex-data-admin-ch-eli-cc-1994-2809_2809_2809-20230612-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Convenzione<br>relativa alla notificazione e alla comunicazione <br>all’estero degli atti giudiziari e extragiudiziari <br>in materia civile o commerciale
 
-Conclusa all’Aja il 15 novembre 1965
+Conclusa all’Aja il 15 novembre 1965<br>Approvata dall’Assemblea federale il 9 giugno 1994[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il 2 novembre 1994<br>Entrata in vigore per la Svizzera il 1° gennaio 1995
 
-Approvata dall’Assemblea federale il 9 giugno 1994[^1]
-
-Istrumento di ratificazione depositato dalla Svizzera il 2 novembre 1994
-
-Entrata in vigore per la Svizzera il 1° gennaio 1995
-
-(Stato 13 luglio 2020)
+(Stato 12 giugno 2023)
 
 Gli Stati firmatari della presente Convenzione,
 
@@ -287,13 +281,9 @@ Modulo di domanda e di attestazione
 
 Annexe<br>Formules de demande et d’attestation
 
-# Domanda<br>ai fini della notifica o della comunicazione all’estero <br>di un atto giudiziario o extragiudiziario
+# Domanda<br>ai fini della notifica o della comunicazione all’estero <br>di un atto giudiziario o extragiudiziario<br>Demande<br>aux fins de signification ou de notification à l’étranger d’un acte<br>judiciaire ou extrajudiciaire
 
-# Demande<br>aux fins de signification ou de notification à l’étranger d’un acte<br>judiciaire ou extrajudiciaire
-
-Convenzione relativa alla notificazione ed alla comunicazione all’estero <br>degli atti giudiziari o extragiudiziari in materia civile o commerciale, firmata all’Aja il 15 novembre 1965
-
-Convention relative à la signification et à la notification à l’étranger des actes judiciaires et extrajudiciaires en matière civile ou commerciale,<br>signée à La Haye, le 15 novembre 1965
+Convenzione relativa alla notificazione ed alla comunicazione all’estero <br>degli atti giudiziari o extragiudiziari in materia civile o commerciale, firmata all’Aja il 15 novembre 1965<br>*Convention relative à la signification et à la notification à l**’**étranger des actes judiciaires et extrajudiciaires en matière civile ou commerciale, signée à La Haye, le 15 novembre 1965*
 
 | Identità e indirizzo<br> del richiedente Identité et adresse du requérant <br><br> |  | Indirizzo dell’autorità destinataria<br> Adresse de l’autorité destinataire |
 |---|---|---|
@@ -306,71 +296,77 @@ Le requérant soussigné a l’honneur de faire parvenir – en double exemplair
 
 *(identité et adresse)*
 
-a) secondo le forme di legge (art. 5 comma 1 lett. a)[^4].
+- a) secondo le forme di legge (art. 5 comma 1 lett. a)<sup>1</sup>.
 
-selon les formes légales (art. 5, alinéa premier, let. a<sup>7</sup>.
+selon les formes légales (art. 5, alinéa premier, let. a<sup>1</sup>.
 
-b) secondo la forma particolare seguente (art. 5 comma 1 lett. b)<sup>7</sup>.
+- b) secondo la forma particolare seguente (art. 5 comma 1 lett. b)<sup>1</sup>:
 
-selon la forme particulière suivante (art. 5, alinéa premier, let. b)<sup>7</sup>.
+selon la forme particulière suivante (art. 5, alinéa premier, let. b)<sup>1</sup>:
 
-c) se del caso, mediante semplice consegna (art. 5 comma 2)<sup>7</sup>.
+- c) se del caso, mediante semplice consegna (art. 5 comma 2)<sup>1</sup>.
 
-le cas échéant, par remise simple (art. 5, al. 2)<sup>7</sup>.
+le cas échéant, par remise simple (art. 5, al. 2)<sup>1</sup>.
 
-Detta autorità è pregata di restituire o far restituire al richiedente un esemplare <br>dell’atto – e relativi allegati<sup>7</sup> – con l’attestazione che figura sul verso.
+Detta autorità è pregata di restituire o far restituire al richiedente un esemplare <br>dell’atto – e relativi allegati<sup>1</sup> – con l’attestazione che figura sul verso.
 
-Cette autorité est priée de renvoyer ou de faire renvoyer au requérant un exemplaire de l’acte – et de ses annexes<sup>7</sup> – avec l’attestation figurant au verso.
+Cette autorité est priée de renvoyer ou de faire renvoyer au requérant un exemplaire de l’acte – et de ses annexes<sup>1</sup> – avec l’attestation figurant au verso.
 
 Elenco degli atti
 
 *Enumération des pièces*
 
-|  | Fatto a ........................................ , il .................. |
+|  | Fatto a ...................................... , il ............................... |
 |---|---|
-|  | Fait à ........................................ , le .................... |
+|  | Fait à ....................................... , le ............................... |
 |  | Firma e/o timbro |
 |  | Signature et/ou cachet |
+
+| <sup>1</sup> | Cancellare le annotazioni inutili.<br>*Rayer les mentions inutiles* |
+|---|---|
 
 Verso della domanda
 
 Verso de la demande
 
-Attestazione
-
-Attestation
+Attestazione<br>*Attestation*
 
 L’autorità sottoscritta si pregia attestare in conformità all’art. 6 di detta Convenzione,
 
-*L**’**autorité soussignée a l**’**honneur d**’**attester conformément à l**’**art. 6 de ladite Co**n**vention,*
+*L**’**autorité soussignée a l**’**honneur d**’**attester conformément à l**’**art. 6 de ladite Convention,*
 
-- 1. che la domanda è stata eseguita<sup>[^5]</sup>
-- *que la demande a été exécutée*<sup>8</sup>
+- 1. che la domanda è stata eseguita<sup>1</sup>
+- *que la demande a été exécutée*<sup>1</sup>
   - – il (data)
-  - – le (date)
+  - – *le (date)*
   - – a (località, via, numero)
   - *–* *à (localité, rue, numéro)*
   - – in una delle seguenti forme previste dall’articolo 5:
   - –
-    dans une des formes suivantes prévues à l’art. 5:
-    - a) secondo le forme di legge (art. 5 comma 1 lett. a)<sup>8</sup>.
-    - a) selon les formes légales (art. 5, al. 1, let. a)<sup>7</sup>.
-    - b) secondo la forma particolare seguente<sup>8</sup>:
-    - b) selon la forme particulière suivante<sup>7</sup>:
-    - c) mediante semplice consegna<sup>8</sup>.
-    - c) par remise simple<sup>7</sup>.
-  - [tab] I documenti di cui alla domanda sono stati consegnati a:
-  - [tab] Les documents mentionnés dans la demande ont été remis à:
-  - – (identità e qualità della persona):
-  - (identité et qualité de la personne)
-  - – rapporto di parentela, di subordinazione od altro, con il destinatario<br> dell’atto:
-  - liens de parenté, de subordination ou autres, avec le destinataire de l’acte:
-- 2. che la domanda non è stata eseguita, per i seguenti motivi<sup>8</sup>
-- *que la demande n’a pas été exécutée, en raison des faits suivants*<sup>7</sup>:
+    *dans une des formes suivantes prévues à l’art. 5:*
+    - a) secondo le forme di legge (art. 5 comma 1 lett. a)<sup>1</sup>.
+    - *selon les formes légales (art. 5, al. 1, let. a)*<sup>1</sup>*.*
+    - b) secondo la forma particolare seguente<sup>1</sup>:
+    - *selon la forme particulière suivante*<sup>1</sup>*:*
+    - c) mediante semplice consegna<sup>1</sup>.
+    - *par remise simple*<sup>1</sup>*.*
 
-In conformità all’articolo 12 comma 2 di detta Convenzione, il richiedente è pregato di pagare o rimborsare le spese indicate dettagliatamente nella memoria allegata[^6].
+| <sup>1</sup> | Cancellare le annotazioni inutili.<br>*Rayer les mentions inutiles* |
+|---|---|
 
-Conformément à l’art. 12, al. 2, de ladite Convention, le requérant est prié de payer ou de rembourser les frais dont de détail figure au mémoire ci-joint<sup>9</sup>.
+- [tab] I documenti di cui alla domanda sono stati consegnati a:
+- [tab] *Les documents mentionnés dans la demande ont été remis à:*
+- – (identità e qualità della persona):
+- *(identité et qualité de la personne):*
+- – rapporto di parentela, di subordinazione od altro, con il destinatario<br> dell’atto:
+- *liens de parenté, de subordination ou autres, avec le destinataire de l’acte:*
+
+- 2. che la domanda non è stata eseguita, per i seguenti motivi<sup>1</sup>:
+- *que la demande n’a pas été exécutée, en raison des faits suivants*<sup>1</sup>*:*
+
+In conformità all’articolo 12 comma 2 di detta Convenzione, il richiedente è pregato di pagare o rimborsare le spese indicate dettagliatamente nella memoria allegata<sup>1</sup>.
+
+Conformément à l’art. 12, al. 2, de ladite Convention, le requérant est prié de payer ou de rembourser les frais dont le détail figure au mémoire ci-joint<sup>1</sup>.
 
 Allegati
 
@@ -384,21 +380,20 @@ Se del caso, gli atti che ne comprovano l’esecuzione:
 
 Le cas échéant, les documents justificatifs de l’exécution:
 
-|  | Fatto a .................................., il ......................... |
+|  | Fatto a ...................................... , il ............................... |
 |---|---|
-|  | *Fait à .................................. , le .........................* |
-|  | Firma e/o timbro/oder Stempel |
-|  | *Signature et/ou cachet* |
+|  | Fait à ....................................... , le ............................... |
+|  | Firma e/o timbro |
+|  | Signature et/ou cachet |
 
-# Elementi essenziali dell’atto
+| <sup>1</sup> | Cancellare le annotazioni inutili.<br>*Rayer les mentions inutiles* |
+|---|---|
 
-# Eléments essentiels de l’acte
+# Elementi essenziali dell’atto<br>Eléments essentiels de l’acte
 
 Convenzione relativa alla notifica e alla comunicazione all’estero degli atti <br>giudiziari ed extragiudiziari in materia civile o commerciale firmata all’Aja, <br>il 15 novembre 1965
 
-(art. 5 comma 4)
-
-Convention relative à la signification et à la notification à l’étranger des actes judiciaires et extrajudiciaires en matière civile ou commerciale,<br>signée à La Haye, le 15 novembre 1965
+(art. 5 comma 4) <br>***Convention relative à la signification et à la notification à l******’******étranger des actes judiciaires et extrajudiciaires en matière civile ou commerciale, signée à La Haye, le 15 novembre 1965***
 
 (art. 5, al. 4)
 
@@ -406,13 +401,11 @@ Nome e indirizzo dell’autorità richiedente:
 
 *Nom et adresse de l**’**autorité requérante:*
 
-Identità delle parti[^7]:
+Identità delle parti<sup>1</sup>:
 
-*Identité des parties*<sup>10</sup>*:*
+*Identité des parties*<sup>1</sup>*:*
 
-Atto giudiziario**[^8]**
-
-# Acte judiciaire<sup>11</sup>
+Atto giudiziario<sup>2</sup><br>*Acte judiciaire*<sup>2</sup>
 
 Natura e oggetto dell’atto:
 
@@ -422,66 +415,72 @@ Natura e oggetto del procedimento, se del caso, ammontare della controversia:
 
 *Nature et objet de l**’**instance, le cas échéant, le montant du litige:*
 
-Data e luogo della comparizione<sup>11</sup>:
+Data e luogo della comparizione<sup>2</sup>:
 
-*Date et lieu de la comparution*<sup>11</sup>*:*
+*Date et lieu de la comparution*<sup>2</sup>*:*
 
-Autorità che ha pronunciato la decisione[^9]:
+| <sup>1</sup> | C Se del caso, identità e indirizzo della persona interessata alla trasmission dell’atto.<br>*S**’**il y a lieu, identité et adresse de la personne intéressée à la transmission de l**’**acte.* |
+|---|---|
+| <sup>2</sup> | Cancellare le annotazioni inutili.<br>*Rayer les mentions inutiles* |
 
-*Juridiction qui a rendu la décision*<sup>12</sup>*:*
+Autorità che ha pronunciato la decisione<sup>2</sup>:
 
-Data della decisione<sup>12</sup>:
+*Juridiction qui a rendu la décision*<sup>2</sup>*:*
 
-*Date de la décision*<sup>12</sup>*:*
+Data della decisione<sup>2</sup>:
 
-Indicazione dei termini che figurano nell’atto<sup>12</sup>:
+*Date de la décision*<sup>2</sup>*:*
 
-*Indication des délais figurant dans l**’**acte*<sup>12</sup>*:*
+Indicazione dei termini che figurano nell’atto<sup>2</sup>:
 
-Atto extragiudiziario<sup>12</sup>
+*Indication des délais figurant dans l**’**acte*<sup>2</sup>*:*
 
-Acte extrajudiciaire<sup>12</sup>
+Atto extragiudiziario<sup>2</sup><sup><br></sup>*Acte extrajudiciaire*<sup>2</sup>
 
 Natura e oggetto dell’atto:
 
 *Nature et objet de l**’**acte:*
 
-Indicazione dei termini che figurano nell’atto<sup>12</sup>:
+Indicazione dei termini che figurano nell’atto<sup>2</sup>:
 
-*Indication des délais figurant dans l**’**acte*<sup>12</sup>*:*
+*Indication des délais figurant dans l**’**acte*<sup>2</sup>*:*
 
-Campo d’applicazione il 13 luglio 2020
+| <sup>2</sup> | Cancellare le annotazioni inutili.<br>*Rayer les mentions inutiles* |
+|---|---|
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+Campo d’applicazione il 12 giugno 2023
+
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
-| Albania<sup>*</sup> | 1° novembre | 2006 A | 1° luglio | 2007 |
+| Albania | 1° novembre | 2006 A | 1° luglio | 2007 |
 | Andorra<sup>*</sup> | 26 aprile | 2017 A | 1° dicembre | 2017 |
-| Antigua e Barbuda<sup>*</sup> | 17 maggio | 1985 S | 1° novembre | 1981 |
+| Antigua e Barbuda | 17 maggio | 1985 S | 1° novembre | 1981 |
 | Argentina<sup>*</sup> | 2 febbraio | 2001 A | 1° dicembre | 2001 |
 | Armenia | 27 giugno | 2012 A | 1° febbraio | 2013 |
 | Australia<sup>*</sup> | 15 marzo | 2010 A | 1° novembre | 2010 |
-| Ashmore e Cartier, Isole | 12 agosto | 2010 | 1° novembre | 2010 |
-| Christmas, Isola | 12 agosto | 2010 | 1° novembre | 2010 |
-| Cocos, Isole | 12 agosto | 2010 | 1° novembre | 2010 |
-| Norfolk, Isola | 12 agosto | 2010 | 1° novembre | 2010 |
-| Territorio australiano dell’Antartico | 12 agosto | 2010 | 1° novembre | 2010 |
-| Territorio dell’Isola di Heard e delle Isole McDonald | 12 agosto | 2010 | 1° novembre | 2010 |
+| Isola Christmas | 12 agosto | 2010 | 1° novembre | 2010 |
+| Isola di Norfolk | 12 agosto | 2010 | 1° novembre | 2010 |
+| Isole Ashmore e Cartier | 12 agosto | 2010 | 1° novembre | 2010 |
+| Isole Cocos | 12 agosto | 2010 | 1° novembre | 2010 |
+| Territorio australiano <br> dell’Antartico | 12 agosto | 2010 | 1° novembre | 2010 |
+| Territorio dell’Isola di Heard <br> e delle Isole McDonald | 12 agosto | 2010 | 1° novembre | 2010 |
 | Territorio delle Isole del mare <br> di Corallo | 12 agosto | 2010 | 1° novembre | 2010 |
-| Bahamas<sup>*</sup> | 17 giugno | 1997 A | 1° febbraio | 1998 |
-| Barbados<sup>*</sup> | 27 settembre | 1969 A | 1° ottobre | 1969 |
-| Belarus<sup>*</sup> | 6 giugno | 1997 A | 1° febbraio | 1998 |
+| Austria<sup>*</sup> | 14 luglio | 2020 | 12 settembre | 2020 |
+| Azerbaigian<sup>*</sup> | 17 febbraio | 2023 A | 1° settembre | 2023 |
+| Bahamas | 17 giugno | 1997 A | 1° febbraio | 1998 |
+| Barbados | 10 febbraio | 1969 A | 1° ottobre | 1969 |
 | Belgio<sup>*</sup> | 19 novembre | 1970 | 18 gennaio | 1971 |
 | Belize | 8 settembre | 2009 A | 1° maggio | 2010 |
-| Bosnia e Erzegovina<sup>*</sup> | 16 giugno | 2008 A | 1° febbraio | 2009 |
-| Botswana<sup>*</sup> | 28 agosto | 1969 A | 1° settembre | 1969 |
-| Brasile* | 29 novembre | 2018 A | 1° giugno | 2019 |
+| Bielorussia | 6 giugno | 1997 A | 1° febbraio | 1998 |
+| Bosnia ed Erzegovina | 16 giugno | 2008 A | 1° febbraio | 2009 |
+| Botswana<sup>*</sup> | 10 febbraio | 1969 A | 1° settembre | 1969 |
+| Brasile<sup>*</sup> | 29 novembre | 2018 A | 1° giugno | 2019 |
 | Bulgaria<sup>*</sup> | 23 novembre | 1999 A | 1° agosto | 2000 |
-| Canada<sup>*</sup> | 10 aprile | 1989 A | 1° maggio | 1989 |
-| Ceca, Repubblica<sup>*</sup> | 28 gennaio | 1993 S | 1° gennaio | 1993 |
+| Canada<sup>*</sup> | 26 settembre | 1988 A | 1° maggio | 1989 |
 | Cina<sup>*</sup> | 6 maggio | 1991 A | 1° gennaio | 1992 |
-| Hong Kong <sup>a</sup><sup>*</sup> | 16 giugno | 1997 | 1° luglio | 1997 |
-| Macao <sup>b</sup><sup>*</sup> | 10 dicembre | 1999 | 20 dicembre | 1999 |
-| Cipro<sup>*</sup> | 15 maggio | 1983 A | 1° giugno | 1983 |
+| Hong Kong<sup>*</sup> | 16 giugno | 1997 | 1° luglio | 1997 |
+| Macao<sup>*</sup> | 10 dicembre | 1999 | 20 dicembre | 1999 |
+| Cipro<sup>*</sup> | 26 ottobre | 1982 A | 1° giugno | 1983 |
 | Colombia<sup>*</sup> | 10 aprile | 2013 A | 1° novembre | 2013 |
 | Corea (Sud)<sup>*</sup> | 13 gennaio | 2000 A | 1° agosto | 2000 |
 | Costa Rica | 16 marzo | 2016 A | 1° ottobre | 2016 |
@@ -489,14 +488,18 @@ Campo d’applicazione il 13 luglio 2020
 | Danimarca<sup>*</sup> | 2 agosto | 1969 | 1° ottobre | 1969 |
 | Egitto<sup>*</sup> | 12 dicembre | 1968 | 10 febbraio | 1969 |
 | Estonia<sup>*</sup> | 2 febbraio | 1996 A | 1° ottobre | 1996 |
+| Filippine<sup>*</sup> | 4 marzo | 2020 A | 1° ottobre | 2020 |
 | Finlandia<sup>*</sup> | 11 settembre | 1969 | 10 novembre | 1969 |
 | Francia<sup>*</sup> | 3 luglio | 1972 | 1° settembre | 1972 |
+| Tutti i Territori della Repubblica <br> Francese | 3 luglio | 1972 | 1° settembre | 1972 |
+| Georgia<sup>*</sup> | 31 maggio | 2021 A | 1° gennaio | 2022 |
 | Germania<sup>*</sup> | 27 aprile | 1979 | 26 giugno | 1979 |
 | Giappone<sup>*</sup> | 28 maggio | 1970 | 27 luglio | 1970 |
 | Grecia<sup>*</sup> | 20 luglio | 1983 | 18 settembre | 1983 |
 | India<sup>*</sup> | 23 novembre | 2006 A | 1° agosto | 2007 |
 | Irlanda<sup>*</sup> | 5 aprile | 1994 | 4 giugno | 1994 |
 | Islanda<sup>*</sup> | 10 novembre | 2008 A | 1° luglio | 2009 |
+| Isole Marshall<sup>*</sup> | 29 luglio | 2020 A | 1° febbraio | 2021 |
 | Israele<sup>*</sup> | 14 agosto | 1972 | 13 ottobre | 1972 |
 | Italia<sup>*</sup> | 25 novembre | 1981 | 24 gennaio | 1982 |
 | Kazakistan<sup>*</sup> | 15 ottobre | 2015 A | 1° giugno | 2016 |
@@ -505,17 +508,17 @@ Campo d’applicazione il 13 luglio 2020
 | Lituania<sup>*</sup> | 2 agosto | 2000 A | 1° giugno | 2001 |
 | Lussemburgo<sup>*</sup> | 9 luglio | 1975 | 7 settembre | 1975 |
 | Macedonia del Nord<sup>*</sup> | 23 dicembre | 2008 A | 1° settembre | 2009 |
-| Malawi | 25 novembre | 1972 A | 1° dicembre | 1972 |
-| Malta<sup>*</sup> <sup>c</sup> | 24 febbraio | 2011 A | 1° ottobre | 2011 |
-| Marocco<sup>*</sup> | 24 marzo | 2011 A | 1° novembre | 2011 |
-| Messico<sup>*</sup> | 30 maggio | 2000 A | 1° giugno | 2000 |
+| Malawi | 24 aprile | 1972 A | 1° dicembre | 1972 |
+| Malta<sup>*</sup> | 24 febbraio | 2011 A | 1° ottobre | 2011 |
+| Marocco | 24 marzo | 2011 A | 1° novembre | 2011 |
+| Messico<sup>*</sup> | 2 novembre | 1999 A | 1° giugno | 2000 |
 | Moldova<sup>*</sup> | 4 luglio | 2012 A | 1° febbraio | 2013 |
 | Monaco<sup>*</sup> | 1° marzo | 2007 A | 1° novembre | 2007 |
 | Montenegro<sup>*</sup> | 16 gennaio | 2012 A | 1° settembre | 2012 |
-| Nicaragua* | 24 luglio | 2019 A | 1° febbraio | 2020 |
+| Nicaragua<sup>*</sup> | 24 luglio | 2019 A | 1° febbraio | 2020 |
 | Norvegia<sup>*</sup> | 2 agosto | 1969 | 1° ottobre | 1969 |
 | Paesi Bassi<sup>*</sup> | 3 novembre | 1975 | 2 gennaio | 1976 |
-| Aruba<sup>*</sup> | 28 maggio | 1986 | 27 luglio | 1986 |
+| Aruba | 3 novembre | 1975 | 2 gennaio | 1976 |
 | Pakistan<sup>*</sup> | 6 luglio | 1989 A | 1° agosto | 1989 |
 | Polonia<sup>*</sup> | 13 febbraio | 1996 A | 1° settembre | 1996 |
 | Portogallo<sup>*</sup> | 27 dicembre | 1973 | 25 febbraio | 1974 |
@@ -523,29 +526,32 @@ Campo d’applicazione il 13 luglio 2020
 | Anguilla | 30 luglio | 1982 | 28 settembre | 1982 |
 | Bermuda | 20 maggio | 1970 | 19 luglio | 1970 |
 | Gibilterra | 20 maggio | 1970 | 19 luglio | 1970 |
-| gruppo Pitcairn (Ducie, Oeno, Henderson e Pitcairn) | 20 maggio | 1970 | 19 luglio | 1970 |
 | Guernesey | 20 maggio | 1970 | 19 luglio | 1970 |
 | Isola di Man | 20 maggio | 1970 | 19 luglio | 1970 |
-| Isole Caimane | 20 maggio | 1970 | 19 luglio | 1970 |
+| Isole Cayman | 20 maggio | 1970 | 19 luglio | 1970 |
 | Isole Falkland | 20 maggio | 1970 | 19 luglio | 1970 |
 | Isole Turche e Caicos | 20 maggio | 1970 | 19 luglio | 1970 |
 | Isole Vergini britanniche | 20 maggio | 1970 | 19 luglio | 1970 |
 | Jersey | 20 maggio | 1970 | 19 luglio | 1970 |
 | Montserrat | 20 maggio | 1970 | 19 luglio | 1970 |
-| San Vincenzo | 20 maggio | 1970 | 19 luglio | 1970 |
 | Sant’Elena | 20 maggio | 1970 | 19 luglio | 1970 |
+| Gruppo Isole Pitcairn (Ducie, <br> Oeno, Henderson e Pitcairn) | 20 maggio | 1970 | 19 luglio | 1970 |
+| Repubblica Ceca<sup>*</sup> | 28 gennaio | 1993 S | 1° gennaio | 1993 |
 | Romania<sup>*</sup> | 21 agosto | 2003 A | 1° aprile | 2004 |
 | Russia<sup>*</sup> | 1° maggio | 2001 A | 1° dicembre | 2001 |
 | Saint Vincent e Grenadine<sup>*</sup> | 6 gennaio | 2005 S | 27 ottobre | 1979 |
 | San Marino<sup>*</sup> | 15 aprile | 2002 A | 1° novembre | 2002 |
-| Seicelle<sup>*</sup> | 18 giugno | 1981 A | 1° luglio | 1981 |
+| Seycelles<sup>*</sup> | 18 novembre | 1980 A | 1° luglio | 1981 |
 | Serbia<sup>*</sup> | 2 luglio | 2010 A | 1° febbraio | 2011 |
 | Slovacchia<sup>*</sup> | 26 aprile | 1993 S | 1° gennaio | 1993 |
 | Slovenia<sup>*</sup> | 18 settembre | 2000 A | 1° giugno | 2001 |
 | Spagna<sup>*</sup> <sup>**</sup> | 4 giugno | 1987 | 3 agosto | 1987 |
-| Sri Lanka<sup>*</sup> | 30 agosto | 2000 A | 1° giugno | 2001 |
+| Sri Lanka<sup>*</sup> | 31 agosto | 2000 A | 1° giugno | 2001 |
 | Stati Uniti<sup>*</sup> | 24 agosto | 1967 | 10 febbraio | 1969 |
 | Commonwealth delle Isole <br> Marianne Settentrionali | 31 marzo | 1994 | 30 maggio | 1994 |
+| Guam | 24 agosto | 1967 | 10 febbraio | 1969 |
+| Isole Vergini americane | 24 agosto | 1967 | 10 febbraio | 1969 |
+| Portorico | 24 agosto | 1967 | 10 febbraio | 1969 |
 | Svezia<sup>*</sup> | 2 agosto | 1969 | 1° ottobre | 1969 |
 | Svizzera<sup>*</sup> | 2 novembre | 1994 | 1° gennaio | 1995 |
 | Tunisia<sup>*</sup> | 10 luglio | 2017 A | 1° febbraio | 2018 |
@@ -554,17 +560,11 @@ Campo d’applicazione il 13 luglio 2020
 | Ungheria<sup>*</sup> | 13 luglio | 2004 A | 1° aprile | 2005 |
 | Venezuela<sup>*</sup> | 29 ottobre | 1993 A | 1° luglio | 1994 |
 | Vietnam<sup>*</sup> | 16 marzo | 2016 A | 1° ottobre | 2016 |
-| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni ed obiezioni non sono pubblicate nella RU, eccetto le riserve e dichiarazioni della Svizzera. I testi, francese ed inglese, possono essere consultati sul sito Internet della Conferenza dell’Aja: www.hcch.net/ > Français > Instruments > Conventions, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup>Fino al 30 giu. 1997 la Conv. era applicabile a Hong Kong sulla base di una dichiarazione d’estensione territoriale del Regno Unito. A partire dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica popolare di Cina. In virtù della dichiarazione sino-britannica del 19 dice. 1984, gli accordi che erano applicabili a Hong Kong prima della sua retrocessione alla Repubblica popolare di Cina rimangono applicabili alla RAS. |  |  |  |  |
-| <sup>b</sup>Dall’11 feb. 1999 al 19 dic. 1999 la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In base alla dichiarazione cinese del 13 apr. 1987 la Conv. è applicabile dal 20 dic. 1999 alla RAS Macao. |  |  |  |  |
-
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
-|---|---|---|---|---|
-| <sup>c</sup> Il 1° agosto 2012 Malta ha dichiarato che la sua adesione alla Convenzione sarà effettiva soltanto dopo la conclusione delle procedure relative a detta adesione in seno all’UE e, in particolare, soltanto dopo che il Consiglio avrà adottato una decisione che autorizzi Malta ad aderire alla Convenzione. Il 10 marzo 2016 questa decisione è stata adottata, Malta ha notificato al depositario la data del 18 luglio 2018 a partire dalla quale la Conv. si applicherà a Malta. |  |  |  |  |
+| * Riserve e dichiarazioni. Le dichiarazioni degli Stati partecipanti sulle autorità centrali, ai sensi degli art. 2 e 18 della Conv., non sono incluse nel campo d’applicazione di cui <br>sopra.** Obiezioni.Le riserve, le dichiarazioni e le obiezioni non sono pubblicate nella RU, eccetto quelle della Svizzera. I testi, in inglese, possono essere consultati sul sito Internet del Ministero degli Affari Esteri del Regno dei Paesi Bassi: www.overheid.nl > English > Treaty Database > 004235 oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 Riserve e dichiarazioni
 
-# Svizzera[^10]
+# Svizzera[^4]
 
 ## 1. Ad Articolo 1
 
@@ -590,13 +590,13 @@ Riserve e dichiarazioni
 
 6. Conformemente all’articolo 21 comma 1 lettera c), la Svizzera designa le autorità centrali cantonali come autorità competenti a ricevere gli atti trasmessi per via consolare ai sensi dell’articolo 9 della Convenzione.
 
-# Elenco delle autorità svizzere[^11]
+# Elenco delle autorità svizzere[^5]
 
 ## a) Autorità centrali cantonali
 
 Una lista aggiornata delle autorità centrali cantonali con gli indirizzi completi può essere consultata all’indirizzo seguente:
 
-https://www.rhf.admin.ch > Diritto civile > autorità > Lista delle autorità centrali cantonali
+www.rhf.admin.ch > Diritto civile > autorità > Lista delle autorità centrali cantonali
 
 ## b) Autorità federali
 
@@ -605,11 +605,5 @@ Dipartimento federale di giustizia e polizia, Ufficio federale di giustizia, 300
 [^1]: Art. 1 cpv. 1 del DF del 9 giu. 1994 (RU 1994 2807).
 [^2]: [CS 12 257. RU 2009 7101]
 [^3]: RS 0.274.12
-[^4]: Cancellare le annotazioni inutili. Rayer les mentions inutiles
-[^5]: Cancellare le annotazioni inutili. Rayer les mentions inutiles
-[^6]: Cancellare le annotazioni inutili. Rayer les mentions inutiles
-[^7]: Se del caso, identità e indirizzo della persona interessata alla trasmission dell’atto. S’il y a lieu, identité et adresse de la personne intéressée à la transmission de l’acte.
-[^8]: Cancellare le annotazioni inutili. Rayer les mentions inutiles.
-[^9]: Cancellare le annotazioni inutili. Rayer les mentions inutiles.
-[^10]: Art. 1 cpv. 3 del DF del 9 giu. 1994 (RU 1994 2807).
-[^11]: L’elenco è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512).
+[^4]: Art. 1 cpv. 3 del DF del 9 giu. 1994 (RU 1994 2807).
+[^5]: L’elenco è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512).

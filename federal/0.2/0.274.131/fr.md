@@ -4,8 +4,8 @@ sr: "0.274.131"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2809_2809_2809"
 title: "Convention du 15 novembre 1965 relative à la signification et la notification à l'étranger des actes judiciaires et extrajudiciaires en matière civile ou commerciale (avec annexe)"
 lang: "fr"
-version: "2020-07-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2809_2809_2809/20200713/fr/xml/fedlex-data-admin-ch-eli-cc-1994-2809_2809_2809-20200713-fr-xml-2.xml"
+version: "2023-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2809_2809_2809/20230612/fr/xml/fedlex-data-admin-ch-eli-cc-1994-2809_2809_2809-20230612-fr-xml-7.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 2 novembre 1994
 
 Entrée en vigueur pour la Suisse le 1<sup>er</sup> janvier 1995
 
-(Etat le 13 juillet 2020)
+(État le 12 juin 2023)
 
 Les États signataires de la présente Convention,
 
@@ -244,7 +244,7 @@ Tout État non représenté à la Dixième session de la Conférence de La Haye 
 
 La Convention n’entrera en vigueur pour un tel État qu’à défaut d’opposition de la part d’un État ayant ratifié la Convention avant ce dépôt, notifiée au Ministère des Affaires Étrangères des Pays-Bas dans un délai de six mois à partir de la date à laquelle ce Ministère lui aura notifié cette adhésion.
 
-A défaut d’opposition, la Convention entrera en vigueur pour l’État adhérant le premier jour du mois qui suit l’expiration du dernier des délais mentionnés à l’alinéa précédent.
+À défaut d’opposition, la Convention entrera en vigueur pour l’État adhérant le premier jour du mois qui suit l’expiration du dernier des délais mentionnés à l’alinéa précédent.
 
 ###### Art. 29
 
@@ -298,11 +298,11 @@ Le requérant soussigné a l’honneur de faire parvenir – en double exemplair
 
 (identité et adresse)
 
-- a) selon les formes légales (art. 5, al. 1, let. a)[^4].
-- b) selon la forme particulière suivante (art. 5, al. 1, let. b)<sup>6</sup>:
-- c) le cas échéant, par remise simple (art. 5, al. 2)<sup>6</sup>.
+- a) selon les formes légales (art. 5, al. 1, let. a)<sup>1</sup>.
+- b) selon la forme particulière suivante (art. 5, al. 1, let. b)<sup>1</sup>:
+- c) le cas échéant, par remise simple (art. 5, al. 2)<sup>1</sup>.
 
-Cette autorité est priée de renvoyer ou de faire renvoyer au requérant un exemplaire de l’acte – et de ses annexes<sup>*</sup> – avec l’attestation figurant au verso.
+Cette autorité est priée de renvoyer ou de faire renvoyer au requérant un exemplaire de l’acte – et de ses annexes<sup>1</sup> – avec l’attestation figurant au verso.
 
 Énumération des pièces
 
@@ -310,26 +310,29 @@ Cette autorité est priée de renvoyer ou de faire renvoyer au requérant un exe
 |---|---|
 |  | Signature et/ou cachet |
 
+| <sup>1</sup> | Rayer les mentions inutiles. |
+|---|---|
+
 Verso de la demande
 
 Attestation
 
 L’autorité soussignée a l’honneur d’attester conformément à l’art. 6 de ladite Convention,
 
-- 1. que la demande a été exécutée[^5]
+- 1. que la demande a été exécutée<sup>1</sup>
   - – le (date)
   - – à (localité, rue, numéro)
   - –
     dans une des formes suivantes prévues à l’art. 5:
-    - a) selon les formes légales (art. 5, al. 1, let. a)<sup>7</sup>.
-    - b) selon la forme particulière suivante<sup>7</sup>:
-    - c) par remise simple<sup>7</sup>.
+    - a) selon les formes légales (art. 5, al. 1, let. a)<sup>1</sup>.
+    - b) selon la forme particulière suivante<sup>1</sup>:
+    - c) par remise simple<sup>1</sup>.
   - [tab] Les documents mentionnés dans la demande ont été remis à:
   - – (identité et qualité de la personne)
   - – liens de parenté, de subordination ou autres, avec le destinataire de l’acte:
-- 2. que la demande n’a pas été exécutée, en raison des faits suivants<sup>7</sup>:
+- 2. que la demande n’a pas été exécutée, en raison des faits suivants<sup>1</sup>:
 
-Conformément à l’art. 12, al. 2, de ladite Convention, le requérant est prié de payer ou de rembourser les frais dont le détail figure au mémoire ci-joint<sup>7</sup>.
+Conformément à l’art. 12, al. 2, de ladite Convention, le requérant est prié de payer ou de rembourser les frais dont le détail figure au mémoire ci-joint<sup>1</sup>.
 
 Annexes
 
@@ -341,6 +344,9 @@ Le cas échéant, les documents justificatifs de l’exécution:
 |---|---|
 |  | Signature et/ou cachet |
 
+| <sup>1</sup> | Rayer les mentions inutiles. |
+|---|---|
+
 # Éléments essentiels de l’acte
 
 Convention relative à la signification et à la notification à l’étranger des actes judiciaires et extrajudiciaires en matière civile ou commerciale,<br>signée à La Haye, le 15 novembre 1965
@@ -349,79 +355,91 @@ Convention relative à la signification et à la notification à l’étranger d
 
 Nom et adresse de l’autorité requérante:
 
-Identité des parties[^6]:
+Identité des parties<sup>1</sup>:
 
-Acte judiciaire**[^7]**
+Acte judiciaire<sup>2</sup>
 
 Nature et objet de l’acte:
 
 Nature et objet de l’instance, le cas échéant, le montant du litige:
 
-Date et lieu de la comparution<sup>9</sup>:
+Date et lieu de la comparution<sup>2</sup>:
 
-Juridiction qui a rendu la décision<sup>9</sup>:
+Juridiction qui a rendu la décision<sup>2</sup>:
 
-Date de la décision<sup>9</sup>:
+Date de la décision<sup>2</sup>:
 
-Indication des délais figurant dans l’acte<sup>9</sup>:
+Indication des délais figurant dans l’acte<sup>2</sup>:
 
-Acte extrajudiciaire<sup>9</sup>
+Acte extrajudiciaire<sup>2</sup>
 
 Nature et objet de l’acte:
 
-Indication des délais figurant dans l’acte<sup>9</sup>:
+Indication des délais figurant dans l’acte<sup>2</sup>:
 
-Champ d’application le 13 juillet 2020
+| <sup>1</sup> | S’il y a lieu, identité et adresse de la personne intéressée à la transmission de l’acte. |
+|---|---|
+| <sup>2</sup> | Rayer les mentions inutiles. |
 
-| États parties | Ratification Adhésion (A) Succession (S) | Entrée en vigueur |  |  |
+Champ d’application le 12 juin 2023
+
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
-| Albanie* | 1<sup>er</sup> novembre | 2006 A | 1<sup>er</sup> juillet | 2007 |
-| Allemagne* | 27 avril | 1979 | 26 juin | 1979 |
-| Andorre* | 26 avril | 2017 A | 1<sup>er</sup> décembre | 2017 |
-| Antigua-et-Barbuda* | 17 mai | 1985 S | 1<sup>er</sup> novembre | 1981 |
-| Argentine* | 2 février | 2001 A | 1<sup>er</sup> décembre | 2001 |
+| Albanie | 1<sup>er</sup> novembre | 2006 A | 1<sup>er</sup> juillet | 2007 |
+| Allemagne<sup>*</sup> | 27 avril | 1979 | 26 juin | 1979 |
+| Andorre<sup>*</sup> | 26 avril | 2017 A | 1<sup>er</sup> décembre | 2017 |
+| Antigua-et-Barbuda | 17 mai | 1985 S | 1<sup>er</sup> novembre | 1981 |
+| Argentine<sup>*</sup> | 2 février | 2001 A | 1<sup>er</sup> décembre | 2001 |
 | Arménie | 27 juin | 2012 A | 1<sup>er</sup> février | 2013 |
-| Australie* | 15 mars | 2010 A | 1<sup>er</sup> novembre | 2010 |
+| Australie<sup>*</sup> | 15 mars | 2010 A | 1<sup>er</sup> novembre | 2010 |
+| Territoire antarctique australien | 12 août | 2010 | 1<sup>er</sup> novembre | 2010 |
+| Territoire de l’Île de Heard <br> et des Îles Mc Donald | 12 août | 2010 | 1<sup>er</sup> novembre | 2010 |
+| Territoire des Îles de la mer <br> de Corail | 12 août | 2010 | 1<sup>er</sup> novembre | 2010 |
 | Île Christmas | 12 août | 2010 | 1<sup>er</sup> novembre | 2010 |
 | Île Norfolk | 12 août | 2010 | 1<sup>er</sup> novembre | 2010 |
 | Îles Ashmore et Cartier | 12 août | 2010 | 1<sup>er</sup> novembre | 2010 |
 | Îles Cocos | 12 août | 2010 | 1<sup>er</sup> novembre | 2010 |
-| Territoire antarctique <br> australien | 12 août | 2010 | 1<sup>er</sup> novembre | 2010 |
-| Territoire de l’Île de Heard et des Îles Mc Donald | 12 août | 2010 | 1<sup>er</sup> novembre | 2010 |
-| Territoire des Îles de la mer de Corail | 12 août | 2010 | 1<sup>er</sup> novembre | 2010 |
-| Bahamas* | 17 juin | 1997 A | 1<sup>er</sup> février | 1998 |
-| Barbade* | 27 septembre | 1969 A | 1<sup>er</sup> octobre | 1969 |
-| Bélarus* | 6 juin | 1997 A | 1<sup>er</sup> février | 1998 |
+| Autriche<sup>*</sup> | 14 juillet | 2020 | 12 septembre | 2020 |
+| Azerbaïdjan<sup>*</sup> | 17 février | 2023 A | 1<sup>er</sup> septembre | 2023 |
+| Bahamas | 17 juin | 1997 A | 1<sup>er</sup> février | 1998 |
+| Barbade | 10 février | 1969 A | 1<sup>er</sup> octobre | 1969 |
 | Belgique* | 19 novembre | 1970 | 18 janvier | 1971 |
 | Belize | 8 septembre | 2009 A | 1<sup>er</sup> mai | 2010 |
-| Bosnie et Herzégovine* | 16 juin | 2008 A | 1<sup>er</sup> février | 2009 |
-| Botswana* | 28 août | 1969 A | 1<sup>er</sup> septembre | 1969 |
+| Bosnie et Herzégovine | 16 juin | 2008 A | 1<sup>er</sup> février | 2009 |
+| Botswana* | 10 février | 1969 A | 1<sup>er</sup> septembre | 1969 |
 | Brésil* | 29 novembre | 2018 A | 1<sup>er</sup> juin | 2019 |
 | Bulgarie* | 23 novembre | 1999 A | 1<sup>er</sup> août | 2000 |
-| Canada* | 10 avril | 1989 A | 1<sup>er</sup> mai | 1989 |
+| Bélarus | 6 juin | 1997 A | 1<sup>er</sup> février | 1998 |
+| Canada* | 26 septembre | 1988 A | 1<sup>er</sup> mai | 1989 |
 | Chine* | 6 mai | 1991 A | 1<sup>er</sup> janvier | 1992 |
-| Hong Kong* <sup>a</sup> | 16 juin | 1997 | 1<sup>er</sup> juillet | 1997 |
-| Macao* <sup>b</sup> | 10 décembre | 1999 | 20 décembre | 1999 |
-| Chypre* | 15 mai | 1983 A | 1<sup>er</sup> juin | 1983 |
-| Colombie<sup>*</sup> | 10 avril | 2013 A | 1<sup>er</sup> novembre | 2013 |
+| Hong Kong* | 16 juin | 1997 | 1<sup>er</sup> juillet | 1997 |
+| Macao* | 10 décembre | 1999 | 20 décembre | 1999 |
+| Chypre* | 26 octobre | 1982 A | 1<sup>er</sup> juin | 1983 |
+| Colombie* | 10 avril | 2013 A | 1<sup>er</sup> novembre | 2013 |
 | Corée (Sud)* | 13 janvier | 2000 A | 1<sup>er</sup> août | 2000 |
 | Costa Rica | 16 mars | 2016 A | 1<sup>er</sup> octobre | 2016 |
 | Croatie* | 28 février | 2006 A | 1<sup>er</sup> novembre | 2006 |
 | Danemark* | 2 août | 1969 | 1<sup>er</sup> octobre | 1969 |
-| Égypte* | 12 décembre | 1968 | 10 février | 1969 |
 | Espagne* ** | 4 juin | 1987 | 3 août | 1987 |
 | Estonie* | 2 février | 1996 A | 1<sup>er</sup> octobre | 1996 |
+| Égypte* | 12 décembre | 1968 | 10 février | 1969 |
 | États-Unis* | 24 août | 1967 | 10 février | 1969 |
-| Commonwealth des Îles Mariannes du Nord | 31 mars | 1994 | 30 mai | 1994 |
+| Commonwealth des Îles <br> Mariannes du Nord | 31 mars | 1994 | 30 mai | 1994 |
+| Guam | 24 août | 1967 | 10 février | 1969 |
+| Porto Rico | 24 août | 1967 | 10 février | 1969 |
+| Îles Vierges américaines | 24 août | 1967 | 10 février | 1969 |
 | Finlande* | 11 septembre | 1969 | 10 novembre | 1969 |
 | France* | 3 juillet | 1972 | 1<sup>er</sup> septembre | 1972 |
+| Tous les territoires <br> de la République française | 3 juillet | 1972 | 1<sup>er</sup> septembre | 1972 |
 | Grèce* | 20 juillet | 1983 | 18 septembre | 1983 |
+| Géorgie* | 31 mai | 2021 A | 1<sup>er</sup> janvier | 2022 |
 | Hongrie* | 13 juillet | 2004 A | 1<sup>er</sup> avril | 2005 |
 | Inde* | 23 novembre | 2006 A | 1<sup>er</sup> août | 2007 |
 | Irlande* | 5 avril | 1994 | 4 juin | 1994 |
 | Islande* | 10 novembre | 2008 A | 1<sup>er</sup> juillet | 2009 |
 | Israël* | 14 août | 1972 | 13 octobre | 1972 |
 | Italie* | 25 novembre | 1981 | 24 janvier | 1982 |
+| Îles Marshall* | 29 juillet | 2020 A | 1<sup>er</sup> février | 2021 |
 | Japon* | 28 mai | 1970 | 27 juillet | 1970 |
 | Kazakhstan* | 15 octobre | 2015 A | 1<sup>er</sup> juin | 2016 |
 | Koweït* | 8 mai | 2002 A | 1<sup>er</sup> décembre | 2002 |
@@ -429,10 +447,10 @@ Champ d’application le 13 juillet 2020
 | Lituanie* | 2 août | 2000 A | 1<sup>er</sup> juin | 2001 |
 | Luxembourg* | 9 juillet | 1975 | 7 septembre | 1975 |
 | Macédoine du Nord* | 23 décembre | 2008 A | 1<sup>er</sup> septembre | 2009 |
-| Malawi | 25 novembre | 1972 A | 1<sup>er</sup> décembre | 1972 |
-| Malte* <sup>c</sup> | 24 février | 2011 A | 1<sup>er</sup> octobre | 2011 |
-| Maroc* | 24 mars | 2011 A | 1<sup>er</sup> novembre | 2011 |
-| Mexique* | 30 mai | 2000 A | 1<sup>er</sup> juin | 2000 |
+| Malawi | 24 avril | 1972 A | 1<sup>er</sup> décembre | 1972 |
+| Malte* | 24 février | 2011 A | 1<sup>er</sup> octobre | 2011 |
+| Maroc | 24 mars | 2011 A | 1<sup>er</sup> novembre | 2011 |
+| Mexique* | 2 novembre | 1999 A | 1<sup>er</sup> juin | 2000 |
 | Moldova* | 4 juillet | 2012 A | 1<sup>er</sup> février | 2013 |
 | Monaco* | 1<sup>er</sup> mars | 2007 A | 1<sup>er</sup> novembre | 2007 |
 | Monténégro* | 16 janvier | 2012 A | 1<sup>er</sup> septembre | 2012 |
@@ -440,43 +458,46 @@ Champ d’application le 13 juillet 2020
 | Norvège* | 2 août | 1969 | 1<sup>er</sup> octobre | 1969 |
 | Pakistan* | 6 juillet | 1989 A | 1<sup>er</sup> août | 1989 |
 | Pays-Bas* | 3 novembre | 1975 | 2 janvier | 1976 |
-| [tab] Aruba* | 28 mai | 1986 | 27 juillet | 1986 |
+| Aruba | 3 novembre | 1975 | 2 janvier | 1976 |
+| Philippines* | 4 mars | 2020 A | 1<sup>er</sup> octobre | 2020 |
 | Pologne* | 13 février | 1996 A | 1<sup>er</sup> septembre | 1996 |
 | Portugal* | 27 décembre | 1973 | 25 février | 1974 |
-| République tchèque* | 28 janvier | 1993 S | 1<sup>er</sup> janvier | 1993 |
 | Roumanie* | 21 août | 2003 A | 1<sup>er</sup> avril | 2004 |
 | Royaume-Uni* | 17 novembre | 1967 | 10 février | 1969 |
-| [tab] Jersey, Guernesey, |  |  |  |  |
-| [tab] Île de Man, Bermudes, |  |  |  |  |
-| [tab] Îles Vierges britanniques, |  |  |  |  |
-| [tab] Îles Cayman, Îles Falkland, |  |  |  |  |
-| [tab] Gibraltar, Montserrat, |  |  |  |  |
-| [tab] Îles Pitcairn, Sainte-Hélène, |  |  |  |  |
-| [tab] Îles Turques et Caïques | 20 mai | 1970 | 19 juillet | 1970 |
-| [tab] Anguilla | 30 juillet | 1982 | 28 septembre | 1982 |
+| Anguilla | 30 juillet | 1982 | 28 septembre | 1982 |
+| Bermudes | 20 mai | 1970 | 19 juillet | 1970 |
+| Gibraltar | 20 mai | 1970 | 19 juillet | 1970 |
+| Guernesey | 20 mai | 1970 | 19 juillet | 1970 |
+| Jersey | 20 mai | 1970 | 19 juillet | 1970 |
+| Montserrat | 20 mai | 1970 | 19 juillet | 1970 |
+| Sainte-Hélène | 20 mai | 1970 | 19 juillet | 1970 |
+| Île de Man | 20 mai | 1970 | 19 juillet | 1970 |
+| Îles Cayman | 20 mai | 1970 | 19 juillet | 1970 |
+| Îles Falkland | 20 mai | 1970 | 19 juillet | 1970 |
+| Îles Pitcairn (Ducie, Oeno, <br> Henderson et Pitcairn) | 20 mai | 1970 | 19 juillet | 1970 |
+| Îles Turques et Caïques | 20 mai | 1970 | 19 juillet | 1970 |
+| Îles Vierges britanniques | 20 mai | 1970 | 19 juillet | 1970 |
 | Russie* | 1<sup>er</sup> mai | 2001 A | 1<sup>er</sup> décembre | 2001 |
+| République tchèque* | 28 janvier | 1993 S | 1<sup>er</sup> janvier | 1993 |
 | Saint-Marin* | 15 avril | 2002 A | 1<sup>er</sup> novembre | 2002 |
-| [tab]Saint-Vincent-et-les Grenadines* | 6 janvier | 2005 S | 27 octobre | 1979 |
+| Saint-Vincent-et-les Grenadines* | 6 janvier | 2005 S | 27 octobre | 1979 |
 | Serbie* | 2 juillet | 2010 A | 1<sup>er</sup> février | 2011 |
-| Seychelles* | 18 juin | 1981 A | 1<sup>er</sup> juillet | 1981 |
+| Seychelles* | 18 novembre | 1980 A | 1<sup>er</sup> juillet | 1981 |
 | Slovaquie* | 26 avril | 1993 S | 1<sup>er</sup> janvier | 1993 |
 | Slovénie* | 18 septembre | 2000 A | 1<sup>er</sup> juin | 2001 |
-| Sri Lanka* | 30 août | 2000 A | 1<sup>er</sup> juin | 2001 |
-| Suède* | 2 août | 1969 | 1<sup>er</sup> octobre | 1969 |
+| Sri Lanka* | 31 août | 2000 A | 1<sup>er</sup> juin | 2001 |
 | Suisse* | 2 novembre | 1994 | 1<sup>er</sup> janvier | 1995 |
+| Suède* | 2 août | 1969 | 1<sup>er</sup> octobre | 1969 |
 | Tunisie* | 10 juillet | 2017 A | 1<sup>er</sup> février | 2018 |
 | Turquie* | 28 février | 1972 | 28 avril | 1972 |
 | Ukraine* | 1<sup>er</sup> février | 2001 A | 1<sup>er</sup> décembre | 2001 |
 | Venezuela* | 29 octobre | 1993 A | 1<sup>er</sup> juillet | 1994 |
 | Vietnam* | 16 mars | 2016 A | 1<sup>er</sup> octobre | 2016 |
-| * Réserves et déclarations.** Objection.Les réserves, déclarations et objections ne sont pas publiées au RO, à l’exception des réserves et déclarations de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de la Conférence de La Haye: www.hcch.net/ > Français > Instruments > Conventions, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
-| <sup>a</sup>Jusqu’au 30 juin 1997, la convention était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration sino-britannique du 19 déc. 1984, les accords qui étaient applicables à Hong Kong avant sa rétrocession à la République populaire de Chine demeurent applicables à la RAS. |  |  |  |  |
-| <sup>b</sup>Du 11 fév. 1999 au 19 déc. 1999, la convention était applicable à Macao sur la base d’une déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 13 avril 1987, la convention est également applicable à la RAS Macao à partir du 20 déc. 1999. |  |  |  |  |
-| <sup>c</sup>Le 1<sup>er</sup> août 2012 Malte a déclaré que son adhésion à la Convention ne sera effective qu’après l’accomplissement des procédures relatives à ladite adhésion au sein de l’UE et, en particulier, l’adoption d’une décision du Conseil autorisant Malte à adhérer à la Convention. Le 10 mars 2016 cette décision a été adoptée, Malte a notifié au dépositaire la date du 18 juillet 2018 à laquelle ladite Convention s’applique à Malte. |  |  |  |  |
+| * Réserves et déclarations. Les déclarations des États parties concernant les autorités centrales, selon les art. 2 et 18 de la Convention, ne sont pas mentionnées dans ce champ d’application.** Objections.Les réserves, déclarations et objections, à l’exception des réserves et déclarations de la Suisse, ne sont pas publiées au RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet du Gouvernement des Pays-Bas: www.overheid.nl > English > Treaty Database > 004235 ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 Réserves et déclarations
 
-# Suisse[^8]
+# Suisse[^4]
 
 ## 1. Ad art. 1
 
@@ -502,11 +523,11 @@ Conformément à l’art. 21, al. 2, lettre a, la Suisse déclare s’opposer à
 
 Conformément à l’art. 21, al. 1, let. c, la Suisse désigne les autorités centrales cantonales en tant qu’autorités compétentes pour recevoir les actes transmis par la voie consulaire selon l’art. 9 de la convention.
 
-# Liste des autorités suisses[^9]
+# Liste des autorités suisses[^5]
 
 ## a) Autorités centrales cantonales
 
-Une liste mise à jour des autorités centrales cantonales avec leurs coordonnées peut être consultée en ligne à l’adresse suivante: https://www.rhf.admin.ch > Droit civil > autorités > Liste des autorités centrales cantonales
+Une liste mise à jour des autorités centrales cantonales avec leurs coordonnées peut être consultée en ligne à l’adresse suivante: www.rhf.admin.ch > Droit civil > autorités > Liste des autorités centrales cantonales
 
 ## b) Autorités fédérales
 
@@ -515,9 +536,5 @@ Département fédéral de Justice et Police, DFJP, Office fédéral de la justic
 [^1]: Art. 1 al. 1 de l’AF du 9 juin 1994 (RO 1994 2807)
 [^2]: [RS 12 249. RO 2009 7101]
 [^3]: RS 0.274.12
-[^4]: Rayer les mentions inutiles.
-[^5]: Rayer les mentions inutiles.
-[^6]: S’il y a lieu, identité et adresse de la personne intéressée à la transmission de l’acte.
-[^7]: Rayer les mentions inutiles.
-[^8]: Art. 1 al. 3 de l’AF du 9 juin 1994 (RO 1994 2807)
-[^9]: Cette liste a été adaptée en application de l’art. 12, al. 2, de la loi du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^4]: Art. 1 al. 3 de l’AF du 9 juin 1994 (RO 1994 2807)
+[^5]: Cette liste a été adaptée en application de l’art. 12, al. 2, de la loi du 18 juin 2004 sur les publications officielles (RS 170.512).
