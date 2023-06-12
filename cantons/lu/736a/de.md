@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "736a"
 title: "Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht"
 lang: "de"
-version: "2023-06-06"
-source: "https://srl.lu.ch/api/de/texts_of_law/736a/versions/4084/show_as_json"
+version: "2023-06-13"
+source: "https://srl.lu.ch/api/de/texts_of_law/736a/versions/4085/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11904"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss<br>über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht
 
-vom 04.07.2017 (Stand 06.06.2023)
+vom 04.07.2017 (Stand 13.06.2023)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -53,6 +53,7 @@ beschliesst:
 | Büron \* | 31. Mai 2022 | 14. März 2023 |
 | Romoos \* | 30. Mai 2022 | 28. März 2023 |
 | Hergiswil \* | 22. November 2022 | 6. Juni 2023 |
+| Doppleschwand \* | 7. November 2022 | 13. Juni 2023 |
 
 K 2017 1947 | G 2017-084
 
@@ -86,6 +87,7 @@ K 2017 1947 | G 2017-084
 | Ziff. 1 Abs. 1, Tabelle, "Büron" | 14.03.2023 | 14.03.2023 | eingefügt | G 2023-029 |
 | Ziff. 1 Abs. 1, Tabelle, "Romoos" | 28.03.2023 | 28.03.2023 | eingefügt | G 2023-030 |
 | Ziff. 1 Abs. 1, Tabelle, "Hergiswil" | 06.06.2023 | 06.06.2023 | eingefügt | G 2023-054 |
+| Ziff. 1 Abs. 1, Tabelle, "Doppleschwand" | 13.06.2023 | 13.06.2023 | eingefügt | G 2023-060 |
 
 # Änderungstabelle - nach Beschlussdatum
 
@@ -117,6 +119,7 @@ K 2017 1947 | G 2017-084
 | 14.03.2023 | 14.03.2023 | Ziff. 1 Abs. 1, Tabelle, "Büron" | eingefügt | G 2023-029 |
 | 28.03.2023 | 28.03.2023 | Ziff. 1 Abs. 1, Tabelle, "Romoos" | eingefügt | G 2023-030 |
 | 06.06.2023 | 06.06.2023 | Ziff. 1 Abs. 1, Tabelle, "Hergiswil" | eingefügt | G 2023-054 |
+| 13.06.2023 | 13.06.2023 | Ziff. 1 Abs. 1, Tabelle, "Doppleschwand" | eingefügt | G 2023-060 |
 
 [^1]: G 2013 490. Der Kanton Luzern trat auf den 1. Januar 2014 der Interkantonalen Vereinbarung über die Harmonisierung der Baubegriffe (IVHB; SRL Nr. 737) bei und passte auf dieses Datum hin das Planungs- und Baurecht an diese Vereinbarung an. Gemäss Teil III der Änderung des Planungs- und Baugesetzes (PBG; SRL Nr. 735) vom 17. Juni 2013 gelten für die Gemeinden die im Anhang 1 des PBG aufgeführten älteren Bestimmungen des PBG, Stand 1. Juni 2013, bis zur gemeindeweisen Inkraftsetzung der neuen Bestimmungen durch den Regierungsrat weiter. Dasselbe gilt für die im Anhang 1 der Planungs- und Bauverordnung (PBV; SRL Nr. 736) aufgeführten älteren Bestimmungen der PBV, Stand 1. Oktober 2011.
 [^2]: SRL Nr. 736
