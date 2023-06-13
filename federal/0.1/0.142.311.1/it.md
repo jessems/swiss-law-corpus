@@ -4,8 +4,8 @@ sr: "0.142.311.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/839_839_839"
 title: "Protocollo del 12 giugno 1973 concernente i marinari rifugiati"
 lang: "it"
-version: "2014-07-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/839_839_839/20140722/it/xml/fedlex-data-admin-ch-eli-cc-1975-839_839_839-20140722-it-xml-2.xml"
+version: "2023-06-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/839_839_839/20230614/it/xml/fedlex-data-admin-ch-eli-cc-1975-839_839_839-20230614-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,19 +13,19 @@ format: "akn"
 
 RU **1975** 839
 
-Traduzione dai testi originali francese e inglese*[^1]*
+Traduzione dai testi originali francese e inglese
 
 Protocollo<br>concernente i marinai rifugiati
 
 Conchiuso all’Aia il 12 giugno 1973<br>Istrumento d’approvazione depositato dalla Svizzera il 30 dicembre 1974<br>Entrato in vigore per la Svizzera il 30 marzo 1975
 
-(Stato 22 luglio 2014)
+(Stato 14 giugno 2023)
 
 Le Parti Contraenti,
 
-considerando che l’applicazione dell’Accordo concernente i marinai rifugiati, firmato il 23 novembre 1957[^2] all’Aia (detto qui di seguito «Accordo»), è strettamente legata all’applicazione della Convenzione sullo statuto dei rifugiati, firmata il 28 luglio 1951[^3] a Ginevra (detta qui di seguito «Convenzione»), applicabile soltanto alle persone rifugiatesi a cagione di avvenimenti anteriori al 1° gennaio 1951;
+considerando che l’applicazione dell’Accordo concernente i marinai rifugiati, firmato il 23 novembre 1957[^1] all’Aia (detto qui di seguito «Accordo»), è strettamente legata all’applicazione della Convenzione sullo statuto dei rifugiati, firmata il 28 luglio 1951[^2] a Ginevra (detta qui di seguito «Convenzione»), applicabile soltanto alle persone rifugiatesi a cagione di avvenimenti anteriori al 1° gennaio 1951;
 
-considerando che dopo l’approvazione della Convenzione sono apparse nuove categorie di rifugiati e che sia opportuno applicare il medesimo statuto a tutti i rifugiati compresi nella definizione espressa dalla Convenzione, senza tener conto della data limite del l° gennaio 1951 e che a tale scopo è stato aperto all’adesione, il 31 gennaio 1967[^4] a Nuova York, un Protocollo sullo statuto dei rifugiati;
+considerando che dopo l’approvazione della Convenzione sono apparse nuove categorie di rifugiati e che sia opportuno applicare il medesimo statuto a tutti i rifugiati compresi nella definizione espressa dalla Convenzione, senza tener conto della data limite del l° gennaio 1951 e che a tale scopo è stato aperto all’adesione, il 31 gennaio 1967[^3] a Nuova York, un Protocollo sullo statuto dei rifugiati;
 
 desiderose di stabilire un regime simile nei confronti dei marinai rifugiati,
 
@@ -85,19 +85,17 @@ Un esemplare dei presente Protocollo, i cui testi inglese e francese fanno parim
 
 Conformemente all’articolo IX del Protocollo ho apposto la mia firma il dodici giugno millenovecentosettantatre.
 
-|  | M. van der Stoel |
+|  | M. van der Stoel Ministro degli Affari Esteri<br>del Regno dei Paesi Bassi |
 |---|---|
-|  | Ministro degli Affari Esteri |
-|  | del Regno dei Paesi Bassi |
 
-# Campo di applicazione il 22 luglio 2014[^5]
+Campo d’applicazione il 14 giugno 2023
 
 | Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Australia | 10 dicembre | 1973 | 30 marzo | 1975 |
 | Belgio | 22 marzo | 1977 | 22 marzo | 1977 |
 | Bosnia e Erzegovina | 1° ottobre | 1993 S | 6 marzo | 1992 |
-| Canada | 9 gennaio | 1975 | 9 aprile | 1975 |
+| Canada | 9 gennaio | 1975 | 30 marzo | 1975 |
 | Danimarca | 24 gennaio | 1974 | 30 marzo | 1975 |
 | Francia* | 16 luglio | 1975 | 16 luglio | 1975 |
 | Germania | 13 agosto | 1975 | 13 agosto | 1975 |
@@ -105,8 +103,8 @@ Conformemente all’articolo IX del Protocollo ho apposto la mia firma il dodici
 | Marocco* | 18 settembre | 1974 | 30 marzo | 1975 |
 | Norvegia | 12 febbraio | 1974 | 30 marzo | 1975 |
 | Paesi Bassi | 9 ottobre | 1973 | 30 marzo | 1975 |
-| Aruba | 1° gennaio | 1986 | 1° aprile | 1986 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 18 ottobre | 2010 | 16 gennaio | 2011 |
+| Aruba | 9 ottobre | 1973 | 30 marzo | 1975 |
+| Parte caraibica (Bonaire,<br> Sant’Eustachio e Saba) | 18 ottobre | 2010 | 16 gennaio | 2011 |
 | Regno Unito | 12 novembre | 1974 | 30 marzo | 1975 |
 | Isola di Man | 12 novembre | 1974 A | 30 marzo | 1975 |
 | Isole Falkland | 12 novembre | 1974 A | 30 marzo | 1975 |
@@ -118,28 +116,8 @@ Conformemente all’articolo IX del Protocollo ho apposto la mia firma il dodici
 | Slovenia | 16 giugno | 1993 S | 25 giugno | 1991 |
 | Svezia | 25 settembre | 1973 | 30 marzo | 1975 |
 | Svizzera | 30 dicembre | 1974 | 30 marzo | 1975 |
-| * | Riserve e dichiarazioni, vedi qui appresso. |  |  |  |
+| * Riserve e dichiarazioni.<br>Le riserve e dichiarazioni non sono pubblicate nella RU. I testi in inglese possono essere consultati all’indirizzo Internet de Governo del Paesi Bassi: www.overheid.nl > English > Treaty Database > 002539, o ottenuti presso la Direzione del diritto internazione pubblico (DDIP), Sezione dei trattati internazionali, 3003 Berna. |  |  |  |  |
 
-# Riserve e dichiarazioni
-
-## Francia
-
-La Francia non si considera vincolata dalle disposizioni dell’articolo Il e dichiara che le vertenze concernenti l’interpretazione e l’applicazione del protocollo, non potute comporre in altro modo, potranno essere sottoposte alla Corte Internazionale di giustizia solamente con l’assenso di tutte le parti in causa.
-
-La Francia ha dichiarato che l’approvazione vale per tutto l’insieme del Territorio della Repubblica francese.
-
-## Italia
-
-L’Italia dichiara di confermare la validità delle riserve formulate al tempo del deposito dello strumento d’adesione all’Accordo concernente i marinai rifugiati, concluso all’Aia il 23 novembre 1957.
-
-## Marocco
-
-All’atto del deposito dello strumento di accettazione ha riservato quanto segue:
-
-In caso di controversia, ogni ricorso alla Corte internazionale di Giustizia va fatto in base al consenso di tutte le parti interessate.
-
-[^1]: Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. frane. della presente Raccolta.
-[^2]: RS 0.142.311
-[^3]: RS 0.142.30
-[^4]: RS 0.142.301
-[^5]: RU 1975 839, 1977 9, 1982 2070, 1987 379, 2004 4101, 2014 2401. Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE (www.dfae.admin.ch/trattati).
+[^1]: RS 0.142.311
+[^2]: RS 0.142.30
+[^3]: RS 0.142.301

@@ -4,8 +4,8 @@ sr: "0.142.311.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/839_839_839"
 title: "Protokoll vom 12. Juni 1973 über Flüchtlingsseeleute"
 lang: "de"
-version: "2014-07-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/839_839_839/20140722/de/xml/fedlex-data-admin-ch-eli-cc-1975-839_839_839-20140722-de-xml-2.xml"
+version: "2023-06-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/839_839_839/20230614/de/xml/fedlex-data-admin-ch-eli-cc-1975-839_839_839-20230614-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,19 +13,19 @@ format: "akn"
 
 0.142.311.1
 
-Übersetzung aus dem französischen und englischen Originaltext*[^2]*
+Übersetzung aus dem französischen und englischen Originaltext
 
 Protokoll<br>über Flüchtlingsseeleute
 
 Abgeschlossen in Den Haag am 12. Juni 1973<br>Schweizerische Annahmeurkunde hinterlegt am 30. Dezember 1974<br>In Kraft getreten für die Schweiz am 30. März 1975
 
-(Stand am 22. Juli 2014)
+(Stand am 14. Juni 2023)
 
 Die Vertragsparteien dieses Protokolls,
 
-in der Erwägung, dass die Anwendung der am 23. November 1957[^3] in Den Haag unterzeichneten Vereinbarung über Flüchtlingsseeleute (im folgenden als Vereinbarung bezeichnet) eng mit der Anwendung des am 28. Juli 1951[^4] in Genf unterzeichneten Abkommens über die Rechtsstellung der Flüchtlinge (im folgenden als Abkommen bezeichnet) zusammenhängt, das nur auf Personen Anwendung findet, die infolge vor dem 1. Januar 1951 eingetretener Ereignisse Flüchtlinge geworden sind,
+in der Erwägung, dass die Anwendung der am 23. November 1957[^2] in Den Haag unterzeichneten Vereinbarung über Flüchtlingsseeleute (im folgenden als Vereinbarung bezeichnet) eng mit der Anwendung des am 28. Juli 1951[^3] in Genf unterzeichneten Abkommens über die Rechtsstellung der Flüchtlinge (im folgenden als Abkommen bezeichnet) zusammenhängt, das nur auf Personen Anwendung findet, die infolge vor dem 1. Januar 1951 eingetretener Ereignisse Flüchtlinge geworden sind,
 
-in der Erwägung, dass seit der Annahme des Abkommens neue Flüchtlingskategorien entstanden sind, dass es wünschbar ist, allen Flüchtlingen, die der im Abkommen enthaltenen Umschreibung entsprechen, ohne Rücksicht auf den Stichtag des 1. Januars 1951 die gleiche Rechtsstellung zu gewähren, und dass zu diesem Zweck am 31. Januar 1967[^5] in New York ein Protokoll über die Rechtsstellung der Flüchtlinge zum Beitritt aufgelegt wurde,
+in der Erwägung, dass seit der Annahme des Abkommens neue Flüchtlingskategorien entstanden sind, dass es wünschbar ist, allen Flüchtlingen, die der im Abkommen enthaltenen Umschreibung entsprechen, ohne Rücksicht auf den Stichtag des 1. Januars 1951 die gleiche Rechtsstellung zu gewähren, und dass zu diesem Zweck am 31. Januar 1967[^4] in New York ein Protokoll über die Rechtsstellung der Flüchtlinge zum Beitritt aufgelegt wurde,
 
 in dem Wunsch, für Flüchtlingsseeleute eine ähnliche Regelung zu treffen,
 
@@ -85,13 +85,10 @@ Ein vom Minister für Auswärtige Angelegenheiten des Königreichs der Niederlan
 
 Nach Artikel IX dieses Protokolls habe ich es am zwölften Juni neunzehnhundertdreiundsiebzig unterschrieben.
 
-|  | M. van der Stoel |
+|  | M. van der Stoel Minister für Auswärtige <br>Angelegenheiten des Königreichs <br>der Niederlande |
 |---|---|
-|  | Minister für Auswärtige |
-|  | Angelegenheiten des Königreichs |
-|  | der Niederlande |
 
-Geltungsbereich am 22. Juli 2014
+Geltungsbereich am 14. Juni 2023
 
 | Vertragsstaaten | Ratifikation<br>Beitritt (B)<br>Nachfolgeerklärung (N) |  | In-Kraft-Treten |  |
 |---|---|---|---|---|
@@ -102,11 +99,11 @@ Geltungsbereich am 22. Juli 2014
 | Deutschland | 13. August | 1975 | 13. August | 1975 |
 | Frankreich* | 16. Juli | 1975 | 16. Juli | 1975 |
 | Italien* | 23. Februar | 1981 | 23. Februar | 1981 |
-| Kanada | 9. Januar | 1975 | 9. April | 1975 |
-| Karibische Gebiete <br> (Bonaire, Sint Eustatius<br> und Saba)[^6] | 18. Oktober | 2010 | 16. Januar | 2011 |
+| Kanada | 9. Januar | 1975 | 30. März | 1975 |
+| Karibische Gebiete <br> (Bonaire, Sint Eustatius<br> und Saba) | 18. Oktober | 2010 | 16. Januar | 2011 |
 | Marokko* | 18. September | 1974 | 30. März | 1975 |
 | Niederlande |  |  |  |  |
-| Aruba | 1. Januar | 1986 | 1. April | 1986 |
+| Aruba | 9. Oktober | 1973 | 30. März | 1975 |
 | Norwegen | 12. Februar | 1974 | 30. März | 1975 |
 | Schweden | 25. September | 1973 | 30. März | 1975 |
 | Schweiz | 30. Dezember | 1974 | 30. März | 1975 |
@@ -119,30 +116,9 @@ Geltungsbereich am 22. Juli 2014
 | Kanalinseln | 12. November | 1974 B | 30. März | 1975 |
 | Montserrat | 12. November | 1974 B | 30. März | 1975 |
 | St. Helena und Nebengebiete<br> (Ascension und Tristan da<br> Cunha) | 12. November | 1974 B | 30. März | 1975 |
-| * | Vorbehalte und Erklärungen siehe hiernach. |  |  |  |
-
-# Vorbehalte und Erklärungen
-
-Frankreich
-
-Frankreich betrachtet sich an die Bestimmungen des Artikels II nicht gebunden und erklärt, dass die Streitigkeiten über die Auslegung und die Anwendung des Protokolls, die nicht auf andere Weise beigelegt werden können, nur mit dem Einverständnis aller am Streit beteiligen Parteien dem Internationalen Gerichtshof unterbreitet werden können.
-
-Frankreich erklärt, dass die Genehmigung für das gesamte Staatsgebiet der Französischen Republik gilt.
-
-Italien
-
-Italien erklärt, dass es die Gültigkeit der bei der Hinterlegung der Beitrittsurkunde angebrachten Vorbehalte zur in Den Haag am 23. November 1957[^7] abgeschlossen Vereinbarung über Flüchtlingsseeleute bestätigt.
-
-Marokko
-
-Bei der Hinterlegung der Annahmeurkunde hat Marokko folgenden Vorbehalt gemacht:
-
-In einem Streitfall bedarf die Überweisung an den Internationalen Gerichtshof der Zustimmung aller beteiligten Parteien.
+| Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die englischen Texte können auf der Internetseite der Niederländischen Regierung: www.overheid.nl > English > Treaty Database > 002539 eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 [^1]: AS 1975 839
-[^2]: Der französische Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe dieser Sammlung.
-[^3]: SR 0.142.311
-[^4]: SR 0.142.30
-[^5]: SR 0.142.301
-[^6]: Veröffentlichung infolge einer Änderung der internen verfassungsrechtlichen Beziehungen innerhalb des Königreichs der Niederlande.
-[^7]: SR 0.142.311
+[^2]: SR 0.142.311
+[^3]: SR 0.142.30
+[^4]: SR 0.142.301
