@@ -4,8 +4,8 @@ sr: "0.142.311.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/839_839_839"
 title: "Protocole du 12 juin 1973 relatif aux marins réfugiés"
 lang: "fr"
-version: "2014-07-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/839_839_839/20140722/fr/xml/fedlex-data-admin-ch-eli-cc-1975-839_839_839-20140722-fr-xml-2.xml"
+version: "2023-06-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/839_839_839/20230614/fr/xml/fedlex-data-admin-ch-eli-cc-1975-839_839_839-20230614-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Instrument d’approbation déposé par la Suisse le 30 décembre 1974
 
 Entré en vigueur pour la Suisse le 30 mars 1975
 
-(Etat le 22 juillet 2014)
+(État le 14 juin 2023)
 
 Les Parties au présent Protocole,
 
@@ -41,7 +41,7 @@ sont convenues de ce qui suit:
 
 <sup>(2)</sup> Aux fins du présent Protocole, le terme «marin réfugié» s’applique à toute personne qui, étant réfugiée aux termes de la définition contenue à l’art. I, par. 2, du Protocole relatif au statut des réfugiés du 31 janvier 1967, sert, à quelque titre que ce soit, comme marin à bord d’un navire de commerce ou dont la profession salariée habituelle est celle de marin à bord d’un tel navire.
 
-<sup>(3)</sup> Le présent Protocole sera appliqué sans aucune limitation géographique; toutefois les déclarations déjà faites, en vertu de l’alinéa (a) du par. 1 de la section B de l’article premier de la Convention, par des Etats déjà Parties à celle‑ci, s’appliqueront également sous le régime du présent Protocole, à moins qu’elles n’aient été étendues conformément au par. 2 de la Section B de l’article premier de la Convention.
+<sup>(3)</sup> Le présent Protocole sera appliqué sans aucune limitation géographique; toutefois les déclarations déjà faites, en vertu de l’alinéa (a) du par. 1 de la section B de l’article premier de la Convention, par des États déjà Parties à celle‑ci, s’appliqueront également sous le régime du présent Protocole, à moins qu’elles n’aient été étendues conformément au par. 2 de la Section B de l’article premier de la Convention.
 
 ###### Art. II
 
@@ -85,62 +85,44 @@ Le Gouvernement du Royaume des Pays‑Bas informera tous les Gouvernements qui o
 
 ###### Art. IX
 
-Un exemplaire du présent Protocole, dont les textes anglais et français font également foi, signé par le Ministre des Affaires Etrangères du Royaume des Pays‑Bas, sera déposé aux archives du Gouvernement du Royaume des Pays-Bas qui en transmettra copie certifiée conforme aux Gouvernements visés à l’art. VIII.
+Un exemplaire du présent Protocole, dont les textes anglais et français font également foi, signé par le Ministre des Affaires Étrangères du Royaume des Pays‑Bas, sera déposé aux archives du Gouvernement du Royaume des Pays-Bas qui en transmettra copie certifiée conforme aux Gouvernements visés à l’art. VIII.
 
 Conformément à l’art. IX du Protocole j’ai apposé ma signature le douze juin mil neuf cent soixante‑treize.
 
 |  | M. van der Stoel |
 |---|---|
-|  | Ministre des Affaires Etrangères |
+|  | Ministre des Affaires Étrangères |
 |  | du Royaume des Pays‑Bas |
 
-Champ d’application le 22 juillet 2014
+Champ d’application le 14 juin 2023
 
-| Etats parties | Ratification Adhésion (A) Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification Adhésion (A) Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Allemagne | 13 août | 1975 | 13 août | 1975 |
 | Australie | 10 décembre | 1973 | 30 mars | 1975 |
 | Belgique | 22 mars | 1977 | 22 mars | 1977 |
 | Bosnie et Herzégovine | 1<sup>er</sup> octobre | 1993 S | 6 mars | 1992 |
-| Canada | 9 janvier | 1975 | 9 avril | 1975 |
+| Canada | 9 janvier | 1975 | 30 mars | 1975 |
 | Danemark | 24 janvier | 1974 | 30 mars | 1975 |
 | France* | 16 juillet | 1975 | 16 juillet | 1975 |
 | Italie* | 23 février | 1981 | 23 février | 1981 |
 | Maroc* | 18 septembre | 1974 | 30 mars | 1975 |
 | Norvège | 12 février | 1974 | 30 mars | 1975 |
 | Pays-Bas | 9 octobre | 1973 | 30 mars | 1975 |
-| Aruba | 1<sup>er</sup> janvier | 1986 | 1<sup>er</sup> avril | 1986 |
+| Aruba | 9 octobre | 1973 | 30 mars | 1975 |
 | Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 18 octobre | 2010 | 16 janvier | 2011 |
 | Royaume-Uni | 12 novembre | 1974 | 30 mars | 1975 |
-| Ile de Man | 12 novembre | 1974 A | 30 mars | 1975 |
-| Iles Falkland | 12 novembre | 1974 A | 30 mars | 1975 |
-| Iles Vierges britanniques | 12 novembre | 1974 A | 30 mars | 1975 |
-| Iles de la Manche | 12 novembre | 1974 A | 30 mars | 1975 |
+| Île de Man | 12 novembre | 1974 A | 30 mars | 1975 |
+| Îles Falkland | 12 novembre | 1974 A | 30 mars | 1975 |
+| Îles Vierges britanniques | 12 novembre | 1974 A | 30 mars | 1975 |
+| Îles de la Manche | 12 novembre | 1974 A | 30 mars | 1975 |
 | Montserrat | 12 novembre | 1974 A | 30 mars | 1975 |
 | Sainte-Hélène et dépen dances (Ascension et<br> Tristan da Cunha) | 12 novembre | 1974 A | 30 mars | 1975 |
 | Serbie | 23 septembre | 1976 | 23 septembre | 1976 |
 | Slovénie | 16 juin | 1993 S | 25 juin | 1991 |
 | Suède | 25 septembre | 1973 | 30 mars | 1975 |
 | Suisse | 30 décembre | 1974 | 30 mars | 1975 |
-| * | Réserves et déclarations, voir ci-après. |  |  |  |
-
-Réserves et déclarations
-
-# France
-
-En ce qui concerne l’art. II, la France ne se considère pas liée par ses dispositions et déclare que les différends concernant l’interprétation et l’application du protocole qui n’auront pu être réglés par d’autres moyens, ne pourront être portés devant la Cour Internationale de justice qu’avec l’accord de toutes les parties au différend.
-
-La France a déclaré que l’approbation vaut pour l’ensemble du Territoire de la République française.
-
-# Italie
-
-L’Italie déclare confirmer la validité des réserves formulées lors du dépôt de l’instrument d’adhésion à l’Arrangement relatif aux marins réfugiés, conclu à La Haye le 23 novembre 1957.
-
-# Maroc
-
-Le Maroc a fait la réserve suivante en déposant son instrument d’acceptation:
-
-En cas de litige, tout recours devant la Cour internationale de Justice doit se faire sur la base d’un consentement de toutes les parties intéressées.
+| * | Réserves et déclarations. Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet du Gouvernement des Pays-Bas: www.overheid.nl > English > Treaty Database > 002539, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |
 
 [^1]: RS 0.142.311
 [^2]: RS 0.142.30
