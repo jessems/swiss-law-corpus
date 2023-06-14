@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "941.100"
 title: "Legge sul turismo"
 lang: "it"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/223636/it"
+version: "2023-06-15"
+source: "https://www.lexfind.ch/tolv/232923/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20697"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Legge
 sul turismo
 (LTur)
-(del 25 giugno 2014)
+del 25 giugno 2014 (stato 15 giugno 2023)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
 visto il messaggio 14 gennaio 2014 n. 6897 del Consiglio di Stato;
@@ -207,8 +207,8 @@ Lett. modificata dalla L 21.6.2018; in vigore dal 14.8.2018 - BU 2018, 319.
 j)
 
 fissare l’aliquota per gli importi annuali fissi secondo l’offerta turistica esistente nel
-comprensorio di cui all’art. 21 cpv. 5 e la percentuale per il calcolo dei contributi comunali di cui
-all’art. 24 cpv. 4;
+comprensorio di cui all’art. 21 cpv. 54 e la percentuale per il calcolo dei contributi comunali di
+cui all’art. 24 cpv. 4;
 k) fatturare, incassare e amministrare la tassa di soggiorno, la tassa di promozione sull’alloggio e
 il contributo comunale;
 l)
@@ -240,13 +240,13 @@ affiancare le OTR e assisterle, se richiesto, nell’elaborazione e nello svilup
 turistici strategici e/o sovraregionali;
 l)
 concludere accordi con terzi, fintanto che essi siano nell’interesse delle OTR e/o dell’ATT o che
-si rendano necessari per l’attuazione della presente legge;4
+si rendano necessari per l’attuazione della presente legge;5
 m) sviluppare e gestire la piattaforma online per la registrazione e il rilascio di un numero
 identificativo per i datori di alloggio definiti dall’art. 21 cpv. 4 con lo scopo di avere una
-panoramica completa degli alloggi messi a disposizione del mercato turistico cantonale.5
+panoramica completa degli alloggi messi a disposizione del mercato turistico cantonale.6
 3La piattaforma online dell’ATT di cui al cpv. 2 lett. m centralizza le informazioni ed è in parte
 alimentata dalla banca dati SEPU (strutture soggette alla legge sugli esercizi alberghieri e sulla
-ristorazione del 1° giugno 2010).6
+ristorazione del 15 marzo 2023 (LEAR).7
 4L’organo responsabile autorizza la trasmissione su base regolare dei dati raccolti nella piattaforma
 online alle seguenti autorità:
 –
@@ -257,19 +257,19 @@ Comuni ticinesi, allo scopo di confermare l’idoneità delle strutture ricettiv
 turistico sul loro territorio;
 –
 OTR, allo scopo di controllare la regolare notifica dei pernottamenti e del pagamento delle tasse
-turistiche.7
+turistiche.8
 5I dati delle strutture non più attive vengono conservati al massimo 5 anni, riservata la legge
-sull’archiviazione e sugli archivi pubblici del 15 marzo 2011 (LArch).8
+sull’archiviazione e sugli archivi pubblici del 15 marzo 2011 (LArch).9
 6Il Consiglio di Stato disciplina i particolari, segnatamente:
 a) il catalogo dei dati personali elaborati;
 b) i diritti di accesso e la trasmissione dei dati, tenendo proporzionatamente conto della cerchia
 dei destinatari;
 c) la durata di conservazione, l’archiviazione e la distruzione dei dati;
-d) le misure di sicurezza.9
+Adesso cpv. 6.
 Lett. introdotta dalla L 15.3.2021; in vigore dal 1.2.2022 - BU 2021, 398.
-Lett. introdotta dalla L 15.3.2021; in vigore dal 1.2.2022 - BU 2021, 398.
-6 Cpv. introdotto dalla L 15.3.2021; in vigore dal 1.2.2022 - BU 2021, 398.
-7 Cpv. introdotto dalla L 15.3.2021; in vigore dal 1.2.2022 - BU 2021, 398.
+6 Lett. introdotta dalla L 15.3.2021; in vigore dal 1.2.2022 - BU 2021, 398.
+7 Cpv. modificato dalla L 15.3.2023; in vigore dal 15.6.2023 - BU 2023, 214; precedente modifica: BU
+2021, 398.
 8 Cpv. introdotto dalla L 15.3.2021; in vigore dal 1.2.2022 - BU 2021, 398.
 9 Cpv. introdotto dalla L 15.3.2021; in vigore dal 1.2.2022 - BU 2021, 398.
 4
@@ -278,8 +278,12 @@ Lett. introdotta dalla L 15.3.2021; in vigore dal 1.2.2022 - BU 2021, 398.
 4
 
 941.100
+d)
+
+le misure di sicurezza.10
 Capitolo terzo
 Finanziamento
+
 OTR
 Art. 16
 Le OTR sono finanziate:
@@ -334,36 +338,38 @@ stabilite dal regolamento.
 3I datori di alloggio sono tenuti a permettere alle persone designate dalle OTR di procedere con
 eventuali controlli riguardanti la registrazione dei pernottamenti e dei posti letto.
 Tassa di soggiorno
-1La tassa di soggiorno è destinata esclusivamente al finanziamento delle infrastrutture
-Art. 21
-turistiche, dell’assistenza al turista, dell’informazione e dell’animazione.
+10
 
+Cpv. introdotto dalla L 15.3.2021; in vigore dal 1.2.2022 - BU 2021, 398.
 5
 
 941.100
+1La tassa di soggiorno è destinata esclusivamente al finanziamento delle infrastrutture
+Art. 21
+turistiche, dell’assistenza al turista, dell’informazione e dell’animazione.
 2L’importo della tassa di soggiorno, differenziato in funzione delle categorie di alloggio, è di 0.50
-franchi al minimo e di 4.50 franchi al massimo per pernottamento.10
+franchi al minimo e di 4.50 franchi al massimo per pernottamento.11
 3Sono soggette al pagamento della tassa di soggiorno tutte le persone che pernottano quali ospiti
 in uno stabilimento d’alloggio in un comune che non è quello del domicilio ai sensi del Codice civile
-svizzero.11
+svizzero.12
 4Quali stabilimenti d’alloggio s’intendono alberghi, pensioni, ostelli della gioventù, ristoranti con
 alloggio, campeggi, alloggi collettivi, capanne, camere, appartamenti e case date in locazione ad
 uso turistico, camper e altri stabilimenti analoghi, purché essi siano adatti all’alloggio ripetuto di
-ospiti.12
+ospiti.13
 5I datori di alloggio e i proprietari di camere, appartamenti e case date in locazione ad uso turistico
 sono responsabili dell’incasso della tassa di soggiorno e del suo riversamento alle OTR, salvo
-laddove l’ATT sia stata delegata di tale compito (art. 15 cpv. 2 lett. l).13
+laddove l’ATT sia stata delegata di tale compito (art. 15 cpv. 2 lett. l).14
 6I proprietari di appartamenti o di case di vacanza, così come i membri delle loro famiglie, pagano
 una tassa di soggiorno nella forma di un importo annuale fisso. Questo importo è compreso tra fr.
 15.- e fr. 100.- per posto letto, a seconda dell’accessibilità e dell’offerta turistica esistente dove è
 ubicata la residenza. Agli appartamenti e alle case di vacanza che distano più di 15 minuti a piedi
-dall’ultima strada carrozzabile si applica l’aliquota minima di fr. 15.- per posto letto.14
+dall’ultima strada carrozzabile si applica l’aliquota minima di fr. 15.- per posto letto.15
 7Sono pure tenuti al pagamento dell’importo annuale fisso gli ospiti nei campeggi o che hanno in
 usufrutto o che affittano camere, appartamenti e case date in locazione ad uso turistico, per un
-periodo pari o superiore a 3 mesi.15
+periodo pari o superiore a 3 mesi.16
 
 Numero identificativo
-Art. 21a16 1Ogni datore di alloggio, così come definito nell’art. 21 cpv. 4, per poter esercitare la
+Art. 21a17 1Ogni datore di alloggio, così come definito nell’art. 21 cpv. 4, per poter esercitare la
 propria attività, deve annunciarsi e ottenere un numero identificativo per il tramite dell’apposita
 piattaforma online dell’ATT. Ai datori di alloggio che sottostanno alla Lear e che al momento
 dell’introduzione della presente legge sono già correttamente iscritti all’interno della banca dati
@@ -390,26 +396,26 @@ b) gli allievi e gli studenti che frequentano istituti scolastici riconosciuti d
 legislazione scolastica e professionale e della legge sull’Università della Svizzera italiana, sulla
 Scuola universitaria professionale della Svizzera italiana e sugli Istituti di ricerca del 3 ottobre
 1995;
-c) gli ospiti di stabilimenti ospedalieri e assistenziali riconosciuti dallo Stato ai sensi della
-legislazione sociale e sanitaria;
 
 Cpv. modificato dalla L 15.3.2021; in vigore dal 1.2.2022 - BU 2021, 398.
 Cpv. modificato dalla L 15.3.2021; in vigore dal 1.2.2022 - BU 2021, 398.
-12 Cpv. modificato dalla L 15.3.2021; in vigore dal 1.2.2022 - BU 2021, 398.
 13 Cpv. modificato dalla L 15.3.2021; in vigore dal 1.2.2022 - BU 2021, 398.
-14 Cpv. modificato dalla L 30.5.2022; in vigore dal 1.1.2023 - BU 2022, 200; precedente modifica: BU
+14 Cpv. modificato dalla L 15.3.2021; in vigore dal 1.2.2022 - BU 2021, 398.
+15 Cpv. modificato dalla L 30.5.2022; in vigore dal 1.1.2023 - BU 2022, 200; precedente modifica: BU
 2021, 398.
-15 Cpv. introdotto dalla L 15.3.2021; in vigore dal 1.2.2022 - BU 2021, 398.
-16 Art. introdotto dalla L 15.3.2021; in vigore dal 1.2.2022 - BU 2021, 398.
-10
+16 Cpv. introdotto dalla L 15.3.2021; in vigore dal 1.2.2022 - BU 2021, 398.
+17 Art. introdotto dalla L 15.3.2021; in vigore dal 1.2.2022 - BU 2021, 398.
 11
+12
 
 6
 
 941.100
-d)
+c)
 
-i membri dell’esercito, della protezione civile o di altri organismi simili quando sono in servizio
+gli ospiti di stabilimenti ospedalieri e assistenziali riconosciuti dallo Stato ai sensi della
+legislazione sociale e sanitaria;
+d) i membri dell’esercito, della protezione civile o di altri organismi simili quando sono in servizio
 comandato.
 2Le OTR, sentita l’ATT, possono inoltre accordare l’esenzione in casi eccezionali.
 Tassa di promozione
@@ -419,9 +425,9 @@ prodotto turistico.
 2Sono soggetti al pagamento della tassa tutti i datori di alloggio e gli esercizi pubblici senza alloggio.
 3L’importo della tassa, differenziato in funzione delle categorie di alloggio, è di fr. 0.20 al minimo e
 di fr. 2.– al massimo per pernottamento assoggettato alla tassa di soggiorno.
-4L’importo della tassa per gli esercizi di cui all’art. 6 cpv. 1 lett. b e c della legge sugli esercizi
-alberghieri e sulla ristorazione del 1° giugno 2010 è compreso tra fr. 0.50 e fr. 1.50 per ogni singolo
-posto a sedere in base al numero stabilito dal Municipio.
+4L’importo della tassa per gli esercizi di cui all’art. 7 cpv. 1 lett. a e c della legge sugli esercizi
+alberghieri e sulla ristorazione del 15 marzo 2023 (LEAR) è compreso tra fr. 0.50 e fr. 1.50 in base
+al numero di avventori autorizzati.18
 Contributo comunale
 1Il contributo comunale è destinato al finanziamento delle attività delle OTR.
 Art. 24
@@ -438,47 +444,47 @@ Tassazione d’ufficio
 Art. 25
 2La tassazione d’ufficio si basa sugli elementi conosciuti e sul confronto con situazioni analoghe.
 TITOLO III
-Misure cantonali17
+Misure cantonali19
 In generale
 1Lo Stato può adottare misure che consistono nell’aggiudicazione di commesse
 Art. 26
 pubbliche e nella concessione di sussidi per investimenti e attività, che non siano di competenza
 abituale degli enti pubblici e che, di norma, abbiano dimensioni e carattere strategici e/o
-sovraregionali, destinati a migliorare l’offerta turistica e a facilitare la sua gestione.18
+sovraregionali, destinati a migliorare l’offerta turistica e a facilitare la sua gestione.20
 2Le misure sono finanziate mediante un credito quadro quadriennale, stanziato dal Gran Consiglio
-con decreto legislativo sottoposto a referendum finanziario facoltativo.19
+con decreto legislativo sottoposto a referendum finanziario facoltativo.21
 3La ripartizione del credito quadro sui singoli anni è stabilita dal Consiglio di Stato nel Piano
 finanziario degli investimenti.
-4Possono essere concesse misure fino a un massimo di un milione di franchi per progetto.20
+4Possono essere concesse misure fino a un massimo di un milione di franchi per progetto.22
 Categorie di progetti
-Art. 2721 Gli investimenti e le attività oggetto di misure si suddividono principalmente nelle
+Art. 2723 Gli investimenti e le attività oggetto di misure si suddividono principalmente nelle
 seguenti categorie:
 a) investimenti strutturali;
 b) studi, iniziative, attività e progetti speciali;
 c) progetti interdipartimentali, intercantonali e federali;
 d) altri contratti e mandati;
 e) quote di membro ad associazioni nazionali a sostegno del turismo.
-Percentuale del sussidio
-1Il sussidio per progetti di cui all’art 27, lett. a non può superare il 30% del costo
-Art. 28
-preventivato del progetto.
+
+Cpv. modificato dalla L 15.3.2023; in vigore dal 15.6.2023 - BU 2023, 214.
 Titolo modificato dalla L 21.6.2018; in vigore dal 14.8.2018 - BU 2018, 319.
-Cpv. modificato dalla L 21.6.2018; in vigore dal 14.8.2018 - BU 2018, 319.
-19 Cpv. modificato dalla L 21.6.2018; in vigore dal 14.8.2018 - BU 2018, 319.
 20 Cpv. modificato dalla L 21.6.2018; in vigore dal 14.8.2018 - BU 2018, 319.
-21 Art. modificato dalla L 21.6.2018; in vigore dal 14.8.2018 - BU 2018, 319 e 333.
-17
+21 Cpv. modificato dalla L 21.6.2018; in vigore dal 14.8.2018 - BU 2018, 319.
+22 Cpv. modificato dalla L 21.6.2018; in vigore dal 14.8.2018 - BU 2018, 319.
+23 Art. modificato dalla L 21.6.2018; in vigore dal 14.8.2018 - BU 2018, 319 e 333.
 18
+19
 
 7
 
 941.100
+Percentuale del sussidio
+1Il sussidio per progetti di cui all’art 27, lett. a non può superare il 30% del costo
+Art. 28
+preventivato del progetto.
 2Il sussidio per progetti di cui all’art 27, lett. b e c non può superare il 90% del costo preventivato del
-
 progetto.
 3Il Consiglio di Stato può finanziare fino al 100% specifici contratti o mandati a favore del turismo
-
-cantonale, di cui all’art. 27 lett. d.22
+cantonale, di cui all’art. 27 lett. d.24
 Forma del sussidio
 Art. 29
 Lo Stato può concedere sussidi nelle seguenti forme:
@@ -500,7 +506,7 @@ Art. 31
 3Se necessario, il Consiglio di Stato può concedere l’esenzione al rimborso durante i primi 5 anni.
 4I rapporti giuridici relativi ai mutui concessi ai richiedenti sono retti da contratti di diritto pubblico.
 Autorità competenti
-Art. 3223 Le misure vengono concesse dal Consiglio di Stato che ne stabilisce la forma, le
+Art. 3225 Le misure vengono concesse dal Consiglio di Stato che ne stabilisce la forma, le
 condizioni, gli oneri, l’ammortamento e le eventuali garanzie e/o contropartite richieste al
 beneficiario.
 Obbligo di informazione
@@ -516,7 +522,7 @@ con lucro, il Consiglio di Stato può decretare la restituzione totale o parzial
 sussidio.
 3A garanzia dell’obbligo di restituzione compete allo Stato un diritto di ipoteca legale ai sensi dell’art.
 836 del Codice civile svizzero, che richiede per la sua validità l’iscrizione nel registro fondiario e che
-prende il primo rango libero con diritto di subingresso.24
+prende il primo rango libero con diritto di subingresso.26
 Diritto suppletorio
 Art. 35
 Per il resto sono applicabili le disposizioni di cui al capitolo III della legge sui sussidi
@@ -525,27 +531,26 @@ TITOLO IV
 Capitolo primo
 Disposizioni penali, esecutive e rimedi di diritto
 Contravvenzioni
-Art. 36
-Le contravvenzioni alle disposizioni della presente legge sono punibili con una multa fino
-a fr. 10’000.–, giusta la legge di procedura per le contravvenzioni del 20 aprile 2010.
-
 Cpv. modificato dalla L 21.6.2018; in vigore dal 14.8.2018 - BU 2018, 319 e 333.
 Art. modificato dalla L 21.6.2018; in vigore dal 14.8.2018 - BU 2018, 319.
-24 Cpv. modificato dalla L 21.2.2022; in vigore dal 29.4.2022 - BU 2022, 97; precedente modifica: BU
+26 Cpv. modificato dalla L 21.2.2022; in vigore dal 29.4.2022 - BU 2022, 97; precedente modifica: BU
 2018, 319.
-22
-23
+24
+25
 
 8
 
 941.100
+Art. 36
+Le contravvenzioni alle disposizioni della presente legge sono punibili con una multa fino
+a fr. 10’000.–, giusta la legge di procedura per le contravvenzioni del 20 aprile 2010.
 Esecuzione forzata
 Art. 37
 La decisione di tassazione cresciuta in giudicato costituisce titolo di rigetto definitivo
 dell’opposizione ai sensi dell’art. 80 della legge federale sulla esecuzione e sul fallimento dell’11
 aprile 1889.
 Rimedi di diritto
-Art. 3825 1Contro le decisioni di tassazione è dato reclamo entro 30 giorni all’organo che ha
+Art. 3827 1Contro le decisioni di tassazione è dato reclamo entro 30 giorni all’organo che ha
 emanato la decisione. La procedura di reclamo è gratuita.
 2Contro le decisioni di tassazione su reclamo e le altre decisioni di diritto amministrativo è dato
 ricorso entro 30 giorni al Tribunale cantonale amministrativo.
@@ -577,8 +582,8 @@ Entrata in vigore
 1Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge, con il suo
 Art. 43
 allegato, è pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi.
-2Il Consiglio di Stato ne fissa la data di entrata in vigore.26
-Disposizione transitoria della modifica del 15 marzo 2021 dell’art. 21a27
+2Il Consiglio di Stato ne fissa la data di entrata in vigore.28
+Disposizione transitoria della modifica del 15 marzo 2021 dell’art. 21a29
 I datori di alloggio non assoggettati alla Lear che, al momento dell’entrata in vigore della modifica
 già locano turisticamente le loro strutture ricettive, hanno un anno di tempo per ottenere il numero
 identificativo.
@@ -586,8 +591,8 @@ Pubblicata nel BU 2014, 431.
 
 Art. modificato dalla L 21.2.2022; in vigore dal 29.4.2022 - BU 2022, 97.
 Entrata in vigore: 1° gennaio 2015 - BU 2014, 431.
-27 Disposizione transitoria introdotta dalla L 15.3.2021; in vigore dal 1.2.2022 - BU 2021, 398.
-25
-26
+29 Disposizione transitoria introdotta dalla L 15.3.2021; in vigore dal 1.2.2022 - BU 2021, 398.
+27
+28
 
 9
