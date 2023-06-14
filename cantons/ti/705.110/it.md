@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "705.110"
 title: "Regolamento di applicazione della legge edilizia"
 lang: "it"
-version: "2022-12-02"
-source: "https://www.lexfind.ch/tolv/223456/it"
+version: "2023-06-15"
+source: "https://www.lexfind.ch/tolv/230623/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20644"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Regolamento
 di applicazione della legge edilizia
 (RLE)
-del 9 dicembre 1992 (stato 2 dicembre 2022)
+del 9 dicembre 1992 (stato 15 giugno 2023)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 vista la legge edilizia cantonale del 13 marzo 1991,
@@ -81,9 +81,9 @@ della legge federale sulla pianificazione del territorio del 22 giugno 1979);5
 o) la sostituzione di serramenti posati su edifici abitativi dopo il 1° gennaio 1991, previo annuncio
 al Municipio;6
 p) in zona edificabile, riservate eventuali norme comunali più restrittive, la locazione a fini turistici
-non sottoposta alla legge sugli esercizi alberghieri e sulla ristorazione del 1° giugno 2010 (Lear),
-di unità abitative o di parte di esse, per un periodo complessivo non superiore a 90 giorni per
-anno civile, previo annuncio al Municipio.7
+non sottoposta alla legge sugli esercizi alberghieri e sulla ristorazione del 15 marzo 2023
+(LEAR), di unità abitative o di parte di esse, per un periodo complessivo non superiore a 90
+giorni per anno civile, previo annuncio al Municipio.7
 2L'esenzione dalla licenza non dispensa in ogni caso da un'esecuzione conforme alla legge, alle
 regole dell'arte e della sicurezza, nonché ad un uso parsimonioso dell'energia.
 Impianti solari
@@ -125,10 +125,11 @@ Piano di utilizzazione cantonale dei paesaggi con edifici ed impianti protetti (
 insediamenti elencati nell’inventario federale degli insediamenti svizzeri da proteggere
 d’importanza nazionale (ISOS) e nei perimetri di rispetto dei beni culturali (art. 22 legge sulla
 protezione dei beni culturali del 13 maggio 1997).10
-a) procedura ordinaria
+
 Lett. introdotta dal R 21.5.2014; in vigore dal 23.5.2014 - BU 2014, 282.
 Lett. introdotta dal R 14.6.2017; in vigore dal 20.6.2017 - BU 2017, 174.
-7 Lett. introdotta dal R 30.11.2022; in vigore dal 2.12.2022 - BU 2022, 297.
+7 Lett. modificata dal R 7.6.2023; in vigore dal 15.6.2023 - BU 2023, 244; precedente modifica: BU 2022,
+297.
 8 Art. introdotto dal R 21.5.2014; in vigore dal 23.5.2014 - BU 2014, 282.
 9 Lett. introdotto dal R 26.6.2001; in vigore dal 3.7.2001 - BU 2001, 175.
 10 Lett. modificata dal R 14.6.2017; in vigore dal 20.6.2017 - BU 2017, 174; precedente modifica: BU 2014,
@@ -139,13 +140,13 @@ Lett. introdotta dal R 14.6.2017; in vigore dal 20.6.2017 - BU 2017, 174.
 2
 
 705.110
+a) procedura ordinaria
 1In quanto non siano esplicitamente soggette alla procedura della notifica (art. 6), tutti gli
 Art. 5
 interventi di cui all'art. 4 soggiacciono alla procedura ordinaria.
 2Non è consentito suddividere i lavori in modo da eludere la procedura ordinaria.
 3Ogni intervento su edifici o impianti siti fuori zona edificabile deve essere sottoposto alla procedura
 ordinaria.11
-
 b) procedura della notifica
 1Sono soggetti alla procedura della notifica nella zona edificabile secondo il PR
 Art. 6
@@ -198,7 +199,6 @@ h) il preventivo delle spese secondo le norme SIA;
 i)
 a seconda della natura dell’opera:
 – il calcolo particolareggiato degli indici d’occupazione e di sfruttamento;
-– il calcolo dell’isolamento termico;
 Cpv. introdotto dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
 Cpv. modificato dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
 13 Lett. modificata dal R 29.4.2015; in vigore dal 1.3.2015 - BU 2015, 208.
@@ -208,9 +208,15 @@ Cpv. modificato dal R 13.11.1996; in vigore dal 1.1.1997 - BU 1996, 377.
 3
 
 705.110
-– il volume degli edifici o impianti;
-– il modo di approvvigionamento idrico e di evacuazione delle acque di scarico;
-– negli edifici o impianti artigianali o industriali, il numero delle persone che vi saranno
+–
+–
+–
+–
+
+il calcolo dell’isolamento termico;
+il volume degli edifici o impianti;
+il modo di approvvigionamento idrico e di evacuazione delle acque di scarico;
+negli edifici o impianti artigianali o industriali, il numero delle persone che vi saranno
 presumibilmente occupate;
 – gli atti richiesti da leggi speciali, in particolare l’esame dell’impatto sull’ambiente secondo la
 relativa ordinanza federale, le dichiarazioni inerenti le emissioni atmosferiche, le sostanze
@@ -259,7 +265,6 @@ a) la pianta di ogni piano, con le misure principali e la destinazione di ogni v
 b) una o più sezioni per ogni corpo dell'edificio, da cui si possa dedurre l'altezza dell'edificio e
 quella dei singoli piani, il livello del terreno naturale e quello delle strade pubbliche adiacenti;
 nelle sezioni devono inoltre chiaramente figurare eventuali sporgenze sull'area pubblica;
-
 14 Lett. modificata dal R 14.6.2017; in vigore dal 20.6.2017 - BU 2017, 174; precedenti modifiche: BU
 2006, 128; BU 2013, 391.
 15 Lett. modificata dal R 7.3.2012; in vigore dal 1.4.2012 - BU 2012, 97.
