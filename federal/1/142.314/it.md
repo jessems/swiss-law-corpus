@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/361"
 title: "Ordinanza 3 dell' 11 agosto 1999 sull'asilo relativa al trattamento di dati personali (Ordinanza 3 sull'asilo, OAsi 3)"
 short: "OAsi 3"
 lang: "it"
-version: "2022-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20220301/it/xml/fedlex-data-admin-ch-eli-cc-1999-361-20220301-it-xml-2.xml"
+version: "2023-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20230615/it/xml/fedlex-data-admin-ch-eli-cc-1999-361-20230615-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza 3 sull’asilo<br>relativa al trattamento di dati personali
 
 (Ordinanza 3 sull’asilo, OAsi 3)
 
-dell’11 agosto 1999 (Stato 1° marzo 2022)
+dell’11 agosto 1999 (Stato 15 giugno 2023)
 
 Il Consiglio federale svizzero,
 
@@ -73,7 +73,7 @@ La SEM può rendere accessibili le informazioni registrate in Kompass alle segue
 
 ###### Art. 1e[^21] Banca dati Finasi
 
-<sup>1</sup> Nella banca dati Finasi sono registrati i dati necessari per il versamento delle somme forfettarie giusta gli articoli 20, 22-24*a*, 26-29 e 31 dell’ordinanza 2 dell’11 agosto 1999[^22] sull’asilo (OAsi 2) e l’articolo 15 dell’ordinanza del 15 agosto 2018[^23] sull’integrazione degli stranieri (OIntS) nonché per le analisi statistiche concernenti tali somme.
+<sup>1</sup> Nella banca dati Finasi sono registrati i dati necessari per il versamento delle somme forfettarie giusta gli articoli 20, 22–24*a*, 26-29 e 31 dell’ordinanza 2 dell’11 agosto 1999[^22] sull’asilo (OAsi 2) e l’articolo 15 dell’ordinanza del 15 agosto 2018[^23] sull’integrazione degli stranieri (OIntS) nonché per le analisi statistiche concernenti tali somme.
 
 <sup>2</sup> La banca dati Finasi contiene i seguenti dati personali di richiedenti l’asilo, persone ammesse provvisoriamente, rifugiati e apolidi: cognome, nome, data di nascita, sesso, cittadinanza e attività lucrativa, data dell’ultima entrata in Svizzera, data dell’ultima domanda d’asilo, data del passaggio in giudicato delle decisioni nella procedura d’asilo, data e motivo della partenza, data dell’ultimo indirizzo nel Cantone e attività lucrativa, numero personale e numero AVS[^24], codice Finasi, Cantone, numero di avviamento postale e numero UST del Comune di domicilio.
 
@@ -364,6 +364,7 @@ Unità organizzative:
 - – VIII: Settore Acquisizione e gestione dei dati
 - – IX: Settore Analisi linguistiche
 - Sicurezza: Collaboratori esterni settore Sicurezza
+- [tab]
 
 ## Catalogo dei dati MIDES
 
@@ -531,7 +532,7 @@ Allegato 6
 | II. Dati del sistema d’informazione MIDES trasmessi al tool FM |
 | Pratica «Prima consultazione medica» |
 | Data della prima audizione del richiedente l’asilo minorenne non accompagnato |
-| Data di uscita dal centro federale prevista |
+| Data di uscita prevista dal centro federale |
 | Lingua dell’audizione |
 | Richiedente l’asilo minorenne non accompagnato (sì/no) |
 | Collaboratore specialista |
@@ -561,6 +562,7 @@ Allegato 6
 | Data del colloquio Dublino |
 | Data di rilevamento delle generalità |
 | VI. Dati del sistema d’informazione SIMIC trasmessi alla banca dati DOPO |
+| Data di nascita |
 | Sesso |
 | Nazionalità |
 | N. N |
@@ -568,6 +570,8 @@ Allegato 6
 | Lingue in SIMIC |
 | N. SIMIC |
 | Richiedente l’asilo minorenne non accompagnato (sì/no) |
+| Cantone di attribuzione |
+| Indirizzo |
 | VII. Dati del sistema d’informazione SIMIC trasmessi al tool FM |
 | N. SIMIC |
 | Stato |
@@ -582,6 +586,10 @@ Allegato 6
 | Richiedente l’asilo minorenne non accompagnato (sì/no) |
 | Data di fine della fase cadenzata |
 | Data d’entrata |
+| Sesso |
+| Data di nascita |
+| Indirizzo |
+| Cantone di attribuzione |
 | VIII. Dati del sistema d’informazione MIDES trasmessi al tool FM |
 | Richiedente l’asilo minorenne non accompagnato (sì/no) |
 | Rappresentante legale |

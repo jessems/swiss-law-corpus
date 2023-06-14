@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/361"
 title: "Ordonnance 3 du 11 août 1999 sur l'asile relative au traitement de données personnelles (Ordonnance 3 sur l'asile, OA 3)"
 short: "OA 3"
 lang: "fr"
-version: "2022-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20220301/fr/xml/fedlex-data-admin-ch-eli-cc-1999-361-20220301-fr-xml-2.xml"
+version: "2023-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20230615/fr/xml/fedlex-data-admin-ch-eli-cc-1999-361-20230615-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance 3 sur l’asile *<br>*relative au traitement de données personnelles
 
 (Ordonnance 3 sur l’asile, OA 3)
 
-du 11 août 1999 (Etat le 1<sup>er</sup> mars 2022)
+du 11 août 1999 (État le 15 juin 2023)
 
 Le Conseil fédéral suisse,
 
@@ -37,11 +37,11 @@ Le Secrétariat d’État aux migrations (SEM)[^5] exploite les systèmes d’in
 - a. le système d’information central sur la migration (SYMIC) conformément à l’ordonnance SYMIC du 12 avril 2006[^6];
 - b.[^7] la banque de données Kompass;
 - c. l’administration des prêts;
-- d.[^8] ...
+- d.[^8] …
 - e. la banque de données sur le financement de l’asile (Finasi);
 - f. la banque de données sur les cas médicaux;
 - g. la banque de données «Aide au retour individuelle»;
-- h.[^9] ...
+- h.[^9] …
 - i. le système d’information destiné aux centres de la Confédération[^10] et aux logements dans les aéroports (MIDES);
 - j. le système d’information AURORA visé à l’art. 12 de l’ordonnance du 11 août 1999 sur l’exécution du renvoi et de l’expulsion d’étrangers[^11];
 - k.[^12] la banque de données sur le pool d’interprètes (DOPO);
@@ -296,7 +296,7 @@ La sécurité des données est régie par:
 
 - a. l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données[^58];
 - b.[^59] l’ordonnance du 27 mai 2020 sur les cyberrisques[^60];
-- c.[^61] ...
+- c.[^61] …
 
 ###### Art. 13 Archivage
 
@@ -304,7 +304,7 @@ Les données qui ne sont plus utilisées sont archivées ou détruites. Elles so
 
 ###### Art. 14 Statistiques, planification et recherche
 
-<sup>1</sup> ...[^62]
+<sup>1</sup> …[^62]
 
 <sup>2</sup> Le SEM peut communiquer aux autorités, aux universités et à leurs instituts ainsi qu’à des organisations privées des données personnelles à des fins relevant de la recherche et de la planification. Le nom des personnes concernées ne doit pas être fourni, dans la mesure où le but du traitement le permet. Les résultats doivent être publiés de façon qu’il soit impossible de déterminer qui sont les personnes concernées. La transmission de ces données n’est licite qu’avec l’assentiment du SEM.
 
@@ -318,7 +318,7 @@ Annexe 3
 
 # Modification du droit en vigueur
 
-...[^63]
+…[^63]
 
 Annexe 4
 
@@ -561,6 +561,7 @@ Annexe 6
 | Date de l’entretien Dublin |
 | Date de la saisie des données personnelles |
 | VI. Données du système d’information SYMIC transmises à la banque de données DOPO |
+| Date de naissance |
 | Sexe |
 | Nationalité |
 | N<sup>o</sup> N |
@@ -568,8 +569,10 @@ Annexe 6
 | Langues dans SYMIC |
 | N<sup>o</sup> SYMIC |
 | Requérant d’asile mineur non accompagné (oui/non) |
+| Canton d’attribution |
+| Adresse |
 | VII. Données du système d’information SYMIC transmises au FM-Tool |
-| N° SYMIC |
+| N<sup>o</sup> SYMIC |
 | Pays |
 | Recours déposé (oui/non) |
 | Date d’entrée en force |
@@ -582,14 +585,18 @@ Annexe 6
 | Requérant d’asile mineur non accompagné (oui/non) |
 | Date de fin de la phase cadencée |
 | Date d’entrée |
+| Sexe |
+| Date de naissance |
+| Adresse |
+| Canton d’attribution |
 | VIII. Données du système d’information MIDES transmises au FM-Tool |
 | Requérant d’asile mineur non accompagné (oui/non) |
 | Représentant juridique |
 | Collaborateur chargé de l’affaire |
 | Genre d’hébergement |
-| N° SYMIC |
+| N<sup>o</sup> SYMIC |
 | IX. Données de SYMIC (partie eAsile) transmises à la banque de données DOPO |
-| Tri à la suite de l’ entretien Dublin |
+| Tri à la suite de l’entretien Dublin |
 | Langue dans eAsile |
 | N<sup>o</sup> SYMIC |
 
