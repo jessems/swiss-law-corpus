@@ -4,8 +4,8 @@ sr: "0.515.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/26/391_318_373"
 title: "Convenzione del 18 ottobre 1907 concernente l'apertura delle ostilità"
 lang: "it"
-version: "2015-07-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/26/391_318_373/20150703/it/xml/fedlex-data-admin-ch-eli-cc-26-391_318_373-20150703-it-xml-2.xml"
+version: "2023-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/26/391_318_373/20230615/it/xml/fedlex-data-admin-ch-eli-cc-26-391_318_373-20230615-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,13 +13,13 @@ format: "akn"
 
 CS **11** 369; FF **1909** I 1 ediz. ted. **1909** I 97 ediz. franc.
 
-Traduzione*[^1]*
+Traduzione
 
-Convenzione<br>concernente l’apertura delle ostilità**<sup>[^2]</sup>**
+Convenzione<br>concernente l’apertura delle ostilità<sup>[^1]</sup>
 
-Conchiusa all’Aja il 18 ottobre 1907<br>Approvata dall’Assemblea federale il 4 aprile 1910[^3]<br>Istrumento di ratificazione depositato dalla Svizzera il 12 maggio 1910<br>Entrata in vigore per la Svizzera l’11 luglio 1910
+Conchiusa all’Aja il 18 ottobre 1907<br>Approvata dall’Assemblea federale il 4 aprile 1910[^2]<br>Istrumento di ratificazione depositato dalla Svizzera il 12 maggio 1910<br>Entrata in vigore per la Svizzera l’11 luglio 1910
 
-(Stato 3 luglio 2015)
+(Stato 15 giugno 2023)
 
 Sua Maestà l’Imperatore di Germania, Re di Prussia; il Presidente degli Stati Uniti d’America; il Presidente della Repubblica Argentina; Sua Maestà l’Imperatore d’Austria, Re di Boemia, ecc., e Re Apostolico di Ungheria; Sua Maestà il Re dei Belgi; il Presidente della Repubblica di Bolivia; il Presidente della Repubblica degli Stati Uniti del Brasile; Sua Altezza Reale il Principe di Bulgaria; il Presidente della Repubblica del Chilì; il Presidente della Repubblica di Colombia; il Governatore Provvisorio della Repubblica di Cuba; Sua Maestà il Re di Danimarca;<br>il Presidente della Repubblica Dominicana; il Presidente della Repubblica dell’Equatore; Sua Maestà il Re di Spagna; il Presidente della Repubblica<br>Francese; Sua Maestà il Re del Regno Unito di Gran Bretagna e d’Irlanda e dei Territori Britannici al di là dei Mari, Imperatore delle Indie; Sua Maestà il Re degli Elleni; il Presidente della Repubblica di Guatemala; il Presidente della Repubblica di Haiti; Sua Maestà il Re d’Italia; Sua Maestà l’Imperatore del Giappone;<br>Sua Altezza Reale il Granduca di Lussemburgo, Duca di Nassau; il Presidente degli Stati Uniti Messicani; Sua Altezza Reale il Principe di Montenegro; Sua Maestà<br>il Re di Norvegia; il Presidente della Repubblica di Panama; il Presidente della Repubblica del Paraguay; Sua Maestà la Regina dei Paesi Bassi; il Presidente della Repubblica del Perù; Sua Maestà Imperiale lo Scià di Persia; Sua Maestà il Re<br>di Portogallo e degli Algarvi, ecc.; Sua Maestà il Re di Romania; Sua Maestà l’Imperatore di tutte le Russie; il Presidente della Repubblica del Salvador;<br>Sua Maestà il Re di Serbia; Sua Maestà il Re del Siam; Sua Maestà il Re di Svezia; il Consiglio federale svizzero; Sua Maestà l’Imperatore degli Ottomani;<br>il Presidente della Repubblica Orientale dell’Uruguay; il Presidente degli Stati Uniti del Venezuela,
 
@@ -89,12 +89,13 @@ Fatto all’Aja, il 18 ottobre 1907, in un solo esemplare che resterà depositat
 
 (Seguono le firme)
 
-Campo d’applicazione il 3 luglio 2015
+Campo d’applicazione il 15 giugno 2023
 
-| Stati partecipanti | Ratificazione o Adesione (A)<br>Successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratificazione o Adesione (A)<br>Dichiarzione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Austria | 27 novembre | 1909 | 26 gennaio | 1910 |
 | Belgio | 8 agosto | 1910 | 7 ottobre | 1910 |
+| Bielorussia | 4 giugno | 1962 S | 4 giugno | 1962 |
 | Bolivia | 27 novembre | 1909 | 26 gennaio | 1910 |
 | Brasile | 5 gennaio | 1914 | 6 marzo | 1914 |
 | Cina | 15 gennaio | 1910 A | 16 marzo | 1910 |
@@ -108,6 +109,8 @@ Campo d’applicazione il 3 luglio 2015
 | Giappone | 13 dicembre | 1911 | 11 febbraio | 1912 |
 | Guatemala | 13 aprile | 1910 | 12 giugno | 1910 |
 | Haiti | 2 febbraio | 1910 | 3 aprile | 1910 |
+| Islanda | 8 dicembre | 1955 S | 17 giugno | 1944 |
+| Laos | 18 luglio | 1955 S | 18 luglio | 1955 |
 | Liberia | 4 febbraio | 1914 A | 5 aprile | 1914 |
 | Lussemburgo | 5 settembre | 1912 | 4 novembre | 1912 |
 | Messico | 27 novembre | 1909 | 26 gennaio | 1910 |
@@ -116,8 +119,9 @@ Campo d’applicazione il 3 luglio 2015
 | Paesi Bassi | 27 novembre | 1909 | 26 gennaio | 1910 |
 | Aruba | 27 novembre | 1909 | 26 gennaio | 1910 |
 | Curaçao | 27 novembre | 1909 | 26 gennaio | 1910 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 27 novembre | 1909 | 26 gennaio | 1910 |
+| Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 27 novembre | 1909 | 26 gennaio | 1910 |
 | Sint Maarten | 27 novembre | 1909 | 26 gennaio | 1910 |
+| Pakistan | 5 agosto | 1950 S | 15 agosto | 1947 |
 | Panama | 11 settembre | 1911 | 10 novembre | 1911 |
 | Polonia | 7 maggio | 1925 A | 6 luglio | 1925 |
 | Portogallo | 13 aprile | 1911 | 12 giugno | 1911 |
@@ -131,8 +135,7 @@ Campo d’applicazione il 3 luglio 2015
 | Svizzera | 12 maggio | 1910 | 11 luglio | 1910 |
 | Thailandia | 12 marzo | 1910 | 11 maggio | 1910 |
 | Ucraina | 29 maggio | 2015 S | 24 agosto | 1991 |
-| Ungheria | 27 novembre | 1909 | 26 gennaio | 1910 |
+| Ungheria | 27 novembre | 1909 | 26 gennaio | 191 |
 
-[^1]: Il testo originale francese.
-[^2]: Trattasi della IIIa Conv. conchiusa alla Conferenza per la pace all’Aia, del 1907. L’atto finale di questa Conferenza è pubblicato in RS 0.193.212 in fine.
-[^3]: CS 11 217
+[^1]: Trattasi della IIIa Conv. conchiusa alla Conferenza per la pace all’Aia, del 1907. L’atto finale di questa Conferenza è pubblicato in RS 0.193.212 in fine.
+[^2]: CS 11 217
