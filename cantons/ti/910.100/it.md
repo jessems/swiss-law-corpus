@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "910.100"
 title: "Legge sull’agricoltura"
 lang: "it"
-version: "2023-02-24"
-source: "https://www.lexfind.ch/tolv/226357/it"
+version: "2023-06-15"
+source: "https://www.lexfind.ch/tolv/230618/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32135"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Legge
 sull’agricoltura
 (LAgr)1
-del 3 dicembre 2002 (stato 24 febbraio 2023)
+del 3 dicembre 2002 (stato 15 giugno 2023)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
 -
@@ -562,101 +562,44 @@ pianificazione del territorio del 22 giugno 1979 (LPT);
 b) in zona edificabile, si trovano all’interno del nucleo aziendale o nelle sue immediate vicinanze.
 2L’agriturismo promuove principalmente il consumo e la vendita di beni alimentari ticinesi, in
 prevalenza prodotti dall’azienda o nella regione, in funzione della disponibilità.
-Campo di applicazione
-Art. 34a44 1La gestione di un agriturismo comportante attività di ristorazione e/o offerta di alloggio
-esercitata fino a 150 giorni per anno civile, soggiace alla presente legge; ore o parti di ore di apertura
-contano come giornate intere, il pernottamento, colazione compresa, come una singola giornata.
-2Le attività superiori a tale periodo sono rette dalla legge sugli esercizi alberghieri e sulla ristorazione
-del 1° giugno 2010 (Lear).
+Art. 34a - 34f…44
+Capitolo X45
+Applicazione della legge e disposizioni varie
 Cpv. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
 Art. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
 42 Titolo modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
 43 Art. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
-44 Art. introdotto dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+44 Art. abrogati dalla L 15.3.2023; in vigore dal 15.6.2023 - BU 2023, 314; precedente modifica: BU 2015,
+23.
+45 Capitolo modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
 40
 41
 
 9
 
 910.100
-3Le disposizioni della presente legge non si applicano alle pensioni private di famiglia fino a quattro
-pensionanti ai sensi della Lear.
 
-Autorizzazione
-Art. 34b45 1La conduzione di un agriturismo è subordinata al rilascio di un’autorizzazione.
-2Il Consiglio di Stato concede l’autorizzazione a condizione che il richiedente produca l’attestazione
-del municipio dell’idoneità dei locali comprensiva del numero dei posti disponibili e l’attestazione
-dell’autorità competente del superamento dell’esame cantonale per l’esercizio dell’agriturismo da
-parte del gestore, secondo le modalità definite dal Consiglio di Stato.
-3L’autorizzazione può essere subordinata ad oneri e condizioni.
-4Al gestore che non dispone dell’attestazione di cui al cpv. 2 o di titolo equiparato, l’autorizzazione è
-concessa a titolo provvisorio; essa decade se entro 3 anni dall’attestazione del municipio dell’idoneità
-dei locali il gestore non presenta l’attestazione del superamento dell’esame cantonale per l’esercizio
-dell’agriturismo.
-Registro
-Art. 34c46 1Il gestore di un agriturismo è tenuto ad iscrivere i dati sull’attività agrituristica in un registro
-elettronico.
-2Nel registro vanno annunciati il genere d’offerta, gli orari di apertura e di chiusura, i giorni di riposo
-settimanale e i periodi di chiusura per vacanze o per altri motivi.
-3Per gli esercizi aperti estemporaneamente gli annunci di cui al cpv. 2 devono essere registrati con
-almeno 24 ore di anticipo.
-4In caso di aperture non prevedibili entro i termini di cui al cpv. 3, la registrazione va eseguita al più
-presto nel sistema e ne va data immediatamente informazione alla polizia comunale.
-5Il Consiglio di Stato definisce i diritti di accesso al registro, le modalità da rispettare riguardanti accessi
-e registrazioni; esso può, se del caso, prevedere ulteriori informazioni che devono figurare nel registro.
-6Il Consiglio di Stato definisce il gestore del registro; può delegare il compito a terzi.
-Obblighi
-Art. 34d47 1Il gestore è responsabile della conduzione dell’agriturismo e garantisce il rispetto delle
-leggi e dei regolamenti.
-2Salvo autorizzazione speciale o disposizione contraria delle autorità comunali, gli agriturismi non
-possono rimanere aperti tra le ore 01.00 e 05.00 per attività di ristorazione o mescita di bevande.
-Controlli
-Art. 34e48 Gli agenti e gli assistenti della polizia cantonale e della polizia comunale come pure i
-funzionari preposti dell’autorità cantonale possono:
-a) ispezionare gli esercizi;
-b) accertare l’identità di chi vi si trova;
-c) ordinare lo sgombero dell’esercizio, qualora si verificassero disordini.
-Revoca
-Art. 34f49 In caso di ripetuta inosservanza degli obblighi o di grave negligenza nella conduzione
-dell’agriturismo, l’autorizzazione alla gestione può essere revocata al gestore.
-Capitolo X50
-Applicazione della legge e disposizioni varie
 Autorità competenti
-Art. 3551 1L’applicazione delle disposizioni della legislazione federale in materia di agricoltura
+Art. 3546 1L’applicazione delle disposizioni della legislazione federale in materia di agricoltura
 delegate ai Cantoni e delle disposizioni cantonali compete al Consiglio di Stato.
-
-Art. introdotto dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
-Art. introdotto dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
-47 Art. introdotto dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
-48 Art. introdotto dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
-49 Art. introdotto dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
-50 Capitolo modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
-51 Art. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
-45
-46
-
-10
-
-910.100
 2Il Consiglio di Stato può delegare alle organizzazioni dei produttori o di categoria, nonché a enti di
 controllo, compiti di esecuzione, di controllo e di sorveglianza. Le disposizioni di tali organizzazioni ed
 enti, relative ai compiti loro delegati, entrano in vigore con l’approvazione del Consiglio di Stato.
 3I Comuni collaborano all’applicazione della presente legge.
-
 Art. 36
 
-…52
+…47
 
 Prestazioni finanziarie
-Art. 3753 1Lo Stato garantisce le prestazioni finanziarie, quando la Confederazione subordina alla
+Art. 3748 1Lo Stato garantisce le prestazioni finanziarie, quando la Confederazione subordina alla
 partecipazione del Cantone la concessione di contributi e crediti federali.
 2Il Consiglio di Stato definisce l’ammontare del sussidio cantonale fino a concorrenza dell’importo
 massimo sussidiabile secondo la legislazione federale in materia.
-3…54
-4…55
-5…56
+3…49
+4…50
+5…51
 Statistiche e rilevamenti
-Art. 3857 1Il Consiglio di Stato può ordinare rilevamenti coordinati e indagini statistiche concernenti
+Art. 3852 1Il Consiglio di Stato può ordinare rilevamenti coordinati e indagini statistiche concernenti
 il settore agricolo, avvalendosi della collaborazione dei Comuni e delle organizzazioni professionali.
 2Il rilevamento e lo scambio di dati tramite interfacce elettroniche può essere reso obbligatorio.
 Rispetto delle norme
@@ -666,12 +609,12 @@ razionale delle opere e attrezzature realizzate con l’aiuto dello Stato.
 2I beneficiari di contributi sono tenuti al rispetto delle norme particolari relative all’ottenimento dei
 contributi federali o cantonali specifici.
 Tasse e spese
-Art. 4058 1Il Consiglio di Stato fissa tasse e spese prelevate per prestazioni, accertamenti, decisioni
+Art. 4053 1Il Consiglio di Stato fissa tasse e spese prelevate per prestazioni, accertamenti, decisioni
 e altri atti amministrativi presi in applicazione dei disposti di legge in materia agricola, secondo il
 principio di copertura delle spese.
 2L’importo massimo delle tasse è di fr. 1’000.–.
 Revoca e restituzione delle prestazioni
-Art. 4159 1Il Consiglio di Stato revoca le prestazioni concesse in virtù della presente legge,
+Art. 4154 1Il Consiglio di Stato revoca le prestazioni concesse in virtù della presente legge,
 rispettivamente ne ordina la restituzione totale o parziale:
 a) quando per il loro ottenimento siano state date informazioni false o inesatte;
 b) quando, per il loro ottenimento o successivamente, non siano adempiute le condizioni o gli
@@ -682,33 +625,30 @@ d) quando per motivi ingiustificati si verifica un cambiamento di destinazione d
 liquidazione per le costruzioni rurali e dopo dieci anni per gli impianti.
 3L’importo da restituire è calcolato in base ai metodi di computo federali.
 Ipoteca legale
-Art. 4260 1A garanzia della restituzione di cui all’articolo 41 è riconosciuta allo Stato un’ipoteca
-legale, secondo l’articolo 836 del Codice civile svizzero, con l’obbligo di iscrizione a Registro fondiario.
-
+Art. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
 Art. abrogato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
-Art. modificato dalla L 17.12.2008; in vigore dal 1.4.2009 - BU 2009, 173.
-54 Cpv. abrogato dalla L 23.1.2017; in vigore dal 1.5.2017 - BU 2017, 97.
-55 Cpv. abrogato dalla L 23.1.2017; in vigore dal 1.5.2017 - BU 2017, 97.
-56 Cpv. abrogato dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 16.
-57 Art. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
-58 Art. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
-59 Art. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23; precedente modifica: BU
+48 Art. modificato dalla L 17.12.2008; in vigore dal 1.4.2009 - BU 2009, 173.
+49 Cpv. abrogato dalla L 23.1.2017; in vigore dal 1.5.2017 - BU 2017, 97.
+50 Cpv. abrogato dalla L 23.1.2017; in vigore dal 1.5.2017 - BU 2017, 97.
+51 Cpv. abrogato dal DL 4.11.2013; in vigore dal 1.2.2014 - BU 2014, 16.
+52 Art. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+53 Art. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+54 Art. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23; precedente modifica: BU
 2009, 37.
-60 Art. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23; precedente modifica: BU
-2012, 474.
-52
-53
+46
+47
 
-11
+10
 
 910.100
+Art. 4255 1A garanzia della restituzione di cui all’articolo 41 è riconosciuta allo Stato un’ipoteca
+legale, secondo l’articolo 836 del Codice civile svizzero, con l’obbligo di iscrizione a Registro fondiario.
 2La postergazione dell’ipoteca legale può unicamente avvenire nell’ambito di una richiesta di prestito
 garantito da pegno immobiliare, per il quale il Consiglio di Stato concede la preventiva autorizzazione,
 dopo avere accertato la sopportabilità, per il debitore, dell’indebitamento complessivo, incluso il nuovo
 credito richiesto.
-
 Rimedi di diritto
-Art. 42a61 1Contro le decisioni dell’autorità competente in materia di miglioramenti strutturali sussidiati
+Art. 42a56 1Contro le decisioni dell’autorità competente in materia di miglioramenti strutturali sussidiati
 è dato ricorso al Consiglio di Stato, le cui decisioni sono impugnabili davanti al Tribunale cantonale
 amministrativo.
 2Contro le decisioni degli organi comunali e delle organizzazioni dei produttori o di categoria prese in
@@ -716,18 +656,18 @@ applicazione delle disposizioni di cui all’art. 35 è dato ricorso al Consigli
 impugnabili al Tribunale cantonale amministrativo.
 3È applicabile la legge sulla procedura amministrativa del 24 settembre 2013.
 Disposizioni penali
-Art. 4362 1Le contravvenzioni alla presente legge e alle disposizioni esecutive sono punibili con una
+Art. 4357 1Le contravvenzioni alla presente legge e alle disposizioni esecutive sono punibili con una
 multa fino a fr. 10’000.– in base alla legge di procedura per le contravvenzioni del 20 aprile 2010.
 2La multa è inflitta dal Consiglio di Stato.
 3Sono riservate le decisioni circa la revoca e la restituzione delle prestazioni.
-Capitolo XI63
+Capitolo XI58
 Norme transitorie e finali
 Diritto applicabile
 Art. 44
 I contributi, i crediti e gli aiuti concessi in virtù delle disposizioni abrogate dalla presente
 legge, sono retti dalle stesse.
 Esame cantonale per l’esercizio dell’agriturismo
-Art. 4564 1Sono parificati all’attestazione di superamento degli esami per l’esercizio dell’agriturismo
+Art. 4559 1Sono parificati all’attestazione di superamento degli esami per l’esercizio dell’agriturismo
 i certificati di capacità professionale rilasciati durante il regime delle previgenti legislazioni alla Lear,
 nonché i certificati ottenuti o riconosciuti nell’ambito dell’applicazione di quest’ultima.
 2Al gestore che non dispone dell’attestazione di cui all’art. 34b cpv. 2 o di titolo equiparato,
@@ -735,7 +675,7 @@ l’autorizzazione è concessa a titolo provvisorio; essa decade se entro 3 anni
 presente legge il gestore non presenta l’attestazione richiesta.
 Art. 46
 
-…65
+…60
 
 Abrogazione
 Art. 47
@@ -750,21 +690,25 @@ Entrata in vigore
 1La presente legge, trascorsi i termini per l’esercizio del diritto di referendum, è pubblicata
 Art. 48
 nel Bollettino ufficiale delle leggi e degli atti esecutivi del Cantone Ticino.
-2Il Consiglio di Stato ne fissa la data dell’entrata in vigore.66
-
-Art. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23; precedente modifica: BU
+55 Art. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23; precedente modifica: BU
+2012, 474.
+56 Art. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23; precedente modifica: BU
 2009, 37.
-62 Art. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23; precedente modifica: BU
+57 Art. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23; precedente modifica: BU
 2010, 260.
-63 Capitolo modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
-64 Art. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
-65 Art. abrogato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
-66 Entrata in vigore: 1° gennaio 2003 - BU 2003, 137.
+58 Capitolo modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+59 Art. modificato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+60 Art. abrogato dalla L 17.12.2014; in vigore dal 10.2.2015 - BU 2015, 23.
+
+11
+
+910.100
+2Il Consiglio di Stato ne fissa la data dell’entrata in vigore.61
+
+Pubblicata nel BU 2003, 129.
+
 61
 
 12
 
-910.100
-Pubblicata nel BU 2003, 129.
-
-13
+Entrata in vigore: 1° gennaio 2003 - BU 2003, 137.
