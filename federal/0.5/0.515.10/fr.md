@@ -4,8 +4,8 @@ sr: "0.515.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/26/391_318_373"
 title: "Convention du 18 octobre 1907 relative à l'ouverture des hostilités"
 lang: "fr"
-version: "2015-07-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/26/391_318_373/20150703/fr/xml/fedlex-data-admin-ch-eli-cc-26-391_318_373-20150703-fr-xml-2.xml"
+version: "2023-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/26/391_318_373/20230615/fr/xml/fedlex-data-admin-ch-eli-cc-26-391_318_373-20230615-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ RS **11** 365; FF **1909** I 97
 
 Texte original
 
-Convention<br>relative à l’ouverture des hostilités**<sup>[^1]</sup>**
+Convention<br>relative à l’ouverture des hostilités<sup>[^1]</sup>
 
 Conclue à La Haye le 18 octobre 1907<br>Approuvée par l’Assemblée fédérale le 4 avril 1910[^2]<br>Instrument de ratification déposé par la Suisse le 12 mai 1910<br>Entrée en vigueur pour la Suisse le 11 juillet 1910
 
-(Etat le 3 juillet 2015)
+(État le 15 juin 2023)
 
 Sa Majesté l’Empereur d’Allemagne, Roi de Prusse; le Président des Etats‑Unis d’Amérique; le Président de la République Argentine; Sa Majesté l’Empereur d’Autriche, Roi de Bohême, etc., et Roi Apostolique de Hongrie; Sa Majesté le Roi des Belges; le Président de la République de Bolivie; le Président de la République des Etats‑Unis du Brésil; Son Altesse Royale le Prince de Bulgarie; le Président de la République de Chili; le Président de la République de Colombie; le Gouverneur Provisoire de la République de Cuba; Sa Majesté le Roi de Danemark; le Président de la République Dominicaine; le Président de la République de l’Equateur;<br>Sa Majesté le Roi d’Espagne; le Président de la République Française;<br>Sa Majesté le Roi du Royaume‑Uni de Grande‑Bretagne et d’Irlande et<br>des Territoires Britanniques au delà des Mers, Empereur des Indes; Sa Majesté<br>le Roi des Hellènes; le Président de la République de Guatémala; le Président<br>de la République d’Haïti; Sa Majesté le Roi d’Italie; Sa Majesté l’Empereur<br>du Japon; Son Altesse Royale le Grand‑Duc de Luxembourg, Duc de Nassau;<br>le Président des Etat‑Unis Mexicains‑, Son Altesse Royale le Prince de Monténégro; Sa Majesté le Roi de Norvège‑, le Président de la République de Panama;<br>le Président de la République du Paraguay; Sa Majesté la Reine des Pays‑Bas;<br>le Président de la République du Pérou; Sa Majesté Impériale le Schah de Perse;<br>Sa Majesté le Roi de Portugal et des Algarves, etc.; Sa Majesté le Roi de Roumanie; Sa Majesté l’Empereur de Toutes les Russies; le Président de la République<br>du Salvador; Sa Majesté le Roi de Serbie; Sa Majesté le Roi de Siam; Sa Majesté<br>le Roi de Suède; le Conseil Fédéral Suisse; Sa Majesté l’Empereur des Ottomans;<br>le Président de la République Orientale de l’Uruguay; le Président des Etats‑Unis de Vénézuéla,
 
@@ -89,13 +89,14 @@ Fait à La Haye, le dix‑huit octobre mil neuf cent sept, en un seul exemplaire
 
 (Suivent les signatures)
 
-Champ d’application de la convention le 3 juillet 2015
+Champ d’application de la convention le 15 juin 2023
 
 | Etats parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud | 10 mars | 1978 S | 31 mai | 1910 |
 | Allemagne | 27 novembre | 1909 | 26 janvier | 1910 |
 | Autriche | 27 novembre | 1909 | 26 janvier | 1910 |
+| Bélarus | 4 juin | 1962 S | 4 juin | 1962 |
 | Belgique | 8 août | 1910 | 7 octobre | 1910 |
 | Bolivie | 27 novembre | 1909 | 26 janvier | 1910 |
 | Brésil | 5 janvier | 1914 | 6 mars | 1914 |
@@ -111,12 +112,15 @@ Champ d’application de la convention le 3 juillet 2015
 | Guatémala | 13 avril | 1910 | 12 juin | 1910 |
 | Haïti | 2 février | 1910 | 3 avril | 1910 |
 | Hongrie | 27 novembre | 1909 | 26 janvier | 1910 |
+| Islande | 8 décembre | 1955 S | 17 juin | 1944 |
 | Japon | 13 décembre | 1911 | 11 février | 1912 |
+| Laos | 18 juillet | 1955 S | 18 juillet | 1955 |
 | Libéria | 4 février | 1914 A | 5 avril | 1914 |
 | Luxembourg | 5 septembre | 1912 | 4 novembre | 1912 |
 | Mexique | 27 novembre | 1909 | 26 janvier | 1910 |
 | Nicaragua | 16 décembre | 1909 A | 14 février | 1910 |
 | Norvège | 19 septembre | 1910 | 18 novembre | 1910 |
+| Pakistan | 5 août | 1950 S | 15 août | 1947 |
 | Panama | 11 septembre | 1911 | 10 novembre | 1911 |
 | Pays‑Bas | 27 novembre | 1909 | 26 janvier | 1910 |
 | Aruba | 27 novembre | 1909 | 26 janvier | 1910 |
