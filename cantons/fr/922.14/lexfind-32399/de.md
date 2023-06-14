@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "922.14"
 title: "Verordnung über die Jagd auf das Wildschwein"
 lang: "de"
-version: "2022-06-15"
-source: "https://www.lexfind.ch/tolv/220484/de"
+version: "2023-06-15"
+source: "https://www.lexfind.ch/tolv/230625/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32399"
 format: "pdf"
 ---
 
 922.14
 Verordnung über die Jagd auf das Wildschwein
-vom 24.05.2022 (Fassung in Kraft getreten am 15.06.2022)
+vom 22.05.2023 (Fassung in Kraft getreten am 15.06.2023)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 20. Juni 1986 über die Jagd und den
@@ -30,7 +30,7 @@ Art. 1
 Zweck und Geltungsbereich
 1
 Mit dieser Verordnung wird bezweckt, die Jagd auf das Wildschwein in den
-Monaten Juli und August 2022 zu gestatten, um die Wildschäden in der
+Monaten Juli und August 2023 zu gestatten, um die Wildschäden in der
 Landwirtschaft zu reduzieren.
 2
 Im Übrigen gelten die eidgenössische und die kantonale Jagdgesetzgebung.
@@ -38,9 +38,9 @@ Art. 2
 Orte
 1
 Die Wildschweinjagd findet im Flachland und im Gebirge in folgenden
-Sektoren statt: 0202, 0701, 0702, 0703, 0704, 0705, 0706, 0804, 0903, 0904,
-0905, 1001, 1002, 1004, 1005, 1101, 1103, 1301, 1302, 1303, 1305, 1306,
-1401, 1405, 1406, 1501, 1502 und 1503.
+Sektoren statt: 0202, 0701, 0702, 0703, 0704, 0705, 0706, 0903, 0904, 0905,
+1001, 1002, 1004, 1005, 1101, 1103, 1301, 1302, 1303, 1305, 1306, 1401,
+1405, 1406, 1501, 1502 und 1503.
 
 1
 
@@ -89,7 +89,7 @@ Wer an der Sommerjagd auf das Wildschwein teilnehmen will, muss ein
 Grundpatent und ein Spezialpatent, für das eine Taxe von 50 Franken bezahlt
 werden muss, erwerben.
 2
-Das Spezialpatent muss zwischen dem 15. und dem 30. Juni 2022 beim
+Das Spezialpatent muss zwischen dem 15. und dem 30. Juni 2023 beim
 Oberamt bezogen werden.
 Art. 7
 Meldung und Kontrolle der erlegten Tiere
@@ -111,7 +111,7 @@ gelten Widerhandlungen gegen Artikel 2–7 dieser Verordnung.
 Jagd auf das Wildschwein – V
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
-24.05.2022
+22.05.2023
 
 Berührtes Element
 Erlass
@@ -120,8 +120,8 @@ Erlass
 Grunderlass
 
 Inkrafttreten Quelle (ASF seit 2002)
-15.06.2022
-2022_058
+15.06.2023
+2023_043
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -131,10 +131,10 @@ Erlass
 Grunderlass
 
 Beschluss
-24.05.2022
+22.05.2023
 
 4
 
 Inkrafttreten Quelle (ASF seit 2002)
-15.06.2022
-2022_058
+15.06.2023
+2023_043

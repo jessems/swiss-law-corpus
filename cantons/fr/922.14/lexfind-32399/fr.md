@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "922.14"
 title: "Verordnung über die Jagd auf das Wildschwein"
 lang: "fr"
-version: "2022-06-15"
-source: "https://www.lexfind.ch/tolv/220484/fr"
+version: "2023-06-15"
+source: "https://www.lexfind.ch/tolv/230625/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32399"
 format: "pdf"
 ---
 
 922.14
 Ordonnance concernant la chasse du sanglier
-du 24.05.2022 (version entrée en vigueur le 15.06.2022)
+du 22.05.2023 (version entrée en vigueur le 15.06.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 20 juin 1986 sur la chasse et la protection des mammi fères et oiseaux sauvages (LChP), ainsi que son ordonnance du 29 février
@@ -29,16 +29,16 @@ Art. 1
 But et champ d'application
 1
 La présente ordonnance a pour but d'ouvrir la période de chasse du sanglier
-aux mois de juillet et août 2022, afin de réduire les dommages causés dans le
+aux mois de juillet et août 2023, afin de réduire les dommages causés dans le
 domaine agricole.
 2
 Pour le reste, les législations fédérale et cantonale sur la chasse sont applicables.
 Art. 2
 Lieux
 1
-La chasse du sanglier a lieu en plaine et en montagne dans les secteurs suivants: 0202, 0701, 0702, 0703, 0704, 0705, 0706, 0804, 0903, 0904, 0905,
-1001, 1002, 1004, 1005, 1101, 1103, 1301, 1302, 1303, 1305, 1306, 1401,
-1405, 1406, 1501, 1502 et 1503.
+La chasse du sanglier a lieu en plaine et en montagne dans les secteurs suivants: 0202, 0701, 0702, 0703, 0704, 0705, 0706, 0903, 0904, 0905, 1001,
+1002, 1004, 1005, 1101, 1103, 1301, 1302, 1303, 1305, 1306, 1401, 1405,
+1406, 1501, 1502 et 1503.
 
 1
 
@@ -89,7 +89,7 @@ du permis de base ainsi que d'un permis spécial, moyennant paiement d'une
 taxe de 50 francs.
 2
 Le permis spécial doit être retiré auprès de la préfecture du 15 au
-30 juin 2022.
+30 juin 2023.
 Art. 7
 Annonce et contrôle des animaux abattus
 1
@@ -115,7 +115,7 @@ Adoption
 
 Elément touché
 
-24.05.2022
+22.05.2023
 
 Acte
 
@@ -125,17 +125,17 @@ acte de base
 
 Entrée en
 vigueur
-15.06.2022
+15.06.2023
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
-15.06.2022
+15.06.2023
 
 Source (ROF depuis 2002)
 
-2022_058
+2023_043
 
 Tableau des modifications – Par article
 Elément touché
@@ -146,8 +146,8 @@ modification
 acte de base
 
 Adoption
-24.05.2022
+22.05.2023
 
 4
 
-2022_058
+2023_043
