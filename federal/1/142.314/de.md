@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/361"
 title: "Asylverordnung 3 vom 11. August 1999 über die Bearbeitung von Personendaten (Asylverordnung 3, AsylV 3)"
 short: "AsylV 3"
 lang: "de"
-version: "2022-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20220301/de/xml/fedlex-data-admin-ch-eli-cc-1999-361-20220301-de-xml-2.xml"
+version: "2023-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20230615/de/xml/fedlex-data-admin-ch-eli-cc-1999-361-20230615-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Asylverordnung 3<br>über die Bearbeitung von Personendaten
 
 (Asylverordnung 3, AsylV 3)
 
-vom 11. August 1999 (Stand am 1. März 2022)
+vom 11. August 1999 (Stand am 15. Juni 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -562,6 +562,7 @@ Anhang 6
 | Gesprächstermin Dublin |
 | Gesprächstermin Personalienaufnahme |
 | VI. Daten des Informationssystems ZEMIS, die an die Datenbank DOPO übermittelt werden |
+| Geburtsdatum |
 | Geschlecht |
 | Staatsangehörigkeit |
 | N-Nr. |
@@ -569,6 +570,8 @@ Anhang 6
 | Sprachen in ZEMIS |
 | ZEMIS-Nr. |
 | Unbegleitete minderjährige Asylbewerber (Ja/Nein) |
+| Zugewiesener Kanton |
+| Adresse |
 | VII. Daten des Informationssystems ZEMIS, die an das FM-Tool übermittelt werden |
 | ZEMIS-Nr. |
 | Land |
@@ -583,6 +586,10 @@ Anhang 6
 | Unbegleitete minderjährige Asylbewerber (Ja/Nein) |
 | Ist-Datum Taktenphase Endzeitpunkt |
 | Eintrittsdatum |
+| Geschlecht |
+| Geburtsdatum |
+| Adresse |
+| Zugewiesener Kanton |
 | VIII. Daten des Informationssystems MIDES, die an das FM-Tool übermittelt werden |
 | Unbegleitete minderjährige Asylbewerber (Ja/Nein) |
 | Rechtsvertreter/in |
