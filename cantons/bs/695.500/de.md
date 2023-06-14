@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "695.500"
 title: "Beitragsreglement der Gebäudeversicherung"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/695.500/versions/3799/show_as_json"
+version: "2023-06-15"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/695.500/versions/5933/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2953"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beitragsreglement der Gebäudeversicherung[^1]
 
-Vom 17. Juni 1980 (Stand 1. Januar 2002)
+Vom 17. Juni 1980 (Stand 15. Juni 2023)
 
 Die Gebäudeversicherung des Kantons Basel-Stadt,
 
@@ -27,23 +27,18 @@ erlässt folgendes Beitragsreglement:
 
 <sup>1</sup> An die Kosten der notwendigen Aufwendungen für Brandschutzeinrichtungen in Gebäuden aller Risikoklassen leistet die Gebäudeversicherung vorbehältlich Ziff. 4 und 5 Beiträge bis höchstens 50% gemäss der Beitragstabelle unter Ziff. 10. Brandschutzeinrichtungen, an die Beiträge geleistet wurden, sind regelmässig und fachtechnisch richtig zu warten bzw. zu unterhalten.
 
-<sup>2</sup> Beitragsberechtigt sind insbesondere
+<sup>2</sup> Beitragsberechtigt sind: \*
 
-– die fachgerechte Erstellung anerkannter automatischer Brandmeldeanlagen,
+- a) die fachgerechte Erstellung anerkannter automatischer Brandmeldeanlagen;
+- b) die fachgerechte Erstellung anerkannter Gaswarnanlagen;
+- c) die fachgerechte Erstellung anerkannter Sprinkleranlagen;
+- d) die fachgerechte Erstellung von Innenlöscheinrichtungen;
+- e) die fachgerechte Erstellung von Blitzschutzanlagen;
+- f) die fachgerechte Erstellung von Brandschutztüren und -toren in bestehenden Gebäuden;
+- g) die fachgerechte Erstellung von Brandschutzklappen in Ventilationskanälen in bestehenden Gebäuden;
+- h) die Umrüstungskosten von technischen Übermittlungssystemen zur Berufsfeuerwehr Basel-Stadt.
 
-– die fachgerechte Erstellung anerkannter Gaswarnanlagen,
-
-– die fachgerechte Erstellung anerkannter Sprinkleranlagen,
-
-– die fachgerechte Erstellung von Innenlöscheinrichtungen,
-
-– die fachgerechte Erstellung von Blitzschutzanlagen,
-
-– die fachgerechte Erstellung von Brandschutztüren und -toren in bestehenden Gebäuden,
-
-– die fachgerechte Erstellung von Brandschutzklappen in Ventilationskanälen in bestehenden Gebäuden,
-
-– die Umrüstungskosten von technischen Übermittlungssystemen zur Berufsfeuerwehr Basel-Stadt.
+<sup>2<sup>bis</sup></sup> Die Beitragsberechtigung gemäss Abs. 2 ist begrenzt auf die direkten Material- und Montagekosten der brandschutzrelevanten Installationen, ohne die Kosten für allfällige Anpassungsarbeiten oder Zusatzinstallationen. Bei Brandschutztüren und -toren ist lediglich der Kostenteil für die Türen oder Tore (inkl. Zargen) ohne feste Wand- und Deckenanschlusselemente beitragsberechtigt. \*
 
 <sup>3</sup> Ferner leistet die Gebäudeversicherung einen Beitrag von 50% an die Kosten der Wiederauffüllung von Handfeuerlöschern, die bei der Bekämpfung eines Brandes zur Schadenverminderung eingesetzt wurden.
 
@@ -51,41 +46,25 @@ erlässt folgendes Beitragsreglement:
 
 <sup>1</sup> Vorbehältlich Ziff. 4 und 5 leistet die Gebäudeversicherung Beiträge bis höchstens 50%, im Maximum CHF 150'000 pro Kalenderjahr gemäss der Beitragstabelle unter Ziff. 10, an die Anschaffungskosten von Feuerwehrgeräten der Betriebs- und Werkfeuerwehren bis und mit Stufe 3.
 
-<sup>2</sup> Beitragsberechtigt sind insbesondere
+<sup>2</sup> Beitragsberechtigt sind insbesondere:
 
-– Autodrehleitern, Anhängeleitern, Strebenleitern, Handschiebeleitern, Anstelleitern,
-
-– Tanklöschfahrzeuge, Sonderlöschfahrzeuge,
-
-– Motorspritzen,
-
-– Pionierfahrzeuge,
-
-– Transport- und Pikettfahrzeuge,
-
-– fahrbare Schaumgeräte,
-
-– Löschgeräte ab 50 kg Nutzinhalt,
-
-– Wasserwerfer, Strahlrohre, Luftschaumrohre,
-
-– Feuerwehrschläuche,
-
-– Armaturen,
-
-– Feuerwehr-Beleuchtungsmaterial,
-
-– Rettungsgeräte,
-
-– Löschdecken,
-
-– Pumpen für den Einsatz bei Überflutungen,
-
-– vom Schweizerischen Feuerwehrverband (SFV) anerkannte Atemschutzgeräte,
-
-– persönliche Ausrüstung für den Branddienst,
-
-– weitere, dem Stand der Technik angepasste Geräte und Materialien, sofern sie vom SFV anerkannt sind.
+- a) Autodrehleitern, Anhängeleitern, Strebenleitern, Handschiebeleitern, Anstelleitern;
+- b) Tanklöschfahrzeuge, Sonderlöschfahrzeuge;
+- c) Motorspritzen;
+- d) Pionierfahrzeuge;
+- e) Transport- und Pikettfahrzeuge;
+- f) fahrbare Schaumgeräte;
+- g) Löschgeräte ab 50 kg Nutzinhalt;
+- h) Wasserwerfer, Strahlrohre, Luftschaumrohre;
+- i) Feuerwehrschläuche;
+- j) Armaturen;
+- k) Feuerwehr-Beleuchtungsmaterial;
+- l) Rettungsgeräte;
+- m) Löschdecken;
+- n) Pumpen für den Einsatz bei Überflutungen;
+- o) vom Schweizerischen Feuerwehrverband (SFV) anerkannte Atemschutzgeräte;
+- p) persönliche Ausrüstung für den Branddienst;
+- q) weitere, dem Stand der Technik angepasste Geräte und Materialien, sofern sie vom SFV anerkannt sind.
 
 <sup>3</sup> Werkfeuerwehren der Stufe 4 erhalten an ihre Ausbildungs- und Anschaffungskosten einen Pauschalbeitrag von 10% der fakturierten Prämie der von ihnen im Kanton Basel-Stadt geschützten Werkareale.
 
@@ -156,6 +135,8 @@ KB 27.09.1980
 |---|---|---|---|---|
 | 17.06.1980 | 01.01.1981 | Erlass | Erstfassung | KB 27.09.1980 |
 | 03.05.2001 | 01.01.2002 | Titel I. | geändert | - |
+| 02.12.2021 | 15.06.2023 | Ziff. 1 Abs. 2 | geändert | KB 10.06.2023 |
+| 02.12.2021 | 15.06.2023 | Ziff. 1 Abs. 2<sup>bis</sup> | eingefügt | KB 10.06.2023 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -163,6 +144,8 @@ KB 27.09.1980
 |---|---|---|---|---|
 | Erlass | 17.06.1980 | 01.01.1981 | Erstfassung | KB 27.09.1980 |
 | Titel I. | 03.05.2001 | 01.01.2002 | geändert | - |
+| Ziff. 1 Abs. 2 | 02.12.2021 | 15.06.2023 | geändert | KB 10.06.2023 |
+| Ziff. 1 Abs. 2<sup>bis</sup> | 02.12.2021 | 15.06.2023 | eingefügt | KB 10.06.2023 |
 
 [^1]: Vom Regierungsrat genehmigt am 16. 9. 1980.
 [^2]: SG 695.110.
