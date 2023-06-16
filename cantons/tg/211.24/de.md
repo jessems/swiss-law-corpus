@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "211.24"
 title: "Verordnung des Obergerichts zum Kindes- und Erwachsenenschutz"
 lang: "de"
-version: "2023-04-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/211.24/versions/2647/show_as_json"
+version: "2023-06-17"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/211.24/versions/2666/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18547"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung des Obergerichts zum Kindes- und Erwachsenenschutz
 
 (Kindes- und Erwachsenenschutzverordnung, KESV)
 
-vom 22.10.2012 (Stand 01.04.2023)
+vom 22.10.2012 (Stand 17.06.2023)
 
 # 1. Organisation der Kindes- und Erwachsenenschutzbehörden
 
@@ -388,15 +388,15 @@ vom 22.10.2012 (Stand 01.04.2023)
 - 26. Mitteilung an Schuldnerinnen und Schuldner (Art. 452 Abs. 2 ZGB)
 - 27. Antrag auf Verschollenerklärung (Art. 550 ZGB)
 - 28. Anordnung der Vertretungsbeistandschaft für das ungeborene Kind zur Wahrung erbrechtlicher Ansprüche (Art. 544 Abs. 1<sup>bis</sup> ZGB)
-- 29. Ausstellung einer Bescheinigung über die Berechtigung zum Handeln und die übertragenen Befugnisse (Art. 40 Abs. 3 des Haager Übereinkommens über die Zuständigkeit, das anzuwendende Recht, die Anerkennung, Vollstreckung und Zusammenarbeit auf dem Gebiet der elterlichen Verantwortung und der Massnahmen zum Schutz von Kindern [Haager Kindesschutzübereinkommen, HKsÜ][^9] sowie Art. 38 Abs. 3 des Haager Übereinkommens über den internationalen Schutz von Erwachsenen [Haager Erwachsenenschutzübereinkommen, HEsÜ][^10])
-- 30. \* Regelung über die Anrechnung der Erziehungsgutschriften (Art. 52f<sup>bis</sup> der Verordnung über die Alters- und Hinterlassenenversicherung[^11])
+- 29. \* …
+- 30. \* Regelung über die Anrechnung der Erziehungsgutschriften (Art. 52f<sup>bis</sup> der Verordnung über die Alters- und Hinterlassenenversicherung[^9])
 - 31. \* Antrag zur Anordnung einer Kindesvertretung im Scheidungs- oder Trennungsprozess (Art. 299 Abs. 2 lit. b ZPO)
 
 ###### § 40 Angeordnete Vertretung
 
 <sup>1</sup> Die Verfahrensleitung der Kindes- und Erwachsenenschutzbehörde prüft von Amtes wegen, ob die betroffene Person oder das betroffene Kind im Verfahren vor der Behörde eine Vertreterin oder einen Vertreter benötigt.
 
-<sup>2</sup> Wird von Amtes wegen eine Vertretung eingesetzt, richtet sich deren Entschädigung bei Anwältinnen oder Anwälten nach § 13 Abs. 2 der Verordnung über den Anwaltstarif in Zivil- und Strafsachen[^12], bei anderen Personen nach dem Stundenansatz für Beiständinnen und Beistände. Die vorgesehene Entschädigung ist im Ernennungsentscheid zu regeln.
+<sup>2</sup> Wird von Amtes wegen eine Vertretung eingesetzt, richtet sich deren Entschädigung bei Anwältinnen oder Anwälten nach § 13 Abs. 2 der Verordnung über den Anwaltstarif in Zivil- und Strafsachen[^10], bei anderen Personen nach dem Stundenansatz für Beiständinnen und Beistände. Die vorgesehene Entschädigung ist im Ernennungsentscheid zu regeln.
 
 ###### § 41 Mitwirkungspflicht
 
@@ -602,14 +602,14 @@ vom 22.10.2012 (Stand 01.04.2023)
 
 <sup>2</sup> Mitteilungen an Amtsstellen und an Drittpersonen können auf dem Korrespondenzweg oder mit Formular erfolgen, insbesondere in den Fällen von Art. 413 Abs. 3 und Art. 452 Abs. 2 ZGB sowie an: \*
 
-- 1. das Betreibungsamt gemäss Art. 68c und Art. 68d des Bundesgesetzes über Schuldbetreibung und Konkurs (SchKG)[^13]
+- 1. das Betreibungsamt gemäss Art. 68c und Art. 68d des Bundesgesetzes über Schuldbetreibung und Konkurs (SchKG)[^11]
 - 2. das Grundbuchamt gemäss Art. 395 Abs. 4 ZGB
 - 3. die Banken und andere Institute gemäss Art. 395 Abs. 3 ZGB
-- 4. \* das Zivilstandsamt gemäss Art. 449c ZGB und Art. 42 Abs. 1 lit. c der Zivilstandsverordnung[^14]
-- 5. das kantonale Migrationsamt gemäss Art. 82 Abs. 2 der Verordnung über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE)[^15]
-- 6. die Kantonale Ausweisstelle gemäss Art. 13 Abs. 1 lit. c des Bundesgesetzes über die Ausweise für Schweizer Staatsangehörige (AwG)[^16]
-- 7. den zuständigen konsularischen Posten gemäss Art. 37 lit. b des Wiener Übereinkommens über die konsularischen Beziehungen[^17]
-- 8. die Zentrale Ausgleichskasse gemäss Art. 18c der Verordnung über die Familienzulagen (FamZV)[^18]
+- 4. \* das Zivilstandsamt gemäss Art. 449c ZGB und Art. 42 Abs. 1 lit. c der Zivilstandsverordnung[^12]
+- 5. das kantonale Migrationsamt gemäss Art. 82 Abs. 2 der Verordnung über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE)[^13]
+- 6. die Kantonale Ausweisstelle gemäss Art. 13 Abs. 1 lit. c des Bundesgesetzes über die Ausweise für Schweizer Staatsangehörige (AwG)[^14]
+- 7. den zuständigen konsularischen Posten gemäss Art. 37 lit. b des Wiener Übereinkommens über die konsularischen Beziehungen[^15]
+- 8. die Zentrale Ausgleichskasse gemäss Art. 18c der Verordnung über die Familienzulagen (FamZV)[^16]
 - 9. \* die Sozialen Dienste der Politischen Gemeinde, in welcher die betroffene Person ihren Wohnsitz oder Aufenthalt hat, soweit es um die Anordnung und Aufhebung von Massnahmen oder um den Verzicht auf Massnahmen geht
 - 10. \* die zuständige Schulbehörde, wenn durch den Entscheid schulpflichtige Kinder betroffen sind und diese Behörde vom Entscheid Kenntnis haben muss
 - 11.–12. \* …
@@ -763,11 +763,11 @@ vom 22.10.2012 (Stand 01.04.2023)
 
 ###### § 77a \* Verfahren
 
-<sup>1</sup> Ansprüche aus Art. 454 Abs. 1 bis Abs. 3 ZGB sind im Klageverfahren nach § 64 ff. des Gesetzes über die Verwaltungsrechtspflege (VRG)[^19] beim Verwaltungsgericht geltend zu machen. Es ist durch die Kindes- und Erwachsenenschutzbehörde kein Entscheid zu erlassen und das Beschwerdeverfahren steht nicht zur Verfügung.
+<sup>1</sup> Ansprüche aus Art. 454 Abs. 1 bis Abs. 3 ZGB sind im Klageverfahren nach § 64 ff. des Gesetzes über die Verwaltungsrechtspflege (VRG)[^17] beim Verwaltungsgericht geltend zu machen. Es ist durch die Kindes- und Erwachsenenschutzbehörde kein Entscheid zu erlassen und das Beschwerdeverfahren steht nicht zur Verfügung.
 
 ###### § 77b \* Regress
 
-<sup>1</sup> Ob Regress auf die fehlbare Beistandsperson nach Art. 454 Abs. 4 ZGB und § 9 des Verantwortlichkeitsgesetzes[^20] genommen wird, entscheidet der Kanton.
+<sup>1</sup> Ob Regress auf die fehlbare Beistandsperson nach Art. 454 Abs. 4 ZGB und § 9 des Verantwortlichkeitsgesetzes[^18] genommen wird, entscheidet der Kanton.
 
 # 3. Beistandschaften
 
@@ -817,7 +817,7 @@ vom 22.10.2012 (Stand 01.04.2023)
 
 <sup>3</sup> Hat die Beiständin oder der Beistand das Inventar aufgenommen, gelten bei Mängeln des Inventars oder bei Verzug bei dessen Erstellung die Bestimmungen von § 86 sinngemäss.
 
-<sup>4</sup> Ordnet das zuständige Mitglied der Kindes- und Erwachsenenschutzbehörde ein öffentliches Inventar an, gelten die Vorschriften über das öffentliche Inventar im Erbrecht sinngemäss, insbesondere die Verordnung des Obergerichts über die Errichtung des öffentlichen Inventars (Inventarverordnung)[^21]. Das zuständige Mitglied der Kindes- und Erwachsenenschutzbehörde entscheidet anstelle der Einzelrichterin oder des Einzelrichters des Bezirksgerichts.
+<sup>4</sup> Ordnet das zuständige Mitglied der Kindes- und Erwachsenenschutzbehörde ein öffentliches Inventar an, gelten die Vorschriften über das öffentliche Inventar im Erbrecht sinngemäss, insbesondere die Verordnung des Obergerichts über die Errichtung des öffentlichen Inventars (Inventarverordnung)[^19]. Das zuständige Mitglied der Kindes- und Erwachsenenschutzbehörde entscheidet anstelle der Einzelrichterin oder des Einzelrichters des Bezirksgerichts.
 
 ###### § 83a \* Budget
 
@@ -881,7 +881,7 @@ vom 22.10.2012 (Stand 01.04.2023)
 
 <sup>4</sup> Erfordert die Beistandschaft den Einsatz einer privaten Fachperson, kann diese nach den üblichen Ansätzen oder Berufstarifen entschädigt werden.
 
-<sup>5</sup> Spesen und Auslagen, wie insbesondere Fahrspesen für Besuche bei der betroffenen Person im Rahmen der persönlichen Fürsorge, sind zusätzlich zu ersetzen; die entsprechenden Kosten sind soweit möglich zu belegen. Massgebend für die Spesenansätze sind die Bestimmungen der Verordnung des Regierungsrates über die Rechtsstellung des Staatspersonals (RSV)[^22]. Bei geringem Spesenaufwand können pauschale Spesen von Fr. 100 bis Fr. 400 pro Jahr zugesprochen werden.
+<sup>5</sup> Spesen und Auslagen, wie insbesondere Fahrspesen für Besuche bei der betroffenen Person im Rahmen der persönlichen Fürsorge, sind zusätzlich zu ersetzen; die entsprechenden Kosten sind soweit möglich zu belegen. Massgebend für die Spesenansätze sind die Bestimmungen der Verordnung des Regierungsrates über die Rechtsstellung des Staatspersonals (RSV)[^20]. Bei geringem Spesenaufwand können pauschale Spesen von Fr. 100 bis Fr. 400 pro Jahr zugesprochen werden.
 
 <sup>6</sup> Wird die Tätigkeit als Beiständin oder Beistand in Erfüllung einer sittlichen Pflicht geleistet, kann die Entschädigung auf Spesen und Auslagen beschränkt werden.
 
@@ -961,7 +961,7 @@ vom 22.10.2012 (Stand 01.04.2023)
 
 <sup>2</sup> Die betroffene Person kann für die Dauer der ambulanten Massnahmen oder der Nachbetreuung in sinngemässer Anwendung von Art. 432 ZGB eine Person ihres Vertrauens beiziehen. Der beigezogenen Person steht für ihre Tätigkeit keine Entschädigung zu.
 
-<sup>3</sup> Werden Massnahmen nicht befolgt, kann die Behörde gestützt auf Art. 128 ZPO Ordnungsbussen verhängen, nach Art. 292 des Strafgesetzbuchs (StGB)[^23] vorgehen oder nach vorgängiger Androhung die zwangsweise Vollstreckung anordnen.
+<sup>3</sup> Werden Massnahmen nicht befolgt, kann die Behörde gestützt auf Art. 128 ZPO Ordnungsbussen verhängen, nach Art. 292 des Strafgesetzbuchs (StGB)[^21] vorgehen oder nach vorgängiger Androhung die zwangsweise Vollstreckung anordnen.
 
 <sup>4</sup> Die Anordnung von ambulanten Massnahmen oder von Massnahmen zur Nachbetreuung ist in der Regel auf die Dauer von zwei Jahren zu beschränken; sie kann jeweils für höchstens zwei Jahre verlängert werden.
 
@@ -989,7 +989,7 @@ vom 22.10.2012 (Stand 01.04.2023)
 
 ###### § 102a \* Zuständigkeit
 
-<sup>1</sup> Für die Aufgaben gemäss Art. 6 bis Art. 8 des Bundesgesetzes über Voraussetzungen und Verfahren bei Sterilisationen (Sterilisationsgesetz)[^24] ist die Kindes- und Erwachsenenschutzbehörde am Wohnsitz der betroffenen Person zuständig. Art. 442 Abs. 1 ZGB findet sinngemässe Anwendung.
+<sup>1</sup> Für die Aufgaben gemäss Art. 6 bis Art. 8 des Bundesgesetzes über Voraussetzungen und Verfahren bei Sterilisationen (Sterilisationsgesetz)[^22] ist die Kindes- und Erwachsenenschutzbehörde am Wohnsitz der betroffenen Person zuständig. Art. 442 Abs. 1 ZGB findet sinngemässe Anwendung.
 
 ###### § 102b \* Meldungen
 
@@ -1082,6 +1082,7 @@ vom 22.10.2012 (Stand 01.04.2023)
 | § 39a Abs. 1, 14a. | 21.03.2023 | 01.04.2023 | eingefügt | 14/2023 |
 | § 39a Abs. 1, 18. | 21.03.2023 | 01.04.2023 | geändert | 14/2023 |
 | § 39a Abs. 1, 18a. | 21.03.2023 | 01.04.2023 | eingefügt | 14/2023 |
+| § 39a Abs. 1, 29. | 12.06.2023 | 17.06.2023 | aufgehoben | 24/2023 |
 | § 39a Abs. 1, 30. | 21.03.2023 | 01.04.2023 | geändert | 14/2023 |
 | § 39a Abs. 1, 31. | 21.03.2023 | 01.04.2023 | eingefügt | 14/2023 |
 | § 45 Abs. 1 | 21.03.2023 | 01.04.2023 | geändert | 14/2023 |
@@ -1179,19 +1180,17 @@ vom 22.10.2012 (Stand 01.04.2023)
 [^6]: RB 271.1
 [^7]: RB 271.11
 [^8]: RB 271.31
-[^9]: SR 0.211.231.011
-[^10]: SR 0.211.232.1
-[^11]: SR 831.101
-[^12]: RB 176.31
-[^13]: SR 281.1
-[^14]: SR 211.112.2
-[^15]: SR 142.201
-[^16]: SRB143.1
-[^17]: SR 0.191.02
-[^18]: SR 836.21
-[^19]: RB 170.1
-[^20]: RB 170.3
-[^21]: RB 211.34
-[^22]: RB 177.112
-[^23]: SR 311.0
-[^24]: SR 211.111.1
+[^9]: SR 831.101
+[^10]: RB 176.31
+[^11]: SR 281.1
+[^12]: SR 211.112.2
+[^13]: SR 142.201
+[^14]: SR 143.1
+[^15]: SR 0.191.02
+[^16]: SR 836.21
+[^17]: RB 170.1
+[^18]: RB 170.3
+[^19]: RB 211.34
+[^20]: RB 177.112
+[^21]: SR 311.0
+[^22]: SR 211.111.1
