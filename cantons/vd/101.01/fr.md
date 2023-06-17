@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "101.01"
 title: "CONSTITUTION du Canton de Vaud"
 lang: "fr"
-version: "2022-09-25"
-source: "https://www.lexfind.ch/tolv/230334/fr"
+version: "2023-06-18"
+source: "https://www.lexfind.ch/tolv/230660/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18476"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 25.09.2022 (Actuelle)
-Document généré le : 24.05.2023
+Entrée en vigueur dès le 18.06.2023 (Actuelle)
+Document généré le : 19.06.2023
 
 CONSTITUTION
 du Canton de Vaud [A]
@@ -95,7 +95,7 @@ intérêts des communautés locales et régionales; il encourage les collaborati
 
 Art. 6
 
-Buts et principes
+Buts et principes 14
 
 1 L'Etat a pour buts :
 
@@ -114,6 +114,11 @@ la préservation des bases physiques de la vie et la conservation durable des re
 d.
 
 la sauvegarde des intérêts des générations futures.
+
+e.
+
+la protection du climat et de la biodiversité ainsi que la lutte contre le réchauffement climatique et
+les dérèglements qu'il génère.
 
 2 Dans ses activités, il :
 
@@ -136,6 +141,10 @@ reconnaît les familles comme éléments de base de la société;
 e.
 
 veille à une représentation équilibrée des femmes et des hommes au sein des autorités.
+
+f.
+
+tient compte de l'urgence environnementale.
 
 Art. 7
 
@@ -162,6 +171,12 @@ responsabilité pour garantir aux générations futures qu'elles auront aussi la
 
 services financés par ceux-ci.
 
+14
+
+Modifié par le décret du 15.11.2022 entré en vigueur le 29.11.2022
+
+3
+
 Titre II
 Art. 9
 
@@ -169,8 +184,6 @@ Droits fondamentaux
 Dignité humaine
 
 1 La dignité humaine est respectée et protégée.
-
-3
 
 Art. 10
 
@@ -226,6 +239,8 @@ Vie en commun
 2 La liberté de choisir une autre forme de vie en commun est reconnue.
 3 Le droit de fonder une famille est garanti.
 
+4
+
 Art. 15
 
 Protection de la sphère privée et des données personnelles
@@ -240,8 +255,6 @@ droit comprend :
 a.
 
 la consultation de ces données;
-
-4
 
 b.
 
@@ -304,6 +317,8 @@ Liberté des médias
 
 1 La liberté des médias et le secret de rédaction sont garantis.
 
+5
+
 Art. 21
 
 Liberté de réunion et de manifestation
@@ -319,8 +334,6 @@ domaine public.
 3 L'Etat et les communes peuvent les interdire ou les soumettre à des restrictions si l'ordre public est
 
 menacé.
-
-5
 
 Art. 22
 
@@ -373,6 +386,8 @@ Garanties générales de procédure
 
 équitablement et jugée dans un délai raisonnable.
 
+6
+
 2 Les parties ont, dans toute procédure, le droit d'être entendues, de consulter le dossier de leur cause
 
 et de recevoir une décision motivée avec indication des voies de recours.
@@ -388,8 +403,6 @@ Garanties de procédure judiciaire
 1 Toute personne dont la cause doit être jugée dans une procédure judiciaire a droit à ce que cette
 
 cause soit portée devant un tribunal établi par la loi, indépendant et impartial.
-
-6
 
 Art. 29
 
@@ -446,6 +459,8 @@ Liberté politique
 
 1 Toute personne est libre d'exercer ses droits politiques sans encourir de préjudice.
 
+7
+
 Art. 33
 
 Minimum vital et logement d'urgence
@@ -463,8 +478,6 @@ Soins essentiels et droit de mourir dans la dignité
 souffrance.
 
 2 Toute personne a le droit de mourir dans la dignité.
-
-7
 
 Art. 35
 
@@ -519,6 +532,9 @@ Art. 39
 Service public et délégation de tâches
 
 1 L'Etat et les communes assurent un service public.
+
+8
+
 2 En tenant compte de l'initiative et de la responsabilité individuelles, ils assument les tâches que la
 
 Constitution et la loi leur confient.
@@ -532,8 +548,6 @@ Principe de diligence
 1 L'Etat et les communes agissent avec diligence et conformément aux principes d'égalité,
 
 d'accessibilité, de qualité, d'adaptation et de continuité.
-
-8
 
 Art. 41
 
@@ -590,6 +604,8 @@ civique.
 
 manuelles, corporelles et artistiques.
 
+9
+
 4 L'école assure, en collaboration avec les parents, l'instruction des enfants. Elle seconde les parents
 
 dans leur tâche éducative.
@@ -605,9 +621,6 @@ Art. 48
 Enseignement supérieur et recherche
 
 1 L'Etat assure un enseignement universitaire et un enseignement de niveau tertiaire.
-
-9
-
 2 Il encourage la recherche scientifique.
 3 Il encourage la collaboration des milieux économiques et des personnes privées avec les Hautes
 
@@ -654,6 +667,8 @@ Patrimoine et environnement
 4 Ils protègent la diversité de la faune, de la flore et des milieux naturels.
 5 La loi définit les zones et régions protégées.
 
+10
+
 Art. 52a
 
 1
@@ -668,11 +683,21 @@ l'aire viticole et du caractère traditionnel des villages et hameaux.
 
 [C] Loi du 12.02.1979 sur le plan de protection de Lavaux (BLV 701.43)
 
-1
+Art. 52b
 
-Modifié par le décret du 27.11.2005 entré en vigueur le 27.11.2005
+Protection du climat 14
 
-10
+1 Dans l'exercice de leurs tâches, l'Etat et les communes veillent à la protection du climat et luttent
+
+contre le réchauffement climatique et les dérèglements qu'il génère.
+
+2 Afin d'accomplir cet objectif, l'Etat et les communes réduisent significativement les impacts
+
+climatiques négatifs de chacune de leurs politiques.
+
+3 Les caisses de pension de l'Etat et des communes relevant du droit public concourent également à la
+
+réalisation de cet objectif.
 
 Art. 53
 
@@ -711,6 +736,14 @@ naturelles, notamment de l'énergie.
 
 économiquement optimal et respectueux de l'environnement.
 
+1
+14
+
+Modifié par le décret du 27.11.2005 entré en vigueur le 27.11.2005
+Modifié par le décret du 15.11.2022 entré en vigueur le 29.11.2022
+
+11
+
 3 Ils favorisent l'utilisation et le développement des énergies renouvelables.
 4 Ils collaborent aux efforts tendant à se passer de l'énergie nucléaire.
 
@@ -735,8 +768,6 @@ Politique économique
 l'emploi, la diversité des activités et l'équilibre entre les régions.
 
 2 Il encourage l'innovation technologique, ainsi que la création et la reconversion d'entreprises.
-
-11
 
 Art. 59
 
@@ -785,6 +816,7 @@ de leurs familles.
 
 professionnelle, leur participation à la vie de la communauté ainsi que leur épanouissement dans le
 cadre familial.
+12
 
 Art. 62
 
@@ -816,12 +848,6 @@ Ecole à journée continue 6
 
 parascolaire surveillé, facultatif pour les familles, sous formed'école à journée continue dans les locaux
 scolaires ou à proximité, pendant toute la durée de la scolarité obligatoire.
-6
-
-Modifié par le décret du 19.05.2009 entré en vigueur le 16.06.2009
-
-12
-
 2 L'accueil peut être confié à des organismes privés.
 3 Les conditions de l'accueil parascolaire sont fixées par les communes.
 4 Les parents participent au financement de l'accueil parascolaire.
@@ -850,6 +876,14 @@ c. favorisent le maintien des patients à domicile ;
 cbis. veillent à ce que les personnes qui, en raison de leur âge, de leur handicap ou de l'atteinte à
 leur santé ne peuvent rester à domicile, aient accès à des lieux d'hébergement adaptés à leurs
 besoins ;
+6
+5
+
+Modifié par le décret du 19.05.2009 entré en vigueur le 16.06.2009
+Modifié par le décret du 24.02.2009 entré en vigueur le 06.03.2009
+
+13
+
 d. soutiennent les institutions publiques et privées actives dans la prévention et les soins.
 3 L'Etat et les communes portent une attention particulière à toute personne vulnérable, dépendante,
 
@@ -865,9 +899,6 @@ fermés.
 
 2 Sont notamment concernés :
 
-5
-4
-
 a.
 
 tous les bâtiments ou locaux publics dépendant de l'Etat et des communes ainsi que de toutes
@@ -878,11 +909,6 @@ b.
 tous les bâtiments ou locaux ouverts au public, notamment ceux affectés à des activités médicales,
 hospitalières, para-hospitalières, culturelles, récréatives, sportives ainsi qu'à des activités de
 formation, de loisirs, de rencontres, d'exposition ;
-
-Modifié par le décret du 24.02.2009 entré en vigueur le 06.03.2009
-Modifié par le décret du 09.09.2008 entré en vigueur le 19.09.2008
-
-13
 
 c.
 
@@ -925,6 +951,12 @@ personnalisée au logement.
 
 3 Ils encouragent l'accès à la propriété de son propre logement.
 
+4
+
+Modifié par le décret du 09.09.2008 entré en vigueur le 19.09.2008
+
+14
+
 Chapitre VIII
 Art. 68
 
@@ -946,8 +978,6 @@ Naturalisation
 3 La loi[E] règle la durée de résidence exigée et la procédure; elle prévoit une instance de recours.
 
 [E] Loi du 19.12.2017 sur le droit de cité vaudois (BLV 141.11)
-
-14
 
 Chapitre IX
 
@@ -980,6 +1010,8 @@ Prospective
 Art. 72
 1 Dans le but de préparer l'avenir, l'Etat s'appuie sur un organe de prospective.
 
+15
+
 Chapitre XII
 
 Responsabilité de l'Etat et des communes
@@ -992,8 +1024,6 @@ dans l'exercice de leurs fonctions.
 2 La loi fixe les conditions auxquelles ils répondent des dommages que leurs agents causent de
 
 manière licite.
-
-15
 
 Titre IV
 
@@ -1043,6 +1073,12 @@ Elections
 Art. 77
 1 Le corps électoral cantonal élit :
 
+10
+
+Modifié par le décret du 29.05.2012 entré en vigueur le 26.06.2012
+
+16
+
 a.
 
 les membres du Grand Conseil;
@@ -1058,12 +1094,6 @@ les membres vaudois du Conseil des Etats.
 2 Les membres vaudois du Conseil des Etats sont élus en même temps et pour la même durée que les
 
 conseillers nationaux. Le mode de scrutin est le même que celui de l'élection du Conseil d'Etat.
-
-10
-
-Modifié par le décret du 29.05.2012 entré en vigueur le 26.06.2012
-
-16
 
 Chapitre III
 
@@ -1128,6 +1158,12 @@ violent l'unité de rang, de forme ou de matière.
 
 2 La décision du Conseil d'Etat est susceptible de recours à la Cour constitutionnelle.
 
+11
+
+Modifié par le décret du 05.02.2013 entré en vigueur le 19.02.2013
+
+17
+
 Art. 81
 
 Procédure
@@ -1139,12 +1175,6 @@ populaire lorsqu'un contre-projet est opposé à l'initiative.
 2 Les articles 173 et 174 sur la révision de la Constitution sont réservés.
 
 [F] Loi du 05.10.2021 sur l'exercice des droits politiques (BLV 160.01)
-
-11
-
-Modifié par le décret du 05.02.2013 entré en vigueur le 19.02.2013
-
-17
 
 Art. 82
 
@@ -1216,6 +1246,12 @@ d.
 
 la grâce;
 
+11
+
+Modifié par le décret du 05.02.2013 entré en vigueur le 19.02.2013
+
+18
+
 e.
 
 les naturalisations;
@@ -1229,12 +1265,6 @@ les droits d'initiative et de référendum exercés par le Grand Conseil en vert
 la publication de l'acte. La loi[F] prolonge ce délai pour tenir compte de la difficulté de récolte de
 signatures à certaines périodes de l'année.
 [F] Loi du 05.10.2021 sur l'exercice des droits politiques (BLV 160.01)
-
-11
-
-Modifié par le décret du 05.02.2013 entré en vigueur le 19.02.2013
-
-18
 
 Chapitre IV
 Art. 85
@@ -1293,6 +1323,8 @@ a.
 
 le pouvoir législatif;
 
+19
+
 b.
 
 le pouvoir exécutif;
@@ -1300,8 +1332,6 @@ le pouvoir exécutif;
 c.
 
 le pouvoir judiciaire.
-
-19
 
 Art. 90
 
@@ -2415,11 +2445,16 @@ Base légale
 
 Art. 162
 
-Participations
+Participations 14
 
 1 Pour atteindre leurs buts, l'Etat et les communes peuvent participer à des personnes morales ou en
 
 créer. La loi fixe les modalités de contrôle de ces personnes morales.
+
+1bis L'État et les communes veillent à ce que ces personnes morales mènent leurs activités de manière
+
+à contribuer au moins au respect des engagements de la Suisse en matière de lutte contre le
+réchauffement climatique et les dérèglements qu'il engendre.
 
 2 Les établissements d'assurance créés par l'Etat sont gérés de manière autonome; leurs capitaux
 
@@ -2463,6 +2498,10 @@ dépassement.
 
 électoral. Pour chacune de ces mesures, le vote oppose la modification législative proposée à une
 augmentation du coefficient de l'impôt cantonal direct d'effet équivalent.
+
+14
+
+Modifié par le décret du 15.11.2022 entré en vigueur le 29.11.2022
 
 35
 
@@ -2754,6 +2793,34 @@ Disposition transitoire de la révision partielle du 25 septembre 2022 13
 
 31 décembre 2024.
 
+Art. 179b
+
+Disposition transitoire de l'article 52b 14
+
+1 Dans l'exercice de leurs tâches, l'Etat et les communes doivent atteindre la neutralité carbone d'ici à
+
+2050 au plus tard. A cette fin, ils élaborent des plans d'action avec des objectifs intermédiaires pour
+2030 et 2040.
+
+2 Pour contribuer à atteindre la neutralité carbone d'ici à 2050 au plus tard, les caisses de pension de
+
+l'Etat et des communes relevant du droit public adoptent tous les cinq ans des stratégies en matière
+d'investissements responsables et respectueux du climat.
+
+Art. 179c
+
+Disposition transitoire de l'article 162, alinéa 1bis 14
+
+1 L'Etat et les communes veillent à ce que les personnes morales au sens de l'article 162 alinéa 1,
+
+élaborent des plans d'action de réduction massive des flux financiers et placements qui contreviennent
+aux objectifs climatiques internationaux de la Suisse (désinvestissement des énergies fossiles), avec
+des objectifs intermédiaires pour 2030 et 2040.
+2 L'Etat et les communes veillent à ce que les montants dégagés par ce désinvestissement soient
+
+réinvestis dans des activités suivant les principes de l'article 52b tout en étant également socialement
+responsables.
+
 Art. 180
 
 Initiatives et référendums
@@ -2768,7 +2835,9 @@ annoncée avant l'entrée en vigueur de la présente Constitution sera transform
 en projet de révision de cette dernière.
 
 13
+14
 
 Modifié par le décret du 24.05.2022 entré en vigueur le 14.06.2022
+Modifié par le décret du 15.11.2022 entré en vigueur le 29.11.2022
 
 40
