@@ -4,8 +4,8 @@ sr: "131.235"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/2_264_259_261_fga"
 title: "Constitution de la République et canton du Jura, du 20 mars 1977"
 lang: "fr"
-version: "2017-06-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/2_264_259_261_fga/20170612/fr/xml/fedlex-data-admin-ch-eli-cc-1977-2_264_259_261_fga-20170612-fr-xml-6.xml"
+version: "2023-06-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/2_264_259_261_fga/20230618/fr/xml/fedlex-data-admin-ch-eli-cc-1977-2_264_259_261_fga-20230618-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Constitution <br>de la République et Canton du Jura
 
-du 20 mars 1977 (Etat le 12 juin 2017)[^1]
+du 20 mars 1977 (État le 18 juin 2023)[^1]
 
 Le peuple jurassien
 
@@ -462,7 +462,7 @@ La loi prévoit que des compétences dérogeant à la Constitution peuvent, en c
 
 <sup>4</sup> Le mandat de parlementaire fédéral est incompatible avec les fonctions suivantes: député au parlement cantonal, juge permanent, procureur et membre du Gouvernement.[^10]
 
-<sup>5</sup> ...[^11]
+<sup>5</sup> …[^11]
 
 <sup>6</sup> La loi règle les cas d’incompatibilité s’agissant des juges non permanents et des fonctionnaires.
 
@@ -492,6 +492,12 @@ La charge de membre du Gouvernement ou de juge permanent est incompatible avec t
 
 <sup>4</sup> Les membres des autres autorités de l’État et des districts sont librement rééligibles.
 
+###### Art. 66a[^14] Destitution
+
+<sup>1</sup> La loi peut prévoir la destitution des membres du Gouvernement, des autorités judiciaires et des conseils communaux en cas de faute grave ou d’incapacité durable à exercer la fonction. Elle en règle la procédure et les conditions.
+
+<sup>2</sup> La loi peut prévoir la dissolution du Gouvernement en cas de démission d’une majorité des membres de celui-ci à la suite d’une procédure de destitution visant l’un d’eux. Elle en règle la procédure et les conditions.
+
 ###### Art. 67 Publicité des débats
 
 Les débats du Parlement et des conseils généraux sont publics.
@@ -506,7 +512,7 @@ Les débats du Parlement et des conseils généraux sont publics.
 
 <sup>1</sup> Le Parlement et le Gouvernement ont leur siège à Delémont.
 
-<sup>2</sup> Le Tribunal cantonal et le Tribunal de première instance ont leur siège à Porrentruy.[^14]
+<sup>2</sup> Le Tribunal cantonal et le Tribunal de première instance ont leur siège à Porrentruy.[^15]
 
 <sup>3</sup> L’administration cantonale est décentralisée.
 
@@ -516,7 +522,7 @@ Les débats du Parlement et des conseils généraux sont publics.
 
 <sup>1</sup> Sont électeurs en matière cantonale tout homme et toute femme possédant la <br>citoyenneté suisse, âgés de dix-huit ans au moins et domiciliés dans le canton.
 
-<sup>2</sup> ...[^15]
+<sup>2</sup> …[^16]
 
 <sup>3</sup> Sont électeurs en matière communale tout homme et toute femme possédant la <br>citoyenneté suisse, âgés de dix-huit ans au moins et domiciliés dans la commune.
 
@@ -548,7 +554,7 @@ Les électeurs du canton élisent:
 - b. les membres du Gouvernement;
 - c. les députés au Conseil des États.
 
-<sup>2</sup> ...[^16]
+<sup>2</sup> …[^17]
 
 <sup>3</sup>
 
@@ -562,27 +568,27 @@ Les électeurs de la commune élisent:
 
 <sup>5</sup> Les députés au Conseil des États, les députés au Parlement et les membres des conseils généraux sont élus au scrutin proportionnel.
 
-<sup>6</sup> Les membres du Gouvernement et les maires sont élus au scrutin majoritaire.[^17]
+<sup>6</sup> Les membres du Gouvernement et les maires sont élus au scrutin majoritaire.[^18]
 
 ###### Art. 75 Initiative populaire cantonale: conditions
 
-<sup>1</sup> Deux mille électeurs ou cinq communes peuvent demander, par une initiative populaire conçue en termes généraux ou rédigée de toutes pièces, l’adoption, la modification ou l’abrogation de dispositions constitutionnelles ou de lois.[^18]
+<sup>1</sup> Deux mille électeurs ou cinq communes peuvent demander, par une initiative populaire conçue en termes généraux ou rédigée de toutes pièces, l’adoption, la modification ou l’abrogation de dispositions constitutionnelles ou de lois.[^19]
 
 <sup>2</sup> Cinq mille électeurs peuvent demander en termes généraux que le Parlement exerce le droit d’initiative de l’État en matière fédérale.
 
-<sup>3</sup> L’initiative doit être conforme au droit supérieur, ne concerner qu’un seul domaine et n’être pas impossible, faute de quoi le Parlement l’écarte pour cause de nullité.[^19]
+<sup>3</sup> L’initiative doit être conforme au droit supérieur, ne concerner qu’un seul domaine et n’être pas impossible, faute de quoi le Parlement l’écarte pour cause de nullité.[^20]
 
 <sup>4</sup> L’initiative peut être retirée aux conditions fixées par la loi.
 
 ###### Art. 76 Initiative populaire cantonale: procédure
 
-<sup>1</sup> Le Parlement décide si les dispositions qu’il adopte ou modifie à la suite d’une initiative conçue en termes généraux figurent dans la Constitution ou dans la loi.[^20]
+<sup>1</sup> Le Parlement décide si les dispositions qu’il adopte ou modifie à la suite d’une initiative conçue en termes généraux figurent dans la Constitution ou dans la loi.[^21]
 
 <sup>2</sup> Si le Parlement décide de ne pas donner suite à une initiative valable ou n’y satisfait pas dans un délai de deux ans, elle est présentée au vote populaire.
 
 <sup>3</sup> Le Parlement peut opposer un contre-projet à toute initiative.
 
-<sup>4</sup> Si le peuple accepte une initiative conçue en termes généraux, le Parlement doit y satisfaire dans un délai de deux ans.[^21]
+<sup>4</sup> Si le peuple accepte une initiative conçue en termes généraux, le Parlement doit y satisfaire dans un délai de deux ans.[^22]
 
 <sup>5</sup> Si le peuple accepte à la fois l’initiative et le contre-projet, est adopté le projet qui a obtenu le plus grand nombre de voix.
 
@@ -596,11 +602,11 @@ Sont soumis au vote populaire:
 - d. Toute dépense non déterminée par une loi, s’il s’agit d’une dépense unique supérieure à cinq centièmes du montant des recettes portées au dernier budget ou d’une dépense périodique supérieure à cinq millièmes du même montant;
 - e. les lois et arrêtés qui entraînent des dépenses soumises au référendum obligatoire;
 - f. les traités, concordats et autres conventions de droit public qui dérogent à la Constitution, la complètent ou entraînent des dépenses soumises au référendum obligatoire;
-- g.[^22] le budget de l’État conformément à l’art. 123*a*, al. 4 et 6.
+- g.[^23] le budget de l’État conformément à l’art. 123*a*, al. 4 et 6.
 
 ###### Art. 78 Référendum facultatif
 
-Sont soumis au vote populaire si deux mille électeurs ou cinq communes le demandent:[^23]
+Sont soumis au vote populaire si deux mille électeurs ou cinq communes le demandent:[^24]
 
 - a. les lois;
 - b. toute dépense non déterminée par une loi, s’il s’agit d’une dépense unique supérieure à cinq millièmes du montant des recettes portées au dernier budget ou d’une dépense périodique supérieure à cinq dix-millièmes du même montant;
@@ -800,19 +806,19 @@ La loi peut confier certaines tâches de l’État à des établissements ou ins
 
 Les tribunaux sont indépendants.
 
-###### Art. 102[^24] Tribunaux de première instance
+###### Art. 102[^25] Tribunaux de première instance
 
-<sup>1</sup> La justice de première instance est rendue sur l’ensemble du territoire cantonal par le Tribunal de première instance.[^25]
+<sup>1</sup> La justice de première instance est rendue sur l’ensemble du territoire cantonal par le Tribunal de première instance.[^26]
 
 <sup>2</sup> Le Tribunal cantonal statue en première instance dans les cas prévus par la loi.
 
-###### Art. 103[^26] Tribunal cantonal
+###### Art. 103[^27] Tribunal cantonal
 
 La justice de deuxième instance est rendue par le Tribunal cantonal.
 
 ###### Art. 104 Cour constitutionnelle
 
-<sup>1</sup> La Cour constitutionnelle du Tribunal cantonal contrôle, sur requête et avant mise en vigueur, la constitutionnalité des lois.[^27]
+<sup>1</sup> La Cour constitutionnelle du Tribunal cantonal contrôle, sur requête et avant mise en vigueur, la constitutionnalité des lois.[^28]
 
 <sup>2</sup>
 
@@ -828,11 +834,11 @@ Elle juge dans les limites de la loi:
 
 En matière pénale, la protection des mineurs relève d’une juridiction particulière.
 
-###### Art. 106[^28] Instruction pénale et ministère public
+###### Art. 106[^29] Instruction pénale et ministère public
 
 L’action publique est exercée par le ministère public.
 
-###### Art. 107[^29] Organisation, compétences et procédure
+###### Art. 107[^30] Organisation, compétences et procédure
 
 La loi règle les modalités d’élection des autorités judiciaires, leur organisation et leurs compétences, ainsi que la procédure dans les limites du droit fédéral.
 
@@ -842,13 +848,13 @@ La loi règle les modalités d’élection des autorités judiciaires, leur orga
 
 ###### Art. 108 Statut
 
-<sup>1</sup> Les districts sont des circonscriptions administratives du canton.[^30]
+<sup>1</sup> Les districts sont des circonscriptions administratives du canton.[^31]
 
 <sup>2</sup> La loi en règle l’organisation.
 
 <sup>3</sup> Elle fixe le mode d’élection des autorités et leurs attributions.
 
-<sup>4</sup> ...[^31]
+<sup>4</sup> …[^32]
 
 ###### Art. 109 Nombre et étendue
 
@@ -974,7 +980,7 @@ Les contribuables participent solidairement, selon leur capacité économique, a
 
 <sup>5</sup> L’État organise le contrôle des finances cantonales et communales.
 
-###### Art. 123a[^32] Frein à l’endettement
+###### Art. 123a[^33] Frein à l’endettement
 
 <sup>1</sup> Le budget de l’État doit présenter un degré d’autofinancement supérieur ou égal à 80 %.
 
@@ -1060,7 +1066,7 @@ Larégale des mines et la régale des sels sont réservées à l’État.
 
 <sup>2</sup> L’État et les communes collaborent à la perception de l’impôt ecclésiastique par l’entremise de leurs services administratifs.
 
-<sup>3</sup> Les décisions des Églises reconnues ou de leurs paroisses en matière d’impôts sont susceptibles de recours conformément à la loi.[^33]
+<sup>3</sup> Les décisions des Églises reconnues ou de leurs paroisses en matière d’impôts sont susceptibles de recours conformément à la loi.[^34]
 
 <sup>4</sup> La loi règle les cas dans lesquels l’État verse des subsides aux Églises.
 
@@ -1088,9 +1094,9 @@ Larégale des mines et la régale des sels sont réservées à l’État.
 
 <sup>3</sup> Si l’additif constitutionnel est rejeté, le Parlement soumet au peuple un nouveau projet dans le délai d’un an.
 
-###### Art. 138[^34]
+###### Art. 138[^35]
 
-###### Art. 139[^35] Processus tendant à la création d’un nouveau canton
+###### Art. 139[^36] Processus tendant à la création d’un nouveau canton
 
 Le Gouvernement est habilité à engager un processus tendant à la création d’un nouveau canton couvrant les territoires du Jura bernois et de la République et Canton du Jura, dans le respect du droit fédéral et des cantons concernés.
 
@@ -1102,7 +1108,7 @@ L’Assemblée constituante décrète l’entrée en vigueur simultanée ou succ
 
 ###### Art. 2
 
-La Constitution jurassienne remplace celle du canton de Berne[^36] sur le territoire de la République et Canton du Jura.
+La Constitution jurassienne remplace celle du canton de Berne[^37] sur le territoire de la République et Canton du Jura.
 
 ###### Art. 3
 
@@ -1126,7 +1132,7 @@ La Constitution jurassienne remplace celle du canton de Berne[^36] sur le territ
 
 ###### Art. 6
 
-<sup>1</sup> ...[^37]
+<sup>1</sup> …[^38]
 
 <sup>2</sup> Le Parlement se constitue le troisième lundi après son élection et le Gouvernement, le lendemain.
 
@@ -1138,7 +1144,7 @@ Les députés au Conseil des États sont élus pour une période qui prend fin e
 
 ###### Art. 8
 
-En dérogation à l’art. 62, al. 4[^38] de la Constitution, aucun membre du Gouvernement ne peut siéger à l’Assemblée fédérale dans les huit ans qui suivent l’élection du premier Gouvernement.
+En dérogation à l’art. 62, al. 4[^39] de la Constitution, aucun membre du Gouvernement ne peut siéger à l’Assemblée fédérale dans les huit ans qui suivent l’élection du premier Gouvernement.
 
 ###### Art. 9
 
@@ -1152,9 +1158,9 @@ En dérogation à l’art. 62, al. 4[^38] de la Constitution, aucun membre du Go
 
 <sup>2</sup> Le Bureau de l’Assemblée constituante, puis le Gouvernement, peuvent passer des accords avec le canton de Berne pour que certaines affaires pendantes s’achèvent devant les autorités bernoises, le consentement des personnes en cause étant réservé.
 
-###### Art. 11[^39]
+###### Art. 11[^40]
 
-<sup>1</sup> Le Gouvernement fixe l’entrée en vigueur de la présente modification[^40].
+<sup>1</sup> Le Gouvernement fixe l’entrée en vigueur de la présente modification[^41].
 
 <sup>2</sup> La loi peut prévoir une période transitoire pour la mise en place de la nouvelle organisation judiciaire.
 
@@ -1162,17 +1168,17 @@ En dérogation à l’art. 62, al. 4[^38] de la Constitution, aucun membre du Go
 
 <sup>4</sup> Jusqu’à l’entrée en vigueur de la modification de la loi d’organisation judiciaire, le Gouvernement peut arrêter les dispositions nécessaires par voie d’ordonnance.
 
-###### Art. 12[^41]
+###### Art. 12[^42]
 
-Le Gouvernement fixe l’entrée en vigueur de la présente modification[^42].
+Le Gouvernement fixe l’entrée en vigueur de la présente modification[^43].
 
-###### Art. 13[^43]
+###### Art. 13[^44]
 
-Le Gouvernement fixe l’entrée en vigueur de la présente modification[^44].
+Le Gouvernement fixe l’entrée en vigueur de la présente modification[^45].
 
-###### Art. 14[^45]
+###### Art. 14[^46]
 
-<sup>1</sup> Le Gouvernement fixe l’entrée en vigueur de la présente modification[^46].
+<sup>1</sup> Le Gouvernement fixe l’entrée en vigueur de la présente modification[^47].
 
 <sup>2</sup> Les députés, les membres du Gouvernement, les juges, les procureurs et les membres des autorités de district et de commune qui sont élus avant l’entrée en vigueur de la présente modification le restent jusqu’à la fin de la période de quatre ans pour laquelle ils ont été élus.
 
@@ -1396,6 +1402,7 @@ Conscience
 
 Conseil communal
 
+- – destitution des membres 66*a*
 - – élections populaires 74<sup>3</sup> b
 - – principe 116 b, 119
 
@@ -1705,7 +1712,7 @@ Financement
 - – Églises 134
 - – gestion des finances publiques
   - – dispositions générales 123
-  - – frein à l'endettement123*a*
+  - – frein à l’endettement123*a*
   - – publicité des comptes et du budget 124
   - – financement 125
   - – péréquation financière 126
@@ -1746,7 +1753,7 @@ Formation
 - – hors du canton 37
 - – professionnelle 35<sup>2, 3</sup>, 40<sup>2</sup>
 
-**Frein à l'endettement**123*a*
+**Frein à l’endettement**123*a*
 
 **Fusion**, division, modification de communes 112
 
@@ -1754,6 +1761,7 @@ Gouvernement
 
 - – Bureau de l’Assemblée constituante disp. fin. et trans. 5
 - – délégation de compétences 59
+- – destitution des membres du Gouvernement 66*a*
 - – droit de nécessité 60
 - – durée des fonctions
   - – des membres du Gouvernement 65<sup>1</sup>, 14 disp. fin. et trans.
@@ -2013,6 +2021,7 @@ Pouvoirs, autorités
 
 - – autorités judiciaires v. Autorités judiciaires
 - – coordination de l’activité des autorités 92<sup>2</sup>i
+- – destitution des membres du Gouvernement, des autorités judiciaires et des conseils communaux 66*a*
 - – fonctions incompatibles 62
 - – réélection 66
 - – séparation 55
@@ -2177,6 +2186,7 @@ Tribunal cantonal
 - – Cour constitutionnelle 103 a, 104
 - – Cour administrative 103 d
 - – décisions des Églises, recours 134<sup>3</sup>
+- – destitution des membres du tribunal 66*a*
 - – durée des fonctions du président et du vice-président 65<sup>2</sup>
 - – élection par le Parlement 84 a
 - – jugement en première instance 102<sup>2</sup>
@@ -2185,6 +2195,7 @@ Tribunal cantonal
 
 **Tribunaux de première instance** 102
 
+- – destitution des membres du tribunal 66*a*
 - – siège 69<sup>2</sup>
 
 **Vie**,droit
@@ -2202,49 +2213,50 @@ Votes populaires
 - – référendum obligatoire 77
 - – validité, litiges 104<sup>2</sup>c
 
-[^1]: Cette publication se base sur les garanties fédérales publiées dans la FF. Elle peut de ce fait différer temporairement de la publication cantonale. La date de l’état est celle du dernier AF publié dans la FF.
-[^2]: Accepté en votation populaire du 28 nov. 2010, en vigueur depuis le 28 nov. 2010. Garantie de l’Ass. féd. du 6 mars 2012 (FF 2012 3603 art. 1 ch. 8, 2011 7403).
+[^1]: Cette publication se base sur les garanties fédérales publiées dans la FF. Elle peut de ce fait différer temporairement de la publication cantonale.
+[^2]: Accepté en votation populaire du 28 nov. 2010, en vigueur depuis le 28 nov. 2010. Garantie de l’Ass. féd. du 6 mars 2012 (FF 2012 3603 art. 1 ch. 8; 2011 7403).
 [^3]: RS 0.101
-[^4]: Accepté en votation populaire du 28 nov. 2010, en vigueur depuis le 28 nov. 2010. Garantie de l’Ass. féd. du 6 mars 2012 (FF 2012 3603 art. 1 ch. 8, 2011 7403).
-[^5]: Abrogé en votation populaire du 30 nov. 2008, avec effet au 1er janv. 2011. Garantie de l’Ass. féd. du 10 déc. 2009 (FF 2009 8295 art. 1 ch. 5 5361).
+[^4]: Accepté en votation populaire du 28 nov. 2010, en vigueur depuis le 28 nov. 2010. Garantie de l’Ass. féd. du 6 mars 2012 (FF 2012 3603 art. 1 ch. 8; 2011 7403).
+[^5]: Abrogé en votation populaire du 30 nov. 2008, avec effet au 1er janv. 2011. Garantie de l’Ass. féd. du 10 déc. 2009 (FF 2009 8295 art. 1 ch. 5, 5361).
 [^6]: Accepté en votation populaire du 28 nov. 1993, en vigueur depuis le 28 nov. 1993. Garantie de l’Ass. féd. du 16 sept. 1996 (FF 1996 IV 882 art. 1 ch. 8, I 1249).
-[^7]: Accepté en votation populaire du 26 sept. 2004, en vigueur depuis le 1er janv. 2005. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 7 2715).
+[^7]: Accepté en votation populaire du 26 sept. 2004, en vigueur depuis le 1er janv. 2005. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 7, 2715).
 [^8]: Accepté en votation populaire du 28 nov. 1993, en vigueur depuis le 28 nov. 1993. Garantie de l’Ass. féd. du 16 sept. 1996 (FF 1996 IV 882 art. 1 ch. 8, I 1249).
-[^9]: Accepté en votation populaire du 28 nov. 2010, en vigueur depuis le 28 nov. 2010. Garantie de l’Ass. féd. du 6 mars 2012 (FF 2012 3603 art. 1 ch. 8, 2011 7403)
-[^10]: Accepté en votation populaire du 5 avril 1987, en vigueur depuis le 5 avril 1987. Garantie de l’Ass. féd. du 9 mars 1988 (FF 1988 I 1392 art. 1 ch. 5 221).
-[^11]: Abrogé en votation populaire du 5 avril 1987, avec effet au 5 avril 1987. Garantie de l’Ass. féd. du 9 mars 1988 (FF 1988 I 1392 art. 1 ch. 5 221).
-[^12]: Accepté en votation populaire du 7 mars 2010, en vigueur depuis le 1er juil. 2010. Garantie de l’Ass. féd. du 2 mars 2011 (FF 2011 2737 art. 1 ch. 5, 2010 7239).
-[^13]: Accepté en votation populaire du 7 mars 2010, en vigueur depuis le 1er juil. 2010. Garantie de l’Ass. féd. du 2 mars 2011 (FF 2011 2737 art. 1 ch. 5, 2010 7239).
-[^14]: Accepté en votation populaire du 29 nov. 1998, en vigueur depuis le 1er janv. 2001. Garantie de l’Ass. féd. du 14 juin 2000 (FF 2000 3419 art. 1 ch. 9 1048).
-[^15]: Abrogé en votation populaire du 29 nov. 1998, avec effet au 1er janv. 2001. Garantie de l’Ass. féd. du 14 juin 2000 (FF 2000 3419 art. 1 ch. 9 1048).
-[^16]: Abrogé en votation populaire du 29 nov. 1998, avec effet au 1er janv. 2001. Garantie de l’Ass. féd. du 14 juin 2000 (FF 2000 3419 art. 1 ch. 9 1048).
-[^17]: Accepté en votation populaire du 29 nov. 1998, en vigueur depuis le 1er janv. 2001. Garantie de l’Ass. féd. du 14 juin 2000 (FF 2000 3419 art. 1 ch. 9 1048).
-[^18]: Accepté en votation populaire 5 juin 2016, en vigueur depuis le 5 juin 2016. Garantie de l’Ass. féd. du 12 juin 2017 (FF 2017 4141 art. 5 1383).
-[^19]: Accepté en votation populaire du 26 sept. 2004, en vigueur depuis le 1er sept. 2006. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 7 2715).
-[^20]: Accepté en votation populaire du 26 sept. 2004, en vigueur depuis le 1er sept. 2006. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 7 2715).
-[^21]: Accepté en votation populaire du 26 sept. 2004, en vigueur depuis le 1er sept. 2006. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 7 2715).
-[^22]: Acceptée en votation populaire du 17 mai 2009, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 8 déc. 2010 (FF 2011 255 art. 1 ch. 5, 2010 4463).
-[^23]: Accepté en votation populaire 5 juin 2016, en vigueur depuis le 5 juin 2016. Garantie de l’Ass. féd. du 12 juin 2017 (FF 2017 4141 art. 5 1383).
-[^24]: Accepté en votation populaire du 29 nov. 1998, en vigueur depuis le 1er janv. 2001. Garantie de l’Ass. féd. du 14 juin 2000 (FF 2000 3419 art. 1 ch. 9 1048).
-[^25]: Accepté en votation populaire du 30 nov. 2008, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 10 déc. 2009 (FF 2009 8295 art. 1 ch. 5 5361).
-[^26]: Accepté en votation populaire du 30 nov. 2008, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 10 déc. 2009 (FF 2009 8295 art. 1 ch. 5 5361).
-[^27]: Accepté en votation populaire du 30 nov. 2008, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 10 déc. 2009 (FF 2009 8295 art. 1 ch. 5 5361).
-[^28]: Accepté en votation populaire du 30 nov. 2008, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 10 déc. 2009 (FF 2009 8295 art. 1 ch. 5 5361).
-[^29]: Accepté en votation populaire du 30 nov. 2008, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 10 déc. 2009 (FF 2009 8295 art. 1 ch. 5 5361).
-[^30]: Accepté en votation populaire du 29 nov. 1998, en vigueur depuis le 1er janv. 2001. Garantie de l’Ass. féd. du 14 juin 2000 (FF 2000 3419 art. 1 ch. 9 1048).
-[^31]: Abrogé en votation populaire du 29 nov. 1998, avec effet au 1er janv. 2001. Garantie de l’Ass. féd. du 14 juin 2000 (FF 2000 3419 art. 1 ch. 9 1048).
-[^32]: Accepté en votation populaire du 17 mai 2009, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 8 déc. 2010 (FF 2011 255 art. 1 ch. 5, 2010 4463).
-[^33]: Accepté en votation populaire du 30 nov. 2008, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 10 déc. 2009 (FF 2009 8295 art. 1 ch. 5 5361).
-[^34]: L’art. 138 n’a pas obtenu la garantie fédérale.
-[^35]: Accepté en votation populaire du 24 nov. 2013, en vigueur depuis le 24 nov. 2013. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 10, 2014 8899).
-[^36]: RS 131.212
-[^37]: Abrogé en votation populaire du 7 mars 2010, avec effet au 1er juil. 2010. Garantie de l’Ass. féd. le 2 mars 2011 (FF 2011 2737 art. 1 ch. 5, 2010 7239).
-[^38]: Il s’agissait de l’al. 4 dans sa teneur du 20 mars 1977.
-[^39]: Accepté en votation populaire du 29 nov. 1998, en vigueur depuis le 1er janv. 2001. Garantie de l’Ass. féd. du 14 juin 2000 (FF 2000 3419 art. 1 ch. 9 1048).
-[^40]: Il s'agit de la mod. des art. 69, 70, 74, 102 et 108 (Réformede l’organisation judiciaire), en vigueur depuis le 1er janv. 2001.
-[^41]: Accepté en votation populaire du 26 sept. 2004, en vigueur depuis le 1er janv. 2005. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 7 2715).
-[^42]: Il s’agit de la mod. de l’art. 26 al. 2 (Transfert des charges de santé au canton), en vigueur depuis le 1er janv. 2005.
-[^43]: Acceptée en votation populaire du 17 mai 2009, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 8 déc. 2010 (FF 2011 255 art. 1 ch. 5, 2010 4463).
-[^44]: Il s’agit de la mod.: - des art. 75, al. 1 et 3, et 76, al. 1 et 4 (Introduction de l’initiative populaire rédigée de toutes pièces), en vigueur depuis le 1er sept. 2006; - des art. 102 al. 1, 103, 104 al. 1, 106, 107, 134 al. 3 et de l’abrogation de l’art. 10 (Mise en oeuvre des codes suisses de procédure pénale et civile), en vigueur depuis le 1er janv. 2011. - des art. 77, let. g et 123a (Introduction d’un mécanisme de frein à l’endettement), en vigueur depuis le 1er janv. 2011.
-[^45]: Accepté en votation populaire du 7 mars 2010, en vigueur depuis le 1er juil. 2010. Garantie de l’Ass. féd. du 2 mars 2011 (FF 2011 2737 art. 1 ch. 5, 2010 7239).
-[^46]: Il s’agit de la mod. des art. 65 al. 1, 66 al. 2 et de l’abrogation de l’art. 6 al. 1 disp. fin. et trans. (Mod. de la durée des législatures et réélection des membres du Gouvernement), en vigueur depuis le 1er juil. 2010.
+[^9]: Accepté en votation populaire du 28 nov. 2010, en vigueur depuis le 28 nov. 2010. Garantie de l’Ass. féd. du 6 mars 2012 (FF 2012 3603 art. 1 ch. 8; 2011 7403)
+[^10]: Accepté en votation populaire du 5 avril 1987, en vigueur depuis le 5 avril 1987. Garantie de l’Ass. féd. du 9 mars 1988 (FF 1988 I 1392 art. 1 ch. 5, 221).
+[^11]: Abrogé en votation populaire du 5 avril 1987, avec effet au 5 avril 1987. Garantie de l’Ass. féd. du 9 mars 1988 (FF 1988 I 1392 art. 1 ch. 5, 221).
+[^12]: Accepté en votation populaire du 7 mars 2010, en vigueur depuis le 1er juil. 2010. Garantie de l’Ass. féd. du 2 mars 2011 (FF 2011 2737 art. 1 ch. 5; 2010 7239).
+[^13]: Accepté en votation populaire du 7 mars 2010, en vigueur depuis le 1er juil. 2010. Garantie de l’Ass. féd. du 2 mars 2011 (FF 2011 2737 art. 1 ch. 5; 2010 7239).
+[^14]: Accepté en votation populaire du 18 juin 2023, en vigueur depuis le 18 juin 2023. Garantie de l’Ass. féd. du 18 sept. 2024 (FF 2024 2375 art. 4,1245).
+[^15]: Accepté en votation populaire du 29 nov. 1998, en vigueur depuis le 1er janv. 2001. Garantie de l’Ass. féd. du 14 juin 2000 (FF 2000 3419 art. 1 ch. 9, 1048).
+[^16]: Abrogé en votation populaire du 29 nov. 1998, avec effet au 1er janv. 2001. Garantie de l’Ass. féd. du 14 juin 2000 (FF 2000 3419 art. 1 ch. 9, 1048).
+[^17]: Abrogé en votation populaire du 29 nov. 1998, avec effet au 1er janv. 2001. Garantie de l’Ass. féd. du 14 juin 2000 (FF 2000 3419 art. 1 ch. 9, 1048).
+[^18]: Accepté en votation populaire du 29 nov. 1998, en vigueur depuis le 1er janv. 2001. Garantie de l’Ass. féd. du 14 juin 2000 (FF 2000 3419 art. 1 ch. 9, 1048).
+[^19]: Accepté en votation populaire 5 juin 2016, en vigueur depuis le 5 juin 2016. Garantie de l’Ass. féd. du 12 juin 2017 (FF 2017 4141 art. 5, 1383).
+[^20]: Accepté en votation populaire du 26 sept. 2004, en vigueur depuis le 1er sept. 2006. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 7, 2715).
+[^21]: Accepté en votation populaire du 26 sept. 2004, en vigueur depuis le 1er sept. 2006. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 7, 2715).
+[^22]: Accepté en votation populaire du 26 sept. 2004, en vigueur depuis le 1er sept. 2006. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 7, 2715).
+[^23]: Acceptée en votation populaire du 17 mai 2009, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 8 déc. 2010 (FF 2011 255 art. 1 ch. 5; 2010 4463).
+[^24]: Accepté en votation populaire 5 juin 2016, en vigueur depuis le 5 juin 2016. Garantie de l’Ass. féd. du 12 juin 2017 (FF 2017 4141 art. 5, 1383).
+[^25]: Accepté en votation populaire du 29 nov. 1998, en vigueur depuis le 1er janv. 2001. Garantie de l’Ass. féd. du 14 juin 2000 (FF 2000 3419 art. 1 ch. 9, 1048).
+[^26]: Accepté en votation populaire du 30 nov. 2008, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 10 déc. 2009 (FF 2009 8295 art. 1 ch. 5, 5361).
+[^27]: Accepté en votation populaire du 30 nov. 2008, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 10 déc. 2009 (FF 2009 8295 art. 1 ch. 5, 5361).
+[^28]: Accepté en votation populaire du 30 nov. 2008, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 10 déc. 2009 (FF 2009 8295 art. 1 ch. 5, 5361).
+[^29]: Accepté en votation populaire du 30 nov. 2008, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 10 déc. 2009 (FF 2009 8295 art. 1 ch. 5, 5361).
+[^30]: Accepté en votation populaire du 30 nov. 2008, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 10 déc. 2009 (FF 2009 8295 art. 1 ch. 5, 5361).
+[^31]: Accepté en votation populaire du 29 nov. 1998, en vigueur depuis le 1er janv. 2001. Garantie de l’Ass. féd. du 14 juin 2000 (FF 2000 3419 art. 1 ch. 9, 1048).
+[^32]: Abrogé en votation populaire du 29 nov. 1998, avec effet au 1er janv. 2001. Garantie de l’Ass. féd. du 14 juin 2000 (FF 2000 3419 art. 1 ch. 9, 1048).
+[^33]: Accepté en votation populaire du 17 mai 2009, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 8 déc. 2010 (FF 2011 255 art. 1 ch. 5; 2010 4463).
+[^34]: Accepté en votation populaire du 30 nov. 2008, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 10 déc. 2009 (FF 2009 8295 art. 1 ch. 5, 5361).
+[^35]: L’art. 138 n’a pas obtenu la garantie fédérale.
+[^36]: Accepté en votation populaire du 24 nov. 2013, en vigueur depuis le 24 nov. 2013. Garantie de l’Ass. féd. du 11 mars 2015 (FF 2015 2811 art. 1 ch. 10; 2014 8899).
+[^37]: RS 131.212
+[^38]: Abrogé en votation populaire du 7 mars 2010, avec effet au 1er juil. 2010. Garantie de l’Ass. féd. le 2 mars 2011 (FF 2011 2737 art. 1 ch. 5; 2010 7239).
+[^39]: Il s’agissait de l’al. 4 dans sa teneur du 20 mars 1977.
+[^40]: Accepté en votation populaire du 29 nov. 1998, en vigueur depuis le 1er janv. 2001. Garantie de l’Ass. féd. du 14 juin 2000 (FF 2000 3419 art. 1 ch. 9, 1048).
+[^41]: Il s’agit de la mod. des art. 69, 70, 74, 102 et 108 (Réformede l’organisation judiciaire), en vigueur depuis le 1er janv. 2001.
+[^42]: Accepté en votation populaire du 26 sept. 2004, en vigueur depuis le 1er janv. 2005. Garantie de l’Ass. féd. du 6 oct. 2005 (FF 2005 5625 art. 1 ch. 7, 2715).
+[^43]: Il s’agit de la mod. de l’art. 26 al. 2 (Transfert des charges de santé au canton), en vigueur depuis le 1er janv. 2005.
+[^44]: Acceptée en votation populaire du 17 mai 2009, en vigueur depuis le 1er janv. 2011. Garantie de l’Ass. féd. du 8 déc. 2010 (FF 2011 255 art. 1 ch. 5; 2010 4463).
+[^45]: Il s’agit de la mod.: - des art. 75, al. 1 et 3, et 76, al. 1 et 4 (Introduction de l’initiative populaire rédigée de toutes pièces), en vigueur depuis le 1er sept. 2006; - des art. 102 al. 1, 103, 104 al. 1, 106, 107, 134 al. 3 et de l’abrogation de l’art. 10 (Mise en oeuvre des codes suisses de procédure pénale et civile), en vigueur depuis le 1er janv. 2011. - des art. 77, let. g et 123a (Introduction d’un mécanisme de frein à l’endettement), en vigueur depuis le 1er janv. 2011.
+[^46]: Accepté en votation populaire du 7 mars 2010, en vigueur depuis le 1er juil. 2010. Garantie de l’Ass. féd. du 2 mars 2011 (FF 2011 2737 art. 1 ch. 5; 2010 7239).
+[^47]: Il s’agit de la mod. des art. 65 al. 1, 66 al. 2 et de l’abrogation de l’art. 6 al. 1 disp. fin. et trans. (Mod. de la durée des législatures et réélection des membres du Gouvernement), en vigueur depuis le 1er juil. 2010.
