@@ -4,8 +4,8 @@ sr: "131.231"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/1136_fga"
 title: "Costituzione del Cantone di Vaud, del 14 aprile 2003"
 lang: "it"
-version: "2022-09-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/1136_fga/20220925/it/xml/fedlex-data-admin-ch-eli-cc-2003-1136_fga-20220925-it-xml-3.xml"
+version: "2023-06-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/1136_fga/20230618/it/xml/fedlex-data-admin-ch-eli-cc-2003-1136_fga-20230618-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Traduzione[^1]
 
 Costituzione<br>del Cantone di Vaud
 
-del 14 aprile 2003 (Stato 25 settembre 2022)[^2]
+del 14 aprile 2003 (Stato 18 giugno 2023)[^2]
 
 Per favorire il pieno sviluppo di ognuno in una società armoniosa
 
@@ -84,7 +84,8 @@ Lo Stato ha gli scopi seguenti:
 - a. il bene comune e la coesione cantonale;
 - b. l’integrazione armoniosa di ognuno nel corpo sociale;
 - c. la preservazione delle basi fisiche della vita e la conservazione duratura delle risorse naturali;
-- d. la salvaguardia degli interessi delle generazioni future.
+- d. la salvaguardia degli interessi delle generazioni future;
+- e.[^3] la protezione del clima e della biodiversità nonché la lotta contro il riscaldamento climatico e le perturbazioni che ne derivano.
 
 <sup>2</sup>
 
@@ -94,7 +95,8 @@ Nelle sue attività, lo Stato:
 - b. garantisce l’ordine pubblico;
 - c. fa prevalere la giustizia e la pace e sostiene gli sforzi per la prevenzione dei conflitti;
 - d. riconosce la famiglia come cellula fondamentale della società;
-- e. provvede a un’equilibrata rappresentanza d’ambo i sessi in seno alle autorità.
+- e. provvede a un’equilibrata rappresentanza d’ambo i sessi in seno alle autorità;
+- f.[^4] tiene conto della crisi ambientale.
 
 ## Principi <br>dell’attività <br>dello Stato di diritto
 
@@ -354,7 +356,7 @@ Ogni persona nel bisogno ha diritto a un alloggio d’emergenza appropriato e ai
 
 ###### Art. 35
 
-- [tab] Ogni donna ha diritto alla sicurezza materiale prima e dopo il parto.
+Ogni donna ha diritto alla sicurezza materiale prima e dopo il parto.
 
 ## Educazione <br>e istruzione
 
@@ -402,7 +404,7 @@ Chiunque sia sprovvisto delle risorse personali o familiari necessarie a una for
 
 ###### Art. 40
 
-- [tab] Lo Stato e i Comuni agiscono con diligenza e conformemente ai principi di uguaglianza, accessibilità, qualità, adattamento e continuità.
+Lo Stato e i Comuni agiscono con diligenza e conformemente ai principi di uguaglianza, accessibilità, qualità, adattamento e continuità.
 
 ### Informazione <br>del pubblico
 
@@ -512,13 +514,23 @@ Lo Stato può sostenere istituti privati che offrano possibilità di formazione 
 
 ### Protezione di Lavaux
 
-###### Art. 52a[^3]
+###### Art. 52a[^5]
 
 <sup>1</sup> La regione di Lavaux, dalla Lutrive a Corsier, è dichiarata sito protetto.
 
 <sup>2</sup> Qualsiasi intervento pregiudizievole alla sua protezione può essere impugnato in sede amministrativa o giudiziaria dalle persone lese e dalle associazioni di protezione della natura o di protezione del patrimonio naturale e culturale.
 
 <sup>3</sup> La legge d’applicazione rispetta rigorosamente il perimetro in vigore, segnatamente mantenendo l’area viticola e il carattere tradizionale dei villaggi e dei casali.
+
+### Protezione del clima
+
+###### Art. 52b[^6]
+
+<sup>1</sup> Nell’espletamento dei loro compiti, lo Stato e i Comuni provvedono alla protezione del clima e lottano contro il riscaldamento climatico e le perturbazioni che ne derivano.
+
+<sup>2</sup> Al fine di raggiungere tale obiettivo, lo Stato e i Comuni riducono significativamente gli impatti climatici negativi delle loro politiche.
+
+<sup>3</sup> Le casse pensioni di diritto pubblico dello Stato e dei Comuni concorrono anch’esse al raggiungimento di tale obiettivo.
 
 ### Cultura e creazione artistica
 
@@ -622,7 +634,7 @@ Lo Stato e i Comuni tengono conto dei bisogni e degli interessi particolari dei 
 
 ### Scuola a tempo pieno
 
-###### Art. 63a[^4]
+###### Art. 63a[^7]
 
 <sup>1</sup> In collaborazione con lo Stato e con enti privati i Comuni organizzano nei locali scolastici o nelle vicinanze, per tutta la durata della scuola dell’obbligo, un’assistenza parascolastica sorvegliata, facoltativa per le famiglie, sotto forma di scuola a tempo pieno.
 
@@ -653,14 +665,14 @@ Per contribuire alla tutela della salute della popolazione, lo Stato e i Comuni:
 - a. incoraggiano ciascuno a prendere cura della propria salute;
 - b. assicurano a ciascuno un equo accesso a cure di qualità, nonché alle informazioni necessarie alla protezione della propria salute;
 - c. favoriscono le cure a domicilio;
-- c<sup>bis</sup>.[^5] assicurano che le persone che a causa dell’età, di un’invalidità oppure di un danno alla salute non possono restare a casa abbiano accesso a centri di accoglienza medico-sociali adeguati alle loro esigenze;
+- c<sup>bis</sup>.[^8] assicurano che le persone che a causa dell’età, di un’invalidità oppure di un danno alla salute non possono restare a casa abbiano accesso a centri di accoglienza medico-sociali adeguati alle loro esigenze;
 - d. sostengono le istituzioni pubbliche e private attive nell'ambito della prevenzione e delle cure.
 
 <sup>3</sup> Lo Stato e i Comuni prestano particolare attenzione a ogni persona vulnerabile, affetta da dipendenza, disabile o in fin di vita.
 
 ### Protezione dal fumo passivo
 
-###### Art. 65a[^6]
+###### Art. 65a[^9]
 
 <sup>1</sup> Al fine di proteggere l’insieme della popolazione, è vietato fumare nei luoghi pubblici interni o chiusi.
 
@@ -752,7 +764,7 @@ Al fine di preparare l’avvenire, lo Stato si avvale della consulenza di un org
 
 ### Corpo elettorale
 
-###### Art. 74[^7]
+###### Art. 74[^10]
 
 <sup>1</sup> Il corpo elettorale si compone dei cittadini svizzeri d’ambo i sessi domiciliati nel Cantone che abbiano compiuto i 18 anni e non siano sotto curatela generale o mandato precauzionale a causa di durevole incapacità di discernimento.
 
@@ -811,7 +823,7 @@ Mediante un’iniziativa popolare si può chiedere:
 
 #### Validità dell’iniziativa
 
-###### Art. 80[^8]
+###### Art. 80[^11]
 
 <sup>1</sup>
 
@@ -877,7 +889,7 @@ Non sottostanno tuttavia a referendum:
 - e. le naturalizzazioni;
 - f. i diritti d’iniziativa e di referendum esercitati dal Gran Consiglio in virtù del diritto federale.
 
-<sup>3</sup> Per la sua riuscita formale, la domanda di referendum deve raccogliere almeno 12 000 firme entro 60 giorni dalla pubblicazione dell’atto. La legge prevede termini più lunghi per determinati periodi dell’anno in cui la raccolta di firme è più difficile.[^9]
+<sup>3</sup> Per la sua riuscita formale, la domanda di referendum deve raccogliere almeno 12 000 firme entro 60 giorni dalla pubblicazione dell’atto. La legge prevede termini più lunghi per determinati periodi dell’anno in cui la raccolta di firme è più difficile.[^12]
 
 ## Capitolo IV. Partecipazione alla vita pubblica
 
@@ -935,7 +947,7 @@ Le autorità comprendono:
 
 ###### Art. 90
 
-<sup>1</sup> Le funzioni di membro del Gran Consiglio, del Consiglio di Stato, di un’autorità giudiziaria, del Pubblico ministero e della Corte dei conti, nonché di mediatore sono incompatibili. La legge può prevedere eccezioni per i membri non permanenti di un’autorità giudiziaria.[^10]
+<sup>1</sup> Le funzioni di membro del Gran Consiglio, del Consiglio di Stato, di un’autorità giudiziaria, del Pubblico ministero e della Corte dei conti, nonché di mediatore sono incompatibili. La legge può prevedere eccezioni per i membri non permanenti di un’autorità giudiziaria.[^13]
 
 <sup>2</sup> I membri del Consiglio di Stato non possono esercitare alcun’altra funzione, ufficiale o lucrativa privata, né essere membri delle Camere federali. Sono eccettuate le funzioni esercitate nell’ambito di una delega.
 
@@ -1091,8 +1103,8 @@ Il Gran Consiglio elegge:
 - b. i giudici del Tribunale cantonale;
 - c. i membri della Corte dei conti;
 - d. il mediatore amministrativo;
-- e.[^11] il procuratore generale e i vice procuratori generali;
-- f.[^12] i membri del Consiglio della magistratura.
+- e.[^14] il procuratore generale e i vice procuratori generali;
+- f.[^15] i membri del Consiglio della magistratura.
 
 <sup>2</sup> Il Gran Consiglio designa inoltre i membri della Commissione per la nomina dei giudici prevista negli articoli 131 e 166.
 
@@ -1100,7 +1112,7 @@ Il Gran Consiglio elegge:
 
 ###### Art. 107
 
-<sup>1</sup> Il Gran Consiglio esercita l’alta vigilanza sull’attività del Consiglio di Stato, su quella del Consiglio della magistratura, nonché per il tramite di quest’ultimo, sulla gestione del Tribunale cantonale e del Pubblico ministero. È fatta salva l’autonomia della giurisprudenza.[^13]
+<sup>1</sup> Il Gran Consiglio esercita l’alta vigilanza sull’attività del Consiglio di Stato, su quella del Consiglio della magistratura, nonché per il tramite di quest’ultimo, sulla gestione del Tribunale cantonale e del Pubblico ministero. È fatta salva l’autonomia della giurisprudenza.[^16]
 
 <sup>2</sup> Il Gran Consiglio si pronuncia annualmente sulla gestione dello Stato.
 
@@ -1112,7 +1124,7 @@ Il Gran Consiglio elegge:
 
 <sup>1</sup> Il Gran Consiglio decide circa la partecipazione dello Stato alle persone giuridiche.
 
-<sup>2</sup> La legge prevede eccezioni.[^14]
+<sup>2</sup> La legge prevede eccezioni.[^17]
 
 #### Altre <br>competenze
 
@@ -1163,7 +1175,7 @@ Il Consiglio di Stato è l’autorità esecutiva suprema del Cantone.
 
 <sup>1</sup> Il Consiglio di Stato si compone di sette membri eletti per un quinquennio.
 
-<sup>2</sup> I seggi divenuti vacanti sono assegnati entro 90 giorni, se nei sei mesi seguenti non ha luogo il rinnovo integrale del Consiglio di Stato.[^15]
+<sup>2</sup> I seggi divenuti vacanti sono assegnati entro 90 giorni, se nei sei mesi seguenti non ha luogo il rinnovo integrale del Consiglio di Stato.[^18]
 
 #### Modo di elezione
 
@@ -1265,9 +1277,9 @@ Il Consiglio di Stato risponde della sicurezza e dell’ordine pubblici.
 
 ### Sezione V: ...
 
-###### Art. 125a[^16]
+###### Art. 125a[^19]
 
-## Capitolo IV: Tribunali e Pubblico ministero[^17]
+## Capitolo IV. Tribunali e Pubblico ministero[^20]
 
 ### Sezione I: Principi generali
 
@@ -1275,15 +1287,15 @@ Il Consiglio di Stato risponde della sicurezza e dell’ordine pubblici.
 
 ###### Art. 126
 
-<sup>1</sup> L’indipendenza dei tribunali e del Pubblico ministero è garantita.[^18]
+<sup>1</sup> L’indipendenza dei tribunali e del Pubblico ministero è garantita.[^21]
 
-<sup>2</sup> I giudici e i magistrati del Pubblico ministero esercitano le funzioni giudiziarie in modo indipendente e imparziale.[^19]
+<sup>2</sup> I giudici e i magistrati del Pubblico ministero esercitano le funzioni giudiziarie in modo indipendente e imparziale.[^22]
 
 <sup>3</sup> Oltre alla funzione giudiziaria, essi non possono esercitare un’attività tale da turbare la loro indipendenza o da creare un’apparenza di parzialità. Sono fatte salve le norme relative alla composizione dei tribunali paritetici.
 
 #### Organizzazione giudiziaria, divieto delle giurisdizioni d’eccezione
 
-###### Art. 127[^20]
+###### Art. 127[^23]
 
 <sup>1</sup> La legge determina il numero, l’organizzazione e le competenze dei tribunali e del Pubblico ministero.
 
@@ -1293,7 +1305,7 @@ Il Consiglio di Stato risponde della sicurezza e dell’ordine pubblici.
 
 ###### Art. 128
 
-Il Gran Consiglio accorda alle autorità giudiziarie e al Pubblico ministero mezzi sufficienti per garantire la celerità e la qualità della giustizia.[^21]
+Il Gran Consiglio accorda alle autorità giudiziarie e al Pubblico ministero mezzi sufficienti per garantire la celerità e la qualità della giustizia.[^24]
 
 #### Doppio grado di giurisdizione
 
@@ -1305,7 +1317,7 @@ Il Gran Consiglio accorda alle autorità giudiziarie e al Pubblico ministero mez
 
 #### Alta vigilanza
 
-###### Art. 129a[^22]
+###### Art. 129a[^25]
 
 <sup>1</sup> Fatta salva l’autonomia giudiziaria, il Tribunale cantonale e il Pubblico ministero sono sottoposti all’alta vigilanza del Gran Consiglio.
 
@@ -1323,15 +1335,15 @@ Il Tribunale cantonale è l’autorità giudiziaria suprema del Cantone.
 
 ###### Art. 131
 
-<sup>1</sup> I giudici e i giudici supplenti del Tribunale cantonale sono eletti dal Gran Consiglio, su preavviso del Consiglio della magistratura e di una commissione di nomina.[^23]
+<sup>1</sup> I giudici e i giudici supplenti del Tribunale cantonale sono eletti dal Gran Consiglio, su preavviso del Consiglio della magistratura e di una commissione di nomina.[^26]
 
-<sup>2</sup> La commissione di nomina è designata dal Gran Consiglio. È composta di deputati.[^24]
+<sup>2</sup> La commissione di nomina è designata dal Gran Consiglio. È composta di deputati.[^27]
 
 <sup>3</sup> La scelta dei candidati al Tribunale cantonale si fonda essenzialmente sulla loro formazione giuridica e sulla loro esperienza. Il Gran Consiglio bada inoltre affinché sia assicurata un’equa rappresentanza delle diverse sensibilità politiche.
 
-<sup>4</sup> La legge disciplina la designazione dei giudici assessori della Corte di diritto amministrativo e pubblico e della Corte delle assicurazioni sociali del Tribunale cantonale.[^25]
+<sup>4</sup> La legge disciplina la designazione dei giudici assessori della Corte di diritto amministrativo e pubblico e della Corte delle assicurazioni sociali del Tribunale cantonale.[^28]
 
-<sup>5</sup> I giudici e i giudici supplenti del Tribunale cantonale sono eletti per un quinquennio a contare dal 1° gennaio del terzo anno che segue il rinnovo del Gran Consiglio.[^26]
+<sup>5</sup> I giudici e i giudici supplenti del Tribunale cantonale sono eletti per un quinquennio a contare dal 1° gennaio del terzo anno che segue il rinnovo del Gran Consiglio.[^29]
 
 #### Organizzazione <br>e autonomia
 
@@ -1339,7 +1351,7 @@ Il Tribunale cantonale è l’autorità giudiziaria suprema del Cantone.
 
 <sup>1</sup> Il Tribunale cantonale è autonomo in materia di organizzazione, amministrazione e finanze nei limiti del bilancio di previsione adottato dal Gran Consiglio.
 
-<sup>2</sup> Ogni anno, per il tramite del Consiglio di Stato, il Tribunale cantonale sottopone al Gran Consiglio il suo bilancio di previsione e i suoi conti.[^27]
+<sup>2</sup> Ogni anno, per il tramite del Consiglio di Stato, il Tribunale cantonale sottopone al Gran Consiglio il suo bilancio di previsione e i suoi conti.[^30]
 
 #### Competenze
 
@@ -1365,7 +1377,7 @@ In qualità di autorità amministrativa, il Tribunale cantonale:
 
 I giudici del Tribunale cantonale possono esprimere pareri di minoranza nelle sentenze e decisioni.
 
-###### Art. 135[^28]
+###### Art. 135[^31]
 
 ### Sezione III: Corte costituzionale
 
@@ -1383,7 +1395,7 @@ La Corte costituzionale:
 
 <sup>3</sup> Le sue decisioni sono pubblicate.
 
-### Sezione IV:[^29] Pubblico ministero
+### Sezione IV:[^32] Pubblico ministero
 
 #### Competenze
 
@@ -1407,7 +1419,7 @@ La Corte costituzionale:
 
 L’articolo 131 si applica per analogia all’elezione del procuratore generale e dei vice procuratori generali.
 
-### Sezione V:[^30] Consiglio della magistratura
+### Sezione V:[^33] Consiglio della magistratura
 
 #### Consiglio della magistratura
 
@@ -1480,7 +1492,7 @@ I Comuni sottostanno alla vigilanza dello Stato, il quale si assicura che le lor
 
 <sup>1</sup>
 
-Fanno parte del corpo elettorale comunale, se hanno compiuto i 18 anni e non sono sotto curatela generale o mandato precauzionale a causa di durevole incapacità di discernimento:[^31]
+Fanno parte del corpo elettorale comunale, se hanno compiuto i 18 anni e non sono sotto curatela generale o mandato precauzionale a causa di durevole incapacità di discernimento:[^34]
 
 - a. gli Svizzeri d’ambo i sessi domiciliati nel Comune;
 - b. gli stranieri d’ambo i sessi domiciliati nel Comune autorizzati a risiedere in Svizzera da almeno dieci anni e domiciliati nel Cantone da almeno tre.
@@ -1509,7 +1521,7 @@ Fanno parte del corpo elettorale comunale, se hanno compiuto i 18 anni e non son
 
 <sup>2</sup> Essi sono eletti di norma secondo il sistema proporzionale; si applica il quorum previsto dall’articolo 93 capoverso 4.
 
-<sup>3</sup> Nei Comuni con meno di 3000 abitanti il regolamento comunale può prevedere che l’elezione si svolga secondo il sistema maggioritario.[^32]
+<sup>3</sup> Nei Comuni con meno di 3000 abitanti il regolamento comunale può prevedere che l’elezione si svolga secondo il sistema maggioritario.[^35]
 
 ##### Composizione del Consiglio generale
 
@@ -1586,7 +1598,7 @@ Il Municipio è composto di almeno tre membri, fra cui il sindaco in veste di pr
 
 <sup>4</sup> Qualsiasi aggregazione richiede il consenso del corpo elettorale di ciascun Comune coinvolto. Le votazioni nei diversi Comuni si svolgono simultaneamente.
 
-<sup>5</sup> In deroga agli articoli 144 e 148, in caso di aggregazione di Comuni, la durata dei mandati dei membri del Consiglio comunale e dei Municipi dei Comuni coinvolti può essere prolungata senza elezione fino all’entrata in vigore dell’aggregazione medesima, se questa ha luogo entro sei mesi dal termine di tali mandati.[^33]
+<sup>5</sup> In deroga agli articoli 144 e 148, in caso di aggregazione di Comuni, la durata dei mandati dei membri del Consiglio comunale e dei Municipi dei Comuni coinvolti può essere prolungata senza elezione fino all’entrata in vigore dell’aggregazione medesima, se questa ha luogo entro sei mesi dal termine di tali mandati.[^36]
 
 #### Diritto d’iniziativa e procedura
 
@@ -1684,6 +1696,8 @@ Ogni spesa deve avere una base legale.
 
 <sup>1</sup> Per conseguire i loro scopi, lo Stato e i Comuni possono partecipare a persone giuridiche o istituirne. La legge stabilisce le modalità di controllo di queste persone giuridiche.
 
+<sup>1bis</sup> Lo Stato e i Comuni provvedono affinché queste persone giuridiche conducano le loro attività in modo da contribuire almeno al rispetto degli impegni della Svizzera nell’ambito della lotta contro il riscaldamento climatico e le perturbazioni che ne derivano.[^37]
+
 <sup>2</sup> Gli istituti assicurativi creati dallo Stato sono gestiti in modo autonomo; i loro capitali rimangono di proprietà degli assicurati.
 
 ### Gestione finanziaria
@@ -1712,7 +1726,7 @@ Ogni spesa deve avere una base legale.
 
 <sup>2</sup> I provvedimenti che richiedano modifiche di rango legislativo sono sottoposti al voto del corpo elettorale. Per ciascuno di questi provvedimenti, nella votazione la modifica legislativa proposta è contrapposta a un aumento di effetto equivalente dell’aliquota dell’imposta cantonale diretta.
 
-## Capitolo II.[^34] Vigilanza e controllo delle finanze
+## Capitolo II.[^38] Vigilanza e controllo delle finanze
 
 ###### Art. 166
 
@@ -1856,7 +1870,7 @@ La legislazione di applicazione richiesta dal rinnovo delle autorità dev’esse
 
 <sup>3</sup> Sino all’entrata in vigore della nuova suddivisione territoriale del Cantone (art. 179 n. 5), i circondari elettorali sono quelli designati dagli articoli 45 e 45*a* della legge del 16 maggio 1989 sull’esercizio dei diritti politici, nel tenore dell’8 giugno 1997. Ogni distretto dispone di almeno due seggi.
 
-<sup>4</sup> Il mandato dei giudici e dei giudici supplenti del Tribunale cantonale e del Tribunale amministrativo è prorogato fino al 31 dicembre 2007.[^35]
+<sup>4</sup> Il mandato dei giudici e dei giudici supplenti del Tribunale cantonale e del Tribunale amministrativo è prorogato fino al 31 dicembre 2007.[^39]
 
 ## Disposizioni transitorie <br>particolari
 
@@ -1874,7 +1888,7 @@ L’assicurazione cantonale maternità deve entrare in vigore il più tardi tre 
 
 La legislazione di applicazione del titolo VI *Comuni e distretti* dev’essere emanata entro due anni dall’entrata in vigore della presente Costituzione.
 
-#### 3bis.[^36]
+#### 3bis.[^40]
 
 La legislazione di applicazione richiesta dall’articolo 129 dev’essere emanata il più tardi alla scadenza del termine che l’articolo 130 della legge federale del 17 giugno 2005 sul Tribunale federale prevede per l’adattamento delle disposizioni cantonali in materia civile e penale.
 
@@ -1890,7 +1904,7 @@ Entro dieci anni dall’entrata in vigore della presente Costituzione, il Consig
 
 Fintanto che la nuova legge sulle finanze non sarà entrata in vigore, rimangono applicabili i capoversi dal 2 al 4 dell’articolo 48 della Costituzione del 1° marzo 1885.
 
-#### 7.[^37] …
+#### 7.[^41] …
 
 #### ad art. 13 e 14 della Costituzione del 1° marzo 1885
 
@@ -1902,9 +1916,25 @@ Sono fatti salvi, sotto l’arbitrato del Consiglio di Stato, i diritti consuetu
 
 ## Disposizione transitoria della revisione parziale del <br>25 settembre 2022
 
-###### Art. 179a[^38]
+###### Art. 179a[^42]
 
 La durata del mandato dei giudici cantonali e del procuratore generale è prorogata fino al 31 dicembre 2024.
+
+## Disposizione transitoria dell’articolo 52b
+
+###### Art. 179b[^43]
+
+<sup>1</sup> Nell’espletamento dei loro compiti, lo Stato e i Comuni devono raggiungere un bilancio di climatico neutro entro il 2050. A tale scopo elaborano piani d’azione con obiettivi intermedi per il 2030 e il 2040.
+
+<sup>2</sup> Per contribuire a raggiungere un bilancio climatico neutro entro il 2050, le casse pensioni di diritto pubblico dello Stato e dei Comuni adottano ogni cinque anni strategie in materia di investimenti responsabili e rispettosi del clima.
+
+## Disposizione transitoria dell’articolo 162 capoverso 1<sup>bis</sup>
+
+###### Art. 179c[^44]
+
+<sup>1</sup> Lo Stato e i Comuni provvedono affinché le persone giuridiche ai sensi dell’articolo 162 capoverso 1 elaborino piani d’azione per la riduzione massiccia dei flussi finanziari e degli investimenti che contravvengono agli obiettivi climatici internazionali della Svizzera (disinvestimento in energie fossili), con obiettivi intermedi per il 2030 e il 2040.
+
+<sup>2</sup> Lo Stato e i Comuni provvedono affinché gli importi derivanti dal suddetto disinvestimento siano reinvestiti in attività conformi ai principi sanciti dall’articolo 52*b* e che siano al contempo socialmente responsabili.
 
 ## Iniziative <br>e referendum
 
@@ -2046,6 +2076,13 @@ Chiesa (e) e comunità religiose 169
 - [tab] – riconoscimento di Chiesa
   - [tab] – cattolica romana 169
   - [tab] – evangelica riformata 169
+
+Clima
+
+- [tab] – bilancio climatico 179*b*
+- [tab] – partecipazioni 162, 179*c*
+- [tab] – protezione 52
+- [tab] – scopi e principi dello Stato 6
 
 Commissione (i)
 
@@ -2272,7 +2309,7 @@ Costituzione
   - [tab] – del Cantone 1
   - [tab] – in materia legislativa 120
 - [tab] – compiti attribuiti ai Comuni dalla 138
-- [tab] – disposizioni transitorie e finali 175
+- [tab] – disposizioni transitorie e finali 175, 179*a*–179*c*
 - [tab] – forma dell'iniziativa popolare 79
 - [tab] – referendum obbligatorio 83
 - [tab] – revisione
@@ -2604,6 +2641,22 @@ Proprietà
 - [tab] – partecipazioni 162
 - [tab] – promozione dell’accesso alla 67
 
+Protezione
+
+- [tab] – dal fumo passivo 65*a*
+- [tab] – dei fanciulli e dei giovani 13
+- [tab] – del clima 52*b*
+- [tab] – del clima e della biodiversità 6
+- [tab] – del patrimonio naturale e culturale 52*a*
+- [tab] – dell’infanzia, della gioventù e delle persone affette da dipendenza 63
+- [tab] – della buona fede 11
+- [tab] – della natura 52*a*
+- [tab] – della propria salute 65
+- [tab] – della sfera privata e dei dati personali 15
+- [tab] – di diritti fondamentali altrui 38
+- [tab] – di Lavaux 52*a*
+- [tab] – socile 60
+
 Pubblicità
 
 - [tab] – delle sedute del Gran Consiglio 96
@@ -2833,39 +2886,45 @@ Voto
 
 [^1]: Accettata nella votazione popolare del 22 set. 2002, in vigore dal 14 apr. 2003. Garanzia dell’AF del 24 set. 2003 (FF 2003 5993 3058). Dal testo originale francese.
 [^2]: La presente pubblicazione si basa sulle modifiche contenute nei messaggi concernenti il conferimento della garanzia federale pubblicati nel FF. Può divergere temporaneamente dalla versione pubblicata nella raccolta cantonale delle leggi.
-[^3]: Accettato nella votazione popolare del 27 nov. 2005, in vigore dal 27 nov. 2005. Garanzia dell’AF del 18 giu. 2007 (FF 2007 4533 art. 1 n. 5 593).
-[^4]: Accettato nella votazione popolare del 27 set. 2009, in vigore dal 27 set. 2009. Garanzia dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 3, 2010 4295).
-[^5]: Accettata nella votazione popolare del 27 set. 2009, in vigore dal 27 set. 2009. Garanzia dell’AF dell’11 mar. 2020 (2020 4199 art. 3 137).
-[^6]: Accettato nella votazione popolare del 30 nov. 2008, in vigore dal 30 nov. 2008. Garanzia dell’AF del 10 dic. 2009 (FF 2009 7985 art. 1 n. 3 5165).
-[^7]: Accettato nella votazione popolare del 25 nov. 2012, in vigore dal 25 nov. 2012. Garanzia dell’AF del 24 set. 2014 (FF 2014 6817 art. 1 n. 7 3183).
-[^8]: Accettato nella votazione popolare del 9 giu. 2013, in vigore dal 10 giu. 2013. Garanzia dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 9, 2014 7845).
-[^9]: Accettato nella votazione popolare del 9 giu. 2013, in vigore dal 10 giu. 2013. Garanzia dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 9, 2014 7845).
-[^10]: Accettato nella votazione popolare del 25 set. 2022, in vigore dal 25 set. 2022. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 7, 1495).
-[^11]: Accettato nella votazione popolare del 25 set. 2022, in vigore dal 25 set. 2022. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 7, 1495).
-[^12]: Accettato nella votazione popolare del 25 set. 2022, in vigore dal 25 set. 2022. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 7, 1495).
+[^3]: Accettato nella votazione popolare del 18 giu. 2023, in vigore dal 18 giu. 2023. Garanzia dell’AF del 18 set. 2024 (FF 2024 2375 art. 2,1245).
+[^4]: Accettato nella votazione popolare del 18 giu. 2023, in vigore dal 18 giu. 2023. Garanzia dell’AF del 18 set. 2024 (FF 2024 2375 art. 2,1245).
+[^5]: Accettato nella votazione popolare del 27 nov. 2005, in vigore dal 27 nov. 2005. Garanzia dell’AF del 18 giu. 2007 (FF 2007 4533 art. 1 n. 5 593).
+[^6]: Accettato nella votazione popolare del 18 giu. 2023, in vigore dal 18 giu. 2023. Garanzia dell’AF del 18 set. 2024 (FF 2024 2375 art. 2,1245).
+[^7]: Accettato nella votazione popolare del 27 set. 2009, in vigore dal 27 set. 2009. Garanzia dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 3, 2010 4295).
+[^8]: Accettata nella votazione popolare del 27 set. 2009, in vigore dal 27 set. 2009. Garanzia dell’AF dell’11 mar. 2020 (2020 4199 art. 3 137).
+[^9]: Accettato nella votazione popolare del 30 nov. 2008, in vigore dal 30 nov. 2008. Garanzia dell’AF del 10 dic. 2009 (FF 2009 7985 art. 1 n. 3 5165).
+[^10]: Accettato nella votazione popolare del 25 nov. 2012, in vigore dal 25 nov. 2012. Garanzia dell’AF del 24 set. 2014 (FF 2014 6817 art. 1 n. 7 3183).
+[^11]: Accettato nella votazione popolare del 9 giu. 2013, in vigore dal 10 giu. 2013. Garanzia dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 9, 2014 7845).
+[^12]: Accettato nella votazione popolare del 9 giu. 2013, in vigore dal 10 giu. 2013. Garanzia dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 9, 2014 7845).
 [^13]: Accettato nella votazione popolare del 25 set. 2022, in vigore dal 25 set. 2022. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 7, 1495).
-[^14]: Accettato nella votazione popolare del 27 nov. 2005, in vigore dal 27 nov. 2005. Garanzia dell’AF del 18 giu. 2007 (FF 2007 4533 art. 1 n. 5 593).
-[^15]: Accettato nella votazione popolare del 9 giu. 2013, in vigore dal 10 giu. 2013. Garanzia dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 9, 2014 7845).
-[^16]: Accettato nella votazione popolare del 27 set. 2009. Garanzia dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 3, 2010 4295). Abrogato nella votazione popolare del 25 set. 2022, con effetto dal 25 set. 2022. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 7, 1495).
-[^17]: Accettato nella votazione popolare del 25 set. 2022, in vigore dal 25 set. 2022. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 7, 1495).
-[^18]: Accettato nella votazione popolare del 25 set. 2022, in vigore dal 25 set. 2022. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 7, 1495).
-[^19]: Accettato nella votazione popolare del 25 set. 2022, in vigore dal 25 set. 2022. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 7, 1495).
+[^14]: Accettato nella votazione popolare del 25 set. 2022, in vigore dal 25 set. 2022. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 7, 1495).
+[^15]: Accettato nella votazione popolare del 25 set. 2022, in vigore dal 25 set. 2022. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 7, 1495).
+[^16]: Accettato nella votazione popolare del 25 set. 2022, in vigore dal 25 set. 2022. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 7, 1495).
+[^17]: Accettato nella votazione popolare del 27 nov. 2005, in vigore dal 27 nov. 2005. Garanzia dell’AF del 18 giu. 2007 (FF 2007 4533 art. 1 n. 5 593).
+[^18]: Accettato nella votazione popolare del 9 giu. 2013, in vigore dal 10 giu. 2013. Garanzia dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 9, 2014 7845).
+[^19]: Accettato nella votazione popolare del 27 set. 2009. Garanzia dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 3, 2010 4295). Abrogato nella votazione popolare del 25 set. 2022, con effetto dal 25 set. 2022. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 7, 1495).
 [^20]: Accettato nella votazione popolare del 25 set. 2022, in vigore dal 25 set. 2022. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 7, 1495).
 [^21]: Accettato nella votazione popolare del 25 set. 2022, in vigore dal 25 set. 2022. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 7, 1495).
 [^22]: Accettato nella votazione popolare del 25 set. 2022, in vigore dal 25 set. 2022. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 7, 1495).
 [^23]: Accettato nella votazione popolare del 25 set. 2022, in vigore dal 25 set. 2022. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 7, 1495).
 [^24]: Accettato nella votazione popolare del 25 set. 2022, in vigore dal 25 set. 2022. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 7, 1495).
-[^25]: Accettato nella votazione popolare del 30 nov. 2008, in vigore dal 30 nov. 2008. Garanzia dell’AF del 10 dic. 2009 (FF 2009 7985 art. 1 n. 3 5165).
+[^25]: Accettato nella votazione popolare del 25 set. 2022, in vigore dal 25 set. 2022. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 7, 1495).
 [^26]: Accettato nella votazione popolare del 25 set. 2022, in vigore dal 25 set. 2022. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 7, 1495).
 [^27]: Accettato nella votazione popolare del 25 set. 2022, in vigore dal 25 set. 2022. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 7, 1495).
-[^28]: Abrogato nella votazione popolare del 25 set. 2022, con effetto dal 25 set. 2022. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 7, 1495).
-[^29]: Accettata nella votazione popolare del 25 set. 2022, in vigore dal 25 set. 2022. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 7, 1495).
-[^30]: Accettata nella votazione popolare del 25 set. 2022, in vigore dal 25 set. 2022. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 7, 1495).
-[^31]: Accettato nella votazione popolare del 14 apr. 2014, in vigore dal 25 nov. 2012. Garanzia dell’AF del 24 set. 2014 (FF 2014 6817 art. 1 n. 7 3183).
-[^32]: Accettato nella votazione popolare del 4 set. 2011, in vigore dal 4 set. 2011. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2249 art. 1 n. 5, 2012 7501).
-[^33]: Accettato nella votazione popolare del 26 set. 2010, in vigore dal 26 set. 2010. Garanzia dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 6, 2011 7145).
-[^34]: Accettato nella votazione popolare del 9 giu. 2013, in vigore dal 10 giu. 2013. Garanzia dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 9, 2014 7845).
-[^35]: Accettato nella votazione popolare del 27 nov. 2005, in vigore dal 27 nov. 2005. Garanzia dell’AF del 18 giu. 2007 (FF 2007 4533 art. 1 n. 5 593).
-[^36]: Accettato nella votazione popolare del 21 ott. 2007, in vigore dal 21 ott. 2007. Garanzia dell’AF del 10 dic. 2009 (FF 2009 7985 art. 1 n. 3 5165).
-[^37]: Abrogato nella votazione popolare del 9 giu. 2013, con effetto dal 10 giu. 2013. Garanzia dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 9, 2014 7845).
-[^38]: Accettato nella votazione popolare del 25 set. 2022, in vigore dal 25 set. 2022. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 7, 1495).
+[^28]: Accettato nella votazione popolare del 30 nov. 2008, in vigore dal 30 nov. 2008. Garanzia dell’AF del 10 dic. 2009 (FF 2009 7985 art. 1 n. 3 5165).
+[^29]: Accettato nella votazione popolare del 25 set. 2022, in vigore dal 25 set. 2022. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 7, 1495).
+[^30]: Accettato nella votazione popolare del 25 set. 2022, in vigore dal 25 set. 2022. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 7, 1495).
+[^31]: Abrogato nella votazione popolare del 25 set. 2022, con effetto dal 25 set. 2022. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 7, 1495).
+[^32]: Accettata nella votazione popolare del 25 set. 2022, in vigore dal 25 set. 2022. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 7, 1495).
+[^33]: Accettata nella votazione popolare del 25 set. 2022, in vigore dal 25 set. 2022. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 7, 1495).
+[^34]: Accettato nella votazione popolare del 14 apr. 2014, in vigore dal 25 nov. 2012. Garanzia dell’AF del 24 set. 2014 (FF 2014 6817 art. 1 n. 7 3183).
+[^35]: Accettato nella votazione popolare del 4 set. 2011, in vigore dal 4 set. 2011. Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2249 art. 1 n. 5, 2012 7501).
+[^36]: Accettato nella votazione popolare del 26 set. 2010, in vigore dal 26 set. 2010. Garanzia dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 6, 2011 7145).
+[^37]: Accettato nella votazione popolare del 18 giu. 2023, in vigore dal 18 giu. 2023. Garanzia dell’AF del 18 set. 2024 (FF 2024 2375 art. 2,1245).
+[^38]: Accettato nella votazione popolare del 9 giu. 2013, in vigore dal 10 giu. 2013. Garanzia dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 9, 2014 7845).
+[^39]: Accettato nella votazione popolare del 27 nov. 2005, in vigore dal 27 nov. 2005. Garanzia dell’AF del 18 giu. 2007 (FF 2007 4533 art. 1 n. 5 593).
+[^40]: Accettato nella votazione popolare del 21 ott. 2007, in vigore dal 21 ott. 2007. Garanzia dell’AF del 10 dic. 2009 (FF 2009 7985 art. 1 n. 3 5165).
+[^41]: Abrogato nella votazione popolare del 9 giu. 2013, con effetto dal 10 giu. 2013. Garanzia dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 9, 2014 7845).
+[^42]: Accettato nella votazione popolare del 25 set. 2022, in vigore dal 25 set. 2022. Garanzia dell’AF del 20 set. 2023 (FF 2023 2331 art. 7, 1495).
+[^43]: Accettato nella votazione popolare del 18 giu. 2023, in vigore dal 18 giu. 2023. Garanzia dell’AF del 18 set. 2024 (FF 2024 2375 art. 2,1245).
+[^44]: Accettato nella votazione popolare del 18 giu. 2023, in vigore dal 18 giu. 2023. Garanzia dell’AF del 18 set. 2024 (FF 2024 2375 art. 2,1245).
