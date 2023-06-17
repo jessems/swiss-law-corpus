@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "101.01"
 title: "CONSTITUTION du Canton de Vaud"
 lang: "fr"
-version: "2022-09-25"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/9a298c89-ab91-4186-b117-8fb0339384e6/html"
+version: "2023-06-18"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/ee00da9f-a3f1-4298-be7c-234bc56ffcf3/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18476"
 format: "portal-html"
 ---
@@ -81,6 +81,7 @@ le peuple du Canton de Vaud se donne la Constitution suivante :
 - b. l'intégration harmonieuse de chacun au corps social;
 - c. la préservation des bases physiques de la vie et la conservation durable des ressources naturelles;
 - d. la sauvegarde des intérêts des générations futures.
+- e. la protection du climat et de la biodiversité ainsi que la lutte contre le réchauffement climatique et les dérèglements qu'il génère.
 
 <sup>2</sup> Dans ses activités, il :
 
@@ -89,6 +90,7 @@ le peuple du Canton de Vaud se donne la Constitution suivante :
 - c. fait prévaloir la justice et la paix, et soutient les efforts de prévention des conflits;
 - d. reconnaît les familles comme éléments de base de la société;
 - e. veille à une représentation équilibrée des femmes et des hommes au sein des autorités.
+- f. tient compte de l'urgence environnementale.
 
 ###### Art. 7 Principes de l'activité de l'Etat régie par le droit
 
@@ -416,6 +418,14 @@ le peuple du Canton de Vaud se donne la Constitution suivante :
 
 <sup>3</sup> La loi d'application[^5] respecte strictement le périmètre en vigueur, notamment par le maintien de l'aire viticole et du caractère traditionnel des villages et hameaux.
 
+###### Art. 52b Protection du climat[^6]
+
+<sup>1</sup> Dans l'exercice de leurs tâches, l'Etat et les communes veillent à la protection du climat et luttent contre le réchauffement climatique et les dérèglements qu'il génère.
+
+<sup>2</sup> Afin d'accomplir cet objectif, l'Etat et les communes réduisent significativement les impacts climatiques négatifs de chacune de leurs politiques.
+
+<sup>3</sup> Les caisses de pension de l'Etat et des communes relevant du droit public concourent également à la réalisation de cet objectif.
+
 ###### Art. 53 Culture et création artistique
 
 <sup>1</sup> L'Etat et les communes encouragent et soutiennent la vie culturelle ainsi que la création artistique.
@@ -468,7 +478,7 @@ le peuple du Canton de Vaud se donne la Constitution suivante :
 
 ## Chapitre VII Politique sociale et santé publique
 
-###### Art. 60 Protection sociale[^6]
+###### Art. 60 Protection sociale[^7]
 
 <sup>1</sup> L'Etat et les communes assurent à chaque personne habitant le canton les conditions d'une vie digne :
 
@@ -494,7 +504,7 @@ le peuple du Canton de Vaud se donne la Constitution suivante :
 
 <sup>3</sup> L'Etat organise la protection de l'enfance, de la jeunesse et des personnes dépendantes.
 
-###### Art. 63a Ecole à journée continue[^7]
+###### Art. 63a Ecole à journée continue[^8]
 
 <sup>1</sup> En collaboration avec l'Etat et les partenaires privés, les communes organisent un accueil parascolaire surveillé, facultatif pour les familles, sous formed'école à journée continue dans les locaux scolaires ou à proximité, pendant toute la durée de la scolarité obligatoire.
 
@@ -510,7 +520,7 @@ le peuple du Canton de Vaud se donne la Constitution suivante :
 
 <sup>2</sup> Il encourage le congé parental.
 
-###### Art. 65 Santé publique[^8]
+###### Art. 65 Santé publique[^9]
 
 <sup>1</sup> L'Etat coordonne et organise le système de santé.
 
@@ -528,7 +538,7 @@ d. soutiennent les institutions publiques et privées actives dans la préventio
 
 <sup>3</sup> L'Etat et les communes portent une attention particulière à toute personne vulnérable, dépendante, handicapée ou en fin de vie.
 
-###### Art. 65a Protection contre la fumée passive[^9]
+###### Art. 65a Protection contre la fumée passive[^10]
 
 <sup>1</sup> Afin de protéger l'ensemble de la population, il est interdit de fumer dans les lieux publics intérieurs ou fermés.
 
@@ -536,7 +546,7 @@ d. soutiennent les institutions publiques et privées actives dans la préventio
 
 - a. tous les bâtiments ou locaux publics dépendant de l'Etat et des communes ainsi que de toutes autres institutions de caractère public ;
 - b. tous les bâtiments ou locaux ouverts au public, notamment ceux affectés à des activités médicales, hospitalières, para-hospitalières, culturelles, récréatives, sportives ainsi qu'à des activités de formation, de loisirs, de rencontres, d'exposition ;
-- c. tous les établissements au sens de la législation sur les auberges et débits de boissons[^10] sous réserve de l'aménagement de fumoirs fermés, sans service et disposant d'un système de ventilation adéquat ;
+- c. tous les établissements au sens de la législation sur les auberges et débits de boissons[^11] sous réserve de l'aménagement de fumoirs fermés, sans service et disposant d'un système de ventilation adéquat ;
 - d. les transports publics et les autres transports professionnels de personnes ;
 - e. les autres lieux ouverts au public tels que définis par la loi.
 
@@ -568,7 +578,7 @@ d. soutiennent les institutions publiques et privées actives dans la préventio
 
 <sup>2</sup> La procédure est rapide et gratuite.
 
-<sup>3</sup> La loi[^11] règle la durée de résidence exigée et la procédure; elle prévoit une instance de recours.
+<sup>3</sup> La loi[^12] règle la durée de résidence exigée et la procédure; elle prévoit une instance de recours.
 
 ## Chapitre IX Vie associative et bénévolat
 
@@ -608,19 +618,19 @@ d. soutiennent les institutions publiques et privées actives dans la préventio
 
 ## Chapitre I Droits politiques
 
-###### Art. 74 Corps électoral[^12]
+###### Art. 74 Corps électoral[^13]
 
 <sup>1</sup> Font partie du corps électoral cantonal les Suissesses et les Suisses domiciliés dans le canton qui sont âgés de dix-huit ans révolus et ne sont pas protégés par une curatelle de portée générale ou un mandat pour cause d'inaptitude, en raison d'une incapacité durable de discernement.
 
-<sup>2</sup> La loi[^13] prévoit une procédure simple permettant à la personne visée par l'alinéa 1er in fine d'obtenir, en prouvant qu'elle est capable de discernement, son intégration ou sa réintégration dans le corps électoral.
+<sup>2</sup> La loi[^14] prévoit une procédure simple permettant à la personne visée par l'alinéa 1er in fine d'obtenir, en prouvant qu'elle est capable de discernement, son intégration ou sa réintégration dans le corps électoral.
 
-###### Art. 75 Contenu des droits politiques[^14]
+###### Art. 75 Contenu des droits politiques[^15]
 
 <sup>1</sup> Les droits politiques ont pour objet la participation aux élections et votations, l'éligibilité et la signature des demandes d'initiative et de référendum.
 
 ###### Art. 76 Exercice des droits politiques
 
-<sup>1</sup> La loi[^13] règle l'exercice des droits politiques.
+<sup>1</sup> La loi[^14] règle l'exercice des droits politiques.
 
 <sup>2</sup> Elle prévoit que les votes blancs, qui font l'objet d'un décompte distinct dans les élections et votations, sont pris en compte dans le calcul de la majorité absolue pour les élections au système majoritaire.
 
@@ -655,7 +665,7 @@ d. soutiennent les institutions publiques et privées actives dans la préventio
 
 <sup>2</sup> Elle aboutit si elle a recueilli, dans un délai de quatre mois, 12'000 signatures ou 18'000 si elle vise la révision totale de la Constitution.
 
-###### Art. 80 Validité de l'initiative[^15]
+###### Art. 80 Validité de l'initiative[^16]
 
 <sup>1</sup> Avant d'autoriser la récolte de signatures, le Conseil d'Etat valide les initiatives. Il constate la nullité de celles qui:
 
@@ -666,7 +676,7 @@ d. soutiennent les institutions publiques et privées actives dans la préventio
 
 ###### Art. 81 Procédure
 
-<sup>1</sup> La loi[^13] règle le mode de traitement de l'initiative par le Grand Conseil et la procédure de vote populaire lorsqu'un contre-projet est opposé à l'initiative.
+<sup>1</sup> La loi[^14] règle le mode de traitement de l'initiative par le Grand Conseil et la procédure de vote populaire lorsqu'un contre-projet est opposé à l'initiative.
 
 <sup>2</sup> Les articles 173 et 174 sur la révision de la Constitution sont réservés.
 
@@ -689,7 +699,7 @@ d. soutiennent les institutions publiques et privées actives dans la préventio
 
 <sup>2</sup> Sont en outre soumises au vote du corps électoral les mesures d'assainissement financier prévues par l'article 165, alinéa 2.
 
-###### Art. 84 Référendum facultatif[^16]
+###### Art. 84 Référendum facultatif[^17]
 
 <sup>1</sup> Sont sujets au référendum facultatif :
 
@@ -705,7 +715,7 @@ d. soutiennent les institutions publiques et privées actives dans la préventio
 - e. les naturalisations;
 - f. les droits d'initiative et de référendum exercés par le Grand Conseil en vertu du droit fédéral.
 
-<sup>3</sup> La demande de référendum aboutit si elle a recueilli 12'000 signatures dans un délai de 60 jours dès la publication de l'acte. La loi[^13] prolonge ce délai pour tenir compte de la difficulté de récolte de signatures à certaines périodes de l'année.
+<sup>3</sup> La demande de référendum aboutit si elle a recueilli 12'000 signatures dans un délai de 60 jours dès la publication de l'acte. La loi[^14] prolonge ce délai pour tenir compte de la difficulté de récolte de signatures à certaines périodes de l'année.
 
 ## Chapitre IV Participation à la vie publique
 
@@ -747,7 +757,7 @@ d. soutiennent les institutions publiques et privées actives dans la préventio
 - b. le pouvoir exécutif;
 - c. le pouvoir judiciaire.
 
-###### Art. 90 Incompatibilités[^17]
+###### Art. 90 Incompatibilités[^18]
 
 <sup>1</sup> Les fonctions de membres du Grand Conseil, du Conseil d'Etat, d'une autorité judiciaire, du Ministère public et de la Cour des comptes ainsi que celle de médiatrice ou médiateur sont incompatibles. La loi peut prévoir des exceptions pour les membres non permanents d'une autorité judiciaire.
 
@@ -773,7 +783,7 @@ d. soutiennent les institutions publiques et privées actives dans la préventio
 
 <sup>1</sup> Le Grand Conseil est composé de cent cinquante députés, élus pour une durée de cinq ans.
 
-###### Art. 93 Mode d'élection, arrondissements électoraux et quorum[^18]
+###### Art. 93 Mode d'élection, arrondissements électoraux et quorum[^19]
 
 <sup>1</sup> Les membres du Grand Conseil sont élus par le corps électoral selon le système proportionnel.
 
@@ -801,7 +811,7 @@ d. soutiennent les institutions publiques et privées actives dans la préventio
 
 <sup>1</sup> Les séances du Grand Conseil sont publiques.
 
-<sup>2</sup> Le Grand Conseil peut décider le huis clos dans les cas prévus par la loi[^19] .
+<sup>2</sup> Le Grand Conseil peut décider le huis clos dans les cas prévus par la loi[^20] .
 
 ###### Art. 97 Groupes politiques
 
@@ -819,7 +829,7 @@ d. soutiennent les institutions publiques et privées actives dans la préventio
 
 ###### Art. 100 Immunité
 
-<sup>1</sup> Les membres du Grand Conseil s'expriment librement au sein de celui-ci ou devant ses organes. Ils ne peuvent être poursuivis pour leurs déclarations que dans les formes prévues par la loi[^20] .
+<sup>1</sup> Les membres du Grand Conseil s'expriment librement au sein de celui-ci ou devant ses organes. Ils ne peuvent être poursuivis pour leurs déclarations que dans les formes prévues par la loi[^21] .
 
 ###### Art. 101 Droit des députés
 
@@ -861,7 +871,7 @@ d. soutiennent les institutions publiques et privées actives dans la préventio
 
 <sup>3</sup> Le Grand Conseil approuve, chaque année, les comptes de l'Etat.
 
-###### Art. 106 Elections[^21]
+###### Art. 106 Elections[^22]
 
 <sup>1</sup> Le Grand Conseil élit :
 
@@ -874,7 +884,7 @@ d. soutiennent les institutions publiques et privées actives dans la préventio
 
 <sup>2</sup> Il désigne les membres de la commission de présentation judiciaire prévue aux articles 131 et 166.
 
-###### Art. 107 Haute surveillance[^22]
+###### Art. 107 Haute surveillance[^23]
 
 <sup>1</sup> Le Grand Conseil exerce la haute surveillance sur l'activité du Conseil d'Etat, sur celle du Conseil de la magistrature, ainsi qu'au travers de ce dernier, sur la gestion du Tribunal cantonal et du Ministère public. L'indépendance des jugements est réservée.
 
@@ -882,7 +892,7 @@ d. soutiennent les institutions publiques et privées actives dans la préventio
 
 <sup>3</sup> Il peut décider à tout moment d'enquêter sur un point particulier de l'activité du Conseil d'Etat.
 
-###### Art. 108 Participations[^23]
+###### Art. 108 Participations[^24]
 
 <sup>1</sup> Le Grand Conseil décide de la participation de l'Etat aux personnes morales.
 
@@ -923,7 +933,7 @@ d. soutiennent les institutions publiques et privées actives dans la préventio
 
 ### Section II Composition
 
-###### Art. 113 Composition, durée de la charge[^24]
+###### Art. 113 Composition, durée de la charge[^25]
 
 <sup>1</sup> Le Conseil d'Etat se compose de sept membres élus pour une durée de cinq ans.
 
@@ -945,7 +955,7 @@ d. soutiennent les institutions publiques et privées actives dans la préventio
 
 <sup>1</sup> Le Conseil d'Etat est une autorité collégiale.
 
-<sup>2</sup> Il s'organise librement dans le cadre de la loi[^25] .
+<sup>2</sup> Il s'organise librement dans le cadre de la loi[^26] .
 
 ###### Art. 117 Système départemental et direction de l'administration
 
@@ -955,7 +965,7 @@ d. soutiennent les institutions publiques et privées actives dans la préventio
 
 ###### Art. 118 Conférence des affaires fédérales
 
-<sup>1</sup> Le Conseil d'Etat et la députation vaudoise aux Chambres fédérales - ou une délégation de celle-ci - constituent, selon les modalités fixées par la loi[^25], une commission permanente d'échange d'informations relatives aux affaires fédérales, dénommée « Conférence des affaires fédérales ».
+<sup>1</sup> Le Conseil d'Etat et la députation vaudoise aux Chambres fédérales - ou une délégation de celle-ci - constituent, selon les modalités fixées par la loi[^26], une commission permanente d'échange d'informations relatives aux affaires fédérales, dénommée « Conférence des affaires fédérales ».
 
 ### Section IV Compétences
 
@@ -1003,9 +1013,9 @@ d. soutiennent les institutions publiques et privées actives dans la préventio
 
 <sup>2</sup> La loi fixe la procédure de ratification par le Grand Conseil.
 
-### Section V ...[^26]
+### Section V ...[^27]
 
-###### Art. 125a ...[^27]
+###### Art. 125a ...[^28]
 
 <sup>1</sup> ...
 
@@ -1015,11 +1025,11 @@ d. soutiennent les institutions publiques et privées actives dans la préventio
 
 <sup>4</sup> ...
 
-## Chapitre IV Tribunaux et Ministère public[^28]
+## Chapitre IV Tribunaux et Ministère public[^29]
 
 ### Section I Principes généraux
 
-###### Art. 126 Indépendance et impartialité[^29]
+###### Art. 126 Indépendance et impartialité[^30]
 
 <sup>1</sup> L'indépendance des tribunaux et du Ministère public est garantie.
 
@@ -1027,13 +1037,13 @@ d. soutiennent les institutions publiques et privées actives dans la préventio
 
 <sup>3</sup> Ils ne peuvent pas exercer, en sus de leur fonction judiciaire, une activité de nature à gêner leur indépendance ou à créer une apparence de partialité. Les règles relatives à la composition des tribunaux paritaires sont réservées.
 
-###### Art. 127 Organisation judiciaire, interdiction des juridictions d'exception[^30]
+###### Art. 127 Organisation judiciaire, interdiction des juridictions d'exception[^31]
 
 <sup>1</sup> La loi détermine le nombre, l'organisation et les compétences des tribunaux et du Ministère public.
 
 <sup>2</sup> Il ne peut être instauré de juridictions d'exception, sous quelque dénomination que ce soit.
 
-###### Art. 128 Célérité et qualité de la justice[^31]
+###### Art. 128 Célérité et qualité de la justice[^32]
 
 <sup>1</sup> Le Grand Conseil accorde aux autorités judiciaires et au Ministère public des moyens suffisants pour garantir la célérité et la qualité de la justice.
 
@@ -1043,7 +1053,7 @@ d. soutiennent les institutions publiques et privées actives dans la préventio
 
 <sup>2</sup> La loi veille à ce qu'il n'y ait pas plus de deux instances judiciaires cantonales à trancher le fond des litiges.
 
-###### Art. 129a Haute surveillance[^32]
+###### Art. 129a Haute surveillance[^33]
 
 <sup>1</sup> Sauf l'indépendance juridictionnelle, le Tribunal cantonal et le Ministère Public sont placés sous la haute surveillance du Grand Conseil.
 
@@ -1055,7 +1065,7 @@ d. soutiennent les institutions publiques et privées actives dans la préventio
 
 <sup>1</sup> Le Tribunal cantonal est l'autorité judiciaire supérieure du canton.
 
-###### Art. 131 Composition, élection des juges[^33]
+###### Art. 131 Composition, élection des juges[^34]
 
 <sup>1</sup> Les juges et les juges suppléants du Tribunal cantonal sont élus par le Grand Conseil, sur préavis du Conseil de la magistrature et d'une commission de présentation.
 
@@ -1067,7 +1077,7 @@ d. soutiennent les institutions publiques et privées actives dans la préventio
 
 <sup>5</sup> Les juges et juges suppléants du Tribunal cantonal sont élus pour une durée de cinq ans qui débute le 1er janvier de la troisième année suivant celle du renouvellement du Grand Conseil.
 
-###### Art. 132 Organisation et autonomie[^34]
+###### Art. 132 Organisation et autonomie[^35]
 
 <sup>1</sup> Le Tribunal cantonal est autonome en matière d'organisation, d'administration et de finances dans le cadre du budget adopté par le Grand Conseil.
 
@@ -1089,7 +1099,7 @@ d. soutiennent les institutions publiques et privées actives dans la préventio
 
 <sup>1</sup> Les juges du Tribunal cantonal peuvent exprimer des avis minoritaires dans les jugements et arrêts.
 
-###### Art. 135 ...[^35]
+###### Art. 135 ...[^36]
 
 <sup>1</sup> ...
 
@@ -1107,27 +1117,27 @@ d. soutiennent les institutions publiques et privées actives dans la préventio
 
 <sup>3</sup> Ses décisions sont publiées.
 
-### Section IV Ministère public[^36]
+### Section IV Ministère public[^37]
 
-###### Art. 136a Compétences[^37]
+###### Art. 136a Compétences[^38]
 
 <sup>1</sup> Le Ministère public est l'autorité chargée de mener l'instruction pénale et de soutenir l'accusation.
 
 <sup>2</sup> Il jouit d'une totale indépendance dans l'exercice de ses tâches légales.
 
-###### Art. 136b Organisation et autonomie[^38]
+###### Art. 136b Organisation et autonomie[^39]
 
 <sup>1</sup> Le Ministère public est autonome en matière d'organisation, d'administration et de finances dans le cadre du budget adopté par le Grand Conseil.
 
 <sup>2</sup> Chaque année, il soumet son budget et ses comptes au Grand Conseil, par l'intermédiaire du Conseil d'Etat.
 
-###### Art. 136c Élection du Procureur général et des procureurs généraux adjoints[^39]
+###### Art. 136c Élection du Procureur général et des procureurs généraux adjoints[^40]
 
 <sup>1</sup> L'article 131 s'applique par analogie à l'élection du Procureur général et des procureurs généraux adjoints.
 
-### Section V Conseil de la magistrature[^40]
+### Section V Conseil de la magistrature[^41]
 
-###### Art. 136d Conseil de la magistrature[^41]
+###### Art. 136d Conseil de la magistrature[^42]
 
 <sup>1</sup> Le Conseil de la magistrature assure la surveillance du Tribunal cantonal et du Ministère public ainsi que de leurs magistrats, dans le respect de leur indépendance juridictionnelle et de leur autonomie.
 
@@ -1151,7 +1161,7 @@ d. soutiennent les institutions publiques et privées actives dans la préventio
 
 ###### Art. 138 Tâches
 
-<sup>1</sup> Outre les tâches propres qu'elles accomplissent volontairement, les communes assument les tâches que la Constitution ou la loi[^42] leur attribuent. Elles veillent au bien-être de leurs habitants et à la préservation d'un cadre de vie durable.
+<sup>1</sup> Outre les tâches propres qu'elles accomplissent volontairement, les communes assument les tâches que la Constitution ou la loi[^43] leur attribuent. Elles veillent au bien-être de leurs habitants et à la préservation d'un cadre de vie durable.
 
 <sup>2</sup> L'Etat confie aux communes les tâches qu'elles sont mieux à même d'exécuter que lui.
 
@@ -1178,9 +1188,9 @@ d. soutiennent les institutions publiques et privées actives dans la préventio
 
 <sup>1</sup> Chaque commune est dotée d'une autorité délibérante, le conseil communal ou le conseil général, et d'une autorité exécutive, la municipalité.
 
-<sup>2</sup> La loi[^42] détermine à quelles conditions elle peut se doter d'un conseil communal ou d'un conseil général.
+<sup>2</sup> La loi[^43] détermine à quelles conditions elle peut se doter d'un conseil communal ou d'un conseil général.
 
-###### Art. 142 Droits politiques[^43]
+###### Art. 142 Droits politiques[^44]
 
 <sup>1</sup> Font partie du corps électoral communal, s'ils sont âgés de dix-huit ans révolus et ne sont pas protégés par une curatelle de portée générale ou un mandat pour cause d'inaptitude, en raison d'une incapacité durable de discernement :
 
@@ -1189,7 +1199,7 @@ d. soutiennent les institutions publiques et privées actives dans la préventio
 
 <sup>2</sup> Les droits politiques ont pour objet la participation aux élections et votations, l'éligibilité ainsi que la signature des demandes d'initiative et, dans les communes à conseil communal, de référendum.
 
-<sup>3</sup> La loi[^13] précise les modalités de l'exercice de ces droits. Les articles 74, alinéa 2 et 76, alinéa 2 s'appliquent.
+<sup>3</sup> La loi[^14] précise les modalités de l'exercice de ces droits. Les articles 74, alinéa 2 et 76, alinéa 2 s'appliquent.
 
 ###### Art. 143 Incompatibilités
 
@@ -1201,7 +1211,7 @@ d. soutiennent les institutions publiques et privées actives dans la préventio
 
 #### Sous-section II Conseil communal ou conseil général
 
-###### Art. 144 Composition et organisation du conseil communal[^44]
+###### Art. 144 Composition et organisation du conseil communal[^45]
 
 <sup>1</sup> Les membres du conseil communal sont élus par le corps électoral pour une durée de cinq ans.
 
@@ -1224,7 +1234,7 @@ d. soutiennent les institutions publiques et privées actives dans la préventio
 - e. contrôle la gestion;
 - f. adopte les comptes.
 
-<sup>2</sup> La loi[^42] peut lui confier d'autres compétences.
+<sup>2</sup> La loi[^43] peut lui confier d'autres compétences.
 
 <sup>3</sup> Le conseil communal ou le conseil général peut, par voie de motion, obliger la municipalité à lui présenter une étude ou un projet. Il peut fixer un délai.
 
@@ -1258,11 +1268,11 @@ d. soutiennent les institutions publiques et privées actives dans la préventio
 
 ### Section III Fusion de communes
 
-###### Art. 151 Principes[^45]
+###### Art. 151 Principes[^46]
 
 <sup>1</sup> L'Etat encourage et favorise les fusions de communes.
 
-<sup>2</sup> A cet effet, la loi[^46] prévoit des mesures incitatives, notamment financières.
+<sup>2</sup> A cet effet, la loi[^47] prévoit des mesures incitatives, notamment financières.
 
 <sup>3</sup> L'Etat facilite le processus de fusion; il ne perçoit aucune taxe ou émolument à ce titre.
 
@@ -1280,7 +1290,7 @@ d. soutiennent les institutions publiques et privées actives dans la préventio
 
 ###### Art. 154 Fusion proposée par l'Etat
 
-<sup>1</sup> Si le besoin l'exige et aux conditions prévues par la loi[^47] , l'Etat peut soumettre le principe d'une fusion de deux ou plusieurs communes ou d'une modification de leur territoire au corps électoral de chacune des communes visées.
+<sup>1</sup> Si le besoin l'exige et aux conditions prévues par la loi[^48] , l'Etat peut soumettre le principe d'une fusion de deux ou plusieurs communes ou d'une modification de leur territoire au corps électoral de chacune des communes visées.
 
 ## Chapitre II Collaborations intercommunales, fédérations et agglomérations
 
@@ -1290,7 +1300,7 @@ d. soutiennent les institutions publiques et privées actives dans la préventio
 
 <sup>2</sup> Les communes peuvent déléguer une ou plusieurs de leurs tâches à des fédérations, à des agglomérations ou à d'autres types d'organisations intercommunales; elles veillent à choisir la forme la plus appropriée.
 
-<sup>3</sup> La loi[^42] peut imposer une collaboration lorsqu'elle est nécessaire à l'accomplissement de certaines tâches ou à une répartition équitable des charges entre communes.
+<sup>3</sup> La loi[^43] peut imposer une collaboration lorsqu'elle est nécessaire à l'accomplissement de certaines tâches ou à une répartition équitable des charges entre communes.
 
 <sup>4</sup> La loi définit l'organisation, le financement et le contrôle démocratique des diverses formes de collaboration intercommunale.
 
@@ -1324,7 +1334,7 @@ d. soutiennent les institutions publiques et privées actives dans la préventio
 
 <sup>1</sup> Un préfet est nommé par le Conseil d'Etat à la tête de chaque district.
 
-<sup>2</sup> La loi[^48] définit ses tâches.
+<sup>2</sup> La loi[^49] définit ses tâches.
 
 ###### Art. 160 Modifications territoriales
 
@@ -1340,9 +1350,11 @@ d. soutiennent les institutions publiques et privées actives dans la préventio
 
 <sup>1</sup> Toute dépense doit reposer sur une base légale.
 
-###### Art. 162 Participations[^49]
+###### Art. 162 Participations[^50]
 
 <sup>1</sup> Pour atteindre leurs buts, l'Etat et les communes peuvent participer à des personnes morales ou en créer. La loi fixe les modalités de contrôle de ces personnes morales.
+
+<sup>1bis</sup> L'État et les communes veillent à ce que ces personnes morales mènent leurs activités de manière à contribuer au moins au respect des engagements de la Suisse en matière de lutte contre le réchauffement climatique et les dérèglements qu'il engendre.
 
 <sup>2</sup> Les établissements d'assurance créés par l'Etat sont gérés de manière autonome; leurs capitaux demeurent la propriété des assurés.
 
@@ -1366,9 +1378,9 @@ d. soutiennent les institutions publiques et privées actives dans la préventio
 
 <sup>2</sup> Les mesures qui nécessitent des modifications de rang législatif sont soumises au vote du corps électoral. Pour chacune de ces mesures, le vote oppose la modification législative proposée à une augmentation du coefficient de l'impôt cantonal direct d'effet équivalent.
 
-## Chapitre II Surveillance et contrôle des finances[^50]
+## Chapitre II Surveillance et contrôle des finances[^51]
 
-###### Art. 166[^51]
+###### Art. 166[^52]
 
 <sup>1</sup> Le Canton de Vaud est doté de plusieurs autorités assurant en toute indépendance la surveillance de l'utilisation de tout argent public, notamment sous l'angle du respect des principes de légalité, de régularité, d'efficacité, d'économie et d'efficience.
 
@@ -1467,11 +1479,11 @@ d. soutiennent les institutions publiques et privées actives dans la préventio
 
 ###### Art. 177 Adoption de la législation d'application
 
-<sup>1</sup> La législation d'application[^52] requise par la présente Constitution sera édictée sans retard mais dans un délai de cinq ans au plus dès l'entrée en vigueur de la Constitution.
+<sup>1</sup> La législation d'application[^53] requise par la présente Constitution sera édictée sans retard mais dans un délai de cinq ans au plus dès l'entrée en vigueur de la Constitution.
 
 <sup>2</sup> A cette fin, le Conseil d'Etat soumet au Grand Conseil un programme législatif avant le 14 avril 2003.
 
-###### Art. 178 Renouvellement des autorités cantonales et communales[^53]
+###### Art. 178 Renouvellement des autorités cantonales et communales[^54]
 
 <sup>1</sup> La législation d'application requise pour le renouvellement des autorités devra être adoptée dans les deux ans dès l'entrée en vigueur de la présente Constitution. Le renouvellement aura lieu conformément à cette Constitution
 
@@ -1480,11 +1492,11 @@ d. soutiennent les institutions publiques et privées actives dans la préventio
 
 <sup>2</sup> L'article 115 (présidence du Conseil d'Etat) est applicable dès le début de la législature qui suit l'entrée en vigueur de la présente Constitution.
 
-<sup>3</sup> Jusqu'à l'entrée en vigueur du nouveau découpage territorial du canton (article 179, chiffre 5), les arrondissements électoraux sont ceux désignés par les articles 45 et 45a de la loi du 16 mai 1989 sur l'exercice des droits politiques[^13] , dans sa teneur du 8 juin 1997. Chaque district dispose de deux sièges au moins.
+<sup>3</sup> Jusqu'à l'entrée en vigueur du nouveau découpage territorial du canton (article 179, chiffre 5), les arrondissements électoraux sont ceux désignés par les articles 45 et 45a de la loi du 16 mai 1989 sur l'exercice des droits politiques[^14] , dans sa teneur du 8 juin 1997. Chaque district dispose de deux sièges au moins.
 
 <sup>4</sup> Le mandat des juges et des juges suppléants du Tribunal cantonal et du Tribunal administratif est prolongé jusqu'au 31 décembre 2007.
 
-###### Art. 179 Dispositions transitoires particulières[^54] – 1) ad art. 52, al. 5
+###### Art. 179 Dispositions transitoires particulières[^55] – 1) ad art. 52, al. 5
 
 <sup>1</sup> Les articles 6bis et 6ter de la Constitution du 1er mars 1885 protégeant les sites de Lavaux et de la Venoge demeurent en vigueur tant qu'ils n'ont pas été convertis en normes légales en application de l'article 52, alinéa 5 de la présente Constitution.
 
@@ -1506,9 +1518,21 @@ d. soutiennent les institutions publiques et privées actives dans la préventio
 
 <sup>9</sup> Les droits coutumiers des bourgeoisies, fondées sur l'article 81 de la Constitution du 1er mars 1885, sont réservés, sous l'arbitrage du Conseil d'Etat. Les personnes concernées par l'abrogation de cet article sont informées par publication officielle.
 
-###### Art. 179a Disposition transitoire de la révision partielle du 25 septembre 2022[^55]
+###### Art. 179a Disposition transitoire de la révision partielle du 25 septembre 2022[^56]
 
 <sup>1</sup> La durée de fonction des juges cantonaux ainsi que celle du Procureur général, est prolongée jusqu'au 31 décembre 2024.
+
+###### Art. 179b Disposition transitoire de l'article 52b[^57]
+
+<sup>1</sup> Dans l'exercice de leurs tâches, l'Etat et les communes doivent atteindre la neutralité carbone d'ici à 2050 au plus tard. A cette fin, ils élaborent des plans d'action avec des objectifs intermédiaires pour 2030 et 2040.
+
+<sup>2</sup> Pour contribuer à atteindre la neutralité carbone d'ici à 2050 au plus tard, les caisses de pension de l'Etat et des communes relevant du droit public adoptent tous les cinq ans des stratégies en matière d'investissements responsables et respectueux du climat.
+
+###### Art. 179c Disposition transitoire de l'article 162, alinéa 1bis[^58]
+
+<sup>1</sup> L'Etat et les communes veillent à ce que les personnes morales au sens de l'article 162 alinéa 1, élaborent des plans d'action de réduction massive des flux financiers et placements qui contreviennent aux objectifs climatiques internationaux de la Suisse (désinvestissement des énergies fossiles), avec des objectifs intermédiaires pour 2030 et 2040.
+
+<sup>2</sup> L'Etat et les communes veillent à ce que les montants dégagés par ce désinvestissement soient réinvestis dans des activités suivant les principes de l'article 52b tout en étant également socialement responsables.
 
 ###### Art. 180 Initiatives et référendums
 
@@ -1518,59 +1542,62 @@ d. soutiennent les institutions publiques et privées actives dans la préventio
 
 [^1]: Adopté par l'Assemblée constituante le 17 mai 2002 et accepté en votation populaire le 22 septembre 2002 (FAO 79/02)
 [^2]: Constitution fédérale de la Confédération suisse du 18.04.1999, RS 101
-[^3]: Historique: Modif. 14 du 15.11.2022 (Introduction Al. 1, e; entrée en vigueur au 18.06.2023; Introduction Al. 2, f; entrée en vigueur au 18.06.2023; Introduction Art. 52b; entrée en vigueur au 18.06.2023; Introduction Art. 162, Al. 1bis; entrée en vigueur au 18.06.2023; Introduction Art. 179b; entrée en vigueur au 18.06.2023; Introduction Art. 179c; entrée en vigueur au 18.06.2023)
+[^3]: Historique: Modif. 14 du 15.11.2022 (Introduction Al. 1, e; entrée en vigueur au 18.06.2023; Introduction Al. 2, f; entrée en vigueur au 18.06.2023)
 [^4]: Historique: Modif. 1 du 27.11.2005 (Introduction Art. 52a; entrée en vigueur au 27.11.2005)
 [^5]: Loi du 12.02.1979 sur le plan de protection de Lavaux (BLV 701.43)
-[^6]: Historique: Modif. 18 du 03.03.2026 (Introduction Al. 2; entrée en vigueur au 14.06.2026)
-[^7]: Historique: Modif. 6 du 19.05.2009 (Introduction Art. 63a; entrée en vigueur au 27.09.2009)
-[^8]: Historique: Modif. 5 du 24.02.2009 (Introduction Al. 2 cbis; entrée en vigueur au 27.09.2009)
-[^9]: Historique: Modif. 4 du 09.09.2008 (Introduction Art. 65a; entrée en vigueur au 30.11.2008)
-[^10]: Loi du 26.03.2002 sur les auberges et les débits de boissons (BLV 935.31)
-[^11]: Loi du 19.12.2017 sur le droit de cité vaudois (BLV 141.11)
-[^12]: Historique: Modif. 10 du 29.05.2012 (Modification Art. 74; entrée en vigueur au 25.11.2012) / Modif. 17 du 10.06.2025 (Modification Al. 1; entrée en vigueur au 30.11.2025; Introduction Al. 1, a-b; entrée en vigueur au 30.11.2025; Introduction Art. 75, Al. 2; entrée en vigueur au 30.11.2025)
-[^13]: Loi du 05.10.2021 sur l'exercice des droits politiques (BLV 160.01)
-[^14]: Historique: Modif. 17 du 10.06.2025 (Introduction Art. 74, Al. 1, a-b; entrée en vigueur au 30.11.2025; Introduction Al. 2; entrée en vigueur au 30.11.2025)
-[^15]: Historique: Modif. 11 du 05.02.2013 (Modification Al. 1-2; entrée en vigueur au 09.06.2013)
-[^16]: Historique: Modif. 11 du 05.02.2013 (Modification Al. 3; entrée en vigueur au 09.06.2013)
-[^17]: Historique: Modif. 13 du 24.05.2022 (Modification Al. 1; entrée en vigueur au 25.09.2022)
-[^18]: Historique: Modif. 16 du 03.06.2025 (Modification Al. 4; entrée en vigueur au 28.09.2025)
-[^19]: Voir art. 164 de la loi du 03.02.1998 sur le Grand Conseil (RSV 171.01)
-[^20]: Voir art. 12 de la loi du 03.02.1998 sur le Grand Conseil (RSV 171.01)
-[^21]: Historique: Modif. 7 du 30.06.2009 (Introduction Al. 1 e; entrée en vigueur au 27.09.2009) / Modif. 13 du 24.05.2022 (Modification Al. 1, e; entrée en vigueur au 25.09.2022; Introduction Al. 1, f; entrée en vigueur au 25.09.2022)
-[^22]: Historique: Modif. 13 du 24.05.2022 (Modification Al. 1; entrée en vigueur au 25.09.2022)
-[^23]: Historique: Modif. 1 du 27.11.2005 (Introduction Al. 2; entrée en vigueur au 27.11.2005)
-[^24]: Historique: Modif. 11 du 05.02.2013 (Modification Al. 2; entrée en vigueur au 09.06.2013)
-[^25]: Loi du 11.02.1970 sur l'organisation du Conseil d’Etat (BLV 172.115)
-[^26]: Historique: Modif. 7 du 30.06.2009 (Introduction ; entrée en vigueur au 27.09.2009) / Modif. 13 du 24.05.2022 (Abrogation ; entrée en vigueur au 25.09.2022)
-[^27]: Historique: Modif. 7 du 30.06.2009 (Introduction Art. 125a; entrée en vigueur au 27.09.2009) / Modif. 13 du 24.05.2022 (Abrogation tArt; entrée en vigueur au 25.09.2022; Abrogation Al. 1-4; entrée en vigueur au 25.09.2022)
-[^28]: Historique: Modif. 13 du 24.05.2022 (Modification ; entrée en vigueur au 25.09.2022)
-[^29]: Historique: Modif. 13 du 24.05.2022 (Modification Al. 1-2; entrée en vigueur au 25.09.2022)
-[^30]: Historique: Modif. 13 du 24.05.2022 (Modification tArt; entrée en vigueur au 25.09.2022; Modification Al. 1-2; entrée en vigueur au 25.09.2022)
-[^31]: Historique: Modif. 13 du 24.05.2022 (Modification Al. 1; entrée en vigueur au 25.09.2022)
-[^32]: Historique: Modif. 13 du 24.05.2022 (Introduction tArt; entrée en vigueur au 25.09.2022; Introduction Al. 1-2; entrée en vigueur au 25.09.2022; Introduction Art. 129a; entrée en vigueur au 25.09.2022)
-[^33]: Historique: Modif. 1 du 27.11.2005 (Modification Al. 1,4; entrée en vigueur au 27.11.2005) / Modif. 3 du 06.05.2008 (Modification Al. 4; entrée en vigueur au 30.11.2008) / Modif. 13 du 24.05.2022 (Modification Al. 1-2; entrée en vigueur au 25.09.2022; Introduction Al. 5; entrée en vigueur au 25.09.2022)
-[^34]: Historique: Modif. 13 du 24.05.2022 (Modification Al. 2; entrée en vigueur au 25.09.2022)
-[^35]: Historique: Modif. 13 du 24.05.2022 (Abrogation tArt; entrée en vigueur au 25.09.2022; Abrogation Al. 1; entrée en vigueur au 25.09.2022)
-[^36]: Historique: Modif. 13 du 24.05.2022 (Introduction ; entrée en vigueur au 25.09.2022)
-[^37]: Historique: Modif. 13 du 24.05.2022 (Introduction tArt; entrée en vigueur au 25.09.2022; Introduction Al. 1-2; entrée en vigueur au 25.09.2022; Introduction Art. 136a; entrée en vigueur au 25.09.2022)
-[^38]: Historique: Modif. 13 du 24.05.2022 (Introduction Art. 136b; entrée en vigueur au 25.09.2022)
-[^39]: Historique: Modif. 13 du 24.05.2022 (Introduction Art. 136c; entrée en vigueur au 25.09.2022)
-[^40]: Historique: Modif. 13 du 24.05.2022 (Introduction ; entrée en vigueur au 25.09.2022)
-[^41]: Historique: Modif. 13 du 24.05.2022 (Introduction Art. 136d; entrée en vigueur au 25.09.2022)
-[^42]: Loi du 28.02.1956 sur les communes (BLV 175.11)
-[^43]: Historique: Modif. 10 du 29.05.2012 (Modification Al. 1; entrée en vigueur au 25.11.2012)
-[^44]: Historique: Modif. 9 du 03.05.2011 (Modification Al. 3; entrée en vigueur au 04.09.2011)
-[^45]: Historique: Modif. 8 du 16.03.2010 (Introduction Al. 5; entrée en vigueur au 26.09.2010)
-[^46]: Loi du 07.12.2004 sur les fusions de communes (BLV 175.61) et décret du 25.01.2005 sur l'incitation financière aux fusions de communes (BLV 175.611)
-[^47]: Loi du 07.12.2004 sur les fusions de communes (BLV 175.61)
-[^48]: Loi du 27.03.2007 sur les préfets et les préfectures ( BLV 172.165)
-[^49]: Historique: Modif. 14 du 15.11.2022 (Introduction Art. 6, Al. 1, e; entrée en vigueur au 18.06.2023; Introduction Art. 6, Al. 2, f; entrée en vigueur au 18.06.2023; Introduction Art. 52b; entrée en vigueur au 18.06.2023; Introduction Al. 1bis; entrée en vigueur au 18.06.2023; Introduction Art. 179b; entrée en vigueur au 18.06.2023; Introduction Art. 179c; entrée en vigueur au 18.06.2023)
-[^50]: Historique: Modif. 12 du 12.03.2013 (Modification ; entrée en vigueur au 09.06.2013)
-[^51]: Historique: Modif. 12 du 12.03.2013 (Modification Al. 1-3; entrée en vigueur au 09.06.2013; Abrogation Al. 4; entrée en vigueur au 09.06.2013)
-[^52]: Décret du 02.07.2003 sur la mise en œuvre de la nouvelle Constitution cantonale (BLV 101.051)
-[^53]: Historique: Modif. 1 du 27.11.2005 (Introduction Al. 4; entrée en vigueur au 27.11.2005)
-[^54]: Historique: Modif. 2 du 12.06.2007 (Introduction Al. 1 ch.3bis; entrée en vigueur au 21.10.2007) / Modif. 12 du 12.03.2013 (Abrogation Al. 7; entrée en vigueur au 09.06.2013)
-[^55]: Historique: Modif. 13 du 24.05.2022 (Introduction tArt; entrée en vigueur au 25.09.2022; Introduction Al. 1; entrée en vigueur au 25.09.2022; Introduction Art. 179a; entrée en vigueur au 25.09.2022)
-[^56]: Loi du 16.05.1989 sur l'exercice des droits politiques (BLV 160.01)
-[^57]: Loi du 19.05.2009 sur le Ministère public ( BLV 173.21)
-[^58]: Loi du 12.12.1979 d'organisation judiciaire (BLV 173.01)
+[^6]: Historique: Modif. 14 du 15.11.2022 (Introduction tArt; entrée en vigueur au 18.06.2023; Introduction Al. 1-3; entrée en vigueur au 18.06.2023; Introduction Art. 52b; entrée en vigueur au 18.06.2023)
+[^7]: Historique: Modif. 18 du 03.03.2026 (Introduction Al. 2; entrée en vigueur au 14.06.2026)
+[^8]: Historique: Modif. 6 du 19.05.2009 (Introduction Art. 63a; entrée en vigueur au 27.09.2009)
+[^9]: Historique: Modif. 5 du 24.02.2009 (Introduction Al. 2 cbis; entrée en vigueur au 27.09.2009)
+[^10]: Historique: Modif. 4 du 09.09.2008 (Introduction Art. 65a; entrée en vigueur au 30.11.2008)
+[^11]: Loi du 26.03.2002 sur les auberges et les débits de boissons (BLV 935.31)
+[^12]: Loi du 19.12.2017 sur le droit de cité vaudois (BLV 141.11)
+[^13]: Historique: Modif. 10 du 29.05.2012 (Modification Art. 74; entrée en vigueur au 25.11.2012) / Modif. 17 du 10.06.2025 (Modification Al. 1; entrée en vigueur au 30.11.2025; Introduction Al. 1, a-b; entrée en vigueur au 30.11.2025; Introduction Art. 75, Al. 2; entrée en vigueur au 30.11.2025)
+[^14]: Loi du 05.10.2021 sur l'exercice des droits politiques (BLV 160.01)
+[^15]: Historique: Modif. 17 du 10.06.2025 (Introduction Art. 74, Al. 1, a-b; entrée en vigueur au 30.11.2025; Introduction Al. 2; entrée en vigueur au 30.11.2025)
+[^16]: Historique: Modif. 11 du 05.02.2013 (Modification Al. 1-2; entrée en vigueur au 09.06.2013)
+[^17]: Historique: Modif. 11 du 05.02.2013 (Modification Al. 3; entrée en vigueur au 09.06.2013)
+[^18]: Historique: Modif. 13 du 24.05.2022 (Modification Al. 1; entrée en vigueur au 25.09.2022)
+[^19]: Historique: Modif. 16 du 03.06.2025 (Modification Al. 4; entrée en vigueur au 28.09.2025)
+[^20]: Voir art. 164 de la loi du 03.02.1998 sur le Grand Conseil (RSV 171.01)
+[^21]: Voir art. 12 de la loi du 03.02.1998 sur le Grand Conseil (RSV 171.01)
+[^22]: Historique: Modif. 7 du 30.06.2009 (Introduction Al. 1 e; entrée en vigueur au 27.09.2009) / Modif. 13 du 24.05.2022 (Modification Al. 1, e; entrée en vigueur au 25.09.2022; Introduction Al. 1, f; entrée en vigueur au 25.09.2022)
+[^23]: Historique: Modif. 13 du 24.05.2022 (Modification Al. 1; entrée en vigueur au 25.09.2022)
+[^24]: Historique: Modif. 1 du 27.11.2005 (Introduction Al. 2; entrée en vigueur au 27.11.2005)
+[^25]: Historique: Modif. 11 du 05.02.2013 (Modification Al. 2; entrée en vigueur au 09.06.2013)
+[^26]: Loi du 11.02.1970 sur l'organisation du Conseil d’Etat (BLV 172.115)
+[^27]: Historique: Modif. 7 du 30.06.2009 (Introduction ; entrée en vigueur au 27.09.2009) / Modif. 13 du 24.05.2022 (Abrogation ; entrée en vigueur au 25.09.2022)
+[^28]: Historique: Modif. 7 du 30.06.2009 (Introduction Art. 125a; entrée en vigueur au 27.09.2009) / Modif. 13 du 24.05.2022 (Abrogation tArt; entrée en vigueur au 25.09.2022; Abrogation Al. 1-4; entrée en vigueur au 25.09.2022)
+[^29]: Historique: Modif. 13 du 24.05.2022 (Modification ; entrée en vigueur au 25.09.2022)
+[^30]: Historique: Modif. 13 du 24.05.2022 (Modification Al. 1-2; entrée en vigueur au 25.09.2022)
+[^31]: Historique: Modif. 13 du 24.05.2022 (Modification tArt; entrée en vigueur au 25.09.2022; Modification Al. 1-2; entrée en vigueur au 25.09.2022)
+[^32]: Historique: Modif. 13 du 24.05.2022 (Modification Al. 1; entrée en vigueur au 25.09.2022)
+[^33]: Historique: Modif. 13 du 24.05.2022 (Introduction tArt; entrée en vigueur au 25.09.2022; Introduction Al. 1-2; entrée en vigueur au 25.09.2022; Introduction Art. 129a; entrée en vigueur au 25.09.2022)
+[^34]: Historique: Modif. 1 du 27.11.2005 (Modification Al. 1,4; entrée en vigueur au 27.11.2005) / Modif. 3 du 06.05.2008 (Modification Al. 4; entrée en vigueur au 30.11.2008) / Modif. 13 du 24.05.2022 (Modification Al. 1-2; entrée en vigueur au 25.09.2022; Introduction Al. 5; entrée en vigueur au 25.09.2022)
+[^35]: Historique: Modif. 13 du 24.05.2022 (Modification Al. 2; entrée en vigueur au 25.09.2022)
+[^36]: Historique: Modif. 13 du 24.05.2022 (Abrogation tArt; entrée en vigueur au 25.09.2022; Abrogation Al. 1; entrée en vigueur au 25.09.2022)
+[^37]: Historique: Modif. 13 du 24.05.2022 (Introduction ; entrée en vigueur au 25.09.2022)
+[^38]: Historique: Modif. 13 du 24.05.2022 (Introduction tArt; entrée en vigueur au 25.09.2022; Introduction Al. 1-2; entrée en vigueur au 25.09.2022; Introduction Art. 136a; entrée en vigueur au 25.09.2022)
+[^39]: Historique: Modif. 13 du 24.05.2022 (Introduction Art. 136b; entrée en vigueur au 25.09.2022)
+[^40]: Historique: Modif. 13 du 24.05.2022 (Introduction Art. 136c; entrée en vigueur au 25.09.2022)
+[^41]: Historique: Modif. 13 du 24.05.2022 (Introduction ; entrée en vigueur au 25.09.2022)
+[^42]: Historique: Modif. 13 du 24.05.2022 (Introduction Art. 136d; entrée en vigueur au 25.09.2022)
+[^43]: Loi du 28.02.1956 sur les communes (BLV 175.11)
+[^44]: Historique: Modif. 10 du 29.05.2012 (Modification Al. 1; entrée en vigueur au 25.11.2012)
+[^45]: Historique: Modif. 9 du 03.05.2011 (Modification Al. 3; entrée en vigueur au 04.09.2011)
+[^46]: Historique: Modif. 8 du 16.03.2010 (Introduction Al. 5; entrée en vigueur au 26.09.2010)
+[^47]: Loi du 07.12.2004 sur les fusions de communes (BLV 175.61) et décret du 25.01.2005 sur l'incitation financière aux fusions de communes (BLV 175.611)
+[^48]: Loi du 07.12.2004 sur les fusions de communes (BLV 175.61)
+[^49]: Loi du 27.03.2007 sur les préfets et les préfectures ( BLV 172.165)
+[^50]: Historique: Modif. 14 du 15.11.2022 (Introduction Al. 1bis; entrée en vigueur au 18.06.2023)
+[^51]: Historique: Modif. 12 du 12.03.2013 (Modification ; entrée en vigueur au 09.06.2013)
+[^52]: Historique: Modif. 12 du 12.03.2013 (Modification Al. 1-3; entrée en vigueur au 09.06.2013; Abrogation Al. 4; entrée en vigueur au 09.06.2013)
+[^53]: Décret du 02.07.2003 sur la mise en œuvre de la nouvelle Constitution cantonale (BLV 101.051)
+[^54]: Historique: Modif. 1 du 27.11.2005 (Introduction Al. 4; entrée en vigueur au 27.11.2005)
+[^55]: Historique: Modif. 2 du 12.06.2007 (Introduction Al. 1 ch.3bis; entrée en vigueur au 21.10.2007) / Modif. 12 du 12.03.2013 (Abrogation Al. 7; entrée en vigueur au 09.06.2013)
+[^56]: Historique: Modif. 13 du 24.05.2022 (Introduction tArt; entrée en vigueur au 25.09.2022; Introduction Al. 1; entrée en vigueur au 25.09.2022; Introduction Art. 179a; entrée en vigueur au 25.09.2022)
+[^57]: Historique: Modif. 14 du 15.11.2022 (Introduction tArt; entrée en vigueur au 18.06.2023; Introduction Al. 1-2; entrée en vigueur au 18.06.2023; Introduction Art. 179b; entrée en vigueur au 18.06.2023)
+[^58]: Historique: Modif. 14 du 15.11.2022 (Introduction tArt; entrée en vigueur au 18.06.2023; Introduction Al. 1-2; entrée en vigueur au 18.06.2023; Introduction Art. 179c; entrée en vigueur au 18.06.2023)
+[^59]: Loi du 16.05.1989 sur l'exercice des droits politiques (BLV 160.01)
+[^60]: Loi du 19.05.2009 sur le Ministère public ( BLV 173.21)
+[^61]: Loi du 12.12.1979 d'organisation judiciaire (BLV 173.01)
