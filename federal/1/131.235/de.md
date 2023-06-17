@@ -4,8 +4,8 @@ sr: "131.235"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/2_264_259_261_fga"
 title: "Verfassung der Republik und des Kantons Jura, vom 20. März 1977"
 lang: "de"
-version: "2017-06-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/2_264_259_261_fga/20170612/de/xml/fedlex-data-admin-ch-eli-cc-1977-2_264_259_261_fga-20170612-de-xml-6.xml"
+version: "2023-06-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/2_264_259_261_fga/20230618/de/xml/fedlex-data-admin-ch-eli-cc-1977-2_264_259_261_fga-20230618-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ format: "akn"
 
 Verfassung <br>der Republik und des Kantons Jura
 
-vom 20. März 1977 (Stand am 12. Juni 2017)[^2]
+vom 20. März 1977 (Stand am 18. Juni 2023)[^2]
 
 Das jurassische Volk
 
@@ -494,6 +494,12 @@ Das Amt eines Regierungsmitglieds oder eines vollamtlicher Richters ist mit jede
 
 <sup>4</sup> Die Mitglieder der anderen Behörden des Staates und der Bezirke können unbeschränkt wiedergewählt werden.
 
+###### Art. 66a[^15] Amtsenthebung
+
+<sup>1</sup> Das Gesetz kann die Amtsenthebung der Mitglieder der Regierung, der richterlichen Behörden und der Gemeinderäte wegen schwerer Verfehlung oder dauerhafter Amtsunfähigkeit vorsehen. Es regelt das Verfahren und die Voraussetzungen.
+
+<sup>2</sup> Das Gesetz kann die Abberufung der Regierung vorsehen, wenn die Mehrheit ihrer Mitglieder bei einem Amtsenthebungsverfahren gegen eines der Mitglieder zurücktritt. Es regelt das Verfahren und die Voraussetzungen.
+
 ###### Art. 67 Öffentlichkeit der Verhandlungen
 
 Die Verhandlungen des Parlaments und der Generalräte sind öffentlich.
@@ -508,7 +514,7 @@ Die Verhandlungen des Parlaments und der Generalräte sind öffentlich.
 
 <sup>1</sup> Das Parlament und die Regierung haben ihren Sitz in Delsberg.
 
-<sup>2</sup> Das Kantonsgericht und das erstinstanzliche Gericht haben ihren Sitz in Pruntrut.[^15]
+<sup>2</sup> Das Kantonsgericht und das erstinstanzliche Gericht haben ihren Sitz in Pruntrut.[^16]
 
 <sup>3</sup> Die kantonale Verwaltung ist dezentralisiert.
 
@@ -518,7 +524,7 @@ Die Verhandlungen des Parlaments und der Generalräte sind öffentlich.
 
 <sup>1</sup> Stimm- und wahlberechtigt in kantonalen Angelegenheiten sind alle Männer und Frauen, die Schweizerbürger und mindestens 18 Jahre alt sind und Wohnsitz im Kanton haben.
 
-<sup>2</sup> …[^16]
+<sup>2</sup> …[^17]
 
 <sup>3</sup> Stimm- und wahlberechtigt in Gemeindeangelegenheiten sind alle Männer und Frauen, die Schweizerbürger und mindestens 18 Jahre alt sind und Wohnsitz in der Gemeinde haben.
 
@@ -550,7 +556,7 @@ Die Stimmberechtigten des Kantons wählen:
 - b. die Mitglieder der Regierung;
 - c. die Ständeräte.
 
-<sup>2</sup> …[^17]
+<sup>2</sup> …[^18]
 
 <sup>3</sup>
 
@@ -564,27 +570,27 @@ Die Stimmberechtigten der Gemeinde wählen:
 
 <sup>5</sup> Die Ständeräte, die Parlamentsabgeordneten und die Mitglieder der Generalräte werden nach dem Verhältniswahlverfahren gewählt.
 
-<sup>6</sup> Die Regierungsmitglieder und die Gemeindepräsidenten werden nach dem Mehrheitswahlverfahren gewählt.[^18]
+<sup>6</sup> Die Regierungsmitglieder und die Gemeindepräsidenten werden nach dem Mehrheitswahlverfahren gewählt.[^19]
 
 ###### Art. 75 Kantonale Volksinitiative: Voraussetzungen
 
-<sup>1</sup> Zweitausend Stimmberechtigte oder fünf Gemeinden können mit einer Initiative in der Form der allgemeinen Anregung oder des ausgearbeiteten Entwurfs die Annahme, die Änderung oder die Aufhebung von Verfassungs- oder Gesetzesbestimmungen verlangen.[^19]
+<sup>1</sup> Zweitausend Stimmberechtigte oder fünf Gemeinden können mit einer Initiative in der Form der allgemeinen Anregung oder des ausgearbeiteten Entwurfs die Annahme, die Änderung oder die Aufhebung von Verfassungs- oder Gesetzesbestimmungen verlangen.[^20]
 
 <sup>2</sup> Fünftausend Stimmberechtigte können in der Form der allgemeinen Anregung verlangen, dass das Parlament das Standesinitiativrecht in Bundesangelegenheiten ausübt.
 
-<sup>3</sup> Die Volksinitiative muss mit dem übergeordneten Recht vereinbar sein, darf nur einen Gegenstand betreffen und nicht undurchführbar sein; andernfalls tritt das Parlament wegen Ungültigkeit nicht darauf ein.[^20]
+<sup>3</sup> Die Volksinitiative muss mit dem übergeordneten Recht vereinbar sein, darf nur einen Gegenstand betreffen und nicht undurchführbar sein; andernfalls tritt das Parlament wegen Ungültigkeit nicht darauf ein.[^21]
 
 <sup>4</sup> Die Initiative kann unter den im Gesetz genannten Voraussetzungen zurückgezogen werden.
 
 ###### Art. 76 Kantonale Volksinitiative: Verfahren
 
-<sup>1</sup> Das Parlament entscheidet, ob die Bestimmungen, die es aufgrund einer Volksinitiative in der Form der allgemeinen Anregung annimmt oder ändert, in die Verfassung oder das Gesetz aufgenommen werden.[^21]
+<sup>1</sup> Das Parlament entscheidet, ob die Bestimmungen, die es aufgrund einer Volksinitiative in der Form der allgemeinen Anregung annimmt oder ändert, in die Verfassung oder das Gesetz aufgenommen werden.[^22]
 
 <sup>2</sup> Beschliesst das Parlament, einer gültigen Volksinitiative keine Folge zu geben, oder gibt es dieser nicht innerhalb von zwei Jahren Folge, so wird die Initiative dem Volk zur Abstimmung unterbreitet.
 
 <sup>3</sup> Das Parlament kann jeder Volksinitiative einen Gegenvorschlag gegenüberstellen.
 
-<sup>4</sup> Nimmt das Volk eine Initiative in der Form der allgemeinen Anregung an, so muss das Parlament dieser innerhalb von zwei Jahren Folge geben.[^22]
+<sup>4</sup> Nimmt das Volk eine Initiative in der Form der allgemeinen Anregung an, so muss das Parlament dieser innerhalb von zwei Jahren Folge geben.[^23]
 
 <sup>5</sup> Nimmt das Volk sowohl die Initiative wie den Gegenvorschlag an, so gilt die Vorlage als angenommen, welche die meisten Stimmen auf sich vereinigt hat.
 
@@ -598,11 +604,11 @@ Der Volksabstimmung werden unterbreitet:
 - d. jede nicht gesetzlich festgelegte Ausgabe, sofern es sich um eine einmalige Ausgabe von mehr als 5/100 oder um eine wiederkehrende Ausgabe von mehr als 5/1000 der Einnahmen des letzten Staatsvoranschlags handelt;
 - e. die Gesetze und Beschlüsse, die dem obligatorischen Referendum unterliegende Ausgaben zur Folge haben;
 - f. die Verträge, Konkordate und anderen öffentlichrechtlichen Vereinbarungen, die von der Verfassung abweichen oder sie ergänzen oder die dem obligatorischen Referendum unterliegende Ausgaben zur Folge haben;
-- g.[^23] das Staatsbudget gemäss Artikel 123*a* Absätze 4 und 6.
+- g.[^24] das Staatsbudget gemäss Artikel 123*a* Absätze 4 und 6.
 
 ###### Art. 78 Fakultatives Referendum
 
-Wenn zweitausend Stimmberechtigte oder fünf Gemeinden es verlangen, werden der Volksabstimmung unterbreitet:[^24]
+Wenn zweitausend Stimmberechtigte oder fünf Gemeinden es verlangen, werden der Volksabstimmung unterbreitet:[^25]
 
 - a. die Gesetze;
 - b. jede nicht gesetzlich festgelegte Ausgabe, sofern es sich um eine einmalige Ausgabe von mehr als 5/1000 oder um eine wiederkehrende Ausgabe von mehr als 5/10'000 der Einnahmen des letzten Staatsvoranschlags handelt;
@@ -802,19 +808,19 @@ Das Gesetz kann bestimmte Staatsaufgaben selbständigen Anstalten oder Einrichtu
 
 Die Gerichte sind unabhängig.
 
-###### Art. 102[^25] Erstinstanzliches Gericht
+###### Art. 102[^26] Erstinstanzliches Gericht
 
-<sup>1</sup> Die erstinstanzliche Gerichtsbarkeit wird für das ganze Kantonsgebiet vom Gericht erster Instanz ausgeübt.[^26]
+<sup>1</sup> Die erstinstanzliche Gerichtsbarkeit wird für das ganze Kantonsgebiet vom Gericht erster Instanz ausgeübt.[^27]
 
 <sup>2</sup> Das Kantonsgericht entscheidet erstinstanzlich in den vom Gesetz vorgesehenen Fällen.
 
-###### Art. 103[^27] Kantonsgericht
+###### Art. 103[^28] Kantonsgericht
 
 Die zweitinstanzliche Gerichtsbarkeit wird vom Kantonsgericht ausgeübt.
 
 ###### Art. 104 Verfassungsgerichtshof
 
-<sup>1</sup> Der Verfassungsgerichtshof des Kantonsgerichts überprüft die Verfassungsmässigkeit der Gesetze auf Antrag und vor deren Inkrafttreten.[^28]
+<sup>1</sup> Der Verfassungsgerichtshof des Kantonsgerichts überprüft die Verfassungsmässigkeit der Gesetze auf Antrag und vor deren Inkrafttreten.[^29]
 
 <sup>2</sup>
 
@@ -830,11 +836,11 @@ Er beurteilt in den Schranken des Gesetzes:
 
 Der Jugendschutz untersteht in Strafsachen einer besonderen Gerichtsbarkeit.
 
-###### Art. 106[^29] Strafuntersuchung und Staatsanwaltschaft
+###### Art. 106[^30] Strafuntersuchung und Staatsanwaltschaft
 
 Die Strafverfolgung wird von der Staatsanwaltschaft wahrgenommen.
 
-###### Art. 107[^30] Organisation, Befugnisse und Verfahren
+###### Art. 107[^31] Organisation, Befugnisse und Verfahren
 
 Das Gesetz regelt die Einzelheiten der Wahl der richterlichen Behörden, ihrer Organisation, ihrer Befugnisse sowie das Verfahrensrecht unter Vorbehalt des Bundesrechts.
 
@@ -844,13 +850,13 @@ Das Gesetz regelt die Einzelheiten der Wahl der richterlichen Behörden, ihrer O
 
 ###### Art. 108 Rechtsstellung
 
-<sup>1</sup> Die Bezirke sind kantonale Verwaltungskreise.[^31]
+<sup>1</sup> Die Bezirke sind kantonale Verwaltungskreise.[^32]
 
 <sup>2</sup> Das Gesetz regelt ihre Organisation.
 
 <sup>3</sup> Es bestimmt die Art der Wahl ihrer Behörden und deren Aufgaben.
 
-<sup>4</sup> …[^32]
+<sup>4</sup> …[^33]
 
 ###### Art. 109 Anzahl und Grenzen
 
@@ -976,7 +982,7 @@ Die Steuerpflichtigen beteiligen sich solidarisch, entsprechend ihrer wirtschaft
 
 <sup>5</sup> Der Staat organisiert die Kontrolle der Kantons- und der Gemeindefinanzen.
 
-###### Art. 123a[^33] Schuldenbremse
+###### Art. 123a[^34] Schuldenbremse
 
 <sup>1</sup> Das Staatsbudget muss einen Selbstfinanzierungsgrad von 80 % oder höher aufweisen.
 
@@ -1062,7 +1068,7 @@ Das Bergregal und das Salzregal sind dem Staat vorbehalten.
 
 <sup>2</sup> Der Staat und die Gemeinden wirken durch ihre Verwaltung bei der Erhebung der Kirchensteuern mit.
 
-<sup>3</sup> Entscheide der anerkannten Kirchen oder deren Kirchgemeinden in Steuersachen unterliegen der Beschwerde gemäss dem anwendbaren Recht.[^34]
+<sup>3</sup> Entscheide der anerkannten Kirchen oder deren Kirchgemeinden in Steuersachen unterliegen der Beschwerde gemäss dem anwendbaren Recht.[^35]
 
 <sup>4</sup> Das Gesetz bestimmt, in welchen Fällen der Staat den Kirchen Beiträge leistet.
 
@@ -1090,9 +1096,9 @@ Das Bergregal und das Salzregal sind dem Staat vorbehalten.
 
 <sup>3</sup> Wird der Verfassungszusatz abgelehnt, so unterbreitet das Parlament dem Volk innert eines Jahres einen neuen Entwurf.
 
-###### Art. 138[^35]
+###### Art. 138[^36]
 
-###### Art. 139[^36] Verfahren zur Schaffung eines neuen Kantons
+###### Art. 139[^37] Verfahren zur Schaffung eines neuen Kantons
 
 Die Regierung ist ermächtigt, unter Beachtung des Bundesrechts und des Rechts der betroffenen Kantone ein Verfahren zur Schaffung eines neuen Kantons einzuleiten, der das Gebiet des Berner Jura und dasjenige des Kantons Jura umfasst.
 
@@ -1128,7 +1134,7 @@ Die jurassische Verfassung ersetzt für das Gebiet der Republik und des Kantons 
 
 ###### Art. 6
 
-<sup>1</sup> …[^37]
+<sup>1</sup> …[^38]
 
 <sup>2</sup> Das Parlament konstituiert sich am dritten Montag nach seiner Wahl, die Regierung am darauffolgenden Tag.
 
@@ -1140,7 +1146,7 @@ Die Ständeräte werden für die Zeit bis zum Ende der Legislaturperiode des Nat
 
 ###### Art. 8
 
-In Abweichung von Artikel 62 Absatz 4[^38] der Verfassung darf kein Regierungsmitglied in den acht Jahren nach der Wahl der ersten Regierung Mitglied der Bundesversammlung sein.
+In Abweichung von Artikel 62 Absatz 4[^39] der Verfassung darf kein Regierungsmitglied in den acht Jahren nach der Wahl der ersten Regierung Mitglied der Bundesversammlung sein.
 
 ###### Art. 9
 
@@ -1154,9 +1160,9 @@ In Abweichung von Artikel 62 Absatz 4[^38] der Verfassung darf kein Regierungsmi
 
 <sup>2</sup> Das Büro des Verfassungsrates beziehungsweise die Regierung kann mit dem Kanton Bern vereinbaren, dass bestimmte hängige Geschäfte von den Berner Behörden erledigt werden, sofern die betroffenen Personen damit einverstanden sind.
 
-###### Art. 11[^39]
+###### Art. 11[^40]
 
-<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten dieser Änderung[^40].
+<sup>1</sup> Der Regierungsrat bestimmt das Inkrafttreten dieser Änderung[^41].
 
 <sup>2</sup> Durch Gesetz kann eine Übergangsfrist für die Einführung der neuen Gerichtsorganisation vorgesehen werden.
 
@@ -1164,17 +1170,17 @@ In Abweichung von Artikel 62 Absatz 4[^38] der Verfassung darf kein Regierungsmi
 
 <sup>4</sup> Der Regierungsrat kann bis zum Inkrafttreten der Änderung des Gesetzes über die Gerichtsorganisation die notwendigen Bestimmungen auf dem Verordnungsweg erlassen.
 
-###### Art. 12[^41]
+###### Art. 12[^42]
 
-Die Regierung bestimmt das Inkrafttreten dieser Änderung[^42].
+Die Regierung bestimmt das Inkrafttreten dieser Änderung[^43].
 
-###### Art. 13[^43]
+###### Art. 13[^44]
 
-Die Regierung bestimmt das Inkrafttreten dieser Änderung[^44].
+Die Regierung bestimmt das Inkrafttreten dieser Änderung[^45].
 
-###### Art. 14[^45]
+###### Art. 14[^46]
 
-<sup>1</sup> Die Regierung bestimmt das Inkrafttreten dieser Änderung[^46].
+<sup>1</sup> Die Regierung bestimmt das Inkrafttreten dieser Änderung[^47].
 
 <sup>2</sup> Die Abgeordneten, die Mitglieder der Regierung, die Richterinnen und Richter, die Staatsanwältinnen und Staatsanwälte und die Mitglieder der Bezirks- und der Gemeindebehörden, die vor dem Inkrafttreten dieser Änderung gewählt worden sind, bleiben dies bis zum Ende ihrer vierjährigen Wahlperiode.
 
@@ -1207,6 +1213,7 @@ Alter
 Amt, öffentliches
 
 - – Amtsdauer 65, UeB 14<sup>2–4</sup>
+- – Amtsenthebung 66*a*
 - – Recht, gewählt zu werden 71 b
 - – Unvereinbarkeiten 62–64
 
@@ -1283,6 +1290,7 @@ Behinderte
 
 **Behörden**, richterliche 101–107
 
+- – Amtsenthebung 66*a*
 - – Organisation
   - – bei Verwaltungs- und Gerichtsbehörden des Kantons Bern hängige Geschäfte UeB 10
   - – erstinstanzliche Gerichte 102
@@ -1479,6 +1487,7 @@ Gemeinden
 
 Gemeinderat
 
+- – Amtsenthebung 66*a*
 - – Grundsatz 116 b, 119
 - – Volkswahl 74<sup>3</sup> b
 
@@ -1892,6 +1901,7 @@ Regierung
 - – Amtsdauer
   - – der Mitglieder der Regierung 65<sup>1</sup>, <br> UeB 14<sup>2–4</sup>
   - – von Präsident und Vizepräsident 65<sup>2</sup>
+- – Amtsenthebung 66*a*
 - – Büro des Verfassungsrates UeB 5
 - – Einberufung des Parlamentes 87 c
 - – Gewaltentrennung 55
@@ -2251,7 +2261,7 @@ Zusammenarbeit
 - – Entwicklungszusammenarbeit mit den benachteiligten Völkern 53
 
 [^1]: Der Text in der französischen Originalsprache findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
-[^2]: Diese Veröffentlichung basiert auf jenen der Änderungen im Rahmen der Gewährleitungsbotschaften im BBl. Sie kann vorübergehend von der Veröffentlichung in der kantonalen Gesetzessammlung abweichen. Der Stand bezeichnet daher das Datum des letzten im BBl veröffentlichten Gewährleistungsbeschlusses der Bundesversammlung.
+[^2]: Diese Veröffentlichung basiert auf jenen der Änderungen im Rahmen der Gewährleitungsbotschaften im BBl. Sie kann vorübergehend von der Veröffentlichung in der kantonalen Gesetzessammlung abweichen.
 [^3]: Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010. Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 8, 2011 8041).
 [^4]: SR 0.101
 [^5]: Zweiter Abs. angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 28. Nov. 2010. Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 8, 2011 8041).
@@ -2264,35 +2274,36 @@ Zusammenarbeit
 [^12]: Aufgehoben in der Volksabstimmung vom 5. April 1987, mit Wirkung seit 5. April 1987. Gewährleistungsbeschluss vom 9. März 1988 (BBl 1988 I 1448 Art. 1 Ziff. 5 249).
 [^13]: Angenommen in der Volksabstimmung vom 7. März 2010, in Kraft seit 1. Juli 2010. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 5, 2010 7945).
 [^14]: Angenommen in der Volksabstimmung vom 7. März 2010, in Kraft seit 1. Juli 2010. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 5, 2010 7945).
-[^15]: Angenommen in der Volksabstimmung vom 29. Nov. 1998, in Kraft seit 1. Jan. 2001. Gewährleistungsbeschluss vom 14. Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 9 1107).
-[^16]: Aufgehoben in der Volksabstimmung vom 29. Nov. 1998, mit Wirkung seit 1. Jan. 2001. Gewährleistungsbeschluss vom 14. Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 9 1107).
+[^15]: Angenommen in der Volksabstimmung vom 18. Juni 2023, in Kraft seit 18. Juni 2023. Gewährleistungsbeschluss vom 18. Sept. 2024 (BBl 2024 2375 Art. 4, 1245).
+[^16]: Angenommen in der Volksabstimmung vom 29. Nov. 1998, in Kraft seit 1. Jan. 2001. Gewährleistungsbeschluss vom 14. Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 9 1107).
 [^17]: Aufgehoben in der Volksabstimmung vom 29. Nov. 1998, mit Wirkung seit 1. Jan. 2001. Gewährleistungsbeschluss vom 14. Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 9 1107).
-[^18]: Angenommen in der Volksabstimmung vom 29. Nov. 1998, in Kraft seit 1. Jan. 2001. Gewährleistungsbeschluss vom 14. Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 9 1107).
-[^19]: Angenommen in der Volksabstimmung vom 5. Juni 2016, in Kraft seit 5. Juni 2016. Gewährleistungsbeschluss vom 12. Juni 2017 (BBl 2017 4419 Art. 5 1499).
-[^20]: Angenommen in der Volksabstimmung vom 26. Sept. 2004, in Kraft seit 1. Sept. 2006. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 7 2891).
+[^18]: Aufgehoben in der Volksabstimmung vom 29. Nov. 1998, mit Wirkung seit 1. Jan. 2001. Gewährleistungsbeschluss vom 14. Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 9 1107).
+[^19]: Angenommen in der Volksabstimmung vom 29. Nov. 1998, in Kraft seit 1. Jan. 2001. Gewährleistungsbeschluss vom 14. Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 9 1107).
+[^20]: Angenommen in der Volksabstimmung vom 5. Juni 2016, in Kraft seit 5. Juni 2016. Gewährleistungsbeschluss vom 12. Juni 2017 (BBl 2017 4419 Art. 5 1499).
 [^21]: Angenommen in der Volksabstimmung vom 26. Sept. 2004, in Kraft seit 1. Sept. 2006. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 7 2891).
 [^22]: Angenommen in der Volksabstimmung vom 26. Sept. 2004, in Kraft seit 1. Sept. 2006. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 7 2891).
-[^23]: Angenommen in der Volksabstimmung vom 17. Mai 2009, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 5, 2010 4901).
-[^24]: Angenommen in der Volksabstimmung vom 5. Juni 2016, in Kraft seit 5. Juni 2016. Gewährleistungsbeschluss vom 12. Juni 2017 (BBl 2017 4419 Art. 5 1499).
-[^25]: Angenommen in der Volksabstimmung vom 29. Nov. 1998, in Kraft seit 1. Jan. 2001. Gewährleistungsbeschluss vom 14. Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 9 1107).
-[^26]: Angenommen in der Volksabstimmung vom 30. Nov. 2008, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 5 5961).
+[^23]: Angenommen in der Volksabstimmung vom 26. Sept. 2004, in Kraft seit 1. Sept. 2006. Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 7 2891).
+[^24]: Angenommen in der Volksabstimmung vom 17. Mai 2009, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 5, 2010 4901).
+[^25]: Angenommen in der Volksabstimmung vom 5. Juni 2016, in Kraft seit 5. Juni 2016. Gewährleistungsbeschluss vom 12. Juni 2017 (BBl 2017 4419 Art. 5 1499).
+[^26]: Angenommen in der Volksabstimmung vom 29. Nov. 1998, in Kraft seit 1. Jan. 2001. Gewährleistungsbeschluss vom 14. Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 9 1107).
 [^27]: Angenommen in der Volksabstimmung vom 30. Nov. 2008, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 5 5961).
 [^28]: Angenommen in der Volksabstimmung vom 30. Nov. 2008, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 5 5961).
 [^29]: Angenommen in der Volksabstimmung vom 30. Nov. 2008, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 5 5961).
 [^30]: Angenommen in der Volksabstimmung vom 30. Nov. 2008, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 5 5961).
-[^31]: Angenommen in der Volksabstimmung vom 29. Nov. 1998, in Kraft seit 1. Jan. 2001. Gewährleistungsbeschluss der BVers vom 14. Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 9 1107).
-[^32]: Aufgehoben in der Volksabstimmung vom 29. Nov. 1998, mit Wirkung seit 1. Jan. 2001. Gewährleistungsbeschluss der BVers vom 14. Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 9 1107).
-[^33]: Angenommen in der Volksabstimmung vom 17. Mai 2009, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 5, 2010 4901).
-[^34]: Angenommen in der Volksabstimmung vom 30. Nov. 2008, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 5 5961).
-[^35]: Art. 138 hat die Gewährleistung des Bundes nicht erhalten.
-[^36]: Angenommen in der Volksabstimmung vom 24. Nov. 2013, in Kraft seit 24. Nov. 2013. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 10, 2014 9091).
-[^37]: Aufgehoben in der Volksabstimmung vom 7. März 2010, mit Wirkung seit 1. Juli 2010. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 5, 2010 7945).
-[^38]: Es handelt sich um Art. 62 Abs. 4 in der Fassung vom 20. März 1977.
-[^39]: Angenommen in der Volksabstimmung vom 29. Nov. 1998, in Kraft seit 1. Jan. 2001. Gewährleistungsbeschluss der BVers vom 14. Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 9 1107).
-[^40]: Es handelt sich um die Änderungen der Art. 69, 70, 74, 102 und 108 (Reform der Gerichtsorganisation), in Kraft seit 1. Jan. 2001.
-[^41]: Angenommen in der Volksabstimmung vom 26. Sept. 2004, in Kraft seit 1. Jan. 2005. Gewährleistungsbeschluss der BVers vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 7 2891).
-[^42]: Es handelt sich um die Änderung des Art. 26 Abs. 2 (Übertragung der Gesundheitskosten auf den Kanton), in Kraft seit 1. Jan. 2005.
-[^43]: Angenommen in der Volksabstimmung vom 17. Mai 2009, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 5, 2010 4901).
-[^44]: Es handelt sich um: die Änderungen der Art. 75 Abs. 1 und 3 sowie 76 Abs. 1 und 4 (Einführung der Volksinitiative in der Form des ausgearbeiteten Entwurfs), in Kraft seit 1. Sept. 2006; die Aufhebung von Art. 10 und die Änderungen der Art. 102 Abs. 1, 103, 104 Abs. 1, 106, 107 und 134 Abs. 3 (Umsetzung der neuen Straf- und der neuen Zivilprozessordnung des Bundes), in Kraft seit 1. Jan. 2011; die Änderung des Art. 77 Bst. g und des Art. 123a (Einführung einer Schuldenbremse), in Kraft seit 1. Jan. 2011.
-[^45]: Angenommen in der Volksabstimmung vom 7. März 2010, in Kraft seit 1. Juli 2010. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 5, 2010 7945).
-[^46]: Es handelt sich um die Änderungen der Art. 65 Abs. 1, 66 Abs. 2 und die Aufhebung von Art. 6 Abs. 1 der Schluss- und Übergangsbestimmungen (Änderung der Dauer der Legislaturperioden und Wiederwahl der Regierungsmitglieder), in Kraft seit 1. Juli 2010.
+[^31]: Angenommen in der Volksabstimmung vom 30. Nov. 2008, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 5 5961).
+[^32]: Angenommen in der Volksabstimmung vom 29. Nov. 1998, in Kraft seit 1. Jan. 2001. Gewährleistungsbeschluss der BVers vom 14. Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 9 1107).
+[^33]: Aufgehoben in der Volksabstimmung vom 29. Nov. 1998, mit Wirkung seit 1. Jan. 2001. Gewährleistungsbeschluss der BVers vom 14. Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 9 1107).
+[^34]: Angenommen in der Volksabstimmung vom 17. Mai 2009, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 5, 2010 4901).
+[^35]: Angenommen in der Volksabstimmung vom 30. Nov. 2008, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 5 5961).
+[^36]: Art. 138 hat die Gewährleistung des Bundes nicht erhalten.
+[^37]: Angenommen in der Volksabstimmung vom 24. Nov. 2013, in Kraft seit 24. Nov. 2013. Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035 Art. 1 Ziff. 10, 2014 9091).
+[^38]: Aufgehoben in der Volksabstimmung vom 7. März 2010, mit Wirkung seit 1. Juli 2010. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 5, 2010 7945).
+[^39]: Es handelt sich um Art. 62 Abs. 4 in der Fassung vom 20. März 1977.
+[^40]: Angenommen in der Volksabstimmung vom 29. Nov. 1998, in Kraft seit 1. Jan. 2001. Gewährleistungsbeschluss der BVers vom 14. Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 9 1107).
+[^41]: Es handelt sich um die Änderungen der Art. 69, 70, 74, 102 und 108 (Reform der Gerichtsorganisation), in Kraft seit 1. Jan. 2001.
+[^42]: Angenommen in der Volksabstimmung vom 26. Sept. 2004, in Kraft seit 1. Jan. 2005. Gewährleistungsbeschluss der BVers vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 7 2891).
+[^43]: Es handelt sich um die Änderung des Art. 26 Abs. 2 (Übertragung der Gesundheitskosten auf den Kanton), in Kraft seit 1. Jan. 2005.
+[^44]: Angenommen in der Volksabstimmung vom 17. Mai 2009, in Kraft seit 1. Jan. 2011. Gewährleistungsbeschluss vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 5, 2010 4901).
+[^45]: Es handelt sich um: die Änderungen der Art. 75 Abs. 1 und 3 sowie 76 Abs. 1 und 4 (Einführung der Volksinitiative in der Form des ausgearbeiteten Entwurfs), in Kraft seit 1. Sept. 2006; die Aufhebung von Art. 10 und die Änderungen der Art. 102 Abs. 1, 103, 104 Abs. 1, 106, 107 und 134 Abs. 3 (Umsetzung der neuen Straf- und der neuen Zivilprozessordnung des Bundes), in Kraft seit 1. Jan. 2011; die Änderung des Art. 77 Bst. g und des Art. 123a (Einführung einer Schuldenbremse), in Kraft seit 1. Jan. 2011.
+[^46]: Angenommen in der Volksabstimmung vom 7. März 2010, in Kraft seit 1. Juli 2010. Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 5, 2010 7945).
+[^47]: Es handelt sich um die Änderungen der Art. 65 Abs. 1, 66 Abs. 2 und die Aufhebung von Art. 6 Abs. 1 der Schluss- und Übergangsbestimmungen (Änderung der Dauer der Legislaturperioden und Wiederwahl der Regierungsmitglieder), in Kraft seit 1. Juli 2010.

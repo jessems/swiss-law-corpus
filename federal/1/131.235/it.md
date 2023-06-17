@@ -4,8 +4,8 @@ sr: "131.235"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/2_264_259_261_fga"
 title: "Costituzione della Repubblica e Cantone del Giura, del 20 marzo 1977"
 lang: "it"
-version: "2017-06-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/2_264_259_261_fga/20170612/it/xml/fedlex-data-admin-ch-eli-cc-1977-2_264_259_261_fga-20170612-it-xml-6.xml"
+version: "2023-06-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/2_264_259_261_fga/20230618/it/xml/fedlex-data-admin-ch-eli-cc-1977-2_264_259_261_fga-20230618-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Traduzione[^1]
 
 Costituzione <br>della Repubblica e Cantone del Giura
 
-del 20 marzo 1977 (Stato 12 giugno 2017)[^2]
+del 20 marzo 1977 (Stato 18 giugno 2023)[^2]
 
 Il Popolo giurassiano,
 
@@ -494,6 +494,12 @@ La carica di membro del Governo e quella di giudice permanente sono incompatibil
 
 <sup>4</sup> I membri delle altre autorità dello Stato e dei distretti sono liberamente rieleggibili.
 
+###### Art. 66a[^15] Destituzione
+
+<sup>1</sup> La legge può prevedere la destituzione dei membri del Governo, delle autorità giudiziarie e dei consigli comunali in caso di colpa grave o di durevole incapacità di esercitare la propria funzione. Essa ne disciplina la procedura e le condizioni.
+
+<sup>2</sup> La legge può prevedere lo scioglimento del Governo in caso di dimissioni della maggioranza dei suoi membri in seguito a una procedura di destituzione nei confronti di uno di essi. Essa ne disciplina la procedura e le condizioni.
+
 ###### Art. 67 Pubblicità dei dibattiti
 
 I dibattiti del Parlamento e dei Consigli comunali sono pubblici.
@@ -508,7 +514,7 @@ I dibattiti del Parlamento e dei Consigli comunali sono pubblici.
 
 <sup>1</sup> Il Parlamento e il Governo hanno sede a Delémont.
 
-<sup>2</sup> Il Tribunale cantonale e il Tribunale di primo grado hanno sede a Porrentruy.[^15]
+<sup>2</sup> Il Tribunale cantonale e il Tribunale di primo grado hanno sede a Porrentruy.[^16]
 
 <sup>3</sup> L’amministrazione cantonale è decentralizzata.
 
@@ -518,7 +524,7 @@ I dibattiti del Parlamento e dei Consigli comunali sono pubblici.
 
 <sup>1</sup> Sono elettori in materia cantonale i cittadini svizzeri d’ambo i sessi che hanno compiuto i 18 anni e sono domiciliati nel Cantone.
 
-<sup>2</sup> …[^16]
+<sup>2</sup> …[^17]
 
 <sup>3</sup> Sono elettori in materia comunale i cittadini svizzeri d’ambo i sessi che hanno compiuto i 18 anni e sono domiciliati nel Comune.
 
@@ -550,7 +556,7 @@ Gli elettori del Cantone eleggono:
 - b. i membri del Governo;
 - c. i deputati al Consiglio degli Stati.
 
-<sup>2</sup> …[^17]
+<sup>2</sup> …[^18]
 
 <sup>3</sup>
 
@@ -564,27 +570,27 @@ Gli elettori del Comune eleggono:
 
 <sup>5</sup> I deputati al Consiglio degli Stati, i deputati al Parlamento e i membri dei Consigli comunali sono eletti secondo il sistema proporzionale.
 
-<sup>6</sup> I membri del Governo e i sindaci sono eletti secondo il sistema maggioritario.[^18]
+<sup>6</sup> I membri del Governo e i sindaci sono eletti secondo il sistema maggioritario.[^19]
 
 ###### Art. 75 Iniziativa popolare cantonale: condizioni
 
-<sup>1</sup> 2000 elettori o cinque Comuni possono chiedere, con un’iniziativa popolare generica o elaborata, l’adozione, la modifica o l’abrogazione di disposizioni costituzionali o di legge.[^19]
+<sup>1</sup> 2000 elettori o cinque Comuni possono chiedere, con un’iniziativa popolare generica o elaborata, l’adozione, la modifica o l’abrogazione di disposizioni costituzionali o di legge.[^20]
 
 <sup>2</sup> 5000 elettori possono chiedere, con un’iniziativa generica, che il Parlamento eserciti il diritto d’iniziativa dello Stato in materia federale.
 
-<sup>3</sup> L’iniziativa dev’essere conforme al diritto di rango superiore, concernere una sola materia e non essere inattuabile, altrimenti il Parlamento la dichiara non valida.[^20]
+<sup>3</sup> L’iniziativa dev’essere conforme al diritto di rango superiore, concernere una sola materia e non essere inattuabile, altrimenti il Parlamento la dichiara non valida.[^21]
 
 <sup>4</sup> L’iniziativa può essere ritirata alle condizioni stabilite dalla legge.
 
 ###### Art. 76 Iniziativa popolare cantonale: procedura
 
-<sup>1</sup> Il Parlamento decide se le disposizioni che adotta o modifica in seguito a un’iniziativa generica hanno rango costituzionale o di legge.[^21]
+<sup>1</sup> Il Parlamento decide se le disposizioni che adotta o modifica in seguito a un’iniziativa generica hanno rango costituzionale o di legge.[^22]
 
 <sup>2</sup> Se il Parlamento decide di non dare seguito a un’iniziativa valida o non vi si conforma entro due anni, l’iniziativa è sottoposta al voto del Popolo.
 
 <sup>3</sup> Il Parlamento può contrapporre un controprogetto a qualsiasi iniziativa.
 
-<sup>4</sup> Se il Popolo accetta un’iniziativa generica, il Parlamento deve conformarvisi entro due anni.[^22]
+<sup>4</sup> Se il Popolo accetta un’iniziativa generica, il Parlamento deve conformarvisi entro due anni.[^23]
 
 <sup>5</sup> Se il Popolo accetta sia l’iniziativa sia il controprogetto, risulta definitivamente accettato il testo che ha ottenuto il maggior numero di voti.
 
@@ -598,11 +604,11 @@ Sono obbligatoriamente sottoposti al voto del Popolo:
 - d. qualsiasi spesa non determinata da una legge, se si tratta di una spesa unica superiore ai cinque centesimi dell’importo degli introiti esposti nell’ultimo bilancio preventivo o di una spesa periodica superiore ai cinque millesimi dello stesso importo;
 - e. le leggi e decisioni che comportino spese sottostanti a referendum obbligatorio;
 - f. i trattati internazionali e intercantonali e altre convenzioni di diritto pubblico che deroghino alla Costituzione, la completino o comportino spese sottostanti a referendum obbligatorio;
-- g.[^23] il bilancio preventivo dello Stato conformemente all’articolo 123*a* capoversi 4 e 6.
+- g.[^24] il bilancio preventivo dello Stato conformemente all’articolo 123*a* capoversi 4 e 6.
 
 ###### Art. 78 Referendum facoltativo
 
-Sono sottoposti al voto del Popolo qualora 2000 elettori o cinque Comuni lo chiedano:[^24]
+Sono sottoposti al voto del Popolo qualora 2000 elettori o cinque Comuni lo chiedano:[^25]
 
 - a. le leggi;
 - b. qualsiasi spesa non determinata da una legge, se si tratta di una spesa unica superiore ai cinque millesimi dell’importo degli introiti esposti nell’ultimo bilancio preventivo o di una spesa periodica superiore ai cinque decimillesimi dello stesso importo;
@@ -802,19 +808,19 @@ La legge può affidare certi compiti dello Stato a istituti o istituzioni autono
 
 I tribunali sono indipendenti.
 
-###### Art. 102[^25] Giurisdizione di primo grado
+###### Art. 102[^26] Giurisdizione di primo grado
 
-<sup>1</sup> In primo grado la giustizia è amministrata sull’insieme del territorio cantonale dal Tribunale di primo grado. [^26]
+<sup>1</sup> In primo grado la giustizia è amministrata sull’insieme del territorio cantonale dal Tribunale di primo grado. [^27]
 
 <sup>2</sup> Il Tribunale cantonale pronuncia in primo grado nei casi previsti dalla legge.
 
-###### Art. 103[^27] Tribunale cantonale
+###### Art. 103[^28] Tribunale cantonale
 
 In secondo grado la giustizia è amministrata dal Tribunale cantonale.
 
 ###### Art. 104 Corte costituzionale
 
-<sup>1</sup> La Corte costituzionale del Tribunale cantonale controlla, su richiesta e prima della messa in vigore, la costituzionalità delle leggi. [^28]
+<sup>1</sup> La Corte costituzionale del Tribunale cantonale controlla, su richiesta e prima della messa in vigore, la costituzionalità delle leggi. [^29]
 
 <sup>2</sup>
 
@@ -830,11 +836,11 @@ Nei limiti fissati dalla legge, essa giudica:
 
 In materia penale, la protezione dei minori compete a un’apposita giurisdizione.
 
-###### Art. 106[^29] Istruzione penale e pubblico ministero
+###### Art. 106[^30] Istruzione penale e pubblico ministero
 
 L’azione pubblica è esercitata dal pubblico ministero.
 
-###### Art. 107[^30] Organizzazione, competenze e procedura
+###### Art. 107[^31] Organizzazione, competenze e procedura
 
 La legge disciplina le modalità di elezione, l’organizzazione e le competenze delle autorità giudiziarie, nonché la procedura nei limiti fissati dal diritto federale.
 
@@ -844,13 +850,13 @@ La legge disciplina le modalità di elezione, l’organizzazione e le competenze
 
 ###### Art. 108 Statuto
 
-<sup>1</sup> I distretti sono circoscrizioni amministrative del Cantone.[^31]
+<sup>1</sup> I distretti sono circoscrizioni amministrative del Cantone.[^32]
 
 <sup>2</sup> La legge ne disciplina l’organizzazione.
 
 <sup>3</sup> Essa stabilisce il modo di elezione delle autorità e le loro attribuzioni.
 
-<sup>4</sup> …[^32]
+<sup>4</sup> …[^33]
 
 ###### Art. 109 Numero e estensione
 
@@ -976,7 +982,7 @@ I contribuenti partecipano solidalmente, secondo la loro capacità economica, ag
 
 <sup>5</sup> Lo Stato organizza il controllo delle finanze cantonali e comunali.
 
-###### Art. 123a[^33] Freno all’indebitamento
+###### Art. 123a[^34] Freno all’indebitamento
 
 <sup>1</sup> Il bilancio preventivo dello Stato deve presentare un grado di autofinanziamento superiore o pari all’80 per cento.
 
@@ -1062,7 +1068,7 @@ Laregalìa delle miniere e quella del sale sono di esclusiva dello Stato.
 
 <sup>2</sup> Lo Stato e i Comuni collaborano alla riscossione dell’imposta di culto per mezzo dei loro servizi amministrativi.
 
-<sup>3</sup> Le decisioni delle Chiese riconosciute o delle loro parrocchie in materia di imposte possono essere impugnate conformemente alla legge. [^34]
+<sup>3</sup> Le decisioni delle Chiese riconosciute o delle loro parrocchie in materia di imposte possono essere impugnate conformemente alla legge. [^35]
 
 <sup>4</sup> La legge disciplina i casi in cui lo Stato versa sussidi alle Chiese.
 
@@ -1090,9 +1096,9 @@ Laregalìa delle miniere e quella del sale sono di esclusiva dello Stato.
 
 <sup>3</sup> Se l’aggiunta costituzionale è respinta, il Parlamento sottopone al Popolo un nuovo progetto nel termine di un anno.
 
-###### Art. 138[^35]
+###### Art. 138[^36]
 
-###### Art. 139[^36] Procedura di creazione di un nuovo Cantone
+###### Art. 139[^37] Procedura di creazione di un nuovo Cantone
 
 Nel rispetto del diritto federale e del diritto dei Cantoni interessati, il Governo è autorizzato ad avviare una procedura di creazione di un nuovo Cantone che comprenda la regione del Giura bernese e quella del Cantone del Giura.
 
@@ -1104,7 +1110,7 @@ La Costituente decreta l’entrata in vigore simultanea o graduale delle disposi
 
 ###### Art. 2
 
-La Costituzione giurassiana sostituisce quella del Cantone di Berna[^37] sul territorio della Repubblica e Cantone del Giura.
+La Costituzione giurassiana sostituisce quella del Cantone di Berna[^38] sul territorio della Repubblica e Cantone del Giura.
 
 ###### Art. 3
 
@@ -1128,7 +1134,7 @@ La Costituzione giurassiana sostituisce quella del Cantone di Berna[^37] sul ter
 
 ###### Art. 6
 
-<sup>1</sup> ... [^38]
+<sup>1</sup> ... [^39]
 
 <sup>2</sup> Il Parlamento si costituisce il terzo lunedì dopo la sua elezione e il Governo l’indomani.
 
@@ -1140,7 +1146,7 @@ I deputati al Consiglio degli Stati sono eletti per un periodo di tempo che term
 
 ###### Art. 8
 
-In deroga all’articolo 62 capoverso 4 della presente Costituzione[^39], nessun membro del Governo può far parte dell’Assemblea federale negli otto anni dopo l’elezione del primo Governo.
+In deroga all’articolo 62 capoverso 4 della presente Costituzione[^40], nessun membro del Governo può far parte dell’Assemblea federale negli otto anni dopo l’elezione del primo Governo.
 
 ###### Art. 9
 
@@ -1154,9 +1160,9 @@ In deroga all’articolo 62 capoverso 4 della presente Costituzione[^39], nessun
 
 <sup>2</sup> L’Ufficio della Costituente, poi il Governo, possono stipulare accordi con il Cantone di Berna affinché certe pratiche pendenti vengano concluse dinanzi alle autorità bernesi, fermo restando il consenso delle persone in causa.
 
-###### Art. 11[^40]
+###### Art. 11[^41]
 
-<sup>1</sup> Il Governo determina l’entrata in vigore della presente modifica[^41].
+<sup>1</sup> Il Governo determina l’entrata in vigore della presente modifica[^42].
 
 <sup>2</sup> La legge può prevedere un periodo transitorio per l’attuazione della nuova organizzazione giudiziaria.
 
@@ -1164,17 +1170,17 @@ In deroga all’articolo 62 capoverso 4 della presente Costituzione[^39], nessun
 
 <sup>4</sup> Fino all’entrata in vigore della modifica della legge sull’organizzazione giudiziaria, il Governo può emanare le disposizioni necessarie in via di ordinanza.
 
-###### Art. 12[^42]
+###### Art. 12[^43]
 
-Il Governo determina l’entrata in vigore della presente modifica[^43].
+Il Governo determina l’entrata in vigore della presente modifica[^44].
 
-###### Art. 13[^44]
+###### Art. 13[^45]
 
-Il Governo determina l’entrata in vigore della presente modifica [^45].
+Il Governo determina l’entrata in vigore della presente modifica [^46].
 
-###### Art. 14[^46]
+###### Art. 14[^47]
 
-<sup>1</sup> Il Governo determina l’entrata in vigore della presente modifica[^47].
+<sup>1</sup> Il Governo determina l’entrata in vigore della presente modifica[^48].
 
 <sup>2</sup> I deputati, i membri del Governo, i giudici, i procuratori pubblici e i membri delle autorità distrettuali e comunali eletti prima dell’entrata in vigore della presente modifica lo rimangono sino alla fine del quadriennio per il quale sono stati eletti.
 
@@ -1212,6 +1218,7 @@ Autorità
 - [tab] – alta vigilanza sulle autorità giudiziarie 82
 - [tab] – conflitti di competenza tra 104
 - [tab] – coordinazione dell’attività dell' 92
+- [tab] – destituzione dei membri di autorità cantonali e comunali 66A
 - [tab] – diritto di petizione 80
 - [tab] – durata della funzione 65
 - [tab] – elezioni da parte del Parlamento 84
@@ -1219,6 +1226,7 @@ Autorità
 - [tab] – funzioni incompatibili 62
 - [tab] – giudiziarie 101 ss
   - [tab] – competenze delle 107
+  - [tab] – destituzione dei membri di autorità cantonali e comunali 66A
   - [tab] – indipendenza dei tribunali 101
   - [tab] – organizzazione delle 107
 - [tab] – modo di elezione delle 108
@@ -1415,6 +1423,7 @@ Confederazione
 
 Consiglio degli Stati
 
+- [tab] – destituzione dei membri di autorità cantonali e comunali 66A
 - [tab] – elezioni popolari dei deputati al 74
 - [tab] – periodo di nomina 7 disposizioni finali e transitorie
 - [tab] – rielezione dei deputati al 66
@@ -1422,6 +1431,7 @@ Consiglio degli Stati
 Consiglio (i)
 
 - [tab] – comunali 67, 74, 118
+  - [tab] – destituzione dei membri di autorità cantonali e comunali 66A
 - [tab] – consultivo dei Giurassiani fuori Cantone 98
 - [tab] – degli Stati 66, 74
 - [tab] – della sanità pubblica 31
@@ -1567,6 +1577,7 @@ Giudice/i
 
 - [tab] – duplice attività 64
 - [tab] – durata della funzione 65
+- [tab] – destituzione dei membri delle autorità giudiziarie 66A
 - [tab] – funzioni incompatibili 62
 - [tab] – naturale 9
 - [tab] – tutela giurisdizionale 9
@@ -2026,7 +2037,7 @@ Voto
 - [tab]
 
 [^1]: Dal testo originale francese.
-[^2]: La presente pubblicazione si basa sulle modifiche contenute nei messaggi concernenti il conferimento della garanzia federale pubblicati nel FF. Può divergere temporaneamente dalla versione pubblicata nella raccolta cantonale delle leggi. Lo stato corrisponde quindi alla data dell’ultimo decreto dell’AF che accorda la garanzia federale pubblicato nel FF.
+[^2]: La presente pubblicazione si basa sulle modifiche contenute nei messaggi concernenti il conferimento della garanzia federale pubblicati nel FF. Può divergere temporaneamente dalla versione pubblicata nella raccolta cantonale delle leggi.
 [^3]: Accettato nella votazione popolare del 28 nov. 2010, in vigore dal 28 nov. 2010. Garanzia dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 8, 2011 7145).
 [^4]: RS 0.101
 [^5]: Secondo per. accettato nella votazione popolare del 28 nov. 2010, in vigore dal 28 nov. 2010. Garanzia dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 8, 2011 7145).
@@ -2039,36 +2050,37 @@ Voto
 [^12]: Abrogato nella votazione popolare del 5 apr. 1987, con effetto dal 5 apr. 1987. Garanzia dell’AF del 9 mar. 1988 (FF 1988 I 1204 art. 1 n. 5 217).
 [^13]: Accettato nella votazione popolare del 7 mar. 2010, in vigore dal 1° lug. 2010. Garanzia dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 5, 2010 7007).
 [^14]: Accettato nella votazione popolare del 7 mar. 2010, in vigore dal 1° lug. 2010. Garanzia dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 5, 2010 7007).
-[^15]: Accettato nella votazione popolare del 29 nov. 1998, in vigore dal 1° gen. 2001. Garanzia dell’AF del 14 giu. 2000 (FF 2000 3232 art. 1 n. 9 990).
-[^16]: Abrogato nella votazione popolare del 29 nov. 1998, con effetto dal 1° gen. 2001. Garanzia dell’AF del 14 giu. 2000 (FF 2000 3232 art. 1 n. 9 990).
+[^15]: Accettato nella votazione popolare del 18 giu. 2023, in vigore dal 18 giu. 2023. Garanzia dell’AF del 18 set. 2024 (FF 2024 2375 art. 4,1245).
+[^16]: Accettato nella votazione popolare del 29 nov. 1998, in vigore dal 1° gen. 2001. Garanzia dell’AF del 14 giu. 2000 (FF 2000 3232 art. 1 n. 9 990).
 [^17]: Abrogato nella votazione popolare del 29 nov. 1998, con effetto dal 1° gen. 2001. Garanzia dell’AF del 14 giu. 2000 (FF 2000 3232 art. 1 n. 9 990).
-[^18]: Accettato nella votazione popolare del 29 nov. 1998, in vigore dal 1° gen. 2001. Garanzia dell’AF del 14 giu. 2000 (FF 2000 3232 art. 1 n. 9 990).
-[^19]: Accettato in votazione popolare il 5 giu. 2016, in vigore dal 5 giu. 2016. Garanzia dell’AF del 12 giu. 2017 (FF 2017 3803 art. 5 1307).
-[^20]: Accettato nella votazione popolare del 26 set. 2004, in vigore dal 1° set. 2006. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 7 2579).
+[^18]: Abrogato nella votazione popolare del 29 nov. 1998, con effetto dal 1° gen. 2001. Garanzia dell’AF del 14 giu. 2000 (FF 2000 3232 art. 1 n. 9 990).
+[^19]: Accettato nella votazione popolare del 29 nov. 1998, in vigore dal 1° gen. 2001. Garanzia dell’AF del 14 giu. 2000 (FF 2000 3232 art. 1 n. 9 990).
+[^20]: Accettato in votazione popolare il 5 giu. 2016, in vigore dal 5 giu. 2016. Garanzia dell’AF del 12 giu. 2017 (FF 2017 3803 art. 5 1307).
 [^21]: Accettato nella votazione popolare del 26 set. 2004, in vigore dal 1° set. 2006. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 7 2579).
 [^22]: Accettato nella votazione popolare del 26 set. 2004, in vigore dal 1° set. 2006. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 7 2579).
-[^23]: Accettata nella votazione popolare del 17 mag. 2009, in vigore dal 1° gen. 2011. Garanzia dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 5, 2010 4295).
-[^24]: Accettato in votazione popolare il 5 giu. 2016, in vigore dal 5 giu. 2016. Garanzia dell’AF del 12 giu. 2017 (FF 2017 3803 art. 5 1307).
-[^25]: Accettato nella votazione popolare del 29 nov. 1998, in vigore dal 1° gen. 2001. Garanzia dell’AF del 14 giu. 2000 (FF 2000 3232 art. 1 n. 9 990).
-[^26]: Accettato nella votazione popolare del 30 nov. 2008, in vigore dal 1° gen. 2011. Garanzia dell’AF del 10 dic. 2009 (FF 2009 7985 art. 1 n. 5 5165).
+[^23]: Accettato nella votazione popolare del 26 set. 2004, in vigore dal 1° set. 2006. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 7 2579).
+[^24]: Accettata nella votazione popolare del 17 mag. 2009, in vigore dal 1° gen. 2011. Garanzia dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 5, 2010 4295).
+[^25]: Accettato in votazione popolare il 5 giu. 2016, in vigore dal 5 giu. 2016. Garanzia dell’AF del 12 giu. 2017 (FF 2017 3803 art. 5 1307).
+[^26]: Accettato nella votazione popolare del 29 nov. 1998, in vigore dal 1° gen. 2001. Garanzia dell’AF del 14 giu. 2000 (FF 2000 3232 art. 1 n. 9 990).
 [^27]: Accettato nella votazione popolare del 30 nov. 2008, in vigore dal 1° gen. 2011. Garanzia dell’AF del 10 dic. 2009 (FF 2009 7985 art. 1 n. 5 5165).
 [^28]: Accettato nella votazione popolare del 30 nov. 2008, in vigore dal 1° gen. 2011. Garanzia dell’AF del 10 dic. 2009 (FF 2009 7985 art. 1 n. 5 5165).
 [^29]: Accettato nella votazione popolare del 30 nov. 2008, in vigore dal 1° gen. 2011. Garanzia dell’AF del 10 dic. 2009 (FF 2009 7985 art. 1 n. 5 5165).
 [^30]: Accettato nella votazione popolare del 30 nov. 2008, in vigore dal 1° gen. 2011. Garanzia dell’AF del 10 dic. 2009 (FF 2009 7985 art. 1 n. 5 5165).
-[^31]: Accettato nella votazione popolare del 29 nov. 1998, in vigore dal 1° gen. 2001. Garanzia dell’AF del 14 giu. 2000 (FF 2000 3232 art. 1 n. 9 990).
-[^32]: Abrogato nella votazione popolare del 29 nov. 1998, con effetto dal 1° gen. 2001. Garanzia dell’AF del 14 giu. 2000 (FF 2000 3232 art. 1 n. 9 990).
-[^33]: Accettato nella votazione popolare del 17 mag. 2009, in vigore dal 1° gen. 2011. Garanzia dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 5, 2010 4295).
-[^34]: Accettato nella votazione popolare del 30 nov. 2008, in vigore dal 1° gen. 2011. Garanzia dell’AF del 10 dic. 2009 (FF 2009 7985 art. 1 n. 5 5165).
-[^35]: L’art. 138 non ha ottenuto la garanzia federale.
-[^36]: Accettato nella votazione popolare del 24 nov. 2013, in vigore dal 24 nov. 2013. Garanzia dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 10, 2014 7845).
-[^37]: RS 131.212
-[^38]: Abrogato nella votazione popolare del 7 mar. 2010, con effetto dal 1° lug. 2010. Garanzia dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 5, 2010 7007).
-[^39]: Si trattava del cpv. 4 nel testo del 20 mar. 1977.
-[^40]: Accettato nella votazione popolare del 29 nov. 1998, in vigore dal 1° gen. 2001. Garanzia dell’AF del 14 giu. 2000 (FF 2000 3232 art. 1 n. 9 990).
-[^41]: Si tratta della modifica degli art. 69, 70, 74, 102 e 108 (Riforma dell’organizzazione giudiziaria), in vigore dal 1° gen. 2001.
-[^42]: Accettato nella votazione popolare del 26 set. 2004, in vigore dal 1° gen. 2005. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 7 2579).
-[^43]: Si tratta della modifica dell’art. 26 cpv. 2 (Trasferimento degli oneri sanitari al Cantone), in vigore dal 1° gen. 2005.
-[^44]: Accettato nella votazione popolare del 17 mag. 2009, in vigore dal 1° gen. 2011. Garanzia dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 5, 2010 4295).
-[^45]: Si tratta della modifica: degli art. 75 cpv. 1 e 3, nonché 76 cpv. 1 e 4 (Introduzione di un’iniziativa redatta in forma di progetto elaborato), in vigore dal 1° set. 2006; degli art. 102 cpv. 1, 103, 104 cpv. 1, 106, 107, 134 cpv. 3 e dell’ abrogazione dell’ art. 10 (Trasposizione dei nuovi Codici svizzeri di procedura penale e di procedura civile), in vigore dal 1° gen. 2011; e degli art. 77 lett. g e 123a (Introduzione di un freno alle spese), in vigore dal 1° gen. 2011.
-[^46]: Accettato nella votazione popolare del 7 mar. 2010, in vigore dal 1° lug. 2010. Garanzia dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 5, 2010 7007).
-[^47]: Si tratta della modifica degli art. 65 cpv. 1, 66 cpv. 2 e dell’abrogazione dell’art. 6 cpv. 1 disp. fin. e trans. (Modifica della durata delle legislature e rielezione dei membri del Governo), in vigore dal 1° lug. 2010.
+[^31]: Accettato nella votazione popolare del 30 nov. 2008, in vigore dal 1° gen. 2011. Garanzia dell’AF del 10 dic. 2009 (FF 2009 7985 art. 1 n. 5 5165).
+[^32]: Accettato nella votazione popolare del 29 nov. 1998, in vigore dal 1° gen. 2001. Garanzia dell’AF del 14 giu. 2000 (FF 2000 3232 art. 1 n. 9 990).
+[^33]: Abrogato nella votazione popolare del 29 nov. 1998, con effetto dal 1° gen. 2001. Garanzia dell’AF del 14 giu. 2000 (FF 2000 3232 art. 1 n. 9 990).
+[^34]: Accettato nella votazione popolare del 17 mag. 2009, in vigore dal 1° gen. 2011. Garanzia dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 5, 2010 4295).
+[^35]: Accettato nella votazione popolare del 30 nov. 2008, in vigore dal 1° gen. 2011. Garanzia dell’AF del 10 dic. 2009 (FF 2009 7985 art. 1 n. 5 5165).
+[^36]: L’art. 138 non ha ottenuto la garanzia federale.
+[^37]: Accettato nella votazione popolare del 24 nov. 2013, in vigore dal 24 nov. 2013. Garanzia dell’AF l’11 mar. 2015 (FF 2015 2545 art. 1 n. 10, 2014 7845).
+[^38]: RS 131.212
+[^39]: Abrogato nella votazione popolare del 7 mar. 2010, con effetto dal 1° lug. 2010. Garanzia dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 5, 2010 7007).
+[^40]: Si trattava del cpv. 4 nel testo del 20 mar. 1977.
+[^41]: Accettato nella votazione popolare del 29 nov. 1998, in vigore dal 1° gen. 2001. Garanzia dell’AF del 14 giu. 2000 (FF 2000 3232 art. 1 n. 9 990).
+[^42]: Si tratta della modifica degli art. 69, 70, 74, 102 e 108 (Riforma dell’organizzazione giudiziaria), in vigore dal 1° gen. 2001.
+[^43]: Accettato nella votazione popolare del 26 set. 2004, in vigore dal 1° gen. 2005. Garanzia dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 7 2579).
+[^44]: Si tratta della modifica dell’art. 26 cpv. 2 (Trasferimento degli oneri sanitari al Cantone), in vigore dal 1° gen. 2005.
+[^45]: Accettato nella votazione popolare del 17 mag. 2009, in vigore dal 1° gen. 2011. Garanzia dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 5, 2010 4295).
+[^46]: Si tratta della modifica: degli art. 75 cpv. 1 e 3, nonché 76 cpv. 1 e 4 (Introduzione di un’iniziativa redatta in forma di progetto elaborato), in vigore dal 1° set. 2006; degli art. 102 cpv. 1, 103, 104 cpv. 1, 106, 107, 134 cpv. 3 e dell’ abrogazione dell’ art. 10 (Trasposizione dei nuovi Codici svizzeri di procedura penale e di procedura civile), in vigore dal 1° gen. 2011; e degli art. 77 lett. g e 123a (Introduzione di un freno alle spese), in vigore dal 1° gen. 2011.
+[^47]: Accettato nella votazione popolare del 7 mar. 2010, in vigore dal 1° lug. 2010. Garanzia dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 5, 2010 7007).
+[^48]: Si tratta della modifica degli art. 65 cpv. 1, 66 cpv. 2 e dell’abrogazione dell’art. 6 cpv. 1 disp. fin. e trans. (Modifica della durata delle legislature e rielezione dei membri del Governo), in vigore dal 1° lug. 2010.
