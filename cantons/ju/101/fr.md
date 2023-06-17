@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "101"
 title: "Constitution de la République et Canton du Jura"
 lang: "fr"
-version: "2016-06-05"
-source: "https://www.lexfind.ch/tolv/208877/fr"
+version: "2023-06-18"
+source: "https://www.lexfind.ch/tolv/232932/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8442"
 format: "pdf"
 ---
@@ -610,6 +610,17 @@ Tribunal cantonal ne sont pas immédiatement rééligibles en la même qualité.
 4 Les membres des autres autorités de l'Etat et des districts sont librement
 
 rééligibles.
+Destitution
+
+Art. 66a14) 1 La loi peut prévoir la destitution des membres du Gouvernement,
+des autorités judiciaires et des conseils communaux en cas de faute grave ou
+d'incapacité durable à exercer la fonction. Elle en règle la procédure et les
+conditions.
+2
+
+La loi peut prévoir la dissolution du Gouvernement en cas de démission
+d'une majorité des membres de celui-ci à la suite d'une procédure de
+destitution visant l'un d'eux. Elle en règle la procédure et les conditions.
 Publicité des
 débats
 
@@ -623,6 +634,11 @@ activité.
 2 Elles publient les projets importants de manière à permettre la discussion
 
 publique.
+
+12
+
+101
+
 Siège des
 autorités
 
@@ -631,10 +647,6 @@ Art. 69 1 Le Parlement et le Gouvernement ont leur siège à Delémont.
 
 Porrentruy.5)
 3 L'administration cantonale est décentralisée.
-
-12
-
-101
 
 2. Les droits politiques
 Electeurs
@@ -679,6 +691,10 @@ Art. 74 1 Les électeurs du Canton élisent :
 a) les députés au Parlement et les suppléants;
 b) les membres du Gouvernement;
 c) les députés au Conseil des Etats.
+
+13
+
+101
 2 …5)
 3 Les électeurs de la commune élisent :
 
@@ -686,10 +702,6 @@ a) les conseillers généraux;
 b) le maire et les conseillers communaux;
 c) les membres des autres organes communaux si la loi ou le règlement
 communal le prévoit.
-
-13
-
-101
 4 Les élections populaires ont lieu au scrutin secret.
 5 Les députés au Conseil des Etats, les députés au Parlement et les membres
 
@@ -733,15 +745,14 @@ satisfait pas dans un délai de deux ans, elle est présentée au vote populaire
 4 Si le peuple accepte une initiative conçue en termes généraux, le Parlement
 
 doit y satisfaire dans un délai de deux ans.7)
-5 Si le
-
-peuple accepte à la fois l'initiative et le contre-projet, est adopté le
-projet qui a obtenu le plus grand nombre de voix.
 
 14
 
 101
+5 Si le
 
+peuple accepte à la fois l'initiative et le contre-projet, est adopté le
+projet qui a obtenu le plus grand nombre de voix.
 Référendum
 obligatoire
 
@@ -800,15 +811,15 @@ Droit de pétition
 Art. 80 1 Chacun a le droit d'adresser une pétition aux autorités.
 2 Toute autorité saisie d'une pétition est tenue de la traiter et d'y répondre.
 
-Partis politiques
-
-Art. 81 L'Etat reconnaît le rôle des partis politiques et favorise leur activité.
-
 15
 
 101
 
+Partis politiques
+
+Art. 81 L'Etat reconnaît le rôle des partis politiques et favorise leur activité.
 3. Le Parlement
+
 Rôle
 
 Art. 82 1 Le Parlement est le principal représentant du peuple.
@@ -847,15 +858,15 @@ f) arrête le budget et approuve les comptes;
 g) arrête toute dépense non déterminée par une loi, s'il s'agit d'un montant
 unique supérieur à cinq dix-millièmes du montant des recettes portées au
 dernier budget ou d'une dépense périodique supérieure à cinq centmillièmes de ce montant;
+
+16
+
+101
 h) statue sur la conclusion de transactions immobilières, l'octroi de
 cautionnements et la participation à des entreprises économiques si les
 montants en jeu sont supérieurs à cinq dix-millièmes du montant des
 recettes portées au dernier budget;
 i) autorise les emprunts publics;
-
-16
-
-101
 j) approuve les rapports de gestion du Gouvernement, des tribunaux et des
 établissements cantonaux autonomes;
 k) tranche les conflits de compétence dans lesquels la Cour constitutionnelle
@@ -899,15 +910,17 @@ Art. 88 1 Les députés remplissent librement leur mandat.
 2 Ils ne peuvent être poursuivis pour les propos qu'ils tiennent dans l'exercice
 
 de leur mandat.
+
+17
+
+101
+
 3 Ils n'en sont responsables que devant le Parlement.
 
 4. Le Gouvernement
 Rôle
 
 Art. 89 1 Le Gouvernement conduit la politique du Canton.
-17
-
-101
 2 Il exerce le pouvoir exécutif et dirige l'administration.
 3 Il représente l'Etat.
 
@@ -946,6 +959,9 @@ c) présente au Parlement, en fin de législature, un rapport sur la réalisatio
 de son programme;
 d) planifie, sous réserve des compétences du Parlement, les activités de
 l'Etat et pourvoit à la réalisation des plans;
+18
+
+101
 e) prépare et soumet au Parlement le budget et les comptes de l'Etat;
 f) administre les biens et les finances de l'Etat;
 g) assure l'ordre public et dispose à cette fin des forces militaires cantonales;
@@ -954,9 +970,6 @@ i) coordonne l'activité des autorités et organise l'administration dans les
 limites de la loi;
 j) assume la surveillance des communes;
 k) surveille les établissements cantonaux autonomes;
-18
-
-101
 l) statue sur les plaintes et recours dans les cas prévus par la loi;
 m) accorde la citoyenneté cantonale;
 n) répond, sous réserve des compétences du Parlement, aux consultations
@@ -1003,6 +1016,10 @@ l'extérieur du Canton.
 Administration
 
 Art. 99 1 Tout fonctionnaire est au service du peuple.
+
+19
+
+101
 2 L'administration doit être efficace et économe.
 
 Etablissements
@@ -1011,12 +1028,8 @@ autonomes
 
 Art. 100 La loi peut confier certaines tâches de l'Etat à des établissements ou
 institutions autonomes.
-
-19
-
-101
-
 5. Les autorités judiciaires
+
 Indépendance
 
 Art. 101 Les tribunaux sont indépendants.
@@ -1064,18 +1077,18 @@ Ministère public
 
 Art. 1069) L'action publique est exercée par le Ministère public.
 
+20
+
+101
+
 Renvoi
 
 Art. 1079) La loi règle les modalités d'élection des autorités judiciaires, leur
 organisation et leurs compétences, ainsi que la procédure dans les limites du
 droit fédéral.
-
-20
-
-101
-
 V. LES DISTRICTS ET LES COMMUNES
 1. Les districts
+
 Statut
 
 Art. 108 1 Les districts sont des circonscriptions administratives du Canton.5)
@@ -1111,14 +1124,13 @@ Gouvernement.
 Le Gouvernement surveille en particulier leur gestion financière et
 l'exécution des tâches qui leur sont déférées par la Confédération et le
 Canton.
-3 S'il constate des irrégularités, le Gouvernement prend les mesures prévues
-
-par la loi.
 
 21
 
 101
+3 S'il constate des irrégularités, le Gouvernement prend les mesures prévues
 
+par la loi.
 4 Dans les cas graves, il peut suspendre les organes de la commune et les
 
 remplacer par une administration extraordinaire.
@@ -1144,8 +1156,9 @@ communes
 Art. 113 1 Pour certaines tâches d'intérêt commun, les communes ont le droit
 de se grouper en syndicats qui peuvent comprendre des communes
 extérieures au Canton.
-2 L'acte constitutif et le règlement du syndicat doivent être adoptés par les
+2 L'acte constitutif et le règlement du syndicat
 
+doivent être adoptés par les
 communes en cause et approuvés par le Gouvernement.
 3
 
@@ -1163,15 +1176,15 @@ ni à la Confédération ni au Canton.
 Organisation
 
 Art. 115 1 La commune municipale se donne un règlement d'organisation.
-2
-
-Ce règlement doit être adopté par le corps électoral et approuvé par le
-Gouvernement.
 
 22
 
 101
 
+2
+
+Ce règlement doit être adopté par le corps électoral et approuvé par le
+Gouvernement.
 3 Le Gouvernement donne son approbation si le règlement est conforme à la
 
 Constitution et à la loi.
@@ -1214,6 +1227,11 @@ commune municipale.
 3 L'élection, les compétences, l'organisation et le fonctionnement du conseil
 
 sont réglés par la loi, qui peut renvoyer au règlement communal.
+
+23
+
+101
+
 c) Les autres communes
 Les autres
 communes
@@ -1222,13 +1240,9 @@ Art. 120
 Le Canton connaît, outre les communes municipales, des
 communes mixtes, des communes bourgeoises et des sections de commune,
 dont la loi règle le statut.
-
-23
-
-101
-
 VI. LES FINANCES
 1. Les impôts et redevances
+
 Souveraineté
 fiscale
 
@@ -1264,6 +1278,11 @@ l'endettement
 
 Art. 123a10) 1 Le budget de l'Etat doit présenter un degré d'autofinancement
 supérieur ou égal à 80%.
+
+24
+
+101
+
 2 En cas de découvert au bilan ou si la dette brute est supérieure à une fois et
 
 demie le montant budgétisé au titre des impôts cantonaux, le degré
@@ -1273,11 +1292,6 @@ d'autofinancement doit être de 100% au moins.
 Le Parlement peut, à une majorité d'au moins deux tiers des députés,
 déroger aux alinéas 1 et 2 si des circonstances extraordinaires le justifient. Il
 ne peut cependant pas y déroger deux années consécutives.
-
-24
-
-101
-
 4 Lorsque
 
 la majorité des deux tiers des députés ne peut être atteinte ou
@@ -1319,6 +1333,11 @@ cantonale
 
 Art. 127 1 L'Etat crée une banque cantonale placée sous sa surveillance.
 2 Il en garantit les engagements.
+
+25
+
+101
+
 3 La banque cantonale soutient la politique économique du Canton.
 
 Autres
@@ -1326,12 +1345,8 @@ Autres
 
 Art. 128 L'Etat, les communes et les syndicats de communes peuvent
 participer à des entreprises économiques ou en créer.
-
-25
-
-101
-
 5. Les régales
+
 Les régales
 
 Art. 129 La régale des mines et la régale des sels sont réservées à l'Etat.
@@ -1353,9 +1368,8 @@ Art. 131 1 Les Eglises reconnues s'organisent de façon autonome.
 2 Chaque Eglise reconnue se donne une Constitution ecclésiastique, qui doit
 
 être adoptée par ses membres et approuvée par le Gouvernement.
-3 Le Gouvernement doit approuver la Constitution
+3 Le Gouvernement doit approuver la Constitution ecclésiastique si elle est
 
-ecclésiastique si elle est
 adoptée selon les principes démocratiques et conforme à la Constitution et à
 la loi.
 Appartenance à
@@ -1374,15 +1388,14 @@ Art. 133 1 Les Eglises reconnues aménagent le territoire cantonal en
 paroisses, selon les dispositions de leur Constitution ecclésiastique.
 2 Les paroisses sont des collectivités de droit public.
 
-Finances
-
-Art. 134 1 Les Eglises reconnues ou leurs paroisses peuvent percevoir des
-impôts sous forme de suppléments aux impôts spécifiés par la loi.
-
 26
 
 101
 
+Finances
+
+Art. 134 1 Les Eglises reconnues ou leurs paroisses peuvent percevoir des
+impôts sous forme de suppléments aux impôts spécifiés par la loi.
 2 L'Etat et les communes collaborent à la perception de l'impôt ecclésiastique
 
 par l'entremise de leurs services administratifs.
@@ -1552,10 +1565,7 @@ transitoires soient appliqués conformément au droit transitoire à établir pa
 
 2)
 
-L'article 138 - dont la teneur était : "La République et Canton du Jura peut accueillir toute
-partie du territoire jurassien directement concerné par le scrutin du 23 juin 1974 si cette
-partie s'est régulièrement séparée au regard du droit fédéral et du droit du canton
-intéressé." - n'a pas obtenu la garantie fédérale.
+L'article 138 n'a pas obtenu la garantie fédérale.
 
 30
 
@@ -1654,3 +1664,15 @@ Acceptée en votation populaire le 5 juin 2016.
 Garantie fédérale accordée le 29 mai / 12 juin 2017.
 
 32
+
+101
+14) Introduction de l'article 66a (Destitution).
+
+Acceptée en votation populaire le 18 juin 2023.
+Procédure de garantie fédérale en cours.
+
+33
+
+101
+
+34
