@@ -4,8 +4,8 @@ sr: "0.518.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/93"
 title: "Trattato del 2 aprile 2013 sul commercio delle armi"
 lang: "it"
-version: "2020-07-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/93/20200731/it/xml/fedlex-data-admin-ch-eli-cc-2015-93-20200731-it-xml-2.xml"
+version: "2023-06-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/93/20230620/it/xml/fedlex-data-admin-ch-eli-cc-2015-93-20230620-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -17,17 +17,11 @@ Traduzione
 
 Trattato sul commercio delle armi
 
-Concluso a New York il 2 aprile 2013
+Concluso a New York il 2 aprile 2013<br>Approvato dall’Assemblea federale il 26 settembre 2014[^1]
 
-Approvato dall’Assemblea federale il 26 settembre 2014[^1]
+Strumento di ratifica depositato dalla Svizzera il 30 gennaio 2015<br>Applicazione provvisoria degli articoli 6 e 7 da parte della Svizzera a partire dal 30 gennaio 2015<br>Entrato in vigore per la Svizzera il 30 aprile 2015
 
-Strumento di ratifica depositato dalla Svizzera il 30 gennaio 2015
-
-Applicazione provvisoria degli articoli 6 e 7 da parte della Svizzera a partire dal 30 gennaio 2015
-
-Entrato in vigore per la Svizzera il 30 aprile 2015
-
-(Stato 31 luglio 2020)
+(Stato 20 giugno 2023)
 
 *Preambolo*
 
@@ -352,12 +346,13 @@ Fatto a New York, il 2 aprile 2013.
 
 (Seguono le firme)
 
-Campo d’applicazione il 31 luglio 2020
+Campo d’applicazione il 20 giugno 2023
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica <br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 29 luglio | 2020 A | 27 ottobre | 2020 |
 | Albania | 19 marzo | 2014 | 24 dicembre | 2014 |
+| Andorra | 2 dicembre | 2022 | 2 marzo | 2022 |
 | Antigua e Barbuda | 12 agosto | 2013 | 24 dicembre | 2014 |
 | Argentina | 25 settembre | 2014 | 24 dicembre | 2014 |
 | Australia | 3 giugno | 2014 | 24 dicembre | 2014 |
@@ -392,8 +387,10 @@ Campo d’applicazione il 31 luglio 2020
 | Dominicana, Repubblica | 7 agosto | 2014 | 24 dicembre | 2014 |
 | El Salvador | 2 aprile | 2014 | 24 dicembre | 2014 |
 | Estonia | 2 aprile | 2014 | 24 dicembre | 2014 |
+| Filippine | 24 marzo | 2022 | 22 giugno | 2022 |
 | Finlandia | 2 aprile | 2014 | 2 aprile | 2014 |
 | Francia | 2 aprile | 2014 | 24 dicembre | 2014 |
+| Gabon | 21 settembre | 2022 | 20 dicembre | 2022 |
 | Georgia | 23 maggio | 2016 | 21 agosto | 2016 |
 | Germania | 2 aprile | 2014 | 24 dicembre | 2014 |
 | Ghana | 22 dicembre | 2015 | 21 marzo | 2016 |
@@ -432,10 +429,11 @@ Campo d’applicazione il 31 luglio 2020
 | Namibia | 28 aprile | 2020 | 27 luglio | 2020 |
 | Niger | 24 luglio | 2015 | 22 ottobre | 2015 |
 | Nigeria | 12 agosto | 2013 | 24 dicembre | 2014 |
+| Niue | 6 agosto | 2020 A | 4 novembre | 2020 |
 | Norvegia | 12 febbraio | 2014 | 24 dicembre | 2014 |
 | Nuova Zelanda* <sup>b</sup> | 2 settembre | 2014 | 24 dicembre | 2014 |
 | Paesi Bassi | 18 dicembre | 2014 | 14 dicembre | 2014 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 18 dicembre | 2014 | 24 dicembre | 2014 |
+| Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 18 dicembre | 2014 | 24 dicembre | 2014 |
 | Palau | 8 aprile | 2019 | 7 luglio | 2019 |
 | Palestina | 29 dicembre | 2017 A | 29 marzo | 2018 |
 | Panama | 11 febbraio | 2014 | 24 dicembre | 2014 |
