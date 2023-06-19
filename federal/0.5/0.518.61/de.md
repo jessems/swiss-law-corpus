@@ -4,8 +4,8 @@ sr: "0.518.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/93"
 title: "Vertrag vom 2. April 2013 über den Waffenhandel"
 lang: "de"
-version: "2020-07-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/93/20200731/de/xml/fedlex-data-admin-ch-eli-cc-2015-93-20200731-de-xml-2.xml"
+version: "2023-06-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/93/20230620/de/xml/fedlex-data-admin-ch-eli-cc-2015-93-20230620-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Vertrag über den Waffenhandel
 
 Abgeschlossen in New York am 2. April 2013 <br>Von der Bundesversammlung genehmigt am 26. September 2014[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 30. Januar 2015 <br>Vorläufige Anwendung von Artikel 6 und 7 durch die Schweiz ab dem 30. Januar 2015 <br>In Kraft getreten für die Schweiz am 30. April 2015
 
-(Stand am 31. Juli 2020)
+(Stand am 20. Juni 2023)
 
 *Präambel*
 
@@ -344,12 +344,13 @@ Geschehen zu New York am 2. April 2013.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 31. Juli 2020
+Geltungsbereich am 20. Juni 2023
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Afghanistan | 29. Juli | 2020 B | 27. Oktober | 2020 |
 | Albanien | 19. März | 2014 | 24. Dezember | 2014 |
+| Andorra | 2. Dezember | 2022 | 2. März | 2022 |
 | Antigua und Barbuda | 12. August | 2013 | 24. Dezember | 2014 |
 | Argentinien | 25. September | 2014 | 24. Dezember | 2014 |
 | Australien | 3. Juni | 2014 | 24. Dezember | 2014 |
@@ -377,6 +378,7 @@ Geltungsbereich am 31. Juli 2020
 | Estland | 2. April | 2014 | 24. Dezember | 2014 |
 | Finnland | 2. April | 2014 | 2. April | 2014 |
 | Frankreich | 2. April | 2014 | 24. Dezember | 2014 |
+| Gabun | 21. September | 2022 | 20. Dezember | 2022 |
 | Georgien | 23. Mai | 2016 | 21. August | 2016 |
 | Ghana | 22. Dezember | 2015 | 21. März | 2016 |
 | Grenada | 21. Oktober | 2013 | 24. Dezember | 2014 |
@@ -418,9 +420,10 @@ Geltungsbereich am 31. Juli 2020
 | Namibia | 28. April | 2020 | 27. Juli | 2020 |
 | Neuseeland*<sup>b</sup> | 2. September | 2014 | 24. Dezember | 2014 |
 | Niederlande | 18. Dezember | 2014 | 14. Dezember | 2014 |
-| Karibische Gebiete (Bonaire, Sint Eustatius und Saba) | 18. Dezember | 2014 | 24. Dezember | 2014 |
+| Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 18. Dezember | 2014 | 24. Dezember | 2014 |
 | Niger | 24. Juli | 2015 | 22. Oktober | 2015 |
 | Nigeria | 12. August | 2013 | 24. Dezember | 2014 |
+| Niue | 6. August | 2020 B | 4. November | 2020 |
 | Nordmazedonien | 6. März | 2014 | 24. Dezember | 2014 |
 | Norwegen | 12. Februar | 2014 | 24. Dezember | 2014 |
 | Österreich | 3. Juni | 2014 | 24. Dezember | 2014 |
@@ -429,6 +432,7 @@ Geltungsbereich am 31. Juli 2020
 | Panama | 11. Februar | 2014 | 24. Dezember | 2014 |
 | Paraguay | 9. April | 2015 | 8. Juli | 2015 |
 | Peru | 16. Februar | 2016 | 16. Mai | 2016 |
+| Philippinen | 24. März | 2022 | 22. Juni | 2022 |
 | Polen | 17. Dezember | 2014 | 24. Dezember | 2014 |
 | Portugal | 25. September | 2014 | 24. Dezember | 2014 |
 | Rumänien | 2. April | 2014 | 24. Dezember | 2014 |

@@ -4,30 +4,22 @@ sr: "0.518.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/93"
 title: "Traité du 2 avril 2013 sur le commerce des armes"
 lang: "fr"
-version: "2020-07-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/93/20200731/fr/xml/fedlex-data-admin-ch-eli-cc-2015-93-20200731-fr-xml-2.xml"
+version: "2023-06-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/93/20230620/fr/xml/fedlex-data-admin-ch-eli-cc-2015-93-20230620-fr-xml-3.xml"
 format: "akn"
 ---
 
 0.518.61
 
-RO **2015** 595; FF **2014**1485
+<sup></sup>RO **2015** 595; FF **2014**1485
 
 Texte original
 
 Traité sur le commerce des armes
 
-Conclu à New York le 2 avril 2013
+Conclu à New York le 2 avril 2013<br>Approuvé par l’Assemblée fédérale le 26 septembre 2014[^1]<br>Instrument de ratification déposé par la Suisse le 30 janvier 2015<br>Application provisoire des art. 6 et 7 par la Suisse à partir du 30 janvier 2015<br>Entré en vigueur pour la Suisse le 30 avril 2015
 
-Approuvé par l’Assemblée fédérale le 26 septembre 2014[^1]
-
-Instrument de ratification déposé par la Suisse le 30 janvier 2015
-
-Application provisoire des art. 6 et 7 par la Suisse à partir du 30 janvier 2015
-
-Entré en vigueur pour la Suisse le 30 avril 2015
-
-(Etat le 31 juillet 2020)
+(État le 20 juin 2023)
 
 *Préambule*
 
@@ -352,7 +344,7 @@ Fait à New York, le deux avril deux mille treize.
 
 (Suivent les signatures)
 
-Champ d’application le 31 juillet 2020
+Champ d’application le 20 juin 2023
 
 | États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -360,6 +352,7 @@ Champ d’application le 31 juillet 2020
 | Afrique du Sud | 22 décembre | 2014 | 24 décembre | 2014 |
 | Albanie | 19 mars | 2014 | 24 décembre | 2014 |
 | Allemagne | 2 avril | 2014 | 24 décembre | 2014 |
+| Andorre | 2 décembre | 2022 | 2 mars | 2022 |
 | Antigua-et-Barbuda | 12 août | 2013 | 24 décembre | 2014 |
 | Argentine | 25 septembre | 2014 | 24 décembre | 2014 |
 | Australie | 3 juin | 2014 | 24 décembre | 2014 |
@@ -393,6 +386,7 @@ Champ d’application le 31 juillet 2020
 | Estonie | 2 avril | 2014 | 24 décembre | 2014 |
 | Finlande | 2 avril | 2014 | 2 avril | 2014 |
 | France | 2 avril | 2014 | 24 décembre | 2014 |
+| Gabon | 21 septembre | 2022 | 20 décembre | 2022 |
 | Géorgie | 23 mai | 2016 | 21 août | 2016 |
 | Ghana | 22 décembre | 2015 | 21 mars | 2016 |
 | Grèce | 29 février | 2016 | 29 mai | 2016 |
@@ -429,6 +423,7 @@ Champ d’application le 31 juillet 2020
 | Monténégro | 18 août | 2014 | 24 décembre | 2014 |
 | Mozambique | 14 décembre | 2018 | 14 mars | 2019 |
 | Namibie | 28 avril | 2020 | 27 juillet | 2020 |
+| Nioué | 6 août | 2020 A | 4 novembre | 2020 |
 | Niger | 24 juillet | 2015 | 22 octobre | 2015 |
 | Nigéria | 12 août | 2013 | 24 décembre | 2014 |
 | Norvège | 12 février | 2014 | 24 décembre | 2014 |
@@ -438,7 +433,8 @@ Champ d’application le 31 juillet 2020
 | Panama | 11 février | 2014 | 24 décembre | 2014 |
 | Paraguay | 9 avril | 2015 | 8 juillet | 2015 |
 | Pays-Bas | 18 décembre | 2014 | 14 décembre | 2014 |
-| Partie caraïbe (Bonaire, Sint Eustatius et Saba) | 18 décembre | 2014 | 24 décembre | 2014 |
+| Partie caraïbe (Bonaire, Sint <br> Eustatius et Saba) | 18 décembre | 2014 | 24 décembre | 2014 |
+| Philippines | 24 mars | 2022 | 22 juin | 2022 |
 | Pérou | 16 février | 2016 | 16 mai | 2016 |
 | Pologne | 17 décembre | 2014 | 24 décembre | 2014 |
 | Portugal | 25 septembre | 2014 | 24 décembre | 2014 |
