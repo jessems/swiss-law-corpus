@@ -4,8 +4,8 @@ sr: "0.741.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/498_498_498"
 title: "Übereinkommen vom 8. November 1968 über Strassenverkehrszeichen (mit Anhängen)"
 lang: "de"
-version: "2020-06-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/498_498_498/20200602/de/xml/fedlex-data-admin-ch-eli-cc-1993-498_498_498-20200602-de-xml-2.xml"
+version: "2023-06-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/498_498_498/20230620/de/xml/fedlex-data-admin-ch-eli-cc-1993-498_498_498-20230620-de-xml-20.xml"
 format: "akn"
 ---
 
@@ -15,17 +15,11 @@ AS **1993** 498; BBl **1978** I 1440
 
 Übersetzung
 
-Übereinkommen<br>über Strassenverkehrszeichen**<sup>[^1]</sup>**
+Übereinkommen<br>über Strassenverkehrszeichen<sup>[^1]</sup>
 
-**<sup>..</sup>**Abgeschlossen in Wien am 8. November 1968
+Abgeschlossen in Wien am 8. November 1968<br>Von der Bundesversammlung genehmigt am 15. Dezember 1978[^2]<br>Schweizerische Ratifikationsurkunde hinterlegt am 11. Dezember 1991<br>In Kraft getreten für die Schweiz am 11. Dezember 1992
 
-Von der Bundesversammlung genehmigt am 15. Dezember 1978[^2]<sup>.</sup>
-
-Schweizerische Ratifikationsurkunde hinterlegt am 11. Dezember 1991
-
-In Kraft getreten für die Schweiz am 11. Dezember 1992
-
-(Stand am 2. Juni 2020)
+(Stand am 20. Juni 2023)
 
 Die Vertragsparteien,
 
@@ -86,7 +80,7 @@ Abschnitt D: Gebotszeichen;
 
 Abschnitt E: Besondere Vorschriftzeichen;
 
-Abschnitt F: Hinweise der Unterrichtung und Hinweise auf besondere <br>Einrichtungen und Dienstleistungen;
+Abschnitt F: Hinweise der Unterrichtung und Hinweise auf besondere Einrichtungen und Dienstleistungen;
 
 Abschnitt G: Weg- und Vorwegweiser sowie Hinweiszeichen;
 
@@ -290,10 +284,6 @@ Die Zeichen, die die Strassen mit Zahlen, Buchstaben oder einer Kombination von 
 
 ###### Art. 18[^41] Ortstafeln
 
-Fassung gemäss Ziff. I der änderung des Übereinkommens, in Kraft seit 30. Nov. 1995 (AS **1997** 1321).
-
-Fassung gemäss Ziff. I der änderung des Übereinkommens, in Kraft seit 30. Nov. 1995 (AS **1997** 1321).
-
 Die Ortstafeln können dazu verwendet werden, die Grenze zwischen zwei Ländern oder die Grenze zwischen zwei Verwaltungsbezirken desselben Landes oder eines Flusses, eines Gebirgspasses, einer landschaftlichen Sehenswürdigkeit und so weiter anzugeben. Diese Zeichen müssen von den Zeichen nach Art. 13<sup>bis</sup> Absatz 2 völlig verschieden sein.
 
 ###### Art. 19 Bestätigungszeichen
@@ -308,7 +298,7 @@ Die Bestätigungszeichen sollen, wenn die zuständigen Behörden es für notwend
 
 <sup>2.</sup> Die Hinweiszeichen können wiederholt werden. Ein unter das Zeichen gesetztes Zusatzschild kann die Entfernung zwischen dem Zeichen und der angezeigten Stelle angeben; diese Entfernung kann auch auf dem unteren Teil des Zeichens selbst angegeben werden.
 
-...[^44]
+…[^44]
 
 ###### Art. 22[^45]
 
@@ -334,7 +324,7 @@ Vorbehaltlich des Absatzes 12 sind die einzigen Lichter, die als Lichtzeichen f�
 
 <sup>3.</sup> Die Zeichen des Zwei-Farben-Systems setzen sich aus einem nichtblinkenden roten Licht und einem nichtblinkenden grünen Licht zusammen. Das rote und das grüne Licht dürfen nicht gleichzeitig aufleuchten. Die Zeichen des Zwei-Farben-Systems sind vorbehaltlich der Frist nach Artikel 3 Absatz 3 nur in vorübergehend für den Ersatz der bestehenden Anlagen errichteten Anlagen zu verwenden.
 
-- 3*<sup>bis</sup>* a) Die Vorschriften des Artikels 6 Absätze 1, 2 und 3 über die Strassenverkehrszeichen gelten für die Verkehrslichtzeichen mit Ausnahme derjenigen an Bahnübergängen.
+- 3<sup>bis</sup> a) Die Vorschriften des Artikels 6 Absätze 1, 2 und 3 über die Strassenverkehrszeichen gelten für die Verkehrslichtzeichen mit Ausnahme derjenigen an Bahnübergängen.
 - b) Verkehrslichtzeichen an Kreuzungen werden vor der Kreuzung oder in der Mitte und über der Kreuzung aufgestellt; sie können auf der anderen Seite der Kreuzung und/oder in Augenhöhe des Fahrers wiederholt werden.
 - c) Ausserdem wird empfohlen, dass die innerstaatlichen Rechtsvorschriften vorsehen, dass die Verkehrslichtzeichen
   - i) so aufgestellt werden, dass sie den Fahrzeugverkehr auf der Fahrbahn nicht behindern bzw. bei auf den Seitenstreifen aufgestellten Verkehrslichtzeichen die Fussgänger möglichst wenig behindern;
@@ -408,7 +398,7 @@ Die Fahrbahnmarkierungen (Strassenmarkierungen) werden, wenn es die zuständige 
 
 <sup>1.</sup> Die Markierung von Fahrstreifen, die bestimmten Fahrzeugkategorien vorbehalten sind, einschliesslich Radstreifen, erfolgt durch Linien, die sich deutlich von den anderen auf der Fahrbahn angebrachten ununterbrochenen oder unterbrochenen Linien unterscheiden, insbesondere durch ihre grössere Breite und durch die geringeren Strichabstände.[^53]
 
-<sup>2.</sup> Ist ein Fahrstreifen den Fahrzeugen des öffentlichen Linienverkehrs vorbehalten, wird dies durch die Aufschrift des Wortes «Bus» oder des Buchstabens «A» angezeigt. Das vorgesehene Zeichen ist entweder quadratisch entsprechend Anhang 1 Abschnitt E oder rund entsprechend Anhang 1 Abschnitt D und zeigt die weisse Silhouette eines Autobusses auf blauem Grund. Die Zeichnungen A 58<sup>a</sup> und 58<sup>b</sup> (siehe Anhang 2) illustrieren die Markierung von Sonderfahrstreifen für Fahrzeuge des öffentlichen Linienverkehrs;
+<sup>2.</sup> Ist ein Fahrstreifen den Fahrzeugen des öffentlichen Linienverkehrs vorbehalten, wird dies durch die Aufschrift des Wortes «Bus» oder des Buchstabens «A» angezeigt. Das vorgesehene Zeichen ist entweder quadratisch entsprechend Anhang 1 Abschnitt E oder rund entsprechend Anhang 1 Abschnitt D und zeigt die weisse Silhouette eines Autobusses auf blauem Grund. Die Zeichnungen A 58<sup>a</sup> und 58<sup>b</sup> (siehe Anhang 2) illustrieren die Markierung von Sonderfahrstreifen für Fahrzeuge des öffentlichen Linienverkehrs.
 
 <sup>3.</sup> In den innerstaatlichen Rechtsvorschriften ist festzulegen, unter welchen Bedingungen andere Fahrzeuge den Fahrstreifen nach Absatz 1 benutzen oder überqueren können.
 
@@ -501,7 +491,7 @@ An allen Bahnübergängen ohne Schranken oder Halbschranken ist in unmittelbarer
 - a) an Kreuzungen von Strassen und Schienenwegen, wo der Schienenverkehr sehr langsam ist und der Strassenverkehr durch einen Bahnbediensteten, der die erforderlichen Handzeichen gibt, geregelt wird;
 - b) an Kreuzungen von Schienenwegen und Feldwegen mit sehr schwachem Verkehr oder von Schienenwegen und Fusswegen.
 
-<sup>3.</sup> ...[^62]
+<sup>3.</sup> …[^62]
 
 ###### Art. 36
 
@@ -589,7 +579,7 @@ Dieses Übereinkommen ist nicht so auszulegen, als hindere es eine Vertragsparte
   - i) welches der Muster A<sup>a</sup> und A<sup>b</sup> er als Gefahrenwarnzeichen wählt (Art. 9 Abs. 1); und
   - ii) welches der Muster B 2<sup>a</sup> und B 2<sup>b</sup> er als Haltzeichen wählt (Art. 10 Abs. 3).
 - Jeder Staat kann jederzeit danach durch eine an den Generalsekretär gerichtete Notifikation seine Wahl ändern, indem er seine Erklärung durch eine andere ersetzt.
-- b) Jeder Staat kann bei der Hinterlegung seiner Ratifikations- oder Beitrittsurkunde durch eine an den Generalsekretär gerichtete Notifikation erklären, dass er für die Anwendung dieses Übereinkommens die Motorfahrräder den Krafträdern gleichstellt (Art. 1 Bst. 1).
+- b) Jeder Staat kann bei der Hinterlegung seiner Ratifikations- oder Beitrittsurkunde durch eine an den Generalsekretär gerichtete Notifikation erklären, dass er für die Anwendung dieses Übereinkommens die Motorfahrräder den Krafträdern gleichstellt (Art. 1 Bst. l).
 - Jeder Staat kann jederzeit danach seine Erklärung durch eine an den Generalsekretär gerichtete Notifikation zurückziehen.
 
 <sup>3.</sup> Die Erklärungen nach Absatz 2 werden sechs Monate nach Eingang der Notifikation beim Generalsekretär oder am Tage des Inkrafttretens des Übereinkommens für den die Erklärung abgebenden Staat wirksam, wenn dieser Zeitpunkt später ist.
@@ -652,12 +642,12 @@ Um eine gefährliche Kurve oder eine Folge von gefährlichen Kurven anzuzeigen, 
 #### 2. Gefährliches Gefälle
 
 - a) Um ein starkes Gefälle anzuzeigen, ist das Zeichen A<sup>a</sup> mit dem Symbol A 2<sup>a</sup> und das Zeichen A<sup>b</sup> mit dem Symbol A 2<sup>b</sup> zu verwenden.
-- b) Der linke Teil des Symbols A 2<sup>a</sup> füllt die linke Ecke des Schildes aus; seine Grundlinie erstreckt sich über die gesamte Breite des Schildes. In den Symbolen A 2<sup>a</sup> und A 2<sup>b</sup> bezeichnet die Ziffer das Gefälle in Prozenten; diese Angabe kann durch die eines Verhältnisses ersetzt sein (1 : 10). Jedoch können die Vertragsparteien anstelle des Symbols A 2<sup>a</sup> oder A 2<sup>b</sup>, aber unter möglichster Berücksichtigung des Artikels 5 Absatz 2 Buchstabe b, das Symbol A 2<sup>c</sup> wählen, wenn sie das Zeichen A<sup>a</sup> angenommen haben, und das Symbol A 2<sup>d</sup> wählen, wenn sie das Zeichen A<sup>b</sup> angenommen haben.
+- b) Der linke Teil des Symbols A 2<sup>a</sup> füllt die linke Ecke des Schildes aus; seine Grundlinie erstreckt sich über die gesamte Breite des Schildes. In den Symbolen A 2<sup>a</sup> und A 2<sup>b</sup> bezeichnet die Ziffer das Gefälle in Prozenten; diese Angabe kann durch die eines Verhältnisses ersetzt sein (1: 10). Jedoch können die Vertragsparteien anstelle des Symbols A 2<sup>a</sup> oder A 2<sup>b</sup>, aber unter möglichster Berücksichtigung des Artikels 5 Absatz 2 Buchstabe b, das Symbol A 2<sup>c</sup> wählen, wenn sie das Zeichen A<sup>a</sup> angenommen haben, und das Symbol A 2<sup>d</sup> wählen, wenn sie das Zeichen A<sup>b</sup> angenommen haben.
 
 #### 3. Starke Steigung
 
 - a) Um eine starke Steigung anzuzeigen, ist das Zeichen A<sup>a</sup> mit dem Symbol A 3<sup>a</sup> und das Zeichen A<sup>b</sup> mit dem Symbol A 3<sup>b</sup> zu verwenden.
-- b) Der rechte Teil des Symbols A 3<sup>a</sup> füllt die rechte Ecke des Schildes aus; seine Grundlinie erstreckt sich über die gesamte Breite des Schildes. In den Symbolen A 3<sup>a</sup> und A 3<sup>b</sup> bezeichnet die Ziffer die Steigung in Prozenten; diese Angabe kann durch die eines Verhältnisses ersetzt sein (1 : 10). Jedoch können die Vertragsparteien, die das Symbol A 2<sup>c</sup> als Symbol für gefährliches Gefälle gewählt haben, anstelle des Symbols A 3<sup>a</sup> das Symbol A 3<sup>c</sup> wählen und die Vertragsparteien, die das Symbol A 2<sup>d</sup> gewählt haben, können anstelle des Symbols A 3<sup>b</sup> das Symbol A 3<sup>d</sup> wählen.
+- b) Der rechte Teil des Symbols A 3<sup>a</sup> füllt die rechte Ecke des Schildes aus; seine Grundlinie erstreckt sich über die gesamte Breite des Schildes. In den Symbolen A 3<sup>a</sup> und A 3<sup>b</sup> bezeichnet die Ziffer die Steigung in Prozenten; diese Angabe kann durch die eines Verhältnisses ersetzt sein (1: 10). Jedoch können die Vertragsparteien, die das Symbol A 2<sup>c</sup> als Symbol für gefährliches Gefälle gewählt haben, anstelle des Symbols A 3<sup>a</sup> das Symbol A 3<sup>c</sup> wählen und die Vertragsparteien, die das Symbol A 2<sup>d</sup> gewählt haben, können anstelle des Symbols A 3<sup>b</sup> das Symbol A 3<sup>d</sup> wählen.
 
 #### 4. Fahrbahnverengung
 
@@ -773,7 +763,7 @@ Um andere Bahnübergänge anzuzeigen, ist das Symbol A 26<sup>a</sup> oder A 26<
 
 Um anzuzeigen, dass die Strasse Strassenbahnschienen kreuzt, sofern es sich nicht um einen Bahnübergang nach Artikel 1 handelt, so kann das Symbol A 27 verwendet werden.
 
-*Anmerkung:* Wenn es für erforderlich erachtet wird, vor Kreuzungen von Strassen und Schienenwegen zu warnen, wo der Schienenverkehr sehr langsam ist und der Strassenverkehr durch einen Bahnbediensteten geregelt wird, der die erforderlichen Handzeichen gibt, ist das in Absatz 32 beschriebene Zeichen A 32 zu verwenden.
+*Anmerkung:* Wenn es für erforderlich erachtet wird, vor Kreuzungen von Strassen und Schienenwegen zu warnen, wo der Schienenverkehr sehr langsam ist und der Strassenverkehr durch einen Bahnbediensteten geregelt wird, der die erforderlichen Handzeichen gibt, ist das in Absatz 32 beschriebene Zeichen A 32 zu verwenden.
 
 #### 28. Zeichen in unmittelbarer Nähe der Bahnübergänge
 
@@ -876,12 +866,12 @@ Das Zeichen «Ende der Vorfahrt» ist das Zeichen B 4. Es ist das Zeichen B 3 mi
 - d) Um anzuzeigen, dass das Verbot mehrere Arten von Fahrzeugen oder von Verkehrsteilnehmern betrifft, kann entweder für jedes Verbot ein besonderes Verbotszeichen verwendet werden oder aber ein einziges Verbotszeichen, das die Silhouetten der verschiedenen Fahrzeuge oder Verkehrsteilnehmer zeigt, deren Verkehr verboten ist. Die Zeichen C 4<sup>a</sup> «Einfahrt verboten für Kraftfahrzeuge» und C 4<sup>b</sup> «Einfahrt verboten für Kraftfahrzeuge und Gespannfahrzeuge» sind Beispiele solcher Zeichen.
 - Ausserhalb von Ortschaften darf kein Zeichen, das mehr als zwei Silhouetten enthält, und innerhalb von Ortschaften keines, das mehr als drei Silhouetten enthält, aufgestellt werden.
 - e) Um das Verbot der Einfahrt für Fahrzeuge anzuzeigen, deren Masse oder Abmessungen bestimmte Grenzen überschreiten, sind folgende Zeichen zu verwenden.
-  - C 5 «Einfahrt verboten für Fahrzeuge, deren Breite ... m übersteigt»
-  - C 6 «Einfahrt verboten für Fahrzeuge, deren Höhe ... m übersteigt»
-  - C 7 «Einfahrt verboten für Fahrzeuge, deren Gesamtmasse ... t übersteigt»
-  - C 8 «Einfahrt verboten für Fahrzeuge, deren Achslast ... t übersteigt»
+  - C 5 «Einfahrt verboten für Fahrzeuge, deren Breite … m übersteigt»
+  - C 6 «Einfahrt verboten für Fahrzeuge, deren Höhe … m übersteigt»
+  - C 7 «Einfahrt verboten für Fahrzeuge, deren Gesamtmasse … t übersteigt»
+  - C 8 «Einfahrt verboten für Fahrzeuge, deren Achslast … t übersteigt»
   - C 9 «Einfahrt verboten für Fahrzeuge oder miteinander verbundene Fahrzeuge, deren Länge ... m übersteigt»
-- f) Um anzuzeigen, dass Fahrzeuge hintereinander nicht unter dem auf dem Zeichen angegebenen Abstand fahren dürfen, ist das Zeichen C 10 «Verbot des Fahrens ohne einen Mindestabstand von ... Metern» zu verwenden.
+- f) Um anzuzeigen, dass Fahrzeuge hintereinander nicht unter dem auf dem Zeichen angegebenen Abstand fahren dürfen, ist das Zeichen C 10 «Verbot des Fahrens ohne einen Mindestabstand von … Metern» zu verwenden.
 
 #### 2. Abbiegeverbot
 
@@ -894,7 +884,8 @@ Um anzuzeigen, dass das Abbiegen (nach rechts oder nach links je nach der Pfeilr
 
 #### 4. Überholverbot
 
-- a) Um anzuzeigen, dass es unbeschadet der für das Überholen geltenden allgemeinen Vorschriften verboten ist, die auf der Strasse fahrenden Kraftfahrzeuge ausser zweirädrigen Motorfahrrädern oder zweirädrigen Krafträdern ohne Beiwagen zu überholen, ist das Zeichen C 13<sup>a</sup> «Überholverbot» zu verwenden.<br> Es gibt zwei Muster dieses Zeichens: C 13<sup>aa</sup> und C 13<sup>ab</sup>.
+- a) Um anzuzeigen, dass es unbeschadet der für das Überholen geltenden allgemeinen Vorschriften verboten ist, die auf der Strasse fahrenden Kraftfahrzeuge ausser zweirädrigen Motorfahrrädern oder zweirädrigen Krafträdern ohne Beiwagen zu überholen, ist das Zeichen C 13<sup>a</sup> «Überholverbot» zu verwenden.
+- Es gibt zwei Muster dieses Zeichens: C 13<sup>aa</sup> und C 13<sup>ab</sup>.
 - b) Um anzuzeigen, dass das Überholen nur für Lastkraftwagen mit einer höchsten zulässigen Gesamtmasse von mehr als 3,5 t verboten ist, ist das Zeichen C 13<sup>b</sup> «Überholen für Lastkraftwagen verboten» zu verwenden.
 - Es gibt zwei Muster dieses Zeichens: C 13<sup>ba</sup> und C 13<sup>bb</sup>.
 - Eine Aufschrift nach Artikel 8 Absatz 4 auf einem Zusatzschild unter dem Zeichen kann eine andere höchste zulässige Gesamtmasse des Fahrzeugs angeben, bei deren Überschreitung das Verbot gilt.
@@ -923,8 +914,10 @@ Um anzuzeigen, dass es ausser zur Verhütung eines Unfalles verboten ist, die Vo
 
 - a) i) Um die Stellen anzuzeigen, wo das Parken verboten ist, ist das Zeichen C 18 «Parken verboten» zu verwenden; um die Stellen anzuzeigen, wo das Halten und das Parken verboten sind, ist das Zeichen C 19 «Halten und Parken verboten» zu verwenden.
   - ii) Das Zeichen C 18 kann ersetzt werden durch ein rundes Zeichen mit rotem Rand und rotem Schrägbalken, das in Schwarz auf weissem oder gelbem Grund das in dem einzelnen Staat übliche Symbol für das Parken trägt.
-  - iii) Aufschriften auf einem Zusatzschild unter dem Zeichen können den Geltungsbereich des Verbotes beschränken, indem sie je nach dem angeben:<br> die Tage der Woche oder des Monats oder die Tagesstunden, während derer das Verbot gilt;
-  - die Dauer, über die hinaus das Zeichen C 18 das Parken verbietet, oder die Dauer, über die hinaus das Zeichen C 19 das Halten und das Parken verbietet;<br> die Ausnahmen für bestimmte Arten von Verkehrsteilnehmern.
+  - iii) Aufschriften auf einem Zusatzschild unter dem Zeichen können den Geltungsbereich des Verbotes beschränken, indem sie je nach dem angeben:
+  - die Tage der Woche oder des Monats oder die Tagesstunden, während derer das Verbot gilt;
+  - die Dauer, über die hinaus das Zeichen C 18 das Parken verbietet, oder die Dauer, über die hinaus das Zeichen C 19 das Halten und das Parken verbietet;
+  - die Ausnahmen für bestimmte Arten von Verkehrsteilnehmern.
   - iv) Die Dauer, über die hinaus das Parken oder Halten verboten ist, kann statt auf einem Zusatzschild im unteren Teil des roten Randes des Zeichens angegeben werden.
 - b) i) Wenn das Parken abwechselnd nur auf der einen und auf der anderen Strassenseite zulässig ist, sind anstelle des Zeichens C 18 die Zeichen C 20<sup>a</sup> und C 20<sup>b</sup> «Wechselseitiges Parkverbot» zu verwenden.
   - ii) Das Parkverbot gilt auf der Seite des Zeichens C 20<sup>a</sup> an den Tagen mit ungeradem Datum und auf der Seite des Zeichens C 20<sup>b</sup> an den Tagen mit geradem Datum, wobei der Zeitpunkt des Seitenwechsels durch die innerstaatlichen Rechtsvorschriften festgelegt wird und nicht unbedingt Mitternacht zu sein braucht. Die innerstaatlichen Rechtsvorschriften können auch festlegen, dass der Seitenwechsel in anderen Zeitabschnitten erfolgt als nach einem Tag; die Ziffern I und II auf dem Zeichen sind dann zu ersetzen durch die Angabe der anderen Zeitabschnitte, z. B. 1–15 und 16–31 bei einem Seitenwechsel am 1. und am 16. jedes Monats.
@@ -1087,7 +1080,8 @@ Beispiel eines Zeichens für das Einordnen vor Kreuzungen auf Strassen mit mehre
 #### 12. Zeichen «Parken»
 
 - a) Das Zeichen E 14<sup>a</sup> «Parken», das parallel zur Strassenachse aufgestellt werden darf, bezeichnet Stellen, wo das Parken von Fahrzeugen erlaubt ist. Das Schild ist quadratisch. Es trägt das in dem einzelnen Staat übliche Symbol für das «Parken». Der Grund dieses Zeichens ist blau.
-- b) Die Richtung zum Parkplatz oder die Art der Fahrzeuge, für die dieser Platz bestimmt ist, können auf dem Zeichen selbst oder auf einem Zusatzschild unter dem Zeichen angegeben werden. Solche Aufschriften können auch die zulässige Parkdauer beschränken oder mit Hilfe eines Zeichens «+», gefolgt von der Benennung oder dem Symbol des Beförderungsmittels, darauf hinweisen, dass in der Nähe dieses Parkplatzes öffentliche Verkehrsmittel zur Verfügung stehen. Die Zeichen E 14<sup>b</sup> und E 14<sup>c</sup> sind Beispiele für die Bezeichnung eines Parkplatzes, der ganz besonders für Fahrzeuge bestimmt ist, deren Führer ein öffentliches Beförderungsmittel benutzen wollen.
+- b) Die Richtung zum Parkplatz oder die Art der Fahrzeuge, für die dieser Platz bestimmt ist, können auf dem Zeichen selbst oder auf einem Zusatzschild unter dem Zeichen angegeben werden. Solche Aufschriften können auch die zulässige Parkdauer beschränken oder mit Hilfe eines Zeichens «+», gefolgt von der Benennung oder dem Symbol des Beförderungsmittels, darauf hinweisen, dass in der Nähe dieses Parkplatzes öffentliche Verkehrsmittel zur Verfügung stehen.
+- Die Zeichen E 14<sup>b</sup> und E 14<sup>c</sup> sind Beispiele für die Bezeichnung eines Parkplatzes, der ganz besonders für Fahrzeuge bestimmt ist, deren Führer ein öffentliches Beförderungsmittel benutzen wollen.
 
 #### 13. Zeichen, die eine Omnibus- oder Strassenbahnhaltestelle anzeigen
 
@@ -1291,7 +1285,7 @@ Anhang 2
 
 14. Zur Verbesserung der Verkehrssicherheit sollen an bestimmten Kreuzungen die unterbrochenen Mittellinien (Zeichnung 4) durch eine ununterbrochene Linie ersetzt oder ergänzt werden (Zeichnungen 5 und 6).
 
-15. Wird es für erforderlich erachtet, die Benutzung des dem Gegenverkehr vorbehaltenen Fahrbahnteiles an Stellen mit beschränkter Sicht (Kuppen, Kurven usw.) oder auf Abschnitten mit enger Fahrbahn oder einer anderen Besonderheit zu verbieten, so sollen Beschränkungen auf Strecken, wo die Sichtweite unter einem bestimmten Mindestmass M liegt, durch eine nach den Zeichnungen 7a bis 16[^65]<sup>.</sup> angebrachte ununterbrochene Linie angeordnet werden. In den Ländern, wo die Bauweise der Kraftfahrzeuge dies rechtfertigt, kann die in den Zeichnungen 7a bis 10a vorgesehene Augenhöhe von 1 m auf 1,20 m vergrössert werden.
+15. Wird es für erforderlich erachtet, die Benutzung des dem Gegenverkehr vorbehaltenen Fahrbahnteiles an Stellen mit beschränkter Sicht (Kuppen, Kurven usw.) oder auf Abschnitten mit enger Fahrbahn oder einer anderen Besonderheit zu verbieten, so sollen Beschränkungen auf Strecken, wo die Sichtweite unter einem bestimmten Mindestmass M liegt, durch eine nach den Zeichnungen 7a bis 16[^65] angebrachte ununterbrochene Linie angeordnet werden. In den Ländern, wo die Bauweise der Kraftfahrzeuge dies rechtfertigt, kann die in den Zeichnungen 7a bis 10a vorgesehene Augenhöhe von 1 m auf 1,20 m vergrössert werden.
 
 16. Der für M anzunehmende Wert ändert sich entsprechend den Merkmalen der Strasse. Die Zeichnungen 7a, 7b, 8a, 8b, 8c und 8d zeigen, wie die Linien bei einer Kuppe mit beschränkter Sichtweite auf Strassen mit zwei oder drei Fahrstreifen zu ziehen sind. Diese Zeichnungen entsprechen dem über ihnen auf derselben Seite dargestellten Längsschnitt und einer nach Nummer 24 bestimmten Entfernung M; dabei ist A (oder D) der Punkt, an dem die Sichtweite kleiner als M wird, während C (oder B) der Punkt ist, an dem die Sichtweite wieder grösser als M wird[^66]<sup>.</sup>.
 
@@ -1303,9 +1297,9 @@ Anhang 2
 
 20. Die Zeichnungen 12, 13 und 14 zeigen die Anordnung von Linien, die auf eine Verengung der Fahrbahn hinweisen sollen.
 
-21. Bei den Zeichnungen 8a, 8b, 8c, 8d, 10a und 10b soll die Neigung der schrägen Übergangslinien zur Mittellinie nicht grösser sein als 1 : 20.
+21. Bei den Zeichnungen 8a, 8b, 8c, 8d, 10a und 10b soll die Neigung der schrägen Übergangslinien zur Mittellinie nicht grösser sein als 1: 20.
 
-22. In den Zeichnungen 13 und 14, die Linien für Hinweise auf Veränderungen der Fahrbahnbreite zeigen, sowie in den Zeichnungen 15, 16 und 17, die Hindernisse zeigen, welche eine Verlegung der ununterbrochenen Linie(n) erfordern, soll die Neigung auf Schnellstrassen vorzugsweise kleiner sein als 1 : 50 und auf Strassen mit Geschwindigkeiten bis zu 50 km (30 Meilen) in der Stunde kleiner sein als 1 : 20. Ausserdem soll den schrägen ununterbrochenen Linien in der Verkehrsrichtung, für die sie gelten, eine parallel zur Fahrbahnmitte verlaufende ununterbrochene Linie vorangehen; die Länge dieser Linie soll der Entfernung entsprechen, die bei der angenommenen Fahrgeschwindigkeit in einer Sekunde zurückgelegt wird.
+22. In den Zeichnungen 13 und 14, die Linien für Hinweise auf Veränderungen der Fahrbahnbreite zeigen, sowie in den Zeichnungen 15, 16 und 17, die Hindernisse zeigen, welche eine Verlegung der ununterbrochenen Linie(n) erfordern, soll die Neigung auf Schnellstrassen vorzugsweise kleiner sein als 1: 50 und auf Strassen mit Geschwindigkeiten bis zu 50 km (30 Meilen) in der Stunde kleiner sein als 1: 20. Ausserdem soll den schrägen ununterbrochenen Linien in der Verkehrsrichtung, für die sie gelten, eine parallel zur Fahrbahnmitte verlaufende ununterbrochene Linie vorangehen; die Länge dieser Linie soll der Entfernung entsprechen, die bei der angenommenen Fahrgeschwindigkeit in einer Sekunde zurückgelegt wird.
 
 23. Ist die Kennzeichnung der Fahrstreifen durch unterbrochene Linien auf einem Strassenabschnitt ohne Besonderheiten nicht erforderlich, so soll der ununterbrochenen Linie eine Annäherungslinie vorangehen, die aus einer unterbrochenen Linie von mindestens 50 m Länge besteht, wobei die Länge von der üblichen Geschwindigkeit der Fahrzeuge abhängig ist. Wenn auf einem Strassenabschnitt ohne Besonderheiten die Fahrstreifen durch unterbrochene Linien gekennzeichnet sind, soll der ununterbrochenen Linie gleichfalls eine Annäherungslinie von mindestens 50 m Länge vorangehen, wobei die Länge von der üblichen Geschwindigkeit der Fahrzeuge abhängig ist. Die Markierung kann durch einen oder mehrere Pfeile ergänzt werden, die den Führern anzeigen, welchen Fahrstreifen sie benutzen sollen.
 
@@ -1352,7 +1346,7 @@ Die Markierung von Fahrstreifen für bestimmte Fahrzeugarten erfolgt mit Linien,
 
 32. Die Haltlinien können durch Längslinien ergänzt werden (Zeichnungen 18 und 19). Sie können auch durch Anbringen des Wortes «Stop» auf der Fahrbahn ergänzt werden; die Zeichnungen 20 und 21 geben hierfür Beispiele. Der Abstand zwischen dem oberen Rand der Buchstaben des Wortes «Stop» und der Haltlinie soll zwischen 2 m (6 Fuss 7 Zoll) und 25 m (82 Fuss 2 Zoll) betragen.
 
-### C. Linien zur Bezeichnung der Stellen, wo die Führer die Vorfahrt gewähren<br>müssen
+### C. Linien zur Bezeichnung der Stellen, wo die Führer die Vorfahrt gewähren müssen
 
 33. Diese Linien sollen nicht unter 0,20 m (8 Zoll) und nicht über 0,60 m (24 Zoll) breit sein; bei zwei Linien soll der Abstand zwischen ihnen mindestens 0,30 m (12 Zoll) betragen. Die Linie kann durch Dreiecke ersetzt werden, die auf der Fahrbahn nebeneinander angebracht sind und deren Spitzen gegen den Führer gerichtet sind, der die Vorfahrt gewähren muss. Die Grundlinie dieser Dreiecke soll wenigstens 0,40 m (16 Zoll) und höchstens 0,60 m (24 Zoll) betragen, ihre Höhe wenigstens 0,60 m (24 Zoll) und höchstens 0,70 m (28 Zoll).
 
@@ -1404,7 +1398,7 @@ ii) Markierung von Hindernissen
 
 Anhang 3
 
-# Farbige Wiedergabe der Zeichen, Symbole und Schilder,<br>die in Anhang 1 erwähnt sind
+# Farbige Wiedergabe der Zeichen, Symbole und Schilder, die in Anhang 1 erwähnt sind
 
 | [Bild] A<sup>a</sup> | [Bild] A<sup>b</sup> |  |  |
 |---|---|---|---|
@@ -1483,7 +1477,7 @@ Anhang 3
 | [Bild] H 3<sup>a</sup> | [Bild] H 3<sup>b</sup> | [Bild] H 3<sup>c</sup> |  |
 | [Bild] H 4<sup>a</sup> | [Bild] H 4<sup>b</sup> | [Bild] H 4<sup>c</sup> |  |
 | [Bild] H 5<sup>a</sup> | [Bild] H 5<sup>b</sup> | [Bild] H 6 |  |
-| [Bild] H 7 | [Bild] [Bild] H 8 | [Bild] H 9 |  |
+| [Bild] H 7 | [Bild] H 8 | [Bild] H 9 |  |
 
 Farben
 
@@ -1495,7 +1489,7 @@ Farben
 
 [Bild] = grün
 
-[Bild]= orange
+[Bild] = orange
 
 [Bild] = rot
 
@@ -1505,11 +1499,11 @@ Farben
 
 ## Zeichnungen des Anhangs 2
 
-### Zeichnung 1 a
+### Zeichnung 1a
 
 [Bild]
 
-### Zeichnung 1 b
+### Zeichnung 1b
 
 [Bild]
 
@@ -1533,31 +1527,31 @@ Farben
 
 [Bild]
 
-### Zeichnungen 7a - 8 d
+### Zeichnungen 7a–8d
 
 [Bild]
 
-### Zeichnungen 9 - 10 b
+### Zeichnungen 9–10b
 
 [Bild]
 
-### Zeichnungen 11 a - 11 c
-
-[Bild]
-
-[Bild]
-
-### Zeichnungen 12 - 15
+### Zeichnungen 11a–11c
 
 [Bild]
 
 [Bild]
 
+### Zeichnungen 12–15
+
+[Bild]
+
 [Bild]
 
 [Bild]
 
-### Zeichnungen 16 - 18
+[Bild]
+
+### Zeichnungen 16–18
 
 [Bild]
 
@@ -1609,9 +1603,9 @@ Farben
 
 [Bild]
 
-Geltungsbereich am 2. Juni 2020
+Geltungsbereich am 20. Juni 2023
 
-| Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation<br>Beitritt (B)<br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Albanien | 6. Februar | 2004 B | 6. Februar | 2005 |
 | Armenien** | 28. Juni | 2018 B | 28. Juni | 2019 |
@@ -1619,6 +1613,7 @@ Geltungsbereich am 2. Juni 2020
 | Bahrain | 4. Mai | 1973 B | 6. Juni | 1978 |
 | Belarus* | 18. Juni | 1974 | 6. Juni | 1978 |
 | Belgien* | 16. November | 1988 | 16. November | 1989 |
+| Benin | 7. Juli | 2022 B | 7. Juli | 2023 |
 | Bosnien und Herzegowina | 12. Januar | 1994 N | 6. März | 1992 |
 | Bulgarien* | 28. Dezember | 1978 | 28. Dezember | 1979 |
 | Chile | 27. Dezember | 1974 | 6. Juni | 1978 |
@@ -1646,6 +1641,7 @@ Geltungsbereich am 2. Juni 2020
 | Liechtenstein* | 2. März | 2020 B | 2. März | 2021 |
 | Litauen* | 20. November | 1991 B | 20. November | 1992 |
 | Luxemburg* | 25. November | 1975 | 6. Juni | 1978 |
+| Malediven | 9. Januar | 2023 B | 9. Januar | 2024 |
 | Marokko* | 29. Dezember | 1982 B | 29. Dezember | 1983 |
 | Moldau | 8. Oktober | 2015 B | 8. Oktober | 2016 |
 | Mongolei | 19. Dezember | 1997 B | 19. Dezember | 1998 |
@@ -1663,6 +1659,7 @@ Geltungsbereich am 2. Juni 2020
 | Rumänien* | 9. Dezember | 1980 | 9. Dezember | 1981 |
 | Russland* | 7. Juni | 1974 | 6. Juni | 1978 |
 | San Marino | 20. Juli | 1970 | 6. Juni | 1978 |
+| Saudi-Arabien<sup>*</sup> | 31. März | 2022 B | 31. März | 2023 |
 | Schweden* | 25. Juli | 1985 | 25. Juli | 1986 |
 | Schweiz* | 11. Dezember | 1991 | 11. Dezember | 1992 |
 | Senegal | 19. April | 1972 B | 6. Juni | 1978 |
@@ -1673,7 +1670,9 @@ Geltungsbereich am 2. Juni 2020
 | Tadschikistan | 9. März | 1994 B | 9. März | 1995 |
 | Tschechische Republik | 2. Juni | 1993 N | 1. Januar | 1993 |
 | Tunesien* | 5. Januar | 2004 B | 5. Januar | 2005 |
+| Türkei<sup>*</sup> | 17. Mai | 2023 B | 17. Mai | 2024 |
 | Turkmenistan | 14. Juni | 1993 B | 14. Juni | 1994 |
+| Uganda | 23. August | 2022 B | 23. August | 2023 |
 | Ukraine* | 12. Juli | 1974 | 6. Juni | 1978 |
 | Ungarn* | 16. März | 1976 | 6. Juni | 1978 |
 | Usbekistan | 17. Januar | 1995 B | 17. Januar | 1996 |
@@ -1681,11 +1680,9 @@ Geltungsbereich am 2. Juni 2020
 | Vietnam<sup>*</sup> | 20. August | 2014 B | 20. August | 2015 |
 | Zentralafrikanische Republik | 3. Februar | 1988 B | 3. Februar | 1989 |
 | Zypern<sup>*</sup> | 16. August | 2016 B | 16. August | 2017 |
-| * Vorbehalte und Erklärungen. ** Einwendungen. <br>Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht mit Ausnahme der Vorbehalte und Erklärungen der Schweinz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Für das Königreich in Europa. |  |  |  |  |
+| * Vorbehalte und Erklärungen. ** Einwendungen. <br>Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Für das Königreich in Europa. |  |  |  |  |
 
-Bezeichnungen in Anwendung von Artikel 46 Absatz 2
-
-des Übereinkommens
+Bezeichnung in Anwendung von Artikel 46 Absatz 2 des Übereinkommens
 
 | Vertragsstaaten | Gefahrenwarnzeichen-Muster | Haltzeichen-Muster |
 |---|---|---|
@@ -1710,6 +1707,7 @@ des Übereinkommens
 | Kuba | A<sup>a</sup> | B 2<sup>b</sup> |
 | Kuwait | A<sup>a</sup> | B 2<sup>a</sup> |
 | Lettland | A<sup>a</sup> | B 2<sup>a</sup> |
+| Liechtenstein | A<sup>a</sup> | B 2<sup>a</sup> |
 | Litauen | A<sup>a</sup> | B 2<sup>a</sup> |
 | Luxemburg | A<sup>a</sup> | B 2<sup>a</sup> |
 | Marokko | A<sup>a</sup> | B 2<sup>a</sup> |
@@ -1746,7 +1744,7 @@ Vorbehalte und Erklärungen
 
 - Die Schweiz betrachtet sich nicht an Artikel 13<sup>bis</sup> Absatz 2 und Anhang 1 Abschnitt E II. Ziffer 7 gebunden.
 
-– Zu Artikel 29 Absatz 2 Satz 2, Artikel 26<sup>bis</sup> Absatz 1 und Anhang 2 Kapitel II<br>Abschnitt G
+– Zu Artikel 29 Absatz 2 Satz 2, Artikel 26<sup>bis</sup> Absatz 1 und Anhang 2 Kapitel II <br>Abschnitt G
 
 - Die Schweiz betrachtet sich nicht an Artikel 29 Absatz 2 Satz 2, Artikel 26<sup>bis</sup> Absatz 1 und Anhang 2 Kapitel II Abschnitt G gebunden.
 
