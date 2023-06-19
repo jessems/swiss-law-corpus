@@ -4,28 +4,22 @@ sr: "0.741.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/498_498_498"
 title: "Convention du 8 novembre 1968 sur la signalisation routière (avec annexes)"
 lang: "fr"
-version: "2020-06-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/498_498_498/20200602/fr/xml/fedlex-data-admin-ch-eli-cc-1993-498_498_498-20200602-fr-xml-2.xml"
+version: "2023-06-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/498_498_498/20230620/fr/xml/fedlex-data-admin-ch-eli-cc-1993-498_498_498-20230620-fr-xml-20.xml"
 format: "akn"
 ---
 
 0.741.20
 
-RO **1993** 498; FF **1978** I 1410
+<sup></sup>RO **1993** 498; FF **1978** I 1410
 
 Texte original
 
-Convention<br>sur la signalisation routière**<sup>[^1]</sup>**
+Convention<br>sur la signalisation routière<sup>[^1]</sup>
 
-Conclue à Vienne le 8 novembre 1968
+Conclue à Vienne le 8 novembre 1968<br>Approuvée par l’Assemblée fédérale le 15 décembre 1978[^2]<br>Instrument de ratification déposé par la Suisse le 11 décembre 1991<br>Entrée en vigueur pour la Suisse le 11 décembre 1992
 
-Approuvée par l’Assemblée fédérale le 15 décembre 1978[^2]
-
-Instrument de ratification déposé par la Suisse le 11 décembre 1991
-
-Entrée en vigueur pour la Suisse le 11 décembre
-
-(Etat le 2 juin 2020)
+(État le 20 juin 2023)
 
 Les Parties contractantes,
 
@@ -57,7 +51,7 @@ Pour l’application des dispositions de la présente Convention, les termes ci-
   Un véhicule est dit:
   - i) «À l’arrêt», lorsqu’il est immobilisé pendant le temps nécessaire pour prendre ou déposer des personnes ou charger ou décharger des choses;
   - ii) «En stationnement», lorsqu’il est immobilisé pour une raison autre que la nécessité d’éviter un conflit avec un autre usager de la route ou un obstacle ou d’obéir aux prescriptions de la réglementation de la circulation et que son immobilisation ne se limite pas au temps nécessaire pour prendre ou déposer des personnes ou des choses.
-- Les Parties contractantes pourront, toutefois, considérer comme «à l’arrêt» les véhicules immobilisés dans les conditions définies à l’alinéa ii) ci-dessus si la durée de l’immobilisation n’excède pas une limite de temps fixée par la législation nationale et considérer comme «en stationnement» les véhicules immobilisés dans les conditions définies à l’al. i) ci-dessus si la durée de l’immobilisation excède une limite de temps fixée par la législation nationale;
+- Les Parties contractantes pourront, toutefois, considérer comme «à l’arrêt» les véhicules immobilisés dans les conditions définies à l’alinéa ii) ci‑dessus si la durée de l’immobilisation n’excède pas une limite de temps fixée par la législation nationale et considérer comme «en stationnement» les véhicules immobilisés dans les conditions définies à l’al. i) ci‑dessus si la durée de l’immobilisation excède une limite de temps fixée par la législation nationale;
 - j) le terme «cycle» désigne tout véhicule qui a deux roues au moins et qui est propulsé exclusivement par l’énergie musculaire des personnes se trouvant sur ce véhicule, notamment à l’aide de pédales ou de manivelles;
 - k) Lle terme «cyclomoteur» désigne tout véhicule à deux ou trois roues qui est pourvu d’un moteur thermique de propulsion de cylindrée au plus égale à 50 cm<sup>3</sup> (3,05 pouces cubes) et dont la limite de vitesse, par construction, n’excède pas 50 km (30 miles) à l’heure. Les Parties contractantes peuvent, toutefois, ne pas considérer comme cyclomoteurs, au regard de leur législation nationale, les engins qui n’ont pas les caractéristiques des cycles quant à leurs possibilités d’emploi, notamment la caractéristique de pouvoir être mus par des pédales, ou dont la vitesse maximale, par construction, la masse[^5] ou certaines caractéristiques du moteur excèdent des limites données. Rien dans la présente définition ne saurait être interprété comme empêchant les Parties contractantes d’assimiler complètement les cyclomoteurs aux cycles pour l’application des prescriptions de leur législation nationale sur la circulation routière;
 - l) le terme «motocycle» désigne tout véhicule à deux roues, avec ou sans side-car, pourvu d’un moteur de propulsion. Les Parties contractantes peuvent, dans leur législation nationale, assimiler aux motocycles les véhicules à trois roues dont la masse à vide n’excède pas 400 kg (900 livres). Le terme «motocycle» n’englobe pas les cyclomoteurs; toutefois, les Parties contractantes peuvent, à condition de faire une déclaration à cet effet conformément au par. 2 de l’art. 46 de la présente Convention, assimiler les cyclomoteurs aux motocycles pour l’application de la Convention;
@@ -319,7 +313,7 @@ Les signaux de confirmation sont destinés à confirmer, lorsque les autorités 
 
 <sup>2.</sup> Les signaux d’indication peuvent être répétés. Un panneau additionnel placé au-dessous du signal peut indiquer la distance entre le signal et l’endroit ainsi signalé; cette distance peut également figurer au bas du signal lui-même.
 
-...[^42]
+…[^42]
 
 ###### Art. 22[^43]
 
@@ -420,7 +414,7 @@ Les marques sur la chaussée (marques routières) sont employées, lorsque l’a
 
 <sup>1.</sup> Le marquage des voies réservées à certaines catégories de véhicules, y compris les voies cyclables, est réalisé au moyen de lignes qui se distinguent clairement des autres lignes continues ou discontinues apposées sur la chaussée, notamment par leur plus grande largeur et par les intervalles plus réduits entre les traits.[^51]
 
-<sup>2.</sup> Lorsqu’une voie est réservée aux véhicules des services réguliers de transport en commun, l’inscription est le mot «BUS» ou la lettre «A». Le signal prévu sera soit du type carré, selon l’annexe 1, section E, soit du type rond, selon l’annexe 1, section D, de la présente Convention, montrant la silhouette blanche d’un autobus sur fond bleu. Les diagrammes A, 58<sup>a</sup> et 58<sup>b</sup> (voir annexe 2 de la présente Convention) sont des illustrations du marquage de voie réservée aux véhicules des services réguliers de transport en commun;
+<sup>2.</sup> Lorsqu’une voie est réservée aux véhicules des services réguliers de transport en commun, l’inscription est le mot «BUS» ou la lettre «A». Le signal prévu sera soit du type carré, selon l’annexe 1, section E, soit du type rond, selon l’annexe 1, section D, de la présente Convention, montrant la silhouette blanche d’un autobus sur fond bleu. Les diagrammes A, 58<sup>a</sup> et 58<sup>b</sup> (voir annexe 2 de la présente Convention) sont des illustrations du marquage de voie réservée aux véhicules des services réguliers de transport en commun.
 
 <sup>3.</sup> La législation nationale doit préciser les conditions dans lesquelles d’autres véhicules peuvent emprunter la voie visée au par. 1.
 
@@ -511,12 +505,12 @@ Toute Partie contractante adoptera pour l’ensemble de son territoire la même 
 
 <sup>2.</sup>
 
-À tout passage à niveau sans barrières ni demi-barrières, il est placé au voisinage immédiat de la voie ferrée le signal A, 28, décrit à la section A l’annexe 1. S’il existe une signalisation lumineuse de l’approche des trains ou un signal B, 2 «arrêt», le signal A,28 est placé sur le même support que cette signalisation ou le signal B, 2. L’apposition du signal A, 28 n’est pas obligatoire:[^59]
+À tout passage à niveau sans barrières ni demi-barrières, il est placé au voisinage immédiat de la voie ferrée le signal A, 28, décrit à la section A l’annexe 1. S’il existe une signalisation lumineuse de l’approche des trains ou un signal B, 2 «arrêt», le signal A, 28 est placé sur le même support que cette signalisation ou le signal B, 2. L’apposition du signal A, 28 n’est pas obligatoire:[^59]
 
 - a) aux croisements de routes et de voies ferrées où à la fois la circulation ferroviaire est très lente et la circulation routière est réglée par un convoyeur de véhicules ferroviaires faisant avec le bras les signaux nécessaires;
 - b) aux croisements de voies ferrées et de chemins de terre où la circulation est très faible ou de chemins pour piétons.
 
-<sup>3.</sup> ...[^60]
+<sup>3.</sup> …[^60]
 
 ###### Art. 36
 
@@ -617,7 +611,7 @@ Aucune disposition de la présente Convention ne sera interprétée comme interd
 
 Toute réserve faite conformément au par. 4 du présent article:
 
-- a) modifie, pour la Partie contractante qui a formulé ladite réserve, les dispositions de la Convention sur lesquelles porte la réserve dans les limites de celle-ci;
+- a) modifie, pour la Partie contractante qui a formulé ladite réserve, les dispositions de la Convention sur lesquelles porte la réserve dans les limites de celle‑ci;
 - b) modifie ces dispositions dans les mêmes limites pour les autres Parties contractantes pour ce qui est de leurs relations avec la Partie contractante ayant notifié la réserve.
 
 ###### Art. 47
@@ -649,7 +643,7 @@ Annexe 1
 
 ### I. Modèles
 
-1. Le signal «A» Avertissement de danger est du modèle A<sup>a</sup> ou du modèle A<sup>b</sup>, tous deux décrits ci-après et reproduits à l’annexe 3, sauf les signaux A, 28 et A, 29 qui sont décrits aux par. 28 et 29 ci-dessous, respectivement. Le modèle A<sup>a</sup> est un triangle équilatéral dont un côté est horizontal et dont le sommet opposé est en haut; le fond est blanc ou jaune, la bordure est rouge. Le modèle A<sup>b</sup> est un carré dont une diagonale est verticale; le fond est jaune, la bordure qui se réduit à un listel est noire. Les symboles qui sont placés sur ces signaux sont, sauf indication contraire dans leur description, noirs ou de couleur bleu foncé.
+1. Le signal «A» Avertissement de danger est du modèle A<sup>a</sup> ou du modèle A<sup>b</sup>, tous deux décrits ci-après et reproduits à l’annexe 3, sauf les signaux A, 28 et A, 29 qui sont décrits aux par. 28 et 29 ci‑dessous, respectivement. Le modèle A<sup>a</sup> est un triangle équilatéral dont un côté est horizontal et dont le sommet opposé est en haut; le fond est blanc ou jaune, la bordure est rouge. Le modèle A<sup>b</sup> est un carré dont une diagonale est verticale; le fond est jaune, la bordure qui se réduit à un listel est noire. Les symboles qui sont placés sur ces signaux sont, sauf indication contraire dans leur description, noirs ou de couleur bleu foncé.
 
 2. Le côté des signaux A<sup>a</sup> de dimensions normales est d’environ 0,90 m; le côté des signaux A<sup>a</sup> de petites dimensions ne doit pas être inférieur à 0,60 m. Le côté des signaux A<sup>b</sup> de dimensions normales est d’environ 0,60 m; le côté des signaux A<sup>b</sup> de petites dimensions ne doit pas être inférieur à 0,40 m.
 
@@ -668,15 +662,13 @@ Pour annoncer un virage dangereux ou une succession de virages dangereux, il ser
 
 #### 2. Descente dangereuse
 
-a) Pour annoncer une descente à forte inclinaison, il sera employé avec le signal du modèle A<sup>a</sup>, le symbole A, 2<sup>a</sup>, et avec le signal du modèle A<sup>b</sup>, le symbole A, 2<sup>b</sup>.
-
-b) La partie gauche du symbole A, 2<sup>a</sup> occupe l’angle gauche du panneau du signal et sa base s’étend sur toute la largeur de ce panneau. Dans les symboles A, 2<sup>a</sup> et A, 2<sup>b</sup>, le chiffre indique la pente en pourcentage; cette indication peut être remplacée par celle d’un rapport (1:10). Toutefois, les Parties contractantes pourront, au lieu du symbole A, 2<sup>a</sup> ou A, 2<sup>b</sup>, mais en tenant compte, autant qu’il leur sera possible, des dispositions du paragraphe 2 b) et de l’article 5 de la Convention, choisir, si elles ont adopté le modèle de signal A<sup>a</sup>, le symbole A, 2<sup>c</sup> et, si elles ont adopté le modèle A<sup>b</sup>, le symbole A, 2<sup>d</sup>.
+- a) Pour annoncer une descente à forte inclinaison, il sera employé avec le signal du modèle A<sup>a</sup>, le symbole A, 2<sup>a</sup>, et avec le signal du modèle A<sup>b</sup>, le symbole A, 2<sup>b</sup>.
+- b) La partie gauche du symbole A, 2<sup>a</sup> occupe l’angle gauche du panneau du signal et sa base s’étend sur toute la largeur de ce panneau. Dans les symboles A, 2<sup>a</sup> et A, 2<sup>b</sup>, le chiffre indique la pente en pourcentage; cette indication peut être remplacée par celle d’un rapport (1:10). Toutefois, les Parties contractantes pourront, au lieu du symbole A, 2<sup>a</sup> ou A, 2<sup>b</sup>, mais en tenant compte, autant qu’il leur sera possible, des dispositions du par. 2 b) et de l’art. 5 de la Convention, choisir, si elles ont adopté le modèle de signal A<sup>a</sup>, le symbole A, 2<sup>c</sup> et, si elles ont adopté le modèle A<sup>b</sup>, le symbole A, 2<sup>d</sup>.
 
 #### 3. Montée à forte inclinaison
 
-a) Pour annoncer une montée à forte inclinaison, il sera employé, avec le modèle de signal A<sup>a</sup>, le symbole A, 3<sup>a</sup> et, avec le modèle A<sup>b</sup>, le symbole A, 3<sup>b</sup>.
-
-b) La partie droite du symbole A, 3<sup>a</sup> occupe l’angle droit du panneau du signal et sa base s’étend sur toute la largeur de ce panneau. Dans les symboles A, 3<sup>a</sup> et A, 3<sup>b</sup>, le chiffre indique la pente en pourcentage; cette indication peut être remplacée par celle d’un rapport (1:10). Toutefois, les Parties contractantes ayant choisi le symbole A, 2<sup>c</sup> comme symbole de descente dangereuse pourront, au lieu du symbole A, 3<sup>a</sup>, choisir le symbole A, 3<sup>c</sup>, et les Parties contractantes ayant choisi le symbole A, 2 <sup>d</sup> pourront, au lieu du symbole A, 3<sup>b</sup>, choisir le symbole A, 3<sup>d</sup>.
+- a) Pour annoncer une montée à forte inclinaison, il sera employé, avec le modèle de signal A<sup>a</sup>, le symbole A, 3<sup>a</sup> et, avec le modèle A<sup>b</sup>, le symbole A, 3<sup>b</sup>.
+- b) La partie droite du symbole A, 3<sup>a</sup> occupe l’angle droit du panneau du signal et sa base s’étend sur toute la largeur de ce panneau. Dans les symboles A, 3<sup>a</sup> et A, 3<sup>b</sup>, le chiffre indique la pente en pourcentage; cette indication peut être remplacée par celle d’un rapport (1:10). Toutefois, les Parties contractantes ayant choisi le symbole A, 2<sup>c</sup> comme symbole de descente dangereuse pourront, au lieu du symbole A, 3<sup>a</sup>, choisir le symbole A, 3<sup>c</sup>, et les Parties contractantes ayant choisi le symbole A, 2 <sup>d</sup> pourront, au lieu du symbole A, 3<sup>b</sup>, choisir le symbole A, 3<sup>d</sup>.
 
 #### 4. Chaussée rétrécie
 
@@ -684,9 +676,8 @@ Pour annoncer un rétrécissement de la chaussée, il sera employé le symbole A
 
 #### 5. Pont mobile
 
-a) Pour annoncer un pont mobile, il sera employé le symbole A, 5.
-
-b) Au-dessous du signal d’avertissement comportant ce symbole A, 5, il pourra être placé un panneau rectangulaire du modèle A, 29<sup>a</sup> décrit au par. 29 ci-dessous, mais il sera alors placé approximativement au tiers et aux deux tiers de la distance entre le signal comportant le symbole A, 5 et le pont mobile, des panneaux des modèles A, 29<sup>b</sup> et A, 29<sup>c</sup> décrits audit paragraphe.
+- a) Pour annoncer un pont mobile, il sera employé le symbole A, 5.
+- b) Au-dessous du signal d’avertissement comportant ce symbole A, 5, il pourra être placé un panneau rectangulaire du modèle A, 29<sup>a</sup> décrit au par. 29 ci‑dessous, mais il sera alors placé approximativement au tiers et aux deux tiers de la distance entre le signal comportant le symbole A, 5 et le pont mobile, des panneaux des modèles A, 29<sup>b</sup> et A, 29<sup>c</sup> décrits audit paragraphe.
 
 #### 6. Débouché sur un quai ou une berge
 
@@ -694,17 +685,14 @@ Pour annoncer que la route va déboucher sur un quai ou une berge, il sera emplo
 
 #### 7. Profil irrégulier
 
-a) Pour annoncer un cassis, un pont en dos-d’âne, un dos-d’âne ou un passage où la chaussée est en mauvais état, il sera employé le symbole A, 7<sup>a</sup>.
-
-b) Pour annoncer un pont en dos-d’âne ou un dos-d’âne, le symbole A, 7<sup>a</sup> pourra être remplacé par le symbole A, 7<sup>b</sup>.
-
-c) Pour annoncer un cassis, le symbole A, 7<sup>a</sup> peut être remplacé par le symbole A, 7<sup>c</sup>.
+- a) Pour annoncer un cassis, un pont en dos-d’âne, un dos-d’âne ou un passage où la chaussée est en mauvais état, il sera employé le symbole A, 7<sup>a</sup>.
+- b) Pour annoncer un pont en dos-d’âne ou un dos-d’âne, le symbole A, 7<sup>a</sup> pourra être remplacé par le symbole A, 7<sup>b</sup>.
+- c) Pour annoncer un cassis, le symbole A, 7<sup>a</sup> peut être remplacé par le symbole A, 7<sup>c</sup>.
 
 #### 8. Accotements dangereux
 
-a) Pour annoncer une section de route où les accotements sont particulièrement dangereux, c’est le symbole A, 8 qui est utilisé.
-
-b) Le symbole peut être inversé.
+- a) Pour annoncer une section de route où les accotements sont particulièrement dangereux, c’est le symbole A, 8 qui est utilisé.
+- b) Le symbole peut être inversé.
 
 #### 9. Chaussée glissante
 
@@ -716,35 +704,29 @@ Pour annoncer une section de route où des projections de gravillons risquent de
 
 #### 11. Chutes de pierres
 
-a) Pour annoncer un passage où un danger existe du fait de chutes de pierres et de la présence de pierres sur la route qui en résulte, il sera employé, avec le signal du modèle A<sup>a</sup>, le symbole A, 11<sup>a</sup>, et avec le signal du modèle A<sup>b</sup>, le symbole A, 11<sup>b</sup>.
-
-b) Dans les deux cas, la partie droite du symbole occupe le coin droit du panneau de signalisation.
-
-c) Le symbole peut être inversé.
+- a) Pour annoncer un passage où un danger existe du fait de chutes de pierres et de la présence de pierres sur la route qui en résulte, il sera employé, avec le signal du modèle A<sup>a</sup>, le symbole A, 11<sup>a</sup>, et avec le signal du modèle A<sup>b</sup>, le symbole A, 11<sup>b</sup>.
+- b) Dans les deux cas, la partie droite du symbole occupe le coin droit du panneau de signalisation.
+- c) Le symbole peut être inversé.
 
 #### 12. Passage pour piétons
 
-a) Pour annoncer un passage pour piétons indiqué soit par des marques sur la chaussée, soit par les signaux E, 12, il sera employé le symbole A, 12, dont il existe deux modèles: A, 12<sup>a</sup> et A, 12<sup>b</sup>.
-
-b) Le symbole peut être inversé.
+- a) Pour annoncer un passage pour piétons indiqué soit par des marques sur la chaussée, soit par les signaux E, 12, il sera employé le symbole A, 12, dont il existe deux modèles: A, 12<sup>a</sup> et A, 12<sup>b</sup>.
+- b) Le symbole peut être inversé.
 
 #### 13. Enfants
 
-a) Pour annoncer un passage fréquenté par des enfants, tel que la sortie d’une école ou d’un terrain de jeux, il sera employé le symbole A, 13.
-
-b) Le symbole peut être inversé.
+- a) Pour annoncer un passage fréquenté par des enfants, tel que la sortie d’une école ou d’un terrain de jeux, il sera employé le symbole A, 13.
+- b) Le symbole peut être inversé.
 
 #### 14. Débouché de cyclistes
 
-a) Pour annoncer un passage où fréquemment des cyclistes débouchent sur la route ou la traversent, il sera employé le symbole A, 14.
-
-b) Le symbole peut être inversé.
+- a) Pour annoncer un passage où fréquemment des cyclistes débouchent sur la route ou la traversent, il sera employé le symbole A, 14.
+- b) Le symbole peut être inversé.
 
 #### 15. Passage de bétail et d’autres animaux
 
-a) Pour annoncer une section de route où existe un risque particulier de traversée de la route par des animaux, il sera employé un symbole représentant la silhouette d’un animal de l’espèce, domestique ou vivant en liberté, dont il s’agit principalement, tel que: le symbole A, 15<sup>a</sup> pour un animal domestique et le symbole A, 15<sup>b</sup> pour un animal vivant en liberté.
-
-b) Le symbole peut être inversé.
+- a) Pour annoncer une section de route où existe un risque particulier de traversée de la route par des animaux, il sera employé un symbole représentant la silhouette d’un animal de l’espèce, domestique ou vivant en liberté, dont il s’agit principalement, tel que: le symbole A, 15<sup>a</sup> pour un animal domestique et le symbole A, 15<sup>b</sup> pour un animal vivant en liberté.
+- b) Le symbole peut être inversé.
 
 #### 16. Travaux
 
@@ -752,31 +734,25 @@ Pour annoncer une section de route où des travaux sont en cours, il sera employ
 
 #### 17. Signalisation lumineuse
 
-a) S’il est jugé indispensable d’annoncer un passage où la circulation est réglée par des feux tricolores de signalisation, parce que les usagers de la route ne peuvent guère s’attendre à rencontrer un tel passage, il sera employé le symbole A, 17. Il y a trois modèles de symbole A, 17, A, 17<sup>a</sup>, A, 17<sup>b</sup>, A, 17<sup>c</sup> qui correspondent à la disposition des feux dans le système tricolore décrit aux par. 4 à 6 de l’art. 23 de la Convention.
-
-b) Ce symbole est en trois couleurs, celles des feux dont il annonce l’approche.
+- a) S’il est jugé indispensable d’annoncer un passage où la circulation est réglée par des feux tricolores de signalisation, parce que les usagers de la route ne peuvent guère s’attendre à rencontrer un tel passage, il sera employé le symbole A, 17. Il y a trois modèles de symbole A, 17, A, 17<sup>a</sup>, A, 17<sup>b</sup>, A, 17<sup>c</sup> qui correspondent à la disposition des feux dans le système tricolore décrit aux par. 4 à 6 de l’art. 23 de la Convention.
+- b) Ce symbole est en trois couleurs, celles des feux dont il annonce l’approche.
 
 #### 18. Intersection où la priorité est celle qui est définie par la règle générale de priorité
 
-a) Pour annoncer une intersection où la priorité est celle qui est définie par la règle générale de priorité en vigueur dans le pays, il sera employé avec le signal du modèle A<sup>a</sup>, le symbole A, 18<sup>a</sup>, et avec le signal du modèle A<sup>b</sup>, le symbole A, 18<sup>b</sup>.
-
-b) Les symboles A, 18<sup>a</sup> et A, 18<sup>b</sup> pourront être remplacés par des symboles indiquant plus clairement la nature de l’intersection, tels que A, 18<sup>c</sup>, A, 18<sup>d</sup>, A, 18<sup>e</sup>, A, 18<sup>f</sup> et A, 18<sup>g</sup>.
+- a) Pour annoncer une intersection où la priorité est celle qui est définie par la règle générale de priorité en vigueur dans le pays, il sera employé avec le signal du modèle A<sup>a</sup>, le symbole A, 18<sup>a</sup>, et avec le signal du modèle A<sup>b</sup>, le symbole A, 18<sup>b</sup>.
+- b) Les symboles A, 18<sup>a</sup> et A, 18<sup>b</sup> pourront être remplacés par des symboles indiquant plus clairement la nature de l’intersection, tels que A, 18<sup>c</sup>, A, 18<sup>d</sup>, A, 18<sup>e</sup>, A, 18<sup>f</sup> et A, 18<sup>g</sup>.
 
 #### 19. Intersection avec une route dont les usagers doivent céder le passage
 
-a) Pour annoncer une intersection avec une route dont les usagers doivent céder le passage, il sera employé le symbole A, 19<sup>a</sup>.
-
-b) Le symbole A, 19<sup>a</sup> pourra être remplacé par des symboles indiquant plus clairement la nature de l’intersection, tels que: A, 19<sup>b</sup> et A, 19<sup>c</sup>.
-
-c) Ces symboles ne pourront être employés sur une route que s’il est placé, sur la route ou les routes avec lesquelles elle forme l’intersection annoncée, le signal B, 1 ou le signal B, 2 ou si ces routes sont telles (par exemple, des sentiers ou des chemins de terre) qu’en vertu de la législation nationale, les conducteurs y circulant doivent, même en l’absence de ces signaux, céder le passage à l’intersection. L’emploi de ces symboles sur les routes où est placé le signal B, 3 sera limité à certains cas exceptionnels.
+- a) Pour annoncer une intersection avec une route dont les usagers doivent céder le passage, il sera employé le symbole A, 19<sup>a</sup>.
+- b) Le symbole A, 19<sup>a</sup> pourra être remplacé par des symboles indiquant plus clairement la nature de l’intersection, tels que: A, 19<sup>b</sup> et A, 19<sup>c</sup>.
+- c) Ces symboles ne pourront être employés sur une route que s’il est placé, sur la route ou les routes avec lesquelles elle forme l’intersection annoncée, le signal B, 1 ou le signal B, 2 ou si ces routes sont telles (par exemple, des sentiers ou des chemins de terre) qu’en vertu de la législation nationale, les conducteurs y circulant doivent, même en l’absence de ces signaux, céder le passage à l’intersection. L’emploi de ces symboles sur les routes où est placé le signal B, 3 sera limité à certains cas exceptionnels.
 
 #### 20. Intersection avec une route aux usagers de laquelle le passage doit être cédé
 
-a) Si, à l’intersection, le signal «Cédez le passage» B, 1 est apposé, il sera employé le symbole A, 20 aux abords de celle-ci.
-
-b) Si, à l’intersection, le signal «Arrêt» B, 2 est apposé, le symbole employé aux abords de celle-ci sera celui des deux symboles A, 21<sup>a</sup> et A, 21<sup>b</sup> qui correspond au modèle du signal B, 2.
-
-c) Toutefois, au lieu d’employer le signal A<sup>a</sup> avec ces symboles, il pourra être employé le signal B, 1 ou les signaux B, 2, conformément au par. 6 de l’art. 10 de la Convention.
+- a) Si, à l’intersection, le signal «Cédez le passage» B, 1 est apposé, il sera employé le symbole A, 20 aux abords de celle‑ci.
+- b) Si, à l’intersection, le signal «Arrêt» B, 2 est apposé, le symbole employé aux abords de celle‑ci sera celui des deux symboles A, 21<sup>a</sup> et A, 21<sup>b</sup> qui correspond au modèle du signal B, 2.
+- c) Toutefois, au lieu d’employer le signal A<sup>a</sup> avec ces symboles, il pourra être employé le signal B, 1 ou les signaux B, 2, conformément au par. 6 de l’art. 10 de la Convention.
 
 #### 21. Intersection à sens giratoire
 
@@ -784,19 +760,17 @@ Pour annoncer une intersection à sens giratoire, il sera employé le symbole A,
 
 #### 22. Intersection où la circulation est réglée par une signalisation lumineuse
 
-Dans le cas où la circulation est réglée à l’intersection par une signalisation lumineuse, il pourra être placé, en supplément ou en remplacement des signaux décrits aux par. 18 à 21 ci-dessus, un signal A<sup>a</sup> ou A<sup>b</sup> portant le symbole A, 17 décrit au par. 17 ci-dessus.
+Dans le cas où la circulation est réglée à l’intersection par une signalisation lumineuse, il pourra être placé, en supplément ou en remplacement des signaux décrits aux par. 18 à 21 ci‑dessus, un signal A<sup>a</sup> ou A<sup>b</sup> portant le symbole A, 17 décrit au par. 17 ci‑dessus.
 
 #### 23. Circulation dans les deux sens
 
-a) Pour annoncer une section de route où la circulation se fait, provisoirement ou de façon permanente, dans les deux sens et sur la même chaussée alors que dans la section précédente elle se faisait sur une route à sens unique ou sur une route avec plusieurs chaussées réservées pour la circulation à sens unique, il sera employé le symbole A, 23.
-
-b) Le signal portant ce symbole sera répété à l’entrée de la section ainsi que, aussi souvent qu’il sera nécessaire, sur la section.
+- a) Pour annoncer une section de route où la circulation se fait, provisoirement ou de façon permanente, dans les deux sens et sur la même chaussée alors que dans la section précédente elle se faisait sur une route à sens unique ou sur une route avec plusieurs chaussées réservées pour la circulation à sens unique, il sera employé le symbole A, 23.
+- b) Le signal portant ce symbole sera répété à l’entrée de la section ainsi que, aussi souvent qu’il sera nécessaire, sur la section.
 
 #### 24. Bouchons
 
-a) Pour annoncer une section de la route où la circulation peut être entravée par des bouchons, il sera employé le symbole A, 24.
-
-b) Ce symbole peut être inversé.
+- a) Pour annoncer une section de la route où la circulation peut être entravée par des bouchons, il sera employé le symbole A, 24.
+- b) Ce symbole peut être inversé.
 
 #### 25. Passages à niveau munis de barrières
 
@@ -810,41 +784,34 @@ Pour annoncer les autres passages à niveau, il sera employé le symbole A, 26<s
 
 Pour annoncer un croisement avec une voie de tramway, à moins qu’il ne s’agisse pas d’un passage à niveau au sens de la définition donnée à l’article premier de la Convention, le symbole A, 27 pourra être employé.
 
-*Note*– S’il est jugé nécessaire d’annoncer les croisements de routes et de voies ferrées où à la fois la circulation ferroviaire est très lente et la circulation routière est réglée par un convoyeur de véhicules ferroviaires faisant avec le bras les signaux nécessaires, il sera employé le signal A, 32 décrit au par. 32 ci-dessous.
+*Note*– S’il est jugé nécessaire d’annoncer les croisements de routes et de voies ferrées où à la fois la circulation ferroviaire est très lente et la circulation routière est réglée par un convoyeur de véhicules ferroviaires faisant avec le bras les signaux nécessaires, il sera employé le signal A, 32 décrit au par. 32 ci‑dessous.
 
 #### 28. Signaux à placer au voisinage immédiat des passages à niveau
 
-a) Il y a trois modèles du signal A, 28 visé au par. 2 de l’art. 35 de la Convention: A, 28<sup>a</sup>, A, 28<sup>b</sup> et A, 28<sup>c</sup>.
-
-b) Les modèles A, 28<sup>a</sup> et A, 28<sup>b</sup> sont à fond blanc ou jaune et bordure rouge ou noire; le modèle A, 28<sup>c</sup> est à fond blanc ou jaune et bordure noire; l’inscription du modèle A, 28<sup>c</sup> est en lettres noires. Le modèle A, 28<sup>b</sup> n’est à employer que si la ligne a au moins deux voies ferrées; dans le modèle A, 28<sup>c</sup> le panneau additionnel n’est placé que si la ligne comporte au moins deux voies ferrées et il indique alors le nombre de voies.
-
-c) La longueur normale des bras de la croix est d’au moins 1,20 m. À défaut d’espace suffisant, le signal peut être présenté avec ses pointes dirigées vers le haut et vers le bas.
+- a) Il y a trois modèles du signal A, 28 visé au par. 2 de l’art. 35 de la Convention: A, 28<sup>a</sup>, A, 28<sup>b</sup> et A, 28<sup>c</sup>.
+- b) Les modèles A, 28<sup>a</sup> et A, 28<sup>b</sup> sont à fond blanc ou jaune et bordure rouge ou noire; le modèle A, 28<sup>c</sup> est à fond blanc ou jaune et bordure noire; l’inscription du modèle A, 28<sup>c</sup> est en lettres noires. Le modèle A, 28<sup>b</sup> n’est à employer que si la ligne a au moins deux voies ferrées; dans le modèle A, 28<sup>c</sup> le panneau additionnel n’est placé que si la ligne comporte au moins deux voies ferrées et il indique alors le nombre de voies.
+- c) La longueur normale des bras de la croix est d’au moins 1,20 m. À défaut d’espace suffisant, le signal peut être présenté avec ses pointes dirigées vers le haut et vers le bas.
 
 #### 29. Signaux additionnels aux abords des passages à niveau ou des ponts mobiles
 
-a) Les panneaux mentionnés au par. 5 de l’art. 9 de la Convention sont les signaux A, 29<sup>a</sup>, A, 29<sup>b</sup> et A, 29<sup>c</sup>. La pente descendante des barres est orientée vers la chaussée.
-
-b) Au-dessus des signaux A, 29<sup>b</sup> et A, 29<sup>c</sup> peut être placé, de la même façon qu’il doit l’être au-dessus du signal A, 29<sup>a</sup>, le signal d’avertissement de danger de passage à niveau ou de pont mobile.
+- a) Les panneaux mentionnés au par. 5 de l’art. 9 de la Convention sont les signaux A, 29<sup>a</sup>, A, 29<sup>b</sup> et A, 29<sup>c</sup>. La pente descendante des barres est orientée vers la chaussée.
+- b) Au-dessus des signaux A, 29<sup>b</sup> et A, 29<sup>c</sup> peut être placé, de la même façon qu’il doit l’être au-dessus du signal A, 29<sup>a</sup>, le signal d’avertissement de danger de passage à niveau ou de pont mobile.
 
 #### 30. Aérodrome
 
-a) Pour annoncer un passage où la route risque d’être survolée à basse altitude par des aéronefs décollant ou atterrissant sur un aérodrome, il sera employé le symbole A, 30.
-
-b) Le symbole peut être inversé.
+- a) Pour annoncer un passage où la route risque d’être survolée à basse altitude par des aéronefs décollant ou atterrissant sur un aérodrome, il sera employé le symbole A, 30.
+- b) Le symbole peut être inversé.
 
 #### 31. Vent latéral
 
-a) Pour annoncer une section de route où souffle fréquemment un vent latéral violent, il sera employé le symbole A, 31.
-
-b) Le symbole peut être inversé.
+- a) Pour annoncer une section de route où souffle fréquemment un vent latéral violent, il sera employé le symbole A, 31.
+- b) Le symbole peut être inversé.
 
 #### 32. Autres dangers
 
-a) Pour annoncer un passage comportant un danger autre que ceux qui sont énumérés aux par. 1 à 31 ci-dessus ou à la section B de la présente annexe, il pourra être employé le symbole A, 32.
-
-b) Les Parties contractantes peuvent toutefois adopter des symboles expressifs conformément aux dispositions du par. 1 a), ii) de l’art. 3 de la Convention.
-
-c) Le signal A, 32 peut être employé notamment pour annoncer les traversées de voies ferrées où à la fois la circulation ferroviaire est très lente et la circulation routière est réglée par un convoyeur de véhicules ferroviaires faisant avec le bras les signaux nécessaires.
+- a) Pour annoncer un passage comportant un danger autre que ceux qui sont énumérés aux par. 1 à 31 ci‑dessus ou à la section B de la présente annexe, il pourra être employé le symbole A, 32.
+- b) Les Parties contractantes peuvent toutefois adopter des symboles expressifs conformément aux dispositions du par. 1 a), ii) de l’art. 3 de la Convention.
+- c) Le signal A, 32 peut être employé notamment pour annoncer les traversées de voies ferrées où à la fois la circulation ferroviaire est très lente et la circulation routière est réglée par un convoyeur de véhicules ferroviaires faisant avec le bras les signaux nécessaires.
 
 ## Section B Signaux de priorité
 
@@ -852,26 +819,22 @@ c) Le signal A, 32 peut être employé notamment pour annoncer les traversées d
 
 ### 1. Signal «Cédez le passage»
 
-a) Le signal «Cédez le passage» est le signal B, 1. Il a la forme d’un triangle équilatéral dont un côté est horizontal et dont le sommet opposé est en bas; le fond est blanc ou jaune, la bordure est rouge; le signal ne porte pas de symbole.
-
-b) Le côté du signal de dimensions normales est d’environ 0,90 m, celui des signaux de petites dimensions ne doit pas être inférieur à 0,60 m.
+- a) Le signal «Cédez le passage» est le signal B, 1. Il a la forme d’un triangle équilatéral dont un côté est horizontal et dont le sommet opposé est en bas; le fond est blanc ou jaune, la bordure est rouge; le signal ne porte pas de symbole.
+- b) Le côté du signal de dimensions normales est d’environ 0,90 m, celui des signaux de petites dimensions ne doit pas être inférieur à 0,60 m.
 
 ### 2. Signal «Arrêt»
 
-a) Le signal «Arrêt» est le signal B, 2 dont il y a deux modèles:
-
-- i) le modèle B, 2<sup>a</sup> est octogonal à fond rouge et porte le mot «Stop» en blanc, en anglais ou dans la langue de l’État intéressé; la hauteur du mot est au moins égale au tiers de la hauteur du panneau;
-- ii) le modèle B, 2<sup>b</sup> est circulaire à fond blanc ou jaune avec bordure rouge; il porte à l’intérieur le signal B, 1 sans inscription et, en outre, vers le haut, en grands caractères, le mot «Stop» en noir ou en bleu foncé, en anglais ou dans la langue de l’État intéressé.
-
-b) La hauteur du signal B, 2<sup>a</sup> de dimensions normales et le diamètre du signal B, 2<sup>b</sup> de dimensions normales sont d’environ 0,90 m; ceux des signaux de petites dimensions ne doivent pas être inférieurs à 0,60 m.
-
-c) Pour le choix entre les modèles B, 2<sup>a</sup> et B, 2<sup>b</sup>, voir le par. 2 de l’art. 5 et le par. 3 de l’art. 10 de la Convention.
+- a)
+  Le signal «Arrêt» est le signal B, 2 dont il y a deux modèles:
+  - i) le modèle B, 2<sup>a</sup> est octogonal à fond rouge et porte le mot «Stop» en blanc, en anglais ou dans la langue de l’État intéressé; la hauteur du mot est au moins égale au tiers de la hauteur du panneau;
+  - ii) le modèle B, 2<sup>b</sup> est circulaire à fond blanc ou jaune avec bordure rouge; il porte à l’intérieur le signal B, 1 sans inscription et, en outre, vers le haut, en grands caractères, le mot «Stop» en noir ou en bleu foncé, en anglais ou dans la langue de l’État intéressé.
+- b) La hauteur du signal B, 2<sup>a</sup> de dimensions normales et le diamètre du signal B, 2<sup>b</sup> de dimensions normales sont d’environ 0,90 m; ceux des signaux de petites dimensions ne doivent pas être inférieurs à 0,60 m.
+- c) Pour le choix entre les modèles B, 2<sup>a</sup> et B, 2<sup>b</sup>, voir le par. 2 de l’art. 5 et le par. 3 de l’art. 10 de la Convention.
 
 ### 3. Signal «Route à priorité»
 
-a) Le signal «Route à priorité» est le signal B, 3. Il a la forme d’un carré dont une diagonale est verticale. Le listel du signal est noir; le signal comporte en son centre un carré jaune ou orange avec un listel noir; l’espace entre les deux carrés est blanc.
-
-b) Le côté du signal de dimensions normales est d’environ 0,50 m; celui des signaux de petites dimensions ne doit pas être inférieur à 0,35 m.
+- a) Le signal «Route à priorité» est le signal B, 3. Il a la forme d’un carré dont une diagonale est verticale. Le listel du signal est noir; le signal comporte en son centre un carré jaune ou orange avec un listel noir; l’espace entre les deux carrés est blanc.
+- b) Le côté du signal de dimensions normales est d’environ 0,50 m; celui des signaux de petites dimensions ne doit pas être inférieur à 0,35 m.
 
 ### 4. Signal «Fin de priorité»
 
@@ -879,17 +842,14 @@ Le signal «Fin de priorité» est le signal B, 4. Il est constitué par le sign
 
 ### 5. Signal indiquant la priorité à la circulation venant en sens inverse
 
-a) Si, à un passage étroit où le croisement est difficile ou impossible, la circulation est réglementée et si, les conducteurs pouvant voir distinctement de nuit comme de jour sur toute son étendue le passage en cause, la réglementation consiste dans l’attribution de la priorité à un sens de la circulation et non dans l’installation de signaux lumineux de circulation, il sera placé face à la circulation, du côté du passage où celle-ci n’a pas la priorité, le signal B, 5 «Priorité à la circulation venant en sens inverse». Ce signal notifie l’interdiction de s’engager dans le passage étroit tant qu’il n’est pas possible de traverser ledit passage sans obliger des véhicules venant en sens inverse à s’arrêter.
-
-b) Ce signal est circulaire à fond blanc ou jaune avec bordure rouge; la flèche indiquant le sens prioritaire est noire et celle qui indique l’autre sens est rouge.
+- a) Si, à un passage étroit où le croisement est difficile ou impossible, la circulation est réglementée et si, les conducteurs pouvant voir distinctement de nuit comme de jour sur toute son étendue le passage en cause, la réglementation consiste dans l’attribution de la priorité à un sens de la circulation et non dans l’installation de signaux lumineux de circulation, il sera placé face à la circulation, du côté du passage où celle‑ci n’a pas la priorité, le signal B, 5 «Priorité à la circulation venant en sens inverse». Ce signal notifie l’interdiction de s’engager dans le passage étroit tant qu’il n’est pas possible de traverser ledit passage sans obliger des véhicules venant en sens inverse à s’arrêter.
+- b) Ce signal est circulaire à fond blanc ou jaune avec bordure rouge; la flèche indiquant le sens prioritaire est noire et celle qui indique l’autre sens est rouge.
 
 ### 6. Signal indiquant la priorité par rapport à la circulation venant en sens inverse
 
-a) Pour notifier aux conducteurs qu’à un passage étroit ils ont la priorité par rapport aux véhicules venant en sens inverse, il sera employé le signal B, 6.
-
-b) Ce signal est rectangulaire à fond bleu; la flèche dirigée vers le haut est blanche, l’autre rouge.
-
-c) Lorsqu’un signal B, 6 est employé, il est placé sur la route de l’autre côté du passage étroit en cause, le signal B, 5 destiné à la circulation dans l’autre sens.
+- a) Pour notifier aux conducteurs qu’à un passage étroit ils ont la priorité par rapport aux véhicules venant en sens inverse, il sera employé le signal B, 6.
+- b) Ce signal est rectangulaire à fond bleu; la flèche dirigée vers le haut est blanche, l’autre rouge.
+- c) Lorsqu’un signal B, 6 est employé, il est placé sur la route de l’autre côté du passage étroit en cause, le signal B, 5 destiné à la circulation dans l’autre sens.
 
 ## Section C Signaux d’interdiction ou de restriction
 
@@ -903,48 +863,37 @@ c) Lorsqu’un signal B, 6 est employé, il est placé sur la route de l’autre
 
 #### 1. Interdiction et restriction d’accès
 
-a) Pour notifier l’interdiction d’accès à tout véhicule, il sera employé le signal C, 1 «Accès interdit» dont il existe deux modèles: C, 1<sup>a</sup> et C, 1<sup>b</sup>.
-
-b) Pour notifier que toute circulation de véhicules est interdite dans les deux sens, il sera employé le signal C, 2 «Circulation interdite dans les deux sens».
-
-c) Pour notifier l’interdiction d’accès à une certaine catégorie de véhicules ou d’usagers seulement, il sera employé un signal portant comme symbole la silhouette des véhicules ou usagers dont la circulation est interdite. Les signaux C, 3<sup>a</sup>, C, 3<sup>b</sup>, C, 3<sup>c</sup>, C, 3<sup>d</sup>, C, 3<sup>e</sup>, C, 3<sup>f</sup>, C, 3<sup>g</sup>, C, 3<sup>h</sup>, C, 3<sup>i</sup>, C, 3<sup>j</sup>, C, 3<sup>k</sup>, C, 3<sup>l</sup> ont les significations suivantes:
-
-- C, 3<sup>a</sup> «Accès interdit à tous véhicules à moteur, à l’exception des motocycles à deux roues sans side-car»
-- C, 3<sup>b</sup> «Accès interdit aux motocycles»
-- C, 3<sup>c</sup> «Accès interdit aux cycles»
-- C, 3<sup>d</sup> «Accès interdit aux cyclomoteurs»
-- C, 3<sup>e</sup> «Accès interdit aux véhicules affectés au transport de marchandises»
-- L’inscription, soit en clair sur la silhouette du véhicule, soit, conformément au par. 4 de l’art. 8 de la Convention, dans un panneau additionnel placé au-dessous du signal C, 3<sup>e</sup>, d’un chiffre de tonnage signifie que l’interdiction ne s’applique que si le poids maximal autorisé du véhicule, ou de l’ensemble des véhicules, dépasse ce chiffre.
-- C, 3<sup>f</sup> «Accès interdit à tout véhicule à moteur attelé d’une remorque autre qu’une semi-remorque ou une remorque à un essieu»
-- L’inscription, soit en clair sur la silhouette de la remorque, soit, conformément au par. 4 de l’art. 8 de la Convention, dans un panneau additionnel placé au-dessous du signal C, 3<sup>f</sup>, d’un chiffre de tonnage signifie que l’interdiction ne s’applique que si le poids maximal autorisé de la remorque dépasse ce chiffre. Les Parties contractantes pourront, dans les cas où elles le jugeront approprié, remplacer dans le symbole la silhouette de l’arrière du camion par celle de l’arrière d’une voiture de tourisme, et la silhouette de la remorque telle qu’elle est dessinée par celle d’une remorque attelable derrière une telle voiture.
-- C, 3<sup>g</sup> «Accès interdit à tout véhicule à moteur attelé d’une remorque»
-- L’indication en caractères de couleur claire, soit sur la silhouette de la remorque, soit, conformément au par. 4 de l’art. 8 de la Convention, sur un panneau additionnel placé au-dessous du signal C, 3<sup>g</sup>, d’un tonnage, signifie que l’interdiction ne s’applique que si la masse totale autorisée en charge de la remorque dépasse ce chiffre.»
-- C, 3<sup>h</sup> «Accès interdit aux véhicules transportant des marchandises dangereuses pour lesquelles une signalisation spéciale est prescrite»
-- Pour indiquer une interdiction d’accès à des véhicules transportant certaines catégories de marchandises dangereuses, il peut être fait usage du signal C, 3<sup>h</sup>, complété, si nécessaire, par un panneau additionnel. Les indications portées sur ce panneau additionnel spécifient que l’interdiction ne s’applique que pour le transport des marchandises dangereuses déterminées par la législation nationale.»
-- C, 3<sup>i</sup> «Accès interdit aux piétons»
-- C, 3<sup>j</sup> «Accès interdit aux véhicules à traction animale»
-- C, 3<sup>k</sup> «Accès interdit aux charrettes à bras»
-- C, 3<sup>l</sup> «Accès interdit aux véhicules agricoles à moteur»
-
-*Note* – Les Parties contractantes pourront choisir de ne pas faire figurer sur les signaux C, 3<sup>a</sup> à C, 3<sup>l</sup> la barre rouge oblique reliant le quadrant supérieur gauche au quadrant inférieur droit ou, si cela ne nuit pas à la visibilité et à la compréhension du symbole, de ne pas interrompre la barre au droit de celui-ci.
-
-d) Pour notifier l’interdiction d’accès à plusieurs catégories de véhicules ou d’usagers, il pourra être employé, soit autant de signaux d’interdiction qu’il y a de catégories interdites, soit un signal d’interdiction comportant les diverses silhouettes des véhicules ou usagers dont la circulation est interdite. Les signaux C, 4<sup>a</sup> «Accès interdit aux véhicules à moteur» et C, 4<sup>b</sup> «Accès interdit aux véhicules à moteur et aux véhicules à traction animale» sont des exemples d’un tel signal.
-
-Il ne pourra être placé de signal comportant plus de deux silhouettes en dehors des agglomérations ni plus de trois dans les agglomérations.
-
-e) Pour notifier l’interdiction d’accès aux véhicules dont la masse ou les dimensions dépassent certaines limites, il sera employé les signaux:
-
-C, 5 «Accès interdit aux véhicules ayant une largeur supérieure à ... mètres»
-
-C, 6 «Accès interdit aux véhicules ayant une hauteur totale supérieure à ... mètres»
-
-C, 7 «Accès interdit aux véhicules ayant une masse en charge de plus de ... tonnes»
-
-C, 8 «Accès interdit aux véhicules pesant plus de ... tonnes sur un essieu»
-
-C, 9 «Accès interdit aux véhicules ou ensembles de véhicules ayant une longueur supérieure à ... mètres».
-
-f) Pour notifier l’interdiction aux véhicules de circuler sans maintenir entre eux un intervalle au moins égal à celui qui est indiqué sur le signal d’interdiction, il sera employé le signal C, 10 «Interdiction aux véhicules de circuler sans maintenir entre eux un intervalle d’au moins ... mètres».
+- a) Pour notifier l’interdiction d’accès à tout véhicule, il sera employé le signal C, 1 «Accès interdit» dont il existe deux modèles: C, 1<sup>a</sup> et C, 1<sup>b</sup>.
+- b) Pour notifier que toute circulation de véhicules est interdite dans les deux sens, il sera employé le signal C, 2 «Circulation interdite dans les deux sens».
+- c)
+  Pour notifier l’interdiction d’accès à une certaine catégorie de véhicules ou d’usagers seulement, il sera employé un signal portant comme symbole la silhouette des véhicules ou usagers dont la circulation est interdite. Les signaux C, 3<sup>a</sup>, C, 3<sup>b</sup>, C, 3<sup>c</sup>, C, 3<sup>d</sup>, C, 3<sup>e</sup>, C, 3<sup>f</sup>, C, 3<sup>g</sup>, C, 3<sup>h</sup>, C, 3<sup>i</sup>, C, 3<sup>j</sup>, C, 3<sup>k</sup>, C, 3<sup>l</sup> ont les significations suivantes:
+  - C, 3<sup>a</sup> «Accès interdit à tous véhicules à moteur, à l’exception des motocycles à deux roues sans side-car»
+  - C, 3<sup>b</sup> «Accès interdit aux motocycles»
+  - C, 3<sup>c</sup> «Accès interdit aux cycles»
+  - C, 3<sup>d</sup> «Accès interdit aux cyclomoteurs»
+  - C, 3<sup>e</sup> «Accès interdit aux véhicules affectés au transport de marchandises»
+  - L’inscription, soit en clair sur la silhouette du véhicule, soit, conformément au par. 4 de l’art. 8 de la Convention, dans un panneau additionnel placé au-dessous du signal C, 3<sup>e</sup>, d’un chiffre de tonnage signifie que l’interdiction ne s’applique que si le poids maximal autorisé du véhicule, ou de l’ensemble des véhicules, dépasse ce chiffre.
+  - C, 3<sup>f</sup> «Accès interdit à tout véhicule à moteur attelé d’une remorque autre qu’une semi-remorque ou une remorque à un essieu»
+  - L’inscription, soit en clair sur la silhouette de la remorque, soit, conformément au par. 4 de l’art. 8 de la Convention, dans un panneau additionnel placé au-dessous du signal C, 3<sup>f</sup>, d’un chiffre de tonnage signifie que l’interdiction ne s’applique que si le poids maximal autorisé de la remorque dépasse ce chiffre. Les Parties contractantes pourront, dans les cas où elles le jugeront approprié, remplacer dans le symbole la silhouette de l’arrière du camion par celle de l’arrière d’une voiture de tourisme, et la silhouette de la remorque telle qu’elle est dessinée par celle d’une remorque attelable derrière une telle voiture.
+  - C, 3<sup>g</sup> «Accès interdit à tout véhicule à moteur attelé d’une remorque»
+  - L’indication en caractères de couleur claire, soit sur la silhouette de la remorque, soit, conformément au par. 4 de l’art. 8 de la Convention, sur un panneau additionnel placé au-dessous du signal C, 3<sup>g</sup>, d’un tonnage, signifie que l’interdiction ne s’applique que si la masse totale autorisée en charge de la remorque dépasse ce chiffre.»
+  - C, 3<sup>h</sup> «Accès interdit aux véhicules transportant des marchandises dangereuses pour lesquelles une signalisation spéciale est prescrite»
+  - Pour indiquer une interdiction d’accès à des véhicules transportant certaines catégories de marchandises dangereuses, il peut être fait usage du signal C, 3<sup>h</sup>, complété, si nécessaire, par un panneau additionnel. Les indications portées sur ce panneau additionnel spécifient que l’interdiction ne s’applique que pour le transport des marchandises dangereuses déterminées par la législation nationale.»
+  - C, 3<sup>i</sup> «Accès interdit aux piétons»
+  - C, 3<sup>j</sup> «Accès interdit aux véhicules à traction animale»
+  - C, 3<sup>k</sup> «Accès interdit aux charrettes à bras»
+  - C, 3<sup>l</sup> «Accès interdit aux véhicules agricoles à moteur»
+- *Note* – Les Parties contractantes pourront choisir de ne pas faire figurer sur les signaux C, 3<sup>a</sup> à C, 3<sup>l</sup> la barre rouge oblique reliant le quadrant supérieur gauche au quadrant inférieur droit ou, si cela ne nuit pas à la visibilité et à la compréhension du symbole, de ne pas interrompre la barre au droit de celui‑ci.
+- d) Pour notifier l’interdiction d’accès à plusieurs catégories de véhicules ou d’usagers, il pourra être employé, soit autant de signaux d’interdiction qu’il y a de catégories interdites, soit un signal d’interdiction comportant les diverses silhouettes des véhicules ou usagers dont la circulation est interdite. Les signaux C, 4<sup>a</sup> «Accès interdit aux véhicules à moteur» et C, 4<sup>b</sup> «Accès interdit aux véhicules à moteur et aux véhicules à traction animale» sont des exemples d’un tel signal.
+- Il ne pourra être placé de signal comportant plus de deux silhouettes en dehors des agglomérations ni plus de trois dans les agglomérations.
+- e)
+  Pour notifier l’interdiction d’accès aux véhicules dont la masse ou les dimensions dépassent certaines limites, il sera employé les signaux:
+  - C, 5 «Accès interdit aux véhicules ayant une largeur supérieure à … mètres»
+  - C, 6 «Accès interdit aux véhicules ayant une hauteur totale supérieure à … mètres»
+  - C, 7 «Accès interdit aux véhicules ayant une masse en charge de plus de … tonnes»
+  - C, 8 «Accès interdit aux véhicules pesant plus de … tonnes sur un essieu»
+  - C, 9 «Accès interdit aux véhicules ou ensembles de véhicules ayant une longueur supérieure à … mètres».
+- f) Pour notifier l’interdiction aux véhicules de circuler sans maintenir entre eux un intervalle au moins égal à celui qui est indiqué sur le signal d’interdiction, il sera employé le signal C, 10 «Interdiction aux véhicules de circuler sans maintenir entre eux un intervalle d’au moins … mètres».
 
 #### 2. Interdiction de tourner
 
@@ -952,27 +901,21 @@ Pour notifier l’interdiction de tourner (à droite ou à gauche selon le sens 
 
 #### 3. Interdiction de faire demi-tour
 
-a) Pour notifier l’interdiction de faire demi-tour, il sera employé le signal C, 12 «Interdiction de faire demi-tour».
-
-b) Le symbole peut être inversé s’il y a lieu.
+- a) Pour notifier l’interdiction de faire demi-tour, il sera employé le signal C, 12 «Interdiction de faire demi-tour».
+- b) Le symbole peut être inversé s’il y a lieu.
 
 #### 4. Interdiction de dépassement
 
-a) Pour notifier qu’en supplément des prescriptions générales imposées pour le dépassement par les textes en vigueur, il est interdit de dépasser les véhicules à moteur autres que les cyclomoteurs à deux roues et les motocycles à deux roues sans side-car circulant sur route, il sera employé le signal C, 13<sup>a</sup> «Interdiction de dépasser».
-
-Il existe deux modèles de ce signal: C, 13<sup>aa</sup> et C, 13<sup>ab</sup>.
-
-b) Pour notifier que le dépassement n’est interdit qu’aux véhicules affectés au transport de marchandises dont la masse maximale autorisée dépasse 3,5 tonnes, il sera employé le signal C, 13<sup>b</sup> «Dépassement interdit aux véhicules affectés au transport de marchandises».
-
-Il existe deux modèles de ce signal: C, 13<sup>ba</sup> et C, 13<sup>bb</sup>.
-
-Une inscription dans un panneau additionnel placé au-dessous du signal conformément au par. 4 de l’art. 8 de la Convention peut modifier le poids maximal autorisé du véhicule au-dessus duquel l’interdiction s’applique.
+- a) Pour notifier qu’en supplément des prescriptions générales imposées pour le dépassement par les textes en vigueur, il est interdit de dépasser les véhicules à moteur autres que les cyclomoteurs à deux roues et les motocycles à deux roues sans side-car circulant sur route, il sera employé le signal C, 13<sup>a</sup> «Interdiction de dépasser».
+- Il existe deux modèles de ce signal: C, 13<sup>aa</sup> et C, 13<sup>ab</sup>.
+- b) Pour notifier que le dépassement n’est interdit qu’aux véhicules affectés au transport de marchandises dont la masse maximale autorisée dépasse 3,5 tonnes, il sera employé le signal C, 13<sup>b</sup> «Dépassement interdit aux véhicules affectés au transport de marchandises».
+- Il existe deux modèles de ce signal: C, 13<sup>ba</sup> et C, 13<sup>bb</sup>.
+- Une inscription dans un panneau additionnel placé au-dessous du signal conformément au par. 4 de l’art. 8 de la Convention peut modifier le poids maximal autorisé du véhicule au-dessus duquel l’interdiction s’applique.
 
 #### 5. Limitation de vitesse
 
-a) Pour notifier une limitation de vitesse, il sera employé le signal C, 14 «Vitesse maximale limitée au chiffre indiqué». Le chiffre apposé dans le signal indique la vitesse maximale dans l’unité de mesure la plus couramment employée dans le pays pour désigner la vitesse des véhicules. À la suite ou au-dessous du chiffre de la vitesse peut être ajouté, par exemple, «km» (kilomètres) ou «M» (miles).
-
-b) Pour notifier une limitation de vitesse applicable seulement aux véhicules dont la masse maximale autorisée dépasse un chiffre donné, une inscription comportant ce chiffre sera placée dans un panneau additionnel au-dessous du signal, conformément au par. 4 de l’art. 8 de la Convention.
+- a) Pour notifier une limitation de vitesse, il sera employé le signal C, 14 «Vitesse maximale limitée au chiffre indiqué». Le chiffre apposé dans le signal indique la vitesse maximale dans l’unité de mesure la plus couramment employée dans le pays pour désigner la vitesse des véhicules. À la suite ou au-dessous du chiffre de la vitesse peut être ajouté, par exemple, «km» (kilomètres) ou «M» (miles).
+- b) Pour notifier une limitation de vitesse applicable seulement aux véhicules dont la masse maximale autorisée dépasse un chiffre donné, une inscription comportant ce chiffre sera placée dans un panneau additionnel au-dessous du signal, conformément au par. 4 de l’art. 8 de la Convention.
 
 #### 6. Interdiction de faire usage d’avertisseurs sonores
 
@@ -980,40 +923,37 @@ Pour notifier l’interdiction de faire usage d’avertisseurs sonores, sauf en 
 
 #### 7. Interdiction de passer sans s’arrêter
 
-a) Pour notifier la proximité d’un poste de douane, où l’arrêt est obligatoire, il sera employé le signal C, 16 «Interdiction de passer sans s’arrêter». Par dérogation à l’art. 8 de la Convention, le symbole de ce signal comporte le mot «Douane»; l’inscription est portée de préférence en deux langues; les Parties contractantes qui implanteront des signaux C, 16 devront s’efforcer de s’entendre à l’échelon régional pour que ce mot figure dans une même langue sur les signaux qu’elles implantent.
-
-b) Ce même signal peut être employé pour indiquer d’autres interdictions de passer sans s’arrêter; en ce cas, le mot «Douane» est remplacé par une autre inscription très courte indiquant le motif de l’arrêt.
+- a) Pour notifier la proximité d’un poste de douane, où l’arrêt est obligatoire, il sera employé le signal C, 16 «Interdiction de passer sans s’arrêter». Par dérogation à l’art. 8 de la Convention, le symbole de ce signal comporte le mot «Douane»; l’inscription est portée de préférence en deux langues; les Parties contractantes qui implanteront des signaux C, 16 devront s’efforcer de s’entendre à l’échelon régional pour que ce mot figure dans une même langue sur les signaux qu’elles implantent.
+- b) Ce même signal peut être employé pour indiquer d’autres interdictions de passer sans s’arrêter; en ce cas, le mot «Douane» est remplacé par une autre inscription très courte indiquant le motif de l’arrêt.
 
 #### 8. Fin d’interdiction ou de restriction
 
-a) Pour indiquer le point où toutes les interdictions notifiées par des signaux d’interdiction pour des véhicules en mouvement cessent d’être valables, il sera employé le signal C, 17<sup>a</sup> «Fin de toutes les interdictions locales imposées aux véhicules en mouvement». Ce signal sera circulaire, à fond blanc ou jaune, sans bordure ou avec un simple listel noir, et comportera une bande diagonale, inclinée de haut en bas en partant de la droite, qui pourra être noire ou gris foncé ou consister en lignes parallèles noires ou grises.
-
-b) Pour indiquer le point où une interdiction ou une restriction donnée notifiée aux véhicules en mouvement par un signal d’interdiction ou de restriction cesse d’être valable, il sera employé le signal C, 17<sup>b</sup> «Fin de la limitation de vitesse» ou le signal C, 17<sup>c</sup> «Fin de l’interdiction de dépasser» ou le signal C, 17<sup>d</sup> «Fin de l’interdiction de dépasser pour les véhicules affectés au transport de marchandises». Ces signaux seront analogues au signal C, 17<sup>a</sup>, mais montreront, en outre, en gris clair le symbole de l’interdiction ou de la restriction à laquelle il est mis fin.
-
-c) Par dérogation aux dispositions du par. 1 de l’art. 6 de la Convention, les signaux visés au présent par. 8 peuvent être placés au revers du signal d’interdiction ou de restriction destiné à la circulation venant en sens inverse.
+- a) Pour indiquer le point où toutes les interdictions notifiées par des signaux d’interdiction pour des véhicules en mouvement cessent d’être valables, il sera employé le signal C, 17<sup>a</sup> «Fin de toutes les interdictions locales imposées aux véhicules en mouvement». Ce signal sera circulaire, à fond blanc ou jaune, sans bordure ou avec un simple listel noir, et comportera une bande diagonale, inclinée de haut en bas en partant de la droite, qui pourra être noire ou gris foncé ou consister en lignes parallèles noires ou grises.
+- b) Pour indiquer le point où une interdiction ou une restriction donnée notifiée aux véhicules en mouvement par un signal d’interdiction ou de restriction cesse d’être valable, il sera employé le signal C, 17<sup>b</sup> «Fin de la limitation de vitesse» ou le signal C, 17<sup>c</sup> «Fin de l’interdiction de dépasser» ou le signal C, 17<sup>d</sup> «Fin de l’interdiction de dépasser pour les véhicules affectés au transport de marchandises». Ces signaux seront analogues au signal C, 17<sup>a</sup>, mais montreront, en outre, en gris clair le symbole de l’interdiction ou de la restriction à laquelle il est mis fin.
+- c) Par dérogation aux dispositions du par. 1 de l’art. 6 de la Convention, les signaux visés au présent par. 8 peuvent être placés au revers du signal d’interdiction ou de restriction destiné à la circulation venant en sens inverse.
 
 #### 9. Interdiction ou limitation d’arrêt ou de stationnement
 
 - a) i) Pour notifier les endroits où le stationnement est interdit, il sera employé le signal C, 18 «Stationnement interdit»; pour notifier les endroits où l’arrêt et le stationnement sont interdits, il sera employé le signal C, 19 «Arrêt et stationnement interdits».
-- ii) Le signal C, 18 peut être remplacé par un signal circulaire à bordure rouge et barre transversale rouge, portant en noir sur fond blanc ou jaune la lettre ou l’idéogramme qui désigne le stationnement dans l’État intéressé.
-- iii) Des inscriptions dans une plaque additionnelle apposée au-dessous du signal peuvent restreindre la portée de l’interdiction en indiquant, selon le cas,
-- les jours de la semaine ou du mois ou les heures de la journée pendant lesquels l’interdiction s’applique,
-- la durée au-delà de laquelle le signal C, 18 interdit le stationnement ou la durée au-delà de laquelle le signal C, 19 interdit l’arrêt et le stationnement,
-- les exceptions concernant certaines catégories d’usagers de la route.
-- iv) L’inscription concernant la durée au-delà de laquelle le stationnement ou l’arrêt est interdit peut, au lieu d’être portée dans une plaque additionnelle, être apposée dans la partie inférieure du cercle rouge du signal.
+  - ii) Le signal C, 18 peut être remplacé par un signal circulaire à bordure rouge et barre transversale rouge, portant en noir sur fond blanc ou jaune la lettre ou l’idéogramme qui désigne le stationnement dans l’État intéressé.
+  - iii) Des inscriptions dans une plaque additionnelle apposée au-dessous du signal peuvent restreindre la portée de l’interdiction en indiquant, selon le cas,
+  - les jours de la semaine ou du mois ou les heures de la journée pendant lesquels l’interdiction s’applique,
+  - la durée au-delà de laquelle le signal C, 18 interdit le stationnement ou la durée au-delà de laquelle le signal C, 19 interdit l’arrêt et le stationnement,
+  - les exceptions concernant certaines catégories d’usagers de la route.
+  - iv) L’inscription concernant la durée au-delà de laquelle le stationnement ou l’arrêt est interdit peut, au lieu d’être portée dans une plaque additionnelle, être apposée dans la partie inférieure du cercle rouge du signal.
 - b) i) Lorsque le stationnement est autorisé tantôt d’un côté, tantôt de l’autre de la route, il est employé, au lieu du signal C, 18, les signaux C, 20<sup>a</sup> et C, 20<sup>b</sup> «Stationnement alterné».
-- ii) L’interdiction de stationner s’applique du côté du signal C, 20<sup>a</sup>, les jours impairs et, du côté du signal C, 20<sup>b</sup>, les jours pairs, l’heure du changement de côté étant fixée par la législation nationale, sans nécessairement l’être à minuit. La législation nationale peut aussi fixer une périodicité non quotidienne de l’alternance du stationnement; les chiffres I et II sont alors remplacés sur les signaux par les périodes d’alternance, par exemple 1–15 et 16–31 pour une alternance le 1<sup>er</sup> et le 16 de chaque mois.
-- iii) Le signal C, 18 peut être employé par les États qui n’adoptent pas les signaux C, 19, C, 20<sup>a</sup> et C, 20<sup>b</sup>, complété par des inscriptions additionnelles, conformément aux dispositions du par. 4 de l’art. 8 de la Convention.
+  - ii) L’interdiction de stationner s’applique du côté du signal C, 20<sup>a</sup>, les jours impairs et, du côté du signal C, 20<sup>b</sup>, les jours pairs, l’heure du changement de côté étant fixée par la législation nationale, sans nécessairement l’être à minuit. La législation nationale peut aussi fixer une périodicité non quotidienne de l’alternance du stationnement; les chiffres I et II sont alors remplacés sur les signaux par les périodes d’alternance, par exemple 1–15 et 16–31 pour une alternance le 1<sup>er</sup> et le 16 de chaque mois.
+  - iii) Le signal C, 18 peut être employé par les États qui n’adoptent pas les signaux C, 19, C, 20<sup>a</sup> et C, 20<sup>b</sup>, complété par des inscriptions additionnelles, conformément aux dispositions du par. 4 de l’art. 8 de la Convention.
 - c) i) Sauf dans des cas particuliers, les signaux sont implantés de façon que leur disque soit perpendiculaire à l’axe de la route ou peu incliné par rapport au plan perpendiculaire à cet axe.
-- ii) Toutes les interdictions et restrictions de stationnement ne s’appliquent que du côté de la chaussée sur lequel les signaux sont apposés.
-- iii) Sauf indications contraires qui pourront être données,
-- soit sur un panneau additionnel H, 2 de la section H de la présente annexe et indiquant la longueur sur laquelle s’applique l’interdiction,
-- soit conformément aux prescriptions de l’al. c) v) ci-après, les interdictions s’appliquent à partir de l’aplomb du signal jusqu’au prochain débouché d’une route.
-- iv) Au-dessous du signal placé à l’endroit où commence l’interdiction, peut être placé un panneau additionnel H, 3<sup>a</sup> ou H, 4<sup>a</sup> représenté à la section H de la présente annexe. Au-dessous des signaux répétant l’interdiction, peut être placé un panneau additionnel H, 3<sup>b</sup> ou H, 4<sup>b</sup> représenté à la section H de la présente annexe. À l’endroit où prend fin l’interdiction, peut être placé un nouveau signal d’interdiction complété par un panneau additionnel H, 3<sup>c</sup> ou H, 4<sup>c</sup> représenté à la section H de la présente annexe. Les panneaux H, 3 sont placés parallèlement à l’axe de la route et les panneaux H, 4 perpendiculairement à cet axe. Les distances éventuellement mentionnées par les panneaux H, 3 sont celles sur lesquelles s’applique l’interdiction dans le sens de la flèche.
-- v) Si l’interdiction cesse avant le prochain débouché d’une route, il est apposé le signal avec panneau additionnel de fin d’interdiction décrit ci-dessus à l’al. c) iv). Toutefois, si l’interdiction ne s’applique que sur une courte longueur, il pourra n’être apposé qu’un seul signal portant:
-- Dans le cercle rouge, l’indication de la longueur sur laquelle elle s’applique, ou
-- Un panneau additionnel du modèle H, 3.
-- vi) Aux emplacements munis de parcomètres, la présence de ceux-ci notifie que le stationnement est payant et que sa durée est limitée à celle du fonctionnement de la minuterie.
+  - ii) Toutes les interdictions et restrictions de stationnement ne s’appliquent que du côté de la chaussée sur lequel les signaux sont apposés.
+  - iii) Sauf indications contraires qui pourront être données,
+  - soit sur un panneau additionnel H, 2 de la section H de la présente annexe et indiquant la longueur sur laquelle s’applique l’interdiction,
+  - soit conformément aux prescriptions de l’al. c) v) ci-après, les interdictions s’appliquent à partir de l’aplomb du signal jusqu’au prochain débouché d’une route.
+  - iv) Au-dessous du signal placé à l’endroit où commence l’interdiction, peut être placé un panneau additionnel H, 3<sup>a</sup> ou H, 4<sup>a</sup> représenté à la section H de la présente annexe. Au-dessous des signaux répétant l’interdiction, peut être placé un panneau additionnel H, 3<sup>b</sup> ou H, 4<sup>b</sup> représenté à la section H de la présente annexe. À l’endroit où prend fin l’interdiction, peut être placé un nouveau signal d’interdiction complété par un panneau additionnel H, 3<sup>c</sup> ou H, 4<sup>c</sup> représenté à la section H de la présente annexe. Les panneaux H, 3 sont placés parallèlement à l’axe de la route et les panneaux H, 4 perpendiculairement à cet axe. Les distances éventuellement mentionnées par les panneaux H, 3 sont celles sur lesquelles s’applique l’interdiction dans le sens de la flèche.
+  - v) Si l’interdiction cesse avant le prochain débouché d’une route, il est apposé le signal avec panneau additionnel de fin d’interdiction décrit ci-dessus à l’al. c) iv). Toutefois, si l’interdiction ne s’applique que sur une courte longueur, il pourra n’être apposé qu’un seul signal portant:
+  - Dans le cercle rouge, l’indication de la longueur sur laquelle elle s’applique, ou
+  - Un panneau additionnel du modèle H, 3.
+  - vi) Aux emplacements munis de parcomètres, la présence de ceux-ci notifie que le stationnement est payant et que sa durée est limitée à celle du fonctionnement de la minuterie.
 
 ## Section D Signaux d’obligation
 
@@ -1067,11 +1007,9 @@ Les signaux D, 10<sup>a</sup>, D, 10<sup>b</sup> et D, 10<sup>c</sup> indiquent 
 
 #### 11. Remarques concernant la combinaison des signaux D, 4, D, 5 et D, 6
 
-a) Pour notifier qu’une voie est réservée à la circulation de deux catégories d’usagers et interdite aux autres usagers de la route, il est employé un signal d’obligation comportant les symboles combinés des catégories d’usagers admis à circuler sur la voie à l’entrée de laquelle il est placé.
-
-b) Lorsque les symboles sont juxtaposés et séparés par un trait médian vertical, chaque symbole comporte, pour l’usager auquel il se rapporte, l’obligation d’emprunter le côté de la voie réservée à sa catégorie et pour les autres usagers l’interdiction d’y circuler; les deux parties de la voie seront nettement séparées par des moyens matériels ou des marquages.
-
-c) Lorsque les symboles sont superposés, le signal notifie aux catégories d’usagers auxquelles les symboles se rapportent, le droit d’emprunter la voie en commun. L’ordre des symboles est facultatif. Il incombe aux législations nationales de déterminer les obligations de précaution réciproque des usagers admis en commun à utiliser ces voies.
+- a) Pour notifier qu’une voie est réservée à la circulation de deux catégories d’usagers et interdite aux autres usagers de la route, il est employé un signal d’obligation comportant les symboles combinés des catégories d’usagers admis à circuler sur la voie à l’entrée de laquelle il est placé.
+- b) Lorsque les symboles sont juxtaposés et séparés par un trait médian vertical, chaque symbole comporte, pour l’usager auquel il se rapporte, l’obligation d’emprunter le côté de la voie réservée à sa catégorie et pour les autres usagers l’interdiction d’y circuler; les deux parties de la voie seront nettement séparées par des moyens matériels ou des marquages.
+- c) Lorsque les symboles sont superposés, le signal notifie aux catégories d’usagers auxquelles les symboles se rapportent, le droit d’emprunter la voie en commun. L’ordre des symboles est facultatif. Il incombe aux législations nationales de déterminer les obligations de précaution réciproque des usagers admis en commun à utiliser ces voies.
 
 Les signaux D, 11<sup>a</sup> et D, 11<sup>b</sup> sont des exemples de combinaison des signaux D, 4 et D, 5.
 
@@ -1097,12 +1035,11 @@ Les signaux tels que E, 2<sup>a</sup> et E, 2<sup>b</sup> sont des exemples de s
 
 #### 3. Signal «Sens unique»
 
-a) Deux signaux différents «Sens unique» peuvent être placés lorsqu’il est jugé nécessaire d’indiquer qu’une route ou une chaussée est à sens unique:
-
-- i) Le signal E, 3<sup>a</sup> placé de façon sensiblement perpendiculaire à l’axe de la chaussée; son panneau est carré;
-- ii) Le signal E, 3<sup>b</sup> placé à peu près parallèlement à l’axe de la chaussée; son panneau est un rectangle allongé dont le grand côté est horizontal. Les mots «Sens unique» peuvent être inscrits sur la flèche du signal E, 3<sup>b</sup> dans la langue nationale ou dans l’une des langues nationales du pays.
-
-b) L’implantation des signaux E, 3<sup>a</sup> et E, 3<sup>b</sup> est indépendante de l’implantation, avant l’entrée de la rue, de signaux d’interdiction ou d’obligation.
+- a)
+  Deux signaux différents «Sens unique» peuvent être placés lorsqu’il est jugé nécessaire d’indiquer qu’une route ou une chaussée est à sens unique:
+  - i) Le signal E, 3<sup>a</sup> placé de façon sensiblement perpendiculaire à l’axe de la chaussée; son panneau est carré;
+  - ii) Le signal E, 3<sup>b</sup> placé à peu près parallèlement à l’axe de la chaussée; son panneau est un rectangle allongé dont le grand côté est horizontal. Les mots «Sens unique» peuvent être inscrits sur la flèche du signal E, 3<sup>b</sup> dans la langue nationale ou dans l’une des langues nationales du pays.
+- b) L’implantation des signaux E, 3<sup>a</sup> et E, 3<sup>b</sup> est indépendante de l’implantation, avant l’entrée de la rue, de signaux d’interdiction ou d’obligation.
 
 #### 4. Signal de présélection
 
@@ -1110,81 +1047,64 @@ Exemple de signal pour la présélection des intersections sur les routes à plu
 
 #### 5. Signaux annonçant l’entrée ou la sortie d’une autoroute
 
-a) Le signal E, 5<sup>a</sup> «Autoroute» est placé à l’endroit à partir duquel s’appliquent les règles spéciales de circulation sur les autoroutes.
-
-b) Le signal E, 5<sup>b</sup> «Fin d’autoroute» est placé à l’endroit où ces règles cessent d’être appliquées.
-
-c) Le signal E, 5<sup>b</sup> peut également être employé et répété pour annoncer l’approche de la fin d’une autoroute; chaque signal ainsi implanté porte dans sa partie inférieure la distance entre son point d’implantation et la fin de l’autoroute.
-
-d) Ces signaux sont à fond bleu ou vert.
+- a) Le signal E, 5<sup>a</sup> «Autoroute» est placé à l’endroit à partir duquel s’appliquent les règles spéciales de circulation sur les autoroutes.
+- b) Le signal E, 5<sup>b</sup> «Fin d’autoroute» est placé à l’endroit où ces règles cessent d’être appliquées.
+- c) Le signal E, 5<sup>b</sup> peut également être employé et répété pour annoncer l’approche de la fin d’une autoroute; chaque signal ainsi implanté porte dans sa partie inférieure la distance entre son point d’implantation et la fin de l’autoroute.
+- d) Ces signaux sont à fond bleu ou vert.
 
 #### 6. Signaux annonçant l’entrée ou la sortie d’une route où les règles de circulation sont les mêmes que sur une autoroute
 
-a) Le signal E, 6<sup>a</sup> «Route pour automobiles» est placé à l’endroit à partir duquel s’appliquent les règles spéciales de la circulation sur les routes autres que les autoroutes, qui sont réservées à la circulation automobile et ne desservent pas les propriétés riveraines. Un panneau additionnel placé au-dessous du signal E, 6<sup>a</sup> pourra indiquer que, par dérogation, l’accès des automobiles aux propriétés riveraines est autorisé.
-
-b) Le signal E, 6<sup>b</sup> «Fin de route pour automobiles» pourra également être employé et répété pour annoncer l’approche de la fin de la route; chaque signal ainsi implanté portera dans sa partie inférieure la distance entre son point d’implantation et la fin de la route.
-
-c) Ces signaux sont à fond bleu ou vert.
+- a) Le signal E, 6<sup>a</sup> «Route pour automobiles» est placé à l’endroit à partir duquel s’appliquent les règles spéciales de la circulation sur les routes autres que les autoroutes, qui sont réservées à la circulation automobile et ne desservent pas les propriétés riveraines. Un panneau additionnel placé au-dessous du signal E, 6<sup>a</sup> pourra indiquer que, par dérogation, l’accès des automobiles aux propriétés riveraines est autorisé.
+- b) Le signal E, 6<sup>b</sup> «Fin de route pour automobiles» pourra également être employé et répété pour annoncer l’approche de la fin de la route; chaque signal ainsi implanté portera dans sa partie inférieure la distance entre son point d’implantation et la fin de la route.
+- c) Ces signaux sont à fond bleu ou vert.
 
 #### 7. Signaux indiquant l’entrée et la fin d’une agglomération
 
-a) Le signal indiquant l’entrée d’une agglomération porte le nom de l’agglomération ou le symbole représentant la silhouette d’une agglomération ou les deux à la fois. Les signaux E, 7<sup>a</sup>, E, 7<sup>b</sup>, E, 7<sup>c</sup> et E, 7<sup>d</sup> sont des exemples de signaux indiquant l’entrée d’une agglomération.
-
-b) Le signal indiquant la fin d’une agglomération est identique sauf qu’il est traversé par une barre oblique de couleur rouge ou constitué de lignes parallèles de couleur rouge allant du coin supérieur droit au coin inférieur gauche. Les signaux E, 8<sup>a</sup>, E, 8<sup>b</sup>, E, 8<sup>c</sup> et E, 8<sup>d</sup> sont des exemples de signaux indiquant la fin d’une agglomération.
-
-Par dérogation aux dispositions du par. 1 de l’art. 6 de la Convention, ces signaux peuvent être placés au revers des signaux de localisation d’une agglomération.
-
-c) Les signaux visés par le présent paragraphe sont utilisés conformément aux dispositions du par. 2 de l’art. 13<sup>bis</sup> de la Convention.
+- a) Le signal indiquant l’entrée d’une agglomération porte le nom de l’agglomération ou le symbole représentant la silhouette d’une agglomération ou les deux à la fois. Les signaux E, 7<sup>a</sup>, E, 7<sup>b</sup>, E, 7<sup>c</sup> et E, 7<sup>d</sup> sont des exemples de signaux indiquant l’entrée d’une agglomération.
+- b) Le signal indiquant la fin d’une agglomération est identique sauf qu’il est traversé par une barre oblique de couleur rouge ou constitué de lignes parallèles de couleur rouge allant du coin supérieur droit au coin inférieur gauche. Les signaux E, 8<sup>a</sup>, E, 8<sup>b</sup>, E, 8<sup>c</sup> et E, 8<sup>d</sup> sont des exemples de signaux indiquant la fin d’une agglomération.
+- Par dérogation aux dispositions du par. 1 de l’art. 6 de la Convention, ces signaux peuvent être placés au revers des signaux de localisation d’une agglomération.
+- c) Les signaux visés par le présent paragraphe sont utilisés conformément aux dispositions du par. 2 de l’art. 13<sup>bis</sup> de la Convention.
 
 #### 8. Signaux à validité zonale
 
-a) Début de zone
-
-- i) Pour indiquer qu’un signal s’applique à toutes les routes situées dans une zone donnée (validité zonale), le signal est représenté sur un panneau rectangulaire à fond clair. Le mot «Zone» ou l’équivalent dans la langue du pays intéressé pourra figurer sur le panneau au-dessus ou au-dessous du signal. Des informations précises sur les restrictions, interdictions ou obligations transmises par le signal pourront figurer sur le panneau, au-dessous du signal, ou sur un panneau additionnel.
-- Les signaux s’appliquant à toutes les routes situées dans une zone donnée (validité zonale) sont installés sur toutes les routes accédant à la zone en question. La zone devra de préférence ne comporter que des routes présentant des caractéristiques homogènes.
-- ii) Les signaux E, 9<sup>a</sup>, E, 9<sup>b</sup>, E, 9<sup>c</sup> et E, 9<sup>d</sup> sont des exemples de signaux s’appliquant à toutes les routes situées dans une zone donnée (validité zonale):
-- E, 9<sup>a</sup> – Zone où le stationnement est interdit;
-- E, 9<sup>b</sup> – Zone où le stationnement est interdit à certaines périodes;
-- E, 9<sup>c</sup> – Zone de parcage;
-- E, 9<sup>d</sup> – Zone de vitesse maximale.
-
-b) Fin de zone
-
-- i) Pour annoncer la sortie d’une zone, marquée d’un signal à validité zonale, on représentera le même signal que celui qui est installé à l’entrée de la zone en question, mais il sera gris sur un panneau rectangulaire à fond clair. Une bande diagonale noire ou gris foncé ou une série de traits parallèles noirs ou gris formant une telle bande surchargera le panneau en descendant de la droite vers la gauche.
-- Des signaux de fin de zone sont installés sur toutes les routes susceptibles d’être empruntées pour quitter la zone en question.
-- ii) Les signaux E, 10<sup>a</sup>, E, 10<sup>b</sup>, E, 10<sup>c</sup> et E, 10<sup>d</sup> sont des exemples de signaux indiquant la fin d’une zone dans laquelle un signal de réglementation s’applique à toutes les routes (validité zonale):
-- E, 10<sup>a</sup> – Fin de zone où le stationnement est interdit;
-- E, 10<sup>b</sup> – Fin de zone où le stationnement est interdit à certaines périodes;
-- E, 10<sup>c</sup> – Fin de zone de parcage;
-- E, 10<sup>d</sup> – Fin de zone de vitesse maximale.
+- a) Début de zone
+  - i) Pour indiquer qu’un signal s’applique à toutes les routes situées dans une zone donnée (validité zonale), le signal est représenté sur un panneau rectangulaire à fond clair. Le mot «Zone» ou l’équivalent dans la langue du pays intéressé pourra figurer sur le panneau au-dessus ou au-dessous du signal. Des informations précises sur les restrictions, interdictions ou obligations transmises par le signal pourront figurer sur le panneau, au-dessous du signal, ou sur un panneau additionnel.
+  - Les signaux s’appliquant à toutes les routes situées dans une zone donnée (validité zonale) sont installés sur toutes les routes accédant à la zone en question. La zone devra de préférence ne comporter que des routes présentant des caractéristiques homogènes.
+  - ii) Les signaux E, 9<sup>a</sup>, E, 9<sup>b</sup>, E, 9<sup>c</sup> et E, 9<sup>d</sup> sont des exemples de signaux s’appliquant à toutes les routes situées dans une zone donnée (validité zonale):
+  - E, 9<sup>a</sup> – Zone où le stationnement est interdit;
+  - E, 9<sup>b</sup> – Zone où le stationnement est interdit à certaines périodes;
+  - E, 9<sup>c</sup> – Zone de parcage;
+  - E, 9<sup>d</sup> – Zone de vitesse maximale.
+- b) Fin de zone
+  - i) Pour annoncer la sortie d’une zone, marquée d’un signal à validité zonale, on représentera le même signal que celui qui est installé à l’entrée de la zone en question, mais il sera gris sur un panneau rectangulaire à fond clair. Une bande diagonale noire ou gris foncé ou une série de traits parallèles noirs ou gris formant une telle bande surchargera le panneau en descendant de la droite vers la gauche.
+  - Des signaux de fin de zone sont installés sur toutes les routes susceptibles d’être empruntées pour quitter la zone en question.
+  - ii) Les signaux E, 10<sup>a</sup>, E, 10<sup>b</sup>, E, 10<sup>c</sup> et E, 10<sup>d</sup> sont des exemples de signaux indiquant la fin d’une zone dans laquelle un signal de réglementation s’applique à toutes les routes (validité zonale):
+  - E, 10<sup>a</sup> – Fin de zone où le stationnement est interdit;
+  - E, 10<sup>b</sup> – Fin de zone où le stationnement est interdit à certaines périodes;
+  - E, 10<sup>c</sup> – Fin de zone de parcage;
+  - E, 10<sup>d</sup> – Fin de zone de vitesse maximale.
 
 #### 9. Signaux annonçant l’entrée ou la sortie d’un tunnel où s’appliquent des règles particulières
 
-a) Le signal E, 11<sup>a</sup> «Tunnel» désigne un tronçon de route qui passe dans un tunnel et sur lequel s’appliquent des règles particulières. Il est placé à l’endroit à partir duquel ces règles s’appliquent.
-
-b) Pour avertir les usagers à l’avance, le signal E, 11<sup>a</sup> peut en plus être placé à une distance adéquate avant l’endroit où les règles particulières s’appliquent; ce signal doit porter, soit dans sa partie inférieure, soit sur un panneau additionnel H, 1 tel que décrit à la section H de la présente annexe, la distance entre son point d’implantation et l’endroit à partir duquel ces règles particulières s’appliquent.
-
-c) Un signal E, 11<sup>b</sup> «Fin de tunnel» peut être placé à l’endroit à partir duquel les règles particulières ne s’appliquent plus.
+- a) Le signal E, 11<sup>a</sup> «Tunnel» désigne un tronçon de route qui passe dans un tunnel et sur lequel s’appliquent des règles particulières. Il est placé à l’endroit à partir duquel ces règles s’appliquent.
+- b) Pour avertir les usagers à l’avance, le signal E, 11<sup>a</sup> peut en plus être placé à une distance adéquate avant l’endroit où les règles particulières s’appliquent; ce signal doit porter, soit dans sa partie inférieure, soit sur un panneau additionnel H, 1 tel que décrit à la section H de la présente annexe, la distance entre son point d’implantation et l’endroit à partir duquel ces règles particulières s’appliquent.
+- c) Un signal E, 11<sup>b</sup> «Fin de tunnel» peut être placé à l’endroit à partir duquel les règles particulières ne s’appliquent plus.
 
 #### 10. Signal «Passage pour piétons»
 
-a) Le signal E, 12<sup>a</sup> «Passage pour piétons» est employé pour indiquer aux piétons et aux conducteurs l’aplomb d’un passage pour piétons. Le fond du panneau est de couleur bleue ou noire, le triangle est blanc ou jaune et le symbole est noir ou bleu foncé; le symbole est le symbole A, 12.
-
-b) Toutefois, le signal E, 12<sup>b</sup>, en forme de pentagone irrégulier, à fond bleu et symbole blanc, ou le signal E, 12<sup>c</sup>, à fond foncé et symbole blanc, pourront aussi être utilisés.
+- a) Le signal E, 12<sup>a</sup> «Passage pour piétons» est employé pour indiquer aux piétons et aux conducteurs l’aplomb d’un passage pour piétons. Le fond du panneau est de couleur bleue ou noire, le triangle est blanc ou jaune et le symbole est noir ou bleu foncé; le symbole est le symbole A, 12.
+- b) Toutefois, le signal E, 12<sup>b</sup>, en forme de pentagone irrégulier, à fond bleu et symbole blanc, ou le signal E, 12<sup>c</sup>, à fond foncé et symbole blanc, pourront aussi être utilisés.
 
 #### 11. Signal «Hôpital»
 
-a) Ce signal est employé pour indiquer aux conducteurs de véhicules qu’il convient de prendre les précautions que réclame la proximité d’établissements médicaux, en particulier d’éviter le bruit dans la mesure du possible. Il y a deux modèles pour ce signal: E, 13<sup>a</sup> et E, 13<sup>b</sup>.
-
-b) La croix rouge qui figure dans le signal E, 13<sup>b</sup> peut être remplacée par l’un des symboles visés au paragraphe 1 de la sous-section II de la section F.
+- a) Ce signal est employé pour indiquer aux conducteurs de véhicules qu’il convient de prendre les précautions que réclame la proximité d’établissements médicaux, en particulier d’éviter le bruit dans la mesure du possible. Il y a deux modèles pour ce signal: E, 13<sup>a</sup> et E, 13<sup>b</sup>.
+- b) La croix rouge qui figure dans le signal E, 13<sup>b</sup> peut être remplacée par l’un des symboles visés au paragraphe 1 de la sous-section II de la section F.
 
 #### 12. Signal «Parcage»
 
-a) Le signal E, 14<sup>a</sup> «Parcage», qui peut être placé parallèlement à l’axe de la route, indique les emplacements où le parcage (stationnement) des véhicules est autorisé. Le panneau est carré. Il portera la lettre ou l’idéogramme utilisé dans l’État intéressé pour indiquer «Parcage». Ce signal est sur fond bleu.
-
-b) La direction de l’emplacement du parcage ou les catégories de véhicules auxquelles est affecté l’emplacement peuvent être indiquées sur le signal proprement dit ou sur une plaque additionnelle placée sous le signal. De telles inscriptions peuvent également limiter la durée du parcage autorisé ou préciser qu’un transport en commun est accessible à partir du parc de stationnement à l’aide d’un signe «+» suivi de l’indication du moyen de transport spécifié, soit à l’aide d’une mention littérale, soit à l’aide d’un symbole.
-
-Les signaux E, 14<sup>b</sup> et E, 14<sup>c</sup> sont des exemples pour la signalisation d’un parc de stationnement plus particulièrement destiné aux véhicules dont les conducteurs veulent utiliser un moyen de transport en commun.
+- a) Le signal E, 14<sup>a</sup> «Parcage», qui peut être placé parallèlement à l’axe de la route, indique les emplacements où le parcage (stationnement) des véhicules est autorisé. Le panneau est carré. Il portera la lettre ou l’idéogramme utilisé dans l’État intéressé pour indiquer «Parcage». Ce signal est sur fond bleu.
+- b) La direction de l’emplacement du parcage ou les catégories de véhicules auxquelles est affecté l’emplacement peuvent être indiquées sur le signal proprement dit ou sur une plaque additionnelle placée sous le signal. De telles inscriptions peuvent également limiter la durée du parcage autorisé ou préciser qu’un transport en commun est accessible à partir du parc de stationnement à l’aide d’un signe «+» suivi de l’indication du moyen de transport spécifié, soit à l’aide d’une mention littérale, soit à l’aide d’un symbole.
+- Les signaux E, 14<sup>b</sup> et E, 14<sup>c</sup> sont des exemples pour la signalisation d’un parc de stationnement plus particulièrement destiné aux véhicules dont les conducteurs veulent utiliser un moyen de transport en commun.
 
 #### 13. Signaux annonçant un arrêt d’autobus ou de tramway
 
@@ -1247,9 +1167,8 @@ Exemples de signaux de présignalisation directionnelle: G, 1<sup>a</sup>, G, 1<
 
 #### 2. Cas particuliers
 
-a) Exemples de signaux de présignalisation pour une «Route sans issue»: G, 2<sup>a</sup> et G, 2<sup>b</sup>.
-
-b) Exemple de signal de présignalisation pour l’itinéraire à suivre pour aller à gauche dans le cas où le virage à gauche est interdit à l’intersection suivante: G, 3.
+- a) Exemples de signaux de présignalisation pour une «Route sans issue»: G, 2<sup>a</sup> et G, 2<sup>b</sup>.
+- b) Exemple de signal de présignalisation pour l’itinéraire à suivre pour aller à gauche dans le cas où le virage à gauche est interdit à l’intersection suivante: G, 3.
 
 *Note*– Il est possible d’ajouter sur les signaux de présignalisation G, 1 la reproduction d’autres signaux informant les usagers de la route des particularités du parcours ou du mode de circulation (par exemple signaux A, 2, A, 5, C, 3<sup>e</sup>, C, 6, E, 5<sup>a</sup>, F, 2).
 
@@ -1295,19 +1214,13 @@ La bordure du signal et sa partie supérieure sont bleues; le nom du pays et le 
 
 #### 5. Signal «Praticabilité de la route»
 
-a) Le signal G, 15 «Praticabilité de la route» est employé pour indiquer si une route de montagne, notamment au passage d’un col, est ouverte ou fermée; il est placé à l’entrée de la route ou des routes menant au passage en cause.
-
-Le nom du passage (du col) est inscrit en blanc. Dans le signal, le toponyme «Furka» est donné à titre d’exemple.
-
-Les panneaux 1, 2 et 3 sont amovibles.
-
-b) Si le passage est fermé, le panneau 1 est de couleur rouge et porte l’inscription «Fermé»; si le passage est ouvert, il est de couleur verte et porte l’inscription «Ouvert». Les inscriptions sont en blanc et, de préférence, en plusieurs langues.
-
-c) Les panneaux 2 et 3 sont à fond blanc avec inscriptions et symboles en noir.
-
-Si le passage est ouvert, le panneau 3 ne porte aucune indication et le panneau 2, selon l’état de la route, ou bien ne porte aucune indication, ou bien montre le signal D, 9 «Chaînes à neige obligatoires», ou le symbole G, 16 «Chaînes ou pneumatiques à neige recommandés»; ce symbole doit être noir.
-
-Si le passage est fermé, le panneau 3 porte le nom de la localité jusqu’à laquelle la route est ouverte et le panneau 2 porte, selon l’état de la route, soit l’inscription «Ouvert jusqu’à», soit le symbole G, 16, soit le signal D, 9.
+- a) Le signal G, 15 «Praticabilité de la route» est employé pour indiquer si une route de montagne, notamment au passage d’un col, est ouverte ou fermée; il est placé à l’entrée de la route ou des routes menant au passage en cause.
+- Le nom du passage (du col) est inscrit en blanc. Dans le signal, le toponyme «Furka» est donné à titre d’exemple.
+- Les panneaux 1, 2 et 3 sont amovibles.
+- b) Si le passage est fermé, le panneau 1 est de couleur rouge et porte l’inscription «Fermé»; si le passage est ouvert, il est de couleur verte et porte l’inscription «Ouvert». Les inscriptions sont en blanc et, de préférence, en plusieurs langues.
+- c) Les panneaux 2 et 3 sont à fond blanc avec inscriptions et symboles en noir.
+- Si le passage est ouvert, le panneau 3 ne porte aucune indication et le panneau 2, selon l’état de la route, ou bien ne porte aucune indication, ou bien montre le signal D, 9 «Chaînes à neige obligatoires», ou le symbole G, 16 «Chaînes ou pneumatiques à neige recommandés»; ce symbole doit être noir.
+- Si le passage est fermé, le panneau 3 porte le nom de la localité jusqu’à laquelle la route est ouverte et le panneau 2 porte, selon l’état de la route, soit l’inscription «Ouvert jusqu’à», soit le symbole G, 16, soit le signal D, 9.
 
 #### 6. Signal «Vitesse conseillée»
 
@@ -1325,9 +1238,8 @@ Le symbole peut varier selon l’emplacement de la voie de détresse par rapport
 
 #### 9. Signaux annonçant une passerelle ou un passage souterrain pour piétons
 
-a) Le signal G, 20 est utilisé pour indiquer aux piétons une passerelle ou un passage souterrain.
-
-b) Le signal G, 21 est utilisé pour indiquer une passerelle ou un passage souterrain sans marches. Le symbole correspondant aux personnes handicapées peut aussi être utilisé sur ce signal.
+- a) Le signal G, 20 est utilisé pour indiquer aux piétons une passerelle ou un passage souterrain.
+- b) Le signal G, 21 est utilisé pour indiquer une passerelle ou un passage souterrain sans marches. Le symbole correspondant aux personnes handicapées peut aussi être utilisé sur ce signal.
 
 #### 10. Signaux annonçant une sortie d’autoroute
 
@@ -1335,11 +1247,9 @@ Les signaux G, 22<sup>a</sup>, G, 22<sup>b</sup> et G, 22<sup>c</sup> sont des e
 
 #### 11. Signaux annonçant les issues de secours
 
-a) Les signaux G, 23<sup>a</sup> et G, 23<sup>b</sup> indiquent l’emplacement des issues de secours.
-
-b) Les signaux G, 24<sup>a</sup>, G, 24<sup>b</sup> et G, 24<sup>c</sup> sont des exemples pour indiquer la direction et la distance vers les issues de secours les plus proches. Dans les tunnels, ils ne doivent pas être distants les uns des autres de plus de 50 m et doivent être placés sur les parois à une hauteur de 1 m à 1,5 m.
-
-c) Les signaux G, 23 et G, 24 ont un fond de couleur verte et les symboles, les flèches et les indications des distances sont blanches ou de couleur claire.
+- a) Les signaux G, 23<sup>a</sup> et G, 23<sup>b</sup> indiquent l’emplacement des issues de secours.
+- b) Les signaux G, 24<sup>a</sup>, G, 24<sup>b</sup> et G, 24<sup>c</sup> sont des exemples pour indiquer la direction et la distance vers les issues de secours les plus proches. Dans les tunnels, ils ne doivent pas être distants les uns des autres de plus de 50 m et doivent être placés sur les parois à une hauteur de 1 m à 1,5 m.
+- c) Les signaux G, 23 et G, 24 ont un fond de couleur verte et les symboles, les flèches et les indications des distances sont blanches ou de couleur claire.
 
 ## Section H Panneaux additionnels
 
@@ -1488,7 +1398,7 @@ Le marquage des voies réservées à certaines catégories de véhicules sera r�
 
 ### E. Passages pour cyclistes
 
-38. Les passages pour cyclistes devraient être indiqués au moyen de deux lignes discontinues. Ces lignes discontinues seraient constituées de préférence par des blocs carrés de (0,40 à 0,60)x(0,40 à 0,60)m[16–24)x(16–24) pouces]. La distance entre ces blocs devrait être de 0,40 à 0,60 m (16–24 pouces). La largeur du passage ne devrait pas être inférieure à 1,80 m (6 pieds). Les plots et les clous ne sont pas recommandés.
+38. Les passages pour cyclistes devraient être indiqués au moyen de deux lignes discontinues. Ces lignes discontinues seraient constituées de préférence par des blocs carrés de (0,40 à 0,60) × (0,40 à 0,60) m[16–24) × (16–24) pouces]. La distance entre ces blocs devrait être de 0,40 à 0,60 m (16–24 pouces). La largeur du passage ne devrait pas être inférieure à 1,80 m (6 pieds). Les plots et les clous ne sont pas recommandés.
 
 ## Chapitre IV Autres marques
 
@@ -1603,7 +1513,7 @@ Annexe 3
 | [Bild] H 3<sup>a</sup> | [Bild] H 3<sup>b</sup> | [Bild] H 3<sup>c</sup> |  |
 | [Bild] H 4<sup>a</sup> | [Bild] H 4<sup>b</sup> | [Bild] H 4<sup>c</sup> |  |
 | [Bild] H 5<sup>a</sup> | [Bild] H 5<sup>b</sup> | [Bild] H 6 |  |
-| [Bild] H 7 | [Bild] [Bild] H 8 | [Bild] H 9 |  |
+| [Bild] H 7 | [Bild] H 8 | [Bild] H 9 |  |
 
 Légende des couleurs
 
@@ -1615,7 +1525,7 @@ Légende des couleurs
 
 [Bild] = vert
 
-[Bild]= orange
+[Bild] = orange
 
 [Bild] = rouge
 
@@ -1625,11 +1535,11 @@ Légende des couleurs
 
 ## Diagrammes de l’annexe 2
 
-### Diagramme 1 a
+### Diagramme 1a
 
 [Bild]
 
-### Diagramme 1 b
+### Diagramme 1b
 
 [Bild]
 
@@ -1653,31 +1563,31 @@ Légende des couleurs
 
 [Bild]
 
-### Diagrammes 7a - 8 d
+### Diagrammes 7a–8d
 
 [Bild]
 
-### Diagrammes 9 - 10 b
+### Diagrammes 9–10b
 
 [Bild]
 
-### Diagrammes 11 a - 11 c
-
-[Bild]
-
-[Bild]
-
-### Diagrammes 12 - 15
+### Diagrammes 11a–11c
 
 [Bild]
 
 [Bild]
 
+### Diagrammes 12–15
+
+[Bild]
+
 [Bild]
 
 [Bild]
 
-### Diagrammes 16 - 18
+[Bild]
+
+### Diagrammes 16–18
 
 [Bild]
 
@@ -1729,22 +1639,24 @@ Légende des couleurs
 
 [Bild]
 
-Champ d’application le 2 juin 2020
+Champ d’application le 20 juin 2023
 
-| États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 6 février | 2004 A | 6 février | 2005 |
 | Allemagne* | 3 août | 1978 | 3 août | 1979 |
+| Arabie Saoudite* | 31 mars | 2022 A | 31 mars | 2023 |
 | Arménie** | 28 juin | 2018 A | 28 juin | 2019 |
 | Autriche* | 11 août | 1981 | 11 août | 1982 |
 | Azerbaïdjan* | 22 février | 2011 A | 22 février | 2012 |
 | Bahreïn | 4 mai | 1973 A | 6 juin | 1978 |
 | Bélarus* | 18 juin | 1974 | 6 juin | 1978 |
 | Belgique* | 16 novembre | 1988 | 16 novembre | 1989 |
+| Bénin | 7 juillet | 2022 A | 7 juillet | 2023 |
 | Bosnie et Herzégovine | 12 janvier | 1994 S | 6 mars | 1992 |
 | Bulgarie* | 28 décembre | 1978 | 28 décembre | 1979 |
 | Chili | 27 décembre | 1974 | 6 juin | 1978 |
-| Chypre<sup>*</sup> | 16 août | 2016 A | 16 août | 2017 |
+| Chypre* | 16 août | 2016 A | 16 août | 2017 |
 | Congo (Kinshasa)* | 25 juillet | 1977 A | 25 juillet | 1978 |
 | Côte d’Ivoire* | 24 juillet | 1985 A | 24 juillet | 1986 |
 | Croatie | 2 novembre | 1993 S | 8 octobre | 1991 |
@@ -1771,6 +1683,7 @@ Champ d’application le 2 juin 2020
 | Lituanie* | 20 novembre | 1991 A | 20 novembre | 1992 |
 | Luxembourg* | 25 novembre | 1975 | 6 juin | 1978 |
 | Macédoine du Nord | 20 décembre | 1999 S | 17 novembre | 1991 |
+| Maldives | 9 janvier | 2023 A | 9 janvier | 2024 |
 | Maroc* | 29 décembre | 1982 A | 29 décembre | 1983 |
 | Moldova | 8 octobre | 2015 A | 8 octobre | 2016 |
 | Mongolie | 19 décembre | 1997 A | 19 décembre | 1998 |
@@ -1778,6 +1691,7 @@ Champ d’application le 2 juin 2020
 | Myanmar* | 26 juin | 2019 A | 26 juin | 2020 |
 | Nigéria | 3 février | 2011 A | 3 février | 2012 |
 | Norvège* | 1<sup>er</sup> avril | 1985 | 1<sup>er</sup> avril | 1986 |
+| Ouganda | 23 août | 2022 A | 23 août | 2023 |
 | Ouzbékistan | 17 janvier | 1995 A | 17 janvier | 1996 |
 | Pakistan | 14 janvier | 1980 A | 14 janvier | 1981 |
 | Pays-Bas* <sup>a</sup> | 8 novembre | 2007 A | 8 novembre | 2008 |
@@ -1799,9 +1713,10 @@ Champ d’application le 2 juin 2020
 | Tadjikistan | 9 mars | 1994 A | 9 mars | 1995 |
 | Tunisie* | 5 janvier | 2004 A | 5 janvier | 2005 |
 | Turkménistan | 14 juin | 1993 A | 14 juin | 1994 |
+| Turquie<sup>*</sup> | 17 mai | 2023 A | 17 mai | 2024 |
 | Ukraine* | 12 juillet | 1974 | 6 juin | 1978 |
 | Vietnam<sup>*</sup> | 20 août | 2014 A | 20 août | 2015 |
-| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections, à l’exception des réserves et déclarations de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup>Pour le Royaume en Europe. |  |  |  |  |
+| * Réserves et déclarations.** Objections.<br>Les réserves, déclarations et objections, à l’exception des réserves et déclarations de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: https://treaties.un.org > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 Désignations en application de l’art. 46, par. 2, de la convention
 
@@ -1831,6 +1746,7 @@ Désignations en application de l’art. 46, par. 2, de la convention
 | Italie | A<sup>a</sup> | B, 2<sup>a</sup> |
 | Koweït | A<sup>a</sup> | B, 2<sup>a</sup> |
 | Lettonie | A<sup>a</sup> | B, 2<sup>a</sup> |
+| Liechtenstein | A<sup>a</sup> | B, 2<sup>a</sup> |
 | Lituanie | A<sup>a</sup> | B, 2<sup>a</sup> |
 | Luxembourg | A<sup>a</sup> | B, 2<sup>a</sup> |
 | Maroc | A<sup>a</sup> | B, 2<sup>a</sup> |
@@ -1862,21 +1778,21 @@ Réserves et déclarations
 
 *Réserves*
 
-Ad art. 13<sup>bis</sup>, par. 2, et annexe 1, section E, sous-section II, paragraphe 7
+– Ad art. 13<sup>bis</sup>, par. 2, et annexe 1, section E, sous-section II, paragraphe 7
 
-La Suisse ne se considère liée ni par l’art. 13<sup>bis</sup>, par. 2, ni par l’annexe 1, section E, sous-section II, par. 7.
+- La Suisse ne se considère liée ni par l’art. 13<sup>bis</sup>, par. 2, ni par l’annexe 1, section E, sous-section II, par. 7.
 
-Ad art. 29, par. 2, deuxième phrase, art. 26<sup>bis</sup>, par. 1, et annexe 2, chap. II, section G
+– Ad art. 29, par. 2, deuxième phrase, art. 26<sup>bis</sup>, par. 1, et annexe 2, chap. II, <br>section G
 
-La Suisse ne se considère liée ni par l’art. 29, par. 2, 2<sup>e</sup> phrase, ni par l’art. 26<sup>bis</sup>, par. 1, ni par l’annexe 2, chap. II, section G.
+- La Suisse ne se considère liée ni par l’art. 29, par. 2, 2<sup>e</sup> phrase, ni par l’art. 26<sup>bis</sup>, par. 1, ni par l’annexe 2, chap. II, section G.
 
-Ad annexe 1, section C, sous-section II, par. 4, al. a)
+– Ad annexe 1, section C, sous-section II, par. 4, al. a)
 
-La Suisse se réserve le droit d’édicter dans sa législation nationale une réglementation précisant que les signaux C, 13<sup>aa</sup> et C, 13<sup>ab</sup> n’empêchent pas les conducteurs de dépasser, également, des véhicules automobiles dont la vitesse maximale est limitée à 30 km/h.
+- La Suisse se réserve le droit d’édicter dans sa législation nationale une réglementation précisant que les signaux C, 13<sup>aa</sup> et C, 13<sup>ab</sup> n’empêchent pas les conducteurs de dépasser, également, des véhicules automobiles dont la vitesse maximale est limitée à 30 km/h.
 
-Ad art. 10, par. 6, deuxième phrase
+– Ad art. 10, par. 6, deuxième phrase
 
-La Suisse se réserve le droit de prévoir dans sa législation nationale que la présignalisation du signal B, 2 se fait à l’aide du même signal complété par un panneau additionnel H, 1, décrit à l’annexe 1, section H.
+- La Suisse se réserve le droit de prévoir dans sa législation nationale que la présignalisation du signal B, 2 se fait à l’aide du même signal complété par un panneau additionnel H, 1, décrit à l’annexe 1, section H.
 
 [^1]: Voir aussi l’Ac. européen du 1er mai 1971 (RS 0.741.201) et le Prot. du 1er mars 1973 (RS 0.741.201.2).
 [^2]: Art. 1er al. 1 let. b de l’AF du 15 déc. 1978 (RO 1993 400).
@@ -1942,6 +1858,6 @@ La Suisse se réserve le droit de prévoir dans sa législation nationale que la
 [^62]: RS 0.193.501
 [^63]: RS 0.741.21
 [^64]: RS 0.120
-[^65]: La définition de la distance de visibilité au présent paragraphe est la distance à laquelle un objet placé sur la chaussée à 1 m (3 pieds 4 pouces) au-dessus de la surface de la chaussée peut être vu par un observateur placé sur la route et dont l’œil est également situé à 1 m (3 pieds 4 pouces) au-dessus de la chaussée.
+[^65]: La définition de la distance de visibilité au présent paragraphe est la distance à laquelle un objet placé sur la chaussée à 1 m (3 pieds 4 pouces) au‑dessus de la surface de la chaussée peut être vu par un observateur placé sur la route et dont l’œil est également situé à 1 m (3 pieds 4 pouces) au‑dessus de la chaussée.
 [^66]: Le marquage indiqué dans les diagrammes 7 peut être remplacé entre A et D par une seule ligne axiale continue, sans ligne discontinue accolée, et précédée par une ligne axiale discontinue comportant au moins trois traits. Néanmoins, ce tracé simplifié doit être utilisé avec précaution et seulement dans des cas exceptionnels puisqu’il empêche sur une certaine distance le conducteur d’effectuer une manœuvre de dépassement alors même qu’il y a une distance de visibilité adéquate. Il convient d’éviter dans la mesure du possible l’emploi des deux méthodes sur le même itinéraire ou sur le même type d’itinéraires dans la même région, de crainte d’introduire une certaine confusion.
 [^67]: La vitesse d’approche qui intervient dans ce calcul est la vitesse qui n’est pas dépassée par 85 p. 100 des véhicules ou la vitesse de base si elle est supérieure.
