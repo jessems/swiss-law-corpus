@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/474"
 title: "Verordnung des BLV vom 6. August 2021 über Massnahmen gegen die Verschleppung der Afrikanischen Schweinepest im Verkehr mit den Mitgliedstaaten der Europäischen Union, Island und Norwegen"
 lang: "de"
-version: "2023-05-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/474/20230503/de/xml/fedlex-data-admin-ch-eli-cc-2021-474-20230503-de-xml-2.xml"
+version: "2023-06-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/474/20230620/de/xml/fedlex-data-admin-ch-eli-cc-2021-474-20230620-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des BLV<br>über Massnahmen gegen die Verschleppung <br>der Afrikanischen Schweinepest im Verkehr mit den Mitgliedstaaten der Europäischen Union, Island und Norwegen
 
-vom 6. August 2021 (Stand am 3. Mai 2023)
+vom 6. August 2021 (Stand am 20. Juni 2023)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 
@@ -46,7 +46,7 @@ Sie regelt die Einfuhr der folgenden Tiere und Tierprodukte aus Mitgliedstaaten 
 
 Die Einfuhr von lebenden Tieren und Tierprodukten nach Artikel 1 Absatz 2 aus den folgenden Gebieten der betroffenen Mitgliedstaaten ist verboten:
 
-- a.[^4] aus den in der Durchführungsverordnung (EU) 2023/594[^5] geregelten Sperrzonen;
+- a.[^4] aus den in der Durchführungsverordnung (EU) 2023/594[^5] geregelten Sperrzonen und infizierten Zonen;
 - b. aus den gestützt auf die Delegierte Verordnung (EU) 2020/687[^6] festgelegten infizierten Zonen und Sperrzonen.
 
 <sup>2</sup> Die Einfuhr von lebenden Wildschweinen aus dem gesamten Hoheitsgebiet von Mitgliedstaaten der EU, Island und Norwegen ist verboten.
@@ -64,14 +64,14 @@ Abweichend von Artikel 2 Absatz 1 Buchstabe a ist die Einfuhr von lebenden Tiere
 
 ###### Art. 5[^9] Einfuhr aus infizierten Zonen nach der Delegierten Verordnung (EU) 2020/687
 
-Abweichend von Artikel 2 Absatz 1 Buchstabe b ist die Einfuhr von Tierprodukten aus infizierten Zonen, die ausserhalb der in der Durchführungsverordnung (EU) 2023/594[^10] geregelten Sperrzonen liegen, erlaubt, wenn sie die infizierte Zone für den innergemeinschaftlichen Handel verlassen dürfen nach:[^11]
+Abweichend von Artikel 2 Absatz 1 Buchstabe b ist die Einfuhr von Tierprodukten aus infizierten Zonen, die ausserhalb der in der Durchführungsverordnung (EU) 2023/594[^10] geregelten Gebiete liegen, erlaubt, wenn sie die infizierte Zone für den innergemeinschaftlichen Handel verlassen dürfen nach:
 
-- a. der Delegierten Verordnung (EU) 2020/687[^12]; und
-- b. den im Anhang Ziffer 2 aufgeführten Erlassen der EU.
+- a. der Delegierten Verordnung (EU) 2020/687[^11]; und
+- b. den im Anhang Ziffer 2.1 aufgeführten Erlassen der EU.
 
-###### Art. 6[^13] Einfuhr aus Sperrzonen nach der Delegierten Verordnung (EU) 2020/687
+###### Art. 6[^12] Einfuhr aus Sperrzonen nach der Delegierten Verordnung (EU) 2020/687
 
-Abweichend von Artikel 2 Absatz 1 Buchstabe b ist die Einfuhr von Tierprodukten aus Sperrzonen, die ausserhalb der in der Durchführungsverordnung (EU) 2023/594[^14] geregelten Gebiete liegen, erlaubt, wenn sie die Sperrzone nach der Delegierten Verordnung (EU) 2020/687[^15] für den innergemeinschaftlichen Handel verlassen dürfen.
+Abweichend von Artikel 2 Absatz 1 Buchstabe b ist die Einfuhr von Tierprodukten aus Sperrzonen, die ausserhalb der in der Durchführungsverordnung (EU) 2023/594[^13] geregelten Gebiete liegen, erlaubt, wenn sie die Sperrzone nach der Delegierten Verordnung (EU) 2020/687[^14] für den innergemeinschaftlichen Handel verlassen dürfen.
 
 ###### Art. 7 Durchfuhr und Ausfuhr von freilebenden Wildschweinen
 
@@ -81,7 +81,7 @@ Abweichend von Artikel 2 Absatz 1 Buchstabe b ist die Einfuhr von Tierprodukten 
 
 ###### Art. 8 Aufhebung eines anderen Erlasses
 
-Die Verordnung des BLV vom 18. Dezember 2017[^16] über Massnahmen gegen die Verschleppung der Afrikanischen Schweinepest im Verkehr mit den Mitgliedstaaten der Europäischen Union, Island und Norwegen wird aufgehoben.
+Die Verordnung des BLV vom 18. Dezember 2017[^15] über Massnahmen gegen die Verschleppung der Afrikanischen Schweinepest im Verkehr mit den Mitgliedstaaten der Europäischen Union, Island und Norwegen wird aufgehoben.
 
 ###### Art. 9 Inkrafttreten
 
@@ -89,27 +89,29 @@ Diese Verordnung tritt am 10. August 2021 in Kraft.
 
 Anhang
 
-(Art. 3)
+(Art. 3 und 5)
 
 # Betroffene Mitgliedstaaten und Gebiete
 
-## 1 Sperrzonen nach der Durchführungsverordnung (EU) 2023/594
+## 1 Sperrzonen und infizierte Zonen nach der Durchführungsverordnung (EU) 2023/594
 
-Die Mitgliedstaaten der EU und die dort geltenden Sperrzonen nach Artikel 2 Absatz 1 Buchstabe a sind in der folgenden Durchführungsverordnung festgelegt:
+Die Mitgliedstaaten der EU und die dort geltenden Sperrzonen und infizierten Zonen nach Artikel 2 Absatz 1 Buchstabe a sind in der folgenden Durchführungsverordnung festgelegt:
 
 | EU-Grunderlass | Titel und Publikationsdatum des Grunderlasses sowie Änderungserlasse mit Publikationsdaten |
 |---|---|
-| Durchführungsverordnung (EU) 2023/594 | Durchführungsverordnung (EU) 2023/594 der Kommission vom 16. März 2023 mit besonderen Seuchenbekämpfungsmassnahmen in Bezug auf die Afrikanische Schweinepest und zur Aufhebung der Durchführungsverordnung (EU) 2021/605, ABl. L 79 vom 17.3.2023, S. 65; zuletzt geändert durch Durchführungsverordnung (EU) 2023/835, ABl. L 105 vom 20.4.2023, S. 9 |
+| Durchführungsverordnung (EU) 2023/594 | Durchführungsverordnung (EU) 2023/594 der Kommission vom 16. März 2023 mit besonderen Seuchenbekämpfungsmassnahmen in Bezug auf die Afrikanische Schweinepest und zur Aufhebung der Durchführungsverordnung (EU) 2021/605, ABl. L 79 vom 17.3.2023, S. 65; zuletzt geändert durch Durchführungsverordnung (EU) 2023/1080, ABl. L 144 vom 5.6.2023, S. 14 |
 
-Im Anhang I des obengenannten Durchführungsbeschlusses werden bestimmte Gebiete von betroffenen Mitgliedstaaten entsprechend dem Risiko der Verschleppung des Virus der Afrikanischen Schweinepest in die folgenden drei Teile eingeteilt:
+### 1.1 Sperrzonen nach Anhang I der Durchführungsverordnung (EU) 2023/594
 
-- Teil I Gebiet geregelt aufgrund des Risikos, das von einem nahegelegenen Gebiet mit infizierter Wildschweinpopulation (Teil II) ausgeht.
-- Teil II Gebiet geregelt aufgrund der infizierten Wildschweinpopulation.
-- Teil III Gebiet geregelt aufgrund von infizierten Schweinehaltungen und infizier-ter Wildschweinpopulation.
+In Anhang I der Durchführungsverordnung (EU) 2023/594 werden bestimmte Gebiete von betroffenen Mitgliedstaaten entsprechend dem Risiko der Verschleppung des Virus der Afrikanischen Schweinepest wie folgt eingeteilt:
 
-### Mitgliedstaaten mit Gebieten in Teil I
+- Sperrzone I Gebiet nach Anhang I Teil I der Durchführungsverordnung, geregelt aufgrund des Risikos, das von einer nahegelegenen Sperrzone II ausgeht.
+- Sperrzone II Gebiet nach Anhang I Teil II der Durchführungsverordnung, geregelt aufgrund der infizierten Wildschweinpopulation.
+- Sperrzone III Gebiet nach Anhang I Teil III der Durchführungsverordnung, geregelt aufgrund von infizierten Schweinehaltungen und infizierter Wildschweinpopulation.
 
-In folgenden Mitgliedstaaten der EU bestehen Gebiete nach dem Anhang I Teil I der Durchführungsverordnung (EU) 2023/594:
+### Mitgliedstaaten mit Sperrzonen I
+
+In folgenden Mitgliedstaaten der EU bestehen Sperrzonen I:
 
 Deutschland
 
@@ -131,15 +133,17 @@ Tschechien
 
 Ungarn
 
-### Mitgliedstaaten mit Gebieten in Teil II
+### Mitgliedstaaten mit Sperrzonen II
 
-In folgenden Mitgliedstaaten der EU bestehen Gebiete nach dem Anhang I Teil II der Durchführungsverordnung (EU) 2023/594:
+In folgenden Mitgliedstaaten der EU bestehen Sperrzonen II:
 
 Bulgarien
 
 Deutschland
 
 Estland
+
+Griechenland
 
 Italien
 
@@ -155,11 +159,15 @@ Tschechien
 
 Ungarn
 
-### Mitgliedstaaten mit Gebieten in Teil III
+### Mitgliedstaaten mit Sperrzonen III
 
-In folgenden Mitgliedstaaten der EU bestehen Gebiete nach dem Anhang I Teil III der Durchführungsverordnung (EU) 2023/594:
+In folgenden Mitgliedstaaten der EU bestehen Sperrzonen III:
 
 Bulgarien
+
+Deutschland
+
+Griechenland
 
 Italien
 
@@ -173,29 +181,48 @@ Rumänien
 
 Slowakei
 
-## 2 Andere infizierte Zonen
+### 1.2 Infizierte Zonen und Sperrzonen nach Anhang II der Durchführungsverordnung (EU) 2023/594
 
-Es gibt keine Mitgliedstaaten der EU mit infizierten Zonen nach der Delegierten Verordnung (EU) 2020/687[^17], die ausserhalb der unter Ziffer 1 genannten Gebiete liegen.
+In Anhang II der Durchführungsverordnung (EU) 2023/594 werden bestimmte Gebiete von betroffenen Mitgliedstaaten wie folgt eingeteilt:
 
-## 3 Andere Sperrzonen
+- Infizierte Zone Gebiet nach Anhang II Teil A der Durchführungsverordnung in einem zuvor seuchenfreien Mitgliedstaat oder einer zuvor seuchenfreien Zone nach einem Ausbruch der Afrikanischen Schweinepest bei Wildschweinen.
+- Sperrzone Gebiet nach Anhang II Teil B der Durchführungsverordnung in einem zuvor seuchenfreien Mitgliedstaat oder einer zuvor seuchenfreien Zone nach einem Ausbruch der Afrikanischen Schweinepest bei gehaltenen Schweinen.
 
-Es gibt keine Mitgliedstaaten der EU mit anderen Sperrzonen nach der Delegierten Verordnung (EU) 2020/687[^18], die ausserhalb der unter Ziffer 1 genannten Gebiete liegen.
+### Mitgliedstaaten mit infizierten Zonen
+
+In folgendem Mitgliedstaat der EU bestehen infizierte Zonen:
+
+Italien
+
+### Mitgliedstaaten mit Sperrzonen
+
+In folgendem Mitgliedstaat der EU bestehen Sperrzonen:
+
+Italien
+
+## 2 Infizierte Zonen und Sperrzonen nach der Delegierten Verordnung (EU) 2020/687
+
+### 2.1 Infizierte Zonen
+
+Es gibt keine Mitgliedstaaten der EU mit infizierten Zonen nach der Delegierten Verordnung (EU) 2020/687[^16], die ausserhalb der unter Ziffer 1 genannten Gebiete liegen.
+
+### 2.2 Sperrzonen
+
+Es gibt keine Mitgliedstaaten der EU mit Sperrzonen nach der Delegierten Verordnung (EU) 2020/687, die ausserhalb der unter Ziffer 1 genannten Gebiete liegen.
 
 [^1]: SR 916.40
 [^2]: SR 916.443.11
 [^3]: SR 817.190
-[^4]: Fassung gemäss Ziff. I der V des BLV vom 1. Mai 2023, in Kraft seit 3. Mai 2023 (AS 2023 212).
-[^5]: Durchführungsverordnung (EU) 2023/594 der Kommission vom 16. März 2023 mit besonderen Seuchenbekämpfungsmassnahmen in Bezug auf die Afrikanische Schweinepest und zur Aufhebung der Durchführungsverordnung (EU) 2021/605, ABl. L 79 vom 17.3.2023, S. 65; zuletzt geändert durch Durchführungsverordnung (EU) 2023/835, ABl. L 105 vom 20.4.2023, S. 9.
+[^4]: Fassung gemäss Ziff. I der V des BLV vom 16. Juni 2023, in Kraft seit 20. Juni 2023 (AS 2023 298).
+[^5]: Durchführungsverordnung (EU) 2023/594 der Kommission vom 16. März 2023 mit besonderen Seuchenbekämpfungsmassnahmen in Bezug auf die Afrikanische Schweinepest und zur Aufhebung der Durchführungsverordnung (EU) 2021/605, ABl. L 79 vom 17.3.2023, S. 65; zuletzt geändert durch Durchführungsverordnung (EU) 2023/1080, ABl. L 144 vom 5.6.2023, S. 14.
 [^6]: Delegierte Verordnung (EU) 2020/687 der Kommission vom 17. Dezember 2019 zur Ergänzung der Verordnung (EU) 2016/429 des Europäischen Parlaments und des Rates hinsichtlich Vorschriften für die Prävention und Bekämpfung bestimmter gelisteter Seuchen, ABl. L 174 vom 3.6.2020, S. 64; geändert durch Delegierte Verordnung (EU) 2021/1140, ABl. L 247 vom 13.7.2021, S. 50.
 [^7]: Fassung gemäss Ziff. I der V des BLV vom 1. Mai 2023, in Kraft seit 3. Mai 2023 (AS 2023 212).
 [^8]: Siehe Fussnote zu Art. 2 Abs. 1 Bst. a.
-[^9]: Fassung gemäss Ziff. I der V des BLV vom 14. Jan. 2022, in Kraft seit 15. Jan. 2022 (AS 2022 9).
+[^9]: Fassung gemäss Ziff. I der V des BLV vom 16. Juni 2023, in Kraft seit 20. Juni 2023 (AS 2023 298).
 [^10]: Siehe Fussnote zu Art. 2 Abs. 1 Bst. a.
-[^11]: Fassung gemäss Ziff. I der V des BLV vom 1. Mai 2023, in Kraft seit 3. Mai 2023 (AS 2023 212).
-[^12]: Siehe Fussnote zu Art. 2 Abs. 1 Bst. b.
-[^13]: Fassung gemäss Ziff. I der V des BLV vom 1. Mai 2023, in Kraft seit 3. Mai 2023 (AS 2023 212).
-[^14]: Siehe Fussnote zu Art. 2 Abs. 1 Bst. a.
-[^15]: Siehe Fussnote zu Art. 2 Abs. 1 Bst. b.
-[^16]: [AS 2017 7647; 2018 2327, 3455, 3901; 2020 6405; 2021 200]
-[^17]: Siehe Fussnote zu Art. 2 Abs. 1 Bst. b.
-[^18]: Siehe Fussnote zu Art. 2 Abs. 1 Bst. b.
+[^11]: Siehe Fussnote zu Art. 2 Abs. 1 Bst. b.
+[^12]: Fassung gemäss Ziff. I der V des BLV vom 1. Mai 2023, in Kraft seit 3. Mai 2023 (AS 2023 212).
+[^13]: Siehe Fussnote zu Art. 2 Abs. 1 Bst. a.
+[^14]: Siehe Fussnote zu Art. 2 Abs. 1 Bst. b.
+[^15]: [AS 2017 7647; 2018 2327, 3455, 3901; 2020 6405; 2021 200]
+[^16]: Siehe Fussnote zu Art. 2 Abs. 1 Bst. b.
