@@ -4,8 +4,8 @@ sr: "0.748.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/566"
 title: "Übereinkommen vom 28. Mai 1999 zur Vereinheitlichung bestimmter Vorschriften über die Beförderung im internationalen Luftverkehr"
 lang: "de"
-version: "2018-11-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20181121/de/xml/fedlex-data-admin-ch-eli-cc-2005-566-20181121-de-xml-2.xml"
+version: "2023-06-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20230621/de/xml/fedlex-data-admin-ch-eli-cc-2005-566-20230621-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 7. Juli 2005
 
 Inkrafttreten für die Schweiz am 5. September 2005
 
-(Stand am 21. November 2018)
+(Stand am 21. Juni 2023)
 
 Die Vertragsstaaten dieses Übereinkommens,
 
@@ -463,9 +463,9 @@ Zu diesem Übereinkommen dürfen keine Vorbehalte angebracht werden; allerdings 
 
 Geschehen zu Montreal am 28. Mai 1999 in arabischer, chinesischer, englischer, französischer, russischer und spanischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist. Dieses Übereinkommen wird im Archiv der Internationalen Zivilluftfahrt-Organisation hinterlegt; beglaubigte Abschriften werden vom Depositar allen Vertragsstaaten dieses Übereinkommens sowie allen Vertragsstaaten des Warschauer Abkommens, des Haager Protokolls, des Abkommens von Guadalajara, des Protokolls von Guatemala-Stadt und der Protokolle von Montreal übermittelt.
 
-*(Es folgen die Unterschriften)*
+(Es folgen die Unterschriften)
 
-Geltungsbereich am 21. November 2018
+Geltungsbereich am 21. Juni 2023
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -478,17 +478,19 @@ Geltungsbereich am 21. November 2018
 | Äthiopien | 23. April | 2014 B | 22. Juni | 2014 |
 | Australien | 25. November | 2008 | 24. Januar | 2009 |
 | Bahrain | 2. Februar | 2001 B | 4. November | 2003 |
+| Bangladesch | 2. September | 2022 | 1. November | 2022 |
 | Barbados | 2. Januar | 2002 B | 4. November | 2003 |
 | Belgien* | 29. April | 2004 | 28. Juni | 2004 |
-| Belize | 28. Mai | 1999 | 4. November | 2003 |
+| Belize | 25. August | 1999 | 4. November | 2003 |
 | Benin | 30. März | 2004 | 29. Mai | 2004 |
 | Bolivien | 6. Mai | 2015 | 5. Juli | 2015 |
 | Bosnien und Herzegowina | 9. März | 2007 B | 8. Mai | 2007 |
 | Botsuana | 28. März | 2001 B | 4. November | 2003 |
 | Brasilien | 19. Mai | 2006 | 18. Juli | 2006 |
+| Brunei<sup>*</sup> | 18. März | 2020 B | 17. Mai | 2020 |
 | Bulgarien | 10. November | 2003 B | 9. Januar | 2004 |
 | Burkina Faso | 25. Juni | 2013 | 24. August | 2013 |
-| Chile* | 19. März | 2009 | 19. Mai | 2009 |
+| Chile<sup>*</sup> | 19. März | 2009 | 18. Mai | 2009 |
 | China <sup>a</sup> | 1. Juni | 2005 | 31. Juli | 2005 |
 | Macau | 1. Juni | 2005 | 31. Juli | 2005 |
 | Cook-Inseln | 22. Mai | 2007 B | 21. Juli | 2007 |
@@ -500,6 +502,7 @@ Geltungsbereich am 21. November 2018
 | Ecuador | 27. Juni | 2006 B | 26. August | 2006 |
 | El Salvador | 7. November | 2007 B | 6. Januar | 2008 |
 | Estland | 10. April | 2003 | 4. November | 2003 |
+| Eswatini | 23. November | 2016 | 22. Januar | 2017 |
 | Europäische Union* | 29. April | 2004 | 28. Juni | 2004 |
 | Fidschi | 10. November | 2015 B | 9. Januar | 2016 |
 | Finnland* | 29. April | 2004 | 28. Juni | 2004 |
@@ -509,7 +512,7 @@ Geltungsbereich am 21. November 2018
 | Georgien | 20. Dezember | 2010 B | 18. Februar | 2011 |
 | Ghana | 4. Juni | 2018 | 3. August | 2018 |
 | Griechenland | 22. Juli | 2002 | 4. November | 2003 |
-| Guatemala* | 7. Juni | 2016 B | 5. August | 2016 |
+| Guatemala<sup>*</sup> | 7. Juni | 2016 B | 6. August | 2016 |
 | Guyana | 23. Dezember | 2014 B | 21. Februar | 2015 |
 | Honduras | 25. November | 2015 B | 24. Januar | 2016 |
 | Indien | 1. Mai | 2009 B | 30. Juni | 2009 |
@@ -545,21 +548,22 @@ Geltungsbereich am 21. November 2018
 | Malta | 5. Mai | 2004 | 4. Juli | 2004 |
 | Marokko | 15. April | 2010 B | 14. Juni | 2010 |
 | Mauritius | 2. Februar | 2017 | 3. April | 2017 |
-| Mazedonien | 15. Mai | 2000 B | 4. November | 2003 |
 | Mexiko | 20. November | 2000 | 4. November | 2003 |
-| Moldau | 17. März | 2009 B | 17. Mai | 2009 |
+| Moldau | 17. März | 2009 B | 16. Mai | 2009 |
 | Monaco | 18. August | 2004 | 17. Oktober | 2004 |
 | Mongolei | 5. Oktober | 2004 B | 4. Dezember | 2004 |
 | Montenegro* | 15. Januar | 2010 B | 16. März | 2010 |
-| Mosambik | 27. Januar | 2014 | 27. März | 2014 |
+| Mosambik | 27. Januar | 2014 | 28. März | 2014 |
 | Namibia | 27. September | 2001 | 4. November | 2003 |
 | Nepal* | 16. Oktober | 2018 B | 15. Dezember | 2018 |
 | Neuseeland | 18. November | 2002 | 4. November | 2003 |
 | Tokelau | 18. November | 2002 | 4. November | 2003 |
+| Nicaragua | 6. September | 2022 B | 5. November | 2022 |
 | Niederlande* | 29. April | 2004 | 28. Juni | 2004 |
-| Karibische Gebiete (Bonaire, Sint Eustatius und Saba) | 28. September | 2016 | 1. Oktober | 2016 |
+| Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 28. September | 2016 | 1. Oktober | 2016 |
 | Niger | 31. Januar | 2018 | 1. April | 2018 |
 | Nigeria | 10. Mai | 2002 | 4. November | 2003 |
+| Nordmazedonien | 15. Mai | 2000 B | 4. November | 2003 |
 | Norwegen | 29. April | 2004 B | 28. Juni | 2004 |
 | Oman | 28. Mai | 2007 B | 27. Juli | 2007 |
 | Österreich* | 29. April | 2004 B | 28. Juni | 2004 |
@@ -579,15 +583,15 @@ Geltungsbereich am 21. November 2018
 | Senegal | 7. September | 2016 | 6. November | 2016 |
 | Serbien | 3. Februar | 2010 B | 4. April | 2010 |
 | Seychellen | 13. September | 2010 B | 12. November | 2010 |
-| Sierra Leone | 25. November | 2015 | 24. Januar | 2016 |
+| Sierra Leone | 24. November | 2015 | 23. Januar | 2016 |
 | Singapur* | 17. September | 2007 B | 16. November | 2007 |
 | Slowakei | 11. Oktober | 2000 | 4. November | 2003 |
 | Slowenien | 27. März | 2002 | 4. November | 2003 |
 | Spanien* | 29. April | 2004 | 28. Juni | 2004 |
+| Sri Lanka | 19. November | 2018 B | 18. Januar | 2019 |
 | St. Vincent und die Grenadinen | 29. März | 2004 B | 28. Mai | 2004 |
 | Südafrika | 22. November | 2006 | 21. Januar | 2007 |
 | Sudan | 18. August | 2017 | 17. Oktober | 2017 |
-| Swasiland | 23. November | 2016 | 22. Januar | 2017 |
 | Syrien | 18. Juli | 2002 B | 4. November | 2003 |
 | Tansania | 11. Februar | 2003 B | 4. November | 2003 |
 | Thailand<sup>*</sup> | 3. August | 2017 B | 2. Oktober | 2017 |
@@ -598,7 +602,7 @@ Geltungsbereich am 21. November 2018
 | Tunesien | 21. September | 2018 B | 20. November | 2018 |
 | Türkei* | 25. Januar | 2011 | 26. März | 2011 |
 | Uganda | 28. November | 2017 B | 27. Januar | 2018 |
-| Ukraine | 6. März | 2009 B | 6. Mai | 2009 |
+| Ukraine | 6. März | 2009 B | 5. Mai | 2009 |
 | Ungarn | 8. November | 2004 B | 7. Januar | 2005 |
 | Uruguay | 4. Februar | 2008 | 4. April | 2008 |
 | Vanuatu | 9. November | 2005 B | 8. Januar | 2006 |
@@ -607,7 +611,7 @@ Geltungsbereich am 21. November 2018
 | Vereinigtes Königreich | 29. April | 2004 | 28. Juni | 2004 |
 | Vietnam | 27. September | 2018 B | 26. November | 2018 |
 | Zypern | 20. November | 2002 B | 4. November | 2003 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen und französischen Texte können auf der Internetseite der Internationalen Zivilluftfahrtsorganisation: www.icao.int/secretariat/legal/Pages/FR/TreatyCollection_FR.aspx eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup> Das Übereink. gilt nicht für die Besondere Verwaltungsregion (SAR) Hong Kong.<sup>b</sup> Das Übereink. gilt nicht für die Färöer. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die französischen und englischen Texte können auf der Internetseite der Internationalen Zivilluftfahrtorganisation: www.icao.int > Français > Recueil des traités > Current lists of parties to multilateral air law treaties oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, <br>3003 Bern, bezogen werden.<sup>a</sup> Das Übereink. gilt nicht für die Besondere Verwaltungsregion (SAR) Hong Kong.<sup>b</sup> Das Übereink. gilt nicht für die Färöer. |  |  |  |  |
 
 [^1]: AS 2005 4393
 [^2]: SR 0.748.410
