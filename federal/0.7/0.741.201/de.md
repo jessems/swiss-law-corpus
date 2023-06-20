@@ -4,8 +4,8 @@ sr: "0.741.201"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/604_604_604"
 title: "Europäisches Zusatzübereinkommen vom 1. Mai 1971 zum Übereinkommen über Strassenverkehrszeichen, das in Wien am 8. November 1968 zur Unterzeichnung aufgelegt wurde (mit Anhang)"
 lang: "de"
-version: "2016-12-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/604_604_604/20161229/de/xml/fedlex-data-admin-ch-eli-cc-1993-604_604_604-20161229-de-xml-2.xml"
+version: "2023-06-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/604_604_604/20230621/de/xml/fedlex-data-admin-ch-eli-cc-1993-604_604_604-20230621-de-xml-12.xml"
 format: "akn"
 ---
 
@@ -13,23 +13,23 @@ format: "akn"
 
 AS **1993**604; BBl **1978**I 1440
 
-Übersetzung*[^1]*
+Übersetzung
 
-Europäisches Zusatzübereinkommen <br>zum Übereinkommen über Strassenverkehrszeichen, <br>das in Wien am 8. November 1968 zur Unterzeichnung <br>aufgelegt wurde
+Europäisches Zusatzübereinkommen <br>zum Übereinkommen über Strassenverkehrszeichen, das in Wien am 8. November 1968 zur Unterzeichnung aufgelegt wurde
 
 Abgeschlossen in Genf am 1. Mai 1971
 
-Von der Bundesversammlung genehmigt am 15. Dezember 1978[^2]
+Von der Bundesversammlung genehmigt am 15. Dezember 1978[^1]
 
 Schweizerische Ratifikationsurkunde hinterlegt am 11. Dezember 1991
 
 In Kraft getreten für die Schweiz am 11. Dezember 1992
 
-(Stand am 29. Dezember 2016)
+(Stand am 21. Juni 2023)
 
 Die Vertragsparteien,
 
-die auch Vertragsparteien des am 8. November 1968[^3] in Wien zur Unterzeichnung aufgelegten Übereinkommens über Strassenverkehrszeichen sind,
+die auch Vertragsparteien des am 8. November 1968[^2] in Wien zur Unterzeichnung aufgelegten Übereinkommens über Strassenverkehrszeichen sind,
 
 in dem Wunsch, eine grössere Einheitlichkeit der Vorschriften über Strassenverkehrszeichen und Strassenmarkierungen in Europa herbeizuführen,
 
@@ -106,7 +106,7 @@ Dieses Zusatzübereinkommen tritt ausser Kraft, wenn zu irgendeinem Zeitpunkt di
 
 ###### Art. 10
 
-Dieses Zusatzübereinkommen ist nicht so auszulegen, als hindere es eine Vertragspartei, Massnahmen zu ergreifen, die sie für ihre innere oder äussere Sicherheit als notwendig erachtet und die mit der Charta der Vereinten Nationen[^4] vereinbar und auf die Erfordernisse der Lage beschränkt sind.
+Dieses Zusatzübereinkommen ist nicht so auszulegen, als hindere es eine Vertragspartei, Massnahmen zu ergreifen, die sie für ihre innere oder äussere Sicherheit als notwendig erachtet und die mit der Charta der Vereinten Nationen[^3] vereinbar und auf die Erfordernisse der Lage beschränkt sind.
 
 ###### Art. 11
 
@@ -489,26 +489,27 @@ Zusätzliches Zeichen C 3<sup>m</sup>
 
 Einfahrt verboten für Fahrzeuge, die mehr als eine bestimmte Menge von Sprengstoffen oder leicht entzündbaren Stoffen befördern.
 
+[Bild]
+
 Zusätzliches Zeichen C 3<sup>n</sup>
 
 Einfahrt verboten für Fahrzeuge, die mehr als eine bestimmte Menge von wasserverunreinigenden Stoffen befördern.
 
-|  | [Bild] |  |
+[Bild]
+
+| [Bild] E, 17<sup>a</sup> |  | [Bild] E, 17<sup>b</sup> |
 |---|---|---|
-| [Bild] |  | [Bild] |
-| E, 17<sup>a</sup> |  | E, 17<sup>b</sup> |
-| [Bild] | [Bild] | [Bild] |
-| F 14 | F 15 | F 16 |
+| [Bild] F 14 | [Bild] F 15 | [Bild] F 16 |
 
 Farblegende
 
 [Bild] = rot
 
-[Bild] = blau
+[Bild]= blau
 
-[Bild] = orange
+[Bild]= orange
 
-Geltungsbereich am 29. Dezember 2016
+Geltungsbereich am 21. Juni 2023
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -528,12 +529,13 @@ Geltungsbereich am 29. Dezember 2016
 | Italien | 7. Februar | 1997 B | 7. Februar | 1998 |
 | Kasachstan | 7. Juni | 2011 B | 7. Juni | 2012 |
 | Lettland | 20. November | 2001 B | 20. November | 2002 |
+| Liechtenstein* | 2. März | 2020 B | 2. März | 2021 |
 | Litauen | 31. Januar | 1992 B | 31. Januar | 1993 |
 | Luxemburg | 25. November | 1975 | 3. August | 1979 |
-| Mazedonien | 20. Dezember | 1999 N | 17. November | 1991 |
 | Moldau | 27. Oktober | 2015 B | 27. Oktober | 2016 |
 | Montenegro | 23. Oktober | 2006 N | 3. Juni | 2006 |
 | Niederlande* <sup>a</sup> | 8. November | 2007 B | 8. November | 2008 |
+| Nordmazedonien | 20. Dezember | 1999 N | 17. November | 1991 |
 | Österreich | 11. August | 1981 | 11. August | 1982 |
 | Polen* | 23. August | 1984 B | 23. August | 1985 |
 | Rumänien* | 9. Dezember | 1980 | 9. Dezember | 1981 |
@@ -543,12 +545,14 @@ Geltungsbereich am 29. Dezember 2016
 | Serbien | 12. März | 2001 N | 27. April | 1992 |
 | Slowakei* | 28. Mai | 1993 N | 1. Januar | 1993 |
 | Tschechische Republik* | 2. Juni | 1993 N | 1. Januar | 1993 |
+| Türkei* | 17. Mai | 2023 B | 17. Mai | 2024 |
+| Turkmenistan | 31. August | 2020 B | 31. August | 2021 |
 | Ukraine* | 30. Dezember | 1974 B | 3. August | 1979 |
 | Ungarn* | 16. März | 1976 | 3. August | 1979 |
 | Zypern* | 16. August | 2016 B | 16. August | 2017 |
-| <sup>*</sup> | Vorbehalte und Erklärungen |  |  |  |
-|  | Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |
-| <sup>a</sup> | Für das Königreich in Europa. |  |  |  |
+| * Vorbehalte und Erklärungen |  |  |  |  |
+| Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| <sup>a</sup> Für das Königreich in Europa. |  |  |  |  |
 
 # Vorbehalte und Erklärungen
 
@@ -566,7 +570,6 @@ Zu Ziffer 12 des Anhangs (Artikel 24 Absatz 2 des Übereinkommens)
 
 Die Schweiz behält sich das Recht vor, durch nationales Recht für Fussgängerlichtzeichen das Drei-Farben-System nach Artikel 24 Absatz 2 des Übereinkommens vorzusehen.
 
-[^1]: Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
-[^2]: Art. 1 Abs. 1 Bst. d des BB vom 15. Dez. 1978 (AS 1993 400).
-[^3]: SR 0.741.20
-[^4]: SR 0.120
+[^1]: Art. 1 Abs. 1 Bst. d des BB vom 15. Dez. 1978 (AS 1993 400).
+[^2]: SR 0.741.20
+[^3]: SR 0.120
