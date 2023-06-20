@@ -4,8 +4,8 @@ sr: "0.515.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/18/542_472_524"
 title: "Dichiarazione del 29 luglio 1899 circa l'uso di proiettili che spandono gas asfissianti o deleteri"
 lang: "it"
-version: "2015-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/18/542_472_524/20150706/it/xml/fedlex-data-admin-ch-eli-cc-18-542_472_524-20150706-it-xml-2.xml"
+version: "2023-06-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/18/542_472_524/20230621/it/xml/fedlex-data-admin-ch-eli-cc-18-542_472_524-20230621-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -13,17 +13,17 @@ format: "akn"
 
 CS **11**405; FF **1900** III 1 ediz. ted. **1900** III 73 ediz. franc.
 
-Traduzione*[^1]*
+Traduzione
 
-Dichiarazione<br>circa l’uso di proiettili<br>che spandono gas asfissianti o deleteri**<sup>[^2]</sup>**
+Dichiarazione<br>circa l’uso di proiettili<br>che spandono gas asfissianti o deleteri<sup>[^1]</sup>
 
-Data il 29 luglio 1899<br>Approvata dall’Assemblea federale il 10 dicembre 1900[^3]<br>Istrumento di ratificazione depositato dalla Svizzera il 29 dicembre 1900
+Data il 29 luglio 1899<br>Approvata dall’Assemblea federale il 10 dicembre 1900[^2]<br>Istrumento di ratificazione depositato dalla Svizzera il 29 dicembre 1900
 
-(Stato 6 luglio 2015)
+(Stato 21 giugno 2023)
 
 I sottoscritti, Plenipotenziari delle Potenze rappresentate alla Conferenza<br>Internazionale della Pace all’Aja debitamente a ciò autorizzati dai loro Governi,
 
-inspirandosi a’ sentimenti espressi nella Dichiarazione di Pietroburgo del 29 novembre/11 dicembre 1868[^4],
+inspirandosi a’ sentimenti espressi nella Dichiarazione di Pietroburgo del 29 novembre/11 dicembre 1868[^3],
 
 dichiarano:
 
@@ -51,9 +51,9 @@ Fatto all’Aja, il 29 luglio 1899, in un solo esemplare che rimarrà in deposit
 
 (Seguono le firme)
 
-Campo d’applicazione il 6 luglio 2015
+Campo d’applicazione il 21 giugno 2023
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Austria | 4 settembre | 1900 | 4 settembre | 1900 |
 | Belarus | 4 giugno | 1962 S | 4 giugno | 1962 |
@@ -67,6 +67,7 @@ Campo d’applicazione il 6 luglio 2015
 | Germania | 4 settembre | 1900 | 4 settembre | 1900 |
 | Giappone | 6 ottobre | 1900 | 6 ottobre | 1900 |
 | Grecia | 4 aprile | 1901 | 4 aprile | 1901 |
+| India | 29 luglio | 1950 S | 15 agosto | 1947 |
 | Iran | 4 settembre | 1900 | 4 settembre | 1900 |
 | Italia | 4 settembre | 1900 | 4 settembre | 1900 |
 | Lussemburgo | 12 luglio | 1901 | 12 luglio | 1901 |
@@ -77,7 +78,7 @@ Campo d’applicazione il 6 luglio 2015
 | Paesi Bassi | 4 settembre | 1900 | 4 settembre | 1900 |
 | Aruba | 4 settembre | 1900 | 4 settembre | 1900 |
 | Curaçao | 4 settembre | 1900 | 4 settembre | 1900 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 4 settembre | 1900 | 4 settembre | 1900 |
+| Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 4 settembre | 1900 | 4 settembre | 1900 |
 | Sint Maarten | 4 settembre | 1900 | 4 settembre | 1900 |
 | Pakistan | 5 agosto | 1950 S | 5 agosto | 1950 |
 | Portogallo | 4 settembre | 1900 | 4 settembre | 1900 |
@@ -94,7 +95,6 @@ Campo d’applicazione il 6 luglio 2015
 | Ucraina | 29 maggio | 2015 S | 24 agosto | 1991 |
 | Ungheria | 4 settembre | 1900 | 4 settembre | 1900 |
 
-[^1]: Dal testo originale francese.
-[^2]: Trattasi della Dichiarazione n. IV 2 firmata alla Conferenza per la pace all’Aja, del 1899. L’atto finale di questa Conferenza è pubblicato in RS 0.193.211 in fine.
-[^3]: N. I 4 del DF del 10 dic. 1900 (RU 18 433).
-[^4]: RS 0.515.101
+[^1]: Trattasi della Dichiarazione n. IV 2 firmata alla Conferenza per la pace all’Aja, del 1899. L’atto finale di questa Conferenza è pubblicato in RS 0.193.211 in fine.
+[^2]: N. I 4 del DF del 10 dic. 1900 (RU 18 433).
+[^3]: RS 0.515.101

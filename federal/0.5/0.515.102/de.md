@@ -4,8 +4,8 @@ sr: "0.515.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/18/542_472_524"
 title: "Erklärung vom 29. Juli 1899 betreffend die Verwendung von Geschossen, die erstickende oder giftige Gase verbreiten"
 lang: "de"
-version: "2015-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/18/542_472_524/20150706/de/xml/fedlex-data-admin-ch-eli-cc-18-542_472_524-20150706-de-xml-2.xml"
+version: "2023-06-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/18/542_472_524/20230621/de/xml/fedlex-data-admin-ch-eli-cc-18-542_472_524-20230621-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -13,17 +13,17 @@ format: "akn"
 
 BS **11** 428; BBl **1900** III 1
 
-Übersetzung*[^1]*
+Übersetzung
 
-Erklärung <br>betreffend die Verwendung von Geschossen, <br>die erstickende oder giftige Gase verbreiten**<sup>[^2]</sup>**
+Erklärung <br>betreffend die Verwendung von Geschossen, <br>die erstickende oder giftige Gase verbreiten<sup>[^1]</sup>
 
-Abgegeben am 29. Juli 1899 <br>Von der Bundesversammlung genehmigt am 10. Dezember 1900[^3] <br>Schweizerische Ratifikationsurkunde hinterlegt am 29. Dezember 1900
+Abgegeben am 29. Juli 1899 <br>Von der Bundesversammlung genehmigt am 10. Dezember 1900[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 29. Dezember 1900
 
-(Stand am 6. Juli 2015)
+(Stand am 21. Juni 2023)
 
 Die unterzeichneten Bevollmächtigten der auf der internationalen <br>Friedenskonferenz in Den Haag vertretenen Mächte, von ihren Regierungen zu diesem Zwecke gehörig ermächtigt,
 
-von dem Gedanken geleitet, welcher in der Deklaration von St. Petersburg vom 29. November/ 11. Dezember 1868[^4] Ausdruck gefunden hat,
+von dem Gedanken geleitet, welcher in der Deklaration von St. Petersburg vom 29. November / 11. Dezember 1868[^3] Ausdruck gefunden hat,
 
 erklären:
 
@@ -51,9 +51,9 @@ Ausgefertigt in Den Haag, den neunundzwanzigsten Juli achtzehnhundertneunundneun
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 6. Juli 2015
+Geltungsbereich am 21. Juni 2023
 
-| Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation <br>Beitritt (B) <br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Äthiopien | 9. August | 1935 B | 9. August | 1935 |
 | Belarus | 4. Juni | 1962 N | 4. Juni | 1962 |
@@ -65,6 +65,7 @@ Geltungsbereich am 6. Juli 2015
 | Fidschi | 26. Januar | 1973 N | 10. Oktober | 1970 |
 | Frankreich | 4. September | 1900 | 4. September | 1900 |
 | Griechenland | 4. April | 1901 | 4. April | 1901 |
+| Indien | 29. Juli | 1950 N | 15. August | 1947 |
 | Iran | 4. September | 1900 | 4. September | 1900 |
 | Italien | 4. September | 1900 | 4. September | 1900 |
 | Japan | 6. Oktober | 1900 | 6. Oktober | 1900 |
@@ -75,7 +76,7 @@ Geltungsbereich am 6. Juli 2015
 | Niederlande | 4. September | 1900 | 4. September | 1900 |
 | Aruba | 4. September | 1900 | 4. September | 1900 |
 | Curaçao | 4. September | 1900 | 4. September | 1900 |
-| Karibische Gebiete (Bonaire, Sint Eustatius und Saba) | 4. September | 1900 | 4. September | 1900 |
+| Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 4. September | 1900 | 4. September | 1900 |
 | Sint Maarten | 4. September | 1900 | 4. September | 1900 |
 | Aruba |  |  | 1. Januar | 1986 |
 | Norwegen | 4. September | 1900 | 4. September | 1900 |
@@ -95,7 +96,6 @@ Geltungsbereich am 6. Juli 2015
 | Ungarn | 4. September | 1900 | 4. September | 1900 |
 | Vereinigtes Königreich | 30. August | 1907 B | 30. August | 1907 |
 
-[^1]: Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe dieser Sammlung.
-[^2]: Es handelt sich um das im Schlussprot. unter Ziff. IV 2 abgeschlossene Abkommen an der Haager Friedenskonferenz von 1899. Das Schlussprot. dieser Konferenz siehe in SR 0.193.211 am Schluss.
-[^3]: Ziff. 14 des BB vom 10. Dez. 1900 (AS 18 448)
-[^4]: SR 0.515.101
+[^1]: Es handelt sich um das im Schlussprot. unter Ziff. IV 2 abgeschlossene Abkommen an der Haager Friedenskonferenz von 1899. Das Schlussprot. dieser Konferenz siehe in SR 0.193.211 am Schluss.
+[^2]: Ziff. 14 des BB vom 10. Dez. 1900 (AS 18 448)
+[^3]: SR 0.515.101
