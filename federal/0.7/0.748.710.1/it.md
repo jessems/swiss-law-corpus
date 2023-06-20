@@ -4,8 +4,8 @@ sr: "0.748.710.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/312_316_316"
 title: "Convenzione del 14 settembre 1963 concernente le infrazioni e taluni altri atti commessi a bordo di aeromobili"
 lang: "it"
-version: "2021-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/312_316_316/20210801/it/xml/fedlex-data-admin-ch-eli-cc-1971-312_316_316-20210801-it-xml-2.xml"
+version: "2023-06-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/312_316_316/20230621/it/xml/fedlex-data-admin-ch-eli-cc-1971-312_316_316-20230621-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,19 +15,11 @@ RU **1971** 316; FF **1970** I 33
 
 Traduzione
 
-Convenzione <br>concernente le infrazioni e taluni altri atti commessi <br>a bordo di aeromobili**[^1]**
+Convenzione <br>concernente le infrazioni e taluni altri atti commessi <br>a bordo di aeromobili[^1]
 
-Conchiusa a Tokio il 14 settembre 1963
+Conchiusa a Tokio il 14 settembre 1963<br>Firmata dalla Svizzera il 31 ottobre 1969<br>Approvata dall’Assemblea federale il 9 ottobre 1970[^2]<br>Ratificata dalla Svizzera con strumento depositato il 21 dicembre 1970<br>Entrata in vigore per la Svizzera il 21 marzo 1971
 
-Firmata dalla Svizzera il 31 ottobre 1969
-
-Approvata dall’Assemblea federale il 9 ottobre 1970[^2]
-
-Ratificata dalla Svizzera con strumento depositato il 21 dicembre 1970
-
-Entrata in vigore per la Svizzera il 21 marzo 1971
-
-(Stato 1° agosto 2021)
+(Stato 21 giugno 2023)
 
 Gli Stati partecipanti alla presente convenzione, hanno convenuto le disposizioni seguenti:
 
@@ -82,7 +74,7 @@ Senza pregiudizio per le disposizioni dell’articolo 4 e con riserva delle esig
 
 <sup>3.</sup> La presente convenzione non libera da nessuna competenza penale esercitata conformemente alle legislazioni nazionali.
 
-**Art. 3**<sup>bis</sup> *[^6]*
+**Art. 3**<sup>bis</sup> [^6]
 
 Qualora uno Stato contraente, nell’esercizio della propria competenza ai sensi dell’articolo 3, abbia ricevuto notifica o in altro modo apprenda che uno o più Stati contraenti abbiano in corso indagini o abbiano avviato procedimenti giudiziari o processuali in relazione alle stesse infrazioni o agli stessi atti, tale Stato contraente consulterà, ove opportuno, tali altri Stati contraenti al fine di coordinare le rispettive azioni. Gli obblighi di cui al presente articolo non pregiudicano in alcun modo gli obblighi derivanti per gli Stati contraenti dall’articolo 13.
 
@@ -188,7 +180,7 @@ Ciascuno Stato contraente deve permettere al comandante d’un aeromobile immatr
 
 <sup>2.</sup> Con riserva delle leggi concernenti l’entrata, l’ammissione, l’estradizione e il rinvio di persone, ciascun Stato contraente, nel territorio del quale sia stata sbarcata una persona conformemente alle disposizioni dell’articolo 8 paragrafo 1 o consegnata conformemente all’articolo 9 paragrafo 1 o, ancora, sbarcata per la perpetrazione d’un atto di cui all’articolo 11 paragrafo 1, concede a quest’ultima persona un trattamento che, per quanto concerne la protezione e la sicurezza, non risulti meno favorevole di quello concesso ai propri cittadini in casi analoghi.
 
-**Art. 15**<sup>bis</sup>*[^13]*
+**Art. 15**<sup>bis</sup>[^13]
 
 <sup>1.</sup>
 
@@ -217,7 +209,7 @@ Ciascuno Stato contraente è incoraggiato a prendere i provvedimenti necessari a
 
 Se gli Stati contraenti costituiscono, per il trasporto aereo, organizzazioni d’esercizio in comune o organizzazioni internazionali e se gli aeromobili utilizzati non sono immatricolati in uno Stato determinato, essi designano, secondo modalità adeguate, quello fra essi che sarà considerato come Stato d’immatricolazione al fine della presente convenzione. La designazione è comunicata all’Organizzazione dell’aviazione civile internazionale la quale ne informa tutti gli Stati partecipanti alla presente convenzione.
 
-**Art. 18**<sup>bis</sup> *[^16]*
+**Art. 18**<sup>bis</sup> [^16]
 
 Nessuna disposizione della presente convenzione preclude il diritto di ottenere il risarcimento dei danni subiti, in conformità con il diritto nazionale, da una persona sbarcata o consegnata conformemente alle disposizioni dell’articolo 8 o 9, rispettivamente.
 
@@ -281,9 +273,9 @@ La presente convenzione è depositata presso l’Organizzazione dell’aviazione
 
 (Seguono le firme)
 
-Campo d’applicazione il 17 aprile 2018
+Campo d’applicazione il 21 giugno 2023
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 15 aprile | 1977 A | 14 luglio | 1977 |
 | Albania | 1° dicembre | 1997 A | 1° marzo | 1998 |
@@ -419,7 +411,7 @@ Campo d’applicazione il 17 aprile 2018
 | Paesi Bassi<sup>*</sup> | 14 novembre | 1969 | 12 febbraio | 1970 |
 | Aruba | 4 giugno | 1974 | 2 settembre | 1974 |
 | Curaçao | 4 giugno | 1974 | 2 settembre | 1974 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 4 giugno | 1974 | 2 settembre | 1974 |
+| Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 4 giugno | 1974 | 2 settembre | 1974 |
 | Sint Maarten<sup>a</sup> | 4 giugno | 1974 | 2 settembre | 1974 |
 | Pakistan | 11 settembre | 1973 | 10 dicembre | 1973 |
 | Palau | 12 ottobre | 1995 A | 10 gennaio | 1996 |
@@ -436,6 +428,7 @@ Campo d’applicazione il 17 aprile 2018
 | Romania<sup>*</sup> | 15 febbraio | 1974 A | 16 maggio | 1974 |
 | Ruanda | 17 maggio | 1971 A | 15 agosto | 1971 |
 | Russia<sup>*</sup> | 3 febbraio | 1988 A | 3 maggio | 1988 |
+| Saint Kitts e Nevis | 5 ottobre | 2020 A | 1° dicembre | 2020 |
 | Saint Lucia | 31 ottobre | 1983 A | 29 gennaio | 1984 |
 | Saint Vincent e Grenadine | 18 novembre | 1991 A | 16 febbraio | 1992 |
 | Salomone, Isole | 23 marzo | 1982 S | 7 luglio | 1978 |
@@ -479,10 +472,8 @@ Campo d’applicazione il 17 aprile 2018
 | Zambia | 14 settembre | 1971 A | 13 dicembre | 1971 |
 | Zimbabwe | 8 marzo | 1989 A | 6 giugno | 1989 |
 | * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet dell’Organizzazione dell’aviazione civile internazionale: www.icao.int/ > Français > Recueil des traités > Current lists of parties to multilateral air law treaties oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup>Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 5 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997. |  |  |  |  |
-| <sup>b</sup>Dal 7 lug. 1999 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 6 dic. 1999, la Conv. è applicabile anche alla RAS Macao dal 20 dic. 1999. |  |  |  |  |
-
-- [tab]
+| <sup>a</sup> Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 5 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997. |  |  |  |  |
+| <sup>b</sup> Dal 7 lug. 1999 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 6 dic. 1999, la Conv. è applicabile anche alla RAS Macao dal 20 dic. 1999. |  |  |  |  |
 
 [^1]: Gli emendamenti del 4 aprile 2014 (RS 0.748.710.1; RU 2021 469) sono inseriti nella presente Convenzione. Questi emendamenti sono in vigore solo nei rapporti tra gli Stati che li hanno ratificati. Vedi dunque il campo d’applicazione del Protocollo.
 [^2]: RU 1971 315

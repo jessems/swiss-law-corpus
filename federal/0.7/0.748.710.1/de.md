@@ -4,8 +4,8 @@ sr: "0.748.710.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/312_316_316"
 title: "Abkommen vom 14. September 1963 über strafbare und bestimmte andere an Bord von Luftfahrzeugen begangene Handlungen"
 lang: "de"
-version: "2021-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/312_316_316/20210801/de/xml/fedlex-data-admin-ch-eli-cc-1971-312_316_316-20210801-de-xml-2.xml"
+version: "2023-06-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/312_316_316/20230621/de/xml/fedlex-data-admin-ch-eli-cc-1971-312_316_316-20230621-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ AS **1971** 312; BBl **1970** I 33
 
 Übersetzung
 
-Abkommen <br>über strafbare und bestimmte andere an Bord <br>von Luftfahrzeugen begangene Handlungen**[^1]**
+Abkommen <br>über strafbare und bestimmte andere an Bord <br>von Luftfahrzeugen begangene Handlungen[^1]
 
 Abgeschlossen in Tokio am 14. September 1963 <br>Unterzeichnet von der Schweiz am 31. Oktober 1969 <br>Von der Bundesversammlung genehmigt am 9. Oktober 1970[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 21. Dezember 1970 <br>In Kraft getreten für die Schweiz am 21. März 1971
 
-(Stand am 1. August 2021)
+(Stand am 21. Juni 2023)
 
 Die Vertragsstaaten dieses Abkommens haben folgendes vereinbart:
 
@@ -92,7 +92,7 @@ Ein Vertragsstaat, der nicht der Eintragungsstaat ist, darf ein Luftfahrzeug im 
 
 <sup>1.</sup> Die Bestimmungen dieses Kapitels findet keine Anwendung auf strafbare und andere Handlungen, die eine Person an Bord eines im Flug befindlichen Luftfahrzeugs im Luftraum des Eintragungsstaats oder über der hohen See oder einem anderen Gebiet ausserhalb des Hoheitsgebiets eines Staates begangen hat oder zu begehren im Begriff ist, es sei denn, dass der letzte Abflugort oder der Ort der nächsten vorgesehenen Landung in einem anderen Staat als dem Eintragungsstaat liegt oder, dass das Luftfahrzeugs anschliessend mit der noch an Bord befindlichen Person in den Luftraum eines anderen Staates als den des Eintragungsstaates einfliegt.
 
-<sup>2.</sup> ...[^7]
+<sup>2.</sup> …[^7]
 
 ###### Art. 6[^8]
 
@@ -269,7 +269,7 @@ Dieses Abkommen wird bei der Internationalen Zivilluftfahrt-Organisation hinterl
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 17. April 2018
+Geltungsbereich am 21. Juni 2023
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -435,6 +435,7 @@ Geltungsbereich am 17. April 2018
 | Slowenien | 18. Dezember | 1992 N | 25. Juni | 1991 |
 | Spanien | 1. Oktober | 1969 | 30. Dezember | 1969 |
 | Sri Lanka | 30. Mai | 1978 B | 28. August | 1978 |
+| St. Kitts und Nevis | 5. Oktober | 2020 B | 1. Dezember | 2020 |
 | St. Lucia | 31. Oktober | 1983 B | 29. Januar | 1984 |
 | St. Vincent und die Grenadinen | 18. November | 1991 B | 16. Februar | 1992 |
 | Südafrika* | 26. Mai | 1972 B | 24. August | 1972 |
@@ -466,7 +467,7 @@ Geltungsbereich am 17. April 2018
 | Vietnam* | 10. Oktober | 1979 B | 8. Januar | 1980 |
 | Zentralafrikanische Republik | 11. Juni | 1991 B | 9. September | 1991 |
 | Zypern | 31. Mai | 1972 B | 29. August | 1972 |
-| * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Internationalen Zivilluftfahrtorganisation: www.icao.int/ > Français > Recueil des traités > Current lists of parties to multilateral air law treaties oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Internationalen Zivilluftfahrtorganisation: www.icao.int > Français > Recueil des traités > Current lists of parties to multilateral air law treaties oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, <br>3003 Bern, bezogen werden. |  |  |  |  |
 | <sup>a</sup> Seit dem 1. Juli 1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 5. Juni 1997 ist das Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |  |
 | <sup>b</sup> Vom 7. Juli 1999 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer <br>Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Dez. 1999 ist das Übereink. seit dem 20. Dez. 1999 auch in der SAR Macau anwendbar. |  |  |  |  |
 
