@@ -4,28 +4,22 @@ sr: "0.748.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/566"
 title: "Convenzione del 28 maggio 1999 per l'unificazione di alcune norme sul trasporto aereo internazionale"
 lang: "it"
-version: "2018-11-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20181121/it/xml/fedlex-data-admin-ch-eli-cc-2005-566-20181121-it-xml-2.xml"
+version: "2023-06-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20230621/it/xml/fedlex-data-admin-ch-eli-cc-2005-566-20230621-it-xml-2.xml"
 format: "akn"
 ---
 
 0.748.411
 
-RU **2005**4395; FF **2004**2535
+<sup></sup> RU **2005**4395; FF **2004**2535
 
 Traduzione
 
 Convenzione<br>per l’unificazione di alcune norme sul trasporto <br>aereo internazionale
 
-Conclusa a Montreal il 28 maggio 1999
+Conclusa a Montreal il 28 maggio 1999<br>Approvata dall’Assemblea federale il 17 dicembre 2004[^1]<br>Ratificata tramite strumenti depositati dalla Svizzera il 7 luglio 2005<br>Entrata in vigore per la Svizzera il 5 settembre 2005
 
-Approvata dall’Assemblea federale il 17 dicembre 2004[^1]
-
-Ratificata tramite strumenti depositati dalla Svizzera il 7 luglio 2005
-
-Entrata in vigore per la Svizzera il 5 settembre 2005
-
-(Stato 21 novembre 2018)
+(Stato 21 giugno 2023)
 
 Gli Stati parte alla presente Convenzione,
 
@@ -473,9 +467,9 @@ Fatto a Montreal il ventottesimo giorno del mese di maggio dell’anno millenove
 
 (Seguono le firme)
 
-Campo d’applicazione il 21 novembre 2018**[^12]**
+Campo d’applicazione il 21 giugno 2023[^12]
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica <br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 20 ottobre | 2004 A | 19 dicembre | 2004 |
 | Arabia Saudita | 15 ottobre | 2003 | 14 dicembre | 2003 |
@@ -485,14 +479,16 @@ Campo d’applicazione il 21 novembre 2018**[^12]**
 | Austria* | 29 aprile | 2004 A | 28 giugno | 2004 |
 | Azerbaigian* | 10 febbraio | 2015 A | 11 aprile | 2015 |
 | Bahrein | 2 febbraio | 2001 A | 4 novembre | 2003 |
+| Bangladesh | 2 settembre | 2022 | 1° novembre | 2022 |
 | Barbados | 2 gennaio | 2002 A | 4 novembre | 2003 |
 | Belgio* | 29 aprile | 2004 | 28 giugno | 2004 |
-| Belize | 28 maggio | 1999 | 4 novembre | 2003 |
+| Belize | 25 agosto | 1999 | 4 novembre | 2003 |
 | Benin | 30 marzo | 2004 | 29 maggio | 2004 |
 | Bolivia | 6 maggio | 2015 | 5 luglio | 2015 |
 | Bosnia e Erzegovina | 9 marzo | 2007 A | 8 maggio | 2007 |
 | Botswana | 28 marzo | 2001 A | 4 novembre | 2003 |
 | Brasile | 19 maggio | 2006 | 18 luglio | 2006 |
+| Brunei* | 18 marzo | 2020 A | 17 maggio | 2020 |
 | Bulgaria | 10 novembre | 2003 A | 9 gennaio | 2004 |
 | Burkina Faso | 25 giugno | 2013 | 24 agosto | 2013 |
 | Camerun | 5 settembre | 2003 | 4 novembre | 2003 |
@@ -500,7 +496,7 @@ Campo d’applicazione il 21 novembre 2018**[^12]**
 | Capo Verde | 23 agosto | 2004 A | 22 ottobre | 2004 |
 | Ceca, Repubblica* | 16 novembre | 2000 | 4 novembre | 2003 |
 | Ciad | 12 luglio | 2017 A | 10 settembre | 2017 |
-| Cile* | 19 marzo | 2009 | 19 maggio | 2009 |
+| Cile* | 19 marzo | 2009 | 18 maggio | 2009 |
 | Cina <sup>a</sup> | 1° giugno | 2005 | 31 luglio | 2005 |
 | Macao | 1° giugno | 2005 | 31 luglio | 2005 |
 | Cipro | 20 novembre | 2002 A | 4 novembre | 2003 |
@@ -519,6 +515,7 @@ Campo d’applicazione il 21 novembre 2018**[^12]**
 | El Salvador | 7 novembre | 2007 A | 6 gennaio | 2008 |
 | Emirati Arabi Uniti | 7 luglio | 2000 A | 4 novembre | 2003 |
 | Estonia | 10 aprile | 2003 | 4 novembre | 2003 |
+| Eswatini | 23 novembre | 2016 | 22 gennaio | 2017 |
 | Etiopia | 23 aprile | 2014 A | 22 giugno | 2014 |
 | Figi | 10 novembre | 2015 A | 9 gennaio | 2016 |
 | Filippine* | 19 ottobre | 2015 A | 18 dicembre | 2015 |
@@ -533,7 +530,7 @@ Campo d’applicazione il 21 novembre 2018**[^12]**
 | Giappone* | 20 giugno | 2000 A | 4 novembre | 2003 |
 | Giordania | 12 aprile | 2002 | 4 novembre | 2003 |
 | Grecia | 22 luglio | 2002 | 4 novembre | 2003 |
-| Guatemala* | 7 giugno | 2016 A | 5 agosto | 2016 |
+| Guatemala* | 7 giugno | 2016 A | 6 agosto | 2016 |
 | Guinea Equatoriale | 18 settembre | 2015 | 17 novembre | 2015 |
 | Guyana | 23 dicembre | 2014 A | 21 febbraio | 2015 |
 | Honduras | 25 novembre | 2015 A | 24 gennaio | 2016 |
@@ -551,7 +548,7 @@ Campo d’applicazione il 21 novembre 2018**[^12]**
 | Libano | 15 marzo | 2005 A | 14 maggio | 2005 |
 | Lituania* | 30 novembre | 2004 | 29 gennaio | 2005 |
 | Lussemburgo* | 29 aprile | 2004 | 28 giugno | 2004 |
-| Macedonia | 15 maggio | 2000 A | 4 novembre | 2003 |
+| Macedonia del Nord | 15 maggio | 2000 A | 4 novembre | 2003 |
 | Madagascar | 28 dicembre | 2006 | 26 febbraio | 2007 |
 | Malaysia* | 31 dicembre | 2007 A | 29 febbraio | 2008 |
 | Maldive | 31 ottobre | 2005 A | 30 dicembre | 2005 |
@@ -560,13 +557,14 @@ Campo d’applicazione il 21 novembre 2018**[^12]**
 | Marocco | 15 aprile | 2010 A | 14 giugno | 2010 |
 | Maurizio | 2 febbraio | 2017 | 3 aprile | 2017 |
 | Messico | 20 novembre | 2000 | 4 novembre | 2003 |
-| Moldova | 17 marzo | 2009 A | 17 maggio | 2009 |
+| Moldova | 17 marzo | 2009 A | 16 maggio | 2009 |
 | Monaco | 18 agosto | 2004 | 17 ottobre | 2004 |
 | Mongolia | 5 ottobre | 2004 A | 4 dicembre | 2004 |
 | Montenegro* | 15 gennaio | 2010 A | 16 marzo | 2010 |
-| Mozambico | 27 gennaio | 2014 | 27 marzo | 2014 |
+| Mozambico | 27 gennaio | 2014 | 28 marzo | 2014 |
 | Namibia | 27 settembre | 2001 | 4 novembre | 2003 |
 | Nepal* | 16 ottobre | 2018 A | 15 dicembre | 2018 |
+| Nicaragua | 6 settembre | 2022 A | 5 novembre | 2022 |
 | Niger | 31 gennaio | 2018 | 1° aprile | 2018 |
 | Nigeria | 10 maggio | 2002 | 4 novembre | 2003 |
 | Norvegia | 29 aprile | 2004 A | 28 giugno | 2004 |
@@ -574,7 +572,7 @@ Campo d’applicazione il 21 novembre 2018**[^12]**
 | Tokelau | 18 novembre | 2002 | 4 novembre | 2003 |
 | Oman | 28 maggio | 2007 A | 27 luglio | 2007 |
 | Paesi Bassi* | 29 aprile | 2004 | 28 giugno | 2004 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 28 settembre | 2016 | 1° ottobre | 2016 |
+| Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 28 settembre | 2016 | 1° ottobre | 2016 |
 | Pakistan | 19 dicembre | 2006 | 17 febbraio | 2007 |
 | Panama | 13 settembre | 2002 | 4 novembre | 2003 |
 | Paraguay | 29 marzo | 2001 | 4 novembre | 2003 |
@@ -590,32 +588,32 @@ Campo d’applicazione il 21 novembre 2018**[^12]**
 | Seicelle | 13 settembre | 2010 A | 12 novembre | 2010 |
 | Senegal | 7 settembre | 2016 | 6 novembre | 2016 |
 | Serbia | 3 febbraio | 2010 A | 4 aprile | 2010 |
-| Sierra Leone | 25 novembre | 2015 | 24 gennaio | 2016 |
+| Sierra Leone | 24 novembre | 2015 | 23 gennaio | 2016 |
 | Singapore* | 17 settembre | 2007 A | 16 novembre | 2007 |
 | Siria | 18 luglio | 2002 A | 4 novembre | 2003 |
 | Slovacchia | 11 ottobre | 2000 | 4 novembre | 2003 |
 | Slovenia | 27 marzo | 2002 | 4 novembre | 2003 |
 | Spagna* | 29 aprile | 2004 | 28 giugno | 2004 |
+| Sri Lanka | 19 novembre | 2018 A | 18 gennaio | 2019 |
 | Stati Uniti* | 5 settembre | 2003 | 4 novembre | 2003 |
 | Sudafrica | 22 novembre | 2006 | 21 gennaio | 2007 |
 | Sudan | 18 agosto | 2017 | 17 ottobre | 2017 |
 | Svezia | 29 aprile | 2004 | 28 giugno | 2004 |
 | Svizzera | 7 luglio | 2005 | 5 settembre | 2005 |
-| Swaziland | 23 novembre | 2016 | 22 gennaio | 2017 |
 | Tanzania | 11 febbraio | 2003 A | 4 novembre | 2003 |
 | Thailandia<sup>*</sup> | 3 agosto | 2017 A | 2 ottobre | 2017 |
 | Togo* | 27 settembre | 2016 | 26 novembre | 2016 |
 | Tonga | 20 novembre | 2003 A | 19 gennaio | 2004 |
 | Tunisia | 21 settembre | 2018 A | 20 novembre | 2018 |
 | Turchia* | 25 gennaio | 2011 | 26 marzo | 2011 |
-| Ucraina | 6 marzo | 2009 A | 6 maggio | 2009 |
+| Ucraina | 6 marzo | 2009 A | 5 maggio | 2009 |
 | Uganda | 28 novembre | 2017 A | 27 gennaio | 2018 |
 | Ungheria | 8 novembre | 2004 A | 7 gennaio | 2005 |
 | Unione europea* | 29 aprile | 2004 | 28 giugno | 2004 |
 | Uruguay | 4 febbraio | 2008 | 4 aprile | 2008 |
 | Vanuatu | 9 novembre | 2005 A | 8 gennaio | 2006 |
 | Vietnam | 27 settembre | 2018 A | 26 novembre | 2018 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione dell’aviazione civile internazionale: www.icao.int/secretariat/legal/Pages/FR/TreatyCollection_FR.aspx oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. I testi, in francese e inglese, possono essere consultati sul sito Internet dell’Organizzazione internazionale dell’aviazione civile (OACI): www.icao.int/secretariat/legal/Pages/FR/TreatyCollection_FR.aspx. oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 | <sup>a</sup> La Conv. non vale per la Regione amministrativa speciale (RAS) Hong Kong. |  |  |  |  |
 | <sup>b</sup> La Conv. non vale per le Isole Féroé. |  |  |  |  |
 
@@ -630,4 +628,4 @@ Campo d’applicazione il 21 novembre 2018**[^12]**
 [^9]: RS 0.748.410.1
 [^10]: RS 0.748.410.2
 [^11]: RS 0.748.410.3,0.748.410.4, 0.748.410.6
-[^12]: Completa quelli in RU 2005 4395, 2006 3357, 2007 5431, 2008 1649, 2009 3717, 2010 63, 2011 4321, 2014 2389, 2015 5993, 2017 507 6009, 2018 5399. Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE (www.dfae.admin.ch/trattati).
+[^12]: RU 2005 4395; 2006 3357; 2007 5431; 2008 1649; 2009 3717; 2010 63; 2011 4321; 2014 2389; 2015 5993; 2017 507, 6009; 2018 5399; 2023 322. Una versione aggiornata del campo d’applicazione è pubblicata sulla piattaforma di pubblicazione del diritto federale «Fedlex» (www.fedlex.admin.ch/it/treaty).
