@@ -4,8 +4,8 @@ sr: "0.741.201"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/604_604_604"
 title: "Accordo europeo del 1<sup>o</sup> maggio 1971 completante la Convenzione sulla segnaletica stradale aperta alla firma a Vienna l'8 novembre 1968 (con All.)"
 lang: "it"
-version: "2016-12-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/604_604_604/20161229/it/xml/fedlex-data-admin-ch-eli-cc-1993-604_604_604-20161229-it-xml-2.xml"
+version: "2023-06-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/604_604_604/20230621/it/xml/fedlex-data-admin-ch-eli-cc-1993-604_604_604-20230621-it-xml-12.xml"
 format: "akn"
 ---
 
@@ -13,17 +13,17 @@ format: "akn"
 
 RU **1993** 604; FF **1978** I 1356
 
-Traduzione*[^1]*
+Traduzione
 
-Accordo europeo<br>completante la Convenzione sulla segnaletica stradale<br>aperta alla firma a Vienna l’8 novembre 1968
+Accordo europeo <br>completante la Convenzione sulla segnaletica stradale aperta alla firma a Vienna l’8 novembre 1968
 
-Concluso a Ginevra il 1° maggio 1971<br>Approvato dall’Assemblea federale il 15 dicembre 1978[^2]<br>Strumento di ratifica depositato dalla Svizzera l’11 dicembre 1991<br>Entrato in vigore per la Svizzera l’11 dicembre 1992
+Concluso a Ginevra il 1° maggio 1971<br>Approvato dall’Assemblea federale il 15 dicembre 1978[^1]<br>Strumento di ratifica depositato dalla Svizzera l’11 dicembre 1991<br>Entrato in vigore per la Svizzera l’11 dicembre 1992
 
-(Stato 29 dicembre 2016)
+(Stato 21 giugno 2023)
 
 Le Parti contraenti,
 
-Parti alla Convenzione sulla segnaletica stradale aperta alla firma a Vienna l’8 novembre 1968[^3],
+Parti alla Convenzione sulla segnaletica stradale aperta alla firma a Vienna l’8 novembre 1968[^2],
 
 *auspicando*stabilire una maggiore uniformità per quanto riguarda le norme relative ai segnali e simboli stradali ed alla segnaletica orizzontale,
 
@@ -476,7 +476,7 @@ Il segnale G, 6<sup>c</sup> non è utilizzato.
 
 26. Ad allegato 1 –Sezione G –Sottosezione V –della Convenzione
 
-*Paragrafo 3*(Segnale «Strada senza uscita»)
+*Paragrafo 3* (Segnale «Strada senza uscita»)
 
 La barra rossa del segnale G, 13 è circondata da un filetto bianco.
 
@@ -496,13 +496,13 @@ Divieto di transito ai veicoli che trasportano più di una certa quantità di pr
 
 C, 3<sup>n</sup>
 
+[Bild]
+
 Divieto di transito ai veicoli che trasportano più di una certa quantità di prodotti di natura tale da inquinare le acque
 
-| [Bild] |  | [Bild] |
+| [Bild] E, 17<sup>a</sup> |  | [Bild] E, 17<sup>b</sup> |
 |---|---|---|
-| E, 17<sup>a</sup> |  | E, 17<sup>b</sup> |
-| [Bild] | [Bild] | [Bild] |
-| F 14 | F 15 | F 16 |
+| [Bild] F 14 | [Bild] F 15 | [Bild] F16 |
 
 Legenda dei colori
 
@@ -512,9 +512,9 @@ Legenda dei colori
 
 [Bild] = arancione
 
-Campo d’applicazione il 29 dicembre 2016
+Campo d’applicazione il 21 giugno 2023
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 6 giugno | 2005 | 6 giugno | 2006 |
 | Austria | 11 agosto | 1981 | 11 agosto | 1982 |
@@ -535,9 +535,10 @@ Campo d’applicazione il 29 dicembre 2016
 | Italia | 7 febbraio | 1997 A | 7 febbraio | 1998 |
 | Kazakistan | 7 giugno | 2011 A | 7 giugno | 2012 |
 | Lettonia | 20 novembre | 2001 A | 20 novembre | 2002 |
+| Liechtenstein<sup>*</sup> | 2 marzo | 2020 A | 2 marzo | 2021 |
 | Lituania | 31 gennaio | 1992 A | 31 gennaio | 1993 |
 | Lussemburgo | 25 novembre | 1975 | 3 agosto | 1979 |
-| Macedonia | 20 dicembre | 1999 S | 17 novembre | 1991 |
+| Macedonia del Nord | 20 dicembre | 1999 S | 17 novembre | 1991 |
 | Moldova | 27 ottobre | 2015 A | 27 ottobre | 2016 |
 | Montenegro | 23 ottobre | 2006 S | 3 giugno | 2006 |
 | Paesi Bassi<sup>*</sup> <sup>a</sup> | 8 novembre | 2007 A | 8 novembre | 2008 |
@@ -548,10 +549,12 @@ Campo d’applicazione il 29 dicembre 2016
 | Slovacchia<sup>*</sup> | 28 maggio | 1993 S | 1° gennaio | 1993 |
 | Svezia<sup>*</sup> | 25 luglio | 1985 | 25 luglio | 1986 |
 | Svizzera<sup>*</sup> | 11 dicembre | 1991 | 11 dicembre | 1992 |
+| Turchia<sup>*</sup> | 17 maggio | 2023 A | 17 maggio | 2024 |
+| Turkmenistan | 31 agosto | 2020 A | 31 agosto | 2021 |
 | Ucraina<sup>*</sup> | 30 dicembre | 1974 A | 3 agosto | 1979 |
 | Ungheria<sup>*</sup> | 16 marzo | 1976 | 3 agosto | 1979 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultare sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup>Al Regno in Europa. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>a</sup> Al Regno in Europa. |  |  |  |  |
 
 Riserve e dichiarazioni
 
@@ -569,6 +572,5 @@ Ad numero 12 dell’annesso (articolo 24 paragrafo 2 della convenzione)
 
 La Svizzera si riserva il diritto di prevedere, nell’ambito della legislazione nazionale, il sistema tricolore per i segnali luminosi destinati ai pedoni, conformemente all’articolo 24 paragrafo 2 della convenzione.
 
-[^1]: Dal testo originale francese.
-[^2]: Art. 1 cpv. 1 lett. d del DF del 15 dic. 1978 (RU 1993 400).
-[^3]: RS 0.741.20
+[^1]: Art. 1 cpv. 1 lett. d del DF del 15 dic. 1978 (RU 1993 400).
+[^2]: RS 0.741.20
