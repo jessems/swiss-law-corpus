@@ -4,8 +4,8 @@ sr: "0.748.710.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/312_316_316"
 title: "Convention du 14 septembre 1963 relative aux infractions et à certains autres actes survenant à bord des aéronefs"
 lang: "fr"
-version: "2021-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/312_316_316/20210801/fr/xml/fedlex-data-admin-ch-eli-cc-1971-312_316_316-20210801-fr-xml-2.xml"
+version: "2023-06-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/312_316_316/20230621/fr/xml/fedlex-data-admin-ch-eli-cc-1971-312_316_316-20230621-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ RO **1971** 316; FF **1970** I 33
 
 Texte original
 
-Convention<br>relative aux infractions et à certains autres actes <br>survenant à bord des aéronefs**[^1]**
+Convention<br>relative aux infractions et à certains autres actes <br>survenant à bord des aéronefs[^1]
 
 Conclue à Tokyo le 14 septembre 1963<br>Signée par la Suisse le 31 octobre 1969<br>Approuvée par l’Assemblée fédérale le 9 octobre 1970[^2]<br>Instrument de ratification déposé par la Suisse le 21 décembre 1970<br>Entrée en vigueur pour la Suisse le 21 mars 1971
 
-(Etat le 1<sup>er</sup> août 2021)
+(État le 21 juin 2023)
 
 Les États Parties à la présente Convention sont convenus des dispositions suivantes:
 
@@ -74,7 +74,7 @@ Sans préjudice des dispositions de l’art. 4 et sous réserve des exigences de
 
 <sup>3.</sup> La présente Convention n’écarte aucune compétence pénale exercée conformément aux lois nationales.
 
-**Art. 3**<sup>bis</sup>*[^6]*
+###### Art. 3<sup>bis</sup>[^6]
 
 Si un État contractant, exerçant sa compétence au titre de l’art. 3, a été informé ou a appris autrement qu’un ou plusieurs autres États contractants mènent une enquête, une poursuite ou une instance judiciaire concernant les mêmes infractions ou actes, ledit État contractant consulte, le cas échéant, ces autres États contractants aux fins de coordonner leurs actions. Les obligations du présent article sont sans préjudice des obligations qui incombent à un État contractant en vertu de 1’art. 13.
 
@@ -180,7 +180,7 @@ Tout État contractant doit permettre au commandant d’un aéronef immatriculé
 
 <sup>2.</sup> Sous réserve de ses lois relatives à l’entrée et à l’admission, à l’extradition et au refoulement des personnes, tout État contractant dans le territoire duquel une personne a été débarquée conformément aux dispositions de l’Art. 8, par. 1, ou remise conformément aux dispositions de l’Art. 9, par. 1, ou qui a débarqué et à laquelle est imputé un acte visé à l’Art. 11, par. 1, accorde à cette personne un traitement qui, en ce qui concerne sa protection et sa sécurité, n’est pas moins favorable que celui qu’il accorde à ses nationaux dans des cas analogues.
 
-**Art. 15**<sup>bis</sup>*[^13]*
+###### Art. 15<sup>bis</sup>[^13]
 
 <sup>1.</sup>
 
@@ -209,7 +209,7 @@ Tout État contractant est encouragé à prendre les mesures nécessaires pour e
 
 Si des États contractants constituent, pour le transport aérien, des organisations d’exploitation en commun ou des organismes internationaux d’exploitation et si les aéronefs utilisés ne sont pas immatriculés dans un État déterminé, ces États désigneront, suivant des modalités appropriées, celui d’entre eux qui sera considéré, aux fins de la présente Convention, comme État d’immatriculation. Ils aviseront de cette désignation l’Organisation de l’Aviation civile internationale, qui en informera tous les États parties à la présente Convention.
 
-**Art. 18**<sup>bis</sup>*[^16]*
+###### Art. 18<sup>bis</sup>[^16]
 
 Aucune disposition de la présente Convention n’exclut le droit de chercher à recouvrer, conformément au droit national, des dommages-intérêts auprès d’une personne débarquée ou remise conformément aux dispositions de l’art. 8 ou 9, respectivement.
 
@@ -273,7 +273,7 @@ La présente Convention sera déposée auprès de l’Organisation de l’Aviati
 
 (Suivent les signatures)
 
-Champ d’application le 17 avril 2018
+Champ d’application le 21 juin 2023
 
 | États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -287,7 +287,7 @@ Champ d’application le 17 avril 2018
 | Antigua-et-Barbuda | 19 juillet | 1985 A | 17 octobre | 1985 |
 | Arabie Saoudite | 21 novembre | 1969 | 19 février | 1970 |
 | Argentine | 23 juillet | 1971 A | 21 octobre | 1971 |
-| Arménie | 23 juin | 2003 A | 23 avril | 2003 |
+| Arménie | 23 janvier | 2003 A | 23 avril | 2003 |
 | Australie | 22 juin | 1970 A | 20 septembre | 1970 |
 | Autriche | 7 février | 1974 A | 8 mai | 1974 |
 | Azerbaïdjan* | 5 février | 2004 A | 5 mai | 2004 |
@@ -314,8 +314,8 @@ Champ d’application le 17 avril 2018
 | Cap-Vert | 4 octobre | 1989 A | 2 janvier | 1990 |
 | Chili | 24 janvier | 1974 A | 24 avril | 1974 |
 | Chine | 14 novembre | 1978 | 12 février | 1979 |
-| [tab] Hong Kong* <sup>a</sup> | 5 juin | 1997 | 1<sup>er</sup> juillet | 1997 |
-| [tab] Macao* <sup>b</sup> | 6 décembre | 1999 | 20 décembre | 1999 |
+| Hong Kong* <sup>a</sup> | 5 juin | 1997 | 1<sup>er</sup> juillet | 1997 |
+| Macao* <sup>b</sup> | 6 décembre | 1999 | 20 décembre | 1999 |
 | Chypre | 31 mai | 1972 A | 29 août | 1972 |
 | Colombie | 6 juillet | 1973 | 4 octobre | 1973 |
 | Comores | 23 mai | 1991 A | 21 août | 1991 |
@@ -357,6 +357,7 @@ Champ d’application le 17 avril 2018
 | Hongrie | 3 décembre | 1970 A | 3 mars | 1971 |
 | Îles Cook | 12 avril | 2005 A | 11 juillet | 2005 |
 | Îles Marshall | 15 mai | 1989 A | 13 août | 1989 |
+| Îles Salomon | 23 mars | 1982 S | 7 juillet | 1978 |
 | Inde* | 22 juillet | 1975 A | 20 octobre | 1975 |
 | Indonésie* | 7 septembre | 1976 | 6 décembre | 1976 |
 | Iran | 28 juin | 1976 A | 29 septembre | 1976 |
@@ -430,13 +431,13 @@ Champ d’application le 17 avril 2018
 | République tchèque | 25 mars | 1993 S | 1<sup>er</sup> janvier | 1993 |
 | Roumanie* | 15 février | 1974 A | 16 mai | 1974 |
 | Royaume-Uni* | 29 novembre | 1968 | 4 décembre | 1969 |
-| [tab] Anguilla | 1<sup>er</sup> décembre | 1982 | 1<sup>er</sup> décembre | 1982 |
+| Anguilla | 1<sup>er</sup> décembre | 1982 | 1<sup>er</sup> décembre | 1982 |
 | Russie* | 3 février | 1988 A | 3 mai | 1988 |
 | Rwanda | 17 mai | 1971 A | 15 août | 1971 |
+| Saint-Kitts-et-Nevis | 5 octobre | 2020 A | 1<sup>er</sup> décembre | 2020 |
 | Saint-Marin | 16 décembre | 2014 | 16 mars | 2015 |
-| Sainte-Lucie | 31 octobre | 1983 A | 29 janvier | 1984 |
 | Saint-Vincent-et-les Grenadines | 18 novembre | 1991 A | 16 février | 1992 |
-| Salomon, Îles | 23 mars | 1982 S | 7 juillet | 1978 |
+| Sainte-Lucie | 31 octobre | 1983 A | 29 janvier | 1984 |
 | Samoa | 9 juillet | 1998 A | 7 octobre | 1998 |
 | Sao Tomé-et-Principe | 4 mai | 2006 A | 2 août | 2006 |
 | Sénégal | 9 mars | 1972 | 7 juin | 1972 |
@@ -470,9 +471,7 @@ Champ d’application le 17 avril 2018
 | Yémen | 26 septembre | 1986 A | 25 décembre | 1986 |
 | Zambie | 14 septembre | 1971 A | 13 décembre | 1971 |
 | Zimbabwe | 8 mars | 1989 A | 6 juin | 1989 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation Internationale de l’Aviation Civile (OACI): www.icao.int/ > Français > Recueil des traités > Current lists of parties to multilateral air law treaties ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
-| <sup>a</sup>À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 5 juin 1997, la Convention est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997. |  |  |  |  |
-| <sup>b</sup>Du 7 juillet 1999 au 19 déc. 1999, la Convention était applicable à Macao sur la base d'une déclaration d'extension territoriale du Portugal. À partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 6 déc. 1999, la Convention est également applicable à la RAS Macao à partir du 20 déc. 1999. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation Internationale de l’Aviation Civile (OACI): www.icao.int > Français > Recueil des traités > Current lists of parties to multilateral air law treaties ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 5 juin 1997, la Convention est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997.<sup>b</sup> Du 7 juillet 1999 au 19 déc. 1999, la Convention était applicable à Macao sur la base d’une déclaration d’extension territoriale du Portugal. À partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 6 déc. 1999, la Convention est également applicable à la RAS Macao à partir du 20 déc. 1999. |  |  |  |  |
 
 [^1]: Les Am. du 4 avr. 2014 (RS 0.748.710.11; RO 2021 469) ont été insérés dans le Prot. Ces Am. ne régissent que les rapports entre les États les ayant ratifiés. Voir par conséquent leurs champs d’application dans le texte RS cité entre parenthèse.
 [^2]: RO 1971 315
