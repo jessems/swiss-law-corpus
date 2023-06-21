@@ -4,8 +4,8 @@ sr: "0.515.103"
 eli: "https://fedlex.data.admin.ch/eli/cc/18/544_476_525"
 title: "Déclaration du 29 juillet 1899 concernant l'emploi de balles qui s'épanouissent ou s'aplatissent facilement dans le corps humain"
 lang: "fr"
-version: "2015-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/18/544_476_525/20150706/fr/xml/fedlex-data-admin-ch-eli-cc-18-544_476_525-20150706-fr-xml-2.xml"
+version: "2023-06-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/18/544_476_525/20230622/fr/xml/fedlex-data-admin-ch-eli-cc-18-544_476_525-20230622-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ RS **11** 403; FF **1900** III 73
 
 Texte original
 
-Déclaration<br>concernant l’emploi de balles qui s’épanouissent<br>ou saplatissent facilement dans le corps humain**<sup>[^1]</sup>**
+Déclaration<br>concernant l’emploi de balles qui s’épanouissent<br>ou s’aplatissent facilement dans le corps humain<sup>[^1]</sup>
 
 Faite le 29 juillet 1899 <br>Approuvée par l’Assemblée fédérale le 10 décembre 1900[^2] <br>Instrument de ratification déposé par la Suisse le 29 décembre 1900
 
-(Etat le 6 juillet 2015)
+(État le 22 juin 2023)
 
 Les soussignés, Plénipotentiaires des Puissances représentées à la Conférence Internationale de la Paix à La Haye, dûment autorisés à cet effet par leurs<br>Gouvernements,
 
@@ -51,9 +51,9 @@ Fait à La Haye, le vingt‑neuf juillet mil huit cent quatre‑vingt‑dix‑ne
 
 (Suivent les signatures)
 
-Champ d’application le 6 juillet 2015
+Champ d’application le 22 juin 2023
 
-| Etats parties | Ratification Adhésion (A) Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification Adhésion (A) Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud | 10 mars | 1978 S | 31 mai | 1910 |
 | Allemagne | 4 septembre | 1900 | 4 septembre | 1900 |
@@ -64,11 +64,12 @@ Champ d’application le 6 juillet 2015
 | Chine | 21 novembre | 1904 | 4 septembre | 1900 |
 | Danemark | 4 septembre | 1900 | 4 septembre | 1900 |
 | Espagne | 4 septembre | 1900 | 4 septembre | 1900 |
-| Ethiopie | 9 août | 1935 A | 9 août | 1935 |
+| Éthiopie | 9 août | 1935 A | 9 août | 1935 |
 | Fidji | 26 janvier | 1973 S | 10 octobre | 1970 |
 | France | 4 septembre | 1900 | 4 septembre | 1900 |
 | Grèce | 4 avril | 1901 | 4 avril | 1901 |
 | Hongrie | 4 septembre | 1900 | 4 septembre | 1900 |
+| Inde | 29 juillet | 1950 S | 15 août | 1947 |
 | Iran | 4 septembre | 1900 | 4 septembre | 1900 |
 | Italie | 4 septembre | 1900 | 4 septembre | 1900 |
 | Japon | 6 octobre | 1900 | 6 octobre | 1900 |
@@ -82,7 +83,7 @@ Champ d’application le 6 juillet 2015
 | [tab]Aruba | 4 septembre | 1900 | 4 septembre | 1900 |
 | [tab]Curaçao | 4 septembre | 1900 | 4 septembre | 1900 |
 | [tab]Partie caraïbe (Bonaire, Sint Eustatius et Saba) | 4 septembre | 1900 | 4 septembre | 1900 |
-| [tab]Sint Maaten | 4 septembre | 1900 | 4 septembre | 1900 |
+| [tab]Sint Maarten | 4 septembre | 1900 | 4 septembre | 1900 |
 | Portugal | 29 août | 1907 A | 29 août | 1907 |
 | Roumanie | 4 septembre | 1900 | 4 septembre | 1900 |
 | Royaume-Uni | 30 août | 1907 A | 30 août | 1907 |

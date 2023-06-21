@@ -4,8 +4,8 @@ sr: "0.515.103"
 eli: "https://fedlex.data.admin.ch/eli/cc/18/544_476_525"
 title: "Dichiarazione del 29 luglio 1899 circa l'uso di palle che si dilatano o si schiacciano facilmente nel corpo umano"
 lang: "it"
-version: "2015-07-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/18/544_476_525/20150706/it/xml/fedlex-data-admin-ch-eli-cc-18-544_476_525-20150706-it-xml-2.xml"
+version: "2023-06-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/18/544_476_525/20230622/it/xml/fedlex-data-admin-ch-eli-cc-18-544_476_525-20230622-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,17 +13,17 @@ format: "akn"
 
 CS **11** 407; FF **1900** III 1 ediz. ted. **1900** III 73 ediz. franc.
 
-Traduzione*[^1]*
+Traduzione
 
-Dichiarazione<br>circa l’uso di palle che si dilatano<br>o si schiacciano facilmente nel corpo umano**<sup>[^2]</sup>**
+Dichiarazione<br>circa l’uso di palle che si dilatano<br>o si schiacciano facilmente nel corpo umano<sup>[^1]</sup>
 
-Data il 29 luglio 1899<br>Approvata dall’Assemblea federale il 10 dicembre 1900[^3]<br>Istrumento di ratificazione depositato dalla Svizzera il 29 dicembre 1900
+Data il 29 luglio 1899<br>Approvata dall’Assemblea federale il 10 dicembre 1900[^2]<br>Istrumento di ratificazione depositato dalla Svizzera il 29 dicembre 1900
 
-(Stato 6 luglio 2015)
+(Stato 22 giugno 2023)
 
 I sottoscritti, Plenipotenziari delle Potenze rappresentate alla Conferenza<br>Internazionale della Pace all’Aja, debitamente a ciò autorizzati dai loro Governi,
 
-inspirandosi a sentimenti che sono espressi nella Dichiarazione di Pietroburgo del 29 Novembre/11 Dicembre 1868[^4],
+inspirandosi a sentimenti che sono espressi nella Dichiarazione di Pietroburgo del 29 Novembre/11 Dicembre 1868[^3],
 
 dichiarano:
 
@@ -51,7 +51,7 @@ Fatto all’Aja, il 29 luglio 1899, in un solo esemplare che rimarrà in deposit
 
 (Seguono le firme)
 
-Campo d’applicazione il 6 luglio 2015
+Campo d’applicazione il 22 giugno 2023
 
 | Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -67,6 +67,7 @@ Campo d’applicazione il 6 luglio 2015
 | Germania | 4 settembre | 1900 | 4 settembre | 1900 |
 | Giappone | 6 ottobre | 1900 | 6 ottobre | 1900 |
 | Grecia | 4 aprile | 1901 | 4 aprile | 1901 |
+| India | 29 luglio | 1950 S | 15 agosto | 1947 |
 | Iran | 4 settembre | 1900 | 4 settembre | 1900 |
 | Italia | 4 settembre | 1900 | 4 settembre | 1900 |
 | Lussemburgo | 12 luglio | 1901 | 12 luglio | 1901 |
@@ -75,7 +76,10 @@ Campo d’applicazione il 6 luglio 2015
 | Nicaragua | 11 ottobre | 1907 A | 11 ottobre | 1907 |
 | Norvegia | 4 settembre | 1900 | 4 settembre | 1900 |
 | Paesi Bassi | 4 settembre | 1900 | 4 settembre | 1900 |
-| Aruba Curaçao Parte caraibica (Bonaire, Sant’Eustachio e Saba) Sint Maarten | 4 settembre 4 settembre 4 settembre 4 settembre | 1900 1900 1900 1900 | 4 settembre 4 settembre 4 settembre 4 settembre | 1900 1900 1900 1900 |
+| Aruba | 4 settembre | 1900 | 4 settembre | 1900 |
+| Curaçao | 4 settembre | 1900 | 4 settembre | 1900 |
+| Parte caraibica (Bonaire,<br> Sant’Eustachio e Saba) | 4 settembre | 1900 | 4 settembre | 1900 |
+| Sint Maarten | 4 settembre | 1900 | 4 settembre | 1900 |
 | Pakistan | 5 agosto | 1950 S | 5 agosto | 1950 |
 | Portogallo | 29 agosto | 1907 A | 29 agosto | 1907 |
 | Regno Unito | 30 agosto | 1907 A | 30 agosto | 1907 |
@@ -91,7 +95,6 @@ Campo d’applicazione il 6 luglio 2015
 | Ucraina | 29 maggio | 2015 S | 24 agosto | 1991 |
 | Ungheria | 4 settembre | 1900 | 4 settembre | 1900 |
 
-[^1]: Dal testo originale francese.
-[^2]: Trattasi della Dich. n. IV 3 firmata alla Conferenza per la pace all’Aja, del 1899. L’atto finale di questa Conferenza è pubblicato in RS 0.193.211 in fine.
-[^3]: N. I 5 del DF del 10 dic. 1900 (RU 18 433).
-[^4]: RS 0.515.101
+[^1]: Trattasi della Dich. n. IV 3 firmata alla Conferenza per la pace all’Aja, del 1899. L’atto finale di questa Conferenza è pubblicato in RS 0.193.211 in fine.
+[^2]: N. I 5 del DF del 10 dic. 1900 (RU 18 433).
+[^3]: RS 0.515.101
