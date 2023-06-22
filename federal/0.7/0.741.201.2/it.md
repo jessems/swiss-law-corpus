@@ -4,8 +4,8 @@ sr: "0.741.201.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/626_626_626"
 title: "Protocollo del 1<sup>o</sup> marzo 1973 sulla segnaletica sul piano stradale aggiuntivo all'Accordo europeo completante la Convenzione sulla segnaletica stradale aperta alla firma a Vienna l'8 novembre 1968 (con All.)"
 lang: "it"
-version: "2016-12-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/626_626_626/20161229/it/xml/fedlex-data-admin-ch-eli-cc-1993-626_626_626-20161229-it-xml-2.xml"
+version: "2023-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/626_626_626/20230623/it/xml/fedlex-data-admin-ch-eli-cc-1993-626_626_626-20230623-it-xml-7.xml"
 format: "akn"
 ---
 
@@ -13,17 +13,17 @@ format: "akn"
 
 RU **1993** 626; FF **1978** I 1356
 
-Traduzione*[^1]*
+Traduzione
 
-Protocollo<br>sulla segnaletica sul piano stradale, aggiuntivo<br>all’Accordo europeo completante la Convenzione sulla segnaletica<br>stradale aperta alla firma a Vienna l’8 novembre 1968
+Protocollo<br>sulla segnaletica sul piano stradale, aggiuntivo all’Accordo europeo completante la Convenzione sulla segnaletica stradale aperta alla firma a Vienna l’8 novembre 1968
 
-Concluso a Ginevra il 1° marzo 1973<br>Approvato dall’Assemblea federale il 15 dicembre 1978[^2]<br>Strumento di ratifica depositato dalla Svizzera l’11 dicembre 1991<br>Entrato in vigore per la Svizzera l’11 dicembre 1992
+Concluso a Ginevra il 1° marzo 1973<br>Approvato dall’Assemblea federale il 15 dicembre 1978[^1]<br>Strumento di ratifica depositato dalla Svizzera l’11 dicembre 1991<br>Entrato in vigore per la Svizzera l’11 dicembre 1992
 
-(Stato 29 dicembre 2016)
+(Stato 23 giugno 2023)
 
 Le Parti contraenti,
 
-Parti alla Convenzione sulla segnaletica stradale aperta alla firma a Vienna l’8 novembre 1968[^3], ed all’Accordo europeo completante detta convenzione aperto alla firma a Ginevra il 1° maggio 1971[^4],
+Parti alla Convenzione sulla segnaletica stradale aperta alla firma a Vienna l’8 novembre 1968[^2], ed all’Accordo europeo completante detta convenzione aperto alla firma a Ginevra il 1° maggio 1971[^3],
 
 in vista di stabilire una maggiore uniformità in Europa delle norme concernenti la segnaletica sul piano stradale,
 
@@ -103,7 +103,7 @@ Il presente Protocollo cesserà di essere in vigore se il numero delle Parti con
 
 ###### Art. 10
 
-Nessuna disposizione del presente Protocollo sarà interpretata nel senso di vietare ad una Parte contraente di adottare misure compatibili con le disposizioni dello Statuto delle Nazioni Unite[^5] e limitate alle esigenze della situazione, che essa ritiene necessarie per la sua sicurezza esterna o interna.
+Nessuna disposizione del presente Protocollo sarà interpretata nel senso di vietare ad una Parte contraente di adottare misure compatibili con le disposizioni dello Statuto delle Nazioni Unite[^4] e limitate alle esigenze della situazione, che essa ritiene necessarie per la sua sicurezza esterna o interna.
 
 ###### Art. 11
 
@@ -274,7 +274,7 @@ Paragrafo 15
 
 Questo paragrafo è redatto come segue:
 
-«Si definisce «distanza di visibilità» la distanza alla quale un oggetto di una certa altezza posto sulla carreggiata può essere visto da un osservatore posto anch’esso sulla carreggiata, il cui occhio sia ad una altezza uguale o inferiore a quella dell’oggetto[^6]). Quando è necessario vietare l’utilizzazione della semicarreggiata di sinistra in prossimità di certe intersezioni o laddove la distanza di visibilità sia ridotta (dossi, curve, ecc.) od anche su dei tratti stradali dove la carreggiata si restringe o presenta qualche altra particolarità, le restrizioni dovrebbero essere imposte sui tratti dove la distanza di visibilità è inferiore ad
+«Si definisce «distanza di visibilità» la distanza alla quale un oggetto di una certa altezza posto sulla carreggiata può essere visto da un osservatore posto anch’esso sulla carreggiata, il cui occhio sia ad una altezza uguale o inferiore a quella dell’oggetto[^5]). Quando è necessario vietare l’utilizzazione della semicarreggiata di sinistra in prossimità di certe intersezioni o laddove la distanza di visibilità sia ridotta (dossi, curve, ecc.) od anche su dei tratti stradali dove la carreggiata si restringe o presenta qualche altra particolarità, le restrizioni dovrebbero essere imposte sui tratti dove la distanza di visibilità è inferiore ad
 
 un certo minimo M, per mezzo di strisce continue disposte come nei diagrammi da A‑12 ad A‑19. Quando le circostanze locali impediscono l’apposizione di strisce continue, dovranno essere impiegate strisce di preavviso conformemente con l’alinea a) ii) del paragrafo 2 dell’articolo 26 della Convenzione».
 
@@ -433,295 +433,199 @@ Figura A-1
 
 **Strisce longitudinali***
 
-[Bild]
-
 Figura A-2
 
 Segnalamento orizzontale delle carreggiate a doppio senso di circolazione ed a 2 corsie
 
-[Bild]Figura A-3
+Figura A-3
 
 Segnalamento orizzontale delle carreggiate a doppio senso di circolazione ed a 3 corsie
 
-[Bild]Figura A-4
+Figura A-4
 
 Segnalamento orizzontale delle carreggiate a doppio senso di circolazione ed a 4 corsie o più
 
-[Bild]<br>Figura A-5
+Figura A-5
 
 Segnalamento orizzontale delle carreggiate a doppio senso di circolazione ed a 3 corsie di cui una a senso reversibile
 
-[Bild]<br>Figura A-6
-
-[Bild]F
+Figura A-6
 
 Figura A-7
 
 Segnalamento orizzontale (SO) su carreggiate a senso unico
 
-[Bild]
-
 Figura A-8
 
 Segnalamento di una carreggiata d’autostrada
 
-[Bild]
+Figura A-12
 
-[Bild]<br>[Bild]<br>[Bild]<br>Figura A-12
-
-Segnalamento orizzontale (SO) di strada a doppio senso di circolazione in curve verticali dove la distanza di visibilità e limitata
-
-[Bild]
+Segnalamento orizzontale (SO) di strada a doppio senso di circolazione in curve verticali dove la distanza di visibilità è limitata
 
 Figura A-12 (seguito)
 
 Marcatura delle carreggiate a doppio senso di circolazione nelle curve verticali dove la distanza di visibilità è limitata
 
-[Bild]
-
 Figura A-14
 
 Marcatura delle carreggiate a doppio senso di circolazione nelle curve verticali dove la distanza di visibilità è limitata
-
-[Bild]
 
 Figura A-16
 
 Marcatura delle carreggiate a doppio senso di circolazione nelle curve orizzontali dove la distanza di visibilità è limitata
 
-[Bild]
-
 Figura A-18
 
-[Bild]
-
-[Bild]<br>[Bild]<br>[Bild]<br>Figura A-23
+Figura A-23
 
 Freccia di rientro
 
-[Bild]
-
-[Bild]<br>[Bild]<br>[Bild]<br>Figura A-27
+Figura A-27
 
 Segnalamento orizzontale (SO) in prossimità di ostacolo sulla carreggiata
-
-[Bild]
 
 Figura A-28
 
 Segnalamento orizzontale (SO) con strisce di guida e frecce di preselezione nelle intersezioni
 
-[Bild]
-
 Figura A-29 a
 
 Segnalamento orizzontale (SO) con strisce di guida e frecce di preselezione nelle intersezioni
-
-[Bild]
 
 Figura A-29 b
 
 Segnalamento orizzontale (SO) con strisce di guida e frecce di preselezione nelle intersezioni
 
-[Bild]
-
 Figura A-30
 
 Striscia di arresto
-
-[Bild]
 
 Figura A-31
 
 Zone di preselezione
 
-[Bild]
-
 Figura A-32
 
 Intersezione a «T» con una strada a precedenza e striscia di arresto
 
-[Bild]
-
 Figura A-33
-
-[Bild]
 
 Figura A-34
 
 Intersezione con una strada a precedenza e striscia di precedenza
 
-[Bild]
-
 Figura A-35
 
 Triangolo orizzontale in prossimità di una strada a precedenza
-
-[Bild]
-
-[Bild]<br>[Bild]
 
 Figura A-38
 
 Intersezione a «T» con pista ciclabile anche essa prioritaria
 
-[Bild]
-
 Figura A-39
 
 Frecce di preselezione
-
-[Bild]
 
 Figura A-40
 
 Frecce di preselezione
 
-[Bild]
-
 Figura A-41
 
 Frecce di presegnalazione in zona di preselezione comune a due intersezioni molto ravvicinate
-
-[Bild]
-
-[Bild]
 
 Figura A-43 a
 
 Alfabeto per le scritte sulle strade dove la velocità è limitata a 60 km/h o meno
 
-[Bild]
-
 Figura A-43 b
 
 Alfabeto per le scritte sulle strade dove la velocità è limitata a 60 km/h o meno
-
-[Bild]
 
 Figura A-43 c
 
 Alfabeto per le scritte sulle strade dove la velocità è limitata a 60 km/h o meno
 
-[Bild]
-
 Figura A-43 d
 
 Alfabeto per iscrizioni sulle strade dove la velocità è limitata a 60 km/h o meno
-
-[Bild]
 
 Figura A-44 a
 
 Alfabeto per iscrizioni sulle strade dove la velocità è limitata a 60 km/h o meno
 
-[Bild]
-
 Figura A-44 b
 
 Alfabeto per iscrizioni sulle strade dove la velocità è limitata a 60 km/h o meno
-
-[Bild]
 
 Figura A-45
 
 Esempio di iscrizione su strade dove la velocità è limitata a 60 km/h o meno
 
-[Bild]
-
 Figura A-46
 
 Esempio di iscrizione su strade dove la velocità è limitata a 60 km/h o meno
-
-[Bild]
 
 Figura A-47 a
 
 Cifre per le iscrizioni sulla carreggiata di strada dove la velocità è limitata a 60 km/h o meno
 
-[Bild]
-
 Figura A-47 b
 
 Cifre per le iscrizioni sulla carreggiata di strada dove la velocità è limitata a 60 km/h o meno
 
-[Bild]
-
-Figura A-74 c
+Figura A-47 c
 
 Cifre per le iscrizioni su strada dove la velocità è limitata a 60 km/h o meno
-
-[Bild]
 
 Figura A-48
 
 Esempio di iscrizione con cifre su strada dove la velocità è limitata a 60 km/h o meno
 
-[Bild]
-
 Figura A-49 a
 
 Alfabeto per le iscrizioni sulla carreggiata di strade dove la velocità è limitata oltre i 60 km/h o non è limitata
-
-[Bild]
 
 Figura A-49 b
 
 Alfabeto per le iscrizioni sulla carreggiata di strade dove la velocità è limitata oltre i 60 km/h o non è limitata
 
-[Bild]
-
 Figura A-50
 
 Alfabeto per le iscrizioni sulla carreggiata di strade dove la velocità è limitata oltre i 60 km/h o non è limitata
-
-[Bild]
 
 Figura A-51
 
 Esempio di iscrizioni su strade con limite di velocità superiore a 60 km/h, o senza limite
 
-[Bild]
-
 Figura A-52
 
 Esempio di iscrizioni su strade con limite di velocità superiore a 60 km/h, o senza limite
-
-[Bild]
 
 Figura A-53
 
 Esempio di iscrizioni su strade con limite di velocità superiore a 60 km/h, o senza limite
 
-[Bild]
-
 Figura A-54
 
 Esempio di iscrizioni con cifre su strade con limite di velocità superiore a 60 km/h, o senza limite
-
-[Bild]
 
 Figura A-55
 
 Segni sul piano stradale di divieto di sosta
 
-[Bild]
-
 Figura A-56
 
 Segni indicanti divieto di sosta
-
-[Bild]
 
 Figura A-57
 
 Segnalamento di un ostacolo
 
-[Bild]
+Campo d’applicazione il 23 giugno 2023
 
-Campo d’applicazione il 29 dicembre 2016
-
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 6 giugno | 2005 A | 6 giugno | 2006 |
 | Austria<sup>*</sup> | 11 agosto | 1981 | 25 aprile | 1985 |
@@ -739,8 +643,9 @@ Campo d’applicazione il 29 dicembre 2016
 | Grecia | 18 dicembre | 1986 A | 18 dicembre | 1987 |
 | Italia | 7 febbraio | 1997 A | 7 febbraio | 1998 |
 | Kazakistan | 7 giugno | 2011 A | 7 giugno | 2012 |
+| Liechtenstein<sup>*</sup> | 2 marzo | 2020 A | 2 marzo | 2021 |
 | Lussemburgo | 25 novembre | 1975 | 25 aprile | 1985 |
-| Macedonia | 20 dicembre | 1999 S | 17 novembre | 1991 |
+| Macedonia del Nord | 20 dicembre | 1999 S | 17 novembre | 1991 |
 | Moldova | 27 ottobre | 2015 A | 27 ottobre | 2016 |
 | Montenegro | 23 ottobre | 2006 S | 3 giugno | 2006 |
 | Paesi Bassi<sup>*</sup> <sup>a</sup> | 8 novembre | 2007 A | 8 novembre | 2008 |
@@ -750,10 +655,11 @@ Campo d’applicazione il 29 dicembre 2016
 | Slovacchia<sup>*</sup> | 28 maggio | 1993 S | 1° gennaio | 1993 |
 | Svezia<sup>*</sup> | 25 luglio | 1985 A | 25 luglio | 1986 |
 | Svizzera | 11 dicembre | 1991 | 11 dicembre | 1992 |
+| Turchia<sup>*</sup> | 17 maggio | 2023 A | 17 maggio | 2024 |
+| Turkmenistan | 31 agosto | 2020 A | 31 agosto | 2021 |
 | Ucraina<sup>*</sup> | 9 maggio | 1984 A | 9 maggio | 1985 |
 | Ungheria | 16 marzo | 1976 | 25 aprile | 1985 |
-| <sup>*</sup> Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultare sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup> Per il Regno in Europa. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: https://treaties.un.org / > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Per il Regno in Europa. |  |  |  |  |
 
 Riserve e dichiarazioni
 
@@ -767,9 +673,8 @@ Al punto 6 dell’annesso (articolo 29 paragrafo 2 della Convenzione)
 
 la Svizzera non si considera vincolata all’articolo 29 paragrafo 2, 1 a e 2 a frase, della Convenzione, nella versione di cui al punto 6 dell’annesso.
 
-[^1]: Dal testo originale francese.
-[^2]: Art. 1 cpv. 1 lett. e del DF del 15 dic. 1978 (RU 1993 400).
-[^3]: RS 0.741.20
-[^4]: RS 0.741.201
-[^5]: RS 0.120
-[^6]: Tenuto conto delle caratteristiche attuali della costruzione degli autoveicoli, si consiglia di considerare l’oggetto alto m 1,20 (4 piedi) e l’occhio a m 1,00 (3 piedi, 4 pollici) dal piano della pavimentazione.
+[^1]: Art. 1 cpv. 1 lett. e del DF del 15 dic. 1978 (RU 1993 400).
+[^2]: RS 0.741.20
+[^3]: RS 0.741.201
+[^4]: RS 0.120
+[^5]: Tenuto conto delle caratteristiche attuali della costruzione degli autoveicoli, si consiglia di considerare l’oggetto alto m 1,20 (4 piedi) e l’occhio a m 1,00 (3 piedi, 4 pollici) dal piano della pavimentazione.
