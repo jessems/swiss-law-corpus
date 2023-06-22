@@ -4,12 +4,14 @@ sr: "0.741.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468"
 title: "Accordo del 20 marzo 1958 concernente l'adozione di regolamenti tecnici armonizzati delle Nazioni Unite per i veicoli a ruote, gli equipaggiamenti e i pezzi che possono essere installati o usati in veicoli a ruote, nonché le condizioni per il riconoscimento reciproco di omologazioni concesse sulla base di tali regolamenti delle Nazioni Unite (con R e All.)"
 lang: "it"
-version: "2023-06-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20230608/it/xml/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20230608-it-xml-2.xml"
+version: "2023-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20230623/it/xml/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20230623-it-xml-8.xml"
 format: "akn"
 ---
 
 0.741.411
+
+<sup></sup>RU **2017** 5085
 
 Traduzione
 
@@ -17,7 +19,7 @@ Accordo<br>concernente l’adozione di regolamenti tecnici armonizzati delle Naz
 
 Conchiuso a Ginevra il 20 marzo 1958<br>Emendato il 10 novembre 1967<br>Approvato dall’Assemblea federale il 15 marzo 1973[^1]<br>Istrumento d’adesione depositato dalla Svizzera il 29 giugno 1973<br>Entrato in vigore per la Svizzera il 28 agosto 1973<br>Emendamenti adottati il 18 agosto 1994<br>Entrata in vigore il 16 ottobre 1995<br>Emendamenti adottati il 25 settembre 2015<br>Entrata in vigore il 14 settembre 2017
 
-(Stato 8 giugno 2023)
+(Stato 23 giugno 2023)
 
 *Preambolo*
 
@@ -691,7 +693,6 @@ Allegato 7
 - 10 Entrato in vigore il regolamento ONU emendato in modo che tenga conto della tecnologia per la quale era stata concessa l’omologazione in deroga, il costruttore è autorizzato a domandare un’omologazione di tipo in virtù del regolamento ONU modificato, in sostituzione dell’omologazione in deroga precedentemente concessa. Qualora rilasci tale omologazione di tipo, l’autorità di omologazione deve, appena le è ragionevolmente possibile, revocare l’omologazione in deroga oppure informare l’autorità di omologazione che ha concesso l’omologazione in deroga che quest’ultima dev’essere revocata.
 - 11 Se la procedura di emendamento del regolamento ONU non è stata completata prima della scadenza del limite temporale di cui al paragrafo 8 del presente allegato, la durata di validità di un’omologazione in deroga può essere prorogata, su richiesta della Parte contraente che l’ha rilasciata, con decisione adottata secondo la procedura di cui ai paragrafi 2 e 3 del presente allegato. Tuttavia, se la Parte contraente autorizzata a concedere l’omologazione in deroga non ha provveduto a presentare una proposta di emendamento del regolamento ONU in questione prima del termine indicato al paragrafo 9 del presente allegato, essa deve revocare immediatamente tale omologazione in deroga, tenendo comunque conto del limite temporale di cui al paragrafo 8 del presente allegato. La Parte contraente che ha revocato l’omologazione in deroga ne informa il Comitato di amministrazione durante la sua successiva riunione.
 - 12 Se il Comitato di amministrazione decide di rifiutare un’autorizzazione a rilasciare un’omologazione in deroga, la Parte contraente che ha rilasciato l’omologazione provvisoria di cui al paragrafo 2 del presente allegato ha la facoltà di revocarla. In tale caso, la Parte contraente comunica immediatamente al detentore dell’omologazione provvisoria che tale omologazione provvisoria, concessa conformemente al paragrafo 2 del presente allegato, sarà revocata sei mesi dopo la data della decisione, tenendo conto che essa è valida per almeno dodici mesi a partire dalla data in cui è stata concessa.
-- [tab]
 
 Allegato 8
 
@@ -727,11 +728,12 @@ Allegato 8
 - Il costruttore fornisce inoltre un’assistenza appropriata all’autorità di omologazione o al servizio tecnico.
 - L’accesso e l’assistenza offerti al servizio tecnico non esimono quest’ultimo dagli obblighi che gli incombono in materia di competenze del personale, pagamento dei diritti di licenza e rispetto della riservatezza.
 
-Campo d’applicazione il 22 gennaio 2021
+Campo d’applicazione il 23 giugno 2023
 
 | Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S)<br>Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 6 settembre | 2011 A | 5 novembre | 2011 |
+| Andorra<sup>*</sup> | 11 aprile | 2023 A | 10 giugno | 2023 |
 | Armenia | 1° marzo | 2018 A | 30 aprile | 2018 |
 | Australia<sup>*</sup> | 25 febbraio | 2000 A | 25 aprile | 2000 |
 | Austria<sup>*</sup> | 12 marzo | 1971 A | 11 maggio | 1971 |
@@ -746,6 +748,7 @@ Campo d’applicazione il 22 gennaio 2021
 | Danimarca<sup>*</sup> | 21 ottobre | 1976 A | 20 dicembre | 1976 |
 | Egitto | 5 dicembre | 2012 A | 3 febbraio | 2013 |
 | Estonia<sup>*</sup> | 2 marzo | 1995 A | 1° maggio | 1995 |
+| Filippine | 3 novembre | 2022 A | 2 gennaio | 2023 |
 | Finlandia | 19 luglio | 1976 A | 17 settembre | 1976 |
 | Francia | 26 giugno | 1958 F | 20 giugno | 1959 |
 | Georgia | 26 marzo | 2015 A | 25 maggio | 2015 |
@@ -765,6 +768,7 @@ Campo d’applicazione il 22 gennaio 2021
 | Norvegia | 3 febbraio | 1975 A | 4 aprile | 1975 |
 | Nuova Zelanda<sup>*</sup> | 27 novembre | 2001 A | 26 gennaio | 2002 |
 | Paesi Bassi | 30 giugno | 1960 | 29 agosto | 1960 |
+| Pakistan | 24 febbraio | 2020 A | 24 aprile | 2020 |
 | Polonia<sup>*</sup> | 12 gennaio | 1979 A | 13 marzo | 1979 |
 | Portogallo | 29 gennaio | 1980 A | 29 marzo | 1980 |
 | Regno Unito | 15 gennaio | 1963 A | 16 marzo | 1963 |
@@ -782,6 +786,7 @@ Campo d’applicazione il 22 gennaio 2021
 | Tunisia | 2 novembre | 2007 A | 1° gennaio | 2008 |
 | Turchia<sup>*</sup> | 29 dicembre | 1995 A | 27 febbraio | 1996 |
 | Ucraina<sup>*</sup> | 1° maggio | 2000 A | 30 giugno | 2000 |
+| Uganda | 23 agosto | 2022 A | 22 ottobre | 2022 |
 | Ungheria<sup>*</sup> | 3 maggio | 1960 | 2 luglio | 1960 |
 | Unione europea<sup>*</sup> | 23 gennaio | 1998 A | 24 marzo | 1998 |
 | <sup>*</sup> Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): https://treaties.un.org > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
@@ -912,11 +917,11 @@ Applicato dalla Svizzera dal 2 febbraio 1996
 
 Prescrizioni uniformi relative:
 
-**I. all’omologazione dei motori ad accensione per compressione (motori Diesel) per quanto riguarda l’emissione di materie inquinanti l’aria visibili;**
+**I. all****’****omologazione dei motori ad accensione per compressione (motori Diesel) per quanto riguarda l****’****emissione di materie inquinanti l****’****aria visibili;**
 
-**II. all’omologazione dei veicoli a motore concernente l’installazione di un****motore****ad accensione per compressione (motore Diesel) di tipo omologato;**
+**II. all****’****omologazione dei veicoli a motore concernente l****’****installazione di un****motore****ad accensione per compressione (motore Diesel) di tipo omologato;**
 
-**III. all’omologazione dei veicoli a motore muniti di un motore ad accensione per compressione (motore Diesel) per quanto riguarda l’emissione di materie inquinanti dal motore (motori Diesel);**
+**III. all****’****omologazione dei veicoli a motore muniti di un motore ad accensione per compressione (motore Diesel) per quanto riguarda l****’****emissione di materie inquinanti dal motore (motori Diesel);**
 
 **IV. alla misurazione della potenza dei motori (motori Diesel).**
 
@@ -1166,9 +1171,9 @@ Applicato dalla Svizzera dal 1° gennaio 1997
 
 Condizioni uniformi per l’omologazione:
 
-**I. di un dispositivo d’agganciamento corto (DAC);**
+**I. di un dispositivo d****’****agganciamento corto (DAC);**
 
-**II. dei veicoli per quanto concerne l’installazione di un tipo omologato di DAC.**
+**II. dei veicoli per quanto concerne l****’****installazione di un tipo omologato di DAC.**
 
 Applicato dalla Svizzera dal 13 dicembre 1996
 
@@ -1220,7 +1225,7 @@ Condizioni unitarie per l’omologazione di:
 
 **I. parti di costruzione speciali per veicoli a motore nel cui sistema di****propulsione viene impiegato gas naturale compresso (GNC);**
 
-**II. veicoli comprendenti l’installazione di parti di costruzione speciali di un****tipo omologato per l’impiego di gas naturale compresso (GNC) nel suo sistema di propulsione.**
+**II. veicoli comprendenti l****’****installazione di parti di costruzione speciali di un****tipo omologato per l****’****impiego di gas naturale compresso (GNC) nel suo sistema di propulsione.**
 
 Applicato dalla Svizzera dal 28 dicembre 2000
 
@@ -1258,9 +1263,9 @@ Applicato dalla Svizzera dal 1° febbraio 2003
 
 Prescrizioni uniformi relative all’omologazione di:
 
-**I. impianti specifici di trasformazione a GPL (gas di petrolio****liquefatti) destinati ad essere installati su veicoli a motore per consentire l’utilizzo di GPL nel sistema di propulsione;**
+**I. impianti specifici di trasformazione a GPL (gas di petrolio****liquefatti) destinati ad essere installati su veicoli a motore per consentire l****’****utilizzo di GPL nel sistema di propulsione;**
 
-**II. impianti specifici di trasformazione a GNC (gas naturale compresso) destinati ad essere installati su veicoli a motore per consentire l’utilizzo di GNC nel sistema di propulsione.**
+**II. impianti specifici di trasformazione a GNC (gas naturale compresso) destinati ad essere installati su veicoli a motore per consentire l****’****utilizzo di GNC nel sistema di propulsione.**
 
 Applicato dalla Svizzera dal 30 ottobre 2003
 
@@ -1458,7 +1463,7 @@ Applicato dalla Svizzera dal 2 gennaio 2019
 
 # Regolamento n. 148 allegato all’accordo
 
-Prescrizioni uniformi per l'omologazione dei dispositivi di segnalazione luminosa per veicoli a motore e dei loro rimorchi
+Prescrizioni uniformi per l’omologazione dei dispositivi di segnalazione luminosa per veicoli a motore e dei loro rimorchi
 
 Applicato dalla Svizzera dal 15 novembre 2019
 
@@ -1576,7 +1581,7 @@ Prescrizioni uniformi relative all’omologazione dei veicoli a motore per quant
 
 Applicato dalla Svizzera dall’8 giugno 2023
 
-[^1]: RU 2017 5085 RU 1973 1465
+[^1]: RU 1973 1465
 [^2]: RU 1973 1468, 1978 518; FF 1972 II 205
 [^3]: RU 1996 2158
 [^4]: Per «autorità competente» si intende l’autorità di omologazione o quella designata a tal fine, oppure un organismo di accreditamento idoneo che opera per loro conto.
