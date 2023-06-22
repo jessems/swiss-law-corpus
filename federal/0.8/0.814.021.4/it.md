@@ -4,8 +4,8 @@ sr: "0.814.021.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/456"
 title: "Emendamento al Protocollo di Montreal sulle sostanze che impoveriscono lo strato di ozono, del 3 dicembre 1999"
 lang: "it"
-version: "2020-04-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20200409/it/xml/fedlex-data-admin-ch-eli-cc-2003-456-20200409-it-xml-2.xml"
+version: "2023-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20230623/it/xml/fedlex-data-admin-ch-eli-cc-2003-456-20230623-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Emendamento al Protocollo di Montreal<br>sulle sostanze che impoveriscono lo strato di ozono
 
-Concluso a Pechino il 3 dicembre 1999
+Concluso a Pechino il 3 dicembre 1999<br>Approvato dall’Assemblea federale il 6 giugno 2002[^1]<br>Ratificato con strumenti depositati dalla Svizzera il 28 agosto 2002<br>Entrato in vigore per la Svizzera il 26 novembre 2002
 
-Approvato dall’Assemblea federale il 6 giugno 2002[^1]
-
-Ratificato con strumenti depositati dalla Svizzera il 28 agosto 2002
-
-Entrato in vigore per la Svizzera il 26 novembre 2002
-
-(Stato 9 aprile 2020)
+(Stato 23 giugno 2023)
 
 ###### Art. 1 Emendamento
 
@@ -60,7 +54,7 @@ Ciascuna Parte garantisce che, durante il periodo di dodici mesi a partire dal 1
 
 ## E. Articolo 3
 
-All’articolo 3 del Protocollo, le parole: *articoli 2, 2A a 2H*sono sostituite da: *artic**o**li 2, da 2A a 2I*
+All’articolo 3 del Protocollo, le parole: *articoli 2, 2A a 2H*sono sostituite da: *articoli 2, da 2A a 2I*
 
 ## F. Articolo 4 paragrafi 1<sup>quinquies</sup> e 1<sup>sexies</sup>
 
@@ -145,9 +139,9 @@ Nessuno Stato o organizzazione regionale di integrazione economica può deposita
 
 (Seguono le firme)
 
-Campo d’applicazione il 9 aprile 2020
+Campo d’applicazione il 23 giugno 2023
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 17 giugno | 2004 A | 15 settembre | 2004 |
 | Albania | 25 maggio | 2006 A | 23 agosto | 2006 |
@@ -299,6 +293,9 @@ Campo d’applicazione il 9 aprile 2020
 | Qatar | 29 gennaio | 2009 | 29 aprile | 2009 |
 | Regno Unito | 12 ottobre | 2001 | 25 febbraio | 2002 |
 | Gibilterra | 5 agosto | 2014 | 5 agosto | 2014 |
+| Guernsey | 2 novembre | 2022 | 2 novembre | 2022 |
+| Isola di Man | 25 febbraio | 2021 | 25 febbraio | 2021 |
+| Jersey | 4 agosto | 2020 | 4 agosto | 2020 |
 | Romania | 17 novembre | 2005 | 15 febbraio | 2006 |
 | Ruanda | 7 gennaio | 2004 A | 6 aprile | 2004 |
 | Russia | 14 dicembre | 2005 | 14 marzo | 2006 |
@@ -351,8 +348,8 @@ Campo d’applicazione il 9 aprile 2020
 | Yemen | 13 ottobre | 2009 A | 11 gennaio | 2010 |
 | Zambia | 11 ottobre | 2007 A | 9 gennaio | 2008 |
 | Zimbabwe | 1° marzo | 2012 A | 30 maggio | 2012 |
-| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), <br>Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup>Al Regno in Europa. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): http://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>a</sup> Al Regno in Europa. |  |  |  |  |
 
 [^1]: RU 2003 3287
 [^2]: RS 0.814.021
