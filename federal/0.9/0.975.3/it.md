@@ -4,8 +4,8 @@ sr: "0.975.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/304"
 title: "Convenzione del 10 dicembre 2014 delle Nazioni Unite sulla trasparenza nell'arbitrato tra investitori e Stato, basato su trattati"
 lang: "it"
-version: "2020-07-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/304/20200708/it/xml/fedlex-data-admin-ch-eli-cc-2017-304-20200708-it-xml-2.xml"
+version: "2023-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/304/20230623/it/xml/fedlex-data-admin-ch-eli-cc-2017-304-20230623-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Convenzione delle Nazioni Unite <br>sulla trasparenza nell’arbitrato tra investitori e Stato, basato su trattati
 
-Conclusa a New York il 10 dicembre 2014
+Conclusa a New York il 10 dicembre 2014<br>Approvata dall’Assemblea federale il 16 dicembre 2016[^1]<br>Strumento di ratifica depositato dalla Svizzera il 18 aprile 2017<br>Entrata in vigore per la Svizzera il 18 ottobre 2017
 
-Approvata dall’Assemblea federale il 16 dicembre 2016[^1]
-
-Strumento di ratifica depositato dalla Svizzera il 18 aprile 2017
-
-Entrata in vigore per la Svizzera il 18 ottobre 2017
-
-(Stato 8 luglio 2020)
+(Stato 23 giugno 2023)
 
 *Preambolo*
 
@@ -166,13 +160,17 @@ Fatto in un unico originale le cui versioni in lingua araba, cinese, inglese, fr
 
 (Seguono le firme)
 
-Campo d’applicazione l’8 luglio 2020
+Campo d’applicazione il 23 giugno 2023
 
 | Stati partecipanti | Ratifica |  | Entrata in vigore |  |
 |---|---|---|---|---|
+| Australia | 17 settembre | 2020 | 17 marzo | 2021 |
+| Benin | 19 luglio | 2021 | 19 gennaio | 2022 |
+| Bolivia | 13 ottobre | 2020 | 13 aprile | 2021 |
 | Camerun | 18 giugno | 2018 | 18 dicembre | 2018 |
 | Canada | 12 dicembre | 2016 | 18 ottobre | 2017 |
 | Gambia | 28 settembre | 2018 | 28 marzo | 2019 |
+| Iraq | 20 agosto | 2021 | 20 febbraio | 2022 |
 | Maurizio | 5 giugno | 2015 | 18 ottobre | 2017 |
 | Svizzera | 18 aprile | 2017 | 18 ottobre | 2017 |
 

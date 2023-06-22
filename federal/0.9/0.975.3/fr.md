@@ -4,8 +4,8 @@ sr: "0.975.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/304"
 title: "Convention du 10 décembre 2014 des Nations Unies sur la transparence dans l'arbitrage entre investisseurs et Etats fondé sur des traités"
 lang: "fr"
-version: "2020-07-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/304/20200708/fr/xml/fedlex-data-admin-ch-eli-cc-2017-304-20200708-fr-xml-2.xml"
+version: "2023-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/304/20230623/fr/xml/fedlex-data-admin-ch-eli-cc-2017-304-20230623-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 18 avril 2017
 
 Entrée en vigueur pour la Suisse le 18 octobre 2017
 
-(Etat le 8 juillet 2020)
+(État le 23 juin 2023)
 
 *Préambule*
 
@@ -166,13 +166,17 @@ Fait en un seul original, dont les textes anglais, arabe, chinois, espagnol, fra
 
 (Suivent les signatures)
 
-Champ d’application le 8 juillet 2020
+Champ d’application le 23 juin 2023
 
 | États parties | Ratification |  | Entrée en vigueur |  |
 |---|---|---|---|---|
+| Australie | 17 septembre | 2020 | 17 mars | 2021 |
+| Bénin | 19 juillet | 2021 | 19 janvier | 2022 |
+| Bolivie | 13 octobre | 2020 | 13 avril | 2021 |
 | Cameroun | 18 juin | 2018 | 18 décembre | 2018 |
 | Canada | 12 décembre | 2016 | 18 octobre | 2017 |
 | Gambie | 28 septembre | 2018 | 28 mars | 2019 |
+| Iraq | 20 août | 2021 | 20 février | 2022 |
 | Maurice | 5 juin | 2015 | 18 octobre | 2017 |
 | Suisse | 18 avril | 2017 | 18 octobre | 2017 |
 
