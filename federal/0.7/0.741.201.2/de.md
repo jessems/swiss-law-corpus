@@ -4,8 +4,8 @@ sr: "0.741.201.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/626_626_626"
 title: "Protokoll vom 1. März 1973 über Strassenmarkierungen zum Europäischen Zusatzübereinkommen zum Übereinkommen über Strassenverkehrszeichen, das in Wien am 8. November 1968 zur Unterzeichnung aufgelegt wurde (mit Anhang)"
 lang: "de"
-version: "2016-12-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/626_626_626/20161229/de/xml/fedlex-data-admin-ch-eli-cc-1993-626_626_626-20161229-de-xml-2.xml"
+version: "2023-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/626_626_626/20230623/de/xml/fedlex-data-admin-ch-eli-cc-1993-626_626_626-20230623-de-xml-7.xml"
 format: "akn"
 ---
 
@@ -13,19 +13,19 @@ format: "akn"
 
 AS **1993** 626; BBl **1978** I 1440
 
-Übersetzung*[^1]*
+Übersetzung
 
 Protokoll über Strassenmarkierungen
 
-zum Europäischen Zusatzübereinkommen zum Übereinkommen <br>über Strassenverkehrszeichen, das in Wien am 8. November 1968 <br>zur Unterzeichnung aufgelegt wurde
+zum Europäischen Zusatzübereinkommen zum Übereinkommen über Strassenverkehrszeichen, das in Wien am 8. November 1968 zur Unterzeichnung aufgelegt wurde
 
-Abgeschlossen in Genf am 1. März 1973 <br>Von der Bundesversammlung genehmigt am 15. Dezember 1978[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 11. Dezember 1991 <br>In Kraft getreten für die Schweiz am 11. Dezember 1992
+Abgeschlossen in Genf am 1. März 1973 <br>Von der Bundesversammlung genehmigt am 15. Dezember 1978[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 11. Dezember 1991 <br>In Kraft getreten für die Schweiz am 11. Dezember 1992
 
-(Stand am 29. Dezember 2016)
+(Stand am 23. Juni 2023)
 
 Die Vertragsparteien
 
-die auch Vertragsparteien des am 8. November 1968[^3] in Wien zur Unterzeichnung aufgelegten Übereinkommens über Strassenverkehrszeichen und des am 1. Mai 1971[^4] in Genf zur Unterzeichnung aufgelegten Europäischen Zusatzübereinkommens zu diesem Übereinkommen sind,
+die auch Vertragsparteien des am 8. November 1968[^2] in Wien zur Unterzeichnung aufgelegten Übereinkommens über Strassenverkehrszeichen und des am 1. Mai 1971[^3] in Genf zur Unterzeichnung aufgelegten Europäischen Zusatzübereinkommens zu diesem Übereinkommen sind,
 
 in dem Wunsch, eine grössere Einheitlichkeit der Vorschriften über Strassenmarkierungen in Europa herbeizuführen,
 
@@ -97,7 +97,7 @@ Dieses Protokoll tritt ausser Kraft, wenn zu irgendeinem Zeitpunkt die Zahl der 
 
 ###### Art. 10
 
-Dieses Protokoll ist nicht so auszulegen, als hindere es eine Vertragspartei, Massnahmen zu ergreifen, die sie für ihre innere oder äussere Sicherheit als notwendig erachtet und die mit der Charta der Vereinten Nationen[^5] vereinbar und auf die Erfordernisse der Lage beschränkt sind.
+Dieses Protokoll ist nicht so auszulegen, als hindere es eine Vertragspartei, Massnahmen zu ergreifen, die sie für ihre innere oder äussere Sicherheit als notwendig erachtet und die mit der Charta der Vereinten Nationen[^4] vereinbar und auf die Erfordernisse der Lage beschränkt sind.
 
 ###### Art. 11
 
@@ -235,7 +235,7 @@ Diese Nummer lautet: «Zeichnung A‑33» tritt anstelle von «Zeichnung 4» und
 
 Nummer 15
 
-Diese Nummer lautet: «Man bezeichnet als ‹Sichtweite› den Abstand, in dem ein auf der Fahrbahnoberfläche befindlicher Gegenstand einer bestimmten Höhe von einem Beobachter gesehen werden kann, dessen Auge sich auf gleicher Höhe oder unter der des Gegenstandes befindet[^6]. Wird es für erforderlich erachtet, die Benutzung des dem Gegenverkehr vorbehaltenen Fahrbahnteiles an bestimmten Kreuzungen oder an Stellen mit beschränkter Sichtweite (Kuppen, Kurven und so weiter) oder auf Abschnitten mit enger Fahrbahn oder einer anderen Besonderheit zu verbieten, so sollen Beschränkungen auf’ Strecken, wo die Sichtweite unter einem bestimmten Mindestmass M liegt, durch ununterbrochene Linien nach den Zeichnungen A‑12 bis A‑19 angeordnet werden. Lassen die örtlichen Verhältnisse eine Anbringung ununterbrochener Linien nicht zu, sollen Warnlinien nach Artikel 26 Absatz 2 Buchstabe a Ziffer 11 des Übereinkommens angebracht werden.»
+Diese Nummer lautet: «Man bezeichnet als ‹Sichtweite› den Abstand, in dem ein auf der Fahrbahnoberfläche befindlicher Gegenstand einer bestimmten Höhe von einem Beobachter gesehen werden kann, dessen Auge sich auf gleicher Höhe oder unter der des Gegenstandes befindet[^5]. Wird es für erforderlich erachtet, die Benutzung des dem Gegenverkehr vorbehaltenen Fahrbahnteiles an bestimmten Kreuzungen oder an Stellen mit beschränkter Sichtweite (Kuppen, Kurven und so weiter) oder auf Abschnitten mit enger Fahrbahn oder einer anderen Besonderheit zu verbieten, so sollen Beschränkungen auf’ Strecken, wo die Sichtweite unter einem bestimmten Mindestmass M liegt, durch ununterbrochene Linien nach den Zeichnungen A‑12 bis A‑19 angeordnet werden. Lassen die örtlichen Verhältnisse eine Anbringung ununterbrochener Linien nicht zu, sollen Warnlinien nach Artikel 26 Absatz 2 Buchstabe a Ziffer 11 des Übereinkommens angebracht werden.»
 
 Nummer 16
 
@@ -358,319 +358,195 @@ Zeichnung A-1
 
 **Längsmarkierungen**
 
-[Bild]
-
 Zeichnung A-2
 
 Markierung und Fahrbahnen mit Gegenverkehr und zwei Fahrstreifen
-
-[Bild]
 
 Zeichnung A-3
 
 Markierung von Fahrbahnen mit Gegenverkehr und drei Fahrstreifen
 
-[Bild]
-
 Zeichnung A-4
 
-Markierung von Fahrbahnen mit Gegenverkehr und vier oder mehr<br>Fahrstreifen
-
-[Bild]
+Markierung von Fahrbahnen mit Gegenverkehr und vier oder mehr Fahrstreifen
 
 Zeichnung A-5
 
-Markierung von Fahrbahnen mit Gegenverkehr und drei Fahrstreifen,<br>darunter einen Umkehrfahrstreifen
-
-[Bild]
+Markierung von Fahrbahnen mit Gegenverkehr und drei Fahrstreifen, darunter einen Umkehrfahrstreifen
 
 Zeichnung A-6
-
-[Bild]
 
 Zeichnung A-7
 
 Markierung von Einbahnstrassen
 
-[Bild]
-
 Zeichnung A-8
 
 Markierung einer Fahrbahn der Autobahn
 
-[Bild]
-
-[Bild]
-
-[Bild]
-
-[Bild]
-
 Zeichnung A-12
 
-Markierung von Fahrbahnen mit Gegenverkehr in vertikalen Kurven<br>mit beschränkter Sichtweite
-
-[Bild]
+Markierung von Fahrbahnen mit Gegenverkehr in vertikalen Kurven mit beschränkter Sichtweite
 
 Zeichnung A-12 (Fortsetzung)
 
-Markierung von Fahrbahnen mit Gegenverkehr in vertikalen Kurven<br>mit beschränkter Sichtweite
-
-[Bild]
+Markierung von Fahrbahnen mit Gegenverkehr in vertikalen Kurven mit beschränkter Sichtweite
 
 Zeichnung A-14
 
-Markierung von Fahrbahnen mit Gegenverkehr in vertikalen Kurven<br>mit beschränkter Sichtweite
-
-[Bild]
+Markierung von Fahrbahnen mit Gegenverkehr in vertikalen Kurven mit beschränkter Sichtweite
 
 Zeichnung A-16
 
-Markierung von Fahrbahnen mit Gegenverkehr in horizontalen Kurven<br>mit beschränkter Sichtweite
-
-[Bild]
+Markierung von Fahrbahnen mit Gegenverkehr in horizontalen Kurven mit beschränkter Sichtweite
 
 Zeichnung A-18
-
-[Bild]
-
-[Bild]
-
-[Bild]
-
-[Bild]
 
 Zeichnung A-23
 
 Vorankündigungspfeil
 
-[Bild]
-
-[Bild]
-
-[Bild]
-
-[Bild]
-
 Zeichnung A-27
 
 Markierung der Fahrbahn bei Hindernissen
-
-[Bild]
 
 Zeichnung A-28
 
 Markierung mit Leitlinien an Kreuzungen
 
-[Bild]
-
 Zeichnung A-29 a
 
 Markierung mit Leitlinien und Pfeilen an Kreuzungen
-
-[Bild]
 
 Zeichnung A-29 b
 
 Markierung mit Leitlinien und Pfeilen an Kreuzungen
 
-[Bild]
-
 Zeichnung A-30
 
 Haltlinie
-
-[Bild]
 
 Zeichnung A-31
 
 Einordnungsfahrstreifen vor Kreuzungen
 
-[Bild]
-
 Zeichnung A-32
 
 Rechtwinklige Kreuzung mit einer Vorfahrtstrasse
 
-[Bild]
-
 Zeichnung A-33
-
-[Bild]
 
 Zeichnung A-34
 
 Markierung an einer Kreuzung mit einer Vorfahrtstrasse
 
-[Bild]
-
 Zeichnung A-35
 
 Warndreieck zur Warnung vor einer Kreuzung mit einer Vorfahrtstrasse
-
-[Bild]
-
-[Bild]
-
-[Bild]
 
 Zeichnung A-38
 
 Rechtwinklige Kreuzung, bei der der Radweg gleichfalls Vorfahrt hat
 
-[Bild]
-
 Zeichnung A-39
 
 Einordnungspfeile
-
-[Bild]
 
 Zeichnung A-40
 
 Einordnungspfeile
 
-[Bild]
-
 Zeichnung A-41
 
 Markierungen mit Einordnungspfeilen vor zwei kurz hintereinander folgenden Kreuzungen, wo ein Einordnen vor der ersten Kreuzung erforderlich ist
 
-[Bild]
-
-[Bild]
-
 Zeichnung A-43 a
 
-Buchstaben für Aufschriften auf Strassen mit einer<br>Geschwindigkeitsbegrenzung von 60 km/h oder weniger
-
-[Bild]
+Buchstaben für Aufschriften auf Strassen mit einer Geschwindigkeitsbegrenzung von 60 km/h oder weniger
 
 Zeichnung A-43 b
 
 Buchstaben für Aufschriften auf Strassen mit einer Geschwindigkeitsbeschränkung von 60 km/h oder weniger
 
-[Bild]
-
 Zeichnung A-43 c
 
-Buchstaben für Aufschriften auf Strassen mit einer<br>Geschwindigkeitsbeschränkung von 60 km/h oder weniger
-
-[Bild]
+Buchstaben für Aufschriften auf Strassen mit einer Geschwindigkeitsbeschränkung von 60 km/h oder weniger
 
 Zeichnung A-43 d
 
-Buchstaben für Aufschriften auf Strassen mit einer<br>Geschwindigkeitsbeschränkung von 60 km/h oder weniger
-
-[Bild]
+Buchstaben für Aufschriften auf Strassen mit einer Geschwindigkeitsbeschränkung von 60 km/h oder weniger
 
 Zeichnung A-44 a
 
 Buchstaben für Aufschriften auf Strassen mit einer Geschwindigkeitsbegrenzung von 60 km/h oder weniger
 
-[Bild]
-
 Zeichnung A-44 b
 
-Buchstaben für Aufschriften auf Strassen mit einer<br>Geschwindigkeitsbegrenzung von 60 km/h oder weniger
-
-[Bild]
+Buchstaben für Aufschriften auf Strassen mit einer Geschwindigkeitsbegrenzung von 60 km/h oder weniger
 
 Zeichnung A-45
 
-Beispiel einer Aufschrift auf Strassen mit einer<br>Geschwindigkeitsbeschränkung von 60 km/h oder weniger
-
-[Bild]
+Beispiel einer Aufschrift auf Strassen mit einer Geschwindigkeitsbeschränkung von 60 km/h oder weniger
 
 Zeichnung A-46
 
-Beispiel einer Aufschrift auf Strassen mit einer<br>Geschwindigkeitsbeschränkung von 60 km/h oder weniger
-
-[Bild]
+Beispiel einer Aufschrift auf Strassen mit einer Geschwindigkeitsbeschränkung von 60 km/h oder weniger
 
 Zeichnung A-47 a
 
-Ziffern für Aufschriften auf Strassen mit einer<br>Geschwindigkeitsbeschränkung von 60 km/h oder weniger
-
-[Bild]
+Ziffern für Aufschriften auf Strassen mit einer Geschwindigkeitsbeschränkung von 60 km/h oder weniger
 
 Zeichnung A-47 b
 
-Ziffern für Aufschriften auf Strassen mit einer<br>Geschwindigkeitsbeschränkung von 60 km/h oder weniger
-
-[Bild]
+Ziffern für Aufschriften auf Strassen mit einer Geschwindigkeitsbeschränkung von 60 km/h oder weniger
 
 Zeichnung A-47 c
 
 Ziffern für Aufschriften auf Strassen mit einer Geschwindigkeitsbeschränkung von 60 km/h oder weniger
 
-[Bild]
-
 Zeichnung A-48
 
 Beispiel einer Aufschrift auf Strassen mit einer Geschwindigkeitsbeschränkung von 60 km/h oder weniger
 
-[Bild]
-
 Zeichnung A-49 a
 
-Buchstaben für Aufschriften auf Strassen mit einer<br>Geschwindigkeitsbeschränkung von mehr als 60 km/h oder ohne<br>Geschwindigkeitsbeschränkung
-
-[Bild]
+Buchstaben für Aufschriften auf Strassen mit einer Geschwindigkeitsbeschränkung von mehr als 60 km/h oder ohne Geschwindigkeitsbeschränkung
 
 Zeichnung A-49 b
 
-Buchstaben für Aufschriften auf Strassen mit einer<br>Geschwindigkeitsbeschränkung von mehr als 60 km/h oder ohne<br>Geschwindigkeitsbeschränkung
-
-[Bild]
+Buchstaben für Aufschriften auf Strassen mit einer Geschwindigkeitsbeschränkung von mehr als 60 km/h oder ohne Geschwindigkeitsbeschränkung
 
 Zeichnung A-50
 
-Buchstaben für Aufschriften auf Strassen mit einer<br>Geschwindigkeitsbeschränkung von mehr als 60 km/h oder ohne<br>Geschwindigkeitsbeschränkung
-
-[Bild]
+Buchstaben für Aufschriften auf Strassen mit einer Geschwindigkeitsbeschränkung von mehr als 60 km/h oder ohne Geschwindigkeitsbeschränkung
 
 Zeichnung A-51
 
-Beispiel einer Aufschrift auf Strassen mit einer<br>Geschwindigkeitsbeschränkung von mehr als 60 km/h oder ohne<br>Geschwindigkeitsbeschränkung
-
-[Bild]
+Beispiel einer Aufschrift auf Strassen mit einer Geschwindigkeitsbeschränkung von mehr als 60 km/h oder ohne Geschwindigkeitsbeschränkung
 
 Zeichnung A-52
 
-Beispiel einer Aufschrift auf Strassen mit einer<br>Geschwindigkeitsbeschränkung von mehr als 60 km/h oder ohne<br>Geschwindigkeitsbeschränkung
-
-[Bild]
+Beispiel einer Aufschrift auf Strassen mit einer Geschwindigkeitsbeschränkung von mehr als 60 km/h oder ohne Geschwindigkeitsbeschränkung
 
 Zeichnung A-53
 
-Ziffern für Aufschriften auf Strassen mit einer<br>Geschwindigkeitsbeschränkung von mehr als 60 km/h oder ohne<br>Geschwindigkeitsbeschränkung
-
-[Bild]
+Ziffern für Aufschriften auf Strassen mit einer Geschwindigkeitsbeschränkung von mehr als 60 km/h oder ohne Geschwindigkeitsbeschränkung
 
 Zeichnung A-54
 
-Beispiel einer Aufschrift auf Strassen mit einer<br>Geschwindigkeitsbeschränkung von mehr als 60 km/h oder ohne<br>Geschwindigkeitsbeschränkung
-
-[Bild]
+Beispiel einer Aufschrift auf Strassen mit einer Geschwindigkeitsbeschränkung von mehr als 60 km/h oder ohne Geschwindigkeitsbeschränkung
 
 Zeichnung A-55
 
 Markierung eines Parkverbots
 
-[Bild]
-
 Zeichnung A-56
 
 Markierung eines Parkverbots
 
-[Bild]
+Geltungsbereich am 23. Juni 2023
 
-[Bild]
-
-Geltungsbereich am 29. Dezember 2016
-
-| Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation<br>Beitritt (B)<br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Albanien | 6. Juni | 2005 B | 6. Juni | 2006 |
 | Aserbaidschan* | 11. Juli | 2011 B | 11. Juli | 2012 |
@@ -685,11 +561,12 @@ Geltungsbereich am 29. Dezember 2016
 | Griechenland | 18. Dezember | 1986 B | 18. Dezember | 1987 |
 | Italien | 7. Februar | 1997 B | 7. Februar | 1998 |
 | Kasachstan | 7. Juni | 2011 B | 7. Juni | 2012 |
+| Liechtenstein* | 2. März | 2020 B | 2. März | 2021 |
 | Luxemburg | 25. November | 1975 | 25. April | 1985 |
-| Mazedonien | 20. Dezember | 1999 N | 17. November | 1991 |
 | Moldau | 27. Oktober | 2015 B | 27. Oktober | 2016 |
 | Montenegro | 23. Oktober | 2006 N | 3. Juni | 2006 |
 | Niederlande* <sup>a</sup> | 8. November | 2007 B | 8. November | 2008 |
+| Nordmazedonien | 20. Dezember | 1999 N | 17. November | 1991 |
 | Österreich* | 11. August | 1981 | 25. April | 1985 |
 | Polen* | 23. August | 1984 B | 23. August | 1985 |
 | Russland* | 6. April | 1984 | 25. April | 1985 |
@@ -698,11 +575,12 @@ Geltungsbereich am 29. Dezember 2016
 | Serbien | 12. März | 2001 N | 27. April | 1992 |
 | Slowakei* | 28. Mai | 1993 N | 1. Januar | 1993 |
 | Tschechische Republik* | 2. Juni | 1993 N | 1. Januar | 1993 |
+| Turkmenistan | 31. August | 2020 B | 31. August | 2021 |
+| Türkei* | 17. Mai | 2023 B | 17. Mai | 2024 |
 | Ukraine* | 9. Mai | 1984 B | 9. Mai | 1985 |
 | Ungarn* | 16. März | 1976 | 25. April | 1985 |
 | Zypern* | 16. August | 2016 B | 16. August | 2017 |
-| * | Vorbehalte und Erklärungen. Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |
-| <sup>a</sup> | Für das Königreich in Europa |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Für das Königreich in Europa. |  |  |  |  |
 
 Vorbehalte und Erklärungen
 
@@ -718,9 +596,8 @@ Zu Ziffer 6 des Anhangs (Art. 29 Abs. 2 des Übereinkommens)
 
 Die Schweiz betrachtet sich nicht an Artikel 29 Absatz 2 Sätze 1 und 2 des Übereinkommens in der Fassung von Ziffer 6 des Anhangs gebunden.
 
-[^1]: Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
-[^2]: Art. 1 Abs. 1 Bst. e des BB vom 15. Dez. 1978 (AS 1993 400)
-[^3]: SR 0.741.20
-[^4]: SR 0.741.201
-[^5]: SR 0.120
-[^6]: Unter Berücksichtigung der gegenwärtigen Konstruktionsmerkmale der Kraftfahrzeuge wird empfohlen, 1 m (3 Fuss 4 Zoll) für die Augenhöhe und 1,20 m (4 Fuss) für die Höhe des Gegenstandes anzunehmen.
+[^1]: Art. 1 Abs. 1 Bst. e des BB vom 15. Dez. 1978 (AS 1993 400)
+[^2]: SR 0.741.20
+[^3]: SR 0.741.201
+[^4]: SR 0.120
+[^5]: Unter Berücksichtigung der gegenwärtigen Konstruktionsmerkmale der Kraftfahrzeuge wird empfohlen, 1 m (3 Fuss 4 Zoll) für die Augenhöhe und 1,20 m (4 Fuss) für die Höhe des Gegenstandes anzunehmen.
