@@ -4,8 +4,8 @@ sr: "0.814.021.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/456"
 title: "Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen, vom 3. Dezember 1999"
 lang: "de"
-version: "2020-04-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20200409/de/xml/fedlex-data-admin-ch-eli-cc-2003-456-20200409-de-xml-2.xml"
+version: "2023-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20230623/de/xml/fedlex-data-admin-ch-eli-cc-2003-456-20230623-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -25,13 +25,13 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 28. August 2002
 
 In Kraft getreten für die Schweiz am 26. November 2002
 
-(Stand am 9. April 2020)
+(Stand am 23. Juni 2023)
 
 ###### Art. 1 Änderung
 
 ## A. Artikel 2 Absatz 5
 
-In Artikel 2 Absatz 5 des Protokolls*[^2]* werden die Worte Artikeln 2A bis 2E durch folgende Worte ersetzt: Artikeln 2A bis 2F
+In Artikel 2 Absatz 5 des Protokolls[^2] werden die Worte Artikeln 2A bis 2E durch folgende Worte ersetzt: Artikeln 2A bis 2F
 
 ## B. Artikel 2 Absatz 8 Buchstabe a und Absatz 11
 
@@ -52,7 +52,7 @@ Zur Befriedigung der grundlegenden nationalen Bedürfnisse der in Artikel 5 Absa
 
 Nach Artikel 2H des Protokolls wird folgender Artikel eingefügt:
 
-*Art. 2I Bromchlormethan*
+*Art. 2I**Bromchlormethan*
 
 Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten, der am 1. Januar 2002 beginnt, und in jedem Zwölfmonatszeitraum danach, der berechnete Umfang ihres Verbrauchs und ihrer Produktion des geregelten Stoffes in Gruppe III der Anlage C Null nicht übersteigt. Dieser Absatz findet Anwendung, soweit nicht die Vertragsparteien beschliessen, den Umfang der Produktion oder des Verbrauchs zu gestatten, der zur Erfüllung von Zwecken notwendig ist, die von ihnen einvernehmlich als wesentlich erachtet werden.
 
@@ -143,7 +143,7 @@ Kein Staat oder keine Organisation der regionalen Wirtschaftsintegration kann ei
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 9. April 2020
+Geltungsbereich am 23. Juni 2023
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -346,10 +346,13 @@ Geltungsbereich am 9. April 2020
 | Vereinigte Staaten | 1. Oktober | 2003 | 30. Dezember | 2003 |
 | Vereinigtes Königreich | 12. Oktober | 2001 | 25. Februar | 2002 |
 | Gibraltar | 5. August | 2014 | 5. August | 2014 |
+| Guernsey | 2. November | 2022 | 2. November | 2022 |
+| Insel Man | 25. Februar | 2021 | 25. Februar | 2021 |
+| Jersey | 4. August | 2020 | 4. August | 2020 |
 | Vietnam | 3. Dezember | 2004 | 3. März | 2005 |
 | Zentralafrikanische Republik | 29. Mai | 2008 | 27. August | 2008 |
 | Zypern | 2. September | 2004 | 1. Dezember | 2004 |
-| * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des <br>Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, <br>3003 Bern, bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen (UNO): http://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 | <sup>a</sup> Für das Königreich in Europa. |  |  |  |  |
 
 [^1]: AS 2003 3287

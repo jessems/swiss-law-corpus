@@ -4,8 +4,8 @@ sr: "0.814.021.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/456"
 title: "Amendement au Protocole de Montréal relatif à des substances qui appauvrissent la couche d'ozone, du 3 décembre 1999"
 lang: "fr"
-version: "2020-04-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20200409/fr/xml/fedlex-data-admin-ch-eli-cc-2003-456-20200409-fr-xml-2.xml"
+version: "2023-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20230623/fr/xml/fedlex-data-admin-ch-eli-cc-2003-456-20230623-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -25,13 +25,13 @@ Instrument de ratification déposé par la Suisse le 28 août 2002
 
 Entrée en vigueur pour la Suisse le 26 novembre 2002
 
-(Etat le 9 avril 2020)
+(État le 23 juin 2023)
 
 ###### Art. 1 Amendement
 
 ## A. Art. 2, par. 5
 
-Au par. 5 de l’art. 2 du Protocole*[^2]*, remplacer les mots: Art. 2A à l’art. 2E par les mots: Art. 2A à 2F
+Au par. 5 de l’art. 2 du Protocole[^2], remplacer les mots: Art. 2A à l’art. 2E par les mots: Art. 2A à 2F
 
 ## B. Art. 2, par. 8 a) et 11
 
@@ -145,9 +145,9 @@ Aucun État ni organisation régionale d’intégration économique ne peut dép
 
 (Suivent les signatures)
 
-Champ d’application le 9 avril 2020
+Champ d’application le 23 juin 2023
 
-| États parties | Ratification Adhésion (A) Succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 17 juin | 2004 A | 15 septembre | 2004 |
 | Afrique du Sud | 11 novembre | 2004 A | 9 février | 2005 |
@@ -294,7 +294,6 @@ Champ d’application le 9 avril 2020
 | Papouasie-Nouvelle-Guinée | 12 novembre | 2013 A | 10 février | 2014 |
 | Paraguay | 18 juillet | 2006 A | 16 octobre | 2006 |
 | Pays-Bas <sup>a</sup>* | 13 novembre | 2001 | 25 février | 2002 |
-| Gibraltar | 5 août | 2014 | 5 août | 2014 |
 | Pérou | 26 septembre | 2012 | 25 décembre | 2012 |
 | Philippines | 23 mai | 2006 | 21 août | 2006 |
 | Pologne | 13 avril | 2006 | 12 juillet | 2006 |
@@ -304,7 +303,11 @@ Champ d’application le 9 avril 2020
 | République dominicaine | 1<sup>er</sup> octobre | 2009 | 30 décembre | 2009 |
 | République tchèque | 9 mai | 2001 | 25 février | 2002 |
 | Roumanie | 17 novembre | 2005 | 15 février | 2006 |
-| Royaume-Uni | 12 octobre | 2001 | 25 février | 2002 |
+| Royaume-Uni |  |  |  |  |
+| Gibraltar | 5 août | 2014 | 5 août | 2014 |
+| Guernesey | 2 novembre | 2022 | 2 novembre | 2022 |
+| Île de Man | 25 février | 2021 | 25 février | 2021 |
+| Jersey | 4 août | 2020 | 4 août | 2020 |
 | Russie | 14 décembre | 2005 | 14 mars | 2006 |
 | Rwanda | 7 janvier | 2004 A | 6 avril | 2004 |
 | Sainte-Lucie | 12 décembre | 2001 | 12 mars | 2002 |
@@ -351,7 +354,7 @@ Champ d’application le 9 avril 2020
 | Yémen | 13 octobre | 2009 A | 11 janvier | 2010 |
 | Zambie | 11 octobre | 2007 A | 9 janvier | 2008 |
 | Zimbabwe | 1<sup>er</sup> mars | 2012 A | 30 mai | 2012 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Pour le Royaume en Europe. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): http://treaties.un.org ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 [^1]: RO 2003 3287
 [^2]: RS 0.814.021
