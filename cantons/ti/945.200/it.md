@@ -3,17 +3,16 @@ jurisdiction: "TI"
 number: "945.200"
 title: "Legge sull’apertura dei negozi"
 lang: "it"
-version: "2022-01-28"
-source: "https://www.lexfind.ch/tolv/213560/it"
+version: "2023-06-23"
+source: "https://www.lexfind.ch/tolv/230679/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23518"
 format: "pdf"
 ---
 
 945.200
-
 Legge
 sull’apertura dei negozi
-(del 23 marzo 2015)
+del 23 marzo 2015 (stato 23 giugno 2023)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
 visto il messaggio 23 marzo 2011 n. 6480 del Consiglio di Stato;
@@ -61,6 +60,8 @@ Controllo
 1Su segnalazione della Commissione consultiva o d’ufficio, il Dipartimento può procedere
 Art. 7
 ai controlli dei negozi sull’osservanza delle disposizioni della legge.
+2L’organismo di controllo trasmette i risultati delle verifiche alla Commissione tripartita in materia di
+libera circolazione delle persone.
 Cpv. annullato da due sentenze del 22 dicembre 2021 del Tribunale federale; in vigore dal 28.1.2022 BU 2022, 27.
 2 Cpv. annullato da due sentenze del 22 dicembre 2021 del Tribunale federale; in vigore dal 28.1.2022 BU 2022, 27.
 1
@@ -68,8 +69,6 @@ Cpv. annullato da due sentenze del 22 dicembre 2021 del Tribunale federale; in v
 1
 
 945.200
-2L’organismo di controllo trasmette i risultati delle verifiche alla Commissione tripartita in materia di
-libera circolazione delle persone.
 
 Capitolo secondo
 Orari di apertura dei negozi nei giorni feriali
@@ -79,8 +78,8 @@ Art. 8
 tra le ore 06.00 e le ore 19.00, il sabato tra le ore 06.00 e le ore 18.30.
 2Previa autorizzazione del Dipartimento, i centri commerciali la cui offerta di prodotti è destinata al
 turismo internazionale e la cui cifra d’affari, comprensiva della cifra d’affari della maggior parte dei
-negozi situati in tali centri, è generata principalmente dalla medesima clientela, possono restare
-aperti il sabato fino alle ore 19:00.3
+negozi situati in tali centri, è generata principalmente dalla medesima clientela, possono restare aperti
+il sabato fino alle ore 19:00.3
 Apertura serale
 Art. 9
 I negozi possono restare aperti tra le ore 06.00 e le ore 21.00 di ogni giovedì o di un altro
@@ -97,8 +96,8 @@ c) aziende per l’approvvigionamento dei veicoli con carburante;
 d) negozi situati nei camping;
 e) negozi situati in complessi culturali e sportivi che offrono beni e servizi affini alle attività proposte
 e con una superficie di vendita inferiore ai 50 mq;
-f) negozi delle località turistiche con una superficie di vendita inferiore ai 200 mq, escluse le
-farmacie, durante la relativa stagione turistica;
+f) negozi delle località turistiche con una superficie di vendita inferiore ai 400 mq, escluse le
+farmacie, durante la relativa stagione turistica;4
 g) negozi delle località di confine i cui prodotti rispondono principalmente ai bisogni specifici dei
 viaggiatori e con una superficie di vendita inferiore a 120 mq;
 h) negozi annessi alle stazioni di servizio i cui prodotti rispondono principalmente ai bisogni specifici
@@ -109,39 +108,37 @@ inaugurazioni, ricorrenze e anniversari.
 2Quando garantiscono il servizio delle urgenze, le farmacie non soggiacciono ad alcuna limitazione
 degli orari di apertura.
 3Nei negozi che beneficiano di deroghe di legge, la vendita di bevande alcoliche distillate è vietata
-dopo l’orario di chiusura di cui all’art. 8, rispettivamente dopo le ore 21.00 il giorno di apertura
-serale.4
+dopo l’orario di chiusura di cui all’art. 8, rispettivamente dopo le ore 21.00 il giorno di apertura serale.5
 Deroghe dipartimentali
 1Il Dipartimento, sentiti i Comuni e la Commissione consultiva, può concedere deroghe agli
 Art. 11
 art. 8 e 9 in occasione di esposizioni, manifestazioni culturali, sportive o popolari, inaugurazioni,
 ricorrenze e anniversari.
-2Il Dipartimento può concedere deroghe al divieto di vendita di bevande alcoliche distillate, di cui
-all’art. 10 cpv. 3, a negozi specializzati delle località turistiche.5
+2Il Dipartimento può concedere deroghe al divieto di vendita di bevande alcoliche distillate, di cui all’art.
+10 cpv. 3, a negozi specializzati delle località turistiche.6
 Capitolo terzo
 Domeniche e giorni festivi
 Principio
 Art. 12
 I negozi rimangono chiusi la domenica e nei giorni festivi ufficiali definiti dalla legislazione
 cantonale.
-
+Deroghe di legge
+a) In generale
 Cpv. introdotto dalla L 3.5.2021; in vigore dal 9.7.2021 - BU 2021, 206.
-Cpv. modificato dalla L 12.4.2021; in vigore dal 18.6.2021 - BU 2021, 190.
+Lett. modificata dalla L 7.11.2022; in vigore dal 23.6.2023 - BU 2023, 255.
 5 Cpv. modificato dalla L 12.4.2021; in vigore dal 18.6.2021 - BU 2021, 190.
+6 Cpv. modificato dalla L 12.4.2021; in vigore dal 18.6.2021 - BU 2021, 190.
 3
 4
 
 2
 
 945.200
-Deroghe di legge
-a) In generale
-1L’apertura tra le ore 10.00 e le ore 18.00 è ammessa in tutto il Cantone e per i negozi di
-Art. 13
+Art. 137 1L’apertura tra le ore 10.00 e le ore 19.00 è ammessa in tutto il Cantone e per i negozi di
 ogni genere nelle feste infrasettimanali non parificate alla domenica (escluso il Primo maggio) e nelle
 domeniche che precedono il Natale, dopo l’Immacolata.
-2L’apertura generalizzata dei negozi può essere concessa per un massimo di tre domeniche all’anno,
-definite annualmente dal Dipartimento.
+2L’apertura generalizzata dei negozi può essere concessa per un massimo di quattro domeniche
+all’anno, definite annualmente dal Dipartimento.
 b) Altre deroghe
 1In deroga all’art. 12, durante le domeniche e nei giorni festivi ufficiali i negozi indicati di
 Art. 14
@@ -153,8 +150,8 @@ c) aziende per l’approvvigionamento dei veicoli con carburante;
 d) negozi situati nei camping;
 e) negozi situati in complessi culturali e sportivi che offrono beni e servizi affini alle attività proposte
 e con una superficie di vendita inferiore ai 50 mq;
-f) negozi delle località turistiche con una superficie di vendita inferiore a 200 mq, escluse le
-farmacie, durante la relativa stagione turistica;
+f) negozi delle località turistiche con una superficie di vendita inferiore ai 400 mq, escluse le
+farmacie, durante la relativa stagione turistica;8
 g) negozi delle località di confine i cui prodotti rispondono principalmente ai bisogni specifici dei
 viaggiatori e con una superficie di vendita inferiore a 120 mq;
 h) negozi annessi alle stazioni di servizio situate nelle aree di sosta lungo le autostrade e le strade
@@ -171,15 +168,15 @@ c) gallerie d’arte e atelier che vendono opere d’arte.
 3Quando garantiscono il servizio delle urgenze, le farmacie non soggiacciono ad alcuna limitazione
 degli orari di apertura.
 4Nei negozi che beneficiano di deroghe di legge, la vendita di bevande alcoliche distillate è vietata
-dopo le ore 18.00.6
+dopo le ore 18.00.9
 Deroghe dipartimentali
 a) In generale
 1Il Dipartimento, sentiti i Comuni e la Commissione consultiva, può concedere deroghe
 Art. 15
 all’art. 12 in occasione di esposizioni, manifestazioni culturali, sportive o popolari, inaugurazioni,
 ricorrenze e anniversari.
-2Il Dipartimento può concedere deroghe al divieto di vendita di bevande alcoliche distillate, di cui
-all’art. 14 cpv. 4, a negozi specializzati delle località turistiche.7
+2Il Dipartimento può concedere deroghe al divieto di vendita di bevande alcoliche distillate, di cui all’art.
+14 cpv. 4, a negozi specializzati delle località turistiche.10
 b) Per ragioni economiche
 1Previa autorizzazione del Dipartimento, i negozi delle categorie elencate al cpv. 2, situati
 Art. 16
@@ -194,11 +191,13 @@ turismo internazionale e la cui cifra d’affari, comprensiva della cifra d’af
 negozi situati in tali centri, è generata principalmente dalla medesima clientela, possono restare aperti
 la domenica e i giorni festivi tra le ore 11.00 e le ore 19.00.
 
-6
+Art. modificato dalla L 7.11.2022; in vigore dal 23.6.2023 - BU 2023, 255.
+Lett. modificata dalla L 7.11.2022; in vigore dal 23.6.2023 - BU 2023, 255.
+9 Cpv. modificato dalla L 12.4.2021; in vigore dal 18.6.2021 - BU 2021, 190.
+10 Cpv. modificato dalla L 12.4.2021; in vigore dal 18.6.2021 - BU 2021, 190.
 7
+8
 
-Cpv. modificato dalla L 12.4.2021; in vigore dal 18.6.2021 - BU 2021, 190.
-Cpv. modificato dalla L 12.4.2021; in vigore dal 18.6.2021 - BU 2021, 190.
 3
 
 945.200
@@ -242,15 +241,15 @@ Entrata in vigore
 Art. 23
 assoggettato alla legge stessa sarà entrato in vigore un contratto collettivo di lavoro (CCL) decretato
 di obbligatorietà generale da parte del Consiglio di Stato. L’Ufficio cantonale di conciliazione è
-incaricato di attivarsi per favorire la stipulazione del CCL.8
+incaricato di attivarsi per favorire la stipulazione del CCL.11
 2Trascorsi i termini per l’esercizio del diritto di referendum, e realizzati i presupposti di cui al cpv. 1, il
 Consiglio di Stato ordinerà la pubblicazione della presente legge nel Bollettino ufficiale delle leggi e
-degli atti esecutivi, fissandone la data d’entrata in vigore.9
+degli atti esecutivi, fissandone la data d’entrata in vigore.12
 Pubblicata nel BU 2019, 401.
 
 Cpv. dichiarato incostituzionale da due sentenze del 22 dicembre 2021 del Tribunale federale; in vigore
 dal 28.1.2022 - BU 2022, 27.
-9 Entrata in vigore: 1° gennaio 2020 - BU 2019, 401.
-8
+12 Entrata in vigore: 1° gennaio 2020 - BU 2019, 401.
+11
 
 4
