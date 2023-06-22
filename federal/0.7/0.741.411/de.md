@@ -4,14 +4,14 @@ sr: "0.741.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468"
 title: "Übereinkommen vom 20. März 1958 der Vereinten Nationen über die Annahme harmonisierter technischer Regelungen für Radfahrzeuge, Ausrüstungsgegenstände und Teile, die in Radfahrzeuge eingebaut oder dafür verwendet werden können, und die Bedingungen für die gegenseitige Anerkennung von Genehmigungen, die nach diesen Regelungen erteilt wurden (mit R und Anhängen)"
 lang: "de"
-version: "2023-06-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20230608/de/xml/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20230608-de-xml-2.xml"
+version: "2023-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20230623/de/xml/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20230623-de-xml-8.xml"
 format: "akn"
 ---
 
 0.741.411
 
-AS **1996** 2158
+AS **2017**5085
 
 Übersetzung
 
@@ -19,7 +19,7 @@ AS **1996** 2158
 
 Abgeschlossen in Genf am 20. März 1958 <br>Geändert am 10. November 1967 <br>Von der Bundesversammlung genehmigt um 15. März 1973[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 29. Juni 1973 <br>In Kraft getreten für die Schweiz am 28. August 1973 <br>Änderungen angenommen am 18. August 1994 <br>In Kraft getreten am 16. Oktober 1995 <br>Änderungen angenommen am 25. September 2015 <br>In Kraft getreten am 14. September 2017
 
-(Stand am 8. Juni 2023)
+(Stand am 23. Juni 2023)
 
 *Präambel*
 
@@ -732,12 +732,13 @@ Anhang 8
 - Zudem muss der Hersteller die Genehmigungsbehörde sowie den technischen Dienst in geeigneter Weise unterstützen.
 - Der technische Dienst ist, auch wenn er Zugang und Unterstützung erhält, weiterhin an seine Verpflichtungen hinsichtlich der Kompetenzen seines Personals, der Zahlung von Lizenzgebühren und der Wahrung der Vertraulichkeit gebunden.
 
-Geltungsbereich des Übereinkommens am 22. Januar 2021
+Geltungsbereich am 23. Juni 2023
 
-| Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation <br>Beitritt (B) <br>Nachfolgeerklärung (N) <br>Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Ägypten | 5. Dezember | 2012 B | 3. Februar | 2013 |
 | Albanien | 6. September | 2011 B | 5. November | 2011 |
+| Andorra* | 11. April | 2023 B | 10. Juni | 2023 |
 | Armenien | 1. März | 2018 B | 30. April | 2018 |
 | Aserbaidschan | 15. April | 2002 B | 14. Juni | 2002 |
 | Australien* | 25. Februar | 2000 B | 25. April | 2000 |
@@ -771,6 +772,7 @@ Geltungsbereich des Übereinkommens am 22. Januar 2021
 | Norwegen | 3. Februar | 1975 B | 4. April | 1975 |
 | Österreich* | 12. März | 1971 B | 11. Mai | 1971 |
 | Pakistan | 24. Februar | 2020 B | 24. April | 2020 |
+| Philippinen | 3. November | 2022 B | 2. Januar | 2023 |
 | Polen* | 12. Januar | 1979 B | 13. März | 1979 |
 | Portugal | 29. Januar | 1980 B | 29. März | 1980 |
 | Rumänien* | 23. Dezember | 1976 B | 21. Februar | 1977 |
@@ -787,10 +789,11 @@ Geltungsbereich des Übereinkommens am 22. Januar 2021
 | Tschechische Republik | 2. Juni | 1993 N | 1. Januar | 1993 |
 | Tunesien | 2. November | 2007 B | 1. Januar | 2008 |
 | Türkei* | 29. Dezember | 1995 B | 27. Februar | 1996 |
+| Uganda | 23. August | 2022 B | 22. Oktober | 2022 |
 | Ukraine* | 1. Mai | 2000 B | 30. Juni | 2000 |
 | Ungarn* | 3. Mai | 1960 | 2. Juli | 1960 |
 | Vereinigtes Königreich | 15. Januar | 1963 B | 16. März | 1963 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen (UNO): https://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 Reglemente
 
