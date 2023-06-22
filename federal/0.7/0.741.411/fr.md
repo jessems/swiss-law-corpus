@@ -4,8 +4,8 @@ sr: "0.741.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468"
 title: "Accord du 20 mars 1958 concernant l'adoption de règlements techniques harmonisé de l'ONU applicables aux véhicules à roues, aux équipements et pièces susceptibles d'être montés ou utilisés sur les véhicules à roues et les conditions de reconnaissance réciproque des homologations délivrées conformément à ces règlements (avec règlements et annexes)"
 lang: "fr"
-version: "2023-06-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20230608/fr/xml/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20230608-fr-xml-2.xml"
+version: "2023-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20230623/fr/xml/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20230623-fr-xml-8.xml"
 format: "akn"
 ---
 
@@ -17,25 +17,9 @@ Texte original
 
 Accord<br>concernant l’adoption de Règlements techniques harmonisés de l’ONU applicables aux véhicules à roues et aux équipements et pièces susceptibles d’être montés ou utilisés sur les véhicules à roues et les conditions de reconnaissance réciproque des homologations délivrées conformément à ces Règlements
 
-Conclu à Genève le 20 mars 1958
+Conclu à Genève le 20 mars 1958<br>Amendé le 10 novembre 1967<br>Approuvé par l’Assemblée fédérale le 15 mars 1973[^1]<br>Instrument d’adhésion déposé par la Suisse le 29 juin 1973<br>Entré en vigueur pour la Suisse le 28 août 1973<br>Amendements adoptés le 18 août 1994<br>Entrés en vigueur le 16 octobre 1995<br>Amendements adoptés le 25 septembre 2015<br>Entrés en vigueur le 14 septembre 2017
 
-Amendé le 10 novembre 1967
-
-Approuvé par l’Assemblée fédérale le 15 mars 1973[^1]
-
-Instrument d’adhésion déposé par la Suisse le 29 juin 1973
-
-Entré en vigueur pour la Suisse le 28 août 1973
-
-Amendements adoptés le 18 août 1994
-
-Entrés en vigueur le 16 octobre 1995
-
-Amendements adoptés le 25 septembre 2015
-
-Entrés en vigueur le 14 septembre 2017
-
-(État le 8 juin 2023)
+(État le 23 juin 2023)
 
 *Préambule*
 
@@ -744,13 +728,14 @@ Annexe 8
 - Il doit en outre apporter une assistance appropriée à l’autorité d’homologation ou au service technique.
 - La fourniture de l’accès et de l’assistance au service technique ne supprime aucune des obligations qui lui incombent en ce qui concerne les compétences de son personnel, le paiement des droits de licence et le respect de la confidentialité.
 
-Champ d’application de l’accord le 23 janvier 2020
+Champ d’application de l’accord le 23 juin 2023
 
-| États parties | Ratification Adhésion (A) Déclaration de succession (S) Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S)<br>Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud* | 18 avril | 2001 A | 17 juin | 2001 |
 | Albanie | 6 septembre | 2011 A | 5 novembre | 2011 |
 | Allemagne* | 29 novembre | 1965 | 28 janvier | 1966 |
+| Andorre<sup>*</sup> | 11 avril | 2023 A | 10 juin | 2023 |
 | Arménie | 1<sup>er</sup> mars | 2018 A | 30 avril | 2018 |
 | Australie* | 25 février | 2000 A | 25 avril | 2000 |
 | Autriche* | 12 mars | 1971 A | 11 mai | 1971 |
@@ -783,8 +768,10 @@ Champ d’application de l’accord le 23 janvier 2020
 | Nigéria | 18 octobre | 2018 A | 17 décembre | 2018 |
 | Norvège | 3 février | 1975 A | 4 avril | 1975 |
 | Nouvelle-Zélande* | 27 novembre | 2001 A | 26 janvier | 2002 |
+| Ouganda | 23 août | 2022 A | 22 octobre | 2022 |
 | Pakistan | 24 février | 2020 A | 24 avril | 2020 |
 | Pays-Bas | 30 juin | 1960 | 29 août | 1960 |
+| Philippines | 3 novembre | 2022 A | 2 janvier | 2023 |
 | Pologne* | 12 janvier | 1979 A | 13 mars | 1979 |
 | Portugal | 29 janvier | 1980 A | 29 mars | 1980 |
 | République tchèque | 2 juin | 1993 S | 1<sup>er</sup> janvier | 1993 |
@@ -1600,7 +1587,7 @@ Prescriptions uniformes relatives à l’homologation des véhicules à moteur e
 
 Mis en application par la Suisse le 8 juin 2023
 
-[^1]: RO 1973 1468
+[^1]: RO 1973 1465
 [^2]: RO 1973 1468, 1978 518; FF 1972 II 305
 [^3]: RO 1996 2158
 [^4]: Par autorité compétente, on entend soit l’autorité d’homologation ou l’autorité désignée, soit un organisme d’accréditation pertinent agissant en leur nom.
