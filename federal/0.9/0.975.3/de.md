@@ -4,8 +4,8 @@ sr: "0.975.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/304"
 title: "Übereinkommen vom 10. Dezember 2014 der Vereinten Nationen über Transparenz in Investor-Staat-Schiedsverfahren auf der Grundlage von Verträgen"
 lang: "de"
-version: "2020-07-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/304/20200708/de/xml/fedlex-data-admin-ch-eli-cc-2017-304-20200708-de-xml-2.xml"
+version: "2023-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/304/20230623/de/xml/fedlex-data-admin-ch-eli-cc-2017-304-20230623-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 18. April 2017
 
 In Kraft getreten für die Schweiz am 18. Oktober 2017
 
-(Stand am 8. Juli 2020)
+(Stand am 23. Juni 2023)
 
 *Präambel*
 
@@ -166,11 +166,15 @@ Geschehen in einer Urschrift, wobei der arabische, chinesische, englische, franz
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 8. Juli 2020
+Geltungsbereich am 23. Juni 2023
 
 | Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
 |---|---|---|---|---|
+| Australien | 17. September | 2020 | 17. März | 2021 |
+| Benin | 19. Juli | 2021 | 19. Januar | 2022 |
+| Bolivien | 13. Oktober | 2020 | 13. April | 2021 |
 | Gambia | 28. September | 2018 | 28. März | 2019 |
+| Irak | 20. August | 2021 | 20. Februar | 2022 |
 | Kamerun | 18. Juni | 2018 | 18. Dezember | 2018 |
 | Kanada | 12. Dezember | 2016 | 18. Oktober | 2017 |
 | Mauritius | 5. Juni | 2015 | 18. Oktober | 2017 |
