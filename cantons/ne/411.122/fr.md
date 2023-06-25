@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "411.122"
 title: "Règlement interne du Lycée Jean-Piaget, Neuchâtel"
 lang: "fr"
-version: "2022-08-15"
-source: "https://www.lexfind.ch/tolv/225205/fr"
+version: "2023-06-26"
+source: "https://www.lexfind.ch/tolv/232270/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10789"
 format: "pdf"
 ---
@@ -17,8 +17,8 @@ février
 Règlement
 interne du Lycée Jean-Piaget, Neuchâtel
 
-Etat en
-août 2022
+Etat au
+26 juin 2023
 
 Le conseiller d'Etat, chef du Département de l'éducation, de la culture et des
 sports,
@@ -111,8 +111,7 @@ commissions;
 g) il nomme, sur proposition du conseil de direction, des commissions chargées
 de tâches spéciales. La direction fixe le nombre de membres et s’assure de
 la parité au sein des différentes commissions;
-h) il préavise les cas d’exclusion définitive du lycée, après avoir entendu le
-conseil de classe.
+h) abrogée.
 
 Bureau
 
@@ -138,6 +137,7 @@ branches
 
 Art. 7 1Les directeurs ou les membres de la direction convoquent les maîtres
 en colloque de branches.
+
 5)
 
 6)
@@ -147,7 +147,7 @@ en colloque de branches.
 Teneur selon A du 17 juin 2013 (FO 2013 N°41) avec effet à la rentrée scolaire 2013-2014 et
 A du 27 octobre 2022 (FO 2022 N° 48) avec effet rétroactif à la rentrée scolaire 2022-2023
 Teneur selon A du 27 octobre 2022 (FO 2022 N° 48) avec effet rétroactif à la rentrée scolaire
-2022-2023
+2022-2023 et A du 26 juin 2023 (FO 2023 N°29) avec effet immédiat
 
 411.122
 2
@@ -427,7 +427,7 @@ Teneur selon A du 27 octobre 2022 (FO 2022 N° 48) avec effet rétroactif à la 
 15) Introduit par A du 27 octobre 2022 (FO 2022 N° 48) avec effet rétroactif à la rentrée scolaire
 2022-2023
 16) Teneur selon A du 27 octobre 2022 (FO 2022 N° 48) avec effet rétroactif à la rentrée scolaire
-2022-2023
+2022-2023 et A du 26 juin 2023 (FO 2023 N°29) avec effet immédiat
 
 6
 
@@ -439,7 +439,7 @@ mineur-e;
 - sur préavis du conseil de classe, suspension de plus de 2 semaines et
 échec de l'année scolaire et/ou interdiction de se présenter aux examens
 finaux;
-- sur préavis du conseil de classe, exclusion de l'élève.
+- sur préavis de la conférence de classe, exclusion définitive de l’élève.
 c) abrogée.
 Recours
 
