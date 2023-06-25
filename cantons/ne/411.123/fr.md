@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "411.123"
 title: "Règlement interne du Lycée Denis-de-Rougemont"
 lang: "fr"
-version: "2022-08-15"
-source: "https://www.lexfind.ch/tolv/225190/fr"
+version: "2023-06-26"
+source: "https://www.lexfind.ch/tolv/232271/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9989"
 format: "pdf"
 ---
@@ -17,8 +17,8 @@ décembre
 Règlement interne
 du Lycée Denis-de-Rougemont
 
-État en
-août 2022
+État au
+26 juin 2023
 
 La conseillère d'État, cheffe du Département de l'éducation et de la famille,
 vu la loi sur l’enseignement secondaire supérieur, du 19 décembre 19841) ;
@@ -91,8 +91,7 @@ d) il sanctionne les modalités d'application des règlements et les fait consig
 dans un recueil de procédures internes ;
 e) il se prononce sur la nature et les formes de la participation des élèves à la
 vie de l'école ;
-f) il préavise les cas d’exclusion définitive du lycée, après avoir entendu le
-conseil de classe ;
+f) abrogée ;
 g) il désigne sa ou son représentant-e à la commission du lycée et à la
 commission cantonale des lycées ;
 h) il nomme, sur proposition du conseil de direction, des commissions chargées
@@ -132,7 +131,7 @@ classe
 2
 
 Teneur selon A du 14 octobre 2022 (FO 2022 N° 48) avec effet rétroactif à la rentrée scolaire
-2022-2023
+2022-2023 et A du 26 juin 2023 (FO 2023 N°29) avec effet immédiat
 
 411.123
 Art. 6a7) 1L’ensemble des maîtresses et maîtres d’une classe constitue la
