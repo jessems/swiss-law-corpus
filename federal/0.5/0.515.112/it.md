@@ -4,22 +4,22 @@ sr: "0.515.112"
 eli: "https://fedlex.data.admin.ch/eli/cc/26/429_338_411"
 title: "Convenzione del 18 ottobre 1907 concernente le leggi e gli usi della guerra per terra (con R)"
 lang: "it"
-version: "2015-06-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/26/429_338_411/20150629/it/xml/fedlex-data-admin-ch-eli-cc-26-429_338_411-20150629-it-xml-2.xml"
+version: "2023-06-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/26/429_338_411/20230626/it/xml/fedlex-data-admin-ch-eli-cc-26-429_338_411-20230626-it-xml-9.xml"
 format: "akn"
 ---
 
-0.515.112 (Stato 29 giugno 2015)Nicht löschen bitte "[^1] " !!
-
 0.515.112
 
-Traduzione*[^2]*
+CS**11** 388; FF **1909**I 1 ediz. ted. **1909** I 97 ediz. franc.
 
-Convenzione<br>concernente le leggi e gli usi<br>della guerra per terra**<sup>[^3]</sup>**
+Traduzione
 
-Conchiusa all’Aja il 18 ottobre 1907<br>Approvata dall’Assemblea federale il 4 aprile 1910[^4]<br>Ratificazione depositata dalla Svizzera il 12 maggio 1910<br>Entrata in vigore per la Svizzera l’11 luglio 1910
+Convenzione<br>concernente le leggi e gli usi<br>della guerra per terra<sup>[^1]</sup>
 
-(Stato 29 giugno 2015)
+Conchiusa all’Aja il 18 ottobre 1907 <br>Approvata dall’Assemblea federale il 4 aprile 1910[^2] <br>Ratificazione depositata dalla Svizzera il 12 maggio 1910 <br>Entrata in vigore per la Svizzera l’11 luglio 1910
+
+(Stato 26 giugno 2023)
 
 Sua Maestà l’Imperatore di Germania, Re di Prussia; il Presidente degli Stati Uniti d’America; il Presidente della Repubblica Argentina; Sua Maestà l’Imperatore d’Austria, Re di Boemia, ecc., e Re Apostolico d’Ungheria; Sua Maestà il Re dei Belgi; il Presidente della Repubblica di Bolivia; il Presidente della Repubblica degli Stati Uniti del Brasile; Sua Altezza Reale il Principe di Bulgaria; il Presidente della Repubblica del Chili; il Presidente della Repubblica di Colombia; il Governatore Provvisorio della Repubblica di Cuba; Sua Maestà il Re di Danimarca;<br>il Presidente della Repubblica Dominicana; il Presidente della Repubblica dell’Equatore; il Presidente della Repubblica Francese; Sua Maestà il Re del Regno Unito di Gran Bretagna e d’Irlanda e dei Territori Britannici al di là dei Mari, Imperatore delle Indie; Sua Maestà il Re degli Elleni; il Presidente della Repubblica di Guatemala; il Presidente della Repubblica d’Haïti; Sua Maestà il Re d’Italia;<br>Sua Maestà l’Imperatore del Giappone; Sua Altezza Reale il Granduca<br>di Lussemburgo, Duca di Nassau; il Presidente degli Stati Uniti Messicani;<br>Sua Altezza Reale il Principe di Montenegro; Sua Maestà il Re di Norvegia;<br>il Presidente della Repubblica di Panama; il Presidente della Repubblica<br>del Paraguay; Sua Maestà la Regina dei Paesi Bassi; il Presidente della Repubblica del Perù; Sua Maestà Imperiale lo Scià di Persia; Sua Maestà il Re di Portogallo e degli Algarvi, ecc.; Sua Maestà il Re di Romania; Sua Maestà l’Imperatore di Tutte le Russie; il Presidente della Repubblica del Salvador; Sua Maestà il Re di Serbia; Sua Maestà il Re del Siam; Sua Maestà il Re di Svezia; il Consiglio federale<br>svizzero; Sua Maestà l’Imperatore degli Ottomani; il Presidente della Repubblica Orientale dell’Uruguay; il Presidente degli Stati Uniti del Venezuela,
 
@@ -61,7 +61,7 @@ La Parte belligerante che violasse le disposizioni di detto Regolamento sarà te
 
 ###### Art. 4
 
-La presente Convenzione debitamente ratificata sostituirà, nei rapporti fra le Potenze contraenti, la Convenzione del 29 luglio 1899[^5] concernente le leggi e gli usi della guerra per terra.
+La presente Convenzione debitamente ratificata sostituirà, nei rapporti fra le Potenze contraenti, la Convenzione del 29 luglio 1899[^3] concernente le leggi e gli usi della guerra per terra.
 
 La Convenzione del 1899 rimane in vigore nei rapporti fra le Potenze che l’hanno sottoscritta e che non ratificassero anche la presente Convenzione.
 
@@ -134,7 +134,7 @@ La popolazione di un territorio non occupato che, all’avvicinarsi del nemico, 
 
 Le forze armate delle Parti belligeranti possono comporsi di combattenti e di non combattenti. In caso di cattura da parte del nemico, così gli uni come gli altri hanno diritto al trattamento dei prigionieri di guerra.
 
-### Capitolo II: Dei prigionieri di guerra[^6]
+### Capitolo II: Dei prigionieri di guerra[^4]
 
 ###### Art. 4
 
@@ -236,7 +236,7 @@ Dopo la conclusione della pace, il rimpatrio dei prigionieri di guerra si farà 
 
 Gli obblighi dei belligeranti, per quanto concerne il servizio dei malati e dei feriti, sono regolati dalla Convenzione di Ginevra.
 
-## Sezione II: Delle ostilità[^7]
+## Sezione II: Delle ostilità[^5]
 
 ### Capitolo I: Dei mezzi di nuocere al nemico, degli assedi e dei <br>bombardamenti
 
@@ -351,7 +351,7 @@ Qualunque violazione grave dell’armistizio, commessa da una delle Parti, dà a
 
 La violazione delle clausole dell’armistizio da parte di privati che abbiano agito di propria iniziativa, dà diritto soltanto a reclamare la punizione dei colpevoli e, dato il caso, un’indennità per le perdite subite.
 
-## Sezione III: Dell’autorità militare sul territorio dello Stato nemico[^8]
+## Sezione III: Dell’autorità militare sul territorio dello Stato nemico[^6]
 
 ###### Art. 42
 
@@ -429,12 +429,13 @@ I beni dei comuni, quelli degli istituti consacrati ai culti, alla carità e all
 
 Ogni sequestro, distruzione o danneggiamento intenzionale di tali istituti, di monumenti storici, di opere d’arte e di scienza, è proibito e dev’essere punito.
 
-Campo d’applicazione il 29 giugno 2015
+Campo d’applicazione il 26 giugno 2023
 
 | Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Austria | 27 novembre | 1909 | 26 gennaio | 1910 |
 | Belgio | 8 agosto | 1910 | 7 ottobre | 1910 |
+| Bielorussia | 4 giugno | 1962 S | 4 giugno | 1962 |
 | Bolivia | 27 novembre | 1909 | 26 gennaio | 1910 |
 | Brasile | 5 gennaio | 1914 | 6 marzo | 1914 |
 | Canada* | 27 novembre | 1909 | 26 gennaio | 1910 |
@@ -462,7 +463,7 @@ Campo d’applicazione il 29 giugno 2015
 | Paesi Bassi | 27 novembre | 1909 | 26 gennaio | 1910 |
 | Aruba | 27 novembre | 1909 | 26 gennaio | 1910 |
 | Curaçao | 27 novembre | 1909 | 26 gennaio | 1910 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 27 novembre | 1909 | 26 gennaio | 1910 |
+| Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 27 novembre | 1909 | 26 gennaio | 1910 |
 | Sint Maarten | 27 novembre | 1909 | 26 gennaio | 1910 |
 | Pakistan | 5 agosto | 1950 S | 15 agosto | 1947 |
 | Palestina | 2 aprile | 2014 A | 1° giugno | 2014 |
@@ -479,13 +480,11 @@ Campo d’applicazione il 29 giugno 2015
 | Tailandia | 12 marzo | 1910 | 11 maggio | 1910 |
 | Ucraina | 29 maggio | 2015 S | 24 agosto | 1991 |
 | Ungheria* | 27 novembre | 1909 | 26 gennaio | 1910 |
-| <sup>*</sup> Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet del Governo Paesi Bassi: https://treatydatabase.overheid.nl/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>*</sup> Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet del Governo Paesi Bassi: www.overheid.nl > English > Treaty Database > 003319 oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
-[^1]: CS 11 388; FF 1909 I 1 ediz. ted. 1909 I 97 ediz. franc.
-[^2]: Dal testo originale francese.
-[^3]: Trattasi della IVa Conv. conchiusa alla Conferenza per la pace all’Aja, del 1907. L’atto finale di questa Conferenza è pubblicato in RS 0.193.212 in fine.
-[^4]: CS 11 217
-[^5]: RS 0.515.111
-[^6]: Le Convenzioni di Ginevra del 27 lug. 1929 (RS 0.518.41 art. 89) e del 1949 (RS 0.518.42 art. 135) relative al trattamento dei prigionieri di guerra completano questo capitolo nei rapporti fra gli Stati contraenti.
-[^7]: Nei rapporti fra gli Stati legati dalla presente Convenzione e dalla Convenzione del 12 ago. 1949 per la protezione delle persone civili in tempo di guerra (RS 0.518.51) quest’ultima completa le disposizioni della presente Sez. II in virtù del suo art. 154.
-[^8]: Nei rapporti fra gli Stati legati da questa Convenzione e dalla Convenzione del 12 ago. 1949 per la protezione delle persone civili in tempo di guerra (RS 0.518.51) quest’ultima completa le disposizioni della presente Sezione III, in virtù del suo art. 154.
+[^1]: Trattasi della IVa Conv. conchiusa alla Conferenza per la pace all’Aja, del 1907. L’atto finale di questa Conferenza è pubblicato in RS 0.193.212 in fine.
+[^2]: CS 11 217
+[^3]: RS 0.515.111
+[^4]: Le Convenzioni di Ginevra del 27 lug. 1929 (RS 0.518.41 art. 89) e del 1949 (RS 0.518.42 art. 135) relative al trattamento dei prigionieri di guerra completano questo capitolo nei rapporti fra gli Stati contraenti.
+[^5]: Nei rapporti fra gli Stati legati dalla presente Convenzione e dalla Convenzione del 12 ago. 1949 per la protezione delle persone civili in tempo di guerra (RS 0.518.51) quest’ultima completa le disposizioni della presente Sez. II in virtù del suo art. 154.
+[^6]: Nei rapporti fra gli Stati legati da questa Convenzione e dalla Convenzione del 12 ago. 1949 per la protezione delle persone civili in tempo di guerra (RS 0.518.51) quest’ultima completa le disposizioni della presente Sezione III, in virtù del suo art. 154.

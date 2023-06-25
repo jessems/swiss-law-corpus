@@ -4,8 +4,8 @@ sr: "0.515.112"
 eli: "https://fedlex.data.admin.ch/eli/cc/26/429_338_411"
 title: "Abkommen vom 18. Oktober 1907 betreffend die Gesetze und Gebräuche des Landkriegs (mit Ordnung)"
 lang: "de"
-version: "2015-06-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/26/429_338_411/20150629/de/xml/fedlex-data-admin-ch-eli-cc-26-429_338_411-20150629-de-xml-2.xml"
+version: "2023-06-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/26/429_338_411/20230626/de/xml/fedlex-data-admin-ch-eli-cc-26-429_338_411-20230626-de-xml-9.xml"
 format: "akn"
 ---
 
@@ -13,15 +13,15 @@ format: "akn"
 
 BS **11** 409; BBl **1909** I 1
 
-Übersetzung*[^1]*
+Übersetzung
 
-Abkommen<br>betreffend die Gesetze und Gebräuche<br>des Landkriegs**<sup>[^2]</sup>**
+Abkommen <br>betreffend die Gesetze und Gebräuche <br>des Landkriegs<sup>[^1]</sup>
 
-Abgeschlossen in Den Haag am 18. Oktober 1907<br>Von der Bundesversammlung genehmigt am 4. April 1910[^3]<br>Schweizerische Ratifikationsurkunde hinterlegt am 12. Mai 1910<br>In Kraft getreten für die Schweiz am 11. Juli 1910
+Abgeschlossen in Den Haag am 18. Oktober 1907 <br>Von der Bundesversammlung genehmigt am 4. April 1910[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 12. Mai 1910 <br>In Kraft getreten für die Schweiz am 11. Juli 1910
 
-(Stand am 29. Juni 2015)
+(Stand am 26. Juni 2023)
 
-Seine Majestät der Deutsche Kaiser, König von Preussen; der Präsident der<br>Vereinigten Staaten von Amerika; der Präsident der Argentinischen Republik;<br>Seine Majestät der Kaiser von Österreich, König von Böhmen usw.,<br>und Apostolischer König von Ungarn; Seine Majestät der König der Belgier;<br>der Präsident der Republik Bolivien; der Präsident der Republik der Vereinigten Staaten von Brasilien; Seine Königliche Hoheit der Fürst von Bulgarien;<br>der Präsident der Republik Chile; der Präsident der Republik Kolumbien;<br>der einstweilige Gouverneur der Republik Kuba; Seine Majestät der König<br>von Dänemark; der Präsident der Dominikanischen Republik; der Präsident<br>der Republik Ecuador; der Präsident der Französischen Republik; Seine Majestät der König des Vereinigten Königreichs von Grossbritannien und Irland und<br>der Britischen überseeischen Lande, Kaiser von Indien; Seine Majestät der König der Hellenen; der Präsident der Republik Guatemala; der Präsident der Repbulik Haiti; Seine Majestät der König von Italien; Seine Majestät der Kaiser von Japan; Seine Königliche Hoheit der Grossherzog von Luxemburg, Herzog zu Nassau;<br>der Präsident der Vereinigten Staaten von Mexiko; Seine Königliche Hoheit<br>der Fürst von Montenegro; Seine Majestät der König von Norwegen; der Präsident der Republik Panama; der Präsident der Republik Paraguay; Ihre Majestät<br>die Königin der Niederlande; der Präsident der Republik Peru; Seine Kaiserliche Majestät der Schah von Persien; Seine Majestät der König von Portugal und<br>Algarbien usw.; Seine Majestät der König von Rumänien; Seine Majestät der Kaiser aller Reussen; der Präsident der Republik Salvador; Seine Majestät der König von Serbien; Seine Majestät der König von Siam; Seine Majestät der König von<br>Schweden; der Schweizerische Bundesrat; Seine Majestät der Kaiser der Osmanen; der Präsident des Orientalischen Freistaats Uruguay; der Präsident der Vereinigten Staaten von Venezuela,
+Seine Majestät der Deutsche Kaiser, König von Preussen; der Präsident der <br>Vereinigten Staaten von Amerika; der Präsident der Argentinischen Republik; <br>Seine Majestät der Kaiser von Österreich, König von Böhmen usw., <br>und Apostolischer König von Ungarn; Seine Majestät der König der Belgier; <br>der Präsident der Republik Bolivien; der Präsident der Republik der Vereinigten Staaten von Brasilien; Seine Königliche Hoheit der Fürst von Bulgarien; <br>der Präsident der Republik Chile; der Präsident der Republik Kolumbien; <br>der einstweilige Gouverneur der Republik Kuba; Seine Majestät der König <br>von Dänemark; der Präsident der Dominikanischen Republik; der Präsident <br>der Republik Ecuador; der Präsident der Französischen Republik; Seine Majestät der König des Vereinigten Königreichs von Grossbritannien und Irland und <br>der Britischen überseeischen Lande, Kaiser von Indien; Seine Majestät der König der Hellenen; der Präsident der Republik Guatemala; der Präsident der Repbulik Haiti; Seine Majestät der König von Italien; Seine Majestät der Kaiser von Japan; Seine Königliche Hoheit der Grossherzog von Luxemburg, Herzog zu Nassau; <br>der Präsident der Vereinigten Staaten von Mexiko; Seine Königliche Hoheit <br>der Fürst von Montenegro; Seine Majestät der König von Norwegen; der Präsident der Republik Panama; der Präsident der Republik Paraguay; Ihre Majestät <br>die Königin der Niederlande; der Präsident der Republik Peru; Seine Kaiserliche Majestät der Schah von Persien; Seine Majestät der König von Portugal und <br>Algarbien usw.; Seine Majestät der König von Rumänien; Seine Majestät der Kaiser aller Reussen; der Präsident der Republik Salvador; Seine Majestät der König von Serbien; Seine Majestät der König von Siam; Seine Majestät der König von <br>Schweden; der Schweizerische Bundesrat; Seine Majestät der Kaiser der Osmanen; der Präsident des Orientalischen Freistaats Uruguay; der Präsident der Vereinigten Staaten von Venezuela,
 
 in der Erwägung, dass bei allem Bemühen, Mittel zu suchen, um den Frieden zu sichern und bewaffnete Streitigkeiten zwischen den Völkern zu verhüten, es doch von Wichtigkeit ist, den Fall ins Auge zu fassen, wo ein Ruf zu den Waffen durch Ereignisse herbeigeführt wird, die ihre Fürsorge nicht hat abwenden können,
 
@@ -61,7 +61,7 @@ Die Kriegspartei, welche die Bestimmungen der bezeichneten Ordnung verletzen sol
 
 ###### Art. 4
 
-Dieses Abkommen tritt nach seiner Ratifikation für die Beziehungen zwischen den Vertragsmächten an die Stelle des Abkommens vom 29. Juli 1899[^4] betreffend die Gesetze und Gebräuche des Landkriegs.
+Dieses Abkommen tritt nach seiner Ratifikation für die Beziehungen zwischen den Vertragsmächten an die Stelle des Abkommens vom 29. Juli 1899[^3] betreffend die Gesetze und Gebräuche des Landkriegs.
 
 Das Abkommen von 1899 bleibt in Kraft für die Beziehungen zwischen den Mächten, die es unterzeichnet haben, die aber das vorliegende Abkommen nicht gleichermassen ratifizieren sollten.
 
@@ -109,11 +109,11 @@ Geschehen in Den Haag, am achtzehnten Oktober neunzehnhundertsieben in einer ein
 
 Anlage
 
-# Ordnung<br>der Gesetze und Gebräuche des Landkriegs
+# Ordnung <br>der Gesetze und Gebräuche des Landkriegs
 
-## I. Abschnitt Kriegführende
+## I. Abschnitt: Kriegführende
 
-### I. Kapitel Begriff des Kriegführenden
+### I. Kapitel: Begriff des Kriegführenden
 
 ###### Art. 1
 
@@ -134,7 +134,7 @@ Die Bevölkerung eines nicht besetzten Gebiets, die beim Herannahen des Feindes 
 
 Die bewaffnete Macht der Kriegsparteien kann sich zusammensetzen aus Kombattanten und Nichtkombattanten. Im Falle der Gefangennahme durch den Feind haben die einen wie die anderen Anspruch auf Behandlung als Kriegsgefangene.
 
-### II. Kapitel Kriegsgefangene<sup>[^5]</sup>
+### II. Kapitel: Kriegsgefangene<sup>[^4]</sup>
 
 ###### Art. 4
 
@@ -230,15 +230,15 @@ Das gleiche gilt für die Sterbeurkunden sowie für die Beerdigung von Kriegsgef
 
 Nach dem Friedensschlusse sollen die Kriegsgefangenen binnen kürzester Frist in ihre Heimat entlassen werden.
 
-### III. Kapitel Kranke und Verwundete
+### III. Kapitel: Kranke und Verwundete
 
 ###### Art. 21
 
 Die Pflichten der Kriegführenden in Ansehung der Behandlung von Kranken und Verwundeten bestimmen sich nach dem Genfer Abkommen.
 
-## II. Abschnitt Feindseligkeiten<sup>[^6]</sup>
+## II. Abschnitt: Feindseligkeiten<sup>[^5]</sup>
 
-### 1. Kapitel Mittel zur Schädigung des Feindes, Belagerungen und Beschiessungen
+### 1. Kapitel: Mittel zur Schädigung des Feindes, Belagerungen und Beschiessungen
 
 ###### Art. 22
 
@@ -281,7 +281,7 @@ Pflicht der Belagerten ist es, diese Gebäude oder Sammelplätze mit deutlichen 
 
 Es ist untersagt, Städte oder Ansiedlungen, selbst wenn sie im Sturme genommen sind, der Plünderung preiszugeben.
 
-### II. Kapitel Spione
+### II. Kapitel: Spione
 
 ###### Art. 29
 
@@ -297,7 +297,7 @@ Der auf der Tat ertappte Spion darf nicht ohne vorausgegangenes Urteil bestraft 
 
 Ein Spion, welcher zu dem Heere, dem er angehört, zurückgekehrt ist und später vom Feinde gefangen genommen wird, ist als Kriegsgefangener zu betrachten und kann für früher begangene Spionage nicht verantwortlich gemacht werden.
 
-### III. Kapitel Parlamentäre
+### III. Kapitel: Parlamentäre
 
 ###### Art. 32
 
@@ -315,7 +315,7 @@ Er ist berechtigt, bei vorkommendem Missbrauch den Parlamentär zeitweilig zurü
 
 Der Parlamentär verliert seinen Anspruch auf Unverletzlichkeit, wenn der bestimmte, unwiderlegbare Beweis vorliegt, dass er seine bevorrechtigte Stellung dazu benutzt hat, um Verrat zu üben oder dazu anzustiften.
 
-### IV. Kapitel Kapitulationen
+### IV. Kapitel: Kapitulationen
 
 ###### Art. 35
 
@@ -349,7 +349,7 @@ Jede schwere Verletzung des Waffenstillstandes durch eine der Parteien gibt der 
 
 Die Verletzung der Bedingungen des Waffenstillstandes durch Privatpersonen, die aus eigenem Antrieb handeln, gibt nur das Recht, die Bestrafung der Schuldigen und gegebenenfalls einen Ersatz für den erlittenen Schaden zu fordern.
 
-## III. Abschnitt: Militärische Gewalt auf besetztem feindlichen Gebiete<sup>[^7]</sup>
+## III. Abschnitt: Militärische Gewalt auf besetztem feindlichen Gebiete<sup>[^6]</sup>
 
 ###### Art. 42
 
@@ -427,11 +427,12 @@ Das Eigentum der Gemeinden und der dem Gottesdienste, der Wohltätigkeit, dem Un
 
 Jede Beschlagnahme, jede absichtliche Zerstörung oder Beschädigung von derartigen Anlagen, von geschichtlichen Denkmälern oder von Werken der Kunst und Wissenschaft ist untersagt und soll geahndet werden.
 
-Geltungsbereich des Abkommens am 29. Juni 2015
+Geltungsbereich am 26. Juni 2023
 
-| Vertragsstaaten | Ratifikation oder<br>Beitritt (B)<br>Nachfolgeerkl. (N) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation<br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Äthiopien | 5. August | 1935 B | 4. Oktober | 1935 |
+| Belarus | 4. Juni | 1962 N | 4. Juni | 1962 |
 | Belgien | 8. August | 1910 | 7. Oktober | 1910 |
 | Bolivien | 27. November | 1909 | 26. Januar | 1910 |
 | Brasilien | 5. Januar | 1914 | 6. März | 1914 |
@@ -455,7 +456,11 @@ Geltungsbereich des Abkommens am 29. Juni 2015
 | Luxemburg | 5. September | 1912 | 4. November | 1912 |
 | Mexiko | 27. November | 1909 | 26. Januar | 1910 |
 | Nicaragua | 16. Dezember | 1909 B | 14. Februar | 1910 |
-| Niederlande Aruba Curaçao Karibische Gebiete (Bonaire, Sint Eustatius und Saba) Sint Maarten | 27. November 27. November 27. November 27. November | 1909 1909 1909 1909 | 26. Januar 26. Januar 26. Januar 26. Januar | 1910 1910 1910 1910 |
+| Niederlande | 27. November | 1909 | 26. Januar | 1910 |
+| Aruba | 27. November | 1909 | 26. Januar | 1910 |
+| Curaçao | 27. November | 1909 | 26. Januar | 1910 |
+| Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 27. November | 1909 | 26. Januar | 1910 |
+| Sint Maarten | 27. November | 1909 | 26. Januar | 1910 |
 | Norwegen | 19. September | 1910 | 18. November | 1910 |
 | Österreich | 27. November | 1909 | 26. Januar | 1910 |
 | Pakistan | 5. August | 1950 N | 15. August | 1947 |
@@ -474,12 +479,11 @@ Geltungsbereich des Abkommens am 29. Juni 2015
 | Ukraine | 29. Mai | 2015 N | 24. August | 1991 |
 | Vereinigtes Königreich | 27. November | 1909 | 26. Januar | 1910 |
 | Vereinigte Staaten* | 27. November | 1909 | 26. Januar | 1910 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Niederländischen Regierung: https://treatydatabase.overheid.nl/eingesehen oder bei der Direktion für Völkerrecht, <br>Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Niederländischen Regierung: www.overheid.nl > English > Treaty Database > 003319 eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
-[^1]: Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe dieser Sammlung.
-[^2]: Sogenanntes IV. Abkommen der Haager Friedenskonferenz von 1907. Die Schlussakte dieser Konferenz siehe in SR 0.193.212 am Schluss.
-[^3]: BS 11 229
-[^4]: SR 0.515.111
-[^5]: Die Genfer Abkommen von 1929 (SR 0.518.41 Art. 89) und von 1949 (SR 0.518.42 Art. 135) über die Behandlung der Kriegsgefangenen ergänzen dieses Kapitel in den Beziehungen zwischen den vertragschliessenden Mächten.
+[^1]: Sogenanntes IV. Abkommen der Haager Friedenskonferenz von 1907. Die Schlussakte dieser Konferenz siehe in SR 0.193.212 am Schluss.
+[^2]: BS 11 229
+[^3]: SR 0.515.111
+[^4]: Die Genfer Abkommen von 1929 (SR 0.518.41 Art. 89) und von 1949 (SR 0.518.42 Art. 135) über die Behandlung der Kriegsgefangenen ergänzen dieses Kapitel in den Beziehungen zwischen den vertragschliessenden Mächten.
+[^5]: Das Genfer Abk. vom 12. Aug. 1949 über den Schutz von Zivilpersonen in Kriegszeiten (SR 0.518.51) ergänzt diesen Abschnitt in den Beziehungen zwischen den vertragschliessenden Mächten (Art. 154 des erwähnten Abkommens).
 [^6]: Das Genfer Abk. vom 12. Aug. 1949 über den Schutz von Zivilpersonen in Kriegszeiten (SR 0.518.51) ergänzt diesen Abschnitt in den Beziehungen zwischen den vertragschliessenden Mächten (Art. 154 des erwähnten Abkommens).
-[^7]: Das Genfer Abk. vom 12. Aug. 1949 über den Schutz von Zivilpersonen in Kriegszeiten (SR 0.518.51) ergänzt diesen Abschnitt in den Beziehungen zwischen den vertragschliessenden Mächten (Art. 154 des erwähnten Abkommens).
