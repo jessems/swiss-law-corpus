@@ -4,8 +4,8 @@ sr: "0.748.410.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/23"
 title: "Protocole de Montréal n<sup>o</sup> 4 du 25 septembre 1975 portant modification de la Convention pour l'unification de certaines Règles relatives au transport aérien international signée à Varsovie le 12 octobre 1929 amendée par le Protocole fait à La Haye le 28 septembre 1955"
 lang: "fr"
-version: "2019-08-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/23/20190814/fr/xml/fedlex-data-admin-ch-eli-cc-2003-23-20190814-fr-xml-2.xml"
+version: "2023-06-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/23/20230626/fr/xml/fedlex-data-admin-ch-eli-cc-2003-23-20230626-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Ratification déposée par la Suisse le 9 décembre 1987
 
 Entré en vigueur pour la Suisse le 14 juin 1998
 
-(Etat le 14 août 2019)
+(État le 26 juin 2023)
 
 Les Gouvernements soussignés,
 
@@ -322,7 +322,7 @@ Fait à Montréal le vingt-cinquième jour du mois de septembre de l’année 19
 
 (Suivent les signatures)
 
-Champ d’application le 14 août 2019
+Champ d’application le 26 juin 2023
 
 | États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -367,7 +367,7 @@ Champ d’application le 14 août 2019
 | Macédoine du Nord | 1<sup>er</sup> septembre | 1994 S | 14 juin | 1998 |
 | Malaisie | 18 janvier | 2008 A | 17 avril | 2008 |
 | Maroc | 26 septembre | 2012 | 25 décembre | 2012 |
-| Maurice | 14 juin | 1998 A | 12 septembre | 1998 |
+| Maurice*<sup></sup> | 14 juin | 1998 A | 12 septembre | 1998 |
 | Monténégro | 1<sup>er</sup> avril | 2008 S | 3 juin | 2006 |
 | Nauru | 14 juin | 1998 A | 12 septembre | 1998 |
 | Niger | 14 juin | 1998 A | 12 septembre | 1998 |
@@ -381,6 +381,7 @@ Champ d’application le 14 août 2019
 | Curaçao | 7 janvier | 1983 | 14 juin | 1998 |
 | Partie caraïbe (Bonaire,<br> Sint Eustatius et Saba) | 7 janvier | 1983 | 14 juin | 1998 |
 | Sint Maarten | 7 janvier | 1983 | 14 juin | 1998 |
+| Pérou | 1<sup>er</sup> décembre | 2020 A | 1<sup>er</sup> mars | 2021 |
 | Portugal | 7 avril | 1982 | 14 juin | 1998 |
 | Royaume-Uni* | 5 juillet | 1984 | 14 juin | 1998 |
 | Akrotiri et Dhekelia | 5 juillet | 1984 | 14 juin | 1998 |
