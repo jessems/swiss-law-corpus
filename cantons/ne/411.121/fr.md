@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "411.121"
 title: "Règlement interne du Lycée Blaise-Cendrars, La Chaux-de-Fonds"
 lang: "fr"
-version: "2022-08-15"
-source: "https://www.lexfind.ch/tolv/225209/fr"
+version: "2023-06-26"
+source: "https://www.lexfind.ch/tolv/232269/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11107"
 format: "pdf"
 ---
@@ -17,8 +17,8 @@ février
 Règlement interne
 du Lycée Blaise-Cendrars, La Chaux-de-Fonds
 
-Etat en
-août 2022
+Etat au
+26 juin 2023
 
 (Tous les termes masculins désignant une fonction s'entendent également au
 féminin)
@@ -107,8 +107,7 @@ c) il propose les règles concernant l'ordre et la discipline;
 d) il sanctionne les modalités d'application des règlements;
 e) il se prononce sur la nature et les formes de la participation des élèves à la
 vie de l'école;
-f) il préavise dans les cas d’exclusion définitive du lycée, après avoir entendu
-le conseil de classe;
+f) abrogée;
 g) il désigne son ou sa représentant-e à la commission du lycée et à la
 commission cantonale des lycées;
 h) il nomme, sur proposition de la direction, des commissions chargées de
@@ -141,7 +140,7 @@ Abrogé.
 2
 
 Teneur selon A du 7 octobre 2022 (FO 2022 N° 48) avec effet rétroactif à la rentrée scolaire
-2022-2023
+2022-2023 et A du 26 juin 2023 (FO 2023 N°29) avec effet immédiat
 Teneur selon A du 7 octobre 2022 (FO 2022 N° 48) avec effet rétroactif à la rentrée scolaire
 2022-2023
 
