@@ -4,8 +4,8 @@ sr: "0.748.410.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/23"
 title: "Protocollo di Montreal n. 4 del 25 settembre 1975 che modifica la Convenzione per l'unificazione di alcune norme relative al trasporto aereo internazionale firmata a Varsavia il 12 ottobre 1929, emendata dal Protocollo fatto all'Aja il 28 settembre 1955"
 lang: "it"
-version: "2019-08-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/23/20190814/it/xml/fedlex-data-admin-ch-eli-cc-2003-23-20190814-it-xml-2.xml"
+version: "2023-06-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/23/20230626/it/xml/fedlex-data-admin-ch-eli-cc-2003-23-20230626-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Ratificato con strumenti depositati dalla Svizzera il 9 dicembre 1987
 
 Entrato in vigore per la Svizzera il 14 giugno 1998
 
-(Stato 14 agosto 2019)
+(Stato 26 giugno 2023)
 
 I Governi sottoscritti,
 
@@ -324,7 +324,7 @@ Fatto a Montreal il venticinquesimo giorno del mese di settembre dell’anno 197
 
 (Seguono le firme)
 
-Campo d’applicazione il 14 agosto 2019
+Campo d’applicazione il 26 giugno 2023
 
 | Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -366,7 +366,7 @@ Campo d’applicazione il 14 agosto 2019
 | Macedonia del Nord | 1° settembre | 1994 S | 14 giugno | 1998 |
 | Malaysia | 18 gennaio | 2008 A | 17 aprile | 2008 |
 | Marocco | 26 settembre | 2012 | 25 dicembre | 2016 |
-| Maurizio | 14 giugno | 1998 A | 12 settembre | 1998 |
+| Maurizio* | 14 giugno | 1998 A | 12 settembre | 1998 |
 | Montenegro | 1° aprile | 2008 S | 3 giugno | 2006 |
 | Nauru | 14 giugno | 1998 A | 12 settembre | 1998 |
 | Niger | 14 giugno | 1998 A | 12 settembre | 1998 |
@@ -377,15 +377,16 @@ Campo d’applicazione il 14 agosto 2019
 | Paesi Bassi<sup>*</sup> | 7 gennaio | 1983 | 14 giugno | 1998 |
 | Aruba | 7 gennaio | 1983 | 14 giugno | 1998 |
 | Curaçao | 7 gennaio | 1983 | 14 giugno | 1998 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 7 gennaio | 1983 | 14 giugno | 1998 |
+| Parte caraibica <br> (Bonaire, Sant’Eustachio e Saba) | 7 gennaio | 1983 | 14 giugno | 1998 |
 | Sint Maarten | 7 gennaio | 1983 | 14 giugno | 1998 |
+| Perù | 1° dicembre | 2020 A | 1° marzo | 2021 |
 | Portogallo | 7 aprile | 1982 | 14 giugno | 1998 |
 | Regno Unito<sup>*</sup> | 5 luglio | 1984 | 14 giugno | 1998 |
 | Akrotiri e Dhekelia | 5 luglio | 1984 | 14 giugno | 1998 |
 | Anguilla | 5 luglio | 1984 | 14 giugno | 1998 |
 | Bermuda | 5 luglio | 1984 | 14 giugno | 1998 |
 | Gibilterra | 5 luglio | 1984 | 14 giugno | 1998 |
-| gruppo Pitcairn (Ducie, Oeno, Henderson e Pitcairn) | 5 luglio | 1984 | 14 giugno | 1998 |
+| gruppo Pitcairn (Ducie, <br> Oeno, Henderson e Pitcairn) | 5 luglio | 1984 | 14 giugno | 1998 |
 | Guernesey | 5 luglio | 1984 | 14 giugno | 1998 |
 | Isola di Man | 5 luglio | 1984 | 14 giugno | 1998 |
 | Isole Caimane | 5 luglio | 1984 | 14 giugno | 1998 |
@@ -396,7 +397,7 @@ Campo d’applicazione il 14 agosto 2019
 | Montserrat | 5 luglio | 1984 | 14 giugno | 1998 |
 | Sant’Elena e dipendenze <br> (Ascension e Tristan da Cunha) | 5 luglio | 1984 | 14 giugno | 1998 |
 | Terra antartica britannica | 5 luglio | 1984 | 14 giugno | 1998 |
-| Territorio britannico dell’Oceano Indiano | 5 luglio | 1984 | 14 giugno | 1998 |
+| Territorio britannico <br> dell’Oceano Indiano | 5 luglio | 1984 | 14 giugno | 1998 |
 | Seicelle | 28 febbraio | 2012 A | 28 maggio | 2012 |
 | Serbia | 18 luglio | 2001 S | 14 giugno | 1998 |
 | Singapore | 14 giugno | 1998 A | 12 settembre | 1998 |
@@ -409,7 +410,7 @@ Campo d’applicazione il 14 agosto 2019
 | Turchia | 14 giugno | 1998 A | 12 settembre | 1998 |
 | Ungheria | 30 giugno | 1987 | 14 giugno | 1998 |
 | Uzbekistan | 14 giugno | 1998 A | 12 settembre | 1998 |
-| * Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni, non sono pubblicate nella RU, ad eccezione di quelle della Svizzera. Il testo delle stesse può essere consultato sul sito Internet dell’Organisation Internationale de l’Aviation Civile (OACI): www.icao.int/ > Français > Recueil des traités > Current lists of parties to multilateral air law treaties, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione internazionale dell’aviazione civile (OACI): www.icao.int/ > Français > Recueil des traités > Liste actualisée des parties aux traités de droit aérien oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 Riserve e dichiarazioni
 

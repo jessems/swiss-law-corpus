@@ -4,8 +4,8 @@ sr: "0.748.410.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/23"
 title: "Protokoll von Montreal Nr. 4 vom 25. September 1975 zur Änderung des am 12. Oktober 1929 in Warschau unterzeichneten Abkommens zur Vereinheitlichung von Regeln über die Beförderung im internationalen Luftverkehr in der Fassung des Haager Protokolls vom 28. September 1955"
 lang: "de"
-version: "2019-08-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/23/20190814/de/xml/fedlex-data-admin-ch-eli-cc-2003-23-20190814-de-xml-2.xml"
+version: "2023-06-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/23/20230626/de/xml/fedlex-data-admin-ch-eli-cc-2003-23-20230626-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 9. Dezember 1987
 
 In Kraft getreten für die Schweiz am 14. Juni 1998
 
-(Stand am 14. August 2019)
+(Stand am 26. Juni 2023)
 
 Die Unterzeichnerregierungen,
 
@@ -324,9 +324,9 @@ Geschehen zu Montreal am 25. September 1975 in vier verbindlichen Wortlauten in 
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 14. August 2019
+Geltungsbereich am 26. Juni 2023
 
-| Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation <br>Beitritt (B) <br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Ägypten | 17. November | 1978 | 14. Juni | 1998 |
 | Argentinien | 14. März | 1990 | 14. Juni | 1998 |
@@ -363,7 +363,7 @@ Geltungsbereich am 14. August 2019
 | Luxemburg | 25. September | 2008 B | 24. Dezember | 2008 |
 | Malaysia | 18. Januar | 2008 B | 17. April | 2008 |
 | Marokko | 26. September | 2012 | 25. Dezember | 2012 |
-| Mauritius | 14. Juni | 1998 B | 12. September | 1998 |
+| Mauritius* | 14. Juni | 1998 B | 12. September | 1998 |
 | Montenegro | 1. April | 2008 N | 3. Juni | 2006 |
 | Nauru | 14. Juni | 1998 B | 12. September | 1998 |
 | Neuseeland* | 3. Dezember | 1999 | 2. März | 2000 |
@@ -377,6 +377,7 @@ Geltungsbereich am 14. August 2019
 | Nordmazedonien | 1. September | 1994 N | 14. Juni | 1998 |
 | Norwegen | 4. Mai | 1988 | 14. Juni | 1998 |
 | Oman | 14. Juni | 1998 B | 12. September | 1998 |
+| Peru | 1. Dezember | 2020 B | 1. März | 2021 |
 | Portugal | 7. April | 1982 | 14. Juni | 1998 |
 | Schweden | 4. Mai | 1988 | 14. Juni | 1998 |
 | Schweiz* | 9. Dezember | 1987 | 14. Juni | 1998 |
@@ -409,7 +410,7 @@ Geltungsbereich am 14. August 2019
 | St. Helena und Nebengebiete <br> (Ascension und Tristan da Cunha) | 5. Juli | 1984 | 14. Juni | 1998 |
 | Turks- und Caicosinseln | 5. Juli | 1984 | 14. Juni | 1998 |
 | Zypern | 10. November | 1992 | 14. Juni | 1998 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht publiziert, mit Ausnahme derjenigen der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite der Internationale Zivilluftfahrtorganisation: www.icao.int/ > Français > Recueil des traités > Current lists of parties to multilateral air law treaties oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht publiziert, mit Ausnahme derjenigen der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite der Internationale Zivilluftfahrtorganisation: www.icao.int > Français > Recueil des traités > Liste actualisée des parties aux traités de droit aérien eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 Vorbehalte und Erklärungen
 
