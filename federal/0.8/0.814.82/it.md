@@ -4,8 +4,8 @@ sr: "0.814.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/467"
 title: "Convenzione di Minamata del 10 ottobre 2013 sul mercurio"
 lang: "it"
-version: "2022-10-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20221012/it/xml/fedlex-data-admin-ch-eli-cc-2017-467-20221012-it-xml-3.xml"
+version: "2023-06-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20230627/it/xml/fedlex-data-admin-ch-eli-cc-2017-467-20230627-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione<br>di Minamata sul mercurio
 
 Conclusa il 10 ottobre 2013<br>Approvata dall’Assemblea federale il 18 dicembre 2015[^1]<br>Strumento di ratifica depositato dalla Svizzera il 25 maggio 2016[^2]<br>Entrata in vigore per la Svizzera il 16 agosto 2017
 
-(Stato 12 ottobre 2022)
+(Stato 27 giugno 2023)
 
 Le parti della presente convenzione,
 
@@ -969,12 +969,13 @@ In caso di disaccordo sulla competenza della commissione di conciliazione, è qu
 
 Se non altrimenti concordato, le spese della commissione di conciliazione sono a carico in ugual misura delle parti della disputa. La commissione tiene un registro delle proprie spese e fornisce alle parti un rendiconto conclusivo.
 
-Campo d’applicazione il 12 ottobre 2022
+Campo d’applicazione il 27 giugno 2023
 
 | Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 2 maggio | 2017 A | 16 agosto | 2017 |
 | Albania | 26 maggio | 2020 | 24 agosto | 2020 |
+| Algeria | 30 novembre | 2022 A | 28 febbraio | 2023 |
 | Antigua e Barbuda | 23 settembre | 2016 A | 16 agosto | 2017 |
 | Arabia Saudita | 27 febbraio | 2019 A | 28 maggio | 2019 |
 | Argentina<sup>*</sup> | 25 settembre | 2017 | 24 dicembre | 2017 |
@@ -983,7 +984,9 @@ Campo d’applicazione il 12 ottobre 2022
 | Austria* | 12 giugno | 2017 | 10 settembre | 2017 |
 | Bahama | 12 febbraio | 2020 A | 12 maggio | 2020 |
 | Bahrein | 6 luglio | 2021 A | 4 ottobre | 2021 |
+| Bangladesh | 18 aprile | 2023 | 17 luglio | 2023 |
 | Belgio | 26 febbraio | 2018 | 27 maggio | 2018 |
+| Belize | 12 giugno | 2023 A | 10 settembre | 2023 |
 | Benin | 7 novembre | 2016 | 16 agosto | 2017 |
 | Bolivia | 26 gennaio | 2016 | 16 agosto | 2017 |
 | Botswana | 3 giugno | 2016 A | 16 agosto | 2017 |
@@ -1015,6 +1018,7 @@ Campo d’applicazione il 12 ottobre 2022
 | Ecuador | 29 luglio | 2016 | 16 agosto | 2017 |
 | El Salvador | 20 giugno | 2017 A | 18 settembre | 2017 |
 | Emirati Arabi Uniti | 27 aprile | 2015 | 16 agosto | 2017 |
+| Eritrea | 7 febbraio | 2023 A | 8 maggio | 2023 |
 | Estonia | 21 giugno | 2017 A | 19 settembre | 2017 |
 | Eswatini | 21 settembre | 2016 A | 16 agosto | 2017 |
 | Filippine | 8 luglio | 2020 | 6 ottobre | 2020 |
@@ -1052,6 +1056,7 @@ Campo d’applicazione il 12 ottobre 2022
 | Lussemburgo | 21 settembre | 2017 | 20 dicembre | 2017 |
 | Macedonia del Nord | 12 marzo | 2020 | 10 giugno | 2020 |
 | Madagascar | 13 maggio | 2015 | 16 agosto | 2017 |
+| Malawi<sup>*</sup> | 23 giugno | 2023 | 21 settembre | 2023 |
 | Mali | 27 maggio | 2016 | 16 agosto | 2017 |
 | Malta | 18 maggio | 2017 | 16 agosto | 2017 |
 | Marshall, Isole | 29 gennaio | 2019 A | 29 aprile | 2019 |
