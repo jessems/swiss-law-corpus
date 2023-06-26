@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "736a"
 title: "Beschluss über die gemeindeweise Inkraftsetzung von neuen Bestimmungen im Planungs- und Baurecht"
 lang: "de"
-version: "2023-06-13"
-source: "https://www.lexfind.ch/tolv/230653/de"
+version: "2023-06-27"
+source: "https://www.lexfind.ch/tolv/230996/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11904"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 736a
 Beschluss
 über die gemeindeweise Inkraftsetzung von neuen
 Bestimmungen im Planungs- und Baurecht
-vom 4. Juli 2017 (Stand 13. Juni 2023)
+vom 4. Juli 2017 (Stand 27. Juni 2023)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Teil III der Änderung des Planungs- und Baugesetzes vom 17. Juni 2013 1
@@ -104,6 +104,7 @@ Büron *
 Romoos *
 Hergiswil *
 Doppleschwand *
+Grossdietwil *
 
 4. März 2018
 9. März 2018
@@ -130,6 +131,7 @@ Doppleschwand *
 30. Mai 2022
 22. November 2022
 7. November 2022
+30. November 2022
 
 3. Juli 2018
 19. März 2019
@@ -156,6 +158,7 @@ Doppleschwand *
 28. März 2023
 6. Juni 2023
 13. Juni 2023
+27. Juni 2023
 
 Nr. 736a
 
@@ -226,6 +229,8 @@ Ziff. 1 Abs. 1, Tabelle,
 "Hergiswil"
 Ziff. 1 Abs. 1, Tabelle,
 "Doppleschwand"
+Ziff. 1 Abs. 1, Tabelle,
+"Grossdietwil"
 
 21.11.2017
 
@@ -436,6 +441,14 @@ G 2023-054
 eingefügt
 
 G 2023-060
+
+27.06.2023
+
+27.06.2023
+
+eingefügt
+
+G 2023-062
 
 4
 
@@ -656,6 +669,14 @@ G 2023-054
 
 13.06.2023
 
+eingefügt
+
+G 2023-060
+
+27.06.2023
+
+27.06.2023
+
 Ziff. 1 Abs. 1, Tabelle,
 "Menznau"
 Ziff. 1 Abs. 1, Tabelle,
@@ -708,6 +729,8 @@ Ziff. 1 Abs. 1, Tabelle,
 "Hergiswil"
 Ziff. 1 Abs. 1, Tabelle,
 "Doppleschwand"
+Ziff. 1 Abs. 1, Tabelle,
+"Grossdietwil"
 
 Fundstelle G
 K 2017 1947 | G 2017084
@@ -715,4 +738,4 @@ G 2017-103
 
 eingefügt
 
-G 2023-060
+G 2023-062
