@@ -4,8 +4,8 @@ sr: "0.814.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/467"
 title: "Convention de Minamata du 10 octobre 2013 sur le mercure"
 lang: "fr"
-version: "2022-10-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20221012/fr/xml/fedlex-data-admin-ch-eli-cc-2017-467-20221012-fr-xml-3.xml"
+version: "2023-06-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/467/20230627/fr/xml/fedlex-data-admin-ch-eli-cc-2017-467-20230627-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 25 mai 2016[^2]
 
 Entrée en vigueur pour la Suisse le 16 août 2017
 
-(État le 12 octobre 2022)
+(État le 27 juin 2023)
 
 Les Parties à la présente Convention,
 
@@ -975,13 +975,14 @@ En cas de désaccord au sujet de la compétence de la commission de conciliation
 
 Les frais de la commission de conciliation sont supportés par les parties au différend à parts égales, à moins qu’elles n’en conviennent autrement. La commission tient un relevé de tous ses frais et en fournit un état final aux parties.
 
-Champ d’application le 12 octobre 2022
+Champ d’application le 27 juin 2023
 
 | États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 2 mai | 2017 A | 16 août | 2017 |
 | Afrique du Sud | 29 avril | 2019 | 28 juillet | 2019 |
 | Albanie | 26 mai | 2020 | 24 août | 2020 |
+| Algérie | 30 novembre | 2022 A | 28 février | 2023 |
 | Allemagne<sup>*</sup> | 15 septembre | 2017 | 14 décembre | 2017 |
 | Antigua-et-Barbuda | 23 septembre | 2016 A | 16 août | 2017 |
 | Arabie Saoudite | 27 février | 2019 A | 28 mai | 2019 |
@@ -991,7 +992,9 @@ Champ d’application le 12 octobre 2022
 | Autriche* | 12 juin | 2017 | 10 septembre | 2017 |
 | Bahamas | 12 février | 2020 A | 12 mai | 2020 |
 | Bahreïn | 6 juillet | 2021 A | 4 octobre | 2021 |
+| Bangladesh | 18 avril | 2023 | 17 juillet | 2023 |
 | Belgique | 26 février | 2018 | 27 mai | 2018 |
+| Belize | 12 juin | 2023 A | 10 septembre | 2023 |
 | Bénin | 7 novembre | 2016 | 16 août | 2017 |
 | Bolivie | 26 janvier | 2016 | 16 août | 2017 |
 | Botswana | 3 juin | 2016 A | 16 août | 2017 |
@@ -1021,6 +1024,7 @@ Champ d’application le 12 octobre 2022
 | El Salvador | 20 juin | 2017 A | 18 septembre | 2017 |
 | Émirats arabes unis | 27 avril | 2015 | 16 août | 2017 |
 | Équateur | 29 juillet | 2016 | 16 août | 2017 |
+| Érythrée | 7 février | 2023 A | 8 mai | 2023 |
 | Espagne | 13 décembre | 2021 | 13 mars | 2022 |
 | Estonie | 21 juin | 2017 A | 19 septembre | 2017 |
 | Eswatini | 21 septembre | 2016 A | 16 août | 2017 |
@@ -1059,6 +1063,7 @@ Champ d’application le 12 octobre 2022
 | Luxembourg | 21 septembre | 2017 | 20 décembre | 2017 |
 | Macédoine du Nord | 12 mars | 2020 | 10 juin | 2020 |
 | Madagascar | 13 mai | 2015 | 16 août | 2017 |
+| Malawi<sup>*</sup> | 23 juin | 2023 | 21 septembre | 2023 |
 | Mali | 27 mai | 2016 | 16 août | 2017 |
 | Malte | 18 mai | 2017 | 16 août | 2017 |
 | Maurice<sup>*</sup> | 21 septembre | 2017 | 20 décembre | 2017 |
@@ -1119,7 +1124,7 @@ Champ d’application le 12 octobre 2022
 | Vietnam | 23 juin | 2017 | 21 septembre | 2017 |
 | Zambie | 11 mars | 2016 | 16 août | 2017 |
 | Zimbabwe | 19 août | 2021 | 17 novembre | 2021 |
-| * Réserves et déclarationsLes réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Pour le Royaume en Europe. |  |  |  |  |
+| * Réserves et déclarationsLes textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 [^1]: RO 2017 3915
 [^2]: Erratum du 5 nov. 2019 (RO 2019 3439).
