@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 05.04"
 title: "Règlement sur la planification financière et le contrôle budgétaire"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224682/fr"
+version: "2023-06-28"
+source: "https://www.lexfind.ch/tolv/230703/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31963"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE D 1 05.04: Règlement sur la planification financière et le contrôle budg
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2023
+Dernières modifications au 28 juin 2023
 
 Règlement sur la planification
 financière et le contrôle
@@ -367,8 +367,8 @@ e) les intérêts financiers;
 f) les autres charges découlant de l’application des normes comptables. (11)
 4 Les crédits supplémentaires accordés depuis le dernier budget voté, à l'exception des reports de crédits
 accordés, sont ajoutés aux crédits budgétaires de l'année pour toutes les natures du périmètre d'application,
-sauf s'ils concernent des charges extraordinaires découlant d’une crise sanitaire de nature exceptionnelle. (11)
-5 La procédure d’application des douzièmes provisoires est validée par un arrêté du Conseil d’Etat.(11)
+sauf s'ils concernent des charges extraordinaires découlant d’une crise sanitaire de nature exceptionnelle.(11)
+5 La procédure d’application des douzièmes provisoires est validée par un arrêté du Conseil d’Etat. (11)
 Art. 26
 Exécution budgétaire sous le régime des douzièmes provisoires
 1 Le Conseil d’Etat peut engager les montants relevant de l’accomplissement de son activité ordinaire en
@@ -521,7 +521,7 @@ ressources humaines(6);
 c) l’office cantonal des bâtiments(7), dépendant du département des infrastructures(6);
 d) l’office cantonal des systèmes d’information et du numérique (7), dépendant du département des
 infrastructures(6).
-2 Les directions générales et les offices cantonaux(7) mentionnés à l’alinéa 1 doivent communiquer aux
+2 Les directions générales et les offices cantonaux (7) mentionnés à l’alinéa 1 doivent communiquer aux
 départements et autres entités les décisions relatives aux mécanismes financiers transversaux.
 Art. 38
 Direction générale des finances de l’Etat
@@ -572,7 +572,7 @@ g) de l’enregistrement dans ses comptes et budgets des charges et revenus lié
 2 L’office cantonal des bâtiments(7) n’est pas compétent en matière de terrains acquis et de dotations octroyées
 dans le cadre de la loi pour la construction de logements d’utilité publique, du 24 mai 2007.
 Art. 41
-Office cantonal des systèmes d’information et du numérique (7)
+Office cantonal des systèmes d’information et du numérique(7)
 1 L’office cantonal des systèmes d’information et du numérique (7) est notamment responsable :
 a) du contrôle de gestion transversal en matière de systèmes d’information;
 b) du système de contrôle interne transversal en matière de systèmes d’information;
@@ -585,7 +585,7 @@ e) de l’inventaire des actifs corporels et incorporels des systèmes d’infor
 f) du calcul du coût de ses services dans le cadre du calcul du coût complet;
 g) de l’enregistrement dans ses comptes et budgets des charges et revenus liés aux opérations mentionnées
 à la lettre d.
-2 Pour le surplus, l’office cantonal des systèmes d’information et du numérique(7) exerce les compétences qui lui
+2 Pour le surplus, l’office cantonal des systèmes d’information et du numérique (7) exerce les compétences qui lui
 sont attribuées par le règlement sur l’organisation et la gouvernance des systèmes d’information et de
 communication, du 26 juin 2013.
 Art. 42
@@ -668,32 +668,32 @@ Le présent règlement entre en vigueur le lendemain de sa publication dans la F
 
 ANNEXE
 
-(5)
+(13)
 
-Arborescence 2018-2023 des politiques publiques et des programmes arrêtée en application de
-l’article 12, alinéa 1, et modifiée suite à la réorganisation administrative du 30 avril 2021 dans le
-respect des principes de cohérence et de comparabilité du budget de l'Etat (10)
-A Autorités et gouvernance(10)
+Arborescence 2023-2028 des politiques publiques et des programmes, arrêtée en application de
+l’article 12, alinéa 1
+A Autorités et gouvernance
 A01 Grand Conseil
 A02 Conseil d'Etat
 A03 Exercice des droits politiques
-A05 Audit interne, transparence de l'information, égalité et Genève internationale
+A04 Egalité, Genève internationale et aéroport, statistique
+A05 Transparence de l'information, médiation et surveillance
 A06 Cour des comptes
 B Etats-majors et prestations transversales
 B01 Etats-majors départementaux
 B02 Gestion transversale et départementale des ressources humaines
 B03 Gestion financière transversale et départementale et achats
-B04 Gestion des locaux et logistique
+B04 Gestion du patrimoine immobilier de l’Etat et logistique
 Source SILGENEVE PUBLIC, 10
 
 rsGE D 1 05.04: Règlement sur la planification financière et le contrôle budgétaire (RPFCB)
 B05
 
-Systèmes d'information et de communication numérique
+Systèmes d'information et du numérique
 
 C Cohésion sociale
 C01 Mesures et soutien financier individuel en matière d'action sociale
-C02 Soutien financier individuel en faveur des personnes âgées
+C02 Actions et soutien financier individuel en faveur des personnes âgées
 C03 Actions et soutien financier individuel en faveur des personnes handicapées
 C04 Soutien à la famille et à l'intégration
 C05 Actions en matière d’asile et de migration
@@ -723,7 +723,7 @@ H01 Sécurité publique
 H02 Privation de liberté et mesures d'encadrement
 H03 Population, droit de cité et migration
 H04 Sécurité civile et armée
-I Impôts et finances(10)
+I Impôts et finances
 I01 Impôts, taxes et droits
 I02 Production et perception des impôts
 I03 Administration de la fortune, de la dette et de la RPT
@@ -731,16 +731,16 @@ I04 Exécution des poursuites et faillites
 J Justice
 J01 Pouvoir judiciaire
 K Santé
-K01 Réseau de soins et actions en faveur des personnes âgées
+K01 Réseau de soins
 K02 Régulation et planification sanitaire
 K03 Sécurité sanitaire, promotion de la santé et prévention
-L Economie et emploi(10)
+L Economie et emploi
 L01 Réinsertion des demandeurs d'emploi
-L02 Surveillance du marché du travail et régulation du commerce
+L02 Régulation du marché du travail et du commerce
 Source SILGENEVE PUBLIC, 11
 
 rsGE D 1 05.04: Règlement sur la planification financière et le contrôle budgétaire (RPFCB)
-L04
+L03
 
 Promotion économique et tourisme
 
@@ -778,6 +778,7 @@ n.t. : 25/4
 12. n. : (d. : 21/3-6 >> 21/6-9) 21/3, 21/4,
 21/5;
 n.t. : 21 (note), 21/2
+13. n.t. : annexe
 
 Date
 d'adoption
@@ -820,5 +821,9 @@ vigueur
 14.12.2022
 
 01.01.2023
+
+21.06.2023
+
+28.06.2023
 
 Source SILGENEVE PUBLIC, 12
