@@ -4,8 +4,8 @@ sr: "0.443.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/442"
 title: "Übereinkommen des Europarats vom 30. Januar 2017 über die Gemeinschaftsproduktion von Kinofilmen (revidiert)"
 lang: "de"
-version: "2021-02-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/442/20210211/de/xml/fedlex-data-admin-ch-eli-cc-2019-442-20210211-de-xml-2.xml"
+version: "2023-06-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/442/20230628/de/xml/fedlex-data-admin-ch-eli-cc-2019-442-20230628-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -23,11 +23,11 @@ Schweizerische Ratifikationsurkunde hinterlegt am 10. April 2019
 
 In Kraft getreten für die Schweiz am 1. August 2019
 
-(Stand am 11. Februar 2021)
+(Stand am 28. Juni 2023)
 
 *Präambel*
 
-Die Mitgliedstaaten des Europarats und die anderen Vertragsstaaten des Europäischen Kulturabkommens*[^1]* (SEV Nr. 18), die dieses Übereinkommen unterzeichnet haben,
+Die Mitgliedstaaten des Europarats und die anderen Vertragsstaaten des Europäischen Kulturabkommens[^1] (SEV Nr. 18), die dieses Übereinkommen unterzeichnet haben,
 
 in der Erwägung, dass es das Ziel des Europarats ist, eine engere Verbindung zwischen seinen Mitgliedern herbeizuführen, um insbesondere die Ideale und Grundsätze, die ihr gemeinsames Erbe bilden, zu wahren und zu fördern;
 
@@ -336,7 +336,7 @@ Anhang II
 | Digitaler Hintergrund | 1 |
 | Szenenerstellung (*«Layout»)*(2D) *oder*Szenenerstellung (*«Layout»*) und Vorschau (*«Camera Blocks»*) (3D) | 2 |
 | 75 % der Ausgaben für die Animation in Vertragsstaaten des Übereinkommens erfolgt | 3 |
-| 75 % der Fertigstellung, Intervalle <br>sowie Farbsetzung in Vertragsstaaten des Übereinkommens durchgeführt (2D) <br>*Oder<br>*75 % der Farbsetzung, Beleuchtung, Artikulation (*«Rigging»*), Modellierung und Texturierung in Vertragsstaaten des Übereinkommens durchgeführt (3D) | 3 |
+| 75 % der Fertigstellung, Intervalle <br>sowie Farbsetzung in Vertragsstaaten des Übereinkommens durchgeführt (2D) <br>*Oder**<br>*75 % der Farbsetzung, Beleuchtung, Artikulation (*«Rigging»*), Modellierung und Texturierung in Vertragsstaaten des Übereinkommens durchgeführt (3D) | 3 |
 | Bildkomposition *oder* Kamera | 1 |
 | Schnitt | 1 |
 | Ton | 1 |
@@ -360,33 +360,44 @@ Anhang II
 | Ort der visuellen Effekte oder Bildsynthese (CGI) | 1 |
 |  | 16 |
 
-Geltungsbereich am 11. Februar 2021
+Geltungsbereich am 28. Juni 2023
 
-| Vertragsstaaten | Ratifikation Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation Beitritt (B) Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
 |---|---|---|---|---|
+| Albanien* | 26. Januar | 2023 | 1. Mai | 2023 |
 | Armenien* | 20. Dezember | 2020 | 1. Februar | 2021 |
+| Belgien* | 22. November | 2022 | 1. März | 2022 |
 | Bulgarien | 10. Dezember | 2019 | 1. April | 2020 |
 | Dänemark | 25. Januar | 2019 | 1. Mai | 2019 |
-| Estland | 21. Mai | 2021 | 1. Mai | 2021 |
+| Estland | 21. Januar | 2021 | 1. Mai | 2021 |
+| Finnland* | 5. Juli | 2022 | 1. November | 2022 |
 | Georgien | 13. März | 2019 | 1. Juli | 2019 |
+| Griechenland* | 6. September | 2022 | 1. Januar | 2023 |
 | Irland* | 16. Mai | 2019 U | 1. September | 2019 |
+| Island* | 17. November | 2022 | 1. März | 2023 |
+| Italien* | 8. Februar | 2022 | 1. Juni | 2022 |
 | Kroatien | 28. September | 2018 | 1. Januar | 2019 |
 | Lettland* | 17. April | 2019 | 1. August | 2019 |
 | Litauen* | 26. September | 2018 | 1. Januar | 2019 |
 | Luxemburg* | 26. Januar | 2021 | 1. Mai | 2021 |
 | Malta | 16. Januar | 2018 | 1. Mai | 2018 |
+| Moldau* | 5. Juni | 2023 | 1. Oktober | 2023 |
 | Montenegro | 9. August | 2019 | 1. Dezember | 2019 |
 | Niederlande* | 24. August | 2017 | 1. Dezember | 2017 |
 | Nordmazedonien* | 19. Juni | 2020 | 1. Oktober | 2020 |
 | Norwegen* | 3. März | 2017 | 1. Oktober | 2017 |
+| Österreich* | 3. August | 2021 | 1. Dezember | 2021 |
 | Polen* | 18. April | 2019 | 1. August | 2019 |
+| Rumänien* | 14. Januar | 2022 B | 1. Mai | 2022 |
 | Schweden | 3. Mai | 2017 U | 1. Oktober | 2017 |
 | Schweiz | 10. April | 2019 | 1. August | 2019 |
 | Serbien | 27. November | 2018 | 1. März | 2019 |
 | Slowakei | 29. Juni | 2017 | 1. Oktober | 2017 |
 | Slowenien<sup>*</sup> | 23. Januar | 2020 | 1. Mai | 2020 |
+| Spanien* | 7. April | 2022 | 1. August | 2022 |
 | Tschechische Republik* | 11. Dezember | 2020 | 1. April | 2021 |
 | Ungarn | 10. September | 2019 | 1. Januar | 2020 |
+| Vereinigtes Königreich* | 18. Juni | 2021 | 1. Oktober | 2021 |
 | * Vorbehalte und Erklärungen (Erklärungen zu den in Artikel 5 genannten zuständigen Behörden dürfen in diesem Bereich nicht mit einem * gekennzeichnet werden).Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. <br>Die französischen und englischen Texte können auf der Internetseite des Europarates: www.coe.int > Deutsch > Mehr > Vertragsbüro > Gesamtverzeichnis eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 Zuständige Behörde gemäss Art. 5 Abs. 5
