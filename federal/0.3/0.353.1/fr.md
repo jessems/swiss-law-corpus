@@ -4,8 +4,8 @@ sr: "0.353.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1967/814_854_850"
 title: "Convention européenne d'extradition du 13 décembre 1957"
 lang: "fr"
-version: "2016-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/814_854_850/20161101/fr/xml/fedlex-data-admin-ch-eli-cc-1967-814_854_850-20161101-fr-xml-2.xml"
+version: "2023-06-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/814_854_850/20230628/fr/xml/fedlex-data-admin-ch-eli-cc-1967-814_854_850-20230628-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ RO **1967** 854; FF **1966** I 501
 
 Texte original
 
-Convention européenne d’extradition**<sup>[^1]</sup>**
+Convention européenne d’extradition<sup>[^1]</sup>
 
 Conclue à Paris le 13 décembre 1957<br>Approuvée par l’Assemblée fédérale le 27 septembre 1966[^2]<br>Instrument de ratification déposé par la Suisse le 20 décembre 1966<br>Entrée en vigueur pour la Suisse le 20 mars 1967
 
-(Etat le 1<sup>er</sup> novembre 2016)
+(État le 28 juin 2023)
 
 Les Gouvernements signataires Membres du Conseil de l’Europe,
 
@@ -281,71 +281,72 @@ Fait à Paris, le 13 décembre 1957, en français et en anglais, les deux textes
 
 (Suivent les signatures)
 
-Champ d’application le 13 mai 2013
+Champ d’application le 28 juin 2023
 
-| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification Adhésion (A) Déclaration de succesion (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
-| Afrique du Sud<sup>*</sup> | 12 février | 2003 A | 13 mai | 2003 |
-| Albanie<sup>*</sup> | 19 mai | 1998 | 17 août | 1998 |
-| Allemagne<sup>* **</sup> <sup>a</sup> | 2 octobre | 1976 | 1<sup>er</sup> janvier | 1977 |
-| Andorre<sup>*</sup> | 13 octobre | 2000 | 11 janvier | 2001 |
-| Arménie<sup>*</sup> | 25 janvier | 2002 | 25 avril | 2002 |
+| Afrique du Sud* | 12 février | 2003 A | 13 mai | 2003 |
+| Albanie* | 19 mai | 1998 | 17 août | 1998 |
+| Allemagne* ** <sup>a</sup> | 2 octobre | 1976 | 1<sup>er</sup> janvier | 1977 |
+| Andorre* | 13 octobre | 2000 | 11 janvier | 2001 |
+| Arménie* | 25 janvier | 2002 | 25 avril | 2002 |
 | Autriche* ** <sup>a</sup> | 21 mai | 1969 | 19 août | 1969 |
-| Azerbaïdjan<sup>*</sup> | 28 juin | 2002 | 26 septembre | 2002 |
-| Belgique<sup>*</sup> <sup>a</sup> | 29 août | 1997 | 27 novembre | 1997 |
+| Azerbaïdjan* | 28 juin | 2002 | 26 septembre | 2002 |
+| Belgique* <sup>a</sup> | 29 août | 1997 | 27 novembre | 1997 |
 | Bosnie et Herzégovine | 25 avril | 2005 | 24 juillet | 2005 |
-| Bulgarie<sup>*</sup> | 17 juin | 1994 | 14 septembre | 1994 |
-| Chypre<sup>*</sup> <sup>a</sup> | 22 janvier | 1971 | 22 avril | 1971 |
+| Bulgarie* | 17 juin | 1994 | 14 septembre | 1994 |
+| Chypre* <sup>a</sup> | 22 janvier | 1971 | 22 avril | 1971 |
 | Corée (Sud)* | 29 septembre | 2011 A | 29 décembre | 2011 |
-| Croatie<sup>*</sup> | 25 janvier | 1995 A | 25 avril | 1995 |
-| Danemark<sup>*</sup> <sup>a</sup> | 13 septembre | 1962 | 12 décembre | 1962 |
-| Espagne<sup>*</sup><sup>a</sup> | 7 mai | 1982 | 5 août | 1982 |
-| Estonie<sup>*</sup> | 28 avril | 1997 | 27 juillet | 1997 |
-| Finlande<sup>*</sup> <sup>a</sup> | 12 mai | 1971 A | 10 août | 1971 |
-| France<sup>*</sup> <sup>a</sup> | 10 février | 1986 | 11 mai | 1986 |
-| Géorgie<sup>*</sup> | 15 juin | 2001 | 13 septembre | 2001 |
-| Grèce<sup>*</sup> <sup>a</sup> | 29 mai | 1961 | 27 août | 1961 |
+| Croatie* | 25 janvier | 1995 A | 25 avril | 1995 |
+| Danemark* <sup>a</sup> | 13 septembre | 1962 | 12 décembre | 1962 |
+| Espagne*<sup>a</sup> | 7 mai | 1982 | 5 août | 1982 |
+| Estonie* | 28 avril | 1997 | 27 juillet | 1997 |
+| Finlande* <sup>a</sup> | 12 mai | 1971 A | 10 août | 1971 |
+| France* <sup>a</sup> | 10 février | 1986 | 11 mai | 1986 |
+| Géorgie* | 15 juin | 2001 | 13 septembre | 2001 |
+| Grèce* <sup>a</sup> | 29 mai | 1961 | 27 août | 1961 |
 | Hongrie* <sup>a</sup> | 13 juillet | 1993 | 11 octobre | 1993 |
-| Irlande<sup>*</sup> <sup>a</sup> | 2 mai | 1966 | 31 juillet | 1966 |
-| Islande<sup>*</sup> | 20 juin | 1984 | 18 septembre | 1984 |
-| Israël* | 27 septembre | 1967 | 26 décembre | 1967 |
-| Italie<sup>*</sup> <sup>a</sup> | 6 août | 1963 | 4 novembre | 1963 |
-| Lettonie<sup>*</sup> <sup>a</sup> | 2 mai | 1997 | 31 juillet | 1997 |
-| Liechtenstein<sup>*</sup> | 28 octobre | 1969 A | 26 janvier | 1970 |
-| Lituanie<sup>*</sup> <sup>a</sup> | 20 juin | 1995 | 18 septembre | 1995 |
-| Luxembourg<sup>*</sup> <sup>a</sup> | 18 novembre | 1976 | 16 février | 1977 |
-| Macédoine<sup>*</sup> | 28 juillet | 1999 | 26 octobre | 1999 |
-| Malte<sup>*</sup> <sup>a</sup> | 19 mars | 1996 | 17 juin | 1996 |
-| Moldova<sup>*</sup> | 2 octobre | 1997 | 31 décembre | 1997 |
+| Irlande* <sup>a</sup> | 2 mai | 1966 | 31 juillet | 1966 |
+| Islande* | 20 juin | 1984 | 18 septembre | 1984 |
+| Israël* | 27 septembre | 1967 A | 26 décembre | 1967 |
+| Italie* <sup>a</sup> | 6 août | 1963 | 4 novembre | 1963 |
+| Lettonie* <sup>a</sup> | 2 mai | 1997 | 31 juillet | 1997 |
+| Liechtenstein* | 28 octobre | 1969 A | 26 janvier | 1970 |
+| Lituanie* <sup>a</sup> | 20 juin | 1995 | 18 septembre | 1995 |
+| Luxembourg* <sup>a</sup> | 18 novembre | 1976 | 16 février | 1977 |
+| Macédoine* | 28 juillet | 1999 | 26 octobre | 1999 |
+| Malte* <sup>a</sup> | 19 mars | 1996 | 17 juin | 1996 |
+| Moldova* | 2 octobre | 1997 | 31 décembre | 1997 |
 | Monaco* | 30 janvier | 2009 | 1<sup>er</sup> mai | 2009 |
-| Monténégro<sup>*</sup> | 6 juin | 2006 S | 6 juin | 2006 |
-| Norvège<sup>*</sup> | 19 janvier | 1960 | 18 avril | 1960 |
+| Monténégro* | 6 juin | 2006 S | 6 juin | 2006 |
+| Norvège* | 19 janvier | 1960 | 18 avril | 1960 |
 | Pays-Bas* <sup>a</sup> | 14 février | 1969 | 15 mai | 1969 |
 | Aruba | 14 février | 1969 | 15 mai | 1969 |
 | Curaçao | 14 février | 1969 | 15 mai | 1969 |
 | Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 14 février | 1969 | 15 mai | 1969 |
 | Sint Maarten | 14 février | 1969 | 15 mai | 1969 |
 | Saint-Marin* | 18 mars | 2009 | 16 juin | 2009 |
-| Pologne<sup>*</sup> <sup>a</sup> | 15 juin | 1993 | 13 septembre | 1993 |
-| Portugal<sup>*</sup> <sup>a</sup> | 25 janvier | 1990 | 25 avril | 1990 |
-| République tchèque<sup>*</sup> <sup>a</sup> | 15 avril | 1992 | 1<sup>er</sup> janvier | 1993 |
-| Roumanie<sup>*</sup> | 10 septembre | 1997 | 9 décembre | 1997 |
-| Royaume-Uni<sup>*</sup> | 13 février | 1991 | 14 mai | 1991 |
-| [tab] Île de Man | 13 février | 1991 | 14 mai | 1991 |
-| [tab] Îles de la Manche | 13 février | 1991 | 14 mai | 1991 |
-| Russie<sup>* **</sup> | 10 décembre | 1999 | 9 mars | 2000 |
-| Serbie<sup>*</sup> | 30 septembre | 2002 A | 29 décembre | 2002 |
-| Slovaquie<sup>*</sup> <sup>a</sup> | 15 avril | 1992 | 1<sup>er</sup> janvier | 1993 |
-| Slovénie<sup>*</sup> <sup>a</sup> | 16 février | 1995 | 17 mai | 1995 |
-| Suède<sup>*</sup> <sup>a</sup> | 22 janvier | 1959 | 18 avril | 1960 |
-| Suisse<sup>*</sup> | 20 décembre | 1966 | 20 mars | 1967 |
-| Turquie<sup>* **</sup> | 7 janvier | 1960 | 18 avril | 1960 |
-| Ukraine<sup>*</sup> | 11 mars | 1998 | 9 juin | 1998 |
-| * Réserves et déclarations.** Objections.<br>Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Déclaration selon art. 28, par. 3. (Application de la Décision-cadre du 13 juin 2002 relative au mandat d’arrêt européen et aux procédures de remise entre États membres de l’Union européenne). |  |  |  |  |
+| Pologne* <sup>a</sup> | 15 juin | 1993 | 13 septembre | 1993 |
+| Portugal* <sup>a</sup> | 25 janvier | 1990 | 25 avril | 1990 |
+| République tchèque* <sup>a</sup> | 15 avril | 1992 | 1<sup>er</sup> janvier | 1993 |
+| Roumanie* | 10 septembre | 1997 | 9 décembre | 1997 |
+| Royaume-Uni* | 13 février | 1991 | 14 mai | 1991 |
+| Gibraltar | 29 juillet | 2019 | 27 octobre | 2019 |
+| Île de Man | 13 février | 1991 | 14 mai | 1991 |
+| Îles de la Manche | 13 février | 1991 | 14 mai | 1991 |
+| Russie* ** | 10 décembre | 1999 | 9 mars | 2000 |
+| Serbie* | 30 septembre | 2002 A | 29 décembre | 2002 |
+| Slovaquie* <sup>a</sup> | 15 avril | 1992 | 1<sup>er</sup> janvier | 1993 |
+| Slovénie* <sup>a</sup> | 16 février | 1995 | 17 mai | 1995 |
+| Suède* <sup>a</sup> | 22 janvier | 1959 | 18 avril | 1960 |
+| Suisse* | 20 décembre | 1966 | 20 mars | 1967 |
+| Turquie* ** | 7 janvier | 1960 | 18 avril | 1960 |
+| Ukraine* | 11 mars | 1998 | 9 juin | 1998 |
+| * Réserves et déclarations.** Objections.<br>Les réserves, déclarations et objections ne sont pas publiées au RO, à l’exception des réserves et déclarations de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: www.coe.int > Explorer > Bureau des Traités > Liste complète, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Déclaration selon art. 28, par. 3. (Application de la Décision-cadre du 13 juin 2002 relative au mandat d’arrêt européen et aux procédures de remise entre États membres de l’Union européenne). |  |  |  |  |
 
 Réserves et déclarations
 
-Suisse**[^16]**
+Suisse[^16]
 
 Réserves
 
@@ -409,18 +410,18 @@ L’Arrangement a été conclu par échange de notes entre les Pays-Bas[^27] et 
 | Suisse | 20/28 octobre | 1993 | 1<sup>er</sup> janvier | 1994 |
 | Turquie | 19 janvier/3 février | 1994 | 1<sup>er</sup> mai | 1994 |
 
-[^1]: Pour les États parties au deuxième prot. add. du 17 mars 1978, voir aussi les art. 3 et 4 dudit protocole (RS 0.353.12). Pour les États parties au quatrième prot. add. du 20 sept. 2012, voir aussi les art. 6 et 8 dudit protocole (RS 0.353.14).
+[^1]: Pour les États parties au deuxième prot. add. du 17 mars 1978, voir aussi les art. 3 et 4 dudit prot. (RS 0.353.12). Pour les États parties au quatrième prot. add. du 20 sept. 2012, voir aussi les art. 6 et 8 dudit prot. (RS 0.353.14).
 [^2]: RO 1967 845
-[^3]: Pour les États parties au deuxième prot. add. du 17 mars 1978, voir toutefois l’art. 1 dudit protocole (RS 0.353.12).
+[^3]: Pour les États parties au deuxième prot. add. du 17 mars 1978, voir toutefois l’art. 1 dudit prot. (RS 0.353.12).
 [^4]: Pour les États parties au prot. add. du 15 oct. 1975, voir aussi l’art. 1 dudit prot. (RS 0.353.11).
 [^5]: Pour les États parties au deuxième prot. add. du 17 mars 1978, voir toutefois l’art. 2 dudit prot. (RS 0.353.12).
 [^6]: Pour les États parties au prot. add. du 15 oct. 1975, voir toutefois l’art. 2 dudit prot. (RS 0.353.11).
-[^7]: Pour les États parties au quatrième prot. add. du 20 sept. 2012, voir aussi l’art. 1 dudit protocole (RS 0.353.14).
-[^8]: Pour les États parties au quatrième prot. add. du 20 sept. 2012, voir aussi l’art. 2 dudit protocole (RS 0.353.14).
+[^7]: Pour les États parties au quatrième prot. add. du 20 sept. 2012, voir aussi l’art. 1 dudit prot. (RS 0.353.14).
+[^8]: Pour les États parties au quatrième prot. add. du 20 sept. 2012, voir aussi l’art. 2 dudit prot. (RS 0.353.14).
 [^9]: Pour les États parties au deuxième prot. add. du 17 mars 1978, voir toutefois l’art. 5 dudit prot. (RS 0.353.12).
-[^10]: Pour les États parties au quatrième prot. add. du 20 sept. 2012, voir aussi l’art. 3 dudit protocole (RS 0.353.14).
-[^11]: Pour les États parties au quatrième prot. add. du 20 sept. 2012, voir aussi l’art. 4 dudit protocole (RS 0.353.14).
-[^12]: Pour les États parties au quatrième prot. add. du 20 sept. 2012, voir aussi l’art. 5 dudit protocole (RS 0.353.14).
+[^10]: Pour les États parties au quatrième prot. add. du 20 sept. 2012, voir aussi l’art. 3 dudit prot. (RS 0.353.14).
+[^11]: Pour les États parties au quatrième prot. add. du 20 sept. 2012, voir aussi l’art. 4 dudit prot. (RS 0.353.14).
+[^12]: Pour les États parties au quatrième prot. add. du 20 sept. 2012, voir aussi l’art. 5 dudit prot. (RS 0.353.14).
 [^13]: L’Algérie est actuellement un État indépendant.
 [^14]: Voir aussi l’Échange de lettres des 24 fév./11 mars 1993 entre la Suisse et la France concernant l’application de la Conv. européenne d’extradition du 13 déc. 1957 aux Territoires français d’Outre-Mer, de Polynésie française, de Nouvelle-Calédonie et de Wallis-et-Futuna, ainsi qu’aux collectivités territoriales de Mayotte et de Saint-Pierre-et-Miquelon (RS 0.353.934.93) et l’échange de notes, publié à la fin du présent texte.
 [^15]: Voir aussi l’Échange de lettres des 9/26 janv. 1996 entre la Suisse et le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord concernant l’extension du champ d’application de la Conv. européenne d’extradition du 13 déc. 1957 à un certain nombre de territoires pour lesquels le Royaume-Uni assure les relations internationales (RS 0.353.936.78) et l’échange de notes, publié à la fin du présent texte.
