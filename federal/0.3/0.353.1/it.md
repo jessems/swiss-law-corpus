@@ -4,22 +4,22 @@ sr: "0.353.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1967/814_854_850"
 title: "Convenzione europea di estradizione del 13 dicembre 1957"
 lang: "it"
-version: "2016-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/814_854_850/20161101/it/xml/fedlex-data-admin-ch-eli-cc-1967-814_854_850-20161101-it-xml-2.xml"
+version: "2023-06-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/814_854_850/20230628/it/xml/fedlex-data-admin-ch-eli-cc-1967-814_854_850-20230628-it-xml-6.xml"
 format: "akn"
 ---
 
 0.353.1
 
-RU **1967** 850; FF **1966** I 425
+<sup></sup>RU **1967** 850; FF **1966** I 425
 
 Traduzione
 
-Convenzione europea di estradizione**<sup>[^1]</sup>**
+Convenzione europea di estradizione<sup>[^1]</sup>
 
 Conchiusa a Parigi il 13 dicembre 1957<br>Approvata dall’Assemblea federale il 27 settembre 1966[^2]<br>Istrumento di ratificazione depositato dalla Svizzera il 20 dicembre 1966<br>Entrata in vigore per la Svizzera il 20 marzo 1967
 
-(Stato 1° novembre 2016)
+(Stato 28 giugno 2023)
 
 I Governi firmatari, Membri del Consiglio d’Europa,
 
@@ -281,7 +281,7 @@ Fatto a Parigi, il 13 dicembre 1957, in francese e in inglese, i due testi facen
 
 (Seguono le firme)
 
-Campo d’applicazione il 13 maggio 2013
+Campo d’applicazione il 28 giugno 2023
 
 | Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -306,13 +306,13 @@ Campo d’applicazione il 13 maggio 2013
 | Grecia<sup>*</sup> <sup>a</sup> | 29 maggio | 1961 | 27 agosto | 1961 |
 | Irlanda<sup>*</sup> <sup>a</sup> | 2 maggio | 1966 | 31 luglio | 1966 |
 | Islanda<sup>*</sup> | 20 giugno | 1984 | 18 settembre | 1984 |
-| Israele<sup>*</sup> | 27 settembre | 1967 | 26 dicembre | 1967 |
+| Israele<sup>*</sup> | 27 settembre | 1967 A | 26 dicembre | 1967 |
 | Italia<sup>*</sup> <sup>a</sup> | 6 agosto | 1963 | 4 novembre | 1963 |
 | Lettonia<sup>*</sup> <sup>a</sup> | 2 maggio | 1997 | 31 luglio | 1997 |
 | Liechtenstein<sup>*</sup> | 28 ottobre | 1969 A | 26 gennaio | 1970 |
 | Lituania<sup>*</sup> <sup>a</sup> | 20 giugno | 1995 | 18 settembre | 1995 |
 | Lussemburgo<sup>*</sup> <sup>a</sup> | 18 novembre | 1976 | 16 febbraio | 1977 |
-| Macedonia<sup>*</sup> | 28 luglio | 1999 | 26 ottobre | 1999 |
+| Macedonia del Nord<sup>*</sup> | 28 luglio | 1999 | 26 ottobre | 1999 |
 | Malta<sup>*</sup> <sup>a</sup> | 19 marzo | 1996 | 17 giugno | 1996 |
 | Moldova<sup>*</sup> | 2 ottobre | 1997 | 31 dicembre | 1997 |
 | Monaco<sup>*</sup> | 30 gennaio | 2009 | 1° maggio | 2009 |
@@ -326,6 +326,7 @@ Campo d’applicazione il 13 maggio 2013
 | Polonia<sup>*</sup> <sup>a</sup> | 15 giugno | 1993 | 13 settembre | 1993 |
 | Portogallo<sup>*</sup> <sup>a</sup> | 25 gennaio | 1990 | 25 aprile | 1990 |
 | Regno Unito<sup>*</sup> | 13 febbraio | 1991 | 14 maggio | 1991 |
+| Gibilterra | 29 luglio | 2019 | 27 ottobre | 2019 |
 | Isola di Man | 13 febbraio | 1991 | 14 maggio | 1991 |
 | Isole del Canale | 13 febbraio | 1991 | 14 maggio | 1991 |
 | Romania<sup>*</sup> | 10 settembre | 1997 | 9 dicembre | 1997 |
@@ -341,13 +342,11 @@ Campo d’applicazione il 13 maggio 2013
 | Turchia<sup>* **</sup> | 7 gennaio | 1960 | 18 aprile | 1960 |
 | Ucraina<sup>*</sup> | 11 marzo | 1998 | 9 giugno | 1998 |
 | Ungheria<sup>*</sup> <sup>a</sup> | 13 luglio | 1993 | 11 ottobre | 1993 |
-| * | Riserve e dichiarazioni. |  |  |  |
-| ** | Obiezioni.<br>Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |
-| <sup>a</sup> | Dichiarazione in virtù dell’art. 28 par. 3. (applicazione della D quadro del 13 giu. 2002 relativa al mandato d’arresto europeo e alle procedure di estradizione tra gli Stati membri del UE). |  |  |  |
+| * Riserve e dichiarazioni.** Obiezioni.<br>Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, eccetto quelle della Svizzera. I testi, francese ed inglese, possono essere consultati sul sito Internet del Consiglio d’Europa: www.coe.int > Explorer > Bureau des Traités > Liste complète, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Dichiarazione in virtù dell’art. 28 par. 3. (applicazione della D quadro del 13 giu. 2002 <br>relativa al mandato d’arresto europeo e alle procedure di estradizione tra gli Stati membri del UE). |  |  |  |  |
 
 Riserve e dichiarazioni
 
-Svizzera**[^17]**
+Svizzera[^17]
 
 *Riserve*
 
@@ -402,7 +401,7 @@ relativo all’estensione della Convenzione alle Antille olandesi
 
 e ad Aruba
 
-L’accordo è stato concluso con scambio di note tra i Paesi Bassi [^29]<sup>©La_dichiar®</sup> ed i seguenti Stati:
+L’accordo è stato concluso con scambio di note tra i Paesi Bassi[^29] ed i seguenti Stati:
 
 | Stati | Scambio di note del | Entrata in vigore |  |  |
 |---|---|---|---|---|

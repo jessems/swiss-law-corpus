@@ -4,8 +4,8 @@ sr: "0.353.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1967/814_854_850"
 title: "Europäisches Auslieferungsübereinkommen vom 13. Dezember 1957"
 lang: "de"
-version: "2016-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/814_854_850/20161101/de/xml/fedlex-data-admin-ch-eli-cc-1967-814_854_850-20161101-de-xml-2.xml"
+version: "2023-06-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1967/814_854_850/20230628/de/xml/fedlex-data-admin-ch-eli-cc-1967-814_854_850-20230628-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ AS **1967** 814; BBl **1966** I 457
 
 Übersetzung
 
-Europäisches Auslieferungsübereinkommen**<sup>[^1]</sup>**
+Europäisches Auslieferungsübereinkommen<sup>[^1]</sup>
 
-Abgeschlossen in Paris am 13. Dezember 1957<br>Von der Bundesversammlung genehmigt am 27. September 1966[^2]<br>Schweizerische Ratifikationsurkunde hinterlegt am 20. Dezember 1966<br>In Kraft getreten für die Schweiz am 20. März 1967
+Abgeschlossen in Paris am 13. Dezember 1957 <br>Von der Bundesversammlung genehmigt am 27. September 1966[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 20. Dezember 1966 <br>In Kraft getreten für die Schweiz am 20. März 1967
 
-(Stand am 1. November 2016)
+(Stand am 28. Juni 2023)
 
 Die unterzeichneten Regierungen, Mitglieder des Europarats,
 
@@ -279,9 +279,9 @@ Geschehen zu Paris am 13. Dezember 1957 in französischer und englischer Sprache
 
 *(Es folgen die Unterschriften)*
 
-Geltungsbereich am 13. Mai 2013
+Geltungsbereich am 28. Juni 2023
 
-| Vertragsstaaten | Ratifikation<br>Beitritt (B) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Albanien* | 19. Mai | 1998 | 17. August | 1998 |
 | Andorra* | 13. Oktober | 2000 | 11. Januar | 2001 |
@@ -308,15 +308,15 @@ Geltungsbereich am 13. Mai 2013
 | Litauen* <sup>a</sup> | 20. Juni | 1995 | 18. September | 1995 |
 | Luxemburg* <sup>a</sup> | 18. November | 1976 | 16. Februar | 1977 |
 | Malta* <sup>a</sup> | 19. März | 1996 | 17. Juni | 1996 |
-| Mazedonien* | 28. Juli | 1999 | 26. Oktober | 1999 |
 | Moldau* | 2. Oktober | 1997 | 31. Dezember | 1997 |
-| Monaco<sup>*</sup> | 30. Januar | 2009 | 1. Mai | 2009 |
+| Monaco* | 30. Januar | 2009 | 1. Mai | 2009 |
 | Montenegro | 6. Juni | 2006 N | 6. Juni | 2006 |
 | Niederlande* <sup>a</sup> | 14. Februar | 1969 | 15. Mai | 1969 |
 | Aruba | 14. Februar | 1969 | 15. Mai | 1969 |
 | Curaçao | 14. Februar | 1969 | 15. Mai | 1969 |
 | Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 14. Februar | 1969 | 15. Mai | 1969 |
 | Sint Maarten | 14. Februar | 1969 | 15. Mai | 1969 |
+| Nordmazedonien* | 28. Juli | 1999 | 26. Oktober | 1999 |
 | Norwegen* | 19. Januar | 1960 | 18. April | 1960 |
 | Österreich* ** <sup>a</sup> | 21. Mai | 1969 | 19. August | 1969 |
 | Polen* <sup>a</sup> | 15. Juni | 1993 | 13. September | 1993 |
@@ -336,16 +336,17 @@ Geltungsbereich am 13. Mai 2013
 | Ukraine* | 11. März | 1998 | 9. Juni | 1998 |
 | Ungarn* <sup>a</sup> | 13. Juli | 1993 | 11. Oktober | 1993 |
 | Vereinigtes Königreich* | 13. Februar | 1991 | 14. Mai | 1991 |
-| [tab]Insel Man | 13. Februar | 1991 | 14. Mai | 1991 |
-| [tab]Kanalinseln | 13. Februar | 1991 | 14. Mai | 1991 |
+| Gibraltar | 29. Juli | 2019 | 27. Oktober | 2019 |
+| Insel Man | 13. Februar | 1991 | 14. Mai | 1991 |
+| Kanalinseln | 13. Februar | 1991 | 14. Mai | 1991 |
 | Zypern* <sup>a</sup> | 22. Januar | 1971 | 22. April | 1971 |
-| * | Vorbehalte und Erklärungen |  |  |  |
-| ** | Einwendungen.<br>Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |
-| <sup>a</sup> | Erklärung gemäss Artikel 28 Absatz 3 (Anwendung des Rahmenbeschlusses vom<br>13. Juni 2002 über den Europäischen Haftbefehl und die Übergabeverfahren vom 13.6.2002 zwischen den EU-Mitgliedstaaten). |  |  |  |
+| * Vorbehalte und Erklärungen |  |  |  |  |
+| ** Einwendungen. <br>Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, <br>mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite des Europarates: www.coe.int > Deutsch > Mehr > Vertragsbüro > <br>Gesamtverzeichnis eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.. |  |  |  |  |
+| <sup>a</sup> Erklärung gemäss Artikel 28 Absatz 3 (Anwendung des Rahmenbeschlusses vom <br>13. Juni 2002 über den Europäischen Haftbefehl und die Übergabeverfahren vom 13.6.2002 zwischen den EU-Mitgliedstaaten). |  |  |  |  |
 
 Vorbehalte und Erklärungen
 
-Schweiz**[^15]**
+Schweiz[^15]
 
 *Artikel 1.* Der Schweizerische Bundesrat erklärt hiemit, dass die von der Schweiz bewilligten Auslieferungen stets an die Bedingung geknüpft sind, dass der Verfolgte nicht vor ein Ausnahmegericht gestellt werden darf. Demzufolge behält sich die Schweiz das Recht vor, die Auslieferung abzulehnen,
 
@@ -384,7 +385,7 @@ Am 21. August 1991 hat die Schweiz dem Generalsekretär folgendes mitgeteilt:
 
 In Bezug auf den Vorbehalt, den Portugal zu Artikel 1 des Europäischen Auslieferungsübereinkommens einlegte (unter Bst. c), schliesst sich die Schweiz der Erklärung Deutschlands vom 4. Februar 1991 und der Erklärung Österreichs vom 4. Juni 1991 an.
 
-Dieser Vorbehalt ist nur dann mit Sinn und Zweck des Übereinkommens vereinbar, wenn er sich nicht schlechthin gegen die Auslieferung in Fällen richtet, in denen eine lebenslängliche Freiheitsstrafe verhängt oder eine sichernde Massnahme angeordnet werden kann. Die Schweiz versteht den Vorbehalt ebenfalls dahingehend, dass die Auslieferung nur verweigert wird, wenn die zu einer lebenslänglichen Freiheitsstrafe verurteilte Person nach dem Recht des ersuchenden Staates keine Möglichkeit hat, nach Verbüssung eines bestimmten Teils der Strafe oder Massnahme eine gerichtliche Prüfung der Aussetzung des Rests zur Bewährung herbeizuführen. Inkrafttreten: 22. August 1991.
+Dieser Vorbehalt ist nur dann mit Sinn und Zweck des Übereinkommens vereinbar, wenn er sich nicht schlechthin gegen die Auslieferung in Fällen richtet, in denen eine lebenslängliche Freiheitsstrafe verhängt oder eine sichernde Massnahme angeordnet werden kann. Die Schweiz versteht den Vorbehalt ebenfalls dahingehend, dass die Auslieferung nur verweigert wird, wenn die zu einer lebenslänglichen Freiheitsstrafe verurteilte Person nach dem Recht des ersuchenden Staates keine Möglichkeit hat, nach Verbüssung eines bestimmten Teils der Strafe oder Massnahme eine gerichtliche Prüfung der Aussetzung des Rests zur Bewährung herbeizuführen. <br>Inkrafttreten: 22. August 1991.
 
 In
 
@@ -407,7 +408,7 @@ Die Vereinbarung ist per Notenaustausch zwischen den Niederlanden[^26] und folge
 
 [^1]: Für die Staaten, die dem zweiten Zusatzprot. vom 17. März 1978 beigetreten sind, siehe auch die Art. 3 und 4 des genannten Protokolls (SR 0.353.12). Für die Staaten, die dem vierten Zusatzprot. vom 20. Sept. 2012 beigetreten sind, siehe auch die Art. 6 und 8 des genannten Protokolls (SR 0.353.14).
 [^2]: AS 1967 805
-[^3]: Für die Staaten, die dem zweiten Zusatzprot. vom 17. März 1978 beigetreten sind, siehe jedoch Art. 1 des genannten Protokolls (SR 0.353.12.).
+[^3]: Für die Staaten, die dem zweiten Zusatzprot. vom 17. März 1978 beigetreten sind, siehe jedoch Art. 1 des genannten Protokolls (SR 0.353.12).
 [^4]: Für die Staaten, die dem Zusatzprot. vom 15. Okt. 1975 beigetreten sind, siehe jedoch Art. 1 des genannten Protokolls (SR 0.353.11).
 [^5]: Für die Staaten, die dem zweiten Zusatzprot. vom 17. März 1978 beigetreten sind, siehe auch Art. 2 des genannten Protokolls (SR 0.353.12).
 [^6]: Für die Staaten, die dem Zusatzprot. vom 15. Okt. 1975 beigetreten sind, siehe jedoch Art. 2 des genannten Protokolls (SR 0.353.11).
