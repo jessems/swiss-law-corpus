@@ -4,8 +4,8 @@ sr: "0.443.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2019/442"
 title: "Convention du Conseil de l'Europe du 30 janvier 2017 sur la coproduction cinématographique (révisée)"
 lang: "fr"
-version: "2021-02-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/442/20210211/fr/xml/fedlex-data-admin-ch-eli-cc-2019-442-20210211-fr-xml-2.xml"
+version: "2023-06-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/442/20230628/fr/xml/fedlex-data-admin-ch-eli-cc-2019-442-20230628-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -23,11 +23,11 @@ Instrument de ratification déposé par la Suisse le 10 avril 2019
 
 Entrée en vigueur pour la Suisse le 1<sup>er</sup> août 2019
 
-(Etat le 11 février 2021)
+(État le 28 juin 2023)
 
 Préambule
 
-Les États membres du Conseil de l’Europe et les autres États parties à la Convention culturelle européenne*[^1]* (STE n<sup>o</sup> 18), signataires de la présente Convention,
+Les États membres du Conseil de l’Europe et les autres États parties à la Convention culturelle européenne[^1] (STE n<sup>o</sup> 18), signataires de la présente Convention,
 
 considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite entre ses membres afin notamment de sauvegarder et de promouvoir les idéaux et les principes qui sont leur patrimoine commun,
 
@@ -362,34 +362,45 @@ Annexe II
 | Lieu des effets visuels ou images de synthèse (CGI) | 1 |
 |  | 16 |
 
-Champ d’application le 11 février 2021
+Champ d’application le 28 juin 2023
 
-| États parties | Ratification Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
+| États parties | Ratification Adhésion (A) Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
-| Arménie<sup>*</sup> | 20 décembre | 2020 | 1<sup>er</sup> février | 2021 |
+| Albanie* | 26 janvier | 2023 | 1<sup>er</sup> mai | 2023 |
+| Arménie* | 20 décembre | 2020 | 1<sup>er</sup> février | 2021 |
+| Autriche* | 3 août | 2021 | 1<sup>er</sup> décembre | 2021 |
+| Belgique* | 22 novembre | 2022 | 1<sup>er</sup> mars | 2022 |
 | Bulgarie | 10 décembre | 2019 | 1<sup>er</sup> avril | 2020 |
 | Croatie | 28 septembre | 2018 | 1<sup>er</sup> janvier | 2019 |
 | Danemark | 25 janvier | 2019 | 1<sup>er</sup> mai | 2019 |
-| Estonie | 21 mai | 2021 | 1<sup>er</sup> mai | 2021 |
+| Espagne* | 7 avril | 2022 | 1<sup>er</sup> août | 2022 |
+| Estonie | 21 janvier | 2021 | 1<sup>er</sup> mai | 2021 |
+| Finlande* | 5 juillet | 2022 | 1<sup>er</sup> novembre | 2022 |
 | Géorgie | 13 mars | 2019 | 1<sup>er</sup> juillet | 2019 |
+| Grèce* | 6 septembre | 2022 | 1<sup>er</sup> janvier | 2023 |
 | Hongrie | 10 septembre | 2019 | 1<sup>er</sup> janvier | 2020 |
 | Irlande* | 16 mai | 2019 Si | 1<sup>er</sup> septembre | 2019 |
+| Islande* | 17 novembre | 2022 | 1<sup>er</sup> mars | 2023 |
+| Italie* | 8 février | 2022 | 1<sup>er</sup> juin | 2022 |
 | Lettonie* | 17 avril | 2019 | 1<sup>er</sup> août | 2019 |
 | Lituanie* | 26 septembre | 2018 | 1<sup>er</sup> janvier | 2019 |
-| Luxembourg<sup>*</sup> | 26 janvier | 2021 | 1<sup>er</sup> mai | 2021 |
-| Macédoine du Nord<sup>*</sup> | 19 juin | 2020 | 1<sup>er</sup> octobre | 2020 |
+| Luxembourg* | 26 janvier | 2021 | 1<sup>er</sup> mai | 2021 |
+| Macédoine du Nord* | 19 juin | 2020 | 1<sup>er</sup> octobre | 2020 |
 | Malte | 16 janvier | 2018 | 1<sup>er</sup> mai | 2018 |
 | Monténégro | 9 août | 2019 | 1<sup>er</sup> décembre | 2019 |
+| Moldova* | 5 juin | 2023 | 1<sup>er</sup> octobre | 2023 |
 | Norvège* | 3 mars | 2017 | 1<sup>er</sup> octobre | 2017 |
 | Pays-Bas* | 24 août | 2017 | 1<sup>er</sup> décembre | 2017 |
 | Pologne* | 18 avril | 2019 | 1<sup>er</sup> août | 2019 |
-| République tchèque<sup>*</sup> | 11 décembre | 2020 | 1<sup>er</sup> avril | 2021 |
+| République tchèque* | 11 décembre | 2020 | 1<sup>er</sup> avril | 2021 |
+| Roumanie* | 14 janvier | 2022 A | 1<sup>er</sup> mai | 2022 |
+| Royaume-Uni* | 18 juin | 2021 | 1<sup>er</sup> octobre | 2021 |
 | Serbie | 27 novembre | 2018 | 1<sup>er</sup> mars | 2019 |
 | Slovaquie | 29 juin | 2017 | 1<sup>er</sup> octobre | 2017 |
-| Slovénie<sup>*</sup> | 23 janvier | 2020 | 1<sup>er</sup> mai | 2020 |
+| Slovénie* | 23 janvier | 2020 | 1<sup>er</sup> mai | 2020 |
 | Suisse | 10 avril | 2019 | 1<sup>er</sup> août | 2019 |
 | Suède | 3 mai | 2017 Si | 1<sup>er</sup> octobre | 2017 |
-| * Réserves et déclarations (les déclarations concernant les autorités compétentes, conformément à l’art. 5 de la Convention, ne sont pas énumérées avec * dans le présent champ d’application).Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: www.coe.int > Explorer > Bureau des Traités > Liste complète, ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| * Réserves et déclarations (les déclarations concernant les autorités compétentes, conformément à l’art. 5 de la Convention, ne sont pas énumérées avec * dans le présent champ d’application).Les réserves et déclarations ne sont pas publiées au RO Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: www.coe.int > Explorer > Bureau des Traités > Liste complète, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 Autorité compétente de la Suisse:
 
