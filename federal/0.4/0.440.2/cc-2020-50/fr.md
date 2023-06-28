@@ -4,8 +4,8 @@ sr: "0.440.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/50"
 title: "Convention-cadre du 27 octobre 2005 du Conseil de l'Europe sur la valeur du patrimoine culturel pour la société"
 lang: "fr"
-version: "2020-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/50/20200301/fr/xml/fedlex-data-admin-ch-eli-cc-2020-50-20200301-fr-xml-2.xml"
+version: "2023-06-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/50/20230629/fr/xml/fedlex-data-admin-ch-eli-cc-2020-50-20230629-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,27 +25,27 @@ Instrument de ratification déposé par la Suisse le 7 novembre 2019
 
 Entrée en vigueur pour la Suisse le 1<sup>er</sup> mars 2020
 
-(Etat le 1<sup>er</sup> mars 2020)
+(État le 29 juin 2023)
 
 *Préambule*
 
 Les États membres du Conseil de l’Europe, signataires de la présente Convention,
 
-considérant que l’un des buts du Conseil de l’Europe est de réaliser une union plus étroite entre ses membres, afin de sauvegarder et de promouvoir les idéaux et les principes fondés sur le respect des droits de l’homme, de la démocratie et de l’État de droit, qui sont leur patrimoine commun;
+considérant que l’un des buts du Conseil de l’Europe est de réaliser une union plus étroite entre ses membres, afin de sauvegarder et de promouvoir les idéaux et les principes fondés sur le respect des droits de l’homme, de la démocratie et de l’État de droit, qui sont leur patrimoine commun,
 
-reconnaissant la nécessité de placer la personne et les valeurs humaines au centre d’un concept élargi et transversal du patrimoine culturel;
+reconnaissant la nécessité de placer la personne et les valeurs humaines au centre d’un concept élargi et transversal du patrimoine culturel,
 
-mettant en exergue la valeur et le potentiel du patrimoine culturel bien géré en tant que ressource de développement durable et de qualité de la vie dans une société en constante évolution;
+mettant en exergue la valeur et le potentiel du patrimoine culturel bien géré en tant que ressource de développement durable et de qualité de la vie dans une société en constante évolution,
 
-reconnaissant que toute personne a le droit, tout en respectant les droits et libertés d’autrui, de s’impliquer dans le patrimoine culturel de son choix comme un aspect du droit de prendre librement part à la vie culturelle consacré par la Déclaration universelle des droits de l’homme des Nations Unies (1948) et garanti par le Pacte international relatif aux droits économiques, sociaux et culturels (1966)[^2];
+reconnaissant que toute personne a le droit, tout en respectant les droits et libertés d’autrui, de s’impliquer dans le patrimoine culturel de son choix comme un aspect du droit de prendre librement part à la vie culturelle consacré par la Déclaration universelle des droits de l’homme des Nations Unies (1948) et garanti par le Pacte international relatif aux droits économiques, sociaux et culturels (1966)[^2],
 
-convaincus du besoin d’impliquer chacun dans le processus continu de définition et de gestion du patrimoine culturel;
+convaincus du besoin d’impliquer chacun dans le processus continu de définition et de gestion du patrimoine culturel,
 
-convaincus du bien-fondé des politiques du patrimoine et des initiatives pédagogiques qui traitent équitablement tous les patrimoines culturels et promeuvent ainsi le dialogue entre les cultures et entre les religions;
+convaincus du bien-fondé des politiques du patrimoine et des initiatives pédagogiques qui traitent équitablement tous les patrimoines culturels et promeuvent ainsi le dialogue entre les cultures et entre les religions,
 
-se référant aux divers instruments du Conseil de l’Europe, en particulier la Convention culturelle européenne (1954)[^3], la Convention pour la sauvegarde du patrimoine architectural de l’Europe (1985)[^4], la Convention européenne pour la protection du patrimoine archéologique (1992, révisée)[^5] et la Convention européenne du paysage (2000)[^6];
+se référant aux divers instruments du Conseil de l’Europe, en particulier la Convention culturelle européenne (1954)[^3], la Convention pour la sauvegarde du patrimoine architectural de l’Europe (1985)[^4], la Convention européenne pour la protection du patrimoine archéologique (1992, révisée)[^5] et la Convention européenne du paysage (2000)[^6],
 
-certains de l’intérêt existant à créer un cadre paneuropéen de coopération qui vienne favoriser le processus dynamique de mise en application effective de ces principes;
+certains de l’intérêt existant à créer un cadre paneuropéen de coopération qui vienne favoriser le processus dynamique de mise en application effective de ces principes,
 
 sont convenus de ce qui suit:
 
@@ -267,30 +267,35 @@ Fait à Faro, le 27 octobre 2005, en français et en anglais, les deux textes fa
 
 *(Suivent les signatures)*
 
-Champ d’application le 17 janvier 2020
+Champ d’application le 29 juin 2023
 
 | États parties | Ratification |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Arménie | 22 août | 2012 | 1<sup>er</sup> décembre | 2012 |
 | Autriche | 23 janvier | 2015 | 1<sup>er</sup> mai | 2015 |
+| Belgique | 13 mai | 2022 | 1<sup>er</sup> septembre | 2022 |
 | Bosnie et Herzégovine | 30 avril | 2009 | 1<sup>er</sup> juin | 2011 |
 | Croatie | 6 juin | 2007 | 1<sup>er</sup> juin | 2011 |
+| Espagne* | 7 avril | 2022 | 1<sup>er</sup> août | 2022 |
+| Estonie | 15 avril | 2021 | 1<sup>er</sup> août | 2021 |
 | Finlande | 31 mai | 2018 | 1<sup>er</sup> septembre | 2018 |
 | Géorgie | 4 février | 2011 | 1<sup>er</sup> juin | 2011 |
 | Hongrie | 27 novembre | 2012 | 1<sup>er</sup> mars | 2013 |
+| Italie | 15 décembre | 2020 | 1<sup>er</sup> avril | 2021 |
 | Lettonie | 26 avril | 2006 | 1<sup>er</sup> juin | 2011 |
 | Luxembourg | 18 mai | 2011 | 1<sup>er</sup> septembre | 2011 |
 | Macédoine du Nord | 8 juillet | 2011 | 1<sup>er</sup> novembre | 2011 |
 | Moldova* | 1<sup>er</sup> décembre | 2008 | 1<sup>er</sup> juin | 2011 |
 | Monténégro | 11 mars | 2008 | 1<sup>er</sup> juin | 2011 |
 | Norvège | 27 octobre | 2008 | 1<sup>er</sup> juin | 2011 |
+| Pologne | 29 novembre | 2022 | 1<sup>er</sup> mars | 2023 |
 | Portugal | 28 août | 2009 | 1<sup>er</sup> juin | 2011 |
 | Serbie | 29 juillet | 2010 | 1<sup>er</sup> juin | 2011 |
 | Slovaquie | 16 août | 2013 | 1<sup>er</sup> décembre | 2013 |
 | Slovénie | 17 septembre | 2008 | 1<sup>er</sup> juin | 2011 |
 | Suisse | 7 novembre | 2019 | 1<sup>er</sup> mars | 2020 |
 | Ukraine | 9 janvier | 2014 | 1<sup>er</sup> mai | 2014 |
-| <sup>*</sup> Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe: www.coe.int > Explorer > Bureau des Traités > Liste complète ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| <sup>*</sup> Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: www.coe.int > Explorer > Bureau des Traités > Liste complète, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 [^1]: RO 2020 269
 [^2]: RS 0.103.1

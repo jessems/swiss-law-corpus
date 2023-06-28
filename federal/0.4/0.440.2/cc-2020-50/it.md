@@ -4,8 +4,8 @@ sr: "0.440.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/50"
 title: "Convenzione quadro del 27 ottobre 2005 del Consiglio d'Europa sul valore del patrimonio culturale per la società"
 lang: "it"
-version: "2020-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/50/20200301/it/xml/fedlex-data-admin-ch-eli-cc-2020-50-20200301-it-xml-2.xml"
+version: "2023-06-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/50/20230629/it/xml/fedlex-data-admin-ch-eli-cc-2020-50-20230629-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ format: "akn"
 
 Convenzione quadro<br>del Consiglio d’Europa sul valore del patrimonio culturale per la società
 
-Fatta a Faro il 27 ottobre 2005
+Fatta a Faro il 27 ottobre 2005<br>Approvata dall’Assemblea federale il 21 giugno 2019[^1]<br>Strumenti di ratifica depositati dalla Svizzera il 7 novembre 2019<br>Entrata in vigore per la Svizzera il 1° marzo 2020
 
-Approvata dall’Assemblea federale il 21 giugno 2019[^1]
-
-Strumenti di ratifica depositati dalla Svizzera il 7 novembre 2019
-
-Entrata in vigore per la Svizzera il 1° marzo 2020
-
-(Stato 1° marzo 2020)
+(Stato 29 giugno 2023)
 
 *Preambolo*
 
@@ -267,30 +261,35 @@ Fatta a Faro, il 27 ottobre 2005, in francese e in inglese, facendo i due testi 
 
 *(Seguono le firme)*
 
-Campo d’applicazione il 17 gennaio 2020
+Campo d’applicazione il 29 giugno 2023
 
 | Stati partecipanti | Ratifica |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Armenia | 22 agosto | 2012 | 1° dicembre | 2012 |
 | Austria | 23 gennaio | 2015 | 1° maggio | 2015 |
+| Belgio | 13 maggio | 2022 | 1° settembre | 2022 |
 | Bosnia e Erzegovina | 30 aprile | 2009 | 1° giugno | 2011 |
 | Croazia | 6 giugno | 2007 | 1° giugno | 2011 |
+| Estonia | 15 aprile | 2021 | 1° agosto | 2021 |
 | Finlandia | 31 maggio | 2018 | 1° settembre | 2018 |
 | Georgia | 4 febbraio | 2011 | 1° giugno | 2011 |
+| Italia | 15 dicembre | 2020 | 1° aprile | 2021 |
 | Lettonia | 26 aprile | 2006 | 1° giugno | 2011 |
 | Lussemburgo | 18 maggio | 2011 | 1° settembre | 2011 |
 | Macedonia del Nord | 8 luglio | 2011 | 1° novembre | 2011 |
 | Moldova* | 1° dicembre | 2008 | 1° giugno | 2011 |
 | Montenegro | 11 marzo | 2008 | 1° giugno | 2011 |
 | Norvegia | 27 ottobre | 2008 | 1° giugno | 2011 |
+| Polonia | 29 novembre | 2022 | 1° marzo | 2023 |
 | Portogallo | 28 agosto | 2009 | 1° giugno | 2011 |
 | Serbia | 29 luglio | 2010 | 1° giugno | 2011 |
 | Slovacchia | 16 agosto | 2013 | 1° dicembre | 2013 |
 | Slovenia | 17 settembre | 2008 | 1° giugno | 2011 |
+| Spagna<sup>*</sup> | 7 aprile | 2022 | 1° agosto | 2022 |
 | Svizzera | 7 novembre | 2019 | 1° marzo | 2020 |
 | Ucraina | 9 gennaio | 2014 | 1° maggio | 2014 |
 | Ungheria | 27 novembre | 2012 | 1° marzo | 2013 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni, eccetto quelle della Svizzera, non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet del Consiglio d’Europa: www.coe.int > Explorer > Bureau des Traités > Liste complète, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa: www.conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 [^1]: RU 2020 269
 [^2]: RS 0.103.1
