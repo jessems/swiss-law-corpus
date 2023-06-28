@@ -4,8 +4,8 @@ sr: "0.353.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/606"
 title: "Troisième Protocole du 10 novembre 2010 additionnel à la Convention européenne d'extradition"
 lang: "fr"
-version: "2019-05-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/606/20190517/fr/xml/fedlex-data-admin-ch-eli-cc-2016-606-20190517-fr-xml-2.xml"
+version: "2023-06-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/606/20230629/fr/xml/fedlex-data-admin-ch-eli-cc-2016-606-20230629-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,9 +25,9 @@ Instrument de ratification déposé par la Suisse le 15 juillet 2016
 
 Entré en vigueur pour la Suisse le 1<sup>er</sup> novembre 2016
 
-(Etat le 17 mai 2019)
+(État le 29 juin 2023)
 
-Les Etats membres du Conseil de l’Europe, signataires du présent Protocole,
+Les États membres du Conseil de l’Europe, signataires du présent Protocole,
 
 considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite entre ses membres;
 
@@ -70,17 +70,17 @@ Lorsqu’une personne recherchée aux fins d’extradition est arrêtée conform
 
 <sup>1</sup> Le consentement de la personne recherchée et, le cas échéant, sa renonciation expresse au bénéfice de la règle de la spécialité sont donnés devant les autorités judiciaires compétentes de la Partie requise conformément au droit de celle-ci.
 
-<sup>2</sup> Chaque Partie adopte les mesures nécessaires pour que le consentement et, le cas échéant, la renonciation visés au par. 1 soient établis de manière à montrer que la personne concernée les a exprimés volontairement et en étant pleinement consciente des conséquences juridiques qui en résultent. A cette fin, la personne recherchée a le droit de se faire assister d’un conseil. Si nécessaire, la Partie requise veille à ce que la personne recherchée bénéficie de l’assistance d’un interprète.
+<sup>2</sup> Chaque Partie adopte les mesures nécessaires pour que le consentement et, le cas échéant, la renonciation visés au par. 1 soient établis de manière à montrer que la personne concernée les a exprimés volontairement et en étant pleinement consciente des conséquences juridiques qui en résultent. À cette fin, la personne recherchée a le droit de se faire assister d’un conseil. Si nécessaire, la Partie requise veille à ce que la personne recherchée bénéficie de l’assistance d’un interprète.
 
 <sup>3</sup> Le consentement et, le cas échéant, la renonciation visés au par. 1 sont consignés dans un procès-verbal conformément au droit de la Partie requise.
 
 <sup>4</sup> Sous réserve du par. 5, le consentement et, le cas échéant, la renonciation visés au par. 1 sont irrévocables.
 
-<sup>5</sup> Tout Etat peut, au moment de la signature ou lors du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, ou à tout moment ultérieur, déclarer que le consentement et, le cas échéant, la renonciation au bénéfice de la règle de la spécialité peuvent être révoqués. Le consentement peut être révoqué jusqu’à ce que la décision de la Partie requise relative à l’extradition selon la procédure simplifiée ait acquis un caractère définitif. Dans ce cas, la période comprise entre la notification du consentement et celle de sa révocation n’est pas prise en considération pour la détermination des délais prévus à l’art. 16, par. 4, de la Convention. La renonciation au bénéfice de la règle de la spécialité peut être révoquée jusqu’à la remise de la personne concernée. Toute révocation du consentement à l’extradition ou de la renonciation au bénéfice de la règle de la spécialité est consignée conformément au droit de la Partie requise et immédiatement notifiée à la Partie requérante.
+<sup>5</sup> Tout État peut, au moment de la signature ou lors du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, ou à tout moment ultérieur, déclarer que le consentement et, le cas échéant, la renonciation au bénéfice de la règle de la spécialité peuvent être révoqués. Le consentement peut être révoqué jusqu’à ce que la décision de la Partie requise relative à l’extradition selon la procédure simplifiée ait acquis un caractère définitif. Dans ce cas, la période comprise entre la notification du consentement et celle de sa révocation n’est pas prise en considération pour la détermination des délais prévus à l’art. 16, par. 4, de la Convention. La renonciation au bénéfice de la règle de la spécialité peut être révoquée jusqu’à la remise de la personne concernée. Toute révocation du consentement à l’extradition ou de la renonciation au bénéfice de la règle de la spécialité est consignée conformément au droit de la Partie requise et immédiatement notifiée à la Partie requérante.
 
 ###### Art. 5 Renonciation au bénéfice de la règle de la spécialité
 
-Chaque Etat peut déclarer, au moment de la signature ou lors du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, ou à tout moment ultérieur, que les règles énoncées à l’art. 14 de la Convention ne sont pas applicables lorsque la personne extradée par cet Etat, conformément à l’art. 4 du présent Protocole:
+Chaque État peut déclarer, au moment de la signature ou lors du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, ou à tout moment ultérieur, que les règles énoncées à l’art. 14 de la Convention ne sont pas applicables lorsque la personne extradée par cet État, conformément à l’art. 4 du présent Protocole:
 
 - a) consent à l’extradition, ou
 - b) ayant consenti à l’extradition, renonce expressément au bénéfice de la règle de la spécialité.
@@ -126,37 +126,37 @@ Le Comité européen pour les problèmes criminels du Conseil de l’Europe sera
 
 ###### Art. 14 Signature et entrée en vigueur
 
-<sup>1</sup> Le présent Protocole est ouvert à la signature des Etats membres du Conseil de l’Europe qui sont parties à la Convention ou qui l’ont signée. Il est soumis à ratification, acceptation ou approbation. Un signataire ne peut ratifier, accepter ou approuver le présent Protocole sans avoir antérieurement ou simultanément ratifié, accepté ou approuvé la Convention. Les instruments de ratification, d’acceptation ou d’approbation seront déposés près le Secrétaire Général du Conseil de l’Europe.
+<sup>1</sup> Le présent Protocole est ouvert à la signature des États membres du Conseil de l’Europe qui sont parties à la Convention ou qui l’ont signée. Il est soumis à ratification, acceptation ou approbation. Un signataire ne peut ratifier, accepter ou approuver le présent Protocole sans avoir antérieurement ou simultanément ratifié, accepté ou approuvé la Convention. Les instruments de ratification, d’acceptation ou d’approbation seront déposés près le Secrétaire Général du Conseil de l’Europe.
 
 <sup>2</sup> Le présent Protocole entrera en vigueur le premier jour du mois qui suit l’expiration d’une période de trois mois après le dépôt du troisième instrument de ratification, d’acceptation ou d’approbation.
 
-<sup>3</sup> Pour tout Etat signataire qui déposera ultérieurement son instrument de ratification, d’acceptation ou d’approbation, le présent Protocole entrera en vigueur le premier jour du mois qui suit l’expiration d’une période de trois mois après la date de dépôt.
+<sup>3</sup> Pour tout État signataire qui déposera ultérieurement son instrument de ratification, d’acceptation ou d’approbation, le présent Protocole entrera en vigueur le premier jour du mois qui suit l’expiration d’une période de trois mois après la date de dépôt.
 
 ###### Art. 15 Adhésion
 
-<sup>1</sup> Tout Etat non membre qui a adhéré à la Convention pourra adhérer au présent Protocole après son entrée en vigueur.
+<sup>1</sup> Tout État non membre qui a adhéré à la Convention pourra adhérer au présent Protocole après son entrée en vigueur.
 
 <sup>2</sup> L’adhésion s’effectuera par le dépôt d’un instrument d’adhésion près le Secrétaire Général du Conseil de l’Europe.
 
-<sup>3</sup> Pour tout Etat adhérent, le Protocole entrera en vigueur le premier jour du mois qui suit l’expiration d’une période de trois mois après la date du dépôt de l’instrument d’adhésion.
+<sup>3</sup> Pour tout État adhérent, le Protocole entrera en vigueur le premier jour du mois qui suit l’expiration d’une période de trois mois après la date du dépôt de l’instrument d’adhésion.
 
 ###### Art. 16 Application territoriale
 
-<sup>1</sup> Tout Etat peut, au moment de la signature ou au moment du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, désigner le ou les territoires auxquels s’appliquera le présent Protocole.
+<sup>1</sup> Tout État peut, au moment de la signature ou au moment du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, désigner le ou les territoires auxquels s’appliquera le présent Protocole.
 
-<sup>2</sup> Tout Etat peut, à tout moment ultérieur, par une déclaration adressée au Secrétaire Général du Conseil de l’Europe, étendre l’application du présent Protocole à tout autre territoire désigné dans cette déclaration. Le Protocole entrera en vigueur à l’égard de ce territoire le premier jour du mois qui suit l’expiration d’une période de trois mois après la date de réception de la déclaration par le Secrétaire Général.
+<sup>2</sup> Tout État peut, à tout moment ultérieur, par une déclaration adressée au Secrétaire Général du Conseil de l’Europe, étendre l’application du présent Protocole à tout autre territoire désigné dans cette déclaration. Le Protocole entrera en vigueur à l’égard de ce territoire le premier jour du mois qui suit l’expiration d’une période de trois mois après la date de réception de la déclaration par le Secrétaire Général.
 
 <sup>3</sup> Toute déclaration faite en vertu des deux paragraphes précédents pourra être retirée, en ce qui concerne tout territoire désigné dans cette déclaration, par notification adressée au Secrétaire Général du Conseil de l’Europe. Le retrait prendra effet le premier jour du mois qui suit l’expiration d’une période de six mois après la date de réception de la notification par le Secrétaire Général.
 
 ###### Art. 17 Déclarations et réserves
 
-<sup>1</sup> Toute réserve faite par un Etat à l’égard d’une disposition de la Convention ou de ses deux Protocoles additionnels s’applique également au présent Protocole, à moins que cet Etat n’exprime l’intention contraire au moment de la signature ou au moment du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion. Il en est de même pour toute déclaration faite à l’égard ou en vertu d’une disposition de la Convention ou de ses deux Protocoles additionnels.
+<sup>1</sup> Toute réserve faite par un État à l’égard d’une disposition de la Convention ou de ses deux Protocoles additionnels s’applique également au présent Protocole, à moins que cet État n’exprime l’intention contraire au moment de la signature ou au moment du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion. Il en est de même pour toute déclaration faite à l’égard ou en vertu d’une disposition de la Convention ou de ses deux Protocoles additionnels.
 
-<sup>2</sup> Tout Etat peut, au moment de la signature ou au moment du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, déclarer qu’il se réserve le droit de ne pas accepter, en tout ou en partie, l’art. 2, par. 1, du présent Protocole. Aucune autre réserve n’est admise.
+<sup>2</sup> Tout État peut, au moment de la signature ou au moment du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, déclarer qu’il se réserve le droit de ne pas accepter, en tout ou en partie, l’art. 2, par. 1, du présent Protocole. Aucune autre réserve n’est admise.
 
-<sup>3</sup> Tout Etat peut, au moment de la signature ou lors du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, ou à tout moment ultérieur, faire les déclarations prévues à l’art. 4, par. 5, et à l’art. 5 du présent Protocole.
+<sup>3</sup> Tout État peut, au moment de la signature ou lors du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, ou à tout moment ultérieur, faire les déclarations prévues à l’art. 4, par. 5, et à l’art. 5 du présent Protocole.
 
-<sup>4</sup> Tout Etat peut retirer, en tout ou partie, une réserve ou une déclaration qu’il a faite conformément au présent Protocole, au moyen d’une déclaration adressée au Secrétaire Général du Conseil de l’Europe, qui prendra effet à la date de sa réception.
+<sup>4</sup> Tout État peut retirer, en tout ou partie, une réserve ou une déclaration qu’il a faite conformément au présent Protocole, au moyen d’une déclaration adressée au Secrétaire Général du Conseil de l’Europe, qui prendra effet à la date de sa réception.
 
 <sup>5</sup> Toute Partie qui a formulé une réserve à l’art. 2, par. 1, du présent Protocole, en application des dispositions du par. 2 du présent article ne peut prétendre à l’application de ce paragraphe par une autre Partie. Elle peut cependant, si la réserve est partielle ou conditionnelle, prétendre à l’application de ce paragraphe dans la mesure où elle l’a acceptée.
 
@@ -170,7 +170,7 @@ Le Comité européen pour les problèmes criminels du Conseil de l’Europe sera
 
 ###### Art. 19 Notifications
 
-Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du Conseil de l’Europe et à tout Etat ayant adhéré au présent Protocole:
+Le Secrétaire Général du Conseil de l’Europe notifiera aux États membres du Conseil de l’Europe et à tout État ayant adhéré au présent Protocole:
 
 - a) toute signature;
 - b) le dépôt de tout instrument de ratification, d’acceptation, d’approbation ou d’adhésion;
@@ -182,36 +182,39 @@ Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du
 
 *En foi de quoi,*les soussignés, dûment autorisés à cet effet, ont signé le présent Protocole.
 
-Fait à Strasbourg, le 10 novembre 2010, en français et en anglais, les deux textes faisant également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera copie certifiée conforme à chacun des Etats membres du Conseil de l’Europe ainsi qu’à chaque Etat non membre ayant adhéré à la Convention.
+Fait à Strasbourg, le 10 novembre 2010, en français et en anglais, les deux textes faisant également foi, en un seul exemplaire qui sera déposé dans les archives du Conseil de l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera copie certifiée conforme à chacun des États membres du Conseil de l’Europe ainsi qu’à chaque État non membre ayant adhéré à la Convention.
 
 (Suivent les signatures)
 
-Champ d’application le 17 mai 2019
+Champ d’application le 29 juin 2023
 
-| Etats parties | Ratification |  | Entrée en vigueur |  |
+| États parties | Ratification |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 9 septembre | 2011 | 1<sup>er</sup> mai | 2012 |
-| Allemagne<sup>*</sup> | 25 mai | 2016 | 1<sup>er</sup> septembre | 2016 |
-| Autriche<sup>*</sup> | 10 avril | 2015 | 1<sup>er</sup> août | 2015 |
-| Azerbaïdjan<sup>*</sup> | 8 janvier | 2014 | 1<sup>er</sup> mai | 2014 |
+| Allemagne* | 25 mai | 2016 | 1<sup>er</sup> septembre | 2016 |
+| Autriche* | 10 avril | 2015 | 1<sup>er</sup> août | 2015 |
+| Azerbaïdjan* | 8 janvier | 2014 | 1<sup>er</sup> mai | 2014 |
 | Bosnie et Herzégovine | 1<sup>er</sup> décembre | 2014 | 1<sup>er</sup> avril | 2015 |
-| Chypre<sup>*</sup> | 7 février | 2014 | 1<sup>er</sup> juin | 2014 |
-| Espagne<sup>*</sup> | 18 décembre | 2014 | 1<sup>er</sup> avril | 2015 |
-| Lettonie<sup>*</sup> | 26 janvier | 2012 | 1<sup>er</sup> mai | 2012 |
-| Lituanie<sup>*</sup> | 2 janvier | 2017 | 1<sup>er</sup> mai | 2017 |
-| Macédoine du Nord<sup>*</sup> | 21 novembre | 2013 | 1<sup>er</sup> mars | 2014 |
-| Moldova<sup>*</sup> | 29 janvier | 2018 | 1<sup>er</sup> mai | 2018 |
-| Pays-Bas<sup>*</sup> | 6 juillet | 2012 | 1<sup>er</sup> novembre | 2012 |
+| Chypre* | 7 février | 2014 | 1<sup>er</sup> juin | 2014 |
+| Espagne* | 18 décembre | 2014 | 1<sup>er</sup> avril | 2015 |
+| France* | 10 juin | 2021 | 1<sup>er</sup> octobre | 2021 |
+| Italie* | 30 août | 2019 | 1<sup>er</sup> décembre | 2019 |
+| Lettonie* | 26 janvier | 2012 | 1<sup>er</sup> mai | 2012 |
+| Lituanie* | 2 janvier | 2017 | 1<sup>er</sup> mai | 2017 |
+| Macédoine du Nord* | 21 novembre | 2013 | 1<sup>er</sup> mars | 2014 |
+| Moldova* | 29 janvier | 2018 | 1<sup>er</sup> mai | 2018 |
+| Pays-Bas* | 6 juillet | 2012 | 1<sup>er</sup> novembre | 2012 |
 | Portugal | 8 avril | 2019 | 1<sup>er</sup> août | 2019 |
-| Roumanie<sup>*</sup> | 18 septembre | 2017 | 1<sup>er</sup> janvier | 2018 |
-| Royaume-Uni | 23 septembre | 2014 | 1<sup>er</sup> janvier | 2015 |
-| République tchèque<sup>*</sup> | 17 janvier | 2013 | 1<sup>er</sup> mai | 2013 |
+| Roumanie* | 18 septembre | 2017 | 1<sup>er</sup> janvier | 2018 |
+| Royaume-Uni* | 23 septembre | 2014 | 1<sup>er</sup> janvier | 2015 |
+| Gibraltar | 29 juillet | 2019 | 27 octobre | 2019 |
+| République tchèque* | 17 janvier | 2013 | 1<sup>er</sup> mai | 2013 |
 | Serbie | 1<sup>er</sup> juin | 2011 | 1<sup>er</sup> mai | 2012 |
-| Slovénie<sup>*</sup> | 11 avril | 2014 | 1<sup>er</sup> août | 2014 |
-| Suisse<sup>*</sup> | 15 juillet | 2016 | 1<sup>er</sup> novembre | 2016 |
-| Turquie<sup>*</sup> | 11 juillet | 2016 | 1<sup>er</sup> novembre | 2016 |
-| Ukraine<sup>*</sup> | 13 novembre | 2018 | 1<sup>er</sup> mars | 2019 |
-| <sup>*</sup> Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: www.coe.int > Explorer > Bureau des Traités > Liste complète ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| Slovénie* | 11 avril | 2014 | 1<sup>er</sup> août | 2014 |
+| Suisse* | 15 juillet | 2016 | 1<sup>er</sup> novembre | 2016 |
+| Turquie* | 11 juillet | 2016 | 1<sup>er</sup> novembre | 2016 |
+| Ukraine* | 13 novembre | 2018 | 1<sup>er</sup> mars | 2019 |
+| <sup>*</sup> Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: www.coe.int > Explorer > Bureau des Traités > Liste complète, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 Déclarations
 
