@@ -4,8 +4,8 @@ sr: "0.353.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/606"
 title: "Terzo Protocollo del 10 novembre 2010 addizionale alla Convenzione europea di estradizione"
 lang: "it"
-version: "2019-05-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/606/20190517/it/xml/fedlex-data-admin-ch-eli-cc-2016-606-20190517-it-xml-2.xml"
+version: "2023-06-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/606/20230629/it/xml/fedlex-data-admin-ch-eli-cc-2016-606-20230629-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ RU **2016** 3583; FF **2015**3113
 
 Terzo Protocollo addizionale<br>alla Convenzione europea di estradizione
 
-Concluso a Strasburgo il 10 novembre 2010
+Concluso a Strasburgo il 10 novembre 2010<br>Approvato dall’Assemblea federale il 18 marzo 2016[^1]<br>Strumento di ratifica depositato dalla Svizzera il 15 luglio 2016<br>Entrato in vigore per la Svizzera il 1° novembre 2016
 
-Approvato dall’Assemblea federale il 18 marzo 2016[^1]
-
-Strumento di ratifica depositato dalla Svizzera il 15 luglio 2016
-
-Entrato in vigore per la Svizzera il 1° novembre 2016
-
-(Stato 17 maggio 2019)
+(Stato 29 giugno 2023)
 
 Gli Stati membri del Consiglio d’Europa, firmatari del presente Protocollo,
 
@@ -186,7 +180,7 @@ Fatto a Strasburgo, il 10 novembre 2010, in francese e in inglese, i due testi f
 
 (Seguono le firme)
 
-Campo d’applicazione il 17 maggio 2019
+Campo d’applicazione il 29 giugno 2023
 
 | Stati partecipanti | Ratifica |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -196,14 +190,17 @@ Campo d’applicazione il 17 maggio 2019
 | Bosnia e Erzegovina | 1° dicembre | 2014 | 1° aprile | 2015 |
 | Ceca, Repubblica<sup>*</sup> | 17 gennaio | 2013 | 1° maggio | 2013 |
 | Cipro<sup>*</sup> | 7 febbraio | 2014 | 1° giugno | 2014 |
+| Francia* | 10 giugno | 2021 | 1° ottobre | 2021 |
 | Germania<sup>*</sup> | 25 maggio | 2016 | 1° settembre | 2016 |
+| Italia* | 30 agosto | 2019 | 1° dicembre | 2019 |
 | Lettonia<sup>*</sup> | 26 gennaio | 2012 | 1° maggio | 2012 |
 | Lituania<sup>*</sup> | 2 gennaio | 2017 | 1° maggio | 2017 |
 | Macedonia del Nord<sup>*</sup> | 21 novembre | 2013 | 1° marzo | 2014 |
 | Moldova<sup>*</sup> | 29 gennaio | 2018 | 1° maggio | 2018 |
 | Paesi Bassi<sup>*</sup> | 6 luglio | 2012 | 1° novembre | 2012 |
 | Portogallo | 8 aprile | 2019 | 1° agosto | 2019 |
-| Regno Unito | 23 settembre | 2014 | 1° gennaio | 2015 |
+| Regno Unito* | 23 settembre | 2014 | 1° gennaio | 2015 |
+| Gibilterra | 29 luglio | 2019 | 27 ottobre | 2019 |
 | Romania<sup>*</sup> | 18 settembre | 2017 | 1° gennaio | 2018 |
 | Serbia | 1° giugno | 2011 | 1° maggio | 2012 |
 | Slovenia<sup>*</sup> | 11 aprile | 2014 | 1° agosto | 2014 |
@@ -211,7 +208,7 @@ Campo d’applicazione il 17 maggio 2019
 | Svizzera<sup>*</sup> | 15 luglio | 2016 | 1° novembre | 2016 |
 | Turchia<sup>*</sup> | 11 luglio | 2016 | 1° novembre | 2016 |
 | Ucraina<sup>*</sup> | 13 novembre | 2018 | 1° marzo | 2019 |
-| <sup>*</sup> Riserve e dichiarazioni.Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa: www.coe.int > Esplora > Ufficio Trattati > Lista completa oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int Enregistrement et Publication > Recueil des Traités des Nations Unies oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.[tab] |  |  |  |  |
 
 Dichiarazioni
 

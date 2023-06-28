@@ -4,8 +4,8 @@ sr: "0.353.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/606"
 title: "Drittes Zusatzprotokoll vom 10. November 2010 zum Europäischen Auslieferungsübereinkommen"
 lang: "de"
-version: "2019-05-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/606/20190517/de/xml/fedlex-data-admin-ch-eli-cc-2016-606-20190517-de-xml-2.xml"
+version: "2023-06-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/606/20230629/de/xml/fedlex-data-admin-ch-eli-cc-2016-606-20230629-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 15. Juli 2016
 
 In Kraft getreten für die Schweiz am 1. November 2016
 
-(Stand am 17. Mai 2019)
+(Stand am 29. Juni 2023)
 
 Die Mitgliedstaaten des Europarats, die dieses Protokoll unterzeichnen,
 
@@ -186,7 +186,7 @@ Geschehen zu Strassburg am 10. November 2010 in englischer und französischer Sp
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 17. Mai 2019
+Geltungsbereich am 29. Juni 2023
 
 | Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -194,6 +194,8 @@ Geltungsbereich am 17. Mai 2019
 | Aserbaidschan* | 8. Januar | 2014 | 1. Mai | 2014 |
 | Bosnien und Herzegowina | 1. Dezember | 2014 | 1. April | 2015 |
 | Deutschland* | 25. Mai | 2016 | 1. September | 2016 |
+| Frankreich* | 10. Juni | 2021 | 1. Oktober | 2021 |
+| Italien* | 30. August | 2019 | 1. Dezember | 2019 |
 | Lettland* | 26. Januar | 2012 | 1. Mai | 2012 |
 | Litauen* | 2. Januar | 2017 | 1. Mai | 2017 |
 | Moldau* | 29. Januar | 2018 | 1. Mai | 2018 |
@@ -209,9 +211,10 @@ Geltungsbereich am 17. Mai 2019
 | Tschechische Republik* | 17. Januar | 2013 | 1. Mai | 2013 |
 | Türkei* | 11. Juli | 2016 | 1. November | 2016 |
 | Ukraine* | 13. November | 2018 | 1. März | 2019 |
-| Vereinigtes Königreich | 23. September | 2014 | 1. Januar | 2015 |
+| Vereinigtes Königreich* | 23. September | 2014 | 1. Januar | 2015 |
+| Gibraltar | 29. Juli | 2019 | 27. Oktober | 2019 |
 | Zypern* | 7. Februar | 2014 | 1. Juni | 2014 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahem jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite des Europarates: www.coe.int/de > Mehr > Vertragsbüro > Gesamtverzeichnis eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite des Europarates: www.coe.int > Deutsch > Mehr > Vertragsbüro > Gesamtverzeichnis eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 Erklärungen
 
