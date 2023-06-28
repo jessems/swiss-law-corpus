@@ -4,8 +4,8 @@ sr: "0.440.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/50"
 title: "Rahmenübereinkommen vom 27. Oktober 2005 des Europarats über den Wert des Kulturerbes für die Gesellschaft"
 lang: "de"
-version: "2020-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/50/20200301/de/xml/fedlex-data-admin-ch-eli-cc-2020-50-20200301-de-xml-2.xml"
+version: "2023-06-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/50/20230629/de/xml/fedlex-data-admin-ch-eli-cc-2020-50-20230629-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ AS **2020** 271; BBl **2019** 67
 
 *Übersetzung*
 
-Rahmenübereinkommen<br>des Europarats über den Wert des Kulturerbes<br>für die Gesellschaft
+Rahmenübereinkommen <br>des Europarats über den Wert des Kulturerbes <br>für die Gesellschaft
 
 Abgeschlossen in Faro am 27. Oktober 2005
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 7. November 2019
 
 In Kraft getreten für die Schweiz am 1. März 2020
 
-(Stand am 1. März 2020)
+(Stand am 29. Juni 2023)
 
 *Präambel*
 
@@ -267,14 +267,17 @@ Geschehen zu Faro am 27. Oktober 2005 in englischer und französischer Sprache, 
 
 *(Es folgen die Unterschriften)*
 
-Geltungsbereich am 17. Januar 2020
+Geltungsbereich am 29. Juni 2023
 
 | Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Armenien | 22. August | 2012 | 1. Dezember | 2012 |
+| Belgien | 13. Mai | 2022 | 1. September | 2022 |
 | Bosnien und Herzegowina | 30. April | 2009 | 1. Juni | 2011 |
+| Estland | 15. April | 2021 | 1. August | 2021 |
 | Finnland | 31. Mai | 2018 | 1. September | 2018 |
 | Georgien | 4. Februar | 2011 | 1. Juni | 2011 |
+| Italien | 15. Dezember | 2020 | 1. April | 2021 |
 | Kroatien | 6. Juni | 2007 | 1. Juni | 2011 |
 | Lettland | 26. April | 2006 | 1. Juni | 2011 |
 | Luxemburg | 18. Mai | 2011 | 1. September | 2011 |
@@ -283,11 +286,13 @@ Geltungsbereich am 17. Januar 2020
 | Nordmazedonien | 8. Juli | 2011 | 1. November | 2011 |
 | Norwegen | 27. Oktober | 2008 | 1. Juni | 2011 |
 | Österreich | 23. Januar | 2015 | 1. Mai | 2015 |
+| Polen | 29. November | 2022 | 1. März | 2023 |
 | Portugal | 28. August | 2009 | 1. Juni | 2011 |
 | Schweiz | 7. November | 2019 | 1. März | 2020 |
 | Serbien | 29. Juli | 2010 | 1. Juni | 2011 |
 | Slowakei | 16. August | 2013 | 1. Dezember | 2013 |
 | Slowenien | 17. September | 2008 | 1. Juni | 2011 |
+| Polen | 29. November | 2022 | 1. März | 2023 |
 | Ukraine | 9. Januar | 2014 | 1. Mai | 2014 |
 | Ungarn | 27. November | 2012 | 1. März | 2013 |
 | <sup>*</sup> Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme der jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite des Europarates: www.coe.int > Deutsch > Mehr > Vertragsbüro > Gesamtverzeichnis eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
