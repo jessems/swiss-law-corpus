@@ -4,8 +4,8 @@ sr: "0.784.405"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/1877_1877_1877"
 title: "Convention européenne du 5 mai 1989 sur la télévision transfrontière (avec annexe)"
 lang: "fr"
-version: "2013-07-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1877_1877_1877/20130710/fr/xml/fedlex-data-admin-ch-eli-cc-1989-1877_1877_1877-20130710-fr-xml-6.xml"
+version: "2023-06-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1877_1877_1877/20230630/fr/xml/fedlex-data-admin-ch-eli-cc-1989-1877_1877_1877-20230630-fr-xml-14.xml"
 format: "akn"
 ---
 
@@ -29,7 +29,7 @@ Instrument de ratification déposé par la Suisse le 9 octobre 1991
 
 Entrée en vigueur pour la Suisse le 1<sup>er</sup> mai 1993
 
-(État le 10 juillet 2013)
+(État le 30 juin 2023)
 
 *Préambule*
 
@@ -528,7 +528,7 @@ Annexe
 
 10. Chaque partie au différend supporte les frais de l’arbitre qu’elle a nommé; ces parties supportent, à parts égales, les frais de l’autre arbitre, ainsi que les autres dépenses entraînées par l’arbitrage.
 
-Champ d’application le 10 juillet 2013
+Champ d’application le 30 juin 2023
 
 | États parties | Ratification |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -544,11 +544,12 @@ Champ d’application le 10 juillet 2013
 | Finlande* | 18 août | 1994 | 1<sup>er</sup> décembre | 1994 |
 | France* | 21 octobre | 1994 | 1<sup>er</sup> février | 1995 |
 | Hongrie* | 2 septembre | 1996 | 1<sup>er</sup> janvier | 1997 |
+| Islande | 20 janvier | 2023 | 1er mai | 2023 |
 | Italie | 12 février | 1992 | 1<sup>er</sup> mai | 1993 |
 | Lettonie* | 26 juin | 1998 | 1<sup>er</sup> octobre | 1998 |
 | Liechtenstein* | 12 juillet | 1999 | 1<sup>er</sup> novembre | 1999 |
 | Lituanie | 27 septembre | 2000 | 1<sup>er</sup> janvier | 2001 |
-| Macédoine* | 18 novembre | 2003 | 1<sup>er</sup> mars | 2004 |
+| Macédoine du Nord* | 18 novembre | 2003 | 1<sup>er</sup> mars | 2004 |
 | Malte | 21 janvier | 1993 | 1<sup>er</sup> mai | 1993 |
 | Moldova* | 26 mars | 2003 | 1<sup>er</sup> juillet | 2003 |
 | Monténégro | 26 février | 2008 | 1<sup>er</sup> juin | 2008 |
@@ -556,8 +557,9 @@ Champ d’application le 10 juillet 2013
 | Pologne | 7 septembre | 1990 | 1<sup>er</sup> mai | 1993 |
 | Portugal | 30 mai | 2002 | 1<sup>er</sup> septembre | 2002 |
 | République tchèque | 17 novembre | 2002 | 1<sup>er</sup> mars | 2004 |
-| Roumanie<sup>*</sup> | 13 juillet | 2004 | 1<sup>er</sup> novembre | 2004 |
-| Royaume-Uni* | 9 octobre | 1991 | 1<sup>er</sup> mai | 1993 |
+| Roumanie* | 13 juillet | 2004 | 1<sup>er</sup> novembre | 2004 |
+| Royaume-Uni | 9 octobre | 1991 | 1<sup>er</sup> mai | 1993 |
+| Gibraltar | 1<sup>er</sup> décembre | 2019 | 1<sup>er</sup> décembre | 2019 |
 | Guernesey | 2 septembre | 1994 | 1<sup>er</sup> janvier | 1995 |
 | Jersey | 2 septembre | 1994 | 1<sup>er</sup> janvier | 1995 |
 | Saint-Marin | 31 janvier | 1990 | 1<sup>er</sup> mai | 1993 |
@@ -568,7 +570,7 @@ Champ d’application le 10 juillet 2013
 | Suisse* | 9 octobre | 1991 | 1<sup>er</sup> mai | 1993 |
 | Turquie | 21 janvier | 1994 | 1<sup>er</sup> mai | 1994 |
 | Ukraine* | 26 mars | 2009 | 1<sup>er</sup> juillet | 2009 |
-| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ , ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 Réserves et déclarations
 
