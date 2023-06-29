@@ -4,8 +4,8 @@ sr: "0.784.405"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/1877_1877_1877"
 title: "Europäisches Übereinkommen vom 5. Mai 1989 über das grenzüberschreitende Fernsehen (mit Anhang)"
 lang: "de"
-version: "2013-07-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1877_1877_1877/20130710/de/xml/fedlex-data-admin-ch-eli-cc-1989-1877_1877_1877-20130710-de-xml-6.xml"
+version: "2023-06-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1877_1877_1877/20230630/de/xml/fedlex-data-admin-ch-eli-cc-1989-1877_1877_1877-20230630-de-xml-14.xml"
 format: "akn"
 ---
 
@@ -29,7 +29,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 9. Oktober 1991
 
 Inkrafttreten für die Schweiz 1. Mai 1993
 
-(Stand am 10. Juli 2013)
+(Stand am 30. Juni 2023)
 
 *Präambel*
 
@@ -516,7 +516,7 @@ Anhang
 
 10. Jede Streitpartei trägt die Kosten des von ihr ernannten Schiedsrichters; die Kosten des anderen Schiedsrichters sowie alle sonstigen durch das Schiedsverfahren verursachten Kosten werden von den Parteien zu gleichen Teilen getragen.
 
-Geltungsbereich am 10. Juli 2013
+Geltungsbereich am 30. Juni 2023
 
 | Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -528,15 +528,16 @@ Geltungsbereich am 10. Juli 2013
 | Finnland* | 18. August | 1994 | 1. Dezember | 1994 |
 | Frankreich* | 21. Oktober | 1994 | 1. Februar | 1995 |
 | Heiliger Stuhl | 7. Januar | 1993 | 1. Mai | 1993 |
+| Island | 20. Januar | 2023 | 1. Mai | 2023 |
 | Italien | 12. Februar | 1992 | 1. Mai | 1993 |
 | Kroatien | 12. Dezember | 2001 | 1. April | 2002 |
 | Lettland* | 26. Juni | 1998 | 1. Oktober | 1998 |
 | Liechtenstein* | 12. Juli | 1999 | 1. November | 1999 |
 | Litauen | 27. September | 2000 | 1. Januar | 2001 |
 | Malta | 21. Januar | 1993 | 1. Mai | 1993 |
-| Mazedonien* | 18. November | 2003 | 1. März | 2004 |
 | Moldau* | 26. März | 2003 | 1. Juli | 2003 |
 | Montenegro | 26. Februar | 2008 | 1. Juni | 2008 |
+| Nordmazedonien* | 18. November | 2003 | 1. März | 2004 |
 | Norwegen* | 30. Juli | 1993 | 1. November | 1993 |
 | Österreich | 7. August | 1998 | 1. Dezember | 1998 |
 | Polen | 7. September | 1990 | 1. Mai | 1993 |
@@ -553,10 +554,11 @@ Geltungsbereich am 10. Juli 2013
 | Ukraine* | 26. März | 2009 | 1. Juli | 2009 |
 | Ungarn* | 2. September | 1996 | 1. Januar | 1997 |
 | Vereinigtes Königreich | 9. Oktober | 1991 | 1. Mai | 1993 |
+| Gibraltar | 1. Dezember | 2019 | 1. Dezember | 2019 |
 | Guernsey | 2. September | 1994 | 1. Januar | 1995 |
 | Jersey | 2. September | 1994 | 1. Januar | 1995 |
 | Zypern | 10. Oktober | 1991 | 1. Mai | 1993 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme <br>jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 Vorbehalte und Erklärungen
 
