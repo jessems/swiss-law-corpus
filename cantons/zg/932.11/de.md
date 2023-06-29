@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "932.11"
 title: "Verordnung über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
 lang: "de"
-version: "2020-04-04"
-source: "https://bgs.zg.ch/api/de/texts_of_law/932.11/versions/2083/show_as_json"
+version: "2023-06-30"
+source: "https://bgs.zg.ch/api/de/texts_of_law/932.11/versions/2450/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20409"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>über die Jagd und den Schutz wildlebender Säugetiere und Vögel
 
 (Jagdverordnung)
 
-Vom 15. Januar 2019 (Stand 4. April 2020)
+Vom 15. Januar 2019 (Stand 30. Juni 2023)
 
 Der Regierungsrat des Kantons Zug,
 
-in Vollziehung des Gesetzes über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz) vom 25. Oktober 1990[^1] sowie gestützt auf Art. 25 Abs. 1 des Bundesgesetzes über die Jagd und den Schutz wildlebender Säugetiere und Vögel (JSG) vom 20. Juni 1986[^2] und gestützt auf § 47 Abs. 1 Bst. d der Kantonsverfassung[^3],
+in Vollziehung des Gesetzes über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz) vom 25. Oktober 1990[^1] sowie gestützt auf Art. 25 Abs. 1 des Bundesgesetzes über die Jagd und den Schutz wildlebender Säugetiere und Vögel (JSG) vom 20. Juni 1986[^2] und gestützt auf § 47 Abs. 1 Bst. d der Verfassung des Kantons Zug (Kantonsverfassung, KV) vom 31. Januar 1894[^3], \*
 
 beschliesst:
 
@@ -89,10 +89,10 @@ beschliesst:
 
 - a) Hirsch-/Hochwildjagd: Fr. 160.– zuzüglich Fr. 3.– je kg Gewicht (gewogen mit Haupt, Geweih, aufgebrochen);
 - b) Niederwildjagd: Fr. 200.– zuzüglich Fr. 150.– je Berechtigung zum Abschuss eines Rehwilds;
-- c) Gastkarten mit Waffe: Fr. 40.– / Folgekarte Fr. 30.– / Folgekarte im online-Bezug kostenlos;
-- d) Gastkarten ohne Waffe: Fr. 20.– / im online-Bezug kostenlos;
-- e) Saisonkarte ohne Waffe: Fr. 40.– / im online-Bezug kostenlos;
-- f) Saisonkarte mit Waffe für Teilnehmerinnen und Teilnehmer des Jagdlehrgangs: Fr. 100.–;
+- c) \* Gastkarten mit Waffe: Fr. 40.– / Folgekarte Fr. 30.–;
+- d) \* Gastkarten ohne Waffe: Fr. 20.–;
+- e) \* Saisonkarte ohne Waffe: Fr. 40.–;
+- f) \* Saisonkarte mit Waffe für Teilnehmerinnen und Teilnehmer des Jagdlehrgangs: Fr. 100.–.
 
 ###### § 9 Rückerstattung
 
@@ -413,12 +413,22 @@ GS 2020/011
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 15.01.2019 | 04.04.2020 | Erlass | Erstfassung | GS 2020/011 |
+| 20.06.2023 | 30.06.2023 | Ingress | geändert | GS 2023/032 |
+| 20.06.2023 | 30.06.2023 | § 8 Abs. 1, c) | geändert | GS 2023/032 |
+| 20.06.2023 | 30.06.2023 | § 8 Abs. 1, d) | geändert | GS 2023/032 |
+| 20.06.2023 | 30.06.2023 | § 8 Abs. 1, e) | geändert | GS 2023/032 |
+| 20.06.2023 | 30.06.2023 | § 8 Abs. 1, f) | geändert | GS 2023/032 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 15.01.2019 | 04.04.2020 | Erstfassung | GS 2020/011 |
+| Ingress | 20.06.2023 | 30.06.2023 | geändert | GS 2023/032 |
+| § 8 Abs. 1, c) | 20.06.2023 | 30.06.2023 | geändert | GS 2023/032 |
+| § 8 Abs. 1, d) | 20.06.2023 | 30.06.2023 | geändert | GS 2023/032 |
+| § 8 Abs. 1, e) | 20.06.2023 | 30.06.2023 | geändert | GS 2023/032 |
+| § 8 Abs. 1, f) | 20.06.2023 | 30.06.2023 | geändert | GS 2023/032 |
 
 [^1]: BGS 932.1
 [^2]: SR 922.0
