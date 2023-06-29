@@ -4,8 +4,8 @@ sr: "0.451.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/329"
 title: "Convention du Conseil de l’Europe du 20 octobre 2000 sur le paysage"
 lang: "fr"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/329/20210701/fr/xml/fedlex-data-admin-ch-eli-cc-2013-329-20210701-fr-xml-2.xml"
+version: "2023-06-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/329/20230630/fr/xml/fedlex-data-admin-ch-eli-cc-2013-329-20230630-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ RO **2013** 1379; FF **2012** 7641
 
 Texte original
 
-Convention du Conseil de l’Europe sur le paysage**[^1]**
+Convention du Conseil de l’Europe sur le paysage[^1]
 
 Conclue à Florence le 20 octobre 2000
 
@@ -25,37 +25,37 @@ Instrument de ratification déposé par la Suisse le 22 février 2013
 
 Entrée en vigueur pour la Suisse le 1<sup>er</sup> juin 2013
 
-(Etat le 1<sup>er</sup> juillet 2021)
+(État le 30 juin 2023)
 
 *Préambule*
 
 Les États membres du Conseil de l’Europe, signataires de la présente Convention,
 
-considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite entre ses membres, afin de sauvegarder et de promouvoir les idéaux et les principes qui sont leur patrimoine commun, et que ce but est poursuivi en particulier par la conclusion d’accords dans les domaines économique et social;
+considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite entre ses membres, afin de sauvegarder et de promouvoir les idéaux et les principes qui sont leur patrimoine commun, et que ce but est poursuivi en particulier par la conclusion d’accords dans les domaines économique et social,
 
-soucieux de parvenir à un développement durable fondé sur un équilibre harmonieux entre les besoins sociaux, l’économie et l’environnement;
+soucieux de parvenir à un développement durable fondé sur un équilibre harmonieux entre les besoins sociaux, l’économie et l’environnement,
 
-notant que le paysage participe de manière importante à l’intérêt général, sur les plans culturel, écologique, environnemental et social, et qu’il constitue une ressource favorable à l’activité économique, dont une protection, une gestion et un aménagement appropriés peuvent contribuer à la création d’emplois;
+notant que le paysage participe de manière importante à l’intérêt général, sur les plans culturel, écologique, environnemental et social, et qu’il constitue une ressource favorable à l’activité économique, dont une protection, une gestion et un aménagement appropriés peuvent contribuer à la création d’emplois,
 
-conscients que le paysage concourt à l’élaboration des cultures locales et qu’il représente une composante fondamentale du patrimoine culturel et naturel de l’Europe, contribuant à l’épanouissement des êtres humains et à la consolidation de l’identité européenne;
+conscients que le paysage concourt à l’élaboration des cultures locales et qu’il représente une composante fondamentale du patrimoine culturel et naturel de l’Europe, contribuant à l’épanouissement des êtres humains et à la consolidation de l’identité européenne,
 
-reconnaissant que le paysage est partout un élément important de la qualité de vie des populations: dans les milieux urbains et dans les campagnes, dans les territoires dégradés comme dans ceux de grande qualité, dans les espaces remarquables comme dans ceux du quotidien;
+reconnaissant que le paysage est partout un élément important de la qualité de vie des populations: dans les milieux urbains et dans les campagnes, dans les territoires dégradés comme dans ceux de grande qualité, dans les espaces remarquables comme dans ceux du quotidien,
 
-conscients, de manière générale, de l’importance du paysage à l’échelle mondiale en tant que composante essentielle du cadre de vie des êtres humains;[^3]
+conscients, de manière générale, de l’importance du paysage à l’échelle mondiale en tant que composante essentielle du cadre de vie des êtres humains,[^3]
 
-notant que les évolutions des techniques de productions agricole, sylvicole, industrielle et minière et des pratiques en matière d’aménagement du territoire, d’urbanisme, de transport, de réseaux, de tourisme et de loisirs, et, plus généralement, les changements économiques mondiaux continuent, dans beaucoup de cas, à accélérer la transformation des paysages;
+notant que les évolutions des techniques de productions agricole, sylvicole, industrielle et minière et des pratiques en matière d’aménagement du territoire, d’urbanisme, de transport, de réseaux, de tourisme et de loisirs, et, plus généralement, les changements économiques mondiaux continuent, dans beaucoup de cas, à accélérer la transformation des paysages,
 
-désirant répondre au souhait du public de jouir de paysages de qualité et de jouer un rôle actif dans leur transformation;
+désirant répondre au souhait du public de jouir de paysages de qualité et de jouer un rôle actif dans leur transformation,
 
-persuadés que le paysage constitue un élément essentiel du bien-être individuel et social, et que sa protection, sa gestion et son aménagement impliquent des droits et des responsabilités pour chacun;
+persuadés que le paysage constitue un élément essentiel du bien-être individuel et social, et que sa protection, sa gestion et son aménagement impliquent des droits et des responsabilités pour chacun,
 
-ayant à l’esprit les textes juridiques existant au niveau international dans les domaines de la protection et de la gestion du patrimoine naturel et culturel, de l’aménagement du territoire, de l’autonomie locale et de la coopération transfrontalière, notamment la Convention relative à la conservation de la vie sauvage et du milieu naturel de l’Europe (Berne, 19 septembre 1979)[^4], la Convention pour la sauvegarde du patrimoine architectural de l’Europe (Grenade, 3 octobre 1985)[^5], la Convention européenne pour la protection du patrimoine archéologique (révisée) (La Valette, 16 janvier 1992)[^6], la Convention-cadre européenne sur la coopération transfrontalière des collectivités ou autorités territoriales (Madrid, 21 mai 1980)[^7] et ses protocoles additionnels, la Charte européenne de l’autonomie locale (Strasbourg, 15 octobre 1985)[^8], la Convention sur la diversité biologique (Rio, 5 juin 1992)[^9], la Convention concernant la protection du patrimoine mondial, culturel et naturel (Paris, 16 novembre 1972), et la Convention sur l’accès à l’information, la participation du public au processus décisionnel et l’accès à la justice en matière d’environnement (Aarhus, 25 juin 1998)[^10];
+ayant à l’esprit les textes juridiques existant au niveau international dans les domaines de la protection et de la gestion du patrimoine naturel et culturel, de l’aménagement du territoire, de l’autonomie locale et de la coopération transfrontalière, notamment la Convention relative à la conservation de la vie sauvage et du milieu naturel de l’Europe (Berne, 19 septembre 1979)[^4], la Convention pour la sauvegarde du patrimoine architectural de l’Europe (Grenade, 3 octobre 1985)[^5], la Convention européenne pour la protection du patrimoine archéologique (révisée) (La Valette, 16 janvier 1992)[^6], la Convention-cadre européenne sur la coopération transfrontalière des collectivités ou autorités territoriales (Madrid, 21 mai 1980)[^7] et ses protocoles additionnels, la Charte européenne de l’autonomie locale (Strasbourg, 15 octobre 1985)[^8], la Convention sur la diversité biologique (Rio, 5 juin 1992)[^9], la Convention concernant la protection du patrimoine mondial, culturel et naturel (Paris, 16 novembre 1972), et la Convention sur l’accès à l’information, la participation du public au processus décisionnel et l’accès à la justice en matière d’environnement (Aarhus, 25 juin 1998)[^10],
 
-reconnaissant que la qualité et la diversité des paysages européens constituent une ressource commune pour la protection, la gestion et l’aménagement de laquelle il convient de coopérer;
+reconnaissant que la qualité et la diversité des paysages européens constituent une ressource commune pour la protection, la gestion et l’aménagement de laquelle il convient de coopérer,
 
-souhaitant instituer un instrument nouveau consacré exclusivement à la protection, à la gestion et à l’aménagement de tous les paysages européens;
+souhaitant instituer un instrument nouveau consacré exclusivement à la protection, à la gestion et à l’aménagement de tous les paysages européens,
 
-souhaitant que les valeurs et principes énoncés par la Convention puissent également s’appliquer à des États non européens qui le souhaiteraient;[^11]
+souhaitant que les valeurs et principes énoncés par la Convention puissent également s’appliquer à des États non européens qui le souhaiteraient,[^11]
 
 sont convenus de ce qui suit:
 
@@ -228,11 +228,7 @@ Fait à Florence, le 20 octobre 2000, en français et en anglais, les deux texte
 
 (Suivent les signatures)
 
-Champ d’application le 1
-
-er
-
-mars 2013
+Champ d’application le 30 juin 2023
 
 | États parties | Ratification |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -244,14 +240,16 @@ mars 2013
 | Bulgarie | 24 novembre | 2004 | 1<sup>er</sup> mars | 2005 |
 | Chypre | 21 juin | 2006 | 1<sup>er</sup> octobre | 2006 |
 | Croatie | 15 janvier | 2003 | 1<sup>er</sup> mars | 2004 |
-| Danemark<sup>a</sup> | 20 mars | 2003 | 1<sup>er</sup> mars | 2004 |
+| Danemark <sup>a</sup> | 20 mars | 2003 | 1<sup>er</sup> mars | 2004 |
 | Espagne | 26 novembre | 2007 | 1<sup>er</sup> mars | 2008 |
+| Estonie | 8 février | 2018 | 8 juin | 2018 |
 | Finlande | 16 décembre | 2005 | 1<sup>er</sup> avril | 2006 |
 | France | 17 mars | 2004 | 1<sup>er</sup> juillet | 2006 |
 | Grèce | 17 mai | 2010 | 1<sup>er</sup> septembre | 2010 |
 | Géorgie | 15 septembre | 2010 | 1<sup>er</sup> janvier | 2011 |
 | Hongrie | 26 octobre | 2007 | 1<sup>er</sup> février | 2008 |
 | Irlande | 22 mars | 2002 | 1<sup>er</sup> mars | 2004 |
+| Islande | 11 décembre | 2019 | 1<sup>er</sup> avril | 2020 |
 | Italie | 4 mai | 2006 | 1<sup>er</sup> septembre | 2006 |
 | Lettonie | 5 juin | 2007 | 1<sup>er</sup> octobre | 2007 |
 | Lituanie | 13 novembre | 2002 | 1<sup>er</sup> mars | 2004 |
@@ -260,11 +258,11 @@ mars 2013
 | Moldova | 14 mars | 2002 | 1<sup>er</sup> mars | 2004 |
 | Monténégro | 22 janvier | 2009 | 1<sup>er</sup> mai | 2009 |
 | Norvège | 23 octobre | 2001 | 1<sup>er</sup> mars | 2004 |
-| Pays-Bas<sup>b</sup> | 27 juillet | 2005 | 1<sup>er</sup> novembre | 2005 |
+| Pays-Bas <sup>b</sup> | 27 juillet | 2005 | 1<sup>er</sup> novembre | 2005 |
 | Pologne | 27 septembre | 2004 | 1<sup>er</sup> janvier | 2005 |
 | Portugal | 29 mars | 2005 | 1<sup>er</sup> juillet | 2005 |
 | Roumanie | 7 novembre | 2002 | 1<sup>er</sup> mars | 2004 |
-| Royaume-Uni<sup>c</sup> | 21 novembre | 2006 | 1<sup>er</sup> mars | 2007 |
+| Royaume-Uni <sup>c</sup> | 21 novembre | 2006 | 1<sup>er</sup> mars | 2007 |
 | République tchèque | 3 juin | 2004 | 1<sup>er</sup> octobre | 2004 |
 | Saint-Marin | 26 novembre | 2003 | 1<sup>er</sup> mars | 2004 |
 | Serbie | 28 juin | 2011 | 1<sup>er</sup> octobre | 2011 |
@@ -274,9 +272,7 @@ mars 2013
 | Suède | 5 janvier | 2011 | 1<sup>er</sup> mai | 2011 |
 | Turquie | 13 octobre | 2003 | 1<sup>er</sup> mars | 2004 |
 | Ukraine | 10 mars | 2006 | 1<sup>er</sup> juillet | 2006 |
-| <sup>a</sup>La convention ne s’applique pas aux Îles Féroé et au Groënland. |  |  |  |  |
-| <sup>b</sup>Pour le Royaume en Europe |  |  |  |  |
-| <sup>c</sup>Application au territoire métropolitain de Grande-Bretagne et d’Irlande du Nord |  |  |  |  |
+| <sup>a</sup> La Convention ne s’applique pas aux Îles Féroé et au Groënland.<sup>b</sup> Pour le Royaume en Europe<sup>c</sup> Application au territoire métropolitain de Grande-Bretagne et d’Irlande du Nord |  |  |  |  |
 
 [^1]: Nouvelle teneur selon l’art. 1 du Prot. du 15 juin 2016, en vigueur pour la Suisse depuis le 1er juil. 2021 (RO 2021 403). Les Am. du 15 juin 2016 (RS 0.451.31; RO 2021 403) ont été insérés dans le Prot. Ces Am. ne régissent que les rapports entre les États les ayant ratifiés. Voir par conséquent leurs champs d’application dans les textes RS cités entre parenthèse.
 [^2]: RO 2013 1377
