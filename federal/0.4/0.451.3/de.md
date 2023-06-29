@@ -4,8 +4,8 @@ sr: "0.451.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/329"
 title: "Landschaftsübereinkommen des Europarates vom 20. Oktober 2000"
 lang: "de"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/329/20210701/de/xml/fedlex-data-admin-ch-eli-cc-2013-329-20210701-de-xml-2.xml"
+version: "2023-06-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/329/20230630/de/xml/fedlex-data-admin-ch-eli-cc-2013-329-20230630-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ AS **2013** 1379; BBl **2011**8657
 
 Übersetzung
 
-Landschaftsübereinkommen des Europarates**[^1]**
+Landschaftsübereinkommen des Europarates[^1]
 
 Abgeschlossen in Florenz am 20. Oktober 2000 <br>Von der Bundesversammlung genehmigt am 28. September 2012[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 22. Februar 2013 <br>In Kraft getreten für die Schweiz am 1. Juni 2013
 
-(Stand am 1. Juli 2021)
+(Stand am 30. Juni 2023)
 
 *Präambel*
 
@@ -222,7 +222,7 @@ Geschehen zu Florenz am 20. Oktober 2000 in englischer und französischer Sprach
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 1. März 2013
+Geltungsbereich am 30. Juni 2023
 
 | Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -233,11 +233,13 @@ Geltungsbereich am 1. März 2013
 | Bosnien und Herzegowina | 31. Januar | 2012 | 1. Mai | 2012 |
 | Bulgarien | 24. November | 2004 | 1. März | 2005 |
 | Dänemark <sup>a</sup> | 20. März | 2003 | 1. März | 2004 |
+| Estland | 8. Februar | 2018 | 8. Juni | 2018 |
 | Finnland | 16. Dezember | 2005 | 1. April | 2006 |
 | Frankreich | 17. März | 2004 | 1. Juli | 2006 |
 | Georgien | 15. September | 2010 | 1. Januar | 2011 |
 | Griechenland | 17. Mai | 2010 | 1. September | 2010 |
 | Irland | 22. März | 2002 | 1. März | 2004 |
+| Island | 11. Dezember | 2019 | 1. April | 2020 |
 | Italien | 4. Mai | 2006 | 1. September | 2006 |
 | Kroatien | 15. Januar | 2003 | 1. März | 2004 |
 | Lettland | 5. Juni | 2007 | 1. Oktober | 2007 |
