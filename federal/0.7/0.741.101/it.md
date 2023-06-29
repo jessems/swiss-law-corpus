@@ -4,24 +4,26 @@ sr: "0.741.101"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/478_478_478"
 title: "Accordo europeo del 1<sup>o</sup> maggio 1971 completante la Convenzione sulla circolazione stradale aperta alla firma a Vienna l'8 novembre 1968 (con. All.)"
 lang: "it"
-version: "2014-03-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/478_478_478/20140313/it/xml/fedlex-data-admin-ch-eli-cc-1993-478_478_478-20140313-it-xml-2.xml"
+version: "2023-06-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/478_478_478/20230630/it/xml/fedlex-data-admin-ch-eli-cc-1993-478_478_478-20230630-it-xml-10.xml"
 format: "akn"
 ---
 
 0.741.101
 
-Traduzione*[^1]*
+RU **1993** 478; FF **1978** I 1356
+
+Traduzione
 
 Accordo europeo<br>completante la Convenzione sulla circolazione stradale<br>aperta alla firma a Vienna l’8 novembre 1968
 
-Concluso a Ginevra il 1° maggio 1971<br>Approvato dall’Assemblea federale il 15 dicembre 1978[^2]<br>Istrumento di ratificazione depositato dalla Svizzera l’11 dicembre 1991<br>Entrato in vigore per la Svizzera l’11 dicembre 1992
+Concluso a Ginevra il 1° maggio 1971<br>Approvato dall’Assemblea federale il 15 dicembre 1978[^1]<br>Istrumento di ratificazione depositato dalla Svizzera l’11 dicembre 1991<br>Entrato in vigore per la Svizzera l’11 dicembre 1992
 
-(Stato 13 marzo 2014)
+(Stato 30 giugno 2023)
 
 Le Parti contraenti,
 
-Parti alla Convenzione sulla circolazione stradale aperta alla firma a Vienna <br>l’8 novembre 1968[^3],
+Parti alla Convenzione sulla circolazione stradale aperta alla firma a Vienna <br>l’8 novembre 1968[^2],
 
 *nell’intento* di stabilire una maggiore uniformità delle norme relative alla circolazione stradale in Europa,
 
@@ -74,7 +76,8 @@ Dopo un periodo di dodici mesi, a decorrere dall’entrata in vigore del present
 - b) se esse lo respingono, oppure
 - c) se esse desiderano che una conferenza sia convocata per esaminarlo. Il Segretario generale trasmetterà altresì il testo dell’emendamento proposto agli altri Stati di cui all’articolo 2 del presente Accordo.
 - 2. a) Ogni proposta di emendamento che sia stata comunicata in conformità con le disposizioni del paragrafo 1 del presente Articolo sarà ritenuta accettata se, entro il termine di dodici mesi surriferito, meno di un terzo delle Parti contraenti informano il Segretario generale sia che respingono l’emendamento, sia che desiderano che una conferenza sia convocata per esaminarlo. Il Segretario generale notificherà a tutte le Parti contraenti ogni accettazione od ogni rifiuto dell’emendamento proposto, nonché ogni domanda di convocazione di una conferenza. Se il numero totale dei rifiuti e delle domande ricevuti durante il termine specificato di dodici mesi è inferiore al terzo del numero totale delle Parti contraenti il Segretario generale notificherà a tutte le Parti contraenti che l’emendamento entrerà in vigore sei mesi dopo la scadenza del termine di dodici mesi specificato al paragrafo 1 del presente articolo per tutte le Parti contraenti, ad eccezione di quelle che, durante il termine specificato, hanno respinto l’emendamento o domandato la convocazione di una conferenza per esaminarlo;
-- b) Ogni Parte contraente la quale, durante il termine surriferito di dodici mesi, abbia respinto una proposta di emendamento o domandato la convocazione di una conferenza per esaminarlo, potrà, in ogni tempo dopo la scadenza di detto termine, notificare al Segretario generale che accetta l’emendamento ed il segretario generale comunicherà tale notifica a tutte le altre Parti <br> contraenti. L’emendamento entrerà in vigore per la Parte contraente che avrà notificato la sua accettazione, sei mesi dopo la data alla quale il Segretario generale avrà ricevuto la notifica.
+
+- b) Ogni Parte contraente la quale, durante il termine surriferito di dodici mesi, abbia respinto una proposta di emendamento o domandato la convocazione di una conferenza per esaminarlo, potrà, in ogni tempo dopo la scadenza di detto termine, notificare al Segretario generale che accetta l’emendamento ed il segretario generale comunicherà tale notifica a tutte le altre Parti contraenti. L’emendamento entrerà in vigore per la Parte contraente che avrà notificato la sua accettazione, sei mesi dopo la data alla quale il Segretario generale avrà ricevuto la notifica.
 
 <sup>3.</sup> Se un emendamento proposto non è stato accettato in conformità con il paragrafo 2 del presente articolo e se, entro il termine di dodici mesi specificato al paragrafo 1 del presente articolo, meno della metà del numero totale delle Parti contraenti informano il Segretario generale che esse respingono l’emendamento proposto e se un terzo almeno del numero totale delle Parti contraenti, ma non meno di cinque, lo informano che esse lo accettano o che desiderano che una conferenza sia convocata per esaminarlo, il Segretario generale convocherà una conferenza al fine di esaminare l’emendamento proposto od ogni altra proposta che gli venisse presentata in virtù del paragrafo 4 dei presente articolo.
 
@@ -105,7 +108,7 @@ Il presente Accordo cesserà di essere in vigore se il numero delle Parti contra
 
 ###### Art. 10
 
-Nessuna disposizione del presente Accordo sarà interpretata nel senso di vietare ad una Parte contraente di prendere i provvedimenti compatibili con le norme dello Statuto delle Nazioni Unite[^4] e limitati alle esigenze dettate dalle circostanze, che essa ritenga necessarie per la sua sicurezza esterna o interna.
+Nessuna disposizione del presente Accordo sarà interpretata nel senso di vietare ad una Parte contraente di prendere i provvedimenti compatibili con le norme dello Statuto delle Nazioni Unite[^3] e limitati alle esigenze dettate dalle circostanze, che essa ritenga necessarie per la sua sicurezza esterna o interna.
 
 ###### Art. 11
 
@@ -141,13 +144,13 @@ Oltre alle dichiarazioni, notifiche e comunicazioni previste agli articoli 6 e 1
 
 Dopo il 31 dicembre 1972, l’originale del presente Accordo sarà depositato presso il Segretario generale dell’Organizzazione delle Nazioni Unite, che ne trasmetterà copie certificate conformi a tutti gli Stati di cui all’articolo 2 del presente Accordo.
 
-*In fede di che,* i sottoscritti, a tal fine debitamente autorizzati, hanno firmato il presente Accordo.
+In fede di che, i sottoscritti, a tal fine debitamente autorizzati, hanno firmato il presente Accordo.
 
 Fatto a Ginevra, il primo maggio millenovecentosettantuno, in un solo esemplare, nelle lingue inglese, francese e russa, i tre testi facenti ugualmente fede.
 
 (Seguono le firme)
 
-# Annesso[^5]
+Annesso
 
 1. Ai fini dell’applicazione delle disposizioni del presente annesso, per «Convenzione» si intende la Convenzione sulla circolazione stradale aperta alla firma a Vienna l’8 novembre 1968.
 
@@ -463,9 +466,9 @@ Detti articoli andranno letti come segue:
 
 Articolo 27<sup>ter</sup> Zone pedonaliLe legislazioni nazionali possono prevedere zone pedonali che comprendono una o più strade riservate alla circolazione pedonale e precisare le condizioni di ammissione eccezionale dei veicoli.
 
-Articolo 27<sup>quater</sup> Norma speciale applicabile alle persone che lavorano sulla carreggiata o sul bordo della stradaLe persone che effettuano lavori di costruzione o di manutenzione sulle strade devono indossare indumenti fluorescenti e rinfrangenti che le rendano visibili di giorno e di notte.»21. Ad articolo 29 della Convenzione (Veicoli su rotaie)Paragrafo 2Tale paragrafo sarà redatto come segue:«Norme speciali diverse da quelle indicate al Capitolo Il della Convenzione potranno essere adottate per la circolazione su strada dei veicoli su rotaie. Tuttavia, tali norme non potranno essere contrarie alle disposizioni del paragrafo 7 dell’articolo 18 della Convenzione.»Paragrafo addizionale, da inserire alla fine del presente articoloTale paragrafo sarà redatto come segue:«Il sorpasso dei veicoli su rotaie, in movimento o in sosta, che circolano sulla carreggiata, si esegue dalla parte corrispondente al senso di circolazione. Se l’incrocio ed il sorpasso non possono effettuarsi da questa parte, a causa dell’esiguità di spazio, tali manovre possono effettuarsi dalla parte opposta a quella corrispondente al senso di circolazione, a condizione di non intralciare né mettere in pericolo gli utenti circolanti in senso inverso. Sulle carreggiate a senso unico il sorpasso si può effettuare dalla parte opposta a quella del senso di circolazione, quando le esigenze della circolazione lo giustificano.»22. Ad articolo 30 della Convenzione (Carico dei veicoli)Paragrafo 4Detto paragrafo andrà letto come segue:«I carichi sporgenti dal veicolo verso l’avanti, verso il dietro o sui lati debbono essere segnalati in maniera chiaramente visibile in tutti i casi in cui i loro contorni rischino di non essere notati dai conducenti degli altri veicoli; fra il tramonto e l’alba, come pure negli altri momenti in cui la visibilità è insufficiente, questa segnalazione deve essere fatta in avanti con una luce bianca e un dispositivo rifrangente bianco e dietro con una luce rossa e un dispositivo rifrangente rosso. In particolare, sui veicoli a motore e i loro rimorchi:a) I carichi sporgenti più di un metro dall’estremità del veicolo verso il dietro o verso l’avanti debbono sempre essere segnalati.b) I carichi sporgenti più di un metro dall’estremità del veicolo verso il dietro debbono essere segnalati mediante un pannello quadrato o triangolare di almeno 0,40 m di lato, fissato all’estremità del carico in modo da essere costantemente in un piano verticale perpendicolare al piano longitudinale mediano del veicolo, o mediante un dispositivo tridimensionale (piramidale, prismatico o cilindrico) sospeso all’estremità del carico e provvisto di una superficie di proiezione sufficiente. Il pannello deve essere dipinto a strisce alternate rosse e bianche e il dispositivo tridimensionale deve avere strisce alternate rosse e bianche o un fondo di colore chiaro. Le parti dì colore rosso e bianco devono essere provviste di catadiottri o di un rivestimento rinfrangente. Il punto più elevato della superficie luminosa o rinfrangente dei mezzi succitati non può superare 1,60 m dal livello del suolo. Il punto più basso non può essere inferiore a 0,40 m dal livello del suolo.c) Per i trasporti occasionali, su brevi distanze, la legislazione nazionale può prevedere una segnaletica più semplice.»23.…24. Ad Articolo 31 della Convenzione (Comportamento in caso di incidente)Paragrafo 1Alinea addizionale, da inserire alla fine di questo paragrafoTale alinea sarà redatto come segue:«Se l’incidente ha provocato solo danni materiali e se una delle parti lese non è presente, le persone implicate nell’incidente debbono, per quanto possibile, fornire sul posto le proprie generalità ed indirizzo ed in ogni caso fornire al più presto queste informazioni alla parte lesa tramite la via più diretta o altrimenti per il tramite della polizia.»25....26. Ad articolo 34 della Convenzione (Deroghe)Paragrafo 2Tale paragrafo sarà redatto come segue:«I conducenti di veicoli prioritari, quando la loro circolazione è indicata dagli speciali dispositivi di segnalazione del veicolo e con riserva di non mettere in pericolo gli altri utenti della strada, non sono tenuti ad osservare in tutto o in parte le norme del Capitolo Il della Convenzione, comprese le modifiche apportatevi dal presente Accordo, eccettuate quelle del paragrafo 2 del suo Articolo 6. I conducenti di questi veicoli possono azionare tali dispositivi speciali di segnalazione solo nei casi giustificati dall’urgenza della loro missione.»27. Ad articolo 44 della Convenzione(Condizioni per l’ammissione<br>dei velocipedi e dei ciclomotori<br>alla circolazione internazionale)Paragrafo 1Comma supplementare, da inserire alla fine del presente paragrafoDetto comma andrà letto come segue:«Sui lati, essere muniti di catadiottri arancioni fissati ai raggi delle ruote o di dispositivi rinfrangenti che formano un cerchio continuo.»Paragrafo 2, comma d)Detto comma andrà letto come segue:«d) essere muniti di un catadiottro rosso verso il dietro, di un dispositivo emettente una luce bianca o giallo-selettivo verso l’avanti e di un dispositivo emettente una luce rossa verso il dietro;»Comma supplementare, da inserire alla fine del paragrafo 2Detto comma andrà letto come segue:«essere muniti di una segnaletica laterale costituita da catadiottri arancioni o da dispositivi rinfrangenti che formino un cerchio continuo.»28. Ad Allegato 1 della Convenzione(Deroghe all’obbligo di ammettere<br>in circolazione internazionale<br>gli autoveicoli ed i rimorchi)Paragrafo supplementare, da inserire immediatamente dopo il paragrafo 7 del presente articoloDetto paragrafo andrà letto come segue:«7<sup>bis</sup>. Le Parti contraenti possono subordinare l’ammissione in circolazione internazionale, sui loro territori, degli autoveicoli la cui massa massima autorizzata supera 3500 kg alla presenza a bordo di catene per la neve o di altri dispositivi ugualmente efficaci per la guida d’inverno.»
+Articolo 27<sup>quater</sup> Norma speciale applicabile alle persone che lavorano sulla carreggiata o sul bordo della stradaLe persone che effettuano lavori di costruzione o di manutenzione sulle strade devono indossare indumenti fluorescenti e rinfrangenti che le rendano visibili di giorno e di notte.»21. Ad articolo 29 della Convenzione (Veicoli su rotaie)Paragrafo 2Tale paragrafo sarà redatto come segue:«Norme speciali diverse da quelle indicate al Capitolo Il della Convenzione potranno essere adottate per la circolazione su strada dei veicoli su rotaie. Tuttavia, tali norme non potranno essere contrarie alle disposizioni del paragrafo 7 dell’articolo 18 della Convenzione.»Paragrafo addizionale, da inserire alla fine del presente articoloTale paragrafo sarà redatto come segue:«Il sorpasso dei veicoli su rotaie, in movimento o in sosta, che circolano sulla carreggiata, si esegue dalla parte corrispondente al senso di circolazione. Se l’incrocio ed il sorpasso non possono effettuarsi da questa parte, a causa dell’esiguità di spazio, tali manovre possono effettuarsi dalla parte opposta a quella corrispondente al senso di circolazione, a condizione di non intralciare né mettere in pericolo gli utenti circolanti in senso inverso. Sulle carreggiate a senso unico il sorpasso si può effettuare dalla parte opposta a quella del senso di circolazione, quando le esigenze della circolazione lo giustificano.»22. Ad articolo 30 della Convenzione (Carico dei veicoli)Paragrafo 4Detto paragrafo andrà letto come segue:«I carichi sporgenti dal veicolo verso l’avanti, verso il dietro o sui lati debbono essere segnalati in maniera chiaramente visibile in tutti i casi in cui i loro contorni rischino di non essere notati dai conducenti degli altri veicoli; fra il tramonto e l’alba, come pure negli altri momenti in cui la visibilità è insufficiente, questa segnalazione deve essere fatta in avanti con una luce bianca e un dispositivo rifrangente bianco e dietro con una luce rossa e un dispositivo rifrangente rosso. In particolare, sui veicoli a motore e i loro rimorchi:a) I carichi sporgenti più di un metro dall’estremità del veicolo verso il dietro o verso l’avanti debbono sempre essere segnalati.b) I carichi sporgenti più di un metro dall’estremità del veicolo verso il dietro debbono essere segnalati mediante un pannello quadrato o triangolare di almeno 0,40 m di lato, fissato all’estremità del carico in modo da essere costantemente in un piano verticale perpendicolare al piano longitudinale mediano del veicolo, o mediante un dispositivo tridimensionale (piramidale, prismatico o cilindrico) sospeso all’estremità del carico e provvisto di una superficie di proiezione sufficiente. Il pannello deve essere dipinto a strisce alternate rosse e bianche e il dispositivo tridimensionale deve avere strisce alternate rosse e bianche o un fondo di colore chiaro. Le parti dì colore rosso e bianco devono essere provviste di catadiottri o di un rivestimento rinfrangente. Il punto più elevato della superficie luminosa o rinfrangente dei mezzi succitati non può superare 1,60 m dal livello del suolo. Il punto più basso non può essere inferiore a 0,40 m dal livello del suolo.c) Per i trasporti occasionali, su brevi distanze, la legislazione nazionale può prevedere una segnaletica più semplice.»23.…24. Ad Articolo 31 della Convenzione (Comportamento in caso di incidente)Paragrafo 1Alinea addizionale, da inserire alla fine di questo paragrafoTale alinea sarà redatto come segue:«Se l’incidente ha provocato solo danni materiali e se una delle parti lese non è presente, le persone implicate nell’incidente debbono, per quanto possibile, fornire sul posto le proprie generalità ed indirizzo ed in ogni caso fornire al più presto queste informazioni alla parte lesa tramite la via più diretta o altrimenti per il tramite della polizia.»25....26. Ad articolo 34 della Convenzione (Deroghe)Paragrafo 2Tale paragrafo sarà redatto come segue:«I conducenti di veicoli prioritari, quando la loro circolazione è indicata dagli speciali dispositivi di segnalazione del veicolo e con riserva di non mettere in pericolo gli altri utenti della strada, non sono tenuti ad osservare in tutto o in parte le norme del Capitolo Il della Convenzione, comprese le modifiche apportatevi dal presente Accordo, eccettuate quelle del paragrafo 2 del suo Articolo 6. I conducenti di questi veicoli possono azionare tali dispositivi speciali di segnalazione solo nei casi giustificati dall’urgenza della loro missione.» 27. Ad articolo 44 della Convenzione (Condizioni per l’ammissione<br>dei velocipedi e dei ciclomotori<br>alla circolazione internazionale) Paragrafo 1Comma supplementare, da inserire alla fine del presente paragrafoDetto comma andrà letto come segue:«Sui lati, essere muniti di catadiottri arancioni fissati ai raggi delle ruote o di dispositivi rinfrangenti che formano un cerchio continuo.»Paragrafo 2, comma d)Detto comma andrà letto come segue:«d) essere muniti di un catadiottro rosso verso il dietro, di un dispositivo emettente una luce bianca o giallo-selettivo verso l’avanti e di un dispositivo emettente una luce rossa verso il dietro;»Comma supplementare, da inserire alla fine del paragrafo 2Detto comma andrà letto come segue:«essere muniti di una segnaletica laterale costituita da catadiottri arancioni o da dispositivi rinfrangenti che formino un cerchio continuo.» 28. Ad Allegato 1 della Convenzione (Deroghe all’obbligo di ammettere<br>in circolazione internazionale<br>gli autoveicoli ed i rimorchi) Paragrafo supplementare, da inserire immediatamente dopo il paragrafo 7 del presente articoloDetto paragrafo andrà letto come segue:«7<sup>bis</sup>. Le Parti contraenti possono subordinare l’ammissione in circolazione internazionale, sui loro territori, degli autoveicoli la cui massa massima autorizzata supera 3500 kg alla presenza a bordo di catene per la neve o di altri dispositivi ugualmente efficaci per la guida d’inverno.»
 
-Campo d’applicazione il 13 marzo 2014
+Campo d’applicazione il 30 giugno 2023
 
 | Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -486,9 +489,10 @@ Campo d’applicazione il 13 marzo 2014
 | Italia | 2 ottobre | 1996 A | 2 ottobre | 1997 |
 | Kazakistan | 21 aprile | 2011 A | 21 aprile | 2012 |
 | Lettonia | 7 dicembre | 2001 A | 7 dicembre | 2002 |
+| Liechtenstein<sup>*</sup> | 2 marzo | 2020 A | 2 marzo | 2021 |
 | Lituania | 31 gennaio | 1992 A | 31 gennaio | 1993 |
 | Lussemburgo | 25 novembre | 1975 | 7 giugno | 1979 |
-| Macedonia | 20 dicembre | 1999 S | 17 novembre | 1991 |
+| Macedonia del Nord | 20 dicembre | 1999 S | 17 novembre | 1991 |
 | Moldova<sup>*</sup> | 25 aprile | 2007 A | 25 aprile | 2008 |
 | Monaco | 6 giugno | 1978 A | 7 giugno | 1979 |
 | Montenegro | 23 ottobre | 2006 S | 3 giugno | 2006 |
@@ -502,15 +506,11 @@ Campo d’applicazione il 13 marzo 2014
 | Svezia<sup>*</sup> | 25 luglio | 1985 | 25 luglio | 1986 |
 | Svizzera | 11 dicembre | 1991 | 11 dicembre | 1992 |
 | Turchia | 22 gennaio | 2013 A | 22 gennaio | 2014 |
+| Turkmenistan | 31 agosto | 2020 A | 31 agosto | 2021 |
 | Ucraina<sup>*</sup> | 30 dicembre | 1974 A | 7 giugno | 1979 |
 | Ungheria<sup>*</sup> | 16 marzo | 1976 | 7 giugno | 1979 |
-| * | Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |
-| <sup>a</sup> | Per il Regno in Europa. |  |  |  |
+| * Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Per il Regno in Europa. |  |  |  |  |
 
-- [tab]
-
-[^1]: RU 1993 478; FF 1978 I 1356 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
-[^2]: Art. 1 cpv. 1 lett. c del DF 15 dic. 1978 (RU 1993 400).
-[^3]: RS 0.741.10
-[^4]: RS 0.120
-[^5]: Aggiornato dagli emendamenti entrati in vigore il 28 ago. 1993 (RU 1993 3426) ed il 28 mar. 2006 (RU 2007 3617).
+[^1]: Art. 1 cpv. 1 lett. c del DF 15 dic. 1978 (RU 1993 400).
+[^2]: RS 0.741.10
+[^3]: RS 0.120
