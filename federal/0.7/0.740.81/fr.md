@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2838_2838_2838"
 title: "Accord européen du 1<sup>er</sup> février 1991 sur les grandes lignes de transport international combiné et les installations connexes (AGTC) (avec annexes)"
 short: "AGTC"
 lang: "fr"
-version: "2016-12-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2838_2838_2838/20161229/fr/xml/fedlex-data-admin-ch-eli-cc-1993-2838_2838_2838-20161229-fr-xml-2.xml"
+version: "2023-06-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2838_2838_2838/20230630/fr/xml/fedlex-data-admin-ch-eli-cc-1993-2838_2838_2838-20230630-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -28,7 +28,7 @@ Instrument de ratification déposé par la Suisse le 11 février 1993
 
 Entré en vigueur pour la Suisse le 20 octobre 1993
 
-(Etat le 29 décembre 2016)
+(État le 30 juin 2023)
 
 Les Parties contractantes,
 
@@ -80,7 +80,7 @@ Le Secrétaire général de l’Organisation des Nations Unies est le dépositai
 
 ###### Art. 7 Signature
 
-<sup>1.</sup> Le présent Accord sera ouvert, à l’office des Nations Unies à Genève, à la signature des Etats qui sont soit membres de la Commission économique des Nations Unies pour l’Europe soit admis à la Commission à titre consultatif, conformément aux paragraphes 8 et 11 du mandat de la Commission, du 1<sup>er</sup> avril 1991 au 31 mars 1992.
+<sup>1.</sup> Le présent Accord sera ouvert, à l’office des Nations Unies à Genève, à la signature des États qui sont soit membres de la Commission économique des Nations Unies pour l’Europe soit admis à la Commission à titre consultatif, conformément aux paragraphes 8 et 11 du mandat de la Commission, du 1<sup>er</sup> avril 1991 au 31 mars 1992.
 
 <sup>2.</sup> Ces signatures seront soumises à ratification, acceptation ou approbation.
 
@@ -92,17 +92,17 @@ Le Secrétaire général de l’Organisation des Nations Unies est le dépositai
 
 ###### Art. 9 Adhésion
 
-<sup>1.</sup> Le présent Accord sera ouvert à l’adhésion de tout Etat visé au paragraphe 1 de l’article 7, à partir du 1<sup>er</sup> avril 1991.
+<sup>1.</sup> Le présent Accord sera ouvert à l’adhésion de tout État visé au paragraphe 1 de l’article 7, à partir du 1<sup>er</sup> avril 1991.
 
 <sup>2.</sup> L’adhésion s’effectuera par le dépôt d’un instrument auprès du Secrétaire général de l’Organisation des Nations Unies.
 
 ###### Art. 10 Entrée en vigueur
 
-<sup>1.</sup> Le présent Accord entrera en vigueur 90 jours après la date à laquelle les gouvernements de huit Etats auront déposé un instrument de ratification, d’acceptation, d’approbation ou d’adhésion à condition qu’une ou plusieurs lignes du réseau international de transport combiné relient de façon ininterrompue les territoires d’au moins quatre desdits Etats.
+<sup>1.</sup> Le présent Accord entrera en vigueur 90 jours après la date à laquelle les gouvernements de huit États auront déposé un instrument de ratification, d’acceptation, d’approbation ou d’adhésion à condition qu’une ou plusieurs lignes du réseau international de transport combiné relient de façon ininterrompue les territoires d’au moins quatre desdits États.
 
 <sup>2.</sup> Si cette condition n’est pas remplie, l’Accord entrera en vigueur 90 jours après la date du dépôt de l’instrument de ratification, d’acceptation, d’approbation ou d’adhésion qui permettra de satisfaire à ladite condition.
 
-<sup>3.</sup> Pour chaque Etat qui déposera un instrument de ratification, d’acceptation, d’approbation ou d’adhésion après la date à partir de laquelle court le délai de 90 jours spécifié aux paragraphes 1 et 2 du présent article, l’Accord entrera en vigueur 90 jours après la date dudit dépôt.
+<sup>3.</sup> Pour chaque État qui déposera un instrument de ratification, d’acceptation, d’approbation ou d’adhésion après la date à partir de laquelle court le délai de 90 jours spécifié aux paragraphes 1 et 2 du présent article, l’Accord entrera en vigueur 90 jours après la date dudit dépôt.
 
 ###### Art. 11 Limites à l’application de l’Accord
 
@@ -118,17 +118,17 @@ Le Secrétaire général de l’Organisation des Nations Unies est le dépositai
 
 ###### Art. 13 Réserves
 
-Tout Etat pourra, au moment où il signera le présent Accord ou déposera son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, notifier au dépositaire qu’il ne se considère pas lié par l’article 12 du présent Accord.
+Tout État pourra, au moment où il signera le présent Accord ou déposera son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, notifier au dépositaire qu’il ne se considère pas lié par l’article 12 du présent Accord.
 
 ###### Art. 14 Procédure d’amendement du présent Accord
 
 <sup>1.</sup> Le présent Accord pourra être amendé suivant la procédure définie dans le présent article, sous réserve des dispositions des articles 15 et 16.
 
-2.[^3] A la demande d’une Partie contractante, tout amendement du présent Accord proposé par cette Partie sera examiné par le Groupe de travail du transport intermodal et de la logistique de la Commission économique des Nations Unies pour l’Europe.
+2.[^3] À la demande d’une Partie contractante, tout amendement du présent Accord proposé par cette Partie sera examiné par le Groupe de travail du transport intermodal et de la logistique de la Commission économique des Nations Unies pour l’Europe.
 
 <sup>3.</sup> S’il est adopté à la majorité des deux tiers des Parties contractantes présentes et votantes, l’amendement sera communiqué pour acceptation à toutes les Parties contractantes par le Secrétaire général de l’Organisation des Nations Unies.
 
-<sup>4.</sup> Toute proposition d’amendement qui aura été communiquée conformément aux dispositions du paragraphe 3 du présent article entrera en vigueur pour toutes les Parties contractantes trois mois après l’expiration d’une période de douze mois suivant la date de sa communication, à condition qu’au cours de cette période de douze mois aucune objection à la proposition d’amendement n’aura été notifiée au Secrétaire général de l’Organisation des Nations Unies par un Etat qui est Partie contractante.
+<sup>4.</sup> Toute proposition d’amendement qui aura été communiquée conformément aux dispositions du paragraphe 3 du présent article entrera en vigueur pour toutes les Parties contractantes trois mois après l’expiration d’une période de douze mois suivant la date de sa communication, à condition qu’au cours de cette période de douze mois aucune objection à la proposition d’amendement n’aura été notifiée au Secrétaire général de l’Organisation des Nations Unies par un État qui est Partie contractante.
 
 <sup>5.</sup> Si une objection à la proposition d’amendement a été, notifiée conformément aux dispositions du paragraphe 4 du présent article, l’amendement sera réputé ne pas être accepté et n’aura absolument aucun effet.
 
@@ -136,7 +136,7 @@ Tout Etat pourra, au moment où il signera le présent Accord ou déposera son i
 
 <sup>1.</sup> Les annexes I et II du présent Accord pourront être amendées suivant la procédure stipulée dans le présent article.
 
-2.[^4] A la demande d’une Partie contractante, tout amendement des annexes I et II proposé par cette Partie sera examiné par le Groupe de travail du transport intermodal et de la logistique de la Commission économique des Nations Unies pour l’Europe.
+2.[^4] À la demande d’une Partie contractante, tout amendement des annexes I et II proposé par cette Partie sera examiné par le Groupe de travail du transport intermodal et de la logistique de la Commission économique des Nations Unies pour l’Europe.
 
 <sup>3.</sup> Si elle est adoptée par la majorité des Parties contractantes présentes et votantes, la proposition d’amendement sera communiquée pour acceptation aux Parties contractantes directement intéressées par le Secrétaire général de l’Organisation des Nations Unies. Aux fins du présent article, une Partie contractante sera considérée comme étant directement intéressée si, dans le cas de l’inclusion d’une nouvelle ligne, d’un terminal important, d’un point de franchissement de la frontière, d’un poste de changement d’écartement, d’un port ou d’une liaison par navire transbordeur ou dans le cas de la modification de ces installations, son territoire est franchi par cette ligne ou est directement relié au terminal important ou si le terminal important, le point de franchissement de la frontière, le poste de changement d’écartement ou le point terminal du port ou de la liaison par navire transbordeur envisagés sont situés sur ledit territoire.
 
@@ -152,7 +152,7 @@ Tout Etat pourra, au moment où il signera le présent Accord ou déposera son i
 
 <sup>1.</sup> Les annexes III et IV du présent Accord pourront être amendées conformément à la procédure définie dans le présent article.
 
-2.[^5] A la demande d’une Partie contractante, tout amendement des annexes III et IV proposé par cette Partie sera examiné par le Groupe de travail du transport intermodal et de la logistique de la Commission économique des Nations Unies pour l’Europe.
+2.[^5] À la demande d’une Partie contractante, tout amendement des annexes III et IV proposé par cette Partie sera examiné par le Groupe de travail du transport intermodal et de la logistique de la Commission économique des Nations Unies pour l’Europe.
 
 <sup>3.</sup> S’il est adopté à la majorité des deux tiers des Parties contractantes présentes et votantes, l’amendement sera communiqué pour acceptation à toutes les Parties contractantes par le Secrétaire général de l’Organisation des Nations Unies.
 
@@ -164,7 +164,7 @@ Tout Etat pourra, au moment où il signera le présent Accord ou déposera son i
 
 ###### Art. 17 Clause de sauvegarde
 
-Les dispositions du présent Accord ne peuvent prévaloir contre celles que certains Etats sont amenés à prendre entre eux en application de certains traités multilatéraux tels que le Traité de Rome de 1957 instituant la Communauté économique européenne.
+Les dispositions du présent Accord ne peuvent prévaloir contre celles que certains États sont amenés à prendre entre eux en application de certains traités multilatéraux tels que le Traité de Rome de 1957 instituant la Communauté économique européenne.
 
 ###### Art. 18 Dénonciation
 
@@ -174,7 +174,7 @@ Les dispositions du présent Accord ne peuvent prévaloir contre celles que cert
 
 ###### Art. 19 Extinction
 
-Si, après l’entrée en vigueur du présent Accord, le nombre des Etats qui sont Parties contractantes se trouve ramené à moins de huit pendant une période quelconque de douze mois consécutifs, le présent Accord cessera de produire ses effets douze mois à partir de la date à laquelle le huitième Etat aura cessé d’en être une Partie contractante.
+Si, après l’entrée en vigueur du présent Accord, le nombre des États qui sont Parties contractantes se trouve ramené à moins de huit pendant une période quelconque de douze mois consécutifs, le présent Accord cessera de produire ses effets douze mois à partir de la date à laquelle le huitième État aura cessé d’en être une Partie contractante.
 
 ###### Art. 20 Notifications et communications du dépositaire
 
@@ -200,7 +200,7 @@ Annexe I
 
 «C» indique d’autres itinéraires importants pour le transport international combiné. Les numéros d’ordre de ligne «C» sont identiques à ceux de la ligne E la plus proche et sont suivis, quelquefois, par un numéro de série.
 
-Le numéro d’ordre E a été indiqué pour faciliter le renvoi aux lignes figurant dans l’AGC et la comparaison avec celles-ci. Il n’indique en aucune manière si les Etats sont ou non Parties contractantes à l’AGC ou ont l’intention de le devenir.
+Le numéro d’ordre E a été indiqué pour faciliter le renvoi aux lignes figurant dans l’AGC et la comparaison avec celles-ci. Il n’indique en aucune manière si les États sont ou non Parties contractantes à l’AGC ou ont l’intention de le devenir.
 
 Symboles utilisés*
 
@@ -211,7 +211,7 @@ Symboles utilisés*
 |  | = | Partie d’une ligne AGC importante pour le transport international combiné (concerne les lignes C–E seulement) |  |  |
 |  | = | Partie d’une ligne importante pour le transport combiné, mais ne faisant pas partie de la ligne AGC pertinente (concerne les lignes C-E seulement) |  |  |
 
-|  | (1) Portugal**[^7]*** |  |  |  |  |
+|  | (1) Portugal[^7]* |  |  |  |  |
 |---|---|---|---|---|---|
 | C–E 05 | (Fuentes de Oñoro–) Vilar Formoso-Pampilhosa– | Coimbra-Lisboa |  |  |  |
 |  |  | Porto |  |  |  |
@@ -225,7 +225,7 @@ Symboles utilisés*
 | C 90/1 | Valencia–Barcelona |  |  |  |  |
 |  | (3) Irlande* |  |  |  |  |
 | C–E 03 | (Larne–Belfast)–Dublin |  |  |  |  |
-|  | (4) Royaume-Uni**[^8]*** |  |  |  |  |
+|  | (4) Royaume-Uni[^8]* |  |  |  |  |
 | C–E 03 | Glasgow– | Stranraer–Larne-Belfast (–Dublin)–Holyhead | –Crewe– |  |  |
 |  |  | Carlisle |  |  |  |
 |  | London–Folkstone–Dover (–Calais) |  |  |  |  |
@@ -254,7 +254,7 @@ Symboles utilisés*
 |  |  | Rennes |  |  |  |
 | C 51 | (Dover–) Calais–Lille–Paris |  |  |  |  |
 | C 90/2 | Bordeaux–Toulouse–Narbonne |  |  |  |  |
-|  | (6) Pays-Bas**[^9]*** |  |  |  |  |
+|  | (6) Pays-Bas[^9]* |  |  |  |  |
 | C–E 15 | Amsterdam–Den Haag–Rotterdam Roosendaal (–Antwerpen) |  |  |  |  |
 | C–E 16 | (Harwich–) Hoek van Holland–Rotterdam–Utrecht |  |  |  |  |
 | C–E 35 | Amsterdam–Utrecht–Arnhem (–Emmerich) |  |  |  |  |
@@ -299,7 +299,7 @@ Symboles utilisés*
 | C 45/1 | (Fredericia–) Flensburg–Hamburg |  |  |  |  |
 | C 45/2 | Bremerhaven–Bremen–Hannover |  |  |  |  |
 | C 45/3 | Travemünde–Lübeck |  |  |  |  |
-|  | (10) Suisse**[^10]*** |  |  |  |  |
+|  | (10) Suisse[^10]* |  |  |  |  |
 | C–E 23 | (Dijon–) Vallorbe–Lausanne–Brig |  |  |  |  |
 | C–E 25 | (Mulhouse–) Basel–Olten–Bern–Brig (–Domodossola) |  |  |  |  |
 | C–E 35 | (Karlsruhe–) Basel–Olten–Chiasso (–Milano) |  |  |  |  |
@@ -320,7 +320,7 @@ Symboles utilisés*
 |  | (–Chiasso) |  |  |  |  |
 | C 90/3 | La Spezia–Fidenza–Parma |  |  |  |  |
 | C 90/4 | Livorno–Pisa–Firenze |  |  |  |  |
-|  | (12) Norvège**[^11]*** |  |  |  |  |
+|  | (12) Norvège[^11]* |  |  |  |  |
 | C–E 45 | Oslo (–Kornsjø) |  |  |  |  |
 | C 47 | Narvik (–Vassijaure) |  |  |  |  |
 | C 48 | Trondheim–Hell– (Storlien) |  |  |  |  |
@@ -358,7 +358,7 @@ Symboles utilisés*
 | C–E 67 | Bruck a.d. Mur–Graz–Spielfeld Strass (–Sentilj) |  |  |  |  |
 | C–E 451 | (Passau–) Wels |  |  |  |  |
 | C–E 551 | (Horni Dvoriste–) Summerau–Linz–Selzthal–St. Michael |  |  |  |  |
-|  | (16) Pologne**[^12]*** |  |  |  |  |
+|  | (16) Pologne[^12]* |  |  |  |  |
 | C–E 20 | (Frankfurt (O)–) Kunowice–Poznan-Lowicz– | Warszawa | .–Lukow– |  |  |
 |  |  | Skierniewice |  |  |  |
 |  | Terespol (–Brest) |  |  |  |  |
@@ -391,7 +391,7 @@ Symboles utilisés*
 | C 59 | (Chalupki–) Bohumín |  |  |  |  |
 | C 59/1 | (Zawidów–) Frýdlant v Čechách–Všetaty–Praha |  |  |  |  |
 | C 59/2 | (Miedzylesie–) Lichkov–Ústí nad Orlicí |  |  |  |  |
-|  | (18) Slovaquie**[^13]*** |  |  |  |  |
+|  | (18) Slovaquie[^13]* |  |  |  |  |
 | C–E 40 | (Mosty u Jablunkova–) Čadca | –Žilina–Poprad–Tatry– |  |  |  |
 |  | (Horní Lideč-) Lúky pod Makytou-Púchov |  |  |  |  |
 |  | Košice–Čierna nad Tisou (–Chop) |  |  |  |  |
@@ -401,7 +401,7 @@ Symboles utilisés*
 | C–E 63 | (Zwardoń–) Skalite–Čadca–Žilina–Leopoldov– | Bratislava | –(Kittsee) |  |  |
 |  |  | Galanta |  |  |  |
 | C 30/1 | (Muszyna–) Plaveč–Prešov–Kysak–Košice–Čaňa (–Hidasnémeti) |  |  |  |  |
-|  | (19) Hongrie**[^14]*** |  |  |  |  |
+|  | (19) Hongrie[^14]* |  |  |  |  |
 | C–E 50 | (Wien–) | Hegyeshalom<sup>1</sup> | .–Györ–Budapest–Miskolc–Nyiregyháza– |  |  |
 |  |  | (Ebenfurt–) Sopron<sup>2</sup> |  |  |  |
 |  | Záhony (–Chop) |  |  |  |  |
@@ -438,7 +438,7 @@ Symboles utilisés*
 | C–E 753 | Zagreb–Karlovac–Oštarije–Gospić–Knin–Zadar |  |  |  |  |
 | C–E 771 | (Bogojevo–) Erdut–Vinkovci–Strizivojna Vrpolje–Slavonski Šamac<br>(–Bosanski Šamac–Sarajevo–Čapljina–) Metkovič–Ploće |  |  |  |  |
 | C 773 | (Magyarbóly–) Beli Manastir–Osijek–Strizivojna Vrpolje |  |  |  |  |
-|  | (22) Bosnie-Herzégovine**[^15]*** |  |  |  |  |
+|  | (22) Bosnie-Herzégovine[^15]* |  |  |  |  |
 | C–E 751 | (Volinja–) Dobrljin-Bihac–Ripać (–Strmica) |  |  |  |  |
 | C–E 771 | (Slavonski Šamac–) Bosanski Šamac–Sarajevo–Čapljina (–Metković) |  |  |  |  |
 |  | (23) Serbie<sup>*</sup> |  |  |  |  |
@@ -461,7 +461,7 @@ Symboles utilisés*
 | C 85/1 | Thessaloniki–Florina–Kristallopigi (–………) |  |  |  |  |
 | C 85/2 | Igoumenitsa–Kalabaka–Palaiofarsalos–Volos [–Latakia (République arabe syrienne)] |  |  |  |  |
 | C 85/3 | Athinai–Patras |  |  |  |  |
-|  | (26) Roumanie**[^16]*** |  |  |  |  |
+|  | (26) Roumanie[^16]* |  |  |  |  |
 | C–E 54 | Arad–Deva–Teiuş–Vînători–Braşov–Bucureşti |  |  |  |  |
 | C–E 56 | (Lökösháza–) Curtici–Arad–Timişoara–Craiova–Bucureşti |  |  |  |  |
 | C–E 66 | Halmeu–Satu Mare–Carei–Oradea–Arad–Timişoara–Stamora Moraviţa<br>(–Vrsac) |  |  |  |  |
@@ -491,7 +491,7 @@ Symboles utilisés*
 | C 20/3 | (Kena–) Gudagai–Maladzečna–Minsk |  |  |  |  |
 | C–95/2 | (Lobok–) Ezjarysca–Vicebsk–Orsha | –Žlobin–Slovechno (–Berezhest)) |  |  |  |
 |  | Minsk |  |  |  |  |
-|  | (30) Ukraine**[^17]*** |  |  |  |  |
+|  | (30) Ukraine[^17]* |  |  |  |  |
 | C–E 30 | (Medyka–) Mostiska 2–Lvov–Rovno–Berdichev–Kazatin–Kiev–Kharkiv–Kupyansk–Topoli (–Valuiki) |  |  |  |  |
 | C–E 40 | (Čierna nad Tissou–) Čop–Lvov |  |  |  |  |
 | C–E 50 | (Záhony–) Chop–Lvov–Fastov–Dnipropetrovsk–Krasnoarmeisk–Yasinovataya–Debaltsevo–Krasnaya Mogila (–Gukovo) |  |  |  |  |
@@ -528,7 +528,7 @@ Symboles utilisés*
 | C 20/3 | Kaliningrad–Tcherniakhovs–Nesterov (–Kibartai) |  |  |  |  |
 | C 75/1 | (Narva–) Ivangorod–Gatčina–Saint-Pétersbourg |  |  |  |  |
 | C 95/2 | Saint-Pétersbourg–Dno–Novosokol'niki–Lobok (–Ezjarysca) |  |  |  |  |
-|  | (33) Turquie**[^18]*** |  |  |  |  |
+|  | (33) Turquie[^18]* |  |  |  |  |
 | C–E 70 | (Svilengrad–) Kapikule–Istanbul–Haydarpasa–Ankara–Boğazköprü– |  |  |  |  |
 |  | Kalin–Malatya– | Kapiköy [-Razi (Iran, République islamique d’)] |  |  |  |
 |  |  | Nusaybin [-Kamishli (République arabe syrienne)] |  |  |  |
@@ -546,7 +546,7 @@ Symboles utilisés*
 | C 14 | Radviliskis–Panvezys–Rokiskis–Obeliai (–Eglaine) |  |  |  |  |
 | C 20/3 | (Nesterov–) Kybartai–Kazlų Rũda–Kaunas | –Kaišiadorys–Vilnius–Kena <br> (–Gudagai) |  |  |  |
 |  | (Mukran (Sassnitz) –) Draugyste <br>(Klaipėda)-Šiauliai-Radviliškis |  |  |  |  |
-|  | (35) Arménie**[^19]*** |  |  |  |  |
+|  | (35) Arménie[^19]* |  |  |  |  |
 |  | (36) Azerbaïdjan* |  |  |  |  |
 | C–E 60 | (Gardabani–) Beyuk–Kyasik–Baku (–Turmenbashi) |  |  |  |  |
 |  | (37) Géorgie* |  |  |  |  |
@@ -569,7 +569,7 @@ Symboles utilisés*
 |  | (42) Estonie* |  |  |  |  |
 | C 75/1 | Tapa–Narva (–Ivangorod) |  |  |  |  |
 | C–E 75 | Tallin–Tapa–Tartu–Valga (–Lugaži) |  |  |  |  |
-|  | (43) Lettonie**[^20]*** |  |  |  |  |
+|  | (43) Lettonie[^20]* |  |  |  |  |
 | C–E 85 | Ventspils | –Jelgava–Krustpils–Zilupe (–Raz. Posinj) |  |  |  |
 |  | Liepaja |  |  |  |  |
 | C–E 85 | Riga–Krustpils | –Daugavpils–Indra (–Bigosovo) |  |  |  |
@@ -1602,10 +1602,10 @@ Sarakhs (RAI)–Serahs (chemins de fer turkmènes)
 | Zabaikalsk– Manchzhuria | Fédération de Russie– Chine | X X | X X |
 | Hasan– Toumangan | Fédération de Russie– République populaire démocratique de Corée | X | X X |
 | Druzba Alashankou | Kazakhstan–Chine | X | X |
-| <sup>*</sup>Si le changement d’essieu ou le transfert des unités de chargement sur des wagons ayant un écartement différent s’effectue dans une seule gare, celle-ci est soulignée. Dans le cas où les techniques de changement d’écartement et de transbordement sont utilisées simultanément dans certaines gares, ces dernières sont toutes les deux mentionnées. |  |  |  |
-| <sup>**</sup>Entre Halmeu et Chop (Ukraine) existe une ligne de chemin de fer d’environ 70 km comportant à la fois un écartement normal et un grand écartement. Il n’est donc pas nécessaire de changer les wagons ou les essieux/bogies. |  |  |  |
-| <sup>***</sup>Point de transbordement sans franchissement de frontière |  |  |  |
-| <sup>****</sup>Pas un point de franchissement des frontières |  |  |  |
+| <sup>*</sup> Si le changement d’essieu ou le transfert des unités de chargement sur des wagons ayant un écartement différent s’effectue dans une seule gare, celle-ci est soulignée. Dans le cas où les techniques de changement d’écartement et de transbordement sont utilisées simultanément dans certaines gares, ces dernières sont toutes les deux mentionnées. |  |  |  |
+| <sup>**</sup> Entre Halmeu et Chop (Ukraine) existe une ligne de chemin de fer d’environ 70 km comportant à la fois un écartement normal et un grand écartement. Il n’est donc pas nécessaire de changer les wagons ou les essieux/bogies. |  |  |  |
+| <sup>***</sup> Point de transbordement sans franchissement de frontière |  |  |  |
+| <sup>****</sup> Pas un point de franchissement des frontières |  |  |  |
 
 *Note:* Les points de changement d’écartement sont aussi des points de franchissement des frontières.
 
@@ -1701,7 +1701,7 @@ Mariupol (Ukraine–…)
 
 Baku–Turkmenbashi (Azerbaïdjan–Turkménistan)
 
-*Note:* A l’exception des liaisons Stanrear–Larne et Messina–Villa S. Giovanni, les liaisons par navires transbordeurs correspondent aussi à des points de franchissement des frontières.
+*Note:* À l’exception des liaisons Stanrear–Larne et Messina–Villa S. Giovanni, les liaisons par navires transbordeurs correspondent aussi à des points de franchissement des frontières.
 
 Annexe III
 
@@ -1903,9 +1903,9 @@ d) Liaisons par navires transbordeurs/ports
 - – Si les unités de chargement restent sur les wagons pendant la traversée, les transbordeurs devront être d’accès facile et les opérations de triage exigeant beaucoup de temps ne devraient pas être nécessaires. Le gabarit, la masse par essieu, etc., devraient être conformes aux paramètres de la ligne énumérés dans l’annexe III.
 - – Si le transbordement d’unités de chargement doit s’effectuer sans les wagons, le transport éventuel à effectuer par la route entre le port des navires transbordeurs et la gare ferroviaire devrait être caractérisé par des distances courtes et des bonnes liaisons routières.
 
-Champ d’application le 19 août 2008
+Champ d’application le 30 juin 2023
 
-| Etats parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 21 mai | 2008 A | 19 août | 2008 |
 | Allemagne | 30 juillet | 1992 | 20 octobre | 1993 |
@@ -1927,20 +1927,20 @@ Champ d’application le 19 août 2008
 | Moldova | 10 octobre | 2002 A | 8 janvier | 2003 |
 | Monténégro* | 23 octobre | 2006 S | 3 juin | 2006 |
 | Norvège | 30 avril | 1992 | 20 octobre | 1993 |
-| Pays-Bas<sup>*</sup> <sup>a</sup> | 13 mai | 1992 | 20 octobre | 1993 |
+| Pays-Bas* <sup>a</sup> | 13 mai | 1992 | 20 octobre | 1993 |
 | Pologne | 22 mars | 2002 | 20 juin | 2002 |
 | Portugal | 5 janvier | 1996 A | 4 avril | 1996 |
 | République tchèque | 2 juin | 1993 S | 20 novembre | 1994 |
 | Roumanie | 21 mai | 1993 | 20 octobre | 1993 |
-| Russie<sup>*</sup> | 29 juin | 1994 A | 27 septembre | 1994 |
+| Russie* | 29 juin | 1994 A | 27 septembre | 1994 |
 | Serbie* | 6 octobre | 2005 A | 4 janvier | 2006 |
 | Slovaquie | 16 août | 1994 S | 14 novembre | 1994 |
 | Slovénie | 1<sup>er</sup> novembre | 1994 A | 30 janvier | 1995 |
 | Suisse | 11 février | 1993 | 20 octobre | 1993 |
+| Turkménistan | 31 août | 2020 A | 29 novembre | 2020 |
 | Turquie | 4 septembre | 1996 | 3 décembre | 1996 |
 | Ukraine* | 23 décembre | 2005 A | 23 mars | 2006 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://untreaty.un.org ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
-| <sup>a</sup>Pour le Royaume en Europe. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 [^1]: RO 1993 2837
 [^2]: RS 0.120

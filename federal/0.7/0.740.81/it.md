@@ -5,12 +5,14 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2838_2838_2838"
 title: "Accordo europeo del 1<sup>o</sup> febbraio 1991 sulle grandi linee internazionali di trasporto combinato e sulle installazioni connesse (AGTC) (con All.)"
 short: "AGTC"
 lang: "it"
-version: "2016-12-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2838_2838_2838/20161229/it/xml/fedlex-data-admin-ch-eli-cc-1993-2838_2838_2838-20161229-it-xml-2.xml"
+version: "2023-06-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2838_2838_2838/20230630/it/xml/fedlex-data-admin-ch-eli-cc-1993-2838_2838_2838-20230630-it-xml-2.xml"
 format: "akn"
 ---
 
 0.740.81
+
+RU **1993** 2837; FF **1992** III 1119
 
 Traduzione
 
@@ -20,7 +22,7 @@ Accordo europeo<br>sulle grandi linee internazionali di trasporto combinato<br>e
 
 Concluso a Ginevra il 1° febbraio 1991<br>Approvato dall’Assemblea federale il 16 dicembre 1992[^1]<br>Istrumento di ratificazione depositato dalla Svizzera l’11 febbraio 1993<br>Entrato in vigore per la Svizzera il 20 ottobre 1993
 
-(Stato 29 dicembre 2016)
+(Stato 30 giugno 2023)
 
 Le Parti Contraenti,
 
@@ -205,7 +207,7 @@ Simboli utilizzati*
 |  | = | Tratta di una linea AGC importante per il trasporto combinato internazionale (concerne soltanto le linee C–E) |  |  |
 |  | = | Tratta di una linea AGC importante per il trasporto combinato, ma non facente parte della linea AGC corrispondente (concerne soltanto le linee C–E) |  |  |
 
-|  | (1) Portogallo**[^7]*** |  |  |  |  |
+|  | (1) Portogallo[^7]* |  |  |  |  |
 |---|---|---|---|---|---|
 | C–E 05 | (Fuentes de Oñoro–) Vilar Formoso–Pampilhosa– | Coimbra-Lisboa |  |  |  |
 |  |  | Porto |  |  |  |
@@ -219,7 +221,7 @@ Simboli utilizzati*
 | C 90/1 | Valencia–Barcelona |  |  |  |  |
 |  | (3) Irlanda* |  |  |  |  |
 | C–E 03 | (Larne–Belfast)–Dublin |  |  |  |  |
-|  | (4) Regno Unito**[^8]*** |  |  |  |  |
+|  | (4) Regno Unito[^8]* |  |  |  |  |
 | C–E 03 | Glasgow– | Stranraer–Larne-Belfast (–Dublin)–Holyhead | –Crewe– |  |  |
 |  |  | Carlisle |  |  |  |
 |  | London–Folkstone–Dover (–Calais) |  |  |  |  |
@@ -248,7 +250,7 @@ Simboli utilizzati*
 |  |  | Rennes |  |  |  |
 | C 51 | (Dover–) Calais–Lille–Paris |  |  |  |  |
 | C 90/2 | Bordeaux–Toulouse–Narbonne |  |  |  |  |
-|  | (6) Paesi Bassi**[^9]*** |  |  |  |  |
+|  | (6) Paesi Bassi[^9]* |  |  |  |  |
 | C–E 15 | Amsterdam–Den Haag–Rotterdam–Roosendaal (–Antwerpen) |  |  |  |  |
 | C–E 16 | (Harwich–) Hoek van Holland–Rotterdam–Utrecht |  |  |  |  |
 | C–E 35 | Amsterdam–Utrecht–Arnhem (–Emmerich) |  |  |  |  |
@@ -293,7 +295,7 @@ Simboli utilizzati*
 | C 45/1 | (Fredericia–) Flensburg–Hamburg |  |  |  |  |
 | C 45/2 | Bremerhaven–Bremen–Hannover |  |  |  |  |
 | C 45/3 | Travemünde–Lübeck |  |  |  |  |
-|  | (10) Svizzera**[^10]*** |  |  |  |  |
+|  | (10) Svizzera[^10]* |  |  |  |  |
 | C–E 23 | (Dijon–) Vallorbe–Lausanne–Brig |  |  |  |  |
 | C–E 25 | (Mulhouse–) Basel–Olten–Bern–Brig (–Domodossola) |  |  |  |  |
 | C–E 35 | (Karlsruhe–) Basel–Olten–Chiasso (–Milano) |  |  |  |  |
@@ -314,7 +316,7 @@ Simboli utilizzati*
 |  | (–Chiasso) |  |  |  |  |
 | C 90/3 | La Spezia–Fidenza–Parma |  |  |  |  |
 | C 90/4 | Livorno–Pisa–Firenze |  |  |  |  |
-|  | (12) Norvegia**[^11]*** |  |  |  |  |
+|  | (12) Norvegia[^11]* |  |  |  |  |
 | C–E 45 | Oslo (–Kornsjø) |  |  |  |  |
 | C 47 | Narvik (–Vassijaure) |  |  |  |  |
 | C 48 | Trondheim–Hell– (Storlien) |  |  |  |  |
@@ -352,7 +354,7 @@ Simboli utilizzati*
 | C–E 67 | Bruck a.d. Mur–Graz–Spielfeld Strass (–Sentilj) |  |  |  |  |
 | C–E 451 | (Passau–) Wels |  |  |  |  |
 | C–E 551 | (Horni Dvoriste–) Summerau–Linz–Selzthal–St. Michael |  |  |  |  |
-|  | (16) Polonia**[^12]*** |  |  |  |  |
+|  | (16) Polonia[^12]* |  |  |  |  |
 | C–E 20 | (Frankfurt (O)–) Kunowice–Poznan–Lowicz– | Warszawa | .–Lukow– |  |  |
 |  |  | Skierniewice |  |  |  |
 |  | Terespol (–Brest) |  |  |  |  |
@@ -385,7 +387,7 @@ Simboli utilizzati*
 | C 59 | (Chalupki–) Bohumín |  |  |  |  |
 | C 59/1 | (Zawidów–) Frýdlant v Čechách–Všetaty–Praha |  |  |  |  |
 | C 59/2 | (Miedzylesie–) Lichkov–Ústí nad Orlicí |  |  |  |  |
-|  | (18) Slovacchia**[^13]*** |  |  |  |  |
+|  | (18) Slovacchia[^13]* |  |  |  |  |
 | C–E 40 | (Mosty u Jablunkova–) Čadca | –Žilina–Poprad–Tatry– |  |  |  |
 |  | (Horní Lideč-) Lúky pod Makytou-Púchov |  |  |  |  |
 |  | Košice–Čierna nad Tisou (–Chop) |  |  |  |  |
@@ -395,7 +397,7 @@ Simboli utilizzati*
 | C–E 63 | (Zwardoń–) Skalite–Čadca–Žilina–Leopoldov– | Bratislava | (–Kittsee) |  |  |
 |  |  | Galanta |  |  |  |
 | C 30/1 | (Muszyna–) Plaveč–Prešov–Kysak–Košice–Čaňa (–Hidasnémeti) |  |  |  |  |
-|  | (19) Ungheria**[^14]*** |  |  |  |  |
+|  | (19) Ungheria[^14]* |  |  |  |  |
 | C–E 50 | (Wien–) | Hegyeshalom<sup>1</sup> | .–Györ–Budapest–Miskolc–Nyiregyháza– |  |  |
 |  |  | (Ebenfurt–) Sopron<sup>2</sup> |  |  |  |
 |  | Záhony (–Chop) |  |  |  |  |
@@ -432,7 +434,7 @@ Simboli utilizzati*
 | C–E 753 | Zagreb–Karlovac–Oštarije–Gospić–Knin–Zadar |  |  |  |  |
 | C–E 771 | (Bogojevo–) Erdut–Vinkovci–Strizivojna Vrpolje–Slavonski Šamac<br>(–Bosanski Šamac–Sarajevo–Čapljina–) Metkovič–Ploće |  |  |  |  |
 | C 773 | (Magyarbóly–) Beli Manastir–Osijek–Strizivojna Vrpolje |  |  |  |  |
-|  | (22) Bosnia-Erzegovina**[^15]*** |  |  |  |  |
+|  | (22) Bosnia-Erzegovina[^15]* |  |  |  |  |
 | C–E 751 | (Volinja–) Dobrljin–Bihac–Ripać (–Strmica) |  |  |  |  |
 | C–E 771 | (Slavonski Šamac–) Bosanski Šamac–Sarajevo–Čapljina (–Metković) |  |  |  |  |
 |  | (23) Serbia* |  |  |  |  |
@@ -455,7 +457,7 @@ Simboli utilizzati*
 | C 85/1 | Thessaloniki–Florina–Kristallopigi (–………) |  |  |  |  |
 | C 85/2 | Igoumenitsa–Kalabaka–Palaiofarsalos–Volos [–Latakia (Repubblica Araba Siriana)] |  |  |  |  |
 | C 85/3 | Athinai–Patras |  |  |  |  |
-|  | (26) Romania**[^16]*** |  |  |  |  |
+|  | (26) Romania[^16]* |  |  |  |  |
 | C–E 54 | Arad–Deva–Teiuş–Vînători–Braşov–Bucureşti |  |  |  |  |
 | C–E 56 | (Lökösháza–) Curtici–Arad–Timişoara–Craiova–Bucureşti |  |  |  |  |
 | C–E 66 | Halmeu–Satu Mare–Carei–Oradea–Arad–Timişoara–Stamora Moraviţa<br>(–Vrsac) |  |  |  |  |
@@ -485,7 +487,7 @@ Simboli utilizzati*
 | C 20/3 | (Kena–) Gudagai–Maladzečna–Minsk |  |  |  |  |
 | C–95/2 | (Lobok–) Ezjarysca–Vicebsk–Orsha | –Žlobin–Slovechno (–Berezhest)) |  |  |  |
 |  | Minsk |  |  |  |  |
-|  | (30) Ucraina**[^17]*** |  |  |  |  |
+|  | (30) Ucraina[^17]* |  |  |  |  |
 | C–E 30 | (Medyka–) Mostiska 2–Lvov–Rovno–Berdichev–Kazatin–Kiev–Kharkiv–Kupyansk–Topoli (–Valuiki) |  |  |  |  |
 | C–E 40 | (Čierna nad Tissou–) Čop–Lvov |  |  |  |  |
 | C–E 50 | (Záhony–) Chop–Lvov–Fastov–Dnipropetrovsk–Krasnoarmeisk–Yasinovataya–Debaltsevo–Krasnaya Mogila (–Gukovo) |  |  |  |  |
@@ -522,7 +524,7 @@ Simboli utilizzati*
 | C 20/3 | Kaliningrad–Tcherniakhovs–Nesterov (–Kibartai) |  |  |  |  |
 | C 75/1 | (Narva–) Ivangorod–Gatčina–St. Petersburg |  |  |  |  |
 | C 95/2 | St. Petersburg–Dno–Novosokol'niki–Lobok (–Ezjarysca) |  |  |  |  |
-|  | (33) Turchia**[^18]*** |  |  |  |  |
+|  | (33) Turchia[^18]* |  |  |  |  |
 | C–E 70 | (Svilengrad–) Kapikule–Istanbul–Haydarpasa–Ankara–Boğazköprü– |  |  |  |  |
 |  | Kalin–Malatya– | Kapiköy [-Razi (Repubblica Islamica dell’Iran)] |  |  |  |
 |  |  | Nusaybin [-Kamishli (Repubblica Araba Siriana)] |  |  |  |
@@ -541,7 +543,7 @@ Simboli utilizzati*
 | C 20/3 | (Nesterov–) Kybartai–Kazlų Rũda–Kaunas | –Kaišiadorys–Vilnius–Kena |  |  |  |
 |  | (Mukran (Sassnitz) –) Draugyste <br>(Klaipėda)-Šiauliai-Radviliškis |  |  |  |  |
 |  | (–Gudagai) |  |  |  |  |
-|  | (35) Armenia**[^19]*** |  |  |  |  |
+|  | (35) Armenia[^19]* |  |  |  |  |
 |  | (36) Azerbaigian* |  |  |  |  |
 | C–E 60 | (Gardabani–) Beyuk–Kyasik–Baku (–Turmenbashi) |  |  |  |  |
 |  | (37) Georgia* |  |  |  |  |
@@ -570,7 +572,7 @@ Simboli utilizzati*
 | C–E 85 | Riga–Krustpils | –Daugavpils–Indra (–Bigosovo) |  |  |  |
 |  | (Obeliai–) Eglaine |  |  |  |  |
 | C–E 75 | (Valga–) Lugazi–Rig–Jelgava–Meitene (–Sarkiai) |  |  |  |  |
-|  | (44) Iran (Repubblica Islamica dell’)**[^20]*** |  |  |  |  |
+|  | (44) Iran (Repubblica Islamica dell’)[^20]* |  |  |  |  |
 | C–E 70 | (Kapiköy–) Razi–Tabriz–Tehran–Mashad–Sarakhs (–Serahs) |  |  |  |  |
 
 Allegato II
@@ -1597,9 +1599,9 @@ Sarakhs (RAI)–Serahs (ferrovie turkmene)
 | Zabaikalsk–<br>Manchzhuria | Federazione Russa<br>Cina | X<br>X | X<br>X |
 | Hasan–<br>Toumangan | Federazione Russa – Repubblica popolare democratica <br>di Corea | X | X<br><br>X |
 | Druzba– Alashankou | Kazakstan –Cina | X | X |
-| <sup>*</sup>Se il cambio degli assi o il trasbordo delle unità di carico su carri di scartamento diverso si effettua in una sola stazione, il nome di quest’ultima è sottolineato. Nel caso in cui le tecniche di cambio di scartamento e di trasbordo siano utilizzate simultaneamente in certe stazioni, queste ultime sono citate entrambe. |  |  |  |
-| <sup>**</sup>Tra Halmeu e Chop (Ucraina) esiste una linea ferroviaria di circa 70 km che comprende sia lo scartamento normale sia lo scartamento largo. Pertanto, su questa linea non è necessario cambiare carri o assi/carrelli. |  |  |  |
-| <sup>***</sup>Stazione di trasbordo senza passaggio di frontiera |  |  |  |
+| <sup>*</sup> Se il cambio degli assi o il trasbordo delle unità di carico su carri di scartamento diverso si effettua in una sola stazione, il nome di quest’ultima è sottolineato. Nel caso in cui le tecniche di cambio di scartamento e di trasbordo siano utilizzate simultaneamente in certe stazioni, queste ultime sono citate entrambe. |  |  |  |
+| <sup>**</sup> Tra Halmeu e Chop (Ucraina) esiste una linea ferroviaria di circa 70 km che comprende sia lo scartamento normale sia lo scartamento largo. Pertanto, su questa linea non è necessario cambiare carri o assi/carrelli. |  |  |  |
+| <sup>***</sup> Stazione di trasbordo senza passaggio di frontiera |  |  |  |
 | <sup>****</sup> Non si tratta di una stazione di frontiera. |  |  |  |
 
 *Nota:* I punti di cambio di scartamento sono anche punti di passaggio di frontiera.
@@ -1899,7 +1901,7 @@ d) *Collegamenti /porti per traghetti*
 - – se le unità di carico restano sui carri durante la traversata, l’accesso ai traghetti deve essere facile e le lunghe operazioni di smistamento dovrebbero essere evitate. La sagoma limite, la massa assiale ecc. saranno conformi ai parametri di linea citati nell’allegato III;
 - – nel caso che le unità di carico debbano essere trasbordate senza i carri, l’eventuale trasporto su strada tra il porto dei traghetti e la stazione ferroviaria sarà caratterizzato da distanze brevi e buoni collegamenti stradali.
 
-Campo d’applicazione il 19 agosto 2008
+Campo d’applicazione il 30 giugno 2023
 
 | Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -1933,10 +1935,11 @@ Campo d’applicazione il 19 agosto 2008
 | Slovenia | 1° novembre | 1994 A | 30 gennaio | 1995 |
 | Svizzera | 11 febbraio | 1993 | 20 ottobre | 1993 |
 | Turchia | 4 settembre | 1996 | 3 dicembre | 1996 |
+| Turkmenistan | 31 agosto | 2020 A | 29 novembre | 2020 |
 | Ucraina<sup>*</sup> | 23 dicembre | 2005 A | 23 marzo | 2006 |
 | Ungheria | 4 febbraio | 1994 | 5 maggio | 1994 |
-| * Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup>Al Regno in Europa. |  |  |  |  |
+| * Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>a</sup> Al Regno in Europa. |  |  |  |  |
 
 [^1]: RU 1993 2837
 [^2]: RS 0.120

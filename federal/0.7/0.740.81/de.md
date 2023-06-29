@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2838_2838_2838"
 title: "Europäisches Übereinkommen vom 1. Februar 1991 über wichtige Linien des internationalen kombinierten Verkehrs und damit zusammenhängende Einrichtungen (AGTC) (mit Anlagen)"
 short: "AGTC"
 lang: "de"
-version: "2016-12-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2838_2838_2838/20161229/de/xml/fedlex-data-admin-ch-eli-cc-1993-2838_2838_2838-20161229-de-xml-2.xml"
+version: "2023-06-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2838_2838_2838/20230630/de/xml/fedlex-data-admin-ch-eli-cc-1993-2838_2838_2838-20230630-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -14,15 +14,15 @@ format: "akn"
 
 AS **1993** 2838; BBl **1992** III 1119
 
-Übersetzung*[^1]*
+Übersetzung
 
 Europäisches Übereinkommen <br>über wichtige Linien des internationalen <br>kombinierten Verkehrs und damit zusammenhängende <br>Einrichtungen
 
 (AGTC)
 
-Abgeschlossen in Genf am 1. Februar 1991 <br>Von der Bundesversammlung genehmigt am 16. Dezember 1992[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 11. Februar 1993 <br>In Kraft getreten für die Schweiz am 20. Oktober 1993
+Abgeschlossen in Genf am 1. Februar 1991 <br>Von der Bundesversammlung genehmigt am 16. Dezember 1992[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 11. Februar 1993 <br>In Kraft getreten für die Schweiz am 20. Oktober 1993
 
-(Stand am 29. Dezember 2016)
+(Stand am 30. Juni 2023)
 
 Die Vertragsparteien,
 
@@ -101,7 +101,7 @@ Verwahrer des Übereinkommens ist der Generalsekretär der Vereinten Nationen.
 
 ###### Art. 11 Grenzen der Anwendung des Übereinkommens
 
-<sup>1.</sup> Dieses Übereinkommen ist nicht so auszulegen, als hindere es eine Vertragspartei daran, die mit der Charta der Vereinten Nationen[^3] übereinstimmenden und auf das jeweils Erforderliche beschränkten Massnahmen zu treffen, die nach ihrer Auffassung für ihre äussere und innere Sicherheit notwendig sind.
+<sup>1.</sup> Dieses Übereinkommen ist nicht so auszulegen, als hindere es eine Vertragspartei daran, die mit der Charta der Vereinten Nationen[^2] übereinstimmenden und auf das jeweils Erforderliche beschränkten Massnahmen zu treffen, die nach ihrer Auffassung für ihre äussere und innere Sicherheit notwendig sind.
 
 <sup>2.</sup> Solche Massnahmen, die zeitlich begrenzt sein müssen, sind dem Verwahrer unter Angabe ihrer Art umgehend zu notifizieren.
 
@@ -119,7 +119,7 @@ Jeder Staat kann bei der Unterzeichnung dieses Übereinkommens oder bei der Hint
 
 <sup>1.</sup> Dieses Übereinkommen kann in Übereinstimmung mit dem in diesem Artikel vorgesehenen Verfahren geändert werden, sofern in den Artikeln 15 und 16 nichts anderes vorgesehen ist.
 
-2.[^4]  Auf Antrag einer Vertragspartei wird jede von ihr vorgeschlagene Änderung des Übereinkommens von der Arbeitsgruppe über den intermodalen Verkehr und die Logistik der Wirtschaftskommission für Europa der Vereinten Nationen geprüft.
+2.[^3]  Auf Antrag einer Vertragspartei wird jede von ihr vorgeschlagene Änderung des Übereinkommens von der Arbeitsgruppe über den intermodalen Verkehr und die Logistik der Wirtschaftskommission für Europa der Vereinten Nationen geprüft.
 
 <sup>3.</sup> Wird die Änderung mit Zweidrittelmehrheit der anwesenden und abstimmenden Vertragsparteien beschlossen, so wird sie vom Generalsekretär der Vereinten Nationen allen Vertragsparteien zur Annahme übermittelt.
 
@@ -131,7 +131,7 @@ Jeder Staat kann bei der Unterzeichnung dieses Übereinkommens oder bei der Hint
 
 <sup>1.</sup> Die Anlagen I und II können nach dem in diesem Artikel vorgesehenen Verfahren geändert werden.
 
-2.[^5]  Auf Antrag einer Vertragspartei wird jede von ihr vorgeschlagene Änderung der Anlagen I und II von der Arbeitsgruppe über den intermodalen Verkehr und die Logistik der Wirtschaftskommission für Europa der Vereinten Nationen geprüft.
+2.[^4]  Auf Antrag einer Vertragspartei wird jede von ihr vorgeschlagene Änderung der Anlagen I und II von der Arbeitsgruppe über den intermodalen Verkehr und die Logistik der Wirtschaftskommission für Europa der Vereinten Nationen geprüft.
 
 <sup>3.</sup> Wird die Änderung mit der Mehrheit der anwesenden und abstimmenden Vertragsparteien beschlossen, so wird die vorgeschlagene Änderung vom Generalsekretär der Vereinten Nationen allen unmittelbar betroffenen Vertragsparteien zur Annahme übermittelt. Im Sinne dieses Artikels gilt eine Vertragspartei als unmittelbar betroffen, wenn bei Einfügung einer neuen Linie, eines wichtigen Terminals, eines Grenzübergangspunkts, eines Spurwechselbahnhofs oder einer Fährschiffverbindung/eines Fährhafens oder bei einer Änderung dieser Einrichtungen ihr Hoheitsgebiet von dieser Linie durchquert oder direkt an den wichtigen Terminal angeschlossen wird, oder wenn der wichtige Terminal, der Grenzübergangspunkt, der Spurwechselbahnhof oder die Endpunkte der Fährschiffverbindung/des Fährhafens sich in ihrem Hoheitsgebiet befinden.
 
@@ -147,7 +147,7 @@ Jeder Staat kann bei der Unterzeichnung dieses Übereinkommens oder bei der Hint
 
 <sup>1.</sup> Die Anlagen III und IV können nach dem in diesem Artikel vorgesehenen Verfahren geändert werden.
 
-2.[^6]  Auf Antrag einer Vertragspartei wird jede von ihr vorgeschlagene Änderung der Anlagen III und IV von der Arbeitsgruppe über den intermodalen Verkehr und die Logistik der Wirtschaftskommission für Europa der Vereinten Nationen geprüft.
+2.[^5]  Auf Antrag einer Vertragspartei wird jede von ihr vorgeschlagene Änderung der Anlagen III und IV von der Arbeitsgruppe über den intermodalen Verkehr und die Logistik der Wirtschaftskommission für Europa der Vereinten Nationen geprüft.
 
 <sup>3.</sup> Wird die Änderung mit Zweidrittelmehrheit der anwesenden und abstimmenden Vertragsparteien angenommen, so wird sie vom Generalsekretär der Vereinten Nationen allen Vertragsparteien zur Annahme übermittelt.
 
@@ -173,7 +173,7 @@ Ist nach dem Inkrafttreten dieses Übereinkommens die Anzahl der Vertragsparteie
 
 ###### Art. 20 Notifikationen und Mitteilungen des Verwahrers
 
-Neben den in diesem Übereinkommen angegebenen Notifikationen und Mitteilungen nimmt der Generalsekretär der Vereinten Nationen die Aufgaben wahr, die in Teil VII des Wiener Übereinkommens vom 23. Mai 1969[^7] über das Recht der Verträge niedergelegt sind.
+Neben den in diesem Übereinkommen angegebenen Notifikationen und Mitteilungen nimmt der Generalsekretär der Vereinten Nationen die Aufgaben wahr, die in Teil VII des Wiener Übereinkommens vom 23. Mai 1969[^6] über das Recht der Verträge niedergelegt sind.
 
 ###### Art. 21 Verbindlicher Wortlaut
 
@@ -206,7 +206,7 @@ Verwendete Symbole*
 |  | = | Abschnitt einer AGC-Linie, die für den internationalen kombinierten Verkehr von Bedeutung ist (betrifft nur C–E-Linien) |  |  |
 |  | = | Abschnitt einer Linie, die für den kombinierten Verkehr von Bedeutung, jedoch nicht Teil der entsprechenden AGC-Linie ist (betrifft nur C–E-Linien) |  |  |
 
-|  | (1) Portugal**[^8]*** |  |  |  |  |
+|  | (1) Portugal[^7]* |  |  |  |  |
 |---|---|---|---|---|---|
 | C–E 05 | (Fuentes de Oñoro–) Vilar Formoso-Pampilhosa– | Coimbra-Lisboa |  |  |  |
 |  |  | Porto |  |  |  |
@@ -220,7 +220,7 @@ Verwendete Symbole*
 | C 90/1 | Valencia–Barcelona |  |  |  |  |
 |  | (3) Irland* |  |  |  |  |
 | C–E 03 | (Larne–Belfast)–Dublin |  |  |  |  |
-|  | (4) Vereinigtes Königreich**[^9]*** |  |  |  |  |
+|  | (4) Vereinigtes Königreich[^8]* |  |  |  |  |
 | C–E 03 | Glasgow– | Stranraer–Larne-Belfast (–Dublin)–Holyhead | –Crewe– |  |  |
 |  |  | Carlisle |  |  |  |
 |  | London–Folkstone–Dover (–Calais) |  |  |  |  |
@@ -249,7 +249,7 @@ Verwendete Symbole*
 |  |  | Rennes |  |  |  |
 | C 51 | (Dover–) Calais–Lille–Paris |  |  |  |  |
 | C 90/2 | Bordeaux–Toulouse–Narbonne |  |  |  |  |
-|  | (6) Niederlande**[^10]*** |  |  |  |  |
+|  | (6) Niederlande[^9]* |  |  |  |  |
 | C–E 15 | Amsterdam–Den Haag–Rotterdam Roosendaal (–Antwerpen) |  |  |  |  |
 | C–E 16 | (Harwich–) Hoek van Holland–Rotterdam–Utrecht |  |  |  |  |
 | C–E 35 | Amsterdam–Utrecht–Arnhem (–Emmerich) |  |  |  |  |
@@ -294,7 +294,7 @@ Verwendete Symbole*
 | C 45/1 | (Fredericia–) Flensburg–Hamburg |  |  |  |  |
 | C 45/2 | Bremerhaven–Bremen–Hannover |  |  |  |  |
 | C 45/3 | Travemünde–Lübeck |  |  |  |  |
-|  | (10) Schweiz**[^11]*** |  |  |  |  |
+|  | (10) Schweiz[^10]* |  |  |  |  |
 | C–E 23 | (Dijon–) Vallorbe–Lausanne–Brig |  |  |  |  |
 | C–E 25 | (Mulhouse–) Basel–Olten–Bern–Brig (–Domodossola) |  |  |  |  |
 | C–E 35 | (Karlsruhe–) Basel–Olten–Chiasso (–Milano) |  |  |  |  |
@@ -315,7 +315,7 @@ Verwendete Symbole*
 |  | (–Chiasso) |  |  |  |  |
 | C 90/3 | La Spezia–Fidenza–Parma |  |  |  |  |
 | C 90/4 | Livorno–Pisa–Firenze |  |  |  |  |
-|  | (12) Norwegen**[^12]*** |  |  |  |  |
+|  | (12) Norwegen[^11]* |  |  |  |  |
 | C–E 45 | Oslo (–Kornsjø) |  |  |  |  |
 | C 47 | Narvik (–Vassijaure) |  |  |  |  |
 | C 48 | Trondheim–Hell– (Storlien) |  |  |  |  |
@@ -353,7 +353,7 @@ Verwendete Symbole*
 | C–E 67 | Bruck a.d. Mur–Graz–Spielfeld Strass (–Sentilj) |  |  |  |  |
 | C–E 451 | (Passau–) Wels |  |  |  |  |
 | C–E 551 | (Horni Dvoriste–) Summerau–Linz–Selzthal–St. Michael |  |  |  |  |
-|  | (16) Polen**[^13]*** |  |  |  |  |
+|  | (16) Polen[^12]* |  |  |  |  |
 | C–E 20 | (Frankfurt (O)–) Kunowice–Poznan-Lowicz– | Warszawa | .–Lukow– |  |  |
 |  |  | Skierniewice |  |  |  |
 |  | Terespol (–Brest) |  |  |  |  |
@@ -386,7 +386,7 @@ Verwendete Symbole*
 | C 59 | (Chalupki–) Bohumín |  |  |  |  |
 | C 59/1 | (Zawidów–) Frýdlant v Čechách–Všetaty–Praha |  |  |  |  |
 | C 59/2 | (Miedzylesie–) Lichkov–Ústí nad Orlicí |  |  |  |  |
-|  | (18) Slowakei**[^14]*** |  |  |  |  |
+|  | (18) Slowakei[^13]* |  |  |  |  |
 | C–E 40 | (Mosty u Jablunkova–) Čadca | –Žilina–Poprad–Tatry– |  |  |  |
 |  | (Horní Lideč-) Lúky pod Makytou-Púchov |  |  |  |  |
 |  | Košice–Čierna nad Tisou (–Chop) |  |  |  |  |
@@ -396,7 +396,7 @@ Verwendete Symbole*
 | C–E 63 | (Zwardoń–) Skalite–Čadca–Žilina–Leopoldov– | Bratislava | –(Kittsee) |  |  |
 |  |  | Galanta |  |  |  |
 | C 30/1 | (Muszyna–) Plaveč–Prešov–Kysak–Košice–Čaňa (–Hidasnémeti) |  |  |  |  |
-|  | (19) Ungarn**[^15]*** |  |  |  |  |
+|  | (19) Ungarn[^14]* |  |  |  |  |
 | C–E 50 | (Wien–) | Hegyeshalom<sup>1</sup> | .–Györ–Budapest–Miskolc–Nyiregyháza– |  |  |
 |  |  | (Ebenfurt–) Sopron<sup>2</sup> |  |  |  |
 |  | Záhony (–Chop) |  |  |  |  |
@@ -447,7 +447,7 @@ Verwendete Symbole*
 |  | (24) Ehemalige jugoslawische Republik Mazedonien* |  |  |  |  |
 | C–E 85 | (Preševo–) Tabanovci | –Skopje–Gevgelia (–Idomeni) |  |  |  |
 |  | (Đeneral Janković–) Volkovo |  |  |  |  |
-|  | (25) Griechenland**[^16]*** |  |  |  |  |
+|  | (25) Griechenland[^15]* |  |  |  |  |
 | C–E 85 | (Gevgelia–) Idomeni–Thessaloniki–Athinai |  |  |  |  |
 | C–E 853 | Larissa–Volos [–Latakia (Arabische Republik Syrien)] |  |  |  |  |
 | C–E 855 | (Kulata–) Promachon–Thessaloniki |  |  |  |  |
@@ -456,7 +456,7 @@ Verwendete Symbole*
 | C 85/1 | Thessaloniki–Florina–Kristallopigi (–………) |  |  |  |  |
 | C 85/2 | Igoumenitsa–Kalabaka–Palaiofarsalos–Volos [–Latakia<br>(Arabische Republik Syrien)] |  |  |  |  |
 | C 85/3 | Athinai–Patras |  |  |  |  |
-|  | (26) Rumänien**[^17]*** |  |  |  |  |
+|  | (26) Rumänien[^16]* |  |  |  |  |
 | C–E 54 | Arad–Deva–Teiuş–Vînători–Braşov–Bucureşti |  |  |  |  |
 | C–E 56 | (Lökösháza–) Curtici–Arad–Timişoara–Craiova–Bucureşti |  |  |  |  |
 | C–E 66 | Halmeu–Satu Mare–Carei–Oradea–Arad–Timişoara–Stamora Moraviţa <br>(–Vrsac) |  |  |  |  |
@@ -486,7 +486,7 @@ Verwendete Symbole*
 | C 20/3 | (Kena–) Gudagai–Maladzečna–Minsk |  |  |  |  |
 | C–95/2 | (Lobok–) Ezjarysca–Vicebsk–Orsha | –Žlobin–Slovechno (–Berezhest)) |  |  |  |
 |  | Minsk |  |  |  |  |
-|  | (30) Ukraine**[^18]*** |  |  |  |  |
+|  | (30) Ukraine[^17]* |  |  |  |  |
 | C–E 30 | (Medyka–) Mostiska 2–Lvov–Rovno–Berdichev–Kazatin–Kiev–Kharkiv–Kupyansk–Topoli (–Valuiki) |  |  |  |  |
 | C–E 40 | (Čierna nad Tissou–) Čop–Lvov |  |  |  |  |
 | C–E 50 | (Záhony–) Chop–Lvov–Fastov–Dnipropetrovsk–Krasnoarmeisk–Yasinovataya–Debaltsevo–Krasnaya Mogila (–Gukovo) |  |  |  |  |
@@ -523,7 +523,7 @@ Verwendete Symbole*
 | C 20/3 | Kaliningrad–Tcherniakhovs–Nesterov (–Kibartai) |  |  |  |  |
 | C 75/1 | (Narva–) Ivangorod–Gatčina–St. Petersburg |  |  |  |  |
 | C 95/2 | St. Petersburg–Dno–Novosokol'niki–Lobok (–Ezjarysca) |  |  |  |  |
-|  | (33) Türkei**[^19]*** |  |  |  |  |
+|  | (33) Türkei[^18]* |  |  |  |  |
 | C–E 70 | (Svilengrad–) Kapikule–Istanbul–Haydarpasa–Ankara–Boğazköprü– |  |  |  |  |
 |  | Kalin–Malatya– | Kapiköy [–Razi (Islamische Republik Iran)] |  |  |  |
 |  |  | Nusaybin [–Kamishli (Arabische Republik Syrien)] |  |  |  |
@@ -542,7 +542,7 @@ Verwendete Symbole*
 | C 20/3 | (Nesterov–) Kybartai–Kazlų Rũda–Kaunas | –Kaišiadorys–Vilnius–Kena |  |  |  |
 |  | (Mukran (Sassnitz) –) Draugyste <br>(Klaipėda)-Šiauliai-Radviliškis |  |  |  |  |
 |  | (–Gudagai) |  |  |  |  |
-|  | (35) Armenien[^20]* |  |  |  |  |
+|  | (35) Armenien[^19]* |  |  |  |  |
 |  | (36) Aserbaidschan* |  |  |  |  |
 | C–E 60 | (Gardabani–) Beyuk–Kyasik–Baku (–Turmenbashi) |  |  |  |  |
 |  | (37) Georgien* |  |  |  |  |
@@ -571,7 +571,7 @@ Verwendete Symbole*
 | C–E 85 | Riga–Krustpils | –Daugavpils–Indra (–Bigosovo) |  |  |  |
 |  | (Obeliai–) Eglaine |  |  |  |  |
 | C–E 75 | (Valga–) Lugazi–Rig–Jelgava–Meitene (–Sarkiai) |  |  |  |  |
-|  | (44) Islamische Republik Iran**[^21]*** |  |  |  |  |
+|  | (44) Islamische Republik Iran[^20]* |  |  |  |  |
 | C–E 70 | (Kapiköy–) Razi–Tabriz–Tehran–Mashad–Sarakhs (–Serahs) |  |  |  |  |
 
 Anlage II
@@ -580,10 +580,109 @@ Anlage II
 
 ## A. Wichtige Terminals im internationalen kombinierten Verkehr
 
-| Österreich Linz-Stadthafen Graz Süd/Werndorf Salzburg Hauptbahnhof/Liefering Villach Süd Wels Vbf Wien Freudenau Hafen Wien Nordwestbahnhof Aserbaidschan Baku (Keshla) Belarus Brest Minsk Belgien Antwerpen Athus Bressoux-Renory (Liège) Bruxelles Genk (Hasselt) Muizen (Mechelen) Zeebrugge Bosnien und Herzegowina Sarajevo | Bulgarien Burgas Dimitrovgrad Sever Filipovo Gorna Oriahovitza Kaspichan Ruse Sofija Stara Zagora Svilengrad Varna Kroatien Rijeka Slavonski Brod Split Zagreb Tschechische Republik Brno Lovosice Melnik Praha Uhříněves Praha Žižkov Dänemark Arhus Glostrup København Padborg Finnland Helsinki‑Pasila |
-|---|---|
+Österreich
 
-Frankreich
+Linz-Stadthafen
+
+Graz Süd/Werndorf
+
+Salzburg Hauptbahnhof/Liefering
+
+Villach Süd
+
+Wels Vbf
+
+Wien Freudenau Hafen
+
+Wien Nordwestbahnhof
+
+Aserbaidschan
+
+Baku (Keshla)
+
+Belarus
+
+Brest
+
+Minsk
+
+Belgien
+
+Antwerpen
+
+Athus
+
+Bressoux-Renory (Liège)
+
+Bruxelles
+
+Genk (Hasselt)
+
+Muizen (Mechelen)
+
+Zeebrugge
+
+Bosnien und Herzegowina
+
+Sarajevo
+
+Bulgarien
+
+Burgas
+
+Dimitrovgrad Sever
+
+Filipovo
+
+Gorna Oriahovitza
+
+Kaspichan
+
+Ruse
+
+Sofija
+
+Stara Zagora
+
+Svilengrad
+
+Varna
+
+Kroatien
+
+Rijeka
+
+Slavonski Brod
+
+Split
+
+Zagreb
+
+Tschechische Republik
+
+Brno
+
+Lovosice
+
+Melnik
+
+Praha Uhříněves
+
+Praha Žižkov
+
+Dänemark
+
+Arhus
+
+Glostrup
+
+København
+
+Padborg
+
+Finnland
+
+Helsinki‑PasilaFrankreich
 
 Avignon‑Courtine
 
@@ -1115,7 +1214,7 @@ Southampton
 
 Tilbury
 
-## B. Wichtige Grenzübergangspunkte im internationalen <br>kombinierten Verkehr[^22]
+## B. Wichtige Grenzübergangspunkte im internationalen <br>kombinierten Verkehr[^21]
 
 Vilar Formoso (CP)–Fuentes de Onoro (RENFE)
 
@@ -1497,10 +1596,10 @@ Sarakhs (RAI)–Serahs (turkmenische Eisenbahnen)
 | Zabaikalsk–<br>Manchzhuria | Russische Föderation<br>China | X<br>X | X<br>X |
 | Hasan–<br>Toumangan | Russische Föderation–Demokratische Volksrepublik Korea, | X | X<br><br>X |
 | Druzba Alashankou | Kasachstan–China | X | X |
-| <sup>*</sup>Erfolgen die Radsatzwechsel oder das Umladen von Ladeeinheiten auf Güterwagen mit anderer Spurweite nur in einem Bahnhof, so ist dieser Bahnhof unterstrichen. Erfolgen die Radsatzwechsel und das Umladen von Ladeeinheiten auf Güterwagen gleichzeitig in bestimmten Bahnhöfen, so sind beide Bahnhöfe aufgeführt. |  |  |  |
-| <sup>**</sup>Die Eisenbahnstrecke zwischen Halmeu und Chop (Ukraine) von ungefähr 70 km Länge kann sowohl als Schmalspur- als auch Normalspurbahn befahren werden. Das<br>Auswechseln der Wagen oder der Radsätze/Drehgestelle ist deshalb nicht erforderlich. |  |  |  |
-| <sup>***</sup>Umschlagstelle ohne Grenzübergang |  |  |  |
-| <sup>****</sup>Kein Grenzübergangspunkt |  |  |  |
+| <sup>*</sup> Erfolgen die Radsatzwechsel oder das Umladen von Ladeeinheiten auf Güterwagen mit anderer Spurweite nur in einem Bahnhof, so ist dieser Bahnhof unterstrichen. Erfolgen die Radsatzwechsel und das Umladen von Ladeeinheiten auf Güterwagen gleichzeitig in bestimmten Bahnhöfen, so sind beide Bahnhöfe aufgeführt. |  |  |  |
+| <sup>**</sup> Die Eisenbahnstrecke zwischen Halmeu und Chop (Ukraine) von ungefähr 70 km Länge kann sowohl als Schmalspur- als auch Normalspurbahn befahren werden. Das<br>Auswechseln der Wagen oder der Radsätze/Drehgestelle ist deshalb nicht erforderlich. |  |  |  |
+| <sup>***</sup> Umschlagstelle ohne Grenzübergang |  |  |  |
+| <sup>****</sup> Kein Grenzübergangspunkt |  |  |  |
 
 *Anmerkung:* Spurwechselbahnhöfe sind gleichzeitig auch Grenzübergangspunkte.
 
@@ -1644,7 +1743,7 @@ Anlage IV
 | Zuggewicht | 1200 t | 1500 t |
 | Radsatzlast (Güterwagen) | 20 t | 20 t |
 |  |  | (22,5 t bei einer<br>Geschwindigkeit<br>von 100 km/h) |
-| * | Diese Werte sollen ungefähr bis zum Jahr 2000 erreicht sein. Die Erfüllung höherer Anforderungen zu einem früheren Zeitpunkt wird hierbei nicht ausgeschlossen, solange diese die internationale Entwicklung des kombinierten Verkehrs nicht beeinträchtigen. |  |
+| * Diese Werte sollen ungefähr bis zum Jahr 2000 erreicht sein. Die Erfüllung höherer Anforderungen zu einem früheren Zeitpunkt wird hierbei nicht ausgeschlossen, solange diese die internationale Entwicklung des kombinierten Verkehrs nicht beeinträchtigen. |  |  |
 
 Können Direktzüge nicht eingesetzt werden, so sollen die Züge möglichst nur aus wenigen Wagengruppen bestehen mit gleichem Bestimmungsort für Güterwagen einer Wagengruppe. Unterwegshalte aus betrieblichen Gründen oder für Grenzkontrollen sind möglichst zu vermeiden.
 
@@ -1712,7 +1811,7 @@ d) Fährschiffverbindungen/häfen
 - – Verbleiben die Ladeeinheiten während der Überfahrt auf den Güterwagen, so müssen die Fährschiffe leicht zugänglich, und zeitraubende Rangiervorgänge dürfen nicht notwendig sein. Ladebegrenzungslinie, Radsatzlast usw. sollen mit den in Anlage III aufgeführten Ausbauwerten für Eisenbahnlinien übereinstimmen.
 - – Muss die Umladung der Ladeeinheiten ohne Güterwagen erfolgen, so sollten für die möglicherweise notwendige Beförderung auf der Strasse zwischen Fähr‑ und Eisenbahnterminal kurze Entfernungen und gute Strassenverbindungen zur Verfügung stehen.
 
-Geltungsbereich vom 19. August 2008
+Geltungsbereich am 30. Juni 2023
 
 | Vertragsstaaten | Ratifikation <br>Beitritt (B) <br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -1746,19 +1845,20 @@ Geltungsbereich vom 19. August 2008
 | Slowenien | 1. November | 1994 B | 30. Januar | 1995 |
 | Tschechische Republik | 2. Juni | 1993 N | 20. November | 1994 |
 | Türkei | 4. September | 1996 | 3. Dezember | 1996 |
+| Turkmenistan | 31. August | 2020 B | 29. November | 2020 |
 | Ukraine* | 23. Dezember | 2005 B | 23. März | 2006 |
 | Ungarn | 4. Februar | 1994 | 5. Mai | 1994 |
 | * Vorbehalte und Erklärungen. |  |  |  |  |
-| Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: <br>http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, <br>3003 Bern, bezogen werden. |  |  |  |  |
 | <sup>a</sup> Für das Königreich Europa. |  |  |  |  |
 
-[^1]: Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
-[^2]: AS 1993 2837
-[^3]: SR 0.120
+[^1]: AS 1993 2837
+[^2]: SR 0.120
+[^3]: Fassung gemäss Änd. vom 18. März 2008 angenommen anlässlich der 49. Sitzung der Arbeitsgruppe, in Kraft seit 10. Dez. 2009 (AS 2014 649).
 [^4]: Fassung gemäss Änd. vom 18. März 2008 angenommen anlässlich der 49. Sitzung der Arbeitsgruppe, in Kraft seit 10. Dez. 2009 (AS 2014 649).
 [^5]: Fassung gemäss Änd. vom 18. März 2008 angenommen anlässlich der 49. Sitzung der Arbeitsgruppe, in Kraft seit 10. Dez. 2009 (AS 2014 649).
-[^6]: Fassung gemäss Änd. vom 18. März 2008 angenommen anlässlich der 49. Sitzung der Arbeitsgruppe, in Kraft seit 10. Dez. 2009 (AS 2014 649).
-[^7]: SR 0.111
+[^6]: SR 0.111
+[^7]: * Allgemeine Anmerkung und Erläuterung der Liniennummern und verwendeten Symbole siehe erste Seite der Anlage I.
 [^8]: * Allgemeine Anmerkung und Erläuterung der Liniennummern und verwendeten Symbole siehe erste Seite der Anlage I.
 [^9]: * Allgemeine Anmerkung und Erläuterung der Liniennummern und verwendeten Symbole siehe erste Seite der Anlage I.
 [^10]: * Allgemeine Anmerkung und Erläuterung der Liniennummern und verwendeten Symbole siehe erste Seite der Anlage I.
@@ -1772,5 +1872,4 @@ Geltungsbereich vom 19. August 2008
 [^18]: * Allgemeine Anmerkung und Erläuterung der Liniennummern und verwendeten Symbole siehe erste Seite der Anlage I.
 [^19]: * Allgemeine Anmerkung und Erläuterung der Liniennummern und verwendeten Symbole siehe erste Seite der Anlage I.
 [^20]: * Allgemeine Anmerkung und Erläuterung der Liniennummern und verwendeten Symbole siehe erste Seite der Anlage I.
-[^21]: * Allgemeine Anmerkung und Erläuterung der Liniennummern und verwendeten Symbole siehe erste Seite der Anlage I.
-[^22]: Hinter jedem Grenzübergangspunkt ist die zuständige Eisenbahnverwaltung in Klammern angegeben. Ist nur ein Bahnhof aufgeführt, so wird er von beiden Verwaltungen gemeinsam benutzt.
+[^21]: Hinter jedem Grenzübergangspunkt ist die zuständige Eisenbahnverwaltung in Klammern angegeben. Ist nur ein Bahnhof aufgeführt, so wird er von beiden Verwaltungen gemeinsam benutzt.
