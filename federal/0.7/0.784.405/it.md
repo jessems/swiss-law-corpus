@@ -4,8 +4,8 @@ sr: "0.784.405"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/1877_1877_1877"
 title: "Convenzione europea del 5 maggio 1989 sulla televisione transfrontaliera (con All.)"
 lang: "it"
-version: "2013-07-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1877_1877_1877/20130710/it/xml/fedlex-data-admin-ch-eli-cc-1989-1877_1877_1877-20130710-it-xml-6.xml"
+version: "2023-06-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1877_1877_1877/20230630/it/xml/fedlex-data-admin-ch-eli-cc-1989-1877_1877_1877-20230630-it-xml-14.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione europea<br>sulla televisione transfrontaliera[^1]
 
 Conclusa a Strasburgo il 5 maggio 1989<br>Firmata dalla Svizzera il 5 maggio 1989<br>Applicata provvisoriamente dalla Svizzera dal 5 maggio 1989<br>Approvata dall’Assemblea federale il 21 giugno 1991<sup>[^2]</sup><br>Ratificata con strumento depositato dalla Svizzera il 9 ottobre 1991<br>Entra in vigore per la Svizzera il 1° maggio 1993
 
-(Stato 10 luglio 2013)
+(Stato 30 giugno 2023)
 
 *Preambolo*
 
@@ -518,7 +518,7 @@ Allegato
 
 10. Ogni Parte in causa sostiene le spese relative all’arbitro da essa nominato; <br>queste Parti sostengono, in misura uguale, le spese dell’altro arbitro, così come le altre spese relative all’arbitrato.
 
-Campo d’applicazione il 10 luglio 2013
+Campo d’applicazione il 30 giugno 2023
 
 | Stati partecipanti | Ratifica |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -533,11 +533,12 @@ Campo d’applicazione il 10 luglio 2013
 | Finlandia<sup>*</sup> | 18 agosto | 1994 | 1° dicembre | 1994 |
 | Francia<sup>*</sup> | 21 ottobre | 1994 | 1° febbraio | 1995 |
 | Germania | 22 luglio | 1994 | 1° novembre | 1994 |
+| Islanda | 20 gennaio | 2023 | 1° maggio | 2023 |
 | Italia | 12 febbraio | 1992 | 1° maggio | 1993 |
 | Lettonia<sup>*</sup> | 26 giugno | 1998 | 1° ottobre | 1998 |
 | Liechtenstein<sup>*</sup> | 12 luglio | 1999 | 1° novembre | 1999 |
 | Lituania | 27 settembre | 2000 | 1° gennaio | 2001 |
-| Macedonia<sup>*</sup> | 18 novembre | 2003 | 1° marzo | 2004 |
+| Macedonia del Nord<sup>*</sup> | 18 novembre | 2003 | 1° marzo | 2004 |
 | Malta | 21 gennaio | 1993 | 1° maggio | 1993 |
 | Moldova<sup>*</sup> | 26 marzo | 2003 | 1° luglio | 2003 |
 | Montenegro | 26 febbraio | 2008 | 1° giugno | 2008 |
@@ -545,6 +546,7 @@ Campo d’applicazione il 10 luglio 2013
 | Polonia | 7 settembre | 1990 | 1° maggio | 1993 |
 | Portogallo | 30 maggio | 2002 | 1° settembre | 2002 |
 | Regno Unito | 9 ottobre | 1991 | 1° maggio | 1993 |
+| Gibilterra | 1° dicembre | 2019 | 1° dicembre | 2019 |
 | Guernesey | 2 settembre | 1994 | 1° gennaio | 1995 |
 | Jersey | 2 settembre | 1994 | 1° gennaio | 1995 |
 | Romania<sup>*</sup> | 13 luglio | 2004 | 1° novembre | 2004 |
@@ -558,7 +560,7 @@ Campo d’applicazione il 10 luglio 2013
 | Turchia | 21 gennaio | 1994 | 1° maggio | 1994 |
 | Ucraina<sup>*</sup> | 26 marzo | 2009 | 1° luglio | 2009 |
 | Ungheria<sup>*</sup> | 2 settembre | 1996 | 1° gennaio | 1997 |
-| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. <br>Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. <br>Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 Riserve e dichiarazioni
 
