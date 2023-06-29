@@ -4,8 +4,8 @@ sr: "0.741.101"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/478_478_478"
 title: "Accord européen du 1<sup>er</sup> mai 1971 complétant la Convention sur la circulation routière ouverte à la signature à Vienne le 8 novembre 1968 (avec annexe)"
 lang: "fr"
-version: "2014-03-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/478_478_478/20140313/fr/xml/fedlex-data-admin-ch-eli-cc-1993-478_478_478-20140313-fr-xml-2.xml"
+version: "2023-06-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/478_478_478/20230630/fr/xml/fedlex-data-admin-ch-eli-cc-1993-478_478_478-20230630-fr-xml-10.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accord européen<br>complétant la Convention sur la circulation routière<br>ou
 
 Conclu à Genève le 1<sup>er</sup> mai 1971<br>Approuvé par l’Assemblée fédérale le 15 décembre 1978[^1]<br>Instrument de ratification déposé par la Suisse le 11 décembre 1991<br>Entré en vigueur pour la Suisse le Il décembre 1992
 
-(Etat le 13 mars 2014)
+(État le 30 juin 2023)
 
 Les Parties contractantes,
 
@@ -33,7 +33,7 @@ Sont convenues de ce qui suit:
 
 <sup>1.</sup> Les Parties contractantes, Parties à la Convention sur la circulation routière ouverte à la signature à Vienne le 8 novembre 1968 prendront les mesures appropriées pour que les règles de circulation en vigueur sur leur territoire soient, quant à leur substance, en conformité avec les dispositions de l’annexe au présent Accord.
 
-<sup>2.</sup> A condition qu’elles ne soient sur aucun point incompatibles avec les dispositions de l’annexe au présent Accord,
+<sup>2.</sup> À condition qu’elles ne soient sur aucun point incompatibles avec les dispositions de l’annexe au présent Accord,
 
 - a) ces règles peuvent ne pas reprendre celles de ces dispositions qui s’appliquent à des situations ne se présentant pas sur le territoire des Parties contractantes en cause;
 - b) ces règles peuvent contenir des dispositions non prévues à cette annexe.
@@ -42,49 +42,49 @@ Sont convenues de ce qui suit:
 
 ###### Art. 2
 
-<sup>1.</sup> Le présent Accord sera ouvert jusqu’au 31 décembre 1972 à la signature des Etats qui sont signataires de la Convention sur la circulation routière ouverte à la signature à Vienne le 8 novembre 1968 ou y ont adhéré et qui sont soit membres de la Commission économique pour l’Europe des Nations Unies, soit admis à la Commission à titre consultatif conformément au paragraphe 8 du Mandat de cette Commission.
+<sup>1.</sup> Le présent Accord sera ouvert jusqu’au 31 décembre 1972 à la signature des États qui sont signataires de la Convention sur la circulation routière ouverte à la signature à Vienne le 8 novembre 1968 ou y ont adhéré et qui sont soit membres de la Commission économique pour l’Europe des Nations Unies, soit admis à la Commission à titre consultatif conformément au paragraphe 8 du Mandat de cette Commission.
 
-<sup>2.</sup> Le présent Accord est sujet à ratification, après que l’Etat aura ratifié la Convention sur la circulation routière ouverte à la signature à Vienne le 8 novembre 1968 ou y aura adhéré. Les instruments de ratification seront déposés auprès du Secrétaire général de l’Organisation des Nations Unies.
+<sup>2.</sup> Le présent Accord est sujet à ratification, après que l’État aura ratifié la Convention sur la circulation routière ouverte à la signature à Vienne le 8 novembre 1968 ou y aura adhéré. Les instruments de ratification seront déposés auprès du Secrétaire général de l’Organisation des Nations Unies.
 
-<sup>3.</sup> Le présent Accord restera ouvert à l’adhésion de tout Etat visé au paragraphe 1 du présent article et qui est Partie à la Convention sur la circulation routière ouverte à la signature à Vienne le 8 novembre 1968. Les instruments d’adhésion seront déposés auprès du Secrétaire général.
+<sup>3.</sup> Le présent Accord restera ouvert à l’adhésion de tout État visé au paragraphe 1 du présent article et qui est Partie à la Convention sur la circulation routière ouverte à la signature à Vienne le 8 novembre 1968. Les instruments d’adhésion seront déposés auprès du Secrétaire général.
 
 ###### Art. 3
 
-<sup>1.</sup> Tout Etat pourra, au moment où il signera ou ratifiera le présent Accord ou y adhérera, ou à tout moment ultérieur, déclarer par notification adressée au Secrétaire général que l’Accord devient applicable à tous les territoires ou à l’un quelconque d’entre eux dont il assure les relations internationales. L’Accord deviendra applicable au territoire ou aux territoires désigné(s) dans la notification trente jours après la date à laquelle le Secrétaire général aura reçu cette notification ou à la date d’entrée en vigueur de l’Accord pour l’Etat adressant la notification, si cette date est postérieure à la précédente.
+<sup>1.</sup> Tout État pourra, au moment où il signera ou ratifiera le présent Accord ou y adhérera, ou à tout moment ultérieur, déclarer par notification adressée au Secrétaire général que l’Accord devient applicable à tous les territoires ou à l’un quelconque d’entre eux dont il assure les relations internationales. L’Accord deviendra applicable au territoire ou aux territoires désigné(s) dans la notification trente jours après la date à laquelle le Secrétaire général aura reçu cette notification ou à la date d’entrée en vigueur de l’Accord pour l’État adressant la notification, si cette date est postérieure à la précédente.
 
-<sup>2.</sup> Tout Etat qui aura fait une déclaration en vertu du paragraphe 1 du présent article pourra à toute date ultérieure, par notification adressée au Secrétaire général, déclarer que l’Accord cessera d’être applicable au territoire désigné dans la notification et l’Accord cessera d’être applicable audit territoire un an après la date de réception de cette notification par le Secrétaire général.
+<sup>2.</sup> Tout État qui aura fait une déclaration en vertu du paragraphe 1 du présent article pourra à toute date ultérieure, par notification adressée au Secrétaire général, déclarer que l’Accord cessera d’être applicable au territoire désigné dans la notification et l’Accord cessera d’être applicable audit territoire un an après la date de réception de cette notification par le Secrétaire général.
 
 ###### Art. 4
 
 <sup>1.</sup> Le présent Accord entrera en vigueur douze mois après la date du dépôt du dixième instrument de ratification ou d’adhésion.
 
-<sup>2.</sup> Pour chaque Etat qui ratifiera le présent Accord ou y adhérera après le dépôt du dixième instrument de ratification ou d’adhésion, l’Accord entrera en vigueur douze mois après la date du dépôt, par cet Etat, de son instrument de ratification ou d’adhésion.
+<sup>2.</sup> Pour chaque État qui ratifiera le présent Accord ou y adhérera après le dépôt du dixième instrument de ratification ou d’adhésion, l’Accord entrera en vigueur douze mois après la date du dépôt, par cet État, de son instrument de ratification ou d’adhésion.
 
 <sup>3.</sup> Si la date d’entrée en vigueur résultant des paragraphes 1 et 2 du présent article est antérieure à celle résultant de l’application de l’Article 47 de la Convention sur la circulation routière ouverte à la signature à Vienne le 8 novembre 1968, c’est à cette dernière date que le présent Accord entrera en vigueur au sens du paragraphe 1 du présent article.
 
 ###### Art. 5
 
-A son entrée en vigueur, le présent Accord abrogera et remplacera, dans les relations entre les Parties contractantes, les dispositions concernant la circulation routière contenues dans l’Accord européen complétant la Convention sur la circulation routière et le Protocole relatif à la signalisation routière de 1949, signé à Genève le 16 septembre 1950 et l’Accord européen portant application de l’Article 23 de la Convention de 1949 sur la circulation routière, concernant les dimensions et poids des véhicules admis à circuler sur certaines routes des Parties contractantes, en date du 16 septembre 1950.
+À son entrée en vigueur, le présent Accord abrogera et remplacera, dans les relations entre les Parties contractantes, les dispositions concernant la circulation routière contenues dans l’Accord européen complétant la Convention sur la circulation routière et le Protocole relatif à la signalisation routière de 1949, signé à Genève le 16 septembre 1950 et l’Accord européen portant application de l’Article 23 de la Convention de 1949 sur la circulation routière, concernant les dimensions et poids des véhicules admis à circuler sur certaines routes des Parties contractantes, en date du 16 septembre 1950.
 
 ###### Art. 6
 
-<sup>1.</sup> Après une période de douze mois, à dater de l’entrée en vigueur du présent Accord, toute Partie contractante pourra proposer un ou plusieurs amendements à l’Accord. Le texte de toute proposition d’amendement, accompagné d’un exposé des motifs, sera adressé au Secrétaire général qui le communiquera à toutes les Parties contractantes. Les Parties contractantes auront la possibilité de lui faire savoir dans le délai de douze mois suivant la date de cette communication: a) si elles acceptent l’amendement, ou b) si elles le rejettent, ou c) si elles désirent qu’une conférence soit convoquée pour l’examiner. Le Secrétaire général transmettra également le texte de l’amendement proposé aux autres Etats visés à l’article 2 du présent Accord.
+<sup>1.</sup> Après une période de douze mois, à dater de l’entrée en vigueur du présent Accord, toute Partie contractante pourra proposer un ou plusieurs amendements à l’Accord. Le texte de toute proposition d’amendement, accompagné d’un exposé des motifs, sera adressé au Secrétaire général qui le communiquera à toutes les Parties contractantes. Les Parties contractantes auront la possibilité de lui faire savoir dans le délai de douze mois suivant la date de cette communication: a) si elles acceptent l’amendement, ou b) si elles le rejettent, ou c) si elles désirent qu’une conférence soit convoquée pour l’examiner. Le Secrétaire général transmettra également le texte de l’amendement proposé aux autres États visés à l’article 2 du présent Accord.
 
 - 2. a) Toute proposition d’amendement qui aura été communiquée conformément aux dispositions du paragraphe 1 du présent article sera réputée acceptée si, dans le délai de douze mois susmentionné, moins du tiers des Parties contractantes informent le Secrétaire général soit qu’elles rejettent l’amendement, soit qu’elles désirent qu’une conférence soit convoquée pour l’examiner. Le Secrétaire général notifiera à toutes les Parties contractantes toute acceptation ou tout rejet de l’amendement proposé et toute demande de convocation d’une conférence. Si le nombre total des rejets et des demandes reçus pendant le délai spécifié de douze mois est inférieur au tiers du nombre total des Parties contractantes, le Secrétaire général notifiera à toutes les Parties contractantes que l’amendement entrera en vigueur six mois après l’expiration du délai de douze mois spécifié au paragraphe 1 du présent article pour toutes les Parties contractantes, à l’exception de celles qui, pendant le délai spécifié, ont rejeté l’amendement ou demandé la convocation d’une conférence pour l’examiner.
 - b) Toute Partie contractante qui, pendant ledit délai de douze mois, aura rejeté une proposition d’amendement ou demandé la convocation d’une conférence pour l’examiner, pourra, à tout moment après l’expiration de ce délai, notifier au Secrétaire général qu’elle accepte l’amendement, et le Secrétaire général communiquera cette notification à toutes les autres Parties contractantes. L’amendement entrera en vigueur pour la Partie contractante qui aura notifié son acceptation, six mois après la date à laquelle le Secrétaire général aura reçu la notification.
 
 <sup>3.</sup> Si un amendement proposé n’a pas été accepté conformément au paragraphe 2 du présent article et si, dans le délai de douze mois spécifié au paragraphe 1 du présent article, moins de la moitié du nombre total des Parties contractantes informent le Secrétaire général qu’elles rejettent l’amendement proposé et si un tiers au moins du nombre total des Parties contractantes, mais pas moins de cinq, l’informent qu’elles l’acceptent ou qu’elles désirent qu’une conférence soit réunie pour l’examiner, le Secrétaire général convoquera une conférence en vue d’examiner l’amendement proposé ou toute autre proposition dont il serait saisi en vertu du paragraphe 4 du présent article.
 
-<sup>4.</sup> Si une conférence est convoquée conformément aux dispositions du paragraphe 3 du présent article, le Secrétaire général y invitera toutes les Parties contractantes et les autres Etats visés à l’article 2 du présent Accord. Il demandera à tous les Etats invités à la Conférence de lui présenter, au plus tard six mois avant sa date d’ouverture, toutes propositions qu’ils souhaiteraient voir examiner également par ladite Conférence en plus de l’amendement proposé, et il communiquera ces propositions, trois mois au moins avant la date d’ouverture de la Conférence, à tous les Etats invités à la Conférence.
+<sup>4.</sup> Si une conférence est convoquée conformément aux dispositions du paragraphe 3 du présent article, le Secrétaire général y invitera toutes les Parties contractantes et les autres États visés à l’article 2 du présent Accord. Il demandera à tous les États invités à la Conférence de lui présenter, au plus tard six mois avant sa date d’ouverture, toutes propositions qu’ils souhaiteraient voir examiner également par ladite Conférence en plus de l’amendement proposé, et il communiquera ces propositions, trois mois au moins avant la date d’ouverture de la Conférence, à tous les États invités à la Conférence.
 
-- 5. a) Tout amendement au présent Accord sera réputé accepté s’il a été adopté à la majorité des deux tiers des Etats représentés à la Conférence, à condition que cette majorité groupe au moins les deux tiers des Parties contractantes représentées à la Conférence. Le Secrétaire général notifiera à toutes les Parties contractantes l’adoption de l’amendement et celui-ci entrera en vigueur douze mois après la date de cette notification pour toutes les Parties contractantes, à l’exception de celles qui, durant ce délai, auront notifié au Secrétaire général qu’elles rejettent l’amendement.
+- 5. a) Tout amendement au présent Accord sera réputé accepté s’il a été adopté à la majorité des deux tiers des États représentés à la Conférence, à condition que cette majorité groupe au moins les deux tiers des Parties contractantes représentées à la Conférence. Le Secrétaire général notifiera à toutes les Parties contractantes l’adoption de l’amendement et celui-ci entrera en vigueur douze mois après la date de cette notification pour toutes les Parties contractantes, à l’exception de celles qui, durant ce délai, auront notifié au Secrétaire général qu’elles rejettent l’amendement.
 - b) Toute Partie contractante qui aura rejeté un amendement pendant ledit délai de douze mois pourra, à tout moment, notifier au Secrétaire général qu’elle l’accepte et le Secrétaire général communiquera cette notification à toutes les autres Parties contractantes. L’amendement entrera en vigueur pour la Partie contractante qui aura notifié son acceptation six mois après la date à laquelle le Secrétaire général aura reçu la notification ou à la fin dudit délai de douze mois, si la date en est postérieure à la précédente.
 
 <sup>6.</sup> Si la proposition d’amendement n’est pas réputée acceptée conformément au paragraphe 2 du présent article, et si les conditions prescrites au paragraphe 3 du présent article pour la convocation d’une conférence ne sont pas réunies, la proposition d’amendement sera réputée rejetée.
 
 <sup>7.</sup> Indépendamment de la procédure d’amendement prévue aux paragraphes 1 à 6 du présent article, l’annexe du présent Accord peut être modifiée par accord entre les administrations compétentes de toutes les Parties contractantes. Si l’administration d’une Partie contractante a déclaré que son droit national oblige à subordonner son accord à l’obtention d’une autorisation spéciale à cet effet ou à l’approbation d’un organe législatif, le consentement de l’administration compétente de la Partie contractante en cause à la modification de l’annexe ne sera considéré comme donné qu’au moment où cette administration aura déclaré au Secrétaire général que les autorisations ou les approbations requises ont été obtenues. L’accord entre les administrations compétentes pourra prévoir que, pendant une période transitoire, les anciennes dispositions de l’annexe resteront en vigueur, en tout ou en partie, simultanément avec les nouvelles. Le Secrétaire général fixera la date d’entrée en vigueur des nouvelles dispositions.
 
-<sup>8.</sup> Chaque Etat, au moment où il signera ou ratifiera le présent Accord, ou y adhérera, notifiera au Secrétaire général les nom et adresse de son administration compétente pour donner l’accord prévu au paragraphe 7 du présent article.
+<sup>8.</sup> Chaque État, au moment où il signera ou ratifiera le présent Accord, ou y adhérera, notifiera au Secrétaire général les nom et adresse de son administration compétente pour donner l’accord prévu au paragraphe 7 du présent article.
 
 ###### Art. 7
 
@@ -106,15 +106,15 @@ Aucune disposition du présent Accord ne sera interprétée comme interdisant à
 
 ###### Art. 11
 
-<sup>1.</sup> Tout Etat pourra, au moment où il signera le présent Accord ou déposera son instrument de ratification ou d’adhésion, déclarer qu’il ne se considère pas lié par l’article 9 du présent Accord. Les autres Parties contractantes ne seront pas liées par l’article 9 vis-à-vis de l’une quelconque des Parties contractantes qui aura fait une telle déclaration.
+<sup>1.</sup> Tout État pourra, au moment où il signera le présent Accord ou déposera son instrument de ratification ou d’adhésion, déclarer qu’il ne se considère pas lié par l’article 9 du présent Accord. Les autres Parties contractantes ne seront pas liées par l’article 9 vis-à-vis de l’une quelconque des Parties contractantes qui aura fait une telle déclaration.
 
 <sup>2.</sup> Les réserves au présent Accord, autres que la réserve prévue au paragraphe 1 du présent article, sont autorisées à condition qu’elles soient formulées par écrit et, si elles ont été formulées avant le dépôt de l’instrument de ratification ou d’adhésion, qu’elles soient confirmées dans ledit instrument.
 
-<sup>3.</sup> Tout Etat, au moment où il déposera son instrument de ratification du présent Accord ou d’adhésion à celui-ci, notifiera par écrit au Secrétaire général dans quelle mesure les réserves qu’il aurait formulées à la Convention sur la circulation routière ouverte à la signature à Vienne le 8 novembre 1968 s’appliquent au présent Accord. Celles de ces réserves qui n’auraient pas fait l’objet de la notification faite au moment du dépôt de l’instrument de ratification du présent Accord ou d’adhésion à celui-ci seront réputées ne pas s’appliquer au présent Accord.
+<sup>3.</sup> Tout État, au moment où il déposera son instrument de ratification du présent Accord ou d’adhésion à celui-ci, notifiera par écrit au Secrétaire général dans quelle mesure les réserves qu’il aurait formulées à la Convention sur la circulation routière ouverte à la signature à Vienne le 8 novembre 1968 s’appliquent au présent Accord. Celles de ces réserves qui n’auraient pas fait l’objet de la notification faite au moment du dépôt de l’instrument de ratification du présent Accord ou d’adhésion à celui-ci seront réputées ne pas s’appliquer au présent Accord.
 
-<sup>4.</sup> Le Secrétaire général communiquera les réserves et notifications faites en application du présent article, à tous les Etats visés à l’article 2 du présent Accord.
+<sup>4.</sup> Le Secrétaire général communiquera les réserves et notifications faites en application du présent article, à tous les États visés à l’article 2 du présent Accord.
 
-<sup>5.</sup> Tout Etat qui aura fait une déclaration, une réserve ou une notification en vertu du présent article pourra, à tout moment, la retirer par notification adressée au Secrétaire général.
+<sup>5.</sup> Tout État qui aura fait une déclaration, une réserve ou une notification en vertu du présent article pourra, à tout moment, la retirer par notification adressée au Secrétaire général.
 
 <sup>6.</sup> Toute réserve faite conformément au paragraphe 2 ou notifiée conformément au paragraphe 3 du présent article
 
@@ -123,7 +123,7 @@ Aucune disposition du présent Accord ne sera interprétée comme interdisant à
 
 ###### Art. 12
 
-Outre les déclarations, notifications et communications prévues aux articles 6 et 11 du présent Accord, le Secrétaire général notifiera aux Parties contractantes et aux autres Etats visés à l’article 2:
+Outre les déclarations, notifications et communications prévues aux articles 6 et 11 du présent Accord, le Secrétaire général notifiera aux Parties contractantes et aux autres États visés à l’article 2:
 
 - a) les signatures, ratifications et adhésions au titre de l’article 2;
 - b) les notifications et déclarations au titre de l’article 3;
@@ -134,13 +134,13 @@ Outre les déclarations, notifications et communications prévues aux articles 6
 
 ###### Art. 13
 
-Après le 31 décembre 1972, l’original du présent Accord sera déposé auprès du Secrétaire général de l’Organisation des Nations Unies, qui en transmettra des copies certifiées conformes à tous les Etats visés à l’article 2 du présent Accord.
+Après le 31 décembre 1972, l’original du présent Accord sera déposé auprès du Secrétaire général de l’Organisation des Nations Unies, qui en transmettra des copies certifiées conformes à tous les États visés à l’article 2 du présent Accord.
 
 *En foi de quoi,* les soussignés, à ce dûment autorisés, ont signé le présent Accord.
 
 Fait à Genève, le premier mai mil neuf cent soixante et onze, en un seul exemplaire, en langues anglaise, française et russe, les trois textes faisant également foi.
 
-(Suivent les signatures)
+*(Suivent les signatures)*
 
 Annexe
 
@@ -301,7 +301,7 @@ Paragraphe 4, alinéa b)
 
 Cet alinéa se lira comme suit:
 
-«Dans les Etats où le sens de la circulation est à gauche, la priorité aux intersections est réglée par un signal routier ou par une marque routière.»
+«Dans les États où le sens de la circulation est à gauche, la priorité aux intersections est réglée par un signal routier ou par une marque routière.»
 
 Paragraphe additionnel à insérer immédiatement <br>après le paragraphe 7 de cet article
 
@@ -372,7 +372,7 @@ Cet alinéa se lira comme suit:
 
 «Tout arrêt et tout stationnement d’un véhicule sont interdits sur la chaussée:
 
-- i) A moins de 5 m des passages pour piétons et des passages pour cyclistes, sur les passages pour piétons, sur les passages pour cyclistes et sur les passages à niveau.
+- i) À moins de 5 m des passages pour piétons et des passages pour cyclistes, sur les passages pour piétons, sur les passages pour cyclistes et sur les passages à niveau.
 - ii) sur les voies de tramways ou de trains sur route ou près de ces voies, lorsque la circulation de ces tramways ou de ces trains pourrait de ce fait se trouver entravée;»
 
 Texte additionnel à insérer immédiatement après le point ii) de cet alinéa
@@ -403,7 +403,7 @@ Paragraphe additionnel à insérer à la fin de cet article
 Ce paragraphe se lira comme suit:
 
 - «a) Les législations nationales peuvent autoriser les personnes n’ayant qu’une mobilité restreinte à garer leur véhicule sur les voies publiques où le stationnement est autrement interdit, ou au-delà du temps spécifié dans les endroits où la durée de stationnement est restreinte.
-- b) Les Etats peuvent délivrer aux handicapés n’ayant qu’une mobilité restreinte un document portant au moins le symbole international des handicapés et le nom du titulaire. Ce document sera montré, selon qu’il conviendra, lorsque le handicapé fait usage des facilités visées à l’alinéa a) ci-dessus. Les Parties contractantes reconnaîtront la validité de tels documents délivrés par d’autres Parties contractantes et autoriseront les titulaires de ces documents à utiliser les facilités visées à l’alinéa a) ci-dessus.»
+- b) Les États peuvent délivrer aux handicapés n’ayant qu’une mobilité restreinte un document portant au moins le symbole international des handicapés et le nom du titulaire. Ce document sera montré, selon qu’il conviendra, lorsque le handicapé fait usage des facilités visées à l’alinéa a) ci-dessus. Les Parties contractantes reconnaîtront la validité de tels documents délivrés par d’autres Parties contractantes et autoriseront les titulaires de ces documents à utiliser les facilités visées à l’alinéa a) ci-dessus.»
 
 19. Ad article 25 de la Convention (Autoroutes et routes de caractère similaire)
 
@@ -462,106 +462,15 @@ Ce paragraphe se lira comme suit:
 
 Ces articles se liront comme suit:
 
-# «Article 27<sup>bis</sup>Règles spéciales applicables dans les zones résidentielles signalées comme telles
+*«Article 27**<sup>bis</sup>*Règles spéciales applicables dans les zones résidentielles signalées comme tellesDans une zone résidentielle signalée comme telle:a) Les piétons peuvent utiliser toute la largeur de la route. Les jeux sont autorisés;b) Les conducteurs doivent circuler à une vitesse très réduite, qui est fixée par la législation nationale et qui ne peut en aucun cas être supérieure à 20 km/h (12 miles);c) Les conducteurs ne doivent pas mettre les piétons en danger ni les gêner. Si nécessaire, ils doivent s’arrêter;d) Les piétons ne doivent pas entraver la circulation des conducteurs sans nécessité;e) Le stationnement est interdit, sauf aux emplacements où une signalisation le permet;f) Aux intersections, les usagers de la route venant d’une »zone résidentielle« doivent céder le passage aux autres usagers, sauf dispositions contraires prévues dans la législation nationale.
 
-Dans une zone résidentielle signalée comme telle:
+*Article 27**<sup>ter</sup>*Zones piétonnesLes législations nationales peuvent prévoir des zones piétonnes comprenant une ou plusieurs routes réservées à la circulation des piétons et préciser les conditions d’admission exceptionnelle des véhicules.
 
-- a) Les piétons peuvent utiliser toute la largeur de la route. Les jeux sont autorisés;
-- b) Les conducteurs doivent circuler à une vitesse très réduite, qui est fixée par la législation nationale et qui ne peut en aucun cas être supérieure à 20 km/h (12 miles);
-- c) Les conducteurs ne doivent pas mettre les piétons en danger ni les gêner. Si nécessaire, ils doivent s’arrêter;
-- d) Les piétons ne doivent pas entraver la circulation des conducteurs sans nécessité;
-- e) Le stationnement est interdit, sauf aux emplacements où une signalisation le permet;
-- f) Aux intersections, les usagers de la route venant d’une »zone résidentielle« doivent céder le passage aux autres usagers, sauf dispositions contraires prévues dans la législation nationale.
+*Article 27**<sup>quater</sup>*Règle spéciale applicable aux personnes travaillant sur la chaussée ou en bordure de la routeLes personnes effectuant des travaux de construction ou d’entretien sur les routes doivent porter des vêtements fluorescents et réfléchissants les rendant très visibles de jour comme de nuit.»21. Ad article 29 de la Convention (Véhicules sur rails)Paragraphe 2Ce paragraphe se lira comme suit:«Des règles spéciales différentes de celles qui sont définies au Chapitre Il de la Convention pourront être adoptées pour la circulation sur route des véhicules se déplaçant sur rails. Toutefois, de telles règles ne pourront être contraires aux dispositions du paragraphe 7 de l’article 18 de la Convention.»Paragraphe additionnel à insérer à la fin de cet articleCe paragraphe se lira comme suit:«Le dépassement des véhicules sur rails, en mouvement ou à l’arrêt, dont la voie est établie sur la chaussée se fait du côté correspondant au sens de la circulation. Si le croisement et le dépassement ne peuvent s’effectuer du côté correspondant au sens de la circulation, en raison de l’exiguïté du passage, ces manœuvres peuvent se faire du côté opposé au côté correspondant au sens de la circulation, à condition de ne pas gêner ni mettre en danger les usagers circulant en sens inverse. Sur les chaussées à sens unique, le dépassement peut se faire du côté opposé au côté correspondant au sens de la circulation lorsque les nécessités de la circulation le justifient.»22. Ad article 30 de la Convention (Chargement des véhicules)Paragraphe 4Ce paragraphe se lira comme suit:«Les chargements dépassant du véhicule vers l’avant, vers l’arrière ou sur les côtés doivent être signalés de façon bien visible dans tous les cas où leurs contours risquent de n’être pas perçus des conducteurs des autres véhicules; entre la tombée de la nuit et le lever du jour, ainsi qu’aux autres moments où la visibilité est insuffisante, cette signalisation doit être faite à l’avant par un feu blanc et un dispositif réfléchissant blanc et à l’arrière par un feu rouge et un dispositif réfléchissant rouge. Plus particulièrement, sur les véhicules à moteur et leurs remorques:a) Les chargements dépassant de plus d’un mètre l’extrémité du véhicule vers l’arrière ou vers l’avant doivent toujours être signalés.b) Les chargements dépassant de plus d’un mètre vers l’arrière l’extrémité du véhicule doivent être signalés par un panneau carré ou triangulaire d’au moins 0,40 m de côté, fixé à l’extrémité du chargement, de manière à être constamment dans un plan vertical perpendiculaire au plan longitudinal médian du véhicule, ou par un dispositif tridimensionnel (pyramidal, prismatique ou cylindrique) suspendu à l’extrémité du chargement et ayant une surface de protection suffisante. Le panneau doit être peint en bandes alternées rouges et blanches et le dispositif tridimensionnel doit présenter des bandes alternées de couleur rouge et blanche ou des faces de couleur claire. Les parties de couleur rouge et blanche doivent être munies de rétroréflecteurs ou être pourvues d’un revêtement réflectorisé. Le point le plus haut de la plage éclairante ou réfléchissante des moyens mentionnés ci-dessus ne peut être situé à plus de 1,60 m au-dessus du niveau du sol. Le point le plus bas ne peut être situé à moins de 0,40 m au-dessus du niveau du sol.c) Pour les transports occasionnels, sur de courtes distances, la législation nationale peut prévoir une signalisation plus simple.»…24. Ad article 31 de la Convention (Comportement en cas d’accident)Paragraphe 1Alinéa additionnel à insérer à la fin de ce paragrapheCet alinéa se lira comme suit:«Lorsque l’accident n’a provoqué que des dommages matériels et si une partie lésée n’est pas présente, les personnes impliquées dans l’accident doivent autant que possible fournir, sur place, l’indication de leurs nom et adresse et, en tout cas, fournir au plus tôt ces renseignements à la partie lésée, par la voie la plus directe ou, à défaut, par l’intermédiaire de la police.»…26. Ad article 34 de la Convention (Dérogations)Paragraphe 2Ce paragraphe se lira comme suit:«Les conducteurs de véhicules prioritaires ne sont pas tenus, quand leur circulation est annoncée par les avertisseurs spéciaux du véhicule et sous réserve de ne pas mettre en danger les autres usagers de la route, de respecter tout ou partie des dispositions du Chapitre Il de la Convention, telles qu’elles peuvent avoir été modifiées par le présent Accord, autres que celles du paragraphe 2 de son article 6. Les conducteurs de ces véhicules ne peuvent mettre ces avertisseurs en action que dans les cas justifiés par l’urgence de leur mission.»27. Ad article 44 de la Convention (Conditions à remplir par les cycles et les cyclomoteurs pour être admis en circulation internationale)Paragraphe 1Alinéa additionnel à insérer à la fin de ce paragrapheCet alinéa se lira comme suit:«Sur les côtés, être munis de rétroréflecteurs jaune-auto fixés aux rayons des roues ou des dispositifs réfléchissants formant un cercle continu.»Paragraphe 2, alinéa d)Cet alinéa se lira comme suit:«d) Être munis d’un rétroréflecteur rouge à l’arrière, d’un feu émettant une lumière blanche ou jaune sélectif vers l’avant et d’un feu émettant une lumière rouge vers l’arrière;»Alinéa additionnel à insérer à la fin du paragraphe 2Cet alinéa se lira comme suit:«Être munis d’une signalisation latérale constituée soit par des rétroréflecteurs jaune-auto, soit par des dispositifs réfléchissants formant un cercle continu.»28. Ad annexe 1 de la Convention (Dérogations à l’obligation d’admettre en circulation internationale les automobiles et les remorques)Paragraphe additionnel à insérer immédiatement après le paragraphe 7 de cet articleCe paragraphe se lira comme suit:«7<sup>bis</sup> Les Parties contractantes peuvent subordonner l’admission en circulation internationale sur leurs territoires de toute automobile d’une masse maximum autorisée supérieure à 3500 kg à la présence à bord de chaînes à neige ou d’autres dispositifs également efficaces pour la conduite d’hiver.»
 
-# Article 27<sup>ter</sup>Zones piétonnes
+Champ d’application le 30 juin 2023
 
-Les législations nationales peuvent prévoir des zones piétonnes comprenant une ou plusieurs routes réservées à la circulation des piétons et préciser les conditions d’admission exceptionnelle des véhicules.
-
-# Article 27<sup>quater</sup>Règle spéciale applicable aux personnes travaillant sur la chaussée ou en bordure de la route
-
-Les personnes effectuant des travaux de construction ou d’entretien sur les routes doivent porter des vêtements fluorescents et réfléchissants les rendant très visibles de jour comme de nuit.»
-
-21. Ad article 29 de la Convention (Véhicules sur rails)
-
-Paragraphe 2
-
-Ce paragraphe se lira comme suit:
-
-«Des règles spéciales différentes de celles qui sont définies au Chapitre Il de la Convention pourront être adoptées pour la circulation sur route des véhicules se déplaçant sur rails. Toutefois, de telles règles ne pourront être contraires aux dispositions du paragraphe 7 de l’article 18 de la Convention.»
-
-Paragraphe additionnel à insérer à la fin de cet article
-
-Ce paragraphe se lira comme suit:
-
-«Le dépassement des véhicules sur rails, en mouvement ou à l’arrêt, dont la voie est établie sur la chaussée se fait du côté correspondant au sens de la circulation. Si le croisement et le dépassement ne peuvent s’effectuer du côté correspondant au sens de la circulation, en raison de l’exiguïté du passage, ces manœuvres peuvent se faire du côté opposé au côté correspondant au sens de la circulation, à condition de ne pas gêner ni mettre en danger les usagers circulant en sens inverse. Sur les chaussées à sens unique, le dépassement peut se faire du côté opposé au côté correspondant au sens de la circulation lorsque les nécessités de la circulation le justifient.»
-
-22. Ad article 30 de la Convention (Chargement des véhicules)
-
-Paragraphe 4
-
-Ce paragraphe se lira comme suit:
-
-«Les chargements dépassant du véhicule vers l’avant, vers l’arrière ou sur les côtés doivent être signalés de façon bien visible dans tous les cas où leurs contours risquent de n’être pas perçus des conducteurs des autres véhicules; entre la tombée de la nuit et le lever du jour, ainsi qu’aux autres moments où la visibilité est insuffisante, cette signalisation doit être faite à l’avant par un feu blanc et un dispositif réfléchissant blanc et à l’arrière par un feu rouge et un dispositif réfléchissant rouge. Plus particulièrement, sur les véhicules à moteur et leurs remorques:
-
-- a) Les chargements dépassant de plus d’un mètre l’extrémité du véhicule vers l’arrière ou vers l’avant doivent toujours être signalés.
-- b) Les chargements dépassant de plus d’un mètre vers l’arrière l’extrémité du véhicule doivent être signalés par un panneau carré ou triangulaire d’au moins 0,40 m de côté, fixé à l’extrémité du chargement, de manière à être constamment dans un plan vertical perpendiculaire au plan longitudinal médian du véhicule, ou par un dispositif tridimensionnel (pyramidal, prismatique ou cylindrique) suspendu à l’extrémité du chargement et ayant une surface de protection suffisante. Le panneau doit être peint en bandes alternées rouges et blanches et le dispositif tridimensionnel doit présenter des bandes alternées de couleur rouge et blanche ou des faces de couleur claire. Les parties de couleur rouge et blanche doivent être munies de rétroréflecteurs ou être pourvues d’un revêtement réflectorisé. Le point le plus haut de la plage éclairante ou réfléchissante des moyens mentionnés ci-dessus ne peut être situé à plus de 1,60 m au-dessus du niveau du sol. Le point le plus bas ne peut être situé à moins de 0,40 m au-dessus du niveau du sol.
-- c) Pour les transports occasionnels, sur de courtes distances, la législation nationale peut prévoir une signalisation plus simple.»
-
-23. …
-
-24. Ad article 31 de la Convention (Comportement en cas d’accident)
-
-Paragraphe 1
-
-Alinéa additionnel à insérer à la fin de ce paragraphe
-
-Cet alinéa se lira comme suit:
-
-«Lorsque l’accident n’a provoqué que des dommages matériels et si une partie lésée n’est pas présente, les personnes impliquées dans l’accident doivent autant que possible fournir, sur place, l’indication de leurs nom et adresse et, en tout cas, fournir au plus tôt ces renseignements à la partie lésée, par la voie la plus directe ou, à défaut, par l’intermédiaire de la police.»
-
-25. …
-
-26. Ad article 34 de la Convention (Dérogations)
-
-Paragraphe 2
-
-Ce paragraphe se lira comme suit:
-
-«Les conducteurs de véhicules prioritaires ne sont pas tenus, quand leur circulation est annoncée par les avertisseurs spéciaux du véhicule et sous réserve de ne pas mettre en danger les autres usagers de la route, de respecter tout ou partie des dispositions du Chapitre Il de la Convention, telles qu’elles peuvent avoir été modifiées par le présent Accord, autres que celles du paragraphe 2 de son article 6. Les conducteurs de ces véhicules ne peuvent mettre ces avertisseurs en action que dans les cas justifiés par l’urgence de leur mission.»
-
-27. Ad article 44 de la Convention (Conditions à remplir par les cycles et les cyclomoteurs pour être admis en circulation internationale)
-
-Paragraphe 1
-
-Alinéa additionnel à insérer à la fin de ce paragraphe
-
-Cet alinéa se lira comme suit:
-
-«Sur les côtés, être munis de rétroréflecteurs jaune-auto fixés aux rayons des roues ou des dispositifs réfléchissants formant un cercle continu.»
-
-Paragraphe 2, alinéa d)
-
-Cet alinéa se lira comme suit:
-
-- «d) Etre munis d’un rétroréflecteur rouge à l’arrière, d’un feu émettant une lumière blanche ou jaune sélectif vers l’avant et d’un feu émettant une lumière rouge vers l’arrière;»
-
-Alinéa additionnel à insérer à la fin du paragraphe 2
-
-Cet alinéa se lira comme suit:
-
-«Etre munis d’une signalisation latérale constituée soit par des rétroréflecteurs jaune-auto, soit par des dispositifs réfléchissants formant un cercle continu.»
-
-28. Ad annexe 1 de la Convention (Dérogations à l’obligation d’admettre en circulation internationale les automobiles et les remorques)
-
-Paragraphe additionnel à insérer immédiatement après le paragraphe 7 de cet article
-
-Ce paragraphe se lira comme suit:
-
-«7<sup>bis</sup> Les Parties contractantes peuvent subordonner l’admission en circulation internationale sur leurs territoires de toute automobile d’une masse maximum autorisée supérieure à 3500 kg à la présence à bord de chaînes à neige ou d’autres dispositifs également efficaces pour la conduite d’hiver.»
-
-Champ d’application le 13 mars 2014
-
-| Etats parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de <br>succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 27 octobre | 2005 A | 27 octobre | 2006 |
 | Allemagne* | 3 août | 1978 | 3 août | 1979 |
@@ -580,9 +489,10 @@ Champ d’application le 13 mars 2014
 | Italie | 2 octobre | 1996 A | 2 octobre | 1997 |
 | Kazakhstan | 21 avril | 2011 A | 21 avril | 2012 |
 | Lettonie | 7 décembre | 2001 A | 7 décembre | 2002 |
+| Liechtenstein<sup>*</sup> | 2 mars | 2020 A | 2 mars | 2021 |
 | Lituanie | 31 janvier | 1992 A | 31 janvier | 1993 |
 | Luxembourg | 25 novembre | 1975 | 7 juin | 1979 |
-| Macédoine | 20 décembre | 1999 S | 17 novembre | 1991 |
+| Macédoine du Nord | 20 décembre | 1999 S | 17 novembre | 1991 |
 | Moldova* | 25 avril | 2007 A | 25 avril | 2008 |
 | Monaco | 6 juin | 1978 A | 7 juin | 1979 |
 | Monténégro | 23 octobre | 2006 S | 3 juin | 2006 |
@@ -596,10 +506,10 @@ Champ d’application le 13 mars 2014
 | Slovénie | 6 juillet | 1992 S | 1<sup>er</sup> juin | 1991 |
 | Suède* | 25 juillet | 1985 | 25 juillet | 1986 |
 | Suisse | 11 décembre | 1991 | 11 décembre | 1992 |
+| Turkménistan | 31 août | 2020 A | 31 août | 2021 |
 | Turquie | 22 janvier | 2013 A | 22 janvier | 2014 |
 | Ukraine* | 30 décembre | 1974 A | 7 juin | 1979 |
-| * | Réserves et déclarations Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |
-| <sup>a</sup> | Pour le Royaume en Europe. |  |  |  |
+| * Réserves et déclarations.<br>Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 [^1]: Art. 1 al. 2 let. c de l’AF du 15 mars 1978 (RO 1993 400).
 [^2]: RS 0.741.10

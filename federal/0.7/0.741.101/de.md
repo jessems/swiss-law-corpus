@@ -4,8 +4,8 @@ sr: "0.741.101"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/478_478_478"
 title: "Europäisches Zusatzübereinkommen vom 1. Mai 1971 zum Übereinkommen über den Strassenverkehr, das in Wien am 8. November 1968 zur Unterzeichnung aufgelegt wurde (mit Anhang)"
 lang: "de"
-version: "2014-03-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/478_478_478/20140313/de/xml/fedlex-data-admin-ch-eli-cc-1993-478_478_478-20140313-de-xml-2.xml"
+version: "2023-06-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/478_478_478/20230630/de/xml/fedlex-data-admin-ch-eli-cc-1993-478_478_478-20230630-de-xml-10.xml"
 format: "akn"
 ---
 
@@ -13,17 +13,17 @@ format: "akn"
 
 AS **1993** 478; BBl **1978** I 1440
 
-Übersetzung*[^1]*
+Übersetzung
 
 Europäisches Zusatzübereinkommen <br>zum Übereinkommen über den Strassenverkehr, <br>das in Wien am 8. November 1968 zur Unterzeichnung <br>aufgelegt wurde
 
-Abgeschlossen in Genf am 1. Mai 1971 <br>Von der Bundesversammlung genehmigt am 15. Dezember 1978[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 11. Dezember 1991 <br>In Kraft getreten für die Schweiz am 11. Dezember 1992
+Abgeschlossen in Genf am 1. Mai 1971 <br>Von der Bundesversammlung genehmigt am 15. Dezember 1978[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 11. Dezember 1991 <br>In Kraft getreten für die Schweiz am 11. Dezember 1992
 
-(Stand am 13. März 2014)
+(Stand am 30. Juni 2023)
 
 Die Vertragsparteien,
 
-die auch Vertragsparteien des am 8. November 1968[^3] in Wien zur Unterzeichnung aufgelegten Übereinkommens über den Strassenverkehr sind,
+die auch Vertragsparteien des am 8. November 1968[^2] in Wien zur Unterzeichnung aufgelegten Übereinkommens über den Strassenverkehr sind,
 
 in dem Wunsch, eine grössere Einheitlichkeit der Verkehrsregeln in Europa herbeizuführen,
 
@@ -107,7 +107,7 @@ Dieses Zusatzübereinkommen tritt ausser Kraft, wenn zu irgendeinem Zeitpunkt di
 
 ###### Art. 10
 
-Dieses Zusatzübereinkommen ist nicht so auszulegen, als hindere es eine Vertragspartei, Massnahmen zu ergreifen, die sie für ihre innere oder äussere Sicherheit als notwendig erachtet und die mit der Charta der Vereinten Nationen[^4] vereinbar und auf die Erfordernisse der Lage beschränkt sind.
+Dieses Zusatzübereinkommen ist nicht so auszulegen, als hindere es eine Vertragspartei, Massnahmen zu ergreifen, die sie für ihre innere oder äussere Sicherheit als notwendig erachtet und die mit der Charta der Vereinten Nationen[^3] vereinbar und auf die Erfordernisse der Lage beschränkt sind.
 
 ###### Art. 11
 
@@ -145,7 +145,7 @@ Nach dem 31. Dezember 1972 wird die Urschrift dieses Zusatzübereinkommens beim 
 
 Geschehen zu Genf am ersten Mai neunzehnhunderteinundsiebzig, hergestellt in einer einzigen Urschrift in englischer, französischer und russischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist.
 
-*(Es folgen die Unterschri**f**ten)*
+(Es folgen die Unterschriften)
 
 Anhang
 
@@ -401,11 +401,11 @@ Diese Artikel lauten:
 
 «Artikel 27<sup>bis</sup> Besondere Regeln für verkehrsberuhigte Wohnbereiche, die als solche gekennzeichnet sindIn einem als solchen gekennzeichneten verkehrsberuhigten Wohnbereicha) dürfen die Fussgänger die ganze Strassenbreite benutzen. Spiele auf der Fahrbahn sind gestattet;b) dürfen die Fahrzeugführer nur mit sehr geringer Geschwindigkeit fahren, die in den innerstaatlichen Rechtsvorschriften festgelegt ist und in keinem Fall mehr als 20 km/h (12 Meilen) betragen darf;c) dürfen die Fahrzeugführer die Fussgänger weder gefährden noch behindern, wenn nötig müssen sie anhalten;d) dürfen die Fussgänger den Fahrzeugverkehr nicht grundlos behindern;e) ist das Parken ausser auf den entsprechend gekennzeichneten Plätzen nicht gestattet;f) müssen an Kreuzungen die Verkehrsteilnehmer, die aus einem verkehrsberuhigten Wohnbereich kommen, den anderen Verkehrsteilnehmern die Vorfahrt, gewähren, es sei denn, dass die innerstaatlichen Rechtsvorschriften anderweitige Bestimmungen vorsehen.
 
-Artikel 27<sup>ter</sup>FussgängerzonenDie nationalen Rechtsvorschriften können Fussgängerzonen vorsehen, die aus einer oder mehreren, dem Fussgängerverkehr vorbehaltenen Strassen bestehen, und die Bedingungen für die ausnahmsweise Zulassung von Fahrzeugverkehr festlegen.
+Artikel 27<sup>ter</sup> FussgängerzonenDie nationalen Rechtsvorschriften können Fussgängerzonen vorsehen, die aus einer oder mehreren, dem Fussgängerverkehr vorbehaltenen Strassen bestehen, und die Bedingungen für die ausnahmsweise Zulassung von Fahrzeugverkehr festlegen.
 
 Artikel 27<sup>quater</sup> Besondere Vorschrift für Personen, die auf der Fahrbahn oder am Fahrbahnrand arbeitenPersonen, die Bau- oder Unterhaltsarbeiten im Strassenraum durchführen, müssen fluoreszierende und rückstrahlende Kleidung tragen, durch die sie sowohl bei Tag als auch bei Nacht gut sichtbar sind.»21. Zu Artikel 29 des Übereinkommens (Schienenfahrzeuge)Absatz 2Dieser Absatz lautet: «Hinsichtlich des Verkehrs von Schienenfahrzeugen auf der Strasse können besondere Vorschriften erlassen werden, die von denen des Kapitels II des Übereinkommens abweichen. Diese Vorschriften dürfen jedoch den in Artikel 18 Absatz 7 enthaltenen Vorschriften nicht zuwiderlaufen.»Zusätzlicher Absatz, der am Ende dieses Artikels anzufügen ist:Dieser Absatz lautet: «Das Überholen von haltenden oder fahrenden Schienenfahrzeugen, deren Schienen sich auf der Fahrbahn befinden, muss auf der der Verkehrsrichtung entsprechenden Seite erfolgen. Kann das Vorbeifahren und das Überholen wegen Platzmangels nicht auf der der Verkehrsrichtung entsprechenden Seite erfolgen, so können diese Fahrbewegungen auf der der Verkehrsrichtung entgegengesetzten Seite erfolgen, wenn dadurch die aus der anderen Richtung kommenden Verkehrsteilnehmer weder behindert noch gefährdet werden. Auf Einbahnstrassen kann das Überholen auf der der Verkehrsrichtung entgegengesetzten Seite erfolgen, wenn dies auf Grund der Verkehrslage gerechtfertigt ist.»22. Zu Artikel 30 des Übereinkommens (Ladung der Fahrzeuge)«Absatz 4Die nach vorn, nach hinten oder seitlich über das Fahrzeug hinausragenden Ladungen müssen in allen Fällen, wo ihre Umrisse von den Führern anderer Fahrzeuge nicht bemerkt werden könnten, gut sichtbar gekennzeichnet sein; zwischen dem Einbruch der Nacht und dem Tagesanbruch sowie zu anderen Zeiten, wenn die Sicht ungenügend ist, muss diese Kennzeichnung vorn durch ein weisses Licht und eine weisse Rückstrahlvorrichtung und hinten durch ein rotes Licht und eine rote Rückstrahlvorrichtung erfolgen. Insbesondere müssen auf Kraftfahrzeugen und ihren Anhängerna) Ladungen, die mehr als 1 m nach hinten oder nach vorn über das äusserste Ende des Fahrzeugs hinausragen, stets gekennzeichnet sein;b) Ladungen, die mehr als 1 m nach hinten über das äusserste Ende des Fahrzeugs hinausragen, mit einem viereckigen oder dreieckigen Schild mit einer Seitenlänge von mindestens 0,40 m gekennzeichnet sein, welches am äussersten Ende der Ladung so befestigt ist, dass es sich dauernd in einer lotrechten, senkrechten Ebene zur Längsmittelebene des Fahrzeugs befindet, oder mit einem dreidimensionalen Körper (pyramidenförmig, prismatisch oder zylindrisch), der am äussersten Ende der Ladung befestigt ist und eine ausreichende Projektionsfläche besitzt. Das Schild muss rot-weiss gestreift, der dreidimensionale Körper rot-weiss gestreift oder an den Seiten mit einem hellen Anstrich versehen sein. Die rot und weiss gestrichenen Teile müssen mit Rückstrahlern ausgestattet oder mit einem rückstrahlenden Material beschichtet sein. Der höchste Punkt der leuchtenden oder rückstrahlenden Fläche der genannten Sicherungsmittel darf nicht mehr als 1,60 m über der Fahrbahn liegen. Der niedrigste Punkt darf nicht mehr als 0,40 m über der Fahrbahn liegen.c) Für Gelegenheitsverkehre über kurze Entfernungen können die innerstaatlichen Rechtsvorschriften eine einfachere Kennzeichnung vorsehen.»23.…24. Zu Artikel 31 des Übereinkommens (Verhalten bei Unfällen)Absatz 1Zusätzlicher Buchstabe, der am Ende dieses Absatzes anzufügen ist:Dieser Buchstabe lautet: «wenn durch den Unfall nur Sachschaden entstanden und kein Geschädigter anwesend ist, müssen die am Unfall Beteiligten nach Möglichkeit an Ort und Stelle Namen und Anschrift hinterlassen und auf alle Fälle diese Angaben auf dem direkten Wege oder in Ermangelung dessen über die Polizei dem Geschädigten schnellstens mitteilen.»25.…26. Zu Artikel 34 des Übereinkommens (Ausnahmen)Absatz 2 lautet:«Die Führer von bevorrechtigten Fahrzeugen brauchen alle oder einen Teil der gegebenenfalls durch dieses Zusatzübereinkommen geänderten Bestimmungen des Kapitels 11 des Übereinkommens, ausser denen in Artikel 6 Absatz 2 nicht zu beachten, wenn sie ihre Fahrt mit den besonderen Warnvorrichtungen des Fahrzeugs ankündigen, und unter der Voraussetzung, dass sie die anderen Verkehrsteilnehmer nicht gefährden. Die Führer solcher Fahrzeuge dürfen diese Warnvorrichtungen nur benutzen, wenn die Dringlichkeit ihres Einsatzes dies rechtfertigt.»27. Zu Artikel 44 des Übereinkommens (Bedingungen für die Zulassungen der Fahrräder und Motorfahrräder zum internationalen Verkehr)Absatz 1Zusätzlicher Buchstabe, der am Ende des Absatzes einzufügen ist:«an den Längsseiten mit gelben Speichenrückstrahlern oder mit ringförmig zusammenhängenden Rückstrahlvorrichtungen ausgerüstet sein.»Absatz 2 Buchstabe d«d) hinten mit einem roten Rückstrahler, vorne mit einem Scheinwerfer für weisses oder hellgelbes Licht und an der Rückseite mit einer Schlussleuchte für rotes Licht ausgerüstet sein;»Zusätzlicher Buchstabe, der am Ende von Absatz 2 einzufügen ist:«an den Seiten mit gelben Rückstrahlern oder ringförmig zusammenhängenden Rückstrahlvorrichtungen ausgerüstet sein.»28. Zu Anhang 1 des Übereinkommens (Abweichungen von der Verpflichtung zur Zulassung von Kraftfahrzeugen und Anhängern zum internationalen Verkehr)Zusätzlicher Absatz, der unmittelbar nach Absatz 7 dieses Artikels einzufügen istDieser Absatz lautet:«7<sup>bis</sup>) die Vertragsparteien können die Zulassung von Kraftfahrzeugen, deren höchste zulässige Gesamtmasse 3500 kg übersteigt, zum internationalen Verkehr in ihrem Hoheitsgebiet davon abhängig machen, dass diese Fahrzeuge Schneeketten oder andere gleichermassen wirksame Vorrichtungen bei winterlichen Verhältnissen mit sich führen.»
 
-Geltungsbereich am 13. März 2014
+Geltungsbereich am 30. Juni 2023
 
 | Vertragsstaaten | Ratifikation <br>Beitritt (B) <br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -424,13 +424,14 @@ Geltungsbereich am 13. März 2014
 | Kasachstan | 21. April | 2011 B | 21. April | 2012 |
 | Kroatien | 23. November | 1992 N | 8. Oktober | 1991 |
 | Lettland | 7. Dezember | 2001 B | 7. Dezember | 2002 |
+| Liechtenstein* | 2. März | 2020 B | 2. März | 2021 |
 | Litauen | 31. Januar | 1992 B | 31. Januar | 1993 |
 | Luxemburg | 25. November | 1975 | 7. Juni | 1979 |
-| Mazedonien | 20. Dezember | 1999 N | 17. November | 1991 |
 | Moldau* | 25. April | 2007 B | 25. April | 2008 |
 | Monaco | 6. Juni | 1978 B | 7. Juni | 1979 |
 | Montenegro | 23. Oktober | 2006 N | 3. Juni | 2006 |
 | Niederlande*<sup>a</sup> | 8. November | 2007 B | 8. November | 2008 |
+| Nordmazedonien | 20. Dezember | 1999 N | 17. November | 1991 |
 | Österreich* | 11. August | 1981 | 11. August | 1982 |
 | Polen | 23. August | 1984 B | 23. August | 1985 |
 | Rumänien* | 9. Dezember | 1980 | 9. Dezember | 1981 |
@@ -442,13 +443,11 @@ Geltungsbereich am 13. März 2014
 | Slowenien | 6. Juli | 1992 N | 25. Juni | 1991 |
 | Tschechische Republik | 2. Juni | 1993 N | 1. Januar | 1993 |
 | Türkei | 22. Januar | 2013 B | 22. Januar | 2014 |
+| Turkmenistan | 31. August | 2020 B | 31. August | 2021 |
 | Ukraine* | 30. Dezember | 1974 B | 7. Juni | 1979 |
 | Ungarn* | 16. März | 1976 | 7. Juni | 1979 |
-| <sup>*</sup> | Vorbehalte und Erklärungen |  |  |  |
-|  | Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |
-| <sup>a</sup> | Für das Königreich in Europa. |  |  |  |
+| * Vorbehalte und ErklärungenDie Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: <br> http://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden..<sup>a</sup> Für das Königreich in Europa. |  |  |  |  |
 
-[^1]: Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
-[^2]: Art. 1 Abs. 1 Bst. c des BB vom 15. Dez. 1978 (AS 1993 400).
-[^3]: SR 0.741.10
-[^4]: SR 0.120
+[^1]: Art. 1 Abs. 1 Bst. c des BB vom 15. Dez. 1978 (AS 1993 400).
+[^2]: SR 0.741.10
+[^3]: SR 0.120
