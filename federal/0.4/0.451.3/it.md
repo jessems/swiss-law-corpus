@@ -4,8 +4,8 @@ sr: "0.451.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/329"
 title: "Convenzione del Consiglio d’Europa del 20 ottobre 2000 sul paesaggio"
 lang: "it"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/329/20210701/it/xml/fedlex-data-admin-ch-eli-cc-2013-329-20210701-it-xml-2.xml"
+version: "2023-06-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/329/20230630/it/xml/fedlex-data-admin-ch-eli-cc-2013-329-20230630-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ RU **2013** 1379; FF **2012**7299
 
 Traduzione
 
-Convenzione <br>del Consiglio d’Europa sul paesaggio**[^1]**
+Convenzione <br>del Consiglio d’Europa sul paesaggio[^1]
 
 Fatta a Firenze il 20 ottobre 2000
 
@@ -25,7 +25,7 @@ Strumenti di ratifica depositati dalla Svizzera il 22 febbraio 2013
 
 Entrata in vigore per la Svizzera il 1° giugno 2013
 
-(Stato 1° luglio 2021)
+(Stato 30 giugno 2023)
 
 Preambolo
 
@@ -228,7 +228,7 @@ Fatto a Firenze, il 20 ottobre 2000, in francese e in inglese, facendo i due tes
 
 (Seguono le firme)
 
-Campo d’applicazione il 1° marzo 2013
+Campo d’applicazione il 30 giugno 2023
 
 | Stati partecipanti | Ratifica |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -242,11 +242,13 @@ Campo d’applicazione il 1° marzo 2013
 | Cipro | 21 giugno | 2006 | 1° ottobre | 2006 |
 | Croazia | 15 gennaio | 2003 | 1° marzo | 2004 |
 | Danimarca <sup>a</sup> | 20 marzo | 2003 | 1° marzo | 2004 |
+| Estonia | 8 febbraio | 2018 | 8 giugno | 2018 |
 | Finlandia | 16 dicembre | 2005 | 1° avril | 2006 |
 | Francia | 17 marzo | 2004 | 1° luglio | 2006 |
 | Georgia | 15 settembre | 2010 | 1° gennaio | 2011 |
 | Grecia | 17 maggio | 2010 | 1° settembre | 2010 |
 | Irlanda | 22 marzo | 2002 | 1° marzo | 2004 |
+| Islanda | 11 dicembre | 2019 | 1° aprile | 2020 |
 | Italia | 4 maggio | 2006 | 1° settembre | 2006 |
 | Lettonia | 5 giugno | 2007 | 1° ottobre | 2007 |
 | Lituania | 13 novembre | 2002 | 1° marzo | 2004 |
