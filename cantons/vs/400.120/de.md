@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.120"
 title: "Reglement über die Übernahme der Fahrkosten im öffentlichen Verkehr der Lernenden und Schüler der Sekundarstufe II"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207320/de"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/244694/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19527"
 format: "pdf"
 ---
@@ -15,24 +15,26 @@ Reglement
 über die Übernahme der Fahrkosten im
 öffentlichen Verkehr der Lernenden und
 Schüler der Sekundarstufe II *
-vom 06.06.2012 (Stand 01.07.2021)
+(RÜFÖV)
+vom 06.06.2012 (Stand 01.07.2023)
 
 Der Staatsrat des Kantons Wallis
 eingesehen den Artikel 57 der Verfassung des Kantons Wallis vom 8. März
 1907;
 eingesehen den Artikel 12 Absatz 3 des Gesetzes über das öffentliche Unterrichtswesen vom 4. Juli 1962 (GUW);
 eingesehen das Gemeindegesetz vom 5. Februar 2004 (GemG);
-eingesehen das Gesetz über die 2. Etappe der Umsetzung der Neuordnung des Finanzausgleichs und der Aufgabenteilung zwischen Bund,
-Kanton und Gemeinden vom 15. September 2011;
+eingesehen das Gesetz über die 2. Etappe der Umsetzung der Neuordnung
+des Finanzausgleichs und der Aufgabenteilung zwischen Bund, Kanton und
+Gemeinden vom 15. September 2011;
 auf Antrag des für die Mobillität zuständigen Departements und des für die
 Bildung zuständigen Departements, *
-beschliesst: 1)
+beschliesst:1)
 Art. 1
 
 Zweck
 
-Mit diesem Reglement sollen die Ausbildung der Lernenden und der Schüler der allgemeinbildenden Sekundarstufe II (nachstehend: die Berechtigten) unterstützt und eine langfristige Politik der nachhaltigen Entwicklung
-ermöglicht werden.
+Mit diesem Reglement sollen die Ausbildung der Lernenden und der Schüler der allgemeinbildenden Sekundarstufe II (nachstehend: die Berechtigten)
+unterstützt und eine langfristige Politik der nachhaltigen Entwicklung ermöglicht werden.
 1
 
 Art. 2
@@ -40,15 +42,14 @@ Art. 2
 Geltungsbereich
 
 Dieses Reglement regelt die Übernahme der Fahrkosten für öffentliche
-Verkehrsmittel zwischen den Wohn- und den Schulorten der Lernenden
-und der Schüler der allgemeinbildenden Sekundarstufe II. *
+Verkehrsmittel zwischen den Wohn- und den Schulorten der Lernenden und
+der Schüler der allgemeinbildenden Sekundarstufe II. *
 1
-
-1)
 
 In diesem Reglement gilt jede Bezeichnung der Person oder des Status in gleicher
 Weise für Mann oder Frau.
 * Änderungstabellen am Schluss des Erlasses
+1)
 
 1
 
@@ -96,19 +97,17 @@ Die Kosten werden auch übernommen für:
 
 a) * Schüler, die eine Ausbildung an einer Schule für Berufsvorbereitung
 (SfB), einschliesslich der Integrationsklassen auf nachobligatorischer
-Stufe (CASPO), respektive für Schüler, die eine Übergangsmassnahme oder eine mindestens einjährige kantonale Ausbildung absolvieren; diese müssen vom Departement, das für Bildung zuständig ist,
-bewilligt worden sein;
+Stufe (CASPO), respektive für Schüler, die eine Übergangsmassnahme oder eine mindestens einjährige kantonale Ausbildung absolvieren;
+diese müssen vom Departement, das für Bildung zuständig ist, bewilligt worden sein;
 b) * Schüler, die vom Departement, das für Bildung zuständig ist, eine Bewilligung haben, eine Ausbildung in einer öffentlichen Schule, ausserhalb des Kantons, zu absolvieren;
 c) * Schüler, die vom Departement, das für die Bildung zuständig ist, eine
-Bewilligung haben, einen Sprachaustausch von mindestens sechs
-Monaten in einer öffentlichen Schule eines anderen Kantons zu besuchen.
+Bewilligung haben, einen Sprachaustausch von mindestens sechs Monaten in einer öffentlichen Schule eines anderen Kantons zu besuchen.
 2
 
 400.120
 Die Fahrkosten mit den öffentlichen Verkehrsmitteln an den Arbeits- oder
 den Praktikumsort (Fachmaturität "Soziale Arbeit FM SA", Fachmaturität
-"Gesundheit FM Ges", Berufsmaturität "Wirtschaft und Dienstleistungen
-BM-W" und andere) werden nicht berücksichtigt. *
+"Gesundheit FM Ges", Berufsmaturität "Wirtschaft und Dienstleistungen BMW" und andere) werden nicht berücksichtigt. *
 6
 
 Für die Lernenden, die die integrierte Berufsmaturität absolvieren (mit verschiedenen Schulorten), entsprechen die Fahrkosten mit den öffentlichen
@@ -116,7 +115,9 @@ Verkehrsmitteln der Strecke zwischen dem Wohnort und dem am weitesten
 entfernten Schulort.
 7
 
-Die im Wallis wohnhaften Lernenden, deren Lehrvertrag von einem anderen Kanton validiert worden ist, müssen bei der Dienststelle für Berufsbildung des Kantons Wallis eine Kopie ihres Lehrvertrags sowie eine Wohnsitzbestätigung einreichen. Sobald die zuständige Behörde diese Dokumente erhalten und falls nötig validiert hat, erhalten die Lernenden ihren RailCheck. *
+Die im Wallis wohnhaften Lernenden, deren Lehrvertrag von einem anderen Kanton validiert worden ist, müssen bei der Dienststelle für Berufsbildung des Kantons Wallis eine Kopie ihres Lehrvertrags sowie eine Wohnsitzbestätigung einreichen. Bei online validierten Lehrverträgen muss auch
+die Bestätigung der Gültigkeit des Vertrags durch den Lehrvertragskanton
+übermittelt werden. Sobald die zuständige Behörde diese Dokumente erhalten und falls nötig validiert hat, erhalten die Lernenden ihren Rail-Check. *
 8
 
 Art. 3
@@ -157,13 +158,14 @@ Jahres. *
 
 …*
 
-Der Rail-Check-Verantwortliche überprüft, ob die auf der Liste aufgeführten Lernenden und Schüler die in Artikel 3 Buchstabe c des vorliegenden
-Reglements beschriebenen Anspruchsvoraussetzungen erfüllen. Sie erstellt
-einen Gutschein (nachstehend: Rail-Check) in Zusammenarbeit mit der
-SBB, auf welchem der Wohnort und der Schulort der Berechtigten aufgeführt werden. *
+Der Rail-Check-Verantwortliche überprüft, ob die auf der Liste aufgeführten
+Lernenden und Schüler die in Artikel 3 Buchstabe c des vorliegenden Reglements beschriebenen Anspruchsvoraussetzungen erfüllen. Sie erstellt einen
+Gutschein (nachstehend: Rail-Check) in Zusammenarbeit mit der SBB, auf
+welchem der Wohnort und der Schulort der Berechtigten aufgeführt werden. *
 5
 
-Die Berechtigten melden sich an einer Ausgabestelle eines Transportunternehmens, welches anschliessend die Berechnung des Rail-ChecksBetrag vornimmt. *
+Die Berechtigten melden sich an einer Ausgabestelle eines Transportunternehmens, welches anschliessend die Berechnung des Rail-Checks-Betrag
+vornimmt. *
 6
 
 Art. 5
@@ -181,17 +183,18 @@ Art. 6 *
 
 Schüler von Privatschulen
 
-Schüler, die eine Ausbildung an einer Privatschule im Kanton Wallis absolvieren und die den Unterricht der allgemeinbildenden Sekundarstufe II besuchen, um einen eidgenössisch anerkannten Ausweis zu erwerben, erhalten ihre Fahrkosten zu den gleichen Voraussetzungen subventioniert wie
-die Schüler der öffentlichen Schulen.
+Schüler, die eine Ausbildung an einer Privatschule im Kanton Wallis absolvieren und die den Unterricht der allgemeinbildenden Sekundarstufe II besuchen, um einen eidgenössisch anerkannten Ausweis zu erwerben, erhalten
+ihre Fahrkosten zu den gleichen Voraussetzungen subventioniert wie die
+Schüler der öffentlichen Schulen.
 1
 
 Das für Bildung zuständige Departement führt eine Liste mit den in Absatz
 1 beschriebenen Privatschulen des Kantons Wallis.
 2
 
-Die Privatschulen nach Absatz 1 müssen ihre Schüler über die Anspruchsvoraussetzungen für die Übernahme der Fahrkosten im öffentlichen Verkehr informieren und dem für Bildung zuständigen Departement die Liste
-mit den betreffenden Schülern fristgerecht zustellen. Sie bestätigen dabei
-die Richtigkeit der übermittelten Angaben.
+Die Privatschulen nach Absatz 1 müssen ihre Schüler über die Anspruchsvoraussetzungen für die Übernahme der Fahrkosten im öffentlichen Verkehr
+informieren und dem für Bildung zuständigen Departement die Liste mit den
+betreffenden Schülern fristgerecht zustellen. Sie bestätigen dabei die Richtigkeit der übermittelten Angaben.
 3
 
 4
@@ -201,23 +204,23 @@ Art. 7
 
 Rail-Check
 
-Die Fahrkosten werden in Form eines Rail-Checks übernommen, der direkt an die Berechtigten versandt wird. Grundsätzlich kann mit dem RailCheck ein persönliches und nicht-übertragbares Streckenabonnement erworben werden. *
+Die Fahrkosten werden in Form eines Rail-Checks übernommen, der direkt
+an die Berechtigten versandt wird. Grundsätzlich kann mit dem Rail-Check
+ein persönliches und nicht-übertragbares Streckenabonnement erworben
+werden. *
 1
 
-Der Betrag des Rail-Checks, berechnet vom Transportunternehmen,
-entspricht im Prinzip der Hälfte des Betrages eines Streckenabonnements
-2. Klasse zwischen dem Wohnort und dem Schulort (nächstgelegener
-Bahnhof). In jedem Fall entspricht der Maximal-Betrag des Rail-Checks
-dem halben Preis, auf Basis des Alters des Berechtigten, eines Generalabonnements 2. Klasse. Die Differenz des gewählten Abonnements geht zu
-Lasten der Eltern. *
+Der Betrag des Rail-Checks, berechnet vom Transportunternehmen, entspricht im Prinzip der Hälfte des Betrages eines Streckenabonnements 2.
+Klasse zwischen dem Wohnort und dem Schulort (nächstgelegener Bahnhof). In jedem Fall entspricht der Maximal-Betrag des Rail-Checks dem halben Preis, auf Basis des Alters des Berechtigten, eines Generalabonnements
+2. Klasse. Die Differenz des gewählten Abonnements geht zu Lasten der Eltern. *
 1bis
 
 Für Lernende, die nur einen Tag in der Woche die Schule besuchen oder
 zwei - drei Mal pro Jahr einen Blockkurs sowie für Studenten, die während
-der Woche in einem anerkannten und im Wallis gelegenen Internat wohnen, können maximal 13 Mehrfachfahrkarten zum halben Preis mit dem
-Rail-Check erwerben. Das in diesem Fall notwendige Halbtaxabonnement,
-das auch für private Zwecke benutzt werden kann, geht zulasten der Eltern
-und muss beim Kauf der Mehrfachfahrkarten vorgewiesen werden. *
+der Woche in einem anerkannten und im Wallis gelegenen Internat wohnen,
+können maximal 13 Mehrfachfahrkarten zum halben Preis mit dem RailCheck erwerben. Das in diesem Fall notwendige Halbtaxabonnement, das
+auch für private Zwecke benutzt werden kann, geht zulasten der Eltern und
+muss beim Kauf der Mehrfachfahrkarten vorgewiesen werden. *
 1ter
 
 Der Rail-Check muss gebraucht werden, um ein Abonnement zu kaufen,
@@ -235,13 +238,13 @@ Die Gültigkeit des Rail-Checks ist zeitlich begrenzt.
 
 Je nach Art des gewählten Abonnements oder falls Jugendliche aufgrund
 der beruflichen Tätigkeit, des Generalabonnements der Eltern oder aus
-anderen Gründen Vergünstigungen auf die Tarife der Transportunternehmen erhalten, muss der Betrag des Rail-Checks nicht vollständig verwendet werden. *
+anderen Gründen Vergünstigungen auf die Tarife der Transportunternehmen
+erhalten, muss der Betrag des Rail-Checks nicht vollständig verwendet werden. *
 4
 
-Für Berechtigte, die ihren Rail-Check ab dem Monat November des
-Schuljahres benutzen, für das er ausgestellt wurde, entspricht der Betrag
-des Rail-Checks der Hälfte des monatlichen Streckenabonnements prorata
-zur Anzahl der verbleibenden Monate bis zum Ende des Schuljahres. *
+Für Berechtigte, die ihren Rail-Check ab dem Monat November des Schuljahres benutzen, für das er ausgestellt wurde, entspricht der Betrag des
+Rail-Checks der Hälfte des monatlichen Streckenabonnements prorata zur
+Anzahl der verbleibenden Monate bis zum Ende des Schuljahres. *
 5
 
 5
@@ -255,7 +258,8 @@ Die Rail-Checks werden den Berechtigten grundsätzlich anfangs August,
 jedoch spätestens bis Beginn des Schuljahres, zugesandt, sofern sie fristgerecht bei der Schule eingeschrieben wurden. *
 1
 
-Lernende, deren Lehrvertrag noch überprüft werden muss, erhalten ihren Rail-Check spätestens zwei Wochen nach Validierung des Lehrvertrags. *
+Lernende, deren Lehrvertrag noch überprüft werden muss, erhalten ihren
+Rail-Check spätestens zwei Wochen nach Validierung des Lehrvertrags. *
 1bis
 
 Die Berechtigten müssen den Sekretariaten der betreffenden Schulen innert Wochenfrist Adressänderungen melden, falls diese einen Einfluss auf
@@ -263,8 +267,7 @@ ihren Rail-Check haben. *
 2
 
 Bei einem Umzug während des Schuljahres muss der Berechtigte dem
-Rail-Check-Verantwortlichen innert zehn Tagen seinen Fahrausweis und
-eine Wohnsitzbestätigung der neuen Gemeinde zustellen, damit dieser ihm
+Rail-Check-Verantwortlichen innert zehn Tagen seinen Fahrausweis und eine Wohnsitzbestätigung der neuen Gemeinde zustellen, damit dieser ihm
 einen neuen, seinen Bedürfnissen entsprechenden Rail-Check ausstellen
 kann. *
 3
@@ -286,9 +289,8 @@ auf Überweisung des Kantonsanteils anschliessend an das für Bildung zuständig
 2
 
 Wird der Wohnsitz von Berechtigten angefochten, sind die Gemeinden
-dennoch dazu verpflichtet, sämtliche Rechnungen an die Transportunternehmen innerhalb der gegebenen Frist zu bezahlen. Anfechtungen zum
-Wohnsitz von Berechtigten müssen nachträglich von den betroffenen
-Gemeinden selbstständig geregelt werden. *
+dennoch dazu verpflichtet, sämtliche Rechnungen an die Transportunternehmen innerhalb der gegebenen Frist zu bezahlen. Anfechtungen zum Wohnsitz von Berechtigten müssen nachträglich von den betroffenen Gemeinden
+selbstständig geregelt werden. *
 2bis
 
 Im Streitfall ist der steuerrechtliche Wohnsitz der Eltern ausschlaggebend. *
@@ -297,14 +299,18 @@ Im Streitfall ist der steuerrechtliche Wohnsitz der Eltern ausschlaggebend. *
 6
 
 400.120
-Es ist möglich, dass die Gemeinden Rückerstattungsanträge von Personen erhalten, die ihren Fahrausweis bereits vor Erhalt des Rail-Checks er worben haben. Diese Beträge erstatten die Gemeinden auf Vorweisen der
-Belege zurück. Danach stellen sie an das für Bildung zuständige Departement einen Antrag auf Überweisung des Kantonsanteils. Die anspruchsberechtigten Personen können die Rückerstattung ihres Rail-Checks bis spätestens zum Ablauf von dessen Gültigkeit einfordern. *
+Es ist möglich, dass die Gemeinden Rückerstattungsanträge von Personen
+erhalten, die ihren Fahrausweis bereits vor Erhalt des Rail-Checks erworben
+haben. Diese Beträge erstatten die Gemeinden auf Vorweisen der Belege
+zurück. Danach stellen sie an das für Bildung zuständige Departement einen
+Antrag auf Überweisung des Kantonsanteils. Die anspruchsberechtigten
+Personen können die Rückerstattung ihres Rail-Checks bis spätestens zum
+Ablauf von dessen Gültigkeit einfordern. *
 3
 
 Nehmen Lernende oder Schüler während des Schuljahres im Kanton
-Wohnsitz, kommen die Bestimmung in Artikel 4 zur Anwendung; als Stichdatum gilt das Meldedatum bei der Gemeinde. Die Wohnsitzgemeinde
-muss die entsprechenden Rechnungen fristgerecht bezahlen und sendet
-daraufhin ihren Antrag auf Überweisung des Kantonsanteils an das für Bildung zuständige Departement. *
+Wohnsitz, kommen die Bestimmung in Artikel 4 zur Anwendung; als Stichdatum gilt das Meldedatum bei der Gemeinde. Die Wohnsitzgemeinde muss
+die entsprechenden Rechnungen fristgerecht bezahlen und sendet daraufhin ihren Antrag auf Überweisung des Kantonsanteils an das für Bildung zuständige Departement. *
 4
 
 Art. 10
@@ -323,8 +329,8 @@ Wohnortes *
 
 Wird die Ausbildung abgebrochen oder der Schul- oder Wohnort während
 dem Schuljahr geändert, muss das Abonnement innert 10 Tagen beim RailCheck-Verantwortlichen eingereicht werden, der das Abonnement den SBB
-retourniert. Diese erstatten direkt der betreffenden Gemeinde den noch
-nicht verwendeten Rail-Check-Betrag. *
+retourniert. Diese erstatten direkt der betreffenden Gemeinde den noch nicht
+verwendeten Rail-Check-Betrag. *
 1
 
 Die Gemeinde ist dafür zuständig, dem Berechtigten, wie auch dem
@@ -654,6 +660,8 @@ Beschluss
 26.05.2021
 26.05.2021
 26.05.2021
+31.05.2023
+31.05.2023
 
 10
 
@@ -670,6 +678,8 @@ Inkrafttreten
 01.07.2021
 01.07.2021
 01.07.2021
+01.07.2023
+01.07.2023
 
 Element
 Art. 11 Abs. 1
@@ -684,6 +694,8 @@ Art. 9 Abs. 3
 Art. 2 Abs. 1ter
 Art. 7 Abs. 1bis
 Art. 7 Abs. 5
+Erlasstitel
+Art. 2 Abs. 8
 
 Änderung
 geändert
@@ -696,6 +708,8 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
 geändert
 geändert
 
@@ -712,12 +726,15 @@ RO/AGS 2020-045
 RO/AGS 2021-071
 RO/AGS 2021-071
 RO/AGS 2021-071
+RO/AGS 2023-068
+RO/AGS 2023-068
 
 400.120
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Erlasstitel
 Erlasstitel
 Ingress
 Art. 2 Abs. 1
@@ -728,6 +745,7 @@ Art. 2 Abs. 5, a)
 Art. 2 Abs. 5, b)
 Art. 2 Abs. 5, c)
 Art. 2 Abs. 6
+Art. 2 Abs. 8
 Art. 2 Abs. 8
 Art. 3 Abs. 1, a)
 Art. 3 Abs. 1, a)
@@ -766,12 +784,11 @@ Art. 8 Abs. 3
 Art. 8 Abs. 3
 Art. 9 Abs. 1
 Art. 9 Abs. 1
-Art. 9 Abs. 2
-Art. 9 Abs. 2bis
 
 Beschluss
 06.06.2012
 19.06.2013
+31.05.2023
 10.06.2020
 19.06.2013
 21.06.2017
@@ -782,6 +799,7 @@ Beschluss
 28.05.2014
 10.06.2020
 19.06.2013
+31.05.2023
 27.05.2015
 20.06.2018
 20.06.2018
@@ -819,12 +837,11 @@ Beschluss
 21.06.2017
 19.06.2013
 28.05.2014
-19.06.2013
-19.06.2013
 
 Inkrafttreten
 01.09.2012
 01.06.2013
+01.07.2023
 01.06.2020
 01.06.2013
 01.06.2017
@@ -835,6 +852,7 @@ Inkrafttreten
 01.06.2014
 01.06.2020
 01.06.2013
+01.07.2023
 01.06.2015
 01.06.2018
 01.06.2018
@@ -872,22 +890,22 @@ Inkrafttreten
 01.06.2017
 01.06.2013
 01.06.2014
-01.06.2013
-01.06.2013
 
 Änderung
 Erstfassung
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
-geändert
-geändert
 geändert
 eingefügt
+eingefügt
+geändert
+geändert
 geändert
 eingefügt
+geändert
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -925,12 +943,11 @@ geändert
 geändert
 geändert
 geändert
-geändert
-eingefügt
 
 Quelle Publikation
 BO/Abl. 24/2012
 BO/Abl. 26/2013
+RO/AGS 2023-068
 RO/AGS 2020-045
 BO/Abl. 26/2013
 BO/Abl. 27/2017
@@ -941,6 +958,7 @@ BO/Abl. 26/2013
 BO/Abl. 23/2014
 RO/AGS 2020-045
 BO/Abl. 26/2013
+RO/AGS 2023-068
 BO/Abl. 23/2015
 BO/Abl. 26/2018
 BO/Abl. 26/2018
@@ -978,13 +996,13 @@ BO/Abl. 26/2013
 BO/Abl. 27/2017
 BO/Abl. 26/2013
 BO/Abl. 23/2014
-BO/Abl. 26/2013
-BO/Abl. 26/2013
 
 11
 
 400.120
 Element
+Art. 9 Abs. 2
+Art. 9 Abs. 2bis
 Art. 9 Abs. 2ter
 Art. 9 Abs. 3
 Art. 9 Abs. 3
@@ -1001,6 +1019,8 @@ Art. 12
 12
 
 Beschluss
+19.06.2013
+19.06.2013
 27.05.2015
 19.06.2013
 10.06.2020
@@ -1015,6 +1035,8 @@ Beschluss
 19.06.2013
 
 Inkrafttreten
+01.06.2013
+01.06.2013
 01.06.2015
 01.06.2013
 01.06.2020
@@ -1029,6 +1051,8 @@ Inkrafttreten
 01.06.2013
 
 Änderung
+geändert
+eingefügt
 eingefügt
 geändert
 geändert
@@ -1043,6 +1067,8 @@ eingefügt
 totalrevidiert
 
 Quelle Publikation
+BO/Abl. 26/2013
+BO/Abl. 26/2013
 BO/Abl. 23/2015
 BO/Abl. 26/2013
 RO/AGS 2020-045
