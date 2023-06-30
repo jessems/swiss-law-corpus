@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511.16"
 title: "Arrêté relatif à la rémunération des étudiants ayant l'obligation légale ou réglementaire d'effectuer un stage dans le cadre de leur formation de niveau tertiaire"
 lang: "fr"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/219723/fr"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/231071/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11385"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ légale ou réglementaire d'effectuer un stage dans le cadre
 de leur formation de niveau tertiaire1)
 
 Etat au
-1er juillet 2022
+1er juillet 2023
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique (LSt), du 28 juin 19952);
@@ -84,16 +84,16 @@ N° 17) avec effet au 1er juillet 2022
 1
 
 152.511.16
-Art. 3
+Art. 37)
 
 1
 
 Les stagiaires n'ont pas droit à un treizième salaire.
 
+Le droit à l’allocation de renchérissement est réglé conformément à l’article 56
+LSt, par analogie.
 2
 
-Les salaires seront adaptés à l'IPC lorsque le renchérissement mensuel
-dépasse Fr. 50.–.
 Art. 4
 
 1Le présent arrêté entre en vigueur le 1er août 2013.
@@ -101,15 +101,17 @@ Art. 4
 2Il abroge l'arrêté fixant la rémunération des personnes ayant l’obligation légale
 
 ou réglementaire d’effectuer un stage dans le cadre de leurs études, du 10 mai
-20067).
+20068).
 3Il sera publié
+
+dans la Feuille officielle et inséré au Recueil de la législation
 
 neuchâteloise.
 
 7)
+8)
 
 2
 
+Teneur selon A du 17 mai 2023 (FO 2023 N° 21) avec effet immédiat
 FO 2006 N° 36
-
-dans la Feuille officielle et inséré au Recueil de la législation
