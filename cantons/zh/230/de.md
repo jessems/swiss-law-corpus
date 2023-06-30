@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "230"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/219385/de"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/230929/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22160"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ die Zivilstandskreise fest.
 2 Umfasst ein Kreis das Gebiet mehrerer Gemeinden, so regeln die
 Gemeinden in einem Vertrag, wer die Rechte und Pflichten wahrnimmt, die nach Gesetz der Gemeinde oder einem Gemeindeorgan
 zukommen. Die Verordnung regelt das Nähere.
-1. 7. 22 - 117
+1. 7. 23 - 121
 
 1
 
@@ -114,7 +114,7 @@ Gemeinden desselben gemachten Auflage (Art. 246 Abs. 2 OR24).
 § 40 b.53
 § 41.74
 
-1. 7. 22 - 117
+1. 7. 23 - 121
 
 3
 
@@ -189,7 +189,7 @@ Blättern zu veröffentlichen sei.
 sowie die vom Zivilgesetzbuch vorgeschriebenen Veröffentlichungen
 im Schweizerischen Handelsamtsblatt.
 
-1. 7. 22 - 117
+1. 7. 23 - 121
 
 5
 
@@ -255,7 +255,7 @@ Anerkennung abgegebene Erklärung über die gemeinsame elterliche Meldepflichten
 Sorge unentgeltlich der Gemeinde, in der diese Personen als niedergelassen gemeldet sind. Die Meldung umfasst Namen und Adressen
 der sorgeberechtigten Personen.
 
-1. 7. 22 - 117
+1. 7. 23 - 121
 
 7
 
@@ -326,7 +326,7 @@ Betreibungsbeamte der zuständigen KESB Anzeige.
 3 Die KESB trifft die erforderlichen Massnahmen (Art. 318 Abs. 3,
 324, 325 und 423 ZGB21).
 
-1. 7. 22 - 117
+1. 7. 23 - 121
 
 9
 
@@ -396,7 +396,7 @@ D. Teilung der Erbschaft30
 ist bei der Teilung einem der Miterben gegen Entschädigung an die
 übrigen zuzuteilen.
 
-1. 7. 22 - 117
+1. 7. 23 - 121
 
 11
 
@@ -454,36 +454,7 @@ B. Öffentliche Sachen
 § 137.64
 §§ 137bis–144.
 §§ 145–147.64
-§ 148. 1 Das Bergwerkregal erstreckt sich auf alle metallischen
-Erze, auf alle Salzarten und die Salzquellen und auf alle fossilen
-Brenn- und Leuchtstoffe, wie Schwefel, Stein-, Braun- und Schieferkohle.
-2 Unter das Regal fallen nicht: Steinbrüche, Erden, Salpeter, Heilquellen, Torf.
-§ 149. 1 Werden auf einem Grundstück Stoffe gefunden, auf
-welche sich das Bergwerkregal erstreckt, so kann der Staat dem Finder
-die Berggerechtigkeit verleihen.
-2 Die Verleihung erfolgt für einen oder mehrere Stoffe und in einer
-nach den Umständen zu bemessenden, zeitlich und örtlich bestimmten
-Ausdehnung, wobei auf Ermöglichung einer rationellen Ausbeutung
-Rücksicht zu nehmen und das Heimfallsrecht zu regeln ist.
-
-1. 7. 22 - 117
-
-13
-
-230
-
-EG ZGB
-
-3 Der Regierungsrat kann eine angemessene Konzessionsgebühr
-festsetzen, die nach der nutzbaren Förderung und der örtlichen und
-zeitlichen Ausdehnung der Verleihung zu bemessen ist.
-4 Der Staat kann die Ausbeutung selbst betreiben. In diesem Falle
-hat der Finder Anspruch auf Entschädigung für seine Bemühungen.
-
-§ 150. 1 Der Grundeigentümer hat Anspruch auf Ersatz allen
-Schadens.
-2 Die Festsetzung der Entschädigung erfolgt nach den Grundsätzen
-des Expropriationsrechts14.
+§§ 148–150.84
 
 C. Inhalt und Beschränkungen des Grundeigentums
 I. Recht zu bauen und zu graben
@@ -491,6 +462,15 @@ I. Recht zu bauen und zu graben
 § 168. Wird jemand dadurch, dass ein Grundeigentümer sein
 Eigentumsrecht überschreitet (Art. 679 und 684 ZGB21), geschädigt
 oder mit Schaden bedroht, so kann er zunächst den Schutz der Polizeibehörde anrufen.
+
+1. 7. 23 - 121
+
+13
+
+230
+
+EG ZGB
+
 II. Pflanzen von Bäumen
 § 169. 1 Gegen den Willen des Nachbars dürfen Gartenbäume,
 kleinere Zierbäume, Zwergobstbäume und Sträucher nicht näher als
@@ -506,13 +486,6 @@ so ist auch für die Bäume der letzteren Art ein Zwischenraum von 8 m
 zu beobachten.
 2 Baumschulpflanzungen dürfen nicht näher als 1 m an die nachbarliche Grenze gesetzt werden. Die in § 173 festgesetzte Verjährung läuft
 nicht, solange die Baumschule besteht.
-
-14
-
-EG ZGB
-
-230
-
 § 171. Besteht das angrenzende Land aus Waldboden, so dürfen
 Sträucher und Bäume jeder Art nicht näher als 50 cm an der Grenze
 stehen und fällt die Pflicht, sie unter der Schere zu halten, weg.
@@ -529,6 +502,13 @@ welche näher an der Grenze stehen, als nach den vorstehenden Bestimmungen gesta
 Landes zu; sie verjährt
 a. nach fünf Jahren seit der Pflanzung des näher stehenden Baumes
 oder bei Nachzucht von Wald nach dem Abtrieb des alten Bestandes,
+
+14
+
+EG ZGB
+
+230
+
 b. bei Umwandlung von Kulturland in Wald, wenn die für die Waldbeurteilung massgebenden Waldbäume und -sträucher 20 Jahre alt
 sind.
 § 174. Bäume, welche infolge des früheren Rechts oder der
@@ -538,14 +518,6 @@ ihrem Bestand geschützt; wenn sie aber abgehen, so tritt für die Neupflanzung 
 öffentlichen Strassen, Plätzen und Fusswegen kann keine privatrechtliche Einsprache erhoben werden, wenn eine Entfernung von mindestens 5 m von der Verkehrsbaulinie oder der sonstigen Baubegrenzungslinie beobachtet wird. Auf bestehenden derartigen Anlagen
 dürfen abgehende Bäume und Sträucher auch bei geringerem Abstand
 durch neue ersetzt werden.
-
-1. 7. 22 - 117
-
-15
-
-230
-
-EG ZGB
 
 III. Tretrecht
 § 175. Soweit übungsgemäss das Tretrecht besteht, ist der Pflüger
@@ -562,6 +534,15 @@ V. Einfriedigung
 § 177. Grünhecken dürfen gegen den Willen des nachbarlichen
 Grundeigentümers nicht näher, als die Hälfte ihrer Höhe beträgt,
 jedenfalls aber nicht näher als 60 cm von der Grenze gehalten werden.
+
+1. 7. 23 - 121
+
+15
+
+230
+
+EG ZGB
+
 § 178. Andere Einfriedigungen, wie sogenannte tote Hecken,
 Holzwände oder Mauern, welche die Höhe von 150 cm nicht übersteigen, darf der Eigentümer an der Grenze anbringen und daran auch
 Spaliere ziehen. Wenn die Einfriedigungen aber jene Höhe überschreiten, so kann der Nachbar begehren, dass sie je um die Hälfte der Höhe
@@ -574,13 +555,6 @@ in Kenntnis gesetzt hat. Entsteht dem Nachbar ein Schaden, so ist dafür Ersatz 
 VI. Weitere Beschränkungen
 § 180. Es bleiben vorbehalten die Bestimmungen über die Flurund Feldwege, das Planungs- und Baugesetz10, das Strassengesetz12,
 das Wassergesetz13, das Forstgesetz19 und die Bestimmungen zur Förderung der Landwirtschaft18.
-
-16
-
-EG ZGB
-
-230
-
 § 181.37
 § 182.
 § 183.71
@@ -592,6 +566,13 @@ der Betroffene berechtigt, vom Gemeinwesen, das die Eigentumsbeschränkung erlas
 3 Für die Entschädigungspflicht und die Bemessung der Entschädigung sind die Verhältnisse bei Inkrafttreten der Eigentumsbeschränkung massgebend. Die Entschädigung wird zum jeweiligen Zinsfuss
 der Zürcher Kantonalbank für bestehende erste Hypotheken auf
 Wohnliegenschaften von dem Zeitpunkt an verzinst, in dem der Berechtigte sie geltend macht.
+
+16
+
+EG ZGB
+
+230
+
 § 183ter. 1 Der Betroffene hat seine Ansprüche innert zehn Jahren
 seit dem Inkrafttreten der Eigentumsbeschränkung dem Gemeinwesen schriftlich anzumelden.
 2 Werden die Ansprüche ganz oder teilweise bestritten, so hat das
@@ -608,15 +589,6 @@ gemildert oder beseitigt wird. Bei Handänderungen geht die Rückerstattungspfli
 die Verhältnisse des Betroffenen Rücksicht zu nehmen. Wo Gründe
 der Billigkeit es rechtfertigen, ist die Rückerstattung bis spätestens auf
 den Zeitpunkt der Realisierung des erwirkten Vorteils durch Veräusserung oder Überbauung zu verschieben.
-
-1. 7. 22 - 117
-
-17
-
-230
-
-EG ZGB
-
 3 Das Gemeinwesen hat die Pflicht zur Rückerstattung der Entschädigung im Grundbuch anmerken zu lassen.
 4 Bei Streitigkeiten über die Rückerstattung oder die Herabsetzung finden ebenfalls die §§ 32 ff. des Gesetzes über die Abtretung von
 Privatrechten15 Anwendung.
@@ -630,6 +602,15 @@ Lasten tragen will, die Bäume längs des Fussweges höher als zwei
 Meter aufzustücken.
 § 185. Gebahnter Wege durch offenes Feld und Wald darf jeder
 Fussgänger sich bedienen, wenn kein besonderes Verbot im Wege steht.
+
+1. 7. 23 - 121
+
+17
+
+230
+
+EG ZGB
+
 § 186. Wer ein Fahrwegrecht hat, darf auch über den Weg reiten
 und festgehaltenes (gefangenes) Vieh darüber führen, aber aus dem
 Fahrwegrecht folgt nicht das Recht, schwere Lasten zu schleifen oder
@@ -642,13 +623,6 @@ da an auch über offenen (apern) Boden mit Wagen gefahren werden,
 insofern kein anderer Weg ohne namhafte Erschwerung benutzt werden kann.
 § 188. Die Breite der Wege und das Mass des freien Luftraumes
 über denselben werden durch die Landessitte und das Bedürfnis bestimmt.
-
-18
-
-EG ZGB
-
-230
-
 § 189. Das Weiderecht ist von seiten des belasteten Grundeigentümers jederzeit ablösbar gegen volle Entschädigung des Berechtigten,
 sei es durch Bezahlung oder einstweilige Versicherung und Verzinsung
 einer dem schatzungsmässigen Werte des Rechts entsprechenden
@@ -664,42 +638,30 @@ ebenfalls zu unterziehen.
 Waldeigentümers ablösbar.
 2 Die forstgesetzlichen Bestimmungen27 bleiben vorbehalten.
 § 192. Insofern die Weid- oder Holzungsrechte aus der ursprünglichen Gemeindeverbindung hervorgegangen sind und einer Genossenschaft von Gerechtigkeitsbesitzern zustehen, während der Boden
-der ursprünglich gemeinen Weide oder Waldung einer Gemeinde zugehört, so ist sowohl die Gemeinde als die Genossenschaft der Gerechtigkeitsbesitzer berechtigt, eine Auseinandersetzung ihrer verschiedenen Ansprüche durch Teilung des Bodens zu fordern. Ist die
-Realteilung wegen forstgesetzlicher Bestimmungen nicht zulässig, so
-hat eine Ablösung durch Geldentschädigung stattzufinden.
+der ursprünglich gemeinen Weide oder Waldung einer Gemeinde zugehört, so ist sowohl die Gemeinde als die Genossenschaft der Gerechtigkeitsbesitzer berechtigt, eine Auseinandersetzung ihrer verschiedenen Ansprüche durch Teilung des Bodens zu fordern. Ist die Real18
+
+EG ZGB
+
+230
+
+teilung wegen forstgesetzlicher Bestimmungen nicht zulässig, so hat
+eine Ablösung durch Geldentschädigung stattzufinden.
 § 193. Bei solchen Auseinandersetzungen ist der Wert des Eigentums, abgesehen von den damit dem Eigentümer vorbehaltenen Nutzungen, je nach der grösseren oder geringeren Bedeutung der darin
 liegenden Rechte und der Beschränkung des Gerechtigkeitsbesitzes zu
 einem Sechstel bis zu einem Achtel des gesamten Grundstückes anzuschlagen.
 
 E. Grundpfandrechtliche Bestimmungen
-
-a.
-
 § 194. Von Gesetzes wegen bestehen folgende Pfandrechte:
 zugunsten der Gebäudeversicherungsanstalt für die Versicherungsprämien (§ 46 Abs. 3 des Gesetzes über die Gebäudeversicherung17),
-
-1. 7. 22 - 117
-
-19
-
-230
-b.
-
-c.42
-
-EG ZGB
-
-für Forderungen der Gemeinde aus den im Interesse der Feuerpolizei getroffenen baulichen Massnahmen gemäss § 4 Abs. 2 des
+b. für Forderungen der Gemeinde aus den im Interesse der Feuerpolizei getroffenen baulichen Massnahmen gemäss § 4 Abs. 2 des
 genannten Gesetzes,
-zugunsten des Staates oder der Gemeinden für Forderungen, die
+42
+c. zugunsten des Staates oder der Gemeinden für Forderungen, die
 ihnen aus Hochwasserschutzmassnahmen und Konzessionen gegen
 einzelne Grundeigentümer erwachsen (Wasserwirtschaftsgesetz13),
-
 d.
 e.47 zugunsten der Gemeinden für die Grundsteuern (§ 208 Steuergesetz9),
-42
-f.
-zugunsten des Staates, der Gemeinden und der Werkträger für
+f.42 zugunsten des Staates, der Gemeinden und der Werkträger für
 Beiträge und Anschlussgebühren für öffentliche Unternehmungen
 und Erschliessungsanlagen, für Beiträge an die Kosten der Erstellung von Privatstrassen, für Ersatzabgaben aus der Befreiung von
 der Pflicht zur Erstellung von Fahrzeugabstellplätzen (§ 246 Planungs- und Baugesetz10) und für Ersatzabgaben für Grundwasseranreicherungsanlagen (§ 71 Wasserwirtschaftsgesetz13),
@@ -710,6 +672,16 @@ gemeinschaftlich eine Verbesserungsmassnahme im Sinne der
 geschaffenes Werk unterhalten oder betreiben, für die Ansprüche
 gegen die Beteiligten,
 h.81 zugunsten des Kantons und der Gemeinden für den Mehrwertausgleich (§§ 9 und 24 Mehrwertausgleichsgesetz11).
+a.
+
+1. 7. 23 - 121
+
+19
+
+230
+
+EG ZGB
+
 § 195.47 Die gesetzlichen Pfandrechte bedürfen zu ihrer Entstehung keiner Eintragung. Die in § 194 lit. c und f genannten erlöschen
 jedoch, wenn sie nicht innerhalb von sechs Monaten nach der Fälligkeit der Forderung eingetragen werden, diejenigen nach § 194 lit. e,
 wenn sie nicht eingetragen werden innerhalb von drei Jahren nach der
@@ -722,13 +694,6 @@ nach dem Zeitpunkt der Entstehung der Forderung. Sie gehen allen
 übrigen Pfandrechten vor. Ihre eigene Rangordnung bestimmt sich
 nach der Reihenfolge ihrer Aufzählung in § 194. Die in § 194 lit. f
 genannten Pfandrechte stehen untereinander im gleichen Rang.
-
-20
-
-EG ZGB
-
-230
-
 § 197. Einen gesetzlichen Anspruch auf Errichtung eines Grundpfandrechts haben:
 a und b.
 c. die Gemeinden für die Kosten des Vollzugs und der Ausführung
@@ -745,6 +710,13 @@ Pfandgläubiger verpflichtet, die Versicherungssumme anzunehmen und
 an ihren Forderungen abschreiben zu lassen.
 § 200. Als übliche Zinstage gelten der erste Mai und der erste
 November (Art. 844 Abs. 1 ZGB21).
+
+20
+
+EG ZGB
+
+230
+
 § 201. Die Kündbarkeit der Schuldbriefe kann nicht weiter beschränkt werden als so, dass der Schuldner nicht vor Ablauf von sechs
 Jahren, der Gläubiger nicht vor Ablauf von 24 Jahren auf die gesetzlich
 zulässige Zeit künden darf (Art. 844 Abs. 2 ZGB21).
@@ -756,15 +728,6 @@ Bewilligung des Regierungsrates. Sie darf nur vertrauenswürdigen
 Personen erteilt werden.
 2 Der Regierungsrat ist ermächtigt, solche Bewilligungen inskünftig nur noch an öffentliche Anstalten des Kantons oder der Gemeinden sowie an gemeinnützige Unternehmungen zu erteilen (Art. 907
 ZGB21).
-
-1. 7. 22 - 117
-
-21
-
-230
-
-EG ZGB
-
 § 203. 1 Der Pfandleiher darf an Zins nicht mehr als 1% für den
 Monat beziehen.
 2 Der Zins darf nicht vorausgenommen werden.
@@ -783,6 +746,15 @@ des Darlehens und der Zinsen einzulösen.
 § 206. Der Pfandleiher hat die bei ihm hinterlegten Pfänder
 gegen Feuergefahr zu versichern.
 § 207. Der Verkauf der Pfandgegenstände erfolgt ohne vorgängige Betreibung durch das Betreibungsamt.
+
+1. 7. 23 - 121
+
+21
+
+230
+
+EG ZGB
+
 § 208. Gold- und Silbersachen dürfen nicht unter dem Metallwert, der durch Schätzung festzustellen und im Gantprotokoll vorzumerken ist, versteigert werden. Für die Richtigkeit der Schätzung
 haftet die Gantbeamtung, welche ihrerseits das Gutachten Sachverständiger einzuholen berechtigt ist. Wenn auf der Gant weniger als
 der Metallwert geboten wird, so soll dieser von der Gantbeamtung
@@ -794,13 +766,6 @@ bestimmen, in welcher sie auf die Gant zu bringen sind.
 § 210. Ist der Anspruch des Verpfänders auf den Überschuss des
 Pfanderlöses durch Verjährung erloschen, so fällt der hinterlegte Betrag in das Armengut der Gemeinde.
 § 211.64
-
-22
-
-EG ZGB
-
-230
-
 § 212.56, 63 1 Pfandleiher sind zu ordnungsgemässer Führung von
 Geschäftsbüchern nach den Grundsätzen einer kaufmännischen Buchführung und zur Aufbewahrung der Geschäftspapiere verpflichtet.
 2 Die Verordnung20 regelt die Einzelheiten über die Geschäftsführung und deren Kontrolle.
@@ -814,7 +779,15 @@ soweit das Bundesgesetz über den Konsumkredit25 sie der Bewilligungspflicht unt
 den Konsumkredit unterstehen, dürfen die jährlichen Kreditkosten
 höchstens 18 Prozent betragen. Als Kreditkosten gelten die Beträge,
 die der Kreditnehmer zusätzlich zum beanspruchten Kredit schuldet.
-Bei Teilzahlungskrediten und Krediten mit periodisch sinkender Beanspruchungsgrenze sind die Kreditkosten in analoger Anwendung
+Bei Teilzahlungskrediten und Krediten mit periodisch sinkender Be-
+
+22
+
+EG ZGB
+
+230
+
+anspruchungsgrenze sind die Kreditkosten in analoger Anwendung
 von Anhang 1 des Bundesgesetzes über den Konsumkredit in Jahresprozenten zu berechnen.
 2 Diese Kreditgeschäfte dürfen nicht vom Eingehen weiterer Verpflichtungen wie der Übernahme von Geschäftsanteilen, Obligationen
 oder Waren oder der Entrichtung von Jahresbeiträgen abhängig gemacht werden.
@@ -829,14 +802,6 @@ G. Grundbuchwesen56
 § 217. Die Anlage des Grundbuches erfolgt nach politischen
 Gemeinden. Das Obergericht kann für einzelne Gemeinden andere
 Vorschriften aufstellen.
-1. 7. 22 - 117
-
-23
-
-230
-
-EG ZGB
-
 § 218. Die neben den Vorschriften des Bundes für die Grundbuchführung, insbesondere mit Rücksicht auf die bisherigen Einrichtungen und nach Massgabe des Bedürfnisses weiter erforderlichen
 Vorschriften werden durch eine Verordnung des Obergerichtes7 festgestellt.
 § 219. Durch Beschluss des Kantonsrates kann angeordnet werden, dass an Stelle der Belege für die Grundbucheintragung ein Urkundenprotokoll treten soll, dessen Einschreibungen die öffentliche
@@ -847,6 +812,15 @@ Ausstellung, Prüfung und Unterzeichnung der Pfandtitel6. Es kann für
 die Kontrolle weitere Bestimmungen aufstellen.
 § 221.40 Die Einteilung des Kantons in Grundbuchkreise, die Organisation der Grundbuchämter und die Gebühren richten sich nach
 dem Notariatsgesetz4.
+
+1. 7. 23 - 121
+
+23
+
+230
+
+EG ZGB
+
 § 222.71
 
 Fünfter Abschnitt: Obligationenrecht
@@ -854,12 +828,6 @@ A. Versteigerung
 § 223. Freiwillige öffentliche Versteigerungen bedürfen der Mitwirkung des Gemeindeammanns. Ausgenommen sind die Versteigerungen von Staatsbehörden und die Versteigerungen von Gemeinden
 und öffentlichrechtlichen Korporationen über den Ertrag der Gemeinde- oder Korporationsgüter, die Jahresnutzungen, die Verpachtung der gemeinsamen Grundstücke und über das Halten von Zuchttieren.
 §§ 224–229.
-
-24
-
-EG ZGB
-
-230
 
 B. Miete und Pacht67
 § 229 a.67 1 Der Mäkler (Art. 412 ff. OR24) von Wohnräumen im
@@ -871,6 +839,13 @@ nach Abschluss des Mäklervertrages kein Mietvertrag zustande, ist die
 Sicherheitsleistung dem Mietinteressenten zurückzuerstatten.
 § 229 b.54, 75 1 Beträgt der Leerwohnungsbestand im Kanton höchstens 1,5%, sind Vermieterinnen und Vermieter von Wohnräumen verpflichtet, beim Abschluss eines Mietvertrages das in Art. 270 Abs. 2
 OR24 vorgesehene Formular zu verwenden.
+
+24
+
+EG ZGB
+
+230
+
 2 Das kantonale statistische Amt ermittelt jeweils per 1. Juni den
 Leerwohnungsbestand im Kanton. Liegt der Leerwohnungsbestand
 gegenüber dem Vorjahr neu unter dem Wert von 1,5%, ordnet der
@@ -886,15 +861,6 @@ Aufsicht aus (Art. 406 c Abs. 1 OR24).
 
 D. Vorlegung von beweglichen Sachen oder Urkunden67
 § 230. Wer ein rechtliches Interesse an der Vorzeigung einer beweglichen Sache hat und das Vorhandensein dieses Interesses bescheinigt, darf vom Inhaber fordern, dass er sie zur Einsichtnahme vorlege.
-
-1. 7. 22 - 117
-
-25
-
-230
-
-EG ZGB
-
 § 231. Die Einsicht gerichtlicher oder notarialischer Akten und
 Protokolle oder anderer öffentlicher Urkunden ist Privatpersonen gestattet, sofern ein rechtliches Interesse an der Einsichtnahme bescheinigt wird.
 § 232. Die Einsichtnahme in eine Privaturkunde kann von jedermann, der nach dem Inhalt der Urkunde als Beteiligter erscheint, insoweit verlangt werden, als ein rechtliches Interesse an der Einsichtnahme bescheinigt wird. Insbesondere gilt dies für:
@@ -907,7 +873,15 @@ die Bücher der Börsenagenten und Sensale für die Personen, deren
 Geschäfte sie vermitteln,
 die Geschäftsbücher der Gewerbetreibenden und Handwerker für
 ihre Kunden und Angestellten, Arbeiter und Gesellen.
+
+1. 7. 23 - 121
+
+25
+
+230
 § 233.
+
+EG ZGB
 
 Gefahr und Kosten der Vorlegung trägt der Gesuchsteller.
 
@@ -919,12 +893,6 @@ die Öffentlichkeit der im Schweizerischen Zivilgesetzbuch21 vorgesehenen Regist
 Kaufleuten.
 §§ 235bis–235quater.
 § 235 a.46
-
-26
-
-EG ZGB
-
-230
 
 Sechster Abschnitt: Beurkundung und Beglaubigung
 A. Öffentliche Beurkundung
@@ -944,31 +912,28 @@ Tatsachen und für die Beobachtung der vorgeschriebenen Formen verantwortlich.
 Notar die Identität und gegebenenfalls die Vertretungsbefugnis der
 mitwirkenden Personen, ihre Urteilsfähigkeit und soweit erforderlich
 ihre Handlungsfähigkeit.
+26
+
+EG ZGB
+
+230
+
 2 Fehlt es an den Voraussetzungen oder erscheinen diese als zweifelhaft, lehnt der Notar die Beurkundung ab. Auf Verlangen der
 Parteien kann er sie gleichwohl vornehmen, hat aber in der Urkunde
 einen entsprechenden Vorbehalt anzubringen.
 3 Der Notar vergewissert sich, dass der Inhalt der von den Parteien
 vorgelegten oder für sie von ihm aufgesetzten Urkunde dem wirklichen Parteiwillen entspricht, und er sorgt dafür, dass die Urkunde
 diesen klar und vollständig zum Ausdruck bringt.
+
 § 240. 1 Der Notar verliest den Parteien die Urkunde oder lässt
 sie von diesen unter seiner Aufsicht durchlesen. Die Parteien haben
 ausdrücklich zu erklären, dass die Urkunde ihrem Willen entspreche,
 und diese zu unterzeichnen.
-
-1. 7. 22 - 117
-
-27
-
-230
-
-EG ZGB
-
 2 Sodann vollzieht der Notar die Beurkundung, indem er auf der
 Urkunde erklärt, diese enthalte den ihm mitgeteilten Parteiwillen, sei
 von den Parteien zur Kenntnis genommen, von ihnen genehmigt und
 unterzeichnet worden. Er siegelt und unterzeichnet die Urkunde unter
 Angabe von Ort und Zeit der Beurkundung.
-
 § 241. Beurkundungshandlungen gemäss § 240 haben im Beisein
 aller beteiligten Personen in der Regel im Amtslokal des Notars zu
 geschehen und sind ohne wesentliche Unterbrechung zu Ende zu führen.
@@ -986,6 +951,14 @@ die Abtretung oder Belastung von Grundeigentum abgeschlossen wird.
 die nicht unterzeichnen können, sowie über die Form der Beurkundung und die Aufbewahrung der Urkunden. Es kann für bestimmte
 Beurkundungsgeschäfte abweichende Vorschriften aufstellen.
 
+1. 7. 23 - 121
+
+27
+
+230
+
+EG ZGB
+
 B. Beglaubigungen
 § 246. 1 Jeder Gemeindeammann34 und jeder Notar des Kantons
 ist zur Vornahme von Beglaubigungen ermächtigt.
@@ -994,13 +967,6 @@ andern Stellen übertragen ist, bleibt vorbehalten.
 3 Auf Verlangen beglaubigt die vom Regierungsrat bezeichnete
 Stelle die Unterschriften der in Abs. 1 und 2 aufgeführten Personen
 und bezeugt deren Befugnis, Beglaubigungen vorzunehmen.49
-
-28
-
-EG ZGB
-
-230
-
 § 247. 1 Die Beglaubigung einer Unterschrift oder eines Handzeichens erfolgt nur, wenn die Unterschrift oder das Handzeichen in
 Gegenwart des Beamten vollzogen oder vom Aussteller persönlich
 anerkannt worden ist.
@@ -1018,6 +984,13 @@ ist erforderlich,
 der Beglaubigung ausdrücklich zu erwähnen,
 2. dass die Abschrift oder Kopie mit dem Original verglichen wurde.
 2 Finden sich im Original Streichungen, Einschaltungen und dergleichen, so werden diese Umstände in der Abschrift vermerkt.
+
+28
+
+EG ZGB
+
+230
+
 § 249. 1 Bei Auszügen aus Urkunden wird in gleicher Weise verfahren, und es wird in der Abschrift nicht nur vermerkt, dass sie nur
 einen Auszug enthält, sondern es werden auch die Auslassungen hervorgehoben. Ausserdem kann im Zeugnis bescheinigt werden, dass nach
 Ansicht des Beamten nichts zur Sache Gehöriges weggelassen worden
@@ -1026,15 +999,6 @@ sei.
 § 250. Die Sicherung des Datums einer Privaturkunde erfolgt
 durch eine vom Beamten auf die Urkunde zu setzende Bescheinigung,
 wann und durch wen die Urkunde vorgelegt wurde.
-
-1. 7. 22 - 117
-
-29
-
-230
-
-EG ZGB
-
 § 250 a.77 Wer zur Vornahme von Beglaubigungen ermächtigt ist,
 darf die Übereinstimmung einer von ihm erstellten elektronischen Abschrift mit dem Originaldokument auf Papier sowie die Echtheit von
 Unterschriften elektronisch beglaubigen.
@@ -1053,6 +1017,14 @@ III. Eltern- und Kindesrecht
 
 IV. Vormundschaftsrecht
 § 256.
+1. 7. 23 - 121
+
+29
+
+230
+
+EG ZGB
+
 § 257. Vormundschaften über Personen, deren Aufenthalt unbekannt ist, werden als Beistandschaften fortgeführt.
 § 258.
 
@@ -1060,15 +1032,7 @@ V. Grundpfandrecht
 § 259. 1 Dem Inhaberschuldbrief des neuen Rechts werden gleichgestellt: die Schuldbriefe sowie diejenigen Kaufschuldbriefe, welche die
 Bemerkung enthalten, dass bei dem dem Titel zu Grunde liegenden
 Rechtsgeschäft die Nachwährschaft wegbedungen worden ist.
-
-30
-
-EG ZGB
-
-230
-
 2 Der Grundpfandverschreibung des neuen Rechts werden die Versicherungsbriefe gleichgestellt (Kreditversicherungsbriefe, Weibergutsversicherungsbriefe, Bürgschaftsversicherungsbriefe und dergleichen).
-
 § 260. 1 Gülten, die unter dem früheren Rechte errichtet worden
 sind, können, auch wo ursprünglich an eine ewige Gült gedacht war,
 nach den für Schuldbriefe geltenden Aufkündigungsfristen und Terminen abgelöst werden.
@@ -1088,24 +1052,19 @@ Schuld der Wert ihrer Grundstücke zur Zeit der Geschreiung.
 oder teilweise zur Befriedigung des Gläubigers verwendet worden, so
 hat der Geschreite das Rückgriffsrecht gegen den eigentlichen Schuldner, nicht aber gegen die Mitgeschreiten.
 §§ 263–265.
+30
+
+EG ZGB
+
+230
 
 VI. Einführung des Grundbuches
 § 266. 1 Das Grundbuch wird aufgrund einer amtlichen Vermessung eingeführt. Ausnahmsweise kann das Obergericht da, wo ein Vermessungswerk noch nicht besteht, die Anlegung des Grundbuches gestützt auf Liegenschaftsverzeichnisse bewilligen (Art. 40 Schlusstitel
 ZGB21).
-
-1. 7. 22 - 117
-
-31
-
-230
-
-EG ZGB
-
 2 Der Zeitpunkt der Einführung für die einzelnen Gemeinden oder
 Gemeindeteile (§ 217) wird durch das Obergericht bestimmt32; es entscheidet über den Umfang der Bereinigung der bestehenden dinglichen Rechte (Art. 43 Schlusstitel ZGB21) und trifft die erforderlichen
 Anordnungen.
 3 . . .71
-
 § 267. Zur Bereinigung der Pfandbelastungen kann vor der Anlegung des Grundbuches die Ablösung aller ältern Pfandrechte, unter
 Beobachtung der gesetzlichen Aufkündigungsfristen und Termine,
 angeordnet werden, auch wenn nach dem Inhalt der Pfandtitel die
@@ -1125,18 +1084,20 @@ entweder abzulösen oder auf das ganze Grundstück auszudehnen.
 § 270. Ist die Anlegung des Grundbuches für einen Grundbuchkreis vollendet, so wird dies nach Anweisung des Obergerichtes öffentlich bekannt gemacht. Damit ist die Anzeige zu verbinden, dass alle
 nicht eingetragenen dinglichen Rechte erlöschen, sofern sie nicht binnen zwei Jahren zur Eintragung gelangen (Art. 44 Abs. 2 Schlusstitel
 ZGB21).
+
+1. 7. 23 - 121
+
+31
+
+230
+
+EG ZGB
+
 § 271.65 1 Streitigkeiten, die sich bei der Anlegung des Grundbuches über die Eintragung dinglicher Rechte ergeben, werden vom
 Grundbuchverwalter, wenn ein von ihm anzustellender Sühnversuch
 erfolglos bleibt, ungeachtet des Streitwerts an das Einzelgericht gewiesen.
 2 Das Gericht teilt den rechtskräftigen Entscheid dem Grundbuchverwalter mit.
 § 272.71
-
-32
-
-EG ZGB
-
-230
-
 § 273. Die nähern Vorschriften über die Einführung des Grundbuches, insbesondere auch über die Eintragung der Flurwege, werden,
 soweit deren Erlass Sache des Kantons ist, durch eine Verordnung des
 Obergerichts6 festgestellt.
@@ -1160,7 +1121,16 @@ denn, dass sich aus dem Zivilgesetzbuch21 oder dem Einführungsgesetz
 der Fortbestand desselben ergibt.
 2 Das kantonale öffentliche Recht bleibt bestehen, soweit sich nicht
 aus dem Zivilgesetzbuch21 oder dem Einführungsgesetz Abänderungen ergeben.
-3 Insbesondere sind aufgehoben:
+
+32
+
+EG ZGB
+
+230
+
+3
+
+Insbesondere sind aufgehoben:
 a. das Privatrechtliche Gesetzbuch vom 4. September 1887,
 b. vom Gesetz betreffend die Einführung des Bundesgesetzes über
 Schuldbetreibung und Konkurs vom 5. Juli 1891 §§ 19–36, 38, 40–
@@ -1169,14 +1139,6 @@ c. das Gesetz betreffend die Gewerbe der Pfandleiher, Feilträger und
 Gelddarleiher vom 21. Mai 1882,
 d. § 5 des Gesetzes betreffend die Streitigkeiten im Verwaltungsfach
 vom 23. Juni 1831,
-1. 7. 22 - 117
-
-33
-
-230
-
-EG ZGB
-
 e. die Verordnung betreffend die Rekurs- und Appellationsfristen im
 Verwaltungsfach vom 29. Juni 1844,
 f. die Verordnung betreffend die Sicherstellung von Verlassenschaften vom 8. April 1903.
@@ -1201,26 +1163,27 @@ LS 211.1.
 3 LS 232.3.
 4 LS 242.
 5 LS 242.2.
-6 LS 252.
-7 LS 252.1.
+2
+
+1. 7. 23 - 121
+
+33
+
+230
+6
+
+EG ZGB
+
+LS 252.
+LS 252.1.
 8 LS 351.
 9 LS 631.1.
 10 LS 700.1.
 11 LS 700.9.
 12 LS 722.1.
 13 LS 724.11.
-2
-
-34
-
-EG ZGB
-
-230
-
-14
-
-LS 781.
-LS 833.1.
+14 LS 781.
+15 LS 833.1.
 16 LS 852.1.
 17 LS 862.1.
 18 LS 910.1.
@@ -1251,7 +1214,17 @@ Kraft seit 1. Januar 1983 (OS 48, 618).
 1. Januar 1988.
 40 Fassung gemäss Notariatsgesetz vom 9. Juni 1985 (OS 49, 423). In Kraft seit
 1. Januar 1989 (OS 50, 530).
-41 Eingefügt durch Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft
+7
+
+34
+
+EG ZGB
+
+230
+
+41
+
+Eingefügt durch Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft
 seit 1. Januar 1991 (OS 51, 350).
 42 Fassung gemäss Wasserwirtschaftsgesetz vom 2. Juni 1991 (OS 51, 707). In
 Kraft seit 1. Januar 1993 (OS 52, 255).
@@ -1260,18 +1233,7 @@ Kraft seit 1. Januar 1993 (OS 52, 255).
 1996 (OS 53, 170).
 45 Fassung gemäss G vom 12. März 1995 (OS 53, 167). In Kraft seit 1. Januar 1996
 (OS 53, 170).
-15
-
-1. 7. 22 - 117
-
-35
-
-230
-46
-
-EG ZGB
-
-Aufgehoben durch G vom 24. September 1995 (OS 53, 271). In Kraft seit
+46 Aufgehoben durch G vom 24. September 1995 (OS 53, 271). In Kraft seit
 1. Januar 1996 (OS 53, 301).
 47 Fassung gemäss G vom 8. Juni 1997 (OS 54, 193). In Kraft seit 1. Januar 1999.
 48 Fassung gemäss G vom 7. Juni 1998 (OS 54, 658). In Kraft seit 1. April 1999
@@ -1303,7 +1265,17 @@ des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006
 Kraft seit 1. Januar 2008.
 60 Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In
 Kraft seit 1. Januar 2008.
-61 Eingefügt durch G vom 24. September 2007 (OS 62, 595; ABl 2007, 409). In
+
+1. 7. 23 - 121
+
+35
+
+230
+61
+
+EG ZGB
+
+Eingefügt durch G vom 24. September 2007 (OS 62, 595; ABl 2007, 409). In
 Kraft seit 1. Januar 2008.
 62 Fassung gemäss G vom 24. September 2007 (OS 62, 595; ABl 2007, 409). In
 Kraft seit 1. Januar 2008.
@@ -1311,16 +1283,7 @@ Kraft seit 1. Januar 2008.
 2010.
 64 Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
 2010.
-
-36
-
-EG ZGB
-
-230
-
-65
-
-Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation
+65 Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation
 und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 574; ABl 2009, 1489).
 In Kraft seit 1. Januar 2011.
 66 Eingefügt durch G vom 30. Mai 2011 (OS 66, 643; ABl 2010, 1791). In Kraft
@@ -1351,13 +1314,24 @@ seit 1. April 2016.
 79 Fassung gemäss Berichtigung vom 26. März 2019 (OS 74, 149). In Kraft seit
 26. März 2019.
 80 Fassung gemäss Gewaltschutzgesetz vom 13. Januar 2020 (OS 75, 301; ABl 201903-22). In Kraft seit 1. Juli 2020.
-81 Eingefügt durch Mehrwertausgleichsgesetz vom 28. Oktober 2019 (OS 75, 626;
+
+36
+
+EG ZGB
+
+230
+
+81
+
+Eingefügt durch Mehrwertausgleichsgesetz vom 28. Oktober 2019 (OS 75, 626;
 ABl 2018-02-16). In Kraft seit 1. Januar 2021.
 82 Eingefügt durch G vom 4. Oktober 2021 (OS 76, 663; ABl 2021-01-29). In Kraft
 seit 1. Januar 2022.
 83 Fassung gemäss G vom 7. Februar 2022 (OS 77, 311; ABl 2020-09-04). In Kraft
 seit 1. Juli 2022.
+84 Aufgehoben durch Gesetz über die Nutzung des Untergrundes vom 25. Mai
+2020 (OS 78, 228; ABl 2016-12-02). In Kraft seit 1. Juli 2023.
 
-1. 7. 22 - 117
+1. 7. 23 - 121
 
 37
