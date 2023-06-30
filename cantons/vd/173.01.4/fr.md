@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "173.01.4"
 title: "RÈGLEMENT sur les autres activités lucratives des magistrats professionnels de l'ordre judiciaire"
 lang: "fr"
-version: "2008-07-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/4d45eddd-767c-4a0f-8351-bf1e30734fc4/html"
+version: "2023-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/173.01.4?id=039e2ea0-e35e-410b-8b88-69629bae682f"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20077"
 format: "portal-html"
 ---
@@ -47,7 +47,7 @@ arrête
 
 ###### Art. 5 Autorisation[^2]
 
-<sup>1</sup> L'exercice des autres activités lucratives est soumis à l'autorisation préalable du Tribunal cantonal.
+<sup>1</sup> L'exercice des autres activités lucratives est soumis à l'autorisation préalable du Tribunal cantonal, sauf pour les juges cantonaux.
 
 ###### Art. 6 Contrôle
 
