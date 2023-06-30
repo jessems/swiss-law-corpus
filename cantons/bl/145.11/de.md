@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "145.11"
 title: "Dienstordnung der Sicherheitsdirektion"
 lang: "de"
-version: "2022-04-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/145.11/versions/3031/show_as_json"
+version: "2023-07-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/145.11/versions/3638/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3116"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Dienstordnung<br>der Sicherheitsdirektion \*
 
-Vom 23.10.1984 (Stand 01.04.2022)
+Vom 23.10.1984 (Stand 01.07.2023)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -172,6 +172,7 @@ Die Direktionsvorsteherin oder der Direktionsvorsteher kann weitere Personen zur
 - a.<sup>ter</sup> \* Controlling;
 - a.<sup>quater</sup> \* Human Resources (HR):
   -  Organisation;
+- a.<sup>quinquies</sup> \* Ressort Digitalisierung;
 - b. Familien, Integration und Dienste mit den Fachbereichen:
   -  Familien;
   -  Integration;
@@ -757,6 +758,7 @@ GS 28.710
 | 22.06.2021 | 01.08.2021 | § 5b | eingefügt | GS 2021.054 |
 | 22.06.2021 | 01.08.2021 | § 15 Abs. 2, Bst. b. | aufgehoben | GS 2021.054 |
 | 22.06.2021 | 01.08.2021 | § 15 Abs. 2, Bst. g. | geändert | GS 2021.054 |
+| 27.06.2023 | 01.07.2023 | § 6a Abs. 1, Bst. a.<sup>quinquies</sup> | eingefügt | GS 2023.049 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -858,6 +860,7 @@ GS 28.710
 | § 6a Abs. 1, Bst. a.<sup>bis</sup> | 20.03.2018 | 01.01.2019 | eingefügt | GS 2018.024 |
 | § 6a Abs. 1, Bst. a.<sup>ter</sup> | 20.03.2018 | 01.01.2019 | eingefügt | GS 2018.024 |
 | § 6a Abs. 1, Bst. a.<sup>quater</sup> | 20.03.2018 | 01.01.2019 | eingefügt | GS 2018.024 |
+| § 6a Abs. 1, Bst. a.<sup>quinquies</sup> | 27.06.2023 | 01.07.2023 | eingefügt | GS 2023.049 |
 | § 6a Abs. 1, Bst. b., 3. | 20.03.2018 | 01.01.2019 | aufgehoben | GS 2018.024 |
 | § 6a Abs. 1, Bst. b., 3.1 | 20.03.2018 | 01.01.2019 | aufgehoben | GS 2018.024 |
 | § 6a Abs. 1, Bst. b., 3.2 | 20.03.2018 | 01.01.2019 | aufgehoben | GS 2018.024 |
