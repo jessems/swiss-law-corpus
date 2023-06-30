@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/226"
 title: "Federal Act of 5 October 2001 on the Protection of Designs (Designs Act, DesA)"
 short: "DesA"
 lang: "en"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/226/20220101/en/xml/fedlex-data-admin-ch-eli-cc-2002-226-20220101-en-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/226/20230701/en/xml/fedlex-data-admin-ch-eli-cc-2002-226-20230701-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act <br>on the Protection of Designs
 
 (Designs Act, DesA)
 
-of 5 October 2001 (Status as of 1 January 2022)
+of 5 October 2001 (Status as of 1 July 2023)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -360,15 +360,15 @@ On complaint from the right holder, any person who wilfully infringes the design
 - b. participates in, encourages or facilitates such unauthorised use;
 - c. refuses to provide the competent authority with information on the origin and extent of unlawfully manufactured items in his possession and to name the recipients and disclose the extent of any distribution to commercial customers.
 
-<sup>2</sup> If the offender acts for commercial gain, he shall be prosecuted *ex officio*. The penalty is a custodial sentence not exceeding five years or a monetary penalty. The custodial sentence shall be combined with a monetary penalty.[^22]
+<sup>2</sup> If the offender acts for commercial gain, he shall be prosecuted *ex officio*. The penalty is a custodial sentence not exceeding five years or a monetary penalty. …[^22] [^23]
 
-###### Art. 41a[^23] Non-punishable acts
+###### Art. 41a[^24] Acts that are not offences
 
 Acts under Article 9 paragraph 1<sup>bis</sup>are not criminal offences.
 
 ###### Art. 42 Offences committed within a business
 
-Articles 6 and 7 of the Federal Act of 22 March 1974[^24] on Administrative Criminal Law apply to offences committed within a business by subordinates, agents or representatives.
+Articles 6 and 7 of the Federal Act of 22 March 1974[^25] on Administrative Criminal Law apply to offences committed within a business by subordinates, agents or representatives.
 
 ###### Art. 43 Suspension of proceedings
 
@@ -386,17 +386,17 @@ The court may order the forfeiture and sale or destruction of the unlawfully pro
 
 Prosecution is the responsibility of the cantons.
 
-## Section 5 <br>Assistance provided by the Federal Office for Customs and Border Security[^25]
+## Section 5 <br>Assistance provided by the Federal Office for Customs and Border Security[^26]
 
-###### Art. 46 Notification of suspicious goods[^26]
+###### Art. 46 Notification of suspicious goods[^27]
 
-<sup>1</sup> The Federal Office for Customs and Border Security (FOCBS) is authorised to notify the right holder of a filed design if there is any suspicion that unlawfully manufactured items may imminently be brought into or taken out of Swiss customs territory.[^27]
+<sup>1</sup> The Federal Office for Customs and Border Security (FOCBS) is authorised to notify the right holder of a filed design if there is any suspicion that unlawfully manufactured items may imminently be brought into or taken out of Swiss customs territory.[^28]
 
-<sup>2</sup> In such cases, the FOCBS[^28] is authorised to withhold the items for three working days in order that the right holder may file an application under Article 47.
+<sup>2</sup> In such cases, the FOCBS[^29] is authorised to withhold the items for three working days in order that the right holder may file an application under Article 47.
 
 ###### Art. 47 Application for assistance
 
-<sup>1</sup> If the right holder or a licensee of a filed design entitled to initiate proceedings has clear indications that unlawfully manufactured items may imminently be brought into or taken out of Swiss customs territory, he may request the FOCBS in writing to refuse the release of the items.[^29]
+<sup>1</sup> If the right holder or a licensee of a filed design entitled to initiate proceedings has clear indications that unlawfully manufactured items may imminently be brought into or taken out of Swiss customs territory, he may request the FOCBS in writing to refuse the release of the items.[^30]
 
 <sup>2</sup> The person filing the application (the applicant) must provide all relevant information available to him that is necessary for the FOCBS’s decision; this includes a precise description of the items.
 
@@ -404,13 +404,13 @@ Prosecution is the responsibility of the cantons.
 
 ###### Art. 48 Withholding of items
 
-<sup>1</sup> If the FOCBS, based on an application under Article 47 paragraph 1, has reasonable grounds to suspect that certain items intended to be brought into or taken out of Swiss customs territory have been unlawfully manufactured, then it shall notify both the applicant and the declarant, holder or owner of the items accordingly.[^30]
+<sup>1</sup> If the FOCBS, based on an application under Article 47 paragraph 1, has reasonable grounds to suspect that certain items intended to be brought into or taken out of Swiss customs territory have been unlawfully manufactured, then it shall notify both the applicant and the declarant, holder or owner of the items accordingly.[^31]
 
 <sup>2</sup> The FOCBS shall withhold the items in question for a maximum of ten working days from the time of notification pursuant to paragraph 1, so that the applicant may obtain preliminary measures.
 
 <sup>3</sup> Where justified by circumstances, the FOCBS may withhold the items in question for a maximum of ten additional working days.
 
-###### Art. 48a[^31] Samples
+###### Art. 48a[^32] Samples
 
 <sup>1</sup> While the items are being withheld, the FOCBS is authorised to hand over or deliver to the applicant, on request, samples for examination or to permit the applicant to inspect the items being withheld.
 
@@ -418,7 +418,7 @@ Prosecution is the responsibility of the cantons.
 
 <sup>3</sup> They must be returned after the examination has been carried out, if this is reasonable. If samples are retained by the applicant, they are subject to the provisions of customs legislation.
 
-###### Art. 48b[^32] Safeguarding of manufacturing and trade secrets
+###### Art. 48b[^33] Safeguarding of manufacturing and trade secrets
 
 <sup>1</sup> At the same time as notification is made in accordance with Article 48 paragraph 1, the FOCBS shall inform the declarant, holder or owner of the items of the possible handover of samples or the opportunity to inspect them in accordance with Article 48*a* paragraph 1.
 
@@ -426,7 +426,7 @@ Prosecution is the responsibility of the cantons.
 
 <sup>3</sup> The FOCBS may refuse to hand over samples on reasoned request from the declarant, holder or owner.
 
-###### Art. 48c[^33] Application for destruction of the items
+###### Art. 48c[^34] Application for destruction of the items
 
 <sup>1</sup> When making an application under Article 47 paragraph 1, the applicant may submit a written request to the FOCBS to destroy the items.
 
@@ -434,29 +434,29 @@ Prosecution is the responsibility of the cantons.
 
 <sup>3</sup> The application for destruction does not result in an extension to the time limits for obtaining preliminary measures under Article 48 paragraphs 2 and 3.
 
-###### Art. 48d[^34] Consent
+###### Art. 48d[^35] Consent
 
 <sup>1</sup> The destruction of the items requires the consent of the declarant, holder or owner.
 
 <sup>2</sup> Consent is deemed to be given if the declarant, holder or owner does not expressly object to the destruction within the time limits under Article 48 paragraphs 2 and 3.
 
-###### Art. 48e[^35] Evidence
+###### Art. 48e[^36] Evidence
 
 Before the destruction of the items, the FOCBS shall remove samples and hold them in safekeeping as evidence in any actions for damages.
 
-###### Art. 48f[^36] Damages
+###### Art. 48f[^37] Damages
 
 <sup>1</sup> If the destruction of the items proves to be unjustified, the applicant is exclusively liable for the resultant loss.
 
 <sup>2</sup> If the declarant, holder or owner has given express written consent for the destruction, no claims for damages may be made against the applicant if the destruction later proves to be unjustified.
 
-###### Art. 48g[^37] Costs
+###### Art. 48g[^38] Costs
 
 <sup>1</sup> The destruction of the items is carried out at the expense of the applicant.
 
 <sup>2</sup> The decision about the costs of collecting and safekeeping samples under Article 48*e* are decided by the court in connection with the assessment of claims for damages in accordance with Article 48*f* paragraph 1.
 
-###### Art. 49[^38] Accountability statement and damages
+###### Art. 49[^39] Accountability statement and damages
 
 <sup>1</sup> Where it is anticipated that withholding the items may lead to a loss being incurred, the FOCBS may make withholding of the items dependent on the applicant providing them with an accountability statement. As an alternative to this statement and where justified by circumstances, the FOCBS may request the applicant to provide appropriate security.
 
@@ -488,7 +488,7 @@ The repeal and amendment of the current law is regulated in the Annex.
 
 <sup>2</sup> The Federal Council shall determine the commencement date.
 
-Commencement date: 1 July 2002[^39]
+Commencement date: 1 July 2002[^40]
 
 Annex
 
@@ -498,13 +498,13 @@ Annex
 
 I
 
-The Federal Act of 30 March 1900[^40] on Industrial Designs is repealed.
+The Federal Act of 30 March 1900[^41] on Industrial Designs is repealed.
 
 II
 
 The following federal acts are amended as follows:
 
-…[^41]
+…[^42]
 
 [^1]: SR 101
 [^2]: Amended by Annex No 5 of the FA of 21 June 2013, in force since 1 Jan. 2017 (AS 2015 3631; BBl 2009 8533).
@@ -518,7 +518,7 @@ The following federal acts are amended as follows:
 [^10]: Amended by Annex No 5 of the FA of 19 Dec. 2003 on Electronic Signatures, in force since 1 Jan. 2005 (AS 2004 5085; BBl 2001 5679).
 [^11]: Inserted by Annex No 5 of the FA of 19 Dec. 2003 on Electronic Signatures, in force since 1 Jan. 2005 (AS 2004 5085; BBl 2001 5679).
 [^12]: [BS 11 1039]. See now the Agreement of 28 Nov. 1960 (SR 0.232.121.2).
-[^13]: [AS 1997 2173, 1999 2632, 2005 2323, 2006 4487, 2007 4477 Ziff. VI, 2008 1897, 2011 2251, 2013 1307, 2016 1049. AS 2016 4845 Art. 12]. See now the Ordinance of the IG of 14 June 2016 about fees (SR 232.148).
+[^13]: [AS 1997 2173; 1999 2632; 2005 2323; 2006 4487; 2007 4477 Ziff. VI; 2008 1897; 2011 2251; 2013 1307; 2016 1049. AS 2016 4845 Art. 12]. See now the Ordinance of the IG of 14 June 2016 about fees (SR 232.148).
 [^14]: Amended by Annex No 4 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
 [^15]: Repealed by Annex No 22 of the Federal Administrative Court Act of 17 June 2005, with effect from 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 [^16]: SR 220
@@ -527,23 +527,24 @@ The following federal acts are amended as follows:
 [^19]: Amended by Annex 1 No II 11 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 [^20]: Amended by Annex No 4 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
 [^21]: Amended by Annex No 4 of the FA of 22 June 2007, in force since 1 July. 2008 (AS 2008 2551; BBl 2006 1).
-[^22]: {Amended by Annex No 4 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^23]: {Inserted by Annex No 4 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^24]: SR 313.0
-[^25]: Amended by No I 4 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change in the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
-[^26]: Amended by Annex No 4 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^27]: Amended by No I 4 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change in the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
-[^28]: Name in accordance with No I 4 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change in the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743). This amendment has been made throughout the text.
-[^29]: Amended by Annex No 5 of the FA of 21 June 2013, in force since 1 Jan. 2017 (AS 2015 3631; BBl 2009 8533).
+[^22]: Third sentence repealed by No I 7 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^23]: Amended by Annex No 4 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^24]: Inserted by Annex No 4 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^25]: SR 313.0
+[^26]: Amended by No I 4 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change in the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
+[^27]: Amended by Annex No 4 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^28]: Amended by No I 4 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change in the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
+[^29]: Name in accordance with No I 4 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change in the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743). This amendment has been made throughout the text.
 [^30]: Amended by Annex No 5 of the FA of 21 June 2013, in force since 1 Jan. 2017 (AS 2015 3631; BBl 2009 8533).
-[^31]: Inserted by Annex No 4 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^31]: Amended by Annex No 5 of the FA of 21 June 2013, in force since 1 Jan. 2017 (AS 2015 3631; BBl 2009 8533).
 [^32]: Inserted by Annex No 4 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
 [^33]: Inserted by Annex No 4 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
 [^34]: Inserted by Annex No 4 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
 [^35]: Inserted by Annex No 4 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
 [^36]: Inserted by Annex No 4 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
 [^37]: Inserted by Annex No 4 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^38]: Amended by Annex No 4 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^39]: FCD of 8 March 2002.
-[^40]: [BS 2 873; AS 1956 805, 1962 459, 1988 1776 Annex No I let. f, 1992 288 Annex No 9, 1995 1784 5050 Annex No 3]
-[^41]: The amendments may be consulted under AS 2002 1456.
+[^38]: Inserted by Annex No 4 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^39]: Amended by Annex No 4 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^40]: FCD of 8 March 2002.
+[^41]: [BS 2 873; AS 1956 805; 1962 459; 1988 1776 Annex No I let. f; 1992 288 Annex No 9; 1995 1784, 5050 Annex No 3]
+[^42]: The amendments may be consulted under AS 2002 1456.
