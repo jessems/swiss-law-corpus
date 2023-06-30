@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "143.12"
 title: "Dienstordnung der Volkswirtschafts- und Gesundheitsdirektion"
 lang: "de"
-version: "2018-07-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/143.12/versions/2258/show_as_json"
+version: "2023-07-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/143.12/versions/3614/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3164"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Dienstordnung<br>der Volkswirtschafts- und Gesundheitsdirektion
 
-Vom 26.06.2018 (Stand 01.07.2018)
+Vom 26.06.2018 (Stand 01.07.2023)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -180,7 +180,7 @@ beschliesst:
 <sup>1</sup> Der Ebenrain gliedert sich neben einem allfälligen Stabsdienst in folgende Abteilungen:
 
 - a. Bildung und Beratung;
-- b. Ernährung, Hauswirtschaft und Gastronomie;
+- b. \* Ernährung und Tagungsstätte;
 - c. Produktion, Markt und Direktzahlungen;
 - d. Ländliche Entwicklung und Ressourcen;
 - e. Natur und Landschaft.
@@ -230,12 +230,14 @@ GS 2018.048
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 26.06.2018 | 01.07.2018 | Erlass | Erstfassung | GS 2018.048 |
+| 30.05.2023 | 01.07.2023 | § 19 Abs. 1, Bst. b. | geändert | GS 2023.039 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 26.06.2018 | 01.07.2018 | Erstfassung | GS 2018.048 |
+| § 19 Abs. 1, Bst. b. | 30.05.2023 | 01.07.2023 | geändert | GS 2023.039 |
 
 [^1]: GS 2017.083, SGS 140
 [^2]: GS 2017.086, SGS 140.11
