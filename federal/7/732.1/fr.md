@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/723"
 title: "Loi du 21 mars 2003 sur l'énergie nucléaire (LENu)"
 short: "LENu"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/723/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2004-723-20220101-fr-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/723/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-2004-723-20230701-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi<br>sur l’énergie nucléaire
 
 (LENu)
 
-du 21 mars 2003 (Etat le 1<sup>er</sup> janvier 2022)
+du 21 mars 2003 (État le 1<sup>er</sup> juillet 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -986,76 +986,78 @@ Les cantons peuvent prélever des émoluments auprès des détenteurs d’instal
 
 La Confédération peut verser des contributions à des organisations internationales actives dans le domaine de l’utilisation pacifique de l’énergie nucléaire, notamment en faveur de la non-prolifération des armements nucléaires, de la sécurité, de la santé et de l’environnement et participer à des projets internationaux.
 
-# Chapitre 9 Dispositions pénales[^46]
+# Chapitre 9 Dispositions pénales
 
 ###### Art. 88 Infractionsaux mesures de sécurité et de sûreté
 
 <sup>1</sup>
 
-Sera puni de l’emprisonnement ou de l’amende jusqu’à 500 000 francs quiconque, intentionnellement:
+Est puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire quiconque, intentionnellement:[^46]
 
 - a. fabrique ou livre des composants défectueux qui sont destinés à une centrale nucléaire et qui sont déterminants pour la sécurité nucléaire ou la sûreté;
 - b. dans une installation nucléaire, endommage, supprime, rend inutilisable, actionne en violation des prescriptions ou met hors service, omet d’installer ou ne met pas en état de fonctionner un dispositif déterminant pour la sécurité nucléaire ou pour la sûreté;
 - c. en manipulant des matières nucléaires ou des déchets radioactifs, néglige de prendre les mesures de protection qui sont déterminantes pour assurer la sécurité nucléaire ou la sûreté.
 
-<sup>2</sup> Quiconque met sciemment en danger la vie ou la santé d’un grand nombre de personnes ou des biens d’une valeur considérable appartenant à des tiers sera puni de la réclusion. Il pourra en outre être condamné à une amende de 500 000 francs au plus.
+<sup>2</sup> Quiconque met sciemment en danger la vie ou la santé d’un grand nombre de personnes ou des biens d’une valeur considérable appartenant à des tiers est puni d’une peine privative de liberté d’un an au moins.[^47]
 
-<sup>3</sup> Si l’auteur de l’infraction agit par négligence, il sera puni de l’emprisonnement ou d’une amende de 100 000 francs au plus.
+<sup>3</sup> L’auteur est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire s’il agit par négligence.[^48]
 
 ###### Art. 89 Infractions relatives à des articles nucléaires ou à des déchets radioactifs
 
 <sup>1</sup>
 
-Sera puni de l’emprisonnement ou d’une amende de 1 million de francs au plus quiconque, intentionnellement:
+Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, intentionnellement:[^49]
 
 - a. manipule sans autorisation des articles nucléaires ou des déchets radioactifs, ou ne respecte pas les conditions et les charges fixées dans l’autorisation;
 - b. dans une requête, donne des indications fausses ou incomplètes alors qu’elles sont essentielles pour l’octroi de l’autorisation, ou utilise une telle requête rédigée par un tiers;
-- c.[^47] ne déclare pas ou déclare de manière inexacte des articles nucléaires ou des déchets radioactifs destinés à l’importation, à l’exportation ou au transit;
+- c.[^50] ne déclare pas ou déclare de manière inexacte des articles nucléaires ou des déchets radioactifs destinés à l’importation, à l’exportation ou au transit;
 - d. personnellement ou par personne interposée, livre, transmet ou procure à titre d’intermédiaire des articles nucléaires ou des déchets radioactifs à un acquéreur final ou à un lieu de destination autre que celui qui est mentionné dans l’autorisation;
 - e. fait parvenir des articles nucléaires ou des déchets radioactifs à une personne dont il sait ou doit présumer qu’elle les transmettra, directement ou non, à un acquéreur final non autorisé à les recevoir;
 - f. participe aux opérations de paiement d’un trafic d’articles nucléaires ou de déchets radioactifs, ou sert d’intermédiaire dans le financement d’une telle affaire.
 
-<sup>2</sup> Dans les cas graves, la peine sera la réclusion pour dix ans au plus. Elle pourra être assortie d’une amende de 5 millions de francs au plus.
+<sup>2</sup> Dans les cas graves, l’auteur est puni d’une peine privative de liberté d’un à dix ans.[^51]
 
-<sup>3</sup> Si l’auteur de l’infraction agit par négligence, il sera puni de l’emprisonnement de six mois au plus ou d’une amende de 100 000 francs au plus.
+<sup>3</sup> L’auteur est puni d’une peine pécuniaire s’il agit par négligence.[^52]
 
 ###### Art. 90 Violation des obligations imposées par l’autorisation d’une installation nucléaire
 
 <sup>1</sup>
 
-Sera puni de l’emprisonnement ou d’une amende de 500 000 francs au plus quiconque, intentionnellement:
+Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, intentionnellement:[^53]
 
 - a. construit ou exploite une installation nucléaire sans autorisation;
 - b. contrevient aux obligations liées à l’autorisation d’exploiter une installation nucléaire (art. 22 et 38), à la désaffectation (art. 26) ou à l’évacuation des déchets radioactifs ou à la fermeture d’un dépôt en profondeur (art. 31 et 39, al. 1 et 2);
 - c. accomplit sans autorisation des actes portant atteinte à la zone de protection d’un dépôt en profondeur;
 - d. accomplit un acte soumis au permis d’exécution sans l’avoir obtenu.
 
-<sup>2</sup> Si l’auteur de l’infraction a agi par négligence, il sera puni de l’emprisonnement de six mois au plus ou d’une amende de 100 000 francs au plus.
+<sup>2</sup> L’auteur est puni d’une peine pécuniaire s’il agit par négligence.[^54]
 
-<sup>3</sup> Quiconque, intentionnellement ou par négligence, accomplit sans autorisation d’autres actes soumis au régime de l’autorisation en vertu de la présente loi ou d’une ordonnance d’exécution sera puni de l’emprisonnement de six mois au plus ou d’une amende de 100 000 francs au plus.
+<sup>3</sup> Quiconque, intentionnellement, accomplit sans autorisation d’autres actes soumis au régime de l’autorisation en vertu de la présente loi ou d’une ordonnance d’exécution est puni d’une peine pécuniaire.[^55]
+
+<sup>4</sup> L’auteur est puni d’une amende de 100 000 francs au plus s’il agit par négligence.[^56]
 
 ###### Art. 91 Violation du secret
 
 <sup>1</sup>
 
-Sera puni de l’emprisonnement ou d’une amende de 500 000 francs au plus quiconque, intentionnellement:
+Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, intentionnellement:[^57]
 
 - a. pour les révéler ou les rendre accessibles à des personnes non autorisées ou pour en faire usage lui-même de manière illicite, espionne des faits ou des dispositifs tenus secrets et destinés à protéger les installations nucléaires, les matières nucléaires et les déchets radioactifs contre les atteintes de tiers et contre les conséquences de la guerre;
 - b. révèle ou rend accessibles de tels faits ou de tels dispositifs à des personnes non autorisées.
 
-<sup>2</sup> Si l’auteur de l’infraction agit par négligence, il sera puni de l’emprisonnement de six mois au plus ou d’une amende de 100 000 francs au plus.
+<sup>2</sup> L’auteur est puni d’une peine pécuniaire s’il agit par négligence.[^58]
 
-###### Art. 92 Abandon de la possession
+###### Art. 92[^59] Abandon de la possession
 
-<sup>1</sup> Quiconque abandonne intentionnellement la possession de matières nucléaires ou de déchets radioactifs sans y être autorisé sera puni de l’emprisonnement ou d’une amende de 100 000 francs au plus.
+<sup>1</sup> Quiconque abandonne intentionnellement la possession de matières nucléaires ou de déchets radioactifs sans y être autorisé est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-<sup>2</sup> Si l’auteur de l’infraction agit par négligence, il sera puni de l’emprisonnement de six mois au plus ou de l’amende.
+<sup>2</sup> L’auteur est puni d’une peine pécuniaire s’il agit par négligence.
 
 ###### Art. 93 Contraventions
 
 <sup>1</sup>
 
-Sera puni des arrêts ou d’une amende de 100 000 francs au plus quiconque, intentionnellement:
+Est puni d’une amende de 100 000 francs au plus quiconque, intentionnellement:[^60]
 
 - a. refuse de donner des informations, de fournir des documents, d’accorder l’accès aux locaux de l’entreprise et la consultation des pièces conformément à l’art. 73, ou qui donne de fausses indications à ce sujet;
 - b. contrevient à l’obligation de faire une déclaration, un contrôle ou une comptabilité ou d’établir un dossier imposés par la présente loi ou par une ordonnance d’exécution;
@@ -1063,11 +1065,11 @@ Sera puni des arrêts ou d’une amende de 100 000 francs au plus quiconque, int
 
 <sup>2</sup> La tentative et la complicité sont punissables.
 
-<sup>3</sup> Si le contrevenant agit par négligence, il sera puni d’une amende de 40 000 francs au plus.
+<sup>3</sup> L’auteur est puni d’une amende de 40 000 francs au plus s’il agit par négligence.[^61]
 
 ###### Art. 94 Infractions commises dans les entreprises
 
-L’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^48] s’applique aux infractions mentionnées dans la présente loi.
+L’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^62] s’applique aux infractions mentionnées dans la présente loi.
 
 ###### Art. 95 Acte commis à l’étranger, participation à un tel acte
 
@@ -1075,27 +1077,27 @@ L’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administrati
 
 <sup>2</sup> Le droit pénal suisse est applicable à quiconque participe en Suisse à un acte punissable commis à l’étranger si l’acte principal est punissable par le droit suisse, quelle que soit la législation de l’État où il a été commis.
 
-###### Art. 96 Prescription des contraventions
+###### Art. 96[^63] Prescription des contraventions
 
-Les contraventions à la présente loi se prescrivent par cinq ans. L’action pénale est en tout cas prescrite lorsque le délai ordinaire est dépassé de moitié.
+Les contraventions à la présente loi se prescrivent par cinq ans.
 
-###### Art. 97[^49] Confiscation d’objets
+###### Art. 97[^64] Confiscation d’objets
 
-Indépendamment du fait qu’une personne est punissable ou non, le juge prononce la confiscation des objets concernés si aucune garantie ne peut être donnée quant à leur utilisation ultérieure conforme au droit. Les objets ainsi que le produit éventuel de leur vente sont dévolus à la Confédération, sous réserve de l’application de la loi fédérale du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées[^50].
+Indépendamment du fait qu’une personne est punissable ou non, le juge prononce la confiscation des objets concernés si aucune garantie ne peut être donnée quant à leur utilisation ultérieure conforme au droit. Les objets ainsi que le produit éventuel de leur vente sont dévolus à la Confédération, sous réserve de l’application de la loi fédérale du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées[^65].
 
-###### Art. 98[^51] Confiscation de valeurs ou créances compensatrices
+###### Art. 98[^66] Confiscation de valeurs ou créances compensatrices
 
-Les valeurs confisquées et les créances compensatrices sont dévolues à la Confédération, sous réserve de l’application de la loi fédérale du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées[^52].
+Les valeurs confisquées et les créances compensatrices sont dévolues à la Confédération, sous réserve de l’application de la loi fédérale du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées[^67].
 
-###### Art. 99 Rapport avec le code pénal
+###### Art. 99[^68] Rapport avec le code pénal
 
-Au surplus, la confiscation au sens des art. 97 et 98 de la présente loi est régie par les art. 58 et 59 du code pénal[^53].
+Au surplus, la confiscation au sens des art. 97 et 98 est régie par les art. 69 à 72 du code pénal[^69].
 
 ###### Art. 100 Juridiction, obligation de dénoncer
 
 <sup>1</sup> La poursuite et le jugement des crimes et délits au sens des art. 88 à 92 relèvent de la juridiction pénale fédérale.
 
-<sup>2</sup> Les contraventions visées à l’art. 93 sont poursuivies et jugées par l’office. La procédure est régie par la loi du 22 mars 1974 sur le droit pénal administratif[^54].
+<sup>2</sup> Les contraventions visées à l’art. 93 sont poursuivies et jugées par l’office. La procédure est régie par la loi du 22 mars 1974 sur le droit pénal administratif[^70].
 
 <sup>3</sup> Les autorités chargées d’accorder les autorisations, les autorités de surveillance, les organes de police des cantons et des communes ainsi que les organes des douanes sont tenus de dénoncer au Ministère public de la Confédération les infractions à la présente loi qu’ils découvrent ou dont ils ont connaissance dans l’exercice de leurs fonctions.
 
@@ -1107,7 +1109,7 @@ Au surplus, la confiscation au sens des art. 97 et 98 de la présente loi est r�
 
 <sup>2</sup> Il peut déléguer au département ou à des services subordonnés la compétence d’édicter des prescriptions, en tenant compte de leur portée.
 
-<sup>3</sup> L’autorité désignée par le Conseil fédéral entretient un service central chargé de rechercher, de traiter et de transmettre les données nécessaires pour exécuter la présente loi et la LRaP[^55], pour prévenir les délits et pour réprimer ceux qui ont été commis.[^56]
+<sup>3</sup> L’autorité désignée par le Conseil fédéral entretient un service central chargé de rechercher, de traiter et de transmettre les données nécessaires pour exécuter la présente loi et la LRaP[^71], pour prévenir les délits et pour réprimer ceux qui ont été commis.[^72]
 
 <sup>4</sup> Les autorités accordant les autorisations et les autorités de surveillance sont tenues au secret de fonction et prennent toutes les précautions nécessaires pour empêcher l’espionnage économique dans leur secteur.
 
@@ -1163,13 +1165,13 @@ L’abrogation et la modification du droit en vigueur sont réglées en annexe.
 
 <sup>1</sup> Les installations nucléaires en service qui sont soumises à l’autorisation générale en vertu de la présente loi peuvent continuer d’être exploitées sans cette autorisation aussi longtemps qu’aucune modification exigeant la modification de l’autorisation générale prévue à l’art. 65, al. 1, n’y est apportée.
 
-<sup>1bis</sup> L’octroi d’autorisations générales pour la modification de centrales nucléaires existantes est interdit.[^57]
+<sup>1bis</sup> L’octroi d’autorisations générales pour la modification de centrales nucléaires existantes est interdit.[^73]
 
 <sup>2</sup> Les propriétaires des centrales nucléaires en service doivent prouver dans les dix ans que l’évacuation de leurs déchets radioactifs est assurée si le Conseil fédéral ne considère pas que cette preuve a déjà été apportée. Il peut prolonger le délai de cinq ans dans des cas fondés.
 
 <sup>3</sup> L’autorisation d’exploiter une centrale nucléaire existante peut être transférée à un nouvel exploitant sans autorisation générale. Les art. 13, al. 2, 31, al. 3, et 66, al. 2, sont applicables par analogie.
 
-<sup>4</sup> …[^58]
+<sup>4</sup> …[^74]
 
 ###### Art. 107 Référendum et entrée en vigueur
 
@@ -1179,7 +1181,7 @@ L’abrogation et la modification du droit en vigueur sont réglées en annexe.
 
 <sup>3</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> février 2005[^59] <br>Ch. II 6 de l’annexe: 1<sup>er</sup> janvier 2005[^60]
+Date de l’entrée en vigueur: 1<sup>er</sup> février 2005[^75] <br>Ch. II 6 de l’annexe: 1<sup>er</sup> janvier 2005[^76]
 
 Annexe
 
@@ -1191,14 +1193,14 @@ I
 
 Sont abrogés:
 
-- 1. la loi du 23 décembre 1959 sur l’énergie atomique[^61];
-- 2. l’arrêté fédéral du 6 octobre 1978 concernant la loi sur l’énergie atomique[^62].
+- 1. la loi du 23 décembre 1959 sur l’énergie atomique[^77];
+- 2. l’arrêté fédéral du 6 octobre 1978 concernant la loi sur l’énergie atomique[^78].
 
 II
 
 Les actes législatifs ci-après sont modifiés comme suit:
 
-…[^63]
+…[^79]
 
 [^1]: RS 101
 [^2]: FF 2001 2529
@@ -1245,21 +1247,37 @@ Les actes législatifs ci-après sont modifiés comme suit:
 [^43]: RS 220
 [^44]: RS 711
 [^45]: Nouvelle teneur selon l’annexe ch. 11 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
-[^46]: A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur de la LF du 13 déc. 2002 (RO 2006 3459; FF 1999 1787).
-[^47]: Nouvelle teneur selon l’annexe ch. 13 de la L du 18 mars 2005 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1411; FF 2004517).
-[^48]: RS 313.0
-[^49]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées, en vigueur depuis le 1er août 2004 en tant qu’art. 36b de la L du 23 déc. 1959 sur l’énergie atomique (RO 2004 3503; FF 2002423).
-[^50]: RS 312.4
-[^51]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées, en vigueur depuis le 1er août 2004 en tant qu’art. 36c de la L du 23 déc. 1959 sur l’énergie atomique (RO 2004 3503; FF 2002423).
-[^52]: RS 312.4
-[^53]: RS 311.0. Actuellement «art. 69 et 70».
-[^54]: RS 313.0
-[^55]: RS 814.50
-[^56]: Nouvelle teneur selon l’annexe ch. II 10 de la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
-[^57]: Introduit par l’annexe ch. II 7 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
-[^58]: Abrogé par l’annexe ch. II 7 de la L du 30 sept. 2016 sur l’énergie, avec effet au 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
-[^59]: O du 10 déc. 2004 (RO 2004 5391).
-[^60]: ACF du 10 nov. 2004.
-[^61]: [RO 1960 585, 1983 1886 art. 36 ch. 2, 1987 544, 1993 901 annexe ch. 9, 1994 1933 art. 48 ch. 1, 1995 4954, 2002 3673 art. 17 ch. 3, 2004 3503 annexe ch. 4].
-[^62]: [RO 1979 816, 2001 283]
-[^63]: Les mod. peuvent être consultées au RO 2004 4719.
+[^46]: Nouvelle teneur selon le ch. I 21 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^47]: Nouvelle teneur selon le ch. I 21 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^48]: Nouvelle teneur selon le ch. I 21 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^49]: Nouvelle teneur selon le ch. I 21 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^50]: Nouvelle teneur selon l’annexe ch. 13 de la L du 18 mars 2005 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1411; FF 2004517).
+[^51]: Nouvelle teneur selon le ch. I 21 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^52]: Nouvelle teneur selon le ch. I 21 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^53]: Nouvelle teneur selon le ch. I 21 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^54]: Nouvelle teneur selon le ch. I 21 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^55]: Nouvelle teneur selon le ch. I 21 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^56]: Introduit par le ch. I 21 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^57]: Nouvelle teneur selon le ch. I 21 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^58]: Nouvelle teneur selon le ch. I 21 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^59]: Nouvelle teneur selon le ch. I 21 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^60]: Nouvelle teneur selon le ch. I 21 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^61]: Nouvelle teneur selon le ch. I 21 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^62]: RS 313.0
+[^63]: Nouvelle teneur selon le ch. I 21 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^64]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées, en vigueur depuis le 1er août 2004 en tant qu’art. 36b de la L du 23 déc. 1959 sur l’énergie atomique (RO 2004 3503; FF 2002423).
+[^65]: RS 312.4
+[^66]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées, en vigueur depuis le 1er août 2004 en tant qu’art. 36c de la L du 23 déc. 1959 sur l’énergie atomique (RO 2004 3503; FF 2002423).
+[^67]: RS 312.4
+[^68]: Nouvelle teneur selon le ch. I 21 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^69]: RS 311.0
+[^70]: RS 313.0
+[^71]: RS 814.50
+[^72]: Nouvelle teneur selon l’annexe ch. II 10 de la LF du 25 sept. 2015 sur le renseignement, en vigueur depuis le 1er sept. 2017 (RO 2017 4095; FF 2014 2029).
+[^73]: Introduit par l’annexe ch. II 7 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
+[^74]: Abrogé par l’annexe ch. II 7 de la L du 30 sept. 2016 sur l’énergie, avec effet au 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
+[^75]: O du 10 déc. 2004 (RO 2004 5391).
+[^76]: ACF du 10 nov. 2004.
+[^77]: [RO 1960 585, 1983 1886 art. 36 ch. 2, 1987 544, 1993 901 annexe ch. 9, 1994 1933 art. 48 ch. 1, 1995 4954, 2002 3673 art. 17 ch. 3, 2004 3503 annexe ch. 4].
+[^78]: [RO 1979 816, 2001 283]
+[^79]: Les mod. peuvent être consultées au RO 2004 4719.

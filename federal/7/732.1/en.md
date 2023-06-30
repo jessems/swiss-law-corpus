@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/723"
 title: "Nuclear Energy Act of 21 March 2003 (NEA)"
 short: "NEA"
 lang: "en"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/723/20220101/en/xml/fedlex-data-admin-ch-eli-cc-2004-723-20220101-en-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/723/20230701/en/xml/fedlex-data-admin-ch-eli-cc-2004-723-20230701-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Nuclear Energy Act
 
 (NEA)
 
-of 21 March 2003 (Status as of 1 January 2022)
+of 21 March 2003 (Status as of 1 July 2023)
 
 The Federal Assembly of the Swiss Confederation
 
@@ -857,7 +857,7 @@ The NSC performs the following advisory tasks on behalf of ENSI, the Department 
 
 <sup>3</sup> Manufacturing and business secrecy shall be duly observed.
 
-**Art. 74***a*[^41] Reporting on developments in nuclear technology
+###### Art. 74a[^41] Reporting on developments in nuclear technology
 
 The Federal Council shall report regularly to the Federal Assembly on developments in nuclear technology.
 
@@ -988,88 +988,100 @@ The cantonal authorities may collect fees from owners of nuclear installations, 
 
 The Confederation may contribute to international organisations and participate in international projects connected with the peaceful use of nuclear energy, and in particular the non-proliferation of nuclear arms, safety, public health and environmental protection.
 
-# Chapter 9 Criminal Provisions[^46]
+# Chapter 9 Criminal Provisions
 
 ###### Art. 88 Failure to observe safety and security measures
 
 <sup>1</sup>
 
-Any person who wilfully commits any of the following offences shall be liable to a term of imprisonment or a fine not exceeding 500,000 Swiss francs:
+Any person who wilfully:
 
-- a. manufacturing or supplying faulty components of a nuclear installation that are important in terms of nuclear safety or security;
-- b. damaging, removing, rendering unusable, using in an improper manner or putting out of operation an installation in a nuclear installation that is important in terms of nuclear safety or security, or failing to install or render such an installation ready for operation;
-- c. failing to observe protective measures that are important in terms of nuclear safety or security when handling nuclear materials or radioactive waste.
+- a. manufactures or supplies faulty components of a nuclear installation that are important in terms of nuclear safety or security;
+- b. damages, removes, renders unusable, uses in an improper manner or puts out of operation an installation in a nuclear installation that is important in terms of nuclear safety or security, or fails to install or render such an installation ready for operation;
+- c. fails to observe protective measures that are important in terms of nuclear safety or security when handling nuclear materials or radioactive waste
 
-<sup>2</sup> Any person who by committing the foregoing offences knowingly endangers the life or health of a number of humans, or causes damage to property of significant value, shall be liable to a term of penal servitude, which may also be combined with a fine not exceeding 500,000 Swiss francs.
+shall be liable to custodial sentence not exceeding five years or to a monetary penalty.[^46]
 
-<sup>3</sup> If the offender has acted negligently, he shall be liable to a term of imprisonment or a fine not exceeding 100,000 Swiss francs.
+<sup>2</sup> Any person who by committing the foregoing offences knowingly endangers the life or health of a number of human beings, or causes damage to property of significant value, shall be liable to a custodial sentence of not less than one year.[^47]
+
+<sup>3</sup> If the offender acts through negligence, the penalty shall be a custodial sentence not exceeding three years or a monetary penalty.[^48]
 
 ###### Art. 89 Offences involving nuclear goods and radioactive waste
 
 <sup>1</sup>
 
-Any person who wilfully commits any of the following offences shall be liable to a term of imprisonment or a fine not exceeding 1 million Swiss francs:
+Any person who wilfully:
 
-- a. handling nuclear goods or radioactive waste without holding the necessary licence, or failing to comply with the conditions or requirements stipulated in a licence;
-- b. when applying for a licence, providing essential information that is incomplete or false, or using an application that has been completed by a third party;
-- c.[^47] failing to declare or incorrectly declaring nuclear goods or radioactive waste when importing, exporting or conveying such matter in transit;
-- d. actively or passively supplying, transferring or brokering nuclear goods or radioactive waste to another end-user or destination than the one named in the licence;
-- e. supplying a person with nuclear goods or radioactive waste even though it is known or has to be assumed that the person concerned will directly or indirectly pass them on unlawfully to an end-user;
-- f. participating in the financing of an illegal transaction with nuclear goods or radioactive waste, or mediating in the financing of such a transaction.
+- a. handles nuclear goods or radioactive waste without holding the necessary licence, or fails to comply with the conditions or requirements stipulated in a licence;
+- b. when applying for a licence, provides essential information that is incomplete or false, or uses an application that has been completed by a third party;
+- c.[^49] fails to declare or incorrectly declares nuclear goods or radioactive waste when importing, exporting or conveying such matter in transit;
+- d. actively or passively supplies, transfers or brokers nuclear goods or radioactive waste to another end-user or destination than the one named in the licence;
+- e. supplies a person with nuclear goods or radioactive waste even though it is known or has to be assumed that the person concerned will directly or indirectly pass them on unlawfully to an end-user;
+- f. participates in the financing of an illegal transaction with nuclear goods or radioactive waste, or mediates in the financing of such a transaction
 
-<sup>2</sup> In serious cases, the penalty shall be a term of penal servitude not exceeding ten years. This penalty may also be combined with a fine not exceeding 5 million Swiss francs.
+shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.[^50]
 
-<sup>3</sup> If the offender has acted negligently, he shall be liable to a term of imprisonment not exceeding six months, or a fine not exceeding 100,000 Swiss francs.
+<sup>2</sup> In serious cases, the penalty shall be a custodial sentence of between one and ten years.[^51]
+
+<sup>3</sup> If the offender acts through negligence, he shall be liable to a monetary penalty.[^52]
 
 ###### Art. 90 Failure to fulfil the licence obligations for nuclear installations
 
 <sup>1</sup>
 
-Any person who wilfully commits any of the following offences shall be liable to a term of imprisonment or a fine not exceeding 500,000 Swiss francs:
+Any person who wilfully:
 
-- a. constructing or operating a nuclear installation without a licence;
-- b. failing to fulfil the obligations arising from an operating licence for a nuclear installation (Articles 22 and 38), decommissioning obligations (Article 26) or the obligations associated with the disposal of radioactive waste and the sealing of a deep geological repository (Article 31 and Article 39, paragraphs 1 and 2);
-- c. carrying out operations that affect the protection zone of a deep geological repository, without holding the necessary licence;
-- d. carrying out an activity that requires a permit, without first obtaining the necessary permit.
+- a. constructs or operates a nuclear installation without a licence;
+- b. fails to fulfil the obligations arising from an operating licence for a nuclear installation (Articles 22 and 38), decommissioning obligations (Article 26) or the obligations associated with the disposal of radioactive waste and the sealing of a deep geological repository (Article 31 and Article 39, paragraphs 1 and 2);
+- c. carries out operations that affect the protection zone of a deep geological repository without holding the necessary licence;
+- d. carries out an activity that requires a permit without first obtaining the necessary permit.
 
-<sup>2</sup> If the offender has acted negligently, he shall be liable to a term of imprisonment not exceeding six months, or a fine not exceeding 100,000 Swiss francs.
+shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.[^53]
 
-<sup>3</sup> Any person who wilfully or negligently carries out other activities that are subject to the granting of a licence in accordance with the provisions of this Act or an implementing ordinance, but who does not hold the requisite licence, shall be liable to a term of imprisonment not exceeding six months or a fine not exceeding 100,000 Swiss francs.
+<sup>2</sup> If the offender acts through negligence, he shall be liable to a monetary penalty.[^54]
+
+<sup>3</sup> Any person who wilfully carries out other activities that are subject to the granting of a licence in accordance with the provisions of this Act or an implementing ordinance, but who does not hold the requisite licence, shall be liable to a monetary penalty.[^55]
+
+<sup>4</sup> If the offender acts through negligence, the penalty shall be a fine not exceeding 100,000 francs.[^56]
 
 ###### Art. 91 Breach of secrecy
 
 <sup>1</sup>
 
-Any person who wilfully commits any of the following offences shall be liable to a term of imprisonment or a fine not exceeding 500,000 Swiss francs:
+Any person who wilfully:
 
-- a. obtaining details of secret facts or precautionary measures aimed at protecting nuclear installations, nuclear materials or radioactive waste against intervention by third parties or the effects of armed conflicts, in order to make them known, or make them accessible to unauthorised parties, or to use the information thus obtained themselves in an unauthorised manner;
-- b. making such facts or measures known or making them accessible to unauthorised parties.
+- a. obtains details of secret facts or precautionary measures aimed at protecting nuclear installations, nuclear materials or radioactive waste against intervention by third parties or the effects of armed conflicts, in order to make them known, or make them accessible to unauthorised parties, or to use the information thus obtained themselves in an unauthorised manner;
+- b. makes such facts or measures known or makes them accessible to unauthorised parties
 
-<sup>2</sup> If the offender has acted negligently, he shall be liable to a term of imprisonment not exceeding six months or a fine not exceeding 100,000 Swiss francs.
+shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.[^57]
 
-###### Art. 92 Surrendering ownership
+<sup>2</sup> If the offender acts through negligence, he shall be liable to a monetary penalty.[^58]
 
-<sup>1</sup> Any person who wilfully surrenders ownership of nuclear materials or radioactive waste without the necessary authorisation to do so shall be liable to a term of imprisonment or a fine not exceeding 100,000 Swiss francs.
+###### Art. 92[^59] Surrendering ownership
 
-<sup>2</sup> If the offender has acted negligently, he shall be liable to a term of imprisonment not exceeding six months or a fine.
+<sup>1</sup> Any person who wilfully surrenders ownership of nuclear materials or radioactive waste without the necessary authorisation to do so shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
+
+<sup>2</sup> If the offender acts through negligence, he shall be liable to a monetary penalty.
 
 ###### Art. 93 Contraventions
 
 <sup>1</sup>
 
-Any person who wilfully commits any of the following contraventions shall be liable to a term of imprisonment or a fine not exceeding 100,000 Swiss francs:
+Any person who wilfully:
 
-- a. refusing to provide information, submit documentation or permit access to business premises or inspection of documentation in accordance with Article 73, or giving false information in this regard;
-- b. failing to comply with a reporting obligation, an auditing and accounting obligation or an obligation to keep records in accordance with this Act, or infringing against an implementing ordinance;
-- c. infringing in any other way a provision of this Act or of an implementing regulation if the contravention thereof is declared to be an offence, or against a ruling if infringement thereof is declared punishable by law, where no unlawful behaviour is involved in accordance with another criminal offence.
+- a. refuses to provide information, submit documentation or permit access to business premises or inspection of documentation in accordance with Article 73, or gives false information in this regard;
+- b. fails to comply with a reporting obligation, an auditing and accounting obligation or an obligation to keep records in accordance with this Act, or infringes an implementing ordinance;
+- c. infringes in any other way a provision of this Act or of an implementing regulation if the contravention thereof is declared to be an offence, or of a ruling issued with a reference to the penalties under this Article, where no unlawful conduct is involved that constitutes another criminal offence
+
+shall be liable to a fine not exceeding 100,000 francs.[^60]
 
 <sup>2</sup> Attempts and aiding and abetting shall also be offences.
 
-<sup>3</sup> If the offender has acted negligently, he shall be liable to a fine not exceeding 40,000 Swiss francs.
+<sup>3</sup> If the offender acts through negligence, he shall be liable to a fine not exceeding 40,000 francs.[^61]
 
 ###### Art. 94 Offences in commercial enterprises
 
-For offences in accordance with this Act, Article 6 of the Federal Act of 22 March 1974[^48] on Administrative Criminal Law applies.
+For offences in accordance with this Act, Article 6 of the Federal Act of 22 March 1974[^62] on Administrative Criminal Law applies.
 
 ###### Art. 95 Offences committed abroad, involvement in offences committed abroad
 
@@ -1077,27 +1089,27 @@ For offences in accordance with this Act, Article 6 of the Federal Act of 22 Mar
 
 <sup>2</sup> If a participant in an offence committed abroad has acted within Switzerland, the provisions of the Swiss Criminal Code apply provided the main act is punishable by law in Switzerland, irrespective of the law in the country in which the main act was committed.
 
-###### Art. 96 Prescription of contraventions
+###### Art. 96[^63] Prescription of contraventions
 
-The prescriptive period for contraventions is five years. This period may not be extended by more than half as the result of interruptions.
+The prescriptive period for contraventions is five years.
 
-###### Art. 97[^49] Confiscation of objects
+###### Art. 97[^64] Confiscation of objects
 
-A court may order the confiscation of objects, without consideration as to the liability of a given person to prosecution, if no guarantee is provided that the objects will be used for lawful purposes. Objects thus confiscated, and any proceeds from the use or disposal thereof, shall become the property of the Confederation subject to the Federal Act of 19 March 2004[^50] on the Division of Confiscated Assets.
+A court may order the confiscation of objects, without consideration as to the liability of a given person to prosecution, if no guarantee is provided that the objects will be used for lawful purposes. Objects thus confiscated, and any proceeds from the use or disposal thereof, shall become the property of the Confederation subject to the Federal Act of 19 March 2004[^65] on the Division of Confiscated Assets.
 
-###### Art. 98[^51] Confiscation of assets or substitute claims
+###### Art. 98[^66] Confiscation of assets or substitute claims
 
-Any confiscated assets or substitute claims shall become the property of the Confederation subject to the Federal Act of 19 March 2004[^52] on the Division of Confiscated Assets.
+Any confiscated assets or substitute claims shall become the property of the Confederation subject to the Federal Act of 19 March 2004[^67] on the Division of Confiscated Assets.
 
-###### Art. 99 Relationship to the Criminal Code
+###### Art. 99[^68] Relationship to the Criminal Code
 
-Seizure of goods and assets under Articles 97 and 98 above shall also be subject to the provisions of Articles 58 and 59 of the Swiss Criminal Code[^53].
+Seizure of goods and assets under Articles 697 and 98 above shall also be subject to the provisions of Articles 69–72 of the Swiss Criminal Code[^69].
 
 ###### Art. 100 Jurisdiction, obligation to report to the Office of the Attorney General
 
 <sup>1</sup> The prosecution and adjudication of felonies and misdemeanours in accordance with Articles 88 to 92 above shall be subject to the jurisdiction of the Federal Criminal Court.
 
-<sup>2</sup> Contraventions in accordance with Article 93 shall be prosecuted and adjudicated by the Federal Office. These proceedings shall be subject to the provisions of the Federal Act of 22 March 1974[^54] on Administrative Criminal Law.
+<sup>2</sup> Contraventions in accordance with Article 93 shall be prosecuted and adjudicated by the Federal Office. These proceedings shall be subject to the provisions of the Federal Act of 22 March 1974[^70] on Administrative Criminal Law.
 
 <sup>3</sup> Licensing and supervisory authorities, cantonal and communal police and customs authorities are obliged to notify the Office of the Attorney General about any offences committed against this Act that may come to their attention in the course of their services and activities or in any other way.
 
@@ -1109,7 +1121,7 @@ Seizure of goods and assets under Articles 97 and 98 above shall also be subject
 
 <sup>2</sup> It may assign the specification of regulations to the Department or subordinate authorities, taking due account of the importance thereof.
 
-<sup>3</sup> The authority designated by the Federal Council shall maintain a centralised service that procures, processes and passes on data insofar as this is necessary for the enforcement of this Act, the RPA[^55], the prevention of illegal activities and the prosecution of offenders.[^56]
+<sup>3</sup> The authority designated by the Federal Council shall maintain a centralised service that procures, processes and passes on data insofar as this is necessary for the enforcement of this Act, the RPA[^71], the prevention of illegal activities and the prosecution of offenders.[^72]
 
 <sup>4</sup> The licensing and supervisory authorities shall maintain official secrecy and take all precautionary measures to prevent economic espionage.
 
@@ -1165,13 +1177,13 @@ The repeal and amendment of current legislation is regulated in the Annex.
 
 <sup>1</sup> Nuclear installations that require a general licence in accordance with the provisions of this Act, and which are already in operation, may continue to be operated without the corresponding licence as long as no changes are made that require an amendment of the general licence in accordance with Article 65 paragraph 1.
 
-<sup>1bis</sup> The granting of general licences for modifications to existing nuclear power plants is prohibited.[^57]
+<sup>1bis</sup> The granting of general licences for modifications to existing nuclear power plants is prohibited.[^73]
 
 <sup>2</sup> Owners of existing nuclear power plants are required to demonstrate within a period of ten years that arrangements for the management of radioactive waste arising from these plants is assured, if the Federal Council does not already deem this assurance to have been provided. The Federal Council may extend this deadline by five years in justified circumstances.
 
 <sup>3</sup> An operating licence for an existing nuclear power plant may be transferred to a new owner without a general licence. Article 13 paragraph 2, Article 31 paragraph 3 and Article 66 paragraph 2 apply analogously.
 
-<sup>4</sup> …[^58]
+<sup>4</sup> …[^74]
 
 ###### Art. 107 Referendum and commencement
 
@@ -1181,7 +1193,7 @@ The repeal and amendment of current legislation is regulated in the Annex.
 
 <sup>3</sup> The Federal Council shall determine the date on which this Act comes into force.
 
-Commencement date: 1 February 2005[^59]<br>with the exception of Number II/6 of the Annex: 1 January 2005[^60].
+Commencement date: 1 February 2005[^75]<br>with the exception of Number II/6 of the Annex: 1 January 2005[^76].
 
 Annex
 
@@ -1193,14 +1205,14 @@ I
 
 The following shall be repealed:
 
-- 1. Atomic Energy Act of 23 December 1959[^61]
-- 2. Federal Decree of 6 October 1978[^62] on the Atomic Energy Act
+- 1. Atomic Energy Act of 23 December 1959[^77]
+- 2. Federal Decree of 6 October 1978[^78] on the Atomic Energy Act
 
 II
 
 The following Acts shall be amended as indicated:
 
-...[^63]
+...[^79]
 
 [^1]: SR 101
 [^2]: BBl 2001 2665
@@ -1247,21 +1259,37 @@ The following Acts shall be amended as indicated:
 [^43]: SR 220
 [^44]: SR 711
 [^45]: Amended by Annex No 11 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4085; BBl 2018 4713).
-[^46]: From 1 Jan. 2007, the penalties and prescriptive periods must be interpreted and/or recalculated in application of Art. 333 paras. 2–6 of the Swiss Criminal Code (SR 311.0) amended in accordance with the FA of 13 Dec. 2002 (AS 2006 3459; BBl 1999 1979).
-[^47]: Amended by Annex No 13 of the Customs Act of 18 March 2005, in force since 1 May 2007 (AS 2007 1411; BBl 2004 567).
-[^48]: SR 313.0
-[^49]: Amended by Annex No 4 of the FA of 19 March 2004 on the Division of Confiscated Assets, in force since 1 Aug. 2004 as Art. 36b of the Atomic Energy Act of 23 Dec. 1959 (AS 2004 3503; BBl 2002 441).
-[^50]: SR 312.4
-[^51]: Amended by Annex No 4 of the FA of 19 March 2004 on the Division of Confiscated Assets, in force since 1 Aug. 2004 as Art. 36b of the Atomic Energy Act of 23 Dec. 1959 (AS 2004 3503; BBl 2002 441).
-[^52]: SR 312.4. At present Art. 69 and 70.
-[^53]: SR 311.0
-[^54]: SR 313.0
-[^55]: SR 814.50
-[^56]: Amended by Annex No II 10 of the Intelligence Service Act of 25 Sept. 2015, in force since 1 Sept. 2017 (AS 2017 4095; BBl 2014 2105).
-[^57]: Inserted by Annex No II 7 of the Energy Act of 30 Sept. 2016, in force since 1 Jan. 2018 (AS 2017 6839; BBl 2013 7561).
-[^58]: Repealed by Annex No II 7 of the Energy Act of 30 Sept. 2016, with effect from 1 Jan. 2018 (AS 2017 6839; BBl 2013 7561).
-[^59]: O of 10 Nov. 2004 (AS 2004 5391).
-[^60]: FCD of 10 Nov. 2004.
-[^61]: [AS 1960 541, 1983 1886 Art. 36 No 2, 1987 544, 1993 901 Annex No 9, 1994 1933 Art. 48 No 1, 1995 4954, 2002 3673 Art. 17 No 3, 2004 3503 Annex No 4]
-[^62]: [AS 1979 816, 2001 283]
-[^63]: The amendments may be consulted under AS 2004 4719.
+[^46]: Amended by No I 21 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^47]: Amended by No I 21 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^48]: Amended by No I 21 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^49]: Amended by Annex No 13 of the Customs Act of 18 March 2005, in force since 1 May 2007 (AS 2007 1411; BBl 2004 567).
+[^50]: Amended by No I 21 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^51]: Amended by No I 21 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^52]: Amended by No I 21 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^53]: Amended by No I 21 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^54]: Amended by No I 21 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^55]: Amended by No I 21 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^56]: Inserted by No I 21 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^57]: Amended by No I 21 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^58]: Amended by No I 21 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^59]: Amended by No I 21 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^60]: Amended by No I 21 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^61]: Amended by No I 21 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^62]: SR 313.0
+[^63]: Amended by No I 21 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^64]: Amended by Annex No 4 of the FA of 19 March 2004 on the Division of Confiscated Assets, in force since 1 Aug. 2004 as Art. 36b of the Atomic Energy Act of 23 Dec. 1959 (AS 2004 3503; BBl 2002 441).
+[^65]: SR 312.4
+[^66]: Amended by Annex No 4 of the FA of 19 March 2004 on the Division of Confiscated Assets, in force since 1 Aug. 2004 as Art. 36b of the Atomic Energy Act of 23 Dec. 1959 (AS 2004 3503; BBl 2002 441).
+[^67]: SR 312.4. At present Art. 69 and 70.
+[^68]: Amended by No I 21 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^69]: SR 311.0
+[^70]: SR 313.0
+[^71]: SR 814.50
+[^72]: Amended by Annex No II 10 of the Intelligence Service Act of 25 Sept. 2015, in force since 1 Sept. 2017 (AS 2017 4095; BBl 2014 2105).
+[^73]: Inserted by Annex No II 7 of the Energy Act of 30 Sept. 2016, in force since 1 Jan. 2018 (AS 2017 6839; BBl 2013 7561).
+[^74]: Repealed by Annex No II 7 of the Energy Act of 30 Sept. 2016, with effect from 1 Jan. 2018 (AS 2017 6839; BBl 2013 7561).
+[^75]: O of 10 Nov. 2004 (AS 2004 5391).
+[^76]: FCD of 10 Nov. 2004.
+[^77]: [AS 1960 541, 1983 1886 Art. 36 No 2, 1987 544, 1993 901 Annex No 9, 1994 1933 Art. 48 No 1, 1995 4954, 2002 3673 Art. 17 No 3, 2004 3503 Annex No 4]
+[^78]: [AS 1979 816, 2001 283]
+[^79]: The amendments may be consulted under AS 2004 4719.

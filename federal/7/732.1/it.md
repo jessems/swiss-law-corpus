@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/723"
 title: "Legge federale del 21 marzo 2003 sull'energia nucleare (LENu)"
 short: "LENu"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/723/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2004-723-20220101-it-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/723/20230701/it/xml/fedlex-data-admin-ch-eli-cc-2004-723-20230701-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sull’energia nucleare
 
 (LENu)
 
-del 21 marzo 2003 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
+del 21 marzo 2003 (Stato 1° luglio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -986,7 +986,7 @@ I Cantoni possono chiedere emolumenti e il rimborso degli esborsi agli esercenti
 
 La Confederazione può versare, nel campo dello sfruttamento pacifico dell’energia nucleare, segnatamente nei settori della non proliferazione delle armi nucleari, della sicurezza, della sanità e dell’ambiente, contributi a organizzazioni internazionali e partecipare a progetti internazionali.
 
-# Capitolo 9:[^45] Disposizioni penali
+# Capitolo 9: Disposizioni penali
 
 ###### Art. 88 Inosservanza di provvedimenti di sicurezza interna ed esterna
 
@@ -998,11 +998,11 @@ Chiunque intenzionalmente:
 - b. danneggia, elimina, rende inservibile, aziona in modo contrario alle prescrizioni, mette fuori esercizio, non installa o non rende pronto all’esercizio un dispositivo di un impianto nucleare, essenziale per la sicurezza interna ed esterna;
 - c. omette di prendere provvedimenti di protezione essenziali per la sicurezza interna ed esterna allorquando manipola materiali nucleari o scorie radioattive,
 
-è punito con la detenzione o con la multa fino a 500 000 franchi.
+è punito con una pena detentiva fino a cinque anni o con una pena pecuniaria.[^45]
 
-<sup>2</sup> Chiunque in tal modo causa scientemente un pericolo per la vita o la salute di un numero elevato di persone o per la proprietà altrui di notevole valore, è punito con la reclusione. Con la reclusione può essere cumulata la multa fino a 500 000 franchi.
+<sup>2</sup> Chiunque in tal modo causa scientemente un pericolo per la vita o la salute di un numero elevato di persone o per la proprietà altrui di notevole valore, è punito con una pena detentiva non inferiore a un anno.[^46]
 
-<sup>3</sup> Se il colpevole ha agito per negligenza, la pena è della detenzione o della multa fino a 100 000 franchi.
+<sup>3</sup> Se l’autore ha agito per negligenza, la pena è una pena detentiva fino a tre anni o una pena pecuniaria.[^47]
 
 ###### Art. 89 Infrazioni con beni nucleari e scorie radioattive
 
@@ -1012,16 +1012,16 @@ Chiunque intenzionalmente:
 
 - a. senza disporre della corrispondente licenza, manipola beni nucleari o scorie radioattive o non rispetta le condizioni o gli oneri stabiliti in una licenza;
 - b. fornisce in una domanda indicazioni errate o incomplete, essenziali per il rilascio di un’autorizzazione o di una licenza, o utilizza una domanda di questo tipo redatta da un terzo;
-- c.[^46] non notifica o non notifica correttamente beni nucleari o scorie radioattive per l’importazione, l’esportazione o il transito;
+- c.[^48] non notifica o non notifica correttamente beni nucleari o scorie radioattive per l’importazione, l’esportazione o il transito;
 - d. fornisce, cede, procura per intermediazione o per mezzo di un terzo beni nucleari o scorie radioattive a un acquirente finale o a un luogo di destinazione diversi da quelli nominati nella licenza;
 - e. fa pervenire beni nucleari o scorie radioattive a una persona di cui sa o deve presumere che intende trasmetterli direttamente o indirettamente a un acquirente finale al quale la trasmissione sarebbe preclusa;
 - f. partecipa al disbrigo finanziario di un affare illegale relativo a beni nucleari o scorie radioattive o fa da intermediario per il finanziamento,
 
-è punito con la detenzione o con la multa fino a 1 milione di franchi.
+è punito con una pena detentiva fino a tre anni o con una pena pecuniaria.[^49]
 
-<sup>2</sup> In casi gravi la pena è della reclusione fino a dieci anni. Con la reclusione può essere cumulata la multa fino a 5 milioni di franchi.
+<sup>2</sup> Nei casi gravi, la pena è una pena detentiva da uno a dieci anni.[^50]
 
-<sup>3</sup> Se il colpevole ha agito per negligenza, la pena è della detenzione fino a sei mesi o della multa fino a 100 000 franchi.
+<sup>3</sup> Se l’autore ha agito per negligenza, la pena è una pena pecuniaria.[^51]
 
 ###### Art. 90 Inosservanza degli obblighi di autorizzazione o licenza per impianti nucleari
 
@@ -1034,11 +1034,13 @@ Chiunque intenzionalmente:
 - c. senza licenza esegue operazioni con le quali viene toccata l’area di protezione di un deposito in strati geologici profondi;
 - d. effettua un’operazione senza disporre del relativo nullaosta,
 
-è punito con la detenzione o con la multa fino a 500 000 franchi.
+è punito con una pena detentiva fino a tre anni o con una pena pecuniaria.[^52]
 
-<sup>2</sup> Se il colpevole ha agito per negligenza, la pena è della detenzione fino a sei mesi o della multa fino a 100 000 franchi.
+<sup>2</sup> Se l’autore ha agito per negligenza, la pena è una pena pecuniaria.[^53]
 
-<sup>3</sup> Chiunque intenzionalmente o per negligenza effettua senza autorizzazione o licenza altre operazioni che, secondo la presente legge o un’ordinanza di esecuzione, sono soggette ad autorizzazione o licenza è punito con la detenzione fino a sei mesi o con la multa fino a 100 000 franchi.
+<sup>3</sup> Chiunque intenzionalmente effettua senza autorizzazione o licenza altre operazioni che, secondo la presente legge o un’ordinanza di esecuzione, sono soggette ad autorizzazione o licenza è punito con una pena pecuniaria.[^54]
+
+<sup>4</sup> Se l’autore ha agito per negligenza, la pena è della multa fino a 100 000 franchi.[^55]
 
 ###### Art. 91 Violazione del segreto
 
@@ -1049,15 +1051,15 @@ Chiunque intenzionalmente:
 - a. indaga su fatti o provvedimenti segreti che servono alla protezione di impianti nucleari, di materiali nucleari o di scorie radioattive contro effetti dovuti a terzi o contro eventi bellici, per comunicarli o renderli accessibili a persone non autorizzate o per utilizzare egli stesso in modo non autorizzato le conoscenze così acquisite;
 - b. comunica o rende accessibili tali fatti o provvedimenti a persone non autorizzate,
 
-è punito con la detenzione o con la multa fino a 500 000 franchi.
+è punito con una pena detentiva fino a tre anni o con una pena pecuniaria.[^56]
 
-<sup>2</sup> Se il colpevole ha agito per negligenza, la pena è della detenzione fino a sei mesi o della multa fino a 100 000 franchi.
+<sup>2</sup> Se l’autore ha agito per negligenza, la pena è una pena pecuniaria.[^57]
 
-###### Art. 92 Abbandono del possesso
+###### Art. 92[^58] Abbandono del possesso
 
-<sup>1</sup> Chiunque abbandona intenzionalmente il possesso di materiali nucleari o di scorie radioattive senza esserne autorizzato è punito con la detenzione o con la multa fino a 100 000 franchi.
+<sup>1</sup> Chiunque abbandona intenzionalmente il possesso di materiali nucleari o di scorie radioattive senza esserne autorizzato è punito con una pena detentiva fino a tre anni o con una pena pecuniaria.
 
-<sup>2</sup> Se il colpevole ha agito per negligenza, la pena è della detenzione fino a sei mesi o della multa.
+<sup>2</sup> Se l’autore ha agito per negligenza, la pena è una pena pecuniaria.
 
 ###### Art. 93 Contravvenzioni
 
@@ -1069,15 +1071,15 @@ Chiunque intenzionalmente:
 - b. non adempie un obbligo di notifica, un obbligo di controllo e di tenere la contabilità o un obbligo di documentazione secondo la presente legge o un’ordinanza d’esecuzione;
 - c. contravviene in altro modo a una disposizione della presente legge o a una prescrizione di esecuzione la cui trasgressione è dichiarata punibile o contravviene a una decisione emanata con la comminatoria della pena prevista nel presente articolo, senza che vi sia un comportamento punibile secondo un’altra fattispecie penale,
 
-è punito con l’arresto o con la multa fino a 100 000 franchi.
+è punito con la multa fino a 100 000 franchi.[^59]
 
 <sup>2</sup> Il tentativo e la complicità sono punibili.
 
-<sup>3</sup> Se l’atto è stato compiuto per negligenza, la pena è della multa fino a 40 000 franchi.
+<sup>3</sup> Se l’autore ha agito per negligenza, la pena è della multa fino a 40 000 franchi.[^60]
 
 ###### Art. 94 Infrazioni commesse nell’azienda
 
-Alle infrazioni secondo la presente legge è applicabile l’articolo 6 della legge federale del 22 marzo 1974[^47] sul diritto penale amministrativo.
+Alle infrazioni secondo la presente legge è applicabile l’articolo 6 della legge federale del 22 marzo 1974[^61] sul diritto penale amministrativo.
 
 ###### Art. 95 Reato commesso all’estero, partecipazione a un reato commesso all’estero
 
@@ -1085,27 +1087,27 @@ Alle infrazioni secondo la presente legge è applicabile l’articolo 6 della le
 
 <sup>2</sup> Se il complice di un reato commesso all’estero ha agito in Svizzera, per la complicità si applica il diritto penale svizzero, per quanto il reato principale sia punibile in Svizzera, indipendentemente dal diritto dello Stato in cui il reato principale è stato commesso.
 
-###### Art. 96 Prescrizione di contravvenzioni
+###### Art. 96[^62] Prescrizione di contravvenzioni
 
-Il procedimento penale per le contravvenzioni si prescrive in cinque anni. In caso d’interruzione, il termine di prescrizione non può essere prolungato di oltre la metà.
+Il procedimento penale per le contravvenzioni si prescrive in cinque anni.
 
-###### Art. 97[^48] Confisca di oggetti
+###### Art. 97[^63] Confisca di oggetti
 
-Il giudice, indipendentemente dalla punibilità di una data persona, ordina la confisca degli oggetti in causa se e nella misura in cui non è data la garanzia di un ulteriore impiego conforme al diritto. Gli oggetti confiscati nonché l’eventuale ricavo della realizzazione sono devoluti alla Confederazione, fatta salva l’applicazione della legge federale del 19 marzo 2004[^49] sulla ripartizione dei valori patrimoniali confiscati.
+Il giudice, indipendentemente dalla punibilità di una data persona, ordina la confisca degli oggetti in causa se e nella misura in cui non è data la garanzia di un ulteriore impiego conforme al diritto. Gli oggetti confiscati nonché l’eventuale ricavo della realizzazione sono devoluti alla Confederazione, fatta salva l’applicazione della legge federale del 19 marzo 2004[^64] sulla ripartizione dei valori patrimoniali confiscati.
 
-###### Art. 98[^50] Confisca di valori patrimoniali o di risarcimenti equivalenti
+###### Art. 98[^65] Confisca di valori patrimoniali o di risarcimenti equivalenti
 
-I valori patrimoniali confiscati e i risarcimenti equivalenti sono devoluti alla Confederazione, fatta salva l’applicazione della legge federale del 19 marzo 2004[^51] sulla ripartizione dei valori patrimoniali confiscati.
+I valori patrimoniali confiscati e i risarcimenti equivalenti sono devoluti alla Confederazione, fatta salva l’applicazione della legge federale del 19 marzo 2004[^66] sulla ripartizione dei valori patrimoniali confiscati.
 
-###### Art. 99 Rapporto con il Codice penale
+###### Art. 99[^67] Rapporto con il Codice penale
 
-Del rimanente, alla confisca secondo gli articoli 97 e 98 sono applicabili gli articoli 58 e 59 del Codice penale[^52].
+Del rimanente, alla confisca secondo gli articoli 97 e 98 sono applicabili gli artico-li 69–72 del Codice penale[^68].
 
 ###### Art. 100 Giurisdizione, obbligo di denuncia
 
 <sup>1</sup> Il procedimento e il giudizio dei crimini e dei delitti di cui agli articoli 88–92 sottostanno alla giurisdizione penale federale.
 
-<sup>2</sup> Le contravvenzioni di cui all’articolo 93 sono perseguite e giudicate dall’Ufficio federale. Alla procedura si applica la legge federale del 22 marzo 1974[^53] sul diritto penale amministrativo.
+<sup>2</sup> Le contravvenzioni di cui all’articolo 93 sono perseguite e giudicate dall’Ufficio federale. Alla procedura si applica la legge federale del 22 marzo 1974[^69] sul diritto penale amministrativo.
 
 <sup>3</sup> Le autorità concedenti e di vigilanza, gli organi di polizia dei Cantoni e dei Comuni, nonché gli organi doganali denunciano al Ministero pubblico della Confederazione le infrazioni alla presente legge da loro scoperte o di cui sono venuti a conoscenza nella loro attività di servizio.
 
@@ -1117,7 +1119,7 @@ Del rimanente, alla confisca secondo gli articoli 97 e 98 sono applicabili gli a
 
 <sup>2</sup> Può delegare l’emanazione di prescrizioni, a seconda della loro portata, al Dipartimento o a servizi subordinati.
 
-<sup>3</sup> L’autorità designata dal Consiglio federale gestisce un servizio centrale che procura, elabora e trasmette dati, nella misura in cui l’esecuzione della presente legge e della LRaP [^54], nonché la prevenzione dei reati e il procedimento penale lo esigano.[^55]
+<sup>3</sup> L’autorità designata dal Consiglio federale gestisce un servizio centrale che procura, elabora e trasmette dati, nella misura in cui l’esecuzione della presente legge e della LRaP [^70], nonché la prevenzione dei reati e il procedimento penale lo esigano.[^71]
 
 <sup>4</sup> Le autorità concedenti e di vigilanza sono tenute al segreto d’ufficio e adottano nel loro ambito tutte le precauzioni necessarie per evitare lo spionaggio economico.
 
@@ -1173,13 +1175,13 @@ L’abrogazione e la modifica del diritto vigente sono disciplinate nell’alleg
 
 <sup>1</sup> Gli impianti nucleari in esercizio che secondo la presente legge necessitano di un’autorizzazione di massima possono essere mantenuti in esercizio senza la corrispondente autorizzazione fintantoché non siano apportate modifiche che a norma dell’articolo 65 capoverso 1 richiedono una modifica dell’autorizzazione di massima.
 
-<sup>1bis</sup> Non sono rilasciate autorizzazioni di massima per la modifica di centrali nucleari esistenti.[^56]
+<sup>1bis</sup> Non sono rilasciate autorizzazioni di massima per la modifica di centrali nucleari esistenti.[^72]
 
 <sup>2</sup> I proprietari delle centrali nucleari esistenti forniscono entro dieci anni la prova dello smaltimento delle scorie radioattive prodotte, sempreché il Consiglio federale non l’abbia già considerata adempiuta. In casi motivati, il Consiglio federale può prorogare di cinque anni il termine.
 
 <sup>3</sup> La licenza d’esercizio per una centrale nucleare esistente può essere trasferita senza autorizzazione di massima a un nuovo esercente. Si applicano per analogia gli articoli 13 capoverso 2, 31 capoverso 3 e 66 capoverso 2.
 
-<sup>4</sup> …[^57]
+<sup>4</sup> …[^73]
 
 ###### Art. 107 Referendum e entrata in vigore
 
@@ -1189,7 +1191,7 @@ L’abrogazione e la modifica del diritto vigente sono disciplinate nell’alleg
 
 <sup>3</sup> Il Consiglio federale determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° febbraio 2005[^58] <br>n. II/6 dell’all.: 1° gennaio 2005[^59]
+Data dell’entrata in vigore: 1° febbraio 2005[^74] <br>n. II/6 dell’all.: 1° gennaio 2005[^75]
 
 Allegato
 
@@ -1201,14 +1203,14 @@ I
 
 I seguenti atti normativi sono abrogati:
 
-- 1. legge federale del 23 dicembre 1959[^60] sull’uso pacifico dell’energia nucleare;
-- 2. decreto federale del 6 ottobre 1978[^61] concernente la legge sull’energia nucleare.
+- 1. legge federale del 23 dicembre 1959[^76] sull’uso pacifico dell’energia nucleare;
+- 2. decreto federale del 6 ottobre 1978[^77] concernente la legge sull’energia nucleare.
 
 II
 
 Le seguenti leggi federali sono modificate come segue:
 
-…[^62]
+…[^78]
 
 [^1]: RS 101
 [^2]: FF 2001 2349
@@ -1254,21 +1256,37 @@ Le seguenti leggi federali sono modificate come segue:
 [^42]: RS 220
 [^43]: RS 711
 [^44]: Nuovo testo giusta l’all. n. 11 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
-[^45]: A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la chiave di conversione dell’art. 333 cpv. 2–6 del Codice penale (RS 311.0), nel testo della LF del 13. dic. 2002 (RU 2006 3459; FF 1999 1669).
-[^46]: Nuovo testo giusta l’all. n. 13 della L del 18 mar. 2005 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1411; FF 2004 485).
-[^47]: RS 313.0
-[^48]: Nuovo testo giusta l’all. n. 4 della LF del 19 mar. 2004 sulla ripartizione dei valori patrimoniali confiscati, in vigore dal 1° ago. 2004 come art. 36b della L sull’energia nucleare del 23 dic. 1959 (RU 2004 3503; FF 2002 389).
-[^49]: RS 312.4
-[^50]: Nuovo testo giusta l’all. n. 4 della LF del 19 mar. 2004 sulla ripartizione dei valori patrimoniali confiscati, in vigore dal 1° ago. 2004 come art. 36c della L sull’energia nucleare del 23 dic. 1959 (RU 2004 3503; FF 2002 389).
-[^51]: RS 312.4
-[^52]: RS 311.0. Ora: art. 69 e 70.
-[^53]: RS 313.0
-[^54]: RS 814.50
-[^55]: Nuovo testo giusta l’all. n. II 10 della LF del 25 set. 2015 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
-[^56]: Introdotto dall’all. n. II 7 della LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489).
-[^57]: Abrogato dall’all. n. II 7 della LF del 30 set. 2016 sull’energia, con effetto dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489).
-[^58]: O del 10 dic. 2004 (RU 2004 5321).
-[^59]: DCF del 10 nov. 2004.
-[^60]: [RU 1960 571, 1987 544, 1993 901 all. n. 9, 1994 1933 art. 48 n. 1, 1995 4954, 2002 3673 art. 17 n. 3, 2004 3503 all. n. 4. RU 2004 4719 all. n. I 1].
-[^61]: [RU 1979 816, 2001 283]
-[^62]: Le mod. possono essere consultate alla RU 2004 4719.
+[^45]: Nuovo testo della comminatoria giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^46]: Nuovo testo giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^47]: Nuovo testo giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^48]: Nuovo testo giusta l’all. n. 13 della L del 18 mar. 2005 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1411; FF 2004 485).
+[^49]: Nuovo testo della comminatoria giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^50]: Nuovo testo giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^51]: Nuovo testo giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^52]: Nuovo testo della comminatoria giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^53]: Nuovo testo giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^54]: Nuovo testo giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^55]: Introdotto dal n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^56]: Nuovo testo della comminatoria giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^57]: Nuovo testo giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^58]: Nuovo testo giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^59]: Nuovo testo della comminatoria giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^60]: Nuovo testo giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^61]: RS 313.0
+[^62]: Nuovo testo giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^63]: Nuovo testo giusta l’all. n. 4 della LF del 19 mar. 2004 sulla ripartizione dei valori patrimoniali confiscati, in vigore dal 1° ago. 2004 come art. 36b della L sull’energia nucleare del 23 dic. 1959 (RU 2004 3503; FF 2002 389).
+[^64]: RS 312.4
+[^65]: Nuovo testo giusta l’all. n. 4 della LF del 19 mar. 2004 sulla ripartizione dei valori patrimoniali confiscati, in vigore dal 1° ago. 2004 come art. 36c della L sull’energia nucleare del 23 dic. 1959 (RU 2004 3503; FF 2002 389).
+[^66]: RS 312.4
+[^67]: Nuovo testo giusta il n. I 21 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^68]: RS 311.0
+[^69]: RS 313.0
+[^70]: RS 814.50
+[^71]: Nuovo testo giusta l’all. n. II 10 della LF del 25 set. 2015 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
+[^72]: Introdotto dall’all. n. II 7 della LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489).
+[^73]: Abrogato dall’all. n. II 7 della LF del 30 set. 2016 sull’energia, con effetto dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489).
+[^74]: O del 10 dic. 2004 (RU 2004 5321).
+[^75]: DCF del 10 nov. 2004.
+[^76]: [RU 1960 571, 1987 544, 1993 901 all. n. 9, 1994 1933 art. 48 n. 1, 1995 4954, 2002 3673 art. 17 n. 3, 2004 3503 all. n. 4. RU 2004 4719 all. n. I 1].
+[^77]: [RU 1979 816, 2001 283]
+[^78]: Le mod. possono essere consultate alla RU 2004 4719.
