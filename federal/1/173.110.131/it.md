@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/834"
 title: "Regolamento del 20 novembre 2006 del Tribunale federale (RTF)"
 short: "RTF"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/834/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2006-834-20230101-it-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/834/20230701/it/xml/fedlex-data-admin-ch-eli-cc-2006-834-20230701-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Regolamento<br>del Tribunale federale
 
 (RTF)
 
-del 20 novembre 2006 (Stato 1° gennaio 2023)
+del 20 novembre 2006 (Stato 1° luglio 2023)
 
 Il Tribunale federale,
 
@@ -256,22 +256,22 @@ Se falliscono tutti i tentativi di composizione interna della controversia, la C
 
 <sup>1</sup>
 
-Il Tribunale federale è composto delle seguenti sette corti:
+Il Tribunale federale è composto delle seguenti otto corti:[^9]
 
-- a.[^9] quattro corti di diritto pubblico;
+- a.[^10] quattro corti di diritto pubblico;
 - b. due corti di diritto civile;
-- c. una corte di diritto penale;
-- d.[^10] *...*
+- c.[^11] due corti di diritto penale;
+- d.[^12] *...*
 
-<sup>2</sup> La prima e la seconda Corte di diritto pubblico, le due corti di diritto civile e la corte di diritto penale sono a Losanna. La terza e la quarta Corte di diritto pubblico hanno sede a Lucerna.[^11]
+<sup>2</sup> La prima e la seconda Corte di diritto pubblico, le due corti di diritto civile e le due corti di diritto penale hanno sede a Losanna. La terza e la quarta Corte di diritto pubblico hanno sede a Lucerna.[^13]
 
-<sup>3</sup> Le corti sono composte da quattro a sei giudici ordinari.[^12]
+<sup>3</sup> Le corti sono composte da quattro a sei giudici ordinari.[^14]
 
-<sup>4</sup> Alle corti composte di sei membri vengono assegnati due giudici di lingua francese, mentre alle corti composte di cinque membri vengono assegnati uno o due giudici di lingua francese.[^13]
+<sup>4</sup> Alle corti composte di sei membri vengono assegnati due giudici di lingua francese, mentre alle corti composte di cinque membri vengono assegnati uno o due giudici di lingua francese.[^15]
 
-<sup>5</sup> Ad una corte è assegnato al massimo un giudice di lingua italiana.[^14]
+<sup>5</sup> Ad una corte è assegnato al massimo un giudice di lingua italiana.[^16]
 
-###### Art. 27[^15] Organizzazione (art. 18 e 19 LTF)
+###### Art. 27[^17] Organizzazione (art. 18 e 19 LTF)
 
 <sup>1</sup> Le corti si organizzano autonomamente, nella misura in cui l’organizzazione non è data dalla LTF e da questo regolamento.
 
@@ -285,7 +285,7 @@ Il Tribunale federale è composto delle seguenti sette corti:
 
 <sup>3</sup> Nel caso di vacanze la Commissione amministrativa esamina se il posto divenuto vacante può essere occupato mediante un trasferimento interno. Essa comunica il risultato del suo esame alla Commissione giudiziaria.
 
-### Capo 2: Le sette corti
+### Capo 2: Le otto corti[^18]
 
 ###### Art. 29 Prima Corte di diritto pubblico (art. 22 LTF)
 
@@ -305,14 +305,15 @@ La prima Corte di diritto pubblico tratta i ricorsi in materia di diritto pubbli
 - c. diritti politici;
 - d. assistenza internazionale in materia penale;
 - e. circolazione stradale;
-- f. diritto di cittadinanza.
-- g.[^16] ...
+- f. diritto di cittadinanza;
+- g.[^19] ...
+- h.[^20] personale nel settore pubblico.
 
 <sup>2</sup>
 
 Nella misura in cui non è possibile collegare la vertenza ad un altro campo del diritto, la prima Corte di diritto pubblico tratta i ricorsi in materia di diritto pubblico e i ricorsi sussidiari in materia costituzionale che concernono i seguenti diritti fondamentali:
 
-- a. uguaglianza giuridica (art. 8 della Costituzione federale, Cost.[^17]);
+- a. uguaglianza giuridica (art. 8 della Costituzione federale, Cost.[^21]);
 - b. protezione dall’arbitrio e tutela della buona fede (art. 9 Cost.);
 - c. diritto alla vita e alla libertà personale (art. 10 Cost.);
 - d. protezione della sfera privata, diritto al matrimonio e alla famiglia, libertà d’opinione e d’informazione, libertà dei media (art. 13, 14, 16 e 17 Cost.);
@@ -320,7 +321,7 @@ Nella misura in cui non è possibile collegare la vertenza ad un altro campo del
 - f. garanzia della proprietà (art. 26 Cost.);
 - g. garanzie procedurali generali, garanzia della via giudiziaria, procedura giudiziaria, privazione della libertà (art. 29 a 31 Cost.).
 
-<sup>3</sup> La prima Corte di diritto pubblico tratta i ricorsi in materia penale contro le decisioni incidentali di procedura penale.[^18]
+<sup>3</sup> ...[^22]
 
 <sup>4</sup> Essa tratta su azione conflitti di competenza tra autorità federali e cantonali (art. 120 cpv. 1 lett. a LTF) e le controversie di diritto pubblico tra la Confederazione e i Cantoni o tra i Cantoni (art. 120 cpv. 1 lett. b LTF).
 
@@ -331,7 +332,7 @@ Nella misura in cui non è possibile collegare la vertenza ad un altro campo del
 La seconda Corte di diritto pubblico tratta i ricorsi in materia di diritto pubblico e i ricorsi sussidiari in materia costituzionale che concernono i seguenti campi:
 
 - a. diritto degli stranieri;
-- b.[^19] assistenza amministrativa internazionale in materia fiscale;
+- b.[^23] assistenza amministrativa internazionale in materia fiscale;
 - c.
   diritto pubblico economico e altri campi di diritto amministrativo, nella misura in cui essi non rientrino nella competenza di un’altra corte, segnatamente:
   - 1. responsabilità dello Stato (senza le pretese risultanti dall’attività medica e dalle norme di procedura penale sulle indennità),
@@ -360,7 +361,7 @@ La seconda Corte di diritto pubblico tratta i ricorsi in materia di diritto pubb
 
 Nella misura in cui non è possibile collegare la vertenza ad un altro campo del diritto, la seconda Corte di diritto pubblico tratta i ricorsi in materia di diritto pubblico e i ricorsi sussidiari in materia costituzionale che concernono i seguenti diritti fondamentali:
 
-- a. protezione dei fanciulli e degli adolescenti (art. 11 Cost.[^20]);
+- a. protezione dei fanciulli e degli adolescenti (art. 11 Cost.[^24]);
 - b. libertà di credo e coscienza (art. 15 Cost.);
 - c. libertà di lingua (art. 18 Cost.);
 - d. diritto all’istruzione scolastica di base (art. 19 Cost.);
@@ -369,9 +370,9 @@ Nella misura in cui non è possibile collegare la vertenza ad un altro campo del
 - g. libertà economica (art. 27 Cost.);
 - h. libertà sindacale (art. 28 Cost.).
 
-<sup>3</sup> La seconda Corte di diritto pubblico tratta su azione le pretese di risarcimento del danno o di indennità di riparazione morale risultanti dall’attività ufficiale delle persone di cui all’articolo 1 capoverso 1 lettere a-c della legge del 14 marzo 1958[^21] sulla responsabilità (art. 120 cpv. 1 lett. c LTF).
+<sup>3</sup> La seconda Corte di diritto pubblico tratta su azione le pretese di risarcimento del danno o di indennità di riparazione morale risultanti dall’attività ufficiale delle persone di cui all’articolo 1 capoverso 1 lettere a-c della legge del 14 marzo 1958[^25] sulla responsabilità (art. 120 cpv. 1 lett. c LTF).
 
-###### Art. 31[^22] Terza Corte di diritto pubblico (art. 22 LTF)
+###### Art. 31[^26] Terza Corte di diritto pubblico (art. 22 LTF)
 
 La terza Corte di diritto pubblico tratta i ricorsi in materia di diritto pubblico e i ricorsi sussidiari in materia costituzionale che concernono i seguenti campi:
 
@@ -380,10 +381,10 @@ La terza Corte di diritto pubblico tratta i ricorsi in materia di diritto pubbli
 - c. assicurazione per l’invalidità;
 - d. indennità perdita di guadagno, inclusa la maternità;
 - e. assicurazione malattie;
-- f. previdenza professionale (art. 73 e 74 della legge federale del 25 giugno 1982[^23] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità);
-- g. prestazioni complementari.
+- f. previdenza professionale (art. 73 e 74 della legge federale del 25 giugno 1982[^27] sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità);
+- g.[^28] ...
 
-###### Art. 32[^24] Quarta Corte di diritto pubblico (art. 22 LTF)
+###### Art. 32[^29] Quarta Corte di diritto pubblico (art. 22 LTF)
 
 La quarta Corte di diritto pubblico tratta i ricorsi in materia di diritto pubblico e i ricorsi sussidiari in materia costituzionale che concernono i seguenti campi:
 
@@ -392,11 +393,13 @@ La quarta Corte di diritto pubblico tratta i ricorsi in materia di diritto pubbl
 - c. assicurazione contro la disoccupazione;
 - d. assicurazione sociale cantonale;
 - e. assegni familiari;
-- f. aiuto sociale e aiuto in situazioni di bisogno secondo l’articolo 12 Cost.[^25];
+- f. aiuto sociale e aiuto in situazioni di bisogno secondo l’articolo 12 Cost.[^30];
 - g. assicurazione militare;
-- h. personale nel settore pubblico.
+- h.[^31] ...
+- i.[^32] prestazioni complementari;
+- j.[^33] prestazioni transitorie per i disoccupati anziani.
 
-###### Art. 33[^26] Prima Corte di diritto civile (art. 22 LTF)
+###### Art. 33[^34] Prima Corte di diritto civile (art. 22 LTF)
 
 <sup>1</sup>
 
@@ -408,12 +411,12 @@ La prima Corte di diritto civile tratta i ricorsi in materia civile e i ricorsi 
 - d. responsabilità dello Stato per attività medica;
 - e. diritto privato della concorrenza;
 - f. diritti immateriali;
-- g.[^27] arbitrato internazionale;
+- g.[^35] arbitrato internazionale;
 - h. tenuta dei registri e decisioni sul riconoscimento e l’esecuzione di decisioni nonché sull’assistenza giudiziaria in materia civile ai sensi dell’art. 72 capoverso 2 lettera b n. 1 e 2 LTF nei campi secondo le lettere a–g.
 
-<sup>2</sup> La prima Corte di diritto civile tratta su azione le controversie di diritto civile tra la Confederazione e i Cantoni o tra Cantoni (art. 120 cpv. 1 lett. b LTF), nonché, nel suo campo di competenza per materia, i ricorsi in materia di diritto pubblico contro atti normativi cantonali (art. 82 lett. b LTF) e i ricorsi contro i lodi giusta l’articolo 389 del Codice di procedura civile[^28] (CPC).[^29]
+<sup>2</sup> La prima Corte di diritto civile tratta su azione le controversie di diritto civile tra la Confederazione e i Cantoni o tra Cantoni (art. 120 cpv. 1 lett. b LTF), nonché, nel suo campo di competenza per materia, i ricorsi in materia di diritto pubblico contro atti normativi cantonali (art. 82 lett. b LTF) e i ricorsi contro i lodi giusta l’articolo 389 del Codice di procedura civile[^36] (CPC).[^37]
 
-###### Art. 34[^30] Seconda Corte di diritto civile (art. 22 LTF)
+###### Art. 34[^38] Seconda Corte di diritto civile (art. 22 LTF)
 
 <sup>1</sup>
 
@@ -429,15 +432,23 @@ La seconda Corte di diritto civile tratta i ricorsi in materia civile e i ricors
 - c. esecuzione e fallimenti;
 - d. tenuta dei registri e decisioni sul riconoscimento e l’esecuzione di decisioni nonché sull’assistenza giudiziaria in materia civile ai sensi dell’art. 72 capoverso 2 lettera b LTF nei campi secondo le lettere a e c di questo capoverso.
 
-<sup>2</sup> La seconda Corte di diritto civile tratta su azione le controversie di diritto civile tra la Confederazione e i Cantoni o tra Cantoni (art. 120 cpv. 1 lett. b LTF), nonché, nel suo campo di competenza per materia, i ricorsi in materia di diritto pubblico contro atti normativi cantonali (art. 82 lett. b LTF) e i ricorsi contro i lodi giusta l’articolo 389 CPC[^31].[^32]
+<sup>2</sup> La seconda Corte di diritto civile tratta su azione le controversie di diritto civile tra la Confederazione e i Cantoni o tra Cantoni (art. 120 cpv. 1 lett. b LTF), nonché, nel suo campo di competenza per materia, i ricorsi in materia di diritto pubblico contro atti normativi cantonali (art. 82 lett. b LTF) e i ricorsi contro i lodi giusta l’articolo 389 CPC[^39].[^40]
 
-###### Art. 35[^33] Corte di diritto penale (art. 22 LTF)
+###### Art. 35[^41] Prima Corte di diritto penale (art. 22 LTF)
 
-La Corte di diritto penale tratta i ricorsi in materia penale, i ricorsi in materia di diritto pubblico e i ricorsi sussidiari in materia costituzionale inerenti al diritto penale che concernono i seguenti campi:[^34]
+La prima Corte di diritto penale tratta i ricorsi in materia penale nonché i ricorsi in materia di diritto pubblico e i ricorsi sussidiari in materia costituzionale inerenti al diritto penale che concernono i seguenti campi:
 
-- a. diritto penale materiale (inclusa l’esecuzione delle pene e delle misure);
-- b. procedura penale (senza i ricorsi contro decisioni incidentali della procedura penale);
-- c.[^35] ricorsi contro decisioni finali di procedura penale (compresi i decreti di non luogo a procedere e di abbandono del procedimento).
+- a. diritto penale materiale (senza le decisioni di esecuzione delle pene e delle misure);
+- b. procedura penale (senza le decisioni incidentali della procedura penale);
+- c. decisioni finali di procedura penale (senza i decreti di non luogo a procedere e di abbandono del procedimento).
+
+###### Art. 35a[^42] Seconda Corte di diritto penale (art. 22 LTF)
+
+La seconda Corte di diritto penale tratta i ricorsi in materia penale nonché i ricorsi in materia di diritto pubblico e i ricorsi sussidiari in materia costituzionale inerenti al diritto penale che concernono i seguenti campi:
+
+- a. decisioni di esecuzione delle pene e delle misure;
+- b. decisioni incidentali di procedura penale;
+- c. decreti di non luogo a procedere e di abbandono del procedimento.
 
 ### Capo 3: Delimitazioni e collaborazione
 
@@ -449,7 +460,7 @@ La Corte di diritto penale tratta i ricorsi in materia penale, i ricorsi in mate
 
 <sup>3</sup> In caso di disaccordo tra le corti decide il presidente del Tribunale federale.
 
-<sup>4</sup> ...[^36]
+<sup>4</sup> ...[^43]
 
 ###### Art. 37 Corti riunite (art. 23 LTF)
 
@@ -498,7 +509,7 @@ I cancellieri possono esprimere il loro voto consultivo:
 
 ### Capo 1: Collegio giudicante
 
-###### Art. 40[^37] Composizione e designazione del collegio giudicante (art. 20, 22 LTF)
+###### Art. 40[^44] Composizione e designazione del collegio giudicante (art. 20, 22 LTF)
 
 <sup>1</sup> Il presidente della corte competente o il giudice presidente ai sensi dell’articolo 27 capoverso 2 di questo regolamento compone il collegio giudicante.
 
@@ -525,9 +536,13 @@ Per la designazione dei membri del collegio giudicante, il presidente della cort
 
 <sup>8</sup> Cause connesse vengono di regola decise dal medesimo collegio giudicante.
 
-###### Art. 41[^38]
+###### Art. 41[^45] Composizione di cinque giudici della prima Corte di diritto penale (art. 13, 18 cpv. 3 e 20 cpv. 2 LTF)
 
-###### Art. 42[^39] Trasparenza e controllo della composizione dei collegi giudicanti (art. 13 LTF)
+<sup>1</sup> Un giudice della seconda Corte di diritto penale partecipa a rotazione alle sentenze della prima Corte di diritto penale che devono essere giudicate nella composizione di cinque giudici, finché la prima Corte di diritto penale consta di soli quattro membri.
+
+<sup>2</sup> La rotazione avviene per anzianità e include tutti i membri della seconda Corte di diritto penale.
+
+###### Art. 42[^46] Trasparenza e controllo della composizione dei collegi giudicanti (art. 13 LTF)
 
 <sup>1</sup> La Commissione amministrativa allestisce annualmente per la Corte plenaria una relazione sul rispetto dell’articolo 40 del presente regolamento basandosi sui dati delle corti.
 
@@ -578,13 +593,13 @@ Le sentenze vengono firmate:
 
 <sup>3</sup> I dispositivi vengono firmati dal cancelliere.
 
-<sup>4</sup> In caso di notifica elettronica di sentenze e dispositivi nonché di decreti controfirmati dal cancelliere, questi ne firma la versione elettronica.[^40]
+<sup>4</sup> In caso di notifica elettronica di sentenze e dispositivi nonché di decreti controfirmati dal cancelliere, questi ne firma la versione elettronica.[^47]
 
-<sup>5</sup> Gli altri decreti e la corrispondenza possono essere firmati manualmente ed elettronicamente dal personale di cancelleria su mandato della presidenza di corte o del giudice dell’istruzione.[^41]
+<sup>5</sup> Gli altri decreti e la corrispondenza possono essere firmati manualmente ed elettronicamente dal personale di cancelleria su mandato della presidenza di corte o del giudice dell’istruzione.[^48]
 
-<sup>6</sup> In caso di impedimento firmano il membro del collegio giudicante con la maggiore anzianità di servizio e il cancelliere con diritto di rappresentanza.[^42]
+<sup>6</sup> In caso di impedimento firmano il membro del collegio giudicante con la maggiore anzianità di servizio e il cancelliere con diritto di rappresentanza.[^49]
 
-<sup>7</sup> In presenza di venti o più partecipanti alla procedura, le sentenze, i dispositivi e i decreti che devono essere firmati anche dal cancelliere possono essere notificati tramite invio di una copia da questi legalizzata. L’originale è firmato conformemente ai capoversi 2, 3 e 6 e archiviato presso il Tribunale federale.[^43]
+<sup>7</sup> In presenza di venti o più partecipanti alla procedura, le sentenze, i dispositivi e i decreti che devono essere firmati anche dal cancelliere possono essere notificati tramite invio di una copia da questi legalizzata. L’originale è firmato conformemente ai capoversi 2, 3 e 6 e archiviato presso il Tribunale federale.[^50]
 
 ###### Art. 48 Tenuta (art. 59 LTF)
 
@@ -608,7 +623,7 @@ Rientrano segnatamente nella sua competenza:
 - d. la sicurezza;
 - e. l’emanazione di direttive e norme uniformi per l’allestimento e la conservazione degli incarti;
 - f. le pubblicazioni del Tribunale, l’informazione e le relazioni pubbliche in base al regolamento sulle informazioni nonché l’organizzazione di manifestazioni;
-- g. l’emanazione di decisioni relative al personale secondo l’ordinanza del 27 agosto 2001[^44] sul personale del Tribunale federale e la preparazione delle decisioni relative al personale di competenza della Commissione amministrativa;
+- g. l’emanazione di decisioni relative al personale secondo l’ordinanza del 27 agosto 2001[^51] sul personale del Tribunale federale e la preparazione delle decisioni relative al personale di competenza della Commissione amministrativa;
 - h. l’autenticazione di firme, di sentenze e di copie nonché di estratti da verbali e atti;
 - i. tutti gli altri affari che gli vengono attribuiti mediante ordinanza o regolamento o assegnati dagli organi direttivi.
 
@@ -636,27 +651,27 @@ Il segretario generale e i quadri sono responsabili per la vigilanza sul persona
 
 ## Capitolo 2: Commissione di ricorso
 
-###### Art. 54 Composizione (art. 28 cpv. 2 LTF)[^45]
+###### Art. 54 Composizione (art. 28 cpv. 2 LTF)[^52]
 
 <sup>1</sup> La Commissione di ricorso è composta di tre giudici ordinari.
 
-<sup>2</sup> ...[^46]
+<sup>2</sup> ...[^53]
 
 <sup>3</sup> È presieduta dal giudice con la maggiore anzianità di servizio.
 
-###### Art. 55 Competenza (art. 13 e 28 cpv. 2 LTF) [^47]
+###### Art. 55 Competenza (art. 13 e 28 cpv. 2 LTF) [^54]
 
 La Commissione di ricorso decide sulle controversie previste dalle seguenti norme:
 
-- a.[^48] articolo 10 capoverso 2 secondo periodo del regolamento del 31 marzo 2006[^49] sulle tasse amministrative del Tribunale federale; essa decide anche sulle controversie concernenti altre decisioni del segretariato generale in materia di riscossione delle spese;
+- a.[^55] articolo 10 capoverso 2 secondo periodo del regolamento del 31 marzo 2006[^56] sulle tasse amministrative del Tribunale federale; essa decide anche sulle controversie concernenti altre decisioni del segretariato generale in materia di riscossione delle spese;
 - b. articolo 28 LTF e articolo 64 di questo regolamento concernenti il principio della trasparenza nell’amministrazione;
-- c. articolo 16 dell’ordinanza del Tribunale federale del 27 settembre 1997[^50] relativa all’applicazione della legge sull’archiviazione;
-- d. articolo 15[^51] delle direttive del 6 novembre 2006[^52] concernenti la cronaca giudiziaria presso il Tribunale federale;
-- e.[^53] articolo 52 capoverso 4 della legge federale del 21 giugno 2019[^54] sugli appalti pubblici.
+- c. articolo 16 dell’ordinanza del Tribunale federale del 27 settembre 1997[^57] relativa all’applicazione della legge sull’archiviazione;
+- d. articolo 15[^58] delle direttive del 6 novembre 2006[^59] concernenti la cronaca giudiziaria presso il Tribunale federale;
+- e.[^60] articolo 52 capoverso 4 della legge federale del 21 giugno 2019[^61] sugli appalti pubblici.
 
 ###### Art. 56 Procedura (art. 13 LTF)
 
-La procedura di ricorso è retta dalla disposizioni della legge federale del 20 dicembre 1968[^55] sulla procedura amministrativa (art. 1 cpv. 2 lett. b e 44 segg.).
+La procedura di ricorso è retta dalla disposizioni della legge federale del 20 dicembre 1968[^62] sulla procedura amministrativa (art. 1 cpv. 2 lett. b e 44 segg.).
 
 # Titolo 4: Informazione
 
@@ -716,7 +731,7 @@ L’incaricato della comunicazione e dei contatti con i media consiglia e coadiu
 
 ###### Art. 64 Principio di trasparenza (art. 28 LTF)
 
-<sup>1</sup> Il servizio competente per l’emanazione di un documento ufficiale amministrativo può garantire l’accesso al medesimo conformemente alla legge del 17 dicembre 2004[^56] sulla trasparenza.
+<sup>1</sup> Il servizio competente per l’emanazione di un documento ufficiale amministrativo può garantire l’accesso al medesimo conformemente alla legge del 17 dicembre 2004[^63] sulla trasparenza.
 
 <sup>2</sup> Di regola viene risposto oralmente a domande orali e per iscritto a domande scritte.
 
@@ -724,13 +739,13 @@ L’incaricato della comunicazione e dei contatti con i media consiglia e coadiu
 
 <sup>4</sup> Non ha luogo alcuna procedura di conciliazione.
 
-<sup>5</sup> Il segretariato generale prende posizione sulle domande scritte tramite una decisione impugnabile ai sensi dell’articolo 5 della legge federale del 20 dicembre 1968[^57] sulla procedura amministrativa.
+<sup>5</sup> Il segretariato generale prende posizione sulle domande scritte tramite una decisione impugnabile ai sensi dell’articolo 5 della legge federale del 20 dicembre 1968[^64] sulla procedura amministrativa.
 
 <sup>6</sup> Autorità di ricorso è la Commissione di ricorso del Tribunale federale. La sua decisione è definitiva.
 
-<sup>7</sup> Consulente e responsabile per l’esecuzione della legge 17 dicembre 2004 sulla trasparenza ai sensi dell’articolo 20 dell’ordinanza del 24 maggio 2006[^58] sulla trasparenza è la persona incaricata della protezione dei dati del Tribunale federale. È pure di sua competenza la redazione del rapporto.
+<sup>7</sup> Consulente e responsabile per l’esecuzione della legge 17 dicembre 2004 sulla trasparenza ai sensi dell’articolo 20 dell’ordinanza del 24 maggio 2006[^65] sulla trasparenza è la persona incaricata della protezione dei dati del Tribunale federale. È pure di sua competenza la redazione del rapporto.
 
-<sup>8</sup> La riscossione degli emolumenti è retta dal regolamento del 31 marzo 2006[^59] sulle tasse amministrative del Tribunale federale. Nella misura in cui quest’ultima non preveda alcuna disposizione, gli emolumenti vengono fissati secondo la tariffa degli emolumenti nell’allegato 1 dell’ordinanza 24 maggio 2006 sulla trasparenza.
+<sup>8</sup> La riscossione degli emolumenti è retta dal regolamento del 31 marzo 2006[^66] sulle tasse amministrative del Tribunale federale. Nella misura in cui quest’ultima non preveda alcuna disposizione, gli emolumenti vengono fissati secondo la tariffa degli emolumenti nell’allegato 1 dell’ordinanza 24 maggio 2006 sulla trasparenza.
 
 <sup>9</sup> Per il resto si applica per analogia l’ordinanza 24 maggio 2006 sulla trasparenza.
 
@@ -740,16 +755,18 @@ L’incaricato della comunicazione e dei contatti con i media consiglia e coadiu
 
 I seguenti regolamenti sono abrogati:
 
-- 1. Regolamento del 14 dicembre 1978[^60] del Tribunale federale;
-- 2. Regolamento del 16 novembre 1999[^61] del Tribunale federale delle assicurazioni;
-- 3. Regolamento del 22 febbraio 1993[^62] delle attività accessorie dei membri del Tribunale federale;
-- 4. Regolamento del 16 marzo 1993[^63] delle attività accessorie dei membri del Tribunale federale delle assicurazioni.
+- 1. Regolamento del 14 dicembre 1978[^67] del Tribunale federale;
+- 2. Regolamento del 16 novembre 1999[^68] del Tribunale federale delle assicurazioni;
+- 3. Regolamento del 22 febbraio 1993[^69] delle attività accessorie dei membri del Tribunale federale;
+- 4. Regolamento del 16 marzo 1993[^70] delle attività accessorie dei membri del Tribunale federale delle assicurazioni.
 
 ###### Art. 66 Disposizioni transitorie
 
 <sup>1</sup> Le autorizzazioni per attività accessorie dei giudici ordinari accordate prima dell’entrata in vigore di questo regolamento rimangono valide.
 
 <sup>2</sup> Le attività accessorie incompatibili con il nuovo diritto devono essere terminate al più tardi un anno dopo l’entrata in vigore di questo regolamento.
+
+<sup>3</sup> Fino al 30 giugno 2025 la seconda Corte di diritto penale può giudicare anche ricorsi che concernono i campi di competenza della prima Corte di diritto penale.[^71]
 
 ###### Art. 67 Entrata in vigore
 
@@ -762,59 +779,67 @@ Questo regolamento entra in vigore il 1° gennaio 2007.
 [^5]: Nuovo testo giusta il n. I del R del TF del 24 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 6415).
 [^6]: Nuovo testo giusta il n. I del R del TF del 24 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 6415).
 [^7]: Nuovo testo giusta il n. I del R del TF del 24 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 6415).
-[^8]: M del CF dell’8 dic. 2006 relativo all’O dell’AF sulle diarie dei giudici federali non di carriera e sul rimborso delle spese per le trasferte ufficiali dei giudici federali (FF 2007187).
-[^9]: Nuovo testo giusta il n. I del R del TF del 13 giu. 2022, in vigore dal 1° gen. 2023 (RU 2023 65).
-[^10]: Abrogata dal n. I del R del TF del 13 giu. 2022, con effetto dal 1° gen. 2023 (RU 2023 65).
-[^11]: Nuovo testo giusta il n. I del R del TF del 13 giu. 2022, in vigore dal 1° gen. 2023 (RU 2023 65).
-[^12]: Nuovo testo giusta il n. I del R del TF del 12 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4967).
-[^13]: Nuovo testo giusta il n. I del R del TF del 24 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 6415).
-[^14]: Introdotto dal n. I del R del TF del 24 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 6415).
-[^15]: Nuovo testo giusta il n. I del R del TF del 6 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 327).
-[^16]: Abrogata dal n. I del R del TF del 24 nov. 2008, con effetto dal 1° gen. 2009 (RU 2008 6415).
-[^17]: RS 101
-[^18]: Nuovo testo giusta il n. I del R del TF dell’8 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6977).
-[^19]: Nuovo testo giusta il n. I del R del TF del 13 giu. 2022, in vigore dal 13 giu. 2022 (RU 2023 65).
-[^20]: RS 101
-[^21]: RS 170.32
-[^22]: Introdotto dal n. I del R del TF del 13 giu. 2022, in vigore dal 1° gen. 2023 (RU 2023 65).
-[^23]: RS 831.40
-[^24]: Introdotto dal n. I del R del TF del 13 giu. 2022, in vigore dal 1° gen. 2023 (RU 2023 65).
-[^25]: RS 101
-[^26]: Originario art. 31.
-[^27]: Introdotto dal n. I del R del TF del 13 giu. 2022, in vigore dal 1° gen. 2023 (RU 2023 65).
-[^28]: RS 272
-[^29]: Nuovo testo giusta il n. I del R del TF del 9 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 6387).
-[^30]: Originario art. 32.
-[^31]: RS 272
-[^32]: Nuovo testo giusta il n. I del R del TF del 9 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 6387).
-[^33]: Originario art. 33.
-[^34]: Nuovo testo giusta il n. I del R del TF del 9 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 6387).
-[^35]: Nuovo testo giusta il n. I del R del TF dell’8 ott. 2012, in vigore dal 1° gen. 2013 (RU 2012 6977).
-[^36]: Abrogato dal n. I del R del TF del 24 nov. 2008, con effetto dal 1° gen. 2009 (RU 2008 6415).
-[^37]: Nuovo testo giusta il n. I del R del TF del 13 giu. 2022, in vigore dal 1° gen. 2023 (RU 2023 65).
-[^38]: Abrogato dal n. I del R del TF del 13 giu. 2022, con effetto dal 13 giu. 2022 (RU 2023 65).
-[^39]: Nuovo testo giusta il n. I del R del TF del 24 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 6415).
-[^40]: Introdotto dal n. I del R del TF del 9 dic. 2010 (RU 2010 6387). Nuovo testo giusta il n. I del R del TF del 3 lug. 2012, in vigore dal 3 lug. 2012 (RU 2012 3945).
-[^41]: Introdotto dal n. I del R del TF del 3 lug. 2012, in vigore dal 3 lug. 2012 (RU 2012 3945).
-[^42]: Originario cpv. 4.
-[^43]: Introdotto dal n. I del R del TF del 27 nov. 2017, in vigore dal 1° feb. 2018 (RU 2018 47).
-[^44]: RS 172.220.114
-[^45]: Nuovo testo giusta il n. I del R del TF del 24 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 2461).
-[^46]: Abrogato dal n. I del R del TF del 24 giu. 2013, con effetto dal 1° lug. 2013 (RU 2013 2461).
-[^47]: Nuovo testo giusta il n. I del R del TF del 24 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 2461).
-[^48]: Nuovo testo giusta il n. I del R del TF del 24 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 2461).
-[^49]: RS 173.110.210.2
-[^50]: RS 152.21
-[^51]: Il rimando è stata adattato in applicazione dell’art. 12 cpv. 2 della L del 17 nov. 2004 sulle pubblicazioni ufficiali (RO 2004 4937).
-[^52]: RS 173.110.133
-[^53]: Introdotta dal n. I del R del TF del 26 ago. 2021, in vigore dal 1° gen. 2022 (RU 2021 799).
-[^54]: RS 172.056.1
-[^55]: RS 172.021
-[^56]: RS 152.3
-[^57]: RS 172.021
-[^58]: RS 152.31
-[^59]: RS 173.110.210.2
-[^60]: [RU 1979 46, 1991 378, 1993 3165, 1994 294, 2000 2191, 2001 3258 art. 88 n. 1, 2004 2343, 2005 483]
-[^61]: [RU 1999 3019; 2001 965, 3287 art. 13]
-[^62]: [RU 1993 1352]
-[^63]: [RU 1993 1355]
+[^8]: M del CF dell’8 dic. 2006 relativo all’O dell’AF sulle diarie dei giudici federali non di carriera e sul rimborso delle spese per le trasferte ufficiali dei giudici federali (FF 2007 187).
+[^9]: Nuovo testo giusta il n. I del R del TF del 27 apr. 2023, in vigore dal 1° lug. 2023 (RU 2023 268).
+[^10]: Nuovo testo giusta il n. I del R del TF del 13 giu. 2022, in vigore dal 1° gen. 2023 (RU 2023 65).
+[^11]: Nuovo testo giusta il n. I del R del TF del 27 apr. 2023, in vigore dal 1° lug. 2023 (RU 2023 268).
+[^12]: Abrogata dal n. I del R del TF del 13 giu. 2022, con effetto dal 1° gen. 2023 (RU 2023 65).
+[^13]: Nuovo testo giusta il n. I del R del TF del 27 apr. 2023, in vigore dal 1° lug. 2023 (RU 2023 268).
+[^14]: Nuovo testo giusta il n. I del R del TF del 12 ott. 2020, in vigore dal 1° gen. 2021 (RU 2020 4967).
+[^15]: Nuovo testo giusta il n. I del R del TF del 24 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 6415).
+[^16]: Introdotto dal n. I del R del TF del 24 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 6415).
+[^17]: Nuovo testo giusta il n. I del R del TF del 6 mag. 2021, in vigore dal 1° lug. 2021 (RU 2021 327).
+[^18]: Nuovo testo giusta il n. I del R del TF del 27 apr. 2023, in vigore dal 1° lug. 2023 (RU 2023 268).
+[^19]: Abrogata dal n. I del R del TF del 24 nov. 2008, con effetto dal 1° gen. 2009 (RU 2008 6415).
+[^20]: Introdotta dal n. I del R del TF del 27 apr. 2023, in vigore dal 1° lug. 2023 (RU 2023 268).
+[^21]: RS 101
+[^22]: Abrogato dal n. I del R del TF del 27 apr. 2023, con effetto dal 1° lug. 2023 (RU 2023 268).
+[^23]: Nuovo testo giusta il n. I del R del TF del 13 giu. 2022, in vigore dal 13 giu. 2022 (RU 2023 65).
+[^24]: RS 101
+[^25]: RS 170.32
+[^26]: Introdotto dal n. I del R del TF del 13 giu. 2022, in vigore dal 1° gen. 2023 (RU 2023 65).
+[^27]: RS 831.40
+[^28]: Abrogata dal n. I del R del TF del 27 apr. 2023, con effetto dal 1° lug. 2023 (RU 2023 268).
+[^29]: Introdotto dal n. I del R del TF del 13 giu. 2022, in vigore dal 1° gen. 2023 (RU 2023 65).
+[^30]: RS 101
+[^31]: Abrogata dal n. I del R del TF del 27 apr. 2023, con effetto dal 1° lug. 2023 (RU 2023 268).
+[^32]: Introdotta dal n. I del R del TF del 27 apr. 2023, in vigore dal 1° lug. 2023 (RU 2023 268).
+[^33]: Introdotta dal n. I del R del TF del 27 apr. 2023, in vigore dal 1° lug. 2023 (RU 2023 268).
+[^34]: Originario art. 31.
+[^35]: Introdotto dal n. I del R del TF del 13 giu. 2022, in vigore dal 1° gen. 2023 (RU 2023 65).
+[^36]: RS 272
+[^37]: Nuovo testo giusta il n. I del R del TF del 9 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 6387).
+[^38]: Originario art. 32.
+[^39]: RS 272
+[^40]: Nuovo testo giusta il n. I del R del TF del 9 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 6387).
+[^41]: Originario art. 33. Nuovo testo giusta il n. I del R del TF del 27 apr. 2023, in vigore dal 1° lug. 2023 (RU 2023 268).
+[^42]: Introdotto dal n. I del R del TF del 27 apr. 2023, in vigore dal 1° lug. 2023 (RU 2023 268).
+[^43]: Abrogato dal n. I del R del TF del 24 nov. 2008, con effetto dal 1° gen. 2009 (RU 2008 6415).
+[^44]: Nuovo testo giusta il n. I del R del TF del 13 giu. 2022, in vigore dal 1° gen. 2023 (RU 2023 65).
+[^45]: Nuovo testo giusta il n. I del R del TF del 27 apr. 2023, in vigore dal 1° lug. 2023 (RU 2023 268).
+[^46]: Nuovo testo giusta il n. I del R del TF del 24 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 6415).
+[^47]: Introdotto dal n. I del R del TF del 9 dic. 2010 (RU 2010 6387). Nuovo testo giusta il n. I del R del TF del 3 lug. 2012, in vigore dal 3 lug. 2012 (RU 2012 3945).
+[^48]: Introdotto dal n. I del R del TF del 3 lug. 2012, in vigore dal 3 lug. 2012 (RU 2012 3945).
+[^49]: Originario cpv. 4.
+[^50]: Introdotto dal n. I del R del TF del 27 nov. 2017, in vigore dal 1° feb. 2018 (RU 2018 47).
+[^51]: RS 172.220.114
+[^52]: Nuovo testo giusta il n. I del R del TF del 24 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 2461).
+[^53]: Abrogato dal n. I del R del TF del 24 giu. 2013, con effetto dal 1° lug. 2013 (RU 2013 2461).
+[^54]: Nuovo testo giusta il n. I del R del TF del 24 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 2461).
+[^55]: Nuovo testo giusta il n. I del R del TF del 24 giu. 2013, in vigore dal 1° lug. 2013 (RU 2013 2461).
+[^56]: RS 173.110.210.2
+[^57]: RS 152.21
+[^58]: Il rimando è stata adattato in applicazione dell’art. 12 cpv. 2 della L del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937).
+[^59]: RS 173.110.133
+[^60]: Introdotta dal n. I del R del TF del 26 ago. 2021, in vigore dal 1° gen. 2022 (RU 2021 799).
+[^61]: RS 172.056.1
+[^62]: RS 172.021
+[^63]: RS 152.3
+[^64]: RS 172.021
+[^65]: RS 152.31
+[^66]: RS 173.110.210.2
+[^67]: [RU 1979 46, 1991 378, 1993 3165, 1994 294, 2000 2191, 2001 3258 art. 88 n. 1, 2004 2343, 2005 483]
+[^68]: [RU 1999 3019; 2001 965, 3287 art. 13]
+[^69]: [RU 1993 1352]
+[^70]: [RU 1993 1355]
+[^71]: Introdotto dal n. I del R del TF del 27 apr. 2023, in vigore dal 1° lug. 2023 (RU 2023 268).
