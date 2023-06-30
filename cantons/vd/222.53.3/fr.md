@@ -1,369 +1,199 @@
 ---
 jurisdiction: "VD"
 number: "222.53.3"
-title: "ARRÊTÉ établissant un contrat-type de vignolage pour les districts d'Aubonne, Morges, Nyon et Rolle"
+title: "ARRÊTÉ établissant un contrat-type de vignolage pour les districts de Nyon, de Morges et de l'Ouest lausannois"
 lang: "fr"
-version: "1994-11-01"
-source: "https://www.lexfind.ch/tolv/230671/fr"
+version: "2023-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/222.53.3?id=75330379-1052-4191-9b86-1a0f8e208a35"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23468"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 01.11.1994 jusqu'au 30.06.2023 (Actuelle)
-Document généré le : 20.06.2023
-
 ARRÊTÉ
-222.53.3
-établissant un contrat-type de vignolage pour les districts
-d'Aubonne, Morges, Nyon et Rolle
+
+établissant un contrat-type de vignolage pour les districts de Nyon, de Morges et de l'Ouest lausannois
+
 (ACTT-vamnr)
+
 du 27 juillet 1994
+
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-vu l'article 359 du Code des obligations [A]
-vu l'article premier de la loi du 29 novembre 1967 d'application de la législation fédérale sur le
-travail [B]
-vu le préavis du Département de l'agriculture, de l'industrie et du commerce [C]
+
+vu l'article 359 du Code des obligations[^1]
+
+vu l'article premier de la loi du 29 novembre 1967 d'application de la législation fédérale sur le travail[^2]
+
+vu le préavis du Département de l'agriculture, de l'industrie et du commerce[^3]
+
 arrête
-[A] Code des obligations du 30 mars 1911, RS 220
-[B] Loi du 05.07.2005 sur l'emploi (BLV 822.11)
-[C] Voir l'organigramme de l'Etat de Vaud
 
-Art. 1
+###### Art. 1 Champ d'application[^4]
 
-Champ d'application
+<sup>1</sup> Le présent contrat-type de vignolage régit les relations entre les propriétaires et les vignerons-tâcherons pour les vignes situées dans les districts de Nyon, de Morges et de l'Ouest lausannois.
 
-1 Le présent contrat-type de vignolage régit les relations entre les propriétaires et les vignerons-
+<sup>2</sup> Les autres ayants-droits sur des vignes, notamment à titre de locataire, de fermier ou d'usufruitier, sont assimilés aux propriétaires de vignes au sein du présent contrat-type, lequel régit donc leurs relations avec les vignerons-tâcherons dans les districts susmentionnés.
 
-tâcherons pour les vignes situées dans les districts d'Aubonne, Morges, Nyon et Rolle.
+###### Art. 2 Effets
 
-Art. 2
+<sup>1</sup> Le présent contrat-type est réputé exprimer la volonté des parties contractantes, à moins qu'elles n'y dérogent par une convention écrite.
 
-Effets
+<sup>2</sup> Les greffes municipaux délivrent gratuitement des exemplaires du contrat-type de vignolage aux intéressés qui en font la demande.
 
-1 Le présent contrat-type est réputé exprimer la volonté des parties contractantes, à moins qu'elles n'y
+###### Art. 3 Etat des lieux
 
-dérogent par une convention écrite.
+<sup>1</sup> Un état des lieux sera établi lors de la reprise d'un domaine ou de parcelles et lors de la modification des conditions d'exploitation. Il comprendra l'état des parcelles et la détermination des catégories selon l'article 8.
 
-2 Les greffes municipaux délivrent gratuitement des exemplaires du contrat-type de vignolage aux
+<sup>2</sup> La désignation des vignes sera effectuée conformément au cadastre, sur une feuille annexée au contrat et faisant partie intégrante de ce dernier.
 
-intéressés qui en font la demande.
+###### Art. 4 Culture
 
-Art. 3
+<sup>1</sup> Le vigneron-tâcheron s'engage à exécuter consciencieusement et à temps tous les travaux usuels de culture et d'entretien des vignes confiées à ses soins. Il prend toutes mesures nécessaires pour faire exécuter ces tâches en cas d'empêchements tels que maladie, accident, service militaire, protection civile, etc.
 
-Etat des lieux
+<sup>2</sup> Par travaux usuels de la culture et d'entretien on entend tous les actes propres à la production de raisins de qualité, à la mise en valeur du sol et des plantes et à leur conservation.
 
-1 Un état des lieux sera établi lors de la reprise d'un domaine ou de parcelles et lors de la modification
+<sup>3</sup> Le vigneron-tâcheron s'engage à cultiver les vignes qui lui sont confiées en respectant les règles de protection de l'environnement.
 
-des conditions d'exploitation. Il comprendra l'état des parcelles et la détermination des catégories
-selon l'article 8.
-2 La désignation des vignes sera effectuée conformément au cadastre, sur une feuille annexée au
+###### Art. 5 Fournitures
 
-contrat et faisant partie intégrante de ce dernier.
+<sup>1</sup> Le propriétaire fournit à ses frais, à l'exception des produits herbicides, tous les agents de production. Il est consulté sur les modalités d'utilisation de ceux-ci et pourra demander au vigneron-tâcheron de lui remettre tous les documents relatifs à l'exploitation de vignes.
 
-1
+###### Art. 6 Instruments et machines
 
-Art. 4
+<sup>1</sup> Les instruments et machines appartiennent au vigneron-tâcheron, qui en assume les charges et responsabilités.
 
-Culture
+###### Art. 7 Reconstitutions
 
-1 Le vigneron-tâcheron s'engage à exécuter consciencieusement et à temps tous les travaux usuels de
+<sup>1</sup> Le vigneron-tâcheron s'engage à faire tous les minages décidés par le propriétaire. Les plantations seront effectuées d'après les indications du propriétaire ou de son représentant. Ces travaux sont rémunérés à part.
 
-culture et d'entretien des vignes confiées à ses soins. Il prend toutes mesures nécessaires pour faire
-exécuter ces tâches en cas d'empêchements tels que maladie, accident, service militaire, protection
-civile, etc.
-2 Par travaux usuels de la culture et d'entretien on entend tous les actes propres à la production de
+###### Art. 8 Prix de culture et participation à la récolte
 
-raisins de qualité, à la mise en valeur du sol et des plantes et à leur conservation.
+<sup>1</sup> Le vigneron-tâcheron est rémunéré par un prix de base et une participation à la récolte.
 
-3 Le vigneron-tâcheron s'engage à cultiver les vignes qui lui sont confiées en respectant les règles de
+<sup>2</sup> Le prix de base dépend du type de culture. On distingue trois catégories:
 
-protection de l'environnement.
+- a. plus de 8500 pieds/ha;
+- b. de 7500 à 8500 pieds/ha;
+- c. moins de 7500 pieds/ha.
 
-Art. 5
+<sup>3</sup> La rémunération du vigneron-tâcheron se fera selon l'une des trois formules suivantes en appliquant le prix de base
 
-Fournitures
+sans déduction pour la catégorie A;
 
-1 Le propriétaire fournit à ses frais, à l'exception des produits herbicides, tous les agents de production.
+avec une déduction de Fr. 1500.-[^5] /ha pour la catégorie B;
 
-Il est consulté sur les modalités d'utilisation de ceux-ci et pourra demander au vigneron-tâcheron de lui
-remettre tous les documents relatifs à l'exploitation de vignes.
+avec une déduction de Fr. 3000.-[^5] /ha pour la catégorie C.
 
-Art. 6
+Avec une participation au dixième de la valeur de la récolte, le prix de base est de:
 
-Instruments et machines
+21 750.-[^5] /ha en Côte 1;
 
-1 Les instruments et machines appartiennent au vigneron-tâcheron, qui en assume les charges et
+21 050.-[^5] /ha en Côte 2;
 
-responsabilités.
+20 250.-[^5] /ha en Côte 3.
 
-Art. 7
+Avec une participation au cinquième de la valeur de la récolte, le prix de base est de Fr. 18 250.-[^5] /ha pour toutes les appellations de La Côte.
 
-Reconstitutions
+Avec une participation au quart de la valeur de la récolte, le prix de base est de Fr. 16 650.-[^5] /ha pour toutes les appellations de La Côte.
 
-1 Le vigneron-tâcheron s'engage à faire tous les minages décidés par le propriétaire. Les plantations
+<sup>4</sup> La participation à la récolte, à défaut de prix connu, se calculera sur la base de l'Accord sur la formation des prix ou sur la base du prix pratiqué dans la région.
 
-seront effectuées d'après les indications du propriétaire ou de son représentant. Ces travaux sont
-rémunérés à part.
+<sup>5</sup> Pour la part éventuelle de la récolte n'ayant pas droit à l'appellation d'origine, il n'y a pas de participation à la récolte. Cependant, la participation sera calculée comme si la vendange n'avait pas été déclassée si le déclassement est imputable à une décision prise par le propriétaire ou son représentant.
 
-Art. 8
+<sup>6</sup> Ces prix comprennent tous les travaux de culture et d'entretien du vignoble, y compris la vendange et son transport.
 
-Prix de culture et participation à la récolte
+<sup>7</sup> Le cas échéant, les parties s'entendent sur un supplément pour les configurations difficiles.
 
-1 Le vigneron-tâcheron est rémunéré par un prix de base et une participation à la récolte.
-2 Le prix de base dépend du type de culture. On distingue trois catégories:
+<sup>8</sup> L'indemnité de vacances (voir art. 15) et l'indemnité pour le logement et les bâtiments d'exploitation (voir art. 13) sont comprises dans le prix de culture.
 
-a.
+###### Art. 9 Travaux spéciaux
 
-plus de 8500 pieds/ha;
+<sup>1</sup> Les travaux spéciaux sont payés comme il suit:
 
-b.
+- a. les travaux de reconstitution, terrain rendu échalassé/tuteuré et planté sont rémunérés au prix de:
+- b. catégorie A = Fr. 2.75[^5] /m
+- c. catégorie B = Fr. 2.45[^5] /m
+- d. catégorie C = Fr. 1.80[^5] /m
+- e. (la pose d'installations de soutien est comprise dans le prix de culture);
+- f. lorsque la surface des minages dépasse 1/25 de la surface totale du vignolage, un supplément de culture pourra être versé au vigneron-tâcheron selon entente préalable entre les parties;
+- g. les travaux étrangers à la vigne sont rémunérés selon entente entre les parties.
 
-de 7500 à 8500 pieds/ha;
+###### Art. 10 Retenues et déductions
 
-c.
+<sup>1</sup> Toute tâche incombant au vigneron-tâcheron qui n'a pas été exécutée ou mal exécutée fera l'objet d'une retenue au moment du règlement des comptes.
 
-moins de 7500 pieds/ha.
+<sup>2</sup> Lorsque des tâches sont enlevées au vigneron-tâcheron, selon entente préalable entre les parties, des déductions pourront être convenues.
 
-3 La rémunération du vigneron-tâcheron se fera selon l'une des trois formules suivantes en appliquant
+###### Art. 11 Arbitrage
 
-le prix de base
+<sup>1</sup> Les conflits relatifs à l'exécution du travail seront tranchés par arbitrage. Le propriétaire et le vigneron-tâcheron désignent chacun un arbitre, qui s'entendent pour la désignation du président. Le Tribunal arbitral interviendra avant la récolte.
 
- sans déduction pour la catégorie A;
- avec une déduction de Fr. 1500.- [D] /ha pour la catégorie B;
- avec une déduction de Fr. 3000.- [D] /ha pour la catégorie C.
-1. Avec une participation au dixième de la valeur de la récolte, le prix de base est de:
-2
+###### Art. 12 Vin du vigneron-tâcheron
 
-2. 21 750.- [D] /ha en Côte 1;
-3. 21 050.- [D] /ha en Côte 2;
-4. 20 250.- [D] /ha en Côte 3.
-5. Avec une participation au cinquième de la valeur de la récolte, le prix de base est de Fr. 18 250.[D] /ha pour toutes les appellations de La Côte.
-6. Avec une participation au quart de la valeur de la récolte, le prix de base est de Fr. 16 650.- [D]
-/ha pour toutes les appellations de La Côte.
-4 La participation à la récolte, à défaut de prix connu, se calculera sur la base de l'Accord sur la
+<sup>1</sup> Le vigneron-tâcheron reçoit gratuitement chaque année, à l'hectare, 80 bouteilles vaudoises étiquetées de vin de l'exploitation ou, à défaut, de l'appellation. Cette réserve est destinée à ses besoins personnels.
 
-formation des prix ou sur la base du prix pratiqué dans la région.
+###### Art. 13 Logement et locaux
 
-5 Pour la part éventuelle de la récolte n'ayant pas droit à l'appellation d'origine, il n'y a pas de
+<sup>1</sup> Si le propriétaire loue un appartement ou des locaux au vigneron-tâcheron, le bail est indissolublement lié au contrat de vignolage. Pour son logement et les bâtiments d'exploitation, le vigneron-tâcheron paie un loyer, qui ne dépassera pas Fr. 3 000.-[^5] à l'hectare. Au cas où le vigneron-tâcheron logé exploite moins de quatre hectares pour le propriétaire des bâtiments, il pourra lui être demandé une indemnité d'occupation d'au maximum Fr. 3 000.-[^5] par hectare manquant. Lorsque le vigneron-tâcheron logé exploite d'autres vignes que celles du propriétaire des bâtiments, une indemnité annuelle pour l'utilisation de ceux-ci sera négociée.
 
-participation à la récolte. Cependant, la participation sera calculée comme si la vendange n'avait pas
-été déclassée si le déclassement est imputable à une décision prise par le propriétaire ou son
-représentant.
-6 Ces prix comprennent tous les travaux de culture et d'entretien du vignoble, y compris la vendange et
+###### Art. 14 Assurances et fonds de prévoyance
 
-son transport.
+<sup>1</sup> L'assurance-accidents, l'assurance-vieillesse et survivants, l'assurance-invalidité, les allocations pour perte de gain aux militaires, l'assurance-chômage et les allocations familiales sont régies par les dispositions légales en vigueur. Il en est de même pour le régime de la prévoyance professionnelle obligatoire (2e pilier)[^6] .
 
-7 Le cas échéant, les parties s'entendent sur un supplément pour les configurations difficiles.
-8 L'indemnité de vacances (voir art. 15) et l'indemnité pour le logement et les bâtiments d'exploitation
+###### Art. 15 Vacances payées
 
-(voir art. 13) sont comprises dans le prix de culture.
+<sup>1</sup> Le vigneron-tâcheron a droit aux vacances payées légales. Le salaire afférent aux vacances est compris, à raison de 8,33 %, dans la rétribution prévue à l'article 8.
 
-[D] Montant fixé pour le règlement des comptes 1994, indexé chaque année par le Groupement des
+###### Art. 16 Adaptation
 
-vignerons-tâcherons et les propriétaires de vignes
+<sup>1</sup> Les représentants du Groupement des propriétaires de vignes de La Côte et ceux du Groupement des vignerons-tâcherons se réunissent chaque année en septembre pour discuter de l'adaptation du présent contrat-type.
 
-Art. 9
+###### Art. 17 Avances
 
-Travaux spéciaux
+<sup>1</sup> Des avances peuvent être demandées en tout temps, selon les travaux exécutés.
 
-1 Les travaux spéciaux sont payés comme il suit:
+###### Art. 18 Assurance-grêle
 
-a.
+<sup>1</sup> Lorsque le vigneron-tâcheron participe à l'assurance-grêle, la part des primes lui incombant et des indemnités lui revenant est calculée au prorata de sa participation à la récolte.
 
-les travaux de reconstitution, terrain rendu échalassé/tuteuré et planté sont rémunérés au prix de:
+###### Art. 19 Règlement des comptes de vignolage
 
-b.
+<sup>1</sup> Le règlement des comptes, au moins provisoire, intervient au plus tard pour le 1er décembre.
 
-catégorie A = Fr. 2.75 [D] /m
+###### Art. 20 Durée et résiliation du contrat
 
-c.
+<sup>1</sup> Le contrat individuel de vignolage est conclu pour une durée initiale de cinq ans, la première année comptant comme période d'essai. Il entre en vigueur au 1er novembre. Sauf avis donné par l'une des parties, par lettre recommandée, avant le 1er novembre de l'année précédant son échéance, il est renouvelé tacitement pour la durée d'une année et ainsi de suite.
 
-catégorie B = Fr. 2.45 [D] /m
+<sup>2</sup> Durant la période d'essai, la dénonciation du contrat signifiée par pli recommandé avant le 1er août prendra effet au 31 octobre de la même année.
 
-d.
+###### Art. 21 Conflits individuels
 
-catégorie C = Fr. 1.80 [D] /m
+<sup>1</sup> Les contestations de droit civil auxquelles donnent lieu le présent contrat-type ou les contrats individuels de même nature sont réglées conformément à la loi du 29 novembre 1967 d'application de la législation fédérale sur le travail[^2] .
 
-e.
+###### Art. 22 Dispositions transitoires
 
-(la pose d'installations de soutien est comprise dans le prix de culture);
+<sup>1</sup> L'entrée en vigueur du présent contrat-type ne modifie pas les accords individuels conclus entre un propriétaire et un vigneron-tâcheron dans des situations particulières.
 
-f.
+<sup>2</sup> La durée initiale de cinq ans prévue à l'article 20 ne s'applique pas aux contrats individuels en cours au moment de l'entrée en vigueur du présent contrat-type.
 
-lorsque la surface des minages dépasse 1/25 de la surface totale du vignolage, un supplément de
-culture pourra être versé au vigneron-tâcheron selon entente préalable entre les parties;
+###### Art. 23 Modifications
 
-g.
+<sup>1</sup> Les groupements intéressés qui désirent demander une modification du contrat-type doivent présenter une requête motivée au Département de l'agriculture, de l'industrie et du commerce avant le 1er mai pour les changements devant intervenir le 1er novembre suivant.
 
-les travaux étrangers à la vigne sont rémunérés selon entente entre les parties.
-[D] Montant fixé pour le règlement des comptes 1994, indexé chaque année par le Groupement des
+###### Art. 24 Dispositions finales
 
-vignerons-tâcherons et les propriétaires de vignes
-3
+<sup>1</sup> Le Code des obligations[^1] s'applique aux rapports de travail que le présent contrat-type ne règle pas.
 
-Art. 10
+###### Art. 25 Dispositions abrogatoires
 
-Retenues et déductions
+<sup>1</sup> L'arrêté du 28 novembre 1986 sur le même objet est abrogé au 31 octobre 1994.
 
-1 Toute tâche incombant au vigneron-tâcheron qui n'a pas été exécutée ou mal exécutée fera l'objet
+###### Art. 26 Entrée en vigueur
 
-d'une retenue au moment du règlement des comptes.
+<sup>1</sup> Le présent arrêté entre en vigueur le 1er novembre 1994. Il sera appliqué pour la première fois lors du règlement des comptes qui interviendra à la fin de l'année 1995.
 
-2 Lorsque des tâches sont enlevées au vigneron-tâcheron, selon entente préalable entre les parties, des
-
-déductions pourront être convenues.
-
-Art. 11
-
-Arbitrage
-
-1 Les conflits relatifs à l'exécution du travail seront tranchés par arbitrage. Le propriétaire et le
-
-vigneron-tâcheron désignent chacun un arbitre, qui s'entendent pour la désignation du président. Le
-Tribunal arbitral interviendra avant la récolte.
-
-Art. 12
-
-Vin du vigneron-tâcheron
-
-1 Le vigneron-tâcheron reçoit gratuitement chaque année, à l'hectare, 80 bouteilles vaudoises
-
-étiquetées de vin de l'exploitation ou, à défaut, de l'appellation. Cette réserve est destinée à ses besoins
-personnels.
-
-Art. 13
-
-Logement et locaux
-
-1 Si le propriétaire loue un appartement ou des locaux au vigneron-tâcheron, le bail est
-
-indissolublement lié au contrat de vignolage. Pour son logement et les bâtiments d'exploitation, le
-vigneron-tâcheron paie un loyer, qui ne dépassera pas Fr. 3 000.- [D] à l'hectare. Au cas où le vignerontâcheron logé exploite moins de quatre hectares pour le propriétaire des bâtiments, il pourra lui être
-demandé une indemnité d'occupation d'au maximum Fr. 3 000.- [D] par hectare manquant. Lorsque le
-vigneron-tâcheron logé exploite d'autres vignes que celles du propriétaire des bâtiments, une indemnité
-annuelle pour l'utilisation de ceux-ci sera négociée.
-[D] Montant fixé pour le règlement des comptes 1994, indexé chaque année par le Groupement des
-
-vignerons-tâcherons et les propriétaires de vignes
-
-Art. 14
-
-Assurances et fonds de prévoyance
-
-1 L'assurance-accidents, l'assurance-vieillesse et survivants, l'assurance-invalidité, les allocations pour
-
-perte de gain aux militaires, l'assurance-chômage et les allocations familiales sont régies par les
-dispositions légales en vigueur. Il en est de même pour le régime de la prévoyance professionnelle
-obligatoire (2e pilier) [E] .
-
-[E] Loi fédérale du 25.06.1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité
-
-(RS 831.40)
-
-Art. 15
-
-Vacances payées
-
-1 Le vigneron-tâcheron a droit aux vacances payées légales. Le salaire afférent aux vacances est
-
-compris, à raison de 8,33 %, dans la rétribution prévue à l'article 8.
-
-4
-
-Art. 16
-
-Adaptation
-
-1 Les représentants du Groupement des propriétaires de vignes de La Côte et ceux du Groupement des
-
-vignerons-tâcherons se réunissent chaque année en septembre pour discuter de l'adaptation du
-présent contrat-type.
-
-Art. 17
-
-Avances
-
-1 Des avances peuvent être demandées en tout temps, selon les travaux exécutés.
-
-Art. 18
-
-Assurance-grêle
-
-1 Lorsque le vigneron-tâcheron participe à l'assurance-grêle, la part des primes lui incombant et des
-
-indemnités lui revenant est calculée au prorata de sa participation à la récolte.
-
-Art. 19
-
-Règlement des comptes de vignolage
-
-1 Le règlement des comptes, au moins provisoire, intervient au plus tard pour le 1er décembre.
-
-Art. 20
-
-Durée et résiliation du contrat
-
-1 Le contrat individuel de vignolage est conclu pour une durée initiale de cinq ans, la première année
-
-comptant comme période d'essai. Il entre en vigueur au 1er novembre. Sauf avis donné par l'une des
-parties, par lettre recommandée, avant le 1er novembre de l'année précédant son échéance, il est
-renouvelé tacitement pour la durée d'une année et ainsi de suite.
-2 Durant la période d'essai, la dénonciation du contrat signifiée par pli recommandé avant le 1er août
-
-prendra effet au 31 octobre de la même année.
-
-Art. 21
-
-Conflits individuels
-
-1 Les contestations de droit civil auxquelles donnent lieu le présent contrat-type ou les contrats
-
-individuels de même nature sont réglées conformément à la loi du 29 novembre 1967 d'application de
-la législation fédérale sur le travail[B] .
-[B] Loi du 05.07.2005 sur l'emploi (BLV 822.11)
-
-Art. 22
-
-Dispositions transitoires
-
-1 L'entrée en vigueur du présent contrat-type ne modifie pas les accords individuels conclus entre un
-
-propriétaire et un vigneron-tâcheron dans des situations particulières.
-
-2 La durée initiale de cinq ans prévue à l'article 20 ne s'applique pas aux contrats individuels en cours
-
-au moment de l'entrée en vigueur du présent contrat-type.
-
-Art. 23
-
-Modifications
-
-1 Les groupements intéressés qui désirent demander une modification du contrat-type doivent
-
-présenter une requête motivée au Département de l'agriculture, de l'industrie et du commerce avant le
-1er mai pour les changements devant intervenir le 1er novembre suivant.
-5
-
-Art. 24
-
-Dispositions finales
-
-1 Le Code des obligations [A] s'applique aux rapports de travail que le présent contrat-type ne règle pas.
-
-[A] Code des obligations du 30 mars 1911, RS 220
-
-Art. 25
-
-Dispositions abrogatoires
-
-1 L'arrêté du 28 novembre 1986 sur le même objet est abrogé au 31 octobre 1994.
-
-Art. 26
-
-Entrée en vigueur
-
-1 Le présent arrêté entre en vigueur le 1er novembre 1994. Il sera appliqué pour la première fois lors du
-
-règlement des comptes qui interviendra à la fin de l'année 1995.
-
-6
+[^1]: Code des obligations du 30 mars 1911, RS 220
+[^2]: Loi du 05.07.2005 sur l'emploi (BLV 822.11)
+[^3]: Voir l'organigramme de l'Etat de Vaud
+[^4]: Historique: Modif. 1 du 14.06.2023 (Modification Al. 1; entrée en vigueur au 01.07.2023; Introduction Al. 2; entrée en vigueur au 01.07.2023)
+[^5]: Montant fixé pour le règlement des comptes 1994, indexé chaque année par le Groupement des vignerons-tâcherons et les propriétaires de vignes
+[^6]: Loi fédérale du 25.06.1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (RS 831.40)
