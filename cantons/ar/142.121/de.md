@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.121"
 title: "Verordnung zum Regierungs- und Verwaltungsorganisationsgesetz"
 lang: "de"
-version: "2023-05-01"
-source: "https://www.lexfind.ch/tolv/230193/de"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/230743/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2437"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 zum Regierungs- und
 Verwaltungsorganisationsgesetz
 (Organisationsverordnung, OrV)
-vom 31. Mai 2005 (Stand 1. Mai 2023)
+vom 31. Mai 2005 (Stand 1. Juli 2023)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf das Regierungs- und Verwaltungsorganisationsgesetz vom
@@ -1975,6 +1975,7 @@ Beschluss
 01.06.2021
 21.12.2021
 02.05.2023
+20.06.2023
 
 Inkrafttreten
 01.01.2016
@@ -2000,6 +2001,7 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.05.2023
+01.07.2023
 
 Element
 Art. 45 Abs. 1, f)
@@ -2025,6 +2027,7 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 Änderung
 eingefügt
@@ -2042,6 +2045,7 @@ geändert
 eingefügt
 geändert
 eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -2076,6 +2080,7 @@ Lf. Nr. / Abl.
 1431 / 04.06.2021
 1447 / 24.12.2021
 1481 / 05.05.2023
+1486 / 22.06.2023
 
 23
 
@@ -2934,6 +2939,7 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 Beschluss
 15.12.2015
@@ -2959,6 +2965,7 @@ Beschluss
 01.06.2021
 21.12.2021
 02.05.2023
+20.06.2023
 
 Inkrafttreten
 01.01.2016
@@ -2984,6 +2991,7 @@ Inkrafttreten
 01.01.2022
 01.01.2022
 01.05.2023
+01.07.2023
 
 Änderung
 eingefügt
@@ -3001,6 +3009,7 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -3035,6 +3044,7 @@ Lf. Nr. / Abl.
 1431 / 04.06.2021
 1447 / 24.12.2021
 1481 / 05.05.2023
+1486 / 22.06.2023
 
 27
 
@@ -3144,7 +3154,7 @@ Gemeinden bzgl. Erbschafts- und Schenkungssteuern
 2300 Personalamt (PA)
 
 Vollzug des Personalrechts; Lehrlingswesen der kantonalen Verwaltung;
-Verwaltung der Personenversicherungen
+Verwaltung der Personenversicherungen; Arbeitssicherheit in der kantonalen Verwaltung
 
 2400 Amt für Immobilien (AfIM)
 
@@ -3159,8 +3169,7 @@ im Auftrag selbständiger Anstalten und Betriebe
 
 Bau- und Projektmanagement kantonaler Liegenschaften (Hochbauten);
 im Auftragsverhältnis Planungen für selbständige Anstalten und Betriebe
-sowie für Gemeinden; baulicher Zivilschutz; Arbeitssicherheit in der
-kantonalen Verwaltung; Bewirtschaftung des kantonalen Mobiliars
+sowie für Gemeinden; baulicher Zivilschutz; Bewirtschaftung des kantonalen Mobiliars
 
 Pensionskasse AR (PKAR)
 AR Informatik AG (ARI)
