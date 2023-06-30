@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "145.11"
 title: "Dienstordnung der Sicherheitsdirektion"
 lang: "de"
-version: "2022-04-01"
-source: "https://www.lexfind.ch/tolv/221858/de"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/230748/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3116"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Dienstordnung
 der Sicherheitsdirektion *
-Vom 23. Oktober 1984 (Stand 1. April 2022)
+Vom 23. Oktober 1984 (Stand 1. Juli 2023)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 20 Abs. 4 und § 24 des Gesetzes vom 28. September 20171)
 über die Organisation des Regierungsrats und der Verwaltung des Kantons
@@ -288,13 +288,17 @@ a.quater *
 Human Resources (HR):
 1.
 Organisation;
+a.quinquies *
+Ressort Digitalisierung;
 b.
 Familien, Integration und Dienste mit den Fachbereichen:
 1.
 Familien;
 2.
 Integration;
-3. * …
+*
+3.
+…
 3.1 * …
 3.2 * …
 4. * Fundbüro und Verwertungsdienst;
@@ -305,9 +309,7 @@ c.
 Kommunikation;
 d.
 Rechtsetzung;
-*
-e.
-…
+e. * …
 f. * Administrative Aufsicht Kindes- und Erwachsenenschutzbehörden
 (KESB) / Administrative Aufsicht Schuldbetreibung und Konkurs (SchK);
 g. * Swisslos-Fonds.
@@ -321,20 +323,19 @@ b.
 Familien, Integration und Dienste:
 1.
 Verfügungen des Fundbüros und des Verwertungsdienstes;
-*
-2.
-Verfügungen betreffend Staatshaftung;
+2. * Verfügungen betreffend Staatshaftung;
 3. * Verfügungen betreffend Ausweisschriften für Schweizer Bürgerinnen und Bürger;
 4. * Verfügungen betreffend Gastgewerbe, Alkoholverkauf, Kleinspiele
 (Kleinlotterien, lokale Sportwetten, kleine Pokerturniere), Kleinspiele
 an Unterhaltungsanlässen (Tombolas, Lottospiele), Geschicklichkeitskleinspiele, Reisendengewerbe, Taxiwesen, öffentliche Sammlungen, gewerbsmässige Partnerschaftsvermittlungen vom und ins
 Ausland, Konsumkreditvermittlungen und -vergaben, freiwillige
 Fahrnisversteigerung;
-c. * Administrative Aufsicht Kindes- und Erwachsenenschutzbehörden
+*
+c.
+Administrative Aufsicht Kindes- und Erwachsenenschutzbehörden
 (KESB):
 1.
 Verfügungen betreffend Aufsicht.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 28.710
@@ -855,8 +856,8 @@ GS 28.710
 
 16
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
+Änderungstabelle - Nach Beschluss
+Beschluss
 
 Inkraft seit
 
@@ -1253,7 +1254,7 @@ GS 28.710
 145.11
 
 17
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -1680,7 +1681,7 @@ GS 28.710
 145.11
 
 18
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -2107,7 +2108,7 @@ GS 28.710
 145.11
 
 19
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -2534,7 +2535,7 @@ GS 28.710
 145.11
 
 20
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -2961,7 +2962,7 @@ GS 28.710
 145.11
 
 21
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -3388,7 +3389,7 @@ GS 28.710
 145.11
 
 22
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -3498,6 +3499,16 @@ geändert
 
 GS 2021.054
 
+27.06.2023
+
+01.07.2023
+
+§ 6a Abs. 1, lit. a.quinquies
+
+eingefügt
+
+GS 2023.049
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 28.710
@@ -3509,7 +3520,7 @@ GS 28.710
 Änderungstabelle - Nach Artikel
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -3906,7 +3917,7 @@ GS 28.710
 24
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -4333,7 +4344,7 @@ GS 28.710
 25
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -4510,6 +4521,16 @@ GS 2018.024
 eingefügt
 
 GS 2018.024
+
+§ 6a Abs. 1, lit. a.quinquies
+
+27.06.2023
+
+01.07.2023
+
+eingefügt
+
+GS 2023.049
 
 § 6a Abs. 1, lit. b., 3.
 
@@ -4741,16 +4762,6 @@ eingefügt
 
 GS 2020.052
 
-§ 6c Abs. 1, lit. f.
-
-09.06.2020
-
-01.07.2020
-
-aufgehoben
-
-GS 2020.052
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 28.710
@@ -4760,13 +4771,23 @@ GS 28.710
 26
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
 Wirkung
 
 Publiziert mit
+
+§ 6c Abs. 1, lit. f.
+
+09.06.2020
+
+01.07.2020
+
+aufgehoben
+
+GS 2020.052
 
 § 6c Abs. 1, lit. g.
 
@@ -5168,16 +5189,6 @@ eingefügt
 
 GS 36.329
 
-§ 12 Abs. 4
-
-12.12.2017
-
-01.01.2018
-
-aufgehoben
-
-GS 2017.079
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 28.710
@@ -5187,13 +5198,23 @@ GS 28.710
 27
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
 Wirkung
 
 Publiziert mit
+
+§ 12 Abs. 4
+
+12.12.2017
+
+01.01.2018
+
+aufgehoben
+
+GS 2017.079
 
 § 12 Abs. 4, lit. a., 3.
 
@@ -5595,16 +5616,6 @@ eingefügt
 
 GS 2017.079
 
-§ 12b Abs. 1, lit. 6.
-
-05.06.2018
-
-01.01.2019
-
-aufgehoben
-
-GS 2018.040
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 28.710
@@ -5614,13 +5625,23 @@ GS 28.710
 28
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
 Wirkung
 
 Publiziert mit
+
+§ 12b Abs. 1, lit. 6.
+
+05.06.2018
+
+01.01.2019
+
+aufgehoben
+
+GS 2018.040
 
 § 12b Abs. 1, lit. 7.
 
@@ -6022,16 +6043,6 @@ eingefügt
 
 GS 38.138
 
-§ 19b
-
-04.06.2013
-
-01.07.2013
-
-eingefügt
-
-GS 38.138
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 28.710
@@ -6041,13 +6052,23 @@ GS 28.710
 29
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
 Wirkung
 
 Publiziert mit
+
+§ 19b
+
+04.06.2013
+
+01.07.2013
+
+eingefügt
+
+GS 38.138
 
 § 19c
 
