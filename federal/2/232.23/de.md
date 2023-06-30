@@ -4,8 +4,8 @@ sr: "232.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/1962/455_461_475"
 title: "Bundesgesetz vom 15. Dezember 1961 zum Schutz von Namen und Zeichen der Organisation der Vereinten Nationen und anderer zwischenstaatlicher Organisationen"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/455_461_475/20170101/de/xml/fedlex-data-admin-ch-eli-cc-1962-455_461_475-20170101-de-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/455_461_475/20230701/de/xml/fedlex-data-admin-ch-eli-cc-1962-455_461_475-20230701-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,11 +13,11 @@ format: "akn"
 
 Bundesgesetz <br>zum Schutz von Namen und Zeichen <br>der Organisation der Vereinten Nationen <br>und anderer zwischenstaatlicher Organisationen
 
-vom 15. Dezember 1961 (Stand am 1. Januar 2017)
+vom 15. Dezember 1961 (Stand am 1. Juli 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf Artikel 122 der Bundesverfassung[^1],[^2]<br>nach Einsicht in eine Botschaft des Bundesrates vom 5. Juni 1961[^3],
+gestützt auf Artikel 122 der Bundesverfassung[^1],[^2] <br>nach Einsicht in eine Botschaft des Bundesrates vom 5. Juni 1961[^3],
 
 beschliesst:
 
@@ -82,7 +82,7 @@ Mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe wird bestraft, wer:
 - a. vorsätzlich und entgegen den Vorschriften dieses Gesetzes die Namen, Sigel, Wappen, Flaggen oder andere Kennzeichen der in den Artikeln 1–3 genannten zwischenstaatlichen Organisationen oder ein anderes damit verwechselbares Zeichen verwendet;
 - b. solche Kennzeichen auf Geschäftsschildern, Anzeigen, Prospekten, Geschäftspapieren, Internetseiten oder dergleichen anbringt oder sie auf Waren oder ihrer Verpackung anbringt oder so gekennzeichnete Waren verkauft, feilhält, ein-, aus- oder durchführt oder sonst in Verkehr setzt.[^10]
 
-<sup>1bis</sup> Handelt der Täter gewerbsmässig, so ist die Strafe Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe. Mit der Freiheitsstrafe ist eine Geldstrafe zu verbinden. In leichten Fällen oder wenn der Täter fahrlässig gehandelt hat, kann auf Busse erkannt werden.[^11]
+<sup>1bis</sup> Handelt der Täter gewerbsmässig, so ist die Strafe Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe. In leichten Fällen oder wenn der Täter fahrlässig gehandelt hat, kann auf Busse erkannt werden.[^11]
 
 <sup>2</sup> Vorbehalten bleiben überdies strengere Bestimmungen des besonderen Teils des Schweizerischen Strafgesetzbuches[^12].
 
@@ -130,7 +130,7 @@ Datum des Inkrafttretens: 1. Juni 1962[^16]
 [^8]: Eingefügt durch Anhang 3 Ziff. II 2 des Wappenschutzgesetzes vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3679; BBl 2009 8533).
 [^9]: Fassung gemäss Anhang 3 Ziff. II 2 des Wappenschutzgesetzes vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3679; BBl 2009 8533).
 [^10]: Fassung gemäss Anhang 3 Ziff. II 2 des Wappenschutzgesetzes vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3679; BBl 2009 8533).
-[^11]: Eingefügt durch Anhang 3 Ziff. II 2 des Wappenschutzgesetzes vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3679; BBl 2009 8533).
+[^11]: Eingefügt durch Anhang 3 Ziff. II 2 des Wappenschutzgesetzes vom 21. Juni 2013 (AS 2015 3679; BBl 2009 8533). Fassung gemäss Ziff. I 11 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
 [^12]: SR 311.0
 [^13]: Aufgehoben durch Ziff. II 15 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
 [^14]: Aufgehoben durch Ziff. II 15 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
