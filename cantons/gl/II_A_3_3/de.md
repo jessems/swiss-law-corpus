@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2023-05-01"
-source: "https://www.lexfind.ch/tolv/230113/de"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/230773/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7458"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ II A/3/3
 Verordnung über die Organisation des Regierungsrates
 und der Verwaltung
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
-Vom 21. März 2006 (Stand 1. Mai 2023)
+Vom 21. März 2006 (Stand 1. Juli 2023)
 
 Der Regierungsrat,
 gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung 1) sowie Artikel 30 Absatz 2 des Gesetzes vom 2. Mai 2004 über die Organisation des
@@ -832,7 +832,7 @@ g.
 h.
 i.
 k.
-l.
+l. *
 m.
 n.
 o.
@@ -851,7 +851,7 @@ wirtschaftliche Landesversorgung,
 Handelsregister,
 Stiftungsaufsicht (klassische Stiftungen),
 Grundbuch,
-Sekretariat Schlichtungsbehörde für Mietverhältnisse,
+……
 Konsumkredit,
 Arbeitsrecht,
 arbeitsmarktliche Massnahmen,
@@ -1185,28 +1185,32 @@ Beschwerdewesen
 ……
 0.3.
 Gemeindefragen
-0.4.
-Entschädigungsbehörde Opferhilfegesetz
+0.4. *
+Opferhilfestelle
 0.5. *
 ……
 0.6.
 Einigungsstelle (administrativ zugewiesen)
+0.7. *
+Korporationswesen
+0.8. *
+Koordinationsstelle Häusliche Gewalt und Gewaltprävention
 b.
 Hauptabteilung Wirtschaft und Arbeit
 0.1.
 Kontaktstelle für Wirtschaft
 0.2. *
-Handelsregister mit Stiftungsaufsicht
+Handelsregister mit Stiftungsaufsicht (klassische Stiftungen)
 0.3.
 Kantonale Zentralstelle für wirtschaftliche Landesversorgung
 1.
 Abteilung Arbeit
-1.1.
-Kantonale Amtsstelle Arbeit
+1.1. *
+Kantonale Amtsstelle Arbeit/Arbeitsmarkt (KAST/AM)
 1.2.
 Arbeitslosenkasse
-1.3.
-Logistik arbeitsmarktliche Massnahmen
+1.3. *
+Logistik arbeitsmarktliche Massnahmen (LAM)
 1.4.
 Arbeitsinspektorat
 2.
@@ -1216,7 +1220,7 @@ Abteilung Landwirtschaft
 3.1.
 Kommission für Strukturverbesserungen und Betriebshilfe (administrativ zugewiesen)
 3.2. *
-Landwirtschaftskommission (administrativ zugewiesen)
+Landwirtschaftskommission
 3.3.–3.4. *……
 4.
 Abteilung Grundbuchamt
@@ -1225,9 +1229,9 @@ Hauptabteilung Soziales
 0.1. *
 Zentrale Dienste
 0.2. *
-Behindertenfragen
-0.3.
-Asylwesen
+Behindertenfragen und soziale Einrichtungen
+0.3. *
+……
 0.4.
 Kommission für Behindertenbauten
 0.5. *
@@ -1236,29 +1240,40 @@ Pflege und Betreuung
 Abteilung Kindes- und Erwachsenenschutz
 1.1.
 Kindes- und Erwachsenenschutz
-1.2. *
-Erbschaft
-2.
-Abteilung Soziale Dienste
-2.1.
-Sozialhilfe (bildet das Grundangebot und wird in drei
-Stützpunkten Nord, Mitte, Süd angeboten)
 19
 
 II A/3/3
 
 d. *
 
+1.2. *
+Erbschaft
+1.3. *
+Private Mandatstragende
+2.
+Abteilung Soziale Dienste
+2.1. *
+Existenzsicherung
 2.2. *
-Alimentenhilfe
+……
 2.3.
 Opferberatungsstelle
-2.4.
-strafrechtliche Mandate
-2.5.
-zivilrechtliche Mandate
-2.6.
-Pflegekinder
+2.4. *
+……
+2.5. *
+Berufsbeistandschaften
+2.6. *
+Kinder- und Jugendhilfe
+3. *
+Abteilung Asyl
+3.1. *
+Asylsozialhilfe
+3.2. *
+Integration Flüchtlinge
+3.3. *
+Zentrale Dienste
+3.4. *
+Rückkehrberatung
 Sozialversicherungen Glarus (gemäss Art. 25 Abs. 3 RVOG
 administrativ zugewiesen)
 1. *
@@ -1314,12 +1329,19 @@ Strassenverkehrs- und Schifffahrtsamt
 Betreibungs- und Konkursamt
 4.1. *
 Konkursamt
+20
+
+II A/3/3
+
+e.
+
+f.
+
 5. *
 Zivilstands- und Bürgerrechtsdienst
 5.1. *
 Zivilstandsamt
-e.
-Hauptabteilung Staats- und Jugendanwaltschaft
+Hauptabteilung Staats- und Jugendanwaltschaft (gemäss
 Art. 25 Abs. 1 RVOG administrativ zugewiesen)
 1. *
 Abteilung Staats- und Jugendanwaltschaft
@@ -1329,14 +1351,7 @@ Abteilung Staats- und Jugendanwaltschaft
 Kanzlei
 0.2. *
 Fachstelle Administrativmassnahmen
-20
-
-(gemäss
-
-II A/3/3
-f.
-
-Kantonale Sachversicherung (gemäss Art. 25 Abs. 3
+Kantonale Sachversicherung (gemäss Art. 25 Abs. 3 RVOG
 administrativ zugewiesen)
 0.1.
 Gebäudeversicherung im Monopol
@@ -1346,8 +1361,6 @@ Kulturschadenfonds
 Versicherung im Wettbewerb
 0.4. *
 Prävention und Intervention
-
-RVOG
 
 21
 
@@ -2813,7 +2826,230 @@ eingefügt
 
 SBE 2023 10
 
+23.05.2023
+
+01.07.2023
+
+Art. A1-5 Abs. 1, l.
+
+aufgehoben
+
+SBE 2023 16
+
+23.05.2023
+
+01.07.2023
+
+Art. A2-5 Abs. 1, a., 0.4.
+
+geändert
+
+SBE 2023 16
+
+23.05.2023
+
+01.07.2023
+
+Art. A2-5 Abs. 1, a., 0.7.
+
+eingefügt
+
+SBE 2023 16
+
+23.05.2023
+
+01.07.2023
+
+Art. A2-5 Abs. 1, a., 0.8.
+
+eingefügt
+
+SBE 2023 16
+
+23.05.2023
+
+01.07.2023
+
+Art. A2-5 Abs. 1, b., 0.2.
+
+geändert
+
+SBE 2023 16
+
+23.05.2023
+
+01.07.2023
+
+Art. A2-5 Abs. 1, b., 1.1.
+
+geändert
+
+SBE 2023 16
+
+23.05.2023
+
+01.07.2023
+
+Art. A2-5 Abs. 1, b., 1.3.
+
+geändert
+
+SBE 2023 16
+
+23.05.2023
+
+01.07.2023
+
+Art. A2-5 Abs. 1, b., 3.2.
+
+geändert
+
+SBE 2023 16
+
+23.05.2023
+
+01.07.2023
+
+Art. A2-5 Abs. 1, c., 0.2.
+
+geändert
+
+SBE 2023 16
+
+23.05.2023
+
+01.07.2023
+
+Art. A2-5 Abs. 1, c., 0.3.
+
+aufgehoben
+
+SBE 2023 16
+
+23.05.2023
+
+01.07.2023
+
+Art. A2-5 Abs. 1, c., 1.3.
+
+eingefügt
+
+SBE 2023 16
+
+23.05.2023
+
+01.07.2023
+
+Art. A2-5 Abs. 1, c., 2.1.
+
+geändert
+
+SBE 2023 16
+
+23.05.2023
+
+01.07.2023
+
+Art. A2-5 Abs. 1, c., 2.2.
+
+aufgehoben
+
+SBE 2023 16
+
+23.05.2023
+
+01.07.2023
+
+Art. A2-5 Abs. 1, c., 2.4.
+
+aufgehoben
+
+SBE 2023 16
+
+23.05.2023
+
+01.07.2023
+
+Art. A2-5 Abs. 1, c., 2.5.
+
+geändert
+
+SBE 2023 16
+
+23.05.2023
+
+01.07.2023
+
+Art. A2-5 Abs. 1, c., 2.6.
+
+geändert
+
+SBE 2023 16
+
+23.05.2023
+
+01.07.2023
+
+Art. A2-5 Abs. 1, c., 3.
+
+eingefügt
+
+SBE 2023 16
+
+23.05.2023
+
+01.07.2023
+
+Art. A2-5 Abs. 1, c., 3.1.
+
+eingefügt
+
+SBE 2023 16
+
+23.05.2023
+
+01.07.2023
+
+Art. A2-5 Abs. 1, c., 3.2.
+
+eingefügt
+
+SBE 2023 16
+
 25
+
+II A/3/3
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+23.05.2023
+
+01.07.2023
+
+Art. A2-5 Abs. 1, c., 3.3.
+
+eingefügt
+
+SBE 2023 16
+
+23.05.2023
+
+01.07.2023
+
+Art. A2-5 Abs. 1, c., 3.4.
+
+eingefügt
+
+SBE 2023 16
+
+26
 
 II A/3/3
 
@@ -3188,17 +3424,17 @@ aufgehoben
 
 SBE 2013 35
 
-Art. A1-5 Abs. 1, s.
+Art. A1-5 Abs. 1, l.
 
-29.11.2022
+23.05.2023
 
-01.01.2023
+01.07.2023
 
-geändert
+aufgehoben
 
-SBE 2022 55
+SBE 2023 16
 
-26
+27
 
 II A/3/3
 Element
@@ -3210,6 +3446,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. A1-5 Abs. 1, s.
+
+29.11.2022
+
+01.01.2023
+
+geändert
+
+SBE 2022 55
 
 Art. A1-6 Abs. 1, e.
 
@@ -3611,17 +3857,7 @@ geändert
 
 SBE 2019 27
 
-Art. A2-3 Abs. 1, c., 3.
-
-22.04.2014
-
-01.09.2014
-
-geändert
-
-SBE 2014 22
-
-27
+28
 
 II A/3/3
 Element
@@ -3633,6 +3869,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. A2-3 Abs. 1, c., 3.
+
+22.04.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 22
 
 Art. A2-3 Abs. 1, c., 3.
 
@@ -3874,6 +4120,16 @@ aufgehoben
 
 SBE 2022 11
 
+Art. A2-5 Abs. 1, a., 0.4.
+
+23.05.2023
+
+01.07.2023
+
+geändert
+
+SBE 2023 16
+
 Art. A2-5 Abs. 1, a., 0.5.
 
 15.03.2022
@@ -3883,6 +4139,26 @@ Art. A2-5 Abs. 1, a., 0.5.
 aufgehoben
 
 SBE 2022 11
+
+Art. A2-5 Abs. 1, a., 0.7.
+
+23.05.2023
+
+01.07.2023
+
+eingefügt
+
+SBE 2023 16
+
+Art. A2-5 Abs. 1, a., 0.8.
+
+23.05.2023
+
+01.07.2023
+
+eingefügt
+
+SBE 2023 16
 
 Art. A2-5 Abs. 1, b., 0.2.
 
@@ -3894,6 +4170,36 @@ geändert
 
 SBE 2022 11
 
+Art. A2-5 Abs. 1, b., 0.2.
+
+23.05.2023
+
+01.07.2023
+
+geändert
+
+SBE 2023 16
+
+Art. A2-5 Abs. 1, b., 1.1.
+
+23.05.2023
+
+01.07.2023
+
+geändert
+
+SBE 2023 16
+
+Art. A2-5 Abs. 1, b., 1.3.
+
+23.05.2023
+
+01.07.2023
+
+geändert
+
+SBE 2023 16
+
 Art. A2-5 Abs. 1, b., 3.2.
 
 16.12.2014
@@ -3903,6 +4209,16 @@ Art. A2-5 Abs. 1, b., 3.2.
 geändert
 
 SBE 2014 69
+
+Art. A2-5 Abs. 1, b., 3.2.
+
+23.05.2023
+
+01.07.2023
+
+geändert
+
+SBE 2023 16
 
 Art. A2-5 Abs. 1, b., 3.3.
 
@@ -3944,6 +4260,39 @@ geändert
 
 SBE 2022 55
 
+Art. A2-5 Abs. 1, c., 0.2.
+
+23.05.2023
+
+01.07.2023
+
+geändert
+
+SBE 2023 16
+
+Art. A2-5 Abs. 1, c., 0.3.
+
+23.05.2023
+
+01.07.2023
+
+aufgehoben
+
+SBE 2023 16
+
+29
+
+II A/3/3
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. A2-5 Abs. 1, c., 0.5.
 
 29.11.2022
@@ -3964,6 +4313,26 @@ geändert
 
 SBE 2019 11
 
+Art. A2-5 Abs. 1, c., 1.3.
+
+23.05.2023
+
+01.07.2023
+
+eingefügt
+
+SBE 2023 16
+
+Art. A2-5 Abs. 1, c., 2.1.
+
+23.05.2023
+
+01.07.2023
+
+geändert
+
+SBE 2023 16
+
 Art. A2-5 Abs. 1, c., 2.2.
 
 24.06.2015
@@ -3973,6 +4342,96 @@ Art. A2-5 Abs. 1, c., 2.2.
 geändert
 
 SBE 2015 36
+
+Art. A2-5 Abs. 1, c., 2.2.
+
+23.05.2023
+
+01.07.2023
+
+aufgehoben
+
+SBE 2023 16
+
+Art. A2-5 Abs. 1, c., 2.4.
+
+23.05.2023
+
+01.07.2023
+
+aufgehoben
+
+SBE 2023 16
+
+Art. A2-5 Abs. 1, c., 2.5.
+
+23.05.2023
+
+01.07.2023
+
+geändert
+
+SBE 2023 16
+
+Art. A2-5 Abs. 1, c., 2.6.
+
+23.05.2023
+
+01.07.2023
+
+geändert
+
+SBE 2023 16
+
+Art. A2-5 Abs. 1, c., 3.
+
+23.05.2023
+
+01.07.2023
+
+eingefügt
+
+SBE 2023 16
+
+Art. A2-5 Abs. 1, c., 3.1.
+
+23.05.2023
+
+01.07.2023
+
+eingefügt
+
+SBE 2023 16
+
+Art. A2-5 Abs. 1, c., 3.2.
+
+23.05.2023
+
+01.07.2023
+
+eingefügt
+
+SBE 2023 16
+
+Art. A2-5 Abs. 1, c., 3.3.
+
+23.05.2023
+
+01.07.2023
+
+eingefügt
+
+SBE 2023 16
+
+Art. A2-5 Abs. 1, c., 3.4.
+
+23.05.2023
+
+01.07.2023
+
+eingefügt
+
+SBE 2023 16
 
 Art. A2-5 Abs. 1, d.
 
@@ -4043,19 +4502,6 @@ Art. A2-6
 totalrevidiert
 
 SBE 2013 01
-
-28
-
-II A/3/3
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. A2-6 Abs. 1, a., 0.2.
 
@@ -4257,6 +4703,19 @@ eingefügt
 
 SBE 2021 14
 
+30
+
+II A/3/3
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. A2-6 Abs. 1, f., 0.3.
 
 05.11.2013
@@ -4277,4 +4736,4 @@ geändert
 
 SBE 2013 42
 
-29
+31
