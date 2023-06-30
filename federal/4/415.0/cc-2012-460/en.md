@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/460"
 title: "Federal Act of 17 June 2011 on the Prommotion of Sport and Exercise (Sport Promotion Act, SpoPA)"
 short: "SpoPA"
 lang: "en"
-version: "2023-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/460/20230123/en/xml/fedlex-data-admin-ch-eli-cc-2012-460-20230123-en-xml-4.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/460/20230701/en/xml/fedlex-data-admin-ch-eli-cc-2012-460-20230701-en-xml-3.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act <br>on the Promotion of Sport and Exercise
 
 (Sport Promotion Act, SpoPA)
 
-of 17 June 2011 (Status as of 23 January 2023)
+of 17 June 2011 (Status as of 1 July 2023)
 
 The Federal Assembly of the Swiss Confederation, <br>based on Article 68 of the Federal Constitution[^1], <br>having considered the Federal Council Dispatch of 11 November 2009[^2],
 
@@ -248,7 +248,7 @@ The doping control agencies listed in paragraph 2 are entitled to process the pe
 
 <sup>1</sup> Any person who manufactures, acquires, imports, exports, conveys, distributes, sells, prescribes, markets, administers or possesses doping substances under Article 19 paragraph 3 or applies methods under Article 19 paragraph 3 to third parties is liable to a custodial sentence not exceeding three years or a monetary penalty.
 
-<sup>2</sup> In serious cases, a custodial sentence not exceeding five years may be imposed; a monetary penalty shall be combined with the custodial sentence.
+<sup>2</sup> In serious cases, a custodial sentence not exceeding five years or a monetary penalty may be imposed.[^8]
 
 <sup>3</sup>
 
@@ -263,13 +263,13 @@ A case is considered serious in particular if the offender:
 
 ###### Art. 23 Prosecution
 
-<sup>1</sup> The cantons are responsible for prosecution. The cantonal prosecution authorities may involve the anti-doping agency as established under Article 19 and the FOCBS in any investigations.[^8]
+<sup>1</sup> The cantons are responsible for prosecution. The cantonal prosecution authorities may involve the anti-doping agency as established under Article 19 and the FOCBS in any investigations.[^9]
 
 <sup>2</sup> If substances or methods under Article 19 paragraph 3 are identified in a doping control, the agency carrying out the control shall inform the prosecution authorities responsible and send them all the pertinent documents.
 
 <sup>3</sup>
 
-The anti-doping agency established under Article 19 has the following party rights as defined in Article 104 paragraph 2 of the Criminal Procedure Code[^9]:
+The anti-doping agency established under Article 19 has the following party rights as defined in Article 104 paragraph 2 of the Criminal Procedure Code[^10]:
 
 - a. to file an appeal against discontinuation and no proceedings orders;
 - b. to file an objection to summary penalty orders;
@@ -300,7 +300,7 @@ In the cases under paragraph 1 letter b, only the following data may be transmit
 
 <sup>4</sup> The anti-doping agency established under Article 19 must ensure that the data it transmits is not passed on to unauthorised third parties. It may refuse to transmit data if it suspects that rights to personal privacy may be violated, in particular if the agency receiving the data cannot afford appropriate data protection.
 
-## Section 3[^10] Measures to combat Competition Rigging
+## Section 3[^11] Measures to combat Competition Rigging
 
 ###### Art. 25a Criminal provision
 
@@ -310,14 +310,14 @@ In the cases under paragraph 1 letter b, only the following data may be transmit
 
 <sup>3</sup>
 
-In serious cases, the penalty shall be a custodial sentence not exceeding five years or a monetary penalty; any custodial sentence shall be combined with a monetary penalty. A serious case arises in particular where the offender:
+In serious cases, the penalty shall be a custodial sentence not exceeding five years or a monetary penalty. A serious case arises in particular where the offender:[^12]
 
 - a. acts as a member of a group that has been formed for the purpose of the continued conduct of indirect or direct competition rigging;
 - b. achieves a large turnover or substantial profit by acting commercially.
 
 ###### Art. 25b Prosecution
 
-<sup>1</sup> The competent prosecution authorities may request the assistance of the inter-cantonal supervisory and executive authority under Article 105 of the Gambling Act of 29 September 2017[^11] (GamblA) with investigations.
+<sup>1</sup> The competent prosecution authorities may request the assistance of the inter-cantonal supervisory and executive authority under Article 105 of the Gambling Act of 29 September 2017[^13] (GamblA) with investigations.
 
 <sup>2</sup> If it has any suspicion that a sports competition at which sports betting is offered has been rigged, the inter-cantonal supervisory and executive authority under Article 105 GamblA shall notify the competent prosecution authorities and pass on all relevant documentation to them.
 
@@ -331,7 +331,7 @@ The inter-cantonal supervisory and executive authority under Article 105 GamblA 
 
 ###### Art. 25c Information
 
-<sup>1</sup> The competent prosecution and judicial authorities shall notify the inter-cantonal supervisory and executive authority under Article 105 GamblA[^12] of any criminal proceedings that they have brought in respect of offences under Article 25*a*, and of their decisions.
+<sup>1</sup> The competent prosecution and judicial authorities shall notify the inter-cantonal supervisory and executive authority under Article 105 GamblA[^14] of any criminal proceedings that they have brought in respect of offences under Article 25*a*, and of their decisions.
 
 <sup>2</sup> The Federal Council shall specify what information is passed on.
 
@@ -343,7 +343,7 @@ The inter-cantonal supervisory and executive authority under Article 105 GamblA 
 
 <sup>1</sup> The FOSPO shall fulfil the tasks that are assigned to the Confederation under this Act, to the extent that no other federal offices are involved.
 
-<sup>2</sup> The Confederation is responsible for the information systems in accordance with the Federal Act of 17 June 2011[^13] on the Federal Information Systems for Sport.
+<sup>2</sup> The Confederation is responsible for the information systems in accordance with the Federal Act of 17 June 2011[^15] on the Federal Information Systems for Sport.
 
 <sup>3</sup> It shall organise the Swiss Federal Institute of Sport and a course and training centre each in Magglingen and Tenero.
 
@@ -415,17 +415,17 @@ The Confederation may refuse to provide financial support or claim it back if:
 
 <sup>2</sup> Organisations that fail to meet their obligations may be refused further funding.
 
-<sup>3</sup> Articles 37–39 of the Subsidies Act of 5 October 1990[^14] do not apply to cases under para 1 letter c.
+<sup>3</sup> Articles 37–39 of the Subsidies Act of 5 October 1990[^16] do not apply to cases under para 1 letter c.
 
 # Chapter 8 Final Provisions
 
 ###### Art. 33 Repeal of current legislation
 
-The Federal Act of 17 March 1972[^15] on the Promotion of Exercise and Sport is repealed.
+The Federal Act of 17 March 1972[^17] on the Promotion of Exercise and Sport is repealed.
 
 ###### Art. 34 Amendment of current legislation
 
-...[^16]
+...[^18]
 
 ###### Art. 35 Transitional provisions
 
@@ -436,7 +436,7 @@ Until the laws relating to the promotion of universities and coordination of Swi
 
 ###### Art. 36 Coordination of Article 367 para. 2<sup>quinquies</sup> of the Swiss Criminal Code with the modifications of 19 March 2010 in the Armed Forces Act
 
-Regardless of whether the amendment of 19 March 2010[^17] to the Armed Forces Act of 3 February 1995[^18] or the present amendment applies first, on commencement of the act which comes into force later, or even if both come into force at the same time, Article 367 para 2<sup>quinquies</sup> of the Swiss Criminal Code[^19] becomes 367 Article 2<sup>sexies</sup> of the Swiss Criminal Code
+Regardless of whether the amendment of 19 March 2010[^19] to the Armed Forces Act of 3 February 1995[^20] or the present amendment applies first, on commencement of the act which comes into force later, or even if both come into force at the same time, Article 367 para 2<sup>quinquies</sup> of the Swiss Criminal Code[^21] becomes 367 Article 2<sup>sexies</sup> of the Swiss Criminal Code
 
 ###### Art. 37 Referendum und commencement
 
@@ -444,7 +444,7 @@ Regardless of whether the amendment of 19 March 2010[^17] to the Armed Forces Ac
 
 <sup>2</sup> The Confederation determines the commencement date.
 
-Commencement date: 1 October 2012[^20]
+Commencement date: 1 October 2012[^22]
 
 [^1]: SR 101
 [^2]: BBl 2009 8189
@@ -453,16 +453,18 @@ Commencement date: 1 October 2012[^20]
 [^5]: Amended by Annex No II 1 of the Civil Protection and Civil Defence Act of 20 Dec. 2019, in force since 1 Jan. 2021 (AS 2020 4995; BBl 2019 8687).
 [^6]: Amended by No I 9 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change in the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
 [^7]: Amended by No I 9 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change in the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
-[^8]: Amended by No I 9 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change in the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
-[^9]: SR 312.0
-[^10]: Inserted by Annex No II 3 of the Gambling Act of 29 Sept. 2017, in force since 1 Jan. 2019 (AS 2018 5103; BBl 2015 8387).
-[^11]: SR 935.51
-[^12]: SR 935.51
-[^13]: [AS 2012 4639. AS 2016 3541 art. 37]. See now the Federal Act of 19 June 2015 (SR 415.1).
-[^14]: SR 616.1
-[^15]: [AS 1972 897, 1987 107, 1994 1390, 1995 1458, 2000 1891 No V 2, 2001 2790 Annex No 1, 2007 5779 No II 6]
-[^16]: The amendments may be consulted under AS 2012 3953.
-[^17]: AS 2010 6015 and 2011 487
-[^18]: SR 510.10
-[^19]: SR 311.0
-[^20]: FCD of 23 May 2012.
+[^8]: Amended by No I 15 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^9]: Amended by No I 9 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change in the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
+[^10]: SR 312.0
+[^11]: Inserted by Annex No II 3 of the Gambling Act of 29 Sept. 2017, in force since 1 Jan. 2019 (AS 2018 5103; BBl 2015 8387).
+[^12]: Amended by No I 15 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^13]: SR 935.51
+[^14]: SR 935.51
+[^15]: [AS 2012 4639. AS 2016 3541 art. 37]. See now the Federal Act of 19 June 2015 (SR 415.1).
+[^16]: SR 616.1
+[^17]: [AS 1972 897, 1987 107, 1994 1390, 1995 1458, 2000 1891 No V 2, 2001 2790 Annex No 1, 2007 5779 No II 6]
+[^18]: The amendments may be consulted under AS 2012 3953.
+[^19]: AS 2010 6015 and 2011 487
+[^20]: SR 510.10
+[^21]: SR 311.0
+[^22]: FCD of 23 May 2012.
