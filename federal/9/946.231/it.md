@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/564"
 title: "Legge federale del 22 marzo 2002 sull'applicazione di sanzioni internazionali (Legge sugli embarghi, LEmb)"
 short: "LEmb"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/564/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2002-564-20220101-it-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/564/20230701/it/xml/fedlex-data-admin-ch-eli-cc-2002-564-20230701-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -14,11 +14,11 @@ format: "akn"
 
 Legge federale<br>sull’applicazione di sanzioni internazionali<br>(Legge sugli embarghi, LEmb)
 
-del 22 marzo 2002 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
+del 22 marzo 2002 (Stato 1° luglio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visti gli articoli 54 capoverso 1, 122 capoverso 1 e 123 capoverso 1<br>della Costituzione federale[^1], <br>visto il messaggio del Consiglio federale del 20 dicembre 2000[^2],
+visto l’articolo 54 capoverso 1 della Costituzione federale[^1];[^2]<br>visto il messaggio del Consiglio federale del 20 dicembre 2000[^3],
 
 decreta:
 
@@ -55,7 +55,7 @@ Chiunque è interessato, direttamente o indirettamente, da misure previste dalla
 
 <sup>1</sup> Gli organi di controllo sono autorizzati ad accedere, senza preavviso e durante l’orario di lavoro usuale, ai locali commerciali delle persone tenute a fornire informazioni, a ispezionarli e a consultare i documenti pertinenti. Assicurano le prove a carico.
 
-<sup>2</sup> Essi possono avvalersi delle polizie dei Cantoni e dei Comuni e degli organi istruttori dell’Ufficio federale della dogana e della sicurezza dei confini.[^3]
+<sup>2</sup> Essi possono avvalersi delle polizie dei Cantoni e dei Comuni e degli organi istruttori dell’Ufficio federale della dogana e della sicurezza dei confini.[^4]
 
 <sup>3</sup> Gli organi di controllo e le autorità di cui essi si avvalgono sono tenuti al segreto d’ufficio e prendono, nel proprio campo, le precauzioni necessarie per impedire lo spionaggio economico.
 
@@ -97,11 +97,11 @@ Le autorità federali possono comunicare i dati di cui al capoverso 2, di propri
 - b. garantisce che i dati sono trattati unicamente per scopi conformi alla presente legge; e
 - c. garantisce che i dati sono utilizzati in un procedimento penale soltanto se l’assistenza giudiziaria in materia penale non sarebbe esclusa in virtù della natura del reato.
 
-<sup>4</sup> L’amministrazione federale interessata valuta, d’intesa con l’ufficio federale competente per l’assistenza giudiziaria[^4], se sono soddisfatte le condizioni per l’utilizzo di dati in un procedimento penale secondo il capoverso 3 lettera c.
+<sup>4</sup> L’amministrazione federale interessata valuta, d’intesa con l’ufficio federale competente per l’assistenza giudiziaria[^5], se sono soddisfatte le condizioni per l’utilizzo di dati in un procedimento penale secondo il capoverso 3 lettera c.
 
 <sup>5</sup> Le autorità federali possono comunicare i dati anche a organizzazioni o consessi internazionali, alle condizioni di cui al capoverso 3; in tal caso si può rinunciare al requisito della reciprocità.
 
-<sup>6</sup> In caso d’infrazioni alla presente legge, è possibile accordare assistenza giudiziaria alle autorità estere, alle organizzazioni o ai consessi internazionali di cui al capoverso 1. Tali infrazioni non sono considerate reati contro provvedimenti di politica monetaria, commerciale o economica ai sensi dell’articolo 3 capoverso 3 della legge sull’assistenza internazionale in materia penale del 20 marzo 1981[^5]; rimangono applicabili le disposizioni procedurali di tale legge.
+<sup>6</sup> In caso d’infrazioni alla presente legge, è possibile accordare assistenza giudiziaria alle autorità estere, alle organizzazioni o ai consessi internazionali di cui al capoverso 1. Tali infrazioni non sono considerate reati contro provvedimenti di politica monetaria, commerciale o economica ai sensi dell’articolo 3 capoverso 3 della legge sull’assistenza internazionale in materia penale del 20 marzo 1981[^6]; rimangono applicabili le disposizioni procedurali di tale legge.
 
 # Sezione 4: Protezione giuridica
 
@@ -109,15 +109,15 @@ Le autorità federali possono comunicare i dati di cui al capoverso 2, di propri
 
 La procedura per i ricorsi contro le decisioni adottate in virtù della presente legge è disciplinata dalle disposizioni generali sulla procedura federale.
 
-# Sezione 5: Disposizioni penali e misure[^6]
+# Sezione 5: Disposizioni penali e misure
 
-###### Art. 9 Delitti
+###### Art. 9[^7] Crimini e delitti
 
-<sup>1</sup> Chiunque intenzionalmente viola disposizioni delle ordinanze di cui all’articolo 2 capoverso 3, la cui violazione è dichiarata punibile, è punito con la detenzione fino a un anno o con la multa fino a 500 000 franchi.
+<sup>1</sup> Chiunque intenzionalmente viola disposizioni delle ordinanze di cui all’articolo 2 capoverso 3 la cui violazione è dichiarata punibile è punito con una pena detentiva fino a un anno o con una pena pecuniaria.
 
-<sup>2</sup> Nei casi gravi, la pena è la detenzione fino a cinque anni. Con la pena privativa della libertà può essere cumulata la multa fino a un milione di franchi.
+<sup>2</sup> Nei casi gravi, la pena è una pena detentiva sino a cinque anni o una pena pecuniaria.
 
-<sup>3</sup> Se il reato è commesso per negligenza, la pena è la detenzione fino a tre mesi o la multa fino a 100 000 franchi.
+<sup>3</sup> Se il reato è commesso per negligenza, la pena è della multa sino a 100 000 franchi.
 
 ###### Art. 10 Contravvenzioni
 
@@ -128,33 +128,33 @@ Chiunque intenzionalmente:
 - a. rifiuta di fornire le informazioni, i documenti o l’accesso ai locali commerciali secondo gli articoli 3 e 4 capoverso 1, o fornisce indicazioni false o fallaci in merito;
 - b. viola in altro modo disposizioni della presente legge o disposizioni delle ordinanze di cui all’articolo 2 capoverso 3, la cui violazione è dichiarata punibile, o viola una decisione emanata sotto comminatoria della pena prevista dal presente articolo, senza che tale comportamento sia punibile secondo un’altra fattispecie penale,
 
-è punito con l’arresto o con la multa fino a 100 000 franchi.
+è punito con la multa sino a 100 000 franchi.[^8]
 
 <sup>2</sup> Il tentativo e la complicità sono punibili.
 
 <sup>3</sup> Se il reato è commesso per negligenza, la pena è la multa fino a 40 000 franchi.
 
-<sup>4</sup> L’azione penale si prescrive in cinque anni. In caso di interruzione, il termine ordinario della prescrizione non può essere superato di più della metà.
+<sup>4</sup> L’azione penale si prescrive in cinque anni.[^9]
 
-###### Art. 11 Concorso di diverse disposizioni penali
+###### Art. 11[^10] Concorso di diverse disposizioni penali
 
-<sup>1</sup> Se un’infrazione alla presente legge costituisce simultaneamente un’infrazione alla legge sul materiale bellico del 13 dicembre 1996[^7], alla legge sul controllo dei beni a duplice impiego del 13 dicembre 1996[^8] o alla legge sull’energia nucleare del 23 dicembre 1959[^9], sono applicabili solo le disposizioni penali di quella legge che prevede la pena più severa.
+<sup>1</sup> Se un’infrazione alla presente legge costituisce simultaneamente un’infrazione alla legge federale del 13 dicembre 1996[^11] sul materiale bellico, alla legge del 13 dicembre 1996<sup>[^12]</sup> sul controllo dei beni a duplice impiego o alla legge federale del 21 marzo 2003<sup>[^13]</sup> sull’energia nucleare, sono applicabili solo le disposizioni penali di quella legge che prevede la pena più severa.
 
-<sup>2</sup> Se un’infrazione alla presente legge costituisce simultaneamente un’infrazione ai divieti secondo l’articolo 76 della legge sulle dogane del 1° ottobre 1925[^10], sono applicabili solo le disposizioni penali della legge sulle dogane; è fatto salvo il capoverso 1.
+<sup>2</sup> Se un’infrazione alla presente legge costituisce simultaneamente un’infrazione ai divieti secondo l’articolo 120 della legge del 18 marzo 2005<sup>[^14]</sup> sulle dogane, sono applicabili solo le disposizioni penali della legge sulle dogane; è fatto salvo il capoverso 1.
 
 ###### Art. 12 Infrazioni commesse nelle aziende
 
-Alle infrazioni commesse nelle aziende è applicabile l’articolo 6 della legge federale del 22 marzo 1974[^11] sul diritto penale amministrativo.
+Alle infrazioni commesse nelle aziende è applicabile l’articolo 6 della legge federale del 22 marzo 1974[^15] sul diritto penale amministrativo.
 
 ###### Art. 13 Confisca di oggetti e di valori patrimoniali
 
 <sup>1</sup> Oggetti e valori patrimoniali sottostanti a una misura coercitiva sono confiscati, indipendentemente dalla punibilità di una data persona, se non è garantito che saranno ulteriormente utilizzati conformemente al diritto.
 
-<sup>2</sup> Gli oggetti e i valori patrimoniali confiscati nonché l’eventuale ricavo della loro realizzazione sono devoluti alla Confederazione, fatta salva la legge federale del 19 marzo 2004[^12] sulla ripartizione dei valori patrimoniali confiscati.[^13]
+<sup>2</sup> Gli oggetti e i valori patrimoniali confiscati nonché l’eventuale ricavo della loro realizzazione sono devoluti alla Confederazione, fatta salva la legge federale del 19 marzo 2004[^16] sulla ripartizione dei valori patrimoniali confiscati.[^17]
 
 ###### Art. 14 Giurisdizione
 
-<sup>1</sup> È applicabile la legge federale del 22 marzo 1974[^14] sul diritto penale amministrativo.
+<sup>1</sup> È applicabile la legge federale del 22 marzo 1974[^18] sul diritto penale amministrativo. L’autorità competente per il perseguimento e il giudizio è la Segreteria di Stato dell’economia.[^19]
 
 <sup>2</sup> Se le disposizioni penali della presente legge sono applicabili, il Ministero pubblico della Confederazione può, su richiesta dell’amministrazione federale interessata, aprire un’inchiesta se l’importanza del reato lo giustifica. L’apertura dell’inchiesta da parte del Ministero pubblico della Confederazione fonda la giurisdizione federale.
 
@@ -166,13 +166,13 @@ Il Consiglio federale informa l’Assemblea federale sull’applicazione della p
 
 ###### Art. 16 Aggiornamento degli allegati di ordinanze
 
-Il Dipartimento competente[^15] può aggiornare gli allegati delle ordinanze di cui all’articolo 2 capoverso 3.
+Il Dipartimento competente[^20] può aggiornare gli allegati delle ordinanze di cui all’articolo 2 capoverso 3.
 
 ###### Art. 17 Modifica del diritto vigente
 
 Le seguenti leggi federali sono modificate come segue:
 
-...[^16]
+...[^21]
 
 ###### Art. 18 Referendum ed entrata in vigore
 
@@ -180,22 +180,27 @@ Le seguenti leggi federali sono modificate come segue:
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gen. 2003[^17]
+Data dell’entrata in vigore: 1° gen. 2003[^22]
 
 [^1]: RS 101
-[^2]: FF 2001 1247
-[^3]: Nuovo testo giusta il n. I 39 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
-[^4]: Attualmente: l’Ufficio federale di giustizia
-[^5]: RS 351.1
-[^6]: A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la chiave di conversione dell'art. 333 cpv. 2 – 6 del Codice penale (RS 311.0), nel testo della LF del 13. dic. 2002 (RU 2006 3459).
-[^7]: RS 514.51
-[^8]: RS 946.202
-[^9]: RS 732.0
-[^10]: RS 631.0
-[^11]: RS 313.0
-[^12]: RS 312.4
-[^13]: Nuovo testo giusta il n. 7 dell’all. della LF del 19 mar. 2004 sulla ripartizione dei valori patrimoniali confiscati, in vigore dal 1° ago. 2004 (RU 2004 3503).
-[^14]: RS 313.0
-[^15]: Attualmente: l’Dipartimento federale dell’economia, della formazione e della ricerca.
-[^16]: Le mod. possono essere consultate alla RU 2002 3673.
-[^17]: DCF del 30 ott. 2002.
+[^2]: Nuovo testo giusta il n. I 35 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^3]: FF 2001 1247
+[^4]: Nuovo testo giusta il n. I 39 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^5]: Attualmente: l’Ufficio federale di giustizia.
+[^6]: RS 351.1
+[^7]: Nuovo testo giusta il n. I 35 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^8]: Nuovo testo della comminatoria giusta il n. I 35 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^9]: Nuovo testo giusta il n. I 35 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^10]: Nuovo testo giusta il n. I 35 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^11]: RS 514.51
+[^12]: RS 946.202
+[^13]: RS 732.1
+[^14]: RS 631.0
+[^15]: RS 313.0
+[^16]: RS 312.4
+[^17]: Nuovo testo giusta l’all. n. 7 della LF del 19 mar. 2004 sulla ripartizione dei valori patrimoniali confiscati, in vigore dal 1° ago. 2004 (RU 2004 3503).
+[^18]: RS 313.0
+[^19]: Per. introdotto dal n. I 35 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^20]: Attualmente: il Dipartimento federale dell’economia, della formazione e della ricerca.
+[^21]: Le mod. possono essere consultate alla RU 2002 3673.
+[^22]: DCF del 30 ott. 2002.
