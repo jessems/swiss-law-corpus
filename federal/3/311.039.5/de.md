@@ -4,8 +4,8 @@ sr: "311.039.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/335"
 title: "Verordnung vom 16. Mai 2018 über Massnahmen zur Verhinderung und Bekämpfung von Radikalisierung und gewalttätigem Extremismus (Verordnung gegen Radikalisierung und Extremismus)"
 lang: "de"
-version: "2018-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/335/20180701/de/xml/fedlex-data-admin-ch-eli-cc-2018-335-20180701-de-xml-3.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/335/20230701/de/xml/fedlex-data-admin-ch-eli-cc-2018-335-20230701-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über Massnahmen zur Verhinderung und Bekämpfung <br>von Radikali
 
 (Verordnung gegen Radikalisierung und Extremismus)
 
-vom 16. Mai 2018 (Stand am 1. Juli 2018)
+vom 16. Mai 2018 (Stand am 1. Juli 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -203,10 +203,13 @@ Der Rechtsschutz richtet sich nach den allgemeinen Bestimmungen über die Bundes
 
 ###### Art. 19
 
-Diese Verordnung tritt am 1. Juli 2018 in Kraft und gilt bis am 30. Juni 2023.
+<sup>1</sup> Diese Verordnung tritt am 1. Juli 2018 in Kraft und gilt bis am 30. Juni 2023.
+
+<sup>2</sup> Die Geltungsdauer dieser Verordnung wird bis zum 30. Juni 2028 verlängert.[^6]
 
 [^1]: SR 311.0
 [^2]: SR 616.1
 [^3]: SR 616.1
 [^4]: SR 616.1
 [^5]: SR 616.1
+[^6]: Eingefügt durch Ziff. I der V vom 19. April 2023, in Kraft seit 1. Juli 2023 (AS 2023 217).
