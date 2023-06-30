@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1948/485_473_421"
 title: "Bundesgesetz vom 4. Dezember 1947 über den Bundeszivilprozess"
 short: "BZP"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/485_473_421/20230101/de/xml/fedlex-data-admin-ch-eli-cc-1948-485_473_421-20230101-de-xml-3.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/485_473_421/20230701/de/xml/fedlex-data-admin-ch-eli-cc-1948-485_473_421-20230701-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -14,11 +14,11 @@ format: "akn"
 
 Bundesgesetz <br>über den Bundeszivilprozess
 
-vom 4. Dezember 1947 (Stand am 1. Januar 2023)
+vom 4. Dezember 1947 (Stand am 1. Juli 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf die Artikel 106–114 der Bundesverfassung[^1],[^2] <br>nach Einsicht in eine Botschaft des Bundesrates vom 14. März 1947[^3]
+gestützt auf die Artikel 122 Absatz 1 und 188 Absatz 2 der Bundesverfassung[^1],[^2] <br>nach Einsicht in eine Botschaft des Bundesrates vom 14. März 1947[^3]
 
 beschliesst:
 
@@ -421,7 +421,7 @@ Das Zeugnis kann verweigert werden:
   von folgenden Personen, wenn die Beantwortung der Frage sie der Gefahr der strafgerichtlichen Verfolgung oder einer schweren Benachteiligung der Ehre aussetzen kann oder ihnen einen unmittelbaren vermögensrechtlichen Schaden verursachen würde:
   - 1. dem Zeugen, seinem Ehegatten, seiner eingetragenen Partnerin, seinem eingetragenen Partner oder einer Person, mit der er eine faktische Lebensgemeinschaft führt,
   - 2. Verwandten oder Verschwägerten des Zeugen in gerader Linie und im zweiten Grad der Seitenlinie;
-- a<sup>bis</sup>.[^19] von Personen, gegen die nach Artikel 27<sup>bis</sup> des Strafgesetzbuches[^20] für die Verweigerung des Zeugnisses keine Strafen oder prozessualen Massnahmen verhängt werden dürfen;
+- a<sup>bis</sup>.[^19] von Personen, gegen die nach Artikel 28*a* des Strafgesetzbuchs[^20] für die Verweigerung des Zeugnisses keine Strafen <br> oder prozessualen Massnahmen verhängt werden dürfen;
 - b. von den in Artikel 321 Ziffer 1 des Strafgesetzbuches genannten Personen über Tatsachen, die nach dieser Vorschrift unter das Berufsgeheimnis fallen, sofern der Berechtigte nicht in die Offenbarung des Geheimnisses eingewilligt hat.
 
 <sup>2</sup> Die Offenbarung anderer Berufsgeheimnisse sowie eines Geschäftsgeheimnisses kann der Richter dem Zeugen erlassen, wenn dessen Interesse an der Geheimhaltung auch bei Berücksichtigung der Sicherungsmassnahmen gemäss Artikel 38 das Interesse des Beweisführers an der Preisgabe überwiegt.
@@ -442,7 +442,7 @@ In der Zeugenvorladung ist der Gegenstand der Einvernahme summarisch zu bezeichn
 
 <sup>2</sup> Der ohne genügende Entschuldigung ausbleibende Zeuge ist zu den durch sein Ausbleiben entstehenden Kosten zu verurteilen. Er kann zwangsweise vorgeführt werden.
 
-<sup>3</sup> Bleibt der Zeuge wiederholt ohne genügende Entschuldigung aus oder verweigert er trotz Hinweises auf die Straffolgen unbefugt seine Aussage, so ist er mit Haft bis zu zehn Tagen oder mit Busse bis zu 300 Franken zu bestrafen.[^22]
+<sup>3</sup> Bleibt der Zeuge wiederholt ohne genügende Entschuldigung aus oder verweigert er trotz Hinweises auf die Straffolgen unbefugt seine Aussage, so ist er mit Busse bis zu 1000 Franken zu bestrafen.[^22]
 
 <sup>4</sup> Über das Recht zur Verweigerung des Zeugnisses und die Ungehorsamsstrafe befindet der Instruktionsrichter, in der Hauptverhandlung das Gericht.
 
@@ -728,7 +728,7 @@ Urteile, die zur Zahlung einer Geldsumme oder zur Sicherheitsleistung in Geld ve
 
 <sup>1</sup> In Urteilen, die Private zur Vornahme einer Handlung verpflichten, sind für den Fall der Nichtvornahme innert zu bestimmender Frist und in Urteilen, die sie zum Unterlassen einer Handlung verpflichten, für jede Widerhandlung die Ungehorsamsstrafen des Artikel 292 des Strafgesetzbuches[^35] von Amtes wegen anzudrohen.
 
-<sup>2</sup> Die Strafverfolgung findet auf Antrag der berechtigten Partei gemäss den Artikeln 28–31[^36] des Strafgesetzbuches statt. Sie schliesst den Anspruch auf Vollstreckung des Urteils nicht aus.
+<sup>2</sup> Die Strafverfolgung findet auf Antrag der berechtigten Partei gemäss den Artikeln 30–33 des Strafgesetzbuchs statt.[^36] Sie schliesst den Anspruch auf Vollstreckung des Urteils nicht aus.
 
 <sup>3</sup> Der berechtigten Partei bleibt vorbehalten, statt der zwangsweisen Durchführung oder Fortführung der Vollstreckung oder nach erfolgloser Vollstreckung Schadenersatz wegen Nichterfüllung zu verlangen.
 
@@ -839,8 +839,8 @@ Artikel 139 des Bundesrechtspflegegesetzes vom 16. Dezember 1943[^39] ist aufgeh
 
 Datum des Inkrafttretens: 1. Juli 1948[^41]
 
-[^1]: [BS 1 3; AS 1981 1243]. Den genannten Bestimmungen entsprechen heute Art. 143–145, 168 Abs. 1 und 188–191 (nach Inkrafttreten des Bundesbeschlusses vom 8. Okt. 1999 über die Reform der Justiz [BBl 1999 8633] Art. 188–191c) der BV vom 18. April 1999 (SR 101).
-[^2]: Fassung gemäss Ziff. II 2 des BG vom 23. Juni 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2719; BBl 1999 9518 9606).
+[^1]: SR 101
+[^2]: Fassung gemäss Ziff. I 4 des BG vom 17. Dez. 2021 über die Anpassung des Nebenstrafrechts an das geänderte Sanktionenrecht, in Kraft seit 1. Juli 2023 (AS 2023 254; BBl 2018 2827).
 [^3]: BBl 1947 I 989
 [^4]: Fassung gemäss Anhang Ziff. 5 des Bundesgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 1205; BBl 2001 4202).
 [^5]: SR 173.110
@@ -857,10 +857,10 @@ Datum des Inkrafttretens: 1. Juli 1948[^41]
 [^16]: Fassung gemäss Anhang Ziff. 5 des Bundesgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 1205; BBl 2001 4202).
 [^17]: Fassung gemäss Anhang Ziff. 5 des Bundesgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 1205; BBl 2001 4202).
 [^18]: Fassung gemäss Anhang Ziff. 15 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
-[^19]: Eingefügt durch Ziff. I 2 des BG vom 23. Juni 2000 über die Anpassung der Bundesgesetzgebung an die Gewährleistung des Redaktionsgeheimnisses, in Kraft seit 1. Febr. 2001 (AS 2001 118; BBl 1999 7966).
-[^20]: SR 311.0. Heute: nach Art. 28a.
+[^19]: Eingefügt durch Ziff. I 2 des BG vom 23. Juni 2000 über die Anpassung der Bundesgesetzgebung an die Gewährleistung des Redaktionsgeheimnisses (AS 2001 118; BBl 1999 7966). Fassung gemäss Ziff. I 4 des BG vom 17. Dez. 2021 über die Anpassung des Nebenstrafrechts an das geänderte Sanktionenrecht, in Kraft seit 1. Juli 2023 (AS 2023 254; BBl 2018 2827).
+[^20]: SR 311.0
 [^21]: Fassung gemäss Anhang 1 Ziff. 6 des Informationssicherheitsgesetzes vom 18. Dez. 2020, in Kraft seit 1. Jan. 2023 (AS 2022 232, 750; BBl 2017 2953).
-[^22]: Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung von Art. 333 Abs. 2–6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459; BBl 1999 1979) zu interpretieren beziehungsweise umzurechnen.
+[^22]: Fassung gemäss Ziff. I 4 des BG vom 17. Dez. 2021 über die Anpassung des Nebenstrafrechts an das geänderte Sanktionenrecht, in Kraft seit 1. Juli 2023 (AS 2023 254; BBl 2018 2827).
 [^23]: SR 311.0
 [^24]: Eingefügt durch Ziff. I 5 des BG vom 28. Sept. 2012 über die Anpassung von verfahrensrechtlichen Bestimmungen zum anwaltlichen Berufsgeheimnis, in Kraft seit 1. Mai 2013 (AS 2013 847; BBl 2011 8181).
 [^25]: SR 935.61
@@ -874,7 +874,7 @@ Datum des Inkrafttretens: 1. Juli 1948[^41]
 [^33]: Fassung gemäss Anhang Ziff. 5 des Bundesgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 1205; BBl 2001 4202).
 [^34]: SR 281.1
 [^35]: SR 311.0
-[^36]: Heute: gemäss den Art. 30–33.
+[^36]: Fassung gemäss Ziff. I 4 des BG vom 17. Dez. 2021 über die Anpassung des Nebenstrafrechts an das geänderte Sanktionenrecht, in Kraft seit 1. Juli 2023 (AS 2023 254; BBl 2018 2827).
 [^37]: SR 211.432.1
 [^38]: SR 281.1
 [^39]: [BS 3 531; AS 1948 485 Art. 86; 1955 871 Art. 118; 1959 902; 1969 737 Art. 80 Bst. b, 767; 1977 237 Ziff. II 3, 862 Art. 52 Ziff. 2, 1323 Ziff. III; 1978 688 Art. 88 Ziff. 3, 1450; 1979 42; 1980 31 Ziff. IV, 1718 Art. 52 Ziff. 2, 1819 Art. 12 Abs. 1; 1982 1676 Anhang Ziff. 13; 1983 1886 Art. 36 Ziff. 1; 1986 926 Art. 59 Ziff. 1; 1987 226 Ziff. II 1, 1665 Ziff. II; 1988 1776 Anhang Ziff. II 1; 1989 504 Art. 33 Bst. a; 1990 938 Ziff. III Abs. 5; 1992 288; 1993 274 Art. 75 Ziff. 1, 1945 Anhang Ziff. 1; 1995 1227 Anhang Ziff. 3, 4093 Anhang Ziff. 4; 1996 508 Art. 36, 750 Art. 17, 1445 Anhang Ziff. 2, 1498 Anhang Ziff. 2; 1997 1155 Anhang Ziff. 6, 2465 Anhang Ziff. 5; 1998 2847 Anhang Ziff. 3, 3033 Anhang Ziff. 2; 1999 1118 Anhang Ziff. 1, 3071 Ziff. I 2; 2000 273 Anhang Ziff. 6, 416 Ziff. I 2, 505 Ziff. I 1, 2355 Anhang Ziff. 1, 2719; 2001 114 Ziff. I 4, 894 Art. 40 Ziff. 3, 1029 Art. 11 Abs. 2; 2002 863 Art. 35, 1904 Art. 36 Ziff. 1, 2767 Ziff. II, 3988 Anhang Ziff. 1; 2003 2133 Anhang Ziff. 7, 3543 Anhang Ziff. II 4 Bst. a, 4557 Anhang Ziff. II 1; 2004 1985 Anhang Ziff. II 1, 4719 Anhang Ziff. II 1; 2005 5685 Anhang Ziff. 7. AS 2006 1205 Art. 131 Abs. 1]
