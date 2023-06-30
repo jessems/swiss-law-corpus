@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "212.432"
 title: "Verordnung über die Veröffentlichung des Erwerbs von Grundeigentum"
 lang: "de"
-version: "2005-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/212.432/versions/3378/show_as_json"
+version: "2023-07-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/212.432/versions/5384/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15682"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Veröffentlichung des Erwerbs von Grundeigentum
 
-Vom 25.04.1995 (Stand 01.01.2005)
+Vom 25.04.1995 (Stand 01.07.2023)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -58,7 +58,7 @@ beschliesst:
 
 ###### § 4 Vollzug
 
-<sup>1</sup> Der Grundbuchinspektor erstellt Mustervorlagen und sorgt für eine einheitliche Anwendung dieser Verordnung im ganzen Kanton.
+<sup>1</sup> Der Amtschreiberei-Inspektor erstellt Mustervorlagen und sorgt für eine einheitliche Anwendung dieser Verordnung im ganzen Kanton.\*
 
 ###### § 5 Schlussbestimmungen
 
@@ -84,6 +84,7 @@ GS 93, 517
 | 25.04.1995 | 01.09.1995 | Erlass | Erstfassung | GS 93, 517 |
 | 14.12.2004 | 01.01.2005 | Ingress | geändert | - |
 | 14.12.2004 | 01.01.2005 | § 3 Abs. 1 | geändert | - |
+| 02.05.2023 | 01.07.2023 | § 4 Abs. 1 | geändert | GS 2023, 12 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -92,6 +93,7 @@ GS 93, 517
 | Erlass | 25.04.1995 | 01.09.1995 | Erstfassung | GS 93, 517 |
 | Ingress | 14.12.2004 | 01.01.2005 | geändert | - |
 | § 3 Abs. 1 | 14.12.2004 | 01.01.2005 | geändert | - |
+| § 4 Abs. 1 | 02.05.2023 | 01.07.2023 | geändert | GS 2023, 12 |
 
 [^1]: SR 210.
 [^2]: BGS 211.1.
