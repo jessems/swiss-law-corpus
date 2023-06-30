@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/614"
 title: "Ordonnance de la Commission de la poste du 30 août 2018 relative aux exigences minimales pour les conditions de travail dans le domaine des services postaux (OEMTP)"
 short: "OEMTP"
 lang: "fr"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/614/20190101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-614-20190101-fr-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/614/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-2018-614-20230701-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance de la Commission de la poste <br>relative aux exigences minimales pou
 
 (OEMTP)
 
-du 30 août 2018 (Etat le 1<sup>er</sup> janvier 2019)
+du 30 août 2018 (État le 1<sup>er</sup> juillet 2023)
 
 La Commission de la poste (PostCom),
 
@@ -37,7 +37,7 @@ Elle régit les rapports de travail entre:
 
 ###### Art. 2 Exigences minimales
 
-<sup>1</sup> Le salaire horaire minimal brut des employés est de 18,27 francs.
+<sup>1</sup> Le salaire horaire minimal brut des employés s’élève au moins à 19 francs.[^2]
 
 <sup>2</sup> La durée maximale de la semaine de travail convenue contractuellement est de 44 heures.
 
@@ -54,3 +54,4 @@ Elle régit les rapports de travail entre:
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2019.
 
 [^1]: RS 783.01
+[^2]: Nouvelle teneur selon le ch. I de l’O de la PostCom du 6 oct. 2022, en vigueur depuis le 1er juil. 2023 (RO 2022 739).

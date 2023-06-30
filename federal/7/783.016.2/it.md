@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/614"
 title: "Ordinanza della Commissione delle poste del 30 agosto 2018 sugli standard minimi delle condizioni di lavoro nel settore dei servizi postali (OSMLP)"
 short: "OSMLP"
 lang: "it"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/614/20190101/it/xml/fedlex-data-admin-ch-eli-cc-2018-614-20190101-it-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/614/20230701/it/xml/fedlex-data-admin-ch-eli-cc-2018-614-20230701-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza della Commissione delle poste <br>sugli standard minimi delle condizio
 
 (OSMLP)
 
-del 30 agosto 2018 (Stato 1° gennaio 2019)
+del 30 agosto 2018 (Stato 1° luglio 2023)
 
 La Commissione delle poste (PostCom),
 
@@ -37,7 +37,7 @@ Essa si applica ai rapporti di lavoro tra:
 
 ###### Art. 2 Standard minimi
 
-<sup>1</sup> Il salario lordo dei lavoratori ammonta almeno a 18.27 franchi all’ora.
+<sup>1</sup> Il salario lordo dei lavoratori ammonta almeno a 19 franchi all’ora.[^2]
 
 <sup>2</sup> La durata massima della settimana lavorativa convenuta contrattualmente è di 44 ore.
 
@@ -54,3 +54,4 @@ Essa si applica ai rapporti di lavoro tra:
 La presente ordinanza entra in vigore il 1° gennaio 2019.
 
 [^1]: RS 783.01
+[^2]: Nuovo testo giusta il n. I dell’O della PostCom del 6 ott. 2022, in vigore dal 1° lug. 2023 (RU 2022 739).
