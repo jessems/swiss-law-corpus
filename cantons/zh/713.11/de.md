@@ -3,32 +3,32 @@ jurisdiction: "ZH"
 number: "713.11"
 title: "Verordnung zum Massnahmenplan Luftreinhaltung"
 lang: "de"
-version: "2016-05-01"
-source: "https://zh.odat.ch/cc/713.11-093.html"
+version: "2023-07-01"
+source: "https://zh.odat.ch/cc/713.11-121.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23062"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Verordnung zum Massnahmenplan Luftreinhaltung
+Verordnung zum Massnahmenplan Luftreinhaltung (VML)[^1]
 
-(vom 9. Dezember 2009)[^1]
+(vom 9. Dezember 2009)[^2]
 
 Der Regierungsrat,
 
-gestützt auf Art. 44 a und 65 Abs. 1 des Umweltschutzgesetzes vom 7. Oktober 1983[^2] sowie Art. 31 und 32 Abs. 2 der Luftreinhalte-Verordnung vom 16. Dezember 1985 (LRV)[^3],
+gestützt auf Art. 44 a und 65 Abs. 1 des Umweltschutzgesetzes vom 7. Oktober 1983[^3] sowie Art. 31 und 32 Abs. 2 der Luftreinhalte-Verordnung vom 16. Dezember 1985 (LRV)[^4],
 
 beschliesst:
 
 # A. Zuständigkeiten
 
-###### § 1[^4] Festsetzung des Massnahmenplans
+###### § 1[^5] Festsetzung des Massnahmenplans
 
-<sup>1</sup> Der Regierungsrat setzt den Massnahmenplan gemäss Art. 31 LRV[^3] für das gesamte Kantonsgebiet fest.
+<sup>1</sup> Der Regierungsrat setzt den Massnahmenplan gemäss Art. 31 LRV[^4] für das gesamte Kantonsgebiet fest.
 
 <sup>2</sup> Die Städte Zürich und Winterthur können für die auf ihrem Gebiet stehenden stationären Anlagen zusätzliche Massnahmen festsetzen. Die Massnahmen bedürfen der Genehmigung durch den Regierungsrat.
 
-###### § 1a[^5] Vollzug
+###### § 1a[^6] Vollzug
 
 <sup>1</sup> Für den Vollzug dieser Verordnung zuständig und Behörde im Sinne der nachfolgenden Bestimmungen sind:
 
@@ -78,7 +78,7 @@ Hält eine Feuerungsanlage für Öl oder Gas mit einer Feuerungswärmeleistung �
 
 <sup>3</sup> Die Behörde ordnet die Sanierung der Anlage an. Sie räumt dafür eine Frist von höchstens fünf Jahren ein.
 
-###### § 8[^4] Holzfeuerungen – a. Im Allgemeinen
+###### § 8[^5] Holzfeuerungen – a. Im Allgemeinen
 
 <sup>1</sup> Holzfeuerungen dürfen in der Regel nur einmal täglich angefeuert werden.
 
@@ -86,7 +86,7 @@ Hält eine Feuerungsanlage für Öl oder Gas mit einer Feuerungswärmeleistung �
 
 <sup>3</sup> Holzzentralheizungen sind so auszurüsten, dass sie eine ausreichende Wärmeversorgung sicherstellen und der Anforderung gemäss Abs. 1 entsprechen.
 
-###### § 8a[^5] b. Holzfeuerungen bis 70 kW
+###### § 8a[^6] b. Holzfeuerungen bis 70 kW
 
 <sup>1</sup> Holzfeuerungen mit einer Feuerungswärmeleistung bis 70 kW dürfen nur mit trockenem Holzbrennstoff gemäss Anhang 5 Ziff. 31 Abs. 1 LRV betrieben werden.
 
@@ -100,15 +100,17 @@ Hält eine Feuerungsanlage für Öl oder Gas mit einer Feuerungswärmeleistung �
 
 <sup>4</sup> Die Gemeinden kontrollieren bei Holzzentralheizungen alle zwei Jahre die Einhaltung der Grenzwerte gemäss Abs. 3.
 
-###### § 8b[^5] c. Holzfeuerungen über 70 kW und besondere Feuerungen
+<sup>5</sup> Heizkessel für Holzpellets mit einer Feuerungswärmeleistung bis 70 kW, die keinen Wärmespeicher aufweisen, dürfen täglich höchstens dreimal angefeuert werden. Entspricht die Anlage dem Stand der Technik, ist sie einwandfrei gewartet und werden als Brennstoff Normpellets verwendet, dürfen Heizkessel täglich höchstens fünfmal angefeuert werden.[^7]
 
-<sup>1</sup> Die Ausrüstung und der Betrieb von Holzfeuerungen mit einer Feuerungswärmeleistung über 70 kW, die mit Brennstoffen gemäss Anhang 5 Ziff. 31 Abs. 1 Bst. b und c LRV betrieben und automatisch beschickt werden, richten sich nach dem Stand der Technik, wie er insbesondere im Q-Leitfaden der Arbeitsgemeinschaft QM Holzheizwerke, Ausgabe 2011[^1], Anhänge Tabelle 20, zum Ausdruck kommt.
+###### § 8b[^6] c. Holzfeuerungen über 70 kW und besondere Feuerungen
 
-<sup>2</sup> Für Holzfeuerungsanlagen mit einer Feuerungswärmeleistung über 70 kW, in denen naturbelassenes Holz oder Restholz gemäss Anhang 5 Ziff. 31 Abs. 1 Bst. a–c LRV verbrannt wird, gelten für die Einhaltung der in Anhang 3 Ziff. 522 LRV vorgeschriebenen Emissionsgrenzwerte folgende Sanierungsfristen:
+<sup>1</sup> Die Ausrüstung und der Betrieb von Holzfeuerungen mit einer Feuerungswärmeleistung über 70 kW, die mit Brennstoffen gemäss Anhang 5 Ziff. 31 Abs. 1 Bst. b und c LRV betrieben und automatisch beschickt werden, richten sich nach dem Stand der Technik, wie er insbesondere im Q-Leitfaden der Arbeitsgemeinschaft QM Holzheizwerke, Ausgabe 2011[^2], Anhänge Tabelle 20, zum Ausdruck kommt.
 
 <sup>1</sup> Bezugsquelle:
 
 www.qmholzheizwerke.ch . Einsehbar beim kantonalen Amt für Abfall, Wasser, Energie und Luft, Abteilung Lufthygiene.
+
+<sup>2</sup> Für Holzfeuerungsanlagen mit einer Feuerungswärmeleistung über 70 kW, in denen naturbelassenes Holz oder Restholz gemäss Anhang 5 Ziff. 31 Abs. 1 Bst. a–c LRV verbrannt wird, gelten für die Einhaltung der in Anhang 3 Ziff. 522 LRV vorgeschriebenen Emissionsgrenzwerte folgende Sanierungsfristen:
 
 | Feuerungswärmeleistung \* | Sanierungsfristen Naturbelassenes Holz bis | Restholz bis |
 |---|---|---|
@@ -135,9 +137,9 @@ www.qmholzheizwerke.ch . Einsehbar beim kantonalen Amt für Abfall, Wasser, Ener
 
 # D. Lastwagentransporte
 
-###### § 10[^4]
+###### § 10[^5]
 
-<sup>1</sup> Erzeugt die Baustelle einer Anlage, die der Pflicht zur Umweltverträglichkeitsprüfung untersteht, Strassentransportvolumen von mehr als 20 000 m³ , sind die Transporte von Massengütern mit Fahrzeugen auszuführen, die der Abgabekategorie 3 gemäss Anhang 1 der Verordnung vom 6. März 2000 über eine leistungsabhängige Schwerverkehrsabgabe (SVAV)[^6] zugehören.
+<sup>1</sup> Erzeugt die Baustelle einer Anlage, die der Pflicht zur Umweltverträglichkeitsprüfung untersteht, Strassentransportvolumen von mehr als 20 000 m³ , sind die Transporte von Massengütern mit Fahrzeugen auszuführen, die der Abgabekategorie 3 gemäss Anhang 1 der Verordnung vom 6. März 2000 über eine leistungsabhängige Schwerverkehrsabgabe (SVAV)[^8] zugehören.
 
 <sup>2</sup> Fahrzeuge der Abgabekategorie 2 gemäss Anhang 1 SVAV sind nur zugelassen, wenn sie mit einem Partikelfiltersystem nachgerüstet worden sind und zusätzlich die Anforderungen gemäss Anhang 1a SVAV erfüllen.
 
@@ -175,13 +177,13 @@ www.qmholzheizwerke.ch . Einsehbar beim kantonalen Amt für Abfall, Wasser, Ener
 
 <sup>3</sup> Die Behörde ordnet die Sanierung der Anlage an. Sie räumt dafür eine Frist von höchstens zwei Jahren ein.
 
-###### § 14[^4] Korrosionsschutzarbeiten – a. Meldepflicht
+###### § 14[^5] Korrosionsschutzarbeiten – a. Meldepflicht
 
 <sup>1</sup> Wer Korrosionsschutzarbeiten an Objekten im Freien vornimmt, die eine zu sanierende Oberfläche von mehr als 50 m² aufweisen, gibt der Behörde eine Emissionserklärung gemäss Art. 12 LRV ab.
 
 <sup>2</sup> Das Korrosionsschutzunternehmen reicht die Emissionserklärung mindestens 30 Tage vor Beginn der Arbeiten bei der Behörde ein.
 
-###### § 14a[^5] b. Durchführung der Arbeiten
+###### § 14a[^6] b. Durchführung der Arbeiten
 
 <sup>1</sup> Bei meldepflichtigen Arbeiten ist die staubhaltige Abluft zu fassen und einer Entstaubungsanlage zuzuführen.
 
@@ -195,11 +197,11 @@ www.qmholzheizwerke.ch . Einsehbar beim kantonalen Amt für Abfall, Wasser, Ener
 
 <sup>2</sup> Reinigungsarbeiten an Benzinlagertanks ab 500 m³ sind der zuständigen Behörde zu melden.
 
-###### § 16[^4] b. Benzintankstellen
+###### § 16[^5] b. Benzintankstellen
 
 Die Ausrüstung und der Betrieb von Benzintankstellen richten sich nach dem Stand der Technik, wie er insbesondere in der Empfehlung Nr. 22 über den Vollzug bei Gasrückführungssystemen an Benzintankstellen der Schweizerischen Gesellschaft der Lufthygiene-Fachleute (Cercl’Air) zum Ausdruck kommt.
 
-###### § 16a[^5] Anlagen zum Trocknen von Grünfutter
+###### § 16a[^6] Anlagen zum Trocknen von Grünfutter
 
 Bei Anlagen zum Trocknen von Grünfutter dürfen die staubförmigen Emissionen 75 mg/m<sup>3</sup>
 
@@ -223,15 +225,15 @@ nicht überschreiten.
 - a. Verklausungsgefahr in Fliessgewässern,
 - b. Hecken- und Weidepflege in schwer zugänglichem Gebiet.
 
-# G. Landwirtschaft[^5]
+# G. Landwirtschaft[^6]
 
-###### § 17a[^5]
+###### § 17a[^6]
 
 <sup>1</sup> Neue Tierhaltungsanlagen für Schweine und Geflügel sind so zu betreiben, dass die Ammoniakemissionen aus geschlossenen Ställen mit kontrollierter Lüftung 650 kg/Jahr nicht überschreiten.
 
 <sup>2</sup> Bestehende Tierhaltungsanlagen für Schweine und Geflügel sind so zu betreiben, dass die Ammoniakemissionen aus geschlossenen Ställen mit kontrollierter Lüftung 1300 kg/Jahr nicht überschreiten.
 
-# H.[^4] Inkrafttreten
+# H.[^5] Inkrafttreten
 
 ###### § 18
 
@@ -245,11 +247,7 @@ Diese Verordnung tritt am 1. März 2010 in Kraft.
 
 Bestehende Holzzentralheizungen, welche die Anforderungen von § 8 Abs. 3 nicht erfüllen, sind innert vier Jahren zu sanieren. Die Behörde kann im Einzelfall aus Gründen der Verhältnismässigkeit längere Sanierungsfristen gewähren.
 
-###### § 2 b. Holzfeuerungen bis 70 kW
-
-<sup>1</sup> Bestehende Holzfeuerungen bis 70 kW, welche die Emissionsgrenzwerte gemäss § 8 a Abs. 3 überschreiten, sind innert vier Jahren zu sanieren.
-
-<sup>2</sup> Die Frist beginnt mit dem Inkrafttreten der Verordnungsänderung, jedoch nicht vor Ablauf von 20 Jahren ab Inbetriebnahme der Holzfeuerung zu laufen.
+###### § 2[^9]
 
 ###### § 3 Benzintankstellen
 
@@ -259,9 +257,18 @@ Bestehende Benzintankstellen, die den Anforderungen von § 16 nicht genügen, si
 
 Bestehende Tierhaltungsanlagen, welche die Anforderungen von § 17 a Abs. 2 nicht erfüllen, sind innert vier Jahren zu sanieren.
 
-[^1]: OS 65, 10; Begründung siehe ABl 2010, 54.
-[^2]: SR 814.01.
-[^3]: SR 814.318.142.1.
-[^4]: Fassung gemäss RRB vom 13. Januar 2016 (OS 71, 100; ABl 2016-01-22). In Kraft seit 1. Mai 2016.
-[^5]: Eingefügt durch RRB vom 13. Januar 2016 (OS 71, 100; ABl 2016-01-22). In Kraft seit 1. Mai 2016.
-[^6]: SR 641.811.
+# Übergangsbestimmung zur Änderung vom 19. April 2023
+
+(OS 78, 224)
+
+Bestehende Holzzentralheizungen mit einer Feuerungswärmeleistung bis 70 kW, welche die Anforderungen von § 8 a Abs. 3 oder 5 oder die Anforderungen gemäss Anhang 3 Ziff. 523 LRV[^4] nicht erfüllen, sind bis spätestens 31. Mai 2028 zu sanieren.
+
+[^1]: Fassung gemäss RRB vom 19. April 2023 (OS 78, 224; ABl 2023-04-28). In Kraft seit 1. Juli 2023.
+[^2]: OS 65, 10; Begründung siehe ABl 2010, 54.
+[^3]: SR 814.01.
+[^4]: SR 814.318.142.1.
+[^5]: Fassung gemäss RRB vom 13. Januar 2016 (OS 71, 100; ABl 2016-01-22). In Kraft seit 1. Mai 2016.
+[^6]: Eingefügt durch RRB vom 13. Januar 2016 (OS 71, 100; ABl 2016-01-22). In Kraft seit 1. Mai 2016.
+[^7]: Eingefügt durch RRB vom 19. April 2023 (OS 78, 224; ABl 2023-04-28). In Kraft seit 1. Juli 2023.
+[^8]: SR 641.811.
+[^9]: Aufgehoben durch RRB vom 19. April 2023 (OS 78, 224; ABl 2023-04-28). In Kraft seit 1. Juli 2023.
