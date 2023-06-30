@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/151"
 title: "Ordinanza del DFI del 16 dicembre 2016 concernente i livelli massimi per i residui di antiparassitari nei o sui prodotti di origine vegetale e animale (OAOVA)"
 short: "OAOVA"
 lang: "it"
-version: "2022-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/151/20221015/it/xml/fedlex-data-admin-ch-eli-cc-2017-151-20221015-it-xml-4.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/151/20230701/it/xml/fedlex-data-admin-ch-eli-cc-2017-151-20230701-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>concernente i livelli massimi per i residui di antiparassit
 
 (OAOVA)
 
-del 16 dicembre 2016 (Stato 15 ottobre 2022)
+del 16 dicembre 2016 (Stato 1° luglio 2023)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -179,6 +179,10 @@ Le derrate alimentari che non soddisfano i requisiti della modifica del 12 marzo
 
 Le derrate alimentari non conformi alla modifica del 26 settembre 2022 possono essere importate e fabbricate secondo il diritto anteriore fino al 14 aprile 2023 ed essere consegnate ai consumatori fino a esaurimento delle scorte.
 
+###### Art. 13d[^21] Disposizione transitoria della modifica del 31 maggio 2023
+
+Le derrate alimentari non conformi alla modifica del 31 maggio 2023 possono essere importate e fabbricate secondo il diritto anteriore fino al 1° gennaio 2024 ed essere consegnate ai consumatori fino a esaurimento delle scorte.
+
 ###### Art. 14 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 2017.
@@ -191,7 +195,7 @@ Allegato 1
 
 # 1 Nota esplicativa
 
-Si applica la lista dei prodotti di origine vegetale e animale di cui all’allegato I, parte A e parte B, del regolamento (CE) n. 396/2005<sup>[^21]</sup>. I prodotti non elencati in tale lista sono elencati nella tabella del presente allegato.
+Si applica la lista dei prodotti di origine vegetale e animale di cui all’allegato I, parte A e parte B, del regolamento (CE) n. 396/2005<sup>[^22]</sup>. I prodotti non elencati in tale lista sono elencati nella tabella del presente allegato.
 
 # 2 Nota esplicativa sull’allegato I del regolamento (CE) n. 396/2005
 
@@ -213,7 +217,7 @@ Allegato 2
 
 (art. 3 cpv. 3 e 5, 8 cpv. 1 lett. a e 3 lett. c)
 
-# Livelli massimi consentiti per i residui di antiparassitari[^22]
+# Livelli massimi consentiti per i residui di antiparassitari[^23]
 
 Allegato 3
 
@@ -412,5 +416,6 @@ In questa tabella sono elencate combinazioni di sostanza attiva e prodotto per l
 [^18]: Introdotto dal n. I dell’O dell’USAV del 12 mar. 2018, in vigore dal 1° mag. 2018 (RU 2018 1281).
 [^19]: Introdotto dal n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2239).
 [^20]: Introdotto dal n. I dell’O dell’USAV del 26 set. 2022, in vigore dal 15 ott. 2022 (RU 2022 563).
-[^21]: Regolamento (CE) n. 396/2005 del Parlamento europeo e del Consiglio, del 23 febbraio 2005, concernente i livelli massimi di residui di antiparassitari nei o sui prodotti alimentari e mangimi di origine vegetale e animale e che modifica la direttiva 91/414/CEE del Consiglio, GU L 70 del 16.3.2005, pag. 1, modificato da ultimo dal regolamento (UE) n. 2018/1049; GU L 189 del 26.07.2018, pag. 9.
-[^22]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/563 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^21]: Introdotto dal n. I dell’O dell’USAV del 31 mag. 2023, in vigore dal 1° lug. 2023 (RU 2023 289).
+[^22]: Regolamento (CE) n. 396/2005 del Parlamento europeo e del Consiglio, del 23 febbraio 2005, concernente i livelli massimi di residui di antiparassitari nei o sui prodotti alimentari e mangimi di origine vegetale e animale e che modifica la direttiva 91/414/CEE del Consiglio, GU L 70 del 16.3.2005, pag. 1, modificato da ultimo dal regolamento (UE) n. 2018/1049; GU L 189 del 26.07.2018, pag. 9.
+[^23]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2023/289 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
