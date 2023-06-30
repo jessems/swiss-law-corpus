@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordinanza del 25 novembre 1998 sull'organizzazione del Governo e dell'Amministrazione (OLOGA)"
 short: "OLOGA"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20230101/it/xml/fedlex-data-admin-ch-eli-cc-1999-170-20230101-it-xml-11.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20230701/it/xml/fedlex-data-admin-ch-eli-cc-1999-170-20230701-it-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’organizzazione del Governo e dell’Amministrazione
 
 (OLOGA)
 
-del 25 novembre 1998 (Stato 1° gennaio 2023)
+del 25 novembre 1998 (Stato 1° luglio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -976,7 +976,7 @@ Allegato 1
 
 L’Amministrazione federale consta delle seguenti unità amministrative:
 
-| A. | Bundeskanzlei (BK)Chancellerie fédérale (ChF)<br>Cancelleria federale (CaF)<br>Chanzlia federala (ChF) |  |  |  |
+| A. | Bundeskanzlei (BK)<br>Chancellerie fédérale (ChF)<br>Cancelleria federale (CaF)<br>Chanzlia federala (ChF) |  |  |  |
 |---|---|---|---|---|
 |  | **1.** | **Unità amministrative dell’Amministrazione federale** centrale**:** |  |  |
 |  |  | 1.1 | Bundeskanzlei (BK) Chancellerie fédérale (ChF) Cancelleria federale (CaF) Chanzlia federala (ChF) |  |
@@ -1034,7 +1034,7 @@ L’Amministrazione federale consta delle seguenti unità amministrative:
 |  |  | **2.** | **Unità amministrative dell’Amministrazione federale**<br>decentralizzata**:** |  |  |
 |  |  |  | **2.1** | **Unità amministrative senza personalità giuridica autonome sul piano organizzativo:** |  |
 |  |  |  |  | 2.1.1 | *Abrogato* |
-|  |  |  |  | 2.1.2 | Dienst Überwachung Post- und Fernmeldeverkehr (ÜPF) Service Surveillance de la correspondance par poste et télécommunication (SCPT) Servizio Sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni (SCPT) Servetsch da surveglianza dal traffic da posta e da telecommunicaziun (STPT) |
+|  |  |  |  | 2.1.2 | Dienst Überwachung Post- und Fernmeldeverkehr (ÜPF) Service Surveillance de la correspondance par poste et télécommunication (SCPT) Servizio Sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni (SCPT) Servetsch Surveglianza da la correspundenza postala e dal traffic da telecommunicaziun (SCPT) |
 |  |  |  |  | 2.1.3 | Kommission zur Verhütung von Folter Commission de prévention de la torture Commissione per la prevenzione della tortura Cumissiun per la prevenziun cunter la tortura |
 |  |  |  | **2.2** | **Enti, istituti e fondazioni autonomi sul piano giuridico:** |  |
 |  |  |  |  | 2.2.1 | Schweizerisches Institut für Rechtsvergleichung (SIR) Institut suisse de droit comparé (ISDC) Istituto svizzero di diritto comparato (ISDC) Institut svizzer da dretg cumparativ (ISDC) |
@@ -1199,7 +1199,7 @@ Allegato 3
 
 # Attribuzione delle unità rese autonome al dipartimento con il più stretto legame ed esercizio congiunto con l’AFF dei diritti del proprietario
 
-| Unità resa autonoma | Dipartimento con il più stretto legame con l’unità resa autonoma e unità amministrativa competente | Esercizio congiunto dei diritti del proprietario |
+| Unità resa autonoma | Dipartimento con il più stretto legame con l’unità resa autonoma e unità amministrativa competente | Esercizio congiunto <br>dei diritti del proprietario |
 |---|---|---|
 | MNS | DFI (SG) |  |
 | Pro Helvetia | DFI (SG) |  |
@@ -1212,10 +1212,9 @@ Allegato 3
 | Settore dei PF | DEFR (SG) | DFF (AFF) |
 | SUFFP | DEFR (SG) |  |
 | ASRE | DEFR (SECO) | DFF (AFF) |
-| SIFEM SA | DEFR (SECO) |  |
-| Identitas SA | DFI (USAV) / DEFR (SG) |  |
+| SIFEM SA | DEFR (SECO) | DFF (AFF) |
+| Identitas AG | DFI (SG) / DEFR (SG) |  |
 | Innosuisse | DEFR (SG) |  |
-| BGRB Holding SA | DDPS (SG) | DFF (AFF) |
 | RUAG MRO Holding SA | DDPS (SG) | DFF (AFF) |
 | RUAG International Holding SA | DFF (AFF) | DDPS (SG) |
 | Swisscom SA | DATEC (SG) | DFF (AFF) |
@@ -1223,7 +1222,7 @@ Allegato 3
 | FFS SA | DATEC (SG) | DFF (AFF) |
 | Skyguide | DATEC (SG) / DDPS (SG) | DFF (AFF) |
 | IFSN | DATEC (SG) |  |
-| Servizio di assegnazione delle tracce | DATEC (SG) |  |
+| Servizio di assegnazione <br>delle tracce | DATEC (SG) |  |
 
 [^1]: RS 172.010
 [^2]: RS 172.220.1

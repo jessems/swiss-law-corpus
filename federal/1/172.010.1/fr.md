@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordonnance du 25 novembre 1998 sur l'organisation du gouvernement et de l'administration (OLOGA)"
 short: "OLOGA"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-1999-170-20230101-fr-xml-11.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-1999-170-20230701-fr-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’organisation du gouvernement et de l’administration
 
 (OLOGA)
 
-du 25 novembre 1998 (État le 1<sup>er</sup> janvier 2023)
+du 25 novembre 1998 (État le 1<sup>er</sup> juillet 2023)
 
 Le Conseil fédéral suisse,
 
@@ -232,9 +232,9 @@ Un dépassement se justifie notamment dans les cas suivants:
 L’acte d’institution doit notamment:
 
 - a. justifier la nécessité d’instituer la commission et définir de manière détaillée sa mission;
-- b.[^21] ...
+- b.[^21] …
 - c.[^22] indiquer le nombre de membres que compte la commission et, le cas échéant, pour quelles raisons le nombre maximal de membres prévu par la loi a été dépassé;
-- d.[^23] ...
+- d.[^23] …
 - e. régler l’organisation de la commission;
 - f. fixer la manière dont la commission rendra compte de ses activités et informera le public;
 - g. fixer les règles de confidentialité;
@@ -368,7 +368,7 @@ L’annuaire contient les données suivantes sur les personnes visées à l’al
 - f.[^48] liens d’intérêts;
 - g.[^49] canton selon l’adresse de correspondance.
 
-<sup>3</sup> ...[^50]
+<sup>3</sup> …[^50]
 
 <sup>4</sup> Les données sont accessibles en ligne dès que la personne est nommée membre de la commission et jusqu’à ce qu’elle quitte la commission.
 
@@ -465,7 +465,7 @@ Pour déterminer le montant de l’indemnité, les commissions de suivi du march
 
 Les membres des commissions extraparlementaires sont indemnisés selon les seuls montants applicables à leur commission. Ils ne reçoivent aucune autre indemnité pour toutes les activités qui sont liées à leur mandat.
 
-## Section 2 ...
+## Section 2 …
 
 ###### Art. 9 à 10c[^61]
 
@@ -908,7 +908,7 @@ Les départements et la Chancellerie fédérale se donnent chacun un règlement 
 Les instructions et les documents auxiliaires portent notamment sur:
 
 - a. la préparation des affaires du Conseil fédéral;
-- b.[^96] ...
+- b.[^96] …
 - c. l’établissement des messages et des rapports du Conseil fédéral aux Chambres fédérales;
 - d. la préparation et l’établissement d’actes législatifs fédéraux;
 - e. les principes de l’attribution des compétences décisionnelles au niveau adéquat;
@@ -933,11 +933,11 @@ Les instructions et les documents auxiliaires portent notamment sur:
 
 <sup>3</sup> Les décisions doivent être communiquées au Ministère public de la Confédération et aux départements concernés.[^102]
 
-## Section 3 ...
+## Section 3 …
 
 ###### Art. 32[^103]
 
-## Section 4 ...
+## Section 4 …
 
 ###### Art. 33[^104]
 
@@ -1037,7 +1037,7 @@ L’administration fédérale se compose des unités suivantes:
 |  |  | **2.** | **Unités de l’administration fédérale**décentralisée**:** |  |  |
 |  |  |  | **2.1** | **Unités administratives sans personnalité juridique devenues autonomes sur le plan organisationnel:** |  |
 |  |  |  |  | 2.1.1 | *abrogé* |
-|  |  |  |  | 2.1.2 | Dienst Überwachung Post- und Fernmeldeverkehr (ÜPF) Service Surveillance de la correspondance par poste et télécommunication (SCPT) Servizio Sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni (SCPT) Servetsch da surveglianza dal traffic da posta e da telecommunicaziun (STPT) |
+|  |  |  |  | 2.1.2 | Dienst Überwachung Post- und Fernmeldeverkehr (ÜPF) Service Surveillance de la correspondance par poste et télécommunication (SCPT) Servizio Sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni (SCPT) Servetsch Surveglianza da la correspundenza postala e dal traffic da telecommunicaziun (SCPT) |
 |  |  |  |  | 2.1.3 | Kommission zur Verhütung von Folter Commission de prévention de la torture Commissione per la prevenzione della tortura Cumissiun per la prevenziun cunter la tortura |
 |  |  |  | **2.2** | **Corporations, établissements et fondations devenus juridiquement autonomes:** |  |
 |  |  |  |  | 2.2.1 | Schweizerisches Institut für Rechtsvergleichung (SIR) Institut suisse de droit comparé (ISDC) Istituto svizzero di diritto comparato (ISDC) Institut svizzer da dretg cumparativ (ISDC) |
@@ -1115,7 +1115,7 @@ L’administration fédérale se compose des unités suivantes:
 |  |  |  |  | 2.2.9 | Eidgenössische Materialprüfungs- und Forschungsanstalt (EMPA) Laboratoire fédéral d’essai des matériaux et de recherche (EMPA) Laboratorio federale di prova dei materiali e di ricerca (EMPA) Institut federal da controlla da material e da perscrutaziun (EMPA) |
 |  |  |  |  | 2.2.10 | Eidgenössische Anstalt für Wasserversorgung, Abwasserreinigung und Gewässerschutz (EAWAG) Institut fédéral pour l’aménagement, l’épuration et la protection des eaux (EAWAG) Istituto federale per l’approvvigionamento, la depurazione e la protezione delle acque (EAWAG) Institut federal per provediment, serenaziun e protecziun da las auas (EAWAG) |
 |  |  |  |  | 2.2.11 | Schweizerische Agentur für Innovationsförderung (Innosuisse) Agence suisse pour l’encouragement de l’innovation (Innosuisse) Agenzia svizzera per la promozione dell’innovazione (Innosuisse) Agentura svizra per la promoziun da l’innovaziun (Innosuisse) |
-|  |  |  | **2.3** | **Sociétés anonymes dans lesquelles la Confédération détient une participation majoritaire :** |  |
+|  |  |  | **2.3** | **Sociétés anonymes dans lesquelles la Confédération détient une participation majoritaire:** |  |
 |  |  |  |  | 2.3.1 | Swiss Investment Fund for Emerging Markets (SIFEM AG) Swiss Investment Fund for Emerging Markets (SIFEM SA) Swiss Investment Fund for Emerging Markets (SIFEM SA) Swiss Investment Fund for Emerging Markets (SIFEM SA) |
 
 |  | VII. | Eidgenössisches Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) Département fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC) Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC) Departament federal per ambient, traffic, energia e communicaziun (DATEC) |  |  |  |
@@ -1198,9 +1198,9 @@ Annexe 3
 
 (art. 24*a*, al. 2 et 3)
 
-# Rattachement des entités devenues autonomes <br>au département ayant le lien le plus étroit avec elles <br>et exercice des droits du propriétaire avec l’AFF
+# Rattachement des entités devenues autonomes au département ayant le lien le plus étroit avec elles et exercice des droits du propriétaire avec l’AFF
 
-| Entité devenue autonome | Département ayant le lien <br>le plus étroit avec l’entité <br>et unité administrative responsable | Exercice en commun des droits <br>du propriétaire |
+| Entité devenue autonome | Département ayant le lien <br>le plus étroit avec l’entité <br>et unité administrative responsable | Exercice en commun <br>des droits du propriétaire |
 |---|---|---|
 | MNS | DFI (SG) |  |
 | Pro Helvetia | DFI (SG) |  |
@@ -1213,18 +1213,17 @@ Annexe 3
 | Domaine des EPF | DEFR (SG) | DFF (AFF) |
 | HEFP | DEFR (SG) |  |
 | ASRE | DEFR (SECO) | DFF (AFF) |
-| SIFEM SA | DEFR (SECO) |  |
-| Identitas SA | DFI (OSAV) / DEFR (SG) |  |
+| SIFEM SA | DEFR (SECO) | DFF (AFF) |
+| Identitas AG | DFI (SG) / DEFR (SG) |  |
 | Innosuisse | DEFR (SG) |  |
-| BGRB Holding SA | DDPS (SG) | DFF (AFF) |
 | RUAG MRO Holding SA | DDPS (SG) | DFF (AFF) |
 | RUAG International Holding SA | DFF (AFF) | DDPS (SG) |
 | Swisscom SA | DETEC (SG) | DFF (AFF) |
 | La Poste Suisse SA | DETEC (SG) | DFF (AFF) |
 | CFF SA | DETEC (SG) | DFF (AFF) |
-| Skyguide | DETEC (SG), DDPS (SG) | DFF (AFF) |
+| Skyguide | DETEC (SG) / DDPS (SG) | DFF (AFF) |
 | IFSN | DETEC (SG) |  |
-| Service d’attribution <br>des sillons | DETEC (SG) |  |
+| Service d’attribution des sillons | DETEC (SG) |  |
 
 [^1]: RS 172.010
 [^2]: RS 172.220.1
