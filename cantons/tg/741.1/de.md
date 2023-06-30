@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "741.1"
 title: "Gesetz über die Strassenverkehrsabgaben"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/741.1/versions/2225/show_as_json"
+version: "2023-07-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/741.1/versions/2685/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18472"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Strassenverkehrsabgaben
 
 (SVAG)
 
-vom 16.08.2006 (Stand 01.01.2011)
+vom 16.08.2006 (Stand 01.07.2023)
 
 # 1. Strassenverkehrsabgaben
 
@@ -66,10 +66,10 @@ vom 16.08.2006 (Stand 01.01.2011)
   -  bis 450 cm³ Hubraum
   -  Zuschlag für jede weitere volle oder angebrochene 200 cm³
 - 4. Transportanhänger an Motorwagen und gewerblichen Motoreinachsern
-  -  bis 1 000 kg Gesamtgewicht
-  -  1 001 bis 2 500 kg Gesamtgewicht
-  -  2 501 bis 5 000 kg Gesamtgewicht
-  -  über 5 000 kg Gesamtgewicht
+  -  bis 1'000 kg Gesamtgewicht
+  -  1'001 bis 2'500 kg Gesamtgewicht
+  -  2'501 bis 5'000 kg Gesamtgewicht
+  -  über 5'000 kg Gesamtgewicht
 
 ## 2.3. Pauschale Steuer
 
@@ -84,26 +84,26 @@ vom 16.08.2006 (Stand 01.01.2011)
 - 1. Motorfahrräder, Elektromotorfahrräder
 - 2. Kleinmotorräder, Elektromotorräder
 - 3. gewerbliche Arbeitsmaschinen
-  -  bis 3 500 kg Gesamtgewicht
-  -  über 3 500 kg Gesamtgewicht
+  -  bis 3'500 kg Gesamtgewicht
+  -  über 3'500 kg Gesamtgewicht
 - 4. gewerbliche Arbeitskarren
-  -  bis 2 500 kg Gesamtgewicht
-  -  2 501 bis 5 000 kg Gesamtgewicht
-  -  über 5 000 kg Gesamtgewicht
+  -  bis 2'500 kg Gesamtgewicht
+  -  2'501 bis 5'000 kg Gesamtgewicht
+  -  über 5'000 kg Gesamtgewicht
 - 5. gewerbliche Motorkarren
-  -  bis 3 500 kg Gesamtgewicht
-  -  über 3 500 kg Gesamtgewicht
+  -  bis 3'500 kg Gesamtgewicht
+  -  über 3'500 kg Gesamtgewicht
 - 6. gewerbliche Motoreinachser
 - 7. Anhänger an Kleinmotorrädern
 - 8. Motorradanhänger
 - 9. Wohn- und Sportgeräteanhänger
 - 10. Schaustelleranhänger
 - 11. gewerbliche Arbeitsanhänger
-  -  bis 1 500 kg Gesamtgewicht
-  -  über 1 500 kg Gesamtgewicht
+  -  bis 1'500 kg Gesamtgewicht
+  -  über 1'500 kg Gesamtgewicht
 - 12. landwirtschaftliche Motorfahrzeuge
 - 13. landwirtschaftliche Motoreinachser mit Anhänger, Arbeitskarren
-- 14. landwirtschaftliche Anhänger über 1 500 kg
+- 14. landwirtschaftliche Anhänger über 1'500 kg
 - 15. Händlerschilder
   -  für Motorräder und Kleinmotorräder
   -  für Motorwagen
@@ -119,8 +119,8 @@ vom 16.08.2006 (Stand 01.01.2011)
 
 - 1. Motorräder, Kleinmotorräder und dreirädrige Fahrzeuge
 - 2. Motorwagen
-  -  bis 3 500 kg Gesamtgewicht
-  -  über 3 500 kg Gesamtgewicht
+  -  bis 3'500 kg Gesamtgewicht
+  -  über 3'500 kg Gesamtgewicht
   -  Anhänger
 
 ## 2.4. Besondere Bestimmungen
@@ -173,15 +173,15 @@ vom 16.08.2006 (Stand 01.01.2011)
 
 <sup>1</sup> Von der Steuer befreit sind:
 
-- 1. der Kanton, die Feuerwehren und der Bund für ihre Dienstfahrzeuge;
-- 2. Halterinnen oder Halter von ausschliesslich im öffentlichen, fahrplanmässigen Linienverkehr verwendeten Motorfahrzeugen und Anhängern für die entsprechenden Fahrzeuge.
+- 1. \* der Kanton, die Feuerwehren, der Zivilschutz und der Bund für ihre Dienstfahrzeuge
+- 2. Halterinnen oder Halter von ausschliesslich im öffentlichen, fahrplanmässigen Linienverkehr verwendeten Motorfahrzeugen und Anhängern für die entsprechenden Fahrzeuge
 
 <sup>2</sup> Der Kanton kann Halterinnen oder Halter im Einzelfall von der Steuer befreien oder die entsprechenden Ansätze reduzieren, wenn
 
-- 1. sie behindert sind;
-- 2. sie regelmässig behinderte Personen transportieren;
-- 3. ihre Fahrzeuge nur teilweise im öffentlichen, fahrplanmässigen Verkehr eingesetzt werden;
-- 4. ihre Fahrzeuge in verselbständigten Betrieben des Kantons eingesetzt werden;
+- 1. sie behindert sind,
+- 2. sie regelmässig behinderte Personen transportieren,
+- 3. ihre Fahrzeuge nur teilweise im öffentlichen, fahrplanmässigen Verkehr eingesetzt werden,
+- 4. ihre Fahrzeuge in verselbständigten Betrieben des Kantons eingesetzt werden,
 - 5. ihre Fahrzeuge ausschliesslich für Aufgaben der Rettungsdienste verwendet werden.
 
 ###### § 13a \* Verlust der Bonusgewährung oder der Steuerbefreiung
@@ -202,7 +202,7 @@ vom 16.08.2006 (Stand 01.01.2011)
 
 ###### § 15 Grundsatz
 
-<sup>1</sup> Vom Bruttoertrag der Verkehrssteuern gehen nach Abzug der Bezugsaufwendungen 15 % an die Gemeinden, der Rest an den Kanton.
+<sup>1</sup> Vom Bruttoertrag der Verkehrssteuern gehen nach Abzug der Bezugsaufwendungen 23 % an die Gemeinden, der Rest an den Kanton. \*
 
 <sup>2</sup> Der Abzug für die Bezugsaufwendungen beträgt 1 % des Bruttoertrages.
 
@@ -218,13 +218,13 @@ vom 16.08.2006 (Stand 01.01.2011)
 
 <sup>1</sup> Der Kantonsanteil gemäss § 15 Abs. 1 wird verwendet für
 
-- 1. den Bau und Unterhalt von Strassen und Wegen des Kantons;
-- 2. die Kosten der Verkehrspolizei, für Verkehrssicherheits- und Unfallverhütungsmassnahmen;
-- 3. verkehrsbedingte Massnahmen im Umweltschutzbereich.
+- 1. den Bau und Unterhalt von Strassen und Wegen des Kantons
+- 2. die Kosten der Verkehrspolizei, für Verkehrssicherheits- und Unfallverhütungsmassnahmen
+- 3. verkehrsbedingte Massnahmen im Umweltschutzbereich
 
 <sup>2</sup> Die Zuteilung erfolgt mit dem Staatsvoranschlag und der Staatsrechnung.
 
-# 4. Straf-, Übergangs- und Schlussbestimmungen
+# 4. Strafbestimmungen \*
 
 ###### § 18 Strafbestimmung
 
@@ -235,17 +235,7 @@ vom 16.08.2006 (Stand 01.01.2011)
 
 <sup>2</sup> Bei Steuerhinterziehung beträgt die Busse in der Regel das Fünf- bis Zehnfache des hinterzogenen Betrages.
 
-###### § 19 Aufhebung bisherigen Rechtes
-
-<sup>1</sup> Die Vollziehungsverordnung des Regierungsrates vom 28. Dezember 1932 zum Bundesgesetz vom 15. März 1932 und zur eidgenössischen Vollziehungsverordnung vom 25. November 1932 über den Motorfahrzeug- und Fahrradverkehr wird aufgehoben.
-
-###### § 20 Übergangsbestimmung
-
-<sup>1</sup> Der Gemeindeanteil gemäss § 15 Abs. 1 wird erstmals im auf das Jahr der Inkraftsetzung dieses Gesetzes folgenden Jahr ausbezahlt.
-
-###### § 21 Inkrafttreten
-
-<sup>1</sup> Dieses Gesetz tritt auf einen durch den Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^1].
+###### § 19–21 \* …
 
 ABl. 34/2006
 
@@ -259,7 +249,11 @@ ABl. 34/2006
 | § 12 | 07.07.2010 | 01.01.2011 | geändert | 28/2010 |
 | § 12a | 07.07.2010 | 01.01.2011 | eingefügt | 28/2010 |
 | § 12b | 07.07.2010 | 01.01.2011 | eingefügt | 28/2010 |
+| § 13 Abs. 1, 1. | 15.02.2023 | 01.07.2023 | geändert | 8/2023 |
 | § 13a | 07.07.2010 | 01.01.2011 | eingefügt | 28/2010 |
 | § 13b | 07.07.2010 | 01.01.2011 | eingefügt | 28/2010 |
-
-[^1]: In Kraft gesetzt auf den 1. Januar 2007.
+| § 15 Abs. 1 | 15.02.2023 | 01.07.2023 | geändert | 8/2023 |
+| Titel 4. | 15.02.2023 | 01.07.2023 | geändert | 8/2023 |
+| § 19 | 15.02.2023 | 01.07.2023 | aufgehoben | 8/2023 |
+| § 20 | 15.02.2023 | 01.07.2023 | aufgehoben | 8/2023 |
+| § 21 | 15.02.2023 | 01.07.2023 | aufgehoben | 8/2023 |
