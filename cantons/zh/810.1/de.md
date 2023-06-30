@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "810.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2023-05-01"
-source: "https://www.lexfind.ch/tolv/230087/de"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/230932/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22315"
 format: "pdf"
 ---
@@ -600,6 +600,12 @@ nach den Umständen zumutbar ist. Der Regierungsrat kann in einer Verordnung den
 Gemeinwesen untragbaren Ausmass übersteigen. Die Spitäler der
 hochspezialisierten Versorgung und die Universität werden angehört.
 
+Sterbehilfe
+
+§ 38 a.31 Bewohnerinnen und Bewohner einer von einer Gemeinde
+betriebenen oder beauftragten Institution gemäss § 35 Abs. 2 lit. b können in deren Räumlichkeiten auf eigene Kosten Sterbehilfe in Anspruch
+nehmen.
+
 Patientendokumentation
 
 § 39. In den Institutionen des Gesundheitswesens werden Patientendokumentationen gemäss § 13 geführt. Für Institutionen im Geltungsbereich des Patientinnen- und Patientengesetzes5 gelten die entsprechenden Vorschriften jenes Gesetzes.
@@ -621,10 +627,6 @@ Rettungswesen
 Rettungswesen. Sie können diese Aufgabe Dritten übertragen.
 2 Die Direktion kann Organisations- und Qualitätsvorschriften
 sowie Einsatzrichtlinien erlassen oder entsprechende Verbandsrichtlinien verbindlich erklären.
-3 Sie stellt die Vermittlung der Krankentransportdienste und die
-Alarmierung der Rettungsdienste durch eine oder mehrere vernetzte
-Alarmzentralen sicher. Sie beschafft und unterhält die für Grossereignisse notwendige Ausrüstung. Sie kann entsprechende Einrichtungen
-selbst betreiben oder Dritten Leistungsaufträge erteilen.
 
 14
 
@@ -632,6 +634,10 @@ Gesundheitsgesetz (GesG)
 
 810.1
 
+3 Sie stellt die Vermittlung der Krankentransportdienste und die
+Alarmierung der Rettungsdienste durch eine oder mehrere vernetzte
+Alarmzentralen sicher. Sie beschafft und unterhält die für Grossereignisse notwendige Ausrüstung. Sie kann entsprechende Einrichtungen
+selbst betreiben oder Dritten Leistungsaufträge erteilen.
 4 Die zuständigen Alarmzentralen vermitteln die Krankentransportdienste und alarmieren die Rettungsdienste. Sie sind gegenüber
 den Rettungsdiensten weisungsberechtigt.
 
@@ -655,11 +661,6 @@ Daten erheben.
 § 48. 1 Der Kanton und die Gemeinden bekämpfen den Sucht- Bekämpfung
 des Suchtmittelmittelmissbrauch.
 missbrauchs
-2 Die Plakatwerbung oder andere weiträumig wahrnehmbare Werbung für Tabak, Alkohol und andere Suchtmittel mit vergleichbarem
-Gefährdungspotenzial ist verboten auf öffentlichem Grund sowie in
-öffentlichen Gebäuden. Vom Verbot ausgenommen sind:
-a. Anschriften und Schilder von Betrieben,
-b. Werbung direkt in und an den Verkaufsstellen,
 
 1. 7. 23 - 121
 
@@ -669,6 +670,11 @@ b. Werbung direkt in und an den Verkaufsstellen,
 
 Gesundheitsgesetz (GesG)
 
+2 Die Plakatwerbung oder andere weiträumig wahrnehmbare Werbung für Tabak, Alkohol und andere Suchtmittel mit vergleichbarem
+Gefährdungspotenzial ist verboten auf öffentlichem Grund sowie in
+öffentlichen Gebäuden. Vom Verbot ausgenommen sind:
+a. Anschriften und Schilder von Betrieben,
+b. Werbung direkt in und an den Verkaufsstellen,
 c. Hinweise auf Anlässe zur Verkaufsförderung für Bier, Wein sowie
 andere Getränke, die weniger als 15 Prozent vergorenen Alkohol
 enthalten,
@@ -688,6 +694,7 @@ noch nicht erreicht haben, mit dem Abschluss von Scheingeschäften
 betrauen.17
 8 Der Kanton sorgt zusammen mit den Gemeinden für ein Netz von
 Suchtpräventionsstellen. Er unterstützt Therapieangebote sowie Massnahmen Dritter zur Prävention, Therapie und Schadensminderung.
+
 Anleitung in
 Schulen
 
@@ -705,6 +712,13 @@ Allgemeinen
 § 50.26 1 Schulen, an denen die Schulpflicht erfüllt werden kann,
 ergreifen Massnahmen zur Prävention und ärztlichen Überwachung
 ihrer schulpflichtigen Schülerinnen und Schüler.
+
+16
+
+Gesundheitsgesetz (GesG)
+
+810.1
+
 2 Sie sorgen für die Beratung in Impffragen und die Erfüllung der
 Aufgaben nach Art. 21 Abs. 1 des Bundesgesetzes vom 28. September
 2012 über die Bekämpfung übertragbarer Krankheiten des Menschen
@@ -713,12 +727,6 @@ die nach Art. 21 Abs. 2 EpG kostenlos angeboten werden.
 3 Sie bezeichnen eine Schulärztin oder einen Schularzt. Diese oder
 dieser unterstützt die Schulen bei der Erfüllung der Aufgaben nach
 Abs. 1 und 2 sowie § 54 b. Die freie Arztwahl ist gewährleistet.
-
-16
-
-Gesundheitsgesetz (GesG)
-
-810.1
 
 § 51. 1 Die Gemeinden sorgen für die regelmässige zahnärztliche b. ZahnUntersuchung und Behandlung der in der Gemeinde wohnhaften schul- medizinische
 pflichtigen Kinder. Sie können die Massnahmen auf die vor- und nach- Gesundheit
@@ -744,12 +752,6 @@ und weiteres
 und Gesundheitsfachpersonen mit Arzneimitteln, Medizinprodukten Material
 und weiterem für die Gesundheitsversorgung erforderlichem Material
 sicher.
-2 Er kann die Institutionen des Gesundheitswesens und die selbstständig tätigen Medizinalpersonen und Gesundheitsfachpersonen verpflichten, auf eigene Kosten angemessene Vorsorgeleistungen im Sinne
-von Abs. 1 zu erbringen. Die Direktion überwacht die Einhaltung der
-Vorgaben. Die Verordnung regelt die Einzelheiten.
-3 Verpflichtet der Kanton Institutionen des Gesundheitswesens und
-selbstständig tätige Medizinalpersonen und Gesundheitsfachpersonen
-zu weitergehenden Vorsorgeleistungen, übernimmt er 100% der ungedeckten Kosten.
 
 1. 7. 23 - 121
 
@@ -758,6 +760,13 @@ zu weitergehenden Vorsorgeleistungen, übernimmt er 100% der ungedeckten Kosten.
 810.1
 
 Gesundheitsgesetz (GesG)
+
+2 Er kann die Institutionen des Gesundheitswesens und die selbstständig tätigen Medizinalpersonen und Gesundheitsfachpersonen verpflichten, auf eigene Kosten angemessene Vorsorgeleistungen im Sinne
+von Abs. 1 zu erbringen. Die Direktion überwacht die Einhaltung der
+Vorgaben. Die Verordnung regelt die Einzelheiten.
+3 Verpflichtet der Kanton Institutionen des Gesundheitswesens und
+selbstständig tätige Medizinalpersonen und Gesundheitsfachpersonen
+zu weitergehenden Vorsorgeleistungen, übernimmt er 100% der ungedeckten Kosten.
 
 2. Abschnitt: Bekämpfung übertragbarer Krankheiten25
 Allgemeines
@@ -790,15 +799,6 @@ c. Sie teilen den für den Vollzug des Epidemiengesetzes zuständigen
 kantonalen Behörden zwecks Bekämpfung von nach Art. 12 Abs. 6
 EpG meldepflichtigen übertragbaren Krankheiten auf Anfrage
 Daten nach Art. 59 Abs. 2 EpG mit.
-2 Zum Zweck gemäss Abs. 1 lit. c können die kantonalen Vollzugsbehörden den verantwortlichen Personen der Institutionen mitteilen,
-dass eine auszubildende, betreute oder beschäftigte Person Krankheitserreger übertragen kann oder ansteckungsgefährdet ist.
-
-Laboruntersuchungen
-
-§ 54 c.25 1 Die Direktion kann die Universität Zürich und das Universitätsspital Zürich, ausnahmsweise auch andere Institutionen, verpflichten, Laboruntersuchungen zur Feststellung von übertragbaren
-Krankheiten durchzuführen. Der Regierungsrat regelt die Einzelheiten.
-2 Der Kanton trägt die Kosten für angeordnete Untersuchungen,
-soweit sie nicht anderweitig gedeckt sind.
 
 18
 
@@ -806,6 +806,14 @@ Gesundheitsgesetz (GesG)
 
 810.1
 
+2 Zum Zweck gemäss Abs. 1 lit. c können die kantonalen Vollzugsbehörden den verantwortlichen Personen der Institutionen mitteilen,
+dass eine auszubildende, betreute oder beschäftigte Person Krankheitserreger übertragen kann oder ansteckungsgefährdet ist.
+
+§ 54 c.25 1 Die Direktion kann die Universität Zürich und das Uni- Laborversitätsspital Zürich, ausnahmsweise auch andere Institutionen, ver- untersuchungen
+pflichten, Laboruntersuchungen zur Feststellung von übertragbaren
+Krankheiten durchzuführen. Der Regierungsrat regelt die Einzelheiten.
+2 Der Kanton trägt die Kosten für angeordnete Untersuchungen,
+soweit sie nicht anderweitig gedeckt sind.
 § 54 d.25 1 Die Direktion kann Institutionen des Gesundheitswesens Mitwirkungszur Mitwirkung bei Vorbereitungsmassnahmen nach Art. 8 EpG ver- pflichten von
 Gesundheitspflichten.
 fachpersonen
@@ -827,24 +835,29 @@ wo die oder der Verstorbene den letzten Wohnsitz hatte.
 und die Leiche nicht an den ausserkantonalen Wohnort überführt
 wird, erfolgt die Bestattung auf dem Friedhof der Gemeinde, wo der
 Tod eingetreten oder die Leiche aufgefunden worden ist.
-3 Auf Wunsch der oder des Verstorbenen oder der Angehörigen
-kann die Bestattung auch in einer anderen Gemeinde erfolgen, sofern
-diese zustimmt.
-4 Bei Kremationen ist die Leichenasche in einer Urne zu sammeln.
-Die Angehörigen der verstorbenen Person verfügen darüber im Rahmen der Schicklichkeit.
-§ 56. 1 Die Bestattung erfolgt in der Wohngemeinde unentgeltlich. Kostenregelung
-2 Für Bestattungen ausserhalb der Wohngemeinde kann den Personen, die um die auswärtige Bestattung ersucht haben, oder den Erben
-Rechnung gestellt werden.
-3 An Bestattungen ausserhalb der Wohngemeinde leistet die Wohngemeinde eine vom Regierungsrat festzusetzende Vergütung.
 
 1. 7. 23 - 121
 
 19
 
 810.1
-Grabanspruch
 
 Gesundheitsgesetz (GesG)
+
+3 Auf Wunsch der oder des Verstorbenen oder der Angehörigen
+kann die Bestattung auch in einer anderen Gemeinde erfolgen, sofern
+diese zustimmt.
+4 Bei Kremationen ist die Leichenasche in einer Urne zu sammeln.
+Die Angehörigen der verstorbenen Person verfügen darüber im Rahmen der Schicklichkeit.
+
+Kostenregelung
+
+§ 56. 1 Die Bestattung erfolgt in der Wohngemeinde unentgeltlich.
+2 Für Bestattungen ausserhalb der Wohngemeinde kann den Personen, die um die auswärtige Bestattung ersucht haben, oder den Erben
+Rechnung gestellt werden.
+3 An Bestattungen ausserhalb der Wohngemeinde leistet die Wohngemeinde eine vom Regierungsrat festzusetzende Vergütung.
+
+Grabanspruch
 
 § 57. Die Gemeinden stellen auf den Friedhöfen genügend Grabplätze für Erd- und Urnenbestattungen zur Verfügung.
 
@@ -870,11 +883,15 @@ oder illegale Bekanntmachungen zu beseitigen.
 3 Die Befugnisse nach Abs. 2 lit. a stehen in ihrem Aufsichtsbereich
 auch den Gemeinden und den Bezirksbehörden zu.
 
-Bezirksärztinnen
-und -ärzte
+20
 
-§ 60.26 1 Die Direktion ernennt Bezirksärztinnen und Bezirksärzte
+Gesundheitsgesetz (GesG)
+
+810.1
+
+§ 60.26 1 Die Direktion ernennt Bezirksärztinnen und Bezirksärzte Bezirksärztinnen
 und deren Stellvertretungen. Sie ist für ihre Fortbildung zuständig.
+und -ärzte
 2 Bezirksärztinnen und Bezirksärzte
 a. führen Aufgaben nach dem Epidemiengesetz durch,
 b. beraten die Gemeindebehörden,
@@ -884,15 +901,7 @@ Bezirksärzte hoheitlich.
 4 Die Direktion kann Gemeinden, die eigene amtsärztliche Dienste
 unterhalten, einzelnen Spitälern oder dem Institut für Rechtsmedizin der
 Universität Zürich Aufgaben nach Abs. 2 übertragen.
-
-20
-
-Gesundheitsgesetz (GesG)
-
-810.1
-
 5 Sie kann Bezirkszahnärztinnen und Bezirkszahnärzte und Bezirkstierärztinnen und Bezirkstierärzte sowie deren Stellvertretungen ernennen. Abs. 2 lit. b und c, Abs. 3 und 4 gelten sinngemäss.
-
 § 60 a.25 Dem Lauf der Rekursfrist und der Einreichung eines Re- Entzug der
 kurses gegen die Anordnung von Massnahmen nach Art. 33–38 EpG aufschiebenden
 kommt keine aufschiebende Wirkung zu, sofern die anordnende Stelle Wirkung
@@ -906,12 +915,6 @@ b.
 c.
 
 d.
-
-e.
-
-f.
-g.
-h.
 
 § 61. 1 Mit Busse bis Fr. 50 000 wird bestraft, wer vorsätzlich
 Busse
@@ -928,24 +931,25 @@ dies unsachlich oder in einer Weise bekannt macht, die zu Täuschungen Anlass gi
 eine befristete selbstständige Tätigkeit im Sinne von Art. 5 des
 bilateralen Abkommens vom 21. Juni 1999 über die Freizügigkeit12
 ohne vorgängige Anzeige bei der Direktion oder vor der Mitteilung durch die Direktion gemäss § 9 Abs. 3 aufnimmt,
-als Inhaberin oder Inhaber einer ausserkantonalen Berufsausübungsbewilligung ohne vorgängige Anzeige bei der Direktion
-oder vor der Mitteilung durch die Direktion gemäss § 9 Abs. 3 die
-selbstständige Tätigkeit aufnimmt,
-ohne Bewilligung unselbstständig Tätige oder Vertreterinnen und
-Vertreter bewilligungspflichtige Tätigkeiten ausüben lässt,
-unselbstständig Tätigen Verrichtungen überträgt, die deren berufliche Qualifikationen übersteigen,
-eine Institution gemäss § 35 betreibt, ohne über eine Betriebsbewilligung zu verfügen. Ist die Betreiberin eine juristische Person, machen sich diejenigen natürlichen Personen strafbar, in deren Verantwortung die Pflicht zum Einholen der Bewilligung fällt,
 
 1. 7. 23 - 121
 
 21
 
 810.1
+e.
 
 Gesundheitsgesetz (GesG)
 
+als Inhaberin oder Inhaber einer ausserkantonalen Berufsausübungsbewilligung ohne vorgängige Anzeige bei der Direktion
+oder vor der Mitteilung durch die Direktion gemäss § 9 Abs. 3 die
+selbstständige Tätigkeit aufnimmt,
+f.
+ohne Bewilligung unselbstständig Tätige oder Vertreterinnen und
+Vertreter bewilligungspflichtige Tätigkeiten ausüben lässt,
+g. unselbstständig Tätigen Verrichtungen überträgt, die deren berufliche Qualifikationen übersteigen,
+h. eine Institution gemäss § 35 betreibt, ohne über eine Betriebsbewilligung zu verfügen. Ist die Betreiberin eine juristische Person, machen sich diejenigen natürlichen Personen strafbar, in deren Verantwortung die Pflicht zum Einholen der Bewilligung fällt,
 i.
-
 für Alkohol, Tabak und andere Suchtmittel mit vergleichbarem Gefährdungspotenzial auf öffentlichem Grund sowie in öffentlichen
 Gebäuden gemäss § 48 Abs. 2 verbotene Werbung betreibt,
 j.
@@ -971,23 +975,18 @@ bis Fr. 500 000 bestraft.
 werden.
 6 Der Regierungsrat ist berechtigt, Verstösse gegen das Ausführungsrecht zum Gesundheitsgesetz unter Strafe zu stellen. Als Sanktion kann Busse bis Fr. 10 000 vorgesehen werden.
 
-3. Abschnitt: Übergangsbestimmungen
-Altrechtliche
-Bewilligungen
-
-§ 62. Bewilligungen, die gestützt auf bisheriges Recht erteilt wurden, bleiben in Kraft. Sie sind innert fünf Jahren nach Inkrafttreten
-dieses Gesetzes an die gestützt auf § 4 Abs. 3 festzulegenden Befristungen anzupassen. Die Rechte und Pflichten der Bewilligungsinhaberinnen und -inhaber richten sich nach diesem Gesetz.
-
-Tabakautomaten
-
-§ 63. Tabakautomaten, die der Regelung von § 48 Abs. 5 widersprechen, sind spätestens ein Jahr nach Inkrafttreten dieses Gesetzes
-ausser Betrieb zu setzen.
-
 22
 
 Gesundheitsgesetz (GesG)
 
 810.1
+
+3. Abschnitt: Übergangsbestimmungen
+§ 62. Bewilligungen, die gestützt auf bisheriges Recht erteilt wur- Altrechtliche
+den, bleiben in Kraft. Sie sind innert fünf Jahren nach Inkrafttreten Bewilligungen
+dieses Gesetzes an die gestützt auf § 4 Abs. 3 festzulegenden Befristungen anzupassen. Die Rechte und Pflichten der Bewilligungsinhaberinnen und -inhaber richten sich nach diesem Gesetz.
+§ 63. Tabakautomaten, die der Regelung von § 48 Abs. 5 wider- Tabaksprechen, sind spätestens ein Jahr nach Inkrafttreten dieses Gesetzes automaten
+ausser Betrieb zu setzen.
 
 4. Abschnitt: Aufhebung bisherigen Rechts und Übergangsrecht
 § 64.15 Das Gesetz über das Gesundheitswesen vom 4. November Aufhebung
@@ -1011,10 +1010,6 @@ Gesuchsteller:
 berechtigt:
 1. Professorinnen und Professoren der Universität Zürich mit einem
 Lehrauftrag für klinische Fächer im Rahmen ihrer Anstellung,
-2. im Grenzgebiet zu anderen Kantonen und zum Ausland praxisberechtigte Ärztinnen und Ärzte mit eidgenössischem oder eidgenössisch anerkanntem ausländischem Diplom für die gelegentliche
-Berufstätigkeit, die sie von ihrem Praxisstandort aus im Grenzgebiet des Kantons Zürich ausüben.
-§ 68. 1 Die Bewilligung zur selbstständigen zahnärztlichen Tätig- c. Zahnärztinkeit setzt in fachlicher Hinsicht voraus, dass die Gesuchstellerin oder nen und Zahnder Gesuchsteller über ein eidgenössisches oder eidgenössisch aner- ärzte
-kanntes ausländisches Zahnarztdiplom verfügt.
 
 1. 7. 23 - 121
 
@@ -1024,6 +1019,12 @@ kanntes ausländisches Zahnarztdiplom verfügt.
 
 Gesundheitsgesetz (GesG)
 
+2. im Grenzgebiet zu anderen Kantonen und zum Ausland praxisberechtigte Ärztinnen und Ärzte mit eidgenössischem oder eidgenössisch anerkanntem ausländischem Diplom für die gelegentliche
+Berufstätigkeit, die sie von ihrem Praxisstandort aus im Grenzgebiet des Kantons Zürich ausüben.
+c. Zahnärztinnen und Zahnärzte
+
+§ 68. 1 Die Bewilligung zur selbstständigen zahnärztlichen Tätigkeit setzt in fachlicher Hinsicht voraus, dass die Gesuchstellerin oder
+der Gesuchsteller über ein eidgenössisches oder eidgenössisch anerkanntes ausländisches Zahnarztdiplom verfügt.
 2 Zur selbstständigen zahnärztlichen Tätigkeit sind ohne Bewilligung berechtigt:
 1. Professorinnen und Professoren der Universität Zürich mit einem
 Lehrauftrag für klinische Zahnmedizin im Rahmen ihrer Anstellung,
@@ -1054,21 +1055,19 @@ Apotheker
 Gesuchstellerin oder der Gesuchsteller über ein eidgenössisches oder
 eidgenössisch anerkanntes ausländisches Apothekerdiplom verfügt.
 
-f. Chiropraktorinnen und
-Chiropraktoren
-
-§ 71. Die Bewilligung zur selbstständigen chiropraktorischen Tätigkeit setzt in fachlicher Hinsicht voraus, dass die Gesuchstellerin oder
-der Gesuchsteller:
-1. über ein von der Schweizerischen Gesundheitsdirektorenkonferenz ausgestelltes oder ein von ihr anerkanntes ausländisches Diplom verfügt und
-2. die Weiterbildung nachweist, die gemäss Bundesgesetz über die
-Krankenversicherung10 erforderlich ist, um Leistungen zulasten der
-obligatorischen Krankenpflegeversicherung erbringen zu können.
-
 24
 
 Gesundheitsgesetz (GesG)
 
 810.1
+
+§ 71. Die Bewilligung zur selbstständigen chiropraktorischen Tätig- f. Chiroprakkeit setzt in fachlicher Hinsicht voraus, dass die Gesuchstellerin oder torinnen und
+Chiropraktoren
+der Gesuchsteller:
+1. über ein von der Schweizerischen Gesundheitsdirektorenkonferenz ausgestelltes oder ein von ihr anerkanntes ausländisches Diplom verfügt und
+2. die Weiterbildung nachweist, die gemäss Bundesgesetz über die
+Krankenversicherung10 erforderlich ist, um Leistungen zulasten der
+obligatorischen Krankenpflegeversicherung erbringen zu können.
 
 Übergangsbestimmung zur Änderung vom 21. März 2022 (OS 77, 527)
 Die erste öffentliche Ausschreibung gemäss § 17 h ist so vorzunehmen, dass die beauftragte Triagestelle per 1. Januar 2027 ihren Betrieb
@@ -1096,7 +1095,19 @@ ABl 2005, 121.
 (OS 66, 513; ABl 2011, 291). In Kraft seit 1. Januar 2012.
 16 Aufgehoben durch Spitalplanungs- und -finanzierungsgesetz vom 2. Mai 2011
 (OS 66, 513; ABl 2011, 291). In Kraft seit 1. Januar 2012.
-17 Eingefügt durch G vom 27. Juni 2011 (OS 66, 850; ABl 2010, 2385). In Kraft
+2
+
+1. 7. 23 - 121
+
+25
+
+810.1
+
+17
+
+Gesundheitsgesetz (GesG)
+
+Eingefügt durch G vom 27. Juni 2011 (OS 66, 850; ABl 2010, 2385). In Kraft
 seit 1. Januar 2012.
 18 Fassung gemäss Änderung vom 30. November 2008 (OS 66, 652; ABl 2007,
 2060). In Kraft seit 1. Mai 2012 (gemäss Urteil des Verwaltungsgerichts
@@ -1109,19 +1120,7 @@ seit 1. Mai 2014.
 Kraft seit 1. Mai 2014.
 22 Fassung gemäss G vom 24. November 2014 (OS 70, 259; ABl 2014-03-14). In
 Kraft seit 1. September 2015.
-2
-
-1. 7. 23 - 121
-
-25
-
-810.1
-
-23
-
-Gesundheitsgesetz (GesG)
-
-Eingefügt durch G vom 19. Dezember 2017 (OS 73, 1; ABl 2017-07-21). In
+23 Eingefügt durch G vom 19. Dezember 2017 (OS 73, 1; ABl 2017-07-21). In
 Kraft seit 1. Januar 2018.
 24 Fassung gemäss G vom 19. Dezember 2017 (OS 73, 1; ABl 2017-07-21). In
 Kraft seit 1. Januar 2018.
@@ -1138,5 +1137,7 @@ seit 1. November 2022.
 30 Eingefügt durch Gesetz über die Verselbstständigung der Kantonsapotheke
 Zürich vom 7. November 2022 (OS 78, 140; ABl 2018-07-20). In Kraft seit 1. Mai
 2023.
+31 Eingefügt durch G vom 31. Oktober 2022 (OS 78, 243; ABl 2022-04-08). In
+Kraft seit 1. Juli 2023.
 
 26
