@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VII B/1/1"
 title: "Raumentwicklungs- und Baugesetz"
 lang: "de"
-version: "2018-07-01"
-source: "https://www.lexfind.ch/tolv/194125/de"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/243102/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6967"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 VII B/1/1
 Raumentwicklungs- und Baugesetz *
 (RBG)
-Vom 2. Mai 2010 (Stand 1. Juli 2018)
+Vom 2. Mai 2010 (Stand 1. Juli 2023)
 
 (Erlassen von der Landsgemeinde am 2. Mai 2010)
 
@@ -25,7 +25,7 @@ Das Gesetz bildet die Grundlage für raumplanungs- und baurechtliche
 Massnahmen des Kantons und der Gemeinden und dient der Umsetzung
 des Bundesrechts.
 2–3
-…… *
+…*
 1
 
 Art. 1a *
@@ -52,7 +52,7 @@ die Planung in den Gemeinden und im Kanton;
 b. *
 die baupolizeilichen Erfordernisse von Bauten und Anlagen.
 c. *
-……
+…
 1
 
 Art. 3
@@ -218,7 +218,7 @@ Genehmigung durch den Landrat.
 Die Erarbeitung des Richtplans erfolgt in Zusammenarbeit mit den Gemeinden und unter Mitwirkung anderer Träger raumwirksamer Aufgaben sowie
 der beschwerdeberechtigten Umwelt-, Natur- und Heimatschutzorganisationen.
 3
-Vor dem Erlass wird der Richtplanentwurf während 30 Tagen einer öffentli chen Mitwirkung unterstellt. Der Regierungsrat nimmt zu den nicht berücksichtigten Eingaben und Einwendungen gesamthaft Stellung.
+Vor dem Erlass wird der Richtplanentwurf während 30 Tagen einer öffentlichen Mitwirkung unterstellt. Der Regierungsrat nimmt zu den nicht berücksichtigten Eingaben und Einwendungen gesamthaft Stellung.
 4
 Der Landrat kann den Entwurf des Regierungsrates ganz oder teilweise annehmen, ablehnen oder an den Regierungsrat zurückweisen.
 5
@@ -261,7 +261,7 @@ Art. 14
 Kontrolle und Bericht
 
 Das Departement überprüft die im Richtplan vorgesehenen Massnahmen
-und Prozesse regelmässig in Hinsicht auf ihre zeitliche und inhaltliche Ver wirklichung.
+und Prozesse regelmässig in Hinsicht auf ihre zeitliche und inhaltliche Verwirklichung.
 2
 Der Regierungsrat erstattet dem Landrat und dem Bund alle vier Jahre Bericht über die Raumordnung und Raumentwicklung im Kanton. *
 1
@@ -269,7 +269,7 @@ Der Regierungsrat erstattet dem Landrat und dem Bund alle vier Jahre Bericht üb
 2.3. Raumplanung der Gemeinden
 2.3.1. Allgemeines
 Art. 15
-Die Gemeinde stellt durch die Ortsplanung die haushälterische und zweckmässige Nutzung des Bodens sowie die geordnete Besiedlung und die bau liche Entwicklung des Gemeindegebietes sicher.
+Die Gemeinde stellt durch die Ortsplanung die haushälterische und zweckmässige Nutzung des Bodens sowie die geordnete Besiedlung und die bauliche Entwicklung des Gemeindegebietes sicher.
 2
 Die Ortsplanung umfasst das kommunale Entwicklungskonzept (Leitbild),
 den kommunalen Richtplan, den Zonenplan und das Baureglement sowie
@@ -382,7 +382,7 @@ Zonen für öffentliche Bauten und Anlagen,
 6.
 Sport- und Intensiverholungszonen,
 7. *
-……
+…
 8.
 Freihalte-, Grünzonen,
 9.
@@ -606,9 +606,9 @@ Gemeinderatsentscheide im vereinfachten Verfahren (geringfügige
 
 1)
 
-10
-
 GS II E/2
+
+10
 
 VII B/1/1
 d.
@@ -738,7 +738,7 @@ Bei Ein-, Aus- und Umzonung kann die Gemeinde mit den Eigentümern der
 Grundstücke öffentlich-rechtliche Verträge abschliessen. *
 1a
 Öffentlich-rechtliche Verträge können insbesondere der Förderung der
-Verfügbarkeit von Bauland nach Artikel 15a des Raumplanungsgesetzes 1)
+Verfügbarkeit von Bauland nach Artikel 15a des Raumplanungsgesetzes2)
 und der Regelung von Leistungen der Grundeigentümer im Interesse der Öffentlichkeit dienen. *
 2
 Das Vorhandensein eines öffentlich-rechtlichen Vertrags ist durch die
@@ -760,7 +760,7 @@ Rechtsmittelverfahren in Sondernutzungsplan- oder Baubewilligungsverfahren.
 4
 Haben die Grundeigentümer die bezeichneten Grundstücke nach Ablauf
 der festgelegten Frist weder zur Überbauung veräussert noch überbaut, haben die Gemeinden das Recht, das Grundstück oder einen Teil davon zum
-Verkehrswert zu kaufen, sofern das öffentliche Interesse am Erwerb die ent gegenstehenden privaten Interessen überwiegt.
+Verkehrswert zu kaufen, sofern das öffentliche Interesse am Erwerb die entgegenstehenden privaten Interessen überwiegt.
 5
 Bei einer Veräusserung beginnt die Frist nicht neu zu laufen.
 6
@@ -779,7 +779,7 @@ a.
 die Neuzuweisung zu einer Bau-, einer Abbau- oder Deponiezone;
 1
 
-1)
+2)
 
 SR 700
 
@@ -791,7 +791,7 @@ c.
 Sondernutzungsplanungen, mit welchen gegenüber der Regelbauweise eine Mehrnutzung zugelassen wird;
 d.
 die Abparzellierung oder Entlassung eines Grundstücks oder
-Grundstücksteils aus dem Geltungsbereich des bäuerlichen Bodenrechts gemäss dem Bundesgesetz über das bäuerliche Bodenrecht1).
+Grundstücksteils aus dem Geltungsbereich des bäuerlichen Bodenrechts gemäss dem Bundesgesetz über das bäuerliche Bodenrecht3).
 3
 Die Pflicht zur Leistung der Mehrwertabgabe entsteht mit Eintritt der
 Rechtskraft der raumplanerischen Massnahme.
@@ -833,11 +833,11 @@ anerkannten Methoden zu bestimmen.
 Die Gemeinde ermittelt den Mehrwert. Sie kann dafür externe Fachpersonen beauftragen.
 1
 
-1)
-
-14
+3)
 
 SR 211.412.11
+
+14
 
 VII B/1/1
 Der Mehrwert ist um den Betrag zu kürzen, der zur Beschaffung oder zum
@@ -851,7 +851,7 @@ richtet sich an die abgabepflichtigen Grundeigentümer und bezeichnet die
 zugrundeliegende raumplanerische Massnahme, den Berechnungszeitpunkt,
 die Abgabenhöhe und den Zeitpunkt der Fälligkeit.
 2
-Der Rechtsschutz richtet sich nach dem Verwaltungsrechtspflegegesetz 1).
+Der Rechtsschutz richtet sich nach dem Verwaltungsrechtspflegegesetz4).
 1
 
 Art. 33h * Vertragliche Regelung zur Mehrwertabgabe
@@ -870,7 +870,7 @@ Art. 33i *
 
 Sicherung der Forderung
 
-Zur Sicherung der Forderungen aus einer Mehrwertabgabe besteht gemäss Artikel 227 f. des Einführungsgesetzes zum Zivilgesetzbuch 2) zugunsten der Gemeinde ein gesetzliches Grundpfandrecht, das allen eingetragenen Pfandrechten vorgeht.
+Zur Sicherung der Forderungen aus einer Mehrwertabgabe besteht gemäss Artikel 227 f. des Einführungsgesetzes zum Zivilgesetzbuch5) zugunsten der Gemeinde ein gesetzliches Grundpfandrecht, das allen eingetragenen Pfandrechten vorgeht.
 2
 Das gesetzliche Grundpfandrecht entsteht mit Eintritt der Rechtskraft der
 raumplanerischen Massnahme und ist im kantonalen Grundbuch anzumerken.
@@ -887,8 +887,8 @@ Die Mehrwertabgabe wird fällig, wenn der planungsbedingte Mehrwert
 durch Veräusserung oder Überbauung realisiert wird.
 1
 
-1)
-2)
+4)
+5)
 
 GS III G/1
 GS III B/1/1
@@ -898,7 +898,7 @@ GS III B/1/1
 VII B/1/1
 Als Veräusserung gilt jeder Eigentumswechsel und jede Übertragung der
 wirtschaftlichen Verfügungsgewalt. Die Bestimmungen von Artikel 106 des
-Steuergesetzes1) betreffend die steuerbegründenden Veräusserungen bei
+Steuergesetzes6) betreffend die steuerbegründenden Veräusserungen bei
 der Erhebung der Grundstückgewinnsteuer sind sinngemäss anwendbar.
 3
 Als Zeitpunkt der Überbauung gilt die Bauabnahme.
@@ -922,7 +922,7 @@ Der Gemeinderat kann die Zahlung der Mehrwertabgabe in Härtefällen auf
 begründetes Gesuch hin maximal fünf Jahre stunden oder eine Ratenzahlung zulassen.
 2
 Eigentümer, welche den Boden im Baurecht abgeben, können auf Antrag
-die Abgabe über die Laufzeit des Baurechts jährlich abzahlen. Bei einem all fälligen Bodenverkauf wird der Restbetrag fällig.
+die Abgabe über die Laufzeit des Baurechts jährlich abzahlen. Bei einem allfälligen Bodenverkauf wird der Restbetrag fällig.
 3
 Die Gemeinde kann allfällige Mehraufwendungen in Rechnung stellen.
 1
@@ -945,11 +945,11 @@ Die Gemeindebuchhaltung meldet nach Eingang der Zahlung die Löschung
 des Grundpfandrechts im kantonalen Grundbuch an.
 1
 
-1)
-
-16
+6)
 
 GS VI C/1/1
+
+16
 
 VII B/1/1
 Art. 33m * Verwendung der Erträge
@@ -1004,7 +1004,7 @@ zu machen und kann von jedermann eingesehen werden.
 17
 
 VII B/1/1
-Gestützt auf Artikel 32 Absatz 3 der Raumplanungsverordnung1) prüft das
+Gestützt auf Artikel 32 Absatz 3 der Raumplanungsverordnung7) prüft das
 Departement, ob in den Fällen, in welchen die Bauzonen durch die Gemeinden nicht innerhalb der in ihren Erschliessungsprogrammen vorgesehenen
 Fristen erschlossen werden, die entsprechenden Zonenpläne angepasst
 werden müssen. *
@@ -1032,7 +1032,7 @@ Kostenverteilung
 
 Die Gemeinde regelt in ihren Reglementen die Verteilung der Erschliessungskosten und Gebühren.
 2
-Die Gemeinde ist nicht verpflichtet, sich an der reinen Bauzonenerschlies sung ohne öffentliches Interesse und an den Kosten der Erschliessung eines
+Die Gemeinde ist nicht verpflichtet, sich an der reinen Bauzonenerschliessung ohne öffentliches Interesse und an den Kosten der Erschliessung eines
 Gebietes zu beteiligen, das überwiegend der Erstellung von Ferienhäusern,
 Ferien- und Zweitwohnungen dient.
 1
@@ -1061,11 +1061,11 @@ die Landumlegung angeordnet werden.
 Der Landrat ordnet das Verfahren.
 1
 
-1)
-
-18
+7)
 
 SR 700.1
+
+18
 
 VII B/1/1
 Art. 41
@@ -1095,7 +1095,7 @@ Verkehrs- und Erschliessungsanlagen,
 c.
 Ausführung von Schutzbauwerken und Renaturierungsmassnahmen.
 2
-Die formelle Enteignung richtet sich nach den Bestimmungen des Einführungsgesetzes zum Zivilgesetzbuch (EG ZGB)1).
+Die formelle Enteignung richtet sich nach den Bestimmungen des Einführungsgesetzes zum Zivilgesetzbuch (EG ZGB)8).
 1
 
 Art. 43
@@ -1121,7 +1121,7 @@ oder teilweise auf jene Grundeigentümer abgewälzt werden, denen daraus
 Vorteile erwachsen.
 1
 
-1)
+8)
 
 GS III B/1/1
 
@@ -1163,7 +1163,7 @@ Art. 47
 
 Gestaltung von Bauten und Anlagen
 
-Bauten und Anlagen sind so in ihre bauliche und landschaftliche Umge bung einzufügen, dass eine gute Gesamtwirkung entsteht.
+Bauten und Anlagen sind so in ihre bauliche und landschaftliche Umgebung einzufügen, dass eine gute Gesamtwirkung entsteht.
 2
 Bauten und Anlagen in der Umgebung von geschützten, schützenswerten
 und erhaltenswerten Objekten haben bezüglich Gestaltung und Einordnung
@@ -1189,14 +1189,14 @@ Art. 49
 
 Energie
 
-Bauten und Anlagen sind nach den Vorschriften der Energiegesetzgebung 1)
+Bauten und Anlagen sind nach den Vorschriften der Energiegesetzgebung9)
 zu gestalten, zu betreiben und zu unterhalten. Die Mindestanforderungen
 richten sich nach der Spezialgesetzgebung.
 2
 Muss bei bestehenden Bauten im Rahmen von Umbauten oder Renovationen die Aussendämmung verstärkt werden, können die Abstandsvorschriften gegenüber Grundstücksgrenzen, Gebäuden, Wäldern und Gewässern
 entsprechend unterschritten werden. *
 3
-…… *
+…*
 1
 
 Art. 50
@@ -1221,7 +1221,7 @@ mindestens drei Viertel der Fassadenhöhe des höheren Gebäudes, abzüglich 4,0
 Das Bauen auf der Grenze ist bei Erstellung von Doppel- und Reihenhäusern sowie bei geschlossener Bauweise gestattet. *
 1
 
-1)
+9)
 
 GS VII/E
 
@@ -1238,7 +1238,7 @@ Unterirdische Gebäude und Gebäudeteile unterliegen keinen Abstandsvorschriften
 7
 Die Einhaltung der Grenzabstandsvorschriften bzw. das Vorliegen einer
 nachbarrechtlichen Abmachung ist von der Baubewilligungsbehörde zu prüfen. Diese Abmachung hat in Form einer im Grundbuch eingetragenen
-Dienstbarkeit vorzuliegen. *
+Dienstbarkeit bis zur Baufreigabe vorzuliegen. *
 8
 Inhaltlich unklare nachbarrechtliche Abmachungen sind auf dem zivilrechtlichen Weg zu klären. Die Baubewilligung ist zu erteilen. *
 4
@@ -1533,7 +1533,7 @@ Bauermittlung
 Zur Abklärung grundsätzlicher Fragen im Zusammenhang mit einem Bauvorhaben kann vom Bauwilligen mit Zustimmung des Grundeigentümers bei
 der Gemeinde oder der kantonalen Bewilligungsbehörde ein Bauermittlungsgesuch eingereicht werden. Dem Gesuch sind alle Unterlagen beizulegen, die zur Abklärung der gestellten Fragen nötig sind.
 2
-Der Entscheid über das Bauermittlungsgesuch ist in der Regel nicht an fechtbar. Steht die grundsätzliche Zulässigkeit eines Vorhabens zur Diskussion, kann die zuständige Behörde die Möglichkeit zum Weiterzug des Vor entscheides einräumen.
+Der Entscheid über das Bauermittlungsgesuch ist in der Regel nicht anfechtbar. Steht die grundsätzliche Zulässigkeit eines Vorhabens zur Diskussion, kann die zuständige Behörde die Möglichkeit zum Weiterzug des Vorentscheides einräumen.
 1
 
 27
@@ -1719,7 +1719,7 @@ oder die Gesellschaft zur Bezahlung der Busse verurteilt. *
 Die Verfolgungsverjährung beträgt fünf Jahre. *
 6
 Zuständigkeit und Verfahren richten sich nach dem Einführungsgesetz zur
-Schweizerischen Strafprozessordnung und zur Schweizerischen Jugendstrafprozessordnung1). *
+Schweizerischen Strafprozessordnung und zur Schweizerischen Jugendstrafprozessordnung10). *
 2
 
 Art. 81
@@ -1744,7 +1744,7 @@ Für sämtliche entstehenden Kosten steht der Gemeinde an der Liegenschaft ein g
 Pfandrecht ohne Eintragung im Grundbuch nach Massgabe von Artikel 227 Ziffer 2 EG ZGB zu, welches fünf Jahre nach der rechtskräftigen Vollstreckungsverfügung erlischt.
 1
 
-1)
+10)
 
 GS III F/1
 
@@ -1833,7 +1833,7 @@ Art. 89
 Änderungen bisherigen Rechts
 
 Mit dem Inkrafttreten dieses Gesetzes werden die nachstehenden Gesetze
-wie folgt geändert:1)
+wie folgt geändert:11)
 1
 
 Art. 90
@@ -1851,13 +1851,9 @@ Inkrafttreten
 
 Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes.
 
-Datum des Inkrafttretens: 1. Juli 2011 2)
-
-1)
-2)
+11)
 
 Die Änderungen wurden in den betroffenen Erlassen eingefügt.
-B RR vom 7. Juni 2011
 
 33
 
@@ -2920,6 +2916,16 @@ eingefügt
 
 SBE 2018 05
 
+07.05.2023
+
+01.07.2023
+
+Art. 51 Abs. 7
+
+geändert
+
+SBE 2023 18
+
 36
 
 VII B/1/1
@@ -3598,6 +3604,16 @@ eingefügt
 
 SBE 2018 05
 
+Art. 51 Abs. 7
+
+07.05.2023
+
+01.07.2023
+
+geändert
+
+SBE 2023 18
+
 Art. 51 Abs. 8
 
 07.05.2017
@@ -3718,16 +3734,6 @@ geändert
 
 SBE 2014 39
 
-Art. 54 Abs. 4
-
-04.05.2014
-
-01.09.2014
-
-geändert
-
-SBE 2014 39
-
 38
 
 VII B/1/1
@@ -3740,6 +3746,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 54 Abs. 4
+
+04.05.2014
+
+01.09.2014
+
+geändert
+
+SBE 2014 39
 
 Art. 56 Abs. 2
 
