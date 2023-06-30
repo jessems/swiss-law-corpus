@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "721.1"
 title: "Immobilienverordnung"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/120894/de"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/230927/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21878"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ zwischen baulichen und übrigen Projekten,
 Instandhaltung: Massnahmen, die keine baulichen Fachkenntnisse
 erfordern, sowie Wartung und Pflege zur Bewahrung der Gebrauchstauglichkeit der Immobilie und der zugehörigen technischen Anlagen,
 
-1. 4. 19 - 104
+1. 7. 23 - 121
 
 1
 
@@ -126,7 +126,7 @@ B. Immobilienplanung
 Ausblick auf mindestens 20 Jahre.
 2 Das Immobilienamt führt für die Immobilien des Verwaltungsund Finanzvermögens im Eigentum des Kantons die Instandsetzungsplanung für zwölf Jahre mit Ausblick auf 30 Jahre.
 
-1. 4. 19 - 104
+1. 7. 23 - 121
 
 3
 
@@ -197,9 +197,7 @@ ohne vorgängige Bestellung Projektaufträge auslösen.
 2 Es löst Projektaufträge für räumliche Massnahmen bezüglich Im- a. Immobilienamt
 mobilien im Finanzvermögen ohne vorgängige Bestellung aus.
 § 15. 1 Die Betreiberorganisation kann, in Abweichung von §§ 12 b. Betreiberund 13, räumliche Massnahmen mit aktivierbaren Kosten von je höchs- organisationen
-tens Fr. 150 000 auslösen, wenn
-a. kein baurechtliches Bewilligungsverfahren erforderlich ist oder
-b. die Immobilie kein Schutzobjekt darstellt.
+tens Fr. 300 000 auslösen. Ausgenommen sind Vorhaben, die ein baurechtliches Bewilligungsverfahren erfordern, und Vorhaben an Schutzobjekten.5
 2 Sie kann damit das Hochbauamt oder externe Dienstleistende
 beauftragen. Ist der Beizug von Fachplanenden notwendig, wird das
 Hochbauamt beauftragt.
@@ -220,7 +218,7 @@ c. erteilte Projektaufträge und Aufträge gemäss §§ 13–16,
 d. Bestellungen,
 e. im Rahmen der Strategien und Bedarfsplanungen ersichtliche räumliche Massnahmen.
 2 Die Planungsliste kann von den Direktionen eingesehen werden.
-1. 4. 19 - 104
+1. 7. 23 - 121
 
 5
 
@@ -301,7 +299,7 @@ für die Phasen Projektierung, Ausschreibung und Realisierung.
 Projekts.
 3 Für Projekte mit Investitionskosten von weniger als 3 Mio. Franken werden die Aufgaben gemäss Abs. 1 und 2 bedarfsgerecht angepasst.
 
-1. 4. 19 - 104
+1. 7. 23 - 121
 
 7
 
@@ -353,6 +351,8 @@ a. Aufgaben
 a. Erarbeitung der Grundlagen für die Ausschreibung,
 b. Durchführung der Ausschreibung,
 c. Erarbeitung des Ausführungsprojekts,
+d. Erstellung des Bauwerks,
+e. Abnahme des Bauwerks,
 
 8
 
@@ -360,8 +360,6 @@ Immobilienverordnung (ImV)
 
 721.1
 
-d. Erstellung des Bauwerks,
-e. Abnahme des Bauwerks,
 f. Führung der aktuellen Projektdaten, der Termin- und Kostenplanung sowie des Projektänderungs- und Reservemanagements und
 periodische Erstellung von Statusberichten,
 g. Inbetriebnahme des Bauwerks mit dem Immobilienamt und der
@@ -388,7 +386,7 @@ B. Übrige Projekte
 § 32. Das Immobilienamt ist zuständig für die Planung und Umsetzung der übrigen Projekte für Immobilien im Verwaltungs- und Finanzvermögen sowie in Fonds, insbesondere für planungsrechtliche Massnahmen, Standortevaluationen und Grundstückgeschäfte sowie für
 Mieten von Immobilien Dritter und bedeutende Belegungsänderungen. Ausgenommen ist die Miete von Asylunterkünften.
 
-1. 4. 19 - 104
+1. 7. 23 - 121
 
 9
 
@@ -469,7 +467,7 @@ verpflichtet, die vom Immobilienamt koordiniert beschafften Dienst- und -pflicht
 leistungen und Güter für die Bewirtschaftung zu beziehen.
 2 Über Ausnahmen von der Bezugspflicht beschliesst der Regierungsrat.
 
-1. 4. 19 - 104
+1. 7. 23 - 121
 
 11
 
@@ -493,6 +491,8 @@ OS 74, 127; Begründung siehe ABl 2018-06-29.
 Inkrafttreten: 1. Januar 2019 (ABl 2019-02-01).
 3 LS 172.1.
 4 SR 210.
+5 Fassung gemäss RRB vom 2. November 2022 (OS 78, 226; ABl 2022-11-11).
+In Kraft seit 1. Juli 2023.
 2
 
 12
