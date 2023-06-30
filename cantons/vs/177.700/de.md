@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "177.700"
 title: "Verordnung über den gerichtlichen Rechtsbeistand"
 lang: "de"
-version: "2021-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/177.700/versions/2728/show_as_json"
+version: "2023-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/177.700/versions/3218/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19083"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über den gerichtlichen Rechtsbeistand
 
 (VGR)
 
-vom 09.06.2010 (Stand 01.01.2021)
+vom 09.06.2010 (Stand 01.07.2023)
 
 Der Staatsrat des Kantons Wallis
 
@@ -72,6 +72,8 @@ verordnet:
 ###### Art. 7 Entscheid
 
 <sup>1</sup> Ist das rechtliche Gehör gewährleistet, entscheidet die zuständige Behörde ohne Verhandlung innert kurzer Frist und grundsätzlich bevor im Hauptverfahren entschieden wird.
+
+<sup>2</sup> Sie entscheidet bei Fällen, die im Verwaltungsverfahren stattfinden, ohne Aussprache, nachdem die Betroffenen ihren Anspruch auf rechtliches Gehör geltend machen konnten und bevor im Hauptverfahren entschieden wird. \*
 
 ###### Art. 8 Kosten und Entschädigungen
 
@@ -161,6 +163,12 @@ verordnet:
 
 <sup>3</sup> Die vorliegende Verordnung wird im Amtsblatt veröffentlicht um gleichzeitig mit dem Gesetz über die unentgeltliche Rechtspflege vom 11. Februar 2009 in Kraft zu treten.
 
+# T1 Übergangsbestimmung der Änderung vom 24. Mai 2023 \*
+
+###### Art. T1-1 \* Verfahren der unentgeltlichen Rechtspflege vor der Änderung vom 24. Mai 2023
+
+<sup>1</sup> Die im Zeitpunkt des Inkrafttretens der vorliegenden Änderung hängigen Verfahren um unentgeltliche Rechtspflege unterstehen dem alten Recht.
+
 CSW BO/Abl. 26/2010
 
 # Änderungstabelle - Nach Beschluss
@@ -169,10 +177,16 @@ CSW BO/Abl. 26/2010
 |---|---|---|---|---|
 | 09.06.2010 | 01.01.2011 | Erlass | Erstfassung | BO/Abl. 26/2010 |
 | 04.11.2020 | 01.01.2021 | Art. 9a | eingefügt | RO/AGS 2020-090 |
+| 24.05.2023 | 01.07.2023 | Art. 7 Abs. 2 | eingefügt | RO/AGS 2023-067 |
+| 24.05.2023 | 01.07.2023 | Titel T1 | eingefügt | RO/AGS 2023-067 |
+| 24.05.2023 | 01.07.2023 | Art. T1-1 | eingefügt | RO/AGS 2023-067 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 09.06.2010 | 01.01.2011 | Erstfassung | BO/Abl. 26/2010 |
+| Art. 7 Abs. 2 | 24.05.2023 | 01.07.2023 | eingefügt | RO/AGS 2023-067 |
 | Art. 9a | 04.11.2020 | 01.01.2021 | eingefügt | RO/AGS 2020-090 |
+| Titel T1 | 24.05.2023 | 01.07.2023 | eingefügt | RO/AGS 2023-067 |
+| Art. T1-1 | 24.05.2023 | 01.07.2023 | eingefügt | RO/AGS 2023-067 |

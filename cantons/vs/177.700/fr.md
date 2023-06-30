@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "177.700"
 title: "Verordnung über den gerichtlichen Rechtsbeistand"
 lang: "fr"
-version: "2021-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/177.700/versions/2728/show_as_json"
+version: "2023-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/177.700/versions/3218/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19083"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance<br>sur l'assistance judiciaire
 
 (OAJ)
 
-du 09.06.2010 (état 01.01.2021)
+du 09.06.2010 (état 01.07.2023)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -72,6 +72,8 @@ ordonne:
 ###### Art. 7 Décision
 
 <sup>1</sup> L'autorité compétente statue sans débat, à bref délai, après que les intéressés ont pu faire valoir leur droit d'être entendus et, en principe, avant qu'il ne soit statué dans la procédure principale.
+
+<sup>2</sup> Elle statue, pour les affaires qui se déroulent en procédure administrative, sans débat, après que les intéressés ont pu faire valoir leur droit d'être entendus, et avant qu'il ne soit statué dans la procédure principale. \*
 
 ###### Art. 8 Frais et dépens
 
@@ -161,6 +163,12 @@ ordonne:
 
 <sup>3</sup> La présente ordonnance sera publiée au Bulletin officiel pour entrer en vigueur simultanément à la loi sur l'assistance judiciaire du 11 février 2009.
 
+# T1 Disposition transitoire de la modification du 24 mai 2023 \*
+
+###### Art. T1-1 \* Procédures d’assistance judiciaire antérieures à la modification du 24 mai 2023
+
+<sup>1</sup> Les procédures d'assistance judiciaire, pendantes lors de l’entrée en vigueur de la présente modification, sont régies par l'ancien droit.
+
 RCV BO/Abl. 26/2010
 
 # Tableau des modifications par date de décision
@@ -169,10 +177,16 @@ RCV BO/Abl. 26/2010
 |---|---|---|---|---|
 | 09.06.2010 | 01.01.2011 | Acte législatif | première version | BO/Abl. 26/2010 |
 | 04.11.2020 | 01.01.2021 | Art. 9a | introduit | RO/AGS 2020-090 |
+| 24.05.2023 | 01.07.2023 | Art. 7 al. 2 | introduit | RO/AGS 2023-067 |
+| 24.05.2023 | 01.07.2023 | Titre T1 | introduit | RO/AGS 2023-067 |
+| 24.05.2023 | 01.07.2023 | Art. T1-1 | introduit | RO/AGS 2023-067 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 09.06.2010 | 01.01.2011 | première version | BO/Abl. 26/2010 |
+| Art. 7 al. 2 | 24.05.2023 | 01.07.2023 | introduit | RO/AGS 2023-067 |
 | Art. 9a | 04.11.2020 | 01.01.2021 | introduit | RO/AGS 2020-090 |
+| Titre T1 | 24.05.2023 | 01.07.2023 | introduit | RO/AGS 2023-067 |
+| Art. T1-1 | 24.05.2023 | 01.07.2023 | introduit | RO/AGS 2023-067 |
