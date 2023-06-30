@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/1933_1933_1933"
 title: "Loi du 22 mars 1991 sur la radioprotection (LRaP)"
 short: "LRaP"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1933_1933_1933/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1994-1933_1933_1933-20220101-fr-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1933_1933_1933/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-1994-1933_1933_1933-20230701-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Loi <br>sur la radioprotection
 
 (LRaP)
 
-du 22 mars 1991 (Etat le 1<sup>er</sup> janvier 2022)
+du 22 mars 1991 (État le 1<sup>er</sup> juillet 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu les art. 64, 74, 118, 122 et 123 de la Constitution[^1],[^2]<br>vu le message du Conseil fédéral du 17 février 1988[^3],
+vu les art. 64, al. 1, 74, al. 1, et 118, al. 2, let. c, de la Constitution[^1],[^2]<br>vu le message du Conseil fédéral du 17 février 1988[^3],
 
 arrête:
 
@@ -427,13 +427,13 @@ Le Conseil fédéral fixe les émoluments pour:
 
 ###### Art. 43[^33] Exposition injustifiée de tiers à l’irradiation
 
-<sup>1</sup> Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, intentionnellement, expose un tiers à des irradiations manifestement injustifiées.
+<sup>1</sup> Est puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire quiconque, intentionnellement, expose un tiers à des irradiations manifestement injustifiées.[^34]
 
-<sup>2</sup> Est puni d’une peine privative de liberté ou d’une peine pécuniaire quiconque, intentionnellement, expose un tiers à des irradiations manifestement injustifiées, dans le but de nuire à sa santé.
+<sup>2</sup> Est puni d’une peine privative de liberté de dix ans au plus ou d’une peine pécuniaire quiconque, intentionnellement, expose un tiers à des irradiations manifestement injustifiées, dans le but de nuire à sa santé.[^35]
 
 <sup>3</sup> Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, par négligence, expose un tiers à des irradiations manifestement injustifiées.
 
-###### Art. 43a[^34] Manipulation illicite de substances radioactives; <br>exposition injustifiée de biens à l’irradiation
+###### Art. 43a[^36] Manipulation illicite de substances radioactives; <br>exposition injustifiée de biens à l’irradiation
 
 <sup>1</sup>
 
@@ -444,7 +444,7 @@ Est puni d’une peine privative de liberté de trois ans au plus ou d’une pei
 
 <sup>2</sup> La peine est une peine pécuniaire de 180 jours-amende au plus si l’auteur agit par négligence.
 
-###### Art. 44[^35] Contraventions
+###### Art. 44[^37] Contraventions
 
 <sup>1</sup>
 
@@ -461,15 +461,15 @@ Est puni de l’amende quiconque, intentionnellement ou par négligence:
 
 ###### Art. 45 Application du droit pénal administratif
 
-<sup>1</sup> Les dispositions spéciales de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^36] (art. 14 à 18) sont applicables.
+<sup>1</sup> Les dispositions spéciales de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^38] (art. 14 à 18) sont applicables.
 
 <sup>2</sup> Les art. 6 et 7 de la loi fédérale sur le droit pénal administratif s’appliquent aux délits visés à l’art. 43.
 
 ###### Art. 46 Procédure et compétence
 
-<sup>1</sup> Les délits visés aux art. 43 et 43*a* relèvent de la juridiction pénale fédérale.[^37]
+<sup>1</sup> Les délits visés aux art. 43 et 43*a* relèvent de la juridiction pénale fédérale.[^39]
 
-<sup>2</sup> Les infractions visées aux art. 44 et 45, al. 1, sont poursuivies et jugées par l’autorité qui a délivré l’autorisation ou l’autorité de surveillance. La loi fédérale du 22 mars 1974 sur le droit pénal administratif[^38] s’applique à la procédure.
+<sup>2</sup> Les infractions visées aux art. 44 et 45, al. 1, sont poursuivies et jugées par l’autorité qui a délivré l’autorisation ou l’autorité de surveillance. La loi fédérale du 22 mars 1974 sur le droit pénal administratif[^40] s’applique à la procédure.
 
 # Chapitre 7 Dispositions finales
 
@@ -477,13 +477,13 @@ Est puni de l’amende quiconque, intentionnellement ou par négligence:
 
 <sup>1</sup> Le Conseil fédéral veille à l’exécution de la présente loi et édicte les dispositions d’application.
 
-<sup>2</sup> Il peut déléguer au département compétent ou à des services subordonnés la compétence d’édicter des prescriptions relatives à la radioprotection pour des activités pour lesquelles la loi du 21 mars 2003 sur l’énergie nucléaire[^39] exige une autorisation. Il tiendra compte de la portée de ces prescriptions.[^40]
+<sup>2</sup> Il peut déléguer au département compétent ou à des services subordonnés la compétence d’édicter des prescriptions relatives à la radioprotection pour des activités pour lesquelles la loi du 21 mars 2003 sur l’énergie nucléaire[^41] exige une autorisation. Il tiendra compte de la portée de ces prescriptions.[^42]
 
-<sup>3</sup> Il peut associer les cantons à l’exécution.[^41]
+<sup>3</sup> Il peut associer les cantons à l’exécution.[^43]
 
 ###### Art. 48 Modification du droit en vigueur
 
-...[^42]
+...[^44]
 
 ###### Art. 49 Disposition transitoire
 
@@ -495,10 +495,10 @@ Les délais de prescription prévus à l’art. 40 s’appliquent aux prétentio
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> octobre 1994[^43]
+Date de l’entrée en vigueur: 1<sup>er</sup> octobre 1994[^45]
 
 [^1]: RS 101
-[^2]: Nouvelle teneur selon l’annexe ch. II 5 de la L du 20 juin 2014 sur les denrées alimentaires, en vigueur depuis le 1er mai 2017 (RO 2017 249; FF 2011 5181).
+[^2]: Nouvelle teneur selon le ch. I 32 de la LF du 17 déc. 2023 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
 [^3]: FF 1988 II 189
 [^4]: Nouvelle teneur selon l’annexe ch. II 4 de la L du 21 mars 2003 sur l’énergie nucléaire, en vigueur depuis le 1er fév. 2005 (RO 2004 4719; FF 2001 2529).
 [^5]: RS 732.1
@@ -530,13 +530,15 @@ Date de l’entrée en vigueur: 1<sup>er</sup> octobre 1994[^43]
 [^31]: RS 172.021
 [^32]: [RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787, 1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42, 1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886 art. 36 ch. 1, 1986 926 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe ch. II 1, 1989 504 art. 33 let. a, 1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1 1945 annexe ch. 1, 1995 1227 annexe ch. 3 4093 annexe ch. 4, 1996 508 art. 36 750 art. 17 1445 annexe ch. 2 1498 annexe ch. 2, 1997 1155 annexe ch. 6 2465 app. ch. 5, 1998 2847 annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2, 2000 273 annexe ch. 6 416 ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4 894 art. 40 ch. 3 1029 art. 11 al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988 annexe ch. 1, 2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1, 2004 1985 annexe ch. II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7, 2006 2003 ch. III. RO 2006 1205 art. 131 al. 1]. Voir actuellement la L du 17 juin 2005 sur le TF (RS 173.110).
 [^33]: Nouvelle teneur selon l’art. 333 du CP (RS 311.0), dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^34]: Introduit par l’annexe ch. II 4 de la L du 21 mars 2003 sur l’énergie nucléaire (RO 2004 4719; FF 2001 2529). Nouvelle teneur selon l’art. 333 du CP (RS 311.0), dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^35]: Nouvelle teneur selon l’art. 333 du CP (RS 311.0), dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^36]: RS 313.0
-[^37]: Nouvelle teneur selon l’annexe ch. II 4 de la L du 21 mars 2003 sur l’énergie nucléaire, en vigueur depuis le 1er fév. 2005 (RO 2004 4719; FF 2001 2529).
+[^34]: Nouvelle teneur selon le ch. I 32 de la LF du 17 déc. 2023 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^35]: Nouvelle teneur selon le ch. I 32 de la LF du 17 déc. 2023 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^36]: Introduit par l’annexe ch. II 4 de la L du 21 mars 2003 sur l’énergie nucléaire (RO 2004 4719; FF 2001 2529). Nouvelle teneur selon l’art. 333 du CP (RS 311.0), dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^37]: Nouvelle teneur selon l’art. 333 du CP (RS 311.0), dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
 [^38]: RS 313.0
-[^39]: RS 732.1
-[^40]: Introduit par l’annexe ch. II 4 de la L du 21 mars 2003 sur l’énergie nucléaire, en vigueur depuis le 1er fév. 2005 (RO 2004 4719; FF 2001 2529).
-[^41]: Anciennement al. 2
-[^42]: Les mod. peuvent être consultées au RO 1994 1933.
-[^43]: ACF du 22 juin 1994
+[^39]: Nouvelle teneur selon l’annexe ch. II 4 de la L du 21 mars 2003 sur l’énergie nucléaire, en vigueur depuis le 1er fév. 2005 (RO 2004 4719; FF 2001 2529).
+[^40]: RS 313.0
+[^41]: RS 732.1
+[^42]: Introduit par l’annexe ch. II 4 de la L du 21 mars 2003 sur l’énergie nucléaire, en vigueur depuis le 1er fév. 2005 (RO 2004 4719; FF 2001 2529).
+[^43]: Anciennement al. 2
+[^44]: Les mod. peuvent être consultées au RO 1994 1933.
+[^45]: ACF du 22 juin 1994
