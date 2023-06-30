@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/108_108_108"
 title: "Loi fédérale du 20 mars 1981 sur le travail à domicile (Loi sur le travail à domicile, LTrD)"
 short: "LTrD"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/108_108_108/20090101/fr/xml/fedlex-data-admin-ch-eli-cc-1983-108_108_108-20090101-fr-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/108_108_108/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-1983-108_108_108-20230701-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -14,13 +14,13 @@ format: "akn"
 
 Loi fédérale <br>sur le travail à domicile
 
-(Loi sur le travail à domicile, LTrD)**[^1]**
+(Loi sur le travail à domicile, LTrD)[^1]
 
-du 20 mars 1981 (Etat le 1<sup>er</sup> janvier 2009)
+du 20 mars 1981 (État le 1<sup>er</sup> juillet 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu les art. 34<sup>ter</sup> et 64<sup>bis</sup> de la constitution[^2], <br>vu le message du Conseil fédéral du 27 février 1980[^3],
+vu l’art. 110, al. 1, let. a, de la Constitution[^2],[^3]<br>vu le message du Conseil fédéral du 27 février 1980[^4],
 
 arrête:
 
@@ -50,7 +50,7 @@ Lorsqu’il donne de l’ouvrage pour la première fois, l’employeur doit comm
 
 ###### Art. 4 Salaire, temps alloué, décompte
 
-<sup>1</sup> Le salaire versé pour le travail à domicile sera conforme aux taux appliqués quant à la rétribution d’activités équivalentes, exercées dans l’entreprise. A défaut d’un salaire comparable dans l’entreprise, il y aura lieu d’appliquer le taux de salaire usuel accordé pour des travaux analogues dans la branche économique en question et dans la région. On tiendra équitablement compte du fait que les conditions du travail sont différentes selon que le travailleur exerce son activité dans l’entreprise ou à son domicile, ainsi que des frais supplémentaires ou des économies résultant du travail à domicile pour l’employeur et le travailleur.
+<sup>1</sup> Le salaire versé pour le travail à domicile sera conforme aux taux appliqués quant à la rétribution d’activités équivalentes, exercées dans l’entreprise. À défaut d’un salaire comparable dans l’entreprise, il y aura lieu d’appliquer le taux de salaire usuel accordé pour des travaux analogues dans la branche économique en question et dans la région. On tiendra équitablement compte du fait que les conditions du travail sont différentes selon que le travailleur exerce son activité dans l’entreprise ou à son domicile, ainsi que des frais supplémentaires ou des économies résultant du travail à domicile pour l’employeur et le travailleur.
 
 <sup>2</sup> Si le salaire est fixé d’après le travail fourni (salaire à la tâche) l’employeur doit indiquer au travailleur à domicile le taux de salaire ainsi que le temps évalué pour l’exécution du travail (temps alloué), à moins qu’il ne puisse pas l’être d’avance en raison de la nature du travail à accomplir.
 
@@ -92,17 +92,19 @@ L’employeur doit tenir une liste des travailleurs à domicile qu’il occupe e
 
 Les employeurs et les travailleurs à domicile sont tenus de donner aux organes d’exécution et de surveillance les renseignements nécessaires à l’exécution de la loi et de leur permettre l’accès à leurs locaux. Les organes d’exécution et de surveillance peuvent procéder à des contrôles, prélever des échantillons ainsi que consulter des listes et autres documents, notamment les conditions de travail, les bulletins et les registres de livraison et les décomptes.
 
-# Chapitre 3 Dispositions pénales[^4]
+# Chapitre 3 Dispositions pénales
 
-###### Art. 12 Infractions
+###### Art. 12[^5] Sanctions
 
-<sup>1</sup> Sera puni d’une amende celui qui aura contrevenu à une prescription de la présente loi ou aux dispositions d’exécution de celle-ci, ou à une décision particulière qui lui a été notifiée sous menace d’application de la peine prévue dans le présent article.
+<sup>1</sup> Est puni d’une amende quiconque contrevient intentionnellement à une prescription de la présente loi ou aux dispositions d’exécution de celle-ci, ou à une décision particulière qui lui a été notifiée sous menace d’application de la peine prévue dans le présent article.
 
-<sup>2</sup> Dans les cas graves d’infraction intentionnelle, son auteur pourra être puni des arrêts.
+<sup>2</sup> Dans les cas graves, l’auteur peut être puni d’une amende de 20 000 francs au plus.
+
+<sup>3</sup> L’auteur qui agit par négligence est puni d’une amende de 5000 francs au plus.
 
 ###### Art. 13 Droit applicable
 
-Les dispositions générales du code pénal suisse[^5] et l’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^6] sont applicables.
+Les dispositions générales du code pénal suisse[^6] et l’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^7] sont applicables.
 
 ###### Art. 14 Poursuite pénale
 
@@ -118,37 +120,29 @@ La poursuite pénale incombe aux cantons.
 
 <sup>3</sup> Les organes d’exécution tiennent un registre des employeurs et le mettent à jour au moins une fois par année.
 
-<sup>4</sup> Chaque année, les organes d’exécution font rapport à l’Office fédéral de l’industrie, des arts et métiers et du travail[^7] (Office fédéral) sur l’exécution de la loi.
+<sup>4</sup> Chaque année, les organes d’exécution font rapport à l’Office fédéral de l’industrie, des arts et métiers et du travail[^8] (Office fédéral) sur l’exécution de la loi.
 
-###### Art. 16[^8]
+###### Art. 16[^9]
 
 ###### Art. 17 Haute surveillance
 
 L’office fédéral exerce la haute surveillance sur l’exécution de la loi.
 
-###### Art. 18[^9]
+###### Art. 18[^10]
 
-###### Art. 19[^10] Secret de fonction
+###### Art. 19[^11] Secret de fonction
 
 Les personnes chargées d’exécuter la présente loi ou d’en surveiller l’exécution sont tenues au secret de fonction.
 
 # Chapitre 5 Dispositions finales
 
-###### Art. 20[^11] Dispositions d’exécution
+###### Art. 20[^12] Dispositions d’exécution
 
 Le Conseil fédéral édicte les dispositions d’exécution après avoir entendu les cantons et les organisations intéressées.
 
 ###### Art. 21 Modification et abrogation du droit en vigueur
 
-### (Ne concerne que le texte allemand).
-
-### La loi du 13 mars 1964 sur le travail[^12] est modifiée comme il suit:
-
-Art. 3, let. f.
-
-..*.*
-
-### La loi fédérale du 12 décembre 1940 sur le travail à domicile[^13] est abrogée.
+…[^13]
 
 ###### Art. 22 Prescriptions réservées
 
@@ -165,17 +159,17 @@ Sont notamment réservées:
 
 Date de l’entrée en vigueur: 1<sup>er</sup> avril 1983[^14]
 
-[^1]: Nouvelle teneur selon l’art. 1 let. f de l’O du 10 janv. 1996 (RO 1996 208).
-[^2]: [RS 1 3; RO 1976 2001]. Aux dispositions mentionnées correspondent actuellement les art. 41, 45, 59, 63, 110, 123, 147 et 178 de la Constitution du 18 avril 1999 (RS 101).
-[^3]: FF 1980 II 282
-[^4]: A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur de la LF du 13 déc. 2002 (RO 2006 3459).
-[^5]: RS 311.0
-[^6]: RS 313.0
-[^7]: Actuellement «Secrétariat d’Etat à l’économie (SECO)» (art. 5 de l’O du 14 juin 1999 sur l’organisation du Département fédéral de l’économie – RS 172.216.1) (voir RO 2000 187 art. 3).
-[^8]: Abrogé par le ch. 100 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, avec effet au 1er janv. 2007 (RS 173.32).
-[^9]: Abrogé par le ch. II 3 de l'annexe à la LF du 20 mars 2008 (Réorganisation des commissions extraparlementaires), avec effet au 1er janv. 2009 (RO 2008 5941 5944; FF 2007 6273).
-[^10]: Nouvelle teneur selon le ch. II 3 de l'annexe à la LF du 20 mars 2008 (Réorganisation des commissions extraparlementaires), en vigueur depuis le 1er janv. 2009 (RO 2008 5941 5944; FF 2007 6273).
-[^11]: Nouvelle teneur selon le ch. II 3 de l'annexe à la LF du 20 mars 2008 (Réorganisation des commissions extraparlementaires), en vigueur depuis le 1er janv. 2009 (RO 2008 5941 5944; FF 2007 6273).
-[^12]: RS 822.11. La modification mentionnée ci-après est insérée dans ladite loi.
-[^13]: [RS 8 231; RO 1971 1461 disp. fin. et trans. tit. X art. 6 ch. 4, 1951 1239 art. 14 al. 2, 1966 57 art. 68]
+[^1]: Nouvelle teneur selon l’art. 1 let. f de l’O du 10 janv. 1996, en vigueur depuis le 1er fév. 1996 (RO 1996 208).
+[^2]: RS 101
+[^3]: Nouvelle teneur selon le ch. I 10 de la LF du 17 déc. 2021 sur l’adaptation du droit pénal accessoire au droit des sanctions modifié, en vigueur depuis le 1er juil. 2023 (RO 2023 254; FF 2018 2889).
+[^4]: FF 1980 II 282
+[^5]: Nouvelle teneur selon le ch. I 10 de la LF du 17 déc. 2021 sur l’adaptation du droit pénal accessoire au droit des sanctions modifié, en vigueur depuis le 1er juil. 2023 (RO 2023 254; FF 2018 2889).
+[^6]: RS 311.0
+[^7]: RS 313.0
+[^8]: Actuellement «Secrétariat d’Etat à l’économie (SECO)» (art. 5 de l’O du 14 juin 1999 sur l’organisation du Département fédéral de l’économie – RS 172.216.1) (voir RO 2000 187 art. 3).
+[^9]: Abrogé par le ch. 100 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif fédéral, avec effet au 1er janv. 2007 (RO 2006 2197, 1069; FF 2001 4000).
+[^10]: Abrogé par le ch. II 3 de l’annexe à la LF du 20 mars 2008 (Réorganisation des commissions extraparlementaires), avec effet au 1er janv. 2009 (RO 2008 5941 5944; FF 2007 6273).
+[^11]: Nouvelle teneur selon le ch. II 3 de l’annexe à la LF du 20 mars 2008 (Réorganisation des commissions extraparlementaires), en vigueur depuis le 1er janv. 2009 (RO 2008 5941 5944; FF 2007 6273).
+[^12]: Nouvelle teneur selon le ch. II 3 de l’annexe à la LF du 20 mars 2008 (Réorganisation des commissions extraparlementaires), en vigueur depuis le 1er janv. 2009 (RO 2008 5941 5944; FF 2007 6273).
+[^13]: Les mod. peuvent être consultées au RO 1983 108.
 [^14]: ACF du 20 déc. 1982 (RO 1983 113)
