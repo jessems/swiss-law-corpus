@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/274_274_274"
 title: "Legge federale del 28 agosto 1992 sulla protezione dei marchi e delle indicazioni di provenienza (Legge sulla protezione dei marchi, LPM)"
 short: "LPM"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/274_274_274/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1993-274_274_274-20220101-it-xml-3.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/274_274_274/20230701/it/xml/fedlex-data-admin-ch-eli-cc-1993-274_274_274-20230701-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulla protezione dei marchi e delle indicazioni <br>di proveni
 
 (Legge sulla protezione dei marchi, LPM)
 
-del 28 agosto 1992 (Stato 1° gennaio 2022)
+del 28 agosto 1992 (Stato 1° luglio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -821,32 +821,32 @@ A querela della parte lesa è punito con una pena detentiva fino a un anno o con
 
 <sup>2</sup> È punito con la stessa pena, su querela della parte lesa, chiunque rifiuta d’indicare la provenienza e la quantità degli oggetti in suo possesso muniti illecitamente di un marchio, nonché i destinatari e l’entità delle loro ulteriori forniture ad acquirenti commerciali.
 
-<sup>3</sup> Se agisce per mestiere, l’autore del reato è perseguito d’ufficio. È punito con una pena detentiva fino a cinque anni o con una pena pecuniaria. Con la pena detentiva è cumulata una pena pecuniaria.
+<sup>3</sup> Se agisce per mestiere, l’autore del reato è perseguito d’ufficio. È punito con una pena detentiva fino a cinque anni o con una pena pecuniaria. ...[^90]
 
 ###### Art. 62 Uso fraudolento del marchio
 
 <sup>1</sup>
 
-Su querela della parte lesa è punito con una pena detentiva fino a un anno o con una pena pecuniaria chiunque:[^90]
+Su querela della parte lesa è punito con una pena detentiva fino a un anno o con una pena pecuniaria chiunque:[^91]
 
 - a. contrassegna illecitamente prodotti o servizi con il marchio di un terzo a scopo di inganno, facendo credere che si tratta di prodotti o di servizi originali;
 - b. offre o immette in commercio come originali prodotti muniti illecitamente del marchio di un terzo oppure offre o fornisce come originali servizi contrassegnati con il marchio di un terzo.
 
-<sup>2</sup> Se agisce per mestiere, l’autore del reato è perseguito d’ufficio. È punito con una pena detentiva fino a cinque anni o con una pena pecuniaria. Con la pena detentiva è cumulata una pena pecuniaria.[^91]
+<sup>2</sup> Se agisce per mestiere, l’autore del reato è perseguito d’ufficio. È punito con una pena detentiva fino a cinque anni o con una pena pecuniaria ....[^92] [^93]
 
-<sup>3</sup> …[^92]
+<sup>3</sup> …[^94]
 
 ###### Art. 63 Uso, contrario al regolamento, di un marchio di garanzia o di un marchio collettivo
 
-<sup>1</sup> Su querela della parte lesa è punito con una pena detentiva fino a un anno o con una pena pecuniaria chiunque intenzionalmente usa un marchio di garanzia o un marchio collettivo in modo contrario al regolamento.[^93]
+<sup>1</sup> Su querela della parte lesa è punito con una pena detentiva fino a un anno o con una pena pecuniaria chiunque intenzionalmente usa un marchio di garanzia o un marchio collettivo in modo contrario al regolamento.[^95]
 
 <sup>2</sup> È parimenti punito su querela della parte lesa chiunque rifiuta d’indicare la provenienza degli oggetti muniti di un marchio di garanzia o di un marchio collettivo apposti in modo contrario al regolamento e che sono in suo possesso.
 
 <sup>3</sup> Se sono toccate disposizioni poco importanti del regolamento, il giudice può rinunciare a qualsiasi pena.
 
-<sup>4</sup> Se agisce per mestiere, l’autore del reato è perseguito d’ufficio. È punito con una pena detentiva fino a cinque anni o con una pena pecuniaria. Con la pena detentiva è cumulata una pena pecuniaria.[^94]
+<sup>4</sup> Se agisce per mestiere, l’autore del reato è perseguito d’ufficio. È punito con una pena detentiva fino a cinque anni o con una pena pecuniaria.[^96] ...[^97]
 
-###### Art. 64[^95] Uso di indicazioni di provenienza non pertinenti
+###### Art. 64[^98] Uso di indicazioni di provenienza non pertinenti
 
 <sup>1</sup>
 
@@ -856,7 +856,7 @@ Su querela della parte lesa è punito con una pena detentiva fino a un anno o co
 - b. usa una designazione che può essere confusa con un’indicazione di provenienza non pertinente;
 - c. crea un rischio di inganno usando un nome, una ditta, un indirizzo o un marchio in rapporto con prodotti o servizi d’altra provenienza.
 
-<sup>2</sup> Se agisce per mestiere, l’autore del reato è punito con una pena detentiva fino a cinque anni o con una pena pecuniaria. Con la pena detentiva è cumulata una pena pecuniaria.
+<sup>2</sup> Se agisce per mestiere, l’autore del reato è punito con una pena detentiva fino a cinque anni o con una pena pecuniaria. ...[^99]
 
 <sup>3</sup> L’IPI può sporgere denuncia all’autorità di perseguimento penale competente e avvalersi nel procedimento dei diritti dell’accusatore privato.
 
@@ -864,7 +864,7 @@ Su querela della parte lesa è punito con una pena detentiva fino a un anno o co
 
 È punito con la multa fino a 20 000 franchi chiunque intenzionalmente viola le prescrizioni relative al segno d’identificazione del produttore.
 
-###### Art. 65a[^96] Atti esenti da pena
+###### Art. 65a[^100] Atti esenti da pena
 
 Gli atti di cui all’articolo 13 capoverso 2<sup>bis</sup> sono esenti da pena.
 
@@ -878,41 +878,41 @@ Gli atti di cui all’articolo 13 capoverso 2<sup>bis</sup> sono esenti da pena.
 
 ###### Art. 67 Infrazioni commesse nell’azienda
 
-Gli articoli 6 e 7 della legge federale del 22 marzo 1974[^97] sul diritto penale amministrativo si applicano alle infrazioni commesse nella gestione di un’azienda, da un subordinato, da un mandatario o da un rappresentante.
+Gli articoli 6 e 7 della legge federale del 22 marzo 1974[^101] sul diritto penale amministrativo si applicano alle infrazioni commesse nella gestione di un’azienda, da un subordinato, da un mandatario o da un rappresentante.
 
-###### Art. 68[^98] Confisca nel procedimento penale
+###### Art. 68[^102] Confisca nel procedimento penale
 
-L’articolo 69 del Codice penale[^99] è applicabile; il giudice può ordinare che un oggetto munito illecitamente di un marchio o di un’indicazione di provenienza sia confiscato in quanto tale.
+L’articolo 69 del Codice penale[^103] è applicabile; il giudice può ordinare che un oggetto munito illecitamente di un marchio o di un’indicazione di provenienza sia confiscato in quanto tale.
 
 ###### Art. 69 Competenze delle autorità cantonali
 
 Il perseguimento penale spetta ai Cantoni.
 
-## Capitolo 3: Intervento dell’Ufficio federale della dogana e della sicurezza dei confini[^100]
+## Capitolo 3: Intervento dell’Ufficio federale della dogana e della sicurezza dei confini[^104]
 
-###### Art. 70[^101] Denuncia di merci sospette
+###### Art. 70[^105] Denuncia di merci sospette
 
-<sup>1</sup> L’Ufficio federale della dogana e della sicurezza dei confini (UDSC) è autorizzato ad avvisare il titolare di un marchio, l’avente diritto a un’indicazione di provenienza o una parte legittimata ad agire in virtù dell’articolo 56 qualora vi sia il sospetto dell’imminente introduzione nel territorio doganale svizzero o dell’imminente asportazione dal territorio doganale svizzero di merci munite illecitamente di un marchio o di un’indicazione di provenienza.[^102]
+<sup>1</sup> L’Ufficio federale della dogana e della sicurezza dei confini (UDSC) è autorizzato ad avvisare il titolare di un marchio, l’avente diritto a un’indicazione di provenienza o una parte legittimata ad agire in virtù dell’articolo 56 qualora vi sia il sospetto dell’imminente introduzione nel territorio doganale svizzero o dell’imminente asportazione dal territorio doganale svizzero di merci munite illecitamente di un marchio o di un’indicazione di provenienza.[^106]
 
-<sup>2</sup> In tali casi, l’UDSC[^103] è autorizzata a trattenere la merce per tre giorni feriali, affinché il titolare del marchio, l’avente diritto a un’indicazione di provenienza oppure un’associazione professionale o economica legittimata ad agire in virtù dell’articolo 56 possa presentare una domanda secondo l’articolo 71
+<sup>2</sup> In tali casi, l’UDSC[^107] è autorizzata a trattenere la merce per tre giorni feriali, affinché il titolare del marchio, l’avente diritto a un’indicazione di provenienza oppure un’associazione professionale o economica legittimata ad agire in virtù dell’articolo 56 possa presentare una domanda secondo l’articolo 71
 
 ###### Art. 71 Domanda d’intervento
 
-<sup>1</sup> Se dispone di indizi concreti per ritenere imminente l’introduzione nel territorio doganale svizzero o l’asportazione dal territorio doganale svizzero di merci munite illecitamente di un marchio o di un’indicazione di provenienza, il titolare di un marchio, il titolare di una licenza legittimato ad agire, l’avente diritto a un’indicazione di provenienza o una parte legittimata ad agire in virtù dell’articolo 56 può chiedere per scritto all’Amministrazione delle dogane di negare lo svincolo di tali merci.[^104]
+<sup>1</sup> Se dispone di indizi concreti per ritenere imminente l’introduzione nel territorio doganale svizzero o l’asportazione dal territorio doganale svizzero di merci munite illecitamente di un marchio o di un’indicazione di provenienza, il titolare di un marchio, il titolare di una licenza legittimato ad agire, l’avente diritto a un’indicazione di provenienza o una parte legittimata ad agire in virtù dell’articolo 56 può chiedere per scritto all’Amministrazione delle dogane di negare lo svincolo di tali merci.[^108]
 
-<sup>2</sup> Il richiedente deve fornire tutte le informazioni utili di cui dispone e che sono necessarie all’Amministrazione delle dogane per decidere in merito alla sua domanda; le rimette in particolare una descrizione esatta delle merci.[^105]
+<sup>2</sup> Il richiedente deve fornire tutte le informazioni utili di cui dispone e che sono necessarie all’Amministrazione delle dogane per decidere in merito alla sua domanda; le rimette in particolare una descrizione esatta delle merci.[^109]
 
 <sup>3</sup> L’Amministrazione delle dogane decide definitivamente. Può riscuotere una tassa per coprire le spese amministrative.
 
-###### Art. 72[^106] Ritenzione della merce
+###### Art. 72[^110] Ritenzione della merce
 
-<sup>1</sup> Se, in seguito a una domanda d’intervento ai sensi dell’articolo 71 capoverso 1, ha motivi fondati di sospettare che una determinata merce destinata all’introduzione nel territorio doganale svizzero o all’asportazione dal territorio doganale svizzero sia munita illecitamente di un marchio o di un’indicazione di provenienza, l’Amministrazione delle dogane lo comunica al richiedente, nonché al dichiarante, al detentore o al proprietario della merce.[^107]
+<sup>1</sup> Se, in seguito a una domanda d’intervento ai sensi dell’articolo 71 capoverso 1, ha motivi fondati di sospettare che una determinata merce destinata all’introduzione nel territorio doganale svizzero o all’asportazione dal territorio doganale svizzero sia munita illecitamente di un marchio o di un’indicazione di provenienza, l’Amministrazione delle dogane lo comunica al richiedente, nonché al dichiarante, al detentore o al proprietario della merce.[^111]
 
 <sup>2</sup> L’Amministrazione delle dogane trattiene la merce al massimo per dieci giorni feriali a decorrere dal momento della comunicazione secondo il capoverso 1, per consentire al richiedente di chiedere provvedimenti cautelari.
 
 <sup>3</sup> In casi motivati, l’Amministrazione delle dogane può trattenere la merce per altri dieci giorni feriali al massimo.
 
-###### Art. 72a[^108] Campioni
+###### Art. 72a[^112] Campioni
 
 <sup>1</sup> Durante la ritenzione della merce, l’Amministrazione delle dogane è abilitata, su domanda, a consegnare o inviare, per esame, campioni della merce al richiedente o a consentirgli di ispezionare la merce ritenuta.
 
@@ -920,7 +920,7 @@ Il perseguimento penale spetta ai Cantoni.
 
 <sup>3</sup> Dopo l’esame, i campioni, sempre che ciò sia opportuno, devono essere restituiti. Se rimangono presso il richiedente, i campioni sottostanno alle disposizioni della legislazione doganale.
 
-###### Art. 72b[^109] Tutela dei segreti di fabbricazione e d’affari
+###### Art. 72b[^113] Tutela dei segreti di fabbricazione e d’affari
 
 <sup>1</sup> Contemporaneamente alla comunicazione di cui all’articolo 72 capoverso 1, l’Amministrazione delle dogane informa il dichiarante, detentore o proprietario della merce della possibile consegna di campioni o della possibilità di ispezionarli secondo l’articolo 72*a* capoverso 1.
 
@@ -928,7 +928,7 @@ Il perseguimento penale spetta ai Cantoni.
 
 <sup>3</sup> L’Amministrazione delle dogane può, su richiesta motivata del dichiarante, detentore o proprietario, rifiutare la consegna di campioni.
 
-###### Art. 72c[^110] Domanda di distruzione della merce
+###### Art. 72c[^114] Domanda di distruzione della merce
 
 <sup>1</sup> Insieme con la domanda secondo l’articolo 71 capoverso 1, il richiedente può chiedere per scritto all’Amministrazione delle dogane di distruggere la merce.
 
@@ -936,29 +936,29 @@ Il perseguimento penale spetta ai Cantoni.
 
 <sup>3</sup> La domanda di distruzione della merce non implica un prolungamento dei termini per chiedere provvedimenti cautelari secondo l’articolo 72 capoversi 2 e 3.
 
-###### Art. 72d[^111] Consenso
+###### Art. 72d[^115] Consenso
 
 <sup>1</sup> Per la distruzione della merce è necessario il consenso del dichiarante, detentore o proprietario.
 
 <sup>2</sup> Il consenso è considerato dato se il dichiarante, detentore o proprietario non si oppone espressamente alla distruzione della merce entro i termini di cui all’articolo 72 capoversi 2 e 3.
 
-###### Art. 72e[^112] Mezzi probatori
+###### Art. 72e[^116] Mezzi probatori
 
 Prima della distruzione della merce, l’Amministrazione delle dogane preleva campioni e li conserva come prova per un’eventuale azione per risarcimento dei danni.
 
-###### Art. 72f[^113] Risarcimento
+###### Art. 72f[^117] Risarcimento
 
 <sup>1</sup> Se la distruzione della merce si rivela ingiustificata, soltanto il richiedente risponde del danno.
 
 <sup>2</sup> Se il dichiarante, detentore o proprietario ha acconsentito per scritto alla distruzione della merce, il richiedente non può essere chiamato a rispondere del danno nemmeno se successivamente la distruzione si rivela ingiustificata.
 
-###### Art. 72g[^114] Spese
+###### Art. 72g[^118] Spese
 
 <sup>1</sup> Le spese per la distruzione della merce sono a carico del richiedente.
 
 <sup>2</sup> Sulle spese per il prelievo e la conservazione di campioni ai sensi dell’articolo 72*e* decide il giudice nell’ambito del giudizio relativo alle pretese di risarcimento dei danni secondo l’articolo 72*f* capoverso 1.
 
-###### Art. 72h[^115] Dichiarazione di responsabilità e risarcimento
+###### Art. 72h[^119] Dichiarazione di responsabilità e risarcimento
 
 <sup>1</sup> Se vi è da temere un danno dovuto alla ritenzione della merce, l’Amministrazione delle dogane può subordinare la ritenzione a una dichiarazione di responsabilità da parte del richiedente. Al posto di tale dichiarazione, l’Amministrazione delle dogane può, in casi motivati, chiedere al richiedente un’adeguata garanzia.
 
@@ -976,13 +976,13 @@ Il Consiglio federale emana le disposizioni esecutive.
 
 ###### Art. 74 Diritto previgente: abrogazione
 
-La legge federale del 26 settembre 1890[^116] concernente la protezione delle marche di fabbrica e di commercio, delle indicazioni di provenienza di merci e delle distinzioni industriali è abrogata. L’articolo 16<sup>bis</sup> capoverso 2 rimane tuttavia applicabile sino all’entrata in vigore dell’articolo 36 della presente legge.
+La legge federale del 26 settembre 1890[^120] concernente la protezione delle marche di fabbrica e di commercio, delle indicazioni di provenienza di merci e delle distinzioni industriali è abrogata. L’articolo 16<sup>bis</sup> capoverso 2 rimane tuttavia applicabile sino all’entrata in vigore dell’articolo 36 della presente legge.
 
 ###### Art. 75 Modificazione del diritto in vigore
 
-<sup>1.</sup> e 2. …[^117]
+<sup>1.</sup> e 2. …[^121]
 
-<sup>3.</sup> In tutti gli atti legislativi, l’espressione «marchio di fabbrica e di commercio» è sostituita con il termine «marchio», fatti salvi gli articoli 1 e 2 della legge federale del 5 giugno 1931[^118] per la protezione degli stemmi pubblici e di altri segni pubblici. Gli atti legislativi rispettivi saranno adattati alla prossima occasione.
+<sup>3.</sup> In tutti gli atti legislativi, l’espressione «marchio di fabbrica e di commercio» è sostituita con il termine «marchio», fatti salvi gli articoli 1 e 2 della legge federale del 5 giugno 1931[^122] per la protezione degli stemmi pubblici e di altri segni pubblici. Gli atti legislativi rispettivi saranno adattati alla prossima occasione.
 
 ## Capitolo 3: Disposizioni transitorie
 
@@ -1008,9 +1008,9 @@ Se le domande di registrazione concernenti marchi esclusi dalla registrazione da
 
 <sup>1</sup> Chi, prima dell’entrata in vigore della presente legge, ha usato per primo un marchio su prodotti o sul loro imballaggio o per designare servizi, gode di un diritto prioritario rispetto a quello del primo depositante, a condizione di depositare il marchio entro due anni a partire dall’entrata in vigore della presente legge e di indicare il momento a partire dal quale il marchio è stato usato.
 
-<sup>2</sup> …[^119]
+<sup>2</sup> …[^123]
 
-###### Art. 78a[^120] Legittimazione all’azione dei titolari di licenza
+###### Art. 78a[^124] Legittimazione all’azione dei titolari di licenza
 
 Gli articoli 55 capoverso 4 e 59 capoverso 5 sono applicabili unicamente ai contratti di licenza conclusi o confermati dopo l’entrata in vigore della modifica del 22 giugno 2007 della presente legge.
 
@@ -1022,9 +1022,9 @@ Gli articoli 55 capoverso 4 e 59 capoverso 5 sono applicabili unicamente ai cont
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° aprile 1993[^121]
+Data dell’entrata in vigore: 1° aprile 1993[^125]
 
-Art. 36: 1° gennaio 1994[^122]
+Art. 36: 1° gennaio 1994[^126]
 
 [^1]: RS 101
 [^2]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
@@ -1085,7 +1085,7 @@ Art. 36: 1° gennaio 1994[^122]
 [^57]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
 [^58]: Introdotto dal n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
 [^59]: Introdotto dal n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^60]: [RU 1995 1469, 1996 1725 all. n. 3, 1998 3033 all. n. 5, 2001 2790 all. n. 5, 2002 775, 2003 4803 all. n. 6, 2004 3553, 2005 971, 2006 2197 all. n. 94 2363 n. II, 2008 785, 2011 5227 n. I 2.8, 2013 3095 all. 1 n. 3. RU 2017 249 all. n. I.]. Vedi ora la LF del 20 giu. 2014 (RS 817.0).
+[^60]: [RU 1995 1469; 1996 1725 all. n. 3; 1998 3033 all. n. 5; 2001 2790 all. n. 5; 2002 775; 2003 4803 all. n. 6; 2004 3553; 2005 971; 2006 2197 all. n. 94, 2363 n. II; 2008 785; 2011 5227 n. I 2.8; 2013 3095 all. 1 n. 3. RU 2017 249 all. n. I]. Vedi ora la LF del 20 giu. 2014 (RS 817.0).
 [^61]: Introdotto dal n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
 [^62]: Introdotto dal n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
 [^63]: RS 910.1
@@ -1115,36 +1115,40 @@ Art. 36: 1° gennaio 1994[^122]
 [^87]: Nuovo testo giusta l’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^88]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
 [^89]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^90]: Nuovo testo giusta l’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^90]: Terzo per. abrogato dal n. I 6 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
 [^91]: Nuovo testo giusta l’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^92]: Abrogato dal n. I della LF del 21 giu. 2013, con effetto dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^92]: Per. abrogato dal n. I 6 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
 [^93]: Nuovo testo giusta l’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^94]: Nuovo testo giusta l’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^95]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^96]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^97]: RS 313.0
-[^98]: Nuovo testo giusta l’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^99]: RS 311.0
-[^100]: Nuovo testo giusta il n. I 3 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore il 1° gen. 2022 (RU 2020 2743).
-[^101]: Nuovo testo giusta l’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^102]: Nuovo testo giusta il n. I 3 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore il 1° gen. 2022 (RU 2020 2743).
-[^103]: Nuova espr. giusta il n. I 3 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore il 1° gen. 2022 (RU 2020 2743). Di detta mod. é tenuto conto in tutto il presente testo.
-[^104]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^105]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^106]: Nuovo testo giusta l’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^107]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^108]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^109]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^110]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^111]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^94]: Abrogato dal n. I della LF del 21 giu. 2013, con effetto dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^95]: Nuovo testo giusta l’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^96]: Nuovo testo giusta l’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^97]: Terzo per. abrogato dal n. I 6 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^98]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^99]: Per. abrogato dal n. I 6 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^100]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^101]: RS 313.0
+[^102]: Nuovo testo giusta l’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^103]: RS 311.0
+[^104]: Nuovo testo giusta il n. I 3 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore il 1° gen. 2022 (RU 2020 2743).
+[^105]: Nuovo testo giusta l’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^106]: Nuovo testo giusta il n. I 3 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore il 1° gen. 2022 (RU 2020 2743).
+[^107]: Nuova espr. giusta il n. I 3 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore il 1° gen. 2022 (RU 2020 2743). Di detta mod. é tenuto conto in tutto il presente testo.
+[^108]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^109]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^110]: Nuovo testo giusta l’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^111]: Nuovo testo giusta il n. I della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
 [^112]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^113]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^114]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^115]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^116]: [CS 2 829; RU 1951 931 art. 1, 1971 1617, 1988 1776 all. n. I lett. e]
-[^117]: Queste modifiche possono essere consultate alla RU 1993 274.
-[^118]: [CS 2 919; RU 2006 2197 all. n. 25, 2008 3437 II 13. RU 2015 3679 all. 3 n. I 1] . Vedi ora la LF del 21 giu. 2013 (RS 232.21).
-[^119]: Abrogato dal n. II 11 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^120]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007 sui brevetti, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^121]: DCF del 23 dic. 1992.
-[^122]: O del 26 apr. 1993 (RU 1993 1839).
+[^116]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^117]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^118]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^119]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^120]: [CS 2 829; RU 1951 931 art. 1, 1971 1617, 1988 1776 all. n. I lett. e]
+[^121]: Queste modifiche possono essere consultate alla RU 1993 274.
+[^122]: [CS 2 919; RU 2006 2197 all. n. 25, 2008 3437 II 13. RU 2015 3679 all. 3 n. I 1] . Vedi ora la LF del 21 giu. 2013 (RS 232.21).
+[^123]: Abrogato dal n. II 11 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^124]: Introdotto dall’all. n. 3 della LF del 22 giu. 2007 sui brevetti, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^125]: DCF del 23 dic. 1992.
+[^126]: O del 26 apr. 1993 (RU 1993 1839).

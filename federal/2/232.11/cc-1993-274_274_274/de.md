@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/274_274_274"
 title: "Bundesgesetz vom 28. August 1992 über den Schutz von Marken und Herkunftsangaben (Markenschutzgesetz, MSchG)"
 short: "MSchG"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/274_274_274/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1993-274_274_274-20220101-de-xml-3.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/274_274_274/20230701/de/xml/fedlex-data-admin-ch-eli-cc-1993-274_274_274-20230701-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über den Schutz von Marken und Herkunftsangaben
 
 (Markenschutzgesetz, MSchG)
 
-vom 28. August 1992 (Stand am 1. Januar 2022)
+vom 28. August 1992 (Stand am 1. Juli 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -106,7 +106,7 @@ Wer eine mit einer Marke gekennzeichnete Ware oder Dienstleistung auf einer offi
 
 <sup>3</sup> Der Verlängerungsantrag muss innerhalb der letzten zwölf Monate vor Ablauf der Gültigkeitsdauer, spätestens jedoch innerhalb von sechs Monaten nach ihrem Ablauf beim IGE eingereicht werden.[^11]
 
-<sup>4</sup> ...[^12]
+<sup>4</sup> …[^12]
 
 ###### Art. 11 Gebrauch der Marke
 
@@ -196,7 +196,7 @@ Ist in einem Wörterbuch, in einem anderen Nachschlagewerk oder in einem ähnlic
 
 ###### Art. 20
 
-<sup>1</sup> ...[^18]
+<sup>1</sup> …[^18]
 
 <sup>2</sup> Gewähren für die Schweiz verbindliche völkerrechtliche Verträge weitergehende Rechte als dieses Gesetz, so gelten diese auch für schweizerische Staatsangehörige.
 
@@ -296,7 +296,7 @@ Für die Hinterlegung sind beim IGE einzureichen:
 
 <sup>3</sup> Für die Hinterlegung müssen die in der Verordnung dafür vorgesehenen Gebühren bezahlt werden.[^24]
 
-<sup>4</sup> ...[^25]
+<sup>4</sup> …[^25]
 
 ###### Art. 29 Hinterlegungsdatum
 
@@ -384,7 +384,7 @@ Das IGE weist den Antrag ab, wenn:
 
 Der Bundesrat regelt die Einzelheiten des Verfahrens.
 
-### 4. Abschnitt: ...
+### 4. Abschnitt: …
 
 ###### Art. 36[^34]
 
@@ -463,7 +463,7 @@ Die Weiterbehandlung ist ausgeschlossen bei Versäumnis:
 
 <sup>1</sup> Ausser in den in diesem Gesetz genannten Fällen sind Gebühren zu entrichten für Amtshandlungen, die durch einen besonderen Antrag veranlasst werden.
 
-<sup>2</sup> ...[^44]
+<sup>2</sup> …[^44]
 
 ## 4. Kapitel:[^45] Internationale Markenregistrierung
 
@@ -632,7 +632,7 @@ Wenn die Interessen einer Wirtschaftsbranche es erfordern, kann der Bundesrat vo
 
 ## 2. Kapitel: Registrierung von geografischen Angaben[^66]
 
-###### Art. 50b[^67] ...
+###### Art. 50b[^67] …
 
 <sup>1</sup> Der Bundesrat schafft ein Register für geografische Angaben für Waren, mit Ausnahme von landwirtschaftlichen Erzeugnissen, verarbeiteten landwirtschaftlichen Erzeugnissen und Wein sowie waldwirtschaftlichen Erzeugnissen und deren Verarbeitungsprodukten.
 
@@ -821,32 +821,32 @@ Auf Antrag des Verletzten wird mit Freiheitsstrafe bis zu einem Jahr oder Geldst
 
 <sup>2</sup> Ebenso wird auf Antrag des Verletzten bestraft, wer sich weigert, Herkunft und Menge der in seinem Besitz befindlichen Gegenstände, die widerrechtlich mit der Marke versehen sind, anzugeben und Adressaten sowie Ausmass einer Weitergabe an gewerbliche Abnehmer zu nennen.
 
-<sup>3</sup> Handelt der Täter gewerbsmässig, so wird er von Amtes wegen verfolgt. Die Strafe ist Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe. Mit der Freiheitsstrafe ist eine Geldstrafe zu verbinden.
+<sup>3</sup> Handelt der Täter gewerbsmässig, so wird er von Amtes wegen verfolgt. Die Strafe ist Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe. …[^87]
 
 ###### Art. 62 Betrügerischer Markengebrauch
 
 <sup>1</sup>
 
-Auf Antrag des Verletzten wird mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft, wer:[^87]
+Auf Antrag des Verletzten wird mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft, wer:[^88]
 
 - a. Waren oder Dienstleistungen zum Zwecke der Täuschung widerrechtlich mit der Marke eines anderen kennzeichnet und auf diese Weise den Anschein erweckt, es handle sich um Originalwaren oder -dienstleistungen;
 - b. widerrechtlich mit der Marke eines anderen gekennzeichnete Waren oder Dienstleistungen als Originalwaren anbietet oder in Verkehr setzt oder als Originaldienstleistungen anbietet oder erbringt.
 
-<sup>2</sup> Handelt der Täter gewerbsmässig, so wird er von Amtes wegen verfolgt. Die Strafe ist Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe. Mit der Freiheitsstrafe ist eine Geldstrafe zu verbinden.[^88]
+<sup>2</sup> Handelt der Täter gewerbsmässig, so wird er von Amtes wegen verfolgt. Die Strafe ist Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe. …[^89] [^90]
 
-<sup>3</sup> ...[^89]
+<sup>3</sup> …[^91]
 
 ###### Art. 63 Reglementswidriger Gebrauch einer Garantie-<br>oder Kollektivmarke
 
-<sup>1</sup> Auf Antrag des Verletzten wird mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft, wer eine Garantie- oder Kollektivmarke vorsätzlich in reglementswidriger Weise gebraucht.[^90]
+<sup>1</sup> Auf Antrag des Verletzten wird mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft, wer eine Garantie- oder Kollektivmarke vorsätzlich in reglementswidriger Weise gebraucht.[^92]
 
 <sup>2</sup> Ebenso wird auf Antrag des Verletzten bestraft, wer sich weigert, die Herkunft der reglementswidrig mit einer Garantie- oder Kollektivmarke versehenen und in seinem Besitz befindlichen Gegenstände anzugeben.
 
 <sup>3</sup> Sind nur unwesentliche Bestimmungen des Reglements betroffen, so kann von einer Bestrafung abgesehen werden.
 
-<sup>4</sup> Handelt der Täter gewerbsmässig, so wird er von Amtes wegen verfolgt. Die Strafe ist Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe. Mit der Freiheitsstrafe ist eine Geldstrafe zu verbinden.[^91]
+<sup>4</sup> Handelt der Täter gewerbsmässig, so wird er von Amtes wegen verfolgt. Die Strafe ist Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe. …[^93] [^94]
 
-###### Art. 64[^92] Gebrauch unzutreffender Herkunftsangaben
+###### Art. 64[^95] Gebrauch unzutreffender Herkunftsangaben
 
 <sup>1</sup>
 
@@ -856,7 +856,7 @@ Mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe wird bestraft, wer vor
 - b. eine mit einer unzutreffenden Herkunftsangabe verwechselbare Bezeichnung gebraucht;
 - c. eine Täuschungsgefahr schafft, indem er einen Namen, eine Firma, eine Adresse oder eine Marke im Zusammenhang mit Waren oder Dienstleistungen fremder Herkunft gebraucht.
 
-<sup>2</sup> Handelt der Täter gewerbsmässig, so ist die Strafe Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe. Mit der Freiheitsstrafe ist eine Geldstrafe zu verbinden.
+<sup>2</sup> Handelt der Täter gewerbsmässig, so ist die Strafe Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe. …[^96]
 
 <sup>3</sup> Das IGE kann bei der zuständigen Strafverfolgungsbehörde Anzeige erstatten und im Verfahren die Rechte einer Privatklägerschaft wahrnehmen.
 
@@ -864,7 +864,7 @@ Mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe wird bestraft, wer vor
 
 Wer vorsätzlich die Vorschriften über das Produzentenkennzeichen verletzt, wird mit Busse bis zu 20 000 Franken bestraft.
 
-###### Art. 65a[^93] Nicht strafbare Handlungen
+###### Art. 65a[^97] Nicht strafbare Handlungen
 
 Handlungen nach Artikel 13 Absatz 2<sup>bis</sup> sind nicht strafbar.
 
@@ -878,41 +878,41 @@ Handlungen nach Artikel 13 Absatz 2<sup>bis</sup> sind nicht strafbar.
 
 ###### Art. 67 Widerhandlungen in Geschäftsbetrieben
 
-Bei Widerhandlungen in Geschäftsbetrieben, durch Untergebene, Beauftragte oder Vertreter gelten die Artikel 6 und 7 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^94].
+Bei Widerhandlungen in Geschäftsbetrieben, durch Untergebene, Beauftragte oder Vertreter gelten die Artikel 6 und 7 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^98].
 
-###### Art. 68[^95] Einziehung im Strafverfahren
+###### Art. 68[^99] Einziehung im Strafverfahren
 
-Artikel 69 des Strafgesetzbuches[^96] ist anwendbar; der Richter kann anordnen, dass ein widerrechtlich mit einer Marke oder einer Herkunftsangabe versehener Gegenstand als Ganzes einzuziehen ist.
+Artikel 69 des Strafgesetzbuches[^100] ist anwendbar; der Richter kann anordnen, dass ein widerrechtlich mit einer Marke oder einer Herkunftsangabe versehener Gegenstand als Ganzes einzuziehen ist.
 
 ###### Art. 69 Zuständigkeit der kantonalen Behörden
 
 Die Strafverfolgung ist Sache der Kantone.
 
-## 3. Kapitel: Hilfeleistung des Bundesamtes für Zoll und Grenzsicherheit[^97]
+## 3. Kapitel: Hilfeleistung des Bundesamtes für Zoll und Grenzsicherheit[^101]
 
-###### Art. 70[^98] Anzeige verdächtiger Sendungen
+###### Art. 70[^102] Anzeige verdächtiger Sendungen
 
-<sup>1</sup> Das Bundesamt für Zoll und Grenzsicherheit (BAZG) ist ermächtigt, den Markeninhaber, den an einer Herkunftsangabe Berechtigten oder eine nach Artikel 56 klageberechtigte Partei zu benachrichtigen, wenn der Verdacht besteht, dass das Verbringen von widerrechtlich mit einer Marke oder einer Herkunftsangabe versehenen Waren ins schweizerische Zollgebiet oder aus dem schweizerischen Zollgebiet bevorsteht.[^99]
+<sup>1</sup> Das Bundesamt für Zoll und Grenzsicherheit (BAZG) ist ermächtigt, den Markeninhaber, den an einer Herkunftsangabe Berechtigten oder eine nach Artikel 56 klageberechtigte Partei zu benachrichtigen, wenn der Verdacht besteht, dass das Verbringen von widerrechtlich mit einer Marke oder einer Herkunftsangabe versehenen Waren ins schweizerische Zollgebiet oder aus dem schweizerischen Zollgebiet bevorsteht.[^103]
 
-<sup>2</sup> In diesem Fall ist das BAZG[^100] ermächtigt, die Waren während drei Werktagen zurückzubehalten, damit der Markeninhaber, der an einer Herkunftsangabe Berechtigte oder ein nach Artikel 56 klageberechtigter Berufs- oder Wirtschaftsverband einen Antrag nach Artikel 71 stellen kann.
+<sup>2</sup> In diesem Fall ist das BAZG[^104] ermächtigt, die Waren während drei Werktagen zurückzubehalten, damit der Markeninhaber, der an einer Herkunftsangabe Berechtigte oder ein nach Artikel 56 klageberechtigter Berufs- oder Wirtschaftsverband einen Antrag nach Artikel 71 stellen kann.
 
 ###### Art. 71 Antrag auf Hilfeleistung
 
-<sup>1</sup> Hat der Markeninhaber, der klageberechtigte Lizenznehmer, der an einer Herkunftsangabe Berechtigte oder eine nach Artikel 56 klageberechtigte Partei konkrete Anhaltspunkte dafür, dass das Verbringen von widerrechtlich mit einer Marke oder einer Herkunftsangabe versehenen Waren ins schweizerische Zollgebiet oder aus dem schweizerischen Zollgebiet bevorsteht, so kann er oder sie dem BAZG schriftlich beantragen, die Freigabe der Waren zu verweigern.[^101]
+<sup>1</sup> Hat der Markeninhaber, der klageberechtigte Lizenznehmer, der an einer Herkunftsangabe Berechtigte oder eine nach Artikel 56 klageberechtigte Partei konkrete Anhaltspunkte dafür, dass das Verbringen von widerrechtlich mit einer Marke oder einer Herkunftsangabe versehenen Waren ins schweizerische Zollgebiet oder aus dem schweizerischen Zollgebiet bevorsteht, so kann er oder sie dem BAZG schriftlich beantragen, die Freigabe der Waren zu verweigern.[^105]
 
 <sup>2</sup> Der Antragsteller muss alle ihm zur Verfügung stehenden Angaben machen, die für den Entscheid des BAZG erforderlich sind; dazu gehört eine genaue Beschreibung der Waren.
 
 <sup>3</sup> Das BAZG entscheidet über den Antrag endgültig. Es kann eine Gebühr zur Deckung der Verwaltungskosten erheben.
 
-###### Art. 72[^102] Zurückbehalten von Waren
+###### Art. 72[^106] Zurückbehalten von Waren
 
-<sup>1</sup> Hat das BAZG aufgrund eines Antrags nach Artikel 71 Absatz 1 den begründeten Verdacht, dass eine zum Verbringen ins schweizerische Zollgebiet oder aus dem schweizerischen Zollgebiet bestimmte Ware widerrechtlich mit einer Marke oder einer Herkunftsangabe versehen ist, so teilt es dies einerseits dem Antragsteller und andererseits dem Anmelder, Besitzer oder Eigentümer der Ware mit.[^103]
+<sup>1</sup> Hat das BAZG aufgrund eines Antrags nach Artikel 71 Absatz 1 den begründeten Verdacht, dass eine zum Verbringen ins schweizerische Zollgebiet oder aus dem schweizerischen Zollgebiet bestimmte Ware widerrechtlich mit einer Marke oder einer Herkunftsangabe versehen ist, so teilt es dies einerseits dem Antragsteller und andererseits dem Anmelder, Besitzer oder Eigentümer der Ware mit.[^107]
 
 <sup>2</sup> Es behält die Ware bis höchstens zehn Werktage vom Zeitpunkt der Mitteilung nach Absatz 1 an zurück, damit der Antragsteller vorsorgliche Massnahmen erwirken kann.
 
 <sup>3</sup> In begründeten Fällen kann sie die Ware während höchstens zehn weiteren Werktagen zurückbehalten.
 
-###### Art. 72a[^104] Proben oder Muster
+###### Art. 72a[^108] Proben oder Muster
 
 <sup>1</sup> Während des Zurückbehaltens der Ware ist das BAZG ermächtigt, dem Antragsteller auf Antrag Proben oder Muster zur Prüfung zu übergeben oder zuzusenden oder ihm die Besichtigung der zurückbehaltenen Ware zu gestatten.
 
@@ -920,7 +920,7 @@ Die Strafverfolgung ist Sache der Kantone.
 
 <sup>3</sup> Sie müssen nach erfolgter Prüfung, soweit sinnvoll, zurückgegeben werden. Verbleiben Proben oder Muster beim Antragsteller, so unterliegen sie den Bestimmungen der Zollgesetzgebung.
 
-###### Art. 72b[^105] Wahrung von Fabrikations- und Geschäftsgeheimnissen
+###### Art. 72b[^109] Wahrung von Fabrikations- und Geschäftsgeheimnissen
 
 <sup>1</sup> Gleichzeitig mit der Benachrichtigung nach Artikel 72 Absatz 1 informiert das BAZG den Anmelder, Besitzer oder Eigentümer der Ware über die mögliche Übergabe von Proben oder Mustern beziehungsweise die Besichtigungsmöglichkeit nach Artikel 72*a* Absatz 1.
 
@@ -928,7 +928,7 @@ Die Strafverfolgung ist Sache der Kantone.
 
 <sup>3</sup> Das BAZG kann auf begründeten Antrag des Anmelders, Besitzers oder Eigentümers die Übergabe von Proben oder Mustern verweigern.
 
-###### Art. 72c[^106] Antrag auf Vernichtung der Ware
+###### Art. 72c[^110] Antrag auf Vernichtung der Ware
 
 <sup>1</sup> Zusammen mit dem Antrag nach Artikel 71 Absatz 1 kann der Antragsteller beim BAZG schriftlich beantragen, die Ware zu vernichten.
 
@@ -936,29 +936,29 @@ Die Strafverfolgung ist Sache der Kantone.
 
 <sup>3</sup> Der Antrag auf Vernichtung führt nicht dazu, dass die Fristen nach Artikel 72 Absätze 2 und 3 zur Erwirkung vorsorglicher Massnahmen verlängert werden.
 
-###### Art. 72d[^107] Zustimmung
+###### Art. 72d[^111] Zustimmung
 
 <sup>1</sup> Für die Vernichtung der Ware ist die Zustimmung des Anmelders, Besitzers oder Eigentümers erforderlich.
 
 <sup>2</sup> Die Zustimmung gilt als erteilt, wenn der Anmelder, Besitzer oder Eigentümer die Vernichtung nicht innerhalb der Fristen nach Artikel 72 Absätze 2 und 3 ausdrücklich ablehnt.
 
-###### Art. 72e[^108] Beweismittel
+###### Art. 72e[^112] Beweismittel
 
 Vor der Vernichtung der Ware entnimmt das BAZG Proben oder Muster und bewahrt sie als Beweismittel auf für allfällige Klagen auf Schadenersatz.
 
-###### Art. 72f[^109] Schadenersatz
+###### Art. 72f[^113] Schadenersatz
 
 <sup>1</sup> Erweist sich die Vernichtung der Ware als unbegründet, so haftet ausschliesslich der Antragsteller für den entstandenen Schaden.
 
 <sup>2</sup> Hat der Anmelder, Besitzer oder Eigentümer der Vernichtung schriftlich zugestimmt, so entstehen gegenüber dem Antragsteller auch dann keine Ansprüche auf Schadenersatz, wenn sich die Vernichtung später als unbegründet erweist.
 
-###### Art. 72g[^110] Kosten
+###### Art. 72g[^114] Kosten
 
 <sup>1</sup> Die Vernichtung der Ware erfolgt auf Kosten des Antragstellers.
 
 <sup>2</sup> Über die Kosten für die Entnahme und Aufbewahrung von Proben oder Mustern nach Artikel 72*e* entscheidet das Gericht im Zusammenhang mit der Beurteilung der Schadenersatzansprüche nach Artikel 72*f* Absatz 1.
 
-###### Art. 72h[^111] Haftungserklärung und Schadenersatz
+###### Art. 72h[^115] Haftungserklärung und Schadenersatz
 
 <sup>1</sup> Ist durch das Zurückbehalten der Ware ein Schaden zu befürchten, so kann das BAZG das Zurückbehalten davon abhängig machen, dass der Antragsteller ihm eine Haftungserklärung abgibt. An deren Stelle kann das BAZG vom Antragsteller in begründeten Fällen eine angemessene Sicherheitsleistung verlangen.
 
@@ -976,13 +976,13 @@ Der Bundesrat erlässt die Ausführungsbestimmungen.
 
 ###### Art. 74 Aufhebung bisherigen Rechts
 
-Das Bundesgesetz vom 26. September 1890[^112] betreffend den Schutz der Fabrik- und Handelsmarken, der Herkunftsbezeichnungen von Waren und der gewerblichen Auszeichnungen wird aufgehoben. Jedoch ist Artikel 16<sup>bis</sup> Absatz 2 bis zum Inkrafttreten von Artikel 36 dieses Gesetzes weiterhin anwendbar.
+Das Bundesgesetz vom 26. September 1890[^116] betreffend den Schutz der Fabrik- und Handelsmarken, der Herkunftsbezeichnungen von Waren und der gewerblichen Auszeichnungen wird aufgehoben. Jedoch ist Artikel 16<sup>bis</sup> Absatz 2 bis zum Inkrafttreten von Artikel 36 dieses Gesetzes weiterhin anwendbar.
 
 ###### Art. 75 Änderung bisherigen Rechts
 
-<sup>1.</sup> und 2. ...[^113]
+<sup>1.</sup> und 2. …[^117]
 
-<sup>3.</sup> Der Ausdruck «Fabrik- und Handelsmarken» wird in sämtlichen Erlassen durch «Marken» ersetzt; davon ausgenommen sind die Artikel 1 und 2 des Bundesgesetzes vom 5. Juni 1931[^114] zum Schutz öffentlicher Wappen und anderer öffentlicher Zeichen. Die betreffenden Erlasse sind bei nächster Gelegenheit entsprechend anzupassen.
+<sup>3.</sup> Der Ausdruck «Fabrik- und Handelsmarken» wird in sämtlichen Erlassen durch «Marken» ersetzt; davon ausgenommen sind die Artikel 1 und 2 des Bundesgesetzes vom 5. Juni 1931[^118] zum Schutz öffentlicher Wappen und anderer öffentlicher Zeichen. Die betreffenden Erlasse sind bei nächster Gelegenheit entsprechend anzupassen.
 
 ## 3. Kapitel: Übergangsbestimmungen
 
@@ -1008,9 +1008,9 @@ Sind beim Inkrafttreten dieses Gesetzes Eintragungsgesuche für Marken hängig, 
 
 <sup>1</sup> Wer eine Marke vor dem Inkrafttreten dieses Gesetzes auf Waren oder deren Verpackung oder zur Kennzeichnung von Dienstleistungen zuerst gebraucht hat, ist gegenüber dem ersten Hinterleger besser berechtigt, sofern er die Marke innerhalb von zwei Jahren nach Inkrafttreten dieses Gesetzes hinterlegt und zugleich den Zeitpunkt angibt, in dem die Marke in Gebrauch genommen wurde.
 
-<sup>2</sup> ...[^115]
+<sup>2</sup> …[^119]
 
-###### Art. 78a[^116] Klagebefugnis von Lizenznehmern
+###### Art. 78a[^120] Klagebefugnis von Lizenznehmern
 
 Die Artikel 55 Absatz 4 und 59 Absatz 5 sind nur auf Lizenzverträge anwendbar, die nach Inkrafttreten der Änderung vom 22. Juni 2007 dieses Gesetzes abgeschlossen oder bestätigt worden sind.
 
@@ -1022,9 +1022,9 @@ Die Artikel 55 Absatz 4 und 59 Absatz 5 sind nur auf Lizenzverträge anwendbar, 
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: Alle Bestimmungen ohne Art. 36: 1. April 1993[^117]
+Datum des Inkrafttretens: Alle Bestimmungen ohne Art. 36: 1. April 1993[^121]
 
-Art. 36: 1. Januar 1994[^118]
+Art. 36: 1. Januar 1994[^122]
 
 [^1]: SR 101
 [^2]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
@@ -1112,35 +1112,39 @@ Art. 36: 1. Januar 1994[^118]
 [^84]: Fassung gemäss Anhang 1 Ziff. II 10 der Zivilprozessordnung vom 19. Dez. 2008, in Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 [^85]: Fassung gemäss Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
 [^86]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
-[^87]: Fassung gemäss Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^87]: Dritter Satz aufgehoben durch Ziff. I 6 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, mit Wirkung seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
 [^88]: Fassung gemäss Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^89]: Aufgehoben durch Ziff. I des BG vom 21. Juni 2013, mit Wirkung seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
+[^89]: Dritter Satz aufgehoben durch Ziff. I 6 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, mit Wirkung seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
 [^90]: Fassung gemäss Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^91]: Fassung gemäss Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^92]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
-[^93]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^94]: SR 313.0
-[^95]: Fassung gemäss Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^96]: SR 311.0
-[^97]: Fassung gemäss Ziff. I 3 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
-[^98]: Fassung gemäss Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^99]: Fassung gemäss Ziff. I 3 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
-[^100]: Ausdruck gemäss Ziff. I 3 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^101]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
+[^91]: Aufgehoben durch Ziff. I des BG vom 21. Juni 2013, mit Wirkung seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
+[^92]: Fassung gemäss Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^93]: Dritter Satz aufgehoben durch Ziff. I 6 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, mit Wirkung seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^94]: Fassung gemäss Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^95]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
+[^96]: Zweiter Satz aufgehoben durch Ziff. I 6 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, mit Wirkung seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^97]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^98]: SR 313.0
+[^99]: Fassung gemäss Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^100]: SR 311.0
+[^101]: Fassung gemäss Ziff. I 3 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
 [^102]: Fassung gemäss Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^103]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
-[^104]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^105]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^106]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^107]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^103]: Fassung gemäss Ziff. I 3 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^104]: Ausdruck gemäss Ziff. I 3 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^105]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
+[^106]: Fassung gemäss Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^107]: Fassung gemäss Ziff. I des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
 [^108]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
 [^109]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
 [^110]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
 [^111]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^112]: [BS 2 845; AS 1951 903 Art. 1; 1971 1617; 1988 1776 Anhang Ziff. I Bst. e]
-[^113]: Diese Änderungen können unter AS 1993 274 konsultiert werden.
-[^114]: [AS 48 1; 2006 2197 Anhang Ziff. 25; 2008 3437 Ziff. II 13. AS 2015 3679 Anhang 3 Ziff. I 1]. Siehe heute: das BG vom 21. Juni 2013 (SR 232.21).
-[^115]: Aufgehoben durch Ziff. II 11 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^116]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^117]: BRB vom 23. Dez. 1992
-[^118]: V vom 26. April 1993 (AS 1993 1839)
+[^112]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^113]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^114]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^115]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^116]: [BS 2 845; AS 1951 903 Art. 1; 1971 1617; 1988 1776 Anhang Ziff. I Bst. e]
+[^117]: Diese Änderungen können unter AS 1993 274 konsultiert werden.
+[^118]: [AS 48 1; 2006 2197 Anhang Ziff. 25; 2008 3437 Ziff. II 13. AS 2015 3679 Anhang 3 Ziff. I 1]. Siehe heute: das BG vom 21. Juni 2013 (SR 232.21).
+[^119]: Aufgehoben durch Ziff. II 11 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^120]: Eingefügt durch Anhang Ziff. 3 des BG vom 22. Juni 2007, Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^121]: BRB vom 23. Dez. 1992
+[^122]: V vom 26. April 1993 (AS 1993 1839)

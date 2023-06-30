@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/274_274_274"
 title: "Federal Act of 28 August 1992 on the Protection of Trade Marks and Indications of Source (Trade Mark Protection Act, TmPA)"
 short: "TmPA"
 lang: "en"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/274_274_274/20220101/en/xml/fedlex-data-admin-ch-eli-cc-1993-274_274_274-20220101-en-xml-3.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/274_274_274/20230701/en/xml/fedlex-data-admin-ch-eli-cc-1993-274_274_274-20230701-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act <br>on the Protection of Trade Marks and Indications of Source
 
 (Trade Mark Protection Act, TmPA)
 
-of 28 August 1992 (Status as of 1 January 2022)
+of 28 August 1992 (Status as of 1 July 2023) [3]
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -826,32 +826,32 @@ On complaint of the injured party, any person who wilfully infringes the trade m
 
 <sup>2</sup> On complaint of the injured party, any person who refuses to provide information on the origin or quantity of the items in his possession that unlawfully bear the trade mark and to name the recipients and disclose the extent of distribution to commercial and industrial customers is also liable to the same penalties.
 
-<sup>3</sup> If the offender acts for commercial gain, he shall be prosecuted e*x officio*. The penalty is a custodial sentence not exceeding five years or a monetary penalty. The custodial sentence shall be combined with a monetary penalty.
+<sup>3</sup> If the offender acts for commercial gain, he shall be prosecuted e*x officio*. The penalty is a custodial sentence not exceeding five years or a monetary penalty. …[^87]
 
 ###### Art. 62 Fraudulent use of trade marks
 
 <sup>1</sup>
 
-On complaint of the injured party, any person who commits any of the following acts is liable to a custodial sentence not exceeding one year or a monetary penalty:[^87]
+On complaint of the injured party, any person who commits any of the following acts is liable to a custodial sentence not exceeding one year or a monetary penalty:[^88]
 
 - a. unlawfully labels goods or services with the trade mark of another person in order to mislead and thereby give the impression that the goods or services are original goods or services;
 - b. offers or places goods or services on the market as original goods or services, or offers or provides original services that unlawfully bear the trade mark of another;
 
-<sup>2</sup> If the offender acts for commercial gain, he shall be prosecuted e*x officio*. The penalty is a custodial sentence not exceeding five years or a monetary penalty. The custodial sentence shall be combined with a monetary penalty.[^88]
+<sup>2</sup> If the offender acts for commercial gain, he shall be prosecuted e*x officio*. The penalty is a custodial sentence not exceeding five years or a monetary penalty. <br>…[^89] [^90]
 
-<sup>3</sup> ...[^89]
+<sup>3</sup> ...[^91]
 
 ###### Art. 63 Use of a guarantee or collective mark contrary to the regulations
 
-<sup>1</sup> On complaint of the injured party, any person who wilfully uses a guarantee or collective mark in a manner contrary to the regulations is liable to a custodial sentence not exceeding one year or a monetary penalty.[^90]
+<sup>1</sup> On complaint of the injured party, any person who wilfully uses a guarantee or collective mark in a manner contrary to the regulations is liable to a custodial sentence not exceeding one year or a monetary penalty.[^92]
 
 <sup>2</sup> On complaint of the injured party, any person who refuses to provide information on the origin of items in his possession that bear a guarantee or collective mark contrary to the regulations, is also liable to the same penalties.
 
 <sup>3</sup> Where only minor regulation provisions are concerned, a penalty may be dispensed with.
 
-<sup>4</sup> If the offender acts for commercial gain, he shall be prosecuted e*x officio*. The penalty is a custodial sentence not exceeding five years or a monetary penalty. The custodial sentence shall be combined with a monetary penalty.[^91]
+<sup>4</sup> If the offender acts for commercial gain, he shall be prosecuted e*x officio*. The penalty is a custodial sentence not exceeding five years or a monetary penalty. <br>…[^93] [^94]
 
-###### Art. 64[^92] Use of incorrect indications of source
+###### Art. 64[^95] Use of incorrect indications of source
 
 <sup>1</sup>
 
@@ -861,7 +861,7 @@ Any person who wilfully commits any of the following acts is liable to a custodi
 - b. uses a denomination that can be confused with an incorrect indication of source;
 - c. creates a risk of deception by using a name, a company name, an address or a trade mark associated with goods or services of a different origin.
 
-<sup>2</sup> If the offender acts for commercial gain, the penalty is a custodial sentence not exceeding five years or a monetary penalty. The custodial sentence shall be combined with a monetary penalty.
+<sup>2</sup> If the offender acts for commercial gain, the penalty is a custodial sentence not exceeding five years or a monetary penalty. …[^96]
 
 <sup>3</sup> The IPI may file a complaint with the competent prosecution authority and exercise the rights of a private claimant in proceedings.
 
@@ -869,9 +869,9 @@ Any person who wilfully commits any of the following acts is liable to a custodi
 
 Any person who wilfully infringes the regulations concerning the producer identification mark shall be liable to a fine of up to 20,000 francs.
 
-###### Art. 65a[^93] Non-punishable acts
+###### Art. 65a[^97] Acts that are not offences
 
-Acts under Article 13 paragraph 2<sup>bis</sup> are not punishable.
+Acts under Article 13 paragraph 2<sup>bis</sup> are not criminal offences.
 
 ###### Art. 66 Suspension of proceedings
 
@@ -883,41 +883,41 @@ Acts under Article 13 paragraph 2<sup>bis</sup> are not punishable.
 
 ###### Art. 67 Offences committed within a business
 
-Articles 6 and 7 of the Federal Act of 22 March 1974[^94] on Administrative Criminal Law apply to offences committed within a business by subordinates, agents or representatives.
+Articles 6 and 7 of the Federal Act of 22 March 1974[^98] on Administrative Criminal Law apply to offences committed within a business by subordinates, agents or representatives.
 
-###### Art. 68[^95] Forfeiture in criminal proceedings
+###### Art. 68[^99] Forfeiture in criminal proceedings
 
-Article 69 of the Swiss Criminal Code[^96] applies; the court can order the forfeiture of an item which unlawfully bears a trade mark or an indication of source in its entirety.
+Article 69 of the Swiss Criminal Code[^100] applies; the court can order the forfeiture of an item which unlawfully bears a trade mark or an indication of source in its entirety.
 
 ###### Art. 69 Competence of the cantonal authorities
 
 Criminal prosecution is a matter for the cantonal authorities.
 
-## Chapter 3 Assistance provided by the Federal Office for Customs and Border Security[^97]
+## Chapter 3 Assistance provided by the Federal Office for Customs and Border Security[^101]
 
-###### Art. 70[^98] Notification of suspicious consignments
+###### Art. 70[^102] Notification of suspicious consignments
 
-<sup>1</sup> The Federal Office for Customs and Border Security (FOCBS) is authorised to notify the proprietor of the trade mark, the person entitled to use an indication of source or a party entitled to institute proceedings under Article 56 if there is any suspicion of the imminent transport of goods that unlawfully bear a trade mark or an indication of source into or out of the customs territory of Switzerland.[^99]
+<sup>1</sup> The Federal Office for Customs and Border Security (FOCBS) is authorised to notify the proprietor of the trade mark, the person entitled to use an indication of source or a party entitled to institute proceedings under Article 56 if there is any suspicion of the imminent transport of goods that unlawfully bear a trade mark or an indication of source into or out of the customs territory of Switzerland.[^103]
 
-<sup>2</sup> In such cases, the FOCBS[^100] is authorised to withhold the goods for three working days, in order that the proprietor of the trade mark, the person entitled to use the indication of source or a professional or trade association entitled to institute proceedings under Article 56 may file an application under Article 71.
+<sup>2</sup> In such cases, the FOCBS[^104] is authorised to withhold the goods for three working days, in order that the proprietor of the trade mark, the person entitled to use the indication of source or a professional or trade association entitled to institute proceedings under Article 56 may file an application under Article 71.
 
 ###### Art. 71 Application for assistance
 
-<sup>1</sup> If the proprietor of the trade mark, the licensee entitled to institute proceedings, the person entitled to use an indication of source or a party entitled to institute proceedings under Article 56 has clear indications of the imminent transport of goods that unlawfully bear a trade mark or an indication of source into or out of the customs territory of Switzerland, he or she may request the FOCBS in writing to refuse the release of the goods.[^101]
+<sup>1</sup> If the proprietor of the trade mark, the licensee entitled to institute proceedings, the person entitled to use an indication of source or a party entitled to institute proceedings under Article 56 has clear indications of the imminent transport of goods that unlawfully bear a trade mark or an indication of source into or out of the customs territory of Switzerland, he or she may request the FOCBS in writing to refuse the release of the goods.[^105]
 
 <sup>2</sup> The applicant must provide all the information available to him that is necessary for the FOCBS’s decision; this includes a precise description of the goods.
 
 <sup>3</sup> The FOCBS shall make the final decision on the application. It may charge a fee to cover the administrative costs.
 
-###### Art. 72[^102] Withholding of goods
+###### Art. 72[^106] Withholding of goods
 
-<sup>1</sup> If the FOCBS, as a result of an application under Article 71 paragraph 1, has reasonable grounds to suspect that certain goods intended to be transported into or out of the customs territory of Switzerland unlawfully bear a trade mark or indication of source, then it shall notify the applicant and the declarant, holder or owner of the goods accordingly.[^103]
+<sup>1</sup> If the FOCBS, as a result of an application under Article 71 paragraph 1, has reasonable grounds to suspect that certain goods intended to be transported into or out of the customs territory of Switzerland unlawfully bear a trade mark or indication of source, then it shall notify the applicant and the declarant, holder or owner of the goods accordingly.[^107]
 
 <sup>2</sup> It shall withhold the goods for a maximum of ten working days from the time of notification pursuant to paragraph 1, so that the applicant may obtain preliminary measures.
 
 <sup>3</sup> Where justified by circumstances, it may withhold the goods for a maximum of ten additional working days.
 
-###### Art. 72a[^104] Specimens or samples
+###### Art. 72a[^108] Specimens or samples
 
 <sup>1</sup> While the goods are being withheld, the FOCBS is authorised to hand over or deliver to the applicant, on request, specimens or samples for examination or to permit the applicant to inspect the goods being withheld.
 
@@ -925,7 +925,7 @@ Criminal prosecution is a matter for the cantonal authorities.
 
 <sup>3</sup> They must be returned after the examination has been carried out, if this is reasonable. If specimens or samples are retained by the applicant, they are subject to the provisions of customs legislation.
 
-###### Art. 72b[^105] Safeguarding of manufacturing and trade secrets
+###### Art. 72b[^109] Safeguarding of manufacturing and trade secrets
 
 <sup>1</sup> At the same time as notification is made in accordance with Article 72 paragraph 1, the FOCBS shall inform the declarant, holder or owner of the goods of the possible handover of specimens or samples or the opportunity to inspect them in accordance with Article 72*a* paragraph 1.
 
@@ -933,7 +933,7 @@ Criminal prosecution is a matter for the cantonal authorities.
 
 <sup>3</sup> The FOCBS may refuse to hand over specimens or samples on reasoned request from the declarant, holder or owner.
 
-###### Art. 72c[^106] Application for destruction of the goods
+###### Art. 72c[^110] Application for destruction of the goods
 
 <sup>1</sup> When making an application under Article 71 paragraph 1, the applicant may submit a written request to the FOCBS to destroy the goods.
 
@@ -941,29 +941,29 @@ Criminal prosecution is a matter for the cantonal authorities.
 
 <sup>3</sup> The application for destruction does not result in the time limits for obtaining preliminary measures under Article 72 paragraphs 2 and 3 being extended.
 
-###### Art. 72d[^107] Consent
+###### Art. 72d[^111] Consent
 
 <sup>1</sup> The destruction of the goods requires the consent of the declarant, holder or owner.
 
 <sup>2</sup> Consent is deemed to be given if the declarant, holder or owner does not expressly object to the destruction within the time limits under Article 72 paragraphs 2 and 3.
 
-###### Art. 72e[^108] Evidence
+###### Art. 72e[^112] Evidence
 
 Before the destruction of the goods, the FOCBS shall remove specimens or samples and hold them in safekeeping as evidence in any actions for damages.
 
-###### Art. 72f[^109] Damages
+###### Art. 72f[^113] Damages
 
 <sup>1</sup> If the destruction of the goods proves to be unjustified, the applicant is exclusively liable for the resultant loss.
 
 <sup>2</sup> If the declarant, holder or owner has given express written consent for the destruction, no claims for damages may be made against the applicant if the destruction later proves to be unjustified.
 
-###### Art. 72g[^110] Costs
+###### Art. 72g[^114] Costs
 
 <sup>1</sup> The destruction of the goods is carried out at the expense of the applicant.
 
 <sup>2</sup> The decision about the costs of collecting and safekeeping specimens or samples under Article 72*e* is made by the court in connection with the assessment of claims for damages in accordance with Article 72*f* paragraph 1.
 
-###### Art. 72h[^111] Accountability statement and damages
+###### Art. 72h[^115] Accountability statement and damages
 
 <sup>1</sup> If it is anticipated that withholding the goods may lead to a loss being incurred, the FOCBS may make the withholding of the goods dependent on the applicant providing them with an accountability statement. As an alternative to this statement and where justified by circumstances, the FOCBS may request the applicant to provide appropriate security.
 
@@ -981,13 +981,13 @@ The Federal Council shall enact the implementation provisions.
 
 ###### Art. 74 Repeal of current legislation
 
-The Federal Act of 26 September 1890[^112] on the Protection of Factory and Trade Marks, Indications of Source of Goods and Industrial Labelling is repealed. However, Article 16<sup>bis</sup> paragraph 2 remains applicable until the entry into force of Article 36 of this Act.
+The Federal Act of 26 September 1890[^116] on the Protection of Factory and Trade Marks, Indications of Source of Goods and Industrial Labelling is repealed. However, Article 16<sup>bis</sup> paragraph 2 remains applicable until the entry into force of Article 36 of this Act.
 
 ###### Art. 75 Amendment of current legislation
 
-<sup>1.</sup> and 2. ...[^113]
+<sup>1.</sup> and 2. ...[^117]
 
-<sup>3.</sup> The expressions «factory and trade marks» shall be replaced by «trade marks» in all enactments; the exception shall be Articles 1 and 2 of the Federal Act of 5 June 1931[^114] on the Protection of Public Coats of Arms and other Public Signs. The enactments affected shall be amended at the next possible opportunity.
+<sup>3.</sup> The expressions «factory and trade marks» shall be replaced by «trade marks» in all enactments; the exception shall be Articles 1 and 2 of the Federal Act of 5 June 1931[^118] on the Protection of Public Coats of Arms and other Public Signs. The enactments affected shall be amended at the next possible opportunity.
 
 ## Chapter 3 Transitional Provisions
 
@@ -1013,9 +1013,9 @@ If, on entry into force of this Act, applications are pending for the registrati
 
 Any person who first used a trade mark prior to the entry into force of this Act on goods or their packaging or to identify services, has priority over the first applicant on condition that he files the mark within two years of entry into force of this Act and at the same time states the date on which use of the trade mark commenced.
 
-<sup>2</sup> ...[^115]
+<sup>2</sup> ...[^119]
 
-###### Art. 78a[^116] Right to bring action by licensee
+###### Art. 78a[^120] Right to bring action by licensee
 
 Article 55 paragraph 4 and Article 59 paragraph 5 only apply to licence agreements that have been concluded or confirmed after the Amendment to this Act dated 22 June 2007 enters into force.
 
@@ -1027,9 +1027,9 @@ Article 55 paragraph 4 and Article 59 paragraph 5 only apply to licence agreemen
 
 <sup>2</sup> The Federal Council shall determine the commencement date.
 
-Commencement date: all provisions with the exception of Art. 36: 1 April 1993[^117]
+Commencement date: all provisions with the exception of Art. 36: 1 April 1993[^121]
 
-Art. 36: 1 January 1994[^118]
+Art. 36: 1 January 1994[^122]
 
 [^1]: SR 101
 [^2]: Amended by No I of the FA of 21 June 2013, in force since 1 Jan. 2017 (AS 2015 3631; BBl 2009 8533).
@@ -1117,35 +1117,39 @@ Art. 36: 1 January 1994[^118]
 [^84]: Amended by Annex 1 No II 10 of the Civil Procedure Code of 19 Dec. 2008, in force since 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 [^85]: Amended by Annex No 3 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
 [^86]: Amended by No I of the FA of 21 June 2013, in force since 1 Jan. 2017 (AS 2015 3631; BBl 2009 8533).
-[^87]: Amended by Annex No 3 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^87]: Third sentence repealed by No I 6 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
 [^88]: Amended by Annex No 3 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^89]: Repealed by No I of the FA of 21 June 2013, with effect from 1 Jan. 2017 (AS 2015 3631; BBl 2009 8533).
+[^89]: Third sentence repealed by No I 6 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
 [^90]: Amended by Annex No 3 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^91]: Amended by Annex No 3 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^92]: Amended by No I of the FA of 21 June 2013, in force since 1 Jan. 2017 (AS 2015 3631; BBl 2009 8533).
-[^93]: Inserted by Annex No 3 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^94]: SR 313.0
-[^95]: Amended by Annex No 3 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^96]: SR 311.0
-[^97]: Amended by No I 3 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change to the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
-[^98]: Amended by Annex No 3 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^99]: Amended by No I 3 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change to the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
-[^100]: Name in accordance with No I 3 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change to the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743). This change has been made throughout the text.
-[^101]: Amended by No I of the FA of 21 June 2013, in force since 1 Jan. 2017 (AS 2015 3631; BBl 2009 8533).
+[^91]: Repealed by No I of the FA of 21 June 2013, with effect from 1 Jan. 2017 (AS 2015 3631; BBl 2009 8533).
+[^92]: Amended by Annex No 3 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^93]: Third sentence repealed by No I 6 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^94]: Amended by Annex No 3 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^95]: Amended by No I of the FA of 21 June 2013, in force since 1 Jan. 2017 (AS 2015 3631; BBl 2009 8533).
+[^96]: Second sentence repealed by No I 6 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^97]: Inserted by Annex No 3 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^98]: SR 313.0
+[^99]: Amended by Annex No 3 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^100]: SR 311.0
+[^101]: Amended by No I 3 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change to the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
 [^102]: Amended by Annex No 3 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^103]: Amended by No I of the FA of 21 June 2013, in force since 1 Jan. 2017 (AS 2015 3631; BBl 2009 8533).
-[^104]: Inserted by Annex No 3 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^105]: Inserted by Annex No 3 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^106]: Inserted by Annex No 3 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^107]: Inserted by Annex No 3 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^103]: Amended by No I 3 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change to the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
+[^104]: Name in accordance with No I 3 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change to the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743). This change has been made throughout the text.
+[^105]: Amended by No I of the FA of 21 June 2013, in force since 1 Jan. 2017 (AS 2015 3631; BBl 2009 8533).
+[^106]: Amended by Annex No 3 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^107]: Amended by No I of the FA of 21 June 2013, in force since 1 Jan. 2017 (AS 2015 3631; BBl 2009 8533).
 [^108]: Inserted by Annex No 3 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
 [^109]: Inserted by Annex No 3 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
 [^110]: Inserted by Annex No 3 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
 [^111]: Inserted by Annex No 3 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^112]: [BS 2 845; AS 1951 903 Art. 1, 1971 1617, 1998 1776 Annex No I let. e]
-[^113]: These amendments may be consulted under AS 1993 274.
-[^114]: [AS 48 1, 2006 2197 Annex No 25, 2008 3437 No II 13. AS 2015 3679 Annex 3 No I 1]. See now the FA of 21 June 2013 (SR 232.21).
-[^115]: Repealed by No II 11 of the FA of 20 March 2008 on the Formal Revision of Federal Legislation, with effect since 1 Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^116]: Inserted by Annex No 3 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^117]: FCD of 23 Dec. 1992.
-[^118]: O of 26 April 1993 (AS 1993 1839).
+[^112]: Inserted by Annex No 3 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^113]: Inserted by Annex No 3 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^114]: Inserted by Annex No 3 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^115]: Inserted by Annex No 3 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^116]: [BS 2 845; AS 1951 903 Art. 1, 1971 1617, 1998 1776 Annex No I let. e]
+[^117]: These amendments may be consulted under AS 1993 274.
+[^118]: [AS 48 1, 2006 2197 Annex No 25, 2008 3437 No II 13. AS 2015 3679 Annex 3 No I 1]. See now the FA of 21 June 2013 (SR 232.21).
+[^119]: Repealed by No II 11 of the FA of 20 March 2008 on the Formal Revision of Federal Legislation, with effect since 1 Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^120]: Inserted by Annex No 3 of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^121]: FCD of 23 Dec. 1992.
+[^122]: O of 26 April 1993 (AS 1993 1839).
