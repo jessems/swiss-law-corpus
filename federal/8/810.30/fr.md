@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/617"
 title: "Loi fédérale du 30 septembre 2011 relative à la recherche sur l'être humain (Loi relative à la recherche sur l'être humain, LRH)"
 short: "LRH"
 lang: "fr"
-version: "2022-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/617/20221201/fr/xml/fedlex-data-admin-ch-eli-cc-2013-617-20221201-fr-xml-4.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/617/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-2013-617-20230701-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale*<br>*relative à la recherche sur l’être humain
 
 (Loi relative à la recherche sur l’être humain, LRH)
 
-du 30 septembre 2011 (État le 1<sup>er</sup> décembre 2022)
+du 30 septembre 2011 (État le 1<sup>er</sup> juillet 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -85,7 +85,7 @@ Au sens de la présente loi, on entend par:
 - i. *matériel biologique anonymisé et données anonymisées liées à la santé:* le matériel biologique et les données liées à la santé qui ne peuvent être mis en relation avec une personne déterminée ou ne peuvent l’être sans engager des efforts démesurés;
 - j. *enfant:* le mineur âgé de moins de 14 ans;
 - k. *adolescent:* le mineur âgé d’au moins 14 ans;
-- l.[^7] ...
+- l.[^7] …
 
 ## Section 2 Principes
 
@@ -689,7 +689,7 @@ Est puni d’une peine privative de liberté de trois ans au plus ou d’une pei
 - d. réalise un projet de recherche qui a pour but de modifier les caractéristiques d’un embryon ou d’un fœtus sans rapport avec une maladie (art. 25);
 - e. utilise dans un projet de recherche un embryon ou un fœtus issu d’une interruption de grossesse ou d’un avortement spontané avant que le décès ne soit constaté (art. 39, al. 3, et 40, al. 2).
 
-<sup>2</sup> Si l’auteur de l’infraction agit par métier, il est puni d’une peine privative de liberté de trois ans au plus; celle-ci doit être cumulée avec une peine pécuniaire.
+<sup>2</sup> Si l’auteur de l’infraction agit par métier, il est puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire.[^26]
 
 <sup>3</sup> Si l’auteur de l’infraction agit par négligence, il est puni d’une peine pécuniaire de 180 jours-amende au plus.
 
@@ -710,9 +710,9 @@ Est puni d’une amende quiconque, intentionnellement ou par négligence:
 
 <sup>1</sup> La poursuite et le jugement des infractions incombent aux cantons.
 
-<sup>2</sup> Les art. 6 et 7 (infraction commise dans une entreprise) et 15 (faux dans les titres, obtention frauduleuse d’une constatation fausse) de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^26] sont applicables.
+<sup>2</sup> Les art. 6 et 7 (infraction commise dans une entreprise) et 15 (faux dans les titres, obtention frauduleuse d’une constatation fausse) de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^27] sont applicables.
 
-<sup>3</sup> Les autorités compétentes signalent à l’OFSP tout jugement rendu en vertu des art. 62, al. 1, let. b à c<sup>bis</sup>, ou 63, al. 1, let. c, en raison d’un acte punissable dont le corps humain ou les parties du corps humain ont fait l’objet.[^27]
+<sup>3</sup> Les autorités compétentes signalent à l’OFSP tout jugement rendu en vertu des art. 62, al. 1, let. b à c<sup>bis</sup>, ou 63, al. 1, let. c, en raison d’un acte punissable dont le corps humain ou les parties du corps humain ont fait l’objet.[^28]
 
 # Chapitre 12 Dispositions finales
 
@@ -749,7 +749,7 @@ La modification du droit en vigueur est réglée en annexe.
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2014[^28]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2014[^29]
 
 Annexe
 
@@ -759,7 +759,7 @@ Annexe
 
 Les lois mentionnées ci-après sont modifiées comme suit:
 
-...[^29]
+…[^30]
 
 [^1]: RS 101
 [^2]: FF 2009 7259
@@ -786,7 +786,8 @@ Les lois mentionnées ci-après sont modifiées comme suit:
 [^23]: RS 311.0
 [^24]: Nouvelle teneur selon l’annexe ch. 2 de l’AF du 19 juin 2020 portant approbation et mise en œuvre de la Convention du Conseil de l’Europe contre le trafic d’organes humains, en vigueur depuis le 1er fév. 2021 (RO 2020 6567; FF 2019 5673).
 [^25]: Introduite par l’annexe ch. 2 de l’AF du 19 juin 2020 portant approbation et mise en œuvre de la Convention du Conseil de l’Europe contre le trafic d’organes humains, en vigueur depuis le 1er fév. 2021 (RO 2020 6567; FF 2019 5673).
-[^26]: RS 313.0
-[^27]: Introduit par l’annexe ch. 2 de l’AF du 19 juin 2020 portant approbation et mise en œuvre de la Convention du Conseil de l’Europe contre le trafic d’organes humains, en vigueur depuis le 1er fév. 2021 (RO 2020 6567; FF 2019 5673).
-[^28]: ACF du 20 sept. 2013
-[^29]: Les mod. peuvent être consultées au RO 2013 3215.
+[^26]: Nouvelle teneur selon le ch. I 27 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^27]: RS 313.0
+[^28]: Introduit par l’annexe ch. 2 de l’AF du 19 juin 2020 portant approbation et mise en œuvre de la Convention du Conseil de l’Europe contre le trafic d’organes humains, en vigueur depuis le 1er fév. 2021 (RO 2020 6567; FF 2019 5673).
+[^29]: ACF du 20 sept. 2013
+[^30]: Les mod. peuvent être consultées au RO 2013 3215.

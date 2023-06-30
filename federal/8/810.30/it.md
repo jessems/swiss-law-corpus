@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/617"
 title: "Legge federale del 30 settembre 2011 concernente la ricerca sull'essere umano (Legge sulla ricerca umana, LRUm)"
 short: "LRUm"
 lang: "it"
-version: "2022-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/617/20221201/it/xml/fedlex-data-admin-ch-eli-cc-2013-617-20221201-it-xml-4.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/617/20230701/it/xml/fedlex-data-admin-ch-eli-cc-2013-617-20230701-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>concernente la ricerca sull’essere umano
 
 (Legge sulla ricerca umana, LRUm)
 
-del 30 settembre 2011 (Stato 1° dicembre 2022)
+del 30 settembre 2011 (Stato 1° luglio 2023) (Stato 1° luglio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -690,7 +690,7 @@ Sempre che non si tratti di un reato più grave secondo il Codice penale[^22], �
 - d. conduce un progetto di ricerca che si prefigge di modificare le caratteristiche dell’embrione o del feto che non siano correlate a una malattia (art. 25);
 - e. utilizza embrioni o feti provenienti da interruzioni di gravidanza e aborti spontanei per un progetto di ricerca prima che ne sia stato accertato il decesso (art. 39 cpv. 3 e 40 cpv. 2).
 
-<sup>2</sup> Se l’autore ha agito per mestiere, la pena è una pena detentiva sino a tre anni; con quest’ultima è cumulata una pena pecuniaria.
+<sup>2</sup> Se l’autore ha agito per mestiere, la pena è una pena detentiva sino a cinque anni o una pena pecuniaria.[^25]
 
 <sup>3</sup> Se l’autore ha agito per negligenza, la pena è una pena pecuniaria fino a 180 aliquote giornaliere.
 
@@ -711,9 +711,9 @@ Sempre che non si tratti di un reato più grave secondo il Codice penale[^22], �
 
 <sup>1</sup> Il perseguimento e il giudizio dei reati spettano ai Cantoni.
 
-<sup>2</sup> Gli articoli 6 e 7 (infrazioni commesse nell’azienda), nonché 15 (falsità in documenti, conseguimento fraudolento di una falsa attestazione) della legge federale del 22 marzo 1974[^25] sul diritto penale amministrativo sono applicabili.
+<sup>2</sup> Gli articoli 6 e 7 (infrazioni commesse nell’azienda), nonché 15 (falsità in documenti, conseguimento fraudolento di una falsa attestazione) della legge federale del 22 marzo 1974[^26] sul diritto penale amministrativo sono applicabili.
 
-<sup>3</sup> Le autorità competenti comunicano all’UFSP tutte le sentenze pronunciate sulla base degli articoli 62 capoverso 1 lettere b–c<sup>bis</sup> o 63 capoverso 1 lettera c a seguito di un reato di cui è stato oggetto il corpo umano o sue parti.[^26]
+<sup>3</sup> Le autorità competenti comunicano all’UFSP tutte le sentenze pronunciate sulla base degli articoli 62 capoverso 1 lettere b–c<sup>bis</sup> o 63 capoverso 1 lettera c a seguito di un reato di cui è stato oggetto il corpo umano o sue parti.[^27]
 
 # Capitolo 12: Disposizioni finali
 
@@ -750,7 +750,7 @@ La modifica del diritto vigente è disciplinata nell’allegato.
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2014[^27]
+Data dell’entrata in vigore: 1° gennaio 2014[^28]
 
 Allegato
 
@@ -760,7 +760,7 @@ Allegato
 
 Le leggi federali qui appresso sono modificate come segue:
 
-...[^28]
+...[^29]
 
 [^1]: RS 101
 [^2]: FF 2009 6979
@@ -786,7 +786,8 @@ Le leggi federali qui appresso sono modificate come segue:
 [^22]: RS 311.0
 [^23]: Nuovo testo giusta l’all. n. 2 del DF del 19 giu. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa contro il traffico di organi umani, in vigore dal 1° feb. 2021 (RU 2020 6567; FF 2019 4903).
 [^24]: Introdotta dall’all. n. 2 del DF del 19 giu. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa contro il traffico di organi umani, in vigore dal 1° feb. 2021 (RU 2020 6567; FF 2019 4903).
-[^25]: RS 313.0
-[^26]: Introdotto dall’all. n. 2 del DF del 19 giu. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa contro il traffico di organi umani, in vigore dal 1° feb. 2021 (RU 2020 6567; FF 2019 4903).
-[^27]: DCF del 20 set. 2013.
-[^28]: Le mod. possono essere consultate alla RU 2013 3215.
+[^25]: Nuovo testo giusta il n. I 27 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^26]: RS 313.0
+[^27]: Introdotto dall’all. n. 2 del DF del 19 giu. 2020 che approva e traspone nel diritto svizzero la Convenzione del Consiglio d’Europa contro il traffico di organi umani, in vigore dal 1° feb. 2021 (RU 2020 6567; FF 2019 4903).
+[^28]: DCF del 20 set. 2013.
+[^29]: Le mod. possono essere consultate alla RU 2013 3215.

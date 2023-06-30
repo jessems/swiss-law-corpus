@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/617"
 title: "Federal Act of 30 September 2011 on Research involving Human Beings (Human Research Act, HRA)"
 short: "HRA"
 lang: "en"
-version: "2022-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/617/20221201/en/xml/fedlex-data-admin-ch-eli-cc-2013-617-20221201-en-xml-3.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/617/20230701/en/xml/fedlex-data-admin-ch-eli-cc-2013-617-20230701-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act*<br>*on Research involving Human Beings
 
 (Human Research Act, HRA)
 
-of 30 September 2011 (Status as of 1 December 2022)
+of 30 September 2011 (Status as of 1 July 2023)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -693,7 +693,7 @@ Unless a more serious offence has been committed under the Criminal Code[^21], a
 
 shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
-<sup>2</sup> If the act is committed for commercial gain, the penalty shall be a custodial sentence not exceeding three years; this shall be combined with a monetary penalty.
+<sup>2</sup> If the act is committed for commercial gain, the penalty shall be a custodial sentence not exceeding five years or a monetary penalty.[^24]
 
 <sup>3</sup> If the act is committed through negligence, the penalty shall be a monetary penalty not exceeding 180 daily penalty units.
 
@@ -716,9 +716,9 @@ shall be liable to a fine.
 
 <sup>1</sup> The cantons have jurisdiction for the prosecution and judgment of offences.
 
-<sup>2</sup> Articles 6, 7 (offences committed within a business) and 15 (forgery of documents, obtaining a false certificate by fraud) of the Federal Act of 22 March 1974[^24] on Administrative Criminal Law apply.
+<sup>2</sup> Articles 6, 7 (offences committed within a business) and 15 (forgery of documents, obtaining a false certificate by fraud) of the Federal Act of 22 March 1974[^25] on Administrative Criminal Law apply.
 
-<sup>3</sup> The competent authorities shall inform the FOPH of all judgments passed in accordance with Article 62 paragraph 1 letters b–c<sup>bis</sup> or Article 63 paragraph 1 letter c on account of an offence involving the human body or parts thereof.<sup>[^25]</sup>
+<sup>3</sup> The competent authorities shall inform the FOPH of all judgments passed in accordance with Article 62 paragraph 1 letters b–c<sup>bis</sup> or Article 63 paragraph 1 letter c on account of an offence involving the human body or parts thereof.<sup>[^26]</sup>
 
 # Chapter 12 Final Provisions
 
@@ -755,7 +755,7 @@ Current legislation shall be amended as specified in the Annex.
 
 <sup>2</sup> The Federal Council shall determine the commencement date.
 
-Commencement Date: 1 January 2014[^26]
+Commencement Date: 1 January 2014[^27]
 
 Annex
 
@@ -765,7 +765,7 @@ Annex
 
 The federal acts below are amended as follows:
 
-...[^27]
+...[^28]
 
 [^1]: SR 101
 [^2]: BBl 2009 8045
@@ -790,7 +790,8 @@ The federal acts below are amended as follows:
 [^21]: SR 311.0
 [^22]: Amended by Annex No 2 of the FD of 19 June 2020 on the Approval of the Council of Europe Convention against Trafficking in Human Organs and on its Implementation, in force since 1 Feb. 2021 (AS 2020 6567; BBl 2019 5971).
 [^23]: Inserted by Annex No 2 of the FD of 19 June 2020 on the Approval of the Council of Europe Convention against Trafficking in Human Organs and on its Implementation, in force since 1 Feb. 2021 (AS 2020 6567; BBl 2019 5971).
-[^24]: SR 313.0
-[^25]: Inserted by Annex No 2 of the FD of 19 June 2020 on the Approval of the Council of Europe Convention against Trafficking in Human Organs and on its Implementation, in force since 1 Feb. 2021 (AS 2020 6567; BBl 2019 5971).
-[^26]: FCD of 20 Sept. 2013.
-[^27]: The amendments may be consulted under AS 2013 3215.
+[^24]: Amended by Annex No I 27 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^25]: SR 313.0
+[^26]: Inserted by Annex No 2 of the FD of 19 June 2020 on the Approval of the Council of Europe Convention against Trafficking in Human Organs and on its Implementation, in force since 1 Feb. 2021 (AS 2020 6567; BBl 2019 5971).
+[^27]: FCD of 20 Sept. 2013.
+[^28]: The amendments may be consulted under AS 2013 3215.
