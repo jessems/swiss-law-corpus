@@ -3,232 +3,228 @@ jurisdiction: "SO"
 number: "111.31"
 title: "Gesetz über die amtlichen Publikationsorgane"
 lang: "de"
-version: "2018-10-01"
-source: "https://www.lexfind.ch/tolv/81396/de"
+version: "2023-07-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/111.31/versions/5330/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16505"
-format: "pdf"
+format: "lexwork"
 ---
 
 111.31
-Gesetz über die amtlichen
-Publikationsorgane (Publikationsgesetz,
-PuG)
-Vom 20. März 2018 (Stand 1. Oktober 2018)
+
+Gesetz über die amtlichen Publikationsorgane
+
+(Publikationsgesetz, PuG)
+
+Vom 20.03.2018 (Stand 01.07.2023)
 
 Der Kantonsrat von Solothurn
-gestützt auf Artikel 71 Absatz 1 der Verfassung des Kantons Solothurn (KV)
-vom 8. Juni 19861)
-nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom
-4. September 2017 (RRB Nr. 2017/1511)
+
+gestützt auf Artikel 71 Absatz 1 der Verfassung des Kantons Solothurn (KV) vom 8. Juni 1986[^1]
+
+nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom 4. September 2017 (RRB Nr. 2017/1511)
+
 beschliesst:
 
-1. Amtliche Publikationsorgane
-§ 1
-Amtliche Publikationsorgane
-1
-Die amtlichen Publikationen der kantonalen Behörden erfolgen durch:
-a)
-das Amtsblatt des Kantons Solothurn;
-b)
-die Amtliche Sammlung der Gesetze und Verordnungen des Kantons
-Solothurn (GS);
-c)
-die Bereinigte Sammlung der solothurnischen Erlasse (BGS);
-d)
-ausserordentliche Bekanntmachungen.
-2
-Der Regierungsrat kann für bestimmte Sachgebiete weitere amtliche Publikationsorgane bezeichnen.
+# 1. Amtliche Publikationsorgane
 
-2. Amtsblatt
-§ 2
-Inhalt
-1
-Das Amtsblatt des Kantons Solothurn dient als Publikationsorgan für die
-vom kantonalen oder eidgenössischen Recht vorgesehenen Bekanntmachungen.
-2
-Im Amtsblatt sind insbesondere zu publizieren:
-a)
-Erlasse und Erlassänderungen gemäss § 5 Absatz 2;
-b)
-Ergebnisse von kantonalen Volksabstimmungen und -wahlen;
-c)
-vom kantonalen oder eidgenössischen Recht vorgesehene Bekanntmachungen.
-3
-Andere behördliche Bekanntmachungen und Inserate werden im nichtamtlichen Inserateteil publiziert.
-1)
+###### § 1 Amtliche Publikationsorgane
 
-BGS 111.1.
+<sup>1</sup> Die amtlichen Publikationen der kantonalen Behörden erfolgen durch:
+
+- a) das Amtsblatt des Kantons Solothurn;
+- b) die Amtliche Sammlung der Gesetze und Verordnungen des Kantons Solothurn (GS);
+- c) die Bereinigte Sammlung der solothurnischen Erlasse (BGS);
+- d) ausserordentliche Bekanntmachungen.
+
+<sup>2</sup> Der Regierungsrat kann für bestimmte Sachgebiete weitere amtliche Publikationsorgane bezeichnen.
+
+# 2. Amtsblatt
+
+###### § 2 Zweck und Inhalt\*
+
+<sup>1</sup> Das Amtsblatt des Kantons Solothurn dient als Publikationsorgan für die vom kantonalen oder eidgenössischen Recht vorgesehenen Bekanntmachungen.
+
+<sup>2</sup> Im Amtsblatt sind insbesondere zu publizieren:
+
+- a) Erlasse und Erlassänderungen gemäss § 5 Absatz 2;
+- b) Ergebnisse von kantonalen Volksabstimmungen und -wahlen;
+- c) vom kantonalen oder eidgenössischen Recht vorgesehene Bekanntmachungen.
+
+<sup>3</sup> Der Regierungsrat regelt die Einzelheiten durch Verordnung.\*
+
+###### § 3 Publikation
+
+<sup>1</sup> Das Amtsblatt wird in elektronischer Form publiziert. Es kann zusätzlich ganz oder teilweise in gedruckter Form bezogen werden.\*
+
+<sup>2</sup> …\*
+
+<sup>3</sup> Die Staatskanzlei besorgt die Redaktion und Administration.\*
+
+###### § 4 Datenschutz
+
+<sup>1</sup> Veröffentlichungen nach diesem Gesetz können Personendaten enthalten; insbesondere können sie auch besonders schützenswerte Personendaten nach § 6 Absatz 3 des Informations- und Datenschutzgesetzes vom 21. Februar 2001[^2] enthalten, sofern dies für eine in einem Bundesgesetz oder in einem kantonalen Gesetz vorgesehene Veröffentlichung notwendig ist.
+
+<sup>2</sup> Publikationen, die Personendaten enthalten, dürfen im Internet nicht länger zugänglich sein und nicht mehr Informationen enthalten, als es ihr Zweck erfordert.\*
+
+<sup>3</sup> Der Regierungsrat bestimmt durch Verordnung die Zeiträume, während derer die Veröffentlichungen über eine Suchfunktion erschlossen werden. Er legt zudem weitere Massnahmen fest, um den Schutz von Personendaten sicherzustellen; dabei ist der Stand der Technik zu berücksichtigen.\*
+
+# 3. Amtliche Sammlung der Gesetze und Verordnungen (GS)
+
+###### § 5 Inhalt
+
+<sup>1</sup> Die Amtliche Sammlung der Gesetze und Verordnungen (GS) ist die chronologisch nachgeführte Sammlung des kantonalen Rechts.
+
+<sup>2</sup> Darin werden folgende allgemein verbindliche Erlasse veröffentlicht:
+
+- a) die Verfassung des Kantons Solothurn;
+- b) kantonale Gesetze;
+- c) kantonsrätliche Verordnungen und allgemein verbindliche Beschlüsse;
+- d) Verordnungen und übrige rechtsetzende Erlasse kantonaler Behörden;
+- e) Normalarbeitsverträge und Gesamtarbeitsverträge;
+- f) mit Gemeinden, anderen Kantonen, dem Bund, dem Ausland oder Organisationen geschlossene rechtsetzende Verträge;
+- g) rechtsetzende Erlasse interkantonaler Organe.
+
+<sup>3</sup> Die Staatskanzlei kann weitere Erlasse aufnehmen, wenn an deren Publikation ein hinreichendes öffentliches Interesse besteht.
+
+###### § 6 Publikation
+
+<sup>1</sup> Sobald allfällige Veto- oder Referendumsfristen unbenutzt abgelaufen sind und das Inkrafttreten beschlossen wurde, werden die allgemein verbindlichen Erlasse und Erlassänderungen elektronisch publiziert.
+
+<sup>2</sup> Die GS kann zusätzlich ganz oder teilweise in gedruckter Form veröffentlicht werden.\*
+
+# 4. Bereinigte Sammlung der solothurnischen Erlasse (BGS)
+
+###### § 7 Inhalt
+
+<sup>1</sup> Die Bereinigte Sammlung der solothurnischen Erlasse (BGS) ist die nachgeführte und nach Sachgebieten gegliederte Sammlung des in der GS veröffentlichten Rechts.
+
+<sup>2</sup> Die BGS wird laufend durch die Staatskanzlei nachgeführt.
+
+###### § 8 Publikation
+
+<sup>1</sup> Die Publikation erfolgt ausschliesslich elektronisch.
+
+###### § 9 Systematische Prüfung
+
+<sup>1</sup> Die Staatskanzlei führt in Zusammenarbeit mit den Departementen periodisch eine systematische Prüfung der BGS durch.
+
+<sup>2</sup> Die aufzuhebenden Erlasse werden in einer Sammelvorlage aufgelistet und auf Beschluss des zuständigen rechtsetzenden Gremiums hin aus der BGS entfernt.
+
+<sup>3</sup> Offensichtlich gegenstandslos gewordene Erlasse, die wegen Fehlens des ursprünglich zuständigen rechtsetzenden Gremiums oder aufgrund von anderen besonderen Umständen nicht formell aufgehoben wurden, werden in einer separaten Sammelvorlage aufgelistet und auf Beschluss des Regierungsrates hin aus der BGS entfernt.
+
+<sup>4</sup> Die Publikation erfolgt gemäss den §§ 2 und 5.
+
+# 5. Gemeinsame Bestimmungen
+
+###### § 10 Publikation durch Verweisung
+
+<sup>1</sup> In begründeten Ausnahmefällen können Erlasse sowie Teile davon nur mit Titel, Bezugsquelle und Einsichtsstelle im Amtsblatt, der GS und der BGS publiziert werden, insbesondere im interkantonalen Recht, wenn die betroffenen Organe die amtlichen Veröffentlichungen in elektronischer Form oder nach den von ihnen festgelegten Regeln selbst besorgen.
+
+<sup>2</sup> Die Staatskanzlei entscheidet über die Form der Publikation.
+
+###### § 11 Ausserordentliche Publikation
+
+<sup>1</sup> Bei besonderer Dringlichkeit, zur Sicherung der Wirkung oder bei Vorliegen ausserordentlicher Umstände kann eine Publikation im ausserordentlichen Verfahren durch Printmedien, Radio, Fernsehen, Internet, soziale Medien oder andere zweckmässige Mittel erfolgen.
+
+<sup>2</sup> Die ordentliche Publikation ist so bald als möglich nachzuholen.
+
+###### § 12 Herausgabe
+
+<sup>1</sup> Amtsblatt, GS und BGS werden von der Staatskanzlei herausgegeben.
+
+<sup>2</sup> Sie macht die Internetseiten bekannt, auf welchen die elektronischen Publikationen veröffentlicht werden.\*
+
+<sup>3</sup> Sie stellt durch geeignete Massnahmen sicher, dass die Internetpublikation nicht unberechtigt oder unbeabsichtigt verändert wird.\*
+
+###### § 13 Einsichtnahme und Gebühren\*
+
+<sup>1</sup> Der Zugang zur elektronischen Fassung des Amtsblatts, der GS und der BGS sowie das Herunterladen von Inhalten daraus für die individuelle Bearbeitung sind unentgeltlich. Für Publikationen in gedruckter Form setzt der Regierungsrat angemessene Gebühren nach Aufwand fest.\*
+
+<sup>1<sup>bis</sup></sup> Der Regierungsrat bezeichnet durch Verordnung die Stellen, bei denen Einsicht in die Publikationen genommen werden kann.\*
+
+<sup>2</sup> Die Kosten für die Publikationen im Amtsblatt werden dem Auftraggeber auferlegt.\*
+
+###### § 14 Massgebende Fassung
+
+<sup>1</sup> Massgebend sind die elektronischen Fassungen. Stimmt der Inhalt der BGS nicht mit der Publikation in der GS oder im Amtsblatt überein, ist die Amtsblattpublikation massgebend.\*
+
+<sup>2</sup> Erscheint ein Text in den kantonalen Publikationen nur mit Titel, Einsichtsstelle und Bezugsquelle, ist die Fassung, auf die verwiesen wird, massgebend.
+
+###### § 15 Formlose Berichtigungen
+
+<sup>1</sup> Die Staatskanzlei berichtigt in der GS und der BGS inhaltlich bedeutungslose Fehler, deren Korrektur den Sinn der Bestimmung weder ändern noch verfälschen, formlos.
+
+<sup>2</sup> Formlose Berichtigungen werden insbesondere bei Grammatik-, Rechtschreib-, Darstellungsfehlern und fehlerhaften Verweisen vorgenommen.
+
+###### § 16 Inkrafttreten
+
+<sup>1</sup> Der Zeitpunkt des Inkrafttretens eines Erlasses oder einer Erlassänderung wird entweder mit dessen Beschluss oder zu einem späteren Zeitpunkt durch den Regierungsrat festgelegt.
+
+###### § 17 Rechtswirkungen der Publikation
+
+<sup>1</sup> Erlasse verpflichten Personen nur, wenn sie gemäss diesem Gesetz bekannt gemacht worden sind. Wird jemand durch einen Erlass berechtigt, entstehen die Rechte bereits mit Inkrafttreten.
+
+<sup>2</sup> Wird ein Erlass nach dem Inkrafttreten im Amtsblatt publiziert, entstehen Verpflichtungen daraus erst am Tag nach seiner Publikation.
+
+<sup>3</sup> Vorbehalten bleibt § 11.
+
+###### § 18 Vollzug
+
+<sup>1</sup> Der Regierungsrat ist mit dem Vollzug beauftragt.
+
+KRB Nr. RG 0154/2017 vom 20. März 2018.
+
+Dieser Beschluss unterliegt dem fakultativen Referendum.
+
+Die Referendumsfrist ist am 13. Juli 2018 unbenutzt abgelaufen.
+
+Inkrafttreten am 1. Oktober 2018.
+
+Publiziert im Amtsblatt vom 21. September 2018.
 
 GS 2018, 4
 
-1
+# \* Änderungstabelle - Nach Beschluss
 
-111.31
-§ 3
-Publikation
-1
-Das Amtsblatt wird in gedruckter Form publiziert. Die Staatskanzlei publiziert das Amtsblatt unter Beachtung von § 4 im Internet.
-2
-Massgebend ist die gedruckte Fassung.
-3
-Die Staatskanzlei besorgt die Redaktion, entscheidet über Drucklegung,
-Administration und Spedition. Administration und Spedition können einer
-verwaltungsexternen Druckerei übertragen werden.
-§ 4
-Datenschutz
-1
-Veröffentlichungen nach diesem Gesetz können Personendaten enthalten; insbesondere können sie auch besonders schützenswerte Personendaten nach § 6 Absatz 3 des Informations- und Datenschutzgesetzes vom 21.
-Februar 20011) enthalten, sofern dies für eine in einem Bundesgesetz oder
-in einem kantonalen Gesetz vorgesehene Veröffentlichung notwendig ist.
-2
-Die aktuelle Ausgabe des gedruckten Amtsblattes wird mit Einschluss von
-Personendaten und besonders schützenswerten Personendaten im Internet
-veröffentlicht.
-3
-Der Regierungsrat legt die weiteren notwendigen Massnahmen fest, um
-bei der Online-Veröffentlichung den Schutz von besonders schützenswerten Personendaten sicherzustellen; er berücksichtigt dabei den Stand der
-Technik.
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 20.03.2018 | 01.10.2018 | Erlass | Erstfassung | GS 2018, 4 |
+| 06.07.2022 | 01.07.2023 | § 2 | Sachüberschrift geändert | GS 2022, 24 |
+| 06.07.2022 | 01.07.2023 | § 2 Abs. 3 | geändert | GS 2022, 24 |
+| 06.07.2022 | 01.07.2023 | § 3 Abs. 1 | geändert | GS 2022, 24 |
+| 06.07.2022 | 01.07.2023 | § 3 Abs. 2 | aufgehoben | GS 2022, 24 |
+| 06.07.2022 | 01.07.2023 | § 3 Abs. 3 | geändert | GS 2022, 24 |
+| 06.07.2022 | 01.07.2023 | § 4 Abs. 2 | geändert | GS 2022, 24 |
+| 06.07.2022 | 01.07.2023 | § 4 Abs. 3 | geändert | GS 2022, 24 |
+| 06.07.2022 | 01.07.2023 | § 6 Abs. 2 | geändert | GS 2022, 24 |
+| 06.07.2022 | 01.07.2023 | § 12 Abs. 2 | eingefügt | GS 2022, 24 |
+| 06.07.2022 | 01.07.2023 | § 12 Abs. 3 | eingefügt | GS 2022, 24 |
+| 06.07.2022 | 01.07.2023 | § 13 | Sachüberschrift geändert | GS 2022, 24 |
+| 06.07.2022 | 01.07.2023 | § 13 Abs. 1 | geändert | GS 2022, 24 |
+| 06.07.2022 | 01.07.2023 | § 13 Abs. 1<sup>bis</sup> | eingefügt | GS 2022, 24 |
+| 06.07.2022 | 01.07.2023 | § 13 Abs. 2 | geändert | GS 2022, 24 |
+| 06.07.2022 | 01.07.2023 | § 14 Abs. 1 | geändert | GS 2022, 24 |
 
-3. Amtliche Sammlung der Gesetze und
-Verordnungen (GS)
-§ 5
-Inhalt
-1
-Die Amtliche Sammlung der Gesetze und Verordnungen (GS) ist die chronologisch nachgeführte Sammlung des kantonalen Rechts.
-2
-Darin werden folgende allgemein verbindliche Erlasse veröffentlicht:
-a)
-die Verfassung des Kantons Solothurn;
-b)
-kantonale Gesetze;
-c)
-kantonsrätliche Verordnungen und allgemein verbindliche Beschlüsse;
-d)
-Verordnungen und übrige rechtsetzende Erlasse kantonaler Behörden;
-e)
-Normalarbeitsverträge und Gesamtarbeitsverträge;
-f)
-mit Gemeinden, anderen Kantonen, dem Bund, dem Ausland oder
-Organisationen geschlossene rechtsetzende Verträge;
-g)
-rechtsetzende Erlasse interkantonaler Organe.
-3
-Die Staatskanzlei kann weitere Erlasse aufnehmen, wenn an deren Publikation ein hinreichendes öffentliches Interesse besteht.
-§ 6
-Publikation
-1
-Sobald allfällige Veto- oder Referendumsfristen unbenutzt abgelaufen
-sind und das Inkrafttreten beschlossen wurde, werden die allgemein verbindlichen Erlasse und Erlassänderungen elektronisch publiziert.
-1)
+# \* Änderungstabelle - Nach Artikel
 
-2
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 20.03.2018 | 01.10.2018 | Erstfassung | GS 2018, 4 |
+| § 2 | 06.07.2022 | 01.07.2023 | Sachüberschrift geändert | GS 2022, 24 |
+| § 2 Abs. 3 | 06.07.2022 | 01.07.2023 | geändert | GS 2022, 24 |
+| § 3 Abs. 1 | 06.07.2022 | 01.07.2023 | geändert | GS 2022, 24 |
+| § 3 Abs. 2 | 06.07.2022 | 01.07.2023 | aufgehoben | GS 2022, 24 |
+| § 3 Abs. 3 | 06.07.2022 | 01.07.2023 | geändert | GS 2022, 24 |
+| § 4 Abs. 2 | 06.07.2022 | 01.07.2023 | geändert | GS 2022, 24 |
+| § 4 Abs. 3 | 06.07.2022 | 01.07.2023 | geändert | GS 2022, 24 |
+| § 6 Abs. 2 | 06.07.2022 | 01.07.2023 | geändert | GS 2022, 24 |
+| § 12 Abs. 2 | 06.07.2022 | 01.07.2023 | eingefügt | GS 2022, 24 |
+| § 12 Abs. 3 | 06.07.2022 | 01.07.2023 | eingefügt | GS 2022, 24 |
+| § 13 | 06.07.2022 | 01.07.2023 | Sachüberschrift geändert | GS 2022, 24 |
+| § 13 Abs. 1 | 06.07.2022 | 01.07.2023 | geändert | GS 2022, 24 |
+| § 13 Abs. 1<sup>bis</sup> | 06.07.2022 | 01.07.2023 | eingefügt | GS 2022, 24 |
+| § 13 Abs. 2 | 06.07.2022 | 01.07.2023 | geändert | GS 2022, 24 |
+| § 14 Abs. 1 | 06.07.2022 | 01.07.2023 | geändert | GS 2022, 24 |
 
-BGS 114.1.
-
-111.31
-2
-
-Die GS wird jährlich als Band in gedruckter Form herausgegeben.
-
-4. Bereinigte Sammlung der solothurnischen
-Erlasse (BGS)
-§ 7
-Inhalt
-1
-Die Bereinigte Sammlung der solothurnischen Erlasse (BGS) ist die nachgeführte und nach Sachgebieten gegliederte Sammlung des in der GS veröffentlichten Rechts.
-2
-Die BGS wird laufend durch die Staatskanzlei nachgeführt.
-§ 8
-Publikation
-1
-Die Publikation erfolgt ausschliesslich elektronisch.
-§ 9
-Systematische Prüfung
-1
-Die Staatskanzlei führt in Zusammenarbeit mit den Departementen periodisch eine systematische Prüfung der BGS durch.
-2
-Die aufzuhebenden Erlasse werden in einer Sammelvorlage aufgelistet
-und auf Beschluss des zuständigen rechtsetzenden Gremiums hin aus der
-BGS entfernt.
-3
-Offensichtlich gegenstandslos gewordene Erlasse, die wegen Fehlens des
-ursprünglich zuständigen rechtsetzenden Gremiums oder aufgrund von
-anderen besonderen Umständen nicht formell aufgehoben wurden, werden in einer separaten Sammelvorlage aufgelistet und auf Beschluss des
-Regierungsrates hin aus der BGS entfernt.
-4
-Die Publikation erfolgt gemäss den §§ 2 und 5.
-
-5. Gemeinsame Bestimmungen
-§ 10
-Publikation durch Verweisung
-1
-In begründeten Ausnahmefällen können Erlasse sowie Teile davon nur
-mit Titel, Bezugsquelle und Einsichtsstelle im Amtsblatt, der GS und der
-BGS publiziert werden, insbesondere im interkantonalen Recht, wenn die
-betroffenen Organe die amtlichen Veröffentlichungen in elektronischer
-Form oder nach den von ihnen festgelegten Regeln selbst besorgen.
-2
-Die Staatskanzlei entscheidet über die Form der Publikation.
-§ 11
-Ausserordentliche Publikation
-1
-Bei besonderer Dringlichkeit, zur Sicherung der Wirkung oder bei Vorliegen ausserordentlicher Umstände kann eine Publikation im ausserordentlichen Verfahren durch Printmedien, Radio, Fernsehen, Internet, soziale Medien oder andere zweckmässige Mittel erfolgen.
-2
-Die ordentliche Publikation ist so bald als möglich nachzuholen.
-§ 12
-Herausgabe
-1
-Amtsblatt, GS und BGS werden von der Staatskanzlei herausgegeben.
-3
-
-111.31
-§ 13
-Zugang
-1
-Der Zugang zum aktuellen Amtsblatt, zur GS und zur BGS im Internet ist
-unentgeltlich.
-2
-Der Regierungsrat regelt die Abonnementsgebühren für das Amtsblatt,
-die Gebühren für die amtlichen Publikationen und die Preise für die Inserate im Amtsblatt sowie die Gebühren der gedruckten Fassung der GS.
-§ 14
-Massgebende Fassung
-1
-Stimmt der Inhalt der BGS nicht mit der Publikation in der GS oder im
-Amtsblatt überein, ist die gedruckte Fassung der GS massgebend. Solange
-diese nicht vorliegt, ist die elektronische Fassung der GS massgebend.
-2
-Erscheint ein Text in den kantonalen Publikationen nur mit Titel, Einsichtsstelle und Bezugsquelle, ist die Fassung, auf die verwiesen wird,
-massgebend.
-§ 15
-Formlose Berichtigungen
-1
-Die Staatskanzlei berichtigt in der GS und der BGS inhaltlich bedeutungslose Fehler, deren Korrektur den Sinn der Bestimmung weder ändern noch
-verfälschen, formlos.
-2
-Formlose Berichtigungen werden insbesondere bei Grammatik-, Rechtschreib-, Darstellungsfehlern und fehlerhaften Verweisen vorgenommen.
-§ 16
-Inkrafttreten
-1
-Der Zeitpunkt des Inkrafttretens eines Erlasses oder einer Erlassänderung
-wird entweder mit dessen Beschluss oder zu einem späteren Zeitpunkt
-durch den Regierungsrat festgelegt.
-§ 17
-Rechtswirkungen der Publikation
-1
-Erlasse verpflichten Personen nur, wenn sie gemäss diesem Gesetz bekannt gemacht worden sind. Wird jemand durch einen Erlass berechtigt,
-entstehen die Rechte bereits mit Inkrafttreten.
-2
-Wird ein Erlass nach dem Inkrafttreten im Amtsblatt publiziert, entstehen Verpflichtungen daraus erst am Tag nach seiner Publikation.
-3
-Vorbehalten bleibt § 11.
-§ 18
-Vollzug
-1
-Der Regierungsrat ist mit dem Vollzug beauftragt.
-KRB Nr. RG 0154/2017 vom 20. März 2018.
-Dieser Beschluss unterliegt dem fakultativen Referendum.
-Die Referendumsfrist ist am 13. Juli 2018 unbenutzt abgelaufen.
-Inkrafttreten am 1. Oktober 2018.
-Publiziert im Amtsblatt vom 21. September 2018.
-
-4
+[^1]: BGS 111.1.
+[^2]: BGS 114.1.
