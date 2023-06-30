@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "861.4"
 title: "Kaminfegertarif"
 lang: "de"
-version: "2021-05-01"
-source: "https://www.lexfind.ch/tolv/206389/de"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/244394/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1775"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 861.4
 
 Kaminfegertarif
-vom 23. Januar 2007 (Stand 1. Mai 2021)
+vom 23. Januar 2007 (Stand 1. Juli 2023)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 17 Abs. 2 der Verordnung vom 23. Oktober 1995 über den
@@ -188,7 +188,8 @@ Art. 14
 1
 
 Für von der Kundin oder vom Kunden angeforderte Arbeiten ausserhalb
-der ordentlichen Arbeitszeit sind über die tarifmässig berechneten Taxen hinausfolgende Zuschläge zu entrichten:
+der ordentlichen Arbeitszeit sind über die tarifmässig berechneten Taxen
+hinausfolgende Zuschläge zu entrichten:
 a)
 b)
 c)
@@ -247,9 +248,9 @@ Dieser Tarif samt Anhang tritt auf den 1. Mai 2007 in Kraft.
 
 2
 
-Der Kaminfegertarif1) vom 19. September 1995 wird aufgehoben.
+Der Kaminfegertarif2) vom 19. September 1995 wird aufgehoben.
 
-1)
+2)
 
 bGS 861.4 (lf. Nr. 568a)
 
@@ -263,24 +264,29 @@ Ausserrhodische Gesetzessammlung
 Beschluss
 26.03.2013
 27.04.2021
+20.06.2023
 
 6
 
 Inkrafttreten
 01.04.2013
 01.05.2021
+01.07.2023
 
 Element
+Anhang 1
 Anhang 1
 Anhang 1
 
 Änderung
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 Lf. Nr. / Abl.
 1250 / 2013, S. 404
 1430 / 30.04.2021
+1487 / 22.06.2023
 
 Ausserrhodische Gesetzessammlung
 
@@ -290,29 +296,34 @@ Ausserrhodische Gesetzessammlung
 Element
 Anhang 1
 Anhang 1
+Anhang 1
 
 Beschluss
 26.03.2013
 27.04.2021
+20.06.2023
 
 Inkrafttreten
 01.04.2013
 01.05.2021
+01.07.2023
 
 Änderung
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
 Lf. Nr. / Abl.
 1250 / 2013, S. 404
 1430 / 30.04.2021
+1487 / 22.06.2023
 
 7
 
 861.4
 
 Anhang: Richtzeiten
-(Stand 01.05.2021)
+(Stand 01.07.2023)
 
 1. Zentralheizungen
 (inkl. Abgasanlage und Verbindungswege bis zu 3 m Länge)
@@ -568,8 +579,8 @@ Lehrling
 
 4
 
-Fr. 81.60
-Fr. 32.20
+Fr. 84.00
+Fr. 34.20
 
-Fr. 1.36/min
-Fr. 0.53/min
+Fr. 1.40/min
+Fr. 0.57/min
