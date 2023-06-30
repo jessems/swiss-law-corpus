@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1948/485_473_421"
 title: "Legge del 4 dicembre 1947 di procedura civile federale"
 short: "PC"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/485_473_421/20230101/it/xml/fedlex-data-admin-ch-eli-cc-1948-485_473_421-20230101-it-xml-3.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/485_473_421/20230701/it/xml/fedlex-data-admin-ch-eli-cc-1948-485_473_421-20230701-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -14,11 +14,11 @@ format: "akn"
 
 Legge di procedura civile federale
 
-del 4 dicembre 1947 (Stato 1° gennaio 2023)
+del 4 dicembre 1947 (Stato 1° luglio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visti gli articoli 106 a 114 della Costituzione federale[^1];[^2] visto il messaggio del Consiglio federale del 14 marzo 1947,
+visti gli articoli 122 capoverso 1 e 188 capoverso 2 della Costituzione federale[^1];[^2] <br>visto il messaggio del Consiglio federale del 14 marzo 1947,
 
 decreta:
 
@@ -421,12 +421,12 @@ Possono rifiutare di deporre:
   la persona interrogata su fatti la cui rivelazione esporrebbe a procedimento penale, a grave disonore o a un danno pecuniario immediato lei stessa o:
   - 1. il suo coniuge, il suo partner registrato o la persona con cui convive di fatto,
   - 2. i suoi parenti o affini in linea retta e in secondo grado della linea collaterale;
-- a.<sup>bis</sup>[^18] le persone nei confronti delle quali, secondo l’articolo 27<sup>bis</sup> del Codice penale[^19], non possono essere inflitte pene né presi provvedimenti processuali qualora rifiutino di testimoniare;
+- a<sup>bis</sup>. [^18] le persone nei confronti delle quali, secondo l’articolo 28a del Codice penale , non possono essere inflitte pene né presi prov-vedimenti processuali qualora rifiutino di testimoniare;
 - b. le persone menzionate nell’articolo 321 numero 1 del Codice penale, se si tratta di fatti che, secondo quest’articolo, concernono il segreto professionale, salvo che l’interessato abbia dato il suo consenso alla rivelazione del segreto.
 
 <sup>2</sup> Il giudice può dispensare il testimonio dalla rivelazione di altri segreti professionali, come pure di un segreto d’affari quando, anche tenuto conto delle misure precauzionali dell’articolo 38, l’interesse del testimonio a mantenere il segreto supera l’interesse della parte a rivelarlo.
 
-<sup>3</sup> Per quanto concerne l’obbligo dei funzionari e dei loro ausiliari di deporre su fatti di cui hanno avuto notizia nell’esercizio delle loro funzioni o della loro attività ausiliaria, sono applicabili le disposizioni restrittive del diritto amministrativo federale o cantonale.[^20]
+<sup>3</sup> Per quanto concerne l’obbligo dei funzionari e dei loro ausiliari di deporre su fatti di cui hanno avuto notizia nell’esercizio delle loro funzioni o della loro attività ausiliaria, sono applicabili le disposizioni restrittive del diritto amministrativo federale o cantonale.[^19]
 
 #### Citazione
 
@@ -442,7 +442,7 @@ La citazione deve enunciare sommariamente i fatti sui quali il testimonio sarà 
 
 <sup>2</sup> Il testimonio non comparso senza sufficiente giustificazione è condannato al pagamento delle spese causate dalla sua assenza. Egli può essere condotto con la forza all’udienza.
 
-<sup>3</sup> Il testimonio che, citato una seconda volta, non compare senza giustificazione sufficiente o, nonostante la comminatoria di sanzioni penali, rifiuta senza legittimo motivo di deporre è punito con l’arresto sino a dieci giorni o con la multa sino a 300 franchi.[^21]
+<sup>3</sup> Il testimonio che, citato una seconda volta, non compare senza giustificazione sufficiente o, nonostante la comminatoria di sanzioni penali, rifiuta senza legittimo motivo di deporre è punito con la multa sino a 1000 franchi.[^20]
 
 <sup>4</sup> Sul diritto di non deporre e sull’inflizione della pena per disobbedienza decide il giudice delegato; in sede di dibattimento principale, il tribunale.
 
@@ -452,7 +452,7 @@ La citazione deve enunciare sommariamente i fatti sui quali il testimonio sarà 
 
 <sup>1</sup> Ciascun testimonio è esaminato in modo che gli altri testi da sentire non siano presenti. Se le sue dichiarazioni sono in contraddizione con quelle d’altri testimoni, egli può essere messo a confronto con essi.
 
-<sup>2</sup> Al testimonio dev’essere richiamato, quando occorre, il suo diritto di non deporre; egli sarà esortato a dire la verità e ammonito sulle sanzioni che l’articolo 307 del Codice penale[^22] prevede per la falsa testimonianza.
+<sup>2</sup> Al testimonio dev’essere richiamato, quando occorre, il suo diritto di non deporre; egli sarà esortato a dire la verità e ammonito sulle sanzioni che l’articolo 307 del Codice penale[^21] prevede per la falsa testimonianza.
 
 #### Diritto <br>d’interrogare
 
@@ -502,15 +502,15 @@ Il giudice può raccogliere presso autorità e, eccezionalmente, anche presso pr
 
 #### Corrispondenza degli avvocati
 
-###### Art. 51a[^23]
+###### Art. 51a[^22]
 
-L’obbligo di edizione non comprende la produzione di documenti inerenti ai contatti tra la parte o un terzo e il proprio avvocato autorizzato a esercitare la rappresentanza in giudizio in Svizzera secondo la legge del 23 giugno 2000[^24] sugli avvocati.
+L’obbligo di edizione non comprende la produzione di documenti inerenti ai contatti tra la parte o un terzo e il proprio avvocato autorizzato a esercitare la rappresentanza in giudizio in Svizzera secondo la legge del 23 giugno 2000[^23] sugli avvocati.
 
 #### Modalità della edizione
 
 ###### Art. 52
 
-<sup>1</sup> Il documento dev’essere prodotto in originale oppure in copia autentica, fotografica o elettronica. Il giudice ha la facoltà di chiedere la produzione dell’originale.[^25]
+<sup>1</sup> Il documento dev’essere prodotto in originale oppure in copia autentica, fotografica o elettronica. Il giudice ha la facoltà di chiedere la produzione dell’originale.[^24]
 
 <sup>2</sup> Con l’autorizzazione del giudice, i punti non destinati a far prova possono essere resi invisibili al giudice e alle parti con l’apposizione di suggelli o in altro modo.
 
@@ -564,7 +564,7 @@ I documenti che, per loro natura, non possono essere prodotti in giudizio, o la 
 
 ###### Art. 58
 
-<sup>1</sup> Ai periti si applicano per analogia i motivi di ricusazione di cui all’articolo 34 LTF[^26].[^27]
+<sup>1</sup> Ai periti si applicano per analogia i motivi di ricusazione di cui all’articolo 34 LTF[^25].[^26]
 
 <sup>2</sup> Il giudice dà alle parti la possibilità di presentare le loro obiezioni contro le persone che intende nominare quali periti.
 
@@ -574,7 +574,7 @@ I documenti che, per loro natura, non possono essere prodotti in giudizio, o la 
 
 <sup>1</sup> Il perito deve prestare la sua opera secondo scienza e coscienza e con perfetta imparzialità. Egli è avvertito di questo dovere al momento della sua nomina.
 
-<sup>2</sup> Il perito che adempie con negligenza il proprio ufficio è punibile con una multa disciplinare conformemente all’articolo 33 capoverso 1 LTF[^28].[^29]
+<sup>2</sup> Il perito che adempie con negligenza il proprio ufficio è punibile con una multa disciplinare conformemente all’articolo 33 capoverso 1 LTF[^27].[^28]
 
 #### Referto
 
@@ -616,7 +616,7 @@ Il perito ha diritto al rimborso delle sue spese, come pure ad un onorario secon
 
 <sup>1</sup> Se lo reputa opportuno in base al risultato dell’interrogatorio delle parti, il giudice può obbligare una di esse, sotto comminatoria di pena, a ripetere le sue dichiarazioni su fatti determinati.
 
-<sup>2</sup> Prima di procedere al nuovo interrogatorio, egli deve esortare la parte a dire la verità ed ammonirla sulle sanzioni che l’articolo 306 del Codice penale[^30] prevede per la falsa dichiarazione in giudizio.
+<sup>2</sup> Prima di procedere al nuovo interrogatorio, egli deve esortare la parte a dire la verità ed ammonirla sulle sanzioni che l’articolo 306 del Codice penale[^29] prevede per la falsa dichiarazione in giudizio.
 
 #### Apprezzamento
 
@@ -662,7 +662,7 @@ Il perito ha diritto al rimborso delle sue spese, come pure ad un onorario secon
 
 ###### Art. 69
 
-<sup>1</sup> Il tribunale statuisce d’ufficio sulle spese processuali giusta gli articoli 65, 66 e 68 LTF[^31].[^32]
+<sup>1</sup> Il tribunale statuisce d’ufficio sulle spese processuali giusta gli articoli 65, 66 e 68 LTF[^30].[^31]
 
 <sup>2</sup> Il tribunale decide, secondo il suo apprezzamento, se, in caso di più attori o convenuti, essi sopportano le spese o ne possono chiedere la rifusione solidalmente ed in quale misura nei loro rapporti interni, oppure per quote uguali, oppure proporzionalmente al loro interesse nella causa. Statuisce altresì in quale misura l’intervenuto contribuisce alle spese giudiziarie e a quelle dell’avversario della parte ch’esso sostiene o può farsi rifondere da questo le sue proprie spese.
 
@@ -720,15 +720,15 @@ Quando una lite diventa senz’oggetto o priva d’interesse giuridico per le pa
 
 ###### Art. 75
 
-La sentenza che condanna una parte al pagamento di una somma di denaro o alla prestazione d’una garanzia pecuniaria è eseguita secondo le norme della legge federale dell’11 aprile 1889[^33] sull’esecuzione e sul fallimento.
+La sentenza che condanna una parte al pagamento di una somma di denaro o alla prestazione d’una garanzia pecuniaria è eseguita secondo le norme della legge federale dell’11 aprile 1889[^32] sull’esecuzione e sul fallimento.
 
 ## Condanna a fare <br>o ad astenersi
 
 ###### Art. 76
 
-<sup>1</sup> La sentenza che condanna dei privati a compiere un atto prevede d’ufficio la comminatoria che, nel caso in cui non ottemperassero all’ingiunzione entro il termine fissato, essi incorrono nelle pene per la disobbedienza, previste dall’articolo 292 del Codice penale[^34]. La sentenza che ingiunge ad una parte di astenersi da un atto commina la stessa pena per ogni contravvenzione a questo divieto.
+<sup>1</sup> La sentenza che condanna dei privati a compiere un atto prevede d’ufficio la comminatoria che, nel caso in cui non ottemperassero all’ingiunzione entro il termine fissato, essi incorrono nelle pene per la disobbedienza, previste dall’articolo 292 del Codice penale[^33]. La sentenza che ingiunge ad una parte di astenersi da un atto commina la stessa pena per ogni contravvenzione a questo divieto.
 
-<sup>2</sup> Il procedimento penale ha luogo a querela dell’avente diritto conformemente agli articoli 28 a 31[^35] del Codice penale. È impregiudicato il diritto di ottenere l’esecuzione della sentenza.
+<sup>2</sup> Il procedimento penale ha luogo a querela dell’avente diritto confor-memente agli articoli 30–33 del Codice penale.[^34] È impregiudicato il diritto di ottenere l’esecuzione della sentenza.
 
 <sup>3</sup> Invece di iniziare o proseguire in via forzata l’esecuzione o nel caso in cui l’esecuzione non ha esito, l’avente diritto può richiedere il risarcimento del danno per inadempimento.
 
@@ -748,7 +748,7 @@ La sentenza che condanna una parte al pagamento di una somma di denaro o alla pr
 
 <sup>1</sup> Quando il convenuto è condannato a fare una dichiarazione di volontà, la sentenza sostituisce la dichiarazione. Se questa dipende da una condizione o da una controprestazione, la sentenza produce effetto quando è intervenuto l’accertamento previsto dall’articolo 74 capoverso 2.
 
-<sup>2</sup> Quando la dichiarazione di volontà concerne un diritto che dev’essere iscritto nel registro fondiario, il giudice conferisce nella sentenza l’autorizzazione di eseguire l’iscrizione, conformemente agli articoli 18 e 19 del regolamento del 22 febbraio 1910[^36] per il registro fondiario.
+<sup>2</sup> Quando la dichiarazione di volontà concerne un diritto che dev’essere iscritto nel registro fondiario, il giudice conferisce nella sentenza l’autorizzazione di eseguire l’iscrizione, conformemente agli articoli 18 e 19 del regolamento del 22 febbraio 1910[^35] per il registro fondiario.
 
 # Titolo undecimo: Provvedimenti d’urgenza
 
@@ -763,7 +763,7 @@ Il giudice può ordinare provvedimenti d’urgenza:
 - a. per tutelare il possessore contro ogni atto d’usurpazione o di turbativa e far rientrare una parte in possesso di una cosa indebitamente ritenuta;
 - b. per impedire un danno difficilmente riparabile e imminente, in modo particolare il danno derivante dalla mutazione, prima che sia introdotta l’azione o in corso di causa, dello stato di fatto esistente.
 
-<sup>2</sup> Non possono essere presi provvedimenti d’urgenza per la sicurezza di crediti sottoposti alla legge federale dell’11 aprile 1889[^37] sull’esecuzione e sul fallimento.
+<sup>2</sup> Non possono essere presi provvedimenti d’urgenza per la sicurezza di crediti sottoposti alla legge federale dell’11 aprile 1889[^36] sull’esecuzione e sul fallimento.
 
 ## Competenza
 
@@ -825,7 +825,7 @@ Sono riservate le disposizioni speciali d’altre leggi federali in materia di p
 
 ###### Art. 86
 
-L’articolo 139 della legge federale del 16 dicembre 1943[^38] sull’organizzazione giudiziaria è abrogato nei limiti in cui concerne la revisione delle sentenze emanate dal Tribunale federale come giurisdizione unica in materia civile.
+L’articolo 139 della legge federale del 16 dicembre 1943[^37] sull’organizzazione giudiziaria è abrogato nei limiti in cui concerne la revisione delle sentenze emanate dal Tribunale federale come giurisdizione unica in materia civile.
 
 ## Attuazione
 
@@ -833,49 +833,48 @@ L’articolo 139 della legge federale del 16 dicembre 1943[^38] sull’organizza
 
 <sup>1</sup> Il Consiglio federale fissa il giorno in cui la presente legge entra in vigore.
 
-<sup>2</sup> Da quella data è abrogata la legge di procedura civile federale del 22 novembre 1850[^39].
+<sup>2</sup> Da quella data è abrogata la legge di procedura civile federale del 22 novembre 1850[^38].
 
 <sup>3</sup> I processi iniziati sono terminati nelle forme della legge anteriore. Gli articoli 3, 19 e 26 della nuova legge si applicano però per analogia.
 
-Data dell’entrata in vigore: 1° luglio 1948[^40]
+Data dell’entrata in vigore: 1° luglio 1948[^39]
 
-[^1]: [CS 1 3 ]. A queste disp. corrispondono ora gli art. 143-145, 168 cpv. 1 e 188–191 (entrato in vigore che sia il relativo DF dell’8 ott. 1999 sulla riforma giudiziaria; FF 1999 7454: art. 188-191c) della Cost. federale del 18 apr. 1999 (RS 101).
-[^2]: Nuovo testo giusta il n. II 2 della LF del 23 giu. 2000, in vigore dal 1° gen. 2001 (RU 2000 2719; FF 1999 8431 8512).
-[^3]: Nuovo testo giusta il n. 5 dell’all. alla L del 17 giu. 2005 sul Tribunale federale, in vigore dal 1° gen. 2007 (RU 2006 1205; FF 2001 3764).
+[^1]: RS 101
+[^2]: Nuovo testo giusta il n. I 4 della LF del 17 dic. 2021 che adegua il diritto penale accessorio alla nuova disciplina delle sanzioni, in vigore dal 1° lug. 2023 (RU 2023 254; FF 2018 2345).
+[^3]: Nuovo testo giusta l’all. n. 5 della L del 17 giu. 2005 sul Tribunale federale, in vigore dal 1° gen. 2007 (RU 2006 1205; FF 2001 3764).
 [^4]: RS 173.110
 [^5]: RS 291
-[^6]: Nuovo testo giusta il n. II 3 dell’all. alla LF del 18 dic. 1987 sul diritto internazionale privato, in vigore dal 1° gen. 1989 (RU 1988 1776; FF 1983 I 239).
-[^7]: Nuovo testo giusta il n. II 2 dell’all. alla legge del 5 ott. 2007 sulle lingue, in vigore dal 1° gen. 2010 (RU 2009 6605; FF 2006 8229 8295).
+[^6]: Nuovo testo giusta l’all. n. II 3 della LF del 18 dic. 1987 sul diritto internazionale privato, in vigore dal 1° gen. 1989 (RU 1988 1776; FF 1983 I 239).
+[^7]: Nuovo testo giusta l’all. n. II 2 della legge del 5 ott. 2007 sulle lingue, in vigore dal 1° gen. 2010 (RU 2009 6605; FF 2006 8229 8295).
 [^8]: RS 173.110
-[^9]: Nuovo testo giusta il n. 5 dell’all. alla L del 17 giu. 2005 sul Tribunale federale, in vigore dal 1° gen. 2007 (RU 2006 1205; FF 2001 3764).
+[^9]: Nuovo testo giusta l’all. n. 5 della L del 17 giu. 2005 sul Tribunale federale, in vigore dal 1° gen. 2007 (RU 2006 1205; FF 2001 3764).
 [^10]: RS 173.110
-[^11]: Nuovo testo giusta il n. 5 dell’all. alla L del 17 giu. 2005 sul Tribunale federale, in vigore dal 1° gen. 2007 (RU 2006 1205; FF 2001 3764).
+[^11]: Nuovo testo giusta l’all. n. 5 della L del 17 giu. 2005 sul Tribunale federale, in vigore dal 1° gen. 2007 (RU 2006 1205; FF 2001 3764).
 [^12]: RS 220
-[^13]: Abrogato dal n. 5 dell’all. alla L del 17 giu. 2005 sul Tribunale federale, con effetto dal 1° gen. 2007 (RU 2006 1205; FF 2001 3764).
+[^13]: Abrogato dall’all. n. 5 della L del 17 giu. 2005 sul Tribunale federale, con effetto dal 1° gen. 2007 (RU 2006 1205; FF 2001 3764).
 [^14]: RS 173.110
-[^15]: Nuovo testo giusta il n. 5 dell’all. alla L del 17 giu. 2005 sul Tribunale federale, in vigore dal 1° gen. 2007 (RU 2006 1205; FF 2001 3764).
-[^16]: Nuovo testo giusta il n. 5 dell’all. alla L del 17 giu. 2005 sul Tribunale federale, in vigore dal 1° gen. 2007 (RU 2006 1205; FF 2001 3764).
-[^17]: Nuovo testo giusta il n. 15 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
-[^18]: Introdotta dal n. I 2 della LF del 23 giu. 2000 concernente l’adeguamento della legislazione federale alla garanzia del segreto redazionale, in vigore dal 1° feb. 2001 (RU 2001 118; FF 1999 6784).
-[^19]: RS 311.0. Ora: l’art. 28a.
-[^20]: Nuovo testo giusta l’all. 1 n. 6 della L del 18 dic. 2020 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2023 (RU 2022 232, 750; FF 2017 2563).
-[^21]: A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la chiave di conversione dell’art. 333 cpv. 2−6 del Codice penale (RS 311.0), nel testo della LF del 13 dic. 2002 (RU 2006 3459; FF 1999 1669).
-[^22]: RS 311.0
-[^23]: Introdotto dal n. I 5 della LF del 28 set. 2012 che adegua disposizioni di diritto procedurale sul segreto professionale degli avvocati, in vigore dal 1° mag. 2013 (RU 2013 847; FF 2011 7255).
-[^24]: RS 935.61
-[^25]: Nuovo testo giusta il n. 5 dell’all. alla L del 17 giu. 2005 sul Tribunale federale, in vigore dal 1° gen. 2007 (RU 2006 1205; FF 2001 3764).
-[^26]: RS 173.110
-[^27]: Nuovo testo giusta il n. 5 dell’all. alla L del 17 giu. 2005 sul Tribunale federale, in vigore dal 1° gen. 2007 (RU 2006 1205; FF 2001 3764).
-[^28]: RS 173.110
-[^29]: Nuovo testo giusta il n. 5 dell’all. alla L del 17 giu. 2005 sul Tribunale federale, in vigore dal 1° gen. 2007 (RU 2006 1205; FF 2001 3764).
-[^30]: RS 311.0
-[^31]: RS 173.110
-[^32]: Nuovo testo giusta il n. 5 dell’all. alla L del 17 giu. 2005 sul Tribunale federale, in vigore dal 1° gen. 2007 (RU 2006 1205; FF 2001 3764).
-[^33]: RS 281.1
-[^34]: RS 311.0
-[^35]: Ora: gli art. 30-33.
-[^36]: RS 211.432.1
-[^37]: RS 281.1
-[^38]: [CS 3 499; RU 1948 899 art. 86; 1955 899 art. 118; 1959 921; 1969 755 art. 80 lett. b, 784; 1977 237 n. II 3, 862 art. 52 n. 2, 1323 n. III; 1978 688 art. 88 n. 3, 1450; 1979 42; 1980 31 n. IV, 1718 art. 52 n. 2, 1819 art. 12 cpv. 1; 1982 1676 all. n. 13; 1983 1886 art. 36 n. 1; 1986 926 art. 59 n. 1; 1987 226 n. II 1, 1665 n. II; 1988 1776 all. II 1; 1989 504 art. 33 let. a; 1990 938 n. III cpv. 5; 1992 288; 1993 274 art. 75 n. 1, 1945 all. n. 1; 1995 1227 all. n. 3, 4093 all. n. 4; 1996 508 art. 36, 750 art. 17, 1445 all. n. 2, 1498 all. n. 2; 1997 1155 all. n. 6, 2465 all. n. 5, 1998 2847 all. n. 3, 3033 all. n. 2; 1999 1118 all. n. 1, 3071 n. I 2; 2000 273 all. n. 6, 416 n. I 2, 505 n. I 1, 2355 all. n. 1, 2719; 2001 114 n. I 4, 894 art. 40 n. 3, 1029 art. 11 cpv. 2; 2002 863 art. 35, 1904 art. 36 n. 1, 2767 n. II, 3988 all. n. 1; 2003 2133 all. n. 7, 3543 all. n. II 4 lett. a, 4557 all. n. II 1; 2004 1985 all. n. II 1, 4719 all. n. II 1; 2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1]. Vedi ora la L del 17 giu. 2005 sul Tribunale federale (RU 2006 1205; FF 2001 3764).
-[^39]: [RU II 75, III 182 art. 2 n. 10, 28 127 art. 227 cpv. 1 n. 5; CS 3 499 art. 165]
-[^40]: DCF del 1° mag. 1948.
+[^15]: Nuovo testo giusta l’all. n. 5 della L del 17 giu. 2005 sul Tribunale federale, in vigore dal 1° gen. 2007 (RU 2006 1205; FF 2001 3764).
+[^16]: Nuovo testo giusta l’all. n. 5 della L del 17 giu. 2005 sul Tribunale federale, in vigore dal 1° gen. 2007 (RU 2006 1205; FF 2001 3764).
+[^17]: Nuovo testo giusta l’all. n. 15 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+[^18]: Introdotta dal n. I 2 della LF del 23 giu. 2000 concernente l’adeguamento della legislazione federale alla garanzia del segreto redazionale (RU 2001 118; FF 1999 6784). Nuovo testo giusta il n. I 4 della LF del 17 dic. 2021 che adegua il diritto penale accessorio alla nuova disciplina delle sanzioni, in vigore dal 1° lug. 2023 (RU 2023 254; FF 2018 2345).
+[^19]: Nuovo testo giusta l’all. 1 n. 6 della L del 18 dic. 2020 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2023 (RU 2022 232, 750; FF 2017 2563).
+[^20]: Nuovo testo giusta il n. I 4 della LF del 17 dic. 2021 che adegua il diritto penale accessorio alla nuova disciplina delle sanzioni, in vigore dal 1° lug. 2023 (RU 2023 254; FF 2018 2345).
+[^21]: RS 311.0
+[^22]: Introdotto dal n. I 5 della LF del 28 set. 2012 che adegua disposizioni di diritto procedurale sul segreto professionale degli avvocati, in vigore dal 1° mag. 2013 (RU 2013 847; FF 2011 7255).
+[^23]: RS 935.61
+[^24]: Nuovo testo giusta l’all. n. 5 della L del 17 giu. 2005 sul Tribunale federale, in vigore dal 1° gen. 2007 (RU 2006 1205; FF 2001 3764).
+[^25]: RS 173.110
+[^26]: Nuovo testo giusta l’all. n. 5 della L del 17 giu. 2005 sul Tribunale federale, in vigore dal 1° gen. 2007 (RU 2006 1205; FF 2001 3764).
+[^27]: RS 173.110
+[^28]: Nuovo testo giusta l’all. n. 5 della L del 17 giu. 2005 sul Tribunale federale, in vigore dal 1° gen. 2007 (RU 2006 1205; FF 2001 3764).
+[^29]: RS 311.0
+[^30]: RS 173.110
+[^31]: Nuovo testo giusta l’all. n. 5 della L del 17 giu. 2005 sul Tribunale federale, in vigore dal 1° gen. 2007 (RU 2006 1205; FF 2001 3764).
+[^32]: RS 281.1
+[^33]: RS 311.0
+[^34]: Nuovo testo giusta il n. I 4 della LF del 17 dic. 2021 che adegua il diritto penale accessorio alla nuova disciplina delle sanzioni, in vigore dal 1° lug. 2023 (RU 2023 254; FF 2018 2345).
+[^35]: RS 211.432.1
+[^36]: RS 281.1
+[^37]: [CS 3 499; RU 1948 899 art. 86; 1955 899 art. 118; 1959 921; 1969 755 art. 80 lett. b, 784; 1977 237 n. II 3, 862 art. 52 n. 2, 1323 n. III; 1978 688 art. 88 n. 3, 1450; 1979 42; 1980 31 n. IV, 1718 art. 52 n. 2, 1819 art. 12 cpv. 1; 1982 1676 all. n. 13; 1983 1886 art. 36 n. 1; 1986 926 art. 59 n. 1; 1987 226 n. II 1, 1665 n. II; 1988 1776 all. II 1; 1989 504 art. 33 let. a; 1990 938 n. III cpv. 5; 1992 288; 1993 274 art. 75 n. 1, 1945 all. n. 1; 1995 1227 all. n. 3, 4093 all. n. 4; 1996 508 art. 36, 750 art. 17, 1445 all. n. 2, 1498 all. n. 2; 1997 1155 all. n. 6, 2465 all. n. 5, 1998 2847 all. n. 3, 3033 all. n. 2; 1999 1118 all. n. 1, 3071 n. I 2; 2000 273 all. n. 6, 416 n. I 2, 505 n. I 1, 2355 all. n. 1, 2719; 2001 114 n. I 4, 894 art. 40 n. 3, 1029 art. 11 cpv. 2; 2002 863 art. 35, 1904 art. 36 n. 1, 2767 n. II, 3988 all. n. 1; 2003 2133 all. n. 7, 3543 all. n. II 4 lett. a, 4557 all. n. II 1; 2004 1985 all. n. II 1, 4719 all. n. II 1; 2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1]. Vedi ora la L del 17 giu. 2005 sul Tribunale federale (RU 2006 1205; FF 2001 3764).
+[^38]: [RU II 75, III 182 art. 2 n. 10, 28 127 art. 227 cpv. 1 n. 5; CS 3 499 art. 165]
+[^39]: DCF del 1° mag. 1948.
