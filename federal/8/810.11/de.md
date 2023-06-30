@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/554"
 title: "Bundesgesetz vom 18. Dezember 1998 über die medizinisch unterstützte Fortpflanzung (Fortpflanzungsmedizingesetz, FMedG)"
 short: "FMedG"
 lang: "de"
-version: "2022-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/554/20221201/de/xml/fedlex-data-admin-ch-eli-cc-2000-554-20221201-de-xml-4.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/554/20230701/de/xml/fedlex-data-admin-ch-eli-cc-2000-554-20230701-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über die medizinisch unterstützte Fortpflanzung
 
 (Fortpflanzungsmedizingesetz, FMedG)
 
-vom 18. Dezember 1998 (Stand am 1. Dezember 2022)
+vom 18. Dezember 1998 (Stand am 1. Juli 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -431,13 +431,13 @@ Sie hat insbesondere die Aufgabe:
 
 <sup>2</sup> Wer menschliches Keimgut oder Erzeugnisse aus Embryonen oder Föten entgeltlich veräussert oder erwirbt, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
-<sup>3</sup> Handelt die Täterin oder der Täter gewerbsmässig, so ist die Strafe Freiheitsstrafe bis zu drei Jahre oder Geldstrafe. Mit der Freiheitsstrafe ist eine Geldstrafe zu verbinden.
+<sup>3</sup> Handelt die Täterin oder der Täter gewerbsmässig, so ist die Strafe Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe.[^52]
 
-###### Art. 33[^52] Untersuchung des Erbguts und Auswahl von Keimzellen und Embryonen in vitro
+###### Art. 33[^53] Untersuchung des Erbguts und Auswahl von Keimzellen und Embryonen in vitro
 
 Wer bei Fortpflanzungsverfahren das Erbgut von Keimzellen oder Embryonen *in vitro* untersucht und sie nach ihrem Geschlecht oder nach anderen Eigenschaften auswählt, ohne dass damit die Unfruchtbarkeit überwunden oder die Übertragung der Veranlagung für eine schwere Krankheit auf die Nachkommen verhindert werden soll, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
-###### Art. 34[^53] Handeln ohne Einwilligung oder Bewilligung
+###### Art. 34[^54] Handeln ohne Einwilligung oder Bewilligung
 
 <sup>1</sup> Wer ein Fortpflanzungsverfahren ohne Einwilligung der Person, von der die Keimzellen stammen, oder des betroffenen Paares anwendet, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.
 
@@ -445,7 +445,7 @@ Wer bei Fortpflanzungsverfahren das Erbgut von Keimzellen oder Embryonen *in vit
 
 ###### Art. 35 Eingriffe in die Keimbahn
 
-<sup>1</sup> Wer in das Erbgut einer Keimbahnzelle oder einer embryonalen Zelle verändernd eingreift, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.[^54]
+<sup>1</sup> Wer in das Erbgut einer Keimbahnzelle oder einer embryonalen Zelle verändernd eingreift, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.[^55]
 
 <sup>2</sup> Ebenso wird bestraft, wer eine in ihrem Erbgut künstlich veränderte Keimzelle zur Imprägnation oder eine in gleicher Weise veränderte imprägnierte Eizelle zur Weiterentwicklung zum Embryo verwendet.
 
@@ -453,20 +453,20 @@ Wer bei Fortpflanzungsverfahren das Erbgut von Keimzellen oder Embryonen *in vit
 
 ###### Art. 36 Klonen, Chimären- und Hybridbildung
 
-<sup>1</sup> Wer einen Klon, eine Chimäre oder eine Hybride bildet, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.[^55]
+<sup>1</sup> Wer einen Klon, eine Chimäre oder eine Hybride bildet, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.[^56]
 
 <sup>2</sup> Ebenso wird bestraft, wer eine Chimäre oder eine Hybride auf eine Frau oder auf ein Tier überträgt.
 
 ###### Art. 37 Übertretungen
 
-Mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich:[^56]
+Mit Busse bis zu 100 000 Franken wird bestraft, wer vorsätzlich:[^57]
 
 - a. entgegen Artikel 3 Absätze 2 Buchstabe a und 3 bei einer Frau ein Fortpflanzungsverfahren anwendet;
-- b.[^57] Keimzellen verwendet, die von einer verstorbenen Person stammen, ausser es handelt sich dabei um Samenzellen eines verstorbenen Samenspenders;
-- b<sup>bis</sup>.[^58] imprägnierte Eizellen oder Embryonen *in vitro* verwendet, die von einem Paar stammen, von dem ein Teil verstorben ist;
+- b.[^58] Keimzellen verwendet, die von einer verstorbenen Person stammen, ausser es handelt sich dabei um Samenzellen eines verstorbenen Samenspenders;
+- b<sup>bis</sup>.[^59] imprägnierte Eizellen oder Embryonen *in vitro* verwendet, die von einem Paar stammen, von dem ein Teil verstorben ist;
 - c. gespendete Eizellen verwendet, mit gespendeten Eizellen und gespendeten Samenzellen einen Embryo entwickelt oder einen gespendeten Embryo auf eine Frau überträgt;
 - d. Fortpflanzungsverfahren ohne erlaubte Indikation anwendet;
-- e.[^59] …
+- e.[^60] …
 - f. entgegen den Artikeln 15, 16 und 42 Keimgut konserviert;
 - g. entgegen Artikel 17 Absatz 1 Embryonen entwickelt;
 - h. als Spender Samenzellen mehreren Inhaberinnen oder Inhabern einer Bewilligung nach Artikel 8 Absatz 1 zur Verfügung stellt;
@@ -483,7 +483,7 @@ Die Verfolgung und die Beurteilung der Straftaten nach diesem Gesetz obliegen de
 
 ###### Art. 39
 
-…[^60]
+…[^61]
 
 ## 2. Abschnitt: Übergangsbestimmungen
 
@@ -503,13 +503,13 @@ Die Verfolgung und die Beurteilung der Straftaten nach diesem Gesetz obliegen de
 
 <sup>1</sup> Wer beim Inkrafttreten dieses Gesetzes Embryonen aufbewahrt, muss dies innerhalb von drei Monaten der Bewilligungsbehörde melden. Artikel 11 ist anwendbar.
 
-<sup>2</sup> …[^61]
+<sup>2</sup> …[^62]
 
 ###### Art. 43 Kindesverhältnis
 
 Artikel 23 gilt auch für Kinder, die vor dem Inkrafttreten dieses Gesetzes im Rahmen eines Fortpflanzungsverfahrens durch eine Samenspende gezeugt worden sind.
 
-###### Art. 43a[^62] Übergangsbestimmung zur Änderung vom 12. Dezember 2014
+###### Art. 43a[^63] Übergangsbestimmung zur Änderung vom 12. Dezember 2014
 
 Die Berichterstattung und die Unterbreitung von Vorschlägen nach Artikel 14*a* Absatz 4 erfolgt erstmals spätestens fünf Jahre nach Inkrafttreten der Änderung vom 12. Dezember 2014.
 
@@ -521,7 +521,7 @@ Die Berichterstattung und die Unterbreitung von Vorschlägen nach Artikel 14*a* 
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 2001[^63]
+Datum des Inkrafttretens: 1. Januar 2001[^64]
 
 [^1]: SR 101
 [^2]: Fassung gemäss Ziff. I des BG vom 12. Dez. 2014, in Kraft seit 1. Sept. 2017 (AS 2017 3641; BBl 2013 5853).
@@ -574,15 +574,16 @@ Datum des Inkrafttretens: 1. Januar 2001[^63]
 [^49]: Fassung gemäss Ziff. I des BG vom 12. Dez. 2014, in Kraft seit 1. Sept. 2017 (AS 2017 3641; BBl 2013 5853).
 [^50]: Fassung gemäss Ziff. I des BG vom 12. Dez. 2014, in Kraft seit 1. Sept. 2017 (AS 2017 3641; BBl 2013 5853).
 [^51]: Fassung gemäss Ziff. I des BG vom 12. Dez. 2014, in Kraft seit 1. Sept. 2017 (AS 2017 3641; BBl 2013 5853).
-[^52]: Fassung gemäss Ziff. I des BG vom 12. Dez. 2014, in Kraft seit 1. Sept. 2017 (AS 2017 3641; BBl 2013 5853).
+[^52]: Fassung gemäss Ziff. I 26 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
 [^53]: Fassung gemäss Ziff. I des BG vom 12. Dez. 2014, in Kraft seit 1. Sept. 2017 (AS 2017 3641; BBl 2013 5853).
 [^54]: Fassung gemäss Ziff. I des BG vom 12. Dez. 2014, in Kraft seit 1. Sept. 2017 (AS 2017 3641; BBl 2013 5853).
 [^55]: Fassung gemäss Ziff. I des BG vom 12. Dez. 2014, in Kraft seit 1. Sept. 2017 (AS 2017 3641; BBl 2013 5853).
 [^56]: Fassung gemäss Ziff. I des BG vom 12. Dez. 2014, in Kraft seit 1. Sept. 2017 (AS 2017 3641; BBl 2013 5853).
 [^57]: Fassung gemäss Ziff. I des BG vom 12. Dez. 2014, in Kraft seit 1. Sept. 2017 (AS 2017 3641; BBl 2013 5853).
-[^58]: Eingefügt durch Ziff. I des BG vom 12. Dez. 2014, in Kraft seit 1. Sept. 2017 (AS 2017 3641; BBl 2013 5853).
-[^59]: Aufgehoben durch Ziff. I des BG vom 12. Dez. 2014, mit Wirkung seit 1. Sept. 2017 (AS 2017 3641; BBl 2013 5853).
-[^60]: Die Änderung kann unter AS 2000 3055 konsultiert werden.
-[^61]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft bis zum 31. Dez. 2008 (AS 2003 3681; BBl 2003 1163).
-[^62]: Eingefügt durch Ziff. I des BG vom 12. Dez. 2014, in Kraft seit 1. Sept. 2017 (AS 2017 3641; BBl 2013 5853).
-[^63]: BRB vom 4. Dez. 2000
+[^58]: Fassung gemäss Ziff. I des BG vom 12. Dez. 2014, in Kraft seit 1. Sept. 2017 (AS 2017 3641; BBl 2013 5853).
+[^59]: Eingefügt durch Ziff. I des BG vom 12. Dez. 2014, in Kraft seit 1. Sept. 2017 (AS 2017 3641; BBl 2013 5853).
+[^60]: Aufgehoben durch Ziff. I des BG vom 12. Dez. 2014, mit Wirkung seit 1. Sept. 2017 (AS 2017 3641; BBl 2013 5853).
+[^61]: Die Änderung kann unter AS 2000 3055 konsultiert werden.
+[^62]: Fassung gemäss Ziff. I des BG vom 3. Okt. 2003, in Kraft bis zum 31. Dez. 2008 (AS 2003 3681; BBl 2003 1163).
+[^63]: Eingefügt durch Ziff. I des BG vom 12. Dez. 2014, in Kraft seit 1. Sept. 2017 (AS 2017 3641; BBl 2013 5853).
+[^64]: BRB vom 4. Dez. 2000

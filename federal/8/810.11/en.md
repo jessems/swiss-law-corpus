@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/554"
 title: "Federal Act of 18 December 1998 on Medically Assisted Reproduction (Reproductive Medicine Act, RMA)"
 short: "RMA"
 lang: "en"
-version: "2022-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/554/20221201/en/xml/fedlex-data-admin-ch-eli-cc-2000-554-20221201-en-xml-3.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/554/20230701/en/xml/fedlex-data-admin-ch-eli-cc-2000-554-20230701-en-xml-3.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act<br>on Medically Assisted Reproduction
 
 (Reproductive Medicine Act, RMA)
 
-of 18 December 1998 (Status as of 1 December 2022)
+of 18 December 1998 (Status as of 1 July 2023)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -170,7 +170,8 @@ A cantonal licence is required by any person who:
 
 - a. uses assisted reproductive techniques;
 - b. receives reproductive cells, impregnated ova or embryos *in vitro* for preservation or arranges the supply of donated sperm cells without personally using assisted reproductive techniques.
-- [tab] <sup>2</sup> Laboratories that conduct analyses of genetic material in connection with reproductive techniques in terms of Article 5*a* require a licence in terms of Article 28 paragraph 1 HGTA[^19].[^20]
+
+<sup>2</sup> Laboratories that conduct analyses of genetic material in connection with reproductive techniques in terms of Article 5*a* require a licence in terms of Article 28 paragraph 1 HGTA[^19].[^20]
 
 <sup>3</sup> No licence is required for insemination using a partner’s sperm cells.
 
@@ -432,13 +433,13 @@ In particular, the commission shall have the following tasks:
 
 <sup>2</sup> Any person who purchases or sells human reproductive material or products derived from embryos or foetuses shall be liable to custodial sentence not exceeding three years or to a monetary penalty.
 
-<sup>3</sup> If the offender acts in a professional capacity, the penalty shall be a custodial sentence not exceeding three years or to a monetary penalty. A custodial sentence must be combined with a monetary penalty
+<sup>3</sup> If the offender acts in a professional capacity, the penalty shall be a custodial sentence not exceeding five years or a monetary penalty.[^52]
 
-###### Art. 33[^52] Analysis of the genetic material and selection of reproductive cells and embryos in vitro
+###### Art. 33[^53] Analysis of the genetic material and selection of reproductive cells and embryos in vitro
 
 Any person who in the course of a reproductive technique analyses the genetic material of reproductive cells or embryos *in vitro* and selects them according to their sex or according to other characteristics without overcoming infertility or avoiding the transmission of the predisposition to a serious disease to the offspring shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
-###### Art. 34[^53] Acting without consent or a licence
+###### Art. 34[^54] Acting without consent or a licence
 
 <sup>1</sup> Any person who uses an assisted reproductive technique without the consent of the person from whom the reproductive cells are obtained or of the couple being treated shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
@@ -446,7 +447,7 @@ Any person who in the course of a reproductive technique analyses the genetic ma
 
 ###### Art. 35 Germ-line modifications
 
-<sup>1</sup> Any person who genetically modifies a germline cell or an embryonic cell shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.[^54]
+<sup>1</sup> Any person who genetically modifies a germline cell or an embryonic cell shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.[^55]
 
 <sup>2</sup> The same penalty shall apply to any person who uses a genetically modified reproductive cell for impregnation or uses a similarly modified impregnated ovum for further development into an embryo.
 
@@ -454,7 +455,7 @@ Any person who in the course of a reproductive technique analyses the genetic ma
 
 ###### Art. 36 Cloning, chimera and hybrid formation
 
-<sup>1</sup> Any person who creates a clone, a chimera or a hybrid shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.[^55]
+<sup>1</sup> Any person who creates a clone, a chimera or a hybrid shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.[^56]
 
 <sup>2</sup> The same penalty shall apply to any person who transfers a chimera or a hybrid to a woman or to an animal.
 
@@ -463,18 +464,18 @@ Any person who in the course of a reproductive technique analyses the genetic ma
 Any person who wilfully:
 
 - a. uses an assisted reproductive technique in a woman in contravention of Article 3 paragraph 2 letter a and paragraph 3;
-- b.[^56] uses reproductive cells obtained from a person who is deceased, with the exception of the sperm cells of a deceased sperm donor;
-- b<sup>bis</sup>.[^57] uses impregnated ova or embryos *in vitro* obtained from a couple one of whom is deceased;
+- b.[^57] uses reproductive cells obtained from a person who is deceased, with the exception of the sperm cells of a deceased sperm donor;
+- b<sup>bis</sup>.[^58] uses impregnated ova or embryos *in vitro* obtained from a couple one of whom is deceased;
 - c. uses donated ova, develops an embryo using donated ova and donated sperm cells, or transfers a donated embryo to a woman;
 - d. uses assisted reproductive techniques in the absence of a permissible indication;
-- e.[^58] ...
+- e.[^59] ...
 - f. preserves reproductive material in contravention of Articles 15, 16 and 42;
 - g. develops embryos in contravention of Article 17 paragraph 1;
 - h. donates sperm cells to several holders of licences under Article 8 paragraph 1;
 - i. uses donated sperm cells in contravention of Article 22 paragraphs 1–3;
 - j. incorrectly or incompletely records data required in accordance with Article 24;
 
-shall be liable to a fine not exceeding 100,000 francs.[^59]
+shall be liable to a fine not exceeding 100,000 francs.[^60]
 
 ###### Art. 38 Competent authority
 
@@ -486,7 +487,7 @@ The prosecution and adjudication of offences under this Act is the responsibilit
 
 ###### Art. 39
 
-…[^60]
+…[^61]
 
 ## Section 2 Transitional Provisions
 
@@ -506,13 +507,13 @@ The prosecution and adjudication of offences under this Act is the responsibilit
 
 <sup>1</sup> Any person who is storing embryos when this Act commences must inform the licensing authority accordingly within three months. Article 11 applies.
 
-<sup>2</sup> ...[^61]
+<sup>2</sup> ...[^62]
 
 ###### Art. 43 Filiation
 
 Article 23 also applies to children conceived before the commencement of this Act by means of an assisted reproductive technique using donor sperm.
 
-###### Art. 43a[^62] Transitional Provision to the Amendment of 12 December 2014
+###### Art. 43a[^63] Transitional Provision to the Amendment of 12 December 2014
 
 The submission of reports and proposals in accordance with Article 14*a* paragraph 4 shall take place for the first time five years after the Amendment of 12 December 2014 comes into force.
 
@@ -524,7 +525,7 @@ The submission of reports and proposals in accordance with Article 14*a* paragra
 
 <sup>2</sup> The Federal Council shall determine the commencement date.
 
-Commencement date: 1 January 2001[^63]
+Commencement date: 1 January 2001[^64]
 
 [^1]: SR 101
 [^2]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
@@ -577,15 +578,16 @@ Commencement date: 1 January 2001[^63]
 [^49]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
 [^50]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
 [^51]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
-[^52]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
+[^52]: Amended by No I 26 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
 [^53]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
 [^54]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
 [^55]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
 [^56]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
-[^57]: Inserted by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
-[^58]: Repealed by No I of the FA of 12 Dec. 2014, with effect from 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
-[^59]: Sentence amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
-[^60]: The amendment may be consulted under AS 2000 3055.
-[^61]: Amended by No I of the FA of 3 Oct. 2003, in force until 31 Dec. 2008 (AS 2003 3681; BBl 2003 1163).
-[^62]: Inserted by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
-[^63]: FCD of 4 Dec. 2000.
+[^57]: Amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
+[^58]: Inserted by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
+[^59]: Repealed by No I of the FA of 12 Dec. 2014, with effect from 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
+[^60]: Sentence amended by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
+[^61]: The amendment may be consulted under AS 2000 3055.
+[^62]: Amended by No I of the FA of 3 Oct. 2003, in force until 31 Dec. 2008 (AS 2003 3681; BBl 2003 1163).
+[^63]: Inserted by No I of the FA of 12 Dec. 2014, in force since 1 Sept. 2017 (AS 2017 3641; BBl 2013 5853).
+[^64]: FCD of 4 Dec. 2000.
