@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.053.4"
 title: "Direktionsverordnung über die Berechtigungen der Gesundheits-, Sozial- und Integrationsdirektion für die zentralen Personendatensammlungen"
 lang: "fr"
-version: "2022-05-01"
-source: "https://www.lexfind.ch/tolv/215430/fr"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/230760/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33853"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Ordonnance de Direction
 sur les droits d’accès aux fichiers centralisés de données personnelles
 délivrés par la Direction de la santé, des affaires sociales et de
 l’intégration (FDP OD DSSI)
-du 26.01.2022 (état au 01.05.2022)
+du 26.01.2022 (état au 01.07.2023)
 
 La Direction de la santé, des affaires sociales et de l’intégration du canton de
 Berne,
@@ -43,8 +43,6 @@ a
 b
 c
 
-1)
-
 unités administratives qui lui sont subordonnées;
 organisations indépendantes chargées de tâches publiques et placées
 sous sa surveillance;
@@ -57,15 +55,16 @@ RSB 152.051
 RSB 152.04
 * Tableaux des modifications à la fin du document
 22-007
+1)
 2)
 
 152.053.4
 
 2
 
+Les unités, fonctions et systèmes ayant un droit d’accès, ainsi que les fonctions autorisées à demander la création d’un compte d’utilisateur sont répertoriés, par fichier centralisé de données personnelles, dans l’annexe 1.
 2
 
-Les unités, fonctions et systèmes ayant un droit d’accès, ainsi que les fonctions autorisées à demander la création d’un compte d’utilisateur sont répertoriés, par fichier centralisé de données personnelles, dans l’annexe 1.
 3
 
 Les comptes d’utilisateur des unités, fonctions et systèmes ayant un droit
@@ -87,10 +86,12 @@ Tableau des modifications par date de décision
 Décision
 26.01.2022
 05.04.2022
+14.06.2023
 
 Entrée en vigueur
 01.03.2022
 01.05.2022
+01.07.2023
 
 Elément
 
@@ -100,12 +101,16 @@ Référence ROB
 
 Texte législatif
 Annexe 1
+Annexe 1
 
 première version
 Contenu modifié
+Titre et contenu
+modifiés
 
 22-007
 22-036
+23-032
 
 152.053.4
 
@@ -118,13 +123,16 @@ Décision
 
 Texte législatif
 Annexe 1
+Annexe 1
 
 26.01.2022
 05.04.2022
+14.06.2023
 
 Entrée en vigueur
 01.03.2022
 01.05.2022
+01.07.2023
 
 Modification
 
@@ -132,17 +140,16 @@ Référence ROB
 
 première version
 Contenu modifié
+Titre et contenu
+modifiés
 
 22-007
 22-036
+23-032
+
+1 Office de la santé (ODS)
 
 1.1 Systèmes
-
-1.1.1 Plateforme de traitement électronique
-des factures
-
-Demande de droits: direction de la division
-Finances
 
 1
 
@@ -151,34 +158,27 @@ RSB 152.051
 2
 
 RSB 152.04
-x
-x
-x
 
-5. Sexe
-
-Tous
+Profils et fonctionnalités
+GERES selon les
+annexes 1 et 2
+O GERES1
+10. Art. 14 LCPD2, accès aux données
+personnelles bloquées
 
 9. Relation d'annonce (établissement,
 séjour, autre domicile)
 
-Tous
-
-10. Art. 14 LCPD2, accès aux données
-personnelles bloquées
-
 8. Statut des personnes (active, partie,
 décédée)
-
-Tous
 
 7. Nationalité
 
 6. Confession
 
-4. Age
+5. Sexe
 
-Tous
+4. Age
 
 3. Etendue territoriale des données
 
@@ -186,9 +186,8 @@ Tous
 
 1. Droit de modification
 
-Profil standard 12: saisie des
-documents d’identité et autres
-documents officiels
+Profil standard 12: saisie des documents
+d’identité et autres documents officiels
 
 Profil standard 11:
 ménage
@@ -220,66 +219,86 @@ Profil standard 3:
 Profil standard 2:
 lieu d'origine / nationalité
 
-Profils et fonctionnalités
-GERES selon les annexes 1
-et 2 O GERES1
-
-Canton
-
-But: vérifier si les conditions sont remplies pour
-le financement résiduel des prestations de
-soins ambulatoires et résidentielles.
 Profil standard 1:
 numéro AVS
 
-1 Office de la santé (ODS)
 Profil de base
 
 1
 Annexe 1 à l’article 2, alinéas 2 et 3 FDP OD DSSI
 152.053.4-A1
 
-(état au 01.05.2022)
+(état au 01.07.2023)
 
-Réglementation de la DSSI des droits d’accès à la plateforme GERES
+Réglementation de la DSSI régissant les droits d’accès à la plateforme GERES
 
-But: vérifier les factures en cas de séjours dans
-des hôpitaux ou dans des maisons de
+But: vérifier si les conditions sont
+remplies pour le financement résiduel
+des prestations de soins ambulatoires et
+résidentielles.
+
+But: vérifier les factures en cas de
+séjour en hôpital ou en maison de
 naissance et émettre des garanties de
-participation aux frais en cas d’hospitalisation
-hors canton.
-x
+participation aux frais en cas
+d’hospitalisation hors canton.
+
+1.2. Collaboratrices et collaborateurs
+
+1.1.2 HOSP
+
+Demande de droits: direction de la
+division Finances
 x
 x
 x
 
-5. Sexe
+x
+x
+x
 
-8. Statut des personnes (active, partie,
-décédée)
+Canton
+Tous
+Tous
+
+Tous
+Tous
+
+Tous
+Tous
+
+Tous
+Tous
+
+Demande de droits: direction de la
+division Finances
+
+Canton
+
+5 dernières années
+
+x
+
+1.1.1 Plateforme de traitement
+électronique des factures
+10. Art. 14 LCPD2, accès aux données
+personnelles bloquées
+
 9. Relation d'annonce (établissement,
 séjour, autre domicile)
 
-Tous
+8. Statut des personnes (active, partie,
+décédée)
 
-Tous
-Tous
-
-Tous
-
-Tous
-Tous
-
-10. Art. 14 LCPD2, accès aux données
-personnelles bloquées
+2
 
 7. Nationalité
 
 6. Confession
 
-4. Age
+5. Sexe
 
-Tous
+4. Age
 
 3. Etendue territoriale des données
 
@@ -287,9 +306,125 @@ Tous
 
 1. Droit de modification
 
-Profil standard 12: saisie des
-documents d’identité et autres
-documents officiels
+Profil standard 12: saisie des documents
+d’identité et autres documents officiels
+
+Profil standard 11:
+ménage
+
+Profil standard 10:
+confession
+
+Profil standard 9:
+lien parent / enfant
+
+Profil standard 8:
+mesures de protection de l'enfant
+
+Profil standard 7:
+mesures de protection de l'adulte
+
+Profil standard 6:
+numéro SYMIC
+
+Profil standard 5:
+droit des étrangers
+
+Profil standard 4:
+mouvement de population
+
+Profil standard 3:
+état civil
+
+Profil standard 2:
+lieu d'origine / nationalité
+
+Profil standard 1:
+numéro AVS
+
+Profil de base
+
+Profils et fonctionnalités
+GERES selon les
+annexes 1 et 2
+O GERES1
+
+152.053.4-A1
+
+Demande de droits: direction de la
+division Finances
+
+But: vérifier les factures en cas de
+séjour en hôpital ou en maison de
+naissance et émettre des garanties de
+participation aux frais en cas
+d’hospitalisation hors canton.
+
+1.2.2 Division Contrats de prestations
+et modèles de financement
+
+Demande de droits: direction de la
+division Contrats de prestations et
+modèles de financement
+
+But: contrôler la rémunération cantonale
+en cas de traitement psychiatrique à
+l’hôpital ou en clinique de jour.
+x
+x
+
+x
+x
+x
+
+Tous
+
+Tous
+Tous
+
+Tous
+Tous
+
+Canton
+
+Tous
+
+Tous
+
+Canton
+
+x
+
+5 dernières années
+
+x
+10. Art. 14 LCPD2, accès aux données
+personnelles bloquées
+
+9. Relation d'annonce (établissement,
+séjour, autre domicile)
+
+8. Statut des personnes (active, partie,
+décédée)
+
+3
+
+7. Nationalité
+
+6. Confession
+
+5. Sexe
+
+4. Age
+
+3. Etendue territoriale des données
+
+2. Historisation (nombre d'années)
+
+1. Droit de modification
+
+Profil standard 12: saisie des documents
+d’identité et autres documents officiels
 
 Profil standard 11:
 ménage
@@ -315,75 +450,49 @@ Profil standard 3:
 Profil standard 2:
 lieu d'origine / nationalité
 
-x
-
-Canton
-
-Demande de droits: direction de la division
-Finances
-x
-
-Canton
-
-1.2.1 Division Finances
-x
-
-5 dernières années
-
-1.2. Collaboratrices et collaborateurs
-x
-
-5 dernières années
-
-But: vérifier les factures en cas de séjours dans
-des hôpitaux ou dans des maisons de
-naissance et émettre des garanties de
-participation aux frais en cas d’hospitalisation
-hors canton.
-Profil standard 5:
-droit des étrangers
-
-Demande de droits: direction de la division
-Finances
-Profil standard 4:
-mouvement de population
-
-1.1.2 HOSP
 Profil standard 1:
 numéro AVS
 
-Profils et fonctionnalités
-GERES selon les annexes 1
-et 2 O GERES1
+Profil standard 5:
+droit des étrangers
+
+1.2.1 Division Finances
+Profil standard 4:
+mouvement de population
 
 Profil de base
 
-2
+Profils et fonctionnalités
+GERES selon les
+annexes 1 et 2
+O GERES1
+
 152.053.4-A1
 
-But: émettre des bons de garde dans le secteur
-de l’accueil extrafamilial et gérer les inscriptions
-à des modules d’école à journée continue.
+But: émettre des bons de garde dans le
+secteur de l’accueil extrafamilial et gérer
+les inscriptions à des modules d’école à
+journée continue.
 
-But: vérifier si les conditions sont remplies pour
-l’obtention de prestations de soutien
-individuelles liées au handicap et comptabiliser
-les prestations.
+Demande de droits: direction de la
+division Institutions sociales et
+assistance
+
+But: vérifier si les conditions sont
+remplies pour l’obtention de prestations
+de soutien individuelles liées au
+handicap et comptabiliser les
+prestations.
 x
-
-2 Office de l’intégration et de l’action sociale (OIAS)
 
 2.1 Systèmes
 
 2.1.1 kiBon
 
-Demande de droits: direction de la division
-Famille et société
+Demande de droits: direction de la
+division Famille et société
 
 2.1.2 assistMe/IHP
-
-Demande de droits: direction de la division
-Institutions sociales et assistance
 
 x
 x
@@ -426,6 +535,8 @@ séjour, autre domicile)
 8. Statut des personnes (active, partie,
 décédée)
 
+4
+
 7. Nationalité
 
 6. Confession
@@ -440,9 +551,8 @@ décédée)
 
 1. Droit de modification
 
-Profil standard 12: saisie des
-documents d’identité et autres
-documents officiels
+Profil standard 12: saisie des documents
+d’identité et autres documents officiels
 
 Profil standard 11:
 ménage
@@ -468,9 +578,7 @@ droit des étrangers
 Profil standard 4:
 mouvement de population
 
-Profils et fonctionnalités
-GERES selon les annexes 1
-et 2 O GERES1
+2 Office de l’intégration et de l’action sociale (OIAS)
 Profil standard 3:
 état civil
 
@@ -484,20 +592,22 @@ numéro AVS
 
 Profil de base
 
-3
+Profils et fonctionnalités
+GERES selon les
+annexes 1 et 2
+O GERES1
+
 152.053.4-A1
 
-Demande de droits: direction de l’Institut de
-pathologie
+But: garantir l’enregistrement des
+cancers conformément à la LEMO1.
 
-But: garantir l’enregistrement des cancers
-conformément à la LEMO1.
-
-Demande de droits: direction de la Ligue contre
-le cancer de Suisse orientale (programme
-donna)
+Demande de droits: direction de la Ligue
+contre le cancer de Suisse orientale
+(programme donna)
 x
 
+x
 x
 x
 x
@@ -512,7 +622,6 @@ RS 818.33
 
 Territoire cantonal, région administrative du Jura Bernois non incluse
 x
-x
 
 x
 2
@@ -520,8 +629,61 @@ x
 Tous
 Tous
 
-Active
 Tous
+
+3 Organe cantonal d'enregistrement du cancer (Institut de pathologie, Université de Berne)
+
+3.1 Collaboratrices et collaborateurs
+10. Art. 14 LCPD2, accès aux données
+personnelles bloquées
+
+9. Relation d'annonce (établissement,
+séjour, autre domicile)
+
+8. Statut des personnes (active, partie,
+décédée)
+
+7. Nationalité
+
+6. Confession
+
+5. Sexe
+
+4. Age
+
+3. Etendue territoriale des données
+
+2. Historisation (nombre d'années)
+
+1. Droit de modification
+
+Profil standard 12: saisie des documents
+d’identité et autres documents officiels
+
+Profil standard 11:
+ménage
+
+Profil standard 10:
+confession
+
+Profil standard 9:
+lien parent / enfant
+
+Profil standard 8:
+mesures de protection de l'enfant
+
+Profil standard 7:
+mesures de protection de l'adulte
+
+Profil standard 6:
+numéro SYMIC
+
+Profil standard 5:
+droit des étrangers
+
+5
+
+Active
 
 Toutes
 
@@ -529,8 +691,7 @@ Tous
 
 4.1 Collaboratrices et collaborateurs
 
-Féminin,
-non défini
+Féminin, non défini
 
 4 Programme de dépistage du cancer du sein (régions germanophones)
 
@@ -540,68 +701,16 @@ Canton
 
 5 dernières années
 
-3.1 Collaboratrices et collaborateurs
-
-3 Organe cantonal d'enregistrement du cancer (Institut de pathologie, Université de Berne)
-10. Art. 14 LCPD2, accès aux données
-personnelles bloquées
-
-9. Relation d'annonce (établissement,
-séjour, autre domicile)
-
-8. Statut des personnes (active, partie,
-décédée)
-
-7. Nationalité
-
-6. Confession
-
-5. Sexe
-
-4. Age
-
-3. Etendue territoriale des données
-
-2. Historisation (nombre d'années)
-
-1. Droit de modification
-
-Profil standard 12: saisie des
-documents d’identité et autres
-documents officiels
-
-Profil standard 11:
-ménage
-
-Profil standard 10:
-confession
-
-Profil standard 9:
-lien parent / enfant
-
-Profil standard 8:
-mesures de protection de l'enfant
-
-Profil standard 7:
-mesures de protection de l'adulte
-
-Profil standard 6:
-numéro SYMIC
-
-Profil standard 5:
-droit des étrangers
-
-Profil standard 4:
-mouvement de population
-
-Profils et fonctionnalités
-GERES selon les annexes 1
-et 2 O GERES1
+Demande de droits: direction de l’Institut
+de pathologie
 
 A partir de 50 ans
 
 But: mettre en œuvre le programme de
 dépistage du cancer du sein.
+Profil standard 4:
+mouvement de population
+
 Profil standard 3:
 état civil
 
@@ -613,162 +722,62 @@ numéro AVS
 
 Profil de base
 
-4
-152.053.4-A1
+Profils et fonctionnalités
+GERES selon les
+annexes 1 et 2
+O GERES1
 
-Demande de droits: direction de l’Association
-pour le dépistage du cancer BEJUNE
+152.053.4-A1
 
 But: mettre en œuvre le programme de
 dépistage du cancer du sein.
 
-But: mettre en œuvre le programme de
-dépistage du cancer du colorectal.
-
-1
-
-Région administrative du Jura Bernois
+Demande de droits: direction de la Ligue
+contre le cancer des deux Bâle
 
 6 Programme de dépistage du cancer colorectal
 
 6.1 Collaboratrices et collaborateurs
 
-Demande de droits: direction de la Ligue contre
-le cancer des deux Bâle
+1
+
+Région administrative du Jura Bernois
 x
 x
 x
 
 x
 x
-x
+
+Féminin, non défini
 
 Active
 Tous
 
-Active
 Tous
 
-10. Art. 14 LCPD2, accès aux données
-personnelles bloquées
-
-9. Relation d'annonce (établissement,
-séjour, autre domicile)
-
-8. Statut des personnes (active, partie,
-décédée)
-
-7. Nationalité
-
-6. Confession
-
-5. Sexe
-
-Féminin,
-non défini
-
-3. Etendue territoriale des données
-
-2. Historisation (nombre d'années)
-
-1. Droit de modification
-
-Profil standard 12: saisie des
-documents d’identité et autres
-documents officiels
-
-Profil standard 11:
-ménage
-
-Profil standard 10:
-confession
-
-Profil standard 9:
-lien parent / enfant
-
-Profil standard 8:
-mesures de protection de l'enfant
-
-Profil standard 7:
-mesures de protection de l'adulte
-
-Profil standard 6:
-numéro SYMIC
-
-Profil standard 5:
-droit des étrangers
-
+Active
 Tous
 
 1
 
-4. Age
-
-5.1 Collaboratrices et collaborateurs
-
 A partir de 50 ans
-
-5 Programme de dépistage du cancer du sein (région francophone)
-
-De 50 à 69 ans
 
 Canton
 
-Profils et fonctionnalités
-GERES selon les annexes 1
-et 2 O GERES1
-Profil standard 4:
-mouvement de population
+Demande de droits: direction de
+l’Association pour le dépistage du
+cancer BEJUNE
 
-Profil standard 3:
-état civil
+De 50 à
+69 ans
 
-Profil standard 2:
-lieu d'origine / nationalité
-
-Profil standard 1:
-numéro AVS
-
-Profil de base
-
-5
-152.053.4-A1
-
-7.1 Collaboratrices et collaborateurs de la
-gestion de la patientèle chargés de la
-facturation
-
-Demande de droits: direction de l’hôpital ou de
-la maison de naissance répertoriés
-
-But: contrôler le lieu de domicile en cas de
-séjours dans des hôpitaux ou dans des
-maisons de naissance afin de facturer la
-prestation au bon canton de domicile.
-
-8 Centre de puériculture du canton de Berne
-
-8.1 Système
-
-8.1.1 Outil de consultation et de reporting du
-Centre de puériculture
-
-Demande de droits: direction du Centre de
-puériculture
-x
+But: mettre en œuvre le programme de
 x
 
-x
-x
-x
-x
+5 Programme de dépistage du cancer du sein (région francophone)
 
-x
-
-Tous
-
-Tous
-
+5.1 Collaboratrices et collaborateurs
 10. Art. 14 LCPD2, accès aux données
 personnelles bloquées
 
@@ -778,19 +787,13 @@ séjour, autre domicile)
 8. Statut des personnes (active, partie,
 décédée)
 
-Tous
+6
 
-Active
+7. Nationalité
 
 6. Confession
 
 5. Sexe
-
-7. Nationalité
-
-Tous
-
-Tous
 
 4. Age
 
@@ -800,9 +803,8 @@ Tous
 
 1. Droit de modification
 
-Profil standard 12: saisie des
-documents d’identité et autres
-documents officiels
+Profil standard 12: saisie des documents
+d’identité et autres documents officiels
 
 Profil standard 11:
 ménage
@@ -819,25 +821,11 @@ mesures de protection de l'enfant
 Profil standard 7:
 mesures de protection de l'adulte
 
-Toutes
-
-Tous
-
-Tous
-
-x
-
-Canton
-
-5 dernières années
+Profil standard 6:
+numéro SYMIC
 
 Profil standard 5:
 droit des étrangers
-
-x
-
-Profil standard 6:
-numéro SYMIC
 
 Profil standard 4:
 mouvement de population
@@ -848,36 +836,171 @@ Profil standard 3:
 Profil standard 2:
 lieu d'origine / nationalité
 
-Profils et fonctionnalités
-GERES selon les annexes 1
-et 2 O GERES1
-
-Canton
-
-But: prendre contact avec des parents et des
-parents nourriciers d’enfants jusqu’à 5 ans
-révolus et fournir des prestations de conseil et
-de soutien en matière de soins, d’alimentation,
 Profil standard 1:
 numéro AVS
 
-7. Hôpitaux et maisons de naissance répertoriés
 Profil de base
 
-6
+Profils et fonctionnalités
+GERES selon les
+annexes 1 et 2
+O GERES1
+
+152.053.4-A1
+
+Demande de droits: direction de l’hôpital
+ou de la maison de naissance
+répertoriés
+
+8.1.1 Logiciel du Centre de
+x
+
+x
+x
+
+7. Hôpitaux et maisons de naissance répertoriés
+
+7.1 Collaboratrices et collaborateurs
+de la gestion de la patientèle chargés
+de la facturation
+
+x
+
+But: contrôler le lieu de domicile en cas
+de séjour en hôpital ou en maison de
+naissance afin de facturer la prestation
+au bon canton de domicile.
+x
+
+x
+
+8. Statut des personnes (active, partie,
+décédée)
+9. Relation d'annonce (établissement,
+séjour, autre domicile)
+
+Tous
+Tous
+
+10. Art. 14 LCPD2, accès aux données
+personnelles bloquées
+
+7
+
+7. Nationalité
+
+6. Confession
+
+5. Sexe
+
+4. Age
+
+3. Etendue territoriale des données
+
+2. Historisation (nombre d'années)
+
+To
+ute
+s
+Ac
+tiv
+e
+To
+us
+
+Canton
+
+1. Droit de modification
+
+Profil standard 12: saisie des documents
+d’identité et autres documents officiels
+
+Profil standard 11:
+ménage
+
+Profil standard 10:
+confession
+
+Profil standard 9:
+lien parent / enfant
+
+Profil standard 8:
+mesures de protection de l'enfant
+
+Profil standard 7:
+mesures de protection de l'adulte
+
+Tous
+
+x
+
+Tous
+
+8.1 Système
+
+To
+us
+
+8 Centre de puériculture du canton de Berne
+
+Ca
+nto
+n
+To
+us
+
+5 dernières années
+
+x
+
+Profil standard 6:
+numéro SYMIC
+
+Profil standard 5:
+droit des étrangers
+
+dépistage du cancer du colorectal.
+Profil standard 4:
+mouvement de population
+
+x
+
+Profil standard 3:
+état civil
+
+Profil standard 2:
+lieu d'origine / nationalité
+
+Profil standard 1:
+numéro AVS
+
+Profil de base
+
+Profils et fonctionnalités
+GERES selon les
+annexes 1 et 2
+O GERES1
+
 152.053.4-A1
 
 Date de la version
 Date de l’avis
 
-15.03.2022
-29.03.2022
+16.05.2023
+05.06.2023
 
-Profils et fonctionnalités
-GERES selon les annexes 1
-et 2 O GERES1
+puériculture pour les consultations et
+les rapports
 
-de santé, de développement et d’éducation.
+Demande de droits: direction du Centre
+de puériculture
+
+But: prendre contact avec des parents et
+des parents nourriciers d’enfants jusqu’à
+5 ans révolus et fournir des prestations
+de conseil et de soutien en matière de
+soins, d’alimentation, de santé, de
+développement et d’éducation.
 
 Avis du Bureau pour la surveillance de la protection des données:
 10. Art. 14 LCPD2, accès aux données
@@ -889,6 +1012,8 @@ séjour, autre domicile)
 8. Statut des personnes (active, partie,
 décédée)
 
+8
+
 7. Nationalité
 
 6. Confession
@@ -903,9 +1028,8 @@ décédée)
 
 1. Droit de modification
 
-Profil standard 12: saisie des
-documents d’identité et autres
-documents officiels
+Profil standard 12: saisie des documents
+d’identité et autres documents officiels
 
 Profil standard 11:
 ménage
@@ -942,5 +1066,9 @@ numéro AVS
 
 Profil de base
 
-7
+Profils et fonctionnalités
+GERES selon les
+annexes 1 et 2
+O GERES1
+
 152.053.4-A1
