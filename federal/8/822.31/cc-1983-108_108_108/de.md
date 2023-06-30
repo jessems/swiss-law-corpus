@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/108_108_108"
 title: "Bundesgesetz vom 20. März 1981 über die Heimarbeit (Heimarbeitsgesetz, HArG)"
 short: "HArG"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/108_108_108/20090101/de/xml/fedlex-data-admin-ch-eli-cc-1983-108_108_108-20090101-de-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/108_108_108/20230701/de/xml/fedlex-data-admin-ch-eli-cc-1983-108_108_108-20230701-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Bundesgesetz <br>über die Heimarbeit
 
 (Heimarbeitsgesetz [HArG])
 
-vom 20. März 1981 (Stand am 1. Januar 2009)
+vom 20. März 1981 (Stand am 1. Juli 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft
 
-Gestützt auf die Artikel 34<sup>ter</sup> und 64<sup>bis</sup> der Bundesverfassung[^1], <br>nach Einsicht in eine Botschaft des Bundesrates vom 27. Februar 1980[^2],
+gestützt auf Artikel 110 Absatz 1 Buchstabe a der Bundesverfassung[^1],[^2] <br>nach Einsicht in eine Botschaft des Bundesrates vom 27. Februar 1980[^3],
 
 beschliesst:
 
@@ -54,7 +54,7 @@ Der Arbeitgeber hat dem Heimarbeitnehmer sowie Personen und Organisationen, die 
 
 <sup>2</sup> Wird der Lohn nach der geleisteten Arbeit bemessen (Akkordlohn), so hat der Arbeitgeber dem Heimarbeitnehmer gleichzeitig mit dem Lohnansatz den für die Arbeit geschätzten Zeitaufwand bekannt zu geben (Vorgabezeit), ausser wenn dieser wegen der Art der Heimarbeit nicht zum voraus ermittelt werden kann.
 
-<sup>3</sup> Der Arbeitgeber gibt dem Heimarbeitnehmer eine schriftliche Abrechnung, von der beide Parteien eine Ausfertigung[^3] während mindestens fünf Jahren aufbewahren müssen.
+<sup>3</sup> Der Arbeitgeber gibt dem Heimarbeitnehmer eine schriftliche Abrechnung, von der beide Parteien eine Ausfertigung[^4] während mindestens fünf Jahren aufbewahren müssen.
 
 ###### Art. 5 Auslagenersatz, Arbeitsgeräte, Material, Anleitung
 
@@ -92,17 +92,19 @@ Der Arbeitgeber hat ein Verzeichnis der von ihm beschäftigten Heimarbeitnehmer 
 
 Arbeitgeber und Heimarbeitnehmer sind verpflichtet, den Vollzugs- und Aufsichtsbehörden die für den Vollzug des Gesetzes erforderlichen Auskünfte zu erteilen und ihnen Zutritt zu ihren Räumlichkeiten zu gewähren. Die Vollzugs- und Aufsichtsbehörden können Kontrollen vornehmen und Proben entnehmen sowie Verzeichnisse und andere Unterlagen einsehen, namentlich die Arbeitsbedingungen, Begleitzettel, Lieferungsbücher und Abrechnungen.
 
-# 3. Abschnitt: Strafbestimmungen[^4]
+# 3. Abschnitt: Strafbestimmungen
 
-###### Art. 12 Strafen
+###### Art. 12[^5] Strafen
 
-<sup>1</sup> Wer einer Vorschrift dieses Gesetzes oder seiner Ausführungsbestimmungen oder einer unter Hinweis auf die Strafdrohung dieses Artikels an ihn gerichteten Einzelverfügung zuwiderhandelt, wird mit Busse bestraft.
+<sup>1</sup> Wer vorsätzlich einer Vorschrift dieses Gesetzes oder seiner Ausführungsbestimmungen oder einer unter Hinweis auf die Strafdrohung dieses Artikels an ihn gerichteten Einzelverfügung zuwiderhandelt, wird mit Busse bestraft.
 
-<sup>2</sup> Bei vorsätzlicher Widerhandlung kann in schweren Fällen auf Haft erkannt werden.
+<sup>2</sup> In schweren Fällen kann auf Busse bis zu 20 000 Franken erkannt werden.
+
+<sup>3</sup> Handelt der Täter fahrlässig, so ist die Strafe Busse bis zu 5000 Franken.
 
 ###### Art. 13 Anwendbares Recht
 
-Es gelten die allgemeinen Bestimmungen des Strafgesetzbuches[^5] und Artikel 6 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^6].
+Es gelten die allgemeinen Bestimmungen des Strafgesetzbuches[^6] und Artikel 6 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^7].
 
 ###### Art. 14 Strafverfolgung
 
@@ -118,41 +120,29 @@ Die Strafverfolgung ist Sache der Kantone.
 
 <sup>3</sup> Die Vollzugsbehörden führen das Arbeitgeberregister und überprüfen es mindestens einmal im Jahr.
 
-<sup>4</sup> Die Vollzugsbehörden erstatten dem Bundesamt für Industrie, Gewerbe und Arbeit[^7] (Bundesamt) über den Vollzug des Gesetzes jährlich Bericht.
+<sup>4</sup> Die Vollzugsbehörden erstatten dem Bundesamt für Industrie, Gewerbe und Arbeit[^8] (Bundesamt) über den Vollzug des Gesetzes jährlich Bericht.
 
-###### Art. 16[^8]
+###### Art. 16[^9]
 
 ###### Art. 17 Oberaufsicht
 
 Das Bundesamt übt die Oberaufsicht über den Vollzug des Gesetzes aus.
 
-###### Art. 18[^9]
+###### Art. 18[^10]
 
-###### Art. 19[^10] Schweigepflicht
+###### Art. 19[^11] Schweigepflicht
 
 Personen, die mit dem Vollzug oder mit der Vollzugsaufsicht betraut sind, wahren das Amtsgeheimnis.
 
 # 5. Abschnitt: Schlussbestimmungen
 
-###### Art. 20[^11] Ausführungsbestimmungen
+###### Art. 20[^12] Ausführungsbestimmungen
 
 Der Bundesrat erlässt die Ausführungsbestimmungen nach Anhören der Kantone und der interessierten Organisationen.
 
 ###### Art. 21 Änderung und Aufhebung bisherigen Rechts
 
-### Das Obligationenrecht (OR)[^12] wird wie folgt geändert:
-
-Art. 351–354 und 362 Abs. 1
-
-…
-
-### Das Arbeitsgesetz vom 13. März 1964[^13] wird wie folgt geändert:
-
-Art. 3 Bst. f
-
-…
-
-### Das Bundesgesetz vom 12. Dezember 1940[^14] über die Heimarbeit <br>wird aufgehoben.
+…[^13]
 
 ###### Art. 22 Vorbehalt von Vorschriften
 
@@ -167,20 +157,19 @@ Vorbehalten bleiben insbesondere:
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. April 1983[^15]
+Datum des Inkrafttretens: 1. April 1983[^14]
 
-[^1]: [BS 1 3; AS 1976 2001]. Den genannten Bestimmungen entsprechen heute die Art. 41, 45, 59, 63, 110, 123, 147 und 178 der BV vom 18. April 1999 (SR 101).
-[^2]: BBl 1980 II 282
-[^3]: Berichtigt durch die Redaktionskommission der BVers [Art. 33 GVG – AS 1974 1051].
-[^4]: Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
-[^5]: SR 311.0
-[^6]: SR 313.0
-[^7]: Heute:«Staatssekretariat für Wirtschaft (SECO)» (Art. 5 der Organisationsverordnung für das Eidgenössische Volkswirtschaftsdepartement vom 14. Juni 1999 – SR 172.216.1; AS 2000 187 Art. 3).
-[^8]: Aufgehoben durch Anhang Ziff. 100 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (SR 173.32).
-[^9]: Aufgehoben durch Anhang Ziff. II 3 des BG vom 20. März 2008 (Neuordnung der ausserparlamentarischen Kommissionen), mit Wirkung seit 1. Jan. 2009 (AS 2008 5941 5944; BBl 2007 6641).
-[^10]: Fassung gemäss Anhang Ziff. II 3 des BG vom 20. März 2008 (Neuordnung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2009 (AS 2008 5941 5944; BBl 2007 6641).
+[^1]: SR 101
+[^2]: Fassung gemäss Ziff. I 10 des BG vom 17. Dez. 2021 über die Anpassung des Nebenstrafrechts an das geänderte Sanktionenrecht, in Kraft seit 1. Juli 2023 (AS 2023 254; BBl 2018 2827).
+[^3]: BBl 1980 II 282
+[^4]: Berichtigt durch die Redaktionskommission der BVers [Art. 33 GVG – AS 1974 1051].
+[^5]: Fassung gemäss Ziff. I 10 des BG vom 17. Dez. 2021 über die Anpassung des Nebenstrafrechts an das geänderte Sanktionenrecht, in Kraft seit 1. Juli 2023 (AS 2023 254; BBl 2018 2827).
+[^6]: SR 311.0
+[^7]: SR 313.0
+[^8]: Heute: «Staatssekretariat für Wirtschaft (SECO)» (Art. 5 der Organisationsverordnung für das Eidgenössische Volkswirtschaftsdepartement vom 14. Juni 1999 – SR 172.216.1; AS 2000 187 Art. 3).
+[^9]: Aufgehoben durch Anhang Ziff. 100 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^10]: Aufgehoben durch Anhang Ziff. II 3 des BG vom 20. März 2008 (Neuordnung der ausserparlamentarischen Kommissionen), mit Wirkung seit 1. Jan. 2009 (AS 2008 5941 5944; BBl 2007 6641).
 [^11]: Fassung gemäss Anhang Ziff. II 3 des BG vom 20. März 2008 (Neuordnung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2009 (AS 2008 5941 5944; BBl 2007 6641).
-[^12]: SR 220. Die hiernach aufgeführten Änderungen sind eingefügt im genannten BG.
-[^13]: SR 822.11. Die hiernach aufgeführten Änderungen sind eingefügt im genannten BG.
-[^14]: [BS 8 229; AS 1951 1231 Art. 14 Abs. 2, 1966 57 Art. 68, 1971 1465 Schl- und UeB zum X. Tit. Art. 6 Ziff. 4]
-[^15]: BRB vom 20. Dez. 1982 (AS 1983 113).
+[^12]: Fassung gemäss Anhang Ziff. II 3 des BG vom 20. März 2008 (Neuordnung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2009 (AS 2008 5941 5944; BBl 2007 6641).
+[^13]: Die Änderungen können unter AS 1983 108 konsultiert werden.
+[^14]: BRB vom 20. Dez. 1982 (AS 1983 113).
