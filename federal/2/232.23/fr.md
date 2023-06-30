@@ -4,8 +4,8 @@ sr: "232.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/1962/455_461_475"
 title: "Loi fédérale du 15 décembre 1961 concernant la protection des noms et emblèmes de l'Organisation des Nations Unies et d'autres organisations intergouvernementales"
 lang: "fr"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/455_461_475/20170101/fr/xml/fedlex-data-admin-ch-eli-cc-1962-455_461_475-20170101-fr-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/455_461_475/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-1962-455_461_475-20230701-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Loi fédérale <br>concernant la protection des noms et emblèmes <br>de l’Organisation des Nations Unies et d’autres organisations intergouvernementales
 
-du 15 décembre 1961 (Etat le 1<sup>er</sup> janvier 2017)
+du 15 décembre 1961 (État le 1<sup>er</sup> juillet 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -82,7 +82,7 @@ Est puni d’une peine privative de liberté d’un an au plus ou d’une peine 
 - a. fait usage, intentionnellement et contrairement aux dispositions de la présente loi, des noms, sigles, armoiries, drapeaux et autres emblèmes d’organisations intergouvernementales visées aux art. 1 à 3, ou de tout autre signe susceptible d’être confondu avec eux;
 - b. appose de tels signes sur des enseignes, des annonces, des prospectus, des papiers de commerce, des sites Internet ou un support équivalent ou encore sur des marchandises ou sur leur emballage, ou vend, met en vente, importe, exporte ou fait transiter des marchandises ainsi marquées ou en met en circulation de toute autre manière.[^10]
 
-<sup>1bis</sup> Si l’auteur de l’infraction agit par métier, il encourt une peine privative de liberté de cinq ans au plus ou une peine pécuniaire. En cas de peine privative de liberté, une peine pécuniaire est également prononcée. Dans les cas de peu de gravité, ou si l’auteur a agi par négligence, le juge peut prononcer l’amende.[^11]
+<sup>1bis</sup> Si l’auteur de l’infraction agit par métier, il encourt une peine privative de liberté de cinq ans au plus ou une peine pécuniaire. Dans les cas de peu de gravité, ou si l’auteur a agi par négligence, le juge peut prononcer l’amende.[^11]
 
 <sup>2</sup> Sont d’autre part réservées les dispositions plus rigoureuses de la partie spéciale du code pénal suisse[^12].
 
@@ -130,7 +130,7 @@ Date de l’entrée en vigueur: 1<sup>er</sup> juin 1962[^16]
 [^8]: Introduit par le ch. II 2 de l’annexe 3 à la L du 21 juin 2013 sur la protection des armoiries, en vigueur depuis le 1er janv. 2017 (RO 2015 3679; FF 2009 7711).
 [^9]: Nouvelle teneur selon le ch. II 2 de l’annexe 3 à la L du 21 juin 2013 sur la protection des armoiries, en vigueur depuis le 1er janv. 2017 (RO 2015 3679; FF 2009 7711).
 [^10]: Nouvelle teneur selon le ch. II 2 de l’annexe 3 à la L du 21 juin 2013 sur la protection des armoiries, en vigueur depuis le 1er janv. 2017 (RO 2015 3679; FF 2009 7711).
-[^11]: Introduit par le ch. II 2 de l’annexe 3 à la L du 21 juin 2013 sur la protection des armoiries, en vigueur depuis le 1er janv. 2017 (RO 2015 3679; FF 2009 7711).
+[^11]: Introduit par le ch. II 2 de l’annexe 3 à la L du 21 juin 2013 sur la protection des armoiries (RO 2015 3679; FF 2009 7711). Nouvelle teneur selon le ch. I 11 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
 [^12]: RS 311.0
 [^13]: Abrogé par le ch. II 15 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
 [^14]: Abrogé par le ch. II 15 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
