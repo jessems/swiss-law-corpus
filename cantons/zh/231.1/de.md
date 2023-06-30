@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "231.1"
 title: "Kantonale Zivilstandsverordnung"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/223666/de"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/231664/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22773"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kantonale Zivilstandsverordnung (ZVO)
 Kantonale Zivilstandsverordnung (ZVO)
 (vom 1. Dezember 2004)1
 Der Regierungsrat,
-gestützt auf § 32 des EG zum ZGB vom 2. April 19113,
+gestützt auf § 32 des EG zum ZGB vom 2. April 19112,
 beschliesst:
 A. Zivilstandskreise und Sonderzivilstandsamt11
 § 1. 1 Der Regierungsrat legt nach Anhörung der Gemeinden die Festlegung
@@ -32,18 +32,14 @@ Gemeindeamt.11
 Gemeindeamt geführt. Es hat Sitz in Zürich.
 
 B. Geschäftsbetrieb
-§ 2.11 1 Die Sitzgemeinde des Zivilstandsamtes sorgt für zweck- Amtsräume
+§ 2.30 1 Die Sitzgemeinde des Zivilstandsamtes sorgt für zweck- Amtsräume
 dienliche Räumlichkeiten zur Ausübung der zivilstandsamtlichen Tätigkeiten.
 2 Die Sitzgemeinde des Zivilstandsamtes stellt für Trauungen und
-für die Beurkundung von eingetragenen Partnerschaften unentgeltlich
-mindestens ein Lokal zur Verfügung. Daneben kann sie weitere Lokale
-festlegen und deren Benützung gegen Entgelt vorsehen.
-3 Lokale für Trauungen und für die Beurkundung von eingetragenen Partnerschaften sind
-a. dem Anlass würdig,
-b. für alle Paare zu den gleichen Bedingungen benutzbar,
-c. dem Publikum kostenfrei zugänglich,
-d. für Personen mit Behinderung geeignet.
-1. 1. 23 - 119
+zeremonielle Umwandlungen von eingetragenen Partnerschaften in
+Ehen unentgeltlich mindestens ein Lokal zur Verfügung. Daneben kann
+sie weitere Lokale festlegen und deren Benützung gegen Entgelt vorsehen.
+
+1. 10. 23 - 122
 
 1
 
@@ -51,16 +47,26 @@ d. für Personen mit Behinderung geeignet.
 
 Kantonale Zivilstandsverordnung (ZVO)
 
-4 Die Sitzgemeinde des Zivilstandsamtes meldet dem Gemeindeamt die Lokale für Trauungen und für die Beurkundung von eingetragenen Partnerschaften vor ihrer Benützung.
+3 Lokale für Trauungen und zeremonielle Umwandlungen von eingetragenen Partnerschaften in Ehen sind
+a. dem Anlass würdig,
+b. für alle Paare zu den gleichen Bedingungen benutzbar,
+c. dem Publikum kostenfrei zugänglich,
+d. für Personen mit Behinderung geeignet.
+4 Die Sitzgemeinde des Zivilstandsamtes meldet dem Gemeindeamt
+die Lokale für Trauungen und zeremonielle Umwandlungen von eingetragenen Partnerschaften in Ehen vor ihrer Benützung.
 
 Öffnungszeiten
 
-§ 3.11 1 Das Zivilstandsamt legt im Einvernehmen mit dem Gemeindevorstand20 die Öffnungszeiten des Zivilstandsamtes und die Zeiten fest, während denen Ehepaare getraut und eingetragene Partnerschaften beurkundet werden. Das Zivilstandsamt macht die Zeiten
-bekannt.
-2 An Sonn- und allgemeinen Feiertagen sowie an lokalen Feiertagen der Sitzgemeinde des Zivilstandsamtes werden keine Trauungen
-oder Beurkundungen von eingetragenen Partnerschaften vorgenommen. Davon ausgenommen sind Nottrauungen nach Art. 62 Abs. 3 der
-eidgenössischen Zivilstandsverordnung 28. April 2004 (ZStV)4 und
-Notbeurkundungen nach Art. 75 a Abs. 3 ZStV.
+§ 3.30 1 Das Zivilstandsamt legt im Einvernehmen mit dem Gemeindevorstand die Öffnungszeiten des Zivilstandsamtes und die Zeiten
+fest, während deren Trauungen und zeremonielle Umwandlungen von
+eingetragenen Partnerschaften in Ehen vorgenommen werden. Das
+Zivilstandsamt macht die Zeiten bekannt.
+2 An Sonn- und allgemeinen Feiertagen sowie an lokalen Feiertagen
+der Sitzgemeinde des Zivilstandsamtes werden keine Trauungen oder
+zeremonielle Umwandlungen von eingetragenen Partnerschaften in
+Ehen vorgenommen. Davon ausgenommen sind Nottrauungen nach
+Art. 62 Abs. 3 der eidgenössischen Zivilstandsverordnung vom 28. April
+2004 (ZStV)4.
 
 Zivilstandsformulare
 
@@ -86,22 +92,17 @@ zum elektronischen Abschliessen einer Beurkundung gemäss Art. 28
 ZStV nur, wenn sie mindestens drei Monate auf einem Zivilstandsamt
 tätig gewesen sind. Die Leiterin oder der Leiter des Zivilstandsamtes
 kann die Frist auf sechs Monate verlängern.
-
-Stellvertretung
-
-§ 7. 1 Mit Zustimmung des Gemeindevorstands20 eines andern
-Zivilstandskreises kann eine Zivilstandsbeamtin oder ein Zivilstandsbeamter dieses Amtes als Stellvertretung ernannt werden.
-
 2
 
 Kantonale Zivilstandsverordnung (ZVO)
 
 231.1
 
+§ 7. 1 Mit Zustimmung des Gemeindevorstands20 eines andern Stellvertretung
+Zivilstandskreises kann eine Zivilstandsbeamtin oder ein Zivilstandsbeamter dieses Amtes als Stellvertretung ernannt werden.
 2 Sind die Zivilstandsbeamtinnen und Zivilstandsbeamten eines
 Zivilstandsamtes wie auch deren Stellvertretung aus zwingenden Gründen während längerer Zeit verhindert, so bezeichnet das Gemeindeamt11 nach Anhörung des Gemeindevorstands20 eine ausserordentliche
 Stellvertretung.
-
 § 8. Wechsel in der Person einer Zivilstandsbeamtin oder eines Meldung
 Zivilstandsbeamten, der Stellvertretung oder einer Sachbearbeiterin
 oder eines Sachbearbeiters des Zivilstandsamtes sind umgehend dem
@@ -132,8 +133,7 @@ Justiz und des
 der Justiz und des Innern (Direktion) kantonale Aufsichtsbehörde.
 Innern
 2 Die Direktion ist Beschwerdeinstanz gemäss Art. 90 Abs. 1 ZStV.
-
-1. 1. 23 - 119
+1. 10. 23 - 122
 
 3
 
@@ -142,10 +142,16 @@ Innern
 Kantonale Zivilstandsverordnung (ZVO)
 
 E. Finanzierung
+Kosten29
+
 § 13. 1 Die Gemeinden tragen sämtliche Kosten ihres Zivilstandsamtes, einschliesslich die Kosten der obligatorisch erklärten Aus- und
 Weiterbildung.
 2 Der Kanton belastet den Zivilstandskreisen die ihm anfallenden
 Kosten für die zentrale Datenbank nach Massgabe der Bevölkerungszahl der Zivilstandskreise.
+
+Gebührenfreiheit
+
+§ 13 a.29 Für die Entgegennahme einer Erklärung über die Umwandlung der eingetragenen Partnerschaft in eine Ehe wird keine Gebühr erhoben.
 
 F. Amtstätigkeit
 Gerichts- und
@@ -166,12 +172,12 @@ b. Besondere
 Zuständigkeiten
 
 § 14 a.10 1 Das Sonderzivilstandsamt beurkundet:
-Adoptionen und deren Aufhebung,
-Entlassungen aus dem Schweizer Bürgerrecht,
-Geschlechtsänderungen,
-Namensänderungen,
-testamentarische Anerkennungen von Kindern,
-Verschollenerklärungen und deren Aufhebung.
+a. Adoptionen und deren Aufhebung,
+b. Entlassungen aus dem Schweizer Bürgerrecht,
+c. Geschlechtsänderungen,
+d. Namensänderungen,
+e. testamentarische Anerkennungen von Kindern,
+f. Verschollenerklärungen und deren Aufhebung.
 2 Das Zivilstandsamt am Heimatort einer der beteiligten Personen
 beurkundet Verwaltungsverfügungen des Bundes gemäss Art. 22 Abs. 2
 ZStV und ausländische Entscheide oder Urkunden gemäss Art. 23
@@ -179,25 +185,16 @@ Abs. 1 ZStV. Vorbehalten bleibt die Zuständigkeit gemäss Abs. 1.
 3 Das Zivilstandsamt am Sitz der Entlassungsbehörde beurkundet
 Entlassungen aus dem Gemeindebürgerrecht oder dem Kantonsbürgerrecht.
 
-c. Mitteilung9
-
-§ 15.11 1 Gerichte, Verwaltungsbehörden und weitere Organe teilen ihre Entscheidungen dem gemäss §§ 14 und 14 a zuständigen Zivilstandsamt mit.
-2 Gerichte teilen dem Gemeindeamt Urteile über die Eintragung,
-Berichtigung und Löschung von Personendaten mit.
-
-a.
-b.
-c.
-d.
-e.
-f.
-
 4
 
 Kantonale Zivilstandsverordnung (ZVO)
 
 231.1
 
+§ 15.11 1 Gerichte, Verwaltungsbehörden und weitere Organe tei- c. Mitteilung9
+len ihre Entscheidungen dem gemäss §§ 14 und 14 a zuständigen Zivilstandsamt mit.
+2 Gerichte teilen dem Gemeindeamt Urteile über die Eintragung,
+Berichtigung und Löschung von Personendaten mit.
 § 16.11 1 Ist eine ausländische Person nach Art. 15 a Abs. 2 ZStV in Mitwirkung der
 das Personenstandsregister aufzunehmen, sind die Akten dem Ge- kantonalen Aufsichtsbehörde
 meindeamt zur Prüfung zu unterbreiten.
@@ -224,17 +221,20 @@ G. Rechtsschutz10
 (§ 12 a Abs. 2) gemäss Art. 90 Abs. 2 ZStV können mit Beschwerde Beschwerdeentscheiden
 beim Verwaltungsgericht angefochten werden.
 
-H. Schlussbestimmungen11
-§ 21.11 Die Direktion lässt die Angaben des Anhangs zu dieser Anpassung des
-Verordnung nachführen, wenn die zu einem Zivilstandskreis zusam- Anhangs
-mengefassten Gemeinden den Namen oder den Sitz des Zivilstandskreises ändern.
-1. 1. 23 - 119
+1. 10. 23 - 122
 
 5
 
 231.1
 
 Kantonale Zivilstandsverordnung (ZVO)
+
+H. Schlussbestimmungen11
+Anpassung des
+Anhangs
+
+§ 21.11 Die Direktion lässt die Angaben des Anhangs zu dieser
+Verordnung nachführen, wenn die zu einem Zivilstandskreis zusammengefassten Gemeinden den Namen oder den Sitz des Zivilstandskreises ändern.
 
 Aufhebung bisherigen Rechts
 
@@ -266,24 +266,27 @@ von der Direktion beurteilt.
 Eröffnung oder dem Ablauf der Rechtsmittelfrist mit Rekurs bei der
 Direktion anzufechten.
 
-1
-
-OS 59, 388.
-Obsolet.
-3 LS 230.
-4 SR 211.112.2.
-5 Vom Bund genehmigt am 22. Dezember 2004.
-2
-
 6
 
 Kantonale Zivilstandsverordnung (ZVO)
 
 231.1
 
-6
+Übergangsbestimmung zur Änderung vom 1. März 2023
+(OS 78, 306)
+Seit dem 1. Juli 2022 bezahlte Gebühren für die Erklärung über die
+Umwandlung der eingetragenen Partnerschaft in eine Ehe gemäss Anhang 1 Ziff. 7 der Verordnung vom 27. Oktober 1999 über die Gebühren
+im Zivilstandswesen3 können innert fünf Jahren seit Bezahlung beim
+erhebenden Zivilstandsamt zurückgefordert werden.
 
-Fassung gemäss RRB vom 29. November 2006 (OS 61, 485; ABl 2006, 1696).
+1
+
+OS 59, 388.
+LS 230.
+3 SR 172.042.110.
+4 SR 211.112.2.
+5 Vom Bund genehmigt am 22. Dezember 2004.
+6 Fassung gemäss RRB vom 29. November 2006 (OS 61, 485; ABl 2006, 1696).
 In Kraft seit 1. Januar 2007.
 7 Eingefügt durch RRB vom 29. November 2006 (OS 61, 485; ABl 2006, 1696).
 In Kraft seit 1. Januar 2008.
@@ -309,7 +312,19 @@ seit 1. Januar 2016.
 Kraft seit 1. Januar 2016.
 19 Die Gemeinde Kyburg wurde nach dem Zusammenschluss mit der Gemeinde
 Illnau-Effretikon auf 1. Januar 2016 aus der Liste entfernt.
-20 Bezeichnung gemäss RRB vom 29. Juni 2016 (OS 72, 324; ABl 2016-07-15). In
+2
+
+1. 10. 23 - 122
+
+7
+
+231.1
+
+20
+
+Kantonale Zivilstandsverordnung (ZVO)
+
+Bezeichnung gemäss RRB vom 29. Juni 2016 (OS 72, 324; ABl 2016-07-15). In
 Kraft seit 1. Januar 2018.
 21 Die Gemeinde Hofstetten wurde nach dem Zusammenschluss mit der Gemeinde Elgg auf 1. Januar 2018 aus der Liste entfernt.
 22 Die Gemeinde Hirzel wurde nach dem Zusammenschluss mit der Gemeinde
@@ -323,33 +338,31 @@ mit der Gemeinde Wädenswil auf 1. Januar 2019 aus der Liste entfernt.
 In Kraft seit 1. Juli 2019.
 26 Die Gemeinden Humlikon und Adlikon wurden nach dem Zusammenschluss
 mit der Gemeinde Andelfingen auf 1. Januar 2023 aus der Liste entfernt.
-1. 1. 23 - 119
+27 Fassung gemäss RRB vom 19. April 2023 (OS 78, 217; ABl 2023-04-28). In Kraft
+seit 1. Juli 2023.
+28 Aufgehoben durch RRB vom 19. April 2023 (OS 78, 217; ABl 2023-04-28). In
+Kraft seit 1. Juli 2023.
+29 Eingefügt durch RRB vom 1. März 2023 (OS 78, 306; ABl 2023-03-10). In Kraft
+seit 1. Juli 2022.
+30 Fassung gemäss RRB vom 1. März 2023 (OS 78, 306; ABl 2023-03-10). In Kraft
+seit 1. Juli 2022.
 
-7
-
-231.1
+8
 
 Kantonale Zivilstandsverordnung (ZVO)
+
+231.1
 
 Anhang13
 (§§ 1 und 21)
 
 Zivilstandskreise im Kanton Zürich
+
 Name:
 
 Sitz:
 
 Beteiligte Gemeinden:
-
-Affoltern
-
-Affoltern a. A.
-
-Aeugst a. A., Affoltern a. A., Bonstetten,
-Hausen a. A., Hedingen, Kappel a. A.,
-Knonau, Maschwanden, Mettmenstetten,
-Obfelden, Ottenbach, Rifferswil, Stallikon
-und Wettswil a. A.
 
 Bauma16
 
@@ -409,18 +422,6 @@ Regensdorf
 Boppelsen, Buchs, Dällikon, Dänikon,
 Hüttikon, Otelfingen und Regensdorf
 
-8
-
-Kantonale Zivilstandsverordnung (ZVO)
-
-Name:
-
-231.1
-
-Sitz:
-
-Beteiligte Gemeinden:
-
 Horgen
 
 Horgen und Oberrieden
@@ -428,6 +429,27 @@ Horgen und Oberrieden
 Illnau-Effretikon
 
 Illnau-Effretikon, Lindau und Weisslingen
+
+Affoltern28
+
+Horgen22
+Illnau-Effretikon
+
+1. 10. 23 - 122
+
+19
+
+9
+
+231.1
+
+Kantonale Zivilstandsverordnung (ZVO)
+
+Name:
+
+Sitz:
+
+Beteiligte Gemeinden:
 
 Kloten
 
@@ -463,11 +485,16 @@ Rüti
 
 Bubikon, Dürnten, Rüti und Wald
 
-Sihltal
+Sihltal-Albis27
 
 Adliswil
 
-Adliswil und Langnau a. A.
+Adliswil, Aeugst a. A., Affoltern a. A.,
+Bonstetten, Hausen a. A., Hedingen,
+Kappel a. A., Knonau, Langnau a. A.,
+Maschwanden, Mettmenstetten,
+Obfelden, Ottenbach, Rifferswil, Stallikon
+und Wettswil a. A.
 
 ThalwilRüschlikonKilchberg
 
@@ -524,14 +551,4 @@ Zürich
 
 Zürich
 
-Horgen
-
-22
-
-Illnau-Effretikon
-
-1. 1. 23 - 119
-
-19
-
-9
+10
