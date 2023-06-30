@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "850.11"
 title: "LOI d'aide aux personnes recourant à l'action médico-sociale"
 lang: "fr"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/209760/fr"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/236235/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22652"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.03.2021 (Actuelle)
-Document généré le : 15.10.2021
+Entrée en vigueur dès le 01.07.2023 (Actuelle)
+Document généré le : 27.02.2024
 
 LOI
 850.11
@@ -122,7 +122,7 @@ active et régulière au maintien à domicile de la personne âgée, malade ou h
 
 Art. 4
 
-Autorité compétente 13
+Autorité compétente 13, 15
 
 1 Le département en charge de l'action médico-sociale (ci-après : le département)[G] est l'autorité
 
@@ -134,6 +134,7 @@ Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
 6
 Modifié par la loi du 13.12.2011 entrée en vigueur le 01.01.2012
 13 Modifié par la loi du 11.12.2019 entrée en vigueur le 01.03.2020
+15 Modifié par la loi du 21.11.2023 entrée en vigueur le 01.07.2023
 3
 
 11
@@ -148,6 +149,14 @@ prestations à domicile ou lors d'hébergement, définis aux titres II et III.
 
 peut confier à la Caisse cantonale de compensation AVS (ci-après : la Caisse) l'exécution de certaines
 tâches prévues par la loi.
+2ter Le département, par sa direction en charge de l'octroi des prestations au sens de la présente loi,
+
+peut évaluer périodiquement le besoin en logement adapté avec accompagnement (ci-après : LADA).
+2quater Le département veille à mettre en œuvre une coordination étroite avec les différents acteurs
+
+médico-sociaux, associations et entités privées notamment, dans le but de renforcer et de développer
+le dispositif LADA. Une coordination étroite avec le département en charge du logement est mise en
+œuvre lors de la communication officielle avec les collectivités publiques.
 3 Le règlement [H] précise les modalités.
 
 [G] Voir l'organigramme de l'Etat de Vaud
@@ -157,14 +166,15 @@ l'action médico-sociale (BLV 850.11.1)
 
 Art. 4a
 
-Délégation à l'AVASAD 3, 4
+Délégation à l'AVASAD 3, 4, 15
 
 1 Dans le cadre de la subvention prévue à l'article 2, alinéa 2, le département délègue à l'AVASAD la
 
 compétence de réduire le coût de ses prestations d'aide à domicile mises à la charge des bénéficiaires,
 en fonction de leurs ressources. Le département édicte des normes qui comprennent, entre autres, la
-liste et le barême des prix des prestations et qui portent notamment sur l'aide à la famille, les repas à
-domicile, l'aide au ménage et les veilles et présences.
+liste et le barème des prix des prestations et qui portent notamment sur l'aide à la famille, les repas à
+domicile, l'aide au ménage, les veilles et présences et les prestations fournies en LADA telles que
+mentionnées à l'article 16, alinéa 2 de la présente loi.
 2 Les prestations sont fournies sur la base d'une évaluation de la situation du requérant et de son
 
 entourage. La loi sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la
@@ -178,9 +188,17 @@ d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
 
 BLV 832.01)
 
+Modifié par la loi du 06.10.2009 entrée en vigueur le 01.01.2010
+Modifié par la loi du 09.11.2010 entrée en vigueur le 01.01.2013
+15 Modifié par la loi du 21.11.2023 entrée en vigueur le 01.07.2023
+3
+4
+
+3
+
 Art. 5
 
-Conventions tarifaires 11
+Conventions tarifaires 11, 15
 
 1 En principe, les aides financières accordées aux bénéficiaires des régimes sociaux, notamment les
 
@@ -189,17 +207,10 @@ de la loi, sont fixées dans le cadre de conventions tarifaires conclues entre l
 fournisseurs de prestations.
 2 Le Conseil d'Etat fixe les règles sur lesquelles se fondent les conventions, relativement aux montants
 
-que peuvent facturer les fournisseurs de prestations aux bénéficiaires de la loi, ainsi qu'au montant
-mensuel affecté à leurs dépenses personnelles. Elles ont notamment pour but de régler les conditions
-de prise en charge financière des bénéficiaires et le tarif des prestations.
-
-Modifié par la loi du 06.10.2009 entrée en vigueur le 01.01.2010
-Modifié par la loi du 09.11.2010 entrée en vigueur le 01.01.2013
-11 Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
-3
-4
-
-3
+que peuvent facturer les fournisseurs de prestations, respectivement les propriétaires et, si distincts,
+les prestataires de services pour les LADA, aux bénéficiaires de la loi, ainsi qu'au montant mensuel
+affecté à leurs dépenses personnelles. Elles ont notamment pour but de régler les conditions de prise
+en charge financière des bénéficiaires et le tarif des prestations.
 
 3 En cas d'absence de conventions entre le département et les EMS, les EPSM, les PPS ou les HNM, le
 
@@ -249,6 +260,14 @@ fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[K].
 
 [K] Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
 
+Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
+Modifié par la loi du 21.11.2023 entrée en vigueur le 01.07.2023
+12 Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
+11
+15
+
+4
+
 Art. 6b
 
 Avances à des propriétaires 12
@@ -268,12 +287,6 @@ cession de créance ou nantissement.
 
 4 Le remboursement peut être exigé dès que les avoirs sont réalisables.
 5 Les conditions de l'article 6a s'appliquent pour le surplus.
-
-12
-
-Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
-
-4
 
 Art. 6c
 
@@ -316,9 +329,17 @@ sociales déposée.
 
 du bénéficiaire envers les assurances sociales à concurrence des montants versés.
 
+12
+14
+
+Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
+Modifié par la loi du 08.12.2020 entrée en vigueur le 01.03.2021
+
+5
+
 Art. 7
 
-Contrôle et surveillance 5, 11
+Contrôle et surveillance 5, 11, 15
 
 1 Le département a notamment pour mission d'assurer le contrôle de la gestion et la surveillance des
 
@@ -335,18 +356,12 @@ l'affectation prévue.
 
 visites en EMS au sens de la réglementation sur les établissements sanitaires, s'assure de la qualité de
 prise en charge sociale des personnes accueillies et peut visiter les établissements en tout temps.
+3bis Pour les LADA labélisés au sens de l'article 16a, le département, par sa direction en charge de
+
+l'octroi des prestations au sens de la présente loi, s'assure du suivi de la qualité des prestations
+fournies ainsi que du respect des dispositions légales, réglementaires et conventionnelles en la
+matière.
 4…
-
-Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
-Modifié par la loi du 08.12.2020 entrée en vigueur le 01.03.2021
-5
-Modifié par la loi du 17.05.2011 entrée en vigueur le 01.10.2011
-11 Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
-12
-14
-
-5
-
 5 Le règlement [H] précise la portée et les modalités relatives à la surveillance, au contrôle et aux
 
 informations requises.
@@ -374,6 +389,15 @@ Obligation de renseigner
 
 concernés, fournissent gratuitement au département les informations dont il a besoin pour atteindre le
 but qui lui incombe en vertu de la loi (octroi de l'aide financière individuelle).
+
+Modifié par la loi du 17.05.2011 entrée en vigueur le 01.10.2011
+Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
+15 Modifié par la loi du 21.11.2023 entrée en vigueur le 01.07.2023
+5
+
+11
+
+6
 
 Titre II
 
@@ -406,9 +430,6 @@ b.
 
 des prestations délivrées par les organismes favorisant le maintien à domicile et qui comprennent
 notamment :
-
-11
-
 -
 
 l'aide, le soutien, l'accompagnement et l'encadrement socio-éducatif ainsi que l'encadrement
@@ -421,10 +442,6 @@ des mesures de soutien à l'entourage, dont notamment les services de relève;
 -
 
 les mesures favorisant l'accessibilité aux transports adaptés des personnes à mobilité réduite;
-
-Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
-
-6
 
 -
 
@@ -458,6 +475,12 @@ BLV 850.61)
 [H] Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
 
 l'action médico-sociale (BLV 850.11.1)
+
+11
+
+Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
+
+7
 
 Art. 11
 
@@ -498,7 +521,29 @@ reconnu par le département.
 [H] Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
 
 l'action médico-sociale (BLV 850.11.1)
-7
+
+Art. 12a
+
+Aide à l'adaptation du logement individuel 15
+
+1 Une aide financière individuelle peut être octroyée, pour permettre à une personne de réaliser des
+
+travaux d'adaptation du logement, afin de pouvoir y demeurer le plus longtemps possible et ainsi,
+retarder une entrée en institution.
+2 Cette aide financière est subsidiaire à toute prestation visant les mêmes fins, que la personne
+
+concernée peut solliciter d'un tiers, notamment une assurance sociale ou privée.
+
+3 La demande d'aide s'effectue sur la base d'une évaluation réalisée par un organisme ou un
+
+professionnel reconnu par la direction en charge de l'octroi des prestations au sens de la présente loi.
+4 Le règlement fixe les conditions et les modalités d'octroi de cette aide.
+
+15
+
+Modifié par la loi du 21.11.2023 entrée en vigueur le 01.07.2023
+
+8
 
 Section II
 Art. 13
@@ -569,7 +614,7 @@ Modifié par la loi du 17.05.2011 entrée en vigueur le 01.10.2011
 11
 5
 
-8
+9
 
 Art. 15
 
@@ -588,45 +633,168 @@ accueillies, sont fixées à l'article 20a de la loi et dans le règlement[H] .
 l'action médico-sociale (BLV 850.11.1)
 
 Section III
+
+Logement adapté avec accompagnement et logement supervisé
+15
+
 Art. 16
 
-Logement protégé
-Définition 11
+Définition 11, 15
 
-1 Un logement protégé (al. 2) ou un logement supervisé (al. 2bis) est un appartement indépendant conçu
+1 Un LADA est un appartement indépendant, conçu pour permettre le maintien à domicile de personnes
 
-pour permettre le maintien à domicile de personnes âgées, handicapées ou souffrant de troubles
-psychiques et dans lequel des prestations médico-sociales ou psycho-éducatives reconnues par la loi
-sont dispensées.
-2 Les personnes âgées qui, moyennant un bail à loyer, vivent en logement protégé, disposent au
+âgées ou handicapées, dans lequel des prestations médico-sociales reconnues par la loi sont
+dispensées.
+2 Les personnes qui, moyennant un bail à loyer, vivent en LADA, disposent au minimum d'un
 
-minimum d'un appartement adapté, d'espaces communautaires et d'un encadrement sécuritaire.
-2bis Les personnes souffrant de troubles psychiques ou handicapées psychiques qui, moyennant un bail
+appartement adapté, d'espaces communautaires et d'un accompagnement sécurisant.
 
-à loyer, vivent en logement supervisé, disposent au minimum d'un appartement individuel, d'espaces
-communautaires et d'un soutien psycho-éducatif.
+2bis Un logement supervisé est un appartement indépendant, conçu pour permettre le maintien à
+
+domicile de personnes souffrant de troubles psychiques ou handicapées psychiques, dans lequel des
+prestations psycho-éducatives reconnues par la loi sont dispensées.
+2ter Les personnes qui, moyennant un bail à loyer, vivent en logement supervisé, disposent au minimum
+
+d'un appartement individuel, d'espaces communautaires et d'un soutien psycho-éducatif.
+
+2quater Les personnes vivant en LADA peuvent bénéficier de prestations psycho-éducatives selon les
+
+modalités fixées dans le règlement.
 3 Le règlement [H] fixe les modalités.
 
 [H] Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
 
 l'action médico-sociale (BLV 850.11.1)
 
-Art. 17
+Art. 16a
 
-Aide individuelle 11
+Processus de labélisation 15
 
-1 Une aide financière individuelle peut être octroyée à la personne résidant dans un logement protégé
+1 Les LADA sont labélisés par le département aux conditions cumulatives suivantes :
 
-ou supervisé, dont les prestations médico-sociales, respectivement psycho-éducatives, sont gérées par
-une structure qui remplit cumulativement les conditions suivantes :
 a.
 
-être constituée en association ou fondation ;
+Ils sont au bénéfice d'une reconnaissance d'utilité publique (ci-après LUP) au sens de la loi sur la
+préservation et la promotion du parc locatif du 10 mais 2016 (ci-après: LPPPL) ;
 
 b.
 
-appliquer les tarifs convenus et s'engager avec le bénéficiaire par le biais d'un contrat de prise en
-charge ;
+Ils respectent les exigences techniques et architecturales posées par une directive de la direction en
+charge de l'octroi des prestations au sens de la présente loi ;
+
+Modifié par la loi du 17.05.2011 entrée en vigueur le 01.10.2011
+Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
+15 Modifié par la loi du 21.11.2023 entrée en vigueur le 01.07.2023
+5
+
+11
+
+10
+
+c.
+
+Ils proposent un concept d'accompagnement sécurisant, d'accompagnement social et d'animation
+conformément aux exigences fixées par une directive de la direction en charge de l'octroi des
+prestations au sens de la présente loi ;
+
+d.
+
+Les professionnels travaillant pour les LADA, notamment les référents sociaux bénéficient de
+formations continues afin de mettre à jour les connaissances et compétences nécessaires au bon
+accomplissement de leur activité. Le règlement précise les modalités ;
+
+e.
+
+Ils sont attribués aux locataires par une commission d'attribution et de suivi ;
+
+f.
+
+Les locataires sont au bénéfice d'un contrat de bail à loyer type établi par la direction en charge de
+l'octroi des prestations au sens de la présente loi, qui intègre également les prestations délivrées en
+LADA ;
+
+g.
+
+Les propriétaires et, si distincts, les prestataires de service concluent une convention de
+reconnaissance de la mission LADA portant notamment sur les prestations fournies et sur les
+montants pris en charge par les régimes sociaux, avec la direction en charge de l'octroi des
+prestations au sens de la présente loi.
+
+2 La procédure de labélisation par le département est fixée par une directive de la direction en charge
+
+de l'octroi des prestations au sens de la présente loi.
+
+3 La signature de la convention de reconnaissance de la mission LADA donne droit à l'utilisation du
+
+label LADA. Ce dernier doit être utilisé par les propriétaires et, si distincts les prestataires de service,
+dans leurs relations avec les tiers.
+
+Art. 16b
+
+Rôle du Bureau régional d'information et d'orientation 15
+
+1 Dans le cadre du dispositif LADA, les Bureaux régionaux d'information et d'orientation (BRIO) tels que
+
+mis en place par la loi du 30 janvier 2007 sur les réseaux de soins (ci-après: LRS), assument
+notamment les tâches suivantes :
+a.
+
+Informer et orienter la population ;
+
+b.
+
+Intégrer les commissions d'attribution et de suivi des LADA;
+
+c.
+
+Centraliser et gérer les disponibilités des LADA ;
+
+d.
+
+Évaluer la situation et préaviser les attributions des LADA ;
+
+e.
+
+Participer au système d'information et au monitoring en lien avec les LADA ;
+
+f.
+
+Animer une coordination régionale destinée à consolider l'échange d'information, renforcer les
+synergies entre les partenaires, suivre le dispositif et relayer les besoins des partenaires en étant
+force de proposition auprès de la direction en charge de l'octroi des prestations au sens de la
+présente loi.
+
+2 S'agissant des tâches mentionnées sous l'alinéa 1, lettre d, le règlement précise les modalités de
+
+collaboration avec l'AVASAD et/ou les partenaires médico-sociaux concernés.
+
+3 Le règlement précise les conditions auxquelles les BRIO peuvent étendre leur collaboration avec des
+
+partenaires non reconnus par le DSAS, mais poursuivant une mission identique.
+
+15
+
+Modifié par la loi du 21.11.2023 entrée en vigueur le 01.07.2023
+
+11
+
+Art. 17
+
+Aide individuelle 11, 15
+
+1 Une aide financière individuelle peut être octroyée à la personne résidant dans un LADA ou un
+
+logement supervisé, dont les prestations médico-sociales, respectivement psycho-éducatives, sont
+gérées par un prestataire de service qui remplit cumulativement les conditions suivantes :
+a.
+
+être constituée en association ou fondation ou, pour les LADA, être une collectivité publique dotée de
+la personnalité juridique ;
+
+b.
+
+appliquer les tarifs convenus et s'engager avec le bénéficiaire par le biais d'un contrat de prestations
+;
 
 c.
 
@@ -638,18 +806,10 @@ d.
 collaborer avec les dispositifs d'information et d'orientation des résidents mis en place par le réseau
 de soins.
 
-5
-11
+2 L'aide financière est octroyée sur la base d'une évaluation des besoins et des ressources du
 
-Modifié par la loi du 17.05.2011 entrée en vigueur le 01.10.2011
-Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
-
-9
-
-2 L'aide financière peut être octroyée sur la base d'une évaluation des besoins et des ressources du
-
-bénéficiaire par une OSAD reconnue ou par une institution signataire d'une convention tarifaire.
-
+bénéficiaire par une OSAD reconnue ou par une institution signataire d'une convention tarifaire. Dans le
+cadre du dispositif LADA, l'aide est octroyée conformément à l'article 4a de la présente loi.
 3 Elle est accordée sur la base d'un contrat conclu entre le résident et la structure gérant le logement
 
 protégé.
@@ -677,6 +837,14 @@ le retour à domicile.
 [H] Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
 
 l'action médico-sociale (BLV 850.11.1)
+
+11
+15
+
+Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
+Modifié par la loi du 21.11.2023 entrée en vigueur le 01.07.2023
+
+12
 
 Art. 19
 
@@ -706,14 +874,6 @@ alinéa 2, lettre b.
 2 Pour être subventionnés, ces organismes doivent, en principe, remplir les conditions cumulatives
 
 suivantes :
-11
-5
-
-Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
-Modifié par la loi du 17.05.2011 entrée en vigueur le 01.10.2011
-
-10
-
 a.
 
 être constitués en association, fondation ou institution de droit public;
@@ -762,6 +922,12 @@ loi.
 
 département et les EMS, respectivement les Associations/Fondation régionales, qui porte notamment
 sur :
+5
+
+Modifié par la loi du 17.05.2011 entrée en vigueur le 01.10.2011
+
+13
+
 a.
 
 les montants permettant de compenser les coûts administratifs induits par la prise en charge des
@@ -794,11 +960,6 @@ public (BLV 810.01)
 [H] Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
 
 l'action médico-sociale (BLV 850.11.1)
-5
-
-Modifié par la loi du 17.05.2011 entrée en vigueur le 01.10.2011
-
-11
 
 Titre III
 
@@ -838,6 +999,12 @@ l'assurance obligatoire des soins.
 
 à celle prévue par les articles 26 et 26 f LPFES[A] en faveur des EMS reconnus d'intérêt public.
 
+11
+
+Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
+
+14
+
 [A] Loi du 05.12.1978 sur la planification et le financement des établissement sanitaires d'intérêt
 
 public (BLV 810.01)
@@ -867,14 +1034,6 @@ b.
 
 conclure un contrat type d'hébergement avec le bénéficiaire, dont les modalités sont fixées par le
 règlement ;
-
-Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
-Modifié par la loi du 08.12.2015 entrée en vigueur le 01.01.2016
-12 Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
-11
-10
-
-12
 
 c.
 
@@ -914,6 +1073,15 @@ i.
 
 d'EMS et celles relatives à la sous-traitance et à l'obligation de restitution de la participation financière
 s'appliquent par analogie.
+
+Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
+Modifié par la loi du 08.12.2015 entrée en vigueur le 01.01.2016
+12 Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
+11
+10
+
+15
+
 [A] Loi du 05.12.1978 sur la planification et le financement des établissement sanitaires d'intérêt
 
 public (BLV 810.01)
@@ -948,11 +1116,6 @@ Prestations socio-hôtelières
 1 Dans le cadre du long séjour, le résident bénéficie de prestations dans les domaines hôtelier et social,
 
 fixées dans un standard dont les modalités sont précisées dans le règlement [H] .
-11
-
-Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
-
-13
 
 [H] Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
 
@@ -976,6 +1139,12 @@ Appui social
 1 Le département fournit l'appui social au résident, sous forme d'encadrement, de soutien, d'écoute,
 
 d'information, de conseil et d'intervention en sa faveur auprès d'autres organismes.
+
+11
+
+Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
+
+16
 
 Chapitre III
 Art. 28
@@ -1021,12 +1190,6 @@ déterminant.
 
 l'action médico-sociale (BLV 850.11.1)
 
-11
-
-Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
-
-14
-
 Art. 29a
 
 Compléments pour cas de rigueur 12
@@ -1049,6 +1212,13 @@ maintien d'un pouvoir d'achat raisonnable.
 [H] Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
 
 l'action médico-sociale (BLV 850.11.1)
+11
+12
+
+Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
+Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
+
+17
 
 Art. 31
 
@@ -1086,14 +1256,6 @@ Art. 33
 2 ...
 3 ...
 
-12
-9
-
-Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
-Modifié par la loi du 10.12.2013 entrée en vigueur le 01.01.2014
-
-15
-
 Titre IV
 Art. 34
 
@@ -1116,6 +1278,21 @@ Recours 1, 3
 1 Les décisions rendues sur réclamation et sur recours peuvent faire l'objet d'un recours au Tribunal
 
 cantonal.
+
+9
+12
+2
+3
+1
+
+Modifié par la loi du 10.12.2013 entrée en vigueur le 01.01.2014
+Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
+Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
+Modifié par la loi du 06.10.2009 entrée en vigueur le 01.01.2010
+Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
+
+18
+
 2…
 
 Art. 36
@@ -1146,16 +1323,6 @@ frais socio-hôteliers courants des résidents au bénéfice d'une aide individu
 
 droit naît d'un acte punissable, pour lequel la loi pénale prévoit un délai de prescription plus long, ce
 délai est déterminant.
-
-Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
-Modifié par la loi du 06.10.2009 entrée en vigueur le 01.01.2010
-1
-Modifié par la loi du 06.05.2008 entrée en vigueur le 01.01.2009
-12 Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
-2
-3
-
-16
 
 Art. 37
 
@@ -1191,6 +1358,11 @@ tard par cinq ans à compter du jour où la dernière subvention ou aide individ
 2 Si le droit d'exiger la restitution naît d'un acte punissable, pour lequel la loi pénale prévoit un délai de
 
 prescription plus long, ce délai est déterminant.
+12
+
+Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
+
+19
 
 Art. 38a
 
@@ -1211,12 +1383,6 @@ publication, est perçu en sus.
 
 celui-ci a rendu nécessaire l'intervention de l'autorité ou a adopté un comportement téméraire ou
 abusif.
-
-12
-
-Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
-
-17
 
 Titre V
 Art. 39
@@ -1256,6 +1422,14 @@ le retrait de la qualité de responsable d'un HNM ou d'une PPS.
 
 faire l'objet d'une publication dans la Feuille des Avis Officiels, une fois exécutoire.
 
+12
+11
+
+Modifié par la loi du 11.12.2018 entrée en vigueur le 01.03.2019
+Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
+
+20
+
 Art. 40
 
 Fausses déclarations, contraventions
@@ -1281,12 +1455,6 @@ Dispositions transitoires de la loi modifiante du 07.11.2017[O]
 
 pour se mettre en conformité avec les dispositions les concernant.
 [O] Correspond à l'article 2 de la loi modifiante du 07.11.2017
-
-11
-
-Modifié par la loi du 07.11.2017 entrée en vigueur le 01.01.2018
-
-18
 
 Art. 41
 
@@ -1322,4 +1490,4 @@ Modifié par la loi du 08.12.2020 entrée en vigueur le 01.03.2021
 
 de l'entrée en
 
-19
+21
