@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/444"
 title: "Bundesgesetz vom 19. März 2010 über die Organisation der Strafbehörden des Bundes (Strafbehördenorganisationsgesetz, StBOG)"
 short: "StBOG"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/444/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2010-444-20210101-de-xml-5.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/444/20230701/de/xml/fedlex-data-admin-ch-eli-cc-2010-444-20230701-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die Organisation der Strafbehörden des Bundes
 
 (Strafbehördenorganisationsgesetz, StBOG)
 
-vom 19. März 2010 (Stand am 1. Januar 2021)
+vom 19. März 2010 (Stand am 1. Juli 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -711,18 +711,18 @@ Es gilt ein Gebührenrahmen von 200–100 000 Franken für jedes der folgenden V
 
 Die Kantone vollziehen die folgenden Strafen und Massnahmen, die von den Strafbehörden des Bundes angeordnet wurden:
 
-- a. gemeinnützige Arbeit;
+- a.[^49] …
 - b. Freiheitsstrafen;
 - c. therapeutische Massnahmen;
 - d. Verwahrung;
 - e. Geldstrafen;
 - f. Bussen;
 - g. Friedensbürgschaften;
-- g<sup>bis</sup>.[^49] Landesverweisungen;
-- h. Berufsverbote;
+- g<sup>bis</sup>.[^50] Landesverweisungen;
+- h.[^51] Tätigkeitsverbote, Kontakt- und Rayonverbote;
 - i. Fahrverbote.
 
-<sup>2</sup> Die Strafbehörde des Bundes bestimmt in Anwendung der Artikel 31–36 StPO[^50] im Entscheid, welcher Kanton für den Vollzug zuständig ist.
+<sup>2</sup> Die Strafbehörde des Bundes bestimmt in Anwendung der Artikel 31–36 StPO[^52] im Entscheid, welcher Kanton für den Vollzug zuständig ist.
 
 <sup>3</sup> Der zuständige Kanton erlässt die Verfügungen über den Vollzug.
 
@@ -755,7 +755,7 @@ Die Aufhebung und die Änderung bisherigen Rechts werden im Anhang geregelt.
 
 <sup>1</sup> Die Amtsdauer der Mitglieder der Bundesanwaltschaft, die vom Bundesrat nach bisherigem Recht gewählt worden sind, richtet sich nach bisherigem Recht.
 
-<sup>2</sup> Für die Zusammenarbeit zwischen dem Bundesstrafgericht und dem EFD gilt bis zum Abschluss der Vereinbarung nach Artikel 62 Absatz 3 sinngemäss die gestützt auf Artikel 25*a* Absatz 3 des Bundesgerichtsgesetzes vom 17. Juni 2005[^51] abgeschlossene Vereinbarung vom 6. Juli 2007[^52] zwischen dem Bundesgericht und dem Bundesrat über die Zusammenarbeit im Bereich der Infrastruktur.
+<sup>2</sup> Für die Zusammenarbeit zwischen dem Bundesstrafgericht und dem EFD gilt bis zum Abschluss der Vereinbarung nach Artikel 62 Absatz 3 sinngemäss die gestützt auf Artikel 25*a* Absatz 3 des Bundesgerichtsgesetzes vom 17. Juni 2005[^53] abgeschlossene Vereinbarung vom 6. Juli 2007[^54] zwischen dem Bundesgericht und dem Bundesrat über die Zusammenarbeit im Bereich der Infrastruktur.
 
 ###### Art. 79 Referendum und Inkrafttreten
 
@@ -763,7 +763,7 @@ Die Aufhebung und die Änderung bisherigen Rechts werden im Anhang geregelt.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Inkrafttreten: 1. Januar 2011[^53]
+Inkrafttreten: 1. Januar 2011[^55]
 
 Anhang
 
@@ -775,14 +775,14 @@ I
 
 Die nachstehenden Bundesgesetze werden aufgehoben:
 
-- 1. Bundesstrafgerichtsgesetz vom 4. Oktober 2002[^54];
-- 2. Bundesgesetz vom 21. Juni 2002[^55] über den Sitz des Bundesstrafgerichts und des Bundesverwaltungsgerichts.
+- 1. Bundesstrafgerichtsgesetz vom 4. Oktober 2002[^56];
+- 2. Bundesgesetz vom 21. Juni 2002[^57] über den Sitz des Bundesstrafgerichts und des Bundesverwaltungsgerichts.
 
 II
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-…[^56]
+…[^58]
 
 [^1]: SR 101
 [^2]: BBl 2008 8125
@@ -832,11 +832,13 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 [^46]: SR 172.010
 [^47]: SR 152.3
 [^48]: SR 312.0
-[^49]: Eingefügt durch Anhang Ziff. 4 des BG vom 20. März 2015 (Umsetzung von Art. 121 Abs. 3–6 BV über die Ausschaffung krimineller Ausländerinnen und Ausländer), in Kraft seit 1. Okt. 2016 (AS 2016 2329; BBl 2013 5975).
-[^50]: SR 312.0
-[^51]: SR 173.110
-[^52]: BBl 2007 5259
-[^53]: BRB vom 31. März 2010
-[^54]: [AS 2003 2133 2131 3543, 2006 1205 2197 4213, 2010 1881]
-[^55]: [AS 2003 2163, 2005 4603]
-[^56]: Die Änderungen können unter AS 2010 3267 konsultiert werden.
+[^49]: Aufgehoben durch Ziff. I 1 des BG vom 17. Dez. 2021 über die Anpassung des Nebenstrafrechts an das geänderte Sanktionenrecht, mit Wirkung seit 1. Juli 2023 (AS 2023 254; BBl 2018 2827).
+[^50]: Eingefügt durch Anhang Ziff. 4 des BG vom 20. März 2015 (Umsetzung von Art. 121 Abs. 3–6 BV über die Ausschaffung krimineller Ausländerinnen und Ausländer), in Kraft seit 1. Okt. 2016 (AS 2016 2329; BBl 2013 5975).
+[^51]: Fassung gemäss Ziff. I 1 des BG vom 17. Dez. 2021 über die Anpassung des Nebenstrafrechts an das geänderte Sanktionenrecht, in Kraft seit 1. Juli 2023 (AS 2023 254; BBl 2018 2827).
+[^52]: SR 312.0
+[^53]: SR 173.110
+[^54]: BBl 2007 5259
+[^55]: BRB vom 31. März 2010
+[^56]: [AS 2003 2133, 2131, 3543; 2006 1205, 2197, 4213; 2010 1881]
+[^57]: [AS 2003 2163; 2005 4603]
+[^58]: Die Änderungen können unter AS 2010 3267 konsultiert werden.
