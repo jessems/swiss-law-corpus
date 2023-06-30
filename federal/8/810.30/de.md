@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/617"
 title: "Bundesgesetz vom 30. September 2011 über die Forschung am Menschen (Humanforschungsgesetz, HFG)"
 short: "HFG"
 lang: "de"
-version: "2022-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/617/20221201/de/xml/fedlex-data-admin-ch-eli-cc-2013-617-20221201-de-xml-4.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/617/20230701/de/xml/fedlex-data-admin-ch-eli-cc-2013-617-20230701-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz*<br>*über die Forschung am Menschen
 
 (Humanforschungsgesetz, HFG)
 
-vom 30. September 2011 (Stand am 1. Dezember 2022)
+vom 30. September 2011 (Stand am 1. Juli 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -689,7 +689,7 @@ Sofern keine schwerere strafbare Handlung nach dem Strafgesetzbuch[^21] vorliegt
 - d. ein Forschungsprojekt durchführt, das eine Änderung von Eigenschaften des Embryos oder des Fötus ohne Bezug zu einer Krankheit zum Ziel hat (Art. 25);
 - e. Embryonen oder Föten aus Schwangerschaftsabbrüchen und Spontanaborten für ein Forschungsprojekt verwendet, bevor der Tod festgestellt worden ist (Art. 39 Abs. 3, 40 Abs. 2).
 
-<sup>2</sup> Wird die Tat gewerbsmässig begangen, so ist die Strafe Freiheitsstrafe bis zu drei Jahren; mit dieser ist eine Geldstrafe zu verbinden.
+<sup>2</sup> Wird die Tat gewerbsmässig begangen, so ist die Strafe Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe.[^24]
 
 <sup>3</sup> Wird die Tat fahrlässig begangen, so ist die Strafe Geldstrafe bis zu 180 Tagessätzen.
 
@@ -710,9 +710,9 @@ Mit Busse wird bestraft, wer vorsätzlich oder fahrlässig:
 
 <sup>1</sup> Die Verfolgung und Beurteilung strafbarer Handlungen sind Sache der Kantone.
 
-<sup>2</sup> Die Artikel 6 und 7 (Widerhandlungen in Geschäftsbetrieben) sowie 15 (Urkundenfälschung, Erschleichen einer falschen Beurkundung) des Bundesgesetzes vom 22. März 1974[^24] über das Verwaltungsstrafrecht sind anwendbar.
+<sup>2</sup> Die Artikel 6 und 7 (Widerhandlungen in Geschäftsbetrieben) sowie 15 (Urkundenfälschung, Erschleichen einer falschen Beurkundung) des Bundesgesetzes vom 22. März 1974[^25] über das Verwaltungsstrafrecht sind anwendbar.
 
-<sup>3</sup> Die zuständigen Behörden teilen dem BAG sämtliche Urteile mit, die nach Artikel 62 Absatz 1 Buchstaben b–c<sup>bis</sup> oder 63 Absatz 1 Buchstabe c aufgrund einer strafbaren Handlung mit dem menschlichen Körper oder dessen Teilen ergangen sind.[^25]
+<sup>3</sup> Die zuständigen Behörden teilen dem BAG sämtliche Urteile mit, die nach Artikel 62 Absatz 1 Buchstaben b–c<sup>bis</sup> oder 63 Absatz 1 Buchstabe c aufgrund einer strafbaren Handlung mit dem menschlichen Körper oder dessen Teilen ergangen sind.[^26]
 
 # 12. Kapitel: Schlussbestimmungen
 
@@ -749,7 +749,7 @@ Die Änderung bisherigen Rechts wird im Anhang geregelt.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 2014[^26]
+Datum des Inkrafttretens: 1. Januar 2014[^27]
 
 Anhang
 
@@ -759,7 +759,7 @@ Anhang
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-…[^27]
+…[^28]
 
 [^1]: SR 101
 [^2]: BBl 2009 8045
@@ -784,7 +784,8 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 [^21]: SR 311.0
 [^22]: Fassung gemäss Anhang Ziff. 2 des BB vom 19. Juni 2020 über die Genehmigung des Übereinkommens des Europarats gegen den Handel mit menschlichen Organen und über seine Umsetzung, in Kraft seit 1. Febr. 2021 (AS 2020 6567; BBl 2019 5971).
 [^23]: Eingefügt durch Anhang Ziff. 2 des BB vom 19. Juni 2020 über die Genehmigung des Übereinkommens des Europarats gegen den Handel mit menschlichen Organen und über seine Umsetzung, in Kraft seit 1. Febr. 2021 (AS 2020 6567; BBl 2019 5971).
-[^24]: SR 313.0
-[^25]: Eingefügt durch Anhang Ziff. 2 des BB vom 19. Juni 2020 über die Genehmigung des Übereinkommens des Europarats gegen den Handel mit menschlichen Organen und über seine Umsetzung, in Kraft seit 1. Febr. 2021 (AS 2020 6567; BBl 2019 5971).
-[^26]: BRB vom 20. Sept. 2013
-[^27]: Die Änd. können unter AS 2013 3215 konsultiert werden.
+[^24]: Fassung gemäss Ziff. I 27 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^25]: SR 313.0
+[^26]: Eingefügt durch Anhang Ziff. 2 des BB vom 19. Juni 2020 über die Genehmigung des Übereinkommens des Europarats gegen den Handel mit menschlichen Organen und über seine Umsetzung, in Kraft seit 1. Febr. 2021 (AS 2020 6567; BBl 2019 5971).
+[^27]: BRB vom 20. Sept. 2013
+[^28]: Die Änd. können unter AS 2013 3215 konsultiert werden.
