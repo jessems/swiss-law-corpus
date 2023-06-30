@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798"
 title: "Bundesgesetz vom 9. Oktober 1992 über das Urheberrecht und verwandte Schutzrechte (Urheberrechtsgesetz, URG)"
 short: "URG"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1993-1798_1798_1798-20220101-de-xml-5.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798/20230701/de/xml/fedlex-data-admin-ch-eli-cc-1993-1798_1798_1798-20230701-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über das Urheberrecht und verwandte Schutzrechte
 
 (Urheberrechtsgesetz, URG)
 
-vom 9. Oktober 1992 (Stand am 1. Januar 2022)
+vom 9. Oktober 1992 (Stand am 1. Juli 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -907,7 +907,7 @@ Auf Antrag der in ihren Rechten verletzten Person wird mit Freiheitsstrafe bis z
 - k.[^68] sich weigert, der zuständigen Behörde Herkunft und Menge der in seinem Besitz befindlichen Gegenstände, die widerrechtlich hergestellt oder in Verkehr gebracht worden sind, anzugeben und Adressaten sowie Ausmass einer Weitergabe an gewerbliche Abnehmer und Abnehmerinnen zu nennen;
 - l. ein Computerprogramm vermietet.
 
-<sup>2</sup> Wer eine Tat nach Absatz 1 gewerbsmässig begangen hat, wird von Amtes wegen verfolgt. Die Strafe ist Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe. Mit der Freiheitsstrafe ist eine Geldstrafe zu verbinden.[^69]
+<sup>2</sup> Wer eine Tat nach Absatz 1 gewerbsmässig begangen hat, wird von Amtes wegen verfolgt. Die Strafe ist Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe. …[^69] [^70]
 
 ###### Art. 68 Unterlassung der Quellenangabe
 
@@ -917,24 +917,24 @@ Wer es vorsätzlich unterlässt, in den gesetzlich vorgesehenen Fällen (Art. 25
 
 <sup>1</sup>
 
-Auf Antrag der in ihren Rechten verletzten Person wird mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft, wer vorsätzlich und unrechtmässig:[^70]
+Auf Antrag der in ihren Rechten verletzten Person wird mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft, wer vorsätzlich und unrechtmässig:[^71]
 
 - a. eine Werkdarbietung durch Radio, Fernsehen oder ähnliche Verfahren, auch über Leitungen, sendet;
 - b. eine Werkdarbietung auf Ton‑, Tonbild- oder Datenträger aufnimmt;
 - c. Vervielfältigungsexemplare einer Werkdarbietung anbietet, veräussert oder sonst wie verbreitet;
 - d. eine gesendete Werkdarbietung mittels technischer Einrichtungen, deren Träger nicht das ursprüngliche Sendeunternehmen ist, weitersendet;
-- e.[^71] eine zugänglich gemachte, gesendete oder weitergesendete Werkdarbietung wahrnehmbar macht;
-- e<sup>bis</sup>.[^72] eine Werkdarbietung unter einem falschen oder einem anderen als dem vom ausübenden Künstler oder von der ausübenden Künstlerin bestimmten Künstlernamen verwendet;
-- e<sup>ter</sup>.[^73] eine Werkdarbietung, einen Ton- oder Tonbildträger oder eine Sendung mit irgendwelchen Mitteln so zugänglich macht, dass Personen von Orten und zu Zeiten ihrer Wahl dazu Zugang haben;
+- e.[^72] eine zugänglich gemachte, gesendete oder weitergesendete Werkdarbietung wahrnehmbar macht;
+- e<sup>bis</sup>.[^73] eine Werkdarbietung unter einem falschen oder einem anderen als dem vom ausübenden Künstler oder von der ausübenden Künstlerin bestimmten Künstlernamen verwendet;
+- e<sup>ter</sup>.[^74] eine Werkdarbietung, einen Ton- oder Tonbildträger oder eine Sendung mit irgendwelchen Mitteln so zugänglich macht, dass Personen von Orten und zu Zeiten ihrer Wahl dazu Zugang haben;
 - f. einen Ton- oder Tonbildträger vervielfältigt, die Vervielfältigungsexemplare anbietet, veräussert oder sonst wie verbreitet;
 - g. eine Sendung weitersendet;
 - h. eine Sendung auf Ton‑, Tonbild- oder Datenträger aufnimmt;
 - i. eine auf Ton‑, Tonbild- oder Datenträger festgelegte Sendung vervielfältigt oder solche Vervielfältigungsexemplare verbreitet;
-- k.[^74] sich weigert, der zuständigen Behörde Herkunft und Menge der in seinem Besitz befindlichen Träger einer nach Artikel 33, 36 oder 37 geschützten Leistung, die widerrechtlich hergestellt oder in Verkehr gebracht worden sind, anzugeben und Adressaten sowie Ausmass einer Weitergabe an gewerbliche Abnehmer und Abnehmerinnen zu nennen.
+- k.[^75] sich weigert, der zuständigen Behörde Herkunft und Menge der in seinem Besitz befindlichen Träger einer nach Artikel 33, 36 oder 37 geschützten Leistung, die widerrechtlich hergestellt oder in Verkehr gebracht worden sind, anzugeben und Adressaten sowie Ausmass einer Weitergabe an gewerbliche Abnehmer und Abnehmerinnen zu nennen.
 
-<sup>2</sup> Wer eine Tat nach Absatz 1 gewerbsmässig begangen hat, wird von Amtes wegen verfolgt. Die Strafe ist Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe. Mit der Freiheitsstrafe ist eine Geldstrafe zu verbinden.[^75]
+<sup>2</sup> Wer eine Tat nach Absatz 1 gewerbsmässig begangen hat, wird von Amtes wegen verfolgt. Die Strafe ist Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe. …[^76] [^77]
 
-###### Art. 69a[^76] Verletzung des Schutzes von technischen Massnahmen und <br>von Informationen für die Wahrnehmung von Rechten
+###### Art. 69a[^78] Verletzung des Schutzes von technischen Massnahmen und <br>von Informationen für die Wahrnehmung von Rechten
 
 <sup>1</sup>
 
@@ -953,25 +953,25 @@ Auf Antrag der in ihrem Schutz verletzten Person wird mit Busse bestraft, wer vo
 
 <sup>3</sup> Handlungen nach Absatz 1 Buchstaben c und d sind nur strafbar, wenn sie von einer Person vorgenommen werden, der bekannt ist oder den Umständen nach bekannt sein muss, dass sie damit die Verletzung eines Urheber- oder verwandten Schutzrechts veranlasst, ermöglicht, erleichtert oder verschleiert.
 
-###### Art. 70[^77] Unerlaubte Geltendmachung von Rechten
+###### Art. 70[^79] Unerlaubte Geltendmachung von Rechten
 
 Wer ohne erforderliche Bewilligung (Art. 41) Urheber- oder verwandte Schutzrechte geltend macht, deren Verwertung der Bundesaufsicht unterstellt ist (Art. 40), wird mit Busse bestraft.
 
 ###### Art. 71 Widerhandlungen in Geschäftsbetrieben
 
-Für Widerhandlungen in Geschäftsbetrieben, durch Beauftragte und dergleichen sind die Artikel 6 und 7 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^78] anwendbar.
+Für Widerhandlungen in Geschäftsbetrieben, durch Beauftragte und dergleichen sind die Artikel 6 und 7 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^80] anwendbar.
 
-###### Art. 72[^79] Einziehung im Strafverfahren
+###### Art. 72[^81] Einziehung im Strafverfahren
 
-Ausgeführte Werke der Baukunst können nicht nach Artikel 69 des Strafgesetzbuches[^80] eingezogen werden.
+Ausgeführte Werke der Baukunst können nicht nach Artikel 69 des Strafgesetzbuches[^82] eingezogen werden.
 
 ###### Art. 73 Strafverfolgung
 
 <sup>1</sup> Die Strafverfolgung ist Sache der Kantone.
 
-<sup>2</sup> Widerhandlungen nach Artikel 70 werden vom IGE nach dem Verwaltungsstrafrechtsgesetz vom 22. März 1974[^81] verfolgt und beurteilt.
+<sup>2</sup> Widerhandlungen nach Artikel 70 werden vom IGE nach dem Verwaltungsstrafrechtsgesetz vom 22. März 1974[^83] verfolgt und beurteilt.
 
-## 3. Kapitel:[^82] Beschwerde an das Bundesverwaltungsgericht
+## 3. Kapitel:[^84] Beschwerde an das Bundesverwaltungsgericht
 
 ###### Art. 74
 
@@ -979,38 +979,38 @@ Ausgeführte Werke der Baukunst können nicht nach Artikel 69 des Strafgesetzbuc
 
 <sup>2</sup>
 
-Das Beschwerdeverfahren vor dem Bundesverwaltungsgericht richtet sich nach dem Verwaltungsgerichtsgesetz vom 17. Juni 2005[^83] und dem Verwaltungsverfahrensgesetz vom 20. Dezember 1968[^84] (VwVG). Vorbehalten bleiben folgende Ausnahmen:
+Das Beschwerdeverfahren vor dem Bundesverwaltungsgericht richtet sich nach dem Verwaltungsgerichtsgesetz vom 17. Juni 2005[^85] und dem Verwaltungsverfahrensgesetz vom 20. Dezember 1968[^86] (VwVG). Vorbehalten bleiben folgende Ausnahmen:
 
 - a. Beschwerden gegen Verfügungen der Schiedskommission haben keine aufschiebende Wirkung; eine Erteilung der aufschiebenden Wirkung im Einzelfall ist ausgeschlossen.
 - b. Artikel 53 VwVG ist nicht anwendbar.
 - c. Zur Einreichung einer Vernehmlassung setzt das Bundesverwaltungsgericht eine Frist von höchstens 30 Tagen; diese kann nicht erstreckt werden.
-- d. Ein weiterer Schriftenwechsel nach Artikel 57 Absatz 2 VwVG findet in der Regel nicht statt.[^85]
+- d. Ein weiterer Schriftenwechsel nach Artikel 57 Absatz 2 VwVG findet in der Regel nicht statt.[^87]
 
-## 4. Kapitel: Hilfeleistung des Bundesamtes für Zoll und Grenzsicherheit[^86]
+## 4. Kapitel: Hilfeleistung des Bundesamtes für Zoll und Grenzsicherheit[^88]
 
-###### Art. 75[^87] Anzeige verdächtiger Waren
+###### Art. 75[^89] Anzeige verdächtiger Waren
 
-<sup>1</sup> Das Bundesamt für Zoll und Grenzsicherheit (BAZG) ist ermächtigt, die Inhaber und Inhaberinnen der Urheber- oder der verwandten Schutzrechte sowie die zugelassenen Verwertungsgesellschaften zu benachrichtigen, wenn der Verdacht besteht, dass die Ein-, Aus- oder Durchfuhr von Waren bevorsteht, deren Verbreitung gegen die in der Schweiz geltende Gesetzgebung über das Urheberrecht oder die verwandten Schutzrechte verstösst.[^88]
+<sup>1</sup> Das Bundesamt für Zoll und Grenzsicherheit (BAZG) ist ermächtigt, die Inhaber und Inhaberinnen der Urheber- oder der verwandten Schutzrechte sowie die zugelassenen Verwertungsgesellschaften zu benachrichtigen, wenn der Verdacht besteht, dass die Ein-, Aus- oder Durchfuhr von Waren bevorsteht, deren Verbreitung gegen die in der Schweiz geltende Gesetzgebung über das Urheberrecht oder die verwandten Schutzrechte verstösst.[^90]
 
-<sup>2</sup> In diesem Fall ist das BAZG[^89] ermächtigt, die Waren während drei Werktagen zurückzubehalten, damit die antragsberechtigten Personen einen Antrag nach Artikel 76 Absatz 1 stellen können.
+<sup>2</sup> In diesem Fall ist das BAZG[^91] ermächtigt, die Waren während drei Werktagen zurückzubehalten, damit die antragsberechtigten Personen einen Antrag nach Artikel 76 Absatz 1 stellen können.
 
 ###### Art. 76 Antrag auf Hilfeleistung
 
-<sup>1</sup> Haben Inhaber oder Inhaberinnen beziehungsweise klageberechtigte Lizenznehmer oder Lizenznehmerinnen von Urheber- oder von verwandten Schutzrechten oder eine zugelassene Verwertungsgesellschaft konkrete Anhaltspunkte dafür, dass das Verbringen ins schweizerische Zollgebiet oder aus dem schweizerischen Zollgebiet von Waren bevorsteht, deren Verbreitung gegen die in der Schweiz geltende Gesetzgebung über das Urheberrecht oder die verwandten Schutzrechte verstösst, so können sie beim BAZG schriftlich beantragen, die Freigabe der Waren zu verweigern.[^90]
+<sup>1</sup> Haben Inhaber oder Inhaberinnen beziehungsweise klageberechtigte Lizenznehmer oder Lizenznehmerinnen von Urheber- oder von verwandten Schutzrechten oder eine zugelassene Verwertungsgesellschaft konkrete Anhaltspunkte dafür, dass das Verbringen ins schweizerische Zollgebiet oder aus dem schweizerischen Zollgebiet von Waren bevorsteht, deren Verbreitung gegen die in der Schweiz geltende Gesetzgebung über das Urheberrecht oder die verwandten Schutzrechte verstösst, so können sie beim BAZG schriftlich beantragen, die Freigabe der Waren zu verweigern.[^92]
 
 <sup>2</sup> Die Antragsteller haben alle ihnen greifbaren zweckdienlichen Angaben zu machen, welche das BAZG benötigt, um über den Antrag entscheiden zu können. Sie übergeben ihm namentlich eine genaue Beschreibung der Waren.
 
-<sup>3</sup> Das BAZG entscheidet endgültig über den Antrag. Es kann eine Gebühr zur Deckung der Verwaltungskosten erheben.[^91]
+<sup>3</sup> Das BAZG entscheidet endgültig über den Antrag. Es kann eine Gebühr zur Deckung der Verwaltungskosten erheben.[^93]
 
-###### Art. 77[^92] Zurückbehalten von Waren
+###### Art. 77[^94] Zurückbehalten von Waren
 
-<sup>1</sup> Hat das BAZG aufgrund eines Antrags nach Artikel 76 Absatz 1 den begründeten Verdacht, dass das Verbringen ins schweizerische Zollgebiet oder aus dem schweizerischen Zollgebiet von Waren gegen die in der Schweiz geltende Gesetzgebung über das Urheberrecht oder die verwandten Schutzrechte verstösst, so teilt es dies einerseits dem Antragsteller oder der Antragstellerin und andererseits dem Anmelder, Besitzer oder Eigentümer beziehungsweise der Anmelderin, Besitzerin oder Eigentümerin der Ware mit.[^93]
+<sup>1</sup> Hat das BAZG aufgrund eines Antrags nach Artikel 76 Absatz 1 den begründeten Verdacht, dass das Verbringen ins schweizerische Zollgebiet oder aus dem schweizerischen Zollgebiet von Waren gegen die in der Schweiz geltende Gesetzgebung über das Urheberrecht oder die verwandten Schutzrechte verstösst, so teilt es dies einerseits dem Antragsteller oder der Antragstellerin und andererseits dem Anmelder, Besitzer oder Eigentümer beziehungsweise der Anmelderin, Besitzerin oder Eigentümerin der Ware mit.[^95]
 
 <sup>2</sup> Das BAZG behält die Ware bis höchstens zehn Werktage vom Zeitpunkt der Mitteilung nach Absatz 1 an zurück, damit der Antragsteller oder die Antragstellerin vorsorgliche Massnahmen erwirken kann.
 
 <sup>3</sup> In begründeten Fällen kann es die Ware während höchstens zehn weiteren Werktagen zurückbehalten.
 
-###### Art. 77a[^94] Proben oder Muster
+###### Art. 77a[^96] Proben oder Muster
 
 <sup>1</sup> Während des Zurückbehaltens der Ware ist das BAZG ermächtigt, dem Antragsteller oder der Antragstellerin auf Antrag Proben oder Muster zur Prüfung zu übergeben oder zuzusenden oder ihm oder ihr die Besichtigung der zurückbehaltenen Ware zu gestatten.
 
@@ -1018,7 +1018,7 @@ Das Beschwerdeverfahren vor dem Bundesverwaltungsgericht richtet sich nach dem V
 
 <sup>3</sup> Sie müssen nach erfolgter Prüfung, soweit sinnvoll, zurückgegeben werden. Verbleiben Proben oder Muster beim Antragsteller oder bei der Antragstellerin, so unterliegen sie den Bestimmungen der Zollgesetzgebung.
 
-###### Art. 77b[^95] Wahrung von Fabrikations- und Geschäftsgeheimnissen
+###### Art. 77b[^97] Wahrung von Fabrikations- und Geschäftsgeheimnissen
 
 <sup>1</sup> Gleichzeitig mit der Benachrichtigung nach Artikel 77 Absatz 1 informiert das BAZG den Anmelder, Besitzer oder Eigentümer beziehungsweise die Anmelderin, Besitzerin oder Eigentümerin der Ware über die mögliche Übergabe von Proben oder Mustern beziehungsweise die Besichtigungsmöglichkeit nach Artikel 77*a* Absatz 1.
 
@@ -1026,7 +1026,7 @@ Das Beschwerdeverfahren vor dem Bundesverwaltungsgericht richtet sich nach dem V
 
 <sup>3</sup> Das BAZG kann auf begründeten Antrag des Anmelders, Besitzers oder Eigentümers beziehungsweise der Anmelderin, Besitzerin oder Eigentümerin die Übergabe von Proben oder Mustern verweigern.
 
-###### Art. 77c[^96] Antrag auf Vernichtung der Ware
+###### Art. 77c[^98] Antrag auf Vernichtung der Ware
 
 <sup>1</sup> Zusammen mit dem Antrag nach Artikel 76 Absatz 1 kann der Antragsteller oder die Antragstellerin beim BAZG schriftlich beantragen, die Ware zu vernichten.
 
@@ -1034,35 +1034,35 @@ Das Beschwerdeverfahren vor dem Bundesverwaltungsgericht richtet sich nach dem V
 
 <sup>3</sup> Der Antrag auf Vernichtung führt nicht dazu, dass die Fristen nach Artikel 77 Absätze 2 und 3 zur Erwirkung vorsorglicher Massnahmen verlängert werden.
 
-###### Art. 77d[^97] Zustimmung
+###### Art. 77d[^99] Zustimmung
 
 <sup>1</sup> Für die Vernichtung der Ware ist die Zustimmung des Anmelders, Besitzers oder Eigentümers beziehungsweise der Anmelderin, Besitzerin oder Eigentümerin erforderlich.
 
 <sup>2</sup> Die Zustimmung gilt als erteilt, wenn der Anmelder, Besitzer oder Eigentümer beziehungsweise die Anmelderin, Besitzerin oder Eigentümerin die Vernichtung nicht innerhalb der Fristen nach Artikel 77 Absätze 2 und 3 ausdrücklich ablehnt.
 
-###### Art. 77e[^98] Beweismittel
+###### Art. 77e[^100] Beweismittel
 
 Vor der Vernichtung der Ware entnimmt das BAZG Proben oder Muster und bewahrt sie als Beweismittel auf für allfällige Klagen auf Schadenersatz.
 
-###### Art. 77f[^99] Schadenersatz
+###### Art. 77f[^101] Schadenersatz
 
 <sup>1</sup> Erweist sich die Vernichtung der Ware als unbegründet, so haftet ausschliesslich der Antragsteller oder die Antragstellerin für den entstandenen Schaden.
 
 <sup>2</sup> Hat der Anmelder, Besitzer oder Eigentümer beziehungsweise die Anmelderin, Besitzerin oder Eigentümerin der Vernichtung schriftlich zugestimmt, so entstehen gegenüber dem Antragsteller oder der Antragstellerin auch dann keine Ansprüche auf Schadenersatz, wenn sich die Vernichtung später als unbegründet erweist.
 
-###### Art. 77g[^100] Kosten
+###### Art. 77g[^102] Kosten
 
 <sup>1</sup> Die Vernichtung der Ware erfolgt auf Kosten des Antragstellers oder der Antragstellerin.
 
 <sup>2</sup> Über die Kosten für die Entnahme und Aufbewahrung von Proben oder Mustern nach Artikel 77*e* entscheidet das Gericht im Zusammenhang mit der Beurteilung der Schadenersatzansprüche nach Artikel 77*f* Absatz 1.
 
-###### Art. 77h[^101] Haftungserklärung und Schadenersatz
+###### Art. 77h[^103] Haftungserklärung und Schadenersatz
 
 <sup>1</sup> Ist durch das Zurückbehalten der Ware ein Schaden zu befürchten, so kann das BAZG das Zurückbehalten davon abhängig machen, dass der Antragsteller oder die Antragstellerin ihm eine Haftungserklärung abgibt. An deren Stelle kann das BAZG vom Antragsteller oder von der Antragstellerin in begründeten Fällen eine angemessene Sicherheitsleistung verlangen.
 
 <sup>2</sup> Der Antragsteller oder die Antragstellerin muss den Schaden, der durch das Zurückbehalten der Ware und die Entnahme von Proben oder Mustern entstanden ist, ersetzen, wenn vorsorgliche Massnahmen nicht angeordnet werden oder sich als unbegründet erweisen.
 
-# 5a. Titel:[^102] Bearbeitung von Personendaten zum Zweck der Strafantragsstellung oder der Strafanzeigeerstattung
+# 5a. Titel:[^104] Bearbeitung von Personendaten zum Zweck der Strafantragsstellung oder der Strafanzeigeerstattung
 
 ###### Art. 77i
 
@@ -1084,8 +1084,8 @@ Der Bundesrat erlässt die Ausführungsbestimmungen.
 
 Es werden aufgehoben:
 
-- a. das Bundesgesetz vom 7. Dezember 1922[^103] betreffend das Urheberrecht an Werken der Literatur und Kunst;
-- b. das Bundesgesetz vom 25. September 1940[^104] betreffend die Verwertung von Urheberrechten.
+- a. das Bundesgesetz vom 7. Dezember 1922[^105] betreffend das Urheberrecht an Werken der Literatur und Kunst;
+- b. das Bundesgesetz vom 25. September 1940[^106] betreffend die Verwertung von Urheberrechten.
 
 ## 2. Kapitel: Übergangsbestimmungen
 
@@ -1101,15 +1101,15 @@ Es werden aufgehoben:
 
 <sup>2</sup> Soweit nichts anderes vereinbart ist, sind diese Verträge nicht anwendbar auf Rechte, die erst durch dieses Gesetz geschaffen werden.
 
-<sup>3</sup> Die Artikel 13*a* und 35*a* sind nicht anwendbar auf Verträge, die vor Inkrafttreten der Änderung vom 27. September 2019 abgeschlossen wurden.[^105]
+<sup>3</sup> Die Artikel 13*a* und 35*a* sind nicht anwendbar auf Verträge, die vor Inkrafttreten der Änderung vom 27. September 2019 abgeschlossen wurden.[^107]
 
-###### Art. 81a[^106] Klagebefugnis von Lizenznehmern
+###### Art. 81a[^108] Klagebefugnis von Lizenznehmern
 
 Die Artikel 62 Absatz 3 und 65 Absatz 5 sind nur auf Lizenzverträge anwendbar, die nach Inkrafttreten der Änderung vom 22. Juni 2007 dieses Gesetzes abgeschlossen oder bestätigt worden sind.
 
 ###### Art. 82 Bewilligungen für die Verwertung von Urheberrechten
 
-Die nach dem Bundesgesetz vom 25. September 1940[^107] betreffend die Verwertung von Urheberrechten zugelassenen Verwertungsgesellschaften müssen innert sechs Monaten nach Inkrafttreten dieses Gesetzes um eine neue Bewilligung (Art. 41) nachsuchen.
+Die nach dem Bundesgesetz vom 25. September 1940[^109] betreffend die Verwertung von Urheberrechten zugelassenen Verwertungsgesellschaften müssen innert sechs Monaten nach Inkrafttreten dieses Gesetzes um eine neue Bewilligung (Art. 41) nachsuchen.
 
 ###### Art. 83 Tarife
 
@@ -1125,7 +1125,7 @@ Die nach dem Bundesgesetz vom 25. September 1940[^107] betreffend die Verwertung
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:[^108] 1. Juli 1993 <br>Art. 74 Abs. 1: 1. Januar 1994.
+Datum des Inkrafttretens:[^110] 1. Juli 1993 <br>Art. 74 Abs. 1: 1. Januar 1994.
 
 [^1]: SR 101
 [^2]: Fassung gemäss Anhang Ziff. 3 des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
@@ -1195,43 +1195,45 @@ Datum des Inkrafttretens:[^108] 1. Juli 1993 <br>Art. 74 Abs. 1: 1. Januar 1994.
 [^66]: Eingefügt durch Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008 (AS 2008 2497; BBl 2006 3389).
 [^67]: Fassung gemäss Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008 (AS 2008 2497; BBl 2006 3389).
 [^68]: Fassung gemäss Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^69]: Fassung gemäss Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008 (AS 2008 2497; BBl 2006 3389).
+[^69]: Dritter Satz aufgehoben durch Ziff. I 4 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, mit Wirkung seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
 [^70]: Fassung gemäss Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008 (AS 2008 2497; BBl 2006 3389).
 [^71]: Fassung gemäss Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008 (AS 2008 2497; BBl 2006 3389).
-[^72]: Eingefügt durch Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008 (AS 2008 2497; BBl 2006 3389).
+[^72]: Fassung gemäss Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008 (AS 2008 2497; BBl 2006 3389).
 [^73]: Eingefügt durch Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008 (AS 2008 2497; BBl 2006 3389).
-[^74]: Fassung gemäss Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^75]: Fassung gemäss Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008 (AS 2008 2497; BBl 2006 3389).
-[^76]: Eingefügt durch Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008 (AS 2008 2497; BBl 2006 3389).
-[^77]: Fassung gemäss Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^78]: SR 313.0
+[^74]: Eingefügt durch Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008 (AS 2008 2497; BBl 2006 3389).
+[^75]: Fassung gemäss Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^76]: Dritter Satz aufgehoben durch Ziff. I 4 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, mit Wirkung seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^77]: Fassung gemäss Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008 (AS 2008 2497; BBl 2006 3389).
+[^78]: Eingefügt durch Art. 2 des BB vom 5. Okt. 2007, in Kraft seit 1. Juli 2008 (AS 2008 2497; BBl 2006 3389).
 [^79]: Fassung gemäss Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^80]: SR 311.0
-[^81]: SR 313.0
-[^82]: Fassung gemäss Anhang Ziff. 19 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^83]: SR 173.32
-[^84]: SR 172.021
-[^85]: Fassung gemäss Ziff. I des BG vom 27. Sept. 2019, in Kraft seit 1. April 2020 (AS 2020 1003; BBl 2018 591).
-[^86]: Fassung gemäss Ziff. I 1 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
-[^87]: Fassung gemäss Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^80]: SR 313.0
+[^81]: Fassung gemäss Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^82]: SR 311.0
+[^83]: SR 313.0
+[^84]: Fassung gemäss Anhang Ziff. 19 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^85]: SR 173.32
+[^86]: SR 172.021
+[^87]: Fassung gemäss Ziff. I des BG vom 27. Sept. 2019, in Kraft seit 1. April 2020 (AS 2020 1003; BBl 2018 591).
 [^88]: Fassung gemäss Ziff. I 1 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
-[^89]: Ausdruck gemäss Ziff. I 1 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^90]: Fassung gemäss Anhang Ziff. 3 des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
-[^91]: Fassung gemäss Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^92]: Fassung gemäss Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^93]: Fassung gemäss Anhang Ziff. 3 des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
-[^94]: Eingefügt durch Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^95]: Eingefügt durch Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^89]: Fassung gemäss Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^90]: Fassung gemäss Ziff. I 1 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^91]: Ausdruck gemäss Ziff. I 1 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^92]: Fassung gemäss Anhang Ziff. 3 des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
+[^93]: Fassung gemäss Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^94]: Fassung gemäss Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^95]: Fassung gemäss Anhang Ziff. 3 des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
 [^96]: Eingefügt durch Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
 [^97]: Eingefügt durch Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
 [^98]: Eingefügt durch Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
 [^99]: Eingefügt durch Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
 [^100]: Eingefügt durch Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
 [^101]: Eingefügt durch Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^102]: Eingefügt durch Ziff. I des BG vom 27. Sept. 2019, in Kraft seit 1. April 2020 (AS 2020 1003; BBl 2018 591).
-[^103]: [BS 2 817; AS 1955 855]
-[^104]: [BS 2 834]
-[^105]: Eingefügt durch Ziff. I des BG vom 27. Sept. 2019, in Kraft seit 1. April 2020 (AS 2020 1003; BBl 2018 591).
-[^106]: Eingefügt durch Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^107]: [BS 2 834]
-[^108]: BRB vom 26. April 1993
+[^102]: Eingefügt durch Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^103]: Eingefügt durch Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^104]: Eingefügt durch Ziff. I des BG vom 27. Sept. 2019, in Kraft seit 1. April 2020 (AS 2020 1003; BBl 2018 591).
+[^105]: [BS 2 817; AS 1955 855]
+[^106]: [BS 2 834]
+[^107]: Eingefügt durch Ziff. I des BG vom 27. Sept. 2019, in Kraft seit 1. April 2020 (AS 2020 1003; BBl 2018 591).
+[^108]: Eingefügt durch Anhang Ziff. 1 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^109]: [BS 2 834]
+[^110]: BRB vom 26. April 1993

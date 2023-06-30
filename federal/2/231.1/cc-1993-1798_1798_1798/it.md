@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798"
 title: "Legge federale del 9 ottobre 1992 sul diritto d'autore e sui diritti di protezione affini (Legge sul diritto d'autore, LDA)"
 short: "LDA"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1993-1798_1798_1798-20220101-it-xml-5.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798/20230701/it/xml/fedlex-data-admin-ch-eli-cc-1993-1798_1798_1798-20230701-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sul diritto d’autore e sui diritti di protezione affini
 
 (Legge sul diritto d’autore, LDA)
 
-del 9 ottobre 1992 (Stato 1° gennaio 2022)
+del 9 ottobre 1992 (Stato 1° luglio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -909,7 +909,7 @@ A querela della parte lesa, è punito con una pena detentiva fino a un anno o co
 - k.[^68] si rifiuta d’indicare all’autorità competente la provenienza e la quantità degli oggetti in suo possesso illecitamente fabbricati o immessi sul mercato, nonché i destinatari e l’entità delle loro ulteriori forniture ad acquirenti commerciali;
 - l. dà in locazione un programma per computer.
 
-<sup>2</sup> Se l’autore dell’infrazione ha agito per mestiere, si procede d’ufficio. La pena è una pena detentiva fino a cinque anni o una pena pecuniaria. Con la pena detentiva è cumulata una pena pecuniaria.[^69]
+<sup>2</sup> Se l’autore dell’infrazione ha agito per mestiere, si procede d’ufficio. La pena è una pena detentiva fino a cinque anni o una pena pecuniaria. ...[^69] [^70]
 
 ###### Art. 68 Omissione dell’indicazione della fonte
 
@@ -919,24 +919,24 @@ Chiunque, nei casi previsti dalla legge (art. 25 e 28), omette intenzionalmente 
 
 <sup>1</sup>
 
-A querela della parte lesa, è punito con una pena detentiva fino a un anno o con una pena pecuniaria chiunque intenzionalmente e illecitamente:[^70]
+A querela della parte lesa, è punito con una pena detentiva fino a un anno o con una pena pecuniaria chiunque intenzionalmente e illecitamente:[^71]
 
 - a. diffonde la prestazione di un artista interprete (prestazione) per radio, televisione o procedimenti analoghi, anche mediante circuiti;
 - b. registra una prestazione su supporti audio o audiovisivi o su un supporto di dati;
 - c. offre al pubblico, aliena o mette altrimenti in circolazione esemplari riprodotti di una prestazione;
 - d. ritrasmette la prestazione con impianti tecnici il cui titolare non è l’organismo di diffusione d’origine;
-- e.[^71] fa vedere o udire una prestazione messa a disposizione, diffusa o ritrasmessa;
-- e<sup>bis</sup>.[^72] utilizza una prestazione sotto falso nome o sotto un nome diverso dal nome d’arte scelto dall’artista interprete;
-- e<sup>ter</sup>.[^73] mette a disposizione mediante un procedimento qualsiasi una prestazione, un supporto audio o audiovisivo o un’emissione in modo tale che chiunque possa accedervi dal luogo e nel momento di sua scelta;
+- e.[^72] fa vedere o udire una prestazione messa a disposizione, diffusa o ritrasmessa;
+- e<sup>bis</sup>.[^73] utilizza una prestazione sotto falso nome o sotto un nome diverso dal nome d’arte scelto dall’artista interprete;
+- e<sup>ter</sup>.[^74] mette a disposizione mediante un procedimento qualsiasi una prestazione, un supporto audio o audiovisivo o un’emissione in modo tale che chiunque possa accedervi dal luogo e nel momento di sua scelta;
 - f. riproduce un supporto audio o audiovisivo o offre al pubblico, aliena o mette altrimenti in circolazione gli esemplari riprodotti;
 - g. ritrasmette un’emissione;
 - h. registra un’emissione su supporti audio o audiovisivi o su un supporto di dati;
 - i. riproduce un’emissione registrata su un supporto audio o audiovisivo o su un supporto di dati o mette altrimenti in circolazione tali esemplari riprodotti;
-- k.[^74] rifiuta d’indicare all’autorità competente la provenienza e la quantità dei supporti in suo possesso sui quali è registrata una prestazione protetta ai sensi degli articoli 33, 36 o 37, illecitamente fabbricati o immessi sul mercato, nonché i destinatari e l’entità delle loro ulteriori forniture ad acquirenti commerciali.
+- k.[^75] rifiuta d’indicare all’autorità competente la provenienza e la quantità dei supporti in suo possesso sui quali è registrata una prestazione protetta ai sensi degli articoli 33, 36 o 37, illecitamente fabbricati o immessi sul mercato, nonché i destinatari e l’entità delle loro ulteriori forniture ad acquirenti commerciali.
 
-<sup>2</sup> Se l’autore dell’infrazione ha agito per mestiere, si procede d’ufficio. La pena è una pena detentiva fino a cinque anni o una pena pecuniaria. Con la pena detentiva è cumulata una pena pecuniaria.[^75]
+<sup>2</sup> Se l’autore dell’infrazione ha agito per mestiere, si procede d’ufficio. La pena è una pena detentiva fino a cinque anni o una pena pecuniaria. ...[^76] [^77]
 
-###### Art. 69a[^76] Violazione della protezione dei provvedimenti tecnici<br>e delle informazioni sulla gestione dei diritti
+###### Art. 69a[^78] Violazione della protezione dei provvedimenti tecnici<br>e delle informazioni sulla gestione dei diritti
 
 <sup>1</sup>
 
@@ -955,25 +955,25 @@ A querela della parte lesa, è punito con la multa chiunque intenzionalmente e i
 
 <sup>3</sup> Gli atti di cui al capoverso 1 lettere c e d sono punibili solo se sono compiuti da una persona che sa o che, secondo le circostanze, è tenuta a sapere che in tal modo commette, rende possibile, facilita o dissimula la violazione di un diritto d’autore o di un diritto di protezione affine.
 
-###### Art. 70[^77] Esercizio illecito di diritti
+###### Art. 70[^79] Esercizio illecito di diritti
 
 Chiunque, senza essere titolare dell’autorizzazione richiesta (art. 41), fa valere diritti d’autore o diritti di protezione affini la cui gestione sottostà alla sorveglianza della Confederazione (art. 40) è punito con la multa.
 
 ###### Art. 71 Infrazioni commesse nell’azienda
 
-Gli articoli 6 e 7 della legge federale del 22 marzo 1974[^78] sul diritto penale amministrativo si applicano alle infrazioni commesse nell’azienda, da mandatari e simili.
+Gli articoli 6 e 7 della legge federale del 22 marzo 1974[^80] sul diritto penale amministrativo si applicano alle infrazioni commesse nell’azienda, da mandatari e simili.
 
-###### Art. 72[^79] Confisca nel procedimento penale
+###### Art. 72[^81] Confisca nel procedimento penale
 
-Le opere architettoniche realizzate non possono essere confiscate giusta l’articolo 69 del Codice penale[^80].
+Le opere architettoniche realizzate non possono essere confiscate giusta l’articolo 69 del Codice penale[^82].
 
 ###### Art. 73 Perseguimento penale
 
 <sup>1</sup> Il perseguimento penale spetta ai Cantoni.
 
-<sup>2</sup> Le infrazioni ai sensi dell’articolo 70 sono perseguite e giudicate dall’IPI conformemente alla legge federale del 22 marzo 1974[^81] sul diritto penale amministrativo.
+<sup>2</sup> Le infrazioni ai sensi dell’articolo 70 sono perseguite e giudicate dall’IPI conformemente alla legge federale del 22 marzo 1974[^83] sul diritto penale amministrativo.
 
-## Capitolo 3:[^82] Ricorso al Tribunale amministrativo federale
+## Capitolo 3:[^84] Ricorso al Tribunale amministrativo federale
 
 ###### Art. 74
 
@@ -981,38 +981,38 @@ Le opere architettoniche realizzate non possono essere confiscate giusta l’art
 
 <sup>2</sup>
 
-La procedura di ricorso dinanzi al Tribunale amministrativo federale è retta dalla legge del 17 giugno 2005[^83] sul Tribunale amministrativo federale e dalla legge federale del 20 dicembre 1968[^84] sulla procedura amministrativa (PA). Sono fatte salve le seguenti eccezioni:
+La procedura di ricorso dinanzi al Tribunale amministrativo federale è retta dalla legge del 17 giugno 2005[^85] sul Tribunale amministrativo federale e dalla legge federale del 20 dicembre 1968[^86] sulla procedura amministrativa (PA). Sono fatte salve le seguenti eccezioni:
 
 - a. i ricorsi contro le decisioni della Commissione arbitrale non hanno effetto sospensivo; è esclusa la concessione dell’effetto sospensivo nel singolo caso;
 - b. l’articolo 53 PA non è applicabile;
 - c. il termine fissato dal Tribunale amministrativo federale per presentare eventuali osservazioni è di 30 giorni al massimo; non può essere prorogato;
-- d. di norma non si procede a un ulteriore scambio di scritti secondo l’articolo 57 capoverso 2 PA.[^85]
+- d. di norma non si procede a un ulteriore scambio di scritti secondo l’articolo 57 capoverso 2 PA.[^87]
 
-## Capitolo 4: Intervento dell’Ufficio federale della dogana e della sicurezza dei confini[^86]
+## Capitolo 4: Intervento dell’Ufficio federale della dogana e della sicurezza dei confini[^88]
 
-###### Art. 75[^87] Denuncia di merci sospette
+###### Art. 75[^89] Denuncia di merci sospette
 
-<sup>1</sup> L’Ufficio federale della dogana e della sicurezza dei confini (UDSC) è autorizzato ad avvisare i titolari di diritti d’autore o di diritti di protezione affini nonché le società di gestione autorizzate, qualora vi sia il sospetto dell’imminente importazione, esportazione o transito di merci la cui messa in circolazione viola la legislazione in vigore in Svizzera in materia di diritto d’autore o di diritti di protezione affini.[^88]
+<sup>1</sup> L’Ufficio federale della dogana e della sicurezza dei confini (UDSC) è autorizzato ad avvisare i titolari di diritti d’autore o di diritti di protezione affini nonché le società di gestione autorizzate, qualora vi sia il sospetto dell’imminente importazione, esportazione o transito di merci la cui messa in circolazione viola la legislazione in vigore in Svizzera in materia di diritto d’autore o di diritti di protezione affini.[^90]
 
-<sup>2</sup> In tali casi, l’UDSC[^89] è autorizzato a trattenere le merci per tre giorni feriali, affinché le persone autorizzate possano presentare una domanda secondo l’articolo 76 capoverso 1.
+<sup>2</sup> In tali casi, l’UDSC[^91] è autorizzato a trattenere le merci per tre giorni feriali, affinché le persone autorizzate possano presentare una domanda secondo l’articolo 76 capoverso 1.
 
 ###### Art. 76 Domanda d’intervento
 
-<sup>1</sup> Se dispone di indizi concreti per ritenere imminente l’introduzione nel territorio doganale svizzero o l’asportazione dal territorio doganale svizzero di merci la cui messa in circolazione viola la legislazione in vigore in Svizzera in materia di diritto d’autore o diritti di protezione affini, il titolare di diritti d’autore o di diritti di protezione affini, il titolare di una licenza legittimato ad agire o una società di gestione autorizzata può chiedere per scritto all’UDSC di negare lo svincolo di tali merci.[^90]
+<sup>1</sup> Se dispone di indizi concreti per ritenere imminente l’introduzione nel territorio doganale svizzero o l’asportazione dal territorio doganale svizzero di merci la cui messa in circolazione viola la legislazione in vigore in Svizzera in materia di diritto d’autore o diritti di protezione affini, il titolare di diritti d’autore o di diritti di protezione affini, il titolare di una licenza legittimato ad agire o una società di gestione autorizzata può chiedere per scritto all’UDSC di negare lo svincolo di tali merci.[^92]
 
-<sup>2</sup> Il richiedente fornisce all’UDSC le indicazioni necessarie per decidere in merito alla richiesta. Gli rimette in particolare una descrizione precisa delle merci.[^91]
+<sup>2</sup> Il richiedente fornisce all’UDSC le indicazioni necessarie per decidere in merito alla richiesta. Gli rimette in particolare una descrizione precisa delle merci.[^93]
 
-<sup>3</sup> L’UDSC decide definitivamente sulla domanda. Può riscuotere un emolumento per coprire le spese amministrative.[^92]
+<sup>3</sup> L’UDSC decide definitivamente sulla domanda. Può riscuotere un emolumento per coprire le spese amministrative.[^94]
 
-###### Art. 77[^93] Ritenzione della merce
+###### Art. 77[^95] Ritenzione della merce
 
-<sup>1</sup> Se, in seguito a una domanda d’intervento ai sensi dell’articolo 76 capoverso 1, ha motivi fondati di sospettare che l’introduzione nel territorio doganale svizzero o l’asportazione dal territorio doganale svizzero di una determinata merce violi la legislazione in vigore in Svizzera in materia di diritto d’autore o diritti di protezione affini, l’UDSC lo comunica al richiedente nonché al dichiarante, al detentore o al proprietario di tale merce.[^94]
+<sup>1</sup> Se, in seguito a una domanda d’intervento ai sensi dell’articolo 76 capoverso 1, ha motivi fondati di sospettare che l’introduzione nel territorio doganale svizzero o l’asportazione dal territorio doganale svizzero di una determinata merce violi la legislazione in vigore in Svizzera in materia di diritto d’autore o diritti di protezione affini, l’UDSC lo comunica al richiedente nonché al dichiarante, al detentore o al proprietario di tale merce.[^96]
 
 <sup>2</sup> L’UDSC trattiene la merce al massimo per dieci giorni feriali dal momento della comunicazione secondo il capoverso 1, per consentire al richiedente di chiedere provvedimenti cautelari.
 
 <sup>3</sup> In casi motivati, può trattenere la merce per altri dieci giorni feriali al massimo.
 
-###### Art. 77a[^95] Campioni
+###### Art. 77a[^97] Campioni
 
 <sup>1</sup> Durante la ritenzione della merce, l’UDSC è abilitato, su domanda, a consegnare o inviare, per esame, campioni della merce al richiedente o a consentirgli di ispezionare la merce ritenuta.
 
@@ -1020,7 +1020,7 @@ La procedura di ricorso dinanzi al Tribunale amministrativo federale è retta da
 
 <sup>3</sup> Dopo l’esame, i campioni, sempre che ciò sia opportuno, devono essere restituiti. Se rimangono presso il richiedente, i campioni sottostanno alle disposizioni della legislazione doganale.
 
-###### Art. 77b[^96] Tutela dei segreti di fabbricazione e d’affari
+###### Art. 77b[^98] Tutela dei segreti di fabbricazione e d’affari
 
 <sup>1</sup> Contemporaneamente alla comunicazione di cui all’articolo 77 capoverso 1, l’UDSC informa il dichiarante, detentore o proprietario della merce della possibile consegna di campioni e della possibilità di ispezionarli secondo l’articolo 77*a* capoverso 1.
 
@@ -1028,7 +1028,7 @@ La procedura di ricorso dinanzi al Tribunale amministrativo federale è retta da
 
 <sup>3</sup> L’UDSC può, su richiesta motivata del dichiarante, detentore o proprietario, rifiutare la consegna di campioni.
 
-###### Art. 77c[^97] Domanda di distruzione della merce
+###### Art. 77c[^99] Domanda di distruzione della merce
 
 <sup>1</sup> Insieme con la domanda di cui all’articolo 76 capoverso 1, il richiedente può chiedere per scritto all’UDSC di distruggere la merce.
 
@@ -1036,35 +1036,35 @@ La procedura di ricorso dinanzi al Tribunale amministrativo federale è retta da
 
 <sup>3</sup> La domanda di distruzione della merce non implica un prolungamento dei termini per chiedere provvedimenti cautelari secondo l’articolo 77 capoversi 2 e 3.
 
-###### Art. 77d[^98] Consenso
+###### Art. 77d[^100] Consenso
 
 <sup>1</sup> Per la distruzione della merce è necessario il consenso del dichiarante, detentore o proprietario.
 
 <sup>2</sup> Il consenso è considerato dato se il dichiarante, detentore o proprietario non si oppone esplicitamente alla distruzione della merce entro i termini di cui all’articolo 77 capoversi 2 e 3.
 
-###### Art. 77e[^99] Mezzi probatori
+###### Art. 77e[^101] Mezzi probatori
 
 Prima di distruggere la merce, l’UDSC preleva campioni e li conserva come prova per un’eventuale azione per risarcimento dei danni.
 
-###### Art. 77f[^100] Risarcimento
+###### Art. 77f[^102] Risarcimento
 
 <sup>1</sup> Se la distruzione della merce si rivela ingiustificata, soltanto il richiedente risponde del danno.
 
 <sup>2</sup> Se il dichiarante, detentore o proprietario ha acconsentito per scritto alla distruzione della merce, il richiedente non può essere chiamato a rispondere del danno nemmeno se successivamente la distruzione si rivela ingiustificata.
 
-###### Art. 77g[^101] Spese
+###### Art. 77g[^103] Spese
 
 <sup>1</sup> Le spese per la distruzione della merce sono a carico del richiedente.
 
 <sup>2</sup> Sulle spese per il prelievo e la conservazione di campioni ai sensi dell’articolo 77*e* decide il giudice nell’ambito del giudizio relativo alle pretese di risarcimento dei danni secondo l’articolo 77*f* capoverso 1.
 
-###### Art. 77h[^102] Dichiarazione di responsabilità e risarcimento
+###### Art. 77h[^104] Dichiarazione di responsabilità e risarcimento
 
 <sup>1</sup> Se vi è da temere un danno dovuto alla ritenzione della merce, l’UDSC può subordinare la ritenzione della merce a una dichiarazione di responsabilità da parte del richiedente. Al posto di tale dichiarazione, l’UDSC può, in casi motivati, chiedere al richiedente un’adeguata garanzia.
 
 <sup>2</sup> Se non vengono ordinati provvedimenti cautelari o se i provvedimenti presi si rivelano infondati, il richiedente deve risarcire il danno causato dalla ritenzione della merce e dal prelievo dei campioni.
 
-# Titolo quinto a:[^103] Trattamento di dati personali a fini di querela o denuncia
+# Titolo quinto a:[^105] Trattamento di dati personali a fini di querela o denuncia
 
 ###### Art. 77i
 
@@ -1086,8 +1086,8 @@ Il Consiglio federale emana le disposizioni d’esecuzione.
 
 Sono abrogate:
 
-- a. la legge federale del 7 dicembre 1922[^104] concernente il diritto d’autore sulle opere letterarie e artistiche;
-- b. la legge federale del 25 settembre 1940[^105] concernente la riscossione dei diritti d’autore.
+- a. la legge federale del 7 dicembre 1922[^106] concernente il diritto d’autore sulle opere letterarie e artistiche;
+- b. la legge federale del 25 settembre 1940[^107] concernente la riscossione dei diritti d’autore.
 
 ## Capitolo 2: Disposizioni transitorie
 
@@ -1103,15 +1103,15 @@ Sono abrogate:
 
 <sup>2</sup> Salvo patto contrario, questi contratti non sono applicabili ai diritti introdotti dalla presente legge.
 
-<sup>3</sup> Gli articoli 13*a* e 35*a* non sono applicabili ai contratti conclusi prima dell’entrata in vigore della modifica del 27 settembre 2019.[^106]
+<sup>3</sup> Gli articoli 13*a* e 35*a* non sono applicabili ai contratti conclusi prima dell’entrata in vigore della modifica del 27 settembre 2019.[^108]
 
-###### Art. 81a[^107] Legittimazione all’azione dei titolari di licenza
+###### Art. 81a[^109] Legittimazione all’azione dei titolari di licenza
 
 Gli articoli 62 capoverso 3 e 65 capoverso 5 sono applicabili unicamente ai contratti di licenza conclusi o confermati dopo l’entrata in vigore della modifica del 22 giugno 2007 della presente legge.
 
 ###### Art. 82 Autorizzazioni per la gestione di diritti d’autore
 
-Le società di gestione di diritti d’autore ammesse ad esercitare la propria attività in virtù della legge federale del 25 settembre 1940[^108] concernente la riscossione dei diritti d’autore devono chiedere una nuova autorizzazione (art. 41) entro sei mesi dall’entrata in vigore della presente legge.
+Le società di gestione di diritti d’autore ammesse ad esercitare la propria attività in virtù della legge federale del 25 settembre 1940[^110] concernente la riscossione dei diritti d’autore devono chiedere una nuova autorizzazione (art. 41) entro sei mesi dall’entrata in vigore della presente legge.
 
 ###### Art. 83 Tariffe
 
@@ -1127,7 +1127,7 @@ Le società di gestione di diritti d’autore ammesse ad esercitare la propria a
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:[^109] 1° luglio 1993<br>Art. 74 cpv. 1: 1° gennaio 1994
+Data dell’entrata in vigore:[^111] 1° luglio 1993<br>Art. 74 cpv. 1: 1° gennaio 1994
 
 [^1]: RS 101
 [^2]: Nuovo testo giusta l’all. n. 3 della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
@@ -1197,44 +1197,46 @@ Data dell’entrata in vigore:[^109] 1° luglio 1993<br>Art. 74 cpv. 1: 1° genn
 [^66]: Introdotta dall’art. 2 del DF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2497; FF 2006 3135).
 [^67]: Nuovo testo giusta l’art. 2 del DF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2497; FF 2006 3135).
 [^68]: Nuovo testo giusta l’all. n. 1 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^69]: Nuovo testo giusta l’art. 2 del DF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2497; FF 2006 3135).
+[^69]: Per. abrogato dal n. I 4 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
 [^70]: Nuovo testo giusta l’art. 2 del DF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2497; FF 2006 3135).
 [^71]: Nuovo testo giusta l’art. 2 del DF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2497; FF 2006 3135).
-[^72]: Introdotta dall’art. 2 del DF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2497; FF 2006 3135).
+[^72]: Nuovo testo giusta l’art. 2 del DF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2497; FF 2006 3135).
 [^73]: Introdotta dall’art. 2 del DF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2497; FF 2006 3135).
-[^74]: Nuovo testo giusta l’all. n. 1 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^75]: Nuovo testo giusta l’art. 2 del DF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2497; FF 2006 3135).
-[^76]: Introdotto dall’art. 2 del DF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2497; FF 2006 3135).
-[^77]: Nuovo testo giusta l’all. n. 1 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^78]: RS 313.0
+[^74]: Introdotta dall’art. 2 del DF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2497; FF 2006 3135).
+[^75]: Nuovo testo giusta l’all. n. 1 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^76]: Per. abrogato dal n. I 4 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^77]: Nuovo testo giusta l’art. 2 del DF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2497; FF 2006 3135).
+[^78]: Introdotto dall’art. 2 del DF del 5 ott. 2007, in vigore dal 1° lug. 2008 (RU 2008 2497; FF 2006 3135).
 [^79]: Nuovo testo giusta l’all. n. 1 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^80]: RS 311.0
-[^81]: RS 313.0
-[^82]: Nuovo testo giusta l’all. n. 19 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^83]: RS 173.32
-[^84]: RS 172.021
-[^85]: Nuovo testo giusta il n. I della LF del 27 set. 2019, in vigore il 1° apr. 2020 (RU 2020 1003; FF 2018 505).
-[^86]: Nuovo testo giusta il n. I 1 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore il 1° gen. 2022 (RU 2020 2743).
-[^87]: Nuovo testo giusta l’all. n. 1 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^80]: RS 313.0
+[^81]: Nuovo testo giusta l’all. n. 1 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^82]: RS 311.0
+[^83]: RS 313.0
+[^84]: Nuovo testo giusta l’all. n. 19 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^85]: RS 173.32
+[^86]: RS 172.021
+[^87]: Nuovo testo giusta il n. I della LF del 27 set. 2019, in vigore il 1° apr. 2020 (RU 2020 1003; FF 2018 505).
 [^88]: Nuovo testo giusta il n. I 1 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore il 1° gen. 2022 (RU 2020 2743).
-[^89]: Nuova espr. giusta il n. I 1 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore il 1° gen. 2022 (RU 2020 2743). Di detta mod. é tenuto conto in tutto il presente testo.
-[^90]: Nuovo testo giusta l’all. n. 3 della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^91]: Nuovo testo giusta l’all. n. 3 della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^92]: Nuovo testo giusta l’all. n. 1 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^93]: Nuovo testo giusta l’all. n. 1 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^94]: Nuovo testo giusta l’all. n. 3 della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
-[^95]: Introdotto dall’all. n. 1 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^96]: Introdotto dall’all. n. 1 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^89]: Nuovo testo giusta l’all. n. 1 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^90]: Nuovo testo giusta il n. I 1 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore il 1° gen. 2022 (RU 2020 2743).
+[^91]: Nuova espr. giusta il n. I 1 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore il 1° gen. 2022 (RU 2020 2743). Di detta mod. é tenuto conto in tutto il presente testo.
+[^92]: Nuovo testo giusta l’all. n. 3 della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^93]: Nuovo testo giusta l’all. n. 3 della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
+[^94]: Nuovo testo giusta l’all. n. 1 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^95]: Nuovo testo giusta l’all. n. 1 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^96]: Nuovo testo giusta l’all. n. 3 della LF del 21 giu. 2013, in vigore dal 1° gen. 2017 (RU 2015 3631; FF 2009 7425).
 [^97]: Introdotto dall’all. n. 1 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^98]: Introdotto dall’all. n. 1 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^99]: Introdotto dall’all. n. 1 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^100]: Introdotto dall’all. n. 1 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^101]: Introdotto dall’all. n. 1 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
 [^102]: Introdotto dall’all. n. 1 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^103]: Introdotto dal n. I della LF del 27 set. 2019, in vigore il 1° apr. 2020 (RU 2020 1003; FF 2018 505).
-[^104]: [CS 2 801; RU 1955 885, 1028]
-[^105]: [CS 2 818]
-[^106]: Introdotto dal n. I della LF del 27 set. 2019, in vigore il 1° apr. 2020 (RU 2020 1003; FF 2018 505).
-[^107]: Introdotto dall’all. n. 1 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
-[^108]: [CS 2 818]
-[^109]: DCF del 26 apr. 1993.
+[^103]: Introdotto dall’all. n. 1 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^104]: Introdotto dall’all. n. 1 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^105]: Introdotto dal n. I della LF del 27 set. 2019, in vigore il 1° apr. 2020 (RU 2020 1003; FF 2018 505).
+[^106]: [CS 2 801; RU 1955 885, 1028]
+[^107]: [CS 2 818]
+[^108]: Introdotto dal n. I della LF del 27 set. 2019, in vigore il 1° apr. 2020 (RU 2020 1003; FF 2018 505).
+[^109]: Introdotto dall’all. n. 1 della LF del 22 giu. 2007, in vigore dal 1° lug. 2008 (RU 2008 2551; FF 2006 1).
+[^110]: [CS 2 818]
+[^111]: DCF del 26 apr. 1993.
