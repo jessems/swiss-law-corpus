@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259"
 title: "Bundesgesetz vom 21. Juni 1991 über die Fischerei (BGF)"
 short: "BGF"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1991-2259_2259_2259-20220101-de-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259/20230701/de/xml/fedlex-data-admin-ch-eli-cc-1991-2259_2259_2259-20230701-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Bundesgesetz <br>über die Fischerei
 
-(BGF)**[^1]**
+(BGF)[^1]
 
-vom 21. Juni 1991 (Stand am 1. Januar 2022)
+vom 21. Juni 1991 (Stand am 1. Juli 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -49,7 +49,9 @@ Dieses Gesetz bezweckt:
 
 ###### Art. 3 Bewirtschaftung
 
-<sup>1</sup> Die Kantone regeln die nachhaltige Nutzung der Bestände und sorgen dafür, dass
+<sup>1</sup>
+
+Die Kantone regeln die nachhaltige Nutzung der Bestände und sorgen dafür, dass:
 
 - a. die natürliche Artenvielfalt der Fische und Krebse erhalten bleibt;
 - b. die Tiere beim Fang nicht unnötig verletzt oder geschädigt werden.
@@ -121,7 +123,7 @@ Die Bewilligung wird erteilt, wenn der Gesuchsteller nachweist, dass:
 
 <sup>1</sup> Eingriffe in die Gewässer, ihren Wasserhaushalt oder ihren Verlauf sowie Eingriffe in die Ufer und den Grund von Gewässern brauchen eine Bewilligung der für die Fischerei zuständigen kantonalen Behörde (fischereirechtliche Bewilligung), soweit sie die Interessen der Fischerei berühren können.
 
-<sup>2</sup> ...[^5]
+<sup>2</sup> …[^5]
 
 <sup>3</sup>
 
@@ -190,7 +192,7 @@ Der Bund kann Finanzhilfen gewähren für:
 
 <sup>2</sup> Die Finanzhilfen des Bundes bemessen sich nach der Bedeutung der Massnahmen nach Absatz 1 Buchstaben a–c für den Schutz und die Nutzung der Fische und Krebse; sie betragen höchstens 40 Prozent der Kosten.[^8]
 
-<sup>3</sup> ...[^9]
+<sup>3</sup> …[^9]
 
 ###### Art. 13 Aus- und Weiterbildung
 
@@ -218,7 +220,7 @@ Die hauptberuflich tätigen Berufsfischer haben Anspruch auf Kinderzulagen nach 
 
 <sup>1</sup>
 
-Mit Geldstrafe bis zu 180 Tagessätzen wird bestraft, wer vorsätzlich den Fisch- oder den Krebsbestand schädigt oder gefährdet, indem er:[^12]
+Mit Geldstrafe wird bestraft, wer vorsätzlich den Fisch- oder Krebsbestand schädigt oder gefährdet, indem er:[^12]
 
 - a. unbefugte technische Eingriffe vornimmt (Art. 8);
 - b. die an eine Bewilligung geknüpften Bedingungen oder Auflagen missachtet (Art. 9 Abs. 1);
@@ -247,17 +249,19 @@ Die Artikel 6 und 7 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^16] g
 
 ###### Art. 19 Verbot der Fischereiausübung
 
-<sup>1</sup> Bei Fischereivergehen und bei schweren oder wiederholten Fällen von Übertretungen kann der Richter dem Täter als Nebenstrafe die Ausübung der Fischerei für eine Dauer bis zu fünf Jahren verbieten.
+<sup>1</sup> Bei Fischereivergehen und bei schweren oder wiederholten Fällen von Übertretungen kann das Gericht dem Täter die Ausübung der Fischerei für eine Dauer von bis zu fünf Jahren verbieten, sofern die Gefahr besteht, dass der Täter weitere solche Taten begeht.[^17]
+
+<sup>1bis</sup> Die Massnahme kann auch angeordnet werden, wenn der Täter nach Artikel 19 Absätze 1 und 2 des Strafgesetzbuchs[^18] schuldunfähig oder vermindert schuldfähig ist.[^19]
 
 <sup>2</sup> Der administrative Entzug der Fischereiberechtigung durch die zuständige kantonale Behörde bleibt vorbehalten.
 
-###### Art. 20[^17] Strafverfolgung
+###### Art. 20[^20] Strafverfolgung
 
 <sup>1</sup> Die Verfolgung und Beurteilung von Widerhandlungen ist Sache der Kantone.
 
-<sup>2</sup> Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen verfolgt und beurteilt Widerhandlungen bei der Einfuhr. Liegt gleichzeitig eine Widerhandlung gegen das Zollgesetz vom 18. März 2005[^18] oder das Mehrwertsteuergesetz vom 12. Juni 2009[^19] vor, so verfolgt und beurteilt das Bundesamt für Zoll und Grenzsicherheit die Widerhandlungen.[^20]
+<sup>2</sup> Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen verfolgt und beurteilt Widerhandlungen bei der Einfuhr. Liegt gleichzeitig eine Widerhandlung gegen das Zollgesetz vom 18. März 2005[^21] oder das Mehrwertsteuergesetz vom 12. Juni 2009[^22] vor, so verfolgt und beurteilt das Bundesamt für Zoll und Grenzsicherheit die Widerhandlungen.[^23]
 
-<sup>3</sup> Stellt eine Widerhandlung gleichzeitig eine nach Absatz 2 sowie eine durch die gleiche Bundesbehörde zu verfolgende Widerhandlung gegen das Bundesgesetz vom 16. März 2012[^21] über den Verkehr mit Tieren und Pflanzen geschützter Arten, das Tierschutzgesetz vom 16. Dezember 2005[^22], das Zollgesetz vom 18. März 2005, das Mehrwertsteuergesetz vom 12. Juni 2009, das Lebensmittelgesetz vom 20. Juni 2014[^23] oder das Tierseuchengesetz vom 1. Juli 1966[^24] dar, so wird die für die schwerste Widerhandlung angedrohte Strafe angewendet; diese kann angemessen erhöht werden.[^25]
+<sup>3</sup> Stellt eine Widerhandlung gleichzeitig eine nach Absatz 2 sowie eine durch die gleiche Bundesbehörde zu verfolgende Widerhandlung gegen das Bundesgesetz vom 16. März 2012[^24] über den Verkehr mit Tieren und Pflanzen geschützter Arten, das Tierschutzgesetz vom 16. Dezember 2005[^25], das Zollgesetz vom 18. März 2005, das Mehrwertsteuergesetz vom 12. Juni 2009, das Lebensmittelgesetz vom 20. Juni 2014[^26] oder das Tierseuchengesetz vom 1. Juli 1966[^27] dar, so wird die für die schwerste Widerhandlung angedrohte Strafe angewendet; diese kann angemessen erhöht werden.[^28]
 
 # 8. Abschnitt: Vollzug
 
@@ -269,9 +273,9 @@ Die Artikel 6 und 7 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^16] g
 
 <sup>3</sup> Die eidgenössischen Grenzwächter müssen die kantonalen Organe, die mit der Fischereiaufsicht in den schweizerischen Grenzgewässern betraut sind, bei der Erfüllung ihrer Aufgaben unterstützen, soweit es der Zolldienst gestattet.
 
-<sup>4</sup> Die Bundesbehörde, die ein anderes Bundesgesetz oder einen Staatsvertrag vollzieht, ist bei der Erfüllung dieser Aufgabe auch für den Vollzug des Bundesgesetzes über die Fischerei zuständig. Sie hört vor ihrem Entscheid die betroffenen Kantone an. Das Bundesamt für Umwelt und die übrigen betroffenen Bundesstellen wirken nach den Artikeln 62*a* und 62*b* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^26] beim Vollzug mit.[^27]
+<sup>4</sup> Die Bundesbehörde, die ein anderes Bundesgesetz oder einen Staatsvertrag vollzieht, ist bei der Erfüllung dieser Aufgabe auch für den Vollzug des Bundesgesetzes über die Fischerei zuständig. Sie hört vor ihrem Entscheid die betroffenen Kantone an. Das Bundesamt für Umwelt und die übrigen betroffenen Bundesstellen wirken nach den Artikeln 62*a* und 62*b* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^29] beim Vollzug mit.[^30]
 
-<sup>5</sup> Eignet sich das Verfahren nach Absatz 4 für bestimmte Aufgaben nicht, so regelt der Bundesrat den Vollzug durch die betroffenen Bundesstellen.[^28]
+<sup>5</sup> Eignet sich das Verfahren nach Absatz 4 für bestimmte Aufgaben nicht, so regelt der Bundesrat den Vollzug durch die betroffenen Bundesstellen.[^31]
 
 ###### Art. 22 Kantone
 
@@ -279,7 +283,7 @@ Die Artikel 6 und 7 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^16] g
 
 <sup>2</sup> Sie erlassen die erforderlichen Vorschriften.
 
-###### Art. 22a[^29] Information und Beratung
+###### Art. 22a[^32] Information und Beratung
 
 <sup>1</sup> Bund und Kantone sorgen für die Information und Beratung der Behörden und der Öffentlichkeit über die Bedeutung und den Zustand der Fischgewässer.
 
@@ -315,32 +319,34 @@ Eine Genehmigung des Bundes brauchen die kantonalen Vorschriften über:
 
 <sup>2</sup> Vorschriften mit einer Dauer bis zu drei Monaten brauchen keine Genehmigung.
 
-###### Art. 26a[^30]
+###### Art. 26a[^33]
 
-###### Art. 26b[^31]
+###### Art. 26b[^34]
 
 # 9. Abschnitt: Schlussbestimmungen
 
 ###### Art. 27 Aufhebung und Änderung von Bundesgesetzen
 
-<sup>1.</sup> Das Bundesgesetz vom 14. Dezember 1973[^32] über die Fischerei wird aufgehoben.
+<sup>1.</sup> Das Bundesgesetz vom 14. Dezember 1973[^35] über die Fischerei wird aufgehoben.
 
-<sup>2.</sup> und 3. ...[^33]
+<sup>2.</sup> und 3. …[^36]
 
-###### Art. 28[^34]
+###### Art. 28[^37]
 
 ###### Art. 29 Referendum und Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-<sup>2</sup> Es tritt unter Vorbehalt von Absatz 3 auf den 1. Januar in Kraft,
+<sup>2</sup>
 
-- a. welcher der Frist von zwei Jahren nach dem unbenützten Ablauf der Referendumsfrist oder
+Es tritt unter Vorbehalt von Absatz 3 auf den 1. Januar in Kraft:
+
+- a. welcher der Frist von zwei Jahren nach dem unbenützten Ablauf der Referendumsfrist; oder
 - b. der Frist von zwei Jahren nach der Gutheissung des Gesetzes durch das Volk folgt.
 
 <sup>3</sup> Artikel 6 tritt nach dem unbenützten Ablauf der Referendumsfrist oder mit der Gutheissung des Gesetzes durch das Volk in Kraft.
 
-Datum des Inkrafttretens: [^35] 1. Januar 1994 <br>Art. 6: 1. Oktober 1991
+Datum des Inkrafttretens: [^38] 1. Januar 1994 <br>Art. 6: 1. Oktober 1991
 
 [^1]: Eingefügt durch Ziff. I 18 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
 [^2]: SR 101
@@ -353,27 +359,30 @@ Datum des Inkrafttretens: [^35] 1. Januar 1994 <br>Art. 6: 1. Oktober 1991
 [^9]: Aufgehoben durch Ziff. II 32 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), mit Wirkung seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 [^10]: Fassung gemäss Anhang Ziff. 44 des BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit 1. Jan. 2017 (AS 2016 689; BBl 2013 3729).
 [^11]: SR 836.1
-[^12]: Fassung gemäss Ziff. II 4 des BG vom 19. März 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3233; BBl 2009 5435).
+[^12]: Fassung gemäss Ziff. I 13 des BG vom 17. Dez. 2021 über die Anpassung des Nebenstrafrechts an das geänderte Sanktionenrecht, in Kraft seit 1. Juli 2023 (AS 2023 254; BBl 2018 2827).
 [^13]: Fassung gemäss Ziff. II 4 des BG vom 19. März 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3233; BBl 2009 5435).
 [^14]: Fassung gemäss Ziff. II 4 des BG vom 19. März 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3233; BBl 2009 5435).
 [^15]: Fassung gemäss Ziff. II 4 des BG vom 19. März 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3233; BBl 2009 5435).
 [^16]: SR 313.0
-[^17]: Fassung gemäss Anhang 1 Ziff. 6 des BG vom 16. März 2012 über den Verkehr mit Tieren und Pflanzen geschützter Arten, in Kraft seit 1. Okt. 2013 (AS 2013 3095; BBl 2011 6985).
-[^18]: SR 631.0
-[^19]: SR 641.20
-[^20]: Fassung gemäss Ziff. I 36 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
-[^21]: SR 453
-[^22]: SR 455
-[^23]: SR 817.0
-[^24]: SR 916.40
-[^25]: Fassung gemäss Anhang Ziff. II 9 des Lebensmittelgesetzes vom 20. Juni 2014, in Kraft seit 1. Mai 2017 (AS 2017 249; BBl 2011 5571).
-[^26]: SR 172.010
-[^27]: Eingefügt durch Ziff. I 18 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren (AS 1999 3071; BBl 1998 2591). Fassung des dritten Satzes gemäss Anhang Ziff. 44 des BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit 1. Jan. 2017 (AS 2016 689; BBl 2013 3729).
-[^28]: Eingefügt durch Ziff. I 18 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
-[^29]: Eingefügt durch Anhang Ziff. 3 des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^30]: Eingefügt durch Anhang Ziff. 11 des Gentechnikgesetzes vom 21. März 2003 (AS 2003 4803; BBl 2000 2391). Aufgehoben durch Anhang Ziff. 129 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^31]: Bisheriger Art. 26a. Eingefügt durch Ziff. I 18 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren (AS 1999 3071; BBl 1998 2591). Aufgehoben durch Anhang Ziff. 129 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^32]: [AS 1975 2345, 1985 660 Ziff. I 81, 1991 362 Ziff. III, 1992 1860 Art. 75 Ziff. 1]
-[^33]: Die Änderungen können unter AS 1991 2259 konsultiert werden.
-[^34]: Aufgehoben durch Ziff. II 51 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^35]: BRB vom 1. Okt. 1991
+[^17]: Fassung gemäss Ziff. I 13 des BG vom 17. Dez. 2021 über die Anpassung des Nebenstrafrechts an das geänderte Sanktionenrecht, in Kraft seit 1. Juli 2023 (AS 2023 254; BBl 2018 2827).
+[^18]: SR 311.0
+[^19]: Eingefügt durch Ziff. I 13 des BG vom 17. Dez. 2021 über die Anpassung des Nebenstrafrechts an das geänderte Sanktionenrecht, in Kraft seit 1. Juli 2023 (AS 2023 254; BBl 2018 2827).
+[^20]: Fassung gemäss Anhang 1 Ziff. 6 des BG vom 16. März 2012 über den Verkehr mit Tieren und Pflanzen geschützter Arten, in Kraft seit 1. Okt. 2013 (AS 2013 3095; BBl 2011 6985).
+[^21]: SR 631.0
+[^22]: SR 641.20
+[^23]: Fassung gemäss Ziff. I 36 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^24]: SR 453
+[^25]: SR 455
+[^26]: SR 817.0
+[^27]: SR 916.40
+[^28]: Fassung gemäss Anhang Ziff. II 9 des Lebensmittelgesetzes vom 20. Juni 2014, in Kraft seit 1. Mai 2017 (AS 2017 249; BBl 2011 5571).
+[^29]: SR 172.010
+[^30]: Eingefügt durch Ziff. I 18 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren (AS 1999 3071; BBl 1998 2591). Fassung des dritten Satzes gemäss Anhang Ziff. 44 des BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit 1. Jan. 2017 (AS 2016 689; BBl 2013 3729).
+[^31]: Eingefügt durch Ziff. I 18 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
+[^32]: Eingefügt durch Anhang Ziff. 3 des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997 (AS 1997 1155; BBl 1993 II 1445).
+[^33]: Eingefügt durch Anhang Ziff. 11 des Gentechnikgesetzes vom 21. März 2003 (AS 2003 4803; BBl 2000 2391). Aufgehoben durch Anhang Ziff. 129 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^34]: Bisheriger Art. 26a. Eingefügt durch Ziff. I 18 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren (AS 1999 3071; BBl 1998 2591). Aufgehoben durch Anhang Ziff. 129 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^35]: [AS 1975 2345; 1985 660 Ziff. I 81; 1991 362 Ziff. III; 1992 1860 Art. 75 Ziff. 1]
+[^36]: Die Änderungen können unter AS 1991 2259 konsultiert werden.
+[^37]: Aufgehoben durch Ziff. II 51 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^38]: BRB vom 1. Okt. 1991
