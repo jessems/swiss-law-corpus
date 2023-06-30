@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371"
 title: "Mineralölsteuergesetz vom 21. Juni 1996 (MinöStG)"
 short: "MinöStG"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1996-3371_3371_3371-20220101-de-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371/20230701/de/xml/fedlex-data-admin-ch-eli-cc-1996-3371_3371_3371-20230701-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Mineralölsteuergesetz
 
 (MinöStG)
 
-vom 21. Juni 1996 (Stand am 1. Januar 2022)
+vom 21. Juni 1996 (Stand am 1. Juli 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -289,7 +289,7 @@ Der Bundesrat kann Treibstoffe ganz oder teilweise von der Steuer befreien, wenn
 - c. als Betriebsmittel im Fahrzeugtank oder in einem Reservekanister eingeführt werden;
 - d. in Pilot- und Demonstrationsanlagen aus erneuerbaren Rohstoffen gewonnen werden.
 
-<sup>3</sup> ...[^22]
+<sup>3</sup> …[^22]
 
 ###### Art. 18 Steuerrückerstattung
 
@@ -492,19 +492,19 @@ Gegen Verfügungen der Zollstellen kann Beschwerde erhoben werden:
 
 ###### Art. 37 Beschwerde gegen Sicherstellungsverfügungen
 
-<sup>1</sup> ...[^34]
+<sup>1</sup> …[^34]
 
 <sup>2</sup> Beschwerden gegen Sicherstellungsverfügungen haben keine aufschiebende Wirkung.
 
-# 9. Abschnitt: Strafbestimmungen[^35]
+# 9. Abschnitt: Strafbestimmungen
 
 ###### Art. 38 Gefährdung oder Hinterziehung der Steuer
 
-<sup>1</sup> Wer die Steuer vorsätzlich oder fahrlässig gefährdet oder hinterzieht oder sich oder einer anderen Person sonst wie einen unrechtmässigen Steuervorteil verschafft oder zu verschaffen versucht, wird mit Busse bis zum Fünffachen der gefährdeten oder hinterzogenen Steuer oder des unrechtmässigen Vorteils bestraft. Vorbehalten bleiben die Artikel 14–16 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^36].
+<sup>1</sup> Wer die Steuer vorsätzlich oder fahrlässig gefährdet oder hinterzieht oder sich oder einer anderen Person sonst wie einen unrechtmässigen Steuervorteil verschafft oder zu verschaffen versucht, wird mit Busse bis zum Fünffachen der gefährdeten oder hinterzogenen Steuer oder des unrechtmässigen Vorteils bestraft. Vorbehalten bleiben die Artikel 14–16 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^35].
 
 <sup>2</sup>
 
-Bei erschwerenden Umständen wird das Höchstmass der angedrohten Busse um die Hälfte erhöht. Zudem kann auf Gefängnis erkannt werden. Als erschwerende Umstände gelten:
+Bei erschwerenden Umständen wird das Höchstmass der angedrohten Busse um die Hälfte erhöht. Zudem kann auf Freiheitsstrafe bis zu drei Jahren erkannt werden.[^36] Als erschwerende Umstände gelten:
 
 - a. die Anwerbung mehrerer Personen für eine Widerhandlung;
 - b. die gewerbs- oder gewohnheitsmässige Verübung von Widerhandlungen.
@@ -779,7 +779,7 @@ Anhang 1
 | 3826. | Biodiesel und seine Mischungen, keine Erdöle oder Öle aus bituminösen Mineralien enthaltend oder mit einem Gewichtsanteil an Erdölen oder Ölen aus bituminösen Mineralien von weniger als 70 %: |  |  |
 | 0010 | – zur Verwendung als Treibstoff | 458.70 |  |
 | 0090 | – zu anderen Zwecken (nur fossiler Anteil) | 3.00 |  |
-| ... | Treibstoffe aus anderen Ausgangsstoffen | 420.60 |  |
+| … | Treibstoffe aus anderen Ausgangsstoffen | 420.60 |  |
 
 Anhang 1a
 
@@ -823,7 +823,7 @@ Anhang 2
 
 # Änderung bisherigen Rechts
 
-...[^46]
+…[^46]
 
 [^1]: SR 101
 [^2]: Fassung gemäss Anhang Ziff. 3 des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
@@ -859,8 +859,8 @@ Anhang 2
 [^32]: Fassung gemäss Anhang Ziff. 55 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 [^33]: Aufgehoben durch Anhang Ziff. 55 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 [^34]: Aufgehoben durch Anhang Ziff. 55 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^35]: Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung von Art. 333 Abs. 2–6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459; BBl 1999 1979) zu interpretieren beziehungsweise umzurechnen.
-[^36]: SR 313.0
+[^35]: SR 313.0
+[^36]: Fassung des zweiten Satzes gemäss Ziff. I 8 des BG vom 17. Dez. 2021 über die Anpassung des Nebenstrafrechts an das geänderte Sanktionenrecht, in Kraft seit 1. Juli 2023 (AS 2023 254; BBl 2018 2827).
 [^37]: Fassung gemäss Ziff. I 22 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
 [^38]: Fassung gemäss Ziff. I des BG vom 23. März 2007, in Kraft seit 1. Juli 2008 (AS 2008 579; BBl 2006 4259).
 [^39]: SR 313.0
@@ -868,6 +868,6 @@ Anhang 2
 [^41]: Aufgehoben durch Anhang Ziff. 9 des Zollgesetzes vom 18. März 2005, mit Wirkung seit 1. Mai 2007 (AS 2007 1411; BBl 2004 567).
 [^42]: BRB vom 20. Nov. 1996
 [^43]: SR 632.10 Anhang
-[^44]: SR 632.10 Anhang; der Generaltarif und seine Änderungen werden nach Art. 5 Abs. 1 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) in der AS nicht veröffentlicht. Der Text kann unter www.ezv.admin.ch eingesehen werden. Die Änderungen werden zudem auch in den Zolltarif übernommen, siehe www.tares.ch.
+[^44]: SR 632.10 Anhang; der Generaltarif und seine Änderungen werden nach Art. 5 Abs. 1 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) in der AS nicht veröffentlicht. Der Text kann unter www.bazg.admin.ch/ eingesehen werden. Die Änderungen werden zudem auch in den Zolltarif übernommen, siehe www.tares.ch.
 [^45]: Mineralölsteuer und Mineralölsteuerzuschlag.
 [^46]: Die Änderungen können unter AS 1996 3371 konsultiert werden.

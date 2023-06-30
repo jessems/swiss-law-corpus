@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371"
 title: "Loi du 21 juin 1996 sur l'imposition des huiles minérales (Limpmin)"
 short: "Limpmin"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1996-3371_3371_3371-20220101-fr-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3371_3371_3371/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-1996-3371_3371_3371-20230701-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi<br>sur l’imposition des huiles minérales
 
 (Limpmin)
 
-du 21 juin 1996 (Etat le 1<sup>er</sup> janvier 2022)
+du 21 juin 1996 (État le 1<sup>er</sup> juillet 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -289,7 +289,7 @@ Le Conseil fédéral peut accorder l’exonération, partielle ou totale, de l�
 - c. qui sont importés dans le réservoir d’un véhicule ou dans un jerrycan de réserve;
 - d. qui sont obtenus dans des installations pilotes ou de démonstration à partir de matières premières renouvelables.
 
-<sup>3</sup> ...[^22]
+<sup>3</sup> …[^22]
 
 ###### Art. 18 Remboursement de l’impôt
 
@@ -492,21 +492,21 @@ Les décisions rendues par les bureaux de douane peuvent faire l’objet d’un 
 
 ###### Art. 37 Recours contre des décisions de réquisition de sûretés
 
-<sup>1</sup> ...[^33]
+<sup>1</sup> …[^33]
 
 <sup>2</sup> Les recours contre des décisions de réquisition de sûretés n’ont pas d’effet suspensif.
 
-# Section 9 Dispositions pénales[^34]
+# Section 9 Dispositions pénales
 
 ###### Art. 38 Mise en péril ou soustraction de l’impôt
 
 <sup>1</sup> Quiconque aura intentionnellement ou par négligence soustrait l’impôt, l’aura mis en péril, se sera procuré ou aura procuré à un tiers, ou aura tenté de le faire, un avantage fiscal illicite, sera puni d’une amende pouvant aller jusqu’au quintuple de
 
-l’impôt soustrait ou mis en péril, ou encore de l’avantage illicite. L’application des art. 14 à 16 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^35] est réservée.
+l’impôt soustrait ou mis en péril, ou encore de l’avantage illicite. L’application des art. 14 à 16 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^34] est réservée.
 
 <sup>2</sup>
 
-En cas de circonstances aggravantes, le maximum de l’amende est augmenté de moitié. En outre, une peine d’emprisonnement peut être prononcée. Sont réputés circonstances aggravantes:
+En cas de circonstances aggravantes, le maximum de l’amende est augmenté de moitié. En outre, une peine privative de liberté de trois ans au plus peut être prononcée.[^35] Sont réputés circonstances aggravantes:
 
 - a. le fait d’embaucher plusieurs personnes pour commettre une infraction;
 - b. le fait de commettre des infractions par métier ou par habitude.
@@ -770,7 +770,7 @@ Annexe 1
 | 3826. | Biodiesel et ses mélanges, ne contenant pas d’huiles de pétrole ni de minéraux bitumineux ou en contenant moins de 70 % en poids: |  |
 | 0010 | [tab]– destinés à être utilisés comme carburant | 458.70 |
 | 0090 | [tab]– destinés à d’autres usages (seulement part fossile) | 3.00 |
-| ... | Carburants d’autres matières premières | 420.60 |
+| … | Carburants d’autres matières premières | 420.60 |
 
 Annexe 1a
 
@@ -812,7 +812,7 @@ Annexe 2
 
 # Modification du droit en vigueur
 
-...[^44]
+…[^44]
 
 [^1]: RS 101
 [^2]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 18 mars 2016, en vigueur depuis le 1er août 2016 (RO 2016 2429; FF 2015 2657).
@@ -847,8 +847,8 @@ Annexe 2
 [^31]: Nouvelle teneur selon l’annexe ch. 55 de la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000, 2005 3875).
 [^32]: Abrogé par l’annexe ch. 55 de la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000, 2005 3875).
 [^33]: Abrogé par l’annexe ch. 55 de la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000, 2005 3875).
-[^34]: À partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur de la LF du 13 déc. 2002 (RO 2006 3459; FF 1999 1787).
-[^35]: RS 313.0
+[^34]: RS 313.0
+[^35]: Nouvelle teneur de la phrase selon le ch. I 8 de la LF du 17 déc. 2021 sur l’adaptation du droit pénal accessoire au droit des sanctions modifié, en vigueur depuis le 1er juil. 2023 (RO 2023 254; FF 2018 2889).
 [^36]: Nouvelle teneur selon le ch. I 22 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
 [^37]: Nouvelle teneur selon le ch. I de la L du 23 mars 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 579 581; FF 2006 4057).
 [^38]: RS 313.0
