@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798"
 title: "Loi fédérale du 9 octobre 1992 sur le droit d'auteur et les droits voisins (Loi sur le droit d'auteur, LDA)"
 short: "LDA"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1993-1798_1798_1798-20220101-fr-xml-5.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-1993-1798_1798_1798-20230701-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Loi fédérale<br>sur le droit d’auteur et les droits voisins
 
-(Loi sur le droit d’auteur, LDA)**<sup>[^1]∗</sup>****[^2]**
+(Loi sur le droit d’auteur, LDA)<sup>[^1]</sup>[^2]
 
-du 9 octobre 1992 (Etat le 1<sup>er</sup> janvier 2022)
+du 9 octobre 1992 (État le 1<sup>er</sup> juillet 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -911,13 +911,13 @@ Sur plainte du lésé, est puni d’une peine privative de liberté d’un an au
 - k. refuse de déclarer à l’autorité compétente la provenance et la quantité des objets en sa possession fabriqués ou mis en circulation illicitement et de désigner les destinataires et la quantité des objets qui ont été remis à des acheteurs commerciaux;
 - l. loue un logiciel.
 
-<sup>2</sup> Si l’auteur d’une infraction au sens de l’al. 1 agit par métier, il est poursuivi d’office. La peine est une peine privative de liberté de cinq ans au plus ou une peine pécuniaire. En cas de peine privative de liberté, une peine pécuniaire est également prononcée.[^79]
+<sup>2</sup> Si l’auteur d’une infraction au sens de l’al. 1 agit par métier, il est poursuivi d’office. La peine est une peine privative de liberté de cinq ans au plus ou une peine pécuniaire. ...[^79] [^80]
 
-###### Art. 68[^80] Omission de la source
+###### Art. 68[^81] Omission de la source
 
 Quiconque, intentionnellement, omet de mentionner, dans les cas où la loi le prescrit (art. 25 et 28), la source utilisée et, pour autant qu’il y soit désigné, l’auteur, est, sur plainte du lésé, puni de l’amende.
 
-###### Art. 69[^81] Violation de droits voisins
+###### Art. 69[^82] Violation de droits voisins
 
 <sup>1</sup>
 
@@ -927,18 +927,18 @@ Sur plainte du lésé, est puni d’une peine privative de liberté d’un an au
 - b. confectionne des phonogrammes ou des vidéogrammes d’une prestation ou encore enregistre celle-ci sur un autre support de données;
 - c. propose au public, aliène ou, de quelque autre manière, met en circulation des copies d’une prestation;
 - d. retransmet une prestation par des moyens techniques dont l’exploitation ne relève pas de l’organisme de diffusion d’origine;
-- e.[^82] fait voir ou entendre une prestation mise à disposition, diffusée ou retransmise;
-- e<sup>bis</sup>.[^83] utilise une prestation sous un faux nom ou sous un nom autre que le nom d’artiste choisi par l’artiste interprète;
-- e<sup>ter</sup>.[^84] met à disposition une prestation, un phonogramme, un vidéogramme ou une émission, par quelque moyen que ce soit, de manière que toute personne puisse y avoir accès d’un endroit et à un moment qu’elle peut choisir à sa convenance;
+- e.[^83] fait voir ou entendre une prestation mise à disposition, diffusée ou retransmise;
+- e<sup>bis</sup>.[^84] utilise une prestation sous un faux nom ou sous un nom autre que le nom d’artiste choisi par l’artiste interprète;
+- e<sup>ter</sup>.[^85] met à disposition une prestation, un phonogramme, un vidéogramme ou une émission, par quelque moyen que ce soit, de manière que toute personne puisse y avoir accès d’un endroit et à un moment qu’elle peut choisir à sa convenance;
 - f. reproduit un phonogramme ou un vidéogramme ou propose au public, aliène ou, de quelque autre manière, met en circulation les exemplaires reproduits;
 - g. retransmet une émission;
 - h. confectionne des phonogrammes ou des vidéogrammes d’une émission ou encore enregistre celle-ci sur un autre support de données;
 - i. reproduit une émission enregistrée sur un phonogramme, un vidéogramme ou un autre support de données ou, de quelque autre manière, met en circulation de tels exemplaires;
 - k. refuse de déclarer à l’autorité compétente la provenance et la quantité des supports en sa possession confectionnés ou mis en circulation illicitement sur lesquels est enregistrée une prestation protégée au titre des droits voisins en vertu des art. 33, 36 ou 37 et de désigner les destinataires et la quantité des objets qui ont été remis à des acheteurs commerciaux.
 
-<sup>2</sup> Si l’auteur d’une infraction au sens de l’al. 1 agit par métier, il est poursuivi d’office. La peine est une peine privative de liberté de cinq ans au plus ou une peine pécuniaire. En cas de peine privative de liberté, une peine pécuniaire est également prononcée.[^85]
+<sup>2</sup> Si l’auteur d’une infraction au sens de l’al. 1 agit par métier, il est poursuivi d’office. La peine est une peine privative de liberté de cinq ans au plus ou une peine pécuniaire. ...[^86] [^87]
 
-###### Art. 69a[^86] Violation de la protection des mesures techniques ou de l’information sur le régime des droits
+###### Art. 69a[^88] Violation de la protection des mesures techniques ou de l’information sur le régime des droits
 
 <sup>1</sup>
 
@@ -957,25 +957,25 @@ Sur plainte du lésé, est puni d’une amende quiconque, intentionnellement et 
 
 <sup>3</sup> Les actes visés à l’al. 1, let. c et d, ne sont punissables que s’ils sont commis par une personne qui savait ou qui, selon les circonstances, devait savoir qu’elle commettait, rendait possible, facilitait ou dissimulait une violation d’un droit d’auteur ou d’un droit voisin.
 
-###### Art. 70[^87] Exercice illicite de droits
+###### Art. 70[^89] Exercice illicite de droits
 
 Quiconque, sans être titulaire de l’autorisation requise (art. 41), fait valoir des droits d’auteur ou des droits voisins dont la gestion est placée sous surveillance fédérale (art. 40) est puni d’une amende.
 
 ###### Art. 71 Infractions commises dans la gestion d’une entreprise
 
-Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^88] s’appliquent aux infractions commises dans la gestion d’une entreprise, par un mandataire ou d’autres organes.
+Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^90] s’appliquent aux infractions commises dans la gestion d’une entreprise, par un mandataire ou d’autres organes.
 
-###### Art. 72[^89] Confiscation d’exemplaires
+###### Art. 72[^91] Confiscation d’exemplaires
 
-Une fois réalisées, les œuvres d’architecture ne peuvent pas être confisquées en vertu de l’art. 69 du code pénal[^90].
+Une fois réalisées, les œuvres d’architecture ne peuvent pas être confisquées en vertu de l’art. 69 du code pénal[^92].
 
 ###### Art. 73 Poursuite pénale
 
 <sup>1</sup> La poursuite pénale incombe aux cantons.
 
-<sup>2</sup> Les infractions définies à l’art. 70 sont poursuivies et jugées par l’IPI conformément à la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^91].
+<sup>2</sup> Les infractions définies à l’art. 70 sont poursuivies et jugées par l’IPI conformément à la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^93].
 
-## Chapitre 3[^92] Recours au Tribunal administratif fédéral
+## Chapitre 3[^94] Recours au Tribunal administratif fédéral
 
 ###### Art. 74
 
@@ -983,38 +983,38 @@ Une fois réalisées, les œuvres d’architecture ne peuvent pas être confisqu
 
 <sup>2</sup>
 
-La procédure de recours devant le Tribunal administratif fédéral est régie par la loi du 17 juin 2005 sur le Tribunal administratif fédéral[^93] et la loi fédérale du 20 décembre 1968 sur la procédure administrative (PA)[^94]. Les exceptions suivantes sont réservées:
+La procédure de recours devant le Tribunal administratif fédéral est régie par la loi du 17 juin 2005 sur le Tribunal administratif fédéral[^95] et la loi fédérale du 20 décembre 1968 sur la procédure administrative (PA)[^96]. Les exceptions suivantes sont réservées:
 
 - a. les recours contre les décisions de la Commission arbitrale n’ont pas d’effet suspensif; l’octroi de l’effet suspensif dans un cas d’espèce est exclu;
 - b. l’art. 53 PA n’est pas applicable;
 - c. le délai fixé par le Tribunal administratif fédéral pour le dépôt d’une réponse est de 30 jours au plus; ce délai ne peut pas être prolongé;
-- d. un échange ultérieur d’écritures au sens de l’art. 57, al. 2, PA n’a lieu qu’exceptionnellement.[^95]
+- d. un échange ultérieur d’écritures au sens de l’art. 57, al. 2, PA n’a lieu qu’exceptionnellement.[^97]
 
-## Chapitre 4 Intervention de l’Office fédéral de la douane et de la sécurité <br>des frontières[^96]
+## Chapitre 4 Intervention de l’Office fédéral de la douane et de la sécurité <br>des frontières[^98]
 
-###### Art. 75[^97] Dénonciation de produits suspects
+###### Art. 75[^99] Dénonciation de produits suspects
 
-<sup>1</sup> L’Office fédéral de la douane et de la sécurité des frontières (OFDF) est habilité à informer les titulaires de droits d’auteur ou de droits voisins et les sociétés de gestion agréées lorsqu’il y a lieu de soupçonner que l’importation, l’exportation ou le transit de produits dont la mise en circulation contrevient à la législation en vigueur en Suisse dans le domaine du droit d’auteur ou des droits voisins sont imminents.[^98]
+<sup>1</sup> L’Office fédéral de la douane et de la sécurité des frontières (OFDF) est habilité à informer les titulaires de droits d’auteur ou de droits voisins et les sociétés de gestion agréées lorsqu’il y a lieu de soupçonner que l’importation, l’exportation ou le transit de produits dont la mise en circulation contrevient à la législation en vigueur en Suisse dans le domaine du droit d’auteur ou des droits voisins sont imminents.[^100]
 
-<sup>2</sup> Dans ce cas, l’OFDF[^99] est habilité à retenir les produits pendant trois jours ouvrables afin de permettre aux personnes habilitées de déposer une demande au sens de l’art. 76, al. 1.
+<sup>2</sup> Dans ce cas, l’OFDF[^101] est habilité à retenir les produits pendant trois jours ouvrables afin de permettre aux personnes habilitées de déposer une demande au sens de l’art. 76, al. 1.
 
 ###### Art. 76 Demande d’intervention
 
-<sup>1</sup> Lorsque le titulaire de droits d’auteur ou de droits voisins, le preneur de licence qui a qualité pour agir ou une société de gestion agréée ont des indices sérieux permettant de soupçonner que l’introduction dans le territoire douanier suisse de produits dont la mise en circulation contrevient à la législation en vigueur en Suisse dans le domaine du droit d’auteur ou des droits voisins ou leur sortie sont imminentes, ils peuvent demander par écrit à l’OFDF de refuser la mainlevée de ces produits.[^100]
+<sup>1</sup> Lorsque le titulaire de droits d’auteur ou de droits voisins, le preneur de licence qui a qualité pour agir ou une société de gestion agréée ont des indices sérieux permettant de soupçonner que l’introduction dans le territoire douanier suisse de produits dont la mise en circulation contrevient à la législation en vigueur en Suisse dans le domaine du droit d’auteur ou des droits voisins ou leur sortie sont imminentes, ils peuvent demander par écrit à l’OFDF de refuser la mainlevée de ces produits.[^102]
 
 <sup>2</sup> Le requérant fournira à l’OFDF toutes les indications dont celui-ci a besoin pour statuer sur sa demande. Il lui remettra notamment une description précise des produits.
 
-<sup>3</sup> L’OFDF statue définitivement sur la demande. Il peut percevoir un émolument pour couvrir les frais administratifs.[^101]
+<sup>3</sup> L’OFDF statue définitivement sur la demande. Il peut percevoir un émolument pour couvrir les frais administratifs.[^103]
 
-###### Art. 77[^102] Rétention des produits
+###### Art. 77[^104] Rétention des produits
 
-<sup>1</sup> Lorsque, à la suite d’une demande d’intervention au sens de l’art. 76, al. 1, l’OFDF a des raisons fondées de soupçonner que l’introduction dans le territoire douanier suisse de produits ou leur sortie contrevient à la législation en vigueur en Suisse dans le domaine du droit d’auteur ou des droits voisins, il en informe le requérant, d’une part, et le déclarant, le possesseur ou le propriétaire des produits, d’autre part.[^103]
+<sup>1</sup> Lorsque, à la suite d’une demande d’intervention au sens de l’art. 76, al. 1, l’OFDF a des raisons fondées de soupçonner que l’introduction dans le territoire douanier suisse de produits ou leur sortie contrevient à la législation en vigueur en Suisse dans le domaine du droit d’auteur ou des droits voisins, il en informe le requérant, d’une part, et le déclarant, le possesseur ou le propriétaire des produits, d’autre part.[^105]
 
 <sup>2</sup> Afin de permettre au requérant d’obtenir des mesures provisionnelles, il retient les produits durant dix jours ouvrables au plus à compter du moment de l’information au sens de l’al. 1.
 
 <sup>3</sup> Si les circonstances le justifient, il peut retenir les produits en cause pendant une durée supplémentaire de dix jours ouvrables au plus.
 
-###### Art. 77a[^104] Échantillons
+###### Art. 77a[^106] Échantillons
 
 <sup>1</sup> Sur demande, l’OFDF est habilité, pendant la durée de la rétention des produits, à remettre ou à envoyer au requérant des échantillons à des fins d’examen ou à le laisser examiner sur place les produits retenus.
 
@@ -1022,7 +1022,7 @@ La procédure de recours devant le Tribunal administratif fédéral est régie p
 
 <sup>3</sup> Une fois l’examen des échantillons effectué, ceux-ci doivent être restitués, pour autant que cela se justifie. Si des échantillons demeurent chez le requérant, ils sont soumis aux dispositions de la législation douanière.
 
-###### Art. 77b[^105] Protection des secrets de fabrication ou d’affaires
+###### Art. 77b[^107] Protection des secrets de fabrication ou d’affaires
 
 <sup>1</sup> En même temps que la communication visée à l’art. 77, al. 1, l’OFDF informe le déclarant, le possesseur ou le propriétaire des produits de la possibilité, prévue à l’art. 77*a*, al. 1 de remettre des échantillons au requérant ou de le laisser examiner sur place les produits retenus.
 
@@ -1030,7 +1030,7 @@ La procédure de recours devant le Tribunal administratif fédéral est régie p
 
 <sup>3</sup> Sur demande motivée du déclarant, du possesseur ou du propriétaire des produits, l’OFDF peut refuser la remise d’échantillons.
 
-###### Art. 77c[^106] Demande de destruction des produits
+###### Art. 77c[^108] Demande de destruction des produits
 
 <sup>1</sup> Lorsqu’il dépose une demande au sens de l’art. 76, al. 1, le requérant peut deman-der par écrit à l’OFDF la destruction des produits.
 
@@ -1038,35 +1038,35 @@ La procédure de recours devant le Tribunal administratif fédéral est régie p
 
 <sup>3</sup> La demande de destruction ne donne pas lieu à une prolongation des délais prévus à l’art. 77, al. 2 et 3 pour l’obtention de mesures provisionnelles.
 
-###### Art. 77d[^107] Approbation
+###### Art. 77d[^109] Approbation
 
 <sup>1</sup> La destruction des produits requiert l’approbation du déclarant, du possesseur ou du propriétaire.
 
 <sup>2</sup> L’approbation est réputée acquise lorsque le déclarant, le possesseur ou le propriétaire des produits ne s’oppose pas expressément à leur destruction dans les délais prévus à l’art. 77, al. 2 et 3.
 
-###### Art. 77e[^108] Moyens de preuve
+###### Art. 77e[^110] Moyens de preuve
 
 Avant la destruction des produits, l’OFDF prélève des échantillons et les conserve en tant que moyens de preuve en vue d’une éventuelle action en dommages-intérêts.
 
-###### Art. 77f[^109] Dommages-intérêts
+###### Art. 77f[^111] Dommages-intérêts
 
 <sup>1</sup> Si la destruction des produits se révèle infondée, le requérant répond seul du dommage qui en résulte.
 
 <sup>2</sup> Si le déclarant, le possesseur ou le propriétaire des produits donne son approbation par écrit à leur destruction et que celle-ci se révèle par la suite infondée, le requérant ne peut être tenu de verser des dommages-intérêts.
 
-###### Art. 77g[^110] Coûts
+###### Art. 77g[^112] Coûts
 
 <sup>1</sup> Le requérant supporte les frais liés à la destruction des produits.
 
 <sup>2</sup> La question des coûts liés au prélèvement et à la conservation des échantillons au sens de l’art. 77*e* est tranchée par le tribunal dans le cadre de l’appréciation des dommages-intérêts visés à l’art. 77*f*, al. 1.
 
-###### Art. 77h[^111] Déclaration de responsabilité et dommages-intérêts
+###### Art. 77h[^113] Déclaration de responsabilité et dommages-intérêts
 
 <sup>1</sup> Si la rétention des produits risque d’occasionner un dommage, l’OFDF peut la subordonner à la condition que le requérant lui fournisse une déclaration de responsabilité. Si les circonstances le justifient, il peut, en lieu et place, exiger du requérant qu’il fournisse des sûretés adéquates.
 
 <sup>2</sup> Le requérant est tenu de réparer le dommage causé par la rétention des produits et par le prélèvement d’échantillons si des mesures provisionnelles n’ont pas été ordonnées ou si elles se sont révélées infondées.
 
-# Titre 5a[^112] Traitement des données personnelles en vue de déposer une plainte ou une dénonciation pénale
+# Titre 5a[^114] Traitement des données personnelles en vue de déposer une plainte ou une dénonciation pénale
 
 ###### Art. 77i
 
@@ -1088,8 +1088,8 @@ Le Conseil fédéral édicte les dispositions d’exécution.
 
 Sont abrogées:
 
-- a. la loi fédérale du 7 décembre 1922 concernant le droit d’auteur sur les œuvres littéraires et artistiques[^113];
-- b. la loi fédérale du 25 septembre 1940 concernant la perception de droits d’auteur[^114].
+- a. la loi fédérale du 7 décembre 1922 concernant le droit d’auteur sur les œuvres littéraires et artistiques[^115];
+- b. la loi fédérale du 25 septembre 1940 concernant la perception de droits d’auteur[^116].
 
 ## Chapitre 2 Dispositions transitoires
 
@@ -1105,15 +1105,15 @@ Sont abrogées:
 
 <sup>2</sup> Sauf stipulation contraire, ces contrats ne s’appliquent pas aux droits instaurés par la présente loi.
 
-<sup>3</sup> Les art. 13*a* et 35*a* ne s’appliquent pas aux contrats qui ont été signés avant l’entrée en vigueur de la modification du 27 septembre 2019.[^115]
+<sup>3</sup> Les art. 13*a* et 35*a* ne s’appliquent pas aux contrats qui ont été signés avant l’entrée en vigueur de la modification du 27 septembre 2019.[^117]
 
-###### Art. 81a[^116] Qualité pour agir des preneurs de licence
+###### Art. 81a[^118] Qualité pour agir des preneurs de licence
 
 Les art. 62, al. 3 et 65, al. 5, ne sont applicables qu’aux contrats de licence conclus ou confirmés après l’entrée en vigueur de la modification du 22 juin 2007 de la présente loi.
 
 ###### Art. 82 Autorisation de gérer des droits d’auteur
 
-Les sociétés de gestion de droits d’auteur autorisées à exercer leur activité en vertu de la loi fédérale du 25 septembre 1940 concernant la perception de droits d’auteur[^117] doivent demander une nouvelle autorisation (art. 41) dans les six mois qui suivent l’entrée en vigueur de la présente loi.
+Les sociétés de gestion de droits d’auteur autorisées à exercer leur activité en vertu de la loi fédérale du 25 septembre 1940 concernant la perception de droits d’auteur[^119] doivent demander une nouvelle autorisation (art. 41) dans les six mois qui suivent l’entrée en vigueur de la présente loi.
 
 ###### Art. 83 Tarifs
 
@@ -1129,7 +1129,7 @@ Les sociétés de gestion de droits d’auteur autorisées à exercer leur activ
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur:[^118] 1<sup>er</sup> juillet 1993<br>Art. 74, al. 1: 1<sup>er</sup> janvier 1994
+Date de l’entrée en vigueur:[^120] 1<sup>er</sup> juillet 1993<br>Art. 74, al. 1: 1<sup>er</sup> janvier 1994
 
 [^1]: ∗ Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 [^2]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2421; FF 2006 3263).
@@ -1209,43 +1209,45 @@ Date de l’entrée en vigueur:[^118] 1<sup>er</sup> juillet 1993<br>Art. 74, al
 [^76]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
 [^77]: Introduit par l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2497; FF 2006 3263).
 [^78]: Nouvelle teneur selon l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2497; FF 2006 3263).
-[^79]: Nouvelle teneur selon l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2497; FF 2006 3263).
-[^80]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^79]: Phrase abrogée par le ch. I 4 de la LF du 17 déc. 2021 sur l’harmonisation des peines, avec effet au 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^80]: Nouvelle teneur selon l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2497; FF 2006 3263).
 [^81]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^82]: Nouvelle teneur selon l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2497; FF 2006 3263).
-[^83]: Introduit par l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2497; FF 2006 3263).
+[^82]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^83]: Nouvelle teneur selon l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2497; FF 2006 3263).
 [^84]: Introduit par l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2497; FF 2006 3263).
-[^85]: Nouvelle teneur selon l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2497; FF 2006 3263).
-[^86]: Introduit par l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2497; FF 2006 3263).
-[^87]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^88]: RS 313.0
+[^85]: Introduit par l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2497; FF 2006 3263).
+[^86]: Phrase abrogée par le ch. I 4 de la LF du 17 déc. 2021 sur l’harmonisation des peines, avec effet au 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^87]: Nouvelle teneur selon l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2497; FF 2006 3263).
+[^88]: Introduit par l’art. 2 de l’AF du 5 oct. 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2497; FF 2006 3263).
 [^89]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^90]: RS 311.0
-[^91]: RS 313.0
-[^92]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^93]: RS 173.32
-[^94]: RS 172.021
-[^95]: Nouvelle teneur selon le ch. I de la LF du 27 sept. 2019, en vigueur depuis le 1er avr. 2020 (RO 2020 1003; FF 2018 559).
-[^96]: Nouvelle teneur selon le ch. I 1 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
-[^97]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^90]: RS 313.0
+[^91]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^92]: RS 311.0
+[^93]: RS 313.0
+[^94]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^95]: RS 173.32
+[^96]: RS 172.021
+[^97]: Nouvelle teneur selon le ch. I de la LF du 27 sept. 2019, en vigueur depuis le 1er avr. 2020 (RO 2020 1003; FF 2018 559).
 [^98]: Nouvelle teneur selon le ch. I 1 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
-[^99]: Nouvelle expression selon le ch. I 1 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743). Il a été tenu compte de cette mod. dans tout le texte.
-[^100]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
-[^101]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^102]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^103]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
-[^104]: Introduit par l’annexe ch. 1 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^105]: Introduit par l’annexe ch. 1 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^99]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^100]: Nouvelle teneur selon le ch. I 1 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^101]: Nouvelle expression selon le ch. I 1 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743). Il a été tenu compte de cette mod. dans tout le texte.
+[^102]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+[^103]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^104]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^105]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
 [^106]: Introduit par l’annexe ch. 1 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
 [^107]: Introduit par l’annexe ch. 1 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
 [^108]: Introduit par l’annexe ch. 1 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
 [^109]: Introduit par l’annexe ch. 1 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
 [^110]: Introduit par l’annexe ch. 1 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
 [^111]: Introduit par l’annexe ch. 1 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^112]: Introduit par le ch. I de la LF du 27 sept. 2019, en vigueur depuis le 1er avr. 2020 (RO 2020 1003; FF 2018 559).
-[^113]: [RS 2 807; RO 1955 877]
-[^114]: [RS 2 824]
-[^115]: Introduit par le ch. I de la LF du 27 sept. 2019, en vigueur depuis le 1er avr. 2020 (RO 2020 1003; FF 2018 559).
-[^116]: Introduit par l’annexe ch. 1 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^117]: [RS 2 824]
-[^118]: ACF du 26 avr. 1993
+[^112]: Introduit par l’annexe ch. 1 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^113]: Introduit par l’annexe ch. 1 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^114]: Introduit par le ch. I de la LF du 27 sept. 2019, en vigueur depuis le 1er avr. 2020 (RO 2020 1003; FF 2018 559).
+[^115]: [RS 2 807; RO 1955 877]
+[^116]: [RS 2 824]
+[^117]: Introduit par le ch. I de la LF du 27 sept. 2019, en vigueur depuis le 1er avr. 2020 (RO 2020 1003; FF 2018 559).
+[^118]: Introduit par l’annexe ch. 1 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^119]: [RS 2 824]
+[^120]: ACF du 26 avr. 1993

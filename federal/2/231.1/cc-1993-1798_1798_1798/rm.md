@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798"
 title: "Lescha federala dals 9 d'october 1992 davart ils dretgs d'autur ed ils dretgs da protecziun parents (Lescha davart ils dretgs d'autur, LDAu)"
 short: "LDAu"
 lang: "rm"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798/20220101/rm/xml/fedlex-data-admin-ch-eli-cc-1993-1798_1798_1798-20220101-rm-xml-5.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798/20230701/rm/xml/fedlex-data-admin-ch-eli-cc-1993-1798_1798_1798-20230701-rm-xml-3.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha federala<br>davart il dretg d’autur ed ils dretgs da protecziun parents
 
 (Lescha davart il dretg d’autur, LDAu)
 
-dals 9 d’october 1992 (versiun dal 1. da schaner 2022)
+dals 9 d’october 1992 (versiun dal 1. da fanadur 2023)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -896,7 +896,7 @@ Las dretgiras tramettan gratuitamain al IPI ina copia cumpletta da sentenzias cu
 
 <sup>1</sup>
 
-Sin dumonda da la persuna ch’è vegnida violada en ses dretgs vegn chastià cun in chasti da detenziun fin ad 1 onn u cun in chasti pecuniar, tgi che fa intenziunadamain e senza dretg il suandant:[^65]
+Sin dumonda da la persuna ch’è vegnida violada en ses dretgs vegn chastià cun in chasti da detenziun da fin 1 onn u cun in chasti pecuniar, tgi che fa intenziunadamain e senza dretg il suandant:[^65]
 
 - a. utilisescha in’ovra sut ina faussa designaziun u sut ina designaziun differenta da quella che l’autur ha fixà;
 - b. publitgescha in’ovra;
@@ -911,7 +911,7 @@ Sin dumonda da la persuna ch’è vegnida violada en ses dretgs vegn chastià cu
 - k.[^68] refusa d’inditgar a l’autoritad cumpetenta la derivanza e la quantitad dals objects ch’èn vegnids producids u mess en circulaziun en moda illegala e che sa chattan en ses possess sco er da numnar ils adressats e la dimensiun d’ina surdada a cumpraders commerzials;
 - l. affitta in program da computer.
 
-<sup>2</sup> Tgi che ha commess a titel professiunal in fatg tenor l’alinea 1, vegn persequità d’uffizi. Il chastì è in chasti da detenziun fin a 5 onns u in chasti pecuniar. Cun il chasti da detenziun sto vegnir pronunzià er in chasti pecuniar.[^69]
+<sup>2</sup> Tgi che ha commess a titel professiunal in fatg tenor l’alinea 1, vegn persequità d’uffizi. Il chastì è in chasti da detenziun da fin 5 onns u in chasti pecuniar. …[^69] [^70]
 
 ###### Art. 68 Omissiun da l’indicaziun da la funtauna
 
@@ -921,24 +921,24 @@ Tgi che tralascha intenziunadamain d’inditgar la funtauna utilisada e – sche
 
 <sup>1</sup>
 
-Sin dumonda da la persuna ch’è vegnida violada en ses dretgs vegn chastià cun in chasti da detenziun fin ad 1 onn u cun in chasti pecuniar, tgi che fa intenziunadamain e senza dretg il suandant:[^70]
+Sin dumonda da la persuna ch’è vegnida violada en ses dretgs vegn chastià cun in chasti da detenziun da fin 1 onn u cun in chasti pecuniar, tgi che fa intenziunadamain e senza dretg il suandant:[^71]
 
 - a. emetta ina preschentaziun d’ina ovra via radio, via televisiun u via proceduras sumegliantas, er via conducts;
 - b. registrescha ina preschentaziun d’ina ovra sin portatuns, sin videos u sin purtaders da datas;
 - c. offra, venda u derasa autramain copias d’ina preschentaziun d’ina ovra;
 - d. retransmetta ina preschentaziun d’ina ovra gia emessa cun agid d’indrizs tecnics, dals quals il purtader n’è betg l’interpresa d’emissiun oriunda;
-- e.[^71] lascha percepir ina preschentaziun d’ina ovra ch’è vegnida rendida accessibla, emessa u retransmessa;
-- e<sup>bis</sup>.[^72] utilisescha ina preschentaziun d’ina ovra sut in fauss num d’artist u sut in num d’artist different da quel che l’artist interpretant ha fixà;
-- e<sup>ter</sup>.[^73] renda accessibel ina preschentaziun d’ina ovra, in portatun, in video u in’emissiun cun meds d’ina moda u l’autra uschia, che persunas han access a quella u a quel en lieus ed ad uras da lur tscherna;
+- e.[^72] lascha percepir ina preschentaziun d’ina ovra ch’è vegnida rendida accessibla, emessa u retransmessa;
+- e<sup>bis</sup>.[^73] utilisescha ina preschentaziun d’ina ovra sut in fauss num d’artist u sut in num d’artist different da quel che l’artist interpretant ha fixà;
+- e<sup>ter</sup>.[^74] renda accessibel ina preschentaziun d’ina ovra, in portatun, in video u in’emissiun cun meds d’ina moda u l’autra uschia, che persunas han access a quella u a quel en lieus ed ad uras da lur tscherna;
 - f. reproducescha in portatun u in video, offra, venda u derasa autramain ils exemplars reproducids;
 - g. retransmetta in’emissiun;
 - h. registrescha in’emissiun sin portatuns, sin videos u sin purtaders da datas;
 - i. reproducescha in’emissiun registrada sin portatuns, sin videos u sin purtaders da datas u derasa tals exemplars reproducids;
-- k.[^74] refusa d’inditgar a l’autoritad cumpetenta la derivanza e la quantitad dals purtaders d’ina prestaziun protegida tenor ils artitgels 33, 36 u 37 ch’èn vegnids producids u mess en circulaziun en moda illegala e che sa chattan en ses possess sco er da numnar ils adressats e la dimensiun d’ina surdada a cumpraders commerzials.
+- k.[^75] refusa d’inditgar a l’autoritad cumpetenta la derivanza e la quantitad dals purtaders d’ina prestaziun protegida tenor ils artitgels 33, 36 u 37 ch’èn vegnids producids u mess en circulaziun en moda illegala e che sa chattan en ses possess sco er da numnar ils adressats e la dimensiun d’ina surdada a cumpraders commerzials.
 
-<sup>2</sup> Tgi che ha commess a titel professiunal in fatg tenor l’alinea 1, vegn persequità d’uffizi. Il chastì è in chasti da detenziun fin a 5 onns u in chasti pecuniar. Cun il chasti da detenziun sto vegnir pronunzià er in chasti pecuniar.[^75]
+<sup>2</sup> Tgi che ha commess a titel professiunal in fatg tenor l’alinea 1, vegn persequità d’uffizi. Il chastì è in chasti da detenziun da fin 5 onns u in chasti pecuniar. …[^76] [^77]
 
-###### Art. 69a[^76] Violaziun da la protecziun da mesiras tecnicas e d’infurmaziuns per far valair dretgs
+###### Art. 69a[^78] Violaziun da la protecziun da mesiras tecnicas e d’infurmaziuns per far valair dretgs
 
 <sup>1</sup>
 
@@ -953,29 +953,29 @@ Sin dumonda da la persuna ch’è vegnida violada en sia protecziun vegn chasti�
 - c. allontanescha u mida infurmaziuns electronicas per far valair dretgs d’autur u dretgs da protecziun parents tenor l’artitgel 39*c* alinea 2;
 - d. reproducescha, importa, offra, venda u derasa autramain, emetta, lascha percepir u renda accessibels ovras u auters objects protegids, dals quals èn vegnidas allontanadas u midadas infurmaziuns per far valair dretgs tenor l’artitgel 39*c* alinea 2.
 
-<sup>2</sup> Tgi che ha commess a titel professiunal in fatg tenor l’alinea 1, vegn persequità d’uffizi. Il chastì è in chasti da detenziun fin ad 1 onn u in chasti pecuniar.
+<sup>2</sup> Tgi che ha commess a titel professiunal in fatg tenor l’alinea 1, vegn persequità d’uffizi. Il chastì è in chasti da detenziun da fin 1 onn u in chasti pecuniar.
 
 <sup>3</sup> Acziuns tenor l’alinea 1 literas c e d èn mo chastiablas, sch’ellas vegnan commessas d’ina persuna che sa u sto savair tenor las circumstanzas ch’ella incitescha, pussibilitescha, facilitescha u dissimulescha qua tras la violaziun d’in dretg d’autur u d’in dretg da protecziun parent.
 
-###### Art. 70[^77] Far valair dretgs en moda scumandada
+###### Art. 70[^79] Far valair dretgs en moda scumandada
 
 Tgi che fa valair senza la permissiun necessaria (art. 41) dretgs d’autur u dretgs da protecziun parents, dals quals la gestiun è suttamessa a la surveglianza da la Confederaziun (art. 40), vegn chastià cun multa.
 
 ###### Art. 71 Cuntravenziuns commessas en interpresas
 
-Per cuntravenziuns commessas en interpresas, tras incumbensads e tras sumegliants èn applitgabels ils artitgels 6 e 7 da la Lescha federala dals 22 da mars 1974[^78] davart il dretg penal administrativ.
+Per cuntravenziuns commessas en interpresas, tras incumbensads e tras sumegliants èn applitgabels ils artitgels 6 e 7 da la Lescha federala dals 22 da mars 1974[^80] davart il dretg penal administrativ.
 
-###### Art. 72[^79] Confiscaziun en la procedura penala
+###### Art. 72[^81] Confiscaziun en la procedura penala
 
-Ovras architectonicas gia realisadas na pon betg vegnir confiscadas tenor l’artitgel 69 dal Cudesch penal svizzer[^80].
+Ovras architectonicas gia realisadas na pon betg vegnir confiscadas tenor l’artitgel 69 dal Cudesch penal svizzer[^82].
 
 ###### Art. 73 Persecuziun penala
 
 <sup>1</sup> La persecuziun penala è chaussa dals chantuns.
 
-<sup>2</sup> Cuntravenziuns tenor l’artitgel 70 vegnan persequitadas e giuditgadas dal IPI tenor la Lescha federala dals 22 da mars 1974[^81] davart il dretg penal administrativ.
+<sup>2</sup> Cuntravenziuns tenor l’artitgel 70 vegnan persequitadas e giuditgadas dal IPI tenor la Lescha federala dals 22 da mars 1974[^83] davart il dretg penal administrativ.
 
-## 3. chapitel[^82] Recurs tar il Tribunal administrativ federal
+## 3. chapitel[^84] Recurs tar il Tribunal administrativ federal
 
 ###### Art. 74
 
@@ -983,38 +983,38 @@ Ovras architectonicas gia realisadas na pon betg vegnir confiscadas tenor l’ar
 
 <sup>2</sup>
 
-La procedura da recurs davant il Tribunal administrativ federal sa drizza tenor la Lescha federala dals 17 da zercladur 2005[^83] davart il Tribunal administrativ federal e tenor la Lescha federala dals 20 da december 1968[^84] davart la procedura administrativa (LFPA). Resalvadas restan las suandantas excepziuns:
+La procedura da recurs davant il Tribunal administrativ federal sa drizza tenor la Lescha federala dals 17 da zercladur 2005[^85] davart il Tribunal administrativ federal e tenor la Lescha federala dals 20 da december 1968[^86] davart la procedura administrativa (LFPA). Resalvadas restan las suandantas excepziuns:
 
 - a. recurs cunter disposiziuns da la Cumissiun arbitradra n’han nagin effect suspensiv; ina concessiun da l’effect suspensiv en il cas singul è exclusa;
 - b. l’artitgel 53 LFPA n’è betg applitgabel;
 - c. per inoltrar ina consultaziun fixescha il Tribunal administrativ federal in termin da maximalmain 30 dis; quest termin na po betg vegnir prolungà;
-- d. in’ulteriura correspundenza tenor l’artitgel 57 alinea 2 LFPA n’ha per regla betg lieu.[^85]
+- d. in’ulteriura correspundenza tenor l’artitgel 57 alinea 2 LFPA n’ha per regla betg lieu.[^87]
 
-## 4. chapitel Agid da l’Uffizi federal da la duana e da la segirezza dals cunfins[^86]
+## 4. chapitel Agid da l’Uffizi federal da la duana e da la segirezza dals cunfins[^88]
 
-###### Art. 75[^87] Denunzia da rauba suspectusa
+###### Art. 75[^89] Denunzia da rauba suspectusa
 
-<sup>1</sup> L’Uffizi federal da la duana e da la segirezza dals cunfins (UDSC) è autorisà d’infurmar ils titulars dals dretgs d’autur u dals dretgs da protecziun parents sco er las societads da gestiun admessas, sch’igl exista in suspect d’in import, export u transit imminent da rauba, da la quala la derasaziun cuntrafa a la legislaziun ch’è en vigur en Svizra davart il dretg d’autur u davart ils dretgs da protecziun parents.[^88]
+<sup>1</sup> L’Uffizi federal da la duana e da la segirezza dals cunfins (UDSC) è autorisà d’infurmar ils titulars dals dretgs d’autur u dals dretgs da protecziun parents sco er las societads da gestiun admessas, sch’igl exista in suspect d’in import, export u transit imminent da rauba, da la quala la derasaziun cuntrafa a la legislaziun ch’è en vigur en Svizra davart il dretg d’autur u davart ils dretgs da protecziun parents.[^90]
 
-<sup>2</sup> En quest cas è il UDSC[^89] autorisà da retegnair la rauba durant 3 dis da lavur, per che las persunas autorisadas possian far ina dumonda tenor l’artitgel 76 alinea 1.
+<sup>2</sup> En quest cas è il UDSC[^91] autorisà da retegnair la rauba durant 3 dis da lavur, per che las persunas autorisadas possian far ina dumonda tenor l’artitgel 76 alinea 1.
 
 ###### Art. 76 Dumonda d’agid
 
-<sup>1</sup> Sche titulars da dretgs d’autur u da dretgs da protecziun parents respectivamain titulars da licenzas cun dretg da purtar plant u ina societad da gestiun admessa han indizis concrets per in apport imminent da rauba, da la quala la derasaziun cuntrafa a la legislaziun ch’è en vigur en Svizra davart il dretg d’autur u davart ils dretgs da protecziun parents, en il territori da duana svizzer u or dal territori da duana svizzer, pon els pretender en scrit tar il UDSC da refusar da dar liber la rauba.[^90]
+<sup>1</sup> Sche titulars da dretgs d’autur u da dretgs da protecziun parents respectivamain titulars da licenzas cun dretg da purtar plant u ina societad da gestiun admessa han indizis concrets per in apport imminent da rauba, da la quala la derasaziun cuntrafa a la legislaziun ch’è en vigur en Svizra davart il dretg d’autur u davart ils dretgs da protecziun parents, en il territori da duana svizzer u or dal territori da duana svizzer, pon els pretender en scrit tar il UDSC da refusar da dar liber la rauba.[^92]
 
 <sup>2</sup> Ils petents ston furnir al UDSC tut las indicaziuns utilas e disponiblas che quel dovra per pudair decider davart la dumonda. Els al surdattan en spezial ina descripziun exacta da la rauba.
 
-<sup>3</sup> Il UDSC decida definitivamain davart la dumonda. El po incassar ina taxa per cuvrir ils custs administrativs.[^91]
+<sup>3</sup> Il UDSC decida definitivamain davart la dumonda. El po incassar ina taxa per cuvrir ils custs administrativs.[^93]
 
-###### Art. 77[^92] Retenziun da rauba
+###### Art. 77[^94] Retenziun da rauba
 
-<sup>1</sup> Sch’il UDSC ha – sin basa d’ina dumonda tenor l’artitgel 76 alinea 1 – in suspect motivà che l’apport da rauba en il territori da duana svizzer u or dal territori da duana svizzer cuntrafetschia a la legislaziun ch’è en vigur en Svizra davart il dretg d’autur u davart ils dretgs da protecziun parents, communitgescha el quai d’ina vart al petent e da l’autra vart al declerant, al possessur u al proprietari da la rauba.[^93]
+<sup>1</sup> Sch’il UDSC ha – sin basa d’ina dumonda tenor l’artitgel 76 alinea 1 – in suspect motivà che l’apport da rauba en il territori da duana svizzer u or dal territori da duana svizzer cuntrafetschia a la legislaziun ch’è en vigur en Svizra davart il dretg d’autur u davart ils dretgs da protecziun parents, communitgescha el quai d’ina vart al petent e da l’autra vart al declerant, al possessur u al proprietari da la rauba.[^95]
 
 <sup>2</sup> Il UDSC retegna la rauba fin maximalmain 10 dis da lavur a partir dal mument da la communicaziun tenor l’alinea 1, per ch’il petent possia effectuar mesiras preventivas.
 
 <sup>3</sup> En cas motivads po el retegnair la rauba durant maximalmain 10 ulteriurs dis da lavur.
 
-###### Art. 77a[^94] Emprovas u musters
+###### Art. 77a[^96] Emprovas u musters
 
 <sup>1</sup> Durant che la rauba vegn retegnida, è il UDSC autorisà da surdar u da trametter al petent sin dumonda emprovas u musters per l’examinaziun u d’al permetter d’inspectar la rauba retegnida.
 
@@ -1022,7 +1022,7 @@ La procedura da recurs davant il Tribunal administrativ federal sa drizza tenor 
 
 <sup>3</sup> Suenter che l’examinaziun è fatga, ston las emprovas u ils musters vegnir restituids, sche quai è raschunaivel. Sche las emprovas u ils musters restan tar il petent, èn els suttamess a las disposiziuns da la legislaziun da duana.
 
-###### Art. 77b[^95] Protecziun da secrets da fabricaziun e da fatschenta
+###### Art. 77b[^97] Protecziun da secrets da fabricaziun e da fatschenta
 
 <sup>1</sup> Ensemen cun la communicaziun tenor l’artitgel 77 alinea 1 infurmescha il UDSC il declerant, il possessur u il proprietari da la rauba davart in’eventuala surdada d’emprovas u da musters respectivamain davart la pussaivladad d’ina inspecziun tenor l’artitgel 77*a* alinea 1.
 
@@ -1030,7 +1030,7 @@ La procedura da recurs davant il Tribunal administrativ federal sa drizza tenor 
 
 <sup>3</sup> Sin dumonda motivada dal declerant, dal possessur u dal proprietari po il UDSC refusar la surdada d’emprovas u da musters.
 
-###### Art. 77c[^96] Dumonda da destruir la rauba
+###### Art. 77c[^98] Dumonda da destruir la rauba
 
 <sup>1</sup> Ensemen cun la dumonda tenor l’artitgel 76 alinea 1 po il petent pretender en scrit ch’il UDSC destrueschia la rauba.
 
@@ -1038,35 +1038,35 @@ La procedura da recurs davant il Tribunal administrativ federal sa drizza tenor 
 
 <sup>3</sup> La dumonda da destruir la rauba na chaschuna betg ina prolungaziun dals termins tenor l’artitgel 77 alineas 2 e 3 per effectuar mesiras preventivas.
 
-###### Art. 77d[^97] Consentiment
+###### Art. 77d[^99] Consentiment
 
 <sup>1</sup> Per destruir la rauba dovri il consentiment dal declerant, dal possessur u dal proprietari.
 
 <sup>2</sup> Il consentiment vala sco concedì, sch’il declerant, il possessur u il proprietari na refusa betg la destrucziun entaifer ils termins da l’artitgel 77 alineas 2 e 3.
 
-###### Art. 77e[^98] Meds da cumprova
+###### Art. 77e[^100] Meds da cumprova
 
 Avant che destruir la rauba preleva il UDSC emprovas u musters e tegna en salv quels sco meds da cumprova en vista ad eventuals plants sin indemnisaziun dal donn.
 
-###### Art. 77f[^99] Indemnisaziun dal donn
+###### Art. 77f[^101] Indemnisaziun dal donn
 
 <sup>1</sup> Sche la destrucziun da la rauba sa mussa sco nunmotivada, stat unicamain il petent bun per il donn resultà.
 
 <sup>2</sup> Sch’il declerant, il possessur u il proprietari ha dà ses consentiment en scrit a la destrucziun, na resultan nagins dretgs d’indemnisaziun dal donn envers il petent, er betg sche la destrucziun sa mussa pli tard sco nunmotivada.
 
-###### Art. 77g[^100] Custs
+###### Art. 77g[^102] Custs
 
 <sup>1</sup> La rauba vegn destruida sin donn e cust dal petent.
 
 <sup>2</sup> Davart ils custs per prelevar e per tegnair en salv emprovas u musters tenor l’artitgel 77*e* decida la dretgira en connex cun il giudicament dals dretgs d’indemnisaziun dal donn tenor l’artitgel 77*f* alinea 1.
 
-###### Art. 77h[^101] Decleraziun da responsabladad ed indemnisaziun dal donn
+###### Art. 77h[^103] Decleraziun da responsabladad ed indemnisaziun dal donn
 
 <sup>1</sup> Sch’igl è da temair che la retenziun da la rauba chaschunia in donn, po il UDSC suttametter la retenziun a la cundiziun ch’il petent al dettia ina decleraziun da responsabladad. Empè da questa decleraziun po il UDSC pretender dal petent – en cas motivads – ina garanzia adequata.
 
 <sup>2</sup> Il petent sto remplazzar il donn ch’è resultà cun retegnair la rauba e cun prelevar emprovas u musters, sche mesiras preventivas na vegnan betg ordinadas u sa mussan sco nunmotivadas.
 
-# 5a. titel[^102] Elavuraziun da datas persunalas cun l’intent da purtar in plant penal u da far ina denunzia penala
+# 5a. titel[^104] Elavuraziun da datas persunalas cun l’intent da purtar in plant penal u da far ina denunzia penala
 
 ###### Art. 77i
 
@@ -1088,8 +1088,8 @@ Il Cussegl federal decretescha las disposiziuns executivas.
 
 Abolidas vegnan:
 
-- a. la Lescha federala dals 7 da december 1922[^103] davart il dretg d’autur sin ovras litteraras ed artisticas;
-- b. la Lescha federala dals 25 da settember 1940[^104] davart la gestiun da dretgs d’autur.
+- a. la Lescha federala dals 7 da december 1922[^105] davart il dretg d’autur sin ovras litteraras ed artisticas;
+- b. la Lescha federala dals 25 da settember 1940[^106] davart la gestiun da dretgs d’autur.
 
 ## 2. chapitel Disposiziuns transitoricas
 
@@ -1105,15 +1105,15 @@ Abolidas vegnan:
 
 <sup>2</sup> Sch’i n’è fixà nagut auter, n’èn quests contracts betg applitgabels per dretgs che vegnan stgaffids pir tras questa lescha.
 
-<sup>3</sup> Ils artitgels 13*a* e 35*a* n’èn betg applitgabels per contracts ch’èn vegnids concludids avant l’entrada en vigur da la midada dals 27 da settember 2019.[^105]
+<sup>3</sup> Ils artitgels 13*a* e 35*a* n’èn betg applitgabels per contracts ch’èn vegnids concludids avant l’entrada en vigur da la midada dals 27 da settember 2019.[^107]
 
-###### Art. 81a[^106] Dretg da titulars da licenzas da purtar plant
+###### Art. 81a[^108] Dretg da titulars da licenzas da purtar plant
 
 Ils artitgels 62 alinea 3 e 65 alinea 5 èn applitgabels mo per contracts da licenza ch’èn vegnids concludids u confermads suenter l’entrada en vigur da la midada dals 22 da zercladur 2007 da questa lescha.
 
 ###### Art. 82 Permissiuns per la gestiun da dretgs d’autur
 
-Las societads da gestiun admessas tenor la Lescha federala dals 25 da settember 1940[^107] davart la gestiun da dretgs d’autur ston dumandar ina nova permissiun (art. 41) entaifer 6 mais suenter l’entrada en vigur da questa lescha.
+Las societads da gestiun admessas tenor la Lescha federala dals 25 da settember 1940[^109] davart la gestiun da dretgs d’autur ston dumandar ina nova permissiun (art. 41) entaifer 6 mais suenter l’entrada en vigur da questa lescha.
 
 ###### Art. 83 Tariffas
 
@@ -1129,7 +1129,7 @@ Las societads da gestiun admessas tenor la Lescha federala dals 25 da settember 
 
 <sup>2</sup> Il Cussegl federal fixescha l’entrada en vigur.
 
-Data da l’entrada en vigur:[^108] 1. da fanadur 1993<br>Art. 74 al. 1: 1. da schaner 1994.
+Data da l’entrada en vigur:[^110] 1. da fanadur 1993<br>Art. 74 al. 1: 1. da schaner 1994.
 
 [^1]: SR 101
 [^2]: Versiun tenor la cifra 3 da l’agiunta da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2017 (AS 2015 3631; BBl 2009 8533).
@@ -1199,43 +1199,45 @@ Data da l’entrada en vigur:[^108] 1. da fanadur 1993<br>Art. 74 al. 1: 1. da s
 [^66]: Integrà tras l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2497; BBl 2006 3389).
 [^67]: Versiun tenor l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2497; BBl 2006 3389).
 [^68]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
-[^69]: Versiun tenor l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2497; BBl 2006 3389).
+[^69]: Abolì la terza frasa tras la cifra I 4 da la LF dals 17 da dec. 2021 davart l’armonisaziun dal rom penal, cun effect dapi il 1. da fan. 2023 (AS 2023 259; BBl 2018 2827).
 [^70]: Versiun tenor l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2497; BBl 2006 3389).
 [^71]: Versiun tenor l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2497; BBl 2006 3389).
-[^72]: Integrà tras l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2497; BBl 2006 3389).
+[^72]: Versiun tenor l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2497; BBl 2006 3389).
 [^73]: Integrà tras l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2497; BBl 2006 3389).
-[^74]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
-[^75]: Versiun tenor l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2497; BBl 2006 3389).
-[^76]: Integrà tras l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2497; BBl 2006 3389).
-[^77]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
-[^78]: SR 313.0
+[^74]: Integrà tras l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2497; BBl 2006 3389).
+[^75]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
+[^76]: Abolì la terza frasa tras la cifra I 4 da la LF dals 17 da dec. 2021 davart l’armonisaziun dal rom penal, cun effect dapi il 1. da fan. 2023 (AS 2023 259; BBl 2018 2827).
+[^77]: Versiun tenor l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2497; BBl 2006 3389).
+[^78]: Integrà tras l’art. 2 dal COF dals 5 d’oct. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2497; BBl 2006 3389).
 [^79]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
-[^80]: SR 311.0
-[^81]: SR 313.0
-[^82]: Versiun tenor la cifra 19 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, en vigur dapi il 1. da schan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^83]: SR 173.32
-[^84]: SR 172.021
-[^85]: Versiun tenor la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. d’avr. 2020 (AS 2020 1003; BBl 2018 591).
-[^86]: Versiun tenor la cifra I 1 da l’O dals 12 da zer. 2020 davart l’adattaziun da leschas en consequenza da la midada da la designaziun da l’Administraziun federala da duana en il rom da ses ulteriur svilup, en vigur dapi il 1. da schan. 2022 (AS 2020 2743).
-[^87]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
+[^80]: SR 313.0
+[^81]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
+[^82]: SR 311.0
+[^83]: SR 313.0
+[^84]: Versiun tenor la cifra 19 da l’agiunta da la LF dals 17 da zer. 2005 davart il TAF, en vigur dapi il 1. da schan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^85]: SR 173.32
+[^86]: SR 172.021
+[^87]: Versiun tenor la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. d’avr. 2020 (AS 2020 1003; BBl 2018 591).
 [^88]: Versiun tenor la cifra I 1 da l’O dals 12 da zer. 2020 davart l’adattaziun da leschas en consequenza da la midada da la designaziun da l’Administraziun federala da duana en il rom da ses ulteriur svilup, en vigur dapi il 1. da schan. 2022 (AS 2020 2743).
-[^89]: Expressiun tenor la cifra I 1 da l’O dals 12 da zer. 2020 davart l’adattaziun da leschas en consequenza da la midada da la designaziun da l’Administraziun federala da duana en il rom da ses ulteriur svilup, en vigur dapi il 1. da schan. 2022 (AS 2020 2743). Questa midada è vegnida resguardada en l’entir decret.
-[^90]: Versiun tenor la cifra 3 da l’agiunta da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2017 (AS 2015 3631; BBl 2009 8533).
-[^91]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
-[^92]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
-[^93]: Versiun tenor la cifra 3 da l’agiunta da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2017 (AS 2015 3631; BBl 2009 8533).
-[^94]: Integrà tras la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
-[^95]: Integrà tras la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
+[^89]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
+[^90]: Versiun tenor la cifra I 1 da l’O dals 12 da zer. 2020 davart l’adattaziun da leschas en consequenza da la midada da la designaziun da l’Administraziun federala da duana en il rom da ses ulteriur svilup, en vigur dapi il 1. da schan. 2022 (AS 2020 2743).
+[^91]: Expressiun tenor la cifra I 1 da l’O dals 12 da zer. 2020 davart l’adattaziun da leschas en consequenza da la midada da la designaziun da l’Administraziun federala da duana en il rom da ses ulteriur svilup, en vigur dapi il 1. da schan. 2022 (AS 2020 2743). Questa midada è vegnida resguardada en l’entir decret.
+[^92]: Versiun tenor la cifra 3 da l’agiunta da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2017 (AS 2015 3631; BBl 2009 8533).
+[^93]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
+[^94]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
+[^95]: Versiun tenor la cifra 3 da l’agiunta da la LF dals 21 da zer. 2013, en vigur dapi il 1. da schan. 2017 (AS 2015 3631; BBl 2009 8533).
 [^96]: Integrà tras la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
 [^97]: Integrà tras la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
 [^98]: Integrà tras la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
 [^99]: Integrà tras la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
 [^100]: Integrà tras la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
 [^101]: Integrà tras la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
-[^102]: Integrà tras la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. d’avr. 2020 (AS 2020 1003; BBl 2018 591).
-[^103]: [BS 2 817; AS 1955 855]
-[^104]: [BS 2 834]
-[^105]: Integrà tras la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. d’avr. 2020 (AS 2020 1003; BBl 2018 591).
-[^106]: Integrà tras la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
-[^107]: [BS 2 834]
-[^108]: COCF dals 26 d’avr. 1993..
+[^102]: Integrà tras la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
+[^103]: Integrà tras la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
+[^104]: Integrà tras la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. d’avr. 2020 (AS 2020 1003; BBl 2018 591).
+[^105]: [BS 2 817; AS 1955 855]
+[^106]: [BS 2 834]
+[^107]: Integrà tras la cifra I da la LF dals 27 da sett. 2019, en vigur dapi il 1. d’avr. 2020 (AS 2020 1003; BBl 2018 591).
+[^108]: Integrà tras la cifra 1 da l’agiunta da la LF dals 22 da zer. 2007, en vigur dapi il 1. da fan. 2008 (AS 2008 2551; BBl 2006 1).
+[^109]: [BS 2 834]
+[^110]: COCF dals 26 d’avr. 1993.
