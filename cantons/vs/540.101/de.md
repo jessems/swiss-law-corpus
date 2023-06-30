@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "540.101"
 title: "Verordnung betreffend den Unterhalt, die Reinigung und die Kontrolle der Feuerungs- und Rauchabzugsanlagen"
 lang: "de"
-version: "2017-03-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/540.101/versions/1891/show_as_json"
+version: "2023-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/540.101/versions/3224/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19280"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>betreffend den Unterhalt, die Reinigung und die Kontrolle der Feuerungs- und Rauchabzugsanlagen
 
-vom 12.12.2001 (Stand 01.03.2017)
+vom 12.12.2001 (Stand 01.07.2023)
 
 Der Staatsrat des Kantons Wallis
 
@@ -25,7 +25,7 @@ eingesehen die Luftreinhalteverordnung des Bundes vom 16. Dezember 1985 (LRV);
 
 eingesehen das Gesetz zum Schutz gegen Feuer und Naturelemente vom 18. November 1977 (GSFN);
 
-auf Antrag des Departements für Volkswirtschaft, Institutionen und Sicherheit
+auf Antrag des für die Sicherheit zuständigen Departements, \*
 
 verordnet:
 
@@ -111,7 +111,7 @@ verordnet:
 - e) zusammenarbeiten mit dem zuständigen Gemeindeorgan bei den Gebäudeinspektionen;
 - f) \* erstellen eines schriftlichen Berichtes an das KAF mit einer Kopie an das zuständige Gemeindeorgan über alle Vorkommnisse und Unregelmässigkeiten, die eine Gefahr aufweisen können;
 - g) \* schriftliche Anzeige an das KAF jeder Reinigungsverweigerung sowie die Nichtbefolgung der gesetzlichen feuerpolizeilichen Vorschriften mit Kopie an das zuständige Gemeindeorgan;
-- h) \* anzeigen jeder Nichtbefolgung der gesetzlichen Vorschriften über die Luftreinhalteverordnung an die für den Umweltschutz zuständigen Dienststelle (nachstehend: DUS).
+- h) \* anzeigen jeder Nichtbefolgung der gesetzlichen Vorschriften über die Luftreinhalteverordnung an die Dienststelle für Umwelt (nachfolgend DUW).
 
 <sup>3</sup> Der Konzessionär muss den Wohnsitz in seinem Arbeitssektor oder in unmittelbarer Nähe haben. \*
 
@@ -145,7 +145,7 @@ verordnet:
 
 ###### Art. 11 Häufigkeit der jährlichen Reinigungen
 
-<sup>1</sup> Die Empfehlungen der Vereinigung Kantonaler Feuerversicherungen (VKF) gemäss dem Anhang 1 dieser Verordnung sind anwendbar. \*
+<sup>1</sup> Die Häufigkeit der Reinigungen ist in Anhang 1 dieser Verordnung festgelegt. \*
 
 <sup>2</sup> Ergänzungen: \*
 
@@ -198,17 +198,13 @@ verordnet:
 
 <sup>4</sup> Er ist verpflichtet, für Körper- und Materialschäden eine Haftpflichtversicherung abzuschliessen. Der Deckungsbetrag darf nicht unter 5'000'000 Franken liegen. \*
 
-###### Art. 15 Entzug der Konzession
+###### Art. 15 \* …
 
-<sup>1</sup> Unabhängig von den gesetzlichen Strafbestimmungen kann das für das Feuerwesen zuständige Departement auf Antrag der für die zivile Sicherheit und Militär zuständigen Dienststelle dem Kaminfegermeister, der seine Pflichten schwerwiegend und wiederholt verletzt und sich als unfähig oder unwürdig erweist, die Konzession entziehen. \*
-
-<sup>2</sup> Er wird vorgängig von der für die zivile Sicherheit und Militär zuständigen Dienststelle angehört. \*
-
-# 3 Obligatorische offizielle Feuerungskontrolle von Anlagen, die mit Heizöl extra-leicht, mit Gas oder mit Hoz betrieben werden \*
+# 3 Obligatorische amtliche Feuerungskontrolle an Anlagen für Öl, Gas oder Holz \*
 
 ###### Art. 16 Vollzugsbehörde
 
-<sup>1</sup> Das für den Umweltschutz zuständige Departement ist beauftragt, die obligatorische Feuerungskontrolle an Anlagen, die mit Heizöl extra-leicht, mit Gas oder mit Holz betrieben werden, zu vollziehen. \*
+<sup>1</sup> Das für den Umweltschutz zuständige Departement ist beauftragt, die obligatorische Feuerungskontrolle an Anlagen für Öl, Gas oder Holz zu vollziehen. \*
 
 <sup>2</sup> Es ist befugt, die Qualifikationen der spezialisierten Berufskörperschaften für die Feuerungskontrolle anzuerkennen. \*
 
@@ -217,12 +213,12 @@ verordnet:
 
 <sup>3</sup> Die amtliche Feuerungskontrolle wird durchgeführt von: \*
 
-- a) den für betroffene Brennstoffarten zugelassenen amtlichen Feuerungskontrolleuren oder der DUS für Installationen mit einer Kalorienleistung von maximal 1'000kW, Anlagen mit Holz inbegriffen;
-- b) der DUS für Installationen mit einer Kalorienleistung von über 1'000kW und für Installationen mit anderen festen Brennstoffen als Holz.
+- a) \* den amtlich zugelassenen Feuerungskontrolleuren für Öl- und Gasheizanlagen bis zu einer maximalen effektiven Wärmeleistung von 1'000 kW und für Holzheizanlagen bis zu 70 kW; die DUW behält sich das Recht vor, bei strittigen Kontrollergebnissen Nachprüfungen insbesondere durch eigene Messungen durchzuführen;
+- b) \* der DUW für Öl- und Gasheizanlagen mit einer effektiven Wärmeleistung über 1'000 kW und für Holz- oder andere Festbrennstoffanlagen über 70 kW.
 
 ###### Art. 17 Qualitätssicherung
 
-<sup>1</sup> Das für den Umweltschutz zuständige Departement definiert in einer Weisung zu dieser Verordnung die Anforderungen im Zusammenhang mit der delegierten Feuerungskontrolle. Es regelt insbesondere die Aus- und Weiterbildung, die Übergangslösung betreffend die Ausbildungsanforderungen, die zu erfüllenden Bedingungen für die Anerkennung der Service- und Brennerfirmen, die Ausschlusskriterien, den Verwaltungsablauf, die Vignette, die amtliche Expertise sowie die Richtpreise der Feuerungskontrolle. \*
+<sup>1</sup> Das für den Umweltschutz zuständige Departement legt im Rahmen seiner Befugnisse die Anforderungen im Zusammenhang mit der Kompetenzdelegation und in einer Anwendungsrichtlinie fest. Diese regelt insbesondere die Aus- und Weiterbildung, die Übergangslösung betreffend die Ausbildungsanforderungen, die zu erfüllenden Bedingungen für die Anerkennung der Firmen, die Qualitätssicherungs- und Ausschlusskriterien für Kontrolleure und Fach- oder Kaminfegerunternehmen, den Verwaltungsablauf, die vom Experten oder Feuerungsfachmann bei der amtlichen Kontrolle auszufüllende Kontrollvignette sowie die Richtpreise der Feuerungskontrolle. \*
 
 <sup>2</sup> Das für den Umweltschutz zuständige Departement überwacht die Durchführung der delegierten Aufgaben (Qualitätssicherung) und regelt die mit der Feuerungskontrolle verbundenen Streitfälle. \*
 
@@ -230,21 +226,30 @@ verordnet:
 
 ###### Art. 18 Amtliche Kontrolle und amtliche Kontrolleure \*
 
-<sup>1</sup> Eine amtliche Kontrolle besteht aus dem Messen der Emissionen von Heizungsanlangen gemäss den Empfehlungen des BAFU für die Feuerungskontrolle von Anlagen, die mit Heizöl extra-leicht oder mit Gas betrieben werden, respektiv jener über die Emissionsmessung von Luftfremdstoffen bei stationären Anlagen für Holz. \*
+<sup>1</sup> Eine amtliche Kontrolle besteht aus dem Messen der Emissionen von Heizungsanlangen gemäss den Empfehlungen des BAFU für die Kontrolle von Abgasen aus Feuerungen für Öl, Gas oder Holz. \*
 
 <sup>2</sup> Die zugelassenen amtlichen Feuerungskontrolleure werden durch das für den Umweltschutz zuständige Departement ernannt. Sie erhalten eine entsprechende Bestätigung der Kompetenzdelegation. \*
 
-<sup>3</sup> Dem zugelassenen amtlichen Feuerungskontrolleur, der gegen seine Verpflichtungen verstösst, wird die Bestätigung durch das für den Umweltschutz zuständige Departement entzogen. \*
+<sup>3</sup> Dem amtlich zugelassenen Feuerungskontrolleur, der seine Pflichten verletzt, wird nach einer Verwarnung die Zulassung vom für den Umweltschutz zuständige Departement entzogen. Er wird von der Liste der amtlich zugelassenen Feuerungsinspekteur gestrichen. \*
 
-<sup>4</sup> Das für den Umweltschutz zuständige Departement führt die Liste der zugelassenen amtlichen Feuerungskontrolleure; sie ist öffentlich. \*
+<sup>4</sup> Das für den Umweltschutz zuständige Departement führt die Liste der zugelassenen amtlichen Feuerungskontrolleure. Sie ist online einsehbar auf der Internetseite der DUW. Sie wird einmal jährlich im Amtsblatt des Staates Wallis publiziert. \*
 
 <sup>5</sup> Die zugelassenen amtlichen Feuerungskontrolleure sind berechtigt, die periodische amtliche Feuerungskontrolle durchzuführen.
 
+<sup>6</sup> Die Pflichten der Konzessionäre und amtlichen Kontrolleure bei der Feuerungskontrolle sind die folgenden: \*
+
+- a) alle sich aus dieser Verordnung ergebenden Aufgaben auszuführen;
+- b) die erforderliche Grundausbildung, die zur definitiven Ernennung führt, zu absolvieren;
+- c) die Anforderungen der Weiterbildung zu erfüllen;
+- d) der DUW die erforderlichen Informationen und Unterlagen innerhalb der erteilten Frist weiterzuleiten;
+- e) die sich aus dieser Verordnung ergebenden Aufgaben von Mitarbeitenden mit einer persönlichen Ernennung ausführen zu lassen;
+- f) die Qualitätssicherungskriterien einzuhalten.
+
 ###### Art. 19 \* Periodizität der amtlichen Kontrolle
 
-<sup>1</sup> Die mit Heizöl extra-leicht, mit Gas oder mit Holz betriebenen Feuerungsanlagen werden grundsätzlich alle zwei Jahre auf die Einhaltung der LRV-Grenzwerte überprüft.
+<sup>1</sup> Die Konformität der Feuerungsanlagen für Öl, Gas oder Holz wird in den von der LRV festgelegten Abständen kontrolliert. \*
 
-<sup>2</sup> Wird eine Anlage weniger als 100 Stunden pro Jahr in Betrieb genommen, kann die Anzahl der Messungen gemäss der LRV reduziert werden.
+<sup>2</sup> Wird eine Anlage weniger als 100 Stunden pro Jahr in Betrieb genommen, kann die Zahl der Messungen gemäss der LRV reduziert werden. Auf Verlangen der DUW muss dem amtlichen Kontrolleur jederzeit ein Auszug aus der Zählung der Betriebsstunden vorgelegt werden können. \*
 
 <sup>3</sup> Bei einem gemischten Brenner ist der Verbrenner, der pro Jahr weniger als 100 Stunden in Betrieb ist, der periodisch amtlichen Feuerungskontrolle nicht unterstellt.
 
@@ -252,51 +257,82 @@ verordnet:
 
 ###### Art. 20 \* Experten und Expertisen
 
-<sup>1</sup> Die Expertisen werden von Experten durchgeführt, welche durch das für den Umweltschutz zuständige Departement ernannt werden.
+<sup>1</sup> Die Expertisen zu Anlagen nach Artikel 16 Absatz 3 Buchstabe a werden von Experten durchgeführt, welche durch das für den Umweltschutz zuständige Departement ernannt werden. \*
 
-<sup>2</sup> Die Expertise einer Feuerungsanlage erfolgt alle sechs Jahre ab der letzten durchgeführten Expertise. Sie ist obligatorisch und gilt als periodische amtliche Kontrolle.
+<sup>2</sup> Die Expertise der Feuerungsanlagen ist in den folgenden Zeitabständen obligatorisch: \*
 
-<sup>3</sup> Die Expertise einer neuen oder sanierten Feuerungsanlage muss, gemäss LRV Artikel 2 Absatz 4, spätestens 90 Tage nach Inbetriebnahme durchgeführt werden, unter Vorbehalt von technischen Einschränkungen. Diese Expertise gilt als eine periodische amtliche Kontrolle, gemäss den in den Weisungen geltenden Bestimmungen.
+- a) \* alle 6 Jahre an Ölfeuerungsanlagen;
+- b) \* alle 8 Jahre an Gasfeuerungsanlagen;
+- c) \* alle 4 Jahre an Holzfeuerungsanlagen, ausser an Anlagen, die mit Reststoffen aus Holzindustrie und -gewerbe betrieben werden, wo die Expertise alle 2 Jahre stattfindet.
 
-<sup>4</sup> Wenn die Messungen einer Feuerungsanlage die Grenzwerte überschreiten, kann die Expertise nicht angenommen werden. Die Feuerungsanlage muss durch einen zugelassenen Feuerungsfachmann eingestellt werden.
+<sup>2<sup>bis</sup></sup> Sie ersetzt eine periodische Kontrolle oder die Abnahmemessung an einer neuen oder sanierten Anlage. \*
 
-<sup>5</sup> Ein Expertisenbericht (Anlage konform) wird einerseits dem Besitzer oder dem bestimmten Verantwortlichen und anderseits der DUS zugestellt.
+<sup>3</sup> Der amtliche Experte erstellt eine Expertise möglichst innerhalb von 3 Monaten, spätestens aber innerhalb von 12 Monaten nach der Sanierung oder Inbetriebnahme einer Anlage. Diese Expertise gilt als eine periodische amtliche Kontrolle. \*
 
-<sup>6</sup> Ein an einem gut sichtbaren Ort angebrachter Selbstkleber bestätigt die anerkannte Durchführung der Expertise.
+<sup>4</sup> Überschreiten die Ergebnisse der Feuerungsmessung einer Anlage die Grenzwerte, so wird sie durch die Expertise für nichtkonform erklärt. Die Anlage muss dann innerhalb von 30 Tagen durch eine nach Artikel 21 zugelassene Fachperson einreguliert werden. Der Einregulierbericht ist unverzüglich über den zuständigen Kaminfegermeister des Sektors an die DUW weiterzuleiten. \*
+
+<sup>5</sup> In jedem Fall sendet der Experte einen Bericht einerseits an den Eigentümer oder dem bestimmten Verantwortlichen und andererseits an die DUW. Anlagen ohne Konformitätsnachweis oder Kennzeichnung gemäss der Bundesverordnung über die Anforderungen an die Energieeffizienz von serienmässig hergestellten Anlagen, Fahrzeugen und Geräten (EnEV) werden in Zusammenarbeit mit der DUW dem Eigentümer oder dem bestimmten Verantwortlichen und den zuständigen Behörden gemeldet. \*
+
+<sup>6</sup> Um das positive Ergebnis der Kontrolle zu bestätigen, bringt der Experte die ordnungsgemäss ausgefüllte brennstoffspezifische Vignette an einer gut sichtbaren Stelle an der Anlage an. \*
+
+###### Art. 20a \* Vergütung von Feuerungskontrollen
+
+<sup>1</sup> Die Feuerungskontrollen werden nach dem Tarif in Anhang 3 dieser Verordnung vergütet. Dies gilt nur für Kontrollen von Holzfeuerungen bis 70 kW.
+
+<sup>2</sup> Die Berechnung der Feuerungskontrollpreise berücksichtigt den Anteil der Fixkosten gemäss Kaminfegerdienst-Tarif, und die variablen Kosten (wie z.B. Messgerätkosten, Ausbildung). Der Anteil der Fixkosten bei der Tarifberechnung wird auf der Grundlage des schweizerischen Index für Konsumentenpreise gemäss Artikel 13 Absatz 2 indexiert.
+
+<sup>3</sup> Der Kaminfegermeister stellt seine Leistung dem Eigentümer oder dem bestimmten Verantwortlichen in Rechnung. Gegen die Rechnung kann innert 30 Tagen nach der Zustellung bei der DUW schriftlich Einsprache erhoben werden, welche dann darüber verfügt.
+
+<sup>4</sup> Die Verfügung der DUW kann innerhalb von 30 Tagen nach ihrer Eröffnung beim Staatsrat angefochten werden.
 
 ###### Art. 21 \* Feuerungsfachleute
 
-<sup>1</sup> Feuerungsfachleute sind ermächtigt, Feuerungsanlagen in Betrieb zu nehmen, einzuregulieren und Sanierungsarbeiten auszuführen.
+<sup>1</sup> Feuerungsfachleute sind speziell befugt, Inbetriebnahmen, Einregulierungen, Änderungen oder Sanierungsarbeiten an Feuerungsanlagen vorzunehmen. \*
 
-<sup>2</sup> Feuerungsfachleute müssen vom für den Umweltschutz zuständigen Departement anerkannt sein, damit ihre Feuerungskontrollen amtliche Gültigkeit erlangen. Dazu müssen sie dem für den Umweltschutz zuständigen Departement ein Gesuch einreichen. Wenn die Bedingungen erfüllt sind, erhalten sie eine Anerkennungsurkunde. Damit werden ihre Messungen nach Einregulierung amtlich gültig.
+<sup>2</sup> Feuerungsfachleute müssen vom für den Umweltschutz zuständigen Departement anerkannt sein, damit ihre Feuerungskontrollen amtliche Gültigkeit erlangen. \*
 
-<sup>3</sup> Feuerungsanlagen mit Unterhalts- und Service-Abonnement können durch die Feuerungsfachleute offiziell kontrolliert werden, wenn diese als Feuerungskontrolleure anerkannt sind (Art. 18).
+<sup>3</sup> Nur Feuerungsanlagen mit einem jährlichen Wartungsvertrag dürfen von Feuerungsfachleuten, die nach Artikel 18 als Kontrolleure benannt sind, amtlich kontrolliert werden. Der zugelassene Fachmann muss bei der regelmässigen Kontrolle die Vignette ausfüllen. \*
 
-<sup>4</sup> Die Kontrolle einer sanierten Anlage muss in jedem Fall durch eine offizielle Expertise in den folgenden 12 Monaten nach der Inbetriebnahme bestätigt werden (Art. 20).
+<sup>4</sup> … \*
 
-<sup>5</sup> Das für den Umweltschutz zuständige Departement erstellt eine Liste aller anerkannten Feuerungsfachleute und/oder Feuerungskontrolleure. Die Liste ist öffentlich.
+<sup>5</sup> … \*
 
 ###### Art. 22 Mängel
 
-<sup>1</sup> Feuerungsanlagen entsprechen nicht den Anforderungen, wenn einer oder mehrere LRV-Grenzwerte überschritten werden.
+<sup>1</sup> Feuerungsanlagen entsprechen nicht den Anforderungen, wenn einer oder mehrere LRV-Grenzwerte überschritten werden. Dieser Zustand wird auf der Kontrollvignette festgehalten. \*
 
-<sup>2</sup> Die Besitzer von Feuerungsanlagen ohne Bescheinigung der Richtigkeit oder Markierung (LRV Art. 20 und Anhang 3 Ziff. 24) werden der DUS angezeigt. \*
+<sup>2</sup> … \*
 
-<sup>3</sup> Der zugelassene amtliche Feuerungskontrolleur informiert den Besitzer oder den bestimmten Verantwortlichen, wenn die Kontrollmessung einer Anlage nicht den Normen entspricht. Die Einregulierung ist innert 30 Tagen vorzunehmen.
+<sup>2<sup>bis</sup></sup> Der zugelassene amtliche Kontrolleur teilt dem Eigentümer oder dem bestimmten Verantwortlichen die Feststellung der Nichtkonformität unverzüglich schriftlich mit. \*
 
-<sup>4</sup> Die Einregulierarbeiten werden vom Besitzer oder vom bestimmten Verantwortlichen der Anlage einem anerkannten Feuerungsfachmann in Auftrag gegeben und sind innert der festgesetzten Frist auszuführen. Der Feuerungsfachmann bestätigt mit einem Bericht, welcher dem Auftraggeber sowie dem Feuerungskontrolleur, welcher die Anlage als nicht konform erklärt hat, zuzustellen ist, ob die Anlage einreguliert oder nicht einreguliert werden konnte. \*
+<sup>3</sup> Die Einregulierungsarbeiten müssen innerhalb von 30 Tagen nach der Benachrichtigung über die Feststellung der Nichtkonformität durchgeführt werden. \*
 
-<sup>5</sup> Eine Sanierung wird durch die DUS verfügt, wenn die Anlage nicht durch eine einfache Regulierung eingestellt werden kann. Die Sanierungsfrist wird gemäss Artikel 10 der LRV festgelegt, wobei der Höhe der Grenzwert-Überschreitung Rechnung zu tragen ist. Notfalls verfügt die DUS für die Dauer der Sanierung eine Betriebsbeschränkung oder die Stilllegung der Anlage.
+<sup>4</sup> Die Einregulierarbeiten werden vom Eigentümer oder vom bestimmten Verantwortlichen der Anlage einem anerkannten Feuerungsfachmann in Auftrag gegeben und sind innert der festgesetzten Frist auszuführen. Der Feuerungsfachmann bestätigt mit einem Messbericht, ob die Anlage einreguliert werden konnte oder nicht. Dieser Bericht ist zum einen dem Auftraggeber zuzustellen, zum anderen, \*
 
-<sup>6</sup> Die Sanierungsarbeiten müssen im Auftrag des Besitzers oder des bestimmten Verantwortlichen der Anlage innerhalb der Fristen ausgeführt werden. \*
+- a) \* wenn es für die Anlage einen jährlichen Wartungsvertrag gibt, an die DUW im Rahmen einer ordentlichen amtlichen Kontrolle, in den anderen Fällen an das für den Sektor zuständige Kaminfegerunternehmen;
+- b) \* wenn es für die Anlage keinen jährlichen Wartungsvertrag gibt, an das für den Sektor zuständige Kaminfegerunternehmen, das den Bericht an die DUW weiterleitet.
 
-<sup>7</sup> Nach Inbetriebnahme einer neuen Anlage oder nach einer Sanierung einer Anlage (LRV Art. 20 und Beilage 3 Ziff. 24) nimmt ein Experte eine Expertise vor und bestätigt die ordentliche Ausführung mittels eines Berichtes zuhanden des Auftraggebers und der DUS. \*
+<sup>5</sup> Eine Sanierung wird durch die DUW verfügt, wenn die Anlage nicht durch eine einfache Regulierung eingestellt werden kann. Nach Erhalt der formellen Sanierungsverfügung und der roten Vignette, die die erleichterten Werte und die Frist für die Instandsetzung angibt, bringt der Eigentümer oder der bestimmte Verantwortliche die Vignette am Wärmeerzeuger an. Die Sanierungsfrist wird gemäss Artikel 10 der LRV festgelegt, wobei der Höhe der Grenzwertüberschreitung Rechnung zu tragen ist. \*
+
+<sup>6</sup> Die Sanierungsarbeiten müssen im Auftrag des Besitzers oder des bestimmten Verantwortlichen der Anlage innerhalb der Fristen ausgeführt werden. Wenn bei einer Zwischenkontrolle die Ergebnisse die während der Sanierungsfrist gewährten erleichterten Werte überschreiten, wird die Frist auf der Grundlage der geltenden Kriterien erneut geprüft. Gegebenenfalls wird eine neue Verfügung mit einer verkürzten Sanierungsfrist erlassen. \*
+
+<sup>7</sup> Nach der Inbetriebnahme einer neuen Anlage oder nach einer Sanierung wird eine Expertise erstellt, um die ordnungsgemässe Konformität der Anlage zu bestätigen. Der Expertisenbericht wird dem Eigentümer oder dem bestimmten Verantwortlichen und der DUW zugestellt. \*
 
 ###### Art. 23 Zwangsmassnahmen
 
-<sup>1</sup> Werden die verfügten Arbeiten durch den Besitzer oder den bestimmten Verantwortlichen nicht ausgeführt, kann das für den Umweltschutz zuständige Departement, nach erfolgloser Mahnung, den Auftrag, auf Kosten des Besitzers oder des bestimmten Verantwortlichen der Anlage, einem Unternehmen ihrer Wahl übergeben. \*
+<sup>1</sup> Kommt der Eigentümer oder der bestimmte Verantwortliche der Instandsetzungspflicht nach Artikel 22 nicht nach, so ordnet das für den Umweltschutz zuständige Departement an, dass ein zugelassener Feuerungsfachmann nach einer letzten Mahnung unverzüglich die Instandsetzung vornimmt. Der Eigentümer oder der bestimmte Verantwortliche trägt die Kosten für die Ersatzvornahme. Die Behörde kann verlangen, dass Letzterer die voraussichtlichen Kosten vorschiesst. \*
 
 <sup>2</sup> Notfalls verfügt das für den Umweltschutz zuständige Departement die Stilllegung der Anlage, bis die vorgeschriebenen Arbeiten ausgeführt sind. \*
+
+# 3a Gemeinsame Bestimmung \*
+
+###### Art. 23a \* Entzug der Konzession
+
+<sup>1</sup> Auf gemeinsamen Antrag der DUW und des KAF kann das für die Feuerpolizei zuständige Departement nach einer Verwarnung einem Kaminfegermeister die Konzession entziehen, der in schwerwiegender oder wiederholter Weise gegen die ihm obliegenden Pflichten verstösst, wie sie insbesondere in den Artikeln 7 und 18 festgelegt sind.
+
+<sup>2</sup> Der Betroffene wird vorgängig von der DUW und vom KAF angehört.
+
+<sup>3</sup> Der Entzug der Konzession gilt für die gesamte Tätigkeit des Konzessionärs.
 
 # 4 Schlussbestimmungen
 
@@ -314,7 +350,7 @@ verordnet:
 
 ###### Art. A1-1 \* Häufigkeit der Reinigungen
 
-<sup>1</sup> Die Empfehlungen betreffend die Kontroll- und Reinigungsfristen von Feuerungsanlagen der Vereinigung Kantonaler Feuerversicherungen (VKF) sind anwendbar. Empfehlung betreffend die Kontroll- und Reinigungsfristen von Feuerungsanlagen - Ausgabe 2002.
+<sup>1</sup> … \*
 
 <sup>2</sup> Allgemeines:
 
@@ -346,20 +382,11 @@ verordnet:
 
 \*\*Sofern nur gelegentlich im Betrieb: nach Absprache mit der Gebäudeeigentümerin beziehungsweise dem Gebäudeeigentümer, deren Vertretung oder dem Betreiber.
 
-<sup>4</sup> Vollzug:
-
-- a) sofern die kantonalen Gesetzgebungen nicht anders vorsehen, werden die Kontrollen und Reinigungen durch die Kaminfegergeschäfte vollzoge. Bei Vorliegen besonderer Verhältnisse oder bei Streitigkeiten entscheidet die zuständige Behörde. Genehmigt durch den Vorstand der VKF am 26. September 2002.
-- b) diese Empfehlung stützt sich auf die wissenschaftliche Studie in den Jahren 2000 bis 2002, durchgeführt von:
-  -  der Vereinigung Kantonaler Feuerversicherungen (VKF),
-  -  dem Bundesamt für Umwelt, Wald und Landschaft (BUWAL),
-  -  dem Bundesamt für Energie (BFE),
-  -  dem Schweizerischen Kaminfegermeister-Verband (SKMV),
-
-und umfasst die Aspekte des Brandschutzes, Umweltschutzes und der Energieeinsparungen.
+<sup>4</sup> … \*
 
 # A2 Anhang 2 zu Artikel 13
 
-###### Art. A2-1 Allgemeinde Grundsätze
+###### Art. A2-1 Allgemeine Grundsätze \*
 
 <sup>1</sup> Der Eigentümer ist verantwortlich für den Unterhalt der Kamine und der Heizungseinrichtungen. Der Unterhalt erfolgt auf seine Kosten durch hiezu ermächtigte Spezialisten.
 
@@ -367,46 +394,46 @@ und umfasst die Aspekte des Brandschutzes, Umweltschutzes und der Energieeinspar
 
 ###### Art. A2-2 \* Kaminfegertarif
 
-<sup>1</sup> Für die im Rahmen des Kaminfegerdienstes durchgeführten Arbeiten wird der Preis pro Arbeitsminute auf 1.33 Franken festgelegt. Dieser Preis basiert auf dem Index vom August 2007 mit einem Wert von 158.7 Punkten.
+<sup>1</sup> Für die im Rahmen des Kaminfegerdienstes durchgeführten Arbeiten wird der Preis pro Arbeitsminute auf 1.40 Franken (exkl. MWST) festgelegt. Dieser Preis basiert auf dem Index vom November 2022 mit einem Wert von 105.5 Punkten (Basis 100=Dezember 2015). \*
 
-<sup>2</sup> Folgende Entschädigungen gelten für die verschiedenen Massnahmen:
+<sup>2</sup> Folgende Entschädigungen gelten für die verschiedenen Massnahmen (exkl. MWST): \*
 
 | Pos. | Bezeichnung | Minuten | Franken |
 |---|---|---|---|
-| 1.1 | Grundtaxe (einschliesslich der Überprüfung der nichtbenutzten Kamine) | 17 | 22.60 |
-| 2.1 | Zuschläge für entlegene Gebäude | 3 | 4.00 |
-| 3.1 | Kamine bis zu 3 Stockwerken | 12 | 15.95 |
-| 3.2 | Kamine bis zu 5 Stockwerken | 16 | 21.30 |
-| 3.3 | Kamine mehr als 5 Stockwerke | 20 | 26.60 |
+| 1.1 | Grundtaxe (einschliesslich der Überprüfung der nichtbenutzten Kamine) | 17 | 23.80 \* |
+| 2.1 | Zuschläge für entlegene Gebäude | 3 | 4.20 \* |
+| 3.1 | Kamine bis zu 3 Stockwerken | 12 | 16.80 \* |
+| 3.2 | Kamine bis zu 5 Stockwerken | 16 | 22.40 \* |
+| 3.3 | Kamine mehr als 5 Stockwerke | 20 | 28.00 \* |
 | 3.4 | Industrielle Kamine oder Zentralheizungen | In Regie |  |
 | 3.5 | Steigbare Kamine (Gr. Sektion mit Ummantelung, abgeschlossen) | In Regie |  |
-| 4.1 | Cheminées bis zu 3 Stockwerke, mit Herd und einfachem Rauchfang | 35 | 46.55 |
-| 4.2 | Cheminées bis zu 5 Stockwerke, mit Herd und einfachem Rauchfang | 39 | 51.85 |
-| 4.3 | Cheminées mit mehr als 5 Stockwerken, mit Herd und einfachem Rauchfang | 43 | 57.20 |
+| 4.1 | Cheminées bis zu 3 Stockwerke, mit Herd und einfachem Rauchfang | 35 | 49.00 \* |
+| 4.2 | Cheminées bis zu 5 Stockwerke, mit Herd und einfachem Rauchfang | 39 | 54.60 \* |
+| 4.3 | Cheminées mit mehr als 5 Stockwerken, mit Herd und einfachem Rauchfang | 43 | 60.20 \* |
 | 4.4 | Cheminées mit Wärmespeicher | In Regie |  |
-| 5.1 | Anschlussrohre von 1 bis 5m Länge | 6 | 8.00 |
-| 5.2 | Anschlussrohre von 5 bis 8m Länge | 10 | 13.30 |
+| 5.1 | Anschlussrohre von 1 bis 5m Länge | 6 | 8.40 \* |
+| 5.2 | Anschlussrohre von 5 bis 8m Länge | 10 | 14.00 \* |
 | 5.3 | Anschlussrohre von 8m und mehr | In Regie |  |
 | 6.1 | Holzöfen mit Rohren | In Regie |  |
 | 6.2 | Giltsteinöfen mit Rohren | In Regie |  |
-| 7.1 | Kochherd mit Wärmeplatten 30dm² | 18 | 23.95 |
-| 7.1.1 | Zuschlag pro 10dm² | 4 | 5.30 |
-| 7.1.2 | Zuschlag für Warmwasser- und Boilereinbauten | 4 | 5.30 |
-| 7.1.3 | Zuschlag für Bratöfen | 4 | 5.30 |
-| 7.2 | Lochherd mit 3 Kochlöchern (als Kochlöcher gelten Bratofen, aushebbare und eingebaute Schiffe und Kochplatten) | 10 | 13.30 |
-| 7.2.1 | Zuschlag für jedes zusätzliche Loch | 4 | 5.30 |
-| 7.2.2 | Zuschlag für Warmwasser- und Boilereinbauten | 4 | 5.30 |
-| 8.1 | Kochherd mit Zentralheizung bis zu 20kW bis zu 3 Zügen | 45 | 59.85 |
-| 8.2 | Kochherd mit Zentralheizung ab 20.1kW bis zu 3 Zügen | 55 | 73.15 |
-| 8.3 | Zuschlag für jeden weiteren Zug | 4 | 5.30 |
-| 8.4 | Zuschlag für Bratofen | 4 | 5.30 |
-| 9.1 | Heizöfen, Sitzöfen, Tragöfen, Kachelöfen, Backöfen und dergleichen Anlagen | 12 | 15.95 |
-| 9.1.1 | Zuschlag für jeden weiteren Zug (2 Züge unter je 50cm gelten als 1 Zug) | 4 | 5.30 |
-| 9.1.2 | Zuschlag für jeden weiteren Aufsatz | 6 | 8.00 |
-| 10.1 | Ölofen bis 10kW | 20 | 26.60 |
-| 10.2 | Ölofen ab 10.1kW | 25 | 33.25 |
-| 10.3 | Zuschlag für Zündung | 5 | 6.65 |
-| 10.4 | Zuschlag für Reinigung der Luftzufuhr | 10 | 13.30 |
+| 7.1 | Kochherd mit Wärmeplatten 30dm² | 18 | 25.20 \* |
+| 7.1.1 | Zuschlag pro 10dm² | 4 | 5.60 \* |
+| 7.1.2 | Zuschlag für Warmwasser- und Boilereinbauten | 4 | 5.60 \* |
+| 7.1.3 | Zuschlag für Bratöfen | 4 | 5.60 \* |
+| 7.2 | Lochherd mit 3 Kochlöchern (als Kochlöcher gelten Bratofen, aushebbare und eingebaute Schiffe und Kochplatten) | 10 | 14.00 \* |
+| 7.2.1 | Zuschlag für jedes zusätzliche Loch | 4 | 5.60 \* |
+| 7.2.2 | Zuschlag für Warmwasser- und Boilereinbauten | 4 | 5.60 \* |
+| 8.1 | Kochherd mit Zentralheizung bis zu 20kW bis zu 3 Zügen | 45 | 63.00 \* |
+| 8.2 | Kochherd mit Zentralheizung ab 20.1kW bis zu 3 Zügen | 55 | 77.00 \* |
+| 8.3 | Zuschlag für jeden weiteren Zug | 4 | 5.60 \* |
+| 8.4 | Zuschlag für Bratofen | 4 | 5.60 \* |
+| 9.1 | Heizöfen, Sitzöfen, Tragöfen, Kachelöfen, Backöfen und dergleichen Anlagen | 12 | 16.80 \* |
+| 9.1.1 | Zuschlag für jeden weiteren Zug (2 Züge unter je 50cm gelten als 1 Zug) | 4 | 5.60 \* |
+| 9.1.2 | Zuschlag für jeden weiteren Aufsatz | 6 | 8.40 \* |
+| 10.1 | Ölofen bis 10kW | 20 | 28.00 \* |
+| 10.2 | Ölofen ab 10.1kW | 25 | 35.00 \* |
+| 10.3 | Zuschlag für Zündung | 5 | 7.00 \* |
+| 10.4 | Zuschlag für Reinigung der Luftzufuhr | 10 | 14.00 \* |
 | 11.1 | Industrielle und gewerbliche Einrichtungen | In Regie |  |
 | 12.1 | Zuschlag für Arbeiten im Innern von Heizanlagen, erschwerte Arbeiten, Kontrolle | 50% |  |
 | 13.1 | Gasfeuerungen | In Regie |  |
@@ -415,38 +442,56 @@ und umfasst die Aspekte des Brandschutzes, Umweltschutzes und der Energieeinspar
 | 16.1 | Reiseentschädigung (für Reinigungen ausserhalb der Reinigungsrunde) | pro km | 1.00 |
 | 17.1 | Reisezeit | In Regie |  |
 | 17.2 | Reisezeit für die Strecke zu Fuss abseits eines befahrbaren Weges | In Regie |  |
-| 18.1 | Arbeiten in Regie (pro Stunde) | 60 | 79.80 |
-| 18.2 | Arbeiten in Regie (pro Minute) | 1 | 1.33 |
+| 18.1 | Arbeiten in Regie (pro Stunde) | 60 | 84.00 \* |
+| 18.2 | Arbeiten in Regie (pro Minute) | 1 | 1.40 \* |
 | 19.1 | Zuschlag für Arbeiten von 18h00-20h00 et de 06h00-07h00 | 25% |  |
 | 19.2 | Zuschlag für Samstagsarbeiten und Nachtzuschlag (20h00-06h00) | 50% |  |
 | 19.3 | Zuschlag für Sonntagsarbeiten | 100% |  |
 | 40.00 | Zentralheizungen inklusive Kamin und Verbindungswege bis zu 3m Nennleisung in kW |  |  |
-| 40.01 | bis zu 30kW | 50 | 66.50 |
-| 40.02 | von 30.1-40kW | 60 | 79.80 |
-| 40.03 | von 40.1-50kW | 65 | 86.45 |
-| 40.04 | von 50.1-60kW | 70 | 93.10 |
-| 40.05 | von 60.1-70kW | 75 | 99.75 |
-| 40.06 | von 70.1-80kW | 80 | 106.40 |
-| 40.07 | von 80.1-90kW | 85 | 113.05 |
-| 40.08 | von 90.1-100kW | 90 | 119.70 |
-| 40.09 | von 100.1-150kW | 110 | 146.30 |
-| 40.10 | von 150.1-200kW | 125 | 166.25 |
-| 50.01 | von 200.1-250kW | 140 | 186.20 |
-| 50.02 | von 250.1-300kW | 155 | 206.15 |
-| 50.03 | von 300.1-350kW | 170 | 226.10 |
-| 50.04 | von 350.1-400kW | 180 | 239.40 |
-| 50.05 | von 400.1-450kW | 190 | 252.70 |
-| 50.06 | von 450.1-500kW | 200 | 266.00 |
-| 50.07 | von 500.1-600kW | 210 | 279.30 |
-| 50.08 | von 600.1-700kW | 220 | 292.60 |
-| 50.09 | von 700.1-800kW | 230 | 305.90 |
-| 50.10 | von 800.1-900kW | 240 | 319.20 |
-| 60.01 | von 900.1-1'000kW | 250 | 332.50 |
+| 40.01 | bis zu 30kW | 50 | 70.00 \* |
+| 40.02 | von 30.1-40kW | 60 | 84.00 \* |
+| 40.03 | von 40.1-50kW | 65 | 91.00 \* |
+| 40.04 | von 50.1-60kW | 70 | 98.00 \* |
+| 40.05 | von 60.1-70kW | 75 | 105.00 \* |
+| 40.06 | von 70.1-80kW | 80 | 112.00 \* |
+| 40.07 | von 80.1-90kW | 85 | 119.00 \* |
+| 40.08 | von 90.1-100kW | 90 | 126.00 \* |
+| 40.09 | von 100.1-150kW | 110 | 154.00 \* |
+| 40.10 | von 150.1-200kW | 125 | 175.00 \* |
+| 50.01 | von 200.1-250kW | 140 | 196.00 \* |
+| 50.02 | von 250.1-300kW | 155 | 217.00 \* |
+| 50.03 | von 300.1-350kW | 170 | 238.00 \* |
+| 50.04 | von 350.1-400kW | 180 | 252.00 \* |
+| 50.05 | von 400.1-450kW | 190 | 266.00 \* |
+| 50.06 | von 450.1-500kW | 200 | 280.00 \* |
+| 50.07 | von 500.1-600kW | 210 | 294.00 \* |
+| 50.08 | von 600.1-700kW | 220 | 308.00 \* |
+| 50.09 | von 700.1-800kW | 230 | 322.00 \* |
+| 50.10 | von 800.1-900kW | 240 | 336.00 \* |
+| 60.01 | von 900.1-1'000kW | 250 | 350.00 \* |
 | 60.02 | Für Einrichtungen über 1'000 kW | In Regie |  |
-| 60.03 | Zuschlag für Einbauten und Verbrennungshilfen | 10% des Preises für die Reinigung der Heizungsanlage |  |
+| 60.03 | Zuschlag für Einbauten und Verbrennungshilfen | 10% des Preises für die Reinigung der Heizungsanlage | \* |
 | 70.01 | Alkalische Reinigung mit Abwasserentsorgung, maximal | 50% des Preises für die Reinigung der Heizungsanlage |  |
 | 70.02 | Entsorgungsgebühren für den Russ auf eine geordnete Schuttablage | gemäss Gemeindegebühren |  |
 | 70.03 | Kehrichtsackgebühr | gemäss Gemeindegebühren |  |
+
+# A3 Anhang 3 zu Artikel 20a \*
+
+###### Art. A3-1 \* Allgemeine Grundsätze
+
+<sup>1</sup> Die Feuerungskontrolle von Holzfeuerungen bis 70 kW ist obligatorisch. Sie wird unter Kontrolle des Departements durch den offiziellen Kaminfegerdienst auf Kosten des Eigentümers durchgeführt.
+
+###### Art. A3-2 \* Feuerungskontrolltarif von Holzfeuerungen bis 70 kW
+
+<sup>1</sup> Folgende Entschädigungen gelten für die verschiedenen Feuerungskontrollen (exkl. MWST):
+
+| Pos. | Bezeichnung | Franken |
+|---|---|---|
+| 1. | Abnahmemessung für automatische Heizkessel | 307.15 |
+| 2. | Periodische Kontrolle für automatische Heizkessel | 280.15 |
+| 3. | Abnahmemessung für handbeschickte Heizkessel | 314.15 |
+| 4. | Periodische Kontrolle für handbeschickte Heizkessel | 287.15 |
+| 5. | Feuerungskontrolle für Einzelraumfeuerungen | 266.15 |
 
 CSW BO/Abl. 51/2001
 
@@ -530,12 +575,117 @@ CSW BO/Abl. 51/2001
 | 25.06.2008 | 25.07.2008 | Art. A1-1 | eingefügt | BO/Abl. 30/2008 |
 | 25.06.2008 | 25.07.2008 | Art. A2-2 | totalrevidiert | BO/Abl. 30/2008 |
 | 08.03.2017 | 01.03.2017 | Art. A2-2 | totalrevidiert | BO/Abl. 11/2017 |
+| 21.06.2023 | 01.07.2023 | Ingress | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 7 Abs. 2, h) | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 11 Abs. 1 | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 15 | aufgehoben | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Titel 3 | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 16 Abs. 1 | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 16 Abs. 3, a) | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 16 Abs. 3, b) | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 17 Abs. 1 | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 18 Abs. 1 | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 18 Abs. 3 | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 18 Abs. 4 | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 18 Abs. 6 | eingefügt | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 19 Abs. 1 | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 19 Abs. 2 | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 20 Abs. 1 | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 20 Abs. 2 | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 20 Abs. 2, a) | eingefügt | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 20 Abs. 2, b) | eingefügt | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 20 Abs. 2, c) | eingefügt | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 20 Abs. 2<sup>bis</sup> | eingefügt | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 20 Abs. 3 | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 20 Abs. 4 | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 20 Abs. 5 | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 20 Abs. 6 | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 20a | eingefügt | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 21 Abs. 1 | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 21 Abs. 2 | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 21 Abs. 3 | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 21 Abs. 4 | aufgehoben | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 21 Abs. 5 | aufgehoben | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 22 Abs. 1 | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 22 Abs. 2 | aufgehoben | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 22 Abs. 2<sup>bis</sup> | eingefügt | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 22 Abs. 3 | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 22 Abs. 4 | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 22 Abs. 4, a) | eingefügt | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 22 Abs. 4, b) | eingefügt | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 22 Abs. 5 | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 22 Abs. 6 | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 22 Abs. 7 | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 23 Abs. 1 | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Titel 3a | eingefügt | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. 23a | eingefügt | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A1-1 Abs. 1 | aufgehoben | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A1-1 Abs. 4 | aufgehoben | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-1 | Titel geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 Abs. 1 | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 Abs. 2 | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 Abs. 2, Tabelle, "1.1" / "Franken" | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 Abs. 2, Tabelle, "2.1" / "Franken" | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 Abs. 2, Tabelle, "3.1" / "Franken" | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 Abs. 2, Tabelle, "3.2" / "Franken" | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 Abs. 2, Tabelle, "3.3" / "Franken" | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 Abs. 2, Tabelle, "4.1" / "Franken" | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 Abs. 2, Tabelle, "4.2" / "Franken" | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 Abs. 2, Tabelle, "4.3" / "Franken" | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 Abs. 2, Tabelle, "5.1" / "Franken" | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 Abs. 2, Tabelle, "5.2" / "Franken" | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 Abs. 2, Tabelle, "7.1" / "Franken" | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 Abs. 2, Tabelle, "7.1.1" / "Franken" | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 Abs. 2, Tabelle, "7.1.2" / "Franken" | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 Abs. 2, Tabelle, "7.1.3" / "Franken" | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 Abs. 2, Tabelle, "7.2" / "Franken" | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 Abs. 2, Tabelle, "7.2.1" / "Franken" | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 Abs. 2, Tabelle, "7.2.2" / "Franken" | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 Abs. 2, Tabelle, "8.1" / "Franken" | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 Abs. 2, Tabelle, "8.2" / "Franken" | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 Abs. 2, Tabelle, "8.3" / "Franken" | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 Abs. 2, Tabelle, "8.4" / "Franken" | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 Abs. 2, Tabelle, "9.1" / "Franken" | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 Abs. 2, Tabelle, "9.1.1" / "Franken" | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 Abs. 2, Tabelle, "9.1.2" / "Franken" | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 Abs. 2, Tabelle, "10.1" / "Franken" | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 Abs. 2, Tabelle, "10.2" / "Franken" | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 Abs. 2, Tabelle, "10.3" / "Franken" | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 Abs. 2, Tabelle, "10.4" / "Franken" | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 Abs. 2, Tabelle, "18.1" / "Franken" | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 Abs. 2, Tabelle, "18.2" / "Franken" | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 Abs. 2, Tabelle, "40.01" / "Franken" | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 Abs. 2, Tabelle, "40.02" / "Franken" | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 Abs. 2, Tabelle, "40.03" / "Franken" | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 Abs. 2, Tabelle, "40.04" / "Franken" | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 Abs. 2, Tabelle, "40.05" / "Franken" | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 Abs. 2, Tabelle, "40.06" / "Franken" | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 Abs. 2, Tabelle, "40.07" / "Franken" | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 Abs. 2, Tabelle, "40.08" / "Franken" | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 Abs. 2, Tabelle, "40.09" / "Franken" | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 Abs. 2, Tabelle, "40.10" / "Franken" | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 Abs. 2, Tabelle, "50.01" / "Franken" | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 Abs. 2, Tabelle, "50.02" / "Franken" | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 Abs. 2, Tabelle, "50.03" / "Franken" | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 Abs. 2, Tabelle, "50.04" / "Franken" | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 Abs. 2, Tabelle, "50.05" / "Franken" | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 Abs. 2, Tabelle, "50.06" / "Franken" | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 Abs. 2, Tabelle, "50.07" / "Franken" | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 Abs. 2, Tabelle, "50.08" / "Franken" | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 Abs. 2, Tabelle, "50.09" / "Franken" | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 Abs. 2, Tabelle, "50.10" / "Franken" | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 Abs. 2, Tabelle, "60.01" / "Franken" | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A2-2 Abs. 2, Tabelle, "60.03" / "Franken" | geändert | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Titel A3 | eingefügt | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A3-1 | eingefügt | RO/AGS 2023-076 |
+| 21.06.2023 | 01.07.2023 | Art. A3-2 | eingefügt | RO/AGS 2023-076 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 12.12.2001 | 01.01.2002 | Erstfassung | BO/Abl. 51/2001 |
+| Ingress | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
 | Art. 1 Abs. 2, c) | 25.06.2008 | 25.07.2008 | geändert | BO/Abl. 30/2008 |
 | Art. 1 Abs. 3 | 25.06.2008 | 25.07.2008 | geändert | BO/Abl. 30/2008 |
 | Art. 2 Abs. 1 | 25.06.2008 | 25.07.2008 | geändert | BO/Abl. 30/2008 |
@@ -551,6 +701,7 @@ CSW BO/Abl. 51/2001
 | Art. 7 Abs. 2, f) | 25.06.2008 | 25.07.2008 | geändert | BO/Abl. 30/2008 |
 | Art. 7 Abs. 2, g) | 25.06.2008 | 25.07.2008 | geändert | BO/Abl. 30/2008 |
 | Art. 7 Abs. 2, h) | 25.06.2008 | 25.07.2008 | geändert | BO/Abl. 30/2008 |
+| Art. 7 Abs. 2, h) | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
 | Art. 7 Abs. 3 | 25.06.2008 | 25.07.2008 | geändert | BO/Abl. 30/2008 |
 | Art. 7 Abs. 4 | 25.06.2008 | 25.07.2008 | geändert | BO/Abl. 30/2008 |
 | Art. 8 Abs. 2 | 25.06.2008 | 25.07.2008 | geändert | BO/Abl. 30/2008 |
@@ -562,6 +713,7 @@ CSW BO/Abl. 51/2001
 | Art. 10 Abs. 4 | 25.06.2008 | 25.07.2008 | geändert | BO/Abl. 30/2008 |
 | Art. 10 Abs. 5 | 25.06.2008 | 25.07.2008 | eingefügt | BO/Abl. 30/2008 |
 | Art. 11 Abs. 1 | 25.06.2008 | 25.07.2008 | geändert | BO/Abl. 30/2008 |
+| Art. 11 Abs. 1 | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
 | Art. 11 Abs. 2 | 25.06.2008 | 25.07.2008 | geändert | BO/Abl. 30/2008 |
 | Art. 11 Abs. 3 | 25.06.2008 | 25.07.2008 | geändert | BO/Abl. 30/2008 |
 | Art. 11 Abs. 4 | 25.06.2008 | 25.07.2008 | aufgehoben | BO/Abl. 30/2008 |
@@ -578,36 +730,137 @@ CSW BO/Abl. 51/2001
 | Art. 14 Abs. 2 | 25.06.2008 | 25.07.2008 | geändert | BO/Abl. 30/2008 |
 | Art. 14 Abs. 3 | 25.06.2008 | 25.07.2008 | geändert | BO/Abl. 30/2008 |
 | Art. 14 Abs. 4 | 25.06.2008 | 25.07.2008 | eingefügt | BO/Abl. 30/2008 |
+| Art. 15 | 21.06.2023 | 01.07.2023 | aufgehoben | RO/AGS 2023-076 |
 | Art. 15 Abs. 1 | 25.06.2008 | 25.07.2008 | geändert | BO/Abl. 30/2008 |
 | Art. 15 Abs. 2 | 25.06.2008 | 25.07.2008 | geändert | BO/Abl. 30/2008 |
 | Titel 3 | 25.06.2008 | 25.07.2008 | geändert | BO/Abl. 30/2008 |
+| Titel 3 | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
 | Art. 16 Abs. 1 | 25.06.2008 | 25.07.2008 | geändert | BO/Abl. 30/2008 |
+| Art. 16 Abs. 1 | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
 | Art. 16 Abs. 2 | 25.06.2008 | 25.07.2008 | geändert | BO/Abl. 30/2008 |
 | Art. 16 Abs. 2, a) | 25.06.2008 | 25.07.2008 | aufgehoben | BO/Abl. 30/2008 |
 | Art. 16 Abs. 2, b) | 25.06.2008 | 25.07.2008 | aufgehoben | BO/Abl. 30/2008 |
 | Art. 16 Abs. 3 | 25.06.2008 | 25.07.2008 | eingefügt | BO/Abl. 30/2008 |
+| Art. 16 Abs. 3, a) | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. 16 Abs. 3, b) | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
 | Art. 17 Abs. 1 | 25.06.2008 | 25.07.2008 | geändert | BO/Abl. 30/2008 |
+| Art. 17 Abs. 1 | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
 | Art. 17 Abs. 2 | 25.06.2008 | 25.07.2008 | geändert | BO/Abl. 30/2008 |
 | Art. 17 Abs. 3 | 25.06.2008 | 25.07.2008 | eingefügt | BO/Abl. 30/2008 |
 | Art. 18 | 25.06.2008 | 25.07.2008 | Titel geändert | BO/Abl. 30/2008 |
 | Art. 18 Abs. 1 | 25.06.2008 | 25.07.2008 | geändert | BO/Abl. 30/2008 |
+| Art. 18 Abs. 1 | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
 | Art. 18 Abs. 2 | 25.06.2008 | 25.07.2008 | geändert | BO/Abl. 30/2008 |
 | Art. 18 Abs. 3 | 25.06.2008 | 25.07.2008 | geändert | BO/Abl. 30/2008 |
+| Art. 18 Abs. 3 | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
 | Art. 18 Abs. 4 | 25.06.2008 | 25.07.2008 | geändert | BO/Abl. 30/2008 |
+| Art. 18 Abs. 4 | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. 18 Abs. 6 | 21.06.2023 | 01.07.2023 | eingefügt | RO/AGS 2023-076 |
 | Art. 19 | 25.06.2008 | 25.07.2008 | totalrevidiert | BO/Abl. 30/2008 |
+| Art. 19 Abs. 1 | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. 19 Abs. 2 | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
 | Art. 20 | 25.06.2008 | 25.07.2008 | totalrevidiert | BO/Abl. 30/2008 |
+| Art. 20 Abs. 1 | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. 20 Abs. 2 | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. 20 Abs. 2, a) | 21.06.2023 | 01.07.2023 | eingefügt | RO/AGS 2023-076 |
+| Art. 20 Abs. 2, b) | 21.06.2023 | 01.07.2023 | eingefügt | RO/AGS 2023-076 |
+| Art. 20 Abs. 2, c) | 21.06.2023 | 01.07.2023 | eingefügt | RO/AGS 2023-076 |
+| Art. 20 Abs. 2<sup>bis</sup> | 21.06.2023 | 01.07.2023 | eingefügt | RO/AGS 2023-076 |
+| Art. 20 Abs. 3 | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. 20 Abs. 4 | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. 20 Abs. 5 | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. 20 Abs. 6 | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. 20a | 21.06.2023 | 01.07.2023 | eingefügt | RO/AGS 2023-076 |
 | Art. 21 | 25.06.2008 | 25.07.2008 | totalrevidiert | BO/Abl. 30/2008 |
+| Art. 21 Abs. 1 | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. 21 Abs. 2 | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. 21 Abs. 3 | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. 21 Abs. 4 | 21.06.2023 | 01.07.2023 | aufgehoben | RO/AGS 2023-076 |
+| Art. 21 Abs. 5 | 21.06.2023 | 01.07.2023 | aufgehoben | RO/AGS 2023-076 |
+| Art. 22 Abs. 1 | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
 | Art. 22 Abs. 2 | 25.06.2008 | 25.07.2008 | geändert | BO/Abl. 30/2008 |
+| Art. 22 Abs. 2 | 21.06.2023 | 01.07.2023 | aufgehoben | RO/AGS 2023-076 |
+| Art. 22 Abs. 2<sup>bis</sup> | 21.06.2023 | 01.07.2023 | eingefügt | RO/AGS 2023-076 |
+| Art. 22 Abs. 3 | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
 | Art. 22 Abs. 4 | 25.06.2008 | 25.07.2008 | geändert | BO/Abl. 30/2008 |
+| Art. 22 Abs. 4 | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. 22 Abs. 4, a) | 21.06.2023 | 01.07.2023 | eingefügt | RO/AGS 2023-076 |
+| Art. 22 Abs. 4, b) | 21.06.2023 | 01.07.2023 | eingefügt | RO/AGS 2023-076 |
+| Art. 22 Abs. 5 | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
 | Art. 22 Abs. 6 | 25.06.2008 | 25.07.2008 | geändert | BO/Abl. 30/2008 |
+| Art. 22 Abs. 6 | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
 | Art. 22 Abs. 7 | 25.06.2008 | 25.07.2008 | eingefügt | BO/Abl. 30/2008 |
+| Art. 22 Abs. 7 | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
 | Art. 23 Abs. 1 | 25.06.2008 | 25.07.2008 | geändert | BO/Abl. 30/2008 |
+| Art. 23 Abs. 1 | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
 | Art. 23 Abs. 2 | 25.06.2008 | 25.07.2008 | geändert | BO/Abl. 30/2008 |
+| Titel 3a | 21.06.2023 | 01.07.2023 | eingefügt | RO/AGS 2023-076 |
+| Art. 23a | 21.06.2023 | 01.07.2023 | eingefügt | RO/AGS 2023-076 |
 | Art. 24 Abs. 1 | 25.06.2008 | 25.07.2008 | geändert | BO/Abl. 30/2008 |
 | Art. 24 Abs. 2 | 25.06.2008 | 25.07.2008 | geändert | BO/Abl. 30/2008 |
 | Titel A1 | 25.06.2008 | 25.07.2008 | eingefügt | BO/Abl. 30/2008 |
 | Art. A1-1 | 25.06.2008 | 25.07.2008 | eingefügt | BO/Abl. 30/2008 |
+| Art. A1-1 Abs. 1 | 21.06.2023 | 01.07.2023 | aufgehoben | RO/AGS 2023-076 |
+| Art. A1-1 Abs. 4 | 21.06.2023 | 01.07.2023 | aufgehoben | RO/AGS 2023-076 |
+| Art. A2-1 | 21.06.2023 | 01.07.2023 | Titel geändert | RO/AGS 2023-076 |
 | Art. A2-2 | 11.04.2005 | 06.05.2005 | totalrevidiert | BO/Abl. 18/2005 |
 | Art. A2-2 | 07.03.2008 | 14.03.2008 | totalrevidiert | BO/Abl. 11/2008 |
 | Art. A2-2 | 25.06.2008 | 25.07.2008 | totalrevidiert | BO/Abl. 30/2008 |
 | Art. A2-2 | 08.03.2017 | 01.03.2017 | totalrevidiert | BO/Abl. 11/2017 |
+| Art. A2-2 Abs. 1 | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2 | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "1.1" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "2.1" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "3.1" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "3.2" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "3.3" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "4.1" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "4.2" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "4.3" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "5.1" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "5.2" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "7.1" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "7.1.1" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "7.1.2" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "7.1.3" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "7.2" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "7.2.1" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "7.2.2" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "8.1" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "8.2" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "8.3" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "8.4" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "9.1" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "9.1.1" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "9.1.2" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "10.1" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "10.2" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "10.3" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "10.4" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "18.1" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "18.2" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "40.01" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "40.02" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "40.03" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "40.04" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "40.05" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "40.06" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "40.07" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "40.08" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "40.09" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "40.10" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "50.01" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "50.02" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "50.03" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "50.04" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "50.05" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "50.06" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "50.07" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "50.08" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "50.09" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "50.10" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "60.01" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Art. A2-2 Abs. 2, Tabelle, "60.03" / "Franken" | 21.06.2023 | 01.07.2023 | geändert | RO/AGS 2023-076 |
+| Titel A3 | 21.06.2023 | 01.07.2023 | eingefügt | RO/AGS 2023-076 |
+| Art. A3-1 | 21.06.2023 | 01.07.2023 | eingefügt | RO/AGS 2023-076 |
+| Art. A3-2 | 21.06.2023 | 01.07.2023 | eingefügt | RO/AGS 2023-076 |
