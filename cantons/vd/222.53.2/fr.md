@@ -1,17 +1,17 @@
 ---
 jurisdiction: "VD"
 number: "222.53.2"
-title: "ARRÊTÉ établissant un contrat-type de vignolage pour les districts d'Aigle, de Vevey et de Lavaux"
+title: "ARRÊTÉ établissant un contrat-type de vignolage pour les districts d'Aigle, de Riviera-Pays d'Enhaut et de Lavaux-Oron"
 lang: "fr"
-version: "1994-11-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/1c60c228-201f-4a31-aad2-e533ef6d2a3b/html"
+version: "2023-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/222.53.2?id=4730f730-449f-477c-9852-6a2ff4624b9f"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19307"
 format: "portal-html"
 ---
 
 ARRÊTÉ
 
-établissant un contrat-type de vignolage pour les districts d'Aigle, de Vevey et de Lavaux
+établissant un contrat-type de vignolage pour les districts d'Aigle, de Riviera-Pays d'Enhaut et de Lavaux-Oron
 
 (ACTT-vavl)
 
@@ -29,7 +29,9 @@ arrête
 
 ###### Art. 1 Champ d'application[^4]
 
-<sup>1</sup> Le présent contrat-type de vignolage régit les relations entre les propriétaires de vignes situées dans les districts d'Aigle, de Vevey et de Lavaux et leurs vignerons-tâcherons.
+<sup>1</sup> Le présent contrat-type de vignolage régit les relations entre les propriétaires de vignes situées dans les districts d'Aigle, de Riviera-Pays d'Enhaut et de Lavaux-Oron et leurs vignerons-tâcherons.
+
+<sup>2</sup> Les autres ayants-droits sur des vignes, notamment à titre de locataire, de fermier ou d'usufruitier, sont assimilés aux propriétaires de vignes au sein du présent contrat-type, lequel régit donc leurs relations avec les vignerons-tâcherons dans les districts susmentionnés.
 
 ###### Art. 2 Effets
 
@@ -154,7 +156,7 @@ arrête
 
 ###### Art. 15 Contribution aux cotisations d'une assurance pour perte de gain en cas de maladie[^7]
 
-<sup>1</sup> Le propriétaire participe au paiement de la prime d'assurance-maladie couvrant l'indemnité journalière destinée à compenser la perte de gain, pour autant que le vigneron-tâcheron soit effectivement assuré pour ce risque. Cette participation est fixée en pourcentage, selon le barème de calculation des charges sociales recommandé par le Groupement des propriétaires de vignes des districts d'Aigle, de Vevey et de Lavaux et le Groupement vaudois des vignerons-tâcherons.
+<sup>1</sup> Le propriétaire participe au paiement de la prime d'assurance-maladie couvrant l'indemnité journalière destinée à compenser la perte de gain, pour autant que le vigneron-tâcheron soit effectivement assuré pour ce risque. Cette participation est fixée en pourcentage, selon le barème de calculation des charges sociales recommandé par le Groupement des propriétaires de vignes des districts d'Aigle, de Riviera-Pays d'Enhaut et de Lavaux-Oron et le Groupement vaudois des vignerons-tâcherons.
 
 ###### Art. 16 Vacances payées
 
@@ -162,7 +164,7 @@ arrête
 
 ###### Art. 17 Renchérissement[^8]
 
-<sup>1</sup> Le Groupement des vignerons-tâcherons et le Groupement des propriétaires de vignes des districts d'Aigle, de Vevey et de Lavaux se réunissent chaque année en septembre pour discuter de l'adaptation du présent contrat-type, compte tenu de la variation du coût de la vie et des circonstances économiques.
+<sup>1</sup> Le Groupement des vignerons-tâcherons et le Groupement des propriétaires de vignes des districts d'Aigle, de Riviera-Pays d'Enhaut et de Lavaux-Oron se réunissent chaque année en septembre pour discuter de l'adaptation du présent contrat-type, compte tenu de la variation du coût de la vie et des circonstances économiques.
 
 ###### Art. 18 Avances et règlement des comptes
 
@@ -210,5 +212,5 @@ arrête
 [^4]: Historique: Modif. 1 du 14.06.2023 (Modification Al. 1; entrée en vigueur au 01.07.2023; Introduction Al. 2; entrée en vigueur au 01.07.2023)
 [^5]: Montant fixé pour le règlement des comptes 1994, indexé chaque année par le Groupement des vignerons-tâcherons et les propriétaires de vignes
 [^6]: Loi fédérale du 25.06.1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (RS 831.40)
-[^7]: Historique: Modif. 1 du 14.06.2023 (Introduction Art. 1, Al. 2; entrée en vigueur au 01.07.2023; Modification Al. 1; entrée en vigueur au 01.07.2023)
-[^8]: Historique: Modif. 1 du 14.06.2023 (Introduction Art. 1, Al. 2; entrée en vigueur au 01.07.2023; Modification Al. 1; entrée en vigueur au 01.07.2023)
+[^7]: Historique: Modif. 1 du 14.06.2023 (Modification Al. 1; entrée en vigueur au 01.07.2023)
+[^8]: Historique: Modif. 1 du 14.06.2023 (Modification Al. 1; entrée en vigueur au 01.07.2023)
