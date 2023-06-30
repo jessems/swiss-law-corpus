@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "290"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2019-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/290/versions/3325/show_as_json"
+version: "2023-07-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/290/versions/4090/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10384"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz<br>zum Bundesgesetz über Schuldbetreibung und Konkurs
 
 (EGSchKG)
 
-vom 22.10.1996 (Stand 01.01.2019)
+vom 22.10.1996 (Stand 01.07.2023)
 
 Der Grosse Rat des Kantons Luzern,
 
@@ -154,6 +154,12 @@ beschliesst:
 
 <sup>1</sup> Werden ausserordentliche oder ausseramtliche Konkursverwaltungen eingesetzt, kann das Kantonsgericht die Revision der Rechnungsführung auf deren Kosten anordnen.
 
+###### § 17b \* Strafanzeige
+
+<sup>1</sup> Die Betreibungs- und Konkursbeamten sowie die für sie tätigen Personen sind zur Strafanzeige bei den Strafverfolgungsbehörden berechtigt, wenn sie bei ihrer Tätigkeit eine strafbare Handlung nach den Bestimmungen des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^9] feststellen, für welche konkrete Verdachtsmomente vorliegen. Vorbehalten bleiben Anzeigepflichten nach dem Bundesgesetz über Schuldbetreibung und Konkurs.
+
+<sup>2</sup> Für Anzeigen bedarf es keiner Entbindung von der Geheimhaltungspflicht gemäss § 52 des Personalgesetzes vom 26. Juni 2001[^10].
+
 # 3 Sachwalter
 
 ###### § 18 Begriff
@@ -177,7 +183,7 @@ beschliesst:
 
 <sup>2</sup> Das Patent ist auf Gesuch hin wieder zu erteilen, wenn der Grund für den Entzug weggefallen ist.
 
-<sup>3</sup> Für das Verfahren und die Kosten sind die Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^9] sinngemäss anwendbar.
+<sup>3</sup> Für das Verfahren und die Kosten sind die Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972[^11] sinngemäss anwendbar.
 
 ###### § 21 Aufsicht über das Sachwalterwesen; Disziplinarmassnahmen
 
@@ -185,7 +191,7 @@ beschliesst:
 
 <sup>2</sup> Es kann bei Pflichtverletzungen von Patentinhabern sowie von Dritten, welche mit Sachwalteraufgaben betraut sind, Disziplinarmassnahmen nach § 17 ergreifen.
 
-<sup>3</sup> Stehen Pflichtverletzungen im Zusammenhang mit einer Parteivertretung, kommen die Disziplinarmassnahmen nach § 11 des Anwaltsgesetzes[^10] zur Anwendung. \*
+<sup>3</sup> Stehen Pflichtverletzungen im Zusammenhang mit einer Parteivertretung, kommen die Disziplinarmassnahmen nach § 11 des Anwaltsgesetzes[^12] zur Anwendung. \*
 
 <sup>4</sup> Die disziplinarrechtliche Verantwortlichkeit besteht ohne Rücksicht auf ein Strafverfahren oder einen Zivilprozess.
 
@@ -199,7 +205,7 @@ beschliesst:
 
 <sup>1</sup> Die Gebühren und Entschädigungen, welche die Sachwalter für ihre Verrichtungen beziehen können, richten sich nach der Gebührenverordnung zum SchKG.
 
-<sup>2</sup> Soweit die Sachwalter als Parteivertreter tätig sind, gelten die Bestimmungen der Kostenverordnung des Kantonsgerichtes[^11] sinngemäss. \*
+<sup>2</sup> Soweit die Sachwalter als Parteivertreter tätig sind, gelten die Bestimmungen der Kostenverordnung des Kantonsgerichtes[^13] sinngemäss. \*
 
 # 4 Verfahren
 
@@ -215,7 +221,7 @@ beschliesst:
 
 <sup>2</sup> Die Beschwerdeinstanz holt die Vernehmlassung des betreffenden Amts sowie einer allfälligen Gegenpartei ein, wenn die Beschwerde nicht offensichtlich unbegründet ist.
 
-<sup>3</sup> Das Verfahren ist schriftlich. Die Vorschriften der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008[^12] über das summarische Verfahren (Art. 248 ff.) kommen sinngemäss zur Anwendung. Vorbehalten bleiben die Verfahrensvorschriften des SchKG. \*
+<sup>3</sup> Das Verfahren ist schriftlich. Die Vorschriften der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008[^14] über das summarische Verfahren (Art. 248 ff.) kommen sinngemäss zur Anwendung. Vorbehalten bleiben die Verfahrensvorschriften des SchKG. \*
 
 ###### § 28 \* …
 
@@ -237,16 +243,16 @@ beschliesst:
 
 <sup>1</sup> Folgende Erlasse werden aufgehoben:
 
-- a. Gesetz betreffend die Anwendung des Bundesgesetzes über Schuldbetreibung und Konkurs vom 11. April 1889, vom 30. November 1915[^13],
-- b. Gesetz über die Ausübung des Sachwalterberufs vom 6. Oktober 1942[^14].
+- a. Gesetz betreffend die Anwendung des Bundesgesetzes über Schuldbetreibung und Konkurs vom 11. April 1889, vom 30. November 1915[^15],
+- b. Gesetz über die Ausübung des Sachwalterberufs vom 6. Oktober 1942[^16].
 
 ###### § 33 Änderung von Erlassen
 
-<sup>1</sup> Das Gesetz über die Gerichtsorganisation vom 28. Januar 1913[^15] sowie das Gewerbepolizeigesetz vom 23. Januar 1995[^16] werden gemäss Anhang[^17] geändert.
+<sup>1</sup> Das Gesetz über die Gerichtsorganisation vom 28. Januar 1913[^17] sowie das Gewerbepolizeigesetz vom 23. Januar 1995[^18] werden gemäss Anhang[^19] geändert.
 
 ###### § 34 Inkrafttreten
 
-<sup>1</sup> Das Gesetz tritt am 1. Januar 1997 in Kraft. Es unterliegt dem fakultativen Referendum[^18].
+<sup>1</sup> Das Gesetz tritt am 1. Januar 1997 in Kraft. Es unterliegt dem fakultativen Referendum[^20].
 
 K 1996 2897 | G 1997 12
 
@@ -270,6 +276,7 @@ K 1996 2897 | G 1997 12
 | § 12 | 10.05.2010 | 01.01.2011 | geändert | G 2010 129 |
 | § 16 | 10.05.2010 | 01.01.2011 | geändert | G 2010 129 |
 | § 17a | 10.05.2010 | 01.01.2011 | eingefügt | G 2010 129 |
+| § 17b | 20.03.2023 | 01.07.2023 | eingefügt | G 2023-053 |
 | § 21 Abs. 3 | 10.05.2010 | 01.01.2011 | geändert | G 2010 129 |
 | § 22 Abs. 2 | 04.03.2002 | 01.06.2002 | geändert | G 2002 129 |
 | § 23 Abs. 2 | 25.01.2016 | 01.05.2016 | geändert | G 2016 67 |
@@ -307,6 +314,7 @@ K 1996 2897 | G 1997 12
 | 25.01.2016 | 01.05.2016 | § 8 Abs. 3 | eingefügt | G 2016 67 |
 | 25.01.2016 | 01.05.2016 | § 23 Abs. 2 | geändert | G 2016 67 |
 | 10.09.2018 | 01.01.2019 | § 7a | eingefügt | G 2018-063 |
+| 20.03.2023 | 01.07.2023 | § 17b | eingefügt | G 2023-053 |
 
 [^1]: SR 281.1
 [^2]: GR 1996 550
@@ -316,13 +324,15 @@ K 1996 2897 | G 1997 12
 [^6]: SR 281.1
 [^7]: SRL Nr. 23
 [^8]: SR 281.35. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-[^9]: SRL Nr. 40
-[^10]: SRL Nr. 280. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-[^11]: SRL Nr. 265
-[^12]: SR 272
-[^13]: G X 101 (SRL Nr. 290)
-[^14]: (G XIII 38 (SRL Nr. 970)
-[^15]: SRL Nr. 260
-[^16]: SRL Nr. 955
-[^17]: Die Erlassänderungen, die der Grosse Rat am 22. Oktober 1996 zusammen mit dem Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs beschlossen hat, bilden gemäss § 33 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 11. Januar 1997 in der Gesetzessammlung veröffentlicht wurde (G 1997 21). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
-[^18]: Die Referendumsfrist lief am 27. Dezember 1996 unbenützt ab (K 1997 39).
+[^9]: SR 311.0
+[^10]: SRL Nr. 51
+[^11]: SRL Nr. 40
+[^12]: SRL Nr. 280. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+[^13]: SRL Nr. 265
+[^14]: SR 272
+[^15]: G X 101 (SRL Nr. 290)
+[^16]: (G XIII 38 (SRL Nr. 970)
+[^17]: SRL Nr. 260
+[^18]: SRL Nr. 955
+[^19]: Die Erlassänderungen, die der Grosse Rat am 22. Oktober 1996 zusammen mit dem Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs beschlossen hat, bilden gemäss § 33 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 11. Januar 1997 in der Gesetzessammlung veröffentlicht wurde (G 1997 21). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Erlassänderungen verzichtet.
+[^20]: Die Referendumsfrist lief am 27. Dezember 1996 unbenützt ab (K 1997 39).
