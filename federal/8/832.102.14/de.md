@@ -4,8 +4,8 @@ sr: "832.102.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/867"
 title: "Verordnung des EDI vom 20. November 2012 über die Datensätze für die Datenweitergabe zwischen Leistungserbringern und Versicherern"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/867/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2012-867-20220101-de-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/867/20230701/de/xml/fedlex-data-admin-ch-eli-cc-2012-867-20230701-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des EDI<br>über die Datensätze für die Datenweitergabe zwischen <br>Leistungserbringern und Versicherern
 
-vom 20. November 2012 (Stand am 1. Januar 2022)
+vom 20. November 2012 (Stand am 1. Juli 2023)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -61,7 +61,7 @@ Anhang
 | Dauer der künstlichen Beatmung | 4.4.V01 | Anzahl Stunden |
 | Aufnahmegewicht | 4.5.V01 | in Gramm |
 | Abklärung Garant | 2.2.V06 | 0 = nein 1 = ja 9 = unbekannt |
-| Begründung für stationären Aufenthalt | – | 1-99[^3] |
+| Begründung für stationären Aufenthalt | – | Gemäss Spalte «Nr.» in Anhang 1*a* Ziffer II der Krankenpflege-Leistungsverordnung vom 29. Sept. 1995[^3] |
 
 ### 1.3 Administrativer Datensatz
 
@@ -96,4 +96,4 @@ Anhang
 
 [^1]: SR 832.102
 [^2]: SR 431.012.1
-[^3]: Gemäss Anhang 1a KLV Ziff. II. Kriterien zugunsten einer stationären Durchführung (SR 832.112.31).
+[^3]: SR 832.112.31

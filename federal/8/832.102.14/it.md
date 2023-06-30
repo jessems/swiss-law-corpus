@@ -4,8 +4,8 @@ sr: "832.102.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/867"
 title: "Ordinanza del DFI del 20 novembre 2012 sugli insiemi di dati per la trasmissione dei dati tra fornitori di prestazioni e assicuratori"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/867/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2012-867-20220101-it-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/867/20230701/it/xml/fedlex-data-admin-ch-eli-cc-2012-867-20230701-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza del DFI<br>sugli insiemi di dati per la trasmissione dei dati tra fornitori di prestazioni e assicuratori
 
-del 20 novembre 2012 (Stato 1° gennaio 2022)
+del 20 novembre 2012 (Stato 1° luglio 2023)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -64,7 +64,7 @@ ICD-10 Classificazione statistica internazionale delle malattie e dei problemi s
 | Durata della respirazione artificiale | 4.4.V01 | Numero di ore |
 | Peso all’ammissione | 4.5.V01 | In grammi |
 | Chiarimento garante | 2.2.V06 | 0 = no 1 = sì 9 = sconosciuto |
-| Motivazione della degenza in ospedale | – | 1-99[^3] |
+| Motivazione della degenza in ospedale | – | Secondo la colonna «N.» dell’allegato 1*a* cifra II dell’ordinanza del 29 settembre 1995[^3] sulle prestazioni |
 
 ### 1.3 Insieme di dati amministrativi
 
@@ -98,4 +98,4 @@ ICD-10 Classificazione statistica internazionale delle malattie e dei problemi s
 
 [^1]: RS 832.102
 [^2]: RS 431.012.1
-[^3]: Secondo l’all. 1a OPre cifra II. Criteri a favore di un’esecuzione stazionaria (RS 832.112.31).
+[^3]: RS 832.112.31
