@@ -5,28 +5,28 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1697_1697_1697"
 title: "Loi fédérale du 13 décembre 1996 sur le contrôle des biens utilisables à des fins civiles et militaires, des biens militaires spécifiques et des biens stratégiques (Loi sur le contrôle des biens, LCB)"
 short: "LCB"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1697_1697_1697/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1997-1697_1697_1697-20220101-fr-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1697_1697_1697/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-1997-1697_1697_1697-20230701-fr-xml-13.xml"
 format: "akn"
 ---
 
 946.202
 
-Loi fédérale<br>sur le contrôle des biens utilisables à des fins <br>civiles et militaires, des biens militaires spécifiques et <br>des biens stratégiques**[^1]**
+Loi fédérale<br>sur le contrôle des biens utilisables à des fins <br>civiles et militaires, des biens militaires spécifiques et <br>des biens stratégiques[^1]
 
 (Loi sur le contrôle des biens, LCB)
 
-du 13 décembre 1996 (Etat le 1<sup>er</sup> janvier 2022)
+du 13 décembre 1996 (État le 1<sup>er</sup> juillet 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu la compétence de la Confédération en matière de relations extérieures[^2],<br>vu l’art. 64<sup>bis</sup> de la constitution[^3],[^4]<br>vu le message du Conseil fédéral du 22 février 1995[^5],
+vu l’art. 54, al. 1, de la Constitution[^2],[^3]<br>vu le message du Conseil fédéral du 22 février 1995[^4],
 
 arrête:
 
 # Section 1 Dispositions générales
 
-###### Art. 1[^6] But
+###### Art. 1[^5] But
 
 La présente loi vise à contrôler les biens à double usage, les biens militaires spécifiques et les biens stratégiques.
 
@@ -36,9 +36,9 @@ La présente loi vise à contrôler les biens à double usage, les biens militai
 
 <sup>2</sup> Le Conseil fédéral détermine les biens à double usage et les biens militaires spécifiques qui, faisant l’objet de mesures de contrôle internationales non obligatoires du point de vue du droit international, relèvent de la présente loi.
 
-<sup>2bis</sup> Il détermine également les biens stratégiques qui, faisant l’objet d’accords internationaux, relèvent de la présente loi.[^7]
+<sup>2bis</sup> Il détermine également les biens stratégiques qui, faisant l’objet d’accords internationaux, relèvent de la présente loi.[^6]
 
-<sup>3</sup> La présente loi ne s’applique que dans la mesure où la loi fédérale du 13 décembre 1996[^8] sur le matériel de guerre ou la loi du 23 décembre 1959[^9] sur l’énergie atomique n’est pas applicable.
+<sup>3</sup> La présente loi ne s’applique que dans la mesure où la loi fédérale du 13 décembre 1996[^7] sur le matériel de guerre ou la loi du 23 décembre 1959[^8] sur l’énergie atomique n’est pas applicable.
 
 ###### Art. 3 Définitions
 
@@ -47,7 +47,7 @@ On entend:
 - a. par *biens:* les marchandises, les technologies et les logiciels;
 - b. par *biens à double usage:* les biens utilisables à des fins aussi bien civiles que militaires;
 - c. par *biens militaires spécifiques:* les biens qui ont été conçus ou modifiés à des fins militaires, mais qui ne sont pas des armes, des munitions, des explosifs militaires ni d’autres moyens de combat ou pour la conduite du combat, ainsi que les avions militaires d’entraînement avec point d’emport;
-- c<sup>bis</sup>.[^10] par *biens stratégiques**:* les biens qui font partie d’une infrastructure critique;
+- c<sup>bis</sup>.[^9] par *biens stratégiques**:* les biens qui font partie d’une infrastructure critique;
 - d. par *technologie:* les informations, non accessibles au public et ne servant pas à la recherche scientifique fondamentale, qui sont nécessaires au développement, à la fabrication ou à l’utilisation d’un bien;
 - e. par *courtage:* la création des conditions essentielles en vue de passer des contrats, ou la conclusion elle-même de contrats, lorsque les prestations sont fournies par des tiers, quel que soit le lieu où se trouvent les biens.
 
@@ -59,7 +59,7 @@ En application d’accords internationaux, le Conseil fédéral peut:
 
 - a.
   instaurer le régime du permis et l’obligation de déclarer, et ordonner des mesures de surveillance concernant:
-  - 1.[^11] la recherche, le développement, la fabrication, l’entreposage, le transfert et l’utilisation de biens;
+  - 1.[^10] la recherche, le développement, la fabrication, l’entreposage, le transfert et l’utilisation de biens;
   - 2. l’importation, l’exportation, le transit et le courtage de biens;
 - b. établir des prescriptions sur les inspections.
 
@@ -78,18 +78,18 @@ L’octroi du permis est exclu si:
 
 - a. l’activité envisagée contrevient à des accords internationaux;
 - b. l’activité envisagée contrevient aux mesures de contrôle internationales non obligatoires du point de vue du droit international soutenues par la Suisse;
-- c. des mesures de coercition fondées sur la loi du 22 mars 2002 sur les embargos[^12] ont été édictées.[^13]
+- c. des mesures de coercition fondées sur la loi du 22 mars 2002 sur les embargos[^11] ont été édictées.[^12]
 
 <sup>1bis</sup>
 
 Le permis est en outre refusé s’il y a une raison de croire que l’activité envisagée:
 
 - a. pourrait favoriser des groupes terroristes ou la criminalité organisée;
-- b. pourrait porter atteinte à une infrastructure critique internationale à laquelle participe la Suisse.[^14]
+- b. pourrait porter atteinte à une infrastructure critique internationale à laquelle participe la Suisse.[^13]
 
-<sup>2</sup> Les permis concernant les biens militaires spécifiques sont en outre refusés lorsque les Nations Unies ou certains États qui, comme la Suisse, participent à des mesures internationales de contrôle des exportations[^15], interdisent l’exportation de tels biens, et si les principaux partenaires commerciaux de la Suisse s’associent à ces mesures d’interdiction.
+<sup>2</sup> Les permis concernant les biens militaires spécifiques sont en outre refusés lorsque les Nations Unies ou certains États qui, comme la Suisse, participent à des mesures internationales de contrôle des exportations[^14], interdisent l’exportation de tels biens, et si les principaux partenaires commerciaux de la Suisse s’associent à ces mesures d’interdiction.
 
-<sup>3</sup> Le Conseil fédéral règle le refus du permis d’exportation ou de courtage des biens à double usage visés à l’art. 2, al. 2, qui peuvent être utilisés pour la surveillance d’Internet et des communications mobiles.[^16]
+<sup>3</sup> Le Conseil fédéral règle le refus du permis d’exportation ou de courtage des biens à double usage visés à l’art. 2, al. 2, qui peuvent être utilisés pour la surveillance d’Internet et des communications mobiles.[^15]
 
 ###### Art. 7 Retrait du permis
 
@@ -120,7 +120,7 @@ Le Conseil fédéral peut prévoir des allégements ou des exceptions aux mesure
 
 <sup>1</sup> Les organes de contrôle sont autorisés à pénétrer dans les locaux commerciaux des personnes tenues de fournir des renseignements et à les visiter, pendant les heures habituelles de travail et sans préavis; ils ont aussi le droit de prendre connaissance de tous les documents utiles. Ils séquestrent les pièces à conviction. Sont réservées des prescriptions plus rigoureuses du droit de procédure en cas de présomption d’actes punissables.
 
-<sup>2</sup> Ils peuvent faire appel aux organes de police des cantons et des communes ainsi qu’aux organes d’enquête de l’Office fédéral de la douane et de la sécurité des frontières. En présence d’indices d’infraction à la présente loi, ils peuvent faire appel au Service de renseignement de la Confédération et aux organes de police compétents de cette dernière.[^17]
+<sup>2</sup> Ils peuvent faire appel aux organes de police des cantons et des communes ainsi qu’aux organes d’enquête de l’Office fédéral de la douane et de la sécurité des frontières. En présence d’indices d’infraction à la présente loi, ils peuvent faire appel au Service de renseignement de la Confédération et aux organes de police compétents de cette dernière.[^16]
 
 <sup>3</sup> Les organes de contrôle sont habilités, dans la limite des objectifs de la présente loi, à traiter des données personnelles. En ce qui concerne les données personnelles sensibles, seules peuvent être traitées les données sur des poursuites ou des sanctions pénales et administratives. Le traitement d’autres données personnelles sensibles est autorisé lorsqu’il est indispensable au règlement d’un cas.
 
@@ -132,7 +132,7 @@ Le Conseil fédéral peut prévoir des allégements ou des exceptions aux mesure
 
 Le Conseil fédéral désigne les services compétents et règle le détail de la procédure. Le contrôle à la frontière incombe aux organes de douane.
 
-###### Art. 12[^18] Voies de droit
+###### Art. 12[^17] Voies de droit
 
 En cas de recours déposé contre une décision prise en vertu de la présente loi, les dispositions générales de la procédure administrative fédérale sont applicables.
 
@@ -140,13 +140,13 @@ En cas de recours déposé contre une décision prise en vertu de la présente l
 
 Le Conseil fédéral renseigne l’Assemblée fédérale sur l’application de la présente loi par le biais des rapports sur la politique économique extérieure.
 
-# Section 5 Dispositions pénales[^19]
+# Section 5 Dispositions pénales
 
 ###### Art. 14 Crimes et délits
 
 <sup>1</sup>
 
-Sera puni de l’emprisonnement ou d’une amende de 1 million de francs au plus quiconque, intentionnellement:
+Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, intentionnellement:[^18]
 
 - a. sans être titulaire d’un permis, fabrique, entrepose, transfère, utilise, importe, exporte, fait transiter ou se livre au courtage des marchandises ou n’observe pas les conditions et les charges prévues dans un permis;
 - b. sans être titulaire d’un permis, transfère des technologies ou des logiciels à des destinataires à l’étranger ou se livre à leur courtage ou n’observe pas les conditions et les charges prévues dans un permis;
@@ -155,26 +155,26 @@ Sera puni de l’emprisonnement ou d’une amende de 1 million de francs au plus
 - e. fait ou fait faire le courtage des biens, les livre ou les fait livrer, les transfère ou les fait transférer à un destinataire ou vers un lieu de destination autre que celui qui figure dans le permis;
 - f. fait parvenir des biens à un tiers, dont il sait ou doit présumer qu’il les transmettra, directement ou indirectement, à un utilisateur final auquel ils ne doivent pas être livrés.
 
-<sup>2</sup> En cas d’infraction grave, la peine sera la réclusion pour dix ans au plus. La peine privative de liberté pourra être assortie d’une amende de 5 millions de francs au plus.
+<sup>2</sup> En cas d’infraction grave, l’auteur est puni d’une peine privative de liberté d’un à dix ans.[^19]
 
-<sup>3</sup> Si l’auteur a agi par négligence, la peine sera l’emprisonnement pour six mois au plus ou une amende pouvant s’élever jusqu’à 100 000 francs.
+<sup>3</sup> L’auteur est puni d’une peine pécuniaire s’il agit par négligence.[^20]
 
 ###### Art. 15 Contraventions
 
 <sup>1</sup>
 
-Sera puni des arrêts ou d’une amende de 100 000 francs au plus, quiconque, intentionnellement:
+Est puni d’une amende de 100 000 francs au plus quiconque, intentionnellement:[^21]
 
 - a. refuse de fournir les renseignements, les documents ou l’accès aux locaux commerciaux prévus par les art. 9 et 10, al. 1, ou fait de fausses déclarations;
 - b. contrevient d’une autre manière à la présente loi, à l’une de ses dispositions d’exécution dont la violation est déclarée punissable, ou encore à une décision se référant aux dispositions pénales du présent art., sans que son comportement soit punissable en vertu d’une autre infraction.
 
 <sup>2</sup> La tentative et la complicité sont punissables.
 
-<sup>3</sup> Si l’auteur agit par négligence, la peine sera une amende de 40 000 francs au plus.
+<sup>3</sup> L’auteur est puni d’une amende de 40 000 francs au plus s’il agit par négligence.[^22]
 
-<sup>4</sup> L’action pénale se prescrit par cinq ans. En cas d’interruption de la prescription, ce délai ne peut être dépassé de plus de la moitié.
+<sup>4</sup> L’action pénale se prescrit par cinq ans.[^23]
 
-###### Art. 15a[^20] Inobservation de prescriptions d’ordre
+###### Art. 15a[^24] Inobservation de prescriptions d’ordre
 
 <sup>1</sup>
 
@@ -187,17 +187,17 @@ Sera puni d’une amende de 5000 francs au plus quiconque, intentionnellement ou
 
 ###### Art. 16 Infractions dans les entreprises
 
-En cas d’infraction commise dans une entreprise, l’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^21] est applicable.
+En cas d’infraction commise dans une entreprise, l’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^25] est applicable.
 
-###### Art. 17[^22] Confiscation de matériel
+###### Art. 17[^26] Confiscation de matériel
 
-Le juge prononce, alors même qu’aucune personne déterminée n’est punissable, la confiscation du matériel en cause si aucune garantie ne peut être donnée pour une utilisation ultérieure conforme au droit. Le matériel confisqué ainsi que le produit éventuel de sa liquidation sont dévolus à la Confédération, sous réserve de l’application de la loi fédérale du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées[^23].
+Le juge prononce, alors même qu’aucune personne déterminée n’est punissable, la confiscation du matériel en cause si aucune garantie ne peut être donnée pour une utilisation ultérieure conforme au droit. Le matériel confisqué ainsi que le produit éventuel de sa liquidation sont dévolus à la Confédération, sous réserve de l’application de la loi fédérale du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées[^27].
 
 ###### Art. 18 Juridiction, obligation de dénoncer
 
-<sup>1</sup> La poursuite et le jugement des infractions visées aux art. 14 et 15 relèvent de la juridiction pénale fédérale.[^24]
+<sup>1</sup> La poursuite et le jugement des infractions visées aux art. 14 et 15 relèvent de la juridiction pénale fédérale.[^28]
 
-<sup>1bis</sup> La loi fédérale du 22 mars 1974 sur le droit pénal administratif[^25] est applicable à la poursuite et au jugement des infractions visées à l’art. 15*a*.[^26]
+<sup>1bis</sup> La loi fédérale du 22 mars 1974 sur le droit pénal administratif[^29] est applicable à la poursuite et au jugement des infractions visées à l’art. 15*a*.[^30] L’autorité de poursuite et de jugement est le Secrétariat d’État à l’économie.[^31]
 
 <sup>2</sup> Les autorités habilitées à délivrer les permis et chargées du contrôle, les organes de police des cantons et des communes, ainsi que les organes des douanes sont tenus de dénoncer au Ministère public de la Confédération les infractions à la présente loi qu’ils ont découvertes ou dont ils ont eu connaissance dans l’exercice de leurs fonctions.
 
@@ -235,7 +235,7 @@ Si l’État étranger accorde la réciprocité, elles peuvent communiquer les d
 
 <sup>5</sup> Les dispositions relatives à l’entraide judiciaire internationale en matière pénale sont réservées.
 
-###### Art. 21[^27] Service d’information
+###### Art. 21[^32] Service d’information
 
 Un service d’information acquiert, traite et communique les données nécessaires à l’exécution de la présente loi, à la prévention des infractions et à la poursuite pénale.
 
@@ -245,7 +245,7 @@ Un service d’information acquiert, traite et communique les données nécessai
 
 <sup>1</sup> Le Conseil fédéral arrête les dispositions d’exécution.
 
-<sup>2</sup> Le Département fédéral de l’économie, de la formation et de la recherche peut adapter les listes que le Conseil fédéral établit en application de l’art. 2, al. 1 à 2<sup>bis</sup>, et de l’art. 8, al. 2, let. b.[^28]
+<sup>2</sup> Le Département fédéral de l’économie, de la formation et de la recherche peut adapter les listes que le Conseil fédéral établit en application de l’art. 2, al. 1 à 2<sup>bis</sup>, et de l’art. 8, al. 2, let. b.[^33]
 
 ###### Art. 23 Référendum et entrée en vigueur
 
@@ -253,34 +253,39 @@ Un service d’information acquiert, traite et communique les données nécessai
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> octobre 1997[^29]
+Date de l’entrée en vigueur: 1<sup>er</sup> octobre 1997[^34]
 
 [^1]: Nouvelle teneur selon l’art. 2 à l’AF du 26 sept. 2014 sur l’approbation et la mise en œuvre de l’Ac. de coopération entre la Suisse, d’une part, et l’UE et ses États membres, d’autre part, relatif aux programmes européens de navigation par satellite, en vigueur depuis le 1er juil. 2016 (RO 2016 2191; FF 2014 343).
-[^2]: Cette compétence correspond à l’art. 54, al. 1 de la Cst. du 18 avr. 1999 (RS 101).
-[^3]: [RS 1 3]. À la disp. mentionnée correspond l’art. 123 de la Cst. du 18 avr. 1999 (RS 101).
-[^4]: Nouvelle teneur selon le ch. I 4 de la LF du 22 juin 2001 relative à la coordination de la législation sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des biens, en vigueur depuis le 1er mars 2002 (RO 2002 248; FF 2000 3151).
-[^5]: FF 1995 II 1251
-[^6]: Nouvelle teneur selon l’art. 2 à l’AF du 26 sept. 2014 sur l’approbation et la mise en œuvre de l’Ac. de coopération entre la Suisse, d’une part, et l’UE et ses États membres, d’autre part, relatif aux programmes européens de navigation par satellite, en vigueur depuis le 1er juil. 2016 (RO 2016 2191; FF 2014 343).
-[^7]: Introduit par l’art. 2 à l’AF du 26 sept. 2014 sur l’approbation et la mise en œuvre de l’Ac. de coopération entre la Suisse, d’une part, et l’UE et ses États membres, d’autre part, relatif aux programmes européens de navigation par satellite, en vigueur depuis le 1er juil. 2016 (RO 2016 2191; FF 2014 343).
-[^8]: RS 514.51
-[^9]: [RO 1960 585, 1983 1886 art. 36 ch. 2, 1987 544, 1993 901 annexe ch. 9, 1994 1933 art. 48 ch. 1, 1995 4954, 2002 3673 art. 17 ch. 3, 2004 3503 annexe ch. 4. RO 2004 4719 annexe ch. I 1]. Voir actuellement la loi du 21 mars 2003 sur l’énergie nucléaire (RS 732.1).
-[^10]: Introduite par l’art. 2 à l’AF du 26 sept. 2014 sur l’approbation et la mise en œuvre de l’Ac. de coopération entre la Suisse, d’une part, et l’UE et ses États membres, d’autre part, relatif aux programmes européens de navigation par satellite, en vigueur depuis le 1er juil. 2016 (RO 2016 2191; FF 2014 343).
-[^11]: Nouvelle teneur selon le ch. I 4 de la LF du 22 juin 2001 relative à la coordination de la législation sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des biens, en vigueur depuis le 1er mars 2002 (RO 2002 248; FF 2000 3151).
-[^12]: RS 946.231
-[^13]: Nouvelle teneur selon l’art. 17 ch. 2 de la loi du 22 mai 2002 sur les embargos, en vigueur depuis le 1er janv. 2003 (RO 2002 3673; FF 2001 1341).
-[^14]: Introduit par le ch. I 4 de la LF du 22 juin 2001 relative à la coordination de la législation sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des biens (RO 2002 248; FF 2000 3151). Nouvelle teneur selon l’art. 2 à l’AF du 26 sept. 2014 sur l’approbation et la mise en œuvre de l’Ac. de coopération entre la Suisse, d’une part, et l’UE et ses États membres, d’autre part, relatif aux programmes européens de navigation par satellite, en vigueur depuis le 1er juil. 2016 (RO 2016 2191; FF 2014 343).
-[^15]: Rectifié par la CdR de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
-[^16]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6349; FF 2018 4637).
-[^17]: Nouvelle teneur selon le ch. I 38 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
-[^18]: Nouvelle teneur selon le ch. I 4 de la LF du 22 juin 2001 relative à la coordination de la législation sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des biens, en vigueur depuis le 1er mars 2002 (RO 2002 248; FF 2000 3151).
-[^19]: À partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur de la LF du 13 déc. 2002 (RO 2006 3459; FF 1999 1787).
-[^20]: Introduit par le ch. I 4 de la LF du 22 juin 2001 relative à la coordination de la législation sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des biens, en vigueur depuis le 1er mars 2002 (RO 2002 248; FF 2000 3151).
-[^21]: RS 313.0
-[^22]: Nouvelle teneur selon le ch. 6 de l’annexe à la LF du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées, en vigueur depuis le 1er août 2004 (RO 2004 3503; FF 2002 423).
-[^23]: RS 312.4
-[^24]: Nouvelle teneur selon le ch. I 4 de la LF du 22 juin 2001 relative à la coordination de la législation sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des biens, en vigueur depuis le 1er mars 2002 (RO 2002 248; FF 2000 3151).
+[^2]: RS 101
+[^3]: Nouvelle teneur selon le ch. I 34 de la LF du 17 déc. 2023 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^4]: FF 1995 II 1251
+[^5]: Nouvelle teneur selon l’art. 2 à l’AF du 26 sept. 2014 sur l’approbation et la mise en œuvre de l’Ac. de coopération entre la Suisse, d’une part, et l’UE et ses États membres, d’autre part, relatif aux programmes européens de navigation par satellite, en vigueur depuis le 1er juil. 2016 (RO 2016 2191; FF 2014 343).
+[^6]: Introduit par l’art. 2 à l’AF du 26 sept. 2014 sur l’approbation et la mise en œuvre de l’Ac. de coopération entre la Suisse, d’une part, et l’UE et ses États membres, d’autre part, relatif aux programmes européens de navigation par satellite, en vigueur depuis le 1er juil. 2016 (RO 2016 2191; FF 2014 343).
+[^7]: RS 514.51
+[^8]: [RO 1960 585, 1983 1886 art. 36 ch. 2, 1987 544, 1993 901 annexe ch. 9, 1994 1933 art. 48 ch. 1, 1995 4954, 2002 3673 art. 17 ch. 3, 2004 3503 annexe ch. 4. RO 2004 4719 annexe ch. I 1]. Voir actuellement la loi du 21 mars 2003 sur l’énergie nucléaire (RS 732.1).
+[^9]: Introduite par l’art. 2 à l’AF du 26 sept. 2014 sur l’approbation et la mise en œuvre de l’Ac. de coopération entre la Suisse, d’une part, et l’UE et ses États membres, d’autre part, relatif aux programmes européens de navigation par satellite, en vigueur depuis le 1er juil. 2016 (RO 2016 2191; FF 2014 343).
+[^10]: Nouvelle teneur selon le ch. I 4 de la LF du 22 juin 2001 relative à la coordination de la législation sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des biens, en vigueur depuis le 1er mars 2002 (RO 2002 248; FF 2000 3151).
+[^11]: RS 946.231
+[^12]: Nouvelle teneur selon l’art. 17 ch. 2 de la loi du 22 mai 2002 sur les embargos, en vigueur depuis le 1er janv. 2003 (RO 2002 3673; FF 2001 1341).
+[^13]: Introduit par le ch. I 4 de la LF du 22 juin 2001 relative à la coordination de la législation sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des biens (RO 2002 248; FF 2000 3151). Nouvelle teneur selon l’art. 2 à l’AF du 26 sept. 2014 sur l’approbation et la mise en œuvre de l’Ac. de coopération entre la Suisse, d’une part, et l’UE et ses États membres, d’autre part, relatif aux programmes européens de navigation par satellite, en vigueur depuis le 1er juil. 2016 (RO 2016 2191; FF 2014 343).
+[^14]: Rectifié par la CdR de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
+[^15]: Introduit par le ch. I de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6349; FF 2018 4637).
+[^16]: Nouvelle teneur selon le ch. I 38 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^17]: Nouvelle teneur selon le ch. I 4 de la LF du 22 juin 2001 relative à la coordination de la législation sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des biens, en vigueur depuis le 1er mars 2002 (RO 2002 248; FF 2000 3151).
+[^18]: Nouvelle teneur selon le ch. I 34 de la LF du 17 déc. 2023 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^19]: Nouvelle teneur selon le ch. I 34 de la LF du 17 déc. 2023 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^20]: Nouvelle teneur selon le ch. I 34 de la LF du 17 déc. 2023 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^21]: Nouvelle teneur selon le ch. I 34 de la LF du 17 déc. 2023 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^22]: Nouvelle teneur selon le ch. I 34 de la LF du 17 déc. 2023 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^23]: Nouvelle teneur selon le ch. I 34 de la LF du 17 déc. 2023 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^24]: Introduit par le ch. I 4 de la LF du 22 juin 2001 relative à la coordination de la législation sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des biens, en vigueur depuis le 1er mars 2002 (RO 2002 248; FF 2000 3151).
 [^25]: RS 313.0
-[^26]: Introduit par le ch. I 4 de la LF du 22 juin 2001 relative à la coordination de la législation sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des biens, en vigueur depuis le 1er mars 2002 (RO 2002 248; FF 2000 3151).
-[^27]: Nouvelle teneur selon le ch. I 4 de la LF du 22 juin 2001 relative à la coordination de la législation sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des biens, en vigueur depuis le 1er mars 2002 (RO 2002 248; FF 2000 3151).
-[^28]: Nouvelle teneur selon l’art. 2 à l’AF du 26 sept. 2014 sur l’approbation et la mise en œuvre de l’Ac. de coopération entre la Suisse, d’une part, et l’UE et ses États membres, d’autre part, relatif aux programmes européens de navigation par satellite, en vigueur depuis le 1er juil. 2016 (RO 2016 2191; FF 2014 343).
-[^29]: ACF du 25 juin 1997
+[^26]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées, en vigueur depuis le 1er août 2004 (RO 2004 3503; FF 2002 423).
+[^27]: RS 312.4
+[^28]: Nouvelle teneur selon le ch. I 4 de la LF du 22 juin 2001 relative à la coordination de la législation sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des biens, en vigueur depuis le 1er mars 2002 (RO 2002 248; FF 2000 3151).
+[^29]: RS 313.0
+[^30]: Introduit par le ch. I 4 de la LF du 22 juin 2001 relative à la coordination de la législation sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des biens, en vigueur depuis le 1er mars 2002 (RO 2002 248; FF 2000 3151).
+[^31]: Phrase introduite par le ch. I 34 de la LF du 17 déc. 2023 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^32]: Nouvelle teneur selon le ch. I 4 de la LF du 22 juin 2001 relative à la coordination de la législation sur les armes, sur le matériel de guerre, sur les explosifs et sur le contrôle des biens, en vigueur depuis le 1er mars 2002 (RO 2002 248; FF 2000 3151).
+[^33]: Nouvelle teneur selon l’art. 2 à l’AF du 26 sept. 2014 sur l’approbation et la mise en œuvre de l’Ac. de coopération entre la Suisse, d’une part, et l’UE et ses États membres, d’autre part, relatif aux programmes européens de navigation par satellite, en vigueur depuis le 1er juil. 2016 (RO 2016 2191; FF 2014 343).
+[^34]: ACF du 25 juin 1997

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1697_1697_1697"
 title: "Federal Act of 13 December 1996 on the Control of Dual-Use Goods, Specific Military Goods and Strategic Goods (Goods Control Act, GCA)"
 short: "GCA"
 lang: "en"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1697_1697_1697/20220101/en/xml/fedlex-data-admin-ch-eli-cc-1997-1697_1697_1697-20220101-en-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1697_1697_1697/20230701/en/xml/fedlex-data-admin-ch-eli-cc-1997-1697_1697_1697-20230701-en-xml-11.xml"
 format: "akn"
 ---
 
@@ -14,21 +14,23 @@ format: "akn"
 
 English is not an official language of the Swiss Confederation. This translation is provided for information purposes only and has no legal force.
 
-Federal Act<br>on the Control of Dual-Use Goods,<br>Specific Military Goods and Strategic Goods**<sup>[^1]</sup>**
+Federal Act<br>on the Control of Dual-Use Goods,<br>Specific Military Goods and Strategic Goods<sup>[^1]</sup>
 
 (Goods Control Act, GCA)
 
-of 13 December 1996 (Status as of 1 January 2022)
+of 13 December 1996 (Status as of 1 July 2023)
 
 The Federal Assembly the Swiss Confederation,
 
-based on the powers of the Confederation in foreign affairs[^2]<br>as well as on Article 64<sup>bis</sup> of the Federal Constitution[^3],[^4]<br>and having considered the Federal Council Dispatch dated 22 February 1995[^5],
+based on Article 54 paragraph 1 of the Federal Constitution[^2],[^3]
+
+and having considered the Federal Council Dispatch dated 22 February 1995[^4],
 
 decrees:
 
 # Section 1 General Provisions
 
-###### Art. 1[^6] Purpose
+###### Art. 1[^5] Purpose
 
 This Act is intended to allow for the control of goods usable for civilian and military purposes (dual-use goods), specific military goods and strategic goods.
 
@@ -38,9 +40,9 @@ This Act is intended to allow for the control of goods usable for civilian and m
 
 <sup>2</sup> The Federal Council shall determine which dual-use goods and which special military goods that form the subject matter of international control measures that are not binding under international law are subject to this Act.
 
-<sup>2bis</sup> It shall also determine which strategic goods that form the subject matter of international agreements are subject to this Act.[^7]
+<sup>2bis</sup> It shall also determine which strategic goods that form the subject matter of international agreements are subject to this Act.[^6]
 
-<sup>3</sup> This Act only applies insofar as the Federal Act of 13 December 1996[^8] on War Materiel or the Atomic Energy Act of 23 December 1959[^9] is not applicable.
+<sup>3</sup> This Act only applies insofar as the Federal Act of 13 December 1996[^7] on War Materiel or the Atomic Energy Act of 23 December 1959[^8] is not applicable.
 
 ###### Art. 3 Definitions
 
@@ -49,7 +51,7 @@ In this Act:
 - a. *goods*means commodities, technologies and software;
 - b. *dual-use goods*means goods that may be used both for civilian and military purposes;
 - c. *specific military goods*means goods that have been designed or modified for military purposes, but which are neither weapons, ammunition, explosives nor any other means of combat, together with military training aircraft equipped with suspension points;
-- c<sup>bis</sup>.[^10] *strategic goods:* goods that form an element of critical infrastructure;
+- c<sup>bis</sup>.[^9] *strategic goods:* goods that form an element of critical infrastructure;
 - d. *technology*means information for the development, manufacture or use of goods that is neither generally accessible nor serves the purposes of pure scientific research;
 - e. *brokerage*means the creation of the essential requirements for the conclusion of agreements or the conclusion of such agreements itself, if such service is provided by third parties, irrespective of the location of the goods.
 
@@ -61,7 +63,7 @@ For the purpose of implementing international agreements, the Federal Council ma
 
 - a.
   introduce licence and reporting requirements and order supervisory measures for:
-  - 1.[^11] the research, development, manufacture, storage, transfer and use of goods,
+  - 1.[^10] the research, development, manufacture, storage, transfer and use of goods,
   - 2. the import, export, transit and brokerage of goods;
 - b. issue regulations on inspections.
 
@@ -70,7 +72,7 @@ For the purpose of implementing international agreements, the Federal Council ma
 In support of international control measures that are not binding under international law, provided such measures are also supported by Switzerland’s most important trading partners, the Federal Council may:
 
 - a. introduce licence and reporting requirements;
-- a. order supervisory measures
+- b. order supervisory measures
 
 in respect of the import, export, transit and brokerage of goods.
 
@@ -82,18 +84,18 @@ Licences shall be refused if:
 
 - a. the activity covered by the application violates international agreements;
 - b. the activity covered by the application violates control measures that are not binding under international law but which are supported by Switzerland;
-- c. corresponding enforcement measures have been taken in accordance with the Embargo Act of 22 March 2002[^12].[^13]
+- c. corresponding enforcement measures have been taken in accordance with the Embargo Act of 22 March 2002[^11].[^12]
 
 <sup>1bis</sup>
 
 Licences shall also be refused if there is reason to believe that the activity covered:
 
 - a. may benefit terrorist groups or organised crime;
-- b. may constitute a danger to international critical infrastructure in which Switzerland participates.[^14]
+- b. may constitute a danger to international critical infrastructure in which Switzerland participates.[^13]
 
 <sup>2</sup> Licences for specific military goods shall also be refused if the United Nations or states that participate with Switzerland in international export control measures prohibit the export of such goods, and if Switzerland’s most important trading partners adhere to these prohibitions.
 
-<sup>3</sup> The Federal Council shall regulate the refusal of licences for the export or brokerage of dual-use goods pursuant to Article 2 paragraph 2 that can be used for internet and mobile telecommunications surveillance.[^15]
+<sup>3</sup> The Federal Council shall regulate the refusal of licences for the export or brokerage of dual-use goods pursuant to Article 2 paragraph 2 that can be used for internet and mobile telecommunications surveillance.[^14]
 
 ###### Art. 7 Revocation of licences
 
@@ -124,7 +126,7 @@ The Federal Council may provide for a relaxation or an exemption from control me
 
 <sup>1</sup> The control authorities have the right to enter and inspect the business premises of persons required to provide information during normal working hours without prior notice as well as to inspect the relevant documents. They may confiscate incriminating material. If there is a suspicion that offences have been committed, further provisions of procedural law may apply.
 
-<sup>2</sup> The control authorities may request the assistance of the police of the cantons and communes as well as the investigative authorities of the Federal Office for Customs and Border Security. If there is evidence of violations of this Act, the control authorities may request the assistance of the Federal Intelligence Service and the relevant federal police authorities.[^16]
+<sup>2</sup> The control authorities may request the assistance of the police of the cantons and communes as well as the investigative authorities of the Federal Office for Customs and Border Security. If there is evidence of violations of this Act, the control authorities may request the assistance of the Federal Intelligence Service and the relevant federal police authorities.[^15]
 
 <sup>3</sup> The control authorities may process personal data for the purposes of this Act. In the case of particularly sensitive data, only such data relating to administrative or criminal prosecutions or penalties may be processed. Other particularly sensitive personal data may be processed if this is essential in order to deal with the case in question.
 
@@ -144,41 +146,45 @@ The procedure for appeals against rulings under this Act is governed by the gene
 
 The Federal Council shall inform the Federal Assembly on the application of this Act in its reports on foreign economic policy.
 
-# Section 5 Criminal Provisions[^17]
+# Section 5 Criminal Provisions
 
 ###### Art. 14 Felonies and misdemeanours
 
 <sup>1</sup>
 
-A sentence of imprisonment or a fine not exceeding 1 million francs shall be imposed on anyone who wilfully:
+Any person who wilfully:[^16]
 
 - a. produces, stores, passes on, uses, imports, exports, transports or brokers goods without the required licence, or fails to comply with the conditions and requirements of a related licence;
 - b. passes on to or brokers technology or software for a recipient abroad without the required licence or fails to comply with the conditions and requirements of a related licence;
 - c. provides in an application incorrect or incomplete information that is necessary for the granting of a licence, or uses such an application that has been completed by a third party;
-- d.[^18] fails to report or incorrectly reports goods for import, export, transit or brokerage;
+- d.[^17] fails to report or incorrectly reports goods for import, export, transit or brokerage;
 - e. delivers or passes on goods to or brokers goods, or has goods delivered or passed on to or brokered for a person other than the end purchaser or final destination stated in the licence;
-- f. allows goods to come into the possession of a person whom he knows or must assume will pass such goods on directly or indirectly to end consumers who may not be supplied with such goods.
+- f. allows goods to come into the possession of a person whom he knows or must assume will pass such goods on directly or indirectly to end consumers who may not be supplied with such goods
 
-<sup>2</sup> In serious cases, the penalty is penal servitude not exceeding ten years, which may be combined with a fine not exceeding 5 million francs.
+shall be liable to a custodial sentence not exceeding three years or a monetary penalty
 
-<sup>3</sup> If the offence is committed through negligence, the penalty is imprisonment not exceeding six months or a fine not exceeding 100 000 francs.
+<sup>2</sup> In serious cases, the penalty shall be a custodial sentence of between one and ten years.[^18]
+
+<sup>3</sup> If the offence is committed through negligence, a monetary penalty shall be imposed.[^19]
 
 ###### Art. 15 Contraventions
 
 <sup>1</sup>
 
-A sentence of detention or a fine not exceeding 100 000 francs shall be imposed on anyone who wilfully:
+Any person who wilfully:[^20]
 
 - a. refuses to provide information, documents or access to business premises in accordance with Articles 9 and 10 paragraph 1 or provides false information in this connection;
-- b. violates in any other way a provision of this Act or of an implementation regulation, the contravention of which is declared to be a criminal offence, or an order issued that makes reference to the penalties provided in this Article provided that the culpable conduct does not constitute a different criminal offence.
+- b. violates in any other way a provision of this Act or of an implementation regulation, the contravention of which is declared to be a criminal offence, or an order issued that makes reference to the penalties provided in this Article provided that the culpable conduct does not constitute a different criminal offence
+
+shall be liable to a fine not exceeding 100 000 francs
 
 <sup>2</sup> Attempts and complicity also constitute a criminal offence.
 
 <sup>3</sup> If the offence is committed through negligence, the penalty is a fine not exceeding 40 000 francs.
 
-<sup>4</sup> The right to prosecute prescribes after five years. In the event that the prescriptive period is interrupted, it may be extended by up to a maximum of one half.
+<sup>4</sup> The right to prosecute prescribes after five years.[^21]
 
-###### Art. 15a[^19] Administrative offences
+###### Art. 15a[^22] Administrative offences
 
 <sup>1</sup>
 
@@ -191,17 +197,17 @@ A fine not exceeding 5000 francs shall be imposed on anyone who wilfully or negl
 
 ###### Art. 16 Offences by commercial enterprises
 
-In the case of offences by commercial enterprises, Article 6 of the Federal Act of 22 March 1974[^20] on Administrative Criminal Law applies.
+In the case of offences by commercial enterprises, Article 6 of the Federal Act of 22 March 1974[^23] on Administrative Criminal Law applies.
 
-###### Art. 17[^21] Confiscation of Material
+###### Art. 17[^24] Confiscation of Material
 
-The court shall, without regard to the culpability of any specific person, order the confiscation of the material in question, if and to the extent that no guarantee of its legitimate use is given. The confiscated material, together with any proceeds from its use or sale, shall be forfeited to the Confederation subject to the provisions of the Federal Act of 19 March 2004[^22] on the Division of Confiscated Assets.
+The court shall, without regard to the culpability of any specific person, order the confiscation of the material in question, if and to the extent that no guarantee of its legitimate use is given. The confiscated material, together with any proceeds from its use or sale, shall be forfeited to the Confederation subject to the provisions of the Federal Act of 19 March 2004[^25] on the Division of Confiscated Assets.
 
 ###### Art. 18 Jurisdiction and duty to report
 
-<sup>1</sup> The prosecution and judgement of offences under Articles 14 and 15 are subject to federal criminal jurisdiction.[^23]
+<sup>1</sup> The prosecution and judgement of offences under Articles 14 and 15 are subject to federal criminal jurisdiction.[^26]
 
-<sup>1bis</sup> The prosecution and judgement of offences under Article 15*a* are subject to the Federal Act of 22 March 1974[^24] on Administrative Criminal Law.[^25]
+<sup>1bis</sup> The prosecution and judgement of offences under Article 15*a* are subject to the Federal Act of 22 March 1974[^27] on Administrative Criminal Law.[^28] The State Secretariat for Economic Affairs is the prosecuting and adjudicating authority.[^29]
 
 <sup>2</sup> The licensing and control authorities, the police in the cantons and the communes and the customs authorities are obliged to report to the Office of the Attorney General of Switzerland any offences against this Act that they encounter or that come to their knowledge in the course of their official activities.
 
@@ -239,7 +245,7 @@ If the foreign state has been granted reciprocal rights, the federal authorities
 
 <sup>5</sup> The provisions on international mutual assistance in criminal matters are reserved.
 
-###### Art. 21[^26] Information service
+###### Art. 21[^30] Information service
 
 An information service shall procure, process and pass on data to extent required for the implementation of this Act, crime prevention and prosecution.
 
@@ -249,7 +255,7 @@ An information service shall procure, process and pass on data to extent require
 
 <sup>1</sup> The Federal Council shall enact the implementation provisions.
 
-<sup>2</sup> The Federal Department of Economic Affairs, Education and Research may amend and update the lists drawn up by the Federal Council in implementation of Article 2 paragraphs 1–2<sup>bis</sup> and of Article 8 paragraph 2 letter b.[^27]
+<sup>2</sup> The Federal Department of Economic Affairs, Education and Research may amend and update the lists drawn up by the Federal Council in implementation of Article 2 paragraphs 1–2<sup>bis</sup> and of Article 8 paragraph 2 letter b.[^31]
 
 ###### Art. 23 Referendum and commencement
 
@@ -257,33 +263,37 @@ An information service shall procure, process and pass on data to extent require
 
 <sup>2</sup> The Federal Council shall determine the commencement date.
 
-Commencement date: 1 October 1997[^28]
+Commencement date: 1 October 1997[^32]
 
 [^1]: Amended by Art. 2 of the FD of 26 Sept. 2014 on the Adoption and Implementation of the Cooperation Agreement between Switzerland and the EU and its Member States on the European Satellite Navigation Programmes, in force since 1 July 2016 (AS 2016 2191; BBl 2014 357).
-[^2]: Powers in accordance with Art. 54 para. 1 of the Federal Constitution of 18 April 1999 (SR 101).
-[^3]: [BS 1 3]. This provision now corresponds to Art. 123 of the Federal Constitution of 18 April 1999 (SR 101).
-[^4]: Amended by No I 4 of the FA of 22 June 2001 on the Streamlining of Federal Legislation on Arms, War Materiel, Explosives and Goods Usable for Civilian and Military Purposes, in force since 1 March 2002 (AS 2002 248; BBl 2000 3369).
-[^5]: BBl 1995 II 1301
-[^6]: Amended by Art. 2 of the FD of 26 Sept. 2014 on the Adoption and Implementation of the Cooperation Agreement between Switzerland and the EU and its Member States on the European Satellite Navigation Programmes, in force since 1 July 2016 (AS 2016 2191; BBl 2014 357).
-[^7]: Inserted by Art. 2 of the FD of 26 Sept. 2014 on the Adoption and Implementation of the Cooperation Agreement between Switzerland and the EU and its Member States on the European Satellite Navigation Programmes, in force since 1 July 2016 (AS 2016 2191; BBl 2014 357).
-[^8]: SR 514.51
-[^9]: [AS 1960 541, 1987 544, 1993 901 Annex No 9, 1994 1933 Art. 48 No 1, 1995 4954, 2002 3673 Art. 17 No 3, 2004 3503 Annex No 4. AS 2004 4719 Annex I No 1]. See now: the Nuclear Energy Act of 21 March 2003 (SR 732.1).
-[^10]: Inserted by Art. 2 of the FD of 26 Sept. 2014 on the Adoption and Implementation of the Cooperation Agreement between Switzerland and the EU and its Member States on the European Satellite Navigation Programmes, in force since 1 July 2016 (AS 2016 2191; BBl 2014 357).
-[^11]: Amended by No I 4 of the FA of 22 June 2001 on the Streamlining of Federal Legislation on Arms, War Materiel, Explosives and Goods Usable for Civilian and Military Purposes, in force since 1 March 2002 (AS 2002 248; BBl 2000 3369).
-[^12]: SR 946.231
-[^13]: Amended by Art. 17 No 2 of the Embargo Act of 22 March 2002, in force since 1 Jan. 2003 (AS 2002 3673; BBl 2001 1433).
-[^14]: Inserted by No I 4 of the FA of 22 June 2001 on the Streamlining of Federal Legislation on Arms, War Materiel, Explosives and Goods Usable for Civilian and Military Purposes (AS 2002 248; BBl 2000 3369). Amended by Art. 2 of the FD of 26 Sept. 2014 on the Adoption and Implementation of the Cooperation Agreement between Switzerland and the EU and its Member States on the European Satellite Navigation Programmes, in force since 1 July 2016 (AS 2016 2191; BBl 2014 357).
-[^15]: Inserted by No I of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 6349; BBl 2018 4529).
-[^16]: Amended by No I 38 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change to the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
-[^17]: As of 1 Jan. 2007 the potential penalties and prescriptive periods must be interpreted and/or calculated in application of Art. 333 para. 2–6 of the Swiss Criminal Code (SR 311.0) in the wording of the FA of 13 Dec. 2002 (AS 2006 3459; BBl 1999 1979).
-[^18]: Amended by Annex No 21 of the Customs Act of 18 March 2005, in force since 1 May 2007 (AS 2007 1411; BBl 2004 567).
-[^19]: Inserted by No I 4 of the FA of 22 June 2001 on the Streamlining of Federal Legislation on Arms, War Materiel, Explosives and Goods Usable for Civilian and Military Purposes, in force since 1 March 2002 (AS 2002 248; BBl 2000 3369).
-[^20]: SR 313.0
-[^21]: Amended by Annex No 6 of the FA of 19 March 2004 on the Division of Confiscated Assets, in force since 1 Aug. 2004 (AS 2004 3503; BBl 2002 441).
-[^22]: SR 312.4
-[^23]: Amended by No I 4 of the FA of 22 June 2001 on the Streamlining of Federal Legislation on Arms, War Materiel, Explosives and Goods Usable for Civilian and Military Purposes, in force since 1 March 2002 (AS 2002 248; BBl 2000 3369).
-[^24]: SR 313.0
-[^25]: Inserted by No I 4 of the FA of 22 June 2001 on the Streamlining of Federal Legislation on Arms, War Materiel, Explosives and Goods Usable for Civilian and Military Purposes, in force since 1 March 2002 (AS 2002 248; BBl 2000 3369).
-[^26]: Amended by No I 4 of the FA of 22 June 2001 on the Streamlining of Federal Legislation on Arms, War Materiel, Explosives and Goods Usable for Civilian and Military Purposes, in force since 1 March 2002 (AS 2002 248, BBl 2000 3369).
-[^27]: Amended by Art. 2 of the FD of 26 Sept. 2014 on the Adoption and Implementation of the Cooperation Agreement between Switzerland and the EU and its Member States on the European Satellite Navigation Programmes, in force since 1 July 2016 (AS 2016 2191; BBl 2014 357).
-[^28]: FCD of 25 June 1997.
+[^2]: SR 101
+[^3]: Amended by No I 34 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^4]: BBl 1995 II 1301
+[^5]: Amended by Art. 2 of the FD of 26 Sept. 2014 on the Adoption and Implementation of the Cooperation Agreement between Switzerland and the EU and its Member States on the European Satellite Navigation Programmes, in force since 1 July 2016 (AS 2016 2191; BBl 2014 357).
+[^6]: Inserted by Art. 2 of the FD of 26 Sept. 2014 on the Adoption and Implementation of the Cooperation Agreement between Switzerland and the EU and its Member States on the European Satellite Navigation Programmes, in force since 1 July 2016 (AS 2016 2191; BBl 2014 357).
+[^7]: SR 514.51
+[^8]: [AS 1960 541, 1987 544, 1993 901 Annex No 9, 1994 1933 Art. 48 No 1, 1995 4954, 2002 3673 Art. 17 No 3, 2004 3503 Annex No 4. AS 2004 4719 Annex I No 1]. See now: the Nuclear Energy Act of 21 March 2003 (SR 732.1).
+[^9]: Inserted by Art. 2 of the FD of 26 Sept. 2014 on the Adoption and Implementation of the Cooperation Agreement between Switzerland and the EU and its Member States on the European Satellite Navigation Programmes, in force since 1 July 2016 (AS 2016 2191; BBl 2014 357).
+[^10]: Amended by No I 4 of the FA of 22 June 2001 on the Streamlining of Federal Legislation on Arms, War Materiel, Explosives and Goods Usable for Civilian and Military Purposes, in force since 1 March 2002 (AS 2002 248; BBl 2000 3369).
+[^11]: SR 946.231
+[^12]: Amended by Art. 17 No 2 of the Embargo Act of 22 March 2002, in force since 1 Jan. 2003 (AS 2002 3673; BBl 2001 1433).
+[^13]: Inserted by No I 4 of the FA of 22 June 2001 on the Streamlining of Federal Legislation on Arms, War Materiel, Explosives and Goods Usable for Civilian and Military Purposes (AS 2002 248; BBl 2000 3369). Amended by Art. 2 of the FD of 26 Sept. 2014 on the Adoption and Implementation of the Cooperation Agreement between Switzerland and the EU and its Member States on the European Satellite Navigation Programmes, in force since 1 July 2016 (AS 2016 2191; BBl 2014 357).
+[^14]: Inserted by No I of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 6349; BBl 2018 4529).
+[^15]: Amended by No I 38 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change to the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
+[^16]: Amended by No I 34 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^17]: Amended by Annex No 21 of the Customs Act of 18 March 2005, in force since 1 May 2007 (AS 2007 1411; BBl 2004 567).
+[^18]: Amended by No I 34 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^19]: Amended by No I 34 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^20]: Amended by No I 34 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^21]: Amended by No I 34 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^22]: Inserted by No I 4 of the FA of 22 June 2001 on the Streamlining of Federal Legislation on Arms, War Materiel, Explosives and Goods Usable for Civilian and Military Purposes, in force since 1 March 2002 (AS 2002 248; BBl 2000 3369).
+[^23]: SR 313.0
+[^24]: Amended by Annex No 6 of the FA of 19 March 2004 on the Division of Confiscated Assets, in force since 1 Aug. 2004 (AS 2004 3503; BBl 2002 441).
+[^25]: SR 312.4
+[^26]: Amended by No I 4 of the FA of 22 June 2001 on the Streamlining of Federal Legislation on Arms, War Materiel, Explosives and Goods Usable for Civilian and Military Purposes, in force since 1 March 2002 (AS 2002 248; BBl 2000 3369).
+[^27]: SR 313.0
+[^28]: Inserted by No I 4 of the FA of 22 June 2001 on the Streamlining of Federal Legislation on Arms, War Materiel, Explosives and Goods Usable for Civilian and Military Purposes, in force since 1 March 2002 (AS 2002 248; BBl 2000 3369).
+[^29]: Second sentence inserted by No I 34 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^30]: Amended by No I 4 of the FA of 22 June 2001 on the Streamlining of Federal Legislation on Arms, War Materiel, Explosives and Goods Usable for Civilian and Military Purposes, in force since 1 March 2002 (AS 2002 248, BBl 2000 3369).
+[^31]: Amended by Art. 2 of the FD of 26 Sept. 2014 on the Adoption and Implementation of the Cooperation Agreement between Switzerland and the EU and its Member States on the European Satellite Navigation Programmes, in force since 1 July 2016 (AS 2016 2191; BBl 2014 357).
+[^32]: FCD of 25 June 1997.
