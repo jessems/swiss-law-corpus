@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2535_2535_2535"
 title: "Federal Act of 20 June 1997 on Weapons, Weapon Accessories and Ammunition (Weapons Act, WA)"
 short: "WA"
 lang: "en"
-version: "2023-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2535_2535_2535/20230123/en/xml/fedlex-data-admin-ch-eli-cc-1998-2535_2535_2535-20230123-en-xml-4.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2535_2535_2535/20230701/en/xml/fedlex-data-admin-ch-eli-cc-1998-2535_2535_2535-20230701-en-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ English is not an official language of the Swiss Confederation. This translation
 
 Federal Act<br>on Weapons, Weapon Accessories and Ammunition<br>(Weapons Act, WA)
 
-of 20 June 1997 (Status as of 23 January 2023)
+of 20 June 1997 (Status as of 1 July 2023)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -947,18 +947,18 @@ Any person who wilfully carries out any of the following acts is liable to a cus
   - 3. offers for acquisition, acquires, transfers possession of or brokers firearms, their essential or specially designed components, weapon accessories or ammunition that have been brought into Switzerland unlawfully;
 - g. as a person in accordance with Article 7 paragraph 1, offers for acquisition, transfers possession of or brokers weapons, essential or specially designed weapon components, weapon accessories, ammunition or ammunition components and who is not able to produce an exemption permit in accordance with Article 7 paragraph 2.
 
-<sup>2</sup> If the perpetrator acts negligently, the penalty is a fine. The penalty may be waived in minor cases.
+<sup>2</sup> If the perpetrator acts negligently, he or she is liable to a monetary penalty.[^155]
 
 <sup>3</sup>
 
 Any person who wilfully and on a commercial basis unlawfully:
 
-- a.[^155] offers for acquisition, transfers possession of, brokers, manufactures, repairs, alters, modifies, takes to a Schengen state or brings into Switzerland weapons, essential or specially designed weapon components, weapon accessories, ammunition or ammunition components;
-- b.[^156] ...
-- c.[^157] offers for acquisition, acquires, transfers possession of or brokers firearms, their essential or specially designed weapon components, weapon accessories or ammunition that have not been marked in accordance with Article 18*a* or 18*b*, or that have been brought into Switzerland unlawfully;
+- a.[^156] offers for acquisition, transfers possession of, brokers, manufactures, repairs, alters, modifies, takes to a Schengen state or brings into Switzerland weapons, essential or specially designed weapon components, weapon accessories, ammunition or ammunition components;
+- b.[^157] ...
+- c.[^158] offers for acquisition, acquires, transfers possession of or brokers firearms, their essential or specially designed weapon components, weapon accessories or ammunition that have not been marked in accordance with Article 18*a* or 18*b*, or that have been brought into Switzerland unlawfully;
 - [tab] is liable to a custodial sentence not exceeding five years or a monetary penalty.
 
-###### Art. 34[^158] Contraventions
+###### Art. 34[^159] Contraventions
 
 <sup>1</sup>
 
@@ -975,27 +975,27 @@ Any person who carries out any of the following acts is liable to a fine:
 - i. does not fulfil the notification requirements under Articles 7*a* paragraph 1, 9*c*, 11 paragraphs 3 and 4, 11*a* paragraph 2, 17 paragraph 7 or 42 paragraph 5;
 - j. does not fulfil his or her obligations as an heir under Articles 6*a,* 8 paragraph 2<sup>bis</sup> or 11 paragraph 4;
 - k. uses prohibited forms of supply (Art. 7*b*);
-- l.[^159] obtains the accompanying note under false pretences by providing incorrect or incomplete information;
-- l<sup>bis</sup>.[^160] exports firearms, their essential components or ammunition (Art. 22*b* para. 1) to a Schengen state without enclosing the accompanying note;
+- l.[^160] obtains the accompanying note under false pretences by providing incorrect or incomplete information;
+- l<sup>bis</sup>.[^161] exports firearms, their essential components or ammunition (Art. 22*b* para. 1) to a Schengen state without enclosing the accompanying note;
 - m. on entry from a Schengen state carries firearms, essential or specially designed weapon components or ammunition without a European Firearms Pass (Art. 25*a* para. 4);
 - n. transports a firearm without keeping weapon and ammunition separate (Art. 28 para. 2);
 - o. in any other way wilfully violates a provision of this Act, whose contravention the Federal Council has declared punishable in the implementing regulations.
 
-<sup>2</sup> The penalty may be waived in minor cases.
+<sup>2</sup> …[^162]
 
 ###### Art. 35 Offences committed within a business
 
-For offences committed within a business, Articles 6 and 7 of the Administrative Criminal Law Act of 22 March 1974[^161] apply.
+For offences committed within a business, Articles 6 and 7 of the Administrative Criminal Law Act of 22 March 1974[^163] apply.
 
 ###### Art. 36 Law enforcement
 
 <sup>1</sup> The cantons prosecute and judge offences. The Confederation supports the co-ordination of law enforcement between the cantons.
 
-<sup>2</sup> The FOCBS examines and judges contraventions against this Act with regard to travelling in transit and bringing weapons into Switzerland.[^162]
+<sup>2</sup> The FOCBS examines and judges contraventions against this Act with regard to travelling in transit and bringing weapons into Switzerland.[^164]
 
 <sup>3</sup> If a contravention under paragraph 2 is also an offence under customs or VAT law, the penalty for the more serious offence is applicable; the penalty may be increased appropriately.
 
-###### Art. 37[^163]
+###### Art. 37[^165]
 
 # Chapter 9 Final Provisions
 
@@ -1005,7 +1005,7 @@ For offences committed within a business, Articles 6 and 7 of the Administrative
 
 <sup>2</sup> They shall issue regulations for cantonal enforcement and notify the federal authorities of these regulations.
 
-###### Art. 39[^164]
+###### Art. 39[^166]
 
 ###### Art. 40 Implementing provisions of the Federal Council
 
@@ -1013,11 +1013,11 @@ For offences committed within a business, Articles 6 and 7 of the Administrative
 
 <sup>2</sup> In these provisions, it regulates, in particular, the form and content of the permits.
 
-<sup>3</sup> It determines which authorities enter data into the federal databases.[^165]
+<sup>3</sup> It determines which authorities enter data into the federal databases.[^167]
 
-<sup>4</sup> It may delegate implementation tasks to the FOCBS.[^166]
+<sup>4</sup> It may delegate implementation tasks to the FOCBS.[^168]
 
-###### Art. 41[^167]
+###### Art. 41[^169]
 
 ###### Art. 42 Transitional provision
 
@@ -1025,17 +1025,17 @@ For offences committed within a business, Articles 6 and 7 of the Administrative
 
 <sup>2</sup> The right remains in force until a decision is reached on the application.
 
-<sup>3</sup> Import, export and transit permits under the War Materials Act of 30 June 1972[^168] and 13 December 1996[^169] retain their validity.
+<sup>3</sup> Import, export and transit permits under the War Materials Act of 30 June 1972[^170] and 13 December 1996[^171] retain their validity.
 
-<sup>4</sup> Any person who under existing law has a permit for the commercial import, export or transit of weapons, essential weapon components, ammunition and ammunition components may continue to bring these objects into Switzerland or export them on the basis of this permit.[^170]
+<sup>4</sup> Any person who under existing law has a permit for the commercial import, export or transit of weapons, essential weapon components, ammunition and ammunition components may continue to bring these objects into Switzerland or export them on the basis of this permit.[^172]
 
-<sup>5</sup> Any person who is already in possession of weapons, essential or specially designed weapon components in accordance with Article 5 paragraph 2, or weapon accessories in accordance with Article 5 paragraph 1 letter g must register them with the cantonal authorities responsible for issuing exemption permits within three months of this provision coming into force.[^171]
+<sup>5</sup> Any person who is already in possession of weapons, essential or specially designed weapon components in accordance with Article 5 paragraph 2, or weapon accessories in accordance with Article 5 paragraph 1 letter g must register them with the cantonal authorities responsible for issuing exemption permits within three months of this provision coming into force.[^173]
 
-<sup>6</sup> An application for an exemption permit may be submitted within six months of the ban under Article 5 paragraph 2 coming into force. Any person who already has a valid exemption permit for acquiring weapons is exempt from this provision. Any person who does not wish to submit an application, must transfer possession of the objects to an authorised person within six months of the ban coming into force.[^172]
+<sup>6</sup> An application for an exemption permit may be submitted within six months of the ban under Article 5 paragraph 2 coming into force. Any person who already has a valid exemption permit for acquiring weapons is exempt from this provision. Any person who does not wish to submit an application, must transfer possession of the objects to an authorised person within six months of the ban coming into force.[^174]
 
-<sup>7</sup> If the application for an exemption permit is rejected, the objects must be transferred to the possession of an authorised person within four months of the application being rejected.[^173]
+<sup>7</sup> If the application for an exemption permit is rejected, the objects must be transferred to the possession of an authorised person within four months of the application being rejected.[^175]
 
-###### Art. 42a[^174] Transitional provision on the amendment of 17 December 2004
+###### Art. 42a[^176] Transitional provision on the amendment of 17 December 2004
 
 <sup>1</sup> Any person who is already in possession of a firearm or an essential weapon component in accordance with Article 10 must register the object with the reporting office of the canton of residence within one year of the amendment of 17 December 2004 coming into force.
 
@@ -1046,7 +1046,7 @@ The following objects do not have be registered in accordance with paragraph 1:
 - a. firearms or essential weapon components that were acquired at the time by the holder of a weapons trading permit;
 - b. Swiss army firearms whose ownership was transferred at the time by the military authorities.
 
-###### Art. 42b[^175] Transitional provision to the Amendment of 28 September 2018
+###### Art. 42b[^177] Transitional provision to the Amendment of 28 September 2018
 
 <sup>1</sup> Persons in possession of a firearm in accordance with Article 5 paragraph 1 letters b–d when the Amendment of 28 September 2018 to this Act comes into force must notify the competent authorities in their canton of residence of their lawful possession of the weapon within three years.
 
@@ -1058,7 +1058,7 @@ The following objects do not have be registered in accordance with paragraph 1:
 
 <sup>2</sup> The Federal Council determines the commencement date.
 
-Commencement date: 1 January 1999[^176]
+Commencement date: 1 January 1999[^178]
 
 Annex
 
@@ -1068,11 +1068,11 @@ Annex
 
 The Schengen Association Agreements comprise:
 
-- a. the Agreement of 26 October 2004[^177] between the European Union, the European Community and the Swiss Confederation on the Swiss Confederation's association with the implementation, application and development of the Schengen acquis;
-- b. the Agreement of 26 October 2004[^178] in the form of an exchange of letters between the Council of the European Union and the Swiss Confederation on the Committees that assist the European Commission in the exercise of its executive powers;
-- c. the Agreement of 17 December 2004[^179] between the Swiss Confederation, the Republic of Iceland and the Kingdom of Norway on the implementation, application and development of the Schengen Acquis and on the criteria and procedure for determining the State responsible for examining an application for asylum lodged in Switzerland, Iceland or Norway;
-- d. Agreement of 28 April 2005[^180] between the Swiss Confederation and the Kingdom of Denmark on the implementation, application and development of those parts of the Schengen Acquis that are based on the provisions of Title IV of the Treaty establishing the European Community;
-- e. the Protocol of 28 February 2008[^181] between the Swiss Confederation, the European Union, the European Community and the Principality of Liechtenstein on the accession of the Principality of Liechtenstein to the Agreement between the Swiss Confederation, the European Union and the European Community on the association of the Swiss Confederation with the implementation, application and development of the Schengen Acquis.
+- a. the Agreement of 26 October 2004[^179] between the European Union, the European Community and the Swiss Confederation on the Swiss Confederation's association with the implementation, application and development of the Schengen acquis;
+- b. the Agreement of 26 October 2004[^180] in the form of an exchange of letters between the Council of the European Union and the Swiss Confederation on the Committees that assist the European Commission in the exercise of its executive powers;
+- c. the Agreement of 17 December 2004[^181] between the Swiss Confederation, the Republic of Iceland and the Kingdom of Norway on the implementation, application and development of the Schengen Acquis and on the criteria and procedure for determining the State responsible for examining an application for asylum lodged in Switzerland, Iceland or Norway;
+- d. Agreement of 28 April 2005[^182] between the Swiss Confederation and the Kingdom of Denmark on the implementation, application and development of those parts of the Schengen Acquis that are based on the provisions of Title IV of the Treaty establishing the European Community;
+- e. the Protocol of 28 February 2008[^183] between the Swiss Confederation, the European Union, the European Community and the Principality of Liechtenstein on the accession of the Principality of Liechtenstein to the Agreement between the Swiss Confederation, the European Union and the European Community on the association of the Swiss Confederation with the implementation, application and development of the Schengen Acquis.
 
 [^1]: SR 101
 [^2]: Amended by No I of the FA of 22 June 2007, in force since 12 Dec. 2008 (AS 2008 5499 5405 Art. 2 let. d; BBl 2006 2713).
@@ -1228,30 +1228,32 @@ The Schengen Association Agreements comprise:
 [^152]: Amended by Art. 2 of the FD of 11 Dec. 2009 on the Adoption and Implementation of the Exchange of Notes between Switzerland and the EC concerning the Adoption of Directive 2008/51/EC on Amending the Weapons Directive, in force since 28 July 2010 (AS 2010 2899; BBl 2009 3649).
 [^153]: Inserted by Art. 2 of the FD of 23 Dec. 2011 on the Adoption and Implementation of the UN Firearms Protocol, in force since 1 Jan. 2013 (AS 2012 6777; BBl 2011 4555).
 [^154]: Amended by Art. 2 of the FD of 11 Dec. 2009 on the Adoption and Implementation of the Exchange of Notes between Switzerland and the EC concerning the Adoption of Directive 2008/51/EC on Amending the Weapons Directive, in force since 28 July 2010 (AS 2010 2899; BBl 2009 3649).
-[^155]: Amended by Art. 2 of the FD of 11 Dec. 2009 on the Adoption and Implementation of the Exchange of Notes between Switzerland and the EC concerning the Adoption of Directive 2008/51/EC on Amending the Weapons Directive, in force since 28 July 2010 (AS 2010 2899; BBl 2009 3649).
-[^156]: Repealed by Art. 2 of the FD of 11 Dec. 2009 on the Adoption and Implementation of the Exchange of Notes between Switzerland and the EC concerning the Adoption of Directive 2008/51/EC on Amending the Weapons Directive, with effect from 28 July 2010 (AS 2010 2899; BBl 2009 3649).
-[^157]: Inserted by Art. 2 of the FD of 11 Dec. 2009 on the Adoption and Implementation of the Exchange of Notes between Switzerland and the EC concerning the Adoption of Directive 2008/51/EC on Amending the Weapons Directive, in force since 28 July 2010 (AS 2010 2899; BBl 2009 3649).
-[^158]: Amended by No I of the FA of 22 June 2007, in force since 12 Dec. 2008 (AS 2008 5499 5405 Art. 2 let. d; BBl 2006 2713).
-[^159]: Amended by No I of the FA of 11 Dec. 2009 (Adaptation of the Implementation of the Schengen Acquis), in force since 28 July 2010 (AS 2010 2823; BBl 2009 3649).
-[^160]: Inserted by No I of the FA of 11 Dec. 2009 (Adaptation of the Implementation of the Schengen Acquis), in force since 28 July 2010 (AS 2010 2823; BBl 2009 3649).
-[^161]: SR 313.0
-[^162]: Amended by No I 13 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change to the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
-[^163]: Repealed by No I of the FA of 22 June 2007, with effect from 12 Dec. 2008 (AS 2008 5499 5405 Art. 2 let. d; BBl 2006 2713).
-[^164]: Repealed by No I of the FA of 22 June 2007, with effect from 12 Dec. 2008 (AS 2008 5499 5405 Art. 2 let. d; BBl 2006 2713).
-[^165]: Amended by 2 of the FD of 11 Dec. 2009 the Adoption and Implementation of the Exchange of Notes between Switzerland and the EC concerning the Adoption of Directive 2008/51/EC on Amending the Weapons Directive, in force since 28 July 2010 (AS 2010 2899; BBl 2009 3649).
-[^166]: Amended by No I 13 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change to the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
-[^167]: Repealed by No I of the FA of 22 June 2007, with effect from 12 Dec. 2008 (AS 2008 5499 5405 Art. 2 let. d; BBl 2006 2713).
-[^168]: [AS 1973 108. AS 1998 794 Art. 44]
-[^169]: SR 514.51
-[^170]: Inserted by No I of the FA of 22 June 2007, in force since 12 Dec. 2008 (AS 2008 5499 5405 Art. 2 let. d; BBl 2006 2713).
-[^171]: Inserted by No I of the FA of 22 June 2007, in force since 12 Dec. 2008 (AS 2008 5499 5405 Art. 2 let. d; BBl 2006 2713).
+[^155]: Amended by No I 18 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^156]: Amended by Art. 2 of the FD of 11 Dec. 2009 on the Adoption and Implementation of the Exchange of Notes between Switzerland and the EC concerning the Adoption of Directive 2008/51/EC on Amending the Weapons Directive, in force since 28 July 2010 (AS 2010 2899; BBl 2009 3649).
+[^157]: Repealed by Art. 2 of the FD of 11 Dec. 2009 on the Adoption and Implementation of the Exchange of Notes between Switzerland and the EC concerning the Adoption of Directive 2008/51/EC on Amending the Weapons Directive, with effect from 28 July 2010 (AS 2010 2899; BBl 2009 3649).
+[^158]: Inserted by Art. 2 of the FD of 11 Dec. 2009 on the Adoption and Implementation of the Exchange of Notes between Switzerland and the EC concerning the Adoption of Directive 2008/51/EC on Amending the Weapons Directive, in force since 28 July 2010 (AS 2010 2899; BBl 2009 3649).
+[^159]: Amended by No I of the FA of 22 June 2007, in force since 12 Dec. 2008 (AS 2008 5499 5405 Art. 2 let. d; BBl 2006 2713).
+[^160]: Amended by No I of the FA of 11 Dec. 2009 (Adaptation of the Implementation of the Schengen Acquis), in force since 28 July 2010 (AS 2010 2823; BBl 2009 3649).
+[^161]: Inserted by No I of the FA of 11 Dec. 2009 (Adaptation of the Implementation of the Schengen Acquis), in force since 28 July 2010 (AS 2010 2823; BBl 2009 3649).
+[^162]: Repealed by No I 18 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^163]: SR 313.0
+[^164]: Amended by No I 13 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change to the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
+[^165]: Repealed by No I of the FA of 22 June 2007, with effect from 12 Dec. 2008 (AS 2008 5499 5405 Art. 2 let. d; BBl 2006 2713).
+[^166]: Repealed by No I of the FA of 22 June 2007, with effect from 12 Dec. 2008 (AS 2008 5499 5405 Art. 2 let. d; BBl 2006 2713).
+[^167]: Amended by 2 of the FD of 11 Dec. 2009 the Adoption and Implementation of the Exchange of Notes between Switzerland and the EC concerning the Adoption of Directive 2008/51/EC on Amending the Weapons Directive, in force since 28 July 2010 (AS 2010 2899; BBl 2009 3649).
+[^168]: Amended by No I 13 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change to the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
+[^169]: Repealed by No I of the FA of 22 June 2007, with effect from 12 Dec. 2008 (AS 2008 5499 5405 Art. 2 let. d; BBl 2006 2713).
+[^170]: [AS 1973 108. AS 1998 794 Art. 44]
+[^171]: SR 514.51
 [^172]: Inserted by No I of the FA of 22 June 2007, in force since 12 Dec. 2008 (AS 2008 5499 5405 Art. 2 let. d; BBl 2006 2713).
-[^173]: Inserted by No I of the FA 22 June 2007, in force since 12 Dec. 2008 (AS 2008 5499 5405 Art. 2 let. d; BBl 2006 2713).
-[^174]: Inserted by Art. 3 No 6 of FD of 17 Dec. 2004 on the Adoption and Implementation of the Bilateral Agreements between Switzerland and the EU on the Association with Schengen and Dublin, in force since 12 Dec. 2008 (AS 2008 447 5405 Art. 1 let. e; BBl 2004 5965).
-[^175]: Inserted by the Annex to the FD of 28 Sept. 2018 on the approval and the implementation of the exchange of notes between Switzerland and the EU on the adoption of Directive (EU) 2017/853 on the Amendment of the EU Weapons Directive, in force since 15 Aug. 2019 (AS 2019 2415; BBl 2018 1881).
-[^176]: FCD of 21 Sept. 1998.
-[^177]: SR 0.362.31
-[^178]: SR 0.362.1
-[^179]: SR 0.362.32
-[^180]: SR 0.362.33
-[^181]: SR 0.362.311
+[^173]: Inserted by No I of the FA of 22 June 2007, in force since 12 Dec. 2008 (AS 2008 5499 5405 Art. 2 let. d; BBl 2006 2713).
+[^174]: Inserted by No I of the FA of 22 June 2007, in force since 12 Dec. 2008 (AS 2008 5499 5405 Art. 2 let. d; BBl 2006 2713).
+[^175]: Inserted by No I of the FA 22 June 2007, in force since 12 Dec. 2008 (AS 2008 5499 5405 Art. 2 let. d; BBl 2006 2713).
+[^176]: Inserted by Art. 3 No 6 of FD of 17 Dec. 2004 on the Adoption and Implementation of the Bilateral Agreements between Switzerland and the EU on the Association with Schengen and Dublin, in force since 12 Dec. 2008 (AS 2008 447 5405 Art. 1 let. e; BBl 2004 5965).
+[^177]: Inserted by the Annex to the FD of 28 Sept. 2018 on the approval and the implementation of the exchange of notes between Switzerland and the EU on the adoption of Directive (EU) 2017/853 on the Amendment of the EU Weapons Directive, in force since 15 Aug. 2019 (AS 2019 2415; BBl 2018 1881).
+[^178]: FCD of 21 Sept. 1998.
+[^179]: SR 0.362.31
+[^180]: SR 0.362.1
+[^181]: SR 0.362.32
+[^182]: SR 0.362.33
+[^183]: SR 0.362.311
