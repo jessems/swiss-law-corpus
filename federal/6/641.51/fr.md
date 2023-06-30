@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/3045_3045_3045"
 title: "Loi fédérale du 21 juin 1996 sur l'imposition des véhicules automobiles (Limpauto)"
 short: "Limpauto"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3045_3045_3045/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1996-3045_3045_3045-20220101-fr-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3045_3045_3045/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-1996-3045_3045_3045-20230701-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur l’imposition des véhicules automobiles
 
 (Limpauto)
 
-du 21 juin 1996 (Etat le 1<sup>er</sup> janvier 2022)
+du 21 juin 1996 (État le 1<sup>er</sup> juillet 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -322,15 +322,15 @@ L’autorité fiscale saisit les données nécessaires à l’exécution de la p
 
 <sup>2</sup> Les recours contre des décisions de réquisition de sûretés n’ont pas d’effet suspensif.
 
-# Section 8 Dispositions pénales[^19]
+# Section 8 Dispositions pénales
 
 ###### Art. 36 Mise en péril ou soustraction de l’impôt
 
-<sup>1</sup> Quiconque, lors de la fabrication en Suisse ou lors de l’importation, aura soustrait intentionnellement ou par négligence tout ou partie de l’impôt, l’aura mis en péril, se sera procuré ou aura procuré à un tiers un avantage fiscal illicite ou aura mis en péril la taxation en omettant d’annoncer des automobiles, en les dissimulant, en les déclarant inexactement ou de toute autre manière, sera puni d’une amende pouvant aller jusqu’au quintuple de l’impôt soustrait ou mis en péril, ou encore de l’avantage illicite. L’application des art. 14 à 16 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^20] est réservée.
+<sup>1</sup> Quiconque, lors de la fabrication en Suisse ou lors de l’importation, aura soustrait intentionnellement ou par négligence tout ou partie de l’impôt, l’aura mis en péril, se sera procuré ou aura procuré à un tiers un avantage fiscal illicite ou aura mis en péril la taxation en omettant d’annoncer des automobiles, en les dissimulant, en les déclarant inexactement ou de toute autre manière, sera puni d’une amende pouvant aller jusqu’au quintuple de l’impôt soustrait ou mis en péril, ou encore de l’avantage illicite. L’application des art. 14 à 16 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^19] est réservée.
 
 <sup>2</sup>
 
-En cas de circonstances aggravantes, le maximum de l’amende sera augmenté de moitié. En outre, une peine d’emprisonnement pourra être prononcée. Sont réputés circonstances aggravantes:
+En cas de circonstances aggravantes, le maximum de l’amende sera augmenté de moitié. En outre, une peine privative de liberté de trois ans au plus peut être prononcée.[^20] Sont réputés circonstances aggravantes:
 
 - a. le fait d’embaucher plusieurs personnes pour commettre une infraction;
 - b. le fait de commettre des infractions professionnellement ou par habitude.
@@ -397,8 +397,8 @@ Annexe
 [^16]: Nouvelle teneur selon l’annexe ch. 54 de la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 [^17]: Abrogé par l’annexe ch. 54 de la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 [^18]: Abrogé par l’annexe ch. 54 de la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^19]: À partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon la clé de conversion de l’art. 333 al. 2 à 6 du CP (RS 311.0), dans la teneur de la LF du 13 déc. 2002 (RO 2006 3459; FF 1999 1787).
-[^20]: RS 313.0
+[^19]: RS 313.0
+[^20]: Nouvelle teneur de la phrase selon le ch. I 7 de la LF du 17 déc. 2021 sur l’adaptation du droit pénal accessoire au droit des sanctions modifié, en vigueur depuis le 1er juil. 2023 (RO 2023 254; FF 2018 2889).
 [^21]: Nouvelle teneur selon le ch. I 21 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
 [^22]: RS 313.0
 [^23]: Nouvelle teneur selon le ch. I 21 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).

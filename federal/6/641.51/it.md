@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/3045_3045_3045"
 title: "Legge federale del 21 giugno 1996 sull'imposizione degli autoveicoli (LIAut)"
 short: "LIAut"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3045_3045_3045/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1996-3045_3045_3045-20220101-it-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3045_3045_3045/20230701/it/xml/fedlex-data-admin-ch-eli-cc-1996-3045_3045_3045-20230701-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sull’imposizione degli autoveicoli
 
 (LIAut)
 
-del 21 giugno 1996 (Stato 1° gennaio 2022) (Stato 1° gennaio 2022)
+del 21 giugno 1996 (Stato 1° luglio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -324,13 +324,13 @@ L’autorità fiscale rileva i dati necessari per l’esecuzione della presente 
 
 # Sezione 8: Disposizioni penali
 
-###### Art. 36 Messa in pericolo o sottrazione dell’imposta[^20]
+###### Art. 36 Messa in pericolo o sottrazione dell’imposta
 
-<sup>1</sup> Chiunque, intenzionalmente o per negligenza, all’atto della fabbricazione in Svizzera o dell’importazione, omettendo di denunciare i veicoli, dissimulandoli, facendone una dichiarazione inesatta o in qualsiasi altro modo, sottrae o compromette tutta o parte dell’imposta, ovvero procura o cerca di procurare altrimenti un profitto fiscale indebito a sé o a un terzo, è punito con la multa sino al quintuplo dell’imposta sottratta o compromessa o dell’indebito profitto. È fatta salva l’applicazione degli articoli 14–16 della legge federale del 22 marzo 1974[^21] sul diritto penale amministrativo.
+<sup>1</sup> Chiunque, intenzionalmente o per negligenza, all’atto della fabbricazione in Svizzera o dell’importazione, omettendo di denunciare i veicoli, dissimulandoli, facendone una dichiarazione inesatta o in qualsiasi altro modo, sottrae o compromette tutta o parte dell’imposta, ovvero procura o cerca di procurare altrimenti un profitto fiscale indebito a sé o a un terzo, è punito con la multa sino al quintuplo dell’imposta sottratta o compromessa o dell’indebito profitto. È fatta salva l’applicazione degli articoli 14–16 della legge federale del 22 marzo 1974[^20] sul diritto penale amministrativo.
 
 <sup>2</sup>
 
-In caso di circostanze aggravanti, il massimo della multa comminata è aumentato della metà. Può inoltre essere inflitta la detenzione. Sono reputate circostanze aggravanti:
+In caso di circostanze aggravanti, il massimo della multa comminata è aumentato della metà. Può inoltre essere inflitta una pena detentiva sino a tre anni.[^21] Sono reputate circostanze aggravanti:
 
 - a. il fatto di reclutare più persone per commettere un’infrazione;
 - b. il fatto di commettere delle infrazioni per mestiere o abitualmente.
@@ -380,26 +380,26 @@ Allegato
 ...[^26]
 
 [^1]: RS 101
-[^2]: Nuovo testo giusta il n. 2 dell’all. alla LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
+[^2]: Nuovo testo giusta l’all. n. 2 della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
 [^3]: FF 1995 IV 1543
-[^4]: Nuovo testo giusta il n. 1 dell’all. 3 all’O del 10 giu. 2016 concernente la modifica della tariffa doganale, in vigore dal 1° gen. 2017 (RU 2016 2445).
+[^4]: Nuovo testo giusta l’all. 3 n. 1 dell’O del 10 giu. 2016 concernente la modifica della tariffa doganale, in vigore dal 1° gen. 2017 (RU 2016 2445).
 [^5]: RS 632.10,all.
-[^6]: Nuovo testo giusta il n. 1 dell’all. 3 all’O del 10 giu. 2016 concernente la modifica della tariffa doganale, in vigore dal 1° gen. 2017 (RU 2016 2445).
+[^6]: Nuovo testo giusta l’all. 3 n. 1 dell’O del 10 giu. 2016 concernente la modifica della tariffa doganale, in vigore dal 1° gen. 2017 (RU 2016 2445).
 [^7]: Nuovo testo giusta l’all. 3 n. 1 dell’O del 30 giu. 2021 concernente la modifica della tariffa doganale, in vigore dal 1° gen. 2022 (RU 2021 445).
 [^8]: Nuovo testo giusta il n. I 21 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
-[^9]: Nuovo testo giusta il n. 2 dell’all. alla LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
-[^10]: Nuovo testo giusta il n. 2 dell’all. alla LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
-[^11]: Nuovo testo giusta il n. 2 dell’all. alla LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
+[^9]: Nuovo testo giusta l’all. n. 2 della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
+[^10]: Nuovo testo giusta l’all. n. 2 della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
+[^11]: Nuovo testo giusta l’all. n. 2 della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
 [^12]: RS 641.81
 [^13]: RS 281.1
-[^14]: Nuovo testo giusta il n. 2 dell’all. alla LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
+[^14]: Nuovo testo giusta l’all. n. 2 della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
 [^15]: RS 172.021
-[^16]: Nuovo testo giusta il n. 2 dell’all. alla LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
-[^17]: Nuovo testo giusta il n. 54 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^18]: Abrogato dal n. 54 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^19]: Abrogato dal n. 54 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^20]: A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la chiave di conversione dell’art. 333 cpv. 2–6 del Codice penale (RS 311.0), nel testo della LF del 13. dic. 2002 (RU 2006 3459; FF 1999 1669).
-[^21]: RS 313.0
+[^16]: Nuovo testo giusta l’all. n. 2 della LF del 18 mar. 2016, in vigore dal 1° ago. 2016 (RU 2016 2429; FF 2015 2395).
+[^17]: Nuovo testo giusta l’all. n. 54 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^18]: Abrogato dall’all. n. 54 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^19]: Abrogato dall’all. n. 54 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^20]: RS 313.0
+[^21]: Nuovo testo del secondo per. giusta il n. I 7 della LF del 17 dic. 2021 che adegua il diritto penale accessorio alla nuova disciplina delle sanzioni, in vigore dal 1° lug. 2023 (RU 2023 254; FF 2018 2345).
 [^22]: Nuovo testo giusta il n. I 21 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
 [^23]: RS 313.0
 [^24]: Nuovo testo giusta il n. I 21 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/3045_3045_3045"
 title: "Automobilsteuergesetz vom 21. Juni 1996 (AStG)"
 short: "AStG"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3045_3045_3045/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1996-3045_3045_3045-20220101-de-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3045_3045_3045/20230701/de/xml/fedlex-data-admin-ch-eli-cc-1996-3045_3045_3045-20230701-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Automobilsteuergesetz
 
 (AStG)
 
-vom 21. Juni 1996 (Stand am 1. Januar 2022)
+vom 21. Juni 1996 (Stand am 1. Juli 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf Artikel 131 Absatz 1 Buchstabe d der Bundesverfassung[^1],[^2]<br>nach Einsicht in die Botschaft des Bundesrates vom 25. Oktober 1995[^3],
+gestützt auf Artikel 131 Absatz 1 Buchstabe d der Bundesverfassung[^1],[^2] <br>nach Einsicht in die Botschaft des Bundesrates vom 25. Oktober 1995[^3],
 
 beschliesst:
 
@@ -318,19 +318,19 @@ Die Steuerbehörde erfasst die für den Vollzug dieses Gesetzes benötigten Date
 
 ###### Art. 35 Beschwerde gegen Sicherstellungsverfügungen
 
-<sup>1</sup> ...[^19]
+<sup>1</sup> …[^19]
 
 <sup>2</sup> Beschwerden gegen Sicherstellungsverfügungen haben keine aufschiebende Wirkung.
 
-# 8. Abschnitt: Strafbestimmungen[^20]
+# 8. Abschnitt: Strafbestimmungen
 
 ###### Art. 36 Gefährdung oder Hinterziehung der Steuer
 
-<sup>1</sup> Wer die Steuer vorsätzlich oder fahrlässig bei der Herstellung im Inland oder bei der Einfuhr durch Nichtanmeldung, Verheimlichung, unrichtige Deklaration der Automobile oder in irgendeiner andern Weise ganz oder teilweise hinterzieht oder gefährdet oder sich oder einer andern Person sonst wie einen unrechtmässigen Steuervorteil verschafft oder die gesetzmässige Veranlagung gefährdet, wird mit Busse bis zum Fünffachen der hinterzogenen oder gefährdeten Steuer oder des unrechtmässigen Vorteils bestraft. Vorbehalten bleiben die Artikel 14–16 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^21].
+<sup>1</sup> Wer die Steuer vorsätzlich oder fahrlässig bei der Herstellung im Inland oder bei der Einfuhr durch Nichtanmeldung, Verheimlichung, unrichtige Deklaration der Automobile oder in irgendeiner andern Weise ganz oder teilweise hinterzieht oder gefährdet oder sich oder einer andern Person sonst wie einen unrechtmässigen Steuervorteil verschafft oder die gesetzmässige Veranlagung gefährdet, wird mit Busse bis zum Fünffachen der hinterzogenen oder gefährdeten Steuer oder des unrechtmässigen Vorteils bestraft. Vorbehalten bleiben die Artikel 14–16 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^20].
 
 <sup>2</sup>
 
-Bei erschwerenden Umständen wird das Höchstmass der angedrohten Busse um die Hälfte erhöht. Zudem kann auf Gefängnis erkannt werden. Als erschwerende Umstände gelten:
+Bei erschwerenden Umständen wird das Höchstmass der angedrohten Busse um die Hälfte erhöht. Zudem kann auf Freiheitsstrafe bis zu drei Jahren erkannt werden.[^21] Als erschwerende Umstände gelten:
 
 - a. die Anwerbung mehrerer Personen für eine Widerhandlung;
 - b. die gewerbs- oder gewohnheitsmässige Verübung von Widerhandlungen.
@@ -377,7 +377,7 @@ Anhang
 
 # Änderung bisherigen Rechts
 
-...[^26]
+…[^26]
 
 [^1]: SR 101
 [^2]: Fassung gemäss Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2429; BBl 2015 2883).
@@ -398,8 +398,8 @@ Anhang
 [^17]: Fassung gemäss Anhang Ziff. 54 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 [^18]: Aufgehoben durch Anhang Ziff. 54 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 [^19]: Aufgehoben durch Anhang Ziff. 54 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^20]: Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung von Art. 333 Abs. 2–6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459; BBl 1999 1979) zu interpretieren beziehungsweise umzurechnen.
-[^21]: SR 313.0
+[^20]: SR 313.0
+[^21]: Fassung des zweiten Satzes gemäss Ziff. I 7 des BG vom 17. Dez. 2021 über die Anpassung des Nebenstrafrechts an das geänderte Sanktionenrecht, in Kraft seit 1. Juli 2023 (AS 2023 254; BBl 2018 2827).
 [^22]: Fassung gemäss Ziff. I 21 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
 [^23]: SR 313.0
 [^24]: Fassung gemäss Ziff. I 21 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
