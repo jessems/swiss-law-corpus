@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "813.501"
 title: "Verordnung zum Altersbetreuungs- und Pflegegesetz"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224546/de"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/231054/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14256"
 format: "pdf"
 ---
@@ -951,41 +951,50 @@ Höhe von Fr. 54.00 je KLV-Stunde (Fr. 4.50 je 5-Minuten-Einheit). 19) Anbieter
 Leistungs2
 Für die Restfinanzierung ambulanter Pflegeleistungen, die durch auftrag
 Anbieter ohne Leistungsauftrag der Gemeinden erbracht werden
-(§ 29b dieser Verordnung), gilt bis zum Vorliegen abweichender Beschlüsse des Regierungsrates der Satz von Fr. 13.80 je KLV-Stunde
-(Fr. 1.15 je 5-Minuten-Einheit). 20)
+(§ 29b dieser Verordnung), gilt der Satz von Fr. 19.20 je KLV-Stunde
+(Fr. 1.60 je 5-Minuten-Einheit). 21)
+3 Der Patientenselbstbehalt kann der Wohnsitzgemeinde in Rechnung gestellt werden (Fr. 15.35 pro Tag gemäss Art. 25a Abs. 5
+KVG) bei Leistungsanbietern ohne Leistungsauftrag der Gemeinden, welche die Tarife in Art. 7a Abs. 1 KLV anwenden (d.h. gilt nicht
+bei Tarif IV/UV/MV) und aufgrund von Art. 10a Abs. 2 AbPV keine
+Patientenbeteiligung erhalten (Kinder <18 Jahre). Der Abrechnung
+ist eine Kopie der Rechnung an die Krankenversicherer beizulegen. 22)
 § 39 8)
 Die Abschreibungen von Investitionsbeiträgen der Gemeinden an
 betreute Alterswohnungen, die vom Regierungsrat vor Ende 2010
 als anrechenbar anerkannt wurden, bleiben bis zur vollständigen Tilgung subventionsberechtigt im Sinne des alten Rechts.
-2 Gesuche um Anerkennung von Investitionsbeiträgen, die von den
+2
+Gesuche um Anerkennung von Investitionsbeiträgen, die von den
 Gemeinden zumindest einen Monat vor Auslaufen des alten Rechts
 mit allen erforderlichen Angaben eingereicht wurden, werden vom
 Regierungsrat noch nach dem alten Recht beurteilt.
 1
 
-VI. Schlussbestimmungen
-§ 40
-Diese Verordnung ersetzt die Verordnung zum Altersbetreuungs- Aufhebung
-bisherigen
-und Pflegegesetz vom 14. März 2000 (SHR 813.501).
-Rechts
-
-§ 41
-Inkrafttreten
-Diese Verordnung tritt auf den 1. April 2009 in Kraft.
-Sie ist im Amtsblatt zu veröffentlichen 7) und in die kantonale Gesetzessammlung aufzunehmen.
-1
-2
-
 Schaffhauser Rechtsbuch 1997
 
-1/2023
+1/2024
 
 17
 
 813.501
 
 V zum Altersbetreuungs- und Pflegegesetz
+
+VI. Schlussbestimmungen
+§ 40
+Aufhebung
+bisherigen
+Rechts
+
+Diese Verordnung ersetzt die Verordnung zum Altersbetreuungsund Pflegegesetz vom 14. März 2000 (SHR 813.501).
+§ 41
+
+Inkrafttreten
+
+Diese Verordnung tritt auf den 1. April 2009 in Kraft.
+Sie ist im Amtsblatt zu veröffentlichen 7) und in die kantonale Gesetzessammlung aufzunehmen.
+1
+2
+
 Fussnoten:
 1)
 2)
@@ -1004,7 +1013,6 @@ Fussnoten:
 17)
 18)
 19)
-20)
 
 18
 
@@ -1035,7 +1043,22 @@ Fassung gemäss RRB vom 15. Dezember 2020, in Kraft getreten am
 1. Januar 2021 (Amtsblatt 2020, S. 2256).
 Fassung gemäss RRB vom 21. Dezember 2021, in Kraft getreten am
 1. Januar 2022 (Amtsblatt 2021, S. 2356).
-Fassung gemäss RRB vom 22. November 2022, in Kraft getreten am
-1. Januar 2023 (Amtsblatt 2022, S. 2117).
 
 Schaffhauser Rechtsbuch 1997
+
+V zum Altersbetreuungs- und Pflegegesetz
+
+813.501
+
+20) Fassung gemäss RRB vom 22. November 2022, in Kraft getreten am
+1. Januar 2023 (Amtsblatt 2022, S. 2117).
+21) Fassung gemäss RRB vom 4. Juli 2023, in Kraft getreten am 1. Juli
+2023 (Amtsblatt 2023, S. 1196).
+22) Eingefügt durch RRB vom 4. Juli 2023, in Kraft getreten am 1. Juli
+2023 (Amtsblatt 2023, S. 1196).
+
+Schaffhauser Rechtsbuch 1997
+
+1/2024
+
+19
