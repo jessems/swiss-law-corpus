@@ -1,110 +1,129 @@
 ---
 jurisdiction: "NE"
 number: "813.102.0"
-title: "Arrêté concernant les émoluments perçus en application de l'article 70 de la loi sur l'emploi et l'assurance-chômage"
+title: "Arrêté concernant les contrôles en matière de travail au noir, de mesures d’accompagnement applicables aux travailleurs détachés et de lutte contre les abus"
 lang: "fr"
-version: "2021-05-25"
-source: "https://www.lexfind.ch/tolv/225540/fr"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/231079/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10246"
 format: "pdf"
 ---
 
 813.102.0
-10
-août
-2005
+14
+juin
+2023
 
 Arrêté
-concernant les émoluments perçus en application
-de l'article 70 de la loi sur l'emploi et l'assurance-chômage
+concernant les contrôles en matière de travail au noir, de
+mesures d’accompagnement applicables aux travailleurs
+détachés et de lutte contre les abus
 
-Etat au
-25 mai 2021
+Le Conseil d’État de la République et Canton de Neuchâtel,
+vu la loi fédérale concernant des mesures en matière de lutte contre le travail au
+noir (Loi sur le travail au noir, LTN), du 17 juin 20051) ;
+vu l’ordonnance concernant des mesures en matière de lutte contre le travail au
+noir (Ordonnance sur le travail au noir, OTN), du 6 septembre 20062) ;
+vu la loi fédérale sur les mesures d’accompagnement applicables aux
+travailleurs détachés et aux contrôles des salaires minimaux prévus par les
+contrats-types de travail (loi sur les travailleurs détachés, LDét), du 8 octobre
+19993) ;
+vu les articles 4, 51 et 69 de loi sur l'emploi et l'assurance-chômage (LEmpl), du
+25 mai 20044) ;
+sur la proposition de la conseillère d’État, cheffe du Département de l’emploi et
+de la cohésion sociale,
+arrête :
 
-Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur l'emploi et l'assurance-chômage (LEmpl), du 25 mai 20041);
-sur la proposition du conseiller d'Etat, chef du Département de l'économie,
-arrête:
+Compétence
 
-Article premier Les émoluments perçus en application de l'article 70 LEmpl
-sont fixés comme suit:
-Fr.
-Frais d'enquête .....................................
+Article premier 1L’office des relations et des conditions de travail du service
+de l’emploi (ci-après : l’office) est l’organe de contrôle cantonal compétent en
+matière de travail au noir et de mesures d’accompagnement applicables aux
+travailleurs détachés en application de l’article 51 LEmpl.
+L’office est chargé des autres tâches de contrôle en matière de lutte contre les
+abus, au sens de l’article 4, alinéa 3bis LEmpl.
+2
 
-jour/contrôleur ......
-au minimum par jour
-d'enquête ..............
-au maximum par
-jour d'enquête .......
+Émoluments
+1. principe
 
-200.–
+Art. 2 1Lorsqu’une infraction en matière de travail au noir, de mesures
+d’accompagnement ou de lutte contre les abus est constatée à la suite des
+contrôles qu’il exécute, l’office met les frais occasionnés par ses contrôles à la
+charge de la personne morale ou physique concernée par voie de décision.
+S’il procède à un complément d’instruction sur réquisition du ministère public,
+l’office lui transmet les frais occasionnés par l’instruction pénale.
+2
 
-Dossier photographique ........................
+2. montant
 
-photo + légende ....
+Art. 3 Les émoluments sont fixés comme suit :
+a) 150 francs par heure de travail effectuée par les personnes en charge des
+contrôles au sens de l’article 51 LEmpl ;
+b) Débours et autres frais occasionnés par les contrôles.
 
-15.–
-
-Frais d'utilisation d'une automobile ........
-
-taxe de base .........
-par kilomètre .........
-
-50.–
-2.–
-
-Audition .................................................
-
-par contrôleur .......
-supplément avec
-secrétaire .............
-
-100.–
-
-Frais administratifs
-– Frais d'ouverture du dossier ..................................................
-– Lettre signature avec accusé de réception ............................
-– Lettre signature sans accusé de réception ............................
-
-50.–
-400.–
-
-50.–
-50.–
-selon tarif
-postal
-selon tarif
-postal
-
-– Photocopies, tout type et tout format par prestation ...............
-
-2.–
-
-– Frais d'intervention de tiers ....................................................
-
-Selon
-décompte
-
-Art. 2 Si les frais facturables sont disproportionnés eu égard à l'importance
-de la cause, ils peuvent être réduits.
-
-FO 2005 No 62
-1) RSN 813.10
+FO 2023 No 24
+1) RS 822.41
+2) RS 822.411
+3) RS 823.20
+4) RS 822.41
 
 1
 
 813.102.0
-Art. 3 Le présent arrêté entre en vigueur immédiatement.
-Art. 42) Le Département de l’emploi et de la cohésion sociale est chargé de
-l'application du présent arrêté, qui sera publié dans la Feuille officielle et inséré
-au Recueil de la législation neuchâteloise.
+Recours
 
-2)
+Art. 4 1Les décisions de l’office peuvent faire l’objet d’un recours auprès du
+Département de l’emploi et de la cohésion sociale (DECS).
+Les décisions du département peuvent faire l’objet d’un recours auprès du
+Tribunal cantonal.
+2
+
+3
+
+La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 19795),
+est applicable.
+Disposition
+transitoire
+
+Art. 5 Les procédures en cours auprès de l’office lors de l'entrée en vigueur de
+l’arrêté sont soumises au nouveau droit.
+
+Modification du
+droit en vigueur
+
+Art. 6 L’arrêté concernant les sanctions administratives et les frais de contrôle
+relatifs à la loi sur les travailleurs détachés, du 9 mai 2007, est modifié comme
+suit :
+Art. 5 al. 2 (nouvelle teneur)
+Les émoluments sont régis par l’arrêté concernant les contrôles en
+matières de travail au noir, de mesures d’accompagnement et de lutte
+contre les abus, du 14 juin 2023.
+2
+
+Abrogation
+
+Art. 7 L’arrêté concernant les émoluments perçus en application de l'article 70
+de la loi sur l'emploi et l'assurance-chômage, du 10 août 20056), est abrogé.
+
+Entrée en vigueur
+et publication
+
+Art. 8
+
+1
+
+Le présent arrêté entre en vigueur le 1er juillet 2023.
 
 2
 
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
-(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
-des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
-immédiat.
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
+
+5)
+6)
+
+2
+
+RSN 152.130
+FO 2005 N° 62
