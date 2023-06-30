@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "144.12"
 title: "Dienstordnung der Bau- und Umweltschutzdirektion"
 lang: "de"
-version: "2022-04-01"
-source: "https://www.lexfind.ch/tolv/221945/de"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/232211/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3136"
 format: "pdf"
 ---
@@ -15,18 +15,18 @@ format: "pdf"
 
 Dienstordnung
 der Bau- und Umweltschutzdirektion
-Vom 23. Oktober 2018 (Stand 1. April 2022)
+Vom 23. Oktober 2018 (Stand 1. Juli 2023)
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf § 20 Abs. 4 und § 24 des Gesetzes vom 28. September 20171)
-über die Organisation des Regierungsrates und der Verwaltung des Kantons
-Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz BaselLandschaft, RVOG BL),
+gestützt auf das Gesetz über die Organisation des Regierungsrats und der
+Verwaltung des Kantons Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG BL) vom 28. September 20171),
 beschliesst:
 
 1 Die Direktion
 § 1
 Gliederung der Direktion
 1
-Die Gliederung der Direktion in Dienststellen richtet sich nach § 7 der Verordnung vom 19. Dezember 20172) zum Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft.
+Die Gliederung der Direktion in Dienststellen richtet sich nach § 7 der Verordnung zum Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft
+vom 19. Dezember 20172).
 § 2
 Führung der Direktion
 1
@@ -41,7 +41,12 @@ vom Direktionsvorsteher bezeichnete Personen angehören.
 3
 Bei Abwesenheiten von Geschäftsleitungsmitgliedern kann die Direktionsvorsteherin oder der Direktionsvorsteher Stellvertreterinnen oder Stellvertreter für
 die Sitzungen der Geschäftsleitung ernennen.
-
+4
+Die Sitzungen der Geschäftsleitung dienen insbesondere der Entwicklung von
+Strategien, der Koordination, dem Austausch von wichtigen Informationen auch
+zu Sachgeschäften aus den Bereichen, der Meinungsbildung, der Abstimmung
+einer einheitlichen Haltung der Direktion gegen aussen und künftigem Handeln
+sowie der Orientierung über vergangene und künftige wichtige Aktivitäten.
 1) SGS 140
 2) SGS 140.11
 
@@ -53,12 +58,6 @@ GS 2018.067
 
 144.12
 
-Die Sitzungen der Geschäftsleitung dienen insbesondere der Entwicklung von
-Strategien, der Koordination, dem Austausch von wichtigen Informationen auch
-zu Sachgeschäften aus den Bereichen, der Meinungsbildung, der Abstimmung
-einer einheitlichen Haltung der Direktion gegen aussen und künftigem Handeln
-sowie der Orientierung über vergangene und künftige wichtige Aktivitäten.
-5
 Anträge der Direktion an den Regierungsrat sind stets von der Direktionsvorsteherin oder vom Direktionsvorsteher zu unterzeichnen, bei Abwesenheit und
 Dringlichkeit von der vertretenden Direktionsvorsteherin oder dem vertretenden
 Direktionsvorsteher.
@@ -68,9 +67,10 @@ gilt auch für fachliche Routineentscheide der Direktion und für Mitberichte.
 7
 Die in den Fachbereich der Direktion fallenden Beteiligungen werden von den
 jeweils fachlich zuständigen Bereichen verwaltet. Die Abteilung Wirtschaft und
-Finanzen des Generalsekretariats ist für die Umsetzung des Gesetzes vom
-15. Juni 20173) über die Beteiligungen verantwortlich und koordiniert die Aufgaben innerhalb der Direktion.
-4
+Finanzen des Generalsekretariats ist für die Umsetzung des Gesetzes über die
+Beteiligungen vom 15. Juni 20173) verantwortlich und koordiniert die Aufgaben
+innerhalb der Direktion.
+5
 
 § 3
 Führung der Bereiche
@@ -203,15 +203,16 @@ a. * Strategie, bestehend aus folgenden Abteilungen:
 2. * Abteilung Wirtschaft und Finanzen;
 3. * Abteilung Zentrale Beschaffungsstelle;
 4. * administrativ zugeordnetes Aktuariat der Baurekurskommission;
-b. * Prozesse, bestehend aus folgenden Abteilungen:
+5. * Abteilung Digitale Transformation.
+*
+b.
+Prozesse, bestehend aus folgenden Abteilungen:
 1. * Abteilung Kommunikation;
 2. * Abteilung Personal;
 3. * Abteilung Informatik;
 4. * Abteilung Rechnungswesen;
 5. * Abteilung Zentrale Dienste.
-*
-c.
-…
+c. * …
 d. * …
 e. * …
 f. * …
@@ -237,10 +238,7 @@ administrativen Aufgaben;
 b.
 die interne und externe Kommunikation, insbesondere die Information der
 Angestellten und der Öffentlichkeit über die Aktivitäten der Bau- und Umweltschutzdirektion;
-c.
-das Rechtswesen der Direktion und der Dienststellen auf sämtlichen
-Rechtsgebieten, insbesondere dem Planungs-, Bau-, Umwelt-, Energieund Vergaberecht, die Vertretung der Dienststellen, der Direktion und des
-Regierungsrats vor den Gerichten und anderen Rechtsmittelinstanzen sowie die Behandlung von Beschwerden;
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2018.067
@@ -249,8 +247,12 @@ GS 2018.067
 
 144.12
 
-d.
+c.
 
+das Rechtswesen der Direktion und der Dienststellen auf sämtlichen
+Rechtsgebieten, insbesondere dem Planungs-, Bau-, Umwelt-, Energieund Vergaberecht, die Vertretung der Dienststellen, der Direktion und des
+Regierungsrats vor den Gerichten und anderen Rechtsmittelinstanzen sowie die Behandlung von Beschwerden;
+d.
 die Federführung und Koordination der Umweltschutzfachstellen in Umweltverträglichkeitsverfahren;
 e.
 das Controlling, die Bearbeitung von Sachdossiers und Unterstützung der
@@ -267,11 +269,13 @@ die Beschaffung, Wartung, Weiterentwicklung und Projektierung der direktionsinte
 Informatik der Finanz- und Kirchendirektion wahrgenommen wird, die
 Kundenvertretung gegenüber der Zentralen Informatik, die Verantwortlichkeit für die Verfügbarkeit und die Qualitätssicherung der Geobasisdaten in der Direktion und deren Einspielung ins kantonale GeoDataWarehouse;
 h. * …
-i.
-umfassende Beratung, Unterstützung und Mitwirkung in allen Phasen des
+i. * umfassende Beratung, Unterstützung und Mitwirkung in allen Phasen des
 Beschaffungsprozesses der Direktion sowie der anderen Direktionen der
 kantonalen Verwaltung, insbesondere in der Entwicklung, Überwachung
-und Durchführung der Prozessabläufe in der kantonalen Verwaltung.
+und Durchführung der Prozessabläufe in der kantonalen Verwaltung;
+*
+j.
+Umsetzung der Digitalen Transformation und der entsprechenden Organisationsentwicklung in der gesamten Direktion.
 3
 Dem nur administrativ der Direktion zugeordneten Aktuariat der Baurekurskommission obliegen namentlich die Beschwerdeinstruktion zuhanden der
 Baurekurskommission, deren Beratung, die Redaktion von Verfügungen und
@@ -281,12 +285,8 @@ Rechtsmittelinstanzen, sofern sie abweichend von ihrer Vorinstanz entschieden ha
 Fachführung
 1
 In den Fachbereichen Kommunikation, Recht, Wirtschaft und Finanzen,
-Rechnungswesen, Personal, Informatik sowie Beschaffungswesen obliegt die
-Fachführung für die ganze Direktion den entsprechenden Abteilungen des Generalsekretariats. *
-2
-Die in Abs. 1 aufgeführten Stellen sind berechtigt, in den genannten Fachbereichen den anderen Dienststellen Anweisungen zu erteilen und Fachaufsicht
-auszuüben.
-
+Rechnungswesen, Personal, Informatik, Beschaffungswesen sowie Digitale
+Transformation obliegt die Fachführung für die ganze Direktion den entsprechenden Abteilungen des Generalsekretariats. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2018.067
@@ -295,6 +295,9 @@ GS 2018.067
 
 144.12
 
+Die in Abs. 1 aufgeführten Stellen sind berechtigt, in den genannten Fachbereichen den anderen Dienststellen Anweisungen zu erteilen und Fachaufsicht
+auszuüben.
+3
 Die Fachführungsaufgabe bedeutet insbesondere auch, dass:
 a.
 Medienmitteilungen und Medienveranstaltungen von Dienststellen sowie
@@ -306,8 +309,7 @@ direktionsexterne Juristinnen oder Juristen nur mit vorgängiger Zustimmung der 
 c. * der gesamte Vollzug der Finanzhaushaltsgesetzgebung ausschliesslich
 mit vorgängiger Zustimmung der Abteilung Wirtschaft und Finanzen abzuwickeln ist und diese Weisungen betreffend finanzieller Steuerung und
 Reporting der Direktion erteilen kann;
-bis *
-c . das Rechnungswesen mit Hauptbuch, Kreditoren-, Debitorenrechnung
+cbis. * das Rechnungswesen mit Hauptbuch, Kreditoren-, Debitorenrechnung
 und Anlagebuchhaltung der gesamten Direktion durch die Abteilung
 Rechnungswesen geführt wird;
 d. * für die gesamte Direktion sämtliche Neu- und Wiederbesetzungen, die
@@ -321,11 +323,16 @@ der Einkauf, die Lagerung und Wartung sowie die Installation von EDVMaterial sow
 Zustimmung der Informatikabteilung bedarf, die auch rechtzeitig in alle
 Projekte mit EDV-relevanten Aspekten miteinzubeziehen ist und bei Bedarf die Evaluation von Informatikmitteln koordiniert. Ausnahmen werden
 von der Direktion gewährt;
+*
 f.
 die zentrale Beschaffung der notwendigen Infrastruktur und die Festlegung der Schnittstellen und Verantwortlichkeiten in der Zusammenarbeit
 und Umsetzung von Beschaffungsverfahren mit den ausschreibenden
-Stellen und den Beauftragten durch die Zentrale Beschaffungsstelle erfolgt.
-3
+Stellen und den Beauftragten durch die Zentrale Beschaffungsstelle erfolgt;
+*
+g.
+Projekte der Digitalen Transformation ausschliesslich mit vorgängiger Zustimmung der Abteilung Digitale Transformation geplant und umgesetzt
+werden dürfen.
+2
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -391,8 +398,10 @@ Die Dienststellenleiterin oder der Dienststellenleiter als Kantonsplanerin oder
 als Kantonsplaner führt das Amt für Raumplanung. Sie oder er bildet zusammen mit der Stellvertreterin oder dem Stellvertreter und der verantwortlichen
 Person für die administrativen Belange der Dienststelle die Amtsleitung.
 2
-Das Amt für Raumplanung, dem gemäss Vereinbarung vom 21. September 19934) über die Organisation und die Führung der Regionalplanung beider
-Basel auch die Regionalplanungsstelle beider Basel (RPS) als Stabstelle zugeordnet ist, gliedert sich in folgende funktionale Einheiten:
+Das Amt für Raumplanung, dem gemäss Vereinbarung über die Organisation
+und die Führung der Regionalplanung beider Basel vom 21. September 19934)
+auch die Regionalplanungsstelle beider Basel (RPS) als Stabstelle zugeordnet
+ist, gliedert sich in folgende funktionale Einheiten:
 a.
 Rauminformation (Stabstelle);
 b.
@@ -601,7 +610,7 @@ k.
 Instruktion der Entscheide der Bau- und Umweltschutzdirektion betreffend
 die Zonenkonformität von Vorhaben ausserhalb Baugebiet und betreffend
 die Erteilung von Ausnahmebewilligungen gemäss Art. 24 ff. des eidg.
-Raumplanungsgesetzes vom 22. Juni 19795) (RPG);
+Raumplanungsgesetzes (RPG) vom 22. Juni 19795);
 l.
 Federführung bei der Vertretung der kantonalen Baubewilligungsbehörde
 vor der Baurekurskommission und bei Entscheidbestätigung vor Kantonsgericht und vor Bundesgericht;
@@ -718,7 +727,7 @@ Das Lufthygieneamt beider Basel ist administrativ der Bau- und Umweltschutzdirek
 Soziales und Umwelt des Kantons Basel-Stadt.
 2
 Die Gründung und der Betrieb des Lufthygieneamts beider Basel basieren auf
-der Vereinbarung vom 21. Mai 19857) über das Lufthygieneamt beider Basel,
+der Vereinbarung über das Lufthygieneamt beider Basel vom 21. Mai 19857),
 welche auch vorsieht, dass die Aufgaben und die Organisation in einer
 gemeinsam zu erlassenden Dienstordnung festgelegt werden. Es wird auf diese Dienstordnung verwiesen.8)
 2.8 Tiefbauamt
@@ -799,8 +808,8 @@ GS 2018.067
 
 17
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
+Änderungstabelle - Nach Beschluss
+Beschluss
 
 Inkraft seit
 
@@ -1160,6 +1169,36 @@ eingefügt
 
 GS 2022.033
 
+27.06.2023
+
+01.07.2023
+
+§ 10 Abs. 2, lit. a., 5.
+
+eingefügt
+
+GS 2023.049
+
+27.06.2023
+
+01.07.2023
+
+§ 11 Abs. 2, lit. i.
+
+geändert
+
+GS 2023.049
+
+27.06.2023
+
+01.07.2023
+
+§ 11 Abs. 2, lit. j.
+
+eingefügt
+
+GS 2023.049
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2018.067
@@ -1167,11 +1206,58 @@ GS 2018.067
 144.12
 
 18
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+27.06.2023
+
+01.07.2023
+
+§ 12 Abs. 1
+
+geändert
+
+GS 2023.049
+
+27.06.2023
+
+01.07.2023
+
+§ 12 Abs. 3, lit. f.
+
+geändert
+
+GS 2023.049
+
+27.06.2023
+
+01.07.2023
+
+§ 12 Abs. 3, lit. g.
+
+eingefügt
+
+GS 2023.049
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2018.067
+
+144.12
+
+19
 
 Änderungstabelle - Nach Artikel
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -1288,6 +1374,16 @@ GS 2021.005
 eingefügt
 
 GS 2021.005
+
+§ 10 Abs. 2, lit. a., 5.
+
+27.06.2023
+
+01.07.2023
+
+eingefügt
+
+GS 2023.049
 
 § 10 Abs. 2, lit. b.
 
@@ -1429,6 +1525,26 @@ aufgehoben
 
 GS 2020.017
 
+§ 11 Abs. 2, lit. i.
+
+27.06.2023
+
+01.07.2023
+
+geändert
+
+GS 2023.049
+
+§ 11 Abs. 2, lit. j.
+
+27.06.2023
+
+01.07.2023
+
+eingefügt
+
+GS 2023.049
+
 § 12 Abs. 1
 
 19.01.2021
@@ -1438,6 +1554,16 @@ GS 2020.017
 geändert
 
 GS 2021.005
+
+§ 12 Abs. 1
+
+27.06.2023
+
+01.07.2023
+
+geändert
+
+GS 2023.049
 
 § 12 Abs. 3, lit. c.
 
@@ -1469,6 +1595,26 @@ geändert
 
 GS 2021.005
 
+§ 12 Abs. 3, lit. f.
+
+27.06.2023
+
+01.07.2023
+
+geändert
+
+GS 2023.049
+
+§ 12 Abs. 3, lit. g.
+
+27.06.2023
+
+01.07.2023
+
+eingefügt
+
+GS 2023.049
+
 § 15 Abs. 2, lit. f.
 
 18.02.2020
@@ -1498,6 +1644,23 @@ GS 2020.017
 geändert
 
 GS 2020.017
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2018.067
+
+144.12
+
+20
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 16 Abs. 2, lit. f.
 
