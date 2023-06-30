@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/422"
 title: "Federal Act of 15 December 2000 on Medicinal Products and Medical Devices (Therapeutic Products Act, TPA)"
 short: "TPA"
 lang: "en"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20220101/en/xml/fedlex-data-admin-ch-eli-cc-2001-422-20220101-en-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/422/20230701/en/xml/fedlex-data-admin-ch-eli-cc-2001-422-20230701-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act <br>on Medicinal Products and Medical Devices
 
 (Therapeutic Products Act, TPA)
 
-of 15 December 2000 (Status as of 1 January 2022)
+of 15 December 2000 (Status as of 1 July 2023)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -187,7 +187,7 @@ The following shall be exempt from authorisation:
 
 <sup>3</sup> The Federal Council may make provision for a requirement of authorisation for the production or manufacturing process used in making medicinal products which cannot be standardised.
 
-<sup>4</sup> ...[^40]
+<sup>4</sup> …[^40]
 
 ###### Art. 9a[^41] Temporary authorisation
 
@@ -310,7 +310,7 @@ The Agency shall make provision for simplified procedures for the authorisation 
 - a<sup>ter</sup>.[^51] non-prescription medicinal products with indications which, when the application was submitted, have been proven to have been used medically for at least 30 years, and for at least 15 years in EU and EFTA countries;
 - a<sup>quater</sup>.[^52] medicinal products which, when the application was submitted, have been authorised as medicinal products for at least 15 years in a canton;
 - b.[^53] complementary medicines;
-- c.[^54] ...
+- c.[^54] …
 - c<sup>bis</sup>.[^55] herbal medicines;
 - d.[^56] medicinal products prepared by a hospital pharmacy or in the hospital’s own radiopharmaceutical unit for the needs of the hospital;
 - e. medicinal products prepared by the army and used in the context of the coordinated army medical corps;
@@ -324,7 +324,7 @@ The Agency shall make provision for a simplified authorisation procedure in the 
 - a. if the medicinal product satisfies the same requirements as the medicinal product already authorised in Switzerland, in particular in regard to the labelling and the medical information mentioned in Article 11;
 - b. if the other person responsible for placing the medicinal product on the market can continue to guarantee that all the authorised medicinal products that he distributes fulfil the same requirements of safety and quality as those of the first applicant.
 
-<sup>3</sup> ...[^57]
+<sup>3</sup> …[^57]
 
 ###### Art. 14a[^58] Application for a marketing authorisation under the simplified authorisation procedure
 
@@ -380,7 +380,7 @@ The marketing authorisation is issued for the first time for a period of five ye
 
 <sup>3</sup> The authorisation of medicinal products on the basis of a notification shall be valid for an unlimited period.[^62]
 
-<sup>4</sup> ...[^63]
+<sup>4</sup> …[^63]
 
 ###### Art. 16a[^64] Revocation and transfer of the authorisation[^65]
 
@@ -555,7 +555,7 @@ The following shall be entitled to dispense non-prescription medicinal products:
 
 <sup>3</sup> The Agency shall determine the medicinal products which may be dispensed by the persons referred to in paragraph 1 letter c.[^87]
 
-<sup>4</sup> ...[^88]
+<sup>4</sup> …[^88]
 
 <sup>5</sup> Subject to the provisions of paragraphs 2 and 3, the cantons may grant to persons holding a qualification recognised by the canton the right to dispense certain groups of medicinal products, such as those pertaining to complementary medicine. The Agency must be informed of this.
 
@@ -990,11 +990,11 @@ As part of the authorisation procedure, the Agency shall verify:
   - 2. the risks associated with a medical device are duly considered in the clinical trial,
   - 3. the information on the medical device is in line with current scientific knowledge and is correctly indicated in the protocol.[^123]
 
-<sup>5</sup> ...[^124]
+<sup>5</sup> …[^124]
 
 <sup>6</sup> The Federal Council shall regulate the authorisation procedure. It may define the required form of the application and stipulate that the submission of applications, correspondence and the publication of decisions must be effected electronically.[^125]
 
-<sup>7</sup> ...<sup>[^126]</sup>
+<sup>7</sup> …<sup>[^126]</sup>
 
 <sup>8</sup> In issuing regulations in accordance with paragraphs 3 and 6, the Federal Council shall have regard to the recognised international regulations.<sup>[^127]</sup>
 
@@ -1741,7 +1741,7 @@ The cantons shall carry out the enforcement tasks:
 
 # Chapter 7 Administrative Procedure and Rights of Appeal
 
-###### Art. 84 ...[^223]
+###### Art. 84 …[^223]
 
 <sup>1</sup> Unless this Act provides otherwise, the administrative procedure and rights of appeal are regulated by the Federal Act of 20 December 1968[^224] on Administrative Procedure and by the Federal Administrative Court Act of 17 June 2005[^225], and the Federal Supreme Court Act of 17 June 2005[^226].[^227]
 
@@ -1759,7 +1759,7 @@ The cantons shall carry out the enforcement tasks:
 
 <sup>1</sup>
 
-A custodial sentence not exceeding three years or a monetary penalty shall be imposed on any person who wilfully:
+Any person who wilfully:
 
 - a. manufactures, places on the market, uses, prescribes, imports or exports, or trades in a foreign country medicinal products without the required marketing authorisation or licence, or contrary to the due diligence requirements stipulated in Articles 3, 7, 21, 22, 26, 29 and 42;
 - b. uses antibiotic substances contrary to the restrictions or prohibitions laid down in Article 42*a* paragraph 2;
@@ -1772,15 +1772,18 @@ A custodial sentence not exceeding three years or a monetary penalty shall be im
 - i.[^235] places on the market products which do not meet the requirements specified by the Federal Council in accordance with Article 2*a*;
 - j.[^236] offers, grants, demands or accepts a financial gain or other advantage for human tissue or human cells or uses such tissues or cells for the manufacture of products as specified in Article 2*a*;
 - k.[^237] removes or uses human tissue or human cells for the manufacture of products as specified in Article 2*a* in the absence of consent for removal.
+- [tab] shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
 <sup>2</sup>
 
-A custodial sentence not exceeding ten years, which may be combined with a monetary penalty, or a monetary penalty shall be imposed on any person who, in the cases referred to in paragraph 1 letters a–g and i–k:[^238]
+Any person who, in the cases referred to in paragraph 1 letters a–g and i–k:
 
 - a. knows or must assume that the violation specifically endangers human health;
 - b. achieves a high turnover or makes substantial profits through commercial activity.
 
-<sup>3</sup> Any person acting as a member of a gang involved in the illicit trade in therapeutic products in the cases referred to in paragraph 1 letters a, c, d, f, g and i–k shall be liable to a custodial sentence not exceeding ten years, which may be combined with a monetary penalty, or to a monetary penalty.[^239]
+shall be liable to a custodial sentence not exceeding ten years or a monetary penalty.[^238]
+
+<sup>3</sup> Any person acting as a member of a gang involved in the illicit trade in therapeutic products in the cases referred to in paragraph 1 letters a, c, d, f, g and i–k shall be liable to a custodial sentence not exceeding ten years or to a monetary penalty.[^239]
 
 <sup>4</sup> If the person concerned acts through negligence, he or she shall be liable to a monetary penalty. In minor cases, a fine may be imposed.[^240]
 
@@ -1928,7 +1931,7 @@ II
 
 The following enactments are amended as follows:
 
-...[^272]
+…[^272]
 
 [^1]: SR 101
 [^2]: BBl 1999 3453
@@ -2167,8 +2170,8 @@ The following enactments are amended as follows:
 [^235]: Inserted by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
 [^236]: Inserted by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
 [^237]: Inserted by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
-[^238]: Amended by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
-[^239]: Amended by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
+[^238]: Amended by No I 30 of the FA of 17. Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^239]: Amended by No I 30 of the FA of 17. Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
 [^240]: Amended by No I of the FA of 22 March 2019, in force since 26 May 2021 (AS 2020 2961; BBl 2019 1).
 [^241]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
 [^242]: Amended by No I of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
