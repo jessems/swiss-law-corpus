@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/1933_1933_1933"
 title: "Legge del 22 marzo 1991 sulla radioprotezione (LRaP)"
 short: "LRaP"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1933_1933_1933/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1994-1933_1933_1933-20220101-it-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1933_1933_1933/20230701/it/xml/fedlex-data-admin-ch-eli-cc-1994-1933_1933_1933-20230701-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Legge<br>sulla radioprotezione
 
 (LRaP)
 
-del 22 marzo 1991 (Stato 1° gennaio 2022)
+del 22 marzo 1991 (Stato 1° luglio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visti gli articoli 64, 74, 118, 122 e 123 della Costituzione federale[^1];[^2] <br>visto il messaggio del Consiglio federale del 17 febbraio 1988[^3],
+visti gli articoli 64 capoverso 1, 74 capoverso 1 e 118 capoverso 2 lettera c della Co-stituzione federale[^1];[^2] <br>visto il messaggio del Consiglio federale del 17 febbraio 1988[^3],
 
 decreta:
 
@@ -427,9 +427,9 @@ Il Consiglio federale stabilisce emolumenti per:
 
 ###### Art. 43[^33] Irradiazione ingiustificata di persone
 
-<sup>1</sup> Chiunque intenzionalmente espone una persona a una radiazione manifestamente ingiustificata, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^34]
+<sup>1</sup> Chiunque intenzionalmente espone una persona a una radiazione manifestamente ingiustificata, è punito con una pena detentiva sino a cinque anni o con una pena pecuniaria.[^34]
 
-<sup>2</sup> Chiunque intenzionalmente espone una persona a una radiazione manifestamente ingiustificata, con l’intenzione di nuocere alla sua salute, è punito con una pena detentiva o con una pena pecuniaria.[^35]
+<sup>2</sup> Chiunque intenzionalmente espone una persona a una radiazione manifestamente ingiustificata, con l’intenzione di nuocere alla sua salute, è punito con una pena detentiva sino a dieci anni o con una pena pecuniaria.[^35]
 
 <sup>3</sup> Chiunque, per negligenza, espone una persona a una radiazione manifestamente ingiustificata , è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^36]
 
@@ -502,27 +502,27 @@ I termini di prescrizione secondo l’articolo 40 sono applicabili alle pretese 
 Data dell’entrata in vigore: 1° ottobre 1994[^50]
 
 [^1]: RS 101
-[^2]: Nuovo testo giusta il n. II 5 dell’all. alla L del 20 giu. 2014 sulle derrate alimentari, in vigore dal 1° mag. 2017 (RU 2017 249; FF 2011 5017).
+[^2]: Nuovo testo giusta il n. I 32 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
 [^3]: FF 1988 II 141
-[^4]: Nuovo testo giusta il n. II 4 dell’all. alla LF del 21 mar. 2003 sull’energia nucleare, in vigore dal 1° feb. 2005 (RU 2004 4719; FF 2001 2349).
+[^4]: Nuovo testo giusta l’all. n. II 4 della LF del 21 mar. 2003 sull’energia nucleare, in vigore dal 1° feb. 2005 (RU 2004 4719; FF 2001 2349).
 [^5]: RS 732.1
-[^6]: Nuovo testo giusta il n. II 4 dell’all. alla LF del 21 mar. 2003 sull’energia nucleare, in vigore dal 1° feb. 2005 (RU 2004 4719; FF 2001 2349).
-[^7]: Nuovo testo giusta il n. II 4 dell’all. alla LF del 21 mar. 2003 sull’energia nucleare, in vigore dal 1° feb. 2005 (RU 2004 4719; FF 2001 2349).
+[^6]: Nuovo testo giusta l’all. n. II 4 della LF del 21 mar. 2003 sull’energia nucleare, in vigore dal 1° feb. 2005 (RU 2004 4719; FF 2001 2349).
+[^7]: Nuovo testo giusta l’all. n. II 4 della LF del 21 mar. 2003 sull’energia nucleare, in vigore dal 1° feb. 2005 (RU 2004 4719; FF 2001 2349).
 [^8]: RS 732.1
 [^9]: RS 732.44
 [^10]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015.
 [^11]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015.
-[^12]: Nuovo testo giusta il n. II 9 dell’all. alla LF del 22 mar. 2002 concernente l’adeguamento di disposizioni organizzative del diritto federale, in vigore dal 1° feb. 2003 (RU 2003 187; FF 2001 3431).
+[^12]: Nuovo testo giusta l’all. n. II 9 della LF del 22 mar. 2002 concernente l’adeguamento di disposizioni organizzative del diritto federale, in vigore dal 1° feb. 2003 (RU 2003 187; FF 2001 3431).
 [^13]: RS 832.20
-[^14]: Nuovo testo giusta il n. II 5 dell’all. alla L del 20 giu. 2014 sulle derrate alimentari, in vigore dal 1° mag. 2017 (RU 2017 249; FF 2011 5017).
-[^15]: Nuovo testo giusta il n. II 4 dell’all. alla LF del 21 mar. 2003 sull’energia nucleare, in vigore dal 1° feb. 2005 (RU 2004 4719; FF 2001 2349).
-[^16]: Nuovo testo giusta il n. II 4 dell’all. alla LF del 21 mar. 2003 sull’energia nucleare, in vigore dal 1° feb. 2005 (RU 2004 4719; FF 2001 2349).
-[^17]: Nuovo testo giusta il n. II 4 dell’all. alla LF del 21 mar. 2003 sull’energia nucleare, in vigore dal 1° feb. 2005 (RU 2004 4719; FF 2001 2349).
-[^18]: Nuovo testo giusta il n. II 4 dell’all. alla LF del 21 mar. 2003 sull’energia nucleare, in vigore dal 1° feb. 2005 (RU 2004 4719; FF 2001 2349).
-[^19]: Nuovo testo giusta il n. II 4 dell’all. alla LF del 21 mar. 2003 sull’energia nucleare, in vigore dal 1° feb. 2005 (RU 2004 4719; FF 2001 2349).
-[^20]: Nuovo testo giusta il n. II 4 dell’all. alla LF del 21 mar. 2003 sull’energia nucleare, in vigore dal 1° feb. 2005 (RU 2004 4719; FF 2001 2349).
-[^21]: Nuovo testo giusta il n. II 4 dell’all. alla LF del 21 mar. 2003 sull’energia nucleare, in vigore dal 1° feb. 2005 (RU 2004 4719; FF 2001 2349).
-[^22]: Nuovo testo giusta il n. II 4 dell’all. alla LF del 21 mar. 2003 sull’energia nucleare, in vigore dal 1° feb. 2005 (RU 2004 4719; FF 2001 2349).
+[^14]: Nuovo testo giusta l’all. n. II 5 della L del 20 giu. 2014 sulle derrate alimentari, in vigore dal 1° mag. 2017 (RU 2017 249; FF 2011 5017).
+[^15]: Nuovo testo giusta l’all. n. II 4 della LF del 21 mar. 2003 sull’energia nucleare, in vigore dal 1° feb. 2005 (RU 2004 4719; FF 2001 2349).
+[^16]: Nuovo testo giusta l’all. n. II 4 della LF del 21 mar. 2003 sull’energia nucleare, in vigore dal 1° feb. 2005 (RU 2004 4719; FF 2001 2349).
+[^17]: Nuovo testo giusta l’all. n. II 4 della LF del 21 mar. 2003 sull’energia nucleare, in vigore dal 1° feb. 2005 (RU 2004 4719; FF 2001 2349).
+[^18]: Nuovo testo giusta l’all. n. II 4 della LF del 21 mar. 2003 sull’energia nucleare, in vigore dal 1° feb. 2005 (RU 2004 4719; FF 2001 2349).
+[^19]: Nuovo testo giusta l’all. n. II 4 della LF del 21 mar. 2003 sull’energia nucleare, in vigore dal 1° feb. 2005 (RU 2004 4719; FF 2001 2349).
+[^20]: Nuovo testo giusta l’all. n. II 4 della LF del 21 mar. 2003 sull’energia nucleare, in vigore dal 1° feb. 2005 (RU 2004 4719; FF 2001 2349).
+[^21]: Nuovo testo giusta l’all. n. II 4 della LF del 21 mar. 2003 sull’energia nucleare, in vigore dal 1° feb. 2005 (RU 2004 4719; FF 2001 2349).
+[^22]: Nuovo testo giusta l’all. n. II 4 della LF del 21 mar. 2003 sull’energia nucleare, in vigore dal 1° feb. 2005 (RU 2004 4719; FF 2001 2349).
 [^23]: RS 170.32
 [^24]: Testo rettificato dalla Commissione di redazione dell’AF [art. 33 LRC – RU 1974 1051].
 [^25]: RS 0.732.44
@@ -533,21 +533,21 @@ Data dell’entrata in vigore: 1° ottobre 1994[^50]
 [^30]: RS 732.44
 [^31]: RS 172.021
 [^32]: [CS 3 499; RU 1948 899 art. 86; 1955 899 art. 118; 1959 921; 1969 755 art. 80 lett. b 784; 1977 237 n. II 3, 862 art. 52 n. 2, 1323 n. III; 1978 688 art. 88 n. 3, 1450; 1979 42; 1980 31 n. IV; 1718 art. 52 n. 2, 1819 art. 12 cpv. 1; 1982 1676 all. n. 13; 1983 1886 art. 36 n. 1; 1986 926 art. 59 n. 1; 1987 226 n. II 1, 1665 n. II; 1988 1776 all. II 1; 1989 504 art. 33 lett. a; 1990 938 n. III cpv. 5; 1992 288; 1993 274 art. 75 n. 1; 1945 all. n. 1; 1995 1227 all. n. 3, 4093 all. n. 4; 1996 508 art. 36, 750 art. 17, 1445 all. n. 2, 1498 all. n. 2; 1997 1155 all. n. 6, 2465 all. n. 5; 1998 2847 all. n. 3, 3033 all. n. 2; 1999 1118 all. n. 1, 3071 n. I 2; 2000 273 all. n. 6, 416 n. I 2, 505 n. I 1, 2355 all. n. 1, 2719; 2001 114 n. I 4, 894 art. 40 n. 3, 1029 art. 11 cpv. 2; 2002 863 art. 35, 1904 art. 36 n. 1, 2767 n. II, 3988 all. n. 1; 2003 2133 all. n. 7, 3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 1985 all. n. II 1, 4719 all. n. II 1;2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1]. Vedi ora la L del 17 giu. 2005 sul Tribunale federale (RS 173.110).
-[^33]: Nuovo testo giusta il n. II 4 dell’all. alla LF del 21 mar. 2003 sull’energia nucleare, in vigore dal 1° feb. 2005 (RU 2004 4719; FF 2001 2349).
-[^34]: Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 2005 4197).
-[^35]: Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 2005 4197).
+[^33]: Nuovo testo giusta l’all. n. II 4 della LF del 21 mar. 2003 sull’energia nucleare, in vigore dal 1° feb. 2005 (RU 2004 4719; FF 2001 2349).
+[^34]: Nuovo testo giusta il n. I 32 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^35]: Nuovo testo giusta il n. I 32 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
 [^36]: Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 2005 4197).
-[^37]: Introdotto dal n. II 4 dell’all. alla LF del 21 mar. 2003 sull’energia nucleare, in vigore dal 1° feb. 2005 (RU 2004 4719; FF 2001 2349).
+[^37]: Introdotto dall’all. n. II 4 della LF del 21 mar. 2003 sull’energia nucleare, in vigore dal 1° feb. 2005 (RU 2004 4719; FF 2001 2349).
 [^38]: Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 2005 4197).
 [^39]: Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 2005 4197).
-[^40]: Nuovo testo giusta il n. II 4 dell’all. alla LF del 21 mar. 2003 sull’energia nucleare, in vigore dal 1° feb. 2005 (RU 2004 4719; FF 2001 2349).
+[^40]: Nuovo testo giusta l’all. n. II 4 della LF del 21 mar. 2003 sull’energia nucleare, in vigore dal 1° feb. 2005 (RU 2004 4719; FF 2001 2349).
 [^41]: Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 2005 4197).
 [^42]: Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 2005 4197).
 [^43]: RS 313.0
-[^44]: Nuovo testo giusta il n. II 4 dell’all. alla LF del 21 mar. 2003 sull’energia nucleare, in vigore dal 1° feb. 2005 (RU 2004 4719; FF 2001 2349).
+[^44]: Nuovo testo giusta l’all. n. II 4 della LF del 21 mar. 2003 sull’energia nucleare, in vigore dal 1° feb. 2005 (RU 2004 4719; FF 2001 2349).
 [^45]: RS 313.0
 [^46]: RS 732.1
-[^47]: Introdotto dal n. II 4 dell’all. alla LF del 21 mar. 2003 sull’energia nucleare, in vigore dal 1° feb. 2005 (RU 2004 4719; FF 2001 2349).
+[^47]: Introdotto dall’all. n. II 4 della LF del 21 mar. 2003 sull’energia nucleare, in vigore dal 1° feb. 2005 (RU 2004 4719; FF 2001 2349).
 [^48]: Originario cpv. 2.
 [^49]: Le mod. possono essere consultate alla RU 1994 1933.
 [^50]: DCF del 22 giu. 1994.

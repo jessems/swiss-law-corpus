@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/1933_1933_1933"
 title: "Radiological Protection Act of 22 March 1991 (RPA)"
 short: "RPA"
 lang: "en"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1933_1933_1933/20220101/en/xml/fedlex-data-admin-ch-eli-cc-1994-1933_1933_1933-20220101-en-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1933_1933_1933/20230701/en/xml/fedlex-data-admin-ch-eli-cc-1994-1933_1933_1933-20230701-en-xml-3.xml"
 format: "akn"
 ---
 
@@ -18,11 +18,11 @@ Radiological Protection Act
 
 (RPA)
 
-of 22 March 1991 (Status as of 1 January 2022)
+of 22 March 1991 (Status as of 1 July 2023)
 
 The Federal Assembly of the Swiss Confederation,
 
-on the basis of Articles 64, 74, 118, 122 und 123 of the Federal Constitution[^1],[^2]<br>and having considered the Dispatch of the Federal Council dated 17 February 1988[^3],
+on the basis of Articles 64 paragraph 1, 74 paragraph 1 and 118 paragraph 2 letter c of the Federal Constitution[^1],[^2]<br>and having considered the Dispatch of the Federal Council dated 17 February 1988[^3],
 
 decrees:
 
@@ -429,9 +429,9 @@ The Federal Council shall set the fees for:
 
 ###### Art. 43[^33] Unjustified radiation exposure of persons
 
-<sup>1</sup> Any person who wilfully subjects someone to manifestly unjustified radiation exposure shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.[^34]
+<sup>1</sup> Any person who wilfully subjects someone to manifestly unjustified radiation exposure shall be liable to a custodial sentence not exceeding five years or to a monetary penalty.[^34]
 
-<sup>2</sup> Any person who wilfully subjects another to manifestly unjustified radiation exposure with the intention of damaging that person’s health shall be liable to a custodial sentence or to a monetary penalty.[^35]
+<sup>2</sup> Any person who wilfully subjects another to manifestly unjustified radiation exposure with the intention of damaging that person’s health shall be liable to a custodial sentence not exceeding ten years or to a monetary penalty.[^35]
 
 <sup>3</sup> Any person who negligently subjects another to manifestly unjustified radiation exposure shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.[^36]
 
@@ -504,7 +504,7 @@ For liability claims that arose under current legislation but are not yet time-b
 Commencement date: 1 October 1994[^50]
 
 [^1]: SR 101
-[^2]: Amended by Annex No II 5 of the Foodstuffs Act of 20 June 2014, in force since 1 May 2017 (AS 2017 249; BBl 2011 5571).
+[^2]: Amended by No I 32 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
 [^3]: BBl 1988 II 181
 [^4]: Amended by Annex No II 4 of the Nuclear Energy Act of 21 March 2003, in force since 1 Dec. 2005 (AS 2004 4719; BBl 2001 2665).
 [^5]: SR 732.1
@@ -536,8 +536,8 @@ Commencement date: 1 October 1994[^50]
 [^31]: SR 172.021
 [^32]: [BS 3 531; AS 1948 485 Art. 86; 1955 871 Art. 118; 1959 902; 1969 737 Art. 80 let. b 767; 1977 237 No II 3, 862 Art. 52 No 2, 1323 No III; 1978 688 Art. 88 No 3, 1450; 1979 42; 1980 31 No IV, 1718 Art. 52 No 2, 1819 Art. 12 para. 1; 1982 1676 Annex No 13; 1983 1886 Art. 36 No 1; 1986 926 Art. 59 No 1; 1987 226 No II 1, 1665 No II; 1988 1776 Annex No II 1; 1989 504 Art. 33 let. a; 1990 938 No III para. 5; 1992 288; 1993 274 Art. 75 No 1, 1945 Annex No 1; 1995 1227 Annex No 3, 4093 Annex No 4; 1996 508 Art. 36, 750 Art. 17, 1445 Annex No 2, 1498 Annex No 2; 1997 1155 Annex No 6, 2465 Annex No 5; 1998 2847 Annex No 3, 3033 Annex No 2; 1999 1118 Annex No 1, 3071 No I 2; 2000 273 Annex No 6, 416 No I 2, 505 No I 1, 2355 Annex No 1, 2719; 2001 114 No I 4, 894 Art. 40 No 3, 1029 Art. 11 para. 2; 2002 863 Art. 35, 1904 Art. 36 No 1, 2767 No II, 3988 Annex No 1; 2003 2133 Annex No 7, 3543 Annex No II 4 let. a, 4557 Annex No II 1;2004 1985 Annex No II 1, 4719 Annex No II 1; 2005 5685 Annex No 7. AS 2006 1205 Art. 131 para. 1]. See now: the Federal Supreme Court Act of 17 June 2005 (SR 173.110).
 [^33]: Amended by Annex No II 4 of the Nuclear Energy Act of 21 March 2003, in force since 1 Dec. 2005 (AS 2004 4719; BBl 2001 2665).
-[^34]: Amended by Art. 333 of the Criminal Code (SR 311.0) in the amended version of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-[^35]: Amended by Art. 333 of the Criminal Code (SR 311.0) in the amended version of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^34]: Amended by No I 32 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^35]: Amended by No I 32 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
 [^36]: Amended by Art. 333 of the Criminal Code (SR 311.0) in the amended version of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979).
 [^37]: Inserted by Annex No II 4 of the Nuclear Energy Act of 21 March 2003, in force since 1 Dec. 2005 (AS 2004 4719; BBl 2001 2665).
 [^38]: Amended by Art. 333 of the Criminal Code (SR 311.0) in the amended version of 13 Dec. 2002, in force since 1 Jan. 2007 (AS 2006 3459; BBl 1999 1979).
