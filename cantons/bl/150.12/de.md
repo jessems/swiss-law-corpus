@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "150.12"
 title: "Verordnung über die Personalorganisation des Kantons Basel-Landschaft"
 lang: "de"
-version: "2022-07-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/150.12/versions/3355/show_as_json"
+version: "2023-07-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/150.12/versions/3639/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33961"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Personalorganisation des Kantons Basel-Landschaft
 
 (Personalorganisationsverordnung)
 
-Vom 21.06.2022 (Stand 01.07.2022)
+Vom 21.06.2022 (Stand 01.07.2023)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -85,7 +85,7 @@ beschliesst:
 
 <sup>1</sup> Das Kompetenzzentrum Personal ist für die Erarbeitung der konzeptionellen Grundlagen, Modelle und Instrumente zur Umsetzung der Personalmanagementstrategie zuständig.
 
-<sup>2</sup> Die Fachbereiche Personalhonorierung, Personalrecht sowie Personal- und Organisationsentwicklung des Kompetenzzentrums Personal beraten die HR-Beratungen, die Anstellungsbehörden sowie die Führungspersonen in den jeweiligen Fachthemen.
+<sup>2</sup> Die Fachbereiche Personalhonorierung, Personalrecht sowie Personalentwicklung des Kompetenzzentrums Personal beraten die HR-Beratungen, die Anstellungsbehörden sowie die Führungspersonen in den jeweiligen Fachthemen. \*
 
 ###### § 10 HR-Beratungen
 
@@ -108,12 +108,14 @@ GS 2022.065
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 21.06.2022 | 01.07.2022 | Erlass | Erstfassung | GS 2022.065 |
+| 27.06.2023 | 01.07.2023 | § 9 Abs. 2 | geändert | GS 2023.049 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 21.06.2022 | 01.07.2022 | Erstfassung | GS 2022.065 |
+| § 9 Abs. 2 | 27.06.2023 | 01.07.2023 | geändert | GS 2023.049 |
 
 [^1]: SGS 100
 [^2]: SGS 150
