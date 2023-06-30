@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.212"
 title: "Personalverordnung"
 lang: "de"
-version: "2022-06-01"
-source: "https://www.lexfind.ch/tolv/218962/de"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/244396/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2487"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Personalverordnung
 (PGV)
-vom 20. November 2007 (Stand 1. Juni 2022)
+vom 20. November 2007 (Stand 1. Juli 2023)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 73 des Personalgesetzes vom 24. Oktober 20051),
@@ -134,8 +134,7 @@ b) Entschädigung
 
 1
 
-Die Vertretung der Angestellten nach Art. 7 Abs. 1 PG erhält insgesamt
-eine pauschale Entschädigung von Fr. 3 000.– pro Jahr.
+Die Vertretung der Angestellten nach Art. 7 Abs. 1 PG erhält insgesamt eine pauschale Entschädigung von Fr. 3 000.– pro Jahr.
 
 III. Zuständigkeiten *
 Art. 7
@@ -199,7 +198,7 @@ d)
 e)
 
 die Durchführung der Mitarbeitendengespräche/Vorgesetztenbeurteilung;
-die Durchführung des Beurteilungsgesprächs nach Art. 7 der Besoldungsverordnung1);
+die Durchführung des Beurteilungsgesprächs nach Art. 7 der Besoldungsverordnung2);
 die Überwachung der Arbeitszeiterfassung;
 die Ferien- und Absenzenkontrolle und
 die Überstundenkontrolle.
@@ -239,7 +238,7 @@ Datumsvermerk. *
 
 Das Personalamt stellt verbindliche Musterformulare zur Verfügung. *
 
-1)
+2)
 
 BVO (bGS 142.211)
 
@@ -263,7 +262,7 @@ Die Stellenausschreibung richtet sich nach dem Anforderungsprofil des
 Stellenbeschriebs. *
 3
 
-Sie gilt als öffentlich, wenn sie im Amtsblatt, im Internet und in einem Medium erscheint, welches einer unbestimmten Anzahl möglicher Interessentinnen und Interessenten zugänglich ist und von diesen üblicherweise konsultiert wird.
+Sie gilt als öffentlich, wenn sie im Amtsblatt, im Internet und in einem Medi um erscheint, welches einer unbestimmten Anzahl möglicher Interessentinnen und Interessenten zugänglich ist und von diesen üblicherweise konsultiert wird.
 4
 
 Auf eine öffentliche Ausschreibung kann verzichtet werden, wenn bereits
@@ -455,16 +454,24 @@ Mutterschaftsurlaub *
 
 1
 
-Der Mutterschaftsurlaub ist zusammenhängend zu beziehen, davon mindestens zwölf Wochen nach der Geburt. Er ist mindestens drei Monate vor
-dem voraussichtlichen Geburtstermin der vorgesetzten Stelle mitzuteilen.
+Der Mutterschaftsurlaub beginnt mit der Geburt des Kindes, soweit die
+Angestellte nicht ausdrücklich einen früheren Beginn wünscht. Der voraussichtliche Geburtstermin ist der vorgesetzten Stelle mindestens 3 Monate im
+Voraus zu melden. *
+1bis
+
+Ist eine Verlängerung des Mutterschaftsurlaubs absehbar, weil das Kind
+mindestens 14 Kalendertage im Spital verbracht hat, ist umgehend die vorgesetzte Stelle zu informieren. Für die Dauer der Verlängerung ist spätestens bei Ablauf des verlängerten Mutterschaftsurlaubs ein ärztliches Zeugnis
+beizubringen. *
 2
 
 Nach Ablauf des Mutterschaftsurlaubs hat die Mutter Anspruch auf unbezahlten Urlaub von maximal drei Monaten. Dieser ist 3 Monate im Voraus
 der vorgesetzten Stelle mitzuteilen.
-Art. 19a * Vaterschaftsurlaub
+Art. 19a * Elternschafts- und Adoptionsurlaub *
 1
 
-Der Vaterschaftsurlaub kann nach der Geburt in Absprache mit der vorgesetzten Stelle gesamthaft oder tageweise bezogen werden. Mehrlingsgeburten geben keinen Anspruch auf verlängerten Vaterschaftsurlaub.
+Der Elternschafts- und Adoptionsurlaub kann nach der Geburt beziehungsweise nach der Aufnahme des Kindes in Absprache mit der vorgesetzten
+Stelle gesamthaft oder tageweise bezogen werden. Bei Mehrlingsgeburten
+oder -adoptionen ergibt sich kein längerer Urlaubsanspruch. *
 Art. 19b * Dienstaltersgeschenk
 1
 
@@ -474,22 +481,23 @@ Dienstjubiläum die Bezugsart des Dienstaltersgeschenkes.
 
 Die Ferientage aus dem Dienstaltersgeschenk sind innerhalb von 5 Jahren
 zu beziehen.
-Art. 20
-1
-
-Unbezahlter Urlaub *
-
-Das Gesuch um unbezahlten Urlaub ist mindestens 4 Monate im Voraus
-schriftlich einzureichen. Die Anstellungsbehörde entscheidet nach Rücksprache mit der vorgesetzten Stelle. Der Entscheid ist der oder dem Angestellten
-schriftlich und auf Wunsch in Form einer Verfügung mitzuteilen. *
 
 8
 
 Ausserrhodische Gesetzessammlung
 
-Art. 21
+Art. 20
 
 142.212
+
+Unbezahlter Urlaub *
+
+1
+
+Das Gesuch um unbezahlten Urlaub ist mindestens 4 Monate im Voraus
+schriftlich einzureichen. Die Anstellungsbehörde entscheidet nach Rücksprache mit der vorgesetzten Stelle. Der Entscheid ist der oder dem Angestellten
+schriftlich und auf Wunsch in Form einer Verfügung mitzuteilen. *
+Art. 21
 
 Mitarbeitendengespräch / Vorgesetzenbeurteilung *
 
@@ -525,6 +533,13 @@ Die individuelle Weiterbildung wird auf Antrag der oder des Angestellten
 oder der Anstellungsbehörde in Absprache mit dem Personalamt gemeinsam vereinbart und schriftlich festgehalten. Die Vereinbarung beinhaltet eine
 allfällige Kostenbeteiligung durch den Kanton sowie die Rückerstattungspflicht der oder des Angestellten. Die Kostenbeteiligung ist abhängig vom
 Nutzen für den Arbeitgeber und beträgt in der Regel maximal 2/3 der gesamten Kosten. *
+
+9
+
+142.212
+
+Ausserrhodische Gesetzessammlung
+
 4
 
 Die gesamten Kosten der Aus- oder Weiterbildung setzen sich zusammen
@@ -536,16 +551,10 @@ Hat der Kanton mindestens einen Drittel der Kosten der Aus- oder Weiterbildung �
 den Angestellten ausgesprochene Kündigung wie folgt zurückzuzahlen: *
 a)
 b)
+c)
 
 im ersten Jahr nach Abschluss der Aus- oder Weiterbildung zu 3/3;
 im zweiten Jahr nach Abschluss der Aus- oder Weiterbildung zu 2/3;
-9
-
-142.212
-c)
-
-Ausserrhodische Gesetzessammlung
-
 im dritten Jahr nach Abschluss der Aus- oder Weiterbildung zu 1/3.
 
 Über Ausnahmen entscheidet die Anstellungsbehörde.
@@ -585,21 +594,22 @@ den Schulleitungen Richtlinien zur Programmgestaltung. *
 Der Lohn sowie die Kosten der Stellvertretung gehen zulasten des
 Kantons. Die Lehrenden haben einen Teil der Spesen (Reisen, Verpflegung,
 Unterkunft) selbst zu tragen.
+
+10
+
+Ausserrhodische Gesetzessammlung
+
+142.212
+
 6
 
 Die Rückerstattungspflicht des bezogenen Lohnes richtet sich nach
 Art. 22 Abs. 5.
 Art. 24 *
 
-10
-
 …
 
-Ausserrhodische Gesetzessammlung
-
 Art. 25
-
-142.212
 
 Arbeitszeugnis und Arbeitsbestätigung *
 
@@ -609,8 +619,8 @@ Bei Beendigung des Arbeitsverhältnisses oder Wechsel der oder des Vorgesetzten 
 dem Angestellten ein Arbeitszeugnis oder eine Arbeitsbestätigung. *
 2
 
-Das Arbeitszeugnis oder die Arbeitsbestätigung ist von der Anstellungsbehörde und dem Personalamt zu unterzeichnen. Das Personalamt stellt die
-formellen Kriterien und die inhaltlichen Eckwerte zur Verfügung. *
+Das Arbeitszeugnis oder die Arbeitsbestätigung ist von der Anstellungsbehörde zu unterzeichnen. Das Personalamt stellt die formellen Kriterien und
+die inhaltlichen Eckwerte zur Verfügung. *
 Art. 26 *
 
 …
@@ -649,15 +659,16 @@ werden geregelt im:
 a)
 Anhang 1 für die kantonale Verwaltung;
 b)–c) * …
-d)
-Anhang 4 für die Fachpersonen der Logopädie und Psychomotorik.
-
 11
 
 142.212
-Art. 31
+d)
 
 Ausserrhodische Gesetzessammlung
+
+Anhang 4 für die Fachpersonen der Logopädie und Psychomotorik.
+
+Art. 31
 
 e) Vertrauensarbeitszeit *
 
@@ -1026,14 +1037,14 @@ die Pensionierung nach Art. 19 und 20 PG.
 Art. 47a * Übergangsbestimmung betreffend Vertrauensarbeitszeit
 1
 
-Für Angestellte nach Art. 31 Abs. 2, die bis anhin noch keine Vertrauensarbeitszeit leisteten, sind die Arbeitsverträge unter Einhaltung der Kündigungsfrist bis zum 30. September 2017 anzupassen. Überzeitsaldi sind vorgängig
+Für Angestellte nach Art. 31 Abs. 2, die bis anhin noch keine Vertrauensar beitszeit leisteten, sind die Arbeitsverträge unter Einhaltung der Kündigungsfrist bis zum 30. September 2017 anzupassen. Überzeitsaldi sind vorgängig
 zu kompensieren. Abgeltungen sind nicht möglich.
 Art. 48
 1
 
-Diese Verordnung tritt zusammen mit dem PG in Kraft.1)
+Diese Verordnung tritt zusammen mit dem PG in Kraft.3)
 
-1)
+3)
 
 1. Januar 2008 (RRB vom 20. November 2007; Abl. 2007, S. 1207)
 
@@ -1606,6 +1617,11 @@ Beschluss
 06.12.2016
 07.09.2021
 26.04.2022
+13.06.2023
+13.06.2023
+13.06.2023
+13.06.2023
+13.06.2023
 
 Inkrafttreten
 01.01.2017
@@ -1625,6 +1641,11 @@ Inkrafttreten
 01.01.2017
 01.10.2021
 01.06.2022
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
 
 Element
 Art. 40
@@ -1644,6 +1665,11 @@ Anhang 1
 Anhang 2
 Art. 31a
 Anhang 1
+Art. 19 Abs. 1
+Art. 19 Abs. 1bis
+Art. 19a
+Art. 19a Abs. 1
+Art. 25 Abs. 2
 
 Änderung
 aufgehoben
@@ -1663,6 +1689,11 @@ Inhalt geändert
 aufgehoben
 eingefügt
 Inhalt geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+geändert
 
 142.212
 Lf. Nr. / Abl.
@@ -1683,6 +1714,11 @@ Lf. Nr. / Abl.
 1326 / 2016, S. 1621
 1436 / 10.09.2021
 1464 / 29.04.2022
+1485 / 16.06.2023
+1485 / 16.06.2023
+1485 / 16.06.2023
+1485 / 16.06.2023
+1485 / 16.06.2023
 
 21
 
@@ -1738,9 +1774,9 @@ Art. 18 Abs. 3, e),
 Art. 18 Abs. 4
 Art. 18 Abs. 4
 Art. 19
+Art. 19 Abs. 1
+Art. 19 Abs. 1bis
 Art. 19a
-Art. 19b
-Art. 20
 
 22
 
@@ -1923,34 +1959,38 @@ Lf. Nr. / Abl.
 09.12.2014
 06.12.2016
 06.12.2016
-06.12.2016
-06.12.2016
+13.06.2023
+13.06.2023
 06.12.2016
 
 12.12.2014
 01.01.2017
 01.01.2017
-01.01.2017
-01.01.2017
+01.07.2023
+01.07.2023
 01.01.2017
 
 geändert
 aufgehoben
 Titel geändert
+geändert
 eingefügt
 eingefügt
-Titel geändert
 
 1278 / 2014, S. 1378
 1326 / 2016, S. 1621
 1326 / 2016, S. 1621
-1326 / 2016, S. 1621
-1326 / 2016, S. 1621
+1485 / 16.06.2023
+1485 / 16.06.2023
 1326 / 2016, S. 1621
 
 Ausserrhodische Gesetzessammlung
 
 Element
+Art. 19a
+Art. 19a Abs. 1
+Art. 19b
+Art. 20
 Art. 20 Abs. 1
 Art. 21
 Art. 22
@@ -1961,6 +2001,7 @@ Art. 23 Abs. 4
 Art. 24
 Art. 25
 Art. 25 Abs. 1
+Art. 25 Abs. 2
 Art. 25 Abs. 2
 Art. 26
 Art. 27
@@ -2000,13 +2041,12 @@ Titel 8.
 Art. 38 Abs. 1
 Art. 38 Abs. 1, a)
 Art. 38 Abs. 1, b)
-Art. 38 Abs. 1, c)
-Art. 38 Abs. 2
-Art. 38a
-Titel 9.
-Art. 39
 
 Beschluss
+13.06.2023
+13.06.2023
+06.12.2016
+06.12.2016
 06.12.2016
 06.12.2016
 06.12.2016
@@ -2018,6 +2058,7 @@ Beschluss
 06.12.2016
 06.12.2016
 06.12.2016
+13.06.2023
 06.12.2016
 06.12.2016
 06.12.2016
@@ -2056,13 +2097,12 @@ Beschluss
 06.12.2016
 06.12.2016
 06.12.2016
-06.12.2016
-06.12.2016
-06.12.2016
-06.12.2016
-06.12.2016
 
 Inkrafttreten
+01.07.2023
+01.07.2023
+01.01.2017
+01.01.2017
 01.01.2017
 01.01.2017
 01.01.2017
@@ -2074,6 +2114,7 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
+01.07.2023
 01.01.2017
 01.01.2017
 01.01.2017
@@ -2112,13 +2153,12 @@ Inkrafttreten
 01.01.2017
 01.01.2017
 01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
-01.01.2017
 
 Änderung
+Titel geändert
+geändert
+eingefügt
+Titel geändert
 geändert
 Titel geändert
 Titel geändert
@@ -2130,6 +2170,7 @@ aufgehoben
 Titel geändert
 geändert
 geändert
+geändert
 aufgehoben
 Titel geändert
 aufgehoben
@@ -2166,16 +2207,15 @@ eingefügt
 eingefügt
 geändert
 geändert
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
 aufgehoben
 aufgehoben
 
 142.212
 Lf. Nr. / Abl.
+1485 / 16.06.2023
+1485 / 16.06.2023
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
 1326 / 2016, S. 1621
 1326 / 2016, S. 1621
 1326 / 2016, S. 1621
@@ -2187,6 +2227,7 @@ Lf. Nr. / Abl.
 1326 / 2016, S. 1621
 1326 / 2016, S. 1621
 1326 / 2016, S. 1621
+1485 / 16.06.2023
 1326 / 2016, S. 1621
 1326 / 2016, S. 1621
 1326 / 2016, S. 1621
@@ -2225,16 +2266,16 @@ Lf. Nr. / Abl.
 1326 / 2016, S. 1621
 1326 / 2016, S. 1621
 1326 / 2016, S. 1621
-1326 / 2016, S. 1621
-1326 / 2016, S. 1621
-1326 / 2016, S. 1621
-1326 / 2016, S. 1621
-1326 / 2016, S. 1621
 
 23
 
 142.212
 Element
+Art. 38 Abs. 1, c)
+Art. 38 Abs. 2
+Art. 38a
+Titel 9.
+Art. 39
 Art. 40
 Art. 41
 Art. 42 Abs. 1
@@ -2272,11 +2313,21 @@ Beschluss
 06.12.2016
 06.12.2016
 06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
+06.12.2016
 26.04.2022
 06.12.2016
 09.12.2014
 
 Inkrafttreten
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
+01.01.2017
 01.01.2017
 01.01.2017
 01.01.2017
@@ -2297,6 +2348,11 @@ Inkrafttreten
 
 Änderung
 aufgehoben
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
 aufgehoben
 geändert
 geändert
@@ -2315,6 +2371,11 @@ aufgehoben
 aufgehoben
 
 Lf. Nr. / Abl.
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
+1326 / 2016, S. 1621
 1326 / 2016, S. 1621
 1326 / 2016, S. 1621
 1326 / 2016, S. 1621
