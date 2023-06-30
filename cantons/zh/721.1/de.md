@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "721.1"
 title: "Immobilienverordnung"
 lang: "de"
-version: "2019-01-01"
-source: "https://zh.odat.ch/cc/721.1-104.html"
+version: "2023-07-01"
+source: "https://zh.odat.ch/cc/721.1-121.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21878"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -143,10 +143,7 @@ Das Immobilienamt entwickelt mit den betroffenen Direktionen nach Bedarf immobil
 
 ###### § 15 b. Betreiberorganisationen
 
-<sup>1</sup> Die Betreiberorganisation kann, in Abweichung von §§ 12 und 13, räumliche Massnahmen mit aktivierbaren Kosten von je höchstens Fr. 150 000 auslösen, wenn
-
-- a. kein baurechtliches Bewilligungsverfahren erforderlich ist oder
-- b. die Immobilie kein Schutzobjekt darstellt.
+<sup>1</sup> Die Betreiberorganisation kann, in Abweichung von §§ 12 und 13, räumliche Massnahmen mit aktivierbaren Kosten von je höchstens Fr. 300 000 auslösen. Ausgenommen sind Vorhaben, die ein baurechtliches Bewilligungsverfahren erfordern, und Vorhaben an Schutzobjekten.[^5]
 
 <sup>2</sup> Sie kann damit das Hochbauamt oder externe Dienstleistende beauftragen. Ist der Beizug von Fachplanenden notwendig, wird das Hochbauamt beauftragt.
 
@@ -396,3 +393,4 @@ Die Betreiberorganisation kann die Erbringung ihrer Leistungen Dritten übertrag
 [^2]: Inkrafttreten: 1. Januar 2019 (ABl 2019-02-01).
 [^3]: LS 172.1.
 [^4]: SR 210.
+[^5]: Fassung gemäss RRB vom 2. November 2022 (OS 78, 226; ABl 2022-11-11). In Kraft seit 1. Juli 2023.
