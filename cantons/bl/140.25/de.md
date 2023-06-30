@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.25"
 title: "Verordnung über die Zuständigkeit für die Genehmigung von Gemeindenormen"
 lang: "de"
-version: "2022-04-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/140.25/versions/2982/show_as_json"
+version: "2023-07-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/140.25/versions/3609/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3191"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Zuständigkeit für die Genehmigung von Gemeindenormen
 
-Vom 24.10.2017 (Stand 01.04.2022)
+Vom 24.10.2017 (Stand 01.07.2023)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -52,7 +52,8 @@ beschliesst:
 - g. Benützung und Gebühren für Gebäude, Anlagen und Einrichtungen,
 - h. Baurechte,
 - i. Feuerwehr,
-- j. Bürgernutzen.
+- j. \* Bürgernutzen,
+- k. \* Mietzinsbeiträge.
 
 ###### § 4 Volkswirtschafts- und Gesundheitsdirektion
 
@@ -61,7 +62,7 @@ beschliesst:
 - a. Innovationsförderung,
 - b. Wohnbauförderung,
 - c. Wohnungsabnahme,
-- d. Mietzinsbeiträge,
+- d. \* …
 - e. Markt,
 - f. Hunde,
 - g. Reittiere,
@@ -128,6 +129,9 @@ GS 2017.055
 | 19.12.2017 | 01.01.2018 | Ingress | geändert | GS 2017.086 |
 | 13.04.2021 | 01.04.2022 | § 6 Abs. 1, Bst. g. | geändert | GS 2021.039 |
 | 13.04.2021 | 01.04.2022 | § 6 Abs. 1, Bst. h. | eingefügt | GS 2021.039 |
+| 30.05.2023 | 01.07.2023 | § 3 Abs. 1, Bst. j. | geändert | GS 2023.038 |
+| 30.05.2023 | 01.07.2023 | § 3 Abs. 1, Bst. k. | eingefügt | GS 2023.038 |
+| 30.05.2023 | 01.07.2023 | § 4 Abs. 1, Bst. d. | aufgehoben | GS 2023.038 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -135,6 +139,9 @@ GS 2017.055
 |---|---|---|---|---|
 | Erlass | 24.10.2017 | 01.01.2018 | Erstfassung | GS 2017.055 |
 | Ingress | 19.12.2017 | 01.01.2018 | geändert | GS 2017.086 |
+| § 3 Abs. 1, Bst. j. | 30.05.2023 | 01.07.2023 | geändert | GS 2023.038 |
+| § 3 Abs. 1, Bst. k. | 30.05.2023 | 01.07.2023 | eingefügt | GS 2023.038 |
+| § 4 Abs. 1, Bst. d. | 30.05.2023 | 01.07.2023 | aufgehoben | GS 2023.038 |
 | § 6 Abs. 1, Bst. g. | 13.04.2021 | 01.04.2022 | geändert | GS 2021.039 |
 | § 6 Abs. 1, Bst. h. | 13.04.2021 | 01.04.2022 | eingefügt | GS 2021.039 |
 
