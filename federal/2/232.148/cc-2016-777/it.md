@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/777"
 title: "Ordinanza dell'IPI del 14 giugno 2016 sulle tasse (OTa-IPI)"
 short: "OTa-IPI"
 lang: "it"
-version: "2021-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/777/20211201/it/xml/fedlex-data-admin-ch-eli-cc-2016-777-20211201-it-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/777/20230701/it/xml/fedlex-data-admin-ch-eli-cc-2016-777-20230701-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza dell’IPI<br>sulle tasse
 
 (OTa-IPI)
 
-del 14 giugno 2016 (Stato 1° dicembre 2021) (Stato 1° dicembre 2021)
+del 14 giugno 2016 (Stato 1° luglio 2023)
 
 Approvata dal Consiglio federale il 2 dicembre 2016
 
@@ -95,9 +95,13 @@ Le tasse devono essere pagate in franchi svizzeri:
 
 <sup>2</sup> La disposizione transitoria di cui al capoverso 1 si applica per analogia anche in caso di successive modifiche delle modalità di pagamento e dell’ammontare delle tasse.
 
+###### Art. 11a[^9] Disposizione transitoria della modifica del 23 giugno 2022
+
+L’ammontare della tassa di proroga per le registrazioni di marchi la cui validità scade prima del 1° luglio 2024 è stabilito secondo il diritto anteriore.
+
 ###### Art. 12 Abrogazione di un altro atto normativo
 
-Il regolamento del 28 aprile 1997[^9] sulle tasse dell’Istituto federale della proprietà intellettuale è abrogato.
+Il regolamento del 28 aprile 1997[^10] sulle tasse dell’Istituto federale della proprietà intellettuale è abrogato.
 
 ###### Art. 13 Entrata in vigore
 
@@ -113,22 +117,22 @@ Allegato
 
 | Articolo |  | Descrizione | Codice | Fr. |
 |---|---|---|---|---|
-| Art. 28 cpv. 3 Art. 18 cpv. 1 | LPM[^10] OPM[^11] | Tassa di deposito | 1000 | 550.– |
+| Art. 28 cpv. 3 Art. 18 cpv. 1 | LPM<sup>[^11]</sup> OPM<sup>[^12]</sup> | Tassa di deposito | 1000 | 450.– |
 | Art. 18 cpv. 2 | OPM | Soprattassa per ogni classe supplementare | 1100 | 100.– |
 | Art. 18*a* | OPM | Tassa per la procedura d’esame accelerata | 1200 | 400.– |
 | Art. 31 cpv. 2 | LPM | Tassa di opposizione | 1300 | 800.– |
-| Art. 10 cpv. 2 Art. 26 cpv. 4 | LPM OPM | Tassa di proroga | 1400 | 700.– |
+| Art. 10 cpv. 2 Art. 26 cpv. 4 | LPM OPM | Tassa di proroga | 1400 | 550.– |
 | Art. 26 cpv. 5 | OPM | [tab]Soprattassa in caso di pagamento dopo la scadenza della registrazione | 1450 | 50.– |
 | Art. 17*a* | OPM | Tassa per il proseguimento della procedura | 1500 | 100.– |
 | Art. 45 cpv. 2 Art. 47 cpv. 4 | LPM OPM | Tassa nazionale per la richiesta di una registrazione internazionale | 1600 | 100.– |
 | Art. 50f lett. c | LPM | Tassa per la domanda di rifiuto degli effetti di una registrazione internazionale in Svizzera | 1650 | 800.– |
 | Art. 50f lett. d | LPM | Tassa per la domanda di concessione di un periodo di transizione | 1660 | 800.– |
-| Art. 45 cpv. 2 Art. 8 cpv. 7 | LPM PM[^12] | Tassa individuale per la designazione della Svizzera |  |  |
-|  |  | – per tre classi | 1700 | 450.– |
+| Art. 45 cpv. 2<br>Art. 8 cpv. 7 | LPM<br>PM<sup>[^13]</sup> | Tassa individuale per la designazione della Svizzera |  |  |
+|  |  | – per tre classi | 1700 | 400.– |
 |  |  | – per ogni classe supplementare | 1730 | 50.– |
 |  |  | Tassa individuale per il rinnovo | 1760 | 500.– |
 | Art. 35*a* cpv. 3 | LPM | Tassa di cancellazione | 1800 | 800.– |
-| Art. 50*b* cpv. 3 Art. 14 | LPM O-DOP/ IGP[^13] | Tasse riscosse in relazione al registro delle indicazioni geografiche: |  |  |
+| Art. 50*b* cpv. 3 Art. 14 | LPM O-DOP/ IGP[^14] | Tasse riscosse in relazione al registro delle indicazioni geografiche: |  |  |
 |  |  | – Tassa d’iscrizione | 1900 | 4000.– |
 |  |  | – Tassa di opposizione | 1930 | 2000.– |
 |  |  | – Tassa per la modifica dell’elenco degli obblighi | 1960 | 800.– |
@@ -137,8 +141,8 @@ Allegato
 
 | Articolo |  | Descrizione | Codice | Fr. |
 |---|---|---|---|---|
-| Art. 17 cpv. 1 | ODes[^14] | Tassa di registrazione |  |  |
-| Art. 19 cpv. 2 Art. 17 cpv. 2 lett. a | LDes[^15] ODes | – Tassa di base per il primo periodo di protezione (1°–5° anno) |  |  |
+| Art. 17 cpv. 1 | ODes[^15] | Tassa di registrazione |  |  |
+| Art. 19 cpv. 2 Art. 17 cpv. 2 lett. a | LDes[^16] ODes | – Tassa di base per il primo periodo di protezione (1°–5° anno) |  |  |
 |  |  | [tab] |  |  |
 |  |  | – per un design depositato separatamente oppureper il primo design di un deposito cumulativo | 3000 | 200.– |
 |  |  | – per ogni design supplementare di un deposito cumulativo | 3100 | 100.– |
@@ -156,7 +160,7 @@ Allegato
 
 | Articolo |  | Descrizione | Codice | Fr. |
 |---|---|---|---|---|
-| Art. 138 cpv. 1 lett. c Art. 17*a*cpv. 1 lett. a Art. 49 cpv. 1 Art. 118 cpv. 1 lett. a Art. 124 cpv. 1 lett. c | LBI[^16] OBI[^17] OBI OBI OBI | Tassa di deposito | 2000 | 200.– |
+| Art. 138 cpv. 1 lett. c Art. 17*a*cpv. 1 lett. a Art. 49 cpv. 1 Art. 118 cpv. 1 lett. a Art. 124 cpv. 1 lett. c | LBI[^17] OBI[^18] OBI OBI OBI | Tassa di deposito | 2000 | 200.– |
 | Art. 17*a*cpv. 1 lett. b Art. 31*a* Art. 53*a* cpv. 1 Art. 61*a* cpv. 2 | OBI OBI OBI OBI | Tassa di rivendicazione per ogni rivendicazione a contare dall’undicesima | 2030 | 50.– |
 | Art. 53 cpv. 1 Art. 57 cpv. 2 Art. 59 cpv. 2 | OBI OBI OBI | Tassa di ricerca | 2060 | 500.– |
 | Art. 17*a* cpv. 1 lett. c Art. 61*a* | OBI OBI | Tassa di esame | 2100 | 500.– |
@@ -202,7 +206,7 @@ Allegato
 
 | Articolo |  | Descrizione | Codice | Fr. |
 |---|---|---|---|---|
-| Art. 12 cpv. 1 Art. 19 cpv. 1 | LCB[^18] LCB | Tassa per l’iscrizione nel registro dei consulenti in brevetti | 5000 | 200.– |
+| Art. 12 cpv. 1 Art. 19 cpv. 1 | LCB[^19] LCB | Tassa per l’iscrizione nel registro dei consulenti in brevetti | 5000 | 200.– |
 
 ## 5. Tasse riscosse in materia di diritto d’autore
 
@@ -216,7 +220,7 @@ Allegato
 
 | Articolo |  | Descrizione | Codice | Fr. |
 |---|---|---|---|---|
-| Art. 14 cpv. 2 | LTo[^19] | Tassa per il deposito della domanda d’iscrizione | 4500 | 450.– |
+| Art. 14 cpv. 2 | LTo[^20] | Tassa per il deposito della domanda d’iscrizione | 4500 | 450.– |
 
 ## 7. Tasse diverse di cancelleria
 
@@ -235,14 +239,15 @@ Allegato
 [^6]: RS 232.12
 [^7]: RS 232.14
 [^8]: RS 935.62
-[^9]: [RU 1997 2173, 1999 2632, 2005 2323, 2006 4487, 2007 4477 n. VI, 2008 1897, 2011 2251, 2013 1307, 2016 1049]
-[^10]: RS 232.11
-[^11]: O del 23 dic. 1992 sulla protezione dei marchi e delle indicazioni di provenienza (RS 232.111).
-[^12]: Prot. del 27 giu. 1989 relativo all’Accordo di Madrid per la registrazione internazionale dei marchi (RS 0.232.112.4).
-[^13]: O DOP/IGP per prodotti non agricoli, del 2 set. 2015 (RS 232.112.2).
-[^14]: O dell’8 mar. 2002 sul design (RS 232.121).
-[^15]: RS 232.12
-[^16]: RS 232.14
-[^17]: O del 19 ott. 1977 sui brevetti (RS 232.141).
-[^18]: RS 935.62
-[^19]: RS 231.2
+[^9]: Introdotto dal n. I dell’O dell’IPI del 23 giu. 2022, approvata dal CF il 16 dic. 2022, in vigore dal 1° lug. 2023 (RU 2023 1).
+[^10]: [RU 1997 2173, 1999 2632, 2005 2323, 2006 4487, 2007 4477 n. VI, 2008 1897, 2011 2251, 2013 1307, 2016 1049]
+[^11]: RS 232.11
+[^12]: O del 23 dicembre 1992 sulla protezione dei marchi e delle indicazioni di provenienza (RS 232.111)
+[^13]: Prot. del 27 giugno 1989 relativo all’Accordo di Madrid per la registrazione internazionale dei marchi (RS 0.232.112.4)
+[^14]: O DOP/IGP per prodotti non agricoli, del 2 set. 2015 (RS 232.112.2).
+[^15]: O dell’8 mar. 2002 sul design (RS 232.121).
+[^16]: RS 232.12
+[^17]: RS 232.14
+[^18]: O del 19 ott. 1977 sui brevetti (RS 232.141).
+[^19]: RS 935.62
+[^20]: RS 231.2
