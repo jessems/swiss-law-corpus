@@ -1,10 +1,10 @@
 ---
 jurisdiction: "NW"
 number: "742.16"
-title: "Verordnung betreffend die Zulassung zur Tätigkeit zulasten der Krankenversicherung"
+title: "Verordnung betreffend die Zulassung zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/229591/de"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/230784/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33711"
 format: "pdf"
 ---
@@ -12,53 +12,51 @@ format: "pdf"
 742.16
 Verordnung
 betreffend die Zulassung zur Tätigkeit zulasten der
-Krankenversicherung
+obligatorischen Krankenpflegeversicherung
 (Zulassungsverordnung, ZulV)
-vom 14. Dezember 2021 (Stand 1. Januar 2022)
+vom 20. Juni 2023 (Stand 1. Juli 2023)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung
-von Art. 36, Art. 55a und der Übergangsbestimmung zur Änderung vom
-19. Juni 2020 des Bundesgesetzes vom 18. März 1994 über die Krankenversicherung (KVG)1) und Art. 37 des Einführungsgesetzes vom
-25. Oktober 2006 zum Bundesgesetz über die Krankenversicherung
-(Krankenversicherungsgesetz, kKVG)2), *
+von Art. 36 und Art. 55a des Bundesgesetzes vom 18. März 1994 über
+die Krankenversicherung (KVG)1) und Art. 37 des Einführungsgesetzes
+vom 25. Oktober 2006 zum Bundesgesetz über die Krankenversicherung (Krankenversicherungsgesetz, kKVG)2),
 beschliesst:
 § 1
 
-Ausnahmen für Fachgebiete
+Gegenstand
 
-Von der Zulassungsbeschränkung gemäss Art. 1 VEZL3) sind gestützt
-auf Art. 3 lit. a VEZL folgende Fachgebiete ausgenommen:
-1.
-Allgemeine Innere Medizin;
-2.
-Kinder- und Jugendpsychiatrie sowie -psychotherapie;
-3.
-Praktische Ärztin oder Praktischer Arzt;
-4.
-Psychiatrie und Psychotherapie.
+Diese Verordnung regelt die Zulassung von Leistungserbringern gemäss Art. 35 Abs. 2 lit. a–g, m und n des Bundesgesetzes über die
+Krankenversicherung (KVG)3) zur obligatorischen Krankenpflegeversicherung.
 1
 
 § 2
 
-Ausnahmezulassung
+Zulassungsverfahren
 
-In den Fachgebieten, die nach Bundesrecht einer Zulassungsbeschränkung unterworfen sind, können gestützt auf Art. 4 VEZL 4) ausnahmsweise zusätzliche Personen zugelassen werden.
+Gesuche um Zulassung zur obligatorischen Krankenpflegeversicherung sind vor Tätigkeitsbeginn einzureichen.
 1
+
+2
+
+Das Amt entscheidet über die Zulassung.
+
+Es eröffnet die Zulassungsverfügung in der Regel gleichzeitig mit der
+Berufsausübungs- oder Betriebsbewilligung.
+3
 
 § 3
+
+Verfall der Zulassung
+
+Die Zulassung verfällt, wenn sie während sechs Monaten nicht genutzt
+wird.
 1
-
-Zuständigkeit
-
-Das Amt ist zuständig für den Vollzug.
 
 SR 832.10
 NG 742.1
 3)
-SR 832.103; AS 2013, 2255
-4)
-SR 832.103; AS 2013, 2255
+SR 832.10
 1)
 2)
 
@@ -67,48 +65,96 @@ SR 832.103; AS 2013, 2255
 1
 
 742.16
-Es entscheidet insbesondere über:
-1.
-die Zulassungen zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung, soweit die Gesetzgebung keine andere
-Zuständigkeit vorsieht;
-2.
-die Ausnahmezulassungen gemäss Art. 4 VEZL5);
-3.
-die Fristverlängerungen gemäss Art. 55a Abs. 5 des Bundesgesetzes über die Krankenversicherung (KVG)6).
 2
 
-3
+Das Amt erlässt auf Gesuch hin eine Feststellungsverfügung.
 
-Es erstattet Meldung gemäss Art. 7 VEZL.
+Es kann die Frist gemäss Abs. 1 in begründeten Fällen verlängern,
+wenn der Leistungserbringer vor dem Verfall ein Gesuch einreicht.
+3
 
 § 4
 
-Aufhebung bisherigen Rechts
+Höchstzahlen für Ärztinnen und Ärzte
+1. Grundsatz
 
-Die Vollzugsverordnung vom 17. September 2019 betreffend die Einschränkung der Zulassung zur Tätigkeit zulasten der Krankenversicherung (Zulassungseinschränkungsverordnung, ZEV)7) wird aufgehoben.
+In der Zulassungsverfügung hat das Amt den zur obligatorischen Krankenpflegeversicherung zugelassenen Leistungsumfang (Vollzeitäquivalente) festzulegen.
 1
+
+In folgenden medizinischen Fachgebieten ist die Anzahl der Ärztinnen
+und Ärzte, die im Kanton Leistungen im ambulanten Bereich zulasten
+der obligatorischen Krankenpflegeversicherung erbringen dürfen, beschränkt:
+2
+
+Medizinisches Fachgebiet
+
+Höchstzahl (Vollzeitäquivalent)
+
+Radiologie
+
+2.2
 
 § 5
+
+2. Überprüfung
+
+Das Amt kann die Höchstzahlen jederzeit überprüfen. Die Direktion
+kann dem Regierungsrat bei Bedarf einen Antrag zur Festsetzung neuer
+Höchstzahlen unterbreiten.
 1
 
-Inkrafttreten, Befristung
-
-Diese Verordnung tritt am 1. Januar 2022 in Kraft.
-
-Sie gilt gestützt auf die Übergangsbestimmung zur Änderung vom
-19. Juni 2020 des Bundesgesetzes vom 18. März 1994 über die Krankenversicherung (KVG)8) längstens bis am 30. Juni 2023.
+Die Höchstzahlen werden insbesondere überprüft, wenn:
+1.
+der Bund den Versorgungsgrad neu berechnet hat;
+2.
+in einem medizinischen Fachgebiet eine erhebliche Überschreitung des Versorgungsgrads absehbar ist.
 2
 
-SR 832.103; AS 2013, 2255
-SR 832.10
-7)
-A 2019, 1580
-8)
-SR 832.10
-5)
-6)
+Vor der Festlegung neuer Höchstzahlen sind die Verbände der Ärztinnen und Ärzte, der Versicherer und der Versicherten anzuhören. Das
+Amt gewährt den Verbänden eine Frist von 30 Tagen zur Stellungnahme.
+3
+
+Das Amt koordiniert sich bei der Überprüfung der Höchstzahlen mit
+den anderen Kantonen.
+4
+
+§ 6
+
+3. Warteliste
+
+Verweigert das Amt eine Zulassung aufgrund der Obergrenze gemäss
+§ 4, setzt es die Ärztin beziehungsweise den Arzt auf eine Warteliste.
+1
 
 2
+
+742.16
+Ärztinnen und Ärzte auf der Warteliste werden gegenüber neuen Gesuchstellerinnen und Gesuchstellern bevorzugt. Ausgenommen sind
+neue Gesuche bei Praxisübernahmen, wenn:
+1.
+die Leistung im gleichen medizinischen Fachgebiet erbracht wird;
+und
+2.
+die bisherige Praxisinhaberin beziehungsweise der bisherige Praxisinhaber auf die Zulassung verzichtet.
+2
+
+Die Ärztinnen und Ärzte verbleiben längstens sechs Monate auf der
+Warteliste.
+3
+
+§ 7
+
+Meldepflicht
+
+Ärztinnen und Ärzte haben innert 30 Tagen zu melden, wenn sie:
+1.
+in einem medizinischen Fachgebiet, für das sie zugelassen sind,
+ihren Leistungsumfang fortdauernd ändern;
+2.
+die Zulassung während sechs Monaten nicht nutzen.
+1
+
+3
 
 742.16
 Änderungstabelle - Nach Beschluss
@@ -122,27 +168,17 @@ Element
 
 Fundstelle
 
-14.12.2021
+20.06.2023
 
-01.01.2022
+01.07.2023
 
 Erlass
 
 Erstfassung
 
-A 2021, 2303
+2023-024
 
-14.12.2021
-
-01.01.2022
-
-Ingress
-
-geändert
-
-A 2021, 2303
-
-3
+4
 
 742.16
 Änderungstabelle - Nach Artikel
@@ -158,22 +194,12 @@ Fundstelle
 
 Erlass
 
-14.12.2021
+20.06.2023
 
-01.01.2022
+01.07.2023
 
 Erstfassung
 
-A 2021, 2303
+2023-024
 
-Ingress
-
-14.12.2021
-
-01.01.2022
-
-geändert
-
-A 2021, 2303
-
-4
+5
