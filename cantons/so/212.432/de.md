@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "212.432"
 title: "Verordnung über die Veröffentlichung des Erwerbs von Grundeigentum"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/78186/de"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/237822/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15682"
 format: "pdf"
 ---
@@ -12,10 +12,10 @@ format: "pdf"
 212.432
 Verordnung über die Veröffentlichung
 des Erwerbs von Grundeigentum
-Vom 25. April 1995 (Stand 1. Januar 2005)
+Vom 25. April 1995 (Stand 1. Juli 2023)
 
 Der Regierungsrat des Kantons Solothurn
-gestützt auf Artikel 970a des Schweizersichen Zivilgesetzbuches (ZGB) 1) und
+gestützt auf Artikel 970a des Schweizersichen Zivilgesetzbuches (ZGB)1) und
 Artikel 52 des Schlusstitels zum ZGB sowie § 313 EG ZGB2)*
 beschliesst:
 § 1
@@ -56,7 +56,8 @@ Die Veröffentlichungen erscheinen im Amtsblatt unter dem Titel: Handänderungen
 2
 Die Veröffentlichung umfasst:
 a)
-die Gemeinde, die Grundbuchnummer, die Fläche sowie den Flurnamen; wenn Gebäude vorhanden sind: die Bezeichnung, den Strassennamen und die Nummer der Gebäude;
+die Gemeinde, die Grundbuchnummer, die Fläche sowie den Flurnamen; wenn Gebäude vorhanden sind: die Bezeichnung, den
+Strassennamen und die Nummer der Gebäude;
 
 1)
 2)
@@ -74,7 +75,8 @@ b)
 die Namen (bei natürlichen Personen auch das Geburtsjahr) sowie
 den Wohnort oder den Sitz der Personen, die das Eigentum veräussern, und derjenigen, die es erwerben;
 c)
-das Datum des Eigentumserwerbs durch die Person, die das Eigentum veräussert;
+das Datum des Eigentumserwerbs durch die Person, die das
+Eigentum veräussert;
 d)
 bei Miteigentum den Anteil; bei Stockwerkeigentum die Wertquote,
 die Beschreibung der Stockwerkeinheit sowie bezüglich des Stammgrundstückes: die Grundbuchnummer sowie den Flurnamen, ferner
@@ -88,7 +90,8 @@ werden die Angaben in der Veröffentlichung zusammengefasst; das Datum des letzt
 § 4
 Vollzug
 1
-Der Grundbuchinspektor erstellt Mustervorlagen und sorgt für eine einheitliche Anwendung dieser Verordnung im ganzen Kanton.
+Der Amtschreiberei-Inspektor erstellt Mustervorlagen und sorgt für eine
+einheitliche Anwendung dieser Verordnung im ganzen Kanton.*
 § 5
 Schlussbestimmungen
 1
@@ -118,47 +121,55 @@ GS 91, 499 (BGS 212.432).
 GS 92, 396 (BGS 212.433).
 
 212.432
-Änderungstabelle - Nach Beschluss
+* Änderungstabelle - Nach Beschluss
 Beschluss
 14.12.2004
 14.12.2004
+02.05.2023
 
 Inkrafttreten
 01.01.2005
 01.01.2005
+01.07.2023
 
 Element
 Ingress
 § 3 Abs. 1
+§ 4 Abs. 1
 
 Änderung
 geändert
 geändert
+geändert
 
 GS Fundstelle
--
+GS 2023, 12
 
 3
 
 212.432
-Änderungstabelle - Nach Artikel
+* Änderungstabelle - Nach Artikel
 Element
 Ingress
 § 3 Abs. 1
+§ 4 Abs. 1
 
 4
 
 Beschluss
 14.12.2004
 14.12.2004
+02.05.2023
 
 Inkrafttreten
 01.01.2005
 01.01.2005
+01.07.2023
 
 Änderung
 geändert
 geändert
+geändert
 
 GS Fundstelle
--
+GS 2023, 12
