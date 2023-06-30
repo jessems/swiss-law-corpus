@@ -3,218 +3,120 @@ jurisdiction: "BL"
 number: "150.12"
 title: "Verordnung über die Personalorganisation des Kantons Basel-Landschaft"
 lang: "de"
-version: "2022-07-01"
-source: "https://www.lexfind.ch/tolv/222462/de"
+version: "2023-07-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/150.12/versions/3639/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33961"
-format: "pdf"
+format: "lexwork"
 ---
 
 150.12
 
-1
+Verordnung<br>über die Personalorganisation des Kantons Basel-Landschaft
 
-Verordnung
-über die Personalorganisation des Kantons BaselLandschaft (Personalorganisationsverordnung)
-Vom 21. Juni 2022 (Stand 1. Juli 2022)
+(Personalorganisationsverordnung)
+
+Vom 21.06.2022 (Stand 01.07.2023)
+
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
-17. Mai 19841) und das Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz) vom 25. September 19972),
+
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1] und das Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz) vom 25. September 1997[^2],
+
 beschliesst:
-1 Allgemeine Bestimmungen
-§ 1
-Grundsatz
-1
-Die Personalorganisation vollzieht die Personalpolitik sowie die Personalmanagementstrategie in Zusammenarbeit mit den Anstellungsbehörden sowie
-den Führungspersonen.
 
-2 Organisation
-§ 2
-Personalorganisation
-1
-Das Personalamt sowie die HR-Beratungen der Direktionen und der Besonderen Behörden bilden die Personalorganisation des Kantons Basel-Landschaft.
-2
-Die Führung der Personalorganisation obliegt der Leitung des Personalamts.
-3
-Die Gerichte wirken in der Personalorganisation mit und werden durch diese
-beraten.
-4
-Die Leitung des Personalamts, die Leitung des Dienstleistungszentrums Personal, die Leitung des Kompetenzzentrums Personal sowie die HR-BusinessPartnerinnen und HR-Business-Partner der Direktionen, der Besonderen Behörden sowie der Gerichte bilden die Geschäftsleitung der Personalorganisation.
-1) SGS 100
-2) SGS 150
+# 1 Allgemeine Bestimmungen
 
-* Änderungstabellen am Schluss des Erlasses
+###### § 1 Grundsatz
 
-GS 2022.065
+<sup>1</sup> Die Personalorganisation vollzieht die Personalpolitik sowie die Personalmanagementstrategie in Zusammenarbeit mit den Anstellungsbehörden sowie den Führungspersonen.
 
-2
+# 2 Organisation
 
-150.12
+###### § 2 Personalorganisation
 
-§ 3
-Personalamt
-1
-Das Personalamt ist eine Dienststelle der Finanz- und Kirchendirektion. Es
-setzt sich aus der Leitung und ihrem Stab, dem Dienstleistungszentrum Personal sowie dem Kompetenzzentrum Personal zusammen.
-§ 4
-HR-Beratungen der Direktionen und der Besonderen Behörden
-1
-Die HR-Beratungen sind ihren jeweiligen Direktionen angegliedert.
-2
-Die HR-Beratung der Besonderen Behörden, bestehend aus der Landeskanzlei, der Ombudsstelle, der Aufsichtsstelle Datenschutz sowie der Finanzkontrolle, ist der Landeskanzlei angegliedert. Die Besondere Behörde Staatsanwaltschaft ist der Sicherheitsdirektion zugeordnet.
-3
-Die HR-Beratungen werden von den jeweiligen HR-Business-Partnerinnen
-und HR-Business-Partnern fachlich und personell geführt.
-4
-Weitere HR-Fachpersonen in einzelnen Dienststellen werden von den HRBusiness-Partnerinnen und HR-Business-Partnern der jeweiligen Direktion
-fachlich geführt.
+<sup>1</sup> Das Personalamt sowie die HR-Beratungen der Direktionen und der Besonderen Behörden bilden die Personalorganisation des Kantons Basel-Landschaft.
 
-3 Rollen und Aufgaben der Personalorganisation
-§ 5
-Leitung des Personalamts
-1
-Die Leitung des Personalamts ist für die strategische sowie für die inhaltliche
-Entwicklung bzw. Weiterentwicklung der Personalorganisation und der von ihr
-angebotenen Dienstleistungen verantwortlich. Sie unterstützt die HR-Beratungen bei der Stärkung der Rolle der Personalorganisation in den jeweiligen Direktionen bzw. Besonderen Behörden.
-2
-Die Leitung des Personalamts unterstützt den Regierungsrat sowie die Geschäftsleitung der Gerichte bei der Definition und Umsetzung der Personalpolitik und der Personalmanagementstrategie des Arbeitgebers Basel-Landschaft.
-Sie berät den Regierungsrat sowie die Geschäftsleitung der Gerichte bei der
-Umsetzung der strategischen Ziele in personalmanagementrelevanten Angelegenheiten und liefert ihnen die nötigen Entscheidungsgrundlagen.
-3
-Die Leitung des Personalamts trägt die Verantwortung für die Erarbeitung der
-personalrechtlichen Grundlagen sowie für deren einheitliche Anwendung unter
-Berücksichtigung der organisationsspezifischen Besonderheiten.
-§ 6
-Starke Fachführung
-1
-In Wahrnehmung der starken Fachführung erlässt die Leitung des Personalamts in personalmanagementbezogenen Themen gegenüber den Direktionen,
-der Landeskanzlei sowie der Staatsanwaltschaft Weisungen und übt die Fachaufsicht aus. Bei Differenzen wird das Geschäft dem Regierungsrat vorgelegt.
-* Änderungstabellen am Schluss des Erlasses
+<sup>2</sup> Die Führung der Personalorganisation obliegt der Leitung des Personalamts.
 
-GS 2022.065
+<sup>3</sup> Die Gerichte wirken in der Personalorganisation mit und werden durch diese beraten.
 
-3
+<sup>4</sup> Die Leitung des Personalamts, die Leitung des Dienstleistungszentrums Personal, die Leitung des Kompetenzzentrums Personal sowie die HR-Business-Partnerinnen und HR-Business-Partner der Direktionen, der Besonderen Behörden sowie der Gerichte bilden die Geschäftsleitung der Personalorganisation.
 
-150.12
+###### § 3 Personalamt
 
-Gegenüber den HR-Business-Partnerinnen und HR-Business-Partnern der
-Direktionen und der Besonderen Behörden umfasst die starke Fachführung deren Steuerung bei der Umsetzung der personalrechtlichen Grundlagen.
-3
-Die Leitung des Personalamts kann die starke Fachführung für die in ihren
-Zuständigkeitsbereich fallenden Angelegenheiten an die Leitung des Dienstleistungszentrums Personal bzw. des Kompetenzzentrums Personal delegieren.
-2
+<sup>1</sup> Das Personalamt ist eine Dienststelle der Finanz- und Kirchendirektion. Es setzt sich aus der Leitung und ihrem Stab, dem Dienstleistungszentrum Personal sowie dem Kompetenzzentrum Personal zusammen.
 
-§ 7
+###### § 4 HR-Beratungen der Direktionen und der Besonderen Behörden
 
-Personelle Führung der HR-Business-Partnerinnen und HRBusiness-Partner
-1
-In Ausübung der starken Fachführung hat die Leitung des Personalamts ein
-Mitbestimmungsrecht bei der Gewinnung der HR-Business-Partnerinnen und
-HR-Business-Partner. Sie wirkt insbesondere beim jährlichen Mitarbeitendengespräch, bei der Festlegung von Personalentwicklungsmassnahmen sowie
-bei der Auferlegung von Disziplinarmassnahmen im Sinne von § 19 f. Personalgesetz3) mit der hierfür zuständigen Stelle innerhalb der Direktion bzw. der
-Besonderen Behörde mit.
-§ 8
-Dienstleistungszentrum Personal
-1
-Das Dienstleistungszentrum Personal trägt die Verantwortung für
-administrative Personalmanagementdienstleistungen und deren Prozesse.
-§ 9
-Kompetenzzentrum Personal
-1
-Das Kompetenzzentrum Personal ist für die Erarbeitung der konzeptionellen
-Grundlagen, Modelle und Instrumente zur Umsetzung der Personalmanagementstrategie zuständig.
-2
-Die Fachbereiche Personalhonorierung, Personalrecht sowie Personal- und
-Organisationsentwicklung des Kompetenzzentrums Personal beraten die HRBeratungen, die Anstellungsbehörden sowie die Führungspersonen in den jeweiligen Fachthemen.
-§ 10
-HR-Beratungen
-1
-Die HR-Beratungen wirken bei der Definition und Umsetzung der Personalmanagementstrategie sowie bei allen personalpolitischen Belangen innerhalb
-ihres Zuständigkeitsbereichs mit und stellen die einheitliche Anwendung der
-personalrechtlichen Grundlagen in den Direktionen bzw. in der Landeskanzlei
-sowie der Staatsanwaltschaft sicher.
-2
-Sie unterstützen die Direktionsvorstehenden bzw. die Vorstehenden der Besonderen Behörden, die Anstellungsbehörden sowie die übrigen Führungspersonen in Personalthemen und stehen den Mitarbeiterinnen und Mitarbeitern,
-sofern keine andere Stelle hierfür zuständig ist, beratend zur Verfügung.
-3) SGS 150
+<sup>1</sup> Die HR-Beratungen sind ihren jeweiligen Direktionen angegliedert.
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>2</sup> Die HR-Beratung der Besonderen Behörden, bestehend aus der Landeskanzlei, der Ombudsstelle, der Aufsichtsstelle Datenschutz sowie der Finanzkontrolle, ist der Landeskanzlei angegliedert. Die Besondere Behörde Staatsanwaltschaft ist der Sicherheitsdirektion zugeordnet.
+
+<sup>3</sup> Die HR-Beratungen werden von den jeweiligen HR-Business-Partnerinnen und HR-Business-Partnern fachlich und personell geführt.
+
+<sup>4</sup> Weitere HR-Fachpersonen in einzelnen Dienststellen werden von den HR-Business-Partnerinnen und HR-Business-Partnern der jeweiligen Direktion fachlich geführt.
+
+# 3 Rollen und Aufgaben der Personalorganisation
+
+###### § 5 Leitung des Personalamts
+
+<sup>1</sup> Die Leitung des Personalamts ist für die strategische sowie für die inhaltliche Entwicklung bzw. Weiterentwicklung der Personalorganisation und der von ihr angebotenen Dienstleistungen verantwortlich. Sie unterstützt die HR-Beratungen bei der Stärkung der Rolle der Personalorganisation in den jeweiligen Direktionen bzw. Besonderen Behörden.
+
+<sup>2</sup> Die Leitung des Personalamts unterstützt den Regierungsrat sowie die Geschäftsleitung der Gerichte bei der Definition und Umsetzung der Personalpolitik und der Personalmanagementstrategie des Arbeitgebers Basel-Landschaft. Sie berät den Regierungsrat sowie die Geschäftsleitung der Gerichte bei der Umsetzung der strategischen Ziele in personalmanagementrelevanten Angelegenheiten und liefert ihnen die nötigen Entscheidungsgrundlagen.
+
+<sup>3</sup> Die Leitung des Personalamts trägt die Verantwortung für die Erarbeitung der personalrechtlichen Grundlagen sowie für deren einheitliche Anwendung unter Berücksichtigung der organisationsspezifischen Besonderheiten.
+
+###### § 6 Starke Fachführung
+
+<sup>1</sup> In Wahrnehmung der starken Fachführung erlässt die Leitung des Personalamts in personalmanagementbezogenen Themen gegenüber den Direktionen, der Landeskanzlei sowie der Staatsanwaltschaft Weisungen und übt die Fachaufsicht aus. Bei Differenzen wird das Geschäft dem Regierungsrat vorgelegt.
+
+<sup>2</sup> Gegenüber den HR-Business-Partnerinnen und HR-Business-Partnern der Direktionen und der Besonderen Behörden umfasst die starke Fachführung deren Steuerung bei der Umsetzung der personalrechtlichen Grundlagen.
+
+<sup>3</sup> Die Leitung des Personalamts kann die starke Fachführung für die in ihren Zuständigkeitsbereich fallenden Angelegenheiten an die Leitung des Dienstleistungszentrums Personal bzw. des Kompetenzzentrums Personal delegieren.
+
+###### § 7 Personelle Führung der HR-Business-Partnerinnen und HR-Business-Partner
+
+<sup>1</sup> In Ausübung der starken Fachführung hat die Leitung des Personalamts ein Mitbestimmungsrecht bei der Gewinnung der HR-Business-Partnerinnen und HR-Business-Partner. Sie wirkt insbesondere beim jährlichen Mitarbeitendengespräch, bei der Festlegung von Personalentwicklungsmassnahmen sowie bei der Auferlegung von Disziplinarmassnahmen im Sinne von § 19 f. Personalgesetz[^3] mit der hierfür zuständigen Stelle innerhalb der Direktion bzw. der Besonderen Behörde mit.
+
+###### § 8 Dienstleistungszentrum Personal
+
+<sup>1</sup> Das Dienstleistungszentrum Personal trägt die Verantwortung für administrative Personalmanagementdienstleistungen und deren Prozesse.
+
+###### § 9 Kompetenzzentrum Personal
+
+<sup>1</sup> Das Kompetenzzentrum Personal ist für die Erarbeitung der konzeptionellen Grundlagen, Modelle und Instrumente zur Umsetzung der Personalmanagementstrategie zuständig.
+
+<sup>2</sup> Die Fachbereiche Personalhonorierung, Personalrecht sowie Personalentwicklung des Kompetenzzentrums Personal beraten die HR-Beratungen, die Anstellungsbehörden sowie die Führungspersonen in den jeweiligen Fachthemen. \*
+
+###### § 10 HR-Beratungen
+
+<sup>1</sup> Die HR-Beratungen wirken bei der Definition und Umsetzung der Personalmanagementstrategie sowie bei allen personalpolitischen Belangen innerhalb ihres Zuständigkeitsbereichs mit und stellen die einheitliche Anwendung der personalrechtlichen Grundlagen in den Direktionen bzw. in der Landeskanzlei sowie der Staatsanwaltschaft sicher.
+
+<sup>2</sup> Sie unterstützen die Direktionsvorstehenden bzw. die Vorstehenden der Besonderen Behörden, die Anstellungsbehörden sowie die übrigen Führungspersonen in Personalthemen und stehen den Mitarbeiterinnen und Mitarbeitern, sofern keine andere Stelle hierfür zuständig ist, beratend zur Verfügung.
+
+###### § 11 Zusammenarbeit
+
+<sup>1</sup> Die Mitarbeitenden der Personalorganisation arbeiten bei der Entwicklung bzw. Weiterentwicklung der personalrechtlichen Grundlagen zusammen und unterstützen sich gegenseitig in anwendungsrelevanten Aspekten.
+
+<sup>2</sup> Bei Geschäften, die sich mit der Entwicklung von Personalmanagement-Systemen sowie -Instrumenten befassen, werden die Anwenderinnen und Anwender einbezogen.
+
+<sup>3</sup> Die Personalorganisation definiert die erforderlichen Gefässe und Prozesse der Zusammenarbeit. Nebst der strategisch ausgerichteten Sitzung der Geschäftsleitung der Personalorganisation sind weitere Informations-, Koordinations-, Austausch- und Weiterbildungsmöglichkeiten vorgesehen.
 
 GS 2022.065
 
-4
+# Änderungstabelle - Nach Beschlussdatum
 
-150.12
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 21.06.2022 | 01.07.2022 | Erlass | Erstfassung | GS 2022.065 |
+| 27.06.2023 | 01.07.2023 | § 9 Abs. 2 | geändert | GS 2023.049 |
 
-§ 11
-Zusammenarbeit
-1
-Die Mitarbeitenden der Personalorganisation arbeiten bei der Entwicklung
-bzw. Weiterentwicklung der personalrechtlichen Grundlagen zusammen und
-unterstützen sich gegenseitig in anwendungsrelevanten Aspekten.
-2
-Bei Geschäften, die sich mit der Entwicklung von Personalmanagement-Systemen sowie -Instrumenten befassen, werden die Anwenderinnen und Anwender einbezogen.
-3
-Die Personalorganisation definiert die erforderlichen Gefässe und Prozesse
-der Zusammenarbeit. Nebst der strategisch ausgerichteten Sitzung der Geschäftsleitung der Personalorganisation sind weitere Informations-, Koordinations-, Austausch- und Weiterbildungsmöglichkeiten vorgesehen.
+# Änderungstabelle - Nach Paragraf
 
-* Änderungstabellen am Schluss des Erlasses
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 21.06.2022 | 01.07.2022 | Erstfassung | GS 2022.065 |
+| § 9 Abs. 2 | 27.06.2023 | 01.07.2023 | geändert | GS 2023.049 |
 
-GS 2022.065
-
-150.12
-
-5
-
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
-
-21.06.2022
-
-01.07.2022
-
-Erlass
-
-Erstfassung
-
-GS 2022.065
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2022.065
-
-150.12
-
-6
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
-Erlass
-
-21.06.2022
-
-01.07.2022
-
-Erstfassung
-
-GS 2022.065
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2022.065
+[^1]: SGS 100
+[^2]: SGS 150
+[^3]: SGS 150
