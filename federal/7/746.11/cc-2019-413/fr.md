@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2019/413"
 title: "Ordonnance du 26 juin 2019 sur les installations de transport par conduites de combustibles ou de carburants liquides ou gazeux (Ordonnance sur les installations de transport par conduites, OITC)"
 short: "OITC"
 lang: "fr"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/413/20210701/fr/xml/fedlex-data-admin-ch-eli-cc-2019-413-20210701-fr-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/413/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-2019-413-20230701-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les installations de transport par conduites<br>de combustible
 
 (Ordonnance sur les installations de transport par conduites, OITC)
 
-du 26 juin 2019 (Etat le 1<sup>er</sup> juillet 2021)
+du 26 juin 2019 (État le 1<sup>er</sup> juillet 2023)
 
 Le Conseil fédéral suisse,
 
@@ -26,9 +26,9 @@ arrête:
 
 # Section 1 Dispositions générales
 
-###### Art. 1 Objet
+###### Art. 1[^2] Objet
 
-La présente ordonnance règle la construction et l’exploitation des installations destinées au transport par conduites de combustibles, de carburants, d’hydrocarbures ou de mélanges d’hydrocarbures liquides ou gazeux, comme le pétrole brut, le gaz naturel, le gaz de raffinage, les produits de la distillation du pétrole brut et les résidus liquides provenant du raffinage du pétrole brut.
+La présente ordonnance règle la construction et l’exploitation des installations destinées au transport par conduites de combustibles, de carburants, d’hydrocarbures ou de mélanges d’hydrocarbures liquides ou gazeux, comme le pétrole brut, le gaz naturel, le gaz de raffinage, les produits de la distillation du pétrole brut et les résidus liquides provenant du raffinage du pétrole brut, ainsi que des installations destinées au transport par conduites de l’hydrogène.
 
 ###### Art. 2 Champ d’application
 
@@ -113,7 +113,7 @@ Le rapport technique comprend notamment:
 - d. une description du projet;
 - e. les données techniques des installations de transports par conduites;
 - f. une description du système de protection cathodique;
-- g. une demande et une justification en cas de dérogations en vertu de l’art. 6 de l’ordonnance du 4 avril 2007 concernant les prescriptions de sécurité pour les installations de transport par conduites (OSITC)[^2];
+- g. une demande et une justification en cas de dérogations en vertu de l’art. 6 de l’ordonnance du 4 avril 2007 concernant les prescriptions de sécurité pour les installations de transport par conduites (OSITC)[^3];
 - h. le calendrier des travaux;
 - i. une description des équipements de télécommunication, de télécommande et de surveillance;
 - j. les mesures à prendre au vu des risques encourus par l’installation au sens de l’art. 10, let. g.
@@ -126,7 +126,7 @@ Le rapport relatif à l’impact du projet sur l’environnement et à sa confor
   pour ce qui a trait à l’environnement:
   - 1. un rapport d’impact sur l’environnement pour les projets soumis à l’obligation d’étude de l’impact sur l’environnement,
   - 2. un rapport environnemental pour les projets non soumis à l’obligation d’étude de l’impact sur l’environnement;
-- b. un rapport succinct selon l’art. 5, al. 3, de l’ordonnance du 27 février 1991 sur les accidents majeurs (OPAM)[^3];
+- b. un rapport succinct selon l’art. 5, al. 3, de l’ordonnance du 27 février 1991 sur les accidents majeurs (OPAM)[^4];
 - c. une étude de risque selon l’annexe 4.4 OPAM si l’évaluation des dommages effectuée en vertu de l’art. 6 de cette même ordonnance l’impose;
 - d. un rapport hydrogéologique;
 - e. un rapport sur la protection des sols y compris la cartographie;
@@ -150,7 +150,7 @@ Les plans comprennent notamment:
 
 - a. la position et la couverture à l’échelle exacte de la conduite et des installations annexes, avec en particulier les bâtiments et les talus, par rapport aux autres objets jusqu’à une distance de 100 m de part et d’autre de la conduite; les objets plus éloignés devant être signalés s’ils sont d’importance pour l’approbation des plans;
 - b. les limites et les numéros des parcelles, leur appartenance à la commune ou au canton, le nom et l’adresse de leur propriétaire;
-- c. les distances de sécurité visées à l’art. 12, al. 1, let. b et c, OSITC[^4] et les périmètres de protection visés à l’art. 16 OSITC;
+- c. les distances de sécurité visées à l’art. 12, al. 1, let. b et c, OSITC[^5] et les périmètres de protection visés à l’art. 16 OSITC;
 - d. les renvois aux plans du tracé ou de situation correspondants;
 - e. les données techniques des tubes et des éléments de montage, telles que le matériau des tubes, leurs dimensions et leur revêtement protecteur;
 - f. les indications sur la pression de service maximale selon l’art. 3;
@@ -214,7 +214,7 @@ Avant la réalisation des travaux, l’entreprise transmet pour contrôle à l�
 
 <sup>2</sup> En cas de besoin, l’IFP peut demander des documents supplémentaires.
 
-<sup>3</sup> Elle contrôle la conformité des documents aux règles de la technique selon l’art. 3 OSITC[^5], aux plans approuvés et à l’autorisation d’exploiter, et informe l’entreprise des résultats de son examen.
+<sup>3</sup> Elle contrôle la conformité des documents aux règles de la technique selon l’art. 3 OSITC[^6], aux plans approuvés et à l’autorisation d’exploiter, et informe l’entreprise des résultats de son examen.
 
 # Section 4 Construction
 
@@ -279,7 +279,7 @@ Les documents suivants doivent être joints à la demande:
 
 <sup>1</sup> Une fois que la mise en place ou la modification de l’installation de transport par conduites est terminée, l’entreprise adresse à l’OFEN une demande d’autorisation de mise en exploitation de tout ou partie de l’installation.
 
-<sup>2</sup> La demande doit être accompagnée d’une confirmation que les services d’intervention compétents ont été informés de la mise en place ou de la modification de l’installation de transport par conduites.[^6]
+<sup>2</sup> La demande doit être accompagnée d’une confirmation que les services d’intervention compétents ont été informés de la mise en place ou de la modification de l’installation de transport par conduites.[^7]
 
 <sup>3</sup> L’OFEN délivre l’autorisation s’il existe une autorisation générale d’exploiter, si les exigences figurant à l’art. 30, al. 2, let. a et b, LITC sont remplies et si la réception technique visée à l’art. 22 a été effectuée avec succès. Il ordonne en outre les modifications à apporter au règlement d’exploitation conformément à l’art. 26.
 
@@ -316,8 +316,8 @@ Il comprend notamment les informations suivantes sur l’exploitation de l’ins
 - b. l’exploitation et la maintenance des stations et des différentes parties de la conduite;
 - c. le cahier des charges pour le contrôle et l’entretien des stations et des conduites;
 - d. l’information des propriétaires fonciers et des communes concernés;
-- e.[^7] l’organisation de la réparation des dommages;
-- f. [^8] ...
+- e.[^8] l’organisation de la réparation des dommages;
+- f. [^9] …
 - g. le déroulement des travaux de construction effectués par des tiers;
 - h. la liste du matériel de réparation.
 
@@ -432,7 +432,7 @@ Est punissable au sens de l’art. 45 LITC:
 
 ###### Art. 35 Abrogation d’un autre acte
 
-L’ordonnance du 2 février 2000 sur les installations de transport par conduites[^9] est abrogée.
+L’ordonnance du 2 février 2000 sur les installations de transport par conduites[^10] est abrogée.
 
 ###### Art. 36 Modification d’autres actes
 
@@ -460,15 +460,16 @@ Annexe
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^10]
+…[^11]
 
 [^1]: RS 746.1
-[^2]: RS 746.12
-[^3]: RS 814.012
-[^4]: RS 746.12
+[^2]: Nouvelle teneur selon le ch. I de l’O du 24 mai 2023, en vigueur depuis le 1er juil. 2023 (RO 2023 276).
+[^3]: RS 746.12
+[^4]: RS 814.012
 [^5]: RS 746.12
-[^6]: Nouvelle teneur selon l’annexe 2 ch. 3 de l’O du 4 juin 2021 concernant les prescriptions de sécurité pour les installations de transport par conduites, en vigueur depuis le 1er juil. 2021 (RO 2021 348).
+[^6]: RS 746.12
 [^7]: Nouvelle teneur selon l’annexe 2 ch. 3 de l’O du 4 juin 2021 concernant les prescriptions de sécurité pour les installations de transport par conduites, en vigueur depuis le 1er juil. 2021 (RO 2021 348).
-[^8]: Abrogée par l’annexe 2 ch. 3 de l’O du 4 juin 2021 concernant les prescriptions de sécurité pour les installations de transport par conduites, avec effet au 1er juil. 2021 (RO 2021 348).
-[^9]: [RO 2000 746, 2006 4889 annexe 2 ch. 4, 2008 2745 annexe ch. 4, 2013 749 ch. III, 2015 4791 annexe ch. 1]
-[^10]: Les mod. peuvent être consultées au RO 2019 2205.
+[^8]: Nouvelle teneur selon l’annexe 2 ch. 3 de l’O du 4 juin 2021 concernant les prescriptions de sécurité pour les installations de transport par conduites, en vigueur depuis le 1er juil. 2021 (RO 2021 348).
+[^9]: Abrogée par l’annexe 2 ch. 3 de l’O du 4 juin 2021 concernant les prescriptions de sécurité pour les installations de transport par conduites, avec effet au 1er juil. 2021 (RO 2021 348).
+[^10]: [RO 2000 746, 2006 4889 annexe 2 ch. 4, 2008 2745 annexe ch. 4, 2013 749 ch. III, 2015 4791 annexe ch. 1]
+[^11]: Les mod. peuvent être consultées au RO 2019 2205.
