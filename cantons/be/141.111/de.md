@@ -3,163 +3,81 @@ jurisdiction: "BE"
 number: "141.111"
 title: "Verordnung über die Stimmkreise"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211485/de"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/253755/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22985"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Verordnung über die Stimmkreise (SKV)
 
-141.111
-
-Verordnung
-über die Stimmkreise (SKV)
-vom 04.09.2013 (Stand 01.01.2022)
+vom 04.09.2013 (Stand 01.07.2023)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 38 Absatz 2 des Gesetzes vom 5. Juni 2012 über die politi schen Rechte (PRG)1),
+
+gestützt auf Artikel 38 Absatz 2 des Gesetzes vom 5. Juni 2012 über die politischen Rechte (PRG)[^1],
+
 auf Antrag der Staatskanzlei,
+
 beschliesst:
-Art. 1
-Grundsatz
-1
-Jede Einwohner- und jede gemischte Gemeinde bildet, wenn in dieser Verordnung nicht etwas anderes bestimmt ist, einen Stimmkreis.
-Art. 2
-Stimmkreise mit mehreren Gemeinden
-1
-Die nachgenannten Einwohnergemeinden bilden unter Vorbehalt von Artikel 4
-je einen Stimmkreis:
-a* …
-b
-die Gemeinden Wald (BE) und Niedermuhlern (Verwaltungskreis BernMittelland) mit Sitz in Wald,
-c
-die Gemeinden Wiggiswil und Deisswil bei Münchenbuchsee (Verwaltungskreis Bern-Mittelland) mit Sitz in Wiggiswil,
-d* …
-e
-die Gemeinden Höchstetten und Hellsau (Verwaltungskreis Emmental)
-mit Sitz in Höchstetten,
-f* …
-g
-die Gemeinden Büren an der Aare und Meienried (Verwaltungskreis Seeland) mit Sitz in Büren,
-h* …
-Art. 3
-Stimmkreis Eriz
-1
-Von der Gemeinde Horrenbach-Buchen gehört das Gemeindegebiet östlich
-des Zulggrabens, Inner-Horrenbach, zum Stimmkreis Eriz.
 
-1)
+###### Art. 1 Grundsatz
 
-BSG 141.1
-* Änderungstabellen am Schluss des Erlasses
-13-70
+<sup>1</sup> Jede Einwohner- und jede gemischte Gemeinde bildet, wenn in dieser Verordnung nicht etwas anderes bestimmt ist, einen Stimmkreis.
 
-141.111
+###### Art. 2 Stimmkreise mit mehreren Gemeinden
 
-2
+<sup>1</sup> Die nachgenannten Einwohnergemeinden bilden unter Vorbehalt von Artikel 4 je einen Stimmkreis:
 
-Art. 4
-Regionale Volksabstimmungen
-1
-Für die regionalen Volksabstimmungen nach Artikel 138 Absatz 4 und Artikel
-149 des Gemeindegesetzes vom 16. März 1998 (GG) 2) bildet jede Einwohnerund jede gemischte Gemeinde einen eigenen Stimmkreis.
-Art. 5
-Aufhebung eines Erlasses
-1
-Die Verordnung vom 12. März 2008 über die Abstimmungskreise (AKV) (BSG
-141.111) wird aufgehoben.
-Art. 6
-Inkrafttreten
-1
-Diese Verordnung tritt am 1. Januar 2014 in Kraft.
+- a \*…
+- b die Gemeinden Wald (BE) und Niedermuhlern (Verwaltungskreis Bern-Mittelland) mit Sitz in Wald,
+- c die Gemeinden Wiggiswil und Deisswil bei Münchenbuchsee (Verwaltungskreis Bern-Mittelland) mit Sitz in Wiggiswil,
+- d \*…
+- e die Gemeinden Höchstetten und Hellsau (Verwaltungskreis Emmental) mit Sitz in Höchstetten,
+- f \*…
+- g die Gemeinden Büren an der Aare und Meienried (Verwaltungskreis Seeland) mit Sitz in Büren,
+- h \*…
+- i \* die Gemeinden Zäziwil und Oberhünigen (Verwaltungskreis Bern-Mittelland) mit Sitz in Zäziwil.
 
-Bern, 4. September 2013
+###### Art. 3 Stimmkreis Eriz
 
-2)
+<sup>1</sup> Von der Gemeinde Horrenbach-Buchen gehört das Gemeindegebiet östlich des Zulggrabens, Inner-Horrenbach, zum Stimmkreis Eriz.
 
-BSG 170.11
+###### Art. 4 Regionale Volksabstimmungen
 
-Im Namen des Regierungsrates
-Der Präsident: Neuhaus
-Der Staatsschreiber: Auer
+<sup>1</sup> Für die regionalen Volksabstimmungen nach Artikel 138 Absatz 4 und Artikel 149 des Gemeindegesetzes vom 16. März 1998 (GG)[^2] bildet jede Einwohner- und jede gemischte Gemeinde einen eigenen Stimmkreis.
 
-3
+###### Art. 5 Aufhebung eines Erlasses
 
-141.111
+<sup>1</sup> Die Verordnung vom 12. März 2008 über die Abstimmungskreise (AKV) (BSG 141.111) wird aufgehoben.
+
+###### Art. 6 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2014 in Kraft.
+
+Bern, 4. September 2013 Im Namen des Regierungsrates Der Präsident: Neuhaus Der Staatsschreiber: Auer
 
 Änderungstabelle - nach Beschluss
-Beschluss
-04.09.2013
-28.10.2015
-22.11.2017
-14.10.2020
-20.10.2021
 
-Inkrafttreten
-01.01.2014
-01.01.2016
-01.01.2018
-01.01.2021
-01.01.2022
-
-Element
-Erlass
-Art. 2 Abs. 1, f
-Art. 2 Abs. 1, a
-Art. 2 Abs. 1, d
-Art. 2 Abs. 1, h
-
-Änderung
-Erstfassung
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-
-BAG-Fundstelle
-13-70
-15-89
-17-063
-20-104
-21-089
-
-141.111
-
-4
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 04.09.2013 | 01.01.2014 | Erlass | Erstfassung | 13-70 |
+| 28.10.2015 | 01.01.2016 | Art. 2 Abs. 1, f | aufgehoben | 15-89 |
+| 22.11.2017 | 01.01.2018 | Art. 2 Abs. 1, a | aufgehoben | 17-063 |
+| 14.10.2020 | 01.01.2021 | Art. 2 Abs. 1, d | aufgehoben | 20-104 |
+| 20.10.2021 | 01.01.2022 | Art. 2 Abs. 1, h | aufgehoben | 21-089 |
+| 01.02.2023 | 01.07.2023 | Art. 2 Abs. 1, i | eingefügt | 23-010 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
-Art. 2 Abs. 1, a
-Art. 2 Abs. 1, d
-Art. 2 Abs. 1, f
-Art. 2 Abs. 1, h
 
-Beschluss
-04.09.2013
-22.11.2017
-14.10.2020
-28.10.2015
-20.10.2021
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 04.09.2013 | 01.01.2014 | Erstfassung | 13-70 |
+| Art. 2 Abs. 1, a | 22.11.2017 | 01.01.2018 | aufgehoben | 17-063 |
+| Art. 2 Abs. 1, d | 14.10.2020 | 01.01.2021 | aufgehoben | 20-104 |
+| Art. 2 Abs. 1, f | 28.10.2015 | 01.01.2016 | aufgehoben | 15-89 |
+| Art. 2 Abs. 1, h | 20.10.2021 | 01.01.2022 | aufgehoben | 21-089 |
+| Art. 2 Abs. 1, i | 01.02.2023 | 01.07.2023 | eingefügt | 23-010 |
 
-Inkrafttreten
-01.01.2014
-01.01.2018
-01.01.2021
-01.01.2016
-01.01.2022
-
-Änderung
-Erstfassung
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-
-BAG-Fundstelle
-13-70
-17-063
-20-104
-15-89
-21-089
+[^1]: BSG 141.1
+[^2]: BSG 170.11
