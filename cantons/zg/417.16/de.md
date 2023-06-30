@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "417.16"
 title: "Verordnung über den Sportfonds"
 lang: "de"
-version: "2021-11-27"
-source: "https://www.lexfind.ch/tolv/210590/de"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/230831/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20934"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Verordnung
 über den Sportfonds *
-Vom 4. Oktober 2005 (Stand 27. November 2021)
+Vom 4. Oktober 2005 (Stand 1. Juli 2023)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 10 Abs. 2 des Sportgesetzes vom 29. August 2002 1) und § 9
@@ -44,7 +44,7 @@ Der Regierungsrat verfügt – vorbehältlich § 15 – über den Sportfonds. De
 Fonds wird geäufnet durch: *
 a) * den Sportfonds-Anteil, soweit dieser im betreffenden Rechnungsjahr
 nicht ausgeschüttet wird;
-
+b) * …
 1)
 2)
 
@@ -56,9 +56,6 @@ GS 28, 497
 1
 
 417.16
-b)
-
-den kantonalen Anteil aus dem Reingewinn oder der Gewinnausgleichsreserve der Schweizerischen Sport-Toto-Gesellschaft;
 c) * die Zinserträge des Sportfonds;
 d) weitere Zuwendungen.
 2
@@ -68,7 +65,7 @@ fest. *
 3
 Das Amt für Sport und Gesundheitsförderung verwaltet den Sportfonds. *
 4
-Es veröffentlicht regelmässig auf seiner Homepage eine Zusammenstellung sämtlicher gesprochener Beiträge. *
+…*
 § 4
 Beitragsberechtigung
 1
@@ -98,13 +95,12 @@ d) * …
 2
 
 417.16
-2
-
 Zudem erhalten Zuger Sportvereine Beiträge nach der Anzahl ihrer Mitglieder. Der Beitrag wird aufgrund der jährlich zur Verfügung stehenden
 Mittel gemäss § 2 Bst. a abzüglich der Pauschalbeiträge an Verbände und
 Vereine berechnet. Beiträge für die Juniorinnen und Junioren sind mindestens viermal höher als diejenigen für über 20-jährige Vereinsmitglieder. Der
 Beitrag für Vereinsmitglieder, welche nicht einem Verband gemeldet sind,
 reduziert sich um die Hälfte. *
+2
 
 3. Beiträge für Sportaktivitäten *
 § 6
@@ -738,6 +734,8 @@ Beschluss
 23.11.2021
 23.11.2021
 23.11.2021
+09.05.2023
+09.05.2023
 
 Inkrafttreten
 05.12.2020
@@ -753,6 +751,8 @@ Inkrafttreten
 27.11.2021
 27.11.2021
 27.11.2021
+01.07.2023
+01.07.2023
 
 Element
 § 3 Abs. 3
@@ -768,6 +768,8 @@ Element
 § 15 Abs. 1
 § 16 Abs. 1
 § 17 Abs. 1
+§ 3 Abs. 1, b)
+§ 3 Abs. 4
 
 Änderung
 geändert
@@ -783,6 +785,8 @@ eingefügt
 geändert
 geändert
 geändert
+aufgehoben
+aufgehoben
 
 GS Fundstelle
 GS 2020/081
@@ -798,6 +802,8 @@ GS 2021/060
 GS 2021/060
 GS 2021/060
 GS 2021/060
+GS 2023/020
+GS 2023/020
 
 11
 
@@ -829,6 +835,7 @@ Ingress
 § 3 Abs. 1
 § 3 Abs. 1, a)
 § 3 Abs. 1, a)
+§ 3 Abs. 1, b)
 § 3 Abs. 1, c)
 § 3 Abs. 1, c)
 § 3 Abs. 2
@@ -837,10 +844,9 @@ Ingress
 § 3 Abs. 3
 § 3 Abs. 3
 § 3 Abs. 4
+§ 3 Abs. 4
 § 4 Abs. 1
 § 4 Abs. 1, a)
-§ 4 Abs. 1, b)
-§ 4 Abs. 1, c)
 
 12
 
@@ -869,6 +875,7 @@ Beschluss
 14.01.2020
 27.01.2015
 14.01.2020
+09.05.2023
 27.01.2015
 14.01.2020
 27.01.2015
@@ -877,8 +884,7 @@ Beschluss
 14.01.2020
 01.12.2020
 27.01.2015
-27.01.2015
-27.01.2015
+09.05.2023
 27.01.2015
 27.01.2015
 
@@ -907,6 +913,7 @@ Inkrafttreten
 01.02.2020
 01.01.2015
 01.02.2020
+01.07.2023
 01.01.2015
 01.02.2020
 01.01.2015
@@ -915,8 +922,7 @@ Inkrafttreten
 01.02.2020
 05.12.2020
 01.01.2015
-01.01.2015
-01.01.2015
+01.07.2023
 01.01.2015
 01.01.2015
 
@@ -945,6 +951,7 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
 geändert
 geändert
 eingefügt
@@ -953,9 +960,8 @@ eingefügt
 geändert
 geändert
 eingefügt
+aufgehoben
 geändert
-eingefügt
-eingefügt
 eingefügt
 
 GS Fundstelle
@@ -983,6 +989,7 @@ GS 2015/003
 GS 2020/003
 GS 2015/003
 GS 2020/003
+GS 2023/020
 GS 2015/003
 GS 2020/003
 GS 2015/003
@@ -991,13 +998,14 @@ GS 2015/003
 GS 2020/003
 GS 2020/081
 GS 2015/003
-GS 2015/003
-GS 2015/003
+GS 2023/020
 GS 2015/003
 GS 2015/003
 
 417.16
 Element
+§ 4 Abs. 1, b)
+§ 4 Abs. 1, c)
 § 4 Abs. 1, d)
 § 4 Abs. 1, d)
 § 4 Abs. 1, e)
@@ -1035,10 +1043,10 @@ Titel 3.
 § 13 Abs. 2
 § 13 Abs. 2
 § 14 Abs. 1, d)
-§ 14 Abs. 1, e)
-§ 15 Abs. 1
 
 Beschluss
+27.01.2015
+27.01.2015
 27.01.2015
 14.01.2020
 14.01.2020
@@ -1076,10 +1084,10 @@ Beschluss
 27.01.2015
 14.01.2020
 27.01.2015
-27.01.2015
-27.01.2015
 
 Inkrafttreten
+01.01.2015
+01.01.2015
 01.01.2015
 01.02.2020
 01.02.2020
@@ -1117,11 +1125,11 @@ Inkrafttreten
 01.01.2015
 01.02.2020
 01.01.2015
-01.01.2015
-01.01.2015
 
 Änderung
 eingefügt
+eingefügt
+eingefügt
 geändert
 eingefügt
 geändert
@@ -1157,11 +1165,11 @@ aufgehoben
 aufgehoben
 eingefügt
 geändert
-geändert
-eingefügt
 geändert
 
 GS Fundstelle
+GS 2015/003
+GS 2015/003
 GS 2015/003
 GS 2020/003
 GS 2020/003
@@ -1199,13 +1207,13 @@ GS 2015/003
 GS 2015/003
 GS 2020/003
 GS 2015/003
-GS 2015/003
-GS 2015/003
 
 13
 
 417.16
 Element
+§ 14 Abs. 1, e)
+§ 15 Abs. 1
 § 15 Abs. 1
 § 15 Abs. 1
 § 15 Abs. 1
@@ -1223,6 +1231,8 @@ Element
 14
 
 Beschluss
+27.01.2015
+27.01.2015
 18.12.2018
 14.01.2020
 01.12.2020
@@ -1238,6 +1248,8 @@ Beschluss
 01.12.2020
 
 Inkrafttreten
+01.01.2015
+01.01.2015
 01.01.2019
 01.02.2020
 05.12.2020
@@ -1253,6 +1265,8 @@ Inkrafttreten
 05.12.2020
 
 Änderung
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -1268,6 +1282,8 @@ geändert
 geändert
 
 GS Fundstelle
+GS 2015/003
+GS 2015/003
 GS 2018/065
 GS 2020/003
 GS 2020/081
