@@ -4,8 +4,8 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Verordnung des BAKOM vom 9. Dezember 1997 über Fernmeldedienste und Adressierungselemente"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20230101/de/xml/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20230101-de-xml-3.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20230701/de/xml/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20230701-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des BAKOM <br>über Fernmeldedienste und Adressierungselemente<sup>[^1]</sup>
 
-vom 9. Dezember 1997 (Stand am 1. Januar 2023)
+vom 9. Dezember 1997 (Stand am 1. Juli 2023)
 
 Das Bundesamt für Kommunikation (BAKOM),
 
@@ -41,7 +41,7 @@ Anhang 1
 
 - 1. Technische und administrative Vorschriften betreffend die Verwaltung und Bereitstellung von Verzeichnisdaten der Anbieterinnen des öffentlichen Telefondienstes (Ausgabe 7)
 - 2. Technische und administrative Vorschriften betreffend die Dienstqualität der Grundversorgung (Ausgabe 9)
-- 3. Technische und administrative Vorschriften betreffend die Leitweglenkung und die Standortidentifikation der Notrufe (Ausgabe 16)
+- 3. Technische und administrative Vorschriften betreffend die Leitweglenkung und die Standortidentifikation der Notrufe (Ausgabe 17)
 - 4. Technische und administrative Vorschriften betreffend Schnittstellen von Fernmeldenetzen und -diensten (Ausgabe 7)
 - 5. …
 - 6. Technische und administrative Vorschriften betreffend die Eigenschaften von Schnittstellen der Grundversorgung (Ausgabe 7)
@@ -81,5 +81,5 @@ Anhang 2
 [^4]: SR 784.104
 [^5]: SR 784.104.2
 [^6]: Fassung gemäss Ziff. I der V des BAKOM vom 12. Dez. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 19).
-[^7]: Der Inhalt der technischen und administrativen Vorschriften der Ziff. 1–4, 6, 7 und 9–11 wird in der AS nicht publiziert. Er kann beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel, bezogen oder im Internet unter www.bakom.admin.ch > Das BAKOM > Rechtliche Grundlagen > Vollzugspraxis > Telekommunikation abgerufen werden. Der Inhalt der technischen und administrativen Vorschriften der Ziff. 8, 12 und 13 wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2022/740 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^7]: Der Inhalt der technischen und administrativen Vorschriften der Ziff. 1, 2, 4, 6, 7 und 9–11 wird in der AS nicht publiziert. Er kann beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel, bezogen oder im Internet unter www.bakom.admin.ch > Das BAKOM > Rechtliche Grundlagen > Vollzugspraxis > Telekommunikation abgerufen werden. Der Inhalt der technischen und administrativen Vorschriften der Ziff. 8, 12 und 13 wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2022/740 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis. Der Inhalt der technischen und administrativen Vorschriften der Ziff. 3 kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2023/39 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^8]: Die Nummerierungspläne und die technischen und administrativen Vorschriften werden in der AS nicht publiziert. Sie können beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel, bezogen oder im Internet unter www.bakom.admin.ch > Das BAKOM > Rechtliche Grundlagen > Vollzugspraxis > Telekommunikation abgerufen werden.
