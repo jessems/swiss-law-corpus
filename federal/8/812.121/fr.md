@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/241_241_245"
 title: "Loi fédérale du 3 octobre 1951 sur les stupéfiants et les substances psychotropes (Loi sur les stupéfiants, LStup)"
 short: "LStup"
 lang: "fr"
-version: "2022-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/241_241_245/20220801/fr/xml/fedlex-data-admin-ch-eli-cc-1952-241_241_245-20220801-fr-xml-9.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/241_241_245/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-1952-241_241_245-20230701-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur les stupéfiants et les substances psychotropes
 
 (Loi sur les stupéfiants, LStup)[^1]
 
-du 3 octobre 1951 (État le 1<sup>er</sup> août 2022)
+du 3 octobre 1951 (État le 1<sup>er</sup> juillet 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -467,9 +467,9 @@ Est puni d’une peine privative de liberté de trois ans au plus ou d’une pei
 
 <sup>2</sup>
 
-L’auteur de l’infraction est puni d’une peine privative de liberté d’un an au moins, cette sanction pouvant être cumulée avec une peine pécuniaire:
+L’auteur de l’infraction est puni d’une peine privative de liberté d’un an au moins:[^93]
 
-- a.[^93] s’il sait ou ne peut ignorer que l’infraction peut directement ou indirectement mettre en danger la santé de nombreuses personnes;
+- a.[^94] s’il sait ou ne peut ignorer que l’infraction peut directement ou indirectement mettre en danger la santé de nombreuses personnes;
 - b. s’il agit comme membre d’une bande formée pour se livrer de manière systématique au trafic illicite de stupéfiants;
 - c. s’il se livre au trafic par métier et réalise ainsi un chiffre d’affaires ou un gain important;
 - d. si, par métier, il propose, cède ou permet de toute autre manière à des tiers d’avoir accès à des stupéfiants dans les lieux de formation principalement réservés aux mineurs ou dans leur périmètre immédiat.
@@ -481,21 +481,21 @@ Le tribunal peut atténuer librement la peine:
 - a. dans le cas d’une infraction visée à l’al. 1, let. g;
 - b. dans le cas d’une infraction visée à l’al. 2, si l’auteur est dépendant et que cette infraction aurait dû servir au financement de sa propre consommation de stupéfiants.
 
-<sup>4</sup> Est également punissable en vertu des al. 1 et 2 celui qui commet l’acte à l’étranger, se trouve en Suisse et n’est pas extradé, pour autant que l’acte soit également punissable dans le pays où il a été commis. La législation de ce dernier est applicable si elle est plus favorable à l’auteur. L’art. 6 du code pénal[^94] est applicable.
+<sup>4</sup> Est également punissable en vertu des al. 1 et 2 celui qui commet l’acte à l’étranger, se trouve en Suisse et n’est pas extradé, pour autant que l’acte soit également punissable dans le pays où il a été commis. La législation de ce dernier est applicable si elle est plus favorable à l’auteur. L’art. 6 du code pénal[^95] est applicable.
 
-###### Art. 19<sup>bis</sup>[^95]
+###### Art. 19<sup>bis</sup>[^96]
 
 Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire celui qui, sans indication médicale, propose, remet ou rend accessible de toute autre manière des stupéfiants à une personne de moins de 18 ans.
 
-###### Art. 19a[^96]
+###### Art. 19a[^97]
 
-<sup>1.</sup> Celui qui, sans droit, aura consommé intentionnellement des stupéfiants ou celui qui aura commis une infraction à l’art. 19 pour assurer sa propre consommation est passible de l’amende[^97].
+<sup>1.</sup> Quiconque, sans droit, consomme intentionnellement des stupéfiants ou commet une infraction à l’art. 19 pour assurer sa propre consommation est passible d’une amende.
 
-<sup>2.</sup> Dans les cas bénins, l’autorité compétente pourra suspendre la procédure ou renoncer à infliger une peine. Une réprimande peut être prononcée.
+<sup>2.</sup> Dans les cas bénins, l’autorité compétente peut suspendre la procédure ou renoncer à prononcer une peine. Une réprimande peut être prononcée.
 
-<sup>3.</sup> Il est possible de renoncer à la poursuite pénale lorsque l’auteur de l’infraction est déjà soumis, pour avoir consommé des stupéfiants, à des mesures de protection, contrôlées par un médecin, ou s’il accepte de s’y soumettre. La poursuite pénale sera engagée, s’il se soustrait à ces mesures.
+<sup>3.</sup> Il est possible de renoncer à la poursuite pénale lorsque l’auteur de l’infraction est déjà soumis, pour avoir consommé des stupéfiants, à des mesures de protection, contrôlées par un médecin, ou s’il accepte de s’y soumettre. La poursuite pénale est engagée s’il se soustrait à ces mesures.
 
-<sup>4.</sup> Lorsque l’auteur sera victime d’une dépendance aux stupéfiants, le juge pourra ordonner son renvoi dans une maison de santé. L’art. 44 du code pénal suisse[^98] est applicable par analogie.
+<sup>4.</sup> Lorsque l’auteur est victime d’une dépendance aux stupéfiants, le juge peut ordonner son renvoi dans une institution spécialisée. Les art. 60 et 63 du code pénal[^98] sont applicables par analogie.
 
 ###### Art. 19b[^99]
 
@@ -519,20 +519,20 @@ Est puni d’une peine privative de liberté de trois ans au plus ou d’une pei
 - d. les professionnels de la santé[^104] qui utilisent ou remettent des stupéfiants en dehors des cas prévus aux art. 11 ou 13;
 - e. le médecin ou le médecin-vétérinaire qui prescrit des stupéfiants en dehors des cas prévus à l’art. 11.
 
-<sup>2</sup> L’auteur de l’infraction est puni d’une peine privative de liberté d’un an au moins s’il se livre au trafic par métier et qu’il réalise ainsi un chiffre d’affaires élevé ou un gain important. La peine privative de liberté peut être cumulée avec une peine pécuniaire.
+<sup>2</sup> L’auteur de l’infraction est puni d’une peine privative de liberté d’un an au moins s’il se livre au trafic par métier et qu’il réalise ainsi un chiffre d’affaires élevé ou un gain important. ...[^105]
 
-###### Art. 21[^105]
+###### Art. 21[^106]
 
 <sup>1</sup>
 
 Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire celui qui, intentionnellement:
 
-- a. omet de procéder aux notifications requises aux art. 11, al. 1<sup>bis</sup>, 16 et 17, al. 1, ou d’établir les bulletins de livraison et les registres de contrôle prescrits, y inscrit de fausses indications ou néglige d’y consigner les indications requises;
+- a.[^107] omet de procéder aux notifications requises aux art. 11, al. 1<sup>bis</sup>, 16 et 17, al. 2 et 3, ou d’établir les bulletins de livraison et les registres de contrôle prescrits, y inscrit de fausses indications ou néglige d’y consigner les indications requises;
 - b. fait usage de bulletins de livraison ou de registres de contrôle contenant des indications fausses ou incomplètes.
 
-<sup>2</sup> Si l’auteur agit par négligence, il est puni d’une amende.
+<sup>2</sup> L’auteur est puni d’une peine pécuniaire s’il agit par négligence.[^108]
 
-###### Art. 22[^106]
+###### Art. 22[^109]
 
 Est puni d’une amende celui qui, intentionnellement ou par négligence:
 
@@ -541,63 +541,63 @@ Est puni d’une amende celui qui, intentionnellement ou par négligence:
 - c. viole l’obligation d’entreposer et de conserver;
 - d. enfreint une disposition d’exécution du Conseil fédéral ou du département compétent dont la violation est déclarée punissable, ou contrevient à une décision mentionnant la peine prévue dans le présent article.
 
-###### Art. 23[^107]
+###### Art. 23[^110]
 
 <sup>1</sup> Si un fonctionnaire chargé de l’exécution de cette loi commet intentionnellement une infraction au sens des art. 19 à 22, les pénalités sont aggravées de manière adéquate.
 
-<sup>2</sup> Le fonctionnaire chargé de combattre le trafic illicite de stupéfiants qui, à des fins d’enquête, accepte une offre de stupéfiants n’est pas punissable même s’il ne dévoile pas son identité et sa fonction.[^108]
+<sup>2</sup> Le fonctionnaire chargé de combattre le trafic illicite de stupéfiants qui, à des fins d’enquête, accepte une offre de stupéfiants n’est pas punissable même s’il ne dévoile pas son identité et sa fonction.[^111]
 
-###### Art. 24[^109]
+###### Art. 24[^112]
 
-<sup>1</sup> Les avantages pécuniaires illicites qui se trouvent en Suisse seront également acquis à l’État lorsque l’infraction aura été commise à l’étranger. À défaut de for au sens de l’art. 32 du code de procédure pénale du 5 octobre 2007 (CPP)[^110], le canton dans lequel se trouvent les biens est compétent pour la confiscation.[^111]
+<sup>1</sup> Les avantages pécuniaires illicites qui se trouvent en Suisse seront également acquis à l’État lorsque l’infraction aura été commise à l’étranger. À défaut de for au sens de l’art. 32 du code de procédure pénale du 5 octobre 2007 (CPP)[^113], le canton dans lequel se trouvent les biens est compétent pour la confiscation.[^114]
 
-<sup>2</sup> Les autorités compétentes mettent en sûreté les stupéfiants qui leur sont confiés en exécution de la présente loi et pourvoient à leur valorisation ou à leur destruction.[^112]
+<sup>2</sup> Les autorités compétentes mettent en sûreté les stupéfiants qui leur sont confiés en exécution de la présente loi et pourvoient à leur valorisation ou à leur destruction.[^115]
 
-###### Art. 25[^113]
+###### Art. 25[^116]
 
 ###### Art. 26
 
-À défaut de prescriptions de la présente loi, sont applicables les dispositions générales du code pénal suisse[^114].
+À défaut de prescriptions de la présente loi, sont applicables les dispositions générales du code pénal suisse[^117].
 
-###### Art. 27[^115]
+###### Art. 27[^118]
 
-<sup>1</sup> Les dispositions spéciales du code pénal[^116] et les dispositions de la loi du 20 juin 2014 sur les denrées alimentaires[^117] sont réservées.[^118]
+<sup>1</sup> Les dispositions spéciales du code pénal[^119] et les dispositions de la loi du 20 juin 2014 sur les denrées alimentaires[^120] sont réservées.[^121]
 
-<sup>2</sup> Les dispositions pénales de la loi du 18 mars 2005 sur les douanes[^119] et de l’ordonnance du 29 mars 2000 relative à la loi fédérale régissant la taxe sur la valeur ajoutée[^120] ne sont pas applicables en cas d’importation, d’exportation ou de transit de stupéfiants non autorisés selon l’art. 19.
+<sup>2</sup> Les dispositions pénales de la loi du 18 mars 2005 sur les douanes[^122] et de l’ordonnance du 29 mars 2000 relative à la loi fédérale régissant la taxe sur la valeur ajoutée[^123] ne sont pas applicables en cas d’importation, d’exportation ou de transit de stupéfiants non autorisés selon l’art. 19.
 
-## Section 2 Poursuite pénale [^121]
+## Section 2 Poursuite pénale [^124]
 
-###### Art. 28[^122]
+###### Art. 28[^125]
 
 <sup>1</sup> La poursuite pénale incombe aux cantons.
 
-<sup>2</sup> Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^123] sont également applicables en cas de poursuite pénale par les autorités cantonales.
+<sup>2</sup> Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^126] sont également applicables en cas de poursuite pénale par les autorités cantonales.
 
 <sup>3</sup> Les jugements, mandats de répression et ordonnances de classement rendus dans les cas visés à l’art. 19, al. 2, doivent être communiqués immédiatement, en expédition complète, à l’Office fédéral de la police, dans la mesure où l’accusation a demandé une peine privative de liberté sans sursis.
 
-###### Art. 28a[^124]
+###### Art. 28a[^127]
 
-Les infractions visées aux art. 20 à 22 qui sont constatées dans le domaine d’exécution de la Confédération par les autorités fédérales compétentes sont poursuivies et jugées par celles-ci. La procédure est régie par la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^125].
+Les infractions visées aux art. 20 à 22 qui sont constatées dans le domaine d’exécution de la Confédération par les autorités fédérales compétentes sont poursuivies et jugées par celles-ci. La procédure est régie par la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^128].
 
-###### Art. 28b à 28l[^126]
+###### Art. 28b à 28l[^129]
 
-# Chapitre 5[^127] Tâches des cantons et de la Confédération
+# Chapitre 5[^130] Tâches des cantons et de la Confédération
 
 ## Section 1 Tâches de la Confédération
 
 ###### Art. 29
 
-<sup>1</sup> La Confédération exerce la haute surveillance sur l’exécution de la loi.[^128]
+<sup>1</sup> La Confédération exerce la haute surveillance sur l’exécution de la loi.[^131]
 
 <sup>2</sup> La Confédération exerce le contrôle prévu par la présente loi aux frontières du pays (importation, exportation et transit) et dans les douanes (entrepôts fédéraux et ports-francs).
 
 <sup>3</sup> La Confédération et les cantons collaborent dans l’exécution des tâches qui leur incombent en vertu de la présente loi et se concertent sur les mesures à prendre. Ils peuvent y associer d’autres organisations concernées.
 
-<sup>4</sup> ...[^129]
+<sup>4</sup> ...[^132]
 
 ###### Art. 29a
 
-<sup>1</sup> L’OFSP fait procéder à l’évaluation scientifique des mesures conformément à la présente loi. Il peut transmettre sous forme anonymisée à l’Office fédéral de la statistique, à des fins d’évaluation et de publication, les données collectées conformément aux art. 18*d* à 18*f*.[^130]
+<sup>1</sup> L’OFSP fait procéder à l’évaluation scientifique des mesures conformément à la présente loi. Il peut transmettre sous forme anonymisée à l’Office fédéral de la statistique, à des fins d’évaluation et de publication, les données collectées conformément aux art. 18*d* à 18*f*.[^133]
 
 <sup>2</sup> Au terme des évaluations importantes, le Département fédéral de l’intérieur établit un rapport à l’intention du Conseil fédéral et des commissions compétentes de l’Assemblée fédérale, il leur soumet des propositions sur la suite à donner à ce rapport.
 
@@ -607,7 +607,7 @@ Les infractions visées aux art. 20 à 22 qui sont constatées dans le domaine d
 
 ###### Art. 29b
 
-<sup>1</sup> En matière de lutte contre le trafic illicite de stupéfiants, l’Office fédéral de la police remplit les tâches d’un centre national d’analyse, de coordination et d’investigation conformément à la loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération[^131].
+<sup>1</sup> En matière de lutte contre le trafic illicite de stupéfiants, l’Office fédéral de la police remplit les tâches d’un centre national d’analyse, de coordination et d’investigation conformément à la loi fédérale du 7 octobre 1994 sur les Offices centraux de police criminelle de la Confédération[^134].
 
 <sup>2</sup>
 
@@ -618,7 +618,7 @@ Les tâches de l’Office fédéral de la police sont les suivantes:
 - c.
   établir des contacts avec:
   - 1. les offices intéressés de l’administration fédérale (Office de la santé publique, Direction générale des douanes),
-  - 2.[^132] La Poste Suisse,
+  - 2.[^135] La Poste Suisse,
   - 3. le Service des tâches spéciales (DFJP),
   - 4. les autorités cantonales de police,
   - 5. les offices centraux des autres pays,
@@ -626,7 +626,7 @@ Les tâches de l’Office fédéral de la police sont les suivantes:
 
 <sup>3</sup> Les organes des douanes et des garde-frontières signalent les infractions à la présente loi à l’Office fédéral de la police afin qu’elles soient communiquées aux autorités étrangères et internationales; ils informent également les cantons.
 
-<sup>4</sup> En matière d’entraide judiciaire internationale, les dispositions du code de procédure pénale du 5 octobre 2007[^133] relatives à l’administration des preuves s’appliquent aux affaires pénales concernant des stupéfiants.
+<sup>4</sup> En matière d’entraide judiciaire internationale, les dispositions du code de procédure pénale du 5 octobre 2007[^136] relatives à l’administration des preuves s’appliquent aux affaires pénales concernant des stupéfiants.
 
 ###### Art. 29c
 
@@ -659,11 +659,11 @@ Les cantons édictent les dispositions nécessaires à l’exécution de la lég
 
 <sup>1</sup> Les gouvernements cantonaux adressent régulièrement au Conseil fédéral un rapport sur l’exécution de la présente loi; ils mettent les données requises à disposition (art. 29*c*, al. 2).
 
-<sup>2</sup> Les cantons communiquent en temps utile à l’Office fédéral de la police, conformément aux dispositions de la loi du 7 octobre 1994 sur les offices centraux de police criminelle de la Confédération[^134], toute poursuite pénale engagée en raison d’une infraction à la présente loi. En règle générale, ces informations sont transmises par voie électronique ou directement introduites dans les systèmes de traitement des données de l’Office fédéral de la police. Le Conseil fédéral règle les modalités.
+<sup>2</sup> Les cantons communiquent en temps utile à l’Office fédéral de la police, conformément aux dispositions de la loi du 7 octobre 1994 sur les offices centraux de police criminelle de la Confédération[^137], toute poursuite pénale engagée en raison d’une infraction à la présente loi. En règle générale, ces informations sont transmises par voie électronique ou directement introduites dans les systèmes de traitement des données de l’Office fédéral de la police. Le Conseil fédéral règle les modalités.
 
 # Chapitre 6 Dispositions finales
 
-###### Art. 30[^135]
+###### Art. 30[^138]
 
 <sup>1</sup> Le Conseil fédéral édicte les dispositions nécessaires à l’exécution de la présente loi.
 
@@ -671,13 +671,13 @@ Les cantons édictent les dispositions nécessaires à l’exécution de la lég
 
 <sup>3</sup> Lors de l’octroi d’autorisations aux organisations, institutions et autorités visées à l’art. 14*a*, le Conseil fédéral arrête les attributions des titulaires, les conditions de leur exercice et les modalités des contrôles. Il peut au besoin édicter des dispositions dérogeant à la présente loi en ce qui concerne la réglementation des contrôles.
 
-###### Art. 31 à 34[^136]
+###### Art. 31 à 34[^139]
 
-###### Art. 35[^137]
+###### Art. 35[^140]
 
-###### Art. 36[^138]
+###### Art. 36[^141]
 
-###### Art. 36a[^139] Dispositions transitoires relatives à la modification du 19 mars 2021
+###### Art. 36a[^142] Dispositions transitoires relatives à la modification du 19 mars 2021
 
 <sup>1</sup> Le Conseil fédéral détermine jusqu’à quand les autorisations exceptionnelles de l’OFSP délivrées en vertu de l’ancien droit pour la culture, l’importation, la fabrication et la mise dans le commerce à des fins médicales de stupéfiants ayant des effets de type cannabique restent valables après l’entrée en vigueur de la modification du 19 mars 2021.
 
@@ -687,9 +687,9 @@ Les cantons édictent les dispositions nécessaires à l’exécution de la lég
 
 <sup>1</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 
-<sup>2</sup> Dès l’entrée en vigueur de la présente loi, sont abrogées la loi fédérale du 2 octobre 1924 sur les stupéfiants[^140], ainsi que les dispositions contraires des lois et ordonnances fédérales et cantonales.
+<sup>2</sup> Dès l’entrée en vigueur de la présente loi, sont abrogées la loi fédérale du 2 octobre 1924 sur les stupéfiants[^143], ainsi que les dispositions contraires des lois et ordonnances fédérales et cantonales.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> juin 1952[^141]
+Date de l’entrée en vigueur: 1<sup>er</sup> juin 1952[^144]
 
 [^1]: Nouvelle teneur selon le ch. I de la LF du 24 mars 1995, en vigueur depuis le 1er juil. 1996(RO 1996 1677; FF 1994 III 1249).
 [^2]: [RS 1 3; RO 1985 659]. Aux disp. mentionnées correspondent actuellement les art. 118 et 123 de la Cst. du 18 avr. 1999 (RS 101).
@@ -783,52 +783,55 @@ Date de l’entrée en vigueur: 1<sup>er</sup> juin 1952[^141]
 [^90]: Introduit par le ch. I de la LF du 19 mars 2021, en vigueur du 1er août 2022 au 31 juil. 2029 (RO 2022 385; FF 2020 5875).
 [^91]: Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er oct. 2013 (RO 2013 1451; FF 2011 7523 7549).
 [^92]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
-[^93]: RO 2011 3147
-[^94]: RS 311.0
-[^95]: Introduit par le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
-[^96]: Introduit par le ch. I de la LF du 20 mars 1975, en vigueur depuis le 1er août 1975 (RO 1975 1220; FF 1973 I 1303).
-[^97]: Nouvelle expression selon l’annexe ch. 3 de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 II 1787). Il a été tenu compte de cette mod. dans tout le texte.
-[^98]: RS 311.0. Actuellement "les art. 60 et 63".
+[^93]: Nouvelle teneur selon le ch. I 29 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^94]: RO 2011 3147
+[^95]: RS 311.0
+[^96]: Introduit par le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
+[^97]: Introduit par le ch. I de la LF du 20 mars 1975 (RO 1975 1220; FF 1973 I 1303). Nouvelle teneur selon le ch. I 29 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^98]: RS 311.0
 [^99]: Introduit par le ch. I de la LF du 20 mars 1975 (RO 1975 1220; FF 1973 I 1303). Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
 [^100]: Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er oct. 2013 (RO 2013 1451; FF 2011 7523 7549).
 [^101]: Introduit par le ch. I de la LF du 20 mars 1975, en vigueur depuis le 1er août 1975 (RO 1975 1220; FF 1973 I 1303).
 [^102]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
 [^103]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er août 2022 (RO 2022 385; FF 2020 5875).
 [^104]: Définition: O du 14 nov. 2018 sur les autorisations dans le domaine des médicaments (RS 812.212.1). Le renvoi a été adapté en application de l'art. 12 al. 2 de la Loi du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2019.
-[^105]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
+[^105]: Phrase abrogée par le ch. I 29 de la LF du 17 déc. 2021 sur l’harmonisation des peines, avec effet au 1er juil. 2023 (RO 2023 259; FF 2018 2889).
 [^106]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
-[^107]: Nouvelle teneur selon le ch. I de la LF du 20 mars 1975, en vigueur depuis le 1er août 1975 (RO 1975 1220; FF 1973 I 1303).
-[^108]: Nouvelle teneur selon l’art. 24 ch. 2 de la LF du 20 juin 2003 sur l’investigation secrète, en vigueur depuis le 1er janv. 2005 (RO 2004 1409; FF 1998 IV 3689).
-[^109]: Nouvelle teneur selon le ch. I de la LF du 20 mars 1975, en vigueur depuis le 1er août 1975 (RO 1975 1220; FF 1973 I 1303).
-[^110]: RS 312.0
-[^111]: Nouvelle teneur de la phrase selon l’annexe 1 ch. II 27 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-[^112]: Introduit par le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
-[^113]: Abrogé par le ch. I de la LF du 20 mars 1975, avec effet au 1er août 1975 (RO 1975 1220; FF 1973 I 1303).
-[^114]: RS 311.0
-[^115]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
-[^116]: RS 311.0
-[^117]: RS 817.0
-[^118]: Nouvelle teneur selon l’annexe ch. II 4 de la L du 20 juin 2014 sur les denrées alimentaires, en vigueur depuis le 1er mai 2017 (RO 2017 249; FF 2011 5181).
-[^119]: RS 631.0
-[^120]: [RO 2000 1347, 2001 3294 ch. II 4, 2004 5387, 2006 2353 4705 ch. II 45, 2007 1469 annexe 4 ch. 24 6657 annexe ch. 9. RO 2009 6743 art. 163]. Voir actuellement l’O du 27 nov. 2009 (RS 641.201).
-[^121]: Introduit par le ch. I de la LF du 28 sept. 2012 (RO 2013 1451; FF 2011 7523 7549). Nouvelle teneur selon l’annexe ch. II 3 de la L du 18 mars 2016 sur les amendes d’ordre, en vigueur depuis le 1er janv. 2020 (RO 2017 6559, 2019 527; FF 2015 909).
-[^122]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
-[^123]: RS 313.0
-[^124]: Introduit par le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
-[^125]: RS 313.0
-[^126]: Introduits par le ch. I de la LF du 28 sept. 2012 (RO 2013 1451; FF 2011 7523 7549). Abrogés par l’annexe ch. II 3 de la L du 18 mars 2016 sur les amendes d’ordre, avec effet au 1er janv. 2020 (RO 2017 6559, 2019 527; FF 2015 909).
-[^127]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
-[^128]: Nouvelle teneur selon l’annexe ch. II 5 de la loi sur la poste du 17 déc. 2010, en vigueur depuis le 1er oct. 2012 (RO 2012 4993; FF 2009 4649).
-[^129]: Abrogé par le ch. I de la LF du 19 mars 2021, avec effet au 1er août 2022 (RO 2022 385; FF 2020 5875).
-[^130]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er août 2022 (RO 2022 385; FF 2020 5875).
-[^131]: RS 360
-[^132]: Nouvelle teneur selon l’annexe ch. II 5 de la loi sur la poste du 17 déc. 2010, en vigueur depuis le 1er oct. 2012 (RO 2012 4993; FF 2009 4649).
-[^133]: RS 312.0
+[^107]: Nouvelle teneur selon le ch. I 29 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^108]: Nouvelle teneur selon le ch. I 29 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^109]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
+[^110]: Nouvelle teneur selon le ch. I de la LF du 20 mars 1975, en vigueur depuis le 1er août 1975 (RO 1975 1220; FF 1973 I 1303).
+[^111]: Nouvelle teneur selon l’art. 24 ch. 2 de la LF du 20 juin 2003 sur l’investigation secrète, en vigueur depuis le 1er janv. 2005 (RO 2004 1409; FF 1998 IV 3689).
+[^112]: Nouvelle teneur selon le ch. I de la LF du 20 mars 1975, en vigueur depuis le 1er août 1975 (RO 1975 1220; FF 1973 I 1303).
+[^113]: RS 312.0
+[^114]: Nouvelle teneur de la phrase selon l’annexe 1 ch. II 27 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^115]: Introduit par le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
+[^116]: Abrogé par le ch. I de la LF du 20 mars 1975, avec effet au 1er août 1975 (RO 1975 1220; FF 1973 I 1303).
+[^117]: RS 311.0
+[^118]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
+[^119]: RS 311.0
+[^120]: RS 817.0
+[^121]: Nouvelle teneur selon l’annexe ch. II 4 de la L du 20 juin 2014 sur les denrées alimentaires, en vigueur depuis le 1er mai 2017 (RO 2017 249; FF 2011 5181).
+[^122]: RS 631.0
+[^123]: [RO 2000 1347, 2001 3294 ch. II 4, 2004 5387, 2006 2353 4705 ch. II 45, 2007 1469 annexe 4 ch. 24 6657 annexe ch. 9. RO 2009 6743 art. 163]. Voir actuellement l’O du 27 nov. 2009 (RS 641.201).
+[^124]: Introduit par le ch. I de la LF du 28 sept. 2012 (RO 2013 1451; FF 2011 7523 7549). Nouvelle teneur selon l’annexe ch. II 3 de la L du 18 mars 2016 sur les amendes d’ordre, en vigueur depuis le 1er janv. 2020 (RO 2017 6559, 2019 527; FF 2015 909).
+[^125]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
+[^126]: RS 313.0
+[^127]: Introduit par le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
+[^128]: RS 313.0
+[^129]: Introduits par le ch. I de la LF du 28 sept. 2012 (RO 2013 1451; FF 2011 7523 7549). Abrogés par l’annexe ch. II 3 de la L du 18 mars 2016 sur les amendes d’ordre, avec effet au 1er janv. 2020 (RO 2017 6559, 2019 527; FF 2015 909).
+[^130]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
+[^131]: Nouvelle teneur selon l’annexe ch. II 5 de la loi sur la poste du 17 déc. 2010, en vigueur depuis le 1er oct. 2012 (RO 2012 4993; FF 2009 4649).
+[^132]: Abrogé par le ch. I de la LF du 19 mars 2021, avec effet au 1er août 2022 (RO 2022 385; FF 2020 5875).
+[^133]: Nouvelle teneur selon le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er août 2022 (RO 2022 385; FF 2020 5875).
 [^134]: RS 360
-[^135]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
-[^136]: Abrogés par le ch. I de la LF du 20 mars 2008, avec effet au 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
-[^137]: Abrogé par le ch. I de la LF du 20 mars 1975, avec effet au 1er août 1975 (RO 1975 1220; FF 1973 I 1303).
-[^138]: Abrogé par le ch. I de la LF du 20 mars 2008, avec effet au 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
-[^139]: Introduit par le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er août 2022 (RO 2022 385; FF 2020 5875).
-[^140]: [RS 4 449]
-[^141]: ACF du 4 mars 1952
+[^135]: Nouvelle teneur selon l’annexe ch. II 5 de la loi sur la poste du 17 déc. 2010, en vigueur depuis le 1er oct. 2012 (RO 2012 4993; FF 2009 4649).
+[^136]: RS 312.0
+[^137]: RS 360
+[^138]: Nouvelle teneur selon le ch. I de la LF du 20 mars 2008, en vigueur depuis le 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
+[^139]: Abrogés par le ch. I de la LF du 20 mars 2008, avec effet au 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
+[^140]: Abrogé par le ch. I de la LF du 20 mars 1975, avec effet au 1er août 1975 (RO 1975 1220; FF 1973 I 1303).
+[^141]: Abrogé par le ch. I de la LF du 20 mars 2008, avec effet au 1er juil. 2011 (RO 2009 2623, 2011 2559; FF 2006 8141 8211).
+[^142]: Introduit par le ch. I de la LF du 19 mars 2021, en vigueur depuis le 1er août 2022 (RO 2022 385; FF 2020 5875).
+[^143]: [RS 4 449]
+[^144]: ACF du 4 mars 1952
