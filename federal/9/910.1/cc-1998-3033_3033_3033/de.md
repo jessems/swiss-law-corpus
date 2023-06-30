@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033"
 title: "Bundesgesetz vom 29. April 1998 über die Landwirtschaft (Landwirtschaftsgesetz, LwG)"
 short: "LwG"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033/20230101/de/xml/fedlex-data-admin-ch-eli-cc-1998-3033_3033_3033-20230101-de-xml-7.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033/20230701/de/xml/fedlex-data-admin-ch-eli-cc-1998-3033_3033_3033-20230701-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über die Landwirtschaft
 
 (Landwirtschaftsgesetz, LwG)
 
-vom 29. April 1998 (Stand am 1. Januar 2023)
+vom 29. April 1998 (Stand am 1. Juli 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -1894,7 +1894,7 @@ Zur Wiederherstellung des rechtmässigen Zustandes können zusätzlich folgende 
 
 <sup>1</sup> Wer eine geschützte Ursprungsbezeichnung oder eine geschützte geografische Angabe nach Artikel 16 oder eine Klassierung oder Kennzeichnung nach Artikel 63 widerrechtlich verwendet, wird auf Antrag mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft. Bezüglich der Klassierung und Kennzeichnung nach Artikel 63 steht das Antragsrecht auch dem vom Bundesrat nach Artikel 64 Absatz 4 beauftragten sowie den durch die Kantone eingesetzten Kontrollorganen zu.
 
-<sup>2</sup> Wer gewerbsmässig handelt, wird von Amtes wegen verfolgt. Die Strafe ist Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe. Mit der Freiheitsstrafe ist eine Geldstrafe zu verbinden.[^231]
+<sup>2</sup> Wer gewerbsmässig handelt, wird von Amtes wegen verfolgt. Die Strafe ist Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe. …[^231]
 
 ###### Art. 173 Übertretungen
 
@@ -2408,7 +2408,7 @@ Es werden aufgehoben:
 [^228]: SR 251
 [^229]: SR 0.916.026.81
 [^230]: Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6095; BBl 2006 6337).
-[^231]: Dritter Satz eingefügt durch Ziff. I des BG vom 22. März 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
+[^231]: Dritter Satz eingefügt durch Ziff. I des BG vom 22. März 2013 (AS 2013 3463; BBl 2012 2075). Aufgehoben durch Ziff. I 33 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, mit Wirkung seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
 [^232]: Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6095; BBl 2006 6337).
 [^233]: Fassung gemäss Ziff. I des BG vom 22. März 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
 [^234]: Eingefügt durch Ziff. I des BG vom 22. März 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3463 3863; BBl 2012 2075).

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033"
 title: "Legge federale del 29 aprile 1998 sull'agricoltura (Legge sull'agricoltura, LAgr)"
 short: "LAgr"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033/20230101/it/xml/fedlex-data-admin-ch-eli-cc-1998-3033_3033_3033-20230101-it-xml-7.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033/20230701/it/xml/fedlex-data-admin-ch-eli-cc-1998-3033_3033_3033-20230701-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sull’agricoltura
 
 (Legge sull’agricoltura, LAgr)
 
-del 29 aprile 1998 (Stato 1° gennaio 2023)
+del 29 aprile 1998 (Stato 1° luglio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -1892,7 +1892,7 @@ Al fine di ripristinare la situazione legale possono inoltre essere prese le mis
 
 <sup>1</sup> Chiunque usa illecitamente una denominazione d’origine protetta o un’indicazione geografica protetta secondo l’articolo 16 oppure una classificazione o designazione secondo l’articolo 63 è punito a querela di parte con una pena detentiva sino a un anno o con una pena pecuniaria. In materia di classificazione e designazione secondo l’articolo 63, il diritto di querela spetta anche all’organo di controllo designato dal Consiglio federale secondo l’articolo 64 capoverso 4 e agli organi di controllo istituiti dai Cantoni.
 
-<sup>2</sup> Chi agisce per mestiere è perseguito d’ufficio. È punito con una pena detentiva sino a cinque anni o con una pena pecuniaria. Con la pena detentiva è cumulata una pena pecuniaria.[^230]
+<sup>2</sup> Chi agisce per mestiere è perseguito d’ufficio. È punito con una pena detentiva sino a cinque anni o con una pena pecuniaria. ...[^230]
 
 ###### Art. 173 Contravvenzioni
 
@@ -2405,7 +2405,7 @@ Sono abrogati:
 [^227]: RS 251
 [^228]: RS 0.916.026.81
 [^229]: Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° gen. 2008 (RU 2007 6095; FF 2006 5815).
-[^230]: Per. introdotto dal n. I della LF del 22 mar. 2013, in vigore dal 1° gen. 2014 (RU 2013 3463 3863; FF 2012 1757).
+[^230]: Terzo per. introdotto dal n. I della LF del 22 mar. 2013 (RU 2013 3463; FF 2012 1757). Abrogato dal n. I 33 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
 [^231]: Nuovo testo giusta il n. I della LF del 22 giu. 2007, in vigore dal 1° gen. 2008 (RU 2007 6095; FF 2006 5815).
 [^232]: Nuovo testo giusta il n. I della LF del 22 mar. 2013, in vigore dal 1° gen. 2014 (RU 2013 3463 3863; FF 2012 1757).
 [^233]: Introdotta dal n. I della LF del 22 mar. 2013, in vigore dal 1° gen. 2014 (RU 2013 3463 3863; FF 2012 1757).
