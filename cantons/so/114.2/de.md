@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "114.2"
 title: "Informations- und Datenschutzverordnung"
 lang: "de"
-version: "2004-07-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/114.2/versions/3654/show_as_json"
+version: "2023-07-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/114.2/versions/5382/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15873"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Informations- und Datenschutzverordnung
 
 (InfoDV)
 
-Vom 10.12.2001 (Stand 01.07.2004)
+Vom 10.12.2001 (Stand 01.07.2023)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -56,9 +56,9 @@ beschliesst:
 
 ###### § 4 Amtsblatt
 
-<sup>1</sup> Das Amtsblatt des Kantons Solothurn dient als Publikationsorgan für die amtlichen Bekanntmachungen aufgrund einer besonderen Verordnung[^2].
+<sup>1</sup> Das Amtsblatt des Kantons Solothurn dient als Publikationsorgan für die amtlichen Bekanntmachungen aufgrund der Verordnung über die amtlichen Publikationsorgane (Publikationsverordnung, PuV) vom 2. Mai 2023[^2].\*
 
-<sup>2</sup> Die Staatskanzlei kann das Amtsblatt mit Einschluss von Personendaten im Internet veröffentlichen. Personendaten im amtlichen Teil des Amtsblattes müssen spätestens nach einer Woche gelöscht werden.
+<sup>2</sup> …\*
 
 ###### § 5 Akkreditierung von Medienschaffenden
 
@@ -246,17 +246,21 @@ GS 96, 236
 | 10.12.2001 | 01.01.2003 | Erlass | Erstfassung | GS 96, 236 |
 | 21.10.2003 | 01.01.2004 | § 19 Abs. 1 | geändert | - |
 | 06.07.2004 | 01.07.2004 | § 15<sup>bis</sup> | eingefügt | - |
+| 02.05.2023 | 01.07.2023 | § 4 Abs. 1 | geändert | GS 2023, 12 |
+| 02.05.2023 | 01.07.2023 | § 4 Abs. 2 | aufgehoben | GS 2023, 12 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 10.12.2001 | 01.01.2003 | Erstfassung | GS 96, 236 |
+| § 4 Abs. 1 | 02.05.2023 | 01.07.2023 | geändert | GS 2023, 12 |
+| § 4 Abs. 2 | 02.05.2023 | 01.07.2023 | aufgehoben | GS 2023, 12 |
 | § 15<sup>bis</sup> | 06.07.2004 | 01.07.2004 | eingefügt | - |
 | § 19 Abs. 1 | 21.10.2003 | 01.01.2004 | geändert | - |
 
 [^1]: BGS 114.1.
-[^2]: Zur Zeit die Verordnung über die amtlichen Bekanntmachungen vom 23.04.1971, BGS 111.321.
+[^2]: BGS 111.32.
 [^3]: GS 89, 556 (BGS 122.12).
 [^4]: GS 86, 583 (BGS 122.161).
 [^5]: GS 88, 261 (BGS 122.213).
