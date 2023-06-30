@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/703"
 title: "Bundesgesetz vom 1. Oktober 2010 über die Stauanlagen (Stauanlagengesetz, StAG)"
 short: "StAG"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/703/20130101/de/xml/fedlex-data-admin-ch-eli-cc-2012-703-20130101-de-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/703/20230701/de/xml/fedlex-data-admin-ch-eli-cc-2012-703-20230701-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über die Stauanlagen
 
 (Stauanlagengesetz, StAG)
 
-vom 1. Oktober 2010 (Stand am 1. Januar 2013)
+vom 1. Oktober 2010 (Stand am 1. Juli 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -293,12 +293,12 @@ Personen, welche die Verantwortung tragen für Bau oder Betrieb einer Stauanlage
 
 <sup>1</sup>
 
-Mit Freiheitsstrafe bis zu 3 Jahren wird bestraft, wer:
+Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer:[^4]
 
 - a. vorsätzlich eine Stauanlage fehlerhaft, insbesondere unter Ausserachtlassung vorgeschriebener Sicherheitsmassnahmen, erstellt;
 - b. eine Stauanlage, von der er weiss, dass sie erhebliche Sicherheitsmängel aufweist, weiter betreibt.
 
-<sup>2</sup> Die Freiheitsstrafe ist mit einer Geldstrafe zu verbinden.
+<sup>2</sup> …[^5]
 
 <sup>3</sup> Wer fahrlässig handelt, wird mit Freiheitsstrafe bis zu 3 Jahren oder mit Geldstrafe bestraft.
 
@@ -306,7 +306,7 @@ Mit Freiheitsstrafe bis zu 3 Jahren wird bestraft, wer:
 
 <sup>1</sup> Die Strafverfolgung ist Sache des Bundes.
 
-<sup>2</sup> Das Bundesgesetz vom 22. März 1974[^4] über das Verwaltungsstrafrecht findet Anwendung.
+<sup>2</sup> Das Bundesgesetz vom 22. März 1974[^6] über das Verwaltungsstrafrecht findet Anwendung.
 
 <sup>3</sup> Der Bundesrat bezeichnet die verfolgende und urteilende Verwaltungsbehörde.
 
@@ -324,7 +324,7 @@ Der Bundesrat erlässt die Ausführungsbestimmungen.
 
 ###### Art. 34 Aufhebung bisherigen Rechts
 
-Das Bundesgesetz vom 22. Juni 1877[^5] über die Wasserbaupolizei wird aufgehoben.
+Das Bundesgesetz vom 22. Juni 1877[^7] über die Wasserbaupolizei wird aufgehoben.
 
 ###### Art. 35 Referendum und Inkrafttreten
 
@@ -332,11 +332,13 @@ Das Bundesgesetz vom 22. Juni 1877[^5] über die Wasserbaupolizei wird aufgehobe
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Inkrafttreten: 1. Januar 2013[^6]
+Inkrafttreten: 1. Januar 2013[^8]
 
 [^1]: SR 101
 [^2]: BBl 2006 6037
 [^3]: SR 220
-[^4]: SR 313.0
-[^5]: [BS 4 931; AS 1953 950, 1973 1462, 1993 234 Art. 18 Ziff. 2]
-[^6]: BRB vom 17. Okt. 2012
+[^4]: Fassung gemäss Ziff. I 20 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^5]: Aufgehoben durch Ziff. I 20 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, mit Wirkung seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^6]: SR 313.0
+[^7]: [BS 4 931; AS 1953 950; 1973 1462; 1993 234 Art. 18 Ziff. 2]
+[^8]: BRB vom 17. Okt. 2012

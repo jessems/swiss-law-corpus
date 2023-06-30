@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/703"
 title: "Loi fédérale du 1<sup>er</sup> octobre 2010 sur les ouvrages d'accumulation (LOA)"
 short: "LOA"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/703/20130101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-703-20130101-fr-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/703/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-2012-703-20230701-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur les ouvrages d’accumulation
 
 (LOA)
 
-du 1<sup>er</sup> octobre 2010 (Etat le 1<sup>er</sup> janvier 2013)
+du 1<sup>er</sup> octobre 2010 (État le 1<sup>er</sup> juillet 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -293,12 +293,12 @@ Les personnes responsables de la construction ou de l’exploitation d’un ouvr
 
 <sup>1</sup>
 
-Est puni d’une peine privative de liberté jusqu’à trois ans au plus quiconque:
+Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque:[^4]
 
 - a. construit intentionnellement un ouvrage d’accumulation qui présente des défauts, en particulier en ne tenant pas compte des mesures de sécurité prescrites;
 - b. continue à exploiter un ouvrage d’accumulation en sachant qu’il présente des défauts de sécurité importants.
 
-<sup>2</sup> La peine privative de liberté doit être assortie d’une peine pécuniaire.
+<sup>2</sup> ...[^5]
 
 <sup>3</sup> Quiconque agit par négligence est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
@@ -306,7 +306,7 @@ Est puni d’une peine privative de liberté jusqu’à trois ans au plus quicon
 
 <sup>1</sup> Les poursuites pénales incombent à la Confédération.
 
-<sup>2</sup> La loi fédérale du 22 mars 1974 sur le droit pénal administratif[^4] est applicable.
+<sup>2</sup> La loi fédérale du 22 mars 1974 sur le droit pénal administratif[^6] est applicable.
 
 <sup>3</sup> Le Conseil fédéral désigne l’autorité administrative de poursuite et de jugement.
 
@@ -324,7 +324,7 @@ Le Conseil fédéral édicte les dispositions d’exécution.
 
 ###### Art. 34 Abrogation du droit en vigueur
 
-La loi fédérale du 22 juin 1877 sur la police des eaux[^5] est abrogée.
+La loi fédérale du 22 juin 1877 sur la police des eaux[^7] est abrogée.
 
 ###### Art. 35 Référendum et entrée en vigueur
 
@@ -332,11 +332,13 @@ La loi fédérale du 22 juin 1877 sur la police des eaux[^5] est abrogée.
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2013[^6]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2013[^8]
 
 [^1]: RS 101
 [^2]: FF 2006 5761
 [^3]: RS 220
-[^4]: RS 313.0
-[^5]: [RS 4 971; RO 1953 970, 1973 1462, 1993 234 art. 18 ch. 2]
-[^6]: ACF du 17 oct. 2012
+[^4]: Nouvelle teneur selon le ch. I 20 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^5]: Abrogé par le ch. I 20 de la LF du 17 déc. 2021 sur l’harmonisation des peines, avec effet au 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^6]: RS 313.0
+[^7]: [RS 4 971; RO 1953 970, 1973 1462, 1993 234 art. 18 ch. 2]
+[^8]: ACF du 17 oct. 2012

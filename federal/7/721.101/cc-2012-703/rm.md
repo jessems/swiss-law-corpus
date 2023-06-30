@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/703"
 title: "Lescha federala dal 1. d'october 2010 davart ils implants d'accumulaziun (Lescha davart ils implants d'accumulaziun, LIA)"
 short: "LIA"
 lang: "rm"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/703/20130101/rm/xml/fedlex-data-admin-ch-eli-cc-2012-703-20130101-rm-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/703/20230701/rm/xml/fedlex-data-admin-ch-eli-cc-2012-703-20230701-rm-xml-3.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha federala<br>davart ils implants d’accumulaziun
 
 (Lescha davart ils implants d’accumulaziun, LIA)
 
-dal 1. d’october 2010 (Versiun dal 1. da schaner 2013)
+dal 1. d’october 2010 (versiun dal 1. da fanadur 2023)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -26,7 +26,7 @@ sa basond sin l’artitgel 76 alinea 3 da la Constituziun federala[^1],<br>suent
 
 concluda:
 
-# 1. chapitel: Disposiziuns generalas
+# 1. chapitel Disposiziuns generalas
 
 ###### Art. 1 Object
 
@@ -67,9 +67,9 @@ Gronds implants d’accumulaziun èn tals:
 
 <sup>2</sup> El po divergiar da las disposiziuns en leschas federalas u en contracts internaziunals davart il dretg applitgabel e davart la dretgira cumpetenta.
 
-# 2. chapitel: Segirezza dals implants d’accumulaziun
+# 2. chapitel Segirezza dals implants d’accumulaziun
 
-## 1. secziun: Construcziun e manaschi
+## 1. secziun Construcziun e manaschi
 
 ###### Art. 5 Princips
 
@@ -136,7 +136,7 @@ El sto:
 
 Avant ch’ina autoritad decida davart la construcziun u la midada d’in edifizi u d’in stabiliment, che pudess avair in dischavantatg per la segirezza d’in implant d’accumulaziun existent, taidla ella l’autoritad da surveglianza.
 
-## 2. secziun: Concept per cas d’urgenza
+## 2. secziun Concept per cas d’urgenza
 
 ###### Art. 10 Mesiras per il cas d’urgenza
 
@@ -158,7 +158,7 @@ Avant ch’ina autoritad decida davart la construcziun u la midada d’in edifiz
 
 <sup>2</sup> En cas d’ina smanatscha militara po il post designà dal Cussegl federal prender mesiras spezialas.
 
-# 3. chapitel: Responsabladad
+# 3. chapitel Responsabladad
 
 ###### Art. 13 Excepziun dal champ d’applicaziun
 
@@ -231,7 +231,7 @@ Sch’igl è resultada ina situaziun d’urgenza pervia d’in donn grond, è il
 
 Ils custs da las mesiras che las autoritads cumpetentas prendan per cumbatter u per reducir in privel imminent, pon vegnir adossads al gestiunari ed al proprietari.
 
-# 4. chapitel: Surveglianza e protecziun giuridica
+# 4. chapitel Surveglianza e protecziun giuridica
 
 ###### Art. 22 Surveglianza tras la Confederaziun
 
@@ -289,26 +289,26 @@ Las persunas ch’èn responsablas per la construcziun u per il manaschi d’in 
 
 <sup>3</sup> Las instanzas chantunalas communitgeschan immediatamain e gratuitamain lur disposiziuns contestablas a l’autoritad da surveglianza.
 
-# 5. chapitel: Disposiziuns penalas ed elavuraziun da datas
+# 5. chapitel Disposiziuns penalas ed elavuraziun da datas
 
 ###### Art. 30 Violaziun da prescripziuns da segirezza
 
 <sup>1</sup>
 
-Cun in chasti da detenziun da fin 3 onns vegn chastià tgi che:
+Cun in chasti da detenziun da fin 3 onns u cun in chasti pecuniar vegn chastià, tgi che:[^4]
 
 - a. construescha intenziunadamain in implant d’accumulaziun cun sbagls, particularmain senza resguardar las mesiras da segirezza prescrittas;
 - b. maina vinavant in implant d’accumulaziun savend che tal ha mancanzas da segirezza considerablas.
 
-<sup>2</sup> Il chasti da detenziun sto vegnir collià cun in chasti pecuniar.
+<sup>2</sup> ...[^5]
 
-<sup>3</sup> Tgi che agescha per negligientscha, vegn chastià cun in chasti da detenziun fin a 3 onns u cun in chasti pecuniar.
+<sup>3</sup> Tgi che agescha per negligientscha, vegn chastià cun in chasti da detenziun da fin 3 onns u cun in chasti pecuniar.
 
 ###### Art. 31 Persecuziun penala
 
 <sup>1</sup> La persecuziun penala è chaussa da la Confederaziun.
 
-<sup>2</sup> La Lescha federala dals 22 da mars 1974[^4] davart il dretg penal administrativ è applitgabla.
+<sup>2</sup> La Lescha federala dals 22 da mars 1974[^6] davart il dretg penal administrativ è applitgabla.
 
 <sup>3</sup> Il Cussegl federal designescha l’autoritad administrativa da persecuziun e da giudicament.
 
@@ -318,7 +318,7 @@ Cun in chasti da detenziun da fin 3 onns vegn chastià tgi che:
 
 <sup>2</sup> Els pon tegnair en salv questas datas en furma electronica. Els pon barattar las datas tranter els, sche quai è necessari per l’execuziun unitara da questa lescha.
 
-# 6. chapitel: Disposiziuns finalas
+# 6. chapitel Disposiziuns finalas
 
 ###### Art. 33 Execuziun
 
@@ -326,7 +326,7 @@ Il Cussegl federal decretescha las disposiziuns executivas.
 
 ###### Art. 34 Aboliziun dal dretg vertent
 
-La Lescha federala dals 22 da zercladur 1877[^5] davart la polizia da las auas vegn abolida.
+La Lescha federala dals 22 da zercladur 1877[^7] davart la polizia da las auas vegn abolida.
 
 ###### Art. 35 Referendum ed entrada en vigur
 
@@ -334,11 +334,13 @@ La Lescha federala dals 22 da zercladur 1877[^5] davart la polizia da las auas v
 
 <sup>2</sup> Il Cussegl federal fixescha l’entrada en vigur.
 
-Entrada en vigur: 1. da schaner 2013[^6]
+Entrada en vigur: 1. da schaner 2013[^8]
 
 [^1]: SR 101
 [^2]: BBl 2006 6037
 [^3]: SR 220
-[^4]: SR 313.0
-[^5]: [BS 4 931; AS 1953 950, 1973 1462, 1993 234 art. 18 cifra 2]
-[^6]: COCF dals 17 d’oct. 2012.
+[^4]: Versiun tenor la cifra I 20 da la LF dals 17 da dec. 2021 davart l’armonisaziun dal rom penal, en vigur dapi il 1. da fan. 2023 (AS 2023 259; BBl 2018 2827).
+[^5]: Abolì tras la cifra I 20 da la LF dals 17 da dec. 2021 davart l’armonisaziun dal rom penal, cun effect dapi il 1. da fan. 2023 (AS 2023 259; BBl 2018 2827).
+[^6]: SR 313.0
+[^7]: [BS 4 931; AS 1953 950; 1973 1462; 1993 234 art. 18 cifra 2]
+[^8]: COCF dals 17 d’oct. 2012.
