@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/794_794_794"
 title: "Legge federale del 13 dicembre 1996 sul materiale bellico (LMB)"
 short: "LMB"
 lang: "it"
-version: "2022-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/794_794_794/20220501/it/xml/fedlex-data-admin-ch-eli-cc-1998-794_794_794-20220501-it-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/794_794_794/20230701/it/xml/fedlex-data-admin-ch-eli-cc-1998-794_794_794-20230701-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Legge federale<br>sul materiale bellico
 
 (LMB)
 
-del 13 dicembre 1996 (Stato 1° maggio 2022)
+del 13 dicembre 1996 (Stato 1° luglio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visti gli articoli 54 capoverso 1, 107 capoverso 2 e 123 della Costituzione federale[^1],[^2]<br>vista la competenza della Confederazione in materia di affari esteri[^3];[^4] <br>visto il messaggio del Consiglio federale del 15 febbraio 1995[^5],
+visti gli articoli 54 capoverso 1 e 107 capoverso 2 della Costituzione federale[^1];[^2]<br>visto il messaggio del Consiglio federale del 15 febbraio 1995[^3],
 
 decreta:
 
@@ -40,13 +40,13 @@ Sono sottoposte ad autorizzazione della Confederazione:
 - d. l’importazione, l’esportazione e il transito di materiale bellico;
 - e. il trasferimento di beni immateriali, «know how» compreso, e il conferimento di diritti sugli stessi beni, in quanto essi concernano materiale bellico e siano acquisiti da persone fisiche o giuridiche con domicilio o sede all’estero.
 
-###### Art. 3[^6] Rapporto con altre leggi
+###### Art. 3[^4] Rapporto con altre leggi
 
 Sono fatte salve la legislazione doganale, le prescrizioni relative ai pagamenti e gli altri atti normativi in materia di commercio estero.
 
 ###### Art. 4 Applicazione alle aziende d’armamento della Confederazione
 
-Le disposizioni relative all’autorizzazione di principio (art. 9–11) non si applicano alle aziende d’armamento della Confederazione.[^7] Le disposizioni relative alla mediazione (art. 15 e 16), all’importazione e all’esportazione (art. 17–19) e al trasferimento di beni immateriali o al conferimento di diritti sugli stessi beni (art. 20 e 21) non si applicano alle aziende d’armamento della Confederazione, qualora le loro operazioni siano in relazione con le acquisizioni di materiale bellico per l’esercito svizzero.
+Le disposizioni relative all’autorizzazione di principio (art. 9–11) non si applicano alle aziende d’armamento della Confederazione.[^5] Le disposizioni relative alla mediazione (art. 15 e 16), all’importazione e all’esportazione (art. 17–19) e al trasferimento di beni immateriali o al conferimento di diritti sugli stessi beni (art. 20 e 21) non si applicano alle aziende d’armamento della Confederazione, qualora le loro operazioni siano in relazione con le acquisizioni di materiale bellico per l’esercito svizzero.
 
 ###### Art. 5 Definizione di materiale bellico
 
@@ -74,7 +74,7 @@ Per mediazione s’intendono:
 - a. le attività intese a creare le condizioni necessarie alla conclusione di contratti che vertono sulla fabbricazione, l’offerta, l’acquisto o il trasferimento di materiale bellico, il trasferimento di beni immateriali, «know how» compreso, o il conferimento di diritti sugli stessi beni in quanto concernano materiale bellico;
 - b. la conclusione di siffatti contratti, qualora le prestazioni siano fornite da terzi.
 
-# Capitolo 2: Materiale bellico vietato[^8]
+# Capitolo 2: Materiale bellico vietato[^6]
 
 ###### Art. 7 Armi atomiche, biologiche e chimiche
 
@@ -82,7 +82,7 @@ Per mediazione s’intendono:
 
 È vietato:
 
-- a. sviluppare, fabbricare, procurare, acquistare, fornire ad altri[^9], importare, esportare, far transitare, depositare armi atomiche, biologiche o chimiche (armi ABC) o disporne in altro modo;
+- a. sviluppare, fabbricare, procurare, acquistare, fornire ad altri[^7], importare, esportare, far transitare, depositare armi atomiche, biologiche o chimiche (armi ABC) o disporne in altro modo;
 - b. indurre altri a commettere uno degli atti di cui alla lettera a;
 - c. favorire la commissione di uno degli atti di cui alla lettera a.
 
@@ -108,15 +108,15 @@ Il divieto s’applica anche agli atti commessi all’estero, indipendentemente 
 
 - a. sviluppare, fabbricare, procurare, acquistare, fornire ad altri, importare, esportare, far transitare, depositare mine antiuomo o disporne in altro modo;
 - b. indurre altri a commettere uno degli atti di cui alla lettera a;
-- c. favorire la commissione di uno degli atti di cui alla lettera a.[^10]
+- c. favorire la commissione di uno degli atti di cui alla lettera a.[^8]
 
-<sup>2</sup> È permesso conservare o trasferire un numero limitato di mine antiuomo per lo sviluppo di tecniche di rilevazione, rimozione o distruzione delle mine antiuomo e per la formazione a tali tecniche. Il numero di queste mine non deve tuttavia eccedere il minimo assolutamente necessario ai fini summenzionati.[^11]
+<sup>2</sup> È permesso conservare o trasferire un numero limitato di mine antiuomo per lo sviluppo di tecniche di rilevazione, rimozione o distruzione delle mine antiuomo e per la formazione a tali tecniche. Il numero di queste mine non deve tuttavia eccedere il minimo assolutamente necessario ai fini summenzionati.[^9]
 
-<sup>3</sup> Per mine antiuomo si intendono gli ordigni esplosivi posti sopra o sotto il suolo od altra superficie o nelle vicinanze, e appositamente concepiti o modificati per esplodere in presenza, vicinanza o a contatto di una o più persone, in modo da metterle fuori combattimento, ferirle o ucciderle. Le mine concepite per esplodere per effetto della presenza, della vicinanza o del contatto di un veicolo e non di una persona e munite di dispositivi antimanipolazione non sono considerate mine antiuomo a causa della presenza di tale dispositivo.[^12]
+<sup>3</sup> Per mine antiuomo si intendono gli ordigni esplosivi posti sopra o sotto il suolo od altra superficie o nelle vicinanze, e appositamente concepiti o modificati per esplodere in presenza, vicinanza o a contatto di una o più persone, in modo da metterle fuori combattimento, ferirle o ucciderle. Le mine concepite per esplodere per effetto della presenza, della vicinanza o del contatto di un veicolo e non di una persona e munite di dispositivi antimanipolazione non sono considerate mine antiuomo a causa della presenza di tale dispositivo.[^10]
 
-<sup>4</sup> Per «dispositivo antimanipolazione» si intende un dispositivo destinato a proteggere una mina e che ne fa parte, è collegato o è fissato ad essa o è posto sotto di essa, ed è attivato in caso di tentativo di manipolazione o di altra alterazione intenzionale della mina.[^13]
+<sup>4</sup> Per «dispositivo antimanipolazione» si intende un dispositivo destinato a proteggere una mina e che ne fa parte, è collegato o è fissato ad essa o è posto sotto di essa, ed è attivato in caso di tentativo di manipolazione o di altra alterazione intenzionale della mina.[^11]
 
-###### Art. 8a[^14] Munizioni a grappolo
+###### Art. 8a[^12] Munizioni a grappolo
 
 <sup>1</sup>
 
@@ -130,13 +130,13 @@ Il divieto s’applica anche agli atti commessi all’estero, indipendentemente 
 
 <sup>3</sup> È permesso conservare, acquistare o trasferire un numero limitato di munizioni a grappolo per lo sviluppo di tecniche di rilevazione, rimozione o distruzione delle munizioni a grappolo, per la formazione a tali tecniche e per lo sviluppo di contromisure relative alle munizioni a grappolo. Il numero di queste munizioni non deve tuttavia eccedere il minimo assolutamente necessario ai fini summenzionati.
 
-###### Art. 8b[^15] Divieto del finanziamento diretto
+###### Art. 8b[^13] Divieto del finanziamento diretto
 
 <sup>1</sup> È vietato il finanziamento diretto dello sviluppo, della fabbricazione o dell’acquisto di materiale bellico vietato.
 
 <sup>2</sup> Per finanziamento diretto ai sensi della presente legge s’intende la concessione diretta di crediti, mutui, donazioni o vantaggi finanziari comparabili ai fini del pagamento o dell’anticipazione di spese e oneri connessi con lo sviluppo, la fabbricazione o l’acquisto di materiale bellico vietato.
 
-###### Art. 8c[^16] Divieto del finanziamento indiretto
+###### Art. 8c[^14] Divieto del finanziamento indiretto
 
 <sup>1</sup> È vietato il finanziamento indiretto dello sviluppo, della fabbricazione o dell’acquisto di materiale bellico vietato, se volto a eludere il divieto del finanziamento diretto.
 
@@ -156,7 +156,7 @@ Per finanziamento indiretto ai sensi della presente legge s’intende:
 È tenuto a munirsi di un’autorizzazione di principio chiunque, su territorio svizzero, intenda:
 
 - a. fabbricare materiale bellico;
-- b.[^17] commerciare materiale bellico per conto proprio o per conto di terzi o procurarne a titolo di mediatore professionale a destinatari all’estero, indipendentemente dal luogo in cui si trova il materiale bellico.
+- b.[^15] commerciare materiale bellico per conto proprio o per conto di terzi o procurarne a titolo di mediatore professionale a destinatari all’estero, indipendentemente dal luogo in cui si trova il materiale bellico.
 
 <sup>2</sup>
 
@@ -164,8 +164,8 @@ Non necessita di un’autorizzazione di principio chi:
 
 - a. rifornisce in qualità di sottofornitore ditte in Svizzera che dispongono di un’autorizzazione di principio;
 - b. esegue ordinazioni della Confederazione per materiale bellico destinato all’esercito svizzero;
-- c.[^18] fabbrica, commercia o procura a titolo di mediatore professionale a destinatari all’estero armi da fuoco secondo la legislazione sulle armi, relative parti, accessori, munizioni o elementi di munizioni e, a tale scopo, dispone di una patente di commercio di armi conformemente alla legislazione sulle armi;
-- d. fabbrica o commercia in Svizzera esplosivi, pezzi pirotecnici o polvere da fuoco, che sono contemplati dalla legislazione sugli esplosivi, e, a tale scopo, dispone di un’autorizzazione secondo la legislazione sugli esplosivi.[^19]
+- c.[^16] fabbrica, commercia o procura a titolo di mediatore professionale a destinatari all’estero armi da fuoco secondo la legislazione sulle armi, relative parti, accessori, munizioni o elementi di munizioni e, a tale scopo, dispone di una patente di commercio di armi conformemente alla legislazione sulle armi;
+- d. fabbrica o commercia in Svizzera esplosivi, pezzi pirotecnici o polvere da fuoco, che sono contemplati dalla legislazione sugli esplosivi, e, a tale scopo, dispone di un’autorizzazione secondo la legislazione sugli esplosivi.[^17]
 
 ###### Art. 10 Condizioni
 
@@ -194,27 +194,27 @@ L’autorizzazione di principio è rilasciata a persone fisiche o giuridiche:
 
 Per le attività sottoposte ad autorizzazione conformemente alla presente legge si distingue tra le seguenti autorizzazioni specifiche:
 
-- a.[^20] ...
+- a.[^18] ...
 - b. autorizzazione di mediazione;
 - c. autorizzazione d’importazione;
 - d. autorizzazione d’esportazione;
 - e. autorizzazione di transito;
 - f. autorizzazione per la stipulazione di contratti relativi al trasferimento di beni immateriali, «know how» compreso, o il conferimento di diritti sugli stessi beni;
-- g.[^21] autorizzazione di commercio.
+- g.[^19] autorizzazione di commercio.
 
 ## Sezione 2: ...
 
-###### Art. 13 e 14[^22]
+###### Art. 13 e 14[^20]
 
 ## Sezione 3: Autorizzazione per attività di mediazione
 
 ###### Art. 15 Oggetto
 
-<sup>1</sup> Chiunque, su territorio svizzero, intenda procurare materiale bellico per un destinatario all’estero, senza gestire una propria officina di produzione di materiale bellico in Svizzera, deve essere titolare di un’autorizzazione di principio secondo l’articolo 9 e di un’autorizzazione specifica[^23] per ogni singolo caso.
+<sup>1</sup> Chiunque, su territorio svizzero, intenda procurare materiale bellico per un destinatario all’estero, senza gestire una propria officina di produzione di materiale bellico in Svizzera, deve essere titolare di un’autorizzazione di principio secondo l’articolo 9 e di un’autorizzazione specifica[^21] per ogni singolo caso.
 
 <sup>2</sup> Il Consiglio federale può prevedere eccezioni per determinati Paesi.
 
-<sup>3</sup> Chiunque, a titolo di mediatore professionale, procura a destinatari all’estero armi da fuoco secondo la legislazione sulle armi, relative parti, accessori, munizioni o elementi di munizioni ottiene un’autorizzazione specifica solo se fornisce la prova che dispone di una corrispondente patente di commercio di armi conformemente alla legislazione sulle armi.[^24]
+<sup>3</sup> Chiunque, a titolo di mediatore professionale, procura a destinatari all’estero armi da fuoco secondo la legislazione sulle armi, relative parti, accessori, munizioni o elementi di munizioni ottiene un’autorizzazione specifica solo se fornisce la prova che dispone di una corrispondente patente di commercio di armi conformemente alla legislazione sulle armi.[^22]
 
 ###### Art. 16 Validità
 
@@ -222,7 +222,7 @@ Per le attività sottoposte ad autorizzazione conformemente alla presente legge 
 
 <sup>2</sup> L’autorizzazione di mediazione può essere sospesa o revocata, qualora circostanze eccezionali lo esigano.
 
-## Sezione 3a:[^25] Patente di commercio
+## Sezione 3a:[^23] Patente di commercio
 
 ###### Art. 16a Oggetto
 
@@ -230,7 +230,7 @@ Per le attività sottoposte ad autorizzazione conformemente alla presente legge 
 
 <sup>2</sup> Il Consiglio federale può prevedere eccezioni per determinati Paesi.
 
-<sup>3</sup> Chi dal territorio svizzero commercia all’estero in armi da fuoco, relative parti, accessori, munizioni o elementi di munizioni secondo la legislazione sulle armi ottiene l’autorizzazione specifica solo se fornisce la prova che dispone di una patente di commercio di armi conformemente alla legislazione sulle armi.[^26]
+<sup>3</sup> Chi dal territorio svizzero commercia all’estero in armi da fuoco, relative parti, accessori, munizioni o elementi di munizioni secondo la legislazione sulle armi ottiene l’autorizzazione specifica solo se fornisce la prova che dispone di una patente di commercio di armi conformemente alla legislazione sulle armi.[^24]
 
 ###### Art. 16b Validità
 
@@ -244,21 +244,21 @@ Per le attività sottoposte ad autorizzazione conformemente alla presente legge 
 
 <sup>1</sup> L’importazione, l’esportazione e il transito di materiale bellico necessitano di un’autorizzazione della Confederazione.
 
-<sup>2</sup> È richiesta un’autorizzazione di transito anche per le forniture a depositi doganali e depositi franchi doganali svizzeri nonché per le forniture da siffatti depositi verso l’estero.[^27]
+<sup>2</sup> È richiesta un’autorizzazione di transito anche per le forniture a depositi doganali e depositi franchi doganali svizzeri nonché per le forniture da siffatti depositi verso l’estero.[^25]
 
 <sup>3</sup> Il Consiglio federale disciplina il regime dell’autorizzazione e la procedura relativa al transito di materiale bellico nello spazio aereo.
 
-<sup>3bis</sup> Esso può prevedere per l’esportazione e il transito da o verso determinati Paesi procedure agevolate per l’ottenimento dell’autorizzazione o eccezioni all’obbligo dell’autorizzazione.[^28]
+<sup>3bis</sup> Esso può prevedere per l’esportazione e il transito da o verso determinati Paesi procedure agevolate per l’ottenimento dell’autorizzazione o eccezioni all’obbligo dell’autorizzazione.[^26]
 
-<sup>3ter</sup> Esso può prevedere per le importazioni di componenti, assemblaggi o parti staccate procedure d’autorizzazione agevolate.[^29]
+<sup>3ter</sup> Esso può prevedere per le importazioni di componenti, assemblaggi o parti staccate procedure d’autorizzazione agevolate.[^27]
 
 <sup>4</sup>
 
 Non è richiesta l’autorizzazione d’importazione conformemente alla presente legge per:
 
 - a. l’importazione di materiale bellico destinato alla Confederazione;
-- b.[^30] l’introduzione sul territorio svizzero di armi da fuoco, relative parti, accessori, munizioni o elementi di munizioni secondo la legislazione sulle armi;
-- c. l’importazione di esplosivi, pezzi pirotecnici o polvere da fuoco.[^31]
+- b.[^28] l’introduzione sul territorio svizzero di armi da fuoco, relative parti, accessori, munizioni o elementi di munizioni secondo la legislazione sulle armi;
+- c. l’importazione di esplosivi, pezzi pirotecnici o polvere da fuoco.[^29]
 
 ###### Art. 18 Dichiarazioni di non riesportazione; deroghe
 
@@ -299,7 +299,7 @@ L’autorizzazione è negata qualora l’acquirente abbia il proprio domicilio o
 
 La fabbricazione, le attività di mediazione, l’esportazione e il transito di materiale bellico per destinatari all’estero sono permessi se non violano il diritto internazionale pubblico, non ledono i principi della politica estera svizzera e gli impegni internazionali da essa contratti.
 
-###### Art. 22a[^32] Criteri per l’autorizzazione di affari con l’estero
+###### Art. 22a[^30] Criteri per l’autorizzazione di affari con l’estero
 
 <sup>1</sup>
 
@@ -307,7 +307,7 @@ Nella valutazione di una domanda per l’autorizzazione di affari con l’estero
 
 - a. il mantenimento della pace, della sicurezza internazionale e della stabilità regionale;
 - b. la situazione all’interno del Paese destinatario; occorre tener conto in particolare del rispetto dei diritti dell’uomo e della rinuncia all’impiego di bambini-soldato;
-- c. le iniziative della Svizzera nell’ambito della cooperazione allo sviluppo; occorre tener conto in particolare dell’eventualità che il Paese destinatario figuri tra i Paesi meno sviluppati nell’elenco in vigore dei Paesi beneficiari dell’aiuto pubblico allo sviluppo stilato dal Comitato d’aiuto allo sviluppo dell’Organizzazione per la cooperazione e lo sviluppo economico (OCSE)[^33];
+- c. le iniziative della Svizzera nell’ambito della cooperazione allo sviluppo; occorre tener conto in particolare dell’eventualità che il Paese destinatario figuri tra i Paesi meno sviluppati nell’elenco in vigore dei Paesi beneficiari dell’aiuto pubblico allo sviluppo stilato dal Comitato d’aiuto allo sviluppo dell’Organizzazione per la cooperazione e lo sviluppo economico (OCSE)[^31];
 - d. il comportamento del Paese destinatario nei confronti della comunità internazionale, in particolare in relazione all’osservanza del diritto internazionale;
 - e. la posizione dei Paesi che partecipano con la Svizzera a regimi internazionali di controllo delle esportazioni.
 
@@ -334,9 +334,9 @@ L’importazione di materiale bellico è permessa se non viola il diritto intern
 
 ## Sezione 7: Embargo
 
-###### Art. 25[^34]
+###### Art. 25[^32]
 
-L’autorizzazione è esclusa se sono state ordinate misure coercitive conformemente alla legge sugli embarghi del 22 marzo 2002[^35].
+L’autorizzazione è esclusa se sono state ordinate misure coercitive conformemente alla legge sugli embarghi del 22 marzo 2002[^33].
 
 # Capitolo 5: Controlli, procedure, emolumenti
 
@@ -352,7 +352,7 @@ I titolari di un’autorizzazione giusta la presente legge e i titolari e il per
 
 <sup>1</sup> Gli organi di controllo sono autorizzati ad accedere, durante le ore normali di lavoro e senza preavviso, nei locali commerciali delle persone tenute a fornire informazioni, a ispezionarli e a prendere atto dei documenti utili. Sequestrano il materiale a carico. Sono fatte salve le prescrizioni più severe che si applicano se vi è sospetto di infrazioni.
 
-<sup>2</sup> Se necessario, per i controlli possono farsi assistere dalle polizie cantonali e comunali, dagli organi inquirenti dell’Ufficio federale della dogana e della sicurezza dei confini, come pure dal Servizio delle attività informative della Confederazione.[^36]
+<sup>2</sup> Se necessario, per i controlli possono farsi assistere dalle polizie cantonali e comunali, dagli organi inquirenti dell’Ufficio federale della dogana e della sicurezza dei confini, come pure dal Servizio delle attività informative della Confederazione.[^34]
 
 <sup>3</sup> Gli organi di controllo possono, nel quadro degli obiettivi della presente legge, trattare dati personali. Tra i dati personali degni di particolare protezione, possono essere trattati soltanto quelli concernenti procedimenti e sanzioni amministrativi o penali. Possono essere trattati ulteriori dati personali degni di particolare protezione, se indispensabili per la trattazione del singolo caso.
 
@@ -362,15 +362,15 @@ I titolari di un’autorizzazione giusta la presente legge e i titolari e il per
 
 <sup>1</sup> Il Consiglio federale designa gli organi competenti e disciplina i dettagli della procedura. Il controllo alla frontiera è di competenza degli organi doganali.
 
-<sup>2</sup> Decide in merito a domande che pongono una questione di principio o di portata politica. Per il resto valgono le disposizioni della legge del 23 dicembre 1968[^37] sulla procedura amministrativa.
+<sup>2</sup> Decide in merito a domande che pongono una questione di principio o di portata politica. Per il resto valgono le disposizioni della legge del 23 dicembre 1968[^35] sulla procedura amministrativa.
 
-<sup>3</sup> La procedura di ricorso contro decisioni fondate sulla presente legge è retta dalle disposizioni generali della procedura amministrativa federale.[^38]
+<sup>3</sup> La procedura di ricorso contro decisioni fondate sulla presente legge è retta dalle disposizioni generali della procedura amministrativa federale.[^36]
 
 ###### Art. 30 Ufficio centrale
 
 <sup>1</sup> Il Consiglio federale designa un Ufficio centrale per la repressione delle attività illegali concernenti materiale bellico.
 
-<sup>2</sup> L’Ufficio centrale collabora all’esecuzione della presente legge e alla prevenzione dei reati e notifica alle autorità di perseguimento penale competenti le infrazioni alle disposizioni della presente legge. Esso è autorizzato a trattare dati personali, compresi i dati personali degni di particolare protezione e i profili della personalità, nella misura e per il periodo richiesti dal suo mandato.[^39]
+<sup>2</sup> L’Ufficio centrale collabora all’esecuzione della presente legge e alla prevenzione dei reati e notifica alle autorità di perseguimento penale competenti le infrazioni alle disposizioni della presente legge. Esso è autorizzato a trattare dati personali, compresi i dati personali degni di particolare protezione e i profili della personalità, nella misura e per il periodo richiesti dal suo mandato.[^37]
 
 ###### Art. 31 Emolumenti
 
@@ -390,16 +390,16 @@ Chiunque, intenzionalmente:
 
 - a. senza autorizzazione o contravvenendo alle condizioni o oneri stabiliti nell’autorizzazione fabbrica, importa, fa transitare, esporta, commercia o procura materiale bellico, oppure stipula contratti per il trasferimento di beni immateriali, «know how» compreso, che concernono materiale bellico o per il conferimento di diritti sugli stessi beni;
 - b. in una domanda fornisce indicazioni inesatte o incomplete, determinanti per il rilascio dell’autorizzazione, oppure fa uso di una siffatta domanda allestita da un terzo;
-- c.[^40] omette di notificare o non notifica correttamente materiale bellico destinato all’importazione, all’esportazione o al transito;
+- c.[^38] omette di notificare o non notifica correttamente materiale bellico destinato all’importazione, all’esportazione o al transito;
 - d. fornisce, trasferisce o procura materiale bellico a un destinatario o a un luogo di destinazione diverso da quello menzionato nell’autorizzazione;
 - e. trasferisce beni immateriali, «know how» compreso, o conferisce diritti sugli stessi beni a un destinatario o a un luogo di destinazione diverso da quello menzionato nell’autorizzazione;
 - f. partecipa al finanziamento di un traffico illecito di materiale bellico o svolge attività di mediazione per il finanziamento di un tale traffico
 
-è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^41]
+è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^39]
 
-<sup>2</sup> Nei casi gravi, la pena è una pena detentiva da uno a dieci anni. Con la pena detentiva può essere cumulata una pena pecuniaria.[^42]
+<sup>2</sup> Nei casi gravi, la pena è una pena detentiva da uno a dieci anni.[^40]
 
-<sup>3</sup> Se l’autore ha agito per negligenza, la pena è una pena pecuniaria sino a 180 aliquote giornaliere.[^43]
+<sup>3</sup> Se l’autore ha agito per negligenza, la pena è una pena pecuniaria.[^41]
 
 <sup>4</sup> Ove si tratti di importazione o di transito non permessi, è parimenti punibile l’infrazione commessa all’estero.
 
@@ -409,15 +409,15 @@ Chiunque, intenzionalmente:
 
 Chiunque, intenzionalmente e senza poter far valere una deroga giusta l’articolo 7 capoverso 2:
 
-- a. sviluppa, fabbrica, procura, acquista, fornisce ad altri[^44], importa, esporta, fa transitare, deposita[^45] armi atomiche, biologiche o chimiche (armi ABC) o ne dispone in altro modo;
-- b. induce altri[^46] a commettere una delle infrazioni definite nella lettera a, oppure
+- a. sviluppa, fabbrica, procura, acquista, fornisce ad altri[^42], importa, esporta, fa transitare, deposita[^43] armi atomiche, biologiche o chimiche (armi ABC) o ne dispone in altro modo;
+- b. induce altri[^44] a commettere una delle infrazioni definite nella lettera a, oppure
 - c. favorisce una delle infrazioni definite nella lettera a,
 
-è punito con una pena detentiva sino a dieci anni o con una pena pecuniaria.[^47]
+è punito con una pena detentiva sino a dieci anni o con una pena pecuniaria.[^45]
 
-<sup>2</sup> Con la pena detentiva può essere cumulata una pena pecuniaria.[^48]
+<sup>2</sup> ...[^46]
 
-<sup>3</sup> Se l’autore ha agito per negligenza, la pena è una pena detentiva sino a un anno o una pena pecuniaria.[^49]
+<sup>3</sup> Se l’autore ha agito per negligenza, la pena è una pena detentiva sino a un anno o una pena pecuniaria.[^47]
 
 <sup>4</sup>
 
@@ -426,7 +426,7 @@ L’infrazione commessa all’estero è punibile, indipendentemente dal diritto 
 - a. viola convenzioni internazionali che vincolano la Svizzera, e
 - b. l’autore è cittadino svizzero o è domiciliato in Svizzera.
 
-<sup>5</sup> L’articolo 7 capoversi 4 e 5 del Codice penale[^50] è applicabile.[^51]
+<sup>5</sup> L’articolo 7 capoversi 4 e 5 del Codice penale[^48] è applicabile.[^49]
 
 ###### Art. 35 Inosservanza del divieto di mine antiuomo
 
@@ -434,17 +434,17 @@ L’infrazione commessa all’estero è punibile, indipendentemente dal diritto 
 
 Chiunque, intenzionalmente e senza poter far valere una deroga secondo l’articolo 8 capoverso 2:
 
-- a. sviluppa, fabbrica, procura, acquista, fornisce ad altri[^52], importa, esporta, fa transitare, deposita mine antiuomo o ne dispone in altro modo;
-- b. induce altri[^53] a commettere una delle infrazioni definite nella lettera a, o
+- a. sviluppa, fabbrica, procura, acquista, fornisce ad altri[^50], importa, esporta, fa transitare, deposita mine antiuomo o ne dispone in altro modo;
+- b. induce altri[^51] a commettere una delle infrazioni definite nella lettera a, o
 - c. favorisce una delle infrazioni definite nella lettera a,
 
-è punito con una pena detentiva sino a dieci anni o con una pena pecuniaria.[^54]
+è punito con una pena detentiva sino a dieci anni o con una pena pecuniaria.[^52]
 
-<sup>2</sup> Con la pena detentiva può essere cumulata una pena pecuniaria.[^55]
+<sup>2</sup> ...[^53]
 
-<sup>3</sup> Se l’autore ha agito per negligenza, la pena è una pena detentiva sino a un anno o una pena pecuniaria.[^56]
+<sup>3</sup> Se l’autore ha agito per negligenza, la pena è una pena detentiva sino a un anno o una pena pecuniaria.[^54]
 
-###### Art. 35a[^57] Inosservanza del divieto di munizioni a grappolo
+###### Art. 35a[^55] Inosservanza del divieto di munizioni a grappolo
 
 <sup>1</sup>
 
@@ -456,15 +456,15 @@ Chiunque, intenzionalmente e senza poter far valere una deroga secondo l’artic
 
 è punito con una pena detentiva sino a dieci anni o con una pena pecuniaria.
 
-<sup>2</sup> Con la pena detentiva può essere cumulata una pena pecuniaria.
+<sup>2</sup> ...[^56]
 
 <sup>3</sup> Se l’autore ha agito per negligenza, la pena è una pena detentiva sino a un anno o una pena pecuniaria.
 
-###### Art. 35b[^58] Inosservanza del divieto di finanziamento
+###### Art. 35b[^57] Inosservanza del divieto di finanziamento
 
 <sup>1</sup> Chiunque, intenzionalmente e senza poter far valere una deroga secondo gli articoli 7 capoverso 2, 8 capoverso 2 o 8*a* capoverso 3, infrange il divieto di finanziamento di cui agli articoli 8*b* o 8*c* è punito con una pena detentiva sino a cinque anni o con una pena pecuniaria.
 
-<sup>2</sup> Con la pena detentiva può essere cumulata una pena pecuniaria.
+<sup>2</sup> ...[^58]
 
 <sup>3</sup> Non si rende punibile secondo la presente disposizione chi si limita a tollerare l’eventualità di un’infrazione al divieto di finanziamento di cui agli articoli 8*b* o 8*c*.
 
@@ -491,7 +491,7 @@ Se l’infrazione è commessa nell’ambito della conduzione aziendale, è appli
 
 ###### Art. 38[^62] Confisca di materiale bellico
 
-Il giudice, indipendentemente dalla punibilità di una data persona, ordina la confisca del materiale bellico in causa se e nella misura in cui non è data la garanzia di un ulteriore impiego conforme al diritto. Il materiale bellico confiscato nonché l’eventuale ricavo della realizzazione sono devoluti alla Confederazione, fatta salva l’applicazione della legge federale del 19 marzo 2004[^63] sulla ripartizione dei valori patrimoniali confiscati.
+Il giudice, indipendentemente dalla punibilità di una data persona, ordina la confisca del materiale bellico in causa nella misura in cui non è data la garanzia di un ulteriore impiego conforme al diritto. Il materiale bellico confiscato nonché l’eventuale ricavo della realizzazione sono devoluti alla Confederazione; è fatta salva l’applicazione della legge federale del 19 marzo 2004[^63] sulla ripartizione dei valori patrimoniali confiscati.
 
 ###### Art. 39[^64] Confisca di valori patrimoniali
 
@@ -570,67 +570,67 @@ La legge federale del 30 giugno 1972[^67] sul materiale bellico è abrogata.
 Data dell’entrata in vigore: 1° aprile 1998[^70]
 
 [^1]: RS 101
-[^2]: Nuovo testo giusta il n. I della LF del 1° ott. 2021, in vigore dal 1° mag. 2022 (RU 2022 226; FF 2021 623).
-[^3]: A questa attribuzione di competenza corrisponde ora l’art. 54 cpv. 1 della Cost. del 18 apr. 1999 (RS 101).
+[^2]: Nuovo testo giusta il n. II 3 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^3]: FF 1995 II 864
 [^4]: Nuovo testo giusta il n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248; FF 2000 2971).
-[^5]: FF 1995 II 864
-[^6]: Nuovo testo giusta il n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248; FF 2000 2971).
-[^7]: Nuovo testo giusta il n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248; FF 2000 2971).
+[^5]: Nuovo testo giusta il n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248; FF 2000 2971).
+[^6]: Nuovo testo giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
+[^7]: Nuova espr. giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
 [^8]: Nuovo testo giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
-[^9]: Nuova espr. giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
-[^10]: Nuovo testo giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
-[^11]: Nuovo testo giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
-[^12]: Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° mar. 1999 (RU 1999 1155; FF 1998 489).
-[^13]: Introdotto dal n. I della LF del 19 dic. 2003, in vigore dal 1° giu. 2004 (RU 2004 2451; FF 2003 1976 1989).
+[^9]: Nuovo testo giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
+[^10]: Nuovo testo giusta il n. I della LF del 20 mar. 1998, in vigore dal 1° mar. 1999 (RU 1999 1155; FF 1998 489).
+[^11]: Introdotto dal n. I della LF del 19 dic. 2003, in vigore dal 1° giu. 2004 (RU 2004 2451; FF 2003 1976 1989).
+[^12]: Introdotto dal n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
+[^13]: Introdotto dal n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
 [^14]: Introdotto dal n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
-[^15]: Introdotto dal n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
-[^16]: Introdotto dal n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
+[^15]: Nuovo testo giusta il n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248; FF 2000 2971).
+[^16]: Nuovo testo giusta l’all. n. 1 della LF del 22 giu. 2007, in vigore dal 12 dic. 2008 (RU 2008 5499 5405 art. 2 lett. d; FF 2006 2531).
 [^17]: Nuovo testo giusta il n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248; FF 2000 2971).
-[^18]: Nuovo testo giusta l’all. n. 1 della LF del 22 giu. 2007, in vigore dal 12 dic. 2008 (RU 2008 5499 5405 art. 2 lett. d; FF 2006 2531).
-[^19]: Nuovo testo giusta il n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248; FF 2000 2971).
-[^20]: Abrogata dal n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a fini civili e militari, con effetto dal 1° mar. 2002 (RU 2002 248; FF 2000 2971).
-[^21]: Introdotta dal n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248, 2004 2611; FF 2000 2971).
-[^22]: Abrogati dal n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a fini civili e militari, con effetto dal 1° mar. 2002 (RU 2002 248; FF 2000 2971).
-[^23]: Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC – RU 1974 1051).
-[^24]: Introdotto dal n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a fini civili e militari (RU 2002 248; FF 2000 2971). Nuovo testo giusta l’all. n. 1 della LF del 22 giu. 2007, in vigore dal 12 dic. 2008 (RU 2008 5499 5405 art. 2 lett. d; FF 2006 2531).
-[^25]: Introdotta dal n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248; FF 2000 2971).
-[^26]: Nuovo testo giusta l’all. n. 1 della LF del 22 giu. 2007, in vigore dal 12 dic. 2008 (RU 2008 5499 5405 art. 2 lett. d; FF 2006 2531).
-[^27]: Nuovo testo giusta l’all. n. 5 della L del 18 mar. 2005 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1411; FF 2004 485).
-[^28]: Introdotto dal n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a fini civili e militari (RU 2002 248; FF 2000 2971). Nuovo testo giusta l’art. 3 n. 5 del DF del 17 dic. 2004 che approva e traspone nel diritto svizzero gli Acc. bilaterali con l’UE per l’associazione della Svizzera alla normativa di Schengen e Dublino, in vigore dal 12 dic. 2008 (RU 2008 447 5405 art. 1 lett. d; FF 2004 5273).
-[^29]: Introdotto dal n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248; FF 2000 2971).
-[^30]: Nuovo testo giusta l’all. n. 1 della LF del 22 giu. 2007, in vigore dal 12 dic. 2008 (RU 2008 5499 5405 art. 2 lett. d; FF 2006 2531).
-[^31]: Nuovo testo giusta il n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248; FF 2000 2971).
-[^32]: Introdotto dal n. I della LF del 1° ott. 2021, in vigore dal 1° mag. 2022 (RU 2022 226; FF 2021 623).
-[^33]: L’elenco stilato dal Comitato d’aiuto allo sviluppo dell’OCSE è disponibile al seguente indirizzo: www.oecd.org (disponibile solamente in francese e in inglese).
-[^34]: Nuovo testo giusta l’art. 17 n. 1 della L del 22 mar. 2002 sugli embarghi, in vigore dal 1° gen. 2003 (RU 2002 3673; FF 2001 1247).
-[^35]: RS 946.231
-[^36]: Nuovo testo giusta il n. I 15 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
-[^37]: RS 172.021
-[^38]: Nuovo testo giusta il n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248; FF 2000 2971).
-[^39]: Nuovo testo giusta il n. I 6 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
-[^40]: Nuovo testo giusta l’all. n. 5 della L del 18 mar. 2005 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1411; FF 2004 485).
-[^41]: Nuova comminatoria giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
-[^42]: Nuovo testo giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
-[^43]: Nuovo testo giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
+[^18]: Abrogata dal n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a fini civili e militari, con effetto dal 1° mar. 2002 (RU 2002 248; FF 2000 2971).
+[^19]: Introdotta dal n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248, 2004 2611; FF 2000 2971).
+[^20]: Abrogati dal n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a fini civili e militari, con effetto dal 1° mar. 2002 (RU 2002 248; FF 2000 2971).
+[^21]: Testo rettificato dalla Commissione di redazione dell’AF (art. 33 LRC – RU 1974 1051).
+[^22]: Introdotto dal n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a fini civili e militari (RU 2002 248; FF 2000 2971). Nuovo testo giusta l’all. n. 1 della LF del 22 giu. 2007, in vigore dal 12 dic. 2008 (RU 2008 5499 5405 art. 2 lett. d; FF 2006 2531).
+[^23]: Introdotta dal n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248; FF 2000 2971).
+[^24]: Nuovo testo giusta l’all. n. 1 della LF del 22 giu. 2007, in vigore dal 12 dic. 2008 (RU 2008 5499 5405 art. 2 lett. d; FF 2006 2531).
+[^25]: Nuovo testo giusta l’all. n. 5 della L del 18 mar. 2005 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1411; FF 2004 485).
+[^26]: Introdotto dal n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a fini civili e militari (RU 2002 248; FF 2000 2971). Nuovo testo giusta l’art. 3 n. 5 del DF del 17 dic. 2004 che approva e traspone nel diritto svizzero gli Acc. bilaterali con l’UE per l’associazione della Svizzera alla normativa di Schengen e Dublino, in vigore dal 12 dic. 2008 (RU 2008 447 5405 art. 1 lett. d; FF 2004 5273).
+[^27]: Introdotto dal n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248; FF 2000 2971).
+[^28]: Nuovo testo giusta l’all. n. 1 della LF del 22 giu. 2007, in vigore dal 12 dic. 2008 (RU 2008 5499 5405 art. 2 lett. d; FF 2006 2531).
+[^29]: Nuovo testo giusta il n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248; FF 2000 2971).
+[^30]: Introdotto dal n. I della LF del 1° ott. 2021, in vigore dal 1° mag. 2022 (RU 2022 226; FF 2021 623).
+[^31]: L’elenco stilato dal Comitato d’aiuto allo sviluppo dell’OCSE è disponibile al seguente indirizzo: www.oecd.org (disponibile solamente in francese e in inglese).
+[^32]: Nuovo testo giusta l’art. 17 n. 1 della L del 22 mar. 2002 sugli embarghi, in vigore dal 1° gen. 2003 (RU 2002 3673; FF 2001 1247).
+[^33]: RS 946.231
+[^34]: Nuovo testo giusta il n. I 15 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^35]: RS 172.021
+[^36]: Nuovo testo giusta il n. I 2 della LF del 22 giu. 2001 concernente il coordinamento della legislazione federale sulle armi, sul materiale bellico, sugli esplosivi e sui beni utilizzabili a fini civili e militari, in vigore dal 1° mar. 2002 (RU 2002 248; FF 2000 2971).
+[^37]: Nuovo testo giusta il n. I 6 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
+[^38]: Nuovo testo giusta l’all. n. 5 della L del 18 mar. 2005 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1411; FF 2004 485).
+[^39]: Nuova comminatoria giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
+[^40]: Nuovo testo giusta il n. I 17 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^41]: Nuovo testo giusta il n. I 17 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^42]: Nuova espr. giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
+[^43]: Nuova espr. giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
 [^44]: Nuova espr. giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
-[^45]: Nuova espr. giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
-[^46]: Nuova espr. giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
-[^47]: Nuova comminatoria giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
-[^48]: Nuovo testo giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
-[^49]: Nuovo testo giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
-[^50]: RS 311.0
-[^51]: Introdotto dal n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
-[^52]: Nuova espr. giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
-[^53]: Nuova espr. giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
-[^54]: Nuova comminatoria giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
-[^55]: Nuovo testo giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
-[^56]: Nuovo testo giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
-[^57]: Introdotto dal n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; £FF 2011 5323).
-[^58]: Introdotto dal n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
+[^45]: Nuova comminatoria giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
+[^46]: Abrogato dal n. I 17 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^47]: Nuovo testo giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
+[^48]: RS 311.0
+[^49]: Introdotto dal n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
+[^50]: Nuova espr. giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
+[^51]: Nuova espr. giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
+[^52]: Nuova comminatoria giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
+[^53]: Abrogato dal n. I 17 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^54]: Nuovo testo giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
+[^55]: Introdotto dal n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
+[^56]: Abrogato dal n. I 17 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^57]: Introdotto dal n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
+[^58]: Abrogato dal n. I 17 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
 [^59]: Nuova comminatoria giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
 [^60]: Nuovo testo giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° feb 2013 (RU 2013 295; FF 2011 5323).
 [^61]: RS 313.0
-[^62]: Nuovo testo giusta l’all. n. 3 della LF del 19 mar. 2004 sulla ripartizione dei valori patrimoniali confiscati, in vigore dal 1° ago. 2004 (RU 2004 3503; FF 2002 389).
+[^62]: Nuovo testo giusta il n. I 17 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
 [^63]: RS 312.4
 [^64]: Nuovo testo giusta l’all. n. 3 della LF del 19 mar. 2004 sulla ripartizione dei valori patrimoniali confiscati, in vigore dal 1° ago. 2004 (RU 2004 3503; FF 2002 389).
 [^65]: RS 312.4
