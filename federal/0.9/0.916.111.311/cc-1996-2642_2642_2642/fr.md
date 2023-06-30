@@ -4,8 +4,8 @@ sr: "0.916.111.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642"
 title: "Accord international sur les céréales de 1995"
 lang: "fr"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20210701/fr/xml/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20210701-fr-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20230701-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Texte original
 
 Accord international <br>sur les céréales de 1995
 
-(Etat le 1<sup>er</sup> juillet 2021)
+(État le 1<sup>er</sup> juillet 2023)
 
 *Préambule*
 
@@ -34,11 +34,11 @@ sont convenus que l’Accord international sur le blé de 1986 sera actualisé e
 
 et que chacune de ces deux Conventions, ou l’une des deux, suivant qu’il conviendra, sera soumise, conformément à leurs procédures constitutionnelles ou institutionnelles, à la signature et à la ratification, l’acceptation ou l’approbation des gouvernements intéressés.
 
-# [^5]¶Convention<br>sur le commerce des céréales de 1995
+# Convention<br>sur le commerce des céréales de 1995
 
 Conclue à Londres le 7 décembre 1994
 
-Approuvée par l’Assemblée fédérale le 6 mars 1996[^6]
+Approuvée par l’Assemblée fédérale le 6 mars 1996[^5]
 
 Instrument de ratification déposé par la Suisse le 16 avril 1996
 
@@ -376,7 +376,7 @@ Si le Conseil conclut qu’un membre a enfreint les obligations que lui impose l
 
 ###### Art. 33 Durée, prorogation et fin de la Convention
 
-1) La présente Convention restera en vigueur jusqu’au 30 juin 1998[^7], à moins qu’elle ne soit prorogée en application du par. 2 du présent article ou qu’il n’y soit mis fin auparavant en application du par. 3 du présent article ou qu’elle ne soit remplacée avant cette date par un nouvel accord négocié en vertu de l’art. 22 ou une nouvelle convention négociée en vertu dudit article.
+1) La présente Convention restera en vigueur jusqu’au 30 juin 1998[^6], à moins qu’elle ne soit prorogée en application du par. 2 du présent article ou qu’il n’y soit mis fin auparavant en application du par. 3 du présent article ou qu’elle ne soit remplacée avant cette date par un nouvel accord négocié en vertu de l’art. 22 ou une nouvelle convention négociée en vertu dudit article.
 
 2) Le Conseil pourra, par un vote spécial, proroger la présente Convention au-delà du 30 juin 1998 pour des périodes successives ne dépassant pas deux ans chacune. Les membres qui n’acceptent pas une prorogation ainsi décidée de la présente Convention le feront savoir au Conseil au moins trente jours avant la date d’entrée en vigueur de ladite prorogation. De tels membres cesseront d’être parties à la présente Convention à compter du début de la période de prorogation, mais ils ne seront pas pour autant dégagés des obligations contractées aux termes de la présente Convention dont ils ne se seront pas acquittés avant cette date.
 
@@ -549,6 +549,5 @@ relative à l’aide alimentaire de 1999
 [^2]: [RO 1987 1361]
 [^3]: [RO 1987 1362, 1994 356]
 [^4]: [RO 1986 2049]
-[^5]: RO 1996 2643
-[^6]: RO 1996 2641
-[^7]: Prorogée par les D du Conseil international des céréales des 13/14 juin 2005 jusqu’au 30 juin 2007 (RO 2005 2597), du 11 juin 2007 jusqu’au 30 juin 2009 (RO 2007 3349), du 8 juin 2009 jusqu’au 30 juin 2011 (RO 2009 5385), du 6 juin 2011 jusqu’au 30 juin 2013 (RO 2011 3313), des 10/11 juin 2013 jusqu’au 30 juin 2015 (RO 2013 2313), du 8 juin 2015 jusqu’au 30 juin 2017 (RO 2015 2577), du 5 juin 2017 jusqu’au 30 juin 2019 (RO 2017 3965), du 10 juin 2019 jusqu’au 30 juin 2021 (RO 2019 3525) et du 7 juin 2021 jusqu’au 30 juin 2023 (RO 2021 557).
+[^5]: RO 1996 2641
+[^6]: Prorogée par les D du Conseil international des céréales des 13/14 juin 2005 jusqu’au 30 juin 2007 (RO 2005 2597), du 11 juin 2007 jusqu’au 30 juin 2009 (RO 2007 3349), du 8 juin 2009 jusqu’au 30 juin 2011 (RO 2009 5385), du 6 juin 2011 jusqu’au 30 juin 2013 (RO 2011 3313), des 10/11 juin 2013 jusqu’au 30 juin 2015 (RO 2013 2313), du 8 juin 2015 jusqu’au 30 juin 2017 (RO 2015 2577), du 5 juin 2017 jusqu’au 30 juin 2019 (RO 2017 3965), du 10 juin 2019 jusqu’au 30 juin 2021 (RO 2019 3525), du 7 juin 2021 jusqu’au 30 juin 2023 (RO 2021 557) et du 14 juin 2023 jusqu’au 30 juin 2025 (RO 2023 540).
