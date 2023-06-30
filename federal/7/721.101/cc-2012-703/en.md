@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/703"
 title: "Federal Act of 1 October 2010 on Water Retaining Facilities (Water Retaining Facilities Act, WRFA)"
 short: "WRFA"
 lang: "en"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/703/20130101/en/xml/fedlex-data-admin-ch-eli-cc-2012-703-20130101-en-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/703/20230701/en/xml/fedlex-data-admin-ch-eli-cc-2012-703-20230701-en-xml-4.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act <br>on Water Retaining Facilities
 
 (Water Retaining Facilities Act, WRFA)
 
-of 1 October 2010 (Status as of 1 January 2013)
+of 1 October 2010 (Status as of 1 July 2023)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -209,9 +209,9 @@ There is large-scale damage if, as the result of a disaster, it has to be antici
 
 In its compensation plan, the Federal Assembly may:
 
-- c. deviate from the provisions of this Act or from other provisions governing compensation claims;
-- d. provide that the Federal Government will pay additional contributions to compensate uncovered damage and that payment thereof shall be made dependent on payments effected by the canton in which the water retaining facility is located;
-- e. regulate the procedures for the enforcement of its compensation plan and appoint an independent panel against whose rulings an appeal may be filed with the Federal Supreme Court.
+- a. deviate from the provisions of this Act or from other provisions governing compensation claims;
+- b. provide that the Federal Government will pay additional contributions to compensate uncovered damage and that payment thereof shall be made dependent on payments effected by the canton in which the water retaining facility is located;
+- c. regulate the procedures for the enforcement of its compensation plan and appoint an independent panel against whose rulings an appeal may be filed with the Federal Supreme Court.
 
 <sup>5</sup> The Federal Council shall take precautionary measures.
 
@@ -298,11 +298,11 @@ Persons responsible for the construction or operation of water retaining facilit
 Any person who:
 
 - a. wilfully constructs a defective water retaining facility, in particular by ignoring the required safety measures;
-- b. continues to operate a water retaining facility despite being aware that it has significant safety defects
+- b. continues to operate a water retaining facility despite being aware that it has significant safety defects,
 
-is liable to custodial sentence not exceeding 3 years.
+shall be liable to custodial sentence not exceeding three years or to a monetary penalty.[^4]
 
-<sup>2</sup> The custodial sentence must be combined with a monetary penalty.
+<sup>2</sup> …[^5]
 
 <sup>3</sup> An offender who acts through negligence is liable to a custodial sentence not exceeding 3 years or to a monetary penalty.
 
@@ -310,7 +310,7 @@ is liable to custodial sentence not exceeding 3 years.
 
 <sup>1</sup> Prosecution is the responsibility of the Federal Government.
 
-<sup>2</sup> The Federal Act of 22 March 1974[^4] on Administrative Criminal Law applies.
+<sup>2</sup> The Federal Act of 22 March 1974[^6] on Administrative Criminal Law applies.
 
 <sup>3</sup> The Federal Council designates the administrative authorities responsible for prosecution and adjudication.
 
@@ -328,19 +328,21 @@ The Federal Council issues the implementing provisions.
 
 ###### Art. 34 Repeal of current legislation
 
-The Federal Act of 22 June 1877[^5] on the Hydraulic Engineering Inspectorate is repealed.
+The Federal Act of 22 June 1877[^7] on the Hydraulic Engineering Inspectorate is repealed.
 
 ###### Art. 35 Referendum and commencement
 
 <sup>1</sup> This Act is subject to an optional referendum.
 
-<sup>2</sup> The Federal Council shall specify the commencement date.
+<sup>2</sup> The Federal Council shall determine the commencement date.
 
-Commencement Date:[^6] 1 January 2013
+Commencement Date:[^8] 1 January 2013
 
 [^1]: SR 101
 [^2]: BBl 2006 6037
 [^3]: SR 220
-[^4]: SR 313.0
-[^5]: [BS 4 931; AS 1953 950, 1973 1462, 1993 234 Art. 18 no 2]
-[^6]: FCD of 17 Oct. 2012..
+[^4]: Amended by No I 20 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^5]: Repealed by No I 20 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^6]: SR 313.0
+[^7]: [BS 4 931; AS 1953 950, 1973 1462, 1993 234 Art. 18 no 2]
+[^8]: FCD of 17 Oct. 2012.
