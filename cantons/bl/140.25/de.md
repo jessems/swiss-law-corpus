@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.25"
 title: "Verordnung über die Zuständigkeit für die Genehmigung von Gemeindenormen"
 lang: "de"
-version: "2022-04-01"
-source: "https://www.lexfind.ch/tolv/227359/de"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/230752/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3191"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über die Zuständigkeit für die Genehmigung von
 Gemeindenormen
-Vom 24. Oktober 2017 (Stand 1. April 2022)
+Vom 24. Oktober 2017 (Stand 1. Juli 2023)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 168 Absatz 2 des Gesetzes vom 28. Mai 19701) über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz), *
 beschliesst:
@@ -71,7 +71,8 @@ f.
 g.
 h.
 i.
-j.
+j. *
+k. *
 
 Steuern,
 Fonds,
@@ -79,7 +80,8 @@ EL-Zusatzbeiträge,
 Benützung und Gebühren für Gebäude, Anlagen und Einrichtungen,
 Baurechte,
 Feuerwehr,
-Bürgernutzen.
+Bürgernutzen,
+Mietzinsbeiträge.
 
 § 4
 Volkswirtschafts- und Gesundheitsdirektion
@@ -91,8 +93,7 @@ b.
 Wohnbauförderung,
 c.
 Wohnungsabnahme,
-d.
-Mietzinsbeiträge,
+d. * …
 e.
 Markt,
 f.
@@ -133,15 +134,16 @@ f.
 Submission,
 g.
 Gemeindeantennen,
-h.
-Energie.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.055
 
-3
-
 140.25
+
+3
+h.
+
+Energie.
 
 § 6
 Sicherheitsdirektion
@@ -160,9 +162,7 @@ e.
 Reklamen,
 f.
 Parkieren,
-*
-g.
-Einbürgerung,
+g. * Einbürgerung,
 h. * Stiftungsaufsicht.
 § 7
 Bildungs-, Kultur- und Sportdirektion
@@ -251,6 +251,36 @@ eingefügt
 
 GS 2021.039
 
+30.05.2023
+
+01.07.2023
+
+§ 3 Abs. 1, lit. j.
+
+geändert
+
+GS 2023.038
+
+30.05.2023
+
+01.07.2023
+
+§ 3 Abs. 1, lit. k.
+
+eingefügt
+
+GS 2023.038
+
+30.05.2023
+
+01.07.2023
+
+§ 4 Abs. 1, lit. d.
+
+aufgehoben
+
+GS 2023.038
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.055
@@ -289,6 +319,36 @@ Ingress
 geändert
 
 GS 2017.086
+
+§ 3 Abs. 1, lit. j.
+
+30.05.2023
+
+01.07.2023
+
+geändert
+
+GS 2023.038
+
+§ 3 Abs. 1, lit. k.
+
+30.05.2023
+
+01.07.2023
+
+eingefügt
+
+GS 2023.038
+
+§ 4 Abs. 1, lit. d.
+
+30.05.2023
+
+01.07.2023
+
+aufgehoben
+
+GS 2023.038
 
 § 6 Abs. 1, lit. g.
 
