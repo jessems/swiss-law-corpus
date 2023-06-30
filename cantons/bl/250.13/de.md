@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "250.13"
 title: "Verordnung über die Verfahrenskosten der Staatsanwaltschaft"
 lang: "de"
-version: "2011-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/250.13/versions/3535/show_as_json"
+version: "2023-07-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/250.13/versions/3583/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3839"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Verfahrenskosten der Staatsanwaltschaft
 
-Vom 21.12.2010 (Stand 01.01.2011)
+Vom 21.12.2010 (Stand 01.07.2023)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -36,6 +36,8 @@ beschliesst:
 - e. die Anklageerhebung oder die Durchführung des abgekürzten Verfahrens: CHF 100–5'000.–;
 - f. die Abweisung eines Revisionsbegehrens: CHF 100–2'000.–;
 - g. Kostenvorschüsse: CHF 100–5'000.–.
+- h. \* Ratenzahlungsvereinbarungen nach Anordnung der Ersatzfreiheitsstrafe (Art. 36 Abs. 1 Strafgesetzbuch[^3], Art. 106 Abs. 4 Strafgesetzbuch[^4]): CHF 20–100.–;
+- i. \* Vollzugsverfügungen in Fällen von Art. 79a Abs. 6 Strafgesetzbuch[^5]: CHF 50–250.–.
 
 <sup>2</sup> Gebühren können bis zum Höchstansatz von CHF 500'000.– erhöht werden bei:
 
@@ -57,19 +59,33 @@ beschliesst:
 
 ###### § 4 Auslagen
 
-<sup>1</sup> Auslagen nach Art. 422 Abs. 2 StPO[^3] werden separat in Rechnung gestellt.
+<sup>1</sup> Auslagen nach Art. 422 Abs. 2 StPO[^6] werden separat in Rechnung gestellt.
 
 ###### § 5 Kostenlose Entscheide
 
 <sup>1</sup> Kostenlos sind:
 
-- a. die Beurteilung eines Kostenerlassgesuchs gemäss Art. 425 StPO[^4];
+- a. die Beurteilung eines Kostenerlassgesuchs gemäss Art. 425 StPO[^7];
 - b. die Beurteilung von Gesuchen um Anordnung der amtlichen Verteidigung;
-- c. die Beurteilung von Gesuchen um Gewährung der unentgeltlichen Rechtspflege für die Privatklägerschaft.
+- c. \* die Beurteilung von Gesuchen um Gewährung der unentgeltlichen Rechtspflege für die Privatklägerschaft;
+- d. \* das Ausstellen einer Ratenzahlungsvereinbarung, ausgenommen in Fällen von § 2 Abs. 1 Bst. h.
 
 ###### § 6 Verzinsung hinterlegter Geldsummen
 
 <sup>1</sup> Hinterlegte Geldsummen ab CHF 5'000.– sind vom 3. Monat an zu dem jeweils bei der Basellandschaftlichen Kantonalbank gültigen Kontokorrent-Zinssatz zu verzinsen.
+
+###### § 6a \* Entschädigung von Zeuginnen und Zeugen (Art. 167 StPO[^8])
+
+<sup>1</sup> Zeuginnen und Zeugen erhalten für:
+
+- a. belegten effektiven Erwerbsausfall bis zu CHF 150.– pro Stunde;
+- b. belegte Reisekosten eine Entschädigung in analoger Anwendung von § 7 der Verordnung über den Auslagenersatz[^9].
+
+<sup>2</sup> Die Verfahrensleitung kann in begründeten Ausnahmefällen von den Ansätzen nach Abs. 1 abweichen.
+
+###### § 6b \* Entschädigung von Auskunftspersonen
+
+<sup>1</sup> Für die Entschädigung von Auskunftspersonen gilt § 6a sinngemäss.
 
 ###### § 7 Am 1. Januar 2011 hängige Verfahren
 
@@ -86,14 +102,31 @@ GS 37.0351
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 21.12.2010 | 01.01.2011 | Erlass | Erstfassung | GS 37.0351 |
+| 18.04.2023 | 01.07.2023 | § 2 Abs. 1, Bst. h. | eingefügt | GS 2023.029 |
+| 18.04.2023 | 01.07.2023 | § 2 Abs. 1, Bst. i. | eingefügt | GS 2023.029 |
+| 18.04.2023 | 01.07.2023 | § 5 Abs. 1, Bst. c. | geändert | GS 2023.029 |
+| 18.04.2023 | 01.07.2023 | § 5 Abs. 1, Bst. d. | eingefügt | GS 2023.029 |
+| 18.04.2023 | 01.07.2023 | § 6a | eingefügt | GS 2023.029 |
+| 18.04.2023 | 01.07.2023 | § 6b | eingefügt | GS 2023.029 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 21.12.2010 | 01.01.2011 | Erstfassung | GS 37.0351 |
+| § 2 Abs. 1, Bst. h. | 18.04.2023 | 01.07.2023 | eingefügt | GS 2023.029 |
+| § 2 Abs. 1, Bst. i. | 18.04.2023 | 01.07.2023 | eingefügt | GS 2023.029 |
+| § 5 Abs. 1, Bst. c. | 18.04.2023 | 01.07.2023 | geändert | GS 2023.029 |
+| § 5 Abs. 1, Bst. d. | 18.04.2023 | 01.07.2023 | eingefügt | GS 2023.029 |
+| § 6a | 18.04.2023 | 01.07.2023 | eingefügt | GS 2023.029 |
+| § 6b | 18.04.2023 | 01.07.2023 | eingefügt | GS 2023.029 |
 
 [^1]: SR 312.0
 [^2]: SGS 250
-[^3]: SR 312.0
-[^4]: SR 312.0
+[^3]: SR 311.0
+[^4]: SR 311.0
+[^5]: SR 311.0
+[^6]: SR 312.0
+[^7]: SR 312.0
+[^8]: SR 312.0
+[^9]: SGS 153.15
