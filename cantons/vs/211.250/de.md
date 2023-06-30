@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.250"
 title: "Verordnung über den Kindes- und Erwachsenenschutz"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/227635/de"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/231044/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18889"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über den Kindes- und Erwachsenenschutz
 (VKES)
-vom 28.09.2022 (Stand 01.01.2023)
+vom 28.09.2022 (Stand 01.07.2023)
 
 Der Staatsrat des Kantons Wallis
 eingesehen Artikel 57 Absatz 2 der Kantonsverfassung;
@@ -740,8 +740,8 @@ Art. 41
 
 Archivierung
 
-Die KESB übergeben die Akten 10 Jahre nach deren Abschluss an das
-Staatsarchiv Wallis (nachstehend: das Archiv), unabhängig vom Speichermedium.
+Die KESB übergeben die Akten 5 Jahre nach deren Abschluss an das
+Staatsarchiv Wallis (nachstehend: das Archiv), unabhängig vom Speichermedium. *
 1
 
 Die an das Archiv übergebenen Akten erfüllen die Vorgaben des Handbuches "Record Management" für die Kantonsverwaltung.
@@ -778,37 +778,47 @@ Beschwerden, die im Sinne von Artikel 419 ZGB bis zum 31. Dezember
 Änderungstabelle - Nach Beschluss
 Beschluss
 28.09.2022
+05.07.2023
 
 16
 
 Inkrafttreten
 01.01.2023
+01.07.2023
 
 Element
 Erlass
+Art. 41 Abs. 1
 
 Änderung
 Erstfassung
+geändert
 
 Quelle Publikation
 RO/AGS 2022-071
+RO/AGS 2023-080
 
 211.250
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Art. 41 Abs. 1
 
 Beschluss
 28.09.2022
+05.07.2023
 
 Inkrafttreten
 01.01.2023
+01.07.2023
 
 Änderung
 Erstfassung
+geändert
 
 Quelle Publikation
 RO/AGS 2022-071
+RO/AGS 2023-080
 
 17

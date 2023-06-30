@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.250"
 title: "Verordnung über den Kindes- und Erwachsenenschutz"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/227635/fr"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/231044/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18889"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur la protection de l'enfant et de l'adulte
 (OPEA)
-du 28.09.2022 (état 01.01.2023)
+du 28.09.2022 (état 01.07.2023)
 
 Le Conseil d'Etat du canton du Valais
 vu l'article 57 alinéa 2 de la Constitution cantonale;
@@ -742,7 +742,7 @@ Art. 41
 Archives
 
 Les APEA versent les dossiers aux Archives de l’Etat du Valais (ci-après:
-les Archives) 10 ans après leur clôture, quel que soit le support de conservation.
+les Archives) 5 ans après leur clôture, quel que soit le support de conservation. *
 1
 
 Les dossiers versés aux Archives satisfont aux prescriptions du Guide de
@@ -780,11 +780,6 @@ l'APEA cantonale compétente.
 
 Tableau des modifications par date de décision
 Adoption
-28.09.2022
-
-Entrée en
-vigueur
-01.01.2023
 
 Elément
 
@@ -792,12 +787,27 @@ Modification
 
 Source publication
 
+28.09.2022
+
+Entrée en
+vigueur
+01.01.2023
+
 Acte législatif
+
+RO/AGS 2022-071
+
+05.07.2023
+
+01.07.2023
+
+Art. 41 al. 1
 
 première
 version
+modifié
 
-RO/AGS 2022-071
+RO/AGS 2023-080
 
 15
 
@@ -812,11 +822,17 @@ Acte législatif
 
 28.09.2022
 
-16
-
 Entrée en
 vigueur
 01.01.2023
+
+Art. 41 al. 1
+
+05.07.2023
+
+01.07.2023
+
+16
 
 Modification
 
@@ -824,5 +840,7 @@ Source publication
 
 première
 version
+modifié
 
 RO/AGS 2022-071
+RO/AGS 2023-080
