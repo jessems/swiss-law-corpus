@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "742.1"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/229469/de"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/230783/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12283"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Einführungsgesetz
 zum Bundesgesetz über die Krankenversicherung *
 (Krankenversicherungsgesetz, kKVG)
-vom 25. Oktober 2006 (Stand 1. Januar 2021)
+vom 25. Oktober 2006 (Stand 1. Juli 2023)
 
 Der Landrat von Nidwalden,
 gestützt auf Art. 28 und 60 der Kantonsverfassung, in Ausführung des
@@ -90,6 +90,7 @@ die Festlegung der Tarife und die Sicherstellung der Behandlung
 der Versicherten (Art. 45 ff. KVG);
 5.
 die Genehmigung der Tarifverträge zwischen den Leistungserbringern und den Versicherern (Art. 46 KVG);
+5a. * den Entscheid über den Zulassungsstopp aufgrund einer Kostensteigerung (Art. 55a Abs. 6 KVG);
 6. * die Bezeichnung der Revisionsstelle (Art. 64a Abs. 3 KVG);
 7. * die Festlegung der Meldetermine für den Datenaustausch mit den
 Versicherern in der Prämienverbilligung gemäss Art. 106b Abs. 3
@@ -220,6 +221,26 @@ zustehende Prämienverbilligung geltend machen. *
 NG 761.1
 
 742.1
+3.3 Zulassung von Leistungserbringern *
+Art. 9b *
+
+Grundsätze
+
+Der Kanton entscheidet über die Zulassung von Leistungserbringern
+zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung.
+1
+
+Der Regierungsrat legt die Höchstzahlen gemäss Art. 55a KVG nach
+den Kriterien und methodischen Grundsätzen des Bundes sowie den
+örtlichen Geltungsbereich der Höchstzahlen in einer Verordnung fest.
+2
+
+Er legt die weiteren erforderlichen Bestimmungen zur Zulassung von
+Leistungserbringern und zur Beschränkung der Anzahl Ärztinnen und
+Ärzte, die im ambulanten Bereich Leistungen erbringen, in einer Verordnung fest. Er regelt insbesondere die Zuständigkeiten, die Verfahren,
+die Festlegung allfälliger Gewichtungsfaktoren, die regelmässige Überprüfung der Höchstzahlen sowie die erforderlichen Übergangsbestimmungen.
+3
+
 4 Prämienverbilligung
 4.1 Anspruch
 Art. 10
@@ -251,6 +272,9 @@ Die Prämien werden im Rahmen der Richtprämien verbilligt, soweit sie
 den Selbstbehalt übersteigen.
 1
 
+5
+
+742.1
 Der Selbstbehalt entspricht dem jährlich festgelegten Prozentsatz der
 Summe aus den folgenden Steuerwerten: *
 1.
@@ -274,13 +298,6 @@ Der Regierungsrat bestimmt im Rahmen der bewilligten Budgetkredite:
 den Anteil des Reinvermögens zwischen 10 bis 20 Prozent.
 3
 
-10)
-
-SR 822.41
-
-5
-
-742.1
 Art. 13
 
 Besondere Prämienverbilligung
@@ -310,6 +327,15 @@ Besteht nach Berücksichtigung der besonderen Prämienverbilligung
 weiterhin ein Anspruch auf allgemeine Prämienverbilligung für die Kinder, wird diese zusätzlich ausgerichtet.
 2
 
+10)
+11)
+
+6
+
+SR 822.41
+NG 761.1
+
+742.1
 Art. 15
 
 3. junge Erwachsene in Ausbildung
@@ -335,15 +361,6 @@ sie die Voraussetzungen gemäss diesem Gesetz und der Verordnung dazu erfüllen 
 einem vom Bund anerkannten Krankenversicherer angeschlossen sind.
 1
 
-11)
-12)
-
-6
-
-NG 761.1
-NG 762.1
-
-742.1
 Gemeinsam besteuerte Personen haben einen Gesamtanspruch, der
 bei getrennter Auszahlung nach Massgabe der berechtigten Einzelpersonen aufgeteilt wird.
 2
@@ -379,6 +396,13 @@ Der Regierungsrat orientiert sich an den tatsächlichen Prämien für die
 obligatorische Krankenpflegeversicherung.
 2
 
+12)
+
+NG 762.1
+
+7
+
+742.1
 Art. 19
 
 Wirtschaftliche Verhältnisse
@@ -401,13 +425,6 @@ Entsprechen die Steuerwerte offensichtlich nicht der wirtschaftlichen
 Leistungsfähigkeit, ist auf diese abzustellen.
 4
 
-13)
-
-NG 521.1
-
-7
-
-742.1
 Art. 20
 
 2. Quellenbesteuerte
@@ -438,6 +455,13 @@ Die Ausgleichskasse kann die Einwohnerämter der Gemeinden und
 das für Ausländerinnen und Ausländer zuständige kantonale Amt anhalten, Informationsmaterial zur Prämienverbilligung abzugeben.
 3
 
+13)
+
+8
+
+NG 521.1
+
+742.1
 Art. 22
 
 Gesuch, Frist, Verwirkung
@@ -464,9 +488,6 @@ Anspruch auf wirtschaftliche Sozialhilfe hätte, hat das Gesuch binnen
 dreier Monate seit der entsprechenden Mitteilung einzureichen. *
 5
 
-8
-
-742.1
 Der Anspruch auf Prämienverbilligung verwirkt, wenn das Gesuch
 nicht rechtzeitig eingereicht wird. *
 6
@@ -505,6 +526,9 @@ Die Ausgleichskasse eröffnet ihren Entscheid in Form einer Verfügung.
 
 Der Anspruch ist dem Versicherer zu melden. *
 
+9
+
+742.1
 Art. 25
 
 Auszahlung
@@ -535,9 +559,6 @@ Der Rückforderungsanspruch verjährt binnen eines Jahres nach dem
 Zeitpunkt, in dem die Ausgleichskasse vom Sachverhalt Kenntnis erhielt.
 2
 
-9
-
-742.1
 Der Rückforderungsanspruch verwirkt fünf Jahre nach der Auszahlung.
 3
 
@@ -563,6 +584,13 @@ Koordination
 Alle an der Aufgabenerfüllung Beteiligten haben den Vollzug der Bestimmungen betreffend die Pflegefinanzierung, die Ergänzungsleistungen und die Hilflosenentschädigung zu koordinieren.
 1
 
+14)
+
+SR 832.10
+
+10
+
+742.1
 Art. 28c *
 
 Meldepflicht bei veränderten Verhältnissen
@@ -587,16 +615,6 @@ den Kanton.
 Der Anteil des Krankenversicherers richtet sich nach den Bestimmungen der KLV16).
 2
 
-SR 832.10
-SR 832.10
-16)
-SR 832.112.31
-14)
-15)
-
-10
-
-742.1
 Versicherte Personen haben nach Vollendung des 18. Lebensjahres
 von den nicht von Sozialversicherungen gedeckten Pflegekosten neben
 der Kostenbeteiligung gemäss Art. 64 KVG:
@@ -621,6 +639,15 @@ Die Restkosten der Pflegeleistungen, für deren Finanzierung der
 Kanton Nidwalden zuständig ist und die durch ausserkantonale Leistungserbringer erbracht werden, richten sich grundsätzlich nach der Referenztaxe gemäss Abs. 2 beziehungsweise der Norm-Pflegetaxe gemäss Art. 28i ff.
 1
 
+15)
+16)
+
+SR 832.10
+SR 832.112.31
+
+11
+
+742.1
 Der Regierungsrat legt für Pflegeleistungen ausserkantonaler Pflegeheime je Kalenderjahr eine Referenztaxe fest, die sich auf den Durchschnitt der ausgewiesenen und gewichteten Pflegekosten der letzten
 drei abgeschlossenen Kalenderjahre gemäss den geprüften Kostenrechnungen aller im Kanton als Leistungserbringer anerkannten Pflegeheime sowie auf die Entwicklung der Löhne gemäss dem aktuellen Nominallohnindex stützt.
 2
@@ -640,9 +667,6 @@ oder
 für die palliative Pflege in spezialisierten Einrichtungen.
 4
 
-11
-
-742.1
 Bei Pflegeleistungen von Pflegefachpersonen sowie von Organisationen der Krankenpflege und Hilfe zu Hause, die ausserhalb des Kantons
 Nidwalden erbracht werden, gelten die Regeln der Restfinanzierung des
 Standortkantons des Leistungserbringers.
@@ -670,6 +694,13 @@ für Pflegebedürftige mit einem besonders hohen Pflegebedarf. Die Pflegetaxen w
 Die Pflegeheime dürfen für Pflegeleistungen keine die individuelle Pflegetaxe übersteigenden Beträge in Rechnung stellen.
 3
 
+17)
+
+SR 832.112.31
+
+12
+
+742.1
 Art. 28g *
 
 b) Höhe
@@ -693,13 +724,6 @@ Die Kriterien gemäss Abs. 2 Ziff. 1 und 2 sind bei der Festlegung der
 individuellen Pflegetaxe gleichwertig zu gewichten.
 3
 
-17)
-
-SR 832.112.31
-
-12
-
-742.1
 Der Regierungsrat kann bei der Berechnung der Pflegetaxen:
 1.
 die Kostenrechnungen bereinigen, wenn dies aufgrund nachträglicher Änderungen des Bundesrechts erforderlich ist;
@@ -725,6 +749,9 @@ aller im Kanton als Leistungserbringer anerkannten Pflegeheime
 massgebend.
 2
 
+13
+
+742.1
 Art. 28i *
 
 2. Pflegefachpersonen und Organisationen der Krankenpflege und Hilfe zu Hause
@@ -747,28 +774,18 @@ bei ambulanten Pflegeleistungen der Pflegefachpersonen sowie
 der Organisationen der Krankenpflege und Hilfe zu Hause für
 jede Art der Leistung gemäss Art. 7 Abs. 2 lit. a–c KLV 18) eine
 Norm-Pflegetaxe. Die Vergütung richtet sich nach dem Zeitaufwand;
-2
-
-18)
-
-SR 832.112.31
-
-13
-
-742.1
 2.
-
-3.
-
 bei ambulanten Pflegeleistungen der Pflegeheime, die als Organisationen der Krankenpflege und Hilfe zu Hause anerkannt sind,
 für jede Art der Leistung gemäss Art. 7 Abs. 2 lit. a–c KLV eine
 Norm-Pflegetaxe, die nicht höher als 90 Prozent derjenigen gemäss Ziff. 1 sein darf. Die Vergütung richtet sich nach dem Zeitaufwand;
+3.
 bei ambulanten Pflegeleistungen der Pflegefachpersonen sowie
 der Organisationen der Krankenpflege und Hilfe zu Hause für
 jede zuschlagsberechtigte Leistung eine Taxe; der Regierungsrat
 kann in einer Verordnung für bestimmte Leistungen nicht
 pauschalisierte Vergütungen (Einzelvergütungen) vorsehen,
 wenn dies sachlich notwendig ist.
+2
 
 Die Pflegefachpersonen sowie Organisationen der Krankenpflege und
 Hilfe zu Hause dürfen für ambulante Pflegeleistungen keine die Pflegetaxe übersteigenden Vergütungen in Rechnung stellen.
@@ -783,6 +800,13 @@ bei wirksamer, zweckmässiger und wirtschaftlicher Leistungserbringung
 in der notwendigen Qualität anfallen.
 1
 
+18)
+
+SR 832.112.31
+
+14
+
+742.1
 Die Daten der Führungsinstrumente und des Controllings bilden die
 Grundlage für die Festlegung der Norm-Pflegetaxe.
 2
@@ -809,9 +833,6 @@ Der Regierungsrat legt jeweils spätestens drei Monate vor Beginn des
 Kalenderjahres die Höhe der Pflegetaxe und der Zuschläge mittels Verfügung fest.
 2
 
-14
-
-742.1
 Die Leistungserbringer sind vor der Festlegung der Pflegetaxe anzuhören.
 3
 
@@ -838,11 +859,20 @@ Der Regierungsrat regelt in einer Verordnung insbesondere:
 die Antragsstellung durch die versicherte Person;
 2.
 die Rechnungsstellung und die Abrechnung durch die Leistungserbringer;
-3.
-den Zeitpunkt und die Form des Entscheids über kantonale Beiträge durch das Amt;
-4.
-die Auszahlung der kantonalen Beiträge.
 1
+
+19)
+
+SR 830.1
+
+15
+
+742.1
+3.
+4.
+
+den Zeitpunkt und die Form des Entscheids über kantonale Beiträge durch das Amt;
+die Auszahlung der kantonalen Beiträge.
 
 Art. 28n *
 
@@ -863,13 +893,6 @@ die Festlegung der Pflegetaxe;
 die Pflegeheimplanung.
 1
 
-19)
-
-SR 830.1
-
-15
-
-742.1
 Art. 28o *
 
 Controlling
@@ -899,6 +922,9 @@ gemäss Art. 4 Ziff. 3 festgelegten Anteil an die Abgeltung der Akut- und
 
 Der Regierungsrat regelt das Verfahren in einer Verordnung.
 
+16
+
+742.1
 6 Rechtsschutz und Schiedsgericht *
 Art. 29
 
@@ -923,13 +949,6 @@ Das Verfahren richtet sich unter Vorbehalt der bundesrechtlichen Vorschriften na
 (Sozialversicherungsrechtspflegegesetz, SRG20)). *
 2
 
-20)
-
-NG 264.1
-
-16
-
-742.1
 Art. 31 *
 
 Schiedsgericht
@@ -963,6 +982,16 @@ Die Verwaltungskosten der Ausgleichskasse für den Vollzug dieses
 Gesetzes gehen zu Lasten des Kantons.
 1
 
+NG 264.1
+SR 832.10
+22)
+NG 264.1
+20)
+21)
+
+17
+
+742.1
 Die Kosten für die Mitwirkung der Gemeinden tragen die politischen
 Gemeinden.
 2
@@ -983,16 +1012,6 @@ Art. 36 *
 
 …
 
-SR 832.10
-NG 264.1
-23)
-SR 832.10
-21)
-22)
-
-17
-
-742.1
 8 Übergangs- und schlussbestimmungen *
 Art. 37
 
@@ -1030,6 +1049,16 @@ Für das erste Jahr nach Inkrafttreten der Änderung vom 21. Oktober
 2020 setzt der Regierungsrat die individuellen Pflegetaxen für Pflegeheime zu Jahresbeginn fest.
 1
 
+SR 832.10
+A 1996, 557
+25)
+A 1996, 903, 1516
+23)
+24)
+
+18
+
+742.1
 Pflegeleistungen, die vor der Festlegung erbracht werden, sind gestützt auf provisorische Pflegetaxen zu vergüten.
 2
 
@@ -1045,13 +1074,7 @@ Dieses Gesetz untersteht dem fakultativen Referendum.
 
 Es tritt auf den 1. Januar 2007 in Kraft.
 
-24)
-25)
-
-A 1996, 557
-A 1996, 903, 1516
-
-18
+19
 
 742.1
 Änderungstabelle - Nach Beschluss
@@ -1064,8 +1087,6 @@ Beschluss Inkrafttreten Element
 Erlass
 
 Erstfassung A 2006, 1761; A 2007, 5
-
-Fundstelle
 
 09.06.2010 01.01.2011
 
@@ -1324,7 +1345,9 @@ geändert
 A 2012, 1644; A 2013, 981, 1221; A
 2013, 1460, 1931
 
-19
+20
+
+Fundstelle
 
 742.1
 Beschluss Inkrafttreten Element
@@ -1337,6 +1360,8 @@ Art. 12
 
 totalrevidiert A 2012, 1644; A 2013, 981, 1221; A
 2013, 1460, 1931
+
+Fundstelle
 
 04.09.2013 01.01.2014
 
@@ -1560,9 +1585,19 @@ totalrevidiert A 2020, 2109, 2456; 2021, 124
 
 Art. 28n
 
+totalrevidiert A 2020, 2109, 2456; 2021, 124
+
+21.10.2020 01.01.2021
+
+Art. 28n
+
 eingefügt
 
-A 2020, 2109, 2456; 2021, 124
+21.10.2020 01.01.2021
+
+Art. 28o
+
+totalrevidiert A 2020, 2109, 2456; 2021, 124
 
 21.10.2020 01.01.2021
 
@@ -1582,15 +1617,52 @@ A 2020, 2109, 2456; 2021, 124
 
 21.10.2020 01.01.2021
 
+Art. 28p
+
+totalrevidiert A 2020, 2109, 2456; 2021, 124
+
+A 2020, 2109, 2456; 2021, 124
+
+21
+
+742.1
+Beschluss Inkrafttreten Element
+
+Änderung
+
+Fundstelle
+
+21.10.2020 01.01.2021
+
 Art. 38b
 
 eingefügt
 
 A 2020, 2109, 2456; 2021, 124
 
-20
+29.03.2023 01.07.2023
 
-Fundstelle
+Art. 5 Abs. 1, 5a. eingefügt
+
+2023-022
+
+29.03.2023 01.07.2023
+
+Titel 3.3
+
+eingefügt
+
+2023-022
+
+29.03.2023 01.07.2023
+
+Art. 9b
+
+eingefügt
+
+2023-022
+
+22
 
 742.1
 Änderungstabelle - Nach Artikel
@@ -1652,6 +1724,12 @@ Art. 5 Abs. 1, 2.
 geändert
 
 A 2010, 1093, 1575
+
+Art. 5 Abs. 1, 5a. 29.03.2023 01.07.2023
+
+eingefügt
+
+2023-022
 
 Art. 5 Abs. 1, 6.
 
@@ -1722,6 +1800,22 @@ Art. 9a Abs. 3
 geändert
 
 A 2014, 1873; A 2015, 52
+
+Titel 3.3
+
+29.03.2023 01.07.2023
+
+eingefügt
+
+2023-022
+
+Art. 9b
+
+29.03.2023 01.07.2023
+
+eingefügt
+
+2023-022
 
 Art. 12
 
@@ -1838,6 +1932,13 @@ Art. 26
 
 aufgehoben A 2013, 1462, 1931
 
+23
+
+742.1
+Element
+
+Beschluss Inkrafttreten Änderung
+
 Art. 27
 
 04.09.2013 01.01.2014
@@ -1859,15 +1960,6 @@ Titel 5
 geändert
 
 A 2010, 1093, 1575
-
-21
-
-742.1
-Element
-
-Beschluss Inkrafttreten Änderung
-
-Fundstelle
 
 Titel 5.1
 
@@ -2023,7 +2115,11 @@ Art. 28n
 
 eingefügt
 
-A 2020, 2109, 2456; 2021, 124
+Art. 28n
+
+21.10.2020 01.01.2021
+
+totalrevidiert A 2020, 2109, 2456; 2021, 124
 
 Art. 28o
 
@@ -2031,7 +2127,11 @@ Art. 28o
 
 eingefügt
 
-A 2020, 2109, 2456; 2021, 124
+Art. 28o
+
+21.10.2020 01.01.2021
+
+totalrevidiert A 2020, 2109, 2456; 2021, 124
 
 Art. 28p
 
@@ -2039,7 +2139,11 @@ Art. 28p
 
 eingefügt
 
-A 2020, 2109, 2456; 2021, 124
+Art. 28p
+
+21.10.2020 01.01.2021
+
+totalrevidiert A 2020, 2109, 2456; 2021, 124
 
 Titel 6
 
@@ -2093,6 +2197,29 @@ Art. 36
 
 aufgehoben A 2011, 1357; A 2012, 100
 
+24
+
+Fundstelle
+
+A 2010, 1093, 1575
+A 2010, 1093, 1575
+A 2010, 1093, 1575
+
+A 2010, 1093, 1575
+A 2020, 2109, 2456; 2021, 124
+A 2020, 2109, 2456; 2021, 124
+A 2020, 2109, 2456; 2021, 124
+
+A 2010, 1093, 1575
+A 2012, 1047, 1602
+
+742.1
+Element
+
+Beschluss Inkrafttreten Änderung
+
+Fundstelle
+
 Titel 8
 
 09.06.2010 01.01.2011
@@ -2117,13 +2244,4 @@ eingefügt
 
 A 2020, 2109, 2456; 2021, 124
 
-22
-
-A 2010, 1093, 1575
-A 2010, 1093, 1575
-A 2010, 1093, 1575
-
-A 2010, 1093, 1575
-
-A 2010, 1093, 1575
-A 2012, 1047, 1602
+25
