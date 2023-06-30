@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "612.117"
 title: "Verordnung über die Immobilien des Kantons"
 lang: "de"
-version: "2023-05-01"
-source: "https://www.lexfind.ch/tolv/230106/de"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/231598/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34253"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Immobilien des Kantons (ImmoV)
-Vom 8. März 2023 (Stand 1. Mai 2023)
+Vom 8. März 2023 (Stand 1. Juli 2023)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 27 Abs. 4 des Dekrets über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (DAF) vom 5. Juni 2012 1),
@@ -35,7 +35,7 @@ Begriffe
 a)
 Immobilien: Grundstücke, Bauten und Anlagen.
 b)
-Nutzerdepartemente: Alle Departementen, die Staatskanzlei, der Grosse Rat sowie die Gerichte als Nutzer von Immobilien.
+Nutzerdepartemente: Alle Departemente, die Staatskanzlei, der Grosse Rat sowie die Gerichte als Nutzer von Immobilien.
 c)
 Öffentliches Immobilienmanagement (PREM - Public Real Estate Management): Gesamtheit aller Massnahmen zur Deckung des Raumbedarfs der Nutzerdepartemente sowie zur Wahrung der Interessen des Kantons als Immobilieneigentümer und -besitzer oder als Bauherrschaft.
 
@@ -402,6 +402,44 @@ Staatsschreiberin
 FILIPPI
 
 9
+
+612.117
+Änderungstabelle - Nach Beschluss
+Beschluss
+07.06.2023
+
+10
+
+Inkrafttreten
+01.07.2023
+
+Element
+Anhang 01
+
+Änderung
+Inhalt geändert
+
+AGS Fundstelle
+2023/07-01
+
+612.117
+Änderungstabelle - Nach Paragraph
+Element
+Anhang 01
+
+Beschluss
+07.06.2023
+
+Inkrafttreten
+01.07.2023
+
+Änderung
+Inhalt geändert
+
+AGS Fundstelle
+2023/07-01
+
+11
 
 IMMOBILIEN-STANDARDS
 
