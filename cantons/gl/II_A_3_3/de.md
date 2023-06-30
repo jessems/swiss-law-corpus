@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II A/3/3"
 title: "Verordnung über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2023-05-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/3/3/versions/2415/show_as_json"
+version: "2023-07-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/II%20A/3/3/versions/2423/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7458"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Organisation des Regierungsrates und der Verwaltung
 
 (Regierungs- und Verwaltungsorganisationsverordnung; RVOV)
 
-Vom 21.03.2006 (Stand 01.05.2023)
+Vom 21.03.2006 (Stand 01.07.2023)
 
 Der Regierungsrat,
 
@@ -457,7 +457,7 @@ Der Departementsvorsteher oder die Departementsvorsteherin bzw. der Ratsschreibe
 - h. Handelsregister,
 - i. Stiftungsaufsicht (klassische Stiftungen),
 - k. Grundbuch,
-- l. Sekretariat Schlichtungsbehörde für Mietverhältnisse,
+- l. \* …
 - m. Konsumkredit,
 - n. Arbeitsrecht,
 - o. arbeitsmarktliche Massnahmen,
@@ -631,40 +631,48 @@ Der Departementsvorsteher oder die Departementsvorsteherin bzw. der Ratsschreibe
   -  Beschwerdewesen
   -  …
   -  Gemeindefragen
-  -  Entschädigungsbehörde Opferhilfegesetz
+  -  Opferhilfestelle
   -  …
   -  Einigungsstelle (administrativ zugewiesen)
+  -  Korporationswesen
+  -  Koordinationsstelle Häusliche Gewalt und Gewaltprävention
 - b. Hauptabteilung Wirtschaft und Arbeit
   -  Kontaktstelle für Wirtschaft
-  -  Handelsregister mit Stiftungsaufsicht
+  -  Handelsregister mit Stiftungsaufsicht (klassische Stiftungen)
   -  Kantonale Zentralstelle für wirtschaftliche Landesversorgung
   -  Abteilung Arbeit
-  -  Kantonale Amtsstelle Arbeit
+  -  Kantonale Amtsstelle Arbeit/Arbeitsmarkt (KAST/AM)
   -  Arbeitslosenkasse
-  -  Logistik arbeitsmarktliche Massnahmen
+  -  Logistik arbeitsmarktliche Massnahmen (LAM)
   -  Arbeitsinspektorat
   -  Abteilung Arbeitsvermittlung (RAV)
   -  Abteilung Landwirtschaft
   -  Kommission für Strukturverbesserungen und Betriebshilfe (administrativ zugewiesen)
-  -  Landwirtschaftskommission (administrativ zugewiesen)
+  -  Landwirtschaftskommission
   -  …
   -  Abteilung Grundbuchamt
 - c. Hauptabteilung Soziales
   -  Zentrale Dienste
-  -  Behindertenfragen
-  -  Asylwesen
+  -  Behindertenfragen und soziale Einrichtungen
+  -  …
   -  Kommission für Behindertenbauten
   -  Pflege und Betreuung
   -  Abteilung Kindes- und Erwachsenenschutz
   -  Kindes- und Erwachsenenschutz
   -  Erbschaft
+  -  Private Mandatstragende
   -  Abteilung Soziale Dienste
-  -  Sozialhilfe (bildet das Grundangebot und wird in drei Stützpunkten Nord, Mitte, Süd angeboten)
-  -  Alimentenhilfe
+  -  Existenzsicherung
+  -  …
   -  Opferberatungsstelle
-  -  strafrechtliche Mandate
-  -  zivilrechtliche Mandate
-  -  Pflegekinder
+  -  …
+  -  Berufsbeistandschaften
+  -  Kinder- und Jugendhilfe
+  -  Abteilung Asyl
+  -  Asylsozialhilfe
+  -  Integration Flüchtlinge
+  -  Zentrale Dienste
+  -  Rückkehrberatung
 - d. \* Sozialversicherungen Glarus (gemäss Art. 25 Abs. 3 RVOG administrativ zugewiesen)
   -  Ausgleichskasse/Familienausgleichskasse
   -  IV-Stelle
@@ -857,6 +865,27 @@ SBE IX/6 318
 | 28.03.2023 | 01.05.2023 | Art. A2-2 Abs. 1, c., 5.1. | aufgehoben | SBE 2023 10 |
 | 28.03.2023 | 01.05.2023 | Art. A2-2 Abs. 1, c., 5.2. | aufgehoben | SBE 2023 10 |
 | 28.03.2023 | 01.05.2023 | Art. A2-2 Abs. 1, c., 5.3. | eingefügt | SBE 2023 10 |
+| 23.05.2023 | 01.07.2023 | Art. A1-5 Abs. 1, l. | aufgehoben | SBE 2023 16 |
+| 23.05.2023 | 01.07.2023 | Art. A2-5 Abs. 1, a., 0.4. | geändert | SBE 2023 16 |
+| 23.05.2023 | 01.07.2023 | Art. A2-5 Abs. 1, a., 0.7. | eingefügt | SBE 2023 16 |
+| 23.05.2023 | 01.07.2023 | Art. A2-5 Abs. 1, a., 0.8. | eingefügt | SBE 2023 16 |
+| 23.05.2023 | 01.07.2023 | Art. A2-5 Abs. 1, b., 0.2. | geändert | SBE 2023 16 |
+| 23.05.2023 | 01.07.2023 | Art. A2-5 Abs. 1, b., 1.1. | geändert | SBE 2023 16 |
+| 23.05.2023 | 01.07.2023 | Art. A2-5 Abs. 1, b., 1.3. | geändert | SBE 2023 16 |
+| 23.05.2023 | 01.07.2023 | Art. A2-5 Abs. 1, b., 3.2. | geändert | SBE 2023 16 |
+| 23.05.2023 | 01.07.2023 | Art. A2-5 Abs. 1, c., 0.2. | geändert | SBE 2023 16 |
+| 23.05.2023 | 01.07.2023 | Art. A2-5 Abs. 1, c., 0.3. | aufgehoben | SBE 2023 16 |
+| 23.05.2023 | 01.07.2023 | Art. A2-5 Abs. 1, c., 1.3. | eingefügt | SBE 2023 16 |
+| 23.05.2023 | 01.07.2023 | Art. A2-5 Abs. 1, c., 2.1. | geändert | SBE 2023 16 |
+| 23.05.2023 | 01.07.2023 | Art. A2-5 Abs. 1, c., 2.2. | aufgehoben | SBE 2023 16 |
+| 23.05.2023 | 01.07.2023 | Art. A2-5 Abs. 1, c., 2.4. | aufgehoben | SBE 2023 16 |
+| 23.05.2023 | 01.07.2023 | Art. A2-5 Abs. 1, c., 2.5. | geändert | SBE 2023 16 |
+| 23.05.2023 | 01.07.2023 | Art. A2-5 Abs. 1, c., 2.6. | geändert | SBE 2023 16 |
+| 23.05.2023 | 01.07.2023 | Art. A2-5 Abs. 1, c., 3. | eingefügt | SBE 2023 16 |
+| 23.05.2023 | 01.07.2023 | Art. A2-5 Abs. 1, c., 3.1. | eingefügt | SBE 2023 16 |
+| 23.05.2023 | 01.07.2023 | Art. A2-5 Abs. 1, c., 3.2. | eingefügt | SBE 2023 16 |
+| 23.05.2023 | 01.07.2023 | Art. A2-5 Abs. 1, c., 3.3. | eingefügt | SBE 2023 16 |
+| 23.05.2023 | 01.07.2023 | Art. A2-5 Abs. 1, c., 3.4. | eingefügt | SBE 2023 16 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -899,6 +928,7 @@ SBE IX/6 318
 | Art. A1-3 Abs. 1, r. | 29.03.2022 | 01.08.2022 | eingefügt | SBE 2022 15 |
 | Art. A1-5 Abs. 1, e. | 16.12.2014 | 01.01.2015 | geändert | SBE 2014 69 |
 | Art. A1-5 Abs. 1, f. | 17.09.2013 | 01.01.2014 | aufgehoben | SBE 2013 35 |
+| Art. A1-5 Abs. 1, l. | 23.05.2023 | 01.07.2023 | aufgehoben | SBE 2023 16 |
 | Art. A1-5 Abs. 1, s. | 29.11.2022 | 01.01.2023 | geändert | SBE 2022 55 |
 | Art. A1-6 Abs. 1, e. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
 | Art. A1-6 Abs. 1, q. | 25.01.2011 | 01.02.2011 | geändert | SBE XII/1 8 |
@@ -965,16 +995,36 @@ SBE IX/6 318
 | Art. A2-5 | 25.01.2011 | 01.02.2011 | totalrevidiert | SBE XII/1 8 |
 | Art. A2-5 | 10.01.2013 | 01.01.2013 | totalrevidiert | SBE 2013 01 |
 | Art. A2-5 Abs. 1, a., 0.2. | 15.03.2022 | 01.04.2022 | aufgehoben | SBE 2022 11 |
+| Art. A2-5 Abs. 1, a., 0.4. | 23.05.2023 | 01.07.2023 | geändert | SBE 2023 16 |
 | Art. A2-5 Abs. 1, a., 0.5. | 15.03.2022 | 01.04.2022 | aufgehoben | SBE 2022 11 |
+| Art. A2-5 Abs. 1, a., 0.7. | 23.05.2023 | 01.07.2023 | eingefügt | SBE 2023 16 |
+| Art. A2-5 Abs. 1, a., 0.8. | 23.05.2023 | 01.07.2023 | eingefügt | SBE 2023 16 |
 | Art. A2-5 Abs. 1, b., 0.2. | 15.03.2022 | 01.04.2022 | geändert | SBE 2022 11 |
+| Art. A2-5 Abs. 1, b., 0.2. | 23.05.2023 | 01.07.2023 | geändert | SBE 2023 16 |
+| Art. A2-5 Abs. 1, b., 1.1. | 23.05.2023 | 01.07.2023 | geändert | SBE 2023 16 |
+| Art. A2-5 Abs. 1, b., 1.3. | 23.05.2023 | 01.07.2023 | geändert | SBE 2023 16 |
 | Art. A2-5 Abs. 1, b., 3.2. | 16.12.2014 | 01.01.2015 | geändert | SBE 2014 69 |
+| Art. A2-5 Abs. 1, b., 3.2. | 23.05.2023 | 01.07.2023 | geändert | SBE 2023 16 |
 | Art. A2-5 Abs. 1, b., 3.3. | 16.12.2014 | 01.01.2015 | aufgehoben | SBE 2014 69 |
 | Art. A2-5 Abs. 1, b., 3.4. | 16.12.2014 | 01.01.2015 | aufgehoben | SBE 2014 69 |
 | Art. A2-5 Abs. 1, c., 0.1. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
 | Art. A2-5 Abs. 1, c., 0.2. | 29.11.2022 | 01.01.2023 | geändert | SBE 2022 55 |
+| Art. A2-5 Abs. 1, c., 0.2. | 23.05.2023 | 01.07.2023 | geändert | SBE 2023 16 |
+| Art. A2-5 Abs. 1, c., 0.3. | 23.05.2023 | 01.07.2023 | aufgehoben | SBE 2023 16 |
 | Art. A2-5 Abs. 1, c., 0.5. | 29.11.2022 | 01.01.2023 | eingefügt | SBE 2022 55 |
 | Art. A2-5 Abs. 1, c., 1.2. | 18.06.2019 | 01.07.2019 | geändert | SBE 2019 11 |
+| Art. A2-5 Abs. 1, c., 1.3. | 23.05.2023 | 01.07.2023 | eingefügt | SBE 2023 16 |
+| Art. A2-5 Abs. 1, c., 2.1. | 23.05.2023 | 01.07.2023 | geändert | SBE 2023 16 |
 | Art. A2-5 Abs. 1, c., 2.2. | 24.06.2015 | 01.01.2016 | geändert | SBE 2015 36 |
+| Art. A2-5 Abs. 1, c., 2.2. | 23.05.2023 | 01.07.2023 | aufgehoben | SBE 2023 16 |
+| Art. A2-5 Abs. 1, c., 2.4. | 23.05.2023 | 01.07.2023 | aufgehoben | SBE 2023 16 |
+| Art. A2-5 Abs. 1, c., 2.5. | 23.05.2023 | 01.07.2023 | geändert | SBE 2023 16 |
+| Art. A2-5 Abs. 1, c., 2.6. | 23.05.2023 | 01.07.2023 | geändert | SBE 2023 16 |
+| Art. A2-5 Abs. 1, c., 3. | 23.05.2023 | 01.07.2023 | eingefügt | SBE 2023 16 |
+| Art. A2-5 Abs. 1, c., 3.1. | 23.05.2023 | 01.07.2023 | eingefügt | SBE 2023 16 |
+| Art. A2-5 Abs. 1, c., 3.2. | 23.05.2023 | 01.07.2023 | eingefügt | SBE 2023 16 |
+| Art. A2-5 Abs. 1, c., 3.3. | 23.05.2023 | 01.07.2023 | eingefügt | SBE 2023 16 |
+| Art. A2-5 Abs. 1, c., 3.4. | 23.05.2023 | 01.07.2023 | eingefügt | SBE 2023 16 |
 | Art. A2-5 Abs. 1, d. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
 | Art. A2-5 Abs. 1, d., 1. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
 | Art. A2-5 Abs. 1, d., 2. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 22 |
