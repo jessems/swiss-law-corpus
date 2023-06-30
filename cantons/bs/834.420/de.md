@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "834.420"
 title: "Beschluss des Regierungsrates betreffend Liste der Pflegeheime für den Kanton Basel-Stadt"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224099/de"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/230764/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2837"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Pflegeheimliste: RRB
 
 Beschluss des Regierungsrates betreffend Liste der Pflegeheime für den
 Kanton Basel-Stadt
-Vom 12. Dezember 1995 (Stand 1. Januar 2023)
+Vom 12. Dezember 1995 (Stand 1. Juli 2023)
 Der Regierungsrat des Kantons Basel-Stadt erlässt,
 1. gestützt auf Art. 35 Abs. 2 lit. k und Art. 39 Abs. 3 des Bundesgesetzes über die Krankenversi cherung (KVG) vom 18. März 1994 1) sowie § 6 der Verordnung über die Krankenversicherung im
 Kanton Basel-Stadt (KVO) vom 7. November 1995 2), die Liste der Pflegeheime für den Kanton BaselStadt gemäss Anhang.
@@ -45,8 +45,6 @@ Umbenennung «Sanitätsdepartement des Kantons Basel-Stadt» in «Gesundheitsdep
 Anhang 834.420
 
 Pflegeheimliste: RRB
-
-2)
 
 Schützengasse 60
 4125 Riehen
@@ -94,6 +92,14 @@ Hammerstrasse 88
 
 30
 
+1)
+
+Fassung vom 20. Juni 2023, in Kraft seit 1. Juli 2023 (KB 24.06.2023)
+
+2)
+
+Zusätzliche 30 Pflegeplätze sind auf der Pflegeheimliste Basel-Landschaft aufgeführt.
+
 Nichttarifplätze
 
 Adullam Pflegezentrum Riehen
@@ -108,32 +114,29 @@ Plätze in Demenzabteilungen
 
 133
 
+Adresse
+Mittlere Strasse 15
+4056 Basel
+
+Pflegeheim
+Adullam Pflegezentrum Basel2)
+
 Psychiatrieplätze
 
 psychogeriatrische Plätze
 
-Mittlere Strasse 15
-4056 Basel
-
-Adresse
+11
 
 allgemeine Pflegeheimplätze
 
-11
-
-Plätze Total
-
 14
 
-Adullam Pflegezentrum Basel2)
-
-Pflegeheim
-1)
+Plätze Total
 
 Plätze in Pflegewohngruppen
 
 Anhang
-Liste der Pflegeheime für den Kanton Basel-Stadt 2023 (Stand 1. Januar 2023)1
+Liste der Pflegeheime für den Kanton Basel-Stadt 2023 (Stand 1. Juli 2023)1)
 
 15
 
@@ -142,9 +145,6 @@ Liste der Pflegeheime für den Kanton Basel-Stadt 2023 (Stand 1. Januar 2023)1
 20
 
 2
-
-Fassung vom 20. Dezember 2022, in Kraft seit 1. Januar 2023 (KB 24.12.2022)
-Zusätzliche 30 Pflegeplätze sind auf der Pflegeheimliste Basel-Landschaft aufgeführt.
 
 1
 
@@ -733,8 +733,8 @@ Plätze in Pflegewohngruppen
 Alterszentrum Wiesendamm
 Wiesendamm 20 / 22
 4057 Basel
-57
-48
+67
+58
 9
 
 Alterszentrum Zum Wasserturm
@@ -744,8 +744,8 @@ Giornicostrasse 144
 40
 
 Total
-2993
-2193
+3003
+2203
 
 Plätze in Demenzabteilungen
 Psychiatrieplätze
