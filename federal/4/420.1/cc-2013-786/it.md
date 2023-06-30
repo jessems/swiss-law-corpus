@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/786"
 title: "Legge federale del 14 dicembre 2012 sulla promozione della ricerca e dell'innovazione (LPRI)"
 short: "LPRI"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/786/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2013-786-20230101-it-xml-8.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/786/20230701/it/xml/fedlex-data-admin-ch-eli-cc-2013-786-20230701-it-xml-13.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulla promozione della ricerca e dell’innovazione
 
 (LPRI)
 
-del 14 dicembre 2012 (Stato 1° gennaio 2023) (Stato 1° gennaio 2023)
+del 14 dicembre 2012 (Stato 1° luglio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -558,6 +558,7 @@ Nei trattati può anche stipulare accordi concernenti:
 - c. la protezione e l’attribuzione della proprietà intellettuale generata o necessaria nell’ambito della cooperazione scientifica;
 - d. la partecipazione della Confederazione a persone giuridiche di diritto pubblico o privato;
 - e. l’adesione a organizzazioni internazionali;
+- e<sup>bis</sup>.[^60] l’adesione a infrastrutture di ricerca internazionali con sede all’estero rette dal regolamento (CE) n. 723/2009[^61];
 - f. le attività di controllo svolte da rappresentanti di Paesi terzi e da organizzazioni internazionali in centri di ricerca universitari e in altre istituzioni di ricerca private o pubbliche in Svizzera.
 
 <sup>3</sup> Se i trattati di cui al capoverso 1 interessano i loro compiti, gli organi di ricerca, la Conferenza svizzera delle scuole universitarie e il settore dei PF devono essere previamente sentiti.
@@ -589,7 +590,7 @@ La Confederazione può sostenere il parco svizzero dell’innovazione mediante:
 - c. la cessione di fondi adeguati della Confederazione in diritto di superficie con rinuncia limitata nel tempo agli interessi sul diritto di superficie;
 - d. l’acquisto di fondi appartenenti a terzi;
 - e. una combinazione dei provvedimenti di cui alle lettere a–d;
-- f.[^60] altre misure indispensabili al successo dei parchi dell’innovazione che non possono essere realizzate attraverso la promozione ordinaria di cui all’articolo 7 capoverso 1, in particolare prestiti senza interessi limitati nel tempo, altre modalità di finanziamento appropriate o sussidi per le spese d’esercizio dell’istituzione responsabile di cui al capoverso 2 lettera b.
+- f.[^62] altre misure indispensabili al successo dei parchi dell’innovazione che non possono essere realizzate attraverso la promozione ordinaria di cui all’articolo 7 capoverso 1, in particolare prestiti senza interessi limitati nel tempo, altre modalità di finanziamento appropriate o sussidi per le spese d’esercizio dell’istituzione responsabile di cui al capoverso 2 lettera b.
 
 <sup>2</sup>
 
@@ -637,9 +638,9 @@ L’Assemblea federale stabilisce per un periodo pluriennale, mediante decreto f
 
 - a. il limite di spesa per le istituzioni di promozione della ricerca;
 - b. il limite di spesa per i sussidi destinati alle strutture di ricerca d’importanza nazionale;
-- c.[^61] il limite di spesa per la promozione dell’innovazione da parte di Innosuisse;
+- c.[^63] il limite di spesa per la promozione dell’innovazione da parte di Innosuisse;
 - d. i crediti d’impegno per i sussidi nell’ambito della cooperazione internazionale nel settore della ricerca e dell’innovazione;
-- e.[^62] il limite di spesa per le spese d’esercizio dell’istituzione responsabile del parco svizzero dell’innovazione secondo l’articolo 33 capoverso 2 lettera b.
+- e.[^64] il limite di spesa per le spese d’esercizio dell’istituzione responsabile del parco svizzero dell’innovazione secondo l’articolo 33 capoverso 2 lettera b.
 
 ###### Art. 37 Liberazione e versamento dei mezzi finanziari
 
@@ -647,7 +648,7 @@ L’Assemblea federale stabilisce per un periodo pluriennale, mediante decreto f
 
 <sup>2</sup> I sussidi federali destinati alle strutture di ricerca d’importanza nazionale (art. 15) sono liberati conformemente a quanto disposto nelle relative decisioni e nelle convenzioni sulle prestazioni.
 
-<sup>3</sup> I sussidi federali liberati sono versati conformemente all’articolo 23 della legge del 5 ottobre 1990[^63] sui sussidi.
+<sup>3</sup> I sussidi federali liberati sono versati conformemente all’articolo 23 della legge del 5 ottobre 1990[^65] sui sussidi.
 
 <sup>4</sup>
 
@@ -662,9 +663,9 @@ I sussidi federali destinati alla cooperazione internazionale sono liberati e ve
 
 <sup>1</sup> Le istituzioni di promozione della ricerca esigono la restituzione dei mezzi da loro accordati se sono stati versati a torto o se il beneficiario, nonostante diffida, disattende gli obblighi imposti.
 
-<sup>2</sup> Il diritto alla restituzione si prescrive in tre anni dal momento in cui il finanziatore ne ha avuto conoscenza, ma in ogni caso in dieci anni dal momento in cui è sorto.[^64]
+<sup>2</sup> Il diritto alla restituzione si prescrive in tre anni dal momento in cui il finanziatore ne ha avuto conoscenza, ma in ogni caso in dieci anni dal momento in cui è sorto.[^66]
 
-<sup>2bis</sup> Se il fatto da cui deriva il diritto alla restituzione commesso dal beneficiario costituisce un fatto punibile, tale diritto si prescrive al più presto alla scadenza del termine di prescrizione dell’azione penale. Se la prescrizione dell’azione penale si estingue a seguito di una sentenza penale di prima istanza, esso si prescrive al più presto in tre anni dalla comunicazione della sentenza.[^65]
+<sup>2bis</sup> Se il fatto da cui deriva il diritto alla restituzione commesso dal beneficiario costituisce un fatto punibile, tale diritto si prescrive al più presto alla scadenza del termine di prescrizione dell’azione penale. Se la prescrizione dell’azione penale si estingue a seguito di una sentenza penale di prima istanza, esso si prescrive al più presto in tre anni dalla comunicazione della sentenza.[^67]
 
 <sup>3</sup> Le istituzioni di promozione della ricerca impiegano i mezzi restituiti per i compiti loro conferiti dalla Confederazione. Riferiscono in merito nei loro rapporti annuali.
 
@@ -689,7 +690,7 @@ Se i risultati della ricerca finanziata in tutto o in parte dalla Confederazione
 
 <sup>2</sup> Gli organi di ricerca coordinano le attività tra di loro informandosi reciprocamente e tempestivamente.
 
-<sup>3</sup> Le istituzioni di promozione della ricerca, Innosuisse[^66] e l’Amministrazione federale, per quanto svolga compiti di promozione della ricerca o dell’innovazione, coordinano le loro attività armonizzando i provvedimenti di promozione e collaborando nell’ambito delle rispettive attività di promozione. Nei loro sforzi di coordinamento, tengono conto delle esigenze dell’insegnamento, della ricerca svolta senza l’aiuto della Confederazione, della ricerca condotta all’estero e del coordinamento secondo la LPSU[^67].
+<sup>3</sup> Le istituzioni di promozione della ricerca, Innosuisse[^68] e l’Amministrazione federale, per quanto svolga compiti di promozione della ricerca o dell’innovazione, coordinano le loro attività armonizzando i provvedimenti di promozione e collaborando nell’ambito delle rispettive attività di promozione. Nei loro sforzi di coordinamento, tengono conto delle esigenze dell’insegnamento, della ricerca svolta senza l’aiuto della Confederazione, della ricerca condotta all’estero e del coordinamento secondo la LPSU[^69].
 
 ## Sezione 2: Coordinamento da parte del Consiglio federale
 
@@ -746,7 +747,7 @@ Gli strumenti di pianificazione della politica della ricerca e dell’innovazion
 
 <sup>1</sup> Il DEFR incarica commissioni composte di esperti nazionali o internazionali di verificare periodicamente la politica svizzera di promozione della ricerca e dell’innovazione o parti di essa.
 
-<sup>2</sup> Chiede al Consiglio svizzero della scienza[^68] un parere sui risultati.
+<sup>2</sup> Chiede al Consiglio svizzero della scienza[^70] un parere sui risultati.
 
 <sup>3</sup> In casi specifici può incaricare il Consiglio svizzero della scienza di effettuare o di coordinare le verifiche di cui al capoverso 1.
 
@@ -775,9 +776,9 @@ Devono elaborare programmi pluriennali:
 - c. le strutture di ricerca d’importanza nazionale sostenute secondo la presente legge;
 - d. i servizi dell’Amministrazione federale designati dal Consiglio federale.
 
-<sup>2</sup> Le scuole universitarie che ricevono sussidi secondo il capitolo 8 della LPSU[^69] forniscono le informazioni necessarie sulle loro ricerche nell’ambito della procedura prevista dalla LPSU.
+<sup>2</sup> Le scuole universitarie che ricevono sussidi secondo il capitolo 8 della LPSU[^71] forniscono le informazioni necessarie sulle loro ricerche nell’ambito della procedura prevista dalla LPSU.
 
-<sup>3</sup> I due PF e i centri di ricerca del settore dei PF forniscono le informazioni necessarie sulle loro ricerche nell’ambito della procedura prevista dalla legge del 4 ottobre 1991[^70] sui PF.
+<sup>3</sup> I due PF e i centri di ricerca del settore dei PF forniscono le informazioni necessarie sulle loro ricerche nell’ambito della procedura prevista dalla legge del 4 ottobre 1991[^72] sui PF.
 
 ###### Art. 47 Procedura
 
@@ -837,7 +838,7 @@ Le istituzioni di promozione della ricerca, Innosuisse e l’Amministrazione fed
 
 <sup>1</sup> Il Consiglio federale dispone le rilevazioni statistiche necessarie all’applicazione della presente legge.
 
-<sup>2</sup> Sente dapprima gli organi di ricerca interessati e, se le rilevazioni concernono i beneficiari dei sussidi secondo la LPSU[^71] o la legge del 4 ottobre 1991[^72] sui PF, la Conferenza svizzera delle scuole universitarie o il Consiglio dei PF.
+<sup>2</sup> Sente dapprima gli organi di ricerca interessati e, se le rilevazioni concernono i beneficiari dei sussidi secondo la LPSU[^73] o la legge del 4 ottobre 1991[^74] sui PF, la Conferenza svizzera delle scuole universitarie o il Consiglio dei PF.
 
 <sup>3</sup> Nei limiti previsti dall’articolo 50, assicura l’informazione sui progetti di ricerca e d’innovazione dell’Amministrazione federale e del settore dei PF.
 
@@ -847,7 +848,7 @@ Le istituzioni di promozione della ricerca, Innosuisse e l’Amministrazione fed
 
 ###### Art. 54 Compiti
 
-<sup>1</sup> Il Consiglio svizzero della scienza (CSS[^73]) è una commissione extraparlamentare ai sensi dell’articolo 57*a* capoverso 1 della legge del 21 marzo 1997[^74] sull’organizzazione del Governo e dell’Amministrazione. Presta consulenza al Consiglio federale, di propria iniziativa o su mandato del Consiglio federale o del DEFR, in tutte le questioni relative alla politica della ricerca e dell’innovazione.
+<sup>1</sup> Il Consiglio svizzero della scienza (CSS[^75]) è una commissione extraparlamentare ai sensi dell’articolo 57*a* capoverso 1 della legge del 21 marzo 1997[^76] sull’organizzazione del Governo e dell’Amministrazione. Presta consulenza al Consiglio federale, di propria iniziativa o su mandato del Consiglio federale o del DEFR, in tutte le questioni relative alla politica della ricerca e dell’innovazione.
 
 <sup>2</sup>
 
@@ -869,7 +870,7 @@ Su mandato del Consiglio federale o del DEFR, svolge i seguenti compiti:
 
 <sup>2</sup> Il CSS si compone di 10–15 membri. Questi dispongono di comprovate competenze interdisciplinari in materia di scienza, formazione professionale e innovazione.
 
-<sup>3</sup> Il CSS disciplina la sua organizzazione e la sua gestione in un’ordinanza. Questa sottostà all’approvazione del Consiglio federale.[^75]
+<sup>3</sup> Il CSS disciplina la sua organizzazione e la sua gestione in un’ordinanza. Questa sottostà all’approvazione del Consiglio federale.[^77]
 
 # Capitolo 7: Disposizioni finali
 
@@ -879,15 +880,15 @@ Il Consiglio federale emana le disposizioni d’esecuzione.
 
 ###### Art. 57 Abrogazione e modifica del diritto vigente
 
-<sup>1</sup> Fatto salvo il capoverso 2, la legge federale del 7 ottobre 1983[^76] sulla promozione della ricerca e dell’innovazione è abrogata.
+<sup>1</sup> Fatto salvo il capoverso 2, la legge federale del 7 ottobre 1983[^78] sulla promozione della ricerca e dell’innovazione è abrogata.
 
-<sup>2</sup> Gli articoli 5 lettera b numeri 2 e 3, 6 capoverso 1 lettere b e c nonché 24 capoverso 2 della legge federale del 7 ottobre 1983 sulla promozione della ricerca e dell’innovazione restano applicabili fino all’entrata in vigore della LPSU[^77].
+<sup>2</sup> Gli articoli 5 lettera b numeri 2 e 3, 6 capoverso 1 lettere b e c nonché 24 capoverso 2 della legge federale del 7 ottobre 1983 sulla promozione della ricerca e dell’innovazione restano applicabili fino all’entrata in vigore della LPSU[^79].
 
 <sup>3</sup> La LPSU è modificata come segue:
 
-…[^78]
+…[^80]
 
-###### Art. 57a[^79] Disposizione transitoria della modifica del 17 giugno 2016
+###### Art. 57a[^81] Disposizione transitoria della modifica del 17 giugno 2016
 
 I consulenti che al momento dell’entrata in vigore della modifica del 17 giugno 2016 esercitano una delle attività di cui all’articolo 20 capoversi 2 lettera a e 3 sono considerati qualificati ai sensi dell’articolo 21 nel quadro del contratto in corso.
 
@@ -899,96 +900,98 @@ I consulenti che al momento dell’entrata in vigore della modifica del 17 giugn
 
 <sup>3</sup>
 
-Mette in vigore le disposizioni qui appresso simultaneamente alla LPSU[^80]:
+Mette in vigore le disposizioni qui appresso simultaneamente alla LPSU[^82]:
 
 - a. articolo 4 lettera c numero 2;
 - b. articolo 7 capoverso 1 lettera b;
 - c. articolo 46 capoverso 2.
 
-<sup>4</sup> All’entrata in vigore della LPSU, gli articoli 5 lettera b numeri 2 e 3, 6 capoverso 1 lettere b e c nonché 24 capoverso 2 della legge federale del 7 ottobre 1983[^81] sulla promozione della ricerca e dell’innovazione sono abrogati.
+<sup>4</sup> All’entrata in vigore della LPSU, gli articoli 5 lettera b numeri 2 e 3, 6 capoverso 1 lettere b e c nonché 24 capoverso 2 della legge federale del 7 ottobre 1983[^83] sulla promozione della ricerca e dell’innovazione sono abrogati.
 
-Data dell’entrata in vigore: 1° gennaio 2014[^82] <br>Art. 4 lett. c n. 2, 7 cpv. 1 lett. b e 46 cpv. 2 entrano in vigore simultaneamente alla LPSU <br>(art. 58 cpv. 3).[^83]
+Data dell’entrata in vigore: 1° gennaio 2014[^84] <br>Art. 4 lett. c n. 2, 7 cpv. 1 lett. b e 46 cpv. 2 entrano in vigore simultaneamente alla LPSU <br>(art. 58 cpv. 3).[^85]
 
 [^1]: RS 101
 [^2]: FF 2011 7811
-[^3]: Nuovo testo giusta il n. I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^3]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
 [^4]: Nuovo testo giusta l’all. n. 2 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
 [^5]: RS 420.2
 [^6]: RS 414.20
 [^7]: RS 414.20
 [^8]: Nuovo testo giusta l’all. n. 2 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
 [^9]: Nuovo testo giusta l’all. n. 2 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
-[^10]: Nuovo testo giusta il n. I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^10]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
 [^11]: Nuovo testo giusta l’all. n. 2 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
-[^12]: Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° feb. 2017 (RU 2017 163; FF 2016 2701).
-[^13]: Nuovo testo del secondo per. giusta il n. I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
-[^14]: Per. introdotto dal n. I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
-[^15]: Nuovo testo giusta il n. I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
-[^16]: Nuovo testo giusta il n. I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
-[^17]: Nuovo testo giusta il n. I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
-[^18]: Nuovo testo giusta il n. I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
-[^19]: Nuovo testo giusta il n. I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^12]: Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° feb. 2017 (RU 2017 163; FF 2016 2701).
+[^13]: Nuovo testo del secondo per. giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^14]: Per. introdotto dalla cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^15]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^16]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^17]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^18]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^19]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
 [^20]: RS 616.1
 [^21]: RS 313.0
 [^22]: RS 172.021
-[^23]: Nuovo testo giusta il n. I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
-[^24]: Nuovo testo giusta il n. I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^23]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^24]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
 [^25]: Nuovo testo giusta l’all. n. 2 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
-[^26]: Nuovo testo giusta il n. I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^26]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
 [^27]: Introdotto dall’all. n. 2 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
-[^28]: Nuovo testo giusta il n. I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
-[^29]: Introdotta dal n. I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
-[^30]: Introdotta dall’all. n. 2 della L del 17 giu. 2016 su Innosuisse (RU 2016 4259, 2017 131; FF 2015 7833). Nuovo testo giusta il n. I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^28]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^29]: Introdotta dalla cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^30]: Introdotta dall’all. n. 2 della L del 17 giu. 2016 su Innosuisse (RU 2016 4259, 2017 131; FF 2015 7833). Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
 [^31]: RS 420.2
-[^32]: Nuovo testo giusta il n. I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
-[^33]: Introdotto dal n. I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
-[^34]: Abrogata dal n. I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), con effetto dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
-[^35]: Nuovo testo giusta il n. I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
-[^36]: Introdotto dal n. I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
-[^37]: Introdotto dal n. I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
-[^38]: Nuovo testo giusta il n. I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
-[^39]: Introdotto dal n. I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
-[^40]: Introdotto dal n. I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 15 apr. 2022 (RU 2022 221; FF 2021 480).
-[^41]: Nuovo testo giusta il n. I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 15 apr. 2022 (RU 2022 221; FF 2021 480).
-[^42]: Nuovo testo giusta il n. I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
-[^43]: Introdotto dal n. I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
-[^44]: Nuovo testo giusta il n. I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
-[^45]: Nuovo testo giusta il n. I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
-[^46]: Introdotto dal n. I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^32]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^33]: Introdotto dalla cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^34]: Abrogata dalla cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), con effetto dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^35]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^36]: Introdotto dalla cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^37]: Introdotto dalla cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^38]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^39]: Introdotto dalla cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^40]: Introdotto dalla cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 15 apr. 2022 (RU 2022 221; FF 2021 480).
+[^41]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 15 apr. 2022 (RU 2022 221; FF 2021 480).
+[^42]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^43]: Introdotto dalla cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^44]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^45]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^46]: Introdotto dalla cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
 [^47]: Nuovo testo giusta l’all. n. 2 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
-[^48]: Introdotto dal n. I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
-[^49]: Nuovo testo giusta il n. I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^48]: Introdotto dalla cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^49]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
 [^50]: Nuovo testo giusta l’all. n. 2 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
 [^51]: RS 616.1
 [^52]: RS 616.1
 [^53]: RS 313.0
-[^54]: Nuovo testo giusta il n. I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
-[^55]: Nuovo testo giusta il n. I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
-[^56]: Introdotta dal n. I della LF del 27 set. 2013, in vigore dal 1° mar. 2014 (RU 2014 463; FF 2013 1687).
-[^57]: Introdotta dal n. I della LF del 27 set. 2013, in vigore dal 1° mar. 2014 (RU 2014 463; FF 2013 1687).
-[^58]: Originaria lett. d. Nuovo testo giusta il n. I della LF del 30 set. 2016, in vigore dal 1° mar. 2017 (RU 2017 163; FF 2016 2701).
-[^59]: Originaria lett. e. Abrogata dal n. I della LF del 30 set. 2016, con effetto dal 1° mar. 2017 (RU 2017 163; FF 2016 2701).
-[^60]: Nuovo testo giusta il n. I della LF del 25 set. 2020, in vigore dal 15 apr. 2021 (RU 2021 186; FF 2020 3295).
-[^61]: Nuovo testo giusta l’all. n. 2 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
-[^62]: Introdotta dal n. I della LF del 25 set. 2020, in vigore dal 15 apr. 2021 (RU 2021 186; FF 2020 3295).
-[^63]: RS 616.1
-[^64]: Nuovo testo giusta l’all. n. 5 della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
-[^65]: Introdotto dall’all. n. 5 della LF del 15 giu. (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
-[^66]: Nuova espr. giusta l’all. n. 2 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833). Di detta mod. è tenuto conto in tutto il presente testo.
-[^67]: RS 414.20
+[^54]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^55]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^56]: Introdotta dalla cifra I della LF del 27 set. 2013, in vigore dal 1° mar. 2014 (RU 2014 463; FF 2013 1687).
+[^57]: Introdotta dalla cifra I della LF del 27 set. 2013, in vigore dal 1° mar. 2014 (RU 2014 463; FF 2013 1687).
+[^58]: Originaria lett. d. Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° mar. 2017 (RU 2017 163; FF 2016 2701).
+[^59]: Originaria lett. e. Abrogata dalla cifra I della LF del 30 set. 2016, con effetto dal 1° mar. 2017 (RU 2017 163; FF 2016 2701).
+[^60]: Introdotta dalla cifra I della LF del 16 dic. 2022, in vigore dal 1° lug. 2023 (RU 2023 226; FF 2022 1137).
+[^61]: Regolamento (CE) n. 723/2009 del Consiglio, del 25 giugno 2009, relativo al quadro giuridico comunitario applicabile ad un consorzio per un’infrastruttura europea di ricerca (ERIC), GU L 206 dell’8.8.2009, pag. 1; modificato da ultimo dal regolamento (UE) n. 1261/2013, GU L 326 del 6.12.2013, pag. 1.
+[^62]: Nuovo testo giusta la cifra I della LF del 25 set. 2020, in vigore dal 15 apr. 2021 (RU 2021 186; FF 2020 3295).
+[^63]: Nuovo testo giusta l’all. n. 2 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
+[^64]: Introdotta dalla cifra I della LF del 25 set. 2020, in vigore dal 15 apr. 2021 (RU 2021 186; FF 2020 3295).
+[^65]: RS 616.1
+[^66]: Nuovo testo giusta l’all. n. 5 della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
+[^67]: Introdotto dall’all. n. 5 della LF del 15 giu. (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
 [^68]: Nuova espr. giusta l’all. n. 2 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833). Di detta mod. è tenuto conto in tutto il presente testo.
 [^69]: RS 414.20
-[^70]: RS 414.110
+[^70]: Nuova espr. giusta l’all. n. 2 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833). Di detta mod. è tenuto conto in tutto il presente testo.
 [^71]: RS 414.20
 [^72]: RS 414.110
-[^73]: Nuova espr. giusta l’all. n. 2 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833). Di detta mod. è tenuto conto in tutto il presente testo.
-[^74]: RS 172.010
-[^75]: Nuovo testo giusta il n. I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
-[^76]: [RU 1984 28; 1992 1027 art. 19; 1993 901 all. 3 n. 3, 2080 all. n. 9; 1996 99; 2000 1858; 2003 4265; 2004 4261; 2006 2197 all. n. 39; 2008 433; 2010 651; 2011 4497 n. I 1; 2012 3655 n. I 13; 2013 2639]
-[^77]: RS 414.20
-[^78]: La mod. può essere consultata alla RU 2013 4425.
-[^79]: Introdotto dall’all. n. 2 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
-[^80]: RS 414.20
-[^81]: [RU 1984 28, 2008 433]
-[^82]: DCF del 29 nov. 2013.
-[^83]: RS 414.20; in vigore dal 1° gen. 2015 (RU 2014 4103).
+[^73]: RS 414.20
+[^74]: RS 414.110
+[^75]: Nuova espr. giusta l’all. n. 2 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833). Di detta mod. è tenuto conto in tutto il presente testo.
+[^76]: RS 172.010
+[^77]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^78]: [RU 1984 28; 1992 1027 art. 19; 1993 901 all. 3 n. 3, 2080 all. n. 9; 1996 99; 2000 1858; 2003 4265; 2004 4261; 2006 2197 all. n. 39; 2008 433; 2010 651; 2011 4497 cifra I n. 1; 2012 3655 cifra I n. 13; 2013 2639]
+[^79]: RS 414.20
+[^80]: La mod. può essere consultata alla RU 2013 4425.
+[^81]: Introdotto dall’all. n. 2 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
+[^82]: RS 414.20
+[^83]: [RU 1984 28, 2008 433]
+[^84]: DCF del 29 nov. 2013.
+[^85]: RS 414.20; in vigore dal 1° gen. 2015 (RU 2014 4103).
