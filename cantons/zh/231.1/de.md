@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "231.1"
 title: "Kantonale Zivilstandsverordnung"
 lang: "de"
-version: "2023-01-01"
-source: "https://zh.odat.ch/cc/231.1-119.html"
+version: "2023-07-01"
+source: "https://zh.odat.ch/cc/231.1-122.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22773"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -39,26 +39,26 @@ Der Kanton führt ein Sonderzivilstandsamt. Es wird vom Gemeindeamt geführt. Es
 
 # B. Geschäftsbetrieb
 
-###### § 2[^3] Amtsräume
+###### § 2[^6] Amtsräume
 
 <sup>1</sup> Die Sitzgemeinde des Zivilstandsamtes sorgt für zweckdienliche Räumlichkeiten zur Ausübung der zivilstandsamtlichen Tätigkeiten.
 
-<sup>2</sup> Die Sitzgemeinde des Zivilstandsamtes stellt für Trauungen und für die Beurkundung von eingetragenen Partnerschaften unentgeltlich mindestens ein Lokal zur Verfügung. Daneben kann sie weitere Lokale festlegen und deren Benützung gegen Entgelt vorsehen.
+<sup>2</sup> Die Sitzgemeinde des Zivilstandsamtes stellt für Trauungen und zeremonielle Umwandlungen von eingetragenen Partnerschaften in Ehen unentgeltlich mindestens ein Lokal zur Verfügung. Daneben kann sie weitere Lokale festlegen und deren Benützung gegen Entgelt vorsehen.
 
-<sup>3</sup> Lokale für Trauungen und für die Beurkundung von eingetragenen Partnerschaften sind
+<sup>3</sup> Lokale für Trauungen und zeremonielle Umwandlungen von eingetragenen Partnerschaften in Ehen sind
 
 - a. dem Anlass würdig,
 - b. für alle Paare zu den gleichen Bedingungen benutzbar,
 - c. dem Publikum kostenfrei zugänglich,
 - d. für Personen mit Behinderung geeignet.
 
-<sup>4</sup> Die Sitzgemeinde des Zivilstandsamtes meldet dem Gemeindeamt die Lokale für Trauungen und für die Beurkundung von eingetragenen Partnerschaften vor ihrer Benützung.
+<sup>4</sup> Die Sitzgemeinde des Zivilstandsamtes meldet dem Gemeindeamt die Lokale für Trauungen und zeremonielle Umwandlungen von eingetragenen Partnerschaften in Ehen vor ihrer Benützung.
 
-###### § 3[^3] Öffnungszeiten
+###### § 3[^6] Öffnungszeiten
 
-<sup>1</sup> Das Zivilstandsamt legt im Einvernehmen mit dem Gemeindevorstand[^4] die Öffnungszeiten des Zivilstandsamtes und die Zeiten fest, während denen Ehepaare getraut und eingetragene Partnerschaften beurkundet werden. Das Zivilstandsamt macht die Zeiten bekannt.
+<sup>1</sup> Das Zivilstandsamt legt im Einvernehmen mit dem Gemeindevorstand die Öffnungszeiten des Zivilstandsamtes und die Zeiten fest, während deren Trauungen und zeremonielle Umwandlungen von eingetragenen Partnerschaften in Ehen vorgenommen werden. Das Zivilstandsamt macht die Zeiten bekannt.
 
-<sup>2</sup> An Sonn- und allgemeinen Feiertagen sowie an lokalen Feiertagen der Sitzgemeinde des Zivilstandsamtes werden keine Trauungen oder Beurkundungen von eingetragenen Partnerschaften vorgenommen. Davon ausgenommen sind Nottrauungen nach Art. 62 Abs. 3 der eidgenössischen Zivilstandsverordnung 28. April 2004 (ZStV)[^6] und Notbeurkundungen nach Art. 75 a Abs. 3 ZStV.
+<sup>2</sup> An Sonn- und allgemeinen Feiertagen sowie an lokalen Feiertagen der Sitzgemeinde des Zivilstandsamtes werden keine Trauungen oder zeremonielle Umwandlungen von eingetragenen Partnerschaften in Ehen vorgenommen. Davon ausgenommen sind Nottrauungen nach Art. 62 Abs. 3 der eidgenössischen Zivilstandsverordnung vom 28. April 2004 (ZStV)[^7].
 
 ###### § 4 Zivilstandsformulare
 
@@ -70,13 +70,13 @@ Der Kanton führt ein Sonderzivilstandsamt. Es wird vom Gemeindeamt geführt. Es
 
 Die Gemeinde sorgt für eine sichere Aufbewahrung der Register, Belege, Mikrofilme und elektronischen Datenträger.
 
-###### § 5a[^7]
+###### § 5a[^8]
 
 # C. Personal
 
 ###### § 6 Urkundspersonen ohne Fachausweis
 
-Personen, die den eidgenössischen Fachausweis erst nach ihrer Ernennung zur Zivilstandsbeamtin oder zum Zivilstandsbeamten erwerben werden (Art. 4 Abs. 4 ZStV)[^8], erhalten die Berechtigung zum elektronischen Abschliessen einer Beurkundung gemäss Art. 28 ZStV nur, wenn sie mindestens drei Monate auf einem Zivilstandsamt tätig gewesen sind. Die Leiterin oder der Leiter des Zivilstandsamtes kann die Frist auf sechs Monate verlängern.
+Personen, die den eidgenössischen Fachausweis erst nach ihrer Ernennung zur Zivilstandsbeamtin oder zum Zivilstandsbeamten erwerben werden (Art. 4 Abs. 4 ZStV)[^9], erhalten die Berechtigung zum elektronischen Abschliessen einer Beurkundung gemäss Art. 28 ZStV nur, wenn sie mindestens drei Monate auf einem Zivilstandsamt tätig gewesen sind. Die Leiterin oder der Leiter des Zivilstandsamtes kann die Frist auf sechs Monate verlängern.
 
 ###### § 7 Stellvertretung
 
@@ -102,7 +102,7 @@ Das Gemeindeamt[^3] kann Aus- und Weiterbildungskurse für obligatorisch erklär
 
 <sup>1</sup> Der Gemeindevorstand[^4] ist Aufsichts- und Beschwerdeinstanz, soweit die Organisation des Zivilstandsamtes in Frage steht.
 
-<sup>2</sup> . . .[^9]
+<sup>2</sup> . . .[^10]
 
 ###### § 12[^3] Kantonale Aufsichtsbehörden – a. Gemeindeamt
 
@@ -114,7 +114,7 @@ Das Gemeindeamt[^3] kann Aus- und Weiterbildungskurse für obligatorisch erklär
 - b. fachliche Unterstützung der Zivilstandsämter,
 - c. Benutzerverwaltung für Infostar und Vergabe der Benutzerrechte,
 - d. periodische Prüfung der Vorkehrungen der Gemeinden zur Datensicherung,
-- e. Mitteilungen gemäss Art. 1 Abs. 4 ZStV und Art. 1a Abs. 2 ZStV.
+- e. Mitteilungen gemäss Art. 1 Abs. 4 ZStV und Art. 1 a Abs. 2 ZStV.
 
 <sup>3</sup> Das Gemeindeamt entscheidet in eigenem Namen.
 
@@ -128,11 +128,15 @@ Das Gemeindeamt[^3] kann Aus- und Weiterbildungskurse für obligatorisch erklär
 
 # E. Finanzierung
 
-###### § 13
+###### § 13 Kosten
 
 <sup>1</sup> Die Gemeinden tragen sämtliche Kosten ihres Zivilstandsamtes, einschliesslich die Kosten der obligatorisch erklärten Aus- und Weiterbildung.
 
 <sup>2</sup> Der Kanton belastet den Zivilstandskreisen die ihm anfallenden Kosten für die zentrale Datenbank nach Massgabe der Bevölkerungszahl der Zivilstandskreise.
+
+###### § 13a[^11] Gebührenfreiheit
+
+Für die Entgegennahme einer Erklärung über die Umwandlung der eingetragenen Partnerschaft in eine Ehe wird keine Gebühr erhoben.
 
 # F. Amtstätigkeit
 
@@ -171,7 +175,7 @@ Das Gemeindeamt[^3] kann Aus- und Weiterbildungskurse für obligatorisch erklär
 
 <sup>2</sup> Das Gemeindeamt kann von der Vorlegungspflicht ganz oder teilweise befreien.
 
-###### § 16a[^10] Amtsübergabe
+###### § 16a[^12] Amtsübergabe
 
 <sup>1</sup> Die Übergabe der Leitung eines Zivilstandsamtes erfolgt durch die kantonale Aufsichtsbehörde nach § 12 in Gegenwart der neuen und der bisherigen Leitung.
 
@@ -183,13 +187,13 @@ Das Gemeindeamt[^3] kann Aus- und Weiterbildungskurse für obligatorisch erklär
 
 <sup>1</sup> Wer ein ausgesetztes Kind unbekannter oder unsicherer Herkunft findet, macht der Polizei des Fundortes sofort Anzeige.
 
-<sup>2</sup> Diese benachrichtigt umgehend das Zivilstandsamt und den Gemeindevorstand[^4] des Fundortes und Letzterer die Kindes- und Erwachsenenschutzbehörde[^11].
+<sup>2</sup> Diese benachrichtigt umgehend das Zivilstandsamt und den Gemeindevorstand[^4] des Fundortes und Letzterer die Kindes- und Erwachsenenschutzbehörde[^13].
 
 <sup>3</sup> Der Gemeindevorstand[^4] gibt dem Kind Familien- und Vorname, bestimmt dessen Geburtstermin und erteilt ihm das Gemeindebürgerrecht.
 
 <sup>4</sup> Der Beschluss des Gemeindevorstands[^4] ist dem Zivilstandsamt des Fundortes mitzuteilen.
 
-§§ 18–20.[^12]
+§§ 18–20.[^14]
 
 # G. Rechtsschutz[^5]
 
@@ -219,7 +223,7 @@ Die Zivilstandsverordnung vom 29. November 2000 wird aufgehoben.
 
 ###### § 24 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt nach Genehmigung[^13] durch den Bund auf den 1. Januar 2005 in Kraft.
+<sup>1</sup> Diese Verordnung tritt nach Genehmigung[^15] durch den Bund auf den 1. Januar 2005 in Kraft.
 
 <sup>2</sup> § 15 tritt mit Art. 22 und 43 Abs. 1–3 ZStV in Kraft.
 
@@ -233,7 +237,13 @@ Die Zivilstandsverordnung vom 29. November 2000 wird aufgehoben.
 
 <sup>3</sup> Sämtliche Beschwerdeentscheide, die vor Inkrafttreten der Verordnungsänderung gefällt werden, sind unabhängig vom Datum ihrer Eröffnung oder dem Ablauf der Rechtsmittelfrist mit Rekurs bei der Direktion anzufechten.
 
-# Anhang[^14]
+# Übergangsbestimmung zur Änderung vom 1. März 2023
+
+(OS 78, 306)
+
+Seit dem 1. Juli 2022 bezahlte Gebühren für die Erklärung über die Umwandlung der eingetragenen Partnerschaft in eine Ehe gemäss Anhang 1 Ziff. 7 der Verordnung vom 27. Oktober 1999 über die Gebühren im Zivilstandswesen[^16] können innert fünf Jahren seit Bezahlung beim erhebenden Zivilstandsamt zurückgefordert werden.
+
+# Anhang[^17]
 
 (§§ 1 und 21)
 
@@ -241,28 +251,28 @@ Die Zivilstandsverordnung vom 29. November 2000 wird aufgehoben.
 
 | Name: | Sitz: | Beteiligte Gemeinden: |
 |---|---|---|
-| Affoltern | Affoltern a. A. | Aeugst a. A., Affoltern a. A., Bonstetten, Hausen a. A., Hedingen, Kappel a. A., Knonau, Maschwanden, Mettmenstetten, Obfelden, Ottenbach, Rifferswil, Stallikon und Wettswil a. A. |
-| Bauma<sup>[^15]</sup> | Bauma | Bäretswil, Bauma, Fischenthal und Wila |
-| Bezirk Andelfingen<sup>[^16]</sup><sup>[^17]</sup> | Kleinandelfingen | Andelfingen, Benken, Berg a. I., Buch a. I., Dachsen, Dorf, Feuerthalen, Flaach, Flurlingen, Henggart, Kleinandelfingen, Laufen-Uhwiesen, Marthalen, Ossingen, Rheinau, Stammheim, Thalheim a. d. Th., Trüllikon, Truttikon und Volken |
+| Affoltern<sup>[^18]</sup> |  |  |
+| Bauma<sup>[^19]</sup> | Bauma | Bäretswil, Bauma, Fischenthal und Wila |
+| Bezirk Andelfingen<sup>[^20]</sup><sup>[^21]</sup> | Kleinandelfingen | Andelfingen, Benken, Berg a. I., Buch a. I., Dachsen, Dorf, Feuerthalen, Flaach, Flurlingen, Henggart, Kleinandelfingen, Laufen-Uhwiesen, Marthalen, Ossingen, Rheinau, Stammheim, Thalheim a. d. Th., Trüllikon, Truttikon und Volken |
 | Bülach | Bülach | Bachenbülach, Bülach, Eglisau, Embrach, Freienstein-Teufen, Glattfelden, Hochfelden, Höri, Hüntwangen, Lufingen, Oberembrach, Rafz, Rorbas, Wasterkingen, Wil, Winkel, Stadel und Weiach |
 | Dielsdorf | Dielsdorf | Bachs, Dielsdorf, Neerach, Niederglatt, Niederhasli, Niederweningen, Oberglatt, Oberweningen, Regensberg, Schleinikon, Schöfflisdorf und Steinmaur |
 | Dietikon | Dietikon | Aesch, Bergdietikon (AG), Birmensdorf, Dietikon, Geroldswil, Oberengstringen, Oetwil a. d. L., Schlieren, Uitikon, Unterengstringen, Urdorf und Weiningen |
 | Dübendorf | Dübendorf | Dübendorf, Fällanden, Maur, Wallisellen und Wangen-Brüttisellen |
 | Furttal | Regensdorf | Boppelsen, Buchs, Dällikon, Dänikon, Hüttikon, Otelfingen und Regensdorf |
-| Horgen<sup>[^18]</sup> | Horgen | Horgen und Oberrieden |
-| Illnau-Effretikon<sup>[^19]</sup> | Illnau-Effretikon | Illnau-Effretikon, Lindau und Weisslingen |
+| Horgen<sup>[^22]</sup> | Horgen | Horgen und Oberrieden |
+| Illnau-Effretikon<sup>[^23]</sup> | Illnau-Effretikon | Illnau-Effretikon, Lindau und Weisslingen |
 | Kloten | Kloten | Bassersdorf, Dietlikon, Kloten, Nürensdorf, Opfikon und Rümlang |
 | Küsnacht | Küsnacht | Erlenbach, Herrliberg, Küsnacht und Zumikon |
 | Männedorf | Männedorf | Hombrechtikon, Männedorf, Meilen, Oetwil a. S., Stäfa und Uetikon a. S. |
 | Pfäffikon | Pfäffikon | Fehraltorf, Hittnau, Pfäffikon, Russikon und Wildberg |
 | Rüti | Rüti | Bubikon, Dürnten, Rüti und Wald |
-| Sihltal | Adliswil | Adliswil und Langnau a. A. |
+| Sihltal-Albis<sup>[^24]</sup> | Adliswil | Adliswil, Aeugst a. A., Affoltern a. A., Bonstetten, Hausen a. A., Hedingen, Kappel a. A., Knonau, Langnau a. A., Maschwanden, Mettmenstetten, Obfelden, Ottenbach, Rifferswil, Stallikon und Wettswil a. A. |
 | Thalwil-Rüschlikon- Kilchberg | Thalwil | Kilchberg, Rüschlikon und Thalwil |
 | Uster | Uster | Egg, Mönchaltorf und Uster |
 | Volketswil | Volketswil | Greifensee, Schwerzenbach und Volketswil |
-| Wädenswil<sup>[^20]</sup> | Wädenswil | Richterswil und Wädenswil |
+| Wädenswil<sup>[^25]</sup> | Wädenswil | Richterswil und Wädenswil |
 | Wetzikon | Wetzikon | Gossau, Grüningen, Hinwil, Seegräben und Wetzikon |
-| Winterthur<sup>[^21]</sup><sup>[^22]</sup> | Winterthur | Altikon, Brütten, Dägerlen, Dättlikon, Dinhard, Elgg, Ellikon an der Thur, Elsau, Hagenbuch, Hettlingen, Neftenbach, Pfungen, Rickenbach, Schlatt, Seuzach, Turbenthal, Wiesendangen, Winterthur und Zell |
+| Winterthur<sup>[^26]</sup><sup>[^27]</sup> | Winterthur | Altikon, Brütten, Dägerlen, Dättlikon, Dinhard, Elgg, Ellikon an der Thur, Elsau, Hagenbuch, Hettlingen, Neftenbach, Pfungen, Rickenbach, Schlatt, Seuzach, Turbenthal, Wiesendangen, Winterthur und Zell |
 | Zollikon | Zollikon | Zollikon |
 | Zürich | Zürich | Zürich |
 
@@ -271,24 +281,28 @@ Die Zivilstandsverordnung vom 29. November 2000 wird aufgehoben.
 [^3]: Fassung gemäss RRB vom 24. November 2010 (OS 65, 1008; ABl 2010, 2666). In Kraft seit 1. Januar 2011.
 [^4]: Bezeichnung gemäss RRB vom 29. Juni 2016 (OS 72, 324; ABl 2016-07-15). In Kraft seit 1. Januar 2018.
 [^5]: Eingefügt durch RRB vom 24. November 2010 (OS 65, 1008; ABl 2010, 2666). In Kraft seit 1. Januar 2011.
-[^6]: SR 211.112.2.
-[^7]: Aufgehoben durch RRB vom 19. Dezember 2018 (OS 74, 186; ABl 2019-02-01). In Kraft seit 1. Juli 2019.
-[^8]: Fassung gemäss RRB vom 29. November 2006 (OS 61, 485; ABl 2006, 1696). In Kraft seit 1. Januar 2007.
-[^9]: Aufgehoben durch RRB vom 24. November 2010 (OS 65, 1008; ABl 2010, 2666). In Kraft seit 1. Januar 2011.
-[^10]: Eingefügt durch RRB vom 20. Mai 2015 (OS 70, 402; ABl 2015-06-05). In Kraft seit 1. Januar 2016.
-[^11]: Fassung gemäss RRB vom 7. November 2012 (OS 67, 601; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
-[^12]: Aufgehoben durch RRB vom 20. Mai 2015 (OS 70, 402; ABl 2015-06-05). In Kraft seit 1. Januar 2016.
-[^13]: Vom Bund genehmigt am 22. Dezember 2004.
-[^14]: Fassung gemäss RRB vom 7. Dezember 2010 (OS 65, 1014; ABl 2010, 2965). In Kraft seit 1. Januar 2011.
-[^15]: Die Gemeinde Sternenberg wurde nach dem Zusammenschluss mit der Gemeinde Bauma auf 1. Januar 2015 aus der Liste entfernt.
-[^16]: Die Gemeinden Oberstammheim, Unterstammheim und Waltalingen wurden nach dem Zusammenschluss zur neuen Gemeinde Stammheim auf 1. Januar 2019 aus der Liste entfernt.
-[^17]: Die Gemeinden Humlikon und Adlikon wurden nach dem Zusammenschluss mit der Gemeinde Andelfingen auf 1. Januar 2023 aus der Liste entfernt.
-[^18]: Die Gemeinde Hirzel wurde nach dem Zusammenschluss mit der Gemeinde Horgen auf 1. Januar 2018 aus der Liste entfernt.
-[^19]: Die Gemeinde Kyburg wurde nach dem Zusammenschluss mit der Gemeinde Illnau-Effretikon auf 1. Januar 2016 aus der Liste entfernt.
-[^20]: Die Gemeinden Schönenberg und Hütten wurden nach dem Zusammenschluss mit der Gemeinde Wädenswil auf 1. Januar 2019 aus der Liste entfernt.
-[^21]: Die Gemeinde Bertschikon wurde nach dem Zusammenschluss mit der Gemeinde Wiesendangen auf 1. Januar 2014 aus der Liste entfernt.
-[^22]: Die Gemeinde Hofstetten wurde nach dem Zusammenschluss mit der Gemeinde Elgg auf 1. Januar 2018 aus der Liste entfernt.
-[^23]: Obsolet.
-[^24]: Eingefügt durch RRB vom 29. November 2006 (OS 61, 485; ABl 2006, 1696). In Kraft seit 1. Januar 2008.
-[^25]: Eingefügt durch RRB vom 17. Dezember 2008 (OS 64, 220; ABl 2009, 661). In Kraft seit 1. Januar 2009.
-[^26]: Fassung gemäss RRB vom 17. Dezember 2008 (OS 64, 220; ABl 2009, 661). In Kraft seit 1. Januar 2009.
+[^6]: Fassung gemäss RRB vom 1. März 2023 (OS 78, 306; ABl 2023-03-10). In Kraft seit 1. Juli 2022.
+[^7]: SR 211.112.2.
+[^8]: Aufgehoben durch RRB vom 19. Dezember 2018 (OS 74, 186; ABl 2019-02-01). In Kraft seit 1. Juli 2019.
+[^9]: Fassung gemäss RRB vom 29. November 2006 (OS 61, 485; ABl 2006, 1696). In Kraft seit 1. Januar 2007.
+[^10]: Aufgehoben durch RRB vom 24. November 2010 (OS 65, 1008; ABl 2010, 2666). In Kraft seit 1. Januar 2011.
+[^11]: Eingefügt durch RRB vom 1. März 2023 (OS 78, 306; ABl 2023-03-10). In Kraft seit 1. Juli 2022.
+[^12]: Eingefügt durch RRB vom 20. Mai 2015 (OS 70, 402; ABl 2015-06-05). In Kraft seit 1. Januar 2016.
+[^13]: Fassung gemäss RRB vom 7. November 2012 (OS 67, 601; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
+[^14]: Aufgehoben durch RRB vom 20. Mai 2015 (OS 70, 402; ABl 2015-06-05). In Kraft seit 1. Januar 2016.
+[^15]: Vom Bund genehmigt am 22. Dezember 2004.
+[^16]: SR 172.042.110.
+[^17]: Fassung gemäss RRB vom 7. Dezember 2010 (OS 65, 1014; ABl 2010, 2965). In Kraft seit 1. Januar 2011.
+[^18]: Aufgehoben durch RRB vom 19. April 2023 (OS 78, 217; ABl 2023-04-28). In Kraft seit 1. Juli 2023.
+[^19]: Die Gemeinde Sternenberg wurde nach dem Zusammenschluss mit der Gemeinde Bauma auf 1. Januar 2015 aus der Liste entfernt.
+[^20]: Die Gemeinden Oberstammheim, Unterstammheim und Waltalingen wurden nach dem Zusammenschluss zur neuen Gemeinde Stammheim auf 1. Januar 2019 aus der Liste entfernt.
+[^21]: Die Gemeinden Humlikon und Adlikon wurden nach dem Zusammenschluss mit der Gemeinde Andelfingen auf 1. Januar 2023 aus der Liste entfernt.
+[^22]: Die Gemeinde Hirzel wurde nach dem Zusammenschluss mit der Gemeinde Horgen auf 1. Januar 2018 aus der Liste entfernt.
+[^23]: Die Gemeinde Kyburg wurde nach dem Zusammenschluss mit der Gemeinde Illnau-Effretikon auf 1. Januar 2016 aus der Liste entfernt.
+[^24]: Fassung gemäss RRB vom 19. April 2023 (OS 78, 217; ABl 2023-04-28). In Kraft seit 1. Juli 2023.
+[^25]: Die Gemeinden Schönenberg und Hütten wurden nach dem Zusammenschluss mit der Gemeinde Wädenswil auf 1. Januar 2019 aus der Liste entfernt.
+[^26]: Die Gemeinde Bertschikon wurde nach dem Zusammenschluss mit der Gemeinde Wiesendangen auf 1. Januar 2014 aus der Liste entfernt.
+[^27]: Die Gemeinde Hofstetten wurde nach dem Zusammenschluss mit der Gemeinde Elgg auf 1. Januar 2018 aus der Liste entfernt.
+[^28]: Eingefügt durch RRB vom 29. November 2006 (OS 61, 485; ABl 2006, 1696). In Kraft seit 1. Januar 2008.
+[^29]: Eingefügt durch RRB vom 17. Dezember 2008 (OS 64, 220; ABl 2009, 661). In Kraft seit 1. Januar 2009.
+[^30]: Fassung gemäss RRB vom 17. Dezember 2008 (OS 64, 220; ABl 2009, 661). In Kraft seit 1. Januar 2009.
