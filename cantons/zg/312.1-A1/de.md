@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "312.1-A1"
 title: "Übertretungsstrafgesetz (Anhang: Bussenkatalog gemäss § 15 ÜStG)"
 lang: "de"
-version: "2022-05-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/312.1-A1/versions/2336/show_as_json"
+version: "2023-07-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/312.1-A1/versions/2425/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21553"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ format: "lexwork"
 
 (ÜStG)
 
-Vom 23. Mai 2013 (Stand 1. Mai 2022)
+Vom 23. Mai 2013 (Stand 1. Juli 2023)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -39,15 +39,15 @@ beschliesst:
 - 1.10 Betteln (§ 13 ÜStG): 100.–
 - 1.11 Vorsätzliches oder fahrlässiges Missachten des Feuerverbots im Freien (§ 9 Abs. 2 Bst. b in Verbindung mit § 61 Feuerschutzgesetz[^4]): 200.–
 - 1.12 Vorsätzliches oder fahrlässiges Missachten des Verbots zum Abbrennen von Feuerwerk (§ 9 Abs. 2 Bst. b in Verbindung mit § 61 Feuerschutzgesetz): 100.–
-- 1.13 Vorsätzlicher oder fahrlässiger Verstoss gegen die Pflicht, als Bewilligungsinhaber oder dessen Stellvertreter die Einhaltung des Spiel- und Zutrittsverbots für Jugendliche unter 18 Jahren zu kontrollieren (§ 19 Abs. 3 in Verbindung mit § 29 Spielautomatengesetz[^5]): 300.–
+- 1.13 \* …
 - 1.14 \* Liegenlassen und nicht korrektes Entsorgen von Hundekot (§ 6 Abs. 1 Bst. d ÜStG): 100.–
 
 ###### Ziff. 2 Übertretungen im Bereich Fischerei
 
 <sup>1</sup> Busse in Franken:
 
-- 2.1 Vorsätzliches oder fahrlässiges Fangen von Fischen, Krebsen oder Fischnährtieren ohne Berechtigung (§ 22 Abs. 1 Bst. b Fischereigesetz[^6]): 100.–
-- 2.2 Vorsätzliches oder fahrlässiges Missachten der zeitlichen oder örtlichen Fangeinschränkungen (§§ 3 und 4 Fischereiverordnung[^7] in Verbindung mit § 22 Fischereigesetz sowie §§ 5 und 6 Ausführungsbestimmungen zum Fischereikonkordat[^8]): 100.–
+- 2.1 Vorsätzliches oder fahrlässiges Fangen von Fischen, Krebsen oder Fischnährtieren ohne Berechtigung (§ 22 Abs. 1 Bst. b Fischereigesetz[^5]): 100.–
+- 2.2 Vorsätzliches oder fahrlässiges Missachten der zeitlichen oder örtlichen Fangeinschränkungen (§§ 3 und 4 Fischereiverordnung[^6] in Verbindung mit § 22 Fischereigesetz sowie §§ 5 und 6 Ausführungsbestimmungen zum Fischereikonkordat[^7]): 100.–
 - 2.3 Vorsätzliches oder fahrlässiges Missachten der Schonbestimmungen (§§ 5 bis 7 Fischereiverordnung in Verbindung mit § 22 Fischereigesetz sowie §§ 7 bis 9 Ausführungsbestimmungen zum Fischereikonkordat): 100.–
 - 2.4 Vorsätzliches oder fahrlässiges Verwenden verbotener Fangmittel oder verbotener Fangmethoden zwecks Fangen von Fischen, Krebsen oder Fischnährtieren (§ 22 Abs. 1 Bst. d Fischereigesetz in Verbindung mit §§ 10 und 13 Fischereiverordnung und §§ 11 und 14 Ausführungsbestimmungen zum Fischereikonkordat): 200.–
 - 2.5 Vorsätzliches oder fahrlässiges vorschriftswidriges Führen der Fischereistatistik (§ 9 Abs. 1 Fischereigesetz und § 2 Fischereiverordnung in Verbindung mit § 22 Fischereigesetz): 100.–
@@ -56,10 +56,10 @@ beschliesst:
 
 <sup>1</sup> Busse in Franken
 
-- 3.1 Vorsätzliche oder fahrlässige aktive Beteiligung (auch ohne Waffe) an der Jagd ohne Jagdpatent oder Gastkarte (§ 9 in Verbindung mit § 37 Jagdgesetz[^9]): 100.–
+- 3.1 Vorsätzliche oder fahrlässige aktive Beteiligung (auch ohne Waffe) an der Jagd ohne Jagdpatent oder Gastkarte (§ 9 in Verbindung mit § 37 Jagdgesetz[^8]): 100.–
 - 3.2 \* …
 - 3.3 Vorsätzliche oder fahrlässige Jagdausübung ausserhalb des Jagdgebietes (§ 11 Abs. 1 in Verbindung mit § 37 Jagdgesetz): 300.–
-- 3.4 \* Vorsätzliche oder fahrlässige Missachtung der tageszeitlichen Einschränkungen der Jagd (§ 11 Jagdverordnung[^10] in Verbindung mit § 37 Jagdgesetz): 200.–
+- 3.4 \* Vorsätzliche oder fahrlässige Missachtung der tageszeitlichen Einschränkungen der Jagd (§ 11 Jagdverordnung[^9] in Verbindung mit § 37 Jagdgesetz): 200.–
 - 3.5 \* Vorsätzliches oder fahrlässiges Überschreiten der maximalen Gruppengrösse bei der Jagd (§ 14 Jagdverordnung in Verbindung mit § 37 Jagdgesetz): 100.–
 - 3.6 \* Vorsätzliche oder fahrlässige Verwendung nicht erlaubter Munition und Schusswaffen bei der Jagd (§ 15 Jagdverordnung in Verbindung mit § 37 Jagdgesetz): 200.–
 - 3.7 Vorsätzliches oder fahrlässiges unsachgemässes Kennzeichnen von Fallen (§ 16 Abs. 2 Jagdverordnung in Verbindung mit § 37 Jagdgesetz): 100.–
@@ -74,7 +74,7 @@ beschliesst:
 
 <sup>1</sup> Busse in Franken
 
-- 4.1 \* Missachten des Pflück-, Ausgrabungs- und Vernichtungsverbots geschützter Pflanzen (§ 7 Abs. 1, § 8 in Verbindung mit § 3 Abs. 2 Bst. a und f sowie § 14 Gesetz über den Natur- und Landschaftsschutz[^11]): 100.–
+- 4.1 \* Missachten des Pflück-, Ausgrabungs- und Vernichtungsverbots geschützter Pflanzen (§ 7 Abs. 1, § 8 in Verbindung mit § 3 Abs. 2 Bst. a und f sowie § 14 Gesetz über den Natur- und Landschaftsschutz[^10]): 100.–
 - 4.2 \* Missachten des Einfangungs- und Störungsverbots geschützter Tiere (§ 7 Abs. 1, § 8 in Verbindung mit § 3 Abs. 2 Bst. a und f sowie § 14 Gesetz über den Natur- und Landschaftsschutz): 100.–
 - 4.3 \* Missachten des Verbots, standortfremde Tiere oder Pflanzen auszusetzen (§ 7 Abs. 1, § 8 in Verbindung mit § 3 Abs. 2 Bst. a und f sowie § 14 Gesetz über den Natur- und Landschaftsschutz): 100.–
 - 4.4 \* Missachten des Lager- und Campierverbots (§ 7 Abs. 1, § 8 in Verbindung mit § 3 Abs. 2 Bst. a und f sowie § 14 Gesetz über den Natur- und Landschaftsschutz): 100.–
@@ -88,7 +88,7 @@ beschliesst:
 - 4.12 \* Missachten der Hundeleinenpflicht (§ 7 Abs. 1, § 8 in Verbindung mit § 3 Abs. 2 Bst. a und f sowie § 14 Gesetz über den Natur- und Landschaftsschutz): 100.–
 - 4.13 \* Missachten des Badeverbots (§ 7 Abs. 1, § 8 in Verbindung mit § 3 Abs. 2 Bst. a und f sowie § 14 Gesetz über den Natur- und Landschaftsschutz): 100.–
 - 4.14 \* Missachten des Anlege-, Stationierungs- und Durchfahrtsverbots (§ 7 Abs. 1, § 8 in Verbindung mit § 3 Abs. 2 Bst. a und f sowie § 14 Gesetz über den Natur- und Landschaftsschutz): 100.–
-- 4.15 Missachten des Verbots, Wald-, Feld- und Gartenabfälle im Freien zu verbrennen (§ 9a in Verbindung mit § 38 EG USG[^12]): 200.–
+- 4.15 Missachten des Verbots, Wald-, Feld- und Gartenabfälle im Freien zu verbrennen (§ 9a in Verbindung mit § 38 EG USG[^11]): 200.–
 - 4.16 \* Missachten des Verbots, Fluggeräte fliegen zu lassen (§ 7 Abs. 1, § 8 in Verbindung mit § 3 Abs. 2 Bst. a und f sowie § 14 Gesetz über den Natur- und Landschaftsschutz): 100.–
 
 ###### Ziff. 5 Übertretungen im Bereich Gesundheit
@@ -111,7 +111,7 @@ beschliesst:
 
 <sup>1</sup> Busse in Franken
 
-- 7.1 Vorsätzlicher oder fahrlässiger Verstoss gegen eingeschränkte oder verbotene störende Tätigkeiten im Wald (§ 9 Abs. 3 in Verbindung mit § 33 EG Waldgesetz[^13]): 100.–
+- 7.1 Vorsätzlicher oder fahrlässiger Verstoss gegen eingeschränkte oder verbotene störende Tätigkeiten im Wald (§ 9 Abs. 3 in Verbindung mit § 33 EG Waldgesetz[^12]): 100.–
 - 7.2 Vorsätzliches oder fahrlässiges Missachten der Melde- und Bewilligungspflicht für Veranstaltungen im Wald (§ 11 in Verbindung mit § 33 EG Waldgesetz): 200.–
 - 7.3 \* …
 - 7.4 Vorsätzliche oder fahrlässige nachteilige Nutzung des Waldes ohne Ausnahmebewilligung (§ 11a in Verbindung mit 33 EG Waldgesetz): 100.–
@@ -153,6 +153,7 @@ GS 2013/052
 | 27.01.2022 | 01.05.2022 | Ziff. 5 Abs. 1, 5.2 | aufgehoben | GS 2022/024 |
 | 27.01.2022 | 01.05.2022 | Ziff. 5 Abs. 1, 5.3 | aufgehoben | GS 2022/024 |
 | 27.01.2022 | 01.05.2022 | Ziff. 7 Abs. 1, 7.3 | aufgehoben | GS 2022/024 |
+| 26.01.2023 | 01.07.2023 | Ziff. 1 Abs. 1, 1.13 | aufgehoben | GS 2023/019 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -160,6 +161,7 @@ GS 2013/052
 |---|---|---|---|---|
 | Erlass | 23.05.2013 | 01.10.2013 | Erstfassung | GS 2013/052 |
 | Ingress | 27.01.2022 | 01.05.2022 | geändert | GS 2022/024 |
+| Ziff. 1 Abs. 1, 1.13 | 26.01.2023 | 01.07.2023 | aufgehoben | GS 2023/019 |
 | Ziff. 1 Abs. 1, 1.14 | 10.12.2015 | 27.02.2016 | eingefügt | GS 2016/008 |
 | Ziff. 3 Abs. 1, 3.2 | 27.01.2022 | 01.05.2022 | aufgehoben | GS 2022/024 |
 | Ziff. 3 Abs. 1, 3.4 | 27.01.2022 | 01.05.2022 | geändert | GS 2022/024 |
@@ -194,12 +196,11 @@ GS 2013/052
 [^2]: BGS 111.1
 [^3]: BGS 312.1
 [^4]: BGS 722.21
-[^5]: BGS 942.48
-[^6]: BGS 933.21
-[^7]: BGS 933.211
-[^8]: BGS 933.111
-[^9]: BGS 932.1
-[^10]: BGS 932.11
-[^11]: BGS 432.1
-[^12]: BGS 811.1
-[^13]: BGS 931.1
+[^5]: BGS 933.21
+[^6]: BGS 933.211
+[^7]: BGS 933.111
+[^8]: BGS 932.1
+[^9]: BGS 932.11
+[^10]: BGS 432.1
+[^11]: BGS 811.1
+[^12]: BGS 931.1
