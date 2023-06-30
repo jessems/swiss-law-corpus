@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "172.220"
 title: "Regolamento sulle deleghe di competenze decisionali"
 lang: "it"
-version: "2023-04-01"
-source: "https://www.lexfind.ch/tolv/229726/it"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/230809/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22192"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 172.220
 Regolamento
 sulle deleghe di competenze decisionali
-del 24 agosto 1994 (stato 1° aprile 2023)
+del 24 agosto 1994 (stato 1° luglio 2023)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 visto l'art. 4 della legge concernente le competenze organizzative del Consiglio di Stato e dei suoi Dipartimenti del 25 giugno 1928, giusta la modifica
@@ -419,13 +419,13 @@ Delega a
 
 Reclamo
 
-Segreteria CdS
+Servizio di segreteria del CdS
 
 no
 
 CdS
 
-Segreteria CdS
+Servizio di segreteria del CdS
 
 no
 
@@ -439,7 +439,7 @@ N.
 Art.
 
 Oggetto
-opposizione a precetti esecutivi
+ricezione e opposizione a precetti esecutivi
 modifiche nella sottoscrizione di abbonamenti a giornali
 per uffici e scuole
 
@@ -6212,6 +6212,6 @@ BU 2014, 445; BU 2014, 456; BU 2015, 56; BU 2015, 139; BU 2015, 449; BU 2015, 47
 BU 2016, 184; BU 2016, 199; BU 2016, 409; BU 2016, 510; BU 2016, 524; BU 2017, 79; BU 2017, 209; BU 2017, 227; BU 2017, 313; BU 2017, 337;
 BU 2018, 90; BU 2018, 206; BU 2018, 250; BU 2018, 286; BU 2018, 414; BU 2019, 43; BU 2019, 148; BU 2019, 342; BU 2019, 394; BU 2019, 453; BU
 2020, 80; BU 2020, 192; BU 2020, 385; BU 2020, 396; BU 2021, 153; BU 2021, 339; BU 2021, 360; BU 2022, 43; BU 2022, 124; BU 2023, 65; BU 2023,
-71.
+71; BU 2023, 188.
 
 42
