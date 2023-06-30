@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "340.01"
 title: "LOI sur l'exécution des condamnations pénales"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/230669/fr"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/230948/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18439"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2018 jusqu'au 30.06.2023 (Actuelle)
-Document généré le : 20.06.2023
+Entrée en vigueur dès le 01.07.2023 (Actuelle)
+Document généré le : 01.07.2023
 
 LOI
 sur l'exécution des condamnations pénales
@@ -524,7 +524,7 @@ Art. 19
 
 De l'Office d'exécution des peines
 
-De l'exécution des peines en milieu fermé 5, 6
+De l'exécution des peines en milieu fermé 5, 6, 7
 
 1 S'agissant de l'exécution de peines privatives de liberté en milieu fermé, l'Office d'exécution des
 
@@ -532,11 +532,11 @@ peines est compétent notamment pour :
 
 5
 6
+7
 
 a.
 
-convoquer la personne condamnée en vue de l'exécution de sa peine, décerner un mandat d'arrêt,
-lancer un avis de recherches ou demander l'extradition (Art. 439, al . 4 CPP[G]);
+...
 
 b.
 
@@ -559,6 +559,7 @@ approuver, mettre en oeuvre et corriger le plan d'exécution de sanction (art. 7
 
 Modifié par la loi du 03.03.2015 entrée en vigueur le 01.09.2015
 Modifié par la loi du 28.11.2017 entrée en vigueur le 01.01.2018
+Modifié par la loi du 21.03.2023 entrée en vigueur le 01.07.2023
 
 8
 
@@ -617,7 +618,6 @@ c), d), e), f), g) et h) de l'alinéa 1 sont applicables.
 4 Des règlements définissent les modalités d'exécution de la peine.
 
 [A] Code pénal suisse du 21.12.1937, RS 311.0
-[G] Code de procédure pénale du 12.09.1967 (BLV 312.01)
 
 Art. 20
 
@@ -645,14 +645,14 @@ c.
 prononcer un avertissement à l'endroit de la personne condamnée qui ne respecte pas les modalités
 fixées en vue de l'exécution du travail d'intérêt général ;
 
+d.
+
+suspendre ou interrompre l'exécution sous la forme du travail d'intérêt général ;
+
 Modifié par la loi du 03.03.2015 entrée en vigueur le 01.09.2015
 Modifié par la loi du 28.11.2017 entrée en vigueur le 01.01.2018
 
 9
-
-d.
-
-suspendre ou interrompre l'exécution sous la forme du travail d'intérêt général ;
 
 e.
 
@@ -693,7 +693,7 @@ sont précisés dans des règlements.
 
 Art. 21
 
-De l'exécution des mesures 5, 6
+De l'exécution des mesures 5, 6, 7
 
 1 Dans le cas où un traitement ambulatoire a été ordonné à l'endroit d'une personne condamnée,
 
@@ -701,6 +701,7 @@ l'Office d'exécution des peines est compétent notamment pour :
 
 5
 6
+7
 
 a.
 
@@ -740,8 +741,10 @@ nouvelle, de modifier les règles de conduite imposées, de les révoquer ou d'e
 i.
 
 proposer d'ordonner la réintégration dans l'exécution de la peine (art. 95, al. 5 CP) ;
+
 Modifié par la loi du 03.03.2015 entrée en vigueur le 01.09.2015
 Modifié par la loi du 28.11.2017 entrée en vigueur le 01.01.2018
+Modifié par la loi du 21.03.2023 entrée en vigueur le 01.07.2023
 
 10
 
@@ -843,11 +846,8 @@ informer les tiers concernés des interdictions dont fait l'objet la personne co
 
 d'exécution des peines adresse un rapport écrit à l'autorité judiciaire compétente.
 7…
+8 ...
 
-8 L'Office d'exécution des peines est également compétent pour délivrer un mandat d'arrêt, lancer un
-
-avis de recherche ou demander l'extradition dans les cas prévus aux alinéas 2, 3 et 4 (art. 439,
-al. 4 CPP).
 [A] Code pénal suisse du 21.12.1937, RS 311.0
 
 Art. 21a
@@ -864,11 +864,6 @@ De la libération conditionnelle 5, 6
 
 condamnée qui exécute une peine privative de liberté en milieu fermé, sous le régime de la semidétention, du travail d'intérêt général ou sous forme de surveillance électronique, l'Office d'exécution
 des peines a notamment les attributions suivantes :
-
-2
-5
-6
-
 a.
 
 saisir l'autorité compétente de l'examen d'office de la libération conditionnelle de la peine privative
@@ -914,16 +909,21 @@ i.
 proposer d'ordonner la réintégration de la personne condamnée dans l'exécution de la peine (art. 95,
 al. 5 CP).
 
+2 Dans le cadre de la libération conditionnelle qui peut être accordée à la personne condamnée à
+
+l'endroit de laquelle un traitement thérapeutique institutionnel, un internement ou un internement à vie
+a été ordonné, l'Office d'exécution des peines est compétent notamment pour :
+
+2
+5
+6
+
 Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
 Modifié par la loi du 03.03.2015 entrée en vigueur le 01.09.2015
 Modifié par la loi du 28.11.2017 entrée en vigueur le 01.01.2018
 
 12
 
-2 Dans le cadre de la libération conditionnelle qui peut être accordée à la personne condamnée à
-
-l'endroit de laquelle un traitement thérapeutique institutionnel, un internement ou un internement à vie
-a été ordonné, l'Office d'exécution des peines est compétent notamment pour :
 a.
 
 saisir l'autorité compétente de l'examen d'office de la libération de l'exécution institutionnelle de la
@@ -999,19 +999,21 @@ De l'exécution des peines prononcées avec sursis 5
 1 Lorsqu'une peine prononcée à l'encontre d'une personne condamnée a été totalement ou
 
 partiellement suspendue, l'Office d'exécution des peines est chargé notamment de :
-a.
+
 5
 
+a.
+
 contrôler le déroulement du sursis ;
-
-Modifié par la loi du 03.03.2015 entrée en vigueur le 01.09.2015
-
-13
 
 b.
 
 informer l'autorité compétente du non respect, par la personne condamnée, des règles de conduite
 imposées à lui dans le cadre du sursis dont il bénéficie ;
+
+Modifié par la loi du 03.03.2015 entrée en vigueur le 01.09.2015
+
+13
 
 c.
 
@@ -1037,6 +1039,32 @@ Information aux victimes 6
 déposées par les victimes et pour leur délivrer l'information (art. 92a CP[A]).
 [A] Code pénal suisse du 21.12.1937, RS 311.0
 
+Art. 23b
+
+Mesures de contrainte 7
+
+1 L'Office d'exécution des peines est compétent pour décerner un ordre d'exécution à la personne
+
+condamnée en vue de l'exécution de sa sanction, décerner un mandat d'arrêt, lancer un avis de
+recherches ou demander l'extradition (art. 439 CPP).
+2 Il est également compétent pour décerner un mandat d'amener à l'encontre de la personne
+
+condamnée, notamment si celle-ci n'a pas donné suite à une convocation qui lui a été adressée dans le
+cadre de la mise en oeuvre de sa condamnation. S'agissant de la procédure, les articles 208 et 209 CPP
+sont applicables par analogie.
+3 Il peut faire arrêter la personne condamnée en application de l'article 364a CPP, dans le cadre de son
+
+champ de compétences prévu par la présente loi.
+
+4 Lorsque l'alinéa 3 s'applique, le Ministère public devient partie à la procédure après la saisine du
+
+Tribunal des mesures de contrainte par l'Office d'exécution des peines.
+
+5 Dès que la procédure ultérieure indépendante est ouverte, le juge d'application des peines est
+
+l'autorité compétente pour demander la prolongation de la détention pour des motifs de sûreté. Il est
+également saisi des demandes de mise en liberté.
+
 Chapitre III
 Art. 24
 
@@ -1051,7 +1079,14 @@ internement, l'établissement dans lequel est placée la personne condamnée est
 pour :
 
 6
+7
 5
+
+Modifié par la loi du 28.11.2017 entrée en vigueur le 01.01.2018
+Modifié par la loi du 21.03.2023 entrée en vigueur le 01.07.2023
+Modifié par la loi du 03.03.2015 entrée en vigueur le 01.09.2015
+
+14
 
 a.
 
@@ -1082,11 +1117,6 @@ cadre des relations entre un détenu et son avocat (art. 84, al. 4 CP) ;
 f.
 
 délivrer des autorisations de visite (art.84, al. 1 CP) ;
-
-Modifié par la loi du 28.11.2017 entrée en vigueur le 01.01.2018
-Modifié par la loi du 03.03.2015 entrée en vigueur le 01.09.2015
-
-14
 
 g.
 
@@ -1126,6 +1156,10 @@ De la libération conditionnelle 5, 6
 exécute une peine privative de liberté ou à l'endroit de laquelle un traitement thérapeutique
 institutionnel ou un internement a été ordonné, l'établissement dans lequel la personne condamnée est
 placée est compétent notamment pour :
+
+5
+6
+
 a.
 
 rédiger un rapport renseignant sur le comportement et l'évolution du candidat à la libération
@@ -1138,6 +1172,11 @@ formuler un pronostic quant à sa conduite future en liberté ;
 c.
 
 préaviser sur l'octroi et les conditions de la libération.
+
+Modifié par la loi du 03.03.2015 entrée en vigueur le 01.09.2015
+Modifié par la loi du 28.11.2017 entrée en vigueur le 01.01.2018
+
+15
 
 2 L'établissement exerce les compétences décrites à l'alinéa premier du présent article en adressant à
 
@@ -1157,17 +1196,8 @@ En tant que juge de la libération conditionnelle 2, 5, 6
 commission d'une nouvelle infraction, le juge d'application des peines prend toutes les décisions
 relatives à la libération conditionnelle. Dès lors, ce dernier statue notamment sur :
 a.
-5
-6
-2
 
 l'octroi ou le refus de la libération conditionnelle (art. 62d, 64b et 86 CP[A]) ;
-
-Modifié par la loi du 03.03.2015 entrée en vigueur le 01.09.2015
-Modifié par la loi du 28.11.2017 entrée en vigueur le 01.01.2018
-Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
-
-15
 
 b.
 
@@ -1204,14 +1234,20 @@ Art. 27
 
 Art. 28
 
-En tant que juge de l'exécution des peines et des mesures 2, 5, 6
+En tant que juge de l'exécution des peines et des mesures 2, 5, 6, 7
 
 1 S'agissant de l'exécution de peines privatives de liberté en milieu fermé, le juge d'application des
 
 peines est compétent notamment pour :
+
+2
+5
+6
+7
+
 a.
 
-décerner un mandat d'arrêt;
+...
 
 b.
 
@@ -1221,15 +1257,17 @@ c.
 
 interrompre l'exécution de la peine (art. 92 CP).
 
+Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
+Modifié par la loi du 03.03.2015 entrée en vigueur le 01.09.2015
+Modifié par la loi du 28.11.2017 entrée en vigueur le 01.01.2018
+Modifié par la loi du 21.03.2023 entrée en vigueur le 01.07.2023
+
+16
+
 2…
 3 Dans le cadre d'un traitement ambulatoire, le juge d'application des peines est compétent notamment
 
 pour :
-
-2
-5
-6
-
 a.
 
 prolonger le traitement ambulatoire (art. 63, al. 4 CP);
@@ -1246,12 +1284,6 @@ ordonner l'arrêt du traitement ambulatoire, l'exécution de la peine privative 
 poursuite du traitement ambulatoire durant l'exécution de ladite peine, décider dans quelle mesure la
 privation de liberté entraînée par le traitement ambulatoire est imputée sur la peine, et remplacer
 l'exécution de la peine par un traitement institutionnel (art. 63b, al. 2 à 5 CP);
-
-Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
-Modifié par la loi du 03.03.2015 entrée en vigueur le 01.09.2015
-Modifié par la loi du 28.11.2017 entrée en vigueur le 01.01.2018
-
-16
 
 d.
 
@@ -1319,6 +1351,9 @@ l'interdiction, de même que pour modifier sa durée ou son contenu.
 7 S'agissant de l'exécution d'une peine assortie du sursis, le juge d'application des peines est
 
 compétent notamment pour :
+
+17
+
 a.
 
 prolonger le délai d'épreuve, lever l'assistance de probation ou en ordonner une nouvelle, modifier les
@@ -1332,26 +1367,26 @@ ordonner la révocation du sursis (art. 95, al. 5 CP).
 
 [A] Code pénal suisse du 21.12.1937, RS 311.0
 
-17
-
 Art. 28a
 
-Procédure 5
+Procédure 5, 7
 
-1 La procédure devant le juge d'application des peines est régie par le CPP[E] , et notamment par ses
+1 La procédure devant le juge d'application des peines est régie par le CPP et notamment par ses
 
-articles 364 et 365.
+articles 364 à 365.
 
 2 Le juge d'application des peines ou le collège des juges peut statuer lorsque la personne condamnée,
 
 bien que dûment citée, ne comparaît pas devant lui. Les articles 366 et suivants CPP ne sont pas
 applicables.
-3 Lorsque les circonstances l'exigent, et en particulier en cas de danger pour la sécurité et l'ordre
 
-publics, le juge d'application des peines peut ordonner les mesures provisionnelles ou
-d'extrême urgence nécessaires.
+3 Le juge d'application des peines peut faire arrêter le condamné en application de l'article 364b CPP,
 
-[E] Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (BLV 312.01)
+dans le cadre de son champ de compétences prévu par la présente loi.
+
+4 Lorsque l'alinéa 3 s'applique, le Ministère public devient partie à la procédure après la saisine du
+
+Tribunal des mesures de contrainte par le juge d'application des peines
 
 Chapitre V
 Art. 29
@@ -1359,7 +1394,7 @@ Art. 29
 Du Ministère public, du Tribunal d'arrondissement et du
 président du Tribunal d'arrondissement 5
 
-De l'exécution des peines privatives de liberté 2, 5
+De l'exécution des peines privatives de liberté 2, 5, 7
 
 1 Lors de l'exécution d'une peine privative de liberté, le Ministère public, le tribunal d'arrondissement et
 
@@ -1389,23 +1424,22 @@ e.
 
 ordonner la réintégration de la personne condamnée dans l'exécution de la peine (art. 95, al . 5 CP).
 
-2 La procédure applicable devant le Ministère public, le tribunal d'arrondissement, le président du
+2 La procédure applicable devant le Ministère public, le tribunal d'arrondissement et le président du
 
-tribunal d'arrondissement et le juge d'application des peines est réglée par le CPP [E] et notamment ses
-articles 364 et suivants.
-[E] Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (BLV 312.01)
-
+tribunal d'arrondissement est réglée par le CPP et notamment ses articles 364 et suivants.
 5
+7
 2
 
 Modifié par la loi du 03.03.2015 entrée en vigueur le 01.09.2015
+Modifié par la loi du 21.03.2023 entrée en vigueur le 01.07.2023
 Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
 
 18
 
 Art. 30
 
-De l'exécution des mesures 2, 5, 6
+De l'exécution des mesures 2, 5, 6, 7
 
 1 Dans le cas où un traitement ambulatoire a été ordonné à l'endroit d'une personne condamnée, le
 
@@ -1477,26 +1511,26 @@ c.
 ordonner un traitement institutionnel en lieu et place de l'internement ou de l'internement à vie
 (art. 65 CP).
 
-4 La procédure applicable devant le Ministère public, le tribunal d'arrondissement, le président du
+4 La procédure applicable devant le Ministère public, le tribunal d'arrondissement et le président du
 
-tribunal d'arrondissement et le juge d'application des peines est réglée par le CPP [E] .
+tribunal d'arrondissement est réglée par le CPP et notamment ses articles 364 et suivants.
 [A] Code pénal suisse du 21.12.1937, RS 311.0
-
-[E] Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (BLV 312.01)
 
 2
 5
 6
+7
 
 Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
 Modifié par la loi du 03.03.2015 entrée en vigueur le 01.09.2015
 Modifié par la loi du 28.11.2017 entrée en vigueur le 01.01.2018
+Modifié par la loi du 21.03.2023 entrée en vigueur le 01.07.2023
 
 19
 
 Art. 31
 
-De l'exécution des peines prononcées avec sursis 2, 5
+De l'exécution des peines prononcées avec sursis 2, 5, 7
 
 1 Dans le cadre de l'exécution d'une peine assortie du sursis, le Ministère public, le tribunal
 
@@ -1527,10 +1561,8 @@ ordonner la révocation du sursis (art. 95, al. 5 CP).
 
 2 La procédure applicable devant le Ministère public, le tribunal d'arrondissement et le président du
 
-tribunal d'arrondissement est réglée par le CPP [E] .
-
+tribunal d'arrondissement est réglée par le CPP et notamment ses articles 364 et suivants.
 [A] Code pénal suisse du 21.12.1937, RS 311.0
-[E] Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (BLV 312.01)
 
 Chapitre VI
 Art. 32
@@ -1542,10 +1574,6 @@ De la liberté conditionnelle 5
 1 Lorsque la libération conditionnelle a été assortie d'une assistance de probation, l'autorité de
 
 probation est chargée notamment de :
-
-2
-5
-
 a.
 
 fournir à la personne condamnée l'aide nécessaire à son intégration sociale ;
@@ -1575,13 +1603,17 @@ f.
 informer l'Office d'exécution des peines de ce que l'assistance de probation ou les règles de conduite
 imposées dans le cadre de la libération conditionnelle ne sont plus nécessaires ou doivent être
 modifiées (art. 95, al. 3 CP).
+[A] Code pénal suisse du 21.12.1937, RS 311.0
+
+2
+5
+7
 
 Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
 Modifié par la loi du 03.03.2015 entrée en vigueur le 01.09.2015
+Modifié par la loi du 21.03.2023 entrée en vigueur le 01.07.2023
 
 20
-
-[A] Code pénal suisse du 21.12.1937, RS 311.0
 
 Art. 33
 
@@ -1639,8 +1671,8 @@ le Service pénitentiaire.
 
 3 Si le service médical mandaté par le Service pénitentiaire n'est pas à même de fournir les prestations
 
-nécessaires au sens de la LAMal [H] ou de la convention, il peut mandater un praticien externe.
-[H] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+nécessaires au sens de la LAMal [G] ou de la convention, il peut mandater un praticien externe.
+[G] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
 
 Art. 33b
 
@@ -1651,6 +1683,10 @@ Principes 5, 6
 service médical les estime nécessaires et dans le cadre de la convention passée avec le Service
 pénitentiaire.
 
+2 Les personnes condamnées à une mesure sont prises en charge par le service médical dans le cadre
+
+du régime fixé par l'autorité dont elles dépendent.
+
 5
 6
 
@@ -1658,10 +1694,6 @@ Modifié par la loi du 03.03.2015 entrée en vigueur le 01.09.2015
 Modifié par la loi du 28.11.2017 entrée en vigueur le 01.01.2018
 
 21
-
-2 Les personnes condamnées à une mesure sont prises en charge par le service médical dans le cadre
-
-du régime fixé par l'autorité dont elles dépendent.
 
 3 La demande de soins peut être présentée par écrit par la personne condamnée elle-même ou son
 
@@ -1701,7 +1733,7 @@ il n'existe pas de mesures appropriées moins rigoureuses.
 2 Un plan de traitement écrit doit être établi par le médecin responsable et transmis pour validation au
 
 Médecin cantonal. Dans la mesure du possible, le service médical doit informer la personne détenue et
-le cas échéant sa personne de confiance au sens de l'article 56c de la loi sur la santé publique (LSP) [I] ,
+le cas échéant sa personne de confiance au sens de l'article 56c de la loi sur la santé publique (LSP) [H] ,
 sur tous les éléments essentiels du traitement envisagé. L'information porte en particulier sur les
 raisons, le but, la nature, les modalités, les risques et les effets secondaires du traitement et les voies
 de droit à son encontre.
@@ -1714,7 +1746,7 @@ assurée.
 
 personne de confiance qui peuvent en appeler auprès de la Commission d'examen des plaintes
 conformément à l'article 15d LSP.
-[I] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
+[H] Loi du 29.05.1985 sur la santé publique (BLV 800.01)
 
 Art. 33d
 
@@ -1785,11 +1817,11 @@ Art. 33g
 
 Personne de confiance 5
 
-1 Les dispositions du Code civil [J] relatives à la personne de confiance s'appliquent par analogie aux
+1 Les dispositions du Code civil [I] relatives à la personne de confiance s'appliquent par analogie aux
 
 personnes détenues.
 
-[J] Code civil suisse du 10 décembre 1907, RS 210
+[I] Code civil suisse du 10 décembre 1907, RS 210
 
 Art. 33h
 
@@ -1850,7 +1882,7 @@ Art. 38
 
 Auprès de la Chambre des recours pénale 2
 
-Des décisions susceptibles de recours 2, 5
+Des décisions susceptibles de recours 2, 5, 7
 
 1 Peuvent faire l'objet d'un recours au Tribunal cantonal :
 
@@ -1875,26 +1907,28 @@ d'arrondissement et le président du tribunal d'arrondissement.
 2 La procédure est régie par les dispositions du CPP[E] relatives au recours.
 3 En matière de sanctions disciplinaires, les motifs de recours sont limités à ceux fixés aux
 
-articles 95 et 97 de la loi fédérale du 17 juin 2005 sur le Tribunal fédéral (LTF) [K] .
+articles 95 et 97 de la loi fédérale du 17 juin 2005 sur le Tribunal fédéral (LTF) [J] .
 
 4 Lorsque le recours porte sur la réintégration d'une personne condamnée en régime ordinaire
 
-d'exécution de peine ou de mesure, les décisions sur effet suspensif sont prises à trois jours.
+d'exécution de peine ou de mesure, les décisions sur effet suspensif sont prises à trois juges.
 
 5
 6
 2
 1
+7
 
 Modifié par la loi du 03.03.2015 entrée en vigueur le 01.09.2015
 Modifié par la loi du 28.11.2017 entrée en vigueur le 01.01.2018
 Modifié par la loi du 19.05.2009 entrée en vigueur le 01.01.2011
 Modifié par la loi du 28.10.2008 entrée en vigueur le 01.01.2009
+Modifié par la loi du 21.03.2023 entrée en vigueur le 01.07.2023
 
 24
 
 [E] Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (BLV 312.01)
-[K] Loi fédérale du 17.06.2005 sur le Tribunal fédéral (RS 173.110)
+[J] Loi fédérale du 17.06.2005 sur le Tribunal fédéral (RS 173.110)
 
 Art. 39
 
