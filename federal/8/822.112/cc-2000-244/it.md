@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/244"
 title: "Ordinanza 2 del 10 maggio 2000 concernente la legge sul lavoro (OLL 2) (Disposizioni speciali per determinate categorie di aziende e di lavoratori)"
 short: "OLL 2"
 lang: "it"
-version: "2022-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/244/20220401/it/xml/fedlex-data-admin-ch-eli-cc-2000-244-20220401-it-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/244/20230701/it/xml/fedlex-data-admin-ch-eli-cc-2000-244-20230701-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinanza 2<br>concernente la legge sul lavoro
 
 (Disposizioni speciali per determinate categorie di aziende<br>e di lavoratori)
 
-del 10 maggio 2000 (Stato 1° aprile 2022)
+del 10 maggio 2000 (Stato 1° luglio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -339,6 +339,24 @@ Al personale con compiti legati alle tecnologie dell’informazione e della comu
 - a. eliminare perturbazioni a una struttura informatica o di rete;
 - b. garantire la manutenzione di una struttura informatica o di rete che nessuna pianificazione o misura organizzativa consente di svolgere di giorno e durante i giorni feriali.
 
+###### Art. 32b[^46] Aziende delle tecnologie dell’informazione e della comunicazione
+
+<sup>1</sup>
+
+Nelle aziende delle tecnologie dell’informazione e della comunicazione e per i lavoratori adulti in esse occupati in attività relative a un progetto o soggette a scadenza legate a tali tecnologie la durata del lavoro diurno e serale del singolo lavoratore può essere estesa fino a un massimo di 17 ore, incluse le pause e lo straordinario:
+
+- a. nel quadro di una collaborazione internazionale che prevede, in particolare, orari di lavoro diversi per le persone coinvolte; o
+- b. per attività urgenti e non prevedibili.
+
+<sup>2</sup>
+
+Il riposo giornaliero dei lavoratori di cui al capoverso 1:
+
+- a. deve essere di almeno nove ore e raggiungere, nella media di quattro settimane, 11 ore;
+- b. può, se le circostanze di lavoro non consentono un’altra organizzazione, essere interrotto; in questo caso si applica per analogia l’articolo 19 capoverso 3 dell’ordinanza 1 del 10 maggio 2000[^47] concernente la legge sul lavoro.
+
+<sup>3</sup> Sono considerate aziende delle tecnologie dell’informazione e della comunicazione le aziende che forniscono a terzi prodotti o servizi legati a tali tecnologie, come lo sviluppo, la modifica, la verifica e la manutenzione di software, la pianificazione e la progettazione di sistemi informatici che integrano tecnologie hardware, software e della comunicazione, nonché la gestione e l’utilizzo sul posto di tali sistemi informatici o di altre strutture di elaborazione dei dati per un cliente.
+
 ###### Art. 33 Centrali telefoniche
 
 <sup>1</sup> Alle centrali telefoniche e ai lavoratori in esse occupati si applica l’articolo 4 per tutta la notte e tutta la domenica nonché per il lavoro continuo.
@@ -347,11 +365,42 @@ Al personale con compiti legati alle tecnologie dell’informazione e della comu
 
 <sup>3</sup> Sono considerate centrali telefoniche le aziende che forniscono telefonicamente informazioni, ricevono e trasmettono chiamate e ordini mediante una centrale.
 
-###### Art. 34[^46] Banche, commercio di valori mobiliari, infrastrutture del mercato finanziario e loro società fondate in comune
+###### Art. 34[^48] Banche, commercio di valori mobiliari, infrastrutture del mercato finanziario e loro società fondate in comune
 
 Ai lavoratori occupati nelle banche, nel commercio di valori mobiliari, nelle infrastrutture del mercato finanziario e nelle loro società fondate in comune si applica l’articolo 4 per tutta la notte e per i giorni festivi legali che cadono in un giorno lavorativo, sempreché il lavoro notturno e festivo siano necessari per garantire senza interruzione il funzionamento dei sistemi del traffico dei pagamenti, del commercio di valori mobiliari e degli svolgimenti delle transazioni internazionali.
 
-###### Art. 35[^47] Teatri permanenti
+###### Art. 34a[^49] Aziende che forniscono servizi nei settori della revisione contabile, dell’amministrazione fiduciaria e della consulenza fiscale
+
+<sup>1</sup>
+
+Le aziende che forniscono principalmente servizi nei settori della revisione contabile, dell’amministrazione fiduciaria o della consulenza fiscale possono occupare secondo le disposizioni speciali di cui al capoverso 3 (modello di orario di lavoro annualizzato secondo il presente articolo) i lavoratori adulti che:
+
+- a. dispongono di un’ampia autonomia nel loro lavoro e sono prevalentemente liberi di stabilire i propri orari di lavoro;
+- b. sono superiori gerarchici o specialisti nei settori della revisione contabile, dell’amministrazione fiduciaria e della consulenza fiscale;
+- c.
+  dispongono:
+  - 1. di un reddito annuo lordo, bonus compresi, superiore a 120 000 franchi, ridotto proporzionalmente in caso di impiego a tempo parziale, o
+  - 2. di un titolo di studio almeno di livello bachelor o del livello 6 del Quadro nazionale delle qualifiche secondo l’articolo 3 dell’ordinanza del 27 agosto 2014[^50] relativa al Quadro nazionale delle qualifiche per i titoli della formazione professionale, o di un titolo di studio equivalente.
+
+<sup>2</sup> Il lavoratore e il datore di lavoro devono convenire in forma scritta l’applicazione del modello di orario di lavoro annualizzato. Nella convenzione sono stabiliti in particolare il numero di ore di lavoro da svolgere per anno civile o esercizio (ore di lavoro annuali convenute) e la modalità di compensazione delle ore che superano tale soglia. La convenzione può essere revocata in qualsiasi momento dal lavoratore o dal datore di lavoro per la fine di un mese con un preavviso di tre mesi.
+
+<sup>3</sup>
+
+All’occupazione di lavoratori in base al modello di orario di lavoro annualizzato secondo il presente articolo si applicano le seguenti disposizioni speciali:
+
+- a. la durata della settimana lavorativa ammonta al massimo a 45 ore nella media annuale; la durata massima del lavoro annuale risultante è ridotta proporzionalmente in caso di impiego a tempo parziale; le disposizioni relative alla durata massima della settimana lavorativa (art. 9 della legge) e al lavoro straordinario (art. 12 e 13 della legge) non sono applicabili; non è in ogni caso consentito lavorare più di 63 ore a settimana;
+- b. alla fine dell’anno civile o dell’esercizio il saldo delle ore di lavoro prestate in eccesso rispetto alla durata massima del lavoro annuale non può superare le 170 ore; questo limite è ridotto proporzionalmente in caso di impiego a tempo parziale;
+- c. le ore prestate in eccesso rispetto alla durata massima del lavoro annuale devono essere compensate con un congedo di almeno uguale durata nel corso dell’anno civile o dell’esercizio seguente oppure essere remunerate con un supplemento salariale del 25 per cento almeno;
+- d.
+  il riposo giornaliero:
+  - 1. deve essere di almeno nove ore e raggiungere, nella media di quattro settimane, 11 ore,
+  - 2. può essere interrotto per attività relative a un progetto o soggette a scadenza; in questo caso si applica per analogia l’articolo 19 capoverso 3 dell’ordinanza 1 del 10 maggio 2000[^51] concernente la legge sul lavoro;
+- e. il lavoro domenicale può essere svolto senza autorizzazione ufficiale al massimo nove domeniche all’anno per un massimo di cinque ore ciascuna;
+- f. la durata giornaliera del lavoro effettivamente svolto dev’essere registrata; l’articolo 73*a* dell’ordinanza 1 concernente la legge sul lavoro non è applicabile.
+
+<sup>4</sup> Il datore di lavoro che occupa lavoratori in base al modello di orario di lavoro annualizzato secondo il presente articolo deve adottare, in cooperazione con i lavoratori o la loro rappresentanza, provvedimenti di prevenzione nel settore della tutela della salute che coprano in particolare i rischi psicosociali.
+
+###### Art. 35[^52] Teatri permanenti
 
 <sup>1</sup> Ai teatri permanenti e alle persone in essi impiegate per la creazione artistica di spettacoli si applicano l’articolo 4 per la notte fino alle 01.00 e per tutta la domenica, nonché gli articoli 11, 12 capoversi 1 o 2, 13, 14 capoverso 2 e, per la preparazione delle prime, l’articolo 7 capoverso 1.
 
@@ -373,7 +422,7 @@ Alle sale da cinema che proiettano pellicole cinematografiche a titolo professio
 
 ###### Art. 38 Circhi
 
-<sup>1</sup> Ai circhi e ai lavoratori in essi occupati si applicano l’articolo 4 per tutta la notte e tutta la domenica, nonché gli articoli 8 capoverso 1, 9, 10 capoverso 3, 12 capoverso 2, 13 e 14 capoverso 1.[^48]
+<sup>1</sup> Ai circhi e ai lavoratori in essi occupati si applicano l’articolo 4 per tutta la notte e tutta la domenica, nonché gli articoli 8 capoverso 1, 9, 10 capoverso 3, 12 capoverso 2, 13 e 14 capoverso 1.[^53]
 
 <sup>2</sup> Gli articoli 4 capoverso 1 e 10 capoverso 3 sono applicabili soltanto qualora il lavoro notturno sia necessario per montare e smontare le tende, per curare gli animali e per effettuare gli spostamenti.
 
@@ -387,23 +436,23 @@ Alle sale da cinema che proiettano pellicole cinematografiche a titolo professio
 
 ###### Art. 40 Impianti sportivi e per il tempo libero
 
-<sup>1</sup> Ai lavoratori occupati nella manutenzione di impianti sportivi e per il tempo libero e nel servizio, nell’assistenza e nell’istruzione della clientela si applicano l’articolo 4 per tutta la notte e tutta la domenica, nonché gli articoli 8 capoverso 1, 10 capoverso 3, 12 capoverso 2 e 14 capoverso 1.[^49]
+<sup>1</sup> Ai lavoratori occupati nella manutenzione di impianti sportivi e per il tempo libero e nel servizio, nell’assistenza e nell’istruzione della clientela si applicano l’articolo 4 per tutta la notte e tutta la domenica, nonché gli articoli 8 capoverso 1, 10 capoverso 3, 12 capoverso 2 e 14 capoverso 1.[^54]
 
 <sup>2</sup> Gli articoli 4 capoverso 1 e 10 capoverso 3 sono applicabili soltanto qualora il lavoro notturno sia necessario per la manutenzione degli impianti.
 
 ###### Art. 41 Impianti di risalita
 
-<sup>1</sup> Agli impianti di risalita e ai lavoratori in essi occupati per l’esercizio e la manutenzione si applicano l’articolo 4 per tutta la notte e tutta la domenica, nonché gli articoli 8 capoverso 1, 12 capoverso 2, 13 e 14 capoverso 1.[^50]
+<sup>1</sup> Agli impianti di risalita e ai lavoratori in essi occupati per l’esercizio e la manutenzione si applicano l’articolo 4 per tutta la notte e tutta la domenica, nonché gli articoli 8 capoverso 1, 12 capoverso 2, 13 e 14 capoverso 1.[^55]
 
 <sup>2</sup> L’articolo 4 capoverso 1 è applicabile soltanto qualora il lavoro notturno sia necessario per la manutenzione degli impianti.
 
 <sup>3</sup> Sono considerate impianti di risalita le aziende che non sono titolari di una concessione federale e che gestiscono impianti per il trasporto di persone.
 
-###### Art. 42[^51] Campeggi
+###### Art. 42[^56] Campeggi
 
 Ai campeggi e ai lavoratori in essi occupati per l’esercizio e la manutenzione degli impianti nonché per il servizio e l’assistenza alla clientela si applicano l’articolo 4 capoverso 2 per tutta la domenica, nonché gli articoli 8 capoverso 1, 9, 12 capoverso 2, 13 e 14 capoverso 1.
 
-###### Art. 43[^52] Manifestazioni
+###### Art. 43[^57] Manifestazioni
 
 <sup>1</sup> Alle aziende per conferenze, congressi e fiere e ai lavoratori in esse occupati per il servizio e l’assistenza ai visitatori si applicano l’articolo 4 per tutta la notte e tutta la domenica, nonché gli articoli 7 capoverso 1, 12 capoverso 1 e 13.
 
@@ -417,7 +466,7 @@ Ai campeggi e ai lavoratori in essi occupati per l’esercizio e la manutenzione
 
 <sup>6</sup> Sono considerati manifestazioni gli eventi destinati al pubblico e organizzati in particolare a scopo culturale, politico, scientifico o sportivo nonché le fiere in cui sono riuniti diversi espositori che presentano e vendono i loro prodotti.
 
-###### Art. 43a[^53]
+###### Art. 43a[^58]
 
 ###### Art. 44 Musei e aziende d’esposizione
 
@@ -425,7 +474,7 @@ Ai campeggi e ai lavoratori in essi occupati per l’esercizio e la manutenzione
 
 <sup>2</sup> Sono considerati musei e aziende d’esposizione le aziende che organizzano esposizioni culturali.
 
-###### Art. 45[^54] Personale di sorveglianza e di guardia
+###### Art. 45[^59] Personale di sorveglianza e di guardia
 
 Ai lavoratori incaricati di compiti di sorveglianza e di guardia si applicano l’articolo 4 per tutta la notte, tutta la domenica e per il lavoro continuo, nonché gli articoli 6, 8 capoverso 1, 9, 10 capoversi 4 e 5, 12 capoverso 2 e 13.
 
@@ -435,21 +484,21 @@ Alle aziende del settore automobilistico e ai lavoratori in esse occupati si app
 
 ###### Art. 47 Personale a terra della navigazione aerea
 
-<sup>1</sup> Al personale a terra della navigazione aerea si applicano l’articolo 4, per tutta la notte, tutta la domenica e per il lavoro continuo, nonché gli articoli 5, 10 capoverso 3, 12 capoverso 1<sup>bis</sup> e 13.[^55]
+<sup>1</sup> Al personale a terra della navigazione aerea si applicano l’articolo 4, per tutta la notte, tutta la domenica e per il lavoro continuo, nonché gli articoli 5, 10 capoverso 3, 12 capoverso 1<sup>bis</sup> e 13.[^60]
 
 <sup>2</sup> Gli articoli 5 e 10 capoverso 3 si applicano soltanto per evitare o eliminare perturbazioni nei servizi di volo.
 
 <sup>3</sup> Per personale a terra della navigazione aerea si intendono i lavoratori che forniscono prestazioni volte a garantire il buon funzionamento dei servizi di volo.
 
-###### Art. 48[^56] Aziende di costruzione e di manutenzione di impianti di trasporto pubblico
+###### Art. 48[^61] Aziende di costruzione e di manutenzione di impianti di trasporto pubblico
 
-<sup>1</sup> Alle aziende di costruzione e di manutenzione che operano per conto di un’azienda assoggettata alla legge dell’8 ottobre 1971[^57] sulla durata del lavoro e ai lavoratori in esse occupati che lavorano sui binari o nelle loro immediate vicinanze, agli impianti di approvvigionamento in energia elettrica, nonché ai dispositivi per il comando e la sicurezza del traffico, si applicano l’articolo 4 per tutta la notte e tutta la domenica, nonché l’articolo 12 capoverso 1, purché il lavoro notturno e domenicale sia necessario per garantire il buon funzionamento dei servizi di trasporto.
+<sup>1</sup> Alle aziende di costruzione e di manutenzione che operano per conto di un’azienda assoggettata alla legge dell’8 ottobre 1971[^62] sulla durata del lavoro e ai lavoratori in esse occupati che lavorano sui binari o nelle loro immediate vicinanze, agli impianti di approvvigionamento in energia elettrica, nonché ai dispositivi per il comando e la sicurezza del traffico, si applicano l’articolo 4 per tutta la notte e tutta la domenica, nonché l’articolo 12 capoverso 1, purché il lavoro notturno e domenicale sia necessario per garantire il buon funzionamento dei servizi di trasporto.
 
 <sup>2</sup> I lavori secondo il capoverso 1 devono implicare la chiusura parziale o totale di un impianto di trasporto esistente ed essere direttamente collegati a tale impianto.
 
-###### Art. 48a[^58] Aziende di costruzione e di manutenzione che effettuano lavori su strade nazionali
+###### Art. 48a[^63] Aziende di costruzione e di manutenzione che effettuano lavori su strade nazionali
 
-<sup>1</sup> Alle aziende di costruzione e di manutenzione e ai lavoratori occupati in tali aziende nei lavori di esercizio, di manutenzione, di sistemazione e di rinnovo in diretta relazione con lavori a gallerie e ponti di strade nazionali secondo gli articoli 2–4 della legge federale dell’8 marzo 1960[^59] sulle strade nazionali si applica l’articolo 4 capoverso 1 per tutta la notte, sempreché il lavoro notturno sia necessario per motivi di sicurezza tecnica, in particolare se occorre chiudere al traffico una corsia.
+<sup>1</sup> Alle aziende di costruzione e di manutenzione e ai lavoratori occupati in tali aziende nei lavori di esercizio, di manutenzione, di sistemazione e di rinnovo in diretta relazione con lavori a gallerie e ponti di strade nazionali secondo gli articoli 2–4 della legge federale dell’8 marzo 1960[^64] sulle strade nazionali si applica l’articolo 4 capoverso 1 per tutta la notte, sempreché il lavoro notturno sia necessario per motivi di sicurezza tecnica, in particolare se occorre chiudere al traffico una corsia.
 
 <sup>2</sup> L’azienda deve pubblicare nel Foglio ufficiale svizzero di commercio, almeno 14 giorni prima dell’inizio dei lavori, i cantieri in cui sono impiegati lavoratori durante la notte secondo il capoverso 1. La pubblicazione deve indicare il nome dell’azienda, il luogo d’impiego, il numero di lavoratori interessati e la durata del lavoro notturno previsto.
 
@@ -461,7 +510,7 @@ Alle aziende che garantiscono l’approvvigionamento in elettricità, gas, calor
 
 Alle aziende di depurazione delle acque di scarico e di smaltimento dei rifiuti domestici e ai lavoratori in esse occupati per l’esercizio e la manutenzione degli impianti si applica l’articolo 4 per tutta la notte, tutta la domenica e per il lavoro continuo.
 
-###### Art. 51[^60] Aziende di pulizia
+###### Art. 51[^65] Aziende di pulizia
 
 Alle aziende di pulizia e ai lavoratori in esse occupati per le attività di pulizia si applicano l’articolo 4 per tutta la notte e tutta la domenica, nonché l’articolo 12 capoverso 1, purché l’intervento:
 
@@ -472,7 +521,7 @@ Alle aziende di pulizia e ai lavoratori in esse occupati per le attività di pul
   - 2. titolare di un permesso che la autorizzi a ricorrere a un sistema di organizzazione del tempo di lavoro di 24 ore su 24, 7 giorni su 7, o
   - 3. per la quale il lavoro notturno e domenicale è previsto da una legge.
 
-###### Art. 51a[^61] Personale che svolge lavori di manutenzione
+###### Art. 51a[^66] Personale che svolge lavori di manutenzione
 
 <sup>1</sup>
 
@@ -483,11 +532,11 @@ Ai lavoratori che svolgono lavori di manutenzione si applica l’articolo 4 per 
 
 <sup>2</sup> Sono considerati lavori di manutenzione in particolare le riparazioni, i rinnovi e le misure volte a prevenire le interruzioni, quali le ispezioni.
 
-###### Art. 51b[^62] Aziende che garantiscono il servizio invernale
+###### Art. 51b[^67] Aziende che garantiscono il servizio invernale
 
 Alle aziende che garantiscono il servizio invernale e ai lavoratori in esse occupati per lo spargimento del sale e lo sgombero della neve si applica l’articolo 4 per tutta la notte e tutta la domenica.
 
-###### Art. 52[^63] Aziende per la trasformazione di prodotti agricoli
+###### Art. 52[^68] Aziende per la trasformazione di prodotti agricoli
 
 <sup>1</sup> Alle aziende per la trasformazione di prodotti agricoli e ai lavoratori in esse occupati si applicano l’articolo 4 per tutta la notte e tutta la domenica, nonché gli articoli 5, 8 capoverso 1, 9, 10 capoverso 1, 11, 12 capoverso 2<sup>bis</sup>, 13 e 14 capoverso 2, purché una trasformazione immediata sia necessaria per evitare un notevole deterioramento della qualità dei prodotti.
 
@@ -497,9 +546,9 @@ Alle aziende che garantiscono il servizio invernale e ai lavoratori in esse occu
 
 ###### Art. 53 Diritto previgente: abrogazione
 
-L’ordinanza 2 del 14 gennaio 1966[^64] per l’esecuzione della legge sul lavoro nell’industria, nell’artigianato e nel commercio (Disposizioni speciali per determinate categorie di aziende o di lavoratori) è abrogata.
+L’ordinanza 2 del 14 gennaio 1966[^69] per l’esecuzione della legge sul lavoro nell’industria, nell’artigianato e nel commercio (Disposizioni speciali per determinate categorie di aziende o di lavoratori) è abrogata.
 
-###### Art. 54[^65]
+###### Art. 54[^70]
 
 ###### Art. 55 Entrata in vigore
 
@@ -550,23 +599,28 @@ La presente ordinanza entra in vigore il 1° agosto 2000.
 [^43]: Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6549).
 [^44]: Nuovo testo giusta il n. I dell’O del 13 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 941).
 [^45]: Introdotto dal n. I dell’O del 13 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 941).
-[^46]: Nuovo testo giusta il n. 10 dell’all. 1 all’O del 25 nov. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5413).
-[^47]: Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6549).
-[^48]: Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 2004 (RU 2004 3045).
-[^49]: Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 2004 (RU 2004 3045).
-[^50]: Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 2004 (RU 2004 3045).
-[^51]: Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 2004 (RU 2004 3045).
-[^52]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 101).
-[^53]: Introdotto dal n. I dell’O del 20 ago. 2014 (RU 2014 2765). Abrogato dal n. I dell’O del 2 feb. 2022, con effetto dal 1° apr. 2022 (RU 2022 101).
+[^46]: Introdotto dal n. I dell’O del 10 mag. 2023, in vigore dal 1° lug. 2023 (RU 2023 260).
+[^47]: RS 822.111
+[^48]: Nuovo testo giusta l’all. 1 n. 10 dell’O del 25 nov. 2015 sull’infrastruttura finanziaria, in vigore dal 1° gen. 2016 (RU 2015 5413).
+[^49]: Introdotto dal n. I dell’O del 10 mag. 2023, in vigore dal 1° lug. 2023 (RU 2023 260).
+[^50]: RS 412.105.1
+[^51]: RS 822.111
+[^52]: Nuovo testo giusta il n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6549).
+[^53]: Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 2004 (RU 2004 3045).
 [^54]: Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 2004 (RU 2004 3045).
-[^55]: Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° ago. 2013 (RU 2013 2119).
-[^56]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 101).
-[^57]: RS 822.21
-[^58]: Introdotto dal n. I dell’O del 1° set. 2021, in vigore dal 1° nov. 2021 (RU 2021 543).
-[^59]: RS 725.11
-[^60]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 101).
-[^61]: Introdotto dal n. I dell’O del 2 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 101).
-[^62]: Introdotto dal n. I dell’O del 2 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 101).
-[^63]: Nuovo testo giusta il n I dell’O del 17 ago. 2016, in vigore dal 1° set. 2016 (RU 2016 2949).
-[^64]: [RU 1966 119]
-[^65]: Abrogato dal n. IV 38 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^55]: Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 2004 (RU 2004 3045).
+[^56]: Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 2004 (RU 2004 3045).
+[^57]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 101).
+[^58]: Introdotto dal n. I dell’O del 20 ago. 2014 (RU 2014 2765). Abrogato dal n. I dell’O del 2 feb. 2022, con effetto dal 1° apr. 2022 (RU 2022 101).
+[^59]: Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 1° lug. 2004 (RU 2004 3045).
+[^60]: Nuovo testo giusta il n. I dell’O del 14 giu. 2013, in vigore dal 1° ago. 2013 (RU 2013 2119).
+[^61]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 101).
+[^62]: RS 822.21
+[^63]: Introdotto dal n. I dell’O del 1° set. 2021, in vigore dal 1° nov. 2021 (RU 2021 543).
+[^64]: RS 725.11
+[^65]: Nuovo testo giusta il n. I dell’O del 2 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 101).
+[^66]: Introdotto dal n. I dell’O del 2 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 101).
+[^67]: Introdotto dal n. I dell’O del 2 feb. 2022, in vigore dal 1° apr. 2022 (RU 2022 101).
+[^68]: Nuovo testo giusta il n I dell’O del 17 ago. 2016, in vigore dal 1° set. 2016 (RU 2016 2949).
+[^69]: [RU 1966 119]
+[^70]: Abrogato dal n. IV 38 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
