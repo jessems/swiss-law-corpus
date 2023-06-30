@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "940.11"
 title: "Wirtschafts- und Arbeitsgesetz"
 lang: "de"
-version: "2021-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/940.11/versions/5008/show_as_json"
+version: "2023-07-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/940.11/versions/5331/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16484"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Wirtschafts- und Arbeitsgesetz
 
 (WAG)
 
-Vom 08.03.2015 (Stand 01.01.2021)
+Vom 08.03.2015 (Stand 01.07.2023)
 
 Der Kantonsrat von Solothurn
 
@@ -240,11 +240,7 @@ beschliesst:
 
 <sup>3</sup> Er oder sie sorgt für Ruhe und Ordnung.
 
-###### § 16 Amtsblatt
-
-<sup>1</sup> In den öffentlichen Räumen muss das Amtsblatt zur unentgeltlichen Einsichtnahme aufliegen.
-
-<sup>2</sup> Der Regierungsrat kann durch Verordnung diese Pflicht einschränken.
+###### § 16\* …
 
 ###### § 17 Alkoholausschank
 
@@ -1145,6 +1141,7 @@ GS 2015, 57
 | 24.06.2020 | 01.01.2021 | § 73 Abs. 2 | geändert | GS 2020, 37 |
 | 24.06.2020 | 01.01.2021 | § 86 Abs. 1 | geändert | GS 2020, 37 |
 | 24.06.2020 | 01.01.2021 | § 86 Abs. 2 | aufgehoben | GS 2020, 37 |
+| 06.07.2022 | 01.07.2023 | § 16 | aufgehoben | GS 2022, 24 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1159,6 +1156,7 @@ GS 2015, 57
 | § 11 Abs. 1<sup>bis</sup> | 24.06.2020 | 01.01.2021 | eingefügt | GS 2020, 37 |
 | § 12 Abs. 3 | 24.06.2020 | 01.01.2021 | geändert | GS 2020, 37 |
 | § 12 Abs. 3<sup>bis</sup> | 24.06.2020 | 01.01.2021 | eingefügt | GS 2020, 37 |
+| § 16 | 06.07.2022 | 01.07.2023 | aufgehoben | GS 2022, 24 |
 | Titel 2.5. | 24.06.2020 | 01.01.2021 | geändert | GS 2020, 37 |
 | § 37 | 24.06.2020 | 01.01.2021 | Sachüberschrift geändert | GS 2020, 37 |
 | § 37 Abs. 1 | 24.06.2020 | 01.01.2021 | geändert | GS 2020, 37 |
