@@ -5,20 +5,20 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1948/485_473_421"
 title: "Loi fédérale du 4 décembre 1947 de procédure civile fédérale"
 short: "PCF"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/485_473_421/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-1948-485_473_421-20230101-fr-xml-3.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/485_473_421/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-1948-485_473_421-20230701-fr-xml-6.xml"
 format: "akn"
 ---
 
 273
 
-Loi fédérale <br>de procédure civile fédérale
+Loi fédérale<br>sur la procédure civile fédérale
 
-du 4 décembre 1947 (État le 1<sup>er</sup> janvier 2023)
+du 4 décembre 1947 (État le 1<sup>er</sup> juillet 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu les art. 106 à 114 de la constitution[^1],[^2]<br>vu le message du Conseil fédéral du 14 mars 1947[^3],
+vu les art. 122, al. 1, et 188, al. 2, de la Constitution[^1],[^2]<br>vu le message du Conseil fédéral du 14 mars 1947[^3],
 
 arrête:
 
@@ -50,7 +50,7 @@ arrête:
 
 <sup>2</sup> Le juge ne peut aller au-delà des conclusions des parties, ni fonder son jugement sur d’autres faits que ceux qui ont été allégués dans l’instance. Toutefois il doit attirer l’attention des parties sur les lacunes de leurs conclusions et les engager à articuler complètement les faits et les preuves nécessaires à la manifestation de la vérité. A cet effet, il peut en tout état de cause interpeller les parties personnellement.
 
-## Langue du <br>procès
+## Langue du procès
 
 ###### Art. 4
 
@@ -90,7 +90,7 @@ arrête:
 
 <sup>3</sup> Des transcriptions certifiées conformes par le greffier sont jointes aux procès-verbaux sténographiés.
 
-## Pièces à rendre, <br>pièces à classer
+## Pièces à rendre, pièces à classer
 
 ###### Art. 8
 
@@ -100,7 +100,7 @@ arrête:
 
 # Titre troisième: Délais, citations et communications, défaut et restitution
 
-## Délais et <br>citations
+## Délais et citations
 
 ###### Art. 9
 
@@ -126,7 +126,7 @@ Le juge fixe les délais qui ne sont pas prévus par la loi et procède aux cita
 
 <sup>3</sup> La publication se fait par insertion dans la *Feuille fédérale* et, si le juge l’estime utile, dans d’autres journaux. La notification est réputée faite le jour où paraît la *Feuille fédérale.*
 
-## Conséquences <br>de l’omission <br>et du défaut
+## Conséquences <br>de l’omission et du défaut
 
 ###### Art. 12
 
@@ -190,7 +190,7 @@ Toute personne est capable d’ester en justice dans la mesure où elle a l’ex
 
 <sup>3</sup> Le changement des personnes n’entraîne pas substitution de parties lorsqu’il s’opère par succession universelle ou en vertu de dispositions légales spéciales.
 
-## Représentation <br>des parties
+## Représentation des parties
 
 ###### Art. 18
 
@@ -202,7 +202,7 @@ Toute personne est capable d’ester en justice dans la mesure où elle a l’ex
 
 # Titre cinquième: Échange des écritures
 
-## Production <br>des moyens <br>de demande <br>et de défense
+## Production des moyens de <br>demande et de défense
 
 ###### Art. 19
 
@@ -224,7 +224,7 @@ Toute personne est capable d’ester en justice dans la mesure où elle a l’ex
 
 <sup>3</sup> Pour le surplus, la litispendance n’a pas pour effet de fixer l’état de fait à l’époque du dépôt de la demande.
 
-## Causes <br>d’irrecevabilité
+## Causes d’irrecevabilité
 
 ###### Art. 22
 
@@ -244,7 +244,7 @@ La demande doit contenir:
 - f. le bordereau numéroté des annexes;
 - g. la date de l’acte et la signature de l’auteur.
 
-## Cumul d’actions 1. Cumul<br>objectif<br>2. Cumul<br>subjectif (consorts)
+## Cumul d’actions 1. Cumul<br>objectif<br>2. Cumul<br>subjectif <br>(consorts)
 
 ###### Art. 24
 
@@ -321,7 +321,7 @@ La réponse à la demande doit contenir:
 
 <sup>2</sup> La demande reconventionnelle demeure pendante même lorsque la demande principale devient caduque.
 
-## Échange<br>ultérieur d’écritures
+## Échange <br>ultérieur d’écritures
 
 ###### Art. 32
 
@@ -381,7 +381,7 @@ La réponse à la demande doit contenir:
 
 Le juge n’est pas lié par les offres de preuves des parties; il ne retient que les preuves nécessaires. Il peut ordonner des preuves que les parties n’ont pas offertes.
 
-### Administration <br>des preuves <br>en présence <br>des parties et<br>consultation <br>des pièces
+### Administration <br>des preuves <br>en présence <br>des parties et consultation <br>des pièces
 
 ###### Art. 38
 
@@ -421,7 +421,7 @@ Peuvent refuser de déposer:
   les personnes interrogées sur des faits dont la révélation les exposerait à des poursuites pénales, à un grave déshonneur ou à un dommage pécuniaire certain, ou y exposerait:
   - 1. leur conjoint, leur partenaire enregistré ou la personne avec laquelle elles mènent de fait une vie de couple,
   - 2. leurs parents ou alliés, en ligne directe et au deuxième degré en ligne collatérale;
-- [tab] a<sup>bis</sup>.[^19] les personnes qui, en vertu de l’art. 27<sup>bis</sup> du code pénal suisse[^20], n’encourront aucune peine et ne feront l’objet d’aucune mesure de coercition fondée sur le droit de procédure si elles refusent de témoigner;
+- a<sup>bis</sup>.[^19] les personnes qui, en vertu de l’art. 28*a* du code pénal suisse[^20], n’encourent aucune peine et ne font l’objet d’aucune mesure de coercition fondée sur le droit de procédure si elles refusent de témoigner;
 - b. les personnes visées par l’art. 321, ch. 1, du code pénal suisse, lorsqu’elles sont interrogées sur des faits qui, d’après cette disposition, rentrent dans le secret professionnel, à moins que l’intéressé n’ait consenti à la révélation du secret.
 
 <sup>2</sup> Le juge peut dispenser le témoin de révéler d’autres secrets professionnels, ainsi qu’un secret d’affaires, lorsque, malgré les mesures de précaution de l’art. 38, l’intérêt du témoin à garder le secret l’emporte sur l’intérêt d’une partie à le révéler.
@@ -442,7 +442,7 @@ La citation énonce sommairement les faits sur lesquels le témoin sera entendu.
 
 <sup>2</sup> Le témoin qui, sans excuse suffisante, ne comparaît pas est condamné aux frais occasionnés par son absence. Il peut être amené de force à l’audience.
 
-<sup>3</sup> Le témoin qui, sans excuse suffisante, n’obtempère pas à la seconde citation ou qui, malgré la menace de sanctions pénales, refuse sans raison légitime de déposer est passible des arrêts jusqu’à dix jours ou d’une amende de 300 francs au plus.[^22]
+<sup>3</sup> Le témoin qui, sans excuse suffisante, n’obtempère pas à la seconde citation ou qui, malgré la menace de sanctions pénales, refuse sans raison légitime de déposer est passible d’une amende de 1000 francs au plus.[^22]
 
 <sup>4</sup> Le juge délégué statue sur le droit de refuser de témoigner et prononce la peine pour insoumission; aux débats, ces pouvoirs appartiennent au tribunal.
 
@@ -500,7 +500,7 @@ Le juge peut recueillir des renseignements écrits auprès d’autorités et, ex
 
 <sup>4</sup> Les dispositions particulières qui régissent la production des titres d’administrations publiques de la Confédération et des cantons sont réservées.
 
-#### Correspondance d'avocat
+#### Correspondance d’avocat
 
 ###### Art. 51a[^24]
 
@@ -626,9 +626,9 @@ L’expert a droit au remboursement de ses débours, ainsi qu’à des honoraire
 
 <sup>2</sup> Si une partie fait défaut sans excuse suffisante bien qu’elle ait été personnellement citée, ou si elle refuse de répondre, le juge apprécie cette attitude, conformément à l’art. 40.
 
-## Titre huitième: Débats principaux
+# Titre huitième: Débats principaux
 
-### Assignation
+## Assignation
 
 ###### Art. 66
 
@@ -638,7 +638,7 @@ L’expert a droit au remboursement de ses débours, ainsi qu’à des honoraire
 
 <sup>3</sup> L’art. 34, al. 2, est applicable par analogie.
 
-### Mesures <br>d’instruction
+## Mesures <br>d’instruction
 
 ###### Art. 67
 
@@ -648,7 +648,7 @@ L’expert a droit au remboursement de ses débours, ainsi qu’à des honoraire
 
 <sup>3</sup> Le tribunal peut, sur requête ou d’office, renvoyer la cause au juge délégué pour complément d’instruction.
 
-### Plaidoiries. <br>Jugement
+## Plaidoiries. <br>Jugement
 
 ###### Art. 68
 
@@ -658,7 +658,7 @@ L’expert a droit au remboursement de ses débours, ainsi qu’à des honoraire
 
 <sup>3</sup> Les débats sont suivis, autant que possible, de la délibération et de la votation.
 
-### Frais du procès
+## Frais du procès
 
 ###### Art. 69
 
@@ -668,7 +668,7 @@ L’expert a droit au remboursement de ses débours, ainsi qu’à des honoraire
 
 <sup>3</sup> Les parties produisent avant le jugement l’état détaillé de leurs frais.
 
-### Prononcé <br>du jugement
+## Prononcé <br>du jugement
 
 ###### Art. 70
 
@@ -678,7 +678,7 @@ L’expert a droit au remboursement de ses débours, ainsi qu’à des honoraire
 
 <sup>3</sup> Le greffe communique immédiatement à la partie absente une copie du dispositif du jugement. Il n’y a pas lieu de lui notifier une expédition complète lorsque, suivant l’art. 11, la notification devrait se faire par publication. En ce cas, au lieu d’être notifiée, l’expédition complète est classée au dossier judiciaire; mention est faite de la date du classement.
 
-### Force de chose <br>jugée
+## Force de chose <br>jugée
 
 ###### Art. 71
 
@@ -728,7 +728,7 @@ Le jugement qui condamne une partie au paiement d’une somme d’argent ou à l
 
 <sup>1</sup> Le jugement qui condamne des personnes relevant du droit privé à accomplir un acte contient d’office l’avis qu’en cas d’inaccomplissement dans le délai fixé, l’obligé encourt les peines prévues pour l’insoumission par l’art. 292 du code pénal suisse[^35]. Le jugement prescrivant à une partie de s’abstenir d’un acte porte menace des mêmes peines pour chaque contravention à la défense.
 
-<sup>2</sup> La poursuite pénale a lieu sur plainte de l’ayant droit conformément aux art. 28 à 31 du code pénal suisse[^36]. Elle laisse intact le droit d’obtenir l’exécution du jugement.
+<sup>2</sup> La poursuite pénale a lieu sur plainte de l’ayant droit conformément aux art. 30 à 33 du code pénal suisse.[^36] Elle laisse intact le droit d’obtenir l’exécution du jugement.
 
 <sup>3</sup> Au lieu de poursuivre de force l’exécution ou après y avoir échoué, l’ayant droit peut réclamer des dommages-intérêts pour inexécution.
 
@@ -751,6 +751,8 @@ Le jugement qui condamne une partie au paiement d’une somme d’argent ou à l
 <sup>2</sup> Lorsque la déclaration de volonté concerne un droit qui doit être inscrit au registre foncier, le juge délivre dans le jugement l’autorisation d’opérer l’inscription, conformément aux art. 18 et 19 de l’ordonnance du 22 février 1910 sur le registre foncier[^37].
 
 # Titre onzième: Mesures provisionnelles
+
+## Causes
 
 ###### Art. 79
 
@@ -837,8 +839,8 @@ L’art. 139 de la loi fédérale d’organisation judiciaire du 16 décembre 19
 
 Date de l’entrée en vigueur: 1<sup>er</sup> juillet 1948[^41]
 
-[^1]: [RS 1 3]. Aux dispositions mentionnées correspondent actuellement les art. 143 à 145, 168, al. 1, et 188 à 191 (après l’entrée en vigueur de l’AF du 8 oct. 1999 sur la réforme de la justice [FF 1999 7831]: les art. 188 à 191c de la Constitution du 18 avril 1999 (RS 101).
-[^2]: Nouvelle teneur selon le ch. II 2 de la LF du 23 juin 2000, en vigueur depuis le 1er janv. 2001 (RO 2000 2719; FF 1999 8857 8940).
+[^1]: RS 101
+[^2]: Nouvelle teneur selon le ch. I 4 de la LF du 17 déc. 2021 sur l’adaptation du droit pénal accessoire au droit des sanctions modifié, en vigueur depuis le 1er juil. 2023 (RO 2023 254; FF 2018 2889).
 [^3]: FF 1947 I 1001
 [^4]: Nouvelle teneur selon l’annexe ch. 5 de la loi du 17 juin 2005 sur le Tribunal fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 1205; FF 2001 4000).
 [^5]: RS 173.110
@@ -855,10 +857,10 @@ Date de l’entrée en vigueur: 1<sup>er</sup> juillet 1948[^41]
 [^16]: Nouvelle teneur selon l’annexe ch. 5 de la loi du 17 juin 2005 sur le Tribunal fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 1205; FF 2001 4000).
 [^17]: Nouvelle teneur selon l’annexe ch. 5 de la loi du 17 juin 2005 sur le Tribunal fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 1205; FF 2001 4000).
 [^18]: Nouvelle teneur selon l’annexe ch. 15 de la loi du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
-[^19]: Introduite par le ch. I 2 de la LF du 23 juin 2000 sur l’adaptation de la législation fédérale à la garantie du secret de rédaction, en vigueur depuis le 1er fév. 2001 (RO 2001 118; FF 1999 7145).
-[^20]: RS 311.0. Actuellement «l’art. 28a».
+[^19]: Introduite par le ch. I 2 de la LF du 23 juin 2000 sur l’adaptation de la législation fédérale à la garantie du secret de rédaction (RO 2001 118; FF 1999 7145). Nouvelle teneur selon le ch. I 4 de la LF du 17 déc. 2021 sur l’adaptation du droit pénal accessoire au droit des sanctions modifié, en vigueur depuis le 1er juil. 2023 (RO 2023 254; FF 2018 2889).
+[^20]: RS 311.0
 [^21]: Nouvelle teneur selon l’annexe 1 ch. 6 de la L du 18 déc. 2020 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2023 (RO 2022 232, 750; FF 2017 2765).
-[^22]: À partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur de la LF du 13 déc. 2002 (RO 2006 3459; FF 1999 1787).
+[^22]: Nouvelle teneur selon le ch. I 4 de la LF du 17 déc. 2021 sur l’adaptation du droit pénal accessoire au droit des sanctions modifié, en vigueur depuis le 1er juil. 2023 (RO 2023 254; FF 2018 2889).
 [^23]: RS 311.0
 [^24]: Introduit par le ch. I 5 de la LF du 28 sept. 2012 sur l’adaptation de disp. de procédure relatives au secret professionnel des avocats, en vigueur depuis le 1er mai 2013 (RO 2013 847; FF 2011 7509).
 [^25]: RS 935.61
@@ -872,7 +874,7 @@ Date de l’entrée en vigueur: 1<sup>er</sup> juillet 1948[^41]
 [^33]: Nouvelle teneur selon l’annexe ch. 5 de la loi du 17 juin 2005 sur le Tribunal fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 1205; FF 2001 4000).
 [^34]: RS 281.1
 [^35]: RS 311.0
-[^36]: Actuellement les art. 30 à 33.
+[^36]: Nouvelle teneur selon le ch. I 4 de la LF du 17 déc. 2021 sur l’adaptation du droit pénal accessoire au droit des sanctions modifié, en vigueur depuis le 1er juil. 2023 (RO 2023 254; FF 2018 2889).
 [^37]: RS 211.432.1
 [^38]: RS 281.1
 [^39]: [RS 3 521; RO 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787, 1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42, 1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886 art. 36 ch. 1, 1986 926 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe ch. II 1, 1989 504 art. 33 let. a, 1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1 1945 annexe ch. 1, 1995 1227 annexe ch. 3 4093 annexe ch. 4, 1996 508 art. 36 750 art. 17 1445 annexe ch. 2 1498 annexe ch. 2, 1997 1155 annexe ch. 6 2465 appendice ch. 5, 1998 2847 annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2, 2000 273 annexe ch. 6 416 ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4 894 art. 40 ch. 3 1029 art. 11 al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988 annexe ch. 1, 2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1, 2004 1985 annexe ch. II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7. RO 2006 1205 art. 131 al. 1]
