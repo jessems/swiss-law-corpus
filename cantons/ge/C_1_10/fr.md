@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10"
 title: "Loi sur l’instruction publique"
 lang: "fr"
-version: "2023-05-20"
-source: "https://www.lexfind.ch/tolv/230318/fr"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/230976/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31331"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 1 10: Loi sur l’instruction publique (LIP)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 20 mai 2023
+Dernières modifications au 1er juillet 2023
 
 Loi sur l’instruction publique
 (LIP)
@@ -150,7 +150,7 @@ plusieurs communes à s’associer pour cela.
 2 Les communes fournissent les bâtiments, les terrains accessoires et le mobilier nécessaires à l’enseignement
 régulier et spécialisé, y compris celui de l’éducation physique et du sport, pour tous les élèves du degré primaire.
 Sur demande du département, et après concertation, les communes ou groupements de communes mettent
-également à disposition des locaux pour le service dentaire scolaire.(6)
+également à disposition des locaux pour le service dentaire scolaire. (6)
 3 L’emplacement, les plans et le mobilier doivent être approuvés par le département.
 4 Une allocation peut être accordée aux communes pour l’achat des terrains et pour la construction des
 bâtiments.
@@ -171,7 +171,7 @@ département toutes les infractions aux lois et règlements.
 9 Les autorités communales peuvent visiter un établissement scolaire après autorisation du département.
 10 L’accueil à journée continue des élèves du degré primaire de l’enseignement public est de la compétence
 exclusive des communes, conformément à la loi sur la répartition des tâches entre les communes et le canton
-(1er train), du 18 mars 2016, et à la loi sur l’accueil à journée continue, du 22 mars 2019. (8)
+(1er train), du 18 mars 2016, et à la loi sur l’accueil à journée continue, du 22 mars 2019.(8)
 Art. 9
 Commissions consultatives
 1 Le département peut constituer des commissions consultatives.
@@ -215,8 +215,10 @@ rsGE C 1 10: Loi sur l’instruction publique (LIP)
 
 ou à un mouvement politique ou religieux.
 Art. 12(10) Egalité
-1 Le département lutte contre les discriminations, au sens de l’article 15, alinéas 2 et 3, de la constitution de la
-République et canton de Genève, du 14 octobre 2012.
+1 Le département lutte contre les discriminations directes ou indirectes fondées sur une caractéristique
+personnelle, notamment l’origine, l’âge, le sexe, l’orientation affective et sexuelle, l’identité de genre,
+l’expression de genre, l’intersexuation, les incapacités, les particularités physiques, la situation sociale, la
+situation familiale, les convictions religieuses ou politiques. (16)
 2 Il sensibilise le personnel et les élèves en la matière, notamment par des actions de formation et de prévention
 dans tous les établissements scolaires.
 3 Il sensibilise en particulier à l’égalité entre filles et garçons et la promeut, notamment en matière d’information
@@ -267,12 +269,11 @@ tertiaires A et B ou à la vie professionnelle.
 professionnelle, notamment par la validation des acquis de formation. A ce titre, il applique les
 recommandations et pratiques définies par la politique fédérale en matière de validation des acquis de
 formation.
-Art. 17
-
-Objectifs du degré tertiaire B
 Source SILGENEVE PUBLIC, 4
 
 rsGE C 1 10: Loi sur l’instruction publique (LIP)
+Art. 17
+Objectifs du degré tertiaire B
 Les objectifs du degré tertiaire B permettent aux élèves d’approfondir et de compléter des connaissances et
 des compétences professionnelles en vue de l’obtention d’un diplôme ES, d’un diplôme professionnel supérieur
 ou d’un brevet reconnus par la Confédération.
@@ -330,14 +331,15 @@ Développement et innovation
 1 Pour prendre en compte les transformations sociales, l’évolution des savoirs et les progrès scientifiques, le
 département favorise les innovations pédagogiques visant à améliorer et à développer la qualité de
 l’enseignement.
-2 Tout projet ou innovation pédagogique d’envergure qui implique un établissement scolaire dans son ensemble
-est inscrit dans le projet d’établissement qui est soumis aux partenaires du département, tel que prévu à l’article
-13 de la présente loi, ainsi qu’à une autorisation préalable et à une évaluation par le département.
+
 Source SILGENEVE PUBLIC, 5
 
 rsGE C 1 10: Loi sur l’instruction publique (LIP)
-3 Lorsqu’un projet ou une innovation pédagogique déroge aux dispositions réglementaires, l’accord préalable
+2 Tout projet ou innovation pédagogique d’envergure qui implique un établissement scolaire dans son ensemble
 
+est inscrit dans le projet d’établissement qui est soumis aux partenaires du département, tel que prévu à l’article
+13 de la présente loi, ainsi qu’à une autorisation préalable et à une évaluation par le département.
+3 Lorsqu’un projet ou une innovation pédagogique déroge aux dispositions réglementaires, l’accord préalable
 du Conseil d’Etat est requis.
 
 Chapitre IV
@@ -400,12 +402,13 @@ des limites de capacité physique, mentale, psychique ou sensorielle.
 3 Les critères cliniques du handicap et des besoins éducatifs particuliers ainsi que la liste des infirmités
 congénitales reconnues sont détaillés par règlement.
 Art. 30
+
 Ayants droit
-De la naissance à l’âge de 20 ans révolus, les enfants et les jeunes qui ont leur domicile dans le canton ont
-droit à des prestations de pédagogie spécialisée s’il est établi qu’ils sont entravés dans leurs possibilités de
 Source SILGENEVE PUBLIC, 6
 
 rsGE C 1 10: Loi sur l’instruction publique (LIP)
+De la naissance à l’âge de 20 ans révolus, les enfants et les jeunes qui ont leur domicile dans le canton ont
+droit à des prestations de pédagogie spécialisée s’il est établi qu’ils sont entravés dans leurs possibilités de
 développement et de formation au point qu’ils ne pourront pas ou ne peuvent plus suivre l’enseignement régulier
 sans soutien spécifique, ou lorsqu’un autre besoin éducatif particulier a été constaté.
 Art. 31
@@ -462,13 +465,14 @@ Les décisions en matière de pédagogie spécialisée prises par les autorités
 d’un recours auprès de la chambre administrative de la Cour de justice, dans un délai de 30 jours à compter de
 leur notification.
 Art. 36
+
 Concept cantonal
-Le département veille à l’élaboration d’un concept cantonal pour la pédagogie spécialisée, en référence à
-l’article 7, alinéa 1, de l’accord intercantonal sur la collaboration dans le domaine de la pédagogie spécialisée,
-du 25 octobre 2007.
 Source SILGENEVE PUBLIC, 7
 
 rsGE C 1 10: Loi sur l’instruction publique (LIP)
+Le département veille à l’élaboration d’un concept cantonal pour la pédagogie spécialisée, en référence à
+l’article 7, alinéa 1, de l’accord intercantonal sur la collaboration dans le domaine de la pédagogie spécialisée,
+du 25 octobre 2007.
 
 Chapitre VI
 
@@ -531,27 +535,28 @@ ou « institut de niveau haute école spécialisée ».
 le droit à l’appellation définie ci-avant. Si tel devait être le cas, il prononce une amende conformément à l’article
 45 de la présente loi.
 Art. 43
+
 Instruction obligatoire – Surveillance
-1 Le département vérifie en tout temps que l’instruction obligatoire dans les écoles privées ou à domicile est
-conforme aux dispositions légales et réglementaires.
 Source SILGENEVE PUBLIC, 8
 
 rsGE C 1 10: Loi sur l’instruction publique (LIP)
-2 Les écoles privées qui délivrent des prestations d’enseignement relevant du degré primaire et équivalent au
+1 Le département vérifie en tout temps que l’instruction obligatoire dans les écoles privées ou à domicile est
 
+conforme aux dispositions légales et réglementaires.
+2 Les écoles privées qui délivrent des prestations d’enseignement relevant du degré primaire et équivalent au
 cycle élémentaire peuvent accueillir des enfants dès l’âge de 3 ans révolus au 31 décembre de l’année scolaire
-en cours.(16)
+en cours.(17)
 3 Le règlement détermine les conditions d'accueil adaptées à l'âge des enfants, en concertation avec les écoles
-privées.(16)
+privées.(17)
 4 Les écoles privées proposant un enseignement à des élèves en âge de scolarité obligatoire doivent dispenser
-un nombre suffisant de cours en français, permettant aux élèves d’être intégrés dans la société locale.(16)
+un nombre suffisant de cours en français, permettant aux élèves d’être intégrés dans la société locale. (17)
 5 Le département peut exiger de la direction de l’école privée, respectivement des parents en cas de
 scolarisation à domicile, les renseignements et les documents nécessaires et charger un de ses représentants
-de visiter les locaux, d’assister à l’enseignement et de procéder à l’évaluation des élèves. (16)
+de visiter les locaux, d’assister à l’enseignement et de procéder à l’évaluation des élèves. (17)
 6 Si le département constate que l’enseignement donné dans une école privée ou à domicile est insuffisant, il
 prend les mesures destinées à garantir le droit à l’éducation de l’élève; il met notamment en demeure les parents
 de les envoyer dans une autre école, de les confier à d’autres professeurs ou de les scolariser à l’école
-publique.(16)
+publique.(17)
 Art. 44
 Formation obligatoire
 Les écoles privées délivrant une formation qualifiante ou pré-qualifiante du degré secondaire II débouchant sur
@@ -597,11 +602,12 @@ Effectifs des classes et des cours
 2 Il est adapté à l’âge des élèves et aux divers degrés et cycles d’enseignement.
 3 Il tient également compte du nombre d’élèves ayant des besoins éducatifs particuliers ou handicapés intégrés
 dans les classes, eu égard à l’encadrement que nécessite leur présence.
-4 Dans le degré secondaire II, un établissement scolaire peut accueillir, pour des raisons d’organisation, des
-élèves de différents degrés ainsi que des formations de nature différente, générale et/ou professionnelle.
 Source SILGENEVE PUBLIC, 9
 
 rsGE C 1 10: Loi sur l’instruction publique (LIP)
+4 Dans le degré secondaire II, un établissement scolaire peut accueillir, pour des raisons d’organisation, des
+
+élèves de différents degrés ainsi que des formations de nature différente, générale et/ou professionnelle.
 Art. 51
 Frais d’écolage
 1 Dans les établissements des degrés primaire et secondaire I, il n’y a pas de frais d’écolage, sauf exceptions
@@ -662,14 +668,13 @@ de l’année scolaire.
 à des enfants qui, ayant accompli au moins la première année du cycle élémentaire, sont jugés aptes du point
 de vue scolaire, psychologique et médical à fréquenter une classe destinée normalement à des élèves plus
 âgés.
-Art. 56
-Durée de la scolarisation
-1 La scolarité obligatoire comprend 11 années scolaires complètes.
 Source SILGENEVE PUBLIC, 10
 
 rsGE C 1 10: Loi sur l’instruction publique (LIP)
+Art. 56
+Durée de la scolarisation
+1 La scolarité obligatoire comprend 11 années scolaires complètes.
 2 En règle générale, les enfants achèvent leur scolarité obligatoire à la fin de l’année scolaire au cours de
-
 laquelle ils ont atteint l’âge de 15 ans révolus.
 3 Le temps nécessaire, à titre individuel, pour parcourir les différents degrés de la scolarité obligatoire dépend
 du développement personnel de chaque élève.
@@ -734,12 +739,12 @@ Durée individuelle du degré primaire et évaluation
 2 Les conditions de promotion annuelle des élèves sont déterminées, dès l’entrée au cycle moyen, par une
 évaluation continue, chiffrée de 6 (maximum) à 1 (minimum), et certificative. Le seuil de suffisance est fixé à 4.
 3 Les connaissances et compétences scolaires de chaque élève font l’objet d’une évaluation.
-Art. 63
-
-Epreuves communes
 Source SILGENEVE PUBLIC, 11
 
 rsGE C 1 10: Loi sur l’instruction publique (LIP)
+
+Art. 63
+Epreuves communes
 1 Des épreuves communes cantonales ou intercantonales sont organisées par le département. (12)
 2 Les modalités sont fixées par voie réglementaire.
 
@@ -787,7 +792,7 @@ Organisation et admission
 
 Art. 67
 Durée
-Le degré secondaire I (cycle d’orientation) dure 3 ans. Il comprend les 9 e, 10e et 11e années de la scolarité
+Le degré secondaire I (cycle d’orientation) dure 3 ans. Il comprend les 9e, 10e et 11e années de la scolarité
 obligatoire.
 Art. 68
 Programme d’études et moyens d’enseignement
@@ -812,15 +817,12 @@ c) littéraire-scientifique avec profil latin ou langues vivantes ou sciences (L
 gymnasiale; maturité professionnelle intégrée; certificat de culture générale et maturité spécialisée;
 certificat de formation commerciale à plein temps; certificats fédéraux de capacité et maturité
 professionnelle après obtention du certificat fédéral de capacité.
-Art. 70
-
-Enseignements
 Source SILGENEVE PUBLIC, 12
 
 rsGE C 1 10: Loi sur l’instruction publique (LIP)
-1 L’enseignement
-
-dispensé dans les établissements du cycle d’orientation doit préparer les élèves à leur
+Art. 70
+Enseignements
+1 L’enseignement dispensé dans les établissements du cycle d’orientation doit préparer les élèves à leur
 formation scolaire et professionnelle subséquente.
 2 Au cours de la première année, les mêmes disciplines sont enseignées dans les 3 regroupements.
 3 L’enseignement dispensé dans les 3 sections des deuxième et troisième années du cycle d’orientation se
@@ -915,7 +917,7 @@ conseillers en orientation en nombre suffisant, des permanences à destination d
 questions relatives à leur projet d’études ou de formation.
 2 Il participe à la délivrance des prestations de préparation au choix scolaire et professionnel, telles que définies
 à l’article 11 de la loi sur l’information et l’orientation scolaires et professionnelles, du 15 juin 2007, en
-collaboration avec le maître d’information et orientation scolaires et professionnelles (IOSP).(4)
+collaboration avec le maître d’information et orientation scolaires et professionnelles (IOSP). (4)
 3 Il sollicite également la collaboration et la participation des associations professionnelles, notamment pour la
 présentation aux élèves des professions et des débouchés.(4)
 4 Le bureau du conseil interprofessionnel pour la formation garantit la mise en œuvre de cette prestation. Il rend
@@ -1206,7 +1208,7 @@ Formation continue des adultes
 
 Art. 104 Rôle du département et d’autres départements
 1 Le département est chargé de l’application de la loi sur la formation continue des adultes, du 18 mai 2000.
-2 Demeurent réservées les compétences dévolues au département de l’économie et de l’emploi (14), en
+2 Demeurent réservées les compétences dévolues au département de l’économie et de l’emploi(14), en
 application de la loi sur la formation professionnelle, du 15 juin 2007.
 Art. 105 Financement
 Les dépenses affectées à la formation continue figurent au budget de l’Etat. Des émoluments peuvent être
@@ -1358,9 +1360,9 @@ juge.
 Source SILGENEVE PUBLIC, 20
 
 rsGE C 1 10: Loi sur l’instruction publique (LIP)
-3 Lorsqu’il
+3 Lorsqu’il statue à
 
-statue à l’encontre d’un élève mineur, il est en outre composé, pour le niveau d’enseignement
+l’encontre d’un élève mineur, il est en outre composé, pour le niveau d’enseignement
 concerné de :
 a) deux représentants de l’autorité scolaire dont un représentant de la direction générale;
 b) un membre représentant le corps enseignant;
@@ -1749,7 +1751,8 @@ a. : chap. XVI, 108, 109, 110, 111, 112,
 14. n.t. : rectification selon 7C/1, B 2 05
 (104/2)
 15. n.t. : 53/3
-16. n. : (d. : 43/2-4 >> 43/4-6) 43/2, 43/3
+16. n.t. : 12/1
+17. n. : (d. : 43/2-4 >> 43/4-6) 43/2, 43/3
 
 16.10.2015
 18.03.2016
@@ -1792,9 +1795,11 @@ a. : chap. XVI, 108, 109, 110, 111, 112,
 31.08.2021
 
 25.02.2022
+23.03.2023
 24.03.2023
 
 30.04.2022
+01.07.2023
 20.05.2023
 
 Source SILGENEVE PUBLIC, 27
