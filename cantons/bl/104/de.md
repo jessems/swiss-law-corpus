@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "104"
 title: "Gesetz über die Gewaltentrennung"
 lang: "de"
-version: "2018-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/104/versions/2285/show_as_json"
+version: "2023-07-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/104/versions/3678/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3684"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über die Gewaltentrennung
 
-Vom 23.06.1999 (Stand 01.01.2018)
+Vom 23.06.1999 (Stand 01.07.2023)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -21,52 +21,60 @@ gestützt auf § 51 Absatz 3 der Kantonsverfassung[^1],
 
 beschliesst:[^2]
 
-###### § 1 Erstinstanzliche Gerichte
+###### § 1 Gerichte \*
 
-<sup>1</sup> Mit Ausnahme der Friedensrichter und Friedensrichterinnen können die Mitglieder, Ersatzrichter und Ersatzrichterinnen sowie die Gerichtsschreiber und Gerichtsschreiberinnen der erstinstanzlichen Gerichte dem Landrat nicht angehören.
+<sup>1</sup> Mit Ausnahme der Friedensrichterinnen und Friedensrichter können dem Landrat nicht angehören: \*
+
+- a. \* die Mitglieder und Ersatzmitglieder der Gerichte (§ 51 Kantonsverfassung[^3]);
+- b. \* die Gerichtsschreiberinnen und Gerichtsschreiber (§ 51 Kantonsverfassung[^4]);
+- c. \* die Leiterin oder der Leiter der Gerichtsverwaltung und die Stellvertreterin oder der Stellvertreter sowie Mitarbeiterinnen und Mitarbeiter der Gerichtsverwaltung, die regelmässig an Vorlagen der Gerichte an den Landrat mitarbeiten.
 
 ###### § 2 Beteiligungen \*
 
-<sup>1</sup> Mitglieder der strategischen Führungsorgane von Beteiligungen im Sinne des Gesetzes vom 15. Juni 2017[^3] über die Beteiligungen (PCGG) können dem Landrat nicht angehören. \*
+<sup>1</sup> Mitglieder der strategischen Führungsorgane von Beteiligungen im Sinne des Gesetzes vom 15. Juni 2017[^5] über die Beteiligungen (PCGG) können dem Landrat nicht angehören. \*
 
-<sup>2</sup> Mitglieder der operativen Führungsorgane der strategisch wichtigen Beteiligung im Sinne des Gesetzes vom 15. Juni 2017[^4] über die Beteiligungen (PCGG) können dem Landrat nicht angehören. \*
+<sup>2</sup> Mitglieder der operativen Führungsorgane der strategisch wichtigen Beteiligung im Sinne des Gesetzes vom 15. Juni 2017[^6] über die Beteiligungen (PCGG) können dem Landrat nicht angehören. \*
 
 ###### § 3 Kantonale Verwaltung
 
-<sup>1</sup> Mitarbeiter und Mitarbeiterinnen der kantonalen Verwaltung können dem Landrat nicht angehören, wenn sie:
+<sup>1</sup> Mitarbeiterinnen und Mitarbeiter der kantonalen Verwaltung können dem Landrat nicht angehören, wenn sie: \*
 
-- a. dem direkten Weisungsrecht des Direktionsvorstehers oder der Direktionsvorsteherin unterstehen;
-- b. regelmässig an Vorlagen des Regierungsrates an den Landrat mitarbeiten;
-- c. \* den Parlamentsdiensten des Landrats (Landeskanzlei, Finanzkontrolle, Rechtsdienst von Regierungsrat und Landrat) angehören.
+- a. \* dem direkten Weisungsrecht der Direktionsvorsteherin oder des Direktionsvorstehers unterstehen, oder
+- b. \* regelmässig an Vorlagen des Regierungsrats an den Landrat mitarbeiten.
+- c. \* …
 
 <sup>2</sup> Insbesondere können dem Landrat nicht angehören:
 
-- a. die Landschreiber und Landschreiberinnen;
-- b. die Staatsanwälte und Staatsanwältinnen;
-- c. die Leiter und Leiterinnen der Dienststellen sowie deren Stellvertreter und Stellvertreterinnen;
-- d. die Leiter und Leiterinnen der Rechtsabteilungen der Direktionen sowie deren Stellvertreter und Stellvertreterinnen;
-- e. der Chief Controller oder die Chief Controllerin;
-- f. die Direktionscontroller und Direktionscontrollerinnen.
+- a. \* die Leiterinnen und Leiter der Dienststellen sowie ihre Stellvertreterinnen und Stellvertreter;
+- b. \* die Leiterinnen und Leiter, ihre Stellvertreterinnen und Stellvertreter sowie die juristischen Mitarbeiterinnen und Mitarbeiter der Rechtsdienste der kantonalen Verwaltung;
+- c. \* die Fachpersonen im Controlling des Regierungsrats sowie im Controlling der Direktionen;
+- d. \* die Leiterinnen und Leiter der Informations- und Kommunikationsdienste der kantonalen Verwaltung sowie ihre Stellvertreterinnen und Stellvertreter;
+- e. \* die Jugendanwältinnen und Jugendanwälte.
+- f. \* …
 
-###### § 4 Dekret
+###### § 4 Besondere Behörden \*
 
-<sup>1</sup> Der Landrat regelt, welche weiteren Mitarbeiter und Mitarbeiterinnen der kantonalen Verwaltung gestützt auf § 3 Absatz 1 dieses Gesetzes dem Landrat nicht angehören können.
+<sup>1</sup> Dem Landrat können nicht angehören: \*
+
+- a. \* die Landschreiberin oder der Landschreiber, die 2. Landschreiberin oder der 2. Landschreiber, die Leiterin oder der Leiter des Staatsarchivs und die Stellvertreterin oder der Stellvertreter sowie die Mitarbeiterinnen und Mitarbeiter der Parlamentsdienste des Landrats (Landeskanzlei, Finanzkontrolle, Rechtsdienst von Regierungsrat und Landrat); ausgenommen sind die Mitarbeiterinnen und Mitarbeiter des Staatsarchivs;
+- b. \* die oder der Datenschutzbeauftragte, die Stellvertreterin oder der Stellvertreter sowie die weiteren Fachpersonen der Aufsichtsstelle Datenschutz;
+- c. \* die Staatsanwältinnen und Staatsanwälte.
 
 ###### § 5 Wahl zwischen den unvereinbaren Stellen
 
-<sup>1</sup> Wer aufgrund der Verfassung, des Gesetzes oder des Dekrets nicht zugleich Mitglied des Landrates und Mitglied einer anderen Behörde oder Mitarbeiter oder Mitarbeiterin der kantonalen Verwaltung sein kann, muss sich nach der Wahl für die eine oder die andere Funktion entscheiden.
+<sup>1</sup> Wer aufgrund der Verfassung oder des Gesetzes nicht zugleich Mitglied des Landrats und Mitglied einer anderen Behörde oder Mitarbeiterin oder Mitarbeiter der kantonalen Verwaltung sein kann, muss sich nach der Wahl für die eine oder die andere Funktion entscheiden. \*
 
 ###### § 6 Schlussbestimmung
 
 <sup>1</sup> Dieses Gesetz tritt am 1. Juli 2003 in Kraft.
 
-<sup>2</sup> Das Gesetz vom 14. Februar 1977[^5] über die Gewaltentrennung wird auf diesen Zeitpunkt aufgehoben.
+<sup>2</sup> Das Gesetz vom 14. Februar 1977[^7] über die Gewaltentrennung wird auf diesen Zeitpunkt aufgehoben.
 
 GS 33.0823
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2954)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/16864)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -80,22 +88,68 @@ GS 33.0823
 | 15.06.2017 | 01.01.2018 | § 2 Abs. 1 | geändert | 2017.077 |
 | 15.06.2017 | 01.01.2018 | § 2 Abs. 2 | eingefügt | 2017.077 |
 | 15.06.2017 | 01.01.2018 | Anhang 1 | Inhalt geändert | 2017.077 |
+| 11.05.2023 | 01.07.2023 | § 1 | Titel geändert | GS 2023.054 |
+| 11.05.2023 | 01.07.2023 | § 1 Abs. 1 | geändert | GS 2023.054 |
+| 11.05.2023 | 01.07.2023 | § 1 Abs. 1, Bst. a. | eingefügt | GS 2023.054 |
+| 11.05.2023 | 01.07.2023 | § 1 Abs. 1, Bst. b. | eingefügt | GS 2023.054 |
+| 11.05.2023 | 01.07.2023 | § 1 Abs. 1, Bst. c. | eingefügt | GS 2023.054 |
+| 11.05.2023 | 01.07.2023 | § 3 Abs. 1 | geändert | GS 2023.054 |
+| 11.05.2023 | 01.07.2023 | § 3 Abs. 1, Bst. a. | geändert | GS 2023.054 |
+| 11.05.2023 | 01.07.2023 | § 3 Abs. 1, Bst. b. | geändert | GS 2023.054 |
+| 11.05.2023 | 01.07.2023 | § 3 Abs. 1, Bst. c. | aufgehoben | GS 2023.054 |
+| 11.05.2023 | 01.07.2023 | § 3 Abs. 2, Bst. a. | geändert | GS 2023.054 |
+| 11.05.2023 | 01.07.2023 | § 3 Abs. 2, Bst. b. | geändert | GS 2023.054 |
+| 11.05.2023 | 01.07.2023 | § 3 Abs. 2, Bst. c. | geändert | GS 2023.054 |
+| 11.05.2023 | 01.07.2023 | § 3 Abs. 2, Bst. d. | geändert | GS 2023.054 |
+| 11.05.2023 | 01.07.2023 | § 3 Abs. 2, Bst. e. | geändert | GS 2023.054 |
+| 11.05.2023 | 01.07.2023 | § 3 Abs. 2, Bst. f. | aufgehoben | GS 2023.054 |
+| 11.05.2023 | 01.07.2023 | § 4 | Titel geändert | GS 2023.054 |
+| 11.05.2023 | 01.07.2023 | § 4 Abs. 1 | geändert | GS 2023.054 |
+| 11.05.2023 | 01.07.2023 | § 4 Abs. 1, Bst. a. | eingefügt | GS 2023.054 |
+| 11.05.2023 | 01.07.2023 | § 4 Abs. 1, Bst. b. | eingefügt | GS 2023.054 |
+| 11.05.2023 | 01.07.2023 | § 4 Abs. 1, Bst. c. | eingefügt | GS 2023.054 |
+| 11.05.2023 | 01.07.2023 | § 5 Abs. 1 | geändert | GS 2023.054 |
+| 11.05.2023 | 01.07.2023 | Anhang 1 | Inhalt geändert | GS 2023.054 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 23.06.1999 | 01.07.2003 | Erstfassung | GS 33.0823 |
+| § 1 | 11.05.2023 | 01.07.2023 | Titel geändert | GS 2023.054 |
+| § 1 Abs. 1 | 11.05.2023 | 01.07.2023 | geändert | GS 2023.054 |
+| § 1 Abs. 1, Bst. a. | 11.05.2023 | 01.07.2023 | eingefügt | GS 2023.054 |
+| § 1 Abs. 1, Bst. b. | 11.05.2023 | 01.07.2023 | eingefügt | GS 2023.054 |
+| § 1 Abs. 1, Bst. c. | 11.05.2023 | 01.07.2023 | eingefügt | GS 2023.054 |
 | § 2 | 15.06.2017 | 01.01.2018 | Titel geändert | 2017.077 |
 | § 2 Abs. 1 | 16.05.2013 | 01.01.2015 | geändert | GS 38.0273 |
 | § 2 Abs. 1 | 15.06.2017 | 01.01.2018 | geändert | 2017.077 |
 | § 2 Abs. 2 | 15.06.2017 | 01.01.2018 | eingefügt | 2017.077 |
+| § 3 Abs. 1 | 11.05.2023 | 01.07.2023 | geändert | GS 2023.054 |
+| § 3 Abs. 1, Bst. a. | 11.05.2023 | 01.07.2023 | geändert | GS 2023.054 |
+| § 3 Abs. 1, Bst. b. | 11.05.2023 | 01.07.2023 | geändert | GS 2023.054 |
 | § 3 Abs. 1, Bst. c. | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 3 Abs. 1, Bst. c. | 11.05.2023 | 01.07.2023 | aufgehoben | GS 2023.054 |
+| § 3 Abs. 2, Bst. a. | 11.05.2023 | 01.07.2023 | geändert | GS 2023.054 |
+| § 3 Abs. 2, Bst. b. | 11.05.2023 | 01.07.2023 | geändert | GS 2023.054 |
+| § 3 Abs. 2, Bst. c. | 11.05.2023 | 01.07.2023 | geändert | GS 2023.054 |
+| § 3 Abs. 2, Bst. d. | 11.05.2023 | 01.07.2023 | geändert | GS 2023.054 |
+| § 3 Abs. 2, Bst. e. | 11.05.2023 | 01.07.2023 | geändert | GS 2023.054 |
+| § 3 Abs. 2, Bst. f. | 11.05.2023 | 01.07.2023 | aufgehoben | GS 2023.054 |
+| § 4 | 11.05.2023 | 01.07.2023 | Titel geändert | GS 2023.054 |
+| § 4 Abs. 1 | 11.05.2023 | 01.07.2023 | geändert | GS 2023.054 |
+| § 4 Abs. 1, Bst. a. | 11.05.2023 | 01.07.2023 | eingefügt | GS 2023.054 |
+| § 4 Abs. 1, Bst. b. | 11.05.2023 | 01.07.2023 | eingefügt | GS 2023.054 |
+| § 4 Abs. 1, Bst. c. | 11.05.2023 | 01.07.2023 | eingefügt | GS 2023.054 |
+| § 5 Abs. 1 | 11.05.2023 | 01.07.2023 | geändert | GS 2023.054 |
 | Anhang 1 | 16.05.2013 | 01.01.2015 | Name und Inhalt geändert | GS 38.0273 |
 | Anhang 1 | 15.06.2017 | 01.01.2018 | Inhalt geändert | 2017.077 |
+| Anhang 1 | 11.05.2023 | 01.07.2023 | Inhalt geändert | GS 2023.054 |
 
 [^1]: GS 29.276, SGS 100
 [^2]: In der Volksabstimmung vom 26. September 1999 angenommen.
-[^3]: GS 2017.077, SGS 314
-[^4]: GS 2017.077, SGS 314
-[^5]: GS 26.450, SGS 104
+[^3]: SGS 100
+[^4]: SGS 100
+[^5]: GS 2017.077, SGS 314
+[^6]: GS 2017.077, SGS 314
+[^7]: GS 26.450, SGS 104
