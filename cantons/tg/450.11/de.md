@@ -1,97 +1,107 @@
 ---
 jurisdiction: "TG"
 number: "450.11"
-title: "Verordnung des Regierungsrates zum Gesetz zum Schutz und zur Pflege der Natur und der Heimat"
+title: "Verordnung zum Schutz und zur Pflege der Natur und der Heimat"
 lang: "de"
-version: "2020-05-09"
-source: "https://www.lexfind.ch/tolv/214136/de"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/237308/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18420"
 format: "pdf"
 ---
 
 450.11
 
-Verordnung des Regierungsrates zum Gesetz zum Schutz
-und zur Pflege der Natur und der Heimat (RRV NHG)
-vom 29. März 1994 (Stand 9. Mai 2020)
+Verordnung zum Schutz und zur Pflege der Natur und der
+Heimat * (TG NHV)
+vom 29. März 1994 (Stand 1. Juli 2023)
 
 1. Allgemeines
 § 1
 Fachstellen
-1 Fachstellen des Kantons sind
-1. * das Amt für Raumentwicklung für den Bereich Natur- und Landschaftsschutz,
+1 Fachstellen des Kantons sind:
+1. * das Amt für Raumentwicklung für den Bereich Natur- und Landschaftsschutz
 2.
-das Amt für Denkmalpflege für den Bereich Denkmalpflege und Inventarisation,
+das Amt für Denkmalpflege für den Bereich Denkmalpflege und Inventarisation
 3.
-das Amt für Archäologie für den Bereich Archäologie.
+das Amt für Archäologie für den Bereich Archäologie
 § 2
 Aufsicht, Vollzug
 1 Das Departement für Erziehung und Kultur führt die Aufsicht über den Vollzug des
-Gesetzes im Bereich Archäologie, im übrigen das Departement für Bau und Umwelt.
-2 Die Fachstellen vollziehen das Gesetz in ihren Bereichen und erlassen die erforderlichen Anordnungen, soweit keine abweichenden Zuständigkeiten festgelegt sind.
-3 Die Fachstellen schliessen Verträge im Sinne von § 19 des Gesetzes über den Erwerb von Objekten von erheblicher kantonaler Bedeutung ab. Die Verträge bedürfen
-der Genehmigung durch den Regierungsrat.
+Gesetzes zum Schutz und zur Pflege der Natur und der Heimat (TG NHG)1) im Bereich Archäologie, im übrigen das Departement für Bau und Umwelt.
+2 Die Fachstellen vollziehen das TG NHG in ihren Bereichen und erlassen die erforderlichen Anordnungen, soweit keine abweichenden Zuständigkeiten festgelegt sind.
+3 Die Fachstellen schliessen Verträge im Sinne von § 19 TG NHG über den Erwerb
+von Objekten von erheblicher kantonaler Bedeutung ab. Die Verträge bedürfen der
+Genehmigung durch den Regierungsrat.
 § 3
 Anhörung
-1 Gesuche gemäss § 7 und § 13 des Gesetzes sind bei der Gemeindebehörde einzureichen. Diese unterbreitet sie den betroffenen Fachstellen zur Vernehmlassung. Deren Stellungnahmen sind auch vor dem Entscheid über Wiederherstellungs- und
-Ersatzmassnahmen gemäss § 25 des Gesetzes einzuholen.
-§ 4
-Rechtsmittelberechtigte Verbände
-1 Die Organisationen, denen gemäss § 24 des Gesetzes Gesuche oder Entscheide
-mitzuteilen sind, sind in Anhang I zu dieser Verordnung aufgelistet.
+1 Gesuche gemäss § 7 und § 13 TG NHG sind bei der Gemeindebehörde einzureichen. Diese unterbreitet sie den betroffenen Fachstellen zur Vernehmlassung. Deren
+Stellungnahmen sind auch vor dem Entscheid über Wiederherstellungs- und Ersatzmassnahmen gemäss § 25 TG NHG einzuholen.
+§ 3a *
+Aufnahmeverfahren für Entscheide
+1 Die Gemeindebehörde stellt Entscheide gemäss § 10 Abs. 1 TG NHG zusätzlich
+den betroffenen Fachstellen gemäss § 1 Abs. 1 zu.
+
+1)
+
+RB 450.1
 
 * Änderungstabelle am Schluss des Erlasses
 
 1
 
 450.11
+
+TG NHV
+
+Sie veranlasst innert 20 Tagen nach Eintritt der Rechtskraft von Entscheiden gemäss Abs. 1 deren Eintrag in den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen (ÖREB-Kataster). Davon ausgenommen sind Entscheide betreffend
+Nichtunterschutzstellungen.
+2
+
+§ 4
+Rechtsmittelberechtigte Verbände
+1 Die Organisationen, denen gemäss § 24 TG NHG Gesuche oder Entscheide mitzuteilen sind, sind in Anhang I zu dieser Verordnung aufgelistet.
 § 5
-
-RRV NHG
-
 Schadenersatz
-
-Schadenersatzansprüche im Sinne von § 6 Abs. 2 des Gesetzes können für den
-Kanton bis zu einem Betrag von Fr. 5'000 durch die Departemente anerkannt werden. Die Anerkennung höherer Schadensummen bedarf der Zustimmung des Regierungsrates.
-1
-
+1 Schadenersatzansprüche im Sinne von § 6 Abs. 2 TG NHG können für den Kanton
+bis zu einem Betrag von Fr. 5'000 durch die Departemente anerkannt werden. Die
+Anerkennung höherer Schadensummen bedarf der Zustimmung des Regierungsrates.
 § 6
 Geringfügige Eingriffe
-1 Geringfügige Eingriffe gemäss § 7 Abs. 1 des Gesetzes sind Eingriffe, welche einfach rückgängig zu machen sind und weder die Substanz des Objektes noch das
-Schutzziel beeinträchtigen.
+1 Geringfügige Eingriffe gemäss § 7 Abs. 1 TG NHG sind Eingriffe, welche einfach
+rückgängig zu machen sind und weder die Substanz des Objektes noch das Schutzziel beeinträchtigen.
 
 2. Beiträge und Abgeltungen
 2.1. Gemeinsame Bestimmungen
 § 7
 Zuständigkeit
-1 Über die Gewährung von Beiträgen und Abgeltungen nach § 18 des Gesetzes entscheiden die Fachstellen im Rahmen der vom Regierungsrat bewilligten Entnahmen
-aus der Spezialfinanzierung.
+1 Über die Gewährung von Beiträgen und Abgeltungen nach § 18 TG NHG entscheiden die Fachstellen im Rahmen der vom Regierungsrat bewilligten Entnahmen aus
+der Spezialfinanzierung.
 2 Über wiederkehrende Beiträge können die Departemente befristete Vereinbarungen
 abschliessen.
 3 Die Fachstellen führen eine Kontrolle über diese Verpflichtungskredite. Einmalige
 Beiträge unter Fr. 200 werden nicht ausbezahlt.
 § 8
 Prioritätenordnung
-1 Soweit kein Rechtsanspruch im Sinne von § 18 Abs. 2 und Abs. 3 des Gesetzes besteht, werden neue Beiträge und Abgeltungen des Kantons nur unter dem Vorbehalt
+1 Soweit kein Rechtsanspruch im Sinne von § 18 Abs. 2 und Abs. 3 TG NHG besteht, werden neue Beiträge und Abgeltungen des Kantons nur unter dem Vorbehalt
 gewährt oder zugesichert, dass entsprechende Mittel in der Spezialfinanzierung verfügbar sind.
-2 Reichen die vorhandenen Mittel nicht aus, um sämtliche Gesuche zu berücksichtigen, kann das Departement für Bau und Umwelt eine Prioritätenordnung erlassen.
+
+2
+
+TG NHV
+
+450.11
+
+Reichen die vorhandenen Mittel nicht aus, um sämtliche Gesuche zu berücksichtigen, kann das Departement für Bau und Umwelt eine Prioritätenordnung erlassen.
+2
+
 § 9
 Verfahren
 1 Gesuche für die Gewährung von Beiträgen und Abgeltungen sind mit den für die
 Beurteilung erforderlichen Unterlagen bei der Gemeindebehörde einzureichen.
 2 Soweit kantonale Leistungen beantragt werden, leitet die Gemeindebehörde das
 Gesuch mit ihrer Stellungnahme an die betroffene Fachstelle weiter.
-
-2
-
-RRV NHG
-
-450.11
-
-Die Fachstelle übermittelt ihren Entscheid der Gemeindebehörde, welche diesen
+3 Die Fachstelle übermittelt ihren Entscheid der Gemeindebehörde, welche diesen
 gemeinsam mit dem eigenen Entscheid dem Gesuchsteller eröffnet.
-3
-
 § 10
 Rückforderung
 1 Beiträge und Abgeltungen werden gekürzt, nicht ausbezahlt oder zurückgefordert,
@@ -112,38 +122,35 @@ an öffentlich-rechtliche Körperschaften.
 Beitragsarten, Beitragsberechtigte Massnahmen
 1 Beiträge werden geleistet für:
 1.
-die Bewirtschaftung und Pflege von erhaltenswerten Objekten sowie von Flächen zum ökologischen Ausgleich;
+die Bewirtschaftung und Pflege von erhaltenswerten Objekten sowie von Flächen zum ökologischen Ausgleich
 2.
-die Neuanlage von ökologischen Ausgleichsflächen wie Hecken, Feldgehölzen und dergleichen.
+die Neuanlage von ökologischen Ausgleichsflächen wie Hecken, Feldgehölzen und dergleichen
 2 Beiträge werden in der Regel jährlich wiederkehrend geleistet.
-§ 12
-Voraussetzungen
-1 Beiträge werden für Flächen geleistet, deren Nutzung durch Nutzungspläne,
-Schutzverordnungen oder -verfügungen beschränkt oder durch Bewirtschaftungsverträge geregelt ist.
 
 3
 
 450.11
+
+TG NHV
+
+§ 12
+Voraussetzungen
+1 Beiträge werden für Flächen geleistet, deren Nutzung durch Nutzungspläne,
+Schutzverordnungen oder -verfügungen beschränkt oder durch Bewirtschaftungsverträge geregelt ist.
 § 13
-
-RRV NHG
-
 Bedingungen und Auflagen
-
-Beiträge werden ausgerichtet, wenn die Voraussetzungen und Auflagen gemäss
+1 Beiträge werden ausgerichtet, wenn die Voraussetzungen und Auflagen gemäss
 Art. 58 und Art. 59 sowie Anhang 4 der Verordnung über die Direktzahlungen an
 die Landwirtschaft (Direktzahlungsverordnung, DZV)1) eingehalten sind. *
 2 Die kantonale Fachstelle kann Abweichungen von einzelnen Voraussetzungen und
 Auflagen gemäss Abs. 1 bewilligen. *
-1
-
 § 14
 Ausschluss von Beiträgen
 1 Keine Beiträge werden geleistet für Massnahmen, welche
 1. * in Erfüllung der Unterhaltspflicht gemäss § 9 und § 31 des Gesetzes über den
-Wasserbau und den Schutz vor gravitativen Naturgefahren (WBSNG) 2) erbracht werden müssen,
+Wasserbau und den Schutz vor gravitativen Naturgefahren (WBSNG) 2) erbracht werden müssen oder
 2.
-in Erfüllung der Unterhaltspflicht nach der Forstgesetzgebung erbracht werden müssen,
+in Erfüllung der Unterhaltspflicht nach der Forstgesetzgebung erbracht werden müssen.
 3. * …
 § 15 *
 Ansätze
@@ -156,10 +163,6 @@ maximal um 50 % zu erhöhen.
 § 16a * Verhältnis zu den ökologischen Leistungen in der Landwirtschaft
 1 Die Beiträge nach § 15 und § 16 werden um die Beiträge gekürzt, die für die gleiche ökologische Leistung auf einer landwirtschaftlichen Nutzfläche oder der
 Betriebsfläche nach Art. 55 bis Art. 62 der DZV gewährt werden. *
-§ 17
-Hecken und Feldgehölze
-1 Bei Beiträgen für die Neuanlage von Hecken und Feldgehölzen werden die vollen
-Anlagekosten vergütet.
 
 1)
 2)
@@ -169,9 +172,14 @@ Anlagekosten vergütet.
 SR 910.13
 RB 721.1
 
-RRV NHG
+TG NHV
 
 450.11
+
+§ 17
+Hecken und Feldgehölze
+1 Bei Beiträgen für die Neuanlage von Hecken und Feldgehölzen werden die vollen
+Anlagekosten vergütet.
 
 2.2.2. Beiträge des Kantons
 § 18 *
@@ -184,54 +192,46 @@ Objekte von nationaler Bedeutung
 Bundesbeiträge verbleibenden Kosten.
 § 20 *
 Abgeltungen
-1 Abgeltungen nach § 18 Abs. 3 TG NHG1) werden jährlich wiederkehrend geleistet.
+1 Abgeltungen nach § 18 Abs. 3 TG NHG werden jährlich wiederkehrend geleistet.
 Sie setzen voraus, dass die bisherige Nutzung zulässig und einem nachhaltigen Nutzungspotential entsprechend war. *
 2 Abgeltungen für Nutzungsbeschränkungen in Pufferzonen von Biotopen von nationaler Bedeutung werden während 25 Jahren ausgerichtet. *
 3 In Abhängigkeit von der bisherigen Nutzung wird pro Are landwirtschaftlich bewirtschafteter Fläche folgende jährliche Abgeltung gemäss Abs. 2 entrichtet: *
-1. * Futterbau konventionell und biologisch Fr. 15;
-2. * Ackerbau konventionell Fr. 15;
-3. * Ackerbau biologisch Fr. 45;
-4. * Gemüsebau konventionell Fr. 55;
-5. * Gemüsebau biologisch Fr. 75;
-6. * Andere Kulturen maximal Fr. 75.
+1. * Futterbau konventionell und biologisch Fr. 15
+2. * Ackerbau konventionell Fr. 15
+3. * Ackerbau biologisch Fr. 45
+4. * Gemüsebau konventionell Fr. 55
+5. * Gemüsebau biologisch Fr. 75
+6. * Andere Kulturen maximal Fr. 75
 § 21
 Weitere Beiträge
-1 Der Kanton kann weitere Beiträge gemäss Art. 18 Abs. 1 des Gesetzes ausrichten.
+1 Der Kanton kann weitere Beiträge gemäss Art. 18 Abs. 1 TG NHG ausrichten.
+
+5
+
+450.11
+
+TG NHV
 
 2.2.3. Bewirtschaftungsverträge, Verfahren
 § 22
 Bewirtschaftungsverträge
 1 Bewirtschaftungsverträge der Gemeinden oder des Kantons sind für eine Dauer
 von mindestens acht Jahren abzuschliessen und haben mindestens zu enthalten: *
-1. * die Vertragsdauer;
-1a. * die Vertragspartner;
-
-1)
-
-RB 450.1
-
-5
-
-450.11
+1. * die Vertragsdauer
+1a. * die Vertragspartner
 2.
+die planliche Bezeichnung der Flächen oder Objekte mit Ortsangabe, Koordinaten und Parzellennummern
 3.
-4. *
+die Umschreibung der Flächen oder Objekte mit genauen Massangaben
+4. * Nutzungsbeschränkungen und Bewirtschaftungsvorschriften in Abweichung
+zu den Bestimmungen der Direktzahlungsverordnung
 5.
+die Beitragshöhe, unterteilt nach Grundbeitrag, Zuschlägen und Abgeltungen
 6.
-7. *
+den Zeitpunkt der Auszahlung
+7. * die Beitragsempfänger
 8.
-
-RRV NHG
-
-die planliche Bezeichnung der Flächen oder Objekte mit Ortsangabe, Koordinaten und Parzellennummern;
-die Umschreibung der Flächen oder Objekte mit genauen Massangaben;
-Nutzungsbeschränkungen und Bewirtschaftungsvorschriften in Abweichung
-zu den Bestimmungen der Direktzahlungsverordnung;
-die Beitragshöhe, unterteilt nach Grundbeitrag, Zuschlägen und Abgeltungen;
-den Zeitpunkt der Auszahlung;
-die Beitragsempfänger;
-die Folgen der Nichterfüllung.
-
+die Folgen der Nichterfüllung
 § 23
 Empfänger, Gesuche
 1 Beiträge werden in der Regel dem Bewirtschafter ausbezahlt. Bewirtschafter ist,
@@ -247,37 +247,33 @@ Beitragszahlung
 3 Bei den weiteren Empfängern vollzieht das Amt für Raumentwicklung die
 Beitragszahlung. *
 
+6
+
+TG NHV
+
+450.11
+
 2.3. Denkmalpflege und Archäologie
 2.3.1. … *
 § 25
 Beitragsberechtigte Massnahmen
 1 Beitragsberechtigt sind in der Regel nur Massnahmen, die bei der Erhaltung, Pflege
 und Restaurierung von historischer Bausubstanz sowie von archäologischen Fundstellen oder Objekten anfallen.
-
-6
-
-450.11
-
-RRV NHG
-
 § 26
-
 Beitragsbemessung
-
-Die Beiträge werden in Prozenten der anrechenbaren Kosten berechnet und nach
+1 Die Beiträge werden in Prozenten der anrechenbaren Kosten berechnet und nach
 der Bedeutung des Objektes abgestuft.
-1
 
 2.3.2. … *
 § 27 *
 Ansätze
 1 Die Beiträge des Kantons betragen:
 1.
-10 % bei Objekten von lokaler Bedeutung;
+10 % bei Objekten von lokaler Bedeutung
 2.
-15 % bei Objekten von regionaler Bedeutung;
+15 % bei Objekten von regionaler Bedeutung
 3.
-20 % bei Objekten von nationaler Bedeutung.
+20 % bei Objekten von nationaler Bedeutung
 2 Der Ansatz nach Abs. 1 Ziff. 3 kann für aufwendige Massnahmen an Bauteilen von
 besonderer Bedeutung ausnahmsweise auf höchstens 45 % erhöht werden.
 § 28
@@ -287,21 +283,21 @@ dass unerlässliche Massnahmen andernfalls nicht finanziert werden können, kön
 die Ansätze gemäss § 27 erhöht werden. *
 2 Bei geschützten Objekten kann der Kanton einen Bonus von maximal 20 % seines
 Beitrages ausrichten.
-3 Bei Objekten im Eigentum von öffentlich-rechtlichen Körperschaften ist deren Fi nanzkraft angemessen zu berücksichtigen.
+3 Bei Objekten im Eigentum von öffentlich-rechtlichen Körperschaften ist deren Finanzkraft angemessen zu berücksichtigen.
 § 29
 Abgeltungen für archäologische Fundstellen
 1 Abgeltungen des Kantons für archäologische Objekte sind unter sinngemässer Anwendung von § 11 bis § 24 festzulegen.
-
-2.3.3. … *
-§ 30 *
-
-…
 
 7
 
 450.11
 
-RRV NHG
+TG NHV
+
+2.3.3. … *
+§ 30 *
+
+…
 
 2.3.4. … *
 § 31
@@ -323,45 +319,42 @@ Art. 22 Abs. 1 des Bundesgesetzes über den Natur- und Heimatschutz1). *
 § 33
 Inventare und Grundlagen
 1 Zu den kantonalen Inventaren und Grundlagen gehören namentlich:
-1. * das kantonale Landschaftsentwicklungskonzept;
-2. * der kantonale Richtplan, Bereiche Siedlung und Landschaft;
-3. * das Amphibieninventar;
+1. * das kantonale Landschaftsentwicklungskonzept
+2. * der kantonale Richtplan, Bereiche Siedlung und Landschaft
+3. * das Amphibieninventar
 4.
-der Fischatlas;
-5.
-das Reptilieninventar;
-6. * das Libelleninventar;
-7. * das Heckeninventar;
-8. * das Strandraseninventar.
-
+der Fischatlas
 1)
 
 8
 
 SR 451
 
-RRV NHG
+TG NHV
 
 450.11
 
-Als Inventare des Bundes sind namentlich zu beachten
+5.
+das Reptilieninventar
+6. * das Libelleninventar
+7. * das Heckeninventar
+8. * das Strandraseninventar
+2 Als Inventare des Bundes sind namentlich zu beachten:
 1.
-das Flach- und Hochmoorinventar,
+das Flach- und Hochmoorinventar
 2.
-das Auenwaldinventar,
+das Auenwaldinventar
 3.
-das Inventar der Wasser- und Zugvogelreservate von nationaler und internationaler Bedeutung,
+das Inventar der Wasser- und Zugvogelreservate von nationaler und internationaler Bedeutung
 4.
-das Inventar der Landschaften und Naturdenkmäler von nationaler Bedeutung,
-5. * das Inventar der Trockenwiesen und -weiden,
-6. * das Inventar der Amphibienlaichgebiete.
-2
-
+das Inventar der Landschaften und Naturdenkmäler von nationaler Bedeutung
+5. * das Inventar der Trockenwiesen und -weiden
+6. * das Inventar der Amphibienlaichgebiete
 § 33a * Biotope von nationaler Bedeutung
 1 Das Departement für Bau und Umwelt erlässt die notwendigen Anordnungen zum
 Schutz und zum Unterhalt der Biotope von nationaler Bedeutung in der Form von
 Plänen.
-2 Einsprachen sind an das Departement zu richten. Im übrigen gelten für das Verfah ren § 29, § 30 und § 31 Abs. 1 und Abs. 4 des Planungs- und Baugesetzes (PBG)1).
+2 Einsprachen sind an das Departement zu richten. Im übrigen gelten für das Verfahren § 29, § 30 und § 31 Abs. 1 und Abs. 4 des Planungs- und Baugesetzes (PBG)1).
 3 Rechtskräftige Anordnungen, die sich an die Allgemeinheit richten wie Betretungsoder Pflanzenpflückverbote sind, gegebenenfalls unter Hinweis auf die Straffolgen
 gemäss Art. 292 des Strafgesetzbuches2), in geeigneter Weise am Objekt bekanntzumachen.
 § 34
@@ -372,9 +365,9 @@ zu verbinden, nötigenfalls auch durch die Neuschaffung von Biotopen, die Artenv
 aufeinander ab.
 § 35
 Ersatzprinzip
-1 Mit der Erteilung der Bewilligung nach § 7 des Gesetzes legt die Bewilligungsbehörde auch Art und Ausmass eines allfälligen Ersatzes im Sinne von § 8 Abs. 3 des
-Gesetzes fest.
-
+1 Mit der Erteilung der Bewilligung nach § 7 TG NHG legt die Bewilligungsbehörde
+auch Art und Ausmass eines allfälligen Ersatzes im Sinne von § 8 Abs. 3 TG NHG
+fest.
 1)
 2)
 
@@ -385,10 +378,10 @@ SR 311.0
 
 450.11
 
-RRV NHG
+TG NHV
 
 In Ausnahmefällen, namentlich wenn eine Neuanlage gleichartiger Lebensräume
-nicht sinnvoll oder nicht möglich ist, kann der Ersatz in Form einer Geldleistung er folgen. Diese ist aufgrund einer ökologischen Gesamtwürdigung festzulegen und hat
+nicht sinnvoll oder nicht möglich ist, kann der Ersatz in Form einer Geldleistung erfolgen. Diese ist aufgrund einer ökologischen Gesamtwürdigung festzulegen und hat
 zumindest den Kosten für die Wiederherstellung oder für angemessene Ersatzmassnahmen zu entsprechen.
 3 Die Einnahmen sind für Zwecke des Natur- und Landschaftsschutzes zu verwenden.
 2
@@ -422,19 +415,14 @@ Sammelbeschränkung
 
 10
 
+TG NHV
+
 450.11
 
-RRV NHG
-
 § 40
-
 Pflückverbot
-
-In Naturschutzzonen gilt ein absolutes Pflückverbot für sämtliche Pilzarten.
-In besonderen Fällen, namentlich für Studienzwecke, kann die Fachstelle Ausnahmen bewilligen.
-1
-2
-
+1 In Naturschutzzonen gilt ein absolutes Pflückverbot für sämtliche Pilzarten.
+2 In besonderen Fällen, namentlich für Studienzwecke, kann die Fachstelle Ausnahmen bewilligen.
 § 41
 Abbrennverbot
 1 Das Abbrennen von Gras, Heu, Streu und Schilf ist verboten.
@@ -446,54 +434,54 @@ Besondere Aufgabe der Fachstelle
 Kantons. Sie begleitet Restaurierungen und führt Archive.
 § 43
 Inventare
-1 Zu den kantonalen Inventaren und Grundlagen gehören namentlich
+1 Zu den kantonalen Inventaren und Grundlagen gehören namentlich:
 1.
-der kantonale Richtplan,
+der kantonale Richtplan
 2.
-das Inventar der Kunstdenkmäler,
-3. * das Hinweisinventar Bauten,
+das Inventar der Kunstdenkmäler
+3. * das Hinweisinventar Bauten
 4.
-das Inventar der kirchlichen Kunst.
+das Inventar der kirchlichen Kunst
 2 Als Inventare des Bundes sind namentlich zu beachten:
 1.
 das Schweizerische Inventar der Kulturgüter von nationaler und regionaler
-Bedeutung;
+Bedeutung
 2.
-das Inventar der neueren Schweizer Architektur;
+das Inventar der neueren Schweizer Architektur
 3.
-das Inventar schützenswerter Ortsbilder der Schweiz;
+das Inventar schützenswerter Ortsbilder der Schweiz
 4.
-das Inventar der historischen Verkehrswege.
+das Inventar der historischen Verkehrswege
 § 43a * Hinweisinventar Bauten
 1 Im Hinweisinventar Bauten werden nach denkmalpflegerischen Grundsätzen Bauten erfasst, welche von kulturgeschichtlicher Bedeutung sind oder sein könnten.
-2 Die erfassten Bauten werden, abgestuft nach ihrer kulturgeschichtlichen Bedeutung, als "besonders wertvoll" oder "wertvoll" klassiert.
-3 Über "besonders wertvolle" und "wertvolle" Objekte ist ein Entscheid nach § 10
-des Gesetzes zu fällen.
-4 Bei "besonders wertvollen" und "wertvollen" Objekten wird im Hinweisinventar
+2 Die erfassten Bauten werden, abgestuft nach ihrer kulturgeschichtlichen Bedeutung, als «besonders wertvoll» oder «wertvoll» klassiert.
+3 Über «besonders wertvolle» und «wertvolle» Objekte ist ein Entscheid nach § 10
+TG NHG zu fällen.
+4 Bei «besonders wertvollen» und «wertvollen» Objekten wird im Hinweisinventar
 Bauten in geeigneter Weise vermerkt, ob
 1.
-das Objekt rechtskräftig unter Schutz gestellt wurde;
+das Objekt rechtskräftig unter Schutz gestellt wurde,
 2.
-das Objekt rechtskräftig nicht unter Schutz gestellt wurde;
+das Objekt rechtskräftig nicht unter Schutz gestellt wurde oder
 
 11
 
 450.11
 
-RRV NHG
+TG NHV
 
 3.
 über das Objekt noch kein Entscheid über den Schutz gefällt wurde.
 5 Das Hinweisinventar Bauten kann Informationen zu weiteren Bauten enthalten,
 insbesondere über solche, welche durch ihre Stellung im Ortsbild oder ihre Wechselwirkung mit anderen Objekten von Bedeutung sein können. Solche Bauten werden
 als "bemerkenswert" klassiert.
-6 Bauten, welche im Rahmen der Inventarisationsarbeiten weder als "besonders
-wertvoll", noch als "wertvoll" oder "bemerkenswert" klassiert wurden, werden im
-Hinweisinventar Bauten als "aufgenommen" bezeichnet.
+6 Bauten, welche im Rahmen der Inventarisationsarbeiten weder als «besonders
+wertvoll», noch als «wertvoll» oder «bemerkenswert» klassiert wurden, werden im
+Hinweisinventar Bauten als «aufgenommen» bezeichnet.
 § 44
 Historischer Mehrwert
-1 Die Bezeichnung der Gebäude, bei welchen der Kanton gemäss § 18 Abs. 4 des
-Gesetzes die Gebäudeversicherungsprämie für den historischen Mehrwert übernimmt, erfolgt auf Gesuch des Eigentümers oder von Amtes wegen mit dessen Zustimmung.
+1 Die Bezeichnung der Gebäude, bei welchen der Kanton gemäss § 18 Abs. 4
+TG NHG die Gebäudeversicherungsprämie für den historischen Mehrwert übernimmt, erfolgt auf Gesuch des Eigentümers oder von Amtes wegen mit dessen Zustimmung.
 2 Der historische Mehrwert des Gebäudes wird aufgrund einer Schätzung durch die
 Gebäudeversicherung unter Mitwirkung des Amtes für Denkmalpflege ermittelt und
 zur Information des Eigentümers auf der Versicherungspolice aufgeführt.
@@ -510,9 +498,9 @@ verwendete Versicherungsleistungen fallen in die Spezialfinanzierung.
 3.3. Archäologie
 § 46
 Besondere Aufgaben der Fachstelle
-1 Der Fachstelle obliegen insbesondere
+1 Der Fachstelle obliegen insbesondere:
 1.
-die Wahrung der archäologischen Fundstellen und Objekte,
+die Wahrung der archäologischen Fundstellen und Objekte
 
 1)
 
@@ -520,7 +508,7 @@ die Wahrung der archäologischen Fundstellen und Objekte,
 
 RB 956.1
 
-RRV NHG
+TG NHV
 
 2.
 3.
@@ -531,16 +519,16 @@ RRV NHG
 450.11
 
 die Durchführung und Beaufsichtigung sämtlicher archäologischer Grabungen
-sowie in Absprache mit dem Amt für Denkmalpflege die bauanalytischen Untersuchungen,
-die Sicherstellung archäologischer Bodenfunde und Befunde sowie von Naturkörpern erd- und vegetationsgeschichtlicher Art,
-der Unterhalt von Ruinen,
-die archäologische Prospektion,
+sowie in Absprache mit dem Amt für Denkmalpflege die bauanalytischen Untersuchungen
+die Sicherstellung archäologischer Bodenfunde und Befunde sowie von Naturkörpern erd- und vegetationsgeschichtlicher Art
+der Unterhalt von Ruinen
+die archäologische Prospektion
 die Bearbeitung und Nachführung des archäologischen Fundstelleninventars
-sowie die Inventarisierung der Bodenfunde.
+sowie die Inventarisierung der Bodenfunde
 
 § 47
 Such- und Untersuchungsbewilligung
-1 Die Bewilligung nach § 9 des Gesetzes erteilt die Fachstelle.
+1 Die Bewilligung nach § 9 TG NHG erteilt die Fachstelle.
 2 Der Bewilligungspflicht unterliegen insbesondere das Graben, Tauchen und systematische Absuchen nach archäologischen Gegenständen.
 3 Die Bewilligung wird nur erteilt, wenn Gewähr für fachkundiges Vorgehen besteht
 und die Eigentumsrechte des Kantons nicht geschmälert werden.
@@ -557,8 +545,8 @@ tierischer oder pflanzlicher Herkunft, Mooreichen, Findlinge, Mineralien und der
 § 49
 Sicherung von Funden
 1 Zur Sicherung des Eigentums an wissenschaftlichen Gegenständen gemäss
-Art. 724 des Schweizerischen Zivilgesetzbuches1) kann die Fachstelle die erforderlichen Massnahmen, insbesondere die Einstellung von Bauarbeiten, anordnen. Die
-Anordnungen sind sofort vollstreckbar.
+Art. 724 des Schweizerischen Zivilgesetzbuches (ZGB)1) kann die Fachstelle die erforderlichen Massnahmen, insbesondere die Einstellung von Bauarbeiten, anordnen.
+Die Anordnungen sind sofort vollstreckbar.
 
 1)
 
@@ -567,20 +555,18 @@ SR 210
 13
 
 450.11
+
+TG NHV
+
 § 50
-
-RRV NHG
-
 Meldepflicht
-
-Finder von herrenlosen Naturkörpern oder Altertümern oder der Eigentümer des
+1 Finder von herrenlosen Naturkörpern oder Altertümern oder der Eigentümer des
 Fundgrundstückes sind verpflichtet, Funde unverzüglich der Fachstelle zu melden.
 Allfällige Arbeiten am Fundort sind sofort einzustellen, bis die Freigabe durch die
 Fachstelle erfolgt.
 2 Die Gemeindebehörden sind verpflichtet, Bauvorhaben in Gebieten mit bekannten
 oder vermuteten archäologischen Funden sowie ihnen bekanntgewordene Funde der
 Fachstelle zu melden.
-1
 
 4. Übergangs-, Schluss- und Strafbestimmungen
 § 51
@@ -595,15 +581,7 @@ die Bestimmungen zum Schutz der Pilze nach § 38 bis § 40 missachtet,
 gegen das Abbrennverbot nach § 41 verstösst oder
 4.
 seinen Pflichten nach § 50 Abs. 1 nicht nachkommt.
-§ 52
-Beiträge, Abgeltungen
-1 Beiträge und Abgeltungen nach § 18 des Gesetzes werden nur für Massnahmen
-gewährt, die nach der Inkraftsetzung des Gesetzes in Angriff genommen oder weitergeführt werden.
-§ 53 *
-Übergangsbestimmung
-1 Bis zur Rechtskraft der Anordnungen der Gemeinden gemäss § 10 des Gesetzes
-gilt für die Pflicht der Gemeinden zu Beitragsleistungen im Bereich der Denkmalpflege das bisherige Recht.
-§ 54
+§ 52–54 * …
 
 1)
 
@@ -611,16 +589,16 @@ gilt für die Pflicht der Gemeinden zu Beitragsleistungen im Bereich der Denkmal
 
 SR 451
 
-Inkrafttreten
-
 450.11
 
-RRV NHG
+TG NHV
 
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+Erlasstitel
 § 1 Abs. 1, 1.
+§ 3a
 § 13 Abs. 1
 § 13 Abs. 1, 1.
 § 13 Abs. 1, 2.
@@ -661,12 +639,12 @@ Titel 2.3.2.
 § 27
 § 28 Abs. 1
 Titel 2.3.3.
-§ 30
-Titel 2.3.4.
 
 Beschluss
 29.03.1994
+06.06.2023
 25.10.2016
+06.06.2023
 05.05.2020
 05.05.2020
 05.10.2010
@@ -707,12 +685,12 @@ Beschluss
 23.10.2012
 23.10.2012
 19.03.2002
-19.03.2002
-19.03.2002
 
 Inkrafttreten
 01.04.1994
+01.07.2023
 29.10.2016
+01.07.2023
 09.05.2020
 09.05.2020
 01.11.2010
@@ -753,21 +731,21 @@ Inkrafttreten
 01.11.2012
 01.11.2012
 01.04.2002
-01.04.2002
-01.04.2002
 
 Änderung
 Erstfassung
 geändert
 geändert
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
 eingefügt
 geändert
 aufgehoben
 geändert
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -798,13 +776,13 @@ aufgehoben
 aufgehoben
 geändert
 geändert
-aufgehoben
-aufgehoben
 aufgehoben
 
 Amtsblatt
 ABl. 13/1994
+23/2023
 43/2016
+23/2023
 19/2020
 19/2020
 40/2010
@@ -845,13 +823,13 @@ ABl. 13/1994
 43/2012
 43/2012
 12/2002
-12/2002
-12/2002
 
 15
 
 450.11
 Element
+§ 30
+Titel 2.3.4.
 § 32 Abs. 2
 § 33 Abs. 1, 1.
 § 33 Abs. 1, 2.
@@ -873,15 +851,20 @@ Element
 § 43a
 § 51 Abs. 1
 § 51 Abs. 1, 1a.
+§ 52
 § 53
+§ 53
+§ 54
 § 54 Abs. 1
 Anhang II
 
 16
 
-RRV NHG
+TG NHV
 
 Beschluss
+19.03.2002
+19.03.2002
 05.05.2020
 05.10.2010
 05.10.2010
@@ -903,11 +886,16 @@ Beschluss
 13.12.2016
 05.05.2020
 05.05.2020
+06.06.2023
 19.03.2002
+06.06.2023
+06.06.2023
 05.05.2020
 25.10.2016
 
 Inkrafttreten
+01.04.2002
+01.04.2002
 09.05.2020
 01.11.2010
 01.11.2010
@@ -929,11 +917,16 @@ Inkrafttreten
 01.01.2017
 09.05.2020
 09.05.2020
+01.07.2023
 01.04.2002
+01.07.2023
+01.07.2023
 09.05.2020
 29.10.2016
 
 Änderung
+aufgehoben
+aufgehoben
 geändert
 geändert
 geändert
@@ -955,11 +948,16 @@ geändert
 eingefügt
 geändert
 eingefügt
+aufgehoben
 geändert
+aufgehoben
+aufgehoben
 aufgehoben
 Inhalt geändert
 
 Amtsblatt
+12/2002
+12/2002
 19/2020
 40/2010
 40/2010
@@ -981,22 +979,21 @@ Amtsblatt
 50/2016
 19/2020
 19/2020
+23/2023
 12/2002
+23/2023
+23/2023
 19/2020
 43/2016
 
-RRV NHG
-
 450.11
 
-Anhang I: Rechtsmittelberechtigte thurgauische
-Organisationen gemäss § 24 Absatz 1 des Gesetzes
-(Fassung gemäss RRV vom 5. Oktober 2010, in Kraft gesetzt auf den 1. November
-2010.)
-I.
+TG NHV
 
-Gesuche nach § 7 Absatz 1 erster Satz sowie Anordnungen und Verfügungen
-gemäss den § 10, § 12 und § 13 des Gesetzes sind, soweit die Interessen des Natur- und Heimatschutzes berührt sind, den nachstehenden Organisationen mitzuteilen:
+Anhang I: Rechtsmittelberechtigte thurgauische
+Organisationen gemäss § 24 Abs. 1 TG NHG
+I. Gesuche nach § 7 Abs. 1 erster Satz sowie Anordnungen und Verfügungen gemäss § 10, § 12 und § 13 des Gesetzes zum Schutz und zur Pflege der Natur und
+der Heimat (TG NHG) 1) sind, soweit die Interessen des Natur- und Heimatschutzes berührt sind, den nachstehenden Organisationen mitzuteilen:
 1.
 2.
 3.
@@ -1004,25 +1001,26 @@ gemäss den § 10, § 12 und § 13 des Gesetzes sind, soweit die Interessen des 
 5.
 6.
 
-Thurgauische Naturforschende Gesellschaft;
-Thurgauer Heimatschutz;
-Pro Natura Thurgau;
-Thurgauer Vogelschutz;
-Verein für Pilzkunde Thurgau;
-World Wide Fund for Nature, Sektion Bodensee/Thurgau.
+Thurgauische Naturforschende Gesellschaft
+Thurgauer Heimatschutz
+Pro Natura Thurgau
+Thurgauer Vogelschutz
+Verein für Pilzkunde Thurgau
+World Wide Fund for Nature, Sektion Bodensee/Thurgau
 
-II. Die Liste der Zustelladressen kann beim Departement für Bau und Umwelt,
-8510 Frauenfeld, bezogen werden.
+II. Die Liste der Zustelladressen kann beim Departement für Bau und Umwelt
+(DBU), 8510 Frauenfeld, bezogen werden.
+
+1) RB 450.1
 
 1
 
 450.11
 
-RRV NHG
+TG NHV
 
-Anhang II1)
+Anhang II 1)
 Liste der nach kantonalem Recht geschützten Pflanzenund Tierarten
-
 I. Geschützte Pflanzen (Nomenklatur nach Binz/Heitz, 1986)
 Sphagnum (ganze Gattung)
 Lycopodiaceae (ganze Familie)
@@ -1115,8 +1113,7 @@ Silene noctiflora
 
 2
 
-RRV NHG
-
+TG NHV
 Rötliches Fingerkraut
 Ginster
 Kronwicke
@@ -1155,8 +1152,7 @@ Ackernelke
 
 450.11
 
-RRV NHG
-
+TG NHV
 Dianthus (ganze Gattung)
 Agrostemma githago
 Menyanthes trifoliata
@@ -1267,8 +1263,7 @@ Carex pulicaris, Carex buxbaumii,
 
 4
 
-RRV NHG
-
+TG NHV
 Rindsauge
 Zweizahn
 Gold- und Silberdistel
@@ -1306,8 +1301,7 @@ Seggen
 
 450.11
 
-RRV NHG
-
+TG NHV
 Carex pseudocyperus, Carex
 lasiocarpa, Carex vesicaria, Carex
 riparia
@@ -1398,8 +1392,7 @@ Agrodiaetus damon
 Plebicula dorylas
 Carcharodus alceae
 
-RRV NHG
-
+TG NHV
 Perlgrasfalter
 Braunauge
 Gelbringfalter
@@ -1451,8 +1444,7 @@ Grosse Goldschrecke
 
 450.11
 
-RRV NHG
-
+TG NHV
 Stenobothrus lineatus
 Omocestus ventralis
 Chorthippus mollis
@@ -1530,7 +1522,7 @@ Grosse Moosjungfer
 
 450.11
 
-RRV NHG
+TG NHV
 
 4. Weitere Tierarten
 Soricidae
