@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "126.31"
 title: "Verordnung über das Personalrecht"
 lang: "de"
-version: "2018-03-01"
-source: "https://www.lexfind.ch/tolv/80966/de"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/245967/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16391"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 126.31
 Verordnung über das Personalrecht
 (Personalrechtsverordnung; PRV)
-Vom 25. Juni 2007 (Stand 1. März 2018)
+Vom 25. Juni 2007 (Stand 1. Juli 2023)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf § 54 des Gesetzes über das Staatspersonal vom 27. September
@@ -23,14 +23,12 @@ beschliesst:
 von Personen; Beschreibung von Stellen
 § 1
 Begriffe
+1
 Einreihung bedeutet die Zuweisung einer Funktion zu einer Lohnklasse
-nach § 239 des Gesamtarbeitsvertrages des Kantons Solothurn vom 25.
-Oktober 2004 (GAV)2).
+nach § 239 des Gesamtarbeitsvertrages des Kantons Solothurn vom 25. Oktober 2004 (GAV)2).
 2
 Einstufung bedeutet die Zuweisung einer Person zu einer Erfahrungsstufe
 innerhalb einer Lohnklasse.
-1
-
 § 1bis* Geltungsbereich Pensionskasse Kanton Solothurn
 1
 Diese Verordnung gilt mit Ausnahme von § 15 nicht für die Pensionskasse
@@ -45,17 +43,12 @@ die Lohnklassen 1-23 betroffen sind; das Personalamt handelt auf Vorschlag der D
 Für die Einreihung und die Einstufung ab der Lohnklasse 24 ist der Regierungsrat zuständig.
 § 3
 Einreihung und Einstufung an den Gerichten
-Für die Einreihung und Einstufung an den Gerichten ist die Gerichtsverwaltungskommission zuständig.
-
 1
-
+Für die Einreihung und Einstufung an den Gerichten ist die Gerichtsverwaltungskommission zuständig.
 § 4
 Einreihung und Einstufung bei der Solothurner Spitäler AG
-Für die Einreihung bei der Solothurner Spitäler AG ist das Personalamt
-zuständig, es handelt auf Vorschlag der Solothurner Spitäler AG. Bei Differenzen entscheidet der Regierungsrat.
-
 1
-
+Für die Einreihung bei der Solothurner Spitäler AG ist das Personalamt zuständig, es handelt auf Vorschlag der Solothurner Spitäler AG. Bei Differenzen entscheidet der Regierungsrat.
 1)
 2)
 
@@ -82,6 +75,7 @@ handelt auf Vorschlag des Volksschulamtes.*
 Für die Einstufung ist das Volksschulamt zuständig.*
 § 6
 Stellenbeschreibung
+1
 Die Stellenbeschreibung ist ein Hilfsmittel zur Einreihung und ein Führungsinstrument.
 2
 Die Departemente, die Anstalten, die Gerichtsverwaltungskommission
@@ -89,18 +83,14 @@ und die Solothurner Spitäler AG sorgen dafür, dass für alle Stellen in ihrem
 Bereich Stellenbeschreibungen erstellt werden.
 3
 Das Personalamt erlässt Richtlinien über den Inhalt und die Form der Stellenbeschreibungen.
-1
 
 2. Besetzung von Stellen
 § 7
 Stellenausschreibung (§ 15 Abs. 1 StPG)
-Die für die Ausschreibung zuständige Wahl- oder Anstellungsbehörde
-schreibt neu zu besetzende Stellen bei Bedarf zumindest im Internet, bei
-Stellen in Verwaltung, kantonalen Schulen und Gerichten auch im Amtsblatt, öffentlich aus. Ein Bedarf liegt in der Regel vor, wenn die Stelle nicht
-intern besetzt wird.
-
 1
-
+Die für die Ausschreibung zuständige Wahl- oder Anstellungsbehörde
+schreibt neu zu besetzende Stellen bei Bedarf öffentlich aus. Ein Bedarf
+liegt vor, wenn die Stelle nicht intern besetzt wird.*
 § 8
 Zuständigkeit für die Stellenausschreibung
 1
@@ -129,6 +119,7 @@ die Solothurner Spitäler AG für die Arbeitnehmenden der Spitäler;
 d)
 die Ausgleichskasse des Kantons Solothurn, die Invalidenversicherungs-Stelle des Kantons Solothurn, die Solothurnische Gebäudeversicherung und die Kantonale Pensionskasse Solothurn für die ihnen
 unterstellten Arbeitnehmenden;
+
 2
 
 126.31
@@ -147,13 +138,13 @@ vom Volk gewählt werden, richtet sich nach der Wahlgesetzgebung.
 Stelleninserat (§ 15 Abs. 3 StPG)
 1
 Das Stelleninserat enthält die Beschreibung des Aufgabenbereichs, die
-Wahl- oder Anstellungsvoraussetzungen, die Anmeldefrist von mindestens
-10 Tagen und die Adresse zur Einreichung der Bewerbung, welche von der
-für die Ausschreibung zuständigen Dienststelle bezeichnet wird.
+Wahl- oder Anstellungsvoraussetzungen und die Adresse zur Einreichung
+der Bewerbung, welche von der für die Ausschreibung zuständigen Dienststelle bezeichnet wird.*
 2
 Das Personalamt erlässt Weisungen über die Form der Stellenausschreibungen.
 § 10
 Bewerbungen
+1
 Die Dienststellen, bei denen die Bewerbungen einzureichen sind, prüfen
 diese auf ihre Vollständigkeit und bestätigen deren Eingang unmittelbar
 nach Ablauf der Anmeldefrist.
@@ -161,25 +152,24 @@ nach Ablauf der Anmeldefrist.
 Das Personalamt stellt die bei ihm eingegangenen Bewerbungen der
 Dienststelle, welche eine Stelle zu besetzen hat, laufend zu.
 3
-Das Personalamt erstellt für den Regierungsrat nach Ablauf der Bewerbungsfrist ein Verzeichnis aller eingegangenen Bewerbungen für alle Verwaltungsstellen, die vom Regierungsrat besetzt werden. Wenn der Kantonsrat Wahlbehörde ist, wird das Verzeichnis der Bewerbungen dem Regierungsrat und den Parlamentsdiensten zugestellt.
-1
-
+Das Personalamt erstellt für den Regierungsrat nach Ablauf der Bewerbungsfrist ein Verzeichnis aller eingegangenen Bewerbungen für alle Verwaltungsstellen, die vom Regierungsrat besetzt werden. Wenn der
+Kantonsrat Wahlbehörde ist, wird das Verzeichnis der Bewerbungen dem
+Regierungsrat und den Parlamentsdiensten zugestellt.
 § 11
 Auswahlverfahren
+1
 Die Dienststellen, bei welchen eine Stelle neu zu besetzen ist, führen das
 Auswahlverfahren durch.
 2
-Das Auswahlverfahren für Beamte oder Beamtinnen, die vom Volk gewählt werden, richtet sich nach der Wahlgesetzgebung.
+Das Auswahlverfahren für Beamte oder Beamtinnen, die vom Volk
+gewählt werden, richtet sich nach der Wahlgesetzgebung.
 3
 Das Auswahlverfahren für Beamte oder Beamtinnen, die vom Kantonsrat
 gewählt werden, richtet sich nach dem Geschäftsreglement des Kantonsrates.1)
-1
-
 § 12
 Anstellungsantrag
 1
-Die zur Durchführung des Auswahlverfahrens zuständige Dienststelle
-unterbreitet dem Personalamt auf dem Dienstweg den begründeten Anstellungsantrag, soweit die Anstellung nicht in ihre Kompetenzen fällt.
+Die zur Durchführung des Auswahlverfahrens zuständige Dienststelle unterbreitet dem Personalamt auf dem Dienstweg den begründeten Anstellungsantrag, soweit die Anstellung nicht in ihre Kompetenzen fällt.
 2
 Wenn der Regierungsrat für die Anstellung zuständig ist, unterbreitet das
 Personalamt dem Regierungsrat auf dem Dienstweg den Anstellungsantrag zusammen mit einem Vorschlag zur Festsetzung des Lohnes.
@@ -196,6 +186,7 @@ BGS 121.11.
 126.31
 § 13
 Wahl- und Anstellungskompetenz (§ 19 StPG)
+1
 Der Kantonsrat wählt die in Artikel 75 Absatz 1 der Kantonsverfassung
 aufgeführten Beamten oder Beamtinnen sowie den Ratssekretär oder die
 Ratssekretärin.
@@ -213,16 +204,12 @@ Die land- und hauswirtschaftliche Schule Wallierhof stellt die Hausangestellten 
 6
 Für die Lehrpersonen der Volksschule gilt die Spezialgesetzgebung.*
 7
-Der Chef oder die Chefin der Finanzkontrolle stellen das Personal der
-Finanzkontrolle an.*
-1
-
+Der Chef oder die Chefin der Finanzkontrolle stellen das Personal der Finanzkontrolle an.*
 § 14
 Anfangslohn
+1
 Das Personalamt kann Richtlinien zur Festsetzung des Anfangslohnes
 (§ 131 GAV) erlassen.
-
-1
 
 3. Zuständigkeiten
 3.1. Allgemein
@@ -241,8 +228,8 @@ des Kantons
 Das Finanzdepartement nimmt namens des Kantons zu vermögensrechtlichen Ansprüchen aus Beamten- oder Anstellungsrecht Stellung. Es vertritt
 den Kanton vor Gericht.
 2
-Die Solothurner Spitäler AG nimmt selbst Stellung und tritt selber vor
-Gericht auf, wenn die Verfügung über den vermögensrechtlichen Anspruch nicht dem Regierungsrat zusteht.
+Die Solothurner Spitäler AG nimmt selbst Stellung und tritt selber vor Gericht auf, wenn die Verfügung über den vermögensrechtlichen Anspruch
+nicht dem Regierungsrat zusteht.
 3
 Die Gemeinden nehmen zu vermögensrechtlichen Ansprüchen der Volksschullehrpersonen Stellung und treten selber vor Gericht auf, wenn die
 Verfügung über den vermögensrechtlichen Anspruch nicht dem Regierungsrat zusteht.*
@@ -257,25 +244,23 @@ BGS 124.11.
 1
 Zur Gewährleistung der einheitlichen Anwendung der personalrechtlichen Bestimmungen hat das Personalamt gegenüber den dezentralen Anstellungsbehörden und den Ämtern ein Aufsichts- und Weisungsrecht.
 2
-Das Personalamt hört die Solothurner Spitäler AG vor dem Erlass von
-Weisungen an.*
+Das Personalamt hört die Solothurner Spitäler AG vor dem Erlass von Weisungen an.*
 
 3.2. Verwaltung und kantonale Anstalten
 § 17
 Zuständigkeiten im Rahmen des Gesamtarbeitsvertrages (GAV)
+1
 Für die nachstehend genannten Tätigkeiten nach GAV sind zuständig:
 a)
 Inkasso des Solidaritätsbeitrages (§ 28 GAV): das Personalamt;
 b)
 Beendigung des Anstellungsverhältnisses im gegenseitigen Einvernehmen (§ 47 Abs. 1 GAV): die Anstellungsbehörde;
-bbis)* Fristlose Auflösung des Anstellungsverhältnisses aus wichtigen
-Gründen (§ 46 GAV): die Anstellungsbehörde;
+bbis)* Fristlose Auflösung des Anstellungsverhältnisses aus wichtigen Gründen (§ 46 GAV): die Anstellungsbehörde;
 c)
 Vereinbarung einer Abgangsentschädigung (§§ 47 Abs. 3 und 53
 Abs. 1 GAV): der Regierungsrat;
 d)
-Anordnung von Blockzeiten (§ 83 GAV): der Chef oder die Chefin
-eines Amtes;
+Anordnung von Blockzeiten (§ 83 GAV): der Chef oder die Chefin eines Amtes;
 e)
 Verweigerung des Ferienlohnes wegen Schwarzarbeit (§ 99 Abs. 2
 GAV): das Personalamt;
@@ -290,8 +275,7 @@ Verweigerung des Erfahrungszuschlags (§ 133 Abs. 2 GAV): das Personalamt;
 j)
 Kontrolle der Auslagen für Dienstreisen (§ 158 Abs. 2 GAV): das zuständige Departement;
 k)
-Kontrolle der Kilometerentschädigungen (§ 165 Abs. 2 GAV): das
-zuständige Departement;
+Kontrolle der Kilometerentschädigungen (§ 165 Abs. 2 GAV): das zuständige Departement;
 l)
 Kontrolle der Auslagen für Gesprächstaxen (§ 167 Abs. 2 GAV): das
 zuständige Departement;
@@ -311,7 +295,6 @@ r)
 Bewilligung von Studienurlaub (Wallierhof) (§ 314 GAV): das Volkswirtschaftsdepartement;
 s)
 Anstellung von Praktikanten (§ 325 GAV): das Personalamt.
-1
 
 5
 
@@ -319,8 +302,7 @@ Anstellung von Praktikanten (§ 325 GAV): das Personalamt.
 3.3. Spitäler
 § 18
 
-Rechtsbeziehungen zwischen der Solothurner Spitäler AG und
-ihren Angestellten
+Rechtsbeziehungen zwischen der Solothurner Spitäler AG und ihren Angestellten
 1
 Die Rechtsbeziehungen zwischen der Solothurner Spitäler AG und ihren
 Angestellten richten sich nach der Gesetzgebung über das Staatspersonal.
@@ -390,23 +372,19 @@ die Sicherstellung eines geordneten Dienstbetriebes im Sinne
 von § 71 GAV;
 7.
 die Festlegung des Stichtages nach § 79 Absatz 1 GAV.
-o)*
-den Erlass von Weisungen über Inhalt und Form der Stellenbeschreibung sowie über das Stelleninserat.
+o)* den Erlass von Weisungen über Inhalt und Form der Stellenbeschreibung sowie über das Stelleninserat.
 3
 Die Solothurner Spitäler AG regelt die internen Zuständigkeiten in einem
 Reglement.
 § 20
 Abgangsentschädigung
-Der Regierungsrat kann Abgangsentschädigungen beschliessen.
-
 1
-
+Der Regierungsrat kann Abgangsentschädigungen beschliessen.
 § 21
 
 Zusätzlich vertragliche Regelungen für den oder die CEO, den
 ärztlichen Direktor oder die ärztliche Direktorin, die Chefärzte
-und die Chefärztinnen sowie für Leitende Ärzte und Leitende
-Ärztinnen*
+und die Chefärztinnen sowie für Leitende Ärzte und Leitende Ärztinnen*
 1
 Der Regierungsrat beschliesst zusätzlich vertragliche Regelungen für den
 oder die CEO und für den ärztlichen Direktor oder die ärztliche Direktorin
@@ -422,17 +400,14 @@ Die vom Personalamt berechnete Einheitsprämie für die obligatorische
 Nichtberufsunfallversicherung (§ 185 Abs. 3 GAV) gilt auch für die Angestellten der Solothurner Spitäler AG.
 § 23
 Jährliche Sollarbeitszeit
+1
 Die vom Personalamt berechnete Sollarbeitszeit (§ 75 GAV) gilt auch für
 die Solothurner Spitäler AG.
-
-1
-
 § 24
 Vollzug der Krankentaggeldversicherung
+1
 Das Personalamt vollzieht die Krankentaggeldversicherung (§ 179 Abs. 1
 GAV).
-1
-
 § 25
 Weisungen des Personalamtes
 1
@@ -448,13 +423,12 @@ Weisungen an.
 4. Vermögensrechtliche Bestimmungen
 § 26
 Verpflegung in staatlichen Anstalten und Betrieben
+1
 Anstalten und Betriebe, die Verpflegung an Arbeitnehmende abgeben,
 verlangen dafür einen die Grenzkosten deckenden Preis. Die Anstalts- bzw.
 Betriebsleitung kann Ausnahmen bewilligen.
 2
 Allfällige Vergünstigungen aufgrund des Gesamtarbeitsvertrags sind vorbehalten.
-
-1
 
 5. Information und Organisation bei
 Ausserkrafttreten des GAV
@@ -469,11 +443,9 @@ und geben ihnen gleichzeitig Gelegenheit zur Aussprache.
 5.2. Kommissionen
 § 28
 Besetzung von Kommissionen
+1
 Die in den §§ 51 bis und 52 des Staatspersonalgesetzes (StPG) vorgesehenen Kommissionen werden auf den Zeitpunkt hin besetzt, in dem der GAV
 ausser Kraft tritt.
-
-1
-
 § 29
 
 Zusammensetzung der Kommission für Besoldungs- und Personalfragen (§ 51bis StPG)
@@ -504,14 +476,12 @@ weitere vom Regierungsrat zugewiesene Aufgaben.
 Jedes Mitglied kann, unter Angabe der Traktanden, die Einberufung einer Sitzung verlangen.
 § 31
 Zusammensetzung der Personalkommission (§ 52 StPG)
+1
 Die Personalkommission besteht aus neun Mitgliedern.
 2
 Die Kommission konstituiert sich selbst.
 3
 Das Personalamt führt das Sekretariat.
-
-1
-
 § 32
 Aufgaben der Personalkommission (§ 52 StPG)
 1
@@ -535,8 +505,7 @@ zum Sicherheits- und Gesundheitsschutz am Arbeitsplatz;
 c)
 Weitere vom Regierungsrat zugewiesene Aufgaben.
 2
-Der Regierungsrat kann für die Ausarbeitung von Vorschlägen zur Gleichstellung der Geschlechter am Arbeitsplatz eine besondere Kommission
-einsetzen.
+Der Regierungsrat kann für die Ausarbeitung von Vorschlägen zur Gleichstellung der Geschlechter am Arbeitsplatz eine besondere Kommission einsetzen.
 3
 Jedes Mitglied kann, unter Angabe der Traktanden, die Einberufung einer Sitzung verlangen
 
@@ -550,9 +519,8 @@ wird.
 Mit Lehrpersonen an der Volksschule, die am 31. Juli 2001 in einem Anstellungsverhältnis standen, muss kein neuer Anstellungsvertrag geschlossen werden, sofern das Anstellungsverhältnis nicht geändert wird.
 § 34
 Aufhebung bisherigen Rechts
-Die Verordnung über den Vollzug des Personalrechts durch die Solothurner Spitäler AG vom 20. Dez. 20051) ist aufgehoben.
-
 1
+Die Verordnung über den Vollzug des Personalrechts durch die Solothurner Spitäler AG vom 20. Dez. 20051) ist aufgehoben.
 
 1)
 
@@ -563,10 +531,9 @@ GS 100, 310 (BGS 817.113).
 126.31
 § 35
 Inkrafttreten
+1
 Diese Verordnung tritt gleichzeitig mit der vierten Änderung des GAV in
 Kraft. Vorbehalten bleibt das Einspruchsrecht des Kantonsrats.
-1
-
 Die Einspruchsfrist ist am 20. September 2007 unbenutzt abgelaufen.
 Inkrafttreten am 1. September 2007.
 Publiziert im Amtsblatt vom 14. Dezember 2007.
@@ -642,16 +609,22 @@ bbis)
 05.07.2016
 05.07.2016
 19.12.2017
+02.05.2023
+02.05.2023
 
 01.10.2016
 01.10.2016
 01.10.2016
 01.03.2018
+01.07.2023
+01.07.2023
 
 § 21 Abs. 1
 § 21 Abs. 2
 § 25 Abs. 1
 § 1bis
+§ 7 Abs. 1
+§ 9 Abs. 1
 
 Änderung
 eingefügt
@@ -686,6 +659,8 @@ geändert
 eingefügt
 geändert
 eingefügt
+geändert
+geändert
 
 GS 2016, 23
 GS 2016, 23
@@ -704,6 +679,8 @@ GS 2016, 23
 GS 2016, 23
 GS 2016, 23
 GS 2017, 58
+GS 2023, 12
+GS 2023, 12
 
 11
 
@@ -724,9 +701,11 @@ Inkrafttreten
 § 5 Abs. 1
 § 5 Abs. 2
 § 5 Abs. 3
+§ 7 Abs. 1
 § 8 Abs. 1, a),
 5.
 § 8 Abs. 1, f)
+§ 9 Abs. 1
 § 13 Abs. 6
 § 13 Abs. 7
 § 16 Abs. 3
@@ -741,6 +720,7 @@ bbis)
 29.11.2011
 29.11.2011
 29.11.2011
+02.05.2023
 05.07.2016
 
 § 21 Abs. 1
@@ -757,6 +737,7 @@ GS 2011, 62
 01.08.2012
 01.08.2012
 01.08.2012
+01.07.2023
 01.10.2016
 
 Änderung
@@ -767,8 +748,10 @@ geändert
 aufgehoben
 geändert
 geändert
+geändert
 
 29.11.2011
+02.05.2023
 29.11.2011
 28.06.2011
 29.11.2011
@@ -777,6 +760,7 @@ geändert
 28.05.2013
 
 01.08.2012
+01.07.2023
 01.08.2012
 01.11.2011
 01.08.2012
@@ -786,6 +770,7 @@ geändert
 
 aufgehoben
 geändert
+geändert
 eingefügt
 geändert
 eingefügt
@@ -793,6 +778,7 @@ eingefügt
 eingefügt
 
 GS 2011, 62
+GS 2023, 12
 GS 2011, 62
 GS 2011, 33
 GS 2011, 62
@@ -834,6 +820,7 @@ geändert
 GS 2011, 62
 GS 2011, 62
 GS 2011, 62
+GS 2023, 12
 GS 2016, 23
 
 GS 2011, 33
