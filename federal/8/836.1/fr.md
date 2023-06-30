@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/823_843_839"
 title: "Loi fédérale du 20 juin 1952 sur les allocations familiales dans l'agriculture (LFA)"
 short: "LFA"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/823_843_839/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-1952-823_843_839-20230101-fr-xml-9.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/823_843_839/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-1952-823_843_839-20230701-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur les allocations familiales dans l’agriculture
 
 (LFA)[^1]
 
-du 20 juin 1952 (État le 1<sup>er</sup> janvier 2023)
+du 20 juin 1952 (État le 1<sup>er</sup> juillet 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -45,19 +45,19 @@ Les membres de la famille de l’exploitant qui travaillent dans l’exploitatio
 - a. des parents de l’exploitant en ligne directe, ascendante ou descendante;
 - b. des gendres ou des brus de l’exploitant, qui, selon toute vraisemblance, reprendront l’entreprise pour l’exploiter personnellement.
 
-<sup>3</sup> Les travailleurs agricoles n’ont droit à l’allocation de ménage que s’ils séjournent en Suisse avec leur famille (art. 13, al. 2, LPGA[^9]). L’octroi de l’allocation pour enfant et de l’allocation de formation professionnelle, en faveur des enfants vivant à l’étranger est réglé conformément à l’art. 4, al. 3, de la loi du 24 mars 2006 sur les allocations familiales (LAFam)[^10].[^11]
+<sup>3</sup> Les travailleurs agricoles n’ont droit à l’allocation de ménage que s’ils séjournent en Suisse avec leur famille (art. 13, al. 2, LPGA[^9]). L’octroi de l’allocation pour enfant et de l’allocation de formation[^10], en faveur des enfants vivant à l’étranger est réglé conformément à l’art. 4, al. 3, de la loi du 24 mars 2006 sur les allocations familiales (LAFam)[^11].[^12]
 
 <sup>4</sup> Le Conseil fédéral édicte des dispositions précisant les notions d’exploitation agricole et de travailleur agricole.
 
-###### Art. 2 Genres d’allocation et montants[^12]
+###### Art. 2 Genres d’allocation et montants[^13]
 
-<sup>1</sup> Les allocations familiales versées aux travailleurs agricoles consistent en une allocation de ménage, ainsi qu’une allocation pour enfant et une allocation de formation professionnelle au sens de l’art. 3, al. 1, LAFam[^13].[^14]
+<sup>1</sup> Les allocations familiales versées aux travailleurs agricoles consistent en une allocation de ménage, ainsi qu’une allocation pour enfant et une allocation de formation au sens de l’art. 3, al. 1, LAFam[^14].[^15]
 
-<sup>2</sup> L’allocation de ménage est de 100 francs par mois.[^15]
+<sup>2</sup> L’allocation de ménage est de 100 francs par mois.[^16]
 
-<sup>3</sup> Les montants de l’allocation pour enfant et de l’allocation de formation professionnelle correspondent aux montants minimaux fixés à l’art. 5, al. 1 et 2, LAFam; ils sont toutefois supérieurs de 20 francs en zone de montagne.[^16]
+<sup>3</sup> Les montants de l’allocation pour enfant et de l’allocation de formation correspondent aux montants minimaux fixés à l’art. 5, al. 1 et 2, LAFam; ils sont toutefois supérieurs de 20 francs en zone de montagne.[^17]
 
-<sup>4</sup> ...[^17]
+<sup>4</sup> ...[^18]
 
 ###### Art. 3 Allocation de ménage
 
@@ -65,53 +65,53 @@ Les membres de la famille de l’exploitant qui travaillent dans l’exploitatio
 
 Peuvent prétendre une allocation de ménage:
 
-- a.[^18] les travailleurs qui font ménage commun avec leur conjoint ou avec leurs enfants;
+- a.[^19] les travailleurs qui font ménage commun avec leur conjoint ou avec leurs enfants;
 - b. les travailleurs qui vivent en communauté domestique avec l’employeur et dont le conjoint ou les enfants ont leur propre ménage, aux frais duquel le travailleur doit pourvoir;
 - c. les travailleurs qui, avec leur conjoint ou leurs enfants, vivent en communauté domestique avec l’employeur.
 
-<sup>2</sup> Si les deux conjoints ont la qualité de travailleurs agricoles, il n’est accordé qu’une seule allocation de ménage qui revient, par moitié, à chacun d’eux. Les deux montants sont, en règle générale, versés simultanément. L’absence momentanée du conjoint ou des enfants est sans influence sur le droit à l’allocation.[^19]
+<sup>2</sup> Si les deux conjoints ont la qualité de travailleurs agricoles, il n’est accordé qu’une seule allocation de ménage qui revient, par moitié, à chacun d’eux. Les deux montants sont, en règle générale, versés simultanément. L’absence momentanée du conjoint ou des enfants est sans influence sur le droit à l’allocation.[^20]
 
 <sup>3</sup> Les travailleurs agricoles veufs sans enfants ont droit à l’allocation aussi longtemps qu’après la mort de leur conjoint ils conservent leur ménage, mais au plus pendant une année.
 
 <sup>4</sup> Le droit à l’allocation de ménage existe dès le premier jour du mois au cours duquel a lieu la mise en ménage. Il expire à la fin du mois au cours duquel le ménage a été dissous.
 
-###### Art. 4[^20] Droit aux allocations familiales
+###### Art. 4[^21] Droit aux allocations familiales
 
 En cas d’engagement à titre permanent, seules des allocations entières sont versées. A droit aux allocations la personne qui paye des cotisations AVS sur un revenu annuel provenant d’une activité lucrative et correspondant au minimum à la moitié du montant annuel de la rente de vieillesse complète minimale de l’AVS.
 
-###### Art. 4a[^21] Paiement d’un salaire correspondant aux taux locaux usuels
+###### Art. 4a[^22] Paiement d’un salaire correspondant aux taux locaux usuels
 
 Les allocations familiales ne peuvent être versées que si le salaire payé par l’employeur correspond au moins aux taux locaux usuels pour les travailleurs agricoles.
 
-## 2. Allocations familiales aux agriculteurs indépendants[^22]
+## 2. Allocations familiales aux agriculteurs indépendants[^23]
 
-###### Art. 5[^23] Allocataires
+###### Art. 5[^24] Allocataires
 
 <sup>1</sup> Ont droit aux allocations familiales pour agriculteurs indépendants les exploitants exerçant une activité agricole à titre principal ou accessoire et les exploitants d’alpages.
 
 <sup>2</sup> Le Conseil fédéral définit les notions d’exploitant exerçant une activité agricole à titre principal ou accessoire et d’exploitant d’alpages.
 
-###### Art. 6[^24] Délimitation de la région de montagne
+###### Art. 6[^25] Délimitation de la région de montagne
 
 L’attribution des exploitations à la région de montagne est régie par les dispositions sur le cadastre de la production agricole.
 
-###### Art. 7[^25] Genres d’allocations et montants
+###### Art. 7[^26] Genres d’allocations et montants
 
-Les allocations familiales versées aux agriculteurs indépendants se composent de l’allocation pour enfant et de l’allocation de formation professionnelle, au sens de l’art. 3, al. 1, LAFam[^26]. Les montants de ces allocations correspondent à ceux fixés à l’art. 5, al. 1 et 2, LAFam; ils sont toutefois supérieurs de 20 francs en zone de montagne.
+Les allocations familiales versées aux agriculteurs indépendants se composent de l’allocation pour enfant et de l’allocation de formation, au sens de l’art. 3, al. 1, LAFam[^27]. Les montants de ces allocations correspondent à ceux fixés à l’art. 5, al. 1 et 2, LAFam; ils sont toutefois supérieurs de 20 francs en zone de montagne.
 
 ###### Art. 8 Compensation
 
-Les allocations familiales dues aux agriculteurs indépendants peuvent être compensées avec les cotisations et contributions que ceux-ci doivent en vertu de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS)[^27] et de l’art. 18 de la présente loi.
+Les allocations familiales dues aux agriculteurs indépendants peuvent être compensées avec les cotisations et contributions que ceux-ci doivent en vertu de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS)[^28] et de l’art. 18 de la présente loi.
 
 ## 3. Dispositions communes
 
-###### Art. 9[^28] Allocation pour enfant et allocation de formation professionnelle
+###### Art. 9[^29] Allocation pour enfant et allocation de formation
 
-<sup>1</sup> Donnent droit aux allocations prévues à l’art. 3, al. 1, LAFam[^29] les enfants visés à l’art. 4, al. 1, de cette loi.
+<sup>1</sup> Donnent droit aux allocations prévues à l’art. 3, al. 1, LAFam[^30] les enfants visés à l’art. 4, al. 1, de cette loi.
 
 <sup>2</sup>
 
-Les dispositions suivantes de la LAFam sont applicables par analogie, même si elles s’écartent de la LPGA[^30]:
+Les dispositions suivantes de la LAFam sont applicables par analogie, même si elles s’écartent de la LPGA[^31]:
 
 - a. art. 6 (interdiction du cumul);
 - b. art. 7 (concours de droits);
@@ -119,73 +119,67 @@ Les dispositions suivantes de la LAFam sont applicables par analogie, même si e
 - d. art. 9 (versement à des tiers);
 - e. art. 10 (insaisissabilité).
 
-###### Art. 10[^31] Exercice simultané d’une activité lucrative en qualité de travailleur agricole et d’agriculteur indépendant [^32]
+###### Art. 10[^32] Exercice simultané d’une activité lucrative en qualité de travailleur agricole et d’agriculteur indépendant [^33]
 
-<sup>1</sup> Les travailleurs agricoles, les agriculteurs indépendants et les exploitants d’alpages n’ont droit aux allocations familiales en vertu de la présente loi que dans la mesure où ils ne reçoivent pas d’autres allocations du même genre pour le même enfant. Nul ne peut bénéficier simultanément d’allocations familiales en qualité de travailleur agricole, d’agriculteur indépendant ou d’exploitant d’alpage. Le Conseil fédéral règle les modalités relatives à ce concours de droits.[^33]
+<sup>1</sup> Les travailleurs agricoles, les agriculteurs indépendants et les exploitants d’alpages n’ont droit aux allocations familiales en vertu de la présente loi que dans la mesure où ils ne reçoivent pas d’autres allocations du même genre pour le même enfant. Nul ne peut bénéficier simultanément d’allocations familiales en qualité de travailleur agricole, d’agriculteur indépendant ou d’exploitant d’alpage. Le Conseil fédéral règle les modalités relatives à ce concours de droits.[^34]
 
-<sup>2</sup> Si les agriculteurs indépendants exerçant leur activité à titre principal exercent temporairement une activité de travailleurs agricoles, ils peuvent choisir pour cette période une des deux sortes d’allocation.[^34]
+<sup>2</sup> Si les agriculteurs indépendants exerçant leur activité à titre principal exercent temporairement une activité de travailleurs agricoles, ils peuvent choisir pour cette période une des deux sortes d’allocation.[^35]
 
-<sup>3</sup> Les agriculteurs indépendants qui exercent leur activité à titre accessoire ainsi que les exploitants d’alpages n’ont droit aux allocations familiales que pour le temps qu’ils consacrent à l’exploitation de leur domaine agricole ou de l’alpage.[^35]
+<sup>3</sup> Les agriculteurs indépendants qui exercent leur activité à titre accessoire ainsi que les exploitants d’alpages n’ont droit aux allocations familiales que pour le temps qu’ils consacrent à l’exploitation de leur domaine agricole ou de l’alpage.[^36]
 
-<sup>4</sup> Le droit aux allocations familiales est maintenu durant le congé de maternité prévu à l’art. 329*f*du code des obligations (CO)[^36], de paternité au sens de l’art. 329*g* CO, de prise en charge prévu à l’art. 329*i* CO et durant le congé d’adoption prévu à l’art. 329*j*CO.[^37]
+<sup>4</sup> Le droit aux allocations familiales est maintenu durant le congé de maternité prévu à l’art. 329*f*du code des obligations (CO)[^37], de paternité au sens de l’art. 329*g* CO, de prise en charge prévu à l’art. 329*i* CO et durant le congé d’adoption prévu à l’art. 329*j*CO.[^38]
 
-###### Art. 11 et 12[^38]
+###### Art. 11 et 12[^39]
 
 # II. Organisation
 
 ###### Art. 13 Tâches des caisses de compensation
 
-Il incombe aux caisses de compensation cantonales prévues à l’art. 61 LAVS[^39] (caisses de compensation) de déterminer et de payer les allocations familiales, comme aussi de prélever les contributions des employeurs conformément à l’art. 18.
+Il incombe aux caisses de compensation cantonales prévues à l’art. 61 LAVS[^40] (caisses de compensation) de déterminer et de payer les allocations familiales, comme aussi de prélever les contributions des employeurs conformément à l’art. 18.
 
 ###### Art. 14 Exercice du droit aux allocations; paiement des allocations
 
 <sup>1</sup> Les demandes d’allocation doivent être présentées à la caisse de compensation compétente.
 
-<sup>2</sup> En dérogation à l’art. 19, al. 1, LPGA[^40], les allocations familiales sont versées chaque trimestre aux agriculteurs indépendants exerçant leur activité à titre principal et à la fin de l’année aux agriculteurs indépendants exerçant leur activité à titre accessoire et aux exploitants d’alpages.[^41]
+<sup>2</sup> En dérogation à l’art. 19, al. 1, LPGA[^41], les allocations familiales sont versées chaque trimestre aux agriculteurs indépendants exerçant leur activité à titre principal et à la fin de l’année aux agriculteurs indépendants exerçant leur activité à titre accessoire et aux exploitants d’alpages.[^42]
 
-<sup>3</sup> ...[^42]
+<sup>3</sup> ...[^43]
 
 ###### Art. 15 Règlement des comptes et des paiements
 
 <sup>1</sup> Les caisses de compensation établiront des comptes distincts pour les contributions des employeurs de l’agriculture et pour les allocations familiales versées, et régleront compte avec la Centrale de compensation de l’assurance-vieillesse et survivants.
 
-<sup>2</sup> Les dispositions de la LAVS[^43] relatives au règlement des comptes et des paiements sont applicables par analogie.
+<sup>2</sup> Les dispositions de la LAVS[^44] relatives au règlement des comptes et des paiements sont applicables par analogie.
 
 ###### Art. 16 Revision des caisses et contrôle des employeurs
 
-Les revisions des caisses et les éventuels contrôles des employeurs prévus à l’art. 68 LAVS[^44] porteront également sur l’exécution de la présente loi.
+Les revisions des caisses et les éventuels contrôles des employeurs prévus à l’art. 68 LAVS[^45] porteront également sur l’exécution de la présente loi.
 
-###### Art. 17[^45]
+###### Art. 17[^46]
 
 # III. Financement
 
 ###### Art. 18 Allocations familiales aux travailleurs agricoles
 
-<sup>1</sup> Les employeurs agricoles doivent payer une contribution égale à 2 % des salaires en nature et en espèces que reçoit leur personnel agricole lorsqu’une cotisation est due sur ces salaires conformément à la LAVS[^46].[^47]
+<sup>1</sup> Les employeurs agricoles doivent payer une contribution égale à 2 % des salaires en nature et en espèces que reçoit leur personnel agricole lorsqu’une cotisation est due sur ces salaires conformément à la LAVS[^47].[^48]
 
 <sup>2</sup> Les contributions aux frais d’administration prévues à l’art. 69 LAVS doivent aussi être prélevées sur les contributions des employeurs, au sens de l’al. 1.
 
-<sup>3</sup> Les dispositions de la LAVS, y compris les dérogations à la LPGA[^48], s’appliquent au recouvrement des contributions non payées.[^49]
+<sup>3</sup> Les dispositions de la LAVS, y compris les dérogations à la LPGA[^49], s’appliquent au recouvrement des contributions non payées.[^50]
 
-<sup>4</sup> La part des dépenses, y compris les frais d’administration occasionnés aux caisses de compensation par le versement des allocations familiales, qui n’est pas couverte par les contributions des employeurs est à raison de deux tiers à la charge de la Confédération et d’un tiers à celle des cantons. Les cantons peuvent faire participer les communes à leurs subventions.[^50]
+<sup>4</sup> La part des dépenses, y compris les frais d’administration occasionnés aux caisses de compensation par le versement des allocations familiales, qui n’est pas couverte par les contributions des employeurs est à raison de deux tiers à la charge de la Confédération et d’un tiers à celle des cantons. Les cantons peuvent faire participer les communes à leurs subventions.[^51]
 
-###### Art. 19[^51] Allocations familiales aux agriculteurs indépendants
+###### Art. 19[^52] Allocations familiales aux agriculteurs indépendants
 
 Les dépenses résultant du versement d’allocations familiales aux agriculteurs indépendants, y compris les frais d’administration occasionnés aux caisses de compensation par ce versement, sont à raison de deux tiers à la charge de la Confédération et d’un tiers à celle des cantons. Les cantons peuvent faire participer les communes à leurs subventions.
 
-###### Art. 20 Réserve pour le régime des allocations familiales aux travailleurs agricoles et aux agriculteurs indépendants
+###### Art. 20[^53]
 
-<sup>1</sup> Une réserve pour le régime des allocations familiales aux travailleurs agricoles et aux agriculteurs indépendants est constituée par un tiers du fonds prévu à l’art. 1, al. 1, let. c, de l’arrêté fédéral du 24 mars 1947[^52] constituant des fonds spéciaux prélevés sur les recettes des fonds centraux de compensation.
-
-<sup>2</sup> La réserve est rémunérée.[^53]
-
-<sup>3</sup> ...[^54]
-
-###### Art. 21[^55] Contributions des cantons
+###### Art. 21[^54] Contributions des cantons
 
 <sup>1</sup> Les contributions de chaque canton se calculent d’après le montant des allocations familiales payées dans le canton.
 
-<sup>2</sup> Le Conseil fédéral diminue proportionnellement les contributions des cantons en utilisant le versement visé à l’art. 20, al. 2.
+<sup>2</sup> ...[^55]
 
 # IV. Contentieux et dispositions pénales
 
@@ -239,6 +233,14 @@ En complément de la présente loi, les cantons peuvent fixer des allocations pl
 
 <sup>3</sup> La responsabilité pour les dommages causés par les organes de l’AVS définis à l’art. 49 LAVS est régie par l’art. 78 LPGA et par les art. 52, 70 et 71*a*LAVS.
 
+###### Art. 25a[^78] Dispositions transitoires relatives à la modification du 30 septembre 2022
+
+<sup>1</sup> La réserve pour le régime des allocations familiales aux travailleurs agricoles et aux agriculteurs indépendants visée à l’ancien art. 20, al. 1[^79], est dissoute à l’entrée en vigueur de la modification du 30 septembre 2022.
+
+<sup>2</sup> Les fonds de la réserve sont versés aux cantons sans intérêt dans les deux ans qui suivent l’entrée en vigueur de cette modification.
+
+<sup>3</sup> La part de chaque canton aux fonds de la réserve est calculée proportionnellement aux allocations familiales dans l’agriculture versées dans le canton durant les cinq ans précédant l’entrée en vigueur de cette modification.
+
 ###### Art. 26 Entrée en vigueur et exécution
 
 <sup>1</sup> La présente loi entre en vigueur le 1<sup>er</sup> janvier 1953.
@@ -254,52 +256,52 @@ En complément de la présente loi, les cantons peuvent fixer des allocations pl
 [^7]: Introduit par l’annexe ch. 15 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;FF 1991 II 181 888, 1994 V 897, 1999 4168).
 [^8]: Introduit par l’annexe ch. 15 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;FF 1991 II 181 888, 1994 V 897, 1999 4168).
 [^9]: RS 830.1
-[^10]: RS 836.2
-[^11]: Nouvelle teneur selon l’annexe ch. 2 de la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
+[^10]: Nouvelle expression selon le ch. I de la LF du 30 sept. 2022, en vigueur depuis le 1er juil. 2023 (RO 2023 192; FF 2022 393). Il a été tenu compte de cette mod. dans tout le texte.
+[^11]: RS 836.2
 [^12]: Nouvelle teneur selon l’annexe ch. 2 de la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
-[^13]: RS 836.2
-[^14]: Nouvelle teneur selon l’annexe ch. 2 de la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
-[^15]: Nouvelle teneur selon le ch. I de la LF du 14 déc. 1973, en vigueur depuis le 1er avr. 1974 (RO 1974 689; FF 1973 I 1370).
-[^16]: Nouvelle teneur selon l’annexe ch. 2 de la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131 6255;FF 1999 2942, 2000 4422, 2004 6459 6513).
-[^17]: Introduit par le ch. I de la LF du 16 déc. 1983 (RO 1984 350; FF 1983 IV 213). Abrogé par l’annexe ch. 2 de la L du 24 mars 2006 sur les allocations familiales, avec effet au 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
-[^18]: Nouvelle teneur selon le ch. I de la LF du 14 déc. 1979, en vigueur depuis le 1er avr. 1980 (RO 1980 276 280; FF 1979 II 737).
-[^19]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1983, en vigueur depuis le 1er avr. 1984 (RO 1984 350 352; FF 1983 IV 213).
-[^20]: Nouvelle teneur selon l’annexe ch. 2 de la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
-[^21]: Introduit par l’annexe ch. 2 de la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
-[^22]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
-[^23]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2008 323 324; FF 2006 6027).
-[^24]: Nouvelle teneur selon l’annexe ch. 114 de la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-[^25]: Nouvelle teneur selon l’annexe ch. 2 de la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131 6255;FF 1999 2942, 2000 4422, 2004 6459 6513).
-[^26]: RS 836.2
-[^27]: RS 831.10
-[^28]: Nouvelle teneur selon l’annexe ch. 2 de la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
-[^29]: RS 836.2
-[^30]: RS 830.1
-[^31]: Nouvelle teneur selon le ch. I de la LF du 14 déc. 1979, en vigueur depuis le 1er avr. 1980 (RO 1980 276 280; FF 1979 II 737).
-[^32]: Nouvelle teneur selon l’annexe ch. 2 de la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
-[^33]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2008 323 324; FF 2006 6027).
-[^34]: Nouvelle teneur selon l’annexe ch. 2 de la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
+[^13]: Nouvelle teneur selon l’annexe ch. 2 de la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
+[^14]: RS 836.2
+[^15]: Nouvelle teneur selon l’annexe ch. 2 de la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
+[^16]: Nouvelle teneur selon le ch. I de la LF du 14 déc. 1973, en vigueur depuis le 1er avr. 1974 (RO 1974 689; FF 1973 I 1370).
+[^17]: Nouvelle teneur selon l’annexe ch. 2 de la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131 6255;FF 1999 2942, 2000 4422, 2004 6459 6513).
+[^18]: Introduit par le ch. I de la LF du 16 déc. 1983 (RO 1984 350; FF 1983 IV 213). Abrogé par l’annexe ch. 2 de la L du 24 mars 2006 sur les allocations familiales, avec effet au 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
+[^19]: Nouvelle teneur selon le ch. I de la LF du 14 déc. 1979, en vigueur depuis le 1er avr. 1980 (RO 1980 276 280; FF 1979 II 737).
+[^20]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 1983, en vigueur depuis le 1er avr. 1984 (RO 1984 350 352; FF 1983 IV 213).
+[^21]: Nouvelle teneur selon l’annexe ch. 2 de la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
+[^22]: Introduit par l’annexe ch. 2 de la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
+[^23]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^24]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2008 323 324; FF 2006 6027).
+[^25]: Nouvelle teneur selon l’annexe ch. 114 de la L du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+[^26]: Nouvelle teneur selon l’annexe ch. 2 de la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131 6255;FF 1999 2942, 2000 4422, 2004 6459 6513).
+[^27]: RS 836.2
+[^28]: RS 831.10
+[^29]: Nouvelle teneur selon l’annexe ch. 2 de la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
+[^30]: RS 836.2
+[^31]: RS 830.1
+[^32]: Nouvelle teneur selon le ch. I de la LF du 14 déc. 1979, en vigueur depuis le 1er avr. 1980 (RO 1980 276 280; FF 1979 II 737).
+[^33]: Nouvelle teneur selon l’annexe ch. 2 de la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
+[^34]: Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2008 323 324; FF 2006 6027).
 [^35]: Nouvelle teneur selon l’annexe ch. 2 de la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
-[^36]: RS 220
-[^37]: Introduit par l’annexe ch. 4 de la LF du 3 oct. 2003 (RO 2005 1429; FF 2002 6998, 2003 1032 2595). Nouvelle teneur selon l’annexe ch. 4 de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 468; FF 2019 6723, 6909).
-[^38]: Abrogés par l’annexe ch. 15 de la LF du 6 oct. 2000 sur la LPGA, avec effet au 1er janv. 2003 (RO 2002 3371;FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^39]: RS 831.10
-[^40]: RS 830.1
-[^41]: Nouvelle teneur selon l’annexe ch. 15 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^42]: Abrogé par l’annexe ch. 2 de la L du 24 mars 2006 sur les allocations familiales, avec effet au 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
-[^43]: RS 831.10
+[^36]: Nouvelle teneur selon l’annexe ch. 2 de la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
+[^37]: RS 220
+[^38]: Introduit par l’annexe ch. 4 de la LF du 3 oct. 2003 (RO 2005 1429; FF 2002 6998, 2003 1032 2595). Nouvelle teneur selon l’annexe ch. 4 de la LF du 1er oct. 2021, en vigueur depuis le 1er janv. 2023 (RO 2022 468; FF 2019 6723, 6909).
+[^39]: Abrogés par l’annexe ch. 15 de la LF du 6 oct. 2000 sur la LPGA, avec effet au 1er janv. 2003 (RO 2002 3371;FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^40]: RS 831.10
+[^41]: RS 830.1
+[^42]: Nouvelle teneur selon l’annexe ch. 15 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^43]: Abrogé par l’annexe ch. 2 de la L du 24 mars 2006 sur les allocations familiales, avec effet au 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
 [^44]: RS 831.10
-[^45]: Abrogé par l’annexe ch. 15 de la LF du 6 oct. 2000 sur la LPGA, avec effet au 1er janv. 2003 (RO 2002 3371;FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^46]: RS 831.10
-[^47]: Nouvelle teneur selon le ch. I de la LF du 14 déc. 1979, en vigueur depuis le 1er avr. 1980 (RO 1980 276 280; FF 1979 II 737).
-[^48]: RS 830.1
-[^49]: Nouvelle teneur selon l’annexe ch. 15 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;FF 1991 II 181 888, 1994 V 897, 1999 4168).
-[^50]: Nouvelle teneur selon le ch. I de la LF du 20 déc. 1957, en vigueur depuis le 1er janv. 1958 (RO 1958 189; FF 1957 I 1045).
+[^45]: RS 831.10
+[^46]: Abrogé par l’annexe ch. 15 de la LF du 6 oct. 2000 sur la LPGA, avec effet au 1er janv. 2003 (RO 2002 3371;FF 1991 II 181 888, 1994 V 897, 1999 4168).
+[^47]: RS 831.10
+[^48]: Nouvelle teneur selon le ch. I de la LF du 14 déc. 1979, en vigueur depuis le 1er avr. 1980 (RO 1980 276 280; FF 1979 II 737).
+[^49]: RS 830.1
+[^50]: Nouvelle teneur selon l’annexe ch. 15 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;FF 1991 II 181 888, 1994 V 897, 1999 4168).
 [^51]: Nouvelle teneur selon le ch. I de la LF du 20 déc. 1957, en vigueur depuis le 1er janv. 1958 (RO 1958 189; FF 1957 I 1045).
-[^52]: [RS 5 851; RO 1954 578. RO 2008 3455 ch. I 14]
-[^53]: Nouvelle teneur selon le ch. I 14 de la LF du 17 mars 2017 sur le programme de stabilisation 2017-2019, en vigueur depuis le 1er janv. 2018 (RO 2017 5205; FF 2016 4519).
-[^54]: Abrogé par le ch. II 27 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), avec effet au 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641)
-[^55]: Nouvelle teneur selon le ch. II 27 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+[^52]: Nouvelle teneur selon le ch. I de la LF du 20 déc. 1957, en vigueur depuis le 1er janv. 1958 (RO 1958 189; FF 1957 I 1045).
+[^53]: Abrogé par le ch. I de la LF du 30 sept. 2022, avec effet au 1er juil. 2023 (RO 2023 192; FF 2022 393).
+[^54]: Nouvelle teneur selon le ch. II 27 de la LF du 6 oct. 2006 sur la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+[^55]: Abrogé par le ch. I de la LF du 30 sept. 2022, avec effet au 1er juil. 2023 (RO 2023 192; FF 2022 393).
 [^56]: Nouvelle teneur selon l’annexe ch. 15 de la LF du 6 oct. 2000 sur la LPGA, en vigueur depuis le 1er janv. 2003 (RO 2002 3371;FF 1991 II 181 888, 1994 V 897, 1999 4168).
 [^57]: RS 830.1
 [^58]: RS 831.10
@@ -322,3 +324,5 @@ En complément de la présente loi, les cantons peuvent fixer des allocations pl
 [^75]: RS 830.1
 [^76]: Nouvelle teneur selon l’annexe ch. 2 de la L du 24 mars 2006 sur les allocations familiales, en vigueur depuis le 1er janv. 2009 (RO 2008 131;FF 1999 2942, 2000 4422, 2004 6459 6513).
 [^77]: Voir actuellement l’art. 49b.
+[^78]: Introduit par le ch. I de la LF du 30 sept. 2022, en vigueur depuis le 1er juil. 2023 (RO 2023 192; FF 2022 393).
+[^79]: RO 1952 843

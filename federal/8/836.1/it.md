@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/823_843_839"
 title: "Legge federale del 20 giugno 1952 sugli assegni familiari nell'agricoltura (LAF)"
 short: "LAF"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/823_843_839/20230101/it/xml/fedlex-data-admin-ch-eli-cc-1952-823_843_839-20230101-it-xml-9.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/823_843_839/20230701/it/xml/fedlex-data-admin-ch-eli-cc-1952-823_843_839-20230701-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sugli assegni familiari nell’agricoltura
 
 (LAF)<sup>[^1]</sup>
 
-del 20 giugno 1952 (Stato 1° gennaio 2023)
+del 20 giugno 1952 (Stato 1° luglio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -173,48 +173,42 @@ La revisione delle casse e gli eventuali controlli dei datori di lavoro in confo
 
 Le spese derivanti dal versamento degli assegni familiari agli agricoltori indipendenti, incluse le spese d’amministrazione sostenute dalle casse di compensazione per il versamento di detti assegni, sono assunte per due terzi dalla Confederazione e per un terzo dai Cantoni. I Cantoni possono far partecipare i Comuni al pagamento del loro contributo.
 
-###### Art. 20 Accantonamento per gli assegni familiari ai lavoratori agricoli e agli agricoltori indipendenti[^52]
+###### Art. 20[^52]
 
-<sup>1</sup> Un accantonamento per gli assegni familiari ai lavoratori agricoli e agli agricoltori indipendenti è costituito mediante prelevamento di un terzo del Fondo previsto dall’articolo 1 capoverso 1 lettera c del decreto federale del 24 marzo 1947[^53] che istituisce speciali fondi prelevati dalle entrate dei fondi centrali di compensazione.[^54]
-
-<sup>2</sup> L’accantonamento è remunerato da interessi.[^55]
-
-<sup>3</sup> ...[^56]
-
-###### Art. 21[^57] Contributi dei Cantoni
+###### Art. 21[^53] Contributi dei Cantoni
 
 <sup>1</sup> I contributi dei Cantoni sono calcolati in base all’importo degli assegni familiari pagati nel Cantone.
 
-<sup>2</sup> Il Consiglio federale riduce proporzionalmente i contributi dei Cantoni mediante il versamento di cui all’articolo 20 capoverso 2.
+<sup>2</sup> ...[^54]
 
 # IV. Contenzioso e disposizioni penali
 
-###### Art. 22[^58] Particolarità concernenti il contenzioso
+###### Art. 22[^55] Particolarità concernenti il contenzioso
 
-<sup>1</sup> In deroga all’articolo 58 capoverso 1 LPGA[^59], i ricorsi sono giudicati dal tribunale delle assicurazioni del luogo della cassa di compensazione.
+<sup>1</sup> In deroga all’articolo 58 capoverso 1 LPGA[^56], i ricorsi sono giudicati dal tribunale delle assicurazioni del luogo della cassa di compensazione.
 
-<sup>2</sup> In deroga all’articolo 58 capoverso 2 LPGA, i ricorsi di persone all’estero sono giudicati dal Tribunale amministrativo federale. Il Consiglio federale può prevedere che tale competenza sia attribuita al tribunale delle assicurazioni del Cantone in cui ha domicilio o sede il datore di lavoro dell’assicurato. L’articolo 85<sup>bis</sup> capoversi 2 e 3 LAVS[^60] è applicabile per analogia.[^61]
+<sup>2</sup> In deroga all’articolo 58 capoverso 2 LPGA, i ricorsi di persone all’estero sono giudicati dal Tribunale amministrativo federale. Il Consiglio federale può prevedere che tale competenza sia attribuita al tribunale delle assicurazioni del Cantone in cui ha domicilio o sede il datore di lavoro dell’assicurato. L’articolo 85<sup>bis</sup> capoversi 2 e 3 LAVS[^57] è applicabile per analogia.[^58]
 
 ###### Art. 23 Disposizioni penali
 
-Gli articoli 87 a 91 della legge sull’AVS[^62] sono applicabili alle persone che violano le prescrizioni della presente legge in uno dei modi specificati da detti articoli.
+Gli articoli 87 a 91 della legge sull’AVS[^59] sono applicabili alle persone che violano le prescrizioni della presente legge in uno dei modi specificati da detti articoli.
 
-# V.[^63] Relazione con il diritto europeo
+# V.[^60] Relazione con il diritto europeo
 
-###### Art. 23a[^64]
+###### Art. 23a[^61]
 
 <sup>1</sup>
 
-Ai cittadini svizzeri o di uno Stato membro dell’Unione europea che sono o sono stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera o di uno o più Stati membri dell’Unione europea, ai rifugiati o agli apolidi residenti in Svizzera o in uno Stato membro dell’Unione europea, nonché ai familiari e ai superstiti di queste persone, in merito alle prestazioni che rientrano nel campo d’applicazione della presente legge, si applicano i seguenti atti normativi nella versione vincolante per la Svizzera dell’allegato II sezione A dell’Accordo del 21 giugno 1999[^65] tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone (Accordo sulla libera circolazione delle persone):
+Ai cittadini svizzeri o di uno Stato membro dell’Unione europea che sono o sono stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera o di uno o più Stati membri dell’Unione europea, ai rifugiati o agli apolidi residenti in Svizzera o in uno Stato membro dell’Unione europea, nonché ai familiari e ai superstiti di queste persone, in merito alle prestazioni che rientrano nel campo d’applicazione della presente legge, si applicano i seguenti atti normativi nella versione vincolante per la Svizzera dell’allegato II sezione A dell’Accordo del 21 giugno 1999[^62] tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone (Accordo sulla libera circolazione delle persone):
 
-- a. regolamento (CE) n. 883/2004[^66];
-- b. regolamento (CE) n. 987/2009[^67];
-- c. regolamento (CEE) n. 1408/71[^68];
-- d. regolamento (CEE) n. 574/72[^69].
+- a. regolamento (CE) n. 883/2004[^63];
+- b. regolamento (CE) n. 987/2009[^64];
+- c. regolamento (CEE) n. 1408/71[^65];
+- d. regolamento (CEE) n. 574/72[^66].
 
 <sup>2</sup>
 
-Ai cittadini svizzeri, islandesi, norvegesi o del Principato del Liechtenstein che sono o sono stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera, dell’Islanda, della Norvegia o del Principato del Liechtenstein, agli apolidi o ai rifugiati residenti in Svizzera o nel territorio dell’Islanda, della Norvegia o del Principato del Liechtenstein, nonché ai familiari e ai superstiti di queste persone, in merito alle prestazioni che rientrano nel campo d’applicazione della presente legge, si applicano i seguenti atti normativi nella versione vincolante per la Svizzera dell’allegato K appendice 2 della Convenzione del 4 gennaio 1960[^70] istitutiva dell’Associazione europea di libero scambio (Convenzione AELS):
+Ai cittadini svizzeri, islandesi, norvegesi o del Principato del Liechtenstein che sono o sono stati soggetti alla legislazione in materia di sicurezza sociale della Svizzera, dell’Islanda, della Norvegia o del Principato del Liechtenstein, agli apolidi o ai rifugiati residenti in Svizzera o nel territorio dell’Islanda, della Norvegia o del Principato del Liechtenstein, nonché ai familiari e ai superstiti di queste persone, in merito alle prestazioni che rientrano nel campo d’applicazione della presente legge, si applicano i seguenti atti normativi nella versione vincolante per la Svizzera dell’allegato K appendice 2 della Convenzione del 4 gennaio 1960[^67] istitutiva dell’Associazione europea di libero scambio (Convenzione AELS):
 
 - a. regolamento (CE) n. 883/2004;
 - b. regolamento (CE) n. 987/2009;
@@ -225,19 +219,27 @@ Ai cittadini svizzeri, islandesi, norvegesi o del Principato del Liechtenstein c
 
 <sup>4</sup> Nella presente legge le espressioni «Stati membri dell’Unione europea», «Stati membri della Comunità europea», «Stati dell’Unione europea» e «Stati della Comunità europea» designano gli Stati cui si applica l’Accordo sulla libera circolazione delle persone.
 
-# VI.[^71] Disposizioni esecutive e finali
+# VI.[^68] Disposizioni esecutive e finali
 
-###### Art. 24[^72] Relazione con il diritto cantonale
+###### Art. 24[^69] Relazione con il diritto cantonale
 
 A complemento della presente legge, i Cantoni possono stabilire assegni più elevati o diversi e finanziarli riscuotendo contributi speciali.
 
-###### Art. 25[^73] Applicabilità della LAFam[^74] e della LAVS[^75] [^76]
+###### Art. 25[^70] Applicabilità della LAFam[^71] e della LAVS[^72] [^73]
 
-<sup>1</sup> Nella misura in cui la presente legge e la LPGA[^77] non prevedono un’esaustiva regolamentazione d’esecuzione, si applicano per analogia le disposizioni della LAFam e della LAVS.[^78]
+<sup>1</sup> Nella misura in cui la presente legge e la LPGA[^74] non prevedono un’esaustiva regolamentazione d’esecuzione, si applicano per analogia le disposizioni della LAFam e della LAVS.[^75]
 
-<sup>2</sup> L’articolo 49*a* della legge sull’AVS[^79] si applica per analogia al trattamento di dati personali; l’articolo 50*a* della legge sull’AVS è applicabile alla comunicazione di dati, incluse le deroghe alla LPGA.
+<sup>2</sup> L’articolo 49*a* della legge sull’AVS[^76] si applica per analogia al trattamento di dati personali; l’articolo 50*a* della legge sull’AVS è applicabile alla comunicazione di dati, incluse le deroghe alla LPGA.
 
 <sup>3</sup> La responsabilità per danni degli organi dell’AVS di cui all’articolo 49 della legge sull’AVS è retta dall’articolo 78 LPGA e dagli articoli 52, 70 e 71*a* della legge sull’AVS.
+
+###### Art. 25a[^77] Disposizione transitoria della modifica del 30 settembre 2022
+
+<sup>1</sup> L’accantonamento per gli assegni familiari ai lavoratori agricoli e agli agricoltori indipendenti di cui al previgente articolo 20 capoverso 1[^78] è sciolto all’entrata in vigore della presente modifica.
+
+<sup>2</sup> Le risorse dell’accantonamento sono versate ai Cantoni senza interessi entro due anni dall’entrata in vigore della presente modifica.
+
+<sup>3</sup> La quota delle risorse dell’ֹaccantonamento destinata ai singoli Cantoni è calcolata in funzione degli importi degli assegni familiari nell’agricoltura pagati nel Cantone nei cinque anni precedenti l’entrata in vigore della presente modifica.
 
 ###### Art. 26 Entrata in vigore ed esecuzione
 
@@ -296,31 +298,30 @@ A complemento della presente legge, i Cantoni possono stabilire assegni più ele
 [^49]: Nuovo testo giusta l’all. n. 15 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 1766,1994V897).
 [^50]: Nuovo testo giusta il n. I della LF del 20 dic. 1957, in vigore dal 1° gen. 1958 (RU 1958 195; FF 1979 II 1045).
 [^51]: Nuovo testo giusta il n. I della LF del 20 dic. 1957, in vigore dal 1° gen. 1958 (RU 1958 195; FF 1979 II 1045).
-[^52]: Nuovo testo giusta il n. I 14 della LF del 17 mar. 2017 sul programma di stabilizzazione 2017–2019, in vigore dal 1° gen. 2018 (RU 2017 5205; FF 2016 4135).
-[^53]: CS 5 807; RU 1954 460
-[^54]: Nuovo testo giusta il n. I 14 della LF del 17 mar. 2017 sul programma di stabilizzazione 2017–2019, in vigore dal 1° gen. 2018 (RU 2017 5205; FF 2016 4135).
-[^55]: Nuovo testo giusta il n. I 14 della LF del 17 mar. 2017 sul programma di stabilizzazione 2017–2019, in vigore dal 1° gen. 2018 (RU 2017 5205; FF 2016 4135).
-[^56]: Abrogato dal n. II 27 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), con effetto dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
-[^57]: Nuovo testo giusta il n. II 27 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
-[^58]: Nuovo testo giusta l’all. n. 15 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 1766,1994V897).
-[^59]: RS 830.1
-[^60]: RS 831.10
-[^61]: Nuovo testo giusta l’all. n. 114 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^62]: RS 831.10
-[^63]: Introdotto dal n. I 11 della LF dell’8 ott. 1999 concernente l’Acc. tra la Confederazione Svizzera da una parte, e la CE ed i suoi Stati membri dall’altra, sulla libera circolazione delle persone, in vigore dal 1° giu. 2002 (RU 2002 701 722; FF 1999 5092).
-[^64]: Nuovo testo giusta l’all. n. 9 del DF del 17 giu. 2016 (estensione alla Croazia dell’Acc. sulla libera circolazione delle persone), in vigore dal 1° gen. 2017 (RU 2016 5233; FF 2016 1899).
-[^65]: RS 0.142.112.681
-[^66]: Regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio, del 29 aprile 2004, relativo al coordinamento dei sistemi di sicurezza sociale (RS 0.831.109.268.1).
-[^67]: Regolamento (CE) n. 987/2009 del Parlamento europeo e del Consiglio, del 16 settembre 2009, che stabilisce le modalità di applicazione del regolamento (CE) n. 883/2004 relativo al coordinamento dei sistemi di sicurezza sociale (RS 0.831.109.268.11).
-[^68]: Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giugno 1971, relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera circolazione delle persone (RU 2004 121, 2008 4219 4273, 2009 4831) e della Convenzione AELS riveduta.
-[^69]: Regolamento (CEE) n. 574/72 del Consiglio, del 21 marzo 1972, che stabilisce le modalità di applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera circolazione delle persone (RU 2005 3909, 2008 4273, 2009 621 4845) e della Convenzione AELS riveduta.
-[^70]: RS 0.632.31
-[^71]: Originaria Sez. V.
-[^72]: Nuovo testo giusta l’all. n. 2 della L del 24 mar. 2006 sugli assegni familiari, in vigore dal 1° gen. 2009 (RU 2008 131; FF 1999 2759, 2000 4167, 2004 6103 6159).
-[^73]: Nuovo testo giusta il n. I dell’O dell’Ass. fed. del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3453 3470; FF 2002 715).
-[^74]: RS 836.2
-[^75]: RS 831.10
-[^76]: Nuovo testo giusta l’all. n. 2 della L del 24 mar. 2006 sugli assegni familiari, in vigore dal 1° gen. 2009 (RU 2008 131; FF 1999 2759, 2000 4167, 2004 6103 6159).
-[^77]: RS 830.1
-[^78]: Nuovo testo giusta l’all. n. 2 della L del 24 mar. 2006 sugli assegni familiari, in vigore dal 1° gen. 2009 (RU 2008 131; FF 1999 2759, 2000 4167, 2004 6103 6159).
-[^79]: Attualmente art. 49b.
+[^52]: Abrogato dal n. I della LF del 30 set. 2022, con effetto 1° lug. 2023 (RU 2023 192; FF 2022 393).
+[^53]: Nuovo testo giusta il n. II 27 della LF del 6 ott. 2006 (Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni), in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
+[^54]: Abrogato dal n. I della LF del 30 set. 2022, con effetto 1° lug. 2023 (RU 2023 192; FF 2022 393).
+[^55]: Nuovo testo giusta l’all. n. 15 della LF del 6 ott. 2000 sulla parte generale del diritto delle assicurazioni sociali, in vigore dal 1° gen. 2003 (RU 2002 3371; FF 1991 II 1766,1994V897).
+[^56]: RS 830.1
+[^57]: RS 831.10
+[^58]: Nuovo testo giusta l’all. n. 114 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^59]: RS 831.10
+[^60]: Introdotto dal n. I 11 della LF dell’8 ott. 1999 concernente l’Acc. tra la Confederazione Svizzera da una parte, e la CE ed i suoi Stati membri dall’altra, sulla libera circolazione delle persone, in vigore dal 1° giu. 2002 (RU 2002 701 722; FF 1999 5092).
+[^61]: Nuovo testo giusta l’all. n. 9 del DF del 17 giu. 2016 (estensione alla Croazia dell’Acc. sulla libera circolazione delle persone), in vigore dal 1° gen. 2017 (RU 2016 5233; FF 2016 1899).
+[^62]: RS 0.142.112.681
+[^63]: Regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio, del 29 aprile 2004, relativo al coordinamento dei sistemi di sicurezza sociale (RS 0.831.109.268.1).
+[^64]: Regolamento (CE) n. 987/2009 del Parlamento europeo e del Consiglio, del 16 settembre 2009, che stabilisce le modalità di applicazione del regolamento (CE) n. 883/2004 relativo al coordinamento dei sistemi di sicurezza sociale (RS 0.831.109.268.11).
+[^65]: Regolamento (CEE) n. 1408/71 del Consiglio, del 14 giugno 1971, relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera circolazione delle persone (RU 2004 121, 2008 4219 4273, 2009 4831) e della Convenzione AELS riveduta.
+[^66]: Regolamento (CEE) n. 574/72 del Consiglio, del 21 marzo 1972, che stabilisce le modalità di applicazione del regolamento (CEE) n. 1408/71 relativo all’applicazione dei regimi di sicurezza sociale ai lavoratori subordinati, ai lavoratori autonomi e ai loro familiari che si spostano all’interno della Comunità; nella versione in vigore dell’Accordo sulla libera circolazione delle persone (RU 2005 3909, 2008 4273, 2009 621 4845) e della Convenzione AELS riveduta.
+[^67]: RS 0.632.31
+[^68]: Originaria Sez. V.
+[^69]: Nuovo testo giusta l’all. n. 2 della L del 24 mar. 2006 sugli assegni familiari, in vigore dal 1° gen. 2009 (RU 2008 131; FF 1999 2759, 2000 4167, 2004 6103 6159).
+[^70]: Nuovo testo giusta il n. I dell’O dell’Ass. fed. del 21 giu. 2002, in vigore dal 1° gen. 2003 (RU 2002 3453 3470; FF 2002 715).
+[^71]: RS 836.2
+[^72]: RS 831.10
+[^73]: Nuovo testo giusta l’all. n. 2 della L del 24 mar. 2006 sugli assegni familiari, in vigore dal 1° gen. 2009 (RU 2008 131; FF 1999 2759, 2000 4167, 2004 6103 6159).
+[^74]: RS 830.1
+[^75]: Nuovo testo giusta l’all. n. 2 della L del 24 mar. 2006 sugli assegni familiari, in vigore dal 1° gen. 2009 (RU 2008 131; FF 1999 2759, 2000 4167, 2004 6103 6159).
+[^76]: Attualmente art. 49b.
+[^77]: Introdotto dal n. I della LF del 30 set. 2022, in vigore dal 1° lug. 2023 (RU 2023 192; FF 2022 393).
+[^78]: RU 1952 839
