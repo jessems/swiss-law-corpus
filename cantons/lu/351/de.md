@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "351"
 title: "Verordnung über die Luzerner Polizei"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/225068/de"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/230785/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10233"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 351
 Verordnung
 über die Luzerner Polizei *
 (PolV)
-vom 6. April 2004 (Stand 1. Januar 2023)
+vom 6. April 2004 (Stand 1. Juli 2023)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1 Absatz 3, 2 Absatz 3, 4sexies Absatz 3, 4septies Absatz 4, 4octies Absatz 3,
@@ -30,16 +30,14 @@ Zuständigkeit
 Zuständiges Departement gemäss dem Gesetz über die Luzerner Polizei vom 27. Januar 19984 ist das Justiz- und Sicherheitsdepartement.
 1
 
-Dieses ist auch für Begehren im Rahmen von Unterstützungseinsätzen gemäss den Artikeln 4 ff. des Konkordats über die Grundlagen der Polizei-Zusammenarbeit in der
-Zentralschweiz (Polizeikonkordat Zentralschweiz) vom 6. November 20095 zuständig.
-Bei Dringlichkeit trifft die Luzerner Polizei die unaufschiebbaren Massnahmen. *
+Dieses ist auch für Begehren im Rahmen von interkantonalen Unterstützungseinsätzen
+zuständig. Bei Dringlichkeit trifft die Luzerner Polizei die unaufschiebbaren Massnahmen. *
 2
 
 1
 2
 3
 4
-5
 
 *
 
@@ -47,7 +45,6 @@ SRL Nr. 350
 SRL Nr. 51
 SRL Nr. 352
 SRL Nr. 350. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-SRL Nr. 352
 Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
 
 G 2004 293
@@ -67,24 +64,24 @@ Gewässerschutz- und der Veterinärpolizei wahr.
 
 Die Luzerner Polizei ist zuständig für *
 a. * Massnahmen nach dem Bundesgesetz über Massnahmen zur Wahrung der inneren
-Sicherheit (BWIS) vom 21. März 19976; insbesondere beantragt sie beim zuständigen Bundesamt Ausreisebeschränkungen und Massnahmen zur Verhinderung
+Sicherheit (BWIS) vom 21. März 19975; insbesondere beantragt sie beim zuständigen Bundesamt Ausreisebeschränkungen und Massnahmen zur Verhinderung
 terroristischer Aktivitäten gemäss den Artikeln 23k–23q BWIS; für den Antrag
 auf Massnahmen gemäss den Artikeln 23k–23q BWIS spricht sie sich gegebenenfalls mit dem Amt für Migration und der Staatsanwaltschaft ab; für die elektronischen Überwachungen nach Artikel 23q BWIS kann sie mit der gemäss § 1 der
 Verordnung über den Vollzug zivilgerichtlicher Anordnungen der elektronischen
 Überwachung zum Schutz vor Gewalt, Drohungen oder Nachstellungen vom
-23. November 20217 zuständigen Dienststelle oder mit der von dieser beauftragten privaten Einrichtung und mit anderen Kantonen Leistungsvereinbarungen abschliessen oder im Einzelfall zusammenarbeiten,
+23. November 20216 zuständigen Dienststelle oder mit der von dieser beauftragten privaten Einrichtung und mit anderen Kantonen Leistungsvereinbarungen abschliessen oder im Einzelfall zusammenarbeiten,
 b.
 Bewilligungen nach Artikel 3a Absatz 1 und Massnahmen nach den Artikeln 3a
 Absätze 2–4, 3b und 4–9 sowie Meldungen nach Artikel 13 Absatz 3 des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom
-15. November 2007/2. Februar 20128.
+15. November 2007/2. Februar 20127.
 3
-Die in Anwendung des BWIS und des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen erlassenen Verfügungen können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 19729 angefochten werden. Vorbehalten bleiben besondere Bestimmungen über die Anfechtbarkeit im BWIS,
+Die in Anwendung des BWIS und des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen erlassenen Verfügungen können nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 19728 angefochten werden. Vorbehalten bleiben besondere Bestimmungen über die Anfechtbarkeit im BWIS,
 im Konkordat oder im Gesetz über die Luzerner Polizei. *
 2
 
 Die Luzerner Polizei nimmt die Aufgaben gemäss der Interkantonalen Vereinbarung
 über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von
-Gewaltdelikten (ViCLAS-Konkordat) vom 2. April 200910 wahr, soweit diese Aufgaben
+Gewaltdelikten (ViCLAS-Konkordat) vom 2. April 20099 wahr, soweit diese Aufgaben
 nicht anderen Behörden zugewiesen sind. Sie führt insbesondere die ViCLAS-Aussenstelle Zentralschweiz. *
 4
 
@@ -92,15 +89,15 @@ nicht anderen Behörden zugewiesen sind. Sie führt insbesondere die ViCLAS-Auss
 
 …*
 
-Die Luzerner Polizei ist die kantonale Vollzugsbehörde im Sinn von Artikel 9 des Bundesgesetzes über den Nachrichtendienst (NDG) vom 25. September 2015 11. *
+Die Luzerner Polizei ist die kantonale Vollzugsbehörde im Sinn von Artikel 9 des Bundesgesetzes über den Nachrichtendienst (NDG) vom 25. September 2015 10. *
 6
 
+5
 6
 7
 8
 9
 10
-11
 
 SR 120
 SRL Nr. 203a
@@ -114,7 +111,7 @@ Nr. 351
 3
 
 Das Polizeikommando kann die Überwachung des Post- und Fernmeldeverkehrs anordnen, um eine verurteilte Person zu finden (Art. 36 und 37 Bundesgesetz betreffend
-die Überwachung des Post- und Fernmeldeverkehrs vom 18. März 201612). Die Anordnung bedarf der Genehmigung des Zwangsmassnahmengerichtes. *
+die Überwachung des Post- und Fernmeldeverkehrs vom 18. März 201611). Die Anordnung bedarf der Genehmigung des Zwangsmassnahmengerichtes. *
 7
 
 § 2a *
@@ -169,7 +166,7 @@ Identifikationsnummer in Ausweispapieren,
 Heimat- und Geburtsort sowie Nationalität,
 2
 
-12
+11
 
 SR 780.1
 
@@ -192,7 +189,7 @@ d.
 Angaben zu analogen und digitalen Spuren,
 e.
 Prozesskontrollnummern gemäss Artikel 8 Absatz 3 des Bundesgesetzes über die
-Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen (DNA-Profil-Gesetz) vom 20. Juni 200313,
+Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen (DNA-Profil-Gesetz) vom 20. Juni 200312,
 f.
 Angaben zu geschädigten natürlichen und juristischen Personen, wie:
 1.
@@ -247,7 +244,7 @@ g.
 Dienstpläne der Polizeikorps.
 1
 
-13
+12
 
 SR 363
 
@@ -326,7 +323,7 @@ Angehörigen der Luzerner Polizei vorbehalten.
 § 4
 
 Aufnahmebedingungen Polizeikorps
-In das Korps der Luzerner Polizei kann aufgenommen werden, wer
+In das Korps der Luzerner Polizei kann als Polizist oder Polizistin aufgenommen werden, wer *
 a.
 das Schweizer Bürgerrecht besitzt und
 b. * in der Regel die Interkantonale Polizeischule Hitzkirch mit Erfolg absolviert hat.
@@ -362,20 +359,16 @@ Der Kanton gibt den Angehörigen der Polizei die Uniform und die gesamte Ausrüs
 leihweise ab.
 1
 
+Nr. 351
+
+7
+
 § 7
 
 Besoldung
 Die Besoldung richtet sich nach den Bestimmungen der Besoldungsverordnung für das
-Staatspersonal vom 24. September 200214.
+Staatspersonal vom 24. September 200213.
 1
-
-14
-
-SRL Nr. 73a
-
-Nr. 351
-
-7
 
 3 Organisation
 § 8*
@@ -386,8 +379,8 @@ a. * …
 b.
 Kriminalpolizei,
 c. * Sicherheits- und Verkehrspolizei,
-d. * Technik und Logistik,
-e. * Stab,
+d. * Kommandoabteilung,
+e. * Finanzen und Controlling,
 f. * Human Resources Management,
 g. * Planung und Einsatz,
 h. * Verwaltungspolizei.
@@ -420,24 +413,35 @@ c. * Polizeiregion Emmen mit folgenden Postenkreisen und zugeteilten Gemeinden
 und Gemeindeteilen:
 1.
 Reussbühl: Ortsteil Littau von Luzern
+1
+
+13
+
+SRL Nr. 73a
+
+8
+
+d. *
+
+e.
+
+f.
+
+g.
+
+h.
+
+Nr. 351
 2.
 Emmenbrücke: Emmen
 3. * Rothenburg: Rothenburg
-d. * Polizeiregion Kriens-Horw mit folgenden Postenkreisen und zugeteilten Gemeinden:
+Polizeiregion Kriens-Horw mit folgenden Postenkreisen und zugeteilten Gemeinden:
 1.
 Horw: Horw
 2.
 Kriens: Kriens
 3.
 Malters: Malters, Schwarzenberg
-1
-
-8
-
-Nr. 351
-
-e.
-
 Polizeiregion Hochdorf mit folgenden Postenkreisen und zugeteilten Gemeinden:
 1. * Hochdorf: Hochdorf, Ballwil, Hohenrain, Römerswil
 2. * Eschenbach: Eschenbach, Inwil, Rain
@@ -454,12 +458,12 @@ Triengen: Triengen, Büron, Schlierbach
 Dagmersellen: Dagmersellen, Altishofen
 6. * Reiden: Reiden, Wikon
 Polizeiregion Willisau mit folgenden Postenkreisen und zugeteilten Gemeinden:
-1. * Willisau: Willisau, Hergiswil, Menznau
+1. * Willisau: Willisau, Altbüron, Fischbach, Grossdietwil, Hergiswil, Luthern,
+Menznau, Ufhusen, Zell
 2.
 Pfaffnau: Pfaffnau, Roggliswil
 3. * Schötz: Schötz, Alberswil, Egolzwil, Ettiswil, Nebikon, Wauwil
-4.
-Zell: Zell, Altbüron, Fischbach, Grossdietwil, Luthern, Ufhusen
+4. * …
 5.
 Ruswil: Ruswil, Buttisholz, Grosswangen
 6. * Wolhusen: Wolhusen, Werthenstein
@@ -471,12 +475,6 @@ Entlebuch: Entlebuch, Doppleschwand, Hasle, Romoos
 3. * Escholzmatt: Escholzmatt-Marbach
 4.
 Sörenberg: Flühli
-
-f.
-
-g.
-
-h.
 
 4 Dienstgrade
 § 10
@@ -491,6 +489,12 @@ a.
 Anwärter
 b.
 Polizist
+2
+
+Nr. 351
+
+9
+
 c.
 Gefreiter
 d.
@@ -507,12 +511,6 @@ i.
 Adjutant
 k.
 Leutnant
-2
-
-Nr. 351
-
-9
-
 l.
 Oberleutnant
 m. Hauptmann
@@ -577,7 +575,7 @@ Nr. 351
 
 Einvernahme von Zeuginnen und Zeugen
 Das Polizeikommando bezeichnet die Polizeiangehörigen, die berechtigt sind, im Auftrag der Staatsanwaltschaft Zeuginnen und Zeugen einzuvernehmen (Art. 142 Abs. 2
-Schweizerische Strafprozessordnung vom 5. Oktober 200715; StPO).
+Schweizerische Strafprozessordnung vom 5. Oktober 200714; StPO).
 1
 
 § 13a *
@@ -603,18 +601,18 @@ unaufgefordert innert zehn Tagen zu melden.
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 a.
-Verordnung zum Gesetz über die Kantonspolizei vom 3. Juli 199816,
+Verordnung zum Gesetz über die Kantonspolizei vom 3. Juli 199815,
 b.
 Verordnung über die Gemeindebeiträge gemäss § 23 Absatz 2b des Gesetzes über
-die Kantonspolizei vom 16. Dezember 200317.
+die Kantonspolizei vom 16. Dezember 200316.
 1
 
 § 16
 1
 
+14
 15
 16
-17
 
 Inkrafttreten
 Die Verordnung tritt am 1. Mai 2004 in Kraft. Sie ist zu veröffentlichen.
@@ -636,6 +634,7 @@ Ingress
 Ingress
 §1
 § 1 Abs. 2
+§ 1 Abs. 2
 §2
 § 2 Abs. 2
 § 2 Abs. 2, a.
@@ -652,6 +651,7 @@ Ingress
 § 3c
 § 3d
 § 3e
+§ 4 Abs. 1
 § 4 Abs. 1, b.
 § 4 Abs. 2
 §5
@@ -661,6 +661,8 @@ Ingress
 § 8 Abs. 1, a.
 § 8 Abs. 1, c.
 § 8 Abs. 1, d.
+§ 8 Abs. 1, d.
+§ 8 Abs. 1, e.
 § 8 Abs. 1, e.
 § 8 Abs. 1, f.
 § 8 Abs. 1, f.
@@ -685,10 +687,6 @@ Ingress
 § 9 Abs. 1, e., 3.
 § 9 Abs. 1, f., 2.
 § 9 Abs. 1, f., 6.
-§ 9 Abs. 1, g., 1.
-§ 9 Abs. 1, g., 3.
-§ 9 Abs. 1, g., 3.
-§ 9 Abs. 1, g., 6.
 
 Beschlussdatum
 06.04.2004
@@ -698,6 +696,7 @@ Beschlussdatum
 06.12.2022
 20.11.2007
 21.01.2011
+25.04.2023
 11.06.2004
 22.01.2013
 05.07.2022
@@ -714,6 +713,7 @@ Beschlussdatum
 06.12.2022
 06.12.2022
 06.12.2022
+25.04.2023
 20.11.2007
 27.11.2018
 20.11.2007
@@ -723,7 +723,9 @@ Beschlussdatum
 27.11.2018
 22.03.2016
 22.03.2016
+25.04.2023
 22.03.2016
+25.04.2023
 14.03.2017
 27.11.2018
 27.11.2018
@@ -747,10 +749,6 @@ Beschlussdatum
 09.12.2020
 04.12.2012
 09.12.2008
-09.12.2020
-04.12.2012
-20.08.2019
-13.12.2005
 
 Inkrafttreten
 01.05.2004
@@ -760,6 +758,7 @@ Inkrafttreten
 01.01.2023
 01.01.2008
 01.02.2011
+01.07.2023
 01.07.2004
 10.01.2013
 01.06.2022
@@ -776,6 +775,7 @@ Inkrafttreten
 01.01.2023
 01.01.2023
 01.01.2023
+01.07.2023
 01.01.2008
 01.01.2019
 01.01.2008
@@ -785,7 +785,9 @@ Inkrafttreten
 01.01.2019
 01.06.2016
 01.06.2016
+01.07.2023
 01.06.2016
+01.07.2023
 01.05.2017
 01.01.2019
 01.01.2019
@@ -809,10 +811,6 @@ Inkrafttreten
 01.01.2021
 01.01.2013
 01.01.2009
-01.01.2021
-01.01.2013
-01.01.2020
-01.01.2006
 
 Änderung
 Erstfassung
@@ -825,6 +823,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 eingefügt
@@ -844,7 +843,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -871,10 +873,6 @@ geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
 
 Fundstelle G
 G 2004 293
@@ -884,6 +882,7 @@ G 2018-051
 G 2022-081
 G 2007 378
 G 2011 47
+G 2023-040
 G 2004 331
 G 2013 34
 G 2022-037
@@ -900,6 +899,7 @@ G 2022-081
 G 2022-081
 G 2022-081
 G 2022-081
+G 2023-040
 G 2007 378
 G 2018-097
 G 2007 378
@@ -909,7 +909,9 @@ G 2016 69
 G 2018-097
 G 2016 69
 G 2016 69
+G 2023-040
 G 2016 69
+G 2023-040
 G 2017-050
 G 2018-097
 G 2018-097
@@ -933,13 +935,15 @@ G 2008 476
 G 2020-099
 G 2012 349
 G 2008 476
-G 2020-099
-G 2012 349
-G 2019-036
-G 2005 501
 
 12
 Element
+§ 9 Abs. 1, g., 1.
+§ 9 Abs. 1, g., 1.
+§ 9 Abs. 1, g., 3.
+§ 9 Abs. 1, g., 3.
+§ 9 Abs. 1, g., 4.
+§ 9 Abs. 1, g., 6.
 § 9 Abs. 1, h., 3.
 Titel 5
 § 13
@@ -947,12 +951,24 @@ Titel 5
 
 Nr. 351
 Beschlussdatum
+09.12.2020
+25.04.2023
+04.12.2012
+20.08.2019
+25.04.2023
+13.12.2005
 04.12.2012
 14.12.2010
 14.12.2010
 14.12.2010
 
 Inkrafttreten
+01.01.2021
+01.07.2023
+01.01.2013
+01.01.2020
+01.07.2023
+01.01.2006
 01.01.2013
 01.01.2011
 01.01.2011
@@ -960,11 +976,23 @@ Inkrafttreten
 
 Änderung
 geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
 
 Fundstelle G
+G 2020-099
+G 2023-040
+G 2012 349
+G 2019-036
+G 2023-040
+G 2005 501
 G 2012 349
 G 2010 358
 G 2010 358
@@ -1291,6 +1319,12 @@ Beschlussdatum
 06.12.2022
 06.12.2022
 06.12.2022
+25.04.2023
+25.04.2023
+25.04.2023
+25.04.2023
+25.04.2023
+25.04.2023
 
 Nr. 351
 Inkrafttreten
@@ -1298,21 +1332,45 @@ Inkrafttreten
 01.01.2023
 01.01.2023
 01.01.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
 
 Element
 § 3b
 § 3c
 § 3d
 § 3e
+§ 1 Abs. 2
+§ 4 Abs. 1
+§ 8 Abs. 1, d.
+§ 8 Abs. 1, e.
+§ 9 Abs. 1, g., 1.
+§ 9 Abs. 1, g., 4.
 
 Änderung
 eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
 
 Fundstelle G
 G 2022-081
 G 2022-081
 G 2022-081
 G 2022-081
+G 2023-040
+G 2023-040
+G 2023-040
+G 2023-040
+G 2023-040
+G 2023-040
