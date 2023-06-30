@@ -3,17 +3,19 @@ jurisdiction: "VS"
 number: "160.5"
 title: "Gesetz über die Unvereinbarkeiten"
 lang: "de"
-version: "2023-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/160.5/versions/3209/show_as_json"
+version: "2023-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/160.5/versions/3225/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18703"
 format: "lexwork"
 ---
 
 160.5
 
-Gesetz<br>über die Unvereinbarkeiten
+Gesetz<br>über die Unvereinbarkeiten \*
 
-vom 11.02.1998 (Stand 01.01.2023)
+(GU)
+
+vom 11.02.1998 (Stand 01.07.2023)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -98,7 +100,7 @@ verordnet:
 
 ###### Art. 9a \* Kindes- und Erwachsenenschutzbehörde
 
-<sup>1</sup> Mit Ausnahme der Mitglieder der Ur- und Burgerversammlungen können nicht Mitglieder oder Stellvertreter der Kindes- und Erwachsenenschutzbehörde oder Schreiber der Behörde sein:
+<sup>1</sup> Mit Ausnahme der Mitglieder der Ur- und Burgerversammlungen können nicht Mitglieder oder Stellvertreter der Kindes- und Erwachsenenschutzbehörde sein: \*
 
 - a) die Mitglieder der Legislativ-, Exekutiv-, Verwaltungs- und Gerichtsbehörden auf Gemeinde-, Burger-, Kantons- und Bundesebene;
 - b) die Beamten und Angestellten der Einwohner- und Burgergemeinden.
@@ -157,7 +159,8 @@ verordnet:
 
 - a) die Mitglieder des Gemeinderates;
 - b) der Richter und der Vizerichter;
-- c) die Beamten und Angestellten der Gemeinde und ihrer Anstalten.
+- c) \* die Beamten und Angestellten der Einwohnergemeinde;
+- d) \* das Personal von juristischen Personen, die von der Einwohnergemeinde gegründet wurden oder an denen diese mehrheitsbeteiligt (50 % und mehr) ist, sowie jenes von Gemeindeverbänden, in denen die Einwohnergemeinde Mitglied ist (Art. 116 ff. GemG).
 
 ###### Art. 18 Gemeinderat
 
@@ -165,7 +168,8 @@ verordnet:
 
 - a) die Mitglieder des Burgerrates und des Generalrates;
 - b) der Richter und der Vizerichter;
-- c) die Beamten und Angestellten der Gemeinde und ihrer Anstalten.
+- c) \* die Beamten und Angestellten der Einwohnergemeinde;
+- d) \* das Personal von juristischen Personen, die von der Einwohnergemeinde gegründet wurden oder an denen diese mehrheitsbeteiligt (50 % und mehr) ist, sowie jenes von Gemeindeverbänden, in denen die Einwohnergemeinde Mitglied ist (Art. 116 ff. GemG).
 
 ###### Art. 19 Burgerrat
 
@@ -173,7 +177,8 @@ verordnet:
 
 - a) die Mitglieder des Gemeinde- und Generalrates;
 - b) der Richter und der Vizerichter;
-- c) die Beamten und Angestellten der Burgergemeinde und ihrer Anstalten.
+- c) \* die Beamten und Angestellten der Burgergemeinde;
+- d) \* das Personal von juristischen Personen, die von der Burgergemeinde gegründet wurden oder an denen diese mehrheitsbeteiligt (50 % und mehr) ist, sowie jenes von Gemeindeverbänden, in denen die Burgergemeinde Mitglied ist (Art. 116 ff. GemG).
 
 ###### Art. 20 Richter und Vizerichter
 
@@ -234,6 +239,12 @@ verordnet:
 
 <sup>2</sup> Der Staatsrat setzt das Inkrafttreten dieses Gesetzes gleichzeitig mit jenem des Artikels 90 der Kantonsverfassung fest.
 
+# T1 Übergangsbestimmung der Änderung vom 17. November 2022 \*
+
+###### Art. T1-1 \*
+
+<sup>1</sup> Die in der Gesetzesrevision vorgesehenen Unvereinbarkeiten (Art. 17 bis 19) gelten nicht für die Mitglieder der Gemeindebehörden der laufenden Legislaturperiode (2021–2024).
+
 CSW RO/AGS 1998 f 21, 338 | d 22, 366
 
 # Änderungstabelle - Nach Beschluss
@@ -253,12 +264,23 @@ CSW RO/AGS 1998 f 21, 338 | d 22, 366
 | 17.12.2020 | 01.01.2023 | Art. 9a | eingefügt | RO/AGS 2021-123, 2021-124 |
 | 17.12.2020 | 01.01.2023 | Art. 12 Abs. 1 | geändert | RO/AGS 2021-123, 2021-124 |
 | 11.03.2022 | 01.01.2023 | Art. 9 Abs. 1 | geändert | RO/AGS 2022-102 |
+| 17.11.2022 | 01.07.2023 | Erlasstitel | geändert | RO/AGS 2023-079 |
+| 17.11.2022 | 01.07.2023 | Art. 9a Abs. 1 | geändert | RO/AGS 2023-079 |
+| 17.11.2022 | 01.07.2023 | Art. 17 Abs. 1, c) | geändert | RO/AGS 2023-079 |
+| 17.11.2022 | 01.07.2023 | Art. 17 Abs. 1, d) | eingefügt | RO/AGS 2023-079 |
+| 17.11.2022 | 01.07.2023 | Art. 18 Abs. 1, c) | geändert | RO/AGS 2023-079 |
+| 17.11.2022 | 01.07.2023 | Art. 18 Abs. 1, d) | eingefügt | RO/AGS 2023-079 |
+| 17.11.2022 | 01.07.2023 | Art. 19 Abs. 1, c) | geändert | RO/AGS 2023-079 |
+| 17.11.2022 | 01.07.2023 | Art. 19 Abs. 1, d) | eingefügt | RO/AGS 2023-079 |
+| 17.11.2022 | 01.07.2023 | Titel T1 | eingefügt | RO/AGS 2023-079 |
+| 17.11.2022 | 01.07.2023 | Art. T1-1 | eingefügt | RO/AGS 2023-079 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 11.02.1998 | 01.07.1998 | Erstfassung | RO/AGS 1998 f 21, 338 \| d 22, 366 |
+| Erlasstitel | 17.11.2022 | 01.07.2023 | geändert | RO/AGS 2023-079 |
 | Art. 5 | 11.09.2014 | 01.07.2016 | totalrevidiert | BO/Abl. 40/2014, 27/2016 |
 | Art. 7 Abs. 1, b) | 11.09.2014 | 01.07.2016 | geändert | BO/Abl. 40/2014, 27/2016 |
 | Art. 7 Abs. 1, c) | 11.09.2014 | 01.07.2016 | geändert | BO/Abl. 40/2014, 27/2016 |
@@ -270,4 +292,13 @@ CSW RO/AGS 1998 f 21, 338 | d 22, 366
 | Art. 9 Abs. 1, e) | 13.09.2019 | 01.01.2021 | geändert | RO/AGS 2020-054 |
 | Art. 9 Abs. 1, f) | 13.09.2019 | 01.01.2021 | eingefügt | RO/AGS 2020-054 |
 | Art. 9a | 17.12.2020 | 01.01.2023 | eingefügt | RO/AGS 2021-123, 2021-124 |
+| Art. 9a Abs. 1 | 17.11.2022 | 01.07.2023 | geändert | RO/AGS 2023-079 |
 | Art. 12 Abs. 1 | 17.12.2020 | 01.01.2023 | geändert | RO/AGS 2021-123, 2021-124 |
+| Art. 17 Abs. 1, c) | 17.11.2022 | 01.07.2023 | geändert | RO/AGS 2023-079 |
+| Art. 17 Abs. 1, d) | 17.11.2022 | 01.07.2023 | eingefügt | RO/AGS 2023-079 |
+| Art. 18 Abs. 1, c) | 17.11.2022 | 01.07.2023 | geändert | RO/AGS 2023-079 |
+| Art. 18 Abs. 1, d) | 17.11.2022 | 01.07.2023 | eingefügt | RO/AGS 2023-079 |
+| Art. 19 Abs. 1, c) | 17.11.2022 | 01.07.2023 | geändert | RO/AGS 2023-079 |
+| Art. 19 Abs. 1, d) | 17.11.2022 | 01.07.2023 | eingefügt | RO/AGS 2023-079 |
+| Titel T1 | 17.11.2022 | 01.07.2023 | eingefügt | RO/AGS 2023-079 |
+| Art. T1-1 | 17.11.2022 | 01.07.2023 | eingefügt | RO/AGS 2023-079 |

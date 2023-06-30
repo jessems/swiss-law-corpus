@@ -3,17 +3,19 @@ jurisdiction: "VS"
 number: "160.5"
 title: "Gesetz über die Unvereinbarkeiten"
 lang: "fr"
-version: "2023-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/160.5/versions/3209/show_as_json"
+version: "2023-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/160.5/versions/3225/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18703"
 format: "lexwork"
 ---
 
 160.5
 
-Loi<br>sur les incompatibilités
+Loi<br>sur les incompatibilités \*
 
-du 11.02.1998 (état 01.01.2023)
+(LI)
+
+du 11.02.1998 (état 01.07.2023)
 
 Le Grand Conseil du canton du Valais
 
@@ -98,7 +100,7 @@ ordonne:
 
 ###### Art. 9a \* Autorité de protection de l'enfant et de l'adulte
 
-<sup>1</sup> A l'exception des membres des assemblées primaires et bourgeoisiales, ne peuvent être membres ou suppléants de l'autorité de protection de l'enfant et de l'adulte ou greffiers de l'autorité:
+<sup>1</sup> A l'exception des membres des assemblées primaires et bourgeoisiales, ne peuvent être membres ou suppléants de l'autorité de protection de l'enfant et de l'adulte: \*
 
 - a) les membres des autorités législatives, exécutives, administratives et judiciaires communales, bourgeoisiales, cantonales et fédérales;
 - b) les fonctionnaires et employés des communes municipales et bourgeoisiales.
@@ -157,7 +159,8 @@ ordonne:
 
 - a) les membres du conseil municipal;
 - b) le juge et le vice-juge;
-- c) les fonctionnaires et employés de la commune municipale et de ses établissements.
+- c) \* les fonctionnaires et employés de la commune municipale;
+- d) \* le personnel des personnes morales constituées par la commune municipale ou dans lesquelles celle-ci possède une participation majoritaire (50 % et plus) ainsi que des associations de communes dont la commune municipale est membre (art. 116 ss LCo).
 
 ###### Art. 18 Conseil municipal
 
@@ -165,7 +168,8 @@ ordonne:
 
 - a) les membres du conseil bourgeoisial et du conseil général;
 - b) le juge et le vice-juge;
-- c) les fonctionnaires et employés de la commune municipale et de ses établissements.
+- c) \* les fonctionnaires et employés de la commune municipale;
+- d) \* le personnel des personnes morales constituées par la commune municipale ou dans lesquelles celle-ci possède une participation majoritaire (50 % et plus) ainsi que des associations de communes dont la commune municipale est membre (art. 116 ss LCo).
 
 ###### Art. 19 Conseil bourgeoisial
 
@@ -173,7 +177,8 @@ ordonne:
 
 - a) les membres du conseil municipal et du conseil général;
 - b) le juge et le vice-juge;
-- c) les fonctionnaires et employés de la commune bourgeoisiale et de ses établissements.
+- c) \* les fonctionnaires et employés de la commune bourgeoisiale;
+- d) \* le personnel des personnes morales constituées par la commune bourgeoisiale ou dans lesquelles celle-ci possède une participation majoritaire (50 % et plus) ainsi que des associations de communes dont la commune bourgeoisiale est membre (art. 116 ss LCo).
 
 ###### Art. 20 Juges et vice-juges
 
@@ -234,6 +239,12 @@ ordonne:
 
 <sup>2</sup> Le Conseil d'Etat fixe l'entrée en vigueur de la présente loi en même temps que celle de l'article 90 de la Constitution cantonale.
 
+# T1 Disposition transitoire de la modification du 17 novembre 2022 \*
+
+###### Art. T1-1 \*
+
+<sup>1</sup> Les incompatibilités prévues par la modification de la loi (art. 17 à 19) ne s’appliquent pas aux membres des autorités communales pour la législature en cours (2021–2024).
+
 RCV RO/AGS 1998 f 21, 338 | d 22, 366
 
 # Tableau des modifications par date de décision
@@ -253,12 +264,23 @@ RCV RO/AGS 1998 f 21, 338 | d 22, 366
 | 17.12.2020 | 01.01.2023 | Art. 9a | introduit | RO/AGS 2021-123, 2021-124 |
 | 17.12.2020 | 01.01.2023 | Art. 12 al. 1 | modifié | RO/AGS 2021-123, 2021-124 |
 | 11.03.2022 | 01.01.2023 | Art. 9 al. 1 | modifié | RO/AGS 2022-102 |
+| 17.11.2022 | 01.07.2023 | Titre de l'acte législatif | modifié | RO/AGS 2023-079 |
+| 17.11.2022 | 01.07.2023 | Art. 9a al. 1 | modifié | RO/AGS 2023-079 |
+| 17.11.2022 | 01.07.2023 | Art. 17 al. 1, c) | modifié | RO/AGS 2023-079 |
+| 17.11.2022 | 01.07.2023 | Art. 17 al. 1, d) | introduit | RO/AGS 2023-079 |
+| 17.11.2022 | 01.07.2023 | Art. 18 al. 1, c) | modifié | RO/AGS 2023-079 |
+| 17.11.2022 | 01.07.2023 | Art. 18 al. 1, d) | introduit | RO/AGS 2023-079 |
+| 17.11.2022 | 01.07.2023 | Art. 19 al. 1, c) | modifié | RO/AGS 2023-079 |
+| 17.11.2022 | 01.07.2023 | Art. 19 al. 1, d) | introduit | RO/AGS 2023-079 |
+| 17.11.2022 | 01.07.2023 | Titre T1 | introduit | RO/AGS 2023-079 |
+| 17.11.2022 | 01.07.2023 | Art. T1-1 | introduit | RO/AGS 2023-079 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 11.02.1998 | 01.07.1998 | première version | RO/AGS 1998 f 21, 338 \| d 22, 366 |
+| Titre de l'acte législatif | 17.11.2022 | 01.07.2023 | modifié | RO/AGS 2023-079 |
 | Art. 5 | 11.09.2014 | 01.07.2016 | révisé totalement | BO/Abl. 40/2014, 27/2016 |
 | Art. 7 al. 1, b) | 11.09.2014 | 01.07.2016 | modifié | BO/Abl. 40/2014, 27/2016 |
 | Art. 7 al. 1, c) | 11.09.2014 | 01.07.2016 | modifié | BO/Abl. 40/2014, 27/2016 |
@@ -270,4 +292,13 @@ RCV RO/AGS 1998 f 21, 338 | d 22, 366
 | Art. 9 al. 1, e) | 13.09.2019 | 01.01.2021 | modifié | RO/AGS 2020-054 |
 | Art. 9 al. 1, f) | 13.09.2019 | 01.01.2021 | introduit | RO/AGS 2020-054 |
 | Art. 9a | 17.12.2020 | 01.01.2023 | introduit | RO/AGS 2021-123, 2021-124 |
+| Art. 9a al. 1 | 17.11.2022 | 01.07.2023 | modifié | RO/AGS 2023-079 |
 | Art. 12 al. 1 | 17.12.2020 | 01.01.2023 | modifié | RO/AGS 2021-123, 2021-124 |
+| Art. 17 al. 1, c) | 17.11.2022 | 01.07.2023 | modifié | RO/AGS 2023-079 |
+| Art. 17 al. 1, d) | 17.11.2022 | 01.07.2023 | introduit | RO/AGS 2023-079 |
+| Art. 18 al. 1, c) | 17.11.2022 | 01.07.2023 | modifié | RO/AGS 2023-079 |
+| Art. 18 al. 1, d) | 17.11.2022 | 01.07.2023 | introduit | RO/AGS 2023-079 |
+| Art. 19 al. 1, c) | 17.11.2022 | 01.07.2023 | modifié | RO/AGS 2023-079 |
+| Art. 19 al. 1, d) | 17.11.2022 | 01.07.2023 | introduit | RO/AGS 2023-079 |
+| Titre T1 | 17.11.2022 | 01.07.2023 | introduit | RO/AGS 2023-079 |
+| Art. T1-1 | 17.11.2022 | 01.07.2023 | introduit | RO/AGS 2023-079 |
