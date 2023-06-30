@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "172.215.1.1"
 title: "ARRÊTÉ sur la composition des départements et les noms des services de l'administration"
 lang: "fr"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224520/fr"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/248930/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22358"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2023 (Actuelle)
-Document généré le : 01.01.2023
+Entrée en vigueur dès le 01.07.2023 jusqu'au 31.12.2024 (Actuelle)
+Document généré le : 24.12.2024
 
 ARRÊTÉ
 172.215.1.1
@@ -25,6 +25,9 @@ arrête
 [A] Règlement du 06.07.2022 sur les départements de l'administration (BLV 172.215.1)
 
 Art. 1
+
+2
+
 1 Le Département des institutions, du territoire et du sport comprend les services suivants :
 
 a.
@@ -45,14 +48,14 @@ Service de l'éducation physique et du sport.
 
 2 La Chancellerie d'Etat est rattachée administrativement à ce département.
 3 Le Ministère public est administrativement rattaché à ce département.
-4 Ce département comprend les entités stratégiques suivantes : l'Office des affaires extérieures, l'Unité
-
-du Plan climat et le Bureau de la durabilité.
+4 Ce département comprend l'entité stratégique suivante : l'Office des affaires extérieures.
 
 Art. 2
 1 Le Département de l'enseignement et de la formation professionnelle comprend les services suivants
 
 :
+
+2
 
 a.
 
@@ -65,6 +68,8 @@ Direction générale de l'enseignement obligatoire et de la pédagogie spéciali
 c.
 
 Direction générale de l'enseignement postobligatoire.
+
+Modifié par le arrêté du 21.06.2023 entré en vigueur le 01.07.2023
 
 1
 
@@ -196,6 +201,9 @@ Direction générale des ressources humaines.
 et l'Unité de conseil et d'appui en management des organisations.
 
 Art. 7
+
+2
+
 1 Le Département des finances et de l'agriculture comprend les services suivants :
 
 a.
@@ -214,7 +222,9 @@ d.
 
 Direction générale de l'agriculture, de la viticulture et des affaires vétérinaires.
 
-2 Ce département comprend l'entité stratégique suivante : Statistique Vaud.
+2 Ce département comprend les entités stratégiques suivantes : Statistique Vaud et l'Office cantonal de
+
+la durabilité et du climat.
 
 Art. 8
 1 L'arrêté du 19 décembre
@@ -228,7 +238,9 @@ Art. 9
 2022.
 
 1
+2
 
 Modifié par le arrêté du 21.12.2022 entré en vigueur le 01.01.2023
+Modifié par le arrêté du 21.06.2023 entré en vigueur le 01.07.2023
 
 3
