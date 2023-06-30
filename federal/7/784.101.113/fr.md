@@ -4,8 +4,8 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Ordonnance de l'OFCOM du 9 décembre 1997 sur les services de télécommunication et les ressources d'adressage"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20230101-fr-xml-3.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20230701-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance de l’OFCOM<br>sur les services de télécommunication et <br>les ressources d’adressage[^1]
 
-du 9 décembre 1997 (État le 1<sup>er</sup> janvier 2023)
+du 9 décembre 1997 (État le 1<sup>er</sup> juillet 2023)
 
 L’Office fédéral de la communication (OFCOM),
 
@@ -41,7 +41,7 @@ Annexe 1
 
 - 1. Prescriptions techniques et administratives concernant la gestion et la mise à disposition des données d’annuaire des fournisseurs du service téléphonique public (7<sup>e</sup> édition)
 - 2. Prescriptions techniques et administratives concernant la qualité du service universel (9<sup>e</sup> édition)
-- 3. Prescriptions techniques et administratives concernant l’acheminement et la localisation des appels d’urgence (16<sup>e</sup> édition)
+- 3. Prescriptions techniques et administratives concernant l’acheminement et la localisation des appels d’urgence (17<sup>e</sup> édition)
 - 4. Prescriptions techniques et administratives concernant les interfaces de réseaux et de services de télécommunication (7<sup>e</sup> édition)
 - 5. …
 - 6. Prescriptions techniques et administratives concernant les caractéristiques d’interface du service universel (7<sup>e</sup> édition)
@@ -81,5 +81,5 @@ Annexe 2
 [^4]: RS 784.104
 [^5]: RS 784.104.2
 [^6]: Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 12 déc. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 19).
-[^7]: Le texte des prescriptions no1 à 4, 6, 7, 9 à 11 n’est pas publié au RO. Commmande: Office fédéral de la communication, rue de l’Avenir 44, case postale, 2501 Bienne; téléchargement: www.ofcom.admin.ch > L’OFCOM > Bases légales > Pratique en matière d’exécution > Télécommunication. Le contenu des prescriptions techniques et administratives no 8, 12 et 13 est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/740 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^7]: Le texte des prescriptions no 1, 2, 4, 6, 7, 9 à 11 n’est pas publié au RO. Commmande: Office fédéral de la communication, rue de l’Avenir 44, case postale, 2501 Bienne; téléchargement: www.ofcom.admin.ch > L’OFCOM > Bases légales > Pratique en matière d’exécution > Télécommunication. Le contenu des prescriptions techniques et administratives no 8, 12 et 13 est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2022/740 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi. Le contenu des prescriptions techniques et administratives no 3 est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/39 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^8]: Le texte de ces plans et prescriptions n’est pas publié au RO. Il peut être obtenu auprès de l’Office fédéral de la communication, rue de l’Avenir 44, case postale, 2501 Bienne ou téléchargé à l’adresse www.ofcom.admin.ch > L’OFCOM > Bases légales > Pratique en matière d’exécution > Télécommunication.
