@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/506_506_506"
 title: "Bundesgesetz vom 20. Juni 1986 über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz, JSG)"
 short: "JSG"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/506_506_506/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1988-506_506_506-20220101-de-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/506_506_506/20230701/de/xml/fedlex-data-admin-ch-eli-cc-1988-506_506_506-20230701-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über die Jagd und den Schutz <br>wildlebender Säugetiere und 
 
 (Jagdgesetz, JSG)
 
-vom 20. Juni 1986 (Stand am 1. Januar 2022)
+vom 20. Juni 1986 (Stand am 1. Juli 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -274,10 +274,12 @@ Artikel 6 des Bundesgesetzes vom 22. März 1974[^19] über das Verwaltungsstrafr
 
 <sup>1</sup>
 
-Die Jagdberechtigung wird vom Richter für mindestens ein Jahr und höchstens zehn Jahre entzogen, wenn der Träger der Berechtigung:
+Die Jagdberechtigung kann vom Gericht für mindestens ein Jahr und höchstens zehn Jahre entzogen werden, wenn:
 
-- a. vorsätzlich oder fahrlässig eine Person auf der Jagd tötet oder erheblich verletzt;
-- b. eine Widerhandlung nach Artikel 17 als Täter, Anstifter oder Gehilfe vorsätzlich begangen oder versucht hat.
+- a. der Träger der Berechtigung vorsätzlich oder fahrlässig eine Person auf der Jagd getötet oder erheblich verletzt hat oder eine Widerhandlung nach Artikel 17 als Täter, Anstifter oder Gehilfe vorsätzlich begangen oder versucht hat; und
+- b. die Gefahr besteht, dass er weitere solche Taten begeht.[^20]
+
+<sup>1bis</sup> Die Massnahme kann auch angeordnet werden, wenn der Täter nach Artikel 19 Absätze 1 und 2 des Strafgesetzbuchs[^21] schuldunfähig oder vermindert schuldfähig ist.[^22]
 
 <sup>2</sup> Der Entzug gilt für die ganze Schweiz.
 
@@ -289,13 +291,13 @@ Die Jagdberechtigung wird vom Richter für mindestens ein Jahr und höchstens ze
 
 <sup>1</sup> Die Verfolgung und Beurteilung von Widerhandlungen ist Sache der Kantone.
 
-<sup>2</sup> Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen verfolgt und beurteilt Widerhandlungen bei der Ein-, Durch- und Ausfuhr. Liegt gleichzeitig eine Widerhandlung gegen das Zollgesetz vom 18. März 2005[^20] oder das Mehrwertsteuergesetz vom 12. Juni 2009[^21] vor, so verfolgt und beurteilt das Bundesamt für Zoll und Grenzsicherheit die Widerhandlungen.[^22]
+<sup>2</sup> Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen verfolgt und beurteilt Widerhandlungen bei der Ein-, Durch- und Ausfuhr. Liegt gleichzeitig eine Widerhandlung gegen das Zollgesetz vom 18. März 2005[^23] oder das Mehrwertsteuergesetz vom 12. Juni 2009[^24] vor, so verfolgt und beurteilt das Bundesamt für Zoll und Grenzsicherheit die Widerhandlungen.[^25]
 
-<sup>3</sup> Stellt eine Widerhandlung gleichzeitig eine nach Absatz 2 sowie eine durch die gleiche Bundesbehörde zu verfolgende Widerhandlung gegen das Bundesgesetz vom 16. März 2012[^23] über den Verkehr mit Tieren und Pflanzen geschützter Arten, das Tierschutzgesetz vom 16. Dezember 2005[^24], das Zollgesetz vom 18. März 2005, das Mehrwertsteuergesetz vom 12. Juni 2009, das Lebensmittelgesetz vom 20. Juni 2014[^25] oder das Tierseuchengesetz vom 1. Juli 1966[^26] dar, so wird die für die schwerste Widerhandlung angedrohte Strafe angewendet; diese kann angemessen erhöht werden.[^27]
+<sup>3</sup> Stellt eine Widerhandlung gleichzeitig eine nach Absatz 2 sowie eine durch die gleiche Bundesbehörde zu verfolgende Widerhandlung gegen das Bundesgesetz vom 16. März 2012[^26] über den Verkehr mit Tieren und Pflanzen geschützter Arten, das Tierschutzgesetz vom 16. Dezember 2005[^27], das Zollgesetz vom 18. März 2005, das Mehrwertsteuergesetz vom 12. Juni 2009, das Lebensmittelgesetz vom 20. Juni 2014[^28] oder das Tierseuchengesetz vom 1. Juli 1966[^29] dar, so wird die für die schwerste Widerhandlung angedrohte Strafe angewendet; diese kann angemessen erhöht werden.[^30]
 
-###### Art. 22[^28] Mitteilungspflicht
+###### Art. 22[^31] Mitteilungspflicht
 
-<sup>1</sup> Jeder vom Richter verfügte Entzug der Jagdberechtigung ist dem Bundesamt mitzuteilen.
+<sup>1</sup> Jeder vom Gericht verfügte Entzug der Jagdberechtigung ist dem Bundesamt mitzuteilen.[^32]
 
 <sup>2</sup> Das Bundesamt stellt den Kantonen eine Liste der Personen zu, denen die Jagdberechtigung entzogen wurde; diese Liste dient den Kantonen dazu, den Entzug der Jagdberechtigung auf ihrem Gebiet zu gewährleisten.
 
@@ -303,23 +305,23 @@ Die Jagdberechtigung wird vom Richter für mindestens ein Jahr und höchstens ze
 
 ###### Art. 23 Schadenersatz
 
-In Pachtgebieten ist der Pächter, in den übrigen Gebieten der Kanton oder die Gemeinde berechtigt, für den durch ein Jagdvergehen oder eine Übertretung entstandenen Schaden Ersatz zu verlangen. Im Übrigen gelten die Bestimmungen des Obligationenrechts[^29].
+In Pachtgebieten ist der Pächter, in den übrigen Gebieten der Kanton oder die Gemeinde berechtigt, für den durch ein Jagdvergehen oder eine Übertretung entstandenen Schaden Ersatz zu verlangen. Im Übrigen gelten die Bestimmungen des Obligationenrechts[^33].
 
-# 9. Abschnitt: Vollzug und Verfahren[^30]
+# 9. Abschnitt: Vollzug und Verfahren[^34]
 
-###### Art. 24 Vollzug durch den Bund[^31]
+###### Art. 24 Vollzug durch den Bund[^35]
 
 Der Bundesrat erlässt die Ausführungsbestimmungen.
 
-###### Art. 25 Vollzug durch die Kantone[^32]
+###### Art. 25 Vollzug durch die Kantone[^36]
 
 <sup>1</sup> Die Kantone vollziehen dieses Gesetz unter der Aufsicht des Bundes. Sie erteilen alle Bewilligungen, für die nach diesem Gesetz nicht eine Bundesbehörde zuständig ist.
 
-<sup>2</sup> Die kantonalen Ausführungsbestimmungen zur Verlängerung der Schonzeiten und Einschränkung der Liste der jagdbaren Arten (Art. 5 Abs. 4), zum Schutz der Tiere vor Störung (Art. 7 Abs. 4), zum Schutz der Muttertiere, Jungtiere und Altvögel (Art. 7 Abs. 5) sowie zu den Selbsthilfemassnahmen (Art. 12 Abs. 3) bedürfen zur Gültigkeit der Genehmigung des Bundes[^33].
+<sup>2</sup> Die kantonalen Ausführungsbestimmungen zur Verlängerung der Schonzeiten und Einschränkung der Liste der jagdbaren Arten (Art. 5 Abs. 4), zum Schutz der Tiere vor Störung (Art. 7 Abs. 4), zum Schutz der Muttertiere, Jungtiere und Altvögel (Art. 7 Abs. 5) sowie zu den Selbsthilfemassnahmen (Art. 12 Abs. 3) bedürfen zur Gültigkeit der Genehmigung des Bundes[^37].
 
 <sup>3</sup> Alle kantonalen Erlasse über die Jagd sind vor ihrem Inkrafttreten dem Bundesamt mitzuteilen.
 
-###### Art. 25a[^34]
+###### Art. 25a[^38]
 
 ###### Art. 26 Durchsuchungsrecht und Beschlagnahme
 
@@ -329,11 +331,11 @@ Die Kantone regeln für den Vollzug dieses Gesetzes die Durchsuchung von Räumen
 
 ###### Art. 27 Aufhebung und Änderung von Bundesgesetzen
 
-### Das Bundesgesetz vom 10. Juni 1925[^35] über Jagd und Vogelschutz <br>wird aufgehoben.
+### Das Bundesgesetz vom 10. Juni 1925[^39] über Jagd und Vogelschutz <br>wird aufgehoben.
 
-### und 3. ...[^36]
+### und 3. …[^40]
 
-###### Art. 28[^37]
+###### Art. 28[^41]
 
 ###### Art. 29 Referendum und Inkrafttreten
 
@@ -341,7 +343,7 @@ Die Kantone regeln für den Vollzug dieses Gesetzes die Durchsuchung von Räumen
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. April 1988[^38]
+Datum des Inkrafttretens: 1. April 1988[^42]
 
 [^1]: SR 101
 [^2]: Fassung gemäss Anhang Ziff. 2 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2017 (AS 2016 3207; BBl 2014 4909).
@@ -362,22 +364,26 @@ Datum des Inkrafttretens: 1. April 1988[^38]
 [^17]: Fassung gemäss Anhang Ziff. 2 des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008 (AS 2008 5499 5405 Art. 2 Bst.d; BBl 2006 2713).
 [^18]: Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
 [^19]: SR 313.0
-[^20]: SR 631.0
-[^21]: SR 641.20
-[^22]: Fassung gemäss Ziff. I 35 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
-[^23]: SR 453
-[^24]: SR 455
-[^25]: SR 817.0
-[^26]: SR 916.40
-[^27]: Fassung gemäss Anhang Ziff. II 8 des Lebensmittelgesetzes vom 20. Juni 2014, in Kraft seit 1. Mai 2017 (AS 2017 249; BBl 2011 5571).
-[^28]: Fassung gemäss Ziff. VIII 1 des BG vom 24. März 2000 über die Schaffung und die An-passung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891; BBl 1999 9005).
-[^29]: SR 220
-[^30]: Fassung gemäss Anhang Ziff. 10 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-[^31]: Fassung gemäss Anhang Ziff. 10 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-[^32]: Fassung gemäss Anhang Ziff. 10 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-[^33]: Ausdruck gemäss Ziff. III des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362; BBl 1988 II 1333).
-[^34]: Eingefügt durch Anhang Ziff. 10 des Gentechnikgesetzes vom 21. März 2003 (AS 2003 4803; BBl 2000 2391). Aufgehoben durch Anhang Ziff. 128 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^35]: [BS 9 544; AS 1954 559 Ziff. I 7, 1959 931 Art. 11 Bst. c, 1962 794, 1971 852, 1977 1907 Art. 1, 2, 1981 497 Art. 1]
-[^36]: Die Änd. können unter AS 1988 506 konsultiert werden.
-[^37]: Aufgehoben durch Ziff. II 50 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^38]: BRB vom 29. Febr. 1988
+[^20]: Fassung gemäss Ziff. I 12 des BG vom 17. Dez. 2021 über die Anpassung des Nebenstrafrechts an das geänderte Sanktionenrecht, in Kraft seit 1. Juli 2023 (AS 2023 254; BBl 2018 2827).
+[^21]: SR 311.0
+[^22]: Eingefügt durch Ziff. I 12 des BG vom 17. Dez. 2021 über die Anpassung des Nebenstrafrechts an das geänderte Sanktionenrecht, in Kraft seit 1. Juli 2023 (AS 2023 254; BBl 2018 2827).
+[^23]: SR 631.0
+[^24]: SR 641.20
+[^25]: Fassung gemäss Ziff. I 35 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^26]: SR 453
+[^27]: SR 455
+[^28]: SR 817.0
+[^29]: SR 916.40
+[^30]: Fassung gemäss Anhang Ziff. II 8 des Lebensmittelgesetzes vom 20. Juni 2014, in Kraft seit 1. Mai 2017 (AS 2017 249; BBl 2011 5571).
+[^31]: Fassung gemäss Ziff. VIII 1 des BG vom 24. März 2000 über die Schaffung und die An-passung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891; BBl 1999 9005).
+[^32]: Fassung gemäss Ziff. I 12 des BG vom 17. Dez. 2021 über die Anpassung des Nebenstrafrechts an das geänderte Sanktionenrecht, in Kraft seit 1. Juli 2023 (AS 2023 254; BBl 2018 2827).
+[^33]: SR 220
+[^34]: Fassung gemäss Anhang Ziff. 10 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^35]: Fassung gemäss Anhang Ziff. 10 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^36]: Fassung gemäss Anhang Ziff. 10 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^37]: Ausdruck gemäss Ziff. III des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362; BBl 1988 II 1333).
+[^38]: Eingefügt durch Anhang Ziff. 10 des Gentechnikgesetzes vom 21. März 2003 (AS 2003 4803; BBl 2000 2391). Aufgehoben durch Anhang Ziff. 128 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^39]: [BS 9 544; AS 1954 559 Ziff. I 7; 1959 931 Art. 11 Bst. c; 1962 794; 1971 852; 1977 1907 Art. 1 und 2; 1981 497 Art. 1]
+[^40]: Die Änd. können unter AS 1988 506 konsultiert werden.
+[^41]: Aufgehoben durch Ziff. II 50 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^42]: BRB vom 29. Febr. 1988
