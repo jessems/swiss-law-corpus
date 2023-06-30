@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1964/99_95_95"
 title: "Legge federale del 4 ottobre 1963 sugli impianti di trasporto in condotta di combustibili e carburanti liquidi o gassosi (Legge sugli impianti di trasporto in condotta, LITC)"
 short: "LITC"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/99_95_95/20210101/it/xml/fedlex-data-admin-ch-eli-cc-1964-99_95_95-20210101-it-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/99_95_95/20230701/it/xml/fedlex-data-admin-ch-eli-cc-1964-99_95_95-20230701-it-xml-2.xml"
 format: "akn"
 ---
 
 746.1
 
-Legge federale<br>sugli impianti di trasporto in condotta <br>di combustibili e carburanti liquidi o gassosi
+Legge federale <br>sugli impianti di trasporto in condotta <br>di combustibili e carburanti liquidi o gassosi
 
-(Legge sugli impianti di trasporto in condotta, LITC**[^1]**)
+(Legge sugli impianti di trasporto in condotta, LITC[^1])
 
-del 4 ottobre 1963 (Stato 1° gennaio 2021) (Stato 1° gennaio 2021)
+del 4 ottobre 1963 (Stato 1° luglio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visto gli articoli 23, 24<sup>quater</sup>, 26<sup>bis</sup>, 64 e 64<sup>bis</sup> della Costituzione federale[^2];[^3] <br>visto il messaggio del Consiglio federale del 28 settembre 1962[^4],
+visti gli articoli 81 e 91 capoverso 2 della Costituzione federale[^2];[^3]<br>visto il messaggio del Consiglio federale del 28 settembre 1962[^4],
 
 decreta:
 
@@ -428,31 +428,39 @@ Gli impianti non considerati nell’articolo 1 capoverso 2 e non esentati dalla 
 
 Gli impianti con licenza cantonale secondo l’articolo 42 soggiacciono alla vigilanza del Cantone e all’alta vigilanza della Confederazione.
 
-# V. Pene e misure amministrative[^71]
+# V. Pene e misure amministrative
 
-## 1. Danneggiamento di impianti di trasporti in condotta e perturbamento dell’esercizio
+## 1. Danneggiamento di impianti di trasporto in condotta e perturbamento dell’esercizio
 
-###### Art. 44
+###### Art. 44[^71]
 
-<sup>1</sup> Chiunque intenzionalmente guasta un impianto di trasporto in condotta e con ciò, in particolare cagionando un inquinamento o altro dannoso perturbamento delle acque aperte o del sottosuolo, mette scientemente in pericolo la vita o la salute delle persone o cosa altrui di notevole valore, è punito con la reclusione o la detenzione.
+<sup>1</sup> Chiunque intenzionalmente guasta un impianto di trasporto in condotta e con ciò, in particolare cagionando un inquinamento o altro dannoso perturbamento delle acque aperte o del sottosuolo, mette scientemente in pericolo la vita o la salute delle persone o cosa altrui di notevole valore, è punito con una pena detentiva non inferiore a un anno.
 
-<sup>2</sup> Chiunque intenzionalmente impedisce, perturba o pone in pericolo l’esercizio di un impianto di trasporto in condotta d’interesse pubblico è punito con la detenzione, sempreché non sia applicabile il capoverso 1.
+<sup>2</sup> Chiunque intenzionalmente impedisce, perturba o pone in pericolo l’esercizio di un impianto di trasporto in condotta d’interesse pubblico è punito con una pena detentiva sino a cinque anni o con una pena pecuniaria, sempreché non sia applicabile il capoverso 1.
 
-<sup>3</sup> La pena è della detenzione o della multa se il colpevole ha agito per negligenza.
+<sup>3</sup> La pena è una pena detentiva sino a tre anni o una pena pecuniaria se l’autore ha agito per negligenza.
 
 ## 2. Infrazioni della legge
 
-###### Art. 45
+###### Art. 45[^72]
 
-<sup>1.</sup> Chiunque dà informazioni inesatte o incomplete per ottenere un’approvazione dei piani, <br>chiunque, senz’esserne autorizzato, incomincia o prosegue la costruzione d’un impianto di trasporto in condotta oppure un’opera di cui all’articolo 28, <br>chiunque, senz’esserne autorizzato, imprende o prosegue l’esercizio d’un impianto di trasporto in condotta, <br>chiunque non osserva le condizioni o gli oneri attenenti a un’approvazione dei piani, oppure l’obbligo di stipulare un’assicurazione o di fornire garanzie, <br>chiunque, cessando d’essere stagno un impianto di trasporto in condotta, non provvede immediatamente ai rimedi e agli avvisi previsti nell’articolo 32, <br>è punito, ove abbia agito con intenzione, né il fatto costituisca un reato più grave, con l’arresto o con la multa fino a 20 000 franchi. Il tentativo e la complicità sono punibili.
+<sup>1</sup>
 
-Se le condizioni o gli oneri inosservati sono stati posti per tutelare la sicurezza del Paese, l’indipendenza o la neutralità della Svizzera o per evitare una dipendenza economica incompatibile con l’interesse generale del Paese, può essere pronunciata la detenzione.
+Se non è adempiuta una fattispecie di reato più grave, è punito con la multa fino a 100 000 franchi chiunque, intenzionalmente:
 
-<sup>2.</sup> La pena è della multa fino a 10 000 franchi, se il colpevole ha agito per negligenza.
+- a. dà informazioni inesatte o incomplete per ottenere un’approvazione dei piani;
+- b. incomincia o prosegue la costruzione d’un impianto di trasporto in condotta oppure un’opera di cui all’articolo 28, senz’esserne autorizzato;
+- c. imprende o prosegue l’esercizio d’un impianto di trasporto in condotta, senz’esserne autorizzato;
+- d. non osserva le condizioni o gli oneri attinenti a un’approvazione dei piani, oppure l’obbligo di stipulare un’assicurazione o di fornire garanzie;
+- e. cessando d’essere stagno un impianto di trasporto in condotta, non provvede immediatamente ai rimedi e agli avvisi previsti nell’articolo 32.
 
-<sup>3.</sup> Il Consiglio federale può comminare le stesse pene per le infrazioni delle disposizioni d’applicazione.
+<sup>2</sup> Il tentativo è punibile.
 
-<sup>4.</sup> ...[^72]
+<sup>3</sup> Se le condizioni o gli oneri inosservati sono stati posti per tutelare la sicurezza del Paese, l’indipendenza o la neutralità della Svizzera o per evitare una dipendenza economica incompatibile con l’interesse gene-rale del Paese, la pena è una pena detentiva sino a tre anni o una pena pecuniaria.
+
+<sup>4</sup> La pena è della multa fino a 50 000 franchi se l’autore ha agito per negligenza.
+
+<sup>5</sup> Il Consiglio federale può comminare le stesse pene per le infrazioni delle disposizioni d’applicazione.
 
 ## 2a Altre disposizioni penali
 
@@ -555,14 +563,14 @@ Esso emana le necessarie prescrizioni d’applicazione, che indicano segnatament
 
 <sup>3</sup> I Cantoni regolano, in quanto occorra, le competenze per i compiti loro assegnati e la procedura applicabile.
 
-Data dell’entrata in vigore: 1° marzo 1964[^86].
+Data dell’entrata in vigore: 1° marzo 1964[^86]
 
 [^1]: Abbreviazione introdotta dal n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
-[^2]: [CS 1 3; RU 1961 498,1976 711]. Queste disp. corrispondono agli art. 81, 91, 122 e 123 della Cost. federale del 18 apr. 1999 (RS 101).
-[^3]: Nuovo testo giusta l’all. n. 21 alla L del 24 mar. 2000 sul foro, in vigore dal 1° gen. 2001, in vigore dal 1° gen. 2017 (RU 2000 2355; FF 1999 2427).
+[^2]: RS 101
+[^3]: Nuovo testo giusta il n. I 23 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
 [^4]: FF 1962 1365
 [^5]: Introdotto dal n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
-[^6]: Abrogato dall’all. n. 78 alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^6]: Abrogato dall’all. n. 78 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 [^7]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
 [^8]: RS 172.021
 [^9]: Nuovo testo giusta l’all. n. 15 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
@@ -600,7 +608,7 @@ Data dell’entrata in vigore: 1° marzo 1964[^86].
 [^41]: Introdotto dal n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
 [^42]: RS 172.010
 [^43]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
-[^44]: Abrogato dall’all. n. 78 alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 FF 2001 3764).
+[^44]: Abrogato dall’all. n. 78 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 FF 2001 3764).
 [^45]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
 [^46]: Nuovo testo giusta il n. I 11 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071 3124; FF 1998 2029).
 [^47]: Nuovo testo giusta l’all. n. 15 della LF del 19 giu. 2020, in vigore dal 1° gen. 2021 (RU 2020 4085; FF 2018 4031).
@@ -625,10 +633,10 @@ Data dell’entrata in vigore: 1° marzo 1964[^86].
 [^66]: RS 221.229.1
 [^67]: Nuovo testo giusta l’all. n. 13 della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
 [^68]: RS 220
-[^69]: Abrogato dell’all. n. 21 alla L del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2017 (RU 2000 2355; FF 1999 2427).
-[^70]: Nuovo testo giusta l’all. n. II 11 alla LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489).
-[^71]: A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la chiave di conversione dell’art. 333 cpv. 2–6 del Codice penale (RS 311.0), nel testo della LF del 13. dic. 2002 (RU 2006 3459).
-[^72]: Abrogato dall’all. n. 14 al DPA, con effetto dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
+[^69]: Abrogato dell’all. n. 21 della L del 24 mar. 2000 sul foro, con effetto dal 1° gen. 2017 (RU 2000 2355; FF 1999 2427).
+[^70]: Nuovo testo giusta l’all. n. II 11 della LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489).
+[^71]: Nuovo testo giusta il n. I 23 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^72]: Nuovo testo giusta il n. I 23 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
 [^73]: Introdotto dall’all. n. 14 al DPA, in vigore dal 1° gen. 1975 (RU 1974 1857; FF 1971 I 727).
 [^74]: RS 313.0
 [^75]: Nuovo testo giusta l’all. n. 14 al DPA, in vigore dal 1° gen. 1975 (RS 313.0).
