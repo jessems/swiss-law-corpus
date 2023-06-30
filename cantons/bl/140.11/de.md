@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.11"
 title: "Verordnung zum Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft"
 lang: "de"
-version: "2022-04-01"
-source: "https://www.lexfind.ch/tolv/221881/de"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/248427/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3700"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ zum Regierungs- und Verwaltungsorganisationsgesetz
 Basel-Landschaft (Regierungs- und
 Verwaltungsorganisationsverordnung Basel-Landschaft,
 RVOV BL)
-Vom 19. Dezember 2017 (Stand 1. April 2022)
+Vom 19. Dezember 2017 (Stand 1. Juli 2023)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 24 des Gesetzes vom 28. September 20171) über die Organisation des Regierungsrats und der Verwaltung des Kantons Basel-Landschaft (Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft, RVOG BL),
 beschliesst:
@@ -166,18 +166,14 @@ c.
 Kantonales Sozialamt;
 d.
 Personalamt;
-e.
-Statistisches Amt;
+e. * Amt für Daten und Statistik (AfDS);
 f.
 Steuerverwaltung;
+*
 g.
-Zentrale Informatik.
-§ 10
-Sicherheitsdirektion (SID)
-1
-Die Sicherheitsdirektion umfasst folgende Dienststellen:
-a.
-Generalsekretariat;
+Zentrale Informatik;
+h. * Dienststelle Digitale Transformation (DiDiT).
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2017.086
@@ -186,13 +182,22 @@ GS 2017.086
 
 140.11
 
-abis. * Amt für Justizvollzug;
+§ 10
+Sicherheitsdirektion (SID)
+1
+Die Sicherheitsdirektion umfasst folgende Dienststellen:
+a.
+Generalsekretariat;
+bis *
+a . Amt für Justizvollzug;
 b. * Amt für Migration und Bürgerrecht;
 c.
 Amt für Militär und Bevölkerungsschutz;
 d.
 Jugendanwaltschaft;
-e. * …
+*
+e.
+…
 f.
 Motorfahrzeugkontrolle;
 g.
@@ -204,8 +209,7 @@ Staatsanwaltschaft;
 j.
 Zivilrechtsverwaltung.
 2
-*
-…
+…*
 § 11
 Volkswirtschafts- und Gesundheitsdirektion (VGD)
 1
@@ -227,8 +231,8 @@ GS 2017.086
 
 5
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
+Änderungstabelle - Nach Beschluss
+Beschluss
 
 Inkraft seit
 
@@ -252,7 +256,7 @@ GS 2017.086
 
 01.01.2019
 
-§ 10 Abs. 1, lit. abis.
+§ 10 Abs. 1, Bst. abis.
 
 eingefügt
 
@@ -262,7 +266,7 @@ GS 2018.024
 
 01.01.2019
 
-§ 10 Abs. 2, lit. d.
+§ 10 Abs. 2, Bst. d.
 
 geändert
 
@@ -272,7 +276,7 @@ GS 2018.024
 
 01.07.2018
 
-§ 8 Abs. 1, lit. b.
+§ 8 Abs. 1, Bst. b.
 
 aufgehoben
 
@@ -282,7 +286,7 @@ GS 2018.026
 
 01.07.2018
 
-§ 8 Abs. 1, lit. f.
+§ 8 Abs. 1, Bst. f.
 
 geändert
 
@@ -292,7 +296,7 @@ GS 2018.026
 
 01.01.2019
 
-§ 7 Abs. 1, lit. h.
+§ 7 Abs. 1, Bst. h.
 
 aufgehoben
 
@@ -302,7 +306,7 @@ GS 2018.027
 
 01.01.2019
 
-§ 7 Abs. 2, lit. b.
+§ 7 Abs. 2, Bst. b.
 
 geändert
 
@@ -312,7 +316,7 @@ GS 2018.027
 
 01.01.2019
 
-§ 1 Abs. 2, lit. d.
+§ 1 Abs. 2, Bst. d.
 
 geändert
 
@@ -322,7 +326,7 @@ GS 2018.040
 
 01.01.2019
 
-§ 10 Abs. 1, lit. b.
+§ 10 Abs. 1, Bst. b.
 
 geändert
 
@@ -332,7 +336,7 @@ GS 2018.040
 
 01.01.2019
 
-§ 10 Abs. 2, lit. c.
+§ 10 Abs. 2, Bst. c.
 
 geändert
 
@@ -342,7 +346,7 @@ GS 2018.040
 
 01.07.2018
 
-§ 11 Abs. 1, lit. a.
+§ 11 Abs. 1, Bst. a.
 
 geändert
 
@@ -352,7 +356,7 @@ GS 2018.048
 
 01.07.2018
 
-§ 11 Abs. 1, lit. b.
+§ 11 Abs. 1, Bst. b.
 
 geändert
 
@@ -362,7 +366,7 @@ GS 2018.048
 
 01.07.2018
 
-§ 11 Abs. 1, lit. c.
+§ 11 Abs. 1, Bst. c.
 
 geändert
 
@@ -372,7 +376,7 @@ GS 2018.048
 
 01.07.2018
 
-§ 11 Abs. 1, lit. d.
+§ 11 Abs. 1, Bst. d.
 
 geändert
 
@@ -382,7 +386,7 @@ GS 2018.048
 
 01.07.2018
 
-§ 11 Abs. 1, lit. e.
+§ 11 Abs. 1, Bst. e.
 
 geändert
 
@@ -392,7 +396,7 @@ GS 2018.048
 
 01.07.2018
 
-§ 11 Abs. 1, lit. f.
+§ 11 Abs. 1, Bst. f.
 
 geändert
 
@@ -402,7 +406,7 @@ GS 2018.048
 
 01.07.2018
 
-§ 11 Abs. 1, lit. g.
+§ 11 Abs. 1, Bst. g.
 
 geändert
 
@@ -412,7 +416,7 @@ GS 2018.048
 
 01.07.2018
 
-§ 11 Abs. 1, lit. h.
+§ 11 Abs. 1, Bst. h.
 
 geändert
 
@@ -432,7 +436,7 @@ GS 2018.075
 
 01.01.2021
 
-§ 10 Abs. 1, lit. e.
+§ 10 Abs. 1, Bst. e.
 
 aufgehoben
 
@@ -442,7 +446,7 @@ GS 2020.014
 
 01.04.2020
 
-§ 7 Abs. 2, lit. e.
+§ 7 Abs. 2, Bst. e.
 
 geändert
 
@@ -452,7 +456,7 @@ GS 2020.017
 
 01.04.2020
 
-§ 7 Abs. 2, lit. f.
+§ 7 Abs. 2, Bst. f.
 
 eingefügt
 
@@ -462,7 +466,7 @@ GS 2020.017
 
 01.01.2021
 
-§ 8 Abs. 1, lit. i.
+§ 8 Abs. 1, Bst. i.
 
 aufgehoben
 
@@ -472,7 +476,7 @@ GS 2020.092
 
 01.08.2021
 
-§ 8 Abs. 1, lit. g.
+§ 8 Abs. 1, Bst. g.
 
 aufgehoben
 
@@ -482,7 +486,7 @@ GS 2021.062
 
 01.08.2021
 
-§ 8 Abs. 1, lit. h.
+§ 8 Abs. 1, Bst. h.
 
 aufgehoben
 
@@ -502,7 +506,7 @@ GS 2022.033
 
 01.04.2022
 
-§ 7 Abs. 1, lit. a.
+§ 7 Abs. 1, Bst. a.
 
 geändert
 
@@ -512,7 +516,7 @@ GS 2022.033
 
 01.04.2022
 
-§ 7 Abs. 1, lit. b.
+§ 7 Abs. 1, Bst. b.
 
 geändert
 
@@ -522,7 +526,7 @@ GS 2022.033
 
 01.04.2022
 
-§ 7 Abs. 1, lit. c.
+§ 7 Abs. 1, Bst. c.
 
 geändert
 
@@ -532,7 +536,7 @@ GS 2022.033
 
 01.04.2022
 
-§ 7 Abs. 1, lit. d.
+§ 7 Abs. 1, Bst. d.
 
 geändert
 
@@ -542,7 +546,7 @@ GS 2022.033
 
 01.04.2022
 
-§ 7 Abs. 1, lit. e.
+§ 7 Abs. 1, Bst. e.
 
 geändert
 
@@ -552,7 +556,7 @@ GS 2022.033
 
 01.04.2022
 
-§ 7 Abs. 1, lit. f.
+§ 7 Abs. 1, Bst. f.
 
 geändert
 
@@ -562,7 +566,7 @@ GS 2022.033
 
 01.04.2022
 
-§ 7 Abs. 1, lit. g.
+§ 7 Abs. 1, Bst. g.
 
 geändert
 
@@ -572,7 +576,7 @@ GS 2022.033
 
 01.04.2022
 
-§ 7 Abs. 1, lit. i.
+§ 7 Abs. 1, Bst. i.
 
 aufgehoben
 
@@ -587,6 +591,36 @@ GS 2022.033
 aufgehoben
 
 GS 2022.033
+
+27.06.2023
+
+01.07.2023
+
+§ 9 Abs. 1, Bst. e.
+
+geändert
+
+GS 2023.049
+
+27.06.2023
+
+01.07.2023
+
+§ 9 Abs. 1, Bst. g.
+
+geändert
+
+GS 2023.049
+
+27.06.2023
+
+01.07.2023
+
+§ 9 Abs. 1, Bst. h.
+
+eingefügt
+
+GS 2023.049
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -599,7 +633,7 @@ GS 2017.086
 Änderungstabelle - Nach Artikel
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -617,7 +651,7 @@ Erstfassung
 
 GS 2017.086
 
-§ 1 Abs. 2, lit. d.
+§ 1 Abs. 2, Bst. d.
 
 05.06.2018
 
@@ -637,7 +671,7 @@ geändert
 
 GS 2022.033
 
-§ 7 Abs. 1, lit. a.
+§ 7 Abs. 1, Bst. a.
 
 22.02.2022
 
@@ -647,7 +681,7 @@ geändert
 
 GS 2022.033
 
-§ 7 Abs. 1, lit. b.
+§ 7 Abs. 1, Bst. b.
 
 22.02.2022
 
@@ -657,7 +691,7 @@ geändert
 
 GS 2022.033
 
-§ 7 Abs. 1, lit. c.
+§ 7 Abs. 1, Bst. c.
 
 22.02.2022
 
@@ -667,7 +701,7 @@ geändert
 
 GS 2022.033
 
-§ 7 Abs. 1, lit. d.
+§ 7 Abs. 1, Bst. d.
 
 22.02.2022
 
@@ -677,7 +711,7 @@ geändert
 
 GS 2022.033
 
-§ 7 Abs. 1, lit. e.
+§ 7 Abs. 1, Bst. e.
 
 22.02.2022
 
@@ -687,7 +721,7 @@ geändert
 
 GS 2022.033
 
-§ 7 Abs. 1, lit. f.
+§ 7 Abs. 1, Bst. f.
 
 22.02.2022
 
@@ -697,7 +731,7 @@ geändert
 
 GS 2022.033
 
-§ 7 Abs. 1, lit. g.
+§ 7 Abs. 1, Bst. g.
 
 22.02.2022
 
@@ -707,7 +741,7 @@ geändert
 
 GS 2022.033
 
-§ 7 Abs. 1, lit. h.
+§ 7 Abs. 1, Bst. h.
 
 10.04.2018
 
@@ -717,7 +751,7 @@ aufgehoben
 
 GS 2018.027
 
-§ 7 Abs. 1, lit. i.
+§ 7 Abs. 1, Bst. i.
 
 22.02.2022
 
@@ -737,7 +771,7 @@ aufgehoben
 
 GS 2022.033
 
-§ 7 Abs. 2, lit. b.
+§ 7 Abs. 2, Bst. b.
 
 10.04.2018
 
@@ -747,7 +781,7 @@ geändert
 
 GS 2018.027
 
-§ 7 Abs. 2, lit. e.
+§ 7 Abs. 2, Bst. e.
 
 18.02.2020
 
@@ -757,7 +791,7 @@ geändert
 
 GS 2020.017
 
-§ 7 Abs. 2, lit. f.
+§ 7 Abs. 2, Bst. f.
 
 18.02.2020
 
@@ -767,7 +801,7 @@ eingefügt
 
 GS 2020.017
 
-§ 8 Abs. 1, lit. b.
+§ 8 Abs. 1, Bst. b.
 
 10.04.2018
 
@@ -777,7 +811,7 @@ aufgehoben
 
 GS 2018.026
 
-§ 8 Abs. 1, lit. f.
+§ 8 Abs. 1, Bst. f.
 
 10.04.2018
 
@@ -787,7 +821,7 @@ geändert
 
 GS 2018.026
 
-§ 8 Abs. 1, lit. g.
+§ 8 Abs. 1, Bst. g.
 
 29.06.2021
 
@@ -797,7 +831,7 @@ aufgehoben
 
 GS 2021.062
 
-§ 8 Abs. 1, lit. h.
+§ 8 Abs. 1, Bst. h.
 
 29.06.2021
 
@@ -807,7 +841,7 @@ aufgehoben
 
 GS 2021.062
 
-§ 8 Abs. 1, lit. i.
+§ 8 Abs. 1, Bst. i.
 
 17.11.2020
 
@@ -817,7 +851,37 @@ aufgehoben
 
 GS 2020.092
 
-§ 10 Abs. 1, lit. abis.
+§ 9 Abs. 1, Bst. e.
+
+27.06.2023
+
+01.07.2023
+
+geändert
+
+GS 2023.049
+
+§ 9 Abs. 1, Bst. g.
+
+27.06.2023
+
+01.07.2023
+
+geändert
+
+GS 2023.049
+
+§ 9 Abs. 1, Bst. h.
+
+27.06.2023
+
+01.07.2023
+
+eingefügt
+
+GS 2023.049
+
+§ 10 Abs. 1, Bst. abis.
 
 20.03.2018
 
@@ -827,7 +891,7 @@ eingefügt
 
 GS 2018.024
 
-§ 10 Abs. 1, lit. b.
+§ 10 Abs. 1, Bst. b.
 
 05.06.2018
 
@@ -837,7 +901,7 @@ geändert
 
 GS 2018.040
 
-§ 10 Abs. 1, lit. e.
+§ 10 Abs. 1, Bst. e.
 
 04.02.2020
 
@@ -857,7 +921,7 @@ aufgehoben
 
 GS 2018.075
 
-§ 10 Abs. 2, lit. c.
+§ 10 Abs. 2, Bst. c.
 
 05.06.2018
 
@@ -867,7 +931,7 @@ geändert
 
 GS 2018.040
 
-§ 10 Abs. 2, lit. d.
+§ 10 Abs. 2, Bst. d.
 
 20.03.2018
 
@@ -877,7 +941,7 @@ geändert
 
 GS 2018.024
 
-§ 11 Abs. 1, lit. a.
+§ 11 Abs. 1, Bst. a.
 
 26.06.2018
 
@@ -887,7 +951,7 @@ geändert
 
 GS 2018.048
 
-§ 11 Abs. 1, lit. b.
+§ 11 Abs. 1, Bst. b.
 
 26.06.2018
 
@@ -897,7 +961,7 @@ geändert
 
 GS 2018.048
 
-§ 11 Abs. 1, lit. c.
+§ 11 Abs. 1, Bst. c.
 
 26.06.2018
 
@@ -907,7 +971,7 @@ geändert
 
 GS 2018.048
 
-§ 11 Abs. 1, lit. d.
+§ 11 Abs. 1, Bst. d.
 
 26.06.2018
 
@@ -917,7 +981,7 @@ geändert
 
 GS 2018.048
 
-§ 11 Abs. 1, lit. e.
+§ 11 Abs. 1, Bst. e.
 
 26.06.2018
 
@@ -927,7 +991,7 @@ geändert
 
 GS 2018.048
 
-§ 11 Abs. 1, lit. f.
+§ 11 Abs. 1, Bst. f.
 
 26.06.2018
 
@@ -937,7 +1001,7 @@ geändert
 
 GS 2018.048
 
-§ 11 Abs. 1, lit. g.
+§ 11 Abs. 1, Bst. g.
 
 26.06.2018
 
@@ -947,7 +1011,7 @@ geändert
 
 GS 2018.048
 
-§ 11 Abs. 1, lit. h.
+§ 11 Abs. 1, Bst. h.
 
 26.06.2018
 
@@ -958,5 +1022,13 @@ geändert
 GS 2018.048
 
 * Änderungstabellen am Schluss des Erlasses
+
+GS 2017.086
+
+7
+
+* Änderungstabellen am Schluss des Erlasses
+
+140.11
 
 GS 2017.086
