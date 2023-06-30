@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546"
 title: "Federal Act of 6 October 1995 on Cartels and other Restraints of Competition (Cartel Act, CartA)"
 short: "CartA"
 lang: "en"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/546_546_546/20220101/en/xml/fedlex-data-admin-ch-eli-cc-1996-546_546_546-20220101-en-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/546_546_546/20230701/en/xml/fedlex-data-admin-ch-eli-cc-1996-546_546_546-20230701-en-xml-4.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act<br>on Cartels and other <br>Restraints of Competition
 
 (Cartel Act, CartA)
 
-of 6 October 1995 (Status as of 1 January 2022)
+of 6 October 1995 (Status as of 1 July 2023)
 
 The Federal Assembly of the Swiss Confederation
 
@@ -530,15 +530,15 @@ Any person who wilfully violates an amicable settlement, a final and non-appeala
 
 Any person who wilfully does not, or does not fully comply with a ruling of the competition authorities concerning the obligation to provide information (Art. 40), who implements a concentration that should have been notified without filing a notification, or who violates rulings relating to concentrations of undertakings is liable to a fine not exceeding 20,000 Swiss francs.
 
-###### Art. 56 Limitation period
+###### Art. 56[^52] Limitation period
 
-<sup>1</sup> The power to prosecute violations of amicable settlements and administrative orders (Art. 54) is subject to a limitation period of five years. No suspension can extend the limitation period by more than half of its original duration.
+<sup>1</sup> The power to prosecute violations of amicable settlements and administrative orders (Art. 54) is subject to a limitation period of seven years.
 
-<sup>2</sup> The power to prosecute other offences (Art. 55) is subject to a limitation period of two years.
+<sup>2</sup> The power to prosecute other offences (Art. 55) is subject to a limitation period of four years.
 
 ###### Art. 57 Procedure and legal remedies
 
-<sup>1</sup> The prosecution and adjudication of criminal offences is governed by the Federal Act of 22 March 1974[^52] on Administrative Criminal Law.
+<sup>1</sup> The prosecution and adjudication of criminal offences is governed by the Federal Act of 22 March 1974[^53] on Administrative Criminal Law.
 
 <sup>2</sup> The prosecuting authority is the Secretariat in consultation with a member of the presiding body. The decision-making authority is the Competition Commission.
 
@@ -556,7 +556,7 @@ Any person who wilfully does not, or does not fully comply with a ruling of the 
 
 <sup>2</sup> If an amicable settlement cannot be reached in time and one party to the agreement threatens to take protective measures against Switzerland, the EAER may in consultation with the Federal Department of Foreign Affairs determine the measures necessary to eliminate the restraint of competition in a ruling.
 
-# Chapter 6a[^53] Evaluation
+# Chapter 6a[^54] Evaluation
 
 ###### Art. 59a
 
@@ -572,7 +572,7 @@ The Federal Council issues the implementing provisions.
 
 ###### Art. 61 Repeal of current legislation
 
-The Cartel Act of 20 December 1985[^54] is repealed.
+The Cartel Act of 20 December 1985[^55] is repealed.
 
 ###### Art. 62 Transitional provisions
 
@@ -580,7 +580,7 @@ The Cartel Act of 20 December 1985[^54] is repealed.
 
 <sup>2</sup> New procedures before the Competition Commission relating to agreements affecting competition may at the earliest be started six months after the commencement of this Act, unless the potential addressees of a ruling have asked for an investigation to be conducted sooner. Preliminary investigations may be conducted at any time.
 
-<sup>3</sup> Final and non-appealable rulings and recommendations accepted in accordance with the Cartel Act of 20 December 1985[^55], including matters relating to sanctions, shall continue to be governed by the previous law.
+<sup>3</sup> Final and non-appealable rulings and recommendations accepted in accordance with the Cartel Act of 20 December 1985[^56], including matters relating to sanctions, shall continue to be governed by the previous law.
 
 ###### Art. 63 Referendum and commencement
 
@@ -588,17 +588,17 @@ The Cartel Act of 20 December 1985[^54] is repealed.
 
 <sup>2</sup> The Federal Council determines the commencement date.
 
-# Final provision to the amendment of 20 June 2003[^56]
+# Final provision to the amendment of 20 June 2003[^57]
 
 If an existing restraint of competition is reported or terminated within one year of Article 49*a* coming into force, any charge in accordance with that provision shall be waived.
 
-Commencement date:<br>Articles 18–25 on 1 February 1996[^57]<br>all other provisions on 1 July 1996[^58]
+Commencement date:<br>Articles 18–25 on 1 February 1996[^58]<br>all other provisions on 1 July 1996[^59]
 
 Annex
 
 # Amendment of Federal Acts
 
-....[^59]
+....[^60]
 
 [^1]: This provision corresponds to Art. 31bis of the Federal Constitution of 29 May 1874 [BS 1 3].
 [^2]: This provision corresponds to Art. 64 of the Federal Constitution of 29 May 1874 [BS 1 3].
@@ -651,11 +651,12 @@ Annex
 [^49]: Amended by Annex No 27 of the Administrative Court Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 [^50]: Repealed by Annex No 27 of the Administrative Court Act of 17 June 2005, with effect from 1 Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 [^51]: Inserted by No I of the FA of 20 June 2003, in force since 1 April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506).
-[^52]: SR 313.0
-[^53]: Inserted by No I of the FA of 20 June 2003, in force since 1 April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506).
-[^54]: [AS 1986 874, 1992 288 Annex No 12]
+[^52]: Amended by No I 3 of the FA of 17 Dec. 2021 on the Harmonisation of Secondary Criminal Law with the Amended Law of Criminal Sanctions, in force since 1 July 2023 (AS 2023 254; BBl 2018 2827).
+[^53]: SR 313.0
+[^54]: Inserted by No I of the FA of 20 June 2003, in force since 1 April 2004 (AS 2004 1385 1390; BBl 2002 2022 5506).
 [^55]: [AS 1986 874, 1992 288 Annex No 12]
-[^56]: AS 2004 1385; BBl 2002 2022 5506
-[^57]: FCD of 24 Jan. 1996.
-[^58]: O of 17 June 1996 (AS 1996 1805).
-[^59]: The amendments may be consulted under AS 1996 546.
+[^56]: [AS 1986 874, 1992 288 Annex No 12]
+[^57]: AS 2004 1385; BBl 2002 2022 5506
+[^58]: FCD of 24 Jan. 1996.
+[^59]: O of 17 June 1996 (AS 1996 1805).
+[^60]: The amendments may be consulted under AS 1996 546.

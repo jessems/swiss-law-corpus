@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546"
 title: "Loi fédérale du 6 octobre 1995 sur les cartels et autres restrictions à la concurrence (Loi sur les cartels, LCart)"
 short: "LCart"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/546_546_546/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1996-546_546_546-20220101-fr-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/546_546_546/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-1996-546_546_546-20230701-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur les cartels et autres restrictions à la concurrence
 
 (Loi sur les cartels, LCart)
 
-du 6 octobre 1995 (Etat le 1<sup>er</sup> janvier 2022)
+du 6 octobre 1995 (État le 1<sup>er</sup> juillet 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -412,9 +412,9 @@ En l’absence du consentement des entreprises concernées, les autorités en ma
 - c. les données sont utilisées par l’autorité étrangère uniquement en vue de l’application des dispositions du droit des cartels et à titre de moyens de preuve en ce qui concerne l’objet de l’enquête auquel se rapporte sa requête;
 - d. les données ne sont pas utilisées dans le cadre d’une procédure pénale ou civile;
 - e. les droits des parties et le secret de fonction sont garantis dans le droit de procédure étranger, et
-- f. les données confidentielles ne sont pas communiquées à l’autorité étrangère dans le cadre d’un accord amiable (art. 29) ou de la coopération à la mise au jour et à la suppression d'une restriction à la concurrence (art. 49*a*, al. 2).
+- f. les données confidentielles ne sont pas communiquées à l’autorité étrangère dans le cadre d’un accord amiable (art. 29) ou de la coopération à la mise au jour et à la suppression d’une restriction à la concurrence (art. 49*a*, al. 2).
 
-<sup>3</sup> Avant de transmettre les données à l'autorité étrangère, les autorités en matière de concurrence informent les entreprises concernées et les invitent à prendre position.
+<sup>3</sup> Avant de transmettre les données à l’autorité étrangère, les autorités en matière de concurrence informent les entreprises concernées et les invitent à prendre position.
 
 ###### Art. 43 Participation de tiers à l’enquête
 
@@ -528,15 +528,15 @@ Quiconque aura intentionnellement contrevenu à un accord amiable, à une décis
 
 Quiconque, intentionnellement, n’aura pas exécuté, ou ne l’aura fait qu’en partie, une décision des autorités en matière de concurrence concernant l’obligation de renseigner (art. 40), aura réalisé une concentration d’entreprises sans procéder à la notification dont elle aurait dû faire l’objet ou aura violé des décisions liées à des concentrations d’entreprises, sera puni d’une amende de 20 000 francs au plus.
 
-###### Art. 56 Prescription
+###### Art. 56[^52] Prescription
 
-<sup>1</sup> L’action pénale se prescrit par cinq ans pour les violations d’accords amiables et de décisions administratives (art. 54). Elle est en tout cas prescrite lorsque, du fait d’une interruption, ce délai est dépassé de moitié.
+<sup>1</sup> L’action pénale se prescrit par sept ans pour les violations d’accords amiables et de décisions administratives (art. 54).
 
-<sup>2</sup> Elle se prescrit par deux ans pour les autres infractions (art. 55).
+<sup>2</sup> Elle se prescrit par quatre ans pour les autres infractions (art. 55).
 
 ###### Art. 57 Procédure et voies de droit
 
-<sup>1</sup> La loi fédérale du 22 mars 1974 sur le droit pénal administratif[^52] est applicable à la poursuite et au jugement des infractions.
+<sup>1</sup> La loi fédérale du 22 mars 1974 sur le droit pénal administratif[^53] est applicable à la poursuite et au jugement des infractions.
 
 <sup>2</sup> L’autorité de poursuite est le secrétariat, d’entente avec un membre de la présidence. La commission statue.
 
@@ -554,7 +554,7 @@ Quiconque, intentionnellement, n’aura pas exécuté, ou ne l’aura fait qu’
 
 <sup>2</sup> Si un accord amiable ne peut être réalisé à temps et qu’une partie à l’accord international menace de prendre des mesures à l’encontre de la Suisse, le DEFR peut, d’entente avec le Département fédéral des affaires étrangères, ordonner les mesures nécessaires à la suppression de la restriction à la concurrence.
 
-# Chapitre 6a[^53] Évaluation
+# Chapitre 6a[^54] Évaluation
 
 ###### Art. 59a
 
@@ -570,7 +570,7 @@ Le Conseil fédéral édicte les dispositions d’exécution.
 
 ###### Art. 61 Abrogation du droit en vigueur
 
-La loi du 20 décembre 1985[^54] sur les cartels et organisations analogues est abrogée.
+La loi du 20 décembre 1985[^55] sur les cartels et organisations analogues est abrogée.
 
 ###### Art. 62 Dispositions transitoires
 
@@ -578,7 +578,7 @@ La loi du 20 décembre 1985[^54] sur les cartels et organisations analogues est 
 
 <sup>2</sup> Une nouvelle procédure devant la commission relative à des accords en matière de concurrence ne pourra être introduite qu’à l’expiration d’un délai de six mois à compter de l’entrée en vigueur de la loi, à moins que les destinataires potentiels d’une décision n’aient demandé qu’il soit procédé plus tôt à une enquête. L’enquête préalable peut être menée en tout temps.
 
-<sup>3</sup> Les décisions en force et les recommandations acceptées en vertu de la loi fédérale du 20 décembre 1985[^55] sur les cartels et organisations analogues continuent à être régies par l’ancien droit, y compris en ce qui concerne les sanctions.
+<sup>3</sup> Les décisions en force et les recommandations acceptées en vertu de la loi fédérale du 20 décembre 1985[^56] sur les cartels et organisations analogues continuent à être régies par l’ancien droit, y compris en ce qui concerne les sanctions.
 
 ###### Art. 63 Référendum et entrée en vigueur
 
@@ -586,11 +586,11 @@ La loi du 20 décembre 1985[^54] sur les cartels et organisations analogues est 
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> juillet 1996[^56]
+Date de l’entrée en vigueur: 1<sup>er</sup> juillet 1996[^57]
 
-Art. 18 à 25: 1<sup>er</sup> février 1996[^57]
+Art. 18 à 25: 1<sup>er</sup> février 1996[^58]
 
-# Dispositions finales de la modification du 20 juin 2003[^58]
+# Dispositions finales de la modification du 20 juin 2003[^59]
 
 Aucune sanction prévue à l’art. 49*a* n’est prise lorsqu’une restriction à la concurrence est annoncée ou supprimée dans l’année qui suit l’entrée en vigueur de cette disposition.
 
@@ -598,7 +598,7 @@ Annexe
 
 # Modification du droit en vigueur
 
-…[^59]
+…[^60]
 
 [^1]: Cette disp. correspond à l’art. 31bis de la cst. du 29 mai 1874 (RS 1 3).
 [^2]: Cette disp. correspond à l’art. 64 de la cst. du 29 mai 1874 (RS 1 3).
@@ -651,11 +651,12 @@ Annexe
 [^49]: Nouvelle teneur selon l’annexe ch. 27 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 [^50]: Abrogé par l’annexe ch. 27 de la LF du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 [^51]: Introduite par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avr. 2004 (RO 2004 1385; FF 2002 1911 5128).
-[^52]: RS 313.0
-[^53]: Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avr. 2004 (RO 2004 1385; FF 2002 1911 5128).
-[^54]: [RO 1986 874, 1992 288 annexe ch. 12]
+[^52]: Nouvelle teneur selon le ch. I 3 de la LF du 17 déc. 2021 sur l’adaptation du droit pénal accessoire au droit des sanctions modifié, en vigueur depuis le 1er juil. 2023 (RO 2023 254; FF 2018 2889).
+[^53]: RS 313.0
+[^54]: Introduit par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er avr. 2004 (RO 2004 1385; FF 2002 1911 5128).
 [^55]: [RO 1986 874, 1992 288 annexe ch. 12]
-[^56]: O du 17 juin 1996 (RO 1996 1805)
-[^57]: ACF du 26 janv. 1996
-[^58]: RO 2004 1385; FF 2002 1911 5128
-[^59]: Les mod. peuvent être consultées au RO 1996 546.
+[^56]: [RO 1986 874, 1992 288 annexe ch. 12]
+[^57]: O du 17 juin 1996 (RO 1996 1805)
+[^58]: ACF du 26 janv. 1996
+[^59]: RO 2004 1385; FF 2002 1911 5128
+[^60]: Les mod. peuvent être consultées au RO 1996 546.
