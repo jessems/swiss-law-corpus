@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "782.11"
 title: "Kantonale Gewässerschutzverordnung"
 lang: "de"
-version: "2020-03-01"
-source: "https://www.lexfind.ch/tolv/221914/de"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/262527/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3585"
 format: "pdf"
 ---
@@ -14,16 +14,17 @@ format: "pdf"
 782.11
 
 Kantonale Gewässerschutzverordnung (kGSchV)
-Vom 13. Dezember 2005 (Stand 1. März 2020)
+Vom 13. Dezember 2005 (Stand 1. Juli 2023)
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf § 74 Absatz 2 der Kantonsverfassung1),
+gestützt auf 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
+17. Mai 19841),
 beschliesst:
 
 1 Allgemeine Bestimmungen
 § 1
 Geltungsbereich
 1
-Diese Verordnung regelt den Vollzug des eidgenössischen Gewässerschutzrechts und des kantonalen Gesetzes vom 5. Juni 20032) über den Gewässerschutz.
+Diese Verordnung regelt den Vollzug des eidgenössischen Gewässerschutzrechts und des kantonalen Gesetzes über den Gewässerschutz vom 5. Juni 20032).
 
 2 Abwasser
 
@@ -32,7 +33,7 @@ Diese Verordnung regelt den Vollzug des eidgenössischen Gewässerschutzrechts u
 Regionaler Entwässerungsplan (REP)
 1
 Die Bau- und Umweltschutzdirektion erstellt für die Gewässereinzugsgebiete
-Birs, Birsig und Ergolz je einen REP. Die REP werden durch den Regierungs rat erlassen und in geeigneter Form publiziert.
+Birs, Birsig und Ergolz je einen REP. Die REP werden durch den Regierungsrat erlassen und in geeigneter Form publiziert.
 2
 Der REP beinhaltet die Zustandserfassung, ein Gewässerentwicklungskonzept und einen Massnahmenkatalog. Dabei werden insbesondere berücksichtigt: in einer interdisziplinären Betrachtungsweise
 a.
@@ -40,9 +41,8 @@ der Zustand und die Belastungen aller wichtigen ober- und unterirdischen
 Gewässer erhoben;
 b.
 die geeigneten und priorisierten ökologischen Ziele für die ober- und unterirdischen Gewässer durch Massnahmen konkretisiert;
-
-1) GS 29.276, SGS 100
-2) GS 35.375, SGS 782
+1) SGS 100
+2) SGS 782
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -54,7 +54,7 @@ GS 35.0766
 
 c.
 
-die technischen und wirtschaftlichen Aspekte der Siedlungsentwässerung, der Wassernutzung und der Landwirtschaft soweit notwendig festgelegt;
+die technischen und wirtschaftlichen Aspekte der Siedlungsentwässerung, der Wassernutzung und der Landwirtschaft, soweit notwendig, festgelegt;
 d.
 die Ziele des Natur- und Landschaftsschutz berücksichtigt;
 e.
@@ -65,7 +65,8 @@ den REP eingeladen.
 § 3
 Zustimmung Kanton
 1
-Die Bau- und Umweltschutzdirektion erteilt die Zustimmung gemäss § 3 Absatz 3 des Gesetzes über den Gewässerschutz vom 5. Juni 20033).
+Die Bau- und Umweltschutzdirektion erteilt die Zustimmung gemäss
+§ 3 Abs. 3 des Gesetzes über den Gewässerschutz vom 5. Juni 20033).
 § 4
 Kläranlagenbetreiber
 1
@@ -81,7 +82,7 @@ Genereller Entwässerungsplan (GEP)
 Der Kanton erlässt in Zusammenarbeit mit den Gemeinden eine «Richtlinie
 Datenstruktur Siedlungsentwässerung» («DSS-Richtlinie»).
 2
-Gemeinden, ARA-Betreiber und Unternehmen gemäss § 3 Abs. 3 des Gesetzes vom 5. Juni 20034) über den Gewässerschutz sorgen dafür, dass alle GEPDaten nach der DSS-Richtlinie erfasst, nachgeführt und einmal jährlich an die
+Gemeinden, ARA-Betreiber und Unternehmen gemäss § 3 Abs. 3 des Gesetzes über den Gewässerschutz vom 5. Juni 20034) sorgen dafür, dass alle GEPDaten nach der DSS-Richtlinie erfasst, nachgeführt und einmal jährlich an die
 Bau- und Umweltschutzdirektion eingereicht werden.
 3
 Weitere interessierte Werkeigentümer können ihre GEP relevanten Daten, die
@@ -91,8 +92,8 @@ einreichen.
 Für die regierungsrätliche Genehmigung einer Teil- oder Vollrevision eines
 GEP muss der vollständige Datensatz gemäss DSS-Richtlinie eingereicht werden.
 
-3) GS 35.375, SGS 782
-4) GS 35.0375, SGS 782
+3) SGS 782
+4) SGS 782
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -111,7 +112,7 @@ oder vor einer Versickerung nicht einer Reinigung unterzogen werden muss.
 Eine Abwasserreinigung ist erforderlich, wenn die direkte Einleitung oder Versickerung zu nachteiligen physikalischen, chemischen oder biologischen Veränderungen des Wassers führt.
 2
 Die Zulässigkeit und die Bewilligungspflicht von Versickerungen und Einleitungen in ein Gewässer sind in Anhang 6 enthalten, der in der gedruckten Gesetzessammlung nicht publiziert wird, sondern auf der Homepage des Kantons
-Basel-Landschaft abrufbar5).
+Basel-Landschaft abrufbar.5)
 3
 Bewilligte Versickerungen sind durch die Gemeinden in einem Kataster festzuhalten.
 
@@ -120,15 +121,16 @@ Bewilligte Versickerungen sind durch die Gemeinden in einem Kataster festzuhalte
 Zuständigkeit
 1
 Das Amt für Umweltschutz und Energie erteilt die Bewilligungen gemäss
-§ 7 Absatz 2 und § 9 des kantonalen Gewässerschutzgesetzes sowie gemäss
-Art. 22 Absatz 2 des Bundesgesetzes über den Gewässerschutz und ist für die
+§ 7 Abs. 2 und § 9 des kantonalen Gewässerschutzgesetzes sowie gemäss
+Art. 22 Abs. 2 des Bundesgesetzes über den Gewässerschutz und ist für die
 Überwachung der Betriebe mit Nutztierhaltung zuständig.
 2
 Muss Abwasser einer Vorbehandlung unterzogen werden, umfasst die Abwasserbewilligung auch das Zuleitungssystem bis zur Vorbehandlungsanlage.
 3
-Ist ausser der kommunalen Kanalisationsbewilligung gemäss § 4 Absatz 3
-und § 7 Absatz 1 des Gewässerschutzgesetzes eine kantonale Abwasserbewilligung erforderlich, stellen die Gemeinden dem Amt für Umweltschutz und
-Energie die Gesuchsunterlagen zu.
+Ist ausser der kommunalen Kanalisationsbewilligung gemäss § 4 Abs. 3 und
+§ 7 Abs. 1 des Gewässerschutzgesetzes eine kantonale Abwasserbewilligung
+erforderlich, stellen die Gemeinden dem Amt für Umweltschutz und Energie die
+Gesuchsunterlagen zu.
 
 2.4 Abwassereinleitung und -versickerung
 § 7
@@ -136,7 +138,7 @@ Anforderungen an das Abwasser
 1
 Die Einleitung von Abwasser, das desinfizierende Wirkstoffe enthält, in ein
 Gewässer und seine Versickerung sind nur dann zulässig, wenn der Richtwert
-von 0,05 mg/l des desinfizierenden Wirkstoffes (z.B. Gesamtchlor) nicht überschritten wird.
+von 0,05 mg/l des desinfizierenden Wirkstoffes (z. B. Gesamtchlor) nicht überschritten wird.
 
 5) Anhang 6 ist in den Dateianhängen am Schluss dieses Erlasses enthalten.
 6) SGS 782, SR 814.20
@@ -267,8 +269,8 @@ werden die in 1 Jahr abgeleiteten Schmutz- und Regenwassermengen pro
 Gemeinde zugrunde gelegt. *
 1bis
 Die Kosten für Fremdwasser überbinden die Kläranlagenbetreiber den
-Gemeinden im Einzugsgebiet einer Kläranlage dann, wenn der Fremdwasseranteil auf der Kläranlage 30 % der in 1 Jahr auf die Kläranlage abgeleiteten
-Abwassermenge übersteigt. *
+Gemeinden im Einzugsgebiet einer Kläranlage dann, wenn der Fremdwasseranteil an der auf die Kläranlage abgeleiteten Menge von Schmutz- und
+Fremdwasser mehr als 30 % beträgt. *
 2
 Für den Abwasserzweckverband Laufental - Lüsseltal sind die Bestimmungen
 seines Organisationsreglements für die Kostenüberbindung an die Verbandsgemeinden massgebend.
@@ -286,7 +288,9 @@ Regenwasser
 c. * …
 1bis
 Der 30 % übersteigende Fremdwasseranteil auf einer Kläranlage gemäss
-§ 15 Abs. 1bis wird den Gemeinden im Verhältnis der pro Gemeinde abgeleiteten Schmutzwassermenge in Rechnung gestellt. *
+§ 15 Abs. 1bis wird den Gemeinden im Verhältnis der pro Gemeinde abgeleiteten Schmutzwassermenge in Rechnung gestellt, wobei die Kosten für den
+Fremdwasseranteil maximal auf die Höhe der Kosten für das abgeleitete
+Schmutzwasser begrenzt werden. *
 2
 Der Regierungsrat legt die Kostenanteile jährlich gemäss Abs. 1 sowie die
 sich daraus ergebenden Kostensätze (CHF/m³) in der Abwasserrechnung
@@ -302,7 +306,6 @@ die Schmutzwasserkanalisation abgeleitete Wassermenge kann von den
 Gemeinden in Abzug gebracht werden.
 3
 Die Gemeinden liefern den Kläranlagenbetreibern die Angaben über die jährlich verbrauchten, gebührenpflichtigen Wassermengen.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0766
@@ -361,7 +364,7 @@ GS 35.0766
 Abwasserrechnungen der Gemeinden
 1
 Weist eine Wasserbezügerin oder ein Wasserbezüger nach, dass mehr als
-20% oder mehr als 500 m³/Jahr der verbrauchten Wassermenge nicht in die
+20 % oder mehr als 500 m³/Jahr der verbrauchten Wassermenge nicht in die
 Schmutz- oder Mischwasserkanalisation abgeleitet wurde, ist diese Menge bei
 der Gebührenerhebung in Abzug zu bringen.
 2
@@ -386,16 +389,16 @@ Gebühren
 1
 Gebühren werden erhoben für:
 a.
-die Erteilung von Bewilligungen nach § 7 Absatz 2 und § 9 des Gesetzes
+die Erteilung von Bewilligungen nach § 7 Abs. 2 und § 9 des Gesetzes
 über den Gewässerschutz7) gemäss Anhang 1;
 b.
 die Erteilung von Bewilligungen für Anlagen nach Art. 22 des Bundesgesetzes über den Schutz der Gewässer8) gemäss Anhang 2;
 c.
 Einsätze und deren Nachbearbeitung durch den Schadendienst zur Verhinderung und Bekämpfung von Gewässerverunreinigungen gemäss Anhang 3;
 d.
-Weitere hoheitliche Anordnungen, wie Sanierungsverfügungen und Nachkontrollen, nach Aufwand.
+weitere hoheitliche Anordnungen, wie Sanierungsverfügungen und Nachkontrollen, nach Aufwand.
 
-7) GS 35.375, SGS 782
+7) SGS 782
 8) SR 814.20
 
 * Änderungstabellen am Schluss des Erlasses
@@ -422,9 +425,11 @@ Fälligkeit, Verzugszins, Mahngebühr
 1
 Die Fälligkeit zur Bezahlung der Gebühren tritt 30 Tage nach der Rechnungsstellung ein.
 2
-Nach Eintritt des Fälligkeitstermins wird ein Verzugszins von 5% erhoben, un abhängig davon, ob eine Gebührenrechnung rechtskräftig ist.
+Nach Eintritt des Fälligkeitstermins wird ein Verzugszins von 5 % erhoben,
+unabhängig davon, ob eine Gebührenrechnung rechtskräftig ist.
 3
-Die Mahngebühren betragen ab der 2. und für jede weitere Mahnung CHF 60.
+Die Mahngebühren betragen ab der 2. und für jede weitere Mahnung
+CHF 60.–.
 
 4.4 Beiträge an Abwasseranlagen ausserhalb des Bereichs der
 öffentlichen Kanalisation (§ 15 GSchG BL)
@@ -438,12 +443,13 @@ zuständige Behörde höhere Beiträge bewilligen, für Lösungen mit einem unte
 3
 Die zur Berechnung des Beitrags als Vergleich beigezogenen Anschlusskosten in der Bauzone setzen sich zusammen:
 a.
-aus den durchschnittlichen Kosten für den Anschlusskanal (inkl. Sammelschacht) an die öffentliche Kanalisation für eine vergleichbare Liegenschaft, mindestens CHF 10'000 und höchstens CHF 20'000;
+aus den durchschnittlichen Kosten für den Anschlusskanal (inkl. Sammelschacht) an die öffentliche Kanalisation für eine vergleichbare Liegenschaft, mindestens CHF 10'000.– und höchstens CHF 20'000.–;
 b.
 bei Kleinkläranlagen zusätzlich aus dem Beitrag für den Anschluss an die
-öffentliche Kanalisation für eine vergleichbare Liegenschaft. Dieser Betrag berechnet sich aus der überbauten Fläche der Gebäude (Grundriss),
-in welchen häusliches Abwasser anfällt, multipliziert mit dem Beitragssatz
-von CHF 80/m².
+öffentliche Kanalisation für eine vergleichbare Liegenschaft; dieser Betrag
+berechnet sich aus der überbauten Fläche der Gebäude (Grundriss), in
+welchen häusliches Abwasser anfällt, multipliziert mit dem Beitragssatz
+von CHF 80.–/m².
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -456,27 +462,27 @@ GS 35.0766
 § 28
 Einreichung und Prüfung der Gesuche
 1
-Beitragsgesuche sind rechtzeitig, spätestens aber 1 Monat vor Baubeginn
+Beitragsgesuche sind rechtzeitig, spätestens aber 1 Monat vor Baubeginn,
 dem Amt für Umweltschutz und Energie zur Prüfung einzureichen. Dem Gesuch sind alle für die Prüfung notwendigen Unterlagen beizulegen.
 § 29
 Zuständigkeit für Beitragsentscheide
 1
-Das Amt für Umweltschutz und Energie entscheidet über Beiträge von weniger als CHF 30'000.
+Das Amt für Umweltschutz und Energie entscheidet über Beiträge von weniger als CHF 30'000.–.
 2
 Die Bau- und Umweltschutzdirektion entscheidet über Beiträge von
-CHF 30'000 bis CHF 100'000.
+CHF 30'000.– bis CHF 100'000.–.
 3
-Der Regierungsrat entscheidet über Beiträge von mehr als CHF 100'000.
+Der Regierungsrat entscheidet über Beiträge von mehr als CHF 100'000.–.
 § 30
 Auszahlung
 1
 Das Amt für Umweltschutz und Energie verfügt aufgrund der Beitragszusicherung die Auszahlung, sobald:
 a.
-die Arbeiten abgeschlossen sind,
+die Arbeiten abgeschlossen sind;
 b.
-die Abrechnungsunterlagen vollständig vorliegen,
+die Abrechnungsunterlagen vollständig vorliegen;
 c.
-die Anlagen abgenommen sind und
+die Anlagen abgenommen sind; und
 d.
 die mit der Beitragszusicherung verbundenen Auflagen und Bedingungen
 erfüllt sind, soweit dies bereits möglich ist.
@@ -487,9 +493,9 @@ Rückerstattung von Beiträgen
 1
 Beiträge sind teilweise oder ganz zurückzuerstatten, wenn:
 a.
-sie zu Unrecht bezogen wurden,
+sie zu Unrecht bezogen wurden;
 b.
-ein erstellter Bau oder eine Anlage vor Ablauf von 2/3 der üblichen Nutzungsdauer aufgegeben oder ihrem Zweck entfremdet wird oder
+ein erstellter Bau oder eine Anlage vor Ablauf von 2/3 der üblichen Nutzungsdauer aufgegeben oder ihrem Zweck entfremdet wird; oder
 c.
 wichtige Bedingungen und Auflagen nicht eingehalten werden, insbesondere jene zur ordnungsgemässen Abwasserentsorgung.
 § 32
@@ -514,7 +520,8 @@ GS 35.0766
 § 34
 Übergangsbestimmungen
 1
-Die Kostenüberbindung an Gewerbe- und Industriebetriebe gemäss § 21 Absatz 4 der vorliegenden Verordnung erfolgt spätestens 2 Jahre nach deren Inkrafttreten.
+Die Kostenüberbindung an Gewerbe- und Industriebetriebe gemäss
+§ 21 Abs. 4 der vorliegenden Verordnung erfolgt spätestens 2 Jahre nach deren Inkrafttreten.
 2
 Die Kostenüberbindung gemäss § 15 Abs. 1 und Abs. 1bis erfolgt erstmals für
 das Jahr 2019 im Jahr 2020. *
@@ -525,19 +532,18 @@ Aufhebung bisherigen Rechts
 1
 Durch diese Verordnung werden aufgehoben:
 a.
-die Verordnung vom 28. März 1995 9) über die Gebühren für den Vollzug
-des Gewässerschutzrechts;
+die Verordnung über die Gebühren für den Vollzug des Gewässerschutzrechts vom 28. März 19959);
 b.
-die Verordnung vom 28. März 1995 10) über den Schadendienst für
-Gewässerverunreinigungen ;
+die Verordnung über den Schadendienst für Gewässerverunreinigungen
+vom 28. März 199510);
 c.
-die Verordnung vom 19. November 1996 11) über Beiträge an Abwasseranlagen ausserhalb der öffentlichen Kanalisation.
+die Verordnung über Beiträge an Abwasseranlagen ausserhalb der öffentlichen Kanalisation vom 19. November 199611).
 § 36
 Inkrafttreten
 1
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
-9) GS 32.154, SGS 782.11
+9) GS 32.154
 10) GS 32.151, SGS 782.22
 11) GS 32.664, SGS 782.41
 
@@ -674,7 +680,7 @@ GS 2019.017
 
 01.05.2019
 
-§ 16 Abs. 1, lit. a.
+§ 16 Abs. 1, Bst. a.
 
 geändert
 
@@ -684,7 +690,7 @@ GS 2019.017
 
 01.05.2019
 
-§ 16 Abs. 1, lit. b.
+§ 16 Abs. 1, Bst. b.
 
 geändert
 
@@ -694,7 +700,7 @@ GS 2019.017
 
 01.05.2019
 
-§ 16 Abs. 1, lit. c.
+§ 16 Abs. 1, Bst. c.
 
 aufgehoben
 
@@ -780,6 +786,26 @@ eingefügt
 
 GS 2020.009
 
+06.06.2023
+
+01.07.2023
+
+§ 15 Abs. 1bis
+
+geändert
+
+GS 2023.041
+
+06.06.2023
+
+01.07.2023
+
+§ 16 Abs. 1bis
+
+geändert
+
+GS 2023.041
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0766
@@ -788,7 +814,7 @@ GS 35.0766
 
 13
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraf
 Element
 
 Beschlussdatum
@@ -909,6 +935,16 @@ eingefügt
 
 GS 2019.017
 
+§ 15 Abs. 1bis
+
+06.06.2023
+
+01.07.2023
+
+geändert
+
+GS 2023.041
+
 § 16 Abs. 1
 
 26.03.2019
@@ -919,7 +955,7 @@ geändert
 
 GS 2019.017
 
-§ 16 Abs. 1, lit. a.
+§ 16 Abs. 1, Bst. a.
 
 26.03.2019
 
@@ -929,7 +965,7 @@ geändert
 
 GS 2019.017
 
-§ 16 Abs. 1, lit. b.
+§ 16 Abs. 1, Bst. b.
 
 26.03.2019
 
@@ -939,7 +975,7 @@ geändert
 
 GS 2019.017
 
-§ 16 Abs. 1, lit. c.
+§ 16 Abs. 1, Bst. c.
 
 26.03.2019
 
@@ -958,6 +994,16 @@ GS 2019.017
 eingefügt
 
 GS 2019.017
+
+§ 16 Abs. 1bis
+
+06.06.2023
+
+01.07.2023
+
+geändert
+
+GS 2023.041
 
 § 16 Abs. 2
 
