@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/613"
 title: "Legge federale del 21 giugno 2013 sulla protezione dello stemma della Svizzera e di altri segni pubblici (Legge sulla protezione degli stemmi, LPSt)"
 short: "LPSt"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/613/20220101/it/xml/fedlex-data-admin-ch-eli-cc-2015-613-20220101-it-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/613/20230701/it/xml/fedlex-data-admin-ch-eli-cc-2015-613-20230701-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Legge federale<br>sulla protezione dello stemma della Svizzera<br>e di altri segni pubblici
 
-(Legge sulla protezione degli stemmi, LPSt**[^1]**)
+(Legge sulla protezione degli stemmi, LPSt[^1])
 
-del 21 giugno 2013 (Stato 1° gennaio 2022)
+del 21 giugno 2013 (Stato 1° luglio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -256,13 +256,13 @@ Il giudice trasmette all’IPI senza indugio, in versione integrale e gratuitame
 - d. usa una designazione ufficiale o una designazione che può essere confusa con essa;
 - e. usa un segno figurativo o verbale svizzero o estero.
 
-<sup>2</sup> Se agisce per mestiere, l’autore del reato è punito con una pena detentiva fino a cinque anni o con una pena pecuniaria. Con la pena detentiva è cumulata una pena pecuniaria.
+<sup>2</sup> Se agisce per mestiere, l’autore del reato è punito con una pena detentiva fino a cinque anni o con una pena pecuniaria. ...[^11]
 
-<sup>3</sup> È fatto salvo l’articolo 64 LPM[^11].
+<sup>3</sup> È fatto salvo l’articolo 64 LPM[^12].
 
 ###### Art. 29 Infrazioni commesse nell’azienda
 
-Alle infrazioni commesse in un’azienda da un subordinato, da un mandatario o da un rappresentante si applicano gli articoli 6 e 7 della legge federale del 22 marzo 1974[^12] sul diritto penale amministrativo.
+Alle infrazioni commesse in un’azienda da un subordinato, da un mandatario o da un rappresentante si applicano gli articoli 6 e 7 della legge federale del 22 marzo 1974[^13] sul diritto penale amministrativo.
 
 ###### Art. 30 Confisca
 
@@ -274,11 +274,11 @@ Anche in caso di assoluzione, il giudice può ordinare la confisca o la distruzi
 
 <sup>2</sup> L’IPI può sporgere denuncia all’autorità di perseguimento penale competente e avvalersi nel procedimento dei diritti dell’accusatore privato.
 
-# Capitolo 5: Intervento dell’Ufficio federale della dogana e della sicurezza dei confini[^13]
+# Capitolo 5: Intervento dell’Ufficio federale della dogana e della sicurezza dei confini[^14]
 
 ###### Art. 32
 
-<sup>1</sup> All’intervento dell’Ufficio federale della dogana e della sicurezza dei confini (UDSC) si applicano per analogia gli articoli 70–72*h*LPM[^14].[^15]
+<sup>1</sup> All’intervento dell’Ufficio federale della dogana e della sicurezza dei confini (UDSC) si applicano per analogia gli articoli 70–72*h*LPM[^15].[^16]
 
 <sup>2</sup> Può domandare l’intervento chi è legittimato all’azione civile secondo gli articoli 20, 21 o 22.
 
@@ -314,7 +314,7 @@ Per i marchi di servizi, sussistono circostanze particolari se è dimostrato che
 
 <sup>5</sup> La competente autorità cantonale può, su domanda, autorizzare di proseguire l’uso degli stemmi dei Cantoni, distretti, circoli e Comuni. Il diritto cantonale disciplina le condizioni dell’autorizzazione.
 
-<sup>6</sup> La prosecuzione dell’uso non deve trarre in inganno in merito alla provenienza geografica ai sensi degli articoli 47–50 LPM[^16], alla cittadinanza dell’utente, dell’azienda, della ditta, dell’associazione o della fondazione oppure in merito alla situazione commerciale dell’utente, quale in particolare supposti rapporti ufficiali con la Confederazione o con un Cantone. Il diritto a proseguire l’uso può essere trasmesso per successione o alienato solo con l’azienda o la parte dell’azienda a cui appartiene il segno.
+<sup>6</sup> La prosecuzione dell’uso non deve trarre in inganno in merito alla provenienza geografica ai sensi degli articoli 47–50 LPM[^17], alla cittadinanza dell’utente, dell’azienda, della ditta, dell’associazione o della fondazione oppure in merito alla situazione commerciale dell’utente, quale in particolare supposti rapporti ufficiali con la Confederazione o con un Cantone. Il diritto a proseguire l’uso può essere trasmesso per successione o alienato solo con l’azienda o la parte dell’azienda a cui appartiene il segno.
 
 ###### Art. 36 Contrassegni non ancora registrati
 
@@ -324,9 +324,9 @@ Se all’entrata in vigore della presente legge sono pendenti domande di registr
 
 <sup>1</sup> La presente legge sottostà a referendum facoltativo.
 
-<sup>2</sup> Entra in vigore contemporaneamente alla modifica del 21 giugno 2013[^17] della LPM[^18].
+<sup>2</sup> Entra in vigore contemporaneamente alla modifica del 21 giugno 2013[^18] della LPM[^19].
 
-Data dell’entrata in vigore: 1° gennaio 2017[^19]
+Data dell’entrata in vigore: 1° gennaio 2017[^20]
 
 Allegato 1
 
@@ -386,14 +386,14 @@ I
 
 Gli atti normativi qui appresso sono abrogati:
 
-- 1. legge federale del 5 giugno 1931[^20] per la protezione degli stemmi pubblici e di altri segni pubblici;
-- 2. risoluzione federale del 12 dicembre 1889[^21] sullo stemma della Confederazione.
+- 1. legge federale del 5 giugno 1931[^21] per la protezione degli stemmi pubblici e di altri segni pubblici;
+- 2. risoluzione federale del 12 dicembre 1889[^22] sullo stemma della Confederazione.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^22]
+...[^23]
 
 [^1]: Abbreviazione rettificata dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
 [^2]: RS 101
@@ -405,15 +405,16 @@ Gli atti normativi qui appresso sono modificati come segue:
 [^8]: RS 232.11
 [^9]: RS 232.11
 [^10]: RS 220
-[^11]: RS 232.11
-[^12]: RS 313.0
-[^13]: Nuovo testo giusta il n. I 5 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
-[^14]: RS 232.11
-[^15]: Nuovo testo giusta il n. I 5 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
-[^16]: RS 232.11
-[^17]: RU 2015 3631
-[^18]: RS 232.11
-[^19]: DCF del 2 set. 2015.
-[^20]: [CS 2 919; RU 2006 2197 all. n. 25, 2008 3437 II 13]
-[^21]: [CS 1 143]
-[^22]: Le mod. possono essere consultate alla RU 2015 3679.
+[^11]: Per. abrogato dal n. I 9 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^12]: RS 232.11
+[^13]: RS 313.0
+[^14]: Nuovo testo giusta il n. I 5 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^15]: RS 232.11
+[^16]: Nuovo testo giusta il n. I 5 dell’O del 12 giu. 2020 sull’adeguamento di leggi in seguito al cambiamento della designazione dell’Amministrazione federale delle dogane nel quadro del suo ulteriore sviluppo, in vigore dal 1° gen. 2022 (RU 2020 2743).
+[^17]: RS 232.11
+[^18]: RU 2015 3631
+[^19]: RS 232.11
+[^20]: DCF del 2 set. 2015.
+[^21]: [CS 2 919; RU 2006 2197 all. n. 25, 2008 3437 II 13]
+[^22]: [CS 1 143]
+[^23]: Le mod. possono essere consultate alla RU 2015 3679.

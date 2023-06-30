@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/613"
 title: "Bundesgesetz vom 21. Juni 2013 über den Schutz des Schweizerwappens und anderer öffentlicher Zeichen (Wappenschutzgesetz, WSchG)"
 short: "WSchG"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/613/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2015-613-20220101-de-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/613/20230701/de/xml/fedlex-data-admin-ch-eli-cc-2015-613-20230701-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über den Schutz des Schweizerwappens und<br>anderer öffentlich
 
 (Wappenschutzgesetz, WSchG)
 
-vom 21. Juni 2013 (Stand am 1. Januar 2022)
+vom 21. Juni 2013 (Stand am 1. Juli 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -256,13 +256,13 @@ Mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe wird bestraft, wer vor
 - d. eine amtliche Bezeichnung oder eine damit verwechselbare Bezeichnung gebraucht;
 - e. ein nationales Bild- oder Wortzeichen des In- oder Auslandes gebraucht.
 
-<sup>2</sup> Handelt die Täterin oder der Täter gewerbsmässig, so ist die Strafe Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe. Mit der Freiheitsstrafe ist eine Geldstrafe zu verbinden.
+<sup>2</sup> Handelt die Täterin oder der Täter gewerbsmässig, so ist die Strafe Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe. …[^10]
 
-<sup>3</sup> Artikel 64 MSchG[^10] bleibt vorbehalten.
+<sup>3</sup> Artikel 64 MSchG[^11] bleibt vorbehalten.
 
 ###### Art. 29 Widerhandlungen in Geschäftsbetrieben
 
-Bei Widerhandlungen in Geschäftsbetrieben durch Untergebene, Beauftragte oder Vertreterinnen oder Vertreter gelten die Artikel 6 und 7 des Bundesgesetzes vom 22. März 1974[^11] über das Verwaltungsstrafrecht.
+Bei Widerhandlungen in Geschäftsbetrieben durch Untergebene, Beauftragte oder Vertreterinnen oder Vertreter gelten die Artikel 6 und 7 des Bundesgesetzes vom 22. März 1974[^12] über das Verwaltungsstrafrecht.
 
 ###### Art. 30 Einziehung
 
@@ -274,11 +274,11 @@ Das Gericht kann, selbst im Falle eines Freispruchs die Einziehung oder Vernicht
 
 <sup>2</sup> Das IGE kann bei der zuständigen Strafverfolgungsbehörde Anzeige erstatten und im Verfahren die Rechte einer Privatklägerschaft wahrnehmen.
 
-# 5. Kapitel: Hilfeleistung des Bundesamtes für Zoll und Grenzsicherheit[^12]
+# 5. Kapitel: Hilfeleistung des Bundesamtes für Zoll und Grenzsicherheit[^13]
 
 ###### Art. 32
 
-<sup>1</sup> Für die Hilfeleistung des Bundesamtes für Zoll und Grenzsicherheit (BAZG) gelten die Artikel 70–72*h*MSchG[^13] sinngemäss.[^14]
+<sup>1</sup> Für die Hilfeleistung des Bundesamtes für Zoll und Grenzsicherheit (BAZG) gelten die Artikel 70–72*h*MSchG[^14] sinngemäss.[^15]
 
 <sup>2</sup> Wer nach Artikel 20, 21 oder 22 zur Zivilklage berechtigt ist, kann Antrag auf Hilfeleistung stellen.
 
@@ -314,7 +314,7 @@ Bei Dienstleistungsmarken liegen besondere Umstände vor, wenn nachgewiesen wird
 
 <sup>5</sup> Die zuständige kantonale Behörde kann auf Antrag hin die Weiterbenützung des Wappens der Kantone, Bezirke, Kreise und Gemeinden gestatten. Das kantonale Recht regelt die entsprechenden Voraussetzungen.
 
-<sup>6</sup> Die Weiterbenützung darf nicht zu einer Täuschung über die geografische Herkunft im Sinne der Artikel 47–50 MSchG[^15], über die Nationalität der Benutzerin oder des Benutzers, des Geschäfts, der Firma, des Vereins, der Stiftung oder über geschäftliche Verhältnisse der benutzenden Person, wie namentlich über angebliche amtliche Beziehungen zur Eidgenossenschaft oder zu einem Kanton, führen. Das Weiterbenutzungsrecht kann nur mit dem Geschäftsbetrieb oder dem Teil des Geschäftsbetriebes, zu dem das Zeichen gehört, vererbt oder veräussert werden.
+<sup>6</sup> Die Weiterbenützung darf nicht zu einer Täuschung über die geografische Herkunft im Sinne der Artikel 47–50 MSchG[^16], über die Nationalität der Benutzerin oder des Benutzers, des Geschäfts, der Firma, des Vereins, der Stiftung oder über geschäftliche Verhältnisse der benutzenden Person, wie namentlich über angebliche amtliche Beziehungen zur Eidgenossenschaft oder zu einem Kanton, führen. Das Weiterbenutzungsrecht kann nur mit dem Geschäftsbetrieb oder dem Teil des Geschäftsbetriebes, zu dem das Zeichen gehört, vererbt oder veräussert werden.
 
 ###### Art. 36 Bisher nicht eingetragene Kennzeichen
 
@@ -324,9 +324,9 @@ Sind beim Inkrafttreten dieses Gesetzes Eintragungsgesuche für Marken oder Desi
 
 <sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-<sup>2</sup> Es tritt zusammen mit der Änderung vom 21. Juni 2013[^16] des MSchG[^17] in Kraft.
+<sup>2</sup> Es tritt zusammen mit der Änderung vom 21. Juni 2013[^17] des MSchG[^18] in Kraft.
 
-Inkrafttreten: 1. Januar 2017[^18]
+Inkrafttreten: 1. Januar 2017[^19]
 
 Anhang 1
 
@@ -386,14 +386,14 @@ I
 
 Folgende Erlasse werden aufgehoben:
 
-- 1. Bundesgesetz vom 5. Juni 1931[^19] zum Schutz öffentlicher Wappen und anderer öffentlicher Zeichen
-- 2. Bundesbeschluss vom 12. Dezember 1889[^20] betreffend das eidgenössische Wappen
+- 1. Bundesgesetz vom 5. Juni 1931[^20] zum Schutz öffentlicher Wappen und anderer öffentlicher Zeichen
+- 2. Bundesbeschluss vom 12. Dezember 1889[^21] betreffend das eidgenössische Wappen
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-...[^21]
+…[^22]
 
 [^1]: SR 101
 [^2]: BBl 2009 8533
@@ -404,15 +404,16 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^7]: SR 232.11
 [^8]: SR 232.11
 [^9]: SR 220
-[^10]: SR 232.11
-[^11]: SR 313.0
-[^12]: Fassung gemäss Ziff. I 5 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
-[^13]: SR 232.11
-[^14]: Fassung gemäss Ziff. I 5 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
-[^15]: SR 232.11
-[^16]: AS 2015 3631
-[^17]: SR 232.11
-[^18]: BRB vom 2. Sept. 2015
-[^19]: [BS 2 935; AS 2006 2197 Anhang Ziff. 25, 2008 3437 Ziff. II 13]
-[^20]: [AS 1 147]
-[^21]: Die Änderungen können unter AS 2015 3679 konsultiert werden.
+[^10]: Zweiter Satz aufgehoben durch Ziff. I 9 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, mit Wirkung seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^11]: SR 232.11
+[^12]: SR 313.0
+[^13]: Fassung gemäss Ziff. I 5 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^14]: SR 232.11
+[^15]: Fassung gemäss Ziff. I 5 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^16]: SR 232.11
+[^17]: AS 2015 3631
+[^18]: SR 232.11
+[^19]: BRB vom 2. Sept. 2015
+[^20]: [BS 2 935; AS 2006 2197 Anhang Ziff. 25; 2008 3437 Ziff. II 13]
+[^21]: [AS 1 147]
+[^22]: Die Änderungen können unter AS 2015 3679 konsultiert werden.

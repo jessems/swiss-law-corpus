@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/613"
 title: "Federal Act of 21 June 2013 on the Protection of the Swiss Coat of Arms and Other Public Signs (Coat of Arms Protection, CAPA)"
 short: "CAPA"
 lang: "en"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/613/20220101/en/xml/fedlex-data-admin-ch-eli-cc-2015-613-20220101-en-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/613/20230701/en/xml/fedlex-data-admin-ch-eli-cc-2015-613-20230701-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act<br>on the Protection of the Swiss Coat of Arms and Other Public Sign
 
 (Coat of Arms Protection Act, CAPA)
 
-of 21 June 2013 (Status as of 1 January 2022)
+of 21 June 2013 (Status as of 1 July 2023)
 
 The Federal Assembly of the Swiss Confederation
 
@@ -258,13 +258,13 @@ Any person who wilfully and unlawfully commits any of the following acts is liab
 - d. uses an official designation or a designation that could be confused with it;
 - e. uses a domestic or foreign national figurative or word sign.
 
-<sup>2</sup> If the offender acts for commercial gain, the penalty is a custodial sentence not exceeding five years or a monetary penalty. The custodial sentence shall be combined with a monetary penalty.
+<sup>2</sup> If the offender acts for commercial gain, the penalty is a custodial sentence not exceeding five years or a monetary penalty. …[^10]
 
-<sup>3</sup> Article 64 TmPA[^10] remains reserved.
+<sup>3</sup> Article 64 TmPA[^11] remains reserved.
 
 ###### Art. 29 Offences committed within a business
 
-Articles 6 and 7 of the Federal Act of 22 March 1974[^11] on Administrative Criminal Law apply to offences committed within a business by subordinates, agents or representatives.
+Articles 6 and 7 of the Federal Act of 22 March 1974[^12] on Administrative Criminal Law apply to offences committed within a business by subordinates, agents or representatives.
 
 ###### Art. 30 Forfeiture
 
@@ -276,11 +276,11 @@ Even in the event of an acquittal, the court may order the forfeiture or destruc
 
 <sup>2</sup> The IPI may file a complaint with the competent prosecution authority and exercise the rights of a private claimant in proceedings.
 
-# Chapter 5 <br>Assistance provided by the Federal Office for Customs and Border Security[^12]
+# Chapter 5 <br>Assistance provided by the Federal Office for Customs and Border Security[^13]
 
 ###### Art. 32
 
-<sup>1</sup> With regard to assistance provided by the Federal Office for Customs and Border Security, Articles 70–72*h* TmPA[^13] apply by analogy.[^14]
+<sup>1</sup> With regard to assistance provided by the Federal Office for Customs and Border Security, Articles 70–72*h* TmPA[^14] apply by analogy.[^15]
 
 <sup>2</sup> A request for assistance may be filed by any person who is entitled to bring a civil action under Articles 20, 21 or 22.
 
@@ -316,7 +316,7 @@ For service trade marks, particular circumstances exist where it is shown that:
 
 <sup>5</sup> For coats of arms of the cantons, the communes and other public authorities recognised under cantonal law, the competent cantonal authority may, on request, authorise their continued use. The relevant provisions are governed by cantonal law.
 
-<sup>6</sup> Such continued use must not lead to any deception with regard to the geographical origin within the meaning of Article 47–50 TmPA[^15], with regard to the nationality of the user, the business, the company, the association or the foundation, or with regard to the commercial relations of the person making use of the sign, such as, in particular, alleged official relationships to the Confederation or to a canton. The right to continued use may only be inherited or sold together with the business or the part of the business to which the sign belongs.
+<sup>6</sup> Such continued use must not lead to any deception with regard to the geographical origin within the meaning of Article 47–50 TmPA[^16], with regard to the nationality of the user, the business, the company, the association or the foundation, or with regard to the commercial relations of the person making use of the sign, such as, in particular, alleged official relationships to the Confederation or to a canton. The right to continued use may only be inherited or sold together with the business or the part of the business to which the sign belongs.
 
 ###### Art. 36 Distinctive signs not previously registered
 
@@ -326,9 +326,9 @@ If, at the time of entry into force of this Act, applications for registration o
 
 <sup>1</sup> This Act is subject to an optional referendum.
 
-<sup>2</sup> It enters into force together with the Amendments of 21 June 2013[^16] of the TmPA[^17].
+<sup>2</sup> It enters into force together with the Amendments of 21 June 2013[^17] of the TmPA[^18].
 
-Commencement date: 1 January 2017[^18]
+Commencement date: 1 January 2017[^19]
 
 Annex 1
 
@@ -388,14 +388,14 @@ I
 
 The following enactments are repealed:
 
-- 1. Federal Act of 5 June 1931[^19] for the Protection of Public Coats of Arms and other Public Signs;
-- 2. Federal Decree of 12 December 1889[^20] concerning the Swiss Federal Coat of Arms.
+- 1. Federal Act of 5 June 1931[^20] for the Protection of Public Coats of Arms and other Public Signs;
+- 2. Federal Decree of 12 December 1889[^21] concerning the Swiss Federal Coat of Arms.
 
 II
 
 The enactments below are amended as follows:
 
-…[^21]
+…[^22]
 
 [^1]: 1 SR 101
 [^2]: BBl 2009 8533
@@ -406,15 +406,16 @@ The enactments below are amended as follows:
 [^7]: SR 232.11
 [^8]: SR 232.11
 [^9]: SR 220
-[^10]: SR 232.11
-[^11]: SR 313.0
-[^12]: Amended by No I 5 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change in the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
-[^13]: SR 232.11
-[^14]: Amended by No I 5 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change in the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
-[^15]: SR 232.11
-[^16]: AS 2015 3631
-[^17]: SR 232.11
-[^18]: FCD of 2 Sept. 2015.
-[^19]: [BS 2 935; AS 2006 2197 Annex No 25, 2008 3437 No II 13]
-[^20]: [BS 1 147]
-[^21]: The amendments may be consulted under AS 2015 3679.
+[^10]: Second sentence repealed by No I 9 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^11]: SR 232.11
+[^12]: SR 313.0
+[^13]: Amended by No I 5 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change in the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
+[^14]: SR 232.11
+[^15]: Amended by No I 5 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change in the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
+[^16]: SR 232.11
+[^17]: AS 2015 3631
+[^18]: SR 232.11
+[^19]: FCD of 2 Sept. 2015.
+[^20]: [BS 2 935; AS 2006 2197 Annex No 25, 2008 3437 No II 13]
+[^21]: [BS 1 147]
+[^22]: The amendments may be consulted under AS 2015 3679.
