@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "651.111"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211366/de"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/230736/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/642"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 zum Steuergesetz (StGV)
-Vom 11. September 2000 (Stand 1. Januar 2022)
+Vom 11. September 2000 (Stand 1. Juli 2023)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 188 Abs. 1, 227 Abs. 2 und 276 Abs. 2 des Steuergesetzes (StG)
@@ -55,7 +55,8 @@ Kinder unter gemeinsamer elterlicher Sorge (§ 21 Abs. 2 StG)
 mit Ausnahme des Erwerbseinkommens und der Grundstückgewinne, das Einkommen und Vermögen der Kinder dem Elternteil zugerechnet, dem der Kinderabzug gemäss § 42 Abs. 1 lit. a des Gesetzes zusteht.
 § 4
 Steueraufschub bei Generationenwechsel (§ 23 StG) *
-1 Ist der Erblasserin oder dem Erblasser ein Steueraufschub bewilligt worden, so wird
+1
+Ist der Erblasserin oder dem Erblasser ein Steueraufschub bewilligt worden, so wird
 dieser ohne ausdrückliche gegenteilige Anordnung der Erbberechtigten stillschweigend im Sinne von § 23 Abs. 2 des Gesetzes verlängert.
 2 Beim Ablauf eines Steueraufschubs gemäss § 23 des Gesetzes besteht kein Anspruch
 auf eine Besteuerung gemäss § 45 Abs. 1 lit. f des Gesetzes. Ausgenommen sind Steueraufschübe, die gestützt auf § 23 des Gesetzes vor dem 1. Januar 2011 gewährt wurden. In diesem Fall richtet sich die Besteuerung nach § 45 Abs. 1 lit. f des Gesetzes,
@@ -129,7 +130,8 @@ Kantons- und Gemeindesteuern der unselbstständig Erwerbenden dieselben Pauschal
 2. Fahrkosten (§ 35 Abs. 1 lit. a StG)
 1 Für die ersten 15'000 Kilometer wird für die notwendigen Fahrkosten zwischen
 Wohn- und Arbeitsstätte bei Benützung eines Privatautos der Pauschalabzug der direkten Bundessteuer gewährt. Für jeden weiteren Fahrkilometer wird ein um 20 Rappen tieferer Pauschalabzug gewährt.
-2 Für die Hin- und Rückfahrt über Mittag können die Steuerpflichtigen höchstens die
+2
+Für die Hin- und Rückfahrt über Mittag können die Steuerpflichtigen höchstens die
 Mehrkosten für auswärtige Verpflegung abziehen.
 § 14
 3. Wochenaufenthalt (§ 35 Abs. 1 lit. c StG)
@@ -217,14 +219,14 @@ Steuererklärung betragsmässig geltend zu machen.
 begründet sind, werden zum steuerbaren Einkommen aufgerechnet.
 § 22
 
-Nachweis für Forschungs- und Entwicklungsprojekte (§ 36 Abs. 2 lit. b
-Ziff. 3 bzw. § 69 lit. f StG)
+Nachweis für Forschungs- und Entwicklungsprojekte
+(§ 36 Abs. 2 lit. b Ziff. 3 bzw. § 69 lit. f StG)
 1 Als Mindestanforderung für den Nachweis eigener Forschungs- und Entwicklungsprojekte ist den Steuerbehörden ein schriftliches Forschungs- respektive Entwicklungskonzept mit Projektbeschrieb, Zeit- und Kostenrahmen einzureichen.
 2 Als liquides Umlaufvermögen gilt die Differenz zwischen dem gesamten Umlaufvermögen inklusive Debitoren und Warenlager und dem kurzfristigen Fremdkapital.
 § 23
 
-Beitragsreserven der beruflichen Vorsorge (§ 36 Abs. 2 lit. d bzw. § 69
-lit. b StG)
+Beitragsreserven der beruflichen Vorsorge
+(§ 36 Abs. 2 lit. d bzw. § 69 lit. b StG)
 1 Die Beitragsreserven dürfen den fünffachen Betrag der nach dem Reglement der
 Vorsorgeeinrichtung jährlich zu erbringenden Beiträge der Arbeitgeberin oder des Arbeitgebers nicht übersteigen.
 § 24
@@ -271,8 +273,7 @@ Ansätze der spitalexternen Gesundheits- und Krankenpflege (Spitex) für Hauswir
 
 Steuerberechnung
 1. Tarif (§ 43 StG)
-1
-Bei der Einkommenssteuer sind die Beträge der einfachen Kantonssteuer auf den
+1 Bei der Einkommenssteuer sind die Beträge der einfachen Kantonssteuer auf den
 nächsten Franken abzurunden.
 2…*
 § 30
@@ -313,8 +314,7 @@ Zweitwohnung (§ 51 Abs. 3 StG)
 Steuerfreies Vermögen; Hausrat (§ 53 lit. a StG)
 1 Motorfahrzeuge und Sammlungen aller Art gehören nicht zu dem von der Vermögenssteuer befreiten Hausrat.
 § 35a * Höchstbelastung (§ 56 StG)
-1
-Die Herabsetzung erfolgt nach Rechtskraft der Veranlagung.
+1 Die Herabsetzung erfolgt nach Rechtskraft der Veranlagung.
 
 8
 
@@ -327,7 +327,8 @@ Bemessung des Einkommens bei selbstständiger Erwerbstätigkeit
 1 Das Ergebnis des in der Steuerperiode abgeschlossenen Geschäftsjahres ist für die
 Ermittlung des Einkommens aus selbstständiger Erwerbstätigkeit auch dann massgebend, wenn wegen der Aufnahme oder Aufgabe der selbstständigen Erwerbstätigkeit
 oder bei einer Änderung des Zeitpunktes des Geschäftsabschlusses ein mehr oder weniger als 12 Monate umfassendes Geschäftsjahr resultiert. Das Ergebnis wird in seinem tatsächlichen Umfang für die Bemessung des für die Steuerperiode massgeblichen Einkommens herangezogen.
-2 Bei unterjähriger Steuerpflicht und unterjährigem Geschäftsjahr werden die regelmässig fliessenden Einkünfte für die Satzbestimmung auf 12 Monate umgerechnet;
+2
+Bei unterjähriger Steuerpflicht und unterjährigem Geschäftsjahr werden die regelmässig fliessenden Einkünfte für die Satzbestimmung auf 12 Monate umgerechnet;
 die Umrechnung erfolgt auf Grund der Dauer der Steuerpflicht. Übersteigt jedoch die
 Dauer des unterjährigen Geschäftsjahres jene der unterjährigen Steuerpflicht, werden
 die regelmässig fliessenden Einkünfte für die Satzbestimmung auf Grund der Dauer
@@ -486,8 +487,8 @@ noch nicht bekannt, sind sie zu schätzen.
 Haushalt an gleicher Adresse am gleichen steuerlichen Wohnsitz.
 § 55
 
-Mitwirkungspflichten der Gemeinderäte und Gerichte (§§ 150 Abs. 1 und
-171 Abs. 4 StG)
+Mitwirkungspflichten der Gemeinderäte und Gerichte
+(§§ 150 Abs. 1 und 171 Abs. 4 StG)
 1 Zuständig zur Behandlung der Erbschafts- und Schenkungssteuerfälle ist zunächst
 der Gemeinderat am Wohnsitz der Person, von welcher eine unter das Gesetz fallende
 Zuwendung ausgeht.
@@ -497,7 +498,8 @@ von denen sie Kenntnis erhalten haben.
 
 Pflichten des zur Behandlung zuständigen Gemeinderates
 (§ 150 Abs. 1 StG)
-1 Der Gemeinderat hat folgende Aufgaben:
+1
+Der Gemeinderat hat folgende Aufgaben:
 a)
 Er hat anhand der in Betracht fallenden, auf Kosten der Steuerpflichtigen zu
 beschaffenden Unterlagen (Inventar, Teilungsvertrag, Liquidationsrechnung,
@@ -531,7 +533,8 @@ Veranlagungs- und Einspracheverfügungen. *
 5. Die Steuern der Gemeinden
 § 59
 Zugehörigkeit in mehreren aargauischen Gemeinden (§ 157 Abs. 1 StG) *
-1 Bei natürlichen Personen mit Wohnsitz oder Sitz ausserhalb des Kantons, die in
+1
+Bei natürlichen Personen mit Wohnsitz oder Sitz ausserhalb des Kantons, die in
 mehreren aargauischen Gemeinden auf Grund wirtschaftlicher Zugehörigkeit steuerpflichtig sind, wird eine Steuerausscheidung vorgenommen. Die Steuerausscheidung
 richtet sich sinngemäss nach den Grundsätzen des interkantonalen Doppelbesteuerungsrechts.
 2 Die Hauptveranlagung erfolgt in der Gemeinde, in der sich am Ende der Steuerperiode oder der Steuerpflicht die Hauptteile der steuerbaren Werte befinden. Im Zweifelsfall bezeichnet das Kantonale Steueramt die Hauptveranlagungsgemeinde endgültig.
@@ -557,27 +560,29 @@ Veranlagungsbehörde der Gemeinde (§ 164 StG)
 1 Die erste Sitzung der gesamten Steuerkommission in einer neuen Amtsperiode wird
 von der Vorsteherin oder dem Vorsteher des Gemeindesteueramtes einberufen. Die
 Steuerkommission konstituiert sich selbst.
-2 Die gesamte Steuerkommission ist beschlussfähig, wenn mindestens 3 Mitglieder (2
-von der Gemeinde gewählte und die kantonale Steuerkommissärin oder der kantonale
-Steuerkommissär) an der Sitzung teilnehmen. Bei Stimmengleichheit steht der Präsidentin oder dem Präsidenten der Stichentscheid zu.
+2 Die gesamte Steuerkommission ist beschlussfähig, wenn mindestens 3 Mitglieder
+(2 von der Gemeinde gewählte und die kantonale Steuerkommissärin oder der kantonale Steuerkommissär) an der Sitzung teilnehmen. Bei Stimmengleichheit steht der
+Präsidentin oder dem Präsidenten der Stichentscheid zu.
 3 Die gesamte Steuerkommission beurteilt die Einsprachen. Ausserdem nimmt sie die
 Veranlagung vor, wenn eine steuerpflichtige Person ausdrücklich eine Vorladung vor
 die gesamte Steuerkommission verlangt.
-4 Die Absätze 1, 2 und 3 sind sinngemäss anwendbar bei der gemeinsamen Steuerkommission gemäss § 164 Abs. 2bis des Gesetzes. *
+4
+Die Absätze 1, 2 und 3 sind sinngemäss anwendbar bei der gemeinsamen Steuerkommission gemäss § 164 Abs. 2bis des Gesetzes. *
 § 62 *
 
 …
 
 § 63
 
-Auskunfts- und Meldepflichten (§§ 150 Abs. 1, 171 Abs. 4 und 185 Abs. 3
-StG) *
+Auskunfts- und Meldepflichten
+(§§ 150 Abs. 1, 171 Abs. 4 und 185 Abs. 3 StG) *
 
 1…*
 2 Die für die Ausrichtung von Förderbeiträgen für energetische Modernisierung von
 
 Gebäuden zuständige kantonale Behörde meldet dem Kantonalen Steueramt auf Anfrage die Empfänger, die Beträge sowie das Zahlungsdatum der ausgerichteten Leistungen. *
-3 Die Aargauische Gebäudeversicherung (AGV) meldet dem Kantonalen Steueramt
+3
+Die Aargauische Gebäudeversicherung (AGV) meldet dem Kantonalen Steueramt
 die Empfänger, die Beträge sowie das Zahlungsdatum der ausgerichteten Versicherungsleistungen der obligatorischen Gebäudeversicherung. *
 4 Die Gerichte des Kantons haben dem Kantonalen Steueramt Tatsachen zu melden,
 für die aufgrund von Wahrnehmungen, die sie im Rahmen ihrer amtlichen Tätigkeit
@@ -599,8 +604,7 @@ Einreichung der Steuererklärung und der Beilagen (§§ 180 und 181 StG)
 2 Das Kantonale Steueramt und die Gemeindesteuerämter führen Kontrolle über die
 zugestellten Steuererklärungsformulare und über die eingegangenen Steuererklärungen, prüfen die Steuererklärungen auf ihre formelle Vollständigkeit und Richtigkeit,
 geben mangelhaft ausgefüllte Steuererklärungen der steuerpflichtigen Person zur Ergänzung zurück und fordern fehlende Belege ein.
-3
-Gesuche um Erstreckung der Frist für die Einreichung der Steuererklärung oder von
+3 Gesuche um Erstreckung der Frist für die Einreichung der Steuererklärung oder von
 fehlenden Beilagen sind vor Ablauf der Frist schriftlich dem Kantonalen Steueramt
 bzw. dem Gemeindesteueramt einzureichen, welche darüber entscheiden.
 4 Steuerpflichtige, welche die Steuererklärung nicht rechtzeitig eingereicht oder die
@@ -631,7 +635,8 @@ Einspracherecht (§ 192 StG)
 1 Wird die Einsprache von einer Vertreterin oder einem Vertreter eingereicht, ist eine
 Vollmacht beizubringen. Wird sie nicht eingereicht, ist der Vertreterin oder dem Vertreter unter gleichzeitiger Kenntnisgabe an die steuerpflichtige Person eine Frist zu
 deren Beibringung anzusetzen. *
-2 Diese Vorschrift gilt auch für das Rekurs- und das Beschwerdeverfahren.
+2
+Diese Vorschrift gilt auch für das Rekurs- und das Beschwerdeverfahren.
 § 68
 Einspracheverfahren und -entscheid (§§ 194 und 195 StG)
 1 Das Gemeindesteueramt ordnet die für die sachgemässe Erledigung der Einsprachen
@@ -688,7 +693,8 @@ Dienstleistungen des Kantons (§ 222 StG)
 die Veranlagung und den Bezug bei der Gemeinde, soweit sie dafür zuständig ist.
 § 73
 Kirchensteuern (§§ 154 Abs. 3 und 222 StG)
-1 Durch Übereinkunft zwischen der Kirchgemeinde und dem Gemeinderat kann der
+1
+Durch Übereinkunft zwischen der Kirchgemeinde und dem Gemeinderat kann der
 Bezug der Kirchensteuern dem Gemeinderat übertragen werden.
 2 Erfolgt der Bezug nicht durch den Gemeinderat, so ist der Kirchgemeinde der Betrag
 der 100%igen Kantonssteuer mitzuteilen. Bei Familien ist die Anzahl der Familienund Kirchenangehörigen beizufügen.
@@ -731,14 +737,15 @@ machen. *
 1 Werden die Steuern bis zur Fälligkeit nicht bezahlt, sind die säumigen Steuerpflichtigen zu mahnen. Die Mahngebühr beträgt Fr. 35.–. *
 2 Bleibt die Mahnung erfolglos, ist für rechtskräftig veranlagte Steuern sofort Betreibung einzuleiten. Für erfolglos gemahnte provisorische Steuern kann eine Betreibung
 erfolgen, wobei das Kantonale Steueramt die Grundsätze festlegt. Die Gebühr für die
-Umtriebe bei der Betreibung beträgt Fr. 100.–. *
+Umtriebe bei der Betreibung von Steuern, Gebühren und/oder Verzugszinsen beträgt
+Fr. 100.–. *
 3 Die Veranlagungsbehörde kann im Rahmen von Art. 79 Abs. 1 des Bundesgesetzes
 über Schuldbetreibung und Konkurs (SchKG) vom 11. April 1889 1) den Rechtsvorschlag für provisorische Steuern beseitigen. In gleicher Weise können die Bezugsorgane den Rechtsvorschlag für Gebühren beseitigen. *
 § 77b * Vorauszahlungen, zu viel bezahlte Steuern und Zahlungsdatum
 (§§ 223a und 224a StG)
 1 Vorauszahlungen sind Zahlungen, die bis zur Fälligkeit geleistet werden und den
 Betrag der definitiven Rechnung nicht übersteigen.
-2 Zu viel bezahlte Steuern sind Zahlungen, soweit sie den Betrag der definitiven Rechnung übersteigen.
+
 1)
 
 SR 281.1
@@ -746,8 +753,10 @@ SR 281.1
 19
 
 651.111
-3 Als Zahlungsdatum gilt der Zahlungseingang der Steuern.
+2 Zu viel bezahlte Steuern sind Zahlungen, soweit sie den Betrag der definitiven Rech-
 
+nung übersteigen.
+3 Als Zahlungsdatum gilt der Zahlungseingang der Steuern.
 § 77c * Vergütungszinsen (§ 223a StG)
 1 Bei den periodisch geschuldeten Einkommens- und Vermögenssteuern werden die
 Vergütungszinsen per 31. Oktober des Steuerjahres dem Steuerkonto gutgeschrieben.
@@ -777,16 +786,18 @@ neuen Wohnort erfolgt ist.
 § 45 des Gesetzes. *
 § 79
 
-2. Verfügung über die provisorische Rechnung (§§ 223b Abs. 3 und 224b
-Abs. 3 StG) *
+2. Verfügung über die provisorische Rechnung
+(§§ 223b Abs. 3 und 224b Abs. 3 StG) *
 1 Bei der Festlegung der Höhe der provisorischen Rechnung ist die Steuerbehörde
 nicht an eine frühere provisorische Rechnung gebunden.
-2 Zuständig für die Behandlung von Einsprachen gegen Verfügungen über provisorische Rechnungen sind für die periodisch geschuldeten Einkommens- und Vermögenssteuern die Veranlagungsbehörde der Gemeinde und für die periodisch geschuldeten
-Gewinn- und Kapitalsteuern das Kantonale Steueramt. *
 
 20
 
 651.111
+2 Zuständig für die Behandlung von Einsprachen gegen Verfügungen über provisori-
+
+sche Rechnungen sind für die periodisch geschuldeten Einkommens- und Vermögenssteuern die Veranlagungsbehörde der Gemeinde und für die periodisch geschuldeten
+Gewinn- und Kapitalsteuern das Kantonale Steueramt. *
 § 80 *
 
 …
@@ -827,11 +838,14 @@ können. Der Nachweis der Uneinbringlichkeit wird in der Regel durch den fruchtl
 Ausgang der Zwangsvollstreckung erbracht.
 2 Die administrative Abschreibung hat gegenüber der Steuerschuldnerin oder dem
 Steuerschuldner keine Wirkung. Sie kann jederzeit rückgängig gemacht werden.
-3 Das Kantonale Steueramt kann administrative Abschreibungen der Gemeinde aufheben.
 
 21
 
 651.111
+3 Das Kantonale Steueramt kann administrative Abschreibungen der Gemeinde auf-
+
+heben.
+
 8. Steuerstrafrecht
 § 88
 Meldung von Verfahrenspflichtverletzungen (§ 235 StG)
@@ -853,20 +867,15 @@ die geschädigten Gemeinwesen im Strafverfahren.
 9. Schluss- und Übergangsbestimmungen
 § 91
 
-Revers betreffend Beibehaltung von Geschäftsvermögen (§§ 23 und 266
-Abs. 1 lit. b StG)
+Revers betreffend Beibehaltung von Geschäftsvermögen
+(§§ 23 und 266 Abs. 1 lit. b StG)
 1 Unter dem alten Recht unterzeichnete Reverse über die Beibehaltung von Geschäftsvermögen gelten weiterhin, soweit sie nicht überwiegend privat genutzte Grundstücke
 betreffen. Auf überwiegend privat genutzten Grundstücken ist über die wiedereingebrachten Abschreibungen im Sinne von § 266 Abs. 1 lit. b des Gesetzes per 1. Januar
 2001 abzurechnen.
 § 92
 Steuerbefreiungen (§ 217 StG)
 1 Steuerbefreiungen, die gestützt auf das bisherige Gesetz ausdrücklich oder stillschweigend gewährt wurden, gelten auch nach Inkrafttreten des neuen Gesetzes weiter, solange keine Aberkennung erfolgt.
-§ 93
 
-Wechsel der zeitlichen Bemessung bei natürlichen Personen
-1. Ausserordentliche Faktoren (§ 263 StG)
-1 § 263 Abs. 2–5 des Gesetzes sind nur anwendbar auf ausserordentliche Faktoren, die
-ausschliesslich wegen des Systemwechsels in die Bemessungslücke fallen. Ausserdem muss am 1. Januar 2001 eine Steuerpflicht im Kanton bestehen.
 1)
 
 22
@@ -874,8 +883,13 @@ ausschliesslich wegen des Systemwechsels in die Bemessungslücke fallen. Ausserd
 SAR 221.150
 
 651.111
-2 Ausserordentliche Einkünfte unterliegen einer Sonderjahressteuer, sofern in den
+§ 93
 
+Wechsel der zeitlichen Bemessung bei natürlichen Personen
+1. Ausserordentliche Faktoren (§ 263 StG)
+1 § 263 Abs. 2–5 des Gesetzes sind nur anwendbar auf ausserordentliche Faktoren, die
+ausschliesslich wegen des Systemwechsels in die Bemessungslücke fallen. Ausserdem muss am 1. Januar 2001 eine Steuerpflicht im Kanton bestehen.
+2 Ausserordentliche Einkünfte unterliegen einer Sonderjahressteuer, sofern in den
 Jahren 1999 und 2000 keine Jahressteuer gemäss § 34 des Steuergesetzes (Gesetz über
 die Steuern auf Einkommen, Vermögen, Grundstückgewinnen, Erbschaften und
 Schenkungen) vom 13. Dezember 1983 1) vorgenommen wurde.
@@ -902,11 +916,6 @@ Wechsel der zeitlichen Bemessung bei juristischen Personen
 bildet dieses auf ein Kalenderjahr umgerechnete Ergebnis Grundlage für die Veranlagung der Steuerjahre 1999 und 2000. Ausserordentliche Aufwendungen und Erträge
 werden im Steuerjahr 2000 berücksichtigt. Die Veranlagung für das Geschäftsjahr
 2001 erfolgt auf Grundlage des Durchschnitts der Geschäftsjahre 1999 bis 2001.
-2 Beginnt die Steuerpflicht im Jahre 1999 und liegt kein repräsentatives Geschäftsjahr
-1999 vor, erfolgt in den Steuerjahren 1999 und 2000 Gegenwartsbemessung auf
-Grundlage der auf ein Kalenderjahr umgerechneten Ergebnisse der Jahre 1999 und
-2000. Ausserordentliche Aufwendungen und Erträge werden nicht umgerechnet. Im
-nachfolgenden Geschäftsjahr 2001 erfolgt Gegenwartsbemessung.
 
 1)
 
@@ -915,20 +924,27 @@ AGS Bd. 11 S. 225; Bd. 12 S. 653; Bd. 13 S. 242; Bd. 14 S. 111, 113, 664, 666
 23
 
 651.111
-3 Beginnt die Steuerpflicht im Jahre 2000 und liegt ein im Kalenderjahr 2000 abge-
+2 Beginnt die Steuerpflicht im Jahre 1999 und liegt kein repräsentatives Geschäftsjahr
 
-schlossenes Geschäftsjahr vor, bildet dieses auf ein Kalenderjahr umgerechnete Ergebnis Grundlage für die Veranlagung des Steuerjahres 2000. Ausserordentliche Aufwendungen und Erträge werden nicht umgerechnet. Im nachfolgenden Geschäftsjahr
+1999 vor, erfolgt in den Steuerjahren 1999 und 2000 Gegenwartsbemessung auf
+Grundlage der auf ein Kalenderjahr umgerechneten Ergebnisse der Jahre 1999 und
+2000. Ausserordentliche Aufwendungen und Erträge werden nicht umgerechnet. Im
+nachfolgenden Geschäftsjahr 2001 erfolgt Gegenwartsbemessung.
+3 Beginnt die Steuerpflicht im Jahre 2000 und liegt ein im Kalenderjahr 2000 abgeschlossenes Geschäftsjahr vor, bildet dieses auf ein Kalenderjahr umgerechnete Ergebnis Grundlage für die Veranlagung des Steuerjahres 2000. Ausserordentliche Aufwendungen und Erträge werden nicht umgerechnet. Im nachfolgenden Geschäftsjahr
 2001 erfolgt Gegenwartsbemessung.
 § 97
 3. Ausserordentliche Erträge und Aufwendungen (§ 268 StG)
 1 Als ausserordentliche Erträge gelten grundsätzlich Auflösungen von stillen Reserven, die zu Beginn der Übergangsperiode vorhanden waren und die im Verlaufe der
 Übergangsperiode zu Gunsten der Erfolgsrechnung aufgelöst werden.
-2
-Als ausserordentliche Aufwendungen gelten grundsätzlich die in der Übergangsperiode zu Lasten der Erfolgsrechnung verbuchten periodenfremden Aufwendungen sowie die mit ausserordentlichen Erträgen kausal in Zusammenhang stehenden Aufwendungen. Anpassungen von Warenlagerreserven und Delkredere im Rahmen der bisherigen Quoten bilden Bestandteil des ordentlichen Ergebnisses.
+2 Als ausserordentliche Aufwendungen gelten grundsätzlich die in der Übergangsperiode zu Lasten der Erfolgsrechnung verbuchten periodenfremden Aufwendungen sowie die mit ausserordentlichen Erträgen kausal in Zusammenhang stehenden Aufwendungen. Anpassungen von Warenlagerreserven und Delkredere im Rahmen der bisherigen Quoten bilden Bestandteil des ordentlichen Ergebnisses.
+
+24
+
+651.111
 § 98
 
-Publikation und Inkrafttreten; Aufhebung bisherigen Rechts (§§ 259 Abs. 1
-und 276 StG)
+Publikation und Inkrafttreten; Aufhebung bisherigen Rechts
+(§§ 259 Abs. 1 und 276 StG)
 1 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar
 2001 in Kraft.
 2 Mit dem Inkrafttreten dieser Verordnung sind aufgehoben:
@@ -955,12 +971,12 @@ PFIRTER
 3)
 4)
 
-24
-
 AGS Bd. 11 309; Bd. 12 S. 669, 755; Bd. 14 S. 693; AGS 1996 S. 373
 AGS Bd. 11 S. 373, 608
 AGS Bd. 14 S. 653; 1998 S. 359
 AGS Bd. 8 S. 108, 709, 737; Bd. 10 S. 6, 712; Bd. 11 S. 333; Bd. 12 S. 705; Bd. 13 S. 413
+
+25
 
 651.111
 Änderungstabelle - Nach Beschluss
@@ -1030,6 +1046,8 @@ Beschluss
 21.11.2012
 21.11.2012
 
+26
+
 Inkrafttreten
 01.09.2005
 01.01.2007
@@ -1294,8 +1312,6 @@ AGS Fundstelle
 2012/7-37
 2012/7-37
 
-25
-
 651.111
 Beschluss
 21.11.2012
@@ -1335,8 +1351,7 @@ Beschluss
 06.11.2019
 25.08.2021
 25.08.2021
-
-26
+31.05.2023
 
 Inkrafttreten
 01.01.2014
@@ -1376,6 +1391,7 @@ Inkrafttreten
 01.01.2020
 01.01.2022
 01.01.2022
+01.07.2023
 
 Element
 § 80
@@ -1415,6 +1431,7 @@ Ingress
 § 63 Abs. 4
 § 26a Abs. 1
 § 65b
+§ 77a Abs. 2
 
 Änderung
 aufgehoben
@@ -1454,6 +1471,7 @@ aufgehoben
 eingefügt
 geändert
 eingefügt
+geändert
 
 AGS Fundstelle
 2012/7-37
@@ -1493,6 +1511,9 @@ AGS Fundstelle
 2019/7-14
 2021/12-24
 2021/12-24
+2023/05-11
+
+27
 
 651.111
 Änderungstabelle - Nach Paragraph
@@ -1561,6 +1582,8 @@ Ingress
 § 63 Abs. 4
 § 65 Abs. 4
 § 65a
+
+28
 
 Beschluss
 17.10.2018
@@ -1826,8 +1849,6 @@ AGS Fundstelle
 2018/7-10
 2018/7-10
 
-27
-
 651.111
 Element
 § 65b
@@ -1845,6 +1866,7 @@ Element
 § 77 Abs. 4
 § 77a
 § 77a Abs. 1
+§ 77a Abs. 2
 § 77a Abs. 2
 § 77a Abs. 2
 § 77a Abs. 3
@@ -1868,8 +1890,6 @@ Element
 § 86a
 § 86a
 
-28
-
 Beschluss
 25.08.2021
 21.11.2012
@@ -1888,6 +1908,7 @@ Beschluss
 17.10.2018
 11.11.2015
 17.10.2018
+31.05.2023
 17.10.2018
 21.11.2012
 21.11.2012
@@ -1927,6 +1948,7 @@ Inkrafttreten
 01.01.2019
 01.01.2016
 01.01.2019
+01.07.2023
 01.01.2019
 01.01.2014
 01.01.2014
@@ -1963,6 +1985,7 @@ aufgehoben
 geändert
 aufgehoben
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -2005,6 +2028,7 @@ AGS Fundstelle
 2018/7-10
 2015/6-24
 2018/7-10
+2023/05-11
 2018/7-10
 2012/7-37
 2012/7-37
@@ -2025,3 +2049,5 @@ AGS Fundstelle
 2012/7-37
 2012/7-37
 2015/6-24
+
+29
