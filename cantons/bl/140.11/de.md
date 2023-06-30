@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.11"
 title: "Verordnung zum Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaft"
 lang: "de"
-version: "2022-04-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/140.11/versions/3260/show_as_json"
+version: "2023-07-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/140.11/versions/3635/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3700"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Regierungs- und Verwaltungsorganisationsgesetz Basel-Landschaf
 
 (Regierungs- und Verwaltungsorganisationsverordnung Basel-Landschaft, RVOV BL)
 
-Vom 19.12.2017 (Stand 01.04.2022)
+Vom 19.12.2017 (Stand 01.07.2023)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -115,9 +115,10 @@ beschliesst:
 - b. Finanzverwaltung;
 - c. Kantonales Sozialamt;
 - d. Personalamt;
-- e. Statistisches Amt;
+- e. \* Amt für Daten und Statistik (AfDS);
 - f. Steuerverwaltung;
-- g. Zentrale Informatik.
+- g. \* Zentrale Informatik;
+- h. \* Dienststelle Digitale Transformation (DiDiT).
 
 ###### § 10 Sicherheitsdirektion (SID)
 
@@ -191,6 +192,9 @@ GS 2017.086
 | 22.02.2022 | 01.04.2022 | § 7 Abs. 1, Bst. g. | geändert | GS 2022.033 |
 | 22.02.2022 | 01.04.2022 | § 7 Abs. 1, Bst. i. | aufgehoben | GS 2022.033 |
 | 22.02.2022 | 01.04.2022 | § 7 Abs. 2 | aufgehoben | GS 2022.033 |
+| 27.06.2023 | 01.07.2023 | § 9 Abs. 1, Bst. e. | geändert | GS 2023.049 |
+| 27.06.2023 | 01.07.2023 | § 9 Abs. 1, Bst. g. | geändert | GS 2023.049 |
+| 27.06.2023 | 01.07.2023 | § 9 Abs. 1, Bst. h. | eingefügt | GS 2023.049 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -217,6 +221,9 @@ GS 2017.086
 | § 8 Abs. 1, Bst. g. | 29.06.2021 | 01.08.2021 | aufgehoben | GS 2021.062 |
 | § 8 Abs. 1, Bst. h. | 29.06.2021 | 01.08.2021 | aufgehoben | GS 2021.062 |
 | § 8 Abs. 1, Bst. i. | 17.11.2020 | 01.01.2021 | aufgehoben | GS 2020.092 |
+| § 9 Abs. 1, Bst. e. | 27.06.2023 | 01.07.2023 | geändert | GS 2023.049 |
+| § 9 Abs. 1, Bst. g. | 27.06.2023 | 01.07.2023 | geändert | GS 2023.049 |
+| § 9 Abs. 1, Bst. h. | 27.06.2023 | 01.07.2023 | eingefügt | GS 2023.049 |
 | § 10 Abs. 1, Bst. a<sup>bis</sup>. | 20.03.2018 | 01.01.2019 | eingefügt | GS 2018.024 |
 | § 10 Abs. 1, Bst. b. | 05.06.2018 | 01.01.2019 | geändert | GS 2018.040 |
 | § 10 Abs. 1, Bst. e. | 04.02.2020 | 01.01.2021 | aufgehoben | GS 2020.014 |
