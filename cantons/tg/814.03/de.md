@@ -1,21 +1,21 @@
 ---
 jurisdiction: "TG"
 number: "814.03"
-title: "Verordnung des Regierungsrates zur Umweltschutzgesetzgebung"
+title: "Verordnung zur Umweltschutzgesetzgebung"
 lang: "de"
-version: "2020-02-22"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/814.03/versions/2245/show_as_json"
+version: "2023-07-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/814.03/versions/2687/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18234"
 format: "lexwork"
 ---
 
 814.03
 
-Verordnung des Regierungsrates zur Umweltschutzgesetzgebung
+Verordnung zur Umweltschutzgesetzgebung \*
 
 (USGV)
 
-vom 04.10.2011 (Stand 22.02.2020)
+vom 04.10.2011 (Stand 01.07.2023)
 
 # 1. Allgemeine Bestimmungen
 
@@ -105,14 +105,14 @@ vom 04.10.2011 (Stand 22.02.2020)
 
 <sup>1</sup> Die Politische Gemeinde: \*
 
-- 1. \* stellt sicher, dass nur Anlagen installiert werden, die die Vorgaben der LRV und der Energieeffizienzverordnung (EnEV)[^7] erfüllen;
-- 2. prüft bei kleingewerblichen Anlagen, für die keine Emissionsgrenzwerte festgelegt sind oder bei welchen die LRV eine bestimmte Begrenzung als nicht anwendbar erklärt, ob die Emissionsableitungen den Anforderungen der LRV entsprechen;
-- 3. \* prüft bei Feuerungsanlagen für Heizöl «Extra leicht» und bei Feuerungsanlagen für Gas mit einer Feuerungswärmeleistung bis zu 1 Megawatt sowie bei Feuerungsanlagen für Kohle oder Holz mit einer Feuerungswärmeleistung bis zu 70 Kilowatt, ob die Emissionsableitungen den Anforderungen der LRV entsprechen;
-- 4. \* unterzieht die Feuerungsanlagen gemäss Ziff. 3 einer periodischen Emissionsmessung und -kontrolle gemäss LRV und den Messempfehlungen Feuerungen des Bundesamtes für Umwelt und ordnet die erforderlichen Massnahmen an;
-- 5. \* vollzieht das Verbot der Abfallverbrennung in Feuerungsanlagen gemäss Ziff. 3;
-- 6. \* legt dem Amt für Umwelt jährlich in elektronischer Form Rechenschaft über die durchgeführten Kontrollen und Anordnungen ab;
-- 7. führt unter Anleitung und zu Handen des Amtes für Umwelt Erhebungen über übermässige Rauch-, Russ-, Staub- oder Geruchsimmissionen auf ihrem Gebiet durch;
-- 8. erlässt bei übermässigen Immissionen aus nicht bäuerlichen oder gewerblichen Tierhaltungen oder aus deren Hofdüngerlager in Zusammenarbeit mit dem Amt für Umwelt die erforderlichen Anordnungen zur Geruchsminderung.
+- 1. \* stellt sicher, dass nur Anlagen installiert werden, die die Vorgaben der LRV und der Energieeffizienzverordnung (EnEV)[^7] erfüllen
+- 2. prüft bei kleingewerblichen Anlagen, für die keine Emissionsgrenzwerte festgelegt sind oder bei welchen die LRV eine bestimmte Begrenzung als nicht anwendbar erklärt, ob die Emissionsableitungen den Anforderungen der LRV entsprechen
+- 3. \* prüft bei Feuerungsanlagen für Heizöl «Extra leicht» und bei Feuerungsanlagen für Gas mit einer Feuerungswärmeleistung bis zu 1 Megawatt sowie bei Feuerungsanlagen für Kohle oder Holz mit einer Feuerungswärmeleistung bis zu 70 Kilowatt, ob die Emissionsableitungen den Anforderungen der LRV entsprechen
+- 4. \* unterzieht die Feuerungsanlagen gemäss Ziff. 3 einer periodischen Emissionsmessung und -kontrolle gemäss LRV und den Messempfehlungen Feuerungen des Bundesamtes für Umwelt und ordnet die erforderlichen Massnahmen an
+- 5. \* vollzieht das Verbot der Abfallverbrennung in Feuerungsanlagen gemäss Ziff. 3
+- 6. \* legt dem Amt für Umwelt jährlich in elektronischer Form Rechenschaft über die durchgeführten Kontrollen und Anordnungen ab
+- 7. führt unter Anleitung und zu Handen des Amtes für Umwelt Erhebungen über übermässige Rauch-, Russ-, Staub- oder Geruchsimmissionen auf ihrem Gebiet durch
+- 8. erlässt bei übermässigen Immissionen aus nicht bäuerlichen oder gewerblichen Tierhaltungen oder aus deren Hofdüngerlager in Zusammenarbeit mit dem Amt für Umwelt die erforderlichen Anordnungen zur Geruchsminderung
 
 <sup>2</sup> Sie erhebt für ihre Kontrolltätigkeit und Sanierungsverfügungen kostendeckende Gebühren.
 
@@ -138,7 +138,7 @@ vom 04.10.2011 (Stand 22.02.2020)
 
 <sup>1</sup> Wer eine Anlage, die Luftverunreinigungen verursacht, errichten oder umbauen will, hat die Emissionserklärung nach Art. 12 LRV entweder mit dem Gesuch um Feuerschutzbewilligung oder mit dem Bau- oder Plangenehmigungsgesuch einzureichen.
 
-<sup>2</sup> Soweit es sich um Feuerungsanlagen für Heizöl «Extra leicht» oder Gas bis 1 Megawatt oder für Kohle oder Holz bis 70 Kilowatt Feuerungswärmeleistung handelt, genügen die Angaben des energetischen Nachweises respektive der Deklaration gemäss EnEV[^8]. \*
+<sup>2</sup> Soweit es sich um Feuerungsanlagen für Heizöl «Extra leicht» oder Gas bis 1 Megawatt oder für Kohle oder Holz bis 70 Kilowatt Feuerungswärmeleistung handelt, genügen die Angaben des energetischen Nachweises respektive der Deklaration gemäss EnEV. \*
 
 <sup>3</sup> Soweit die Politische Gemeinde nicht abschliessend zuständig ist, leitet sie die Gesuche an das Amt für Raumentwicklung weiter. \*
 
@@ -154,7 +154,7 @@ vom 04.10.2011 (Stand 22.02.2020)
 
 <sup>2</sup> Für spezielle Gas- und Ölfeuerungen wie Lufterhitzer, Dampfkessel und andere Prozessfeuerungen mit einer Feuerungswärmeleistung bis 350 Kilowatt, die nicht in Art. 20 LRV genannt sind, gelten für Stickoxide und Kohlenmonoxid die Emissionsgrenzwerte gemäss Anhang 3 Ziff. 411 und Ziff. 61 LRV.
 
-<sup>3</sup> Auf begründetes Gesuch kann das Amt für Umwelt Ausnahmen gewähren, soweit die Einhaltung der Werte gemäss Abs. 1 und Abs. 2 aus technischen oder betrieblichen Gründen nicht möglich oder wirtschaftlich nicht tragbar ist. Die Abgasverluste bei Wärmeerzeugern nach Abs. 1 dürfen die maximalen Werte nach Anhang 2 der Verordnung des Regierungsrates zum Gesetz über die Energienutzung[^9] nicht überschreiten. \*
+<sup>3</sup> Auf begründetes Gesuch kann das Amt für Umwelt Ausnahmen gewähren, soweit die Einhaltung der Werte gemäss Abs. 1 und Abs. 2 aus technischen oder betrieblichen Gründen nicht möglich oder wirtschaftlich nicht tragbar ist. Die Abgasverluste bei Wärmeerzeugern nach Abs. 1 dürfen die maximalen Werte nach Anhang 2 der Verordnung zum Gesetz über die Energienutzung (ENV)[^8] nicht überschreiten. \*
 
 ###### § 21 Luftverunreinigende Tätigkeiten im Freien
 
@@ -168,7 +168,7 @@ vom 04.10.2011 (Stand 22.02.2020)
 
 ###### § 22 Anlagearten und Vollzugsbehörden
 
-<sup>1</sup> Die Zuständigkeit für den Vollzug der Lärmschutz-Verordnung (LSV)[^10] richtet sich nach Art der Anlage.
+<sup>1</sup> Die Zuständigkeit für den Vollzug der Lärmschutz-Verordnung (LSV)[^9] richtet sich nach Art der Anlage.
 
 ###### § 23 Strassen
 
@@ -186,19 +186,19 @@ vom 04.10.2011 (Stand 22.02.2020)
 
 ###### § 26 Erleichterungen
 
-<sup>1</sup> Erleichterungen nach Art. 7 Abs. 2 und Art. 14 LSV[^11] bedürfen der Zustimmung des Departementes für Bau und Umwelt. \*
+<sup>1</sup> Erleichterungen nach Art. 7 Abs. 2 und Art. 14 LSV[^10] bedürfen der Zustimmung des Departementes für Bau und Umwelt. \*
 
 ###### § 27 Verfahren für Schallschutzmassnahmen oder Sanierung
 
 <sup>1</sup> Verpflichtungen zu Schallschutzmassnahmen an mehreren bestehenden Gebäuden gemäss Art. 10 und Art. 15 LSV oder Sanierungen von Strassen, Schiessanlagen, Eisenbahnen oder anderen öffentlichen oder konzessionierten ortsfesten Anlagen werden in Sanierungsplänen festgelegt.
 
-<sup>2</sup> Die Sanierungspläne werden öffentlich aufgelegt. Das Verfahren richtet sich nach § 21 des Gesetzes über Strassen und Wege (StrWG)[^12].
+<sup>2</sup> Die Sanierungspläne werden öffentlich aufgelegt. Das Verfahren richtet sich nach § 21 des Gesetzes über Strassen und Wege (StrWG)[^11].
 
-<sup>3</sup> Verpflichtungen zu Schallschutzmassnahmen an einzelnen Gebäuden oder zur Sanierung bestehender Anlagen werden durch Entscheid festgelegt. Das Verfahren richtet sich nach dem Gesetz über die Verwaltungsrechtspflege (VRG)[^13].
+<sup>3</sup> Verpflichtungen zu Schallschutzmassnahmen an einzelnen Gebäuden oder zur Sanierung bestehender Anlagen werden durch Entscheid festgelegt. Das Verfahren richtet sich nach dem Gesetz über die Verwaltungsrechtspflege (VRG)[^12].
 
 <sup>4</sup> Im Sanierungsplan oder im Entscheid ist die Kostenpflicht festzulegen.
 
-<sup>5</sup> Die Bewilligungspflicht für Schallschutzmassnahmen am Gebäude richtet sich nach dem Planungs- und Baugesetz (PBG)[^14].
+<sup>5</sup> … \*
 
 ## 6.2. Baubewilligung und Nutzungsplanung
 
@@ -212,7 +212,7 @@ vom 04.10.2011 (Stand 22.02.2020)
 
 ###### § 29 Gesundheitsgefährdende Schalleinwirkungen und Laserstrahlen
 
-<sup>1</sup> Die Politische Gemeinde ist Vollzugsbehörde im Sinne der Verordnung zum Bundesgesetz über den Schutz vor Gefährdungen durch nichtionisierende Strahlung und Schall (V-NISSG)[^15]. \*
+<sup>1</sup> Die Politische Gemeinde ist Vollzugsbehörde im Sinne der Verordnung zum Bundesgesetz über den Schutz vor Gefährdungen durch nichtionisierende Strahlung und Schall (V-NISSG)[^13]. \*
 
 <sup>2</sup> Das kantonale Arbeitsinspektorat kann beratend beigezogen werden.
 
@@ -222,13 +222,13 @@ vom 04.10.2011 (Stand 22.02.2020)
 
 ###### § 31 Nachweis der Planungswerte
 
-<sup>1</sup> Die Politische Gemeinde hat bei der Ausscheidung neuer Bauzonen nach Art. 29 LSV[^16] oder bei der Erschliessung von Bauzonen nach Art. 30 LSV nachzuweisen, dass die Planungswerte eingehalten sind.
+<sup>1</sup> Die Politische Gemeinde hat bei der Ausscheidung neuer Bauzonen nach Art. 29 LSV[^14] oder bei der Erschliessung von Bauzonen nach Art. 30 LSV nachzuweisen, dass die Planungswerte eingehalten sind.
 
 # 7. Schutz vor nichtionisierender Strahlung
 
 ###### § 32 Sendeanlagen
 
-<sup>1</sup> Das Amt für Umwelt vollzieht die Verordnung über den Schutz vor nichtionisierender Strahlung (NISV)[^17].
+<sup>1</sup> Das Amt für Umwelt vollzieht die Verordnung über den Schutz vor nichtionisierender Strahlung (NISV)[^15].
 
 <sup>2</sup> Es entscheidet über Gesuche für das Errichten von Sendeanlagen für Mobilfunk und drahtlose Teilnehmeranschlüsse sowie für Rundfunk und übrige Funkanwendungen gemäss NISV.
 
@@ -246,23 +246,23 @@ vom 04.10.2011 (Stand 22.02.2020)
 
 ###### § 34 Chemikalien
 
-<sup>1</sup> Der Vollzug der Chemikalien-Risikoreduktions-Verordnung (Chem-RRV)[^18] richtet sich nach der Verordnung des Regierungsrates zur Chemikaliengesetzgebung des Bundes (RRV ChemG)[^19].
+<sup>1</sup> Der Vollzug der Chemikalien-Risikoreduktions-Verordnung (Chem-RRV)[^16] richtet sich nach der Verordnung des Regierungsrates zur Chemikaliengesetzgebung des Bundes (RRV ChemG)[^17].
 
 ###### § 35 Biozidprodukte
 
-<sup>1</sup> Der Vollzug der Biozidprodukteverordnung (VBP)[^20] obliegt dem kantonalen Laboratorium.
+<sup>1</sup> Der Vollzug der Biozidprodukteverordnung (VBP)[^18] obliegt dem kantonalen Laboratorium.
 
 <sup>2</sup> Die Bewilligung zur Anwendung von Pflanzenschutzmitteln im Wald erteilt das Forstamt, im Übrigen das Amt für Umwelt.
 
 ###### § 36 Gefahrgut
 
-<sup>1</sup> Das Amt für Umwelt ist kantonale Vollzugsbehörde im Sinne der Verordnung über Gefahrgutbeauftragte für die Beförderung gefährlicher Güter auf Strasse, Schiene und Gewässern (Gefahrgutbeauftragtenverordnung, GGBV)[^21].
+<sup>1</sup> Das Amt für Umwelt ist kantonale Vollzugsbehörde im Sinne der Verordnung über Gefahrgutbeauftragte für die Beförderung gefährlicher Güter auf Strasse, Schiene und Gewässern (Gefahrgutbeauftragtenverordnung, GGBV)[^19].
 
 # 9. Umgang mit Organismen \*
 
 ###### § 37 Vollzug nach Freisetzungsverordnung
 
-<sup>1</sup> Das Amt für Umwelt vollzieht die Verordnung über den Umgang mit Organismen in der Umwelt (Freisetzungsverordnung, FrSV)[^22], soweit diese Verordnung keine abweichende Zuständigkeit festlegt.
+<sup>1</sup> Das Amt für Umwelt vollzieht die Verordnung über den Umgang mit Organismen in der Umwelt (Freisetzungsverordnung, FrSV)[^20], soweit diese Verordnung keine abweichende Zuständigkeit festlegt.
 
 ###### § 38 Massnahmen zur Bekämpfung von Organismen
 
@@ -288,11 +288,7 @@ vom 04.10.2011 (Stand 22.02.2020)
 
 <sup>1</sup> Bei Inkrafttreten dieser Verordnung hängige Verfahren sind nach bisherigem Recht zu beurteilen.
 
-###### § 43–44 \* …
-
-###### § 45 Inkrafttreten
-
-<sup>1</sup> Diese Verordnung tritt nach Genehmigung des Bundes mit der Publikation im Amtsblatt in Kraft[^23].
+###### § 43–45 \* …
 
 52/2011
 
@@ -301,6 +297,7 @@ vom 04.10.2011 (Stand 22.02.2020)
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 04.10.2011 | 31.12.2011 | Erstfassung | 52/2011 |
+| Erlasstitel | 13.06.2023 | 01.07.2023 | geändert | 24/2023 |
 | § 14 Abs. 1 | 18.02.2020 | 22.02.2020 | geändert | 8/2020 |
 | § 14 Abs. 1, 1. | 18.02.2020 | 22.02.2020 | geändert | 8/2020 |
 | § 14 Abs. 1, 3. | 18.02.2020 | 22.02.2020 | geändert | 8/2020 |
@@ -315,10 +312,12 @@ vom 04.10.2011 (Stand 22.02.2020)
 | § 20 Abs. 1 | 18.02.2020 | 22.02.2020 | geändert | 8/2020 |
 | § 20 Abs. 3 | 18.02.2020 | 22.02.2020 | geändert | 8/2020 |
 | § 26 Abs. 1 | 18.02.2020 | 22.02.2020 | geändert | 8/2020 |
+| § 27 Abs. 5 | 13.06.2023 | 01.07.2023 | aufgehoben | 24/2023 |
 | § 29 Abs. 1 | 18.02.2020 | 22.02.2020 | geändert | 8/2020 |
 | Titel 9. | 18.02.2020 | 22.02.2020 | geändert | 8/2020 |
 | § 43 | 18.02.2020 | 22.02.2020 | aufgehoben | 8/2020 |
 | § 44 | 18.02.2020 | 22.02.2020 | aufgehoben | 8/2020 |
+| § 45 | 13.06.2023 | 01.07.2023 | aufgehoben | 24/2023 |
 
 [^1]: SR 814.01
 [^2]: SR 814.012
@@ -327,19 +326,16 @@ vom 04.10.2011 (Stand 22.02.2020)
 [^5]: SR 814.12
 [^6]: SR 814.318.142.1
 [^7]: SR 730.02
-[^8]: SR 730.02
-[^9]: RB 731.11
-[^10]: SR 814.41
-[^11]: SR 814.318.142.1
-[^12]: RB 725.1
-[^13]: RB 170.1
-[^14]: RB 700
-[^15]: SR 814.711
-[^16]: SR 814.41
-[^17]: SR 814.710
-[^18]: SR 814.81
-[^19]: RB 814.811
-[^20]: SR 813.12
-[^21]: SR 741.622
-[^22]: SR 814.911
-[^23]: Vom Bund genehmigt am 25. November 2011, in Kraft getreten am 31. Dezember 2011.
+[^8]: RB 731.11
+[^9]: SR 814.41
+[^10]: SR 814.318.142.1
+[^11]: RB 725.1
+[^12]: RB 170.1
+[^13]: SR 814.711
+[^14]: SR 814.41
+[^15]: SR 814.710
+[^16]: SR 814.81
+[^17]: RB 814.811
+[^18]: SR 813.12
+[^19]: SR 741.622
+[^20]: SR 814.911
