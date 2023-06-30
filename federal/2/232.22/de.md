@@ -4,8 +4,8 @@ sr: "232.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/1954/1297_1327_1355"
 title: "Bundesgesetz vom 25. März 1954 betreffend den Schutz des Zeichens und des Namens des Roten Kreuzes"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/1297_1327_1355/20170101/de/xml/fedlex-data-admin-ch-eli-cc-1954-1297_1327_1355-20170101-de-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/1297_1327_1355/20230701/de/xml/fedlex-data-admin-ch-eli-cc-1954-1297_1327_1355-20230701-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Bundesgesetz <br>betreffend den Schutz des Zeichens <br>und des Namens des Roten Kreuzes
 
-vom 25. März 1954 (Stand am 1. Januar 2017)
+vom 25. März 1954 (Stand am 1. Juli 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -25,7 +25,9 @@ beschliesst:
 
 ###### Art. 1
 
-<sup>1</sup> Das Zeichen des roten Kreuzes auf weissem Grunde und die Worte «Rotes Kreuz» oder «Genfer Kreuz» dürfen, abgesehen von den in den nachfolgenden Artikeln erwähnten Fällen, sowohl in Friedens- als in Kriegszeiten nur verwendet werden, um das Personal und Material zu kennzeichnen, welche geschützt sind durch
+<sup>1</sup>
+
+Das Zeichen des roten Kreuzes auf weissem Grunde und die Worte «Rotes Kreuz» oder «Genfer Kreuz» dürfen, abgesehen von den in den nachfolgenden Artikeln erwähnten Fällen, sowohl in Friedens- als in Kriegszeiten nur verwendet werden, um das Personal und Material zu kennzeichnen, welche geschützt sind durch:
 
 - a. das Genfer Abkommen vom 12. August 1949[^5] zur Verbesserung des Loses der Verwundeten und Kranken der bewaffneten Kräfte im Felde;
 - b. das Genfer Abkommen vom 12. August 1949[^6] zur Verbesserung des Loses der Verwundeten, Kranken und Schiffbrüchigen der bewaffneten Kräfte zur See,
@@ -78,7 +80,7 @@ Mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe wird bestraft, wer:
 - a. vorsätzlich und entgegen den Vorschriften dieses Gesetzes oder des in Artikel 4 Absatz 2 vorgesehenen Reglements das Zeichen des roten Kreuzes auf weissem Grund oder die Worte «Rotes Kreuz» oder «Genfer Kreuz» oder ein anderes damit verwechselbares Zeichen oder Wort verwendet;
 - b. solche Zeichen oder Wörter auf Geschäftsschildern, Anzeigen, Prospekten, Geschäftspapieren, Internetseiten oder dergleichen anbringt oder sie auf Waren oder ihrer Verpackung anbringt oder so gekennzeichnete Waren verkauft, feilhält, ein-, aus- oder durchführt oder sonst in Verkehr setzt.[^17]
 
-<sup>1bis</sup> Handelt der Täter gewerbsmässig, so ist die Strafe Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe. Mit der Freiheitsstrafe ist eine Geldstrafe zu verbinden. In leichten Fällen oder wenn der Täter fahrlässig gehandelt hat, kann auf Busse erkannt werden.[^18]
+<sup>1bis</sup> Handelt der Täter gewerbsmässig, so ist die Strafe Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe. In leichten Fällen oder wenn der Täter fahrlässig gehandelt hat, kann auf Busse erkannt werden.[^18]
 
 <sup>2</sup> Die allgemeinen Bestimmungen des Strafgesetzbuches[^19] sind auf die in diesem Gesetz vorgesehenen strafbaren Handlungen anwendbar; vorbehalten bleiben anderseits die strengeren Bestimmungen des Schweizerischen Strafgesetzbuches.
 
@@ -139,7 +141,7 @@ Datum des Inkrafttretens: 1. Januar 1955[^27]
 [^15]: Fassung gemäss Art. 2 Ziff. 2 des BB vom 24. März 2006 über die Genehmigung und die Umsetzung des Dritten Zusatzprotokolls vom 8. Dez. 2005 zu den Genfer Abk. von 1949 über die Annahme eines zusätzlichen Schutzzeichens, in Kraft seit 1. Febr. 2007 (AS 2007 185 188; BBl 2006 1929).
 [^16]: Fassung gemäss Anhang 3 Ziff. II 1 des Wappenschutzgesetzes vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3679; BBl 2009 8533).
 [^17]: Fassung gemäss Anhang 2 Ziff. II 1 des Wappenschutzgesetzes vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3679; BBl 2009 8533).
-[^18]: Eingefügt durch Anhang 2 Ziff. II 1 des Wappenschutzgesetzes vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3679; BBl 2009 8533).
+[^18]: Eingefügt durch Anhang 2 Ziff. II 1 des Wappenschutzgesetzes vom 21. Juni 2013 (AS 2015 3679; BBl 2009 8533). Fassung gemäss Ziff. I 10 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
 [^19]: SR 311.0
 [^20]: SR 321.0
 [^21]: Aufgehoben durch Ziff. II 14 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
