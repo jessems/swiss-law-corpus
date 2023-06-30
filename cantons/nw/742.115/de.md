@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "742.115"
 title: "Regierungsratsbeschluss betreffend die Liste der Heime für die Pflege von Langzeitpatientinnen und -patienten"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/229590/de"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/232354/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12267"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Regierungsratsbeschluss
 betreffend die Liste der Heime für die Pflege von
 Langzeitpatientinnen und -patienten
 (Pflegeheimliste)
-vom 30. März 2021 (Stand 1. Januar 2021)
+vom 30. März 2021 (Stand 1. Juli 2023)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 65 der Kantonsverfassung, in Ausführung von Art. 39
@@ -118,9 +118,9 @@ Zwyden
 Wohnhaus Stans
 Mettenweg
 
-24
+52 *
 
-1–9
+1–12 *
 
 Wohnheim Stans
 Nägeligasse
@@ -248,25 +248,33 @@ SR 832.10
 
 742.115
 Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
+Beschluss Inkrafttreten Element
 
 Änderung
 
-Fundstelle
-
-30.03.2021
-
-01.01.2021
+30.03.2021 01.01.2021
 
 Erlass
 
-Erstfassung
+Erstfassung A 2021, 618
 
-A 2021, 618
+Fundstelle
+
+27.06.2023 01.07.2023
+
+Ziff. 2 Abs. 2, Tabelle, "Wohnhaus Mettenweg" / "Maximale Anzahl Pflegebetten"
+
+geändert
+
+2023-034
+
+27.06.2023 01.07.2023
+
+Ziff. 2 Abs. 2, Tabelle, "Wohnhaus Mettenweg" / "Pflegestufe"
+
+geändert
+
+2023-034
 
 5
 
@@ -274,22 +282,30 @@ A 2021, 618
 Änderungstabelle - Nach Artikel
 Element
 
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
+Beschluss Inkrafttreten Änderung
 
 Erlass
 
-30.03.2021
+30.03.2021 01.01.2021
 
-01.01.2021
+Erstfassung A 2021, 618
 
-Erstfassung
+Ziff. 2 Abs. 2, Tabelle, "Wohnhaus Mettenweg" / "Maximale Anzahl Pflegebetten"
 
-A 2021, 618
+27.06.2023 01.07.2023
+
+geändert
+
+2023-034
+
+Ziff. 2 Abs. 2, Tabelle, "Wohnhaus Mettenweg" / "Pflegestufe"
+
+27.06.2023 01.07.2023
+
+geändert
+
+2023-034
 
 6
+
+Fundstelle
