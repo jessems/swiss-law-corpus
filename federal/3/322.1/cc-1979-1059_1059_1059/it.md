@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059"
 title: "Procedura penale militare del 23 marzo 1979 (PPM)"
 short: "PPM"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059/20230101/it/xml/fedlex-data-admin-ch-eli-cc-1979-1059_1059_1059-20230101-it-xml-4.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1059_1059_1059/20230701/it/xml/fedlex-data-admin-ch-eli-cc-1979-1059_1059_1059-20230701-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Procedura penale militare
 
 (PPM)
 
-del 23 marzo 1979 (Stato 1° gennaio 2023)
+del 23 marzo 1979 (Stato 1° luglio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -615,7 +615,7 @@ Il giudice istruttore può disporre la sorveglianza della corrispondenza postale
 - b. la gravità del reato giustifica la sorveglianza; e
 - c. le operazioni d’inchiesta già svolte non hanno dato esito positivo oppure se altrimenti le indagini risulterebbero vane o eccessivamente difficili.
 
-<sup>2</sup> La sorveglianza può essere disposta per perseguire i reati di cui alle disposizioni seguenti del CPM[^70]: articoli 86, 86*a*, 103 numero 1, 106 capoversi 1 e 2, 108–114*a*, 115, 116, 121, 130–132, 134 capoverso 3, 135 capoversi 1, 2 e 4, 137*a*, 137*b*, 141, 142, 151*a*–151*d*, 155, 156, 160 capoversi 1 e 2, 161 numero 1, 162, 164–169, 169*a* numero 1, 170 capoverso 1, 171*b*, 172 e 177.[^71]
+<sup>2</sup> La sorveglianza può essere disposta per perseguire i reati di cui alle disposizioni seguenti del CPM[^70]: articoli 86, 86*a*, 103 numero 1, 106 capoversi 1 e 2, 108–114*a*, 115, 116, 121, 130–132, 134 capoverso 3, 135 capoversi 1 e 4, 137*a*, 137*b*, 141, 142, 151*a*–151*d*, 155, 156, 160 capoversi 1 e 2, 161 numero 1, 162, 164–169, 169*a* numero 1, 171*b*, 172 numero 1 e 177.[^71]
 
 <sup>3</sup> Se il giudizio di un reato che sottostà alla giurisdizione ordinaria è deferito alla giurisdizione militare, la sorveglianza può inoltre essere disposta per perseguire i reati di cui all’articolo 269 capoverso 2 del Codice di procedura penale del 5 ottobre 2007[^72] (CPP).
 
@@ -822,11 +822,11 @@ Per inchiesta mascherata s’intende un’operazione nella quale gli agenti di p
 
 Il giudice istruttore può disporre un’inchiesta mascherata se:
 
-- a. sussiste il sospetto che sia stato commesso un reato di cui all’articolo 70 capoverso 2;
+- a.[^98] sussiste il sospetto che sia stato commesso un reato di cui ai seguenti articoli del CPM[^99]: articoli 86, 86*a*, 87, 89 capoverso 1, 91, 93 numero 2, 102, 106 capoversi 1 e 2, 108–114*a*, 115–117, 121, 130, 131 numeri 1–4, 132, 134 capoverso 3, 135 capoversi 1 e 4, 137*a*, 137*b*, 141, 142, 151*a*–151*d*, 153–155, 156, 160 capoversi 1 e 2, 161 numero 1, 162 capoversi 1 e 3, 165 numero 1 primo e terzo comma, 166 numero 1 dal primo al quarto comma, 167, 168 numero 1, 169 capoverso 1, 169*a* numeri 1 e 2, 171*b*, 172 numero 1 e 177;
 - b. la gravità del reato giustifica l’inchiesta mascherata; e
 - c. le operazioni d’inchiesta già svolte non hanno dato esito positivo oppure se altrimenti le indagini risulterebbero vane o eccessivamente difficili.
 
-<sup>2</sup> Se il giudizio di un reato che sottostà alla giurisdizione ordinaria è deferito alla giurisdizione militare, l’inchiesta mascherata può inoltre essere disposta per perseguire i reati di cui all’articolo 286 capoverso 2 CPP[^98].
+<sup>2</sup> Se il giudizio di un reato che sottostà alla giurisdizione ordinaria è deferito alla giurisdizione militare, l’inchiesta mascherata può inoltre essere disposta per perseguire i reati di cui all’articolo 286 capoverso 2 CPP[^100].
 
 ###### Art. 73b Requisiti degli agenti infiltrati
 
@@ -843,7 +843,7 @@ Possono essere impiegati quali agenti infiltrati:
 
 ###### Art. 73c Identità fittizia e garanzia dell’anonimato
 
-<sup>1</sup> La polizia assegna un’identità fittizia all’agente infiltrato.[^99]
+<sup>1</sup> La polizia assegna un’identità fittizia all’agente infiltrato.[^101]
 
 <sup>2</sup> Il giudice istruttore può garantire all’agente infiltrato che non rivelerà la sua vera identità nemmeno nell’ambito di un procedimento giudiziario in cui questi compaia come persona informata sui fatti o come testimone.
 
@@ -909,7 +909,7 @@ La persona di contatto ha in particolare i compiti seguenti:
 
 ###### Art. 73i Intervento in occasione del perseguimento di reati contro la legge sugli stupefacenti
 
-L’agente infiltrato che agisce nell’ambito di un’inchiesta mascherata approvata non è punibile secondo gli articoli 19 e 20–22 della legge del 3 ottobre 1951[^100] sugli stupefacenti.
+L’agente infiltrato che agisce nell’ambito di un’inchiesta mascherata approvata non è punibile secondo gli articoli 19 e 20–22 della legge del 3 ottobre 1951[^102] sugli stupefacenti.
 
 ###### Art. 73j Importi necessari alla conclusione di una transazione fittizia
 
@@ -954,7 +954,7 @@ Con il consenso del presidente del tribunale militare di cassazione tale comunic
 
 Le persone nei confronti delle quali è stata svolta un’inchiesta mascherata possono, entro dieci giorni dalla ricezione della comunicazione, interporre reclamo al tribunale militare di cassazione censurando la carente legalità o la non proporzionalità dell’intervento.
 
-### Sezione 10c:[^101] Indagine in incognito
+### Sezione 10c:[^103] Indagine in incognito
 
 ###### Art. 73o Definizione
 
@@ -995,9 +995,9 @@ La polizia o il giudice istruttore che le ha ordinate pone fine senza indugio al
 
 <sup>4</sup> Alla comunicazione delle indagini in incognito e ai reclami si applicano per analogia gli articoli 73*m* capoverso 1 e 73*n*.
 
-### Sezione 11:[^102] Testimoni e persone informate sui fatti[^103]
+### Sezione 11:[^104] Testimoni e persone informate sui fatti[^105]
 
-###### Art. 74[^104] Obbligo di testimoniare
+###### Art. 74[^106] Obbligo di testimoniare
 
 Ognuno è tenuto a comparire come testimone dinanzi al giudice e, riservate le disposizioni seguenti, a deporre la propria testimonianza.
 
@@ -1005,10 +1005,10 @@ Ognuno è tenuto a comparire come testimone dinanzi al giudice e, riservate le d
 
 Possono rifiutare di testimoniare:
 
-- a.[^105] il coniuge dell’imputato o indiziato, anche se divorziato, il suo partner registrato, anche se l’unione domestica registrata è stata sciolta, o la persona che convive di fatto con lui;
-- [tab] a<sup>bis</sup>.[^106] i parenti e gli affini in linea retta, i fratelli e le sorelle, i cognati e le cognate, gli affiliati, i figliastri, i genitori affilianti, il patrigno e la matrigna, i fratellastri e le sorellastre dell’imputato o indiziato;
-- b.[^107] gli ecclesiastici, gli avvocati, i difensori, i notai, i consulenti in brevetti, i medici, i dentisti, i chiropratici, i farmacisti, gli psicologi e i loro ausiliari professionali, su segreti loro confidati in ragione della loro professione o da loro appresi nell’esercizio della loro attività; se l’interessato li svincola dal segreto, essi devono testimoniare, salvo che non sia preponderante l’interesse al mantenimento del segreto;
-- c.[^108] le persone che, per asserzione fededegna, esporrebbero se stesse o un congiunto menzionato nelle lettere a o a<sup>bis</sup> al pericolo di un procedimento penale o di un grave detrimento, in particolare per l’onore e il patrimonio; le persone alle quali è stata garantita la tutela dell’anonimato conformemente agli articoli 98*b–*98*d* non possono rifiutare di deporre adducendo il pericolo di essere identificate.
+- a.[^107] il coniuge dell’imputato o indiziato, anche se divorziato, il suo partner registrato, anche se l’unione domestica registrata è stata sciolta, o la persona che convive di fatto con lui;
+- [tab] a<sup>bis</sup>.[^108] i parenti e gli affini in linea retta, i fratelli e le sorelle, i cognati e le cognate, gli affiliati, i figliastri, i genitori affilianti, il patrigno e la matrigna, i fratellastri e le sorellastre dell’imputato o indiziato;
+- b.[^109] gli ecclesiastici, gli avvocati, i difensori, i notai, i consulenti in brevetti, i medici, i dentisti, i chiropratici, i farmacisti, gli psicologi e i loro ausiliari professionali, su segreti loro confidati in ragione della loro professione o da loro appresi nell’esercizio della loro attività; se l’interessato li svincola dal segreto, essi devono testimoniare, salvo che non sia preponderante l’interesse al mantenimento del segreto;
+- c.[^110] le persone che, per asserzione fededegna, esporrebbero se stesse o un congiunto menzionato nelle lettere a o a<sup>bis</sup> al pericolo di un procedimento penale o di un grave detrimento, in particolare per l’onore e il patrimonio; le persone alle quali è stata garantita la tutela dell’anonimato conformemente agli articoli 98*b–*98*d* non possono rifiutare di deporre adducendo il pericolo di essere identificate.
 
 ###### Art. 76 Avviso al testimone
 
@@ -1018,9 +1018,9 @@ Possono rifiutare di testimoniare:
 
 ###### Art. 77 Segreto di servizio e d’ufficio
 
-<sup>1</sup> Quando un testimone sia chiamato a deporre su fatti protetti dal segreto di servizio (art. 77 CPM[^109]), il giudice deve previamente ottenerne la dispensa dal servizio competente.
+<sup>1</sup> Quando un testimone sia chiamato a deporre su fatti protetti dal segreto di servizio (art. 77 CPM[^111]), il giudice deve previamente ottenerne la dispensa dal servizio competente.
 
-<sup>2</sup> Nessun funzionario o suo ausiliario può, senza il consenso dell’autorità da cui dipende, essere interrogato come testimone su un segreto d’ufficio (art. 320 CP[^110]) o essere obbligato a produrre documenti ufficiali. Del rimanente sono applicabili le disposizioni del diritto amministrativo federale e cantonale.[^111]
+<sup>2</sup> Nessun funzionario o suo ausiliario può, senza il consenso dell’autorità da cui dipende, essere interrogato come testimone su un segreto d’ufficio (art. 320 CP[^112]) o essere obbligato a produrre documenti ufficiali. Del rimanente sono applicabili le disposizioni del diritto amministrativo federale e cantonale.[^113]
 
 ###### Art. 78 Citazione
 
@@ -1046,7 +1046,7 @@ Le condizioni personali del testimone, in specie le sue relazioni con l’imputa
 
 ###### Art. 82 Rifiuto illecito di testimoniare
 
-<sup>1</sup> Il testimone che, senza motivo legale, rifiuta la deposizione o vi si sottrae può essere punito con una multa disciplinare fino a 500 franchi. Nel caso di rifiuto persistente, gli è comminata la pena della multa prevista dall’articolo 292 CP[^112] per disobbedienza a decisioni dell’autorità.[^113]
+<sup>1</sup> Il testimone che, senza motivo legale, rifiuta la deposizione o vi si sottrae può essere punito con una multa disciplinare fino a 500 franchi. Nel caso di rifiuto persistente, gli è comminata la pena della multa prevista dall’articolo 292 CP[^114] per disobbedienza a decisioni dell’autorità.[^115]
 
 <sup>2</sup> Il testimone che, nonostante questa comminatoria, persiste nel suo rifiuto è deferito all’autorità penale ordinaria.
 
@@ -1075,29 +1075,29 @@ Sono interrogate in qualità di persone chiamate a dare informazioni e non in qu
 
 <sup>5</sup> Le persone chiamate a dare informazioni possono essere indennizzate per il tempo perduto e per le spese di viaggio, secondo le norme emanate dal Consiglio federale.
 
-### Sezione 11a: Parte lesa [^114]
+### Sezione 11a: Parte lesa [^116]
 
-###### Art. 84a[^115]
+###### Art. 84a[^117]
 
 <sup>1</sup> La parte lesa è la persona i cui diritti sono stati direttamente lesi dal reato.
 
 <sup>2</sup> È considerata tale in ogni caso la persona legittimata a sporgere querela.
 
-### Sezione 11b: Vittima e congiunti della vittima[^116]
+### Sezione 11b: Vittima e congiunti della vittima[^118]
 
-###### Art. 84a<sup>bis</sup>[^117] Definizioni
+###### Art. 84a<sup>bis</sup>[^119] Definizioni
 
 <sup>1</sup> La vittima è la parte che a causa del reato è stata direttamente lesa nella sua integrità fisica, sessuale o psichica.
 
 <sup>2</sup> I congiunti della vittima sono il suo coniuge, i suoi figli e genitori, nonché le altre persone a lei unite da legami analoghi.
 
-###### Art. 84a<sup>ter</sup>[^118] Principi
+###### Art. 84a<sup>ter</sup>[^120] Principi
 
-<sup>1</sup> L’aiuto alle vittime di reati è retto dalla legge federale del 23 marzo 2007[^119] concernente l’aiuto alle vittime di reati (LAV), sempreché non siano applicabili le disposizioni procedurali speciali della presente legge.
+<sup>1</sup> L’aiuto alle vittime di reati è retto dalla legge federale del 23 marzo 2007[^121] concernente l’aiuto alle vittime di reati (LAV), sempreché non siano applicabili le disposizioni procedurali speciali della presente legge.
 
 <sup>2</sup> Se fanno valere pretese civili, i congiunti godono degli stessi diritti della vittima.
 
-###### Art. 84b[^120] Informazione della vittima e annuncio dei casi
+###### Art. 84b[^122] Informazione della vittima e annuncio dei casi
 
 <sup>1</sup> Alla prima occasione l’autorità informa compiutamente la vittima in merito ai suoi diritti e obblighi nel procedimento penale.
 
@@ -1108,7 +1108,7 @@ Nella stessa occasione essa informa inoltre la vittima in merito a:
 - a. l’indirizzo e i compiti dei consultori per le vittime di reati;
 - b. la possibilità di chiedere diverse prestazioni dell’aiuto alle vittime;
 - c. il termine per la presentazione di una domanda d’indennizzo e di riparazione morale;
-- d. il diritto di cui all’articolo 92*a* CP[^121] di chiedere di essere informata sulle decisioni e sui fatti relativi all’esecuzione di una pena o di una misura a carico del condannato.
+- d. il diritto di cui all’articolo 92*a* CP[^123] di chiedere di essere informata sulle decisioni e sui fatti relativi all’esecuzione di una pena o di una misura a carico del condannato.
 
 <sup>3</sup> L’autorità trasmette a un consultorio il nome e l’indirizzo della vittima se quest’ultima vi acconsente.
 
@@ -1122,7 +1122,7 @@ Nella stessa occasione essa informa inoltre la vittima in merito a:
 
 <sup>3</sup> Se la vittima lo domanda, le autorità le evitano di incontrare l’imputato. In tal caso, garantiscono in altro modo all’imputato il diritto di essere sentito. Un confronto può essere ordinato se il diritto dell’imputato di essere sentito non può essere garantito in altro modo oppure se un interesse preponderante del perseguimento penale lo esige imperativamente.
 
-###### Art. 84d[^122] Vittime di reati contro l’integrità sessuale
+###### Art. 84d[^124] Vittime di reati contro l’integrità sessuale
 
 Le vittime di reati contro l’integrità sessuale possono esigere che:
 
@@ -1139,11 +1139,11 @@ Le vittime di reati contro l’integrità sessuale possono esigere che:
 
 <sup>3</sup> La vittima può altresì rifiutarsi di rispondere a domande inerenti alla sua sfera intima.
 
-###### Art. 84f[^123]
+###### Art. 84f[^125]
 
-###### Art. 84g[^124] Pretese civili
+###### Art. 84g[^126] Pretese civili
 
-<sup>1</sup> La responsabilità della Confederazione per danni subiti è retta dall’articolo 135 della legge militare del 3 febbraio 1995[^125] o dall’articolo 3 della legge del 14 marzo 1958<sup>[^126]</sup> sulla responsabilità.
+<sup>1</sup> La responsabilità della Confederazione per danni subiti è retta dall’articolo 135 della legge militare del 3 febbraio 1995[^127] o dall’articolo 3 della legge del 14 marzo 1958<sup>[^128]</sup> sulla responsabilità.
 
 <sup>2</sup> Se lo domanda, la vittima che non sia legittimata a far valere pretese civili secondo l’articolo 163 dinanzi ai tribunali militari o vi rinunci dev’essere convocata al dibattimento. Essa non è però tenuta a comparire, eccetto che sia convocata in veste di testimone o di persona informata sui fatti. In tal caso, le spettano unicamente i diritti in materia d’informazione.
 
@@ -1177,7 +1177,7 @@ A titolo eccezionale, l’autorità competente può abbandonare il procedimento 
 
 <sup>2</sup> In caso di abbandono del procedimento, l’autorità competente provvede affinché siano presi se del caso provvedimenti a tutela del minorenne interessato.
 
-### Sezione 11c:[^127] Accusatore privato
+### Sezione 11c:[^129] Accusatore privato
 
 ###### Art. 84j Definizione, condizioni e diritti procedurali
 
@@ -1210,7 +1210,7 @@ Nella dichiarazione la parte lesa può, cumulativamente o alternativamente:
 
 ###### Art. 84m Aventi causa
 
-<sup>1</sup> Se la parte lesa muore senza aver rinunciato ai suoi diritti processuali quale accusatore privato, i suoi congiunti ai sensi dell’articolo 110 capoverso 1 CP[^128] subentrano nei suoi diritti nell’ordine della successibilità.
+<sup>1</sup> Se la parte lesa muore senza aver rinunciato ai suoi diritti processuali quale accusatore privato, i suoi congiunti ai sensi dell’articolo 110 capoverso 1 CP[^130] subentrano nei suoi diritti nell’ordine della successibilità.
 
 <sup>2</sup> Chi subentra per legge nei diritti della parte lesa è legittimato ad agire soltanto civilmente e dispone unicamente dei diritti processuali che concernono direttamente l’attuazione dell’azione civile.
 
@@ -1226,7 +1226,7 @@ Nella dichiarazione la parte lesa può, cumulativamente o alternativamente:
 
 L’accusatore privato non può impugnare una decisione riguardo alla sanzione inflitta.
 
-### Sezione 11d:[^129] Terzi colpiti da una confisca
+### Sezione 11d:[^131] Terzi colpiti da una confisca
 
 ###### Art. 84p
 
@@ -1242,7 +1242,7 @@ Un terzo colpito da una confisca, se direttamente leso nei suoi diritti, fruisce
 
 ###### Art. 86 Obbligo del segreto
 
-I periti sottostanno al segreto d’ufficio giusta l’articolo 320 CP[^130].
+I periti sottostanno al segreto d’ufficio giusta l’articolo 320 CP[^132].
 
 ###### Art. 87 Nomina
 
@@ -1294,7 +1294,7 @@ I periti hanno diritto di essere indennizzati secondo le norme emanate dal Consi
 
 ###### Art. 96 Obbligo del segreto
 
-Gli interpreti e i traduttori sottostanno al segreto d’ufficio giusta l’articolo 320 CP[^131].
+Gli interpreti e i traduttori sottostanno al segreto d’ufficio giusta l’articolo 320 CP[^133].
 
 ###### Art. 97 Conseguenze penali in caso di falsa traduzione
 
@@ -1304,9 +1304,9 @@ Interpreti e traduttori devono essere avvertiti delle conseguenze penali della f
 
 Agli interpreti e ai traduttori si applicano per analogia le disposizioni sull’astensione e la ricusazione dei membri del tribunale.
 
-### Sezione 14a:[^132] Protezione dei partecipanti al procedimento
+### Sezione 14a:[^134] Protezione dei partecipanti al procedimento
 
-###### Art. 98a[^133] Principio
+###### Art. 98a[^135] Principio
 
 Se vi sono ragioni di ritenere che, partecipando al procedimento, un testimone, una persona chiamata a dare informazioni, un imputato, un perito, un interprete o un traduttore (partecipanti al procedimento) possa esporre a un pericolo se stesso oppure i suoi congiunti ai sensi dell’articolo 75 lettere a o a<sup>bis</sup>, il giudice istruttore o il presidente del tribunale adotta adeguate misure di protezione.
 
@@ -1314,8 +1314,8 @@ Se vi sono ragioni di ritenere che, partecipando al procedimento, un testimone, 
 
 La tutela dell’anonimato nei confronti di persone che potrebbero arrecare loro danno può essere garantita d’ufficio o dietro richiesta ai testimoni o alle persone chiamate a dare informazioni:
 
-- a.[^134] se sono oggetto del procedimento reati punibili con più di cinque anni di pena detentiva; e
-- b.[^135] se sembra verosimile che, mediante la deposizione, i testimoni o le persone chiamate a dare informazioni espongano se stessi oppure congiunti ai sensi dell’articolo 75 lettere a o a<sup>bis</sup> a un serio pericolo di subire un grave pregiudizio nei beni giuridici penalmente protetti.
+- a.[^136] se sono oggetto del procedimento reati punibili con più di cinque anni di pena detentiva; e
+- b.[^137] se sembra verosimile che, mediante la deposizione, i testimoni o le persone chiamate a dare informazioni espongano se stessi oppure congiunti ai sensi dell’articolo 75 lettere a o a<sup>bis</sup> a un serio pericolo di subire un grave pregiudizio nei beni giuridici penalmente protetti.
 
 ###### Art. 98c 2. Procedura
 
@@ -1351,9 +1351,9 @@ Per adempiere la garanzia della tutela dell’anonimato, il giudice istruttore o
 
 ###### Art. 99 Ammissione; dovere
 
-<sup>1</sup> Possono fungere da difensori i cittadini svizzeri titolari di una patente cantonale di avvocato e iscritti nel registro degli avvocati.[^136]
+<sup>1</sup> Possono fungere da difensori i cittadini svizzeri titolari di una patente cantonale di avvocato e iscritti nel registro degli avvocati.[^138]
 
-<sup>2</sup> Ogni militare appartenente a un corpo di truppa o a una formazione sottostante alla giurisdizione del tribunale, titolare di una patente cantonale di avvocato e iscritto nel registro degli avvocati, è tenuto su ordine del presidente del tribunale ad assumere la difesa d’ufficio.[^137]
+<sup>2</sup> Ogni militare appartenente a un corpo di truppa o a una formazione sottostante alla giurisdizione del tribunale, titolare di una patente cantonale di avvocato e iscritto nel registro degli avvocati, è tenuto su ordine del presidente del tribunale ad assumere la difesa d’ufficio.[^139]
 
 <sup>3</sup> I tribunali militari allestiscono ogni anno un elenco dei difensori d’ufficio.
 
@@ -1381,7 +1381,7 @@ In caso di reati commessi durante il servizio militare sono competenti ad ordina
 - b. nei servizi di truppa:
 - 1. nelle formazioni aggregate a un battaglione: il comandante di battaglione;
 - 2. nelle formazioni di piccole dimensioni in servizio autonomo: il rispettivo comandante;
-- 3. in tutti gli altri casi: il comandante della truppa o dello stato maggiore.[^138]
+- 3. in tutti gli altri casi: il comandante della truppa o dello stato maggiore.[^140]
 
 <sup>2</sup> Dopo l’assunzione preliminare delle prove, il giudice istruttore, se ritiene che ci si trovi in presenza di un reato perseguibile in giustizia ed il comandante non ordina l’istruzione preparatoria, sottopone il caso all’uditore in capo. Questi decide definitivamente.
 
@@ -1396,7 +1396,7 @@ Se i presupposti per l’istruzione preparatoria non sono adempiuti, è ordinata
 - a. si debbano acquisire o completare mezzi di prova, segnatamente qualora l’autore sia sconosciuto e le circostanze della causa siano non chiarite o intricate;
 - b. sia incerto se il reato debba essere represso in via disciplinare o dai tribunali militari.
 
-<sup>2</sup> In caso di morte o di lesione grave di militari o civili, nonché in caso di gravi danni materiali, l’assunzione preliminare delle prove dev’essere ordinata anche qualora non vi sia stato reato.[^139]
+<sup>2</sup> In caso di morte o di lesione grave di militari o civili, nonché in caso di gravi danni materiali, l’assunzione preliminare delle prove dev’essere ordinata anche qualora non vi sia stato reato.[^141]
 
 ###### Art. 103 Presupposti e scopo dell’istruzione preparatoria
 
@@ -1416,7 +1416,7 @@ Il giudice istruttore redige un rapporto sui fatti accertati e sul loro apprezza
 - b. di liquidare il caso in via disciplinare;
 - c. di non dar seguito al procedimento.
 
-<sup>3</sup> Prima della chiusura dell’assunzione preliminare delle prove, alla parte lesa dev’essere offerta l’opportunità di chiedere che sia un tribunale a decidere. Lo stesso diritto le spetta anche in caso di non luogo a procedere. Se la parte lesa chiede la decisione di un tribunale, il giudice istruttore propone che si proceda all’istruzione preparatoria. Se la sua proposta non è accolta, trasmette gli atti all’uditore in capo affinché questi decida conformemente all’articolo 101 capoverso 2.[^140]
+<sup>3</sup> Prima della chiusura dell’assunzione preliminare delle prove, alla parte lesa dev’essere offerta l’opportunità di chiedere che sia un tribunale a decidere. Lo stesso diritto le spetta anche in caso di non luogo a procedere. Se la parte lesa chiede la decisione di un tribunale, il giudice istruttore propone che si proceda all’istruzione preparatoria. Se la sua proposta non è accolta, trasmette gli atti all’uditore in capo affinché questi decida conformemente all’articolo 101 capoverso 2.[^142]
 
 ###### Art. 105 Ordine di inchiesta
 
@@ -1426,7 +1426,7 @@ Il giudice istruttore redige un rapporto sui fatti accertati e sul loro apprezza
 
 <sup>3</sup> Se vi è dubbio sulla competenza, il giudice istruttore prende soltanto le misure urgenti e trasmette gli atti all’uditore in capo.
 
-###### Art. 106 e 107[^141]
+###### Art. 106 e 107[^143]
 
 ###### Art. 108 Esecuzione
 
@@ -1454,17 +1454,17 @@ Il giudice istruttore redige un rapporto sui fatti accertati e sul loro apprezza
 
 Ove occorra, il giudice istruttore estende d’ufficio l’istruzione preparatoria a persone e reati non menzionati nell’ordine di inchiesta. La decisione dev’essere notificata agli interessati.
 
-###### Art. 112[^142] Chiusura dell’istruzione preparatoria
+###### Art. 112[^144] Chiusura dell’istruzione preparatoria
 
 Chiusa l’istruzione preparatoria, il giudice istruttore trasmette gli atti all’uditore per la messa in stato d’accusa, per la desistenza dal procedimento o per l’emissione di un decreto d’accusa. L’imputato e la parte lesa devono essere informati della chiusura dell’istruzione preparatoria.
 
-###### Art. 113[^143] Completamento dell’istruzione preparatoria
+###### Art. 113[^145] Completamento dell’istruzione preparatoria
 
 L’uditore, l’imputato e la parte lesa possono, entro un termine conveniente determinato dal giudice istruttore, domandare un completamento dell’istruzione preparatoria.
 
 ###### Art. 114 Accusa; decreto d’accusa
 
-<sup>1</sup> Quando l’istruzione preparatoria fornisce sufficienti indizi per ammettere l’esistenza di un crimine o di un delitto, l’uditore emette senza indugio l’atto di accusa. Egli trasmette l’inserto con l’atto di accusa al presidente del tribunale militare, con copia dell’atto di accusa all’accusato e all’accusatore privato. La vittima che non si è costituita accusatore privato può chiedere una copia dell’atto di accusa.[^144]
+<sup>1</sup> Quando l’istruzione preparatoria fornisce sufficienti indizi per ammettere l’esistenza di un crimine o di un delitto, l’uditore emette senza indugio l’atto di accusa. Egli trasmette l’inserto con l’atto di accusa al presidente del tribunale militare, con copia dell’atto di accusa all’accusato e all’accusatore privato. La vittima che non si è costituita accusatore privato può chiedere una copia dell’atto di accusa.[^146]
 
 <sup>2</sup> Se ne ritiene adempiuti i presupposti, l’uditore emette un decreto d’accusa secondo l’articolo 119.
 
@@ -1478,15 +1478,15 @@ L’atto d’accusa contiene:
 - d. l’indicazione dei mezzi di prova;
 - e. le eventuali domande di astensione o ricusazione presentate dall’uditore.
 
-###### Art. 116[^145] Desistenza dal procedimento e pronuncia di una pena disciplinare
+###### Art. 116[^147] Desistenza dal procedimento e pronuncia di una pena disciplinare
 
 <sup>1</sup> Se l’affare non dev’essere ulteriormente perseguito, l’uditore desiste dal procedimento.
 
-<sup>2</sup> L’uditore desiste dal procedimento e infligge una pena disciplinare se riconosce la poca gravità del reato giusta il CPM[^146] o considera il fatto una semplice mancanza di disciplina.[^147]
+<sup>2</sup> L’uditore desiste dal procedimento e infligge una pena disciplinare se riconosce la poca gravità del reato giusta il CPM[^148] o considera il fatto una semplice mancanza di disciplina.[^149]
 
 <sup>3</sup> L’uditore può pronunciare tutte le pene disciplinari. Per i membri del Corpo delle guardie di confine è fatto salvo l’articolo 183 capoverso 2 CPM; se del caso, l’affare è trasmesso all’organo competente ai fini dell’apertura di un procedimento disciplinare.
 
-<sup>4</sup> La decisione di desistenza, brevemente motivata, è notificata per scritto alle persone e alle autorità legittimate a ricorrere. La vittima che non si è costituita accusatore privato può chiedere una copia della decisione di desistenza.[^148]
+<sup>4</sup> La decisione di desistenza, brevemente motivata, è notificata per scritto alle persone e alle autorità legittimate a ricorrere. La vittima che non si è costituita accusatore privato può chiedere una copia della decisione di desistenza.[^150]
 
 <sup>4bis</sup>
 
@@ -1494,13 +1494,13 @@ Se non può essere debitamente notificata, la decisione di desistenza è da cons
 
 - a. il luogo di dimora del destinatario è ignoto e non può essere individuato nemmeno con debite, ragionevoli ricerche;
 - b. una notificazione è impossibile o comporta complicazioni straordinarie;
-- c. il destinatario o il suo patrocinatore con domicilio o dimora abituale all’estero non hanno designato un recapito in Svizzera.[^149]
+- c. il destinatario o il suo patrocinatore con domicilio o dimora abituale all’estero non hanno designato un recapito in Svizzera.[^151]
 
 <sup>5</sup> Quando la decisione di desistenza passa in giudicato, l’uditore trasmette gli atti all’Ufficio dell’uditore in capo affinché li conservi. Quest’ultimo provvede all’esecuzione dell’eventuale pena disciplinare pronunciata.
 
 ###### Art. 117 Spese e indennità
 
-<sup>1</sup> Se l’istruzione è abbandonata, le spese sono sopportate dalla Confederazione. L’uditore può addossare alla persona punita disciplinarmente parte delle spese dell’istruzione.[^150]
+<sup>1</sup> Se l’istruzione è abbandonata, le spese sono sopportate dalla Confederazione. L’uditore può addossare alla persona punita disciplinarmente parte delle spese dell’istruzione.[^152]
 
 <sup>2</sup> Le spese possono essere addossate totalmente o parzialmente all’imputato se questi ha provocato o intralciato l’istruzione con il proprio atteggiamento riprovevole.
 
@@ -1512,15 +1512,15 @@ Se ne fa domanda, all’imputato che ha beneficiato dell’abbandono dell’istr
 - b. una congrua somma a titolo di riparazione, in caso di grave pregiudizio nelle sue relazioni personali;
 - c. una congrua indennità per le spese d’avvocato.
 
-<sup>4</sup> La decisione sulle spese e sulle indennità, nonché eventualmente sulla revoca dei provvedimenti coercitivi adottati e sulla confisca di oggetti e di beni, è inserita nella decisione di desistenza.[^151]
+<sup>4</sup> La decisione sulle spese e sulle indennità, nonché eventualmente sulla revoca dei provvedimenti coercitivi adottati e sulla confisca di oggetti e di beni, è inserita nella decisione di desistenza.[^153]
 
-###### Art. 118[^152] Ricorso al tribunale militare e ricorso disciplinare[^153]
+###### Art. 118[^154] Ricorso al tribunale militare e ricorso disciplinare[^155]
 
-<sup>1</sup> Le decisioni di desistenza e d’indennizzo possono essere impugnate dall’imputato, dall’accusatore privato, dall’uditore in capo e da un terzo colpito da un’ordinanza di confisca mediante ricorso al tribunale militare. Gli articoli 197 e 199 si applicano per analogia.[^154]
+<sup>1</sup> Le decisioni di desistenza e d’indennizzo possono essere impugnate dall’imputato, dall’accusatore privato, dall’uditore in capo e da un terzo colpito da un’ordinanza di confisca mediante ricorso al tribunale militare. Gli articoli 197 e 199 si applicano per analogia.[^156]
 
-<sup>2</sup> ...[^155]
+<sup>2</sup> ...[^157]
 
-<sup>3</sup> Le pene disciplinari inflitte dall’uditore possono essere impugnate dalla persona punita mediante ricorso disciplinare alla sezione del tribunale militare d’appello competente conformemente agli articoli 209–213 CPM[^156].[^157]
+<sup>3</sup> Le pene disciplinari inflitte dall’uditore possono essere impugnate dalla persona punita mediante ricorso disciplinare alla sezione del tribunale militare d’appello competente conformemente agli articoli 209–213 CPM[^158].[^159]
 
 ### Sezione 2: Decreto d’accusa
 
@@ -1534,22 +1534,22 @@ L’uditore emana un decreto d’accusa se:
   ritiene appropriata:
   - 1. una pena detentiva di 30 giorni al massimo,
   - 2. una pena pecuniaria di 30 aliquote giornaliere al massimo,
-  - 3.[^158] ...
+  - 3.[^160] ...
   - 4. una multa di 5000 franchi al massimo,
   - 5. un cumulo delle pene secondo i numeri 1–4; e
-- b. l’imputato ammette i fatti o questi sono sufficientemente accertati.[^159]
+- b. l’imputato ammette i fatti o questi sono sufficientemente accertati.[^161]
 
-<sup>1bis</sup> Nel decreto d’accusa, l’uditore può parimenti decidere sulla revoca della sospensione condizionale ai sensi dell’articolo 40 CPM[^160] se la pena con la condizionale o la condizionale parziale, sommata alla nuova pena, non eccede i limiti di cui al capoverso 1 lettera a.[^161]
+<sup>1bis</sup> Nel decreto d’accusa, l’uditore può parimenti decidere sulla revoca della sospensione condizionale ai sensi dell’articolo 40 CPM[^162] se la pena con la condizionale o la condizionale parziale, sommata alla nuova pena, non eccede i limiti di cui al capoverso 1 lettera a.[^163]
 
 <sup>2</sup>
 
 La procedura del decreto d’accusa non ha luogo:
 
 - a. in caso di reati contro l’onore;
-- b.[^162] se, fatto salvo il capoverso 1<sup>bis</sup>, si deve decidere su una revoca della sospensione condizionale (art. 40 CPM) oppure su un ripristino dell’esecuzione (art. 89 CP[^163]);
-- c.[^164] se l’imputato è d’ignota dimora o non ha indicato alcun recapito in Svizzera;
-- d.[^165] se devono essere decise pretese civili contestate;
-- e.[^166] se entra in linea di conto una degradazione (art. 35 CPM), un’esclusione dall’esercito (art. 48 e 49 CPM) o una misura secondo gli articoli 47, 50 o 50*b* CPM, oppure se è prevista l’espulsione (art. 49*a* e 49*a*<sup>bis</sup> CPM).
+- b.[^164] se, fatto salvo il capoverso 1<sup>bis</sup>, si deve decidere su una revoca della sospensione condizionale (art. 40 CPM) oppure su un ripristino dell’esecuzione (art. 89 CP[^165]);
+- c.[^166] se l’imputato è d’ignota dimora o non ha indicato alcun recapito in Svizzera;
+- d.[^167] se devono essere decise pretese civili contestate;
+- e.[^168] se entra in linea di conto una degradazione (art. 35 CPM), un’esclusione dall’esercito (art. 48 e 49 CPM) o una misura secondo gli articoli 47, 50 o 50*b* CPM, oppure se è prevista l’espulsione (art. 49*a* e 49*a*<sup>bis</sup> CPM).
 
 ###### Art. 120 Forma e contenuto
 
@@ -1561,13 +1561,13 @@ Il decreto d’accusa dev’essere scritto e brevemente motivato. Esso contiene:
 - d. l’apprezzamento giuridico del fatto
 - e. i motivi della misura della pena;
 - f. il dispositivo;
-- f<sup>bis</sup>.[^167] la decisione sulla revoca della sospensione condizionale (art. 119 cpv. 1<sup>bis</sup>) e una breve motivazione;
+- f<sup>bis</sup>.[^169] la decisione sulla revoca della sospensione condizionale (art. 119 cpv. 1<sup>bis</sup>) e una breve motivazione;
 - g. la decisione sulle spese e indennità (art. 151), nonché sulle pretese di diritto civile riconosciute alla parte lesa;
-- [tab] g<sup>bis</sup>.[^168] la decisione sulla revoca dei provvedimenti coercitivi adottati e sulla confisca di oggetti e di beni;
+- [tab] g<sup>bis</sup>.[^170] la decisione sulla revoca dei provvedimenti coercitivi adottati e sulla confisca di oggetti e di beni;
 - h. la menzione ch’esso diviene esecutivo se, entro dieci giorni, non è interposta opposizione scritta presso l’uditore;
 - i. la data, nonché la firma dell’uditore.
 
-###### Art. 121[^169] Notificazione
+###### Art. 121[^171] Notificazione
 
 <sup>1</sup> Il decreto d’accusa è notificato per scritto alle persone e alle autorità legittimate a fare opposizione. Se non può essere notificato alla persona punita, si dà luogo alla procedura ordinaria.
 
@@ -1575,11 +1575,11 @@ Il decreto d’accusa dev’essere scritto e brevemente motivato. Esso contiene:
 
 ###### Art. 122 Opposizione
 
-<sup>1</sup> Entro dieci giorni dalla notificazione, la persona punita, l’accusatore privato, l’uditore in capo e il terzo colpito da un’ordinanza di confisca possono opporsi per scritto al decreto d’accusa presso l’uditore.[^170]
+<sup>1</sup> Entro dieci giorni dalla notificazione, la persona punita, l’accusatore privato, l’uditore in capo e il terzo colpito da un’ordinanza di confisca possono opporsi per scritto al decreto d’accusa presso l’uditore.[^172]
 
 <sup>2</sup> Se l’opposizione è fatta in tempo utile, si dà luogo alla procedura ordinaria. Il decreto d’accusa sostituisce l’atto di accusa.
 
-<sup>3</sup> L’opposizione diretta unicamente contro la decisione sulle spese, sull’indennità o sulla confisca di oggetti e di beni deve contenere conclusioni motivate. Il tribunale pronuncia senza dibattimenti.[^171]
+<sup>3</sup> L’opposizione diretta unicamente contro la decisione sulle spese, sull’indennità o sulla confisca di oggetti e di beni deve contenere conclusioni motivate. Il tribunale pronuncia senza dibattimenti.[^173]
 
 ###### Art. 123 Esecutorietà; ritiro dell’opposizione
 
@@ -1601,7 +1601,7 @@ Ricevuti l’atto d’accusa e l’inserto, il presidente del tribunale militare
 
 <sup>2</sup> La citazione indica i nomi dei giudici e del segretario.
 
-###### Art. 125a[^172] Pubblicazione
+###### Art. 125a[^174] Pubblicazione
 
 <sup>1</sup>
 
@@ -1669,7 +1669,7 @@ Nel caso che il tribunale non potesse venir costituito coi giudici e i giudici s
 
 Se l’udienza dev’essere rinviata per causa dell’assenza, non giustificata, del difensore o di un perito, il tribunale può addossar loro le spese causate da questo rinvio.
 
-###### Art. 133a[^173] Partecipazione dell’accusatore privato e di terzi
+###### Art. 133a[^175] Partecipazione dell’accusatore privato e di terzi
 
 <sup>1</sup> Il presidente del tribunale militare può autorizzare l’accusatore privato, a sua richiesta, a non comparire personalmente se la sua presenza non è necessaria.
 
@@ -1693,7 +1693,7 @@ Se l’udienza dev’essere rinviata per causa dell’assenza, non giustificata,
 
 <sup>1</sup> In seguito, il tribunale pronuncia sulle opposizioni contro la sua composizione o contro la competenza per materia, sulle domande di completamento dei mezzi di prova, nonché sulle eccezioni di prescrizione e sulle questioni pregiudiziali concernenti la possibilità o l’ammissibilità del dibattimento.
 
-<sup>2</sup> Il tribunale pronuncia d’ufficio la sua incompetenza quando il caso non soggiace alla giurisdizione militare. Le decisioni prese dal Tribunale penale federale in virtù dell’articolo 223 CPM<sup>[^174]</sup> vincolano il tribunale e le parti.[^175]
+<sup>2</sup> Il tribunale pronuncia d’ufficio la sua incompetenza quando il caso non soggiace alla giurisdizione militare. Le decisioni prese dal Tribunale penale federale in virtù dell’articolo 223 CPM<sup>[^176]</sup> vincolano il tribunale e le parti.[^177]
 
 ###### Art. 137 Interrogatorio dell’accusato
 
@@ -1744,7 +1744,7 @@ L’audizione di testimoni, periti e coaccusati può essere surrogata dalla lett
 
 <sup>2</sup> In caso di interruzione di una certa durata, il dibattimento dev’essere ripetuto, salvo rinuncia esplicita delle parti.
 
-###### Art. 144[^176] Arringhe
+###### Art. 144[^178] Arringhe
 
 <sup>1</sup>
 
@@ -1752,7 +1752,7 @@ Chiusa la procedura probatoria, le parti espongono e motivano le loro proposte. 
 
 - a. uditore;
 - b. accusatore privato;
-- c. terzi colpiti da una proposta di confisca (art. 51–53 CPM[^177]);
+- c. terzi colpiti da una proposta di confisca (art. 51–53 CPM[^179]);
 - d. difensore dell’accusato.
 
 <sup>2</sup> Le parti hanno diritto a una seconda arringa.
@@ -1771,7 +1771,7 @@ Chiusa la procedura probatoria, le parti espongono e motivano le loro proposte. 
 
 <sup>2</sup> La sentenza è pronunciata a semplice maggioranza di voti. Ciò vale anche per le decisioni incidentali.
 
-<sup>3</sup> ...[^178]
+<sup>3</sup> ...[^180]
 
 ###### Art. 147 Oggetto della sentenza
 
@@ -1787,15 +1787,15 @@ La sentenza ha per oggetto il fatto indicato nell’atto di accusa. Nell’appre
 
 ###### Art. 149 Caso poco grave
 
-<sup>1</sup> Il tribunale assolve l’accusato e gli infligge una pena disciplinare se riconosce la poca gravità del reato giusta il CPM[^179] o considera il fatto una semplice mancanza di disciplina.[^180] Il tribunale può addossare alla persona punita disciplinarmente parte delle spese dell’istruzione e del dibattimento.[^181]
+<sup>1</sup> Il tribunale assolve l’accusato e gli infligge una pena disciplinare se riconosce la poca gravità del reato giusta il CPM[^181] o considera il fatto una semplice mancanza di disciplina.[^182] Il tribunale può addossare alla persona punita disciplinarmente parte delle spese dell’istruzione e del dibattimento.[^183]
 
-<sup>2</sup> Il tribunale può pronunciare tutte le pene disciplinari. Per i membri del Corpo delle guardie di confine è fatto salvo l’articolo 183 capoverso 2 CPM; se del caso l’affare è trasmesso all’organo competente ai fini dell’apertura di un procedimento disciplinare.[^182]
+<sup>2</sup> Il tribunale può pronunciare tutte le pene disciplinari. Per i membri del Corpo delle guardie di confine è fatto salvo l’articolo 183 capoverso 2 CPM; se del caso l’affare è trasmesso all’organo competente ai fini dell’apertura di un procedimento disciplinare.[^184]
 
 <sup>3</sup> Nessuna pena disciplinare può più essere inflitta per il medesimo fatto per cui il tribunale ha condannato, punito disciplinarmente o assolto l’accusato.
 
 ###### Art. 150 Carcerazione di sicurezza
 
-Il tribunale può far incarcerare il condannato o l’accusato assolto per irresponsabilità al fine di assicurare l’esecuzione di una pena detentiva[^183] o di una misura.
+Il tribunale può far incarcerare il condannato o l’accusato assolto per irresponsabilità al fine di assicurare l’esecuzione di una pena detentiva[^185] o di una misura.
 
 ###### Art. 151 Spese e indennità
 
@@ -1805,11 +1805,11 @@ Il tribunale può far incarcerare il condannato o l’accusato assolto per irres
 
 <sup>3</sup> Le spese possono, in tutto od in parte, essere addossate all’accusato assolto che abbia provocato o intralciato il procedimento con il proprio atteggiamento riprovevole.
 
-<sup>4</sup> Le indennità ai giudici, ai membri della giustizia militare, agli interpreti e ai traduttori sono a carico della Confederazione.[^184]
+<sup>4</sup> Le indennità ai giudici, ai membri della giustizia militare, agli interpreti e ai traduttori sono a carico della Confederazione.[^186]
 
 <sup>5</sup> Il tribunale pronuncia sulle domande d’indennità secondo le norme dell’articolo 117 capoverso 3.
 
-<sup>6</sup> Conformemente all’articolo 165*a* le spese procedurali possono essere addossate all’accusatore privato.[^185]
+<sup>6</sup> Conformemente all’articolo 165*a* le spese procedurali possono essere addossate all’accusatore privato.[^187]
 
 ###### Art. 152 Notificazione verbale della sentenza
 
@@ -1844,7 +1844,7 @@ La sentenza dev’essere redatta per scritto. Essa indica il luogo e la data dei
   - 3. i motivi della misura della pena disciplinare,
   - 4. il dispositivo.
 
-<sup>2</sup> La sentenza contiene inoltre la decisione motivata sulle spese e le indennità, se del caso sulla revoca dei provvedimenti coercitivi adottati, sulla confisca di oggetti e di beni e sulla pretesa di diritto civile dell’accusatore privato, nonché l’indicazione dei rimedi giuridici.[^186]
+<sup>2</sup> La sentenza contiene inoltre la decisione motivata sulle spese e le indennità, se del caso sulla revoca dei provvedimenti coercitivi adottati, sulla confisca di oggetti e di beni e sulla pretesa di diritto civile dell’accusatore privato, nonché l’indicazione dei rimedi giuridici.[^188]
 
 <sup>3</sup> La sentenza dev’essere firmata dal presidente del tribunale militare e dal segretario.
 
@@ -1852,13 +1852,13 @@ La sentenza dev’essere redatta per scritto. Essa indica il luogo e la data dei
 
 ###### Art. 154 Notificazione di esemplari della sentenza
 
-<sup>1</sup> Esemplari della sentenza sono notificati al difensore, per lui e per il condannato o l’assolto, all’accusatore privato[^187], all’uditore, all’uditore in capo, al Cantone d’esecuzione e ai destinatari designati dal Consiglio federale.
+<sup>1</sup> Esemplari della sentenza sono notificati al difensore, per lui e per il condannato o l’assolto, all’accusatore privato[^189], all’uditore, all’uditore in capo, al Cantone d’esecuzione e ai destinatari designati dal Consiglio federale.
 
-<sup>2</sup> Le sentenze contenenti fatti che debbono essere tenuti segreti nell’interesse della difesa nazionale o della sicurezza dello Stato sono notificate soltanto al Dipartimento federale della difesa, della protezione della popolazione e dello sport e all’uditore in capo. A richiesta, l’uditore e il difensore possono ottenere per consultazione un esemplare della sentenza. A richiesta, il condannato e, nella misura in cui la sentenza riguardi le sue pretese civili oppure possa influenzare il giudizio in merito a quest’ultime, l’accusatore privato saranno autorizzati a prenderne visione.[^188]
+<sup>2</sup> Le sentenze contenenti fatti che debbono essere tenuti segreti nell’interesse della difesa nazionale o della sicurezza dello Stato sono notificate soltanto al Dipartimento federale della difesa, della protezione della popolazione e dello sport e all’uditore in capo. A richiesta, l’uditore e il difensore possono ottenere per consultazione un esemplare della sentenza. A richiesta, il condannato e, nella misura in cui la sentenza riguardi le sue pretese civili oppure possa influenzare il giudizio in merito a quest’ultime, l’accusatore privato saranno autorizzati a prenderne visione.[^190]
 
-<sup>3</sup> Alla pubblicazione della sentenza si applica l’articolo 125*a*. È pubblicato soltanto il dispositivo.[^189]
+<sup>3</sup> Alla pubblicazione della sentenza si applica l’articolo 125*a*. È pubblicato soltanto il dispositivo.[^191]
 
-<sup>4</sup> La vittima che non si è costituita accusatore privato può chiedere una copia della sentenza.[^190]
+<sup>4</sup> La vittima che non si è costituita accusatore privato può chiedere una copia della sentenza.[^192]
 
 ### Sezione 5: Procedura contumaciale e riapertura del procedimento
 
@@ -1901,11 +1901,11 @@ La rinuncia alla revoca della sentenza contumaciale è presunta quando il condan
 
 <sup>4</sup> Sono riservate la ripresentazione della domanda per motivi non ancora invocati e l’attuazione della procedura secondo l’articolo 156 in caso di entrata in Svizzera.
 
-### Sezione 6: Procedura in caso di revoca della sospensione condizionale o di ripristino dell’esecuzione [^191]
+### Sezione 6: Procedura in caso di revoca della sospensione condizionale o di ripristino dell’esecuzione [^193]
 
 ###### Art. 159 Dibattimento
 
-<sup>1</sup> Se il tribunale militare o il tribunale militare d’appello deve pronunciarsi su una revoca della sospensione condizionale (art. 40 CPM[^192]) o un ripristino dell’esecuzione (art. 89 CP[^193]), dev’essere svolto un dibattimento. È fatto salvo l’articolo 119 capoverso 1<sup>bis</sup>.[^194]
+<sup>1</sup> Se il tribunale militare o il tribunale militare d’appello deve pronunciarsi su una revoca della sospensione condizionale (art. 40 CPM[^194]) o un ripristino dell’esecuzione (art. 89 CP[^195]), dev’essere svolto un dibattimento. È fatto salvo l’articolo 119 capoverso 1<sup>bis</sup>.[^196]
 
 <sup>2</sup> Il condannato dev’essere sentito; l’uditore e il difensore propongono e motivano le proprie conclusioni. Il condannato ha l’ultima parola.
 
@@ -1913,31 +1913,31 @@ La rinuncia alla revoca della sentenza contumaciale è presunta quando il condan
 
 ### Sezione 7: ...
 
-###### Art. 160 a 162[^195]
+###### Art. 160 a 162[^197]
 
 ### Sezione 8: Pretese di diritto civile
 
-###### Art. 163[^196] Esercizio
+###### Art. 163[^198] Esercizio
 
-<sup>1</sup> L’accusatore privato può far valere in via adesiva nel procedimento penale le sue pretese di diritto civile derivanti da un reato giudicato da un tribunale militare, per quanto la Confederazione non risponda dei danni in virtù dell’articolo 135 della legge militare del 3 febbraio 1995[^197] o dell’articolo 3 della legge del 14 marzo 1958[^198] sulla responsabilità.
+<sup>1</sup> L’accusatore privato può far valere in via adesiva nel procedimento penale le sue pretese di diritto civile derivanti da un reato giudicato da un tribunale militare, per quanto la Confederazione non risponda dei danni in virtù dell’articolo 135 della legge militare del 3 febbraio 1995[^199] o dell’articolo 3 della legge del 14 marzo 1958[^200] sulla responsabilità.
 
 <sup>2</sup> L’azione civile nel procedimento penale diventa pendente in giudizio dal momento della dichiarazione di cui all’articolo 84*k* capoverso 2 lettera b.
 
 <sup>3</sup> Se ritira l’azione civile prima del dibattimento di primo grado, l’accusatore privato può nuovamente promuoverla nel foro civile.
 
-###### Art. 163a[^199] Quantificazione e motivazione
+###### Art. 163a[^201] Quantificazione e motivazione
 
 <sup>1</sup> La pretesa fatta valere nell’azione civile deve per quanto possibile essere quantificata nella dichiarazione di cui all’articolo 84*k* e succintamente motivata per scritto indicando i mezzi di prova invocati.
 
 <sup>2</sup> La quantificazione e la motivazione devono avvenire al più tardi in sede di arringa.
 
-###### Art. 163b[^200] Assunzioni di prove
+###### Art. 163b[^202] Assunzioni di prove
 
 <sup>1</sup> Il giudice istruttore raccoglie anche le prove necessarie al giudizio dell’azione civile, sempre che il procedimento non ne risulti ampliato o ritardato in maniera sostanziale.
 
 <sup>2</sup> Può subordinare al versamento di un anticipo delle spese da parte dell’accusatore privato la raccolta delle prove a sostegno in primo luogo dell’azione civile.
 
-###### Art. 164[^201] Competenza e procedura
+###### Art. 164[^203] Competenza e procedura
 
 <sup>1</sup> Il tribunale militare investito della causa penale statuisce sulla pretesa civile senza riguardo al valore litigioso.
 
@@ -1949,7 +1949,7 @@ La rinuncia alla revoca della sentenza contumaciale è presunta quando il condan
 
 <sup>5</sup> Il riconoscimento dell’azione civile da parte dell’imputato è messo a verbale e menzionato nella decisione che conclude il procedimento.
 
-###### Art. 164a[^202] Garanzia per le pretese nei riguardi dell’accusatore privato
+###### Art. 164a[^204] Garanzia per le pretese nei riguardi dell’accusatore privato
 
 <sup>1</sup>
 
@@ -1969,7 +1969,7 @@ A istanza dell’imputato, l’accusatore privato, purché non sia vittima, deve
 
 Le pretese di diritto civile possono essere giudicate soltanto se l’accusato è condannato o punito dal tribunale in via disciplinare.
 
-###### Art. 165a[^203] Spese a carico dell’accusatore privato
+###### Art. 165a[^205] Spese a carico dell’accusatore privato
 
 <sup>1</sup>
 
@@ -2029,15 +2029,15 @@ Le spese sono a carico della Confederazione. Esse possono essere addossate al re
 
 <sup>1</sup> L’appello è ammesso contro le sentenze dei tribunali militari, eccettuate quelle contumaciali.
 
-<sup>2</sup> Se è impugnata unicamente la decisione su una pretesa di diritto civile, sulle spese e indennità o sulla confisca di oggetti e di beni, è ammesso soltanto il ricorso.[^204]
+<sup>2</sup> Se è impugnata unicamente la decisione su una pretesa di diritto civile, sulle spese e indennità o sulla confisca di oggetti e di beni, è ammesso soltanto il ricorso.[^206]
 
-<sup>3</sup> L’appello è inoltre ammesso contro le decisioni dei tribunali militari inerenti a una revoca della sospensione condizionale (art. 40 CPM[^205]) o a un ripristino dell’esecuzione (art. 89 CP[^206]).[^207]
+<sup>3</sup> L’appello è inoltre ammesso contro le decisioni dei tribunali militari inerenti a una revoca della sospensione condizionale (art. 40 CPM[^207]) o a un ripristino dell’esecuzione (art. 89 CP[^208]).[^209]
 
 ###### Art. 173 Legittimazione; effetto sospensivo
 
 <sup>1</sup> L’appello può essere interposto dall’accusato o dal suo difensore e dall’uditore. L’uditore può ricorrere in appello anche a favore dell’accusato.
 
-<sup>1bis</sup> L’accusatore privato può interporre appello se era già parte nella procedura e se la sentenza riguarda le sue pretese civili oppure può influenzare il giudizio in merito a quest’ultime.[^208]
+<sup>1bis</sup> L’accusatore privato può interporre appello se era già parte nella procedura e se la sentenza riguarda le sue pretese civili oppure può influenzare il giudizio in merito a quest’ultime.[^210]
 
 <sup>2</sup> L’appello sospende l’esecuzione della sentenza.
 
@@ -2045,13 +2045,13 @@ Le spese sono a carico della Confederazione. Esse possono essere addossate al re
 
 <sup>1</sup> L’appello dev’essere dichiarato per scritto o oralmente al tribunale militare, entro cinque giorni dalla notificazione verbale della sentenza. Esso può limitarsi a una parte della sentenza.
 
-<sup>2</sup> Il tribunale comunica alle parti la dichiarazione d’appello.[^209]
+<sup>2</sup> Il tribunale comunica alle parti la dichiarazione d’appello.[^211]
 
 ###### Art. 175 Ritiro
 
 <sup>1</sup> L’appello può essere ritirato per scritto o mediante dichiarazione a verbale, fino alla chiusura della procedura probatoria.
 
-<sup>2</sup> L’accusato, o l’accusatore privato, che ritira l’appello sopporta di regola le spese.[^210]
+<sup>2</sup> L’accusato, o l’accusatore privato, che ritira l’appello sopporta di regola le spese.[^212]
 
 <sup>3</sup> La decisione di stralcio dal ruolo è presa dal presidente del tribunale presso cui gli atti si trovano.
 
@@ -2067,9 +2067,9 @@ Il presidente del tribunale militare d’appello esamina se l’appello è stato
 
 Il presidente del tribunale militare d’appello prepara il dibattimento e assegna alle parti un congruo termine per eventuali domande di ricusazione e proposte di prove. Scaduto il termine, fa circolare gli atti fra i giudici. Inoltre sono applicabili per analogia gli articoli 124 a 129.
 
-###### Art. 179 Mancata comparizione dell’accusato o dell’accusatore privato[^211]
+###### Art. 179 Mancata comparizione dell’accusato o dell’accusatore privato[^213]
 
-<sup>1</sup> Se la citazione al dibattimento non può essere notificata all’accusato, o all’accusatore privato, o se questi, senza esserne stato dispensato e sebbene debitamente citato, non si presenta, il suo appello si ha per perento un’ora dopo il termine fissato per il dibattimento.[^212]
+<sup>1</sup> Se la citazione al dibattimento non può essere notificata all’accusato, o all’accusatore privato, o se questi, senza esserne stato dispensato e sebbene debitamente citato, non si presenta, il suo appello si ha per perento un’ora dopo il termine fissato per il dibattimento.[^214]
 
 <sup>2</sup> La perenzione è revocata se il contumace rende verosimile di non aver potuto senza sua colpa ottemperare alla citazione.
 
@@ -2085,7 +2085,7 @@ Se l’uditore ha interposto appello e l’accusato, debitamente citato, non com
 
 <sup>1</sup> Se necessario, il tribunale può, d’ufficio o a richiesta, interrompere o aggiornare il dibattimento.
 
-<sup>2</sup> Nelle arringhe, l’appellante ha per primo la parola. Se più parti hanno interposto appello, la parola è data dapprima all’uditore e da ultimo all’accusato. Ogni parte ha il diritto di replicare. L’accusato ha l’ultima parola.[^213]
+<sup>2</sup> Nelle arringhe, l’appellante ha per primo la parola. Se più parti hanno interposto appello, la parola è data dapprima all’uditore e da ultimo all’accusato. Ogni parte ha il diritto di replicare. L’accusato ha l’ultima parola.[^215]
 
 <sup>3</sup> Inoltre, al dibattimento dinanzi al tribunale militare d’appello s’applicano per analogia gli articoli 130, 132 a 134, 135 capoverso 1, 136 a 142, 145 a 147, 148 capoverso 1, 149, 150 e 152 a 154.
 
@@ -2099,13 +2099,13 @@ Se l’uditore ha interposto appello e l’accusato, debitamente citato, non com
 
 <sup>1</sup> Se l’appello dell’accusato è accettato integralmente, le spese procedurali sono a carico della Confederazione. Negli altri casi, il tribunale militare d’appello ne decide secondo libero apprezzamento.
 
-<sup>2</sup> Nello stesso modo il tribunale decide circa l’assegnazione di una congrua indennità per le spese d’avvocato, salvo che l’accusato sia stato assistito da un difensore d’ufficio. Se l’appello è stato interposto soltanto dall’accusatore privato, esso può essere condannato a rimborsare le spese alla cassa del tribunale.[^214]
+<sup>2</sup> Nello stesso modo il tribunale decide circa l’assegnazione di una congrua indennità per le spese d’avvocato, salvo che l’accusato sia stato assistito da un difensore d’ufficio. Se l’appello è stato interposto soltanto dall’accusatore privato, esso può essere condannato a rimborsare le spese alla cassa del tribunale.[^216]
 
-<sup>2bis</sup> Se l’appello dell’accusatore privato è accettato integralmente o parzialmente, il tribunale può assegnargli un’indennità per le spese d’avvocato nella misura in cui esso non abbia beneficiato del patrocinio gratuito. Il condannato può essere costretto a rimborsare le spese alla cassa del tribunale.[^215]
+<sup>2bis</sup> Se l’appello dell’accusatore privato è accettato integralmente o parzialmente, il tribunale può assegnargli un’indennità per le spese d’avvocato nella misura in cui esso non abbia beneficiato del patrocinio gratuito. Il condannato può essere costretto a rimborsare le spese alla cassa del tribunale.[^217]
 
 <sup>3</sup> Sulle altre domande d’indennità il tribunale decide secondo l’articolo 117 capoverso 3.
 
-<sup>4</sup> Conformemente all’articolo 165*a* le spese procedurali possono essere addossate all’accusatore privato.[^216]
+<sup>4</sup> Conformemente all’articolo 165*a* le spese procedurali possono essere addossate all’accusatore privato.[^218]
 
 ### Sezione 3: Cassazione
 
@@ -2116,7 +2116,7 @@ Se l’uditore ha interposto appello e l’accusato, debitamente citato, non com
 Il ricorso per cassazione è ammesso contro:
 
 - a. le sentenze dei tribunali militari d’appello e le decisioni con le quali essi si dichiarano incompetenti;
-- b.[^217] le decisioni dei tribunali militari d’appello inerenti a una revoca della sospensione condizionale (art. 40 CPM[^218]) o a un ripristino dell’esecuzione (art. 89 CP[^219]);
+- b.[^219] le decisioni dei tribunali militari d’appello inerenti a una revoca della sospensione condizionale (art. 40 CPM[^220]) o a un ripristino dell’esecuzione (art. 89 CP[^221]);
 - c. le sentenze contumaciali dei tribunali militari.
 
 <sup>2</sup> Nei casi della lettera b sono applicabili per analogia gli articoli 185 a 194.
@@ -2140,7 +2140,7 @@ La cassazione è pronunciata se:
 
 <sup>1</sup> La cassazione può essere chiesta dall’accusato, dal difensore e dall’uditore. Se l’uditore vi rinuncia, questo diritto spetta all’uditore in capo.
 
-<sup>1bis</sup> L’accusatore privato può chiedere la cassazione se era già parte nella procedura e se la sentenza riguarda le sue pretese civili oppure può influenzare il giudizio in merito a quest’ultime.[^220]
+<sup>1bis</sup> L’accusatore privato può chiedere la cassazione se era già parte nella procedura e se la sentenza riguarda le sue pretese civili oppure può influenzare il giudizio in merito a quest’ultime.[^222]
 
 <sup>2</sup> Il ricorso per cassazione dev’essere annunciato per scritto al tribunale che ha giudicato, entro cinque giorni dalla notificazione verbale della sentenza.
 
@@ -2188,7 +2188,7 @@ Se ritiene fondato il ricorso per cassazione, il tribunale militare di cassazion
 
 <sup>2</sup> Il tribunale non può decidere a pregiudizio dell’accusato se il ricorso per cassazione è stato presentato soltanto da costui, o esplicitamente a suo favore dall’uditore o dall’uditore in capo.
 
-###### Art. 193[^221] Spese; indennità
+###### Art. 193[^223] Spese; indennità
 
 Le spese e l’indennità sono stabilite conformemente all’articolo 183.
 
@@ -2200,7 +2200,7 @@ Le spese e l’indennità sono stabilite conformemente all’articolo 183.
 
 ### Sezione 4: Ricorso
 
-###### Art. 195[^222] Ammissibilità
+###### Art. 195[^224] Ammissibilità
 
 Le decisioni dei tribunali militari e dei tribunali militari d’appello, contro cui non è ammesso l’appello o il ricorso per cassazione, possono essere impugnate mediante ricorso al tribunale militare di cassazione, segnatamente nei casi seguenti:
 
@@ -2211,7 +2211,7 @@ Le decisioni dei tribunali militari e dei tribunali militari d’appello, contro
 - e. confisca;
 - f. carcerazione ordinata al momento della comunicazione della sentenza.
 
-###### Art. 196[^223] Legittimazione
+###### Art. 196[^225] Legittimazione
 
 <sup>1</sup> Il ricorso può essere interposto dall’accusato, dal suo difensore e dall’uditore.
 
@@ -2231,7 +2231,7 @@ Le decisioni dei tribunali militari e dei tribunali militari d’appello, contro
 
 Se accetta il ricorso, il tribunale militare di cassazione può rinviare la causa per nuova decisione al tribunale di precedente istanza, o decidere lui stesso nel merito.
 
-###### Art. 199[^224] Spese; indennità
+###### Art. 199[^226] Spese; indennità
 
 Le spese e l’indennità sono stabilite conformemente all’articolo 183.
 
@@ -2248,7 +2248,7 @@ La revisione di un decreto d’accusa o di una sentenza esecutori può essere ch
 - c. dopo l’emanazione della sentenza è stata pronunciata una nuova sentenza penale inconciliabile con essa;
 - d. dopo l’emanazione della sentenza, l’accusato assolto ha fatto una confessione fededegna;
 - e. sono state violate le norme in materia di astensione o ricusazione e questa violazione non ha potuto essere invocata precedentemente;
-- f.[^225] la Corte europea dei diritti dell’uomo ha accertato in una sentenza definitiva che la Convenzione del 4 novembre 1950[^226] per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali (CEDU) o i suoi protocolli sono stati violati oppure ha chiuso la causa con una composizione amichevole (art. 39 CEDU), per quanto un indennizzo non sia atto a compensare le conseguenze della violazione e la revisione sia necessaria per ovviarvi; in tal caso, la domanda di revisione deve essere presentata entro 90 giorni da quello in cui la sentenza o la decisione della Corte europea dei diritti dell’uomo è divenuta definitiva.
+- f.[^227] la Corte europea dei diritti dell’uomo ha accertato in una sentenza definitiva che la Convenzione del 4 novembre 1950[^228] per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali (CEDU) o i suoi protocolli sono stati violati oppure ha chiuso la causa con una composizione amichevole (art. 39 CEDU), per quanto un indennizzo non sia atto a compensare le conseguenze della violazione e la revisione sia necessaria per ovviarvi; in tal caso, la domanda di revisione deve essere presentata entro 90 giorni da quello in cui la sentenza o la decisione della Corte europea dei diritti dell’uomo è divenuta definitiva.
 
 <sup>2</sup> Scaduto il termine di prescrizione, la revisione a pregiudizio dell’accusato assolto o del condannato è esclusa.
 
@@ -2268,10 +2268,10 @@ Per quanto concerne le pretese di diritto civile, la revisione può essere chies
 Possono chiedere la revisione:
 
 - a. l’uditore;
-- [tab] b.[^227] il condannato o, dopo la sua morte, i suoi parenti od affini in linea ascendente e discendente, i suoi fratelli e sorelle ed il coniuge o il partner registrato;
+- [tab] b.[^229] il condannato o, dopo la sua morte, i suoi parenti od affini in linea ascendente e discendente, i suoi fratelli e sorelle ed il coniuge o il partner registrato;
 - c. il rappresentante legale del condannato;
-- d.[^228] l’accusatore privato, se era già parte nella procedura e nella misura in cui la sentenza riguardi le sue pretese civili oppure possa influenzare il giudizio in merito a quest’ultime;
-- e.[^229] il terzo colpito da una confisca.
+- d.[^230] l’accusatore privato, se era già parte nella procedura e nella misura in cui la sentenza riguardi le sue pretese civili oppure possa influenzare il giudizio in merito a quest’ultime;
+- e.[^231] il terzo colpito da una confisca.
 
 ###### Art. 203 Domanda; effetto sospensivo
 
@@ -2281,7 +2281,7 @@ Possono chiedere la revisione:
 
 <sup>3</sup> Essa sospende l’esecuzione della sentenza soltanto se il presidente lo ordini.
 
-<sup>4</sup> ...[^230]
+<sup>4</sup> ...[^232]
 
 ###### Art. 204 Difesa d’ufficio
 
@@ -2321,35 +2321,35 @@ La sentenza impugnata ha forza di cosa giudicata fino alla pronuncia sulla doman
 
 La sentenza acquista forza di cosa giudicata quando il termine d’appello o di cassazione è decorso inutilizzato o la domanda è stata ritirata o respinta.
 
-###### Art. 211[^231] Cantone d’esecuzione
+###### Art. 211[^233] Cantone d’esecuzione
 
 <sup>1</sup> Il Cantone di domicilio del condannato è designato Cantone d’esecuzione.
 
 <sup>2</sup> Il Consiglio federale designa il Cantone d’esecuzione per le persone non domiciliate in Svizzera.
 
-###### Art. 212[^232] Esecuzione delle pene e delle misure
+###### Art. 212[^234] Esecuzione delle pene e delle misure
 
-<sup>1</sup> Il Cantone d’esecuzione è incaricato dell’esecuzione delle pene detentive, delle pene pecuniarie, delle multe e delle misure.[^233] È fatta salva l’esecuzione militare delle pene detentive giusta l’articolo 34*b* CPM[^234].
+<sup>1</sup> Il Cantone d’esecuzione è incaricato dell’esecuzione delle pene detentive, delle pene pecuniarie, delle multe e delle misure.[^235] È fatta salva l’esecuzione militare delle pene detentive giusta l’articolo 34*b* CPM[^236].
 
 <sup>2</sup> Il ricavo delle pene pecuniarie, delle multe e delle confische spetta al Cantone che ha proceduto alla riscossione o alla confisca. È fatto salvo l’articolo 53 CPM.
 
-###### Art. 213[^235]
+###### Art. 213[^237]
 
 ###### Art. 214 Riscossione delle spese di giustizia
 
 Le spese addossate al condannato sono riscosse secondo le norme stabilite per l’esecuzione delle sentenze dei tribunali ordinari. Esse non possono essere commutate in carcerazione.
 
-###### Art. 215[^236] Spese d’esecuzione; diritto di regresso
+###### Art. 215[^238] Spese d’esecuzione; diritto di regresso
 
 <sup>1</sup> Le spese d’esecuzione di pene e misure sono sopportate dai Cantoni.
 
-<sup>2</sup> Per le spese d’esecuzione delle misure previste dagli articoli 56–65 CP[^237], i Cantoni hanno diritto di regresso nei confronti delle persone che ne sono oggetto.[^238]
+<sup>2</sup> Per le spese d’esecuzione delle misure previste dagli articoli 56–65 CP[^239], i Cantoni hanno diritto di regresso nei confronti delle persone che ne sono oggetto.[^240]
 
 ## Capitolo 5: Procedimenti penali contro stranieri
 
 ###### Art. 216 Convenzioni di Ginevra
 
-Nel caso di procedimenti penali promossi in tempo di guerra contro stranieri, sono riservate le disposizioni delle convenzioni di Ginevra per la protezione delle vittime della guerra[^239] che derogano alla presente legge.
+Nel caso di procedimenti penali promossi in tempo di guerra contro stranieri, sono riservate le disposizioni delle convenzioni di Ginevra per la protezione delle vittime della guerra[^241] che derogano alla presente legge.
 
 ###### Art. 217 Deroga ai minimi di pena
 
@@ -2363,7 +2363,7 @@ Il Consiglio federale emana le disposizioni esecutive.
 
 ###### Art. 219 Abrogazione
 
-L’organizzazione giudiziaria e procedura penale per l’armata federale, del 28 giugno 1889[^240], è abrogata.
+L’organizzazione giudiziaria e procedura penale per l’armata federale, del 28 giugno 1889[^242], è abrogata.
 
 ###### Art. 220 Diritto transitorio
 
@@ -2373,7 +2373,7 @@ L’organizzazione giudiziaria e procedura penale per l’armata federale, del 2
 
 <sup>3</sup> La durata delle funzioni dei giudici e dei giudici supplenti dei tribunali militari in carica sotto l’impero del diritto previgente scade con l’entrata in vigore della presente legge.
 
-###### Art. 220a[^241] Disposizioni transitorie della modifica del 17 giugno 2016
+###### Art. 220a[^243] Disposizioni transitorie della modifica del 17 giugno 2016
 
 <sup>1</sup> I procedimenti pendenti al momento dell’entrata in vigore della modifica del 17 giugno 2016 sono continuati secondo il nuovo diritto, in quanto le disposizioni del presente articolo non prevedano altrimenti.
 
@@ -2393,7 +2393,7 @@ L’organizzazione giudiziaria e procedura penale per l’armata federale, del 2
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 1980[^242]
+Data dell’entrata in vigore: 1° gennaio 1980[^244]
 
 [^1]: [CS 1 3]. Questa disp. corrisponde ora all’art. 60 della Cost. federale del 18 apr. 1999 (RS 101).
 [^2]: Nuovo testo giusta il n. V 1 della LF del 24 mar. 2000 concernente l’istituzione e l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000 (RU 2000 1891; FF 1999 7979).
@@ -2465,7 +2465,7 @@ Data dell’entrata in vigore: 1° gennaio 1980[^242]
 [^68]: Nuova espr. giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701; FF 2007 7545). Di detta mod. è tenuto conto in tutto il presente testo.
 [^69]: Introdotto dal n. IV 3 della LF del 23 mar. 1979 sulla protezione della sfera segreta personale (RU 1979 1170; FF 1976 I 479 II 1545). Nuovo testo giusta l’all. 1 n. II 12 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
 [^70]: RS 321.0
-[^71]: Nuovo testo giusta l’all. 2 n. 4 del DF del 18 dic. 2015 che approva e traspone nel diritto svizzero la Convenzione internazionale per la protezione di tutte le persone dalla sparizione forzata, in vigore dal 1° gen. 2017 (RU 2016 4687; FF 2014 417).
+[^71]: Nuovo testo giusta il n. I 14 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
 [^72]: RS 312.0
 [^73]: Introdotto dall’all. n. II 2 della LF del 18 mar. 2016 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni, in vigore dal 1° mar. 2018 (RU 2018 117; FF 2013 2283).
 [^74]: Introdotto dall’all. n. II 2 della LF del 18 mar. 2016 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni, in vigore dal 1° mar. 2018 (RU 2018 117; FF 2013 2283).
@@ -2492,148 +2492,150 @@ Data dell’entrata in vigore: 1° gennaio 1980[^242]
 [^95]: Introdotto dall’all. n. 16 della LF del 4 ott. 1991 (RU 1992 288; FF 1991 II 413). Abrogato dall’all. n. 3 della LF del 6 ott. 2001 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni, con effetto dal 1° gen. 2002 (RU 2001 3096; FF 1998 3319).
 [^96]: Originario avanti art. 73a. Introdotta dall’all. 1 n. II 12 del Codice di diritto processuale penale svizzero del 5 ott. 2007, in vigore dal 1° gen. 2011 (RU 2010 1881; FF 2006 989).
 [^97]: Introdotto dal n. IV 3 della LF del 23 mar. 1979 sulla protezione della sfera segreta personale (RU 1979 1170; FF 1976 I 479, II 1545). Nuovo testo giusta il n. II della LF del 14 dic. 2012 sull’inchiesta mascherata e l’indagine in incognito, in vigore dal 1° mag. 2013 (RU 2013 1051; FF 2012 4939 4955).
-[^98]: RS 312.0
-[^99]: Nuovo testo giusta il n. II della LF del 14 dic. 2012 sull’inchiesta mascherata e l’indagine in incognito, in vigore dal 1° mag. 2013 (RU 2013 1051; FF 2012 4939 4955).
-[^100]: RS 812.121
-[^101]: Introdotta dal n. II della LF del 14 dic. 2012 sull’inchiesta mascherata e l’indagine in incognito, in vigore dal 1° mag. 2013 (RU 2013 1051; FF 2012 4939 4955).
-[^102]: Giusta il n. IV 4 e 5 della LF del 23 mar. 1979 sulla protezione della sfera segreta personale (RU 1979 1170; FF 1976 I 479, II 1545), le sezioni 10–14 del cap. 1 diventano sezioni 11–15 e gli originari art. 71–218 diventano art. 74–221.
-[^103]: Nuovo testo giusta l’all. n. 2 della LF del 23 mar. 2007 concernente l’aiuto alle vittime di reati, in vigore dal 1° gen. 2009 (RU 2008 1607; FF 2005 6351).
+[^98]: Nuovo testo giusta l’all. 2 n. 3/2 della LF del 17 giu. 2022, in vigore dal 1° lug. 2023 (RU 2023 468; FF 2019 5523).
+[^99]: RS 321.0
+[^100]: RS 312.0
+[^101]: Nuovo testo giusta il n. II della LF del 14 dic. 2012 sull’inchiesta mascherata e l’indagine in incognito, in vigore dal 1° mag. 2013 (RU 2013 1051; FF 2012 4939 4955).
+[^102]: RS 812.121
+[^103]: Introdotta dal n. II della LF del 14 dic. 2012 sull’inchiesta mascherata e l’indagine in incognito, in vigore dal 1° mag. 2013 (RU 2013 1051; FF 2012 4939 4955).
 [^104]: Giusta il n. IV 4 e 5 della LF del 23 mar. 1979 sulla protezione della sfera segreta personale (RU 1979 1170; FF 1976 I 479, II 1545), le sezioni 10–14 del cap. 1 diventano sezioni 11–15 e gli originari art. 71–218 diventano art. 74–221.
-[^105]: Nuovo testo giusta l’all. n. 23 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
-[^106]: Introdotta dall’all. n. 23 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
-[^107]: Nuovo testo giusta l’all. n. 3 della LF del 30 set. 2016 sulle professioni sanitarie, in vigore dal 1° feb. 2020 (RU 2020 57; FF 2015 7125).
-[^108]: Nuovo testo giusta l’all. n. 23 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
-[^109]: RS 321.0
-[^110]: RS 311.0
-[^111]: Nuovo testo giusta l’all. 1 n. 10 della L del 18 dic. 2020 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2023 (RU 2022 232, 750; FF 2017 2563).
+[^105]: Nuovo testo giusta l’all. n. 2 della LF del 23 mar. 2007 concernente l’aiuto alle vittime di reati, in vigore dal 1° gen. 2009 (RU 2008 1607; FF 2005 6351).
+[^106]: Giusta il n. IV 4 e 5 della LF del 23 mar. 1979 sulla protezione della sfera segreta personale (RU 1979 1170; FF 1976 I 479, II 1545), le sezioni 10–14 del cap. 1 diventano sezioni 11–15 e gli originari art. 71–218 diventano art. 74–221.
+[^107]: Nuovo testo giusta l’all. n. 23 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+[^108]: Introdotta dall’all. n. 23 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+[^109]: Nuovo testo giusta l’all. n. 3 della LF del 30 set. 2016 sulle professioni sanitarie, in vigore dal 1° feb. 2020 (RU 2020 57; FF 2015 7125).
+[^110]: Nuovo testo giusta l’all. n. 23 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+[^111]: RS 321.0
 [^112]: RS 311.0
-[^113]: Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701; FF 2007 7545).
-[^114]: Originaria Sez. 11bis. Introdotto dall’all. n. 2 della LF del 23 mar. 2007 concernente l’aiuto alle vittime di reati (RU 2008 1607; FF 2005 6351). Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911;FF 2015 4945 6285).
-[^115]: Introdotto dall’all. n. 4 della LF del 4 ott. 1991 concernente l’aiuto alle vittime di reati (RU 1992 2465; FF 1990 II 709). Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911;FF 2015 4945 6285).
-[^116]: Introdotto dal n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911;FF 2015 4945 6285).
-[^117]: Introdotto dal n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911;FF 2015 4945 6285).
+[^113]: Nuovo testo giusta l’all. 1 n. 10 della L del 18 dic. 2020 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2023 (RU 2022 232, 750; FF 2017 2563).
+[^114]: RS 311.0
+[^115]: Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701; FF 2007 7545).
+[^116]: Originaria Sez. 11bis. Introdotto dall’all. n. 2 della LF del 23 mar. 2007 concernente l’aiuto alle vittime di reati (RU 2008 1607; FF 2005 6351). Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911;FF 2015 4945 6285).
+[^117]: Introdotto dall’all. n. 4 della LF del 4 ott. 1991 concernente l’aiuto alle vittime di reati (RU 1992 2465; FF 1990 II 709). Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911;FF 2015 4945 6285).
 [^118]: Introdotto dal n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911;FF 2015 4945 6285).
-[^119]: RS 312.5
-[^120]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911;FF 2015 4945 6285).
-[^121]: RS 311.0
-[^122]: Nuovo testo giusta l’all. n. II 10 della L del 19 mar. 2010 sull’organizzazione delle autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267;FF 2008 7093).
-[^123]: Abrogato dal n. I della LF del 17 giu. 2016, con effetto dal 1° gen. 2019 (RU 2018 3911;FF 2015 4945 6285).
-[^124]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911;FF 2015 4945 6285).
-[^125]: RS 510.10
-[^126]: RS 170.32
-[^127]: Introdotta dal n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911;FF 2015 4945 6285).
-[^128]: RS 311.0
+[^119]: Introdotto dal n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911;FF 2015 4945 6285).
+[^120]: Introdotto dal n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911;FF 2015 4945 6285).
+[^121]: RS 312.5
+[^122]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911;FF 2015 4945 6285).
+[^123]: RS 311.0
+[^124]: Nuovo testo giusta l’all. n. II 10 della L del 19 mar. 2010 sull’organizzazione delle autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267;FF 2008 7093).
+[^125]: Abrogato dal n. I della LF del 17 giu. 2016, con effetto dal 1° gen. 2019 (RU 2018 3911;FF 2015 4945 6285).
+[^126]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911;FF 2015 4945 6285).
+[^127]: RS 510.10
+[^128]: RS 170.32
 [^129]: Introdotta dal n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911;FF 2015 4945 6285).
 [^130]: RS 311.0
-[^131]: RS 311.0
-[^132]: Introdotta dal n. I della LF del 19 dic. 2003, in vigore dal 1° giu. 2004 (RU 2004 2691; FF 2003 671).
-[^133]: Nuovo testo giusta l’all. n. 23 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
-[^134]: Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701; FF 2007 7545).
+[^131]: Introdotta dal n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911;FF 2015 4945 6285).
+[^132]: RS 311.0
+[^133]: RS 311.0
+[^134]: Introdotta dal n. I della LF del 19 dic. 2003, in vigore dal 1° giu. 2004 (RU 2004 2691; FF 2003 671).
 [^135]: Nuovo testo giusta l’all. n. 23 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
 [^136]: Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701; FF 2007 7545).
-[^137]: Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701; FF 2007 7545).
-[^138]: Nuovo testo giusta il n. III della LF del 3 ott. 2003, in vigore dal 1° mar. 2004 (RU 2004 921; FF 2002 6989).
-[^139]: Nuovo testo giusta il n. III della LF del 3 ott. 2003, in vigore dal 1° mar. 2004 (RU 2004 921; FF 2002 6989).
-[^140]: Introdotto dall’all. n. 2 della LF del 23 mar. 2007 concernente l’aiuto alle vittime di reati (RU 2008 1607; FF 2005 6351). Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911;FF 2015 4945 6285).
-[^141]: Abrogati dall’all. n. 4 della LF 18 mar. 2016, con effetto dal 1° gen. 2018 (RU 2016 4277, 2017 2297; FF 2014 5939).
-[^142]: Nuovo testo giusta l’all. n. 4 della LF del 4 ott. 1991 concernente l’aiuto alle vittime di reati, in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
-[^143]: Nuovo testo giusta l’all. n. 4 della LF del 4 ott. 1991 concernente l’aiuto alle vittime di reati, in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
-[^144]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911;FF 2015 4945 6285).
-[^145]: Nuovo testo giusta il n. III della LF del 3 ott. 2003, in vigore dal 1° mar. 2004 (RU 2004 921; FF 2002 6989).
-[^146]: RS 321.0
-[^147]: Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701; FF 2007 7545).
-[^148]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911;FF 2015 4945 6285).
-[^149]: Introdotto dall’all. n. 3 della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
-[^150]: Per. introdotto dal n. III della LF del 3 ott. 2003, in vigore dal 1° mar. 2004 (RU 2004 921; FF 2002 6989).
-[^151]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911;FF 2015 4945 6285).
-[^152]: Nuovo testo giusta l’all. n. 4 della LF del 4 ott. 1991 concernente l’aiuto alle vittime di reati, in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
-[^153]: Nuovo testo giusta il n. III della LF del 3 ott. 2003, in vigore dal 1° mar. 2004 (RU 2004 921; FF 2002 6989).
-[^154]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911;FF 2015 4945 6285).
-[^155]: Abrogato dal n. I della LF del 17 giu. 2016, con effetto dal 1° gen. 2019 (RU 2018 3911;FF 2015 4945 6285).
-[^156]: RS 321.0
-[^157]: Introdotto dal n. III della LF del 3 ott. 2003, in vigore dal 1° mar. 2004 (RU 2004 921; FF 2002 6989).
-[^158]: Abrogato dall’all. n. 4 della LF del 19 giu. 2015 (Modifica della disciplina delle sanzioni), con effetto dal 1° gen. 2018 (RU 2016 1249; FF 2012 4181).
-[^159]: Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701; FF 2007 7545).
-[^160]: RS 321.0
-[^161]: Introdotto dal n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701; FF 2007 7545).
-[^162]: Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701; FF 2007 7545).
-[^163]: RS 311.0
+[^137]: Nuovo testo giusta l’all. n. 23 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+[^138]: Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701; FF 2007 7545).
+[^139]: Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701; FF 2007 7545).
+[^140]: Nuovo testo giusta il n. III della LF del 3 ott. 2003, in vigore dal 1° mar. 2004 (RU 2004 921; FF 2002 6989).
+[^141]: Nuovo testo giusta il n. III della LF del 3 ott. 2003, in vigore dal 1° mar. 2004 (RU 2004 921; FF 2002 6989).
+[^142]: Introdotto dall’all. n. 2 della LF del 23 mar. 2007 concernente l’aiuto alle vittime di reati (RU 2008 1607; FF 2005 6351). Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911;FF 2015 4945 6285).
+[^143]: Abrogati dall’all. n. 4 della LF 18 mar. 2016, con effetto dal 1° gen. 2018 (RU 2016 4277, 2017 2297; FF 2014 5939).
+[^144]: Nuovo testo giusta l’all. n. 4 della LF del 4 ott. 1991 concernente l’aiuto alle vittime di reati, in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
+[^145]: Nuovo testo giusta l’all. n. 4 della LF del 4 ott. 1991 concernente l’aiuto alle vittime di reati, in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
+[^146]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911;FF 2015 4945 6285).
+[^147]: Nuovo testo giusta il n. III della LF del 3 ott. 2003, in vigore dal 1° mar. 2004 (RU 2004 921; FF 2002 6989).
+[^148]: RS 321.0
+[^149]: Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701; FF 2007 7545).
+[^150]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911;FF 2015 4945 6285).
+[^151]: Introdotto dall’all. n. 3 della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
+[^152]: Per. introdotto dal n. III della LF del 3 ott. 2003, in vigore dal 1° mar. 2004 (RU 2004 921; FF 2002 6989).
+[^153]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911;FF 2015 4945 6285).
+[^154]: Nuovo testo giusta l’all. n. 4 della LF del 4 ott. 1991 concernente l’aiuto alle vittime di reati, in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
+[^155]: Nuovo testo giusta il n. III della LF del 3 ott. 2003, in vigore dal 1° mar. 2004 (RU 2004 921; FF 2002 6989).
+[^156]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911;FF 2015 4945 6285).
+[^157]: Abrogato dal n. I della LF del 17 giu. 2016, con effetto dal 1° gen. 2019 (RU 2018 3911;FF 2015 4945 6285).
+[^158]: RS 321.0
+[^159]: Introdotto dal n. III della LF del 3 ott. 2003, in vigore dal 1° mar. 2004 (RU 2004 921; FF 2002 6989).
+[^160]: Abrogato dall’all. n. 4 della LF del 19 giu. 2015 (Modifica della disciplina delle sanzioni), con effetto dal 1° gen. 2018 (RU 2016 1249; FF 2012 4181).
+[^161]: Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701; FF 2007 7545).
+[^162]: RS 321.0
+[^163]: Introdotto dal n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701; FF 2007 7545).
 [^164]: Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701; FF 2007 7545).
-[^165]: Introdotta dall’all. n. 4 della LF del 4 ott. 1991 concernente l’aiuto alle vittime di reati, in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
-[^166]: Introdotta dal n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte generale del CPM e altri adeguamenti) (RU 2009 701; FF 2007 7545). Nuovo testo giusta l’all. n. 7 della LF del 20 mar. 2015 (Attuazione dell’art. 121 cpv. 3–6 Cost. sull’espulsione di stranieri che commettono reati), in vigore dal 1° ott. 2016 (RU 2016 2329; FF 2013 5163).
-[^167]: Introdotta dal n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701; FF 2007 7545).
-[^168]: Introdotta dal n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911;FF 2015 4945 6285).
-[^169]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911;FF 2015 4945 6285).
-[^170]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911;FF 2015 4945 6285).
+[^165]: RS 311.0
+[^166]: Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701; FF 2007 7545).
+[^167]: Introdotta dall’all. n. 4 della LF del 4 ott. 1991 concernente l’aiuto alle vittime di reati, in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
+[^168]: Introdotta dal n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte generale del CPM e altri adeguamenti) (RU 2009 701; FF 2007 7545). Nuovo testo giusta l’all. n. 7 della LF del 20 mar. 2015 (Attuazione dell’art. 121 cpv. 3–6 Cost. sull’espulsione di stranieri che commettono reati), in vigore dal 1° ott. 2016 (RU 2016 2329; FF 2013 5163).
+[^169]: Introdotta dal n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701; FF 2007 7545).
+[^170]: Introdotta dal n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911;FF 2015 4945 6285).
 [^171]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911;FF 2015 4945 6285).
-[^172]: Introdotto dall’all. n. 3 della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
-[^173]: Introdotto dal n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911;FF 2015 4945 6285).
-[^174]: RS 321.0
-[^175]: Nuovo testo giusta l’all. n. 12 della LF del 4 ott. 2002 sul Tribunale penale federale, in vigore dal 1° apr. 2004 (RU 2003 2133; FF 2001 3764).
-[^176]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911;FF 2015 4945 6285).
-[^177]: RS 321.0
-[^178]: Abrogato dal n. II della LF del 20 mar. 1992, con effetto dal 1° set. 1992 (RU 1992 1679; FF 1991 II 1216, IV 173).
+[^172]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911;FF 2015 4945 6285).
+[^173]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911;FF 2015 4945 6285).
+[^174]: Introdotto dall’all. n. 3 della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
+[^175]: Introdotto dal n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911;FF 2015 4945 6285).
+[^176]: RS 321.0
+[^177]: Nuovo testo giusta l’all. n. 12 della LF del 4 ott. 2002 sul Tribunale penale federale, in vigore dal 1° apr. 2004 (RU 2003 2133; FF 2001 3764).
+[^178]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911;FF 2015 4945 6285).
 [^179]: RS 321.0
-[^180]: Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701; FF 2007 7545).
-[^181]: Per. introdotto dal n. III della LF del 3 ott. 2003, in vigore dal 1° mar. 2004 (RU 2004 921; FF 2002 6989).
-[^182]: Nuovo testo giusta il n. III della LF del 3 ott. 2003, in vigore dal 1° mar. 2004 (RU 2004 921; FF 2002 6989).
-[^183]: Nuova espr. giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701; FF 2007 7545).
-[^184]: Nuovo testo giusta l’all. n. 4 della LF 18 mar. 2016, in vigore dal 1° gen. 2018 (RU 2016 4277, 2017 2297; FF 2014 5939).
-[^185]: Introdotto dal n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911;FF 2015 4945 6285).
-[^186]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911;FF 2015 4945 6285).
-[^187]: Nuova espr. giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911; FF 2015 4945 6285). Di detta mod. é tenuto conto nelle disp. menzionate nella RU.
-[^188]: Nuovo testo giusta l’all. n. 4 della LF del 4 ott. 1991 concernente l’aiuto alle vittime di reati, in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
-[^189]: Introdotto dall’all. n. 3 della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
-[^190]: Introdotto dal n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911; FF 2015 4945 6285).
-[^191]: Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701; FF 2007 7545).
-[^192]: RS 321.0
-[^193]: RS 311.0
-[^194]: Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701; FF 2007 7545).
-[^195]: Abrogati dal n. III della LF del 3 ott. 2003, con effetto dal 1° mar. 2004 (RU 2004 921; FF 2002 6989).
-[^196]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911; FF 2015 4945 6285).
-[^197]: RS 510.10
-[^198]: RS 170.32
-[^199]: Introdotto dal n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911; FF 2015 4945 6285).
-[^200]: Introdotto dal n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911; FF 2015 4945 6285).
-[^201]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911; FF 2015 4945 6285).
+[^180]: Abrogato dal n. II della LF del 20 mar. 1992, con effetto dal 1° set. 1992 (RU 1992 1679; FF 1991 II 1216, IV 173).
+[^181]: RS 321.0
+[^182]: Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701; FF 2007 7545).
+[^183]: Per. introdotto dal n. III della LF del 3 ott. 2003, in vigore dal 1° mar. 2004 (RU 2004 921; FF 2002 6989).
+[^184]: Nuovo testo giusta il n. III della LF del 3 ott. 2003, in vigore dal 1° mar. 2004 (RU 2004 921; FF 2002 6989).
+[^185]: Nuova espr. giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701; FF 2007 7545).
+[^186]: Nuovo testo giusta l’all. n. 4 della LF 18 mar. 2016, in vigore dal 1° gen. 2018 (RU 2016 4277, 2017 2297; FF 2014 5939).
+[^187]: Introdotto dal n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911;FF 2015 4945 6285).
+[^188]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911;FF 2015 4945 6285).
+[^189]: Nuova espr. giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911; FF 2015 4945 6285). Di detta mod. é tenuto conto nelle disp. menzionate nella RU.
+[^190]: Nuovo testo giusta l’all. n. 4 della LF del 4 ott. 1991 concernente l’aiuto alle vittime di reati, in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
+[^191]: Introdotto dall’all. n. 3 della LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
+[^192]: Introdotto dal n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911; FF 2015 4945 6285).
+[^193]: Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701; FF 2007 7545).
+[^194]: RS 321.0
+[^195]: RS 311.0
+[^196]: Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701; FF 2007 7545).
+[^197]: Abrogati dal n. III della LF del 3 ott. 2003, con effetto dal 1° mar. 2004 (RU 2004 921; FF 2002 6989).
+[^198]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911; FF 2015 4945 6285).
+[^199]: RS 510.10
+[^200]: RS 170.32
+[^201]: Introdotto dal n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911; FF 2015 4945 6285).
 [^202]: Introdotto dal n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911; FF 2015 4945 6285).
-[^203]: Introdotto dal n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911; FF 2015 4945 6285).
-[^204]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911; FF 2015 4945 6285).
-[^205]: RS 321.0
-[^206]: RS 311.0
-[^207]: Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701; FF 2007 7545).
-[^208]: Introdotto dall’all. n. 4 della LF del 4 ott. 1991 concernente l’aiuto alle vittime di reati (RU 1992 2465; FF 1990 II 709). Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911; FF 2015 4945 6285).
-[^209]: Nuovo testo giusta l’all. n. 4 della LF del 4 ott. 1991 concernente l’aiuto alle vittime di reati, in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
-[^210]: Nuovo testo giusta l’all. n. 4 della LF del 4 ott. 1991 concernente l’aiuto alle vittime di reati, in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
+[^203]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911; FF 2015 4945 6285).
+[^204]: Introdotto dal n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911; FF 2015 4945 6285).
+[^205]: Introdotto dal n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911; FF 2015 4945 6285).
+[^206]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911; FF 2015 4945 6285).
+[^207]: RS 321.0
+[^208]: RS 311.0
+[^209]: Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701; FF 2007 7545).
+[^210]: Introdotto dall’all. n. 4 della LF del 4 ott. 1991 concernente l’aiuto alle vittime di reati (RU 1992 2465; FF 1990 II 709). Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911; FF 2015 4945 6285).
 [^211]: Nuovo testo giusta l’all. n. 4 della LF del 4 ott. 1991 concernente l’aiuto alle vittime di reati, in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
 [^212]: Nuovo testo giusta l’all. n. 4 della LF del 4 ott. 1991 concernente l’aiuto alle vittime di reati, in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
 [^213]: Nuovo testo giusta l’all. n. 4 della LF del 4 ott. 1991 concernente l’aiuto alle vittime di reati, in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
 [^214]: Nuovo testo giusta l’all. n. 4 della LF del 4 ott. 1991 concernente l’aiuto alle vittime di reati, in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
-[^215]: Introdotto dall’all. n. 4 della LF del 4 ott. 1991 concernente l’aiuto alle vittime di reati, in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
-[^216]: Introdotto dal n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911; FF 2015 4945 6285).
-[^217]: Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701; FF 2007 7545).
-[^218]: RS 321.0
-[^219]: RS 311.0
-[^220]: Introdotto dall’all. n. 4 della LF del 4 ott. 1991 concernente l’aiuto alle vittime di reati (RU 1992 2465; FF 1990 II 709). Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911; FF 2015 4945 6285).
-[^221]: Nuovo testo giusta l’all. n. 4 della LF del 4 ott. 1991 concernente l’aiuto alle vittime di reati, in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
-[^222]: Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701; FF 2007 7545).
-[^223]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911; FF 2015 4945 6285).
-[^224]: Nuovo testo giusta l’all. n. 4 della LF del 4 ott. 1991 concernente l’aiuto alle vittime di reati, in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
-[^225]: Introdotta dall’all. n. 16 della LF del 4 ott. 1991 (RU 1992 288 337 art. 2 cpv. 1 lett. i; FF 1991 II 413). Nuovo testo giusta l’all. n. 4 della LF del 1° ott. 2021, in vigore dal 1° lug. 2022 (RU 2022 289; FF 2021 300, 889).
-[^226]: RS 0.101
-[^227]: Nuovo testo giusta l’all. n. 23 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
-[^228]: Nuovo testo giusta l’all. n. 4 della LF del 4 ott. 1991 concernente l’aiuto alle vittime di reati, in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
-[^229]: Introdotta dal n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911; FF 2015 4945 6285).
-[^230]: Abrogato dal n. II della LF del 20 mar. 1992, con effetto dal 1° set. 1992 (RU 1992 1679; FF 1991 II 1216, IV 173).
-[^231]: Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701; FF 2007 7545).
-[^232]: Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701; FF 2007 7545).
-[^233]: Nuovo testo giusta l’all. n. 4 della LF del 19 giu. 2015 (Modifica della disciplina delle sanzioni), in vigore dal 1° gen. 2018 (RU 2016 1249; FF 2012 4181).
-[^234]: RS 321.0
-[^235]: Abrogato dal n. II della LF del 20 mar. 1992, con effetto dal 1° set. 1992 (RU 1992 1679; FF 1991 Il 1216, IV 173).
-[^236]: Nuovo testo giusta il n. I1 della LF del 22 mar. 1991, in vigore dal 1° gen. 1993 (RU 1992 2392 2393; FF 1991 I 1078).
-[^237]: RS 311.0
-[^238]: Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701; FF 2007 7545).
-[^239]: RS 0.518.12,0.518.221,0.518.23,0.518.42,0.518.51
-[^240]: [CS 3 433; RU 1951 435 n. II, 1968 228 n. III]
-[^241]: Introdotto dal n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911; FF 2015 4945 6285).
-[^242]: DCF dell’11 lug. 1979.
+[^215]: Nuovo testo giusta l’all. n. 4 della LF del 4 ott. 1991 concernente l’aiuto alle vittime di reati, in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
+[^216]: Nuovo testo giusta l’all. n. 4 della LF del 4 ott. 1991 concernente l’aiuto alle vittime di reati, in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
+[^217]: Introdotto dall’all. n. 4 della LF del 4 ott. 1991 concernente l’aiuto alle vittime di reati, in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
+[^218]: Introdotto dal n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911; FF 2015 4945 6285).
+[^219]: Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701; FF 2007 7545).
+[^220]: RS 321.0
+[^221]: RS 311.0
+[^222]: Introdotto dall’all. n. 4 della LF del 4 ott. 1991 concernente l’aiuto alle vittime di reati (RU 1992 2465; FF 1990 II 709). Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911; FF 2015 4945 6285).
+[^223]: Nuovo testo giusta l’all. n. 4 della LF del 4 ott. 1991 concernente l’aiuto alle vittime di reati, in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
+[^224]: Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701; FF 2007 7545).
+[^225]: Nuovo testo giusta il n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911; FF 2015 4945 6285).
+[^226]: Nuovo testo giusta l’all. n. 4 della LF del 4 ott. 1991 concernente l’aiuto alle vittime di reati, in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
+[^227]: Introdotta dall’all. n. 16 della LF del 4 ott. 1991 (RU 1992 288 337 art. 2 cpv. 1 lett. i; FF 1991 II 413). Nuovo testo giusta l’all. n. 4 della LF del 1° ott. 2021, in vigore dal 1° lug. 2022 (RU 2022 289; FF 2021 300, 889).
+[^228]: RS 0.101
+[^229]: Nuovo testo giusta l’all. n. 23 della L del 18 giu. 2004 sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+[^230]: Nuovo testo giusta l’all. n. 4 della LF del 4 ott. 1991 concernente l’aiuto alle vittime di reati, in vigore dal 1° gen. 1993 (RU 1992 2465; FF 1990 II 709).
+[^231]: Introdotta dal n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911; FF 2015 4945 6285).
+[^232]: Abrogato dal n. II della LF del 20 mar. 1992, con effetto dal 1° set. 1992 (RU 1992 1679; FF 1991 II 1216, IV 173).
+[^233]: Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701; FF 2007 7545).
+[^234]: Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701; FF 2007 7545).
+[^235]: Nuovo testo giusta l’all. n. 4 della LF del 19 giu. 2015 (Modifica della disciplina delle sanzioni), in vigore dal 1° gen. 2018 (RU 2016 1249; FF 2012 4181).
+[^236]: RS 321.0
+[^237]: Abrogato dal n. II della LF del 20 mar. 1992, con effetto dal 1° set. 1992 (RU 1992 1679; FF 1991 Il 1216, IV 173).
+[^238]: Nuovo testo giusta il n. I1 della LF del 22 mar. 1991, in vigore dal 1° gen. 1993 (RU 1992 2392 2393; FF 1991 I 1078).
+[^239]: RS 311.0
+[^240]: Nuovo testo giusta il n. II della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701; FF 2007 7545).
+[^241]: RS 0.518.12,0.518.221,0.518.23,0.518.42,0.518.51
+[^242]: [CS 3 433; RU 1951 435 n. II, 1968 228 n. III]
+[^243]: Introdotto dal n. I della LF del 17 giu. 2016, in vigore dal 1° gen. 2019 (RU 2018 3911; FF 2015 4945 6285).
+[^244]: DCF dell’11 lug. 1979.
