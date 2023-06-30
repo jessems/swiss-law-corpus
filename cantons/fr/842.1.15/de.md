@@ -1,185 +1,156 @@
 ---
 jurisdiction: "FR"
 number: "842.1.15"
-title: "Verordnung über die Anwendung von Artikel 55a des Bundesgesetzes über die Krankenversicherung"
+title: "Verordnung über die Zulassungsbeschränkung von Ärztinnen und Ärzten zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung"
 lang: "de"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207351/de"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/231134/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5668"
 format: "pdf"
 ---
 
 842.1.15
-Verordnung über die Anwendung von Artikel 55a des
-Bundesgesetzes über die Krankenversicherung
-vom 23.08.2016 (Fassung in Kraft getreten am 01.07.2021)
+Verordnung über die Zulassungsbeschränkung von
+Ärztinnen und Ärzten zur Tätigkeit zulasten der
+obligatorischen Krankenpflegeversicherung (ZulaV)
+vom 06.07.2023 (Fassung in Kraft getreten am 01.07.2023)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf Artikel 55a des Bundesgesetzes vom 18. März 1994 über die
-Krankenversicherung (KVG);
-gestützt auf die Verordnung des Bundes vom 3. Juli 2013 über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung (VEZL);
+gestützt auf das Bundesgesetz vom 18. März 1994 über die Krankenversicherung (KVG);
+gestützt auf die Verordnung des Bundes vom 23. Juni 2021 über die Festlegung der Höchstzahlen für Ärztinnen und Ärzte im ambulanten Bereich;
 auf Antrag der Direktion für Gesundheit und Soziales,
 
 beschliesst:
 Art. 1
 Zweck
 1
-In dieser Verordnung werden die Anwendungsmodalitäten der eidgenössischen Bestimmungen über die Einschränkung der Zulassung von Ärztinnen
-und Ärzten zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung (OKP) festgelegt.
+Diese Verordnung regelt die Anwendungsmodalitäten von Artikel 55a KVG
+über die Zulassungsbeschränkung von Ärztinnen und Ärzten zur Tätigkeit
+zulasten der obligatorischen Krankenpflegeversicherung (OKP) im ambulanten Bereich.
 Art. 2
-Geltungsbereich
+Grundsätze
 1
-Die Einschränkung der Zulassung zur Tätigkeit zulasten der OKP gilt für
-angestellte oder selbstständige Ärztinnen und Ärzte nach Artikel 36 KVG sowie für Ärztinnen und Ärzte, die in einer Einrichtung im Sinne von Artikel
-36a KVG arbeiten.
+Bis zum 30. Juni 2025 entspricht das Angebot an Ärztinnen und Ärzten, das
+gemäss Artikel 2 der Verordnung des Bundes über die Festlegung der
+Höchstzahlen für Ärztinnen und Ärzte im ambulanten Bereich ermittelt wurde, der bedarfsgerechten und wirtschaftlichen Versorgung im Sinne von Artikel 9 der genannten Verordnung.
 2
-Von der Einschränkung der Zulassung zur Tätigkeit zulasten der OKP ausgenommen sind:
-a) die nach dem Bundesrecht von der Einschränkung ausgenommenen
-Ärztinnen und Ärzte, d. h. Ärztinnen und Ärzte, die mindestens drei
-Jahre an einer anerkannten schweizerischen Weiterbildungsstätte gearbeitet haben;
-b) Ärztinnen und Ärzte, die im ambulanten Bereich eines Spitals nach Artikel 39 KVG arbeiten;
-c) Fachärztinnen und Fachärzte für Anästhesiologie;
+Die Ermittlung des Angebots im Hinblick auf Beschränkung der Zulassung
+zur Tätigkeit zu Lasten der OKP gilt für Ärztinnen und Ärzte, die:
+a) selbstständig oder unselbstständig tätig sind;
+b) in einer Einrichtung der ambulanten Krankenpflege durch Ärztinnen
+und Ärzte nach Artikel 35 Abs. 2 Bst. n KVG angestellt sind; oder die
+c) ihre Tätigkeit im ambulanten Bereich eines Spitals ausüben.
 
 1
 
-Anwendung von Art. 55a des Bundesgesetzes über die Krankenversicherung – V
-
-d)
-e)
+Zulassungsbeschränkung von Ärzten zur Tätigkeit zulasten der OKP – V
 
 842.1.15
 
-Fachärztinnen und Fachärzte für Pathologie;
-Zahnärztinnen und Zahnärzte.
-
 Art. 3
-Ausserordentliche Zulassung – Grundsatz
+Festlegung der Höchstzahl
 1
-Eine Ärztin oder ein Arzt kann ausnahmsweise zur Tätigkeit zulasten der
-OKP zugelassen werden,
-a) wenn sie oder er die Tätigkeit einer oder eines zur Tätigkeit zulasten
-der OKP zugelassenen Ärztin oder Arztes derselben Fachrichtung übernimmt, oder
-b) wenn in einer Region in einem bestimmten Fachgebiet eine Unterversorgung besteht.
-2
-Die ausserordentliche Zulassung kann mit Auflagen und Bedingungen verknüpft werden, namentlich aus Gründen der Qualitätssicherung, der Einbindung in das schweizerische und kantonale Gesundheitssystem, der Patientensicherheit oder der Stabilisierung der Gesundheitskosten.
-3
-Die ausserordentliche Zulassung ist in der Regel auf eine Region oder ein
-Fachgebiet beschränkt.
+Auf der Grundlage der Ermittlung der Höchstzahlen gemäss Artikel 2 Abs.
+2 sind von der Zulassungsbeschränkung nur Ärztinnen und Ärzte mit einem
+Weiterbildungstitel in Radiologie betroffen. Ihre Anzahl ist auf 60,5. Vollzeitäquivalente beschränkt.
 Art. 4
-Ausserordentliche Zulassung – Verfahren
+Zulassungsverfahren
 1
-Das Zulassungsgesuch muss beim Amt für Gesundheit (das Amt) eingereicht werden.
+Die Zulassung zur Tätigkeit zulasten der OKP muss beim Amt für Gesundheit (das Amt) beantragt werden.
 2
-Im Rahmen der Prüfung des Gesuchs kann das Amt die Stellungnahme des
-kantonalen Berufsverbandes der Ärztinnen und Ärzte sowie der Versicherungsverbände einholen.
+Im Rahmen der Prüfung des Gesuchs kann das Amt alle Auskünfte oder Belege verlangen, die für die Gewährung der Zulassung zur Tätigkeit zulasten
+der OKP relevant sind. Es kann dafür auch die Stellungnahme des kantonalen
+Berufsverbands der Ärztinnen und Ärzte einholen.
 3
 Auf Stellungnahme des Amtes entscheidet die Direktion für Gesundheit und
 Soziales (die Direktion) über die Zulassung zur Tätigkeit zulasten der OKP.
+Die Zulassung kann mit Auflagen und Bedingungen und mit zeitlichen oder
+räumlichen Einschränkungen verknüpft werden.
+4
+Die betroffenen Ärztinnen und Ärzte werden nur bis zur Höchstzahl nach
+Artikel 3 zugelassen.
+5
+In Ausnahmefällen kann die Direktion von der Beschränkung abweichen,
+insbesondere aus Gründen des regionalen Gleichgewichts oder der öffentlichen Gesundheit.
 Art. 5
-Ausserordentliche Zulassung – Gebühr
+Verfall der Zulassung
 1
-Für den Zulassungsentscheid wird eine Gebühr von 500 bis 1000 Franken
-erhoben.
-Art. 6
-Ausserordentliche Zulassung – Verfall der Zulassung
-1
-Die Zulassung verfällt, wenn die Ärztin oder der Arzt nicht innert sechs
-Monaten nach der Erteilung von ihr Gebrauch macht.
+Zulassungen zur Tätigkeit zulasten der OKP, von denen nicht innerhalb von
+6 Monaten nach Ausstellung Gebrauch gemacht wird, verfallen.
 2
-Kann die Frist aus wichtigen Gründen, insbesondere wegen Krankheit, Mutterschaft oder Weiterbildung, nicht eingehalten werden, so kann sie von der
-Direktion auf schriftliches und begründetes Gesuch verlängert werden.
+Kann diese Frist aus wichtigen Gründen nicht eingehalten werden, insbesondere wegen Krankheit, Mutterschaft oder Weiterbildung, so kann sie von
+der Direktion auf schriftliches und begründetes Gesuch verlängert werden.
 3
 Die Zulassung zur Tätigkeit zulasten der OKP verfällt zum Zeitpunkt der
 Aufgabe der Tätigkeit im Kanton.
+Art. 6
+Informationspflicht
+1
+Die betroffenen selbständig tätigen Ärztinnen und Ärzte melden dem Amt
+unverzüglich jegliche Änderung im Zusammenhang mit ihrem Beschäftigungsgrad oder die Aufgabe ihrer Tätigkeit, unter Angabe ihres Beschäftigungsgrads.
+
 2
 
-Anwendung von Art. 55a des Bundesgesetzes über die Krankenversicherung – V
+Zulassungsbeschränkung von Ärzten zur Tätigkeit zulasten der OKP – V
 
 842.1.15
 
-Art. 7
-Übergangsbestimmungen
-1
-Von der Einschränkung der Zulassung ausgenommen sind:
-a) Ärztinnen und Ärzte, die nach Artikel 36 KVG zugelassen wurden und
-vor dem 1. Juli 2016 in der eigenen Praxis zulasten der OKP tätig waren;
-b) Ärztinnen und Ärzte, die vor dem 1. Juli 2016 in einer Einrichtung nach
-Artikel 36a KVG tätig waren, sofern sie weiterhin in der betreffenden
-Einrichtung tätig sind.
-Art. 8
-Inkrafttreten und Geltungsdauer
-1
-Diese Verordnung wird rückwirkend auf den 1. Juli 2016 in Kraft gesetzt
-und ist bis 30. Juni 2023 gültig.
+Die betroffenen Einrichtungen der ambulanten Krankenpflege und die Spitäler melden dem Amt unverzüglich:
+a) jede Änderung des Beschäftigungsgrads ihrer Ärztinnen und Ärzte;
+b) die Anstellung und den Weggang von Ärztinnen und Ärzten, unter Angabe ihres Beschäftigungsgrads.
 2
-…
+
+Art. 7
+Gebühr
+1
+Für den Zulassungsentscheid wird eine Gebühr von 500 bis 1000 Franken
+erhoben.
+Art. 8
+Übergangsbestimmung
+1
+Es können gemäss Artikel 55a Abs. 5 KVG weiterhin tätig sein:
+a) Ärztinnen und Ärzte, die vor Inkrafttreten dieser Verordnung zugelassen wurden und im ambulanten Bereich Leistungen zulasten der OKP
+erbracht haben;
+b) Ärztinnen und Ärzte, die ihre Tätigkeit im ambulanten Bereich eines
+Spitals oder in einer Einrichtung nach Artikel 35 Abs. 2 Bst. n KVG vor
+Inkrafttreten dieser Verordnung ausgeübt haben, sofern sie ihre Tätigkeit im ambulanten Bereich des gleichen Spitals oder in der gleichen
+Einrichtung weiter ausüben.
+Art. 9
+1
+Diese Verordnung gilt bis zum 30. Juni 2025.
 
 3
 
-Anwendung von Art. 55a des Bundesgesetzes über die Krankenversicherung – V
+Zulassungsbeschränkung von Ärzten zur Tätigkeit zulasten der OKP – V
 
 842.1.15
 
 Änderungstabelle – Nach Beschlussdatum
 Beschluss
-23.08.2016
-12.06.2019
-15.06.2021
-15.06.2021
+06.07.2023
 
 Berührtes Element
 Erlass
-Art. 8 Abs. 2
-Art. 8 Abs. 1
-Art. 8 Abs. 2
 
 Änderungstyp
 Grunderlass
-eingefügt
-geändert
-aufgehoben
 
-Inkrafttreten
-01.07.2016
-01.07.2019
-01.07.2021
-01.07.2021
-
-Quelle (ASF seit 2002)
-2016_105
-2019_045
-2021_071
-2021_071
-
-Inkrafttreten
-01.07.2016
-01.07.2021
-01.07.2019
-01.07.2021
-
-Quelle (ASF seit 2002)
-2016_105
-2021_071
-2019_045
-2021_071
+Inkrafttreten Quelle (ASF seit 2002)
+01.07.2023
+2023_063
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
-Art. 8 Abs. 1
-Art. 8 Abs. 2
-Art. 8 Abs. 2
 
 Änderungstyp
 Grunderlass
-geändert
-eingefügt
-aufgehoben
 
 Beschluss
-23.08.2016
-15.06.2021
-12.06.2019
-15.06.2021
+06.07.2023
 
 4
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.07.2023
+2023_063

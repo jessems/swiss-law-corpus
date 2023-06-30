@@ -1,195 +1,167 @@
 ---
 jurisdiction: "FR"
 number: "842.1.15"
-title: "Verordnung über die Anwendung von Artikel 55a des Bundesgesetzes über die Krankenversicherung"
+title: "Verordnung über die Zulassungsbeschränkung von Ärztinnen und Ärzten zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung"
 lang: "fr"
-version: "2021-07-01"
-source: "https://www.lexfind.ch/tolv/207351/fr"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/231134/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5668"
 format: "pdf"
 ---
 
 842.1.15
-Ordonnance concernant l'application de l'article 55a de la
-loi fédérale sur l'assurance-maladie
-du 23.08.2016 (version entrée en vigueur le 01.07.2021)
+Ordonnance concernant la limitation de l'admission des
+médecins à pratiquer à charge de l'assurance obligatoire des
+soins (OLAM)
+du 06.07.2023 (version entrée en vigueur le 01.07.2023)
 
 Le Conseil d'Etat du canton de Fribourg
-Vu l'article 55a de la loi fédérale du 18 mars 1994 sur l'assurance-maladie
-(LAMal);
-Vu l'ordonnance fédérale du 3 juillet 2013 sur la limitation de l'admission des
-fournisseurs de prestations à pratiquer à la charge de l'assurance-maladie
-obligatoire (OLAF);
+Vu la loi fédérale du 18 mars 1994 sur l'assurance-maladie (LAMal);
+Vu l'ordonnance fédérale du 23 juin 2021 sur la fixation des nombres maximaux de médecins qui fournissent des prestations ambulatoires;
 Sur la proposition de la Direction de la santé et des affaires sociales,
 
 Arrête:
 Art. 1
 But
 1
-La présente ordonnance a pour but de fixer les modalités d'application des
-dispositions fédérales relatives à la limitation de l'admission des médecins à
-pratiquer à la charge de l'assurance-maladie obligatoire (AOS).
+La présente ordonnance a pour but de fixer les modalités d'application de
+l'article 55a LAMal concernant la limitation de l'admission des médecins à
+pratiquer à la charge de l'assurance obligatoire des soins (ci-après: l'AOS)
+dans le domaine ambulatoire.
 Art. 2
-Champ d'application
+Principes
 1
-Sont soumis à la limitation de l'admission à pratiquer à la charge de l'AOS
-les médecins exerçant une activité dépendante ou indépendante au sens de
-l'article 36 LAMal ainsi que les médecins exerçant au sein d'une institution au
-sens de l'article 36a LAMal.
+Jusqu'au 30 juin 2025, l'offre de médecins calculée conformément à l'article 2 de l'ordonnance fédérale du 23 juin 2021 sur la fixation des nombres
+maximaux de médecins qui fournissent des prestations ambulatoires correspond à une couverture économique répondant aux besoins au sens de l'article 9 de l'ordonnance fédérale.
 2
-Ne sont pas soumis à la limitation de l'admission à pratiquer à la charge de
-l'AOS:
-a) les médecins exclus de la limitation en vertu du droit fédéral, soit les
-médecins qui ont exercé pendant au moins trois ans dans un établissement suisse reconnu de formation postgrade;
-b) les médecins exerçant à titre dépendant dans le domaine ambulatoire
-des hôpitaux au sens de l'article 39 LAMal;
-c) les médecins spécialistes en anesthésiologie;
-d) les médecins spécialistes en pathologie;
-e) les médecins dentistes.
+Font l'objet du calcul de l'offre en vue de limiter leur admission à pratiquer à
+charge de l'AOS les médecins qui:
+a) exercent à titre indépendant ou dépendant;
+b) sont employés d'une institution de soins ambulatoires dispensés par des
+médecins selon l'article 35 al. 2 let. n LAMal; ou qui
+c) exercent dans le domaine ambulatoire d'un hôpital.
+
 1
 
-Application de l’art. 55a de la loi fédérale sur l’assurance-maladie - O
+Limitation de l'admission des médecins à pratiquer à charge de l'AOS – O
 
 842.1.15
 
 Art. 3
-Admissions exceptionnelles – Principe
+Fixation du nombre maximal
 1
-Un ou une médecin peut exceptionnellement être admis-e à pratiquer à la
-charge de l'AOS:
-a) en cas de reprise de l'activité d'un ou d'une médecin de la même spécialité admis-e à pratiquer à la charge de l'AOS, ou
-b) lorsque la couverture des besoins de la population dans une région et/ou
-dans une spécialité donnée est insuffisante.
-2
-L'admission exceptionnelle peut être assortie de conditions et charges, notamment pour des raisons d'assurance de qualité des prestations, d'intégration
-dans le système de santé suisse et cantonal, de sécurité des patients et patientes et de stabilisation des coûts de santé.
-3
-L'admission exceptionnelle est en règle générale limitée à une région et/ou à
-une spécialité.
+Sur la base du calcul des nombres maximaux effectué conformément à l'article 2 al. 2, seuls sont concernés par la limitation d'admission les médecins
+au bénéfice d'un titre postgrade en radiologie, dont le nombre est limité à
+60.5 équivalents plein temps.
 Art. 4
-Admissions exceptionnelles – Procédure
+Procédure d'admission
 1
-La demande d'admission doit être adressée au Service de la santé publique
-(ci-après: le Service).
+Les demandes d'admission à pratiquer à la charge de l'AOS sont adressées
+au Service de la santé publique (ci-après: le Service).
 2
-Dans le cadre de l'instruction de la demande, le Service peut la soumettre à
-l'association professionnelle cantonale des médecins et aux associations des
-assureurs pour avis.
+Dans le cadre de l'instruction de la demande, le Service peut exiger tout renseignement ou justificatif utile à l'octroi de l'admission à pratiquer à charge
+de l'AOS. Il peut également requérir un avis consultatif de l'association professionnelle cantonale des médecins.
 3
-Sur le préavis du Service, la Direction de la santé et des affaires sociales (ciaprès: la Direction) décide de l'admission à pratiquer à la charge de l'AOS.
+Sur le préavis du Service, la Direction de la santé et des affaires sociales (ciaprès: la Direction) décide de l'admission à pratiquer à la charge de l'AOS. La
+décision peut être accompagnée de conditions et charges ainsi que de restrictions temporelles ou géographiques.
+4
+Les médecins concernés ne sont admis que jusqu'à concurrence du nombre
+maximal fixé à l'article 3.
+5
+La Direction peut exceptionnellement déroger à la limitation notamment
+pour des raisons d'équilibre régional ou de santé publique.
 Art. 5
-Admissions exceptionnelles – Emolument
+Expiration de l'admission
 1
-La décision d'admission donne lieu à la perception d'un émolument de 500 à
-1000 francs.
-Art. 6
-Admissions exceptionnelles – Expiration des admissions
-1
-L'admission expire lorsque le ou la médecin n'en fait pas usage dans un délai de six mois après son octroi.
+Les admissions à pratiquer à la charge de l'AOS dont il n'est pas fait usage
+dans les 6 mois suivant la date de la délivrance deviennent caduques.
 2
-Si le délai ne peut pas être respecté pour de justes motifs, en particulier en
-raison de maladie, de maternité ou de formation postgrade, il peut être prolongé par la Direction sur demande écrite et motivée.
+Si ce délai ne peut pas être respecté pour de justes motifs, en particulier en
+raison de maladie, de maternité ou de formation, il peut être prolongé par la
+Direction sur demande écrite et motivée.
 3
 L'admission à pratiquer à la charge de l'AOS est caduque au moment de la
 cessation d'activité dans le canton.
-
+Art. 6
+Devoir d'information
+1
+Les médecins concernés exerçant à titre indépendant annoncent sans retard
+au Service tout changement concernant leur taux d'activité ou la cessation de
+leur activité en indiquant leur taux d'activité.
+2
+Les institutions de soins ambulatoires concernées et les hôpitaux annoncent
+sans retard au Service:
+a) tout changement concernant le taux d'activité de leurs médecins;
+b) l'engagement et le départ de médecins, en indiquant leur taux d'activité.
 2
 
-Application de l’art. 55a de la loi fédérale sur l’assurance-maladie - O
+Limitation de l'admission des médecins à pratiquer à charge de l'AOS – O
 
 842.1.15
 
 Art. 7
-Dispositions transitoires
+Emoluments
 1
-Ne tombent pas sous le coup de la limitation d'admission:
-a) les médecins qui ont été admis en vertu de l'article 36 LAMal et ont
-pratiqué dans leur propre cabinet à la charge de l'assurance obligatoire
-des soins avant le 1er juillet 2016;
-b) les médecins qui ont exercé au sein d'une institution au sens de l'article
-36a LAMal avant le 1er juillet 2016, à la condition qu'ils continuent
-d'exercer au sein de la même institution.
+Les décisions d'admission donnent lieu à la perception d'un émolument de
+500 à 1000 francs.
 Art. 8
-Entrée en vigueur et durée
+Disposition transitoire
 1
-La présente ordonnance entre en vigueur avec effet rétroactif au 1 er juillet
-2016 et porte effet jusqu'au 30 juin 2023.
-2
-…
+Peuvent continuer de pratiquer conformément à l'article 55a al. 5 LAMal:
+a) les médecins qui ont été admis à pratiquer et qui ont fourni des presta tions ambulatoires à la charge de l'assurance obligatoire des soins avant
+l'entrée en vigueur de la présente ordonnance;
+b) les médecins qui exerçaient dans le domaine ambulatoire d'un hôpital
+ou dans une institution visée à l'article 35 al. 2 let. n LAMal, avant l'entrée en vigueur de la présente ordonnance, s'ils poursuivent leur activité
+dans le domaine ambulatoire du même hôpital ou dans la même institution.
+Art. 9
+Durée de validité
+1
+La présente ordonnance porte effet jusqu'au 30 juin 2025.
 
 3
 
+Limitation de l'admission des médecins à pratiquer à charge de l'AOS – O
+
 842.1.15
 
-Application de l’art. 55a de la loi fédérale sur l’assurance-maladie - O
 Tableau des modifications – Par date d'adoption
 Adoption
 
 Elément touché
 
-23.08.2016
-12.06.2019
-15.06.2021
-15.06.2021
+06.07.2023
 
 Acte
-Art. 8 al. 2
-Art. 8 al. 1
-Art. 8 al. 2
 
 Type de
 modification
 acte de base
-introduit
-modifié
-abrogé
 
 Entrée en
 vigueur
-01.07.2016
-01.07.2019
-01.07.2021
-01.07.2021
+01.07.2023
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
-01.07.2016
-01.07.2021
-01.07.2019
-01.07.2021
+01.07.2023
 
 Source (ROF depuis 2002)
 
-2016_105
-2019_045
-2021_071
-2021_071
+2023_063
 
 Tableau des modifications – Par article
 Elément touché
 Acte
-Art. 8 al. 1
-Art. 8 al. 2
-Art. 8 al. 2
 
 Type de
 modification
 acte de base
-modifié
-introduit
-abrogé
 
 Adoption
-23.08.2016
-15.06.2021
-12.06.2019
-15.06.2021
+06.07.2023
 
 4
 
-2016_105
-2021_071
-2019_045
-2021_071
+2023_063
