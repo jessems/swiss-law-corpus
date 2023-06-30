@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/614"
 title: "Verordnung der Postkommission vom 30. August 2018 über die Mindeststandards für die Arbeitsbedingungen im Bereich der Postdienste (VMAP)"
 short: "VMAP"
 lang: "de"
-version: "2019-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/614/20190101/de/xml/fedlex-data-admin-ch-eli-cc-2018-614-20190101-de-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/614/20230701/de/xml/fedlex-data-admin-ch-eli-cc-2018-614-20230701-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung der Postkommission <br>über die Mindeststandards für die Arbeitsbed
 
 (VMAP)
 
-vom 30. August 2018 (Stand am 1. Januar 2019)
+vom 30. August 2018 (Stand am 1. Juli 2023)
 
 Die Postkommission (PostCom),
 
@@ -37,7 +37,7 @@ Sie gilt für Arbeitsverhältnisse zwischen:
 
 ###### Art. 2 Mindeststandards
 
-<sup>1</sup> Der Bruttolohn für Arbeitnehmerinnen und Arbeitnehmer beträgt mindestens 18.27 Franken pro Stunde.
+<sup>1</sup> Der Bruttolohn für Arbeitnehmerinnen und Arbeitnehmer beträgt mindestens 19 Franken pro Stunde.[^2]
 
 <sup>2</sup> Die vertraglich vereinbarte Arbeitszeit beträgt höchstens 44 Stunden pro Woche.
 
@@ -54,3 +54,4 @@ Sie gilt für Arbeitsverhältnisse zwischen:
 Diese Verordnung tritt am 1. Januar 2019 in Kraft.
 
 [^1]: SR 783.01
+[^2]: Fassung gemäss Ziff. I der V der PostCom vom 6. Okt. 2022, in Kraft seit 1. Juli 2023 (AS 2022 739).
