@@ -4,8 +4,8 @@ sr: "832.102.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/867"
 title: "Ordonnance du DFI du 20 novembre 2012 sur les fichiers de données pour la transmission des données entre fournisseurs de prestations et assureurs"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/867/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-867-20220101-fr-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/867/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-2012-867-20230701-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du DFI<br>sur les fichiers de données pour la transmission <br>des données entre fournisseurs de prestations et assureurs
 
-du 20 novembre 2012 (Etat le 1<sup>er</sup> janvier 2022)
+du 20 novembre 2012 (État le 1<sup>er</sup> juillet 2023)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -61,7 +61,7 @@ Annexe
 | Durée de la ventilation artificielle | 4.4.V01 | Nombre d’heures |
 | Poids à l’admission | 4.5.V01 | En grammes |
 | Prise en charge | 2.2.V06 | 0 = non 1 = oui 9 = inconnu |
-| Justification pour le séjour <br>à l’hôpital | – | 1-99[^3] |
+| Justification pour le séjour <br>à l’hôpital | – | Selon colonne «N<sup>o</sup>» de l’annexe 1*a*, ch. II, de l’ordonnance du 29 septembre 1995 sur les prestations de l’assurance des soins[^3] |
 
 ### 1.3 Fichier de données administratives
 
@@ -95,4 +95,4 @@ Annexe
 
 [^1]: RS 832.102
 [^2]: RS 431.012.1
-[^3]: Selon l’annexe 1a OPAS, ch. II. Critères à satisfaire pour un traitement en milieu hospitalier (RS 832.112.31).
+[^3]: RS 832.112.31
