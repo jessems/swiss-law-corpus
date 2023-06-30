@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/308"
 title: "Loi fédérale du 17 juin 2016 sur l'approvisionnement économique du pays (Loi sur l'approvisionnement du pays, LAP)"
 short: "LAP"
 lang: "fr"
-version: "2023-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/308/20230601/fr/xml/fedlex-data-admin-ch-eli-cc-2017-308-20230601-fr-xml-3.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/308/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-2017-308-20230701-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur l’approvisionnement économique du pays
 
 (Loi sur l’approvisionnement du pays, LAP)
 
-du 17 juin 2016 (État le 1<sup>er</sup> juin 2023)
+du 17 juin 2016 (État le 1<sup>er</sup> juillet 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -513,13 +513,16 @@ Les art. 14 à 16 de la loi fédérale du 22 mars 1974 sur le droit pénal admin
 
 <sup>2</sup> Le receleur encourt la peine prévue pour l’infraction préalable si cette peine est moins sévère.
 
-###### Art. 53 Entrave à l’action pénale
+###### Art. 53[^11] Entrave à l’action pénale
 
-<sup>1</sup> Quiconque, dans une procédure pénale consécutive à une violation des art. 49 à 52, soustrait une personne à la poursuite pénale ou à l’exécution d’une peine ou contribue à assurer à l’auteur ou à un participant les avantages découlant d’une telle infraction, encourt la peine applicable à l’auteur.
+<sup>1</sup>
 
-<sup>2</sup> Quiconque contribue à empêcher l’exécution d’une mesure prise en vertu de la présente loi ou des dispositions d’exécution de celle-ci est puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire.
+Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque:
 
-<sup>3</sup> Le juge peut atténuer la peine, voire n’en prononcer aucune, si l’auteur entretient, avec la personne qu’il a favorisée, des relations assez étroites pour rendre sa conduite excusable.
+- a. dans une procédure pénale consécutive à une infraction au sens des art. 49 à 52, soustrait une personne à la poursuite pénale ou à l’exécution d’une peine;
+- b. contribue à empêcher l’exécution d’une mesure prise en vertu de la présente loi ou de ses dispositions d’exécution.
+
+<sup>2</sup> L’auteur n’est pas punissable s’il favorise l’un de ses proches ou une autre personne avec laquelle il entretient des relations assez étroites pour rendre sa conduite excusable.
 
 ###### Art. 54 Propagation de rumeurs
 
@@ -529,9 +532,9 @@ Quiconque, en cas de pénurie grave, déclarée ou imminente, avance ou propage 
 
 <sup>1</sup> Les cantons poursuivent et jugent les infractions à la présente loi.
 
-<sup>2</sup> L’Office fédéral de la douane et de la sécurité des frontières (OFDF) poursuit et juge les infractions aux prescriptions concernant le régime des permis d’importation (art. 7, al. 3) et les restrictions des exportations (art. 31, al. 2, let. i).[^11]
+<sup>2</sup> L’Office fédéral de la douane et de la sécurité des frontières (OFDF) poursuit et juge les infractions aux prescriptions concernant le régime des permis d’importation (art. 7, al. 3) et les restrictions des exportations (art. 31, al. 2, let. i).[^12]
 
-<sup>3</sup> Si un acte constitue à la fois une infraction visée à l’al. 2 et une infraction poursuivie par l’OFDF, la peine prévue pour l’infraction la plus grave est appliquée. L’OFDF peut augmenter cette peine de manière appropriée.[^12]
+<sup>3</sup> Si un acte constitue à la fois une infraction visée à l’al. 2 et une infraction poursuivie par l’OFDF, la peine prévue pour l’infraction la plus grave est appliquée. L’OFDF peut augmenter cette peine de manière appropriée.[^13]
 
 ###### Art. 56 Qualité de partie de l’OFAE
 
@@ -605,9 +608,9 @@ Quiconque concourt à l’exécution de la présente loi est tenu de garder le s
 
 <sup>1</sup> Chacun doit fournir aux autorités compétentes et aux organisations des milieux économiques tous les renseignements requis pour l’exécution de la présente loi, mettre à leur disposition tous les documents nécessaires et leur donner libre accès à ses locaux et terrains.
 
-<sup>2</sup> L’art. 169 du code de procédure pénale[^13] s’applique par analogie.
+<sup>2</sup> L’art. 169 du code de procédure pénale[^14] s’applique par analogie.
 
-<sup>3</sup> Indépendamment de l’obligation de garder le secret, l’OFDF met les justificatifs et les données à la disposition de l’OFAE, des domaines, des organismes chargés de gérer les fonds de garantie et des organisations des milieux économiques, pour autant qu’ils soient indispensables à l’exécution la présente loi.[^14]
+<sup>3</sup> Indépendamment de l’obligation de garder le secret, l’OFDF met les justificatifs et les données à la disposition de l’OFAE, des domaines, des organismes chargés de gérer les fonds de garantie et des organisations des milieux économiques, pour autant qu’ils soient indispensables à l’exécution la présente loi.[^15]
 
 # Chapitre 9 Dispositions finales
 
@@ -621,7 +624,7 @@ L’abrogation et la modification d’autres actes sont réglées dans l’annex
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> juin 2017[^15]
+Date de l’entrée en vigueur: 1<sup>er</sup> juin 2017[^16]
 
 Annexe 1
 
@@ -631,15 +634,15 @@ Annexe 1
 
 Le Conseil fédéral peut suspendre les dispositions suivantes:
 
-- 1. l’art. 2, al. 2, de la loi du 19 décembre 1958 sur la circulation routière[^16];
-- 2.[^17] …
-- 3.[^18] …
-- 3<sup>bis</sup>.[^19] …
-- 4.[^20] …
-- 5.[^21] …
-- 6.[^22] …
-- 7.[^23] …
-- 8.[^24] …
+- 1. l’art. 2, al. 2, de la loi du 19 décembre 1958 sur la circulation routière[^17];
+- 2.[^18] …
+- 3.[^19] …
+- 3<sup>bis</sup>.[^20] …
+- 4.[^21] …
+- 5.[^22] …
+- 6.[^23] …
+- 7.[^24] …
+- 8.[^25] …
 
 Annexe 2
 
@@ -649,13 +652,13 @@ Annexe 2
 
 I
 
-La loi du 8 octobre 1982 sur l’approvisionnement du pays[^25] est abrogée.
+La loi du 8 octobre 1982 sur l’approvisionnement du pays[^26] est abrogée.
 
 II
 
 Les actes ci-après sont modifiés comme suit:
 
-…[^26]
+…[^27]
 
 [^1]: RS 101
 [^2]: FF 2014 6859
@@ -667,19 +670,20 @@ Les actes ci-après sont modifiés comme suit:
 [^8]: RS 311.0
 [^9]: Nouvelle teneur selon l’annexe ch. 8 de la LF du 15 juin 2018 (Révision du droit de la prescription), en vigueur depuis le 1er janv. 2020 (RO 2018 5343; FF 2014 221).
 [^10]: RS 313.0
-[^11]: Nouvelle teneur selon le ch. I 14 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^11]: Nouvelle teneur selon le ch. I 19 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
 [^12]: Nouvelle teneur selon le ch. I 14 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
-[^13]: RS 312.0
-[^14]: Nouvelle teneur selon le ch. I 14 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
-[^15]: ACF du 10 mai 2017
-[^16]: RS 741.01
-[^17]: Introduit par le ch. I de l’O du 23 sept. 2022, en vigueur du 24 sept. 2022 au 31 mai 2023 (RO 2022 528).
+[^13]: Nouvelle teneur selon le ch. I 14 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^14]: RS 312.0
+[^15]: Nouvelle teneur selon le ch. I 14 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^16]: ACF du 10 mai 2017
+[^17]: RS 741.01
 [^18]: Introduit par le ch. I de l’O du 23 sept. 2022, en vigueur du 24 sept. 2022 au 31 mai 2023 (RO 2022 528).
-[^19]: Introduit par le ch. I de l’O du 30 sept. 2022, en vigueur du 1er oct. 2022 au 30 avr. 2023 (RO 2022 545).
-[^20]: Introduit par le ch. I de l’O du 23 sept. 2022, en vigueur du 24 sept. 2022 au 31 mai 2023 (RO 2022 528).
+[^19]: Introduit par le ch. I de l’O du 23 sept. 2022, en vigueur du 24 sept. 2022 au 31 mai 2023 (RO 2022 528).
+[^20]: Introduit par le ch. I de l’O du 30 sept. 2022, en vigueur du 1er oct. 2022 au 30 avr. 2023 (RO 2022 545).
 [^21]: Introduit par le ch. I de l’O du 23 sept. 2022, en vigueur du 24 sept. 2022 au 31 mai 2023 (RO 2022 528).
 [^22]: Introduit par le ch. I de l’O du 23 sept. 2022, en vigueur du 24 sept. 2022 au 31 mai 2023 (RO 2022 528).
-[^23]: Introduit par le ch. I de l’O du 30 sept. 2022 (RO 2022 546). Abrogé par le ch. I de l’O du 17 mars 2023, avec effet au 1er avr. 2023 (RO 2023 151).
+[^23]: Introduit par le ch. I de l’O du 23 sept. 2022, en vigueur du 24 sept. 2022 au 31 mai 2023 (RO 2022 528).
 [^24]: Introduit par le ch. I de l’O du 30 sept. 2022 (RO 2022 546). Abrogé par le ch. I de l’O du 17 mars 2023, avec effet au 1er avr. 2023 (RO 2023 151).
-[^25]: [RO 1983 931, 1992 288 annexe ch. 24, 1995 1018 1794, 1996 3371 annexe 2 ch. 1, 2001 1439, 2006 2197 annexe ch. 48, 2010 1881 annexe 1 ch. II 18, 2012 3655 ch. I 15]
-[^26]: Les mod. peuvent être consultées au RO 2017 3097.
+[^25]: Introduit par le ch. I de l’O du 30 sept. 2022 (RO 2022 546). Abrogé par le ch. I de l’O du 17 mars 2023, avec effet au 1er avr. 2023 (RO 2023 151).
+[^26]: [RO 1983 931, 1992 288 annexe ch. 24, 1995 1018 1794, 1996 3371 annexe 2 ch. 1, 2001 1439, 2006 2197 annexe ch. 48, 2010 1881 annexe 1 ch. II 18, 2012 3655 ch. I 15]
+[^27]: Les mod. peuvent être consultées au RO 2017 3097.
