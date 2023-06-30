@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BeE 153.210"
 title: "Reglement über die Organisation des Gemeinderats und der Gemeindeverwaltung Bettingen"
 lang: "de"
-version: "2021-02-08"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BeE%20153.210/versions/5180/show_as_json"
+version: "2023-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BeE%20153.210/versions/5948/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33335"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über die Organisation des Gemeinderats und der Gemeindeverwaltung Bet
 
 (Organisationsreglement)
 
-Vom 1. Februar 2021 (Stand 8. Februar 2021)
+Vom 1. Februar 2021 (Stand 1. Juli 2023)
 
 Der Gemeinderat Bettingen,
 
@@ -284,7 +284,7 @@ beschliesst:
 
 <sup>3</sup> Der Gemeinderat regelt die Einzelheiten. Er bestimmt, wer zum Vollzug des geschäftsauslösenden Entscheids mit der eigenen Unterschrift die entsprechenden Verpflichtungen gegenüber Dritten eingeht.
 
-<sup>4</sup> Bei einmaligem Auftragsvolumen über Fr. 15'000 sind mehrere Offerten einzuholen.
+<sup>4</sup> … \*
 
 <sup>5</sup> Es gelten die Grundsätze des öffentlichen Beschaffungswesens und der Beschaffungsstandard von Energiestadt.
 
@@ -331,11 +331,13 @@ KB 03.02.2021
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 01.02.2021 | 08.02.2021 | Erlass | Erstfassung | KB 03.02.2021 |
+| 05.06.2023 | 01.07.2023 | § 28 Abs. 4 | aufgehoben | KB 21.06.2023 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 01.02.2021 | 08.02.2021 | Erstfassung | KB 03.02.2021 |
+| § 28 Abs. 4 | 05.06.2023 | 01.07.2023 | aufgehoben | KB 21.06.2023 |
 
 [^1]: BeE 111.100
