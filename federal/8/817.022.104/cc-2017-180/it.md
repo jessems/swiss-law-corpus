@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/180"
 title: "Ordinanza del DFI del 16 dicembre 2016 sulle derrate alimentari destinate alle persone con particolari esigenze nutrizionali (ODPPE)"
 short: "ODPPE"
 lang: "it"
-version: "2021-05-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/180/20210531/it/xml/fedlex-data-admin-ch-eli-cc-2017-180-20210531-it-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/180/20230701/it/xml/fedlex-data-admin-ch-eli-cc-2017-180-20230701-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>sulle derrate alimentari destinate<br>alle persone con part
 
 (ODPPE)
 
-del 16 dicembre 2016 (Stato 31 maggio 2021)
+del 16 dicembre 2016 (Stato 1° luglio 2023)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -38,7 +38,7 @@ Le derrate alimentari per persone con particolari esigenze nutrizionali sono cla
 - b. alimenti di proseguimento;
 - c. alimenti a base di cereali e altri alimenti destinati ai lattanti e ai bambini nella prima infanzia;
 - d. alimenti a fini medici speciali [^2];
-- e.[^3] i sostituti dell’intera razione alimentare giornaliera per il controllo del peso;
+- e.[^3] alimenti per il controllo del peso;
 - f. alimenti per sportivi.
 
 ###### Art. 3 Requisiti generali
@@ -482,15 +482,17 @@ Oltre agli articoli 28 e 29, agli alimenti a fini medici speciali sviluppati per
 
 <sup>3</sup> I produttorie i distributori non devono offrire alla popolazione, in particolare alle donne in gravidanza, alle madri e ai membri delle relative famiglie, tali alimenti sotto forma di prodotti gratuiti o a basso prezzo, campioni o altri omaggi.
 
-# Capitolo 4: Sostituti dell’intera razione alimentare giornaliera per il controllo del peso[^17]
+# Capitolo 4: Alimenti per il controllo del peso[^17]
 
-###### Art. 32[^18] Definizione
+# Sezione 1: Sostituti dell’intera razione alimentare giornaliera per il controllo del peso[^18]
+
+###### Art. 32[^19] Definizione
 
 I sostituti dell’intera razione alimentare giornaliera per il controllo del peso sono alimenti di composizione particolare che, se utilizzati secondo le istruzioni del fabbricante, sostituiscono interamente il fabbisogno alimentare quotidiano.
 
-###### Art. 33[^19]
+###### Art. 33[^20]
 
-###### Art. 34[^20] Requisiti
+###### Art. 34[^21] Requisiti
 
 <sup>1</sup> I sostituti dell’intera razione alimentare giornaliera per il controllo del peso sono conformi ai requisiti relativi alla composizione di cui all’allegato 10.
 
@@ -498,13 +500,13 @@ I sostituti dell’intera razione alimentare giornaliera per il controllo del pe
 
 <sup>3</sup> I sostituti dell’intera razione alimentare giornaliera per il controllo del peso possono contenere ingredienti diversi dalle sostanze elencate all’allegato 10 solo se la loro idoneità è stata stabilita mediante dati scientifici generalmente accettati.
 
-###### Art. 35[^21] Caratterizzazione: disposizioni generali
+###### Art. 35[^22] Caratterizzazione: disposizioni generali
 
 <sup>1</sup> La denominazione specifica è «sostituto dell’intera razione alimentare giornaliera per il controllo del peso».
 
 <sup>2</sup>
 
-Le informazioni obbligatorie di cui all’articolo 3 capoverso 1 OID[^22] sono integrate da:
+Le informazioni obbligatorie di cui all’articolo 3 capoverso 1 OID[^23] sono integrate da:
 
 - a. una dicitura indicante che il prodotto è destinato solo ad adulti obesi o in sovrappeso sani che intendono conseguire una riduzione del peso;
 - b. una dicitura indicante che il prodotto non dovrebbe essere utilizzato, senza il parere di un professionista della sanità, da donne in gravidanza o in allattamento, da adolescenti o da persone che soffrono di una determinata patologia;
@@ -517,9 +519,9 @@ Le informazioni obbligatorie di cui all’articolo 3 capoverso 1 OID[^22] sono i
 
 <sup>3</sup> La caratterizzazione, la presentazione e la pubblicità dei sostituti dell’intera razione alimentare giornaliera per il controllo del peso non fa alcun riferimento al ritmo o all’entità della perdita di peso conseguibili dal loro impiego.
 
-###### Art 35a[^23] Caratterizzazione: dichiarazione del valore nutritivo
+###### Art 35a[^24] Caratterizzazione: dichiarazione del valore nutritivo
 
-<sup>1</sup> Oltre alle informazioni di cui all’articolo 22 capoverso 1 OID[^24], la dichiarazione obbligatoria del valore nutritivo per i sostituti dell’intera razione giornaliera per il controllo del peso indica la quantità di ogni sostanza minerale e delle vitamine elencate nell’allegato 10 presenti nel prodotto.
+<sup>1</sup> Oltre alle informazioni di cui all’articolo 22 capoverso 1 OID[^25], la dichiarazione obbligatoria del valore nutritivo per i sostituti dell’intera razione giornaliera per il controllo del peso indica la quantità di ogni sostanza minerale e delle vitamine elencate nell’allegato 10 presenti nel prodotto.
 
 <sup>2</sup> La dichiarazione obbligatoria del valore nutritivo per i sostituti dell’intera razione alimentare giornaliera per il controllo del peso comprende inoltre la quantità di colina presente e, se aggiunte, di fibre alimentari.
 
@@ -551,11 +553,23 @@ Oltre alle informazioni di cui all’articolo 23 capoverso 1 OID, il contenuto d
 
 <sup>13</sup> La dicitura «dieta a basso contenuto calorico» può essere utilizzata per i sostituti dell’intera razione alimentare giornaliera per il controllo del peso, purché il valore energetico del prodotto sia compreso tra 3360 kJ/giorno (800 kcal/giorno) e 5040 kJ/giorno (1200 kcal/giorno).
 
-###### Art. 35b[^25] Indicazioni nutrizionali e sulla salute
+###### Art. 35b[^26] Indicazioni nutrizionali e sulla salute
 
 <sup>1</sup> I sostituti dell’intera razione giornaliera per il controllo del peso non recano indicazioni nutrizionali e sulla salute.
 
 <sup>2</sup> In deroga al capoverso 1, l’indicazione nutrizionale «fibre aggiunte» può essere utilizzata per i sostituti dell’intera razione alimentare giornaliera per il controllo del peso, a condizione che il contenuto di fibre alimentari del prodotto non sia inferiore a 10 g.
+
+## Sezione 2:[^27] Sostituto di un pasto per il controllo del peso
+
+###### Art. 35c Definizione
+
+Un sostituto di un pasto per il controllo del peso è un alimento di composizione particolare che, se utilizzato secondo le istruzioni del fabbricante, sostituisce parzialmente la razione alimentare giornaliera.
+
+###### Art. 35d Requisiti
+
+<sup>1</sup> Un sostituto di un pasto per il controllo del peso è conforme ai requisiti relativi alla composizione di cui all’allegato 10*a*.
+
+<sup>2</sup> I requisiti relativi alla composizione di cui all’allegato 10*a* si applicano alle derrate alimentari pronte per l’uso, commercializzate come tali o dopo una preparazione conforme alle istruzioni del fabbricante.
 
 # Capitolo 5: Alimenti per sportivi
 
@@ -581,7 +595,7 @@ Gli alimenti per sportivi possono contenere:
 - a. vitamine, sali minerali e altre sostanze di cui all’allegato 11 in base ai requisiti ivi stabiliti per i composti di cui all’allegato 12;
 - b.
   sostanze che:
-  - 1. sono ammesse ai sensi dell’ordinanza del DFI del 16 dicembre 2016[^26] sui nuovi tipi di derrate alimentari e il cui utilizzo negli alimenti per sportivi è previsto dalle condizioni di impiego,
+  - 1. sono ammesse ai sensi dell’ordinanza del DFI del 16 dicembre 2016[^28] sui nuovi tipi di derrate alimentari e il cui utilizzo negli alimenti per sportivi è previsto dalle condizioni di impiego,
   - 2. sono state autorizzate dall’USAV come nuove derrate alimentari e il cui utilizzo negli alimenti per sportivi è previsto dalle condizioni di impiego;
 - c. ulteriori alimenti, fatte salve le lettere a e b.
 
@@ -603,7 +617,7 @@ Su richiesta motivata l’USAV può:
 
 ###### Art. 40 Caratterizzazione
 
-<sup>1</sup> La denominazione specifica si basa sull’articolo 6 OID[^27].
+<sup>1</sup> La denominazione specifica si basa sull’articolo 6 OID[^29].
 
 <sup>2</sup> La caratterizzazione degli additivi è disciplinata dall’allegato 11, la denominazione di vitamine, sali minerali e altre sostanze dall’allegato 12.
 
@@ -611,12 +625,12 @@ Su richiesta motivata l’USAV può:
 
 L’aggiunta di colture batteriche vive deve essere indicata nell’elenco degli ingredienti e nella denominazione specifica come segue:
 
-- a. con la nomenclatura scientifica specifica secondo le prescrizioni dell’International Committee on Systematics of Prokaryotes[^28]; oppure
+- a. con la nomenclatura scientifica specifica secondo le prescrizioni dell’International Committee on Systematics of Prokaryotes[^30]; oppure
 - b. con l’indicazione «con batteri acidolattici».
 
 <sup>4</sup> La caratterizzazione deve fare riferimento al tenore di vitamine, sali minerali o altre sostanze al momento della consegna ai consumatori.
 
-<sup>5</sup> Le bevande con un’osmolarità compresa fra 260 e 300 mOsm/litro possono essere definite isotoniche mentre le bevande con un’osmolarità inferiore a 260 mOsm/litro possono essere definite ipotoniche.[^29]
+<sup>5</sup> Le bevande con un’osmolarità compresa fra 260 e 300 mOsm/litro possono essere definite isotoniche mentre le bevande con un’osmolarità inferiore a 260 mOsm/litro possono essere definite ipotoniche.[^31]
 
 # Capitolo 6: Adeguamento degli allegati
 
@@ -630,7 +644,7 @@ L’aggiunta di colture batteriche vive deve essere indicata nell’elenco degli
 
 ###### Art. 42 Abrogazione di un altro atto normativo
 
-L’ordinanza del DFI del 23 novembre 2005[^30] sugli alimenti speciali è abrogata.
+L’ordinanza del DFI del 23 novembre 2005[^32] sugli alimenti speciali è abrogata.
 
 ###### Art. 43 Disposizioni transitorie
 
@@ -642,7 +656,7 @@ L’ordinanza del DFI del 23 novembre 2005[^30] sugli alimenti speciali è abrog
 
 La presente ordinanza entra in vigore il 1° maggio 2017.
 
-# Disposizione transitoria della modifica del 27 maggio 2020[^31]
+# Disposizione transitoria della modifica del 27 maggio 2020[^33]
 
 Le derrate alimentari destinate alle persone con particolari esigenze nutrizionali che non risultano conformi alla modifica del 27 maggio 2020 della presente ordinanza possono essere ancora importate, fabbricate e caratterizzate secondo il diritto anteriore sino al 30 giugno 2022. Esse possono essere consegnate ai consumatori secondo il diritto anteriore fino a esaurimento delle scorte.
 
@@ -652,196 +666,197 @@ Allegato 1
 
 # Sostanze e composti
 
-| Sostanze | Composti | Categorie alimentari |  |  |  |
-|---|---|---|---|---|---|
-|  |  | Alimenti per lattanti e di proseguimento | Alimenti a base di cereali e altre pappe di complemento | Alimenti a fini medici speciali | Sostituto dell’intera razione alimentare giornaliera per il controllo del peso |
-| **Vitamine** |  |  |  |  |  |
-| Acido pantotenico | Dexpantenolo | x | x | x | x |
-|  | D-Pantotenato di calcio | x | x | x | x |
-|  | D-pantotenato di sodio | x | x | x | x |
-| Biotina | D-Biotina | x | x | x | x |
-| Folato | Acido folico o acido pteroil-monoglutammico | x | x | x | x |
-|  | L-metilfolato di calcio |  |  | x | x |
-| Niacina | Acido nicotinico | x | x | x | x |
-|  | Nicotinamide | x | x | x | x |
-| Riboflavina | Riboflavina | x | x | x | x |
-|  | Riboflavina-5'-fosfato di sodio | x | x | x | x |
-| Tiamina | Tiamina cloridrato | x | x | x | x |
-|  | Tiamina mononitrato | x | x | x | x |
-| Vitamina A | Acetato di retinile | x | x | x | x |
-|  | β-carotene |  | x | x | x |
-|  | Palmitato di retinile | x | x | x | x |
-|  | Retinolo | x | x | x | x |
-| Vitamina B<sub>6</sub> | Dipalmitato di piridossina |  | x | x | x |
-|  | Piridossina cloridrato | x | x | x | x |
-|  | Piridossina-5'-fosfato | x | x | x | x |
-| Vitamina B<sub>12</sub> | Cianocobalamina | x | x | x | x |
-|  | Idrossocobalamina | x | x | x | x |
-| Vitamina C | 6-palmitato di L-ascorbile | x | x | x | x |
-|  | Acido L-ascorbico | x | x | x | x |
-|  | L-ascorbato di calcio | x | x | x | x |
-|  | L-ascorbato di potassio | x | x | x | x |
-|  | L-ascorbato di sodio | x | x | x | x |
-| Vitamina D | Colecalciferolo | x | x | x | x |
-|  | Ergocalciferolo | x | x | x | x |
-| Vitamina E | D-α-tocoferil succinato |  |  | x | x |
-|  | D-α-tocoferilacetato | x | x | x | x |
-|  | D-α-tocoferolo | x | x | x | x |
-|  | DL-α-tocoferolo | x | x | x | x |
-|  | Succinato di D-α-tocoferolo polietilene glicole 1000 (TPGS) |  |  | x |  |
-|  | DL-α-tocoferilacetato | x | x | x | x |
-| Vitamina K | Fillochinone o fitomenadione | x | x | x | x |
-|  | Menachinone[^32] |  |  | x | x |
-| **Sali minerali** |  |  |  |  |  |
-| Boro | Acido borico |  |  | x | x |
-|  | Borato di sodio |  |  | x | x |
-| Calcio | Bisglicinato di calcio |  |  | x | x |
-|  | Calcio L-pidolato |  |  | x | x |
-|  | Carbonato di calcio | x | x | x | x |
-|  | Citrato di calcio o sali di calcio dell’acido citrico | x | x | x | x |
-|  | Citrato-malato di calcio |  |  | x | x |
-|  | Cloruro di calcio | x | x | x | x |
-|  | Glicerofosfato di calcio | x | x | x | x |
-|  | Gluconato di calcio | x | x | x | x |
-|  | Idrossido di calcio | x | x | x | x |
-|  | Lattato di calcio | x | x | x | x |
-|  | Oligosaccaridi di fosforil e calcio |  |  | x |  |
-|  | Malato di calcio |  |  | x | x |
-|  | Ortofosfato di calcio o sali di calcio dell’acido ortofosforico | x | x | x | x |
-|  | Ossido di calcio |  | x | x | x |
-|  | Solfato di calcio |  |  | x | x |
-| Cromo | Cloruro di cromo (III) e il suo esaidrato |  |  | x | x |
-|  | Picolinato di cromo |  |  | x | x |
-|  | Solfato di cromo (III) e il suo esaidrato |  |  | x | x |
-| Ferro | Bisglicinato ferroso | x | x | x | x |
-|  | Carbonato ferroso |  | x | x | x |
-|  | Citrato ferrico di ammonio | x | x | x | x |
-|  | Citrato ferroso | x | x | x | x |
-|  | Difosfato ferrico di sodio |  | x | x | x |
-|  | Difosfato ferrico o pirofosfato ferrico | x | x | x | x |
-|  | Ferro elementare (carbonile + elettrolitico + riduzione con idrogeno) |  | x | x | x |
-|  | Fosfato di ammonio ferroso |  |  | x | x |
-|  | Fumarato ferroso | x | x | x | x |
-|  | Gluconato ferroso | x | x | x | x |
-|  | Lattato ferroso | x | x | x | x |
-|  | L-pidolato ferroso |  |  | x | x |
-|  | Saccarato ferrico |  | x | x | x |
-|  | Sodio ferrico EDTA |  |  | x | x |
-|  | Solfato ferroso | x | x | x | x |
-| Fluoruro | Fluoruro di potassio |  |  | x | x |
-|  | Fluoruro di sodio |  |  | x | x |
-| Iodio | Iodato di potassio | x | x | x | x |
-|  | Iodato di sodio |  | x | x | x |
-|  | Ioduro di potassio | x | x | x | x |
-|  | Ioduro di sodio | x | x | x | x |
-| Magnesio | Acetato di magnesio |  |  | x | x |
-|  | Bisglicinato di magnesio |  |  | x | x |
-|  | Carbonato di magnesio | x | x | x | x |
-|  | Citrato di magnesio o sali di magnesio dell’acido citrico | x | x | x | x |
-|  | Citrato di potassio e magnesio |  |  | x | x |
-|  | Cloruro di magnesio | x | x | x | x |
-|  | Glicerofosfato di magnesio |  | x | x | x |
-|  | Gluconato di magnesio | x | x | x | x |
-|  | Idrossido di magnesio | x | x | x | x |
-|  | Lattato di magnesio |  | x | x | x |
-|  | Magnesio L-aspartato |  |  | x |  |
-|  | Magnesio L-pidolato |  |  | x | x |
-|  | Ortofosfato di magnesio o sali di magnesio dell’acido ortofosforico | x | x | x | x |
-|  | Ossido di magnesio | x | x | x | x |
-|  | Solfato di magnesio | x | x | x | x |
-| Manganese | Carbonato di manganese | x | x | x | x |
-|  | Citrato di manganese | x | x | x | x |
-|  | Cloruro di manganese | x | x | x | x |
-|  | Glicerofosfato di manganese |  | x | x | x |
-|  | Gluconato di manganese | x | x | x | x |
-|  | Solfato di manganese | x | x | x | x |
-| Molibdeno | Molibdato di ammonio |  |  | x | x |
-|  | Molibdato di sodio |  |  | x | x |
-| Potassio | Bicarbonato di potassio | x |  | x | x |
-|  | Carbonato di potassio | x |  | x | x |
-|  | Citrato di potassio | x | x | x | x |
-|  | Citrato di potassio e magnesio |  |  | x | x |
-|  | Cloruro di potassio | x | x | x | x |
-|  | Glicerofosfato di potassio |  | x | x | x |
-|  | Gluconato di potassio | x | x | x | x |
-|  | Idrossido di potassio | x |  | x | x |
-|  | Lattato di potassio | x | x | x | x |
-|  | Sali di potassio dell’acido ortofosforico | x |  | x | x |
-| Rame | Carbonato di rame | x | x | x | x |
-|  | Citrato di rame | x | x | x | x |
-|  | Complesso rame-lisina | x | x | x | x |
-|  | Gluconato di rame | x | x | x | x |
-|  | Solfato di rame | x | x | x | x |
-| Selenio | Idrogenoselenito di sodio |  |  | x | x |
-|  | Lievito arricchito in selenio[^33] |  |  | x | x |
-|  | Selenato di sodio | x |  | x | x |
-|  | Selenito di sodio | x |  | x | x |
-| Sodio | Bicarbonato di sodio | x |  | x | x |
-|  | Carbonato di sodio | x |  | x | x |
-|  | Citrato di sodio | x |  | x | x |
-|  | Cloruro di sodio | x |  | x | x |
-|  | Gluconato di sodio | x |  | x | x |
-|  | Idrossido di sodio | x |  | x | x |
-|  | Lattato di sodio | x |  | x | x |
-|  | Sali di sodio dell’acido orto fosforico | x |  | x | x |
-| Zinco | Acetato di zinco | x | x | x | x |
-|  | Bisglicinato di zinco |  |  | x | x |
-|  | Carbonato di zinco |  |  | x | x |
-|  | Citrato di zinco | x | x | x | x |
-|  | Cloruro di zinco | x | x | x | x |
-|  | Gluconato di zinco | x | x | x | x |
-|  | Lattato di zinco | x | x | x | x |
-|  | Ossido di zinco | x | x | x | x |
-|  | Solfato di zinco | x | x | x | x |
-| **Aminoacidi** |  |  |  |  |  |
-| Aminoacidi[^34] | Cistina[^35] | x e il suo cloridrato | x e il suo cloridrato | x | x |
-|  | Glicina |  |  | x |  |
-|  | L-acido aspartato |  |  | x |  |
-|  | L-acido glutammico |  |  | x | x |
-|  | L-alanina |  | - | x | x |
-|  | L-arginina | x e il suo cloridrato | x e il suo cloridrato | x | x |
-|  | L-arginina-L-aspartato |  |  | x |  |
-|  | L-cisteina | x e il suo cloridrato | x e il suo cloridrato | x | x |
-|  | L-citrullina |  |  | x |  |
-|  | L-fenilalanina | x | x | x | x |
-|  | L-glutammina |  |  | x | x |
-|  | L-isoleucina | x e il suo cloridrato | x e il suo cloridrato | x | x |
-|  | L-istidina | x e il suo cloridrato | x e il suo cloridrato | x | x |
-|  | L-leucina | x e il suo cloridrato | x e il suo cloridrato | x | x |
-|  | L-lisina | x e il suo cloridrato | x e il suo cloridrato | x | x |
-|  | L-lisina acetata |  |  | x | x |
-|  | L-lisina-L-aspartato |  |  | x |  |
-|  | L-lisina-L-glutammato |  |  | x |  |
-|  | L-metionina | x | x | x | x |
-|  | L-ornitina |  |  | x | x |
-|  | L-prolina |  |  | x |  |
-|  | L-serina |  |  | x |  |
-|  | L-tirosina | x | x | x | x |
-|  | L-treonina | x | x | x | x |
-|  | L-triptofano | x | x | x | x |
-|  | L-valina | x | x | x | x |
-|  | N-acetil-L-cisteina |  |  | x |  |
-|  | N-acetil-L-metionina |  |  | x nei prodotti destinati a persone a partire da 1 anno di età. |  |
-| **Altre sostanze, senza aminoacidi** |  |  |  |  |  |
-| Carnitina e taurina | L-carnitina | x | x | x | x |
-|  | L-carnitina-L-tartrato | x |  | x | x |
-|  | L-cloridrato di carnitina | x | x | x | x |
-|  | Taurina | x |  | x | x |
-| Colina e inositolo | Bitartrato di colina | x | x | x | x |
-|  | Citrato di colina | x | x | x | x |
-|  | Cloruro di colina | x | x | x | x |
-|  | Colina | x | x | x | x |
-|  | Inositolo | x | x | x | x |
-| Nucleotidi | Adenosina-5'-monofosfato (AMP) | x |  | x | x |
-|  | Citidina-5'-monofosfato (CMP) | x |  | x | x |
-|  | Guanosina-5'-monofosfato (GMP) | x |  | x | x |
-|  | Inosina-5'-monofosfato (IMP) | x |  | x | x |
-|  | Sali di sodio del CMP | x |  | x | x |
-|  | Sali di sodio del GMP | x |  | x | x |
-|  | Sali di sodio dell’IMP | x |  | x | x |
-|  | Sali di sodio dell’UMP | x |  | x | x |
-|  | Sali di sodio dell’AMP | x |  | x | x |
-|  | Uridina-5'-monofosfato (UMP) | x |  | x | x |
+| Sostanze | Composti | Categorie alimentari |  |  |  |  |
+|---|---|---|---|---|---|---|
+|  |  | Alimenti per lattanti e di proseguimento | Alimenti a base <br>di cereali e altre pappe di complemento | Alimenti a fini medici speciali | Sostituto dell’intera razione alimentare giornaliera per il controllo del peso | Sostituto di un pasto per il controllo del peso |
+| **Vitamine** |  |  |  |  |  |  |
+| Acido pantotenico | Dexpantenolo | x | x | x | x | x |
+|  | D-Pantotenato di calcio | x | x | x | x | x |
+|  | D-pantotenato di sodio | x | x | x | x | x |
+| Biotina | D-Biotina | x | x | x | x | x |
+| Folato | Acido folico o acido pteroil-monoglutammico | x | x | x | x | x |
+|  | L-metilfolato di calcio |  |  | x | x | x |
+| Niacina | Acido nicotinico | x | x | x | x | x |
+|  | Nicotinamide | x | x | x | x | x |
+| Riboflavina | Riboflavina | x | x | x | x | x |
+|  | Riboflavina-5’-fosfato di sodio | x | x | x | x | x |
+| Tiamina | Tiamina cloridrato | x | x | x | x | x |
+|  | Tiamina mononitrato | x | x | x | x | x |
+| Vitamina A | Acetato di retinile | x | x | x | x | x |
+|  | β-carotene |  | x | x | x | x |
+|  | Palmitato di retinile | x | x | x | x | x |
+|  | Retinolo | x | x | x | x | x |
+| Vitamina B<sub>6</sub> | Dipalmitato di piridossina |  | x | x | x | x |
+|  | Piridossina cloridrato | x | x | x | x | x |
+|  | Piridossina-5’-fosfato | x | x | x | x | x |
+| Vitamina B<sub>12</sub> | Cianocobalamina | x | x | x | x | x |
+|  | Idrossocobalamina | x | x | x | x | x |
+| Vitamina C | 6-palmitato di L-ascorbile | x | x | x | x | x |
+|  | Acido L-ascorbico | x | x | x | x | x |
+|  | L-ascorbato di calcio | x | x | x | x | x |
+|  | L-ascorbato di potassio | x | x | x | x | x |
+|  | L-ascorbato di sodio | x | x | x | x | x |
+| Vitamina D | Colecalciferolo | x | x | x | x | x |
+|  | Ergocalciferolo | x | x | x | x | x |
+| Vitamina E | D-α-tocoferil succinato |  |  | x | x | x |
+|  | D-α-tocoferilacetato | x | x | x | x | x |
+|  | D-α-tocoferolo | x | x | x | x | x |
+|  | DL-α-tocoferolo | x | x | x | x | x |
+|  | Succinato di D-α-tocoferolo polietilene glicole 1000 (TPGS) |  |  | x |  |  |
+|  | DL-α-tocoferilacetato | x | x | x | x | x |
+| Vitamina K | Fillochinone o fitomenadione | x | x | x | x | x |
+|  | Menachinone[^34] |  |  | x | x | x |
+| **Sali minerali** |  |  |  |  |  |  |
+| Boro | Acido borico |  |  | x | x | x |
+|  | Borato di sodio |  |  | x | x | x |
+| Calcio | Bisglicinato di calcio |  |  | x | x | x |
+|  | Calcio L-pidolato |  |  | x | x | x |
+|  | Carbonato di calcio | x | x | x | x | x |
+|  | Citrato di calcio o sali di calcio dell’acido citrico | x | x | x | x | x |
+|  | Citrato-malato di calcio |  |  | x | x | x |
+|  | Cloruro di calcio | x | x | x | x | x |
+|  | Glicerofosfato di calcio | x | x | x | x | x |
+|  | Gluconato di calcio | x | x | x | x | x |
+|  | Idrossido di calcio | x | x | x | x | x |
+|  | Lattato di calcio | x | x | x | x | x |
+|  | Oligosaccaridi di fosforil e calcio |  |  | x |  | x |
+|  | Malato di calcio |  |  | x | x | x |
+|  | Ortofosfato di calcio o sali di calcio dell’acido ortofosforico | x | x | x | x | x |
+|  | Ossido di calcio |  | x | x | x | x |
+|  | Solfato di calcio |  |  | x | x | x |
+| Cromo | Cloruro di cromo (III) e il suo esaidrato |  |  | x | x | x |
+|  | Cromo (III) lattato triidrato |  |  |  |  | x |
+|  | Picolinato di cromo |  |  | x | x | x |
+|  | Solfato di cromo (III) e il suo esaidrato |  |  | x | x | x |
+| Ferro | Bisglicinato ferroso | x | x | x | x | x |
+|  | Carbonato ferroso |  | x | x | x | x |
+|  | Citrato ferrico di ammonio | x | x | x | x | x |
+|  | Citrato ferroso | x | x | x | x | x |
+|  | Difosfato ferrico di sodio |  | x | x | x | x |
+|  | Difosfato ferrico o pirofosfato ferrico | x | x | x | x | x |
+|  | Ferro elementare (carbonile + elettrolitico + riduzione con idrogeno) |  | x | x | x | x |
+|  | Fosfato di ammonio ferroso (II) |  |  | x | x | x |
+|  | Fumarato ferroso | x | x | x | x | x |
+|  | Gluconato ferroso | x | x | x | x | x |
+|  | Lattato ferroso | x | x | x | x | x |
+|  | L-pidolato ferroso |  |  | x | x | x |
+|  | Saccarato ferrico |  | x | x | x | x |
+|  | Sodio ferrico EDTA |  |  | x | x | x |
+|  | Solfato ferroso | x | x | x | x | x |
+| Fluoruro | Fluoruro di potassio |  |  | x | x | x |
+|  | Fluoruro di sodio |  |  | x | x | x |
+| Iodio | Iodato di potassio | x | x | x | x | x |
+|  | Iodato di sodio |  | x | x | x | x |
+|  | Ioduro di potassio | x | x | x | x | x |
+|  | Ioduro di sodio | x | x | x | x | x |
+| Magnesio | Acetato di magnesio |  |  | x | x | x |
+|  | Bisglicinato di magnesio |  |  | x | x | x |
+|  | Carbonato di magnesio | x | x | x | x | x |
+|  | Citrato di magnesio o sali di magnesio dell’acido citrico | x | x | x | x | x |
+|  | Citrato di potassio e magnesio |  |  | x | x | x |
+|  | Cloruro di magnesio | x | x | x | x | x |
+|  | Glicerofosfato di magnesio |  | x | x | x | x |
+|  | Gluconato di magnesio | x | x | x | x | x |
+|  | Idrossido di magnesio | x | x | x | x | x |
+|  | Lattato di magnesio |  | x | x | x | x |
+|  | Magnesio L-aspartato |  |  | x |  |  |
+|  | Magnesio L-pidolato |  |  | x | x | x |
+|  | Ortofosfato di magnesio o sali di magnesio dell’acido ortofosforico | x | x | x | x | x |
+|  | Ossido di magnesio | x | x | x | x | x |
+|  | Solfato di magnesio | x | x | x | x | x |
+| Manganese | Carbonato di manganese | x | x | x | x | x |
+|  | Citrato di manganese | x | x | x | x | x |
+|  | Cloruro di manganese | x | x | x | x | x |
+|  | Glicerofosfato di manganese |  | x | x | x | x |
+|  | Gluconato di manganese | x | x | x | x | x |
+|  | Solfato di manganese | x | x | x | x | x |
+| Molibdeno | Molibdato di ammonio |  |  | x | x | x |
+|  | Molibdato di sodio |  |  | x | x | x |
+| Potassio | Bicarbonato di potassio | x |  | x | x | x |
+|  | Carbonato di potassio | x |  | x | x | x |
+|  | Citrato di potassio | x | x | x | x | x |
+|  | Citrato di potassio e magnesio |  |  | x | x | x |
+|  | Cloruro di potassio | x | x | x | x | x |
+|  | Glicerofosfato di potassio |  | x | x | x | x |
+|  | Gluconato di potassio | x | x | x | x | x |
+|  | Idrossido di potassio | x |  | x | x | x |
+|  | Lattato di potassio | x | x | x | x | x |
+|  | Sali di potassio dell’acido ortofosforico | x |  | x | x | x |
+| Rame | Carbonato di rame | x | x | x | x | x |
+|  | Citrato di rame | x | x | x | x | x |
+|  | Complesso rame-lisina | x | x | x | x | x |
+|  | Gluconato di rame | x | x | x | x | x |
+|  | Solfato di rame | x | x | x | x | x |
+| Selenio | Idrogenoselenito di sodio |  |  | x | x | x |
+|  | Lievito arricchito in selenio[^35] |  |  | x | x | x |
+|  | Selenato di sodio | x |  | x | x | x |
+|  | Selenito di sodio | x |  | x | x | x |
+| Sodio | Bicarbonato di sodio | x |  | x | x | x |
+|  | Carbonato di sodio | x |  | x | x | x |
+|  | Citrato di sodio | x |  | x | x | x |
+|  | Cloruro di sodio | x |  | x | x | x |
+|  | Gluconato di sodio | x |  | x | x | x |
+|  | Idrossido di sodio | x |  | x | x | x |
+|  | Lattato di sodio | x |  | x | x | x |
+|  | Sali di sodio dell’acido orto fosforico | x |  | x | x | x |
+| Zinco | Acetato di zinco | x | x | x | x | x |
+|  | Bisglicinato di zinco |  |  | x | x | x |
+|  | Carbonato di zinco |  |  | x | x | x |
+|  | Citrato di zinco | x | x | x | x | x |
+|  | Cloruro di zinco | x | x | x | x | x |
+|  | Gluconato di zinco | x | x | x | x | x |
+|  | Lattato di zinco | x | x | x | x | x |
+|  | Ossido di zinco | x | x | x | x | x |
+|  | Solfato di zinco | x | x | x | x | x |
+| **Aminoacidi** |  |  |  |  |  |  |
+| Aminoacidi[^36] | Cistina[^37] | x e il suo cloridrato | x e il suo cloridrato | x | x | x |
+|  | Glicina |  |  | x |  |  |
+|  | L-acido aspartato |  |  | x |  |  |
+|  | L-acido glutammico |  |  | x | x | x |
+|  | L-alanina |  | - | x | x | x |
+|  | L-arginina | x e il suo cloridrato | x e il suo cloridrato | x | x | x |
+|  | L-arginina-L-aspartato |  |  | x |  |  |
+|  | L-cisteina | x e il suo cloridrato | x e il suo cloridrato | x | x | x |
+|  | L-citrullina |  |  | x |  |  |
+|  | L-fenilalanina | x | x | x | x | x |
+|  | L-glutammina |  |  | x | x | x |
+|  | L-isoleucina | x e il suo cloridrato | x e il suo cloridrato | x | x | x |
+|  | L-istidina | x e il suo cloridrato | x e il suo cloridrato | x | x | x |
+|  | L-leucina | x e il suo cloridrato | x e il suo cloridrato | x | x | x |
+|  | L-lisina | x e il suo cloridrato | x e il suo cloridrato | x | x | x |
+|  | L-lisina acetata |  |  | x | x | x |
+|  | L-lisina-L-aspartato |  |  | x |  |  |
+|  | L-lisina-L-glutammato |  |  | x |  |  |
+|  | L-metionina | x | x | x | x | x |
+|  | L-ornitina |  |  | x | x | x |
+|  | L-prolina |  |  | x |  |  |
+|  | L-serina |  |  | x |  |  |
+|  | L-tirosina | x | x | x | x | x |
+|  | L-treonina | x | x | x | x | x |
+|  | L-triptofano | x | x | x | x | x |
+|  | L-valina | x | x | x | x | x |
+|  | N-acetil-L-cisteina |  |  | x |  |  |
+|  | N-acetil-L-metionina |  |  | x nei prodotti destinati a persone a partire da 1 anno di età. |  |  |
+| **Altre sostanze, senza aminoacidi** |  |  |  |  |  |  |
+| Carnitina e taurina | L-carnitina | x | x | x | x | x |
+|  | L-carnitina-L-tartrato | x |  | x | x | x |
+|  | L-cloridrato di carnitina | x | x | x | x | x |
+|  | Taurina | x |  | x | x | x |
+| Colina e inositolo | Bitartrato di colina | x | x | x | x | x |
+|  | Citrato di colina | x | x | x | x | x |
+|  | Cloruro di colina | x | x | x | x | x |
+|  | Colina | x | x | x | x | x |
+|  | Inositolo | x | x | x | x | x |
+| Nucleotidi | Adenosina-5’-monofosfato (AMP) | x |  | x | x | x |
+|  | Citidina-5’-monofosfato (CMP) | x |  | x | x | x |
+|  | Guanosina-5’-monofosfato (GMP) | x |  | x | x | x |
+|  | Inosina-5’-monofosfato (IMP) | x |  | x | x | x |
+|  | Sali di sodio del CMP | x |  | x | x | x |
+|  | Sali di sodio del GMP | x |  | x | x | x |
+|  | Sali di sodio dell’IMP | x |  | x | x | x |
+|  | Sali di sodio dell’UMP | x |  | x | x | x |
+|  | Sali di sodio dell’AMP | x |  | x | x | x |
+|  | Uridina-5’-monofosfato (UMP) | x |  | x | x | x |
 
 Allegato 2
 
@@ -1032,7 +1047,7 @@ Se all’alimento per lattanti è aggiunta taurina, il suo tenore non deve super
 | Cloruro (mg) | 14,3 | 38,2 | 60 | 160 |
 | Ferro (mg) | 0,07 | 0,31 | 0,3 | 1,3 |
 | Fluoruri (µg) | – | 24 | – | 100 |
-| Fosforo (mg)[^36] | 6 | 21,5 | 25 | 90 |
+| Fosforo (mg)[^38] | 6 | 21,5 | 25 | 90 |
 | Iodio (µg) | 3,6 | 6,9 | 15 | 29 |
 | Magnesio (mg) | 1,2 | 3,6 | 5 | 15 |
 | Manganese (µg) | 0,24 | 24 | 1 | 100 |
@@ -1051,7 +1066,7 @@ Se all’alimento per lattanti è aggiunta taurina, il suo tenore non deve super
 |---|---|---|---|---|
 |  | Almeno | Al massimo | Almeno | Al massimo |
 | Ferro (mg) | 0,11 | 0,48 | 0,45 | 2 |
-| Fosforo (mg)[^37] Zinco (mg) | 7,2 0,18 | 24 0,3 | 30 0,75 | 100 1,25 |
+| Fosforo (mg)[^39] Zinco (mg) | 7,2 0,18 | 24 0,3 | 30 0,75 | 100 1,25 |
 
 - Il rapporto molare tra calcio e fosforo disponibile non deve essere inferiore a 1 o superiore a 2. La quantità di fosforo disponibile negli alimenti per lattanti a base di isolati proteici della soia costituisce il 70 per cento del fosforo totale.
 
@@ -1062,23 +1077,23 @@ Se all’alimento per lattanti è aggiunta taurina, il suo tenore non deve super
 |  | Almeno | Al massimo | Almeno | Al massimo |
 | Acido pantotenico (mg) | 0,10 | 0,48 | 0,4 | 2 |
 | Biotina (µg) | 0,24 | 1,8 | 1 | 7,5 |
-| Folato (µg-EFA)[^38] | 3,6 | 11,4 | 15 | 47,6 |
-| Niacina (mg)[^39] | 0,10 | 0,36 | 0,4 | 1,5 |
+| Folato (µg-EFA)[^40] | 3,6 | 11,4 | 15 | 47,6 |
+| Niacina (mg)[^41] | 0,10 | 0,36 | 0,4 | 1,5 |
 | Vitamina C (mg) | 0,96 | 7,2 | 4 | 30 |
-| Vitamina A (µg-ER)[^40] | 16,7 | 27,2 | 70 | 114 |
+| Vitamina A (µg-ER)[^42] | 16,7 | 27,2 | 70 | 114 |
 | Vitamina B<sub>1</sub> (thiamine) (µg) | 9,60 | 72 | 40 | 300 |
 | Vitamina B<sub>2</sub> (riboflavine) (µg) | 14,30 | 95,6 | 60 | 400 |
 | Vitamina B<sub>6</sub> (µg) | 4,8 | 41,8 | 20 | 175 |
 | Vitamina B<sub>12</sub> (µg) | 0,02 | 0,12 | 0,1 | 0,5 |
-| Vitamina D (µg)[^41] | 0,48 | 0,6 | 2 | 2.5 |
-| Vitamina E (mg-α-ET)[^42] | 0,14 | 1,2 | 0,6 | 5 |
+| Vitamina D (µg)[^43] | 0,48 | 0,6 | 2 | 2.5 |
+| Vitamina E (mg-α-ET)[^44] | 0,14 | 1,2 | 0,6 | 5 |
 | Vitamina K (µg) | 0,24 | 6 | 1 | 25 |
 
 ## 12 Nucleotidi
 
 - Possono essere impiegati i seguenti nucleotidi:
 
-| Nucleotidi | Valore massimo<sup>[^43]</sup> | Valore massimo<sup>[^44]</sup> |
+| Nucleotidi | Valore massimo<sup>[^45]</sup> | Valore massimo<sup>[^46]</sup> |
 |---|---|---|
 |  | (mg/100 kJ) | (mg/100 kcal) |
 | Adenosina-5’ monofosfato | 0,36 | 1,50 |
@@ -1234,7 +1249,7 @@ Allegato 3
 | Cloruro (mg) | 14,3 | 38,2 | 60 | 160 |
 | Ferro (mg) | 0,14 | 0,48 | 0,6 | 2 |
 | Fluoruri (µg) | – | 24 | – | 100 |
-| Fosforo (mg)[^45] | 6 | 21,5 | 25 | 90 |
+| Fosforo (mg)[^47] | 6 | 21,5 | 25 | 90 |
 | Iodio (µg) | 3,6 | 6,9 | 15 | 29 |
 | Magnesio (mg) | 1,2 | 3,6 | 5 | 15 |
 | Manganese (µg) | 0,24 | 24 | 1 | 100 |
@@ -1253,7 +1268,7 @@ Allegato 3
 |---|---|---|---|---|
 |  | Almeno | Al massimo | Almeno | Al massimo |
 | Ferro (mg) | 0,22 | 0,6 | 0,9 | 2,5 |
-| Fosforo (mg)[^46] Zinco (mg) | 7,2 0,18 | 24 0,3 | 30 0,75 | 100 1,25 |
+| Fosforo (mg)[^48] Zinco (mg) | 7,2 0,18 | 24 0,3 | 30 0,75 | 100 1,25 |
 
 - Il rapporto molare tra calcio e fosforo disponibile non deve essere inferiore a 1 o superiore a 2. La quantità di fosforo disponibile negli alimenti per lattanti a base di isolati proteici della soia costituisce il 70 per cento del fosforo totale.
 
@@ -1264,23 +1279,23 @@ Allegato 3
 |  | Almeno | Al massimo | Almeno | Al massimo |
 | Acido pantotenico (mg) | 0,1 | 0,48 | 0,4 | 2 |
 | Biotina (µg) | 0,24 | 1,8 | 1 | 7,5 |
-| Folato (µg-DFE)[^47] | 3,6 | 11,4 | 15 | 47,6 |
-| Niacina (mg)[^48] | 0,1 | 0,36 | 0,4 | 1,5 |
-| Vitamina A (µg-RE)[^49] | 16,7 | 27,2 | 70 | 114 |
+| Folato (µg-DFE)[^49] | 3,6 | 11,4 | 15 | 47,6 |
+| Niacina (mg)[^50] | 0,1 | 0,36 | 0,4 | 1,5 |
+| Vitamina A (µg-RE)[^51] | 16,7 | 27,2 | 70 | 114 |
 | Vitamina B<sub>1</sub> (tiamina) (µg) | 9,6 | 72 | 40 | 300 |
 | Vitamina B<sub>2</sub> (riboflavina) (µg) | 14,3 | 95,6 | 60 | 400 |
 | Vitamina B<sub>6</sub> (µg) | 4,8 | 41,8 | 20 | 175 |
 | Vitamina B<sub>12</sub> (µg) | 0,02 | 0,12 | 0,1 | 0,5 |
 | Vitamina C (mg) | 0,96 | 7,2 | 4 | 30 |
-| Vitamina D (µg)[^50] | 0,48 | 0,72 | 2 | 3 |
-| Vitamina E (mg-α-TE)[^51] | 0,14 | 1,2 | 0,6 | 5 |
+| Vitamina D (µg)[^52] | 0,48 | 0,72 | 2 | 3 |
+| Vitamina E (mg-α-TE)[^53] | 0,14 | 1,2 | 0,6 | 5 |
 | Vitamina K (µg) | 0,24 | 6 | 1 | 25 |
 
 ## 10 Nucleotidi
 
 - Possono essere impiegati i seguenti nucleotidi:
 
-| Nucleotidi | Valore massimo<sup>[^52]</sup> | Valore massimo<sup>[^53]</sup> |
+| Nucleotidi | Valore massimo<sup>[^54]</sup> | Valore massimo<sup>[^55]</sup> |
 |---|---|---|
 |  | (mg/100 kJ) | (mg/100 kcal) |
 | Adenosina-5’ monofosfato | 0,36 | 1,50 |
@@ -1303,7 +1318,7 @@ Allegato 4
 | Calcio | (mg) | 550 | 400 |
 | Cloruro | (mg) | 500 | – |
 | Ferro | (mg) | 8 | 6 |
-| Folato | (μg-DFE)[^54] | 125 | 100 |
+| Folato | (μg-DFE)[^56] | 125 | 100 |
 | Fosforo | (mg) | 550 | – |
 | Iodio | (μg) | 80 | 70 |
 | Magnesio | (mg) | 80 | – |
@@ -1313,14 +1328,14 @@ Allegato 4
 | Rame | (mg) | 0,5 | 0,4 |
 | Selenio | (μg) | 20 | 10 |
 | Sodio | (mg) | 400 | – |
-| Vitamina A | (μg-ER)[^55] | 400 | 400 |
+| Vitamina A | (μg-ER)[^57] | 400 | 400 |
 | Vitamina B<sub><sub>1</sub></sub> (tiamina) | (mg) | 0,5 | 0,5 |
 | Vitamina B<sub><sub>2</sub></sub> (riboflavina) | (mg) | 0,7 | 0,8 |
 | Vitamina B<sub><sub>12</sub></sub> | (μg) | 0,8 | 0,7 |
 | Vitamina B<sub><sub>6</sub></sub> | (mg) | 0,7 | 0,7 |
 | Vitamina C | (mg) | 45 | 25 |
 | Vitamina D | (μg) | 7 | 10 |
-| Vitamina E | (mg-α-ET)[^56] | 5 | – |
+| Vitamina E | (mg-α-ET)[^58] | 5 | – |
 | Vitamina K | (μg) | 12 | – |
 | Zinco | (mg) | 5 | 4 |
 
@@ -1390,8 +1405,8 @@ Allegato 5
 | Vitamine | per 100 kJ | per 100 kcal |  |  |
 |---|---|---|---|---|
 |  | min. | max. | min. | max. |
-| Vitamina A (µg-ER)[^57] | 14 | 43 | 60 | 180 |
-| Vitamina D (µg)[^58] | 0,25 | 0,75 | 1 | 3 |
+| Vitamina A (µg-ER)[^59] | 14 | 43 | 60 | 180 |
+| Vitamina D (µg)[^60] | 0,25 | 0,75 | 1 | 3 |
 
 - 6.3 I valori massimi riportati si applicano anche quando le vitamine A o D sono aggiunte ad altri alimenti a base di cereali.
 
@@ -1450,7 +1465,7 @@ Allegato 6
 ## 5 Vitamine
 
 - 5.1 Vitamina C Nel succo di frutta, nel nettare di frutta e nel succo di verdura il tenore di vitamina C del prodotto finito non deve essere inferiore a 6 mg/100 kJ (25 mg/100 kcal) oppure a 25 mg/100 g.
-- 5.2 Vitamina A Nel succo di verdura il tenore di vitamina A del prodotto finito non deve essere inferiore a 25 µg ER/100 kJ (100 µg ER/100 kcal)[^59]. La vitamina A non può essere aggiunta ad altre pappe di complemento.
+- 5.2 Vitamina A Nel succo di verdura il tenore di vitamina A del prodotto finito non deve essere inferiore a 25 µg ER/100 kJ (100 µg ER/100 kcal)[^61]. La vitamina A non può essere aggiunta ad altre pappe di complemento.
 - 5.3 Vitamina D La vitamina D non può essere aggiunta a pappe di complemento.
 
 Allegato 7
@@ -1466,7 +1481,7 @@ Allegato 7
 | Acido folico (µg) | 50 |
 | Acido pantotenico (mg) | 1,5 |
 | Biotina (µg) | 10 |
-| Calcio (mg) | 80/180<sup>[5]</sup>[^60]/100[^61] |
+| Calcio (mg) | 80/180<sup>[5]</sup>[^62]/100[^63] |
 | Ferro (mg) | 3 |
 | Iodio (µg) | 35 |
 | Magnesio (mg) | 40 |
@@ -1474,13 +1489,13 @@ Allegato 7
 | Niacina (mg EN) | 4,5 |
 | Potassio (mg) | 160 |
 | Rame (µg) | 40 |
-| Vitamina A (µg ER) | 180[^62] |
-| Vitamina B<sub>1</sub> (Tiamina) (mg) | 0,25/0,5[^63] |
+| Vitamina A (µg ER) | 180[^64] |
+| Vitamina B<sub>1</sub> (Tiamina) (mg) | 0,25/0,5[^65] |
 | Vitamina B<sub>2</sub> (Riboflavina) (mg) | 0,4 |
 | Vitamina B<sub>6</sub> (mg) | 0,35 |
 | Vitamina B<sub>12</sub> (µg) | 0,35 |
-| Vitamina C (mg) | 12,5/25[^64]/125[^65] |
-| Vitamina D (µg) | 3[^66] |
+| Vitamina C (mg) | 12,5/25[^66]/125[^67] |
+| Vitamina D (µg) | 3[^68] |
 | Vitamina E (mg α-ET) | 3 |
 | Zinco (mg) | 2 |
 
@@ -1504,7 +1519,7 @@ Allegato 8
 - – Aldrin e dieldrin, espressi in dieldrin
 - – Endrin
 
-## Elenco B[^67]: Tenori massimi
+## Elenco B[^69]: Tenori massimi
 
 | Denominazione chimica | Tenori massimi di residui (mg/kg) |
 |---|---|
@@ -1525,7 +1540,7 @@ Allegato 9
 Le specificazioni riguardano i prodotti pronti per il consumo, commercializzati in quanto tali o ricostituiti secondo le istruzioni del fabbricante.
 
 - 1.1 I prodotti di cui all’articolo 24 capoverso 1 lettera a, destinati specificatamente ai lattanti, contengono le vitamine e i sali minerali elencati nelle tabelle di cui ai numeri 2.1 e 2.2.
-- I prodotti destinati ai lattanti prematuri devono presentare tenori di vitamine, sali minerali e altri micronutrienti essenziali conformemente alle raccomandazioni del comitato di nutrizione dellʼEuropean Society for Paediatric Gastroenterology, Hepatology, and Nutrition[^68].
+- I prodotti destinati ai lattanti prematuri devono presentare tenori di vitamine, sali minerali e altri micronutrienti essenziali conformemente alle raccomandazioni del comitato di nutrizione dellʼEuropean Society for Paediatric Gastroenterology, Hepatology, and Nutrition[^70].
 - 1.2 I prodotti di cui all’articolo 24 capoverso 1 lettera b, destinati specificatamente ai lattanti, contengono le vitamine e i sali minerali elencati nelle tabelle 2.1 e 2.2; sono fatte salve modifiche di una o più sostanze, sempre che siano rese necessarie dalla destinazione specifica del prodotto.
 - 1.3 Le vitamine e i sali minerali contenuti nei prodotti di cui all’articolo 24 capoverso 1 lettera c, destinati specificatamente ai lattanti, non devono superare i valori massimi indicati nelle tabelle 2.1 e 2.2; sono fatte salve le modifiche di una o più sostanze, sempre che siano rese necessarie dalla destinazione specifica del prodotto.
 - 1.4 A condizione che siano rispettati i requisiti dettati dalla destinazione specifica, gli alimenti a fini medici speciali, destinati specificatamente ai lattanti, devono essere conformi alle disposizioni relative ad altre sostanze applicabili agli alimenti per lattanti o agli alimenti di proseguimento.
@@ -1542,16 +1557,16 @@ Le specificazioni riguardano i prodotti pronti per il consumo, commercializzati 
 |  | Minimo | Massimo |  | Minimo | Massimo |
 | Acido pantotenico (mg) | 0,1 | 0,48 |  | 0,4 | 2 |
 | Biotina (µg) | 0,24 | 4,8 |  | 1 | 20 |
-| Folato (µg-DFE)[^69] | 3,6 | 11,4 |  | 15 | 47,6 |
-| Niacina (mg)[^70] | 0,1 | 0,72 |  | 0,4 | 3 |
-| Vitamina A (µg-ER)[^71] | 16,7 | 43 |  | 70 | 180 |
+| Folato (µg-DFE)[^71] | 3,6 | 11,4 |  | 15 | 47,6 |
+| Niacina (mg)[^72] | 0,1 | 0,72 |  | 0,4 | 3 |
+| Vitamina A (µg-ER)[^73] | 16,7 | 43 |  | 70 | 180 |
 | Vitamina B<sub>1</sub> (tiamina) (µg) | 9,6 | 72 |  | 40 | 300 |
 | Vitamina B<sub>2</sub> (riboflavina) (µg) | 14,3 | 107 |  | 60 | 450 |
 | Vitamina B<sub>6</sub> (µg) | 4,8 | 72 |  | 20 | 300 |
 | Vitamina B<sub>12</sub> (µg) | 0,02 | 0,12 |  | 0,1 | 0,5 |
 | Vitamina C (mg) | 0,96 | 7,2 |  | 4 | 30 |
-| Vitamina D (µg)[^72] | 0,48 | 0,72 |  | 2 | 3 |
-| Vitamina E (mg α-ET)[^73] | 0,14 | 1,2 |  | 0,6 | 5 |
+| Vitamina D (µg)[^74] | 0,48 | 0,72 |  | 2 | 3 |
+| Vitamina E (mg α-ET)[^75] | 0,14 | 1,2 |  | 0,6 | 5 |
 | Vitamina K (µg) | 0,24 | 6 |  | 1 | 25 |
 
 ### 2.2 Minerali
@@ -1559,12 +1574,12 @@ Le specificazioni riguardano i prodotti pronti per il consumo, commercializzati 
 | Sali minerali | per 100 kJ |  |  | per 100 kcal |  |
 |---|---|---|---|---|---|
 |  | Minimo | Massimo |  | Minimo | Massimo |
-| Calcio (mg)[^74] | 12 | 60 |  | 50 | 250 |
+| Calcio (mg)[^76] | 12 | 60 |  | 50 | 250 |
 | Cloruro (mg) | 14,3 | 38,2 |  | 60 | 160 |
 | Cromo (µg) | – | 2,4 |  | – | 10 |
 | Ferro (mg) | 0,07 | 0,6 |  | 0,3 | 2,5 |
 | Fluoruro (µg) | – | 47,8 |  | – | 200 |
-| Fosforo (mg)[^75] | 6 | 24 |  | 25 | 100 |
+| Fosforo (mg)[^77] | 6 | 24 |  | 25 | 100 |
 | Iodio (µg) | 3,6 | 8,4 |  | 15 | 35 |
 | Magnesio (mg) | 1,2 | 3,6 |  | 5 | 15 |
 | Manganese (µg) | 0,24 | 24 |  | 1 | 100 |
@@ -1584,16 +1599,16 @@ Le specificazioni riguardano i prodotti pronti per il consumo, commercializzati 
 |  | Minimo | Massimo |  | Minimo | Massimo |
 | Acido pantotenico (mg) | 0,035 | 0,35 |  | 0,15 | 1,5 |
 | Biotina (µg) | 0,18 | 1,8 |  | 0,75 | 7,5 |
-| Folato (µg-DFE)[^76] | 2,5 | 12,5 |  | 10 | 50 |
-| Niacina (mg EN)[^77] | 0,22 | 0,75 |  | 0,9 | 3 |
-| Vitamina A (µg ER)[^78] | 8,4 | 43 |  | 35 | 180 |
+| Folato (µg-DFE)[^78] | 2,5 | 12,5 |  | 10 | 50 |
+| Niacina (mg EN)[^79] | 0,22 | 0,75 |  | 0,9 | 3 |
+| Vitamina A (µg ER)[^80] | 8,4 | 43 |  | 35 | 180 |
 | Vitamina B<sub>1</sub> (Tiamina) (mg) | 0,015 | 0,12 |  | 0,06 | 0,5 |
 | Vitamina B<sub>2</sub> (Riboflavina) (mg) | 0,02 | 0,12 |  | 0,08 | 0,5 |
 | Vitamina B<sub>6</sub> (mg) | 0,02 | 0,12 |  | 0,08 | 0,5 |
 | Vitamina B<sub>12</sub> (µg) | 0,017 | 0,17 |  | 0,07 | 0,7 |
 | Vitamina C (mg) | 0,54 | 5,25 |  | 2,25 | 22 |
-| Vitamina D (µg)[^79] | 0,12 | 0,65/0,75[^80] |  | 0,5 | 2,5/3[^81] |
-| Vitamina E (mg α-ET)[^82] | 0,5/g di acidi grassi polinsaturi espressi in acido linoleico, ma in nessun caso meno di 0,1 mg per 100 kJ disponibili | 0,75 |  | 0,5/g di acidi grassi polinsaturi espressi in acido linoleico, ma in nessun caso meno di 0,5 mg per 100 kcal disponibili | 3 |
+| Vitamina D (µg)[^81] | 0,12 | 0,65/0,75[^82] |  | 0,5 | 2,5/3[^83] |
+| Vitamina E (mg α-ET)[^84] | 0,5/g di acidi grassi polinsaturi espressi in acido linoleico, ma in nessun caso meno di 0,1 mg per 100 kJ disponibili | 0,75 |  | 0,5/g di acidi grassi polinsaturi espressi in acido linoleico, ma in nessun caso meno di 0,5 mg per 100 kcal disponibili | 3 |
 | Vitamina K (µg) | 0,85 | 5 |  | 3,5 | 20 |
 
 ### 3.2 Minerali
@@ -1601,7 +1616,7 @@ Le specificazioni riguardano i prodotti pronti per il consumo, commercializzati 
 | Sali minerali | per 100 kJ |  |  | per 100 kcal |  |
 |---|---|---|---|---|---|
 |  | Minimo | Massimo |  | Minimo | Massimo |
-| Calcio (mg) | 8,4/12[^83] | 42/60[^84] | 35/50[^85] | 175/250[^86] |  |
+| Calcio (mg) | 8,4/12[^85] | 42/60[^86] | 35/50[^87] | 175/250[^88] |  |
 | Cloruro (mg) | 7,2 | 42 |  | 30 | 175 |
 | Cromo (µg) | 0,3 | 3,6 |  | 1,25 | 15 |
 | Ferro (mg) | 0,12 | 0,5 |  | 0,5 | 2,0 |
@@ -1619,7 +1634,7 @@ Le specificazioni riguardano i prodotti pronti per il consumo, commercializzati 
 
 Allegato 10
 
-(art. 34 cpv. 1 e 2 nonché 35*a* cpv. 1)
+(art. 34 nonché 35*a* cpv. 1)
 
 # Requisiti della composizione dei sostituti dell’intera razione alimentare giornaliera per il controllo del peso
 
@@ -1634,7 +1649,7 @@ Il valore energetico dei prodotti sostitutivi dell’intera razione alimentare g
 - 2.1 L’apporto di proteine dei sostituti dell’intera razione alimentare giornaliera per il controllo del peso non deve essere inferiore a 75 g né superiore a 105 g per razione giornaliera intera.
 - 2.2 Ai fini del numero 2.1, per «proteine» si intendono le proteine il cui punteggio degli aminoacidi corretto per la digeribilità proteica corrisponde a 1.0 rispetto alle proteine di riferimento di cui alla tabella sottostante:
 
-| Fabbisogno di aminoacidi[^87] | in g/100 g di proteina |
+| Fabbisogno di aminoacidi[^89] | in g/100 g di proteina |
 |---|---|
 | Cisteina + metionina | 2,2 |
 | Fenilalanina + tirosina | 3,8 |
@@ -1671,18 +1686,18 @@ I sostituti dell’intera razione alimentare giornaliera per il controllo del pe
 
 | Sostanza | Unità | Quantità |
 |---|---|---|
-| Folato | (µg-EFA[^88]) | 330 |
+| Folato | (µg-EFA[^90]) | 330 |
 | Acido pantotenico | (mg) | 5 |
 | Biotina | (μg) | 40 |
-| Niacina | (mg EN[^89]) | 17 |
-| Vitamina A | (μg ER[^90]) | 700 |
+| Niacina | (mg EN[^91]) | 17 |
+| Vitamina A | (μg ER[^92]) | 700 |
 | Vitamina B<sub>1</sub>(tiamina) | (mg) | 0,8 |
 | Vitamina B<sub>2</sub> (riboflavina) | (mg) | 1,6 |
 | Vitamina B<sub>6</sub> | (mg) | 1,6 |
 | Vitamina B<sub>12</sub> | (μg) | 3 |
 | Vitamina C | (mg) | 110 |
 | Vitamina D | (μg) | 10 |
-| Vitamina E | (mg[^91]) | 10 |
+| Vitamina E | (mg[^93]) | 10 |
 | Vitamina K | (µg) | 70 |
 | Calcio | (mg) | 950 |
 | Cloruro | (mg) | 830 |
@@ -1698,13 +1713,53 @@ I sostituti dell’intera razione alimentare giornaliera per il controllo del pe
 | Sodio | (mg) | 575 |
 | Zinco | (mg) | 9,4 |
 
+Allegato 10a
+
+(art. 35*d*)
+
+# Requisiti della composizione dei sostituti di un pasto per il controllo del peso
+
+## 1 Valore energetico
+
+Il valore energetico dei sostituti di un pasto per il controllo del peso è inferiore a 200 kcal (840 kJ) e non è superiore a 250 kcal (1046 kJ) per pasto.
+
+## 2 Proteine
+
+- 2.1 Il valore energetico dei sostituti di un pasto per il controllo del peso deve essere composto di almeno il 25 per cento e di al massimo il 50 per cento di proteine.
+- 2.2 L’indice chimico delle proteine deve corrispondere all’indice di aminoacidi definito dall’Organizzazione mondiale della sanità[^94]:
+
+| Aminoacidi | g per 100 g di proteine |
+|---|---|
+| Cisteina + metionina | 1,7 |
+| Fenilalanina + tirosina | 1,9 |
+| Isoleucina | 1,3 |
+| Istidina | 1,6 |
+| Leucina | 1,9 |
+| Lisina | 1,6 |
+| Treonina | 0,9 |
+| Triptofano | 0,5 |
+| Valina | 1,3 |
+
+- 2.3 L’indice chimico indica il rapporto più basso tra la quantità di ciascun aminoacido essenziale della proteina in prova e la quantità di ciascun aminoacido corrispondente della proteina di riferimento.
+- 2.4 Se l’indice chimico è inferiore al 100 per cento della proteina di riferimento, il tenore proteico minimo deve essere aumentato di conseguenza. In tutti i casi, l’indice chimico della proteina deve essere pari almeno all’80 per cento di quello della proteina di riferimento.
+- 2.5 L’aggiunta di aminoacidi è permessa soltanto allo scopo di migliorare il valore nutrizionale delle proteine contenute nei sostituti di un pasto per il controllo del peso e unicamente nelle proporzioni a tal fine necessarie.
+
+## 3 Grassi
+
+- 3.1 Il valore energetico dei grassi non deve superare il 30 per cento del valore energetico totale dei sostituti di un pasto per il controllo del peso.
+- 3.2 La quantità di acido linoleico sotto forma di gliceridi contenuta nei sostituti di un pasto per il controllo del peso non deve essere inferiore a 1 g.
+
+## 4 Vitamine e sali minerali
+
+I sostituti di un pasto per il controllo del peso devono contenere, per ogni pasto, almeno il 30 per cento dei valori nutritivi di riferimento per le vitamine e i sali minerali di cui all’allegato 10 OID[^95]. Questa disposizione non si applica a fluoruro, cromo, cloruro e molibdeno. La quantità di sodio in un alimento per pasto deve essere pari almeno a 172,5 mg. La quantità di potassio in un almeno per pasto deve essere pari almeno a 500 mg.
+
 Allegato 11
 
 (art. 38 cpv. 1 lett. a, 39 lett. a e b nonché 40 cpv. 2)
 
 # Vitamine, sali minerali e altre sostanze nelle quantità massime ammesse per gli adulti
 
-Si applicano i criteri di purezza specifici stabiliti per gli additivi nell’allegato 4 dell’OAdd<sup>[^92]</sup>. Alle sostanze per le quali non sono stati stabiliti requisiti di purezza si applicano i criteri di purezza generalmente riconosciuti, raccomandati da organismi internazionali, quali l’Organizzazione delle Nazioni Unite per l’alimentazione e l’agricoltura (FAO) e l’Organizzazione mondiale della sanità (OMS), o farmacopee internazionali.
+Si applicano i criteri di purezza specifici stabiliti per gli additivi nell’allegato 4 dell’OAdd<sup>[^96]</sup>. Alle sostanze per le quali non sono stati stabiliti requisiti di purezza si applicano i criteri di purezza generalmente riconosciuti, raccomandati da organismi internazionali, quali l’Organizzazione delle Nazioni Unite per l’alimentazione e l’agricoltura (FAO) e l’Organizzazione mondiale della sanità (OMS), o farmacopee internazionali.
 
 | Vitamine, sali minerali e altre sostanze | Quantità massime ammesse per gli adulti per dose giornaliera raccomandata | Avvertenze (corsivo), riferimento al gruppo di destinatari specifico, condizioni d’uso |
 |---|---|---|
@@ -1717,7 +1772,7 @@ Si applicano i criteri di purezza specifici stabiliti per gli additivi nell’al
 |  | di cui 10 mg come acido nicotinico ed esanicotinato di inositolo (totale) |  |
 | Riboflavina (vitamina B<sub>2</sub>) | nessuna |  |
 | Tiamina (vitamina B<sub>1</sub>) | nessuna |  |
-| Vitamina A | 1360 μg[^93] (equivalenti a 8,2 mg di β-carotene) | Solo come β-carotene |
+| Vitamina A | 1360 μg[^97] (equivalenti a 8,2 mg di β-carotene) | Solo come β-carotene |
 | Vitamina B<sub>6</sub> | 15 mg |  |
 | Vitamina B<sub>12</sub> | nessuna |  |
 | Vitamina C | 750 mg |  |
@@ -1827,15 +1882,15 @@ D-α-tocoferilacetato
 
 D-α-tocoferolo (%)
 
-Tocoferoli misti[^94]
+Tocoferoli misti[^98]
 
-Tocotrienolo tocoferolo[^95]
+Tocotrienolo tocoferolo[^99]
 
 ### 1.4 Vitamina K
 
 Fillochinone o fitomenadione
 
-Menachinone[^96]
+Menachinone[^100]
 
 ### 1.5 Vitamina B<sub>1</sub>
 
@@ -2187,7 +2242,7 @@ Acido selenioso
 
 Idrogenoselenito di sodio
 
-Lievito arricchito in selenio[^97]
+Lievito arricchito in selenio[^101]
 
 L-selenometionina
 
@@ -2345,7 +2400,7 @@ Inositolo
 
 Isoflavoni estratti da soia o trifoglio rosso
 
-Lattasi FCC[^98]
+Lattasi FCC[^102]
 
 Lattulosio
 
@@ -2383,7 +2438,7 @@ Allegato 13
 - 3.3
   specie e ceppi devono essere caratterizzati con metodi di biologia molecolare. Ciò significa che:
   - a. Species: ibridazione DNA-DNA oppure analisi della sequenza dell’rRNA 16S,
-  - b. Ceppi: metodi di biologia molecolare internazionalmente accettati come le procedure di fingerprint PFGE[^99] o RAPD[^100].
+  - b. Ceppi: metodi di biologia molecolare internazionalmente accettati come le procedure di fingerprint PFGE[^103] o RAPD[^104].
 
 Allegato 14
 
@@ -2426,7 +2481,7 @@ Allegato 14
 
 [^1]: RS 817.02
 [^2]: Nuova espr. giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2245). Di detta mod. è tenuto conto in tutto il presente testo.
-[^3]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2245).
+[^3]: Nuovo testo giusta il n. I dell’O del DFI del 9 giu. 2023, in vigore dal 1° lug. 2023 (RU 2023 290).
 [^4]: RS 817.022.2
 [^5]: RS 817.022.32
 [^6]: Introdotto dal n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2245).
@@ -2440,87 +2495,91 @@ Allegato 14
 [^14]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2245).
 [^15]: RS 817.022.16
 [^16]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2245).
-[^17]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2245).
-[^18]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2245).
-[^19]: Abrogato dal n. I dell’O del DFI del 27 mag. 2020, con effetto dal 1° lug. 2020 (RU 2020 2245).
-[^20]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2245).
+[^17]: Nuovo testo giusta il n. I dell’O del DFI del 9 giu. 2023, in vigore dal 1° lug. 2023 (RU 2023 290).
+[^18]: Introdotto dal n. I dell’O del DFI del 9 giu. 2023, in vigore dal 1° lug. 2023 (RU 2023 290).
+[^19]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2245).
+[^20]: Abrogato dal n. I dell’O del DFI del 27 mag. 2020, con effetto dal 1° lug. 2020 (RU 2020 2245).
 [^21]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2245).
-[^22]: RS 817.022.16
-[^23]: Introdotto dal n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2245).
-[^24]: RS 817.022.16
-[^25]: Introdotto dal n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2245).
-[^26]: RS 817.022.2
-[^27]: RS 817.022.16
-[^28]: www.the-icsp.org
-[^29]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2245).
-[^30]: [RU 2005 5953, 2006 4919, 2007 1065, 2008 961 6035, 2009 1997, 2010 973 4615, 2011 6253, 2013 4919, 2014 405]
-[^31]: RU 2020 2245
-[^32]: Menachinone principalmente sotto forma di menachinone-7 e, in minor misura, di menachinone-6.
-[^33]: Lieviti arricchiti in selenio prodotti in coltura in presenza di selenito di sodio quale fonte di selenio e contenenti, nella forma in polvere commercializzata, non più di 2,5 mg di selenio/g. La specie prevalente di selenio organico presente nel lievito è la selenometionina (tra il 60 % e l’85 % del tenore complessivo di selenio estratto del prodotto). Il tenore di altri composti organici del selenio, compresa la selenocisteina, non supera il 10 % del tenore complessivo di selenio estratto. I livelli di selenio inorganico non possono superare normalmente l’1 % del tenore complessivo di selenio estratto.
-[^34]: Per gli aminoacidi aggiunti agli alimenti per lattanti, agli alimenti di proseguimento, agli alimenti a base di cereali e alle altre pappe di complemento possono essere utilizzati esclusivamente i cloridrati indicati espressamente. Per gli aminoacidi aggiunti agli alimenti a fini medici speciali e ai sostituti dell’intera razione alimentare giornaliera per il controllo del peso possono essere utilizzati eventualmente anche i sali di sodio, potassio, calcio e magnesio, come pure i loro cloridrati.
-[^35]: In caso di utilizzo negli alimenti per lattanti, negli alimenti di proseguimento, negli alimenti a base di cereali e negli altri alimenti per la prima infanzia, la cistina può essere utilizzata solo nella forma L-cistina.
-[^36]: Fosforo totale
-[^37]: Fosforo totale
-[^38]: EFA = equivalente di folato dalla dieta: 1 µg EFA = 1 µg di folato dagli alimenti = 0,6 µg di acido folico sintetico dagli alimenti.
-[^39]: Niacina preformata.
-[^40]: Vitamine A preformata; ER = equivalente retinolo, tutti trans.
-[^41]: Sotto forma di colecalciferolo o ergocalciferolo, di cui 10 µg = 400 UI di vitamina D.
-[^42]: α–ET= d–α–equivalente tocoferolo.
-[^43]: La concentrazione totale di nucleotidi non deve superare 1,2 mg/100 kJ.
-[^44]: La concentrazione totale di nucleotidi non deve superare 5 mg/100 kcal.
-[^45]: Fosforo totale
-[^46]: Fosforo totale
-[^47]: Equivalente di folato dalla dieta: 1 µg DFE (dietary folate equivalent) = 1 µg di folato dagli alimenti = 0,6 µg di acido folico sintetico dagli alimenti.
-[^48]: Niacina preformata
-[^49]: Vitamina A preformata; ER = equivalente retinolo, tutti trans.
-[^50]: Sotto forma di colecalciferolo o ergocalciferolo, di cui 10 µg = 400 UI di vitamina D.
-[^51]: α-TE = equivalente d-α-tocoferolo
-[^52]: La concentrazione totale di nucleotidi non deve superare 1,2 mg/100 kJ.
-[^53]: La concentrazione totale di nucleotidi non deve superare 5 mg/100 kcal.
-[^54]: Equivalente di folato dalla dieta: 1 µg DFE (dietary folate equivalent) = 1 µg di folato dagli alimenti = 0,6 µg di acido folico sintetico dagli alimenti.
-[^55]: Vitamina A preformata; ER = equivalente retinolo, tutti trans.
-[^56]: α-ET = equivalente d-α-tocoferolo
-[^57]: ER = equivalente retinolo, tutti trans.
-[^58]: Sotto forma di colecalciferolo o ergocalciferolo, di cui 10 µg = 400 U.I. di vitamina D.
-[^59]: ER = equivalente retinolo, tutti trans
-[^60]: Valore massimo applicabile ai prodotti di cui all’articolo 19 cpv. 1 lett. a e b.
-[^61]: Valore massimo applicabile ai prodotti di cui all’articolo 19 capoverso 1 lettera d.
-[^62]: In conformità con le disposizioni di cui agli allegati 5 e 6.
-[^63]: Valore massimo applicabile alle derrate alimentari a base di cereali trasformate.
-[^64]: Valore massimo applicabile ai prodotti arricchiti di ferro.
-[^65]: Valore massimo applicabile alle pietanze a base di frutta, succhi e nettari di frutta e succhi di verdura.
-[^66]: In conformità con le disposizioni di cui agli allegati 5 e 6.
-[^67]: I valori riportati nell’elenco B si riferiscono ai prodotti pronti al consumo o ricostituiti in base alle istruzioni del fabbricante.
-[^68]: Enteral nutrient supply for preterm infants A comment of the ESPGHAN Committee on Nutrition, ESPGHAN Committee on Nutrition and invited expert guests: C. Agostoni; Buonocore G, Carnielli VP M. De Curtis, Darmaun D, T. Decsi; M. Domellöf, N.D. Embleton, C. Fusch, Genzel-Boroviczeny O, O. Goulet;Kalhan S.C. S. Kolacek; B. Koletzko, A. Lapillonne, W. Mihatsch, L. Moreno; Neu J, Poindexter B, J. Puntis, Putet G , J.Rigo, Riskin A, Salle B, Sauer P, R. Shamir; H. Szajewska; Thureen P, D. Turck, J.B. van Goudoever, Ziegler E (2010).
-[^69]: Equivalente di folato dalla dieta; 1 µg DFE (dietary folate equivalent) = 1 µg di folato dagli alimenti = 0,6 µg di acido folico sintetico dagli alimenti.
-[^70]: Niacina preformata.
-[^71]: Vitamina A preformata; ER = equivalente retinolo, tutti trans.
-[^72]: Sotto forma di colecalciferolo o ergocalciferolo, di cui 10 µg = 400 UI di vitamina D.
-[^73]: α-ET = equivalente d-α-tocoferolo
-[^74]: Il rapporto molare tra calcio e fosforo disponibile non deve essere inferiore a 1 o superiore a 2.
-[^75]: Fosforo totale
-[^76]: Equivalente di folato dalla dieta; 1 µg DFE (dietary folate equivalent) = 1 µg di folato dagli alimenti = 0,6 µg di acido folico sintetico dagli alimenti.
-[^77]: EN = equivalente di niacina
-[^78]: ER = equivalente retinolo, tutti trans.
-[^79]: Sotto forma di colecalciferolo o ergocalciferolo, di cui 10 µg = 400 UI di vitamina D.
-[^80]: Per i prodotti destinati ai bambini di età compresa tra 1 e 10 anni.
-[^81]: Per i prodotti destinati ai bambini di età compresa tra 1 e 10 anni.
-[^82]: α-ET = equivalente d-α-tocoferolo
-[^83]: Per i prodotti destinati ai bambini da 1 a 10 anni.
-[^84]: Per i prodotti destinati ai bambini da 1 a 10 anni.
+[^22]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2245).
+[^23]: RS 817.022.16
+[^24]: Introdotto dal n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2245).
+[^25]: RS 817.022.16
+[^26]: Introdotto dal n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2245).
+[^27]: Introdotta dal n. I dell’O del DFI del 9 giu. 2023, in vigore dal 1° lug. 2023 (RU 2023 290).
+[^28]: RS 817.022.2
+[^29]: RS 817.022.16
+[^30]: www.the-icsp.org
+[^31]: Nuovo testo giusta il n. I dell’O del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2245).
+[^32]: [RU 2005 5953, 2006 4919, 2007 1065, 2008 961 6035, 2009 1997, 2010 973 4615, 2011 6253, 2013 4919, 2014 405]
+[^33]: RU 2020 2245
+[^34]: Menachinone principalmente sotto forma di menachinone-7 e, in minor misura, di menachinone-6.
+[^35]: Lieviti arricchiti in selenio prodotti in coltura in presenza di selenito di sodio quale fonte di selenio e contenenti, nella forma in polvere commercializzata, non più di 2,5 mg di selenio/g. La specie prevalente di selenio organico presente nel lievito è la selenometionina (tra il 60 % e l’85 % del tenore complessivo di selenio estratto del prodotto). Il tenore di altri composti organici del selenio, compresa la selenocisteina, non supera il 10 % del tenore complessivo di selenio estratto. I livelli di selenio inorganico non possono superare normalmente l’1 % del tenore complessivo di selenio estratto.
+[^36]: Per gli aminoacidi aggiunti agli alimenti per lattanti, agli alimenti di proseguimento, agli alimenti a base di cereali e alle altre pappe di complemento possono essere utilizzati esclusivamente i cloridrati indicati espressamente. Per gli aminoacidi aggiunti agli alimenti a fini medici speciali e ai sostituti dell’intera razione alimentare giornaliera per il controllo del peso possono essere utilizzati eventualmente anche i sali di sodio, potassio, calcio e magnesio, come pure i loro cloridrati.
+[^37]: In caso di utilizzo negli alimenti per lattanti, negli alimenti di proseguimento, negli alimenti a base di cereali e negli altri alimenti per la prima infanzia, la cistina può essere utilizzata solo nella forma L-cistina.
+[^38]: Fosforo totale
+[^39]: Fosforo totale
+[^40]: EFA = equivalente di folato dalla dieta: 1 µg EFA = 1 µg di folato dagli alimenti = 0,6 µg di acido folico sintetico dagli alimenti.
+[^41]: Niacina preformata.
+[^42]: Vitamine A preformata; ER = equivalente retinolo, tutti trans.
+[^43]: Sotto forma di colecalciferolo o ergocalciferolo, di cui 10 µg = 400 UI di vitamina D.
+[^44]: α–ET= d–α–equivalente tocoferolo.
+[^45]: La concentrazione totale di nucleotidi non deve superare 1,2 mg/100 kJ.
+[^46]: La concentrazione totale di nucleotidi non deve superare 5 mg/100 kcal.
+[^47]: Fosforo totale
+[^48]: Fosforo totale
+[^49]: Equivalente di folato dalla dieta: 1 µg DFE (dietary folate equivalent) = 1 µg di folato dagli alimenti = 0,6 µg di acido folico sintetico dagli alimenti.
+[^50]: Niacina preformata
+[^51]: Vitamina A preformata; ER = equivalente retinolo, tutti trans.
+[^52]: Sotto forma di colecalciferolo o ergocalciferolo, di cui 10 µg = 400 UI di vitamina D.
+[^53]: α-TE = equivalente d-α-tocoferolo
+[^54]: La concentrazione totale di nucleotidi non deve superare 1,2 mg/100 kJ.
+[^55]: La concentrazione totale di nucleotidi non deve superare 5 mg/100 kcal.
+[^56]: Equivalente di folato dalla dieta: 1 µg DFE (dietary folate equivalent) = 1 µg di folato dagli alimenti = 0,6 µg di acido folico sintetico dagli alimenti.
+[^57]: Vitamina A preformata; ER = equivalente retinolo, tutti trans.
+[^58]: α-ET = equivalente d-α-tocoferolo
+[^59]: ER = equivalente retinolo, tutti trans.
+[^60]: Sotto forma di colecalciferolo o ergocalciferolo, di cui 10 µg = 400 U.I. di vitamina D.
+[^61]: ER = equivalente retinolo, tutti trans
+[^62]: Valore massimo applicabile ai prodotti di cui all’articolo 19 cpv. 1 lett. a e b.
+[^63]: Valore massimo applicabile ai prodotti di cui all’articolo 19 capoverso 1 lettera d.
+[^64]: In conformità con le disposizioni di cui agli allegati 5 e 6.
+[^65]: Valore massimo applicabile alle derrate alimentari a base di cereali trasformate.
+[^66]: Valore massimo applicabile ai prodotti arricchiti di ferro.
+[^67]: Valore massimo applicabile alle pietanze a base di frutta, succhi e nettari di frutta e succhi di verdura.
+[^68]: In conformità con le disposizioni di cui agli allegati 5 e 6.
+[^69]: I valori riportati nell’elenco B si riferiscono ai prodotti pronti al consumo o ricostituiti in base alle istruzioni del fabbricante.
+[^70]: Enteral nutrient supply for preterm infants A comment of the ESPGHAN Committee on Nutrition, ESPGHAN Committee on Nutrition and invited expert guests: C. Agostoni; Buonocore G, Carnielli VP M. De Curtis, Darmaun D, T. Decsi; M. Domellöf, N.D. Embleton, C. Fusch, Genzel-Boroviczeny O, O. Goulet;Kalhan S.C. S. Kolacek; B. Koletzko, A. Lapillonne, W. Mihatsch, L. Moreno; Neu J, Poindexter B, J. Puntis, Putet G , J.Rigo, Riskin A, Salle B, Sauer P, R. Shamir; H. Szajewska; Thureen P, D. Turck, J.B. van Goudoever, Ziegler E (2010).
+[^71]: Equivalente di folato dalla dieta; 1 µg DFE (dietary folate equivalent) = 1 µg di folato dagli alimenti = 0,6 µg di acido folico sintetico dagli alimenti.
+[^72]: Niacina preformata.
+[^73]: Vitamina A preformata; ER = equivalente retinolo, tutti trans.
+[^74]: Sotto forma di colecalciferolo o ergocalciferolo, di cui 10 µg = 400 UI di vitamina D.
+[^75]: α-ET = equivalente d-α-tocoferolo
+[^76]: Il rapporto molare tra calcio e fosforo disponibile non deve essere inferiore a 1 o superiore a 2.
+[^77]: Fosforo totale
+[^78]: Equivalente di folato dalla dieta; 1 µg DFE (dietary folate equivalent) = 1 µg di folato dagli alimenti = 0,6 µg di acido folico sintetico dagli alimenti.
+[^79]: EN = equivalente di niacina
+[^80]: ER = equivalente retinolo, tutti trans.
+[^81]: Sotto forma di colecalciferolo o ergocalciferolo, di cui 10 µg = 400 UI di vitamina D.
+[^82]: Per i prodotti destinati ai bambini di età compresa tra 1 e 10 anni.
+[^83]: Per i prodotti destinati ai bambini di età compresa tra 1 e 10 anni.
+[^84]: α-ET = equivalente d-α-tocoferolo
 [^85]: Per i prodotti destinati ai bambini da 1 a 10 anni.
 [^86]: Per i prodotti destinati ai bambini da 1 a 10 anni.
-[^87]: Joint FAO/WHO/UNU Expert Consultation on Protein and Amino Acid Requirements in Human Nutrition (‎2002: Geneva, Switzerland)‎, Food and Agriculture Organization of the United Nations, World Health Organization & United Nations University. (‎2007)‎. Protein and amino acid requirements in human nutrition: report of a joint FAO/WHO/UNU expert consultation. Geneva: World Health Organization. (WHO Technical Report Series, 935, 284 p), il documento può essere consultato in inglese al seguente indirizzo: https://apps.who.int/iris/handle/10665/43411?locale-attribute=fr&.
-[^88]: Folati equivalenti: 1 μg DFE = 1 μg di folato alimentare = 0,6 μg di acido folico nei prodotti sostitutivi dell’intera razione giornaliera per un’alimentazione mirante al controllo del peso.
-[^89]: Niacina equivalenti.
-[^90]: Retinolo equivalenti.
-[^91]: Attività della vitamina E per il RRR-α-tocoferolo.
-[^92]: RS 817.022.31
-[^93]: Equivalente retinolo, fattore di conversione: β-carotene = 6 × equivalente retinolo
-[^94]: α-tocoferolo <20 %, β-tocoferolo < 10 %, γ-tocoferolo 50–70 %, e δ-tocoferolo 10–30 %
-[^95]: Livelli tipici dei singoli tocoferoli e tocotrienoli sono: – 115 mg/g α-tocoferolo (minimo 101 mg/g); – 5 mg/g β-tocoferolo (minimo < 1 mg/g); – 45 mg/g γ-tocoferolo (minimo 25 mg/g); – 12 mg/g δ-tocoferolo (minimo 3 mg/g); – 67 mg/g α-tocotrienolo (minimo 30 mg/g); – < 1 mg/g β-tocotrienolo (minimo < 1 mg/g); – 82 mg/g γ-tocotrienolo (minimo 45 mg/g); – 5 mg/g δ-tocotrienolo (minimo 1 mg/g).
-[^96]: Menachinone principalmente sotto forma di menachinone-7 e, in minor misura, di menachinone-6.
-[^97]: Lieviti arricchiti in selenio prodotti in coltura in presenza di selenito di sodio quale fonte di selenio e contenenti, nella forma in polvere commercializzata, non più di 2,5 mg di selenio/g. La specie prevalente di selenio organico presente nel lievito è la selenometionina (tra il 60 % e l’85 % del tenore complessivo di selenio estratto del prodotto). Il tenore di altri composti organici del selenio, compresa la selenocisteina, non supera il 10 % del tenore complessivo di selenio estratto. I livelli di selenio inorganico non superano normalmente l’1 % del tenore complessivo di selenio estratto.
-[^98]: FCC = Food Chemicals Codex
-[^99]: PFGE = Pulsed-Field Gel Electrophoresis
-[^100]: RAPD = Random Amplification of Polymorphic DNA
+[^87]: Per i prodotti destinati ai bambini da 1 a 10 anni.
+[^88]: Per i prodotti destinati ai bambini da 1 a 10 anni.
+[^89]: Joint FAO/WHO/UNU Expert Consultation on Protein and Amino Acid Requirements in Human Nutrition (‎2002: Geneva, Switzerland)‎, Food and Agriculture Organization of the United Nations, World Health Organization & United Nations University. (‎2007)‎. Protein and amino acid requirements in human nutrition: report of a joint FAO/WHO/UNU expert consultation. Geneva: World Health Organization. (WHO Technical Report Series, 935, 284 p), il documento può essere consultato in inglese al seguente indirizzo: https://apps.who.int/iris/handle/10665/43411?locale-attribute=fr&.
+[^90]: Folati equivalenti: 1 μg DFE = 1 μg di folato alimentare = 0,6 μg di acido folico nei prodotti sostitutivi dell’intera razione giornaliera per un’alimentazione mirante al controllo del peso.
+[^91]: Niacina equivalenti.
+[^92]: Retinolo equivalenti.
+[^93]: Attività della vitamina E per il RRR-α-tocoferolo.
+[^94]: Organizzazione mondiale della sanità. Fabbisogno energetico e proteico: Relazione di una riunione congiunta OMS/FAO/UNU. Ginevra: Organizzazione mondiale della sanità, 1985 (serie di relazioni tecniche dell’OMS, n. 724).
+[^95]: RS 817.022.16
+[^96]: RS 817.022.31
+[^97]: Equivalente retinolo, fattore di conversione: β-carotene = 6 × equivalente retinolo
+[^98]: α-tocoferolo <20 %, β-tocoferolo < 10 %, γ-tocoferolo 50–70 %, e δ-tocoferolo 10–30 %
+[^99]: Livelli tipici dei singoli tocoferoli e tocotrienoli sono: – 115 mg/g α-tocoferolo (minimo 101 mg/g); – 5 mg/g β-tocoferolo (minimo < 1 mg/g); – 45 mg/g γ-tocoferolo (minimo 25 mg/g); – 12 mg/g δ-tocoferolo (minimo 3 mg/g); – 67 mg/g α-tocotrienolo (minimo 30 mg/g); – < 1 mg/g β-tocotrienolo (minimo < 1 mg/g); – 82 mg/g γ-tocotrienolo (minimo 45 mg/g); – 5 mg/g δ-tocotrienolo (minimo 1 mg/g).
+[^100]: Menachinone principalmente sotto forma di menachinone-7 e, in minor misura, di menachinone-6.
+[^101]: Lieviti arricchiti in selenio prodotti in coltura in presenza di selenito di sodio quale fonte di selenio e contenenti, nella forma in polvere commercializzata, non più di 2,5 mg di selenio/g. La specie prevalente di selenio organico presente nel lievito è la selenometionina (tra il 60 % e l’85 % del tenore complessivo di selenio estratto del prodotto). Il tenore di altri composti organici del selenio, compresa la selenocisteina, non supera il 10 % del tenore complessivo di selenio estratto. I livelli di selenio inorganico non superano normalmente l’1 % del tenore complessivo di selenio estratto.
+[^102]: FCC = Food Chemicals Codex
+[^103]: PFGE = Pulsed-Field Gel Electrophoresis
+[^104]: RAPD = Random Amplification of Polymorphic DNA
