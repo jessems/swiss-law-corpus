@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/892"
 title: "Regolamento del 28 settembre 2011 del Tribunale federale dei brevetti (RTFB)"
 short: "RTFB"
 lang: "it"
-version: "2018-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/892/20180801/it/xml/fedlex-data-admin-ch-eli-cc-2011-892-20180801-it-xml-5.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/892/20230701/it/xml/fedlex-data-admin-ch-eli-cc-2011-892-20230701-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Regolamento<br>del Tribunale federale dei brevetti
 
 (RTFB)
 
-del 28 settembre 2011 (Stato 1° agosto 2018)
+del 28 settembre 2011 (Stato 1° luglio 2023)
 
 Il Tribunale federale dei brevetti,
 
@@ -107,7 +107,9 @@ Il primo cancelliere è competente per:
 
 <sup>3</sup> Per il dibattimento il collegio giudicante è completato, se necessario, dopo il secondo scambio di scritti. Se una decisione del Tribunale è indispensabile prima di questo momento, il collegio giudicante è completato per tempo.
 
-<sup>4</sup> I giudici sono scelti secondo le loro conoscenze specifiche. Occorre fare in modo che le cause siano ripartite il più equamente possibile tra i giudici.
+<sup>4</sup> I giudici sono scelti secondo le loro conoscenze specifiche e le loro conoscenze linguistiche. Occorre fare in modo che le cause siano ripartite il più equamente possibile tra i giudici.[^3]
+
+<sup>5</sup> Un collegio giudicante può essere modificato soltanto per motivi oggettivi importanti. Il capoverso 4 si applica per analogia. Le parti sono informate dei motivi della modifica.[^4]
 
 ###### Art. 8 Altre attività dei giudici
 
@@ -130,9 +132,9 @@ I cancellieri sono inoltre competenti per:
 
 # Sezione 3: Procedura di ricusazione
 
-###### Art. 10[^3] Obbligo di comunicare
+###### Art. 10[^5] Obbligo di comunicare
 
-<sup>1</sup> Ogni membro del Tribunale comunica alla Commissione amministrativa, senza indugio e indipendentemente dalla fase della procedura, i possibili motivi di ricusazione secondo l’articolo 47 capoverso 1 del Codice di procedura civile del 19 dicembre 2008[^4].
+<sup>1</sup> Ogni membro del Tribunale comunica alla Commissione amministrativa, senza indugio e indipendentemente dalla fase della procedura, i possibili motivi di ricusazione secondo l’articolo 47 capoverso 1 del Codice di procedura civile del 19 dicembre 2008[^6].
 
 <sup>2</sup> Il membro del Tribunale in questione si astiene spontaneamente se ritiene dato il motivo.
 
@@ -146,17 +148,17 @@ Se la domanda di ricusazione è contestata, la Commissione amministrativa decide
 
 <sup>1</sup> Il Tribunale giudica mediante circolazione degli atti o deliberazione orale non pubblica.
 
-<sup>2</sup> Il presidente dirige la procedura per circolazione degli atti.
+<sup>2</sup> ...[^7]
 
-<sup>3</sup> Il presidente, se fa parte del collegio giudicante, dirige i dibattimenti e le deliberazioni orali. Negli altri casi, la direzione spetta al giudice dell’istruttoria.
+<sup>3</sup> Il giudice dell’istruttoria dirige la procedura per circolazione degli atti, i dibattimenti e le deliberazioni orali.[^8]
 
-###### Art. 13 Approvazione della motivazione della sentenza e opinione divergente[^5]
+###### Art. 13 Approvazione della motivazione della sentenza e opinione divergente[^9]
 
 <sup>1</sup> Se una sentenza è resa in procedura per circolazione degli atti, è possibile modificarne la motivazione soltanto con il consenso di tutti i giudici interessati; sono fatte salve le modifiche di carattere meramente redazionale.
 
 <sup>2</sup> Se una sentenza è pronunciata nell’ambito di una deliberazione, la motivazione scritta è messa in circolazione per approvazione tra i membri del collegio giudicante; il capoverso 1 si applica per analogia.
 
-<sup>3</sup> Quando il Tribunale statuisce a maggioranza, il membro del Tribunale può esprimere la sua opinione divergente in appendice alla decisione. Tale appendice è pubblicata con la decisione. [^6]
+<sup>3</sup> Quando il Tribunale statuisce a maggioranza, il membro del Tribunale può esprimere la sua opinione divergente in appendice alla decisione. Tale appendice è pubblicata con la decisione. [^10]
 
 ###### Art. 14 Firma delle sentenze e delle decisioni
 
@@ -166,9 +168,9 @@ Se la domanda di ricusazione è contestata, la Commissione amministrativa decide
 
 # Sezione 5: Riprese e registrazioni
 
-###### Art. 15
+###### Art. 15[^11]
 
-Nei locali del Tribunale federale dei brevetti sono vietate riprese e registrazioni.
+Nei locali del Tribunale federale dei brevetti sono vietate riprese e registrazioni senza il previo consenso del presidente.
 
 # Sezione 6: Disposizione finale
 
@@ -178,7 +180,12 @@ Il presente regolamento entra in vigore il 1° gennaio 2012.
 
 [^1]: RS 173.41
 [^2]: Nuova espr. giusta il n. I dell’O del TFB del 24 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 3327). Di detta mod. è tenuto conto in tutto il presente testo.
-[^3]: Nuovo testo giusta il n. I dell’O del TFB del 12 dic. 2012, in vigore dal 1° apr. 2013 (RU 2013 673).
-[^4]: RS 272
+[^3]: Nuovo testo giusta il n. I dell’O del TFB del 30 mag. 2023, in vigore dal 1° lug. 2023 (RU 2023 299).
+[^4]: Introdotto dal n. I dell’O del TFB del 30 mag. 2023, in vigore dal 1° lug. 2023 (RU 2023 299).
 [^5]: Nuovo testo giusta il n. I dell’O del TFB del 12 dic. 2012, in vigore dal 1° apr. 2013 (RU 2013 673).
-[^6]: Introdotto dal n. I dell’O del TFB del 12 dic. 2012, in vigore dal 1° apr. 2013 (RU 2013 673).
+[^6]: RS 272
+[^7]: Abrogato dal n. I dell’O del TFB del 30 mag. 2023, con effetto dal 1° lug. 2023 (RU 2023 299).
+[^8]: Nuovo testo giusta il n. I dell’O del TFB del 30 mag. 2023, in vigore dal 1° lug. 2023 (RU 2023 299).
+[^9]: Nuovo testo giusta il n. I dell’O del TFB del 12 dic. 2012, in vigore dal 1° apr. 2013 (RU 2013 673).
+[^10]: Introdotto dal n. I dell’O del TFB del 12 dic. 2012, in vigore dal 1° apr. 2013 (RU 2013 673).
+[^11]: Nuovo testo giusta il n. I dell’O del TFB del 30 mag. 2023, in vigore dal 1° lug. 2023 (RU 2023 299).
