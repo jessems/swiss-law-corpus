@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/554"
 title: "Loi fédérale du 18 décembre 1998 sur la procréation médicalement assistée (LPMA)"
 short: "LPMA"
 lang: "fr"
-version: "2022-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/554/20221201/fr/xml/fedlex-data-admin-ch-eli-cc-2000-554-20221201-fr-xml-4.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/554/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-2000-554-20230701-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur la procréation médicalement assistée*[^1]
 
 (LPMA)
 
-du 18 décembre 1998 (État le 1<sup>er</sup> décembre 2022)
+du 18 décembre 1998 (État le 1<sup>er</sup> juillet 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -429,13 +429,13 @@ Elle doit en particulier:
 
 <sup>2</sup> Quiconque aliène ou acquiert à titre onéreux du matériel germinal humain et des produits résultant d’embryons ou de fœtus est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-<sup>3</sup> Si l’auteur agit par métier, la peine est une peine privative de liberté de trois ans au plus ou une peine pécuniaire. En cas de peine privative de liberté, une peine pécuniaire est également prononcée.
+<sup>3</sup> Si l’auteur agit par métier, la peine est une peine privative de liberté de cinq ans au plus ou une peine pécuniaire.[^56]
 
-###### Art. 33[^56] Analyse du patrimoine génétique et sélection de gamètes ou d’embryons in vitro
+###### Art. 33[^57] Analyse du patrimoine génétique et sélection de gamètes ou d’embryons in vitro
 
 Quiconque procède, lors de l’application d’une méthode de procréation médicalement assistée, à l’analyse du patrimoine génétique de gamètes ou d’embryons *in vitro* et à leur sélection en fonction du sexe ou d’autres caractéristiques dans un but autre que celui de remédier à la stérilité ou d’écarter le risque de transmission de la prédisposition à une maladie grave aux descendants, est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-###### Art. 34[^57] Défaut de consentement ou d’autorisation
+###### Art. 34[^58] Défaut de consentement ou d’autorisation
 
 <sup>1</sup> Quiconque applique une méthode de procréation médicalement assistée sans avoir obtenu le consentement de la personne dont proviennent les gamètes ou du couple concerné est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
@@ -443,28 +443,28 @@ Quiconque procède, lors de l’application d’une méthode de procréation mé
 
 ###### Art. 35 Intervention dans le patrimoine germinal
 
-<sup>1</sup> Quiconque modifie le patrimoine héréditaire des cellules germinatives ou des cellules embryonnaires humaines est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.[^58]
+<sup>1</sup> Quiconque modifie le patrimoine héréditaire des cellules germinatives ou des cellules embryonnaires humaines est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.[^59]
 
-<sup>2</sup> Est puni de la même peine quiconque utilise, pour une imprégnation, des gamètes ayant subi une modification artificielle de leur patrimoine héréditaire ou utilise, pour le développer jusqu’au stade d’embryon, un ovule imprégné ayant subi une telle modification.[^59]
+<sup>2</sup> Est puni de la même peine quiconque utilise, pour une imprégnation, des gamètes ayant subi une modification artificielle de leur patrimoine héréditaire ou utilise, pour le développer jusqu’au stade d’embryon, un ovule imprégné ayant subi une telle modification.[^60]
 
 <sup>3</sup> L’al. 1 n’est pas applicable lorsque la modification du patrimoine héréditaire est un effet inévitable de la chimiothérapie, de la radiothérapie ou de tout autre traitement médical auquel la personne concernée s’est soumise.
 
 ###### Art. 36 Clonage, formation de chimères et d’hybrides
 
-<sup>1</sup> Quiconque crée un clone, une chimère ou un hybride est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.[^60]
+<sup>1</sup> Quiconque crée un clone, une chimère ou un hybride est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.[^61]
 
-<sup>2</sup> Est puni de la même peine quiconque transfère un embryon de chimère ou d’hybride à une femme ou à un animal.[^61]
+<sup>2</sup> Est puni de la même peine quiconque transfère un embryon de chimère ou d’hybride à une femme ou à un animal.[^62]
 
 ###### Art. 37 Contraventions
 
-Est puni d’une amende de 100 000 francs au plus quiconque, intentionnellement:[^62]
+Est puni d’une amende de 100 000 francs au plus quiconque, intentionnellement:[^63]
 
 - a. applique une méthode de procréation médicalement assistée, en violation de l’art. 3, al. 2, let. a, et al. 3;
-- b.[^63] utilise les gamètes d’une personne après sa mort, à l’exception de spermatozoïdes provenant d’un donneur de sperme décédé;
-- b<sup>bis</sup>.[^64] utilise les ovules imprégnés ou les embryons *in vitro* provenant d’un couple dont un des membres est décédé;
+- b.[^64] utilise les gamètes d’une personne après sa mort, à l’exception de spermatozoïdes provenant d’un donneur de sperme décédé;
+- b<sup>bis</sup>.[^65] utilise les ovules imprégnés ou les embryons *in vitro* provenant d’un couple dont un des membres est décédé;
 - c. utilise des ovules provenant de dons, développe un embryon conçu à la fois au moyen d’un ovule et de spermatozoïdes provenant d’un don ou transfère à une femme un embryon provenant d’un don;
 - d. applique une méthode de procréation médicalement assistée sans indication prévue par la loi;
-- e.[^65] …
+- e.[^66] …
 - f. conserve du matériel germinal en violation des art. 15, 16 et 42;
 - g. développe des embryons en violation de l’art. 17, al. 1;
 - h. donne son sperme à plusieurs personnes autorisées à le conserver conformément à l’art. 8, al. 1;
@@ -481,7 +481,7 @@ La poursuite et le jugement des infractions à la présente loi sont du ressort 
 
 ###### Art. 39
 
-…[^66]
+…[^67]
 
 ## Section 2 Dispositions transitoires
 
@@ -501,13 +501,13 @@ La poursuite et le jugement des infractions à la présente loi sont du ressort 
 
 <sup>1</sup> Toute personne qui, lors de l’entrée en vigueur de la présente loi, conserve des embryons doit le signaler à l’autorité qui délivre l’autorisation dans un délai de trois mois. L’art. 11 est applicable.
 
-<sup>2</sup> …[^67]
+<sup>2</sup> …[^68]
 
 ###### Art. 43 Lien de filiation
 
 L’art. 23 s’applique également aux enfants conçus avant l’entrée en vigueur de la présente loi au moyen d’une méthode de procréation médicalement assistée utilisant le sperme d’un donneur.
 
-###### Art. 43a[^68] Disposition transitoire relative à la modification du 12 décembre 2014
+###### Art. 43a[^69] Disposition transitoire relative à la modification du 12 décembre 2014
 
 Le rapport d’évaluation et les propositions visées à l’art. 14*a*, al. 4, sont présentés au Conseil fédéral pour la première fois dans les cinq ans qui suivent l’entrée en vigueur de la modification du 12 décembre 2014.
 
@@ -519,7 +519,7 @@ Le rapport d’évaluation et les propositions visées à l’art. 14*a*, al. 4,
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2001[^69]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2001[^70]
 
 [^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes. Note de pied de page introduite par le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
 [^2]: RS 101
@@ -576,7 +576,7 @@ Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2001[^69]
 [^53]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
 [^54]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
 [^55]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
-[^56]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^56]: Nouvelle teneur selon le ch. I 26 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
 [^57]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
 [^58]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
 [^59]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
@@ -584,9 +584,10 @@ Date de l’entrée en vigueur: 1<sup>er</sup> janvier 2001[^69]
 [^61]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
 [^62]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
 [^63]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
-[^64]: Introduite par le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
-[^65]: Abrogée par le ch. I de la LF du 12 déc. 2014, avec effet au 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
-[^66]: La mod. peut être consultée au RO 2000 3055.
-[^67]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003, en vigueur jusqu’au 31 déc. 2008 (RO 2003 3681; FF 2003 1065).
-[^68]: Introduit par le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
-[^69]: ACF du 4 déc. 2000 (RO 2000 3067)
+[^64]: Nouvelle teneur selon le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^65]: Introduite par le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^66]: Abrogée par le ch. I de la LF du 12 déc. 2014, avec effet au 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^67]: La mod. peut être consultée au RO 2000 3055.
+[^68]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2003, en vigueur jusqu’au 31 déc. 2008 (RO 2003 3681; FF 2003 1065).
+[^69]: Introduit par le ch. I de la LF du 12 déc. 2014, en vigueur depuis le 1er sept. 2017 (RO 2017 3641; FF 2013 5253).
+[^70]: ACF du 4 déc. 2000 (RO 2000 3067)

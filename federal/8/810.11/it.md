@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/554"
 title: "Legge federale del 18 dicembre 1998 concernente la procreazione con assistenza medica (Legge sulla medicina della procreazione, LPAM)"
 short: "LPAM"
 lang: "it"
-version: "2022-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/554/20221201/it/xml/fedlex-data-admin-ch-eli-cc-2000-554-20221201-it-xml-4.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/554/20230701/it/xml/fedlex-data-admin-ch-eli-cc-2000-554-20230701-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>concernente la procreazione con assistenza medica
 
 (Legge sulla medicina della procreazione, LPAM)
 
-del 18 dicembre 1998 (Stato 1° dicembre 2022)
+del 18 dicembre 1998 (Stato 1° luglio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -429,13 +429,13 @@ Spettano alla Commissione segnatamente i compiti seguenti:
 
 <sup>2</sup> Chiunque aliena per compenso o acquista patrimonio germinale umano o prodotti di embrioni o feti è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
 
-<sup>3</sup> Se il colpevole ha agito per mestiere, la pena è una pena detentiva sino a tre anni o una pena pecuniaria. Con la pena detentiva è cumulata una pena pecuniaria.
+<sup>3</sup> Se l’autore ha agito per mestiere, la pena è una pena detentiva sino a cinque anni o una pena pecuniaria.[^55]
 
-###### Art. 33[^55] Esame del patrimonio genetico e selezione di gameti o di embrioni in vitro
+###### Art. 33[^56] Esame del patrimonio genetico e selezione di gameti o di embrioni in vitro
 
 Chiunque, nell’ambito di un metodo di procreazione, esamina il patrimonio genetico di gameti o di embrioni *in vitro* e li seleziona in base al sesso o ad altre caratteristiche senza che si intenda, con tale procedura, rimediare alla sterilità o evitare di trasmettere ai discendenti la predisposizione a una malattia grave, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
 
-###### Art. 34[^56] Applicazione senza consenso o autorizzazione
+###### Art. 34[^57] Applicazione senza consenso o autorizzazione
 
 <sup>1</sup> Chiunque applica un metodo di procreazione senza il consenso della persona dalla quale provengono i gameti, o della coppia interessata, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
 
@@ -443,7 +443,7 @@ Chiunque, nell’ambito di un metodo di procreazione, esamina il patrimonio gene
 
 ###### Art. 35 Interventi sulla via germinale
 
-<sup>1</sup> Chiunque interviene sul patrimonio genetico di una cellula della via germinale o di una cellula embrionale, modificandone l’informazione genetica, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^57]
+<sup>1</sup> Chiunque interviene sul patrimonio genetico di una cellula della via germinale o di una cellula embrionale, modificandone l’informazione genetica, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^58]
 
 <sup>2</sup> È parimenti punibile chi usa per un’impregnazione una cellula germinale il cui patrimonio genetico è stato artificialmente modificato, o un oocita impregnato, modificato nel medesimo modo, per l’ulteriore sviluppo fino a divenire un embrione.
 
@@ -451,7 +451,7 @@ Chiunque, nell’ambito di un metodo di procreazione, esamina il patrimonio gene
 
 ###### Art. 36 Clonazione, creazione di chimere e di ibridi
 
-<sup>1</sup> Chiunque produce un clone, una chimera o un ibrido è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^58]
+<sup>1</sup> Chiunque produce un clone, una chimera o un ibrido è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^59]
 
 <sup>2</sup> È parimenti punibile chi trasferisce una chimera o un ibrido in una donna o in un animale.
 
@@ -460,18 +460,18 @@ Chiunque, nell’ambito di un metodo di procreazione, esamina il patrimonio gene
 Chiunque intenzionalmente,
 
 - a. in violazione dell’articolo 3 capoversi 2 lettera a e 3, applica a una donna un metodo di procreazione;
-- b.[^59] usa gameti provenienti da una persona defunta, salvo che si tratti di spermatozoi di un donatore defunto;
-- b<sup>bis</sup>.[^60] usa oociti impregnati o embrioni *in vitro* provenienti da una coppia di cui un membro è deceduto;
+- b.[^60] usa gameti provenienti da una persona defunta, salvo che si tratti di spermatozoi di un donatore defunto;
+- b<sup>bis</sup>.[^61] usa oociti impregnati o embrioni *in vitro* provenienti da una coppia di cui un membro è deceduto;
 - c. usa oociti donati, sviluppa un embrione mediante oociti e spermatozoi donati o trasferisce a una donna un embrione donato;
 - d. applica metodi di procreazione senza indicazione consentita;
-- e. [^61] …
+- e. [^62] …
 - f. in violazione degli articoli 15, 16 e 42, conserva patrimonio germinale;
 - g. in violazione dell’articolo 17 capoverso 1, sviluppa embrioni;
 - h. in qualità di donatore, mette spermatozoi a disposizione di diversi titolari di un’autorizzazione secondo l’articolo 8 capoverso 1;
 - i. in violazione dell’articolo 22 capoversi 1-3, usa spermatozoi donati;
 - j. non registra in modo corretto o sufficiente i dati prescritti dall’articolo 24,
 
-è punito con la multa sino a 100 000 franchi.[^62]
+è punito con la multa sino a 100 000 franchi.[^63]
 
 ###### Art. 38 Autorità competente
 
@@ -483,7 +483,7 @@ Il perseguimento e il giudizio dei reati secondo la presente legge spettano ai C
 
 ###### Art. 39
 
-… [^63]
+… [^64]
 
 ## Sezione 2: Disposizioni transitorie
 
@@ -503,13 +503,13 @@ Il perseguimento e il giudizio dei reati secondo la presente legge spettano ai C
 
 <sup>1</sup> Chiunque, all’entrata in vigore della presente legge, conserva embrioni deve comunicarlo entro tre mesi all’autorità preposta all’autorizzazione. È applicabile l’articolo 11.
 
-<sup>2</sup> …[^64]
+<sup>2</sup> …[^65]
 
 ###### Art. 43 Rapporto di filiazione
 
 L’articolo 23 si applica anche ai figli concepiti, nell’ambito di un metodo di procreazione, con spermatozoi donati prima dell’entrata in vigore della presente legge.
 
-###### Art. 43a[^65] Disposizione transitoria della modifica del 12 dicembre 2014
+###### Art. 43a[^66] Disposizione transitoria della modifica del 12 dicembre 2014
 
 Il rapporto di valutazione e le proposte di cui all’articolo 14*a* capoverso 4 sono sottoposti al Consiglio federale per la prima volta al più tardi cinque anni dopo l’entrata in vigore della modifica del 12 dicembre 2014.
 
@@ -521,7 +521,7 @@ Il rapporto di valutazione e le proposte di cui all’articolo 14*a* capoverso 4
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 2001[^66]
+Data dell’entrata in vigore: 1° gennaio 2001[^67]
 
 [^1]: RS 101
 [^2]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
@@ -577,15 +577,16 @@ Data dell’entrata in vigore: 1° gennaio 2001[^66]
 [^52]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
 [^53]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
 [^54]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^55]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^55]: Nuovo testo giusta il n. I 26 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
 [^56]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
 [^57]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
 [^58]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
 [^59]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^60]: Introdotta dal n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^61]: Abrogata dal n. I della LF del 12 dic. 2014, con effetto dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^62]: Nuovo testo della comminatoria giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^63]: La mod. può essere consultata alla RU 2000 3055.
-[^64]: Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore fino al 31 dic. 2008 (RU 2003 3681; FF 2003 1045).
-[^65]: Introdotto dal n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
-[^66]: DCF del 4 dic. 2000.
+[^60]: Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^61]: Introdotta dal n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^62]: Abrogata dal n. I della LF del 12 dic. 2014, con effetto dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^63]: Nuovo testo della comminatoria giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^64]: La mod. può essere consultata alla RU 2000 3055.
+[^65]: Nuovo testo giusta il n. I della LF del 3 ott. 2003, in vigore fino al 31 dic. 2008 (RU 2003 3681; FF 2003 1045).
+[^66]: Introdotto dal n. I della LF del 12 dic. 2014, in vigore dal 1° set. 2017 (RU 2017 3641; FF 2013 5041).
+[^67]: DCF del 4 dic. 2000.
