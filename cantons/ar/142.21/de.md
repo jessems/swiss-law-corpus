@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.21"
 title: "Personalgesetz"
 lang: "de"
-version: "2019-06-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/142.21/versions/1260/show_as_json"
+version: "2023-07-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/142.21/versions/1470/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2481"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Personalgesetz
 
 (PG)
 
-vom 24.10.2005 (Stand 01.06.2019)
+vom 24.10.2005 (Stand 01.07.2023)
 
 Der Kantonsrat von Appenzell Ausserrhoden,
 
@@ -263,7 +263,7 @@ beschliesst:
 
 - a) während die oder der Angestellte schweizerischen obligatorischen Militär- oder Schutzdienst oder schweizerischen Zivildienst leistet sowie während 4 Wochen vorher und nachher, sofern die Dienstleistung mehr als 11 Kalendertage dauert;
 - b) während 180 Kalendertagen, an denen die oder der Angestellte ohne eigenes Verschulden durch Krankheit oder Unfall ganz oder teilweise an der Arbeitsleistung verhindert ist;
-- c) während der Schwangerschaft und in den 112 Kalendertagen nach der Geburt eines Kindes;
+- c) \* während der Schwangerschaft und in den 112 Kalendertagen nach der Geburt eines Kindes; die Sperrfrist verlängert sich im Falle von Art. 42 Abs. 2<sup>bis</sup> um die Dauer der Hospitalisierung, höchstens aber um 56 Kalendertage;
 - d) während die oder der Angestellte mit Zustimmung des Arbeitgebers an einer von der zuständigen Bundesbehörde angeordneten Dienstleistung für eine Hilfsaktion im Ausland teilnimmt.
 
 <sup>2</sup> Die Kündigungsfrist beginnt mit Empfang der Kündigung durch die Angestellte oder den Angestellten zu laufen.
@@ -372,9 +372,11 @@ beschliesst:
 
 ###### Art. 42 Lohnfortzahlung bei Mutterschaft
 
-<sup>1</sup> Die Lohnfortzahlung bei Mutterschaft richtet sich unter Vorbehalt von Abs. 2 nach dem Erwerbsersatzgesetz[^9].
+<sup>1</sup> Die Lohnfortzahlung bei Mutterschaft richtet sich unter Vorbehalt von Abs. 2 und 2<sup>bis</sup> nach dem Erwerbsersatzgesetz[^9]. \*
 
 <sup>2</sup> Die Lohnfortzahlung beträgt 100 % des Lohnes und dauert 112 Kalendertage. Der Mutterschaftsurlaub beginnt frühestens 14 Kalendertage vor der voraussichtlichen Geburt des Kindes und ist zusammenhängend zu beziehen.
+
+<sup>2<sup>bis</sup></sup> Hat das Kind mindestens 14 Kalendertage im Spital verbracht, verlängert sich die Lohnfortzahlung gemäss Abs. 2 um die Dauer der Hospitalisierung, höchstens aber um 56 Kalendertage. \*
 
 <sup>3</sup> Der Arbeitgeber schliesst für den Teil der Lohnfortzahlung, welcher die Leistungen nach EOG übersteigt, eine Versicherung ab. Die Prämie wird je zur Hälfte vom Arbeitgeber und den Angestellten getragen. \*
 
@@ -464,7 +466,7 @@ beschliesst:
 
 <sup>2</sup> Die Kalendertage der einzelnen Gründe einer Arbeitsverhinderung werden zusammengerechnet.
 
-<sup>3</sup> Der Bezug des Mutterschaftsurlaubes nach Art. 42 hat keine Kürzung des Ferienanspruches zur Folge.
+<sup>3</sup> Der Bezug des Mutterschafts-, Elternschafts-, Adoptions- oder Betreuungsurlaubs hat keine Kürzung des Ferienanspruches zur Folge. \*
 
 ###### Art. 52 Feiertage und Freitage
 
@@ -496,9 +498,21 @@ beschliesst:
 
 <sup>4</sup> Das Verfahren richtet sich nach Art. 53.
 
-###### Art. 54a \* Vaterschaftsurlaub
+###### Art. 54a \* Elternschaftsurlaub \*
 
-<sup>1</sup> Ein Angestellter hat Anspruch auf bezahlten Vaterschaftsurlaub von 5 Arbeitstagen. Dieser ist im ersten Lebensjahr des Kindes zu beziehen.
+<sup>1</sup> Angestellte haben bei Vaterschaft oder Elternschaft nach Art. 255*a* ZGB[^15] Anspruch auf einen bezahlten Urlaub von 10 Arbeitstagen. Dieser ist innerhalb eines Jahres seit der Geburt des Kindes zu beziehen. \*
+
+###### Art. 54b \* Adoptionsurlaub
+
+<sup>1</sup> Angestellte, welche ein weniger als vier Jahre altes Kind zur Adoption aufnehmen, haben Anspruch auf einen bezahlten Urlaub von 10 Arbeitstagen. Dieser ist innerhalb eines Jahres seit der Aufnahme des Kindes zu beziehen.
+
+<sup>2</sup> Kein Anspruch entsteht bei einer Stiefkindadoption nach Art. 264*c* ZGB[^16].
+
+###### Art. 54c \* Betreuungsurlaub
+
+<sup>1</sup> Angestellte, deren Kind im Sinne von Art. 16*o* EOG[^17] gesundheitlich schwer beeinträchtigt ist, haben Anspruch auf einen bezahlten Betreuungsurlaub von höchstens 70 Arbeitstagen. Pro Krankheitsfall oder Unfall entsteht nur ein Anspruch.
+
+<sup>2</sup> Der Betreuungsurlaub kann am Stück oder innerhalb einer Rahmenfrist von 18 Monaten tageweise bezogen werden.
 
 # (3.6.) VI. Weitere Rechte
 
@@ -680,7 +694,7 @@ beschliesst:
 
 <sup>3</sup> Verfügungen der übrigen Anstellungsbehörden können mit Rekurs beim Regierungsrat angefochten werden. \*
 
-<sup>4</sup> Beschwerde und Rekurs haben keine aufschiebende Wirkung; vorbehalten bleibt das Gesetz über die Verwaltungsrechtspflege[^15].
+<sup>4</sup> Beschwerde und Rekurs haben keine aufschiebende Wirkung; vorbehalten bleibt das Gesetz über die Verwaltungsrechtspflege[^18].
 
 <sup>5</sup> Beschwerde- und Rekursverfahren sind kostenlos. Bei missbräuchlichem Verhalten können der oder dem Angestellten die Kosten des Verfahrens ganz oder teilweise auferlegt werden.
 
@@ -690,7 +704,7 @@ beschliesst:
 
 ###### Art. 73 Ausführungsvorschriften
 
-<sup>1</sup> Der Kantonsrat erlässt die Besoldungsverordnung[^16] und der Regierungsrat erlässt die übrigen Ausführungsvorschriften. \*
+<sup>1</sup> Der Kantonsrat erlässt die Besoldungsverordnung[^19] und der Regierungsrat erlässt die übrigen Ausführungsvorschriften. \*
 
 ###### Art. 74 Aufhebung bisherigen Rechts
 
@@ -698,23 +712,23 @@ beschliesst:
 
 <sup>2</sup> Insbesondere werden aufgehoben:
 
-- a) die Angestelltenverordnung vom 16. November 1992[^17];
-- b) die Verordnung vom 11. Dezember 2001 über die Anstellung der Lehrenden an den kantonalen Schulen[^18];
-- c) die Verordnung vom 16. Dezember 1997 über die Anstellungsverhältnisse an den kantonalen Spitälern[^19];
-- d) die Verordnung vom 8. Januar 1991 über die Dienstverhältnisse des Betriebspersonals des kantonalen Tiefbauamtes[^20].
+- a) die Angestelltenverordnung vom 16. November 1992[^20];
+- b) die Verordnung vom 11. Dezember 2001 über die Anstellung der Lehrenden an den kantonalen Schulen[^21];
+- c) die Verordnung vom 16. Dezember 1997 über die Anstellungsverhältnisse an den kantonalen Spitälern[^22];
+- d) die Verordnung vom 8. Januar 1991 über die Dienstverhältnisse des Betriebspersonals des kantonalen Tiefbauamtes[^23].
 
-<sup>3</sup> Geändert werden:[^21]
+<sup>3</sup> Geändert werden:[^24]
 
-- a) Gesetz vom 24. September 2000 über Schule und Bildung[^22];
-- b) Gesetz vom 12. März 2000 über die öffentliche Krankenpflege[^23];
-- c) Polizeigesetz vom 13. Mai 2002[^24]
-- d) Verordnung vom 10. Dezember 2002 zum Polizeigesetz[^25];
-- e) Verordnung vom 15. November 1999 über die Besoldung und die berufliche Vorsorge der Mitglieder des Regierungsrates[^26];
-- f) Verordnung vom 26. März 2001 über die Anstellung der Lehrenden an den Volksschulen[^27];
-- g) Verordnung vom 8. Juni 2000 über den Betrieb des Spitalverbundes AR[^28];
-- h) Verordnung vom 23. Oktober 1995 über die Gebäude- und Grundstückversicherung (Assekuranzverordnung)[^29];
-- i) Verordnung vom 8. Februar 1997 über die Organisation der Ausgleichskasse[^30];
-- j) Verordnung vom 16. November 1992 zum Bundesgesetz über die Invalidenversicherung[^31].
+- a) Gesetz vom 24. September 2000 über Schule und Bildung[^25];
+- b) Gesetz vom 12. März 2000 über die öffentliche Krankenpflege[^26];
+- c) Polizeigesetz vom 13. Mai 2002[^27]
+- d) Verordnung vom 10. Dezember 2002 zum Polizeigesetz[^28];
+- e) Verordnung vom 15. November 1999 über die Besoldung und die berufliche Vorsorge der Mitglieder des Regierungsrates[^29];
+- f) Verordnung vom 26. März 2001 über die Anstellung der Lehrenden an den Volksschulen[^30];
+- g) Verordnung vom 8. Juni 2000 über den Betrieb des Spitalverbundes AR[^31];
+- h) Verordnung vom 23. Oktober 1995 über die Gebäude- und Grundstückversicherung (Assekuranzverordnung)[^32];
+- i) Verordnung vom 8. Februar 1997 über die Organisation der Ausgleichskasse[^33];
+- j) Verordnung vom 16. November 1992 zum Bundesgesetz über die Invalidenversicherung[^34].
 
 ###### Art. 75 Neues Recht
 
@@ -728,7 +742,7 @@ beschliesst:
 
 ###### Art. 76 Übergangsbestimmung betreffend Besoldung
 
-<sup>1</sup> Die zuletzt bezogenen Löhne werden in die neuen Arbeitsverträge übernommen. Vorbehalten bleiben Lohnanpassungen infolge des Ausgleichs lohnrelevanter Änderungen aufgrund der Auswirkungen der Globalbilanz. Zulagen und Spesen werden nach den neuen Bestimmungen in der Besoldungsverordnung[^32] und deren Ausführungsvorschriften ausgerichtet.
+<sup>1</sup> Die zuletzt bezogenen Löhne werden in die neuen Arbeitsverträge übernommen. Vorbehalten bleiben Lohnanpassungen infolge des Ausgleichs lohnrelevanter Änderungen aufgrund der Auswirkungen der Globalbilanz. Zulagen und Spesen werden nach den neuen Bestimmungen in der Besoldungsverordnung[^35] und deren Ausführungsvorschriften ausgerichtet.
 
 ###### Art. 77 Übergangsbestimmung betreffend ordentliche und vorzeitige Pensionierung
 
@@ -739,13 +753,17 @@ beschliesst:
 
 <sup>2</sup> Eine vorzeitige Pensionierung ist mit Inkrafttreten dieses Gesetzes nur noch nach neuem Recht (Art. 20) möglich.
 
-<sup>3</sup> Für ordentliche und vorzeitige Pensionierungen, die vor Inkrafttreten dieses Gesetzes erfolgten, gilt bisheriges Recht bezüglich der Übergangsleistungen bis zum Pensionsalter nach dem Bundesgesetz über die Alters- und Hinterlassenenversicherung[^33]
+<sup>3</sup> Für ordentliche und vorzeitige Pensionierungen, die vor Inkrafttreten dieses Gesetzes erfolgten, gilt bisheriges Recht bezüglich der Übergangsleistungen bis zum Pensionsalter nach dem Bundesgesetz über die Alters- und Hinterlassenenversicherung[^36]
+
+###### Art. 77a \* Übergangsbestimmung zur Änderung vom 27. März 2023
+
+<sup>1</sup> Der Anspruch auf Vaterschaftsurlaub für Geburten, die sich vor dem Inkrafttreten dieser Änderung ereigneten, richtet sich nach dem bisherigen Recht.
 
 ###### Art. 78 Referendum und Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.[^34]
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.[^37]
 
-<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^35]
+<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^38]
 
 Lf. Nr. / Abl. 936
 
@@ -882,6 +900,15 @@ Lf. Nr. / Abl. 936
 | 24.09.2018 | 01.06.2019 | Art. 10 | aufgehoben | 1367 / 2018, S. 1336 |
 | 24.09.2018 | 01.06.2019 | Art. 70 Abs. 2, c) | geändert | 1367 / 2018, S. 1336 |
 | 24.09.2018 | 01.06.2019 | Art. 70 Abs. 2, d) | eingefügt | 1367 / 2018, S. 1336 |
+| 27.03.2023 | 01.07.2023 | Art. 29 Abs. 1, c) | geändert | 24 / 16.06.2023 |
+| 27.03.2023 | 01.07.2023 | Art. 42 Abs. 1 | geändert | 24 / 16.06.2023 |
+| 27.03.2023 | 01.07.2023 | Art. 42 Abs. 2<sup>bis</sup> | eingefügt | 24 / 16.06.2023 |
+| 27.03.2023 | 01.07.2023 | Art. 51 Abs. 3 | geändert | 24 / 16.06.2023 |
+| 27.03.2023 | 01.07.2023 | Art. 54a | Titel geändert | 24 / 16.06.2023 |
+| 27.03.2023 | 01.07.2023 | Art. 54a Abs. 1 | geändert | 24 / 16.06.2023 |
+| 27.03.2023 | 01.07.2023 | Art. 54b | eingefügt | 24 / 16.06.2023 |
+| 27.03.2023 | 01.07.2023 | Art. 54c | eingefügt | 24 / 16.06.2023 |
+| 27.03.2023 | 01.07.2023 | Art. 77a | eingefügt | 24 / 16.06.2023 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -936,6 +963,7 @@ Lf. Nr. / Abl. 936
 | Art. 24 Abs. 3 | 26.09.2016 | 01.01.2017 | geändert | 1317 / 2016, S. 1304 |
 | Art. 25 Abs. 1 | 26.09.2016 | 01.01.2017 | geändert | 1317 / 2016, S. 1304 |
 | Art. 27 Abs. 1 | 26.09.2016 | 01.01.2017 | geändert | 1317 / 2016, S. 1304 |
+| Art. 29 Abs. 1, c) | 27.03.2023 | 01.07.2023 | geändert | 24 / 16.06.2023 |
 | Art. 30 Abs. 3 | 26.09.2016 | 01.01.2017 | geändert | 1317 / 2016, S. 1304 |
 | Art. 33 Abs. 1 | 26.09.2016 | 01.01.2017 | geändert | 1317 / 2016, S. 1304 |
 | Art. 33 Abs. 3 | 26.09.2016 | 01.01.2017 | aufgehoben | 1317 / 2016, S. 1304 |
@@ -958,6 +986,8 @@ Lf. Nr. / Abl. 936
 | Art. 39 | 26.09.2016 | 01.01.2017 | aufgehoben | 1317 / 2016, S. 1304 |
 | Art. 40 Abs. 2 | 26.09.2016 | 01.01.2017 | geändert | 1317 / 2016, S. 1304 |
 | Art. 41 Abs. 3 | 26.09.2016 | 01.01.2017 | geändert | 1317 / 2016, S. 1304 |
+| Art. 42 Abs. 1 | 27.03.2023 | 01.07.2023 | geändert | 24 / 16.06.2023 |
+| Art. 42 Abs. 2<sup>bis</sup> | 27.03.2023 | 01.07.2023 | eingefügt | 24 / 16.06.2023 |
 | Art. 42 Abs. 3 | 26.09.2016 | 01.01.2017 | geändert | 1317 / 2016, S. 1304 |
 | Art. 44 Abs. 1<sup>bis</sup> | 26.09.2016 | 01.01.2017 | eingefügt | 1317 / 2016, S. 1304 |
 | Art. 44 Abs. 2 | 26.09.2016 | 01.01.2017 | geändert | 1317 / 2016, S. 1304 |
@@ -977,11 +1007,16 @@ Lf. Nr. / Abl. 936
 | Art. 48 Abs. 1, b) | 26.09.2016 | 01.01.2017 | geändert | 1317 / 2016, S. 1304 |
 | Art. 48 Abs. 1, c) | 26.09.2016 | 01.01.2017 | eingefügt | 1317 / 2016, S. 1304 |
 | Art. 48 Abs. 2 | 26.09.2016 | 01.01.2017 | geändert | 1317 / 2016, S. 1304 |
+| Art. 51 Abs. 3 | 27.03.2023 | 01.07.2023 | geändert | 24 / 16.06.2023 |
 | Art. 52 Abs. 4 | 26.09.2016 | 01.01.2017 | eingefügt | 1317 / 2016, S. 1304 |
 | Art. 53 Abs. 1 | 26.09.2016 | 01.01.2017 | geändert | 1317 / 2016, S. 1304 |
 | Art. 53 Abs. 2 | 26.09.2016 | 01.01.2017 | geändert | 1317 / 2016, S. 1304 |
 | Art. 53 Abs. 3 | 26.09.2016 | 01.01.2017 | geändert | 1317 / 2016, S. 1304 |
 | Art. 54a | 26.09.2016 | 01.01.2017 | eingefügt | 1318 / 2016, S. 1317 |
+| Art. 54a | 27.03.2023 | 01.07.2023 | Titel geändert | 24 / 16.06.2023 |
+| Art. 54a Abs. 1 | 27.03.2023 | 01.07.2023 | geändert | 24 / 16.06.2023 |
+| Art. 54b | 27.03.2023 | 01.07.2023 | eingefügt | 24 / 16.06.2023 |
+| Art. 54c | 27.03.2023 | 01.07.2023 | eingefügt | 24 / 16.06.2023 |
 | Art. 56 Abs. 1 | 26.09.2016 | 01.01.2017 | geändert | 1317 / 2016, S. 1304 |
 | Art. 56 Abs. 4 | 26.09.2016 | 01.01.2017 | geändert | 1317 / 2016, S. 1304 |
 | Art. 56 Abs. 5 | 26.09.2016 | 01.01.2017 | geändert | 1317 / 2016, S. 1304 |
@@ -1016,6 +1051,7 @@ Lf. Nr. / Abl. 936
 | Art. 71 | 26.09.2016 | 01.01.2017 | aufgehoben | 1317 / 2016, S. 1304 |
 | Art. 72 | 26.09.2016 | 01.01.2017 | aufgehoben | 1317 / 2016, S. 1304 |
 | Art. 73 Abs. 1 | 26.09.2016 | 01.01.2017 | geändert | 1317 / 2016, S. 1304 |
+| Art. 77a | 27.03.2023 | 01.07.2023 | eingefügt | 24 / 16.06.2023 |
 
 [^1]: KV (bGS 111.1)
 [^2]: Im Sinne von Art. 27 Organisationsgesetz (OrG; bGS 142.12)
@@ -1031,24 +1067,27 @@ Lf. Nr. / Abl. 936
 [^12]: BVO (bGS 142.211)
 [^13]: FamZG (SR 836.2)
 [^14]: EOG (SR 834.1)
-[^15]: VRPG (bGS 143.1)
-[^16]: BVO (bGS 142.211)
-[^17]: bGS 142.211 (lf. Nr. 749)
-[^18]: bGS 413.12 (lf. Nr. 764)
-[^19]: bGS 812.111.1 (lf. Nr. 654)
-[^20]: bGS 713.1 (lf. Nr. 355)
-[^21]: Die Änderungen wurden in den betroffenen Erlassen eingefügt.
-[^22]: bGS 411.0
-[^23]: bGS 812.11
-[^24]: bGS 521.1
-[^25]: bGS 521.11
-[^26]: bGS 142.13
-[^27]: bGS 412.21
-[^28]: bGS 812.111
-[^29]: bGS 862.11
-[^30]: bGS 831.1
-[^31]: bGS 832.21
-[^32]: BVO (bGS 142.211)
-[^33]: AHVG (SR 831.10)
-[^34]: Die Referendumsfrist ist am 27. Dezember 2005 ungenützt abgelaufen (RRB vom 3. Januar 2006; Abl. 2006, S. 5).
-[^35]: 1. Januar 2008 (RRB vom 20. November 2007; Abl. 2007, S. 1207)
+[^15]: SR 210
+[^16]: SR 210
+[^17]: SR 834.1
+[^18]: VRPG (bGS 143.1)
+[^19]: BVO (bGS 142.211)
+[^20]: bGS 142.211 (lf. Nr. 749)
+[^21]: bGS 413.12 (lf. Nr. 764)
+[^22]: bGS 812.111.1 (lf. Nr. 654)
+[^23]: bGS 713.1 (lf. Nr. 355)
+[^24]: Die Änderungen wurden in den betroffenen Erlassen eingefügt.
+[^25]: bGS 411.0
+[^26]: bGS 812.11
+[^27]: bGS 521.1
+[^28]: bGS 521.11
+[^29]: bGS 142.13
+[^30]: bGS 412.21
+[^31]: bGS 812.111
+[^32]: bGS 862.11
+[^33]: bGS 831.1
+[^34]: bGS 832.21
+[^35]: BVO (bGS 142.211)
+[^36]: AHVG (SR 831.10)
+[^37]: Die Referendumsfrist ist am 27. Dezember 2005 ungenützt abgelaufen (RRB vom 3. Januar 2006; Abl. 2006, S. 5).
+[^38]: 1. Januar 2008 (RRB vom 20. November 2007; Abl. 2007, S. 1207)
