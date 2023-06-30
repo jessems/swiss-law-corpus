@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/151"
 title: "Verordnung des EDI vom 16. Dezember 2016 über die Höchstgehalte für Pestizidrückstände in oder auf Erzeugnissen pflanzlicher und tierischer Herkunft (VPRH)"
 short: "VPRH"
 lang: "de"
-version: "2022-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/151/20221015/de/xml/fedlex-data-admin-ch-eli-cc-2017-151-20221015-de-xml-4.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/151/20230701/de/xml/fedlex-data-admin-ch-eli-cc-2017-151-20230701-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI <br>über die Höchstgehalte für Pestizidrückstände in ode
 
 (VPRH)
 
-vom 16. Dezember 2016 (Stand am 15. Oktober 2022)
+vom 16. Dezember 2016 (Stand am 1. Juli 2023)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -123,7 +123,7 @@ Unter Anhang 1 fallende Erzeugnisse dürfen nicht in Verkehr gebracht werden, we
 - a. die in Anhang 2 festgelegten Rückstandshöchstgehalte, einschliesslich der Rückstandhöchstgehalte für verarbeitet und vermischte Erzeugnisse nach Artikel 5;
 - b. 0,01 mg/kg bei Erzeugnissen, die in Anhang 1 einen EU-Code haben und Buchstabe a nicht entsprechen, sofern die betreffenden Wirkstoffe nicht in Anhang 3 aufgeführt sind.
 
-<sup>2</sup> ...[^16]
+<sup>2</sup> …[^16]
 
 <sup>3</sup>
 
@@ -175,6 +175,10 @@ Lebensmittel, die der Änderung vom 12. März 2018 nicht genügen, dürfen noch 
 
 Lebensmittel, die der Änderung vom 26. September 2022 nicht entsprechen, dürfen noch bis zum 14. April 2023 nach bisherigem Recht eingeführt und hergestellt und noch bis zum Abbau der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
 
+###### Art. 13d[^22] Übergangsbestimmung zur Änderung vom 31. Mai 2023
+
+Lebensmittel, die der Änderung vom 31. Mai 2023 nicht entsprechen, dürfen noch bis zum 1. Januar 2024 nach bisherigem Recht eingeführt und hergestellt und noch bis zum Abbau der Bestände an Konsumentinnen und Konsumenten abgegeben werden.
+
 ###### Art. 14 Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2017 in Kraft.
@@ -187,7 +191,7 @@ Anhang 1
 
 ## 1 Erläuterung
 
-Es gilt die Liste der Erzeugnisse pflanzlicher und tierischer Herkunft nach Anhang I Teil A und Teil B der Verordnung (EG) Nr. 396/2005[^22]. Nicht in dieser Liste aufgeführte Erzeugnisse werden in der Tabelle in diesem Anhang aufgeführt.
+Es gilt die Liste der Erzeugnisse pflanzlicher und tierischer Herkunft nach Anhang I Teil A und Teil B der Verordnung (EG) Nr. 396/2005[^23]. Nicht in dieser Liste aufgeführte Erzeugnisse werden in der Tabelle in diesem Anhang aufgeführt.
 
 ## 2 Erläuterung zu Anhang I der Verordnung (EG) Nr. 396/2005
 
@@ -209,7 +213,7 @@ Anhang 2
 
 (Art. 3 Abs. 3 und 5 sowie 8 Abs. 1 Bst. a und 3 Bst. c)
 
-# Zulässige Höchstgehalte für Pestizidrückstände[^23]
+# Zulässige Höchstgehalte für Pestizidrückstände[^24]
 
 Anhang 3
 
@@ -404,10 +408,11 @@ In dieser Tabelle sind Wirkstoff-Erzeugnis-Kombinationen aufgeführt, für die d
 [^14]: SR 916.161
 [^15]: SR 813.12
 [^16]: Aufgehoben durch Ziff. I der V des EDI vom 27. Mai 2020, mit Wirkung seit 1. Juli 2020 (AS 2020 2239).
-[^17]: [AS 1995 2893, 2002 955, 2005 5749, 2008 793 4475 6027, 2009 4741, 2011 1985, 2012 2147, 2013 4715, 2015 3219]
+[^17]: [AS 1995 2893; 2002 955; 2005 5749; 2008 793, 4475, 6027; 2009 4741; 2011 1985; 2012 2147; 2013 4715; 2015 3219]
 [^18]: SR 916.161
 [^19]: Eingefügt durch Ziff. I der V des BLV vom 12. März 2018, in Kraft seit 1. Mai 2018 (AS 2018 1281).
 [^20]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2239).
 [^21]: Eingefügt durch Ziff. I der V des BLV vom 26. Sept. 2022, in Kraft seit 15. Oktober 2022 (AS 2022 563).
-[^22]: Verordnung (EG) Nr. 396/2005 des Europäischen Parlaments und des Rates vom 23. Februar 2005 über Höchstgehalte an Pestizidrückständen in oder auf Lebens- und Futtermitteln pflanzlichen und tierischen Ursprungs und zur Änderung der Richtlinie 91/414/EWG des Rates, ABl. L 70 vom 16.3.2005, S. 1; zuletzt geändert durch Verordnung (EU) 2018/1049, ABl. L 189 vom 26.7.2018, S. 9.
-[^23]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröf-fentlicht. Er kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2022/563 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^22]: Eingefügt durch Ziff. I der V des BLV vom 31. Mai 2023, in Kraft seit 1. Juli 2023 (AS 2023 289).
+[^23]: Verordnung (EG) Nr. 396/2005 des Europäischen Parlaments und des Rates vom 23. Februar 2005 über Höchstgehalte an Pestizidrückständen in oder auf Lebens- und Futtermitteln pflanzlichen und tierischen Ursprungs und zur Änderung der Richtlinie 91/414/EWG des Rates, ABl. L 70 vom 16.3.2005, S. 1; zuletzt geändert durch Verordnung (EU) 2018/1049, ABl. L 189 vom 26.7.2018, S. 9.
+[^24]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2023/289 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
