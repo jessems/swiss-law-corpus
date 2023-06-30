@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1828_1828_1828"
 title: "Loi fédérale du 9 octobre 1992 sur la protection des topographies de produits semi-conducteurs (Loi sur les topographies, LTo)"
 short: "LTo"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1828_1828_1828/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1993-1828_1828_1828-20220101-fr-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1828_1828_1828/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-1993-1828_1828_1828-20230701-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur la protection des topographies <br>de produits semi-conduc
 
 (Loi sur les topographies, LTo)
 
-du 9 octobre 1992 (Etat le 1<sup>er</sup> janvier 2022)
+du 9 octobre 1992 (État le 1<sup>er</sup> juillet 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -115,17 +115,17 @@ Sur plainte du lésé, est puni d’une peine privative de liberté d’un an au
 - b. propose au public, aliène, loue, prête ou, de quelque autre manière, met en circulation une topographie ou l’importe à ces fins;
 - c. refuse de déclarer aux autorités compétentes la provenance des objets qui ont été produits ou mis en circulation de manière illicite et qui se trouvent en sa possession.
 
-<sup>2</sup> Si l’auteur d’une infraction au sens de l’al. 1 agit par métier, il est poursuivi d’office. La peine est une peine privative de liberté de cinq ans au plus ou une peine pécuniaire. En cas de peine privative de liberté, une peine pécuniaire est également prononcée.
+<sup>2</sup> Si l’auteur d’une infraction au sens de l’al. 1 agit par métier, il est poursuivi d’office. La peine est une peine privative de liberté de cinq ans au plus ou une peine pécuniaire. …[^7]
 
-###### Art. 12[^7] Intervention de l’Office fédéral de la douane et de la sécurité des frontières
+###### Art. 12[^8] Intervention de l’Office fédéral de la douane et de la sécurité des frontières
 
-L’intervention de l’Office fédéral de la douane et de la sécurité des frontières est régie par les art. 75 à 77*h* de la loi du 9 octobre 1992 sur le droit d’auteur[^8].
+L’intervention de l’Office fédéral de la douane et de la sécurité des frontières est régie par les art. 75 à 77*h* de la loi du 9 octobre 1992 sur le droit d’auteur[^9].
 
 # Chapitre 2 Registre des topographies
 
 ###### Art. 13 Compétence
 
-L’Institut fédéral de la propriété intellectuelle[^9] (IPI)[^10] tient le registre des topographies.
+L’Institut fédéral de la propriété intellectuelle[^10] (IPI)[^11] tient le registre des topographies.
 
 ###### Art. 14 Dépôt de la demande d’inscription
 
@@ -157,7 +157,7 @@ Il procède à la radiation totale ou partielle de la topographie lorsque:
 
 Contre émolument, chacun peut consulter le registre et les dossiers de demande et obtenir des renseignements sur le contenu de ces documents.
 
-###### Art. 16a[^11] Communication électronique avec les autorités
+###### Art. 16a[^12] Communication électronique avec les autorités
 
 <sup>1</sup> Le Conseil fédéral peut autoriser l’IPI à réglementer les communications par voie électronique dans le cadre des dispositions générales de la procédure fédérale.
 
@@ -169,7 +169,7 @@ Contre émolument, chacun peut consulter le registre et les dossiers de demande 
 
 <sup>5</sup> Les publications de l’IPI peuvent être présentées sous forme électronique; la version électronique ne fait cependant foi que si les données sont publiées exclusivement sous forme électronique.
 
-###### Art. 17[^12]
+###### Art. 17[^13]
 
 # Chapitre 3 Dispositions finales
 
@@ -199,9 +199,9 @@ Le Conseil fédéral édicte les dispositions d’exécution.
 
 <sup>1</sup> La présente loi est sujette au référendum facultatif.
 
-<sup>2</sup> Elle entre en vigueur à la même date que la loi du 9 octobre 1992 sur le droit d’auteur[^13].
+<sup>2</sup> Elle entre en vigueur à la même date que la loi du 9 octobre 1992 sur le droit d’auteur[^14].
 
-Date de l’entrée en vigueur:[^14] 1<sup>er</sup> juillet 1993 <br>Art. 17: 1<sup>er</sup> janvier 1994
+Date de l’entrée en vigueur:[^15] 1<sup>er</sup> juillet 1993 <br>Art. 17: 1<sup>er</sup> janvier 1994
 
 [^1]: RS 101
 [^2]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
@@ -209,11 +209,12 @@ Date de l’entrée en vigueur:[^14] 1<sup>er</sup> juillet 1993 <br>Art. 17: 1<
 [^4]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
 [^5]: RS 231.1
 [^6]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^7]: Nouvelle teneur selon le ch. I 2 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
-[^8]: RS 231.1
-[^9]: Nouvelle expression selon l’annexe ch. 3 de la LF du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1er janv. 2005 (RO 2004 5085; FF 2001 5423).
-[^10]: Nouvelle expression selon l’annexe ch. 4 de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711). Il a été tenu compte de cette mod. dans tout le texte.
-[^11]: Introduit par l’annexe ch. 3 de la LF du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1er janv. 2005 (RO 2004 5085; FF 2001 5423).
-[^12]: Abrogé par l’annexe ch. 20 de la LF du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^13]: RS 231.1
-[^14]: ACF du 26 avr. 1993
+[^7]: Phrase abrogée par le ch. I 5 de la LF du 17 déc. 2021 sur l’harmonisation des peines, avec effet au 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^8]: Nouvelle teneur selon le ch. I 2 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^9]: RS 231.1
+[^10]: Nouvelle expression selon l’annexe ch. 3 de la LF du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1er janv. 2005 (RO 2004 5085; FF 2001 5423).
+[^11]: Nouvelle expression selon l’annexe ch. 4 de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711). Il a été tenu compte de cette mod. dans tout le texte.
+[^12]: Introduit par l’annexe ch. 3 de la LF du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1er janv. 2005 (RO 2004 5085; FF 2001 5423).
+[^13]: Abrogé par l’annexe ch. 20 de la LF du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^14]: RS 231.1
+[^15]: ACF du 26 avr. 1993

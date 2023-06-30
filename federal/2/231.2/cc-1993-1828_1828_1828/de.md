@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1828_1828_1828"
 title: "Bundesgesetz vom 9. Oktober 1992 über den Schutz von Topographien von Halbleitererzeugnissen (Topographiengesetz, ToG)"
 short: "ToG"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1828_1828_1828/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1993-1828_1828_1828-20220101-de-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1828_1828_1828/20230701/de/xml/fedlex-data-admin-ch-eli-cc-1993-1828_1828_1828-20230701-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über den Schutz von Topographien <br>von Halbleitererzeugnissen
 
 (Topographiengesetz, ToG)
 
-vom 9. Oktober 1992 (Stand am 1. Januar 2022)
+vom 9. Oktober 1992 (Stand am 1. Juli 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -115,17 +115,17 @@ Auf Antrag der in ihren Rechten verletzten Person wird mit Freiheitsstrafe bis z
 - b. eine Topographie oder nachgebildete Ausführungen einer Topographie in Verkehr bringt, anbietet, veräussert, vermietet, verleiht oder sonst wie verbreitet oder zu diesen Zwecken einführt;
 - c. sich weigert, der zuständigen Behörde die Herkunft der in seinem Besitz befindlichen Gegenstände, die widerrechtlich hergestellt oder in Verkehr gebracht worden sind, anzugeben.[^7]
 
-<sup>2</sup> Wer eine Tat nach Absatz 1 gewerbsmässig begangen hat, wird von Amtes wegen verfolgt. Die Strafe ist Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe. Mit der Freiheitsstrafe ist eine Geldstrafe zu verbinden.[^8]
+<sup>2</sup> Wer eine Tat nach Absatz 1 gewerbsmässig begangen hat, wird von Amtes wegen verfolgt. Die Strafe ist Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe. …[^8] [^9]
 
-###### Art. 12[^9] Hilfeleistung durch das Bundesamt für Zoll und Grenzsicherheit
+###### Art. 12[^10] Hilfeleistung durch das Bundesamt für Zoll und Grenzsicherheit
 
-Die Hilfeleistung durch das Bundesamt für Zoll und Grenzsicherheit richtet sich nach den Artikeln 75–77*h*des Urheberrechtsgesetzes vom 9. Oktober 1992[^10].
+Die Hilfeleistung durch das Bundesamt für Zoll und Grenzsicherheit richtet sich nach den Artikeln 75–77*h*des Urheberrechtsgesetzes vom 9. Oktober 1992[^11].
 
 # 2. Kapitel: Das Register
 
 ###### Art. 13 Zuständigkeit
 
-Das Eidgenössische Institut für Geistiges Eigentum[^11] (IGE)[^12] führt das Register über die Topographien.
+Das Eidgenössische Institut für Geistiges Eigentum[^12] (IGE)[^13] führt das Register über die Topographien.
 
 ###### Art. 14 Anmeldung
 
@@ -157,7 +157,7 @@ Es löscht die Eintragung der Topographie ganz oder teilweise, wenn:
 
 Jede Person kann gegen Gebühr in das Register und die Anmeldungsunterlagen Einsicht nehmen und über den Inhalt der Dokumente Auskünfte einholen.
 
-###### Art. 16a[^13] Elektronischer Behördenverkehr
+###### Art. 16a[^14] Elektronischer Behördenverkehr
 
 <sup>1</sup> Der Bundesrat kann das IGE ermächtigen, die elektronische Kommunikation im Rahmen der allgemeinen Bestimmungen der Bundesrechtspflege zu regeln.
 
@@ -169,7 +169,7 @@ Jede Person kann gegen Gebühr in das Register und die Anmeldungsunterlagen Eins
 
 <sup>5</sup> Die Veröffentlichungen des IGE können in elektronischer Form erfolgen; die elektronische Fassung ist jedoch nur massgebend, wenn die Daten ausschliesslich elektronisch veröffentlicht werden.
 
-###### Art. 17[^14]
+###### Art. 17[^15]
 
 # 3. Kapitel: Schlussbestimmungen
 
@@ -199,9 +199,9 @@ Der Bundesrat erlässt die Ausführungsbestimmungen.
 
 <sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-<sup>2</sup> Es tritt gleichzeitig mit dem Urheberrechtsgesetz vom 9. Oktober 1992[^15] in Kraft.
+<sup>2</sup> Es tritt gleichzeitig mit dem Urheberrechtsgesetz vom 9. Oktober 1992[^16] in Kraft.
 
-Datum des Inkrafttretens:[^16] 1. Juli 1993 <br>Art. 17: 1. Januar 1994
+Datum des Inkrafttretens:[^17] 1. Juli 1993 <br>Art. 17: 1. Januar 1994
 
 [^1]: SR 101
 [^2]: Fassung gemäss Anhang Ziff. 4 des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533).
@@ -210,12 +210,13 @@ Datum des Inkrafttretens:[^16] 1. Juli 1993 <br>Art. 17: 1. Januar 1994
 [^5]: SR 231.1
 [^6]: Fassung gemäss Anhang Ziff. 2 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
 [^7]: Fassung gemäss Anhang Ziff. 2 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^8]: Fassung gemäss Anhang Ziff. 2 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
-[^9]: Fassung gemäss Ziff. I 2 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
-[^10]: SR 231.1
-[^11]: Bezeichnung gemäss Anhang Ziff. 3 des BG vom 19. Dez. 2003 über die elektronische Signatur, in Kraft seit 1. Jan. 2005 (AS 2004 5085; BBl 2001 5679). Diese Änd. ist im ganzen Erlass berücksichtigt.
-[^12]: Ausdruck gemäss Anhang Ziff. 4 des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533). Die Änd. wurde im ganzen Text berücksichtigt.
-[^13]: Eingefügt durch Anhang Ziff. 3 des BG vom 19. Dez. 2003 über die elektronische Signatur, in Kraft seit 1. Jan. 2005 (AS 2004 5085; BBl 2001 5679).
-[^14]: Aufgehoben durch Anhang Ziff. 20 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^15]: SR 231.1
-[^16]: BRB vom 26. April 1993
+[^8]: Dritter Satz aufgehoben durch Ziff. I 5 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, mit Wirkung seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^9]: Fassung gemäss Anhang Ziff. 2 des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008 (AS 2008 2551; BBl 2006 1).
+[^10]: Fassung gemäss Ziff. I 2 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^11]: SR 231.1
+[^12]: Bezeichnung gemäss Anhang Ziff. 3 des BG vom 19. Dez. 2003 über die elektronische Signatur, in Kraft seit 1. Jan. 2005 (AS 2004 5085; BBl 2001 5679). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^13]: Ausdruck gemäss Anhang Ziff. 4 des BG vom 21. Juni 2013, in Kraft seit 1. Jan. 2017 (AS 2015 3631; BBl 2009 8533). Die Änd. wurde im ganzen Text berücksichtigt.
+[^14]: Eingefügt durch Anhang Ziff. 3 des BG vom 19. Dez. 2003 über die elektronische Signatur, in Kraft seit 1. Jan. 2005 (AS 2004 5085; BBl 2001 5679).
+[^15]: Aufgehoben durch Anhang Ziff. 20 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^16]: SR 231.1
+[^17]: BRB vom 26. April 1993
