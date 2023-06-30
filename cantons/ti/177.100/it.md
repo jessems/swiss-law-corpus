@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "177.100"
 title: "Legge sull’organizzazione giudiziaria"
 lang: "it"
-version: "2022-03-01"
-source: "https://www.lexfind.ch/tolv/214455/it"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/230810/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32191"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Legge
 sull’organizzazione giudiziaria
 (LOG)1
-(del 10 maggio 2006)
+del 10 maggio 2006 (stato 1° luglio 2023)
 IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
 visto il messaggio 5 luglio 2005 n. 5675 del Consiglio di Stato;
@@ -200,8 +200,8 @@ pace, gli assessori-giurati di primo grado e gli assessori-giurati di appello as
 di giugno.16
 2I giudici dei provvedimenti coercitivi e i procuratori pubblici assumono il loro ufficio il 1° di gennaio.
 3Il presidente e i periti del Tribunale di espropriazione assumono il loro ufficio il 1° di aprile.
-Scadenza del mandato e cessazione dell’attività17
-Art. 2118 1Il mandato conferito a tutti i magistrati cessa al 31 dicembre dell’anno in cui hanno
+Scadenza del mandato e cessazione dell’attività
+Art. 2117 1Il mandato conferito a tutti i magistrati cessa al 31 dicembre dell’anno in cui hanno
 raggiunto il 70° anno di età, rispettivamente al 30 giugno se il limite di età è raggiunto nel primo
 semestre.
 1bisIl capoverso precedente non si applica agli assessori-giurati.
@@ -210,10 +210,10 @@ a domandare il rinnovo della carica con un preavviso di almeno sei mesi sulla da
 dell’attività; su domanda motivata del magistrato, l’Ufficio presidenziale può ridurre questo termine se
 nessun interesse essenziale vi si oppone.
 Dichiarazione di fedeltà
-Art. 2219 1I giudici ordinari, gli assessori-giurati di primo grado, gli assessori-giurati di appello e i
+Art. 2218 1I giudici ordinari, gli assessori-giurati di primo grado, gli assessori-giurati di appello e i
 periti del Tribunale di espropriazione assumono la carica con il rilascio della dichiarazione di fedeltà
 alla Costituzione e alle leggi, firmando l’attestato che viene loro consegnato dal presidente del Gran
-Consiglio.20
+Consiglio.19
 2I giudici supplenti ordinari e straordinari assumono la carica con il rilascio della dichiarazione di fedeltà
 alla Costituzione e alle leggi, firmando il relativo attestato che viene loro consegnato dal rispettivo
 ufficio.
@@ -224,9 +224,9 @@ Vacanza di seggi
 1Se un seggio diventa vacante per decesso, dimissioni o altre cause, la successione
 Art. 23
 avviene tempestivamente secondo la procedura prevista per l’elezione.
-1bisEntro un mese dalla notizia di una vacanza, il Tribunale di appello comunica all’Ufficio presidenziale
-del Gran Consiglio quale sezione deve essere completata e in quale camera il nuovo giudice sarà
-attivo in via principale.21
+1bisEntro un mese dalla notizia di una vacanza, il Tribunale di appello comunica alla Commissione
+giustizia e diritti del Gran Consiglio quale sezione deve essere completata e in quale camera il nuovo
+giudice sarà attivo in via principale.20
 2Il nuovo magistrato viene eletto per il restante periodo di nomina.
 Supplenze durevoli
 Art. 24
@@ -245,13 +245,13 @@ Udienze e deliberazioni
 15 Art. modificato dal DL 15.12.2010; in vigore dal 1.1.2011 - BU 2010, 528; precedenti modifiche: BU
 2007, 5; BU 2010, 245.
 16 Cpv. modificato dalla L 15.12.2011; in vigore dal 7.2.2012 - BU 2012, 69.
-17 Nota marginale modificata dalla L 21.6.2010; in vigore dal 13.8.2010 - BU 2010, 291.
-18 Art. modificato dalla L 15.12.2011; in vigore dal 7.2.2012 - BU 2012, 69; precedenti modifiche: BU 2010,
+17 Art. modificato dalla L 15.12.2011; in vigore dal 7.2.2012 - BU 2012, 69; precedenti modifiche: BU 2010,
 245, 291 e 528.
-19 Art. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 245; precedente modifica: BU 2007,
+18 Art. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 245; precedente modifica: BU 2007,
 5.
-20 Cpv. modificato dalla L 15.12.2011; in vigore dal 7.2.2012 - BU 2012, 69.
-21 Cpv. introdotto dalla L 18.2.2013; in vigore dal 1.5.2013 - BU 2013, 209.
+19 Cpv. modificato dalla L 15.12.2011; in vigore dal 7.2.2012 - BU 2012, 69.
+20 Cpv. modificato dalla L 14.3.2023; in vigore dal 1.7.2023 - BU 2023, 191; precedente modifica: BU
+2013, 209.
 
 4
 
@@ -261,14 +261,14 @@ Art. 26
 giudiziarie giudicanti sono orali e pubbliche, le deliberazioni segrete.
 2È vietato ai giudici, agli assessori-giurati di primo grado e di appello di rendere pubblico il proprio voto
 o quello dei colleghi; questo divieto vale anche per il personale amministrativo che ne viene a
-conoscenza.22
+conoscenza.21
 
 Pubblicazione delle sentenze
-Art. 2723 1Le autorità giudiziarie procedono alla pubblicazione delle loro sentenze cresciute in
+Art. 2722 1Le autorità giudiziarie procedono alla pubblicazione delle loro sentenze cresciute in
 giudicato. La pubblicazione avviene per principio in forma anonimizzata.
 2Il Consiglio di Stato ne stabilisce le modalità.
 Obbligo di denuncia
-Art. 27a24 1Il magistrato è tenuto a denunciare alle autorità di perseguimento penale i crimini e i
+Art. 27a23 1Il magistrato è tenuto a denunciare alle autorità di perseguimento penale i crimini e i
 delitti perseguibili d’ufficio che constata o gli sono segnalati nell’esercizio della sua funzione.
 2Sono fatti salvi gli obblighi di denuncia previsti da altre leggi.
 TITOLO II
@@ -276,7 +276,7 @@ Autorità giudiziarie
 Capitolo I
 Giudicature di pace
 Organizzazione
-1In ogni circolo vi sono un giudice di pace e un supplente.25
+1In ogni circolo vi sono un giudice di pace e un supplente.24
 Art. 28
 2Nelle Giudicature che hanno maggior lavoro, il Consiglio di Stato può istituire più supplenti e nominare
 un segretario.
@@ -295,7 +295,7 @@ e, su richiesta del giudice titolare, quando lo esiga il funzionamento della Giu
 2Quando il giudice non può essere sostituito dal supplente, il caso è devoluto al giudice viciniore.
 3La prossimità fra le Giudicature è stabilita dal Consiglio di Stato.
 Competenze
-Art. 3126 1Il giudice di pace:
+Art. 3125 1Il giudice di pace:
 a) funge da autorità di conciliazione nelle controversie patrimoniali fino a un valore litigioso di 5000
 franchi;
 b) può sottoporre alle parti una proposta di giudizio nelle controversie ai sensi della lettera a;
@@ -303,18 +303,18 @@ c) giudica le controversie patrimoniali fino a un valore litigioso di 5000 franc
 fondate sulla legge dell’11 aprile 1889 sulla esecuzione e fallimento (LEF);
 d) decide sull’istanza di divieto giudiziale secondo gli articoli 258-260 CPC e riceve l’opposizione.
 2Sono escluse le procedure concernenti:
-a) le servitù e le iscrizioni di ipoteche legali;27
+a) le servitù e le iscrizioni di ipoteche legali;26
 b) le controversie in materia di locazione e affitto di abitazioni e di locali commerciali;
 c) le controversie secondo la legge federale del 24 marzo 1995 sulla parità dei sessi.
-22 Cpv. modificato dalla L 15.12.2011; in vigore dal 7.2.2012 - BU 2012, 69; precedente modifica: BU
+21 Cpv. modificato dalla L 15.12.2011; in vigore dal 7.2.2012 - BU 2012, 69; precedente modifica: BU
 2010, 245.
-23 Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 472.
-24 Art. modificato dalla L 13.12.2021; in vigore dal 1.3.2022 - BU 2022, 49; precedente modifica: BU 2010,
+22 Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 472.
+23 Art. modificato dalla L 13.12.2021; in vigore dal 1.3.2022 - BU 2022, 49; precedente modifica: BU 2010,
 245.
-25 Cpv. modificato dalla L 26.1.2009; in vigore dal 1.1.2009 - BU 2009, 159.
-26 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 314; precedente modifica: BU 2010,
+24 Cpv. modificato dalla L 26.1.2009; in vigore dal 1.1.2009 - BU 2009, 159.
+25 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 314; precedente modifica: BU 2010,
 245.
-27 Lett. modificata dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 364.
+26 Lett. modificata dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 364.
 
 5
 
@@ -325,7 +325,7 @@ su domanda del procuratore pubblico e con il consenso delle parti.
 Capitolo II
 Preture
 Composizione e giurisdizione
-Art. 3228 1Nel distretto di Mendrisio vi sono due preture, entrambe con sede a Mendrisio:
+Art. 3227 1Nel distretto di Mendrisio vi sono due preture, entrambe con sede a Mendrisio:
 a) la pretura di Mendrisio-Sud, con giurisdizione nei comuni dei circoli di Balerna e Caneggio, nella
 quale vi è un pretore;
 b) la pretura di Mendrisio-Nord, con giurisdizione negli altri comuni del distretto, nella quale vi è un
@@ -343,7 +343,7 @@ due pretori aggiunti.
 5Nei distretti di Vallemaggia, Riviera, Blenio e Leventina vi è una pretura, con sede nei rispettivi
 capoluoghi, in ciascuna delle quali vi è un pretore.
 Direzione della pretura
-Art. 3329 1Il pretore dirige la pretura, vigila sul buon funzionamento dell’ufficio e ripartisce le cause.
+Art. 3328 1Il pretore dirige la pretura, vigila sul buon funzionamento dell’ufficio e ripartisce le cause.
 2Nella pretura del distretto di Lugano, il presidente dirige la pretura, attribuisce i pretori aggiunti e i
 funzionari, ripartisce le cause, decide l’uso delle risorse ed è responsabile dell’organizzazione della
 pretura; il vicepresidente sostituisce il presidente in caso di urgenza o di sua assenza prolungata; il
@@ -351,10 +351,10 @@ presidente e il vicepresidente sono nominati dal collegio dei pretori al suo int
 3Il Consiglio di Stato disciplina mediante regolamento l’organizzazione e la ripartizione delle cause
 della pretura di Lugano.
 Pretore aggiunto
-Art. 3430 Il pretore aggiunto tratta in modo autonomo e sotto la propria responsabilità le cause
+Art. 3429 Il pretore aggiunto tratta in modo autonomo e sotto la propria responsabilità le cause
 attribuitegli dal pretore.
 Segretario assessore
-Art. 3531 1Vi è un segretario assessore per ogni pretura; nella pretura di Lugano vi sono sei segretari
+Art. 3530 1Vi è un segretario assessore per ogni pretura; nella pretura di Lugano vi sono sei segretari
 assessori.
 2Il segretario assessore:
 a) esperisce i tentativi di conciliazione nei casi stabiliti dalla legge;
@@ -363,7 +363,7 @@ b) assiste il pretore e il pretore aggiunto nella redazione delle sentenze e nel
 4Il Consiglio di Stato può attribuire il medesimo segretario assessore a più preture e, in caso di
 necessità, può nominare un secondo segretario assessore.
 Supplenza
-Art. 3632 1In caso di impedimento legale o di assenza per malattia o per altro motivo, il pretore e il
+Art. 3631 1In caso di impedimento legale o di assenza per malattia o per altro motivo, il pretore e il
 pretore aggiunto si suppliscono a vicenda.
 2Se sono impediti entrambi, la causa è devoluta alla pretura viciniore o, in caso di impedimento legale
 dei giudici che compongono quest’ultima, essa è devoluta dalla Terza Camera civile a un’altra pretura.
@@ -371,11 +371,11 @@ dei giudici che compongono quest’ultima, essa è devoluta dalla Terza Camera c
 a) le preture di Mendrisio-Nord e di Mendrisio-Sud si suppliscono a vicenda;
 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 314.
 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 314.
+29 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 314.
 30 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 314.
 31 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 314.
-32 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 314.
+27
 28
-29
 
 6
 
@@ -393,10 +393,10 @@ le preture di Blenio e di Leventina si suppliscono a vicenda;
 la pretura di Vallemaggia è supplita da quella di Locarno-Campagna.
 
 Competenze
-Art. 3733 1Il pretore e il pretore aggiunto istruiscono e giudicano le cause con valore litigioso
+Art. 3732 1Il pretore e il pretore aggiunto istruiscono e giudicano le cause con valore litigioso
 superiore a 5’000 franchi e, indipendentemente dal valore litigioso, quelle concernenti le servitù e le
 ipoteche legali e quelle in materia di locazione e affitto di abitazioni e di locali commerciali e di parità
-dei sessi.34
+dei sessi.33
 2Il pretore e il pretore aggiunto istruiscono e giudicano inoltre in tutte le altre cause civili, comprese
 quelle in procedura sommaria, ed esercitano tutti gli atti di volontaria giurisdizione che non sono
 espressamente devoluti ad altre autorità.
@@ -411,7 +411,7 @@ uffici di conciliazione con sede nella loro giurisdizione territoriale.
 viciniore.
 Art. 38
 
-…35
+…34
 Capitolo III
 Pretura penale
 
@@ -425,7 +425,7 @@ sentiti i membri, stabilisce i criteri di ripartizione dei procedimenti.
 3Le udienze si svolgono presso la sede della Pretura penale; il giudice può tenere il dibattimento in
 altro luogo per necessità pratiche preminenti.
 Supplenze
-Art. 4036 I componenti della Pretura penale si sostituiscono a vicenda in caso di esclusione o ricusa,
+Art. 4035 I componenti della Pretura penale si sostituiscono a vicenda in caso di esclusione o ricusa,
 riservate le competenze della Corte dei reclami penali.
 Competenze
 1La Pretura penale giudica:
@@ -433,7 +433,7 @@ Art. 41
 a) le contravvenzioni;
 b) i delitti e i crimini per i quali il procuratore pubblico propone la pena detentiva fino a tre mesi, la
 pena pecuniaria fino a novanta aliquote giornaliere o il lavoro di pubblica utilità fino a 360 ore; il
-cumulo con la multa è sempre possibile.37
+cumulo con la multa è sempre possibile.36
 2Entro questi limiti, la competenza della Pretura penale si estende ai reati previsti:
 a) dal Codice penale svizzero;
 b) da leggi fiscali della Confederazione o altre leggi federali, quando l’autore non si assoggetta alla
@@ -443,38 +443,38 @@ c) da leggi federali speciali o leggi cantonali, quando il giudizio non è attri
 amministrative cantonali.
 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 314.
 Cpv. modificato dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 364.
-35 Art. abrogato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 314.
-36 Art. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 245.
-37 Lett. modificata dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 245; precedenti modifiche: BU
+34 Art. abrogato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 314.
+35 Art. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 245.
+36 Lett. modificata dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 245; precedenti modifiche: BU
 2007, 5; BU 2009, 249.
+32
 33
-34
 
 7
 
 177.100
 3La Pretura penale giudica inoltre le contravvenzioni a leggi federali e cantonali attribuite per il
-perseguimento ad un’autorità amministrativa cantonale.38
+perseguimento ad un’autorità amministrativa cantonale.37
 
 Capitolo IV
 Tribunale di appello
 Sezione 1
 Organizzazione
 Composizione
-Art. 4239 1Il Tribunale di appello è composto di 28 giudici e 16 supplenti ed è suddiviso in tre Sezioni:
+Art. 4238 1Il Tribunale di appello è composto di 28 giudici e 16 supplenti ed è suddiviso in tre Sezioni:
 a) la Sezione di diritto civile;
 b) la Sezione di diritto pubblico;
-c) il Tribunale penale cantonale.40
+c) il Tribunale penale cantonale.39
 2I membri di una Sezione non possono essere membri di un’altra Sezione, riservate le norme sulle
 supplenze.
 3Il Tribunale di appello comprende inoltre la Corte dei reclami penali, la Corte di appello e di revisione
-penale41, la Commissione per l’avvocatura e la Commissione per il notariato.42
+penale40, la Commissione per l’avvocatura e la Commissione per il notariato.41
 4Il Tribunale di appello designa nel proprio seno un presidente e un vicepresidente, che assumono le
 funzioni a contare dal 1° di giugno, stanno in carica due anni e non sono immediatamente rieleggibili.
 5Ogni due anni a partire dal 1° di giugno il Tribunale di appello:
 a) designa il presidente, il vicepresidente e i membri delle Sezioni e delle Camere;
 b) attribuisce 8 giudici supplenti al Tribunale penale cantonale e altri 8 alla Corte di appello e di
-revisione penale.43
+revisione penale.42
 6Quando le circostanze lo richiedono o nel caso in cui ciò sia necessario per far fronte al carico di
 lavoro, all’interno delle Sezioni di diritto civile e di diritto pubblico, ogni giudice collabora con le Camere
 di cui non è membro.
@@ -495,28 +495,28 @@ Art. 44
 ordinari supplementari fino al termine del periodo di elezione; è riservato l’art. 21.
 2Essi sono tenuti al rispetto delle condizioni di cui all’art. 52 cpv. 3; pertanto è fatto loro divieto di
 esercitare l’attività forense nel medesimo campo di attività di quella giusdicente; il divieto si estende
-agli avvocati del medesimo studio legale, laddove essi avessero ripreso la libera professione.44
+agli avvocati del medesimo studio legale, laddove essi avessero ripreso la libera professione.43
 Supplenza
 a) ordinaria
 
 Cpv. modificato dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 364; precedente modifica: BU
 2010, 245.
-39 Art. modificato dal DL 10.4.2018; in vigore dal 1.6.2018 - BU 2018, 128; precedenti modifiche: BU 2007,
+38 Art. modificato dal DL 10.4.2018; in vigore dal 1.6.2018 - BU 2018, 128; precedenti modifiche: BU 2007,
 753; BU 2008, 139; BU 2010, 245 e 262; BU 2013, 131 e 198; BU 2014, 310; BU 2015, 164.
-40 Cpv. modificato dalla L 16.9.2019; in vigore dal 1.1.2020 - BU 2019, 395; precedente modifica: BU
+39 Cpv. modificato dalla L 16.9.2019; in vigore dal 1.1.2020 - BU 2019, 395; precedente modifica: BU
 2019, 133.
-41 La sede della Corte di appello e di revisione penale è, in via temporanea, a Locarno. Disposizione
+40 La sede della Corte di appello e di revisione penale è, in via temporanea, a Locarno. Disposizione
 transitoria introdotta dalla L 24.2.2010; in vigore dal 1.1.2011 - BU 2010, 262.
-42 Cpv. modificato dalla L 18.2.2019; in vigore dal 16.4.2019 - BU 2019, 133.
-43 Lett. modificata dalla L 18.2.2019; in vigore dal 16.4.2019 - BU 2019, 133.
-44 Cpv. modificato dalla L 18.2.2019; in vigore dal 16.4.2019 - BU 2019, 133; precedente modifica: BU
+41 Cpv. modificato dalla L 18.2.2019; in vigore dal 16.4.2019 - BU 2019, 133.
+42 Lett. modificata dalla L 18.2.2019; in vigore dal 16.4.2019 - BU 2019, 133.
+43 Cpv. modificato dalla L 18.2.2019; in vigore dal 16.4.2019 - BU 2019, 133; precedente modifica: BU
 2018, 128.
-38
+37
 
 8
 
 177.100
-Art. 4545 1Ogni Camera del Tribunale di appello si completa, a cura del suo presidente, con altri
+Art. 4544 1Ogni Camera del Tribunale di appello si completa, a cura del suo presidente, con altri
 membri della Sezione; ove ciò non sia fattibile, si completa con membri di un’altra Sezione.
 2Il Tribunale penale cantonale e la Corte di appello e di revisione penale si completano con i giudici
 supplenti loro attribuiti secondo l’art. 42 cpv. 5 lett. b; ove ciò non sia fattibile, si completano con
@@ -540,7 +540,7 @@ Art. 47
 Sezione 2
 Sezione di diritto civile
 Composizione e competenze
-Art. 4846 La Sezione di diritto civile del Tribunale di appello è composta di 12 giudici e comprende:47
+Art. 4845 La Sezione di diritto civile del Tribunale di appello è composta di 12 giudici e comprende:46
 a) la Prima Camera civile, di tre membri, che giudica:
 in seconda istanza:
 1. gli appelli contro le decisioni dei pretori e dei pretori aggiunti, concernenti il diritto delle persone,
@@ -555,7 +555,7 @@ e di diritto di famiglia, ad esclusione di quelli attribuiti alla Camera di prot
 arbitrali ai sensi dell’articolo 396 e seguenti CPC nelle materie del punto n. 1;
 8. i reclami per ritardata giustizia (art. 319 lett. c CPC) e contro le decisioni del giudice
 dell’esecuzione (art. 309 lett. a CPC) nelle materie del punto n. 1;
-8a) i reclami contro le decisioni in materia di spese (art. 110 CPC) nelle materie del punto n. 1.48
+8a) i reclami contro le decisioni in materia di spese (art. 110 CPC) nelle materie del punto n. 1.47
 e, nella composizione di un giudice unico, decide:
 9. la prestazione dell’anticipo (art. 101 cpv. 1 CPC), la prestazione dell’anticipo per l’assunzione
 delle prove (art. 102 cpv. 1 CPC), il conferimento dell’effetto sospensivo ai reclami (art. 325 cpv.
@@ -570,16 +570,16 @@ e inoltre quale istanza unica cantonale:
 n. 1;
 Art. modificato dalla L 18.2.2019; in vigore dal 16.4.2019 - BU 2019, 133; precedenti modifiche: BU
 2007, 753; BU 2011, 265; BU 2015, 16; BU 2018, 128.
-46 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 314; precedenti modifiche: BU 2008,
+45 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 314; precedenti modifiche: BU 2008,
 230; BU 2009, 546; BU 2010, 245.
-47 Frase modificata dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 131.
-48 Lett. introdotta dalla L 23.9.2014; in vigore dal 14.11.2014 - BU 2014, 486.
-45
+46 Frase modificata dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 131.
+47 Lett. introdotta dalla L 23.9.2014; in vigore dal 14.11.2014 - BU 2014, 486.
+44
 
 9
 
 177.100
-13. decide nei casi previsti dalla LDIP in materia di arbitrato internazionale;49
+13. decide nei casi previsti dalla LDIP in materia di arbitrato internazionale;48
 b) la Seconda Camera civile, di tre membri, che giudica:
 in seconda istanza:
 1. gli appelli contro le decisioni dei pretori e dei pretori aggiunti in materia di diritto delle obbligazioni,
@@ -600,7 +600,7 @@ conferimento dell’effetto sospensivo in materia di provvedimenti cautelari (ar
 7. le questioni processuali, con riferimento a litigi nelle materie del punto n. 1, previste dall’articolo
 356 capoverso 2 CPC, in particolare dagli articoli 362, 369 capoverso 3, 370 capoverso 2, 374
 capoverso 1 e 375 capoverso 2 CPC;
-7a) i reclami contro le decisioni in materia di spese (art. 110 CPC) nelle materie del punto n. 1.50
+7a) i reclami contro le decisioni in materia di spese (art. 110 CPC) nelle materie del punto n. 1.49
 e inoltre quale istanza unica cantonale:
 8. riceve la notificazione del deposito del lodo ai sensi dell’articolo 386 CPC nelle materie del punto
 n. 1;
@@ -638,8 +638,8 @@ fallimento, escluse quelle di disconoscimento del debito (art. 83 cpv. 2 LEF) e 
 dell’inesistenza del debito (art. 85a LEF);
 2. i reclami in materia di riconoscimento di decreti stranieri di fallimento e di concordato (art. 166 e
 seguenti LDIP);
+48
 49
-50
 
 10
 
@@ -653,7 +653,7 @@ Lett. introdotta dalla L 23.9.2014; in vigore dal 14.11.2014 - BU 2014, 486.
 i reclami contro le decisioni sulle domande di ricusa nelle materie del punto n. 1;
 i reclami per ritardata giustizia (art. 319 lett. c CPC) e contro le decisioni del giudice
 dell’esecuzione (art. 309 lett. a CPC) nelle materie del punto n. 1;
-4a) i reclami contro le decisioni in materia di spese (art. 110 CPC) nelle materie del punto n. 1.51
+4a) i reclami contro le decisioni in materia di spese (art. 110 CPC) nelle materie del punto n. 1.50
 e, nella composizione di un giudice unico, decide:
 5. la prestazione dell’anticipo (art. 101 cpv. 1 CPC), la prestazione dell’anticipo per l’assunzione
 delle prove (art. 102 cpv. 1 CPC) il conferimento dell’effetto sospensivo ai reclami (art. 325 cpv.
@@ -681,17 +681,17 @@ sociopsichiatrica (LASP) del 2 febbraio 1999 secondo l’art. 439 cpv. 1 CC;
 10. la prestazione dell’anticipo (art. 101 cpv. 1 CPC), la prestazione dell’anticipo per l’assunzione
 delle prove (art. 102 cpv. 1 CPC), il conferimento o la revoca dell’effetto sospensivo ai reclami
 (art. 450c e art. 450e cpv. 2 CC) e l’autorizzazione dell’esecuzione anticipata di una decisione
-(art. 315 cpv. 2 CPC).52
+(art. 315 cpv. 2 CPC).51
 11. i reclami contro le decisioni dell’Ufficio del sostegno a enti e attività per le famiglie e i giovani
 (UFaG) ai sensi della legge sulle misure restrittive della libertà dei minorenni nei centri educativi
-dell’11 aprile 2017.53
+dell’11 aprile 2017.52
 Ricusazione
-Art. 48a54 1Le domande di ricusazione di giudici di una camera sono decise dalla camera, completata
+Art. 48a53 1Le domande di ricusazione di giudici di una camera sono decise dalla camera, completata
 secondo l’art. 45.
 2Qualora sia domandata la ricusa di un giudice unico, la decisione è adottata da un altro giudice,
 designato applicando per analogia l’art. 45.
 Giudice unico
-Art. 48b55 1Oltre ai casi previsti dall’articolo 48, le Camere della Sezione di diritto civile del Tribunale
+Art. 48b54 1Oltre ai casi previsti dall’articolo 48, le Camere della Sezione di diritto civile del Tribunale
 di appello:
 a) decidono nella composizione di un giudice unico:
 1. le procedure che terminano con lo stralcio della causa;
@@ -702,15 +702,15 @@ b) possono decidere nella composizione di un giudice unico:
 2. gli appelli e i reclami contro le decisioni adottate in procedura sommaria;
 3. le cause che non pongono questioni di principio o che non sono di rilevante importanza.
 2La direzione del procedimento ai sensi dell’articolo 124 capoverso 2 CPC spetta al presidente, che
-può delegare questo compito a un altro giudice.56
+può delegare questo compito a un altro giudice.55
 Lett. introdotta dalla L 23.9.2014; in vigore dal 14.11.2014 - BU 2014, 486.
 Lett. introdotta dalla L 26.9.2012; in vigore dal 1.1.2013 - BU 2013, 131.
-53 Lett. introdotta dalla L 11.4.2017; in vigore dal 20.6.2017 - BU 2017, 165.
-54 Art. introdotto dalla L 15.3.2011; in vigore dal 1.1.2011 - BU 2011, 265.
-55 Art. introdotto dalla L 18.2.2013; in vigore dal 16.4.2013 - BU 2013, 197.
-56 Cpv. introdotto dalla L 23.9.2014; in vigore dal 14.11.2014 - BU 2014, 486.
+52 Lett. introdotta dalla L 11.4.2017; in vigore dal 20.6.2017 - BU 2017, 165.
+53 Art. introdotto dalla L 15.3.2011; in vigore dal 1.1.2011 - BU 2011, 265.
+54 Art. introdotto dalla L 18.2.2013; in vigore dal 16.4.2013 - BU 2013, 197.
+55 Cpv. introdotto dalla L 23.9.2014; in vigore dal 14.11.2014 - BU 2014, 486.
+50
 51
-52
 
 11
 
@@ -727,7 +727,7 @@ attribuite dalla legge;
 b) il Tribunale cantonale amministrativo, composto di 6 membri, che giudica quale istanza unica o
 di ricorso le contestazioni che gli sono attribuite dalla legge;
 c) la Camera di diritto tributario, composta di 3 membri, che giudica le contestazioni che le sono
-attribuite dalla legge.57
+attribuite dalla legge.56
 2Il Tribunale cantonale delle assicurazioni, il Tribunale cantonale amministrativo e la Camera di diritto
 tributario possono decidere nella composizione di un giudice unico le cause che non pongono
 questioni di principio o che non sono di rilevante importanza.
@@ -736,9 +736,9 @@ di 3 membri.
 Sezione 4
 Tribunale penale cantonale
 Composizione e competenze
-Art. 5058 1Il Tribunale penale cantonale, che comprende la Corte delle assise criminali e la Corte
+Art. 5057 1Il Tribunale penale cantonale, che comprende la Corte delle assise criminali e la Corte
 delle assise correzionali, è composto di cinque giudici che non fanno parte di nessun’altra Sezione
-o Camera del Tribunale di appello.59
+o Camera del Tribunale di appello.58
 2La Corte delle assise criminali giudica i reati per i quali il procuratore pubblico propone una pena
 detentiva superiore a due anni, l’internamento secondo l’articolo 64 del codice penale svizzero del 21
 dicembre 1937 (CP), un trattamento secondo l’articolo 59 capoverso 3 CP o, nei casi in cui si debba
@@ -759,49 +759,49 @@ b. sulle opposizioni al decreto di confisca emanato dal procuratore pubblico (ar
 codice di procedura penale del 5 ottobre 2007).
 6Il Presidente del Tribunale penale cantonale rilascia la dichiarazione di esecutività (procedura di
 exequatur) delle decisioni penali definitive e esecutive di uno Stato estero. La decisione può essere
-impugnata mediante appello alla Corte di appello e di revisione penale.60
+impugnata mediante appello alla Corte di appello e di revisione penale.59
 Art. 51
 
-...61
+...60
 
 Supplenza
 
 Cpv. modificato dalla L 18.2.2013; in vigore dal 16.4.2013 - BU 2013, 198; precedente modifica: BU
 2008, 139.
-58 Art. modificato dalla L 15.12.2011; in vigore dal 7.2.2012 - BU 2012, 69; precedenti modifiche: BU 2007,
+57 Art. modificato dalla L 15.12.2011; in vigore dal 7.2.2012 - BU 2012, 69; precedenti modifiche: BU 2007,
 5; BU 2010, 245 e 528.
-59 Cpv. modificato dalla L 16.9.2019; in vigore dal 1.1.2020 - BU 2019, 395.
-60 Cpv. introdotto dalla L 14.12.2015; in vigore dal 5.2.2016 - BU 2016, 41.
-61 Art. abrogato dalla L 15.12.2011; in vigore dal 7.2.2012 - BU 2012, 69; precedente modifica: BU 2010,
+58 Cpv. modificato dalla L 16.9.2019; in vigore dal 1.1.2020 - BU 2019, 395.
+59 Cpv. introdotto dalla L 14.12.2015; in vigore dal 5.2.2016 - BU 2016, 41.
+60 Art. abrogato dalla L 15.12.2011; in vigore dal 7.2.2012 - BU 2012, 69; precedente modifica: BU 2010,
 245.
-57
+56
 
 12
 
 177.100
-Art. 5262 1In caso di ricusazione o di impedimento dei membri del Tribunale penale cantonale, chi
+Art. 5261 1In caso di ricusazione o di impedimento dei membri del Tribunale penale cantonale, chi
 dirige il procedimento designa i sostituti tra i supplenti del Tribunale di appello attribuiti al Tribunale
-penale cantonale.63
+penale cantonale.62
 2Se occorrono giudici supplenti straordinari, la scelta ha luogo mediante sorteggio tra i giudici delle
 Sezioni di diritto civile e di diritto pubblico, ad esclusione di quelli che sono membri della Corte dei
 reclami penali e della Corte di appello e di revisione penale.
 3I supplenti ordinari attribuiti al Tribunale penale cantonale e alla Corte di appello e di revisione penale
 non possono esercitare l’attività forense nel campo della giustizia penale; il divieto si estende agli
-avvocati del medesimo studio legale.64
+avvocati del medesimo studio legale.63
 Art. 53
 
-...65
+...64
 
 Luogo
-Art. 5466 1La Corte giudicante siede e delibera nel Distretto dove è avvenuto il fatto perseguito.
+Art. 5465 1La Corte giudicante siede e delibera nel Distretto dove è avvenuto il fatto perseguito.
 2Chi dirige il procedimento può, per giustificati motivi, convocare la Corte in un altro luogo.
 Art. 55
 
-...67
+...66
 
 Assessori-giurati
 a) sorteggio e stralci
-Art. 5668 1Se la Corte delle assise criminali deve decidere con la partecipazione degli assessorigiurati, chi dirige il procedimento estrae a sorte in seduta pubblica quattordici assessori-giurati.
+Art. 5667 1Se la Corte delle assise criminali deve decidere con la partecipazione degli assessorigiurati, chi dirige il procedimento estrae a sorte in seduta pubblica quattordici assessori-giurati.
 2La lista degli assessori-giurati non deve trovarsi ridotta di oltre i due terzi.
 3Il procuratore pubblico, la vittima e l’imputato hanno il diritto di stralciare quattro assessori-giurati
 ciascuno.
@@ -826,28 +826,28 @@ nessuna persona del sesso della vittima, il presidente esclude per sorteggio uno
 e completa la corte con l’estrazione a sorte di un assessore-giurato dello stesso sesso della vittima.
 Art. 57-58
 
-...69
+...68
 
 b) Supplenti e sorteggio supplementare
 Art. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 245.
 Cpv. modificato dalla L 15.12.2011; in vigore dal 7.2.2012 - BU 2012, 69.
-64 Cpv. modificato dalla L 18.2.2019; in vigore dal 16.4.2019 - BU 2019, 133; precedente modifica: BU
+63 Cpv. modificato dalla L 18.2.2019; in vigore dal 16.4.2019 - BU 2019, 133; precedente modifica: BU
 2018, 128.
-65 Art. abrogato dalla L 15.12.2011; in vigore dal 7.2.2012 - BU 2012, 69; precedente modifica: BU 2010,
+64 Art. abrogato dalla L 15.12.2011; in vigore dal 7.2.2012 - BU 2012, 69; precedente modifica: BU 2010,
 245.
-66 Art. modificato dalla L 15.12.2011; in vigore dal 7.2.2012 - BU 2012, 69; precedente modifica: BU 2010,
+65 Art. modificato dalla L 15.12.2011; in vigore dal 7.2.2012 - BU 2012, 69; precedente modifica: BU 2010,
 245.
-67 Art. abrogato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 245.
-68 Art. modificato dalla L 15.12.2011; in vigore dal 7.2.2012 - BU 2012, 69; precedenti modifiche: BU 2010,
+66 Art. abrogato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 245.
+67 Art. modificato dalla L 15.12.2011; in vigore dal 7.2.2012 - BU 2012, 69; precedenti modifiche: BU 2010,
 245 e 528.
-69 Art. abrogati dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 245.
+68 Art. abrogati dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 245.
+61
 62
-63
 
 13
 
 177.100
-Art. 5970 1I supplenti partecipano all’intera procedura giudiziaria, ma non prendono parte alle
+Art. 5969 1I supplenti partecipano all’intera procedura giudiziaria, ma non prendono parte alle
 votazioni, se non in caso di sopravvenuto impedimento di un assessore-giurato.
 2Si omette l’estrazione di ulteriori assessori-giurati quando la Corte può essere completata con i
 supplenti.
@@ -859,10 +859,10 @@ di assessori-giurati triplo di quello dei mancanti.
 immediatamente chiamati a comporre la Corte.
 Art. 60
 
-...71
+...70
 
 c) Esclusione degli assessori-giurati
-Art. 6172 1Le Assise criminali decidono senza il concorso di assessori-giurati:
+Art. 6171 1Le Assise criminali decidono senza il concorso di assessori-giurati:
 a. se procedono con rito abbreviato;
 b. nei casi riservati dal diritto federale, al giudice che ha statuito anteriormente;
 c. nei processi in cui sia proposta una pena detentiva fino a cinque anni;
@@ -874,37 +874,37 @@ anni.
 quattro assessori-giurati se l’intervento di questi è richiesto dal procuratore pubblico nell’atto d’accusa
 o dall’imputato, dal difensore o dalla vittima entro dieci giorni dalla notificazione dell’atto d’accusa.
 Sezione 5
-Corte dei reclami penali73
+Corte dei reclami penali72
 Composizione e competenze
-Art. 6274 1La Corte dei reclami penali è composta di tre giudici della Sezione di diritto pubblico del
+Art. 6273 1La Corte dei reclami penali è composta di tre giudici della Sezione di diritto pubblico del
 Tribunale di appello.
 2Essa giudica i reclami contro gli atti procedurali e contro le decisioni non appellabili previste dal codice
 di procedura penale del 5 ottobre 2007 (CPP).
 3Essa statuisce inoltre sui ricorsi contro le decisioni in materia di esecuzione delle pene e delle misure
 nei casi previsti dalla legge.
-4…75
-5…76
+4…74
+5…75
 Sezione 6
-Corte di appello e di revisione penale77
+Corte di appello e di revisione penale76
 Composizione e competenze
-Art. 6378 1La Corte di appello e di revisione penale è composta di tre giudici della Sezione di diritto
+Art. 6377 1La Corte di appello e di revisione penale è composta di tre giudici della Sezione di diritto
 civile del Tribunale di appello e giudica:
 a. gli appelli interposti contro le sentenze dei tribunali di primo grado;
 Art. modificato dalla L 15.12.2011; in vigore dal 7.2.2012 - BU 2012, 69; precedenti modifiche: BU 2010,
 245 e 528.
-71 Art. abrogato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 245.
-72 Art. modificato dalla L 15.12.2011; in vigore dal 7.2.2012 - BU 2012, 69; precedenti modifiche: BU 2010,
+70 Art. abrogato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 245.
+71 Art. modificato dalla L 15.12.2011; in vigore dal 7.2.2012 - BU 2012, 69; precedenti modifiche: BU 2010,
 245 e 528.
-73 Titolo modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 245.
-74 Art. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 245; precedenti modifiche: BU 2006,
+72 Titolo modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 245.
+73 Art. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 245; precedenti modifiche: BU 2006,
 297; BU 2007, 5.
-75 Cpv. abrogato dalla L 14.12.2015; in vigore dal 5.2.2016 - BU 2016, 41.
-76 Cpv. abrogato dalla L 14.12.2015; in vigore dal 5.2.2016 - BU 2016, 41; precedenti modifiche: BU 2012,
+74 Cpv. abrogato dalla L 14.12.2015; in vigore dal 5.2.2016 - BU 2016, 41.
+75 Cpv. abrogato dalla L 14.12.2015; in vigore dal 5.2.2016 - BU 2016, 41; precedenti modifiche: BU 2012,
 69 e 364.
-77 Titolo modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 245.
-78 Art. modificato dalla L 15.12.2011; in vigore dal 7.2.2012 - BU 2012, 69; precedente modifica: BU 2010,
+76 Titolo modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 245.
+77 Art. modificato dalla L 15.12.2011; in vigore dal 7.2.2012 - BU 2012, 69; precedente modifica: BU 2010,
 245.
-70
+69
 
 14
 
@@ -919,33 +919,33 @@ riguardanti la procedura giudiziaria di primo grado.
 6Chi dirige il procedimento può convocare la Corte in un luogo diverso dalla sede del Tribunale di
 appello.
 Sezione 7
-…79
+…78
 Art. 64
 
-…80
+…79
 Sezione 8
-...81
+...80
 
 Art. 64a
 
-...82
+...81
 Capitolo V
 Ministero pubblico
 
 Composizione e sede
-Art. 6583 1Il Ministero pubblico ha sede a Lugano ed è composto di un procuratore generale,
-ventidue procuratori pubblici con giurisdizione sull’intero territorio del Cantone.84
+Art. 6582 1Il Ministero pubblico ha sede a Lugano ed è composto di un procuratore generale,
+ventidue procuratori pubblici con giurisdizione sull’intero territorio del Cantone.83
 2Il procuratore generale designa, tra i procuratori pubblici, due procuratori generali sostituti e eventuali
-procuratori pubblici capo, che dirigono le sezioni e le sottosezioni del Ministero pubblico.85
+procuratori pubblici capo, che dirigono le sezioni e le sottosezioni del Ministero pubblico.84
 Supplenza
-Art. 6686 1I componenti del Ministero pubblico si sostituiscono a vicenda in caso di esclusione o di
+Art. 6685 1I componenti del Ministero pubblico si sostituiscono a vicenda in caso di esclusione o di
 ricusa, riservate le competenze della Corte dei reclami penali.
 2In caso di impedimento, il procuratore generale è supplito da un procuratore generale sostituto.
 Competenze e organizzazione
-Art. 6787 1Il Ministero pubblico è l’autorità di perseguimento penale conformemente alle disposizioni
+Art. 6786 1Il Ministero pubblico è l’autorità di perseguimento penale conformemente alle disposizioni
 del CPP.
-2Il procuratore pubblico emette l’ordine di arresto in conformità all’articolo 53 della legge federale del
-22 marzo 1974 sul diritto penale amministrativo; è riservata la competenza del giudice dei
+2Il procuratore pubblico emette l’ordine di arresto in conformità all’articolo 53 della legge federale sul
+diritto penale amministrativo del 22 marzo 1974; è riservata la competenza del giudice dei
 provvedimenti coercitivi.
 3Il Ministero pubblico è suddiviso in due sezioni specializzate per materia, competenti per:
 a) i reati comuni, i reati previsti dalla legislazione speciale federale e cantonale e le contravvenzioni;
@@ -956,24 +956,24 @@ o il procuratore pubblico capo interessato; egli può, per i bisogni dell’uffi
 perseguimento penale, dislocare temporaneamente uno o più procuratori pubblici sul territorio, istituire
 Titolo abrogato dalla L 26.11.2013; in vigore dal 1.7.2015 - BU 2015, 164.
 Art. abrogato dalla L 26.11.2013; in vigore dal 1.7.2015 - BU 2015, 164.
-81 Titolo abrogato dalla L 15.3.2011; in vigore dal 1.1.2011 - BU 2011, 265; precedente modifica: BU 2007,
+80 Titolo abrogato dalla L 15.3.2011; in vigore dal 1.1.2011 - BU 2011, 265; precedente modifica: BU 2007,
 753.
-82 Art. abrogato dalla L 15.3.2011; in vigore dal 1.1.2011 - BU 2011, 265; precedente modifica: BU 2007,
+81 Art. abrogato dalla L 15.3.2011; in vigore dal 1.1.2011 - BU 2011, 265; precedente modifica: BU 2007,
 753.
-83 Art. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 245; precedente modifica: BU 2007,
+82 Art. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 245; precedente modifica: BU 2007,
 5.
-84 Cpv. modificato dalla L 15.3.2021; in vigore dal 21.5.2021 - BU 2021, 159.
-85 Cpv. modificato dalla L 23.9.2014; in vigore dal 14.11.2014 - BU 2014, 486.
+83 Cpv. modificato dalla L 15.3.2021; in vigore dal 21.5.2021 - BU 2021, 159.
+84 Cpv. modificato dalla L 23.9.2014; in vigore dal 14.11.2014 - BU 2014, 486.
+85 Art. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 245.
 86 Art. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 245.
-87 Art. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 245.
+78
 79
-80
 
 15
 
 177.100
 sottosezioni e modificare l’attribuzione di singole materie specifiche, dei procuratori pubblici e dei
-funzionari tra le sezioni.88
+funzionari tra le sezioni.87
 5I procuratori generali sostituti, conformemente alle istruzioni del procuratore generale, dirigono le
 sezioni cui sono attribuiti, si occupano della loro organizzazione, garantiscono la collaborazione tra i
 magistrati e assegnano i procedimenti.
@@ -981,9 +981,9 @@ magistrati e assegnano i procedimenti.
 in caso di gravi inadempienze o ritardi il procuratore generale, d’intesa con il procuratore generale
 sostituto interessato, può assegnare la competenza ad altri procuratori pubblici.
 Competenze del procuratore generale
-Art. 6889 Il procuratore generale ha le seguenti attribuzioni:
+Art. 6888 Il procuratore generale ha le seguenti attribuzioni:
 a) dirige il Ministero pubblico e vigila sull’attività dei procuratori generali sostituti, dei procuratori
-pubblici capo e dei procuratori pubblici;90
+pubblici capo e dei procuratori pubblici;89
 b) stabilisce le disposizioni interne sulle istruzioni e sulla vigilanza della polizia giudiziaria;
 c) assicura il rispetto dei criteri di ripartizione e delle decisioni di attribuzione degli incarti ai
 procuratori pubblici;
@@ -993,7 +993,7 @@ f) rappresenta il Ministero pubblico;
 g) decide l’attribuzione e le competenze del personale e l’uso delle risorse ed è responsabile
 dell’organizzazione dell’ufficio.
 Competenze delegate alla polizia cantonale
-Art. 6991 1Il Ministero pubblico e le autorità giudiziarie possono, nell’ambito delle rispettive
+Art. 6990 1Il Ministero pubblico e le autorità giudiziarie possono, nell’ambito delle rispettive
 competenze e sotto la loro vigilanza, impartire istruzioni e conferire mandati alla polizia giudiziaria,
 conformemente alle norme della procedura penale.
 2Il Ministero pubblico può delegare ai propri funzionari o alla polizia l’interrogatorio degli imputati, delle
@@ -1002,33 +1002,33 @@ persone informate sui fatti e dei testimoni e la raccolta di altri mezzi di prov
 4In caso d’urgenza, la polizia cantonale può procedere ad operazioni preliminari di polizia giudiziaria,
 quali l’arresto e il sequestro di documenti e oggetti, dandone immediato avviso al procuratore pubblico.
 Capitolo VI
-Ufficio del giudice dei provvedimenti coercitivi92
+Ufficio del giudice dei provvedimenti coercitivi91
 Organizzazione
-Art. 7093 1Vi sono quattro giudici dei provvedimenti coercitivi, compreso il presidente, con
-giurisdizione sull’intero territorio del Cantone, i quali costituiscono un Ufficio che ha sede a Lugano.94
+Art. 7092 1Vi sono quattro giudici dei provvedimenti coercitivi, compreso il presidente, con
+giurisdizione sull’intero territorio del Cantone, i quali costituiscono un Ufficio che ha sede a Lugano.93
 2I componenti dell’Ufficio del giudice dei provvedimenti coercitivi si sostituiscono a vicenda in caso di
 esclusione o di ricusa.
 3In caso di esclusione o di ricusa di tutti i membri dell’Ufficio, la Corte dei reclami penali designa un
 giudice straordinario, che deve avere i requisiti per essere giudice dei provvedimenti coercitivi.
 Competenze
 a) in generale
-Art. 7195 1I giudici dei provvedimenti coercitivi esercitano le competenze previste dal codice di
+Art. 7194 1I giudici dei provvedimenti coercitivi esercitano le competenze previste dal codice di
 procedura penale e dalle altre leggi; essi sono competenti a selezionare le informazioni secondo l’art.
-271 cpv. 1 CPP.96
+271 cpv. 1 CPP.95
 2I giudici dei provvedimenti coercitivi decidono collegialmente i criteri di ripartizione interna dei
 procedimenti.
 Cpv. modificato dalla L 23.9.2014; in vigore dal 14.11.2014 - BU 2014, 486.
 Art. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 245.
-90 Lett. modificata dalla L 23.9.2014; in vigore dal 14.11.2014 - BU 2014, 486.
-91 Art. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 245.
-92 Titolo modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 245.
-93 Art. modificato dalla L 20.9.2016; in vigore dal 7.3.2017 - BU 2017, 31; precedente modifica: BU 2010,
+89 Lett. modificata dalla L 23.9.2014; in vigore dal 14.11.2014 - BU 2014, 486.
+90 Art. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 245.
+91 Titolo modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 245.
+92 Art. modificato dalla L 20.9.2016; in vigore dal 7.3.2017 - BU 2017, 31; precedente modifica: BU 2010,
 245.
-94 Cpv. modificato dalla L 1.6.2021; in vigore dal 6.8.2021 - BU 2021, 242.
-95 Art. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 245.
-96 Cpv. modificato dalla L 15.3.2011; in vigore dal 1.1.2011 - BU 2011, 265.
+93 Cpv. modificato dalla L 1.6.2021; in vigore dal 6.8.2021 - BU 2021, 242.
+94 Art. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 245.
+95 Cpv. modificato dalla L 15.3.2011; in vigore dal 1.1.2011 - BU 2011, 265.
+87
 88
-89
 
 16
 
@@ -1037,7 +1037,7 @@ Art. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 245.
 
 competenza.
 b) del presidente
-Art. 7297 Il presidente ha le seguenti attribuzioni:
+Art. 7296 Il presidente ha le seguenti attribuzioni:
 a) coordina l’attività dell’Ufficio e vigila sul suo funzionamento;
 b) riunisce e presiede il collegio dei giudici dei provvedimenti coercitivi;
 c) vigila sull’applicazione dei criteri di ripartizione dei procedimenti;
@@ -1045,12 +1045,12 @@ d) dirime i conflitti di competenza;
 e) decide le sostituzioni ai sensi dell’art. 70 cpv. 2;
 f) rappresenta l’Ufficio del giudice dei provvedimenti coercitivi.
 c) in materia di applicazione della pena
-Art. 7398 1I giudici dei provvedimenti coercitivi fungono da giudici dell’applicazione della pena, con
+Art. 7397 1I giudici dei provvedimenti coercitivi fungono da giudici dell’applicazione della pena, con
 giurisdizione sull’intero territorio del Cantone, nei casi stabiliti dalla legge.
 2Per la ricusazione, si applicano per analogia le disposizioni del CPP; la relativa decisione spetta, se
 del caso, alla Corte di appello e di revisione penale.
 Capitolo VII
-…99
+…98
 Capitolo VIII
 Consiglio della magistratura
 Competenze e sede
@@ -1084,14 +1084,14 @@ altri magistrati, ex magistrati o altri cittadini attivi; non più di due membri
 essere scelti fra avvocati iscritti all’Ordine degli avvocati del Cantone Ticino.
 Dichiarazione di fedeltà
 
+96
 97
-98
 
 Art. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 245.
 Art. modificato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 245; precedente modifica: BU 2007,
 
 5.
-99 Capitolo abrogato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 245; precedenti modifiche: BU
+98 Capitolo abrogato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 245; precedenti modifiche: BU
 2007, 5 e 21.
 
 17
@@ -1113,15 +1113,15 @@ b) la segnalazione al Dipartimento delle istituzioni di eventuali problemi di na
 c) l’adozione di sanzioni disciplinari nei confronti dei magistrati;
 d) l’esonero dei magistrati quando per malattia fisica o psichica o per altre cause non possono
 adempiere convenientemente ai doveri della carica;
-e) lo svincolo del magistrato dal segreto d’ufficio;100
+e) lo svincolo del magistrato dal segreto d’ufficio;99
 f) il preavviso sulle candidature di coloro che sono già in carica in una funzione sottoposta alla sua
-vigilanza.101
+vigilanza.100
 3In caso di esonero per malattia fisica o psichica o per altre cause, si applicano al magistrato le norme
 relative alla disdetta del rapporto d’impiego previste dagli art. 60 cpv. 1, 2, 3 lett. b, c, d, e cpv. 5, 60a
-cpv. 2 e 3 e 61 della legge sull’ordinamento degli impiegati dello Stato e dei docenti.102
-4…103
+cpv. 2 e 3 e 61 della legge sull’ordinamento degli impiegati dello Stato e dei docenti.101
+4…102
 Sanzioni disciplinari
-Art. 80104 1Nei confronti del magistrato inadempiente nell’esercizio delle sue funzioni o che, con il
+Art. 80103 1Nei confronti del magistrato inadempiente nell’esercizio delle sue funzioni o che, con il
 suo comportamento, offende la dignità della magistratura, il Consiglio può infliggere le seguenti
 sanzioni disciplinari:
 a) l’ammonimento;
@@ -1133,7 +1133,7 @@ grado di colpa e il comportamento anteriore del magistrato.
 3Il magistrato destituito diventa ineleggibile a qualsiasi carica giudiziaria.
 4Al magistrato destituito viene versata unicamente la prestazione di libero passaggio conformemente
 al regolamento di previdenza dell’Istituto di previdenza del Cantone Ticino: in caso di evento a partire
-dai 60 anni, il magistrato ha diritto alle prestazioni per pensionamento per limiti di età.105
+dai 60 anni, il magistrato ha diritto alle prestazioni per pensionamento per limiti di età.104
 Avvio del procedimento
 1Il procedimento disciplinare è avviato dal Consiglio della magistratura d’ufficio o su
 Art. 81
@@ -1153,12 +1153,13 @@ Art. 83
 infondate, dandone avviso al magistrato interessato, al denunciante e agli altri membri del Consiglio.
 Lett. introdotta dalla L 27.2.2007; in vigore dal 1.9.2007 - BU 2007, 603.
 Lett. introdotta dalla L 27.2.2007; in vigore dal 1.9.2007 - BU 2007, 603.
-102 Cpv. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 308.
-103 Cpv. abrogato dalla L 27.2.2007; in vigore dal 1.9.2007 - BU 2007, 603.
-104 Art. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 308.
-105 Cpv. introdotto dalla L 6.11.2012; in vigore dal 1.1.2013 - BU 2012, 635.
+101 Cpv. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 308.
+102 Cpv. abrogato dalla L 27.2.2007; in vigore dal 1.9.2007 - BU 2007, 603.
+103 Art. modificato dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 308.
+104 Cpv. introdotto dalla L 6.11.2012; in vigore dal 1.1.2013 - BU 2012, 635.
+99
+
 100
-101
 
 18
 
@@ -1176,13 +1177,13 @@ questo compito ad un suo membro.
 mesi dall’apertura dell’istruzione, l’esistenza di un procedimento penale contro un magistrato. Le
 autorità giudiziarie e amministrative informano il Consiglio della magistratura sulle decisioni di
 condanna per infrazioni di carattere penale o amministrativo pronunciate a carico di un magistrato in
-Svizzera o all’estero nella misura in cui ne vengano a conoscenza.106
+Svizzera o all’estero nella misura in cui ne vengano a conoscenza.105
 Sentenza
 1Il Consiglio della magistratura, riservato l’art. 83 cpv. 1, delibera a numero completo e a
 Art. 85
 maggioranza dei voti.
 2La sentenza del Consiglio deve essere motivata.
-3…107
+3…106
 4La sentenza è intimata al magistrato, al Consiglio di Stato e al Gran Consiglio, per il tramite del suo
 presidente. Essa è intimata al solo Consiglio di Stato se concerne magistrati di elezione popolare. È
 inoltre intimata al denunciante, se del caso, per estratto.
@@ -1190,21 +1191,21 @@ inoltre intimata al denunciante, se del caso, per estratto.
 particolari lo giustificano.
 Commissione di ricorso
 1Contro la sentenza del Consiglio della magistratura è dato ricorso a una commissione
-Art. 85a108
+Art. 85a107
 di ricorso sulla magistratura entro il termine di trenta giorni; la decisione della commissione di ricorso
-è inappellabile e immediatamente esecutiva.109
+è inappellabile e immediatamente esecutiva.108
 2La commissione di ricorso si compone di un presidente, due membri e due supplenti eletti dal Gran
 Consiglio che devono adempiere ai requisiti di eleggibilità ai sensi dell’art. 17 cpv. 1. Per il resto, sono
 applicabili per analogia le norme sul Consiglio della magistratura.
 3È applicabile l’art. 85 cpv. 4 e 5.
 Prescrizione
-Art. 86110 1Il diritto di punire disciplinarmente si prescrive in un anno dal giorno in cui l’autorità di
+Art. 86109 1Il diritto di punire disciplinarmente si prescrive in un anno dal giorno in cui l’autorità di
 sorveglianza è venuta a conoscenza dei fatti contestati.
 2La prescrizione è interrotta da qualsiasi atto istruttorio dell’autorità di sorveglianza.
 3L’azione disciplinare decade definitivamente dieci anni dopo la commissione dei fatti contestati.
 4È riservata la maggior prescrizione per atti penalmente perseguibili.
 Ricusa
-Art. 87111 1Per la ricusa dei membri e dei supplenti del Consiglio della magistratura e della
+Art. 87110 1Per la ricusa dei membri e dei supplenti del Consiglio della magistratura e della
 commissione di ricorso si applicano per analogia le disposizioni del CPC.
 2Il Consiglio della magistratura e la commissione di ricorso decidono sulla ricusa, senza il membro
 ricusato e completandosi con i supplenti.
@@ -1216,22 +1217,22 @@ Norme suppletorie
 
 Cpv. modificato dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 364.
 Cpv. abrogato dalla L 27.2.2007; in vigore dal 1.9.2007 - BU 2007, 603.
-108 Art. introdotto dalla L 27.2.2007; in vigore dal 1.9.2007 - BU 2007, 603 e 608.
-109 Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 472.
-110 Art. modificato dalla L 27.2.2007; in vigore dal 1.9.2007 - BU 2007, 603.
-111 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 314.
+107 Art. introdotto dalla L 27.2.2007; in vigore dal 1.9.2007 - BU 2007, 603 e 608.
+108 Cpv. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 472.
+109 Art. modificato dalla L 27.2.2007; in vigore dal 1.9.2007 - BU 2007, 603.
+110 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 314.
+105
 106
-107
 
 19
 
 177.100
-Art. 88112 Le norme della legge sulla procedura amministrativa del 24 settembre 2013 sono
+Art. 88111 Le norme della legge sulla procedura amministrativa del 24 settembre 2013 sono
 applicabili per analogia nei casi non espressamente previsti dalla presente legge.
 TITOLO III
 Disposizioni transitorie e finali
 Disposizione transitoria sugli assessori-giurati di primo grado e di appello
-Art. 89113 1Il periodo di nomina degli assessori-giurati di primo grado e di appello eletti con la
+Art. 89112 1Il periodo di nomina degli assessori-giurati di primo grado e di appello eletti con la
 revisione legislativa concernente l’istituzione della figura di assessore-giurato del Tribunale penale
 cantonale e della Corte di appello e di revisione penale termina al momento del rinnovo integrale del
 Tribunale di appello.
@@ -1251,7 +1252,7 @@ Entrata in vigore
 Art. 92
 Decorsi i termini per l’esercizio del diritto di referendum, la presente legge con il relativo
 allegato è pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi ed entra immediatamente
-in vigore.114
+in vigore.113
 Pubblicata nel BU 2006, 216 e 279.
 Diritto transitorio della legge di applicazione del codice di diritto processuale civile svizzero del 24
 giugno 2010 (LACPC) - BU 2010, 311.
@@ -1266,8 +1267,8 @@ processuale civile svizzero del 19 dicembre 2008.
 Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 481.
 Art. reintrodotto dalla L 15.12.2011; in vigore dal 7.2.2012 - BU 2012, 69; precedente modifica: BU
 2009, 159.
-114 Entrata in vigore: 14 luglio 2006 - BU 2006, 232.
+113 Entrata in vigore: 14 luglio 2006 - BU 2006, 232.
+111
 112
-113
 
 20
