@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "142.11"
 title: "Dienstordnung der Finanz- und Kirchendirektion"
 lang: "de"
-version: "2023-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/142.11/versions/3472/show_as_json"
+version: "2023-07-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/142.11/versions/3636/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3172"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dienstordnung<br>der Finanz- und Kirchendirektion
 
 (Do FKD)
 
-Vom 10.05.2022 (Stand 01.01.2023)
+Vom 10.05.2022 (Stand 01.07.2023)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -44,7 +44,8 @@ beschliesst:
 - i. Kirchen;
 - j. Medienpolitik;
 - k. Beteiligungen;
-- l. Registerwesen.
+- l. \* Registerwesen;
+- m. \* Digitale Transformation.
 
 ###### § 3 Gliederung
 
@@ -102,7 +103,8 @@ beschliesst:
 
 - a. Stabsaufgaben;
 - b. HR-Beratung;
-- c. Stabsstelle Gemeinden.
+- c. \* Stabsstelle Gemeinden;
+- d. \* Digital Transformation Management.
 
 ###### § 9 Aufgaben
 
@@ -114,7 +116,8 @@ beschliesst:
 - d. Planung, Koordination und Qualitätssicherung innerhalb der Direktion;
 - e. Kompetenzzentrum für allgemeine Gemeindefragen und Aufsicht über die Gemeinden (exklusive Gemeindefinanzen);
 - f. Wahrnehmung der Aufgaben im Zusammenhang mit den Landeskirchen und Religionsgemeinschaften sowie der Aufsicht über die «Stiftung Kirchengut» im Auftrag des Regierungsrats;
-- g. Kompetenzzentrum für Kommunikation und Medienpolitik.
+- g. \* Kompetenzzentrum für Kommunikation und Medienpolitik;
+- h. \* Digitale Transformation und Organisationsentwicklung in der Direktion.
 
 ## 2.2 Fachstelle Gleichstellung für Frauen und Männer
 
@@ -218,7 +221,7 @@ beschliesst:
 - b. Kompetenzzentrum:
   -  Fachbereich Honorierung,
   -  Fachbereich Personalrecht,
-  -  Fachbereich Personal- und Organisationsentwicklung.
+  -  Fachbereich Personalentwicklung.
 
 <sup>2</sup> Der Leitung des Personalamts sind die Stabstellen Controlling sowie Kommunikation und Projekte unterstellt.
 
@@ -233,11 +236,11 @@ beschliesst:
 - e. Beratung der kantonalen Verwaltung, der Gemeinden und der öffentlich-rechtlichen Institutionen;
 - f. Durchführung der administrativen HR-Prozesse und des Lohnlaufs.
 
-## 2.6 Statistisches Amt
+## 2.6 Amt für Daten und Statistik (AfDS) \*
 
 ###### § 18 Organisation
 
-<sup>1</sup> Das Statistische Amt ist wie folgt gegliedert:
+<sup>1</sup> Das Amt für Daten und Statistik ist wie folgt gegliedert: \*
 
 - a. Stabsaufgaben;
 - b. Statistik;
@@ -247,7 +250,7 @@ beschliesst:
 
 ###### § 19 Aufgaben
 
-<sup>1</sup> Das Statistische Amt hat folgende Aufgaben:
+<sup>1</sup> Das Amt für Daten und Statistik hat folgende Aufgaben: \*
 
 - a. Vollzug der kantonalen Statistikaufgaben;
 - b. Vollzug von Bundesstatistiken;
@@ -274,7 +277,7 @@ beschliesst:
 
 - a. Erarbeitung der Grundsätze für die Sozialhilfepolitik;
 - b. Aufsicht über die kommunalen Sozialhilfebehörden;
-- c. Vollzug der kantonalen Aufgaben in den Bereichen Sozialhilfe, Bevorschussung und Vollstreckung für Unterhaltsbeiträge und Asyl- und Flüchtlingswesen.
+- c. \* Vollzug der kantonalen Aufgaben in den Bereichen Sozialhilfe, Mietzinsbeiträge, Bevorschussung und Vollstreckung für Unterhaltsbeiträge und Asyl- und Flüchtlingswesen.
 
 ## 2.8 Zentrale Informatik
 
@@ -292,6 +295,28 @@ beschliesst:
 
 <sup>1</sup> Die Aufgaben der Zentralen Informatik sind in der Verordnung über die Informatik (Informatikverordnung) vom 24. Januar 2017[^8], in der Verordnung zum Gesetz über die elektronische Geschäftsabwicklung und Kommunikation (E-Government-Verordnung, Vo E-GovG) vom 14. Dezember 2021[^9], in der Verordnung über die Informationssicherheit (VIS) vom 11. März 2008[^10] sowie in der Verordnung zum Projekt- und Projektportfolio-Management (VPPM) vom 24. Januar 2017[^11] geregelt.
 
+## 2.9 Dienststelle Digitale Transformation (DiDiT) \*
+
+###### § 24 \* Organisation
+
+<sup>1</sup> Die Dienststelle Digitale Transformation ist wie folgt gegliedert:
+
+- a. Leitung;
+- b. Services.
+
+###### § 25 \* Aufgaben
+
+<sup>1</sup> Die Dienststelle Digitale Transformation hat insbesondere folgende Aufgaben:
+
+- a. Führung und Koordination der übergeordneten Prozesse und Weiterentwicklung der Organisation im Bereich der digitalen Transformation;
+- b. Strategiecontrolling;
+- c. Entwicklung und Vermittlung der Projektführungsmethodik BL;
+- d. Erarbeitung von Leistungsvereinbarungen mit Dienststellen zum Führen von digitalen Basisplattformen und Erbringen von Infrastruktur-Dienstleistungen, deren Bewirtschaftung und Überwachung;
+- e. Unterstützung der Direktionen, der Landeskanzlei und der Gerichte bei Vorhaben der digitalen Transformation;
+- f. Koordination und Sicherstellung der Vertretung in fachlichen Gremien und Konferenzen mit Themenbezug Digitalisierung sowie in Verbundprojekten;
+- g. Aufgaben in Steuerungsgremien für digitale Transformation;
+- h. Sicherstellung des direktions- und behördenübergreifenden Informations- und Erfahrungsaustauschs.
+
 GS 2022.051
 
 # Änderungstabelle - Nach Beschlussdatum
@@ -303,16 +328,44 @@ GS 2022.051
 | 13.12.2022 | 01.01.2023 | § 18 Abs. 1, Bst. e. | eingefügt | GS 2022.102 |
 | 13.12.2022 | 01.01.2023 | § 19 Abs. 1, Bst. f. | geändert | GS 2022.102 |
 | 13.12.2022 | 01.01.2023 | § 19 Abs. 1, Bst. g. | eingefügt | GS 2022.102 |
+| 30.05.2023 | 01.07.2023 | § 21 Abs. 1, Bst. c. | geändert | GS 2023.038 |
+| 27.06.2023 | 01.07.2023 | § 2 Abs. 1, Bst. l. | geändert | GS 2023.049 |
+| 27.06.2023 | 01.07.2023 | § 2 Abs. 1, Bst. m. | eingefügt | GS 2023.049 |
+| 27.06.2023 | 01.07.2023 | § 8 Abs. 1, Bst. c. | geändert | GS 2023.049 |
+| 27.06.2023 | 01.07.2023 | § 8 Abs. 1, Bst. d. | eingefügt | GS 2023.049 |
+| 27.06.2023 | 01.07.2023 | § 9 Abs. 1, Bst. g. | geändert | GS 2023.049 |
+| 27.06.2023 | 01.07.2023 | § 9 Abs. 1, Bst. h. | eingefügt | GS 2023.049 |
+| 27.06.2023 | 01.07.2023 | § 16 Abs. 1, Bst. b., 3. | geändert | GS 2023.049 |
+| 27.06.2023 | 01.07.2023 | Titel 2.6 | geändert | GS 2023.049 |
+| 27.06.2023 | 01.07.2023 | § 18 Abs. 1 | geändert | GS 2023.049 |
+| 27.06.2023 | 01.07.2023 | § 19 Abs. 1 | geändert | GS 2023.049 |
+| 27.06.2023 | 01.07.2023 | Titel 2.9 | eingefügt | GS 2023.049 |
+| 27.06.2023 | 01.07.2023 | § 24 | eingefügt | GS 2023.049 |
+| 27.06.2023 | 01.07.2023 | § 25 | eingefügt | GS 2023.049 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 10.05.2022 | 01.06.2022 | Erstfassung | GS 2022.051 |
+| § 2 Abs. 1, Bst. l. | 27.06.2023 | 01.07.2023 | geändert | GS 2023.049 |
+| § 2 Abs. 1, Bst. m. | 27.06.2023 | 01.07.2023 | eingefügt | GS 2023.049 |
+| § 8 Abs. 1, Bst. c. | 27.06.2023 | 01.07.2023 | geändert | GS 2023.049 |
+| § 8 Abs. 1, Bst. d. | 27.06.2023 | 01.07.2023 | eingefügt | GS 2023.049 |
+| § 9 Abs. 1, Bst. g. | 27.06.2023 | 01.07.2023 | geändert | GS 2023.049 |
+| § 9 Abs. 1, Bst. h. | 27.06.2023 | 01.07.2023 | eingefügt | GS 2023.049 |
+| § 16 Abs. 1, Bst. b., 3. | 27.06.2023 | 01.07.2023 | geändert | GS 2023.049 |
+| Titel 2.6 | 27.06.2023 | 01.07.2023 | geändert | GS 2023.049 |
+| § 18 Abs. 1 | 27.06.2023 | 01.07.2023 | geändert | GS 2023.049 |
 | § 18 Abs. 1, Bst. d. | 13.12.2022 | 01.01.2023 | geändert | GS 2022.102 |
 | § 18 Abs. 1, Bst. e. | 13.12.2022 | 01.01.2023 | eingefügt | GS 2022.102 |
+| § 19 Abs. 1 | 27.06.2023 | 01.07.2023 | geändert | GS 2023.049 |
 | § 19 Abs. 1, Bst. f. | 13.12.2022 | 01.01.2023 | geändert | GS 2022.102 |
 | § 19 Abs. 1, Bst. g. | 13.12.2022 | 01.01.2023 | eingefügt | GS 2022.102 |
+| § 21 Abs. 1, Bst. c. | 30.05.2023 | 01.07.2023 | geändert | GS 2023.038 |
+| Titel 2.9 | 27.06.2023 | 01.07.2023 | eingefügt | GS 2023.049 |
+| § 24 | 27.06.2023 | 01.07.2023 | eingefügt | GS 2023.049 |
+| § 25 | 27.06.2023 | 01.07.2023 | eingefügt | GS 2023.049 |
 
 [^1]: SGS 100
 [^2]: SGS 140
