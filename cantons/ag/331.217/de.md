@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "331.217"
 title: "Verordnung über die gemeinwirtschaftlichen Leistungen"
 lang: "de"
-version: "2022-12-27"
-source: "https://www.lexfind.ch/tolv/227090/de"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/230739/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33108"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die gemeinwirtschaftlichen Leistungen (GWLV)
-Vom 11. November 2020 (Stand 27. Dezember 2022)
+Vom 11. November 2020 (Stand 1. Juli 2023)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 17 und 17b des Spitalgesetzes (SpiG) vom 25. Februar 2003 1),
@@ -75,8 +75,7 @@ Die GWL werden entweder pauschal oder pro erbrachte Leistungseinheit abgegolten.
 2
 Nachfolgende Leistungen werden mit einer jährlichen Pauschale in maximal der
 genannten Höhe abgegolten:
-a)
-Betrieb der Sanitätsnotrufzentrale: Fr. 1,8 Mio.,
+a) * Betrieb der Sanitätsnotrufzentrale: Fr. 2,208 Mio.,
 b)
 Massnahmen des Kindes- und Erwachsenenschutzrechts: Fr. 0,5 Mio.,
 c) * Bereitstellung und Unterhalt von geschützten Operationssälen (GOPS): In Abhängigkeit der Grösse Fr. 20'000.– oder Fr. 30'000.–,
@@ -159,6 +158,7 @@ Beschluss
 21.12.2022
 21.12.2022
 21.12.2022
+31.05.2023
 
 4
 
@@ -180,6 +180,7 @@ Inkrafttreten
 27.12.2022
 27.12.2022
 27.12.2022
+01.07.2023
 
 Element
 § 3 Abs. 1, lit. i)
@@ -199,6 +200,7 @@ Element
 § 4 Abs. 3, lit. h)
 § 4 Abs. 3, lit. i)
 § 6 Abs. 1
+§ 4 Abs. 2, lit. a)
 
 Änderung
 geändert
@@ -217,6 +219,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 geändert
 
 AGS Fundstelle
@@ -237,6 +240,7 @@ AGS Fundstelle
 2023/01-02
 2023/01-02
 2023/01-02
+2023/05-08
 
 331.217
 
@@ -249,6 +253,7 @@ Element
 § 3 Abs. 1, lit. m)
 § 3 Abs. 1, lit. n)
 § 3 Abs. 1, lit. o)
+§ 4 Abs. 2, lit. a)
 § 4 Abs. 2, lit. c)
 § 4 Abs. 2, lit. d)
 § 4 Abs. 3, lit. a)
@@ -268,6 +273,7 @@ Beschluss
 21.12.2022
 21.12.2022
 21.12.2022
+31.05.2023
 21.12.2022
 21.12.2022
 21.12.2022
@@ -287,6 +293,7 @@ Inkrafttreten
 27.12.2022
 27.12.2022
 27.12.2022
+01.07.2023
 27.12.2022
 27.12.2022
 27.12.2022
@@ -307,6 +314,7 @@ eingefügt
 eingefügt
 eingefügt
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -325,6 +333,7 @@ AGS Fundstelle
 2023/01-02
 2023/01-02
 2023/01-02
+2023/05-08
 2023/01-02
 2023/01-02
 2023/01-02
