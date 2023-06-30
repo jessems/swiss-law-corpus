@@ -4,8 +4,8 @@ sr: "311.039.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/335"
 title: "Ordonnance du 16 mai 2018 sur les mesures visant à prévenir et à combattre la radicalisation et l'extrémisme violent (Ordonnance contre la radicalisation et l'extrémisme)"
 lang: "fr"
-version: "2018-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/335/20180701/fr/xml/fedlex-data-admin-ch-eli-cc-2018-335-20180701-fr-xml-3.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/335/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-2018-335-20230701-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur les mesures visant à prévenir et à combattre la radicalisat
 
 (Ordonnance contre la radicalisation et l’extrémisme)
 
-du 16 mai 2018 (État le 1<sup>er</sup> juillet 2018)
+du 16 mai 2018 (État le 1<sup>er</sup> juillet 2023)
 
 Le Conseil fédéral suisse,
 
@@ -203,10 +203,13 @@ Les voies de droit sont régies par les dispositions générales de la procédur
 
 ###### Art. 19
 
-La présente ordonnance entre en vigueur le 1<sup>er</sup> juillet 2018 et a effet jusqu’au 30 juin 2023.
+<sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> juillet 2018 et a effet jusqu’au 30 juin 2023.
+
+<sup>2</sup> La durée de validité de la présente ordonnance est prolongée jusqu’au 30 juin 2028.[^6]
 
 [^1]: RS 311.0
 [^2]: RS 616.1
 [^3]: RS 616.1
 [^4]: RS 616.1
 [^5]: RS 616.1
+[^6]: Introduit par le ch. I de l’O du 19 avr. 2023, en vigueur depuis le 1er juil. 2023 (RO 2023 217).
