@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/104"
 title: "Legge federale del 19 dicembre 2003 concernente la ricerca sulle cellule staminali embrionali (Legge sulle cellule staminali, LCel)"
 short: "LCel"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/104/20140101/it/xml/fedlex-data-admin-ch-eli-cc-2005-104-20140101-it-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/104/20230701/it/xml/fedlex-data-admin-ch-eli-cc-2005-104-20230701-it-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>concernente la ricerca sulle cellule staminali embrionali
 
 (Legge sulle cellule staminali, LCel)
 
-del 19 dicembre 2003 (Stato 1° gennaio 2014)
+del 19 dicembre 2003 (Stato 1° luglio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -289,39 +289,29 @@ Sono prelevati emolumenti per:
 
 <sup>2</sup> Il Dipartimento federale dell’interno riferisce al Consiglio federale al termine della valutazione, ma al più tardi cinque anni dopo l’entrata in vigore della presente legge, sottoponendogli proposte circa l’ulteriore procedere.
 
-# Sezione 5: Disposizioni penali[^8]
+# Sezione 5: Disposizioni penali
 
-###### Art. 24 Delitti
+###### Art. 24[^8] Crimini e delitti
 
 <sup>1</sup>
 
-È punito con la detenzione chiunque intenzionalmente:
+È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiunque intenzionalmente:
 
-- a. deriva cellule staminali embrionali da un embrione prodotto per scopi di ricerca, o il cui patrimonio genetico è stato modificato, o da un clone, una chimera, un ibrido o un partenote, oppure utilizza simili cellule staminali embrionali oppure importa o esporta un simile embrione o un clone, una chimera, un ibrido o un partenote (art. 3 cpv. 1);
-- b. utilizza per scopi diversi dalla derivazione di cellule staminali embrionali oppure importa od esporta un embrione soprannumerario oppure deriva cellule staminali da un embrione soprannumerario dopo il settimo giorno del suo sviluppo oppure trasferisce in una donna un embrione soprannumerario utilizzato per la derivazione di cellule staminali (art. 3 cpv. 2).
+- a. deriva cellule staminali embrionali da un embrione prodotto per scopi di ricerca o il cui patrimonio genetico è stato modificato, o da un clone, una chimera, un ibrido o un partenote, oppure utilizza simili cellule staminali embrionali oppure importa o esporta un simile embrione o un clone, una chimera, un ibrido o un partenote (art. 3 cpv. 1);
+- b. utilizza per scopi diversi dalla derivazione di cellule staminali embrionali oppure importa od esporta un embrione soprannumerario oppure deriva cellule staminali da un embrione soprannumerario dopo il settimo giorno del suo sviluppo oppure trasferisce in una donna un embrione soprannumerario utilizzato per la derivazione di cellule staminali (art. 3 cpv. 2);
+- c. acquista o aliena dietro compenso embrioni soprannumerari o cellule staminali embrionali o utilizza embrioni soprannumerari o cellule staminali embrionali acquistati dietro compenso (art. 4);
+- d. viola le prescrizioni sul consenso della coppia interessata (art. 5);
+- e. svolge senza esserne autorizzato attività soggette ad autorizzazione (art. 7, 8, 10 e 15).
 
-<sup>2</sup>
+<sup>2</sup> Se l’autore ha agito per mestiere, la pena è una pena detentiva sino a cinque anni o una pena pecuniaria.
 
-È punito con la detenzione o con la multa fino a 200 000 franchi chiunque, intenzionalmente:
-
-- a. acquista o aliena dietro compenso embrioni soprannumerari o cellule staminali embrionali o utilizza embrioni soprannumerari o cellule staminali embrionali acquistati dietro compenso (art. 4);
-- b. viola le prescrizioni sul consenso della coppia interessata (art. 5);
-- c. svolge senza esserne autorizzato attività soggette ad autorizzazione (art. 7, 8, 10 e 15).
-
-<sup>3</sup>
-
-Se l’autore ha agito per mestiere, la pena è:
-
-- a. della detenzione fino a cinque anni e della multa fino a 500 000 franchi per le fattispecie di cui al capoverso 1;
-- b. della detenzione fino a cinque anni o della multa fino a 500 000 franchi per le fattispecie di cui al capoverso 2.
-
-<sup>4</sup> Se l’autore ha agito per negligenza, la pena è della detenzione fino a sei mesi o della multa fino a 100 000 franchi.
+<sup>3</sup> Se l’autore ha agito per negligenza, la pena è una pena pecuniaria.
 
 ###### Art. 25 Contravvenzioni
 
 <sup>1</sup>
 
-È punito con l’arresto o con la multa fino a 50 000 franchi chiunque, intenzionalmente o per negligenza e senza commettere un delitto giusta l’articolo 24:
+È punito con la multa fino a 50 000 franchi chiunque intenzionalmente:[^9]
 
 - a. viola le prescrizioni sull’indipendenza delle persone coinvolte (art. 6);
 - b. non adempie gli obblighi o gli oneri connessi all’autorizzazione di cui è titolare o non adempie gli obblighi o gli oneri che incombono alla direzione di progetto oppure viola l’obbligo di notifica (art. 9, 10, 13, 15 e 16);
@@ -329,23 +319,25 @@ Se l’autore ha agito per mestiere, la pena è:
 - d. viola l’obbligo di collaborare (art. 20);
 - e. contravviene a una disposizione esecutiva la cui violazione è dichiarata punibile dal Consiglio federale o contravviene a una decisione presa nei suoi confronti con comminatoria della pena prevista nel presente articolo.
 
+<sup>1bis</sup> Se l’autore ha agito per negligenza, la pena è della multa fino a 20 000 franchi.[^10]
+
 <sup>2</sup> Il tentativo e la complicità sono punibili.
 
 <sup>3</sup> Le contravvenzioni e le relative pene si prescrivono in cinque anni.
 
-<sup>4</sup> Nei casi di esigua gravità si può prescindere dalla denuncia, dal perseguimento penale e dalla punizione.
+<sup>4</sup> ... [^11]
 
 ###### Art. 26 Competenza e diritto penale amministrativo
 
 <sup>1</sup> Il perseguimento e il giudizio dei reati spettano ai Cantoni.
 
-<sup>2</sup> Sono applicabili gli articoli 6 e 7 (infrazioni commesse nell’azienda), nonché 15 (falsità in documenti, conseguimento fraudolento di una falsa attestazione) della legge federale del 22 marzo 1974[^9] sul diritto penale amministrativo.
+<sup>2</sup> Sono applicabili gli articoli 6 e 7 (infrazioni commesse nell’azienda), nonché 15 (falsità in documenti, conseguimento fraudolento di una falsa attestazione) della legge federale del 22 marzo 1974[^12] sul diritto penale amministrativo.
 
 # Sezione 6: Disposizioni finali
 
 ###### Art. 27 Modifica del diritto vigente
 
-...[^10]
+...[^13]
 
 ###### Art. 28 Disposizione transitoria
 
@@ -357,16 +349,19 @@ Chiunque abbia già intrapreso un progetto di ricerca con cellule staminali embr
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° marzo 2005.[^11]
+Data dell’entrata in vigore: 1° marzo 2005.[^14]
 
 [^1]: RS 101
 [^2]: FF 2003 1045
 [^3]: RS 810.11
-[^4]: Nuovo testo giusta il n. 5 dell’all. alla LF del 30 set. 2011 sulla ricerca umana, in vigore dal 1° gen. 2014 (RU 2013 3215; FF 2009 6979).
-[^5]: Nuovo testo giusta il n. 5 dell’all. alla LF del 30 set. 2011 sulla ricerca umana, in vigore dal 1° gen. 2014 (RU 2013 3215; FF 2009 6979).
-[^6]: Nuovo testo giusta il n. 5 dell’all. alla LF del 30 set. 2011 sulla ricerca umana, in vigore dal 1° gen. 2014 (RU 2013 3215; FF 2009 6979).
+[^4]: Nuovo testo giusta l’all. n. 5 della LF del 30 set. 2011 sulla ricerca umana, in vigore dal 1° gen. 2014 (RU 2013 3215; FF 2009 6979).
+[^5]: Nuovo testo giusta l’all. n. 5 della LF del 30 set. 2011 sulla ricerca umana, in vigore dal 1° gen. 2014 (RU 2013 3215; FF 2009 6979).
+[^6]: Nuovo testo giusta l’all. n. 5 della LF del 30 set. 2011 sulla ricerca umana, in vigore dal 1° gen. 2014 (RU 2013 3215; FF 2009 6979).
 [^7]: RS 810.30
-[^8]: A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la chiave di conversione dell'art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo della LF del 13. dic. 2002 (RU 2006 3459).
-[^9]: RS 313.0
-[^10]: La mod. può essere consultata alla RU 2005 947.
-[^11]: DCF del 2 feb. 2005.
+[^8]: Nuovo testo giusta il n. I 28 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^9]: Nuovo testo giusta il n. I 28 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^10]: Introdotto dal n. I 28 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^11]: Abrogato dal n. I 28 della LF del 17 dic. 2021 sull’armonizzazione delle pene, con effetto dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^12]: RS 313.0
+[^13]: La mod. può essere consultata alla RU 2005 947.
+[^14]: DCF del 2 feb. 2005.

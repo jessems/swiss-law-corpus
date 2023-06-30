@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/104"
 title: "Bundesgesetz vom 19. Dezember 2003 über die Forschung an embryonalen Stammzellen (Stammzellenforschungsgesetz, StFG)"
 short: "StFG"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/104/20140101/de/xml/fedlex-data-admin-ch-eli-cc-2005-104-20140101-de-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/104/20230701/de/xml/fedlex-data-admin-ch-eli-cc-2005-104-20230701-de-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über die Forschung an embryonalen Stammzellen
 
 (Stammzellenforschungsgesetz, StFG)
 
-vom 19. Dezember 2003 (Stand am 1. Januar 2014)
+vom 19. Dezember 2003 (Stand am 1. Juli 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -38,7 +38,7 @@ beschliesst:
 
 In diesem Gesetz bedeuten:
 
-- a. *Embryo:* die Frucht von der Kernverschmelzung bis zum Abschluss der Organentwicklung;
+- a. *Embryo:* die Frucht von der Kernverschmelzung bis zum Abschluss der <br> Organentwicklung;
 - b. *überzähliger Embryo:* im Rahmen der In-vitro-Fertilisation erzeugter Embryo, der nicht zur Herbeiführung einer Schwangerschaft verwendet werden kann und deshalb keine Überlebenschance hat;
 - c. *embryonale Stammzelle:* Zelle aus einem Embryo in vitro, die sich in die verschiedenen Zelltypen zu differenzieren, aber nicht zu einem Menschen zu entwickeln vermag, und die daraus hervorgegangene Zelllinie;
 - d. *Parthenote:* Organismus, der aus einer unbefruchteten Eizelle hervorgegangen ist.
@@ -289,39 +289,29 @@ Gebühren werden erhoben für:
 
 <sup>2</sup> Das Eidgenössische Departement des Innern erstattet dem Bundesrat nach Abschluss der Evaluation, spätestens aber fünf Jahre nach Inkrafttreten dieses Gesetzes Bericht und unterbreitet Vorschläge für das weitere Vorgehen.
 
-# 5. Abschnitt: Strafbestimmungen[^8]
+# 5. Abschnitt: Strafbestimmungen
 
-###### Art. 24 Vergehen
+###### Art. 24[^8] Verbrechen und Vergehen
 
 <sup>1</sup>
 
-Mit Gefängnis wird bestraft, wer vorsätzlich:
+Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich:
 
 - a. aus einem zu Forschungszwecken erzeugten oder in seinem Erbgut veränderten Embryo oder aus einem Klon, einer Chimäre, einer Hybride oder einer Parthenote embryonale Stammzellen gewinnt oder solche embryonalen Stammzellen verwendet oder einen solchen Embryo oder einen Klon, eine Chimäre, eine Hybride oder eine Parthenote ein- oder ausführt (Art. 3 Abs. 1);
-- b. einen überzähligen Embryo zu einem anderen Zweck als der Gewinnung embryonaler Stammzellen verwendet oder ein- oder ausführt oder aus einem überzähligen Embryo nach dem siebten Tag seiner Entwicklung Stammzellen gewinnt oder einen zur Stammzellengewinnung verwendeten überzähligen Embryo auf eine Frau überträgt (Art. 3 Abs. 2).
+- b. einen überzähligen Embryo zu einem anderen Zweck als der Gewinnung embryonaler Stammzellen verwendet oder ein- oder ausführt oder aus einem überzähligen Embryo nach dem siebten Tag seiner Entwicklung Stammzellen gewinnt oder einen zur Stammzellengewinnung verwendeten überzähligen Embryo auf eine Frau überträgt (Art. 3 Abs. 2);
+- c. überzählige Embryonen oder embryonale Stammzellen gegen Entgelt erwirbt oder veräussert oder überzählige Embryonen oder embryonale Stammzellen, die gegen Entgelt erworben worden sind, verwendet (Art. 4);
+- d. die Vorschriften über die Einwilligung des betroffenen Paares verletzt (Art. 5);
+- e. bewilligungspflichtige Tätigkeiten ohne Bewilligung vornimmt (Art. 7, 8, 10 und 15).
 
-<sup>2</sup>
+<sup>2</sup> Handelt der Täter gewerbsmässig, so ist die Strafe Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe.
 
-Mit Gefängnis oder mit Busse bis zu 200 000 Franken wird bestraft, wer vorsätzlich:
-
-- a. überzählige Embryonen oder embryonale Stammzellen gegen Entgelt erwirbt oder veräussert oder überzählige Embryonen oder embryonale Stammzellen, die gegen Entgelt erworben worden sind, verwendet (Art. 4);
-- b. die Vorschriften über die Einwilligung des betroffenen Paares verletzt (Art. 5);
-- c. bewilligungspflichtige Tätigkeiten ohne Bewilligung vornimmt (Art. 7, 8, 10 und 15).
-
-<sup>3</sup>
-
-Handelt die Täterin oder der Täter gewerbsmässig, so ist die Strafe:
-
-- a. für die Tatbestände nach Absatz 1 Gefängnis bis zu fünf Jahren und Busse bis zu 500 000 Franken;
-- b. für die Tatbestände nach Absatz 2 Gefängnis bis zu fünf Jahren oder Busse bis zu 500 000 Franken.
-
-<sup>4</sup> Handelt die Täterin oder der Täter fahrlässig, so ist die Strafe Gefängnis bis zu sechs Monaten oder Busse bis zu 100 000 Franken.
+<sup>3</sup> Handelt der Täter fahrlässig, so ist die Strafe Geldstrafe.
 
 ###### Art. 25 Übertretungen
 
 <sup>1</sup>
 
-Mit Haft oder Busse bis zu 50 000 Franken wird bestraft, wer vorsätzlich oder fahrlässig und ohne dass ein Vergehen nach Artikel 24 vorliegt:
+Mit Busse bis zu 50 000 Franken wird bestraft, wer vorsätzlich:[^9]
 
 - a. die Vorschriften über die Unabhängigkeit der beteiligten Personen verletzt (Art. 6);
 - b. Pflichten als Inhaberin oder Inhaber einer Bewilligung oder an die Bewilligung geknüpfte Auflagen oder Pflichten der Projektleitung nicht erfüllt oder die Meldepflicht verletzt (Art. 9, 10, 13, 15 und 16);
@@ -329,23 +319,25 @@ Mit Haft oder Busse bis zu 50 000 Franken wird bestraft, wer vorsätzlich oder f
 - d. die Mitwirkungspflicht verletzt (Art. 20);
 - e. gegen eine Ausführungsvorschrift, deren Übertretung vom Bundesrat für strafbar erklärt wird, oder gegen eine unter Hinweis auf die Strafdrohung dieses Artikels an ihn oder sie gerichtete Verfügung verstösst.
 
+<sup>1bis</sup> Wird die Tat fahrlässig begangen, so ist die Strafe Busse bis zu 20 000 Franken.[^10]
+
 <sup>2</sup> Versuch und Gehilfenschaft sind strafbar.
 
 <sup>3</sup> Eine Übertretung und die Strafe für eine Übertretung verjähren in fünf Jahren.
 
-<sup>4</sup> In besonders leichten Fällen kann auf Strafanzeige, Strafverfolgung und Bestrafung verzichtet werden.
+<sup>4</sup> …[^11]
 
 ###### Art. 26 Zuständigkeit und Verwaltungsstrafrecht
 
 <sup>1</sup> Die Verfolgung und Beurteilung strafbarer Handlungen sind Sache der Kantone.
 
-<sup>2</sup> Die Artikel 6 und 7 (Widerhandlung in Geschäftsbetrieben) sowie 15 (Urkundenfälschung, Erschleichen einer falschen Beurkundung) des Bundesgesetzes vom 22. März 1974[^9] über das Verwaltungsstrafrecht sind anwendbar.
+<sup>2</sup> Die Artikel 6 und 7 (Widerhandlung in Geschäftsbetrieben) sowie 15 (Urkundenfälschung, Erschleichen einer falschen Beurkundung) des Bundesgesetzes vom 22. März 1974[^12] über das Verwaltungsstrafrecht sind anwendbar.
 
 # 6. Abschnitt: Schlussbestimmungen
 
 ###### Art. 27 Änderung bisherigen Rechts
 
-…[^10]
+…[^13]
 
 ###### Art. 28 Übergangsbestimmung
 
@@ -357,7 +349,7 @@ Wer ein Forschungsprojekt mit embryonalen Stammzellen bereits aufgenommen hat, m
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:[^11] 1. März 2005
+Datum des Inkrafttretens:[^14] 1. März 2005
 
 [^1]: SR 101
 [^2]: BBl 2003 1163
@@ -366,7 +358,10 @@ Datum des Inkrafttretens:[^11] 1. März 2005
 [^5]: Fassung gemäss Anhang Ziff. 5 des Humanforschungsgesetzes vom 30. Sept. 2011, in Kraft seit 1. Jan. 2014 (AS 2013 3215; BBl 2009 8045).
 [^6]: Fassung gemäss Anhang Ziff. 5 des Humanforschungsgesetzes vom 30. Sept. 2011, in Kraft seit 1. Jan. 2014 (AS 2013 3215; BBl 2009 8045).
 [^7]: SR 810.30
-[^8]: Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
-[^9]: SR 313.0
-[^10]: Die Änderung kann unter AS 2005 947 konsultiert werden.
-[^11]: BRB vom 2. Febr. 2005
+[^8]: Fassung gemäss Ziff. I 28 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^9]: Fassung gemäss Ziff. I 28 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^10]: Eingefügt durch Ziff. I 28 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^11]: Aufgehoben durch Ziff. I 28 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, mit Wirkung seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^12]: SR 313.0
+[^13]: Die Änderung kann unter AS 2005 947 konsultiert werden.
+[^14]: BRB vom 2. Febr. 2005
