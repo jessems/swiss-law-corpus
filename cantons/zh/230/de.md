@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "230"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2022-07-01"
-source: "https://zh.odat.ch/cc/230-117.html"
+version: "2023-07-01"
+source: "https://zh.odat.ch/cc/230-121.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22160"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -461,29 +461,11 @@ bei einer zum Betrieb eines Gewerbes oder einer Fabrik dienenden Liegenschaft (F
 
 §§ 137<sup>bis</sup>
 
-- 144. §§ 145–147.64
+- 144.
 
-###### § 148
+§§ 145–147.[^3]
 
-<sup>1</sup> Das Bergwerkregal erstreckt sich auf alle metallischen Erze, auf alle Salzarten und die Salzquellen und auf alle fossilen Brenn- und Leuchtstoffe, wie Schwefel, Stein-, Braun- und Schieferkohle.
-
-<sup>2</sup> Unter das Regal fallen nicht: Steinbrüche, Erden, Salpeter, Heilquellen, Torf.
-
-###### § 149
-
-<sup>1</sup> Werden auf einem Grundstück Stoffe gefunden, auf welche sich das Bergwerkregal erstreckt, so kann der Staat dem Finder die Berggerechtigkeit verleihen.
-
-<sup>2</sup> Die Verleihung erfolgt für einen oder mehrere Stoffe und in einer nach den Umständen zu bemessenden, zeitlich und örtlich bestimmten Ausdehnung, wobei auf Ermöglichung einer rationellen Ausbeutung Rücksicht zu nehmen und das Heimfallsrecht zu regeln ist.
-
-<sup>3</sup> Der Regierungsrat kann eine angemessene Konzessionsgebühr festsetzen, die nach der nutzbaren Förderung und der örtlichen und zeitlichen Ausdehnung der Verleihung zu bemessen ist.
-
-<sup>4</sup> Der Staat kann die Ausbeutung selbst betreiben. In diesem Falle hat der Finder Anspruch auf Entschädigung für seine Bemühungen.
-
-###### § 150
-
-<sup>1</sup> Der Grundeigentümer hat Anspruch auf Ersatz allen Schadens.
-
-<sup>2</sup> Die Festsetzung der Entschädigung erfolgt nach den Grundsätzen des Expropriationsrechts[^40].
+§§ 148–150.[^40]
 
 ### C. Inhalt und Beschränkungen des Grundeigentums
 
@@ -640,7 +622,9 @@ Erstreckt sich das Weiderecht über mehrere verbundene Grundstücke, die verschi
 
 ###### § 192
 
-Insofern die Weid- oder Holzungsrechte aus der ursprünglichen Gemeindeverbindung hervorgegangen sind und einer Genossenschaft von Gerechtigkeitsbesitzern zustehen, während der Boden der ursprünglich gemeinen Weide oder Waldung einer Gemeinde zugehört, so ist sowohl die Gemeinde als die Genossenschaft der Gerechtigkeitsbesitzer berechtigt, eine Auseinandersetzung ihrer verschiedenen Ansprüche durch Teilung des Bodens zu fordern. Ist die Realteilung wegen forstgesetzlicher Bestimmungen nicht zulässig, so hat eine Ablösung durch Geldentschädigung stattzufinden.
+Insofern die Weid- oder Holzungsrechte aus der ursprünglichen Gemeindeverbindung hervorgegangen sind und einer Genossenschaft von Gerechtigkeitsbesitzern zustehen, während der Boden der ursprünglich gemeinen Weide oder Waldung einer Gemeinde zugehört, so ist sowohl die Gemeinde als die Genossenschaft der Gerechtigkeitsbesitzer berechtigt, eine Auseinandersetzung ihrer verschiedenen Ansprüche durch Teilung des Bodens zu fordern. Ist die Real-
+
+teilung wegen forstgesetzlicher Bestimmungen nicht zulässig, so hat eine Ablösung durch Geldentschädigung stattzufinden.
 
 ###### § 193
 
@@ -759,7 +743,7 @@ Konsumkreditgeber und Konsumkreditvermittler benötigen eine Bewilligung der zus
 
 ###### § 215[^61]
 
-<sup>1</sup> Bei Kreditgeschäften, die nicht dem Bundesgesetz über den Konsumkredit unterstehen, dürfen die jährlichen Kreditkosten höchstens 18 Prozent betragen. Als Kreditkosten gelten die Beträge, die der Kreditnehmer zusätzlich zum beanspruchten Kredit schuldet. Bei Teilzahlungskrediten und Krediten mit periodisch sinkender Beanspruchungsgrenze sind die Kreditkosten in analoger Anwendung von Anhang 1 des Bundesgesetzes über den Konsumkredit in Jahresprozenten zu berechnen.
+<sup>1</sup> Bei Kreditgeschäften, die nicht dem Bundesgesetz über den Konsumkredit unterstehen, dürfen die jährlichen Kreditkosten höchstens 18 Prozent betragen. Als Kreditkosten gelten die Beträge, die der Kreditnehmer zusätzlich zum beanspruchten Kredit schuldet. Bei Teilzahlungskrediten und Krediten mit periodisch sinkender Be- anspruchungsgrenze sind die Kreditkosten in analoger Anwendung von Anhang 1 des Bundesgesetzes über den Konsumkredit in Jahresprozenten zu berechnen.
 
 <sup>2</sup> Diese Kreditgeschäfte dürfen nicht vom Eingehen weiterer Verpflichtungen wie der Übernahme von Geschäftsanteilen, Obligationen oder Waren oder der Entrichtung von Jahresbeiträgen abhängig gemacht werden.
 
@@ -863,7 +847,9 @@ Der Editionspflichtige haftet für allen Schaden, wenn er die Vorlegung ohne zur
 
 Vorbehalten bleiben die besonderen Bestimmungen über die Öffentlichkeit der im Schweizerischen Zivilgesetzbuch[^4] vorgesehenen Register und über die Vorlegung der Geschäftsbücher von Kaufleuten.
 
-§§ 235bis–235quater.
+§§ 235<sup>bis</sup>
+
+- 235 <sup>quater</sup>.
 
 ###### § 235a[^69]
 
@@ -1140,7 +1126,7 @@ Sind in der Schirmlade einer Vormundschaftsbehörde Wertpapiere hinterlegt, die 
 [^37]: Eingefügt durch G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In Kraft seit 1. Januar 2008.
 [^38]: Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 574; ABl 2009, 1489). In Kraft seit 1. Januar 2011.
 [^39]: Vgl. Art. 102 des Landwirtschaftsgesetzes vom 29. April 1998 (SR 910.1).
-[^40]: LS 781.
+[^40]: Aufgehoben durch Gesetz über die Nutzung des Untergrundes vom 25. Mai 2020 (OS 78, 228; ABl 2016-12-02). In Kraft seit 1. Juli 2023.
 [^41]: Fassung gemäss G vom 7. Juni 1998 (OS 54, 658). In Kraft seit 1. April 1999 (OS 55, 160).
 [^42]: LS 700.1.
 [^43]: LS 722.1.
@@ -1175,12 +1161,13 @@ Sind in der Schirmlade einer Vormundschaftsbehörde Wertpapiere hinterlegt, die 
 [^72]: Vgl. V über die Beglaubigungen durch die Gemeindeammänner (LS 131.3).
 [^73]: Vgl. Kantonale Grundbuchverordnung (LS 252).
 [^74]: Vgl. § 44 der Kantonalen Grundbuchverordnung vom 26. März 1958 (LS 252).
-[^75]: Vgl. G betreffend die Ordnungsstrafen vom 30. Oktober 1866 (LS 312).
-[^76]: Vgl. V über das Stiftungswesen (aufgehoben).
-[^77]: Vgl. § 121 des Steuergesetzes vom 8. Juni 1997 (LS 631.1).
-[^78]: Eingefügt durch G vom 20. Februar 1994 (OS 52, 817). In Kraft seit 1. November 1994 (OS 52, 819).
-[^79]: Eingefügt durch G vom 12. März 1995 (OS 53, 167). In Kraft seit 1. Januar 1996 (OS 53, 170).
-[^80]: Fassung gemäss G vom 12. März 1995 (OS 53, 167). In Kraft seit 1. Januar 1996 (OS 53, 170).
-[^81]: Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005, 412). In Kraft seit 21. August 2006 (OS 61, 219).
-[^82]: Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In Kraft seit 1. Januar 2008.
-[^83]: Fassung gemäss G über die BVG- und Stiftungsaufsicht vom 11. Juli 2011 (OS 66, 645; ABl 2011, 696). In Kraft seit 1. Januar 2012.
+[^75]: LS 781.
+[^76]: Vgl. G betreffend die Ordnungsstrafen vom 30. Oktober 1866 (LS 312).
+[^77]: Vgl. V über das Stiftungswesen (aufgehoben).
+[^78]: Vgl. § 121 des Steuergesetzes vom 8. Juni 1997 (LS 631.1).
+[^79]: Eingefügt durch G vom 20. Februar 1994 (OS 52, 817). In Kraft seit 1. November 1994 (OS 52, 819).
+[^80]: Eingefügt durch G vom 12. März 1995 (OS 53, 167). In Kraft seit 1. Januar 1996 (OS 53, 170).
+[^81]: Fassung gemäss G vom 12. März 1995 (OS 53, 167). In Kraft seit 1. Januar 1996 (OS 53, 170).
+[^82]: Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005, 412). In Kraft seit 21. August 2006 (OS 61, 219).
+[^83]: Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In Kraft seit 1. Januar 2008.
+[^84]: Fassung gemäss G über die BVG- und Stiftungsaufsicht vom 11. Juli 2011 (OS 66, 645; ABl 2011, 696). In Kraft seit 1. Januar 2012.
