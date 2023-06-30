@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "381.181"
 title: "Regierungsbeschluss über die Pflegeheimliste"
 lang: "de"
-version: "2023-04-01"
-source: "https://www.lexfind.ch/tolv/230260/de"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/231194/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32122"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Regierungsbeschluss
 über die Pflegeheimliste
-vom 20. Dezember 2011 (Stand 1. April 2023)
+vom 20. Dezember 2011 (Stand 1. Juli 2023)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -115,9 +115,11 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 Änderungstyp
 Grunderlass
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -161,6 +163,7 @@ nGS-Fundstelle
 2022-050
 2022-051
 2023-021
+2023-041
 
 Erlassdatum
 20.12.2011
@@ -184,6 +187,7 @@ Erlassdatum
 23.08.2022
 13.09.2022
 21.03.2023
+30.05.2023
 
 Vollzugsbeginn
 01.01.2012
@@ -207,10 +211,10 @@ Vollzugsbeginn
 01.09.2022
 01.10.2022
 01.04.2023
+01.07.2023
 
 Änderungstyp
 Grunderlass
-Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -238,7 +242,6 @@ nGS-Fundstelle
 2018-035
 2018-066
 2019-041
-2019-080
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -255,7 +258,6 @@ Erlassdatum
 06.03.2018
 14.08.2018
 30.04.2019
-29.10.2019
 
 Vollzugsbeginn
 01.01.2012
@@ -271,11 +273,9 @@ Vollzugsbeginn
 01.04.2018
 01.10.2018
 01.06.2019
-01.01.2020
 
 Bestimmung
 Erlass
-Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -293,6 +293,7 @@ Anhang 1
 
 381.181
 Erlassdatum
+29.10.2019
 03.03.2020
 26.01.2021
 25.05.2021
@@ -300,10 +301,12 @@ Erlassdatum
 23.08.2022
 13.09.2022
 21.03.2023
+30.05.2023
 
 4
 
 Vollzugsbeginn
+01.01.2020
 01.05.2020
 01.02.2021
 01.07.2021
@@ -311,8 +314,11 @@ Vollzugsbeginn
 01.09.2022
 01.10.2022
 01.04.2023
+01.07.2023
 
 Bestimmung
+Anhang 1
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -329,8 +335,11 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
+2019-080
 2020-006
 2021-024
 2021-044
@@ -338,6 +347,7 @@ nGS-Fundstelle
 2022-050
 2022-051
 2023-021
+2023-041
 
 381.181
 Anhang
@@ -352,7 +362,8 @@ Name der Einrichtung
 1.011
 Wohn- und Pflegezentrum Wiborada
 1.022
-Gesundheits- und Seniorenzentrum AG
+Gesundheits- und Seniorenzentrum
+AG
 1.03
 Altersheim Abendruh
 1.043
@@ -409,6 +420,10 @@ Plätze
 
 Bernhardzell
 Eggersriet
+
+63
+25
+
 Gossau
 …
 Gossau
@@ -420,8 +435,6 @@ St.Gallen
 St.Gallen
 St.Gallen
 
-63
-25
 71
 …
 117
@@ -496,8 +509,6 @@ Name der Einrichtung
 
 Standort
 
-Plätze
-
 Pflegeheim St.Otmar
 …
 Verein Altersheime Sömmerli
@@ -528,6 +539,19 @@ Abtwil
 Wittenbach
 St.Gallen
 
+Geändert durch XXII. Nachtrag vom 21. März 2023, nGS 2023-021.
+Aufgehoben durch XX. Nachtrag vom 23. August 2022, nGS 2022-050.
+Geändert durch VI. Nachtrag vom 8. September 2015, nGS 2016-011.
+Geändert durch XIX. Nachtrag vom 19. Oktober 2021, nGS 2021-087.
+Eingefügt durch IV. Nachtrag vom 9. Dezember 2014, nGS 2015-036.
+Eingefügt durch IX. Nachtrag vom 20. Juni 2017, nGS 2017-048.
+Eingefügt durch XI. Nachtrag vom 12. Dezember 2017, nGS 2018-023.
+Eingefügt durch XIII. Nachtrag vom 14. August 2018, nGS 2018-066.
+Eingefügt durch XVI. Nachtrag vom 3. März 2020, nGS 2020-006.
+Geändert durch XX. Nachtrag vom 23. August 2022, nGS 2022-050.
+
+Plätze
+
 87
 …
 117
@@ -541,17 +565,6 @@ St.Gallen
 78
 41
 36
-
-Geändert durch XXII. Nachtrag vom 21. März 2023, nGS 2023-021.
-Aufgehoben durch XX. Nachtrag vom 23. August 2022, nGS 2022-050.
-Geändert durch VI. Nachtrag vom 8. September 2015, nGS 2016-011.
-Geändert durch XIX. Nachtrag vom 19. Oktober 2021, nGS 2021-087.
-Eingefügt durch IV. Nachtrag vom 9. Dezember 2014, nGS 2015-036.
-Eingefügt durch IX. Nachtrag vom 20. Juni 2017, nGS 2017-048.
-Eingefügt durch XI. Nachtrag vom 12. Dezember 2017, nGS 2018-023.
-Eingefügt durch XIII. Nachtrag vom 14. August 2018, nGS 2018-066.
-Eingefügt durch XVI. Nachtrag vom 3. März 2020, nGS 2020-006.
-Geändert durch XX. Nachtrag vom 23. August 2022, nGS 2022-050.
 
 381.181
 Nr.
@@ -581,10 +594,10 @@ Lebensraum Gartenhof
 Altersheim Trüeterhof
 2.105
 Alters- und Pflegeheim Hächleren AG
-2.11
+2.116
 Pflegewohnheim Thal-Rheineck
 GHG Maurini
-2.126
+2.12 7
 
 1
 2
@@ -592,6 +605,7 @@ GHG Maurini
 4
 5
 6
+7
 
 Standort
 
@@ -622,7 +636,7 @@ Mörschwil
 56
 31
 49
-42
+36
 65
 
 Geändert durch VIII. Nachtrag vom 10. Januar 2017, nGS 2017-026.
@@ -630,6 +644,7 @@ Geändert durch XII. Nachtrag vom 6. März 2018, nGS 2018-035.
 Geändert durch XIX. Nachtrag vom 19. Oktober 2021, nGS 2021-087.
 Geändert durch XV. Nachtrag vom 29. Oktober 2019, nGS 2019-080.
 Geändert durch XVI. Nachtrag vom 3. März 2020, nGS 2020-006.
+Geändert durch XXIII. Nachtrag vom 30. Mai 2023, nGS 2023-041.
 Eingefügt durch XXII. Nachtrag vom 21. März 2023, nGS 2023-021.
 
 381.181
@@ -689,11 +704,6 @@ Berneck
 Diepoldsau
 Oberriet
 Rebstein
-Rebstein
-Rheineck
-St.Margrethen
-Widnau
-Altstätten
 
 …
 100
@@ -704,6 +714,13 @@ Altstätten
 78
 74
 48
+
+Rebstein
+Rheineck
+St.Margrethen
+Widnau
+Altstätten
+
 24
 26
 80
@@ -890,45 +907,45 @@ Name der Einrichtung
 Alters- und Pflegeheim Aeschen
 Altersheim Tschächli
 6.02 1
-Pflegezentren Eschenbach «Mürtschen»
 6.03 2
+Pflegezentren Eschenbach «Mürtschen»
 6.043
 …
-6.052
+6.054
 Alterszentrum Sonnhalde
-6.0612
+6.065
 Altersheim Bürgerspital Rapperswil
-6.072
+6.074
 RaJoVita Pflegewohnung Porthof
 …
-6.085
+6.086
 6.09
 RaJoVita Pflegezentrum Bühl
 6.10
 RaJoVita Pflegezentrum Meienberg
 6.113
 …
-6.126
+6.127
 …
-6.137
+6.138
 Alters- und Pflegezentrum Kreuzstift
-6.148
+6.149
 Pension Obersee
-6.152
+6.154
 Pflegezentren Eschenbach «Berg»
 6.16
 Altersheim Städtli
-6.1711
+6.1710
 …
-6.18 8
+6.18 9
 Tertianum Wismetpark
-6.19
-Alters- und Pflegeheim St.Josef
-6.20 4
+6.192
+Wohnheim St.Josef
+6.2011
 Tertianum Park Ramendingen
-6.219
+6.2112
 Stiftung Balm
-6.2210
+6.2213
 Porthof AG
 
 1
@@ -943,6 +960,7 @@ Porthof AG
 10
 11
 12
+13
 
 Standort
 
@@ -970,23 +988,24 @@ Jona
 Rapperswil-Jona
 
 Geändert durch XVII. Nachtrag vom 26. Januar 2021, nGS 2021-024.
-Geändert durch XX. Nachtrag vom 23. August 2022, nGS 2022-050.
+Geändert durch XXIII. Nachtrag vom 30. Mai 2023, nGS 2023-041.
 Aufgehoben durch XII. Nachtrag vom 6. März 2018, nGS 2018-035.
-Geändert durch XIX. Nachtrag vom 19. Oktober 2021, nGS 2021-087.
+Geändert durch XX. Nachtrag vom 23. August 2022, nGS 2022-050.
+Geändert durch XXII. Nachtrag vom 21. März 2023, nGS 2023-021.
 Aufgehoben durch XVII. Nachtrag vom 26. Januar 2021, nGS 2021-024.
 Aufgehoben durch XIX. Nachtrag vom 19. Oktober 2021, nGS 2021-087.
 Geändert durch XIV. Nachtrag vom 30. April 2019, nGS 2019-041.
 Geändert durch XII. Nachtrag vom 6. März 2018, nGS 2018-035.
+Aufgehoben durch XX. Nachtrag vom 23. August 2022, nGS 2022-050.
+Geändert durch XIX. Nachtrag vom 19. Oktober 2021, nGS 2021-087.
 Eingefügt durch XVIII. Nachtrag vom 25. Mai 2021, nGS 2021-044.
 Eingefügt durch XIX. Nachtrag vom 19. Oktober 2021, nGS 2021-087.
-Aufgehoben durch XX. Nachtrag vom 23. August 2022, nGS 2022-050.
-Geändert durch XXII. Nachtrag vom 21. März 2023, nGS 2023-021.
 
 Plätze
 
 22
 26
-42
+45
 …
 64
 28
@@ -1002,7 +1021,7 @@ Plätze
 32
 …
 43
-13
+36
 66
 36
 19
@@ -1036,9 +1055,17 @@ Alters- und Pflegeheim Hofwis
 Alterszentrum Churfirsten
 7.118
 7.12 11
+
+…
+Pflege- und Kurhaus Dorfplatz
+
 7.139
 7.144
 7.1510
+
+…
+Alters- und Pflegeheim Risi
+Tertianum Krone
 
 1
 2
@@ -1052,15 +1079,7 @@ Alterszentrum Churfirsten
 10
 11
 
-…
-Pflege- und Kurhaus Dorfplatz
-…
-Alters- und Pflegeheim Risi
-Tertianum Krone
-
 Standort
-
-Plätze
 
 Alt St.Johann
 Brunnadern
@@ -1078,16 +1097,6 @@ Oberhelfenschwil
 Wattwil
 Wattwil
 
-35
-68
-103
-106
-75
-80
-20
-…
-36
-
 Geändert durch VI. Nachtrag vom 8. September 2015, nGS 2016-011.
 Geändert durch XVI. Nachtrag vom 3. März 2020, nGS 2020-006.
 Geändert durch XX. Nachtrag vom 23. August 2022, nGS 2022-050.
@@ -1100,6 +1109,17 @@ Aufgehoben durch VI. Nachtrag vom 8. September 2015, nGS 2016-011.
 Geändert durch X. Nachtrag vom 12. September 2017, nGS 2017-065.
 Geändert durch XXII. Nachtrag vom 21. März 2023, nGS 2023-021.
 
+Plätze
+
+35
+68
+103
+106
+75
+80
+20
+…
+36
 66
 …
 36
@@ -1133,7 +1153,8 @@ Thurvita AG
 8.08 1
 Dörfli Seniorenwohnsitz AG
 8.094
-Alterszentrum Sonnenhof, Thurvita AG
+Alterszentrum Sonnenhof, Thurvita
+AG
 8.104
 Pflegezentrum Fürstenau, Thurvita AG
 8.111
@@ -1181,13 +1202,15 @@ Rossrüti
 
 Schwarzenbach
 Wil
+
+30
+106
+
 Wil
 Wil
 …
 Wil
 
-30
-106
 84
 92
 …
