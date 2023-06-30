@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/591"
 title: "Verordnung vom 7. September 2018 des Schweizerischen Heilmittelinstituts über die vereinfachte Zulassung und das Meldeverfahren von Komplementär- und Phytoarzneimitteln (Komplementär- und Phytoarzneimittelverordnung, KPAV)"
 short: "KPAV"
 lang: "de"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/591/20210701/de/xml/fedlex-data-admin-ch-eli-cc-2018-591-20210701-de-xml-6.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/591/20230701/de/xml/fedlex-data-admin-ch-eli-cc-2018-591-20230701-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>des Schweizerischen Heilmittelinstituts <br>über die vereinfachte
 
 (Komplementär- und Phytoarzneimittelverordnung, KPAV)
 
-vom 7. September 2018 (Stand am 1. Juli 2021)
+vom 7. September 2018 (Stand am 1. Juli 2023)
 
 Der Institutsrat des Schweizerischen Heilmittelinstituts (Institutsrat),
 
@@ -70,7 +70,7 @@ Im Sinne dieser Verordnung gelten als:
 Im Sinne des 2. Kapitels dieser Verordnung gelten als:
 
 - a. *pflanzliche Stoffe:*ganze, zerkleinerte oder geschnittene Pflanzen, Pflanzenteile, Algen, Pilze, Flechten in unverarbeitetem Zustand, in getrockneter oder frischer Form sowie deren Exsudate, die keiner speziellen Behandlung unterzogen wurden;
-- b. *pflanzliche Zubereitungen:* Zubereitungen, die hergestellt werden, indem pflanzliche Stoffe Behandlungen wie Extraktion, Destillation, Pressung, Fraktionierung, Reinigung, Konzentrierung oder Fermentierung unterzogen werden; darunter fallen zerriebene oder pulverisierte pflanzliche Stoffe, Tinkturen, Extrakte, ätherische Öle, Presssäfte und verarbeitete Exsudate pflanzlicher Stoffe;
+- b. *pflanzliche Zubereitungen:* Zubereitungen, die hergestellt werden, indem pflanzliche Stoffe Behandlungen wie Extraktion, Destillation, Pressung, <br> Fraktionierung, Reinigung, Konzentrierung oder Fermentierung unterzogen werden; darunter fallen zerriebene oder pulverisierte pflanzliche Stoffe, Tinkturen, Extrakte, ätherische Öle, Presssäfte und verarbeitete Exsudate pflanzlicher Stoffe;
 - c. *«well established use»:*mindestens zehnjährige medizinische Verwendung eines Phytoarzneimittels als Arzneimittel in der beantragten Indikation und Anwendung in mindestens einem Land der EU oder der EFTA mit ausreichender bibliografischer Dokumentation;
 - d. *traditionelle Verwendung:*mindestens 30-jährige medizinische Verwendung eines Phytoarzneimittels, davon mindestens 15 Jahre in einem Land der EU oder der EFTA.
 
@@ -532,7 +532,7 @@ Die Kennzeichnung von Husten- und Halsbonbons sowie Pastillen muss die Angaben n
 
 <sup>1</sup> Die Komplementär- und Phytoarzneimittelverordnung vom 22. Juni 2006[^23] wird aufgehoben.
 
-<sup>2</sup> ...[^24]
+<sup>2</sup> …[^24]
 
 ###### Art. 48 Inkrafttreten
 
@@ -776,43 +776,43 @@ Anhang 4
 
 (Art. 12)
 
-# Liste Teedrogen
+# Liste Teedrogen[^30]
 
 Anhang 5
 
 (Art. 13)
 
-# Liste «Bonbons»
+# Liste «Bonbons»[^31]
 
-Anhänge 6
+Anhang 6
 
 (Art. 15 Abs. 1, 20 Bst. a, 27 Bst. a und 39 Abs. 1 Bst. d)
 
-# Liste HAS
+# Liste HAS[^32]
 
 Anhang 7
 
 (Art. 15 Abs. 2 und 28)
 
-# Liste SC
+# Liste SC[^33]
 
 Anhang 8
 
 (Art. 27 Bst. b und 35 Abs. 2)
 
-# Liste Gemmotherapie
+# Liste Gemmotherapie[^34]
 
 Anhang 9
 
 (Art. 30 Abs. 2 und 31 Abs. 2)
 
-# Liste der Standardwerke
+# Liste der Standardwerke[^35]
 
 Anhang 10
 
 (Art. 31 Abs. 1, 32 und 45 Abs. 2)
 
-# Liste TAS
+# Liste TAS[^36]
 
 [^1]: SR 812.21
 [^2]: SR 946.51
@@ -843,3 +843,10 @@ Anhang 10
 [^27]: SR 812.212.22
 [^28]: SR 812.212.22
 [^29]: SR 812.121.1
+[^30]: Dieser Text wird in der AS und in der SR nicht publiziert (Art. 5 PublG; SR 170.512). Er kann unter www.swissmedic.ch abgerufen werden.
+[^31]: Dieser Text wird in der AS und in der SR nicht publiziert (Art. 5 PublG; SR 170.512). Er kann unter www.swissmedic.ch abgerufen werden.
+[^32]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2023/220 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^33]: Dieser Text wird in der AS und in der SR nicht publiziert (Art. 5 PublG; SR 170.512). Er kann unter www.swissmedic.ch abgerufen werden.
+[^34]: Dieser Text wird in der AS und in der SR nicht publiziert (Art. 5 PublG; SR 170.512). Er kann unter www.swissmedic.ch abgerufen werden.
+[^35]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2023/220 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^36]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2023/220 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.

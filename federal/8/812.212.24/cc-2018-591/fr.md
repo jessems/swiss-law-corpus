@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/591"
 title: "Ordonnance du 7 septembre 2018 de l'Institut suisse des produits thérapeutiques sur l'autorisation simplifiée et la procédure de déclaration des médicaments complémentaires et des phytomédicaments (Ordonnance sur les médicaments complémentaires et les phytomédicaments, OAMédcophy)"
 short: "OAMédcophy"
 lang: "fr"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/591/20210701/fr/xml/fedlex-data-admin-ch-eli-cc-2018-591-20210701-fr-xml-6.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/591/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-2018-591-20230701-fr-xml-2.xml"
 format: "akn"
 ---
 
-812.212.24
+812.212.24812.212.24
 
 Ordonnance<br>de l’Institut suisse des produits thérapeutiques sur l’autorisation simplifiée et la procédure de déclaration des médicaments complémentaires et des phytomédicaments
 
 (Ordonnance sur les médicaments complémentaires <br>et les phytomédicaments, OAMédcophy)
 
-du 7 septembre 2018 (Etat le 1<sup>er</sup> juillet 2021)
+du 7 septembre 2018 (État le 1<sup>er</sup> juillet 2023)
 
 Le Conseil de l’Institut suisse des produits thérapeutiques (Conseil de l’institut),
 
@@ -788,7 +788,7 @@ Annexe 6
 
 (art. 15, al. 1, 20, let. a, 27, let. a, et 39, al. 1, let. d)
 
-# Liste SHA
+# Liste SHA[^30]
 
 Annexe 7
 
@@ -806,13 +806,13 @@ Annexe 9
 
 (art. 30, al. 2, et 31, al. 2)
 
-# Liste des ouvrages de référence
+# Liste des ouvrages de référence[^31]
 
 Annexe 10
 
 (art. 31, al. 1, 32 et 45, al. 2)
 
-# Liste SAT
+# Liste SAT[^32]
 
 [^1]: RS 812.21
 [^2]: RS 946.51
@@ -843,3 +843,6 @@ Annexe 10
 [^27]: RS 812.212.22
 [^28]: RS 812.212.22
 [^29]: RS 812.121.1
+[^30]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/220 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^31]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/220 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^32]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2023/220 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
