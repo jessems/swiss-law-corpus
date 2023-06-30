@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033"
 title: "Federal Act of 29 April 1998 on Agriculture (Agriculture Act, AgricA)"
 short: "AgricA"
 lang: "en"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033/20230101/en/xml/fedlex-data-admin-ch-eli-cc-1998-3033_3033_3033-20230101-en-xml-3.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033/20230701/en/xml/fedlex-data-admin-ch-eli-cc-1998-3033_3033_3033-20230701-en-xml-3.xml"
 format: "akn"
 ---
 
@@ -18,13 +18,13 @@ Federal Act <br>on Agriculture
 
 (Agriculture Act, AgricA)
 
-of 29 April 1998 (Status as of 1 January 2023)
+of 29 April 1998 (Status as of 1 July 2023)
 
 The Federal Assembly of the Swiss Confederation,
 
-based on Articles 45, 46 paragraph 1, 102–104, 120, 123 and 147 of the Federal Constitution<sup>[^1]</sup>,<sup>[^2]</sup>
+based on Articles 45, 46 paragraph 1, 102–104, 120, 123 and 147 of the Federal Constitution[^1]<sup>,</sup>[^2]
 
-and having considered the Federal Council Dispatch dated 26 June 1996<sup>[^3]</sup>,
+and having considered the Federal Council Dispatch dated 26 June 1996[^3],
 
 decrees:
 
@@ -1896,7 +1896,7 @@ In order to restore the lawful position, the following measures may be taken in 
 
 <sup>1</sup> Any person who unlawfully uses a designation of origin or a geographical indication protected under Article 16 or a classification or label under Article 63 shall on complaint be liable to a custodial sentence not exceeding one year or to a monetary penalty. In relation to classification and labelling under Article 63, monitoring agencies mandated by the Federal Council under Article 64 paragraph 4 and used by the cantons also have the right to file a complaint.
 
-<sup>2</sup> Any person suspected of committing an offence for commercial gain shall be prosecuted *ex officio*, and shall be liable to a custodial sentence not exceeding five years or a monetary penalty. A custodial sentence must be combined with a monetary penalty.[^231]
+<sup>2</sup> Any person suspected of committing an offence for commercial gain shall be prosecuted *ex officio*, and shall be liable to a custodial sentence not exceeding five years or a monetary penalty. …[^231]
 
 ###### Art. 173 Contraventions
 
@@ -2410,7 +2410,7 @@ The following are repealed:
 [^228]: SR 251
 [^229]: SR 0.916.026.81
 [^230]: Amended by No I of the FA of 22 June 2007, in force since 1 Jan. 2008 (AS 2007 6095; BBl 2006 6337).
-[^231]: Third sentence inserted by No I of the FA of 22 March 2013, in force since 1 Jan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
+[^231]: Sentence inserted by No I of the FA of 22 March 2013 (AS 2013 3463 3863; BBl 2012 2075). Repealed by No I 33 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Police, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
 [^232]: Amended by No I of the FA of 22 June 2007, in force since 1 Jan. 2008 (AS 2007 6095; BBl 2006 6337).
 [^233]: Amended by No I of the FA of 22 March 2013, in force since 1 Jan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
 [^234]: Inserted by No I of the FA of 22 March 2013, in force since 1 Jan. 2014 (AS 2013 3463 3863; BBl 2012 2075).
