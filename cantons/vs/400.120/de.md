@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.120"
 title: "Reglement über die Übernahme der Fahrkosten im öffentlichen Verkehr der Lernenden und Schüler der Sekundarstufe II"
 lang: "de"
-version: "2021-07-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/400.120/versions/2905/show_as_json"
+version: "2023-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/400.120/versions/3219/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19527"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Reglement<br>über die Übernahme der Fahrkosten im öffentlichen Verkehr der Lernenden und Schüler der Sekundarstufe II \*
 
-vom 06.06.2012 (Stand 01.07.2021)
+(RÜFÖV)
+
+vom 06.06.2012 (Stand 01.07.2023)
 
 Der Staatsrat des Kantons Wallis
 
@@ -65,7 +67,7 @@ beschliesst:[^1]
 
 <sup>7</sup> Für die Lernenden, die die integrierte Berufsmaturität absolvieren (mit verschiedenen Schulorten), entsprechen die Fahrkosten mit den öffentlichen Verkehrsmitteln der Strecke zwischen dem Wohnort und dem am weitesten entfernten Schulort.
 
-<sup>8</sup> Die im Wallis wohnhaften Lernenden, deren Lehrvertrag von einem anderen Kanton validiert worden ist, müssen bei der Dienststelle für Berufsbildung des Kantons Wallis eine Kopie ihres Lehrvertrags sowie eine Wohnsitzbestätigung einreichen. Sobald die zuständige Behörde diese Dokumente erhalten und falls nötig validiert hat, erhalten die Lernenden ihren Rail-Check. \*
+<sup>8</sup> Die im Wallis wohnhaften Lernenden, deren Lehrvertrag von einem anderen Kanton validiert worden ist, müssen bei der Dienststelle für Berufsbildung des Kantons Wallis eine Kopie ihres Lehrvertrags sowie eine Wohnsitzbestätigung einreichen. Bei online validierten Lehrverträgen muss auch die Bestätigung der Gültigkeit des Vertrags durch den Lehrvertragskanton übermittelt werden. Sobald die zuständige Behörde diese Dokumente erhalten und falls nötig validiert hat, erhalten die Lernenden ihren Rail-Check. \*
 
 ###### Art. 3 Voraussetzungen
 
@@ -243,6 +245,8 @@ CSW BO/Abl. 24/2012
 | 26.05.2021 | 01.07.2021 | Art. 2 Abs. 1<sup>ter</sup> | eingefügt | RO/AGS 2021-071 |
 | 26.05.2021 | 01.07.2021 | Art. 7 Abs. 1<sup>bis</sup> | geändert | RO/AGS 2021-071 |
 | 26.05.2021 | 01.07.2021 | Art. 7 Abs. 5 | geändert | RO/AGS 2021-071 |
+| 31.05.2023 | 01.07.2023 | Erlasstitel | geändert | RO/AGS 2023-068 |
+| 31.05.2023 | 01.07.2023 | Art. 2 Abs. 8 | geändert | RO/AGS 2023-068 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -250,6 +254,7 @@ CSW BO/Abl. 24/2012
 |---|---|---|---|---|
 | Erlass | 06.06.2012 | 01.09.2012 | Erstfassung | BO/Abl. 24/2012 |
 | Erlasstitel | 19.06.2013 | 01.06.2013 | geändert | BO/Abl. 26/2013 |
+| Erlasstitel | 31.05.2023 | 01.07.2023 | geändert | RO/AGS 2023-068 |
 | Ingress | 10.06.2020 | 01.06.2020 | geändert | RO/AGS 2020-045 |
 | Art. 2 Abs. 1 | 19.06.2013 | 01.06.2013 | geändert | BO/Abl. 26/2013 |
 | Art. 2 Abs. 1<sup>bis</sup> | 21.06.2017 | 01.06.2017 | eingefügt | BO/Abl. 27/2017 |
@@ -260,6 +265,7 @@ CSW BO/Abl. 24/2012
 | Art. 2 Abs. 5, c) | 28.05.2014 | 01.06.2014 | eingefügt | BO/Abl. 23/2014 |
 | Art. 2 Abs. 6 | 10.06.2020 | 01.06.2020 | geändert | RO/AGS 2020-045 |
 | Art. 2 Abs. 8 | 19.06.2013 | 01.06.2013 | eingefügt | BO/Abl. 26/2013 |
+| Art. 2 Abs. 8 | 31.05.2023 | 01.07.2023 | geändert | RO/AGS 2023-068 |
 | Art. 3 Abs. 1, a) | 27.05.2015 | 01.06.2015 | geändert | BO/Abl. 23/2015 |
 | Art. 3 Abs. 1, a) | 20.06.2018 | 01.06.2018 | geändert | BO/Abl. 26/2018 |
 | Art. 3 Abs. 1, c) | 20.06.2018 | 01.06.2018 | geändert | BO/Abl. 26/2018 |

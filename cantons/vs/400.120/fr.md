@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.120"
 title: "Reglement über die Übernahme der Fahrkosten im öffentlichen Verkehr der Lernenden und Schüler der Sekundarstufe II"
 lang: "fr"
-version: "2021-07-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/400.120/versions/2905/show_as_json"
+version: "2023-07-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/400.120/versions/3219/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19527"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Règlement<br>concernant les modalités de prise en charge des frais de déplacement en transport public pour les apprentis et étudiants du secondaire du deuxième degré général \*
 
-du 06.06.2012 (état 01.07.2021)
+(RMFTP)
+
+du 06.06.2012 (état 01.07.2023)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -65,7 +67,7 @@ arrête:[^1]
 
 <sup>7</sup> Pour les apprentis qui effectuent la maturité professionnelle intégrée (avec des lieux de cours différents), les frais de déplacement en transport public correspondent au trajet entre le lieu de domicile et le lieu de cours le plus éloigné.
 
-<sup>8</sup> Les apprentis domiciliés en Valais et dont le contrat d'apprentissage est validé par un autre canton doivent adresser une copie de leur contrat d'apprentissage et une attestation de domicile au Service en charge de la formation professionnelle du canton du Valais. Une fois ces documents reçus et validés par le Service en question, les apprentis reçoivent leur rail-check. \*
+<sup>8</sup> Les apprentis domiciliés en Valais et dont le contrat d'apprentissage est validé par un autre canton doivent adresser une copie de leur contrat d'apprentissage et une attestation de domicile au Service en charge de la formation professionnelle du canton du Valais. Pour les contrats d’apprentissage validés en ligne, la confirmation cantonale de la validité du contrat doit également être transmise. Une fois ces documents reçus et validés par le Service en question, les apprentis reçoivent leur rail-check. \*
 
 ###### Art. 3 Conditions
 
@@ -243,6 +245,8 @@ RCV BO/Abl. 24/2012
 | 26.05.2021 | 01.07.2021 | Art. 2 al. 1<sup>ter</sup> | introduit | RO/AGS 2021-071 |
 | 26.05.2021 | 01.07.2021 | Art. 7 al. 1<sup>bis</sup> | modifié | RO/AGS 2021-071 |
 | 26.05.2021 | 01.07.2021 | Art. 7 al. 5 | modifié | RO/AGS 2021-071 |
+| 31.05.2023 | 01.07.2023 | Titre de l'acte législatif | modifié | RO/AGS 2023-068 |
+| 31.05.2023 | 01.07.2023 | Art. 2 al. 8 | modifié | RO/AGS 2023-068 |
 
 # Tableau des modifications par disposition
 
@@ -250,6 +254,7 @@ RCV BO/Abl. 24/2012
 |---|---|---|---|---|
 | Acte législatif | 06.06.2012 | 01.09.2012 | première version | BO/Abl. 24/2012 |
 | Titre de l'acte législatif | 19.06.2013 | 01.06.2013 | modifié | BO/Abl. 26/2013 |
+| Titre de l'acte législatif | 31.05.2023 | 01.07.2023 | modifié | RO/AGS 2023-068 |
 | Préambule | 10.06.2020 | 01.06.2020 | modifié | RO/AGS 2020-045 |
 | Art. 2 al. 1 | 19.06.2013 | 01.06.2013 | modifié | BO/Abl. 26/2013 |
 | Art. 2 al. 1<sup>bis</sup> | 21.06.2017 | 01.06.2017 | introduit | BO/Abl. 27/2017 |
@@ -260,6 +265,7 @@ RCV BO/Abl. 24/2012
 | Art. 2 al. 5, c) | 28.05.2014 | 01.06.2014 | introduit | BO/Abl. 23/2014 |
 | Art. 2 al. 6 | 10.06.2020 | 01.06.2020 | modifié | RO/AGS 2020-045 |
 | Art. 2 al. 8 | 19.06.2013 | 01.06.2013 | introduit | BO/Abl. 26/2013 |
+| Art. 2 al. 8 | 31.05.2023 | 01.07.2023 | modifié | RO/AGS 2023-068 |
 | Art. 3 al. 1, a) | 27.05.2015 | 01.06.2015 | modifié | BO/Abl. 23/2015 |
 | Art. 3 al. 1, a) | 20.06.2018 | 01.06.2018 | modifié | BO/Abl. 26/2018 |
 | Art. 3 al. 1, c) | 20.06.2018 | 01.06.2018 | modifié | BO/Abl. 26/2018 |
