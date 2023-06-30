@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998 (RVOV)"
 short: "RVOV"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20230101/de/xml/fedlex-data-admin-ch-eli-cc-1999-170-20230101-de-xml-11.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20230701/de/xml/fedlex-data-admin-ch-eli-cc-1999-170-20230701-de-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Regierungs- und<br>Verwaltungsorganisationsverordnung
 
 (RVOV)
 
-vom 25. November 1998 (Stand am 1. Januar 2023)
+vom 25. November 1998 (Stand am 1. Juli 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -1046,7 +1046,7 @@ Die Bundesverwaltung besteht aus den folgenden Verwaltungseinheiten:
 |  |  | **2.** | **Verwaltungseinheiten der**dezentralen**Bundesverwaltung:** |  |  |
 |  |  |  | **2.1** | **Organisatorisch verselbstständigte Verwaltungseinheiten ohne Rechtspersönlichkeit:** |  |
 |  |  |  |  | 2.1.1 | *Aufgehoben* |
-|  |  |  |  | 2.1.2 | Dienst Überwachung Post- und Fernmeldeverkehr (ÜPF) Service Surveillance de la correspondance par poste et télécommunication (SCPT) Servizio Sorveglianza della corrispondenza postale e <br>del traffico delle telecomunicazioni (SCPT) Servetsch da surveglianza dal traffic da posta e da telecommunicaziun (STPT) |
+|  |  |  |  | 2.1.2 | Dienst Überwachung Post- und Fernmeldeverkehr (ÜPF) Service Surveillance de la correspondance par poste et télécommunication (SCPT) Servizio Sorveglianza della corrispondenza postale e <br>del traffico delle telecomunicazioni (SCPT) Servetsch Surveglianza da la correspundenza postala e dal traffic da telecommunicaziun (SCPT) |
 |  |  |  |  | 2.1.3 | Kommission zur Verhütung von Folter Commission de prévention de la torture Commissione per la prevenzione della tortura Cumissiun per la prevenziun cunter la tortura |
 |  |  |  | **2.2** | **Rechtlich verselbstständigte Körperschaften, Anstalten und Stiftungen:** |  |
 |  |  |  |  | 2.2.1 | Schweizerisches Institut für Rechtsvergleichung (SIR) Institut suisse de droit comparé (ISDC) Istituto svizzero di diritto comparato (ISDC) Institut svizzer da dretg cumparativ (ISDC) |
@@ -1208,7 +1208,7 @@ Anhang 3
 
 (Art. 24*a*Abs. 2 und 3)
 
-# Zuordnung der verselbstständigten Einheiten <br>zum Departement mit dem engsten Sachbezug und <br>gemeinsame Ausübung der Eignerrechte mit der EFV
+# Zuordnung der verselbstständigten Einheiten zum Departement mit dem engsten Sachbezug und gemeinsame Ausübung der Eignerrechte mit der EFV
 
 | Verselbstständigte Einheit | Departement mit engstem <br>Sachbezug und zuständige Verwaltungseinheit | Gemeinsame Ausübung <br>der Eignerrechte |
 |---|---|---|
@@ -1223,10 +1223,9 @@ Anhang 3
 | ETH-Bereich | WBF (GS) | EFD (EFV) |
 | EHB | WBF (GS) |  |
 | SERV | WBF (SECO) | EFD (EFV) |
-| SIFEM AG | WBF (SECO) |  |
-| Identitas AG | EDI (BLV) / WBF (GS) |  |
+| SIFEM AG | WBF (SECO) | EFD (EFV) |
+| Identitas AG | EDI (GS) / WBF (GS) |  |
 | Innosuisse | WBF (GS) |  |
-| BGRB Holding AG | VBS (GS) | EFD (EFV) |
 | RUAG MRO Holding AG | VBS (GS) | EFD (EFV) |
 | RUAG International Holding AG | EFD (EFV) | VBS (GS) |
 | Swisscom AG | UVEK (GS) | EFD (EFV) |
