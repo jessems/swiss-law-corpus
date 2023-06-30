@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IX A/4"
 title: "Gesetz über die Standortförderung"
 lang: "de"
-version: "2014-09-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20A/4/versions/1631/show_as_json"
+version: "2023-07-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IX%20A/4/versions/2431/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7405"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Standortförderung
 
 (Standortförderungsgesetz)
 
-Vom 05.05.2013 (Stand 01.09.2014)
+Vom 05.05.2013 (Stand 01.07.2023)
 
 (Erlassen von der Landsgemeinde am 5. Mai 2013)
 
@@ -55,14 +55,15 @@ Vom 05.05.2013 (Stand 01.09.2014)
 
 ###### Art. 8 Instrumente der Umsetzung
 
-<sup>1</sup> Der Kanton kann zur Standortförderung namentlich
+<sup>1</sup> Der Kanton kann zur Standortförderung namentlich: \*
 
 - a. Beiträge leisten an die Erarbeitung von Studien und Konzepten, an die Forschung und die Entwicklung von Produkten und Dienstleistungen;
-- b. Mitgliedschaften bei Institutionen eingehen;
+- b. \* Mitglied einer Institution werden oder sich an einer solchen beteiligen;
 - c. überbetriebliche Kooperationsprojekte unterstützen;
 - d. Beratung und Dienstleistungen anbieten oder diese finanzieren;
 - e. Promotionsanlässe selbst durchführen oder sich daran beteiligen;
-- f. Kredite verbürgen sowie Darlehen und Zinskostenbeiträge gewähren.
+- f. \* Kredite verbürgen sowie Darlehen und Zinskostenbeiträge gewähren;
+- g. \* Flächen und Immobilien zur Bereitstellung von Betriebsflächen erwerben, entwickeln und veräussern.
 
 <sup>2</sup> Er kann nach Massgabe des Bundesgesetzes über die Regionalpolitik Beiträge leisten, Investitionshilfedarlehen gewähren und Massnahmen zur Regionalentwicklung treffen.
 
@@ -91,7 +92,7 @@ Vom 05.05.2013 (Stand 01.09.2014)
 
 <sup>1</sup> Die Mittel für Massnahmen nach Artikel 8 Absatz 1 Buchstaben a – e werden über einen Budgetkredit bereitgestellt.
 
-<sup>2</sup> Die Umsetzungsinstrumente nach Artikel 8 Absatz 1 Buchstabe f werden über den Standortförderungsfonds finanziert. Der Landrat setzt die Einlagen in diesen Fonds über das Budget fest.
+<sup>2</sup> Die Umsetzungsinstrumente nach Artikel 8 Absatz 1 Buchstabe f und g werden über den Standortförderungsfonds finanziert. Der Landrat setzt die Einlagen in diesen Fonds über das Budget fest. \*
 
 <sup>3</sup> Für die Investitionshilfedarlehen des Kantons wird ein unbefristeter Verpflichtungskredit von 6 Millionen Franken zur Verfügung gestellt. Alle andern Beiträge und Massnahmen nach Massgabe des Bundesgesetzes über die Regionalpolitik werden über einen Budgetkredit finanziert.
 
@@ -103,11 +104,15 @@ Vom 05.05.2013 (Stand 01.09.2014)
 
 ###### Art. 14 Regierungsrat
 
-<sup>1</sup> Der Regierungsrat entscheidet über Investitionshilfedarlehen und über die von der Standortförderungskommission vorberatenen Gesuche. Seine Entscheide sind endgültig; vorbehalten bleiben in einem koordinierten Verfahren zu erlassende Verfügungen mit unmittelbarem Einfluss auf die raumwirksame Ausgestaltung des Vorhabens, Verfügungen nach Massgabe des Bundesgesetzes über Regionalpolitik sowie solche betreffend die Rückforderung gewährter Investitionshilfen.
+<sup>1</sup> Der Regierungsrat entscheidet über Investitionshilfedarlehen und über den Erwerb, die Entwicklung und Veräusserung von Flächen und Immobilien gemäss Artikel 8 Absatz 1 Buchstabe g sowie über die von der Standortförderungskommission vorberatenen Gesuche. Seine Entscheide sind endgültig; vorbehalten bleiben in einem koordinierten Verfahren zu erlassende Verfügungen mit unmittelbarem Einfluss auf die raumwirksame Ausgestaltung des Vorhabens, Verfügungen nach Massgabe des Bundesgesetzes über Regionalpolitik sowie solche betreffend die Rückforderung gewährter Investitionshilfen. \*
 
 <sup>2</sup> Der Regierungsrat bezeichnet die zuständige Stelle für Standortförderung. Diese stellt die verwaltungsinterne und -externe Koordination sicher und holt für die einzelnen Gesuche zuhanden der Kommission und des Regierungsrates die Stellungnahme der betroffenen Gemeinde ein.
 
 <sup>3</sup> Der Regierungsrat regelt die weiteren Aufgaben und Kompetenzen.
+
+###### Art. 15 \* Landrat
+
+<sup>1</sup> Der Landrat bestimmt die Kriterien für die Entwicklung von Flächen und Immobilien zur Bereitstellung von Betriebsflächen nach Artikel 8 Absatz 1 Buchstabe g.
 
 SBE 2013 24
 
@@ -117,10 +122,24 @@ SBE 2013 24
 |---|---|---|---|---|
 | 05.05.2013 | 01.01.2014 | Erlass | Erstfassung | SBE 2013 24 |
 | 04.05.2014 | 01.09.2014 | Art. 9 Abs. 1 | aufgehoben | SBE 2014 40 |
+| 07.05.2023 | 01.07.2023 | Art. 8 Abs. 1 | geändert | SBE 2023 23 |
+| 07.05.2023 | 01.07.2023 | Art. 8 Abs. 1, b. | geändert | SBE 2023 23 |
+| 07.05.2023 | 01.07.2023 | Art. 8 Abs. 1, f. | geändert | SBE 2023 23 |
+| 07.05.2023 | 01.07.2023 | Art. 8 Abs. 1, g. | eingefügt | SBE 2023 23 |
+| 07.05.2023 | 01.07.2023 | Art. 12 Abs. 2 | geändert | SBE 2023 23 |
+| 07.05.2023 | 01.07.2023 | Art. 14 Abs. 1 | geändert | SBE 2023 23 |
+| 07.05.2023 | 01.07.2023 | Art. 15 | eingefügt | SBE 2023 23 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 05.05.2013 | 01.01.2014 | Erstfassung | SBE 2013 24 |
+| Art. 8 Abs. 1 | 07.05.2023 | 01.07.2023 | geändert | SBE 2023 23 |
+| Art. 8 Abs. 1, b. | 07.05.2023 | 01.07.2023 | geändert | SBE 2023 23 |
+| Art. 8 Abs. 1, f. | 07.05.2023 | 01.07.2023 | geändert | SBE 2023 23 |
+| Art. 8 Abs. 1, g. | 07.05.2023 | 01.07.2023 | eingefügt | SBE 2023 23 |
 | Art. 9 Abs. 1 | 04.05.2014 | 01.09.2014 | aufgehoben | SBE 2014 40 |
+| Art. 12 Abs. 2 | 07.05.2023 | 01.07.2023 | geändert | SBE 2023 23 |
+| Art. 14 Abs. 1 | 07.05.2023 | 01.07.2023 | geändert | SBE 2023 23 |
+| Art. 15 | 07.05.2023 | 01.07.2023 | eingefügt | SBE 2023 23 |
