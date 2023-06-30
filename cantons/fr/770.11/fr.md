@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "770.11"
 title: "Energiereglement"
 lang: "fr"
-version: "2023-03-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/770.11/versions/7731/show_as_json"
+version: "2023-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/770.11/versions/7780/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6079"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur l'énergie
 
 (REn)
 
-du 05.11.2019 (version entrée en vigueur le 01.03.2023)
+du 05.11.2019 (version entrée en vigueur le 01.07.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -385,6 +385,20 @@ Arrête:
 - f) ventilation et climatisation (art. 16 LEn);
 - g) récupération de chaleur (art. 17 LEn);
 - h) production d'électricité (art. 19 LEn).
+
+# 9a Eclairage
+
+###### Art. 34a Eclairage public (art. 5 al. 7 LEn)
+
+<sup>1</sup> Entre minuit et cinq heures du matin, l'Etat et les communes pratiquent l'extinction nocturne complète ou dynamique de l'éclairage public.
+
+<sup>2</sup> Des exceptions à l'obligation d'extinction entre minuit et cinq heures du matin sont possibles pour autant qu'elles ressortent de la législation fédérale ou cantonale, notamment de l'article 84 de la loi du 5 novembre 2021 sur la mobilité, et qu'elles soient liées à la sécurité des biens ou des personnes. La préservation de la biodiversité est prise en compte dans les zones où celle-ci est sensible à la pollution lumineuse. Les demandes d'exception font l'objet d'une décision du Service.
+
+<sup>3</sup> Les communes doivent mettre en œuvre l'obligation d'extinction prévue à l'article 5 al. 7 LEn dès l'entrée en vigueur de la modification du 20 juin 2023 si les conditions techniques le permettent, mais au plus tard à la fin décembre 2028.
+
+###### Art. 34b Eclairage vers le ciel et périodes migratoires (art. 15a al. 4 LEn)
+
+<sup>1</sup> Les périodes migratoires s'étendent du 10 février au 31 mai et du 2 août au 10 novembre de la même année.
 
 # 10 Politique d'exemplarité des collectivités publiques
 
@@ -902,12 +916,18 @@ G = Producteur de chaleur à combustibles fossiles
 | 14.02.2023 | Art. 52 | abrogé | 01.03.2023 | 2023_018 |
 | 14.02.2023 | Art. 53 | abrogé | 01.03.2023 | 2023_018 |
 | 14.02.2023 | Art. 56a | introduit | 01.03.2023 | 2023_018 |
+| 20.06.2023 | Section 9a | introduit | 01.07.2023 | 2023_053 |
+| 20.06.2023 | Art. 34a | introduit | 01.07.2023 | 2023_053 |
+| 20.06.2023 | Art. 34b | introduit | 01.07.2023 | 2023_053 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 05.11.2019 | 01.01.2020 | 2019_095 |
+| Section 9a | introduit | 20.06.2023 | 01.07.2023 | 2023_053 |
+| Art. 34a | introduit | 20.06.2023 | 01.07.2023 | 2023_053 |
+| Art. 34b | introduit | 20.06.2023 | 01.07.2023 | 2023_053 |
 | Art. 52 | abrogé | 14.02.2023 | 01.03.2023 | 2023_018 |
 | Art. 53 | abrogé | 14.02.2023 | 01.03.2023 | 2023_018 |
 | Art. 54a | introduit | 14.06.2022 | 01.07.2022 | 2022_071 |
