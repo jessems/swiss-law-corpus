@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2016/777"
 title: "Ordonnance de l'IPI du 14 juin 2016 sur les taxes (OTa-IPI)"
 short: "OTa-IPI"
 lang: "fr"
-version: "2021-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/777/20211201/fr/xml/fedlex-data-admin-ch-eli-cc-2016-777-20211201-fr-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/777/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-2016-777-20230701-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,9 +16,9 @@ Ordonnance de l’IPI<br>sur les taxes
 
 (OTa-IPI)
 
-du 14 juin 2016 (Etat le 1<sup>er</sup> décembre 2021)
+du 14 juin 2016 (État le 1<sup>er</sup> juillet 2023)
 
-Approuvée par le Conseil fédéral le 18 août 2021
+Approuvée par le Conseil fédéral le 16 décembre 2022
 
 L’Institut Fédéral de la Propriété Intellectuelle (IPI),
 
@@ -95,9 +95,13 @@ Les taxes doivent être payées en francs suisses:
 
 <sup>2</sup> La disposition transitoire figurant à l’al. 1 s’applique par analogie aux futures modifications des modalités de paiement et du montant des taxes.
 
+###### Art. 11a[^9] Disposition transitoire relative à la modification du 23 juin 2022
+
+Le montant de la taxe de prolongation pour les enregistrements de marque qui arrivent à échéance avant le 1<sup>er</sup> juillet 2024 est régi par l’ancien droit.
+
 ###### Art. 12 Abrogation d’un autre acte
 
-Le règlement du 28 avril 1997 sur les taxes de l’Institut Fédéral de la Propriété Intellectuelle[^9] est abrogé.
+Le règlement du 28 avril 1997 sur les taxes de l’Institut Fédéral de la Propriété Intellectuelle[^10] est abrogé.
 
 ###### Art. 13 Entrée en vigueur
 
@@ -113,22 +117,22 @@ Annexe
 
 | Article |  | Description de la taxe | Code | Fr. |
 |---|---|---|---|---|
-| Art. 28, al. 3 Art. 18, al. 1 | LPM[^10] OPM[^11] | Taxe de dépôt | 1000 | 550.– |
+| Art. 28, al. 3 Art. 18, al. 1 | LPM<sup>[^11]</sup> OPM<sup>[^12]</sup> | Taxe de dépôt | 1000 | 450.– |
 | Art. 18, al. 2 | OPM | Surtaxe pour classe supplémentaire | 1100 | 100.– |
 | Art. 18*a* | OPM | Taxe pour procédure d’examen accélérée | 1200 | 400.– |
 | Art. 31, al. 2 | LPM | Taxe d’opposition | 1300 | 800.– |
-| Art. 10, al. 2 Art. 26, al. 4 | LPM OPM | Taxe de prolongation | 1400 | 700.– |
+| Art. 10, al. 2 Art. 26, al. 4 | LPM OPM | Taxe de prolongation | 1400 | 550.– |
 | Art. 26, al. 5 | OPM | [tab]Surtaxe pour paiement après l’échéance de l’enregistrement | 1450 | 50.– |
 | Art. 17*a* | OPM | Taxe de poursuite de la procédure | 1500 | 100.– |
 | Art. 45, al. 2 Art. 47, al. 4 | LPM OPM | Taxe nationale pour une demande d’enregistrement international | 1600 | 100.– |
 | Art. 50*f*, let. c | LPM | Taxe pour la demande de refus des effets en Suisse d’un enregistrement international | 1650 | 800.– |
 | Art. 50f, let. d | LPM | Taxe pour la demande d’une période de transition | 1660 | 800.– |
-| Art. 45, al. 2 Art. 8, al. 7 | LPM PM[^12] | Taxe individuelle pour la désignation de la Suisse |  |  |
-|  |  | – pour trois classes | 1700 | 450.– |
+| Art. 45, al. 2<br>Art. 8, al. 7 | LPM<br>PM[^13] | Taxe individuelle pour la désignation de la Suisse |  |  |
+|  |  | – pour trois classes | 1700 | 400.– |
 |  |  | – pour chaque classe supplémentaire | 1730 | 50.– |
 |  |  | Taxe individuelle pour le renouvellement | 1760 | 500.– |
 | Art. 35*a*, al. 3 | LPM | Taxe de radiation | 1800 | 800.– |
-| Art. 50*b*, al. 3 Art. 14 | LPM O sur les AOP/IGP[^13] | Taxes liées au registre des indications géographiques: |  |  |
+| Art. 50*b*, al. 3 Art. 14 | LPM O sur les AOP/IGP[^14] | Taxes liées au registre des indications géographiques: |  |  |
 |  |  | – Taxe d’enregistrement | 1900 | 4000.– |
 |  |  | – Taxe d’opposition | 1930 | 2000.– |
 |  |  | – Taxe pour modification du cahier des charges | 1960 | 800.– |
@@ -137,8 +141,8 @@ Annexe
 
 | Article |  | Description de la taxe | Code | Fr. |
 |---|---|---|---|---|
-| Art. 17, al. 1 | ODes[^14] | Taxe d’enregistrement |  |  |
-| Art. 19, al. 2 Art. 17, al. 2, let. a | LDes[^15] ODes | – Taxe de base pour la première période de protection (1<sup>re</sup> à 5<sup>e</sup> années) |  |  |
+| Art. 17, al. 1 | ODes[^15] | Taxe d’enregistrement |  |  |
+| Art. 19, al. 2 Art. 17, al. 2, let. a | LDes[^16] ODes | – Taxe de base pour la première période de protection (1<sup>re</sup> à 5<sup>e</sup> années) |  |  |
 |  |  | [tab] |  |  |
 |  |  | – pour un design déposé isolément oupour le premier design d’un dépôt multiple | 3000 | 200.– |
 |  |  | – pour chaque design supplémentaire d’un dépôt multiple | 3100 | 100.– |
@@ -156,7 +160,7 @@ Annexe
 
 | Article |  | Description de la taxe | Code | Fr. |
 |---|---|---|---|---|
-| Art. 138, al. 1, let. c Art. 17*a,* al. 1, let. a Art. 49, al. 1 Art. 118, al. 1, let. a Art. 124, al. 1, let. c | LBI[^16] OBI[^17] OBI OBI OBI | Taxe de dépôt | 2000 | 200.– |
+| Art. 138, al. 1, let. c Art. 17*a,* al. 1, let. a Art. 49, al. 1 Art. 118, al. 1, let. a Art. 124, al. 1, let. c | LBI[^17] OBI[^18] OBI OBI OBI | Taxe de dépôt | 2000 | 200.– |
 | Art. 17*a*, al. 1, let. b Art. 31*a* Art. 53*a*, al. 1 Art. 61*a*, al. 2 | OBI OBI OBI OBI | Taxe de revendication pour chaque revendication à partir de la onzième | 2030 | 50.– |
 | Art. 53, al. 1 Art. 57, al. 2 Art. 59, al. 2 | OBI OBI OBI | Taxe de recherche | 2060 | 500.– |
 | Art. 17*a*, al. 1, let. c Art. 61*a* | OBI OBI | Taxe d’examen | 2100 | 500.– |
@@ -202,7 +206,7 @@ Annexe
 
 | Article |  | Description de la taxe | Code | Fr. |
 |---|---|---|---|---|
-| Art. 12, al. 1 Art. 19, al. 1 | LCBr[^18] LCBr | Taxe d’inscription au registre des conseils en brevets | 5000 | 200.– |
+| Art. 12, al. 1 Art. 19, al. 1 | LCBr[^19] LCBr | Taxe d’inscription au registre des conseils en brevets | 5000 | 200.– |
 
 ## 5. Taxes perçues en matière de droit d’auteur
 
@@ -216,7 +220,7 @@ Annexe
 
 | Article |  | Description de la taxe | Code | Fr. |
 |---|---|---|---|---|
-| Art. 14, al. 2 | LTo[^19] | Taxe de dépôt | 4500 | 450.– |
+| Art. 14, al. 2 | LTo[^20] | Taxe de dépôt | 4500 | 450.– |
 
 ## 7. Diverses taxes de chancellerie
 
@@ -235,14 +239,15 @@ Annexe
 [^6]: RS 232.12
 [^7]: RS 232.14
 [^8]: RS 935.62
-[^9]: [RO 1997 2173, 1999 2632, 2005 2323, 2006 4487, 2007 4477 ch. VI, 2008 1897, 2011 2251, 2013 1307, 2016 1049]
-[^10]: RS 232.11
-[^11]: Ordonnance du 23 décembre 1992 sur la protection des marques et des indications de provenance (RS 232.111).
-[^12]: Protocole du 27 juin 1989 relatif à l’Arrangement de Madrid concernant l’enregistrement international des marques (RS 0.232.112.4).
-[^13]: Ordonnance du 2 septembre 2015 sur les AOP et les IGP non agricoles (RS 232.112.2).
-[^14]: Ordonnance du 8 mars 2002 sur les designs (RS 232.121).
-[^15]: RS 232.12
-[^16]: RS 232.14
-[^17]: Ordonnance du 19 octobre 1977 sur les brevets (RS 232.141).
-[^18]: RS 935.62
-[^19]: RS 231.2
+[^9]: Introduit par le ch. I de l’O de l’IPI du 23 juin 2022, approuvée par le CF le 16 déc. 2022, en vigueur depuis le 1er juil 2023 (RO 2023 1).
+[^10]: [RO 1997 2173, 1999 2632, 2005 2323, 2006 4487, 2007 4477 ch. VI, 2008 1897, 2011 2251, 2013 1307, 2016 1049]
+[^11]: RS 232.11
+[^12]: Ordonnance du 23 décembre 1992 sur la protection des marques et des indications de provenance (RS 232.111)
+[^13]: Protocole du 27 juin 1989 relatif à l’Arrangement de Madrid concernant l’enregistrement international des marques (RS 0.232.112.4)
+[^14]: Ordonnance du 2 septembre 2015 sur les AOP et les IGP non agricoles (RS 232.112.2)
+[^15]: Ordonnance du 8 mars 2002 sur les designs (RS 232.121)
+[^16]: RS 232.12
+[^17]: RS 232.14
+[^18]: Ordonnance du 19 octobre 1977 sur les brevets (RS 232.141)
+[^19]: RS 935.62
+[^20]: RS 231.2
