@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546"
 title: "Bundesgesetz vom 6. Oktober 1995 über Kartelle und andere Wettbewerbsbeschränkungen (Kartellgesetz, KG)"
 short: "KG"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/546_546_546/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1996-546_546_546-20220101-de-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/546_546_546/20230701/de/xml/fedlex-data-admin-ch-eli-cc-1996-546_546_546-20230701-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über Kartelle und andere <br>Wettbewerbsbeschränkungen
 
 (Kartellgesetz, KG)
 
-vom 6. Oktober 1995 (Stand am 1. Januar 2022)
+vom 6. Oktober 1995 (Stand am 1. Juli 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -528,15 +528,15 @@ Wer vorsätzlich einer einvernehmlichen Regelung, einer rechtskräftigen Verfüg
 
 Wer vorsätzlich Verfügungen der Wettbewerbsbehörden betreffend die Auskunftspflicht (Art. 40) nicht oder nicht richtig befolgt, einen meldepflichtigen Zusammenschluss ohne Meldung vollzieht oder Verfügungen im Zusammenhang mit Unternehmenszusammenschlüssen zuwiderhandelt, wird mit Busse bis zu 20 000 Franken bestraft.
 
-###### Art. 56 Verjährung
+###### Art. 56[^52] Verjährung
 
-<sup>1</sup> Die Strafverfolgung für Widerhandlungen gegen einvernehmliche Regelungen und behördliche Anordnungen (Art. 54) verjährt nach fünf Jahren. Die Verjährungsfrist kann durch Unterbrechung um nicht mehr als die Hälfte hinausgeschoben werden.
+<sup>1</sup> Die Strafverfolgung für Widerhandlungen gegen einvernehmliche Regelungen und behördliche Anordnungen (Art. 54) verjährt nach sieben Jahren.
 
-<sup>2</sup> Die Strafverfolgung für andere Widerhandlungen (Art. 55) verjährt nach zwei Jahren.
+<sup>2</sup> Die Strafverfolgung für andere Widerhandlungen (Art. 55) verjährt nach vier Jahren.
 
 ###### Art. 57 Verfahren und Rechtsmittel
 
-<sup>1</sup> Für die Verfolgung und die Beurteilung der strafbaren Handlung gilt das Bundesgesetz über das Verwaltungsstrafrecht vom 22. März 1974[^52].
+<sup>1</sup> Für die Verfolgung und die Beurteilung der strafbaren Handlung gilt das Bundesgesetz über das Verwaltungsstrafrecht vom 22. März 1974[^53].
 
 <sup>2</sup> Verfolgende Behörde ist das Sekretariat im Einvernehmen mit einem Mitglied des Präsidiums. Urteilende Behörde ist die Wettbewerbskommission.
 
@@ -554,7 +554,7 @@ Wer vorsätzlich Verfügungen der Wettbewerbsbehörden betreffend die Auskunftsp
 
 <sup>2</sup> Kommt eine einvernehmliche Regelung nicht rechtzeitig zustande und drohen der Schweiz von der Vertragspartei Schutzmassnahmen, so kann das WBF im Einvernehmen mit dem Eidgenössischen Departement für auswärtige Angelegenheiten die Massnahmen verfügen, die zur Beseitigung der Wettbewerbsbeschränkung erforderlich sind.
 
-# 6a. Kapitel:[^53] Evaluation
+# 6a. Kapitel:[^54] Evaluation
 
 ###### Art. 59a
 
@@ -570,7 +570,7 @@ Der Bundesrat erlässt die Ausführungsbestimmungen.
 
 ###### Art. 61 Aufhebung bisherigen Rechts
 
-Das Kartellgesetz vom 20. Dezember 1985[^54] wird aufgehoben.
+Das Kartellgesetz vom 20. Dezember 1985[^55] wird aufgehoben.
 
 ###### Art. 62 Übergangsbestimmungen
 
@@ -578,7 +578,7 @@ Das Kartellgesetz vom 20. Dezember 1985[^54] wird aufgehoben.
 
 <sup>2</sup> Neue Verfahren der Wettbewerbskommission über Wettbewerbsabreden können frühestens sechs Monate nach Inkrafttreten des Gesetzes eingeleitet werden, es sei denn, mögliche Verfügungsadressaten verlangten eine frühere Untersuchung. Vorabklärungen sind jederzeit möglich.
 
-<sup>3</sup> Rechtskräftige Verfügungen und angenommene Empfehlungen nach dem Kartellgesetz vom 20. Dezember 1985[^55] unterstehen auch bezüglich der Sanktionen dem bisherigen Recht.
+<sup>3</sup> Rechtskräftige Verfügungen und angenommene Empfehlungen nach dem Kartellgesetz vom 20. Dezember 1985[^56] unterstehen auch bezüglich der Sanktionen dem bisherigen Recht.
 
 ###### Art. 63 Referendum und Inkrafttreten
 
@@ -586,17 +586,17 @@ Das Kartellgesetz vom 20. Dezember 1985[^54] wird aufgehoben.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-# Schlussbestimmung zur Änderung vom 20. Juni 2003<sup>[^56]</sup>
+# Schlussbestimmung zur Änderung vom 20. Juni 2003<sup>[^57]</sup>
 
 Wird eine bestehende Wettbewerbsbeschränkung innert eines Jahres nach Inkrafttreten von Artikel 49*a* gemeldet oder aufgelöst, so entfällt eine Belastung nach dieser Bestimmung.
 
-Datum des Inkrafttretens: <br>Artikel 18–25 am 1. Februar 1996[^57] <br>alle übrigen Bestimmungen am 1. Juli 1996[^58]
+Datum des Inkrafttretens: <br>Artikel 18–25 am 1. Februar 1996[^58] <br>alle übrigen Bestimmungen am 1. Juli 1996[^59]
 
 Anhang
 
 # Änderung von Bundesgesetzen
 
-…[^59]
+…[^60]
 
 [^1]: Dieser Bestimmung entspricht Art. 31bis der BV vom 29. Mai 1874 [BS 1 3].
 [^2]: Dieser Bestimmung entspricht Art. 64 der BV vom 29. Mai 1874 [BS 1 3].
@@ -649,11 +649,12 @@ Anhang
 [^49]: Fassung gemäss Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 [^50]: Aufgehoben durch Anhang Ziff. 27 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 [^51]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506).
-[^52]: SR 313.0
-[^53]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506).
-[^54]: [AS 1986 874, 1992 288 Anhang Ziff. 12]
-[^55]: [AS 1986 874, 1992 288 Anhang Ziff. 12]
-[^56]: AS 2004 1385; BBl 2002 2022 5506
-[^57]: BRB vom 24. Jan. 1996
-[^58]: V vom 17. Juni 1996 (AS 1996 1805)
-[^59]: Die Änderungen können unter AS 1996 546 konsultiert werden.
+[^52]: Fassung gemäss Ziff. I 3 des BG vom 17. Dez. 2021 über die Anpassung des Nebenstrafrechts an das geänderte Sanktionenrecht, in Kraft seit 1. Juli 2023 (AS 2023 254; BBl 2018 2827).
+[^53]: SR 313.0
+[^54]: Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. April 2004 (AS 2004 1385; BBl 2002 2022 5506).
+[^55]: [AS 1986 874; 1992 288 Anhang Ziff. 12]
+[^56]: [AS 1986 874; 1992 288 Anhang Ziff. 12]
+[^57]: AS 2004 1385; BBl 2002 2022, 5506
+[^58]: BRB vom 24. Jan. 1996
+[^59]: V vom 17. Juni 1996 (AS 1996 1805)
+[^60]: Die Änderungen können unter AS 1996 546 konsultiert werden.

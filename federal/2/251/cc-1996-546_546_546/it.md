@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/546_546_546"
 title: "Legge federale del 6 ottobre 1995 sui cartelli e altre limitazioni della concorrenza (Legge sui cartelli, LCart)"
 short: "LCart"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/546_546_546/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1996-546_546_546-20220101-it-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/546_546_546/20230701/it/xml/fedlex-data-admin-ch-eli-cc-1996-546_546_546-20230701-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sui cartelli e altre limitazioni della concorrenza
 
 (Legge sui cartelli, LCart)
 
-del 6 ottobre 1995 (Stato 1° gennaio 2022)
+del 6 ottobre 1995 (Stato 1° luglio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -211,9 +211,9 @@ Per garantire il diritto alla soppressione o alla cessazione della limitazione d
 
 <sup>1</sup> Il Consiglio federale istituisce la Commissione della concorrenza e designa i membri della presidenza.[^24]
 
-<sup>2bis</sup> I membri della Commissione della concorrenza rendono noti i loro interessi in un registro degli interessi.[^25]
-
 <sup>2</sup> La Commissione è composta di 11 a 15 membri. La maggioranza dei membri devono essere esperti indipendenti.
+
+<sup>2bis</sup> I membri della Commissione della concorrenza rendono noti i loro interessi in un registro degli interessi.[^25]
 
 <sup>3</sup> La Commissione prende tutte le decisioni che non sono espressamente riservate ad altre autorità. Emana raccomandazioni (art. 45 cpv. 2) e preavvisi (art. 46 cpv. 2) all’indirizzo delle autorità politiche e fornisce pareri (art. 47 cpv. 1).
 
@@ -393,7 +393,7 @@ I servizi della Confederazione e dei Cantoni hanno l’obbligo di collaborare al
 
 <sup>2</sup> Le autorità in materia di concorrenza possono ordinare perquisizioni e sequestrare mezzi di prova. A questi provvedimenti coercitivi sono applicabili per analogia gli articoli 45–50 della legge federale del 22 marzo 1974[^37] sul diritto penale amministrativo. Le perquisizioni domiciliari e i sequestri sono ordinati, su domanda della segreteria, da un membro della presidenza.
 
-###### Art. 42a[^38] Inchieste nelle procedure secondo l’Accordo<br>sul trasporto aereo tra la Svizzera e la CE
+###### Art. 42a[^38] Inchieste nelle procedure secondo l’Accordo sul trasporto aereo tra la Svizzera e la CE
 
 <sup>1</sup> La Commissione della concorrenza è l’autorità svizzera competente per la cooperazione con gli organi della Comunità europea secondo l’articolo 11 dell’Accordo del 21 giugno 1999[^39] tra la Confederazione Svizzera e la Comunità europea sul trasporto aereo.
 
@@ -528,15 +528,15 @@ Chiunque, intenzionalmente, contravviene a una conciliazione, a una decisione pa
 
 Chiunque, intenzionalmente, non esegue o esegue solo in parte una decisione dell’autorità in materia di concorrenza concernente l’obbligo di fornire informazioni (art. 40), esegue senza comunicazione una concentrazione soggetta a comunicazione oppure viola decisioni in relazione con le concentrazioni di imprese, è punito con la multa sino a 20 000 franchi.
 
-###### Art. 56 Prescrizione
+###### Art. 56[^51] Prescrizione
 
-<sup>1</sup> Il perseguimento penale si prescrive in cinque anni nel caso di reati contro le conciliazioni e le decisioni amministrative (art. 54). In caso di interruzione, il termine di prescrizione non può essere prorogato di oltre la metà.
+<sup>1</sup> Il perseguimento penale si prescrive in sette anni nel caso di reati contro le conciliazioni e le decisioni amministrative (art. 54).
 
-<sup>2</sup> Il perseguimento penale nel caso degli altri reati (art. 55) si prescrive in due anni.
+<sup>2</sup> Il perseguimento penale nel caso degli altri reati (art. 55) si prescrive in quattro anni.
 
 ###### Art. 57 Procedura e rimedi giuridici
 
-<sup>1</sup> Il perseguimento e il giudizio dei reati sono disciplinati dalla legge federale del 22 marzo 1974[^51] sul diritto penale amministrativo.
+<sup>1</sup> Il perseguimento e il giudizio dei reati sono disciplinati dalla legge federale del 22 marzo 1974[^52] sul diritto penale amministrativo.
 
 <sup>2</sup> Autorità di perseguimento penale è la segreteria, d’intesa con un membro della presidenza. Autorità di giudizio è la Commissione.
 
@@ -554,7 +554,7 @@ Chiunque, intenzionalmente, non esegue o esegue solo in parte una decisione dell
 
 <sup>2</sup> Se una conciliazione non può essere attuata tempestivamente e se la parte contraente dell’accordo minaccia di prendere misure nei confronti della Svizzera, il DEFR può prendere, d’intesa con il Dipartimento federale degli affari esteri, le misure necessarie per sopprimere la limitazione della concorrenza.
 
-# Capitolo 6a:[^52] Valutazione
+# Capitolo 6a:[^53] Valutazione
 
 ###### Art. 59a
 
@@ -570,7 +570,7 @@ Il Consiglio federale emana le disposizioni di esecuzione.
 
 ###### Art. 61 Diritto previgente: abrogazione
 
-La legge federale del 20 dicembre 1985[^53] sui cartelli e le organizzazioni analoghe è abrogata.
+La legge federale del 20 dicembre 1985[^54] sui cartelli e le organizzazioni analoghe è abrogata.
 
 ###### Art. 62 Disposizioni transitorie
 
@@ -578,7 +578,7 @@ La legge federale del 20 dicembre 1985[^53] sui cartelli e le organizzazioni ana
 
 <sup>2</sup> Le nuove procedure davanti alla Commissione su accordi in materia di concorrenza potranno essere avviate al più presto dopo un termine di sei mesi dall’entrata in vigore della presente legge, a meno che i destinatari potenziali non richiedano un esame prima di questa data. Gli esami preliminari sono possibili in qualsiasi momento.
 
-<sup>3</sup> Le decisioni passate in giudicato e le raccomandazioni accettate in virtù della legge federale del 20 dicembre 1985[^54] sui cartelli e le organizzazioni analoghe sono ulteriormente disciplinate dal diritto previgente per quanto concerne le sanzioni.
+<sup>3</sup> Le decisioni passate in giudicato e le raccomandazioni accettate in virtù della legge federale del 20 dicembre 1985[^55] sui cartelli e le organizzazioni analoghe sono ulteriormente disciplinate dal diritto previgente per quanto concerne le sanzioni.
 
 ###### Art. 63 Referendum ed entrata in vigore
 
@@ -586,9 +586,9 @@ La legge federale del 20 dicembre 1985[^53] sui cartelli e le organizzazioni ana
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:<br>art. 18 a 25: 1° febbraio 1996[^55]<br>le disposizioni rimanenti: 1° luglio 1996[^56]
+Data dell’entrata in vigore:<br>art. 18 a 25: 1° febbraio 1996[^56]<br>le disposizioni rimanenti: 1° luglio 1996[^57]
 
-# Disposizione finale della modifica del 20 giugno 2003[^57]
+# Disposizione finale della modifica del 20 giugno 2003[^58]
 
 Se una limitazione attuale della concorrenza è annunciata o eliminata entro un anno dall’entrata in vigore dell’articolo 49a, non saranno prese sanzioni in virtù di tale disposizione.
 
@@ -596,7 +596,7 @@ Allegato
 
 # Modifica del diritto federale vigente
 
-…[^58]
+…[^59]
 
 [^1]: A questa disp. corrisponde l’art. 31bis della Cost. federale del 29 mag. 18 [CS 1 3].
 [^2]: A questa disp. corrisponde l’art. 64 della Cost. federale del 29 mag. 1874 [CS 1 3].
@@ -617,18 +617,18 @@ Allegato
 [^17]: RS 952.0
 [^18]: Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385; FF 2002 1835 4927).
 [^19]: RS 952.0
-[^20]: Nuovo testo giusta il n. 8 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
+[^20]: Nuovo testo giusta l’all. n. 8 della LF del 22 giu. 2007 concernente l’Autorità federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006 2625).
 [^21]: RS 220
-[^22]: Abrogato dal n. II 16 dell’all. 1 al codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-[^23]: Abrogati dal n. II 16 dell’all. 1 al codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^22]: Abrogato dall’all. 1 n. II 16 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+[^23]: Abrogati dall’all. 1 n. II 16 del Codice di procedura civile del 19 dic. 2008, con effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 [^24]: Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385; FF 2002 1835 4927).
 [^25]: Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385; FF 2002 1835 4927).
 [^26]: Nuova espr. giusta il n. I 6 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3655). Di detta mod. è tenuto conto in tutto il presente testo.
 [^27]: RS 172.021
-[^28]: Nuovo testo del per. giusta il n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^29]: Nuovo testo giusta il n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^30]: Nuovo testo del per. giusta il n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^31]: Nuovo testo giusta il n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^28]: Nuovo testo del per. giusta l’all. n. 27 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^29]: Nuovo testo giusta l’all. n. 27 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^30]: Nuovo testo del per. giusta l’all. n. 27 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^31]: Nuovo testo giusta l’all. n. 27 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 [^32]: RS 172.021
 [^33]: RS 172.021
 [^34]: Nuovo testo del per. giusta il n. I 3 della LF del 28 set. 2012 che adegua disposizioni di diritto procedurale sul segreto professionale degli avvocati, in vigore dal 1° mag. 2013 (RU 2013 847; FF 2011 7255).
@@ -637,22 +637,23 @@ Allegato
 [^37]: RS 313.0
 [^38]: Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385; FF 2002 1835 4927).
 [^39]: RS 0.748.127.192.68
-[^40]: Introdotto dall’all. al DF del 20 giu. 2014 (cooperazione in merito all’applicazione dei rispettivi diritti della concorrenza), in vigore dal 1° dic. 2014 (RU 2014 3711; FF 2013 3295).
+[^40]: Introdotto dall’all. del DF del 20 giu. 2014 (cooperazione in merito all’applicazione dei rispettivi diritti della concorrenza), in vigore dal 1° dic. 2014 (RU 2014 3711; FF 2013 3295).
 [^41]: RS 172.021
-[^42]: Abrogato dal n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^42]: Abrogato dall’all. n. 27 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 [^43]: Abrogato dal n. I della LF del 20 giu. 2003, con effetto dal 1° apr. 2004 (RU 2004 1385; FF 2002 1835 4927).
 [^44]: Originario avanti art. 50.
 [^45]: Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385; FF 2002 1835 4927). Vedi anche la disp. fin. di detta mod. alla fine del presente testo.
 [^46]: Nuovo testo giusta il n. I della LF del 19 mar. 2021, in vigore dal 1° gen. 2022 (RU 2021 576; FF 2019 4059).
 [^47]: Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385; FF 2002 1835 4927).
-[^48]: Nuovo testo giusta il n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^49]: Abrogato dal n. 27 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^48]: Nuovo testo giusta l’all. n. 27 della L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^49]: Abrogato dall’all. n. 27 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
 [^50]: Introdotta dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385; FF 2002 1835 4927).
-[^51]: RS 313.0
-[^52]: Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385; FF 2002 1835 4927).
-[^53]: [RU 1986 874, 1992 288 all. n. 12]
+[^51]: Nuovo testo giusta il n. I 3 della LF del 17 dic. 2021 che adegua il diritto penale accessorio alla nuova disciplina delle sanzioni, in vigore dal 1° lug. 2023 (RU 2023 254; FF 2018 2345).
+[^52]: RS 313.0
+[^53]: Introdotto dal n. I della LF del 20 giu. 2003, in vigore dal 1° apr. 2004 (RU 2004 1385; FF 2002 1835 4927).
 [^54]: [RU 1986 874, 1992 288 all. n. 12]
-[^55]: DCF del 26 gen. 1996
-[^56]: O del 17 giu. 1996 (RU 1996 1805)
-[^57]: RU 2004 1385; FF 2002 1835 4927
-[^58]: Le mod. possono essere consultate alla RU 1996 546.
+[^55]: [RU 1986 874, 1992 288 all. n. 12]
+[^56]: DCF del 26 gen. 1996.
+[^57]: O del 17 giu. 1996 (RU 1996 1805).
+[^58]: RU 2004 1385; FF 2002 1835 4927
+[^59]: Le mod. possono essere consultate alla RU 1996 546.
