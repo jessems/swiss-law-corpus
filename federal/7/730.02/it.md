@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/765"
 title: "Ordinanza del 1° novembre 2017 concernente le esigenze per l'efficienza energetica di impianti, veicoli e apparecchi prodotti in serie (Ordinanza sull'efficienza energetica, OEEne)"
 short: "OEEne"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/765/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2017-765-20230101-it-xml-4.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/765/20230701/it/xml/fedlex-data-admin-ch-eli-cc-2017-765-20230701-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente le esigenze per l’efficienza energetica di impianti, 
 
 (Ordinanza sull’efficienza energetica, OEEne)
 
-del 1° novembre 2017 (Stato 1° gennaio 2023)
+del 1° novembre 2017 (Stato 1° luglio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -555,7 +555,7 @@ Allegato 1.15
 ## 2 Esigenze per la commercializzazione e la cessione
 
 - 2.1 Gli scaldacqua di cui al numero 1 possono essere commercializzati e ceduti se soddisfano le esigenze di cui all’articolo 3 e all’allegato II del regolamento (UE) n. 814/2013[^66].
-- 2.2 Gli scaldacqua elettrici convenzionali di cui al numero 1 con un volume utile ≥ 150 litri possono essere commercializzati e ceduti solamente se la loro efficienza energetica di riscaldamento dell’acqua non è inferiore ai valori ammessi per gli apparecchi di classe B conformemente all’allegato II punto 2 del regolamento delegato (UE) n. 812/2013[^67]. Fanno eccezione gli scaldacqua da incasso con dimensioni conformi al sistema di misura svizzero (SMS).
+- 2.2 Gli scaldacqua elettrici convenzionali di cui al numero 1 con un volume utile ≥ 150 litri possono essere commercializzati e ceduti solamente se la loro efficienza energetica di riscaldamento dell’acqua non è inferiore ai valori ammessi per gli apparecchi di classe B conformemente all’allegato II punto 1 del regolamento delegato (UE) n. 812/2013[^67]. Fanno eccezione gli scaldacqua da incasso con dimensioni conformi al sistema di misura svizzero (SMS).
 - 2.3 I serbatoi di accumulo dell’acqua calda aventi un volume utile ≤ 500 litri possono essere ancora commercializzati e ceduti soltanto se le loro dispersioni non sono superiori ai valori consentiti per gli apparecchi della classe B di cui all’allegato II numero 2 del regolamento delegato (UE) n. 812/2013.
 - 2.4 I serbatoi di accumulo dell’acqua calda aventi un volume utile > 500 e ≤ 2000 litri possono essere ancora commercializzati e ceduti soltanto se soddisfano le esigenze di cui all’allegato II numero 2 del regolamento delegato (UE) n. 814/2013.
 
@@ -912,7 +912,7 @@ Allegato 2.4
 
 ## 3 Procedura di valutazione della conformità
 
-- 3.1 Nel quadro della valutazione della conformità, le caratteristiche dei set top box rilevanti sotto il profilo del consumo di energia di cui al numero 1 lettera a sono misurate e calcolate conformemente alle prescrizioni e ai metodi secondo li allegati C ed E del *Voluntary Industry Agreement to improve the energy consumption of Complex Set Top Boxes within the EU* (versione 3.1) del 19 giugno 2013[^106]; i documenti tecnici devono contenere i risultati delle misurazioni e dei calcoli effettuati.
+- 3.1 Nel quadro della valutazione della conformità, le caratteristiche dei set top box rilevanti sotto il profilo del consumo di energia di cui al numero 1 lettera a sono misurate e calcolate conformemente alle prescrizioni e ai metodi secondo li allegati C ed E del *Voluntary Industry Agreement to improve the**energy consumption of Complex Set Top Boxes within the EU* (versione 3.1) del 19 giugno 2013[^106]; i documenti tecnici devono contenere i risultati delle misurazioni e dei calcoli effettuati.
 - 3.2 Nel quadro della valutazione della conformità, le caratteristiche dei set top box rilevanti sotto il profilo del consumo di energia di cui al numero 1 lettera b sono misurate e calcolate conformemente alle prescrizioni e ai metodi secondo l’allegato I del regolamento (CE) n. 107/2009[^107]; i documenti tecnici devono contenere i risultati delle misurazioni e dei calcoli effettuati.
 - 3.3 Nel quadro della verifica della conformità dei set top box di cui al numero 1 lettera a, l’organo di controllo testa un set top box conformemente alle prescrizioni e ai metodi di cui al numero 3.1; i valori misurati non possono superare i valori prescritti del *Voluntary Industry Agreement to improve the energy consumption of Complex Set Top Boxes within the EU* (versione 3.1) del 19 giugno 2013.
 - 3.4 Nel quadro della verifica della conformità dei set top box di cui al numero 1 lettera b, l’organo di controllo testa un set top box conformemente alle prescrizioni e ai metodi di cui al numero 3.2; i valori misurati devono soddisfare le esigenze secondo l’allegato II del regolamento (CE) n. 107/2009.
@@ -980,7 +980,7 @@ Allegato 2.7
 
 ## 1 Campo d’applicazione
 
-- 1.1 Il presente allegato si applica ai motori e ai convertitori di frequenza di cui all’articolo 2 paragrafo 1 del regolamento (UE) 2019/1781[^116].
+- 1.1 I Il presente allegato si applica ai motori e ai convertitori di frequenza di cui all’articolo 2 paragrafo 1 del regolamento (UE) 2019/1781[^116].
 - 1.2 Dalle esigenze secondo l’allegato I articoli 1 e 2 numeri 1, 2, 5–11 e 13 sono esclusi gli apparecchi di cui all’articolo 2 paragrafi 2 e 3 del regolamento (UE) 2019/1781.
 - 1.3 Si applicano le definizioni di cui all’articolo 3 del regolamento (UE) 2019/1781.
 
@@ -1208,6 +1208,48 @@ Allegato 2.14
 
 - Gli apparecchi da cucina professionali con raccordo alla rete che non soddisfano le esigenze valide dal 1° gennaio 2024 non possono più essere commercializzati a partire da questa data. Possono essere ceduti fino al 31 dicembre 2024.
 
+Allegato 2.15
+
+(art. 4 cpv. 1, 5 cpv. 1, 6 cpv. 1, 7 cpv. 1, 8 cpv. 1)
+
+# Esigenze per l’efficienza energetica, la commercializzazione e la cessione di lavastoviglie professionali con raccordo alla rete
+
+## 1 Campo d’applicazione
+
+- 1.1 Il presente allegato si applica alle lavastoviglie professionali con raccordo alla rete del tipo sottopiano con vasca singola e del tipo a passaggio con funzione a capote per il lavaggio di piatti, stoviglie, bicchieri, posate e simili.
+- 1.2
+  Sono escluse:
+  - a. le lavastoviglie sottopiano con cambio dell’acqua di lavaggio;
+  - b. le lavastoviglie a nastro e le lavastoviglie a traino;
+  - c. le lavastoviglie lavaoggetti.
+
+## 2 Esigenze per la commercializzazione e la cessione
+
+- 2.1
+  Dal 1° gennaio 2024 le lavastoviglie professionali con raccordo alla rete di cui al numero 1 possono ancora essere commercializzate e cedute solo se nella documentazione tecnica e su un sito web liberamente accessibile di chi le commercializza o le cede sono fornite le seguenti informazioni sul prodotto:
+  - a. indicazione della presenza o meno nell’apparecchio di un sistema integrato di recupero del calore;
+  - b. spiegazioni relative al funzionamento del sistema integrato di recupero del calore, se presente;
+  - c. consumo di energia per il primo riempimento, in chilowattora, arrotondato a tre cifre decimali;
+  - d. consumo di acqua per il primo riempimento, in litri, arrotondato a una cifra decimale;
+  - e. tempo del primo riempimento, in secondi;
+  - f. numero di piatti per ogni cesto e ciclo;
+  - g. potere pulente del ciclo di lavaggio standard, in percentuale;
+  - h. grado di sporchevolezza dopo il lavaggio, in particelle per piatto;
+  - i. consumo di energia per ciclo, in chilowattora, arrotondato a tre cifre decimali;
+  - j. consumo di acqua per ciclo, in litri, arrotondato a una cifra decimale;
+  - k. durata media dei programmi e dei cicli, in secondi;
+  - l. potenza elettrica assorbita dall’apparecchio in modalità standby, in kilowatt.
+- 2.2 Le informazioni sul prodotto indicate alle lettere c-l sono misurate e calcolate conformemente alla norma europea «EN IEC 63136:2019 Electric dishwashers for commercial use - Test methods for measuring the performance»[^133].
+
+## 3 Procedura di valutazione della conformità
+
+- 3.1 Nel quadro della valutazione della conformità sono misurate e calcolate le caratteristiche di cui al numero 2 delle lavastoviglie professionali con raccordo alla rete di cui al numero 1; i documenti tecnici devono contenere i risultati delle misurazioni e dei calcoli effettuati nonché un rimando alla pagina web liberamente accessibile.
+- 3.2 Nel quadro della verifica della conformità, l’organo di controllo testa una lavastoviglie professionale con raccordo alla rete di cui al numero 1 come descritto al numero 3.1; i risultati delle misurazioni e dei calcoli non devono divergere di oltre il 10 per cento dai dati forniti da chi commercializza o cede il prodotto.
+
+## 4 Disposizione transitoria
+
+- Le lavastoviglie professionali con raccordo alla rete che non soddisfano le esigenze valide dal 1° gennaio 2024 non possono più essere commercializzate a partire da questa data. Possono essere cedute fino al 31 dicembre 2024.
+
 Allegato 3.1
 
 Allegato 3.2
@@ -1223,7 +1265,7 @@ Allegato 3.2
 
 ## 2 Procedura di valutazione della conformità
 
-- 2.1 Nel quadro della valutazione della conformità, le caratteristiche delle macchine da caffè per uso domestico rilevanti sotto il profilo del consumo di energia di cui al numero 1 sono misurate e calcolate conformemente alla norma europea EN 60661[^133]. Il consumo annuo di energia è calcolato moltiplicando per 365 il consumo di energia determinato secondo la norma; i documenti tecnici devono contenere i risultati delle misurazioni e dei calcoli effettuati.
+- 2.1 Nel quadro della valutazione della conformità, le caratteristiche delle macchine da caffè per uso domestico rilevanti sotto il profilo del consumo di energia di cui al numero 1 sono misurate e calcolate conformemente alla norma europea EN 60661[^134]. Il consumo annuo di energia è calcolato moltiplicando per 365 il consumo di energia determinato secondo la norma; i documenti tecnici devono contenere i risultati delle misurazioni e dei calcoli effettuati.
 - 2.2 Nel quadro della verifica della conformità, l’organo di controllo testa una macchina da caffè per uso domestico conformemente alle prescrizioni e ai metodi di cui al numero 2.1; i valori misurati non possono superare i valori dichiarati di oltre il 5 per cento.
 
 ## 3 Indicazione del consumo di energia ed etichettatura
@@ -1276,7 +1318,7 @@ Allegato 4.1
 
 ## 1 Disposizioni sul consumo di energia
 
-- 1.1 Il consumo di energia si misura secondo l’articolo 97 capoverso 5 OETV[^134] ed è indicato nell’unità corrente (litri, metri cubi, chilowattora o chilogrammi) per 100 chilometri (l/100 km, m<sup>3</sup>/100 km, kWh/100 km, kg/100 km).
+- 1.1 Il consumo di energia si misura secondo l’articolo 97 capoverso 5 OETV[^135] ed è indicato nell’unità corrente (litri, metri cubi, chilowattora o chilogrammi) per 100 chilometri (l/100 km, m<sup>3</sup>/100 km, kWh/100 km, kg/100 km).
 - 1.2 Per i veicoli non alimentati a benzina, deve essere indicato anche l’equivalente benzina per 100 chilometri.
 - 1.3 Se per un veicolo non esiste né un’approvazione del tipo svizzera, né una scheda tecnica svizzera e neppure un certificato di conformità, possono essere utilizzati valori provvisori. I dati devono essere indicati come provvisori ed essere sostituiti immediatamente non appena sono disponibili un’approvazione svizzera del tipo, una scheda tecnica svizzera o un certificato di conformità.
 
@@ -1291,7 +1333,7 @@ Allegato 4.1
 - 3.1 Le automobili sono classificate nelle categorie di efficienza energetica A–G sulla base del loro consumo di energia assoluto.
 - 3.2 È considerato consumo di energia assoluto l’equivalente benzina per l’energia primaria arrotondato alla seconda posizione decimale.
 - 3.3 Limiti delle categorie
-- 3.3.1 Il limite tra le categorie B e C è stabilito sulla base dell’equivalente benzina per l’energia primaria (EB-EP) che corrisponde all’obiettivo di cui all’articolo 17*b* capoverso 2 lettera a dell’ordinanza del 30 novembre 2012[^135] sul CO<sub>2</sub>.
+- 3.3.1 Il limite tra le categorie B e C è stabilito sulla base dell’equivalente benzina per l’energia primaria (EB-EP) che corrisponde all’obiettivo di cui all’articolo 17*b* capoverso 2 lettera a dell’ordinanza del 30 novembre 2012[^136] sul CO<sub>2</sub>.
 - 3.3.2 I restanti limiti delle categorie sono stabiliti in modo che la differenza tra il limite di una categoria e il successivo limite di categoria superiore o inferiore sia pari di volta in volta al 20 per cento dell’EB-EP corrispondente all’obiettivo
 - 3.4 ...
 
@@ -1304,8 +1346,8 @@ Allegato 4.1
 - 4.5 Nei punti vendita deve essere posizionato in maniera ben visibile un rinvio alla piattaforma Internet dell’UFE concernente l’efficienza energetica dei veicoli. L’UFE fornisce gratuitamente questi rinvii.
 - 4.6 Gli elenchi di cui all’articolo 11 capoverso 3 devono poter essere visionati presso il punto vendita. Se sono esposti in forma stampata, devono essere aggiornati almeno ogni sei mesi. Un elenco in forma stampata può essere ordinato gratuitamente all’UFE.
 - 4.7 EtichettaEnergia
-- 4.7.1 L’etichettaEnergia deve essere allestita utilizzando il numero di approvazione del tipo, il numero della scheda tecnica, il numero di identificazione del veicolo (Vehicle Identification Number, VIN) o il numero di matricola mediante lo strumento online messo a disposizione dall’UFE all’indirizzo www.etichetta-energia.ch. La rappresentazione grafica è quella dell’esempio figurante al numero 10.
-- 4.7.2 Se non esiste né un’approvazione del tipo svizzera, né una scheda tecnica svizzera, e l’etichettaEnergia non si può allestire mediante il VIN o il numero di matricola, l’etichettaEnergia deve essere allestita mediante uno strumento online anch’esso messo a disposizione dall’UFE, utilizzando i valori ricavati dal certificato di conformità secondo l’articolo 36 o 37 della direttiva (UE) 2018/858[^136]. I dati per l’accesso a questo strumento online devono essere richiesti all’UFE dietro indicazione di una persona responsabile.
+- 4.7.1 L’etichettaEnergia deve essere allestita utilizzando il numero di approvazione del tipo, il numero della scheda tecnica, il numero di identificazione del veicolo (Vehicle Identification Number, VIN) o il numero di matricola mediante lo strumento online messo a disposizione dall’UFE all’indirizzo www.etichettaEnergia.ch. La rappresentazione grafica è quella dell’esempio figurante al numero 10.
+- 4.7.2 Se non esiste né un’approvazione del tipo svizzera, né una scheda tecnica svizzera, e l’etichettaEnergia non si può allestire mediante il VIN o il numero di matricola, l’etichettaEnergia deve essere allestita mediante uno strumento online anch’esso messo a disposizione dall’UFE, utilizzando i valori ricavati dal certificato di conformità secondo l’articolo 36 o 37 della direttiva (UE) 2018/858[^137]. I dati per l’accesso a questo strumento online devono essere richiesti all’UFE dietro indicazione di una persona responsabile.
 - 4.7.3 Se per un’automobile non esistono né un’approvazione del tipo svizzera, né una scheda tecnica svizzera e neppure un certificato di conformità, l’etichettaEnergia è allestita utilizzando valori provvisori e indicata come provvisoria. L’etichettaEnergia deve essere sostituita immediatamente non appena sono disponibili un’approvazione del tipo, una scheda tecnica svizzera o un certificato di conformità. L’allestimento dell’etichetta provvisoria è basato sul numero 4.7.2.
 - 4.7.4
   L’etichettaEnergia contiene in particolare i seguenti dati:
@@ -1317,7 +1359,7 @@ Allegato 4.1
   - f. tipo di vettore energetico necessario;
   - g. consumo di energia secondo il numero 1.1;
   - h. emissioni di CO<sub>2</sub> secondo il numero 2.1 o 2.2;
-  - i. il valore target delle emissioni di CO<sub>2</sub> ai sensi dell’articolo 17*f* capoverso 2 lettera a dell’ordinanza del 30 novembre 2012[^137] sul CO<sub>2</sub>;
+  - i. il valore target delle emissioni di CO<sub>2</sub> ai sensi dell’articolo 17*f* capoverso 2 lettera a dell’ordinanza del 30 novembre 2012[^138] sul CO<sub>2</sub>;
   - j. categoria di efficienza energetica con rappresentazione dell’intera scala;
   - k. codice QR con link all’indirizzo Internet www.catalogodeiconsumi.ch.
 - 4.7.5 In forma stampata l’etichettaEnergia deve avere il formato 297 mm × 210 mm (DIN-A4 formato verticale).
@@ -1372,9 +1414,9 @@ Allegato 4.2
 
 ## 1 Campo d’applicazione
 
-- 1.1 Il presente allegato si applica agli pneumatici di classe C1, C2 e C3 di cui all’articolo 2 paragrafo 1 del regolamento (UE) 2020/740[^138].
+- 1.1 Il presente allegato si applica agli pneumatici di classe C1, C2 e C3 di cui all’articolo 2 paragrafo 1 del regolamento (UE) 2020/740[^139].
 - 1.2 Non si applica agli pneumatici di cui all’articolo 2 paragrafo 2 del regolamento (UE) 2020/740.
-- 1.3 Si applicano le definizioni di cui all’articolo 3 numero 1 del regolamento (UE) 2020/740 e all’articolo 8 del regolamento (CE) n. 661/2009[^139].
+- 1.3 Si applicano le definizioni di cui all’articolo 3 numero 1 del regolamento (UE) 2020/740 e all’articolo 8 del regolamento (CE) n. 661/2009[^140].
 
 ## 2 Indicazioni ed etichettatura
 
@@ -1385,7 +1427,7 @@ Allegato 4.2
 
 ## 3 Procedura di valutazione della conformità
 
-- Le informazioni da fornire sui parametri dell’etichettatura degli pneumatici di cui al numero 1 sono determinate conformemente ai metodi di prova e di misurazione di cui all’articolo 9 del regolamento (UE) 2020/740[^140].
+- Le informazioni da fornire sui parametri dell’etichettatura degli pneumatici di cui al numero 1 sono determinate conformemente ai metodi di prova e di misurazione di cui all’articolo 9 del regolamento (UE) 2020/740[^141].
 
 Allegato 5
 
@@ -1393,7 +1435,7 @@ Allegato 5
 
 # Modifica di altri atti normativi
 
-...[^141]
+...[^142]
 
 [^1]: RS 730.0
 [^2]: RS 813.1
@@ -1461,7 +1503,7 @@ Allegato 5
 [^64]: Regolamento delegato (UE) 2015/1094 della Commissione, del 5 maggio 2015, che integra la direttiva 2010/30/UE del Parlamento europeo e del Consiglio in merito all’etichettatura energetica degli armadi frigoriferi/congelatori professionali, GU L 177 dell’8.7.2015, pag. 2.
 [^65]: Regolamento (UE) n. 814/2013 della Commissione, del 2 agosto 2013, recante modalità di applicazione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio in merito alle specifiche per la progettazione ecocompatibile degli scaldacqua e dei serbatoi per l’acqua calda, versione della GU L 239 del 6.9.2013, pag. 162; modificata da ultimo dal regolamento (UE) 2016/2282, GU L 346 del 20.12.2016, pag. 51.
 [^66]: Cfr. nota a piè pagina relativa al n. 1.2.
-[^67]: Regolamento delegato (UE) n. 812/2013 della Commissione, del 18 febbraio 2013, che integra la direttiva 2010/30/UE del Parlamento europeo e del Consigli per quanto concerne l’etichettatura energetica degli scaldacqua, dei serbatoi per l’acqua calda e degli insiemi di scaldacqua e dispositivi solari, GU L 239 del 6.9.2013, pag. 83; modificato dal regolamento delegato (UE) 518/2014, GU L 147 del 17.5.2014, pag. 1.
+[^67]: Regolamento delegato (UE) n. 812/2013 della Commissione, del 18 febbraio 2013, che integra la direttiva 2010/30/UE del Parlamento europeo e del Consiglio per quanto concerne l’etichettatura energetica degli scaldacqua, dei serbatoi per l’acqua calda e degli insiemi di scaldacqua e dispositivi solari, GU L 239 del 6.9.2013, pag. 83; modificato dal Regolamento delegato (UE) n. 518/2014, GU L 147 del 17.5.2014, pag. 1.
 [^68]: Cfr. nota a piè pagina relativa al n. 1.2.
 [^69]: Cfr. nota a piè pagina relativa al n. 2.3.
 [^70]: Regolamento (UE) n. 813/2013 della Commissione, del 2 agosto 2013, recante modalità di applicazione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio in merito alle specifiche per la progettazione ecocompatibile degli apparecchi per il riscaldamento d’ambiente e degli apparecchi di riscaldamento misti, GU L 239 del 6.9.2013, pag. 136; modificata dal regolamento (UE) 2016/2282, GU L 346 del 20.12.2016, pag. 51.
@@ -1488,7 +1530,7 @@ Allegato 5
 [^91]: Regolamento (UE) 2019/2020 della Commissione, del 1° ottobre 2019, che stabilisce specifiche per la progettazione ecocompatibile delle sorgenti luminose e delle unità di alimentazione separate a norma della direttiva 2009/125/CE del Parlamento europeo e del Consiglio e abroga i regolamenti (CE) n. 244/2009, (CE) n. 245/2009 e (UE) n. 1194/2012 della Commissione, GU L 315 del 5.12.2019, pag. 209; modificato da ultimo dal regolamento (UE) 2021/341, GU L 68 del 26.2.2021, pag. 108.
 [^92]: Regolamento delegato (UE) 2019/2015 della Commissione, dell’11 marzo 2019, che integra il regolamento (UE) 2017/1369 del Parlamento europeo e del Consiglio per quanto riguarda l’etichettatura energetica delle sorgenti luminose e abroga il regolamento delegato (UE) n. 874/2012 della Commissione, GU L 315 del 5.12.2019, pag. 68; modificato da ultimo dal regolamento (UE) 2021/340, GU L 68 del 26.2.2021, pag. 62.
 [^93]: Regolamento (CE) n. 1275/2008 della Commissione, del 17 dicembre 2008, recante misure di esecuzione della direttiva 2005/32/CE del Parlamento europeo e del Consiglio per quanto riguarda le specifiche di progettazione ecocompatibile relative al consumo di energia elettrica nei modi stand-by e spento e stand-by in rete delle apparecchiature elettriche ed elettroniche domestiche e da ufficio, GU L 339 del 18.12.2008, pag. 45; modificato da ultimo dal regolamento (UE) 2016/2282, GU L 346 del 20.12.2016, pag. 51.
-[^94]: Il testo della norma EN può essere richiesto presso l’Associazione per l’elettrotecnica, la tecnica energetica e l’informatica SEV (Electrosuisse), Luppmenstrasse 1, 8320 Fehraltorf; www.electrosuisse.ch.
+[^94]: La norma può essere consultata gratuitamente o ottenuta dietro pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
 [^95]: Regolamento (UE) N. 617/2013 della Commissione, del 26 giugno 2013, recante misure di esecuzione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio in merito alle specifiche per la progettazione ecocompatibile di computer e server informatici, versione della GU L 175 del 27.6.2013, pag. 13; modificato da ultimo dal regolamento (UE) 2016/2282, GU L 346 del 20.12.2016, pag. 51.
 [^96]: Regolamento (CE) n. 642/2009 della Commissione, del 22 luglio 2009, recante modalità di applicazione della direttiva 2005/32/CE del Parlamento europeo e del Consiglio in merito alle specifiche per la progettazione ecocompatibile dei televisori, GU L 191 del 23.7.2009, pag. 42; modificato da ultimo dal regolamento (UE) 2016/2282, GU L 346 del 20.12.2016, pag. 51.
 [^97]: Cfr. nota a piè pagina relativa al n. 1.1.
@@ -1510,7 +1552,7 @@ Allegato 5
 [^113]: Cfr. nota a piè pagina relativa al n. 1.2.
 [^114]: Cfr. nota a piè pagina relativa al n. 1.2.
 [^115]: Cfr. nota a piè pagina relativa al n. 1.2.
-[^116]: Regolamento (UE) 2019/1781 della Commissione, del 1° ottobre 2019, che stabilisce specifiche per la progettazione ecocompatibile dei motori elettrici e dei variatori di velocità in applicazione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio recante modifica del regolamento (CE) n. 641/2009 della Commissione per quanto riguarda le specifiche per la progettazione ecocompatibile dei circolatori senza premistoppa indipendenti e dei circolatori senza premistoppa integrati in prodotti e abroga il regolamento (CE) n. 640/2009 della Commissione, GU L 272 del 25.10.2019, pag. 74; modificato da ultimo dal regolamento (UE) 2021/341, GU L 68 del 26.2.2021, pag. 108.
+[^116]: Regolamento (UE) 2019/1781 della Commissione, del 1° ottobre 2019, che stabilisce specifiche per la progettazione ecocompatibile dei motori elettrici e dei variatori di velocità in applicazione della direttiva 2009/125/CE del Parlamento europeo e del Consiglio recante modifica del regolamento (CE) n. 641/2009 della Commissione per quanto riguarda le specifiche per la progettazione ecocompatibile dei circolatori senza premistoppa indipendenti e dei circolatori senza premistoppa integrati in prodotti e abroga il regolamento (CE) n. 640/2009 della Commissione, GU L 272 del 25.10.2019, pag. 74; modificato da ultimo nella sua versione tedesca dal regolamento (UE) 2023/3, GU L 2 del 4.1.2023, pag. 1.
 [^117]: Regolamento (CE) n. 641/2009 della Commissione, del 22 luglio 2009, recante modalità di applicazione della direttiva 2005/32/CE del Parlamento europeo e del Consiglio in merito alle specifiche per la progettazione ecocompatibile dei circolatori senza premistoppa indipendenti e dei circolatori senza premistoppa integrati in prodotti, GU L 191 del 27.3.2009, pag. 35; modificato da ultimo dal regolamento (UE) 2019/1781, GU L 272 del 25.10.2019, pag. 74.
 [^118]: Cfr. nota a piè pagina relativa al n. 1.2.
 [^119]: Cfr. nota a piè pagina relativa al n. 1.2.
@@ -1527,12 +1569,13 @@ Allegato 5
 [^130]: Regolamento (UE) 2016/2281 della Commissione, del 30 novembre 2016, che attua la direttiva 2009/125/CE del Parlamento europeo e del Consiglio, relativa all’istituzione di un quadro per l’elaborazione di specifiche per la progettazione ecocompatibile dei prodotti connessi all’energia, per quanto riguarda le specifiche per la progettazione ecocompatibile dei prodotti di riscaldamento dell’aria, dei prodotti di raffrescamento, dei chiller di processo ad alta temperatura e dei ventilconvettori, versione della GU L 346 del 20.12.2016, pag. 1.
 [^131]: Regolamento (UE) 2019/424 della Commissione, del 15 marzo 2019, che stabilisce specifiche per la progettazione ecocompatibile di server e prodotti di archiviazione dati a norma della direttiva 2009/125/CE del Parlamento europeo e del Consiglio e che modifica il regolamento (UE) n. 617/2013, GU L 74 del 18.3.2019, pag. 46; modificato da ultimo dal regolamento (UE) 2021/341, GU L 68 del 26.2.2021, pag. 108.
 [^132]: Regolamento (UE) 2019/1784 della Commissione dell’1 ottobre 2019 che stabilisce specifiche per la progettazione ecocompatibile delle apparecchiature di saldatura conformemente alla direttiva 2009/125/CE del Parlamento europeo e del Consiglio, GU L 272 del 25.10.2019, pag. 121.
-[^133]: Il testo della norma EN può essere richiesto presso l’Associazione per l’elettrotecnica, la tecnica energetica e l’informatica SEV (Electrosuisse), Luppmenstrasse 1, 8320 Fehraltorf; www.electrosuisse.ch.
-[^134]: RS 741.41
-[^135]: RS 641.711
-[^136]: Regolamento (UE) 2018/858 del Parlamento europeo e del Consiglio, del 30 maggio 2018, relativo all’omologazione e alla vigilanza del mercato dei veicoli a motore e dei loro rimorchi, nonché dei sistemi, dei componenti e delle entità tecniche indipendenti destinati a tali veicoli, che modifica i regolamenti (CE) n. 715/2007 e (CE) n. 595/2009 e abroga la direttiva 2007/46/CE, GU L 151 del 14.6.2018, pag. 1; modificato da ultimo dal regolamento delegato (UE) 2021/1445 della Commissione, del 23 giugno 2021, GU L 313 del 6.9.2021, pag. 4–8.
-[^137]: RS 641.711
-[^138]: Cfr. nota a piè pagina relativa all’art.13.
-[^139]: Regolamento (CE) n. 661/2009 del Parlamento europeo e del Consiglio, del 13 luglio 2009, sui requisiti dell’omologazione per la sicurezza generale dei veicoli a motore, dei loro rimorchi e sistemi, componenti ed entità tecniche ad essi destinati, GU L 200 del 31.7.2009, pag. 1; modificato da ultimo dal regolamento (UE) 2019/543 della Commissione del 3 aprile 2019, GU L 95 del 4.4.2019, pag. 1.
-[^140]: Cfr. nota a piè pagina relativa all’art. 13.
-[^141]: Le mod. possono essere consultate alla RU 2017 6951.
+[^133]: La norma può essere consultata gratuitamente o ottenuta dietro pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^134]: La norma può essere consultata gratuitamente o ottenuta dietro pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^135]: RS 741.41
+[^136]: RS 641.711
+[^137]: Regolamento (UE) 2018/858 del Parlamento europeo e del Consiglio, del 30 maggio 2018, relativo all’omologazione e alla vigilanza del mercato dei veicoli a motore e dei loro rimorchi, nonché dei sistemi, dei componenti e delle entità tecniche indipendenti destinati a tali veicoli, che modifica i regolamenti (CE) n. 715/2007 e (CE) n. 595/2009 e abroga la direttiva 2007/46/CE, GU L 151 del 14.6.2018, pag. 1; modificato da ultimo dal regolamento delegato (UE) 2021/1445 della Commissione, del 23 giugno 2021, GU L 313 del 6.9.2021, pag. 4–8.
+[^138]: RS 641.711
+[^139]: Cfr. nota a piè pagina relativa all’art.13.
+[^140]: Regolamento (CE) n. 661/2009 del Parlamento europeo e del Consiglio, del 13 luglio 2009, sui requisiti dell’omologazione per la sicurezza generale dei veicoli a motore, dei loro rimorchi e sistemi, componenti ed entità tecniche ad essi destinati, GU L 200 del 31.7.2009, pag. 1; modificato da ultimo dal regolamento (UE) 2019/543 della Commissione del 3 aprile 2019, GU L 95 del 4.4.2019, pag. 1.
+[^141]: Cfr. nota a piè pagina relativa all’art. 13.
+[^142]: Le mod. possono essere consultate alla RU 2017 6951.
