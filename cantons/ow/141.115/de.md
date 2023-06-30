@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "141.115"
 title: "Ausführungsbestimmungen über die Weiterbildung bei der kantonalen Verwaltung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/227713/de"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/230786/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13783"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ausführungsbestimmungen
 über die Weiterbildung bei der kantonalen
 Verwaltung
-vom 27. Januar 2009 (Stand 1. Januar 2016)
+vom 27. Januar 2009 (Stand 1. Juli 2023)
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Artikel 3 und 46 Buchstabe a der Personalverordnung vom
 29. Januar 19981),
@@ -35,9 +35,9 @@ Art. 2
 Begriff
 
 Weiterbildung ist die Fortsetzung oder Wiederaufnahme organisierten
-Lernens nach dem Abschluss einer ersten Bildungsphase in Fach-,
+Lernens nach dem Abschluss einer ersten Bildungsphase an einer Fach-,
 Berufs- oder Hochschule. Erworbene Kenntnisse und Fertigkeiten werden
-erneuert, vertieft oder erweitert oder es werden neue Kenntnisse und Fähigkeiten erlernt.
+erneuert, vertieft oder erweitert oder es werden neue Kenntnisse und Fähigkeiten erlernt. *
 1
 
 Zur Weiterbildung zählen insbesondere Seminare, Kurse, Stages, Fernkurse, aber auch Lehrgänge zur Erlangung eines höheren Berufsdiploms
@@ -77,7 +77,7 @@ absolvieren. Dieses unterscheidet sich je nach Kaderstufe, Vorbildung
 und Erfahrung der betroffenen Person.
 1
 
-Das Finanzdepartement legt periodisch die zu absolvierende Führungsausbildung je Kaderstufe fest. Grundsätzlich sollen die Angebote der Verwaltungsweiterbildung Zentralschweiz genutzt werden.
+Das Finanzdepartement legt periodisch die zu absolvierende Führungsausbildung je Kaderstufe fest. Grundsätzlich sollen die Angebote der Weiterbildung Zentralschweiz genutzt werden. *
 2
 
 Für spezielle Berufsgruppen oder in Ausnahmefällen können die Vorgesetzten in Zusammenarbeit mit dem Personalamt andere gleichwertige
@@ -106,7 +106,7 @@ Art. 5
 Zuständige Stellen
 
 Für die Bewilligung einer Weiterbildung bzw. für die Festlegung der
-Kostenübernahme im Rahmen des Voranschlags sind zuständig:
+Kostenübernahme im Rahmen des Budgets sind zuständig: *
 a.
 die Amtsleiterin oder der Amtsleiter sowie die Departementssekretärin oder der Departementssekretär bei einer Weiterbildung bis zu
 fünf Arbeitstagen je Weiterbildungsantrag sowie für die Übernahme
@@ -133,10 +133,9 @@ Die Grundlage für die Beitragsleistung bilden die von der gewählten Bildungsst
 Arbeitgeber leistet keine Beiträge für Kursteile oder Prüfungen, die wiederholt werden müssen.
 2
 
-Kurse im Rahmen der Verwaltungsweiterbildung Zentralschweiz (VWBZ)
-werden in der Regel zu 100 Prozent übernommen, ausgenommen davon
-sind die Management-Weiterbildungen.
 3
+
+…*
 
 Art. 7
 
@@ -154,13 +153,13 @@ gilt als Arbeitszeit. Je Weiterbildungstag werden höchstens 8,4 Stunden
 bzw. je Halbtag 4,2 Stunden als Arbeitszeit angerechnet.
 2
 
-3
-
-141.115
 Weiterbildungszeit, die bei Teilzeitarbeitenden auf ihre gewählten
 Arbeitstage fallen, gilt im Rahmen von Absatz 2 als Arbeitszeit.
 3
 
+3
+
+141.115
 Art. 8
 
 Abrechnungsmodalitäten
@@ -179,8 +178,10 @@ Art. 9
 Weiterbildungsvertrag
 a. Grundsätze
 
-Bei einer Weiterbildung mit einer Gesamtkostenbeteiligung des Arbeitgebers von mehr als Fr. 3 000.– muss vor Beginn der Weiterbildung ein
-Weiterbildungsvertrag abgeschlossen werden, in welchem eine bestimmte Verpflichtungszeit festgelegt wird. Das Personalamt ist durch die bewilligende Person ohne Verzug mit dem Formular „Meldung bewilligter Weiterbildungen“ zu orientieren.
+Mit Ausnahme der Führungsausbildung nach Art. 3a dieser Ausführungsbestimmungen wird bei einer Weiterbildung mit einer Gesamtkostenbeteiligung des Arbeitgebers von mehr als Fr. 5 000.– vor Beginn der
+Weiterbildung ein Weiterbildungsvertrag abgeschlossen, in welchem eine
+bestimmte Verpflichtungszeit festgelegt wird. Das Personalamt ist durch
+die bewilligende Person ohne Verzug mit dem Formular „Abklärung Weiterbildung“ zu orientieren. *
 1
 
 Das Personalamt erstellt den Weiterbildungsvertrag, in welchem die Verpflichtungszeit, eine allfällige Rückerstattung der Kosten und deren Berechnung zu regeln ist.
@@ -199,21 +200,24 @@ Die Mitarbeiterin oder der Mitarbeiter verpflichtet sich mit dem Weiterbildungsv
 Die Verpflichtungszeit wird wie folgt festgelegt (Beträge in Fr.):
 1
 
+Gesamtanteil des Arbeitgebers
+Verpflichtungszeit
+(Kurskosten, Entlöhnung, Spesenentschädigung)
+bis 5 000.– *
+keine
+über 5 000.– bis 12 500.– *
+12 Monate *
+
 4
 
 141.115
 Gesamtanteil des Arbeitgebers
-(Kurskosten, Entlöhnung, Spesenentschädigung)
-3 000.–
-über 3 000.– bis 7 000.–
-über 7 000.– bis 11 000.–
-über 11 000.–
-
 Verpflichtungszeit
-keine
-24 Monate
-36 Monate
-48 Monate
+(Kurskosten, Entlöhnung, Spesenentschädigung)
+über 12 500.– bis 20 000.– *
+24 Monate *
+über 20 000.– *
+36 Monate *
 
 Die Verpflichtungszeit beginnt mit dem Abschluss bzw. Ende der Weiterbildung. Massgebend ist das Ausstelldatum des entsprechenden Zertifikats des Weiterbildungsinstituts. Die Mitarbeiterin oder der Mitarbeiter hat
 das Zertifikat unaufgefordert dem Vorgesetzten und dem Personalamt zuzustellen. Bei nicht bestandener Prüfung ist eine entsprechende Bestätigung einzureichen.
@@ -239,7 +243,7 @@ Art. 12
 
 b. Berechnung des Rückerstattungsbetrags
 
-Der Rückerstattungsbetrag wird wie folgt berechnet3):
+Der Rückerstattungsbetrag wird wie folgt berechnet: *
 
 Position
 Kursgeld (Anteil Arbeitgeber)
@@ -250,7 +254,6 @@ Abzug des verpflichtungsfreien Betrags
 Verpflichtungsbetrag
 Abzug für absolvierte Verpflichtungszeit
 Rückerstattungsbetrag
-3)
 
 Betrag
 Fr. ......
@@ -258,19 +261,18 @@ Fr. ......
 + Fr. ......
 
 = Fr. ......
-– Fr. 3 000.–
+– Fr. 5 000.– *
 = Fr. ......
 – Fr. ......
 = Fr. ......
 
-Die Tabelle weicht aus technischen Gründen formal von der in OGS 2009, 9 publi zierten Aufstellung ab
-5
-
-141.115
 Die Entlöhnung wird je Stunde mit 1/2184 des Jahreslohnes ohne
 Sozial- und andere Zulagen berechnet.
 2
 
+5
+
+141.115
 Art. 13
 
 Austritt während der Weiterbildung
@@ -318,27 +320,35 @@ oder endgültige Aufgabe der Erwerbstätigkeit kann die Departementsvorsteherin 
 ganz oder teilweise verzichten.
 1
 
-6
-
-141.115
 5. Schlussbestimmungen
 Art. 16
 
 Aufhebung bisherigen Rechts
 
-Die Vollzugsrichtlinie Weiterbildung vom April 2003 4) des Finanzdepartements wird aufgehoben.
+Die Vollzugsrichtlinie Weiterbildung vom April 2003 3) des Finanzdepartements wird aufgehoben.
 1
 
+3)
+
+6
+
+Nicht veröffentlicht
+
+141.115
 Art. 17
 1
-
-4)
 
 Inkrafttreten
 
 Diese Ausführungsbestimmungen treten am 1. März 2009 in Kraft.
 
-Nicht veröffentlicht
+Informationen zum Erlass
+Ursprüngliche Fundstelle: OGS 2009, 9
+Geändert durch:
+- Nachtrag vom 11. August 2015, in Kraft seit 1. Januar 2016 (OGS 2015,
+42),
+- Nachtrag vom 30. Mai 2023, in Kraft seit 1. Juli 2023 (OGS 2023, 15)
+
 7
 
 141.115
@@ -356,20 +366,164 @@ Fundstelle
 
 27.01.2009
 11.08.2015
+30.05.2023
+30.05.2023
+30.05.2023
+30.05.2023
+30.05.2023
+30.05.2023
 
 01.03.2009
 01.01.2016
-
-Erlass
-Art. 3a
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
 
 Erstfassung
 eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+umbenannt
 
 OGS 2009, 9
 OGS 2015, 42
+OGS 2023, 15
+OGS 2023, 15
+OGS 2023, 15
+OGS 2023, 15
+OGS 2023, 15
+OGS 2023, 15
+
+30.05.2023
+
+01.07.2023
+
+umbenannt
+
+OGS 2023, 15
+
+30.05.2023
+
+01.07.2023
+
+geändert
+
+OGS 2023, 15
+
+30.05.2023
+
+01.07.2023
+
+umbenannt
+
+OGS 2023, 15
+
+30.05.2023
+
+01.07.2023
+
+geändert
+
+OGS 2023, 15
+
+30.05.2023
+
+01.07.2023
+
+umbenannt
+
+OGS 2023, 15
+
+30.05.2023
+
+01.07.2023
+
+geändert
+
+OGS 2023, 15
+
+30.05.2023
+
+01.07.2023
+
+Erlass
+Art. 3a
+Art. 2 Abs. 1
+Art. 3a Abs. 2
+Art. 5 Abs. 1
+Art. 6 Abs. 3
+Art. 9 Abs. 1
+Art. 10 Abs. 1,
+Tabelle, "bis
+5 000.–"
+Art. 10 Abs. 1,
+Tabelle, "über
+5 000.– bis
+12 500.–"
+Art. 10 Abs. 1,
+Tabelle, "über
+5 000.– bis
+12 500.–" /
+"Verpflichtungszeit"
+Art. 10 Abs. 1,
+Tabelle, "über
+12 500.– bis
+20 000.–"
+Art. 10 Abs. 1,
+Tabelle, "über
+12 500.– bis
+20 000.–" /
+"Verpflichtungszeit"
+Art. 10 Abs. 1,
+Tabelle, "über
+20 000.–"
+Art. 10 Abs. 1,
+Tabelle, "über
+20 000.–" /
+"Verpflichtungszeit"
+Art. 12 Abs. 1
+
+geändert
+
+OGS 2023, 15
 
 8
+
+141.115
+Beschluss
+
+Inkrafttreten
+
+Element
+
+30.05.2023
+
+01.07.2023
+
+30.05.2023
+
+01.07.2023
+
+Art. 12 Abs. 1, geändert
+Tabelle, "Abzug
+des verpflichtungsfreien Betrags" / "Betrag"
+Anhang 1
+Inhalt geändert
+
+Änderung
+
+Fundstelle
+OGS 2023, 15
+
+OGS 2023, 15
+
+9
 
 141.115
 
@@ -385,43 +539,195 @@ Inkrafttreten
 Fundstelle
 
 Erlass
+Art. 2 Abs. 1
 Art. 3a
+Art. 3a Abs. 2
+Art. 5 Abs. 1
+Art. 6 Abs. 3
+Art. 9 Abs. 1
+Art. 10 Abs. 1,
+Tabelle, "bis
+5 000.–"
+Art. 10 Abs. 1,
+Tabelle, "über
+5 000.– bis
+12 500.–"
+Art. 10 Abs. 1,
+Tabelle, "über
+5 000.– bis
+12 500.–" /
+"Verpflichtungszeit"
+Art. 10 Abs. 1,
+Tabelle, "über
+12 500.– bis
+20 000.–"
+Art. 10 Abs. 1,
+Tabelle, "über
+12 500.– bis
+20 000.–" /
+"Verpflichtungszeit"
+Art. 10 Abs. 1,
+Tabelle, "über
+20 000.–"
+Art. 10 Abs. 1,
+Tabelle, "über
+20 000.–" /
+"Verpflichtungszeit"
+Art. 12 Abs. 1
 
 27.01.2009
+30.05.2023
 11.08.2015
+30.05.2023
+30.05.2023
+30.05.2023
+30.05.2023
+30.05.2023
 
 01.03.2009
+01.07.2023
 01.01.2016
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
+01.07.2023
 
 Erstfassung
+geändert
 eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+umbenannt
 
 OGS 2009, 9
+OGS 2023, 15
 OGS 2015, 42
+OGS 2023, 15
+OGS 2023, 15
+OGS 2023, 15
+OGS 2023, 15
+OGS 2023, 15
 
-9
+30.05.2023
+
+01.07.2023
+
+umbenannt
+
+OGS 2023, 15
+
+30.05.2023
+
+01.07.2023
+
+geändert
+
+OGS 2023, 15
+
+30.05.2023
+
+01.07.2023
+
+umbenannt
+
+OGS 2023, 15
+
+30.05.2023
+
+01.07.2023
+
+geändert
+
+OGS 2023, 15
+
+30.05.2023
+
+01.07.2023
+
+umbenannt
+
+OGS 2023, 15
+
+30.05.2023
+
+01.07.2023
+
+geändert
+
+OGS 2023, 15
+
+30.05.2023
+
+01.07.2023
+
+geändert
+
+OGS 2023, 15
+
+10
 
 141.115
-Anhang – Tabelle zu Art. 7 Abs. 1
+Element
 
+Beschluss
+
+Art. 12 Abs. 1, 30.05.2023
+Tabelle, "Abzug
+des verpflichtungsfreien Betrags" / "Betrag"
+Anhang 1
+30.05.2023
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+01.07.2023
+
+geändert
+
+OGS 2023, 15
+
+01.07.2023
+
+Inhalt geändert
+
+OGS 2023, 15
+
+11
+
+141.115
+Anhang – Tabelle zu Art. 7 Abs. 11
 Grad
 
 Definition
 
 Kriterienkatalog zur Findung des
 Interessegrades
-
-Arbeitgeberanteil an
-Gesamtkosten
-
 Interessenlage des
 Arbeitgebers
 
 Interessenlage auf
 Seite Mitarbeiter/-in
 
- Kompetenzerweiterung angezeigt
- direkter Arbeitsplatzbezug
+Arbeitgeberanteil an
+Gesamtkosten
+
+I
+
+Weiterbildung aus Kompetenzentwicklung
+betrieblichen
+zwingend
+Gründen zwingend  direkter Arbeits(Amtsleitung/
+platzbezug
+zuständige
+Behörde verlangt
+den Besuch der
+Weiterbildung)
 
  Mitarbeiter/-in hat
 praktisch keinen
@@ -433,36 +739,32 @@ Bereich
 
 100 %
 
-I
-
-Weiterbildung aus
-betrieblichen
-Gründen angezeigt (Amtsleitung/zuständige
-Behörde verlangt
-den Besuch der
-Weiterbildung)
-
 II
 
- KompetenzerweiWeiterbildung im
-terung notwendig/
+Weiterbildung im
+Kompetenzentwicklung
 überwiegenden
-wertvoll
-Interesse des Arbeitgebers (aus
- Arbeitsplatzbezug
-betrieblichen Über- (aktuell oder auflegungen und/oder
-grund einer Laufauf Antrag Mitbahnplanung) hoch
+notwendig
+Interesse des Ar Arbeitsplatzbezug
+beitgebers (aus
+(aktuell oder aufgrund
+betrieblichen Übereiner Lauflegungen und/oder
+bahnplanung) hoch
+auf Antrag Mit
+wirkt sich direkt auf
 arbeiter/-in)
- wirkt sich direkt auf
-Einsatzmöglichkeiten, Leistung
-und/oder Verhalten
-am Arbeitsplatz aus
+Einsatzmöglichkeiten,
+Leistung und/oder
+Verhalten am
+Arbeitsplatz aus
 
- Mitarbeiter/-in kann
+ Mitarbeiter/-in
+kann
 mitentscheiden
  evtl. Zusatzqualifizierung für neue
-Aufgaben: Es kann
-eine Erhöhung des
+Aufgaben: Es
+kann eine
+Erhöhung des
 „Marktwertes“ aus
 der Weiterbildung
 resultieren
@@ -471,78 +773,104 @@ resultieren
 
 III
 
- KompetenzerweiteWeiterbildung im
-rung wertvoll/
+Weiterbildung im
+Kompetenzentwicklung
 beidseitigen
-wünschbar
+wertvoll
 Interesse (in der
-Regel auf Antrag
  Arbeitsplatzbezug
-Mitarbeiter/-in, evtl. mittel
-aus betrieblichen
+Regel auf Antrag
+mittel
+Mitarbeiter/-in, evtl.
  wirkt sich zu einem
-Überlegungen)
-guten Teil auf vorgesehene Einsatzmöglichkeiten,
+aus betrieblichen
+guten Teil auf vorÜberlegungen)
+gesehene Einsatzmöglichkeiten,
 Leistung und/oder
 Verhalten am
 Arbeitsplatz aus
 
  Mitarbeiter/-in hat
-Entscheidungsspielraum betreffend
-Wahl der Weiterbildung, Inhalt,
-Zeitpunkt und Form
+Entscheidungsspielraum betreffend Wahl der
+Weiterbildung,
+Inhalt, Zeitpunkt
+und Form
  evtl. Zusatzqualifizierung für neue
-Aufgaben: Es kann
-eine Erhöhung des
-„Marktwertes“ resultieren
+Aufgaben: Es
+kann eine
+Erhöhung des
+„Marktwertes“
+resultieren
 
 50 %
 
+1
+
+Fassung des Anhangs gemäss Nachtrag vom 30. Mai 2023 (OGS 2023, 15)
+
 141.115
+
+Grad
+
+Definition
+
+Kriterienkatalog zur Findung des
+Interessegrades
+Interessenlage des
+Arbeitgebers
+
+2
+
+Interessenlage auf
+Seite Mitarbeiter/-in
+
+Arbeitgeberanteil an
+Gesamtkosten
 
 IV
 
 Weiterbildung im
- Kompetenzerweiüberwiegenden
-terung kann auch
+Kompetenzentwicklung  Entscheidung, ob
+überwiegenden
+kann auch ohne
+Weiterbildung
 Interesse der oder
-ohne Weiterbildes Mitarbeitenden dungsmassnahme
-erwartet werden
+Weiterbilbesucht wird, liegt
+des Mitarbeitenden dungsmassnahme
+bei Mitarbeiter/-in
 (in der Regel auf
-oder
-Antrag Mitarbeiter/-in)
- Kompetenzerweiterung nutzbar, aber
-nicht notwendig
- Arbeitsplatzbezug
-zum Teil gegeben
- wirkt sich indirekt
-oder teilweise auf
+erwartet werden oder
+ evtl. könnte
+Antrag Mitarbeiter/ Kompetenzentwicklung
+Zusatz-in)
+wünschbar/nutzbar,
+qualifizierung und
+aber nicht notwendig
+Erhöhung des
+„Marktwertes“ auf Arbeitsplatzbezug zum
+grund der WeiterTeil gegeben
+bildung im Mittel wirkt sich indirekt oder
+punkt stehen
+teilweise auf
 vorgesehene Einsatzmöglichkeiten,
 Leistung und/oder
 Verhalten am
 Arbeitsplatz aus
-
- Entscheidung, ob
-Weiterbildung
-besucht wird, liegt
-bei Mitarbeiter/-in
- evtl. könnte Zusatzqualifizierung und
-Erhöhung des
-„Marktwertes“ aufgrund der Weiterbildung im Mittelpunkt stehen
 
 25 %
 
 V
 
 Weiterbildung im
- Kompetenzerweiteausschliesslichen
-rung kann auch
+Kompetenzentwicklung
+ausschliesslichen
+kann auch ohne
 Interesse der oder
-ohne Weiterbildes Mitarbeitenden dungsmassnahme
-erwartet werden
-(auf Antrag Mitoder
+Weiterbildes Mitarbeitenden dungsmassnahme
+(auf Antrag Miterwartet werden oder
 arbeiter/-in)
- Kompetenzerweiterung kaum nutzbar
+Kompetenzentwicklung
+kaum nutzbar
  geringer oder kein
 Arbeitsplatzbezug
  wirkt sich kaum auf
@@ -551,14 +879,14 @@ Leistung und/oder
 Verhalten am
 Arbeitsplatz aus
 
+0%
+
  Entscheidung, ob
 Weiterbildung
 besucht wird, liegt
 bei Mitarbeiter/-in
- evtl. Zusatzqualifizierung und Erhöhung des „Marktwertes“ für die Wahl
-der Weiterbildung
+ evtl. Zusatzqualifizierung und Erhöhung des
+„Marktwertes“ für
+die Wahl der
+Weiterbildung
 ausschlaggebend
-
-0%
-
-2
