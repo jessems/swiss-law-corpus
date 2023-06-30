@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "801.110"
 title: "Raumplanungsverordnung für den Kanton Graubünden"
 lang: "it"
-version: "2019-04-01"
-source: "https://www.lexfind.ch/tolv/42208/it"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/230777/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7977"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Ordinanza sulla pianificazione territoriale del Cantone dei
 Grigioni (OPTC)
-del 24 maggio 2005 (stato 1 aprile 2019)
+del 24 maggio 2005 (stato 1 luglio 2023)
 
 emanata dal Governo il 24 maggio 2005
 visti l'art. 45 cpv. 1 della Costituzione cantonale1) e l'art. 105 della legge sulla pianificazione territoriale2) del Cantone dei Grigioni
@@ -95,9 +95,7 @@ gli uffici, le regioni e i comuni coinvolti, nonché con altre cerchie interessa
 2
 
 801.110
-2
-
-Il Servizio espone pubblicamente la bozza di piano direttore cantonale per 30 gior ni in internet e presso il Cantone, e rende nota l'esposizione nel Foglio ufficiale cantonale. In caso di importanti progetti di piano direttore il periodo d'esposizione viene
+Il Servizio espone pubblicamente la bozza di piano direttore cantonale per 30 gior ni in internet e presso il Cantone, e rende nota l'esposizione nel Foglio ufficiale can tonale. In caso di importanti progetti di piano direttore il periodo d'esposizione viene
 adeguatamente prolungato. *
 3
 Durante l'esposizione pubblica chiunque può presentare proposte e sollevare obiezioni. Queste vengono esaminate. Il risultato viene reso noto in forma appropriata ai
@@ -107,6 +105,8 @@ In caso di aggiornamenti si può rinunciare all'esecuzione di una procedura di p
 5
 Qualora per una pianificazione o un progetto di costruzione sia necessaria una mo difica del piano direttore, le esposizioni pubbliche necessarie vanno possibilmente
 coordinate.
+2
+
 Art. 8
 Procedure dinanzi ad autorità federali, gestione
 1
@@ -139,11 +139,10 @@ Servizio durante l'esposizione.
 3
 
 801.110
-5
-
 Una volta conclusa la procedura d'esposizione il Governo decide in merito all'emanazione dei piani. Per il coordinamento con eventuali autorizzazioni supplementari
 fanno stato per analogia le disposizioni inerenti l'approvazione dell'ordinamento
 base comunale.
+5
 
 3. Pianificazione regionale
 Art. 10
@@ -179,19 +178,19 @@ utilizzazioni.
 4
 
 801.110
-2
-
 Qualora per l'approvazione di un progetto siano necessarie autorizzazioni supplementari, il Servizio si esprime nel rapporto d'esame preliminare in merito alla possibilità di poterle autorizzare, sulla base delle prese di posizione delle autorità specializzate competenti.
 3
 In caso di revisioni parziali che non richiedono una consultazione interna
 all'Amministrazione, il Servizio conclude la procedura d'esame preliminare entro
 due mesi, per altre revisioni parziali e le revisioni totali entro sei mesi.
+2
+
 Art. 13
 Esposizione di partecipazione
 1
 Una volta conclusa la procedura d'esame preliminare la Sovrastanza comunale
 espone pubblicamente la bozza di nuove prescrizioni e i nuovi piani, unitamente al
-rapporto di pianificazione, a un eventuale RIA e a eventuali domande per autorizzazioni supplementari, per 30 giorni nel comune e rende nota l'esposizione nell'organo
+rapporto di pianificazione, a un eventuale RIA e a eventuali domande per autorizza zioni supplementari, per 30 giorni nel comune e rende nota l'esposizione nell'organo
 di pubblicazione ufficiale del comune e nel Foglio ufficiale cantonale.
 2
 Durante l'esposizione pubblica chiunque può presentare proposte e sollevare obiezioni alla Sovrastanza comunale. Essa esamina le istanze e prende posizione in merito nei confronti dei partecipanti. Il risultato della procedura di partecipazione viene
@@ -262,7 +261,7 @@ Agli interessati viene data l'opportunità di partecipare.
 La Sovrastanza comunale stabilisce i requisiti per la configurazione delle singole
 parti del piano di quartiere e provvede affinché nella pianificazione si tenga conto
 degli interessi pubblici. Prima dell'esposizione pubblica essa sottopone le bozze per i
-piani di quartiere all'Ufficio del registro fondiario, affinché esso proceda ad un esame formale.
+piani di quartiere all'Ufficio del registro fondiario, affinché esso proceda ad un esa me formale.
 
 6
 
@@ -274,9 +273,9 @@ La Sovrastanza comunale espone pubblicamente la bozza per il piano di quartiere
 per 30 giorni nel comune. Se la pianificazione richiede un esame dell'impatto
 sull'ambiente (EIA), viene al contempo esposto pubblicamente anche il RIA. *
 2
-L'esposizione del piano di quartiere viene resa nota nell'organo di pubblicazione ufficiale del comune. In caso di procedure con EIA, l'esposizione pubblica va resa nota
-contemporaneamente anche nel Foglio ufficiale cantonale. Gli interessati vengono
-informati per iscritto prima dell'esposizione del piano di quartiere.
+L'esposizione del piano di quartiere viene resa nota nell'organo di pubblicazione
+ufficiale del comune. In caso di procedure con EIA, l'esposizione pubblica va resa
+nota contemporaneamente anche nel Foglio ufficiale cantonale. Gli interessati vengono informati per iscritto prima dell'esposizione del piano di quartiere.
 3
 Durante l'esposizione pubblica può essere presentata opposizione scritta e motivata
 alla Sovrastanza comunale. Per la legittimazione all'opposizione fanno stato gli stessi presupposti che fanno stato per il ricorso di pianificazione territoriale al Governo.
@@ -314,8 +313,6 @@ La bozza di ripartizione dei costi va trasmessa agli interessati dal piano di qu
 7
 
 801.110
-4
-
 Contro la bozza di ripartizione dei costi può essere presentata opposizione scritta e
 motivata alla Sovrastanza comunale entro 30 giorni dalla comunicazione. Qualora la
 ripartizione dei costi venga modificata in seguito a opposizioni, agli interessati deve
@@ -326,11 +323,13 @@ ripartizione dei costi e notifica la decisione agli interessati. Al contempo ven
 fatturate le quote parti alle spese.
 6
 Per la scadenza, l'incasso e la dilazione di quote parti alle spese fanno stato le di sposizioni inerenti la procedura contributiva.
+4
+
 Art. 21
 Abrogazione o modifica di piani di quartiere
 1
 Qualora dal momento dell'emanazione le condizioni siano notevolmente cambiate,
-i piani di quartiere vengono verificati e, se necessario, adeguati d'ufficio o su richiesta degli interessati dal piano di quartiere. Un adeguamento va effettuato in partico lare quando un piano di quartiere non ancora attuato non corrisponde più alle prescrizioni modificate dell'ordinamento base.
+i piani di quartiere vengono verificati e, se necessario, adeguati d'ufficio o su richiesta degli interessati dal piano di quartiere. Un adeguamento va effettuato in particolare quando un piano di quartiere non ancora attuato non corrisponde più alle prescrizioni modificate dell'ordinamento base.
 2
 Per l'abrogazione o la modifica di piani di quartiere fanno stato per analogia le di sposizioni inerenti la procedura del piano di quartiere.
 
@@ -360,13 +359,13 @@ facoltà di presentare opposizione entro 30 giorni. *
 8
 
 801.110
-3
-
 Una volta conclusa la procedura d'esposizione, la Sovrastanza comunale emana il
 decreto d'avvio di procedura e lo notifica agli interessati e ad eventuali opponenti.
 Nel corso dell'ulteriore procedura non possono più essere sollevate obiezioni contro
 la procedura contributiva in sé, il comprensorio contributivo e la quota parte
 dell'interessenza pubblica e privata.
+3
+
 Art. 24
 
 Ripartizione dei costi
@@ -501,11 +500,11 @@ la ripartizione dei costi della ricomposizione particellare (chiave di riparto).
 11
 
 801.110
-2
-
-Dopo la verifica dei piani e degli inventari da parte dell'Ufficio del registro fondiario e dopo un'eventuale epurazione, l'autorità competente espone pubblicamente le
+Dopo la verifica dei piani e degli inventari da parte dell'Ufficio del registro fondia rio e dopo un'eventuale epurazione, l'autorità competente espone pubblicamente le
 bozze per 30 giorni nel comune e pubblica l'esposizione nell'organo di pubblicazione
 ufficiale del comune. Gli interessati vengono informati per iscritto prima dell'esposizione. *
+2
+
 Art. 33
 2. Opposizione, decisione
 1
@@ -549,15 +548,14 @@ possibilità di prendere visione giustificativi.
 12
 
 801.110
-3
-
 Contro la bozza di ripartizione dei costi gli interessati possono presentare opposizione scritta e motivata all'autorità competente entro 30 giorni dalla comunicazione.
 Qualora la ripartizione dei costi venga modificata in seguito a opposizioni, agli interessati deve essere data facoltà di presentare nuovamente opposizione entro 30 giorni. *
 4
 Una volta conclusa la procedura di opposizione, l'autorità competente decide in
-merito alla ripartizione dei costi, notificando la decisione agli interessati. Al contem po vengono fatturate le quote parti alle spese.
+merito alla ripartizione dei costi, notificando la decisione agli interessati. Al contempo vengono fatturate le quote parti alle spese.
 5
 Per la scadenza, l'incasso e la dilazione di quote parti alle spese fanno stato le di sposizioni inerenti la procedura contributiva.
+3
 
 4.5. DISPOSIZIONI ESECUTIVE DELLA LEGISLAZIONE
 FEDERALE SULLE ABITAZIONI SECONDARIE *
@@ -597,8 +595,6 @@ protetti sono sottoposti alla consulenza in materia di strutturazione.
 13
 
 801.110
-2
-
 Gli intenti edilizi devono essere resi noti all'autorità competente per il rilascio della
 licenza edilizia prima dell'elaborazione dei piani di progetto. Insieme al committente
 e alla consulenza in materia di strutturazione, questa stabilisce le disposizioni di pro tezione e di conservazione tenendo conto degli obiettivi di conservazione nonché
@@ -606,6 +602,8 @@ dell'inventario degli edifici.
 3
 Prima di concedere la licenza edilizia, l'autorità competente per il rilascio della li cenza edilizia presenta i piani di progetto al Servizio monumenti dei Grigioni per
 una presa di posizione finale.
+2
+
 Art. 35e *
 
 …
@@ -615,7 +613,7 @@ Art. 35f *
 Diritto di compera del comune
 1
 Se un comune intende esercitare il diritto di compera, esso emana una corrispon dente decisione nei confronti del proprietario fondiario e all'interno di quest'ultima
-rende noti i diritti rivendicati e il prezzo d'acquisto offerto. Gli interessati devono essere sentiti preventivamente.
+rende noti i diritti rivendicati e il prezzo d'acquisto offerto. Gli interessati devono es sere sentiti preventivamente.
 2
 Qualora le parti non trovino un accordo sul prezzo d'acquisto, ognuna delle parti
 può richiedere lo svolgimento di una procedura di stima alla Commissione d'espropriazione competente.
@@ -689,8 +687,6 @@ esigibilità è un'alienazione la fatturazione avviene con notifica separata ent
 15
 
 801.110
-2
-
 Il termine di pagamento ammonta a 60 giorni dalla fatturazione o dal passaggio in
 giudicato di una decisione di fatturazione. In caso di pagamenti ritardati sono dovuti
 interessi di mora pari agli interessi di mora cantonali in vigore.
@@ -703,6 +699,8 @@ dalla ricezione della fattura.
 La Sovrastanza comunale versa la quota del Cantone dei proventi da tasse entro
 30 giorni dalla fatturazione da parte del Servizio. Ciò vale anche se ha dilazionato la
 tassa.
+2
+
 Art. 35n *
 4. Finanziamento speciale compensazione del plusvalore
 1
@@ -791,14 +789,14 @@ camera apprendisti e dipendenti: 20 m² SUL ciascuna
 17
 
 801.110
-3
-
 In casi particolari si può divergere dalle misure massime dell'abitazione del capoazienda e dell'alloggio per anziani, purché la somma delle misure massime non venga
 superata. In caso di case d'abitazione esistenti, autorizzate prima dell'entrata in vigore della presente ordinanza, si può divergere in misura limitata dalla somma delle
 misure massime, qualora ciò sia indispensabile per un uso abitativo adeguato ai tempi o necessario per la conservazione di sostanza edilizia di pregio.
 4
 Alloggi per anziani possono essere utilizzati temporaneamente a scopi abitativi non
 agricoli, nel periodo in cui essi non vengono utilizzati.
+3
+
 Art. 39
 Spazio abitativo temporaneo
 1
@@ -812,6 +810,48 @@ capanna d'alpe e dei pastori: SUL sec. necessità
 2
 Locali nelle stalle sono autorizzati fino ad una misura massima di 15 m² se sono
 soddisfatti i presupposti. Essi vanno eliminati qualora siano venuti meno i presupposti per l'autorizzazione.
+
+5.3. EDIFICI E IMPIANTI NELLA ZONA DI PERICOLO 1 *
+Art. 39a *
+Rinnovo di edifici e impianti esistenti
+1
+Sono considerati quale rinnovo di edifici e impianti destinati a ospitare persone e
+animali segnatamente la manutenzione, il risanamento e la modernizzazione. Fatti
+salvi i seguenti capoversi, nella zona di pericolo 1 gli ampliamenti di tali edifici e
+impianti non sono ammessi.
+2
+In via eccezionale, nel quadro di un rinnovo l'ampliamento di edifici e impianti che
+vengono utilizzati da un esercizio stagionale agricolo oppure artigianale è ammesso
+all'interno del volume esistente dell'edificio se:
+a)
+l'ampliamento è necessario per soddisfare i requisiti attuali in materia di igiene, segnatamente per quanto riguarda cucina, magazzino e impianti sanitari; e
+b)
+ciò non comporta un'intensificazione dell'utilizzazione.
+3
+In via eccezionale, nel quadro di un rinnovo l'ampliamento di edifici e impianti che
+vengono utilizzati da un esercizio stagionale agricolo oppure artigianale è ammesso
+al di fuori del volume esistente dell'edificio se:
+a)
+l'ampliamento è necessario per soddisfare i requisiti attuali in materia di igiene, segnatamente per quanto riguarda cucina, magazzino e impianti sanitari;
+b)
+ciò non comporta un'intensificazione dell'utilizzazione;
+c)
+non esistono alternative a un ampliamento al di fuori del volume esistente
+dell'edificio;
+d)
+complessivamente ciò comporta un miglioramento della situazione di protezione;
+18
+
+801.110
+e)
+
+l'utilizzazione è limitata a una determinata stagione al di fuori del periodo di
+pericolo; e
+f)
+il comune garantisce l'utilizzazione limitata conformemente alla lettera e tramite misure nel quadro di un concetto.
+4
+Nella domanda di costruzione occorre dimostrare che i presupposti conformemente
+al capoverso 2 o al capoverso 3 sono soddisfatti.
 
 6. Diritto edilizio formale
 6.1. PROGETTI DI COSTRUZIONE NON SOTTPOSTI
@@ -836,12 +876,7 @@ utilizzazione, escluso al di fuori delle zone edificabili;
 ricopertura dei tetti con materiale di copertura identico o simile;
 5.
 edifici con un volume fino a 5 m³ (piccoli fabbricati), nonché tettoie per biciclette con una superficie di base fino a 4,0 m²;
-
-18
-
-801.110
 6.
-
 edifici e impianti che non vengono eretti o installati per più di sei mesi
 all'anno, quali
 a)
@@ -864,7 +899,11 @@ pubblicità non luminose con una superficie fino a 5 m2 applicate ad infrastrutt
 7.
 iglu, tipi e simili per pernottamenti in aree sciistiche durante la stagione invernale oppure in fattorie da maggio ad ottobre, qualora non vengano installati
 impianti sanitari fissi;
+19
+
+801.110
 8.
+
 impianti per la strutturazione del giardino quali sentieri, posti in giardino, tende parasole, scale, focolari da giardino, biotopi, trogoli per piante, opere
 d'arte, aste, escluso al di fuori delle zone edificabili;
 9.
@@ -894,13 +933,7 @@ cubatura modificata di 100 m³;
 18. recinzioni fino ad un'altezza di 1,0 m, nonché muri di sostegno e di controriva
 fino ad un’altezza di 1,0 m, escluso al di fuori delle zone edificabili;
 19. steccati mobili durante il pascolo;
-
-19
-
-801.110
-20.
-
-tettoie senza fondamenta e simili fino ad una superficie di base massima di
+20. tettoie senza fondamenta e simili fino ad una superficie di base massima di
 25 m² per animali da reddito, tunnel di plastica senza fondamenta e sale da
 mungitura, nonché simili impianti agricoli e orticoli come piccole bancarelle
 per la vendita di prodotti;
@@ -910,7 +943,10 @@ alloggi di operai e impianti mobili di betonaggio.
 2
 L'esenzione dall'obbligo della licenza edilizia non vale per progetti di costruzione
 previsti in zone di pericolo destinati ad ospitare persone e animali, nonché in generale per progetti di costruzione che potrebbero minacciare corsi d'acqua, zone di protezione delle acque e biotopi palustri. *
-3
+
+20
+
+801.110
 L'esenzione dall'obbligo della licenza edilizia non esonera dall'osservanza delle
 prescrizioni di diritto materiale e dalla richiesta di altre autorizzazioni. Qualora vi
 fossero indizi che con un progetto di costruzione che non necessita di una licenza
@@ -922,6 +958,8 @@ Edifici e impianti ai sensi del capoverso 1 numeri 6, 7, 19, 21 e 22 devono esse
 eliminati dopo la scadenza della durata ammessa, quelli ai sensi del numero 14 dopo
 l'uso. La superficie utilizzata deve essere riportata allo stato originario. Le parti di
 edifici o di impianti eliminate devono essere smaltite o conservate in un posto auto rizzato.
+3
+
 Art. 40a *
 Obbligo di annuncio
 1
@@ -943,11 +981,7 @@ Gli impianti solari installati sui tetti sono soggetti all'obbligo di annuncio c
 L'autorità edilizia comunale decide in base al diritto federale se un impianto solare
 installato su un tetto sia sufficientemente adattato e quindi esentato dall'obbligo della
 licenza.
-20
-
-801.110
 3
-
 In caso di zone dove l'aspetto estetico è meno importante come zone artigianali e
 industriali i comuni possono stabilire all'interno dell'ordinamento base che anche impianti solari non sufficientemente adattati siano esentati dall'obbligo della licenza.
 4
@@ -957,7 +991,9 @@ all'obbligo di licenza edilizia.
 5
 Sotto il profilo materiale l'ammissibilità di impianti solari installati su tetti viene
 determinata in base al diritto federale nonché in base alle prescrizioni di strutturazione dei comuni se queste ultime non limitano in misura sproporzionata lo sfruttamen to dell'energia solare.
+21
 
+801.110
 6.2. PROCEDURA PER IL RILASCIO DELLA LICENZA
 EDILIZIA
 6.2.1. Procedura ordinaria per il rilascio della licenza edilizia
@@ -982,12 +1018,7 @@ I comuni stabiliscono, in osservanza del diritto superiore, quali documenti e pr
 devono essere allegati alla domanda di costruzione. Per quanto riguarda progetti di
 costruzione di grande portata e in particolare riguardo a quelli previsti in ubicazioni
 di particolare importanza per la caratteristica del sito e del paesaggio può essere richiesto un modello o una visualizzazione equivalente.
-
-21
-
-801.110
 3
-
 Alle domande di costruzione per progetti di costruzione in zone di pericolo e in
 zone di pericolo gialle deve essere allegata una decisione dell'Assicurazione fabbricati del Cantone dei Grigioni relativa all'esame preliminare. La zona di pericolo gial la rappresenta una zona di sensibilizzazione. *
 4
@@ -1001,10 +1032,15 @@ Contemporaneamente all'inoltro della domanda di costruzione per progetti di cost
 e scarpate di oltre 0,8 m di altezza devono pure essere indicati mediante modine.
 2
 L'altezza del pianterreno va marcata sulle modine. Le pietre di confine devono essere dissotterrate.
-3
+
+22
+
+801.110
 Le modine possono essere tolte prima del passaggio in giudicato dell'evasione della
 domanda di costruzione solo con il consenso dell'autorità edilizia comunale. In ogni
 caso esse devono essere lasciate sul posto per tutta la durata dell'esposizione pubblica. Una volta passata in giudicato la decisione edilizia, le modine devono essere allontanate senza indugio.
+3
+
 Art. 44
 Esame provvisorio
 1
@@ -1027,11 +1063,7 @@ L'esposizione della domanda di costruzione viene pubblicata nell'organo di pubbl
 domande con autorizzazioni supplementari che devono essere pubblicate nel Foglio
 ufficiale cantonale, l'esposizione pubblica deve contemporaneamente essere resa
 nota anche nel Foglio ufficiale cantonale.
-22
-
-801.110
 3
-
 La pubblicazione deve contenere indicazioni riguardo al committente, all'ubicazione del progetto di costruzione, alle zone di utilizzazione e agli inventari federali inte ressati secondo la legislazione in materia di protezione della natura e del paesaggio,
 alla durata e al luogo dell'esposizione, nonché alla possibilità d'opposizione.
 4
@@ -1044,13 +1076,18 @@ Decisione edilizia
 Una volta conclusa la procedura d'esposizione, nonché dopo aver richiesto le necessarie prese di posizione ad altre autorità interessate, l'autorità edilizia comunale
 decide in merito alla domanda di costruzione e ad eventuali opposizioni ed emana la
 decisione edilizia.
-2
+
+23
+
+801.110
 Le decisioni edilizie vanno notificate contemporaneamente ai richiedenti e ad eventuali opponenti. Esse devono essere motivate, nel caso in cui vengano respinte opposizioni o domande di costruzione.
 3
 Le decisioni edilizie vanno notificate entro un mese e mezzo dalla chiusura
 dell'esposizione pubblica. Per progetti di costruzione con opposizioni il termine per
 l'evasione è al massimo di tre e per progetti di costruzione con EIA al massimo di
 cinque mesi. *
+2
+
 Art. 47
 
 Decisione EFZ
@@ -1064,16 +1101,12 @@ questo caso l'autorità edilizia comunale competente informa senza indugio il Se
 Art. 48
 2. Audizione, conciliazione, istanza arbitrale
 1
-Dopo aver ricevuto la domanda, il Servizio richiede agli uffici interessati le necessarie prese di posizione fissando un termine per l'evasione. *
+Dopo aver ricevuto la domanda, il Servizio richiede agli uffici interessati le neces sarie prese di posizione fissando un termine per l'evasione. *
 2
 Se il Servizio non è d'accordo con le prese di posizione o sussistono contraddizioni
-tra queste ultime, il Servizio svolge un colloquio di conciliazione con gli uffici inte ressati.
+tra queste ultime, il Servizio svolge un colloquio di conciliazione con gli uffici interessati.
 3
 In caso di mancata conciliazione, il Servizio sottopone il conflitto all'istanza arbitrale, che dà ordine al Servizio su come decidere. L'istanza arbitrale è il Dipartimento.
-
-23
-
-801.110
 Art. 49
 3. Decisione, notifica
 1
@@ -1087,8 +1120,13 @@ termine per l'evasione è al massimo di cinque mesi. *
 Dopo la ricezione, l'autorità edilizia comunale notifica il più presto possibile, al più
 tardi entro due settimane, ai richiedenti e agli opponenti permessi EFZ ed eventuali
 decisioni su opposizione, insieme alla licenza edilizia. *
+24
+
+801.110
 4
+
 Le spese della procedura EFZ vengono fatturate con il permesso EFZ.
+
 Art. 49a *
 4. Rinuncia alla motivazione della decisione
 1
@@ -1117,12 +1155,7 @@ modifiche minori di progetti di costruzione già autorizzati;
 2.
 misure edilizie non visibili dall'esterno, che sono conformi alla zona e che non
 determinano cambiamenti riguardo al volume di traffico o all'utilizzazione.
-
-24
-
-801.110
 2
-
 La procedura semplificata per il rilascio della licenza edilizia viene applicata inoltre a progetti di costruzione che secondo l'articolo 40 sono esentati dall'obbligo della
 licenza edilizia, ma che sono assoggettati alla procedura semplificata per il rilascio
 della licenza edilizia conformemente alla legge edilizia comunale. *
@@ -1135,13 +1168,17 @@ pubblicazione.
 2
 Entro un mese dall'inoltro della domanda i richiedenti ricevono una decisione
 dall'autorità edilizia comunale. In caso di progetti di costruzione che oltre alla licen za edilizia necessitano di un permesso EFZ, la decisione dell'autorità edilizia comunale e la decisione EFZ devono essere notificate entro un mese e mezzo. La decisione EFZ deve essere presa entro due settimane dall'inoltro della domanda al Servizio.
-3
+
+25
+
+801.110
 Progetti di costruzione che necessitano soltanto di una licenza edilizia comunale
 sono considerati autorizzati, se entro un mese dall'inoltro della domanda non viene
 presa una decisione divergente.
 4
 Per il resto fanno stato le disposizioni sulla procedura per il rilascio della licenza
 edilizia.
+3
 
 6.3. COORDINAMENTO
 6.3.1. Coordinamento delle procedure
@@ -1162,12 +1199,7 @@ Art. 53
 Le domande per autorizzazioni supplementari che necessitano di coordinamento
 vanno inoltrate al comune unitamente alla domanda di costruzione, ad un'eventuale
 domanda EFZ, nonché a tutti i documenti necessari per la valutazione. Qualora esistano moduli di domanda, questi vanno utilizzati.
-
-25
-
-801.110
 2
-
 L'autorità edilizia comunale esamina senza indugio la completezza delle domande
 per autorizzazioni supplementari inoltrate. Accerta in particolare se per tutte le autorizzazioni supplementari necessarie esistano le domande provviste dei debiti moduli
 e documenti e se sono avvenute le necessarie chiarificazioni preliminari.
@@ -1179,13 +1211,17 @@ Art. 54
 1
 Domande per autorizzazioni supplementari che necessitano di coordinamento vanno esposte pubblicamente e pubblicate unitamente alla domanda di costruzione e ad
 un'eventuale domanda EFZ. Nella pubblicazione devono essere elencate singolarmente le domande per autorizzazioni supplementari.
-2
+
+26
+
+801.110
 Opposizioni contro domande per autorizzazioni supplementari vanno inoltrate al
 comune durante il periodo dell'esposizione vigente per la domanda di costruzione e
 la domanda EFZ.
 3
 Per il resto fanno stato le prescrizioni sulla procedura per il rilascio della licenza
 edilizia.
+2
 
 6.3.2. Coordinamento delle decisioni
 Art. 55
@@ -1201,10 +1237,6 @@ aver esaminato la coerenza dei contenuti, l'autorità edilizia comunale notifica
 D'intesa con le parti si può prescindere dalla notifica contemporanea, se tutte le autorizzazioni sono perlomeno prospettate e provviste di una riserva a favore delle altre autorizzazioni.
 4
 Se viene rifiutata un'autorizzazione supplementare, l'autorità edilizia comunale respinge anche la domanda di costruzione, qualora quest'ultima non possa venire autorizzata in parte o con disposizioni accessorie.
-
-26
-
-801.110
 Art. 56
 
 Progetti di costruzione al di fuori delle zone edificabili
@@ -1220,6 +1252,10 @@ supplementare ed eventuali opposizioni, fissando un termine per l'evasione.
 3
 Anche nel caso di progetti di costruzione al di fuori delle zone edificabili, il comune richiede direttamente alle autorità competenti in materia le autorizzazioni supple mentari secondo la legislazione in materia di polizia del fuoco e di protezione civile
 e sul lavoro, e autorizzazioni per impianti contenenti liquidi inquinanti secondo la legislazione sulla protezione delle acque.
+
+27
+
+801.110
 Art. 57
 2. Conciliazione, istanza arbitrale
 1
@@ -1242,10 +1278,6 @@ Art. 58
 Quando sono state rilasciate tutte le autorizzazioni supplementari, il Servizio le tra smette unitamente al permesso EFZ all'autorità edilizia comunale che notifica ai ri chiedenti le decisioni insieme alla decisione edilizia.
 2
 D'intesa con le parti si può prescindere dalla notifica contemporanea, se tutte le autorizzazioni sono perlomeno prospettate e provviste di una riserva a favore delle altre autorizzazioni.
-
-27
-
-801.110
 Art. 59
 4. Decisione unica
 1
@@ -1262,6 +1294,9 @@ sono state presentate prese di posizione di organizzazioni ambientaliste o oppos
 Il Servizio comunica la decisione unica all'autorità edilizia comunale, che a sua
 volta la notifica alle parti insieme alla decisione edilizia.
 
+28
+
+801.110
 6.4. CONTROLLO DEI LAVORI
 Art. 60
 Controllo dell'esecuzione dei lavori, collaudo
@@ -1292,13 +1327,8 @@ Condizioni contrarie al diritto edilizio
 
 1
 
-Qualora vi siano segnali che indicano condizioni formalmente o materialmente contrarie al diritto edilizio, su preavviso viene effettuato un controllo successivo dei la vori.
-
-28
-
-801.110
+Qualora vi siano segnali che indicano condizioni formalmente o materialmente contrarie al diritto edilizio, su preavviso viene effettuato un controllo successivo dei lavori.
 2
-
 Se dal controllo dei lavori risultano segnali di una violazione delle norme edilizie,
 l'autorità edilizia comunale sollecita gli interessati ad inoltrare una domanda di costruzione a posteriori.
 3
@@ -1673,6 +1703,8 @@ Decisione
 12.03.2019
 12.03.2019
 12.03.2019
+27.06.2023
+27.06.2023
 
 32
 
@@ -1694,6 +1726,8 @@ Entrata in vigore
 01.04.2019
 01.04.2019
 01.04.2019
+01.07.2023
+01.07.2023
 
 Elemento
 Art. 40 cpv. 2
@@ -1713,6 +1747,8 @@ Art. 50 cpv. 2
 Titolo 7.
 Art. 61a
 Titolo 8.
+Titolo 5.3.
+Art. 39a
 
 Cambiamento
 modifica
@@ -1730,6 +1766,8 @@ modifica titolo
 modifica
 modifica
 modifica
+introduzione
+introduzione
 introduzione
 introduzione
 
@@ -1751,6 +1789,8 @@ Rimando AGS
 2019-002
 2019-002
 2019-002
+2023-021
+2023-021
 
 801.110
 
@@ -1813,10 +1853,10 @@ Art. 35n
 Art. 36
 Art. 37
 Art. 37a
+Titolo 5.3.
+Art. 39a
 Art. 40 cpv. 1
 Art. 40 cpv. 1, 16.
-Art. 40 cpv. 1, 17.
-Art. 40 cpv. 1, 22.
 
 Decisione
 24.05.2005
@@ -1876,8 +1916,8 @@ Decisione
 13.09.2011
 13.09.2011
 13.09.2011
-12.03.2019
-12.03.2019
+27.06.2023
+27.06.2023
 12.03.2019
 12.03.2019
 
@@ -1939,8 +1979,8 @@ Entrata in vigore
 01.10.2011
 01.10.2011
 01.10.2011
-01.04.2019
-01.04.2019
+01.07.2023
+01.07.2023
 01.04.2019
 01.04.2019
 
@@ -2002,8 +2042,8 @@ introduzione
 revisione totale
 revisione totale
 introduzione
-modifica
-modifica
+introduzione
+introduzione
 modifica
 modifica
 
@@ -2061,8 +2101,8 @@ Rimando AGS
 2019-002
 2019-002
 2019-002
-2019-002
-2019-002
+2023-021
+2023-021
 2019-002
 2019-002
 
@@ -2070,6 +2110,8 @@ Rimando AGS
 
 801.110
 Elemento
+Art. 40 cpv. 1, 17.
+Art. 40 cpv. 1, 22.
 Art. 40 cpv. 2
 Art. 40 cpv. 3
 Art. 40a
@@ -2108,8 +2150,12 @@ Decisione
 12.03.2019
 12.03.2019
 12.03.2019
+12.03.2019
+12.03.2019
 
 Entrata in vigore
+01.04.2019
+01.04.2019
 01.04.2019
 01.04.2019
 01.04.2019
@@ -2131,6 +2177,8 @@ Entrata in vigore
 Cambiamento
 modifica
 modifica
+modifica
+modifica
 introduzione
 introduzione
 modifica
@@ -2148,6 +2196,8 @@ introduzione
 introduzione
 
 Rimando AGS
+2019-002
+2019-002
 2019-002
 2019-002
 2019-002
