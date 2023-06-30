@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/108_108_108"
 title: "Legge federale del 20 marzo 1981 sul lavoro a domicilio (LLD)"
 short: "LLD"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/108_108_108/20090101/it/xml/fedlex-data-admin-ch-eli-cc-1983-108_108_108-20090101-it-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/108_108_108/20230701/it/xml/fedlex-data-admin-ch-eli-cc-1983-108_108_108-20230701-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,13 @@ Legge federale <br>sul lavoro a domicilio
 
 (LLD)
 
-del 20 marzo 1981 (Stato 1° gennaio 2009)
+del 20 marzo 1981 (Stato 1° luglio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visti gli articoli 34<sup>ter</sup> e 64<sup>bis</sup> della Costituzione federale[^1]; <br>visto il messaggio del Consiglio federale del 27 febbraio 1980[^2],
+visto l’articolo 110 capoverso 1 lettera a della Costituzione federale[^1];[^2]
+
+visto il messaggio del Consiglio federale del 27 febbraio 1980[^3],
 
 decreta:
 
@@ -92,17 +94,19 @@ Il datore di lavoro deve tenere un elenco dei lavoratori a domicilio che occupa 
 
 I datori di lavoro e i lavoratori a domicilio sono tenuti a fornire alle autorità d’esecuzione e di vigilanza le informazioni necessarie all’esecuzione della legge e a permettere loro l’accesso ai locali. Le autorità d’esecuzione e di vigilanza possono procedere a controlli, prelevare campioni, come pure consultare gli elenchi ed altri documenti, in particolare le condizioni di lavoro, le bollette di accompagnamento, i registri delle forniture e i conteggi.
 
-# Sezione 3: Disposizioni penali[^3]
+# Sezione 3: Disposizioni penali
 
-###### Art. 12 Infrazioni
+###### Art. 12[^4] Infrazioni
 
-<sup>1</sup> Chiunque contravviene ad una prescrizione della presente legge o alle sue disposizioni esecutive oppure a una singola decisione notificatagli con la comminatoria della pena prevista nel presente articolo, è punito con la multa.
+<sup>1</sup> Chiunque intenzionalmente contravviene a una prescrizione della presente legge o alle sue disposizioni esecutive oppure a una singola decisione notificatagli con la comminatoria della pena prevista nel presente articolo, è punito con la multa.
 
-<sup>2</sup> In caso di grave infrazione intenzionale può essere pronunciato l’arresto.
+<sup>2</sup> Nei casi gravi può essere pronunciata la multa fino a 20 000 franchi.
+
+<sup>3</sup> Se l’autore ha agito per negligenza, la pena è della multa fino a 5000 franchi.
 
 ###### Art. 13 Diritto applicabile
 
-Sono applicabili le disposizioni generali del Codice penale svizzero[^4] e l’articolo 6 della legge federale del 22 marzo 1974[^5] sul diritto penale amministrativo.
+Sono applicabili le disposizioni generali del Codice penale svizzero[^5] e l’articolo 6 della legge federale del 22 marzo 1974[^6] sul diritto penale amministrativo.
 
 ###### Art. 14 Procedimento penale
 
@@ -118,37 +122,29 @@ Il procedimento penale spetta ai Cantoni.
 
 <sup>3</sup> Le autorità d’esecuzione tengono il registro dei datori di lavoro e lo verificano almeno una volta all’anno.
 
-<sup>4</sup> Esse presentano annualmente all’Ufficio federale dell’industria, delle arti e mestieri e del lavoro[^6] (detto qui di seguito: «Ufficio federale») un rapporto sull’esecuzione della legge.
+<sup>4</sup> Esse presentano annualmente all’Ufficio federale dell’industria, delle arti e mestieri e del lavoro[^7] (detto qui di seguito: «Ufficio federale») un rapporto sull’esecuzione della legge.
 
-###### Art. 16[^7]
+###### Art. 16[^8]
 
 ###### Art. 17 Alta vigilanza
 
 L’Ufficio federale esercita l’alta vigilanza sull’esecuzione della legge.
 
-###### Art. 18[^8]
+###### Art. 18[^9]
 
-###### Art. 19[^9] Obbligo del segreto
+###### Art. 19[^10] Obbligo del segreto
 
 Le persone incaricate di eseguire la presente legge o di vigilare sull’esecuzione sono tenute al segreto d’ufficio.
 
 # Sezione 5: Disposizioni finali
 
-###### Art. 20[^10] Disposizioni esecutive
+###### Art. 20[^11] Disposizioni esecutive
 
 Il Consiglio federale emana le disposizioni esecutive sentiti i Cantoni e le organizzazioni interessate.
 
 ###### Art. 21 Modificazione e abrogazione
 
-### (Concerne solo il testo tedesco)
-
-### La legge del 13 marzo 1964[^11] sul lavoro è modificata come segue:
-
-Art. 3 lett. f
-
-...
-
-### La legge federale del 12 dicembre 1940[^12] sul lavoro a domicilio è abrogata.
+...[^12]
 
 ###### Art. 22 Prescrizioni riservate
 
@@ -165,16 +161,16 @@ Sono segnatamente riservate:
 
 Data dell’entrata in vigore: 1° aprile 1983[^13]
 
-[^1]: [CS 1 3; RU 1976 2001]. Vedi ora gli art. 41, 45, 59, 63, 110, 123, 147 e 178 della Cost. federale del 18 apr. 1999 (RS 101).
-[^2]: FF 1980 II 270
-[^3]: A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la chiave di conversione dell’art. 333 cpv. 2 - 6 del Codice penale (RS 311.0), nel testo della LF del 13. dic. 2002 (RU 2006 3459).
-[^4]: RS 311.0
-[^5]: RS 313.0
-[^6]: Oggi: «Segreteria di Stato dell’economia (SECO)» (art. 5 dell’O del 14 giu. 1999 sull’organizzazione del Dipartimento federale dell’economia, RS 172.216.1, RU 2000 187 art. 3).
-[^7]: Abrogato dal n. 100 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RS 173.32).
-[^8]: Abrogato dal n. II 3 dell’all. alla LF del 20 mar. 2008 (Riordinamento delle commissioni extraparlamentari), con effetto dal 1° gen. 2009 (RU 2008 5941 5944; FF 2007 6027).
-[^9]: Nuovo testo giusta il n. II 3 dell’all. alla LF del 20 mar. 2008 (Riordinamento delle commissioni extraparlamentari), in vigore dal 1° gen. 2009 (RU 2008 5941 5944; FF 2007 6027).
-[^10]: Nuovo testo giusta il n. II 3 dell’all. alla LF del 20 mar. 2008 (Riordinamento delle commissioni extraparlamentari), in vigore dal 1° gen. 2009 (RU 2008 5941 5944; FF 2007 6027).
-[^11]: RS 822.11. Le modifiche qui appresso sono inserite nella L menzionata.
-[^12]: [CS 8 223; RU 1951 1273 art. 14 cpv. 2, 1971 1461 disp. fin. e trans. tit. X art. 6 n. 4. RS 822.11 art. 68]
+[^1]: RS 101
+[^2]: Nuovo testo giusta il n. I 10 della LF del 17 dic. 2021 che adegua il diritto penale accessorio alla nuova disciplina delle sanzioni, in vigore dal 1° lug. 2023 (RU 2023 254; FF 2018 2345).
+[^3]: FF 1980 II 270
+[^4]: Nuovo testo giusta il n. I 10 della LF del 17 dic. 2021 che adegua il diritto penale accessorio alla nuova disciplina delle sanzioni, in vigore dal 1° lug. 2023 (RU 2023 254; FF 2018 2345).
+[^5]: RS 311.0
+[^6]: RS 313.0
+[^7]: Oggi: «Segreteria di Stato dell’economia (SECO)» (art. 5 dell’O del 14 giu. 1999 sull’organizzazione del Dipartimento federale dell’economia, RS 172.216.1, RU 2000 187 art. 3).
+[^8]: Abrogato dall’all. n. 100 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^9]: Abrogato dall’all. n. II 3 della LF del 20 mar. 2008 (Riordinamento delle commissioni extraparlamentari), con effetto dal 1° gen. 2009 (RU 2008 5941 5944; FF 2007 6027).
+[^10]: Nuovo testo giusta l’all. n. II 3 della LF del 20 mar. 2008 (Riordinamento delle commissioni extraparlamentari), in vigore dal 1° gen. 2009 (RU 2008 5941 5944; FF 2007 6027).
+[^11]: Nuovo testo giusta l’all. n. II 3 della LF del 20 mar. 2008 (Riordinamento delle commissioni extraparlamentari), in vigore dal 1° gen. 2009 (RU 2008 5941 5944; FF 2007 6027).
+[^12]: Le mod. possono essere consultate alla RU 1983 108.
 [^13]: DCF del 20 dic. 1982 (RU 1983 113).
