@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "951.1"
 title: "Gesetz über die Verwaltungsrechtspflege"
 lang: "de"
-version: "2020-06-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/951.1/versions/3218/show_as_json"
+version: "2023-07-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/951.1/versions/3515/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14652"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Verwaltungsrechtspflege
 
 (VRP)
 
-vom 16.05.1965 (Stand 01.06.2020)
+vom 16.05.1965 (Stand 01.07.2023)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -466,12 +466,13 @@ als Gesetz:[^2]
 
 ###### Art. 41<sup>quater</sup>\* 3. als Rekursgericht in besonderen Fällen
 
-<sup>1</sup> Bei der Verwaltungsrekurskommission können mit Rekurs angefochten werden:
+<sup>1</sup> Bei der Verwaltungsrekurskommission können mit Rekurs angefochten werden:\*
 
-- a) erstinstanzliche Verfügungen der Departemente in folgenden Angelegenheiten:
+- a)\* Verfügungen der Departemente in folgenden Angelegenheiten:
   -  Erteilung und Verweigerung von Bewilligungen zur Berufsausübung;
   -  Disziplinarmassnahmen gegen Medizinalpersonen;
-  -  Auskunftserteilung sowie Zugang zu amtlichen Dokumenten nach dem Öffentlichkeitsgesetz vom 18. November 2014[^19];
+  -  …
+- a<sup>bis</sup>)\* Verfügungen der Departemente, der Staatskanzlei und der Leiterin oder des Leiters der Parlamentsdienste betreffend Auskunftserteilung sowie Zugang zu amtlichen Dokumenten nach dem Öffentlichkeitsgesetz vom 18. November 2014[^19];
 - b) Verfügungen und Entscheide, für welche die Regierung, wenn nicht besondere gesetzliche Vorschriften entgegenstehen, durch Verordnung die Möglichkeit des Weiterzugs an die Verwaltungsrekurskommission vorsieht.
 
 ###### Art. 42\* c) Versicherungsgericht
@@ -1214,6 +1215,10 @@ nGS 3, 477
 | Art. 41<sup>ter</sup> | eingefügt | 47–149 | 24.04.2012 | 01.01.2013 |
 | Art. 41<sup>ter</sup> | Artikeltitel geändert | 2017-032 | 31.01.2017 | 01.06.2017 |
 | Art. 41<sup>quater</sup> | eingefügt | 2017-032 | 31.01.2017 | 01.06.2017 |
+| Art. 41<sup>quater</sup>, Abs. 1 | geändert | 2023-037 | 14.06.2022 | 01.07.2023 |
+| Art. 41<sup>quater</sup>, Abs. 1, a) | geändert | 2023-037 | 14.06.2022 | 01.07.2023 |
+| Art. 41<sup>quater</sup>, Abs. 1, a), 3. | aufgehoben | 2023-037 | 14.06.2022 | 01.07.2023 |
+| Art. 41<sup>quater</sup>, Abs. 1, a<sup>bis</sup>) | eingefügt | 2023-037 | 14.06.2022 | 01.07.2023 |
 | Art. 42 | geändert | 42–55 | 23.01.2007 | *keine Angabe* |
 | Art. 42, Abs. 1, a<sup>ter</sup>) | geändert | 2017-064 | 25.04.2017 | 01.01.2018 |
 | Art. 42, Abs. 1, c) | aufgehoben | 2017-063 | 27.06.2017 | 01.01.2018 |
@@ -1549,6 +1554,10 @@ nGS 3, 477
 | 25.06.2019 | 25.06.2019 | Art. 89, Abs. 2, b) | geändert | 2019-043 |
 | 17.11.2019 | 01.01.2020 | Art. 59<sup>bis</sup>, Abs. 1 | geändert | 2019-069 |
 | 17.11.2019 | 01.01.2020 | Art. 79<sup>quater</sup> | eingefügt | 2019-069 |
+| 14.06.2022 | 01.07.2023 | Art. 41<sup>quater</sup>, Abs. 1 | geändert | 2023-037 |
+| 14.06.2022 | 01.07.2023 | Art. 41<sup>quater</sup>, Abs. 1, a) | geändert | 2023-037 |
+| 14.06.2022 | 01.07.2023 | Art. 41<sup>quater</sup>, Abs. 1, a), 3. | aufgehoben | 2023-037 |
+| 14.06.2022 | 01.07.2023 | Art. 41<sup>quater</sup>, Abs. 1, a<sup>bis</sup>) | eingefügt | 2023-037 |
 
 [^1]: ABl 1963, 429.
 [^2]: Abgekürzt VRP. nGS 3, 477; nGS 9, 141; nGS 16–35; nGS 19–117; nGS 22–51; nGS 29–43; nGS 32–63; nGS 39–64; nGS 42–56. Vom Grossen Rat erlassen am 3. Februar 1965; in der Volksabstimmung angenommen worden und rechtsgültig geworden am 16. Mai 1965; vom Bundesrat genehmigt am 18. Januar 1966; in Vollzug ab 1. Juli 1966.
