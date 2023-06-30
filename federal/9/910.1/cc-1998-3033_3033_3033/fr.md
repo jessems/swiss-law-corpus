@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033"
 title: "Loi fédérale du 29 avril 1998 sur l'agriculture (Loi sur l'agriculture, LAgr)"
 short: "LAgr"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-1998-3033_3033_3033-20230101-fr-xml-7.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-1998-3033_3033_3033-20230701-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur l’agriculture
 
 (Loi sur l’agriculture, LAgr)
 
-du 29 avril 1998 (Etat le 1<sup>er</sup> janvier 2023)
+du 29 avril 1998 (État le 1<sup>er</sup> juillet 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -1892,7 +1892,7 @@ En vue du rétablissement d’une situation conforme au droit, les mesures suppl
 
 <sup>1</sup> Celui qui utilise illicitement une appellation d’origine ou une indication géographique protégées en vertu de l’art. 16 ou encore un classement ou une désignation visés à l’art. 63 est, sur plainte, puni d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire. L’organe de contrôle désigné par le Conseil fédéral en vertu de l’art. 64, al. 4, et les organes de contrôle institués par les cantons ont également le droit de porter plainte en matière de classement et de désignation visés à l’art. 63.
 
-<sup>2</sup> Celui qui agit par métier est poursuivi d’office. La peine est une peine privative de liberté de cinq ans au plus ou une peine pécuniaire. En cas de peine privative de liberté, une peine pécuniaire est également prononcée.[^230]
+<sup>2</sup> Celui qui agit par métier est poursuivi d’office. La peine est une peine privative de liberté de cinq ans au plus ou une peine pécuniaire. … [^230]
 
 ###### Art. 173 Contraventions
 
@@ -2129,7 +2129,7 @@ Le Conseil fédéral désigne une commission consultative permanente composée d
 
 <sup>3</sup>
 
-Lors de la formulation des objectifs et stratégies visés à l’al. 2, il faut en particulier tenir compte :
+Lors de la formulation des objectifs et stratégies visés à l’al. 2, il faut en particulier tenir compte:
 
 - a. des objectifs environnementaux pour l’agriculture;
 - b. des recommandations et directives internationales;
@@ -2409,7 +2409,7 @@ Sont abrogés:
 [^227]: RS 251
 [^228]: RS 0.916.026.81
 [^229]: Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6095; FF 2006 6027).
-[^230]: Phrase introduite par le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
+[^230]: Phrase introduite par le ch. I de la LF du 22 mars 2013 (RO 2013 3463; FF 2012 1857). Abrogée par le ch. I 33 de la LF du 17 déc. 2021 sur l’harmonisation des peines, avec effet au 1er juil. 2023 (RO 2023 259; FF 2018 2889).
 [^231]: Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 6095; FF 2006 6027).
 [^232]: Nouvelle teneur selon le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
 [^233]: Introduite par le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 3463 3863; FF 2012 1857).
