@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/444"
 title: "Legge federale del 19 marzo 2010 sull'organizzazione delle autorità penali della Confederazione (Legge sull'organizzazione delle autorità penali, LOAP)"
 short: "LOAP"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/444/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2010-444-20210101-it-xml-5.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/444/20230701/it/xml/fedlex-data-admin-ch-eli-cc-2010-444-20230701-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sull’organizzazione delle autorità penali<br>della Confeder
 
 (Legge sull’organizzazione delle autorità penali, LOAP)
 
-del 19 marzo 2010 (Stato 1° gennaio 2021)
+del 19 marzo 2010 (Stato 1° luglio 2023)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -711,18 +711,18 @@ Gli emolumenti variano da un minimo di 200 franchi fino a un massimo di 100 000 
 
 I Cantoni eseguono le seguenti pene e misure pronunciate dalle autorità penali della Confederazione:
 
-- a. lavori di pubblica utilità;
+- a.[^49] ...
 - b. pene detentive;
 - c. misure terapeutiche;
 - d. internamenti;
 - e. pene pecuniarie;
 - f. multe;
 - g. cauzioni preventive;
-- g<sup>bis</sup>.[^49] espulsioni;
-- h. interdizioni dell’esercizio di una professione;
+- g<sup>bis</sup>.[^50] espulsioni;
+- h.[^51] interdizioni di esercitare un’attività e divieti di avere contatti e di accedere ad aree determinate;
 - i. divieti di condurre.
 
-<sup>2</sup> Nella sua decisione l’autorità penale della Confederazione designa, in applicazione degli articoli 31–36 CPP[^50], il Cantone cui compete l’esecuzione.
+<sup>2</sup> Nella sua decisione l’autorità penale della Confederazione designa, in applicazione degli articoli 31–36 CPP[^52], il Cantone cui compete l’esecuzione.
 
 <sup>3</sup> Il Cantone competente prende le decisioni inerenti all’esecuzione.
 
@@ -755,7 +755,7 @@ L’abrogazione e la modifica del diritto vigente sono disciplinate nell’alleg
 
 <sup>1</sup> La durata della carica dei membri del Ministero pubblico della Confederazione nominati dal Consiglio federale conformemente al diritto anteriore è retta dal diritto anteriore.
 
-<sup>2</sup> Fino alla conclusione della convenzione di cui all’articolo 62 capoverso 3, la collaborazione tra il Tribunale penale federale e il DFF è retta per analogia dalla convenzione del 6 luglio 2007[^51] tra il Tribunale federale e il Consiglio federale sulla collaborazione nell’ambito dell’infrastruttura, conclusa in virtù dell’articolo 25*a* capoverso 3 della legge del 17 giugno 2005[^52] sul Tribunale federale.
+<sup>2</sup> Fino alla conclusione della convenzione di cui all’articolo 62 capoverso 3, la collaborazione tra il Tribunale penale federale e il DFF è retta per analogia dalla convenzione del 6 luglio 2007[^53] tra il Tribunale federale e il Consiglio federale sulla collaborazione nell’ambito dell’infrastruttura, conclusa in virtù dell’articolo 25*a* capoverso 3 della legge del 17 giugno 2005[^54] sul Tribunale federale.
 
 ###### Art. 79 Referendum ed entrata in vigore
 
@@ -763,7 +763,7 @@ L’abrogazione e la modifica del diritto vigente sono disciplinate nell’alleg
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata en vigore: 1° gennaio 2011[^53]
+Data dell’entrata en vigore: 1° gennaio 2011[^55]
 
 Allegato
 
@@ -775,14 +775,14 @@ I
 
 Le leggi federali qui appresso sono abrogate:
 
-- 1. legge del 4 ottobre 2002[^54] sul Tribunale penale federale;
-- 2. legge federale del 21 giugno 2002[^55] sulle sedi del Tribunale penale federale e del Tribunale amministrativo federale
+- 1. legge del 4 ottobre 2002[^56] sul Tribunale penale federale;
+- 2. legge federale del 21 giugno 2002[^57] sulle sedi del Tribunale penale federale e del Tribunale amministrativo federale
 
 II
 
 Le leggi federali qui appresso sono modificate come segue:
 
-...[^56]
+...[^58]
 
 [^1]: RS 101
 [^2]: FF 2008 7093
@@ -832,11 +832,13 @@ Le leggi federali qui appresso sono modificate come segue:
 [^46]: RS 172.010
 [^47]: RS 152.3
 [^48]: RS 312.0
-[^49]: Introdotta dall’all. n. 4 della LF del 20 mar. 2015 (Attuazione dell’art. 121 cpv. 3–6 Cost. sull’espulsione di stranieri che commettono reati), in vigore dal 1° ott. 2016 (RU 2016 2329; FF 2013 5163).
-[^50]: RS 312.0
-[^51]: FF 2007 4827
-[^52]: RS 173.110
-[^53]: DCF del 31 mar. 2010.
-[^54]: [RU 2003 2133 2131 art. 3 3543 all. n. II 4 lett. c, 2006 1205 all. n. 4 2197 all. n. 14 4213 n. I 2, 2010 1881 all. 1 n. II 4]
-[^55]: [RU 2003 2163, 2005 4603 art. 5 n. 2]
-[^56]: Le mod. possono essere consultate alla RU 2010 3267.
+[^49]: Abrogato dal n. I 1 della LF del 17 dic. 2021 che adegua il diritto penale accessorio alla nuova disciplina delle sanzioni, con effetto dal 1° lug. 2023 (RU 2023 254; FF 2018 2345).
+[^50]: Introdotta dall’all. n. 4 della LF del 20 mar. 2015 (Attuazione dell’art. 121 cpv. 3–6 Cost. sull’espulsione di stranieri che commettono reati), in vigore dal 1° ott. 2016 (RU 2016 2329; FF 2013 5163).
+[^51]: Nuovo testo giusta il n. I 1 della LF del 17 dic. 2021 che adegua il diritto penale accessorio alla nuova disciplina delle sanzioni, in vigore dal 1° lug. 2023 (RU 2023 254; FF 2018 2345).
+[^52]: RS 312.0
+[^53]: FF 2007 4827
+[^54]: RS 173.110
+[^55]: DCF del 31 mar. 2010.
+[^56]: [RU 2003 2133, 2131 art. 3, 3543 all. n. II 4 lett. c; 2006 1205 all. n. 4, 2197 all. n. 14, 4213 n. I 2; 2010 1881 all. 1 n. II 4]
+[^57]: [RU 2003 2163, 2005 4603 art. 5 n. 2]
+[^58]: Le mod. possono essere consultate alla RU 2010 3267.
