@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304"
 title: "Verordnung vom 30. September 1991 über die eidgenössischen Jagdbanngebiete (VEJ)"
 short: "VEJ"
 lang: "de"
-version: "2015-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304/20150715/de/xml/fedlex-data-admin-ch-eli-cc-1991-2304_2304_2304-20150715-de-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304/20230701/de/xml/fedlex-data-admin-ch-eli-cc-1991-2304_2304_2304-20230701-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die eidgenössischen Jagdbanngebiete
 
 (VEJ)
 
-vom 30. September 1991 (Stand am 15. Juli 2015)
+vom 30. September 1991 (Stand am 1. Juli 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -119,7 +119,7 @@ In den Banngebieten ist der Erhaltung von Biotopen im Sinne von Artikel 18 Absat
 
 <sup>2</sup> Die Wildhüter der Banngebiete können auf Anordnung der kantonalen Fachstelle jederzeit Massnahmen gegen einzelne jagdbare Tiere ergreifen, welche erheblichen Schaden anrichten.
 
-<sup>3</sup> ...[^18]
+<sup>3</sup> …[^18]
 
 <sup>4</sup> Im Übrigen gelten die kantonalen Bestimmungen über die Verhütung von Wildschäden.
 
@@ -306,6 +306,7 @@ Anhang 1
 - 40. Turtmanntal Kanton VS
 - 41. Dixence Kanton VS
 - 42. Bannalp-Walenstöcke Kantone OW/NW
+- 43. Chrauchtal Kanton GL
 - [tab]
 
 Anhang 2
@@ -340,4 +341,4 @@ Anhang 2
 [^28]: Fassung gemäss Ziff. I 22 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
 [^29]: Fassung gemäss Ziff. IV der V vom 1. Juli 2015, in Kraft seit 15. Juli 2015 (AS 2015 2209).
 [^30]: SR 451.1
-[^31]: [AS 1981 1452, 1986 1440, 1988 517 Art. 20 Ziff. 3]
+[^31]: [AS 1981 1452; 1986 1440; 1988 517 Art. 20 Ziff. 3]

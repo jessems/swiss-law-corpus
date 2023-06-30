@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304"
 title: "Ordinanza del 30 settembre 1991 sulle bandite federali (OBAF)"
 short: "OBAF"
 lang: "it"
-version: "2015-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304/20150715/it/xml/fedlex-data-admin-ch-eli-cc-1991-2304_2304_2304-20150715-it-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304/20230701/it/xml/fedlex-data-admin-ch-eli-cc-1991-2304_2304_2304-20230701-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -14,9 +14,9 @@ format: "akn"
 
 Ordinanza<br>sulle bandite federali
 
-(OBAF)**[^1]**
+(OBAF)[^1]
 
-del 30 settembre 1991 (Stato 15 luglio 2015) (Stato 15 luglio 2015)
+del 30 settembre 1991 (Stato 1° luglio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -306,13 +306,14 @@ Appendice 1
 - 40. Turtmanntal VS
 - 41. Dixence VS
 - 42. Bannalp-Walenstöcke, Cantoni di OW/NW
+- 43. Chrauchtal GL
 
 Appendice 2
 
 [^1]: Nuovo testo giusta l’art. 2 lett. r dell’O del 10 gen. 1996 che rettifica alcune abbreviazioni di titoli di atti normativi (RU 1996 208).
 [^2]: RS 922.0
 [^3]: RS 451
-[^4]: www.bafu.admin.ch > Temi > Zone protette > Bandite di caccia > Descrizione degli oggetti
+[^4]: www.bafu.admin.ch> Temi > Zone protette > Bandite di caccia > Descrizione degli oggetti
 [^5]: RS 170.512
 [^6]: Nuovo testo giusta il n. I dell’O del 20 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4537).
 [^7]: Nuovo testo giusta il n. I dell’O del 18 feb. 2004, in vigore dal 1° mar. 2004 (RU 2004 1265).
