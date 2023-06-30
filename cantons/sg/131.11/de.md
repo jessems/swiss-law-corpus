@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "131.11"
 title: "Geschäftsreglement des Kantonsrates"
 lang: "de"
-version: "2022-11-30"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/131.11/versions/3411/show_as_json"
+version: "2023-07-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/131.11/versions/3520/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15413"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Geschäftsreglement des Kantonsrates\*
 
 (GeschKR)
 
-vom 24.10.1979 (Stand 30.11.2022)
+vom 24.10.1979 (Stand 01.07.2023)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -59,27 +59,32 @@ als Reglement:[^7]
 
 ###### Art. 3\* Provisorisches Präsidium
 
-<sup>1</sup> Nach einer Gesamterneuerung eröffnet der amtsjüngste Ratspräsident, der anwesend ist, die erste Sitzung des Kantonsrates. Ist kein ehemaliger Ratspräsident anwesend, eröffnet das amtsälteste anwesende Mitglied die Sitzung, unter mehreren das an Jahren älteste.
+<sup>1</sup> Nach einer Gesamterneuerung eröffnet die amtsjüngste Ratspräsidentin oder der amtsjüngste Ratspräsident, die oder der anwesend ist, die erste Sitzung des Kantonsrates. Ist keine ehemalige Ratspräsidentin und kein ehemaliger Ratspräsident anwesend, eröffnet das amtsälteste anwesende Mitglied die Sitzung, unter mehreren das an Jahren älteste.\*
 
-<sup>2</sup> Er leitet das Verfahren über die Gültigkeit der Wahlen, die Vereidigung des Rates sowie die Wahl der Stimmenzähler und des Präsidenten.
+<sup>2</sup> Sie oder er leitet:\*
 
-<sup>3</sup> Drei Ratsmitglieder, die bereits in früheren Amtsjahren Stimmenzähler gewesen sind, amten als provisorische Stimmenzähler.
+- a)\* das Verfahren über die Gültigkeit der Wahlen;
+- b)\* die Vereidigung des Rates;
+- c)\* die Wahl der Stimmenzählerinnen und Stimmenzähler;
+- d)\* die Wahl der Präsidentin oder des Präsidenten.
+
+<sup>3</sup> Drei Ratsmitglieder, die bereits in früheren Amtsjahren Stimmenzählerinnen oder Stimmenzähler gewesen sind, amten als provisorische Stimmenzählerinnen und Stimmenzähler.\*
 
 ###### Art. 4\* Präsidium a) Zusammensetzung
 
-<sup>1</sup> Das Präsidium des Kantonsrates setzt sich aus dem Präsidenten, dem Vizepräsidenten, drei Stimmenzählern und den Fraktionspräsidenten zusammen.
+<sup>1</sup> Das Präsidium des Kantonsrates setzt sich aus der Präsidentin oder dem Präsidenten, der Vizepräsidentin oder dem Vizepräsidenten, drei Stimmenzählerinnen und Stimmenzählern sowie den Fraktionspräsidentinnen und Fraktionspräsidenten zusammen.\*
 
-###### Art. 5\* b) Präsident, Vizepräsident, Stimmenzähler
+###### Art. 5\* b) Engeres Präsidium\*
 
-<sup>1</sup> Der Kantonsrat wählt zu Beginn der Junisession zuerst die Stimmenzähler, dann den Präsidenten und den Vizepräsidenten.
+<sup>1</sup> Der Kantonsrat wählt zu Beginn der Sommersession zuerst die Stimmenzählerinnen und Stimmenzähler, dann die Präsidentin oder den Präsidenten und die Vizepräsidentin oder den Vizepräsidenten.\*
 
-<sup>2</sup> Präsident, Vizepräsident und Stimmenzähler können für die nächsten zwei Jahre in gleicher Eigenschaft nicht wiedergewählt werden.
+<sup>2</sup> Präsidentin oder Präsident, Vizepräsidentin oder Vizepräsident sowie Stimmenzählerinnen und Stimmenzähler können für die nächsten zwei Jahre in gleicher Eigenschaft nicht wiedergewählt werden.\*
 
-<sup>3</sup> Die Gewählten bleiben bis zur Wahl ihrer Nachfolger im Amt.
+<sup>3</sup> Die Gewählten bleiben bis zur Wahl ihrer Nachfolgerinnen und Nachfolger im Amt.\*
 
-###### Art. 6 c) Fraktionspräsidenten
+###### Art. 6 c) Fraktionspräsidentinnen und Fraktionspräsidenten\*
 
-<sup>1</sup> Die Fraktionspräsidenten können sich an den Sitzungen des Präsidiums ausnahmsweise vertreten lassen.
+<sup>1</sup> Die Fraktionspräsidentinnen und Fraktionspräsidenten können sich an den Sitzungen des Präsidiums ausnahmsweise vertreten lassen.\*
 
 ###### Art. 7\* d) Zuständigkeit
 
@@ -87,8 +92,8 @@ als Reglement:[^7]
 
 - a) plant die Ratstätigkeit auf wenigstens vier Jahre und legt darin die Daten der ordentlichen Sessionen fest;
 - b) setzt das Geschäftsverzeichnis der Sessionen nach Anhören der Regierung fest;
-- c) wählt Mitglieder und Präsidenten der Kommissionen, soweit sie nicht vom Kantonsrat gewählt werden;
-- c<sup>bis</sup>)\* wählt auf Antrag des Staatssekretärs die Leiterin oder den Leiter der Parlamentsdienste und legt vorgängig das entsprechende Wahlverfahren fest;
+- c)\* wählt Mitglieder sowie Präsidentinnen und Präsidenten der Kommissionen, soweit sie nicht vom Kantonsrat gewählt werden;
+- c<sup>bis</sup>)\* wählt auf Antrag der Staatssekretärin oder des Staatssekretärs die Leiterin oder den Leiter der Parlamentsdienste, legt vorgängig das entsprechende Wahlverfahren fest und beendet das Dienstverhältnis. Wahl und Beendigung des Dienstverhältnisses der Leiterin oder des Leiters der Parlamentsdienste unterliegen der Genehmigung durch den Kantonsrat. Die Leiterin oder der Leiter der Parlamentsdienste ist Generalsekretärin oder Generalsekretär des Kantonsrates;
 - c<sup>ter</sup>) bezeichnet bei vom Kantonsrat eingereichten Standesinitiativen die Vertretung für die Anhörung durch die zuständige Kommission der eidgenössischen Räte;[^8]
 - c<sup>quater</sup>\* genehmigt die Wahl der Leiterin oder des Leiters der kantonalen Fachstelle für Datenschutz bzw. die Auflösung des Dienstverhältnisses;
 - c<sup>quinquies</sup>)\* genehmigt die Wahl der Leiterin oder des Leiters der Finanzkontrolle bzw. die Auflösung des Dienstverhältnisses;
@@ -96,44 +101,46 @@ als Reglement:[^7]
 - e) unterbreitet dem Kantonsrat auf Mitte der vierjährigen Amtsdauer einen Bericht über die Tätigkeit des Parlamentes und schlägt gegebenenfalls Verbesserungen von Organisation und Verfahren vor;
 - f) bereitet Reglementsänderungen und Beschlüsse vor, welche die Geschäftsordnung des Kantonsrates betreffen;
 - g)\* erstellt die Abschnitte «Kantonsrat» und «Parlamentsdienste» des Budgets;
-- g<sup>bis</sup>)\* überwacht die Verwendung der Kredite, soweit es diese Aufgabe nicht der Leiterin oder dem Leiter der Parlamentsdienste überträgt;
-- h)\* vereinbart mit dem Staatssekretär die unterstützenden Leistungen der Staatskanzlei im Aufgabenbereich der Parlamentsdienste.
+- g<sup>bis</sup>)\* überwacht die Verwendung der Kredite, soweit es diese Aufgabe nicht der Generalsekretärin oder dem Generalsekretär des Kantonsrates überträgt;
+- h)\* vereinbart mit der Staatssekretärin oder dem Staatssekretär die unterstützenden Leistungen der Staatskanzlei im Aufgabenbereich der Parlamentsdienste.
 
-<sup>2</sup> Entscheide des Präsidiums können an den Kantonsrat weitergezogen werden.
+<sup>2</sup> Entscheide des Präsidiums können an den Kantonsrat weitergezogen werden. Nicht weitergezogen werden können Genehmigungen von Wahlen nach Abs. 1 Bst. c<sup>quater</sup> und c<sup>quinquies</sup> dieser Bestimmung.\*
 
-<sup>3</sup> Das Präsidium erlässt unter Zuzug des Präsidenten der vorberatenden Kommission die erläuternden Berichte für Volksabstimmungen, soweit der Kantonsrat im Einzelfall nichts anderes beschliesst.
+<sup>2<sup>bis</sup></sup> Protokolle sowie sonstige Informationen und Dokumente des Präsidiums sind nach Art. 7 Abs. 1 Bst. a und b des Öffentlichkeitsgesetzes vom 18. November 2014[^9] von der Einsicht ausgenommen.\*
+
+<sup>3</sup> Das Präsidium erlässt unter Zuzug der Präsidentin oder des Präsidenten der vorberatenden Kommission die erläuternden Berichte für Volksabstimmungen, soweit der Kantonsrat im Einzelfall nichts anderes beschliesst.\*
 
 <sup>4</sup> Das Präsidium beantragt dem Kantonsrat Grösse und Zusammensetzung der Vertretungen in interkantonalen und internationalen parlamentarischen Gremien.\*
 
 <sup>5</sup> Das Präsidium pflegt den Austausch mit dem Jugendparlament. Es behandelt dessen Forderungen, soweit sie sich an den Kantonsrat richten.\*
 
-###### Art. 8\* Präsident
+###### Art. 8\* Präsidentin oder Präsident\*
 
-<sup>1</sup> Der Präsident leitet die Verhandlungen des Kantonsrates und des Präsidiums.
+<sup>1</sup> Die Präsidentin oder der Präsident leitet die Verhandlungen des Kantonsrates und des Präsidiums.\*
 
-<sup>2</sup> Er vertritt den Kantonsrat nach aussen, wacht über dessen Rechte sowie über die Befolgung des Reglementes und sorgt für Ruhe und Ordnung im Sitzungssaal.
+<sup>2</sup> Sie oder er vertritt den Kantonsrat nach aussen, wacht über dessen Rechte sowie über die Befolgung des Reglementes und sorgt für Ruhe und Ordnung im Sitzungssaal.\*
 
-<sup>3</sup> Er unterzeichnet zusammen mit der Leiterin oder dem Leiter der Parlamentsdienste im Namen des Kantonsrates.\*
+<sup>3</sup> Sie oder er unterzeichnet zusammen mit der Generalsekretärin oder dem Generalsekretär des Kantonsrates im Namen des Kantonsrates.\*
 
-<sup>4</sup> Er kann anstelle des Präsidiums dringliche Ersatzwahlen in Kommissionen treffen.
+<sup>4</sup> Sie oder er kann anstelle des Präsidiums dringliche Ersatzwahlen in Kommissionen treffen.\*
 
-###### Art. 9 Vizepräsident
+###### Art. 9 Vizepräsidentin oder Vizepräsident\*
 
-<sup>1</sup> Der Vizepräsident vertritt den Präsidenten, wenn dieser verhindert ist.
+<sup>1</sup> Die Vizepräsidentin oder der Vizepräsident vertritt die Präsidentin oder den Präsidenten, wenn diese oder dieser verhindert ist.\*
 
-###### Art. 10\* Interimspräsident
+###### Art. 10\* Interimspräsidentin oder Interimspräsident\*
 
-<sup>1</sup> Wenn Präsident und Vizepräsident verhindert sind, leitet der abgetretene Präsident, allenfalls dessen Vorgänger, die Verhandlungen des Kantonsrates.
+<sup>1</sup> Wenn die Präsidentin oder der Präsident und die Vizepräsidentin oder der Vizepräsident verhindert sind, leitet die abgetretene Präsidentin oder der abgetretene Präsident, allenfalls deren oder dessen Vorgängerin oder Vorgänger, die Verhandlungen des Kantonsrates.\*
 
-<sup>2</sup> Ist kein ehemaliger Präsident anwesend, so leitet das älteste anwesende Mitglied die Wahl eines Interimspräsidenten.
+<sup>2</sup> Ist keine ehemalige Präsidentin oder kein ehemaliger Präsident anwesend, so leitet das älteste anwesende Mitglied die Wahl einer Interimspräsidentin oder eines Interimspräsidenten.\*
 
-###### Art. 11\* Stimmenzähler
+###### Art. 11\* Stimmenzählerinnen und Stimmenzähler\*
 
-<sup>1</sup> Die Stimmenzähler führen die Anwesenheitskontrolle des Kantonsrates und ermitteln die Abstimmungs- und Wahlergebnisse.
+<sup>1</sup> Die Stimmenzählerinnen und Stimmenzähler führen die Anwesenheitskontrolle des Kantonsrates und ermitteln die Abstimmungs- und Wahlergebnisse.\*
 
-<sup>2</sup> Ist ein Stimmenzähler während der Ratsverhandlungen verhindert, so bezeichnet der Präsident einen früheren Stimmenzähler als Stellvertreter. Dieser soll nach Möglichkeit der gleichen Fraktion angehören wie der verhinderte Stimmenzähler.
+<sup>2</sup> Ist eine Stimmenzählerin oder ein Stimmenzähler während der Ratsverhandlungen verhindert, so bezeichnet die Präsidentin oder der Präsident eine frühere Stimmenzählerin oder einen früheren Stimmenzähler als Stellvertreterin oder Stellvertreter. Diese oder dieser soll nach Möglichkeit der gleichen Fraktion angehören wie die verhinderte Stimmenzählerin oder der verhinderte Stimmenzähler.\*
 
-<sup>3</sup> Sind in einer Session zeitraubende geheime Wahlen durchzuführen, so kann das Präsidium zusätzliche Stimmenzählergruppen einsetzen. Nach Möglichkeit werden frühere Stimmenzähler beigezogen.
+<sup>3</sup> Sind in einer Session zeitraubende geheime Wahlen durchzuführen, so kann das Präsidium zusätzliche Gruppen von Stimmenzählerinnen und Stimmenzählern einsetzen. Nach Möglichkeit werden frühere Stimmenzählerinnen und Stimmenzähler beigezogen.\*
 
 ## (1.3.) 3. Kommissionen
 
@@ -182,7 +189,7 @@ als Reglement:[^7]
 
 <sup>1</sup> Sind schwierige oder umfangreiche Abklärungen über die Gültigkeit der Wahl des Kantonsrates zu treffen, tritt die Rechtspflegekommission auf Einladung des Präsidiums vor ihrer Wahl aufgrund der Fraktionsvorschläge zur provisorischen Behandlung zusammen.\*
 
-<sup>2</sup> Bei Ersatzwahlen während der Amtsdauer tritt sie nur zusammen, wenn ihr Präsident es anordnet oder wenn es vom Präsidium oder aus der Mitte des Rates verlangt wird. Im Übrigen prüft der Kommissionspräsident, ob die Wahl gültig ist.\*
+<sup>2</sup> Bei Ersatzwahlen während der Amtsdauer tritt sie nur zusammen, wenn ihre Präsidentin oder ihr Präsident es anordnet oder wenn es vom Präsidium oder aus der Mitte des Rates verlangt wird. Im Übrigen prüft die Kommissionspräsidentin oder der Kommissionspräsident, ob die Wahl gültig ist.\*
 
 ###### Art. 14<sup>ter</sup>\* …
 
@@ -247,18 +254,18 @@ als Reglement:[^7]
 
 ###### Art. 19\* Zusammenwirken a) Aussprachen
 
-<sup>1</sup> Die Präsidenten der Rechtspflege-, der Staatswirtschaftlichen und der Finanzkommission besprechen Abgrenzung und gegenseitige Ergänzung der Kommissionstätigkeit. Der Präsident des Kantonsrates lädt sie bei Bedarf zu einer Aussprache ein.\*
+<sup>1</sup> Die Präsidentinnen und Präsidenten der Rechtspflege-, der Staatswirtschaftlichen und der Finanzkommission besprechen Abgrenzung und gegenseitige Ergänzung der Kommissionstätigkeit. Die Präsidentin oder der Präsident des Kantonsrates lädt sie bei Bedarf zu einer Aussprache ein.\*
 
-<sup>2</sup> Das Präsidium kann die Präsidenten der ständigen Kommissionen zur Besprechung gemeinsamer Fragen zusammenrufen.
+<sup>2</sup> Das Präsidium kann die Präsidentinnen und Präsidenten der ständigen Kommissionen zur Besprechung gemeinsamer Fragen zusammenrufen.\*
 
 ###### Art. 19<sup>bis</sup>\* b) Teilnahme an Kommissionssitzungen
 
-<sup>1</sup> Der Präsident einer ständigen Kommission kann bei Bedarf zur gegenseitigen Information und Abstimmung der Kommissionstätigkeiten an Sitzungen von anderen ständigen Kommissionen mit beratender Stimme teilnehmen.
+<sup>1</sup> Die Präsidentin oder der Präsident einer ständigen Kommission kann bei Bedarf zur gegenseitigen Information und Abstimmung der Kommissionstätigkeiten an Sitzungen von anderen ständigen Kommissionen mit beratender Stimme teilnehmen.\*
 
-<sup>2</sup> Seine Teilnahme erfolgt:
+<sup>2</sup> Ihre oder seine Teilnahme erfolgt:\*
 
 - a) aus eigenem Entschluss;
-- b) auf Beschluss der von ihm geleiteten Kommission;
+- b)\* auf Beschluss der von ihr oder ihm geleiteten Kommission;
 - c) auf Einladung der anderen ständigen Kommissionen.
 
 ###### Art. 19<sup>ter</sup>\* Zuständigkeit
@@ -269,7 +276,7 @@ als Reglement:[^7]
 
 <sup>1</sup> Die ununterbrochene Zugehörigkeit zu einer ständigen Kommission ist auf sechs Jahre beschränkt.
 
-<sup>2</sup> Der Kommissionspräsident darf der Kommission insgesamt acht Jahre angehören, davon höchstens sechs Jahre als Präsident.
+<sup>2</sup> Die Kommissionspräsidentin oder der Kommissionspräsident darf der Kommission insgesamt acht Jahre angehören, davon höchstens sechs Jahre als Präsidentin oder Präsident.\*
 
 <sup>3</sup> Diese Beschränkungen gelten nicht für die Redaktionskommission.
 
@@ -279,13 +286,21 @@ als Reglement:[^7]
 
 ###### Art. 21\* Vorberatende Kommissionen\*
 
-<sup>1</sup> Der Kantonsrat bestellt vorberatende Kommissionen für Vorlagen, die nicht durch Reglement oder Beschluss einer ständigen Kommission zugewiesen werden. Er bestimmt die Mitgliederzahl und die Fraktion, die den Präsidenten stellt. Ausnahmsweise wählt er die Mitglieder und den Präsidenten.\*
+<sup>1</sup> Der Kantonsrat bestellt vorberatende Kommissionen für Vorlagen, die nicht durch Reglement oder Beschluss einer ständigen Kommission zugewiesen werden. Er bestimmt die Mitgliederzahl und die Fraktion, welche die Präsidentin oder den Präsidenten stellt. Ausnahmsweise wählt er die Mitglieder und die Präsidentin oder den Präsidenten.\*
 
 <sup>2</sup> Ist die Behandlung einer Vorlage dringlich, beschliesst das Präsidium über die Kommissionsbestellung.\*
 
-###### Art. 21<sup>bis</sup>\* Besondere Kommissionen
+###### Art. 21<sup>bis</sup>\* Besondere Kommissionen a) Grundsatz\*
 
-<sup>1</sup> Der Kantonsrat kann ausnahmsweise besondere Kommissionen für Vorlagen und Angelegenheiten bestellen, die durch Reglement einer ständigen Kommission zugewiesen werden. Er bestimmt die Mitgliederzahl und die Fraktion, die den Präsidenten stellt. Ausnahmsweise wählt er die Mitglieder und den Präsidenten.
+<sup>1</sup> Der Kantonsrat kann ausnahmsweise besondere Kommissionen für Vorlagen und Angelegenheiten bestellen, die durch Reglement einer ständigen Kommission zugewiesen werden. Er bestimmt die Mitgliederzahl und die Fraktion, welche die Präsidentin oder den Präsidenten stellt. Ausnahmsweise wählt er die Mitglieder und die Präsidentin oder den Präsidenten.\*
+
+###### Art. 21<sup>ter</sup>\* b) unaufschiebbarer Regelungsbedarf
+
+<sup>1</sup> Das Präsidium kann bei unaufschiebbarem Regelungsbedarf im Sinn von Art. 75 der Kantonsverfassung vom 10. Juni 2001[^10] eine besondere Kommission bestellen.
+
+<sup>2</sup> Die Regierung informiert Präsidium und besondere Kommission vorgängig über die Massnahmen zur Bewältigung der Situation, insbesondere über den Erlass dringlichen Verordnungsrechts.
+
+<sup>3</sup> Dem Kantonsrat im Zusammenhang mit der Bewältigung der Situation unterbreitete Vorlagen werden von der besonderen Kommission vorberaten.
 
 ### (1.3.3.) c) gemeinsame Bestimmungen
 
@@ -297,23 +312,23 @@ als Reglement:[^7]
 
 <sup>1</sup> Die Kommission kann im Rahmen ihres Auftrags:
 
-- a) die das Geschäft betreffenden Akten einsehen; in Akten, die unter das Amtsgeheimnis[^9] fallen, nimmt die Kommission durch eine Abordnung Einblick;
-- b)\* Mitarbeiter des Staates und seiner Anstalten über Sachverhalte befragen;
+- a) die das Geschäft betreffenden Akten einsehen; in Akten, die unter das Amtsgeheimnis[^11] fallen, nimmt die Kommission durch eine Abordnung Einblick;
+- b)\* Mitarbeitende des Staates und seiner Anstalten über Sachverhalte befragen;
 - c) Besichtigungen durchführen;
 - d) sachverständige Dritte befragen und Gutachten einholen;
-- e) Interessenvertreter anhören.
+- e)\* Interessenvertreterinnen und Interessenvertreter anhören.
 
-<sup>2</sup> Handelt es sich um ein Strafverfahren, ein Disziplinarverfahren oder eine Verantwortlichkeitsklage,[^10] kann die Kommission Auskunftspersonen einvernehmen.\*
+<sup>2</sup> Handelt es sich um ein Strafverfahren, ein Disziplinarverfahren oder eine Verantwortlichkeitsklage,[^12] kann die Kommission Auskunftspersonen einvernehmen.\*
 
 <sup>3</sup> Ergeben sich in derselben Sache aus Vorladungen Kosten von mehr als Fr. 3000.– und aus Gutachten Kosten von mehr als Fr. 4500.–, ist die Zustimmung des Präsidiums einzuholen.\*
 
 <sup>4</sup> Die Kommission ist an die Grundsätze der Gewaltentrennung gebunden.
 
-###### Art. 23<sup>bis</sup>\* Fraktionsbeobachter
+###### Art. 23<sup>bis</sup>\* Beobachterinnen und Beobachter\*
 
-<sup>1</sup> Fraktionen können ein Fraktionsmitglied als Beobachter in die ständigen Kommissionen delegieren, in denen sie nicht vertreten sind, ausgenommen in die Redaktionskommission.
+<sup>1</sup> Fraktionen können ein Fraktionsmitglied als Beobachterin oder Beobachter in die ständigen Kommissionen delegieren, in denen sie nicht vertreten sind.\*
 
-<sup>2</sup> Der Beobachter kann sich in der Kommission an der Diskussion beteiligen und Anträge stellen, nicht aber abstimmen.
+<sup>2</sup> Die Beobachterin oder der Beobachter kann sich in der Kommission an der Diskussion beteiligen und Anträge stellen, nicht aber abstimmen.\*
 
 ## (1.3<sup>bis</sup>.) 3bis. Vertretungen\*
 
@@ -347,7 +362,7 @@ als Reglement:[^7]
 
 <sup>2</sup> Der Kantonsrat legt auf Antrag des Präsidiums den Schlüssel für die Zuteilung der Kommissionssitze an die Fraktionen fest.
 
-<sup>3</sup> Der Präsident der vorberatenden Kommission soll in der Regel einer anderen Fraktion angehören als der Vorsteher des zuständigen Departementes.
+<sup>3</sup> Die Präsidentin oder der Präsident der vorberatenden Kommission soll in der Regel einer anderen Fraktion angehören als die Vorsteherin oder der Vorsteher des zuständigen Departementes.\*
 
 ###### Art. 26\* Vorbereitung der Geschäfte
 
@@ -375,7 +390,7 @@ als Reglement:[^7]
 
 <sup>1</sup> Anstelle des Eides kann das schriftliche Gelübde geleistet werden: «Ich gelobe, die Pflichten, welche mir mein Amt auferlegt, mit aller Gewissenhaftigkeit und Treue, ohne Ansehen der Person, zu erfüllen, überhaupt die öffentliche Wohlfahrt nach meinen Kräften zu fördern.»
 
-<sup>2</sup> Mitglieder, die das Gelübde leisten, haben es unterzeichnet dem Präsidenten einzureichen. Dieser gibt dem Rat davon Kenntnis.
+<sup>2</sup> Mitglieder, die das Gelübde leisten, haben es unterzeichnet der Präsidentin oder dem Präsidenten einzureichen. Diese oder dieser gibt dem Rat davon Kenntnis.\*
 
 ###### Art. 30 c) Verweigerung
 
@@ -389,7 +404,7 @@ als Reglement:[^7]
 
 <sup>1</sup> Bei Amtsantritt legt das Mitglied offen:
 
-- a) berufliche Tätigkeit und Arbeitgeber;
+- a)\* berufliche Tätigkeit und Arbeitgeberin oder Arbeitgeber;
 - b) Tätigkeit in Führungs- und Aufsichtsgremien wirtschaftlicher Unternehmen und Körperschaften, Anstalten und Stiftungen des privaten und des öffentlichen Rechts;
 - c) dauernde Leitungs- und Beratungsfunktionen für wichtige Interessengruppen und Verbände;
 - d) Mitwirkung in Kommissionen und anderen Organen von Bund, Kanton und Gemeinde;
@@ -410,7 +425,7 @@ als Reglement:[^7]
 <sup>1</sup> Ein Mitglied hat in Ausstand zu treten, wenn:
 
 - a) die Gültigkeit seiner Wahl angefochten ist;
-- b) es selbst, ein nächster Angehöriger oder ein privater Auftraggeber an einem nicht allgemeinverbindlichen Beschluss des Kantonsrates ein unmittelbares privates Interesse hat.
+- b)\* es selbst, eine nächste Angehörige oder ein nächster Angehöriger oder eine private Auftraggeberin oder ein privater Auftraggeber an einem nicht allgemeinverbindlichen Beschluss des Kantonsrates ein unmittelbares privates Interesse hat.
 
 ###### Art. 33 Rechte
 
@@ -431,15 +446,15 @@ als Reglement:[^7]
 
 ###### Art. 36\* Verantwortlichkeit
 
-<sup>1</sup> Die Mitglieder sind für die Ansichten, die sie im Kantonsrat und in seinen Kommissionen äussern, nur dem Kantonsrat selbst verantwortlich. Die Immunität der Mitglieder richtet sich nach der Kantonsverfassung.[^11]\*
+<sup>1</sup> Die Mitglieder sind für die Ansichten, die sie im Kantonsrat und in seinen Kommissionen äussern, nur dem Kantonsrat selbst verantwortlich. Die Immunität der Mitglieder richtet sich nach der Kantonsverfassung.[^13]\*
 
-<sup>2</sup> Der Präsident mahnt mündlich oder schriftlich Mitglieder zur Ordnung, die:\*
+<sup>2</sup> Die Präsidentin oder der Präsident mahnt mündlich oder schriftlich Mitglieder zur Ordnung, die:\*
 
 - a) Vorschriften des Reglementes missachten;
-- b) durch ihre Äusserungen oder ihr Verhalten die Würde des Rates, einzelner Mitglieder, anderer Behörden oder von Mitbürgern verletzen;
+- b)\* durch ihre Äusserungen oder ihr Verhalten die Würde des Rates, einzelner Mitglieder, anderer Behörden oder von Mitbürgerinnen und Mitbürgern verletzen;
 - c) aus ihrem Amt für sich oder für andere einen privaten Vorteil zu erlangen suchen.
 
-<sup>3</sup> Der Präsident kann einem Mitglied im Wiederholungsfall oder bei schwerem Verstoss eine Rüge erteilen oder das Wort entziehen. Bei besonders schwerer Verfehlung kann er es aus dem Sitzungssaal weisen. Über Einsprachen entscheidet der Kantonsrat.
+<sup>3</sup> Die Präsidentin oder der Präsident kann einem Mitglied im Wiederholungsfall oder bei schwerem Verstoss eine Rüge erteilen oder das Wort entziehen. Bei besonders schwerer Verfehlung kann sie oder er es aus dem Sitzungssaal weisen. Über Einsprachen entscheidet der Kantonsrat.\*
 
 ## (1.6.) 6. Regierung und Verwaltung\*
 
@@ -447,7 +462,7 @@ als Reglement:[^7]
 
 <sup>1</sup> Die Regierung lässt an den Sitzungen des Kantonsrates ihre Vorlagen und Anträge durch die zuständigen Mitglieder vertreten. Diese haben beratende Stimme und das Recht, Anträge zu stellen. Die Mitglieder der Regierung erhalten die Beratungsunterlagen wie die Mitglieder des Kantonsrates.
 
-<sup>2</sup> Der Vorsteher des zuständigen Departementes vertritt die Regierung in den Sitzungen der vorberatenden Kommission.
+<sup>2</sup> Die Vorsteherin oder der Vorsteher des zuständigen Departementes vertritt die Regierung in den Sitzungen der vorberatenden Kommission.\*
 
 ###### Art. 38\* b) Eidesleistung
 
@@ -455,7 +470,7 @@ als Reglement:[^7]
 
 <sup>2</sup> Die Eidesformel lautet: «Ihr werdet schwören: die Verfassung und Gesetze getreulich zu halten, die Pflichten Eures Amtes mit aller Gewissenhaftigkeit, ohne Ansehen der Person zu erfüllen, dafür weder Geld noch Gabe, sei es mittelbar oder unmittelbar, anzunehmen und die öffentliche Wohlfahrt nach Kräften zu fördern, redlich, treu und ohne Falsch, so wie Ihr es vor Gott und Eurem Gewissen verantworten möget.» Nach Vorlesen der Eidesformel ist bei erhobenen Schwurfingern die Schwurformel nachzusprechen: «Was mir vorgelesen wurde, schwöre ich zu tun und zu halten, so wahr mir Gott helfe.»
 
-<sup>3</sup> Die Handgelübde-Formel lautet: «Ihr werdet geloben: die Verfassung und Gesetze getreulich zu halten, die Pflichten Eures Amtes mit aller Gewissenhaftigkeit, ohne Ansehen der Person, zu erfüllen, dafür weder Geld noch Gabe, sei es mittelbar oder unmittelbar, anzunehmen und die öffentliche Wohlfahrt nach Kräften zu fördern, redlich, treu und ohne Falsch, so wie Ihr es vor Eurem Gewissen verantworten möget.» Nach Vorlesen der Handgelübde-Formel reichen Mitglieder der Regierung dem Präsidenten die rechte Hand und sprechen nach: «Das gelobe ich.»
+<sup>3</sup> Die Handgelübde-Formel lautet: «Ihr werdet geloben: die Verfassung und Gesetze getreulich zu halten, die Pflichten Eures Amtes mit aller Gewissenhaftigkeit, ohne Ansehen der Person, zu erfüllen, dafür weder Geld noch Gabe, sei es mittelbar oder unmittelbar, anzunehmen und die öffentliche Wohlfahrt nach Kräften zu fördern, redlich, treu und ohne Falsch, so wie Ihr es vor Eurem Gewissen verantworten möget.» Nach Vorlesen der Handgelübde-Formel reichen Mitglieder der Regierung der Präsidentin oder dem Präsidenten die rechte Hand und sprechen nach: «Das gelobe ich.»\*
 
 ###### Art. 39\* Regierung a) Vorlagen und Anträge
 
@@ -477,30 +492,31 @@ als Reglement:[^7]
 
 ## (1.7.) 7. Parlamentsdienste
 
-###### Art. 43\* Staatssekretär a) Aufgaben
+###### Art. 43\* Staatssekretärin oder Staatssekretär a) Aufgaben\*
 
 <sup>1</sup> …\*
 
-<sup>2</sup> Der Staatssekretär nimmt an den Sitzungen des Kantonsrates teil und hat das Recht, sich in Angelegenheiten der Staatskanzlei an der Diskussion zu beteiligen.\*
+<sup>2</sup> Die Staatssekretärin oder der Staatssekretär nimmt an den Sitzungen des Kantonsrates teil und hat das Recht, sich in Angelegenheiten der Staatskanzlei an der Diskussion zu beteiligen.\*
 
-<sup>3</sup> Er hat im Präsidium beratende Stimme, soweit der Geschäftskreis der Staatskanzlei oder die Zusammenarbeit zwischen Regierung und Kantonsrat betroffen sind.\*
+<sup>3</sup> Sie oder er hat im Präsidium beratende Stimme, soweit der Geschäftskreis der Staatskanzlei oder die Zusammenarbeit zwischen Regierung und Kantonsrat betroffen sind.\*
 
 ###### Art. 44\* b) Pflichteid
 
-<sup>1</sup> Der Staatssekretär leistet den Pflichteid oder das Handgelübde vor dem Kantonsrat zusammen mit den Mitgliedern der Regierung.
+<sup>1</sup> Die Staatssekretärin oder der Staatssekretär leistet den Pflichteid oder das Handgelübde vor dem Kantonsrat zusammen mit den Mitgliedern der Regierung.\*
 
 ###### Art. 45\* …
 
-###### Art. 45<sup>bis</sup>\* Leiterin oder Leiter der Parlamentsdienste
+###### Art. 45<sup>bis</sup>\* Generalsekretärin oder Generalsekretär des Kantonsrates\*
 
-<sup>1</sup> Die Leiterin oder der Leiter der Parlamentsdienste führt unter Aufsicht des Präsidiums und nach dessen Weisungen die Parlamentsdienste. Sie oder er ist dem Präsidenten unterstellt und hat die Stellung einer Generalsekretärin oder eines Generalsekretärs.\*
+<sup>1</sup> Die Generalsekretärin oder der Generalsekretär des Kantonsrates führt unter Aufsicht des Präsidiums und nach dessen Weisungen die Parlamentsdienste. Sie oder er ist der Präsidentin oder dem Präsidenten unterstellt.\*
 
-<sup>2</sup> Die Leiterin oder der Leiter der Parlamentsdienste:
+<sup>2</sup> Die Generalsekretärin oder der Generalsekretär des Kantonsrates:\*
 
 - a)\* steht dem Kantonsrat und dem Präsidium unmittelbar zur Verfügung;
-- a<sup>bis</sup>)\* steht dem Präsidenten in der Amtsführung zur Seite;
+- a<sup>bis</sup>)\* steht der Präsidentin oder dem Präsidenten in der Amtsführung zur Seite;
 - b)\* sorgt für die Protokollführung im Kantonsrat und im Präsidium;
-- c)\* führt die Geschäfte des Präsidiums und nimmt an den Sitzungen mit beratender Stimme teil.
+- c)\* führt die Geschäfte des Präsidiums und nimmt an den Sitzungen mit beratender Stimme teil;
+- d)\* führt die Verfahren nach dem Öffentlichkeitsgesetz vom 18. November 2014[^14], die den Kantonsrat und seine Organe betreffen. Die Generalsekretärin oder der Generalsekretär des Kantonsrates informiert das Präsidium regelmässig über die Entscheide über Informations- und Einsichtsgesuche.
 
 <sup>3</sup> Das Präsidium regelt die Stellvertretung.
 
@@ -535,7 +551,7 @@ als Reglement:[^7]
 - d) Abklärungen vornimmt und über das Ergebnis berichtet;
 - e)\* Verfahrens-, Rechts- und Sachauskünfte unmittelbar erteilt oder Anfragen an das zuständige Departement weiterleitet;
 - e<sup>bis</sup>)\* die Öffentlichkeit über Angelegenheiten von Kommissionen und Vertretungen informiert;
-- f) weitere ihm vom Präsidium und im Einzelfall vom Kommissionspräsidenten übertragene Aufgaben erfüllt.
+- f)\* weitere ihm vom Präsidium und im Einzelfall von der Kommissionspräsidentin oder dem Kommissionspräsidenten übertragene Aufgaben erfüllt.
 
 ###### Art. 47 Finanzkontrolle
 
@@ -565,32 +581,32 @@ als Reglement:[^7]
 
 ###### Art. 50 Ansetzung
 
-<sup>1</sup> Der Kommissionspräsident setzt nach Anhören des zuständigen Departementes Ort und Zeit der Kommissionssitzung fest. Bei der Festsetzung des Orts ist darauf zu achten, dass für die Raummiete und -nutzung in der Regel keine Kosten entstehen.\*
+<sup>1</sup> Die Kommissionspräsidentin oder der Kommissionspräsident setzt nach Anhören des zuständigen Departementes Ort und Zeit der Kommissionssitzung fest. Bei der Festsetzung des Orts ist darauf zu achten, dass für die Raummiete und -nutzung in der Regel keine Kosten entstehen.\*
 
 <sup>2</sup> Über weitere Kommissionssitzungen entscheidet die Kommission.\*
 
-###### Art. 51\* Geschäftsführerin oder Geschäftsführer\*
+###### Art. 51\* Geschäftsführung\*
 
 <sup>1</sup> Eine Mitarbeiterin oder ein Mitarbeiter des parlamentarischen Kommissionsdienstes ist Geschäftsführerin oder Geschäftsführer der ständigen Kommission, ausgenommen die Finanzkommission.\*
 
-<sup>2</sup> Der Kommissionspräsident bezeichnet als Geschäftsführerin oder Geschäftsführer einer nichtständigen Kommission:\*
+<sup>2</sup> Die Kommissionspräsidentin oder der Kommissionspräsident bezeichnet als Geschäftsführerin oder Geschäftsführer einer nichtständigen Kommission:\*
 
-- a)\* im Einvernehmen mit der Leiterin oder dem Leiter der Parlamentsdienste eine Mitarbeiterin oder einen Mitarbeiter des parlamentarischen Kommissionsdienstes oder
+- a)\* im Einvernehmen mit der Generalsekretärin oder dem Generalsekretär des Kantonsrates eine Mitarbeiterin oder einen Mitarbeiter des parlamentarischen Kommissionsdienstes oder
 - b)\* im Einvernehmen mit der Vorsteherin oder dem Vorsteher eine Mitarbeiterin oder einen Mitarbeiter des zuständigen Departementes.
 
-<sup>3</sup> Die Geschäftsführerin oder der Geschäftsführer führt unter Aufsicht des Kommissionspräsidenten das Protokoll, steht ihm für weitere Dienstleistungen zur Verfügung und übermittelt den Parlamentsdiensten die erforderlichen Angaben und Mitteilungen.\*
+<sup>3</sup> Die Geschäftsführerin oder der Geschäftsführer führt unter Aufsicht der Kommissionspräsidentin oder des Kommissionspräsidenten das Protokoll, steht ihr oder ihm für weitere Dienstleistungen zur Verfügung und übermittelt den Parlamentsdiensten die erforderlichen Angaben und Mitteilungen.\*
 
-###### Art. 52 Weitere Teilnehmer a) Beizug
+###### Art. 52 Weitere Teilnehmerinnen und Teilnehmer a) Beizug\*
 
-<sup>1</sup> Der Kommissionspräsident bezeichnet nach Anhören des zuständigen Departementes die Mitarbeiter der Staatsverwaltung, die zur Kommissionssitzung beigezogen werden.\*
+<sup>1</sup> Die Kommissionspräsidentin oder der Kommissionspräsident bezeichnet nach Anhören des zuständigen Departementes die Mitarbeitenden der Staatsverwaltung, die zur Kommissionssitzung beigezogen werden.\*
 
-<sup>2</sup> Die Kommission beschliesst über die Einladung von Sachverständigen und Interessenvertretern.\*
+<sup>2</sup> Die Kommission beschliesst über die Einladung von Sachverständigen sowie von Interessenvertreterinnen und Interessenvertretern.\*
 
 ###### Art. 53 b) Mitwirkung
 
-<sup>1</sup> Sachbearbeiter haben beratende Stimme. Sie können den Kommissionsberatungen folgen, soweit sie die Vorlage bearbeitet haben.
+<sup>1</sup> Sachbearbeiterinnen und Sachbearbeiter haben beratende Stimme. Sie können den Kommissionsberatungen folgen, soweit sie die Vorlage bearbeitet haben.\*
 
-<sup>2</sup> Im Übrigen beschränkt sich der Beizug von Mitarbeitern der Staatsverwaltung, von Sachverständigen und von Interessenvertretern auf die Befragung. In der Regel verlassen sie die Kommissionssitzung nach der Befragung.\*
+<sup>2</sup> Im Übrigen beschränkt sich der Beizug von Mitarbeitenden der Staatsverwaltung, von Sachverständigen sowie von Interessenvertreterinnen und Interessenvertretern auf die Befragung. In der Regel verlassen sie die Kommissionssitzung nach der Befragung.\*
 
 ###### Art. 54\* …
 
@@ -598,9 +614,9 @@ als Reglement:[^7]
 
 <sup>1</sup> Die Kommissionsmitglieder nehmen an den Kommissionssitzungen teil.\*
 
-<sup>2</sup> Kann ein Kommissionsmitglied an einer Sitzung nicht teilnehmen, entschuldigt es sich rechtzeitig beim Kommissionspräsidenten.\*
+<sup>2</sup> Kann ein Kommissionsmitglied an einer Sitzung nicht teilnehmen, entschuldigt es sich rechtzeitig bei der Kommissionspräsidentin oder beim Kommissionspräsidenten.\*
 
-<sup>3</sup> Kann ein Kommissionsmitglied im Wesentlichen nicht an den Verhandlungen teilnehmen, reicht es dem Fraktionspräsidenten seinen Rücktritt ein. Dieser macht dem Präsidenten einen Vorschlag für die Ersatzwahl.\*
+<sup>3</sup> Kann ein Kommissionsmitglied im Wesentlichen nicht an den Verhandlungen teilnehmen, reicht es der Fraktionspräsidentin oder dem Fraktionspräsidenten seinen Rücktritt ein. Diese oder dieser macht der Präsidentin oder dem Präsidenten einen Vorschlag für die Ersatzwahl.\*
 
 <sup>4</sup> Das Präsidium kann in besonderen Fällen die Stellvertretung oder den zeitlich begrenzten Ersatz von Mitgliedern nicht ständiger Kommissionen vorsehen.\*
 
@@ -608,7 +624,7 @@ als Reglement:[^7]
 
 <sup>1</sup> Die Geschäftsführerin oder der Geschäftsführer führt die Anwesenheitskontrolle der vorberatenden Kommission.\*
 
-<sup>2</sup> Zu Beginn jeder Sitzung haben sich die Mitglieder in eine Liste einzutragen. Der Kommissionspräsident kann bei längeren Sitzungen die Anwesenheit der Mitglieder ein zweites Mal feststellen lassen.
+<sup>2</sup> Zu Beginn jeder Sitzung haben sich die Mitglieder in eine Liste einzutragen. Die Kommissionspräsidentin oder der Kommissionspräsident kann das Führen der Liste den Parlamentsdiensten übertragen. Sie oder er kann bei längeren Sitzungen die Anwesenheit der Mitglieder ein zweites Mal feststellen lassen.\*
 
 <sup>3</sup> Wer sich innert einer Stunde nicht einträgt, gilt als abwesend.
 
@@ -618,7 +634,7 @@ als Reglement:[^7]
 
 ###### Art. 57 Zirkulationsbeschluss
 
-<sup>1</sup> Die Kommission kann auf Antrag des Kommissionspräsidenten einen Zirkulationsbeschluss fassen, wenn:\*
+<sup>1</sup> Die Kommission kann auf Antrag der Kommissionspräsidentin oder des Kommissionspräsidenten einen Zirkulationsbeschluss fassen, wenn:\*
 
 - a) eine Sitzung nicht mehr rechtzeitig durchgeführt werden kann;
 - b) nebensächliche Punkte zu bereinigen sind.
@@ -633,7 +649,7 @@ als Reglement:[^7]
 
 <sup>2</sup> Die Kommission führt eine allgemeine Diskussion über die Vorlage anstelle einer Eintretensdiskussion. Anschliessend führt sie die Spezialdiskussion.
 
-<sup>3</sup> Der Präsident stimmt mit und gibt bei Stimmengleichheit den Stichentscheid.
+<sup>3</sup> Die Präsidentin oder der Präsident stimmt mit und gibt bei Stimmengleichheit den Stichentscheid.\*
 
 <sup>4</sup> Die Kommissionsmitglieder dürfen zum gleichen Gegenstand mehr als zweimal sprechen.
 
@@ -643,8 +659,8 @@ als Reglement:[^7]
 
 <sup>2</sup> Nicht bekannt gegeben werden dürfen:\*
 
-- a) dem Amtsgeheimnis[^12] unterstehende Gegenstände der Kommissionsberatungen;
-- b) die Urheber einzelner Meinungsäusserungen.
+- a) dem Amtsgeheimnis[^15] unterstehende Gegenstände der Kommissionsberatungen;
+- b)\* die Urheberinnen und Urheber einzelner Meinungsäusserungen.
 
 ## (2.3.) 3. Anträge und Berichte an den Kantonsrat\*
 
@@ -654,7 +670,7 @@ als Reglement:[^7]
 
 ###### Art. 61\* Anträge
 
-<sup>1</sup> Die Geschäftsführerin oder der Geschäftsführer übermittelt die Kommissionsanträge unmittelbar nach Abschluss der Beratungen der Leiterin oder dem Leiter der Parlamentsdienste zur Weiterleitung an den Kantonsrat und dem Staatssekretär zur Weiterleitung an die Regierung.\*
+<sup>1</sup> Die Geschäftsführerin oder der Geschäftsführer übermittelt die Kommissionsanträge unmittelbar nach Abschluss der Beratungen der Generalsekretärin oder dem Generalsekretär des Kantonsrates zur Weiterleitung an den Kantonsrat und der Staatssekretärin oder dem Staatssekretär zur Weiterleitung an die Regierung.\*
 
 <sup>2</sup> Wesentlichen Anträgen lässt die Kommission eine kurze Erläuterung und Begründung zuhanden des Kantonsrates und der Medien beigeben.
 
@@ -670,9 +686,9 @@ als Reglement:[^7]
 
 ###### Art. 63\* b) mündlich
 
-<sup>1</sup> Soweit kein schriftlicher Bericht unterbreitet wird, lässt die Kommission durch ihren Präsidenten mündlich Bericht erstatten.
+<sup>1</sup> Soweit kein schriftlicher Bericht unterbreitet wird, lässt die Kommission durch ihre Präsidentin oder ihren Präsidenten mündlich Bericht erstatten.\*
 
-<sup>2</sup> Die Kommission kann einen anderen Berichterstatter bezeichnen.
+<sup>2</sup> Die Kommission kann eine andere Berichterstatterin oder einen anderen Berichterstatter bezeichnen.\*
 
 <sup>3</sup> Der mündliche Bericht beschränkt sich auf eine knappe Darlegung der Kommissionsarbeit, auf Meinungsverschiedenheiten gegenüber der Regierung oder innerhalb der Kommission, auf abweichende und ergänzende Gesichtspunkte der Kommission sowie auf die Änderung von Voraussetzungen der Beschlussfassung.
 
@@ -704,27 +720,27 @@ als Reglement:[^7]
 
 ###### Art. 66<sup>bis</sup>\* Ausfertigung
 
-<sup>1</sup> Die Geschäftsführerin oder der Geschäftsführer legt den Protokollentwurf dem Kommissionspräsidenten innert Wochenfrist zur Genehmigung vor.\*
+<sup>1</sup> Die Geschäftsführerin oder der Geschäftsführer legt den Protokollentwurf der Kommissionspräsidentin oder dem Kommissionspräsidenten innert Wochenfrist zur Genehmigung vor.\*
 
 <sup>2</sup> Die Geschäftsführerin oder der Geschäftsführer lässt das genehmigte Protokoll verzugslos zustellen.\*
 
 ###### Art. 67\* Zustellung und Einsichtnahme\*
 
-<sup>1</sup> Die Kommissionsprotokolle sind unter Vorbehalt von Abs. 3 und 4 vertraulich. Sie werden zugestellt:
+<sup>1</sup> Die Kommissionsprotokolle sind unter Vorbehalt von Abs. 3 und 4 dieser Bestimmung vertraulich. Sie sind Teil der Gesetzesmaterialien und werden zugestellt:\*
 
 - a)\* den Mitgliedern der Kommission;
 - b)\* dem für die Vorlage zuständigen Departement;
 - c)\* den Fraktionspräsidentinnen und Fraktionspräsidenten;
-- d) der Staatskanzlei zuhanden der Gesetzesmaterialien und der Kantonsratsakten.
+- d)\* …
 
 <sup>2</sup> Die Protokolle der ständigen Kommissionen werden ausserdem den Präsidentinnen und Präsidenten sowie den Geschäftsführerinnen und Geschäftsführern der anderen ständigen Kommissionen zugestellt.\*
 
 - a)\* …
 - b)\* …
 
-<sup>3</sup> Die Leiterin oder der Leiter der Parlamentsdienste kann nach Abschluss der Beratungen des Kantonsrates Dritten Einsicht in Kommissionsprotokolle gewähren, soweit ein Interesse im Rahmen der parlamentarischen Arbeit, der Rechtsanwendung oder der Wissenschaft glaubhaft gemacht wird. Bei Anständen entscheidet das Präsidium.\*
+<sup>3</sup> Die Generalsekretärin oder der Generalsekretär des Kantonsrates kann nach Abschluss der Beratungen des Kantonsrates Dritten Einsicht in Kommissionsprotokolle gewähren, soweit ein Interesse im Rahmen der parlamentarischen Arbeit, der Rechtsanwendung oder der Wissenschaft glaubhaft gemacht wird.\*
 
-<sup>4</sup> Mit der Rechtsgültigkeit rechtsetzender Erlasse entfällt die Vertraulichkeit.
+<sup>4</sup> Sobald ein rechtsetzender Erlass rechtsgültig ist, veröffentlichen die Parlamentsdienste Kommissionsprotokolle, welche die Vorberatung des Erlasses zum Inhalt haben, in elektronischer Form.\*
 
 # (3.) III. Verfahren des Kantonsrates\*
 
@@ -786,27 +802,27 @@ als Reglement:[^7]
 
 <sup>2</sup> Die Tagesordnung der weiteren Sitzungstage wird am Vortag im Ratssaal ausgeteilt.
 
-<sup>3</sup> Der Präsident bestimmt die Tagesordnung.
+<sup>3</sup> Die Präsidentin oder der Präsident bestimmt die Tagesordnung.\*
 
 ###### Art. 74 Entschuldigung
 
-<sup>1</sup> Wer an einer Sitzung nicht teilnehmen kann, hat den Grund dem Präsidenten wenn möglich schriftlich und im Voraus, spätestens aber zwei Stunden nach Sitzungsbeginn mitzuteilen.
+<sup>1</sup> Wer an einer Sitzung nicht teilnehmen kann, hat den Grund der Präsidentin oder dem Präsidenten wenn möglich schriftlich und im Voraus, spätestens aber zwei Stunden nach Sitzungsbeginn mitzuteilen.\*
 
 ###### Art. 75\* Anwesenheit
 
-<sup>1</sup> Zu Beginn jeder Sitzung haben sich die Mitglieder in eine Liste einzutragen. Die Stimmenzähler können bei längeren Sitzungen die Anwesenheit der Mitglieder ein zweites Mal feststellen.
+<sup>1</sup> Zu Beginn jeder Sitzung haben sich die Mitglieder in eine Liste einzutragen. Die Präsidentin oder der Präsident kann das Führen der Liste den Parlamentsdiensten übertragen. Die Stimmenzählerinnen und Stimmenzähler können bei längeren Sitzungen die Anwesenheit der Mitglieder ein zweites Mal feststellen.\*
 
 <sup>2</sup> Wer sich innert zwei Stunden nicht einträgt, gilt als abwesend.\*
 
 <sup>3</sup> Die Abwesenden werden im Protokoll als entschuldigt oder unentschuldigt aufgeführt.
 
-<sup>4</sup> Anträge stellen, sich an der Diskussion beteiligen sowie an Wahlen und Abstimmungen teilnehmen kann, wer an seinem Platz ist.
+<sup>4</sup> Anträge stellen, sich an der Diskussion beteiligen sowie an Wahlen und Abstimmungen teilnehmen kann, wer an ihrem oder seinem Platz ist.\*
 
 ###### Art. 76\* Beratungsfähigkeit
 
 <sup>1</sup> Der Kantonsrat kann nur beraten, wenn die Mehrheit seiner Mitglieder anwesend ist.
 
-<sup>2</sup> Vermutet der Präsident, die Zahl der Anwesenden sei geringer, lässt er die Anwesenheit der Ratsmitglieder feststellen.
+<sup>2</sup> Vermutet die Präsidentin oder der Präsident, die Zahl der Anwesenden sei geringer, lässt sie oder er die Anwesenheit der Ratsmitglieder feststellen.\*
 
 ### (3.1.2.) b) Öffentlichkeit
 
@@ -814,33 +830,33 @@ als Reglement:[^7]
 
 <sup>1</sup> Die Verhandlungen des Kantonsrates sind öffentlich.
 
-###### Art. 78 Zuhörer
+###### Art. 78 Besucherinnen und Besucher\*
 
-<sup>1</sup> Zuhörer werden auf der Tribüne zugelassen, soweit Platz vorhanden ist.
+<sup>1</sup> Besucherinnen und Besucher werden auf der Tribüne zugelassen, soweit Platz vorhanden ist.\*
 
 <sup>2</sup> Für geführte Gruppen kann Platz reserviert werden. Die Parlamentsdienste vermitteln ihnen eine Einführung in die Ratsverhandlungen.\*
 
-<sup>3</sup> Zuhörer, die Beifall oder Missbilligung äussern oder sonstwie die Ordnung stören, werden weggewiesen.
+<sup>3</sup> Besucherinnen und Besucher, die Beifall oder Missbilligung äussern oder sonstwie die Ordnung stören, werden weggewiesen.\*
 
 ###### Art. 79\* Medien
 
-<sup>1</sup> Den Vertretern der Medien werden soweit möglich besondere Plätze angewiesen.
+<sup>1</sup> Den Medienschaffenden werden soweit möglich besondere Plätze angewiesen.\*
 
 <sup>2</sup> Sie haben sich bei den Parlamentsdiensten zu melden.\*
 
-<sup>3</sup> Medienvertreter, die regelmässig über die Kantonsratsverhandlungen berichten, erhalten die Beratungsunterlagen und die organisatorischen Mitteilungen gleichzeitig mit den Mitgliedern des Kantonsrates.
+<sup>3</sup> Medienschaffende, die regelmässig über die Kantonsratsverhandlungen berichten, erhalten die Beratungsunterlagen und die organisatorischen Mitteilungen gleichzeitig mit den Mitgliedern des Kantonsrates.\*
 
 ###### Art. 80\* Ausnahmen a) geschlossene Sitzungen
 
 <sup>1</sup> Der Kantonsrat kann ausnahmsweise die Öffentlichkeit einer Sitzung aufheben, wenn ein überwiegendes Staatsinteresse oder schützenswerte private Interessen es rechtfertigen.
 
-<sup>2</sup> Den Medienvertretern kann die Anwesenheit bei geschlossener Sitzung gestattet werden mit der Auflage, dass sie nur kurz und ohne Namennennung berichten.
+<sup>2</sup> Den Medienschaffenden kann die Anwesenheit bei geschlossener Sitzung gestattet werden mit der Auflage, dass sie nur kurz und ohne Namensnennung berichten.\*
 
 <sup>3</sup> Die Öffentlichkeit kann bereits während der Beratung, ob die Sitzung geschlossen sein soll, aufgehoben werden.
 
 ###### Art. 81 b) Räumung der Tribüne
 
-<sup>1</sup> Entsteht Unruhe auf der Tribüne, so lässt sie der Präsident nach fruchtloser Mahnung räumen und schliessen.
+<sup>1</sup> Entsteht Unruhe auf der Tribüne, so lässt sie die Präsidentin oder der Präsident nach fruchtloser Mahnung räumen und schliessen.\*
 
 <sup>2</sup> Die Sitzung wird unterbrochen, bis die Anordnung vollzogen ist.
 
@@ -854,7 +870,7 @@ als Reglement:[^7]
 
 <sup>2</sup> Vorstösse, die den gleichen Gegenstand betreffen, können miteinander beraten werden.
 
-<sup>3</sup> Ausser den im Geschäftsverzeichnis aufgeführten Geschäften sind nur Mitteilungen des Präsidenten und ausnahmsweise, wenn das Präsidium es gestattet, Erklärungen der Regierung und der Fraktionen, persönliche Erklärungen von Ratsmitgliedern, die sich auf höchstens drei Minuten beschränken, und Richtigstellungen zulässig.\*
+<sup>3</sup> Ausser den im Geschäftsverzeichnis aufgeführten Geschäften sind nur Mitteilungen der Präsidentin oder des Präsidenten und ausnahmsweise, wenn das Präsidium es gestattet, Erklärungen der Regierung und der Fraktionen, persönliche Erklärungen von Ratsmitgliedern, die sich auf höchstens drei Minuten beschränken, und Richtigstellungen zulässig.\*
 
 ###### Art. 83\* Beratungsunterlagen\*
 
@@ -862,14 +878,14 @@ als Reglement:[^7]
 
 <sup>2</sup> Sie müssen spätestens:
 
-- a) 14 Tage vor Sessionsbeginn in elektronischer Form zur Verfügung stehen;
-- b)\* 11 Tage vor Sessionsbeginn in gedruckter Form im Besitz der Ratsmitglieder sein, soweit sie nicht auf die Zustellung in gedruckter Form verzichten.
+- a)\* 12 Tage vor Sessionsbeginn in elektronischer Form zur Verfügung stehen;
+- b)\* 11 Tage vor Sessionsbeginn in gedruckter Form im Besitz jener Ratsmitglieder sein, die ausdrücklich die Zustellung in gedruckter Form verlangen.
 
 ###### Art. 84\* Anträge a) Anträge in der Sache\*
 
-<sup>1</sup> Anträge vorberatender Kommissionen und der Regierung, die nicht mit den Beratungsunterlagen zur Verfügung gestellt oder zugestellt werden können, werden so rasch als möglich in elektronischer Form zur Verfügung gestellt und in gedruckter Form vor Sessionsbeginn zugestellt oder verteilt.\*
+<sup>1</sup> Anträge vorberatender Kommissionen und der Regierung, die nicht mit den Beratungsunterlagen zur Verfügung gestellt werden können, werden so rasch als möglich in elektronischer Form zur Verfügung gestellt und zu Beginn der Session jenen Ratsmitgliedern verteilt, die ausdrücklich die Zustellung in gedruckter Form verlangen.\*
 
-<sup>2</sup> Anträge von Ratsmitgliedern werden während der Session ausgeteilt, wenn sie rechtzeitig den Parlamentsdiensten übermittelt werden. Andernfalls sind sie dem Präsidenten schriftlich einzureichen, der sie dem Rat mündlich bekannt gibt. Den Parlamentsdiensten oder dem Präsidenten schriftlich eingereichte Anträge bedürfen der Bestätigung des Antragstellers bei der Beratung.\*
+<sup>2</sup> Anträge von Ratsmitgliedern werden während der Session in elektronischer Form zur Verfügung gestellt, wenn sie rechtzeitig den Parlamentsdiensten übermittelt werden. Andernfalls sind sie der Präsidentin oder dem Präsidenten schriftlich einzureichen, der sie dem Rat mündlich bekannt gibt. Den Parlamentsdiensten oder der Präsidentin oder dem Präsidenten schriftlich eingereichte Anträge bedürfen der Bestätigung der Antragstellerin oder des Antragstellers bei der Beratung.\*
 
 ###### Art. 85 b) Ordnungsanträge\*
 
@@ -887,35 +903,35 @@ als Reglement:[^7]
 
 ###### Art. 86 Diskussion a) Zulassung
 
-<sup>1</sup> Wer sprechen will, hat sich beim Präsidenten anzumelden.
+<sup>1</sup> Wer sprechen will, hat sich bei der Präsidentin oder beim Präsidenten anzumelden.\*
 
-<sup>2</sup> Der Präsident erteilt das Wort in der Reihenfolge der Anmeldungen. Der Kommissionsberichterstatter und der Vorsteher des zuständigen Departementes haben jedoch Vorrang.
+<sup>2</sup> Die Präsidentin oder der Präsident erteilt das Wort in der Reihenfolge der Anmeldungen. Die Kommissionsberichterstatterin oder der Kommissionsberichterstatter und die Vorsteherin oder der Vorsteher des zuständigen Departementes haben jedoch Vorrang.\*
 
-<sup>3</sup> Will der Präsident ausnahmsweise selbst als Mitglied des Rates sprechen, so hat er sich beim Vizepräsidenten anzumelden. Mitglieder des Präsidiums sprechen aus der Mitte des Rates.
+<sup>3</sup> Will die Präsidentin oder der Präsident ausnahmsweise selbst als Mitglied des Rates sprechen, so hat sie oder er sich bei der Vizepräsidentin oder beim Vizepräsidenten anzumelden. Mitglieder des Präsidiums sprechen aus der Mitte des Rates.\*
 
 ###### Art. 87\* b) Beschränkungen
 
-<sup>1</sup> Mit Ausnahme der Kommissionsberichterstatter und des Vertreters der Regierung darf kein Mitglied über den nämlichen Gegenstand mehr als zweimal sprechen. Vorbehalten bleibt eine persönliche Berichtigung.
+<sup>1</sup> Mit Ausnahme der Kommissionsberichterstatterinnen und Kommissionsberichterstatter sowie der Vertreterin oder des Vertreters der Regierung darf kein Mitglied über den nämlichen Gegenstand mehr als zweimal sprechen. Vorbehalten bleibt eine persönliche Berichtigung.\*
 
-<sup>2</sup> Weicht ein Redner von dem zur Beratung stehenden Gegenstand ab, so ermahnt ihn der Präsident, zur Sache zu sprechen.
+<sup>2</sup> Weicht eine Rednerin oder ein Redner von dem zur Beratung stehenden Gegenstand ab, so ermahnt die Präsidentin oder der Präsident sie oder ihn, zur Sache zu sprechen.\*
 
 <sup>3</sup> Das Präsidium kann in geeigneten Fällen ausnahmsweise die für eine Vorlage zur Verfügung stehende Redezeit beschränken. Es teilt den Fraktionen und den keiner Fraktion angehörenden Mitgliedern zusammen einen Anteil an der gesamten Redezeit zu.
 
-###### Art. 88 c) Schluss der Rednerliste
+###### Art. 88 c) Schluss der Redeliste\*
 
-<sup>1</sup> Wird Schluss der Rednerliste verlangt und vom Rat beschlossen, so erhalten noch die bereits in der Rednerliste eingetragenen Mitglieder, der Vertreter der Regierung und zuletzt der Berichterstatter der vorberatenden Kommission das Wort.\*
+<sup>1</sup> Wird Schluss der Redeliste verlangt und vom Rat beschlossen, so erhalten noch die bereits in der Redeliste eingetragenen Mitglieder, die Vertreterin oder der Vertreter der Regierung und zuletzt die Berichterstatterin oder der Berichterstatter der vorberatenden Kommission das Wort.\*
 
 ###### Art. 89\* d) Schluss der Diskussion
 
 <sup>1</sup> Wird Schluss der Diskussion verlangt und von der Mehrheit der Ratsmitglieder beschlossen, so wird die Diskussion sofort abgebrochen.
 
-<sup>2</sup> Der Präsident hat vor der Beschlussfassung auf diese Folge hinzuweisen.
+<sup>2</sup> Die Präsidentin oder der Präsident hat vor der Beschlussfassung auf diese Folge hinzuweisen.\*
 
-<sup>3</sup> Dem Berichterstatter der vorberatenden Kommission und der Regierung steht eine kurze abschliessende Stellungnahme zu.
+<sup>3</sup> Der Berichterstatterin oder dem Berichterstatter der vorberatenden Kommission und der Regierung steht eine kurze abschliessende Stellungnahme zu.\*
 
 ###### Art. 90 e) Abschluss
 
-<sup>1</sup> Haben die angemeldeten Redner gesprochen oder ist Schluss der Diskussion beschlossen worden, so erklärt der Präsident die Diskussion als geschlossen.
+<sup>1</sup> Haben die angemeldeten Rednerinnen und Redner gesprochen oder ist Schluss der Diskussion beschlossen worden, so erklärt die Präsidentin oder der Präsident die Diskussion als geschlossen.\*
 
 <sup>2</sup> Nachher darf niemand mehr das Wort über den Gegenstand ergreifen.
 
@@ -941,7 +957,7 @@ als Reglement:[^7]
 
 <sup>3</sup> Wird das Eintreten nicht bestritten, wird keine Eintretensdiskussion geführt. Das Präsidium oder der Kantonsrat kann aber eine Eintretensdiskussion beschliessen.
 
-<sup>4</sup> Besteht eine gesetzliche Pflicht, auf die Vorlage einzutreten, verweist der Präsident darauf. Nach einer Eintretensdiskussion entfällt die Abstimmung über das Eintreten.
+<sup>4</sup> Besteht eine gesetzliche Pflicht, auf die Vorlage einzutreten, verweist die Präsidentin oder der Präsident darauf. Nach einer Eintretensdiskussion entfällt die Abstimmung über das Eintreten.\*
 
 ###### Art. 94\* Spezialdiskussion
 
@@ -953,11 +969,18 @@ als Reglement:[^7]
 
 <sup>1</sup> Bei der Beratung einer Vorlage können der vorberatenden Kommission, der Regierung oder dem Präsidium Aufträge erteilt werden. Die Aufträge des Kantonsrates sind innerhalb von drei Jahren zu erfüllen. Die Regierung erstattet dem Kantonsrat jährlich Bericht über den Stand der Erfüllung der ihr erteilten Aufträge. Sie kann darin einen begründeten Antrag auf Verlängerung der Frist für die Bearbeitung stellen.\*
 
+<sup>2</sup> Die Regierung kann dem Kantonsrat beantragen, einen Auftrag abzuschreiben, wenn:\*
+
+- a) die Regierung den Auftrag erfüllt hat;
+- b) die Erfüllung des Auftrags mit einem ausserordentlichen Aufwand verbunden wäre, der bei der Erteilung des Auftrags nicht voraussehbar war;
+- c) die Erfüllung des Auftrags unverhältnismässig hohe Kosten zur Folge hätte, die bei der Erteilung des Auftrags nicht voraussehbar waren;
+- d) sich die Verhältnisse seit der Erteilung des Auftrags grundlegend verändert haben und daher auf die Erfüllung des Auftrags verzichtet werden kann.
+
 ###### Art. 96 Rückkommensanträge
 
-<sup>1</sup> Der Präsident fragt am Ende der Spezialdiskussion, ob Rückkommensanträge gestellt werden.
+<sup>1</sup> Die Präsidentin oder der Präsident fragt am Ende der Spezialdiskussion, ob Rückkommensanträge gestellt werden.\*
 
-<sup>2</sup> Der Antragsteller kann darlegen, wie er die Vorlage im Fall des Rückkommens geändert sehen will.
+<sup>2</sup> Die Antragstellerin oder der Antragsteller kann darlegen, wie sie oder er die Vorlage im Fall des Rückkommens geändert sehen will.\*
 
 ###### Art. 97 Erledigung
 
@@ -965,7 +988,7 @@ als Reglement:[^7]
 
 ###### Art. 98\* Zweimalige Beratung a) Voraussetzungen
 
-<sup>1</sup> Erlasse, die dem Referendum zu unterstellen sind, werden in zwei Lesungen beraten. Dies gilt auch, wenn das Referendum wegen Dringlichkeit ausgeschlossen wird.
+<sup>1</sup> Erlasse, die dem Referendum zu unterstellen sind, werden in zwei Lesungen beraten. Dies gilt auch, wenn ein Erlass nach Art. 68 der Kantonsverfassung vom 10. Juni 2001[^16] dringlich in Vollzug gesetzt wird.\*
 
 <sup>2</sup> Die zweite Lesung findet frühestens vier Wochen nach der ersten statt. Der Rat kann Ausnahmen beschliessen, darf aber die zweite Lesung nicht am gleichen Tag wie die erste vornehmen.
 
@@ -975,7 +998,7 @@ als Reglement:[^7]
 
 <sup>2</sup> Wird eine Bestimmung an die Kommission oder an die Regierung zurückgewiesen, so wird die erste Lesung in Bezug auf diese Bestimmung ausgesetzt.\*
 
-<sup>3</sup> Der Kommissionsberichterstatter kann Anregungen zur Prüfung auf die zweite Lesung entgegennehmen.
+<sup>3</sup> Die Kommissionsberichterstatterin oder der Kommissionsberichterstatter kann Anregungen zur Prüfung auf die zweite Lesung entgegennehmen.\*
 
 <sup>4</sup> Nach der ersten Lesung geht die Vorlage zur weiteren Prüfung an die vorberatende Kommission.
 
@@ -999,7 +1022,7 @@ als Reglement:[^7]
 
 <sup>1</sup> Die Schlussabstimmung findet in der Regel am Schluss des letzten Sessionstags statt.\*
 
-<sup>2</sup> Vor der Schlussabstimmung eröffnet der Präsident die Diskussion über die Anträge der Redaktionskommission sowie die allgemeine Diskussion, in welcher das Beratungsergebnis gewürdigt und zur Schlussabstimmung Stellung genommen werden kann.
+<sup>2</sup> Vor der Schlussabstimmung eröffnet die Präsidentin oder der Präsident die Diskussion über die Anträge der Redaktionskommission sowie die allgemeine Diskussion, in welcher das Beratungsergebnis gewürdigt und zur Schlussabstimmung Stellung genommen werden kann.\*
 
 ###### Art. 103 Einmalige Beratung a) im allgemeinen
 
@@ -1021,11 +1044,11 @@ als Reglement:[^7]
 
 ###### Art. 106\* d) Berichte
 
-<sup>1</sup> Berichte, insbesondere Amtsberichte der vom Kantonsrat beaufsichtigten Behörden, werden in der Regel abschnittweise beraten.
+<sup>1</sup> Berichte werden in der Regel abschnittweise beraten.\*
 
 <sup>2</sup> …
 
-<sup>3</sup> Nach der Spezialdiskussion stellt der Präsident Kenntnisnahme des Berichts fest.
+<sup>3</sup> Nach der Spezialdiskussion stellt die Präsidentin oder der Präsident Kenntnisnahme des Berichts fest.\*
 
 ### (3.2.3.) c) parlamentarische Vorstösse
 
@@ -1035,9 +1058,9 @@ als Reglement:[^7]
 
 <sup>2</sup> Motionen, Postulate und Interpellationen können während, Einfache Anfragen auch ausserhalb der Session eingereicht werden. Motionen und Postulate einer Kommission können mit den Anträgen zu einer Vorlage auch ausserhalb der Session eingereicht werden.
 
-<sup>2<sup>bis</sup></sup> Mehr als drei Erstunterzeichner von Motionen, Postulaten, Interpellationen und Einfachen Anfragen sind lediglich in jenen Fällen zulässig, in denen alle Erstunterzeichner einer anderen Fraktion angehören.\*
+<sup>2<sup>bis</sup></sup> Mehr als drei Erstunterzeichnende von Motionen, Postulaten, Interpellationen und Einfachen Anfragen sind lediglich in jenen Fällen zulässig, in denen alle Erstunterzeichnenden einer anderen Fraktion angehören.\*
 
-<sup>3</sup> Der Wortlaut samt Liste der Unterzeichner wird spätestens am Ende der Session zur Verfügung gestellt.
+<sup>3</sup> Der Wortlaut samt Liste der Unterzeichnenden wird spätestens am Ende der Session zur Verfügung gestellt.\*
 
 ###### Art. 108\* b) Dringlichkeit
 
@@ -1047,15 +1070,15 @@ als Reglement:[^7]
 
 ###### Art. 109 c) Rückzug, Umwandlung und Übernahme
 
-<sup>1</sup> Der Erstunterzeichner kann:
+<sup>1</sup> Die oder der Erstunterzeichnende kann:\*
 
 - a)\* eine Motion zurückziehen oder unter Anpassung des Wortlauts in ein Postulat oder in eine Interpellation umwandeln;
 - b)\* ein Postulat zurückziehen oder unter Anpassung des Wortlauts in eine Interpellation umwandeln;
 - c) eine Interpellation zurückziehen oder in eine Einfache Anfrage umwandeln.
 
-<sup>2</sup> Motionen, Postulate oder Interpellationen, die zurückgezogen oder umgewandelt werden oder deren Erstunterzeichner aus dem Rat ausgeschieden ist, können am nächsten Sitzungstag von einem Mitunterzeichner übernommen werden.
+<sup>2</sup> Motionen, Postulate oder Interpellationen, die zurückgezogen oder umgewandelt werden oder deren Erstunterzeichnende aus dem Rat ausgeschieden sind, können am nächsten Sitzungstag von einer oder einem Mitunterzeichnenden übernommen werden.\*
 
-<sup>3</sup> Einfache Anfragen können vom Fragesteller zurückgezogen werden.
+<sup>3</sup> Einfache Anfragen können von der Fragestellerin oder vom Fragesteller zurückgezogen werden.\*
 
 ###### Art. 110 d) Zulassung
 
@@ -1080,7 +1103,7 @@ als Reglement:[^7]
 
 <sup>1</sup> Die Motion oder das Postulat hat den Auftrag knapp zu umschreiben.
 
-<sup>2</sup> Der Präsident weist weitschweifige Motionen und Postulate zur Kürzung an den Erstunterzeichner zurück.\*
+<sup>2</sup> Die Präsidentin oder der Präsident weist weitschweifige Motionen und Postulate zur Kürzung an die Erstunterzeichnenden zurück.\*
 
 ###### Art. 114\* d) Stellungnahme der Regierung
 
@@ -1088,11 +1111,11 @@ als Reglement:[^7]
 
 ###### Art. 115\* e) Eintreten
 
-<sup>1</sup> Der Präsident stellt fest, ob Eintreten auf die Motion oder das Postulat bestritten wird.\*
+<sup>1</sup> Die Präsidentin oder der Präsident stellt fest, ob Eintreten auf die Motion oder das Postulat bestritten wird.\*
 
-<sup>2</sup> Wird Eintreten nicht bestritten, stellt der Präsident Eintreten des Rates auf die Motion oder das Postulat fest.\*
+<sup>2</sup> Wird Eintreten nicht bestritten, stellt die Präsidentin oder der Präsident Eintreten des Rates auf die Motion oder das Postulat fest.\*
 
-<sup>3</sup> Wird Eintreten bestritten, wird eine Eintretensdiskussion geführt. Der Erstunterzeichner erhält für höchstens 15 Minuten das Wort zur Begründung, anschliessend, wer sich an der Diskussion beteiligen will. Will die Regierung die Motion oder das Postulat bestreiten oder eine besondere Erklärung abgeben, erhält ihr Vertreter für höchstens 15 Minuten das Wort.\*
+<sup>3</sup> Wird Eintreten bestritten, wird eine Eintretensdiskussion geführt. Die oder der Erstunterzeichnende erhält für höchstens 15 Minuten das Wort zur Begründung, anschliessend, wer sich an der Diskussion beteiligen will. Will die Regierung die Motion oder das Postulat bestreiten oder eine besondere Erklärung abgeben, erhält ihre Vertreterin oder ihr Vertreter für höchstens 15 Minuten das Wort.\*
 
 <sup>4</sup> Der Kantonsrat kann eine Motion unter Anpassung des Wortlauts in ein Postulat umwandeln. Zuerst wird über Umwandlung, dann über Eintreten abgestimmt.
 
@@ -1106,20 +1129,24 @@ als Reglement:[^7]
 
 ###### Art. 118\* h) Weiterbehandlung
 
-<sup>1</sup> Die Regierung erstattet dem Kantonsrat jährlich Bericht über die gutgeheissenen Motionen und Postulate. Sie kann darin einen begründeten Antrag auf Verlängerung der Frist von drei Jahren für die Bearbeitung von einzelnen Motionen und Postulaten stellen.\*
+<sup>1</sup> Die Regierung erstattet dem Kantonsrat jährlich Bericht über die gutgeheissenen Motionen und Postulate. Sie kann darin einen begründeten Antrag auf Verlängerung der Frist von drei Jahren für die Bearbeitung von einzelnen gutgeheissenen Motionen und Postulaten stellen.\*
 
-<sup>2</sup> Der Kantonsrat kann eine Motion abschreiben, wenn:
+<sup>2</sup> Die Regierung kann dem Kantonsrat beantragen, eine gutgeheissene Motion abzuschreiben, wenn:\*
 
 - a) die Regierung dem Kantonsrat den Entwurf unterbreitet hat;
 - b) die Erfüllung des Auftrags mit einem ausserordentlichen Aufwand verbunden wäre, der bei der Gutheissung der Motion nicht voraussehbar war;
 - c) die Vorlage unverhältnismässig hohe Kosten zur Folge hätte, die bei der Gutheissung der Motion nicht voraussehbar waren;
 - d) sich die Verhältnisse seit der Gutheissung der Motion grundlegend verändert haben und daher auf die Erfüllung des Auftrags verzichtet werden kann.
 
-<sup>3</sup> Der Kantonsrat kann ein Postulat abschreiben, wenn:
+<sup>3</sup> Die Regierung kann dem Kantonsrat beantragen, ein gutgeheissenes Postulat abzuschreiben, wenn:\*
 
 - 1. die Regierung dem Kantonsrat Bericht erstattet hat;
 - 2. die Erfüllung des Auftrags mit einem ausserordentlichen Aufwand verbunden wäre, der bei der Gutheissung des Postulats nicht voraussehbar war;
 - 3. sich die Verhältnisse seit der Gutheissung des Postulats grundlegend verändert haben und daher auf die Erfüllung des Auftrags verzichtet werden kann.
+
+###### Art. 118<sup>bis</sup>\* i) unaufschiebbarer Regelungsbedarf
+
+<sup>1</sup> Bei unaufschiebbarem Regelungsbedarf im Sinn von Art. 75 der Kantonsverfassung vom 10. Juni 2001[^17] kann der Kantonsrat die Regierung mit einer Motion beauftragen, dem Kantonsrat ohne Verzug eine Vorlage zu unterbreiten, so dass die Vorlage an der nächsten Session des Kantonsrates behandelt werden kann. Eine spätere Unterbreitung bedarf der Zustimmung des Präsidiums.
 
 ###### Art. 119 Interpellation a) Einreichung
 
@@ -1127,13 +1154,13 @@ als Reglement:[^7]
 
 <sup>2</sup> Die Interpellation soll die Fragen kurz und klar umschreiben.
 
-<sup>3</sup> Der Präsident weist weitschweifige Interpellationen zur Kürzung an den Erstunterzeichner zurück.\*
+<sup>3</sup> Die Präsidentin oder der Präsident weist weitschweifige Interpellationen zur Kürzung an die Erstunterzeichnenden zurück.\*
 
 ###### Art. 120\* b) Antwort
 
-<sup>1</sup> Die Regierung antwortet in der Regel schriftlich.\*
+<sup>1</sup> Die Regierung antwortet schriftlich.\*
 
-<sup>2</sup> Sie kann im Zusammenhang mit der Behandlung einer Vorlage während höchstens fünfzehn Minuten mündlich antworten.
+<sup>2</sup> …\*
 
 <sup>3</sup> …\*
 
@@ -1141,15 +1168,15 @@ als Reglement:[^7]
 
 ###### Art. 122\* d) Diskussion
 
-<sup>1</sup> Dem Erstunterzeichner der Interpellation und allenfalls dem Vertreter der Regierung steht nach der Beantwortung eine kurze Stellungnahme von höchstens drei Minuten Dauer zu.
+<sup>1</sup> Der oder dem Erstunterzeichnenden der Interpellation und allenfalls der Vertreterin oder dem Vertreter der Regierung steht nach der Beantwortung eine kurze Stellungnahme von höchstens drei Minuten Dauer zu.\*
 
 <sup>2</sup> Der Kantonsrat kann Diskussion beschliessen.
 
 ###### Art. 123\* Einfache Anfrage
 
-<sup>1</sup> Die Einfache Anfrage enthält eine Frage über einen Gegenstand der Staatstätigkeit. Sie wird nur vom Fragesteller unterzeichnet.
+<sup>1</sup> Die Einfache Anfrage enthält Fragen über einen Gegenstand der Staatstätigkeit. Sie wird nur von der Fragestellerin oder vom Fragesteller unterzeichnet.\*
 
-<sup>2</sup> Die Antwort der Regierung soll knapp sein und wird dem Kantonsrat schriftlich zugestellt. Sie kann mündlich erfolgen, insbesondere bei der Behandlung des Amtsberichts oder einer Interpellation.
+<sup>2</sup> Die Regierung antwortet schriftlich. Die Antwort soll knapp sein und wird dem Kantonsrat elektronisch zur Verfügung gestellt.\*
 
 ###### Art. 124 Zuständigkeit von Präsidium und Kommissionen
 
@@ -1187,9 +1214,9 @@ als Reglement:[^7]
 
 ###### Art. 127<sup>bis</sup>\* Rückweisung
 
-<sup>1</sup> Der Kommissionspräsident weist weitschweifige oder Sitte und Anstand verletzende Eingaben zur Behebung der Mängel zurück.
+<sup>1</sup> Die Kommissionspräsidentin oder der Kommissionspräsident weist weitschweifige oder Sitte und Anstand verletzende Eingaben zur Behebung der Mängel zurück.\*
 
-<sup>2</sup> Er kann die Nichtbehandlung für den Fall androhen, dass die Mängel nicht innert gesetzter Frist behoben werden.
+<sup>2</sup> Sie oder er kann die Nichtbehandlung für den Fall androhen, dass die Mängel nicht innert gesetzter Frist behoben werden.\*
 
 ###### Art. 127<sup>ter</sup>\* Nichteintreten
 
@@ -1207,7 +1234,7 @@ als Reglement:[^7]
 
 ###### Art. 129 Eröffnung
 
-<sup>1</sup> Der Präsident bezeichnet vor jeder Abstimmung die Anträge und den Gang der Abstimmung.
+<sup>1</sup> Die Präsidentin oder der Präsident bezeichnet vor jeder Abstimmung die Anträge und den Gang der Abstimmung.\*
 
 <sup>2</sup> Über Einwendungen gegen den Gang der Abstimmung entscheidet der Rat, bevor über die Sache abgestimmt wird.
 
@@ -1239,11 +1266,11 @@ als Reglement:[^7]
   -  …
   -  eine Abstimmung durch Namensaufruf zu beschliessen.
 
-###### Art. 133 Stimme des Präsidenten
+###### Art. 133 Stimme der Präsidentin oder des Präsidenten\*
 
-<sup>1</sup> Der Präsident stimmt nur, wenn Stimmengleichheit festgestellt ist.
+<sup>1</sup> Die Präsidentin oder der Präsident stimmt nur, wenn Stimmengleichheit festgestellt ist.\*
 
-<sup>2</sup> Er kann stimmen, wenn eine bestimmte Stimmenzahl vorgeschrieben ist.
+<sup>2</sup> Sie oder er kann stimmen, wenn eine bestimmte Stimmenzahl vorgeschrieben ist.\*
 
 ### (3.3.2.) b) Abstimmung mit elektronischer Abstimmungsanlage\*
 
@@ -1253,19 +1280,19 @@ als Reglement:[^7]
 
 <sup>2</sup> Das Präsidium kann Richtlinien erlassen.
 
-<sup>3</sup> Vorbehalten bleiben die Bestimmungen über die Abstimmung ohne elektronische Abstimmungsanlage.[^13]
+<sup>3</sup> Vorbehalten bleiben die Bestimmungen über die Abstimmung ohne elektronische Abstimmungsanlage.[^18]
 
 ###### Art. 133<sup>ter</sup>\* Bekanntgabe des Ergebnisses a) Anzeige
 
 <sup>1</sup> Abstimmungsergebnis und Abstimmungsverhalten werden auf Bildschirmen angezeigt.
 
-<sup>2</sup> Der Präsident gibt das Abstimmungsergebnis bekannt.
+<sup>2</sup> Die Präsidentin oder der Präsident gibt das Abstimmungsergebnis bekannt.\*
 
 ###### Art. 133<sup>quater</sup>\* b) Namensliste
 
-<sup>1</sup> Abstimmungsergebnis und Abstimmungsverhalten werden in Form einer Namensliste ausgedruckt.
+<sup>1</sup> Abstimmungsergebnis und Abstimmungsverhalten werden in Form einer Namensliste festgehalten.\*
 
-<sup>2</sup> Die Namensliste wird öffentlich zugänglich gemacht.
+<sup>2</sup> Die Namensliste wird in elektronischer Form veröffentlicht.\*
 
 ### (3.3.3.) c) Abstimmung ohne elektronische Abstimmungsanlage\*
 
@@ -1273,20 +1300,20 @@ als Reglement:[^7]
 
 <sup>1</sup> Ohne die elektronische Abstimmungsanlage wird abgestimmt:
 
-- a) in besonderen Fällen auf Anordnung des Präsidenten;
+- a)\* in besonderen Fällen auf Anordnung der Präsidentin oder des Präsidenten;
 - b) wenn die Abstimmungsanlage ihren Dienst versagt.
 
 ###### Art. 134 Abstimmungsarten a) Handmehr
 
 <sup>1</sup> Durch Handerheben wird abgestimmt, soweit dieses Reglement nichts anderes vorsieht.
 
-<sup>2</sup> Wenn die Stimmenzähler nicht einstimmig erklären, dass die Mehrheit unzweifelhaft vorhanden sei, wird die Abstimmung wiederholt.
+<sup>2</sup> Wenn die Stimmenzählerinnen und Stimmenzähler nicht einstimmig erklären, dass die Mehrheit unzweifelhaft vorhanden sei, wird die Abstimmung wiederholt.\*
 
 ###### Art. 135 b) Abzählen
 
 <sup>1</sup> Durch Aufstehen zum Zweck des Abzählens wird abgestimmt:\*
 
-- a) wenn nach Wiederholung der Abstimmung die Stimmenzähler das Handmehr nicht unzweifelhaft feststellen;
+- a)\* wenn nach Wiederholung der Abstimmung die Stimmenzählerinnen und Stimmenzähler das Handmehr nicht unzweifelhaft feststellen;
 - a<sup>bis</sup>)\* wenn ein Ratsmitglied es verlangt;
 - b)\* zur Festlegung der nach Art. 132 Abs. 2 dieses Reglementes erforderlichen Stimmenanteile;
 - c)\* …
@@ -1301,46 +1328,46 @@ als Reglement:[^7]
 
 <sup>1</sup> Die Fraktionen unterbreiten dem Kantonsrat Wahlvorschläge. Vorbehalten bleibt die Zuständigkeit des Präsidiums.\*
 
-<sup>2</sup> Die Wahlvorschläge werden den Ratsmitgliedern spätestens zu Beginn der Sitzung zugestellt.
+<sup>2</sup> Die Wahlvorschläge werden den Ratsmitgliedern spätestens zu Beginn der Sitzung elektronisch zur Verfügung gestellt.\*
 
 ###### Art. 138\* Eröffnung
 
-<sup>1</sup> Zu Beginn der Wahl verweist der Präsident auf die Wahlvorschläge.
+<sup>1</sup> Zu Beginn der Wahl verweist die Präsidentin oder der Präsident auf die Wahlvorschläge.\*
 
-<sup>2</sup> Er gibt Gelegenheit, weitere Vorschläge aus der Mitte des Rates zu machen sowie die Vorschläge zu begründen und zu diskutieren.
+<sup>2</sup> Sie oder er gibt Gelegenheit, weitere Vorschläge aus der Mitte des Rates zu machen sowie die Vorschläge zu begründen und zu diskutieren.\*
 
 ###### Art. 139 Erforderliche Mehrheit
 
 <sup>1</sup> Gewählt ist, wer die absolute Mehrheit der gültigen Stimmen auf sich vereinigt.
 
-<sup>2</sup> Im ersten und zweiten Wahlgang können alle wählbaren Personen gewählt werden. Vom dritten Wahlgang an kann für einen neuen Kandidaten keine gültige Stimme mehr abgegeben werden. Vom vierten Wahlgang an kann für den Kandidaten, der im vorhergehenden Wahlgang die geringste Stimmenzahl erhalten hat, keine gültige Stimme mehr abgegeben werden. Bei Stimmengleichheit zieht der Präsident das Los.\*
+<sup>2</sup> Im ersten und zweiten Wahlgang können alle wählbaren Personen gewählt werden. Vom dritten Wahlgang an kann für eine neue Kandidatin oder einen neuen Kandidaten keine gültige Stimme mehr abgegeben werden. Vom vierten Wahlgang an kann für die Kandidatin oder den Kandidaten, der im vorhergehenden Wahlgang die geringste Stimmenzahl erhalten hat, keine gültige Stimme mehr abgegeben werden. Bei Stimmengleichheit zieht die Präsidentin oder der Präsident das Los.\*
 
 ###### Art. 140\* Offene Wahl
 
-<sup>1</sup> Die Stimmenzähler sowie die ständigen und die vorberatenden Kommissionen werden in offener Abstimmung gewählt.
+<sup>1</sup> Die Stimmenzählerinnen und Stimmenzähler sowie die ständigen und die vorberatenden Kommissionen werden in offener Abstimmung gewählt.\*
 
-<sup>2</sup> Stimmenzähler und Kommissionen werden gesamthaft gewählt, wenn der Rat nicht Einzelwahl beschliesst.
+<sup>2</sup> Stimmenzählerinnen und Stimmenzähler sowie Kommissionen werden gesamthaft gewählt, wenn der Rat nicht Einzelwahl beschliesst.\*
 
 ###### Art. 141 Geheime Wahl a) im allgemeinen
 
-<sup>1</sup> Wahlen und Genehmigungen von Wahlen sind geheim, soweit dieses Reglement nicht offene Stimmabgabe vorschreibt. Der Präsident stimmt mit.\*
+<sup>1</sup> Wahlen und Genehmigungen von Wahlen sind geheim, soweit dieses Reglement nicht offene Stimmabgabe vorschreibt. Die Präsidentin oder der Präsident stimmt mit.\*
 
-<sup>2</sup> Die Stimmenzähler übergeben den an ihrem Platz anwesenden Mitgliedern den Stimmzettel. Der Präsident gibt die Zahl der ausgeteilten Stimmzettel unverzüglich bekannt.
+<sup>2</sup> Die Stimmenzählerinnen und Stimmenzähler übergeben den an ihrem Platz anwesenden Mitgliedern den Stimmzettel. Die Präsidentin oder der Präsident gibt die Zahl der ausgeteilten Stimmzettel unverzüglich bekannt.\*
 
-<sup>3</sup> Die Weibel sammeln die Stimmzettel ein und übergeben sie den Stimmenzählern. Wurden mehr Stimmzettel eingesammelt als ausgeteilt, ist der Wahlgang nichtig.\*
+<sup>3</sup> Die Weibelinnen und Weibel sammeln bei den an ihrem Platz anwesenden Mitgliedern die Stimmzettel ein und übergeben sie den Stimmenzählerinnen und Stimmenzählern. Wurden mehr Stimmzettel eingesammelt als ausgeteilt, ist der Wahlgang nichtig.\*
 
 ###### Art. 142 b) Bekanntgabe des Ergebnisses
 
-<sup>1</sup> Der Präsident eröffnet dem Rat nach dem Wahlgang die Zahl:
+<sup>1</sup> Die Präsidentin oder der Präsident eröffnet dem Rat nach dem Wahlgang die Zahl:\*
 
 - a) der ausgeteilten Stimmzettel;
 - b) der eingegangenen Stimmzettel;
 - c) der leeren und der ungültigen Stimmzettel;
 - d) der gültigen Stimmzettel;
 - e) des absoluten Mehrs;
-- f) der auf die Kandidaten entfallenen Stimmen. Kandidaten, die weniger als sieben Stimmen erhalten haben, werden ohne Namensangabe als Vereinzelte aufgeführt.
+- f)\* der auf die Kandidatinnen und Kandidaten entfallenen Stimmen. Kandidatinnen und Kandidaten, die weniger als sieben Stimmen erhalten haben, werden ohne Namensangabe als Vereinzelte aufgeführt.
 
-<sup>2</sup> Der Präsident hält fest, wer gewählt ist.
+<sup>2</sup> Die Präsidentin oder der Präsident hält fest, wer gewählt ist.\*
 
 ###### Art. 143 c) Listenwahl
 
@@ -1352,7 +1379,7 @@ als Reglement:[^7]
 
 <sup>3<sup>bis</sup></sup> Ungültig sind Stimmzettel, auf denen die Zahl der angekreuzten Namen die Zahl der zu wählenden Personen übersteigt. Bei unterschiedlichen Wahlen, die auf demselben Stimmzettel aufgeführt werden, bezieht sich die Ungültigkeit nur auf die betroffene Wahl.\*
 
-<sup>4</sup> Erreichen mehr Personen, als zu wählen sind, das absolute Mehr, so fällt der Kandidat mit der geringsten Stimmenzahl aus der Wahl. Bei Stimmengleichheit zieht der Präsident das Los.
+<sup>4</sup> Erreichen mehr Personen, als zu wählen sind, das absolute Mehr, so fällt die Kandidatin oder der Kandidat mit der geringsten Stimmenzahl aus der Wahl. Bei Stimmengleichheit zieht die Präsidentin oder der Präsident das Los.\*
 
 ###### Art. 143<sup>bis</sup>\* d) Eidesleistung
 
@@ -1362,7 +1389,7 @@ als Reglement:[^7]
 
 ###### Art. 144\* Kurzprotokoll
 
-<sup>1</sup> Die Parlamentsdienste veröffentlichen nach Sessionsschluss im Amtsblatt[^14] ein Kurzprotokoll über die Verhandlungen des Kantonsrates.\*
+<sup>1</sup> Die Parlamentsdienste veröffentlichen nach Sessionsschluss im Amtsblatt[^19] ein Kurzprotokoll über die Verhandlungen des Kantonsrates.\*
 
 <sup>2</sup> Für Beschlüsse, die nicht in der Gesetzessammlung veröffentlicht werden, ist das Kurzprotokoll massgebend.
 
@@ -1371,7 +1398,7 @@ als Reglement:[^7]
 <sup>1</sup> Das Kantonsratsprotokoll enthält:
 
 - a) die Bezeichnung der Beratungsgegenstände und -unterlagen;
-- b) die Namen der Sprecher mit dem wesentlichen Inhalt ihrer Ausführungen sowie mit dem Wortlaut der während der Beratung gestellten Anträge;
+- b)\* die Namen der Sprecherinnen und Sprecher mit dem wesentlichen Inhalt ihrer Ausführungen sowie mit dem Wortlaut der während der Beratung gestellten Anträge;
 - c) die Entscheidung des Rates über die Anträge.
 
 <sup>2</sup> Abstimmungsergebnis und Abstimmungsverhalten werden angegeben, wenn elektronisch abgestimmt wurde. Das Abstimmungsergebnis wird angegeben, wenn abgezählt oder geheim gewählt wurde, zusätzlich das Abstimmungsverhalten bei Abstimmung durch Namensaufruf.
@@ -1406,9 +1433,9 @@ als Reglement:[^7]
 
 <sup>2</sup> Der Kantonsrat kann in besonderen Fällen ein Wortprotokoll beschliessen.
 
-###### Art. 149<sup>bis</sup>\* b) Speicherung und Löschung\*
+###### Art. 149<sup>bis</sup>\* b) Speicherung\*
 
-<sup>1</sup> Die elektronischen Aufzeichnungen der Verhandlungen des Kantonsrates und die elektronischen Daten der Abstimmungen werden gespeichert, bis das Kantonsratsprotokoll massgeblich geworden ist, anschliessend gelöscht.\*
+<sup>1</sup> Die elektronischen Aufzeichnungen der Verhandlungen des Kantonsrates und die elektronischen Daten der Abstimmungen werden wenigstens so lange gespeichert, bis das Kantonsratsprotokoll massgeblich geworden ist.\*
 
 # (4.) IV. Entschädigungen
 
@@ -1436,13 +1463,13 @@ als Reglement:[^7]
 
 <sup>1</sup> Mitglieder des Kantonsrates, die im Auftrag des Präsidiums oder einer Kommission Besichtigungen, Befragungen und Besprechungen durchführen, erhalten Taggeld und Entfernungszuschlag oder Fahrtentschädigung wie für Sitzungen.\*
 
-<sup>2</sup> Mitglieder des Präsidiums, die keine Funktions- oder Aufwandentschädigung erhalten, erhalten Taggeld und Entfernungszuschlag oder Fahrtentschädigung, wenn sie den Kantonsrat an einem Anlass vertreten.\*
+<sup>2</sup> Mitglieder des Präsidiums, die keine Funktionsentschädigung erhalten, erhalten Taggeld und Entfernungszuschlag oder Fahrtentschädigung, wenn sie den Kantonsrat an einem Anlass vertreten.\*
 
 ###### Art. 152\* Kontrolle
 
 <sup>1</sup> Die Entschädigungen für Sitzungen des Kantonsrates werden aufgrund der Anwesenheitskontrolle ausgerichtet.
 
-<sup>2</sup> Die weiteren Entschädigungen werden aufgrund der vom Kommissionspräsidenten, von der Geschäftsführerin oder vom Geschäftsführer oder von den Parlamentsdiensten geprüften Listen ausgerichtet.\*
+<sup>2</sup> Die weiteren Entschädigungen werden aufgrund der von der Kommissionspräsidentin oder dem Kommissionspräsidenten, von der Geschäftsführerin oder dem Geschäftsführer oder von den Parlamentsdiensten geprüften Listen ausgerichtet.\*
 
 ###### Art. 153 Verpflegung und Unterkunft
 
@@ -1454,7 +1481,7 @@ als Reglement:[^7]
 
 <sup>1</sup> In Härtefällen wird Mitgliedern des Kantonsrates, die wegen der Teilnahme an Sitzungen oder der Übernahme besonderer Aufträge einen Verdienstausfall erleiden, eine zusätzliche Entschädigung von höchstens zwei Dritteln des Taggeldes ausgerichtet.
 
-<sup>2</sup> Die Ausrichtung der zusätzlichen Entschädigung ordnet der Präsident der Fraktion an, der das Mitglied angehört.
+<sup>2</sup> Die Ausrichtung der zusätzlichen Entschädigung ordnet die Präsidentin oder der Präsident der Fraktion an, der das Mitglied angehört.\*
 
 ###### Art. 154<sup>bis</sup>\* Mitglieder der Vertretungen
 
@@ -1462,23 +1489,23 @@ als Reglement:[^7]
 
 <sup>2</sup> Die Entschädigung richtet sich nach den Bestimmungen von Art. 150 dieses Reglementes.\*
 
-## (4.2.) 2. Präsidenten und Berichterstatter
+## (4.2.) 2. Präsidentinnen und Präsidenten sowie Berichterstatterinnen und Berichterstatter\*
 
 ###### Art. 155\* Doppeltes Taggeld
 
-<sup>1</sup> Der Präsident des Kantonsrates und die Kommissionspräsidenten erhalten für die von ihnen geleiteten Sitzungen das doppelte Taggeld.
+<sup>1</sup> Die Präsidentin oder der Präsident des Kantonsrates sowie die Kommissionspräsidentinnen und die Kommissionspräsidenten erhalten für die von ihnen geleiteten Sitzungen das doppelte Taggeld.\*
 
 ###### Art. 156\* Funktionsentschädigung
 
-<sup>1</sup> Präsident und Vizepräsident des Kantonsrates erhalten eine Aufwandentschädigung je Amtsjahr.\*
+<sup>1</sup> Die Präsidentin oder der Präsident und die Vizepräsidentin oder der Vizepräsident des Kantonsrates erhalten eine Funktionsentschädigung je Amtsjahr.\*
 
-<sup>2</sup> Die Präsidenten der ständigen Kommissionen erhalten eine Aufwandentschädigung je Jahr.
+<sup>2</sup> Die Präsidentinnen und Präsidenten der ständigen Kommissionen erhalten eine Funktionsentschädigung je Jahr.\*
 
-<sup>3</sup> Das Präsidium legt die Höhe fest.
+<sup>3</sup> Das Präsidium legt die Höhe der Funktionsentschädigungen fest.\*
 
 ###### Art. 157 Ausserordentliche Entschädigung
 
-<sup>1</sup> Das Präsidium kann Präsidenten und Berichterstattern von Kommissionen eine ausserordentliche Entschädigung zusprechen, wenn sie durch ihre Aufgabe ungewöhnlich beansprucht werden.
+<sup>1</sup> Das Präsidium kann Präsidentinnen und Präsidenten sowie Berichterstatterinnen und Berichterstattern von Kommissionen eine ausserordentliche Entschädigung zusprechen, wenn sie durch ihre Aufgabe ungewöhnlich beansprucht werden.\*
 
 ## (4.3.) 3. Fraktionen
 
@@ -1495,13 +1522,13 @@ als Reglement:[^7]
 
 <sup>3</sup> Zur Vorbereitung der Beratung anspruchsvoller Vorlagen kann das Präsidium die Ausrichtung der Entschädigung für eine zusätzliche Fraktionssitzung beschliessen.
 
-###### Art. 158<sup>bis</sup>\* b) Präsidenten
+###### Art. 158<sup>bis</sup>\* b) Präsidentinnen und Präsidenten\*
 
-<sup>1</sup> Die Fraktionspräsidenten erhalten für die von ihnen geleiteten Fraktionssitzungen das doppelte Taggeld.
+<sup>1</sup> Die Fraktionspräsidentinnen und Fraktionspräsidenten erhalten für die von ihnen geleiteten Fraktionssitzungen das doppelte Taggeld.\*
 
-<sup>2</sup> Sie erhalten eine Aufwandentschädigung je Jahr.
+<sup>2</sup> Sie erhalten eine Funktionsentschädigung je Jahr.\*
 
-<sup>3</sup> Das Präsidium legt die Höhe der Aufwandentschädigung fest.
+<sup>3</sup> Das Präsidium legt die Höhe der Funktionsentschädigung fest.\*
 
 ###### Art. 158<sup>ter</sup>\* c) Berechnung
 
@@ -1515,7 +1542,7 @@ als Reglement:[^7]
 
 ### (4.3.2.) b) übrige Fraktionstätigkeit
 
-###### Art. 159 Fraktionsvergütung[^15]
+###### Art. 159 Fraktionsvergütung[^20]
 
 <sup>1</sup> Die Fraktion erhält vom Staat eine jährliche Vergütung für die Vorbereitung der Ratsgeschäfte.
 
@@ -1533,7 +1560,7 @@ als Reglement:[^7]
 
 ###### Art. 162 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Reglement des Grossen Rates vom 5. Mai 1953[^16] wird aufgehoben.
+<sup>1</sup> Das Reglement des Grossen Rates vom 5. Mai 1953[^21] wird aufgehoben.
 
 ###### Art. 163 Vollzugsbeginn
 
@@ -1558,23 +1585,61 @@ nGS 14–85
 | Art. 2, Abs. 1, f) | geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
 | Art. 2, Abs. 1, g) | geändert | 2016-054 | 26.04.2016 | 01.06.2016 |
 | Art. 3 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
+| Art. 3, Abs. 1 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 3, Abs. 2 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 3, Abs. 2, a) | eingefügt | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 3, Abs. 2, b) | eingefügt | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 3, Abs. 2, c) | eingefügt | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 3, Abs. 2, d) | eingefügt | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 3, Abs. 3 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 4 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
+| Art. 4, Abs. 1 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 5 | geändert | 41–35 | 04.04.2006 | *keine Angabe* |
+| Art. 5 | Artikeltitel geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 5, Abs. 1 | geändert | 2023-038 | 14.06.2023 | 01.07.2023 |
+| Art. 5, Abs. 1 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 5, Abs. 2 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 5, Abs. 3 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 6 | Artikeltitel geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 6, Abs. 1 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 7 | geändert | 45–83 | 22.09.2010 | *keine Angabe* |
+| Art. 7, Abs. 1, c) | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 7, Abs. 1, c<sup>bis</sup>) | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
+| Art. 7, Abs. 1, c<sup>bis</sup>) | geändert | 2023-038 | 14.06.2023 | 01.07.2023 |
+| Art. 7, Abs. 1, c<sup>bis</sup>) | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 7, Abs. 1, c<sup>quater</sup> | eingefügt | 2015-002 | 26.11.2014 | 26.11.2014 |
 | Art. 7, Abs. 1, c<sup>quinquies</sup>) | eingefügt | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 7, Abs. 1, g) | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Art. 7, Abs. 1, g) | geändert | 2016-054 | 26.04.2016 | 01.06.2016 |
 | Art. 7, Abs. 1, g) | geändert | 2020-040 | 20.05.2020 | 01.06.2020 |
 | Art. 7, Abs. 1, g<sup>bis</sup>) | eingefügt | 2020-040 | 20.05.2020 | 01.06.2020 |
+| Art. 7, Abs. 1, g<sup>bis</sup>) | geändert | 2023-038 | 14.06.2023 | 01.07.2023 |
 | Art. 7, Abs. 1, h) | eingefügt | 2016-036 | 03.06.2015 | 01.06.2016 |
+| Art. 7, Abs. 1, h) | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 7, Abs. 2 | geändert | 2023-038 | 14.06.2023 | 01.07.2023 |
+| Art. 7, Abs. 2<sup>bis</sup> | eingefügt | 2023-038 | 14.06.2023 | 01.07.2023 |
+| Art. 7, Abs. 3 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 7, Abs. 4 | eingefügt | 2016-054 | 26.04.2016 | 01.06.2016 |
 | Art. 7, Abs. 5 | eingefügt | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 8 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
+| Art. 8 | Artikeltitel geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 8, Abs. 1 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 8, Abs. 2 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 8, Abs. 3 | geändert | 2020-040 | 20.05.2020 | 01.06.2020 |
+| Art. 8, Abs. 3 | geändert | 2023-038 | 14.06.2023 | 01.07.2023 |
+| Art. 8, Abs. 3 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 8, Abs. 4 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 9 | Artikeltitel geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 9, Abs. 1 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 10 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
+| Art. 10 | Artikeltitel geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 10, Abs. 1 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 10, Abs. 2 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 11 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
+| Art. 11 | Artikeltitel geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 11, Abs. 1 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 11, Abs. 2 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 11, Abs. 3 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 12 | geändert | 43–82 | 16.04.2008 | *keine Angabe* |
 | Art. 12, Abs. 1, d<sup>bis</sup>) | aufgehoben | 2016-054 | 26.04.2016 | 01.06.2016 |
 | Art. 13 | aufgehoben | 30–2 | 01.12.1994 | *keine Angabe* |
@@ -1593,6 +1658,7 @@ nGS 14–85
 | Art. 14<sup>bis</sup> | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 14<sup>bis</sup>, Abs. 1 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 14<sup>bis</sup>, Abs. 2 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 14<sup>bis</sup>, Abs. 2 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 14<sup>ter</sup> | aufgehoben | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 15 | geändert | 46–50 | 14.02.2011 | *keine Angabe* |
 | Art. 15, Abs. 1 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
@@ -1636,39 +1702,64 @@ nGS 14–85
 | Art. 18, Abs. 2 | eingefügt | 2016-054 | 26.04.2016 | 01.06.2016 |
 | Art. 19 | geändert | 43–82 | 16.04.2008 | *keine Angabe* |
 | Art. 19, Abs. 1 | geändert | 2016-054 | 26.04.2016 | 01.06.2016 |
+| Art. 19, Abs. 1 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 19, Abs. 2 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 19<sup>bis</sup> | eingefügt | 43–82 | 16.04.2008 | *keine Angabe* |
+| Art. 19<sup>bis</sup>, Abs. 1 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 19<sup>bis</sup>, Abs. 2 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 19<sup>bis</sup>, Abs. 2, b) | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 19<sup>ter</sup> | eingefügt | 43–82 | 16.04.2008 | *keine Angabe* |
+| Art. 20, Abs. 2 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 20, Abs. 4 | aufgehoben | 34–1 | 03.12.1998 | *keine Angabe* |
 | Art. 21 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 21 | Artikeltitel geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 21, Abs. 1 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 21, Abs. 1 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 21, Abs. 2 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 21<sup>bis</sup> | eingefügt | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 21<sup>bis</sup> | Artikeltitel geändert | 2023-038 | 14.06.2023 | 01.07.2023 |
+| Art. 21<sup>bis</sup>, Abs. 1 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 21<sup>ter</sup> | eingefügt | 2023-038 | 14.06.2023 | 01.07.2023 |
 | Art. 22 | geändert | 22–1 | 27.11.1986 | *keine Angabe* |
 | Art. 23, Abs. 1, b) | geändert | 34–1 | 03.12.1998 | *keine Angabe* |
+| Art. 23, Abs. 1, b) | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 23, Abs. 1, e) | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 23, Abs. 2 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 23, Abs. 3 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 23<sup>bis</sup> | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
+| Art. 23<sup>bis</sup> | Artikeltitel geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 23<sup>bis</sup>, Abs. 1 | geändert | 2023-038 | 14.06.2023 | 01.07.2023 |
+| Art. 23<sup>bis</sup>, Abs. 1 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 23<sup>bis</sup>, Abs. 2 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Gliederungstitel 1.3<sup>bis</sup>. | geändert | 39–98 | 21.09.2004 | *keine Angabe* |
 | Art. 23<sup>ter</sup> | geändert | 43–82 | 16.04.2008 | *keine Angabe* |
 | Art. 23<sup>quater</sup> | geändert | 43–82 | 16.04.2008 | *keine Angabe* |
 | Art. 23<sup>quater</sup>, Abs. 2 | geändert | 2016-054 | 26.04.2016 | 01.06.2016 |
 | Art. 24 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 25 | geändert | 39–98 | 21.09.2004 | *keine Angabe* |
+| Art. 25, Abs. 3 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 26 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 28 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
+| Art. 29, Abs. 2 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 31<sup>bis</sup> | geändert | 45–83 | 22.09.2010 | *keine Angabe* |
+| Art. 31<sup>bis</sup>, Abs. 1, a) | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 31<sup>ter</sup> | eingefügt | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 31<sup>ter</sup>, Abs. 1 | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Art. 32 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
+| Art. 32, Abs. 1, b) | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 35 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 35 | aufgehoben | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Art. 36 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 36, Abs. 1 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 36, Abs. 2 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 36, Abs. 2 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 36, Abs. 2, b) | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 36, Abs. 3 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Gliederungstitel 1.6. | geändert | 34–1 | 03.12.1998 | *keine Angabe* |
 | Art. 37 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
+| Art. 37, Abs. 2 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 38 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
+| Art. 38, Abs. 3 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 39 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 40 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 41 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
@@ -1678,19 +1769,30 @@ nGS 14–85
 | Art. 42, Abs. 1 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 42, Abs. 2 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 43 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
+| Art. 43 | Artikeltitel geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 43, Abs. 1 | aufgehoben | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Art. 43, Abs. 2 | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Art. 43, Abs. 2 | geändert | 2020-040 | 20.05.2020 | 01.06.2020 |
+| Art. 43, Abs. 2 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 43, Abs. 3 | geändert | 2020-040 | 20.05.2020 | 01.06.2020 |
+| Art. 43, Abs. 3 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 44 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
+| Art. 44, Abs. 1 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 45 | geändert | 45–83 | 22.09.2010 | *keine Angabe* |
 | Art. 45 | aufgehoben | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Art. 45<sup>bis</sup> | eingefügt | 2016-036 | 03.06.2015 | 01.06.2016 |
+| Art. 45<sup>bis</sup> | Artikeltitel geändert | 2023-038 | 14.06.2023 | 01.07.2023 |
 | Art. 45<sup>bis</sup>, Abs. 1 | geändert | 2020-040 | 20.05.2020 | 01.06.2020 |
+| Art. 45<sup>bis</sup>, Abs. 1 | geändert | 2023-038 | 14.06.2023 | 01.07.2023 |
+| Art. 45<sup>bis</sup>, Abs. 1 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 45<sup>bis</sup>, Abs. 2 | geändert | 2023-038 | 14.06.2023 | 01.07.2023 |
 | Art. 45<sup>bis</sup>, Abs. 2, a) | geändert | 2020-040 | 20.05.2020 | 01.06.2020 |
 | Art. 45<sup>bis</sup>, Abs. 2, a<sup>bis</sup>) | eingefügt | 2020-040 | 20.05.2020 | 01.06.2020 |
+| Art. 45<sup>bis</sup>, Abs. 2, a<sup>bis</sup>) | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 45<sup>bis</sup>, Abs. 2, b) | geändert | 2020-040 | 20.05.2020 | 01.06.2020 |
 | Art. 45<sup>bis</sup>, Abs. 2, c) | geändert | 2020-040 | 20.05.2020 | 01.06.2020 |
+| Art. 45<sup>bis</sup>, Abs. 2, c) | geändert | 2023-038 | 14.06.2023 | 01.07.2023 |
+| Art. 45<sup>bis</sup>, Abs. 2, d) | eingefügt | 2023-038 | 14.06.2023 | 01.07.2023 |
 | Art. 45<sup>ter</sup> | eingefügt | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Art. 46 | geändert | 43–82 | 16.04.2008 | *keine Angabe* |
 | Art. 46 | aufgehoben | 2016-036 | 03.06.2015 | 01.06.2016 |
@@ -1699,29 +1801,40 @@ nGS 14–85
 | Art. 46<sup>bis</sup>, Abs. 1, b<sup>bis</sup>) | eingefügt | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Art. 46<sup>bis</sup>, Abs. 1, e) | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Art. 46<sup>bis</sup>, Abs. 1, e<sup>bis</sup>) | eingefügt | 2016-036 | 03.06.2015 | 01.06.2016 |
+| Art. 46<sup>bis</sup>, Abs. 1, f) | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 48 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 49 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 49<sup>bis</sup> | eingefügt | 2021-091 | 01.12.2021 | 01.01.2022 |
 | Art. 50, Abs. 1 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 50, Abs. 1 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 50, Abs. 2 | geändert | 34–1 | 03.12.1998 | *keine Angabe* |
 | Art. 51 | geändert | 43–82 | 16.04.2008 | *keine Angabe* |
 | Art. 51 | Artikeltitel geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 51 | Artikeltitel geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 51, Abs. 1 | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Art. 51, Abs. 1 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 51, Abs. 2 | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Art. 51, Abs. 2 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 51, Abs. 2 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 51, Abs. 2, a) | eingefügt | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Art. 51, Abs. 2, a) | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 51, Abs. 2, a) | geändert | 2023-038 | 14.06.2023 | 01.07.2023 |
 | Art. 51, Abs. 2, b) | eingefügt | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Art. 51, Abs. 2, b) | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 51, Abs. 3 | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Art. 51, Abs. 3 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 51, Abs. 3 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 52 | Artikeltitel geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 52, Abs. 1 | geändert | 34–1 | 03.12.1998 | *keine Angabe* |
+| Art. 52, Abs. 1 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 52, Abs. 2 | geändert | 34–1 | 03.12.1998 | *keine Angabe* |
 | Art. 52, Abs. 2 | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Art. 52, Abs. 2 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 52, Abs. 2 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 53, Abs. 1 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 53, Abs. 2 | geändert | 34–1 | 03.12.1998 | *keine Angabe* |
 | Art. 53, Abs. 2 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 53, Abs. 2 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 54 | geändert | 43–82 | 16.04.2008 | *keine Angabe* |
 | Art. 54 | aufgehoben | 2016-054 | 26.04.2016 | 01.06.2016 |
 | Art. 55 | Artikeltitel geändert | 22–1 | 27.11.1986 | *keine Angabe* |
@@ -1729,23 +1842,34 @@ nGS 14–85
 | Art. 55, Abs. 1 | geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
 | Art. 55, Abs. 2 | geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
 | Art. 55, Abs. 2 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 55, Abs. 2 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 55, Abs. 3 | eingefügt | 2015-002 | 26.11.2014 | 26.11.2014 |
 | Art. 55, Abs. 3 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 55, Abs. 3 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 55, Abs. 4 | eingefügt | 2015-002 | 26.11.2014 | 26.11.2014 |
 | Art. 55<sup>bis</sup> | eingefügt | 34–1 | 03.12.1998 | *keine Angabe* |
 | Art. 55<sup>bis</sup>, Abs. 1 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 55<sup>bis</sup>, Abs. 2 | geändert | 2023-038 | 14.06.2023 | 01.07.2023 |
+| Art. 55<sup>bis</sup>, Abs. 2 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 57, Abs. 1 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 57, Abs. 1 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 58 | geändert | 45–83 | 22.09.2010 | *keine Angabe* |
+| Art. 58, Abs. 3 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 59, Abs. 2 | geändert | 22–1 | 27.11.1986 | *keine Angabe* |
 | Art. 59, Abs. 2 | geändert | 22–1 | 27.11.1986 | *keine Angabe* |
+| Art. 59, Abs. 2, b) | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Gliederungstitel 2.3. | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 60 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 61 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 61, Abs. 1 | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Art. 61, Abs. 1 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 61, Abs. 1 | geändert | 2023-038 | 14.06.2023 | 01.07.2023 |
+| Art. 61, Abs. 1 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 62 | geändert | 43–82 | 16.04.2008 | *keine Angabe* |
 | Art. 62, Abs. 3 | geändert | 2016-054 | 26.04.2016 | 01.06.2016 |
 | Art. 63 | geändert | 43–82 | 16.04.2008 | *keine Angabe* |
+| Art. 63, Abs. 1 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 63, Abs. 2 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 64 | geändert | 34–1 | 03.12.1998 | *keine Angabe* |
 | Art. 64, Abs. 1 | geändert | 22–1 | 27.11.1986 | *keine Angabe* |
 | Art. 64, Abs. 1 | geändert | 34–1 | 03.12.1998 | *keine Angabe* |
@@ -1765,12 +1889,15 @@ nGS 14–85
 | Art. 66, Abs. 1 | geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
 | Art. 66<sup>bis</sup> | eingefügt | 2015-002 | 26.11.2014 | 26.11.2014 |
 | Art. 66<sup>bis</sup>, Abs. 1 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 66<sup>bis</sup>, Abs. 1 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 66<sup>bis</sup>, Abs. 2 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 67 | geändert | 43–82 | 16.04.2008 | *keine Angabe* |
 | Art. 67 | Artikeltitel geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 67, Abs. 1 | geändert | 2023-038 | 14.06.2023 | 01.07.2023 |
 | Art. 67, Abs. 1, a) | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 67, Abs. 1, b) | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 67, Abs. 1, c) | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 67, Abs. 1, d) | aufgehoben | 2023-038 | 14.06.2023 | 01.07.2023 |
 | Art. 67, Abs. 2 | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Art. 67, Abs. 2 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 67, Abs. 2, a) | eingefügt | 2016-036 | 03.06.2015 | 01.06.2016 |
@@ -1778,6 +1905,8 @@ nGS 14–85
 | Art. 67, Abs. 2, b) | eingefügt | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Art. 67, Abs. 2, b) | aufgehoben | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 67, Abs. 3 | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
+| Art. 67, Abs. 3 | geändert | 2023-038 | 14.06.2023 | 01.07.2023 |
+| Art. 67, Abs. 4 | geändert | 2023-038 | 14.06.2023 | 01.07.2023 |
 | Gliederungstitel 3. | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 68 | geändert | 46–99 | 28.09.2011 | 01.06.2012 |
 | Art. 68, Abs. 1 | geändert | 2016-054 | 26.04.2016 | 01.06.2016 |
@@ -1792,81 +1921,139 @@ nGS 14–85
 | Art. 72, Abs. 2 | geändert | 2022-063 | 30.11.2022 | 30.11.2022 |
 | Art. 72, Abs. 3 | geändert | 2022-063 | 30.11.2022 | 30.11.2022 |
 | Art. 73 | geändert | 39–98 | 21.09.2004 | *keine Angabe* |
+| Art. 73, Abs. 3 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 74, Abs. 1 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 75 | geändert | 37–1 | 29.11.2001 | *keine Angabe* |
+| Art. 75, Abs. 1 | geändert | 2023-038 | 14.06.2023 | 01.07.2023 |
+| Art. 75, Abs. 1 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 75, Abs. 2 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 75, Abs. 4 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 76 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
+| Art. 76, Abs. 2 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 77 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
+| Art. 78 | Artikeltitel geändert | 2023-038 | 14.06.2023 | 01.07.2023 |
+| Art. 78, Abs. 1 | geändert | 2023-038 | 14.06.2023 | 01.07.2023 |
 | Art. 78, Abs. 2 | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
+| Art. 78, Abs. 3 | geändert | 2023-038 | 14.06.2023 | 01.07.2023 |
 | Art. 79 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
+| Art. 79, Abs. 1 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 79, Abs. 2 | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
+| Art. 79, Abs. 3 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 80 | aufgehoben | 37–76 | 25.09.2002 | *keine Angabe* |
+| Art. 80, Abs. 2 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 81, Abs. 1 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 82 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 82, Abs. 3 | geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
+| Art. 82, Abs. 3 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 83 | geändert | 41–35 | 04.04.2006 | *keine Angabe* |
 | Art. 83 | Artikeltitel geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
+| Art. 83, Abs. 2, a) | geändert | 2023-038 | 14.06.2023 | 01.07.2023 |
 | Art. 83, Abs. 2, b) | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 83, Abs. 2, b) | geändert | 2023-038 | 14.06.2023 | 01.07.2023 |
 | Art. 84 | geändert | 41–35 | 04.04.2006 | *keine Angabe* |
 | Art. 84 | Artikeltitel geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
 | Art. 84, Abs. 1 | geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
+| Art. 84, Abs. 1 | geändert | 2023-038 | 14.06.2023 | 01.07.2023 |
 | Art. 84, Abs. 2 | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Art. 84, Abs. 2 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 84, Abs. 2 | geändert | 2023-038 | 14.06.2023 | 01.07.2023 |
+| Art. 84, Abs. 2 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 85 | Artikeltitel geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
 | Art. 85, Abs. 1 | geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
 | Art. 85, Abs. 1<sup>bis</sup> | eingefügt | 2015-002 | 26.11.2014 | 26.11.2014 |
 | Art. 85<sup>bis</sup> | eingefügt | 2015-002 | 26.11.2014 | 26.11.2014 |
+| Art. 86, Abs. 1 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 86, Abs. 2 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 86, Abs. 3 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 87 | geändert | 45–83 | 22.09.2010 | *keine Angabe* |
+| Art. 87, Abs. 1 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 87, Abs. 2 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 88 | Artikeltitel geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 88, Abs. 1 | geändert | 34–1 | 03.12.1998 | *keine Angabe* |
+| Art. 88, Abs. 1 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 89 | geändert | 41–65 | 26.09.2006 | *keine Angabe* |
+| Art. 89, Abs. 2 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 89, Abs. 3 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 90, Abs. 1 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 91 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 91, Abs. 1 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 91, Abs. 2 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 93 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 93, Abs. 2 | geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
+| Art. 93, Abs. 4 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 94 | geändert | 41–65 | 26.09.2006 | *keine Angabe* |
 | Art. 95, Abs. 1 | geändert | 34–1 | 03.12.1998 | *keine Angabe* |
 | Art. 95, Abs. 1 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 95, Abs. 2 | eingefügt | 2023-038 | 14.06.2023 | 01.07.2023 |
+| Art. 96, Abs. 1 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 96, Abs. 2 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 97, Abs. 1 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 98 | geändert | 43–82 | 16.04.2008 | *keine Angabe* |
+| Art. 98, Abs. 1 | geändert | 2023-038 | 14.06.2023 | 01.07.2023 |
 | Art. 99, Abs. 2 | geändert | 34–1 | 03.12.1998 | *keine Angabe* |
+| Art. 99, Abs. 3 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 100, Abs. 1 | geändert | 34–1 | 03.12.1998 | *keine Angabe* |
 | Art. 101 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 102, Abs. 1 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 102, Abs. 2 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 104 | geändert | 43–82 | 16.04.2008 | *keine Angabe* |
 | Art. 104 | Artikeltitel geändert | 2016-054 | 26.04.2016 | 01.06.2016 |
 | Art. 104, Abs. 1 | geändert | 2016-054 | 26.04.2016 | 01.06.2016 |
 | Art. 105 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 106 | geändert | 46–50 | 14.02.2011 | *keine Angabe* |
+| Art. 106, Abs. 1 | geändert | 2023-038 | 14.06.2023 | 01.07.2023 |
+| Art. 106, Abs. 3 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 107 | geändert | 41–35 | 04.04.2006 | *keine Angabe* |
 | Art. 107, Abs. 2<sup>bis</sup> | eingefügt | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 107, Abs. 2<sup>bis</sup> | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 107, Abs. 3 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 108 | geändert | 41–65 | 26.09.2006 | *keine Angabe* |
+| Art. 109, Abs. 1 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 109, Abs. 1, a) | geändert | 26–30 | 20.02.1991 | *keine Angabe* |
 | Art. 109, Abs. 1, b) | geändert | 26–30 | 20.02.1991 | *keine Angabe* |
+| Art. 109, Abs. 2 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 109, Abs. 3 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 110, Abs. 1 | geändert | 34–1 | 03.12.1998 | *keine Angabe* |
 | Art. 111 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 111, Abs. 1 | geändert | 2016-054 | 26.04.2016 | 01.06.2016 |
 | Art. 112 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 112, Abs. 1 | geändert | 2016-054 | 26.04.2016 | 01.06.2016 |
 | Art. 113, Abs. 2 | geändert | 30–2 | 01.12.1994 | *keine Angabe* |
+| Art. 113, Abs. 2 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 114 | geändert | 22–1 | 27.11.1986 | *keine Angabe* |
 | Art. 114 | geändert | 34–1 | 03.12.1998 | *keine Angabe* |
 | Art. 114, Abs. 1 | geändert | 34–1 | 03.12.1998 | *keine Angabe* |
 | Art. 115 | geändert | 41–65 | 26.09.2006 | *keine Angabe* |
 | Art. 115, Abs. 1 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 115, Abs. 1 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 115, Abs. 2 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 115, Abs. 2 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 115, Abs. 3 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 115, Abs. 3 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 117 | aufgehoben | 30–2 | 01.12.1994 | *keine Angabe* |
 | Art. 118 | geändert | 45–83 | 22.09.2010 | *keine Angabe* |
 | Art. 118, Abs. 1 | geändert | 2016-054 | 26.04.2016 | 01.06.2016 |
+| Art. 118, Abs. 1 | geändert | 2023-038 | 14.06.2023 | 01.07.2023 |
+| Art. 118, Abs. 2 | geändert | 2023-038 | 14.06.2023 | 01.07.2023 |
+| Art. 118, Abs. 3 | geändert | 2023-038 | 14.06.2023 | 01.07.2023 |
+| Art. 118<sup>bis</sup> | eingefügt | 2023-038 | 14.06.2023 | 01.07.2023 |
 | Art. 119, Abs. 1 | geändert | 26–30 | 20.02.1991 | *keine Angabe* |
 | Art. 119, Abs. 3 | geändert | 30–2 | 01.12.1994 | *keine Angabe* |
+| Art. 119, Abs. 3 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 120 | geändert | 26–30 | 20.02.1991 | *keine Angabe* |
 | Art. 120 | geändert | 26–30 | 20.02.1991 | *keine Angabe* |
 | Art. 120, Abs. 1 | geändert | 34–1 | 03.12.1998 | *keine Angabe* |
+| Art. 120, Abs. 1 | geändert | 2023-038 | 14.06.2023 | 01.07.2023 |
+| Art. 120, Abs. 2 | aufgehoben | 2023-038 | 14.06.2023 | 01.07.2023 |
 | Art. 120, Abs. 3 | aufgehoben | 30–2 | 01.12.1994 | *keine Angabe* |
 | Art. 121 | aufgehoben | 26–30 | 20.02.1991 | *keine Angabe* |
 | Art. 121 | aufgehoben | 26–30 | 20.02.1991 | *keine Angabe* |
 | Art. 122 | geändert | 41–65 | 26.09.2006 | *keine Angabe* |
+| Art. 122, Abs. 1 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 123 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
+| Art. 123, Abs. 1 | geändert | 2023-038 | 14.06.2023 | 01.07.2023 |
+| Art. 123, Abs. 1 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 123, Abs. 2 | geändert | 2023-038 | 14.06.2023 | 01.07.2023 |
 | Art. 124, Abs. 1 | geändert | 34–1 | 03.12.1998 | *keine Angabe* |
 | Art. 124<sup>bis</sup> | geändert | 45–83 | 22.09.2010 | *keine Angabe* |
 | Art. 124<sup>bis</sup>, Abs. 3 | eingefügt | 2015-002 | 26.11.2014 | 26.11.2014 |
@@ -1876,38 +2063,65 @@ nGS 14–85
 | Art. 126 | aufgehoben | 26–30 | 20.02.1991 | *keine Angabe* |
 | Art. 127 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 127<sup>bis</sup> | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
+| Art. 127<sup>bis</sup>, Abs. 1 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 127<sup>bis</sup>, Abs. 2 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 127<sup>ter</sup> | eingefügt | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 128 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Gliederungstitel 3.3.1. | eingefügt | 37–1 | 29.11.2001 | *keine Angabe* |
+| Art. 129, Abs. 1 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 130, Abs. 2 | geändert | 34–1 | 03.12.1998 | *keine Angabe* |
 | Art. 132 | geändert | 43–82 | 16.04.2008 | *keine Angabe* |
 | Art. 132, Abs. 1 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 133 | Artikeltitel geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 133, Abs. 1 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 133, Abs. 2 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Gliederungstitel 3.3.2. | geändert | 37–1 | 29.11.2001 | *keine Angabe* |
 | Art. 133<sup>bis</sup> | eingefügt | 37–1 | 29.11.2001 | *keine Angabe* |
 | Art. 133<sup>ter</sup> | eingefügt | 37–1 | 29.11.2001 | *keine Angabe* |
+| Art. 133<sup>ter</sup>, Abs. 2 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 133<sup>quater</sup> | aufgehoben | 41–35 | 04.04.2006 | *keine Angabe* |
+| Art. 133<sup>quater</sup>, Abs. 1 | geändert | 2023-038 | 14.06.2023 | 01.07.2023 |
+| Art. 133<sup>quater</sup>, Abs. 2 | geändert | 2023-038 | 14.06.2023 | 01.07.2023 |
 | Gliederungstitel 3.3.3. | geändert | 37–1 | 29.11.2001 | *keine Angabe* |
 | Art. 133<sup>quinquies</sup> | eingefügt | 37–1 | 29.11.2001 | *keine Angabe* |
+| Art. 133<sup>quinquies</sup>, Abs. 1, a) | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 134, Abs. 2 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 135, Abs. 1 | geändert | 22–1 | 27.11.1986 | *keine Angabe* |
+| Art. 135, Abs. 1, a) | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 135, Abs. 1, a<sup>bis</sup>) | eingefügt | 22–1 | 27.11.1986 | *keine Angabe* |
 | Art. 135, Abs. 1, b) | geändert | 30–2 | 01.12.1994 | *keine Angabe* |
 | Art. 135, Abs. 1, c) | aufgehoben | 30–2 | 01.12.1994 | *keine Angabe* |
 | Art. 136 | geändert | 37–1 | 29.11.2001 | *keine Angabe* |
 | Art. 137 | geändert | 43–82 | 16.04.2008 | *keine Angabe* |
 | Art. 137, Abs. 1 | geändert | 2016-054 | 26.04.2016 | 01.06.2016 |
+| Art. 137, Abs. 2 | geändert | 2023-038 | 14.06.2023 | 01.07.2023 |
 | Art. 138 | geändert | 43–82 | 16.04.2008 | *keine Angabe* |
+| Art. 138, Abs. 1 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 138, Abs. 2 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 139, Abs. 2 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 139, Abs. 2 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 140 | geändert | 45–83 | 22.09.2010 | *keine Angabe* |
+| Art. 140, Abs. 1 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 140, Abs. 2 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 141, Abs. 1 | geändert | 34–1 | 03.12.1998 | *keine Angabe* |
 | Art. 141, Abs. 1 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 141, Abs. 1 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 141, Abs. 2 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 141, Abs. 3 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
+| Art. 141, Abs. 3 | geändert | 2023-038 | 14.06.2023 | 01.07.2023 |
+| Art. 141, Abs. 3 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 142, Abs. 1 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 142, Abs. 1, f) | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 142, Abs. 2 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 143, Abs. 3 | geändert | 2021-092 | 01.12.2021 | 01.06.2022 |
 | Art. 143, Abs. 3<sup>bis</sup> | eingefügt | 2021-092 | 01.12.2021 | 01.06.2022 |
+| Art. 143, Abs. 4 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 143<sup>bis</sup> | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Gliederungstitel 3.5. | geändert | 37–1 | 29.11.2001 | *keine Angabe* |
 | Art. 144 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 144, Abs. 1 | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Art. 145 | geändert | 41–65 | 26.09.2006 | *keine Angabe* |
+| Art. 145, Abs. 1, b) | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 146 | geändert | 41–35 | 04.04.2006 | *keine Angabe* |
 | Art. 146, Abs. 1 | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Art. 146, Abs. 3 | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
@@ -1919,7 +2133,9 @@ nGS 14–85
 | Art. 149, Abs. 1 | geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
 | Art. 149<sup>bis</sup> | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 149<sup>bis</sup> | Artikeltitel geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
+| Art. 149<sup>bis</sup> | Artikeltitel geändert | 2023-038 | 14.06.2023 | 01.07.2023 |
 | Art. 149<sup>bis</sup>, Abs. 1 | geändert | 2015-002 | 26.11.2014 | 26.11.2014 |
+| Art. 149<sup>bis</sup>, Abs. 1 | geändert | 2023-038 | 14.06.2023 | 01.07.2023 |
 | Gliederungstitel 4.1. | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 149<sup>ter</sup> | eingefügt | 2020-038 | 19.02.2020 | 01.06.2020 |
 | Art. 150 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
@@ -1933,21 +2149,36 @@ nGS 14–85
 | Art. 151 | Artikeltitel geändert | 2020-038 | 19.02.2020 | 01.06.2020 |
 | Art. 151, Abs. 1 | geändert | 2020-038 | 19.02.2020 | 01.06.2020 |
 | Art. 151, Abs. 2 | geändert | 2020-038 | 19.02.2020 | 01.06.2020 |
+| Art. 151, Abs. 2 | geändert | 2023-038 | 14.06.2023 | 01.07.2023 |
 | Art. 152 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
 | Art. 152, Abs. 2 | geändert | 2016-036 | 03.06.2015 | 01.06.2016 |
 | Art. 152, Abs. 2 | geändert | 2019-064 | 18.09.2019 | 18.09.2019 |
 | Art. 152, Abs. 2 | geändert | 2020-038 | 19.02.2020 | 01.06.2020 |
+| Art. 152, Abs. 2 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 153, Abs. 1 | geändert | 2020-038 | 19.02.2020 | 01.06.2020 |
 | Art. 153, Abs. 2 | geändert | 2020-038 | 19.02.2020 | 01.06.2020 |
 | Art. 154 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
+| Art. 154, Abs. 2 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 154<sup>bis</sup> | geändert | 39–98 | 21.09.2004 | *keine Angabe* |
 | Art. 154<sup>bis</sup>, Abs. 2 | geändert | 2020-038 | 19.02.2020 | 01.06.2020 |
+| Gliederungstitel 4.2. | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 155 | geändert | 37–76 | 25.09.2002 | *keine Angabe* |
+| Art. 155, Abs. 1 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 156 | geändert | 41–65 | 26.09.2006 | *keine Angabe* |
 | Art. 156, Abs. 1 | geändert | 2020-038 | 19.02.2020 | 01.06.2020 |
+| Art. 156, Abs. 1 | geändert | 2023-038 | 14.06.2023 | 01.07.2023 |
+| Art. 156, Abs. 1 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 156, Abs. 2 | geändert | 2023-038 | 14.06.2023 | 01.07.2023 |
+| Art. 156, Abs. 2 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 156, Abs. 3 | geändert | 2023-038 | 14.06.2023 | 01.07.2023 |
+| Art. 157, Abs. 1 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
 | Art. 158 | geändert | 41–65 | 26.09.2006 | *keine Angabe* |
 | Art. 158, Abs. 2 | geändert | 2022-063 | 30.11.2022 | 30.11.2022 |
 | Art. 158<sup>bis</sup> | geändert | 41–65 | 26.09.2006 | *keine Angabe* |
+| Art. 158<sup>bis</sup> | Artikeltitel geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 158<sup>bis</sup>, Abs. 1 | geändert | 2023-039 | 14.06.2023 | 01.07.2023 |
+| Art. 158<sup>bis</sup>, Abs. 2 | geändert | 2023-038 | 14.06.2023 | 01.07.2023 |
+| Art. 158<sup>bis</sup>, Abs. 3 | geändert | 2023-038 | 14.06.2023 | 01.07.2023 |
 | Art. 158<sup>ter</sup> | eingefügt | 41–65 | 26.09.2006 | *keine Angabe* |
 | Art. 158<sup>ter</sup>, Abs. 1 | geändert | 2020-038 | 19.02.2020 | 01.06.2020 |
 | Art. 158<sup>ter</sup>, Abs. 2 | geändert | 2020-038 | 19.02.2020 | 01.06.2020 |
@@ -2368,6 +2599,210 @@ nGS 14–85
 | 30.11.2022 | 30.11.2022 | Art. 72, Abs. 2 | geändert | 2022-063 |
 | 30.11.2022 | 30.11.2022 | Art. 72, Abs. 3 | geändert | 2022-063 |
 | 30.11.2022 | 30.11.2022 | Art. 158, Abs. 2 | geändert | 2022-063 |
+| 14.06.2023 | 01.07.2023 | Art. 3, Abs. 1 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 3, Abs. 2 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 3, Abs. 2, a) | eingefügt | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 3, Abs. 2, b) | eingefügt | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 3, Abs. 2, c) | eingefügt | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 3, Abs. 2, d) | eingefügt | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 3, Abs. 3 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 4, Abs. 1 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 5 | Artikeltitel geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 5, Abs. 1 | geändert | 2023-038 |
+| 14.06.2023 | 01.07.2023 | Art. 5, Abs. 1 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 5, Abs. 2 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 5, Abs. 3 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 6 | Artikeltitel geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 6, Abs. 1 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 7, Abs. 1, c) | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 7, Abs. 1, c<sup>bis</sup>) | geändert | 2023-038 |
+| 14.06.2023 | 01.07.2023 | Art. 7, Abs. 1, c<sup>bis</sup>) | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 7, Abs. 1, g<sup>bis</sup>) | geändert | 2023-038 |
+| 14.06.2023 | 01.07.2023 | Art. 7, Abs. 1, h) | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 7, Abs. 2 | geändert | 2023-038 |
+| 14.06.2023 | 01.07.2023 | Art. 7, Abs. 2<sup>bis</sup> | eingefügt | 2023-038 |
+| 14.06.2023 | 01.07.2023 | Art. 7, Abs. 3 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 8 | Artikeltitel geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 8, Abs. 1 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 8, Abs. 2 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 8, Abs. 3 | geändert | 2023-038 |
+| 14.06.2023 | 01.07.2023 | Art. 8, Abs. 3 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 8, Abs. 4 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 9 | Artikeltitel geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 9, Abs. 1 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 10 | Artikeltitel geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 10, Abs. 1 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 10, Abs. 2 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 11 | Artikeltitel geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 11, Abs. 1 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 11, Abs. 2 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 11, Abs. 3 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 14<sup>bis</sup>, Abs. 2 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 19, Abs. 1 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 19, Abs. 2 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 19<sup>bis</sup>, Abs. 1 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 19<sup>bis</sup>, Abs. 2 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 19<sup>bis</sup>, Abs. 2, b) | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 20, Abs. 2 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 21, Abs. 1 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 21<sup>bis</sup> | Artikeltitel geändert | 2023-038 |
+| 14.06.2023 | 01.07.2023 | Art. 21<sup>bis</sup>, Abs. 1 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 21<sup>ter</sup> | eingefügt | 2023-038 |
+| 14.06.2023 | 01.07.2023 | Art. 23, Abs. 1, b) | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 23, Abs. 1, e) | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 23<sup>bis</sup> | Artikeltitel geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 23<sup>bis</sup>, Abs. 1 | geändert | 2023-038 |
+| 14.06.2023 | 01.07.2023 | Art. 23<sup>bis</sup>, Abs. 1 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 23<sup>bis</sup>, Abs. 2 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 25, Abs. 3 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 29, Abs. 2 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 31<sup>bis</sup>, Abs. 1, a) | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 32, Abs. 1, b) | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 36, Abs. 2 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 36, Abs. 2, b) | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 36, Abs. 3 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 37, Abs. 2 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 38, Abs. 3 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 43 | Artikeltitel geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 43, Abs. 2 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 43, Abs. 3 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 44, Abs. 1 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 45<sup>bis</sup> | Artikeltitel geändert | 2023-038 |
+| 14.06.2023 | 01.07.2023 | Art. 45<sup>bis</sup>, Abs. 1 | geändert | 2023-038 |
+| 14.06.2023 | 01.07.2023 | Art. 45<sup>bis</sup>, Abs. 1 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 45<sup>bis</sup>, Abs. 2 | geändert | 2023-038 |
+| 14.06.2023 | 01.07.2023 | Art. 45<sup>bis</sup>, Abs. 2, a<sup>bis</sup>) | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 45<sup>bis</sup>, Abs. 2, c) | geändert | 2023-038 |
+| 14.06.2023 | 01.07.2023 | Art. 45<sup>bis</sup>, Abs. 2, d) | eingefügt | 2023-038 |
+| 14.06.2023 | 01.07.2023 | Art. 46<sup>bis</sup>, Abs. 1, f) | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 50, Abs. 1 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 51 | Artikeltitel geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 51, Abs. 2 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 51, Abs. 2, a) | geändert | 2023-038 |
+| 14.06.2023 | 01.07.2023 | Art. 51, Abs. 3 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 52 | Artikeltitel geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 52, Abs. 1 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 52, Abs. 2 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 53, Abs. 1 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 53, Abs. 2 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 55, Abs. 2 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 55, Abs. 3 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 55<sup>bis</sup>, Abs. 2 | geändert | 2023-038 |
+| 14.06.2023 | 01.07.2023 | Art. 55<sup>bis</sup>, Abs. 2 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 57, Abs. 1 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 58, Abs. 3 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 59, Abs. 2, b) | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 61, Abs. 1 | geändert | 2023-038 |
+| 14.06.2023 | 01.07.2023 | Art. 61, Abs. 1 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 63, Abs. 1 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 63, Abs. 2 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 66<sup>bis</sup>, Abs. 1 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 67, Abs. 1 | geändert | 2023-038 |
+| 14.06.2023 | 01.07.2023 | Art. 67, Abs. 1, d) | aufgehoben | 2023-038 |
+| 14.06.2023 | 01.07.2023 | Art. 67, Abs. 3 | geändert | 2023-038 |
+| 14.06.2023 | 01.07.2023 | Art. 67, Abs. 4 | geändert | 2023-038 |
+| 14.06.2023 | 01.07.2023 | Art. 73, Abs. 3 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 74, Abs. 1 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 75, Abs. 1 | geändert | 2023-038 |
+| 14.06.2023 | 01.07.2023 | Art. 75, Abs. 1 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 75, Abs. 4 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 76, Abs. 2 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 78 | Artikeltitel geändert | 2023-038 |
+| 14.06.2023 | 01.07.2023 | Art. 78, Abs. 1 | geändert | 2023-038 |
+| 14.06.2023 | 01.07.2023 | Art. 78, Abs. 3 | geändert | 2023-038 |
+| 14.06.2023 | 01.07.2023 | Art. 79, Abs. 1 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 79, Abs. 3 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 80, Abs. 2 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 81, Abs. 1 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 82, Abs. 3 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 83, Abs. 2, a) | geändert | 2023-038 |
+| 14.06.2023 | 01.07.2023 | Art. 83, Abs. 2, b) | geändert | 2023-038 |
+| 14.06.2023 | 01.07.2023 | Art. 84, Abs. 1 | geändert | 2023-038 |
+| 14.06.2023 | 01.07.2023 | Art. 84, Abs. 2 | geändert | 2023-038 |
+| 14.06.2023 | 01.07.2023 | Art. 84, Abs. 2 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 86, Abs. 1 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 86, Abs. 2 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 86, Abs. 3 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 87, Abs. 1 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 87, Abs. 2 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 88 | Artikeltitel geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 88, Abs. 1 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 89, Abs. 2 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 89, Abs. 3 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 90, Abs. 1 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 93, Abs. 4 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 95, Abs. 2 | eingefügt | 2023-038 |
+| 14.06.2023 | 01.07.2023 | Art. 96, Abs. 1 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 96, Abs. 2 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 98, Abs. 1 | geändert | 2023-038 |
+| 14.06.2023 | 01.07.2023 | Art. 99, Abs. 3 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 102, Abs. 2 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 106, Abs. 1 | geändert | 2023-038 |
+| 14.06.2023 | 01.07.2023 | Art. 106, Abs. 3 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 107, Abs. 2<sup>bis</sup> | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 107, Abs. 3 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 109, Abs. 1 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 109, Abs. 2 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 109, Abs. 3 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 113, Abs. 2 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 115, Abs. 1 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 115, Abs. 2 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 115, Abs. 3 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 118, Abs. 1 | geändert | 2023-038 |
+| 14.06.2023 | 01.07.2023 | Art. 118, Abs. 2 | geändert | 2023-038 |
+| 14.06.2023 | 01.07.2023 | Art. 118, Abs. 3 | geändert | 2023-038 |
+| 14.06.2023 | 01.07.2023 | Art. 118<sup>bis</sup> | eingefügt | 2023-038 |
+| 14.06.2023 | 01.07.2023 | Art. 119, Abs. 3 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 120, Abs. 1 | geändert | 2023-038 |
+| 14.06.2023 | 01.07.2023 | Art. 120, Abs. 2 | aufgehoben | 2023-038 |
+| 14.06.2023 | 01.07.2023 | Art. 122, Abs. 1 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 123, Abs. 1 | geändert | 2023-038 |
+| 14.06.2023 | 01.07.2023 | Art. 123, Abs. 1 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 123, Abs. 2 | geändert | 2023-038 |
+| 14.06.2023 | 01.07.2023 | Art. 127<sup>bis</sup>, Abs. 1 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 127<sup>bis</sup>, Abs. 2 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 129, Abs. 1 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 133 | Artikeltitel geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 133, Abs. 1 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 133, Abs. 2 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 133<sup>ter</sup>, Abs. 2 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 133<sup>quater</sup>, Abs. 1 | geändert | 2023-038 |
+| 14.06.2023 | 01.07.2023 | Art. 133<sup>quater</sup>, Abs. 2 | geändert | 2023-038 |
+| 14.06.2023 | 01.07.2023 | Art. 133<sup>quinquies</sup>, Abs. 1, a) | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 134, Abs. 2 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 135, Abs. 1, a) | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 137, Abs. 2 | geändert | 2023-038 |
+| 14.06.2023 | 01.07.2023 | Art. 138, Abs. 1 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 138, Abs. 2 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 139, Abs. 2 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 140, Abs. 1 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 140, Abs. 2 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 141, Abs. 1 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 141, Abs. 2 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 141, Abs. 3 | geändert | 2023-038 |
+| 14.06.2023 | 01.07.2023 | Art. 141, Abs. 3 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 142, Abs. 1 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 142, Abs. 1, f) | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 142, Abs. 2 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 143, Abs. 4 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 145, Abs. 1, b) | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 149<sup>bis</sup> | Artikeltitel geändert | 2023-038 |
+| 14.06.2023 | 01.07.2023 | Art. 149<sup>bis</sup>, Abs. 1 | geändert | 2023-038 |
+| 14.06.2023 | 01.07.2023 | Art. 151, Abs. 2 | geändert | 2023-038 |
+| 14.06.2023 | 01.07.2023 | Art. 152, Abs. 2 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 154, Abs. 2 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Gliederungstitel 4.2. | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 155, Abs. 1 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 156, Abs. 1 | geändert | 2023-038 |
+| 14.06.2023 | 01.07.2023 | Art. 156, Abs. 1 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 156, Abs. 2 | geändert | 2023-038 |
+| 14.06.2023 | 01.07.2023 | Art. 156, Abs. 2 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 156, Abs. 3 | geändert | 2023-038 |
+| 14.06.2023 | 01.07.2023 | Art. 157, Abs. 1 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 158<sup>bis</sup> | Artikeltitel geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 158<sup>bis</sup>, Abs. 1 | geändert | 2023-039 |
+| 14.06.2023 | 01.07.2023 | Art. 158<sup>bis</sup>, Abs. 2 | geändert | 2023-038 |
+| 14.06.2023 | 01.07.2023 | Art. 158<sup>bis</sup>, Abs. 3 | geändert | 2023-038 |
 
 [^1]: Nunmehr als Präsidium bezeichnet.
 [^2]: Vgl. Schriftenreihe «Der Kanton St.Gallen heute und morgen» Nr. 6: «Parlamentsreform?», Staatskanzlei St.Gallen 1977.
@@ -2377,11 +2812,16 @@ nGS 14–85
 [^6]: nGS 25–61 (sGS 111.1; aufgehoben).
 [^7]: Abgekürzt GeschKR. nGS 14–85; nGS 22–2; nGS 26–31; nGS 31–28; nGS 34–2; nGS 38–1; nGS 41–36; nGS 41–66; nGS 42–37; nGS 43–83; nGS 45–84; nGS 46–51. In Vollzug ab 1. Mai 1980.
 [^8]: Art. 116 Abs. 4 des BG über die Bundesversammlung vom 13. Dezember 2002, SR 171.10.
-[^9]: Art. 68 f. StVG, sGS 140.1; Art. 320 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937, SR 311.0.
-[^10]: Siehe auch Art. 12 Abs. 2 Bst. a DG, sGS 161.3; Art. 23 Abs. 2 EG-StPO; Art. 10 Abs. 2 VG, sGS 161.1.
-[^11]: Art. 61 KV.
-[^12]: Art. 320 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937, SR 311.0.
-[^13]: Siehe Art. 133<sup>quinquies</sup> ff. dieses Erlasses.
-[^14]: Art. 7 GGA, sGS 0.1.
-[^15]: Siehe Ziff. 2 des KRB über die Entschädigung der Mitglieder und der Fraktionen des Kantonsrates, sGS 131.12.
-[^16]: nGS 11–11 (sGS 131.11).
+[^9]: sGS 140.2.
+[^10]: sGS 111.1.
+[^11]: Art. 68 f. StVG, sGS 140.1; Art. 320 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937, SR 311.0.
+[^12]: Siehe auch Art. 12 Abs. 2 Bst. a DG, sGS 161.3; Art. 23 Abs. 2 EG-StPO; Art. 10 Abs. 2 VG, sGS 161.1.
+[^13]: Art. 61 KV.
+[^14]: sGS 140.2.
+[^15]: Art. 320 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937, SR 311.0.
+[^16]: sGS 111.1.
+[^17]: sGS 111.1.
+[^18]: Siehe Art. 133<sup>quinquies</sup> ff. dieses Erlasses.
+[^19]: Art. 7 GGA, sGS 0.1.
+[^20]: Siehe Ziff. 2 des KRB über die Entschädigung der Mitglieder und der Fraktionen des Kantonsrates, sGS 131.12.
+[^21]: nGS 11–11 (sGS 131.11).
