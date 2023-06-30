@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "742.1"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2021-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/742.1/versions/1076/show_as_json"
+version: "2023-07-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/742.1/versions/1157/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12283"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz<br>zum Bundesgesetz über die Krankenversicherung \*
 
 (Krankenversicherungsgesetz, kKVG)
 
-vom 25.10.2006 (Stand 01.01.2021)
+vom 25.10.2006 (Stand 01.07.2023)
 
 Der Landrat von Nidwalden,
 
@@ -60,6 +60,7 @@ beschliesst:
 - 3. die Festlegung der Liste der Spitäler und der anderen Einrichtungen (Art. 39 KVG);
 - 4. die Festlegung der Tarife und die Sicherstellung der Behandlung der Versicherten (Art. 45 ff. KVG);
 - 5. die Genehmigung der Tarifverträge zwischen den Leistungserbringern und den Versicherern (Art. 46 KVG);
+- 5a. \* den Entscheid über den Zulassungsstopp aufgrund einer Kostensteigerung (Art. 55a Abs. 6 KVG);
 - 6. \* die Bezeichnung der Revisionsstelle (Art. 64a Abs. 3 KVG);
 - 7. \* die Festlegung der Meldetermine für den Datenaustausch mit den Versicherern in der Prämienverbilligung gemäss Art. 106b Abs. 3 KVV[^6].
 
@@ -116,6 +117,16 @@ beschliesst:
 <sup>2</sup> Die Ausgleichskasse informiert die Sozialbehörde der zuständigen politischen Gemeinde über die Meldung.
 
 <sup>3</sup> Die Sozialbehörde nimmt mit den betroffenen Personen Kontakt auf, weist diese dem kantonalen Sozialamt zur Gewährung der persönlichen Sozialhilfe gemäss Art. 14 ff. des Gesetzes über die Sozialhilfe (Sozialhilfegesetz)[^9] zu und sorgt dafür, dass die betroffenen Personen die ihr zustehende Prämienverbilligung geltend machen. \*
+
+## 3.3 Zulassung von Leistungserbringern \*
+
+###### Art. 9b \* Grundsätze
+
+<sup>1</sup> Der Kanton entscheidet über die Zulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung.
+
+<sup>2</sup> Der Regierungsrat legt die Höchstzahlen gemäss Art. 55a KVG nach den Kriterien und methodischen Grundsätzen des Bundes sowie den örtlichen Geltungsbereich der Höchstzahlen in einer Verordnung fest.
+
+<sup>3</sup> Er legt die weiteren erforderlichen Bestimmungen zur Zulassung von Leistungserbringern und zur Beschränkung der Anzahl Ärztinnen und Ärzte, die im ambulanten Bereich Leistungen erbringen, in einer Verordnung fest. Er regelt insbesondere die Zuständigkeiten, die Verfahren, die Festlegung allfälliger Gewichtungsfaktoren, die regelmässige Überprüfung der Höchstzahlen sowie die erforderlichen Übergangsbestimmungen.
 
 # 4 Prämienverbilligung
 
@@ -576,9 +587,15 @@ A 2006, 1761; A 2007, 5
 | 21.10.2020 | 01.01.2021 | Art. 28l | totalrevidiert | A 2020, 2109, 2456; 2021, 124 |
 | 21.10.2020 | 01.01.2021 | Art. 28m | totalrevidiert | A 2020, 2109, 2456; 2021, 124 |
 | 21.10.2020 | 01.01.2021 | Art. 28n | eingefügt | A 2020, 2109, 2456; 2021, 124 |
+| 21.10.2020 | 01.01.2021 | Art. 28n | totalrevidiert | A 2020, 2109, 2456; 2021, 124 |
 | 21.10.2020 | 01.01.2021 | Art. 28o | eingefügt | A 2020, 2109, 2456; 2021, 124 |
+| 21.10.2020 | 01.01.2021 | Art. 28o | totalrevidiert | A 2020, 2109, 2456; 2021, 124 |
 | 21.10.2020 | 01.01.2021 | Art. 28p | eingefügt | A 2020, 2109, 2456; 2021, 124 |
+| 21.10.2020 | 01.01.2021 | Art. 28p | totalrevidiert | A 2020, 2109, 2456; 2021, 124 |
 | 21.10.2020 | 01.01.2021 | Art. 38b | eingefügt | A 2020, 2109, 2456; 2021, 124 |
+| 29.03.2023 | 01.07.2023 | Art. 5 Abs. 1, 5a. | eingefügt | 2023-022 |
+| 29.03.2023 | 01.07.2023 | Titel 3.3 | eingefügt | 2023-022 |
+| 29.03.2023 | 01.07.2023 | Art. 9b | eingefügt | 2023-022 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -591,6 +608,7 @@ A 2006, 1761; A 2007, 5
 | Art. 4 Abs. 1, 3. | 09.06.2010 | 01.01.2011 | geändert | A 2010, 1093, 1575 |
 | Art. 5 Abs. 1, 1. | 24.10.2012 | 01.01.2014 | geändert | A 2012, 1644; A 2013, 981, 1221; A 2013, 1460, 1931 |
 | Art. 5 Abs. 1, 2. | 09.06.2010 | 01.01.2011 | geändert | A 2010, 1093, 1575 |
+| Art. 5 Abs. 1, 5a. | 29.03.2023 | 01.07.2023 | eingefügt | 2023-022 |
 | Art. 5 Abs. 1, 6. | 27.06.2012 | 01.01.2012 | geändert | A 2012, 1047, 1602 |
 | Art. 5 Abs. 1, 7. | 04.09.2013 | 01.01.2014 | geändert | A 2013, 1462, 1931 |
 | Art. 6a | 09.06.2010 | 01.01.2011 | eingefügt | A 2010, 1093, 1575 |
@@ -600,6 +618,8 @@ A 2006, 1761; A 2007, 5
 | Titel 3.2 | 27.06.2012 | 01.01.2012 | geändert | A 2012, 1047, 1602 |
 | Art. 9a | 27.06.2012 | 01.01.2012 | eingefügt | A 2012, 1047, 1602 |
 | Art. 9a Abs. 3 | 22.10.2014 | 01.01.2015 | geändert | A 2014, 1873; A 2015, 52 |
+| Titel 3.3 | 29.03.2023 | 01.07.2023 | eingefügt | 2023-022 |
+| Art. 9b | 29.03.2023 | 01.07.2023 | eingefügt | 2023-022 |
 | Art. 12 | 24.10.2012 | 01.01.2014 | totalrevidiert | A 2012, 1644; A 2013, 981, 1221; A 2013, 1460, 1931 |
 | Art. 12 Abs. 2 | 23.09.2020 | 01.01.2021 | geändert | A 2020, 1932, 2456 |
 | Art. 12 Abs. 3, 1. | 23.09.2020 | 01.01.2021 | geändert | A 2020, 1932, 2456 |
@@ -640,8 +660,11 @@ A 2006, 1761; A 2007, 5
 | Art. 28m | 09.06.2010 | 01.01.2011 | eingefügt | A 2010, 1093, 1575 |
 | Art. 28m | 21.10.2020 | 01.01.2021 | totalrevidiert | A 2020, 2109, 2456; 2021, 124 |
 | Art. 28n | 21.10.2020 | 01.01.2021 | eingefügt | A 2020, 2109, 2456; 2021, 124 |
+| Art. 28n | 21.10.2020 | 01.01.2021 | totalrevidiert | A 2020, 2109, 2456; 2021, 124 |
 | Art. 28o | 21.10.2020 | 01.01.2021 | eingefügt | A 2020, 2109, 2456; 2021, 124 |
+| Art. 28o | 21.10.2020 | 01.01.2021 | totalrevidiert | A 2020, 2109, 2456; 2021, 124 |
 | Art. 28p | 21.10.2020 | 01.01.2021 | eingefügt | A 2020, 2109, 2456; 2021, 124 |
+| Art. 28p | 21.10.2020 | 01.01.2021 | totalrevidiert | A 2020, 2109, 2456; 2021, 124 |
 | Titel 6 | 09.06.2010 | 01.01.2011 | geändert | A 2010, 1093, 1575 |
 | Art. 30 Abs. 2 | 29.06.2016 | 01.01.2017 | geändert | A 2016, 1169, 1604 |
 | Art. 31 | 29.06.2016 | 01.01.2017 | totalrevidiert | A 2016, 1169, 1604 |
