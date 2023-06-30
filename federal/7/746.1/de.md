@@ -5,22 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1964/99_95_95"
 title: "Bundesgesetz vom 4. Oktober 1963 über Rohrleitungsanlagen zur Beförderung flüssiger oder gasförmiger Brenn- oder Treibstoffe (Rohrleitungsgesetz, RLG)"
 short: "RLG"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/99_95_95/20210101/de/xml/fedlex-data-admin-ch-eli-cc-1964-99_95_95-20210101-de-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/99_95_95/20230701/de/xml/fedlex-data-admin-ch-eli-cc-1964-99_95_95-20230701-de-xml-2.xml"
 format: "akn"
 ---
 
 746.1
 
-Bundesgesetz<br>über Rohrleitungsanlagen zur Beförderung<br>flüssiger oder gasförmiger Brenn- oder Treibstoffe
+Bundesgesetz<br>über Rohrleitungsanlagen zur Beförderung <br>flüssiger oder gasförmiger Brenn- oder Treibstoffe
 
-(Rohrleitungsgesetz, RLG**<sup>[^1]</sup>**)
+(Rohrleitungsgesetz, RLG<sup>[^1]</sup>)
 
-vom 4. Oktober 1963 (Stand am 1. Januar 2021)
+vom 4. Oktober 1963 (Stand am 1. Juli 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf die Artikel 23, 24<sup>quater</sup>, 26<sup>bis</sup>, 64 und 64<sup>bis</sup> der Bundesverfassung[^2],[^3] <br>nach Einsicht in eine Botschaft des Bundesrates vom 28. September 1962[^4],
+gestützt auf die Artikel 81 und 91 Absatz 2 der Bundesverfassung[^2],[^3] <br>nach Einsicht in eine Botschaft des Bundesrates vom 28. September 1962[^4],
 
 beschliesst:
 
@@ -43,7 +43,7 @@ In vollem Umfange ist das Gesetz anwendbar auf:
 
 <sup>4</sup> Der Bundesrat kann Rohrleitungen von geringer Länge, namentlich Rohrleitungen, die Bestandteil einer Einrichtung zur Lagerung, zum Umschlag, zur Aufbereitung oder zur Verwertung von Brenn- oder Treibstoffen bilden, vom Gesetz ausnehmen.
 
-<sup>5</sup> ...[^6]
+<sup>5</sup> …[^6]
 
 ## 1. Plangenehmigung
 
@@ -180,9 +180,9 @@ Das Plangenehmigungsgesuch ist mit den erforderlichen Unterlagen beim Bundesamt 
 
 <sup>2</sup> Das Gesuch ist in den amtlichen Publikationsorganen der betroffenen Kantone und Gemeinden zu publizieren und während 30 Tagen öffentlich aufzulegen.
 
-<sup>3</sup> ...[^32]
+<sup>3</sup> …[^32]
 
-#### d. ...
+#### d. …
 
 ###### Art. 22[^33]
 
@@ -210,7 +210,7 @@ Das Bereinigungsverfahren in der Bundesverwaltung richtet sich nach Artikel 62*b
 
 <sup>2</sup> Die Plangenehmigung erlischt, wenn ein Jahr nach ihrer rechtskräftigen Erteilung mit der Ausführung des Bauvorhabens nicht begonnen worden ist. Das Bundesamt kann die Geltungsdauer der Plangenehmigung aus wichtigen Gründen angemessen verlängern.
 
-<sup>3</sup> ...[^42]
+<sup>3</sup> …[^42]
 
 ### 3. Vereinfachtes Plangenehmigungsverfahren
 
@@ -242,7 +242,7 @@ Vor der rechtskräftigen Genehmigung der Pläne darf mit dem Bau nicht begonnen 
 
 <sup>1</sup> Nach Abschluss des Plangenehmigungsverfahrens wird, soweit erforderlich, das Einigungs- und Schätzungsverfahren vor der Eidgenössischen Schätzungskommission (Schätzungskommission) nach den Bestimmungen des EntG[^47] durchgeführt.[^48]
 
-<sup>2</sup> ...[^49]
+<sup>2</sup> …[^49]
 
 <sup>3</sup> Der Präsident der Schätzungskommission kann gestützt auf einen vollstreckbaren Plangenehmigungsentscheid die vorzeitige Besitzeinweisung bewilligen. Dabei wird vermutet, dass dem Enteigner ohne die vorzeitige Besitzeinweisung bedeutende Nachteile entstünden. Im Übrigen gilt Artikel 76 EntG.
 
@@ -400,7 +400,7 @@ Aussetzen und Aufhören der Versicherung sind vom Versicherer dem Bundesamt[^64]
 
 <sup>2</sup> Der Rückgriff unter mehreren aus einem Schadenereignis Haftpflichtigen und der Rückgriff des Versicherers verjähren in drei Jahren vom Tag hinweg, an dem die zugrunde liegende Leistung vollständig erbracht und der Pflichtige bekannt wurde.
 
-### b. ...
+### b. …
 
 ###### Art. 40[^68]
 
@@ -426,41 +426,39 @@ Rohrleitungsanlagen, die nicht unter Artikel 1 Absatz 2 fallen und nicht gestüt
 
 Rohrleitungsanlagen mit kantonaler Bewilligung gemäss Artikel 42 unterstehen der Aufsicht des Kantons und der Oberaufsicht des Bundes.
 
-# V. Strafen und Verwaltungsmassnahmen[^70]
+# V. Strafen und Verwaltungsmassnahmen
 
-## 1. Beschädigung von Rohrleitungsanlagen und Störung des Betriebes
+## 1. Beschädigung von Rohrleitungsanlagen und Störung des Betriebs
 
-###### Art. 44
+###### Art. 44[^70]
 
-<sup>1</sup> Wer vorsätzlich eine Rohrleitungsanlage beschädigt und dadurch, insbesondere durch Verunreinigung oder andere schädliche Beeinträchtigung ober- oder unterirdischer Gewässer, wissentlich das Leben oder die Gesundheit von Menschen oder fremde Sachen von erheblichem Wert in Gefahr bringt, wird mit Zuchthaus oder Gefängnis bestraft.
+<sup>1</sup> Wer vorsätzlich eine Rohrleitungsanlage beschädigt und dadurch, insbesondere durch Verunreinigung oder andere schädliche Beeinträchtigung ober- oder unterirdischer Gewässer, wissentlich das Leben oder die Gesundheit von Menschen oder fremde Sachen von erheblichem Wert in Gefahr bringt, wird mit Freiheitsstrafe nicht unter einem Jahr bestraft.
 
-<sup>2</sup> Wer vorsätzlich den Betrieb einer Rohrleitungsanlage, die im öffentlichen Interesse liegt, hindert, stört oder gefährdet, wird, sofern nicht Absatz 1 anwendbar ist, mit Gefängnis bestraft.
+<sup>2</sup> Wer vorsätzlich den Betrieb einer Rohrleitungsanlage, die im öffentlichen Interesse liegt, hindert, stört oder gefährdet, wird, sofern nicht Absatz 1 anwendbar ist, mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
 
-<sup>3</sup> Handelt der Täter fahrlässig, so ist die Strafe Gefängnis oder Busse.
+<sup>3</sup> Handelt der Täter fahrlässig, so ist die Strafe Freiheitsstrafe bis zu drei Jahren oder Geldstrafe.
 
-## 2. Widerhandlungen gegen das <br>Gesetz
+## 2. Widerhandlungen gegen das Gesetz
 
-###### Art. 45
+###### Art. 45[^71]
 
-<sup>1.</sup> Wer zwecks Erlangung einer Plangenehmigung unrichtige oder unvollständige Angaben macht,
+<sup>1</sup>
 
-wer unbefugt den Bau einer Rohrleitungsanlage oder die Verwirklichung eines Bauvorhabens gemäss Artikel 28 beginnt oder weiterführt,
+Sofern kein schwererer Tatbestand erfüllt ist, wird mit Busse bis zu 100 000 Franken bestraft, wer vorsätzlich:
 
-wer unbefugt den Betrieb einer Rohrleitungsanlage aufnimmt oder weiterführt,
+- a. zwecks Erlangung einer Plangenehmigung unrichtige oder unvollständige Angaben macht;
+- b. unbefugt den Bau einer Rohrleitungsanlage oder die Verwirklichung eines Bauvorhabens gemäss Artikel 28 beginnt oder weiterführt;
+- c. unbefugt den Betrieb einer Rohrleitungsanlage aufnimmt oder weiterführt;
+- d. die an eine Plangenehmigung oder Bewilligung geknüpften Bedingungen oder Auflagen oder seine Versicherungs- oder Sicherstellungspflicht nicht erfüllt;
+- e. bei Undichtwerden einer Rohrleitungsanlage die in Artikel 32 vorgesehenen Massnahmen und Meldungen nicht unverzüglich vornimmt.
 
-wer die an eine Plangenehmigung oder Bewilligung geknüpften Bedingungen oder Auflagen oder seine Versicherungs- oder Sicherstellungspflicht nicht erfüllt,
+<sup>2</sup> Der Versuch ist strafbar.
 
-wer bei Undichtwerden einer Rohrleitungsanlage die in Artikel 32 vorgesehenen Massnahmen und Meldungen nicht unverzüglich vornimmt,
+<sup>3</sup> Dienen die verletzten Bedingungen oder Auflagen dem Schutz der Sicherheit des Landes, der Unabhängigkeit oder der Neutralität der Schweiz oder der Vermeidung einer dem Gesamtinteresse des Landes widersprechenden wirtschaftlichen Abhängigkeit, so ist die Strafe Freiheitsstrafe bis zu drei Jahren oder Geldstrafe.
 
-wird, wenn er vorsätzlich handelt, und sofern kein schwererer Straftatbestand erfüllt ist, mit Haft oder Busse bis zu 20 000 Franken bestraft. Versuch und Gehilfenschaft sind strafbar.
+<sup>4</sup> Handelt der Täter fahrlässig, so ist die Strafe Busse bis zu 50 000 Franken.
 
-Dienen die verletzten Bedingungen oder Auflagen dem Schutze der Sicherheit des Landes, der Unabhängigkeit oder der Neutralität der Schweiz oder der Vermeidung einer dem Gesamtinteresse des Landes widersprechenden wirtschaftlichen Abhängigkeit, so kann auf Gefängnis erkannt werden.
-
-<sup>2.</sup> Handelt der Täter fahrlässig, so ist die Strafe Busse bis 10 000 Franken.
-
-<sup>3.</sup> Der Bundesrat kann Widerhandlungen gegen die Ausführungsvorschriften mit den gleichen Strafen bedrohen.
-
-<sup>4.</sup> ...[^71]
+<sup>5</sup> Der Bundesrat kann Widerhandlungen gegen die Ausführungsvorschriften mit den gleichen Strafen bedrohen.
 
 ## 2a. Weitere Strafbestimmungen
 
@@ -490,7 +488,7 @@ Die besonderen Bestimmungen des Bundesgesetzes vom 22. März 1974[^73] über das
 
 <sup>1</sup> Wird eine Verfügung des Bundesamtes nach vorausgegangener Mahnung nicht innert der festgesetzten Frist befolgt, so kann sie das Bundesamt unbeschadet der Einleitung oder des Ausganges eines Strafverfahrens auf Kosten des Säumigen durchführen oder durchführen lassen.
 
-<sup>2</sup> ...[^79]
+<sup>2</sup> …[^79]
 
 ## 5. Bearbeitung<br>von Personendaten
 
@@ -566,8 +564,8 @@ Er erlässt die erforderlichen Ausführungsvorschriften, namentlich über:[^82]
 Datum des Inkrafttretens: 1. März 1964[^85]
 
 [^1]: Abkürzung eingefügt durch Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
-[^2]: [BS 1 3; AS 1961 476, 1976 711]. Den genannten Bestimmungen entsprechen heute die Art. 81, 91, 122 und 123 der BV vom 18. April 1999 (SR 101).
-[^3]: Fassung gemäss Anhang Ziff. 21 des Gerichtsstandsgesetzes vom 24. März 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
+[^2]: SR 101
+[^3]: Fassung gemäss Ziff. I 23 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
 [^4]: BBl 1962 II 791
 [^5]: Eingefügt durch Ziff. I 11 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
 [^6]: Aufgehoben durch Anhang Ziff. 78 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
@@ -634,8 +632,8 @@ Datum des Inkrafttretens: 1. März 1964[^85]
 [^67]: SR 220
 [^68]: Aufgehoben durch Anhang Ziff. 21 des Gerichtsstandsgesetzes vom 24. März 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 2355; BBl 1999 2829).
 [^69]: Fassung gemäss Anhang Ziff. II 11 des Energiegesetzes vom 30. Sept. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 6839; BBl 2013 7561).
-[^70]: Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung von Art. 333 Abs. 2–6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459; BBl 1999 1979) zu interpretieren beziehungsweise umzurechnen.
-[^71]: Aufgehoben durch Ziff. 14 des Anhangs zum VStrR, mit Wirkung seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
+[^70]: Fassung gemäss Ziff. I 23 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^71]: Fassung gemäss Ziff. I 23 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
 [^72]: Eingefügt durch Ziff. 14 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
 [^73]: SR 313.0
 [^74]: Fassung gemäss Ziff. 14 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
