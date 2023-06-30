@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/308"
 title: "Federal Act of 8 October 1982 on the National Economic Supply (National Economic Supply Act, NESA)"
 short: "NESA"
 lang: "en"
-version: "2023-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/308/20230601/en/xml/fedlex-data-admin-ch-eli-cc-2017-308-20230601-en-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/308/20230701/en/xml/fedlex-data-admin-ch-eli-cc-2017-308-20230701-en-xml-5.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act <br>on National Economic Supply
 
 (National Economic Supply Act, NESA)
 
-of 17 June 2016 (Status as of 1 June 2023)
+of 17 June 2016 (Status as of 1 July 2023)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -350,7 +350,8 @@ The Confederation may support measures undertaken by private and public entities
 
 - a. help to considerably strengthen essential supply systems and infrastructure during preparations for a situation severe shortages; or
 - b. contribute significantly to the supply of essential goods and services in the case of imminent or existing severe shortages.
-- [tab] <sup>2</sup> The Confederation shall determine the measures that may receive support, the amount of funds and guarantees and the conditions under which support is given. In doing so it shall take account of the interests of national economic supply, the cost-effectiveness of each measure and the interests of the entities involved.
+
+<sup>2</sup> The Confederation shall determine the measures that may receive support, the amount of funds and guarantees and the conditions under which support is given. In doing so it shall take account of the interests of national economic supply, the cost-effectiveness of each measure and the interests of the entities involved.
 
 ###### Art. 36 Guaranties for acquiring means of transport
 
@@ -379,7 +380,7 @@ The Federal Council may grant guarantees to Swiss transport and logistics compan
 The Confederation may pay compensation to private and public sector undertakings for measures under Articles 5 paragraph 4 and 31-33 insofar as:
 
 - a. the measures need to be taken quickly; and
-- b. the undertakings do not suffer any substantial unreasonable loss.
+- b. the undertakings thereby suffer a substantial disadvantage that they cannot reasonably be expected to bear.
 
 <sup>2</sup> The Federal Council shall decide on the conditions for compensation.
 
@@ -516,13 +517,18 @@ In cases of fraud in respect of payment and services, forgery of documents, obta
 
 <sup>2</sup> The person in receipt of stolen goods is liable to the penalties that may be imposed in respect of the principal offence if they are less severe.
 
-###### Art. 53 Assisting offenders
+###### Art. 53[^11] Assisting offenders
 
-<sup>1</sup> Any person who in relation to criminal proceedings for an offence under Articles 49–52 assists another in evading prosecution or the execution of a penalty, and any person who assists in securing for the offender or another participant the advantages obtained from such an offence is liable to the penalties that may be imposed on the offender.
+<sup>1</sup>
 
-<sup>2</sup> Any person who assists by unlawful means in making the implementation of a measure under this Act or its implementing provisions impossible is liable to a custodial sentence not exceeding five years or to a monetary penalty.
+Any person who:
 
-<sup>3</sup> If the offender is closely related to the beneficiaries of his offence, then the court may at its discretion reduce or dispense with the penalty.
+- a. in relation to criminal proceedings for an offence under Articles 49–52 assists another in evading prosecution or the execution of a penalty; or
+- b. assists by unlawful means in making the implementation of a measure under this Act or its implementing provisions impossible
+
+shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
+
+<sup>2</sup> If the offender assists a close relative or another person to whom he or she is so closely related that the offender’s conduct is excusable, no penalty shall be imposed.
 
 ###### Art. 54 Spreading rumours
 
@@ -532,9 +538,9 @@ Any person who in times of impending threat or existing severe shortages knowing
 
 <sup>1</sup> The cantons prosecute and judge offences under this Act.
 
-<sup>2</sup> Offences against the provisions of this Act relating to authorisation requirements for the import of goods (Art. 7 para. 3) and on restricting exports (Art. 31 para. 2 let. i) are prosecuted and judged by the Federal Office for Customs and Border Security (FOCBS).[^11]
+<sup>2</sup> Offences against the provisions of this Act relating to authorisation requirements for the import of goods (Art. 7 para. 3) and on restricting exports (Art. 31 para. 2 let. i) are prosecuted and judged by the Federal Office for Customs and Border Security (FOCBS).[^12]
 
-<sup>3</sup> If an offence both contravenes paragraph 2 and constitutes an offence prosecuted by the FOCBS, the penalty for the more serious offence applies. The FOCBS may increase the penalty appropriately.[^12]
+<sup>3</sup> If an offence both contravenes paragraph 2 and constitutes an offence prosecuted by the FOCBS, the penalty for the more serious offence applies. The FOCBS may increase the penalty appropriately.[^13]
 
 ###### Art. 56 FONES legal status
 
@@ -608,9 +614,9 @@ Any person involved in the implementation of this Act is required to preserve pr
 
 <sup>1</sup> Everyone must provide the competent authorities and the private sector organisations involved with all the information required for the implementation of this Act, make the required documents available and permit access to their premises and land.
 
-<sup>2</sup> Article 169 of the Criminal Procedure Code[^13] applies by analogy.
+<sup>2</sup> Article 169 of the Criminal Procedure Code[^14] applies by analogy.
 
-<sup>3</sup> Irrespective of any duty of confidentiality, the FOCBS shall provide the FONES, the specialist divisions, the private entities managing the guarantee funds and the private-sector organisations with receipts and data, insofar as these are essential for the implementation of the Act.[^14]
+<sup>3</sup> Irrespective of any duty of confidentiality, the FOCBS shall provide the FONES, the specialist divisions, the private entities managing the guarantee funds and the private-sector organisations with receipts and data, insofar as these are essential for the implementation of the Act.[^15]
 
 # Chapter 9 Final provisions
 
@@ -624,7 +630,7 @@ The repeal and amendment of other legislation is regulated in Annex 2.
 
 <sup>2</sup> The Federal Council shall determine the commencement date.
 
-Commencement date: 1 June 2017[^15]
+Commencement date: 1 June 2017[^16]
 
 Annex 1
 
@@ -634,15 +640,15 @@ Annex 1
 
 The Federal Council may declare the following provisions to be temporarily inapplicable:
 
-- 1. Article 2 paragraph 2 of the Road Traffic Act of 19 December 1958[^16];
-- 2.[^17] ...
-- 3.[^18] ...
-- 3<sup>bis</sup>*.*[^19] ...
-- 4.[^20] ...
-- 5.[^21] ...
-- 6.[^22] ...
-- 7.[^23] …
-- 8.[^24] …
+- 1. Article 2 paragraph 2 of the Road Traffic Act of 19 December 1958[^17];
+- 2.[^18] ...
+- 3.[^19] ...
+- 3<sup>bis</sup>*.*[^20] ...
+- 4.[^21] ...
+- 5.[^22] ...
+- 6.[^23] ...
+- 7.[^24] …
+- 8.[^25] …
 
 Annex 2
 
@@ -652,13 +658,13 @@ Annex 2
 
 I
 
-The National Economic Supply Act of 8 October 1982[^25] is repealed.
+The National Economic Supply Act of 8 October 1982[^26] is repealed.
 
 II
 
 The following legislation is amended as follows:
 
-…[^26]
+…[^27]
 
 [^1]: SR 101
 [^2]: BBl 2014 7119
@@ -670,19 +676,20 @@ The following legislation is amended as follows:
 [^8]: SR 311.0
 [^9]: Amended by Annex No 8 of the FA of 15 June 2018 (Revision of the Law on Prescription), in force since 1 Jan. 2020 (AS 2018 5343; BBl 2014 235).
 [^10]: SR 313.0
-[^11]: Amended by No I 14 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change in the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
+[^11]: Amended by No I 19 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
 [^12]: Amended by No I 14 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change in the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
-[^13]: SR 312.0
-[^14]: Amended by No I 14 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change in the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
-[^15]: FCD of 10 May 2017.
-[^16]: SR 741.01
-[^17]: Inserted by No I of the O of 23 Sept. 2022, in force from 24 Sept. 2022 to 31 May 2023 (AS 2022 528).
+[^13]: Amended by No I 14 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change in the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
+[^14]: SR 312.0
+[^15]: Amended by No I 14 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change in the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
+[^16]: FCD of 10 May 2017.
+[^17]: SR 741.01
 [^18]: Inserted by No I of the O of 23 Sept. 2022, in force from 24 Sept. 2022 to 31 May 2023 (AS 2022 528).
-[^19]: Inserted by No I of the O of 30 Sept. 2022, in force from 1 Oct. 2022 to 30 April 2023 (AS 2022 545).
-[^20]: Inserted by No I of the O of 23 Sept. 2022, in force from 24 Sept. 2022 to 31 May 2023 (AS 2022 528).
+[^19]: Inserted by No I of the O of 23 Sept. 2022, in force from 24 Sept. 2022 to 31 May 2023 (AS 2022 528).
+[^20]: Inserted by No I of the O of 30 Sept. 2022, in force from 1 Oct. 2022 to 30 April 2023 (AS 2022 545).
 [^21]: Inserted by No I of the O of 23 Sept. 2022, in force from 24 Sept. 2022 to 31 May 2023 (AS 2022 528).
 [^22]: Inserted by No I of the O of 23 Sept. 2022, in force from 24 Sept. 2022 to 31 May 2023 (AS 2022 528).
-[^23]: Inserted by No I of the O of 30 Sept. 2022 (AS 2022 546). Repealed by No I of the O of 17 March 2023, with effect from 1 April 2023 (AS 2023 151).
+[^23]: Inserted by No I of the O of 23 Sept. 2022, in force from 24 Sept. 2022 to 31 May 2023 (AS 2022 528).
 [^24]: Inserted by No I of the O of 30 Sept. 2022 (AS 2022 546). Repealed by No I of the O of 17 March 2023, with effect from 1 April 2023 (AS 2023 151).
-[^25]: [AS 1983 931; 1992 288 Annex No 24; 1995 1018 1794; 1996 3371 Annex 2 No 1; 2001 1439; 2006 2197 Annex No 48; 2010 1881 Annex 1 No II 18; 2012 3655 No I 15]
-[^26]: The amendment may be consulted under AS 2017 3097.
+[^25]: Inserted by No I of the O of 30 Sept. 2022 (AS 2022 546). Repealed by No I of the O of 17 March 2023, with effect from 1 April 2023 (AS 2023 151).
+[^26]: [AS 1983 931; 1992 288 Annex No 24; 1995 1018 1794; 1996 3371 Annex 2 No 1; 2001 1439; 2006 2197 Annex No 48; 2010 1881 Annex 1 No II 18; 2012 3655 No I 15]
+[^27]: The amendment may be consulted under AS 2017 3097..

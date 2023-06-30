@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/308"
 title: "Bundesgesetz vom 17. Juni 2016 über die wirtschaftliche Landesversorgung (Landesversorgungsgesetz, LVG)"
 short: "LVG"
 lang: "de"
-version: "2023-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/308/20230601/de/xml/fedlex-data-admin-ch-eli-cc-2017-308-20230601-de-xml-3.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/308/20230701/de/xml/fedlex-data-admin-ch-eli-cc-2017-308-20230701-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz<br>über die wirtschaftliche Landesversorgung
 
 (Landesversorgungsgesetz, LVG)
 
-vom 17. Juni 2016 (Stand am 1. Juni 2023)
+vom 17. Juni 2016 (Stand am 1. Juli 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -84,7 +84,7 @@ Lebenswichtige Dienstleistungen sind insbesondere:
 
 <sup>3</sup> Der Bundesrat sorgt für die Koordination zwischen den Departementen. Die Federführung liegt beim Eidgenössischen Departement für Wirtschaft, Bildung und Forschung (WBF).
 
-<sup>4</sup> Reichen die freiwilligen Massnahmen der Wirtschaft nicht aus, so kann der Bundesrat Unternehmen, die für die wirtschaftliche Landesversorgung von besonderer Bedeutung sind, verpflichten, Vorkehrungen zur Sicherstellung ihrer Produktions-, Verarbeitungs- und Lieferbereitschaft zu treffen, insbesondere technische und administrative Massnahmen vorzubereiten.
+<sup>4</sup> Reichen die freiwilligen Massnahmen der Wirtschaft nicht aus, so kann der Bundesrat Unternehmen, die für die wirtschaftliche Landesversorgung von besonderer <br>Bedeutung sind, verpflichten, Vorkehrungen zur Sicherstellung ihrer Produktions-, Verarbeitungs- und Lieferbereitschaft zu treffen, insbesondere technische und administrative Massnahmen vorzubereiten.
 
 <sup>5</sup> Vorbehalten bleiben Tätigkeiten anderer Behörden zur Gewährleistung der Versorgung mit lebenswichtigen Gütern und Dienstleistungen.
 
@@ -513,13 +513,16 @@ Für Leistungs- und Abgabebetrug, Urkundenfälschung, Erschleichen einer falsche
 
 <sup>2</sup> Der Hehler wird nach der Strafdrohung der Vortat bestraft, wenn sie milder ist.
 
-###### Art. 53 Begünstigung
+###### Art. 53[^11] Begünstigung
 
-<sup>1</sup> Wer in einem Strafverfahren aufgrund einer Widerhandlung nach den Artikeln <br>49–52 jemanden der Strafverfolgung oder dem Strafvollzug entzieht oder dazu beiträgt, einem Täter oder Teilnehmer die Vorteile einer solchen Widerhandlung zu sichern, wird nach der Strafdrohung bestraft, die auf den Täter anwendbar ist.
+<sup>1</sup>
 
-<sup>2</sup> Wer dazu beiträgt, den Vollzug einer Massnahme nach diesem Gesetz oder darauf beruhenden Ausführungsbestimmungen zu verunmöglichen, wird mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe bestraft.
+Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer:
 
-<sup>3</sup> Steht ein Täter in so nahen Beziehungen zum Begünstigten, dass sein Verhalten entschuldbar ist, so kann das Gericht die Strafe mildern oder von einer Strafe absehen.
+- a. in einem Strafverfahren aufgrund einer Widerhandlung nach den Artikeln 49–52 jemanden der Strafverfolgung oder dem Strafvollzug entzieht; oder
+- b. dazu beiträgt, den Vollzug einer Massnahme nach diesem Gesetz oder nach dessen Vollzugsvorschriften widerrechtlich zu verunmöglichen.
+
+<sup>2</sup> Begünstigt der Täter seine Angehörigen oder jemand anderen, zu dem er in so nahen persönlichen Beziehungen steht, dass sein Verhalten entschuldbar ist, so bleibt er straflos.
 
 ###### Art. 54 Verbreitung von Gerüchten
 
@@ -529,9 +532,9 @@ Wer in Zeiten einer unmittelbar drohenden oder bereits bestehenden schweren Mang
 
 <sup>1</sup> Widerhandlungen gegen dieses Gesetz werden von den Kantonen verfolgt und beurteilt.
 
-<sup>2</sup> Widerhandlungen gegen die Vorschriften dieses Gesetzes über die Einfuhrbewilligungspflicht (Art. 7 Abs. 3) und über die Beschränkung der Ausfuhr (Art. 31 Abs. 2 Bst. i) werden vom Bundesamt für Zoll und Grenzsicherheit (BAZG) verfolgt und beurteilt.[^11]
+<sup>2</sup> Widerhandlungen gegen die Vorschriften dieses Gesetzes über die Einfuhrbewilligungspflicht (Art. 7 Abs. 3) und über die Beschränkung der Ausfuhr (Art. 31 Abs. 2 Bst. i) werden vom Bundesamt für Zoll und Grenzsicherheit (BAZG) verfolgt und beurteilt.[^12]
 
-<sup>3</sup> Stellt eine Widerhandlung gleichzeitig eine nach Absatz 2 und eine durch das BAZG zu verfolgende Widerhandlung dar, so wird die für die schwerste Widerhandlung angedrohte Strafe angewendet. Das BAZG kann die Strafe angemessen erhöhen.[^12]
+<sup>3</sup> Stellt eine Widerhandlung gleichzeitig eine nach Absatz 2 und eine durch das BAZG zu verfolgende Widerhandlung dar, so wird die für die schwerste Widerhandlung angedrohte Strafe angewendet. Das BAZG kann die Strafe angemessen erhöhen.[^13]
 
 ###### Art. 56 Parteistellung des BWL
 
@@ -605,9 +608,9 @@ Wer beim Vollzug des Gesetzes mitwirkt, ist zur Verschwiegenheit verpflichtet.
 
 <sup>1</sup> Jede Person muss den zuständigen Behörden und den Organisationen der Wirtschaft alle für den Vollzug dieses Gesetzes erforderlichen Auskünfte erteilen, die notwendigen Unterlagen zur Verfügung stellen und den Zugang zu ihren Räumlichkeiten und Grundstücken gestatten.
 
-<sup>2</sup> Artikel 169 der Strafprozessordnung[^13] gilt sinngemäss.
+<sup>2</sup> Artikel 169 der Strafprozessordnung[^14] gilt sinngemäss.
 
-<sup>3</sup> Ungeachtet der Geheimhaltungspflicht stellt das BAZG dem BWL, den Fachbereichen, den die Garantiefonds verwaltenden Trägerschaften und den Organisationen der Wirtschaft Belege und Daten zur Verfügung, soweit dies für den Vollzug dieses Gesetzes unerlässlich ist.[^14]
+<sup>3</sup> Ungeachtet der Geheimhaltungspflicht stellt das BAZG dem BWL, den Fachbereichen, den die Garantiefonds verwaltenden Trägerschaften und den Organisationen der Wirtschaft Belege und Daten zur Verfügung, soweit dies für den Vollzug dieses Gesetzes unerlässlich ist.[^15]
 
 # 9. Kapitel: Schlussbestimmungen
 
@@ -621,7 +624,7 @@ Die Aufhebung und die Änderung anderer Erlasse werden im Anhang 2 geregelt.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Juni 2017[^15]
+Datum des Inkrafttretens: 1. Juni 2017[^16]
 
 Anhang 1
 
@@ -631,15 +634,15 @@ Anhang 1
 
 Der Bundesrat kann folgende Bestimmungen vorübergehend für nicht anwendbar erklären:
 
-- 1. Artikel 2 Absatz 2 des Strassenverkehrsgesetzes vom 19. Dezember 1958[^16];
-- 2.[^17] …
-- 3.[^18] …
-- 3<sup>bis</sup>.[^19] …
-- 4.[^20] …
-- 5.[^21] …
-- 6.[^22] …
-- 7.[^23] …
-- 8.[^24] …
+- 1. Artikel 2 Absatz 2 des Strassenverkehrsgesetzes vom 19. Dezember 1958[^17];
+- 2.[^18] …
+- 3.[^19] …
+- 3<sup>bis</sup>.[^20] …
+- 4.[^21] …
+- 5.[^22] …
+- 6.[^23] …
+- 7.[^24] …
+- 8.[^25] …
 
 Anhang 2
 
@@ -649,13 +652,13 @@ Anhang 2
 
 I
 
-Das Landesversorgungsgesetz vom 8. Oktober 1982[^25] wird aufgehoben.
+Das Landesversorgungsgesetz vom 8. Oktober 1982[^26] wird aufgehoben.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^26]
+…[^27]
 
 [^1]: SR 101
 [^2]: BBl 2014 7119
@@ -667,19 +670,20 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^8]: SR 311.0
 [^9]: Fassung gemäss Anhang Ziff. 8 des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
 [^10]: SR 313.0
-[^11]: Fassung gemäss Ziff. I 14 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^11]: Fassung gemäss Ziff. I 19 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
 [^12]: Fassung gemäss Ziff. I 14 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
-[^13]: SR 312.0
-[^14]: Fassung gemäss Ziff. I 14 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
-[^15]: BRB vom 10. Mai 2017
-[^16]: SR 741.01
-[^17]: Eingefügt durch Ziff. I der V vom 23. Sept. 2022, in Kraft vom 24. Sept. 2022 bis zum 31. Mai 2023 (AS 2022 528).
+[^13]: Fassung gemäss Ziff. I 14 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^14]: SR 312.0
+[^15]: Fassung gemäss Ziff. I 14 der V vom 12. Juni 2020 über die Anpassung von Gesetzen infolge der Änderung der Bezeichnung der Eidgenössischen Zollverwaltung im Rahmen von deren Weiterentwicklung, in Kraft seit 1. Jan. 2022 (AS 2020 2743).
+[^16]: BRB vom 10. Mai 2017
+[^17]: SR 741.01
 [^18]: Eingefügt durch Ziff. I der V vom 23. Sept. 2022, in Kraft vom 24. Sept. 2022 bis zum 31. Mai 2023 (AS 2022 528).
-[^19]: Eingefügt durch Ziff. I der V vom 30. Sept. 2022, in Kraft vom 1. Okt. 2022 bis zum 30. April 2023 (AS 2022 545).
-[^20]: Eingefügt durch Ziff. I der V vom 23. Sept. 2022, in Kraft vom 24. Sept. 2022 bis zum 31. Mai 2023 (AS 2022 528).
+[^19]: Eingefügt durch Ziff. I der V vom 23. Sept. 2022, in Kraft vom 24. Sept. 2022 bis zum 31. Mai 2023 (AS 2022 528).
+[^20]: Eingefügt durch Ziff. I der V vom 30. Sept. 2022, in Kraft vom 1. Okt. 2022 bis zum 30. April 2023 (AS 2022 545).
 [^21]: Eingefügt durch Ziff. I der V vom 23. Sept. 2022, in Kraft vom 24. Sept. 2022 bis zum 31. Mai 2023 (AS 2022 528).
 [^22]: Eingefügt durch Ziff. I der V vom 23. Sept. 2022, in Kraft vom 24. Sept. 2022 bis zum 31. Mai 2023 (AS 2022 528).
-[^23]: Eingefügt durch Ziff. I der V vom 30. Sept. 2022 (AS 2022 546). Aufgehoben durch Ziff. I der V vom 17. März 2023, mit Wirkung seit 1. April 2023 (AS 2023 151).
+[^23]: Eingefügt durch Ziff. I der V vom 23. Sept. 2022, in Kraft vom 24. Sept. 2022 bis zum 31. Mai 2023 (AS 2022 528).
 [^24]: Eingefügt durch Ziff. I der V vom 30. Sept. 2022 (AS 2022 546). Aufgehoben durch Ziff. I der V vom 17. März 2023, mit Wirkung seit 1. April 2023 (AS 2023 151).
-[^25]: [AS 1983 931; 1992 288 Anhang Ziff. 24; 1995 1018, 1794; 1996 3371 Anhang 2 Ziff. 1; 2001 1439; 2006 2197 Anhang Ziff. 48; 2010 1881 Anhang 1 Ziff. II 18; 2012 3655 Ziff. I 15]
-[^26]: Die Änderung kann unter AS 2017 3097 konsultiert werden.
+[^25]: Eingefügt durch Ziff. I der V vom 30. Sept. 2022 (AS 2022 546). Aufgehoben durch Ziff. I der V vom 17. März 2023, mit Wirkung seit 1. April 2023 (AS 2023 151).
+[^26]: [AS 1983 931; 1992 288 Anhang Ziff. 24; 1995 1018, 1794; 1996 3371 Anhang 2 Ziff. 1; 2001 1439; 2006 2197 Anhang Ziff. 48; 2010 1881 Anhang 1 Ziff. II 18; 2012 3655 Ziff. I 15]
+[^27]: Die Änderung kann unter AS 2017 3097 konsultiert werden.
