@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/298_298_298"
 title: "Verordnung vom 21. Januar 1991 über die Wasser- und Zugvogelreservate von internationaler und nationaler Bedeutung (WZVV)"
 short: "WZVV"
 lang: "de"
-version: "2015-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/298_298_298/20150715/de/xml/fedlex-data-admin-ch-eli-cc-1991-298_298_298-20150715-de-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/298_298_298/20230701/de/xml/fedlex-data-admin-ch-eli-cc-1991-298_298_298-20230701-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Wasser- und Zugvogelreservate <br>von internationaler u
 
 (WZVV)
 
-vom 21. Januar 1991 (Stand am 15. Juli 2015)
+vom 21. Januar 1991 (Stand am 1. Juli 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -261,7 +261,7 @@ Anhang 1
 | 2 | Stein am Rhein | SH, TG | 1991 | 2001/2009 |
 | 3 | Klingnauerstausee | AG | 1991 | 2009 |
 | 4 | Fanel–Chablais de Cudrefin, Pointe <br>de Marin | BE, FR, <br>VD, NE | 1991 | 2001/2009/2015 |
-| 5 | Chevroux jusqu’à Portalban | FR, VD | 1991 | 2001/2015 |
+| 5 | Chevroux jusqu’à Portalban | FR, VD | 1991 | 2001/2015/2023 |
 | 6 | Yvonand jusqu’à Cheyres | FR, VD | 1991 | 2001/2015 |
 | 7 | Grandson jusqu’à Champ-Pittet | VD | 1991 | 2001/2015 |
 | 8 | Les Grangettes | VD, VS | 1991 | 2001/2009 |
