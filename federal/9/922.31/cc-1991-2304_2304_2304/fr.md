@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304"
 title: "Ordonnance du 30 septembre 1991 concernant les districts francs fédéraux (ODF)"
 short: "ODF"
 lang: "fr"
-version: "2015-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304/20150715/fr/xml/fedlex-data-admin-ch-eli-cc-1991-2304_2304_2304-20150715-fr-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2304_2304_2304/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-1991-2304_2304_2304-20230701-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>concernant les districts francs fédéraux
 
 (ODF)
 
-du 30 septembre 1991 (Etat le 15 juillet 2015)
+du 30 septembre 1991 (État le 1<sup>er</sup> juillet 2023)
 
 Le Conseil fédéral suisse,
 
@@ -347,6 +347,8 @@ Annexe 1
 41. Dixence, canton du Valais
 
 42. Bannalp-Walenstöcke, cantons d’Obwald/Nidwald
+
+43. Chrauchtal, canton de Glaris
 
 Annexe 2
 
