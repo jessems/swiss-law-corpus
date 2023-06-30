@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05"
 title: "Loi sur la police"
 lang: "fr"
-version: "2022-12-24"
-source: "https://www.lexfind.ch/tolv/224679/fr"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/230980/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31017"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE F 1 05: Loi sur la police (LPol)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 24 décembre 2022
+Dernières modifications au 1er juillet 2023
 
 Loi sur la police
 (LPol)
@@ -470,8 +470,8 @@ identité;
 c) lorsque des raisons de sécurité le justifient.
 2 Lorsqu’elle s’avère nécessaire, la fouille doit être adaptée aux circonstances et être aussi prévenante et
 décente que possible.
-3 Sauf si la sécurité immédiate l’exige, les personnes fouillées ne doivent l’être que par des membres du
-personnel de la police du même sexe.
+3 Sauf si la sécurité immédiate l’exige, les personnes fouillées ne doivent l’être que par des agents du même
+sexe ou, à leur demande et dans la mesure du possible, du genre auquel elles s’identifient.(8)
 Art. 50
 Fouille de choses mobilières
 Dans l’exercice de leur fonction, les membres autorisés du personnel de la police peuvent fouiller les véhicules
@@ -550,7 +550,7 @@ seraient excessivement difficiles.
 techniques.
 3 La poursuite d’une observation préventive ordonnée par la police au-delà d’un mois est soumise à
 l’autorisation du Ministère public.(2)
-4 La police informe le Ministère public de la fin de l’observation préventive.(2)
+4 La police informe le Ministère public de la fin de l’observation préventive. (2)
 5 L’article 283 du code de procédure pénale s’applique par analogie. (2)
 Art. 57(a) Recherches préventives secrètes
 1 Afin de détecter la préparation de crimes ou de délits ou d’en empêcher la commission, la police peut engager
@@ -577,12 +577,12 @@ pénale pourrait être commis;(2)
 b) la gravité de l’infraction considérée le justifie;
 c) d’autres mesures de recherche d’information n’ont pas abouti, n’auraient aucune chance d’aboutir ou
 seraient excessivement difficiles.
-2 Seul un policier peut procéder à des actes d’enquête sous couverture.(2)
-3 La police dote l’agent infiltré d’une identité d’emprunt. (2)
+2 Seul un policier peut procéder à des actes d’enquête sous couverture. (2)
+3 La police dote l’agent infiltré d’une identité d’emprunt.(2)
 4 La mise en œuvre d’actes d’enquête sous couverture est soumise à l’autorisation du Tribunal des mesures de
 contrainte auquel le Ministère public transmet, dans les 24 heures, la décision ordonnant l’enquête sous
 couverture et un exposé des motifs accompagné des pièces nécessaires à l’autorisation. (2)
-5 Les articles 151 et 288 à 298 du code de procédure pénale s’appliquent par analogie. (2)
+5 Les articles 151 et 288 à 298 du code de procédure pénale s’appliquent par analogie.(2)
 
 Section 10
 
@@ -658,7 +658,7 @@ Modifications du 25 mai 2018
 2019, par le paiement d’une indemnité forfaitaire mensuelle de 583,30 francs, pour les collaborateurs qui
 remplissent l’une des conditions suivantes :
 a) policiers au bénéfice d’une lettre d’engagement au 1er janvier 2018;
-b) assistants de sécurité publique de niveau 4 au bénéfice d’une lettre d’engagement au 1 er janvier 2018;
+b) assistants de sécurité publique de niveau 4 au bénéfice d’une lettre d’engagement au 1er janvier 2018;
 c) policiers ayant terminé au plus tard le 31 décembre 2018 l’école de police commencée en 2017;
 d) officiers supérieurs et policiers brevetés mis au bénéfice d’une lettre d’engagement entre le 1 er janvier 2018
 et l’entrée en vigueur du présent alinéa.(3)
@@ -669,7 +669,7 @@ sécurité publique de niveau 4 ne bénéficient d’aucun droit à la prise en 
 versement d’une indemnité.(3)
 Modifications du 3 novembre 2022
 5 Les modifications emportant une réorganisation de la police, soit les articles 4, 6, 7, 10, 19, alinéas 1 et 2,
-ainsi que la suppression des articles 13 à 15, sont mises en œuvre avec effet au 1 er juin 2023 au plus tard.(7)
+ainsi que la suppression des articles 13 à 15, sont mises en œuvre avec effet au 1er juin 2023 au plus tard.(7)
 6 La modification liée au retour de la formation dans le canton de Genève, soit l’article 31, alinéa 1, doit être
 effective au 1er janvier 2025 au plus tard.(7)
 
@@ -699,6 +699,7 @@ n.t. : 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 19/1,
 19/2, 20 (note), 24/1, 31/1, 34, 37/1,
 38/2;
 a. : 13, 14, 15, 22
+8. n.t. : 49/3
 
 Date
 d'adoption
@@ -730,5 +731,9 @@ vigueur
 14.05.2019
 31.08.2021
 24.12.2022
+
+23.03.2023
+
+01.07.2023
 
 Source SILGENEVE PUBLIC, 10
