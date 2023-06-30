@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/50/345_357_401"
 title: "Bundesgesetz vom 20. Juni 1933 über die Kontrolle des Verkehrs mit Edelmetallen und Edelmetallwaren (Edelmetallkontrollgesetz, EMKG)"
 short: "EMKG"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/345_357_401/20230101/de/xml/fedlex-data-admin-ch-eli-cc-50-345_357_401-20230101-de-xml-6.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/345_357_401/20230701/de/xml/fedlex-data-admin-ch-eli-cc-50-345_357_401-20230701-de-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Bundesgesetz<br>über die Kontrolle des Verkehrs mit Edelmetallen <br>und Edelme
 
 (Edelmetallkontrollgesetz, EMKG)[^1]
 
-vom 20. Juni 1933 (Stand am 1. Januar 2023)
+vom 20. Juni 1933 (Stand am 1. Juli 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf die Artikel 31<sup>bis</sup> Absatz 2, 31<sup>sexies</sup> und 34<sup>ter</sup> Buchstabe g <br>der Bundesverfassung[^2],[^3] <br>nach Einsicht in die Botschaft des Bundesrates vom 8. Juni 1931[^4]
+gestützt auf die Artikel 95 Absatz 1 und 97 Absatz 1 der Bundesverfassung[^2],[^3] <br>nach Einsicht in die Botschaft des Bundesrates vom 8. Juni 1931[^4]
 
 beschliesst:
 
@@ -508,23 +508,24 @@ Die Bewilligung wird dem Handelsprüfer erteilt, wenn:
 
 <sup>1</sup> Verfügungen der Kontrollämter und der Handelsprüfer können mit Beschwerde an das Zentralamt angefochten werden.
 
-<sup>2</sup> und <sup>3</sup> …[^67]
+<sup>2 und <sup>3</sup></sup> …[^67]
 
-# Siebenter Abschnitt: Strafbestimmungen[^68]
+# Siebenter Abschnitt: Strafbestimmungen
 
-## 1. Widerhandlungen<sup>[^69]</sup>
+## 1. Widerhandlungen<sup>[^68]</sup>
 
-### a. Täuschung<sup>[^70]</sup>
+### a. Täuschung<sup>[^69]</sup>
 
 ###### Art. 44
 
-<sup>1</sup> Wer unter einer zur Täuschung geeigneten oder durch dieses Gesetz verbotenen Bezeichnung Waren, die den vorgeschriebenen Feingehalt nicht besitzen, als Edelmetallwaren oder Waren, die den Vorschriften dieses Gesetzes nicht entsprechen, als Mehrmetall-, Plaqué- oder Ersatzwaren zur Punzierung vorweist oder zum Zwecke der Veräusserung anfertigt, anfertigen lässt oder einführt, feilbietet oder verkauft,
+<sup>1</sup>
 
-wer Edelmetallwaren oder Mehrmetallwaren mit einer Stempelung versieht, die auf einen höheren Feingehalt als den wirklich vorhandenen schliessen lässt,
+Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich:
 
-wird, wenn er vorsätzlich handelt, mit Gefängnis oder mit Busse bis zu 100 000 Franken bestraft.[^71]
+- a. unter einer zur Täuschung geeigneten oder durch dieses Gesetz verbotenen Bezeichnung Waren, die den vorgeschriebenen Feingehalt nicht besitzen, als Edelmetallwaren oder Waren, die den Vorschriften dieses Gesetzes nicht entsprechen, als Mehrmetall-, Plaqué- oder Ersatzwaren zur Punzierung vorweist oder zum Zwecke der Veräusserung anfertigt, anfertigen lässt oder einführt, feilbietet oder verkauft;
+- b. Edelmetallwaren oder Mehrmetallwaren mit einer Stempelung versieht, die auf einen höheren Feingehalt als den wirklich vorhandenen schliessen lässt.[^70]
 
-<sup>2</sup> Handelt der Täter gewerbsmässig, so ist auf Gefängnis nicht unter einem Monat zu erkennen.
+<sup>2</sup> Handelt der Täter gewerbsmässig, so ist die Strafe Freiheitsstrafe bis zu drei Jahren oder Geldstrafe nicht unter 30 Tagessätzen.[^71]
 
 <sup>3</sup> Handelt der Täter fahrlässig, so wird er mit Busse bis zu 50 000 Franken bestraft.[^72] Entschuldbare Irrtümer, die im Herstellungsprozess unterlaufen, gelten nicht als Fahrlässigkeit.
 
@@ -532,41 +533,44 @@ wird, wenn er vorsätzlich handelt, mit Gefängnis oder mit Busse bis zu 100 000
 
 ###### Art. 45[^73]
 
-<sup>1</sup> Wer amtliche schweizerische, ausländische oder internationale Stempel (Punzen oder Stempelzeichen fälscht oder verfälscht, <br>wer solche Zeichen verwendet, <br>wer Geräte zum Fälschen oder Verfälschen solcher Zeichen anfertigt, sich verschafft oder an Dritte abgibt,
+<sup>1</sup>
 
-wird, wenn er vorsätzlich handelt, mit Gefängnis oder mit Busse bis zu 100 000 Franken bestraft.
+Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich:
+
+- a. amtliche schweizerische, ausländische oder internationale Stempel, Punzen oder Stempelzeichen fälscht oder verfälscht;
+- b. solche Zeichen verwendet;
+- c. Geräte zum Fälschen oder Verfälschen solcher Zeichen anfertigt, sich verschafft oder an Dritte abgibt.[^74]
 
 <sup>2</sup> Handelt der Täter fahrlässig, so wird er mit Busse bis zu 50 000 Franken bestraft.
 
-<sup>3</sup> Artikel 246 des Strafgesetzbuches[^74] ist nicht anwendbar.
+<sup>3</sup> Artikel 246 des Strafgesetzbuches[^75] ist nicht anwendbar.
 
 ### c. Missbrauch von Stempeln
 
-###### Art. 46[^75]
+###### Art. 46[^76]
 
-<sup>1</sup> Wer vorsätzlich amtliche schweizerische, ausländische oder internationale Stempel unrechtmässig gebraucht, wird mit Gefängnis oder mit Busse bis zu 100 000 Franken bestraft.
+<sup>1</sup> Wer vorsätzlich amtliche schweizerische, ausländische oder internationale Stempel unrechtmässig gebraucht, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.[^77]
 
 <sup>2</sup> Handelt der Täter fahrlässig, so wird er mit Busse bis zu 50 000 Franken bestraft.
 
-### d. Stempelvorschriften, Verletzung; Missbrauch <br>von Marken <br>und Zeichen; Veränderung von Punzen
+### d. Stempelvorschriften, Verletzung; Missbrauch von Marken und Zeichen; Veränderung von Punzen
 
-###### Art. 47[^76]
+###### Art. 47[^78]
 
-<sup>1</sup> Wer Edelmetallwaren ohne Angabe des Feingehaltes oder ohne Verantwortlichkeitsmarke, Schmelzprodukte ohne Angabe des Feingehaltes oder ohne Schmelzer- oder Prüferzeichen oder Uhrgehäuse ohne Punzierung in Verkehr bringt,
+<sup>1</sup>
 
-wer Waren als Mehrmetallwaren oder Plaquéwaren ohne die vorgesehene Bezeichnung oder ohne Verantwortlichkeitsmarke ausgibt oder in Verkehr bringt,
+Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich:
 
-wer unberechtigterweise die Verantwortlichkeitsmarke oder das Schmelzer- oder Prüferzeichen eines anderen nachahmt oder verwendet,
-
-wer Edelmetallwaren oder Schmelzprodukte in Verkehr bringt, auf denen die Feingehaltsangabe oder der Abdruck eines amtlichen Stempels verändert oder entfernt worden ist,
-
-wird, wenn er vorsätzlich handelt, mit Gefängnis oder mit Busse bis zu 100 000 Franken bestraft.
+- a. Edelmetallwaren ohne Angabe des Feingehaltes oder ohne Verantwortlichkeitsmarke, Schmelzprodukte ohne Angabe des Feingehaltes oder ohne Schmelzer- oder Prüferzeichen oder Uhrgehäuse ohne Punzierung in Verkehr bringt;
+- b. Waren als Mehrmetallwaren oder Plaquéwaren ohne die vorgesehene Bezeichnung oder ohne Verantwortlichkeitsmarke ausgibt oder in Verkehr bringt;
+- c. unberechtigterweise die Verantwortlichkeitsmarke oder das Schmelzer- oder Prüferzeichen eines anderen nachahmt oder verwendet;
+- d. Edelmetallwaren oder Schmelzprodukte in Verkehr bringt, auf denen die Feingehaltsangabe oder der Abdruck eines amtlichen Stempels verändert oder entfernt worden ist.[^79]
 
 <sup>2</sup> Handelt der Täter fahrlässig, so wird er mit Busse bis zu 50 000 Franken bestraft.
 
 ### e. Handlungen ohne Bewilligung, Nichteinhaltung der Sorgfalts- und Dokumentationspflichten sowie <br>der Registrierungspflicht
 
-###### Art. 48[^77]
+###### Art. 48[^80]
 
 Wer ohne Schmelzbewilligung, Ankaufsbewilligung oder Berufsausübungsbewilligung als Handelsprüfer Handlungen vornimmt, für die eine der genannten Bewilligungen vorgeschrieben ist,
 
@@ -574,7 +578,7 @@ wer die Sorgfalts- und Dokumentationspflichten nach Artikel 31*a* Absatz 1 oder 
 
 wird mit Busse bestraft.
 
-### f. Widerhandlungen<sup>[^78]</sup> beim Hausieren und beim Erwerb von Schmelzgut
+### f. Widerhandlungen<sup>[^81]</sup> beim Hausieren und beim Erwerb von Schmelzgut
 
 ###### Art. 49
 
@@ -582,13 +586,13 @@ Wer dem Hausierverbot der Artikel 23 und 28 zuwiderhandelt,
 
 wer gegen die Vorschriften über den Erwerb von Schmelzgut zur eigenen Verwendung verstösst,
 
-wird mit Busse …[^79] bestraft.
+wird mit Busse …[^82] bestraft.
 
 ### g. Unerlaubte Wiedergabe <br>von Waren
 
 ###### Art. 50
 
-<sup>1</sup> Beamte des Zentralamtes oder eines Kontrollamtes, die von einer beim Amte eingehenden Ware eine Wiedergabe anfertigen oder anfertigen lassen, werden mit einer Busse …[^80] bestraft.
+<sup>1</sup> Beamte des Zentralamtes oder eines Kontrollamtes, die von einer beim Amte eingehenden Ware eine Wiedergabe anfertigen oder anfertigen lassen, werden mit einer Busse …[^83] bestraft.
 
 <sup>2</sup> Vorbehalten bleibt der Artikel 40 Absatz 2.
 
@@ -604,35 +608,33 @@ Werden Widerhandlungen im Geschäftsbetrieb einer juristischen Person, einer Kol
 
 <sup>1</sup> Stempelgeräte, die zu Widerhandlungen dienten, sind einzuziehen.
 
-<sup>2</sup> Im Falle der Verurteilung wegen Täuschung nach Artikel 44 kann das Gericht die Einziehung der Waren verfügen, welche zur Begehung der Widerhandlung dienten. Die Waren sind zu zerstören. Der Erlös aus dem Verkauf des Metalls verfällt unter Vorbehalt des Bundesgesetzes vom 19. März 2004[^81] über die Teilung eingezogener Vermögenswerte dem Bund.[^82]
+<sup>2</sup> Im Falle der Verurteilung wegen Täuschung nach Artikel 44 kann das Gericht die Einziehung der Waren verfügen, welche zur Begehung der Widerhandlung dienten. Die Waren sind zu zerstören. Der Erlös aus dem Verkauf des Metalls verfällt unter Vorbehalt des Bundesgesetzes vom 19. März 2004[^84] über die Teilung eingezogener Vermögenswerte dem Bund.[^85]
 
-## 4. Bundesstrafrecht, Anwendung
+## 4. …
 
-###### Art. 53
-
-Soweit das vorliegende Gesetz keine abweichenden Vorschriften aufstellt, finden die allgemeinen Bestimmungen des Bundesgesetzes vom 4. Februar 1853[^83] über das Bundesstrafrecht Anwendung.
+###### Art. 53[^86]
 
 ## 5. Strafverfahren
 
 ###### Art. 54
 
-<sup>1</sup> und <sup>2</sup> …[^84]
+<sup>1 und <sup>2</sup></sup> …[^87]
 
-<sup>3</sup> Das Zentralamt und die Kontrollämter haben die von ihnen wahrgenommenen Widerhandlungen der zuständigen Strafverfolgungsbehörde anzuzeigen. …[^85]
+<sup>3</sup> Das Zentralamt und die Kontrollämter haben die von ihnen wahrgenommenen Widerhandlungen der zuständigen Strafverfolgungsbehörde anzuzeigen. …[^88]
 
 ## 6. Ordnungswidrigkeiten
 
 ### a. Strafbarkeit
 
-###### Art. 55[^86]
+###### Art. 55[^89]
 
 Wer vorsätzlich oder fahrlässig einer Vorschrift dieses Gesetzes oder einer Ausführungsverordnung oder einer auf Grund solcher Vorschriften erlassenen allgemeinen Weisung oder unter Hinweis auf die Strafdrohung dieses Artikels an ihn gerichteten Einzelverfügung zuwiderhandelt, wird mit Ordnungsbusse bis zu 2000 Franken bestraft.
 
 ### b. Anwendbares Recht und Strafverfolgungsbehörde
 
-###### Art. 56[^87]
+###### Art. 56[^90]
 
-<sup>1</sup> Die allgemeinen Bestimmungen des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^88] (Art. 2–13) sind anwendbar.
+<sup>1</sup> Die allgemeinen Bestimmungen des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^91] (Art. 2–13) sind anwendbar.
 
 <sup>2</sup> Die Widerhandlungen im Sinne von Artikel 55 werden nach den Verfahrensvorschriften des Verwaltungsstrafrechtsgesetzes vom 22. März 1974 vom Zentralamt verfolgt und beurteilt. Die Kontrollämter sind verpflichtet, die von ihnen wahrgenommenen Ordnungswidrigkeiten dem Zentralamt anzuzeigen. Die nämliche Verpflichtung obliegt den beeidigten Edelmetallprüfern und Handelsprüfern.
 
@@ -640,7 +642,7 @@ Wer vorsätzlich oder fahrlässig einer Vorschrift dieses Gesetzes oder einer Au
 
 ### a. Tätigkeit ohne Bewilligung
 
-###### Art. 56a[^89]
+###### Art. 56a[^92]
 
 <sup>1</sup> Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich ohne Bewilligung eine Tätigkeit nach Artikel 42<sup>bis</sup> Absatz 1 oder 3 ausübt.
 
@@ -648,7 +650,7 @@ Wer vorsätzlich oder fahrlässig einer Vorschrift dieses Gesetzes oder einer Au
 
 ### b. Erteilen <br>falscher <br>Auskünfte
 
-###### Art. 56b[^90]
+###### Art. 56b[^93]
 
 <sup>1</sup> Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich dem Zentralamt, einer oder einem Prüf- oder Untersuchungsbeauftragten falsche Auskünfte erteilt.
 
@@ -656,7 +658,7 @@ Wer vorsätzlich oder fahrlässig einer Vorschrift dieses Gesetzes oder einer Au
 
 ### c. Pflichtverletzungen der Beauftragten
 
-###### Art. 56c[^91]
+###### Art. 56c[^94]
 
 <sup>1</sup> Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich als Prüf- oder Untersuchungsbeauftragte oder Prüf- oder Untersuchungsbeauftragter ihre oder seine Pflichten grob verletzt, indem sie oder er in der Berichterstattung an das Zentralamt wesentliche falsche Angaben macht oder wesentliche Tatsachen verschweigt.
 
@@ -664,7 +666,7 @@ Wer vorsätzlich oder fahrlässig einer Vorschrift dieses Gesetzes oder einer Au
 
 ### d. Prüfung und Untersuchung
 
-###### Art. 56d[^92]
+###### Art. 56d[^95]
 
 <sup>1</sup> Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich eine vom Zentralamt angeordnete Prüfung nicht vornehmen lässt oder die Pflichten, die ihr oder ihm gegenüber der oder dem Prüf- oder Untersuchungsbeauftragten obliegen, nicht erfüllt.
 
@@ -672,24 +674,24 @@ Wer vorsätzlich oder fahrlässig einer Vorschrift dieses Gesetzes oder einer Au
 
 ### e. Missachten von Verfügungen des Zentralamtes
 
-###### Art. 56e[^93]
+###### Art. 56e[^96]
 
 Mit Busse bis zu 100 000 Franken wird bestraft, wer einer vom Zentralamt unter Hinweis auf die Strafdrohung dieses Artikels ergangenen rechtskräftigen Verfügung oder einem Entscheid der Rechtsmittelinstanzen vorsätzlich nicht Folge leistet.
 
 ### f. Widerhandlungen in Geschäftsbetrieben
 
-###### Art. 56f[^94]
+###### Art. 56f[^97]
 
-Von der Ermittlung der strafbaren Personen kann Umgang genommen und an ihrer Stelle der Geschäftsbetrieb zur Bezahlung der Busse verurteilt werden (Art. 7 des BG vom 22. März 1974[^95] über das Verwaltungsstrafrecht), wenn:
+Von der Ermittlung der strafbaren Personen kann Umgang genommen und an ihrer Stelle der Geschäftsbetrieb zur Bezahlung der Busse verurteilt werden (Art. 7 des BG vom 22. März 1974[^98] über das Verwaltungsstrafrecht), wenn:
 
 - a. die Ermittlung der Personen, die nach Artikel 6 des Bundesgesetzes über das Verwaltungsstrafrecht strafbar sind, Untersuchungsmassnahmen bedingt, welche im Hinblick auf die verwirkte Strafe unverhältnismässig wären; und
 - b. für die Widerhandlungen gegen die Strafbestimmungen nach den Artikeln 56*a*–56*e* eine Busse von höchstens 50 000 Franken in Betracht fällt.
 
 ### g. Zuständigkeit
 
-###### Art. 56g[^96]
+###### Art. 56g[^99]
 
-<sup>1</sup> Für die Widerhandlungen gegen die Strafbestimmungen nach den Artikeln 56*a*–56*e* ist das Bundesgesetz vom 22. März 1974[^97] über das Verwaltungsstrafrecht anwendbar. Verfolgende und urteilende Behörde ist das Eidgenössische Finanzdepartement.
+<sup>1</sup> Für die Widerhandlungen gegen die Strafbestimmungen nach den Artikeln 56*a*–56*e* ist das Bundesgesetz vom 22. März 1974[^100] über das Verwaltungsstrafrecht anwendbar. Verfolgende und urteilende Behörde ist das Eidgenössische Finanzdepartement.
 
 <sup>2</sup> Ist die gerichtliche Beurteilung verlangt worden oder hält das Eidgenössische Finanzdepartement die Voraussetzungen für eine Freiheitsstrafe oder eine freiheitsentziehende Massnahme für gegeben, so untersteht die strafbare Handlung der Bundesgerichtsbarkeit. In diesem Fall überweist das Eidgenössische Finanzdepartement die Akten der Bundesanwaltschaft zuhanden des Bundesstrafgerichts. Die Überweisung gilt als Anklage. Die Artikel 73–83 des Bundesgesetzes über das Verwaltungsstrafrecht gelten sinngemäss.
 
@@ -697,7 +699,7 @@ Von der Ermittlung der strafbaren Personen kann Umgang genommen und an ihrer Ste
 
 ### h. Vereinigung der Strafverfolgung
 
-###### Art. 56h[^98]
+###### Art. 56h[^101]
 
 <sup>1</sup> Sind in einer Strafsache sowohl die Zuständigkeit des Eidgenössischen Finanzdepartements als auch der Bundesgerichtsbarkeit oder der kantonalen Gerichtsbarkeit gegeben, so kann das Eidgenössische Finanzdepartement die Vereinigung der Strafverfolgung in der Hand der bereits mit der Sache befassten Strafverfolgungsbehörde anordnen, sofern ein enger Sachzusammenhang besteht, die Sache noch nicht beim urteilenden Gericht hängig ist und die Vereinigung das laufende Verfahren nicht in unvertretbarem Masse verzögert.
 
@@ -705,7 +707,7 @@ Von der Ermittlung der strafbaren Personen kann Umgang genommen und an ihrer Ste
 
 ### i. Verjährung
 
-###### Art. 56i[^99]
+###### Art. 56i[^102]
 
 Die Verfolgung von Übertretungen nach Artikeln 56*a*–56*e* verjährt nach sieben Jahren.
 
@@ -717,7 +719,7 @@ Die Verfolgung von Übertretungen nach Artikeln 56*a*–56*e* verjährt nach sie
 
 <sup>1</sup> Im Zeitpunkt des Inkrafttretens dieses Gesetzes bereits hergestellte inländische Waren, die zwar den bisher geltenden Bestimmungen, jedoch nicht den Vorschriften dieses Gesetzes genügen, können binnen einem Jahr einem Kontrollamte zur Anbringung eines Übergangsstempels vorgewiesen werden. Dieser ermächtigt den Inhaber der Ware, diese noch während drei Jahren in Verkehr zu bringen. Die nähern Bestimmungen hierüber werden durch den Bundesrat aufgestellt.
 
-<sup>2</sup> … [^100]
+<sup>2</sup> … [^103]
 
 ## Aufhebung <br>bestehender Erlasse
 
@@ -725,7 +727,7 @@ Die Verfolgung von Übertretungen nach Artikeln 56*a*–56*e* verjährt nach sie
 
 <sup>1</sup> Mit dem Zeitpunkt des Inkrafttretens dieses Gesetzes sind alle damit in Widerspruch stehenden frühern Erlasse aufgehoben.
 
-<sup>2</sup> Aufgehoben sind insbesondere das Bundesgesetz vom 23. Dezember 1880[^101] betreffend Kontrollierung und Garantie des Feingehaltes der Gold- und Silberwaren mit Zusatzgesetz vom 21. Dezember 1886[^102] sowie das Bundesgesetz vom 17. Juni 1886[^103] betreffend den Handel mit Gold- und Silberabfällen.
+<sup>2</sup> Aufgehoben sind insbesondere das Bundesgesetz vom 23. Dezember 1880[^104] betreffend Kontrollierung und Garantie des Feingehaltes der Gold- und Silberwaren mit Zusatzgesetz vom 21. Dezember 1886[^105] sowie das Bundesgesetz vom 17. Juni 1886[^106] betreffend den Handel mit Gold- und Silberabfällen.
 
 ## Inkrafttreten und Vollzug
 
@@ -735,23 +737,23 @@ Die Verfolgung von Übertretungen nach Artikeln 56*a*–56*e* verjährt nach sie
 
 <sup>2</sup> Er erlässt die zum Vollzug nötigen Vorschriften.
 
-Datum des Inkrafttretens: 1. Juli 1934[^104]
+Datum des Inkrafttretens: 1. Juli 1934[^107]
 
-# Schlussbestimmung der Änderung vom 17. Juni 1994[^105]
+# Schlussbestimmung der Änderung vom 17. Juni 1994[^108]
 
 Waren, die vor Inkrafttreten der Änderung vom 17. Juni 1994 hergestellt wurden und den bisherigen, nicht aber den neuen Vorschriften entsprechen, dürfen gewerbsmässig längstens bis zu einem Jahr nach Inkrafttreten dieser Änderung in Verkehr gebracht werden.
 
-# Schlussbestimmung zur Änderung vom 15. Juni 2018[^106]
+# Schlussbestimmung zur Änderung vom 15. Juni 2018[^109]
 
-<sup>1</sup> Handelsprüfer und Gruppengesellschaften, die bei Inkrafttreten der Änderung vom 15. Juni 2018 über eine Bewilligung der FINMA nach Artikel 14 GwG[^107] in der Fassung vom 1. Januar 2009[^108] verfügen, müssen eine von der Eidgenössischen Revisionsaufsichtsbehörde nach Artikel 9*a* des Revisionsaufsichtsgesetzes vom 16. Dezember 2005[^109] zugelassene Prüfgesellschaft mit einer Prüfung nach Artikel 24 FINMAG[^110] beauftragen.
+<sup>1</sup> Handelsprüfer und Gruppengesellschaften, die bei Inkrafttreten der Änderung vom 15. Juni 2018 über eine Bewilligung der FINMA nach Artikel 14 GwG[^110] in der Fassung vom 1. Januar 2009[^111] verfügen, müssen eine von der Eidgenössischen Revisionsaufsichtsbehörde nach Artikel 9*a* des Revisionsaufsichtsgesetzes vom 16. Dezember 2005[^112] zugelassene Prüfgesellschaft mit einer Prüfung nach Artikel 24 FINMAG[^113] beauftragen.
 
 <sup>2</sup> Handelsprüfer und Gruppengesellschaften, die bei Inkrafttreten der Änderung vom 15. Juni 2018 einer anerkannten Selbstregulierungsorganisation gemäss Artikel 24 GwG angeschlossen sind, bleiben deren Aufsicht unterstellt.
 
-# Schlussbestimmungen zur Änderung vom 19. März 2021[^111]
+# Schlussbestimmungen zur Änderung vom 19. März 2021[^114]
 
 <sup>1</sup> Zum gewerbsmässigen Ankauf von Schmelzgut im Sinne von Artikel 1 Absatz 3 Buchstabe b oder c bedarf es während der ersten zwölf Monate nach Inkrafttreten der Änderung vom 19. März 2021 noch keiner Ankaufsbewilligung oder Registrierung.
 
-<sup>2</sup> Handelsprüfer und Gruppengesellschaften, die bei Inkrafttreten dieser Änderung neu einer Bewilligungspflicht nach Artikel 42<sup>bis</sup> unterstehen, müssen innerhalb von drei Monaten ab Inkrafttreten dieser Änderung den Anforderungen dieses Gesetzes genügen und ein Bewilligungsgesuch beim Zentralamt stellen. Mit ihrem Gesuch müssen sie insbesondere die Prüfberichte der letzten Jahre über die Einhaltung der Pflichten nach dem 2. Kapitel des GwG[^112] einreichen. Sie können ihre Tätigkeit bis zum Entscheid über die Bewilligung fortführen.
+<sup>2</sup> Handelsprüfer und Gruppengesellschaften, die bei Inkrafttreten dieser Änderung neu einer Bewilligungspflicht nach Artikel 42<sup>bis</sup> unterstehen, müssen innerhalb von drei Monaten ab Inkrafttreten dieser Änderung den Anforderungen dieses Gesetzes genügen und ein Bewilligungsgesuch beim Zentralamt stellen. Mit ihrem Gesuch müssen sie insbesondere die Prüfberichte der letzten Jahre über die Einhaltung der Pflichten nach dem 2. Kapitel des GwG[^115] einreichen. Sie können ihre Tätigkeit bis zum Entscheid über die Bewilligung fortführen.
 
 Anhang 1
 
@@ -797,8 +799,8 @@ Anhang 2
 | – für Palladium: | Minimum | 999 Tausendstel |
 
 [^1]: Fassung gemäss Art. 75 Ziff. 2 des Markenschutzgesetzes vom 28. Aug. 1992, in Kraft seit 1. April 1993 (AS 1993 274; BBl 1991 I 1).
-[^2]: [BS 1 3; AS 1981 1244]
-[^3]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995 (AS 1995 3102; BBl 1993 II 1033).
+[^2]: SR 101
+[^3]: Fassung gemäss Ziff. I 14 des BG vom 17. Dez. 2021 über die Anpassung des Nebenstrafrechts an das geänderte Sanktionenrecht, in Kraft seit 1. Juli 2023 (AS 2023 254; BBl 2018 2827).
 [^4]: BBl 1931 I 888
 [^5]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995 (AS 1995 3102; BBl 1993 II 1033).
 [^6]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995 (AS 1995 3102; BBl 1993 II 1033).
@@ -863,48 +865,51 @@ Anhang 2
 [^65]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) angepasst.
 [^66]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995 (AS 1995 3102; BBl 1993 II 1033).
 [^67]: Aufgehoben durch Anhang Ziff. 135 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^68]: Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung von Art. 333 Abs. 2–6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
+[^68]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995 (AS 1995 3102; BBl 1993 II 1033).
 [^69]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995 (AS 1995 3102; BBl 1993 II 1033).
-[^70]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995 (AS 1995 3102; BBl 1993 II 1033).
-[^71]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995 (AS 1995 3102; BBl 1993 II 1033).
+[^70]: Fassung gemäss Ziff. I 14 des BG vom 17. Dez. 2021 über die Anpassung des Nebenstrafrechts an das geänderte Sanktionenrecht, in Kraft seit 1. Juli 2023 (AS 2023 254; BBl 2018 2827).
+[^71]: Fassung gemäss Ziff. I 14 des BG vom 17. Dez. 2021 über die Anpassung des Nebenstrafrechts an das geänderte Sanktionenrecht, in Kraft seit 1. Juli 2023 (AS 2023 254; BBl 2018 2827).
 [^72]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995 (AS 1995 3102; BBl 1993 II 1033).
 [^73]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995 (AS 1995 3102; BBl 1993 II 1033).
-[^74]: SR 311.0
-[^75]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995 (AS 1995 3102; BBl 1993 II 1033).
+[^74]: Fassung gemäss Ziff. I 14 des BG vom 17. Dez. 2021 über die Anpassung des Nebenstrafrechts an das geänderte Sanktionenrecht, in Kraft seit 1. Juli 2023 (AS 2023 254; BBl 2018 2827).
+[^75]: SR 311.0
 [^76]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995 (AS 1995 3102; BBl 1993 II 1033).
-[^77]: Fassung gemäss Anhang 1 Ziff. 3 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^78]: Ausdruck gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995 (AS 1995 3102; BBl 1993 II 1033). Diese Änd. ist im ganzen Erlass berücksichtigt.
-[^79]: Beträge gestrichen durch Art. 75 Ziff. 2 des Markenschutzgesetzes vom 28. Aug. 1992 (AS 1993 274; BBl 1991 I 1).
-[^80]: Beträge gestrichen durch Art. 75 Ziff. 2 des Markenschutzgesetzes vom 28. Aug. 1992 (AS 1993 274; BBl 1991 I 1).
-[^81]: SR 312.4
-[^82]: Fassung gemäss Anhang Ziff. 5 des BG vom 19. März 2004 über die Teilung eingezogener Vermögenswerte, in Kraft seit 1. Aug. 2004 (AS 2004 3503; BBl 2002 441).
-[^83]: [AS III 404; VI 312 Art. 5; 19 253; 28 129 Art. 227 Abs. 1 Ziff. 6; BS 3 303 Art. 342 Abs. 2 Ziff. 3; 4 766 Art. 61; 7 754 Art. 69 Ziff. 4, 867 Art. 48. SR 3 203 Art. 398 Abs. 2 Bst. a]. Heute: die allgemeinen Bestimmungen des StGB (Art. 334 StGB – SR 311.0).
-[^84]: Aufgehoben (Art. 342 Abs. 1 BStP – BS 3 303; BBl 1929 II 575). Siehe heute : die Strafprozessordnung vom 5. Okt. 2007 (SR 312.0).
-[^85]: Zweiter Satz aufgehoben durch Anhang 1 Ziff. II 32 der Strafprozessordnung vom 5. Okt. 2007, mit Wirkung seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^86]: Fassung gemäss Ziff. 20 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
-[^87]: Fassung gemäss Ziff. 20 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
-[^88]: SR 313.0
-[^89]: Eingefügt durch Anhang 1 Ziff. 3 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^90]: Eingefügt durch Anhang 1 Ziff. 3 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^91]: Eingefügt durch Anhang 1 Ziff. 3 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^77]: Fassung gemäss Ziff. I 14 des BG vom 17. Dez. 2021 über die Anpassung des Nebenstrafrechts an das geänderte Sanktionenrecht, in Kraft seit 1. Juli 2023 (AS 2023 254; BBl 2018 2827).
+[^78]: Fassung gemäss Ziff. I des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995 (AS 1995 3102; BBl 1993 II 1033).
+[^79]: Fassung gemäss Ziff. I 14 des BG vom 17. Dez. 2021 über die Anpassung des Nebenstrafrechts an das geänderte Sanktionenrecht, in Kraft seit 1. Juli 2023 (AS 2023 254; BBl 2018 2827).
+[^80]: Fassung gemäss Anhang 1 Ziff. 3 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^81]: Ausdruck gemäss Ziff. II des BG vom 17. Juni 1994, in Kraft seit 1. Aug. 1995 (AS 1995 3102; BBl 1993 II 1033). Diese Änd. ist im ganzen Erlass berücksichtigt.
+[^82]: Beträge gestrichen durch Art. 75 Ziff. 2 des Markenschutzgesetzes vom 28. Aug. 1992 (AS 1993 274; BBl 1991 I 1).
+[^83]: Beträge gestrichen durch Art. 75 Ziff. 2 des Markenschutzgesetzes vom 28. Aug. 1992 (AS 1993 274; BBl 1991 I 1).
+[^84]: SR 312.4
+[^85]: Fassung gemäss Anhang Ziff. 5 des BG vom 19. März 2004 über die Teilung eingezogener Vermögenswerte, in Kraft seit 1. Aug. 2004 (AS 2004 3503; BBl 2002 441).
+[^86]: Aufgehoben durch Ziff. I 14 des BG vom 17. Dez. 2021 über die Anpassung des Nebenstrafrechts an das geänderte Sanktionenrecht, mit Wirkung seit 1. Juli 2023 (AS 2023 254; BBl 2018 2827).
+[^87]: Aufgehoben (Art. 342 Abs. 1 BStP – BS 3 303; BBl 1929 II 575). Siehe heute : die Strafprozessordnung vom 5. Okt. 2007 (SR 312.0).
+[^88]: Zweiter Satz aufgehoben durch Anhang 1 Ziff. II 32 der Strafprozessordnung vom 5. Okt. 2007, mit Wirkung seit 1. Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^89]: Fassung gemäss Ziff. 20 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
+[^90]: Fassung gemäss Ziff. 20 des Anhangs zum VStrR, in Kraft seit 1. Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
+[^91]: SR 313.0
 [^92]: Eingefügt durch Anhang 1 Ziff. 3 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
 [^93]: Eingefügt durch Anhang 1 Ziff. 3 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
 [^94]: Eingefügt durch Anhang 1 Ziff. 3 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^95]: SR 313.0
+[^95]: Eingefügt durch Anhang 1 Ziff. 3 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
 [^96]: Eingefügt durch Anhang 1 Ziff. 3 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^97]: SR 313.0
-[^98]: Eingefügt durch Anhang 1 Ziff. 3 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^97]: Eingefügt durch Anhang 1 Ziff. 3 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^98]: SR 313.0
 [^99]: Eingefügt durch Anhang 1 Ziff. 3 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^100]: Aufgehoben durch Ziff. I 5 des BG vom 21. Dez. 2007 über die Aufhebung und die Vereinfachung von Bewilligungsverfahren, mit Wirkung seit 1. Juni 2008 (AS 2008 2265; BBl 2007 315).
-[^101]: [AS 5 363, 10 45]
-[^102]: [AS 10 45]
-[^103]: [AS 9 266]
-[^104]: BRB vom 8. Mai 1934 (AS 50 345)
-[^105]: AS 1995 3102
-[^106]: AS 2018 5247, 2019 4631; BBl 2015 8901. Fassung gemäss Anhang 1 Ziff. 3 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2022 (AS 2021 656; BBl 2019 5451).
-[^107]: SR 955.0
-[^108]: AS 2008 5207
-[^109]: SR 221.302
-[^110]: SR 956.1
-[^111]: AS 2021 656; 2022 551; BBl 2019 5451
-[^112]: SR 955.0
+[^100]: SR 313.0
+[^101]: Eingefügt durch Anhang 1 Ziff. 3 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^102]: Eingefügt durch Anhang 1 Ziff. 3 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^103]: Aufgehoben durch Ziff. I 5 des BG vom 21. Dez. 2007 über die Aufhebung und die Vereinfachung von Bewilligungsverfahren, mit Wirkung seit 1. Juni 2008 (AS 2008 2265; BBl 2007 315).
+[^104]: [AS 5 363, 10 45]
+[^105]: [AS 10 45]
+[^106]: [AS 9 266]
+[^107]: BRB vom 8. Mai 1934 (AS 50 345)
+[^108]: AS 1995 3102
+[^109]: AS 2018 5247, 2019 4631; BBl 2015 8901. Fassung gemäss Anhang 1 Ziff. 3 des BG vom 19. März 2021, in Kraft seit 1. Jan. 2022 (AS 2021 656; BBl 2019 5451).
+[^110]: SR 955.0
+[^111]: AS 2008 5207
+[^112]: SR 221.302
+[^113]: SR 956.1
+[^114]: AS 2021 656; 2022 551; BBl 2019 5451
+[^115]: SR 955.0

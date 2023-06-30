@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/50/345_357_401"
 title: "Federal Act of 20 June 1933 on the Control of the Trade in Precious Metals and Precious Metal Articles (Precious Metals Control Act, PMCA)"
 short: "PMCA"
 lang: "en"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/345_357_401/20230101/en/xml/fedlex-data-admin-ch-eli-cc-50-345_357_401-20230101-en-xml-3.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/345_357_401/20230701/en/xml/fedlex-data-admin-ch-eli-cc-50-345_357_401-20230701-en-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ English is not an official language of the Swiss Confederation. This translation
 
 Federal Act <br>on the Control of the Trade in Precious Metals <br>and Precious Metal Articles <br>(Precious Metals Control Act, PMCA)[^1]
 
-of 20 June 1933 (Status as of 1 January 2023)
+of 20 June 1933 (Status as of 1 July 2023)
 
 The Federal Assembly of the Swiss Confederation,
 
-based on Articles 31<sup>bis</sup>paragraph 2, 31<sup>sexies</sup> and 34<sup>ter</sup> letter g<br>of the Federal Constitution[^2],[^3]<br>and having examined the Federal Council Dispatch dated 8 June 1931[^4]
+based on Articles 95 paragraph 1 and 97 paragraph 1 of the Federal Constitution[^2],[^3]<br>and having examined the Federal Council Dispatch dated 8 June 1931[^4]
 
 decrees:
 
@@ -42,7 +42,7 @@ Melt material means:
 - b. waste products from the processing of precious metals or alloys thereof which are usable for reclaiming precious metal;
 - c. material containing precious metal which is usable for reclaiming precious metal.
 
-<sup>4</sup> Precious metal articles are articles wholly comprised of precious metals with a legal standard of fineness, or articles made of precious metals with a legal standard of fineness in combination with a non metallic material. This does not include coins made of precious metals.
+<sup>4</sup> Precious metal articles are articles wholly comprised of precious metals with a legal standard of fineness, or articles made of precious metals with a legal standard of fineness in combination with a non-metallic material. This does not include coins made of precious metals.
 
 <sup>5</sup> Multi-metal articles are articles made of a combination of precious metal with a legal standard of fineness and base metals.
 
@@ -257,7 +257,9 @@ The Federal Council shall regulate the details of the procedure to be followed b
 
 <sup>2</sup> However, domestic manufacturers may, of their own accord, provide such articles with marks that are customary or prescribed in the destination country.
 
-<sup>3</sup> The Federal Council shall determine the requirements to be observed and the symbols used that the Assay Offices are permitted to use to confirm a standard of fineness as prescribed by the destination country. The Federal Council may define relaxed provisions for watch-cases that are verifiably exported directly to countries which stipulate mandatory controlling of watch-cases.
+<sup>3</sup> The Federal Council shall determine the requirements to be observed and the symbols used that the Assay Offices are permitted to use to confirm a standard of fineness as prescribed by the destination country.
+
+<sup>4</sup> The Federal Council may define relaxed provisions for watch-cases that are verifiably exported directly to countries which stipulate mandatory controlling of watch-cases.
 
 ## Transit
 
@@ -321,11 +323,13 @@ Authorisation is required for the commercial manufacture of melt products.
 
 ###### Art. 29[^47]
 
-#### a. …
+## Manufacture of smelting products
+
+### a. …
 
 ###### Art. 30[^48]
 
-#### b. Obligations of the licence holder.<br>Marking
+### b. Obligations of the licence holder.<br>Marking
 
 ###### Art. 31
 
@@ -468,9 +472,9 @@ Trade assayers must hold an assayer licence as trade assayer issued by the Centr
 
 <sup>2</sup> Article 40 applies correspondingly. The withdrawal of an assayer’s diploma means the withdrawal of the assayer licence as trade assayer.
 
-## c. Additional licence for trading in banking precious metals
+### c. Additional licence for trading in banking precious metals
 
-###### Art. 42<sup>bis</sup>[^60]
+###### Art. 42<sup>bis</sup> [^60]
 
 <sup>1</sup> Trade assayers who themselves or through a group company trade on a commercial basis in banking precious metals require a licence from the Central Office.
 
@@ -488,7 +492,7 @@ The licence shall be granted to trade assayers if:
 
 ### d. Supervision of trading in banking precious metals
 
-###### Art. 42<sup>ter</sup>[^62]
+###### Art. 42<sup>ter</sup> [^62]
 
 <sup>1</sup> Licence holders in accordance with Article 42<sup>bis</sup> are subject to supervision by the Central Office in accordance with Article 12 letter b<sup>ter</sup> of the AMLA[^63].
 
@@ -504,21 +508,26 @@ The licence shall be granted to trade assayers if:
 
 <sup>1</sup> Orders issued by the Assay Offices and by trade assayers may be contested by way of appeal to the Central Office.
 
-<sup>2</sup> and <sup>3</sup> ...[^67]
+<sup>2 and <sup>3</sup></sup> ...[^67]
 
-# Section 7 Criminal Provisions[^68]
+# Section 7 Criminal Provisions
 
-## 1. Offences[^69]
+## 1. Offences[^68]
 
-### a. Fraud[^70]
+### a. Fraud[^69]
 
 ###### Art. 44
 
-<sup>1</sup> Any person who submits articles for hallmarking or, for the purpose of sale, makes, commissions or imports, supplies or offers to supply articles under a mark that is liable to be misleading or that is prohibited under this Act, being articles that do not meet the prescribed standard of fineness as precious metal articles or articles not meeting the provisions of this Act, as multi-metal, plated or imitations, any person who stamps on precious metal articles or multi-metal articles a mark purporting to represent a higher fineness than actually exists,
+<sup>1</sup>
 
-shall, if acting with intent, be liable to a term of imprisonment or to a fine not exceeding CHF 100,000.<sup>[^71]</sup>
+Any person who wilfully:
 
-<sup>2</sup> If the offender acts professionally, he or she shall be liable to a term of imprisonment of at least one month.
+- a. submits articles for hallmarking or, for the purpose of sale, makes, commissions or imports, supplies or offers to supply articles under a mark that is liable to be misleading or that is prohibited under this Act, being articles that do not meet the prescribed standard of fineness as precious metal articles or articles not meeting the provisions of this Act, as multi-metal, plated or imitations; or
+- b. stamps a mark on precious metal articles or multi-metal articles purporting to represent a higher fineness than actually exists,
+
+shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.[^70]
+
+<sup>2</sup> If the offender acts professionally, he or she shall be liable to a custodial sentence not exceeding three years or to a monetary penalty of at least 30 daily penalty units.[^71]
 
 <sup>3</sup> If the offender acts through negligence, he or she shall be liable to a fine not exceeding CHF 50,000.<sup>[^72]</sup> Excusable errors committed in the course of the manufacturing process are not classified as negligence.
 
@@ -526,45 +535,48 @@ shall, if acting with intent, be liable to a term of imprisonment or to a fine n
 
 ###### Art. 45[^73]
 
-<sup>1</sup> Any person who counterfeits or falsifies Swiss, foreign or international stamps (hallmarks or symbols),
+<sup>1</sup>
 
-Any person who uses such marks,
+Any person who wilfully:
 
-Any person who produces, procures or supplies to third parties devices for counterfeiting or falsification of such marks,
+- a. counterfeits or falsifies Swiss, foreign or international stamps (hallmarks or symbols);
+- b. uses such marks; or
+- c. produces, procures or supplies to third parties devices for counterfeiting or falsification of such marks,
 
-shall, if acting with intent, be liable to a term of imprisonment or to a fine not exceeding CHF 100,000.
+shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.[^74]
 
 <sup>2</sup> If the offender acts through negligence, he or she shall be liable to a fine not exceeding CHF 50,000.
 
-<sup>3</sup> Article 246 of the Swiss Criminal Code[^74] does not apply.
+<sup>3</sup> Article 246 of the Swiss Criminal Code[^75] does not apply.
 
 ### c. Improper use of stamps
 
-###### Art. 46[^75]
+###### Art. 46[^76]
 
-<sup>1</sup> Any person who intentionally makes improper use of official Swiss, foreign or international stamps shall be liable to a term of imprisonment or to a fine not exceeding CHF 100,000.
+<sup>1</sup> Any person who wilfully makes improper use of official Swiss, foreign or international stamps shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.[^77]
 
 <sup>2</sup> If offender acts through negligence, he or she shall be liable to a fine not exceeding CHF 50,000.
 
 ### d. Stamp requirements, violation; Misuse of marks and symbols; Alteration of hallmarks
 
-###### Art. 47[^76]
+###### Art. 47[^78]
 
-<sup>1</sup> Any person who places on the market precious metal articles without a fineness mark or without a responsibility mark, melt products without a fineness mark or without a melter’s or assayer’s mark, or watch-cases without a hallmark,
+<sup>1</sup>
 
-Any person who issues or places on the market articles as multi-metal articles or plated articles without the required mark or without a responsibility mark,
+Any person who wilfully:
 
-Any person who, without authorisation, imitates or uses a responsibility mark or a melter’s or assayer’s mark that is not their own,
+- a. places on the market precious metal articles without a fineness mark or without a responsibility mark, melt products without a fineness mark or without a melter’s or assayer’s mark, or watch-cases without a hallmark,
+- b. issues or places on the market articles as multi-metal articles or plated articles without the required mark or without a responsibility mark,
+- c. without authorisation, imitates or uses a responsibility mark or a melter’s or assayer’s mark that is not their own,
+- d. places on the market precious metal articles or melt products on which the fineness mark or the imprint of a hallmark has been altered or removed,
 
-Any person who places on the market precious metal articles or melt products on which the fineness mark or the imprint of a hallmark has been altered or removed,
-
-shall, if acting with intent, be liable to a term of imprisonment or to a fine not exceeding CHF 100,000.
+shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.[^79]
 
 <sup>2</sup> If the offender acts through negligence, he or she shall be liable to a fine not exceeding CHF 50,000.
 
 ### e. Acts without a licence, failure to comply with the due diligence and documentation duties and the registration duty
 
-###### Art. 48[^77]
+###### Art. 48[^80]
 
 Any person who carries out acts requiring a melter's licence, purchase licence or assayer licence as trade assayer without holding one of the aforementioned licences,
 
@@ -572,7 +584,7 @@ who fails to comply with the due diligence and documentation duties under Articl
 
 shall be liable to a fine.
 
-### f. Offences[^78] in hawking and in the acquisition of melt material
+### f. Offences[^81] in hawking and in the acquisition of melt material
 
 ###### Art. 49
 
@@ -580,13 +592,13 @@ Any person who contravenes the hawking ban in Articles 23 and 28,
 
 Any person who violates the provisions on the acquisition of melt material for their own use,
 
-shall be liable to a fine …[^79].
+shall be liable to a fine …[^82].
 
 ### g. Unauthorised reproduction of articles
 
 ###### Art. 50
 
-<sup>1</sup> Officers of the Central Office or an Assay Office who make or commission a reproduction of an article submitted to the office shall be liable to a fine …[^80].
+<sup>1</sup> Officers of the Central Office or an Assay Office who make or commission a reproduction of an article submitted to the office shall be liable to a fine …[^83].
 
 <sup>2</sup> Article 40 paragraph 2 is reserved.
 
@@ -602,43 +614,41 @@ If offences are committed in the course of business of a legal entity or of a ge
 
 <sup>1</sup> Stamping devices used in violation of this Act shall be forfeited.
 
-<sup>2</sup> In the event of a conviction for fraud in terms of Article 44, the court may order the confiscation of the articles involved in the commission of the offence. The articles in question must be destroyed. Subject to the provisions of the Federal Act of 19 March 2004[^81] on the Division of Forfeited Assets, the proceeds from the sale of the metal shall be forfeited to the Confederation.[^82]
+<sup>2</sup> In the event of a conviction for fraud in terms of Article 44, the court may order the confiscation of the articles involved in the commission of the offence. The articles in question must be destroyed. Subject to the provisions of the Federal Act of 19 March 2004[^84] on the Division of Forfeited Assets, the proceeds from the sale of the metal shall be forfeited to the Confederation.[^85]
 
-## 4. Federal criminal law,<br>application
+## 4. …
 
-###### Art. 53
-
-Unless otherwise stipulated in this Act, the general provisions of the Federal Act of 4 February 1853[^83] on Federal Criminal Law apply.
+###### Art. 53[^86]
 
 ## 5. Criminal proceedings
 
 ###### Art. 54
 
-<sup>1</sup> and <sup>2</sup> ...[^84]
+<sup>1 and <sup>2</sup></sup> ...[^87]
 
-<sup>3</sup> The Central Office and the Assay Offices must report any offences that come to their attention to the competent prosecuting authority. …[^85]
+<sup>3</sup> The Central Office and the Assay Offices must report any offences that come to their attention to the competent prosecuting authority. …[^88]
 
 ## 6. Administrative offences
 
 ### a. Criminal liability
 
-###### Art. 55[^86]
+###### Art. 55[^89]
 
 Any person who, with intent or negligence, contravenes a provision of this Act or of an implementing ordinance or of a general directive issued on the basis of such provisions or an individual order directed at him or her that makes reference to the penalty under this Article shall be liable to a fine not exceeding CHF 2000.
 
 ### b. Applicable law and prosecuting authority
 
-###### Art. 56[^87]
+###### Art. 56[^90]
 
-<sup>1</sup> The general provisions of the Federal Act of 22 March 1974[^88] on Administrative Criminal Law (Art. 2–13) apply.
+<sup>1</sup> The general provisions of the Federal Act of 22 March 1974[^91] on Administrative Criminal Law (Art. 2–13) apply.
 
 <sup>2</sup> Offences within the meaning of Article 55 shall be prosecuted and judged by the Central Office in accordance with the Federal Act of 22 March 1974 on Administrative Criminal Law. The Assay Offices are obliged to report to the Central Office any administrative offences that come to their attention. The sworn assayers and trade assayers are subject to the same obligation.
 
-## a. Activity without a licence
+## 7. Offences committed when trading in banking precious metals
 
-###### Art. 56a[^89]
+### a. Activity without a licence
 
-<sup>7.</sup> Offences committed when trading in banking precious metals
+###### Art. 56a[^92]
 
 <sup>1</sup> Any person who wilfully carries out an activity under Article 42<sup>bis</sup> paragraph 1 or 3 without a licence shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
@@ -646,7 +656,7 @@ Any person who, with intent or negligence, contravenes a provision of this Act o
 
 ### b. Provision of false information
 
-###### Art. 56b[^90]
+###### Art. 56b[^93]
 
 <sup>1</sup> Any person who wilfully provides false information to the Central Office or to an audit agent or investigating agent shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
@@ -654,7 +664,7 @@ Any person who, with intent or negligence, contravenes a provision of this Act o
 
 ### c. Violations of duties by agents
 
-###### Art. 56c[^91]
+###### Art. 56c[^94]
 
 <sup>1</sup> Any person who, as an audit agent or investigating agent, wilfully commits a gross violation of his or her duties by making material misrepresentations or concealing material facts in reporting to the Central Office shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
@@ -662,7 +672,7 @@ Any person who, with intent or negligence, contravenes a provision of this Act o
 
 ### d. Audit and investigation
 
-###### Art. 56d[^92]
+###### Art. 56d[^95]
 
 <sup>1</sup> Any person who wilfully fails to have an audit ordered by the Central Office carried out or fails to fulfil the duties incumbent on him or her towards the audit agent or investigating agent shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
 
@@ -670,24 +680,24 @@ Any person who, with intent or negligence, contravenes a provision of this Act o
 
 ### e. Failure to comply with Central Office orders
 
-###### Art. 56e[^93]
+###### Art. 56e[^96]
 
 Any person who wilfully fails to comply with a legally enforceable ruling issued by the Central Office containing notice of the penalties under this Article or with a decision of the appeal court shall be liable to a fine not exceeding CHF 100,000.
 
 ### f. Offences in business operations
 
-###### Art. 56f[^94]
+###### Art. 56f[^97]
 
-The identification of the persons responsible may be dispensed with and the business operation may instead be ordered to pay the fine (Art. 7 of the Federal Act of 22 March 1974[^95] on Administrative Criminal Law) where:
+The identification of the persons responsible may be dispensed with and the business operation may instead be ordered to pay the fine (Art. 7 of the Federal Act of 22 March 1974[^98] on Administrative Criminal Law) where:
 
 - a. the identification of the persons responsible under Article 6 of the Federal Act on Administrative Criminal Law requires investigative measures that are disproportionate relative to the penalty incurred; and
 - b. a fine not exceeding CHF 50,000 is under consideration for the violations of the criminal provisions under Articles 56*a* to 56*e*.
 
 ### g. Jurisdiction
 
-###### Art. 56g[^96]
+###### Art. 56g[^99]
 
-<sup>1</sup> The Federal Act of 22 March 1974[^97] on Administrative Criminal Law applies to the offences under Articles 56*a* to 56*e*. The prosecuting and adjudicating authority is the Federal Department of Finance.
+<sup>1</sup> The Federal Act of 22 March 1974[^100] on Administrative Criminal Law applies to the offences under Articles 56*a* to 56*e*. The prosecuting and adjudicating authority is the Federal Department of Finance.
 
 <sup>2</sup> Where a court judgment has been requested, or where the Federal Department of Finance considers that the requirements for a custodial sentence or a custodial measure are met, the offence is subject to federal jurisdiction. In such a case, the Federal Department of Finance shall refer the files to the Office of the Attorney General of Switzerland for proceedings before the Federal Criminal Court. The referral is deemed to be the bringing of charges. Articles 73 to 83 of the Federal Act on Administrative Criminal Law apply by analogy.
 
@@ -695,15 +705,15 @@ The identification of the persons responsible may be dispensed with and the busi
 
 ### h. Unification of prosecution
 
-###### Art. 56h[^98]
+###### Art. 56h[^101]
 
 <sup>1</sup> Where a criminal case is subject to the jurisdiction of both the Federal Department of Finance and the federal or cantonal courts, the Federal Department of Finance may order the prosecution to be unified under the prosecuting authority already dealing with the case, provided there is a close factual connection, the case is not yet pending before the competent court and the unification does not unreasonably delay the ongoing proceedings.
 
 <sup>2</sup> The Appeals Chamber of the Federal Criminal Court shall decide on any disputes between the Federal Department of Finance and the Office of the Attorney General of Switzerland or the cantonal authorities.
 
-### i. Limitation period
+### i. Limitation <br>period
 
-###### Art. 56i[^99]
+###### Art. 56i[^102]
 
 The prosecution of contraventions under Articles 56*a* to 56*e* is subject to a limitation period of seven years.
 
@@ -713,17 +723,17 @@ The prosecution of contraventions under Articles 56*a* to 56*e* is subject to a 
 
 ###### Art. 57
 
-<sup>1</sup> Domestic articles that are already manufactured at the time of this Act coming into force and which satisfy the previously applicable provisions but not the provisions of this Act may be submitted to an Assay Office within one year for the application of a transitional stamp. This transitional stamp shall entitles the owner of the article to sell it for a further three years. More precise provisions in this respect shall be drawn up by the Federal Council.
+<sup>1</sup> Domestic articles that are already manufactured at the time of this Act coming into force and which satisfy the previously applicable provisions but not the provisions of this Act may be submitted to an Assay Office within one year for the application of a transitional stamp. This transitional stamp shall entitle the owner of the article to sell it for a further three years. More precise provisions in this respect shall be drawn up by the Federal Council.
 
-<sup>2</sup> ...[^100]
+<sup>2</sup> ...[^103]
 
-## Repeal of existing <br>enactments
+## Repeal of existing enactments
 
 ###### Art. 58
 
 <sup>1</sup> On commencement of this Act, all previous enactments that are contradictory to the provisions hereof are repealed.
 
-<sup>2</sup> In particular, the Federal Act of 23 December 1880[^101] on the Assaying and Guarantee of the Fineness of Gold and Silver Articles and the Supplementary Act of 21 December 1886[^102] as well as the Federal Act of 17 June 1886[^103] on the Trade in Gold and Silver Waste Products are repealed.
+<sup>2</sup> In particular, the Federal Act of 23 December 1880[^104] on the Assaying and Guarantee of the Fineness of Gold and Silver Articles and the Supplementary Act of 21 December 1886[^105] as well as the Federal Act of 17 June 1886[^106] on the Trade in Gold and Silver Waste Products are repealed.
 
 ## Commencement and execution
 
@@ -731,25 +741,25 @@ The prosecution of contraventions under Articles 56*a* to 56*e* is subject to a 
 
 <sup>1</sup> The Federal Council shall determine the date of commencement of this Act.
 
-<sup>2</sup> It shall issues the regulations required for the execution hereof.
+<sup>2</sup> It shall issue the regulations required for the execution hereof.
 
-Commencement date: 1 July 1934[^104]
+Commencement date: 1 July 1934[^107]
 
-# Final provision to the amendment of 17 June 1994<sup>[^105]</sup>
+# Final provision to the amendment of 17 June 1994<sup>[^108]</sup>
 
 Articles that were manufactured before the commencement of the Amendment of 17 June 1994 and which satisfy the previous but not the new provisions may be placed on the market on a commercial basis for a maximum of one year after commencement of this Amendment.
 
-# Final provision to the amendment of 15 June 2018[^106]
+# Final provision to the amendment of 15 June 2018[^109]
 
-<sup>1</sup> Trade assayers and group companies that, at the time of entry into force of the amendment of 15 June 2018, have a licence from FINMA in accordance with Article 14 of the AMLA[^107] in the version of 1 January 2009[^108] must appoint an audit firm licensed by the Federal Audit Oversight Authority in accordance with Article 9*a* of the Federal Act of 16 December 2005[^109] on the Licensing and Oversight of Auditors to conduct an audit in accordance with Article 24 of the FINMASA[^110].
+<sup>1</sup> Trade assayers and group companies that, at the time of entry into force of the amendment of 15 June 2018, have a licence from FINMA in accordance with Article 14 of the AMLA[^110] in the version of 1 January 2009[^111] must appoint an audit firm licensed by the Federal Audit Oversight Authority in accordance with Article 9*a* of the Federal Act of 16 December 2005[^112] on the Licensing and Oversight of Auditors to conduct an audit in accordance with Article 24 of the FINMASA[^113].
 
 <sup>2</sup> Trade assayers and group companies that, at the time of entry into force of the amendment of 15 June 2018, are affiliated to a recognised self-regulatory organisation in accordance with Article 24 of the AMLA shall remain subject to its supervision.
 
-# Final provisions to the amendment of 19 March 2021[^111]
+# Final provisions to the amendment of 19 March 2021[^114]
 
 <sup>1</sup> No purchase licence or registration is required for the commercial purchase of melt material within the meaning of Article 1 paragraph 3 letter b or c for the first twelve months after the amendment of 19 March 2021 enters into force.
 
-<sup>2</sup> Trade assayers and group companies that are newly subject to a licence requirement in accordance with Article 42<sup>bis</sup> when this amendment enters into force must comply with the requirements of this Act and submit a licence application to the Central Office within three months of this amendment coming into force. Together with their application, they must in particular submit the last few years' audit reports on compliance with the duties under Chapter 2 of the AMLA[^112]. They may continue their activity until a decision has been made concerning the licence
+<sup>2</sup> Trade assayers and group companies that are newly subject to a licence requirement in accordance with Article 42<sup>bis</sup> when this amendment enters into force must comply with the requirements of this Act and submit a licence application to the Central Office within three months of this amendment coming into force. Together with their application, they must in particular submit the last few years' audit reports on compliance with the duties under Chapter 2 of the AMLA[^115]. They may continue their activity until a decision has been made concerning the licence
 
 Annex 1
 
@@ -795,8 +805,8 @@ Annex 2
 | – for palladium: | minimum | 999 parts per thousand |
 
 [^1]: Amended by Art. 75 No 2 of the Trademark Protection Act of 28 Aug. 1992, in force since 1 April 1993 (AS 1993 274; BBl 1991 I 1).
-[^2]: [BS 1 3; AS 1981 1244]
-[^3]: Amended by No I of the FA of 17 June 1994, in force since 1 Aug. 1995 (AS 1995 3102; BBl 1993 II 1033).
+[^2]: SR 101
+[^3]: Amended by No I 14 of the FA of 17 Dec. 2021 on the Harmonisation of Secondary Criminal Law with the Amended Law on Sanctions, in force since 1 July 2023 (AS 2023 254; BBl 2018 2827).
 [^4]: BBl 1931 I 888A
 [^5]: Amended by No I of the FA of 17 June 1994, in force since 1 Aug. 1995 (AS 1995 3102; BBl 1993 II 1033).
 [^6]: Amended by No I of the FA of 17 June 1994, in force since 1 Aug. 1995 (AS 1995 3102; BBl 1993 II 1033).
@@ -824,7 +834,7 @@ Annex 2
 [^28]: Amended by No I of the FA of 17 June 1994, in force since 1 Aug. 1995 (AS 1995 3102; BBl 1993 II 1033).
 [^29]: Amended by No I of the FA of 17 June 1994, in force since 1 Aug. 1995 (AS 1995 3102; BBl 1993 II 1033).
 [^30]: Amended by Annex No 19 of the Customs Act of 18 March 2005, in force since 1 May 2007 (AS 2007 1411; BBl 2004 567).
-[^31]: [BS 6 465; AS 1956 587, 1959 1343 Art. 11 No III, 1973 644, 1974 1857 Annex No 7, 1980 1793 No I 1, 1992 1670 No III, 1994 1634 No I 3, 1995 1816, 1996 3371 Annex 2 No 2, 1997 2465 Annex No 13, 2000 1300 Art. 92 1891 No VI 6, 2002 248 No I 1 Art. 41, 2004 4763 Annex No II 1, 2006 2197 Annex No 50. AS 2007 1411 Art. 131 para.1]. See now: Customs Act of 18 March 2005 (SR 631.0).
+[^31]: [BS 6 465; AS 1956 587; 1959 1343 Art. 11 No III; 1973 644; 1974 1857 Annex No 7; 1980 1793 No I 1; 1992 1670 No III; 1994 1634 No I 3; 1995 1816; 1996 3371 Annex 2 No 2; 1997 2465 Annex No 13; 2000 1300 Art. 92, 1891 No VI 6; 2002 248 No I 1 Art. 41; 2004 4763 Annex No II 1; 2006 2197 Annex No 50. AS 2007 1411 Art. 131 para.1]. See now: Customs Act of 18 March 2005 (SR 631.0).
 [^32]: Amended by No I of the FA of 17 June 1994, in force since 1 Aug. 1995 (AS 1995 3102; BBl 1993 II 1033).
 [^33]: Amended by Art. 75 No 2 of the Trademark Protection Act of 28 Aug. 1992, in force since 1 April 1993 (AS 1993 274; BBl 1991 I 1).
 [^34]: Amended by Annex No 19 of the Customs Act of 18 March 2005, in force since 1 May 2007 (AS 2007 1411; BBl 2004 567).
@@ -861,48 +871,51 @@ Annex 2
 [^65]: The name of this administrative unit was changed in application of Art. 20 para. 2 of the Publications Ordinance of 7 Oct. 2015 (SR 170.512.1).
 [^66]: Amended by No I of the FA of 17 June 1994, in force since 1 Aug. 1995 (AS 1995 3102; BBl 1993 II 1033).
 [^67]: Repealed by Annex No 135 of the Administrative Court Act of 17 June 2005, with effect from 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^68]: As of 1 Jan. 2007, the penalties and the prescriptive periods are to be interpreted and converted in accordance with Art. 333 para. 2 to 6 of the Swiss Criminal Code (SR 311.0) in the version of the FA of 13 Dec. 2002 (AS 2006 3459).
+[^68]: Amended by No I of the FA of 17 June 1994, in force since 1 Aug. 1995 (AS 1995 3102; BBl 1993 II 1033).
 [^69]: Amended by No I of the FA of 17 June 1994, in force since 1 Aug. 1995 (AS 1995 3102; BBl 1993 II 1033).
-[^70]: Amended by No I of the FA of 17 June 1994, in force since 1 Aug. 1995 (AS 1995 3102; BBl 1993 II 1033).
-[^71]: Amended by No I of the FA of 17 June 1994, in force since 1 Aug. 1995 (AS 1995 3102; BBl 1993 II 1033).
+[^70]: Amended by No I 14 of the FA of 17 Dec. 2021 on the Harmonisation of Secondary Criminal Law with the Amended Law on Sanctions, in force since 1 July 2023 (AS 2023 254; BBl 2018 2827).
+[^71]: Amended by No I 14 of the FA of 17 Dec. 2021 on the Harmonisation of Secondary Criminal Law with the Amended Law on Sanctions, in force since 1 July 2023 (AS 2023 254; BBl 2018 2827).
 [^72]: Amended by No I of the FA of 17 June 1994, in force since 1 Aug. 1995 (AS 1995 3102; BBl 1993 II 1033).
 [^73]: Amended by No I of the FA of 17 June 1994, in force since 1 Aug. 1995 (AS 1995 3102; BBl 1993 II 1033).
-[^74]: SR 311.0
-[^75]: Amended by No I of the FA of 17 June 1994, in force since 1 Aug. 1995 (AS 1995 3102; BBl 1993 II 1033).
+[^74]: Amended by No I 14 of the FA of 17 Dec. 2021 on the Harmonisation of Secondary Criminal Law with the Amended Law on Sanctions, in force since 1 July 2023 (AS 2023 254; BBl 2018 2827).
+[^75]: SR 311.0
 [^76]: Amended by No I of the FA of 17 June 1994, in force since 1 Aug. 1995 (AS 1995 3102; BBl 1993 II 1033).
-[^77]: Amended by Annex 1 No 3 of the FA of 19 March 2021, in force since 1 Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^78]: Term in accordance with No II of the FA of 17 June 1994, in force since 1 Aug. 1995 (AS 1995 3102; BBl 1993 II 1033). This amendment has been made throughout the text.
-[^79]: Amounts deleted by Art. 75 No 2 of the Trademark Protection Act of 28 Aug. 1992 (AS 1993 274; BBl 1991 I 1).
-[^80]: Amounts deleted by Art. 75 No 2 of the Trademark Protection Act of 28 Aug. 1992 (AS 1993 274; BBl 1991 I 1).
-[^81]: SR 312.4
-[^82]: Amended by Annex No 5 of the FA of 19 March 2004 on the Division of Forfeited Assets, in force since 1 Aug. 2004 (AS 2004 3503; BBl 2002 441).
-[^83]: [AS III 404, VI 312 Art. 5, 19 253, 28 129 Art. 227 para.1 No 6; BS 3 303 Art. 342 para. 2 No 3, 4 766 Art. 61, 7 754 Art. 69 No 4 867 Art. 48. SR 3 203 Art. 398 para.2 let. a]. Today: the general provisions of the Swiss Criminal Code (Art. 334 SCC – SR 311.0).
-[^84]: Repealed (Art. 342 para. 1 Federal Criminal Justice Act – BS 3 303; BBl 1929 II 575). Today: the Criminal Procedure Code of 5 Oct. 2007 (SR 312.0).
-[^85]: Second sentence repealed by Annex 1 No II 32 of the Criminal Procedure Ordinance of 5 Oct. 2007, with effect from 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^86]: Amended by No 20 of the Annex to the Administrative Criminal Law Act, in force since 1 Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
-[^87]: Amended by No 20 of the Annex to Administrative Criminal Law Act, in force since 1 Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
-[^88]: SR 313.0
-[^89]: Inserted by Annex 1 No 3 of the FA of 19 March 2021, in force since 1 Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^90]: Inserted by Annex 1 No 3 of the FA of 19 March 2021, in force since 1 Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^91]: Inserted by Annex 1 No 3 of the FA of 19 March 2021, in force since 1 Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^77]: Amended by No I 14 of the FA of 17 Dec. 2021 on the Harmonisation of Secondary Criminal Law with the Amended Law on Sanctions, in force since 1 July 2023 (AS 2023 254; BBl 2018 2827).
+[^78]: Amended by No I of the FA of 17 June 1994, in force since 1 Aug. 1995 (AS 1995 3102; BBl 1993 II 1033).
+[^79]: Amended by No I 14 of the FA of 17 Dec. 2021 on the Harmonisation of Secondary Criminal Law with the Amended Law on Sanctions, in force since 1 July 2023 (AS 2023 254; BBl 2018 2827).
+[^80]: Amended by Annex 1 No 3 of the FA of 19 March 2021, in force since 1 Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^81]: Term in accordance with No II of the FA of 17 June 1994, in force since 1 Aug. 1995 (AS 1995 3102; BBl 1993 II 1033). This amendment has been made throughout the text.
+[^82]: Amounts deleted by Art. 75 No 2 of the Trademark Protection Act of 28 Aug. 1992 (AS 1993 274; BBl 1991 I 1).
+[^83]: Amounts deleted by Art. 75 No 2 of the Trademark Protection Act of 28 Aug. 1992 (AS 1993 274; BBl 1991 I 1).
+[^84]: SR 312.4
+[^85]: Amended by Annex No 5 of the FA of 19 March 2004 on the Division of Forfeited Assets, in force since 1 Aug. 2004 (AS 2004 3503; BBl 2002 441).
+[^86]: Repealed by No I 14 of the FA of 17 Dec. 2021 on the Harmonisation of Secondary Criminal Law with the Amended Law on Sanctions, with effect from 1 July 2023 (AS 2023 254; BBl 2018 2827).
+[^87]: Repealed (Art. 342 para. 1 Federal Criminal Justice Act – BS 3 303; BBl 1929 II 575). Today: the Criminal Procedure Code of 5 Oct. 2007 (SR 312.0).
+[^88]: Second sentence repealed by Annex 1 No II 32 of the Criminal Procedure Ordinance of 5 Oct. 2007, with effect from 1 Jan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^89]: Amended by No 20 of the Annex to the Administrative Criminal Law Act, in force since 1 Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
+[^90]: Amended by No 20 of the Annex to Administrative Criminal Law Act, in force since 1 Jan. 1975 (AS 1974 1857; BBl 1971 I 993).
+[^91]: SR 313.0
 [^92]: Inserted by Annex 1 No 3 of the FA of 19 March 2021, in force since 1 Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
 [^93]: Inserted by Annex 1 No 3 of the FA of 19 March 2021, in force since 1 Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
 [^94]: Inserted by Annex 1 No 3 of the FA of 19 March 2021, in force since 1 Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^95]: SR 313.0
+[^95]: Inserted by Annex 1 No 3 of the FA of 19 March 2021, in force since 1 Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
 [^96]: Inserted by Annex 1 No 3 of the FA of 19 March 2021, in force since 1 Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^97]: SR 313.0
-[^98]: Inserted by Annex 1 No 3 of the FA of 19 March 2021, in force since 1 Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^97]: Inserted by Annex 1 No 3 of the FA of 19 March 2021, in force since 1 Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^98]: SR 313.0
 [^99]: Inserted by Annex 1 No 3 of the FA of 19 March 2021, in force since 1 Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
-[^100]: Repealed by No I 5 of the FA of 21 Dec. 2007 on the Abolition and Simplification of Licensing Procedures, with effect from 1 June 2008 (AS 2008 2265; BBl 2007 315).
-[^101]: [AS 5 363, 10 45]
-[^102]: [AS 10 45]
-[^103]: [AS 9 266]
-[^104]: FCD of 8 May 1934 (AS 50 345).
-[^105]: AS 1995 3102; BBl 1993 II 1033
-[^106]: AS 2018 5247, 2019 4631; BBl 2015 8901. Amended by Annex 1 No 3 of the FA of 19 March 2021, in force since 1 Jan. 2022 (AS 2021 656; BBl 2019 5451).
-[^107]: SR 955.0
-[^108]: AS 2008 5207
-[^109]: SR 221.302
-[^110]: SR 956.1
-[^111]: AS 2021 656; 2022 551; BBl 2019 5451
-[^112]: SR 955.0
+[^100]: SR 313.0
+[^101]: Inserted by Annex 1 No 3 of the FA of 19 March 2021, in force since 1 Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^102]: Inserted by Annex 1 No 3 of the FA of 19 March 2021, in force since 1 Jan. 2023 (AS 2021 656; 2022 551; BBl 2019 5451).
+[^103]: Repealed by No I 5 of the FA of 21 Dec. 2007 on the Abolition and Simplification of Licensing Procedures, with effect from 1 June 2008 (AS 2008 2265; BBl 2007 315).
+[^104]: [AS 5 363, 10 45]
+[^105]: [AS 10 45]
+[^106]: [AS 9 266]
+[^107]: FCD of 8 May 1934 (AS 50 345).
+[^108]: AS 1995 3102; BBl 1993 II 1033
+[^109]: AS 2018 5247, 2019 4631; BBl 2015 8901. Amended by Annex 1 No 3 of the FA of 19 March 2021, in force since 1 Jan. 2022 (AS 2021 656; BBl 2019 5451).
+[^110]: SR 955.0
+[^111]: AS 2008 5207
+[^112]: SR 221.302
+[^113]: SR 956.1
+[^114]: AS 2021 656; 2022 551; BBl 2019 5451
+[^115]: SR 955.0

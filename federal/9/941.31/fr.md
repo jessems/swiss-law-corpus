@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/50/345_357_401"
 title: "Loi fédérale du 20 juin 1933 sur le contrôle du commerce des métaux précieux et des ouvrages en métaux précieux (Loi sur le contrôle des métaux précieux, LCMP)"
 short: "LCMP"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/345_357_401/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-50-345_357_401-20230101-fr-xml-6.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/345_357_401/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-50-345_357_401-20230701-fr-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Loi fédérale<br>sur le contrôle du commerce des métaux précieux et des ouvr
 
 (Loi sur le contrôle des métaux précieux, LCMP)[^1]
 
-du 20 juin 1933 (État le 1<sup>er</sup> janvier 2023)
+du 20 juin 1933 (État le 1<sup>er</sup> juillet 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu les art. 31<sup>bis</sup>, al. 2, 31<sup>sexies</sup> et 34<sup>ter</sup>, let. g, de la constitution[^2],[^3]
+vu les art. 95, al. 1, et 97, al. 1, de la Constitution[^2],[^3]
 
 arrête:
 
@@ -179,7 +179,7 @@ Les désignations prescrites ou admises par la loi ou l’ordonnance doivent se 
 
 <sup>2</sup> Si, par la suite, les conditions légales requises pour l’enregistrement ne sont plus remplies ou si la durée de l’enregistrement a expiré sans qu’une demande de prorogation ait été présentée en temps utile, le poinçon de maître est radié du registre.[^20] Il peut également être radié si le propriétaire s’en est servi pour enfreindre des prescriptions de la présente loi. La radiation est ordonnée par le bureau central et communiquée au propriétaire par lettre recommandée, avec l’indication des voies de droit qui lui sont ouvertes.
 
-<sup>3</sup> ...[^21]
+<sup>3</sup> …[^21]
 
 ## Contrôle et poinçonnement
 
@@ -313,11 +313,11 @@ Seul le titulaire d’une patente de fondeur peut faire métier de fabriquer des
 
 <sup>3</sup> L’octroi et le retrait de la patente sont publiés dans la *Feuille offi**cielle suisse du commerce.*
 
-<sup>4</sup> ...[^42]
+<sup>4</sup> …[^42]
 
 ###### Art. 27[^43]
 
-### 2. ...
+### 2. …
 
 ###### Art. 28[^44]
 
@@ -325,7 +325,7 @@ Seul le titulaire d’une patente de fondeur peut faire métier de fabriquer des
 
 ## Fabrication de produits de la fonte
 
-### a. ...
+### a. …
 
 ###### Art. 30[^46]
 
@@ -452,7 +452,7 @@ Il a en particulier les tâches suivantes:
 
 <sup>1</sup> Les essayeurs du contrôle se conformeront aux prescriptions de la présente loi, de ses dispositions d’exécution et des instructions du bureau central et éviteront tout ce qui pourrait faciliter les infractions. Ils ne doivent notamment déterminer le titre de produits de la fonte que si les conditions prévues par la loi sont remplies en l’espèce; ils signaleront immédiatement toute infraction aux prescriptions de la présente loi. L’art. 38, al. 3, est applicable par analogie.
 
-<sup>2</sup> Le bureau central surveille l’activité des essayeurs-jurés. Lorsqu’un essayeur-juré manque gravement aux devoirs de sa charge ou que son incapacité est établie, ledit bureau peut lui retirer son diplôme. ... [^54]
+<sup>2</sup> Le bureau central surveille l’activité des essayeurs-jurés. Lorsqu’un essayeur-juré manque gravement aux devoirs de sa charge ou que son incapacité est établie, ledit bureau peut lui retirer son diplôme. … [^54]
 
 <sup>3</sup> Les essayeurs-jurés répondent de tout dommage causé par leur faute ou par leur négligence dans l’exercice de leur activité. L’art. 38, al. 4, est applicable.
 
@@ -508,9 +508,9 @@ L’autorisation est accordée à l’essayeur du commerce s’il remplit les co
 
 <sup>1</sup> Les décisions rendues par les bureaux de contrôle et les essayeurs-jurés du commerce peuvent faire l’objet d’un recours au bureau central.
 
-<sup>2</sup> et <sup>3</sup> ...[^63]
+<sup>2 et <sup>3</sup></sup> …[^63]
 
-# Chapitre VII Dispositions pénales[^64]
+# Chapitre VII Dispositions pénales
 
 ## 1. Infractions
 
@@ -518,59 +518,59 @@ L’autorisation est accordée à l’essayeur du commerce s’il remplit les co
 
 ###### Art. 44
 
-<sup>1</sup> Celui qui, sous une désignation susceptible de tromper autrui ou interdite par la présente loi, aura présenté au poinçonnement officiel ou, aux fins de réalisation, fabriqué, fait fabriquer ou importé, mis en vente ou vendu comme ouvrages en métaux précieux des articles n’ayant pas le titre prescrit, ou comme ouvrages multimétaux, ouvrages plaqués ou similis des articles non conformes aux prescriptions de la présente loi,
+<sup>1</sup>
 
-celui qui aura apposé sur des ouvrages en métaux précieux ou sur des ouvrages multimétaux un poinçon susceptible de faire croire que le titre est plus élevé qu’il ne l’est en réalité,
+Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque intentionnellement:
 
-sera puni, s’il a agi intentionnellement, de l’emprisonnement ou de l’amende jusqu’à 100 000 francs.[^65]
+- a. sous une désignation susceptible de tromper autrui ou interdite par la présente loi, présente au poinçonnement officiel ou, aux fins de réalisation, fabrique, fait fabriquer ou importe, met en vente ou vend comme ouvrages en métaux précieux des articles n’ayant pas le titre prescrit, ou comme ouvrages multimétaux, ouvrages plaqués ou similis des articles non conformes aux prescriptions de la présente loi;
+- b. appose sur des ouvrages en métaux précieux ou sur des ouvrages multimétaux un poinçon susceptible de faire croire que le titre est plus élevé qu’il ne l’est en réalité.[^64]
 
-<sup>2</sup> S’il fait métier de la fraude, la peine d’emprisonnement sera d’un mois au moins.
+<sup>2</sup> L’auteur qui agit par métier est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire de 30 jours-amende au moins.[^65]
 
-<sup>3</sup> S’il a agi par négligence, il sera puni de l’amende jusqu’à 50 000 francs.[^66] Les erreurs excusables qui peuvent se produire au cours de la fabrication ne sont pas considérées comme négligences.
+<sup>3</sup> L’auteur qui agit par négligence est puni d’une amende de 50 000 francs au plus.[^66] Les erreurs excusables qui peuvent se produire au cours de la fabrication ne sont pas considérées comme négligences.
 
 ### b. Contrefaçon et falsification de poinçons
 
 ###### Art. 45[^67]
 
-<sup>1</sup> Celui qui aura contrefait ou falsifié des poinçons ou marques officiels suisses, étrangers ou internationaux,
+<sup>1</sup>
 
-celui qui aura utilisé de tels poinçons,
+Est puni, s’il agit intentionnellement, d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque:
 
-celui qui aura fabriqué, se sera procuré ou aura remis à des tiers des appareils servant à contrefaire ou à falsifier de tels poinçons,
+- a. contrefait ou falsifie des poinçons ou marques officiels suisses, étrangers ou internationaux;
+- b. utilise de tels poinçons;
+- c. fabrique, se procure ou remet à des tiers des appareils servant à contrefaire ou à falsifier de tels poinçons.[^68]
 
-sera puni, s’il a agi intentionnellement, de l’emprisonnement ou de l’amende jusqu’à 100 000 francs.
+<sup>2</sup> L’auteur qui agit par négligence est puni d’une amende de 50 000 francs au plus.[^69]
 
-<sup>2</sup> S’il a agi par négligence, il sera puni de l’amende jusqu’à 50 000 francs.
-
-<sup>3</sup> L’art. 246 du code pénal[^68] n’est pas applicable.
+<sup>3</sup> L’art. 246 du code pénal[^70] n’est pas applicable.
 
 ### c. Usage abusif de poinçons
 
-###### Art. 46[^69]
+###### Art. 46[^71]
 
-<sup>1</sup> Celui qui aura fait un usage illicite de poinçons officiels suisses, étrangers ou internationaux sera puni, s’il a agi intentionnellement, de l’emprisonnement ou de l’amende jusqu’à 100 000 francs.
+<sup>1</sup> Quiconque fait un usage illicite de poinçons officiels suisses, étrangers ou internationaux est puni, s’il agit intentionnellement, d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-<sup>2</sup> S’il a agi par négligence, il sera puni de l’amende jusqu’à 50 000 francs.
+<sup>2</sup> L’auteur qui agit par négligence est puni d’une amende de 50 000 francs au plus.
 
 ### d. Prescriptions sur les poinçons, infractions; utilisation abusive de marques; modification de poinçons
 
-###### Art. 47[^70]
+###### Art. 47[^72]
 
-<sup>1</sup> Celui qui aura mis dans le commerce des ouvrages en métaux précieux non munis de l’indication du titre ou du poinçon de maître prescrits, des produits de la fonte sans indications du titre ou non munis de la marque de fondeur ou d’essayeur-juré, ou des boîtes de montre non poinçonnées officiellement,
+<sup>1</sup>
 
-celui qui aura qualifié comme tels ou mis dans le commerce des ouvrages multimétaux ou des ouvrages plaqués sans la désignation prescrite ou non munis du poinçon de maître,
+Est puni, s’il agit intentionnellement, d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque:
 
-celui qui aura imité ou utilisé abusivement le poinçon de maître ou la marque de fondeur ou d’essayeur-juré d’un tiers,
+- a. met dans le commerce des ouvrages en métaux précieux non munis de l’indication du titre ou du poinçon de maître prescrits, des produits de la fonte sans indications du titre ou non munis de la marque de fondeur ou d’essayeur-juré, ou des boîtes de montre non poinçonnées officiellement;
+- b. qualifie comme tels ou met dans le commerce des ouvrages multimétaux ou des ouvrages plaqués sans la désignation prescrite ou non munis du poinçon de maître;
+- c. imite ou utilise abusivement le poinçon de maître ou la marque de fondeur ou d’essayeur-juré d’un tiers;
+- d. met dans le commerce des ouvrages en métaux précieux ou des produits de la fonte sur lesquels l’indication du titre ou l’empreinte d’un poinçon officiel a été modifiée ou éliminée.
 
-celui qui aura mis dans le commerce des ouvrages en métaux précieux ou des produits de la fonte sur lesquels l’indication du titre ou l’empreinte d’un poinçon officiel a été modifiée ou éliminée,
-
-sera puni, s’il a agi intentionnellement, de l’emprisonnement ou de l’amende jusqu’à 100 000 francs.
-
-<sup>2</sup> Si l’auteur a agi par négligence, il sera puni de l’amende jusqu’à 50 000 francs.
+<sup>2</sup> L’auteur qui agit par négligence est puni d’une amende de 50 000 francs au plus.
 
 ### e. Commerce illicite et non-respect des obligations de diligence, de documentation et d’enregistrement
 
-###### Art. 48[^71]
+###### Art. 48[^73]
 
 Quiconque, sans être titulaire d’une patente de fondeur ou d’acheteur ou d’une autorisation d’exercer la profession d’essayeur du commerce, se livre à des opérations pour lesquelles l’un des documents précités est exigé,
 
@@ -586,13 +586,13 @@ Celui qui aura enfreint l’interdiction de colportage prévue aux art. 23 et 28
 
 celui qui aura contrevenu aux prescriptions concernant l’achat direct de matières pour la fonte,
 
-sera puni d’une amende ...[^72].
+sera puni d’une amende …[^74].
 
 ### g. Reproduction illicite d’ouvrages
 
 ###### Art. 50
 
-<sup>1</sup> Tout fonctionnaire du bureau central ou d’un bureau de contrôle qui aura reproduit ou fait reproduire des ouvrages présentés au bureau sera puni d’une amende ...[^73].
+<sup>1</sup> Tout fonctionnaire du bureau central ou d’un bureau de contrôle qui aura reproduit ou fait reproduire des ouvrages présentés au bureau sera puni d’une amende …[^75].
 
 <sup>2</sup> L’art. 40, al. 2, demeure réservé.
 
@@ -608,35 +608,33 @@ Lorsque des infractions sont commises dans la gestion d’une personne morale, d
 
 <sup>1</sup> Les poinçons qui ont servi à commettre une infraction doivent être confisqués.
 
-<sup>2</sup> Dans les cas de condamnation pour fraude en application de l’art. 44, le tribunal peut ordonner la confiscation des ouvrages qui ont servi à commettre l’infraction. Les objets doivent être brisés. Le produit de la vente du métal revient à la Confédération, sous réserve de l’application de la loi fédérale du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées[^74].[^75]
+<sup>2</sup> Dans les cas de condamnation pour fraude en application de l’art. 44, le tribunal peut ordonner la confiscation des ouvrages qui ont servi à commettre l’infraction. Les objets doivent être brisés. Le produit de la vente du métal revient à la Confédération, sous réserve de l’application de la loi fédérale du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées[^76].[^77]
 
-## 4. Application du code pénal fédéral
+## 4. …
 
-###### Art. 53
-
-Sauf disposition contraire de la présente loi, les dispositions générales du code pénal fédéral du 4 février 1853[^76] sont applicables.
+###### Art. 53[^78]
 
 ## 5. Procédure pénale
 
 ###### Art. 54
 
-<sup>1</sup> et <sup>2</sup> ...[^77]
+<sup>1 et <sup>2</sup></sup> …[^79]
 
-<sup>3</sup> Le bureau central et les bureaux de contrôle dénonceront les infractions à l’autorité compétente pour engager les poursuites pénales. ...[^78]
+<sup>3</sup> Le bureau central et les bureaux de contrôle dénonceront les infractions à l’autorité compétente pour engager les poursuites pénales. …[^80]
 
 ## 6. Inobservation de prescriptions d’ordre
 
 ### a. Conditions de la répression
 
-###### Art. 55[^79]
+###### Art. 55[^81]
 
 Celui qui, intentionnellement ou par négligence, contrevient à une disposition de la présente loi, à une ordonnance d’exécution, à des instructions générales arrêtées en vertu de ces prescriptions, ou à une décision prise à son endroit sous menace de la peine prévue au présent article, encourt une amende pouvant aller jusqu’à 2000 francs.
 
 ### b. Droit applicable et compétence
 
-###### Art. 56[^80]
+###### Art. 56[^82]
 
-<sup>1</sup> Les dispositions générales de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^81] (art. 2 à 13) sont applicables.
+<sup>1</sup> Les dispositions générales de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^83] (art. 2 à 13) sont applicables.
 
 <sup>2</sup> Le bureau central est l’autorité administrative compétente pour poursuivre et juger, selon la procédure prévue par la loi fédérale du 22 mars 1974 sur le droit pénal administratif, les infractions réprimées par l’art. 55. Les bureaux de contrôle sont tenus de signaler au bureau central les inobservations de prescriptions d’ordre dont ils ont connaissance. La même obligation incombe aux essayeurs du contrôle et aux essayeurs du commerce.
 
@@ -644,7 +642,7 @@ Celui qui, intentionnellement ou par négligence, contrevient à une disposition
 
 ### a. Exercice de l’activité sans autorisation
 
-###### Art. 56a[^82]
+###### Art. 56a[^84]
 
 <sup>1</sup> Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, intentionnellement, exerce une activité visée à l’art. 42<sup>bis</sup>, al. 1 ou 3, sans avoir obtenu d’autorisation.
 
@@ -652,7 +650,7 @@ Celui qui, intentionnellement ou par négligence, contrevient à une disposition
 
 ### b. Fausses informations
 
-###### Art. 56b[^83]
+###### Art. 56b[^85]
 
 <sup>1</sup> Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, intentionnellement, donne de fausses informations au bureau central ou à un chargé d’audit ou d’enquête.
 
@@ -660,7 +658,7 @@ Celui qui, intentionnellement ou par négligence, contrevient à une disposition
 
 ### c. Violation des obligations des chargés d’audit ou d’enquête
 
-###### Art. 56c[^84]
+###### Art. 56c[^86]
 
 <sup>1</sup> Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, intentionnellement, en tant que chargé d’audit ou d’enquête viole gravement ses obligations en fournissant d’importantes fausses informations ou en passant sous silence des faits importants dans le rapport au bureau central.
 
@@ -668,7 +666,7 @@ Celui qui, intentionnellement ou par négligence, contrevient à une disposition
 
 ### d. Audit et enquête
 
-###### Art. 56d[^85]
+###### Art. 56d[^87]
 
 <sup>1</sup> Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, intentionnellement, omet de faire procéder à l’audit exigé par le bureau central ou ne remplit pas les obligations qui lui incombent envers le chargé d’audit ou d’enquête.
 
@@ -676,24 +674,24 @@ Celui qui, intentionnellement ou par négligence, contrevient à une disposition
 
 ### e. Non-respect des décisions du bureau central
 
-###### Art. 56e[^86]
+###### Art. 56e[^88]
 
 Est puni d’une amende de 100 000 francs au plus quiconque, intentionnellement, ne se conforme pas à une décision entrée en force que le bureau central lui a signifiée sous la menace de la peine prévue par le présent article ou à une décision des instances de recours.
 
 ### f. Infractions commises au sein d’une entreprise
 
-###### Art. 56f[^87]
+###### Art. 56f[^89]
 
-Il est loisible de renoncer à poursuivre les personnes punissables et de condamner à leur place l’entreprise au paiement de l’amende (art. 7 de la LF du 22 mars 1974 sur le droit pénal administratif[^88]) aux conditions suivantes:
+Il est loisible de renoncer à poursuivre les personnes punissables et de condamner à leur place l’entreprise au paiement de l’amende (art. 7 de la LF du 22 mars 1974 sur le droit pénal administratif[^90]) aux conditions suivantes:
 
 - a. l’enquête rendrait nécessaires à l’égard des personnes punissables en vertu de l’art. 6 de la loi fédérale sur le droit pénal administratif des mesures d’instruction hors de proportion par rapport à la peine encourue;
 - b. l’amende entrant en ligne de compte pour les infractions aux dispositions pénales prévues aux art. 56*a* à 56*e* ne dépasse pas 50 000 francs.
 
 ### g. Compétence
 
-###### Art. 56g[^89]
+###### Art. 56g[^91]
 
-<sup>1</sup> La loi fédérale du 22 mars 1974 sur le droit pénal administratif[^90] est applicable aux infractions aux dispositions pénales prévues aux art. 56*a* à 56*e*. Le Département fédéral des finances est l’autorité de poursuite et de jugement.
+<sup>1</sup> La loi fédérale du 22 mars 1974 sur le droit pénal administratif[^92] est applicable aux infractions aux dispositions pénales prévues aux art. 56*a* à 56*e*. Le Département fédéral des finances est l’autorité de poursuite et de jugement.
 
 <sup>2</sup> Si le jugement par le tribunal a été demandé ou si le Département fédéral des finances estime que les conditions requises pour infliger une peine ou une mesure privative de liberté sont remplies, le jugement relève de la juridiction fédérale. Dans ce cas, le Département fédéral des finances dépose le dossier auprès du Ministère public de la Confédération, qui le transmet au Tribunal pénal fédéral. Le renvoi pour jugement tient lieu d’accusation. Les art. 73 à 83 de la loi fédérale sur le droit pénal administratif sont applicables par analogie.
 
@@ -701,7 +699,7 @@ Il est loisible de renoncer à poursuivre les personnes punissables et de condam
 
 ### h. Jonction des procédures
 
-###### Art. 56h[^91]
+###### Art. 56h[^93]
 
 <sup>1</sup> Lorsqu’une affaire pénale relève à la fois de la compétence du Département fédéral des finances et de la juridiction fédérale ou cantonale, le Département fédéral des finances peut ordonner la jonction des procédures devant l’autorité de poursuite pénale déjà saisie de l’affaire, pour autant qu’il existe un rapport étroit entre les deux procédures, que l’affaire ne soit pas pendante auprès du tribunal appelé à juger et que la jonction ne retarde pas indûment la procédure pendante.
 
@@ -709,7 +707,7 @@ Il est loisible de renoncer à poursuivre les personnes punissables et de condam
 
 ### i. Prescription
 
-###### Art. 56i[^92]
+###### Art. 56i[^94]
 
 La poursuite des contraventions prévues aux art. 56*a* à 56*e* se prescrit par sept ans.
 
@@ -721,7 +719,7 @@ La poursuite des contraventions prévues aux art. 56*a* à 56*e* se prescrit par
 
 <sup>1</sup> Les ouvrages indigènes déjà fabriqués au moment de l’entrée en vigueur de la présente loi, qui répondent aux dispositions précédemment en vigueur, mais non à celles de la présente loi, peuvent être présentés, dans le délai d’une année, à un bureau de contrôle pour être marqués d’un poinçon de transition. Ce poinçon autorise le détenteur à mettre les ouvrages en circulation encore pendant trois ans. Le Conseil fédéral édictera les dispositions de détail à ce sujet.
 
-<sup>2</sup> ...[^93]
+<sup>2</sup> …[^95]
 
 ## Clause abrogatoire
 
@@ -729,7 +727,7 @@ La poursuite des contraventions prévues aux art. 56*a* à 56*e* se prescrit par
 
 <sup>1</sup> Toutes les prescriptions contraires à la présente loi sont abrogées dès son entrée en vigueur.
 
-<sup>2</sup> Sont abrogées notamment la loi fédérale du 23 décembre 1880 concernant le contrôle et la garantie du titre des ouvrages d’or et d’argent[^94] et la loi additionnelle du 21 décembre 1886[^95], ainsi que la loi fédérale du 17 juin 1886 sur le commerce des déchets d’or et d’argent[^96].
+<sup>2</sup> Sont abrogées notamment la loi fédérale du 23 décembre 1880 concernant le contrôle et la garantie du titre des ouvrages d’or et d’argent[^96] et la loi additionnelle du 21 décembre 1886[^97], ainsi que la loi fédérale du 17 juin 1886 sur le commerce des déchets d’or et d’argent[^98].
 
 ## Entrée en vigueur et exécution
 
@@ -739,23 +737,23 @@ La poursuite des contraventions prévues aux art. 56*a* à 56*e* se prescrit par
 
 <sup>2</sup> Il édicte les prescriptions nécessaires à son exécution.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> juillet 1934[^97]
+Date de l’entrée en vigueur: 1<sup>er</sup> juillet 1934[^99]
 
-# Disposition finale de la modification du 17 juin 1994[^98]
+# Disposition finale de la modification du 17 juin 1994[^100]
 
 Les ouvrages fabriqués avant l’entrée en vigueur de la modification du 17 juin 1994 et qui sont conformes aux anciennes prescriptions, mais non aux nouvelles, peuvent être mis professionnellement dans le commerce dans un délai d’une année au plus après l’entrée en vigueur de cette modification.
 
-# Dispositions finales de la modification du 15 juin 2018[^99]
+# Dispositions finales de la modification du 15 juin 2018[^101]
 
-<sup>1</sup> Les essayeurs du commerce et les sociétés de groupe qui, à l’entrée en vigueur de la modification du 15 juin 2018, disposent d’une autorisation de la FINMA en vertu de l’art. 14 LBA[^100] dans sa teneur du 1<sup>er</sup> janvier 2009[^101] doivent charger une société d’audit agréée par l’Autorité fédérale de surveillance en matière de révision conformément à l’art. 9*a* de la loi du 16 décembre 2005 sur la surveillance de la révision[^102] de procéder à un audit conformément à l’art. 24 LFINMA[^103].
+<sup>1</sup> Les essayeurs du commerce et les sociétés de groupe qui, à l’entrée en vigueur de la modification du 15 juin 2018, disposent d’une autorisation de la FINMA en vertu de l’art. 14 LBA[^102] dans sa teneur du 1<sup>er</sup> janvier 2009[^103] doivent charger une société d’audit agréée par l’Autorité fédérale de surveillance en matière de révision conformément à l’art. 9*a* de la loi du 16 décembre 2005 sur la surveillance de la révision[^104] de procéder à un audit conformément à l’art. 24 LFINMA[^105].
 
 <sup>2</sup> Les essayeurs du commerce et les sociétés de groupe qui, à l’entrée en vigueur de la modification du 15 juin 2018, sont affiliés à un organisme d’autorégulation reconnu au sens de l’art. 24 LBA restent soumis à sa surveillance.
 
-# Dispositions finales de la modification du 19 mars 2021[^104]
+# Dispositions finales de la modification du 19 mars 2021[^106]
 
 <sup>1</sup> La patente ou l’enregistrement nécessaire pour l’achat par métier de matières pour la fonte au sens de l’art. 1, al. 3, let. b ou c, n’est pas exigée durant les douze premiers mois suivant l’entrée en vigueur de la modification du 19 mars 2021.
 
-<sup>2</sup> Les essayeurs du commerce et les sociétés de groupe qui, à l’entrée en vigueur de cette modification, sont soumis à l’obligation d’obtenir une autorisation en vertu de l’art. 42<sup>bis</sup> doivent, dans les trois mois suivant l’entrée en vigueur de cette modification, satisfaire aux exigences de la présente loi et demander une autorisation au bureau central. Ils remettent avec leur demande d’autorisation notamment les rapports d’audit des dernières années portant sur le respect des obligations définies au chap. 2 LBA[^105]. Ils peuvent poursuivre leur activité jusqu’à ce qu’il soit statué sur l’autorisation.
+<sup>2</sup> Les essayeurs du commerce et les sociétés de groupe qui, à l’entrée en vigueur de cette modification, sont soumis à l’obligation d’obtenir une autorisation en vertu de l’art. 42<sup>bis</sup> doivent, dans les trois mois suivant l’entrée en vigueur de cette modification, satisfaire aux exigences de la présente loi et demander une autorisation au bureau central. Ils remettent avec leur demande d’autorisation notamment les rapports d’audit des dernières années portant sur le respect des obligations définies au chap. 2 LBA[^107]. Ils peuvent poursuivre leur activité jusqu’à ce qu’il soit statué sur l’autorisation.
 
 Annexe 1
 
@@ -799,8 +797,8 @@ Annexe 2
 | – pour le palladium: | minimum | 999 millièmes |
 
 [^1]: Nouvelle teneur selon l’art. 75 ch. 2 de la L du 28 août 1992 sur la protection des marques, en vigueur depuis le 1er avr. 1993 (RO 1993 274; FF 1991 I 1).
-[^2]: [RS 1 3; RO 1981 1244]
-[^3]: Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995 (RO 1995 3102; FF 1993 II 997).
+[^2]: RS 101
+[^3]: Nouvelle teneur selon le ch. I 14 de la LF du 17 déc. 2021 sur l’adaptation du droit pénal accessoire au droit des sanctions modifié, en vigueur depuis le 1er juil. 2023 (RO 2023 254; FF 2018 2889).
 [^4]: Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995 (RO 1995 3102; FF 1993 II 997).
 [^5]: Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995 (RO 1995 3102; FF 1993 II 997).
 [^6]: Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995 (RO 1995 3102; FF 1993 II 997).
@@ -861,45 +859,47 @@ Annexe 2
 [^61]: La dénomination de l’unité administrative a été adaptée en application de l’art. 20, al. 2, de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1).
 [^62]: Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995 (RO 1995 3102; FF 1993 II 997).
 [^63]: Abrogés par l’annexe ch. 135 de la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
-[^64]: À partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon la clé de conversion de l’art. 333 al. 2 à 6 du CP (RS 311.0), dans la teneur de la LF du 13 déc. 2002 (RO 2006 3459).
-[^65]: Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995 (RO 1995 3102; FF 1993 II 997).
-[^66]: Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995 (RO 1995 3102; FF 1993 II 997).
+[^64]: Nouvelle teneur selon le ch. I 14 de la LF du 17 déc. 2021 sur l’adaptation du droit pénal accessoire au droit des sanctions modifié, en vigueur depuis le 1er juil. 2023 (RO 2023 254; FF 2018 2889).
+[^65]: Nouvelle teneur selon le ch. I 14 de la LF du 17 déc. 2021 sur l’adaptation du droit pénal accessoire au droit des sanctions modifié, en vigueur depuis le 1er juil. 2023 (RO 2023 254; FF 2018 2889).
+[^66]: Nouvelle teneur selon le ch. I 14 de la LF du 17 déc. 2021 sur l’adaptation du droit pénal accessoire au droit des sanctions modifié, en vigueur depuis le 1er juil. 2023 (RO 2023 254; FF 2018 2889).
 [^67]: Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995 (RO 1995 3102; FF 1993 II 997).
-[^68]: RS 311.0
-[^69]: Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995 (RO 1995 3102; FF 1993 II 997).
-[^70]: Nouvelle teneur selon le ch. I de la LF du 17 juin 1994, en vigueur depuis le 1er août 1995 (RO 1995 3102; FF 1993 II 997).
-[^71]: Nouvelle teneur selon l’annexe 1 ch. 3 de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 656; 2022 551; FF 2019 5237).
-[^72]: Montants abrogés par l’art. 75 ch. 2 de la L du 28 août 1992 sur la protection des marques, avec effet au 1er avr. 1993 (RO 1993 274; FF 1991 I 1).
-[^73]: Montants abrogés par l’art. 75 ch. 2 de la L du 28 août 1992 sur la protection des marques, avec effet au 1er avr. 1993 (RO 1993 274; FF 1991 I 1).
-[^74]: RS 312.4
-[^75]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées, en vigueur depuis le 1er août 2004 (RO 2004 3503; FF 2002 423).
-[^76]: [RO III 335, VI 300 art. 5, 19 244, 28 113 art. 227 al. 1 ch. 6; RS 3 295 art. 342 al. 2 ch. 3, 4 798 art. 61, 7 752 art. 69 ch. 4 872 art. 48. RS 3 193 art. 398 al. 2 let. a]. Voir actuellement le code pénal du 21 déc. 1937 (art. 334 CP; RS 311.0).
-[^77]: Abrogés (art. 342 al. 1 PP; RS 3 295; FF 1929 II 607). Voir actuellement le code de procédure pénale du 5 oct. 2007 (RS 312.0).
-[^78]: Phrase abrogée par l’annexe 1 ch. II 32 du CPP du 5 oct. 2007, avec effet au 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-[^79]: Nouvelle teneur selon l’annexe ch. 20 du DPA, en vigueur depuis le 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
-[^80]: Nouvelle teneur selon l’annexe ch. 20 du DPA, en vigueur depuis le 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
-[^81]: RS 313.0
-[^82]: Introduit par l’annexe 1 ch. 3 de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 656; 2022 551; FF 2019 5237).
-[^83]: Introduit par l’annexe 1 ch. 3 de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 656; 2022 551; FF 2019 5237).
+[^68]: Nouvelle teneur selon le ch. I 14 de la LF du 17 déc. 2021 sur l’adaptation du droit pénal accessoire au droit des sanctions modifié, en vigueur depuis le 1er juil. 2023 (RO 2023 254; FF 2018 2889).
+[^69]: Nouvelle teneur selon le ch. I 14 de la LF du 17 déc. 2021 sur l’adaptation du droit pénal accessoire au droit des sanctions modifié, en vigueur depuis le 1er juil. 2023 (RO 2023 254; FF 2018 2889).
+[^70]: RS 311.0
+[^71]: Nouvelle teneur selon le ch. I 14 de la LF du 17 déc. 2021 sur l’adaptation du droit pénal accessoire au droit des sanctions modifié, en vigueur depuis le 1er juil. 2023 (RO 2023 254; FF 2018 2889).
+[^72]: Nouvelle teneur selon le ch. I 14 de la LF du 17 déc. 2021 sur l’adaptation du droit pénal accessoire au droit des sanctions modifié, en vigueur depuis le 1er juil. 2023 (RO 2023 254; FF 2018 2889).
+[^73]: Nouvelle teneur selon l’annexe 1 ch. 3 de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 656; 2022 551; FF 2019 5237).
+[^74]: Montants abrogés par l’art. 75 ch. 2 de la L du 28 août 1992 sur la protection des marques, avec effet au 1er avr. 1993 (RO 1993 274; FF 1991 I 1).
+[^75]: Montants abrogés par l’art. 75 ch. 2 de la L du 28 août 1992 sur la protection des marques, avec effet au 1er avr. 1993 (RO 1993 274; FF 1991 I 1).
+[^76]: RS 312.4
+[^77]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 19 mars 2004 sur le partage des valeurs patrimoniales confisquées, en vigueur depuis le 1er août 2004 (RO 2004 3503; FF 2002 423).
+[^78]: Abrogé par le ch. I 14 de la LF du 17 déc. 2021 sur l’adaptation du droit pénal accessoire au droit des sanctions modifié, avec effet au 1er juil. 2023 (RO 2023 254; FF 2018 2889).
+[^79]: Abrogés (art. 342 al. 1 PP; RS 3 295; FF 1929 II 607). Voir actuellement le code de procédure pénale du 5 oct. 2007 (RS 312.0).
+[^80]: Phrase abrogée par l’annexe 1 ch. II 32 du CPP du 5 oct. 2007, avec effet au 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^81]: Nouvelle teneur selon l’annexe ch. 20 du DPA, en vigueur depuis le 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
+[^82]: Nouvelle teneur selon l’annexe ch. 20 du DPA, en vigueur depuis le 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
+[^83]: RS 313.0
 [^84]: Introduit par l’annexe 1 ch. 3 de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 656; 2022 551; FF 2019 5237).
 [^85]: Introduit par l’annexe 1 ch. 3 de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 656; 2022 551; FF 2019 5237).
 [^86]: Introduit par l’annexe 1 ch. 3 de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 656; 2022 551; FF 2019 5237).
 [^87]: Introduit par l’annexe 1 ch. 3 de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 656; 2022 551; FF 2019 5237).
-[^88]: RS 313.0
+[^88]: Introduit par l’annexe 1 ch. 3 de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 656; 2022 551; FF 2019 5237).
 [^89]: Introduit par l’annexe 1 ch. 3 de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 656; 2022 551; FF 2019 5237).
 [^90]: RS 313.0
 [^91]: Introduit par l’annexe 1 ch. 3 de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 656; 2022 551; FF 2019 5237).
-[^92]: Introduit par l’annexe 1 ch. 3 de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 656; 2022 551; FF 2019 5237).
-[^93]: Abrogé par le ch. I 5 de la LF du 21 déc. 2007 sur la suppression et la simplification de procédures d’autorisation, avec effet au 1er juin 2008 (RO 2008 2265; FF 2007 311).
-[^94]: [RO 5 332, 10 45]
-[^95]: [RO 10 45]
-[^96]: [RO 9 222]
-[^97]: ACF du 8 mai 1934 (RO 50 357)
-[^98]: RO 1995 3102
-[^99]: RO 2018 5247, 2019 4631; FF 2015 8101. Nouvelle teneur selon l’annexe 1 ch. 3 de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 656; FF 2019 5237).
-[^100]: RS 955.0
-[^101]: RO 2008 5207
-[^102]: RS 221.302
-[^103]: RS 956.1
-[^104]: RO 2021 656; 2022 551; FF 2019 5237
-[^105]: RS 955.0
+[^92]: RS 313.0
+[^93]: Introduit par l’annexe 1 ch. 3 de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 656; 2022 551; FF 2019 5237).
+[^94]: Introduit par l’annexe 1 ch. 3 de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2023 (RO 2021 656; 2022 551; FF 2019 5237).
+[^95]: Abrogé par le ch. I 5 de la LF du 21 déc. 2007 sur la suppression et la simplification de procédures d’autorisation, avec effet au 1er juin 2008 (RO 2008 2265; FF 2007 311).
+[^96]: [RO 5 332, 10 45]
+[^97]: [RO 10 45]
+[^98]: [RO 9 222]
+[^99]: ACF du 8 mai 1934 (RO 50 357)
+[^100]: RO 1995 3102
+[^101]: RO 2018 5247, 2019 4631; FF 2015 8101. Nouvelle teneur selon l’annexe 1 ch. 3 de la LF du 19 mars 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 656; FF 2019 5237).
+[^102]: RS 955.0
+[^103]: RO 2008 5207
+[^104]: RS 221.302
+[^105]: RS 956.1
+[^106]: RO 2021 656; 2022 551; FF 2019 5237
+[^107]: RS 955.0
