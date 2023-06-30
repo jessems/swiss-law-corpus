@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/2080_2080_2080"
 title: "Federal Statistics Act of 9 October 1992 (FStatA)"
 short: "FStatA"
 lang: "en"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2080_2080_2080/20160101/en/xml/fedlex-data-admin-ch-eli-cc-1993-2080_2080_2080-20160101-en-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2080_2080_2080/20230701/en/xml/fedlex-data-admin-ch-eli-cc-1993-2080_2080_2080-20230701-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,11 +18,11 @@ Federal Statistics Act
 
 (FStatA)
 
-of 9 October 1992 (Status as of 1 January 2016)
+of 9 October 1992 (Status as of 1 July 2023)
 
 The Federal Assembly of the Swiss Confederation,
 
-based on the Articles 27<sup>sexies</sup>, 31<sup>quinquies</sup> paragraph 5 and 85 number 1 <br>of the Federal Constitution[^1],<br>and having considered the Federal Council Dispatch dated 30 October 1991[^2],
+based on the Articles 65 paragraph 1 and 173 paragraph 2 of the Federal Constitution[^1],[^2]<br>and having considered the Federal Council Dispatch dated 30 October 1991[^3],
 
 decrees:
 
@@ -45,9 +45,9 @@ This Act has the aim:
 This Act applies to all statistical activities:
 
 - a. instructed by the Federal Council;
-- b.[^3] conducted or commissioned by the Federal Administration’s administrative units, not including the Federal Institutes of Technology.
+- b.[^4] conducted or commissioned by the Federal Administration’s administrative units, not including the Federal Institutes of Technology.
 
-<sup>2</sup> The Federal Council shall determine which articles of the Act are applicable to the statistical activities of the Federal Institutes of Technology, Swiss Post, and the telecommunications enterprises of the Confederation.[^4]
+<sup>2</sup> The Federal Council shall determine which articles of the Act are applicable to the statistical activities of the Federal Institutes of Technology, Swiss Post, and the telecommunications enterprises of the Confederation.[^5]
 
 <sup>3</sup>
 
@@ -61,7 +61,7 @@ It may declare the provisions of this Act to be applicable for other public corp
 
 ###### Art. 3 Duties of the federal statistical bodies
 
-<sup>1</sup> Federal statistical bodies prepare representative results in a professionally independent way on the status of and changes in the population, the economy, society, education, research, spatial planning and the environment in Switzerland.[^5]
+<sup>1</sup> Federal statistical bodies prepare representative results in a professionally independent way on the status of and changes in the population, the economy, society, education, research, spatial planning and the environment in Switzerland.[^6]
 
 <sup>2</sup>
 
@@ -70,8 +70,8 @@ They assist in:
 - a. the preparation, conduct and review of federal tasks;
 - b. the assessment of specialist fields in which the duties of the federal government and cantons are closely interlinked, such as education, science and research, culture, sport, legal matters, tourism, public finances, land management, construction and residential accommodation, transport, energy, healthcare and welfare;
 - c. supporting research projects of national importance;
-- d.[^6] the assessment of the fulfilment of the constitutional mandate to establish equal opportunities for men and women and for disabled and non-disabled people;
-- e.[^7] the evaluation of the employability and activities of university graduates.
+- d.[^7] the assessment of the fulfilment of the constitutional mandate to establish equal opportunities for men and women and for disabled and non-disabled people;
+- e.[^8] the evaluation of the employability and activities of university graduates.
 
 <sup>3</sup> To perform these duties, the Confederation works together with the cantons, the communes, academia, the private sector and representatives from civil society as well as foreign and international organisations, and if possible takes their information needs into account.
 
@@ -85,7 +85,7 @@ They assist in:
 
 <sup>4</sup> In the case of surveys conducted in terms of this Act, the Confederation gives notice of the purpose and the legal basis for processing the data, and the categories of participants in the data records and the data recipients.
 
-<sup>5</sup> The organisations, agencies and other public legal entities in terms of paragraphs 1 and 2 must make the data available to the Federal Statistical Office free of charge.[^8]
+<sup>5</sup> The organisations, agencies and other public legal entities in terms of paragraphs 1 and 2 must make the data available to the Federal Statistical Office free of charge.[^9]
 
 # Section 2 Power to Commission Surveys and Participation
 
@@ -115,21 +115,21 @@ Other organisations governed by this Act in accordance with Article 2 paragraphs
 
 ###### Art. 6 Obligations of the interviewees
 
-<sup>1</sup> Direct surveys are voluntary for natural persons in private households. The foregoing is subject to the obligation to provide information under Article 10 of the Census Act of 22 June 2007[^9].[^10]
+<sup>1</sup> Direct surveys are voluntary for natural persons in private households. The foregoing is subject to the obligation to provide information under Article 10 of the Census Act of 22 June 2007[^10].[^11]
 
-<sup>1bis</sup> Indirect surveys are mandatory for natural persons, legal entities and organisations that carry out public tasks.[^11].
+<sup>1bis</sup> Indirect surveys are mandatory for natural persons, legal entities and organisations that carry out public tasks.[^12].
 
 <sup>2</sup> The survey shall be conducted in a format that imposes the least possible administrative burden on those under obligation.
 
 <sup>3</sup> Any person who provides information voluntarily for a survey must do so in a truthful manner and to the best of their knowledge. The Federal Council may provide compensation for voluntary information where its provision requires an exceptional amount of time and effort from the interviewees.
 
-<sup>4</sup> The Federal Council may on, commissioning a survey, require natural persons and legal entities under private and public law and their representatives to disclose information if this is absolutely necessary for the completeness, representativeness, comparability or up-to-dateness of a statistic. The persons and entities under this obligation are required to provide the information truthfully, within the deadline, free of charge and in the prescribed form.[^12]
+<sup>4</sup> The Federal Council may on, commissioning a survey, require natural persons and legal entities under private and public law and their representatives to disclose information if this is absolutely necessary for the completeness, representativeness, comparability or up-to-dateness of a statistic. The persons and entities under this obligation are required to provide the information truthfully, within the deadline, free of charge and in the prescribed form.[^13]
 
 ###### Art. 7 Participation of the cantons and the communes
 
 <sup>1</sup> On commissioning a survey, the Federal Council shall determine the extent to which the cantons and communes participate in conducting the survey.
 
-<sup>2</sup> It may instruct the transfer of data from their data records, provided the legal basis for the data records does not expressly exclude use of such data for statistical purposes. In the event that the data is subject to a statutory duty of confidentiality, it may not be divulged in accordance with Article 19 of this Act as well as with Article 22[^13] of the Data Protection Act of 19 June 1992[^14].
+<sup>2</sup> It may instruct the transfer of data from their data records, provided the legal basis for the data records does not expressly exclude use of such data for statistical purposes. In the event that the data is subject to a statutory duty of confidentiality, it may not be divulged in accordance with Article 19 of this Act as well as with Article 22[^14] of the Data Protection Act of 19 June 1992[^15].
 
 <sup>3</sup> The cantons and communes each meet the costs incurred arising from their participation. Cantonal legislation may regulate the allocation of costs between the cantons and the communes differently.
 
@@ -162,17 +162,17 @@ The multi-year programme provides information on:
 
 <sup>3</sup> The Federal Office cooperates closely with the cantons in the maintenance of a Business and Enterprise Register (BER) used as an aid in conducting surveys on businesses and enterprises. The Federal Council may provide that specific data is also used for purposes related to specific persons in the public interest.
 
-<sup>3bis</sup> The Federal Office cooperates closely with the cantons in the maintenance of a Federal Register of Buildings and Dwellings (RBD). Access to the Register for statistical, research and planning purposes and to fulfil statutory obligations is open to the Confederation, and to each canton and commune in respect of the data pertaining to its territory. The Federal Council shall regulate the management of the Register and decree more detailed provisions on data protection. Insofar as no personal data is involved, the Federal Council may make the data in the register accessible to the public.[^15]
+<sup>3bis</sup> The Federal Office cooperates closely with the cantons in the maintenance of a Federal Register of Buildings and Dwellings (RBD). Access to the Register for statistical, research and planning purposes and to fulfil statutory obligations is open to the Confederation, and to each canton and commune in respect of the data pertaining to its territory. The Federal Council shall regulate the management of the Register and decree more detailed provisions on data protection. Insofar as no personal data is involved, the Federal Council may make the data in the register accessible to the public.[^16]
 
-<sup>3ter</sup> ...[^16]
+<sup>3ter</sup> The Federal Office shall in close cooperation with the universities maintain Swiss Register of Students as an aid for compiling statistics. The cantons and the universities may use information from this register for checks that serve to safeguard their financial, administrative and legal interests in accordance with the Intercantonal Universities Agreement of 20 February 1997[^17]. The Federal Council shall determine the characteristics to be disclosed for this purpose and the modalities of disclosure.[^18]
 
-<sup>3quater</sup> The Federal Office maintains a Random Sample Register used as an aid for surveys of households and persons. Providers of public telephone services are obliged to provide the Federal Office with the required customer data, as far as this data is available. They may be compensated partially or fully for their time and efforts. The offices called on to participate in the survey may not use the data for their own purposes. Data in the Random Sample Register may only be used for surveys in accordance with this Act.[^17]
+<sup>3quater</sup> The Federal Office maintains a Random Sample Register used as an aid for surveys of households and persons. Providers of public telephone services are obliged to provide the Federal Office with the required customer data, as far as this data is available. They may be compensated partially or fully for their time and efforts. The offices called on to participate in the survey may not use the data for their own purposes. Data in the Random Sample Register may only be used for surveys in accordance with this Act.[^19]
 
-<sup>3quinquies</sup> The Federal Council shall regulate the details.[^18]
+<sup>3quinquies</sup> The Federal Council shall regulate the details.[^20]
 
 <sup>4</sup> The administrative units as well as the other organisations, depending on the extent to which they are subject to Article 2 paragraph 3, provide the Federal Office with the results and principles of their statistical activities and, if required, data from their data records and surveys in order that the Federal Office may fulfil its duties.
 
-<sup>5</sup> Duties of confidentiality and disclosure prohibitions may only prevent the disclosure of data to the Federal Office if a Federal Act expressly excludes divulging or using data for statistical purposes. The Federal Office may not divulge such data in accordance with Article 19 of this Act as well as Article 22[^19] of the Data Protection Act of 19 June 1992[^20].
+<sup>5</sup> Duties of confidentiality and disclosure prohibitions may only prevent the disclosure of data to the Federal Office if a Federal Act expressly excludes divulging or using data for statistical purposes. The Federal Office may not divulge such data in accordance with Article 19 of this Act as well as Article 22[^21] of the Data Protection Act of 19 June 1992[^22].
 
 ###### Art. 11 Other federal statistics generators
 
@@ -206,7 +206,7 @@ The multi-year programme provides information on:
 
 <sup>2</sup> The persons entrusted with statistical activities must treat as confidential all data related to individual natural persons and legal entities that they may have come across in their work. This obligation also applies in particular to persons who are involved by the cantons, the communes or other offices in the conduct of surveys or who receive data in accordance with Article 19.
 
-###### Art. 14a[^21] Data links
+###### Art. 14a[^23] Data links
 
 <sup>1</sup> In order to fulfil its statistical duties, the Federal Office may link data, provided the data is rendered anonymous. In the event that data links involve data considered especially sensitive or that data links generate personal profiles, the linked data must be deleted on completion of the statistical analysis. The Federal Council regulates the details.
 
@@ -220,11 +220,11 @@ The multi-year programme provides information on:
 
 <sup>3</sup> Survey material containing names or personal identification numbers of the interviewees in addition to the requested data may only be processed by the offices authorised to conduct the survey. This material and data must be destroyed as soon as processing has been completed.
 
-<sup>4</sup> Data may be stored and archived at the competent statistical offices of the Confederation, at the Federal Office or, with the written consent of the Federal Office and taking account of requirements, at the cantonal statistical offices, provided it does not contain any names or personal identification numbers of the interviewees.[^22]
+<sup>4</sup> Data may be stored and archived at the competent statistical offices of the Confederation, at the Federal Office or, with the written consent of the Federal Office and taking account of requirements, at the cantonal statistical offices, provided it does not contain any names or personal identification numbers of the interviewees.[^24]
 
 ###### Art. 16 Application of other data protection provisions
 
-<sup>1</sup> In addition to the provisions of this Act, the provisions of the Data Protection Act of 19 June 1992[^23] on the processing of the data for research, planning and statistics apply to data protection for all statistical activities.
+<sup>1</sup> In addition to the provisions of this Act, the provisions of the Data Protection Act of 19 June 1992[^25] on the processing of the data for research, planning and statistics apply to data protection for all statistical activities.
 
 <sup>2</sup> The Federal Council shall issue supplementary provisions on data protection and on data security for the collection and processing of data by federal bodies.
 
@@ -271,23 +271,25 @@ The federal statistical bodies providers may disclose personal data for purposes
 
 The Federal Council regulates the fees for publications, services and authorisations.
 
-# Section 6 Criminal Provisions[^24]
+# Section 6 Criminal Provisions
 
 ###### Art. 22 Violation of the disclosure obligation
 
-Anyone who in a survey commissioned under this Act wilfully provides false information or does not or does not properly fulfil the duty to disclose information despite receiving a reminder is liable to a fine.
+Any person who in a survey commissioned under this Act wilfully provides false information or does not or does not properly fulfil the duty to disclose information despite receiving a reminder is liable to a fine.
 
-###### Art. 23 Violation of data protection and official secrecy
+###### Art. 23[^26] Violation of data protection and official secrecy
 
-Anyone who wilfully or negligently violates the provisions of Article 14 by divulging data that must remain secret or by using data for purposes other than statistical purposes is liable to imprisonment or a fine.
+<sup>1</sup> Any person who wilfully violates the provisions of Article 14 by divulging data that must remain secret or by using data for purposes other than statistical purposes shall be liable to a custodial sentence not exceeding three years or to a monetary penalty.
+
+<sup>2</sup> If the offender acts through negligence, he or she shall be liable to a monetary penalty.
 
 ###### Art. 24 Prosecution
 
 <sup>1</sup> The cantons prosecute and judge violations of the disclosure obligation in the case of surveys conducted by cantonal bodies, and violations of statistical secrecy by cantonal bodies.
 
-<sup>2</sup> The competent department prosecutes and judges the other offences in accordance with the procedural regulations of the Federal Act of 22 March 1974[^25] on Administrative Criminal law.
+<sup>2</sup> The competent department prosecutes and judges the other offences in accordance with the procedural regulations of the Federal Act of 22 March 1974[^27] on Administrative Criminal law.
 
-<sup>3</sup> In addition, the general provisions of the Criminal Code[^26] and Articles 6 and 7 of the Federal Act of 22 March 1974 on Administrative Criminal Law also apply.
+<sup>3</sup> In addition, the general provisions of the Criminal Code[^28] and Articles 6 and 7 of the Federal Act of 22 March 1974 on Administrative Criminal Law also apply.
 
 # Section 7 Final Provisions
 
@@ -297,7 +299,7 @@ Anyone who wilfully or negligently violates the provisions of Article 14 by divu
 
 <sup>2</sup> It may within the scope of its own powers conclude agreements on international cooperation.
 
-###### Art. 26[^27]
+###### Art. 26[^29]
 
 ###### Art. 27 Referendum and commencement
 
@@ -305,72 +307,74 @@ Anyone who wilfully or negligently violates the provisions of Article 14 by divu
 
 <sup>2</sup> The Federal Council determines the date on which this Act comes into force.
 
-Commencement date: 1 August 1993[^28]
+Commencement date: 1 August 1993[^30]
 
 Annex
 
 # Repeal and Amendment of other Legislation
 
-## 1. Federal Act of 23 July 1870[^29] on Official Statistical Surveys in Switzerland
+## 1. Federal Act of 23 July 1870[^31] on Official Statistical Surveys in Switzerland
 
 Repealed
 
-## 2. Federal Decree of 17 September 1875[^30] on the Statistical Compilation of Births, Deaths, Marriages, Divorces and Marriage Annulments occurring in Switzerland
+## 2. Federal Decree of 17 September 1875[^32] on the Statistical Compilation of Births, Deaths, Marriages, Divorces and Marriage Annulments occurring in Switzerland
 
 Repealed
 
-## 3. Federal Act of 27 June 1973[^31] on Statistical School Surveys
+## 3. Federal Act of 27 June 1973[^33] on Statistical School Surveys
 
 Repealed
 
-## 4. Federal Decree of 30 November 1964[^32] on the Periodic Conduct of Road Traffic Censuses
+## 4. Federal Decree of 30 November 1964[^34] on the Periodic Conduct of Road Traffic Censuses
 
 Repealed
 
-## 5. Federal Assembly Decree of 14 June 1954[^33] on the Periodic Conduct of Business Censuses
+## 5. Federal Assembly Decree of 14 June 1954[^35] on the Periodic Conduct of Business Censuses
 
 Repealed
 
-## 6. Federal Assembly Decree of 12 April 1933[^34] on the Introduction of Federal Statistics on Tourism
+## 6. Federal Assembly Decree of 12 April 1933[^36] on the Introduction of Federal Statistics on Tourism
 
 Repealed
 
 ## 7. –14.
 
-...[^35]
+...[^37]
 
-[^1]: [BS 1 3; AS 1973 1051, 1978 484]. The provisions mentioned are now Art. 64, 65, 100 and 164 para. 1 let. g of the Federal Constitution of 18 April 1999 (SR 101).
-[^2]: BBl 1992 I 373
-[^3]: Amended by Annex No 4 of the FA of 20 March 1998 on the Swiss Federal Railways, in force since 1 Jan. 1999 (AS 1998 2847; BBl 1997 I 909).
-[^4]: Amended by No II 6 of the FA on Railways Reform 2 of 20 March 2009, in force since 1 Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
-[^5]: Amended by Annex No II 5 of the Higher Education Act of 30 Sept 2011, in force since 1 Jan. 2015 (AS 2014 4103; BBl 2009 4561).
-[^6]: Amended by Annex No 1 of the FA of 13 Dec. 2002 on the Elimination of Discrimination against People with Disabilities, in force since 1 Jan. 2004 (AS 2003 4487; BBl 2001 1715).
-[^7]: Inserted by Annex No II 5 of the Higher Education Act of 30 Sept 2011, in force since 1 Jan. 2015 (AS 2014 4103; BBl 2009 4561).
-[^8]: Inserted by Art. 17 No 2 of the Census Act of 22 June 2007, in force since 1 Jan. 2008 (AS 2007 6743; BBl 2007 53).
-[^9]: SR 431.112
-[^10]: Amended by No I of the FA of 23 Dec. 2011 (Participation in Federal Statistical Surveys), in force since 15 July 2012 (AS 2012 3131; BBl 2011 3967 4429).
-[^11]: Inserted by No I of the FA of 23 Dec. 2011 (Participation in Federal Statistical Surveys), in force since 15 July 2012 (AS 2012 3131; BBl 2011 3967 4429).
+[^1]: SR 101
+[^2]: Amended by No I 6 of the FA of 17 Dec. 2021 on the Harmonisation of Secondary Criminal Law with the Amended Law on Sanctions, in force since 1 July 2023 (AS 2023 254; BBl 2018 2827).
+[^3]: BBl 1992 I 373
+[^4]: Amended by Annex No 4 of the FA of 20 March 1998 on the Swiss Federal Railways, in force since 1 Jan. 1999 (AS 1998 2847; BBl 1997 I 909).
+[^5]: Amended by No II 6 of the FA on Railways Reform 2 of 20 March 2009, in force since 1 Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
+[^6]: Amended by Annex No II 5 of the Higher Education Act of 30 Sept 2011, in force since 1 Jan. 2015 (AS 2014 4103; BBl 2009 4561).
+[^7]: Amended by Annex No 1 of the FA of 13 Dec. 2002 on the Elimination of Discrimination against People with Disabilities, in force since 1 Jan. 2004 (AS 2003 4487; BBl 2001 1715).
+[^8]: Inserted by Annex No II 5 of the Higher Education Act of 30 Sept 2011, in force since 1 Jan. 2015 (AS 2014 4103; BBl 2009 4561).
+[^9]: Inserted by Art. 17 No 2 of the Census Act of 22 June 2007, in force since 1 Jan. 2008 (AS 2007 6743; BBl 2007 53).
+[^10]: SR 431.112
+[^11]: Amended by No I of the FA of 23 Dec. 2011 (Participation in Federal Statistical Surveys), in force since 15 July 2012 (AS 2012 3131; BBl 2011 3967 4429).
 [^12]: Inserted by No I of the FA of 23 Dec. 2011 (Participation in Federal Statistical Surveys), in force since 15 July 2012 (AS 2012 3131; BBl 2011 3967 4429).
-[^13]: Revised by the Drafting Committee of the Federal Assembly (Art. 33 Inter-Council Relations Act; AS 1974 1051).
-[^14]: SR 235.1
-[^15]: Inserted by Art. 10 of the FA of 26 June 1998 on the Federal Census (AS 1999 917; BBl 1997 III 1225). Amended by Art. 24 No 1 of the Second Homes Act of 20 March 2015, in force since 1 Jan. 2016 (AS 2015 5657; BBl 2014 2287).
-[^16]: Inserted by Art. 25 of the University Support Act of 8 Oct. 1999, in force since 1 April 2000 valid to 31 Dec. 2007 (AS 2000 948; BBl 1993 297).
-[^17]: Inserted by Annex No 2 of the FA of 24. March 2006, in force since 1 April 2007 (AS 2007 921; BBl 2003 7951).
-[^18]: Inserted in accordance with Annex No 2 of the FA of 24 March 2006, in force since 1 April 2007 (AS 2007 921; BBl 2003 7951).
-[^19]: Revised by the Drafting Committee of the Federal Assembly (Art. 33 Inter-Council Relations Act; AS 1974 1051).
-[^20]: SR 235.1
-[^21]: Inserted by Annex No 4 of the Register Harmonisation Act of 23 June 2006, in force since 1 Nov. 2006 (AS 2006 4165; BBl 2006 427).
-[^22]: Amended by Annex No 4 of the Register Harmonisation Act of 23 June 2006, in force since 1 Nov. 2006 (AS 2006 4165; BBl 2006 427).
-[^23]: SR 235.1
-[^24]: From 1 Jan. 2007 the potential penalties must be interpreted and the limitation periods recalculated in accordance with Art. 333 paras. 2–6 of the Criminal Code (SR 311.0) in its version according to the FA of 13 Dec. 2002 (AS 2006 3459; BBl 1999 1979).
-[^25]: SR 313.0
-[^26]: SR 311.0
-[^27]: Repealed by No II 20 of the FA of 20 March 2008 on the Formal Revision of Federal Legislation, with effect from 1 Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^28]: FCD of 30 June 1993.
-[^29]: [BS 4 282]
-[^30]: [BS 4 285; AS 1985 660 No I 11]
-[^31]: [AS 1975 1029]
-[^32]: [AS 1970 1005]
-[^33]: [AS 1954 652, 1974 1857 Annex No 26]
-[^34]: [BS 4 286; AS 1974 1857 Annex No 27]
-[^35]: The amendments may be consulted under AS 1993 2080.
+[^13]: Inserted by No I of the FA of 23 Dec. 2011 (Participation in Federal Statistical Surveys), in force since 15 July 2012 (AS 2012 3131; BBl 2011 3967 4429).
+[^14]: Revised by the Drafting Committee of the Federal Assembly (Art. 33 Inter-Council Relations Act; AS 1974 1051).
+[^15]: SR 235.1
+[^16]: Inserted by Art. 10 of the FA of 26 June 1998 on the Federal Census (AS 1999 917; BBl 1997 III 1225). Amended by Art. 24 No 1 of the Second Homes Act of 20 March 2015, in force since 1 Jan. 2016 (AS 2015 5657; BBl 2014 2287).
+[^17]: AS 1999 1503
+[^18]: Inserted by Art. 25 of the University Funding Act of 8 Oct. 1999, in force from 1 April 2000, valid until 31 Dec. 2007 (AS 2000 948; BBl 1999 297).
+[^19]: Inserted by Annex No 2 of the FA of 24. March 2006, in force since 1 April 2007 (AS 2007 921; BBl 2003 7951).
+[^20]: Inserted in accordance with Annex No 2 of the FA of 24 March 2006, in force since 1 April 2007 (AS 2007 921; BBl 2003 7951).
+[^21]: Revised by the Drafting Committee of the Federal Assembly (Art. 33 Inter-Council Relations Act; AS 1974 1051).
+[^22]: SR 235.1
+[^23]: Inserted by Annex No 4 of the Register Harmonisation Act of 23 June 2006, in force since 1 Nov. 2006 (AS 2006 4165; BBl 2006 427).
+[^24]: Amended by Annex No 4 of the Register Harmonisation Act of 23 June 2006, in force since 1 Nov. 2006 (AS 2006 4165; BBl 2006 427).
+[^25]: SR 235.1
+[^26]: Amended by No I 6 of the FA of 17 Dec. 2021 on the Harmonisation of Secondary Criminal Law with the Amended Law on Sanctions, in force since 1 July 2023 (AS 2023 254; BBl 2018 2827).
+[^27]: SR 313.0
+[^28]: SR 311.0
+[^29]: Repealed by No II 20 of the FA of 20 March 2008 on the Formal Revision of Federal Legislation, with effect from 1 Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^30]: FCD of 30 June 1993.
+[^31]: [BS 4 282]
+[^32]: [BS 4 285; AS 1985 660 No I 11]
+[^33]: [AS 1975 1029]
+[^34]: [AS 1970 1005]
+[^35]: [AS 1954 652, 1974 1857 Annex No 26]
+[^36]: [BS 4 286; AS 1974 1857 Annex No 27]
+[^37]: The amendments may be consulted under AS 1993 2080.
