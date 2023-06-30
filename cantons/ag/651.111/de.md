@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "651.111"
 title: "Verordnung zum Steuergesetz"
 lang: "de"
-version: "2022-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/651.111/versions/3081/show_as_json"
+version: "2023-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/651.111/versions/3327/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/642"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Steuergesetz
 
 (StGV)
 
-Vom 11.09.2000 (Stand 01.01.2022)
+Vom 11.09.2000 (Stand 01.07.2023)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -542,7 +542,7 @@ beschliesst:
 
 <sup>1</sup> Werden die Steuern bis zur Fälligkeit nicht bezahlt, sind die säumigen Steuerpflichtigen zu mahnen. Die Mahngebühr beträgt Fr. 35.–. \*
 
-<sup>2</sup> Bleibt die Mahnung erfolglos, ist für rechtskräftig veranlagte Steuern sofort Betreibung einzuleiten. Für erfolglos gemahnte provisorische Steuern kann eine Betreibung erfolgen, wobei das Kantonale Steueramt die Grundsätze festlegt. Die Gebühr für die Umtriebe bei der Betreibung beträgt Fr. 100.–. \*
+<sup>2</sup> Bleibt die Mahnung erfolglos, ist für rechtskräftig veranlagte Steuern sofort Betreibung einzuleiten. Für erfolglos gemahnte provisorische Steuern kann eine Betreibung erfolgen, wobei das Kantonale Steueramt die Grundsätze festlegt. Die Gebühr für die Umtriebe bei der Betreibung von Steuern, Gebühren und/oder Verzugszinsen beträgt Fr. 100.–. \*
 
 <sup>3</sup> Die Veranlagungsbehörde kann im Rahmen von Art. 79 Abs. 1 des Bundesgesetzes über Schuldbetreibung und Konkurs (SchKG) vom 11. April 1889[^8] den Rechtsvorschlag für provisorische Steuern beseitigen. In gleicher Weise können die Bezugsorgane den Rechtsvorschlag für Gebühren beseitigen. \*
 
@@ -819,6 +819,7 @@ Pfirter
 | 06.11.2019 | 01.01.2020 | § 63 Abs. 4 | eingefügt | 2019/7-14 |
 | 25.08.2021 | 01.01.2022 | § 26a Abs. 1 | geändert | 2021/12-24 |
 | 25.08.2021 | 01.01.2022 | § 65b | eingefügt | 2021/12-24 |
+| 31.05.2023 | 01.07.2023 | § 77a Abs. 2 | geändert | 2023/05-11 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -906,6 +907,7 @@ Pfirter
 | § 77a Abs. 1 | 17.10.2018 | 01.01.2019 | geändert | 2018/7-10 |
 | § 77a Abs. 2 | 11.11.2015 | 01.01.2016 | geändert | 2015/6-24 |
 | § 77a Abs. 2 | 17.10.2018 | 01.01.2019 | geändert | 2018/7-10 |
+| § 77a Abs. 2 | 31.05.2023 | 01.07.2023 | geändert | 2023/05-11 |
 | § 77a Abs. 3 | 17.10.2018 | 01.01.2019 | eingefügt | 2018/7-10 |
 | § 77b | 21.11.2012 | 01.01.2014 | eingefügt | 2012/7-37 |
 | § 77c | 21.11.2012 | 01.01.2014 | eingefügt | 2012/7-37 |
