@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "340.01"
 title: "LOI sur l'exécution des condamnations pénales"
 lang: "fr"
-version: "2018-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/f30335de-80ab-4e94-8419-6708cf328fdd/html"
+version: "2023-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/bfebb3b2-8ac0-4a71-a1a8-d79212386339/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18439"
 format: "portal-html"
 ---
@@ -250,7 +250,7 @@ décrète
 
 <sup>1</sup> S'agissant de l'exécution de peines privatives de liberté en milieu fermé, l'Office d'exécution des peines est compétent notamment pour :
 
-- a. convoquer la personne condamnée en vue de l'exécution de sa peine, décerner un mandat d'arrêt, lancer un avis de recherches ou demander l'extradition (Art. 439, al . 4 CPP[^27]);
+- a. ...
 - b. autoriser la personne condamnée à exécuter sa peine sous le régime de la semi-détention, prononcer un avertissement à son encontre, ainsi que suspendre et interrompre l'exécution d'un tel régime (art. 77b CP[^1]);
 - c. désigner l'établissement dans lequel la personne condamnée sera incarcéré (art. 76 CP);
 - d. ordonner le placement d'une personne condamnée dans un établissement autre qu'un établissement d'exécution des peines (art. 80 CP);
@@ -274,7 +274,7 @@ décrète
 
 <sup>4</sup> Des règlements définissent les modalités d'exécution de la peine.
 
-###### Art. 20 De l'exécution des peines en milieu ouvert[^28]
+###### Art. 20 De l'exécution des peines en milieu ouvert[^27]
 
 <sup>1</sup> S'agissant de l'exécution d'une peine privative de liberté, d'une peine pécuniaire ou d'une amende sous la forme d'un travail d'intérêt général au sens de l'article 79a CP[^1], l'Office d'exécution des peines est notamment compétent pour :
 
@@ -295,7 +295,7 @@ décrète
 
 <sup>4</sup> Les régimes et les procédures d'exécution du travail d'intérêt général et de la surveillance électronique sont précisés dans des règlements.
 
-###### Art. 21 De l'exécution des mesures[^29]
+###### Art. 21 De l'exécution des mesures[^28]
 
 <sup>1</sup> Dans le cas où un traitement ambulatoire a été ordonné à l'endroit d'une personne condamnée, l'Office d'exécution des peines est compétent notamment pour :
 
@@ -344,13 +344,13 @@ décrète
 
 <sup>7</sup> …
 
-<sup>8</sup> L'Office d'exécution des peines est également compétent pour délivrer un mandat d'arrêt, lancer un avis de recherche ou demander l'extradition dans les cas prévus aux alinéas 2, 3 et 4 (art. 439, al. 4 CPP).
+<sup>8</sup> ...
 
-###### Art. 21a De la prescription de la peine[^30]
+###### Art. 21a De la prescription de la peine[^29]
 
 <sup>1</sup> L'Office d'exécution des peines examine d'office si la peine est prescrite.
 
-###### Art. 22 De la libération conditionnelle[^31]
+###### Art. 22 De la libération conditionnelle[^30]
 
 <sup>1</sup> Dans le cadre de la libération conditionnelle au bénéfice de laquelle peut être mise la personne condamnée qui exécute une peine privative de liberté en milieu fermé, sous le régime de la semi-détention, du travail d'intérêt général ou sous forme de surveillance électronique, l'Office d'exécution des peines a notamment les attributions suivantes :
 
@@ -381,7 +381,7 @@ décrète
 
 <sup>3</sup> L'Office d'exécution des peines exerce les compétences décrites au présent article en adressant à l'autorité judiciaire compétente un rapport écrit.
 
-###### Art. 23 De l'exécution des peines prononcées avec sursis[^32]
+###### Art. 23 De l'exécution des peines prononcées avec sursis[^31]
 
 <sup>1</sup> Lorsqu'une peine prononcée à l'encontre d'une personne condamnée a été totalement ou partiellement suspendue, l'Office d'exécution des peines est chargé notamment de :
 
@@ -392,9 +392,21 @@ décrète
 
 <sup>2</sup> L'Office d'exécution des peines exerce les compétences décrites aux lettres b) à d) du présent article en adressant à l'autorité judiciaire compétente un rapport écrit.
 
-###### Art. 23a Information aux victimes[^33]
+###### Art. 23a Information aux victimes[^32]
 
 <sup>1</sup> L'Office d'exécution des peines est compétent pour statuer sur les demandes d'informations déposées par les victimes et pour leur délivrer l'information (art. 92a CP[^1]).
+
+###### Art. 23b Mesures de contrainte[^33]
+
+<sup>1</sup> L'Office d'exécution des peines est compétent pour décerner un ordre d'exécution à la personne condamnée en vue de l'exécution de sa sanction, décerner un mandat d'arrêt, lancer un avis de recherches ou demander l'extradition (art. 439 CPP).
+
+<sup>2</sup> Il est également compétent pour décerner un mandat d'amener à l'encontre de la personne condamnée, notamment si celle-ci n'a pas donné suite à une convocation qui lui a été adressée dans le cadre de la mise en oeuvre de sa condamnation. S'agissant de la procédure, les articles 208 et 209 CPP sont applicables par analogie.
+
+<sup>3</sup> Il peut faire arrêter la personne condamnée en application de l'article 364a CPP, dans le cadre de son champ de compétences prévu par la présente loi.
+
+<sup>4</sup> Lorsque l'alinéa 3 s'applique, le Ministère public devient partie à la procédure après la saisine du Tribunal des mesures de contrainte par l'Office d'exécution des peines.
+
+<sup>5</sup> Dès que la procédure ultérieure indépendante est ouverte, le juge d'application des peines est l'autorité compétente pour demander la prolongation de la détention pour des motifs de sûreté. Il est également saisi des demandes de mise en liberté.
 
 ## Chapitre III Des établissements pénitentiaires et des établissements et des structures non pénitentiaires
 
@@ -447,7 +459,7 @@ décrète
 
 <sup>1</sup> S'agissant de l'exécution de peines privatives de liberté en milieu fermé, le juge d'application des peines est compétent notamment pour :
 
-- a. décerner un mandat d'arrêt;
+- a. ...
 - b. interdire, en cas d'abus, les relations entre un détenu et son avocat (art. 84 CP[^1] );
 - c. interrompre l'exécution de la peine (art. 92 CP).
 
@@ -487,11 +499,13 @@ décrète
 
 ###### Art. 28a Procédure[^39]
 
-<sup>1</sup> La procédure devant le juge d'application des peines est régie par le CPP[^12] , et notamment par ses articles 364 et 365.
+<sup>1</sup> La procédure devant le juge d'application des peines est régie par le CPP et notamment par ses articles 364 à 365.
 
 <sup>2</sup> Le juge d'application des peines ou le collège des juges peut statuer lorsque la personne condamnée, bien que dûment citée, ne comparaît pas devant lui. Les articles 366 et suivants CPP ne sont pas applicables.
 
-<sup>3</sup> Lorsque les circonstances l'exigent, et en particulier en cas de danger pour la sécurité et l'ordre publics, le juge d'application des peines peut ordonner les mesures provisionnelles ou d'extrême urgence nécessaires.
+<sup>3</sup> Le juge d'application des peines peut faire arrêter le condamné en application de l'article 364b CPP, dans le cadre de son champ de compétences prévu par la présente loi.
+
+<sup>4</sup> Lorsque l'alinéa 3 s'applique, le Ministère public devient partie à la procédure après la saisine du Tribunal des mesures de contrainte par le juge d'application des peines
 
 ## Chapitre V Du Ministère public, du Tribunal d'arrondissement et du président du Tribunal d'arrondissement[^40]
 
@@ -505,7 +519,7 @@ décrète
 - d. prolonger le délai d'épreuve, lever l'assistance de probation ou en imposer une nouvelle, modifier les règles de conduite imposées, les révoquer ou en imposer de nouvelles (art. 95, al . 4 CP);
 - e. ordonner la réintégration de la personne condamnée dans l'exécution de la peine (art. 95, al . 5 CP).
 
-<sup>2</sup> La procédure applicable devant le Ministère public, le tribunal d'arrondissement, le président du tribunal d'arrondissement et le juge d'application des peines est réglée par le CPP[^12] et notamment ses articles 364 et suivants.
+<sup>2</sup> La procédure applicable devant le Ministère public, le tribunal d'arrondissement et le président du tribunal d'arrondissement est réglée par le CPP et notamment ses articles 364 et suivants.
 
 ###### Art. 30 De l'exécution des mesures[^42]
 
@@ -532,7 +546,7 @@ décrète
 - b. ...
 - c. ordonner un traitement institutionnel en lieu et place de l'internement ou de l'internement à vie (art. 65 CP).
 
-<sup>4</sup> La procédure applicable devant le Ministère public, le tribunal d'arrondissement, le président du tribunal d'arrondissement et le juge d'application des peines est réglée par le CPP[^12] .
+<sup>4</sup> La procédure applicable devant le Ministère public, le tribunal d'arrondissement et le président du tribunal d'arrondissement est réglée par le CPP et notamment ses articles 364 et suivants.
 
 ###### Art. 31 De l'exécution des peines prononcées avec sursis[^43]
 
@@ -544,7 +558,7 @@ décrète
 - d. prolonger le délai d'épreuve, lever l'assistance de probation ou en imposer une nouvelle, modifier les règles de conduite imposées, les révoquer ou en imposer de nouvelles (art. 95, al. 4 CP) ;
 - e. ordonner la révocation du sursis (art. 95, al. 5 CP).
 
-<sup>2</sup> La procédure applicable devant le Ministère public, le tribunal d'arrondissement et le président du tribunal d'arrondissement est réglée par le CPP[^12] .
+<sup>2</sup> La procédure applicable devant le Ministère public, le tribunal d'arrondissement et le président du tribunal d'arrondissement est réglée par le CPP et notamment ses articles 364 et suivants.
 
 ## Chapitre VI De l'autorité de probation
 
@@ -677,7 +691,7 @@ décrète
 
 <sup>3</sup> En matière de sanctions disciplinaires, les motifs de recours sont limités à ceux fixés aux articles 95 et 97 de la loi fédérale du 17 juin 2005 sur le Tribunal fédéral (LTF)[^65] .
 
-<sup>4</sup> Lorsque le recours porte sur la réintégration d'une personne condamnée en régime ordinaire d'exécution de peine ou de mesure, les décisions sur effet suspensif sont prises à trois jours.
+<sup>4</sup> Lorsque le recours porte sur la réintégration d'une personne condamnée en régime ordinaire d'exécution de peine ou de mesure, les décisions sur effet suspensif sont prises à trois juges.
 
 ###### Art. 39 …[^66]
 
@@ -799,24 +813,24 @@ décrète
 [^23]: Loi du 11.09.2007 sur la protection des données personnelles ( BLV 172.65)
 [^24]: Historique: Modif. 5 du 03.03.2015 (Modification Al. 1; entrée en vigueur au 01.09.2015) / Modif. 6 du 28.11.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018)
 [^25]: Historique: Modif. 5 du 03.03.2015 (Modification Al. t; entrée en vigueur au 01.09.2015; Introduction Al. 2; entrée en vigueur au 01.09.2015)
-[^26]: Historique: Modif. 5 du 03.03.2015 (Modification Al. 1 a,e,f,2; entrée en vigueur au 01.09.2015; Introduction Al. 1 b,c,d,k,l,3bis; entrée en vigueur au 01.09.2015) / Modif. 6 du 28.11.2017 (Modification Al. 1b,1e; entrée en vigueur au 01.01.2018) / Modif. 7 du 21.03.2023 (Abrogation Al. 1, a; entrée en vigueur au 01.07.2023; Introduction Art. 23b; entrée en vigueur au 01.07.2023; Introduction Art. 28a, Al. 4; entrée en vigueur au 01.07.2023)
-[^27]: Code de procédure pénale du 12.09.1967 (BLV 312.01)
-[^28]: Historique: Modif. 5 du 03.03.2015 (Modification Al. 1 c,d, 2 a,d; entrée en vigueur au 01.09.2015) / Modif. 6 du 28.11.2017 (Modification Al. 1a-d, 2a-d,3,4; entrée en vigueur au 01.01.2018; Abrogation Al. 1 e; entrée en vigueur au 01.01.2018)
-[^29]: Historique: Modif. 5 du 03.03.2015 (Modification Al. 1,2 a,c,g,3 a,b,c, 4, 5, 6; entrée en vigueur au 01.09.2015; Introduction Al. 3bis, 7, 8; entrée en vigueur au 01.09.2015) / Modif. 6 du 28.11.2017 (Modification Al. 5; entrée en vigueur au 01.01.2018; Abrogation Al. 7; entrée en vigueur au 01.01.2018) / Modif. 7 du 21.03.2023 (Abrogation Al. 8; entrée en vigueur au 01.07.2023; Introduction Art. 23b; entrée en vigueur au 01.07.2023; Introduction Art. 28a, Al. 4; entrée en vigueur au 01.07.2023)
-[^30]: Historique: Modif. 2 du 19.05.2009 (Introduction Art. 21a; entrée en vigueur au 01.01.2011)
-[^31]: Historique: Modif. 5 du 03.03.2015 (Modification Al. 1 b,c,g,i, 2 b,c,g,h,j,k; entrée en vigueur au 01.09.2015; Introduction Al. 2 l; entrée en vigueur au 01.09.2015) / Modif. 6 du 28.11.2017 (Modification Al. 1,2; entrée en vigueur au 01.01.2018)
-[^32]: Historique: Modif. 5 du 03.03.2015 (Modification Al. 1 b; entrée en vigueur au 01.09.2015)
-[^33]: Historique: Modif. 6 du 28.11.2017 (Introduction Art. 23a; entrée en vigueur au 01.01.2018)
+[^26]: Historique: Modif. 5 du 03.03.2015 (Modification Al. 1 a,e,f,2; entrée en vigueur au 01.09.2015; Introduction Al. 1 b,c,d,k,l,3bis; entrée en vigueur au 01.09.2015) / Modif. 6 du 28.11.2017 (Modification Al. 1b,1e; entrée en vigueur au 01.01.2018) / Modif. 7 du 21.03.2023 (Abrogation Al. 1, a; entrée en vigueur au 01.07.2023)
+[^27]: Historique: Modif. 5 du 03.03.2015 (Modification Al. 1 c,d, 2 a,d; entrée en vigueur au 01.09.2015) / Modif. 6 du 28.11.2017 (Modification Al. 1a-d, 2a-d,3,4; entrée en vigueur au 01.01.2018; Abrogation Al. 1 e; entrée en vigueur au 01.01.2018)
+[^28]: Historique: Modif. 5 du 03.03.2015 (Modification Al. 1,2 a,c,g,3 a,b,c, 4, 5, 6; entrée en vigueur au 01.09.2015; Introduction Al. 3bis, 7, 8; entrée en vigueur au 01.09.2015) / Modif. 6 du 28.11.2017 (Modification Al. 5; entrée en vigueur au 01.01.2018; Abrogation Al. 7; entrée en vigueur au 01.01.2018) / Modif. 7 du 21.03.2023 (Abrogation Al. 8; entrée en vigueur au 01.07.2023)
+[^29]: Historique: Modif. 2 du 19.05.2009 (Introduction Art. 21a; entrée en vigueur au 01.01.2011)
+[^30]: Historique: Modif. 5 du 03.03.2015 (Modification Al. 1 b,c,g,i, 2 b,c,g,h,j,k; entrée en vigueur au 01.09.2015; Introduction Al. 2 l; entrée en vigueur au 01.09.2015) / Modif. 6 du 28.11.2017 (Modification Al. 1,2; entrée en vigueur au 01.01.2018)
+[^31]: Historique: Modif. 5 du 03.03.2015 (Modification Al. 1 b; entrée en vigueur au 01.09.2015)
+[^32]: Historique: Modif. 6 du 28.11.2017 (Introduction Art. 23a; entrée en vigueur au 01.01.2018)
+[^33]: Historique: Modif. 7 du 21.03.2023 (Introduction Art. 23b; entrée en vigueur au 01.07.2023)
 [^34]: Historique: Modif. 5 du 03.03.2015 (Modification Al. 1 a,b,d, 2; entrée en vigueur au 01.09.2015) / Modif. 6 du 28.11.2017 (Modification Al. 1 g-j,2; entrée en vigueur au 01.01.2018)
 [^35]: Historique: Modif. 5 du 03.03.2015 (Modification Al. 1; entrée en vigueur au 01.09.2015) / Modif. 6 du 28.11.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018)
 [^36]: Historique: Modif. 2 du 19.05.2009 (Modification Al. 3; entrée en vigueur au 01.01.2011) / Modif. 5 du 03.03.2015 (Abrogation Al. 3; entrée en vigueur au 01.09.2015; Modification Al. 1 e,2; entrée en vigueur au 01.09.2015) / Modif. 6 du 28.11.2017 (Modification Al. 2; entrée en vigueur au 01.01.2018)
 [^37]: Historique: Modif. 2 du 19.05.2009 (Modification Al. 1,2,4; entrée en vigueur au 01.01.2011; Abrogation Al. 3; entrée en vigueur au 01.01.2011) / Modif. 5 du 03.03.2015 (Modification Al. 1; entrée en vigueur au 01.09.2015; Abrogation Al. 4; entrée en vigueur au 01.09.2015) / Modif. 6 du 28.11.2017 (Abrogation Art. 27; entrée en vigueur au 01.01.2018)
-[^38]: Historique: Modif. 2 du 19.05.2009 (Modification Al. 8; entrée en vigueur au 01.01.2011) / Modif. 5 du 03.03.2015 (Abrogation Al. 8; entrée en vigueur au 01.09.2015; Modification Al. 2 a, 4 a,b,h, 5; entrée en vigueur au 01.09.2015) / Modif. 6 du 28.11.2017 (Abrogation Al. 2; entrée en vigueur au 01.01.2018; Modification Al. 6; entrée en vigueur au 01.01.2018) / Modif. 7 du 21.03.2023 (Introduction Art. 23b; entrée en vigueur au 01.07.2023; Abrogation Al. 1, a; entrée en vigueur au 01.07.2023; Introduction Art. 28a, Al. 4; entrée en vigueur au 01.07.2023)
-[^39]: Historique: Modif. 5 du 03.03.2015 (Introduction Art. 28a; entrée en vigueur au 01.09.2015) / Modif. 7 du 21.03.2023 (Introduction Art. 23b; entrée en vigueur au 01.07.2023; Modification Al. 1,3; entrée en vigueur au 01.07.2023; Introduction Al. 4; entrée en vigueur au 01.07.2023)
+[^38]: Historique: Modif. 2 du 19.05.2009 (Modification Al. 8; entrée en vigueur au 01.01.2011) / Modif. 5 du 03.03.2015 (Abrogation Al. 8; entrée en vigueur au 01.09.2015; Modification Al. 2 a, 4 a,b,h, 5; entrée en vigueur au 01.09.2015) / Modif. 6 du 28.11.2017 (Abrogation Al. 2; entrée en vigueur au 01.01.2018; Modification Al. 6; entrée en vigueur au 01.01.2018) / Modif. 7 du 21.03.2023 (Abrogation Al. 1, a; entrée en vigueur au 01.07.2023)
+[^39]: Historique: Modif. 5 du 03.03.2015 (Introduction Art. 28a; entrée en vigueur au 01.09.2015) / Modif. 7 du 21.03.2023 (Modification Al. 1,3; entrée en vigueur au 01.07.2023; Introduction Al. 4; entrée en vigueur au 01.07.2023)
 [^40]: Historique: Modif. 5 du 03.03.2015 (Modification ; entrée en vigueur au 01.09.2015)
-[^41]: Historique: Modif. 2 du 19.05.2009 (Modification Al. 1,2; entrée en vigueur au 01.01.2011) / Modif. 5 du 03.03.2015 (Modification Al. 1 a,b,e; entrée en vigueur au 01.09.2015) / Modif. 7 du 21.03.2023 (Introduction Art. 23b; entrée en vigueur au 01.07.2023; Introduction Art. 28a, Al. 4; entrée en vigueur au 01.07.2023; Modification Al. 2; entrée en vigueur au 01.07.2023)
-[^42]: Historique: Modif. 2 du 19.05.2009 (Modification Al. 1,4; entrée en vigueur au 01.01.2011) / Modif. 5 du 03.03.2015 (Modification Al. 1 c, 2 a,d,h, 3 a,c; entrée en vigueur au 01.09.2015; Abrogation Al. 3 b; entrée en vigueur au 01.09.2015) / Modif. 6 du 28.11.2017 (Modification Al. 3 a; entrée en vigueur au 01.01.2018) / Modif. 7 du 21.03.2023 (Introduction Art. 23b; entrée en vigueur au 01.07.2023; Introduction Art. 28a, Al. 4; entrée en vigueur au 01.07.2023; Modification Al. 4; entrée en vigueur au 01.07.2023)
-[^43]: Historique: Modif. 2 du 19.05.2009 (Modification Al. 1,2; entrée en vigueur au 01.01.2011) / Modif. 5 du 03.03.2015 (Modification Al. 1 a,c; entrée en vigueur au 01.09.2015) / Modif. 7 du 21.03.2023 (Introduction Art. 23b; entrée en vigueur au 01.07.2023; Introduction Art. 28a, Al. 4; entrée en vigueur au 01.07.2023; Modification Al. 2; entrée en vigueur au 01.07.2023)
+[^41]: Historique: Modif. 2 du 19.05.2009 (Modification Al. 1,2; entrée en vigueur au 01.01.2011) / Modif. 5 du 03.03.2015 (Modification Al. 1 a,b,e; entrée en vigueur au 01.09.2015) / Modif. 7 du 21.03.2023 (Modification Al. 2; entrée en vigueur au 01.07.2023)
+[^42]: Historique: Modif. 2 du 19.05.2009 (Modification Al. 1,4; entrée en vigueur au 01.01.2011) / Modif. 5 du 03.03.2015 (Modification Al. 1 c, 2 a,d,h, 3 a,c; entrée en vigueur au 01.09.2015; Abrogation Al. 3 b; entrée en vigueur au 01.09.2015) / Modif. 6 du 28.11.2017 (Modification Al. 3 a; entrée en vigueur au 01.01.2018) / Modif. 7 du 21.03.2023 (Modification Al. 4; entrée en vigueur au 01.07.2023)
+[^43]: Historique: Modif. 2 du 19.05.2009 (Modification Al. 1,2; entrée en vigueur au 01.01.2011) / Modif. 5 du 03.03.2015 (Modification Al. 1 a,c; entrée en vigueur au 01.09.2015) / Modif. 7 du 21.03.2023 (Modification Al. 2; entrée en vigueur au 01.07.2023)
 [^44]: Historique: Modif. 5 du 03.03.2015 (Modification Al. 1 a,b,c,e; entrée en vigueur au 01.09.2015)
 [^45]: Historique: Modif. 5 du 03.03.2015 (Modification Al. 1 a,b,c,e; entrée en vigueur au 01.09.2015)
 [^46]: Historique: Modif. 5 du 03.03.2015 (Introduction ; entrée en vigueur au 01.09.2015)
@@ -837,9 +851,10 @@ décrète
 [^61]: Historique: Modif. 2 du 19.05.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011) / Modif. 5 du 03.03.2015 (Abrogation Art. 36; entrée en vigueur au 01.09.2015)
 [^62]: Historique: Modif. 1 du 28.10.2008 (Modification Al. 1-2; entrée en vigueur au 01.01.2009) / Modif. 2 du 19.05.2009 (Abrogation Al. 3; entrée en vigueur au 01.01.2011) / Modif. 5 du 03.03.2015 (Abrogation Art. 37; entrée en vigueur au 01.09.2015)
 [^63]: Historique: Modif. 2 du 19.05.2009 (Modification ; entrée en vigueur au 01.01.2011) / Modif. 8 du 05.11.2024 (Modification ; entrée en vigueur au 01.01.2024)
-[^64]: Historique: Modif. 2 du 19.05.2009 (Modification Al. 1,2; entrée en vigueur au 01.01.2011; Introduction Al. 3; entrée en vigueur au 01.01.2011) / Modif. 5 du 03.03.2015 (Modification Al. 1,2; entrée en vigueur au 01.09.2015; Introduction Al. 4; entrée en vigueur au 01.09.2015) / Modif. 7 du 21.03.2023 (Introduction Art. 23b; entrée en vigueur au 01.07.2023; Introduction Art. 28a, Al. 4; entrée en vigueur au 01.07.2023; Modification Al. 4; entrée en vigueur au 01.07.2023) / Modif. 8 du 05.11.2024 (Modification Al. 1, Tiret 3; entrée en vigueur au 01.01.2024; Abrogation Al. 1, Tiret 4; entrée en vigueur au 01.01.2024; Abrogation Al. 3; entrée en vigueur au 01.01.2024; Introduction Art. 38a; entrée en vigueur au 01.01.2024)
+[^64]: Historique: Modif. 2 du 19.05.2009 (Modification Al. 1,2; entrée en vigueur au 01.01.2011; Introduction Al. 3; entrée en vigueur au 01.01.2011) / Modif. 5 du 03.03.2015 (Modification Al. 1,2; entrée en vigueur au 01.09.2015; Introduction Al. 4; entrée en vigueur au 01.09.2015) / Modif. 7 du 21.03.2023 (Modification Al. 4; entrée en vigueur au 01.07.2023) / Modif. 8 du 05.11.2024 (Modification Al. 1, Tiret 3; entrée en vigueur au 01.01.2024; Abrogation Al. 1, Tiret 4; entrée en vigueur au 01.01.2024; Abrogation Al. 3; entrée en vigueur au 01.01.2024; Introduction Art. 38a; entrée en vigueur au 01.01.2024)
 [^65]: Loi fédérale du 17.06.2005 sur le Tribunal fédéral (RS 173.110)
 [^66]: Historique: Modif. 2 du 19.05.2009 (Abrogation Art. 39; entrée en vigueur au 01.01.2011)
 [^67]: Historique: Modif. 5 du 03.03.2015 (Introduction Art. 39a; entrée en vigueur au 01.09.2015) / Modif. 8 du 05.11.2024 (Introduction Art. 38a; entrée en vigueur au 01.01.2024; Modification Al. 1-2; entrée en vigueur au 01.01.2024)
 [^68]: Historique: Modif. 6 du 28.11.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018; Introduction Al. 2bis; entrée en vigueur au 01.01.2018)
-[^69]: Voir aussi BLV 340.100 sur les établissements pénitentiaires
+[^69]: Code de procédure pénale du 12.09.1967 (BLV 312.01)
+[^70]: Voir aussi BLV 340.100 sur les établissements pénitentiaires
