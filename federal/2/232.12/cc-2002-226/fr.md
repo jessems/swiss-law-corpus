@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/226"
 title: "Loi fédérale du 5 octobre 2001 sur la protection des designs (Loi sur les designs, LDes)"
 short: "LDes"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/226/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2002-226-20220101-fr-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/226/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-2002-226-20230701-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur la protection des designs
 
 (Loi sur les designs, LDes)
 
-du 5 octobre 2001 (Etat le 1<sup>er</sup> janvier 2022)
+du 5 octobre 2001 (État le 1<sup>er</sup> juillet 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -358,15 +358,15 @@ Sur plainte du titulaire, est puni d’une peine privative de liberté d’un an
 - b. en collaborant à son utilisation, en la favorisant ou en la facilitant;
 - c. en refusant d’indiquer à l’autorité compétente la provenance et le nombre des objets en sa possession fabriqués illicitement ainsi que les destinataires et le nombre des objets qui ont été remis à des acquéreurs industriels.
 
-<sup>2</sup> Si l’auteur de l’infraction agit par métier, il est poursuivi d’office. La peine est une peine privative de liberté de cinq ans au plus ou une peine pécuniaire. En cas de peine privative de liberté, une peine pécuniaire est également prononcée.[^22]
+<sup>2</sup> Si l’auteur de l’infraction agit par métier, il est poursuivi d’office. La peine est une peine privative de liberté de cinq ans au plus ou une peine pécuniaire. …[^22] [^23]
 
-###### Art. 41a[^23] Actes non punissables
+###### Art. 41a[^24] Actes non punissables
 
 Les actes visés à l’art. 9, al. 1<sup>bis</sup> ne sont pas punissables.
 
 ###### Art. 42 Infractions commises dans le cadre de la gestion d’une entreprise
 
-Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^24] s’appliquent aux infractions commises dans la gestion d’une entreprise par un subordonné, un mandataire ou un représentant.
+Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^25] s’appliquent aux infractions commises dans la gestion d’une entreprise par un subordonné, un mandataire ou un représentant.
 
 ###### Art. 43 Suspension de la procédure
 
@@ -384,17 +384,17 @@ Même en cas d’acquittement, le tribunal peut ordonner la confiscation ou la d
 
 La poursuite pénale incombe aux cantons.
 
-## Section 5 <br>Intervention de l’Office fédéral de la douane et de la sécurité des frontières[^25]
+## Section 5 <br>Intervention de l’Office fédéral de la douane et de la sécurité des frontières[^26]
 
-###### Art. 46 Dénonciation d’objets suspects[^26]
+###### Art. 46 Dénonciation d’objets suspects[^27]
 
-<sup>1</sup> L’Office fédéral de la douane et de la sécurité des frontières (OFDF) est habilité à informer le titulaire d’un *design* déposé lorsqu’il y a lieu de soupçonner que l’introduction dans le territoire douanier suisse d’objets fabriqués illicitement ou leur sortie sont imminentes.[^27]
+<sup>1</sup> L’Office fédéral de la douane et de la sécurité des frontières (OFDF) est habilité à informer le titulaire d’un *design* déposé lorsqu’il y a lieu de soupçonner que l’introduction dans le territoire douanier suisse d’objets fabriqués illicitement ou leur sortie sont imminentes.[^28]
 
-<sup>2</sup> Dans ce cas, l’OFDF[^28] est habilité à retenir les objets pendant trois jours ouvrables afin de permettre au titulaire de déposer une demande en vertu de l’art. 47.
+<sup>2</sup> Dans ce cas, l’OFDF[^29] est habilité à retenir les objets pendant trois jours ouvrables afin de permettre au titulaire de déposer une demande en vertu de l’art. 47.
 
 ###### Art. 47 Demande d’intervention
 
-<sup>1</sup> Lorsque le titulaire d’un design déposé ou le preneur de licence qui a qualité pour agir ont des indices concrets permettant de soupçonner que l’introduction dans le territoire douanier suisse d’objets fabriqués illicitement ou leur sortie sont imminentes, ils peuvent demander par écrit à l’OFDF de refuser la mainlevée de ces objets.[^29]
+<sup>1</sup> Lorsque le titulaire d’un design déposé ou le preneur de licence qui a qualité pour agir ont des indices concrets permettant de soupçonner que l’introduction dans le territoire douanier suisse d’objets fabriqués illicitement ou leur sortie sont imminentes, ils peuvent demander par écrit à l’OFDF de refuser la mainlevée de ces objets.[^30]
 
 <sup>2</sup> Le requérant fournit à l’OFDF toutes les indications dont il dispose et dont celui-ci a besoin pour statuer sur la demande; il lui remet notamment une description précise des objets.
 
@@ -402,13 +402,13 @@ La poursuite pénale incombe aux cantons.
 
 ###### Art. 48 Rétention des objets
 
-<sup>1</sup> Lorsque, à la suite d’une demande déposée en vertu de l’art. 47, al. 1, l’OFDF a des raisons fondées de soupçonner l’introduction dans le territoire douanier suisse d’objets fabriqués illicitement ou leur sortie, il en informe le requérant, d’une part, et le déclarant, le possesseur ou le propriétaire des objets, d’autre part.[^30]
+<sup>1</sup> Lorsque, à la suite d’une demande déposée en vertu de l’art. 47, al. 1, l’OFDF a des raisons fondées de soupçonner l’introduction dans le territoire douanier suisse d’objets fabriqués illicitement ou leur sortie, il en informe le requérant, d’une part, et le déclarant, le possesseur ou le propriétaire des objets, d’autre part.[^31]
 
 <sup>2</sup> Afin de permettre au requérant d’obtenir des mesures provisionnelles, l’OFDF retient les objets en cause durant dix jours ouvrables au plus à compter de la communication prévue à l’al. 1.
 
 <sup>3</sup> Si les circonstances le justifient, l’OFDF peut retenir les objets en cause durant un délai supplémentaire de dix jours ouvrables au plus.
 
-###### Art. 48a[^31] Échantillons
+###### Art. 48a[^32] Échantillons
 
 <sup>1</sup> Sur demande, l’OFDF est habilité, pendant la durée de la rétention des objets, à remettre ou à envoyer au requérant des échantillons à des fins d’examen ou à le laisser examiner sur place les objets retenus.
 
@@ -416,7 +416,7 @@ La poursuite pénale incombe aux cantons.
 
 <sup>3</sup> Une fois l’examen des échantillons effectué, ceux-ci doivent être restitués, pour autant que cela se justifie. Si des échantillons demeurent chez le requérant, ils sont soumis aux dispositions de la législation douanière.
 
-###### Art. 48b[^32] Protection des secrets de fabrication ou d’affaires
+###### Art. 48b[^33] Protection des secrets de fabrication ou d’affaires
 
 <sup>1</sup> En même temps que la communication visée à l’art. 48, al. 1 l’OFDF informe le déclarant, le possesseur ou le propriétaire des objets de la possibilité, prévue à l’art. 48*a*, al. 1, de remettre des échantillons au requérant ou de le laisser examiner sur place les objets retenus.
 
@@ -424,7 +424,7 @@ La poursuite pénale incombe aux cantons.
 
 <sup>3</sup> Sur demande motivée du déclarant, du possesseur ou du propriétaire des objets, l’OFDF peut refuser la remise d’échantillons.
 
-###### Art. 48c[^33] Demande de destruction des objets
+###### Art. 48c[^34] Demande de destruction des objets
 
 <sup>1</sup> Lorsqu’il dépose une demande en vertu de l’art. 47, al. 1 le requérant peut demander par écrit à l’OFDF la destruction des objets.
 
@@ -432,29 +432,29 @@ La poursuite pénale incombe aux cantons.
 
 <sup>3</sup> La demande de destruction ne donne pas lieu à une prolongation des délais prévus à l’art. 48, al. 2 et 3 pour l’obtention de mesures provisionnelles.
 
-###### Art. 48d[^34] Approbation
+###### Art. 48d[^35] Approbation
 
 <sup>1</sup> La destruction des objets requiert l’approbation du déclarant, du possesseur ou du propriétaire.
 
 <sup>2</sup> L’approbation est réputée acquise lorsque le déclarant, le possesseur ou le propriétaire des objets ne s’oppose pas expressément à leur destruction dans les délais prévus à l’art. 48, al. 2 et 3.
 
-###### Art. 48e[^35] Moyens de preuve
+###### Art. 48e[^36] Moyens de preuve
 
 Avant la destruction des produits, l’OFDF prélève des échantillons et les conserve en tant que moyens de preuve en vue d’une éventuelle action en dommages-intérêts.
 
-###### Art. 48f[^36] Dommages-intérêts
+###### Art. 48f[^37] Dommages-intérêts
 
 <sup>1</sup> Si la destruction des objets se révèle infondée, le requérant répond seul du dommage qui en résulte.
 
 <sup>2</sup> Si le déclarant, le possesseur ou le propriétaire des objets donne son approbation par écrit à leur destruction et que celle-ci se révèle par la suite infondée, le requérant ne peut être tenu de verser des dommages-intérêts.
 
-###### Art. 48g[^37] Coûts
+###### Art. 48g[^38] Coûts
 
 <sup>1</sup> Le requérant supporte les frais liés à la destruction des objets.
 
 <sup>2</sup> La question des coûts liés au prélèvement et à la conservation des échantillons au sens de l’art. 48*e* est tranchée par le juge dans le cadre de l’appréciation des dommages-intérêts visés à l’art. 48*f*, al. 1.
 
-###### Art. 49[^38] Déclaration de responsabilité et dommages-intérêts
+###### Art. 49[^39] Déclaration de responsabilité et dommages-intérêts
 
 <sup>1</sup> Si la rétention des objets risque d’occasionner un dommage, l’OFDF peut la subordonner à la condition que le requérant lui fournisse une déclaration de responsabilité. Si les circonstances le justifient, il peut, en lieu et place, exiger du requérant qu’il fournisse des sûretés adéquates.
 
@@ -486,7 +486,7 @@ L’abrogation et la modification du droit en vigueur sont réglées en annexe.
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> juillet 2002[^39]
+Date de l’entrée en vigueur: 1<sup>er</sup> juillet 2002[^40]
 
 Annexe
 
@@ -496,13 +496,13 @@ Annexe
 
 I
 
-La loi fédérale du 30 mars 1900 sur les dessins et modèles industriels[^40] est abrogée.
+La loi fédérale du 30 mars 1900 sur les dessins et modèles industriels[^41] est abrogée.
 
 II
 
 Le droit en vigueur est modifié comme suit:
 
-...[^41]
+...[^42]
 
 [^1]: RS 101
 [^2]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
@@ -515,7 +515,7 @@ Le droit en vigueur est modifié comme suit:
 [^9]: RS 0.232.01, 0.232.02, 0.232.03, 0.232.04
 [^10]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1er janv. 2005 (RO 2004 5085; FF 2001 5423).
 [^11]: Introduit par l’annexe ch. 5 de la LF du 19 déc. 2003 sur la signature électronique, en vigueur depuis le 1er janv. 2005 (RO 2004 5085; FF 2001 5423).
-[^12]: (RS 11 1000]. Voir actuellement l’ar. de la Haye du 28 nov. 1960 concernant le dépôt international des dessins ou modèles industriels révisé à La Haye le 28 nov. 1960 (RS 0.232.121.2).
+[^12]: [RS 11 1000]. Voir actuellement l’ar. de la Haye du 28 nov. 1960 concernant le dépôt international des dessins ou modèles industriels révisé à La Haye le 28 nov. 1960 (RS 0.232.121.2).
 [^13]: [RO 1997 2173, 1999 2632, 2005 2323, 2006 4487, 2007 4477 ch. VI, 2008 1897, 2011 2251, 2013 1307, 2016 1049. RO 2016 4845 art. 12]. Voir actuellement l’O de l’IPI du 2 déc. 2016 sur les taxes (RS 232.148).
 [^14]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
 [^15]: Abrogé par l’annexe ch. 22 de la LF du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
@@ -525,23 +525,24 @@ Le droit en vigueur est modifié comme suit:
 [^19]: Nouvelle teneur selon l’annexe 1 ch. II 11 du CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
 [^20]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
 [^21]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^22]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^23]: Introduit par l’annexe ch. 4 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^24]: RS 313.0
-[^25]: Nouvelle teneur selon le ch. I 4 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
-[^26]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^27]: Nouvelle teneur selon le ch. I 4 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
-[^28]: Nouvelle expression selon le ch. I 4 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743). Il a été tenu compte de cette mod. dans tout le texte.
-[^29]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+[^22]: Phrase abrogée par le ch. I 7 de la LF du 17 déc. 2021 sur l’harmonisation des peines, avec effet au 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^23]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^24]: Introduit par l’annexe ch. 4 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^25]: RS 313.0
+[^26]: Nouvelle teneur selon le ch. I 4 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^27]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^28]: Nouvelle teneur selon le ch. I 4 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^29]: Nouvelle expression selon le ch. I 4 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743). Il a été tenu compte de cette mod. dans tout le texte.
 [^30]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
-[^31]: Introduit par l’annexe ch. 5 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^32]: Introduit par l’annexe ch. 4 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^31]: Nouvelle teneur selon l’annexe ch. 5 de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+[^32]: Introduit par l’annexe ch. 5 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
 [^33]: Introduit par l’annexe ch. 4 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
 [^34]: Introduit par l’annexe ch. 4 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
 [^35]: Introduit par l’annexe ch. 4 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
 [^36]: Introduit par l’annexe ch. 4 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
 [^37]: Introduit par l’annexe ch. 4 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^38]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^39]: ACF du 8 mars 2002
-[^40]: [RS 2 866; RO 1956 861, 1962 465, 1988 1776 annexe ch. I let. f, 1992 288 annexe ch. 9, 1995 1784 5050 annexe ch. 3]
-[^41]: Les mod. peuvent être consultées au RO 2002 1456.
+[^38]: Introduit par l’annexe ch. 4 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^39]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^40]: ACF du 8 mars 2002
+[^41]: [RS 2 866; RO 1956 861, 1962 465, 1988 1776 annexe ch. I let. f, 1992 288 annexe ch. 9, 1995 1784 5050 annexe ch. 3]
+[^42]: Les mod. peuvent être consultées au RO 2002 1456.
