@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "631.1"
 title: "Steuergesetz"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211903/de"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/230936/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23108"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ wenn ihr das Bundesrecht hier einen besonderen gesetzlichen Wohnsitz zuweist.
 Steuergesetz für weibliche und männliche Personen, ausser wenn sich aus der
 Natur der Sache ergibt, dass ein Begriff ausschliesslich auf Angehörige eines
 bestimmten Geschlechts ausgelegt werden kann.
-1. 1. 22 - 115
+1. 7. 23 - 121
 
 1
 
@@ -132,7 +132,7 @@ in diesem Gesetz derjenigen von Ehegatten. Dies gilt auch bezüglich
 der Unterhaltsbeiträge während des Bestehens der eingetragenen Partnerschaft sowie bezüglich der Unterhaltsbeiträge und der vermögensrechtlichen Auseinandersetzung bei Getrenntleben und Auflösung einer
 eingetragenen Partnerschaft.43
 
-1. 1. 22 - 115
+1. 7. 23 - 121
 
 3
 
@@ -220,7 +220,7 @@ Betrag des auf sie entfallenden Anteils an der Gesamtsteuer,
 b. die in der Schweiz wohnenden Teilhaber an einer einfachen Gesellschaft, Kollektiv- oder Kommanditgesellschaft bis zum Betrag
 ihrer Gesellschaftsanteile für die Steuern der im Ausland wohnenden Teilhaber,
 
-1. 1. 22 - 115
+1. 7. 23 - 121
 
 5
 
@@ -312,7 +312,7 @@ gen sind im Zeitpunkt ihres Zuflusses steuerbar.
 
 Mitarbeiterbeteiligungen
 
-1. 1. 22 - 115
+1. 7. 23 - 121
 
 7
 
@@ -403,7 +403,7 @@ die Auszahlung der Versicherungsleistung ab dem vollendeten
 b. Einkünfte aus der Veräusserung oder Rückzahlung von Obligationen mit überwiegender Einmalverzinsung (globalverzinsliche
 Obligationen, Diskont-Obligationen), die dem Inhaber anfallen,
 
-1. 1. 22 - 115
+1. 7. 23 - 121
 
 9
 
@@ -477,7 +477,7 @@ verkauft werden; ausgeschüttete Substanz wird beim Verkäufer
 gegebenenfalls im Verfahren nach den §§ 160 Abs. 1, 161 und 162
 nachträglich besteuert,
 
-1. 1. 22 - 115
+1. 7. 23 - 121
 
 11
 
@@ -570,7 +570,7 @@ die Unterstützungen aus öffentlichen oder privaten Mitteln,
 die Leistungen in Erfüllung familienrechtlicher Verpflichtungen,
 ausgenommen die Unterhaltsbeiträge gemäss § 23 lit. f,
 
-1. 1. 22 - 115
+1. 7. 23 - 121
 
 13
 
@@ -658,7 +658,7 @@ statt, kann im Umfang der stillen Reserven eine Rückstellung gebildet
 werden. Diese Rückstellung ist innert angemessener Frist zur Abschreibung auf dem Ersatzobjekt zu verwenden oder zugunsten der
 Erfolgsrechnung aufzulösen.
 
-1. 1. 22 - 115
+1. 7. 23 - 121
 
 15
 
@@ -745,7 +745,7 @@ Parteien, die
 sind,
 a.77
 
-1. 1. 22 - 115
+1. 7. 23 - 121
 
 17
 
@@ -829,7 +829,7 @@ als Unterstützungsabzug:
 für erwerbsunfähige oder beschränkt erwerbsfähige Personen, an deren Unterhalt der Steuerpflichtige mindestens in der Höhe des Abzugs
 beiträgt,
 
-1. 1. 22 - 115
+1. 7. 23 - 121
 
 je Fr. 2700
 
@@ -939,7 +939,7 @@ kantonalen Steueramt die einkassierten Steuerzahlungen. Die AHVAusgleichskasse e
 3 Der Regierungsrat regelt die Verteilung der Steuerbeträge auf
 Kanton und Gemeinden.
 
-1. 1. 22 - 115
+1. 7. 23 - 121
 
 21
 
@@ -1020,7 +1020,7 @@ a.
 § 43. 1 Die ergänzende Vermögenssteuer wird entsprechend der 3. SteuerBesitzesdauer, jedoch höchstens für 20 Jahre, erhoben. Ist die Veran- berechnung
 lagung aufgeschoben worden, gilt § 219 Abs. 2–5 sinngemäss.
 
-1. 1. 22 - 115
+1. 7. 23 - 121
 
 23
 
@@ -1128,7 +1128,7 @@ fliessende Einkünfte nach dem auf zwölf Monate berechneten Einkommen; nicht re
 § 50. 1 Das steuerbare Einkommen bemisst sich nach den Ein- II. Bemessungsperiode
 künften in der Steuerperiode.
 
-1. 1. 22 - 115
+1. 7. 23 - 121
 
 25
 
@@ -1218,7 +1218,7 @@ b.98 im Kanton gelegene Grundstücke vermitteln.
 schränkt; sie erstreckt sich aber nicht auf Geschäftsbetriebe, Betriebs- Steuerpflicht
 stätten und Grundstücke ausserhalb des Kantons.
 
-1. 1. 22 - 115
+1. 7. 23 - 121
 
 27
 
@@ -1306,7 +1306,7 @@ f.
 die inländischen Sozialversicherungs- und Ausgleichskassen, insbesondere Arbeitslosen-, Krankenversicherungs-, Alters-, Invaliden- und Hinterlassenenversicherungskassen, mit Ausnahme
 der konzessionierten Versicherungsgesellschaften,
 
-1. 1. 22 - 115
+1. 7. 23 - 121
 
 29
 
@@ -1391,7 +1391,7 @@ tober 197328 in seiner revidierten Fassung vom 29. November 2000
 mit Benennung Schweiz,
 b. Patente nach dem Patentgesetz vom 25. Juni 195414,
 c. ausländische Patente, die den Patenten nach lit. a oder b entsprechen.
-1. 1. 22 - 115
+1. 7. 23 - 121
 
 31
 
@@ -1472,7 +1472,7 @@ einen inländischen Geschäftsbetrieb oder in eine inländische Betriebsstätte,
 des Sitzes oder der tatsächlichen Verwaltung in die Schweiz.
 3 Die aufgedeckten stillen Reserven sind jährlich zum Satz abzuschreiben, der für Abschreibungen auf den betreffenden Vermögenswerten steuerlich angewendet wird.
 
-1. 1. 22 - 115
+1. 7. 23 - 121
 
 33
 
@@ -1553,7 +1553,7 @@ Beteiligungen nach §§ 72 und 72 a oder Ausschüttungen stammen.
 4 Der kalkulatorische Zinssatz auf dem Sicherheitseigenkapital richtet sich nach der Rendite von zehnjährigen Bundesobligationen. Soweit
 dieses anteilmässig auf Forderungen aller Art gegenüber Nahestehenden entfällt, kann ein dem Drittvergleich entsprechender Zinssatz geltend gemacht werden; Abs. 3 lit. e bleibt vorbehalten.
 
-1. 1. 22 - 115
+1. 7. 23 - 121
 
 35
 
@@ -1637,7 +1637,7 @@ ein Buchverlust auf der Beteiligung, so kann dieser steuerlich nicht
 abgezogen werden; ein allfälliger Buchgewinn auf der Beteiligung wird
 besteuert.
 
-1. 1. 22 - 115
+1. 7. 23 - 121
 
 37
 
@@ -1734,7 +1734,7 @@ anderen Gesellschaft begründete. Fällt die Beteiligungsquote infolge
 Teilveräusserung unter 10 Prozent, kann die Ermässigung für jeden
 folgenden Veräusserungsgewinn nur beansprucht werden, wenn die
 Beteiligung am Ende der Steuerperiode vor dem Verkauf einen Verkehrswert von mindestens 1 Million Franken hatte.77
-1. 1. 22 - 115
+1. 7. 23 - 121
 
 39
 
@@ -1830,7 +1830,7 @@ den für jede Steuerperiode festgesetzt und erhoben.
 ein Geschäftsabschluss mit Bilanz und Erfolgsrechnung erstellt werden. Ausserdem ist ein Geschäftsabschluss erforderlich bei Verlegung
 des Sitzes, der Verwaltung, eines Geschäftsbetriebs oder einer Betriebsstätte ins Ausland sowie bei Abschluss der Liquidation.
 
-1. 1. 22 - 115
+1. 7. 23 - 121
 
 41
 
@@ -1931,7 +1931,7 @@ den Steuerabzug auszustellen,
 c. die Steuern periodisch dem kantonalen Steueramt abzuliefern, mit
 ihm darüber abzurechnen und ihm zur Kontrolle der Steuererhebung Einblick in alle Unterlagen zu gewähren.
 
-1. 1. 22 - 115
+1. 7. 23 - 121
 
 43
 
@@ -2020,7 +2020,7 @@ licher Verwaltung im Kanton sind für die ihnen ausgerichteten Tantiemen, Sitzun
 und ähnlichen Vergütungen steuerpflichtig. Dies gilt auch, wenn diese
 Vergütungen einem Dritten zufliessen.101
 
-1. 1. 22 - 115
+1. 7. 23 - 121
 
 45
 
@@ -2128,7 +2128,7 @@ a.
 zu zwei Fünfteln an den Kanton und zu drei Fünfteln an die politische der Steuer
 Gemeinde.
 
-1. 1. 22 - 115
+1. 7. 23 - 121
 
 47
 
@@ -2215,7 +2215,7 @@ a. die Steuerpflichtigen, für welche die Gemeinde als Einschätzungs- 1. Kommun
 gemeinde zuständig ist;
 Steuerregister
 
-1. 1. 22 - 115
+1. 7. 23 - 121
 
 49
 
@@ -2290,22 +2290,28 @@ nach Zustellung Beschwerde beim Regierungsrat erhoben werden.
 B. Steuerrekursgericht58
 § 112.58 Der Kantonsrat bestimmt den Sitz des Steuerrekurs- I. Sitz
 gerichts (StRG).
-§ 113.58 1 Der Kantonsrat legt nach Anhörung des Verwaltungs- II. Zusammengerichts die Zahl der Mitglieder und deren Beschäftigungsgrad sowie setzung und
+§ 113.107 1 Der Kantonsrat legt nach Anhörung des Verwaltungs- II. Zusammengerichts die Zahl der Mitglieder und deren Beschäftigungsgrad sowie setzung und
 Wahl
 die Zahl der Ersatzmitglieder fest.
-2 Er wählt den Präsidenten, die weiteren Mitglieder und die Ersatzmitglieder. Für einen Drittel der Ersatzmitglieder steht dem Steuerrekursgericht ein Vorschlagsrecht zu.
+2 Er wählt die Mitglieder und die Ersatzmitglieder. Für einen Drittel
+der Ersatzmitglieder steht dem Steuerrekursgericht ein Vorschlagsrecht
+zu.
 3 Als Mitglied oder Ersatzmitglied ist wählbar, wer im Kanton
 Zürich stimmberechtigt ist.
-4 Das Steuerrekursgericht kann den Beschäftigungsgrad einzelner
-Mitglieder des Steuerrekursgerichts mit deren Einverständnis im Rahmen der gesamten Stellenprozente verändern. Mit dem Ausscheiden
-eines betroffenen Mitglieds oder mit dem Ablauf der Amtsdauer erlischt die Veränderung.105
-1. 1. 22 - 115
+4 Das Steuerrekursgericht wählt bei Beginn und auf Mitte einer
+Amtsperiode aus seinen Mitgliedern das Präsidium und das Vizepräsidium.
+
+1. 7. 23 - 121
 
 51
 
 631.1
 
 Steuergesetz (StG)
+
+5 Das Steuerrekursgericht kann den Beschäftigungsgrad einzelner
+Mitglieder des Steuerrekursgerichts mit deren Einverständnis im Rahmen der gesamten Stellenprozente verändern. Mit dem Ausscheiden
+eines betroffenen Mitglieds oder mit dem Ablauf der Amtsdauer erlischt die Veränderung.105
 
 III. Unvereinbarkeit; Offenlegung von
 Interessenbindungen
@@ -2348,23 +2354,18 @@ und administratives Personal
 Steuerrekursgerichts die Zahl der Stellen des juristischen und administrativen Personals.
 2 Das Steuerrekursgericht stellt das Personal an.
 
-VIII. Verordnungen
-
-§ 118.58 Das Verwaltungsgericht regelt nach Anhörung des Steuerrekursgerichts durch Verordnung
-a. die Organisation und den Geschäftsgang,
-b. die Gebühren, Kosten und Entschädigungen.
-
-IX. Geschäftsordnung
-
-§ 118 a.57 1 Das Steuerrekursgericht erlässt eine Geschäftsordnung.
-2 Die Geschäftsordnung bedarf der Genehmigung durch das Verwaltungsgericht.
-
 52
 
 Steuergesetz (StG)
 
 631.1
 
+§ 118.58 Das Verwaltungsgericht regelt nach Anhörung des Steuer- VIII. Verordnungen
+rekursgerichts durch Verordnung
+a. die Organisation und den Geschäftsgang,
+b. die Gebühren, Kosten und Entschädigungen.
+§ 118 a.57 1 Das Steuerrekursgericht erlässt eine Geschäftsordnung. IX. Geschäfts2 Die Geschäftsordnung bedarf der Genehmigung durch das Ver- ordnung
+waltungsgericht.
 C. Allgemeine Verfahrensgrundsätze
 § 119.54 1 Wer beim Vollzug dieses Gesetzes in einer Sache zu ent- I. Amtspflichten
 scheiden oder an einer Verfügung oder Entscheidung in massgeblicher 1. Ausstand
@@ -2391,12 +2392,7 @@ Behörden Stillschweigen bewahren und Dritten den Einblick in amtliche Akten ver
 2 Eine Auskunft, einschliesslich der Öffnung von Akten, ist zulässig, wenn hiefür eine ausdrückliche gesetzliche Grundlage im Recht
 des Bundes oder des Kantons gegeben ist. Fehlt eine solche Grundlage, ist eine Auskunft nur zulässig, soweit sie im öffentlichen Interesse
 geboten ist. Über entsprechende Begehren entscheidet die Finanzdirektion.
-§ 121. 1 Verwaltungsbehörden, Strafuntersuchungsbehörden und 3. AuskunftsGerichte haben ungeachtet einer allfälligen Geheimhaltungspflicht pflichten von
-den Steuerbehörden auf Verlangen aus ihren Akten Auskunft zu ertei- Verwaltungsbehörden und
-len; sie haben von sich aus den Steuerbehörden Mitteilung zu machen, Gerichten
-wenn nach Wahrnehmungen in ihrer amtlichen Tätigkeit die Wahrscheinlichkeit einer unvollständigen Versteuerung besteht.
-
-1. 1. 22 - 115
+1. 7. 23 - 121
 
 53
 
@@ -2404,6 +2400,14 @@ wenn nach Wahrnehmungen in ihrer amtlichen Tätigkeit die Wahrscheinlichkeit ein
 
 Steuergesetz (StG)
 
+3. Auskunftspflichten von
+Verwaltungsbehörden und
+Gerichten
+
+§ 121. 1 Verwaltungsbehörden, Strafuntersuchungsbehörden und
+Gerichte haben ungeachtet einer allfälligen Geheimhaltungspflicht
+den Steuerbehörden auf Verlangen aus ihren Akten Auskunft zu erteilen; sie haben von sich aus den Steuerbehörden Mitteilung zu machen,
+wenn nach Wahrnehmungen in ihrer amtlichen Tätigkeit die Wahrscheinlichkeit einer unvollständigen Versteuerung besteht.
 2 Diese Bestimmungen finden keine Anwendung auf die Notare in
 ihrer Tätigkeit als Urkundspersonen, die Behörden und das Personal
 der Kantonalbank sowie der Sparkassen und Banken von Gemeinden
@@ -2436,21 +2440,18 @@ an die Ehegatten gemeinsam gerichtet. Zustellungen an Ehegatten, die
 in gerichtlich oder tatsächlich getrennter Ehe leben, erfolgen an jeden
 Ehegatten gesondert.
 
-III. Verfahrensrechte
-des Steuerpflichtigen
-1. Akteneinsicht
-
-§ 124. 1 Steuerpflichtige sind berechtigt, in die von ihnen eingereichten oder von ihnen unterzeichneten Akten Einsicht zu nehmen.
-Gemeinsam einzuschätzenden Ehegatten steht ein gegenseitiges
-Akteneinsichtsrecht zu.
-
 54
 
 Steuergesetz (StG)
 
 631.1
 
-2 Die übrigen Akten stehen dem Steuerpflichtigen zur Einsicht
+§ 124. 1 Steuerpflichtige sind berechtigt, in die von ihnen einge- III. Verfahrensreichten oder von ihnen unterzeichneten Akten Einsicht zu nehmen. rechte
+SteuerGemeinsam einzuschätzenden Ehegatten steht ein gegenseitiges des
+pflichtigen
+Akteneinsichtsrecht zu.
+1. Akten2 Die übrigen Akten stehen dem Steuerpflichtigen zur Einsicht
+einsicht
 offen, sofern die Ermittlung des Sachverhalts abgeschlossen ist und
 soweit nicht öffentliche oder private Interessen entgegenstehen.
 3 Wird einem Steuerpflichtigen die Einsichtnahme in ein Aktenstück verweigert, darf darauf zum Nachteil des Steuerpflichtigen nur
@@ -2458,7 +2459,6 @@ abgestellt werden, wenn ihm die Behörde von dem für die Sache
 wesentlichen Inhalt mündlich oder schriftlich Kenntnis und ausserdem
 Gelegenheit gegeben hat, sich zu äussern und Gegenbeweismittel zu
 bezeichnen.
-
 § 125. Die vom Steuerpflichtigen angebotenen Beweise werden 2. Beweisabgenommen, soweit sie geeignet sind, die für die Einschätzung erheb- abnahme
 lichen Tatsachen festzustellen.
 § 126. 1 Entscheide werden den Beteiligten mit Begründung 3. Mitteilung
@@ -2481,11 +2481,8 @@ ist auch die Zustellung an den Steuerpflichtigen gültig.
 3 Mitteilungen der Gemeinden, wie Steuererklärung, provisorische
 und Schlussrechnung, können dem Steuerpflichtigen direkt zugestellt
 werden, auch wenn er einen Vertreter bestimmt hat.
-§ 128.101 1 Die Steuerbehörden können von einem Steuerpflichti- 5. Notwendige
-gen mit Wohnsitz oder Sitz im Ausland verlangen, dass er einen Ver- Vertretung
-treter oder einen Zustellungsbevollmächtigten in der Schweiz bezeichnet.
 
-1. 1. 22 - 115
+1. 7. 23 - 121
 
 55
 
@@ -2493,6 +2490,10 @@ treter oder einen Zustellungsbevollmächtigten in der Schweiz bezeichnet.
 
 Steuergesetz (StG)
 
+5. Notwendige
+Vertretung
+
+§ 128.101 1 Die Steuerbehörden können von einem Steuerpflichtigen mit Wohnsitz oder Sitz im Ausland verlangen, dass er einen Vertreter oder einen Zustellungsbevollmächtigten in der Schweiz bezeichnet.
 2 Kommt der Steuerpflichtige dieser Aufforderung nicht nach oder
 ist eine direkte Zustellung aus anderen Gründen nicht möglich, gilt die
 Publikation im Amtsblatt oder die Aktenablage als Zustellung.
@@ -2533,30 +2534,26 @@ Einschätzung rechtskräftig geworden ist.
 3 Die Verjährung tritt in jedem Fall zehn Jahre nach Ablauf des
 Jahres ein, in dem die Steuern rechtskräftig festgesetzt worden sind.
 
-D. Einschätzung im ordentlichen Verfahren
-I. Verfahrenspflichten
-1. Aufgaben der
-Steuerbehörden
-
-§ 132. 1 Die Steuerbehörden stellen zusammen mit dem Steuerpflichtigen die für eine vollständige und richtige Besteuerung massgebenden tatsächlichen und rechtlichen Verhältnisse fest.
-
 56
 
 Steuergesetz (StG)
 
 631.1
 
+D. Einschätzung im ordentlichen Verfahren
+§ 132. 1 Die Steuerbehörden stellen zusammen mit dem Steuer- I. Verfahrenspflichtigen die für eine vollständige und richtige Besteuerung mass- pflichten
+1. Aufgaben der
+gebenden tatsächlichen und rechtlichen Verhältnisse fest.
+Steuerbehörden
 2 Sie können insbesondere Sachverständige beiziehen, Augenscheine
 durchführen, Geschäftsbücher und Belege an Ort und Stelle einsehen
 und, mit deren Einverständnis, Zeugen einvernehmen. Die sich daraus
 ergebenden Kosten können ganz oder teilweise dem Steuerpflichtigen
 oder jeder andern zur Auskunft verpflichteten Person auferlegt werden, die diese Kosten durch eine schuldhafte Verletzung von Verfahrenspflichten notwendig gemacht haben.
-
 § 133. 1 Die Steuerpflichtigen werden vom Gemeindesteueramt 2. Pflichten
-durch öffentliche Bekanntgabe oder Zustellung des amtlichen Formu- des Steuerlars aufgefordert, die Steuererklärung einzureichen. Steuerpflichtige, pflichtigen
-Steuerdie kein Formular erhalten, müssen es bei der zuständigen Behörde a.
+durch öffentliche Bekanntgabe oder Zustellung des amtlichen Formulars des Steueraufgefordert, die Steuererklärung einzureichen. Steuerpflichtige, die kein pflichtigen
+SteuerFormular erhalten, müssen es bei der zuständigen Behörde verlangen. a.
 erklärung
-verlangen.
 2 Der Steuerpflichtige muss das amtliche Formular für die Steuererklärung wahrheitsgemäss und vollständig ausfüllen, persönlich unterzeichnen und samt den vorgeschriebenen Beilagen fristgemäss der
 zuständigen Behörde einreichen. Vorbehalten bleiben abweichende
 Vorschriften zur elektronischen Einreichung gemäss § 109 c Abs. 3.62
@@ -2574,11 +2571,7 @@ sind.
 a. die unterzeichneten Jahresrechnungen (Bilanzen, Erfolgsrechnungen) der Steuerperiode oder
 b. bei vereinfachter Buchführung nach Art. 957 Abs. 2 OR11: Aufstellungen über Einnahmen und Ausgaben, über Vermögenslage sowie
 über Privatentnahmen und -einlagen der Steuerperiode.
-§ 135. 1 Der Steuerpflichtige muss alles tun, um eine vollständige c. Weitere
-Mitwirkungsund richtige Einschätzung zu ermöglichen.
-pflichten
-
-1. 1. 22 - 115
+1. 7. 23 - 121
 
 57
 
@@ -2586,6 +2579,11 @@ pflichten
 
 Steuergesetz (StG)
 
+c. Weitere
+Mitwirkungspflichten
+
+§ 135. 1 Der Steuerpflichtige muss alles tun, um eine vollständige
+und richtige Einschätzung zu ermöglichen.
 2 Er muss auf Verlangen der Steuerbehörde insbesondere mündlich
 oder schriftlich Auskunft erteilen und Geschäftsbücher, Belege und
 weitere Bescheinigungen sowie Urkunden über den Geschäftsverkehr
@@ -2658,7 +2656,7 @@ kantonalen Steueramt mündlich zu vertreten.
 nach den Umständen anzunehmen ist, dass die Einschätzung unrichtig
 war, oder wenn die Gemeinde Anträge gestellt hat.
 
-1. 1. 22 - 115
+1. 7. 23 - 121
 
 59
 
@@ -2744,7 +2742,7 @@ sichtlich als unzulässig erweist, den Rekursgegnern zur Beantwortung
 zuzustellen. Dem Rekurrenten wird auf Verlangen ein Doppel der
 Rekursantwort zugestellt.
 
-1. 1. 22 - 115
+1. 7. 23 - 121
 
 61
 
@@ -2831,7 +2829,7 @@ Amtes wegen zugunsten des Steuerpflichtigen revidiert werden,
 1. Gründe
 a. wenn erhebliche Tatsachen oder entscheidende Beweismittel entdeckt werden,
 
-1. 1. 22 - 115
+1. 7. 23 - 121
 
 63
 
@@ -2918,7 +2916,7 @@ bemühen.
 2 Die Nachsteuer wird für die letzten drei vor dem Todesjahr abgelaufenen Steuerperioden nach den Vorschriften über die ordentliche
 Veranlagung berechnet und samt Zins nachgefordert.
 
-1. 1. 22 - 115
+1. 7. 23 - 121
 
 65
 
@@ -3002,7 +3000,7 @@ Steueramt einzureichen.
 § 171. 1 Bei Abweisung eines Gesuchs um Steuerbefreiung kön- II. Verfahren
 nen Kosten auferlegt werden.
 
-1. 1. 22 - 115
+1. 7. 23 - 121
 
 67
 
@@ -3095,7 +3093,7 @@ b. oder je zur Hälfte mit provisorischen Rechnungen oder mit Schlussrechnungen 
 3 Im Übrigen bleibt vorbehalten, dass die Ehegatten von sich aus
 dem zuständigen Steueramt eine anderweitige Vereinbarung bekanntgegeben haben.
 
-1. 1. 22 - 115
+1. 7. 23 - 121
 
 69
 
@@ -3186,7 +3184,7 @@ kommt die Steuerhoheit für die laufende Steuerperiode der Zuzugs- des
 oder Sitzes
 gemeinde zu.
 
-1. 1. 22 - 115
+1. 7. 23 - 121
 
 71
 
@@ -3297,7 +3295,7 @@ gemeinden
 Personen, welche den einzelnen Kirchgemeinden angehören.
 3 Besteht zwischen Kirchgemeinden ein Zweckverband zur Vereinheitlichung des Steuerfusses, erfolgt die Ausscheidung nach dem gleichen Grundsatz im Gebiet des Zweckverbandes.
 
-1. 1. 22 - 115
+1. 7. 23 - 121
 
 73
 
@@ -3393,7 +3391,7 @@ wenn diese die unbeschränkte Bewirtschaftung oder den Veräusserungswert des Gr
 3 Die Grundstückgewinnsteuer wird aufgeschoben bei:
 a. Eigentumswechsel durch Erbgang (Erbfolge, Erbteilung, Vermächtnis), Erbvorbezug oder Schenkung,
 
-1. 1. 22 - 115
+1. 7. 23 - 121
 
 75
 
@@ -3464,7 +3462,7 @@ weiteren Leistungen des Erwerbers.
 zwanzig Jahren in Anrechnung bringen.
 3 Hat der Steuerpflichtige das Grundstück im Zwangsverwertungsverfahren erworben und ist er dabei als Pfandgläubiger oder Pfandbürge zu Verlust gekommen, darf er als Erwerbspreis den Verkehrswert im Zeitpunkt des Erwerbs in Anrechnung bringen.
 
-1. 1. 22 - 115
+1. 7. 23 - 121
 
 77
 
@@ -3574,7 +3572,7 @@ vollen 18 Jahren um
 vollen 19 Jahren um
 vollen 20 Jahren und mehr um
 
-1. 1. 22 - 115
+1. 7. 23 - 121
 
 5%
 8%
@@ -3679,7 +3677,7 @@ b. zu einer solchen Handlung anstiftet oder dazu Hilfe leistet.
 Wiederholungsfall bis zu Fr. 50 000.
 3 Der Versuch einer Verheimlichung oder Beiseiteschaffung von
 Nachlasswerten ist strafbar.
-1. 1. 22 - 115
+1. 7. 23 - 121
 
 81
 
@@ -3765,7 +3763,7 @@ b. des Kalenderjahres, in dem eine unrechtmässige Rückerstattung
 oder ein ungerechtfertigter Erlass erwirkt wurde oder Nachlasswerte im Inventarverfahren verheimlicht oder beiseite geschafft
 wurden.
 
-1. 1. 22 - 115
+1. 7. 23 - 121
 
 83
 
@@ -3859,7 +3857,7 @@ eine Begründung enthalten.
 3 Im Bereich der Grundsteuern steht das Recht, Einsprache zu
 erheben, dem Angeschuldigten zu; die Einsprache ist beim Gemeindesteueramt einzureichen.
 
-1. 1. 22 - 115
+1. 7. 23 - 121
 
 85
 
@@ -3953,7 +3951,7 @@ betreffenden Gemeinde zu.
 3 Die Bestimmungen über den Steuerbezug und den Steuererlass
 für die Staatssteuern gelten sinngemäss.54
 
-1. 1. 22 - 115
+1. 7. 23 - 121
 
 87
 
@@ -4050,7 +4048,7 @@ oder fällig werden und auf einem Vorsorgeverhältnis beruhen, das am der berufl
 Betrags besteuert, wenn sie teilweise, mindestens aber zu 20 Prozent
 aus eigenen Mitteln erworben worden sind.
 
-1. 1. 22 - 115
+1. 7. 23 - 121
 
 89
 
@@ -4147,7 +4145,7 @@ wie Kapital- und Aufwertungsgewinne, die Auflösung von Rückstellungen und die 
 3 Für den Satz der Jahressteuer ist auf die Gesamtrendite abzustellen, die sich nach dem alten Steuergesetz in der Ende 1998 massgeblichen Fassung ergibt.
 4 Im Übrigen gelten jedoch die §§ 71, 76 und 82.
 
-1. 1. 22 - 115
+1. 7. 23 - 121
 
 91
 
@@ -4239,7 +4237,7 @@ kommissionen
 2 Der Lohn und die übrigen Anstellungsbedingungen richten sich
 nach bisherigem Recht.
 
-1. 1. 22 - 115
+1. 7. 23 - 121
 
 93
 
@@ -4312,7 +4310,7 @@ Aufteilung der gesamten Unterstützungsleistung auf die besonders betroffenen Ge
 6 Der Kanton überweist die Unterstützungsleistung den besonders
 betroffenen Gemeinden per Ende November des betreffenden Jahres.
 
-1. 1. 22 - 115
+1. 7. 23 - 121
 
 95
 
@@ -4328,6 +4326,11 @@ Franken.
 2 Davon erhalten die Evangelisch-reformierte Landeskirche des Kantons Zürich und die Römisch-katholische Körperschaft des Kantons
 Zürich je Fr. 2 494 000 sowie die Christkatholische Kirchgemeinde
 Zürich Fr. 12 000.
+
+Übergangsbestimmungen zur Änderung vom 17. April 2023
+(OS 78, 218)
+Das aktuelle Präsidium und Vizepräsidium des Steuerrekursgerichts
+bleibt im Amt, bis die notwendigen Verordnungsänderungen vorgenommen und das neue Präsidium und Vizepräsidium gewählt worden ist.
 
 1
 
@@ -4349,16 +4352,6 @@ LS 101.
 16 SR 281.1.
 17 SR 420.1.
 18 SR 642.11.
-19 SR 642.14.
-20 SR 642.21.
-21 SR 812.21.
-22 SR 822.41.
-23 SR 831.40.
-24 SR 832.20.
-25 SR 910.1.
-26 SR 935.51.
-27 SR 951.31.
-28 SR 0.232.142.2.
 2
 
 96
@@ -4367,9 +4360,19 @@ Steuergesetz (StG)
 
 631.1
 
-29
+19
 
-Eingefügt durch G vom 11. September 2000 (OS 56, 415). In Kraft seit 1. Januar 2001.
+SR 642.14.
+SR 642.21.
+21 SR 812.21.
+22 SR 822.41.
+23 SR 831.40.
+24 SR 832.20.
+25 SR 910.1.
+26 SR 935.51.
+27 SR 951.31.
+28 SR 0.232.142.2.
+29 Eingefügt durch G vom 11. September 2000 (OS 56, 415). In Kraft seit 1. Januar 2001.
 30 Fassung gemäss G vom 11. September 2000 (OS 56, 415). In Kraft seit 1. Januar 2001.
 31 Eingefügt durch G vom 8. Januar 2001 (OS 56, 517). In Kraft seit 1. Januar
 2003 (OS 57, 276).
@@ -4399,7 +4402,18 @@ seit 1. Juli 2006.
 seit 1. Januar 2008.
 44 Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In Kraft
 seit 1. Januar 2008.
-45 Eingefügt durch G über die anerkannten jüdischen Gemeinden vom 9. Juli
+20
+
+1. 7. 23 - 121
+
+97
+
+631.1
+45
+
+Steuergesetz (StG)
+
+Eingefügt durch G über die anerkannten jüdischen Gemeinden vom 9. Juli
 2007 (OS 62, 476; ABl 2006, 634). In Kraft seit 1. Januar 2008.
 46 Fassung gemäss G über die anerkannten jüdischen Gemeinden vom 9. Juli
 2007 (OS 62, 476; ABl 2006, 634). In Kraft seit 1. Januar 2008.
@@ -4409,17 +4423,7 @@ seit 1. Januar 2008.
 seit 1. Januar 2008.
 49 Fassung gemäss G vom 5. November 2007 (OS 63, 65; ABl 2007, 14). In Kraft
 seit 1. Januar 2008.
-
-1. 1. 22 - 115
-
-97
-
-631.1
-50
-
-Steuergesetz (StG)
-
-Aufgehoben durch G vom 5. November 2007 (OS 63, 65; ABl 2007, 14). In
+50 Aufgehoben durch G vom 5. November 2007 (OS 63, 65; ABl 2007, 14). In
 Kraft seit 1. Januar 2008.
 51 Fassung gemäss G über die Information und den Datenschutz vom 12. Februar 2007 (OS 62, 121; ABl 2005, 1283). In Kraft seit 1. Oktober 2008 (OS 63,
 317).
@@ -4447,7 +4451,16 @@ ABl 2011, 1912). In Kraft seit 1. Januar 2012.
 1. Januar 2012.
 63 Fassung gemäss Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht
 vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
-64 Eingefügt durch G vom 17. September 2012 (OS 68, 42; ABl 2012, 327). In
+
+98
+
+Steuergesetz (StG)
+
+631.1
+
+64
+
+Eingefügt durch G vom 17. September 2012 (OS 68, 42; ABl 2012, 327). In
 Kraft seit 1. Januar 2013.
 65 Fassung gemäss G vom 17. September 2012 (OS 68, 42; ABl 2012, 327). In
 Kraft seit 1. Januar 2013.
@@ -4457,16 +4470,7 @@ Kraft seit 1. Januar 2013.
 Kraft seit 1. Januar 2013.
 68 Aufgehoben durch G vom 17. September 2012 (OS 68, 46; ABl 2011, 3254).
 In Kraft seit 1. Januar 2013.
-
-98
-
-Steuergesetz (StG)
-
-631.1
-
-69
-
-Eingefügt durch G vom 17. September 2012 (OS 68, 48; ABl 2011, 3263). In
+69 Eingefügt durch G vom 17. September 2012 (OS 68, 48; ABl 2011, 3263). In
 Kraft seit 1. Januar 2013.
 70 Fassung gemäss G vom 17. September 2012 (OS 68, 48; ABl 2011, 3263). In
 Kraft seit 1. Januar 2013.
@@ -4500,7 +4504,17 @@ In Kraft seit 1. Januar 2016.
 Kraft seit 1. Januar 2017.
 85 Fassung gemäss G vom 4. April 2016 (OS 71, 443; ABl 2015-05-15). In Kraft
 seit 1. Januar 2017.
-86 Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 201304-19). In Kraft seit 1. Januar 2018.
+
+1. 7. 23 - 121
+
+99
+
+631.1
+86
+
+Steuergesetz (StG)
+
+Fassung gemäss Gemeindegesetz vom 20. April 2015 (OS 72, 183; ABl 201304-19). In Kraft seit 1. Januar 2018.
 87 Eingefügt durch G vom 12. Dezember 2016 (OS 72, 421; ABl 2017-04-21). In
 Kraft seit 1. Januar 2018.
 88 Fassung gemäss G vom 12. Dezember 2016 (OS 72, 421; ABl 2017-04-21). In
@@ -4509,17 +4523,7 @@ Kraft seit 1. Januar 2018.
 seit 1. Januar 2018.
 90 Eingefügt durch G vom 23. Oktober 2017 (OS 73, 583; ABl 2015-01-09). In
 Kraft seit 1. Januar 2019.
-
-1. 1. 22 - 115
-
-99
-
-631.1
-91
-
-Steuergesetz (StG)
-
-Aufgehoben durch G vom 23. Oktober 2017 (OS 73, 583; ABl 2015-01-09). In
+91 Aufgehoben durch G vom 23. Oktober 2017 (OS 73, 583; ABl 2015-01-09). In
 Kraft seit 1. Januar 2019.
 92 Eingefügt durch G vom 1. April 2019 (OS 74, 535; ABl 2018-09-28). In Kraft seit
 1. Januar 2020.
@@ -4551,5 +4555,7 @@ ABl 2018-02-16). In Kraft seit 1. Januar 2021.
 Kraft seit 1. Juli 2021.
 106 Fassung gemäss G vom 14. Dezember 2020 (OS 76, 189; ABl 2020-05-15). In
 Kraft seit 1. Januar 2022.
+107 Fassung gemäss G vom 17. April 2023 (OS 78, 218; ABl 2023-02-24). In Kraft
+seit 1. Juli 2023.
 
 100
