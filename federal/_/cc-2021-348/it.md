@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/348"
 title: "Ordinanza del 4 giugno 2021 sulle prescrizioni di sicurezza per gli impianti di trasporto in condotta (Ordinanza sulla sicurezza degli impianti di trasporto in condotta, OSITC)"
 short: "OSITC"
 lang: "it"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/348/20210701/it/xml/fedlex-data-admin-ch-eli-cc-2021-348-20210701-it-xml-3.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/348/20230701/it/xml/fedlex-data-admin-ch-eli-cc-2021-348-20230701-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sulle prescrizioni di sicurezza per gli impianti <br>di trasporto i
 
 (Ordinanza sulla sicurezza degli impianti di trasporto in condotta, OSITC)
 
-del 4 giugno 2021 (Stato 1° luglio 2021)
+del 4 giugno 2021 (Stato 1° luglio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -596,7 +596,7 @@ Sono considerate regole della tecnica in particolare:
 
 - 1.
   per gli oleodotti e i gasdotti con pressione d’esercizio massima ammessa superiore a 5 bar:
-  - 1.1 la direttiva dell’IFO sulla pianificazione, la costruzione e l’esercizio di impianti di trasporto in condotta con pressioni superiori a 5 bar, revisione 2.1 del settembre 2009[^10];
+  - 1.1 la direttiva dell’IFO sulla pianificazione, la costruzione e l’esercizio di impianti di trasporto in condotta con pressioni superiori a 5 bar, revisione 3.0 del 1° ottobre 2022[^10];
 - 2.
   per tutte le condotte in acciaio per olio e gas:
   - 2.1 la direttiva n. 507 dell’ESTI[^11], «Misure di protezione contro i pericoli della corrente elettrica in impianti di trasporto in condotta» (WeR), versione 0113 del gennaio 2013,
@@ -604,7 +604,7 @@ Sono considerate regole della tecnica in particolare:
     le seguenti direttive della Società svizzera per la protezione contro la corrosione[^12]:
     - 2.2.1 direttiva C1 sulla progettazione, la realizzazione e l’esercizio dei dispositivi di protezione catodica delle condotte contro la corrosione, edizione 2015,
     - 2.2.2 direttiva C2 sulla protezione dalla corrosione di impianti metallici interrati, edizione 1993,
-    - 2.2.3 direttiva C3 sulla protezione dalle correnti vaganti generate dagli impianti a corrente continua, edizione 2011,
+    - 2.2.3 direttiva C3 sulla protezione dalle correnti vaganti generate dagli impianti a corrente continua, edizione 2022,
     - 2.2.4 direttiva C4, raccomandazione sulla procedura e sulla ripartizione dei costi per misure di protezione in caso di correnti vaganti, edizione 1987,
     - 2.2.5 direttiva C5 per la progettazione, l’esecuzione e l’esercizio della protezione catodica di serbatoi di stoccaggio in acciaio interrati e delle relative condotte, edizione 2018;
 - 3.
@@ -638,8 +638,8 @@ I seguenti atti normativi sono modificati come segue:
 [^7]: RS 746.11
 [^8]: RS 313.0
 [^9]: [RU 2007 1823; 2008 2745 all. n. 5; 2019 2205 all. n. 1]
-[^10]: La direttiva può essere ordinata a pagamento all’Ispettorato federale degli oleo- e gasdotti, Richtistrasse 15, 8304 Wallisellen all’indirizzo Internet: www.svti.ch > Ispettorato federale degli oleo- e gasdotti > Regolamenti in vigore oppure all’indirizzo e-mail eri@svti.ch.
+[^10]: La direttiva può essere ordinata gratuitamente all’Ispettorato federale degli oleo- e gasdotti, Richtistrasse 15, 8304 Wallisellen, all’indirizzo Internet: www.svti.ch > Ispettorato federale degli oleo- e gasdotti > Regolamenti in vigore oppure all’indirizzo e‑mail eri@svti.ch
 [^11]: La direttiva può essere ordinata gratuitamente all’Ispettorato federale degli impianti a corrente forte, Luppmenstrasse 1, 8320 Fehraltorf, all’indirizzo Internet: www.esti.admin.ch > Documentazione > Direttive ESTI oppure all’indirizzo e-mail info@esti.admin.ch.
-[^12]: Le direttive possono essere ordinate a pagamento alla Società svizzera per la protezione contro la corrosione, Technoparkstrasse 1, 8005 Zurigo, all’indirizzo Internet: Fehler! Linkreferenz ungültig. oppure all’indirizzo e-mail sgk@sgk.ch (disponibili soltanto in tedesco, francese e inglese).
-[^13]: Le direttive possono essere ordinate a pagamento alla Società svizzera dell’industria del gas e delle acque, Grütlistrasse 44, 8002 Zurigo, all’indirizzo Internet: www.svgw > Regolamento/Shop > Direttive gas oppure all’indirizzo e-mail info@svgw.ch.
+[^12]: Le direttive possono essere ordinate a pagamento alla Società svizzera per la protezione contro la corrosione, Technoparkstrasse 1, 8005 Zurigo, all’indirizzo Internet www.sgk.ch > Directives oppure all’indirizzo e-mail sgk@sgk.ch (disponibili soltanto in tedesco, francese e inglese).
+[^13]: Le direttive possono essere ordinate a pagamento alla Società svizzera dell’industria del gas e delle acque, Grütlistrasse 44, 8002 Zurigo, all’indirizzo Internet: www.svgw > Regolamento/Shop > Direttive gas oppure all’indirizzo e-mail info@svgw.ch
 [^14]: Le mod. possono essere consultate alla RU 2021 348.
