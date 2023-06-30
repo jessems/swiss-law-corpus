@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/348"
 title: "Ordonnance du 4 juin 2021 concernant les prescriptions de sécurité pour les installations de transport par conduites (Ordonnance sur la sécurité des installations de transport par conduites, OSITC)"
 short: "OSITC"
 lang: "fr"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/348/20210701/fr/xml/fedlex-data-admin-ch-eli-cc-2021-348-20210701-fr-xml-3.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/348/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-2021-348-20230701-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance <br>concernant les prescriptions de sécurité pour <br>les installat
 
 (Ordonnance sur la sécurité des installations de transport <br>par conduites, OSITC)
 
-du 4 juin 2021 (Etat le 1<sup>er</sup> juillet 2021)
+du 4 juin 2021 (État le 1<sup>er</sup> juillet 2023)
 
 Le Conseil fédéral suisse,
 
@@ -596,7 +596,7 @@ Sont notamment considérées comme des règles techniques:
 
 - 1.
   pour les oléoducs et les gazoducs dont la pression de service maximale admissible est supérieure à 5 bars:
-  - 1.1 la directive de l’IFP pour la planification, la construction et l’exploitation d’installations de transport par conduites dont la pression est supérieure à 5 bars, révision 2.1 de septembre 2009 [^10];
+  - 1.1 la directive de l’IFP pour la planification, la construction et l’exploitation d’installations de transport par conduites dont la pression est supérieure à 5 bars, révision 3.0 du 1<sup>er</sup> octobre 2022[^10];
 - 2.
   pour toutes les conduites en acier transportant du pétrole ou du gaz:
   - 2.1 a directive n° 507 de l’Inspection fédérale des installations à courant fort (ESTI)[^11] «Mesures de protection électriques dans les installations de transport par conduites (DeC)», version 0113 de janvier 2013;
@@ -604,7 +604,7 @@ Sont notamment considérées comme des règles techniques:
     les directives suivantes de la Société suisse de protection contre la corrosion (SGK)[^12]:
     - 2.2.1 directive C1 pour la planification, l’exécution et l’exploitation de la protection cathodique d’installations de transport par conduites, édition 2015,
     - 2.2.2 directive C2 pour la protection contre la corrosion des installations métalliques enterrées, édition 1993,
-    - 2.2.3 directive C3 pour la protection contre la corrosion provoquée par les courants vagabonds d’installations à courant continu, édition 2011,
+    - 2.2.3 directive C3 pour la protection contre la corrosion provoquée par les courants vagabonds d’installations à courant continu, édition 2022,
     - 2.2.4 directive C4, recommandation qui traite de la démarche à adopter et de la répartition des frais lors de la protection contre les courants vagabonds, édition 1987,
     - 2.2.5 directive C5 pour la planification, l’exécution et l’exploitation de la protection contre la corrosion des réservoirs en acier enterrés et des conduites associées, édition 2018;
 - 3.
@@ -626,7 +626,7 @@ Annexe 2
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-...[^14]
+…[^14]
 
 [^1]: RS 746.1
 [^2]: RS 814.01
@@ -637,8 +637,8 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^7]: RS 746.11
 [^8]: RS 313.0
 [^9]: [RO 2007 1823; 2008 2745 annexe ch. 5; 2019 2205 annexe ch. 1]
-[^10]: La directive peut être commandée, contre paiement, auprès de l’Inspection fédérale des pipelines, Richtistrasse 15, 8304 Wallisellen, sur Internet sous www.svti.ch > Inspection Fédérale des Pipelines > Prescriptions en vigueur ou par courriel à eri@svti.ch.
+[^10]: La directive peut être commandée gratuitement auprès de l’Inspection fédérale des pipelines, Richtistrasse 15, 8304 Wallisellen, sur Internet sous www.svti.ch > Inspection Fédérale des Pipelines > Prescriptions en vigueur ou par courriel à eri@svti.ch.
 [^11]: La directive peut être commandée gratuitement auprès de l’Inspection fédérale des installations à courant fort ESTI, Luppmenstrasse 1, 8320 Fehraltorf, sur Internet sous www.esti.admin.ch > Directives ESTI ou par courriel à info@esti.admin.ch.
 [^12]: Les directives peuvent être commandées, contre paiement, auprès de la Société suisse de protection contre la corrosion, Technoparkstrasse 1, 8005 Zurich, sur Internet sous www.sgk.ch > Directives > ou par courriel à sgk@sgk.ch.
-[^13]: Les directives peuvent être commandées, contre paiement, auprès de la Société suisse de l’industrie du gaz et des eaux, Grütlistrasse 44, 8002 Zurich, sur Internet sous www.svgw.ch/fr/ > Réglementation > entrer «gaz» dans la fenêtre de recherche ou par courriel à info@svgw.ch.
+[^13]: Les directives peuvent être commandées, contre paiement, auprès de la Société suisse de l’industrie du gaz et des eaux, Grütlistrasse 44, 8002 Zurich, sur Internet sous www.svgw.ch > Réglementation > entrer «gaz» dans la fenêtre de recherche ou par courriel à info@svgw.ch.
 [^14]: Les mod. peuvent être consultées au RO 2021 348.
