@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/274_274_274"
 title: "Loi fédérale du 28 août 1992 sur la protection des marques et des indications de provenance (Loi sur la protection des marques, LPM)"
 short: "LPM"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/274_274_274/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1993-274_274_274-20220101-fr-xml-3.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/274_274_274/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-1993-274_274_274-20230701-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur la protection des marques et des indications<br>de provena
 
 (Loi sur la protection des marques, LPM)
 
-du 28 août 1992 (Etat le 1<sup>er</sup> janvier 2022)
+du 28 août 1992 (État le 1<sup>er</sup> juillet 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -106,7 +106,7 @@ Quiconque présente un produit ou des services désignés par une marque dans un
 
 <sup>3</sup> La demande de prolongation doit être présentée auprès de l’IPI dans les douze mois qui précèdent l’échéance de l’enregistrement, ou au plus tard dans les six mois qui la suivent.[^11]
 
-<sup>4</sup> ...[^12]
+<sup>4</sup> …[^12]
 
 ###### Art. 11 Usage de la marque
 
@@ -196,7 +196,7 @@ Si une marque est reproduite dans un dictionnaire, un autre ouvrage de référen
 
 ###### Art. 20
 
-<sup>1</sup> ...[^18]
+<sup>1</sup> …[^18]
 
 <sup>2</sup> Les traités internationaux auxquels la Suisse est partie qui accordent des droits plus étendus que ceux prévus dans la présente loi s’appliquent aussi aux ressortissants suisses.
 
@@ -296,7 +296,7 @@ Quiconque veut déposer une marque doit remettre à l’IPI:
 
 <sup>3</sup> Pour le dépôt, les taxes prévues à cet effet par l’ordonnance sont dues.[^24]
 
-<sup>4</sup> ...[^25]
+<sup>4</sup> …[^25]
 
 ###### Art. 29 Date du dépôt
 
@@ -384,7 +384,7 @@ L’IPI rejette la demande dans les cas suivants:
 
 Le Conseil fédéral règle les modalités de la procédure.
 
-### Section 4 ...
+### Section 4 …
 
 ###### Art. 36[^36]
 
@@ -463,7 +463,7 @@ La poursuite de la procédure est exclue en cas d’inobservation:
 
 <sup>1</sup> Outre les taxes prévues par la présente loi, des taxes doivent être acquittées pour les prestations de l’IPI à la suite de requêtes particulières.
 
-<sup>2</sup> ...[^46]
+<sup>2</sup> …[^46]
 
 ## Chapitre 4 Enregistrement international des marques
 
@@ -821,9 +821,9 @@ Sur plainte du lésé, est puni d’une peine privative de liberté d’un an au
 
 <sup>2</sup> Est puni de la même peine, sur plainte du lésé, celui qui refuse d’indiquer la provenance et la quantité des objets se trouvant en sa possession et sur lesquels la marque a été apposée illicitement et de désigner les destinataires et la quantité des objets qui ont été remis à des acheteurs commerciaux.
 
-<sup>3</sup> Si l’auteur de l’infraction agit par métier, il est poursuivi d’office. La peine est une peine privative de liberté de cinq ans au plus ou une peine pécuniaire. En cas de peine privative de liberté, une peine pécuniaire est également prononcée.
+<sup>3</sup> Si l’auteur de l’infraction agit par métier, il est poursuivi d’office. La peine est une peine privative de liberté de cinq ans au plus ou une peine pécuniaire. …[^92]
 
-###### Art. 62[^92] Usage frauduleux
+###### Art. 62[^93] Usage frauduleux
 
 <sup>1</sup>
 
@@ -832,21 +832,21 @@ Sur plainte du lésé, est puni d’une peine privative de liberté d’un an au
 - a. désigne illicitement des produits ou des services par la marque d’un tiers en vue de tromper autrui, faisant croire ainsi qu’il s’agissait de produits ou de services originaux;
 - b. offre ou met en circulation comme originaux des produits désignés illicitement par la marque d’un tiers ou offre ou fournit comme originaux des services désignés par la marque d’un tiers.
 
-<sup>2</sup> Si l’auteur de l’infraction agit par métier, il est poursuivi d’office. La peine est une peine privative de liberté de cinq ans au plus ou une peine pécuniaire. En cas de peine privative de liberté, une peine pécuniaire est également prononcée.
+<sup>2</sup> Si l’auteur de l’infraction agit par métier, il est poursuivi d’office. La peine est une peine privative de liberté de cinq ans au plus ou une peine pécuniaire. …[^94]
 
-<sup>3</sup> ...[^93]
+<sup>3</sup> …[^95]
 
 ###### Art. 63 Usage d’une marque de garantie ou d’une marque collective contraire au règlement
 
-<sup>1</sup> Sur plainte du lésé, est puni d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire celui qui, intentionnellement, utilise une marque de garantie ou une marque collective de manière à contrevenir aux dispositions du règlement.[^94]
+<sup>1</sup> Sur plainte du lésé, est puni d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire celui qui, intentionnellement, utilise une marque de garantie ou une marque collective de manière à contrevenir aux dispositions du règlement.[^96]
 
-<sup>2</sup> Est puni de la même peine, sur plainte du lésé, celui qui refuse d’indiquer la provenance des objets sur lesquels une marque de garantie ou une marque collective est apposée de manière à contrevenir au règlement et qui se trouvent en sa possession.[^95]
+<sup>2</sup> Est puni de la même peine, sur plainte du lésé, celui qui refuse d’indiquer la provenance des objets sur lesquels une marque de garantie ou une marque collective est apposée de manière à contrevenir au règlement et qui se trouvent en sa possession.[^97]
 
 <sup>3</sup> Lorsqu’il ne s’agit que de dispositions peu importantes du règlement, le juge peut renoncer à toute peine.
 
-<sup>4</sup> Si l’auteur de l’infraction agit par métier, il est poursuivi d’office. La peine est une peine privative de liberté de cinq ans au plus ou une peine pécuniaire. En cas de peine privative de liberté, une peine pécuniaire est également prononcée.[^96]
+<sup>4</sup> Si l’auteur de l’infraction agit par métier, il est poursuivi d’office. La peine est une peine privative de liberté de cinq ans au plus ou une peine pécuniaire. …[^98] [^99]
 
-###### Art. 64[^97] Usage d’indications de provenance inexactes
+###### Art. 64[^100] Usage d’indications de provenance inexactes
 
 <sup>1</sup>
 
@@ -856,15 +856,15 @@ Est puni d’une peine privative de liberté d’un an au plus ou d’une peine 
 - b. utilise une désignation susceptible d’être confondue avec une indication de provenance inexacte;
 - c. crée un risque de tromperie en utilisant un nom, une raison de commerce, une adresse ou une marque en rapport avec des produits ou des services d’une autre provenance.
 
-<sup>2</sup> Si l’auteur de l’infraction agit par métier, la peine est une peine privative de liberté de cinq ans au plus ou une peine pécuniaire. En cas de peine privative de liberté, une peine pécuniaire est également prononcée.
+<sup>2</sup> Si l’auteur de l’infraction agit par métier, la peine est une peine privative de liberté de cinq ans au plus ou une peine pécuniaire. …[^101]
 
 <sup>3</sup> L’IPI peut dénoncer une infraction auprès des autorités de poursuite pénale compétentes et faire valoir les droits d’une partie plaignante dans la procédure.
 
-###### Art. 65[^98] Infractions relatives au signe d’identification du producteur
+###### Art. 65[^102] Infractions relatives au signe d’identification du producteur
 
 Est puni d’une amende de 20 000 francs au plus celui qui, intentionnellement, contrevient aux dispositions relatives au signe d’identification du producteur.
 
-###### Art. 65a[^99] Actes non punissables
+###### Art. 65a[^103] Actes non punissables
 
 Les actes visés à l’art. 13, al. 2<sup>bis</sup> ne sont pas punissables.
 
@@ -878,41 +878,41 @@ Les actes visés à l’art. 13, al. 2<sup>bis</sup> ne sont pas punissables.
 
 ###### Art. 67 Infractions commises dans la gestion d’une entreprise
 
-Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^100] s’appliquent aux infractions commises dans la gestion d’une entreprise, par un subordonné, un mandataire ou un représentant.
+Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^104] s’appliquent aux infractions commises dans la gestion d’une entreprise, par un subordonné, un mandataire ou un représentant.
 
-###### Art. 68[^101] Confiscation lors de la procédure pénale
+###### Art. 68[^105] Confiscation lors de la procédure pénale
 
-L’art. 69 du code pénal[^102] est applicable; le juge peut ordonner la confiscation de tout l’objet sur lequel une marque ou une indication de provenance a été illicitement apposée.
+L’art. 69 du code pénal[^106] est applicable; le juge peut ordonner la confiscation de tout l’objet sur lequel une marque ou une indication de provenance a été illicitement apposée.
 
 ###### Art. 69 Compétences des autorités cantonales
 
 La poursuite pénale incombe aux cantons.
 
-## Chapitre 3 <br>Intervention de l’Office fédéral de la douane et de la sécurité <br>des frontières[^103]
+## Chapitre 3 <br>Intervention de l’Office fédéral de la douane et de la sécurité <br>des frontières[^107]
 
-###### Art. 70[^104] Dénonciation d’envois suspects
+###### Art. 70[^108] Dénonciation d’envois suspects
 
-<sup>1</sup> L’Office fédéral de la douane et de la sécurité des frontières (OFDF) est habilité à informer le titulaire d’une marque, l’ayant droit à une indication de provenance ou une partie qui a qualité pour intenter une action en vertu de l’art. 56 lorsqu’il y a lieu de soupçonner que l’introduction dans le territoire douanier suisse de produits sur lesquels la marque ou l’indication de provenance a été illicitement apposée ou leur sortie sont imminentes.[^105]
+<sup>1</sup> L’Office fédéral de la douane et de la sécurité des frontières (OFDF) est habilité à informer le titulaire d’une marque, l’ayant droit à une indication de provenance ou une partie qui a qualité pour intenter une action en vertu de l’art. 56 lorsqu’il y a lieu de soupçonner que l’introduction dans le territoire douanier suisse de produits sur lesquels la marque ou l’indication de provenance a été illicitement apposée ou leur sortie sont imminentes.[^109]
 
 <sup>2</sup> Dans ce cas, il est habilité à retenir les produits pendant trois jours ouvrables afin de permettre au titulaire de la marque, à l’ayant droit à l’indication de provenance ou à une association professionnelle ou économique ayant qualité pour intenter une action en vertu de l’art. 56 de déposer une demande conformément à l’art. 71.
 
 ###### Art. 71 Demande d’intervention
 
-<sup>1</sup> Lorsque le titulaire d’une marque, le preneur de licence qui a qualité pour agir, l’ayant droit à une indication de provenance ou une partie qui a qualité pour intenter une action en vertu de l’art. 56 ont des indices sérieux permettant de soupçonner que l’introduction dans le territoire douanier suisse de produits sur lesquels la marque ou l’indication de provenance a été illicitement apposée ou leur sortie sont imminentes, ils peuvent demander par écrit à l’OFDF[^106] de refuser la mainlevée de ces produits.[^107]
+<sup>1</sup> Lorsque le titulaire d’une marque, le preneur de licence qui a qualité pour agir, l’ayant droit à une indication de provenance ou une partie qui a qualité pour intenter une action en vertu de l’art. 56 ont des indices sérieux permettant de soupçonner que l’introduction dans le territoire douanier suisse de produits sur lesquels la marque ou l’indication de provenance a été illicitement apposée ou leur sortie sont imminentes, ils peuvent demander par écrit à l’OFDF[^110] de refuser la mainlevée de ces produits.[^111]
 
 <sup>2</sup> Le requérant fournira à l’OFDF toutes les indications dont il dispose et dont celui-ci a besoin pour statuer sur sa demande; il lui remettra notamment une description précise des produits.
 
 <sup>3</sup> L’OFDF statue définitivement. Il peut percevoir un émolument pour couvrir les frais administratifs.
 
-###### Art. 72[^108] Rétention des produits
+###### Art. 72[^112] Rétention des produits
 
-<sup>1</sup> Lorsque, à la suite d’une demande d’intervention au sens de l’art. 71, al. 1, l’OFDF a des raisons fondées de soupçonner l’introduction dans le territoire douanier suisse de produits sur lesquels une marque ou une indication de provenance a été illicitement apposée ou leur sortie, il en informe le requérant, d’une part, et le déclarant, le possesseur ou le propriétaire des produits, d’autre part.[^109]
+<sup>1</sup> Lorsque, à la suite d’une demande d’intervention au sens de l’art. 71, al. 1, l’OFDF a des raisons fondées de soupçonner l’introduction dans le territoire douanier suisse de produits sur lesquels une marque ou une indication de provenance a été illicitement apposée ou leur sortie, il en informe le requérant, d’une part, et le déclarant, le possesseur ou le propriétaire des produits, d’autre part.[^113]
 
 <sup>2</sup> Afin de permettre au requérant d’obtenir des mesures provisionnelles, il retient les produits durant dix jours ouvrables au plus à compter du moment de l’information au sens de l’al. 1.
 
 <sup>3</sup> Si les circonstances le justifient, il peut retenir les produits en cause pendant une durée supplémentaire de dix jours ouvrables au plus.
 
-###### Art. 72a[^110] Échantillons
+###### Art. 72a[^114] Échantillons
 
 <sup>1</sup> Sur demande, l’OFDF est habilité, pendant la durée de la rétention des produits, à remettre ou à envoyer au requérant des échantillons à des fins d’examen ou à le laisser examiner sur place les produits retenus.
 
@@ -920,7 +920,7 @@ La poursuite pénale incombe aux cantons.
 
 <sup>3</sup> Une fois l’examen des échantillons effectué, ceux-ci doivent être restitués, pour autant que cela se justifie. Si des échantillons demeurent chez le requérant, ils sont soumis aux dispositions de la législation douanière.
 
-###### Art. 72b[^111] Protection des secrets de fabrication ou d’affaires
+###### Art. 72b[^115] Protection des secrets de fabrication ou d’affaires
 
 <sup>1</sup> En même temps que la communication visée à l’art. 72, al. 1 l’OFDF informe le déclarant, le possesseur ou le propriétaire des produits de la possibilité, prévue à l’art. 72*a*, al. 1, de remettre des échantillons au requérant ou de le laisser examiner sur place les produits retenus.
 
@@ -928,7 +928,7 @@ La poursuite pénale incombe aux cantons.
 
 <sup>3</sup> Sur demande motivée du déclarant, du possesseur ou du propriétaire des produits, l’OFDF peut refuser la remise d’échantillons.
 
-###### Art. 72c[^112] Demande de destruction des produits
+###### Art. 72c[^116] Demande de destruction des produits
 
 <sup>1</sup> Lorsqu’il dépose une demande au sens de l’art. 71, al. 1 le requérant peut demander par écrit à l’OFDF la destruction des produits.
 
@@ -936,29 +936,29 @@ La poursuite pénale incombe aux cantons.
 
 <sup>3</sup> La demande de destruction ne donne pas lieu à une prolongation des délais prévus à l’art. 72, al. 2 et 3 pour l’obtention de mesures provisionnelles.
 
-###### Art. 72d[^113] Approbation
+###### Art. 72d[^117] Approbation
 
 <sup>1</sup> La destruction des produits requiert l’approbation du déclarant, du possesseur ou du propriétaire.
 
 <sup>2</sup> L’approbation est réputée acquise lorsque le déclarant, le possesseur ou le propriétaire des produits ne s’oppose pas expressément à leur destruction dans les délais prévus à l’art. 72, al. 2 et 3.
 
-###### Art. 72e[^114] Moyens de preuve
+###### Art. 72e[^118] Moyens de preuve
 
 Avant la destruction des produits, l’OFDF prélève des échantillons et les conserve en tant que moyens de preuve en vue d’une éventuelle action en dommages-intérêts.
 
-###### Art. 72f[^115] Dommages-intérêts
+###### Art. 72f[^119] Dommages-intérêts
 
 <sup>1</sup> Si la destruction des produits se révèle infondée, le requérant répond seul du dommage qui en résulte.
 
 <sup>2</sup> Si le déclarant, le possesseur ou le propriétaire des produits donne son approbation par écrit à leur destruction et que celle-ci se révèle par la suite infondée, le requérant ne peut être tenu de verser des dommages-intérêts.
 
-###### Art. 72g[^116] Coûts
+###### Art. 72g[^120] Coûts
 
 <sup>1</sup> Le requérant supporte les frais liés à la destruction des produits.
 
 <sup>2</sup> La question des coûts liés au prélèvement et à la conservation des échantillons au sens de l’art. 72*e* est tranchée par le juge dans le cadre de l’appréciation des dommages-intérêts visés à l’art. 72*f*, al. 1.
 
-###### Art. 72h[^117] Déclaration de responsabilité et dommages-intérêts
+###### Art. 72h[^121] Déclaration de responsabilité et dommages-intérêts
 
 <sup>1</sup> Si la rétention des produits risque d’occasionner un dommage, l’OFDF peut la subordonner à la condition que le requérant lui fournisse une déclaration de responsabilité. Si les circonstances le justifient, il peut, en lieu et place, exiger du requérant qu’il fournisse des sûretés adéquates.
 
@@ -976,13 +976,13 @@ Le Conseil fédéral édicte les dispositions d’exécution.
 
 ###### Art. 74 Abrogation du droit en vigueur
 
-La loi fédérale du 26 septembre 1890[^118] concernant la protection des marques de fabrique et de commerce, des indications de provenance et des mentions de récompenses industrielles est abrogée. Cependant, l’art. 16<sup>bis</sup>, al. 2, reste applicable jusqu’à l’entrée en vigueur de l’art. 36 de la présente loi.
+La loi fédérale du 26 septembre 1890[^122] concernant la protection des marques de fabrique et de commerce, des indications de provenance et des mentions de récompenses industrielles est abrogée. Cependant, l’art. 16<sup>bis</sup>, al. 2, reste applicable jusqu’à l’entrée en vigueur de l’art. 36 de la présente loi.
 
 ###### Art. 75 Modification du droit en vigueur
 
-<sup>1.</sup> et 2. ...[^119]
+<sup>1.</sup> et 2. …[^123]
 
-<sup>3.</sup> Dans tous les actes législatifs, l’expression «*marque de fabrique et de com**merce*» est remplacée par l’expression «*marque*», à l’exception des art. 1 et 2 de la loi fédérale du 5 juin 1931 pour la protection des armoiries publiques et autres signes publics[^120]. Les actes législatifs concernés seront adaptés à la prochaine occasion.
+<sup>3.</sup> Dans tous les actes législatifs, l’expression «*marque de fabrique et de com**merce*» est remplacée par l’expression «*marque*», à l’exception des art. 1 et 2 de la loi fédérale du 5 juin 1931 pour la protection des armoiries publiques et autres signes publics[^124]. Les actes législatifs concernés seront adaptés à la prochaine occasion.
 
 ## Chapitre 3 Dispositions transitoires
 
@@ -1008,9 +1008,9 @@ Si les demandes d’enregistrement concernant des marques exclues de l’enregis
 
 <sup>1</sup> Celui qui, avant l’entrée en vigueur de la présente loi, a le premier utilisé une marque sur des produits ou leur emballage ou pour des services jouit d’un droit qui prime celui du premier déposant, à condition de déposer la marque dans les deux ans suivant l’entrée en vigueur de la présente loi et d’indiquer le moment à partir duquel la marque a été utilisée.
 
-<sup>2</sup> ...[^121]
+<sup>2</sup> …[^125]
 
-###### Art. 78a[^122] Qualité pour agir des preneurs de licence
+###### Art. 78a[^126] Qualité pour agir des preneurs de licence
 
 Les art. 55, al. 4 et 59, al. 5, ne sont applicables qu’aux contrats de licence conclus ou confirmés après l’entrée en vigueur de la modification du 22 juin 2007 de la présente loi.
 
@@ -1022,9 +1022,9 @@ Les art. 55, al. 4 et 59, al. 5, ne sont applicables qu’aux contrats de licenc
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> avril 1993[^123]
+Date de l’entrée en vigueur: 1<sup>er</sup> avril 1993[^127]
 
-Art. 36: 1<sup>er</sup> janvier 1994[^124]
+Art. 36: 1<sup>er</sup> janvier 1994[^128]
 
 [^1]: RS 101
 [^2]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
@@ -1117,36 +1117,40 @@ Art. 36: 1<sup>er</sup> janvier 1994[^124]
 [^89]: Nouvelle teneur selon l’annexe 1 ch. II 10 du CPC du 19 déc. 2008, en vigueur depuis le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
 [^90]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
 [^91]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
-[^92]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^93]: Abrogé par le ch. I de la LF du 21 juin 2013, avec effet au 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
-[^94]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^95]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^92]: Phrase abrogée par le ch. I 6 de la LF du 17 déc. 2021 sur l’harmonisation des peines, avec effet au 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^93]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^94]: Phrase abrogée par le ch. I 6 de la LF du 17 déc. 2021 sur l’harmonisation des peines, avec effet au 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^95]: Abrogé par le ch. I de la LF du 21 juin 2013, avec effet au 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
 [^96]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^97]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
-[^98]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^99]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^100]: RS 313.0
-[^101]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^102]: RS 311.0
-[^103]: Nouvelle teneur selon le ch. I 3 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
-[^104]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^105]: Nouvelle teneur selon le ch. I 3 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
-[^106]: Nouvelle expression selon le ch. I 3 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743). Il a été tenu compte de cette mod. dans tout le texte.
-[^107]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+[^97]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^98]: Phrase abrogée par le ch. I 6 de la LF du 17 déc. 2021 sur l’harmonisation des peines, avec effet au 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^99]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^100]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+[^101]: Phrase abrogée par le ch. I 6 de la LF du 17 déc. 2021 sur l’harmonisation des peines, avec effet au 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^102]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^103]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^104]: RS 313.0
+[^105]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^106]: RS 311.0
+[^107]: Nouvelle teneur selon le ch. I 3 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
 [^108]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^109]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
-[^110]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^111]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^112]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^113]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^109]: Nouvelle teneur selon le ch. I 3 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743).
+[^110]: Nouvelle expression selon le ch. I 3 de l’O du 12 juin 2020 sur l’adaptation de lois à la suite de la modification de la désignation de l’Administration fédérale des douanes dans le cadre du développement de cette dernière, en vigueur depuis le 1er janv. 2022 (RO 2020 2743). Il a été tenu compte de cette mod. dans tout le texte.
+[^111]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
+[^112]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^113]: Nouvelle teneur selon le ch. I de la LF du 21 juin 2013, en vigueur depuis le 1er janv. 2017 (RO 2015 3631; FF 2009 7711).
 [^114]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
 [^115]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
 [^116]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
 [^117]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^118]: [RS 2 837; RO 1951 906 art. 1, 1971 1617, 1988 1776 annexe ch. I let. e]
-[^119]: Ces mod. peuvent être consultées au RO 1993 274.
-[^120]: [RS 2 928; RO 2006 2197 annexe ch. 25, 2008 3437 ch. II 13. RO 2015 3679 annexe 3 ch. I al. 1]. Voir actuellement la L du 21 juin 2013 sur la protection des armoiries (RS 232.21).
-[^121]: Abrogé par le ch. II 11 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^122]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
-[^123]: ACF du 23 déc. 1992
-[^124]: O du 26 avr. 1993 (RO 1993 1839)
+[^118]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^119]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^120]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^121]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^122]: [RS 2 837; RO 1951 906 art. 1, 1971 1617, 1988 1776 annexe ch. I let. e]
+[^123]: Ces mod. peuvent être consultées au RO 1993 274.
+[^124]: [RS 2 928; RO 2006 2197 annexe ch. 25, 2008 3437 ch. II 13. RO 2015 3679 annexe 3 ch. I al. 1]. Voir actuellement la L du 21 juin 2013 sur la protection des armoiries (RS 232.21).
+[^125]: Abrogé par le ch. II 11 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^126]: Introduit par l’annexe ch. 3 de la LF du 22 juin 2007, en vigueur depuis le 1er juil. 2008 (RO 2008 2551; FF 2006 1).
+[^127]: ACF du 23 déc. 1992
+[^128]: O du 26 avr. 1993 (RO 1993 1839)
