@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/348"
 title: "Verordnung vom 4. Juni 2021 über Sicherheitsvorschriften für Rohrleitungsanlagen (Rohrleitungssicherheitsverordnung, RLSV)"
 short: "RLSV"
 lang: "de"
-version: "2021-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/348/20210701/de/xml/fedlex-data-admin-ch-eli-cc-2021-348-20210701-de-xml-3.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/348/20230701/de/xml/fedlex-data-admin-ch-eli-cc-2021-348-20230701-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über Sicherheitsvorschriften für Rohrleitungsanlagen
 
 (Rohrleitungssicherheitsverordnung, RLSV)
 
-vom 4. Juni 2021 (Stand am 1. Juli 2021)
+vom 4. Juni 2021 (Stand am 1. Juli 2023)
 
 Der Schweizerische Bundesrat,
 
@@ -596,7 +596,7 @@ Als Regeln der Technik gelten insbesondere:
 
 - 1.
   für Ölleitungen und für Gasleitungen mit einem maximal zulässigen Betriebsdruck grösser als 5 bar:
-  - 1.1 die Richtlinie des ERI für Planung, Bau und Betrieb von Rohrleitungsanlagen über 5 bar, Revision 2.1 vom September 2009[^10];
+  - 1.1 die Richtlinie des ERI für Planung, Bau und Betrieb von Rohrleitungsanlagen über 5 bar, Revision 3.0 vom 1. Oktober 2022[^10];
 - 2.
   für alle Stahlrohrleitungen für Öl und Gas:
   - 2.1 die Weisung Nr. 507 des Eidgenössischen Starkstrominspektorats (ESTI)[^11], «Elektrische Schutzmassnahmen an Rohrleitungsanlagen» (WeR), Version 0113 vom Januar 2013,
@@ -604,7 +604,7 @@ Als Regeln der Technik gelten insbesondere:
     die folgenden Richtlinien der Schweizerischen Gesellschaft für Korrosionsschutz[^12]:
     - 2.2.1 Richtlinie C1 für Projektierung, Ausführung und Betrieb des kathodischen Schutzes von Rohrleitungen, Ausgabe 2015
     - 2.2.2 Richtlinie C2 zum Korrosionsschutz von erdverlegten metallischen Anlagen, Ausgabe 1993
-    - 2.2.3 Richtlinie C3 zum Schutz gegen Korrosion durch Streuströme von Gleichstromanlagen, Ausgabe 2011
+    - 2.2.3 Richtlinie C3 zum Schutz gegen Korrosion durch Streuströme von Gleichstromanlagen, Ausgabe 2022
     - 2.2.4 Richtlinie C4, Empfehlung für Vorgehen und Kostenteilung bei Streustrom-Schutzmassnahmen, Ausgabe 1987
     - 2.2.5 Richtlinie C5 für Projektierung, Ausführung und Betrieb des Korrosionsschutzes erdverlegter Behälter aus Stahl und zugehörigen Rohrleitungen, Ausgabe 2018;
 - 3.
@@ -627,7 +627,7 @@ Anhang 2
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-...[^14]
+…[^14]
 
 [^1]: SR 746.1
 [^2]: SR 814.01
@@ -638,7 +638,7 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^7]: SR 746.11
 [^8]: SR 313.0
 [^9]: [AS 2007 1823; 2008 2745 Anhang Ziff. 5; 2019 2205 Anhang Ziff. 1]
-[^10]: Die Richtlinie kann gegen Bezahlung beim Eidgenössischen Rohrleitungsinspektorat, Richtistrasse 15, 8304 Wallisellen, im Internet unter www.svti.ch > Eidg. Rohrleitungsinspektorat > Gültige Vorschriften oder per E-Mail an eri@svti.ch bestellt werden.
+[^10]: Die Richtlinie kann kostenlos beim Eidgenössischen Rohrleitungsinspektorat, Richtistrasse 15, 8304 Wallisellen, im Internet unter www.svti.ch > Eidg. Rohrleitungsinspektorat > Gültige Vorschriften oder per E-Mail an eri@svti.ch bestellt werden.
 [^11]: Die Weisung kann kostenlos beim Eidgenössischen Starkstrominspektorat, Luppmenstrasse 1, 8320 Fehraltorf, im Internet unter www.esti.admin.ch > dokumentation > ESTI-Weisungen oder per E-Mail an info@esti.admin.ch bestellt werden.
 [^12]: Die Richtlinien können gegen Bezahlung bei der Schweizerischen Gesellschaft für Korrosionsschutz, Technoparkstrasse 1, 8005 Zürich, im Internet unter www.sgk.ch > Richtlinien oder per E-Mail an sgk@sgk.ch bestellt werden.
 [^13]: Die Richtlinien können gegen Bezahlung beim Schweizerischen Verein des Gas- und Wasserfaches, Grütlistrasse 44, 8002 Zürich, oder im Internet unter www.svgw.ch > Regelwerk > Suchfenster: «Gas» eingeben oder per E-Mail an info@svgw.ch bestellt werden.
