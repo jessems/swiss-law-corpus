@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/298_298_298"
 title: "Ordinanza del 21 gennaio 1991 sulle riserve d'importanza internazionale e nazionale d'uccelli acquatici e migratori (ORUAM)"
 short: "ORUAM"
 lang: "it"
-version: "2015-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/298_298_298/20150715/it/xml/fedlex-data-admin-ch-eli-cc-1991-298_298_298-20150715-it-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/298_298_298/20230701/it/xml/fedlex-data-admin-ch-eli-cc-1991-298_298_298-20230701-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulle riserve d’importanza internazionale <br>e nazionale d’ucc
 
 (ORUAM)
 
-del 21 gennaio 1991 (Stato 15 luglio 2015) (Stato 15 luglio 2015)
+del 21 gennaio 1991 (Stato 1° luglio 2023)
 
 Il Consiglio federale svizzero,
 
@@ -261,7 +261,7 @@ Allegato 1
 | 2 | Stein am Rhein | SH, TG | 1991 | 2001/2009 |
 | 3 | Klingnauerstausee | AG | 1991 | 2009 |
 | 4 | Fanel – Chablais de Cudrefin, Pointe de Marin | BE, FR, <br>VD, NE | 1991 | 2001/2009/2015 |
-| 5 | Chevroux jusqu’à Portalban | FR, VD | 1991 | 2001/2015 |
+| 5 | Chevroux jusqu’à Portalban | FR, VD | 1991 | 2001/2015/2023 |
 | 6 | Yvonand jusqu’à Cheyres | FR, VD | 1991 | 2001/2015 |
 | 7 | Grandson jusqu’à Champ-Pittet | VD | 1991 | 2001/2015 |
 | 8 | Les Grangettes | VD, VS | 1991 | 2001/2009 |
@@ -311,22 +311,22 @@ Allegato 2
 [^9]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
 [^10]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
 [^11]: Introdotta dal n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
-[^12]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209
+[^12]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
 [^13]: Nuovo testo giusta il n. I dell’O del 13 mag. 2009, in vigore dal 1° lug. 2009 (RU 2009 2525).
-[^14]: Nuova esp. giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209. Di detta mod. é tenuto conto in tutto il presente testo
-[^15]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209
+[^14]: Nuova esp. giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209). Di detta mod. é tenuto conto in tutto il presente testo
+[^15]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
 [^16]: RS 748.132.3
-[^17]: Introdotta dal n. 7 dell’all. all’O del 14 mag. 204 sugli atterraggi esterni (RU 2014 1339). Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209
-[^18]: Introdotta dal n. I dell’O del 13 mag. 2009 (RU 2009 2525). Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209
+[^17]: Introdotta dall’all. n. 7 dell’O del 14 mag. 204 sugli atterraggi esterni (RU 2014 1339). Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
+[^18]: Introdotta dal n. I dell’O del 13 mag. 2009 (RU 2009 2525). Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
 [^19]: Introdotta dal n. I dell’O del 13 mag. 2009, in vigore dal 1° lug. 2009 (RU 2009 2525).
-[^20]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209
+[^20]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
 [^21]: RS 172.010
 [^22]: Introdotto dal II 21 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703). Nuovo testo giusta il n. I dell’O del 13 mag. 2009, in vigore dal 1° lug. 2009 (RU 2009 2525).
 [^23]: RS 451
 [^24]: Nuovo testo giusta il n. I dell’O del 13 mag. 2009, in vigore dal 1° lug. 2009 (RU 2009 2525).
-[^25]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209(.
+[^25]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
 [^26]: Introdotto dal n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
-[^27]: Introdotto dal n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209)-
+[^27]: Introdotto dal n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
 [^28]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209
 [^29]: Introdotto dal n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
 [^30]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
@@ -335,7 +335,7 @@ Allegato 2
 [^33]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
 [^34]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
 [^35]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
-[^36]: Introdotta dal n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209
+[^36]: Introdotta dal n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 20152209).
 [^37]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
 [^38]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
 [^39]: Nuovo testo giusta il n. I 23 dell’O del 7 nov. 2007 sulla Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5823).
