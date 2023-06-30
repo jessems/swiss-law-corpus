@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "417.1"
 title: "Sportgesetz"
 lang: "de"
-version: "2020-12-05"
-source: "https://bgs.zg.ch/api/de/texts_of_law/417.1/versions/2176/show_as_json"
+version: "2023-07-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/417.1/versions/2426/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20950"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Sportgesetz
 
-Vom 29. August 2002 (Stand 5. Dezember 2020)
+Vom 29. August 2002 (Stand 1. Juli 2023)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -74,11 +74,11 @@ beschliesst:
 
 <sup>2</sup> Das zuständige Amt[^4] kann in besonderen Fällen Sportmaterialien zur Vermietung anschaffen. \*
 
-###### § 10 Sport-Toto-Anteil
+###### § 10 Sportfonds-Anteil \*
 
-<sup>1</sup> Der Regierungsrat verwendet den Sport-Toto-Anteil für die Förderung des Breitensports, zur Unterstützung der Tätigkeit von Verbänden und Vereinen und für Beiträge an Sportinfrastruktur und Sportmaterial.
+<sup>1</sup> Der Regierungsrat verwendet den Sportfonds-Anteil für die Förderung des Breitensports, zur Unterstützung der Tätigkeit von Verbänden und Vereinen und für Beiträge an Sportinfrastruktur und Sportmaterial. \*
 
-<sup>2</sup> Er führt einen zweckgebundenen Sport-Toto-Fonds.
+<sup>2</sup> Der Regierungsrat führt einen zweckgebundenen Sportfonds. \*
 
 ###### § 11 Sportkommission
 
@@ -127,6 +127,9 @@ GS 27, 547
 | 01.12.2020 | 05.12.2020 | § 9 Abs. 2 | geändert | GS 2020/082 |
 | 01.12.2020 | 05.12.2020 | § 12 | Titel geändert | GS 2020/082 |
 | 01.12.2020 | 05.12.2020 | § 12 Abs. 1 | geändert | GS 2020/082 |
+| 26.01.2023 | 01.07.2023 | § 10 | Titel geändert | GS 2023/019 |
+| 26.01.2023 | 01.07.2023 | § 10 Abs. 1 | geändert | GS 2023/019 |
+| 26.01.2023 | 01.07.2023 | § 10 Abs. 2 | geändert | GS 2023/019 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -136,6 +139,9 @@ GS 27, 547
 | § 4 Abs. 2 | 02.06.2005 | 01.08.2006 | geändert | GS 28, 415 |
 | § 4 Abs. 3 | 02.06.2005 | 01.08.2006 | aufgehoben | GS 28, 415 |
 | § 9 Abs. 2 | 01.12.2020 | 05.12.2020 | geändert | GS 2020/082 |
+| § 10 | 26.01.2023 | 01.07.2023 | Titel geändert | GS 2023/019 |
+| § 10 Abs. 1 | 26.01.2023 | 01.07.2023 | geändert | GS 2023/019 |
+| § 10 Abs. 2 | 26.01.2023 | 01.07.2023 | geändert | GS 2023/019 |
 | § 11 Abs. 1 | 28.11.2017 | 01.01.2018 | geändert | GS 2017/075 |
 | § 11 Abs. 1 | 18.12.2018 | 01.01.2019 | geändert | GS 2018/065 |
 | § 12 | 01.12.2020 | 05.12.2020 | Titel geändert | GS 2020/082 |
