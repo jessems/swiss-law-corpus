@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "997.111"
 title: "Verordnung über die Schifffahrt"
 lang: "de"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/2834/de"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/230738/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/912"
 format: "pdf"
 ---
@@ -13,13 +13,14 @@ format: "pdf"
 
 Verordnung
 über die Schifffahrt
-Vom 26. Januar 1981 (Stand 1. Juli 2019)
+Vom 26. Januar 1981 (Stand 1. Juli 2023)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 4 Abs. 2, 5 Abs. 3 und 5, 6, 7 Abs. 1, 8 Abs. 2, 9–11 und 18–19
 des Einführungsgesetzes zum Bundesgesetz über die Binnenschifffahrt vom 7. Mai
 1980 1), § 6 Abs. 2 des Wassernutzungsgesetzes (WnG) vom 11. März 2008 2) sowie
-§ 2 des Dekrets über die durch den Staat zu beziehenden Gebühren vom 23. November 1977 3), *
+§ 2 des Dekrets über die durch den Staat zu beziehenden Gebühren vom 23. November
+1977 3), *
 beschliesst:
 
 1. Geltungsbereich
@@ -44,7 +45,7 @@ SR 747.201
 SAR 997.100
 
 * Änderungstabellen am Schluss des Erlasses
-AGS Bd. 10 S. 321
+Bd. 10 S. 321
 
 1
 
@@ -56,55 +57,55 @@ Zuteilung der Kennzeichen
 a)
 Schiffe mit Standplatz auf oder an öffentlichen Gewässern:
 1. * Hallwilersee: Nr. 0001–0599: Schiffe mit Verbrennungsmotoren;
-Nr. 0600–1499: Segelschiffe; Nr. 1500–1999 und Nr. 5100–5999: übrige Schiffe
+Nr. 0600–1499: Segelschiffe; Nr. 1500–1999 und Nr. 5100–5999: übrige
+Schiffe
 2.
-Rhein: Nr. 2000 – 2999
+Rhein: Nr. 2000–2999
 3.
-Limmat: Nr. 3000 – 3999
+Limmat: Nr. 3000–3999
 4.
-Aare: Nr. 4000 – 4999
-5. * Reuss: Nr. 5000 – 5099
+Aare: Nr. 4000–4999
+5. * Reuss: Nr. 5000–5099
 b)
 Schiffe ohne Standplatz auf oder an öffentlichen Gewässern (Wanderboote):
-Nr. 6000 – 7999
+Nr. 6000–7999
 c)
-Kollektiv-Schiffsausweise: Nr. 8000 – 8050
+Kollektiv-Schiffsausweise: Nr. 8000–8050
 d)
-Unverzollte Schiffe: Nr. 90000 – 90100
+Unverzollte Schiffe: Nr. 90000–90100
 § 3
 
 Zulassung von Schiffen auf dem Hallwilersee
 a) Mit Standplatz
 1 Auf dem Hallwilersee wird die Zulassungsbewilligung für Schiffe mit Standplatz
-auf oder am See mit der Zuteilung der Kennzeichen der Serie Nr. 1–1999 oder Nr.
-5100–5999 und der Abgabe des eidgenössischen Schiffsausweises erteilt. Inhaber
+auf oder am See mit der Zuteilung der Kennzeichen der Serie Nr. 1–1999 oder
+Nr. 5100–5999 und der Abgabe des eidgenössischen Schiffsausweises erteilt. Inhaber
 einer Bewilligung müssen natürliche Personen sein. Ausnahmen können bei öffentlichen Diensten und Wassersportvereinen gemacht werden. *
 2 Segelschiffe, die auf dem Hallwilersee ohne Verbrennungsmotor zugelassen sind,
-einen solchen jedoch beim Einsatz auf anderen Gewässern verwenden können, dürfen den Motor auf dem Hallwilersee nicht mitführen. Diese Auflage ist im Schiffsausweis einzutragen.
-3 Das Strassenverkehrsamt führt nach Ausschöpfung der Kontingente gemäss § 5
-des Einführungsgesetzes zum Bundesgesetz über die Binnenschifffahrt eine Warteliste. Unter das festgesetzte Kontingent für Segelschiffe fallen auch solche mit
-Elektromotoren. Für den Eintrag und die Bewilligungserteilung ist die Reihenfolge
-der Anmeldungen massgebend. Beim Freiwerden eines Platzes verfällt die Bewilligungszusicherung, wenn der an die Reihe kommende Gesuchsteller nicht innert
-sechs Monaten ein Schiff immatrikuliert.
+einen solchen jedoch beim Einsatz auf anderen Gewässern verwenden können, dürfen
+den Motor auf dem Hallwilersee nicht mitführen. Diese Auflage ist im Schiffsausweis
+einzutragen.
+3 Das Strassenverkehrsamt führt nach Ausschöpfung der Kontingente gemäss § 5 des
+Einführungsgesetzes zum Bundesgesetz über die Binnenschifffahrt eine Warteliste.
+Unter das festgesetzte Kontingent für Segelschiffe fallen auch solche mit Elektromotoren. Für den Eintrag und die Bewilligungserteilung ist die Reihenfolge der Anmeldungen massgebend. Beim Freiwerden eines Platzes verfällt die Bewilligungszusicherung, wenn der an die Reihe kommende Gesuchsteller nicht innert sechs Monaten ein
+Schiff immatrikuliert.
 4 Wird ein Schiff ausser Verkehr gesetzt und nicht innert einem Jahr wieder immatrikuliert oder durch ein anderes ersetzt, so verfällt die Zulassungsbewilligung. *
 5 Die Zulassungsbewilligung lautet auf die im Schiffsausweis eingetragene Person
-und ist nicht übertragbar. Davon ausgenommen ist die Übertragung auf den Ehegatten, den eingetragenen Partner, eine einzelne Person innerhalb der Verwandtschaft
-in gerader Linie oder beim Bootsgewerbe mit Geschäftsübergabe. *
+und ist nicht übertragbar. Davon ausgenommen ist die Übertragung auf den Ehegatten,
+den eingetragenen Partner, eine einzelne Person innerhalb der Verwandtschaft in gerader Linie oder beim Bootsgewerbe mit Geschäftsübergabe. *
 
 2
 
 997.111
-6 Wird ein Halterwechsel gemäss Art. 97 Abs. 3 der bundesrätlichen Verordnung
+6 Wird ein Halterwechsel gemäss Art. 97 Abs. 3 der bundesrätlichen Verordnung über
 
-über die Schifffahrt auf schweizerischen Gewässern vom 8. November 1978 1) nicht
-gemeldet und dadurch die Zulassungsbewilligung missbräuchlich verwendet, so ist
-diese zu entziehen.
+die Schifffahrt auf schweizerischen Gewässern vom 8. November 1978 1) nicht gemeldet und dadurch die Zulassungsbewilligung missbräuchlich verwendet, so ist diese
+zu entziehen.
 § 4
 b) Ohne Standplatz
 1 Immatrikulierte Ruderboote und nicht kennzeichnungspflichtige Schiffe dürfen auf
 dem Hallwilersee ohne besondere Bewilligung verkehren.
-2 Schiffe mit Verbrennungsmotoren, die auf dem Hallwilersee keinen Standplatz
-haben, sind auf ihm nicht zugelassen. *
+2 Schiffe mit Verbrennungsmotoren, die auf dem Hallwilersee keinen Standplatz haben, sind auf ihm nicht zugelassen. *
 3 Segelschiffe ohne Standplatz auf dem Hallwilersee dürfen auf diesem nur mit einer
 zusätzlichen Saisonbewilligung verkehren. *
 4 Bei Segelregatten auf dem Hallwilersee wird die Zulassung für Segelschiffe ohne
@@ -113,17 +114,15 @@ Standplatz auf dem See mit der nautischen Bewilligung erteilt. *
 Ausnahmen von der Beschränkung der Schiffsgrösse *
 1 Die in § 4 des Einführungsgesetzes zum Bundesgesetz über die Binnenschifffahrt
 enthaltenen Höchstmasse gelten nicht für Güterschiffe, Schiffe der öffentlichen
-Dienste und für Forschungszwecke, schwimmende Geräte für Arbeiten auf dem
-Wasser, Weidlinge, Rennruderboote, Übersetzboote der Pontonier- und Wasserfahrvereine auf Flüssen sowie für Drachenboote mit einer Bewilligung für nautische
-Veranstaltungen. *
-2 Das Strassenverkehrsamt kann beim Vorliegen triftiger Gründe für die Berufsfischer Ausnahmen von den gesetzlichen Höchstmassen und für Schiffe zum gewerbsmässigen Fahrschulunterricht Ausnahmen von der Höhe mit festen Aufbauten
-von mehr als 1,5 m über der Wasserlinie bewilligen. *
+Dienste und für Forschungszwecke, schwimmende Geräte für Arbeiten auf dem Wasser, Weidlinge, Rennruderboote, Übersetzboote der Pontonier- und Wasserfahrvereine auf Flüssen sowie für Drachenboote mit einer Bewilligung für nautische Veranstaltungen. *
+2 Das Strassenverkehrsamt kann beim Vorliegen triftiger Gründe für die Berufsfischer
+Ausnahmen von den gesetzlichen Höchstmassen und für Schiffe zum gewerbsmässigen Fahrschulunterricht Ausnahmen von der Höhe mit festen Aufbauten von mehr als
+1,5 m über der Wasserlinie bewilligen. *
 § 6
 
 Fährbetrieb
 a) Bewilligungspflicht
-1 Bau und Betrieb einer Fähre bedürfen der Bewilligung des Departements Bau,
-Verkehr und Umwelt. *
+1 Bau und Betrieb einer Fähre bedürfen der Bewilligung des Departements Bau, Verkehr und Umwelt. *
 2 Die Ufergemeinden sind vor dem Entscheid anzuhören.
 § 7
 b) Voraussetzungen, Bedingungen und Auflagen
@@ -131,7 +130,8 @@ b) Voraussetzungen, Bedingungen und Auflagen
 a)
 ein genügendes Bedürfnis besteht;
 b)
-der Inhaber des Fährbetriebes für einen einwandfreien Betrieb die erforderliche Gewähr bietet;
+der Inhaber des Fährbetriebes für einen einwandfreien Betrieb die erforderliche
+Gewähr bietet;
 c)
 die Fährleute geeignet sind;
 d)
@@ -149,9 +149,7 @@ Bau und Ausrüstung der Fähre sowie der Landungsanlagen, des Unterhaltes und de
 Kontrolle, verbunden werden.
 § 8
 Flosse
-1 Das Fahren mit Flossen mit einer Seitenlänge von mehr als 2,5 m sowie deren
-vorübergehendes Stationieren und Verankern bedarf einer Bewilligung des Departements Bau, Verkehr und Umwelt. Die Flosse sind vor dem Einsatz durch das
-Strassenverkehrsamt zu prüfen. *
+1 Das Fahren mit Flossen mit einer Seitenlänge von mehr als 2,5 m sowie deren vorübergehendes Stationieren und Verankern bedarf einer Bewilligung des Departements Bau, Verkehr und Umwelt. Die Flosse sind vor dem Einsatz durch das Strassenverkehrsamt zu prüfen. *
 2 Mit der Bewilligung können Bedingungen und Auflagen, insbesondere betreffend
 Bau und Ausrüstung, Haftpflichtversicherung, Rettungsmaterial und Stationieren,
 verbunden werden.
@@ -159,40 +157,41 @@ verbunden werden.
 § 9*
 Schiffe mit besonderen Antriebsanlagen oder Bauarten
 1 Beim Auftreten von Schiffen mit bisher in der Kleinschifffahrt nicht üblichen oder
-neuen Antriebsanlagen oder Bauarten trifft das Departement Volkswirtschaft und
-Inneres vorläufige Anordnungen.
+neuen Antriebsanlagen oder Bauarten trifft das Departement Volkswirtschaft und Inneres vorläufige Anordnungen.
 
 3. Beschränkungen der Schifffahrt
 § 10
 
-Allgemeines Fahrverbot, Verbot für Schiffe mit Maschinenantrieb und
-Segelschiffe
+Allgemeines Fahrverbot, Verbot für Schiffe mit Maschinenantrieb und Segelschiffe
 1 Das Fahren mit Schiffen und Schwimmkörpern jeder Art ist verboten:
 a)
 auf dem Hallwilersee:
-1. * im Bereich vor dem Boniswiler Ried, begrenzt durch die Bojenfelder
-Alliswil – Südspitze Risle-Wald, im Bereich der UNESCO-PfahlbauFundstelle Beinwil-Ägelmoos, begrenzt durch das Bojenfeld Ägelmoos,
-und im Bereich Erlenhölzli, begrenzt durch das Bojenfeld Teufenbach –
+1. * im Bereich vor dem Boniswiler Ried, begrenzt durch die Bojenfelder Alliswil – Südspitze Risle-Wald, im Bereich der UNESCO-Pfahlbau-Fundstelle Beinwil-Ägelmoos, begrenzt durch das Bojenfeld Ägelmoos, und
+im Bereich Erlenhölzli, begrenzt durch das Bojenfeld Teufenbach –
 Moos;
 2.
 auf dem öffentlichen Badeanlagen vorgelagerten Wasserstreifen von
 150 m, ausgenommen sind Badegeräte;
-b) * auf dem Aabach im Bereich des Wassergrabens um das Schloss Hallwil ganzjährig sowie zwischen dem Ausfluss aus dem See und dem Schloss im Zeitraum vom 1. April bis 30. Juni;
+b) * auf dem Aabach im Bereich des Wassergrabens um das Schloss Hallwil sowie
+zwischen dem Ausfluss aus dem See und dem Schloss;
 c) * auf dem Flachsee Unterlunkhofen, ausgenommen das Durchfahren der 25 m
-breiten Fahrrinne entlang des linken Ufers im Zeitraum vom 1. April bis
-15. Oktober;
+breiten Fahrrinne entlang des linken Ufers im Zeitraum vom 1. April bis 15. Oktober;
+d) * auf der Reuss zwischen der Kantonsgrenze Jonen und der Brücke Rottenschwil
+vom 1. November bis 15. März, und von der Brücke Rottenschwil bis zur Einmündung des Unterwasserkanals des Kraftwerks Bremgarten-Bruggmühle vom
+16. Oktober bis 31. März;
 
 4
 
 997.111
-d) * auf der Reuss zwischen der Kantonsgrenze Jonen und der Brücke Rottenschwil vom 1. November bis 15. März, und von der Brücke Rottenschwil bis
-zur Einmündung des Unterwasserkanals des Kraftwerks BremgartenBruggmühle vom 16. Oktober bis 31. März;
 e)
-auf den Altläufen der Reuss;
 f)
+g) *
+h) *
+
+auf den Altläufen der Reuss;
 auf den Moorseen;
-g) * auf dem Egelsee (Bergdietikon);
-h) * 300 m oberhalb und 100 m unterhalb von Kraftwerken und Stauwehren, ausgenommen für Schiffe zum Übersetzen bei Kahnrampen und zum Schleusen;
+auf dem Egelsee (Bergdietikon);
+300 m oberhalb und 100 m unterhalb von Kraftwerken und Stauwehren, ausgenommen für Schiffe zum Übersetzen bei Kahnrampen und zum Schleusen;
 i) * auf neuen und reaktivierten Seitenarmen der Flüsse nach Publikation gemäss
 § 16.
 2 Der Verkehr von Schiffen mit Maschinenantrieb ist untersagt:
@@ -201,28 +200,27 @@ auf der Reuss;
 b)
 auf dem Aabach.
 3 Der Klingnauer Stausee darf mit Segelschiffen nicht befahren werden.
-4 Vorbehalten bleiben notwendige Fahrten für: *
+4
+Vorbehalten bleiben notwendige Fahrten für: *
 a)
 den Unterhalt der Gewässer und die Aufsicht;
-b) * Forschungszwecke mit Bewilligung des Departements Bau, Verkehr und
-Umwelt;
+b) * Forschungszwecke mit Bewilligung des Departements Bau, Verkehr und Umwelt;
 c) * die Fischereibewirtschaftung mit Bewilligung des Departements Bau, Verkehr
 und Umwelt;
 d)
 den Rettungsdienst sowie Übungen im Rahmen der Hochwasseralarmorganisation;
 e) * militärische Übungen;
-f) * polizeiliche Übungen und Einsätze.
+f) * polizeiliche Übungen und Einsätze;
+g) * die Zufahrt zu bewilligten Schiffsliegeplätzen mit Bewilligung des Departements Bau, Verkehr und Umwelt.
 § 10bis * Abstand von Uferröhrichten und Seerosen *
-1 Vom 1. März bis 31. August haben Schiffsführer gegenüber Flussuferröhrichten
-einen Abstand von mindestens 10 m einzuhalten. *
+1 Vom 1. März bis 31. August haben Schiffsführer gegenüber Flussuferröhrichten einen Abstand von mindestens 10 m einzuhalten. *
 2 Auf dem Hallwilersee gilt für Schiffe und Schwimmkörper jeder Art gegenüber
 Röhrichten und Seerosenbeständen ganzjährig der bundesrechtliche Abstand von
 25 m 1). *
 3 Vorbehalten bleiben der notwendige Zugang zu bewilligten Anlagen und die Ausnahmen gemäss § 10 Abs. 4. *
 § 11
 Einsetzen und Verwenden von Segelbrettern
-1 Auf dem Hallwilersee dürfen Segelbretter in Naturschutz-, Schilf- und Seerosengebieten sowie in öffentlichen Badeanlagen nicht eingesetzt und an Land gebracht
-werden. *
+1 Auf dem Hallwilersee dürfen Segelbretter in Naturschutz-, Schilf- und Seerosengebieten sowie in öffentlichen Badeanlagen nicht eingesetzt und an Land gebracht werden. *
 
 1)
 
@@ -246,10 +244,9 @@ auf dem Klingnauer Stausee.
 1 Die Verwendung von Drachensegelbrettern ist auf allen Gewässern verboten.
 § 12
 Verwendung von Wellenbrettern und ähnlichen Geräten
-1 Das Wakeboarden und das Fahren mit Wasserski ist ausschliesslich in den am
-Rhein signalisierten Abschnitten zulässig. *
-2 Auf fliessenden Gewässern ist die Verwendung von Wellenbrettern, die ortsfest
-angebracht sind, gestattet. Sie sind nach der Benützung einzuziehen. *
+1 Das Wakeboarden und das Fahren mit Wasserski ist ausschliesslich in den am Rhein
+signalisierten Abschnitten zulässig. *
+2 Auf fliessenden Gewässern ist die Verwendung von Wellenbrettern, die ortsfest angebracht sind, gestattet. Sie sind nach der Benützung einzuziehen. *
 § 13
 Verwendung von Modellschiffen, Modellflugzeugen und Drohnen *
 1 Im Rahmen des Gemeingebrauchs und des Bundesrechts ist die Verwendung von
@@ -261,28 +258,24 @@ Höchstgeschwindigkeit
 1 Die Höchstgeschwindigkeit für Schiffe mit Maschinenantrieb beträgt, unter Vorbehalt der besonderen bundesrechtlichen Vorschriften für die Häfen und Uferzonen,
 20 km/h und auf Stauseen 10 km/h.
 1bis Von den Geschwindigkeitsbeschränkungen ausgenommen sind, unabhängig von
-der Tageszeit, die Schiffe der Polizei und der Rettungsdienste. Zudem kann das
-Strassenverkehrsamt im Rahmen von Schiffsprüfungen die Höchstgeschwindigkeit
-überschreiten. *
-2 Auf fliessenden Gewässern ist die Höchstgeschwindigkeit gegenüber dem Ufer
-massgebend.
+der Tageszeit, die Schiffe der Polizei und der Rettungsdienste. Zudem kann das Strassenverkehrsamt im Rahmen von Schiffsprüfungen die Höchstgeschwindigkeit überschreiten. *
+2 Auf fliessenden Gewässern ist die Höchstgeschwindigkeit gegenüber dem Ufer massgebend.
 § 15
 Wassern und Anlegen auf der Reuss im Bereich des Flachsees
-1 Das Wassern von Schiffen auf der Reuss zwischen der Brücke Rottenschwil und
-den Geisshöfen ist nur von den militärischen Aufrüstplätzen linksufrig der Reuss aus
-gestattet.
-2 Das Anlegen von Schiffen ist nur an Bootsstegen und den dafür vorgesehenen
-Stellen mit Anbindevorrichtung gestattet.
+1 Das Wassern von Schiffen auf der Reuss zwischen der Brücke Rottenschwil und den
+Geisshöfen ist nur von den militärischen Aufrüstplätzen linksufrig der Reuss aus gestattet.
+2 Das Anlegen von Schiffen ist nur an Bootsstegen und den dafür vorgesehenen Stellen mit Anbindevorrichtung gestattet.
 
 6
 
 997.111
 § 16
 Veröffentlichung von Verkehrsbeschränkungen
-1 Verkehrsbeschränkungen sind im Amtsblatt des Kantons Aargau zu veröffentlichen, wenn sie länger als 30 Tage dauern sollen.
+1 Verkehrsbeschränkungen sind im Amtsblatt des Kantons Aargau zu veröffentlichen,
+wenn sie länger als 30 Tage dauern sollen.
 2 Gegen Verkehrsbeschränkungen kann innert 30 Tagen seit der Veröffentlichung
-Einsprache erhoben werden. Gegen Einspracheentscheide kann innert 30 Tagen
-beim Regierungsrat Beschwerde geführt werden. *
+Einsprache erhoben werden. Gegen Einspracheentscheide kann innert 30 Tagen beim
+Regierungsrat Beschwerde geführt werden. *
 3 Die Kosten für die Signalisation und die Veröffentlichung wegen Bauarbeiten oder
 Bauten werden den Verursachern in Rechnung gestellt.
 
@@ -297,15 +290,14 @@ Strand- und ähnliche kleine Vergnügungsboote, und Ruderboote haben unverzügli
 die nächsten windgeschützten Anlegestellen anzulaufen.
 § 18
 Rettungsdienst auf dem Hallwilersee
-1 Auf dem Hallwilersee wird der Rettungsdienst vom 1. Mai bis 30. September
-durch private Institutionen aufrechterhalten. Die Kantonspolizei kann Beginn und
-Ende der Einsatzdauer abweichend festlegen, wenn die Verhältnisse es erfordern. *
+1 Auf dem Hallwilersee wird der Rettungsdienst vom 1. Mai bis 30. September durch
+private Institutionen aufrechterhalten. Die Kantonspolizei kann Beginn und Ende der
+Einsatzdauer abweichend festlegen, wenn die Verhältnisse es erfordern. *
 2 Dem Rettungsdienst obliegen:
 a)
 die Überwachung des Sees bei Sturmwarnung;
 b)
-die Hilfeleistung auf dem See gegenüber Personen, die in Not geraten sind,
-sowie bei Unfällen jeder Art;
+die Hilfeleistung auf dem See gegenüber Personen, die in Not geraten sind, sowie bei Unfällen jeder Art;
 c) * die sofortige Benachrichtigung der Kantonspolizei, wenn Personen vermisst
 werden oder ertrunken sind;
 d) * die Unterstützung der Kantonspolizei bei Suchaktionen;
@@ -315,15 +307,14 @@ die Ausbildung der Rettungsmannschaften.
 § 19
 Auferlegung der Rettungskosten
 1 Aus Seenot geretteten Personen werden in der Regel keine Kosten auferlegt, sofern
-sie die Vorschriften über die Schifffahrt beachtet und den Anordnungen der Kantonspolizei und des Rettungsdienstes Folge geleistet haben. Vorbehalten bleibt die
-Auferlegung der Kosten bei schwierigen und Zeit raubenden Bergungseinsätzen.
+sie die Vorschriften über die Schifffahrt beachtet und den Anordnungen der Kantonspolizei und des Rettungsdienstes Folge geleistet haben. Vorbehalten bleibt die Auferlegung der Kosten bei schwierigen und Zeit raubenden Bergungseinsätzen.
 
 7
 
 997.111
-2 Über die Auferlegung der Rettungskosten entscheidet die Kantonspolizei auf An-
+2 Über die Auferlegung der Rettungskosten entscheidet die Kantonspolizei auf Antrag
 
-trag des Rettungsdienstes. *
+des Rettungsdienstes. *
 
 5. Steuern
 § 20
@@ -338,18 +329,16 @@ Fälligkeit der Steuern
 1 Die Jahressteuer wird Ende März fällig. Die Zahlungsfrist beträgt 30 Tage.
 § 22
 Verwirkung
-1 Forderungen auf Nachzahlung oder Rückerstattung von Steuern sind verwirkt,
-wenn sie nicht innert 5 Jahren nach Eintritt der Fälligkeit geltend gemacht werden.
+1 Forderungen auf Nachzahlung oder Rückerstattung von Steuern sind verwirkt, wenn
+sie nicht innert 5 Jahren nach Eintritt der Fälligkeit geltend gemacht werden.
 § 23
 Ermässigung
-1
-Gebrechlichen werden die Steuern ermässigt, wenn sie nicht in guten wirtschaftlichen Verhältnissen leben.
+1 Gebrechlichen werden die Steuern ermässigt, wenn sie nicht in guten wirtschaftlichen Verhältnissen leben.
 
 6. Gebühren
 § 24
 Praktische Prüfungen
-1 Die Prüfungsgebühren werden nach dem zeitlichen Aufwand festgesetzt. Der
-Stundenansatz beträgt Fr. 125.–. *
+1 Die Prüfungsgebühren werden nach dem zeitlichen Aufwand festgesetzt. Der Stundenansatz beträgt Fr. 125.–. *
 2 Das Strassenverkehrsamt setzt die Dauer der Schiffs- und Schiffsführerprüfungen
 fest.
 3 Bei auswärtigen Prüfungen werden die Dienstkilometer und Zuschläge auf Prüfungsgebühren wie folgt berechnet: *
@@ -360,7 +349,8 @@ b)
 Zuschläge
 nach Aufwand 10–25 % der Prüfungsgebühr
 4 Bei der Abnahme von mehreren Schiffen oder Schiffsprüfungen am gleichen Ort
-oder am gleichen Tag werden die Kilometerentschädigung und die Zuschläge gemäss Absatz 3 verursachergerecht verteilt. *
+oder am gleichen Tag werden die Kilometerentschädigung und die Zuschläge gemäss
+Absatz 3 verursachergerecht verteilt. *
 
 8
 
@@ -378,12 +368,10 @@ Fr. 30.–
 1 Bei unentschuldigtem oder zu spät entschuldigtem Fernbleiben von einer Prüfung
 ist die Gebühr für die reservierte Zeit zu entrichten.
 § 27 * Schiffsführerausweise
-1
-Die Gebühren für Schiffsführerausweise betragen:
+1 Die Gebühren für Schiffsführerausweise betragen:
 a) * Schiffsführerausweis
 b) * Duplikat, internationaler Schiffsführerausweis
-c) * Eintrag einer weiteren Kategorie in den Schiffsführerausweis, Umschreibung eines ausserkantonalen oder
-eidgenössischen Schiffsführerausweises, Namensänderung oder Einbürgerung
+c) * Eintrag einer weiteren Kategorie in den Schiffsführerausweis, Umschreibung eines ausserkantonalen oder eidgenössischen Schiffsführerausweises, Namensänderung oder Einbürgerung
 d)
 Eintragung von Adressänderungen und Auflagen
 § 28 * Schiffsausweise
@@ -435,9 +423,7 @@ Fr. 20.– bis Fr. 200.–
 b) * Auftrag an die Polizei zum Einzug von Ausweisen
 Fr. 125.–
 c) * Zeitaufwändige Nachforschungen, zusätzliche Umtriebe
-beim Bezug von Schiffssteuern, Gebühren und damit
-zusammenhängenden Auskunftserteilungen sowie die
-Zustellung von nicht abgeholten Postsendungen
+beim Bezug von Schiffssteuern, Gebühren und damit zusammenhängenden Auskunftserteilungen sowie die Zustellung von nicht abgeholten Postsendungen
 bis Fr. 200.–
 d) * …
 § 32
@@ -451,11 +437,12 @@ erteilt werden oder verweigert werden müssen, werden ermässigt.
 § 33
 Steuerpflicht
 1 Die Steuerpflicht beginnt mit der Zuteilung der aargauischen Kennzeichen oder in
-dem Zeitpunkt, in dem ein Schiff mit aargauischen Kennzeichen hätte versehen
-werden müssen.
-2 Für die Rheinschiffe, die im eidgenössischen Schiffsregister eingetragen sind, beginnt die Steuerpflicht mit der Registrierung im Schiffsregisteramt oder im Zeitpunkt der Registrierungspflicht. *
+dem Zeitpunkt, in dem ein Schiff mit aargauischen Kennzeichen hätte versehen werden müssen.
+2 Für die Rheinschiffe, die im eidgenössischen Schiffsregister eingetragen sind, beginnt die Steuerpflicht mit der Registrierung im Schiffsregisteramt oder im Zeitpunkt
+der Registrierungspflicht. *
 3 Wird ein Schiff ausser Verkehr und unter dem gleichen Kennzeichen ein neues
-Schiff in Verkehr gesetzt, so ist die Steuer für das Schiff mit dem höheren Steuertarif zu entrichten. *
+Schiff in Verkehr gesetzt, so ist die Steuer für das Schiff mit dem höheren Steuertarif
+zu entrichten. *
 § 34
 Verrechnung
 1 Beim Wechsel des Schiffes oder der Kennzeichen werden dem gleichen Halter die
@@ -464,23 +451,22 @@ bezahlten und nicht verfallenen Steuern angerechnet.
 10
 
 997.111
-2 Beim Halterwechsel erfolgt eine Verrechnung nur mit schriftlicher Zustimmung
+2 Beim Halterwechsel erfolgt eine Verrechnung nur mit schriftlicher Zustimmung des
 
-des bisherigen Halters.
+bisherigen Halters.
 § 35
 Bezug
 1 Die Steuern und Gebühren können durch Vorauszahlung, Barzahlung oder durch
 Zustellung einer Rechnung oder Nachnahme erhoben werden. Bei Nachnahmezustellung werden die Postspesen in Rechnung gestellt.
-2 Bei der Berechnung der Steuern und Gebühren werden Bruchteile von Franken
-auf- oder abgerundet.
+2 Bei der Berechnung der Steuern und Gebühren werden Bruchteile von Franken aufoder abgerundet.
 § 36
 Rückerstattung, Gutschrift
 1 Bezahlte und nicht verfallene Steuern werden bei Rückgabe des Schiffsausweises
 zurückerstattet oder gutgeschrieben. Gutschriften sind auf Verlangen zurückzuerstatten.
 2 Gutschriften werden bei einer Mutation verrechnet.
-3 Die Rückerstattung der Hälfte der Steuer oder die Gutschrift erfolgt dann, wenn
-der Schiffsausweis spätestens am ersten Arbeitstag im Monat August hinterlegt oder
-der Post übergeben wird.
+3 Die Rückerstattung der Hälfte der Steuer oder die Gutschrift erfolgt dann, wenn der
+Schiffsausweis spätestens am ersten Arbeitstag im Monat August hinterlegt oder der
+Post übergeben wird.
 4 Vom Rückerstattungsbetrag werden die Postspesen abgezogen.
 
 8. Verschiedene Vorschriften
@@ -496,12 +482,12 @@ des Einführungsgesetzes zum Bundesgesetz über die Binnenschifffahrt.
 Schleppangelfischerei auf dem Hallwilersee
 1 Schiffe mit Maschinenantrieb, auf denen die Schleppangelfischerei ausgeübt wird,
 dürfen gestützt auf Art. 53 Abs. 1 lit. a der bundesrätlichen Verordnung über die
-Schifffahrt auf schweizerischen Gewässern vom 8. November 1978 1) auch in der
-inneren Uferzone von 150 m verkehren.
+Schifffahrt auf schweizerischen Gewässern vom 8. November 1978 1) auch in der inneren Uferzone von 150 m verkehren.
 § 39
 Ausnahme vom Nachtfahrverbot auf dem Hallwilersee
 1 Für Berufsfischer auf dem Hallwilersee gilt im Berufseinsatz das Nachtfahrverbot
 gemäss § 7 Abs. 1 des Einführungsgesetzes zum Bundesgesetz über die Binnenschifffahrt nicht.
+
 1)
 
 SR 747.201.1
@@ -511,8 +497,7 @@ SR 747.201.1
 997.111
 § 40
 Anforderungen an Fahr- und Segelschulen
-1 Die Bewilligung für die Eröffnung einer Fahr- oder Segelschule jeder Art wird
-erteilt, wenn der Inhaber:
+1 Die Bewilligung für die Eröffnung einer Fahr- oder Segelschule jeder Art wird erteilt, wenn der Inhaber:
 a)
 das 20. Altersjahr vollendet hat;
 b)
@@ -522,8 +507,8 @@ c) * sich über die notwendigen fachlichen, methodischen und pädagogischen Vora
 Segelschule.
 3 In der Fahr- oder Segelschule muss eine vollständige theoretische und praktische
 Ausbildung nach pädagogischen und methodischen Grundsätzen geboten werden.
-4 Die Bewilligung nach Absatz 1 ist nach erfolgloser Verwarnung zu entziehen,
-wenn Missstände vorliegen, die eine zweckmässige Ausbildung oder eine einwandfreie Geschäftsführung in Frage stellen.
+4 Die Bewilligung nach Absatz 1 ist nach erfolgloser Verwarnung zu entziehen, wenn
+Missstände vorliegen, die eine zweckmässige Ausbildung oder eine einwandfreie Geschäftsführung in Frage stellen.
 § 41 *
 
 Zuständigkeit
@@ -545,8 +530,7 @@ b) * die Koordination des Rettungsdienstes auf dem Hallwilersee mit den Ufergeme
 § 43 * c) Departement Bau, Verkehr und Umwelt
 1 Das Departement Bau, Verkehr und Umwelt ist zuständig für:
 a)
-die Stationierung von Schiffen und die Bewilligung von Standplätzen auf
-öffentlichen Gewässern,
+die Stationierung von Schiffen und die Bewilligung von Standplätzen auf öffentlichen Gewässern,
 b)
 die Erteilung von Bewilligungen für nautische Veranstaltungen,
 c)
@@ -567,8 +551,7 @@ f) * die Prüfung und Vorbereitung des Erlasses von Verboten der Schifffahrt, na
 sind auf Aufforderung hin auszutauschen. Gleichzeitig erfolgt die Zuteilung der
 Kennzeichen nach § 2.
 2 Muss einem im Verkehr stehenden Schiff ein neues Kennzeichen gemäss § 2 zugeteilt werden, so wird der Schiffsausweis kostenlos ausgestellt.
-3 Die Schiffssteuer für das Jahr 1981 wird nach abgeschlossener Datenerfassung
-eingefordert.
+3 Die Schiffssteuer für das Jahr 1981 wird nach abgeschlossener Datenerfassung eingefordert.
 § 45
 Aufhebung bisherigen Rechts
 1 Es sind aufgehoben:
@@ -600,7 +583,6 @@ AGS Bd. 10 S. 136
 13
 
 997.111
-
 § 46
 Inkrafttreten
 1 Diese Verordnung ist in der Gesetzessammlung zu publizieren und tritt am 1. April
@@ -617,7 +599,6 @@ SIEBER
 14
 
 997.111
-
 Änderungstabelle - Nach Beschluss
 Beschluss
 12.03.1984
@@ -682,6 +663,8 @@ Beschluss
 01.05.2019
 01.05.2019
 01.05.2019
+01.05.2019
+01.05.2019
 
 Inkrafttreten
 01.04.1984
@@ -729,6 +712,8 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.01.2009
+01.07.2019
+01.07.2019
 01.07.2019
 01.07.2019
 01.07.2019
@@ -810,6 +795,8 @@ Ingress
 § 10 Abs. 1, lit. i)
 § 10 Abs. 4
 § 10 Abs. 4, lit. b)
+§ 10 Abs. 4, lit. c)
+§ 10 Abs. 4, lit. e)
 
 Änderung
 geändert
@@ -874,70 +861,74 @@ geändert
 eingefügt
 geändert
 geändert
+geändert
+geändert
 
 AGS Fundstelle
-AGS Bd. 11 S. 162
-AGS Bd. 11 S. 162
-AGS Bd. 13 S. 101
-AGS Bd. 13 S. 101
-AGS Bd. 14 S. 73
-AGS Bd. 14 S. 73
-AGS Bd. 14 S. 73
-AGS Bd. 14 S. 73
-AGS Bd. 14 S. 73
-AGS Bd. 14 S. 73
-AGS Bd. 14 S. 73
-AGS 1996 S. 64
-AGS 1996 S. 64
-AGS 1996 S. 64
-AGS 1996 S. 64
-AGS 1996 S. 64
-AGS 1996 S. 64
-AGS 1996 S. 64
-AGS 1996 S. 64
-AGS 1996 S. 64
-AGS 2002 S. 72
-AGS 2002 S. 72
-AGS 2002 S. 72
-AGS 2002 S. 72
-AGS 2002 S. 72
-AGS 2002 S. 72
-AGS 2002 S. 72
-AGS 2002 S. 72
-AGS 2002 S. 72
-AGS 2002 S. 72
-AGS 2002 S. 72
-AGS 2002 S. 72
-AGS 2002 S. 72
-AGS 2002 S. 72
-AGS 2002 S. 72
-AGS 2002 S. 72
-AGS 2002 S. 72
-AGS 2002 S. 72
-AGS 2005 S. 465
-AGS 2005 S. 465
-AGS 2006 S. 312
-AGS 2006 S. 312
-AGS 2006 S. 312
-AGS 2006 S. 312
-AGS 2008 S. 476
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
+Bd. 11 S. 162
+Bd. 11 S. 162
+Bd. 13 S. 101
+Bd. 13 S. 101
+Bd. 14 S. 73
+Bd. 14 S. 73
+Bd. 14 S. 73
+Bd. 14 S. 73
+Bd. 14 S. 73
+Bd. 14 S. 73
+Bd. 14 S. 73
+1996 S. 64
+1996 S. 64
+1996 S. 64
+1996 S. 64
+1996 S. 64
+1996 S. 64
+1996 S. 64
+1996 S. 64
+1996 S. 64
+2002 S. 72
+2002 S. 72
+2002 S. 72
+2002 S. 72
+2002 S. 72
+2002 S. 72
+2002 S. 72
+2002 S. 72
+2002 S. 72
+2002 S. 72
+2002 S. 72
+2002 S. 72
+2002 S. 72
+2002 S. 72
+2002 S. 72
+2002 S. 72
+2002 S. 72
+2002 S. 72
+2005 S. 465
+2005 S. 465
+2006 S. 312
+2006 S. 312
+2006 S. 312
+2006 S. 312
+2008 S. 476
+2019/3-11
+2019/3-11
+2019/3-11
+2019/3-11
+2019/3-11
+2019/3-11
+2019/3-11
+2019/3-11
+2019/3-11
+2019/3-11
+2019/3-11
+2019/3-11
+2019/3-11
+2019/3-11
+2019/3-11
+2019/3-11
+2019/3-11
+2019/3-11
+2019/3-11
 
 15
 
@@ -970,8 +961,9 @@ Beschluss
 01.05.2019
 01.05.2019
 01.05.2019
-01.05.2019
-01.05.2019
+14.06.2023
+14.06.2023
+14.06.2023
 
 16
 
@@ -1003,12 +995,11 @@ Inkrafttreten
 01.07.2019
 01.07.2019
 01.07.2019
-01.07.2019
-01.07.2019
+01.07.2023
+01.07.2023
+01.07.2023
 
 Element
-§ 10 Abs. 4, lit. c)
-§ 10 Abs. 4, lit. e)
 § 10 Abs. 4, lit. f)
 § 10bis
 § 10bis Abs. 1
@@ -1036,10 +1027,11 @@ Element
 § 43 Abs. 1, lit. e)
 § 43 Abs. 1, lit. f)
 Anhang 997.111
+§ 10 Abs. 1, lit. b)
+§ 10 Abs. 4, lit. f)
+§ 10 Abs. 4, lit. g)
 
 Änderung
-geändert
-geändert
 eingefügt
 Titel geändert
 geändert
@@ -1067,40 +1059,43 @@ geändert
 geändert
 eingefügt
 aufgehoben
+geändert
+geändert
+eingefügt
 
 AGS Fundstelle
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
+2019/3-11
+2019/3-11
+2019/3-11
+2019/3-11
+2019/3-11
+2019/3-11
+2019/3-11
+2019/3-11
+2019/3-11
+2019/3-11
+2019/3-11
+2019/3-11
+2019/3-11
+2019/3-11
+2019/3-11
+2019/3-11
+2019/3-11
+2019/3-11
+2019/3-11
+2019/3-11
+2019/3-11
+2019/3-11
+2019/3-11
+2019/3-11
+2019/3-11
+2019/3-11
+2019/3-11
+2023/05-12
+2023/05-12
+2023/05-12
 
 997.111
-
 Änderungstabelle - Nach Paragraph
 Element
 Ingress
@@ -1123,6 +1118,7 @@ Ingress
 §9
 § 10 Abs. 1, lit. a), 1.
 § 10 Abs. 1, lit. b)
+§ 10 Abs. 1, lit. b)
 § 10 Abs. 1, lit. c)
 § 10 Abs. 1, lit. d)
 § 10 Abs. 1, lit. g)
@@ -1135,6 +1131,8 @@ Ingress
 § 10 Abs. 4, lit. c)
 § 10 Abs. 4, lit. e)
 § 10 Abs. 4, lit. f)
+§ 10 Abs. 4, lit. f)
+§ 10 Abs. 4, lit. g)
 § 10bis
 § 10bis
 § 10bis Abs. 1
@@ -1164,7 +1162,6 @@ Ingress
 § 27 Abs. 1, lit. b)
 § 27 Abs. 1, lit. c)
 § 28
-§ 28 Abs. 1, lit. a)
 
 Beschluss
 01.05.2019
@@ -1187,6 +1184,7 @@ Beschluss
 10.08.2005
 01.05.2019
 01.05.2019
+14.06.2023
 01.05.2019
 01.05.2019
 18.05.1992
@@ -1199,6 +1197,8 @@ Beschluss
 01.05.2019
 01.05.2019
 01.05.2019
+14.06.2023
+14.06.2023
 18.05.1992
 01.05.2019
 01.05.2019
@@ -1228,7 +1228,6 @@ Beschluss
 20.02.2002
 20.02.2002
 18.05.1992
-14.02.1996
 
 Inkrafttreten
 01.07.2019
@@ -1251,6 +1250,7 @@ Inkrafttreten
 01.09.2005
 01.07.2019
 01.07.2019
+01.07.2023
 01.07.2019
 01.07.2019
 01.07.1992
@@ -1263,6 +1263,8 @@ Inkrafttreten
 01.07.2019
 01.07.2019
 01.07.2019
+01.07.2023
+01.07.2023
 01.07.1992
 01.07.2019
 01.07.2019
@@ -1292,7 +1294,6 @@ Inkrafttreten
 01.04.2002
 01.04.2002
 01.07.1992
-01.05.1996
 
 Änderung
 geändert
@@ -1320,11 +1321,14 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
 geändert
 eingefügt
 eingefügt
@@ -1356,76 +1360,78 @@ geändert
 geändert
 geändert
 totalrevidiert
-geändert
 
 AGS Fundstelle
-AGS 2019/3-11
-AGS 1996 S. 64
-AGS 1996 S. 64
-AGS 2002 S. 72
-AGS 2002 S. 72
-AGS 2002 S. 72
-AGS Bd. 13 S. 101
-AGS 2006 S. 312
-AGS Bd. 11 S. 162
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2006 S. 312
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2005 S. 465
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS Bd. 14 S. 73
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2005 S. 465
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS Bd. 14 S. 73
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2002 S. 72
-AGS 2019/3-11
-AGS Bd. 14 S. 73
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2008 S. 476
-AGS Bd. 11 S. 162
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2002 S. 72
-AGS 2002 S. 72
-AGS 2002 S. 72
-AGS 2002 S. 72
-AGS 1996 S. 64
-AGS Bd. 14 S. 73
-AGS 1996 S. 64
-AGS 2002 S. 72
-AGS 2002 S. 72
-AGS Bd. 14 S. 73
-AGS 1996 S. 64
+2019/3-11
+1996 S. 64
+1996 S. 64
+2002 S. 72
+2002 S. 72
+2002 S. 72
+Bd. 13 S. 101
+2006 S. 312
+Bd. 11 S. 162
+2019/3-11
+2019/3-11
+2019/3-11
+2019/3-11
+2019/3-11
+2006 S. 312
+2019/3-11
+2019/3-11
+2005 S. 465
+2019/3-11
+2019/3-11
+2023/05-12
+2019/3-11
+2019/3-11
+Bd. 14 S. 73
+2019/3-11
+2019/3-11
+2019/3-11
+2019/3-11
+2005 S. 465
+2019/3-11
+2019/3-11
+2019/3-11
+2019/3-11
+2023/05-12
+2023/05-12
+Bd. 14 S. 73
+2019/3-11
+2019/3-11
+2019/3-11
+2019/3-11
+2019/3-11
+2002 S. 72
+2019/3-11
+Bd. 14 S. 73
+2019/3-11
+2019/3-11
+2019/3-11
+2019/3-11
+2008 S. 476
+Bd. 11 S. 162
+2019/3-11
+2019/3-11
+2019/3-11
+2019/3-11
+2002 S. 72
+2002 S. 72
+2002 S. 72
+2002 S. 72
+1996 S. 64
+Bd. 14 S. 73
+1996 S. 64
+2002 S. 72
+2002 S. 72
+Bd. 14 S. 73
 
 17
 
 997.111
 Element
+§ 28 Abs. 1, lit. a)
 § 28 Abs. 1, lit. b)
 § 28 Abs. 1, lit. c)
 § 28 Abs. 1, lit. d)
@@ -1459,6 +1465,7 @@ Anhang 997.111
 18
 
 Beschluss
+14.02.1996
 20.02.2002
 20.02.2002
 20.02.2002
@@ -1490,6 +1497,7 @@ Beschluss
 01.05.2019
 
 Inkrafttreten
+01.05.1996
 01.04.2002
 01.04.2002
 01.04.2002
@@ -1528,6 +1536,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 totalrevidiert
 Titel geändert
@@ -1552,32 +1561,33 @@ eingefügt
 aufgehoben
 
 AGS Fundstelle
-AGS 2002 S. 72
-AGS 2002 S. 72
-AGS 2002 S. 72
-AGS 2019/3-11
-AGS 2002 S. 72
-AGS 1996 S. 64
-AGS 1996 S. 64
-AGS 2019/3-11
-AGS 1996 S. 64
-AGS 2002 S. 72
-AGS 2002 S. 72
-AGS 2002 S. 72
-AGS 2002 S. 72
-AGS Bd. 13 S. 101
-AGS Bd. 14 S. 73
-AGS Bd. 14 S. 73
-AGS 1996 S. 64
-AGS 2006 S. 312
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2006 S. 312
-AGS 2019/3-11
-AGS 2019/3-11
-AGS 2019/3-11
+1996 S. 64
+2002 S. 72
+2002 S. 72
+2002 S. 72
+2019/3-11
+2002 S. 72
+1996 S. 64
+1996 S. 64
+2019/3-11
+1996 S. 64
+2002 S. 72
+2002 S. 72
+2002 S. 72
+2002 S. 72
+Bd. 13 S. 101
+Bd. 14 S. 73
+Bd. 14 S. 73
+1996 S. 64
+2006 S. 312
+2019/3-11
+2019/3-11
+2019/3-11
+2019/3-11
+2019/3-11
+2019/3-11
+2019/3-11
+2006 S. 312
+2019/3-11
+2019/3-11
+2019/3-11
