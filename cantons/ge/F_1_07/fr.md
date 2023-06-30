@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 07"
 title: "Loi sur les agents de la police municipale, les contrôleurs municipaux du stationnement et les gardes auxiliaires des communes"
 lang: "fr"
-version: "2022-11-15"
-source: "https://www.lexfind.ch/tolv/222738/fr"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/230972/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31840"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE F 1 07: Loi sur les agents de la police municipale, les contrôleurs munici
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 15 novembre 2022
+Dernières modifications au 1er juillet 2023
 
 Loi sur les agents de la police
 municipale, les contrôleurs
@@ -126,7 +126,7 @@ par délégation de pouvoir de l'Etat, relevant notamment de :
 7° la surveillance des chiens,
 8° l’exploitation d'entreprises vouées à la restauration, au débit de boissons, à l’hébergement et au
 divertissement;(7)
-b) les prescriptions fédérales que les agents de la police municipale sont habilités à faire appliquer.(3)
+b) les prescriptions fédérales que les agents de la police municipale sont habilités à faire appliquer. (3)
 Art. 10A(3) Tâches de police judiciaire
 1 En application de l’article 10A de la loi d’application du code pénal suisse et d’autres lois fédérales en matière
 pénale, du 27 août 2009, les agents de la police municipale exercent les tâches de police judiciaire incombant
@@ -165,7 +165,7 @@ c) lorsque des raisons de sécurité le justifient.
 4 Lorsqu’elle s’avère nécessaire, la fouille doit être adaptée aux circonstances et être aussi prévenante et
 décente que possible.
 5 Sauf si la sécurité immédiate l’exige, les personnes fouillées ne doivent l’être que par des agents du même
-sexe.
+sexe ou, à leur demande et dans la mesure du possible, du genre auquel elles s’identifient.(12)
 6 Ils peuvent prononcer une mesure d’éloignement au sens de l’article 53 de la loi sur la police, du 9 septembre
 2014.(5)
 7 L’article 60 de la loi sur la police, du 9 septembre 2014, s’applique par analogie. (5)
@@ -303,6 +303,7 @@ rsGE F 1 07: Loi sur les agents de la police municipale, les contrôleurs munici
 (10A/3 phr. 1)
 11. n.t. : rectification selon 7C/1, B 2 05
 (11A/a)
+12. n.t. : 11/5
 
 23.09.2016
 20.11.2016
@@ -315,5 +316,9 @@ rsGE F 1 07: Loi sur les agents de la police municipale, les contrôleurs munici
 15.11.2022
 
 15.11.2022
+
+23.03.2023
+
+01.07.2023
 
 Source SILGENEVE PUBLIC, 5
