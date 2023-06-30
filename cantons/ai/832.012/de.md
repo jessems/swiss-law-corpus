@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "832.012"
 title: "Standeskommissionsbeschluss über die Zulassung zur Leistungserbringung zulasten der obligatorischen Krankenpflegeversicherung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/211407/de"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/244343/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33679"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Zulassung zur Leistungserbringung zulasten
 der obligatorischen
 Krankenpflegeversicherung
 (StKB Zulassung OKP)
-vom 21. Dezember 2021 (Stand 1. Januar 2022)
+vom 21. Dezember 2021 (Stand 1. Juli 2023)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 3 der Verordnung zum Bundesgesetz über die Krankenversicherung vom 30. Oktober 1995 (VKVG),
 beschliesst:
@@ -61,6 +61,10 @@ Sie entscheidet über die Festlegung von regionalen Höchstzahlen je
 Berufsgattung oder medizinischem Fachbereich.
 2
 
+Der Beschränkung unterstehen die medizinischen Fachgebiete und
+Höchstzahlen gemäss Anhang 1. *
+3
+
 Art. 4
 1
 
@@ -95,6 +99,26 @@ Erstfassung
 
 2021-48
 
+20.06.2023
+
+01.07.2023
+
+Art. 3 Abs. 3
+
+eingefügt
+
+2023-7
+
+20.06.2023
+
+01.07.2023
+
+Anhang 832.012A1
+
+eingefügt
+
+2023-7
+
 3
 
 832.012
@@ -122,4 +146,51 @@ Erstfassung
 
 2021-48
 
+Art. 3 Abs. 3
+
+20.06.2023
+
+01.07.2023
+
+eingefügt
+
+2023-7
+
+Anhang 832.012A1
+
+20.06.2023
+
+01.07.2023
+
+eingefügt
+
+2023-7
+
 4
+
+832.012-A1
+
+Kanton Appenzell Innerrhoden
+
+Anhang 1: Standeskommissionsbeschluss
+über die Zulassung zur Leistungserbringung
+zulasten der obligatorischen Krankenpflegeversicherung (StKB Zulassung OKP)
+(Stand 20. Juni 2023)
+
+Medizinische Fachgebiete mit Höchstzahlen
+nach Art. 3 Abs. 3
+In folgenden medizinischen Fachgebieten und Regionen entspricht das ausgewiesene Angebot in Vollzeitäquivalenten (VZÄ) einer bedarfsgerechten und
+wirtschaftlichen Versorgung:
+Facharzttitel
+
+Region
+
+Vollzeitäquivalente
+
+Handchirurgie
+
+Bezirk Schlatt-Haslen
+
+0
+
+1
