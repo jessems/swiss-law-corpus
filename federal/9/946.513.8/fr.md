@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/350"
 title: "Ordonnance du 19 mai 2010 réglant la mise sur le marché de produits fabriqués selon des prescriptions techniques étrangères et la surveillance du marché de ceux-ci (Ordonnance sur la mise sur le marché de produits fabriqués selon des prescriptions étrangères, OPPEtr)"
 short: "OPPEtr"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2010-350-20230101-fr-xml-3.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-2010-350-20230701-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>réglant la mise sur le marché de produits fabriqués selon des p
 
 (Ordonnance sur la mise sur le marché de produits fabriqués selon des prescriptions étrangères, OPPEtr)
 
-du 19 mai 2010 (État le 1<sup>er</sup> janvier 2023)
+du 19 mai 2010 (État le 1<sup>er</sup> juillet 2023)
 
 Le Conseil fédéral suisse,
 
@@ -79,7 +79,7 @@ Font exception au principe fixé à l’art. 16*a*, al. 1, LETC:
   - 3.[^29] …
   - 4. les ouvrages soumis à la loi du 20 juin 1933 sur le contrôle des métaux précieux[^30] qui ne sont pas conformes aux prescriptions concernant les titres et à celles concernant la désignation, le marquage et la composition matérielle énumérées aux art. 1 à 3 et 5 à 21 de ladite loi,
   - 5.[^31]
-    les appareils suivants qui ne respectent pas les prescriptions techniques prévues aux art. 3 à 8 et aux annexes 1.1, 1.3, 1.5, 1.15, 1.16, 1.18, 1.21, 2.4, 2.14 et 3.2 de l’ordonnance du 1<sup>er</sup> novembre 2017 sur les exigences relatives à l’efficacité énergétique[^32]:
+    les appareils suivants qui ne respectent pas les prescriptions techniques prévues aux art. 3 à 8 et aux annexes 1.1, 1.3, 1.15, 1.16, 1.18, 1.21, 2.4, 2.14, 2.15 et 3.2 de l’ordonnance du 1<sup>er</sup> novembre 2017 sur les exigences relatives à l’efficacité énergétique[^32]:
     - – les appareils de réfrigération alimentés par le secteur
     - – les sèche-linge domestiques à tambour alimentés par le secteur
     - – pour ce qui est des chauffe-eau et des ballons d’eau chaude: les chauffe-eau électriques conventionnels ayant un volume de stockage ≥ 150 litres et les ballons d’eau chaude ayant un volume de stockage ≤ 500 litres
@@ -87,7 +87,8 @@ Font exception au principe fixé à l’art. 16*a*, al. 1, LETC:
     - – pour ce qui est des dispositifs de chauffage décentralisés: les dispositifs de chauffage décentralisés électriques
     - – pour ce qui est des appareils de réfrigération alimentés par le secteur disposant d’une fonction de vente directe: les appareils de réfrigération de boissons disposant d’une fonction de vente directe, les armoires frigorifiques verticales ou mixtes de supermarché et les congélateurs verticaux ou mixtes de supermarché
     - – pour ce qui est des décodeurs (set-top box) alimentés par le secteur: les décodeurs (set-top box) complexes
-    - – les plaques de cuisson professionnelles, les fours professionnels à gratin ou de maintien au chaud ouverts, diffusant une chaleur supérieure intense (salamandres) et les friteuses professionnelles alimentés par le secteur
+    - – les plaques de cuisson professionnelles, les fours professionnels à gratin ou de maintien au chaud ouverts diffusant une chaleur supérieure intense (salamandres) et les friteuses professionnelles alimentés par le secteur
+    - – les lave-vaisselle professionnels alimentés par le secteur
     - – les machines à café domestiques alimentées par le secteur,
   - 6.[^33] les bois et les produits en bois soumis à l’ordonnance du 4 juin 2010 sur la déclaration concernant le bois et les produits en bois[^34] qui ne satisfont pas aux prescriptions relatives à la déclaration énoncées aux art. 2 à 4 de ladite ordonnance,
   - 7.[^35] …
@@ -346,7 +347,7 @@ Annexe
 [^28]: [RO 1995 1024, 1997 1008 annexe ch. 5 1016 annexe 5, 1998 54 annexe ch. 6, 2000 741 art. 10 ch. 1 762 ch. II 5, 2009 6243 annexe 3 ch. 6. RO 2011 6233 annexe 2 ch. I]
 [^29]: Abrogé par le ch. III de l’O du 11 avr. 2018, avec effet au 1er janv. 2022 (RO 2018 1687).
 [^30]: RS 941.31
-[^31]: Nouvelle teneur selon le ch. III de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 776).
+[^31]: Nouvelle teneur selon le ch. III de l’O du 24 mai 2023, en vigueur depuis le 1er juil. 2023 (RO 2023 280).
 [^32]: RS 730.02
 [^33]: Introduit par l’art. 10 de l’O du 4 juin 2010 sur la déclaration concernant le bois et les produits en bois, en vigueur depuis le 1er oct. 2010 (RO 2010 2873).
 [^34]: RS 944.021
