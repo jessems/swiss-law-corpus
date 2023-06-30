@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "922.110"
-title: "Beschluss über die Ausübung der Jagd im Wallis 2022-2023"
+title: "Beschluss über die Ausübung der Jagd im Wallis 2023-2024"
 lang: "fr"
-version: "2022-07-08"
-source: "https://www.lexfind.ch/tolv/220616/fr"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/230817/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33499"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 922.110
 
 Arrêté
-sur l'exercice de la chasse en Valais 20222023
-du 28.06.2022 (état 08.07.2022)
+sur l'exercice de la chasse en Valais 20232024
+du 14.06.2023 (état 01.07.2023)
 
 Le Conseil d'Etat du canton du Valais
 vu la loi fédérale sur la chasse et la protection des mammifères et oiseaux
@@ -221,7 +221,6 @@ b)
 
 c)
 d)
-e)
 4
 
 prime assurance responsabilité civile
@@ -230,11 +229,10 @@ carnet de contrôle perdu durant l’exercice de la chasse:
 permis A, B ou A+B
 2.
 permis C, E ou S
-taxe non membre d’une diana
-duplicata du permis de chasse
+taxe non membre d’une Diana
 carte d'invité
 
-Fr. 25.Fr. 250.Fr. 50.Fr. 100.Fr. 10.Fr. 200.-
+Fr. 25.Fr. 250.Fr. 50.Fr. 200.Fr. 200.-
 
 Dès le 50e permis, les chasseurs bénéficient du demi-tarif.
 
@@ -253,7 +251,7 @@ Art. 5
 
 Supplément pour non-membre
 
-Pour tout chasseur non-membre d'une Diana affiliée à la Fédération Valaisanne des Sociétés de Chasse (ci-après: FVSC), il est perçu lors de la délivrance du permis un supplément de 100 francs, en compensation du travail
+Pour tout chasseur non-membre d'une Diana affiliée à la Fédération Valaisanne des Sociétés de Chasse (ci-après: FVSC), il est perçu lors de la délivrance du permis un supplément de 200 francs, en compensation du travail
 effectué par les Dianas et la FVSC en collaboration avec le canton. Ce montant est restitué à la FVSC.
 1
 
@@ -269,12 +267,12 @@ tard pour le 21 août. Cette échéance du 21 août est également valable pour
 les commandes de permis effectuées en ligne.
 1
 
+Celui qui n’a pas reçu le formulaire de commande au 1 er août peut s’adresser au SCPF.
+2
+
 3
 
 922.110
-Celui qui n’a pas reçu le formulaire de commande au 1er août ou qui souhaite des renseignements peut s’adresser au SCPF.
-2
-
 Toute commande de permis A, B, A+B et G émise après le 21 août fera
 l'objet d'une facturation de 50 francs. Le cachet du timbre postal fait foi. Pour
 les commandes formulées avec le formulaire papier, cette taxe fera l’objet
@@ -321,8 +319,12 @@ Art. 8
 
 Dates d'ouvertures et durées
 
-L’ouverture de l’exercice de la chasse 2022-2023 est fixée au lundi 19 septembre 2022.
+L’ouverture de l’exercice de la chasse 2023-2024 est fixée au 18 septembre 2023.
 1
+
+Les dates d’ouvertures pour l’exercice de la chasse 2023-2024 et l’exercice
+de la chasse 2024-2025 figurent dans l’annexe 1.
+2
 
 1)
 
@@ -331,10 +333,6 @@ L’ouverture de l’exercice de la chasse 2022-2023 est fixée au lundi 19 sept
 https://www.vs.ch/web/scpf
 
 922.110
-Les dates d’ouvertures pour l’exercice de la chasse 2022-2023 et l’exercice
-de la chasse 2023-2024 figurent dans l’annexe 1.
-2
-
 Art. 9
 
 Carte de chasse interactive du SCPF
@@ -407,6 +405,11 @@ Les canards autorisés
 
 illimité (maximum 6 pièces par jour)
 
+Le cerf
+
+selon les prescriptions des art. 13 et
+14 du présent arrêté
+
 2)
 
 https://sitonline.vs.ch/nature_paysage_foret/carte_chasse/fr
@@ -417,11 +420,6 @@ https://sitonline.vs.ch/nature_paysage_foret/carte_chasse/fr
 Espèces
 
 Nombre de pièce
-
-Le cerf
-
-selon les prescriptions des art. 13 et
-14 du présent arrêté
 
 Le chamois
 
@@ -477,13 +475,13 @@ le garde-faune doit être informé; celui-ci fixe les modalités de contrôle et
 la possibilité de découper ce gibier.
 7
 
+Pendant la chasse haute, le garde-faune n’a pas l’obligation de contrôler
+les gibiers en dehors des postes de contrôle et des horaires annoncés.
+8
+
 6
 
 922.110
-Pendant la chasse haute le garde-faune n’a pas l’obligation de contrôler les
-gibiers en dehors des postes de contrôle et des horaires annoncés.
-8
-
 L'organisation des postes de contrôle est du ressort du SCPF. Après la
 chasse haute, les postes de contrôle n’étant plus en fonction, le chasseur
 est tenu de contacter par téléphone et aussitôt que possible le garde-faune
@@ -496,28 +494,28 @@ La présentation d’un gibier congelé est interdite.
 
 Art. 12
 
-Perte du carnet de contrôle
+Carnet de contrôle
 
 Sous réserve de force majeure, la perte du carnet de contrôle des permis
 A/B/A+B ou G donne lieu à la perception d’une taxe de 250 francs. En cas
 de perte du carnet de contrôle des permis C/E/S, la taxe est de 50 francs.
 1
 
-Un montant de 150 francs est perçu sous forme d’un procès-verbal de
-contravention lorsque suite à un rappel et sans motivation, le carnet de
-contrôle A/B/A+B ou G n’est pas renvoyé au SCPF dans le délai fixé. En cas
-de récidive, les montants sont majorés.
+Un montant de 150 francs est perçu sous forme d’un mandat de répression
+lorsque suite à un rappel et sans motivation, le carnet de contrôle A/B/A+B
+ou G n’est pas renvoyé au SCPF dans le délai fixé. En cas de récidive, les
+montants sont majorés.
 2
 
-Un montant de 50 francs est perçu sous forme d’un procès-verbal de
-contravention lorsque suite à un rappel et sans motivation, le carnet de
-contrôle C/E/S n’est pas renvoyé au SCPF dans le délai fixé. En cas de récidive, les montants sont majorés.
+Un montant de 50 francs est perçu sous forme d’un mandat de répression
+lorsque suite à un rappel et sans motivation, le carnet de contrôle C/E/S
+n’est pas renvoyé au SCPF dans le délai fixé. En cas de récidive, les montants sont majorés.
 3
 
 Art. 13
 
 Permis A
-a) Chasse haute, généralités
+a) Chasse haute - Généralités
 
 Le permis A autorise le chasseur à tirer avec l’arme à canon rayé les animaux suivants:
 1
@@ -539,24 +537,24 @@ les petits prédateurs: le renard et le blaireau.
 Art. 14
 1
 
-b) Chasse au cerf
+b) Modalité de la chasse au cerf
 
 Le contingent de bêtes autorisées est le suivant:
 
 a)
+b)
+c)
 
 1 cerf mâle de 2 ans et plus;
+1 cerf mâle de 4 cors fourché bas de 2 ans et plus;
+1 daguet chétif (longueur moyenne des bois, pivot compris égale ou inférieure à 25cm ou poids vidé égal ou inférieur à 70kg);
 7
 
 922.110
-b)
-c)
 d)
 e)
 2
 
-1 cerf mâle de 4 cors fourché bas de 2 ans et plus;
-1 daguet chétif (longueur moyenne des bois, pivot compris égale ou inférieure à 25cm ou poids vidé égal ou inférieur à 70kg);
 2 biches ou 2 bichettes, ou 1 biche et 1 bichette;
 les faons: contingent illimité.
 
@@ -605,24 +603,25 @@ Les modalités d’organisation de ces tirs complémentaires sont de la compéte
 Lorsque ces tirs complémentaires sont confiés aux chasseurs, les modalités y relatives seront publiées dans le Bulletin officiel.
 4
 
-8
-
-922.110
 Art. 17
 1
-
-e) Modalités de la chasse au chamois
 
 Le contingent de base autorisé est le suivant:
 
 a)
 b)
 
-2 chamois adultes, à savoir 1 bouc et 1 chèvre ou 2 chèvres (dont 1
-seule de 2,5 ans);
+8
+
+e) Modalités de la chasse au chamois
+
+2 chamois adultes, à savoir 1 bouc de 3,5 ans et plus et 1 chèvre de
+3,5 ans et plus;
 1 éterle (mâle ou femelle).
 
-Un 4e chamois est autorisé pour le chasseur qui a obtenu un contingent bonus, selon les précisions de l’alinéa 3 de cet article.
+922.110
+Un 4e droit de tir (ci-après: contingent bonus) est octroyé au chasseur qui
+prélève un chamois, selon les précisions de l’alinéa 3 de cet article.
 2
 
 Le contingent bonus est confirmé par le garde-faune sur présentation des
@@ -638,28 +637,31 @@ d)
 l’éterle mâle dont le poids est égal ou inférieur à 14kg;
 l’éterle femelle dont le poids est égal ou inférieur à 13kg;
 la chèvre âgée de 11,5 ans et plus;
-le chamois adulte dont le poids est égal ou inférieur à 16kg.
+le chamois adulte de 3,5 ans et plus dont le poids est égal ou inférieur
+à 16kg.
 
 Le contingent bonus permet de prélever les bêtes suivantes:
 
 a)
 b)
 c)
+d)
 
-l'éterle chétif mâle ou femelle (poids égal ou inférieur à 14kg);
+l'éterle chétif mâle dont le poids égal ou inférieur à 14kg;
+l'éterle chétif femelle dont le poids est égal ou inférieur à 13kg;
 la chèvre de 3,5 ans et plus;
 le bouc de 3,5 ans et plus.
 
-Le tir d’une chèvre allaitante supprime le droit au tir d’une deuxième
-chèvre.
+Le tir d’un éterle mâle fort (poids égal ou supérieur à 17kg) supprime définitivement le droit de tir du bouc. Si le droit de tir du bouc a déjà été utilisé, la
+situation est assimilée à une erreur de tir.
 5
 
-Le tir d’un éterle mâle fort (poids égal ou supérieur à 17kg) supprime définitivement le droit de tir du bouc. Si le droit de tir du bouc (adulte) a déjà été
-utilisé, la situation est assimilée à une erreur de tir.
+Le tir d’un éterle femelle fort (poids égal ou supérieur à 16kg) supprime définitivement le droit de tir de la chèvre. Si le droit de tir de la chèvre a déjà
+été utilisé, la situation est assimilée à une erreur de tir.
 6
 
-Le chasseur qui abat un chamois non autorisé ne peut plus prélever le
-contingent bonus, même s’il tire un chamois au sens de l’alinéa 3 de cet article.
+Le chasseur qui abat un chamois protégé ou non autorisé ne peut plus prélever le contingent bonus, même s’il tire un chamois au sens de l’alinéa 3 de
+cet article.
 7
 
 Tous les chamois abattus sont inscrits dans le carnet de contrôle sous la
@@ -668,21 +670,21 @@ rubrique correspondante. Si le droit de tir a déjà été utilisé, le chasseur
 
 a)
 b)
+c)
+d)
 
-tir d'un deuxième bouc, le chasseur perd le droit de tir adulte, à défaut
-il doit utiliser son contingent éterle;
-tir d'un deuxième éterle, le chasseur perd le droit de tir correspondant
-au sexe de l'éterle abattu, à défaut il perd le droit de tir de l'adulte restant;
-
+tir d'un deuxième bouc, le chasseur perd le droit de tir de la chèvre, à
+défaut il doit utiliser son contingent éterle;
+tir d'une deuxième chèvre, le chasseur perd le droit de tir du bouc, à
+défaut il doit utiliser son contingent éterle;
+tir d'un deuxième éterle, le chasseur perd le droit de tir de l'adulte correspondant au sexe de l'éterle abattu, à défaut il perd le droit de tir de
+l'adulte restant;
+tir d'un cabri le chasseur perd le droit de tir de l'éterle, à défaut il perd
+le droit de tir adulte correspondant au sexe du cabri abattu, à défaut il
+perd le droit de tir de l'adulte restant.
 9
 
 922.110
-c)
-
-tir d'un cabri le chasseur perd le droit de tir de l'éterle, à défaut il perd
-un droit de tir adulte correspondant au sexe du cabri abattu, à défaut il
-perd le droit de tir de l'adulte restant.
-
 Art. 18
 
 f) Prescriptions particulières pour la chasse au chamois
@@ -713,40 +715,28 @@ a)
 dans ces sous-unités, les boucs de 2,5 à 4,5 ans sont protégés
 (contingent de base et réalisation du bonus).
 
-Pour les sous-unités de chamois 4.1 et 4.2 les prescriptions particulières
-suivantes s’appliquent:
+Pour les sous-unités de chamois 4.1, 4.2, 4.3 et 4.4 les prescriptions particulières suivantes s'appliquent:
 4
 
 a)
 
-dans ces sous-unités, le bouc de 2,5 ans est protégé (contingent de
-base et réalisation du bonus).
+dans ces sous-unités, la chèvre de 2,5 ans et le bouc de 2,5 ans sont
+protégés (contingent de base et réalisation du bonus).
 
-Pour les sous-unités de chamois 4.3 et 4.4 les prescriptions particulières
-suivantes s'appliquent:
+Pour les sous-unités de chamois 7.2, 7.3, 7.4, 10.4 et 10.5, les prescriptions particulières suivantes s’appliquent:
 5
-
-a)
-
-dans ces sous-unités, la chèvre de 2,5 et le bouc de 2,5 sont protégés
-(contingent de base et réalisation du bonus).
-
-Pour les sous-unités de chamois 10.4 et 10.5, les prescriptions particulières suivantes s’appliquent:
-6
 
 a)
 
 dans ces sous-unités, tous les éterles et les chamois de 2,5 ans mâles
 et femelles sont protégés (contingent de base et réalisation du bonus).
 
-En cas d’erreur de tir, les dispositions à l’article 44 RexChP s’appliquent.
-De surcroît le chasseur perd le droit à son contingent. Lors du contrôle, le
-garde-faune lui supprime les droits de tir dont il dispose encore.
-7
+En cas d’erreur de tir (chamois protégés ou non autorisés), les dispositions
+de l’article 44 RexChP s’appliquent. De surcroît le chasseur perd le droit à
+son contingent. Lors du contrôle, le garde-faune lui supprime les droits de tir
+dont il dispose encore.
+6
 
-10
-
-922.110
 Art. 19
 
 g) Chasse du chevreuil pendant la chasse haute
@@ -756,10 +746,13 @@ Lors du contrôle, le garde-faune lui supprime les droits de tir dont il dispose
 encore.
 1
 
+10
+
+922.110
 Art. 20
 
 Permis B
-a) Chasse basse, généralités
+a) Chasse basse - Généralités
 
 Le permis B autorise le chasseur à tirer avec l’arme à canon lisse les animaux suivants:
 1
@@ -801,9 +794,6 @@ de chevreuil, perd son contingent brocard. Lors du contrôle, le garde-faune
 lui supprime les droits de tir dont il dispose encore.
 4
 
-11
-
-922.110
 Art. 22
 
 c) Chasse particulière au chevreuil
@@ -818,17 +808,31 @@ la chevrette est autorisé, est définie sur la carte de chasse.
 2
 
 La chasse dans la zone de chasse particulière au chevreuil est autorisée
-les 3 samedis successifs qui suivent la fin de la chasse au brocard; le tir est
-à réaliser exclusivement avec l’arme et la munition autorisées au sens de
-l'article 30 RexChP.
+les 4 jours suivants:
 3
 
-Durant les 3 jours susmentionnés, en plus du faon de chevreuil et de la
-chevrette, le chasseur est en droit de chasser, avec l'arme à canon lisse,
-toutes les espèces autorisées durant la chasse basse, à teneur de l’article
-20 lettres b à f du présent arrêté. Néanmoins ces espèces ne peuvent pas
-être chassées dans les DFC, parties de DFC ou DFC mixtes situés dans
-cette zone de chasse particulière.
+a)
+
+le dernier samedi de la chasse au brocard: faon uniquement (maximum 1);
+11
+
+922.110
+b)
+c)
+d)
+
+le mardi après la clôture de la chasse au brocard: chevrette et faon;
+le premier samedi après la clôture de la chasse au brocard: chevrette
+et faon;
+le deuxième samedi après la clôture de la chasse au brocard: chevrette et faon.
+
+Le tir est à réaliser exclusivement avec l’arme et la munition autorisées au
+sens de l'article 30 RexChP.
+Durant les 4 jours susmentionnés, le chasseur est en droit de chasser,
+avec l'arme à canon lisse, toutes les espèces autorisées durant la chasse
+basse, à teneur de l’article 20 lettres b à f du présent arrêté. Néanmoins ces
+espèces ne peuvent pas être chassées dans les DFC, parties de DFC ou
+DFC mixtes situés dans cette zone de chasse particulière.
 4
 
 Dans les secteurs de la zone de chasse particulière qui sont situés sur la
@@ -873,8 +877,8 @@ Art. 24
 
 e) Chasse au lièvre brun et variable et lapin de garenne
 
-La chasse est autorisée à partir du 4 octobre 2022 jusqu'au 29 novembre
-2022.
+La chasse est autorisée à partir du 3 octobre 2023 jusqu'au 30 novembre
+2023.
 1
 
 Les dispositions relatives à l'utilisation des chiens selon l'article 32 du présent arrêté sont applicables.
@@ -891,9 +895,9 @@ b)
 
 f) Chasse à l'arrêt
 
-dès le 17 octobre 2022, sans jours de trêve, jusqu'au 31 octobre 2022;
-dès le 3 novembre 2022, les jours autorisés du permis B, jusqu'au 29
-novembre 2022.
+dès le 16 octobre 2023, sans jours de trêve, jusqu'au 31 octobre 2023;
+dès le 4 novembre 2023, les jours autorisés du permis B, jusqu'au 30
+novembre 2023.
 
 La chasse à l'arrêt pour la bécasse des bois se pratique:
 
@@ -901,15 +905,13 @@ a)
 b)
 c)
 
-dès le 20 octobre 2022, sans jour de trêve, jusqu'au 31 octobre 2022;
-dès le 3 novembre 2022, les jours autorisés du permis B, jusqu'au 29
-novembre 2022;
+dès le 20 octobre 2023, sans jour de trêve, jusqu'au 31 octobre 2023;
+dès le 4 novembre 2023, les jours autorisés du permis B, jusqu'au 30
+novembre 2023;
 contingents: 15 pièces, jusqu'à fin octobre 3 pièces (maximum 1 par
 jour), dès le 1er novembre, solde du contingent (maximum 2 par jour).
 
-Du 17 au 31 octobre, la restriction de l’utilisation des véhicules à moteur
-définie par l’article 35 du présent arrêté est applicable uniquement pendant
-les jours de chasse où la chasse au brocard est également autorisée.
+Du 16 au 28 octobre 2023, la restriction de l’utilisation des véhicules à moteur définie par l’article 35 du présent arrêté est applicable uniquement pendant les jours de chasse où la chasse au brocard est également autorisée.
 3
 
 Les dispositions relatives à l'utilisation des chiens selon l'article 32 du présent arrêté sont applicables.
@@ -925,9 +927,9 @@ La chasse au gibier d'eau se pratique:
 a)
 b)
 
-dès le 3 novembre 2022, les jours autorisés du permis B, jusqu'au 29
-novembre 2022;
-dès le 1er décembre 2022 sans jour de trêve, jusqu'au 31 janvier 2023.
+dès le 2 novembre 2023, les jours autorisés du permis B, jusqu'au 30
+novembre 2023;
+dès le 1er décembre 2023 sans jour de trêve, jusqu'au 31 janvier 2024.
 
 Ce permis donne le droit d'abattre, avec l'arme à canon lisse, le grèbe huppé, la foulque macroule, le cormoran et les canards sauvages autorisés par
 la LChP, ainsi que les corvidés et les petits prédateurs chassables selon l’article 27 du présent arrêté.
@@ -952,8 +954,7 @@ Art. 27
 Permis E - Chasse aux petits prédateurs
 
 Le permis E donne le droit de tirer le blaireau (jusqu'au 15 janvier), la
-martre et la fouine (jusqu’au 15 février) et le renard (jusqu’à fin février), selon
-les conditions suivantes:
+martre et la fouine (jusqu’au 15 février) et le renard (jusqu’au 29 février), selon les conditions suivantes:
 1
 
 a)
@@ -972,7 +973,7 @@ accompagnants et le moment de la chasse,
 2.
 le chien ne peut être engagé que pour pénétrer dans le terrier.
 Les chiens qui chassent hors des terriers sont interdits;
-pour la chasse à l'affût avec l'arme à canon lisse, sous réserve de l'article 29 alinéa 4 du RexChP:
+pour la chasse à l'affût avec l'arme à canon lisse, sous réserve de l'article 29 alinéa 4 RexChP:
 1.
 les porteurs du permis E ne peuvent pratiquer la chasse à l’affût
 que dans un rayon routier de 30km autour de leur résidence,
@@ -989,8 +990,7 @@ le changement du lieu d’affût durant la même soirée de chasse
 est interdit. En quittant son poste le chasseur met fin à la chasse
 du jour,
 5.
-le tir depuis l’intérieur d’un véhicule stationné à l’emplacement de
-l’affût est autorisé,
+le tir depuis un poste fixe ainsi que depuis l’intérieur d’un véhicule stationné à l’emplacement de l’affût est autorisé,
 6.
 sous réserve d'une autorisation du garde-faune, l’utilisation de
 sous-produits animaux1) en guise d’appâts est interdite;
@@ -1008,7 +1008,7 @@ de chasse.
 Art. 28
 
 Permis S
-a) Chasse spéciale au sanglier, généralités
+a) Chasse spéciale au sanglier - Généralités
 
 Ce permis est réservé aux chasseurs domiciliés en Valais, sauf pour les
 porteurs du permis A, B, A+B ou G.
@@ -1035,7 +1035,7 @@ En plus du sanglier, le chasseur a le droit d'abattre le renard et le blaireau
 
 Art. 29
 
-b) Chasse spéciale au sanglier, pratique de la chasse
+b) Chasse spéciale au sanglier - Pratique de la chasse
 
 La chasse au sanglier se pratique exclusivement en groupe de 8 à 15
 chasseurs, entre 08h00 et 17h00:
@@ -1048,7 +1048,7 @@ les 4 premiers samedis, elle s’exerce sur la totalité des zones de
 chasse spéciales aux sanglier, et sur toutes les catégories de bêtes
 autorisées;
 pour les 4 samedis suivants, les modalités de chasse sont fixées par le
-SCPF, en fonction des objectifs à atteindre et des résultats déjà acquis. Ces modalités seront signifiées aux intéressés, via les chefs de
+SCPF, en fonction des objectifs à atteindre et des résultats déjà acquis. Ces modalités seront signifiées aux chasseurs, via les chefs de
 groupes.
 
 Art. 30
@@ -1063,22 +1063,23 @@ RexChP.
 
 922.110
 En cas de récidives pour des faits similaires, le cas est traité au moyen
-d'une contravention avec amende et facturation de la valeur de l'animal.
+d'un mandat de répression.
 2
 
 Art. 31
-1
 
 Essais de chiens - Généralités
 
-Les chiens autorisés sont précisés à l’article 33 RexChP.
+Les chiens autorisés pour l'exercice de la chasse sont précisés à l’article
+33 RexChP.
+1
 
 Les dispositions relatives aux essais de chiens sont précisées à l’article 34
 RexChP.
 2
 
 Les essais de chiens dans les terrains d’essai, hors du mois d'août, doivent
-être annoncés au garde-faune du secteur au moins 24 heures à l'avance.
+être annoncés au garde-faune du secteur.
 3
 
 Lorsque le sol est uniformément recouvert de neige les essais de chiens
@@ -1134,11 +1135,13 @@ massif forestier ou dans un secteur bien circonscrit;
 c)
 
 lorsqu’une couche de neige de plus de 15cm d’épaisseur recouvre le
-sol, il est interdit de laisser courir les chiens librement ou ceux-ci
+sol, il est interdit de laisser courir les chiens librement et ceux-ci
 doivent impérativement être tenus en laisse.
 
 Art. 33
 1
+
+Zones de sécurité
 
 Le tir avec l’arme à canon rayé est interdit pendant la chasse haute:
 
@@ -1153,8 +1156,7 @@ g)
 h)
 i)
 j)
-
-Zones de sécurité
+k)
 
 Oberwald - Gerental: du pont Unterwasser, limité d'une part par les
 Gorneri et le Gerenwasser, d'autre part par la route jusqu'au pont qui
@@ -1165,7 +1167,7 @@ conduisant d’Oberwald jusqu’à Zum Loch-Aegina, pt 1358;
 Ulrichen - Niederwald: côté droit de la vallée, entre la route cantonale
 et le Rhône; côté gauche de la vallée entre le Rhône et le chemin forestier;
 Bieligermatte et Zeiterbode comme suit: du pont Ritzibrigge en suivant
-la route forestière qui traverse le camping jusqu’au pt 1326 (bifurcation), en descendant cette route jusqu’à la courbe en épingle (balisage); d’ici en ligne droite sur la route qui passe à coté des cibles du
+la route forestière qui traverse le camping jusqu’au pt 1326 (bifurcation), en descendant cette route jusqu’à la courbe en épingle (balisage); d’ici en ligne droite sur la route qui passe à côté des cibles du
 stand de tir (balisage), en suivant cette route jusqu’à Zeit pt 1284, et
 en continunant jusqu’à la Selkingerbrücke;
 au lieu-dit Guldersand, dans la zone sise entre le Rhône et la voie de
@@ -1175,23 +1177,26 @@ sur tout le territoire de la société Suisse des explosifs de Gamsen, y
 compris dans un cercle de 200m autour de cette zone;
 Viège: depuis le pont de Viège, suivre la route cantonale jusqu'à Neubrück; de ce point, gagner, sur la rive opposée, une route de campagne et la suivre jusqu’au pont de Viège (point de départ);
 Saas-Fee: dans la région Plattjen (Gämsweg - Waldweg - Forststrasse) il est interdit de tirer entre 09h00 et 16h00;
-Kalpetran: du Killerhofbrücke jusqu’à Emdbach le tir par-dessus la
-Mattervispa et les voies MGB est interdit;
+Raftgarten - Stalden : depuis le pont près de Raftgarten pt 977 jusqu'à
+lintersection de la Saaser Vispa et de la Matter Vispa, il est interdit de
+tirer par-dessus la Saaser Vispa;
+Kalpetran - Stalden: depuis l'Embdbach jusqu'à la jonction de la Saaser Vispa et de la Matter Vispa, il est interdit de tirer par-dessus la
+Matter Vispa et les voies du MGB
 
 17
 
 922.110
-k)
-
 l)
 
 m)
-n)
 
+n)
 o)
+
 p)
 q)
 r)
+s)
 2
 
 Le tir avec l’arme à canon lisse est interdit pendant la chasse basse:
@@ -1289,12 +1294,10 @@ Pour la chasse à l’affût, la distance maximale de tir à balle avec une arme
 
 Art. 35
 
-Utilisation des routes et chemins pour l’exercice de la chasse,
-généralités
+Utilisation des routes pour l’exercice de la chasse - Généralités
 
-La circulation est autorisée sur toutes les routes et chemins cantonaux,
-communaux, agricoles, d’alpages et forestiers, de la classe 1 à 5 (selon
-Swisstopo1)).
+La circulation est autorisée sur toutes les routes carrossables, cantonales,
+communales, agricoles, d’alpages et forestières.
 1
 
 Le chasseur qui utilise une route communale, agricole ou forestière, pour
@@ -1329,28 +1332,22 @@ chasse:
 1
 
 a)
+b)
 
-1)
+c)
 
 20
 
 libre sur le réseau routier colorié en rouge sur la carte de chasse;
-
-https://www.swisstopo.admin.ch/content/swisstopo-internet/fr/home/meta/
-search.download/swisstopo-internet/fr/publications/karto-publications/shop/
-symbols_fr.pdf
-
-922.110
-b)
-
-c)
-d)
-
 libre sur le reste du réseau routier, y compris les routes colorées en
 orange pour la traversée de réserve, entre 20h00 et 06h30 et entre
 11h00 et 17h00 durant la chasse haute et entre 19h00 et 07h30 et
 entre 11h00 et 16h00 durant la chasse au brocard;
 autorisée sous conditions sur toutes les routes énumérées dans l’annexe 5 du présent arrêté, et sous réserves des prescriptions particulières fixées par les communes;
+
+922.110
+d)
+
 interdite sur toutes les routes énumérées dans l’annexe 5 du présent
 arrêté.
 
@@ -1361,16 +1358,17 @@ peut regagner l'emplacement où il se trouvait au début de l'opération.
 2
 
 Le chasseur qui met fin à sa chasse de la journée doit inscrire dans son
-carnet de contrôle l’heure exacte de départ et la description de la route utilisée jusqu’à la prochaine route rouge.
+carnet de contrôle l’heure exacte de départ.
 3
 
 Sauf disposition particulière précisée à l'annexe 4 du présent arrêté, la circulation à l'intérieur des DFC mixtes et des volets de réserve est soumis aux
 horaires.
 4
 
-Pour la traversée de districts francs fédéraux (ci-après: DFF), les réserves
-fédérales d'oiseaux d'eau et migrateurs d'importance nationale et internationale (ci-après: OROEM) et DFC, seules sont autorisées les routes rouges,
-orange ou violettes sur la carte de chasse; tout arrêt sur ces routes est interdit.
+Pour la traversée de districts francs fédéraux (ci-après: DFF), des réserves
+fédérales d'oiseaux d'eau et migrateurs d'importance nationale et internationale (ci-après: OROEM) et des DFC, seules sont autorisées les routes
+rouges, orange ou violettes sur la carte de chasse; tout arrêt sur ces routes
+est interdit.
 5
 
 Après la clôture de la chasse au brocard, l’utilisation des routes, sous réserve de la signalisation routière homologuée, est libre.
@@ -1389,9 +1387,6 @@ lâcher son coup de feu, puis se rendre à l’emplacement de l’animal pour y
 rechercher consciencieusement des indices de blessures, en suivant notamment la direction de fuite du gibier.
 2
 
-21
-
-922.110
 En présence d’un indice de blessure, le tireur doit marquer l’emplacement
 de l’animal au moment du tir, la direction de fuite, les indices retrouvés, et
 faire appel à un conducteur de chien de rouge, titulaire d'un permis de
@@ -1399,12 +1394,15 @@ chasse valable pour la chasse concernée ou d'un permis R. Si le tireur est
 lui-même conducteur de chien de rouge, il peut effectuer lui-même la recherche.
 3
 
-Toute recherche d’un animal blessé doit préalablement être annoncée par
+Toute recherche d’un gibier blessé doit préalablement être annoncée par
 téléphone au garde-faune. Sitôt la recherche terminée, le garde-faune est informé du résultat.
 4
 
-La recherche dans un district franc est à effectuer selon les dispositions y
-relatives à l’article 45 RexChP.
+21
+
+922.110
+La recherche du gibier blessé dans un district franc est à effectuer selon
+les dispositions de l’article 45 RexChP.
 5
 
 A l’issue de l’engagement, le conducteur du chien est tenu de remplir le
@@ -1413,7 +1411,7 @@ protocole de recherche et de le remettre au garde-faune.
 
 Art. 38
 
-Permis R, recherche du gibier blessé, généralités
+Permis R - Recherche du gibier blessé, généralités
 
 Pour la recherche, le conducteur de chien de rouge peut utiliser librement
 une arme autorisée selon l’article 29 RexChP, qu’il choisit en fonction du gibier qu’il doit rechercher.
@@ -1431,7 +1429,7 @@ Art. 39
 
 Utilisation de moyens aériens
 
-L’utilisation d’un aeronef avec ou sans occupant pour l'exercice de la
+L’utilisation d’un aéronef avec ou sans occupant pour l'exercice de la
 chasse ou le transport du gibier est interdite.
 1
 
@@ -1449,9 +1447,6 @@ Dans les DFF et OROEM, tout type de chasse est interdit.
 Sous réserve des dispositions contraires et de l’annexe 4 du présent arrêté, tout type de chasse est interdit dans les DFC et les DFC mixtes.
 3
 
-22
-
-922.110
 Lorsqu'un chasseur domicilié dans un district franc n’a pas de possibilité de
 quitter son domicile par le réseau routier rouge ou orange pour se livrer à la
 chasse et rentrer à son domicile, il a besoin d’une autorisation du SCPF.
@@ -1463,6 +1458,9 @@ des armes à feu.
 Les zones de protection pour marmottes et gibier d’eau ne sont pas représentées sur la carte de chasse; celles-ci sont décrites à l’annexe 2 du présent arrêté.
 5
 
+22
+
+922.110
 A l'exception des DFC mixtes et des volets de réserve, tout arrêt est interdit
 dans les DFF, OROEM et DFC lors des traversées et déplacements autorisés.
 6
@@ -1499,13 +1497,9 @@ blaireau abattus durant l'exercice de la chasse, ainsi que les frais d'éliminat
 
 Pour toucher ces montants, le chasseur doit remettre au garde-faune de
 son secteur, dans les dix jours qui suivent la fermeture du permis respectif,
-les deux pattes avant du renard et/ou du blaireau, les justificatifs des éliminations des déchets carnés, ainsi que son carnet de contrôle. Il fournira par
-la même occasion ses références bancaires ou postales.
+les deux pattes avant du renard et/ou du blaireau, les justificatifs des éliminations des déchets carnés, son carnet de contrôle, ainsi que ses références bancaires ou postales.
 2
 
-23
-
-922.110
 Les éventuelles réclamations relatives à ces montants sont à formuler auprès du SCPF.
 3
 
@@ -1514,9 +1508,8 @@ Art. 44
 Inscription pour l’action bouquetin
 
 Le chasseur qui s’intéresse à la régulation du bouquetin doit s’inscrire lors
-de la commande du permis de chasse. L’inscription n’est possible que pour
-le chasseur, membre d’une Diana, qui a commandé un permis A, A+B, B ou
-G.
+de la commande de son permis de chasse. L’inscription n’est possible que
+pour le chasseur, membre d’une Diana.
 1
 
 2
@@ -1527,6 +1520,9 @@ Une directive du SCPF fixe le détail des modalités concernant la régulation
 du bouquetin.
 3
 
+23
+
+922.110
 Art. 45
 
 Dispositions finales
@@ -1544,13 +1540,12 @@ et aux cultures, préserver les habitats et la diversité des espèces, l’effe
 922.110
 
 Tableau des modifications par date de décision
-Date
-d'adoption
-28.06.2022
+Adoption
+14.06.2023
 
 Entrée en
 vigueur
-08.07.2022
+01.07.2023
 
 Elément
 
@@ -1560,20 +1555,10 @@ Source publication
 
 Acte législatif
 
-RO/AGS 2022-060
-
-10.08.2022
-
-08.07.2022
-
-Annexe A1
-
 première
 version
-Contenu
-modifié
 
-RO/AGS 2022-062
+RO/AGS 2023-074
 
 25
 
@@ -1581,23 +1566,18 @@ RO/AGS 2022-062
 
 Tableau des modifications par disposition
 Elément
+
+Adoption
+
 Acte législatif
 
-Date
-d'adoption
-28.06.2022
+14.06.2023
+
+26
 
 Entrée en
 vigueur
-08.07.2022
-
-Annexe A1
-
-10.08.2022
-
-08.07.2022
-
-26
+01.07.2023
 
 Modification
 
@@ -1605,17 +1585,14 @@ Source publication
 
 première
 version
-Contenu
-modifié
 
-RO/AGS 2022-060
-RO/AGS 2022-062
+RO/AGS 2023-074
 
 922.110-A1
 
 Annexe 1 à l'article 8 de l’arrêté sur l'exercice
-de la chasse en Valais 2022-2023
-(Etat au 08.07.2022)
+de la chasse en Valais 2023-2024
+(Etat 01.07.2023)
 
 Art. A1-1 Dates de chasse
 1
@@ -1629,7 +1606,7 @@ permis
 Espèces chassables
 
 Saison
-2022-2023
+2023-2024
 
 A
 
@@ -1640,9 +1617,9 @@ sanglier,
 marmotte,
 renard, blaireau
 
-19.09.2022
+18.09.2023
 au
-01.10.2022
+30.09.2023
 
 Brocard, sanglier,
 lièvre
@@ -1662,18 +1639,22 @@ turque,
 pigeon
 ramier
 
-04.10.2022
+03.10.2023
 au
-22.10.2022
+21.10.2023
+
+B
 
 Chasse
 particulière au chevreuil
-B
-
-Chevrette et faon
-Tirs complémentaires du chevreuil
 
 Jours de chasse
+
+Saison
+2024-2025
+
+Lu
+
 Ma
 
 Me
@@ -1696,88 +1677,74 @@ Ve
 
 Sa
 
-18.09.2023
+16.09.2024
 au
-30.09.2023
+28.09.2024
 
 Sa
 
-03.10.2023
+01.10.2024
 au
+19.10.2024
+
+Sa
+
+19.10.2024
+
+Ma
+
 21.10.2023
 
-Sa
+Faon
+Chasse
+particulière au chevreuil
+
+24.10.2023
+
+Chevrette et faon
+
+04.11.2023
+
+Tirs complémentaires du chevreuil
+Chevrette
 
 28.10.2023
 au
 11.11.2023
 
-Ma
-
-29.10.2022
-au
-12.11.2022
-
-Chevrette
-
-29.10.2022
-au
-12.11.2022
-
 Lièvre brun et
 variable, et lapin
 de garenne
 
-25.10.2022
+24.10.2023
 au
-29.11.2022
+30.11.2023
 
-Coq de tétras-lyre
-et lagopède (uniquement avec un
-chien d’arrêt ou un
-chien qui rapporte)
+28.10.2023
 
-17.10.2022
-au
-31.10.2022
+22.10.2024
+Ma
 
-Saison
-2023-2024
+Sa
 
-Lu
+26.10.2024
+02.11.2024
 
 Sa
 Selon directive particulière
 
 Ma
 
-Lu
-
-Ma
-
 Je
-
-Me
-
-Je
-
-Ve
-
-28.10.2023
-au
-11.11.2023
 
 Sa
 
-24.10.2023
+26.10.2024
 au
-30.11.2023
-
-Sa
-
-16.10.2023
+09.11.2024
+22.10.2024
 au
-28.10.2023
+30.11.2024
 
 1
 
@@ -1789,6 +1756,31 @@ C
 
 E
 
+Coq de tétras-lyre
+et lagopède (uniquement avec un
+chien d’arrêt ou un
+chien qui rapporte)
+
+16.10.2023
+au
+31.10.2023
+
+Lu
+
+Ma
+
+Me
+
+Je
+
+Ve
+
+Sa
+
+16.10.2024
+au
+31.10.2024
+
 Bécasse des bois
 (uniquement avec
 un chien d’arrêt ou
@@ -1797,9 +1789,25 @@ chien
 qui
 rapporte)
 
-20.10.2022
+20.10.2023
 au
-31.10.2022
+31.10.2023
+
+Lu
+
+Ma
+
+Me
+
+Je
+
+Ve
+
+Sa
+
+21.10.2024
+au
+31.10.2024
 
 Coq de tétras-lyre,
 lagopède et bécasse des bois
@@ -1810,11 +1818,19 @@ chien
 qui
 rapporte)
 
-03.11.2022
+04.11.2023
 au
-29.11.2022
+30.11.2023
 
 Ma
+
+Je
+
+Sa
+
+02.11.2024
+au
+30.11.2024
 
 Sanglier, renard,
 blaireau, martre,
@@ -1828,13 +1844,33 @@ freux, tourterelle
 turque et pigeon
 ramier
 
-25.10.2022
+24.10.2023
 au
-29.11.2022
+30.11.2023
 
-03.11.2022
+Ma
+
+Je
+
+Sa
+
+22.10.2024
 au
-29.11.2022
+30.11.2024
+
+02.11.2023
+au
+30.11.2023
+
+Ma
+
+Je
+
+Sa
+
+02.11.2024
+au
+30.11.2024
 
 Canard,
 grèbe
@@ -1852,69 +1888,29 @@ freux
 Renard, blaireau,
 martre, fouine
 
-S
-
-renard,
-
-Sa
-
-20.10.2023
-au
-28.10.2023
-
-Je
-
-Sa
-
-04.11.2023
-au
-30.11.2023
-
-Ma
-
-Je
-
-Sa
-
-24.10.2023
-au
-30.11.2023
-
-Ma
-
-Je
-
-Sa
-
-02.11.2023
-au
-30.11.2023
-
-Ma
-
-Me
-
-Je
-
-Lu
-
-Ma
-
-Me
-
-Je
-
-Ve
-
-Sa
-
 01.12.2023
 au
 31.01.2024
 
-01.12.2022
+Lu
+
+Ma
+
+Me
+
+Je
+
+Ve
+
+Sa
+
+02.12.2024
 au
-28.02.2023
+31.01.2025
+
+15.11.2023
+au
+29.02.2024
 
 Lu
 
@@ -1928,70 +1924,70 @@ Ve
 
 Sa
 
-01.12.2023
+15.11.2024
 au
-29.02.2024
-
-Protégé à partir du 16 janvier
-Protégé à partir du 16 février
-03.12.2022
-
-02.12.2023
-
-10.12.2022
-
-09.12.2023
-
-17.12.2022
-
-16.12.2023
-
-07.01.2023
-
-Sa
-
-14.01.2023
-
-23.12.2023
-06.01.2024
-
-21.01.2023
-
-13.01.2024
-
-28.01.2023
-
-20.01.2024
-
-04.02.2023
-Blaireau
-
-Ve
-
-01.12.2022
-au
-31.01.2023
+28.02.2025
 
 Blaireau
 Martre, fouine
 
+Protégé à partir du 16 janvier
+Protégé à partir du 16 février
+02.12.2023
+
+07.12.2024
+
+09.12.2023
+
+14.12.2024
+
+16.12.2023
+
+S
+
+2
+
 Sanglier,
 blaireau
 
-Lu
+renard,
+
+06.01.2024
+13.01.2024
+
+21.12.2024
+
+Sa
+
+04.01.2025
+11.01.2025
+
+20.01.2024
+
+18.01.2025
 
 27.01.2024
+
+25.01.2025
+
+03.02.2024
+
+01.02.2025
+
+922.110-A1
+Blaireau
+
 Protégé à partir du 16 janvier
 
 La chasse est interdite le dimanche et les jours fériés officiels (selon art. 37 RexChP)
 
-2
+3
 
 922.110-A2
 
 Annexe 2 aux articles 10, 26 et 40 de l’arrêté
-sur l'exercice de la chasse en Valais 20222023
-(Etat 08.07.2022)
+sur l'exercice de la chasse en Valais 20232024
+(Etat 01.07.2023)
 
 Art. A2-1 Marmotte
 1 La marmotte est protégée dans les zones ci-dessous:
@@ -2150,25 +2146,25 @@ route cantonale direction la Porte du Sex, point initial.
 922.110-A3
 
 Annexe 3 à l’article 31 de l’arrêté sur
-l’exercice de la chasse en Valais 2022-2023
-(Etat 08.07.2022)
+l’exercice de la chasse en Valais 2023-2024
+(Etat 01.07.2023)
 
 Art. A3-1 Territoires où les essais de chiens sont autorisés
-1 Les essais de chien sont autorisés du 1 er juillet au 5 septembre 2022 et du
+1 Les essais de chien sont autorisés du 1 er juillet au 3 septembre 2023 et du
 
-4 octobre au 31 décembre 2022, sur les territoires inscrits CH sur la carte
+2 octobre au 31 décembre 2023, sur les territoires inscrits CH sur la carte
 de chasse.
 
 Art. A3-2 Territoires pour essais de chiens d’arrêt sur
 tétraonidés autorisés
-1 Les essais de chiens d’arrêt sont autorisés du 15 août au 12 septembre
+1 Les essais de chiens d’arrêt sont autorisés du 15 août au 10 septembre
 
-2022, sur les territoires inscrits TE sur la carte de chasse.
+2023, sur les territoires inscrits TE sur la carte de chasse.
 
 Art. A3-3 Territoires pour essais de chiens sur lièvres autorisés
-1 Les essais de chiens sur lièvre sont autorisés du 1 er juillet 2022 au 31 jan-
+1 Les essais de chiens sur lièvre sont autorisés du 1 er juillet 2023 au 31 jan-
 
-vier 2023, sur le territoire inscrits LI sur la carte de chasse.
+vier 2024, sur le territoire inscrits LI sur la carte de chasse.
 2 Sur ce territoire la chasse au lièvre est interdite.
 
 1
@@ -2176,14 +2172,17 @@ vier 2023, sur le territoire inscrits LI sur la carte de chasse.
 922.110-A4
 
 Annexe 4 aux articles 15, 36 et 40 de l’arrêté
-sur l'exercice de la chasse en Valais 20222023
-(Etat 08.07.2022)
+sur l'exercice de la chasse en Valais 20232024
+(Etat 01.07.2023)
 
 Art. A4-1 Districts francs cantonaux
 1 Conformément à l’article 40 alinéa 2 du présent
 
 particulières sont en vigueur dans les DFC suivants:
 a)
+
+DFC n° 21 Ganter :
+1.
 
 b)
 
@@ -2193,9 +2192,11 @@ d)
 
 e)
 
-f)
-
 arrêté les prescriptions
+
+la route forestière entre Bärisal pt 1525 et le pont sur le Ganterbach pt 1534 peut être empruntée à pied avec une arme déchargée. L'utilisation de véhicules sur la route forestière entre Bärisal
+pt 1525 et le pont sur le Ganterbach pt 1534 est autorisée pour le
+transport de cerfs après annonce préalable au garde-faune ;
 
 DFC n° 27 Laggintal:
 1.
@@ -2220,6 +2221,15 @@ DFC n° 126 Veisivi:
 la traversée à pied, avec arme déchargée, est autorisée depuis le
 pont sur la Borgne vers le café des Alpes jusqu’au torrent de
 Tzené de Long;
+1
+
+922.110-A4
+f)
+
+g)
+
+h)
+
 DFC n° 127 Arolla:
 1.
 la traversée à pied, avec arme déchargée, est autorisée depuis le
@@ -2227,13 +2237,7 @@ village d’Arolla, en longeant la route de Pra Gra jusqu’à Pra Gra
 inférieur, pt 2164, de ce point par le chemin le plus court jusqu’à
 la limite de la réserve;
 DFC n° 130 Toueno-Hérémence:
-1
-
-922.110-A4
 1.
-
-g)
-
 la traversée du district franc par le chemin de Dixence passant
 par Orchéraz et Grenier de Métail est autorisée à pied avec
 l’arme déchargée;
@@ -2251,8 +2255,6 @@ a)
 b)
 
 c)
-
-d)
 
 2
 
@@ -2289,16 +2291,10 @@ mixte n° 29 Erholungsraum Visp;
 le cerf est la seule espèce chassable dans les DFC mixtes suivants:
 1.
 mixte n° 12 Hohgibirg,
-2.
-mixte n° 15 Mäderhorn,
-3.
-mixte n° 48 Plumachit;
-la chasse est autorisée uniquement pendant la chasse haute dans les
-DFC mixtes suivants:
-1.
-mixte n° 39 Bietschhorn,
 
 922.110-A4
+
+d)
 
 e)
 
@@ -2310,10 +2306,14 @@ h)
 
 i)
 
-j)
-
-k)
-
+2.
+mixte n° 15 Mäderhorn,
+3.
+mixte n° 48 Plumachit;
+la chasse est autorisée uniquement pendant la chasse haute dans les
+DFC mixtes suivants:
+1.
+mixte n° 39 Bietschhorn,
 2.
 mixte n° 49 Ayer
 3.
@@ -2365,6 +2365,13 @@ mixte n° 60 Ardon;
 le lièvre est la seule espèce chassable pendant la chasse basse (permis B) dans le DFC mixte suivant:
 1.
 mixte n° 58 Mont d’Orge;
+3
+
+922.110-A4
+j)
+
+k)
+
 le tétra-lyre est protégé dans les DFC mixtes suivants:
 1.
 mixte n° 50 Mont Lachaux,
@@ -2373,54 +2380,36 @@ mixte n° 69 Derrière Pertuis;
 tout le gibier à plume est protégé dans les DFC mixtes suivants:
 1.
 mixte n° 1 Üerlichergale,
-3
-
-922.110-A4
 2.
-3.
-4.
-5.
-6.
-7.
-8.
-9.
-10.
-11.
-12.
-13.
-14.
-15.
-16.
-17.
-18.
-19.
-20.
-21.
-22.
-23.
-
 mixte n° 2 Scheematte,
+3.
 mixte n° 3 Minstigertal-Bächital,
+4.
 mixte n° 4 Bellwald,
+5.
 mixte n° 9 Gorneralpa-Tunetsch,
+6.
 mixte n° 10 Wurzenbord,
+7.
 mixte n° 11 Hohfluh,
+8.
 mixte n° 13 Belalp,
+9.
 mixte n° 17 Galehorn,
-mixte n° 18 Howeng-Spilbodu,
-mixte n° 19 Alpjerwald,
-mixte n° 22 Senntum-Aarbegga,
-mixte n° 23 Linde Bode,
-mixte n° 24 Mattmark,
-mixte n° 30 Basper,
-mixte n° 31 Turtig-Mutt,
-mixte n° 32 Turtig-Biotop,
-mixte n° 33 Galdi Niedergesteln,
-mixte n° 35 Rinderalp,
-mixte n° 36 Griebjini,
-mixte n° 37 Leukerfeld,
-mixte n° 42 Torrentalp,
-mixte n° 44 Salgesch,
+10. mixte n° 18 Howeng-Spilbodu,
+11. mixte n° 19 Alpjerwald,
+12. mixte n° 22 Senntum-Aarbegga,
+13. mixte n° 23 Linde Bode,
+14. mixte n° 24 Mattmark,
+15. mixte n° 30 Basper,
+16. mixte n° 31 Turtig-Mutt,
+17. mixte n° 32 Turtig-Biotop,
+18. mixte n° 33 Galdi Niedergesteln,
+19. mixte n° 35 Rinderalp,
+20. mixte n° 36 Griebjini,
+21. mixte n° 37 Leukerfeld,
+22. mixte n° 42 Torrentalp,
+23. mixte n° 44 Salgesch,
 
 24. Mixte Nr. 45 Horiläger,
 25. Mixte Nr. 46 Lötschpass.
@@ -2428,6 +2417,9 @@ mixte n° 44 Salgesch,
 traversant les DFF par le sentier de randonnée entre Ritzibodo et Jegisand
 est autorisé avec l'arme déchargée.
 
+4
+
+922.110-A4
 Art. A4-3 Districts francs fédéraux et réserves fédérales
 d'oiseaux d'eau et migrateurs d'importance nationale et
 internationale
@@ -2435,9 +2427,7 @@ internationale
 2 Des tirs de régulation d'animaux non-protégés selon l'article 62 RexChP
 
 peuvent être planifié dans les DFF et OROEM.
-4
 
-922.110-A4
 Art. A4-4 Volets de réserve
 1 Conformément aux articles 15 alinéa 3 et 36 alinéa 4 du présent arrêté,
 
@@ -2454,8 +2444,6 @@ a)
 
 L’usage des routes est interdit dans les volets des DFC suivants:
 1.
-DFC-KBG n° 109 Zinal/Garde de Bordon,
-2.
 DFC-KBG n° 113 Grimentz & Tsirouc.
 
 5
@@ -2463,8 +2451,8 @@ DFC-KBG n° 113 Grimentz & Tsirouc.
 922.110-A5
 
 Annexe 5 aux articles 35 et 36 de l’arrêté sur
-l'exercice de la chasse en Valais 2022-2023
-(Etat 08.07.2022)
+l'exercice de la chasse en Valais 2023-2024
+(Etat 01.07.2023)
 
 Art. A5-1 Routes autorisées sous conditions
 1 Le chasseur détenteur d'un permis de chasse valide, est autorisé à circu-
@@ -2568,10 +2556,10 @@ Grengiols: route forestière Heiligkreuz – Aschpi (entre
 2'656’540/1’132'450 et 2'655’725/1'132’710) pendant la chasse
 au brocard,
 Inden: route agricole/forestière Gstei – Glü,
-Inden: route agricole/forestière Larschi – Alpage de Larchi;
+Inden: route agricole/forestière Larschi – Alpage de Larchi,
 Loèche-les-Bains: pour les routes faisant l’objet d’une restriction
 de circuler, une autorisation doit être demandée auprès de la police municipale de Loèche les-Bains,
-Mörel-Filet: route forestière Tunetsch pendant la chasse au brocard
+Mörel-Filet : route forestière Tunetsch pendant la chasse au brocard,
 Oberems: route forestière direction Raftalp et Griebelalp avec
 une autorisation communale,
 Täsch: la route sur la Täschalp,
