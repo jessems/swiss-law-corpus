@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/794_794_794"
 title: "Federal Act of 13 December 1996 on War Material (War Material Act, WMA)"
 short: "WMA"
 lang: "en"
-version: "2022-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/794_794_794/20220501/en/xml/fedlex-data-admin-ch-eli-cc-1998-794_794_794-20220501-en-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/794_794_794/20230701/en/xml/fedlex-data-admin-ch-eli-cc-1998-794_794_794-20230701-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,11 +18,11 @@ Federal Act<br>on War Materiel
 
 (War Mat Act, WMA)
 
-of 13 December 1996 (Status as of 1 May 2022)
+of 13 December 1996 (Status as of 1 July 2023)
 
 The Federal Assembly of the Swiss Confederation,
 
-based on the Articles 54 paragraph 1, 107 paragraph 2 and 3 and 123 of the Federal<br>Constitution[^1],[^2] and on the powers of the Confederation in foreign affairs[^3],[^4] and having considered the Federal Council Dispatch dated 15 February 1995[^5],
+based on the Articles 54 paragraph 1 and 107 paragraph 2 of the Federal<br>Constitution[^1],[^2] <br>and having considered the Federal Council Dispatch dated 15 February 1995[^3],
 
 decrees:
 
@@ -42,13 +42,13 @@ The following require authorisation by the Confederation:
 - d. the import, export and transit of war materiel;
 - e. the transfer of intellectual property, including know-how, and the granting of related rights, provided this relates to war materiel and is intended for private individuals or legal entities that have their domicile or headquarters abroad.
 
-###### Art. 3[^6] Relation to other legislation
+###### Art. 3[^4] Relation to other legislation
 
 This Act applies without prejudice to customs legislation, the regulations on payment transactions and other legislation on foreign trade.
 
 ###### Art. 4 Application to federal armaments companies
 
-The provisions relating to the initial licence (Art. 9–11) do not apply to federal armaments companies.[^7] The provisions on brokerage (Art. 15 and 16), import and export (Art. 17–19), and the transfer of intellectual property or the granting of rights thereto (Art. 20 and 21) do not apply to armaments companies, provided that their activities relate to the procurement of war materiel for the Swiss armed forces.
+The provisions relating to the initial licence (Art. 9–11) do not apply to federal armaments companies.[^5] The provisions on brokerage (Art. 15 and 16), import and export (Art. 17–19), and the transfer of intellectual property or the granting of rights thereto (Art. 20 and 21) do not apply to armaments companies, provided that their activities relate to the procurement of war materiel for the Swiss armed forces.
 
 ###### Art. 5 Definition of war materiel
 
@@ -59,7 +59,7 @@ The following are deemed to be war materiel:
 - a. weapons, weapons systems, munitions and military explosives;
 - b. equipment that has been specifically conceived or modified for use in combat or for the conduct of combat and which is not as a general rule used for civilian purposes.
 
-<sup>2</sup> War materiel also includes individual components and assembly packages, which may also be partially processed, provided it is discernable that such components cannot be used in the same form for civilian purposes.
+<sup>2</sup> War materiel also includes individual components and assembly packages, which may also be partially processed, provided it is discernible that such components cannot be used in the same form for civilian purposes.
 
 <sup>3</sup> The Federal Council shall designate what is war materiel in an ordinance.
 
@@ -76,7 +76,7 @@ The following are deemed to be war materiel:
 - a. the creation of the essential requirements for the conclusion of contracts relating to the manufacture, offer, acquisition or passing on of war materiel, the transfer of intellectual property, including know-how, or the granting of rights thereto, insofar as they relate to war materiel;
 - b. the conclusion of such contracts if this service is provided by third parties.
 
-# Chapter 2 Prohibited War Materiel[^8]
+# Chapter 2 Prohibited War Materiel[^6]
 
 ###### Art. 7 Nuclear, biological and chemical weapons
 
@@ -102,7 +102,7 @@ The prohibition also applies to acts carried out abroad, irrespective of the law
 - a. the acts violate international law agreements to which Switzerland is a party; and
 - b. the perpetrator is Swiss or is domiciled in Switzerland.
 
-###### Art. 8 Anti-personnel mines[^9]
+###### Art. 8 Anti-personnel mines[^7]
 
 <sup>1</sup>
 
@@ -110,15 +110,15 @@ It is prohibited:
 
 - a. to develop, produce, broker, acquire, transfer to anyone, import, export, carry in transit, or store anti-personnel mines or to possess them in any other way;
 - b. to incite any person to carry out an act mentioned in letter a;
-- c. to assist in committing an act mentioned in letter a.[^10]
+- c. to assist in committing an act mentioned in letter a.[^8]
 
-<sup>2</sup> For the development of procedures in mine detection, mine clearance, or mine destruction techniques and for training in such procedures, the retention or transfer of a number of anti-personnel mines is permitted. The number of such mines shall not exceed the minimum number absolutely necessary for the above-mentioned purposes.[^11]
+<sup>2</sup> For the development of procedures in mine detection, mine clearance, or mine destruction techniques and for training in such procedures, the retention or transfer of a number of anti-personnel mines is permitted. The number of such mines shall not exceed the minimum number absolutely necessary for the above-mentioned purposes.[^9]
 
-<sup>3</sup> Anti-personnel mines are explosive devices that are placed under, on, or near the ground or any other surface and which are conceived or modified so as to explode as a result of the presence, approach, or contact of a person, and which are intended to incapacitate, injure or kill one or more persons. Mines designed to be detonated by the presence, proximity or contact of a vehicle as opposed to a person that are equipped with anti-handling devices[^12] are not considered anti-personnel mines as a result of being so equipped.[^13]
+<sup>3</sup> Anti-personnel mines are explosive devices that are placed under, on, or near the ground or any other surface and which are conceived or modified so as to explode as a result of the presence, approach, or contact of a person, and which are intended to incapacitate, injure or kill one or more persons. Mines designed to be detonated by the presence, proximity or contact of a vehicle as opposed to a person that are equipped with anti-handling devices[^10] are not considered anti-personnel mines as a result of being so equipped.[^11]
 
-<sup>4</sup> «Anti-handling device» means a device intended to protect a mine and which is part of, linked to, attached to or placed under the mine and which activates when an attempt is made to tamper with or otherwise intentionally disturb the mine.[^14]
+<sup>4</sup> «Anti-handling device» means a device intended to protect a mine and which is part of, linked to, attached to or placed under the mine and which activates when an attempt is made to tamper with or otherwise intentionally disturb the mine.[^12]
 
-###### Art. 8a[^15] Cluster munition
+###### Art. 8a[^13] Cluster munition
 
 <sup>1</sup>
 
@@ -132,13 +132,13 @@ It is prohibited:
 
 <sup>3</sup> For the development of procedures for detecting, clearing, or destroying cluster munition and for training in such procedures, the retention or transfer of a quantity of cluster munition is permitted. The quantity of cluster munition retained shall not exceed the minimum quantity absolutely necessary for the above-mentioned purposes.
 
-###### Art. 8b[^16] Prohibition of direct financing
+###### Art. 8b[^14] Prohibition of direct financing
 
 <sup>1</sup> The direct financing of the development, manufacture or acquisition of prohibited war materiel is itself prohibited.
 
 <sup>2</sup> Direct financing within the meaning of this Act is the direct granting of credits, loans or gifts or comparable financial advantages in order to pay or advance costs and expenditures that are associated with the development, manufacture or acquisition of prohibited war materiel.
 
-###### Art. 8c[^17] Prohibition of indirect financing
+###### Art. 8c[^15] Prohibition of indirect financing
 
 <sup>1</sup> The indirect financing of the development, manufacture or acquisition of prohibited war materiel is itself prohibited where the prohibition of direct financing is circumvented thereby.
 
@@ -167,8 +167,8 @@ No initial licence is required by those who:
 
 - a. supply as sub-contractors companies in Switzerland that hold an initial licence;
 - b. execute orders from the Swiss government in respect of war materiel for the Swiss armed forces;
-- c.[^18] manufacture, trade in, or acts as a professional broker outside Switzerland for firearms under the legislation on weapons, their components or accessories or their munitions or munitions components and who therefore holds a licence to trade arms under the legislation on weapons;
-- d. manufactures or trades in Switzerland in explosives, pyrotechnic devices or propellant powder covered by the legislation on explosives and who therefore holds a licence under the legislation on explosives.[^19]
+- c.[^16] manufacture, trade in, or acts as a professional broker outside Switzerland for firearms under the legislation on weapons, their components or accessories or their munitions or munitions components and who therefore holds a licence to trade arms under the legislation on weapons;
+- d. manufactures or trades in Switzerland in explosives, pyrotechnic devices or propellant powder covered by the legislation on explosives and who therefore holds a licence under the legislation on explosives.[^17]
 
 ###### Art. 10 Requirements
 
@@ -197,17 +197,17 @@ The initial licence is granted to natural or legal persons if:
 
 In respect of the activities that require a licence in terms of this Act, a distinction is made between the following specific licences:
 
-- a.[^20] ...
+- a.[^18] ...
 - b. brokerage licence;
 - c. import licence;
 - d. export licence;
 - e. transit licence;
 - f. licence to enter into agreements relating to the transfer of intellectual property, including know-how, or the granting of rights thereto;
-- g.[^21] trading licence.
+- g.[^19] trading licence.
 
 ## Section 2 ...
 
-###### Art. 13 and 14[^22]
+###### Art. 13 and 14[^20]
 
 ## Section 3 Brokerage Licence
 
@@ -217,7 +217,7 @@ In respect of the activities that require a licence in terms of this Act, a dist
 
 <sup>2</sup> The Federal Council may provide exceptions for certain countries.
 
-<sup>3</sup> Anyone who acts as a professional broker for a recipient abroad in respect of firearms under the legislation on weapons, their components or accessories, or their munitions or munitions components shall receive a specific licence only if he proves that he holds a corresponding licence to trade arms under the legislation on weapons.[^23]
+<sup>3</sup> Anyone who acts as a professional broker for a recipient abroad in respect of firearms under the legislation on weapons, their components or accessories, or their munitions or munitions components shall receive a specific licence only if he proves that he holds a corresponding licence to trade arms under the legislation on weapons.[^21]
 
 ###### Art. 16 Scope
 
@@ -225,7 +225,7 @@ In respect of the activities that require a licence in terms of this Act, a dist
 
 <sup>2</sup> If exceptional circumstances so require, a brokerage licence may be suspended or revoked.
 
-## Section 3a[^24] Trading Licence
+## Section 3a[^22] Trading Licence
 
 ###### Art. 16a Subject matter
 
@@ -233,7 +233,7 @@ In respect of the activities that require a licence in terms of this Act, a dist
 
 <sup>2</sup> The Federal Council may provide exceptions for certain countries.
 
-<sup>3</sup> Anyone who from Swiss territory trades with persons abroad in firearms under the legislation on weapons, their components or accessories, or their munitions or munitions components shall receive a specific licence only if he proves that he holds a corresponding licence to trade arms under the legislation on weapons.[^25]
+<sup>3</sup> Anyone who from Swiss territory trades with persons abroad in firearms under the legislation on weapons, their components or accessories, or their munitions or munitions components shall receive a specific licence only if he proves that he holds a corresponding licence to trade arms under the legislation on weapons.[^23]
 
 ###### Art. 16b Applicability
 
@@ -247,21 +247,22 @@ In respect of the activities that require a licence in terms of this Act, a dist
 
 <sup>1</sup> The import, export and transit of war materiel require a licence from the Confederation.
 
-<sup>2</sup> A transit licence is also required for deliveries to a Swiss free warehouse or customs warehouse or for deliveries from such warehouses abroad.[^26]
+<sup>2</sup> A transit licence is also required for deliveries to a Swiss free warehouse or customs warehouse or for deliveries from such warehouses abroad.[^24]
 
 <sup>3</sup> The Federal Council regulates the licensing requirements and the procedure for the transit of war materiel through the airspace.
 
-<sup>3bis</sup> It may provide for a simplified licensing procedure for the export or transit to or from certain countries, or provide for exemptions from licensing.[^27]
+<sup>3bis</sup> It may provide for a simplified licensing procedure for the export or transit to or from certain countries, or provide for exemptions from licensing.[^25]
 
-<sup>3ter</sup> It may provide for a simplified licensing procedure for the import of specific parts, assembly packages or anonymous components.[^28]
+<sup>3ter</sup> It may provide for a simplified licensing procedure for the import of specific parts, assembly packages or anonymous components.[^26]
 
 <sup>4</sup>
 
 No import licence under this Act is required by those who:
 
 - a. import war materiel intended for use by the Swiss Confederation;
-- b.[^29] bring firearms, their components or accessories, or their munitions or munitions components into Swiss territory under the legislation on weapons;
-- c. import explosives, pyrotechnic devices or propellant powder.[^30]
+
+- b.[^27] bring firearms, their components or accessories, or their munitions or munitions components into Swiss territory under the legislation on weapons;
+- c. import explosives, pyrotechnic devices or propellant powder.[^28]
 
 ###### Art. 18 Non-re-export declarations; Exemptions
 
@@ -303,7 +304,7 @@ A licence is not granted if the recipient has his registered office or domicile 
 
 The manufacture, brokerage, export and transit of war materiel for recipients abroad shall be authorised if this is not contrary to international law, international obligations, and the principles of Swiss foreign policy.
 
-###### Art. 22a[^31] Licensing criteria for the export trade
+###### Art. 22a[^29] Licensing criteria for the export trade
 
 <sup>1</sup>
 
@@ -311,7 +312,7 @@ In assessing an application for an export licence under Article 22 and for enter
 
 - a. maintaining peace, international security and regional stability;
 - b. the situation within the country of destination; in particular, respect for human rights and the non-use of child soldiers shall be taken into consideration;
-- c. Switzerland’s efforts in relation to development cooperation; in particular the possibility that the country of destination appears as one of the Least Developed Countries on the up-to-date list of development assistance recipients issued by the Development Assistance Committee of the Organisation for Economic Cooperation and Development (OECD DAC List)[^32];
+- c. Switzerland’s efforts in relation to development cooperation; in particular the possibility that the country of destination appears as one of the Least Developed Countries on the up-to-date list of development assistance recipients issued by the Development Assistance Committee of the Organisation for Economic Cooperation and Development (OECD DAC List)[^30];
 - d. the behaviour of the country of destination vis-à-vis the international community, in particular with regard to compliance with international law;
 - e. the views of countries that participate with Switzerland in international export control regimes.
 
@@ -338,9 +339,9 @@ The import of war materiel shall be authorised if it is not contrary to internat
 
 ## Section 7 Embargo
 
-###### Art. 25[^33]
+###### Art. 25[^31]
 
-The granting of licences is not permitted if enforcement measures in terms of the Embargo Act of 22 March 2002[^34] have been ordered.
+The granting of licences is not permitted if enforcement measures in terms of the Embargo Act of 22 March 2002[^32] have been ordered.
 
 # Chapter 5 Controls, Procedure, Fees
 
@@ -356,7 +357,7 @@ The holder of a licence under this Act or the proprietor and the staff of the co
 
 <sup>1</sup> The control authorities have the right to enter and inspect the business premises of persons obliged to provide information during normal working hours without prior notice and to examine the relevant documents. They shall confiscate incriminating materiel. In the event of suspicion of an offence, more rigorous provisions of procedural law are reserved.
 
-<sup>2</sup> If necessary, they may in the course of their controls call in cantonal and communal police officers, the investigating authorities of the Federal Office for Customs and Border Security, and the Federal Intelligence Service.[^35]
+<sup>2</sup> If necessary, they may in the course of their controls call in cantonal and communal police officers, the investigating authorities of the Federal Office for Customs and Border Security, and the Federal Intelligence Service.[^33]
 
 <sup>3</sup> They may process personal data in accordance with the objectives of this Act. Particularly sensitive personal data may be processed only where it relates to administrative or criminal proceedings and sanctions. Additional particularly sensitive personal data may be processed only if this is indispensable for handling the individual case.
 
@@ -366,7 +367,7 @@ The holder of a licence under this Act or the proprietor and the staff of the co
 
 <sup>1</sup> The Federal Council shall designate the responsible agencies and regulate the procedural details. Border controls are the responsibility of the customs authorities.
 
-<sup>2</sup> The Federal Council shall decide on applications that are of substantial importance to foreign or security policy. In addition, the provisions of the Federal Act on Administrative Procedure of 20 December 1968[^36] govern the procedure.
+<sup>2</sup> The Federal Council shall decide on applications that are of substantial importance to foreign or security policy. In addition, the provisions of the Federal Act on Administrative Procedure of 20 December 1968[^34] govern the procedure.
 
 <sup>3</sup> The procedure for appeals against orders or rulings made in terms of this Act is governed by the general provisions on federal administrative procedure.
 
@@ -374,7 +375,7 @@ The holder of a licence under this Act or the proprietor and the staff of the co
 
 <sup>1</sup> The Federal Council shall designate a Central Office for combating illegal activities in connection with war materiel.
 
-<sup>2</sup> The Central Office shall participate in enforcement and in the prevention of offences and shall report violations of the provisions of this Act to the competent prosecution authorities. Insofar as and for as long as its duties require, it is entitled to process personal data, including particularly sensitive personal data and personality profiles.[^37]
+<sup>2</sup> The Central Office shall participate in enforcement and in the prevention of offences and shall report violations of the provisions of this Act to the competent prosecution authorities. Insofar as and for as long as its duties require, it is entitled to process personal data, including particularly sensitive personal data and personality profiles.[^35]
 
 ###### Art. 31 Fees
 
@@ -390,18 +391,18 @@ The Federal Council shall report to the Control Committees of the Federal Parlia
 
 <sup>1</sup>
 
-Any person who wilfully commits any of the following acts is liable to a custodial sentence or a monetary penalty:[^38]
+Any person who wilfully commits any of the following acts is liable to a custodial sentence or a monetary penalty:[^36]
 
 - a. the manufacture, import, transit, export, trade in, or brokerage of war materiel, or the conclusion of contracts for the transfer of intellectual property including know-how relating to war materiel, or for the granting of rights thereto without the relevant licence or in violation of the conditions or requirements stipulated in a licence;
 - b. the provision of incorrect or incomplete information in an application when such information is essential for the granting of a licence or the use of such an application that has been completed by a third party;
-- c.[^39] the failure to report war materiel for import, export or transit or the making of a incorrect declaration in respect of its import, export or transit;
+- c.[^37] the failure to report war materiel for import, export or transit or the making of a incorrect declaration in respect of its import, export or transit;
 - d. the delivery, transfer or brokerage of war materiel for a recipient or destination other than that named in the licence;
 - e. the transfer of intellectual property, including know-how, relating to war materiel, or the granting of rights thereto to a recipient or destination other than that named in the licence;
 - a. the participation in financial dealings relating to an illegal war materiel transaction or the procurement funding for such a transaction as an intermediary.
 
-<sup>2</sup> In serious cases the penalty is a custodial sentence of at least one year but not exceeding ten years. The custodial sentence may be combined with a monetary penalty.[^40]
+<sup>2</sup> In serious cases the penalty is a custodial sentence of between one and ten years.[^38]
 
-<sup>3</sup> If the act is committed through negligence, a monetary penalty not exceeding 180 daily penalty units may be imposed.[^41]
+<sup>3</sup> If the act is committed through negligence, a monetary penalty shall be imposed.[^39]
 
 <sup>4</sup> In the case of unauthorised import or transit, an act committed abroad is also a criminal offence.
 
@@ -409,15 +410,15 @@ Any person who wilfully commits any of the following acts is liable to a custodi
 
 <sup>1</sup>
 
-Any person who wilfully commits any of the following acts without being able to claim an exemption under Article 7 Paragraph 2 is liable to a custodial sentence not exceeding ten years or to a monetary penalty:[^42]
+Any person who wilfully commits any of the following acts without being able to claim an exemption under Article 7 Paragraph 2 is liable to a custodial sentence not exceeding ten years or to a monetary penalty:[^40]
 
 - a. the development, manufacture, brokerage, acquisition, surrender to another, imports, export, transit, stockpiling, or any other form of possession of nuclear, biological or chemical weapons (NBC weapons);
 - b. incitement to commit any of the acts listed under letter a; or
 - c. assisting in the commission of an act listed under letter a.
 
-<sup>2</sup> A custodial sentence may be combined with a monetary penalty.[^43]
+<sup>2</sup> …[^41]
 
-<sup>3</sup> If the act is committed through negligence, the penalty is a custodial sentence not exceeding one year or a monetary penalty.[^44]
+<sup>3</sup> If the act is committed through negligence, the penalty is a custodial sentence not exceeding one year or a monetary penalty.[^42]
 
 <sup>4</sup>
 
@@ -425,23 +426,23 @@ An act committed abroad is an offence in terms of these provisions irrespective 
 
 - a. it violates international law agreements to which Switzerland is a contracting party; and
 - b. the offender is Swiss or is domiciled in Switzerland.
-- [tab] <sup>5</sup> Article 7 paragraphs 4 and 5 of the Criminal Code[^45] apply.[^46]
+- [tab] <sup>5</sup> Article 7 paragraphs 4 and 5 of the Criminal Code[^43] apply.[^44]
 
 ###### Art. 35 Offences against the prohibition of anti-personnel mines
 
 <sup>1</sup>
 
-Any person who wilfully commits any of the following acts without being able to claim an exemption under Article 8 paragraph 2 is liable to a custodial sentence not exceeding ten years or to a monetary penalty:[^47]
+Any person who wilfully commits any of the following acts without being able to claim an exemption under Article 8 paragraph 2 is liable to a custodial sentence not exceeding ten years or to a monetary penalty:[^45]
 
 - a. the development, manufacture, brokerage, acquisition, surrender to another, import, export, transit, stockpiling, or any other form of possession of anti-personnel mines;
 - b. incitement to commit any of the acts listed under letter a; or
 - c. assisting in the commission of an act listed under letter a.
 
-<sup>2</sup> A custodial sentence may be combined with a monetary penalty.[^48]
+<sup>2</sup> …[^46]
 
-<sup>3</sup> If the act is committed through negligence, the penalty is a custodial sentence not exceeding one year or a monetary penalty.[^49]
+<sup>3</sup> If the act is committed through negligence, the penalty is a custodial sentence not exceeding one year or a monetary penalty.[^47]
 
-###### Art. 35a[^50] Offence against the prohibition of cluster munition
+###### Art. 35a[^48] Offence against the prohibition of cluster munition
 
 <sup>1</sup>
 
@@ -451,15 +452,15 @@ Any person who wilfully commits any of the following acts without being able to 
 - b. incitement to commit any of the acts listed under letter a; or
 - c. assisting in the commission of an act listed under letter a.
 
-<sup>2</sup> A custodial sentence may be combined with a monetary penalty.
+<sup>2</sup> …[^49]
 
 <sup>3</sup> If the act is committed through negligence, the penalty is a custodial sentence not exceeding one year or a monetary penalty.
 
-###### Art. 35b[^51] Offences against the prohibition of financing
+###### Art. 35b[^50] Offences against the prohibition of financing
 
 <sup>1</sup> Any person who wilfully fails to comply with the prohibition of financing under Articles 8*b* or 8*c* without being able to claim an exemption under Article 7 paragraph 2, Article 8 paragraph 2 or Article 8*a* paragraph 3is liable to a custodial sentence not exceeding five years or to a monetary penalty.
 
-<sup>2</sup> A custodial sentence may be combined with a monetary penalty.
+<sup>2</sup> …[^51]
 
 <sup>3</sup> A person who merely accepts the possibility of an offence against the prohibition of financing under Articles 8*b*or 8*c* does not commit an offence.
 
@@ -484,7 +485,7 @@ In relation to offences in commercial enterprises, Article 6 of the Federal Act 
 
 ###### Art. 38[^55] Confiscation of war materiel
 
-The court shall order the confiscation of the war materiel concerned, irrespective of the criminal liability of any person, if and to the extent that no guarantee of its lawful continued use is offered. The confiscated war materiel, together with any proceeds of sale, becomes the property of the Confederation subject to the reservation of the Federal Act of 19 March 2004[^56] on the Division of Confiscated Assets.
+The court shall order the confiscation of the war materiel concerned, irrespective of the criminal liability of any person, to the extent that no guarantee of its lawful continued use is offered. The confiscated war materiel, together with any proceeds of sale, becomes the property of the Confederation; the foregoing is subject to the Federal Act of 19 March 2004[^56] on the Division of Confiscated Assets.
 
 ###### Art. 39[^57] Confiscation of assets
 
@@ -563,60 +564,60 @@ The Federal Act of 30 June 1972[^60] on War Materiel is repealed.
 Commencement Date: 1 April 1998[^63]
 
 [^1]: SR 101
-[^2]: Amended by No I of the FA of 1 Oct. 2021, in force since 1 May 2022 (AS 2022 226; BBl 2021 623).
-[^3]: This description of powers corresponds to Article 54 paragraph 1 of the Federal Constitution of 18 April 1999 (SR 101).
-[^4]: Amended by No I 2 of the Federal Act of 22 June 2001 on the Streamlining of Federal Legislation on Arms, War Materiel, Explosives and Goods Usable for Civilian and Military Purposes, in force since 1 March 2002 (AS 2002 248; BBl 2000 3369).
-[^5]: BBl 1995 II 1027
-[^6]: Amended by No I 4 of the Federal Act of 22 June 2001 on the Streamlining of Federal Legislation on Arms, War Materiel, Explosives and Goods Usable for Civilian and Military Purposes, in force since 1 March 2002 (AS 2002 248; BBl 2000 3369).
-[^7]: Amended by No I 4 of the Federal Act of 22 June 2001 on the Streamlining of Federal Legislation on Arms, War Materiel, Explosives and Goods Usable for Civilian and Military Purposes, in force since 1 March 2002 (AS 2002 248; BBl 2000 3369).
+[^2]: Amended by No II 3 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^3]: BBl 1995 II 1027
+[^4]: Amended by No I 4 of the Federal Act of 22 June 2001 on the Streamlining of Federal Legislation on Arms, War Materiel, Explosives and Goods Usable for Civilian and Military Purposes, in force since 1 March 2002 (AS 2002 248; BBl 2000 3369).
+[^5]: Amended by No I 4 of the Federal Act of 22 June 2001 on the Streamlining of Federal Legislation on Arms, War Materiel, Explosives and Goods Usable for Civilian and Military Purposes, in force since 1 March 2002 (AS 2002 248; BBl 2000 3369).
+[^6]: Amended by No I of the FA of 16 March 2012, in force since 1 Feb. 2013 (AS 2013 295; BBl 2011 5905).
+[^7]: Term according to No I of the FA of 19 Dec. 2003, in force since 1 June 2004 (AS 2004 2451; BBl 2003 2196 2210). This amendment is taken into account throughout this Act.
 [^8]: Amended by No I of the FA of 16 March 2012, in force since 1 Feb. 2013 (AS 2013 295; BBl 2011 5905).
-[^9]: Term according to No I of the FA of 19 Dec. 2003, in force since 1 June 2004 (AS 2004 2451; BBl 2003 2196 2210). This amendment is taken into account throughout this Act.
-[^10]: Amended by No I of the FA of 16 March 2012, in force since 1 Feb. 2013 (AS 2013 295; BBl 2011 5905).
-[^11]: Amended by No I of the FA of 16 March 2012, in force since 1 Feb. 2013 (AS 2013 295; BBl 2011 5905).
-[^12]: Term in accordance with No I of the Federal Act of 19 Dec. 2003, in force since 1 June 2004 (AS 2004 2451; BBl 2003 2196 2210). This amendment is taken into account throughout this Act.
-[^13]: Amended by No I of the FA of 20 March 1998, in force since 1 March 1999 (AS 1999 1155; BBl 1998 679).
-[^14]: Inserted by No I of the FA of 19 Dec. 2003, in force since 1 June 2004 (AS 2004 2451; BBl 2003 2196 2210).
+[^9]: Amended by No I of the FA of 16 March 2012, in force since 1 Feb. 2013 (AS 2013 295; BBl 2011 5905).
+[^10]: Term in accordance with No I of the Federal Act of 19 Dec. 2003, in force since 1 June 2004 (AS 2004 2451; BBl 2003 2196 2210). This amendment is taken into account throughout this Act.
+[^11]: Amended by No I of the FA of 20 March 1998, in force since 1 March 1999 (AS 1999 1155; BBl 1998 679).
+[^12]: Inserted by No I of the FA of 19 Dec. 2003, in force since 1 June 2004 (AS 2004 2451; BBl 2003 2196 2210).
+[^13]: Inserted by No I of the FA of 16 March 2012, in force since 1 Feb. 2013 (AS 2013 295; BBl 2011 5905).
+[^14]: Inserted by No I of the FA of 16 March 2012, in force since 1 Feb. 2013 (AS 2013 295; BBl 2011 5905).
 [^15]: Inserted by No I of the FA of 16 March 2012, in force since 1 Feb. 2013 (AS 2013 295; BBl 2011 5905).
-[^16]: Inserted by No I of the FA of 16 March 2012, in force since 1 Feb. 2013 (AS 2013 295; BBl 2011 5905).
-[^17]: Inserted by No I of the FA of 16 March 2012, in force since 1 Feb. 2013 (AS 2013 295; BBl 2011 5905).
-[^18]: Amended by Annex No 1 of the FA of 22 June 2007, in force since 12 Dec. 2008 (AS 2008 5499 5405 Art. 2 let. d; BBl 2006 2713).
-[^19]: Amended by No I 4 of the Federal Act of 22 June 2001 on the Streamlining of Federal Legislation on Arms, War Materiel, Explosives and Goods Usable for Civilian and Military Purposes, in force since 1 March 2002 (AS 2002 248; BBl 2000 3369).
+[^16]: Amended by Annex No 1 of the FA of 22 June 2007, in force since 12 Dec. 2008 (AS 2008 5499 5405 Art. 2 let. d; BBl 2006 2713).
+[^17]: Amended by No I 4 of the Federal Act of 22 June 2001 on the Streamlining of Federal Legislation on Arms, War Materiel, Explosives and Goods Usable for Civilian and Military Purposes, in force since 1 March 2002 (AS 2002 248; BBl 2000 3369).
+[^18]: Repealed by No I 2 of the Federal Act of 22 June 2001 on the Streamlining of Federal Legislation on Arms, War Materiel, Explosives and Goods Usable for Civilian and Military Purposes, with effect from 1 March 2002 (AS 2002 248; BBl 2000 3369).
+[^19]: Inserted by No I 2 of the Federal Act of 22 June 2001 on the Streamlining of Federal Legislation on Arms, War Materiel, Explosives and Goods Usable for Civilian and Military Purposes, in force since 1 March 2002 (AS 2002 248; BBl 2000 3369).
 [^20]: Repealed by No I 2 of the Federal Act of 22 June 2001 on the Streamlining of Federal Legislation on Arms, War Materiel, Explosives and Goods Usable for Civilian and Military Purposes, with effect from 1 March 2002 (AS 2002 248; BBl 2000 3369).
-[^21]: Inserted by No I 2 of the Federal Act of 22 June 2001 on the Streamlining of Federal Legislation on Arms, War Materiel, Explosives and Goods Usable for Civilian and Military Purposes, in force since 1 March 2002 (AS 2002 248; BBl 2000 3369).
-[^22]: Repealed by No I 2 of the Federal Act of 22 June 2001 on the Streamlining of Federal Legislation on Arms, War Materiel, Explosives and Goods Usable for Civilian and Military Purposes, with effect from 1 March 2002 (AS 2002 248; BBl 2000 3369).
-[^23]: Inserted by No I 2 of the Federal Act of 22 June 2001 on the Streamlining of Federal Legislation on Arms, War Materiel, Explosives and Goods Usable for Civilian and Military Purposes (AS 2002 248; BBl 2000 3369). Amended by Annex No 1 of the FA of 22 June 2007, in force since 12 Dec. 2008 (AS 2008 5499 5405 Art. 2 let. d; BBl 2006 2713).
-[^24]: Inserted by No I 2 of the Federal Act of 22 June 2001 on the Streamlining of Federal Legislation on Arms, War Materiel, Explosives and Goods Usable for Civilian and Military Purposes, in force since 1 March 2002 (AS 2002 248; BBl 2000 3369).
-[^25]: Amended by Annex No 1 of the FA of 22 June 2007, in force since 12 Dec. 2008 (AS 2008 5499 5405 Art. 2 let. d; BBl 2006 2713).
-[^26]: Amended by Annex No 5 of the Customs Act of 18 March 2005, in force since 1 May 2007 (AS 2007 1411; BBl 2004 567).
-[^27]: Inserted by No I 2 of the Federal Act of 22 June 2001 on the Streamlining of Federal Legislation on Arms, War Materiel, Explosives and Goods Usable for Civilian and Military Purposes (AS 2002 248; BBl 2000 3369). Amended by Art. 3 No 5 of the Federal Decree of 17 Dec. 2004 on the Adoption and Implementation of the Bilateral Agreements between Switzerland and the EU on the Association to Schengen and Dublin, in force since 12 Dec. 2008 (AS 2008 447, 5405 Art. 1 let. d; BBl 2004 5965).
-[^28]: Inserted by No I 2 of the Federal Act of 22 June 2001 on the Streamlining of Federal Legislation on Arms, War Materiel, Explosives and Goods Usable for Civilian and Military Purposes, in force since 1 March 2002 (AS 2002 248; BBl 2000 3369).
-[^29]: Amended by Annex No 1 of the FA of 22 June 2007, in force since 12 Dec. 2008 (AS 2008 5499 5405 Art. 2 let. d; BBl 2006 2713).
-[^30]: Amended by No I 4 of the Federal Act of 22 June 2001 on the Streamlining of Federal Legislation on Arms, War Materiel, Explosives and Goods Usable for Civilian and Military Purposes, in force since 1 March 2002 (AS 2002 248; BBl 2000 3369).
-[^31]: Inserted by No I of the FA of 1 Oct. 2021, in force since 1 May 2022 (AS 2022 226; BBl 2021 623).
-[^32]: The OECD DAC List is available at www.oecd.org (text available in French and English only).
-[^33]: Amended by Art. 17 No 1 of the Embargo Act of 22 March 2002, in force since 1 Jan. 2003 (AS 2002 3673; BBl 2001 1433).
-[^34]: SR 946.231
-[^35]: Amended by No I 15 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change in the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
-[^36]: SR 172.021
-[^37]: Amended by No I 6 of the Ordinance of 12 Dec. 2008 on the Amendment of Statutory Provisions due to the Transfer of the Intelligence Section of the Service for Analysis and Prevention to the DDPS, in force since 1 Jan. 2009 (AS 2008 6261).
-[^38]: Amended by No I of the FA of 16 March 2012, in force since 1 Feb. 2013 (AS 2013 295; BBl 2011 5905).
-[^39]: Amended by Annex No 5 of the Customs Act of 18 March 2005, in force since 1 May 2007 (AS 2007 1411; BBl 2004 567).
+[^21]: Inserted by No I 2 of the Federal Act of 22 June 2001 on the Streamlining of Federal Legislation on Arms, War Materiel, Explosives and Goods Usable for Civilian and Military Purposes (AS 2002 248; BBl 2000 3369). Amended by Annex No 1 of the FA of 22 June 2007, in force since 12 Dec. 2008 (AS 2008 5499 5405 Art. 2 let. d; BBl 2006 2713).
+[^22]: Inserted by No I 2 of the Federal Act of 22 June 2001 on the Streamlining of Federal Legislation on Arms, War Materiel, Explosives and Goods Usable for Civilian and Military Purposes, in force since 1 March 2002 (AS 2002 248; BBl 2000 3369).
+[^23]: Amended by Annex No 1 of the FA of 22 June 2007, in force since 12 Dec. 2008 (AS 2008 5499 5405 Art. 2 let. d; BBl 2006 2713).
+[^24]: Amended by Annex No 5 of the Customs Act of 18 March 2005, in force since 1 May 2007 (AS 2007 1411; BBl 2004 567).
+[^25]: Inserted by No I 2 of the Federal Act of 22 June 2001 on the Streamlining of Federal Legislation on Arms, War Materiel, Explosives and Goods Usable for Civilian and Military Purposes (AS 2002 248; BBl 2000 3369). Amended by Art. 3 No 5 of the Federal Decree of 17 Dec. 2004 on the Adoption and Implementation of the Bilateral Agreements between Switzerland and the EU on the Association to Schengen and Dublin, in force since 12 Dec. 2008 (AS 2008 447, 5405 Art. 1 let. d; BBl 2004 5965).
+[^26]: Inserted by No I 2 of the Federal Act of 22 June 2001 on the Streamlining of Federal Legislation on Arms, War Materiel, Explosives and Goods Usable for Civilian and Military Purposes, in force since 1 March 2002 (AS 2002 248; BBl 2000 3369).
+[^27]: Amended by Annex No 1 of the FA of 22 June 2007, in force since 12 Dec. 2008 (AS 2008 5499 5405 Art. 2 let. d; BBl 2006 2713).
+[^28]: Amended by No I 4 of the Federal Act of 22 June 2001 on the Streamlining of Federal Legislation on Arms, War Materiel, Explosives and Goods Usable for Civilian and Military Purposes, in force since 1 March 2002 (AS 2002 248; BBl 2000 3369).
+[^29]: Inserted by No I of the FA of 1 Oct. 2021, in force since 1 May 2022 (AS 2022 226; BBl 2021 623).
+[^30]: The OECD DAC List is available at www.oecd.org (text available in French and English only).
+[^31]: Amended by Art. 17 No 1 of the Embargo Act of 22 March 2002, in force since 1 Jan. 2003 (AS 2002 3673; BBl 2001 1433).
+[^32]: SR 946.231
+[^33]: Amended by No I 15 of the O of 12 June 2020 on the Amendment of Legislation as a consequence of the Change in the Name of the Federal Customs Administration as part of its further Development, in force since 1 Jan. 2022 (AS 2020 2743).
+[^34]: SR 172.021
+[^35]: Amended by No I 6 of the Ordinance of 12 Dec. 2008 on the Amendment of Statutory Provisions due to the Transfer of the Intelligence Section of the Service for Analysis and Prevention to the DDPS, in force since 1 Jan. 2009 (AS 2008 6261).
+[^36]: Amended by No I of the FA of 16 March 2012, in force since 1 Feb. 2013 (AS 2013 295; BBl 2011 5905).
+[^37]: Amended by Annex No 5 of the Customs Act of 18 March 2005, in force since 1 May 2007 (AS 2007 1411; BBl 2004 567).
+[^38]: Amended by No I 17 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^39]: Amended by No I 17 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
 [^40]: Amended by No I of the FA of 16 March 2012, in force since 1 Feb. 2013 (AS 2013 295; BBl 2011 5905).
-[^41]: Amended by No I of the FA of 16 March 2012, in force since 1 Feb. 2013 (AS 2013 295; BBl 2011 5905).
+[^41]: Repealed by No I 17 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
 [^42]: Amended by No I of the FA of 16 March 2012, in force since 1 Feb. 2013 (AS 2013 295; BBl 2011 5905).
-[^43]: Amended by No I of the FA of 16 March 2012, in force since 1 Feb. 2013 (AS 2013 295; BBl 2011 5905).
-[^44]: Amended by No I of the FA of 16 March 2012, in force since 1 Feb. 2013 (AS 2013 295; BBl 2011 5905).
-[^45]: SR 311.0
-[^46]: Inserted by No I of the FA of 16 March 2012, in force since 1 Feb. 2013 (AS 2013 295; BBl 2011 5905).
+[^43]: SR 311.0
+[^44]: Inserted by No I of the FA of 16 March 2012, in force since 1 Feb. 2013 (AS 2013 295; BBl 2011 5905).
+[^45]: Amended by No I of the FA of 16 March 2012, in force since 1 Feb. 2013 (AS 2013 295; BBl 2011 5905).
+[^46]: Repealed by No I 17 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
 [^47]: Amended by No I of the FA of 16 March 2012, in force since 1 Feb. 2013 (AS 2013 295; BBl 2011 5905).
-[^48]: Amended by No I of the FA of 16 March 2012, in force since 1 Feb. 2013 (AS 2013 295; BBl 2011 5905).
-[^49]: Amended by No I of the FA of 16 March 2012, in force since 1 Feb. 2013 (AS 2013 295; BBl 2011 5905).
+[^48]: Inserted by No I of the FA of 16 March 2012, in force since 1 Feb. 2013 (AS 2013 295; BBl 2011 5905).
+[^49]: Repealed by No I 17 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
 [^50]: Inserted by No I of the FA of 16 March 2012, in force since 1 Feb. 2013 (AS 2013 295; BBl 2011 5905).
-[^51]: Inserted by No I of the FA of 16 March 2012, in force since 1 Feb. 2013 (AS 2013 295; BBl 2011 5905).
+[^51]: Repealed by No I 17 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
 [^52]: Amended by No I of the FA of 16 March 2012, in force since 1 Feb. 2013 (AS 2013 295; BBl 2011 5905).
 [^53]: Amended by No I of the FA of 16 March 2012, in force since 1 Feb. 2013 (AS 2013 295; BBl 2011 5905).
 [^54]: SR 313.0
-[^55]: Amended by Annex No 3 of the Federal Act of 19 March 2004 on the Division of Confiscated Assets, in force since 1 Aug. 2004 (AS 2004 3503; BBl 2002 441).
+[^55]: Amended by No I 17 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
 [^56]: SR 312.4
 [^57]: Amended by Annex No 3 of the Federal Act of 19 March 2004 on the Division of Confiscated Assets, in force since 1 Aug. 2004 (AS 2004 3503; BBl 2002 441).
 [^58]: SR 312.4
