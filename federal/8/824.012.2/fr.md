@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/745"
 title: "Ordonnance du DEFR du 15 novembre 2017 sur le service civil de remplacement (OSCi-DEFR)"
 short: "OSCi-DEFR"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/745/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-745-20230101-fr-xml-3.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/745/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-2017-745-20230701-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DEFR <br>sur le service civil de remplacement
 
 (OSCi-DEFR)
 
-du 15 novembre 2017 (État le 1<sup>er</sup> janvier 2023)
+du 15 novembre 2017 (État le 1<sup>er</sup> juillet 2023)
 
 Le Département fédéral de l’économie, de la formation et de la recherche (DEFR),
 
@@ -100,9 +100,9 @@ Le nombre de jours de service auquel les exploitations de pâturages communautai
 
 # Chapitre 2 Prestations en espèces versées aux personnes en service
 
-###### Art. 8 Argent de poche (art. 29, al. 1, let. a, de la loi du 6 octobre 1995 sur le service civil [LSC][^10])
+###### Art. 8[^10] Argent de poche (art. 29, al. 1, let. a, de la loi fédérale du 6 octobre 1995 sur le service civil [LSC][^11])
 
-L’établissement d’affectation verse à la personne en service un montant de 5 francs par jour de service pris en compte.
+Pour chaque jour de service pris en compte, l’établissement d’affectation verse à la personne en service une somme d’argent de poche correspondant au montant prévu pour la solde d’un soldat à l’art. 31, al. 1, de l’ordonnance du 21 février 2018 sur l’administration de l’armée[^12].
 
 ###### Art. 9 Chaussures et vêtements de travail (art. 29, al. 1, let. b, LSC)
 
@@ -136,7 +136,7 @@ Si la personne en service doit utiliser son véhicule à moteur pour se rendre a
 
 ###### Art. 13 Abrogation d’un autre acte
 
-L’ordonnance du DEFR du 15 avril 2004 sur les prestations en espèces en faveur des personnes effectuant le service civil[^11] est abrogée.
+L’ordonnance du DEFR du 15 avril 2004 sur les prestations en espèces en faveur des personnes effectuant le service civil[^13] est abrogée.
 
 ###### Art. 14 Dispositions transitoires
 
@@ -147,7 +147,7 @@ Lorsque la convention d’affectation a été signée avant le 1<sup>er</sup> ju
 - a. pour chaque jour de service pris en compte, l’établissement d’affectation verse 5 francs à la personne en service qui utilise son logement privé;
 - b. si la personne en service utilise un abonnement privé, l’établissement d’affectation lui rembourse les frais de ses déplacements quotidiens au pro rata du coût de l’abonnement (prix de revient de l’abonnement par jour, multiplié par le nombre de jours de service pris en compte).
 
-<sup>2</sup> L’Office fédéral du service civil[^12] prend en charge les frais du repas de midi de la personne astreinte au service civil qui suit son cours d’introduction en vertu de l’art. 83*c* LSC[^13]. Il ne lui verse pas d’autre indemnité de repas pour ce jour-là.
+<sup>2</sup> L’Office fédéral du service civil[^14] prend en charge les frais du repas de midi de la personne astreinte au service civil qui suit son cours d’introduction en vertu de l’art. 83*c* LSC[^15]. Il ne lui verse pas d’autre indemnité de repas pour ce jour-là.
 
 ###### Art. 15 Entrée en vigueur
 
@@ -162,7 +162,9 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2018.
 [^7]: Nouvelle teneur selon le ch. I de l’O du DEFR du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 741).
 [^8]: RS 913.1
 [^9]: Nouvelle teneur selon le ch. I de l’O du DEFR du 2 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 741).
-[^10]: RS 824.0
-[^11]: [RO 2004 2083; 2007 3783; 2009 1127; 2011 159; 2016 1941]
-[^12]: La désignation de l’unité administrative a été adaptée au 1er janv. 2019 en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1).
-[^13]: RS 824.0
+[^10]: Nouvelle teneur selon le ch. I de l’O du DEFR du 10 mai 2023, en vigueur depuis le 1er juil. 2023 (RO 2023 234).
+[^11]: RS 824.0
+[^12]: RS 510.301
+[^13]: [RO 2004 2083; 2007 3783; 2009 1127; 2011 159; 2016 1941]
+[^14]: La désignation de l’unité administrative a été adaptée au 1er janv. 2019 en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1).
+[^15]: RS 824.0
