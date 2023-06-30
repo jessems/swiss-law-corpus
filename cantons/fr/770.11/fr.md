@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "770.11"
 title: "Energiereglement"
 lang: "fr"
-version: "2023-03-01"
-source: "https://www.lexfind.ch/tolv/226388/fr"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/230767/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6079"
 format: "pdf"
 ---
 
 770.11
 Règlement sur l'énergie (REn)
-du 05.11.2019 (version entrée en vigueur le 01.03.2023)
+du 05.11.2019 (version entrée en vigueur le 01.07.2023)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi fédérale du 30 septembre 2016 sur l'énergie (LEne);
@@ -700,6 +700,24 @@ h)
 récupération de chaleur (art. 17 LEn);
 production d'électricité (art. 19 LEn).
 
+9a Eclairage
+Art. 34a Eclairage public (art. 5 al. 7 LEn)
+1
+Entre minuit et cinq heures du matin, l'Etat et les communes pratiquent l'extinction nocturne complète ou dynamique de l'éclairage public.
+2
+Des exceptions à l'obligation d'extinction entre minuit et cinq heures du matin sont possibles pour autant qu'elles ressortent de la législation fédérale ou
+cantonale, notamment de l'article 84 de la loi du 5 novembre 2021 sur la mobilité, et qu'elles soient liées à la sécurité des biens ou des personnes. La préservation de la biodiversité est prise en compte dans les zones où celle-ci est
+sensible à la pollution lumineuse. Les demandes d'exception font l'objet d'une
+décision du Service.
+3
+Les communes doivent mettre en œuvre l'obligation d'extinction prévue à
+l'article 5 al. 7 LEn dès l'entrée en vigueur de la modification du 20 juin 2023
+si les conditions techniques le permettent, mais au plus tard à la fin décembre
+2028.
+Art. 34b Eclairage vers le ciel et périodes migratoires (art. 15a al. 4 LEn)
+1
+Les périodes migratoires s'étendent du 10 février au 31 mai et du 2 août au
+10 novembre de la même année.
 10
 
 Politique d'exemplarité des collectivités publiques
@@ -716,6 +734,13 @@ est réalisable sur le plan technique et de l'exploitation et en tant que cela e
 Les aspects économiques sont examinés sur la base de calculs de rentabilité
 prenant en compte les coûts externes, selon les recommandations de l'Office
 fédéral de l'énergie.
+
+16
+
+770.11
+
+Energie – R
+
 Art. 36
 
 Application des critères du label Minergie-P ou Minergie-A
@@ -741,17 +766,7 @@ a) des bâtiments protégés;
 b) des bâtiments dont l'affectation ne justifie pas l'application d'un label
 énergétique, par exemple un entrepôt de véhicules;
 c) des bâtiments rénovés pour lesquels la pose d'une aération contrôlée engendre des problèmes insurmontables;
-
-16
-
-770.11
-
-Energie – R
-
-d)
-
-des bâtiments rénovés pour lesquels le surinvestissement s'avère disproportionné.
-
+d) des bâtiments rénovés pour lesquels le surinvestissement s'avère disproportionné.
 Art. 37
 Suivi des consommations d'énergie
 1
@@ -762,6 +777,13 @@ Ils procèdent annuellement à une analyse de cette consommation et apportent le
 3
 Ils veillent à ce que la température des locaux ne dépasse pas la limite appropriée à leur affectation, soit, en règle générale, 20°C pour des logements
 et des bureaux.
+
+17
+
+770.11
+
+Energie – R
+
 Art. 38
 Consommation d'électricité
 1
@@ -792,17 +814,9 @@ Les installations de production et de distribution de chaleur, nouvelles ou
 existantes, subissant un agrandissement ou une rénovation, destinées aux besoins de chaleur des bâtiments, revêtent un intérêt cantonal si elles permettent
 d'atteindre une production ou une distribution annuelle de chaleur d'au moins
 20 GWh/an.
-
-17
-
-770.11
-
-Energie – R
-
+2
 La ressource énergétique pour la production de chaleur doit être essentiellement le bois ou une autre biomasse, la géothermie, les rejets de chaleur non
 valorisables autrement ou la chaleur de l'environnement.
-2
-
 Art. 41
 
 Installations de production d'électricité revêtant un intérêt cantonal
@@ -812,6 +826,13 @@ elles permettent d'atteindre une production annuelle d'au moins 10 GWh/an.
 2
 La production d'électricité doit être réalisée par une centrale solaire photovoltaïque, une installation de géothermie ou une installation valorisant le bois
 ou une autre biomasse.
+
+18
+
+770.11
+
+Energie – R
+
 12
 
 Aides financières destinées à promouvoir une utilisation rationnelle
@@ -842,24 +863,12 @@ contribution financière est supérieure à 10'000 francs.
 2
 L'aide financière est de 60 francs par mètre carré correspondant à la surface
 de l'élément de construction isolé.
-1)
-
-Note d'auteur: Modèle d'encouragement harmonisé des cantons, approuvé le 21 août 2015 par
-la Conférence des directeurs cantonaux de l'énergie.
-
-18
-
-770.11
-
-Energie – R
-
+3
 Le changement seul des fenêtres est exclu.
+4
 Une combinaison de cette mesure avec d'autres mesures d'encouragement
 du présent règlement destinées à l'amélioration de l'enveloppe des bâtiments
 n'est pas possible.
-3
-4
-
 Art. 43
 
 Chauffage au bois avec réservoir journalier (M-02 ModEnHa
@@ -870,7 +879,20 @@ Pour que la mesure soit subventionnable, les conditions suivantes doivent
 a) l'installation doit être utilisée comme chauffage principal;
 b) l'installation remplace un chauffage fonctionnant au mazout ou au gaz
 naturel, ou un chauffage électrique fixe à résistance;
-c) l'installation doit respecter les prescriptions de l'ordonnance fédérale sur
+1)
+
+Note d'auteur: Modèle d'encouragement harmonisé des cantons, approuvé le 21 août 2015 par
+la Conférence des directeurs cantonaux de l'énergie.
+
+19
+
+770.11
+
+Energie – R
+
+c)
+
+l'installation doit respecter les prescriptions de l'ordonnance fédérale sur
 la protection de l'air (OPair) en vigueur;
 d) l'installation doit être munie du label de qualité Energie-bois Suisse, ou
 équivalent, et de la Garantie de performance (accompagnant l'offre) de
@@ -894,16 +916,7 @@ b) l'installation remplace un chauffage fonctionnant au mazout ou au gaz
 naturel, ou un chauffage électrique fixe à résistance;
 c) l'installation doit respecter les prescriptions de l'ordonnance fédérale sur
 la protection de l'air (OPair) en vigueur;
-
-19
-
-770.11
-
-Energie – R
-
-d)
-
-l'installation doit être munie du label de qualité Energie-bois Suisse, ou
+d) l'installation doit être munie du label de qualité Energie-bois Suisse, ou
 équivalent, et de la Garantie de performance (accompagnant l'offre) de
 SuisseEnergie.
 2
@@ -915,6 +928,13 @@ b) 8000 francs de contribution supplémentaire pour la première installation d'
 500 francs par kWth pour les autres affectations;
 c) 1000 francs de contribution supplémentaire pour une installation de
 production d'eau chaude directement raccordée au système de chauffage, en remplacement d'une installation existante.
+
+20
+
+770.11
+
+Energie – R
+
 Art. 45
 
 Chauffage au bois automatique d'une puissance supérieure
@@ -939,18 +959,8 @@ b) à partir de 500 kWth, 40'000 francs par installation, augmentés de
 100 francs par kWth;
 c) 8000 francs de contribution supplémentaire pour la première installation d'un système de distribution de chaleur dans une habitation individuelle, 5000 francs par logement dans une habitation collective et
 500 francs par kWth pour les autres affectations;
-
-20
-
-770.11
-
-Energie – R
-
-d)
-
-1000 francs de contribution supplémentaire pour une installation de
+d) 1000 francs de contribution supplémentaire pour une installation de
 production d'eau chaude directement raccordée au système de chauffage, en remplacement d'une installation existante.
-
 Art. 46
 Pompe à chaleur air/eau (M-05 ModEnHa 2015)
 1
@@ -962,7 +972,16 @@ b) l'installation doit être utilisée comme chauffage principal;
 c) l'installation remplace un chauffage fonctionnant au mazout ou au gaz
 naturel, ou un chauffage électrique fixe à résistance;
 d) l'installation est réalisée pour un bâtiment situé au moins en classe énergétique E pour son enveloppe thermique au sens du CECB;
-e) le standard de qualité «PAC système-module» (pompe à chaleur efficiente avec système) doit être installé, à la condition qu'il soit compatible avec la puissance thermique nominale installée;
+
+21
+
+770.11
+
+Energie – R
+
+e)
+
+le standard de qualité «PAC système-module» (pompe à chaleur efficiente avec système) doit être installé, à la condition qu'il soit compatible avec la puissance thermique nominale installée;
 f)
 l'installation doit être munie du label de qualité international reconnu en
 Suisse ou du label de qualité national pour pompe à chaleur, ainsi que
@@ -984,15 +1003,7 @@ Pompe à chaleur saumure/eau et eau/eau (M-06 ModEnHa 2015)
 Pour que la mesure soit subventionnable, les conditions suivantes doivent
 être respectées:
 a) l'installation doit être une PAC avec moteur électrique;
-21
-
-770.11
-
-Energie – R
-
-b)
-
-l'installation associée à un réseau de chauffage doit avoir une puissance
+b) l'installation associée à un réseau de chauffage doit avoir une puissance
 calorifique inférieure ou égale à 200 kW th; il n'y aucune limite de puissance si l'installation n'alimente pas un réseau de chauffage;
 c) l'installation doit être utilisée comme chauffage principal;
 d) l'installation remplace un chauffage fonctionnant au mazout ou au gaz
@@ -1004,7 +1015,15 @@ g) l'installation doit être munie du label de qualité international reconnu en
 Suisse ou du label de qualité national pour pompe à chaleur, ainsi que
 de la Garantie de performance (accompagnant l'offre) de SuisseEnergie
 (si aucun «PAC module-système»);
-h) l'entreprise de forage doit être au bénéfice d'un «Certificat de qualité
+22
+
+770.11
+
+Energie – R
+
+h)
+
+l'entreprise de forage doit être au bénéfice d'un «Certificat de qualité
 pour les entreprises spécialisées dans les forages de sondes géothermiques verticales»; si l'entreprise de forage n'est pas certifiée, elle devra
 fournir un relevé du forage établi selon la norme SIA 384/6 par un ou
 une géologue diplômé-e.
@@ -1023,13 +1042,6 @@ e) 8000 francs de contribution supplémentaire pour la première installation d'
 f)
 1000 francs de contribution supplémentaire pour une installation de
 production d'eau chaude directement raccordée au système de chauffage, en remplacement d'une installation existante.
-
-22
-
-770.11
-
-Energie – R
-
 Art. 48
 Raccordement à un réseau de chauffage (M-07 ModEnHa 2015)
 1
@@ -1046,12 +1058,25 @@ a) jusqu'à 100 kWth, 5000 francs par installation, augmentés de 30 francs
 par kWth;
 b) à partir de 100 kWth et jusqu'à 250 kWth, 6000 francs par installation,
 augmentés de 20 francs par kWth;
-c) à partir de 250 kWth, 9000 francs par installation, augmentés de
+
+23
+
+770.11
+
+Energie – R
+
+c)
+d)
+
+e)
+
+à partir de 250 kWth, 9000 francs par installation, augmentés de
 10 francs par kWth;
-d) 8000 francs de contribution supplémentaire pour la première installation d'un système de distribution de chaleur dans une habitation individuelle, 5000 francs par logement dans une habitation collective et
+8000 francs de contribution supplémentaire pour la première installation d'un système de distribution de chaleur dans une habitation individuelle, 5000 francs par logement dans une habitation collective et
 500 francs par kWth pour les autres affectations;
-e) 1000 francs de contribution supplémentaire pour une installation de
+1000 francs de contribution supplémentaire pour une installation de
 production d'eau chaude directement raccordée au système de chauffage, en remplacement d'une installation existante.
+
 Art. 49
 Capteurs solaires (M-08 ModEnHa 2015)
 1
@@ -1066,16 +1091,7 @@ c) l'installation doit être munie de la Garantie de performance validée
 (GPV) de Swissolar/SuisseEnergie;
 d) la puissance thermique nominale des capteurs nouvellement installés
 doit s'élever au minimum à 2 kW;
-
-23
-
-770.11
-
-Energie – R
-
-e)
-
-les installations dont la puissance thermique nominale des capteurs est
+e) les installations dont la puissance thermique nominale des capteurs est
 supérieure à 20 kW doivent disposer d'un suivi actif de l'installation selon les prescriptions de Swissolar;
 f)
 le coût de l'installation rendue clé en main (sur la base de l'offre) doit
@@ -1094,8 +1110,17 @@ Pour que la mesure soit subventionnable, les conditions suivantes doivent
 être respectées:
 a) le bâtiment doit avoir été au bénéfice d'une autorisation de construire
 avant l'année 2000;
-b) un certificat CECB doit pouvoir être établi pour le bâtiment;
-c) l'amélioration de la classe énergétique pour l'enveloppe du bâtiment et
+24
+
+770.11
+
+Energie – R
+
+b)
+c)
+
+un certificat CECB doit pouvoir être établi pour le bâtiment;
+l'amélioration de la classe énergétique pour l'enveloppe du bâtiment et
 pour l'efficacité énergétique globale est déterminante;
 d) le certificat CECB Plus doit être fourni avant le début des travaux.
 2
@@ -1155,16 +1180,6 @@ du présent règlement destinées à l'amélioration de l'enveloppe des bâtimen
 n'est pas possible.
 3
 
-2)
-
-Note d'auteur: SRE = surface de référence énergétique.
-
-24
-
-770.11
-
-Energie – R
-
 Art. 51
 
 Rénovation complète avec certificat Minergie (M-012 ModEnHa
@@ -1222,6 +1237,16 @@ Art. 53
 
 …
 
+2)
+
+Note d'auteur: SRE = surface de référence énergétique.
+
+25
+
+770.11
+
+Energie – R
+
 Art. 54
 
 Nouvelle construction/extension du réseau de chauffage, nouvelle construction/extension de l'installation de production de
@@ -1237,19 +1262,11 @@ c) la distribution de chaleur s'effectue dans des bâtiments existants;
 d) la combinaison avec la mesure «Raccordement à un réseau de chauffage» (art. 48 du présent règlement) est possible;
 e) les exploitants du réseau de chauffage mettent à la disposition du Service les données nécessaires visant à éviter la comptabilisation à double
 au sens du ModEnHa 2015.
-
-25
-
-770.11
-
-Energie – R
-
+2
 L'aide financière est fixée selon les principes suivants:
 a) nouvelle construction/extension du réseau de chauffage: 40 francs par
 MWh/an;
 b) nouvelle construction/extension de l'installation de production de chaleur: 130 francs par MWh/an.
-2
-
 Art. 54a Borne de recharge pour véhicules électriques
 1
 Pour que la mesure soit subventionnable, les conditions suivantes doivent
@@ -1260,7 +1277,16 @@ b) la puissance installée par borne doit être au moins de 11 kW;
 c) le raccordement technique de l'installation doit être validée par le gestionnaire du réseau électrique;
 d) la borne de recharge est alimentée uniquement par de l'électricité provenant d'une source renouvelable, produite sur site ou acquise auprès du
 distributeur d'électricité;
-e) l'installation doit être vérifiée et approuvée par un rapport de sécurité au
+
+26
+
+770.11
+
+Energie – R
+
+e)
+
+l'installation doit être vérifiée et approuvée par un rapport de sécurité au
 sens de l'ordonnance fédérale du 7 novembre 2001 sur les installations
 électriques à basse tension (ordonnance sur les installations à basse tension, OIBT);
 f)
@@ -1283,15 +1309,7 @@ Pour que la mesure soit subventionnable, les conditions suivantes doivent
 être respectées:
 a) le bâtiment doit avoir été au bénéfice d'une autorisation de construire
 avant l'année 2000;
-26
-
-770.11
-
-Energie – R
-
-b)
-
-l'auteur du CECB® Plus doit faire partie de la liste des experts certifiés
+b) l'auteur du CECB® Plus doit faire partie de la liste des experts certifiés
 par l'organisme CECB®;
 c) le CECB® Plus doit être réalisé dans les règles de l'art, signé par l'expert certifié et publié sur la base CECB®;
 d) le rapport doit comprendre, en plus de l'état initial, au minimum deux
@@ -1306,6 +1324,13 @@ a) 1000 francs pour un habitat individuel;
 b) 1500 francs pour toute autre catégorie.
 3
 La mesure est applicable au plus tard jusqu'au 31 décembre 2024, ou à épuisement des disponibilités financières qui lui sont dédiées.
+
+27
+
+770.11
+
+Energie – R
+
 Art. 55
 Projets particuliers
 1
@@ -1325,13 +1350,7 @@ Service tenant compte des disponibilités budgétaires de l'Etat.
 4
 La promesse a une validité de deux ans à compter de la date de la décision;
 passé ce délai, sans nouvelle de la part de la personne bénéficiaire et en l'absence de preuve que les travaux sont au moins en passe d'être achevés, la dé cision devient caduque.
-
-27
-
-770.11
-
-Energie – R
-
+5
 Les aides financières ne sont versées qu'après réception et contrôle, par le
 Service, du décompte détaillé et, pour les installations de chauffage au bois,
 de l'attestation de conformité à l'ordonnance fédérale sur la protection de l'air
@@ -1341,8 +1360,6 @@ dans les limites des disponibilités budgétaires de l'Etat.
 A la demande du Service, et pendant les cinq années qui suivent la date de
 mise en service, les bénéficiaires d'une aide financière peuvent être tenus de
 présenter les bilans d'exploitation des installations.
-5
-
 Art. 56a Plafond des aides
 1
 L'aide pour les mesures mentionnées aux lettres a à h du présent alinéa est
@@ -1356,6 +1373,12 @@ f)
 M-10 (art. 50);
 g) M-12 (art. 51);
 h) M-18 (art. 54).
+28
+
+770.11
+
+Energie – R
+
 Art. 57
 Analyse de l'efficacité des mesures d'encouragement
 1
@@ -1371,13 +1394,6 @@ Obligation de renseigner
 1
 Les personnes concernées par l'application du présent règlement fournissent
 les renseignements et les documents nécessaires au Service, ou à son représentant, et garantissent l'accès à leurs installations pendant les heures de travail normales.
-
-28
-
-770.11
-
-Energie – R
-
 Art. 59
 Emolument (art. 28 al. 2 LEn)
 1
@@ -1402,6 +1418,13 @@ de pondération (g).
 2
 La formule de calcul est la suivante:
 EHWLK (en kWh/m²) = (Qh,eff / η) × g + (Qww / η) × g + ELK × g
+
+29
+
+770.11
+
+Energie – R
+
 A2
 
 ANNEXE 2 – Valeurs limites des besoins d'énergie annuels
@@ -1465,16 +1488,6 @@ VIII
 Hôpital
 
 70 kWh/m²
-29
-
-770.11
-
-Energie – R
-Catégorie
-
-Nature de l'ouvrage
-
-Valeur limite EHWLK
 
 IX
 
@@ -1516,6 +1529,12 @@ Pour les catégories d'ouvrages I (habitat collectif) et II (habitat individuel)
 l'exigence requise à l'article 12 (bâtiments à construire) est considérée comme
 respectée si le projet répond à l'une des combinaisons de solutions standard
 mentionnées ci-après:
+
+30
+
+770.11
+
+Energie – R
 Enveloppe du bâtiment – Exigences
 
 A
@@ -1571,37 +1590,6 @@ opaques contre l'extérieur: 0,15 W/
 
 (⊠) (⊠) (⊠) ⊠
 
-30
-
-⊠
-
-⊠
-
-E
-
-F
-
-G
-
-770.11
-
-Energie – R
-Enveloppe du bâtiment – Exigences
-
-A
-
-B
-
-C
-
-D
-
-E
-
-F
-
-G
-
 5.
 
 Valeur U des éléments de construction
@@ -1626,11 +1614,28 @@ la SRE
 
 (⊠) (⊠) (⊠) (⊠) (⊠) (⊠) ⊠
 
+⊠
+
+E
+
+G
+
+⊠
+
 Solutions standard:
 A = Pompe à chaleur électrique, sonde géothermique ou eau
 B = Chauffage au bois automatique
 C = Chaleur à distance d'UIOM, STEP ou énergies renouvelables
 D = Pompe à chaleur électrique utilisant l'air extérieur
+
+31
+
+F
+
+770.11
+
+Energie – R
+
 E = Chaudière à bûches
 F = Pompe à chaleur à gaz
 G = Producteur de chaleur à combustibles fossiles
@@ -1646,13 +1651,6 @@ doit être d'au moins 80 %.
 c) Chaleur à distance: raccordement à un réseau de chaleur provenant
 d'une UIOM, d'une STEP ou d'énergies renouvelables, à condition que
 la part d'énergie fossile soit inférieure ou égale à 30 %.
-
-31
-
-770.11
-
-Energie – R
-
 A4
 
 ANNEXE 4 – Solutions standard lors du renouvellement
@@ -1673,6 +1671,13 @@ surface de référence énergétique;
 e) mise en place d'une ventilation d'air contrôlée avec récupérateur de chaleur ayant un rendement minimal de 70 %;
 f)
 mise en place d'un chauffe-eau pompe à chaleur.
+
+32
+
+770.11
+
+Energie – R
+
 Art. A4-2
 1
 Une des solutions standard suivantes est réalisée lors du renouvellement du
@@ -1689,20 +1694,11 @@ avec des énergies renouvelables (pellets, plaquettes de bois, chaleur du
 sol, de l'air ou de l'eau) produit au moins 50 % des besoins de chaleur;
 e) mise en place d'une pompe à chaleur pour le chauffage et l'eau chaude
 sanitaire;
-32
-
-770.11
-
-Energie – R
-
 f)
-g)
-
 mise en place d'un chauffage automatique au bois pour le chauffage et
 l'eau chaude sanitaire;
-recours à des combustibles renouvelables, sous forme de gaz ou de liquides, par le biais de certificats; cette solution de remplacement est autorisée, dans la mesure où les conditions précisées à l'article A4-3 sont
+g) recours à des combustibles renouvelables, sous forme de gaz ou de liquides, par le biais de certificats; cette solution de remplacement est autorisée, dans la mesure où les conditions précisées à l'article A4-3 sont
 remplies.
-
 Art. A4-3
 1
 Si le recours à des combustibles renouvelables sous forme de gaz ou de liquides est souhaité, les conditions suivantes doivent être remplies:
@@ -1713,7 +1709,16 @@ b) les combustibles ne sont pas issus de cultures alimentaires ou énergétiques
 c) les certificats sont réalisés par des organismes reconnus;
 d) le bilan est établi par un organisme central reconnu nationalement, dont
 les données peuvent être consultées publiquement;
-e) les certificats, correspondant à une durée de vie de vingt ans de la chaudière, sont remis en une seule fois dans le cadre de la demande de permis de construire liée au renouvellement du producteur de chaleur;
+
+33
+
+770.11
+
+Energie – R
+
+e)
+
+les certificats, correspondant à une durée de vie de vingt ans de la chaudière, sont remis en une seule fois dans le cadre de la demande de permis de construire liée au renouvellement du producteur de chaleur;
 f)
 le calcul des certificats à obtenir en kWh correspond à la surface de référence énergétique (m²) × 100 kWh (par m² et par an) × 20 ans × 0,4*.
 * Les 100 kWh correspondent au besoin d'énergie annuel estimé pour le
@@ -1729,12 +1734,6 @@ Art. A5-1
 L'isolation thermique des chauffe-eau ainsi que celle des accumulateurs
 d'eau chaude sanitaire et de chaleur pour lesquelles aucune exigence légale
 n'est fixée par le droit fédéral doivent respecter les épaisseurs indiquées ciaprès:
-
-33
-
-770.11
-
-Energie – R
 Capacité en litres
 
 Epaisseur de l'isolation thermique
@@ -1773,6 +1772,12 @@ Les installations de distribution de chaleur à construire et celles qui sont
 remplacées à l'occasion de transformations, y compris la robinetterie et les
 pompes, doivent être entièrement isolées contre les pertes thermiques,
 conformément aux exigences fixées ci-après:
+
+34
+
+770.11
+
+Energie – R
 Diamètre
 de conduite
 
@@ -1874,19 +1879,6 @@ Conduites souples et tubes jumelés
 
 0,18 W/(m·K)
 
-34
-
-770.11
-
-Energie – R
-DN
-
-Pouces
-
-Conduites rigides
-
-Conduites souples et tubes jumelés
-
 32
 
 1¼''
@@ -1983,6 +1975,9 @@ Elément touché
 14.02.2023
 14.02.2023
 14.02.2023
+20.06.2023
+20.06.2023
+20.06.2023
 
 Acte
 Art. 54a
@@ -1990,6 +1985,9 @@ Art. 54b
 Art. 52
 Art. 53
 Art. 56a
+Section 9a
+Art. 34a
+Art. 34b
 
 Type de
 modification
@@ -1999,6 +1997,9 @@ introduit
 abrogé
 abrogé
 introduit
+introduit
+introduit
+introduit
 
 Entrée en
 vigueur
@@ -2008,12 +2009,18 @@ vigueur
 01.03.2023
 01.03.2023
 01.03.2023
+01.07.2023
+01.07.2023
+01.07.2023
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.01.2020
+01.07.2023
+01.07.2023
+01.07.2023
 01.03.2023
 01.03.2023
 01.07.2022
@@ -2028,10 +2035,16 @@ Source (ROF depuis 2002)
 2023_018
 2023_018
 2023_018
+2023_053
+2023_053
+2023_053
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Section 9a
+Art. 34a
+Art. 34b
 Art. 52
 Art. 53
 Art. 54a
@@ -2041,6 +2054,9 @@ Art. 56a
 Type de
 modification
 acte de base
+introduit
+introduit
+introduit
 abrogé
 abrogé
 introduit
@@ -2049,6 +2065,9 @@ introduit
 
 Adoption
 05.11.2019
+20.06.2023
+20.06.2023
+20.06.2023
 14.02.2023
 14.02.2023
 14.06.2022
@@ -2058,6 +2077,9 @@ Adoption
 36
 
 2019_095
+2023_053
+2023_053
+2023_053
 2023_018
 2023_018
 2022_071

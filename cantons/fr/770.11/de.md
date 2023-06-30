@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "770.11"
 title: "Energiereglement"
 lang: "de"
-version: "2023-03-01"
-source: "https://www.lexfind.ch/tolv/226388/de"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/230767/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6079"
 format: "pdf"
 ---
 
 770.11
 Energiereglement (EnR)
-vom 05.11.2019 (Fassung in Kraft getreten am 01.03.2023)
+vom 05.11.2019 (Fassung in Kraft getreten am 01.07.2023)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Energiegesetz des Bundes vom 30. September 2016 (EnG);
@@ -643,6 +643,29 @@ h) Elektrizitätserzeugung (Art. 19 EnGe).
 
 Energie – R
 
+9a Beleuchtung
+Art. 34a Öffentliche Beleuchtung (Art. 5 Abs. 7 EnGe)
+1
+Zwischen Mitternacht und fünf Uhr morgens praktizieren der Staat und die
+Gemeinden eine vollständige oder dynamische Nachtabschaltung der öffentlichen Beleuchtung.
+2
+Ausnahmen von der Pflicht zur Nachtabschaltung zwischen Mitternacht und
+fünf Uhr morgens sind möglich, sofern sie auf der Gesetzgebung des Bundes
+oder des Kantons, insbesondere auf Artikel 84 des Mobilitätsgesetzes vom 5.
+November 2021, beruhen und im Zusammenhang mit der Sicherheit von Personen oder Sachen stehen. In Zonen, in denen die Artenvielfalt empfindlich
+auf Lichtverschmutzung reagiert, wird ihrem Schutz besondere Beachtung
+geschenkt. Das Amt entscheidet über die Gewährung einer Ausnahme.
+3
+Die Gemeinden setzen die in Artikel 5 Abs. 7 EnGe vorgesehene Pflicht zur
+Nachtabschaltung ab Inkrafttreten der Änderung vom 20. Juni 2023 um, sofern die technischen Bedingungen dies erlauben, spätestens jedoch bis Ende
+Dezember 2028.
+Art. 34b
+
+Himmelwärts strahlende Beleuchtung und Zeiten des Vogelzugs
+(Art. 15a Abs. 4 EnGe)
+1
+Die Zeiten des Vogelzugs erstrecken sich vom 10. Februar bis 31. Mai und
+vom 2. August bis 10. November des gleichen Jahres.
 10
 
 Vorbildfunktion öffentlicher Körperschaften
@@ -664,7 +687,12 @@ Anwendung des Minergie-P- oder Minergie-A-Standards
 1
 Neue oder vollständig renovierte öffentliche Bauten müssen den Kriterien
 zur Verleihung des Minergie-P®- oder Minergie-A®-Labels gemäss dem Reglement zur Nutzung der Qualitätsmarke des Vereins Minergie oder gleichwertigen Kriterien entsprechen.
-2
+15
+
+770.11
+
+Energie – R
+
 Zusätzlich zu den Grundsätzen nach Artikel 35 dieses Reglements gelten
 die folgenden kumulativen Kriterien als gleichwertig mit den Kriterien für
 die Erteilung des Minergie-P- oder Minergie-A-Labels:
@@ -683,23 +711,18 @@ c) renovierte Gebäude, bei denen der Einbau einer kontrollierten Lüftung
 unüberwindbare Probleme schaffen würde;
 d) renovierte Gebäude, bei denen die Mehrinvestition unverhältnismässig
 hoch wäre.
+2
+
 Art. 37
 Überwachung des Energieverbrauchs
 1
 Der Staat, dessen Anstalten und die Gemeinden führen ein Register über
 den Energieverbrauch ihrer Gebäude und Betriebe.
-15
-
-770.11
-
-Energie – R
-
+2
 Sie analysieren diesen Verbrauch jährlich und ergreifen Verbesserungsmassnahmen, soweit deren Wirtschaftlichkeit erwiesen ist.
 3
 Sie achten darauf, dass die Raumtemperatur der Nutzungsart angepasst ist,
 das heisst im Allgemeinen 20°C in Wohnungen und Büros.
-2
-
 Art. 38
 Elektrizitätsverbrauch
 1
@@ -708,6 +731,13 @@ Dienstleistungs- oder gewerbliche Nutzungen insgesamt über 2000 m² liegen,
 für diese Flächen die Grenzwerte für den spezifischen Elektrizitätsbedarf für
 Beleuchtung, Lüftung und Kälte gemäss den geltenden SIA-Empfehlungen
 einzuhalten.
+
+16
+
+770.11
+
+Energie – R
+
 Art. 39
 Meldung des Vorhabens
 1
@@ -734,15 +764,14 @@ Art. 41
 Stromerzeugungsanlagen von kantonalem Interesse
 1
 Neue oder bestehende Anlagen zur Stromerzeugung, die erweitert oder saniert werden, sind von kantonalem Interesse, wenn sie eine jährliche Stromerzeugungskapazität von mindestens 10 GWh/Jahr aufweisen.
+2
+Der Strom muss von einer photovoltaischen Solarzentrale, einer Geothermieanlage oder einer mit Holz oder anderer Biomasse betriebenen Anlage erzeugt werden.
 
-16
+17
 
 770.11
 
 Energie – R
-
-Der Strom muss von einer photovoltaischen Solarzentrale, einer Geothermieanlage oder einer mit Holz oder anderer Biomasse betriebenen Anlage erzeugt werden.
-2
 
 12
 
@@ -780,22 +809,22 @@ Holzfeuerung mit Tagesbehälter (M-02 HFM 2015)
 Förderbeiträge können gewährt werden, wenn die folgenden Bedingungen
 erfüllt sind:
 a) Die Anlage wird als Hauptheizung eingesetzt.
+b) Die Anlage ersetzt eine Öl-, Erdgas- oder ortsfeste elektrische Widerstandsheizung.
+c) Die Anlage hält die geltenden Vorschriften der Luftreinhalte-Verordnung des Bundes (LRV) ein.
 1)
 
 Anmerkung des Autors: Harmonisiertes Fördermodell der Kantone, das am 21. August 2015
 von der Konferenz der kantonalen Energiedirektoren verabschiedet wurde.
 
-17
+18
 
 770.11
 
 Energie – R
 
-b)
+d)
 
-Die Anlage ersetzt eine Öl-, Erdgas- oder ortsfeste elektrische Widerstandsheizung.
-c) Die Anlage hält die geltenden Vorschriften der Luftreinhalte-Verordnung des Bundes (LRV) ein.
-d) Die Anlage verfügt über das Qualitätssiegel Holzenergie Schweiz oder
+Die Anlage verfügt über das Qualitätssiegel Holzenergie Schweiz oder
 ein gleichwertiges Label sowie über die Leistungsgarantie (zur Offerte)
 von EnergieSchweiz.
 2
@@ -824,16 +853,13 @@ Die Finanzhilfe wird nach folgenden Grundsätzen festgelegt:
 a) 3000 Franken pro Anlage sowie 50 Franken pro kWth;
 b) Zusatzbeitrag von 8000 Franken für die Erstinstallation eines Wärmeverteilsystems in einem Einfamilienhaus, 5000 Franken pro Nutzeinheit
 in einem Mehrfamilienhaus und 500 Franken pro kWth bei anderen Gebäudekategorien;
+c) Zusatzbeitrag von 1000 Franken für den Einbau eines Wassererwärmers, der direkt an das Heizsystem angeschlossen ist, als Ersatz einer bestehenden Anlage.
 
-18
+19
 
 770.11
 
 Energie – R
-
-c)
-
-Zusatzbeitrag von 1000 Franken für den Einbau eines Wassererwärmers, der direkt an das Heizsystem angeschlossen ist, als Ersatz einer bestehenden Anlage.
 
 Art. 45
 
@@ -865,17 +891,17 @@ b) Die Anlage wird als Hauptheizung eingesetzt.
 c) Die Anlage ersetzt eine Öl-, Erdgas- oder ortsfeste elektrische Widerstandsheizung.
 d) Die Anlage wird in einem Gebäude eingebaut, dessen Gebäudehülle
 nach GEAK mindestens die Energieklasse E erreicht.
-19
+e) Es handelt sich um ein Wärmepumpen-System Modul (WPSM), soweit
+dies für die installierte thermische Nennleistung anwendbar ist.
+
+20
 
 770.11
 
 Energie – R
 
-e)
-
-Es handelt sich um ein Wärmepumpen-System Modul (WPSM), soweit
-dies für die installierte thermische Nennleistung anwendbar ist.
 f)
+
 Die Wärmepumpe verfügt über ein in der Schweiz gültiges internationales oder nationales Wärmepumpen-Gütesiegel sowie über eine Leistungsgarantie (zur Offerte) von EnergieSchweiz, falls es sich nicht um
 ein WPSM handelt.
 g) Die Jahresarbeitszahl für die gesamte Wärmeproduktion wird mit Tools
@@ -904,19 +930,15 @@ Es handelt sich um ein Wärmepumpen-System-Modul (WPSM), soweit
 dies für die installierte thermische Nennleistung anwendbar ist.
 g) Die Wärmepumpe verfügt über ein in der Schweiz gültiges internationales oder nationales Wärmepumpen-Gütesiegel sowie über eine Leistungsgarantie (zur Offerte) von EnergieSchweiz, falls es sich nicht um
 ein WPSM handelt.
-
-20
+h) Die Bohrfirma verfügt über ein «Gütesiegel für Erdwärmesonden-Bohrfirmen». Falls die Bohrfirma nicht im Besitze des Gütesiegels ist, muss
+sie eine von einem diplomierten Geologen gemäss der Norm SIA 384/6
+erstellte Bohraufnahme liefern.
+21
 
 770.11
 
 Energie – R
 
-h)
-
-Die Bohrfirma verfügt über ein «Gütesiegel für Erdwärmesonden-Bohrfirmen». Falls die Bohrfirma nicht im Besitze des Gütesiegels ist, muss
-sie eine von einem diplomierten Geologen gemäss der Norm SIA 384/6
-erstellte Bohraufnahme liefern.
-2
 Die Finanzhilfe wird nach folgenden Grundsätzen festgelegt:
 a) bis 100 kWth, 5000 Franken pro Anlage sowie 300 Franken pro kWth;
 b) von 100 bis 250 kWth, 27'000 Franken pro Anlage sowie 80 Franken
@@ -928,6 +950,8 @@ e) Zusatzbeitrag von 8000 Franken für die Erstinstallation eines Wärmeverteils
 in einem Mehrfamilienhaus und 500 Franken pro kWth bei anderen Gebäudekategorien;
 f)
 Zusatzbeitrag von 1000 Franken für den Einbau eines Wassererwärmers, der direkt an das Heizsystem angeschlossen ist, als Ersatz einer bestehenden Anlage.
+2
+
 Art. 48
 Anschluss an ein Wärmenetz (M-07 HFM 2015)
 1
@@ -947,15 +971,13 @@ prokWth;
 c) ab 250 kWth, 9000 Franken pro Anlage sowie 10 Franken pro kWth;
 d) Zusatzbeitrag von 8000 Franken für die Erstinstallation eines Wärmeverteilsystems in einem Einfamilienhaus, 5000 Franken pro Nutzeinheit
 in einem Mehrfamilienhaus und 500 Franken pro kWth bei anderen Gebäudekategorien;
-21
+e) Zusatzbeitrag von 1000 Franken für den Einbau eines Wassererwärmers, der direkt an das Heizsystem angeschlossen ist, als Ersatz einer bestehenden Anlage.
+
+22
 
 770.11
 
 Energie – R
-
-e)
-
-Zusatzbeitrag von 1000 Franken für den Einbau eines Wassererwärmers, der direkt an das Heizsystem angeschlossen ist, als Ersatz einer bestehenden Anlage.
 
 Art. 49
 Solarkollektoranlagen (M-08 HFM 2015)
@@ -995,12 +1017,6 @@ und die Gesamtenergieeffizienz.
 d) Ein GEAK Plus muss vor Beginn der Arbeiten vorgelegt werden.
 2
 Die Finanzhilfe wird nach folgenden Grundsätzen festgelegt:
-
-22
-
-770.11
-
-Energie – R
 Verbesserung
 
 Einfamilienhaus
@@ -1026,6 +1042,23 @@ Nicht-Wohnbau
 60 Fr./m² EBF
 
 40 Fr./m² EBF
+
+2)
+
+Anmerkung des Autors: EBF = Energiebezugsfläche.
+
+23
+
+770.11
+
+Energie – R
+Verbesserung
+
+Einfamilienhaus
+
+Mehrfamilienhaus
+
+Nicht-Wohnbau
 
 + 4 Klassen
 
@@ -1109,16 +1142,6 @@ Art. 53
 
 …
 
-2)
-
-Anmerkung des Autors: EBF = Energiebezugsfläche.
-
-23
-
-770.11
-
-Energie – R
-
 Art. 54
 
 Neubau/Erweiterung Wärmenetz, Neubau / Erweiterung Wärmeerzeugungsanlage (M-018 HFM 2015)
@@ -1129,8 +1152,17 @@ a) Aufgrund des Netzneubaus/der Netzerweiterung oder des Neubaus/der
 Erweiterung von Wärmeerzeugungsanlagen wird gegenüber dem Zustand vor der Umsetzung zusätzlich Wärme aus erneuerbaren Energien
 oder Abwärme verteilt.
 b) Die zusätzlich verteilte Wärme wird für die Erzeugung von Raumwärme und Warmwasser eingesetzt.
-c) Die Wärmelieferung erfolgt an bestehende Bauten.
-d) Eine Kombinierung mit der Massnahme «Anschluss an ein Wärmenetz» gemäss Artikel 48 dieses Reglements ist möglich.
+24
+
+770.11
+
+Energie – R
+
+c)
+d)
+
+Die Wärmelieferung erfolgt an bestehende Bauten.
+Eine Kombinierung mit der Massnahme «Anschluss an ein Wärmenetz» gemäss Artikel 48 dieses Reglements ist möglich.
 e) Die Wärmenetzbetreiber stellen dem Kanton die notwendigen Angaben
 zur Vermeidung von Doppelzählungen im Sinne des HFM 2015 zur
 Verfügung.
@@ -1155,19 +1187,19 @@ Sinne der Verordnung des Bundesrats vom 7. November 2001 über
 elektrische Niederspannungsinstallationen (NIV) zum Betrieb freigegeben werden.
 f)
 Pro Wohneinheit kann nur eine Ladestation gefördert werden.
-24
-
-770.11
-
-Energie – R
-
+2
 Die Finanzhilfe wird nach den folgenden Grundsätzen festgelegt:
 a) 500 Franken für eine Ladestation an einem neuen Parkplatz;
 b) 1000 Franken für eine Ladestation an einem bestehenden Parkplatz.
 3
 Die Massnahme gilt bis spätestens am 31. Dezember 2023 oder bis die dafür
 bereitgestellten Mittel aufgebraucht sind.
-2
+
+25
+
+770.11
+
+Energie – R
 
 Art. 54b Gebäudeenergieausweis der Kantone Plus (GEAK® Plus)
 1
@@ -1196,13 +1228,6 @@ Besondere Vorhaben
 Der Staatsrat ist befugt, gestützt auf eine Analyse und einen Bericht des
 Amts über die Gewährung von Finanzhilfen für besondere Vorhaben zu entscheiden, die für die Umsetzung der energiepolitischen Ziele des Kantons
 von besonderem Interesse sind.
-
-25
-
-770.11
-
-Energie – R
-
 Art. 56
 Entscheidungsverfahren
 1
@@ -1210,7 +1235,13 @@ Nur für Massnahmen, die nicht von diesem Reglement und insbesondere
 von den Bestimmungen des Abschnitts 3 vorgeschrieben werden, können Finanzhilfen des Kantons gewährt werden.
 2
 Für alle Anträge müssen die vom Amt herausgegebenen offiziellen kantonalen Formulare in zwei Exemplaren beim Amt eingereicht werden.
-3
+
+26
+
+770.11
+
+Energie – R
+
 Über die Zusicherung von Finanzhilfen entscheidet das Amt unter Berücksichtigung der im Staatshaushalt zur Verfügung stehenden Mittel.
 4
 Die Zusicherung bleibt zwei Jahre ab dem Datum des Entscheids gültig;
@@ -1223,6 +1254,8 @@ im Rahmen der im Staatshaushalt zur Verfügung stehenden Mittel ausgeführt.
 6
 Die Beitragsempfänger sind während fünf Jahren nach Inbetriebnahme der
 Anlagen verpflichtet, auf Verlangen des Amts Betriebsbilanzen für diese Anlagen vorzulegen.
+3
+
 Art. 56a Höchstbetrag der Finanzhilfen
 1
 Die Finanzhilfe für die Massnahmen nach Buchstaben a-h beträgt höchstens
@@ -1241,16 +1274,15 @@ Analyse der Effizienz der Fördermassnahmen
 1
 Das Amt legt dem Staatsrat alle zwei Jahre einen Bericht über die Effizienz
 der laufenden Fördermassnahmen vor.
+2
+Gestützt auf den vom Amt erstellten Bericht beurteilt der Staatsrat, ob unter
+Berücksichtigung der verfügbaren finanziellen Mittel und der zu erreichenden energiepolitischen Ziele eine Anpassung der Fördermassnahmen erforderlich ist.
 
-26
+27
 
 770.11
 
 Energie – R
-
-Gestützt auf den vom Amt erstellten Bericht beurteilt der Staatsrat, ob unter
-Berücksichtigung der verfügbaren finanziellen Mittel und der zu erreichenden energiepolitischen Ziele eine Anpassung der Fördermassnahmen erforderlich ist.
-2
 
 13
 
@@ -1291,11 +1323,6 @@ Art. A2-1
 1
 Der gewichtete Energiebedarf pro Jahr für Heizung, Warmwasser, Lüftung
 und Klimatisierung in Neubauten darf die folgenden Grenzwerte nicht überschreiten:
-27
-
-770.11
-
-Energie – R
 Gebäudekategorie
 
 Bezeichnung
@@ -1319,6 +1346,17 @@ III
 Verwaltung
 
 40 kWh/m²
+
+28
+
+770.11
+
+Energie – R
+Gebäudekategorie
+
+Bezeichnung
+
+Grenzwert EHWLK
 
 IV
 
@@ -1422,7 +1460,19 @@ mind. 2 % der EBF
 
 (⊠) (⊠) (⊠) (⊠) ⊠
 
-28
+3.
+
+U-Wert opake Bauteile gegen aussen:
+0,15 W/(m²·K); U-Wert Fenster: 1,00
+W/(m²·K);
+
+⊠
+
+29
+
+⊠
+
+⊠
 
 E
 
@@ -1448,18 +1498,6 @@ E
 F
 
 G
-
-3.
-
-U-Wert opake Bauteile gegen aussen:
-0,15 W/(m²·K); U-Wert Fenster: 1,00
-W/(m²·K);
-
-⊠
-
-⊠
-
-⊠
 
 4.
 
@@ -1498,20 +1536,19 @@ Art. A3-2
 1
 Zusätzliche Bedingungen:
 a) Die Jahresarbeitszahl für gasbetriebene Wärmepumpen muss mindestens 1,4 betragen.
+b) Der Wirkungsgrad der Wärmerückgewinnung bei einer kontrollierten
+Wohnungslüftung muss mindestens 80 % betragen.
 
-29
+30
 
 770.11
 
 Energie – R
 
-b)
 c)
 
 A4
 
-Der Wirkungsgrad der Wärmerückgewinnung bei einer kontrollierten
-Wohnungslüftung muss mindestens 80 % betragen.
 Fernwärme: Anschluss an ein Netz mit Wärme aus KVA, ARA, oder
 erneuerbaren Energien, sofern der fossile Anteil höchstens 30 % beträgt.
 ANHANG 4 – Standardlösungen für den Wärmeerzeugerersatz
@@ -1537,21 +1574,19 @@ b) Anschluss an ein Fernwärmenetz, dessen Hauptenergiequelle erneuerbar ist;
 c) Wärmepumpenboiler, der an die Heizanlage angeschlossen ist, und eine
 Photovoltaikanlage. Bedingung: Leistung der Photovoltaikanlage ≥ 5
 Wp/m² Energiebezugsfläche;
+d) Mit erneuerbaren Energien automatisch betriebener Grundlast-Wärmeerzeuger mit bivalent betriebenem fossilem Spitzenlastkessel – Bedingung: Der Grundlast-Wärmeerzeuger wird mit erneuerbaren Energien
+betrieben (Holzschnitzel, Pellets, Erdwärme, Grundwasser oder Aussenluft) und deckt mindestens 50 % des Wärmebedarfs;
 
-30
+31
 
 770.11
 
 Energie – R
 
-d)
-
 e)
 f)
 g)
 
-Mit erneuerbaren Energien automatisch betriebener Grundlast-Wärmeerzeuger mit bivalent betriebenem fossilem Spitzenlastkessel – Bedingung: Der Grundlast-Wärmeerzeuger wird mit erneuerbaren Energien
-betrieben (Holzschnitzel, Pellets, Erdwärme, Grundwasser oder Aussenluft) und deckt mindestens 50 % des Wärmebedarfs;
 Einbau einer Wärmepumpe für Heizung und Wassererwärmung;
 Einbau einer automatischen Holzfeuerung für Heizung und Wassererwärmung;
 Bezug von erneuerbaren gasförmigen oder flüssigen Brennstoffen mithilfe von Zertifikaten. Diese Ersatzlösung ist nur zulässig, wenn die Bedingungen nach Artikel A4-3 erfüllt sind.
@@ -1573,13 +1608,6 @@ Energiebezugsfläche (m²) × 100 kWh (pro m² und pro Jahr) × 20 Jahre × 0,4*
 * Die 100 kWh entsprechen dem voraussichtlichen jährlichen Energiebedarf
 für Heizung und Wassererwärmung. Der Faktor von 0,4 entspricht dem erforderlichen Anteil an erneuerbaren Energien (20 %) dividiert durch den
 Gewichtungsfaktor (0,5).
-
-31
-
-770.11
-
-Energie – R
-
 A5
 
 ANHANG 5 – Minimale Dämmstärken bei Wassererwärmern
@@ -1588,6 +1616,12 @@ und Warmwasser- und Wärmespeichern (Art. 17 Abs. 1)
 Art. A5-1
 1
 Wassererwärmer und Warmwasser- und Wärmespeicher, für die nach Bundesrecht keine energetischen Anforderungen bestehen, müssen bezüglich allseitiger Wärmedämmung die folgenden Dämmstärken einhalten:
+
+32
+
+770.11
+
+Energie – R
 Speicherinhalt in Litern Dämmstärke
 
 Dämmstärke
@@ -1696,11 +1730,6 @@ Art. A7-1
 1
 Bei erdverlegten Leitungen dürfen die folgenden Werte nicht überschritten
 werden:
-32
-
-770.11
-
-Energie – R
 DN
 
 Zoll
@@ -1748,6 +1777,18 @@ Flexible Rohre sowie Doppelrohre
 0,22 W/(m·K)
 
 0,27 W/(m·K)
+33
+
+770.11
+
+Energie – R
+DN
+
+Zoll
+
+Starre Rohre
+
+Flexible Rohre sowie Doppelrohre
 
 65
 
@@ -1805,7 +1846,7 @@ Flexible Rohre sowie Doppelrohre
 
 0,40 W/(m·K)
 
-33
+34
 
 770.11
 
@@ -1818,6 +1859,9 @@ Beschluss
 14.02.2023
 14.02.2023
 14.02.2023
+20.06.2023
+20.06.2023
+20.06.2023
 
 Berührtes Element
 Erlass
@@ -1826,6 +1870,9 @@ Art. 54b
 Art. 52
 Art. 53
 Art. 56a
+Abschnitt 9a
+Art. 34a
+Art. 34b
 
 Änderungstyp
 Grunderlass
@@ -1834,6 +1881,9 @@ eingefügt
 aufgehoben
 aufgehoben
 eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 Inkrafttreten
 01.01.2020
@@ -1842,6 +1892,9 @@ Inkrafttreten
 01.03.2023
 01.03.2023
 01.03.2023
+01.07.2023
+01.07.2023
+01.07.2023
 
 Quelle (ASF seit 2002)
 2019_095
@@ -1850,9 +1903,15 @@ Quelle (ASF seit 2002)
 2023_018
 2023_018
 2023_018
+2023_053
+2023_053
+2023_053
 
 Inkrafttreten
 01.01.2020
+01.07.2023
+01.07.2023
+01.07.2023
 01.03.2023
 01.03.2023
 01.07.2022
@@ -1861,6 +1920,9 @@ Inkrafttreten
 
 Quelle (ASF seit 2002)
 2019_095
+2023_053
+2023_053
+2023_053
 2023_018
 2023_018
 2022_071
@@ -1870,6 +1932,9 @@ Quelle (ASF seit 2002)
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Abschnitt 9a
+Art. 34a
+Art. 34b
 Art. 52
 Art. 53
 Art. 54a
@@ -1878,6 +1943,9 @@ Art. 56a
 
 Änderungstyp
 Grunderlass
+eingefügt
+eingefügt
+eingefügt
 aufgehoben
 aufgehoben
 eingefügt
@@ -1886,10 +1954,13 @@ eingefügt
 
 Beschluss
 05.11.2019
+20.06.2023
+20.06.2023
+20.06.2023
 14.02.2023
 14.02.2023
 14.06.2022
 14.06.2022
 14.02.2023
 
-34
+35
