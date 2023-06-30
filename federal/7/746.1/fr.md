@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1964/99_95_95"
 title: "Loi fédérale du 4 octobre 1963 sur les installations de transport par conduites de combustibles ou carburants liquides ou gazeux (Loi sur les installations de transport par conduites, LITC)"
 short: "LITC"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/99_95_95/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-1964-99_95_95-20210101-fr-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1964/99_95_95/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-1964-99_95_95-20230701-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -14,13 +14,13 @@ format: "akn"
 
 Loi fédérale <br>sur les installations de transport par conduites de combustibles ou carburants liquides ou gazeux
 
-(Loi sur les installations de transport par conduites, LITC**[^1]**)
+(Loi sur les installations de transport par conduites, LITC[^1])
 
-du 4 octobre 1963 (Etat le 1<sup>er</sup> janvier 2021)
+du 4 octobre 1963 (État le 1<sup>er</sup> juillet 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu les art. 23, 24<sup>quater</sup>, 26<sup>bis</sup>, 64 et 64<sup>bis</sup> de la constitution[^2],[^3] <br>vu le message du Conseil fédéral du 28 septembre 1962[^4],
+vu les art. 81 et 91, al. 2, de la Constitution[^2],[^3] <br>vu le message du Conseil fédéral du 28 septembre 1962[^4],
 
 arrête:
 
@@ -90,7 +90,7 @@ Si l’entreprise est étrangère, elle doit disposer d’un centre administrati
 
 ###### Art. 10[^18]
 
-L’entreprise qui sollicite l’approbation des plans dispose du droit d’expropriation.
+L’entreprise qui sollicite l’approbation des plans dispose du droit d’expropriation.**<br>**
 
 ## 4. Droit au croisement de voies de communications<sup>[^19]</sup>
 
@@ -234,7 +234,7 @@ La procédure simplifiée d’approbation des plans s’applique:
 
 ###### Art. 25
 
-Les travaux de construction ne doivent pas commencer avant l’approbation définitive des plans.
+Les travaux de construction ne doivent pas commencer avant l’approbation définitive des plans.**<br>**
 
 ### 5. Procédures de conciliation et d’estimation; envoi en possession anticipé<sup>[^49]</sup>
 
@@ -254,7 +254,7 @@ Les travaux de construction ne doivent pas commencer avant l’approbation défi
 
 <sup>2</sup> Lorsque les travaux de construction touchent des ouvrages publics, tels que voies de communication, conduites ou autres installations, l’entreprise devra veiller à ce qu’ils puissent continuer d’être utilisés dans la mesure requise par l’intérêt public.
 
-<sup>3</sup> L’utilisation économique de la propriété foncière devra être assurée pendant la construction.
+<sup>3</sup> L’utilisation économique de la propriété foncière devra être assurée pendant la construction.**<br>**
 
 ### 7. Projets de construction de tiers
 
@@ -428,41 +428,39 @@ Les installations qui ne sont pas visées par l’art. 1, al. 2, et qui ne font 
 
 Les installations subordonnées à une autorisation cantonale selon l’art. 42 sont soumises à la surveillance du canton et à la haute surveillance de la Confédération.
 
-# V. Peines et mesures administratives[^73]
+# V. Peines et mesures administratives
 
 ## 1. Endommagement d’installations de transport par conduites et trouble dans l’exploitation
 
-###### Art. 44
+###### Art. 44[^73]
 
-<sup>1</sup> Celui qui, intentionnellement, aura endommagé une installation de transport par conduites et aura ainsi, notamment en causant des pollutions ou autres dommages à des eaux de surface ou souterraines, mis sciemment en danger la vie ou l’intégrité corporelle de personnes ou des biens de grande valeur appartenant à autrui, sera puni de la réclusion ou de l’emprisonnement.
+<sup>1</sup> Quiconque, intentionnellement, endommage une installation de transport par conduites et ainsi, notamment en causant des pollutions ou autres dommages à des eaux de surface ou souterraines, met sciemment en danger la vie ou l’intégrité corporelle de personnes ou des biens de grande valeur appartenant à autrui est puni d’une peine privative de liberté d’un an au moins.
 
-<sup>2</sup> Celui qui intentionnellement, aura entravé, troublé ou mis en danger l’exploitation d’une installation de transport par conduites d’intérêt public, sera puni de l’emprisonnement, à moins que l’al. 1 ne soit applicable.
+<sup>2</sup> Quiconque, intentionnellement, entrave, trouble ou met en danger l’exploitation d’une installation de transport par conduites d’intérêt public est puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire, à moins que l’al. 1 ne soit applicable.
 
-<sup>3</sup> La peine sera l’emprisonnement ou l’amende si le délinquant a agi par négligence.
+<sup>3</sup> L’auteur est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire s’il agit par négligence.
 
 ## 2. Infractions à la loi
 
-###### Art. 45
+###### Art. 45[^74]
 
-<sup>1.</sup> Celui qui aura donné des renseignements inexacts ou incomplets en vue d’obtenir une décision d’approbation des plans,
+<sup>1</sup>
 
-celui qui, sans y être autorisé, aura commencé les travaux de construction d’une installation de transport par conduites ou l’exécution d’un projet de construction selon l’art. 28, ou les aura poursuivis,
+À moins qu’un délit plus grave n’ait été commis, est puni d’une amende de 100 000 francs au plus quiconque, intentionnellement:
 
-celui qui aura, sans y être autorisé, entrepris ou poursuivi l’exploitation d’une installation de transport par conduites,
+- a. donne des renseignements inexacts ou incomplets en vue d’obtenir une décision d’approbation des plans;
+- b. sans y être autorisé, commence les travaux de construction d’une installation de transport par conduites ou l’exécution d’un projet de construction selon l’art. 28, ou les poursuit;
+- c. sans y être autorisé, entreprend ou poursuit l’exploitation d’une installation de transport par conduites;
+- d. n’observe pas les conditions ou charges attachées à une décision d’approbation des plans ou une autorisation ou ne remplit pas son obligation concernant l’assurance ou les sûretés à fournir;
+- e. dès qu’une installation de transport par conduites n’est plus étanche, ne prend pas immédiatement les mesures ni n’avise les autorités conformément à l’art. 32.
 
-celui qui n’aura pas observé les conditions ou charges attachées à une décision d’approbation des plans ou une autorisation ou n’aura pas rempli son obligation concernant l’assurance ou les sûretés à fournir,
+<sup>2</sup> La tentative est punissable.
 
-celui qui, dès qu’une installation de transport par conduites n’est plus étanche, n’aura pas immédiatement pris les mesures et avisé les autorités conformément à l’art. 32,
+<sup>3</sup> Si les conditions ou charges inobservées ont été prévues pour sauvegarder la sécurité du pays, l’indépendance ou la neutralité de la Suisse ou pour empêcher une dépendance économique contraire à l’intérêt général du pays, l’auteur est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-sera, s’il a agi intentionnellement et à moins qu’un délit plus grave n’ait été commis, puni des arrêts ou de l’amende jusqu’à 20 000 francs au plus. La tentative et la complicité sont punissables.
+<sup>4</sup> L’auteur est puni d’une amende de 50 000 francs au plus s’il agit par négligence.
 
-Si les conditions ou charges inobservées ont été prévues pour sauvegarder la sécurité du pays, l’indépendance ou la neutralité de la Suisse ou pour empêcher une dépendance économique contraire à l’intérêt général du pays, la peine pourra être l’emprisonnement.
-
-<sup>2.</sup> Si le délinquant a agi par négligence, la peine sera une amende de 10 000 francs au plus.
-
-<sup>3.</sup> Le Conseil fédéral peut prévoir les mêmes peines pour les infractions aux dispositions d’exécution.
-
-<sup>4.</sup> …[^74]
+<sup>5</sup> Le Conseil fédéral peut prévoir les mêmes peines pour les infractions aux dispositions d’exécution.
 
 ## 2a. Autres dispositions pénales
 
@@ -568,8 +566,8 @@ Il édicte les dispositions d’exécution nécessaires, qui indiquent notamment
 Date de l’entrée en vigueur: 1<sup>er</sup> mars 1964[^88]
 
 [^1]: Abréviation introduite par le ch. I 11 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124; FF 1998 2221).
-[^2]: [RS 1 3; RO 1961 486, 1976 711]. Aux disp. mentionnées correspondent actuellement les art. 81, 91, 122 et 123 de la Cst. du 18 avr. 1999 (RS 101).
-[^3]: Nouvelle teneur selon l’annexe ch. 21 de la L du 24 mars 2000 sur les fors, en vigueur depuis le 1er janv. 2001 (RO 2000 2355; FF 1999 2591).
+[^2]: RS 101
+[^3]: Nouvelle teneur selon le ch. I 23 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
 [^4]: FF 1962 II 788
 [^5]: Introduit par le ch. I 11 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071 3124; FF 1998 2221).
 [^6]: Abrogé par l’annexe ch. 78 de la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
@@ -639,8 +637,8 @@ Date de l’entrée en vigueur: 1<sup>er</sup> mars 1964[^88]
 [^70]: RS 220
 [^71]: Abrogé par l’annexe ch. 21 de la L du 24 mars 2000 sur les fors, avec effet au 1er janv. 2001 (RO 2000 2355; FF 1999 2591).
 [^72]: Nouvelle teneur selon l’annexe ch. II 11 de la L du 30 sept. 2016 sur l’énergie, en vigueur depuis le 1er janv. 2018 (RO 2017 6839; FF 2013 6771).
-[^73]: À partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon la clé de conversion de l’art. 333 al. 2 à 6 du CP (RS 311.0), dans la teneur de la LF du 13 déc. 2002 (RO 2006 3459).
-[^74]: Abrogé par l’annexe ch. 14 du DPA, avec effet au 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
+[^73]: Nouvelle teneur selon le ch. I 23 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^74]: Nouvelle teneur selon le ch. I 23 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
 [^75]: Introduit par l’annexe ch. 14 du DPA, en vigueur depuis le 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
 [^76]: RS 313.0
 [^77]: Nouvelle teneur selon l’annexe ch. 14 du DPA, en vigueur depuis le 1er janv. 1975 (RO 1974 1857; FF 1971 I 1017).
