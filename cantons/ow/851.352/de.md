@@ -1,147 +1,108 @@
 ---
 jurisdiction: "OW"
 number: "851.352"
-title: "Ausführungsbestimmungen über die Ausnahmezulassungen von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Kranken-pflegeversicherung"
+title: "Ausführungsbestimmungen über die Zulassung zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung und die Festlegung der Höchstzahlen für Ärztinnen und Ärzte im ambulanten Bereich"
 lang: "de"
-version: "2019-07-01"
-source: "https://www.lexfind.ch/tolv/227931/de"
+version: "2023-07-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/851.352/versions/1814/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13948"
-format: "pdf"
+format: "lexwork"
 ---
 
 851.352
-Ausführungsbestimmungen
-über die Ausnahmezulassungen von
-Leistungserbringern zur Tätigkeit zulasten der
-obligatorischen Kranken-pflegeversicherung
-vom 6. September 2016 (Stand 1. Juli 2019)
+
+Ausführungsbestimmungen<br>über die Zulassung zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung und die Festlegung der Höchstzahlen für Ärztinnen und Ärzte im ambulanten Bereich
+
+vom 13.06.2023 (Stand 01.07.2023)
+
 Der Regierungsrat des Kantons Obwalden,
-in Ausführung der Verordnung über die Einschränkung der Zulassung von
-Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung vom 3. Juli 20131) (bundesrätliche Verordnung),
-gestützt auf Artikel 75 Ziffer 1 der Kantonsverfassung vom 19. Mai 1968 2),
+
+in Ausführung von Artikel 36 ff. und 55a des Bundesgesetzes über die Krankenversicherung vom 18. März 1994 (KVG)[^1], der Verordnung über die Festlegung der Höchstzahlen für Ärztinnen und Ärzte im ambulanten Bereich vom 23. Juni 2021[^2],
+
+gestützt auf Artikel 75 Ziffer 1 und 2 der Kantonsverfassung vom 19. Mai 1968[^3] und Artikel 8 Absatz 1 Buchstabe m des Gesundheitsgesetzes vom 3. Dezember 2015 (GesG)[^4],
+
 beschliesst:
-Art. 1
 
-Zuständigkeit
+###### Art. 1 Gegenstand
 
-Das Sicherheits- und Sozialdepartement3) entscheidet über Ausnahmezulassungen zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung gemäss Art. 4 und über Fristverlängerungen gemäss Art. 6 der
-bundesrätlichen Verordnung.
-1
+<sup>1</sup> Diese Ausführungsbestimmungen regeln:
 
-Es erstattet die Meldungen gemäss Art. 7 der bundesrätlichen Verordnung.
-2
+- a. die Zulassung und Beaufsichtigung von Leistungserbringern gemäss Art. 36 ff. KVG;
+- b. die Festlegung von Höchstzahlen für ambulant tätige Ärztinnen und Ärzte in bestimmten medizinischen Fachgebieten gemäss Art. 55a KVG.
 
-Art. 2
+###### Art. 2 Zulassungsverfahren
 
-Ausnahmezulassungen
+<sup>1</sup> Gesuche um Zulassung zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung sind mindestens drei Monate vor Tätigkeitsbeginn einzureichen.
 
-In jedem Fachgebiet, welches nach Bundesrecht einer Beschränkung
-unterworfen ist, können ausnahmsweise zusätzliche Personen zugelassen werden, wenn im betreffenden Fachgebiet eine Unterversorgung besteht. Bei der Beurteilung von Ausnahmezulassungen wird berücksichtigt:
-a.
-die Versorgungsdichte in den Nachbarkantonen, in der Grossregion
-Zentralschweiz und in der ganzen Schweiz;
-1
+<sup>2</sup> Das Sicherheits- und Sozialdepartement entscheidet über die Zulassung.
 
-1)
-2)
-3)
+<sup>3</sup> In der Zulassungsverfügung ist der zur obligatorischen Krankenpflegeversicherung zugelassene Leistungsumfang als Vollzeitäquivalent festzulegen.
 
-SR 832.103
-GDB 101.0
-Gestützt auf Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) formlos auf den
-1. Juli 2022 angepasst (OGS 2022, 20)
+<sup>4</sup> Die Zulassungsverfügung wird in der Regel gleichzeitig mit der Berufsausübungs- oder Betriebsbewilligung eröffnet.
 
-OGS 2016, 51
+###### Art. 3 Verfall der Zulassung
 
-851.352
-b.
-c.
-d.
+<sup>1</sup> Die Zulassung verfällt:
 
-der Zugang der Versicherten zu einer Behandlung innert nützlicher
-Frist;
-die besonderen Kompetenzen der Personen im entsprechenden
-Fachgebiet;
-der Beschäftigungsgrad der Personen im entsprechenden Fachgebiet.
+- a. wenn sie innert einer Frist von zwölf Monaten ab dem Zeitpunkt der Erteilung nicht erstmalig genutzt wird;
+- b. bei Inaktivität nach sechs Monaten; das Sicherheits- und Sozialdepartement kann in begründeten Einzelfällen auf Gesuch hin über Ausnahmen bis höchstens zwölf Monate entscheiden;
+- c. bei Erlöschen der Berufsausübungsbewilligung, Aufgabe der Tätigkeit oder Tod.
 
-Die Zulassung verfällt, wenn von ihr nicht innert sechs Monaten nach Erteilung Gebrauch gemacht wird.
-2
+###### Art. 4 Aufsicht
 
-Die Frist der Zulassung kann um höchstens sechs Monate verlängert
-werden.
-3
+<sup>1</sup> Das Sicherheits- und Sozialdepartement ist Aufsichtsbehörde gemäss Art. 38 KVG.
 
-Art. 3
+###### Art. 5 Höchstzahlen a. Grundsatz
 
-Geltungsdauer
+<sup>1</sup> Die Höchstzahlen für ambulant tätige Ärztinnen und Ärzte werden pro medizinisches Fachgebiet in Vollzeitäquivalenten (VZÄ) festgelegt.
 
-Diese Ausführungsbestimmungen treten am 1. Oktober 2016 in Kraft
-und gelten bis zum 30. Juni 20234). *
-1
+<sup>2</sup> Die Höchstzahlen gelten für den ganzen Kanton.
 
-4)
+<sup>3</sup> In folgenden medizinischen Fachgebieten ist die Anzahl der Ärztinnen und Ärzte, die im Kanton ambulante Leistungen zulasten der obligatorischen Krankenpflegeversicherung erbringen dürfen, beschränkt (medizinisches Fachgebiet / Höchstzahl in VZÄ):
 
-2
+- a. Radiologie
 
-Sie sind dem Bundesamt für Gesundheit zur Kenntnis zu bringen (Art. 7 Abs. 1
-Bst. a der bundesrätlichen Verordnung)
+###### Art. 6 b. Warteliste
 
-851.352
+<sup>1</sup> Verweigert das Sicherheits- und Sozialdepartement eine Zulassung aufgrund von Art. 5 dieser Ausführungsbestimmungen, setzt es die Ärztin beziehungsweise den Arzt auf eine Warteliste.
 
-Änderungstabelle - Nach Beschluss
-Beschluss
+<sup>2</sup> Ärztinnen und Ärzte auf der Warteliste werden gegenüber neuen Gesuchstellerinnen und Gesuchstellern bevorzugt. Ausgenommen sind neue Gesuche bei Praxisübernahmen, wenn:
 
-Inkrafttreten
+- a. die Leistung im gleichen medizinischen Fachgebiet erbracht wird; und
+- b. die bisherige Praxisinhaberin beziehungsweise der bisherige Praxisinhaber auf seine Zulassung verzichtet.
 
-Element
+<sup>3</sup> Die Ärztinnen und Ärzte verbleiben längstens zwölf Monate auf der Warteliste.
 
-Änderung
+###### Art. 7 Meldepflicht
 
-Fundstelle
+<sup>1</sup> Ärztinnen und Ärzte haben innert 30 Tagen zu melden, wenn sie:
 
-06.09.2016
-21.09.2021
+- a. in einem medizinischen Fachgebiet, für das sie zugelassen sind, ihren Leistungsumfang fortdauernd ändern;
+- b. die Zulassung während sechs Monaten nicht nutzen.
 
-01.10.2016
-01.07.2019
+**Informationen zum Erlass**
 
-Erlass
-Art. 3 Abs. 1
+Ursprüngliche Fundstelle: OGS 2023, 16 und 22
 
-Erstfassung
-geändert
+Ursprüngliches Inkrafttreten: 1. Juli 2023
 
-OGS 2016, 51
-OGS 2021, 30
+Vorgängererlass: Die AB über die Ausnahmezulassungen von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung vom 6. September 2016 (OGS 2016, 51, OGS 2021, 30) waren bis am 30. Juni 2023 befristet.
 
-3
+OGS 2023, 16 und 22
 
-851.352
+# Änderungstabelle - Nach Beschluss
 
-Änderungstabelle - Nach Artikel
-Element
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 13.06.2023 | 01.07.2023 | Erlass | Erstfassung | OGS 2023, 16 und 22 |
 
-Beschluss
+# Änderungstabelle - Nach Artikel
 
-Inkrafttreten
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 13.06.2023 | 01.07.2023 | Erstfassung | OGS 2023, 16 und 22 |
 
-Änderung
-
-Fundstelle
-
-Erlass
-Art. 3 Abs. 1
-
-06.09.2016
-21.09.2021
-
-01.10.2016
-01.07.2019
-
-Erstfassung
-geändert
-
-OGS 2016, 51
-OGS 2021, 30
-
-4
+[^1]: SR 832.10
+[^2]: SR 832.107
+[^3]: GDB 101.0
+[^4]: GDB 810.1
