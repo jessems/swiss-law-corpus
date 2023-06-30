@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/892"
 title: "Règlement du 28 septembre 2011 du Tribunal fédéral des brevets (RTFB)"
 short: "RTFB"
 lang: "fr"
-version: "2018-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/892/20180801/fr/xml/fedlex-data-admin-ch-eli-cc-2011-892-20180801-fr-xml-5.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/892/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-2011-892-20230701-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Règlement<br>du Tribunal fédéral des brevets
 
 (RTFB)
 
-du 28 septembre 2011 (État le 1<sup>er</sup> août 2018)
+du 28 septembre 2011 (État le 1<sup>er</sup> juillet 2023)
 
 Le Tribunal fédéral des brevets,
 
@@ -107,7 +107,9 @@ Il lui incombe:
 
 <sup>3</sup> Pour les débats principaux, la cour est au besoin complétée après le deuxième échange d’écritures. Si une décision du tribunal est requise auparavant, la cour est complétée à ce stade déjà.
 
-<sup>4</sup> Les juges sont désignés en fonction de leurs domaines d’expertise. Il convient, dans ce cadre, de veiller à une répartition équilibrée des affaires entre les juges.
+<sup>4</sup> Les juges sont désignés en fonction de leurs domaines d’expertise et compétences linguistiques. Il convient, dans ce cadre, de veiller à une répartition équilibrée des affaires entre les juges.[^4]
+
+<sup>5</sup> Un collège de juges ne peut être adapté que pour des raisons objectives importantes. L’al. 4, est applicable par analogie. Les parties sont informées des raisons de l’adaptation.[^5]
 
 ###### Art. 8 Autres activités exercées par les juges
 
@@ -130,13 +132,13 @@ Ils sont également compétents pour:
 
 # Section 3 Procédure de récusation
 
-###### Art. 10[^4] Obligation de déclarer
+###### Art. 10[^6] Obligation de déclarer
 
-<sup>1</sup> Les magistrats et les fonctionnaires judiciaires signalent immédiatement à la Commission administrative l’existence d’un motif de récusation possible au sens de l’art. 47, al. 1, du code de procédure civile[^5], indépendamment du stade de la procédure.
+<sup>1</sup> Les magistrats et les fonctionnaires judiciaires signalent immédiatement à la Commission administrative l’existence d’un motif de récusation possible au sens de l’art. 47, al. 1, du code de procédure civile[^7], indépendamment du stade de la procédure.
 
 <sup>2</sup> Le magistrat ou le fonctionnaire judiciaire concerné se récuse s’il considère que le motif est réalisé.
 
-###### Art. 11[^6] Décision sur la récusation
+###### Art. 11[^8] Décision sur la récusation
 
 Si la demande de récusation est contestée, la Commission administrative statue en l’absence du magistrat ou du fonctionnaire judiciaire concerné.
 
@@ -146,17 +148,17 @@ Si la demande de récusation est contestée, la Commission administrative statue
 
 <sup>1</sup> Le tribunal statue sur une affaire par voie de circulation ou lors d’une délibération non publique.
 
-<sup>2</sup> La procédure par voie de circulation est dirigée par le président.
+<sup>2</sup> ...[^9]
 
-<sup>3</sup> Les audiences et délibérations sont dirigées par le président si ce dernier fait partie de la cour appelée à statuer. Dans les autres cas, cette tâche incombe au juge instructeur.
+<sup>3</sup> La procédure par voie de circulation, les audiences et les délibérations sont dirigées par le juge instructeur.[^10]
 
-###### Art. 13 Approbation de la motivation du jugement et opinion divergente[^7]
+###### Art. 13 Approbation de la motivation du jugement et opinion divergente[^11]
 
 <sup>1</sup> Lorsqu’une décision est rendue par voie de circulation, la motivation du jugement ne peut être modifiée à l’issue de la circulation qu’avec l’accord de tous les juges concernés, sauf s’il s’agit de corrections de nature rédactionnelle.
 
 <sup>2</sup> Lorsqu’une décision est rendue lors d’une délibération, la motivation écrite du jugement est soumise par voie de circulation aux juges concernés pour approbation; l’al. 1 s’applique par analogie.
 
-<sup>3</sup> Lorsqu’une décision est prise à la majorité, un magistrat ou un fonctionnaire judiciaire peut exprimer son opinion divergente en annexe à la décision. L’annexe est publiée avec la décision.[^8]
+<sup>3</sup> Lorsqu’une décision est prise à la majorité, un magistrat ou un fonctionnaire judiciaire peut exprimer son opinion divergente en annexe à la décision. L’annexe est publiée avec la décision.[^12]
 
 ###### Art. 14 Signature des décisions
 
@@ -166,9 +168,9 @@ Si la demande de récusation est contestée, la Commission administrative statue
 
 # Section 5 Enregistrements audio et vidéo
 
-###### Art. 15
+###### Art. 15[^13]
 
-Les prises de son ou de vues sont interdites dans l’enceinte du Tribunal fédéral des brevets.
+Les prises de son ou de vues sont interdites dans l’enceinte du Tribunal fédéral des brevets sans l’accord préalable du président.
 
 # Section 6 Disposition finale
 
@@ -179,8 +181,13 @@ Le présent règlement entre en vigueur le 1<sup>er</sup> janvier 2012.
 [^1]: RS 173.41
 [^2]: Nouvelle expression selon le ch. I de l’O du TFB du 24 juin 2018, en vigueur depuis le 1er août 2018 (RO 2019 3327). Il a été tenu compte de cette mod. dans tout le texte.
 [^3]: Nouvelle teneur selon le ch. I de l’O du TFB du 12 déc. 2012, en vigueur depuis le 1er avr. 2013 (RO 2013 673).
-[^4]: Nouvelle teneur selon le ch. I de l’O du TFB du 12 déc. 2012, en vigueur depuis le 1er avr. 2013 (RO 2013 673).
-[^5]: RS 272
+[^4]: Nouvelle teneur selon le ch. I de l’O du TFB du 30 mai 2023, en vigueur depuis le 1er juil. 2023 (RO 2023 299).
+[^5]: Introduit par le ch. I de l’O du TFB du 30 mai 2023, en vigueur depuis le 1er juil. 2023 (RO 2023 299).
 [^6]: Nouvelle teneur selon le ch. I de l’O du TFB du 12 déc. 2012, en vigueur depuis le 1er avr. 2013 (RO 2013 673).
-[^7]: Nouvelle teneur selon le ch. I de l’O du TFB du 12 déc. 2012, en vigueur depuis le 1er avr. 2013 (RO 2013 673).
-[^8]: Introduit par le ch. I de l’O du TFB du 12 déc. 2012, en vigueur depuis le 1er avr. 2013 (RO 2013 673).
+[^7]: RS 272
+[^8]: Nouvelle teneur selon le ch. I de l’O du TFB du 12 déc. 2012, en vigueur depuis le 1er avr. 2013 (RO 2013 673).
+[^9]: Abrogé par le ch. I de l’O du TFB du 30 mai 2023, avec effet au 1er juil. 2023 (RO 2023 299).
+[^10]: Nouvelle teneur selon le ch. I de l’O du TFB du 30 mai 2023, en vigueur depuis le 1er juil. 2023 (RO 2023 299).
+[^11]: Nouvelle teneur selon le ch. I de l’O du TFB du 12 déc. 2012, en vigueur depuis le 1er avr. 2013 (RO 2013 673).
+[^12]: Introduit par le ch. I de l’O du TFB du 12 déc. 2012, en vigueur depuis le 1er avr. 2013 (RO 2013 673).
+[^13]: Nouvelle teneur selon le ch. I de l’O du TFB du 30 mai 2023, en vigueur depuis le 1er juil. 2023 (RO 2023 299).
