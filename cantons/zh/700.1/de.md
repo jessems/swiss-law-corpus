@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "700.1"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2022-09-01"
-source: "https://www.lexfind.ch/tolv/220795/de"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/230937/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23183"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ kommunalen Erlasse.
 3 Als ausführende Verfügungen gelten alle andern Gesetzesanwendungen.
 4 . . .58
 
-1. 10. 22 - 118
+1. 7. 23 - 121
 
 1
 
@@ -134,7 +134,7 @@ lagen und die Ziele der räumlichen Entwicklung ihres Gebietes und
 behandeln die Vorlagen zu den regionalen Richtplänen aufgrund von
 Initiativen, von Anträgen ihres Vorstandes oder von Aufträgen der
 zuständigen Direktion33.
-1. 10. 22 - 118
+1. 7. 23 - 121
 
 3
 
@@ -166,7 +166,7 @@ sind, wie Begehungen, Geländeaufnahmen und Vermessungen, Verpflockungen, Bodenu
 2 Begehungen überbauter und, wenn darauf Schaden verursacht
 wird, anderer Grundstücke oder Grundstückteile sind den Betroffenen rechtzeitig mitzuteilen; über eine Begehung hinausgehende Inanspruchnahmen bedürfen einer schriftlichen Mitteilung.
 3 Über streitige Entschädigungsansprüche wird im Verfahren nach
-dem Gesetz betreffend die Abtretung von Privatrechten8 entschieden.
+dem Gesetz betreffend die Abtretung von Privatrechten entschieden.
 
 2. Abschnitt: Die Richtplanung
 A. Allgemeines27
@@ -221,7 +221,7 @@ b. Verkehrsplan,
 c. Versorgungsplan,
 d. Plan der öffentlichen Bauten und Anlagen.
 
-1. 10. 22 - 118
+1. 7. 23 - 121
 
 5
 
@@ -315,7 +315,7 @@ e. das Gesundheitswesen,
 f. die Erholung und den Sport.
 §§ 27−29.25
 
-1. 10. 22 - 118
+1. 7. 23 - 121
 
 7
 
@@ -394,9 +394,9 @@ der Grundstücke müssen mit dem Zonenzweck vereinbar sein.
 der Freihaltezone gelegenen Grundstücke und Grundstückteile dem 1. Umfang
 Staat heimzuschlagen.
 2 Beiden Parteien steht dabei das Ausdehnungsrecht nach dem
-Gesetz betreffend die Abtretung von Privatrechten8 zu.
+Gesetz betreffend die Abtretung von Privatrechten zu.
 
-1. 10. 22 - 118
+1. 7. 23 - 121
 
 9
 
@@ -418,7 +418,7 @@ anzurechnen.
 der Rechtskraft der Freihaltezone schriftlich geltend zu machen.
 2 Kommt innert sechs Monaten seit Geltendmachung kein privatrechtlicher Vertrag über den Erwerb der Heimschlagsfläche durch das
 Gemeinwesen zustande, hat dieses das Schätzungsverfahren nach dem
-Gesetz betreffend die Abtretung von Privatrechten8 einzuleiten.
+Gesetz betreffend die Abtretung von Privatrechten einzuleiten.
 3 Rechtskräftige Entscheide der Schätzungskommission gelten als
 richterliches Urteil.
 4 Auf den Heimschlag kann innert zwei Monaten nach Eintritt der
@@ -478,7 +478,7 @@ nicht von Waldareal erfasste Gemeindebann rechtsverbindlich in Bauzonen, Erholun
 3 Ferner können ergänzende Landwirtschaftszonen, namentlich im
 Siedlungsgebiet, festgesetzt werden.26
 
-1. 10. 22 - 118
+1. 7. 23 - 121
 
 11
 
@@ -570,7 +570,7 @@ orientieren sich an den Investitionskosten, den laufenden Kosten, den
 Rückstellungen für Erneuerung, den Abschreibungen und einer angemessenen Rendite. Die Mietzinse sind dauerhaft zu sichern. Der Regierungsrat regelt die Einzelheiten in der Verordnung.
 3 Die Gemeinden erlassen Bestimmungen zur angemessenen Belegung der Wohnräume.
 
-1. 10. 22 - 118
+1. 7. 23 - 121
 
 13
 
@@ -656,7 +656,7 @@ auszuscheiden, die für die Erholung der Bevölkerung nötig sind.
 die ein Natur- und Heimatschutzobjekt bewahren oder der Trennung
 und Gliederung der Bauzonen dienen.
 
-1. 10. 22 - 118
+1. 7. 23 - 121
 
 15
 
@@ -732,7 +732,7 @@ a. zu Baubereichen für Gebäude,
 b. zur Stellung und Erscheinung von Gebäuden sowie zur Gebäudelänge, Gebäudebreite, Gesamt- und Fassadenhöhe,
 c. zu weiteren Bauten und Anlagen sowie zum Umschwung.
 
-1. 10. 22 - 118
+1. 7. 23 - 121
 
 17
 
@@ -816,7 +816,7 @@ gien treffen.
 gemäss Abs. 1 werden für die Einhaltung der kantonalen Bestimmungen bezüglich der Verminderung des Verbrauchs an nichterneuerbaren
 Energien nicht berücksichtigt.
 
-1. 10. 22 - 118
+1. 7. 23 - 121
 
 19
 
@@ -896,7 +896,7 @@ den Erlass der Bau- und Zonenordnung zuständigen Organs. Überschreiten sie den
 § 87.27 Gestaltungspläne können in gleicher Weise wie Sonder- C. Aufhebung
 bauvorschriften aufgehoben werden. Die entsprechenden Bestimmungen gelten nicht für untergeordnete Änderungen.
 
-1. 10. 22 - 118
+1. 7. 23 - 121
 
 21
 
@@ -990,7 +990,7 @@ I. Die Baulinien
 dere der Sicherung bestehender und geplanter Anlagen und Flächen Arten
 I. Allgemein
 sowie der baulichen Gestaltung.55
-1. 10. 22 - 118
+1. 7. 23 - 121
 
 23
 
@@ -1078,7 +1078,7 @@ von Privatrechten.51
 II. Die Niveaulinien
 § 106. Die Niveaulinien bestimmen die Höhenlage der Anlagen, Begriff
 die durch Verkehrsbaulinien gesichert werden.
-1. 10. 22 - 118
+1. 7. 23 - 121
 
 25
 
@@ -1140,10 +1140,8 @@ Planungs- und Baugesetz (PBG)
 Entschädigung
 Gemeindevorstand57 zuständig.
 2 Im Übrigen gelten für das Festsetzungs- und Genehmigungsverfahren sinngemäss die entsprechenden Vorschriften über die Bauund Niveaulinien.
-3 Über Entschädigungen wird nach dem Gesetz betreffend die
-Abtretung von Privatrechten8 entschieden. Die Gemeinde kann auf
-Unternehmungen, die aus Ski- und Schlittellinien besonderen Nutzen
-ziehen, Rückgriff nehmen.
+3 Über Entschädigungen wird nach dem Gesetz betreffend die Abtretung von Privatrechten entschieden. Die Gemeinde kann auf Unternehmungen, die aus Ski- und Schlittellinien besonderen Nutzen ziehen,
+Rückgriff nehmen.
 
 F. Die Landsicherung für öffentliche Werke
 I. Der Werkplan
@@ -1167,7 +1165,7 @@ I. Enteignungsrecht
 § 117. Für Vorkehren an bestehenden Bauten und Anlagen im II. ÄnderungsWerkplanbereich gelten sinngemäss die gleichen Beschränkungen wie verbot
 für baulinienwidrige Bauten und Anlagen.
 
-1. 10. 22 - 118
+1. 7. 23 - 121
 
 27
 
@@ -1250,7 +1248,7 @@ festzusetzen, soweit dafür ein Bedürfnis besteht.27
 2 Ist in diesem Zeitpunkt die Festsetzung von Bau- und Niveaulinien noch nicht möglich, kann ausnahmsweise das voraussichtlich
 hiefür notwendige Land mit projektierten Baulinien bezeichnet werden.
 
-1. 10. 22 - 118
+1. 7. 23 - 121
 
 29
 
@@ -1343,7 +1341,7 @@ mehr als 10% betragen.
 alten und neuen Bestand, prozentual gleichmässig zu belasten, für
 gemeinschaftliche Ausstattungen und Ausrüstungen jedoch nur soweit, als sie ihnen zugute kommen.
 
-1. 10. 22 - 118
+1. 7. 23 - 121
 
 31
 
@@ -1434,7 +1432,7 @@ bestehen.
 § 146. 1 Der Quartierplan bestimmt, wie die Erstellungskosten F. Erstellungsvon Erschliessungsanlagen sowie von gemeinschaftlichen Ausstattun- kosten
 gen und Ausrüstungen zu tragen sind.
 
-1. 10. 22 - 118
+1. 7. 23 - 121
 
 33
 
@@ -1527,7 +1525,7 @@ d. auf Zurückweisung von Ersatzland eines Gemeinwesens ausserhalb des Quartierp
 Sorgfalt nicht fristgerecht hätten vorgebracht werden können.
 3 Anderweitige Begehren können auch noch in der zweiten Versammlung vorgebracht werden.
 
-1. 10. 22 - 118
+1. 7. 23 - 121
 
 35
 
@@ -1617,7 +1615,7 @@ Quartierplans ab.
 3 Liegt lediglich eine Teilgenehmigung des Quartierplans vor, erfolgt
 die Anmeldung für den genehmigten Teil.
 
-1. 10. 22 - 118
+1. 7. 23 - 121
 
 37
 
@@ -1708,7 +1706,7 @@ auf eigene Kosten anzupassen.27
 Werkträgers über, soweit das Eigentum nicht schon aufgrund der Zu- I. Erschliessungsanlagen
 teilung übertragen worden ist.
 
-1. 10. 22 - 118
+1. 7. 23 - 121
 
 39
 
@@ -1802,7 +1800,7 @@ wünschbar erscheinen lassen, durch den Gemeindevorstand57 von Amtes wegen durch
 § 182. Die Quartierplankommission oder das Bauamt unterbrei- II. Entwurf
 tet den Beteiligten einen Entwurf und strebt dabei eine gütliche Einigung an.
 
-1. 10. 22 - 118
+1. 7. 23 - 121
 
 41
 
@@ -1890,7 +1888,7 @@ oder Geschäftsräume, hat das Unternehmen alle zumutbaren Anstren- der Mieter
 gungen zur Beschaffung oder Vermittlung von geeigneten Ersatzräumen für die betroffenen Eigentümer, Mieter und Pächter im Zeitpunkt
 der Planfestsetzung vorzukehren; der Nachweis dafür ist spätestens
 vor Baubeginn zu erbringen.
-1. 10. 22 - 118
+1. 7. 23 - 121
 
 43
 
@@ -1964,7 +1962,7 @@ die Rechtsstellung des Heimschlagenden ein.
 4 Die Heimschlagsentschädigung richtet sich nach den Wertverhältnissen am Bewertungsstichtag unter Berücksichtigung geleisteter
 und geschuldeter Zahlungen des Heimschlagenden; können sich die
 Parteien nicht einigen, hat die Gemeinde das Verfahren nach dem
-Gesetz betreffend die Abtretung von Privatrechten8 einzuleiten.
+Gesetz betreffend die Abtretung von Privatrechten einzuleiten.
 
 III. Titel: Der Natur- und Heimatschutz
 § 203. 1 Schutzobjekte sind:
@@ -1985,7 +1983,7 @@ g.27 seltene oder vom Aussterben bedrohte Tiere und Pflanzen und
 die für ihre Erhaltung nötigen Lebensräume.
 2 Über die Schutzobjekte erstellen die für Schutzmassnahmen zuständigen Behörden Inventare. Die Inventare stehen bei den Gemeindeverwaltungen am Ort der gelegenen Sache, die überkommunalen überdies bei der zuständigen Direktion33, zur Einsichtnahme offen.26
 
-1. 10. 22 - 118
+1. 7. 23 - 121
 
 45
 
@@ -2089,7 +2087,7 @@ kann eine Schutzmassnahme nur bei wesentlich veränderten Verhältnissen angeord
 § 214. 1 Bewirkt die Schutzmassnahme eine materielle Enteig- II. Heimschlagsnung, steht dem Betroffenen neben einem allfälligen Entschädigungs- recht
 anspruch das Heimschlagsrecht zu.
 
-1. 10. 22 - 118
+1. 7. 23 - 121
 
 47
 
@@ -2166,7 +2164,7 @@ hiefür nötigenfalls Vorleistungen zu erbringen,
 b. an bestehende derartige Werke gegen angemessene Entschädigung
 anzuschliessen.
 
-1. 10. 22 - 118
+1. 7. 23 - 121
 
 49
 
@@ -2261,7 +2259,7 @@ je nach den Umständen einer Bewilligung oder Konzession.
 2 Die Inanspruchnahme ist zu entschädigen, soweit sie nicht nach
 planungsrechtlichen Festlegungen und Bestimmungen vorgeschrieben
 oder erlaubt ist.
-1. 10. 22 - 118
+1. 7. 23 - 121
 
 51
 
@@ -2347,7 +2345,7 @@ und der Benützer. Bei grösseren Überbauungen muss überdies die Erreichbarkei
 verlangen, wo dies technisch möglich und zumutbar ist.27
 2 Zufahrten sollen für jedermann verkehrssicher sein. Der Regierungsrat erlässt über die Anforderungen Normalien7.27
 
-1. 10. 22 - 118
+1. 7. 23 - 121
 
 53
 
@@ -2390,6 +2388,7 @@ im Hinblick auf eine einwandfreie Entsorgung zweckmässig zu trennen.28
 Wohn- und Arbeitshygiene sowie des Brandschutzes genügen. Im Hinblick auf einen möglichst geringen Energieverbrauch sind Bauten und
 Anlagen ausreichend zu isolieren sowie Ausstattungen und Ausrüstungen fachgerecht zu erstellen und zu betreiben.20
 4 . . .49
+
 54
 
 Planungs- und Baugesetz (PBG)
@@ -2432,7 +2431,7 @@ Der Regierungsrat bezeichnet die massgebenden Regelwerke.
 wenn deren Kosten 5% des Gebäudeversicherungswertes des vor dem
 Umbau bewerteten Gebäudes übersteigen.
 
-1. 10. 22 - 118
+1. 7. 23 - 121
 
 55
 
@@ -2519,7 +2518,7 @@ behördlicher Feststellung keine oder nur eine herabgesetzte Zahl eige- 1. Vorau
 und Höhe
 messene Abgabe zu leisten.
 2 Keine Abgabe ist zu entrichten, soweit das Fehlen von Abstellplätzen auf die behördliche Aufhebung privater Parkierungsmöglichkeiten zurückzuführen ist.
-1. 10. 22 - 118
+1. 7. 23 - 121
 
 57
 
@@ -2533,7 +2532,7 @@ privaten Plätze nach den Umständen offen oder gedeckt angelegt werden könnten
 die für das pflichtige Grundstück ohne angemessene Abstellmöglichkeiten entstehen, die Lage des pflichtigen Grundstücks zu einer bestehenden oder vorgesehenen öffentlichen Anlage und deren Art sowie
 die mutmasslichen Einnahmen des Gemeinwesens.
 4 Streitigkeiten über die Abgabepflicht werden im Verfahren nach
-dem Gesetz betreffend die Abtretung von Privatrechten8 entschieden.
+dem Gesetz betreffend die Abtretung von Privatrechten entschieden.
 
 2. Pflichten der
 Gemeinden
@@ -2604,7 +2603,7 @@ unbeachtlich.55
 bei der rechtlichen Beurteilung einer Baute oder Anlage auf dem
 Nachbargrundstück nicht berücksichtigt.
 
-1. 10. 22 - 118
+1. 7. 23 - 121
 
 59
 
@@ -2689,7 +2688,7 @@ Länge 2 m tief in den Abstandsbereich hineinragen.27
 4 Im Übrigen gelten für Bauten und Anlagen im Abstandsbereich
 die Vorschriften des Forstpolizeirechts.
 
-1. 10. 22 - 118
+1. 7. 23 - 121
 
 61
 
@@ -2785,7 +2784,7 @@ und dem kantonalrechtlichen Mindestgrenzabstand.
 Näherbaus selber einen grössern Grenzabstand werde einhalten müssen, oder wenn durch eine nachträgliche Grenzänderung ein vorher
 ausreichender Abstand ungenügend gemacht worden ist.
 
-1. 10. 22 - 118
+1. 7. 23 - 121
 
 63
 
@@ -2871,7 +2870,7 @@ sie zulässt.
 und Zweckbestimmung des Gebäudes bedingt sein.
 2 Hochhäuser sind architektonisch besonders sorgfältig zu gestalten.
 
-1. 10. 22 - 118
+1. 7. 23 - 121
 
 65
 
@@ -2957,7 +2956,7 @@ unterschreiten.
 4 Die Bau- und Zonenordnung kann die Freilegung von Untergeschossen näher regeln.26
 § 294.25
 
-1. 10. 22 - 118
+1. 7. 23 - 121
 
 67
 
@@ -3044,7 +3043,7 @@ Gänge, welche zu dauernd genutzten Räumen führen, ein solches von Erschliessu
 1,2 m; in Einfamilienhäusern und bei vergleichbaren Wohnungsarten
 sowie Treppen im Wohnungsinnern genügen 0,9 m.27
 
-1. 10. 22 - 118
+1. 7. 23 - 121
 
 69
 
@@ -3061,8 +3060,8 @@ Küchen
 
 § 306. Küchen dürfen ohne Abtrennung mit Wohnräumen verbunden sein, wenn sie den Erfordernissen eines wirksamen Brandschutzes
 entsprechen und mit einwandfreien Lüftungsanlagen ausgerüstet sind.
-
 E. Wiederaufbau zerstörter Gebäude
+
 Brandstattrecht
 
 § 307.27 1 Der Wiederaufbau von Gebäuden, welche durch Brand
@@ -3080,24 +3079,22 @@ seines Gebäudes gegenüber Bauvorhaben Dritter Rechtsmittel ergreifen, wie wenn
 A. Das Baugesuch
 Bewilligungspflicht
 
-§ 309. 1 Eine baurechtliche Bewilligung ist nötig für:
+§ 309.66 1 Eine baurechtliche Bewilligung ist nötig für:
 a. die Erstellung neuer oder die bauliche Veränderung bestehender
 Gebäude und gleichgestellter Bauwerke,
 b. Nutzungsänderungen bei Räumlichkeiten und Flächen, denen
 baurechtliche Bedeutung zukommt,
 c.27 den Abbruch von Gebäuden in Kernzonen,
 d.27 Anlagen, Ausstattungen und Ausrüstungen,
-
+e. die Unterteilung von Grundstücken nach Erteilung einer baurechtlichen Bewilligung oder nach erfolgter Überbauung, ausgenommen bei Zwangsabtretung,
 70
 
 Planungs- und Baugesetz (PBG)
 
 700.1
 
-e.
-
-die Unterteilung von Grundstücken nach Erteilung einer baurechtlichen Bewilligung oder nach erfolgter Überbauung, ausgenommen bei Zwangsabtretung,
 f.
+
 wesentliche Geländeänderungen, auch soweit sie der Gewinnung
 oder Ablagerung von Materialien dienen,
 g. Änderungen der Bewirtschaftung oder Gestaltung von Grundstücken in der Freihaltezone, ausgenommen Felderbewirtschaftung und Gartenbau,
@@ -3111,12 +3108,19 @@ Aussenantennen,
 m. Reklameanlagen,
 n.26 das Fällen von Bäumen aus den in der Bau- und Zonenordnung
 bezeichneten Baumbeständen.
-2 Die Festsetzung und Genehmigung von Projekten für Verkehrsanlagen und Gewässer, die Genehmigung von Meliorationsprojekten
-und die Erteilung von wasserrechtlichen Konzessionen schliessen die
-baurechtliche Bewilligung ein. Dies gilt auch für die mit dem Projekt
-verbundenen notwendigen Anpassungen an privatem Grundeigentum.
-Die zuständige Direktion kann Vorhaben, die einer meliorationsrechtlichen Genehmigung oder einer wasserrechtlichen Konzession bedürfen, der örtlichen Baubehörde zum baurechtlichen Entscheid überweisen.31
-3 Massnahmen geringfügiger Bedeutung sind durch Verordnung
+2 Folgende Anordnungen schliessen die baurechtliche Bewilligung
+und die mit dem Projekt verbundenen notwendigen Anpassungen an
+privatem Grundeigentum ein:
+a. die Festsetzung und Genehmigung von Projekten für Verkehrsanlagen und Gewässer,
+b. die Genehmigung von Meliorationsprojekten,
+c. die Erteilung von wasserrechtlichen Konzessionen,
+d. die Erteilung von Bewilligungen und Konzessionen nach dem Gesetz
+über die Nutzung des Untergrundes vom 25. Mai 20208.
+3 Die zuständige Direktion kann Vorhaben, für die eine meliorationsrechtliche Genehmigung, eine wasserrechtliche Konzession oder eine
+Bewilligung oder Konzession nach dem Gesetz über die Nutzung des
+Untergrundes nötig ist, der örtlichen Baubehörde zum baurechtlichen
+Entscheid überweisen.
+4 Massnahmen geringfügiger Bedeutung sind durch Verordnung
 von der Bewilligungspflicht zu befreien.
 § 310. 1 Baugesuche haben alle Unterlagen zu enthalten, welche Inhalt des
 für die Beurteilung des Vorhabens nötig sind; wird eine Ausnahme Baugesuchs
@@ -3127,8 +3131,7 @@ statische Berechnungen, oder genauere Aussteckungen verlangt werden.
 3 Wer nicht Grundeigentümer ist, hat seine Berechtigung zur Einreichung des Baugesuchs nachzuweisen.
 § 311. 1 Vor der öffentlichen Bekanntmachung sind darstellbare Aussteckung
 Vorhaben auszustecken, Grenzveränderungen ausgenommen.
-
-1. 10. 22 - 118
+1. 7. 23 - 121
 
 71
 
@@ -3219,7 +3222,7 @@ Baubeginn im Grundbuch anzumerken; wo ein Bedürfnis besteht,
 kann die Anmerkung auch bei Eigentumsbeschränkungen angeordnet
 werden, deren Umfang und Tragweite sich unmittelbar aus den Bauvorschriften ergibt.
 
-1. 10. 22 - 118
+1. 7. 23 - 121
 
 73
 
@@ -3309,7 +3312,7 @@ ordentlichen Stand gebracht werde,
 d.26 bei Arealüberbauungen die Bewilligung nach zwei Jahren dahinfalle.
 3 Die Kosten derartiger Massnahmen trägt der Grundeigentümer.
 
-1. 10. 22 - 118
+1. 7. 23 - 121
 
 75
 
@@ -3407,7 +3410,7 @@ c. Festsetzungen von überkommunalen Gestaltungsplänen ausserhalb der Bauzonen.
 Rügen zu, die mit den Interessen des Natur- und Heimatschutzes in
 unmittelbarem Zusammenhang stehen.
 
-1. 10. 22 - 118
+1. 7. 23 - 121
 
 77
 
@@ -3498,7 +3501,7 @@ Heimatschutzes
 sind, läuft die Frist ab Inkrafttreten der entsprechenden Bestimmungen dieses Gesetzes.
 3 Gleiches gilt für die Aufstellung der Inventare des Natur- und
 Heimatschutzes.
-1. 10. 22 - 118
+1. 7. 23 - 121
 
 79
 
@@ -3601,7 +3604,7 @@ und Anlagen
 eignen, wenn keine überwiegenden öffentlichen oder nachbarlichen I. Auf VerInteressen entgegenstehen. Für neue oder weiter gehende Abweichun- anlassung des
 gen von Vorschriften bleiben die erforderlichen Ausnahmebewilligun- Eigentümers
 gen vorbehalten.27
-1. 10. 22 - 118
+1. 7. 23 - 121
 
 81
 
@@ -3697,7 +3700,7 @@ G vom 1. September 1991 (OS 51, 817)
 Art. III26
 1 Dieses Gesetz untersteht der Volksabstimmung. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens. Er ist befugt, das Gesetz stufenweise in Kraft zu setzen.
 
-1. 10. 22 - 118
+1. 7. 23 - 121
 
 83
 
@@ -3762,7 +3765,7 @@ hängige Verfahren Anwendung.
 Die Gemeinden passen ihre Bau- und Zonenordnungen innerhalb
 von fünf Jahren nach der rechtskräftigen Überarbeitung des regionalen Richtplans an.
 
-1. 10. 22 - 118
+1. 7. 23 - 121
 
 85
 
@@ -3784,7 +3787,7 @@ Inkrafttreten: 1. April 1976 (OS 46, 41) und 1. Juli 1978 (OS 46, 833).
 5 LS 175.2.
 6 LS 211.1.
 7 LS 700.5.
-8 LS 781.
+8 LS 725.1.
 9 LS 910.1.
 10 SR 151.3.
 11 SR 151.31.
@@ -3861,7 +3864,7 @@ der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (O
 2009, 172). In Kraft seit 1. Januar 2012.
 46 Eingefügt durch G vom 26. März 2012 (OS 68, 123; ABl 2011, 2240). In Kraft
 seit 1. April 2013.
-1. 10. 22 - 118
+1. 7. 23 - 121
 
 87
 
@@ -3905,6 +3908,8 @@ seit 1. November 2021.
 64 Nummerierung gemäss G vom 1. Februar 2021 (OS 76, 437; ABl 2018-06-29).
 In Kraft seit 1. November 2021.
 65 Fassung gemäss Energiegesetz vom 19. April 2021 (OS 77, 363; ABl 2020-0515). In Kraft seit 1. September 2022.
+66 Fassung gemäss Gesetz über die Nutzung des Untergrundes vom 25. Mai 2020
+(OS 78, 228; ABl 2016-12-02). In Kraft seit 1. Juli 2023.
 
 88
 
@@ -3951,7 +3956,7 @@ ein Dachgeschoss über Flachdächern sowie ein anrechenbares Untergeschoss zugel
 
 Weitergeltung gemäss (OS 72, 52).
 
-1. 10. 22 - 118
+1. 7. 23 - 121
 
 89
 
@@ -4041,7 +4046,7 @@ und Industriegeleise hinausragen, müssen jedoch entschädigungslos
 beseitigt werden, sobald die Ausführung des Werks oder der Anlage,
 wofür die Baulinie festgesetzt worden ist, dies erfordert.
 
-1. 10. 22 - 118
+1. 7. 23 - 121
 
 91
 
@@ -4125,7 +4130,7 @@ Grundstückteile der Bauzone.
 schen Fassade und massgebender Grenzlinie, der Gebäudeabstand Gebäudeabstand
 diejenige zwischen zwei Gebäuden.
 
-1. 10. 22 - 118
+1. 7. 23 - 121
 
 93
 
@@ -4212,7 +4217,7 @@ zu rechnen.27
 deren um einen Neuntel vergrösserten Abstand; sie kann um das Mass
 einer allfälligen Gebäuderückversetzung erhöht werden.
 
-1. 10. 22 - 118
+1. 7. 23 - 121
 
 95
 
@@ -4279,6 +4284,6 @@ Planungs- und Baugesetz (PBG)
 unterschritten werden.
 3 In Dachräumen muss die Mindesthöhe wenigstens über der halben Bodenfläche vorhanden sein.
 
-1. 10. 22 - 118
+1. 7. 23 - 121
 
 97
