@@ -1,46 +1,46 @@
 ---
 jurisdiction: "TG"
 number: "832.12"
-title: "Verordnung des Regierungsrates zur eidgenössischen Verordnung über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung"
+title: "Verordnung über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung"
 lang: "de"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/214151/de"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/247658/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18329"
 format: "pdf"
 ---
 
 832.12
 
-Verordnung des Regierungsrates zur eidgenössischen
 Verordnung über die Einschränkung der Zulassung von
 Leistungserbringern zur Tätigkeit zulasten der
-obligatorischen Krankenpflegeversicherung
-vom 5. August 2013 (Stand 1. Juni 2014)
+obligatorischen Krankenpflegeversicherung (TG VEZL)
+vom 20. Juni 2023 (Stand 1. Juli 2023)
 
 § 1
-Geltungsbereich
-1 Der Einschränkung zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung unterliegen die in Art. 1 Abs. 1 der eidgenössischen Verordnung1) aufgeführten selbständig und unselbständig tätigen Leistungserbringer. *
-1bis Von der Zulassungsbeschränkung ausgenommen sind unselbständig tätige Leistungserbringer in den Fachbereichen Allgemeine Innere Medizin und Pädiatrie. *
-2 Generell ausgenommen sind Ärzte und Ärztinnen im stationären und ambulanten
-Bereich von Spitälern nach Art. 39 des Bundesgesetzes über die Krankenversicherung2). *
+Geltungsbereich1)
+1 Diese Verordnung bestimmt für den ambulanten Bereich, in welchen medizinischen Fachgebieten Höchstzahlen für ärztliche Leistungserbringer und Leistungserbringerinnen gemäss Art. 35 Abs. 2 lit. a, lit. h und lit. n des Bundesgesetzes über
+die Krankenversicherung (KVG)2) gelten.
+2 Leistungserbringer und Leistungserbringerinnen werden zur Tätigkeit zulasten der
+obligatorischen Krankenpflegeversicherung zugelassen, sofern im entsprechenden
+Fachgebiet die Höchstzahl nach Anhang nicht erreicht wird.
+3 Von der Beschränkung ausgenommen sind Ärzte und Ärztinnen, die sich in Weiterbildung in einem Fachgebiet gemäss Anhang befinden.
 § 2
-Ausnahmen
-1 Das Departement für Finanzen und Soziales kann von den in den Anhängen 1 und
-2 der eidgenössischen Verordnung pro Fachbereich festgelegten Höchstzahlen abweichen, wenn unter Berücksichtigung der lokalen oder regionalen Versorgungslage
-sowie nach Massgabe von Art. 5 der eidgenössischen Verordnung ein ausgewiesener
-Bedarf nach zusätzlichen Leistungserbringern eines Fachbereichs besteht.
+Warteliste
+1 Das Amt für Gesundheit führt eine Warteliste je Fachgebiet gemäss Anhang, in der
+die Zulassungsgesuche, die die Höchstzahl übersteigen, nach der Reihenfolge ihres
+Eingangsdatums erfasst werden.
+2 Wird die Höchstzahl unterschritten, erfolgt die Zulassungserteilung nach der Reihenfolge auf der Warteliste.
+3 Die Tätigkeit ist ab Zulassungserteilung in der Regel innerhalb von drei Monaten
+aufzunehmen. Wird die Zulassung nicht benützt, verfällt sie.
 § 3
-Kantonswechsel
-1 Die Zulassungsbeschränkung gilt auch für Ärzte und Ärztinnen, die in einem
-andern Kanton zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung zugelassen sind.
-§ 4
-Inkraftsetzung
-1 Diese Verordnung tritt auf den 1. September 2013 in Kraft.
+Bestandesschutz und Übertragung
+1 Zugelassene Leistungserbringer und Leistungserbringerinnen können zum Zeitpunkt des Inkrafttretens dieser Verordnung bestehende Stellen neu besetzen, sofern
+das Total ihrer Stellenprozente im beschränkten Fachgebiet nicht überschritten wird.
 
 1)
-2)
 
-SR 832.103
+Diese Verordnung ist gemäss RRB Nr. 346 vom 20. Juni 2023 S. 3 befristet bis zum 30. Juni 2025.
+2)
 SR 832.10
 
 * Änderungstabelle am Schluss des Erlasses
@@ -49,37 +49,52 @@ SR 832.10
 
 832.12
 
-RRV Einschränkung zur Tätigkeit oblig. Krankenpflegeversicherung
+TG VEZL
+
+Bestehende Zulassungen können zum Zwecke eines Stellenwechsels eines zugelassenen Leistungserbringers oder einer zugelassenen Leistungserbringerin oder einer
+Praxisübergabe auf einen anderen Leistungserbringer oder eine Leistungserbringerin
+gemäss Art. 35 Abs. 2 lit. a, lit. h und lit. n KVG übertragen werden.
+3 Nicht beanspruchte Stellenprozente gemäss Abs. 1 und Abs. 2 verfallen in der Regel innerhalb von sechs Monaten.
+4 Der Nachweis darüber, dass im Falle einer Neubesetzung oder einer Übertragung
+keine zusätzlichen Stellenprozente geschaffen werden oder die bestehenden Stellenprozente innerhalb von sechs Monaten genutzt werden, obliegt den Leistungserbringern und Leistungserbringerinnen.
+2
+
+§ 4
+Meldepflicht
+1 Leistungserbringer und Leistungserbringerinnen mit Zulassung in einem Fachgebiet gemäss Anhang melden dem Amt für Gesundheit unverzüglich den Verzicht auf
+eine Zulassung oder anhaltende Reduktionen von Stellenprozenten.
+
+2
+
+832.12
+
+TG VEZL
 
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
-§ 1 Abs. 1
-§ 1 Abs. 1bis
-§ 1 Abs. 2
-
-2
 
 Beschluss
-05.08.2013
-27.05.2014
-27.05.2014
-27.05.2014
+20.06.2023
 
 Inkrafttreten
-01.09.2013
-01.06.2014
-01.06.2014
-01.06.2014
+01.07.2023
 
 Änderung
 Erstfassung
-geändert
-eingefügt
-geändert
 
 Amtsblatt
-32/2013
-22/2014
-22/2014
-22/2014
+25/2023
+
+3
+
+TG VEZL
+
+832.12
+
+Anhang: Medizinische Fachgebiete mit Höchstzahlen
+In folgenden medizinischen Fachgebieten entspricht das ausgewiesene Angebot
+einer bedarfsgerechten und wirtschaftlichen Versorgung:
+Plastische, rekonstruktive und ästhetische Chirurgie mit 115 Stellenprozent
+
+1
