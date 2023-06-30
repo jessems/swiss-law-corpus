@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857"
 title: "Loi fédérale du 22 mars 1974 sur le droit pénal administratif (DPA)"
 short: "DPA"
 lang: "fr"
-version: "2020-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857/20200101/fr/xml/fedlex-data-admin-ch-eli-cc-1974-1857_1857_1857-20200101-fr-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/1857_1857_1857/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-1974-1857_1857_1857-20230701-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Loi fédérale<br>sur le droit pénal administratif
 
 (DPA)
 
-du 22 mars 1974 (Etat le 1<sup>er</sup> janvier 2020)
+du 22 mars 1974 (État le 1<sup>er</sup> juillet 2023)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu les art. 64<sup>bis</sup>, 106 et 114 de la constitution[^1],[^2]<br>vu le message du Conseil fédéral du 21 avril 1971[^3],
+vu l’art. 123, al. 1, de la Constitution[^1],[^2]<br>vu le message du Conseil fédéral du 21 avril 1971[^3],
 
 arrête:
 
@@ -112,11 +112,16 @@ Les dispositions de l’art. 68 du code pénal suisse[^6] sur le concours d’in
 
 ###### Art. 11
 
-<sup>1</sup> En matière de contraventions, l’action pénale se prescrit par deux ans.
+<sup>1</sup> En matière de contraventions, l’action pénale se prescrit par quatre ans.[^8]
 
-<sup>2</sup> Si cependant la contravention consiste en une soustraction ou une mise en péril de contributions ou en l’obtention illicite d’un remboursement, d’une réduction ou d’une remise de contributions, le délai de prescription est de cinq ans; si la prescription est interrompue, elle sera en tout cas acquise lorsque le délai sera dépassé de moitié.
+<sup>2</sup> Si cependant la contravention consiste en une soustraction ou une mise en péril de contributions ou en l’obtention illicite d’un remboursement, d’une réduction ou d’une remise de contributions, le délai de prescription est de sept ans.[^9]
 
-<sup>3</sup> En matière de délits et de contraventions, la prescription est suspendue pendant la durée d’une procédure de réclamation, de recours ou d’une procédure judiciaire concernant l’assujettissement à la prestation ou à la restitution ou sur une autre question préjudicielle à trancher selon la loi administrative spéciale ou tant que l’auteur subit à l’étranger une peine privative de liberté.
+<sup>3</sup>
+
+En matière de crimes, de délits et de contraventions, la prescription est suspendue:
+
+- a. pendant la durée d’une procédure de réclamation, de recours ou d’une procédure judiciaire concernant l’assujettissement à la prestation ou à la restitution ou sur une autre question préjudicielle à trancher selon la loi administrative spéciale, ou
+- b. tant que l’auteur subit à l’étranger une peine privative de liberté.[^10]
 
 <sup>4</sup> Les peines se prescrivent par cinq ans pour les contraventions.
 
@@ -155,27 +160,29 @@ n’encourra aucune peine.
 
 ## Chapitre deuxième: Dispositions spéciales
 
-### A. Infractions[^8]
+### A. Infractions
 
 #### I. Escroquerie en matière de prestations et de contributions
 
-###### Art. 14
+###### Art. 14[^11]
 
-<sup>1</sup> Celui qui aura astucieusement induit en erreur l’administration, une autre autorité ou un tiers par des affirmations fallacieuses ou par la dissimulation de faits vrais ou les aura astucieusement confortés dans leur erreur, et aura de la sorte, pour lui-même ou pour un tiers, obtenu sans droit une concession, une autorisation, un contingent, un subside, le remboursement de contributions ou une autre prestation des pouvoirs publics ou aura évité le retrait d’une concession, d’une autorisation ou d’un contingent, sera puni de l’emprisonnement ou de l’amende.[^9]
+<sup>1</sup> Quiconque induit astucieusement en erreur l’administration, une autre autorité ou un tiers par des affirmations fallacieuses ou par la dissimulation de faits vrais ou les conforte astucieusement dans leur erreur, et obtient sans droit de la sorte, pour lui-même ou pour un tiers, une concession, une autorisation, un contingent, un subside, le remboursement de contributions ou une autre prestation des pouvoirs publics ou évite le retrait d’une concession, d’une autorisation ou d’un contingent, est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-<sup>2</sup> Lorsque l’attitude astucieuse de l’auteur aura eu pour effet de soustraire aux pouvoirs publics un montant important représentant une contribution, un subside ou une autre prestation, ou de porter atteinte d’une autre manière à leurs intérêts pécuniaires, la peine sera l’emprisonnement pour un an au plus ou l’amende jusqu’à concurrence de 30 000 francs.
+<sup>2</sup> Lorsque l’attitude astucieuse de l’auteur a pour effet de soustraire aux pouvoirs publics un montant important représentant une contribution, un subside ou une autre prestation, ou de porter atteinte d’une autre manière à leurs intérêts pécuniaires, l’auteur est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-<sup>3</sup> Si une loi administrative spéciale prévoit pour les infractions analogues, mais dépourvues de caractère astucieux, un maximum de l’amende plus élevé, celui-ci est également applicable dans les cas prévus aux al. 1 et 2.
+<sup>3</sup> Quiconque, par métier ou avec le concours de tiers, se procure ou procure à un tiers un avantage illicite particulièrement important ou porte atteinte de façon particulièrement importante aux intérêts pécuniaires ou à d’autres droits des pouvoirs publics en commettant une infraction au sens des al. 1 ou 2 dans les domaines des contributions ou des douanes, est puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire.
 
-<sup>4</sup> Celui qui, par métier ou avec le concours de tiers, se sera procuré ou aura procuré à un tiers un avantage illicite particulièrement important ou aura porté atteinte de façon particulièrement importante aux intérêts pécuniaires ou à d’autres droits des pouvoirs publics en commettant une infraction au sens des al. 1 ou 2 dans les domaines des contributions ou des douanes, sera puni d’une peine privative de liberté de cinq ans au plus ou d’une peine pécuniaire. En cas de peine privative de liberté, une peine pécuniaire est également prononcée.[^10]
+<sup>4</sup> Si une loi administrative spéciale prévoit une amende pour une infraction correspondant aux al. 1, 2, ou 3, mais dépourvue de caractère astucieux, une amende est infligée en sus dans les cas visés aux al. 1 à 3. Elle est fixée conformément à la loi administrative correspondante.
 
 #### II. Faux dans les titres; obtention frauduleuse d’une constatation fausse
 
 ###### Art. 15
 
-<sup>1.</sup> Celui qui, dans le dessein de se procurer ou de procurer à un tiers un avantage illicite selon la législation administrative fédérale ou de porter atteinte aux intérêts pécuniaires ou à d’autres droits des pouvoirs publics, aura créé un titre faux, falsifié un titre, abusé de la signature ou de la marque à la main réelles d’autrui pour fabriquer un titre supposé, ou aura, pour tromper autrui, fait usage d’un tel titre, celui qui, en induisant en erreur l’administration ou une autre autorité, ou un officier public, l’aura amené à constater faussement dans un titre authentique un fait important pour l’exécution de la législation administrative fédérale ou qui aura fait usage d’un titre ainsi obtenu pour tromper l’administration ou une autre autorité,
+<sup>1.</sup> Quiconque, dans le dessein de se procurer ou de procurer à un tiers un avantage illicite selon la législation administrative fédérale ou de porter atteinte aux intérêts pécuniaires ou à d’autres droits des pouvoirs publics, crée un titre faux, falsifie un titre, abuse de la signature ou de la marque à la main réelles d’autrui pour fabriquer un titre supposé, ou, pour tromper autrui, fait usage d’un tel titre,
 
-sera puni de l’emprisonnement ou d’une amende de 30000 francs au plus.
+quiconque, en induisant en erreur l’administration ou une autre autorité, ou un officier public, l’amène à constater faussement dans un titre authentique un fait important pour l’exécution de la législation administrative fédérale ou fait usage d’un titre ainsi obtenu pour tromper l’administration ou une autre autorité,
+
+est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.[^12]
 
 <sup>2.</sup> Le ch. 1 est aussi applicable aux titres étrangers.
 
@@ -183,25 +190,27 @@ sera puni de l’emprisonnement ou d’une amende de 30000 francs au plus.
 
 ###### Art. 16
 
-<sup>1</sup> Celui qui, dans le dessein de se procurer ou de procurer à un tiers un avantage illicite selon la législation administrative fédérale ou de porter atteinte aux intérêts pécuniaires ou à d’autres droits des pouvoirs publics, aura endommagé, détruit ou fait disparaître des titres qu’il avait l’obligation de conserver d’après cette législation, sera puni de l’emprisonnement ou d’une amende de 30 000 francs au plus.
+<sup>1</sup> Quiconque, dans le dessein de se procurer ou de procurer à un tiers un avantage illicite selon la législation administrative fédérale ou de porter atteinte aux intérêts pécuniaires ou à d’autres droits des pouvoirs publics, endommage, détruit ou fait disparaître des titres qu’il a l’obligation de conserver d’après cette législation, est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.[^13]
 
-<sup>2</sup> Lorsque, de sa propre initiative et avant que l’administration n’ait clos son enquête, l’auteur produira les titres qu’il avait fait disparaître, il pourra être exempté de toute peine.
+<sup>2</sup> Lorsque, de sa propre initiative et avant que l’administration n’ait clos son enquête, l’auteur produit les titres qu’il a fait disparaître, il peut être exempté de toute peine.[^14]
 
 <sup>3</sup> Les al. 1 et 2 sont aussi applicables aux titres étrangers.
 
 #### IV. Entrave à l’action pénale
 
-###### Art. 17
+###### Art. 17[^15]
 
-<sup>1.</sup> Celui qui, dans une procédure pénale administrative, aura soustrait une personne à la poursuite pénale ou à l’exécution d’une peine qui incombe à l’administration intéressée,
+<sup>1.</sup> Quiconque, dans une procédure pénale administrative, soustrait une personne à la poursuite pénale ou à l’exécution d’une peine qui incombe à l’administration intéressée,
 
-celui qui aura contribué à assurer à l’auteur ou à un participant les avantages d’une infraction à la législation administrative fédérale,
+quiconque contribue à assurer à l’auteur ou à un participant les avantages d’une infraction à la législation administrative fédérale,
 
-sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire. La peine maximale applicable à l’auteur ne doit pas être dépassée.[^11]
+est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-<sup>2.</sup> Celui qui aura illicitement contribué à empêcher l’exécution d’une mesure de droit pénal administratif sera puni de l’emprisonnement pour un an au plus ou de l’amende jusqu’à concurrence de 30 000 francs.
+<sup>2.</sup> Si l’infraction préalable est une contravention, l’auteur est puni d’une amende.
 
-<sup>3.</sup> Celui qui aura entravé l’action pénale pourra être exempté de toute peine si ses relations avec la personne qu’il a favorisée sont assez étroites pour que sa conduite soit excusable.
+<sup>3.</sup> Quiconque contribue illicitement à empêcher l’exécution d’une mesure de droit pénal administratif est puni d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire.
+
+<sup>4.</sup> L’auteur n’est pas punissable s’il favorise l’un de ses proches ou une autre personne avec laquelle il entretient des relations assez étroites pour rendre sa conduite excusable.
 
 ### B. Organisations chargées de tâches de droit public
 
@@ -235,7 +244,7 @@ Dans la mesure où des organisations chargées de tâches de droit public et leu
 
 <sup>2</sup> La police des cantons et des communes assiste l’administration dans ses enquêtes; en particulier, le fonctionnaire enquêteur peut demander à la police de lui prêter main forte s’il rencontre de la résistance lors d’un acte entrant dans les limites de ses fonctions.
 
-<sup>3</sup> Lorsque, dans une affaire pénale, la compétence de l’administration concernée, de même que la juridiction fédérale ou cantonale sont établies, le département dont relève l’administration concernée peut ordonner la jonction des procédures par devant l’autorité de poursuite pénale déjà saisie de l’affaire pour autant qu’il existe un rapport étroit et que l’autorité de poursuite pénale ait donné son accord préalable.[^12]
+<sup>3</sup> Lorsque, dans une affaire pénale, la compétence de l’administration concernée, de même que la juridiction fédérale ou cantonale sont établies, le département dont relève l’administration concernée peut ordonner la jonction des procédures par devant l’autorité de poursuite pénale déjà saisie de l’affaire pour autant qu’il existe un rapport étroit et que l’autorité de poursuite pénale ait donné son accord préalable.[^16]
 
 #### III. Jugement
 
@@ -243,11 +252,11 @@ Dans la mesure où des organisations chargées de tâches de droit public et leu
 
 ###### Art. 21
 
-<sup>1</sup> L’administration est compétente pour juger les infractions, toutefois, lorsque le département auquel elle est subordonnée estime qu’une peine ou une mesure privative de liberté ou une expulsion au sens de l’art. 66*a*ou 66*a*<sup>bis</sup> du code pénal[^13] doit être envisagée, le tribunal est compétent.[^14]
+<sup>1</sup> L’administration est compétente pour juger les infractions, toutefois, lorsque le département auquel elle est subordonnée estime qu’une peine ou une mesure privative de liberté ou une expulsion au sens de l’art. 66*a*ou 66*a*<sup>bis</sup> du code pénal[^17] doit être envisagée, le tribunal est compétent.[^18]
 
 <sup>2</sup> La personne touchée par un prononcé pénal de l’administration peut demander à être jugée par le tribunal.
 
-<sup>3</sup> Dans tous les cas, le Conseil fédéral peut déférer l’affaire à la cour des affaires pénales[^15].
+<sup>3</sup> Dans tous les cas, le Conseil fédéral peut déférer l’affaire à la cour des affaires pénales[^19].
 
 <sup>4</sup> L’autorité compétente pour prononcer la peine principale statue aussi sur les peines accessoires, mesures et frais.
 
@@ -255,27 +264,27 @@ Dans la mesure où des organisations chargées de tâches de droit public et leu
 
 ###### Art. 22
 
-<sup>1</sup> Le tribunal compétent est celui qui est désigné aux art. 31 à 37 du code de procédure pénale du 5 octobre 2007[^16] ou celui du domicile du prévenu.[^17] Le choix entre ces juridictions appartient à l’administration.
+<sup>1</sup> Le tribunal compétent est celui qui est désigné aux art. 31 à 37 du code de procédure pénale du 5 octobre 2007[^20] ou celui du domicile du prévenu.[^21] Le choix entre ces juridictions appartient à l’administration.
 
-<sup>2</sup> L’art. 40, al. 2 du CPP[^18] est applicable par analogie.[^19] Le Tribunal pénal fédéral[^20] rend sa décision sans être lié par le choix de l’administration.
+<sup>2</sup> L’art. 40, al. 2 du CPP[^22] est applicable par analogie.[^23] Le Tribunal pénal fédéral[^24] rend sa décision sans être lié par le choix de l’administration.
 
 #### IV. Procédure applicable aux adolescents
 
 ###### Art. 23
 
-<sup>1</sup> Lorsque l’acte punissable est commis par un mineur à compter de son 15<sup>e</sup> et avant son 18<sup>e</sup> anniversaire, l’enquête et le jugement sont régis par les dispositions de la présente loi. Toutefois, l’administration se dessaisira de la procédure en faveur de l’autorité cantonale compétente à l’égard des mineurs, le cas échéant en la disjoignant de celle ouverte contre d’autres inculpés, s’il paraît indiqué de procéder à des investigations spéciales en vue du jugement ou s’il convient de prendre des mesures prévues pour les mineurs, ou si l’autorité cantonale compétente le requiert, ou encore si le mineur touché par le prononcé pénal de l’administration demande à être jugé par le tribunal; les art. 73 à 83 sont applicables.[^21]
+<sup>1</sup> Lorsque l’acte punissable est commis par un mineur à compter de son 15<sup>e</sup> et avant son 18<sup>e</sup> anniversaire, l’enquête et le jugement sont régis par les dispositions de la présente loi. Toutefois, l’administration se dessaisira de la procédure en faveur de l’autorité cantonale compétente à l’égard des mineurs, le cas échéant en la disjoignant de celle ouverte contre d’autres inculpés, s’il paraît indiqué de procéder à des investigations spéciales en vue du jugement ou s’il convient de prendre des mesures prévues pour les mineurs, ou si l’autorité cantonale compétente le requiert, ou encore si le mineur touché par le prononcé pénal de l’administration demande à être jugé par le tribunal; les art. 73 à 83 sont applicables.[^25]
 
-<sup>2</sup> En dérogation à l’art. 22, le for se détermine d’après l’art. 10 de la procédure pénale applicable aux mineurs du 20 mars 2009[^22].[^23]
+<sup>2</sup> En dérogation à l’art. 22, le for se détermine d’après l’art. 10 de la procédure pénale applicable aux mineurs du 20 mars 2009[^26].[^27]
 
-<sup>3</sup> Outre le détenteur de l’autorité parentale, le tuteur ou le curateur, le mineur capable de discernement peut, de son propre chef, user des voies de droit.[^24]
+<sup>3</sup> Outre le détenteur de l’autorité parentale, le tuteur ou le curateur, le mineur capable de discernement peut, de son propre chef, user des voies de droit.[^28]
 
 #### V. Ministère public de la Confédération
 
-###### Art. 24[^25]
+###### Art. 24[^29]
 
-Le Ministère public de la Confédération peut intervenir dans toute procédure judiciaire.
+Le Ministère public de la Confédération peut intervenir dans toute procédure judiciaire.<br>
 
-#### VI. Cour des plaintes<sup>[^26]</sup>
+#### VI. Cour des plaintes<sup>[^30]</sup>
 
 ###### Art. 25
 
@@ -285,7 +294,7 @@ Le Ministère public de la Confédération peut intervenir dans toute procédure
 
 <sup>3</sup> Lorsque la sauvegarde d’intérêts publics ou privés importants l’exige, la cour des plaintes prend connaissance des preuves hors la présence du plaignant ou du requérant.
 
-<sup>4</sup> Les frais de la procédure de recours devant la Cour des plaintes se déterminent d’après l’art. 73 de la loi du 19 mars 2010 sur l’organisation des autorités pénales[^27].[^28]
+<sup>4</sup> Les frais de la procédure de recours devant la Cour des plaintes se déterminent d’après l’art. 73 de la loi du 19 mars 2010 sur l’organisation des autorités pénales[^31].[^32]
 
 ### B. Plainte au sujet des actes d’enquête
 
@@ -341,8 +350,8 @@ La plainte est déposée:
 Les fonctionnaires qui sont appelés à procéder à une enquête, à prendre une décision ou à la préparer, ainsi que les experts, traducteurs et interprètes, sont tenus de se récuser:
 
 - a. s’ils ont un intérêt personnel à l’affaire;
-- b.[^29] s’ils sont le conjoint ou le partenaire enregistré de l’inculpé ou mènent de fait une vie de couple avec lui;
-- b<sup>bis</sup>.[^30] s’ils sont parents ou alliés de l’inculpé en ligne directe ou en ligne collatérale jusqu’au troisième degré;
+- b.[^33] s’ils sont le conjoint ou le partenaire enregistré de l’inculpé ou mènent de fait une vie de couple avec lui;
+- b<sup>bis</sup>.[^34] s’ils sont parents ou alliés de l’inculpé en ligne directe ou en ligne collatérale jusqu’au troisième degré;
 - c. s’il existe des circonstances de nature à leur donner l’apparence de prévention dans l’affaire.
 
 <sup>2</sup> Lorsque la récusation est contestée, la décision est prise, sous réserve de la plainte à la cour des plaintes du Tribunal pénal fédéral (art. 27, al. 3), par le supérieur du fonctionnaire en cause ou de celui qui a fait appel à l’expert, traducteur ou interprète.
@@ -355,9 +364,9 @@ Les fonctionnaires qui sont appelés à procéder à une enquête, à prendre un
 
 <sup>1</sup> Les autorités administratives de la Confédération, des cantons et des communes assistent dans l’accomplissement de leur tâche les autorités chargées de poursuivre et de juger les affaires pénales administratives; elles doivent en particulier leur donner les renseignements dont elles ont besoin et leur permettre de consulter les pièces officielles qui peuvent avoir de l’importance pour la poursuite pénale.
 
-<sup>2</sup> L’entraide judiciaire ne peut être refusée que si des intérêts publics importants s’y opposent, en particulier la sûreté intérieure ou extérieure de la Confédération ou des cantons, ou si cette entraide doit entraver considérablement l’autorité requise dans l’accomplissement de sa tâche. Le secret professionnel au sens des art. 171 à 173 CPP[^31] doit être respecté. [^32]
+<sup>2</sup> L’entraide judiciaire ne peut être refusée que si des intérêts publics importants s’y opposent, en particulier la sûreté intérieure ou extérieure de la Confédération ou des cantons, ou si cette entraide doit entraver considérablement l’autorité requise dans l’accomplissement de sa tâche. Le secret professionnel au sens des art. 171 à 173 CPP[^35] doit être respecté. [^36]
 
-<sup>3</sup> Au surplus, les art. 43 à 48 CPP sont applicables en matière d’entraide judiciaire. [^33]
+<sup>3</sup> Au surplus, les art. 43 à 48 CPP sont applicables en matière d’entraide judiciaire. [^37]
 
 <sup>4</sup> Les organisations chargées de tâches de droit public sont, dans les limites de ces tâches, tenues de prêter assistance de la même manière que les autorités.
 
@@ -367,13 +376,13 @@ Les fonctionnaires qui sont appelés à procéder à une enquête, à prendre un
 
 ###### Art. 31
 
-<sup>1</sup> Les art. 20 à 24 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^34] sont applicables par analogie à la supputation des délais, à leur prolongation et à leur restitution.
+<sup>1</sup> Les art. 20 à 24 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^38] sont applicables par analogie à la supputation des délais, à leur prolongation et à leur restitution.
 
-<sup>2</sup> Dans la procédure judiciaire, les délais se déterminent conformément au CPP[^35].[^36]
+<sup>2</sup> Dans la procédure judiciaire, les délais se déterminent conformément au CPP[^39].[^40]
 
 #### IV. Forme des communications et des notifications
 
-###### Art. 31a[^37]
+###### Art. 31a[^41]
 
 <sup>1</sup> Les communications sont effectuées par écrit, sauf disposition contraire de la loi.
 
@@ -430,7 +439,7 @@ Lorsque l’inculpé n’est pas assisté d’une autre manière, l’administra
 
 ##### I. Élection de domicile
 
-###### Art. 34[^38]
+###### Art. 34[^42]
 
 <sup>1</sup> Les communications sont notifiées au domicile, au lieu de résidence habituel ou au siège des destinataires.
 
@@ -442,7 +451,7 @@ Lorsque l’inculpé n’est pas assisté d’une autre manière, l’administra
 
 ##### II. Notification par publication
 
-###### Art. 34a[^39]
+###### Art. 34a[^43]
 
 <sup>1</sup>
 
@@ -470,7 +479,7 @@ La notification a lieu par publication dans la Feuille fédérale:
 
 ###### Art. 36
 
-Les art. 26 à 28 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^40] sont applicables par analogie.
+Les art. 26 à 28 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^44] sont applicables par analogie.
 
 ### Sous-chapitre II: Enquête
 
@@ -526,7 +535,7 @@ Le fonctionnaire enquêteur peut requérir des informations orales ou écrites o
 
 <sup>1</sup> S’il n’est pas possible d’élucider suffisamment les faits d’une autre manière, des témoins peuvent être entendus.
 
-<sup>2</sup> Les art. 163 à 166 et 168 à 176 CPP[^41] et l’art. 48 de la loi fédérale du 4 décembre 1947 de procédure civile fédérale[^42] s’appliquent par analogie à l’audition et à l’indemnisation des témoins; si un témoin refuse, sans motif légitime, de faire une déposition qui lui a été demandée par référence à l’art. 292 du code pénal[^43] et sous la menace des peines qui y sont prévues, il sera déféré au juge pénal pour insoumission à cette décision. [^44]
+<sup>2</sup> Les art. 163 à 166 et 168 à 176 CPP[^45] et l’art. 48 de la loi fédérale du 4 décembre 1947 de procédure civile fédérale[^46] s’appliquent par analogie à l’audition et à l’indemnisation des témoins; si un témoin refuse, sans motif légitime, de faire une déposition qui lui a été demandée par référence à l’art. 292 du code pénal[^47] et sous la menace des peines qui y sont prévues, il sera déféré au juge pénal pour insoumission à cette décision. [^48]
 
 <sup>3</sup> L’inculpé et son défenseur ont le droit d’assister à l’audition des témoins et de poser des questions complémentaires par l’intermédiaire du fonctionnaire enquêteur.
 
@@ -546,7 +555,7 @@ Le fonctionnaire enquêteur peut requérir des informations orales ou écrites o
 
 <sup>1</sup> Des experts peuvent être appelés si la constatation ou l’appréciation de faits exigent des connaissances spéciales.
 
-<sup>2</sup> L’occasion doit être offerte à l’inculpé de s’exprimer sur le choix des experts et sur les questions à leur poser.[^45] Au surplus, les art. 183 à 185, 187, 189 et 191 CPP[^46] et l’art. 61 de la loi fédérale du 4 décembre 1947 de procédure civile fédérale[^47] s’appliquent par analogie à la désignation des experts, ainsi qu’à leurs droits et devoirs.[^48]
+<sup>2</sup> L’occasion doit être offerte à l’inculpé de s’exprimer sur le choix des experts et sur les questions à leur poser.[^49] Au surplus, les art. 183 à 185, 187, 189 et 191 CPP[^50] et l’art. 61 de la loi fédérale du 4 décembre 1947 de procédure civile fédérale[^51] s’appliquent par analogie à la désignation des experts, ainsi qu’à leurs droits et devoirs.[^52]
 
 #### E. Inspection locale
 
@@ -582,7 +591,7 @@ Le fonctionnaire enquêteur met sous séquestre:
 
 <sup>2</sup> Les autres objets et valeurs qui ont servi à commettre l’infraction ou qui en sont le produit peuvent être séquestrés, lorsque cela paraît nécessaire pour empêcher de nouvelles infractions ou pour garantir un droit de gage légal.
 
-<sup>3</sup> Il est interdit de séquestrer les objets et les documents concernant des contacts entre une personne et son avocat si celui-ci est autorisé à pratiquer la représentation en justice en vertu de la loi du 23 juin 2000 sur les avocats[^49] et n’a pas le statut de prévenu dans la même affaire.[^50]
+<sup>3</sup> Il est interdit de séquestrer les objets et les documents concernant des contacts entre une personne et son avocat si celui-ci est autorisé à pratiquer la représentation en justice en vertu de la loi du 23 juin 2000 sur les avocats[^53] et n’a pas le statut de prévenu dans la même affaire.[^54]
 
 ##### 2. Procédure
 
@@ -604,7 +613,7 @@ Le fonctionnaire enquêteur met sous séquestre:
 
 <sup>2</sup> L’inculpé peut être fouillé au besoin. La fouille doit être opérée par une personne du même sexe ou par un médecin.
 
-<sup>3</sup> La perquisition a lieu en vertu d’un mandat écrit du directeur ou chef de l’administration.[^51]
+<sup>3</sup> La perquisition a lieu en vertu d’un mandat écrit du directeur ou chef de l’administration.[^55]
 
 <sup>4</sup> S’il y a péril en la demeure et qu’un mandat de perquisition ne puisse être obtenu à temps, le fonctionnaire enquêteur peut lui-même ordonner une perquisition ou y procéder. Cette mesure doit être motivée dans le dossier.
 
@@ -718,7 +727,7 @@ Si les exigences de l’enquête le permettent, le détenu a le droit d’averti
 
 <sup>2</sup> Le détenu peut communiquer oralement ou par écrit avec son défenseur s’il y est autorisé par le fonctionnaire enquêteur; celui-ci ne peut limiter ou faire cesser ces communications que si l’intérêt de l’enquête l’exige. La limitation ou la suppression de ces communications pour plus de trois jours exige l’approbation de l’autorité qui a décerné le mandat d’arrêt; cette approbation ne peut être accordée chaque fois que pour dix jours au plus.
 
-<sup>3</sup> Au surplus, l’exécution de la détention est régie par les art. 234 à 236 CPP[^52].[^53]
+<sup>3</sup> Au surplus, l’exécution de la détention est régie par les art. 234 à 236 CPP[^56].[^57]
 
 ##### 6. Mise en liberté
 
@@ -736,7 +745,7 @@ Si les exigences de l’enquête le permettent, le détenu a le droit d’averti
 
 <sup>1</sup> L’inculpé qui devrait être arrêté ou qui a été arrêté en vertu de l’art. 52, al. 1, let. *a*, peut, à sa demande, être mis en liberté sous caution.
 
-<sup>2</sup> Les art. 238 à 240 CPP[^54] sont applicables par analogie à la mise en liberté sous caution.[^55] Toutefois, les sûretés doivent être fournies au Département fédéral des finances[^56]; les sûretés sont également échues si l’inculpé se soustrait au paiement de l’amende prononcée, un éventuel reliquat étant alors dévolu à la Confédération.
+<sup>2</sup> Les art. 238 à 240 CPP[^58] sont applicables par analogie à la mise en liberté sous caution.[^59] Toutefois, les sûretés doivent être fournies au Département fédéral des finances[^60]; les sûretés sont également échues si l’inculpé se soustrait au paiement de l’amende prononcée, un éventuel reliquat étant alors dévolu à la Confédération.
 
 #### G. Procès-verbal final
 
@@ -750,7 +759,7 @@ Si les exigences de l’enquête le permettent, le détenu a le droit d’averti
 
 <sup>4</sup> Aucun recours n’est recevable contre la notification du procès-verbal final et son contenu. Le rejet d’une requête en complément d’enquête ne peut être attaqué que conjointement à l’opposition au mandat de répression.
 
-<sup>5</sup> ...[^57]
+<sup>5</sup> …[^61]
 
 ### Sous-chapitre III: Décisions de l’administration
 
@@ -794,13 +803,13 @@ Le mandat de répression est décerné par écrit; il indique:
 
 <sup>2</sup> Si le mandat de répression s’écarte de manière essentielle du procès-verbal final au détriment de l’inculpé, les divergences doivent être mentionnées et brièvement motivées.
 
-<sup>3</sup> ...[^58]
+<sup>3</sup> …[^62]
 
 ##### II. Procédure simplifiée
 
 ###### Art. 65
 
-<sup>1</sup> Lorsque l’infraction est manifeste et que l’amende ne dépasse pas 2000 francs et si l’inculpé renonce expressément à tout recours, après avoir pris connaissance du montant de l’amende et de l’assujettissement à la prestation ou à la restitution, le mandat de répression peut être décerné sans qu’un procès-verbal final ait été préalablement dressé.[^59]
+<sup>1</sup> Lorsque l’infraction est manifeste et que l’amende ne dépasse pas 2000 francs et si l’inculpé renonce expressément à tout recours, après avoir pris connaissance du montant de l’amende et de l’assujettissement à la prestation ou à la restitution, le mandat de répression peut être décerné sans qu’un procès-verbal final ait été préalablement dressé.[^63]
 
 <sup>2</sup> Le mandat de répression signé par l’inculpé et par le fonctionnaire enquêteur en procédure simplifiée est assimilé à un jugement passé en force; si l’inculpé refuse de signer, le mandat de répression décerné conformément à l’al. 1 devient caduc.
 
@@ -876,17 +885,17 @@ Le mandat de répression est décerné par écrit; il indique:
 
 ###### Art. 73
 
-<sup>1</sup> Si le jugement par le tribunal a été demandé ou si le département auquel l’administration est subordonnée estime que les conditions requises pour infliger une peine ou une mesure privative de liberté ou une expulsion au sens de l’art. 66*a*ou 66*a*<sup>bis</sup> du code pénal[^60] sont remplies, l’administration concernée transmet le dossier au ministère public cantonal à l’intention du tribunal compétent.[^61] Le renvoi pour jugement n’a pas lieu tant que la prestation ou la restitution sur laquelle se fonde la procédure pénale n’a pas été l’objet d’une décision entrée en force ou n’a pas été reconnue par un paiement sans réserve.
+<sup>1</sup> Si le jugement par le tribunal a été demandé ou si le département auquel l’administration est subordonnée estime que les conditions requises pour infliger une peine ou une mesure privative de liberté ou une expulsion au sens de l’art. 66*a*ou 66*a*<sup>bis</sup> du code pénal[^64] sont remplies, l’administration concernée transmet le dossier au ministère public cantonal à l’intention du tribunal compétent.[^65] Le renvoi pour jugement n’a pas lieu tant que la prestation ou la restitution sur laquelle se fonde la procédure pénale n’a pas été l’objet d’une décision entrée en force ou n’a pas été reconnue par un paiement sans réserve.
 
 <sup>2</sup> Le renvoi pour jugement tient lieu d’accusation. Il doit contenir un exposé des faits et indiquer les dispositions pénales applicables ou se référer au prononcé pénal.
 
-<sup>3</sup> Il n’y a pas d’instruction selon le CPP[^62]; la faculté du tribunal de compléter ou de faire compléter le dossier, conformément à l’art. 75, al. 2, est réservée. [^63]
+<sup>3</sup> Il n’y a pas d’instruction selon le CPP[^66]; la faculté du tribunal de compléter ou de faire compléter le dossier, conformément à l’art. 75, al. 2, est réservée. [^67]
 
 #### II. Parties
 
 ###### Art. 74
 
-<sup>1</sup> Ont qualité de parties dans la procédure judiciaire: le prévenu, le ministère public du canton concerné ou de la Confédération de même que l’administration. [^64]
+<sup>1</sup> Ont qualité de parties dans la procédure judiciaire: le prévenu, le ministère public du canton concerné ou de la Confédération de même que l’administration. [^68]
 
 <sup>2</sup> Celui qui est touché par la confiscation a les mêmes droits que l’inculpé et peut user des mêmes voies de droit.
 
@@ -932,7 +941,7 @@ Le mandat de répression est décerné par écrit; il indique:
 
 ###### Art. 78
 
-<sup>1</sup> L’administration peut, avec l’assentiment du Ministère public de la Confédération, révoquer le prononcé pénal ou le prononcé de confiscation, tant que le jugement de première instance n’a pas été notifié.[^65]
+<sup>1</sup> L’administration peut, avec l’assentiment du Ministère public de la Confédération, révoquer le prononcé pénal ou le prononcé de confiscation, tant que le jugement de première instance n’a pas été notifié.[^69]
 
 <sup>2</sup> Jusqu’à ce moment, l’inculpé peut aussi retirer sa demande de jugement.
 
@@ -960,9 +969,9 @@ Le jugement indique:
 
 #### VIII. Voies de recours
 
-###### Art. 80[^66]
+###### Art. 80[^70]
 
-<sup>1</sup> Les prononcés des tribunaux cantonaux peuvent être attaqués par les voies de recours prévues par le CPP[^67].
+<sup>1</sup> Les prononcés des tribunaux cantonaux peuvent être attaqués par les voies de recours prévues par le CPP[^71].
 
 <sup>2</sup> Le Ministère public de la Confédération et l’administration concernée peuvent aussi recourir de façon indépendante.
 
@@ -974,11 +983,11 @@ Les dispositions réglant la procédure judiciaire sont aussi applicables par an
 
 ### C. Dispositions complémentaires
 
-###### Art. 82[^68]
+###### Art. 82[^72]
 
-Sauf dispositions contraires des art. 73 à 81, la procédure devant les tribunaux cantonaux et la procédure devant le Tribunal pénal fédéral sont régies par les dispositions pertinentes du CPP[^69].
+Sauf dispositions contraires des art. 73 à 81, la procédure devant les tribunaux cantonaux et la procédure devant le Tribunal pénal fédéral sont régies par les dispositions pertinentes du CPP[^73].
 
-###### Art. 83[^70]
+###### Art. 83[^74]
 
 ## Chapitre quatrième: Révision
 
@@ -1008,7 +1017,7 @@ Une procédure pénale terminée par un mandat de répression, un prononcé pén
 
 ###### Art. 85
 
-<sup>1</sup> La révision peut être demandée par le condamné et, s’il est décédé, par son conjoint, son partenaire enregistré, ses parents en ligne directe et ses frères et sœurs.[^71]
+<sup>1</sup> La révision peut être demandée par le condamné et, s’il est décédé, par son conjoint, son partenaire enregistré, ses parents en ligne directe et ses frères et sœurs.[^75]
 
 <sup>2</sup> La demande en revision doit être déposée par écrit, avec indication des motifs et preuves à l’appui, auprès de l’administration qui a rendu la décision contestée.
 
@@ -1050,9 +1059,9 @@ Lorsque l’administration entreprend d’office la revision, elle peut ordonner
 
 ### B. Jugements des tribunaux pénaux
 
-###### Art. 89[^72]
+###### Art. 89[^76]
 
-La révision des jugements exécutoires rendus par les tribunaux cantonaux ou par le Tribunal pénal fédéral est régie par les art. 379 à 392 et 410 à 415 CPP[^73].
+La révision des jugements exécutoires rendus par les tribunaux cantonaux ou par le Tribunal pénal fédéral est régie par les art. 379 à 392 et 410 à 415 CPP[^77].
 
 ## Chapitre cinquième: Exécution
 
@@ -1090,7 +1099,7 @@ La révision des jugements exécutoires rendus par les tribunaux cantonaux ou pa
 
 <sup>1</sup> Sauf disposition contraire, les amendes, les objets, valeurs, dons et autres avantages confisqués, les versements en espèces imposés au titre de mesure spéciale et le produit des objets confisqués ou réalisés conformément à l’art. 92 sont dévolus à la Confédération.
 
-<sup>2</sup> Si l’administration rejette la prétention d’un tiers fondée sur l’art. 59, ch. 1, al. 2, du code pénal[^74] au produit de la réalisation d’un objet ou d’une valeur confisqués, elle rend une décision en application de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^75].[^76]
+<sup>2</sup> Si l’administration rejette la prétention d’un tiers fondée sur l’art. 59, ch. 1, al. 2, du code pénal[^78] au produit de la réalisation d’un objet ou d’une valeur confisqués, elle rend une décision en application de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^79].[^80]
 
 ## Chapitre sixième: Frais, indemnité et recours contre un tiers
 
@@ -1128,7 +1137,7 @@ La révision des jugements exécutoires rendus par les tribunaux cantonaux ou pa
 
 ###### Art. 97
 
-<sup>1</sup> Sous réserve de l’art. 78, al. 4, les frais de procédure judiciaire et la mise à la charge de ceux-ci sont régis par les art. 417 à 428 CPP[^77].[^78]
+<sup>1</sup> Sous réserve de l’art. 78, al. 4, les frais de procédure judiciaire et la mise à la charge de ceux-ci sont régis par les art. 417 à 428 CPP[^81].[^82]
 
 <sup>2</sup> Les frais de la procédure administrative peuvent être fixés dans le jugement comme ceux de la procédure judiciaire.
 
@@ -1138,7 +1147,7 @@ La révision des jugements exécutoires rendus par les tribunaux cantonaux ou pa
 
 <sup>1</sup> Le canton peut demander à la Confédération le remboursement des frais de procès et d’exécution auxquels l’inculpé n’a pas été condamné ou que le condamné est dans l’impossibilité de payer. Sont exceptés les traitements et indemnités journalières des fonctionnaires, ainsi que les émoluments et les droits de timbre.
 
-<sup>1bis</sup> Lorsque des frais extraordinaires sont occasionnés par la jonction des procédures ordonnée en vertu de l’art. 20, al. 3, la Confédération peut, sur requête des cantons, les rembourser en tout ou en partie.[^79]
+<sup>1bis</sup> Lorsque des frais extraordinaires sont occasionnés par la jonction des procédures ordonnée en vertu de l’art. 20, al. 3, la Confédération peut, sur requête des cantons, les rembourser en tout ou en partie.[^83]
 
 <sup>2</sup> La cour des plaintes du Tribunal pénal fédéral statue sur les différends entre la Confédération et le canton relatifs au remboursement des frais (art. 25, al. 1).
 
@@ -1208,7 +1217,7 @@ La révision des jugements exécutoires rendus par les tribunaux cantonaux ou pa
 
 <sup>1</sup> Le droit fédéral en vigueur est modifié selon les dispositions reproduites dans l’annexe, qui fait partie intégrante de la présente loi.
 
-<sup>2</sup> Le Conseil fédéral est chargé d’adapter le règlement d’exécution du 27 novembre 1934 concernant un impôt fédéral sur les boissons[^80] à la présente loi.
+<sup>2</sup> Le Conseil fédéral est chargé d’adapter le règlement d’exécution du 27 novembre 1934 concernant un impôt fédéral sur les boissons[^84] à la présente loi.
 
 ## B. Nouvelle compétence
 
@@ -1220,7 +1229,7 @@ Dans toute cause où l’ancien droit attribue au Conseil fédéral la compéten
 
 ###### Art. 106
 
-<sup>1</sup> Seront poursuivies selon l’ancien droit les procédures dans lesquelles le prononcé de l’administration aura été rendu, avant l’entrée en vigueur des dispositions nouvelles, en application des art. 293 ou 324 de la loi fédérale du 15 juin 1934 sur la procédure pénale[^81].
+<sup>1</sup> Seront poursuivies selon l’ancien droit les procédures dans lesquelles le prononcé de l’administration aura été rendu, avant l’entrée en vigueur des dispositions nouvelles, en application des art. 293 ou 324 de la loi fédérale du 15 juin 1934 sur la procédure pénale[^85].
 
 <sup>2</sup> Sont régies exclusivement par l’ancien droit la punissabilité et la coresponsabilité du représenté, du mandant ou du chef d’entreprise en raison d’infractions commises avant l’entrée en vigueur de la présente loi.
 
@@ -1232,94 +1241,98 @@ Dans toute cause où l’ancien droit attribue au Conseil fédéral la compéten
 
 <sup>2</sup> Il fixe la date de l’entrée en vigueur de la présente loi.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1975[^82]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1975[^86]
 
 Annexe
 
 # Modification d’actes législatifs
 
-...[^83]
+…[^87]
 
-[^1]: [RS 1 3]. Aux disp. mentionnées correspondent actuellement les art. 123, 188 et 190, (après l’entrée en vigueur de l’AF du 8 oct. 1999 sur la réforme de la justice; FF 1999 7831: les art. 123, 188 et 189), de la Cst. du 18 avr. 1999 (RS 101).
-[^2]: Nouvelle teneur selon le ch. I de la LF du 22 déc. 1999, en vigueur depuis le 1er oct. 2000 (RO 2000 2141; FF 1998 1253).
+[^1]: RS 101
+[^2]: Nouvelle teneur selon le ch. I 13 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
 [^3]: FF 1971 I 1017
 [^4]: RS 311.0
 [^5]: Nouvelle teneur selon l’art. 44 ch. 2 du droit pénal des mineurs du 20 juin 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3545; FF 1999 1787).
 [^6]: RS 311.0. Actuellement: l’art. 49.
 [^7]: Nouvelle teneur selon l’annexe ch. II 6 de la LF du 15 juin 2018 sur les établissements financiers, en vigueur depuis le 1er janv. 2020 (RO 2018 5247, 2019 4631; FF 2015 8101).
-[^8]: À partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur de la LF du 13 déc. 2002 (RO 2006 3459; FF 1999 1787).
-[^9]: Nouvelle teneur selon le ch. III de la LF du 17 juin 1994, en vigueur depuis le 1er janv. 1995 (RO 1994 2290; FF 1991 II 933)
-[^10]: Introduit par le ch. I 2 de la LF du 3 oct. 2008 sur la mise en oeuvre des recommandations révisées du Groupe d’action financière (RO 2009 361; FF 2007 5919). Nouvelle teneur selon le ch. I 5 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le 1er janv. 2016 (RO 2015 1389; FF 2014 585).
-[^11]: Nouvelle teneur selon le ch. I 2 de la LF du 3 oct. 2008 sur la mise en oeuvre des recommandations révisées du Groupe d’action financière, en vigueur depuis le 1er fév. 2009 (RO 2009 361; FF 2007 5919).
-[^12]: Introduit par le ch. I de la LF du 22 déc. 1999, en vigueur depuis le 1er oct. 2000 (RO 2000 2141; FF 1998 1253).
-[^13]: RS 311.0
-[^14]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373).
-[^15]: Nouvelle expression selon l’annexe ch. 10 de la LF du 4 oct. 2002 sur le TPF, en vigueur depuis le 1er avr. 2004 (RO 2003 2133 2131; FF 2001 4000). Il a été tenu compte de cette mod. dans tout le texte.
-[^16]: RS 312.0
-[^17]: Nouvelle teneur selon l’annexe 1 ch. II 11 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-[^18]: Actuellement: l’art. 345.
-[^19]: Nouvelle teneur selon l’annexe 1 ch. II 11 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-[^20]: Nouvelle expression selon l’annexe ch. 10 de la LF du 4 oct. 2002 sur le TPF, en vigueur depuis le 1er avr. 2004 (RO 2003 2133 2131; FF 2001 4000).
-[^21]: Nouvelle teneur selon l’art. 44 ch. 2 du droit pénal des mineurs du 20 juin 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3545; FF 1999 1787).
-[^22]: RS 312.1
-[^23]: Nouvelle teneur selon l’annexe ch. 2 de la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759).
-[^24]: Nouvelle teneur selon l’annexe ch. 15 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
-[^25]: Nouvelle teneur selon l’annexe 1 ch. II 11 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-[^26]: Nouvelle expression selon l’annexe ch. 10 de la LF du 4 oct. 2002 sur le TPF, en vigueur depuis le 1er avr. 2004 (RO 2003 2133 2131; FF 2001 4000). Il a été tenu compte de cette mod. dans tout le texte.
-[^27]: RS 173.71
-[^28]: Nouvelle teneur selon l’annexe ch. II 9 de la loi du 19 mars 2010 sur l’organisation des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267;FF 2008 7371).
-[^29]: Nouvelle teneur selon l’annexe ch. 21 de la L du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
-[^30]: Introduite par l’annexe ch. 21 de la L du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
-[^31]: RS 312.0
-[^32]: Nouvelle teneur de la phrase selon l’annexe 1 ch. II 11 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-[^33]: Nouvelle teneur selon l’annexe 1 ch. II 11 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-[^34]: RS 172.021
+[^8]: Nouvelle teneur selon le ch. I 13 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^9]: Nouvelle teneur selon le ch. I 13 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^10]: Nouvelle teneur selon le ch. I 13 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^11]: Nouvelle teneur selon le ch. I 13 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^12]: Nouvelle teneur selon le ch. I 13 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^13]: Nouvelle teneur selon le ch. I 13 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^14]: Nouvelle teneur selon le ch. I 13 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^15]: Nouvelle teneur selon le ch. I 13 de la LF du 17 déc. 2021 sur l’harmonisation des peines, en vigueur depuis le 1er juil. 2023 (RO 2023 259; FF 2018 2889).
+[^16]: Introduit par le ch. I de la LF du 22 déc. 1999, en vigueur depuis le 1er oct. 2000 (RO 2000 2141; FF 1998 1253).
+[^17]: RS 311.0
+[^18]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373).
+[^19]: Nouvelle expression selon l’annexe ch. 10 de la LF du 4 oct. 2002 sur le TPF, en vigueur depuis le 1er avr. 2004 (RO 2003 2133 2131; FF 2001 4000). Il a été tenu compte de cette mod. dans tout le texte.
+[^20]: RS 312.0
+[^21]: Nouvelle teneur selon l’annexe 1 ch. II 11 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^22]: Actuellement: l’art. 345.
+[^23]: Nouvelle teneur selon l’annexe 1 ch. II 11 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^24]: Nouvelle expression selon l’annexe ch. 10 de la LF du 4 oct. 2002 sur le TPF, en vigueur depuis le 1er avr. 2004 (RO 2003 2133 2131; FF 2001 4000).
+[^25]: Nouvelle teneur selon l’art. 44 ch. 2 du droit pénal des mineurs du 20 juin 2003, en vigueur depuis le 1er janv. 2007 (RO 2006 3545; FF 1999 1787).
+[^26]: RS 312.1
+[^27]: Nouvelle teneur selon l’annexe ch. 2 de la Procédure pénale applicable aux mineurs du 20 mars 2009, en vigueur depuis le 1er janv. 2011 (RO 2010 1573; FF 2006 1057, 2008 2759).
+[^28]: Nouvelle teneur selon l’annexe ch. 15 de la LF du 19 déc. 2008 (Protection de l’adulte, droit des personnes et droit de la filiation), en vigueur depuis le 1er janv. 2013 (RO 2011 725; FF 2006 6635).
+[^29]: Nouvelle teneur selon l’annexe 1 ch. II 11 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^30]: Nouvelle expression selon l’annexe ch. 10 de la LF du 4 oct. 2002 sur le TPF, en vigueur depuis le 1er avr. 2004 (RO 2003 2133 2131; FF 2001 4000). Il a été tenu compte de cette mod. dans tout le texte.
+[^31]: RS 173.71
+[^32]: Nouvelle teneur selon l’annexe ch. II 9 de la loi du 19 mars 2010 sur l’organisation des autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267;FF 2008 7371).
+[^33]: Nouvelle teneur selon l’annexe ch. 21 de la L du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+[^34]: Introduite par l’annexe ch. 21 de la L du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
 [^35]: RS 312.0
-[^36]: Nouvelle teneur selon l’annexe 1 ch. II 11 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-[^37]: Introduit par l’annexe ch. 2 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
-[^38]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
-[^39]: Introduit par l’annexe ch. 2 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
-[^40]: RS 172.021
-[^41]: RS 312.0
-[^42]: RS 273
-[^43]: RS 311.0
-[^44]: Nouvelle teneur selon l’annexe 1 ch. II 11 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-[^45]: Nouvelle teneur selon l’annexe ch. 10 de la LF du 4 oct. 2002 sur le TPF, en vigueur depuis le 1er avr. 2004 (RO 2003 2133 2131; FF 2001 4000).
-[^46]: RS 312.0
-[^47]: RS 273
-[^48]: Nouvelle teneur de la phrase selon l’annexe 1 ch. II 11 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-[^49]: RS 935.61
-[^50]: Introduit par le ch. I 7 de la LF du 28 sept. 2012 sur l’adaptation de dispositions de procédure relatives au secret professionnel des avocats, en vigueur depuis le 1er mai 2013 (RO 2013 847; FF 2011 7509).
-[^51]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4587).
-[^52]: RS 312.0
-[^53]: Nouvelle teneur selon l’annexe 1 ch. II 11 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-[^54]: RS 312.0
-[^55]: Nouvelle teneur selon l’annexe 1 ch. II 11 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-[^56]: Nouvelle dénomination selon l’art. 1 de l’ACF du 23 avr. 1980 concernant l’adaptation des dispositions du droit fédéral aux nouvelles dénominations des départements et des offices (non publié).
-[^57]: Abrogé par l’annexe ch. 2 de la LF du 15 juin 2018 sur les services financiers, avec effet au 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
-[^58]: Abrogé par l’annexe ch. 2 de la LF du 15 juin 2018 sur les services financiers, avec effet au 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
-[^59]: Nouvelle teneur selon l’annexe ch. 3 de la L du 18 mars 2005 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1411; FF 2004 517).
-[^60]: RS 311.0
-[^61]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373).
-[^62]: RS 312.0
-[^63]: Nouvelle teneur selon l’annexe 1 ch. II 11 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-[^64]: Nouvelle teneur selon l’annexe 1 ch. II 11 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-[^65]: Nouvelle teneur selon l’annexe 1 ch. II 11 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-[^66]: Nouvelle teneur selon l’annexe 1 ch. II 11 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-[^67]: RS 312.0
+[^36]: Nouvelle teneur de la phrase selon l’annexe 1 ch. II 11 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^37]: Nouvelle teneur selon l’annexe 1 ch. II 11 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^38]: RS 172.021
+[^39]: RS 312.0
+[^40]: Nouvelle teneur selon l’annexe 1 ch. II 11 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^41]: Introduit par l’annexe ch. 2 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+[^42]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+[^43]: Introduit par l’annexe ch. 2 de la LF du 15 juin 2018 sur les services financiers, en vigueur depuis le 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+[^44]: RS 172.021
+[^45]: RS 312.0
+[^46]: RS 273
+[^47]: RS 311.0
+[^48]: Nouvelle teneur selon l’annexe 1 ch. II 11 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^49]: Nouvelle teneur selon l’annexe ch. 10 de la LF du 4 oct. 2002 sur le TPF, en vigueur depuis le 1er avr. 2004 (RO 2003 2133 2131; FF 2001 4000).
+[^50]: RS 312.0
+[^51]: RS 273
+[^52]: Nouvelle teneur de la phrase selon l’annexe 1 ch. II 11 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^53]: RS 935.61
+[^54]: Introduit par le ch. I 7 de la LF du 28 sept. 2012 sur l’adaptation de dispositions de procédure relatives au secret professionnel des avocats, en vigueur depuis le 1er mai 2013 (RO 2013 847; FF 2011 7509).
+[^55]: Nouvelle teneur selon le ch. I de l’O du 21 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4587).
+[^56]: RS 312.0
+[^57]: Nouvelle teneur selon l’annexe 1 ch. II 11 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^58]: RS 312.0
+[^59]: Nouvelle teneur selon l’annexe 1 ch. II 11 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^60]: Nouvelle dénomination selon l’art. 1 de l’ACF du 23 avr. 1980 concernant l’adaptation des dispositions du droit fédéral aux nouvelles dénominations des départements et des offices (non publié).
+[^61]: Abrogé par l’annexe ch. 2 de la LF du 15 juin 2018 sur les services financiers, avec effet au 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+[^62]: Abrogé par l’annexe ch. 2 de la LF du 15 juin 2018 sur les services financiers, avec effet au 1er janv. 2020 (RO 2019 4417; FF 2015 8101).
+[^63]: Nouvelle teneur selon l’annexe ch. 3 de la L du 18 mars 2005 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1411; FF 2004 517).
+[^64]: RS 311.0
+[^65]: Nouvelle teneur selon l’annexe ch. 6 de la LF du 20 mars 2015 (Mise en œuvre de l’art. 121, al. 3 à 6, Cst. relatif au renvoi des étrangers criminels), en vigueur depuis le 1er oct. 2016 (RO 2016 2329; FF 2013 5373).
+[^66]: RS 312.0
+[^67]: Nouvelle teneur selon l’annexe 1 ch. II 11 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
 [^68]: Nouvelle teneur selon l’annexe 1 ch. II 11 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-[^69]: RS 312.0
-[^70]: Abrogé par l’annexe 1 ch. II 11 du CPP du 5 oct. 2007, avec effet au 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-[^71]: Nouvelle teneur selon l’annexe ch. 21 de la L du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+[^69]: Nouvelle teneur selon l’annexe 1 ch. II 11 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^70]: Nouvelle teneur selon l’annexe 1 ch. II 11 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^71]: RS 312.0
 [^72]: Nouvelle teneur selon l’annexe 1 ch. II 11 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
 [^73]: RS 312.0
-[^74]: RS 311.0. Actuellement: l’art. 70 al. 2.
-[^75]: RS 172.021
-[^76]: Nouvelle teneur selon l’annexe ch. 10 de la LF du 4 oct. 2002 sur le TPF, en vigueur depuis le 1er avr. 2004 (RO 2003 2133 2131; FF 2001 4000).
+[^74]: Abrogé par l’annexe 1 ch. II 11 du CPP du 5 oct. 2007, avec effet au 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^75]: Nouvelle teneur selon l’annexe ch. 21 de la L du 18 juin 2004 sur le partenariat, en vigueur depuis le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+[^76]: Nouvelle teneur selon l’annexe 1 ch. II 11 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
 [^77]: RS 312.0
-[^78]: Nouvelle teneur selon l’annexe 1 ch. II 11 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
-[^79]: Introduit par le ch. I de la LF du 22 déc. 1999, en vigueur depuis le 1er oct. 2000 (RO 2000 2141; FF 1998 1253).
-[^80]: [RS 6 285; RO 1974 1955, 2007 1469 annexe 4 ch. 27. RO 2007 2909 art. 23 ch. 1]. Voir actuellement l’O du 15 juin 2007 sur l’imposition de la bière (RS 641.411.1).
-[^81]: [RS 3 295; RO 1971 777 ch. III 4, 1974 1857 annexe ch. 2, 1978 688 art. 88 ch. 4, 1979 1170, 1992 288 annexe ch. 15 2465 annexe ch. 2, 1993 1993, 1997 2465 appendice ch. 7, 2000 505 ch. I 3 2719 ch. II 3 2725 ch. II, 2001 118 ch. I 3 3071 ch. II 1 3096 annexe ch. 2 3308, 2003 2133 annexe ch. 9, 2004 1633 ch. I 4, 2005 5685 annexe ch. 19, 2006 1205 annexe ch. 10, 2007 6087, 2008 1607 annexe ch. 1 4989 annexe 1 ch. 6 5463 annexe ch. 3, 2009 6605 annexe ch. II 3. RO 2010 1881 annexe 1 ch. I1]
-[^82]: ACF du 25 nov. 1974
-[^83]: Les mod. peuvent être consultées au RO 1974 1857.
+[^78]: RS 311.0. Actuellement: l’art. 70 al. 2.
+[^79]: RS 172.021
+[^80]: Nouvelle teneur selon l’annexe ch. 10 de la LF du 4 oct. 2002 sur le TPF, en vigueur depuis le 1er avr. 2004 (RO 2003 2133 2131; FF 2001 4000).
+[^81]: RS 312.0
+[^82]: Nouvelle teneur selon l’annexe 1 ch. II 11 du CPP du 5 oct. 2007, en vigueur depuis le 1er janv. 2011 (RO 2010 1881; FF 2006 1057).
+[^83]: Introduit par le ch. I de la LF du 22 déc. 1999, en vigueur depuis le 1er oct. 2000 (RO 2000 2141; FF 1998 1253).
+[^84]: [RS 6 285; RO 1974 1955, 2007 1469 annexe 4 ch. 27. RO 2007 2909 art. 23 ch. 1]. Voir actuellement l’O du 15 juin 2007 sur l’imposition de la bière (RS 641.411.1).
+[^85]: [RS 3 295; RO 1971 777 ch. III 4, 1974 1857 annexe ch. 2, 1978 688 art. 88 ch. 4, 1979 1170, 1992 288 annexe ch. 15 2465 annexe ch. 2, 1993 1993, 1997 2465 appendice ch. 7, 2000 505 ch. I 3 2719 ch. II 3 2725 ch. II, 2001 118 ch. I 3 3071 ch. II 1 3096 annexe ch. 2 3308, 2003 2133 annexe ch. 9, 2004 1633 ch. I 4, 2005 5685 annexe ch. 19, 2006 1205 annexe ch. 10, 2007 6087, 2008 1607 annexe ch. 1 4989 annexe 1 ch. 6 5463 annexe ch. 3, 2009 6605 annexe ch. II 3. RO 2010 1881 annexe 1 ch. I1]
+[^86]: ACF du 25 nov. 1974
+[^87]: Les mod. peuvent être consultées au RO 1974 1857.
