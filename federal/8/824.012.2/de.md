@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/745"
 title: "Verordnung des WBF vom 15. November 2017 über den zivilen Ersatzdienst (ZDV-WBF)"
 short: "ZDV-WBF"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/745/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2017-745-20230101-de-xml-3.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/745/20230701/de/xml/fedlex-data-admin-ch-eli-cc-2017-745-20230701-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des WBF<br>über den zivilen Ersatzdienst
 
 (ZDV-WBF)
 
-vom 15. November 2017 (Stand am 1. Januar 2023)
+vom 15. November 2017 (Stand am 1. Juli 2023)
 
 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF),
 
@@ -100,9 +100,9 @@ Die den Gemeinschaftsweide- und Sömmerungsbetrieben zustehende Anzahl Diensttag
 
 # 2. Kapitel: Geldleistungen zugunsten zivildienstleistender Personen
 
-###### Art. 8 Taschengeld (Art. 29 Abs. 1 Bst. a Zivildienstgesetz vom 6. Okt. 1995[^10] [ZDG])
+###### Art. 8[^10] Taschengeld (Art. 29 Abs. 1 Bst. a Zivildienstgesetz vom 6. Okt. 1995[^11] [ZDG])
 
-Der Einsatzbetrieb bezahlt der zivildienstleistenden Person pro anrechenbaren Tag ein Taschengeld von 5 Franken.
+Der Einsatzbetrieb bezahlt der zivildienstleistenden Person pro anrechenbaren Tag ein Taschengeld in Höhe des Soldes eines Soldaten nach Artikel 31 Absatz 1 der Verordnung vom 21. Februar 2018[^12] über die Verwaltung der Armee.
 
 ###### Art. 9 Notwendige besondere Arbeitskleider und Schuhe (Art. 29 Abs. 1 Bst. b ZDG)
 
@@ -136,7 +136,7 @@ Für eine unumgängliche Benützung des privaten Motorfahrzeugs zur Bewältigung
 
 ###### Art. 13 Aufhebung eines anderen Erlasses
 
-Die Verordnung des WBF vom 15. April 2004[^11] über Geldleistungen zugunsten zivildienstleistender Personen wird aufgehoben.
+Die Verordnung des WBF vom 15. April 2004[^13] über Geldleistungen zugunsten zivildienstleistender Personen wird aufgehoben.
 
 ###### Art. 14 Übergangsbestimmungen
 
@@ -147,7 +147,7 @@ Für Einsätze, die vor dem 1. Juli 2016 vereinbart wurden, gelten bezüglich de
 - a. Der Einsatzbetrieb bezahlt der zivildienstleistenden Person pro anrechenbaren Tag 5 Franken für die Benützung der Privatunterkunft.
 - b. Benützt die zivildienstleistende Person ein privates Abonnement für den öffentlichen Verkehr, so vergütet der Einsatzbetrieb dessen Kosten anteilmässig (Kosten des Abonnements pro Tag mal Anzahl anrechenbare Tage des Zivildiensteinsatzes).
 
-<sup>2</sup> Für zivildienstpflichtige Personen, die den Einführungskurs des Bundesamts für Zivildienst (ZIVI)[^12] nach Artikel 83*c* ZDG[^13] besuchen, trägt das ZIVI die Kosten des Mittagessens. Die weitere Verpflegung an diesen Tagen wird der zivildienstleistenden Person nicht bezahlt.
+<sup>2</sup> Für zivildienstpflichtige Personen, die den Einführungskurs des Bundesamts für Zivildienst (ZIVI)[^14] nach Artikel 83*c* ZDG[^15] besuchen, trägt das ZIVI die Kosten des Mittagessens. Die weitere Verpflegung an diesen Tagen wird der zivildienstleistenden Person nicht bezahlt.
 
 ###### Art. 15 Inkrafttreten
 
@@ -162,7 +162,9 @@ Diese Verordnung tritt am 1. Januar 2018 in Kraft.
 [^7]: Fassung gemäss Ziff. I der V des WBF vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 741).
 [^8]: SR 913.1
 [^9]: Fassung gemäss Ziff. I der V des WBF vom 2. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 741).
-[^10]: SR 824.0
-[^11]: [AS 2004 2083, 2007 3783, 2009 1127, 2011 159, 2016 1941]
-[^12]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2019 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
-[^13]: SR 824.0
+[^10]: Fassung gemäss Ziff. I der V des WBF vom 10. Mai 2023, in Kraft seit 1. Juli 2023 (AS 2023 234).
+[^11]: SR 824.0
+[^12]: SR 510.301
+[^13]: [AS 2004 2083; 2007 3783; 2009 1127; 2011 159; 2016 1941]
+[^14]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2019 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
+[^15]: SR 824.0

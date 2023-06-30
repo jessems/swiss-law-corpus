@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/745"
 title: "Ordinanza del DEFR del 15 novembre 2017 sul servizio civile (OSCi-DEFR)"
 short: "OSCi-DEFR"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/745/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2017-745-20230101-it-xml-3.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/745/20230701/it/xml/fedlex-data-admin-ch-eli-cc-2017-745-20230701-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DEFR<br>sul servizio civile
 
 (OSCi-DEFR)
 
-del 15 novembre 2017 (Stato 1° gennaio 2023)
+del 15 novembre 2017 (Stato 1° luglio 2023)
 
 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR),
 
@@ -100,9 +100,9 @@ Il numero di giorni di servizio a cui le aziende con pascoli comunitari e le azi
 
 # Capitolo 2: Prestazioni in denaro a favore delle persone che prestano servizio civile
 
-###### Art. 8 Importo per le piccole spese personali (art. 29 cpv. 1 lett. a della legge del 6 ottobre 1995[^10] sul servizio civile, LSC)
+###### Art. 8[^10] Importo per le piccole spese personali (art. 29 cpv. 1 lett. a della legge del 6 ottobre 1995[^11] sul servizio civile, LSC)
 
-L’istituto d’impiego versa per ogni giorno di servizio computabile un importo di 5 franchi per le piccole spese personali alla persona che presta servizio civile.
+Per ogni giorno di servizio computabile, l’istituto d’impiego versa alla persona che presta servizio civile un importo per le piccole spese personali corrispondente al soldo di un soldato di cui all’articolo 31 capoverso 1 dell’ordinanza del 21 febbraio 2018[^12] concernente l’amministrazione dell’esercito.
 
 ###### Art. 9 Abiti e scarpe da lavoro speciali necessari (art. 29 cpv. 1 lett. b LSC)
 
@@ -136,7 +136,7 @@ Se la persona che presta servizio civile deve assolutamente utilizzare il propri
 
 ###### Art. 13 Abrogazione di un altro atto normativo
 
-L’ordinanza del DEFR del 15 aprile 2004[^11] sulle prestazioni in denaro a favore delle persone che prestano servizio civile è abrogata.
+L’ordinanza del DEFR del 15 aprile 2004[^13] sulle prestazioni in denaro a favore delle persone che prestano servizio civile è abrogata.
 
 ###### Art. 14 Disposizioni transitorie
 
@@ -147,7 +147,7 @@ Per gli impieghi concordati prima del 1° luglio 2016, per le prestazioni in den
 - a. l’istituto d’impiego versa per ogni giorno di servizio computabile un importo di 5 franchi per l’utilizzazione dell’alloggio privato alla persona che presta servizio civile;
 - b. se la persona che presta servizio civile utilizza un abbonamento privato per i mezzi pubblici, l’istituto d’impiego le rifonde i relativi costi pro rata (costo giornaliero dell’abbonamento moltiplicato per il numero di giorni di servizio computabili).
 
-<sup>2</sup> L’Ufficio federale del servizio civile[^12] si assume i costi del pranzo della persona soggetta al servizio civile che segue il suo corso d’introduzione secondo l’articolo 83*c* LSC[^13]. Non le versa altre indennità di vitto per queste giornate.
+<sup>2</sup> L’Ufficio federale del servizio civile[^14] si assume i costi del pranzo della persona soggetta al servizio civile che segue il suo corso d’introduzione secondo l’articolo 83*c* LSC[^15]. Non le versa altre indennità di vitto per queste giornate.
 
 ###### Art. 15 Entrata in vigore
 
@@ -162,7 +162,9 @@ La presente ordinanza entra in vigore il 1° gennaio 2018.
 [^7]: Nuovo testo giusta il n. I dell’O del DEFR del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 741).
 [^8]: RS 913.1
 [^9]: Nuovo testo giusta il n. I dell’O del DEFR del 2 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 741).
-[^10]: RS 824.0
-[^11]: [RU 2004 2083, 2007 3783, 2009 1127, 2011 159, 2016 1941]
-[^12]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2019.
-[^13]: RS 824.0
+[^10]: Nuovo testo giusta il n. I dell’O del DEFR del 10 mag. 2023, in vigore dal 1° lug. 2023 (RU 2023 234).
+[^11]: RS 824.0
+[^12]: RS 510.301
+[^13]: [RU 2004 2083, 2007 3783, 2009 1127, 2011 159, 2016 1941]
+[^14]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2019.
+[^15]: RS 824.0
