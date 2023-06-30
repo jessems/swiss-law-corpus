@@ -4,8 +4,8 @@ sr: "0.632.401.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997"
 title: "Protocole n<sup>o</sup> 2 du 22 juillet 1972 concernant certains produits agricoles transformés (avec tableaux)"
 lang: "fr"
-version: "2022-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20221001/fr/xml/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20221001-fr-xml-4.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20230701-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Ratification suisse communiquée le 21 décembre 1972
 
 Entré en vigueur pour la Suisse le 1<sup>er</sup> janvier 1973
 
-(État le 1<sup>er</sup> octobre 2022)
+(État le 1<sup>er</sup> juillet 2023)
 
 ###### Art. 1 Principes généraux
 
@@ -256,21 +256,21 @@ Tableau III
 
 # Prix de référence intérieurs UE et suisses
 
-| Matière première agricole | Prix de<br>référence<br>intérieur suisse | Prix de <br>référence <br>intérieur UE | **Art. 4, par. 1** Différence prix <br>de référence suisse/UE <br>appliquée <br>du côté suisse | **Art. 3, par. 3** Différence prix <br>de référence suisse/UE <br>appliquée <br>du côté UE |
+| Matière première agricole | Prix de<br>référence<br>intérieur suisse | Prix de<br>référence<br>intérieur UE | **Art. 4, par. 1** Différence prix <br>de référence suisse/UE <br>appliquée <br>du côté suisse | **Art. 3, par. 3** Différence prix <br>de référence suisse/UE <br>appliquée <br>du côté UE |
 |---|---|---|---|---|
 |  | CHF par <br>100 kg net | CHF par <br>100 kg net | CHF par <br>100 kg net | EUR par <br>100 kg net |
-| Blé tendre | 51,80 | 23,54 | 28,25 | 0,00 |
+| Blé tendre | 55,03 | 34,01 | 21,00 | 0,00 |
 | Froment (blé) dur | – | – | 1,20 | 0,00 |
-| Seigle | 42,80 | 18,50 | 24,30 | 0,00 |
+| Seigle | 45,00 | 30,60 | 14,40 | 0,00 |
 | Orge | – | – | – | – |
 | Maïs | – | – | – | – |
-| Farine de blé tendre | 91,60 | 46,68 | 44,90 | 0,00 |
-| Lait entier en poudre | 629,60 | 323,59 | 306,00 | 0,00 |
-| Lait écrémé en poudre | 420,10 | 260,22 | 159,90 | 0,00 |
-| Beurre | 1128,35 | 409,97 | 718,40 | 0,00 |
+| Farine de blé tendre | 95,24 | 60,71 | 34,55 | 0,00 |
+| Lait entier en poudre | 652,27 | 463,32 | 188,95 | 0,00 |
+| Lait écrémé en poudre | 437,33 | 372,75 | 64,60 | 0,00 |
+| Beurre | 1168,37 | 648,74 | 519,65 | 0,00 |
 | Sucre blanc | – | – | – | – |
 | Œufs | – | – | 38,00 | 0,00 |
-| Pommes de terre fraîches | 40,05 | 17,05 | 23,00 | 0,00 |
+| Pommes de terre fraîches | 40,06 | 15,77 | 24,30 | 0,00 |
 | Graisse végétale | – | – | 170,00 | 0,00 |
 
 Tableau IV
@@ -280,21 +280,21 @@ Tableau IV
 - a) Le droit de douane pour les produits énumérés dans l’appendice au présent tableau est un élément agricole calculé sur la base de la masse nette. Les recettes standard sont spécifiées dans l’appendice.
 - b) Montants de base des matières premières agricoles pris en compte pour le calcul des éléments agricoles:
 
-| Matière première agricole | **Montant de base appliqué du côté suisse****<br>**Art. 3, par. 2 | **Montant de base appliqué du côté UE****<br>**Art. 4, par. 2 |
+| Matière première agricole | **Montant de base appliqué du côté suisse** <br>Art. 3, par. 2 | **Montant de base appliqué du côté UE** <br>Art. 4, par. 2 |
 |---|---|---|
 |  | CHF par 100 kg net | EUR par 100 kg net |
-| Blé tendre | 23,00 | 0,00 |
+| Blé tendre | 17,10 | 0,00 |
 | Froment (blé) dur | 1,00 | 0,00 |
-| Seigle | 19,80 | 0,00 |
+| Seigle | 11,05 | 0,00 |
 | Orge | – | – |
 | Maïs | – | – |
-| Farine de blé tendre | 36,60 | 0,00 |
-| Lait entier en poudre | 248,45 | 0,00 |
-| Lait écrémé en poudre | 130,30 | 0,00 |
-| Beurre | 570,15 | 0,00 |
+| Farine de blé tendre | 28,15 | 0,00 |
+| Lait entier en poudre | 154,00 | 0,00 |
+| Lait écrémé en poudre | 52,65 | 0,00 |
+| Beurre | 423,50 | 0,00 |
 | Sucre blanc | – | – |
 | Œufs | 30,95 | 0,00 |
-| Pommes de terre fraîches | 18,20 | 0,00 |
+| Pommes de terre fraîches | 18,55 | 0,00 |
 | Graisse végétale | 138,55 | 0,00 |
 
 - c) Le droit de douane pour les produits énumérés dans le tableau ci-dessous est égal à zéro.
