@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "126.31"
 title: "Verordnung über das Personalrecht"
 lang: "de"
-version: "2018-03-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/126.31/versions/4702/show_as_json"
+version: "2023-07-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/126.31/versions/5383/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16391"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über das Personalrecht
 
 (Personalrechtsverordnung; PRV)
 
-Vom 25.06.2007 (Stand 01.03.2018)
+Vom 25.06.2007 (Stand 01.07.2023)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -71,7 +71,7 @@ beschliesst:
 
 ###### § 7 Stellenausschreibung (§ 15 Abs. 1 StPG)
 
-<sup>1</sup> Die für die Ausschreibung zuständige Wahl- oder Anstellungsbehörde schreibt neu zu besetzende Stellen bei Bedarf zumindest im Internet, bei Stellen in Verwaltung, kantonalen Schulen und Gerichten auch im Amtsblatt, öffentlich aus. Ein Bedarf liegt in der Regel vor, wenn die Stelle nicht intern besetzt wird.
+<sup>1</sup> Die für die Ausschreibung zuständige Wahl- oder Anstellungsbehörde schreibt neu zu besetzende Stellen bei Bedarf öffentlich aus. Ein Bedarf liegt vor, wenn die Stelle nicht intern besetzt wird.\*
 
 ###### § 8 Zuständigkeit für die Stellenausschreibung
 
@@ -95,7 +95,7 @@ beschliesst:
 
 ###### § 9 Stelleninserat (§ 15 Abs. 3 StPG)
 
-<sup>1</sup> Das Stelleninserat enthält die Beschreibung des Aufgabenbereichs, die Wahl- oder Anstellungsvoraussetzungen, die Anmeldefrist von mindestens 10 Tagen und die Adresse zur Einreichung der Bewerbung, welche von der für die Ausschreibung zuständigen Dienststelle bezeichnet wird.
+<sup>1</sup> Das Stelleninserat enthält die Beschreibung des Aufgabenbereichs, die Wahl- oder Anstellungsvoraussetzungen und die Adresse zur Einreichung der Bewerbung, welche von der für die Ausschreibung zuständigen Dienststelle bezeichnet wird.\*
 
 <sup>2</sup> Das Personalamt erlässt Weisungen über die Form der Stellenausschreibungen.
 
@@ -374,6 +374,8 @@ GS 102, 133
 | 05.07.2016 | 01.10.2016 | § 21 Abs. 2 | eingefügt | GS 2016, 23 |
 | 05.07.2016 | 01.10.2016 | § 25 Abs. 1 | geändert | GS 2016, 23 |
 | 19.12.2017 | 01.03.2018 | § 1<sup>bis</sup> | eingefügt | GS 2017, 58 |
+| 02.05.2023 | 01.07.2023 | § 7 Abs. 1 | geändert | GS 2023, 12 |
+| 02.05.2023 | 01.07.2023 | § 9 Abs. 1 | geändert | GS 2023, 12 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -385,8 +387,10 @@ GS 102, 133
 | § 5 Abs. 1 | 29.11.2011 | 01.08.2012 | geändert | GS 2011, 62 |
 | § 5 Abs. 2 | 29.11.2011 | 01.08.2012 | aufgehoben | GS 2011, 62 |
 | § 5 Abs. 3 | 29.11.2011 | 01.08.2012 | geändert | GS 2011, 62 |
+| § 7 Abs. 1 | 02.05.2023 | 01.07.2023 | geändert | GS 2023, 12 |
 | § 8 Abs. 1, a), 5. | 05.07.2016 | 01.10.2016 | geändert | GS 2016, 23 |
 | § 8 Abs. 1, f) | 29.11.2011 | 01.08.2012 | aufgehoben | GS 2011, 62 |
+| § 9 Abs. 1 | 02.05.2023 | 01.07.2023 | geändert | GS 2023, 12 |
 | § 13 Abs. 6 | 29.11.2011 | 01.08.2012 | geändert | GS 2011, 62 |
 | § 13 Abs. 7 | 28.06.2011 | 01.11.2011 | eingefügt | GS 2011, 33 |
 | § 16 Abs. 3 | 29.11.2011 | 01.08.2012 | geändert | GS 2011, 62 |
