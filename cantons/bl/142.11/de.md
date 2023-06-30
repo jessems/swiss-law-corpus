@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "142.11"
 title: "Dienstordnung der Finanz- und Kirchendirektion"
 lang: "de"
-version: "2023-01-01"
-source: "https://www.lexfind.ch/tolv/224381/de"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/230751/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3172"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Dienstordnung
 der Finanz- und Kirchendirektion (Do FKD)
-Vom 10. Mai 2022 (Stand 1. Januar 2023)
+Vom 10. Mai 2022 (Stand 1. Juli 2023)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841) und auf das Gesetz über die Organisation des Regierungsrats
@@ -53,8 +53,9 @@ j.
 Medienpolitik;
 k.
 Beteiligungen;
+*
 l.
-Registerwesen.
+Registerwesen;
 1) SGS 100
 2) SGS 140
 
@@ -66,6 +67,7 @@ GS 2022.051
 
 142.11
 
+m. * Digitale Transformation.
 § 3
 Gliederung
 1
@@ -106,7 +108,6 @@ Kosten- und Leistungsrechnung gemäss § 31 des Finanzhaushaltsgesetzes
 Die Zuständigkeit für Ausgabenbewilligungen richtet sich nach dem Reglement über die Zuständigkeit für Ausgabenbewilligungen in der Finanz- und Kirchendirektion vom 1. Februar 20185).
 3
 Die Direktionsvorsteherin oder der Direktionsvorsteher regelt die Kompetenzen beim Abschluss von Verträgen in einem Reglement.
-
 3) SGS 140.11
 4) SGS 310
 5) SGS 142.111
@@ -152,15 +153,9 @@ a.
 Stabsaufgaben;
 b.
 HR-Beratung;
-c.
-Stabsstelle Gemeinden.
-§ 9
-Aufgaben
-1
-Das Generalsekretariat hat folgende Aufgaben:
-a.
-umfassende Führungsunterstützung der Direktionsvorsteherin oder des
-Direktionsvorstehers;
+c. * Stabsstelle Gemeinden;
+d. * Digital Transformation Management.
+
 6) SGS 150.11
 
 * Änderungstabellen am Schluss des Erlasses
@@ -171,23 +166,27 @@ GS 2022.051
 
 142.11
 
+§ 9
+Aufgaben
+1
+Das Generalsekretariat hat folgende Aufgaben:
+a.
+umfassende Führungsunterstützung der Direktionsvorsteherin oder des
+Direktionsvorstehers;
 b.
-c.
-d.
-e.
-
 Beratung und Unterstützung der Dienststellen;
+c.
 Erlass von Fachweisungen gegenüber den Dienststellen;
+d.
 Planung, Koordination und Qualitätssicherung innerhalb der Direktion;
+e.
 Kompetenzzentrum für allgemeine Gemeindefragen und Aufsicht über die
 Gemeinden (exklusive Gemeindefinanzen);
+f.
 Wahrnehmung der Aufgaben im Zusammenhang mit den Landeskirchen
 und Religionsgemeinschaften sowie der Aufsicht über die «Stiftung Kirchengut» im Auftrag des Regierungsrats;
-Kompetenzzentrum für Kommunikation und Medienpolitik.
-
-f.
-g.
-
+g. * Kompetenzzentrum für Kommunikation und Medienpolitik;
+h. * Digitale Transformation und Organisationsentwicklung in der Direktion.
 2.2 Fachstelle Gleichstellung für Frauen und Männer
 § 10
 Organisation
@@ -220,14 +219,6 @@ a.
 Regierungscontrolling;
 b.
 Finanz- und Volkswirtschaft;
-c.
-Finanzen und Tresorerie;
-d.
-Stabsaufgaben;
-e.
-Versicherungsmanagement.
-2
-Die Finanzverwaltung übt die Funktionen der Koordinationsstelle Beteiligungen aus.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2022.051
@@ -236,6 +227,14 @@ GS 2022.051
 
 142.11
 
+c.
+Finanzen und Tresorerie;
+d.
+Stabsaufgaben;
+e.
+Versicherungsmanagement.
+2
+Die Finanzverwaltung übt die Funktionen der Koordinationsstelle Beteiligungen aus.
 § 13
 Aufgaben
 1
@@ -288,7 +287,16 @@ Stammdatenbewirtschaftung,
 Fachbereich NEST;
 g.
 Spezialsteuern;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2022.051
+
+6
+
+142.11
+
 h.
+
 Steuerbezug:
 1.
 Service Center,
@@ -300,20 +308,10 @@ Buchhaltung,
 Verlustscheinbewirtschaftung,
 5.
 Erlasswesen;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 2022.051
-
-6
-
-142.11
-
 i.
-
 Quellensteuer.
-Der Geschäftsleitung sind ein Stab der Geschäftsleitung und der Rechtsdienst als Stabsstellen unterstellt.
 2
-
+Der Geschäftsleitung sind ein Stab der Geschäftsleitung und der Rechtsdienst als Stabsstellen unterstellt.
 § 15
 Aufgaben
 1
@@ -357,17 +355,6 @@ Lohn- und Sozialversicherungen,
 HR-Support,
 4.
 Zentrale Dienste;
-b.
-Kompetenzzentrum:
-1.
-Fachbereich Honorierung,
-2.
-Fachbereich Personalrecht,
-3.
-Fachbereich Personal- und Organisationsentwicklung.
-2
-Der Leitung des Personalamts sind die Stabstellen Controlling sowie Kommunikation und Projekte unterstellt.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2022.051
@@ -375,7 +362,18 @@ GS 2022.051
 142.11
 
 7
+b.
 
+Kompetenzzentrum:
+1.
+Fachbereich Honorierung,
+2.
+Fachbereich Personalrecht,
+*
+3.
+Fachbereich Personalentwicklung.
+2
+Der Leitung des Personalamts sind die Stabstellen Controlling sowie Kommunikation und Projekte unterstellt.
 § 17
 Aufgaben
 1
@@ -395,23 +393,25 @@ e.
 Beratung der kantonalen Verwaltung, der Gemeinden und der öffentlichrechtlichen Institutionen;
 f.
 Durchführung der administrativen HR-Prozesse und des Lohnlaufs.
-2.6 Statistisches Amt
+2.6 Amt für Daten und Statistik (AfDS) *
 § 18
 Organisation
 1
-Das Statistische Amt ist wie folgt gegliedert:
+Das Amt für Daten und Statistik ist wie folgt gegliedert: *
 a.
 Stabsaufgaben;
 b.
 Statistik;
 c.
 Aufsicht über die Gemeindefinanzen und Finanzausgleich;
-d. * Fachstelle Register;
+*
+d.
+Fachstelle Register;
 e. * Fach- und Koordinationsstelle Open Government Data (OGD).
 § 19
 Aufgaben
 1
-Das Statistische Amt hat folgende Aufgaben:
+Das Amt für Daten und Statistik hat folgende Aufgaben: *
 a.
 Vollzug der kantonalen Statistikaufgaben;
 b.
@@ -421,14 +421,6 @@ Aufsicht über die Gemeindefinanzen, insbesondere über die Budgets und
 die Jahresrechnungen;
 d.
 Berechnung und Durchführung des Finanzausgleichs unter den Gemeinden;
-e.
-Vollzug des Ausgleichsfonds;
-f. * Aufgaben der Fachstelle Register gemäss Anmeldungs- und Registergesetz (ARG) vom 19. Juni 20087) sowie dazugehörigen Verordnungen;
-g. * fachliche Beratung der kantonalen Dienststellen und Behörden bei der
-Aufbereitung und Publikation ihrer Behördendaten als Open Government
-Data (OGD).
-7) SGS 111
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2022.051
@@ -436,6 +428,17 @@ GS 2022.051
 8
 
 142.11
+
+e.
+f. *
+
+Vollzug des Ausgleichsfonds;
+Aufgaben der Fachstelle Register gemäss Anmeldungs- und Registergesetz (ARG) vom 19. Juni 20087) sowie dazugehörigen Verordnungen;
+fachliche Beratung der kantonalen Dienststellen und Behörden bei der
+Aufbereitung und Publikation ihrer Behördendaten als Open Government
+Data (OGD).
+
+g. *
 
 2.7 Kantonales Sozialamt
 § 20
@@ -458,8 +461,8 @@ a.
 Erarbeitung der Grundsätze für die Sozialhilfepolitik;
 b.
 Aufsicht über die kommunalen Sozialhilfebehörden;
-c.
-Vollzug der kantonalen Aufgaben in den Bereichen Sozialhilfe, Bevorschussung und Vollstreckung für Unterhaltsbeiträge und Asyl- und Flüchtlingswesen.
+c. * Vollzug der kantonalen Aufgaben in den Bereichen Sozialhilfe, Mietzinsbeiträge, Bevorschussung und Vollstreckung für Unterhaltsbeiträge und
+Asyl- und Flüchtlingswesen.
 2.8 Zentrale Informatik
 § 22
 Organisation
@@ -475,6 +478,17 @@ d.
 IT-Arbeitsplatz;
 e.
 IT-Infrastruktur.
+
+7) SGS 111
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 2022.051
+
+9
+
+142.11
+
 § 23
 Aufgaben
 1
@@ -482,6 +496,38 @@ Die Aufgaben der Zentralen Informatik sind in der Verordnung über die Informati
 Gesetz über die elektronische Geschäftsabwicklung und Kommunikation (EGovernment-Verordnung, Vo E-GovG) vom 14. Dezember 20219), in der Verordnung über die Informationssicherheit (VIS) vom 11. März 200810) sowie in
 der Verordnung zum Projekt- und Projektportfolio-Management (VPPM) vom
 24. Januar 201711) geregelt.
+2.9 Dienststelle Digitale Transformation (DiDiT) *
+§ 24 *
+Organisation
+1
+Die Dienststelle Digitale Transformation ist wie folgt gegliedert:
+a.
+Leitung;
+b.
+Services.
+§ 25 *
+Aufgaben
+1
+Die Dienststelle Digitale Transformation hat insbesondere folgende Aufgaben:
+a.
+Führung und Koordination der übergeordneten Prozesse und Weiterentwicklung der Organisation im Bereich der digitalen Transformation;
+b.
+Strategiecontrolling;
+c.
+Entwicklung und Vermittlung der Projektführungsmethodik BL;
+d.
+Erarbeitung von Leistungsvereinbarungen mit Dienststellen zum Führen
+von digitalen Basisplattformen und Erbringen von Infrastruktur-Dienstleistungen, deren Bewirtschaftung und Überwachung;
+e.
+Unterstützung der Direktionen, der Landeskanzlei und der Gerichte bei
+Vorhaben der digitalen Transformation;
+f.
+Koordination und Sicherstellung der Vertretung in fachlichen Gremien und
+Konferenzen mit Themenbezug Digitalisierung sowie in Verbundprojekten;
+g.
+Aufgaben in Steuerungsgremien für digitale Transformation;
+h.
+Sicherstellung des direktions- und behördenübergreifenden Informationsund Erfahrungsaustauschs.
 
 8) SGS 140.51
 9) SGS 164.11
@@ -494,10 +540,10 @@ GS 2022.051
 
 142.11
 
-9
+10
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
+Änderungstabelle - Nach Beschluss
+Beschluss
 
 Inkraft seit
 
@@ -556,6 +602,146 @@ GS 2022.102
 eingefügt
 
 GS 2022.102
+
+30.05.2023
+
+01.07.2023
+
+§ 21 Abs. 1, lit. c.
+
+geändert
+
+GS 2023.038
+
+27.06.2023
+
+01.07.2023
+
+§ 2 Abs. 1, lit. l.
+
+geändert
+
+GS 2023.049
+
+27.06.2023
+
+01.07.2023
+
+§ 2 Abs. 1, lit. m.
+
+eingefügt
+
+GS 2023.049
+
+27.06.2023
+
+01.07.2023
+
+§ 8 Abs. 1, lit. c.
+
+geändert
+
+GS 2023.049
+
+27.06.2023
+
+01.07.2023
+
+§ 8 Abs. 1, lit. d.
+
+eingefügt
+
+GS 2023.049
+
+27.06.2023
+
+01.07.2023
+
+§ 9 Abs. 1, lit. g.
+
+geändert
+
+GS 2023.049
+
+27.06.2023
+
+01.07.2023
+
+§ 9 Abs. 1, lit. h.
+
+eingefügt
+
+GS 2023.049
+
+27.06.2023
+
+01.07.2023
+
+§ 16 Abs. 1, lit. b., 3.
+
+geändert
+
+GS 2023.049
+
+27.06.2023
+
+01.07.2023
+
+Titel 2.6
+
+geändert
+
+GS 2023.049
+
+27.06.2023
+
+01.07.2023
+
+§ 18 Abs. 1
+
+geändert
+
+GS 2023.049
+
+27.06.2023
+
+01.07.2023
+
+§ 19 Abs. 1
+
+geändert
+
+GS 2023.049
+
+27.06.2023
+
+01.07.2023
+
+Titel 2.9
+
+eingefügt
+
+GS 2023.049
+
+27.06.2023
+
+01.07.2023
+
+§ 24
+
+eingefügt
+
+GS 2023.049
+
+27.06.2023
+
+01.07.2023
+
+§ 25
+
+eingefügt
+
+GS 2023.049
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -563,12 +749,12 @@ GS 2022.051
 
 142.11
 
-10
+11
 
 Änderungstabelle - Nach Artikel
 Element
 
-Beschlussdatum
+Beschluss
 
 Inkraft seit
 
@@ -585,6 +771,96 @@ Erlass
 Erstfassung
 
 GS 2022.051
+
+§ 2 Abs. 1, lit. l.
+
+27.06.2023
+
+01.07.2023
+
+geändert
+
+GS 2023.049
+
+§ 2 Abs. 1, lit. m.
+
+27.06.2023
+
+01.07.2023
+
+eingefügt
+
+GS 2023.049
+
+§ 8 Abs. 1, lit. c.
+
+27.06.2023
+
+01.07.2023
+
+geändert
+
+GS 2023.049
+
+§ 8 Abs. 1, lit. d.
+
+27.06.2023
+
+01.07.2023
+
+eingefügt
+
+GS 2023.049
+
+§ 9 Abs. 1, lit. g.
+
+27.06.2023
+
+01.07.2023
+
+geändert
+
+GS 2023.049
+
+§ 9 Abs. 1, lit. h.
+
+27.06.2023
+
+01.07.2023
+
+eingefügt
+
+GS 2023.049
+
+§ 16 Abs. 1, lit. b., 3.
+
+27.06.2023
+
+01.07.2023
+
+geändert
+
+GS 2023.049
+
+Titel 2.6
+
+27.06.2023
+
+01.07.2023
+
+geändert
+
+GS 2023.049
+
+§ 18 Abs. 1
+
+27.06.2023
+
+01.07.2023
+
+geändert
+
+GS 2023.049
 
 § 18 Abs. 1, lit. d.
 
@@ -606,6 +882,16 @@ eingefügt
 
 GS 2022.102
 
+§ 19 Abs. 1
+
+27.06.2023
+
+01.07.2023
+
+geändert
+
+GS 2023.049
+
 § 19 Abs. 1, lit. f.
 
 13.12.2022
@@ -625,6 +911,46 @@ GS 2022.102
 eingefügt
 
 GS 2022.102
+
+§ 21 Abs. 1, lit. c.
+
+30.05.2023
+
+01.07.2023
+
+geändert
+
+GS 2023.038
+
+Titel 2.9
+
+27.06.2023
+
+01.07.2023
+
+eingefügt
+
+GS 2023.049
+
+§ 24
+
+27.06.2023
+
+01.07.2023
+
+eingefügt
+
+GS 2023.049
+
+§ 25
+
+27.06.2023
+
+01.07.2023
+
+eingefügt
+
+GS 2023.049
 
 * Änderungstabellen am Schluss des Erlasses
 
