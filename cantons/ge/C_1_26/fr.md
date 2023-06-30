@@ -3,17 +3,17 @@ jurisdiction: "GE"
 number: "C 1 26"
 title: "Loi sur la Haute école spécialisée de Suisse occidentale – Genève"
 lang: "fr"
-version: "2019-06-08"
-source: "https://www.lexfind.ch/tolv/218317/fr"
+version: "2023-07-01"
+source: "https://www.lexfind.ch/tolv/230979/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31032"
 format: "pdf"
 ---
 
-rsGE C 1 26: Loi sur la Haute école spécialisée de Suisse occidentale – Genève (LHES-SO-GE) ...
+rsGE C 1 26: Loi sur la Haute école spécialisée de Suisse occidentale – Genève (LHES-SO-GE)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 8 juin 2019
+Dernières modifications au 1er juillet 2023
 
 Loi sur la Haute école spécialisée
 de Suisse occidentale – Genève
@@ -65,15 +65,19 @@ Principes de fonctionnement
 Art. 3
 Egalité
 1 La HES-SO Genève contribue à la démocratisation du savoir et promeut l’égalité des chances.
-2 Elle garantit l’égalité des femmes et des hommes.
+2 Elle garantit l’égalité entre les personnes et interdit toutes les formes de discriminations directes ou indirectes
+fondées sur une caractéristique personnelle, notamment l’origine, l’âge, le sexe, l’orientation affective et
+sexuelle, l’identité de genre, l’expression de genre, l’intersexuation, les incapacités, les particularités physiques,
+la situation sociale ou familiale, les convictions religieuses ou politiques.(6)
 3 Elle encourage la parité dans les fonctions représentatives et de responsabilité. A cette fin, elle prend les
 mesures adéquates en faveur du sexe sous-représenté et elle tend à atteindre la parité dans chaque organe
 de la HES-SO Genève.
-4 Elle encourage le recrutement et la formation des étudiantes et des étudiants du sexe sous-représenté dans
-les écoles ou les filières.
 Source SILGENEVE PUBLIC, 1
 
-rsGE C 1 26: Loi sur la Haute école spécialisée de Suisse occidentale – Genève (LHES-SO-GE) ...
+rsGE C 1 26: Loi sur la Haute école spécialisée de Suisse occidentale – Genève (LHES-SO-GE)
+4 Elle encourage le recrutement et la formation des étudiantes et des étudiants du sexe sous-représenté dans
+
+les écoles ou les filières.
 Art. 4
 Liberté académique
 La liberté de l’enseignement et de la recherche est garantie dans les limites des devoirs inhérents aux
@@ -135,14 +139,14 @@ b) les indemnités allouées par l’Etat de Genève qui font l’objet du contr
 Ces indemnités sont soumises aux dispositions de la loi sur les indemnités et les aides financières, du
 15 décembre 2005, et comprennent :
 1° une part destinée à la couverture des charges en lien avec les conditions locales particulières,
+Source SILGENEVE PUBLIC, 2
+
+rsGE C 1 26: Loi sur la Haute école spécialisée de Suisse occidentale – Genève (LHES-SO-GE)
 2° une part destinée au financement des activités de recherche et autres missions relevant de la stratégie
 cantonale ainsi que les autres engagements à la charge de l’Etat;
 c) les éventuelles aides financières octroyées par la Confédération;
-Source SILGENEVE PUBLIC, 2
-
-rsGE C 1 26: Loi sur la Haute école spécialisée de Suisse occidentale – Genève (LHES-SO-GE) ...
 d) les taxes d’études et contributions aux frais d’études.
-HES-SO Genève peut bénéficier de subventions d’investissements attribuées conformément à la
+2 La HES-SO Genève peut bénéficier de subventions d’investissements attribuées conformément à la
 législation cantonale applicable.
 3 La HES-SO Genève recherche activement des sources de financements complémentaires, publics,
 institutionnels et privés.
@@ -150,8 +154,6 @@ institutionnels et privés.
 contractuels ainsi que d’autres éléments de patrimoine provenant des dons et legs.
 5 L’indépendance des activités d’enseignement, de recherche et de publication doit être garantie quelle que soit
 l’origine du financement.
-2 La
-
 Art. 12
 Contrat de prestations
 1 Sur une base pluriannuelle, en principe quadriennale, et en adéquation avec la convention d’objectifs de la
@@ -199,11 +201,11 @@ reviennent et intitulée « réserve pour fonds d’innovation et de développem
 et 3.
 5 La HES-SO Genève est responsable de la gestion de sa trésorerie. Elle peut emprunter sur le marché des
 capitaux, l’autorisation du Conseil d’Etat étant toutefois nécessaire pour les emprunts supérieurs à 5 millions
-de francs. Le Conseil d’Etat est autorisé à garantir les emprunts de la HES-SO Genève; l’autorisation du Grand
-Conseil est nécessaire pour la garantie des emprunts dépassant 50 millions de francs.
 Source SILGENEVE PUBLIC, 3
 
-rsGE C 1 26: Loi sur la Haute école spécialisée de Suisse occidentale – Genève (LHES-SO-GE) ...
+rsGE C 1 26: Loi sur la Haute école spécialisée de Suisse occidentale – Genève (LHES-SO-GE)
+de francs. Le Conseil d’Etat est autorisé à garantir les emprunts de la HES-SO Genève; l’autorisation du Grand
+Conseil est nécessaire pour la garantie des emprunts dépassant 50 millions de francs.
 
 Chapitre IV
 
@@ -267,13 +269,12 @@ qualifications à l’engagement, les fonctions et les missions des personnels d
 édictées par la HES-SO.
 2 Sauf dérogation prévue par le règlement interne sur le personnel, la procédure d’engagement de celui-ci
 s’ouvre par une inscription publique. Pour les postes de cadres ainsi que pour les postes d’enseignement et de
-recherche, à compétences et à qualités équivalentes, la préférence est donnée à la personne qui appartient au
-sexe sous-représenté.
 Source SILGENEVE PUBLIC, 4
 
-rsGE C 1 26: Loi sur la Haute école spécialisée de Suisse occidentale – Genève (LHES-SO-GE) ...
+rsGE C 1 26: Loi sur la Haute école spécialisée de Suisse occidentale – Genève (LHES-SO-GE)
+recherche, à compétences et à qualités équivalentes, la préférence est donnée à la personne qui appartient au
+sexe sous-représenté.
 3 Les membres du personnel disposent d’un cahier des charges établi préalablement et revu régulièrement
-
 avec leur collaboration; les postes et leurs titulaires font l’objet d’évaluations régulières.
 4 A titre exceptionnel et avec l’autorisation du Conseil d’Etat, la HES-SO Genève peut, sur dérogation et dans
 l’intérêt de l’enseignement et de la recherche, procéder à un rachat de caisse de pension, autoriser un membre
@@ -335,14 +336,14 @@ c) la commission mixte.
 4 Les articles 16, alinéa 1, 17, alinéas 1 et 2, 19, 20, 24, 27 et 28 de la loi sur l’organisation des institutions de
 droit public, du 22 septembre 2017, sont applicables aux membres du conseil de direction. Les articles 16,
 alinéa 3, et 23 sont applicables uniquement à la directrice générale ou au directeur général. (4)
-5 Les articles 15 à 17, 19 à 21, 23 à 25, 27 et 28 de la loi sur l’organisation des institutions de droit public, du
-22 septembre 2017, sont applicables au conseil d’orientation stratégique et au comité d’éthique et de
-déontologie.(4)
 Source SILGENEVE PUBLIC, 5
 
-rsGE C 1 26: Loi sur la Haute école spécialisée de Suisse occidentale – Genève (LHES-SO-GE) ...
-6 Les articles 20, 24, 25, 27 et 28 de la loi sur l’organisation des institutions de droit public, du 22 septembre
+rsGE C 1 26: Loi sur la Haute école spécialisée de Suisse occidentale – Genève (LHES-SO-GE)
+5 Les articles 15 à 17, 19 à 21, 23 à 25, 27 et 28 de la loi sur l’organisation des institutions de droit public, du
 
+22 septembre 2017, sont applicables au conseil d’orientation stratégique et au comité d’éthique et de
+déontologie.(4)
+6 Les articles 20, 24, 25, 27 et 28 de la loi sur l’organisation des institutions de droit public, du 22 septembre
 2017, sont applicables aux conseils académiques. Les articles 15 à 17, 19, 21 et 23 de la loi sur l’organisation
 des institutions de droit public, du 22 septembre 2017, sont applicables aux représentantes et aux représentants
 externes des conseils académiques.(4)
@@ -400,13 +401,13 @@ h) assurer la qualité des formations dispensées et celle des formations contin
 i) exercer la surveillance des activités de recherche et développement ainsi que des mandats de prestations
 et favoriser le transfert de technologies;
 j) encourager la mise en œuvre de projets transversaux avec les différentes écoles;
+Source SILGENEVE PUBLIC, 6
+
+rsGE C 1 26: Loi sur la Haute école spécialisée de Suisse occidentale – Genève (LHES-SO-GE)
 k) initier puis assurer le développement des collaborations avec d’autres institutions, notamment l’université,
 aux niveaux régional, national et international;
 l) définir la stratégie de communication globale et assurer la cohérence de la communication des différentes
 écoles;
-Source SILGENEVE PUBLIC, 6
-
-rsGE C 1 26: Loi sur la Haute école spécialisée de Suisse occidentale – Genève (LHES-SO-GE) ...
 m) élaborer et adopter les règlements internes sur le personnel et les finances ainsi que le règlement
 d’organisation, sous réserve de l’approbation du Conseil d’Etat;
 n) adopter la charte éthique et déontologique de la HES-SO Genève;
@@ -470,13 +471,14 @@ d) donner son préavis sur la nomination de la directrice générale ou du direc
 Conseil d’Etat;
 e) donner son préavis sur la charte éthique et déontologique;
 f) se prononcer à titre consultatif sur tous les objets dont il est saisi.
+Source SILGENEVE PUBLIC, 7
+
+rsGE C 1 26: Loi sur la Haute école spécialisée de Suisse occidentale – Genève (LHES-SO-GE)
 3 Le conseil représentatif reçoit toutes informations utiles, en particulier les rapports d’évaluation internes ou
+
 externes concernant la HES-SO Genève.
 4 Le conseil représentatif, dans le cas des attributions fixées à l’alinéa 2, peut formuler des recommandations à
 l’intention du conseil de direction.
-Source SILGENEVE PUBLIC, 7
-
-rsGE C 1 26: Loi sur la Haute école spécialisée de Suisse occidentale – Genève (LHES-SO-GE) ...
 
 Section 5
 
@@ -540,13 +542,14 @@ d) 1 membre du personnel administratif et technique élu par ses pairs;
 e) 1 étudiante ou 1 étudiant élu par ses pairs avec 1 suppléante ou 1 suppléant qui peut participer aux
 séances avec voix consultative lorsque le titulaire siège.
 La présidence du conseil académique est assurée par un membre externe désigné par le Conseil d’Etat.
-2 La direction de l’école participe aux séances avec voix consultative.
-3 Les attributions du conseil académique sont les suivantes :
-a) se prononcer sur l’orientation stratégique de la politique de développement et de la politique de recherche
-de l’école;
 Source SILGENEVE PUBLIC, 8
 
-rsGE C 1 26: Loi sur la Haute école spécialisée de Suisse occidentale – Genève (LHES-SO-GE) ...
+rsGE C 1 26: Loi sur la Haute école spécialisée de Suisse occidentale – Genève (LHES-SO-GE)
+2 La direction de l’école participe aux séances avec voix consultative.
+3 Les attributions du conseil académique sont les suivantes :
+
+a) se prononcer sur l’orientation stratégique de la politique de développement et de la politique de recherche
+de l’école;
 b) préaviser l’engagement de la directrice ou du directeur de l’école à l’attention de la directrice générale ou
 du directeur général de la HES-SO Genève;
 c) renforcer le tissu social, économique, sanitaire et culturel de la région ainsi que les liens avec les différents
@@ -607,16 +610,16 @@ vigueur de nouveaux statuts.
 5 La fondation HEM-CSMG adapte ses statuts aux dispositions de la HES-SO Genève et de la convention
 intercantonale en matière de gestion et de ressources financières, ainsi qu’en ce qui concerne sa participation
 dans les organes de la HES-SO Genève.
+Source SILGENEVE PUBLIC, 9
+
+rsGE C 1 26: Loi sur la Haute école spécialisée de Suisse occidentale – Genève (LHES-SO-GE)
 6 La Fondation HEM-CSMG conclut avec le Conseil d’Etat une convention portant sur l’intégration progressive
+
 en son sein de la Haute école d’art et de design.
 7 Le Conseil de fondation de la HEM-CSMG exerce les compétences du conseil académique.
 8 L’article 12 de la loi sur l’organisation des institutions de droit public, du 22 septembre 2017, est applicable à
 la fondation HEM-CSMG.(2)
-Source SILGENEVE PUBLIC, 9
-
-rsGE C 1 26: Loi sur la Haute école spécialisée de Suisse occidentale – Genève (LHES-SO-GE) ...
 9 Les articles 20, 24, 25, 27 et 28 de la loi sur l’organisation des institutions de droit public, du 22 septembre
-
 2017, sont applicables au conseil de fondation de la HEM-CSMG. Les articles 15 à 17, 19, 21 et 23 de la loi sur
 l’organisation des institutions de droit public, du 22 septembre 2017, sont applicables aux représentantes et
 aux représentants externes du conseil de fondation de la HEM-CSMG.(4)
@@ -660,14 +663,16 @@ C 1 26
 
 Intitulé
 
-L sur la Haute école spécialisée de
-Suisse occidentale – Genève
+L sur la Haute école spécialisée
+de Suisse occidentale – Genève
 Modifications :
 1. n.t. : 19/1, 19/3
-2. n. : 23/4, 23/5, 23/6, 38/8, 38/9; n.t. : 18/2
+2. n. : 23/4, 23/5, 23/6, 38/8, 38/9; n.t. :
+18/2
 3. n.t. : rectification selon 7C/1, B 2 05 (1/3)
 4. n.t. : 18/2, 23/4, 23/5, 23/6, 38/9
 5. n. : 22/6, 22/7; n.t. : 22/5
+6. n.t. : 3/2
 
 Date
 d'adoption
@@ -681,14 +686,21 @@ vigueur
 
 17.09.2015
 22.09.2017
-04.09.2018
-23.11.2018
-10.04.2019
 
 01.01.2016
 01.05.2018
+
+04.09.2018
+23.11.2018
+10.04.2019
+23.03.2023
+
 04.09.2018
 26.01.2019
 08.06.2019
-
+01.07.2023
 Source SILGENEVE PUBLIC, 10
+
+rsGE C 1 26: Loi sur la Haute école spécialisée de Suisse occidentale – Genève (LHES-SO-GE)
+
+Source SILGENEVE PUBLIC, 11
