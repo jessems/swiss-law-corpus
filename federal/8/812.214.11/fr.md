@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Ordonnance de l'Institut suisse des produits thérapeutiques du 9 novembre 2001 concernant l'édiction de la pharmacopée et la reconnaissance d'autres pharmacopées"
 lang: "fr"
-version: "2023-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20230401/fr/xml/fedlex-data-admin-ch-eli-cc-2001-443-20230401-fr-xml-4.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20230701/fr/xml/fedlex-data-admin-ch-eli-cc-2001-443-20230701-fr-xml-7.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>de l’Institut suisse des produits thérapeutiques concernant l’édiction de la pharmacopée et la reconnaissance d’autres pharmacopées<sup>[^1]</sup>
 
-du 9 novembre 2001 (État le 1<sup>er</sup> avril 2023)
+du 9 novembre 2001 (État le 1<sup>er</sup> juillet 2023)
 
 Le Conseil de l’Institut suisse des produits thérapeutiques (Conseil de l’Institut),
 
@@ -25,8 +25,8 @@ arrête:
 
 Sont reconnus au titre de pharmacopée:
 
-- a. la *Pharmacopoea Europaea,* 11<sup>e</sup> édition<sup>[^7]</sup> (Ph. Eur. 11) de novembre 2021 et le supplément 11.1 à la *Pharmacopoea Europaea* de mars 2022;
-- b. la *Pharmacopoea Helvetica,* 12<sup>e</sup> édition<sup>[^8]</sup> (Ph. Helv. 12) d’août 2022.
+- a. la *Pharmacopoea Europaea,* 11<sup>e</sup> édition[^7] (Ph. Eur. 11) de novembre 2021, le supplément 11.1 à la *Pharmacopoea Europaea* de mars 2022 et le supplément 11.2 à la *Pharmacopoea Europaea* de juin 2022;
+- b. la *Pharmacopoea Helvetica,* 12<sup>e</sup> édition[^8] (Ph. Helv. 12) d’août 2022.
 
 ###### Art. 1a[^9] Pharmacopées reconnues
 
@@ -53,10 +53,10 @@ Sont reconnues au titre de pharmacopées ou de portions de pharmacopées spécia
 [^3]: [RO 2001 3399; 2004 4037 ch. I 2; 2006 2945; 2007 1469 annexe 4 ch. 40, 1847 annexe 3 ch. 2, 1961 annexe 7 ch. 1, 5651 ch. II 2; 2010 4031; 2011 2561 art. 87 ch. 1; 2015 1497 art. 27 ch. 2, 1901 ch. II; 2016 1171 ch. I 3; 2017 2785, 5935 annexe ch. 2; 2018 3577 annexe 6 ch. II 3. RO 2018 5029 annexe 8 ch. I]. Voir actuellement l’O du 14 nov. 2018 (RS 812.212.1).
 [^4]: [RO 2001 3025. RO 2018 3577 annexe 6 ch. I 3]
 [^5]: Nouvelle teneur selon l’annexe 7 ch. I de l’O du 22 juin 2006 sur les médicaments complémentaires et les phytomédicaments, en vigueur depuis le 1er oct. 2006 (RO 2006 3641).
-[^6]: Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 16 sept. 2022, en vigueur depuis le 1er avr. 2023 (RO 2022 581).
+[^6]: Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 10 mars 2023, en vigueur depuis le 1er juil. 2023 (RO 2023 145).
 [^7]: Les versions originales de la Pharmacopoea Europaea sont publiées par le Conseil de l’Europe. L’édition originale française peut être obtenue auprès de l’Office fédéral des constructions et de la logistique (OFCL), Vente des publications fédérales, 3003 Berne, www.publicationsfederales.admin.ch, aux conditions fixées par l’ordonnance du 19 nov. 2014 sur les émoluments relatifs aux publications (OEmol-Publ; RS 172.041.11). Jusqu’à la publication de la version allemande, les épreuves des textes en langue allemande peuvent être obtenues auprès de la division Pharmacopée de l’Institut suisse des produits thérapeutiques (Swissmedic).
 [^8]: La Pharmacopoea Helvetica est publiée par Swissmedic et peut être téléchargée à l’adresse: www.phhelv.ch ou obtenue auprès de l’OFCL, Vente des publications fédérales, 3003 Berne, www.publicationsfederales.admin.ch, aux conditions fixées par l’OEmol-Publ.
 [^9]: Introduit par l’annexe 7 ch. I de l’O du 22 juin 2006 sur les médicaments complémentaires et les phytomédicaments, en vigueur depuis le 1er oct. 2006 (RO 2006 3641).
 [^10]: Cette pharmacopée peut être obtenue auprès de Deutscher Apotheker Verlag Stuttgart à l’adresse www.dav-buchhandlung.de ou de Govi-Verlag - Pharmazeutischer Verlag GmbH Eschborn à l’adresse www.govi.de.
-[^11]: Cette pharmacopée peut être téléchargée gratuitement sur le site Internet de l’ansm à l’adresse http://ansm.sante.fr/Mediatheque/Publications/Pharmacopee-francaise-Plan-Preambule-index.
+[^11]: Cette pharmacopée peut être téléchargée gratuitement sur le site Internet de l’ansm à l’adresse https://ansm.sante.fr/Mediatheque/Publications/Pharmacopee-francaise-Plan-Preambule-index.
 [^12]: Cette pharmacopée peut être obtenue auprès de la British Association of Homoeopathic Manufacturers, The Old Vicarage, 65 Church Street, Langham, Rutland LEI57JE, Royaume-Uni, ISBN 0-9521708-1-7.
