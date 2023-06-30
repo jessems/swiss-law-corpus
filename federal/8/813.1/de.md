@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/724"
 title: "Bundesgesetz vom 15. Dezember 2000 über den Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikaliengesetz, ChemG)"
 short: "ChemG"
 lang: "de"
-version: "2017-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/724/20170101/de/xml/fedlex-data-admin-ch-eli-cc-2004-724-20170101-de-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/724/20230701/de/xml/fedlex-data-admin-ch-eli-cc-2004-724-20230701-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Bundesgesetz <br>über den Schutz vor gefährlichen Stoffen <br>und Zubereitunge
 
 (Chemikaliengesetz, ChemG)
 
-vom 15. Dezember 2000 (Stand am 1. Januar 2017)
+vom 15. Dezember 2000 (Stand am 1. Juli 2023)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf die Artikel 95 Absatz 1, 110 Absatz 1 Buchstabe a und 118 Absatz 2 Buchstabe a der Bundesverfassung[^1],<br>nach Einsicht in die Botschaft des Bundesrates vom 24. November 1999[^2],
+gestützt auf die Artikel 95 Absatz 1, 110 Absatz 1 Buchstabe a und 118 Absatz 2 Buchstabe a der Bundesverfassung[^1], <br>nach Einsicht in die Botschaft des Bundesrates vom 24. November 1999[^2],
 
 beschliesst:
 
@@ -492,17 +492,17 @@ Vertrauliche Angaben dürfen an ausländische Behörden und Institutionen sowie 
 
 Der Bundesrat setzt die Gebühren für den Vollzug durch die Bundesbehörden fest. Er kann Ausnahmen von der Gebührenpflicht vorsehen.
 
-# 6. Kapitel: ...
+# 6. Kapitel: …
 
 ###### Art. 48[^7]
 
-# 7. Kapitel: Strafbestimmungen[^8]
+# 7. Kapitel: Strafbestimmungen
 
-###### Art. 49 Vergehen
+###### Art. 49 Verbrechen und Vergehen[^8]
 
 <sup>1</sup>
 
-Mit Gefängnis oder mit Busse bis zu 200 000 Franken wird bestraft, wer als Herstellerin vorsätzlich:
+Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer als Herstellerin vorsätzlich:[^9]
 
 - a. Stoffe oder Zubereitungen für eine Verwendung in Verkehr bringt, von welcher sie weiss oder wissen muss, dass diese das Leben oder die Gesundheit unmittelbar gefährdet (Art. 5 Abs. 1);
 - b. Stoffe oder Zubereitungen nicht richtig einstuft, verpackt oder kennzeichnet (Art. 5 Abs. 1) oder kein Sicherheitsdatenblatt erstellt oder darin unrichtige oder unvollständige Angaben macht (Art. 7);
@@ -515,11 +515,11 @@ Mit Gefängnis oder mit Busse bis zu 200 000 Franken wird bestraft, wer als Hers
 - e. stoffbezogene Vorschriften missachtet (Art. 19 Abs. 2 Bst. a–c, e und g);
 - f. gegen Massnahmen verstösst, die in Anwendung der Schutzklausel angeordnet worden sind (Art. 41).
 
-<sup>2</sup> Die Strafe ist Gefängnis bis zu fünf Jahren oder Busse bis zu 500 000 Franken, wenn durch Vergehen nach Absatz 1 Menschen in schwere Gefahr gebracht werden.
+<sup>2</sup> …[^10]
 
 <sup>3</sup>
 
-Mit Gefängnis oder mit Busse wird bestraft, wer vorsätzlich:
+Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer vorsätzlich:[^11]
 
 - a. gefährliche Stoffe oder Zubereitungen in Verkehr bringt, ohne den Abnehmer oder die Abnehmerin vorschriftsgemäss über die Eigenschaften der Stoffe oder Zubereitungen oder die erforderlichen Vorsichts- und Schutzmassnahmen zu informieren oder ohne dem Abnehmer oder der Abnehmerin ein Sicherheitsdatenblatt abzugeben (Art. 7);
 - b. die Sorgfaltspflicht beim Umgang mit gefährlichen Stoffen oder Zubereitungen verletzt und dadurch wissentlich das Leben oder die Gesundheit anderer Menschen gefährdet (Art. 8, Art. 21, Art. 23 und Art. 25 Abs. 1);
@@ -531,15 +531,15 @@ Mit Gefängnis oder mit Busse wird bestraft, wer vorsätzlich:
 - h. die Schweigepflicht verletzt (Art. 30 Abs. 4, Art. 43 und Art. 44);
 - i. gegen Massnahmen verstösst, die in Anwendung der Schutzklausel angeordnet worden sind (Art. 41).
 
-<sup>4</sup> Die Strafe ist Gefängnis bis zu fünf Jahren oder Busse bis zu 100 000 Franken, wenn durch Vergehen nach Absatz 3 Menschen in schwere Gefahr gebracht werden.
+<sup>4</sup> Die Strafe ist Freiheitsstrafe bis zu zehn Jahren oder Geldstrafe, wenn durch eine Handlung nach Absatz 1 oder 3 Menschen in schwere Gefahr gebracht werden.[^12]
 
-<sup>5</sup> Wer fahrlässig handelt, wird mit Gefängnis bis zu einem Jahr oder mit Busse bis zu 100 000 Franken für Vergehen nach Absatz 1 beziehungsweise mit Gefängnis bis zu sechs Monaten oder mit Busse für Vergehen nach Absatz 3 bestraft.
+<sup>5</sup> Wer fahrlässig handelt, wird mit Geldstrafe bestraft.[^13]
 
 ###### Art. 50 Übertretungen
 
 <sup>1</sup>
 
-Mit Haft oder mit Busse bis zu 20 000 Franken wird bestraft, wer vorsätzlich:
+Mit Busse bis zu 20 000 Franken wird bestraft, wer vorsätzlich:[^14]
 
 - a. Vorschriften über die Selbstkontrolle verletzt (Art. 5);
 - b. die Sorgfaltspflicht beim Umgang mit Stoffen oder Zubereitungen verletzt (Art. 8, Art. 21, Art. 23 und Art. 25 Abs. 1);
@@ -553,17 +553,20 @@ Mit Haft oder mit Busse bis zu 20 000 Franken wird bestraft, wer vorsätzlich:
 
 <sup>2</sup> Wer fahrlässig handelt, wird mit Busse bestraft.
 
-<sup>3</sup> Soweit nicht eine strafbare Handlung nach Absatz 1 oder Artikel 49 vorliegt, kann der Bundesrat für Widerhandlungen gegen seine Ausführungsbestimmungen Haft oder Busse bis zu 20 000 Franken bei vorsätzlicher Begehung beziehungsweise Busse bei fahrlässiger Begehung androhen.
+<sup>3</sup>
+
+Soweit nicht eine strafbare Handlung nach Absatz 1 oder nach Artikel 49 vorliegt, kann der Bundesrat für Widerhandlungen gegen seine Ausführungsbestimmungen androhen:
+
+- a. Busse bis zu 20 000 Franken bei vorsätzlicher Begehung;
+- b. Busse bei fahrlässiger Begehung.[^15]
 
 <sup>4</sup> Versuch und Gehilfenschaft sind strafbar.
 
-<sup>5</sup> In besonders leichten Fällen kann auf Strafverfolgung und Bestrafung verzichtet werden.
-
-<sup>6</sup> Eine Übertretung verjährt in zwei Jahren, die Strafe einer Übertretung in fünf Jahren.
+<sup>5</sup> und <sup>6</sup> …[^16]
 
 ###### Art. 51 Widerhandlungen in Geschäftsbetrieben
 
-Die Artikel 6 und 7 des Bundesgesetzes vom 22. März 1974[^9] über das Verwaltungsstrafrecht gelten für strafbare Handlungen nach diesem Gesetz.
+Die Artikel 6 und 7 des Bundesgesetzes vom 22. März 1974[^17] über das Verwaltungsstrafrecht gelten für strafbare Handlungen nach diesem Gesetz.
 
 ###### Art. 52 Strafverfolgung und Strafanzeige
 
@@ -579,7 +582,7 @@ Die Aufhebung und die Änderung bisherigen Rechts wird im Anhang geregelt.
 
 ###### Art. 54 Übergangsbestimmungen
 
-<sup>1</sup> Die Daten, die nach bisherigem Recht von der toxikologischen Dokumentationsstelle (Art. 18 des Giftgesetzes vom 21. März 1969[^10]) erhoben worden sind, insbesondere diejenigen der Giftliste (Art. 4 des Giftgesetzes), dürfen in das Produkteregister (Art. 27) übernommen und weiterverwendet werden, soweit sie für den Vollzug dieses Gesetzes von Bedeutung sind.
+<sup>1</sup> Die Daten, die nach bisherigem Recht von der toxikologischen Dokumentationsstelle (Art. 18 des Giftgesetzes vom 21. März 1969[^18]) erhoben worden sind, insbesondere diejenigen der Giftliste (Art. 4 des Giftgesetzes), dürfen in das Produkteregister (Art. 27) übernommen und weiterverwendet werden, soweit sie für den Vollzug dieses Gesetzes von Bedeutung sind.
 
 <sup>2</sup> Stoffe und Zubereitungen, die nach bisherigem Recht verpackt und gekennzeichnet sind, dürfen nach Inkrafttreten dieses Gesetzes von der Herstellerin noch während eines Jahres im Inland in Verkehr gebracht und während zwei Jahren an die Endverbraucherin oder den Endverbraucher abgegeben werden. Für diese Stoffe und Zubereitungen richtet sich die Bereitstellung und Abgabe von Sicherheitsdatenblättern nach dem bisherigen Recht.
 
@@ -595,7 +598,7 @@ Die Aufhebung und die Änderung bisherigen Rechts wird im Anhang geregelt.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. August 2005[^11]<br>Art. 19 Abs. 2 Bst. a und d, 34 Abs. 1 Bst. e, 38, 49 Abs. 3 Bst. e und Anhang Ziff. II 2 <br>(Art. 39 Abs. 1<sup>bis</sup>des Umweltschutzgesetzes): 1. Januar 2005[^12]
+Datum des Inkrafttretens: 1. August 2005[^19]<br>Art. 19 Abs. 2 Bst. a und d, 34 Abs. 1 Bst. e, 38, 49 Abs. 3 Bst. e und Anhang Ziff. II 2 <br>(Art. 39 Abs. 1<sup>bis</sup>des Umweltschutzgesetzes): 1. Januar 2005[^20]
 
 Anhang
 
@@ -603,13 +606,13 @@ Anhang
 
 I
 
-Das Giftgesetz vom 21. März 1969[^13] wird aufgehoben.
+Das Giftgesetz vom 21. März 1969[^21] wird aufgehoben.
 
 II
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
 
-...[^14]
+…[^22]
 
 [^1]: SR 101
 [^2]: BBl 2000 687
@@ -618,10 +621,18 @@ Die nachstehenden Bundesgesetze werden wie folgt geändert:
 [^5]: Die Änd. gemäss BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit 1. Jan. 2017, betrifft nur den französischen und den italienischen Text (AS 2016 689; BBl 2013 3729).
 [^6]: SR 946.51
 [^7]: Aufgehoben durch Anhang Ziff. 90 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^8]: Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung von Art. 333 Abs. 2-6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
-[^9]: SR 313.0
-[^10]: [AS 1972 430, 1977 2249 Ziff. I 541, 1982 1676 Anhang Ziff. 10, 1984 1122 Art. 66 Ziff. 4, 1985 660 Ziff. I 41, 1991 362 Ziff. II 403, 1997 1155 Anhang Ziff. 4, 1998 3033 Anhang Ziff. 7]
-[^11]: V vom 18. Mai 2005 (AS 2005 2293).
-[^12]: BRB vom 10. Nov. 2004
-[^13]: [AS 1972 430, 1977 2249 Ziff. I 541, 1982 1676 Anhang Ziff. 10, 1984 1122 Art. 66 Ziff. 4, 1985 660 Ziff. I 41, 1991 362 Ziff. II 403, 1997 1155 Anhang Ziff. 4, 1998 3033 Anhang Ziff. 7]
-[^14]: Die Änderungen können unter AS 2004 4763 konsultiert werden.
+[^8]: Fassung gemäss Ziff. I 31 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^9]: Fassung gemäss Ziff. I 31 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^10]: Aufgehoben durch Ziff. I 31 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, mit Wirkung seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^11]: Fassung gemäss Ziff. I 31 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^12]: Fassung gemäss Ziff. I 31 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^13]: Fassung gemäss Ziff. I 31 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^14]: Fassung gemäss Ziff. I 31 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^15]: Fassung gemäss Ziff. I 31 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, in Kraft seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^16]: Aufgehoben durch Ziff. I 31 des BG vom 17. Dez. 2021 über die Harmonisierung der Strafrahmen, mit Wirkung seit 1. Juli 2023 (AS 2023 259; BBl 2018 2827).
+[^17]: SR 313.0
+[^18]: [AS 1972 430; 1977 2249 Ziff. I 541; 1982 1676 Anhang Ziff. 10; 1984 1122 Art. 66 Ziff. 4; 1985 660 Ziff. I 41; 1991 362 Ziff. II 403; 1997 1155 Anhang Ziff. 4; 1998 3033 Anhang Ziff. 7]
+[^19]: V vom 18. Mai 2005 (AS 2005 2293).
+[^20]: BRB vom 10. Nov. 2004
+[^21]: [AS 1972 430; 1977 2249 Ziff. I 541; 1982 1676 Anhang Ziff. 10; 1984 1122 Art. 66 Ziff. 4; 1985 660 Ziff. I 41; 1991 362 Ziff. II 403; 1997 1155 Anhang Ziff. 4; 1998 3033 Anhang Ziff. 7]
+[^22]: Die Änderungen können unter AS 2004 4763 konsultiert werden.
