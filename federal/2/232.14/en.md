@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1955/871_893_899"
 title: "Federal Act of 25 June 1954 on Patents for Inventions (Patents Act, PatA)"
 short: "PatA"
 lang: "en"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1955/871_893_899/20220101/en/xml/fedlex-data-admin-ch-eli-cc-1955-871_893_899-20220101-en-xml-2.xml"
+version: "2023-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1955/871_893_899/20230701/en/xml/fedlex-data-admin-ch-eli-cc-1955-871_893_899-20230701-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act<br>on Patents for Inventions
 
 (Patents Act, PatA)[^1]
 
-of 25 June 1954 (Status as of 1 January 2022)
+of 25 June 1954 (Status as of 1 July 2023)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -1126,21 +1126,21 @@ Any person requesting preliminary measures may, in particular, request that the 
 
 <sup>2</sup> The right to file a complaint shall lapse after six months from the day on which the injured party became aware of the identity of the offender.
 
-<sup>3</sup> If the offender acts for commercial gain, he shall be prosecuted *ex officio*. The penalty is a custodial sentence not exceeding five years or a monetary penalty. The custodial sentence shall be combined with a monetary penalty.[^183]
+<sup>3</sup> If the offender acts for commercial gain, he shall be prosecuted *ex officio*. The penalty is a custodial sentence not exceeding five years or a monetary penalty. …[^183] [^184]
 
 #### II. False information concerning the source
 
-###### Art. 81a[^184]
+###### Art. 81a[^185]
 
 <sup>1</sup> Any person who wilfully provides false information under Article 49*a* is liable to a fine of up to 100,000 francs.
 
 <sup>2</sup> The court may order the publication of the judgment.
 
-#### III. False patent marking<sup>[^185]</sup>
+#### III. False patent marking<sup>[^186]</sup>
 
 ###### Art. 82
 
-<sup>1</sup> Any person who wilfully offers for sale or distributes his business documents, notices or advertisements of any nature, products or goods bearing a designation that creates the erroneous belief that the products or goods have patent protection is liable to a fine.[^186]
+<sup>1</sup> Any person who wilfully offers for sale or distributes his business documents, notices or advertisements of any nature, products or goods bearing a designation that creates the erroneous belief that the products or goods have patent protection is liable to a fine.[^187]
 
 <sup>2</sup> The court may order the publication of the judgment.
 
@@ -1148,13 +1148,13 @@ Any person requesting preliminary measures may, in particular, request that the 
 
 ###### Art. 83
 
-The general provisions of the Swiss Criminal Code[^187] apply unless this Act provides otherwise.
+The general provisions of the Swiss Criminal Code[^188] apply unless this Act provides otherwise.
 
 ### B<sup>bis</sup>. Infringements in businesses
 
-###### Art. 83a[^188]
+###### Art. 83a[^189]
 
-In the case of infringements within businesses committed by subordinates, agents or representatives, Articles 6 and 7 of the Federal Act of 22 March 1974[^189] on Administrative Criminal Law apply.
+In the case of infringements within businesses committed by subordinates, agents or representatives, Articles 6 and 7 of the Federal Act of 22 March 1974[^190] on Administrative Criminal Law apply.
 
 ### C. Place of jurisdiction
 
@@ -1178,37 +1178,37 @@ In the case of infringements within businesses committed by subordinates, agents
 
 ###### Art. 86
 
-<sup>1</sup> If the person under investigation pleads the nullity of the patent as a defence, the court may allow him an appropriate time limit within which to file a nullity action, giving appropriate notice of the penalty for failure to do so; if the patent has not been examined with regard to novelty and inventive step and if the court has any doubt as to the validity of the patent, or if the person under investigation has provided *prima facie* evidence that the defence of nullity of the patent appears justified, the court may allow the injured party an appropriate period within which to file an action for declaration of the validity of the patent, likewise giving appropriate notice of the penalty for failure to do so.[^190]
+<sup>1</sup> If the person under investigation pleads the nullity of the patent as a defence, the court may allow him an appropriate time limit within which to file a nullity action, giving appropriate notice of the penalty for failure to do so; if the patent has not been examined with regard to novelty and inventive step and if the court has any doubt as to the validity of the patent, or if the person under investigation has provided *prima facie* evidence that the defence of nullity of the patent appears justified, the court may allow the injured party an appropriate period within which to file an action for declaration of the validity of the patent, likewise giving appropriate notice of the penalty for failure to do so.[^191]
 
 <sup>2</sup> Where the action is raised within the stated period, the criminal proceedings shall be suspended until a final decision on the action has been issued; the limitation period for prosecution is suspended during this time.
 
-<sup>3</sup> …[^191]
+<sup>3</sup> …[^192]
 
-## Section 4[^192] Assistance Provided by the Federal Office for Customs and Border Security[^193]
+## Section 4[^193] Assistance Provided by the Federal Office for Customs and Border Security[^194]
 
 ### A. Notification of suspicious goods
 
 ###### Art. 86a
 
-<sup>1</sup> The Federal Office for Customs and Border Security is authorised to notify the proprietor of a patent that is valid in Switzerland if there is any suspicion that goods that infringe that patent may imminently be brought into or taken out of Swiss customs territory.[^194]
+<sup>1</sup> The Federal Office for Customs and Border Security (FOCBS) is authorised to notify the proprietor of a patent that is valid in Switzerland if there is any suspicion that goods that infringe that patent may imminently be brought into or taken out of Swiss customs territory.[^195]
 
-<sup>2</sup> In such cases, the Federal Office for Customs and Border Security is authorised to withhold the goods for three working days in order that the person entitled may file an application in accordance with Article 86*b* paragraph 1.
+<sup>2</sup> In such cases, the FOCBS is authorised to withhold the goods for three working days in order that the person entitled may file an application in accordance with Article 86*b* paragraph 1.
 
 ### B. Application for assistance
 
 ###### Art. 86b
 
-<sup>1</sup> If the proprietor or a licensee of a patent that is valid in Switzerland entitled to institute proceedings has clear indications that goods which infringe that patent may imminently be brought into or taken out of Swiss customs territory, he may request the Federal Office for Customs and Border Security in writing to refuse the release of the goods.[^195]
+<sup>1</sup> If the proprietor or a licensee of a patent that is valid in Switzerland entitled to institute proceedings has clear indications that goods which infringe that patent may imminently be brought into or taken out of Swiss customs territory, he may request the FOCBS in writing to refuse the release of the goods.[^196]
 
-<sup>2</sup> The applicant must provide all the information available to him that is necessary for the Federal Office for Customs and Border Security’s decision; this includes a precise description of the goods.
+<sup>2</sup> The applicant must provide all the information available to him that is necessary for the FOCBS’s decision; this includes a precise description of the goods.
 
-<sup>3</sup> The Federal Office for Customs and Border Security shall make the final decision on the application. It may charge a fee to cover the administrative costs.
+<sup>3</sup> The FOCBS shall make the final decision on the application. It may charge a fee to cover the administrative costs.
 
 ### C. Withholding of goods
 
 ###### Art. 86c
 
-<sup>1</sup> If the Federal Office for Customs and Border Security, as a result of an application under Article 86*b* paragraph 1, has grounds to suspect that certain goods intended to be brought into or taken out of Swiss customs territory infringe a patent valid in Switzerland, then it shall notify the applicant and the declarant, holder or owner of the goods accordingly.[^196]
+<sup>1</sup> If the FOCBS, as a result of an application under Article 86*b* paragraph 1, has grounds to suspect that certain goods intended to be brought into or taken out of Swiss customs territory infringe a patent valid in Switzerland, then it shall notify the applicant and the declarant, holder or owner of the goods accordingly.[^197]
 
 <sup>2</sup> It shall withhold the goods for a maximum of ten working days from the time of notification pursuant to paragraph 1, so that the applicant may obtain preliminary measures.
 
@@ -1218,7 +1218,7 @@ In the case of infringements within businesses committed by subordinates, agents
 
 ###### Art. 86d
 
-<sup>1</sup> While the goods are being withheld, the Federal Office for Customs and Border Security is authorised to hand over or deliver to the applicant, on request, samples for examination or to permit the applicant to inspect the goods being withheld.
+<sup>1</sup> While the goods are being withheld, the FOCBS is authorised to hand over or deliver to the applicant, on request, samples for examination or to permit the applicant to inspect the goods being withheld.
 
 <sup>2</sup> The samples are collected and delivered at the expense of the applicant.
 
@@ -1228,11 +1228,11 @@ In the case of infringements within businesses committed by subordinates, agents
 
 ###### Art. 86e
 
-<sup>1</sup> At the same time as notification is made in accordance with Article 86*c* paragraph 1, the Federal Office for Customs and Border Security shall inform the declarant, holder or owner of the goods of the possible handover of samples or the opportunity to inspect them in accordance with Article 86*d* paragraph 1.
+<sup>1</sup> At the same time as notification is made in accordance with Article 86*c* paragraph 1, the FOCBS shall inform the declarant, holder or owner of the goods of the possible handover of samples or the opportunity to inspect them in accordance with Article 86*d* paragraph 1.
 
 <sup>2</sup> The declarant, holder or owner may request to be present at the inspection in order to safeguard his manufacturing or trade secrets.
 
-<sup>3</sup> The Federal Office for Customs and Border Security may refuse to hand over samples on a reasoned request from the declarant, holder or owner.
+<sup>3</sup> The FOCBS may refuse to hand over samples on a reasoned request from the declarant, holder or owner.
 
 ### F. Application for destruction of the goods
 
@@ -1240,9 +1240,9 @@ In the case of infringements within businesses committed by subordinates, agents
 
 ###### Art. 86f
 
-<sup>1</sup> When making an application under Article 86*b* paragraph 1, the applicant may submit a written request to the Federal Office for Customs and Border Security to destroy the goods.
+<sup>1</sup> When making an application under Article 86*b* paragraph 1, the applicant may submit a written request to the FOCBS to destroy the goods.
 
-<sup>2</sup> If an application for destruction is made, the Federal Office for Customs and Border Security shall notify the declarant, holder or owner of the goods accordingly as part of the notification made under Article 86*c* paragraph 1.
+<sup>2</sup> If an application for destruction is made, the FOCBS shall notify the declarant, holder or owner of the goods accordingly as part of the notification made under Article 86*c* paragraph 1.
 
 <sup>3</sup> The application for destruction does not result in the time limits for obtaining preliminary measures under Article 86*c* paragraphs 2 and 3 being extended.
 
@@ -1258,7 +1258,7 @@ In the case of infringements within businesses committed by subordinates, agents
 
 ###### Art. 86h
 
-Before the destruction of the goods, the Federal Office for Customs and Border Security shall remove samples and hold them in safekeeping as evidence in any actions for damages.
+Before the destruction of the goods, the FOCBS shall remove samples and hold them in safekeeping as evidence in any actions for damages.
 
 #### IV. Damages
 
@@ -1280,105 +1280,105 @@ Before the destruction of the goods, the Federal Office for Customs and Border S
 
 ###### Art. 86k
 
-<sup>1</sup> If it is anticipated that withholding the goods may lead to a loss being incurred, the Federal Office for Customs and Border Security may make the withholding of the goods dependent on the applicant providing them with an accountability statement. As an alternative to this statement and where justified by the circumstances, the Federal Office for Customs and Border Security may request the applicant to provide appropriate security.
+<sup>1</sup> If it is anticipated that withholding the goods may lead to a loss being incurred, the FOCBS may make the withholding of the goods dependent on the applicant providing them with an accountability statement. As an alternative to this statement and where justified by the circumstances, the FOCBS may request the applicant to provide appropriate security.
 
 <sup>2</sup> The applicant shall be liable for any losses incurred from withholding the goods and from collecting the samples if preliminary measures are not ordered or prove to be unjustified.
 
 # Fourth Title …
 
-###### Art. 87−90[^197]
+###### Art. 87−90[^198]
 
-###### Art. 91–94[^198]
+###### Art. 91–94[^199]
 
-###### Art. 95[^199]
+###### Art. 95[^200]
 
-###### Art. 96−101[^200]
+###### Art. 96−101[^201]
 
-###### Art. 102 and 103[^201]
+###### Art. 102 and 103[^202]
 
-###### Art. 104−106[^202]
+###### Art. 104−106[^203]
 
-###### Art. 106a[^203]
+###### Art. 106a[^204]
 
-###### Art. 107 and 108[^204]
+###### Art. 107 and 108[^205]
 
-# Fifth Title European Patent Applications and European Patents[^205]
+# Fifth Title European Patent Applications and European Patents[^206]
 
-## Section 1 Applicable Law[^206]
+## Section 1 Applicable Law[^207]
 
 ### Scope of the Act; Relation to the European Patent Convention
 
-###### Art. 109[^207]
+###### Art. 109[^208]
 
 <sup>1</sup> This Title applies to European patent applications and European patents with effect in Switzerland.
 
-<sup>2</sup> The other provisions of this Act apply except where the Convention of 5 October 1973[^208] on the Grant of European Patents (European Patent Convention) or this Title provides otherwise.
+<sup>2</sup> The other provisions of this Act apply except where the Convention of 5 October 1973[^209] on the Grant of European Patents (European Patent Convention) or this Title provides otherwise.
 
 <sup>3</sup> The text of the European Patent Convention that binds Switzerland takes precedence over this Act.
 
-## Section 2 Effects of the European Patent Application and the European Patent and Modifications concerning the Validity of the European Patent[^209]
+## Section 2 Effects of the European Patent Application and the European Patent and Modifications concerning the Validity of the European Patent[^210]
 
 ### A. Principle
 
-#### I. Effects<sup>[^210]</sup>
+#### I. Effects<sup>[^211]</sup>
 
-###### Art. 110[^211]
+###### Art. 110[^212]
 
 European patent applications for which a filing date has been assigned and European patents have the same effect in Switzerland as patent applications filed in due form with the IPI and patents granted by this Institute.
 
 #### II. Modifications concerning the validity of the patent
 
-###### Art. 110a[^212]
+###### Art. 110a[^213]
 
 A modification concerning the validity of a European patent due to a final decision resulting from a procedure before the European Patent Office has the same effect as a final judgment in a procedure in Switzerland.
 
 ### B. Provisional protection conferred by a European patent application
 
-###### Art. 111[^213]
+###### Art. 111[^214]
 
 <sup>1</sup> Published European patent applications do not confer on the applicant the protection conferred by Article 64 of the European Patent Convention.
 
 <sup>2</sup> However, the injured party may, in an action for damages, claim the loss or damage caused by the defendant from the moment at which the latter became aware of the content of the European patent application, but at the latest from the date of publication of the application by the European Patent Office.
 
-###### Art. 112–116[^214]
+###### Art. 112–116[^215]
 
-## Section 3 Administration of the European Patent[^215]
+## Section 3 Administration of the European Patent[^216]
 
 ### A. Register for European patents
 
-###### Art. 117[^216]
+###### Art. 117[^217]
 
 As soon as the mention of the grant of the European patent has been published in the European Patent Bulletin, the IPI shall record it in the Swiss Register of European Patents along with the particulars noted in the European Patent Register.
 
 ### B. Publications
 
-###### Art. 118[^217]
+###### Art. 118[^218]
 
 The Institute shall publish registrations made in the Swiss Register of European Patents.
 
-###### Art. 119[^218]
+###### Art. 119[^219]
 
-###### Art. 120[^219]
+###### Art. 120[^220]
 
-## Section 4 Conversion of the European Patent Application[^220]
+## Section 4 Conversion of the European Patent Application[^221]
 
 ### A. Grounds for conversion
 
-###### Art. 121[^221]
+###### Art. 121[^222]
 
 <sup>1</sup>
 
 The European patent application may be converted into a Swiss patent application:
 
-- a.[^222] in the case provided for in Article 135 paragraph 1 letter a of the European Patent Convention;
+- a.[^223] in the case provided for in Article 135 paragraph 1 letter a of the European Patent Convention;
 - b. in the case of failure to observe the time limit in accordance with Article 14 paragraph 2 of the European Patent Convention, where the original application was filed in Italian;
-- c.[^223] …
+- c.[^224] …
 
-<sup>2</sup> …[^224]
+<sup>2</sup> …[^225]
 
 ### B. Legal effects
 
-###### Art. 122[^225]
+###### Art. 122[^226]
 
 <sup>1</sup> Where the request for conversion is filed in due form and sent in good time to the IPI, the patent application is deemed to have been filed on the date of filing of the European patent application.
 
@@ -1388,25 +1388,25 @@ The European patent application may be converted into a Swiss patent application
 
 ### C. Translation
 
-###### Art. 123[^226]
+###### Art. 123[^227]
 
 Where the language in which the original text of the European patent application is written is not an official Swiss language, the IPI shall allow the patent applicant a time limit within which to file a translation in an official Swiss language.
 
 ### D. Reservation of the European Patent Convention
 
-###### Art. 124[^227]
+###### Art. 124[^228]
 
 <sup>1</sup> The provisions in force for Swiss patent applications apply to the patent application arising from the conversion, subject to Article 137 paragraph 1 of the European Patent Convention.
 
 <sup>2</sup> The claims of a patent application resulting from the conversion of a European patent may not be drafted in such a way that the extent of protection conferred by the patent is extended.
 
-## Section 5 Provisions for Protection under Civil and Criminal Law[^228]
+## Section 5 Provisions for Protection under Civil and Criminal Law[^229]
 
 ### A. Prohibition of double patenting
 
 #### I. Precedence of the European patent
 
-###### Art. 125[^229]
+###### Art. 125[^230]
 
 <sup>1</sup>
 
@@ -1419,7 +1419,7 @@ Where, for one and the same invention, a Swiss patent and a European patent with
 
 #### II. Precedence of the patent arising from the conversion
 
-###### Art. 126[^230]
+###### Art. 126[^231]
 
 <sup>1</sup> Where, for one and the same invention, a patent resulting from a Swiss or international patent application (Art. 131 et seq.) and a patent resulting from a converted European patent application have been granted to the same inventor or to his successor in title with the same filing or priority date, the first patent has no further effect from the date on which the patent resulting from the converted European patent application was granted.
 
@@ -1429,7 +1429,7 @@ Where, for one and the same invention, a Swiss patent and a European patent with
 
 #### I. Limitation of partial surrender
 
-###### Art. 127[^231]
+###### Art. 127[^232]
 
 A partial surrender of the European patent may not be requested so long as opposition to this patent may be filed with the European Patent Office or a final decision has not yet been taken with regard to an opposition, a limitation or a revocation.
 
@@ -1437,7 +1437,7 @@ A partial surrender of the European patent may not be requested so long as oppos
 
 ##### a. Civil litigation
 
-###### Art. 128[^232]
+###### Art. 128[^233]
 
 The court may suspend proceedings, and in particular defer judgment where:
 
@@ -1447,45 +1447,45 @@ The court may suspend proceedings, and in particular defer judgment where:
 
 ##### b. Criminal procedure
 
-###### Art. 129[^233]
+###### Art. 129[^234]
 
 <sup>1</sup> If, in the case under Article 86, the person under investigation pleads the nullity of the European patent as a defence, the court may allow him, insofar as opposition to the patent may still be filed with the European Patent Office or intervention in opposition proceedings is still permitted, an appropriate time limit for the filing of opposition or for intervention in opposition proceedings.
 
 <sup>2</sup> Article 86 paragraph 2 applies by analogy.
 
-## Section 6 Requests for Legal Cooperation by the European Patent Office[^234]
+## Section 6 Requests for Legal Cooperation by the European Patent Office[^235]
 
 ### Transmitting authority
 
-###### Art. 130[^235]
+###### Art. 130[^236]
 
 The Swiss Federal Institute of Intellectual Property shall receive requests for legal cooperation by the European Patent Office and transmit them to the competent authority.
 
-# Sixth Title International Patent Applications[^236]
+# Sixth Title International Patent Applications[^237]
 
-## Section 1 Applicable Law[^237]
+## Section 1 Applicable Law[^238]
 
 ### Scope of the Act; Relation to the Patent Cooperation Treaty
 
-###### Art. 131[^238]
+###### Art. 131[^239]
 
-<sup>1</sup> This Title applies to international applications under the Patent Cooperation Treaty of 19 June 1970[^239], for which the IPI acts as Receiving Office, Designated Office or Elected Office.[^240]
+<sup>1</sup> This Title applies to international applications under the Patent Cooperation Treaty of 19 June 1970[^240], for which the IPI acts as Receiving Office, Designated Office or Elected Office.[^241]
 
 <sup>2</sup> The other provisions of this Act apply except where the Patent Cooperation Treaty or this Title provide otherwise.
 
 <sup>3</sup> The text of the European Patent Convention that binds Switzerland takes precedence over this Act.
 
-## Section 2 Applications filed in Switzerland[^241]
+## Section 2 Applications filed in Switzerland[^242]
 
 ### A. Receiving Office
 
-###### Art. 132[^242]
+###### Art. 132[^243]
 
 The Institute acts as Receiving Office under Article 2 of the Patent Cooperation Treaty in respect of international applications filed by Swiss nationals or persons having their principal place of business or domicile in Switzerland.
 
 ### B. Procedure
 
-###### Art. 133[^243]
+###### Art. 133[^244]
 
 <sup>1</sup> The Patent Cooperation Treaty, supplemented by this Act, applies to the procedure before the IPI acting as Receiving Office.
 
@@ -1493,11 +1493,11 @@ The Institute acts as Receiving Office under Article 2 of the Patent Cooperation
 
 <sup>3</sup> Article 13 does not apply.
 
-## Section 3 Applications designating Switzerland; Elected Office[^244]
+## Section 3 Applications designating Switzerland; Elected Office[^245]
 
 ### A. Designated Office and Elected Office
 
-###### Art. 134[^245]
+###### Art. 134[^246]
 
 The Institute acts as Designated Office and Elected Office under Article 2 of the Patent Cooperation Treaty in respect of international applications which seek protection for an invention in Switzerland, where such applications do not have the effect of a European patent application.
 
@@ -1505,25 +1505,25 @@ The Institute acts as Designated Office and Elected Office under Article 2 of th
 
 #### I. Principle
 
-###### Art. 135[^246]
+###### Art. 135[^247]
 
 An international application for which the IPI acts as Designated Office has the same effect in Switzerland as a Swiss patent application filed in due form with the IPI if a filing date has been assigned to it.
 
 #### II. Right of Priority
 
-###### Art. 136[^247]
+###### Art. 136[^248]
 
 The right of priority under Article 17 may also be claimed for an international application if the first application has been filed in Switzerland or only in respect of Switzerland.
 
 #### III. Provisional protection
 
-###### Art. 137[^248]
+###### Art. 137[^249]
 
 Articles 111 and 112 of this Act apply by analogy to international applications published under Article 21 of the Patent Cooperation Treaty for which the IPI is the Designated Office.
 
 ### C. Formal requirements
 
-###### Art. 138[^249]
+###### Art. 138[^250]
 
 Within 30 months of the filing or priority date, the applicant must:
 
@@ -1534,27 +1534,27 @@ Within 30 months of the filing or priority date, the applicant must:
 
 ### D. …
 
-###### Art. 139[^250]
+###### Art. 139[^251]
 
 ### E. Prohibition of double patenting
 
-###### Art. 140[^251]
+###### Art. 140[^252]
 
 <sup>1</sup> Where, in respect of one and the same invention, two patents having the same priority date have been granted to the same inventor or to his successor in title, the patent resulting from the national application ceases to have effect as of the date of the grant of the patent resulting from the international application, irrespective of whether the priority of the national application is claimed for the patent resulting from the international application or whether the priority of the international application is claimed for the patent resulting from the national application.
 
 <sup>2</sup> Article 27 applies accordingly.
 
-# Seventh Title[^252] Supplementary Protection Certificates[^253]
+# Seventh Title[^253] Supplementary Protection Certificates[^254]
 
-## Section 1 Supplementary Protection Certificates for Medicinal Products[^254]
+## Section 1 Supplementary Protection Certificates for Medicinal Products[^255]
 
 ### A. Principle
 
-###### Art. 140a[^255]
+###### Art. 140a[^256]
 
-<sup>1</sup> The Institute shall on application grant a supplementary protection certificate (certificate) for the active ingredients or combination of active ingredients of medicinal products. A certificate will only be issued if no paediatric supplementary protection certificate in accordance with Article 140*t*paragraph 1 is available.[^256]
+<sup>1</sup> The Institute shall on application grant a supplementary protection certificate (certificate) for the active ingredients or combination of active ingredients of medicinal products. A certificate will only be issued if no paediatric supplementary protection certificate in accordance with Article 140*t*paragraph 1 is available.[^257]
 
-<sup>1bis</sup> An active ingredient is a substance of chemical or biological origin contributing to the composition of a medicinal product which has a medicinal effect on the organism. An active ingredient composition is a combination of several substances, all of which have a medicinal effect on the organism.[^257]
+<sup>1bis</sup> An active ingredient is a substance of chemical or biological origin contributing to the composition of a medicinal product which has a medicinal effect on the organism. An active ingredient composition is a combination of several substances, all of which have a medicinal effect on the organism.[^258]
 
 <sup>2</sup> Active ingredients or combinations of active ingredients are referred to in this Section as products.
 
@@ -1567,9 +1567,9 @@ Within 30 months of the filing or priority date, the applicant must:
 The certificate is granted if, at the time of the application:
 
 - a. the product as such, a process for manufacturing it or a use of it is protected by a patent;
-- b.[^258] a medicinal product containing the product is authorised in Switzerland in accordance with Article 9 of the Therapeutic Products Act (TPA) of 15 December 2000.[^259]
+- b.[^259] a medicinal product containing the product is authorised in Switzerland in accordance with Article 9 of the Therapeutic Products Act (TPA) of 15 December 2000.[^260]
 
-<sup>2</sup> It is granted based on the first authorisation.[^260]
+<sup>2</sup> It is granted based on the first authorisation.[^261]
 
 ### C. Right
 
@@ -1577,9 +1577,9 @@ The certificate is granted if, at the time of the application:
 
 <sup>1</sup> The proprietor of the patent has the right to the certificate.
 
-<sup>2</sup> Only one certificate shall be granted for each product.[^261]
+<sup>2</sup> Only one certificate shall be granted for each product.[^262]
 
-<sup>3</sup> In the event that two or more proprietors of a patent file applications for the same product based on different patents and no certificate has yet been granted, the certificate may be granted to each applicant.[^262]
+<sup>3</sup> In the event that two or more proprietors of a patent file applications for the same product based on different patents and no certificate has yet been granted, the certificate may be granted to each applicant.[^263]
 
 ### D. Subject-matter of protection and effects
 
@@ -1593,11 +1593,11 @@ The certificate is granted if, at the time of the application:
 
 ###### Art. 140e
 
-<sup>1</sup> The certificate takes effect on expiry of the maximum term of the patent for a period equal to the period which elapses between the date of filing under Article 56 and the date of the first authorisation of the medicinal product containing the product in Switzerland, minus five years.[^263]
+<sup>1</sup> The certificate takes effect on expiry of the maximum term of the patent for a period equal to the period which elapses between the date of filing under Article 56 and the date of the first authorisation of the medicinal product containing the product in Switzerland, minus five years.[^264]
 
 <sup>2</sup> It is valid for no more than five years.
 
-<sup>3</sup> The Federal Council may specify that the authorisation of a medicinal product containing the product granted in the European Economic Area (EEA) constitutes the first authorisation within the meaning of paragraph 1 if it is granted earlier than the first authorisation in Switzerland.[^264]
+<sup>3</sup> The Federal Council may specify that the authorisation of a medicinal product containing the product granted in the European Economic Area (EEA) constitutes the first authorisation within the meaning of paragraph 1 if it is granted earlier than the first authorisation in Switzerland.[^265]
 
 ### F. Time limit for filing the application
 
@@ -1608,7 +1608,7 @@ The certificate is granted if, at the time of the application:
 The application for the grant of a certificate must be filed:
 
 - a. within six months of the first authorisation of a medicinal product containing the product in Switzerland;
-- b. within six months of the grant of the patent if this was granted later than the first authorisation.[^265]
+- b. within six months of the grant of the patent if this was granted later than the first authorisation.[^266]
 
 <sup>2</sup> In the event that the time limit is not met, the IPI shall refuse the application.
 
@@ -1624,9 +1624,9 @@ The Institute grants the certificate by entering it in the Patent Register.
 
 <sup>1</sup> The certificate is subject to the payment of an application fee and renewal fees.
 
-<sup>2</sup> The renewal fees must be paid in advance in one single payment for the full term of the certificate.[^266]
+<sup>2</sup> The renewal fees must be paid in advance in one single payment for the full term of the certificate.[^267]
 
-<sup>3</sup> …[^267]
+<sup>3</sup> …[^268]
 
 ### I. Premature lapse and suspension
 
@@ -1638,11 +1638,11 @@ The certificate lapses where:
 
 - a. the owner surrenders it by a written declaration to the IPI;
 - b. the annual fees have not been paid in due time;
-- [tab] c.[^268] all authorisations of medicinal products containing the product are recalled (Art. 16*a* TPA[^269]).
+- [tab] c.[^269] all authorisations of medicinal products containing the product are recalled (Art. 16*a* TPA[^270]).
 
-<sup>2</sup> If all authorisations are suspended, the certificate is also suspended. Suspension does not interrupt the term of the certificate.[^270]
+<sup>2</sup> If all authorisations are suspended, the certificate is also suspended. Suspension does not interrupt the term of the certificate.[^271]
 
-<sup>3</sup> The Swiss Agency for Therapeutic Products shall notify the IPI of any withdrawal or suspension of the authorisations.[^271]
+<sup>3</sup> The Swiss Agency for Therapeutic Products shall notify the IPI of any withdrawal or suspension of the authorisations.[^272]
 
 ### K. Nullity
 
@@ -1652,7 +1652,7 @@ The certificate lapses where:
 
 The certificate is null and void where:
 
-- a.[^272] it was granted contrary to Article 140*b*, Article 140*c* paragraph 2, Article 146 paragraph 1 or Article 147 paragraph 1;
+- a.[^273] it was granted contrary to Article 140*b*, Article 140*c* paragraph 2, Article 146 paragraph 1 or Article 147 paragraph 1;
 - b. the patent lapses before its maximum term expires (Article 15);
 - c. the patent is declared null and void;
 - d. the patent is limited to the extent that the product for which the certificate was granted is no longer covered by the claims;
@@ -1666,7 +1666,7 @@ The certificate is null and void where:
 
 <sup>1</sup> The Federal Council shall lay down the procedure for the grant of certificates and for their entry in the Patent Register and the IPI’s publications.
 
-<sup>2</sup> It shall take account of the regulations of the European Union.[^273]
+<sup>2</sup> It shall take account of the regulations of the European Union.[^274]
 
 ### M. Applicable law
 
@@ -1674,7 +1674,7 @@ The certificate is null and void where:
 
 Insofar as the provisions concerning the certificate do not contain any regulations, the provisions of the first, second, third and fifth Titles of this Act apply by analogy.
 
-## Section 2[^274] Extension of the Term of Supplementary Protection Certificates for Medicinal Products
+## Section 2[^275] Extension of the Term of Supplementary Protection Certificates for Medicinal Products
 
 ### A. Requirements
 
@@ -1682,7 +1682,7 @@ Insofar as the provisions concerning the certificate do not contain any regulati
 
 <sup>1</sup>
 
-The IPI shall extend the term of protection (Art. 140*e*) of certificates issued by six months if the authorisation (Art. 9 TPA[^275]) of a medicinal product containing the product:
+The IPI shall extend the term of protection (Art. 140*e*) of certificates issued by six months if the authorisation (Art. 9 TPA[^276]) of a medicinal product containing the product:
 
 - a. contains confirmation that the information on the medicinal product reflects the results of all studies performed in accordance with the paediatric test concept (Art. 11 para. 2 let. a no 6 TPA) considered in the authorisation process; and
 - b. was applied for no later than six months after the application for initial authorisation in the European Economic Area of a medicinal product containing the product in which the corresponding medicinal product information reflects the results of all studies performed in accordance with the paediatric test concept considered for the authorisation.
@@ -1725,7 +1725,7 @@ A fee shall be paid to extend a certificate’s term of protection.
 
 <sup>2</sup> It shall take into account European Union regulations.
 
-## Section 2a[^276] Paediatric Supplementary Protection Certificates for Medicinal Products
+## Section 2a[^277] Paediatric Supplementary Protection Certificates for Medicinal Products
 
 ### A. Requirements
 
@@ -1733,7 +1733,7 @@ A fee shall be paid to extend a certificate’s term of protection.
 
 <sup>1</sup>
 
-Upon application the IPI shall issue a paediatric supplementary protection certificate (paediatric certificate) for active ingredients or active ingredient compositions of medicinal products with a protection period of six months from the expiry of the longest term of the patent, provided the authorisation (Art. 9 TPA[^277]) of a medicinal product containing the product:
+Upon application the IPI shall issue a paediatric supplementary protection certificate (paediatric certificate) for active ingredients or active ingredient compositions of medicinal products with a protection period of six months from the expiry of the longest term of the patent, provided the authorisation (Art. 9 TPA[^278]) of a medicinal product containing the product:
 
 - a. contains confirmation that the information on the medicinal product reflects the results of all studies performed in accordance with the paediatric test concept (Art. 11 para. 2 let. a no 6 TPA) considered in the authorisation process; and
 - b. was applied for no later than six months after the application for initial authorisation in the European Economic Area of a medicinal product containing the product in which the corresponding medicinal product information reflects the results of all studies performed in accordance with the paediatric test concept considered for the authorisation.
@@ -1789,7 +1789,7 @@ The paediatric certificate is null and void when:
 
 Articles 140*a* paragraph 1<sup>bis</sup> and 2, 140*d*, 140*g*, 140*i*, 140*l* paragraph 1 and 140*m* apply mutatis mutandis.
 
-## Section 3[^278] Supplementary Protection Certificates for Plant Protection Products
+## Section 3[^279] Supplementary Protection Certificates for Plant Protection Products
 
 ###### Art. 140z
 
@@ -1804,27 +1804,27 @@ Ingredients are substances and microorganisms, including viruses, with a general
 - a. against harmful organisms;
 - b. on plants, parts of plants or plant products.
 
-# Final TitleFinal and Transitional Provisions[^279]
+# Final TitleFinal and Transitional Provisions[^280]
 
 ## A. Implementing measures
 
-###### Art. 141[^280]
+###### Art. 141[^281]
 
 <sup>1</sup> The Federal Council shall take the necessary measures to implement this Act.
 
-<sup>2</sup> It may, in particular, enact regulations on the formation of the examining sections and opposition divisions, on the scope of their business and procedures as well as on time limits and fees.[^281]
+<sup>2</sup> It may, in particular, enact regulations on the formation of the examining sections and opposition divisions, on the scope of their business and procedures as well as on time limits and fees.[^282]
 
 ## B. Transition from the old to the new law
 
 ### I. Patents
 
-###### Art. 142[^282]
+###### Art. 142[^283]
 
-Patents that have not yet lapsed when the Amendment to this Act of 22 June 2007 comes into force are subject to the new law from that date. Grounds for nullity continue to be governed by the previous law.[^283]
+Patents that have not yet lapsed when the Amendment to this Act of 22 June 2007 comes into force are subject to the new law from that date. Grounds for nullity continue to be governed by the previous law.[^284]
 
 ### II. Patent applications
 
-###### Art. 143[^284]
+###### Art. 143[^285]
 
 <sup>1</sup> Patent applications that are pending when the Amendment to this Act of 22 June 2007 comes into force are subject to the new law from that date.
 
@@ -1833,31 +1833,31 @@ Patents that have not yet lapsed when the Amendment to this Act of 22 June 2007 
 - a. non-prejudicial disclosures at international exhibitions;
 - b. patentability, if the requirements are more favourable under the previous law.
 
-###### Art. 144[^285]
+###### Art. 144[^286]
 
 ### III. Liability under civil law
 
-###### Art. 145[^286]
+###### Art. 145[^287]
 
 <sup>1</sup> Liability under civil law is regulated by the provisions in force at the time of the act concerned.
 
-<sup>2</sup> Article 75 and Article 77 paragraph 5 apply only to licence agreements that have been concluded or confirmed after the Amendment to this Act of 22 June 2007 comes into force.[^287]
+<sup>2</sup> Article 75 and Article 77 paragraph 5 apply only to licence agreements that have been concluded or confirmed after the Amendment to this Act of 22 June 2007 comes into force.[^288]
 
 ## C. Supplementary protection certificates for plant protection products
 
 ### I. Authorisation prior to entry into force
 
-###### Art. 146[^288]
+###### Art. 146[^289]
 
-<sup>1</sup> A supplementary protection certificate may be granted for any product which, on the Amendment to this Act of 9 October 1998[^289] coming into force, is protected by a patent and for which an authorisation to place it on the market in accordance with Article 140*b* was granted after 1 January 1985.
+<sup>1</sup> A supplementary protection certificate may be granted for any product which, on the Amendment to this Act of 9 October 1998[^290] coming into force, is protected by a patent and for which an authorisation to place it on the market in accordance with Article 140*b* was granted after 1 January 1985.
 
 <sup>2</sup> The application for the grant of a certificate must be filed within the six months of the Amendment to this Act of 9 October 1998 coming into force. In the event that the time limit is not met, the IPI shall refuse the application.
 
 ### II. Lapsed patents
 
-###### Art. 147[^290]
+###### Art. 147[^291]
 
-<sup>1</sup> Certificates may also be granted on the basis of patents that have lapsed at the end of their maximum term between 8 February 1997 and the Amendment to this Act of 9 October 1998[^291] coming into force.
+<sup>1</sup> Certificates may also be granted on the basis of patents that have lapsed at the end of their maximum term between 8 February 1997 and the Amendment to this Act of 9 October 1998[^292] coming into force.
 
 <sup>2</sup> The term of protection of the certificate is calculated in accordance with Article 140*e*; its effects do not begin until the publication of the application for the grant of a certificate.
 
@@ -1867,23 +1867,23 @@ Patents that have not yet lapsed when the Amendment to this Act of 22 June 2007 
 
 ## D. Transitional provisions on the Amendment to the Patents Act of 16 December 2005
 
-###### Art. 148[^292]
+###### Art. 148[^293]
 
-<sup>1</sup> No translation of the patent specifications under Article 113 paragraph 1[^293] is required for European patents which are not published in one of the official Swiss languages if the mention of the grant of the European patent, or in the case of the maintenance of the patent in amended form the publication of the decision regarding an opposition, or in the case of a limitation of the patent the mention of the limitation has been published in the European Patent Bulletin less than three months prior to the Amendment to this Act of 16 December 2005 coming into force.
+<sup>1</sup> No translation of the patent specifications under Article 113 paragraph 1[^294] is required for European patents which are not published in one of the official Swiss languages if the mention of the grant of the European patent, or in the case of the maintenance of the patent in amended form the publication of the decision regarding an opposition, or in the case of a limitation of the patent the mention of the limitation has been published in the European Patent Bulletin less than three months prior to the Amendment to this Act of 16 December 2005 coming into force.
 
-<sup>2</sup> Articles 114[^294] and 116[^295] also apply after the Amendment to this Act of 16 December 2005 comes into force to translations which have either been sent to the defendant in accordance with Article 112[^296], or made public by the IPI or which have been submitted to the IPI under Article 113[^297].
+<sup>2</sup> Articles 114[^295] and 116[^296] also apply after the Amendment to this Act of 16 December 2005 comes into force to translations which have either been sent to the defendant in accordance with Article 112[^297], or made public by the IPI or which have been submitted to the IPI under Article 113[^298].
 
 ## E. Transitional provisions to the amendment of 18 March 2016 of the Patent Act
 
-###### Art. 149[^298]
+###### Art. 149[^299]
 
-<sup>1</sup> For a period of five years after the amendment of 18 March 2016[^299] to this Act comes into force, the application for renewal of the term of protection of a certificate may be submitted no later than six months before its expiry.
+<sup>1</sup> For a period of five years after the amendment of 18 March 2016[^300] to this Act comes into force, the application for renewal of the term of protection of a certificate may be submitted no later than six months before its expiry.
 
 <sup>2</sup> For a period of five years after this amendment comes into force, the application for a paediatric certificate may be made at the latest six months before the end of the maximum term of the patent.
 
-<sup>3</sup> If the authorisation (Art. 9 TPA[^300]) of a medicinal product containing the product (Art. 140*n* para. 1 introductory sentence and 140*t* para. 1 introductory sentence) is applied for within six months of this amendment coming into force, then Articles 140*n* paragraph 1 letter b and 140*t* paragraph 1 letter b do not apply.
+<sup>3</sup> If the authorisation (Art. 9 TPA[^301]) of a medicinal product containing the product (Art. 140*n* para. 1 introductory sentence and 140*t* para. 1 introductory sentence) is applied for within six months of this amendment coming into force, then Articles 140*n* paragraph 1 letter b and 140*t* paragraph 1 letter b do not apply.
 
-Commencement date: 1 January 1956[^301]<br>Art. 89 para. 2, 90 para. 2 and 3, 91 para. 2 and 3, 96 para. 1 and 3, 101 para. 1, 105 para. 3: 1 October 1959[^302]
+Commencement date: 1 January 1956[^302]<br>Art. 89 para. 2, 90 para. 2 and 3, 91 para. 2 and 3, 96 para. 1 and 3, 101 para. 1, 105 para. 3: 1 October 1959[^303]
 
 [^1]: Amended by No I of the FA of 3 Feb. 1995, in force since 1 Sept. 1995 (AS 1995 2879; BBl 1993 III 706).
 [^2]: SR 101
@@ -1995,7 +1995,7 @@ Commencement date: 1 January 1956[^301]<br>Art. 89 para. 2, 90 para. 2 and 3, 91
 [^108]: Amended by No I of the FA of 3 Feb. 1995, in force since 1 Sept. 1995 (AS 1995 2879; BBl 1993 III 706).
 [^109]: Amended by No I of the FA of 3 Feb. 1995, in force since 1 Sept. 1995 (AS 1995 2879; BBl 1993 III 706).
 [^110]: Reference deleted by Annex No 4 of the FA of 24 March 1995 on the Statute and Tasks of the Swiss Federal Institute of Intellectual Property, with effect from 1 Jan. 1996 (AS 1995 5050; BBl 1994 III 964).
-[^111]: Amended by No I of the FA of 3 Feb. 1995, in force since 1 Sept. 1995 (AS 1995 2879; BBl 1993 III 706).
+[^111]: Amended by No I of the FA of 3 Feb. 1995, in force since 1 Sept. 1995 (AS 1995 2879; BBl 1993 III 706)
 [^112]: Inserted by Annex No 3 of the Patent Attorney Act of 20 March 2009, in force since 1 July 2011 (AS 2011 2259; BBl 2008 407).
 [^113]: SR 935.62
 [^114]: Amended by No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
@@ -2067,123 +2067,124 @@ Commencement date: 1 January 1956[^301]<br>Art. 89 para. 2, 90 para. 2 and 3, 91
 [^180]: Repealed by Annex No 11 of the Civil Jurisdiction Act of 24 March 2000, with effect from 1 Jan. 2001 (AS 2000 2355; BBl 1999 2829).
 [^181]: Repealed by Annex 1 No II 12 of the Civil Procedure Code of 19 Dec. 2008, with effect from 1 Jan. 2011 (AS 2010 1739; BBl 2006 7221).
 [^182]: Amended by No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^183]: Inserted by No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^183]: Third sentence repealed by No I 8 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
 [^184]: Inserted by No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^185]: Amended by No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^185]: Inserted by No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
 [^186]: Amended by No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^187]: SR 311.0
-[^188]: Inserted by Annex No 6 of the FA of 21 June 2013, in force since 1 Jan. 2017 (AS 2015 3631; BBl 2009 8533).
-[^189]: SR 313.0
-[^190]: Amended by No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^191]: Repealed by Annex No 11 of the Civil Jurisdiction Act of 24 March 2000, with effect from 1 Jan. 2001 (AS 2000 2355; BBl 1999 2829).
-[^192]: Inserted by No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^193]: The name of the administrative unit was modified on 1 Jan. 2022 in application of Art. 20 para. 2 of the Publications Ordinance of 7 Oct. 2015 (SR 170.512.1) (AS 2021 589). This change has been made throughout the text.
-[^194]: Amended by Annex No 6 of the FA of 21 June 2013, in force since 1 Jan. 2017 (AS 2015 3631; BBl 2009 8533).
+[^187]: Amended by No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^188]: SR 311.0
+[^189]: Inserted by Annex No 6 of the FA of 21 June 2013, in force since 1 Jan. 2017 (AS 2015 3631; BBl 2009 8533).
+[^190]: SR 313.0
+[^191]: Amended by No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^192]: Repealed by Annex No 11 of the Civil Jurisdiction Act of 24 March 2000, with effect from 1 Jan. 2001 (AS 2000 2355; BBl 1999 2829).
+[^193]: Inserted by No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^194]: The name of the administrative unit was modified on 1 Jan. 2022 in application of Art. 20 para. 2 of the Publications Ordinance of 7 Oct. 2015 (SR 170.512.1) (AS 2021 589). This change has been made throughout the text.
 [^195]: Amended by Annex No 6 of the FA of 21 June 2013, in force since 1 Jan. 2017 (AS 2015 3631; BBl 2009 8533).
 [^196]: Amended by Annex No 6 of the FA of 21 June 2013, in force since 1 Jan. 2017 (AS 2015 3631; BBl 2009 8533).
-[^197]: Repealed by No I of the FA of 22 June 2007, with effect from 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^198]: Repealed by Annex No 10 of the FA of 4 Oct. 1991, with effect from 15 Feb. 1992 (AS 1992 288; BBl 1991 II 465).
-[^199]: Repealed by No I of the FA of 17 Dec. 1976, with effect from 1 Jan. 1978 (AS 1977 1997; BBl 1976 II 1).
-[^200]: Repealed by No I of the FA of 22 June 2007, with effect from 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^201]: Repealed by No I of the FA of 17 Dec. 1976, with effect from 1 Jan. 1978 (AS 1977 1997; BBl 1976 II 1).
-[^202]: Repealed by No I of the FA of 22 June 2007, with effect from 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^203]: Inserted by No I of the FA of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1). Repealed by No I of the FA of 22 June 2007, with effect from 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^204]: Repealed by No I of the FA of 17 Dec. 1976, with effect from 1 Jan. 1978 (AS 1977 1997; BBl 1976 II 1).
-[^205]: Inserted by No I of the FA of 17 Dec. 1976, in force since 1 June 1978 (AS 1977 1997; BBl 1976 II 1).
+[^197]: Amended by Annex No 6 of the FA of 21 June 2013, in force since 1 Jan. 2017 (AS 2015 3631; BBl 2009 8533).
+[^198]: Repealed by No I of the FA of 22 June 2007, with effect from 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^199]: Repealed by Annex No 10 of the FA of 4 Oct. 1991, with effect from 15 Feb. 1992 (AS 1992 288; BBl 1991 II 465).
+[^200]: Repealed by No I of the FA of 17 Dec. 1976, with effect from 1 Jan. 1978 (AS 1977 1997; BBl 1976 II 1).
+[^201]: Repealed by No I of the FA of 22 June 2007, with effect from 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^202]: Repealed by No I of the FA of 17 Dec. 1976, with effect from 1 Jan. 1978 (AS 1977 1997; BBl 1976 II 1).
+[^203]: Repealed by No I of the FA of 22 June 2007, with effect from 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^204]: Inserted by No I of the FA of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1). Repealed by No I of the FA of 22 June 2007, with effect from 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^205]: Repealed by No I of the FA of 17 Dec. 1976, with effect from 1 Jan. 1978 (AS 1977 1997; BBl 1976 II 1).
 [^206]: Inserted by No I of the FA of 17 Dec. 1976, in force since 1 June 1978 (AS 1977 1997; BBl 1976 II 1).
-[^207]: Amended by No I of the FA of 17 Dec. 1976, in force since 1 Jan. 1978 (AS 1977 1997; BBl 1976 II 1).
-[^208]: [AS 1977 1711, 1979 621 Art. 1, 1995 4187, 1996 793, 1997 1647 Art. 1, 2007 3673 Art. 1 3674 Art. 1]. See now: The European Patent Convention, revised in Munich on 29 November 2000 (SR 0.232.142.2).
-[^209]: Inserted by No I of the FA of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1). Amended by Art. 2 of the FD of 16 Dec. 2005 on the approval of the Act to Revise the European Patent Convention and on the Amendment of the Patents Act, in force since 13 Dec. 2007 (AS 2007 6479; BBl 2005 3773).
-[^210]: Amended by Art. 2 of the FD of 16 Dec. 2005 on the approval of the Act to Revise the European Patent Convention and on the Amendment of the Patents Act, in force since 13 Dec. 2007 (AS 2007 6479; BBl 2005 3773).
-[^211]: Amended by No I of the FA of 17 Dec. 1976, in force since 1 Jan. 1978 (AS 1977 1997; BBl 1976 II 1).
-[^212]: Amended by Art. 2 of the FD of 16 Dec. 2005 on the approval of the Act to Revise the European Patent Convention and on the Amendment of the Patents Act, in force since 13 Dec. 2007 (AS 2007 6479; BBl 2005 3773).
-[^213]: Amended by No I of the FA of 17 Dec. 1976, in force since 1 Jan. 1978 (AS 1977 1997; BBl 1976 II 1).
-[^214]: Repealed by Art. 2 of the FD of 16 Dec. 2005 on the Approval of the Agreement on the Application of Article 65 of the European Patent Convention and on the Amendment of the Patents Act, with effect from 1 May 2008 (AS 2008 1739; BBl 2005 3773).
-[^215]: Inserted by No I of the FA of 17 Dec. 1976, in force since 1 June 1978 (AS 1977 1997; BBl 1976 II 1).
-[^216]: Amended by No I of the FA of 17 Dec. 1976, in force since 1 June 1978 (AS 1977 1997; BBl 1976 II 1).
+[^207]: Inserted by No I of the FA of 17 Dec. 1976, in force since 1 June 1978 (AS 1977 1997; BBl 1976 II 1).
+[^208]: Amended by No I of the FA of 17 Dec. 1976, in force since 1 Jan. 1978 (AS 1977 1997; BBl 1976 II 1).
+[^209]: [AS 1977 1711, 1979 621 Art. 1, 1995 4187, 1996 793, 1997 1647 Art. 1, 2007 3673 Art. 1 3674 Art. 1]. See now: The European Patent Convention, revised in Munich on 29 November 2000 (SR 0.232.142.2).
+[^210]: Inserted by No I of the FA of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1). Amended by Art. 2 of the FD of 16 Dec. 2005 on the approval of the Act to Revise the European Patent Convention and on the Amendment of the Patents Act, in force since 13 Dec. 2007 (AS 2007 6479; BBl 2005 3773).
+[^211]: Amended by Art. 2 of the FD of 16 Dec. 2005 on the approval of the Act to Revise the European Patent Convention and on the Amendment of the Patents Act, in force since 13 Dec. 2007 (AS 2007 6479; BBl 2005 3773).
+[^212]: Amended by No I of the FA of 17 Dec. 1976, in force since 1 Jan. 1978 (AS 1977 1997; BBl 1976 II 1).
+[^213]: Amended by Art. 2 of the FD of 16 Dec. 2005 on the approval of the Act to Revise the European Patent Convention and on the Amendment of the Patents Act, in force since 13 Dec. 2007 (AS 2007 6479; BBl 2005 3773).
+[^214]: Amended by No I of the FA of 17 Dec. 1976, in force since 1 Jan. 1978 (AS 1977 1997; BBl 1976 II 1).
+[^215]: Repealed by Art. 2 of the FD of 16 Dec. 2005 on the Approval of the Agreement on the Application of Article 65 of the European Patent Convention and on the Amendment of the Patents Act, with effect from 1 May 2008 (AS 2008 1739; BBl 2005 3773).
+[^216]: Inserted by No I of the FA of 17 Dec. 1976, in force since 1 June 1978 (AS 1977 1997; BBl 1976 II 1).
 [^217]: Amended by No I of the FA of 17 Dec. 1976, in force since 1 June 1978 (AS 1977 1997; BBl 1976 II 1).
-[^218]: Inserted by No I of the FA of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1). Repealed by Annex No 4 of the FA of 24 March 1995 on the Statute and Tasks of the Swiss Federal Institute of Intellectual Property, with effect from 1 Jan. 1996 (AS 1995 5050; BBl 1994 III 964).
-[^219]: Inserted by No I of the FA of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1). Repealed by Annex No 3 of the Patent Attorney Act of 20 March 2009, with effect from 1 July 2011 (AS 2011 2259; BBl 2008 407).
-[^220]: Inserted by No I of the FA of 17 Dec. 1976, in force since 1 June 1978 (AS 1977 1997; BBl 1976 II 1).
+[^218]: Amended by No I of the FA of 17 Dec. 1976, in force since 1 June 1978 (AS 1977 1997; BBl 1976 II 1).
+[^219]: Inserted by No I of the FA of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1). Repealed by Annex No 4 of the FA of 24 March 1995 on the Statute and Tasks of the Swiss Federal Institute of Intellectual Property, with effect from 1 Jan. 1996 (AS 1995 5050; BBl 1994 III 964).
+[^220]: Inserted by No I of the FA of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1). Repealed by Annex No 3 of the Patent Attorney Act of 20 March 2009, with effect from 1 July 2011 (AS 2011 2259; BBl 2008 407).
 [^221]: Inserted by No I of the FA of 17 Dec. 1976, in force since 1 June 1978 (AS 1977 1997; BBl 1976 II 1).
-[^222]: Amended by Art. 2 of the FD of 16 Dec. 2005 on the approval of the Act to Revise the European Patent Convention and on the Amendment of the Patents Act, in force since 13 Dec. 2007 (AS 2007 6479; BBl 2005 3773).
-[^223]: Repealed by No I of the FA of 22 June 2007, with effect from 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^222]: Inserted by No I of the FA of 17 Dec. 1976, in force since 1 June 1978 (AS 1977 1997; BBl 1976 II 1).
+[^223]: Amended by Art. 2 of the FD of 16 Dec. 2005 on the approval of the Act to Revise the European Patent Convention and on the Amendment of the Patents Act, in force since 13 Dec. 2007 (AS 2007 6479; BBl 2005 3773).
 [^224]: Repealed by No I of the FA of 22 June 2007, with effect from 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^225]: Inserted by No I of the FA of 17 Dec. 1976, in force since 1 June 1978 (AS 1977 1997; BBl 1976 II 1).
+[^225]: Repealed by No I of the FA of 22 June 2007, with effect from 1 July 2008 (AS 2008 2551; BBl 2006 1).
 [^226]: Inserted by No I of the FA of 17 Dec. 1976, in force since 1 June 1978 (AS 1977 1997; BBl 1976 II 1).
 [^227]: Inserted by No I of the FA of 17 Dec. 1976, in force since 1 June 1978 (AS 1977 1997; BBl 1976 II 1).
 [^228]: Inserted by No I of the FA of 17 Dec. 1976, in force since 1 June 1978 (AS 1977 1997; BBl 1976 II 1).
 [^229]: Inserted by No I of the FA of 17 Dec. 1976, in force since 1 June 1978 (AS 1977 1997; BBl 1976 II 1).
 [^230]: Inserted by No I of the FA of 17 Dec. 1976, in force since 1 June 1978 (AS 1977 1997; BBl 1976 II 1).
-[^231]: Inserted by No I of the FA of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1). Amended by Art. 2 of the FD of 16 Dec. 2005 on the approval of the Act to Revise the European Patent Convention and on the Amendment of the Patents Act, in force since 13 Dec. 2007 (AS 2007 6479; BBl 2005 3773).
+[^231]: Inserted by No I of the FA of 17 Dec. 1976, in force since 1 June 1978 (AS 1977 1997; BBl 1976 II 1).
 [^232]: Inserted by No I of the FA of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1). Amended by Art. 2 of the FD of 16 Dec. 2005 on the approval of the Act to Revise the European Patent Convention and on the Amendment of the Patents Act, in force since 13 Dec. 2007 (AS 2007 6479; BBl 2005 3773).
-[^233]: Inserted by No I of the FA of 17 Dec. 1976, in force since 1 June 1978 (AS 1977 1997; BBl 1976 II 1).
-[^234]: Inserted by No 1 of the FA of 17 Dec. 1976, in force since 1 June 1978 (AS 1977 1997; BBl 1976 II 1).
-[^235]: Inserted by No I of the FA of 17 Dec. 1976, in force since 1 June 1978 (AS 1977 1997; BBl 1976 II 1).
-[^236]: Inserted by No I of the FA of 17 Dec. 1976, in force since 1 June 1978 (AS 1977 1997, 1978 550; BBl 1976 II 1).
+[^233]: Inserted by No I of the FA of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1). Amended by Art. 2 of the FD of 16 Dec. 2005 on the approval of the Act to Revise the European Patent Convention and on the Amendment of the Patents Act, in force since 13 Dec. 2007 (AS 2007 6479; BBl 2005 3773).
+[^234]: Inserted by No I of the FA of 17 Dec. 1976, in force since 1 June 1978 (AS 1977 1997; BBl 1976 II 1).
+[^235]: Inserted by No 1 of the FA of 17 Dec. 1976, in force since 1 June 1978 (AS 1977 1997; BBl 1976 II 1).
+[^236]: Inserted by No I of the FA of 17 Dec. 1976, in force since 1 June 1978 (AS 1977 1997; BBl 1976 II 1).
 [^237]: Inserted by No I of the FA of 17 Dec. 1976, in force since 1 June 1978 (AS 1977 1997, 1978 550; BBl 1976 II 1).
 [^238]: Inserted by No I of the FA of 17 Dec. 1976, in force since 1 June 1978 (AS 1977 1997, 1978 550; BBl 1976 II 1).
-[^239]: SR 0.232.141.1
-[^240]: Amended by No I of the FA of 3 Feb. 1995, in force since 1 Sept. 1995 (AS 1995 2879; BBl 1993 III 706).
-[^241]: Inserted by No I of the FA of 17 Dec. 1976, in force since 1 June 1978 (AS 1977 1997 1978 550; BBl 1976 II 1).
-[^242]: Inserted by No I of the FA of 17 Dec. 1976, in force since 1 June 1978 (AS 1977 1997, 1978 550; BBl 1976 II 1).
+[^239]: Inserted by No I of the FA of 17 Dec. 1976, in force since 1 June 1978 (AS 1977 1997, 1978 550; BBl 1976 II 1).
+[^240]: SR 0.232.141.1
+[^241]: Amended by No I of the FA of 3 Feb. 1995, in force since 1 Sept. 1995 (AS 1995 2879; BBl 1993 III 706).
+[^242]: Inserted by No I of the FA of 17 Dec. 1976, in force since 1 June 1978 (AS 1977 1997 1978 550; BBl 1976 II 1).
 [^243]: Inserted by No I of the FA of 17 Dec. 1976, in force since 1 June 1978 (AS 1977 1997, 1978 550; BBl 1976 II 1).
-[^244]: Inserted by No I of the FA of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1). Amended by No I of the FA of 3 Feb. 1995, in force since 1 Sept. 1995 (AS 1995 2879; BBl 1993 III 706). .
+[^244]: Inserted by No I of the FA of 17 Dec. 1976, in force since 1 June 1978 (AS 1977 1997, 1978 550; BBl 1976 II 1).
 [^245]: Inserted by No I of the FA of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1). Amended by No I of the FA of 3 Feb. 1995, in force since 1 Sept. 1995 (AS 1995 2879; BBl 1993 III 706).
-[^246]: Inserted by No I of the FA of 17 Dec. 1976, in force since 1 June 1978 (AS 1977 1997, 1978 550; BBl 1976 II 1).
+[^246]: Inserted by No I of the FA of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1). Amended by No I of the FA of 3 Feb. 1995, in force since 1 Sept. 1995 (AS 1995 2879; BBl 1993 III 706).
 [^247]: Inserted by No I of the FA of 17 Dec. 1976, in force since 1 June 1978 (AS 1977 1997, 1978 550; BBl 1976 II 1).
 [^248]: Inserted by No I of the FA of 17 Dec. 1976, in force since 1 June 1978 (AS 1977 1997, 1978 550; BBl 1976 II 1).
-[^249]: Inserted by No I of the FA of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1). Amended by No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^250]: Inserted by No I of the FA of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1). Repealed by No I of the FA of 22 June 2007, with effect from 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^251]: Inserted by No I of the FA of 17 Dec. 1976, in force since 1 June 1978 (AS 1977 1997, 1978 550; BBl 1976 II 1).
-[^252]: Inserted by No 1 of the FA of 3 Feb. 1995, in force since 1 Sept. 1995 (AS 1995 2879; BBl 1993 III 706).
-[^253]: Amended by No I of the FA of 9 Oct. 1998, in force since 1 May 1999 (AS 1999 1363; BBl 1998 1633).
-[^254]: Inserted by No I of the FA of 9 Oct. 1998, in force since 1 May 1999 (AS 1999 1363; BBl 1998 1633).
-[^255]: Amended by No I of the FA of 9 Oct. 1998, in force since 1 May 1999 (AS 1999 1363; BBl 1998 1633).
-[^256]: Second sentence inserted by Annex No 2 of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^257]: Inserted by Annex No 2 of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^258]: Amended by Annex No 2 of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^259]: SR 812.21
-[^260]: Amended by Annex No 2 of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^261]: Inserted by No I of the FA of 9 Oct. 1998, in force since 1 May 1999 (AS 1999 1363; BBl 1998 1633).
+[^249]: Inserted by No I of the FA of 17 Dec. 1976, in force since 1 June 1978 (AS 1977 1997, 1978 550; BBl 1976 II 1).
+[^250]: Inserted by No I of the FA of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1). Amended by No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^251]: Inserted by No I of the FA of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1). Repealed by No I of the FA of 22 June 2007, with effect from 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^252]: Inserted by No I of the FA of 17 Dec. 1976, in force since 1 June 1978 (AS 1977 1997, 1978 550; BBl 1976 II 1).
+[^253]: Inserted by No 1 of the FA of 3 Feb. 1995, in force since 1 Sept. 1995 (AS 1995 2879; BBl 1993 III 706).
+[^254]: Amended by No I of the FA of 9 Oct. 1998, in force since 1 May 1999 (AS 1999 1363; BBl 1998 1633).
+[^255]: Inserted by No I of the FA of 9 Oct. 1998, in force since 1 May 1999 (AS 1999 1363; BBl 1998 1633).
+[^256]: Amended by No I of the FA of 9 Oct. 1998, in force since 1 May 1999 (AS 1999 1363; BBl 1998 1633).
+[^257]: Second sentence inserted by Annex No 2 of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^258]: Inserted by Annex No 2 of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^259]: Amended by Annex No 2 of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^260]: SR 812.21
+[^261]: Amended by Annex No 2 of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
 [^262]: Inserted by No I of the FA of 9 Oct. 1998, in force since 1 May 1999 (AS 1999 1363; BBl 1998 1633).
-[^263]: Amended by Annex No 2 of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^263]: Inserted by No I of the FA of 9 Oct. 1998, in force since 1 May 1999 (AS 1999 1363; BBl 1998 1633).
 [^264]: Amended by Annex No 2 of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
 [^265]: Amended by Annex No 2 of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^266]: Amended by No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^267]: Repealed by No I of the FA of 22 June 2007, with effect from 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^268]: Amended by Annex No 2 of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^269]: SR 812.21
-[^270]: Amended by Annex No 2 of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^266]: Amended by Annex No 2 of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^267]: Amended by No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^268]: Repealed by No I of the FA of 22 June 2007, with effect from 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^269]: Amended by Annex No 2 of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^270]: SR 812.21
 [^271]: Amended by Annex No 2 of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^272]: Amended by No I of the FA of 9 Oct. 1998, in force since 1 May 1999 (AS 1999 1363; BBl 1998 1633).
-[^273]: Amended by Annex No 2 of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^274]: Inserted by No I of the FA of 9 Oct. 1998 (AS 1999 1363; BBl 1998 1633). Amended by Annex No 2 of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^275]: SR 812.21
-[^276]: Inserted by Annex No 2 of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^277]: SR 812.21
-[^278]: Inserted by Annex No 2 of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^279]: Amended by No I of the FA of 17 Dec. 1976, in force since 1 Jan. 1978 (AS 1977 1997; BBl 1976 II 1).
-[^280]: Inserted by No I of the FA of 17 Dec. 1976, in force since 1 Jan. 1978 (AS 1977 1997; BBl 1976 II 1).
-[^281]: Amended by Annex No 23 of Administrative Court Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^282]: Inserted by No I of the FA of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1). Amended by No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^283]: Second sentence inserted by Annex No 3 of the Patent Attorney Act of 20 March 2009, in force since 1 July 2011 (AS 2011 2259; BBl 2008 407).
-[^284]: Inserted by No I of the FA of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1). Amended by No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^285]: Inserted by No I of the FA of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1). Repealed by No I of the FA of 22 June 2007, with effect from 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^286]: Inserted by No I of the FA of 17 Dec. 1976, in force since 1 Jan. 1978 (AS 1977 1997; BBl 1976 II 1).
-[^287]: Inserted by No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
-[^288]: Inserted by No I of the FA of 3 Feb. 1995 (AS 1995 2879; BBl 1993 III 706). Amended by No I of the FA of 9 Oct. 1998, in force since 1 May 1999 (AS 1999 1363; BBl 1998 1633).
-[^289]: AS 1999 1363
-[^290]: Inserted by No I of the FA of 3 Feb. 1995 (AS 1995 2879; BBl 1993 III 706). Amended by No I of the FA of 9 Oct. 1998, in force since 1 May 1999 (AS 1999 1363; BBl 1998 1633).
-[^291]: AS 1999 1363
-[^292]: Inserted by Art. 2 of the FD of 16 Dec. 2005 on the Approval of the Agreement on the Application of Article 65 of the European Patent Convention and on the Amendment of the Patents Act, in force since 1 May 2008 (AS 2008 1739; BBl 2005 3773).
-[^293]: AS 1977 1997
-[^294]: AS 1977 1997, 1999 1363
-[^295]: AS 1977 1997
-[^296]: AS 1977 1997, 1999 1363
-[^297]: AS 1977 1997, 1995 2879, 2007 6479
-[^298]: Inserted by Annex No 2 of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^299]: AS 2017 2745
-[^300]: SR 812.21
-[^301]: FCD of 18 Oct. 1955.
-[^302]: FCD of 8 Sept. 1959 (RU 1995 861).
+[^272]: Amended by Annex No 2 of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^273]: Amended by No I of the FA of 9 Oct. 1998, in force since 1 May 1999 (AS 1999 1363; BBl 1998 1633).
+[^274]: Amended by Annex No 2 of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^275]: Inserted by No I of the FA of 9 Oct. 1998 (AS 1999 1363; BBl 1998 1633). Amended by Annex No 2 of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^276]: SR 812.21
+[^277]: Inserted by Annex No 2 of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^278]: SR 812.21
+[^279]: Inserted by Annex No 2 of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^280]: Amended by No I of the FA of 17 Dec. 1976, in force since 1 Jan. 1978 (AS 1977 1997; BBl 1976 II 1).
+[^281]: Inserted by No I of the FA of 17 Dec. 1976, in force since 1 Jan. 1978 (AS 1977 1997; BBl 1976 II 1).
+[^282]: Amended by Annex No 23 of Administrative Court Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^283]: Inserted by No I of the FA of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1). Amended by No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^284]: Second sentence inserted by Annex No 3 of the Patent Attorney Act of 20 March 2009, in force since 1 July 2011 (AS 2011 2259; BBl 2008 407).
+[^285]: Inserted by No I of the FA of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1). Amended by No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^286]: Inserted by No I of the FA of 17 Dec. 1976 (AS 1977 1997; BBl 1976 II 1). Repealed by No I of the FA of 22 June 2007, with effect from 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^287]: Inserted by No I of the FA of 17 Dec. 1976, in force since 1 Jan. 1978 (AS 1977 1997; BBl 1976 II 1).
+[^288]: Inserted by No I of the FA of 22 June 2007, in force since 1 July 2008 (AS 2008 2551; BBl 2006 1).
+[^289]: Inserted by No I of the FA of 3 Feb. 1995 (AS 1995 2879; BBl 1993 III 706). Amended by No I of the FA of 9 Oct. 1998, in force since 1 May 1999 (AS 1999 1363; BBl 1998 1633).
+[^290]: AS 1999 1363
+[^291]: Inserted by No I of the FA of 3 Feb. 1995 (AS 1995 2879; BBl 1993 III 706). Amended by No I of the FA of 9 Oct. 1998, in force since 1 May 1999 (AS 1999 1363; BBl 1998 1633).
+[^292]: AS 1999 1363
+[^293]: Inserted by Art. 2 of the FD of 16 Dec. 2005 on the Approval of the Agreement on the Application of Article 65 of the European Patent Convention and on the Amendment of the Patents Act, in force since 1 May 2008 (AS 2008 1739; BBl 2005 3773).
+[^294]: AS 1977 1997
+[^295]: AS 1977 1997, 1999 1363
+[^296]: AS 1977 1997
+[^297]: AS 1977 1997, 1999 1363
+[^298]: AS 1977 1997, 1995 2879, 2007 6479
+[^299]: Inserted by Annex No 2 of the FA of 18 March 2016, in force since 1 Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^300]: AS 2017 2745
+[^301]: SR 812.21
+[^302]: FCD of 18 Oct. 1955.
+[^303]: FCD of 8 Sept. 1959 (RU 1995 861).
